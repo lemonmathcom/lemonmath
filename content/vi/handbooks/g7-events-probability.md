@@ -3,12 +3,12 @@ title: "Biến cố và xác suất (lớp 7)"
 slug: bien-co-va-xac-suat-lop-7
 grade: 7
 chapter: g7-events-probability
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một trò chơi đơn giản có thể ẩn chứa những quy luật bất ngờ. Bạn có biết cách thiết kế một trò chơi công bằng?"
+description: "Toán lớp 7 • Biến cố và xác suất (lớp 7). Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một trò chơi đơn giản có thể ẩn chứa những quy luật bất ngờ. Bạn có biết cách thiết kế một trò chơi công bằng?
+Hộp A có ba viên bi đỏ trong mười viên, còn hộp B có hai viên đỏ trong năm viên. Nếu được chọn hộp để rút ngẫu nhiên một viên, bạn chọn hộp nào để dễ lấy được bi đỏ hơn?
 
 ## Kiến thức cần nhớ
 
@@ -45,7 +45,7 @@ c) Màu bi nào có khả năng được lấy ra cao nhất?
 
 **Kiến thức:** số kết quả có thể là tổng số bi; "không phải màu xanh" gồm các bi đỏ, vàng, trắng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính tổng số bi.
 2. Ở b), cộng số bi đỏ, vàng, trắng, hoặc lấy tổng trừ số bi xanh.
 3. Ở c), so sánh số bi của từng màu.
@@ -62,8 +62,6 @@ b) Số bi không phải màu xanh là $10-3=7$. Do đó xác suất lấy đư�
 c) Số bi mỗi màu là: đỏ $4$, xanh $3$, vàng $2$, trắng $1$. Màu đỏ có nhiều bi nhất nên xác suất lấy được bi đỏ là lớn nhất.
 
 Vậy xác suất lấy được bi đỏ là $\dfrac25$, xác suất lấy được bi không phải màu xanh là $\dfrac{7}{10}$, và màu đỏ có khả năng được lấy ra cao nhất.
-
-**Đáp số.** a) $\dfrac25$; b) $\dfrac{7}{10}$; c) màu đỏ.
 :::
 
 ### Dạng 2. Làm quen với xác suất của biến cố
@@ -73,11 +71,13 @@ Hộp $A$ có $3$ bi đỏ và $7$ bi xanh. Hộp $B$ có $2$ bi đỏ và $3$ b
 
 **Kiến thức:** tính xác suất lấy bi đỏ ở mỗi hộp rồi so sánh hai phân số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm tổng số bi của mỗi hộp.
 2. Tính hai xác suất, rồi quy đồng mẫu số để so sánh.
 
 **Lời giải**
+
+Một viên bi đỏ trong hộp ít bi có thể dễ rút trúng hơn bạn tưởng. Ta cần so số bi đỏ với tổng số bi trong từng hộp.
 
 Lấy ngẫu nhiên một viên bi từ một hộp thì mọi viên bi trong hộp có khả năng được lấy như nhau. Xác suất lấy được bi đỏ bằng số bi đỏ chia cho tổng số bi trong hộp.
 
@@ -90,8 +90,6 @@ $$P_B=\frac25=\frac{4}{10}.$$
 Hai phân số đã có cùng mẫu số $10$ và $3<4$ nên $\dfrac{3}{10}<\dfrac{4}{10}$, tức là $P_A<P_B$.
 
 Vậy lấy từ hộp $B$ thì khả năng được bi đỏ lớn hơn, vì $\dfrac25>\dfrac{3}{10}$.
-
-**Đáp số.** Hộp $B$, vì $\dfrac25>\dfrac{3}{10}$.
 :::
 
 ### Dạng 3. Phân loại biến cố
@@ -141,18 +139,38 @@ $$P(A)=\dfrac{5}{12},\qquad P(B)=\dfrac{4}{12}=\dfrac13.$$
 ## Những lỗi dễ mắc
 
 :::warning
-**Thấy hai khả năng thì cho xác suất là $\dfrac12$.** **Dòng sai** vòng quay có "có giải" hoặc "không giải", nên xác suất trúng giải là $\dfrac12$. **Vì sao?** Hai trường hợp này không đồng khả năng, một bên chiếm $7$ ô và một bên chiếm $5$ ô. **Sửa lại** Đếm các kết quả đồng khả năng ($12$ ô) rồi lấy $\dfrac{7}{12}$.
+**Thấy hai khả năng thì cho xác suất là $\dfrac12$.**
+
+**Dễ nhầm.** Vòng quay có "có giải" hoặc "không giải", nên xác suất trúng giải là $\dfrac12$.
+
+**Vì sao?** Hai trường hợp này không đồng khả năng, một bên chiếm $7$ ô và một bên chiếm $5$ ô.
+
+**Sửa lại.** Đếm các kết quả đồng khả năng ($12$ ô) rồi lấy $\dfrac{7}{12}$.
 :::
 
 :::warning
-**Viết ngược tỉ số.** **Dòng sai** $P(\text{bi đỏ})=\dfrac{12}{5}$. **Vì sao?** Xác suất không thể lớn hơn $1$. **Sửa lại** $\dfrac{5}{12}$, tức là số kết quả thuận lợi chia cho số kết quả có thể.
+**Viết ngược tỉ số.**
+
+**Dễ nhầm.** $P(\text{bi đỏ})=\dfrac{12}{5}$.
+
+**Vì sao?** Xác suất không thể lớn hơn $1$.
+
+**Sửa lại.** $\dfrac{5}{12}$, tức là số kết quả thuận lợi chia cho số kết quả có thể.
 :::
 
 :::warning
-**Nghĩ rằng phép thử "nhớ" lần trước.** **Dòng sai** đồng xu vừa ra mặt sấp $5$ lần liên tiếp nên lần sau chắc chắn ra mặt ngửa. **Vì sao?** Mỗi lần tung là độc lập, đồng xu không nhớ. **Sửa lại** Lần nào cũng có $2$ kết quả đồng khả năng, xác suất ra mặt ngửa vẫn là $\dfrac12$.
+**Nghĩ rằng phép thử "nhớ" lần trước.**
+
+**Dễ nhầm.** Đồng xu vừa ra mặt sấp $5$ lần liên tiếp nên lần sau chắc chắn ra mặt ngửa.
+
+**Vì sao?** Mỗi lần tung là độc lập, đồng xu không nhớ.
+
+**Sửa lại.** Lần nào cũng có $2$ kết quả đồng khả năng, xác suất ra mặt ngửa vẫn là $\dfrac12$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Trước khi tính xác suất, thử liệt kê các kết quả và giải thích vì sao chúng có hoặc không có cùng khả năng xảy ra.
 
 ### Nhận biết
 
@@ -166,7 +184,7 @@ b) Biến cố $A$: "Số chấm là số lẻ". Liệt kê các kết quả thu
 ::hint
 **Kiến thức:** $P(A)=\dfrac{k}{n}$, với $n$ là số kết quả có thể và $k$ là số kết quả thuận lợi.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết các số chấm từ $1$ đến $6$.
 2. Chọn ra các số lẻ rồi lập tỉ số.
 
@@ -181,8 +199,6 @@ b) Biến cố $A$: "Số chấm là số lẻ". Các kết quả thuận lợi 
 $$P(A)=\frac36=\frac12.$$
 
 Vậy có $6$ kết quả có thể và $P(A)=\dfrac12$.
-
-**Đáp số.** a) $6$ kết quả; b) $P(A)=\dfrac12$.
 :::
 
 :::exercise Nhận biết
@@ -201,7 +217,7 @@ e) Cũng túi đó, lấy một bi: được bi đỏ hoặc bi xanh.
 ::hint
 **Kiến thức:** chắc chắn là luôn xảy ra; không thể là không bao giờ xảy ra; còn lại là ngẫu nhiên.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Ở a), trong hộp có thẻ màu nào khác không?
 2. Ở c), xúc xắc có mặt $0$ chấm không?
 3. Ở d) và e), túi có những màu bi nào?
@@ -238,7 +254,7 @@ c) $C$: "số chấm chia hết cho $7$".
 ::hint
 **Kiến thức:** $P=\dfrac{k}{6}$ với $k$ là số kết quả thuận lợi trong sáu kết quả $1$ đến $6$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Ở a), nhớ rằng $1$ không phải số nguyên tố.
 2. Ở b), các số lớn hơn $2$ và nhỏ hơn $6$ là $3$, $4$, $5$.
 3. Ở c), có số nào trong $1$ đến $6$ chia hết cho $7$ không?
@@ -261,8 +277,6 @@ c) Không có số nào từ $1$ đến $6$ chia hết cho $7$, nên không có 
 Do đó $P(C)=\dfrac06=0$.
 
 Vậy $P(A)=\dfrac12$; $P(B)=\dfrac12$; $P(C)=0$.
-
-**Đáp số.** a) $\dfrac12$; b) $\dfrac12$; c) $0$.
 :::
 
 :::exercise Thông hiểu
@@ -271,7 +285,7 @@ Một hộp có $12$ thẻ giống hệt nhau, đánh số từ $1$ đến $12$.
 ::hint
 **Kiến thức:** có $12$ kết quả đồng khả năng; so sánh hai phân số cùng mẫu $12$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê các thẻ chia hết cho $3$: bắt đầu từ $3$, cứ cách $3$ đơn vị.
 2. Liệt kê các số nguyên tố từ $1$ đến $12$ (không có số $1$).
 3. So sánh hai số kết quả thuận lợi.
@@ -289,8 +303,6 @@ Biến cố "thẻ số lớn hơn $12$": các thẻ đều mang số không vư
 So sánh hai biến cố đầu: $\dfrac{4}{12}<\dfrac{5}{12}$, tức là $\dfrac13<\dfrac{5}{12}$.
 
 Vậy xác suất của ba biến cố lần lượt là $\dfrac13$; $\dfrac{5}{12}$; $0$, và biến cố "thẻ số nguyên tố" dễ xảy ra hơn biến cố "thẻ số chia hết cho $3$".
-
-**Đáp số.** $\dfrac13$; $\dfrac{5}{12}$; $0$; biến cố "nguyên tố" dễ xảy ra hơn.
 :::
 
 :::exercise Thông hiểu
@@ -305,7 +317,7 @@ c) ghi số có một chữ số.
 ::hint
 **Kiến thức:** $n=20$; đếm các số thoả mãn từng điều kiện để tìm $k$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê các số thoả mãn mỗi điều kiện.
 2. Lập tỉ số $\dfrac{k}{20}$ và rút gọn.
 
@@ -328,8 +340,6 @@ Do đó
 $$P=\frac{9}{20}.$$
 
 Vậy xác suất để thẻ rút được ghi số nhỏ hơn $6$, ghi số chẵn, ghi số có một chữ số lần lượt là $\dfrac14$, $\dfrac12$, $\dfrac{9}{20}$.
-
-**Đáp số.** a) $\dfrac14$; b) $\dfrac12$; c) $\dfrac{9}{20}$.
 :::
 
 ### Vận dụng
@@ -344,7 +354,7 @@ b) Bình: "Gieo xúc xắc, biến cố $M$: số chấm chia hết cho $2$. Cá
 ::hint
 **Kiến thức:** $P=\dfrac{k}{n}$; $n$ là tổng số kết quả có thể và các kết quả phải có khả năng như nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi câu, tìm xem $n$ đã được đếm đúng chưa.
 2. Tính lại.
 
@@ -362,8 +372,6 @@ Sửa lại: $n=6$, $k=3$ (các kết quả $2$, $4$, $6$). Do đó
 $$P(M)=\frac36=\frac12.$$
 
 Vậy xác suất lấy được bi xanh là $\dfrac16$ và $P(M)=\dfrac12$.
-
-**Đáp số.** a) $\dfrac16$; b) $\dfrac12$.
 :::
 
 :::exercise Vận dụng
@@ -378,7 +386,7 @@ Lấy ngẫu nhiên một viên bi. Tính xác suất lấy được mỗi màu 
 ::hint
 **Kiến thức:** $n$ là tổng số viên bi trong bảng; $k$ là số viên của màu đang xét.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng các số trong bảng để kiểm tra $n=30$.
 2. Tính bốn tỉ số $\dfrac{k}{30}$ và rút gọn.
 3. Cộng bốn xác suất.
@@ -396,8 +404,6 @@ Tổng bốn xác suất là
 $$\frac{6+9+5+10}{30}=\frac{30}{30}=1.$$
 
 Vậy xác suất lấy được bi đỏ, xanh, vàng, trắng lần lượt là $\dfrac15$, $\dfrac{3}{10}$, $\dfrac16$, $\dfrac13$ và tổng bốn xác suất bằng $1$.
-
-**Đáp số.** $\dfrac15$; $\dfrac{3}{10}$; $\dfrac16$; $\dfrac13$; tổng bằng $1$.
 :::
 
 :::exercise Vận dụng
@@ -410,7 +416,7 @@ b) Xác suất không trúng giải là bao nhiêu?
 ::hint
 **Kiến thức:** xác suất $=\dfrac{\text{số ô}}{10}$, nên số ô $=$ xác suất $\cdot10$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đưa $\dfrac15$ về mẫu $10$.
 2. Tính số ô Giải nhất, Giải nhì, Giải ba.
 3. Số ô "Không giải" là phần còn lại của $10$ ô.
@@ -433,8 +439,6 @@ $$\frac{4}{10}=\frac25.$$
 Kiểm tra: $\dfrac{1}{10}+\dfrac{2}{10}+\dfrac{3}{10}+\dfrac{4}{10}=1$.
 
 Vậy cần $1$ ô Giải nhất, $2$ ô Giải nhì, $3$ ô Giải ba, $4$ ô "Không giải"; xác suất không trúng giải là $\dfrac25$.
-
-**Đáp số.** a) Giải nhất $1$ ô, Giải nhì $2$ ô, Giải ba $3$ ô, Không giải $4$ ô. b) $\dfrac25$.
 :::
 
 ### Vận dụng cao
@@ -445,7 +449,7 @@ Một hộp có $3$ thẻ đỏ và một số thẻ xanh, các thẻ giống h�
 ::hint
 **Kiến thức:** rút được thẻ xanh hoặc thẻ đỏ là biến cố chắc chắn, nên hai xác suất cộng lại bằng $1$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính xác suất rút được thẻ đỏ: $1-\dfrac25$.
 2. $3$ thẻ đỏ ứng với phân số đó của tổng số thẻ; từ đó tìm tổng số thẻ.
 3. Lấy tổng số thẻ trừ số thẻ đỏ.
@@ -458,8 +462,6 @@ Như vậy $3$ thẻ đỏ chiếm $\dfrac35$ tổng số thẻ. Cứ mỗi $\df
 Số thẻ xanh là $5-3=2$. Kiểm tra: $\dfrac25$ đúng bằng xác suất rút thẻ xanh.
 
 Vậy hộp có $2$ thẻ xanh.
-
-**Đáp số.** $2$ thẻ xanh.
 :::
 
 :::exercise Vận dụng cao
@@ -472,9 +474,9 @@ A có $6+4-2=8$ thẻ thắng, B có 16. Thêm $16-8=8$ thẻ. Kiểm tra: mỗi
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Làm quen với biến cố](lesson:intro-to-events)
 - [Làm quen với xác suất của biến cố](lesson:intro-to-probability)
 
-Làm [bài kiểm tra ôn chương](review:g7-events-probability), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-events-probability). Bạn cũng có thể chọn mức luyện tập bên dưới.

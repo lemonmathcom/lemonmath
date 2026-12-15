@@ -3,14 +3,12 @@ title: "Đạo hàm"
 slug: dao-ham-lop-11
 grade: 11
 chapter: derivatives
-description: "Ôn Toán lớp 11 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Khi bán thêm một sản phẩm, lợi nhuận có luôn tăng không? Đạo hàm giúp bạn xác định khoảng tăng, khoảng giảm và những điểm cần kiểm tra để tìm lợi nhuận lớn nhất."
+description: "Toán lớp 11 • Đạo hàm. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Khi bán thêm một sản phẩm, lợi nhuận có luôn tăng không? Đạo hàm giúp bạn xác định khoảng tăng, khoảng giảm và những điểm cần kiểm tra để tìm lợi nhuận lớn nhất.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Nhiệt độ của cốc nước sau $t$ phút được mô tả bởi $T(t)=20+60e^{-0{,}1t}$. Đúng vào phút thứ mười, nước đang nguội nhanh đến mức nào?
 
 ## Kiến thức cần nhớ
 
@@ -79,7 +77,7 @@ d) Với $f(x)=x^3$ thì $f'(2)=6$.
 
 **Kiến thức:** định nghĩa đạo hàm; mối liên hệ có đạo hàm và liên tục; ý nghĩa hình học.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhớ hai giới hạn một bên của $|x|$ tại $0$.
 2. Câu d: dùng kết quả $f'(2)=12$ đã tính.
 
@@ -115,7 +113,7 @@ d) $\left(2^x\right)'=2^x$.
 
 **Kiến thức:** bảng đạo hàm và quy tắc hàm hợp.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đối chiếu từng mệnh đề với công thức.
 2. Chú ý các hệ số và thừa số $\ln a$.
 
@@ -145,7 +143,7 @@ b) Sau bao lâu bóng lên đến độ cao lớn nhất, và độ cao đó là
 
 **Kiến thức:** $v=s'$, $a=s''$; tại điểm cao nhất vận tốc bằng $0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $v(t)$ và $a(t)$.
 2. Giải $v(t)=0$ rồi tính $s$.
 
@@ -185,22 +183,48 @@ Khi $x\to2$ giá trị này tiến về $-\dfrac14$. Vậy $f'(2)=-\dfrac14$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Thay thẳng $x=x_0$ vào tỉ số.** **Dòng sai** $\dfrac{x^2-9}{x-3}$ tại $x=3$ cho $\dfrac00=0$, nên $f'(3)=0$. **Vì sao?** $\dfrac00$ chưa xác định, phải rút gọn thừa số $x-3$ trước. **Sửa lại** Tỉ số bằng $x+3$ nên giới hạn là $6$.
+**Thay thẳng $x=x_0$ vào tỉ số.**
+
+**Dễ nhầm.** $\dfrac{x^2-9}{x-3}$ tại $x=3$ cho $\dfrac00=0$, nên $f'(3)=0$.
+
+**Vì sao?** $\dfrac00$ chưa xác định, phải rút gọn thừa số $x-3$ trước.
+
+**Sửa lại.** Tỉ số bằng $x+3$ nên giới hạn là $6$.
 :::
 
 :::warning
-**Đạo hàm của tích bằng tích các đạo hàm.** **Dòng sai** $(x\cdot x^2)'=1\cdot2x=2x$. **Vì sao?** Quy tắc tích có hai số hạng $u'v+uv'$. **Sửa lại** $(x^3)'=3x^2$, và $1\cdot x^2+x\cdot2x=3x^2$.
+**Đạo hàm của tích bằng tích các đạo hàm.**
+
+**Dễ nhầm.** $(x\cdot x^2)'=1\cdot2x=2x$.
+
+**Vì sao?** Quy tắc tích có hai số hạng $u'v+uv'$.
+
+**Sửa lại.** $(x^3)'=3x^2$, và $1\cdot x^2+x\cdot2x=3x^2$.
 :::
 
 :::warning
-**Nhầm đạo hàm cấp hai với bình phương đạo hàm.** **Dòng sai** $(e^{2x})''=\left((e^{2x})'\right)^2=4e^{4x}$. **Vì sao?** $y''$ là đạo hàm của $y'$, không phải bình phương của $y'$. **Sửa lại** $(e^{2x})''=\left(2e^{2x}\right)'=4e^{2x}$.
+**Nhầm đạo hàm cấp hai với bình phương đạo hàm.**
+
+**Dễ nhầm.** $(e^{2x})''=\left((e^{2x})'\right)^2=4e^{4x}$.
+
+**Vì sao?** $y''$ là đạo hàm của $y'$, không phải bình phương của $y'$.
+
+**Sửa lại.** $(e^{2x})''=\left(2e^{2x}\right)'=4e^{2x}$.
 :::
 
 :::warning
-**Cho rằng liên tục thì có đạo hàm.** **Dòng sai** $y=|x|$ liên tục tại $0$ nên có đạo hàm tại $0$. **Vì sao?** Chiều ngược lại của định lí không đúng; hai giới hạn một bên là $1$ và $-1$. **Sửa lại** $|x|$ liên tục nhưng không có đạo hàm tại $0$.
+**Cho rằng liên tục thì có đạo hàm.**
+
+**Dễ nhầm.** $y=|x|$ liên tục tại $0$ nên có đạo hàm tại $0$.
+
+**Vì sao?** Chiều ngược lại của định lí không đúng; hai giới hạn một bên là $1$ và $-1$.
+
+**Sửa lại.** $|x|$ liên tục nhưng không có đạo hàm tại $0$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** So sánh dấu của đạo hàm với hướng đi của tiếp tuyến. Một tiếp tuyến dốc xuống khi nhìn từ trái sang phải có hệ số góc mang dấu gì?
 
 ### Nhận biết
 
@@ -218,7 +242,7 @@ d) $y=\pi$.
 ::hint
 **Kiến thức:** bảng đạo hàm, $(u\pm v)'=u'\pm v'$, $(ku)'=ku'$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lấy đạo hàm từng số hạng.
 2. Cộng lại, chú ý hằng số có đạo hàm bằng $0$.
 
@@ -254,7 +278,7 @@ d) $y=x^2e^x$.
 ::hint
 **Kiến thức:** $y''=(y')'$; các quy tắc tích, thương, hàm hợp.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $y'$ trước.
 2. Lấy đạo hàm của $y'$, dùng lại quy tắc nếu cần.
 
@@ -296,7 +320,7 @@ d) $f(x)=\sqrt x$ tại $x_0=4$.
 ::hint
 **Kiến thức:** $f'(x_0)=\displaystyle\lim_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập tỉ số rồi phân tích tử thành nhân tử chứa $x-x_0$ (câu d: nhân với biểu thức liên hợp).
 2. Rút gọn rồi cho $x\to x_0$.
 
@@ -320,8 +344,6 @@ $$\frac{f(x)-f(4)}{x-4}=\frac{\sqrt x-2}{x-4}=\frac{\sqrt x-2}{(\sqrt x-2)(\sqrt
 Khi $x\to4$ thì $\dfrac{1}{\sqrt x+2}\to\dfrac14$. Vậy $f'(4)=\dfrac14$.
 
 Vậy $f'(1)=3$, $f'(2)=12$, $f'(-1)=-1$, $f'(4)=\dfrac14$.
-
-**Đáp số.** a) $3$; b) $12$; c) $-1$; d) $\dfrac14$.
 :::
 
 :::exercise Thông hiểu
@@ -336,7 +358,7 @@ c) $y=\dfrac1x$ tại điểm có hoành độ $\dfrac12$.
 ::hint
 **Kiến thức:** $y=f'(x_0)(x-x_0)+f(x_0)$; $(x^2)'=2x$, $(x^3)'=3x^2$, $\left(\dfrac1x\right)'=-\dfrac1{x^2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $f(x_0)$ và $f'(x_0)$.
 2. Thay vào công thức rồi rút gọn.
 
@@ -354,8 +376,6 @@ c) Với $f(x)=\dfrac1x$ ta có $f'(x)=-\dfrac{1}{x^2}$. Tại $x_0=\dfrac12$: $
 $$y=-4\left(x-\frac12\right)+2=-4x+4.$$
 
 Vậy các tiếp tuyến lần lượt là $y=-2x-1$, $y=12x-16$ và $y=-4x+4$.
-
-**Đáp số.** a) $y=-2x-1$; b) $y=12x-16$; c) $y=-4x+4$.
 :::
 
 :::exercise Thông hiểu
@@ -368,7 +388,7 @@ b) Tìm thời điểm gia tốc bằng $0$ và vận tốc lúc đó.
 ::hint
 **Kiến thức:** $v=s'$, $a=s''$; nhanh dần khi $v$ và $a$ cùng dấu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $v(t)$ và $a(t)$.
 2. Thay giá trị rồi xét dấu.
 
@@ -397,7 +417,7 @@ b) Dùng $s'(t)=10t$, sau bao nhiêu giây vật đạt vận tốc $40$ m/s?
 ::hint
 **Kiến thức:** $v(t_0)=s'(t_0)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Rút gọn $\dfrac{5t^2-45}{t-3}$.
 2. b) Giải $10t=40$.
 
@@ -411,8 +431,6 @@ Khi $t\to3$ thì $5(t+3)\to30$. Vậy $v(3)=30$ m/s.
 b) Vận tốc tại thời điểm $t$ là $v(t)=s'(t)=10t$. Cho $v(t)=40$ ta được $10t=40$, suy ra $t=4$ (giây), thoả mãn $t>0$.
 
 Vậy vận tốc tức thời tại $t=3$ giây là $30$ m/s, và vật đạt vận tốc $40$ m/s sau $4$ giây.
-
-**Đáp số.** a) $30$ m/s; b) $4$ giây.
 :::
 
 :::exercise Vận dụng
@@ -421,11 +439,14 @@ Giả sử nhiệt độ của một cốc nước sau $t$ phút là $T(t)=20+60
 ::hint
 **Kiến thức:** $\left(e^{kt}\right)'=ke^{kt}$, $e^{-1}=\dfrac1e\approx0{,}3679$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $T'(t)$ bằng quy tắc hàm hợp.
 2. Thay $t=10$.
 
 ::solution
+
+Câu hỏi nhắm tới một thời điểm cụ thể. Đạo hàm cho biết cả chiều thay đổi lẫn mức thay đổi tức thời của nhiệt độ.
+
 Nhiệt độ là $T(t)=20+60e^{-0{,}1t}$ ($^\circ$C) với $t$ là số phút ($t\ge0$). Tốc độ thay đổi nhiệt độ là $T'(t)$.
 
 Áp dụng quy tắc hàm hợp:
@@ -451,7 +472,7 @@ b) $y=\log_2x$.
 ::hint
 **Kiến thức:** $(e^u)'=u'e^u$ và $(\ln x)'=\dfrac1x$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết lại hàm theo $e$ hoặc $\ln$.
 2. Đạo hàm, nhớ $\ln a$ là hằng số.
 
@@ -475,7 +496,7 @@ Cho $f(x)=(x-1)(x-2)(x-3)$. Tính $f'(1)+f'(2)+f'(3)$.
 ::hint
 **Kiến thức:** quy tắc tích cho ba thừa số: $(uvw)'=u'vw+uv'w+uvw'$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $f'(x)$ bằng quy tắc tích.
 2. Thay $x=1,2,3$: hai trong ba số hạng triệt tiêu.
 
@@ -495,8 +516,6 @@ $$f'(3)=(3-1)(3-2)=2\cdot1=2.$$
 Do đó $f'(1)+f'(2)+f'(3)=2-1+2=3$.
 
 Vậy $f'(1)+f'(2)+f'(3)=3$.
-
-**Đáp số.** $3$.
 :::
 
 :::exercise Vận dụng cao
@@ -509,10 +528,10 @@ $P=-2x^2+120x-700$, $P'=120-4x$. Dấu đổi dương sang âm tại 30, nên $P
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Đạo hàm](lesson:derivative-definition)
 - [Các quy tắc tính đạo hàm](lesson:differentiation-rules)
 - [Đạo hàm cấp hai](lesson:second-derivative)
 
-Làm [bài kiểm tra ôn chương](review:derivatives), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:derivatives). Bạn cũng có thể chọn mức luyện tập bên dưới.

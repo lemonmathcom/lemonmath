@@ -92,7 +92,7 @@ So $x=30$ and the three angles are $\angle A=30^\circ$, $\angle B=50^\circ$, $\a
 ### Problem 2. Congruent triangles. The first congruence condition (SSS)
 
 :::example
-A flying kite $ABCD$ has $AB=AD=40$ cm and $CB=CD=65$ cm. Prove that $\angle ABC=\angle ADC$ and that the spar $AC$ is the bisector of the angle $BAD$.
+The frame of a kite is a convex quadrilateral $ABCD$ with $AB=AD=40$ cm and $CB=CD=65$ cm. Prove that $\angle ABC=\angle ADC$ and that the spar $AC$ is the bisector of the angle $BAD$.
 
 **What you need:** SSS; a bisector splits an angle into two equal angles.
 

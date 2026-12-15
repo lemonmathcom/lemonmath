@@ -3,14 +3,12 @@ title: "Quan hệ giữa các yếu tố trong tam giác và các đường đ�
 slug: quan-he-giua-cac-yeu-to-trong-tam-giac-va-cac-duong-dong-quy-lop-7
 grade: 7
 chapter: g7-triangle-relations
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Ba đường trung tuyến gặp nhau tại một điểm đặc biệt. Bạn có thể khai thác điểm đó để tìm những độ dài chưa biết."
+description: "Toán lớp 7 • Quan hệ giữa các yếu tố trong tam giác và các đường đồng quy. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Ba đường trung tuyến gặp nhau tại một điểm đặc biệt. Bạn có thể khai thác điểm đó để tìm những độ dài chưa biết.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Minh muốn uốn hết $24$ cm dây thép thành một tam giác sao cho độ dài mỗi cạnh là một số nguyên tính theo xăng-ti-mét. Cạnh dài nhất có thể dài đến đâu?
 
 ## Kiến thức cần nhớ
 
@@ -65,7 +63,7 @@ Giả sử ba bạn Lan, Mai, Hà đứng ở ba điểm $L$, $M$, $H$ trên sâ
 
 **Kiến thức:** khoảng cách giữa hai bạn là độ dài cạnh nối hai đỉnh; cạnh đối diện với góc lớn nhất là cạnh lớn nhất.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm góc lớn nhất và góc nhỏ nhất trong ba góc.
 2. Cạnh đối diện với $\widehat{M}$ là $LH$, với $\widehat{L}$ là $MH$.
 3. Cạnh nào nối hai bạn nào?
@@ -88,19 +86,19 @@ Bạn Minh có một sợi dây thép dài $24$ cm và muốn uốn thành một
 
 **Kiến thức:** cạnh lớn nhất nhỏ hơn tổng hai cạnh còn lại.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi cạnh lớn nhất là $c$; hai cạnh còn lại có tổng $24-c$.
 2. Viết bất đẳng thức tam giác cho $c$ và tìm $c$ lớn nhất, rồi thử lại.
 
 **Lời giải**
+
+Hãy tìm giới hạn của cạnh dài nhất trước. Sau đó, thử chọn hai cạnh còn lại để chắc chắn giới hạn nguyên vừa tìm có thể đạt được.
 
 Gọi cạnh lớn nhất là $c$ (cm). Hai cạnh còn lại có tổng là $24-c$. Theo bất đẳng thức tam giác, ta có $c<24-c$, suy ra $c<12$. Vì $c$ nguyên nên $c\le 11$.
 
 Với $c=11$, ta chọn ba cạnh $11$; $11$; $2$: số lớn nhất $11$ và $11+2=13>11$ nên thoả mãn.
 
 Vậy cạnh dài nhất dài nhiều nhất là $11$ cm. (Nhận xét: cạnh lớn nhất luôn nhỏ hơn nửa chu vi.)
-
-**Đáp số.** $11$ cm.
 :::
 
 ### Dạng 3. Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác
@@ -116,7 +114,7 @@ c) Tính $\widehat{BIC}$.
 
 **Kiến thức:** tổng ba góc của tam giác bằng $180^\circ$; phân giác chia đôi góc.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm $\widehat A$ từ tổng ba góc.
 2. Chia đôi $\widehat B$ và $\widehat C$.
 3. Dùng tổng ba góc của tam giác $IBC$.
@@ -136,8 +134,6 @@ c) Xét tam giác $BIC$, tổng ba góc bằng $180^\circ$ nên
 $$\widehat{BIC}=180^\circ-\widehat{IBC}-\widehat{ICB}=180^\circ-32^\circ-28^\circ=120^\circ.$$
 
 Vậy $\widehat A=60^\circ$; $\widehat{IBC}=32^\circ$, $\widehat{ICB}=28^\circ$; $\widehat{BIC}=120^\circ$.
-
-**Đáp số.** a) $60^\circ$; b) $32^\circ$ và $28^\circ$; c) $120^\circ$.
 :::
 
 ### Dạng 4. Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác
@@ -147,7 +143,7 @@ Cho tam giác $ABC$ cân tại $A$, $M$ là trung điểm của $BC$. Chứng mi
 
 **Kiến thức:** trong tam giác cân tại $A$, $AM$ là đường trung trực của $BC$ và là đường cao kẻ từ $A$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chứng minh $AM$ là đường cao kẻ từ $A$.
 2. Dùng việc ba đường cao đồng quy tại $H$.
 
@@ -165,22 +161,48 @@ Vậy trực tâm $H$ nằm trên $AM$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Ghép nhầm cạnh với góc.** **Dòng sai** góc $\widehat{A}$ lớn nhất nên cạnh $AB$ lớn nhất. **Vì sao?** $AB$ không đối diện với đỉnh $A$, nó chỉ đi qua $A$. **Sửa lại** Cạnh đối diện với $\widehat{A}$ là $BC$, nên $BC$ lớn nhất.
+**Ghép nhầm cạnh với góc.**
+
+**Dễ nhầm.** Góc $\widehat{A}$ lớn nhất nên cạnh $AB$ lớn nhất.
+
+**Vì sao?** $AB$ không đối diện với đỉnh $A$, nó chỉ đi qua $A$.
+
+**Sửa lại.** Cạnh đối diện với $\widehat{A}$ là $BC$, nên $BC$ lớn nhất.
 :::
 
 :::warning
-**Chỉ kiểm tra hai cạnh nhỏ, bỏ qua cạnh lớn nhất.** **Dòng sai** với $3$; $4$; $8$, tính $3+8>4$ và $4+8>3$ rồi kết luận có tam giác. **Vì sao?** Hai bất đẳng thức này luôn đúng khi có một số lớn, phải so sánh cạnh lớn nhất. **Sửa lại** $3+4=7<8$ nên không có tam giác.
+**Chỉ kiểm tra hai cạnh nhỏ, bỏ qua cạnh lớn nhất.**
+
+**Dễ nhầm.** Với $3$; $4$; $8$, tính $3+8>4$ và $4+8>3$ rồi kết luận có tam giác.
+
+**Vì sao?** Hai bất đẳng thức này luôn đúng khi có một số lớn, phải so sánh cạnh lớn nhất.
+
+**Sửa lại.** $3+4=7<8$ nên không có tam giác.
 :::
 
 :::warning
-**Nhầm tỉ lệ $\dfrac13$ và $\dfrac23$.** **Dòng sai** $G$ là trọng tâm, $AM=18$ cm nên $AG=\dfrac13\cdot18=6$ cm. **Vì sao?** $AG$ là đoạn dài hơn, tính từ đỉnh đến $G$. **Sửa lại** $AG=\dfrac23\cdot18=12$ cm và $GM=6$ cm.
+**Nhầm tỉ lệ $\dfrac13$ và $\dfrac23$.**
+
+**Dễ nhầm.** $G$ là trọng tâm, $AM=18$ cm nên $AG=\dfrac13\cdot18=6$ cm.
+
+**Vì sao?** $AG$ là đoạn dài hơn, tính từ đỉnh đến $G$.
+
+**Sửa lại.** $AG=\dfrac23\cdot18=12$ cm và $GM=6$ cm.
 :::
 
 :::warning
-**Nhầm đường trung trực với đường cao.** **Dòng sai** "đường cao kẻ từ $A$ luôn đi qua trung điểm của $BC$". **Vì sao?** Đường cao chỉ cần vuông góc với $BC$, nó đi qua trung điểm của $BC$ khi tam giác cân tại $A$. **Sửa lại** Đường trung trực đi qua trung điểm và vuông góc, đường cao đi qua đỉnh và vuông góc.
+**Nhầm đường trung trực với đường cao.**
+
+**Dễ nhầm.** "đường cao kẻ từ $A$ luôn đi qua trung điểm của $BC$".
+
+**Vì sao?** Đường cao chỉ cần vuông góc với $BC$, nó đi qua trung điểm của $BC$ khi tam giác cân tại $A$.
+
+**Sửa lại.** Đường trung trực đi qua trung điểm và vuông góc, đường cao đi qua đỉnh và vuông góc.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Vẽ một tam giác tù rồi dựng các đường cao. Hãy kéo dài cạnh khi cần và quan sát xem trực tâm nằm ở đâu.
 
 ### Nhận biết
 
@@ -196,14 +218,14 @@ c) $5$; $6$; $12$.
 ::hint
 **Kiến thức:** ba độ dài $a\le b\le c$ là ba cạnh của một tam giác khi $c<a+b$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm số lớn nhất trong ba số.
 2. So sánh với tổng hai số còn lại.
 
 ::solution
 a) Ta có $6+8=14>10$, nên có tam giác.
 
-b) Ta có $4+9=13$, không nhỏ hơn $13$, nên không có tam giác.
+b) Vì $4+9=13$, hai cạnh ngắn ghép thẳng hàng mới vừa bằng cạnh dài nhất. Tổng độ dài hai cạnh ngắn phải lớn hơn độ dài cạnh còn lại mới tạo được tam giác. Vì vậy, ba đoạn này không tạo thành tam giác.
 
 c) Ta có $5+6=11<12$, nên không có tam giác.
 
@@ -222,7 +244,7 @@ b) Điểm $N$ có $NA=NB=9$ cm. Điểm $N$ nằm trên đường nào?
 ::hint
 **Kiến thức:** điểm thuộc đường trung trực của đoạn thẳng thì cách đều hai mút, và ngược lại.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Dùng tính chất thuận.
 2. b) Dùng tính chất đảo.
 
@@ -232,8 +254,6 @@ a) Vì $M$ thuộc đường trung trực của $AB$ nên $MB=MA=7$ cm.
 b) Vì $NA=NB$ nên $N$ thuộc đường trung trực của $AB$.
 
 Vậy a) $MB=7$ cm; b) $N$ nằm trên đường trung trực của $AB$.
-
-**Đáp số.** a) $7$ cm; b) đường trung trực của $AB$.
 :::
 
 ### Thông hiểu
@@ -248,7 +268,7 @@ b) Tính $AG$ và $GM$.
 ::hint
 **Kiến thức:** $AG=\dfrac23AM$ và $GM=\dfrac13AM$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết tỉ số theo tính chất ba đường trung tuyến.
 2. Nhân $15$ với $\dfrac23$, rồi với $\dfrac13$.
 
@@ -266,8 +286,6 @@ $$GM=AM-AG=15-10=5\ (\text{cm}),$$
 cũng bằng $\dfrac13\cdot15=5$ (cm).
 
 Vậy $\dfrac{AG}{AM}=\dfrac23$, $AG=10$ cm và $GM=5$ cm.
-
-**Đáp số.** a) $\dfrac23$; b) $AG=10$ cm, $GM=5$ cm.
 :::
 
 :::exercise Thông hiểu
@@ -276,7 +294,7 @@ Tam giác $ABC$ vuông tại $C$. Trực tâm của tam giác $ABC$ là điểm 
 ::hint
 **Kiến thức:** đường cao kẻ từ một đỉnh vuông góc với cạnh đối diện.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm đường cao kẻ từ $A$ và từ $B$.
 2. Tìm giao điểm của chúng.
 
@@ -294,7 +312,7 @@ Cho tam giác $ABC$ có $\widehat{B}>90^\circ$. Chứng minh $AC$ là cạnh l�
 ::hint
 **Kiến thức:** tổng ba góc bằng $180^\circ$; cạnh đối diện với góc lớn hơn thì lớn hơn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Từ $\widehat{B}>90^\circ$, suy ra $\widehat{A}+\widehat{C}<90^\circ$.
 2. Từ đó so sánh $\widehat{A}$, $\widehat{C}$ với $\widehat{B}$.
 3. Cạnh đối diện với $\widehat{B}$ là $AC$.
@@ -321,7 +339,7 @@ b) Tìm điểm để đặt một ngón tay đỡ tấm bìa tam giác cho nằ
 ::hint
 **Kiến thức:** ba phân giác cắt nhau tại điểm cách đều ba cạnh; ba trung tuyến cắt nhau tại trọng tâm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Việc nào cần "cách đều ba cạnh"?
 2. Việc nào cần trọng tâm?
 
@@ -345,7 +363,7 @@ Một mảnh đĩa gốm cổ bị vỡ, trên mép còn lại ba điểm $A$, $
 ::hint
 **Kiến thức:** tâm đường tròn cách đều mọi điểm trên đường tròn; ba đường trung trực của tam giác $ABC$ đồng quy.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Vẽ đường trung trực của $AB$ và của $BC$.
 2. Giải thích vì sao giao điểm cách đều $A$, $B$, $C$.
 
@@ -365,7 +383,7 @@ Cho điểm $M$ nằm trong tam giác $ABC$. Chứng minh rằng $MB+MC<AB+AC$.
 ::hint
 **Kiến thức:** bất đẳng thức tam giác áp dụng hai lần.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Kéo dài $BM$ cắt $AC$ tại $D$.
 2. Dùng tam giác $MDC$ rồi tam giác $ABD$.
 
@@ -385,8 +403,6 @@ $$BD+DC<BA+AD+DC=BA+AC.\qquad(2)$$
 Từ $(1)$ và $(2)$ suy ra $MB+MC<AB+AC$.
 
 Vậy $MB+MC<AB+AC$ (điều phải chứng minh).
-
-**Đáp số.** Đã chứng minh.
 :::
 
 ### Vận dụng cao
@@ -401,7 +417,7 @@ b) Một người nói có thể nối $A$ với một điểm $B$ nào đó tr�
 ::hint
 **Kiến thức:** đường vuông góc là đường ngắn nhất trong các đường nối $A$ với các điểm của $d$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Ở a), ống ngắn nhất chính là đường vuông góc.
 2. Ở b), nếu $B\ne H$ thì $AB$ là đường xiên; so sánh $AB$ với $AH$.
 
@@ -425,11 +441,11 @@ Ta có $AG=2GM=6$, $BG=2GN=8$. Tam giác AGB vuông nên $AB=\sqrt{36+64}=10$. C
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Quan hệ giữa góc và cạnh đối diện trong một tam giác. Quan hệ giữa đường vuông góc và đường xiên](lesson:angles-and-opposite-sides)
 - [Quan hệ giữa ba cạnh của một tam giác](lesson:triangle-inequality)
 - [Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác](lesson:medians-angle-bisectors)
 - [Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác](lesson:perpendicular-bisectors-altitudes)
 
-Làm [bài kiểm tra ôn chương](review:g7-triangle-relations), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-triangle-relations). Bạn cũng có thể chọn mức luyện tập bên dưới.

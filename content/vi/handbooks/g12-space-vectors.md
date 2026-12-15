@@ -3,14 +3,12 @@ title: "Vectơ và hệ trục toạ độ trong không gian"
 slug: vecto-va-he-truc-toa-do-trong-khong-gian-lop-12
 grade: 12
 chapter: vectors-space
-description: "Ôn Toán lớp 12 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Nếu bạn di chuyển theo ba hướng khác nhau, làm sao tính khoảng cách từ điểm xuất phát tới điểm dừng? Cộng các vectơ dịch chuyển theo từng tọa độ rồi tính độ dài vectơ tổng."
+description: "Toán lớp 12 • Vectơ và hệ trục toạ độ trong không gian. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Nếu bạn di chuyển theo ba hướng khác nhau, làm sao tính khoảng cách từ điểm xuất phát tới điểm dừng? Cộng các vectơ dịch chuyển theo từng tọa độ rồi tính độ dài vectơ tổng.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Một người kéo xe trượt bằng lực $\vec{F}=(10;5;-2)$ N. Xe dịch chuyển theo vectơ $\vec{d}=(3;4;0)$ m. Làm thế nào để tính góc giữa hướng kéo và hướng xe đi?
 
 ## Kiến thức cần nhớ
 
@@ -76,7 +74,7 @@ Cho tứ diện đều $ABCD$ cạnh $2$ (mọi cạnh bằng $2$, mọi mặt l
 
 **Kiến thức:** góc của tam giác đều bằng $60^\circ$; $\overrightarrow{CD}=\overrightarrow{AD}-\overrightarrow{AC}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\overrightarrow{AB}\cdot\overrightarrow{AC}$ và $\overrightarrow{AB}\cdot\overrightarrow{AD}$.
 2. Tính $\overrightarrow{AB}\cdot\overrightarrow{CD}$ bằng cách thay $\overrightarrow{CD}$.
 
@@ -96,7 +94,7 @@ Cho $A(1; -2; 3)$ và $M(2; 0; 1)$. Tìm điểm $N$ sao cho $M$ là trung đi�
 
 **Kiến thức:** $M$ là trung điểm $AN$ $\iff$ $x_M=\dfrac{x_A+x_N}{2}$ (và tương tự), tức $x_N=2x_M-x_A$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhân đôi toạ độ của $M$.
 2. Trừ đi toạ độ của $A$.
 
@@ -107,8 +105,6 @@ $$N(2\cdot2-1;\ 2\cdot0+2;\ 2\cdot1-3)=N(3; 2; -1).$$
 **Kiểm tra.** Trung điểm của $A(1; -2; 3)$ và $N(3; 2; -1)$ là $(2; 0; 1)=M$.
 
 Vậy $N(3; 2; -1)$.
-
-**Đáp số.** $N(3; 2; -1)$.
 :::
 
 ### Dạng 3. Biểu thức toạ độ của các phép toán vectơ
@@ -118,7 +114,7 @@ Tìm $x$, $y$ để hai vectơ $\vec{a}=(1; x; 3)$ và $\vec{b}=(-2; 4; y)$ cùn
 
 **Kiến thức:** $\vec{b}$ cùng phương $\vec{a}$ $\iff$ $\vec{b}=k\vec{a}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm $k$ từ hoành độ: $-2=k\cdot1$.
 2. Dùng $k$ cho hai toạ độ còn lại.
 
@@ -136,8 +132,6 @@ Thay $k=-2$ vào $y=3k$, ta được $y=3\cdot(-2)=-6$.
 Kiểm tra: với $x=-2$, $y=-6$ thì $\vec{a}=(1; -2; 3)$, $\vec{b}=(-2; 4; -6)=-2\vec{a}$.
 
 Vậy $x=-2$ và $y=-6$.
-
-**Đáp số.** $x=-2$, $y=-6$.
 :::
 
 ### Dạng 4. Nhận ra vectơ bằng nhau trong hình hộp
@@ -161,11 +155,23 @@ Vậy có $3$ vectơ khác bằng $\overrightarrow{AA'}$ và $4$ vectơ đối c
 ## Những lỗi dễ mắc
 
 :::warning
-**Hình chiếu sai toạ độ.** **Dòng sai** hình chiếu của $M(2; -3; 5)$ lên $(Oxy)$ là $(0; 0; 5)$. **Vì sao?** Đó là hình chiếu lên trục $Oz$. **Sửa lại** Lên $(Oxy)$ thì giữ $x$, $y$ và cho $z=0$: $(2; -3; 0)$.
+**Hình chiếu sai toạ độ.**
+
+**Dễ nhầm.** Hình chiếu của $M(2; -3; 5)$ lên $(Oxy)$ là $(0; 0; 5)$.
+
+**Vì sao?** Đó là hình chiếu lên trục $Oz$.
+
+**Sửa lại.** Lên $(Oxy)$ thì giữ $x$, $y$ và cho $z=0$: $(2; -3; 0)$.
 :::
 
 :::warning
-**Coi tích vô hướng là vectơ.** **Dòng sai** $(1; 2; 2)\cdot(2; -1; 2)=(2; -2; 4)$. **Vì sao?** Tích vô hướng là một số. **Sửa lại** $2-2+4=4$.
+**Coi tích vô hướng là vectơ.**
+
+**Dễ nhầm.** $(1; 2; 2)\cdot(2; -1; 2)=(2; -2; 4)$.
+
+**Vì sao?** Tích vô hướng là một số.
+
+**Sửa lại.** $2-2+4=4$.
 :::
 
 :::warning
@@ -178,6 +184,8 @@ Vậy có $3$ vectơ khác bằng $\overrightarrow{AA'}$ và $4$ vectơ đối c
 
 ## Tự luyện theo bốn mức
 
+**Tự kiểm tra.** Tính xong tọa độ một vectơ, hãy cộng từng thành phần vào tọa độ điểm đầu. Bạn có tìm lại đúng điểm cuối không?
+
 ### Nhận biết
 
 :::exercise Nhận biết
@@ -188,7 +196,7 @@ b) Tìm toạ độ của vectơ $\vec{a}=-\vec{i}+4\vec{k}$.
 ::hint
 **Kiến thức:** $\overrightarrow{OM}=x\vec{i}+y\vec{j}+z\vec{k}\iff M(x; y; z)$; thành phần vắng mặt có hệ số $0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đọc lần lượt hệ số của $\vec{i}$, $\vec{j}$, $\vec{k}$.
 2. b) Hệ số của $\vec{j}$ bằng $0$.
 
@@ -204,8 +212,6 @@ b) Ta có $\vec{a}=-\vec{i}+4\vec{k}=-1\cdot\vec{i}+0\cdot\vec{j}+4\vec{k}$ (h�
 Suy ra $\vec{a}=(-1; 0; 4)$.
 
 Vậy $M(2; -3; 1)$ và $\vec{a}=(-1; 0; 4)$.
-
-**Đáp số.** a) $M(2; -3; 1)$; b) $\vec{a}=(-1; 0; 4)$.
 :::
 
 :::exercise Nhận biết
@@ -216,7 +222,7 @@ a) $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD'}$; b) $\overrigh
 ::hint
 **Kiến thức:** quy tắc ba điểm; quy tắc hình hộp; các cạnh song song cùng chiều cho vectơ bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Các vectơ đã nối đuôi nhau.
 2. b) Đổi $\overrightarrow{A'D'}=\overrightarrow{AD}$ và $\overrightarrow{CC'}=\overrightarrow{AA'}$.
 
@@ -238,7 +244,7 @@ Cho $\vec{u}=(2; -1; 3)$ và $\vec{v}=(-1; 4; 0)$. Tìm $\vec{u}+\vec{v}$, $3\ve
 ::hint
 **Kiến thức:** cộng, trừ, nhân với một số từng toạ độ; $\vec{u}\cdot\vec{v}=x_1x_2+y_1y_2+z_1z_2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $3\vec{u}$ và $2\vec{v}$ trước.
 2. Nhân các toạ độ cùng vị trí rồi cộng.
 
@@ -255,8 +261,6 @@ Tích vô hướng:
 $$\vec{u}\cdot\vec{v}=2\cdot(-1)+(-1)\cdot4+3\cdot0=-2-4+0=-6.$$
 
 Vậy $\vec{u}+\vec{v}=(1; 3; 3)$, $3\vec{u}-2\vec{v}=(8; -11; 9)$ và $\vec{u}\cdot\vec{v}=-6$.
-
-**Đáp số.** $(1; 3; 3)$; $(8; -11; 9)$; $-6$.
 :::
 
 :::exercise Thông hiểu
@@ -265,7 +269,7 @@ Tính góc giữa hai vectơ $\vec{a}=(1; 1; 0)$ và $\vec{b}=(0; 1; 1)$.
 ::hint
 **Kiến thức:** $\cos(\vec{a}, \vec{b})=\dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\vec{a}\cdot\vec{b}$, $|\vec{a}|$, $|\vec{b}|$.
 2. Tìm góc có cosin bằng kết quả.
 
@@ -282,8 +286,6 @@ $$\cos(\vec{a}, \vec{b})=\frac{1}{\sqrt2\cdot\sqrt2}=\frac12.$$
 Vì góc giữa hai vectơ thuộc đoạn $[0^\circ; 180^\circ]$ và $\cos60^\circ=\dfrac12$ nên $(\vec{a}, \vec{b})=60^\circ$.
 
 Vậy góc giữa hai vectơ $\vec{a}$ và $\vec{b}$ bằng $60^\circ$.
-
-**Đáp số.** $60^\circ$.
 :::
 
 :::exercise Thông hiểu
@@ -292,7 +294,7 @@ Trong ba vectơ $\vec{u}=(1; 2; -1)$, $\vec{v}=(3; -1; 1)$, $\vec{w}=(1; 1; 3)$,
 ::hint
 **Kiến thức:** $\vec{a}\perp\vec{b}\iff\vec{a}\cdot\vec{b}=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính ba tích vô hướng $\vec{u}\cdot\vec{v}$, $\vec{u}\cdot\vec{w}$, $\vec{v}\cdot\vec{w}$.
 2. Chọn những tích bằng $0$.
 
@@ -318,15 +320,13 @@ Một trạm điều khiển đặt tại gốc $O$ của hệ toạ độ $Oxyz
 ::hint
 **Kiến thức:** $OP=\sqrt{x^2+y^2+z^2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Bình phương ba toạ độ và cộng lại.
 2. Khai căn rồi làm tròn.
 
 ::solution
 $$OP=\sqrt{120^2+(-50)^2+60^2}=\sqrt{14400+2500+3600}=\sqrt{20500}\approx143{,}18.$$
 Vậy flycam cách trạm khoảng $143$ m.
-
-**Đáp số.** $143$.
 :::
 
 :::exercise Vận dụng
@@ -343,7 +343,7 @@ d) Khoảng cách từ $M$ đến trục $Ox$ bằng $4$.
 ::hint
 **Kiến thức:** khoảng cách đến $(Oyz)$ là $|x|$; khoảng cách đến trục $Ox$ là $\sqrt{y^2+z^2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết hình chiếu lên $(Oxy)$.
 2. Tính $OM$ từ ba toạ độ.
 3. Xác định đúng toạ độ nào dùng cho mỗi khoảng cách.
@@ -373,11 +373,14 @@ Một người kéo một chiếc xe trượt bằng lực $\vec{F}=(10; 5; -2)$
 ::hint
 **Kiến thức:** $\cos(\vec{F}, \vec{d})=\dfrac{\vec{F}\cdot\vec{d}}{|\vec{F}||\vec{d}|}$; trong vật lí, $\vec{F}\cdot\vec{d}$ là công của lực (đơn vị: J).
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\vec{F}\cdot\vec{d}$.
 2. Tính $|\vec{F}|$, $|\vec{d}|$ rồi cosin của góc.
 
 ::solution
+
+Hãy hình dung hai vectơ có cùng điểm đầu. Ta đã biết các tọa độ, nên có thể tìm cosin của góc giữa chúng bằng tích vô hướng.
+
 Góc $\varphi$ giữa lực kéo $\vec{F}$ và hướng dịch chuyển $\vec{d}$ chính là góc giữa hai vectơ $\vec{F}$ và $\vec{d}$, được tính bởi $\cos\varphi=\dfrac{\vec{F}\cdot\vec{d}}{|\vec{F}|\cdot|\vec{d}|}$.
 
 Với $\vec{F}=(10; 5; -2)$ và $\vec{d}=(3; 4; 0)$, ta có
@@ -390,8 +393,6 @@ $$\cos\varphi=\frac{50}{5\sqrt{129}}=\frac{10}{\sqrt{129}}\approx0{,}880.$$
 Suy ra $\varphi\approx28{,}3^\circ$, làm tròn đến hàng đơn vị là $28^\circ$. (Công của lực là $\vec{F}\cdot\vec{d}=50$ J.)
 
 Vậy góc giữa lực kéo và hướng dịch chuyển xấp xỉ $28^\circ$.
-
-**Đáp số.** $28$.
 :::
 
 ### Vận dụng cao
@@ -404,7 +405,7 @@ b) Cho tứ diện $ABCD$ có $AB\perp CD$ và $AC\perp BD$. Chứng minh rằng
 ::hint
 **Kiến thức:** chèn điểm $A$: $\overrightarrow{CD}=\overrightarrow{AD}-\overrightarrow{AC}$; tính phân phối của tích vô hướng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đặt $\vec{b}=\overrightarrow{AB}$, $\vec{c}=\overrightarrow{AC}$, $\vec{d}=\overrightarrow{AD}$ và viết mọi vectơ qua chúng.
 2. Khai triển, các số hạng triệt tiêu từng cặp.
 3. b) Hai tích đầu bằng $0$.
@@ -429,10 +430,10 @@ Các vectơ lần lượt là $(2,1,-1),(-1,3,1),(-2,2,-2)$. Suy ra $\vec{OP}=(2
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Vectơ và các phép toán trong không gian](lesson:vectors-in-space)
 - [Hệ trục toạ độ trong không gian](lesson:coordinate-system-space)
 - [Biểu thức toạ độ của các phép toán vectơ](lesson:vector-coordinate-operations)
 
-Làm [bài kiểm tra ôn chương](review:vectors-space), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:vectors-space). Bạn cũng có thể chọn mức luyện tập bên dưới.

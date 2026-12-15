@@ -3,14 +3,12 @@ title: "Thống kê và xác suất thực nghiệm (lớp 6)"
 slug: thong-ke-va-xac-suat-thuc-nghiem-lop-6
 grade: 6
 chapter: g6-data-probability
-description: "Ôn Toán lớp 6 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Mỗi lần thử nghiệm cung cấp thêm dữ liệu cho bạn. Khi gộp các kết quả, liệu chỉ cần lấy trung bình các tỉ lệ?"
+description: "Toán lớp 6 • Thống kê và xác suất thực nghiệm (lớp 6). Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Mỗi lần thử nghiệm cung cấp thêm dữ liệu cho bạn. Khi gộp các kết quả, liệu chỉ cần lấy trung bình các tỉ lệ?
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Mai hỏi năm bạn ngồi gần mình, ba bạn thích cam. Từ đó, Mai có thể kết luận cam là loại quả được yêu thích nhất trong lớp có $40$ học sinh không?
 
 ## Kiến thức cần nhớ
 
@@ -47,7 +45,7 @@ Hãy lập bảng thống kê. Cỡ giày nào có nhiều bạn đi nhất?
 
 **Kiến thức:** kiểm đếm từng giá trị, kiểm tra tổng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đếm số lần xuất hiện của mỗi cỡ $35$; $36$; $37$; $38$.
 2. Kiểm tra tổng bằng $15$, rồi lập bảng.
 
@@ -70,8 +68,6 @@ Kiểm tra: $4+7+3+1=15$, đúng.
 | Số bạn | $4$ | $7$ | $3$ | $1$ |
 
 Vậy cỡ giày $36$ có nhiều bạn đi nhất ($7$ bạn).
-
-**Đáp số.** Cỡ $36$ (7 bạn).
 :::
 
 ### Dạng 2. Biểu đồ cột. Biểu đồ cột kép
@@ -86,7 +82,7 @@ Dựa vào bảng số học sinh yêu thích từng môn, tính tổng số b�
 
 **Kiến thức:** cộng hai số trong cùng cột của mỗi môn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi môn, cộng số liệu của 6A và 6B.
 2. So sánh các tổng.
 
@@ -105,8 +101,6 @@ Bóng rổ: $10+6=16$ bạn.
 Vì $27$ là số lớn nhất nên bóng đá được yêu thích nhất khi tính chung hai lớp.
 
 Vậy bóng đá $27$, cầu lông $24$, bơi $13$, bóng rổ $16$; bóng đá được yêu thích nhất.
-
-**Đáp số.** Bóng đá ($27$ bạn).
 :::
 
 ### Dạng 3. Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm
@@ -116,7 +110,7 @@ Bạn Hùng tung một đồng xu $50$ lần, thấy có $23$ lần xuất hiệ
 
 **Kiến thức:** xác suất thực nghiệm bằng số lần xảy ra chia cho tổng số lần.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\dfrac{23}{50}$.
 2. Tính số lần sấp rồi tính tỉ số.
 
@@ -129,8 +123,6 @@ Số lần xuất hiện mặt sấp là $50-23=27$ (lần). Xác suất thực 
 $$\dfrac{27}{50}=\dfrac{54}{100}=0{,}54.$$
 
 Vậy lần lượt là $0{,}46$ và $0{,}54$.
-
-**Đáp số.** Ngửa $0{,}46$; sấp $0{,}54$.
 :::
 
 ### Dạng 4. Dữ liệu là số và dữ liệu không phải là số
@@ -150,22 +142,48 @@ Vậy số liệu gồm: chiều cao, số anh chị em, cân nặng; dữ liệ
 ## Những lỗi dễ mắc
 
 :::warning
-**Quên chú thích của biểu đồ tranh.** **Dòng sai** hàng bóng đá có $3$ hình tròn, nên có $3$ bạn thích bóng đá. **Vì sao?** Mỗi hình tròn ứng với $5$ bạn. **Sửa lại** $3\cdot5=15$ bạn.
+**Quên chú thích của biểu đồ tranh.**
+
+**Dễ nhầm.** Hàng bóng đá có $3$ hình tròn, nên có $3$ bạn thích bóng đá.
+
+**Vì sao?** Mỗi hình tròn ứng với $5$ bạn.
+
+**Sửa lại.** $3\cdot5=15$ bạn.
 :::
 
 :::warning
-**Nhầm "có thể xảy ra" với "chắc chắn xảy ra".** **Dòng sai** "Tung đồng xu $10$ lần chắc chắn có $5$ lần ngửa." **Vì sao?** Mỗi lần tung là may rủi; $10$ lần có thể ra $3$, $5$ hay $7$ lần ngửa. **Sửa lại** Chỉ có thể nói số lần ngửa thường vào khoảng một nửa.
+**Nhầm "có thể xảy ra" với "chắc chắn xảy ra".**
+
+**Dễ nhầm.** "Tung đồng xu $10$ lần chắc chắn có $5$ lần ngửa."
+
+**Vì sao?** Mỗi lần tung là may rủi; $10$ lần có thể ra $3$, $5$ hay $7$ lần ngửa.
+
+**Sửa lại.** Chỉ có thể nói số lần ngửa thường vào khoảng một nửa.
 :::
 
 :::warning
-**Kiểm đếm sót.** **Dòng sai** lập bảng xong mà không cộng lại. **Vì sao?** Rất dễ đếm sót hoặc đếm trùng. **Sửa lại** Luôn kiểm tra tổng các số trong bảng bằng tổng số dữ liệu ban đầu.
+**Kiểm đếm sót.**
+
+**Dễ nhầm.** Lập bảng xong mà không cộng lại.
+
+**Vì sao?** Rất dễ đếm sót hoặc đếm trùng.
+
+**Sửa lại.** Luôn kiểm tra tổng các số trong bảng bằng tổng số dữ liệu ban đầu.
 :::
 
 :::warning
-**Lấy số lần xảy ra làm xác suất.** **Dòng sai** xác suất thực nghiệm của "mặt sấp" là $18$. **Vì sao?** Xác suất thực nghiệm là tỉ số, phải chia cho tổng số lần. **Sửa lại** $\dfrac{18}{40}=0{,}45$.
+**Lấy số lần xảy ra làm xác suất.**
+
+**Dễ nhầm.** Xác suất thực nghiệm của "mặt sấp" là $18$.
+
+**Vì sao?** Xác suất thực nghiệm là tỉ số, phải chia cho tổng số lần.
+
+**Sửa lại.** $\dfrac{18}{40}=0{,}45$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Khi đọc bảng, dùng ngón tay dò cả hàng lẫn cột. Với một tỉ lệ, hãy nói rõ bạn đang đếm bao nhiêu trường hợp trong tổng số bao nhiêu.
 
 ### Nhận biết
 
@@ -183,7 +201,7 @@ b) Những câu lạc bộ nào có nhiều hơn $12$ học sinh?
 ::hint
 **Kiến thức:** đọc số học sinh trong từng cột.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm cột Tiếng Anh.
 2. So sánh từng số liệu với $12$.
 
@@ -193,8 +211,6 @@ a) Cột Tiếng Anh có số liệu $18$, nên câu lạc bộ Tiếng Anh có 
 b) Các số liệu lớn hơn $12$ là: Tiếng Anh ($18$), Bóng đá ($24$), Âm nhạc ($15$). Câu lạc bộ Toán có đúng $12$ học sinh, không nhiều hơn $12$.
 
 Vậy a) $18$ học sinh; b) Tiếng Anh, Bóng đá, Âm nhạc.
-
-**Đáp số.** a) $18$; b) Tiếng Anh, Bóng đá, Âm nhạc.
 :::
 
 :::exercise Nhận biết
@@ -203,7 +219,7 @@ Trong các dữ liệu sau, dữ liệu nào là số liệu, dữ liệu nào k
 ::hint
 **Kiến thức:** số liệu là dữ liệu được ghi bằng số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi loại dữ liệu, nghĩ xem nó được ghi bằng số hay bằng chữ.
 2. Xếp vào hai nhóm.
 
@@ -229,7 +245,7 @@ b) Lấy ngẫu nhiên một chiếc bút từ hộp có $2$ bút đỏ, $3$ bú
 ::hint
 **Kiến thức:** kết quả có thể là mọi kết quả có thể xảy ra, mỗi kết quả kể một lần.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định ta quan tâm đến điều gì (số chấm, màu…).
 2. Liệt kê không lặp lại.
 
@@ -239,8 +255,6 @@ a) Mặt xuất hiện có thể có từ $1$ đến $6$ chấm, nên các kết
 b) Ta quan tâm đến màu của chiếc bút. Bút lấy ra có thể là đỏ, xanh hoặc đen, nên các kết quả có thể là $\{\text{đỏ};\ \text{xanh};\ \text{đen}\}$.
 
 Vậy a) $\{1;2;3;4;5;6\}$; b) $\{\text{đỏ};\ \text{xanh};\ \text{đen}\}$.
-
-**Đáp số.** a) $6$ kết quả; b) $3$ kết quả: đỏ, xanh, đen.
 :::
 
 :::exercise Thông hiểu
@@ -253,7 +267,7 @@ b) "Số chấm là số lẻ lớn hơn $1$".
 ::hint
 **Kiến thức:** kết quả thuận lợi là kết quả làm cho sự kiện xảy ra.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Kiểm tra lần lượt các số từ $1$ đến $6$.
 2. Giữ lại các số thoả mãn điều kiện.
 
@@ -276,7 +290,7 @@ Dựa vào bảng số học sinh yêu thích từng môn, ở môn nào số b�
 ::hint
 **Kiến thức:** chênh lệch bằng số lớn trừ số nhỏ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính chênh lệch ở từng môn.
 2. Tìm chênh lệch lớn nhất (có thể có nhiều môn).
 
@@ -294,8 +308,6 @@ Bóng rổ: $10-6=4$.
 Chênh lệch lớn nhất là $4$, ở hai môn cầu lông và bóng rổ.
 
 Vậy hai môn cầu lông và bóng rổ có chênh lệch lớn nhất ($4$ bạn).
-
-**Đáp số.** Cầu lông và bóng rổ ($4$ bạn).
 :::
 
 ### Vận dụng
@@ -306,7 +318,7 @@ Số giờ tự học trong tuần của năm bạn như sau: An $8$ giờ, Bìn
 ::hint
 **Kiến thức:** các bước vẽ biểu đồ cột.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Số liệu lớn nhất là $10$: chọn khoảng chia phù hợp.
 2. Chiều cao mỗi cột bằng số giờ.
 
@@ -320,8 +332,6 @@ Vẽ năm cột cùng độ rộng, chiều cao lần lượt ứng với $8$; $
 Ghi tên biểu đồ: "Số giờ tự học trong tuần của năm bạn".
 
 Vậy biểu đồ có năm cột cao lần lượt $8$; $6$; $10$; $7$; $9$ giờ trên trục đứng chia từ $0$ đến $10$.
-
-**Đáp số.** Trục đứng từ $0$ đến $10$; các cột cao $8$; $6$; $10$; $7$; $9$.
 :::
 
 :::exercise Vận dụng
@@ -330,11 +340,14 @@ Vậy biểu đồ có năm cột cao lần lượt $8$; $6$; $10$; $7$; $9$ gi�
 ::hint
 **Kiến thức:** dữ liệu phải đủ nhiều và đại diện cho cả nhóm cần tìm hiểu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. So sánh số bạn được hỏi với sĩ số lớp.
 2. Đề xuất cách thu thập tốt hơn.
 
 ::solution
+
+Trước khi đếm số phiếu cho từng loại quả, hãy xem những bạn ngồi ở các vị trí khác trong lớp có cơ hội trả lời hay chưa.
+
 Mai chỉ hỏi $5$ trong $40$ bạn, và đó lại là những bạn ngồi gần Mai, có thể có sở thích giống nhau. Số bạn được hỏi quá ít và không đại diện cho cả lớp, nên kết luận "cả lớp thích cam nhất" là chưa hợp lí.
 
 Cách làm tốt hơn: phát phiếu hỏi cho cả $40$ bạn (mỗi bạn chọn một loại hoa quả), kiểm đếm, lập bảng thống kê, rồi mới kết luận loại nào được yêu thích nhất.
@@ -354,7 +367,7 @@ b) Muốn biểu diễn $15$ bạn yêu thích môn bơi thì cần vẽ những
 ::hint
 **Kiến thức:** ● $=6$ bạn, ◐ $=3$ bạn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đếm biểu tượng nguyên và nửa biểu tượng ở mỗi hàng.
 2. Viết $15=6\cdot2+3$.
 
@@ -367,8 +380,6 @@ Hàng "Cầu lông" có $2$ biểu tượng ●, nên số bạn yêu thích c�
 b) Ta có $15=2\cdot6+3$. Do đó cần vẽ $2$ biểu tượng ● và $1$ nửa biểu tượng ◐: ●●◐.
 
 Vậy a) bóng đá $27$ bạn, cầu lông $12$ bạn; b) vẽ ●●◐.
-
-**Đáp số.** a) $27$ bạn; $12$ bạn. b) ●●◐.
 :::
 
 ### Vận dụng cao
@@ -383,7 +394,7 @@ Dựa vào bảng trên, trung bình mỗi câu lạc bộ có bao nhiêu học 
 ::hint
 **Kiến thức:** số trung bình bằng tổng chia cho số câu lạc bộ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $78:5$ rồi làm tròn.
 2. So sánh khoảng cách từ mỗi số liệu đến số trung bình.
 
@@ -396,8 +407,6 @@ Khoảng cách từ mỗi số liệu đến $15{,}6$ là: Toán $3{,}6$; Tiến
 Khoảng cách nhỏ nhất là $0{,}6$, ứng với câu lạc bộ Âm nhạc ($15$ học sinh).
 
 Vậy trung bình mỗi câu lạc bộ có khoảng $16$ học sinh; câu lạc bộ Âm nhạc gần số trung bình nhất.
-
-**Đáp số.** Khoảng $16$ học sinh; câu lạc bộ Âm nhạc.
 :::
 
 :::exercise Vận dụng cao
@@ -412,10 +421,10 @@ Ban đầu có 54/100 mặt ngửa. Thiếu 6 so với 60%. Mỗi lần ngửa t
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh](lesson:data-collection)
 - [Biểu đồ cột. Biểu đồ cột kép](lesson:g6-bar-charts)
 - [Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm](lesson:outcomes-and-events)
 
-Làm [bài kiểm tra ôn chương](review:g6-data-probability), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-data-probability). Bạn cũng có thể chọn mức luyện tập bên dưới.

@@ -3,14 +3,12 @@ title: "Số hữu tỉ"
 slug: so-huu-ti-lop-7
 grade: 7
 chapter: g7-rational-numbers
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Các phân số có thể tạo nên một chuỗi triệt tiêu bất ngờ. Bạn hãy tìm quy luật thay vì tính từng phép cộng."
+description: "Toán lớp 7 • Số hữu tỉ. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Các phân số có thể tạo nên một chuỗi triệt tiêu bất ngờ. Bạn hãy tìm quy luật thay vì tính từng phép cộng.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Trong ba ngày, một quầy nước lần lượt lãi $\dfrac34$ triệu, lỗ $\dfrac56$ triệu rồi lãi $\dfrac13$ triệu đồng. Cuối cùng chủ quầy lãi hay lỗ?
 
 ## Kiến thức cần nhớ
 
@@ -82,7 +80,7 @@ c) $-\dfrac7{10}$ và $\dfrac1{1000}$.
 
 **Kiến thức:** quy đồng về cùng mẫu dương rồi so sánh tử; số âm nhỏ hơn số dương.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Câu a): mẫu chung của $8$ và $5$ là $40$.
 2. Câu b): viết $-0{,}4=-\dfrac25$, rồi dùng mẫu chung $35$.
 3. Câu c): hai số khác dấu nên không cần quy đồng.
@@ -100,8 +98,6 @@ Vì $-15<-14$ nên $-\dfrac37<-0{,}4$.
 c) Vì $-\dfrac7{10}<0$ và $0<\dfrac1{1000}$ nên $-\dfrac7{10}<\dfrac1{1000}$ (số âm nhỏ hơn số dương).
 
 Vậy $-\dfrac58<-\dfrac35$; $-\dfrac37<-0{,}4$; $-\dfrac7{10}<\dfrac1{1000}$.
-
-**Đáp số.** a) $-\dfrac58<-\dfrac35$. b) $-\dfrac37<-0{,}4$. c) $-\dfrac7{10}<\dfrac1{1000}$.
 :::
 
 ### Dạng 2. Cộng, trừ, nhân, chia số hữu tỉ
@@ -111,12 +107,14 @@ Một quầy nước giải khát ghi sổ ba ngày liên tiếp (số liệu gi
 
 **Kiến thức:** lãi là số dương, lỗ là số âm; tổng ba số này là kết quả sau ba ngày; $1$ triệu đồng $=1000$ nghìn đồng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết tổng $\dfrac34+\left(-\dfrac56\right)+\dfrac13$.
 2. Quy đồng với mẫu số chung $12$.
 3. Đổi kết quả từ triệu đồng ra nghìn đồng.
 
 **Lời giải**
+
+Nếu ghi cả ba ngày vào cùng một phép cộng, ta cần một cách để phân biệt khoản làm tiền tăng với khoản làm tiền giảm.
 
 Gọi $S$ (triệu đồng) là tổng kết quả ba ngày, với lãi là số dương và lỗ là số âm. Ta có
 $$S=\dfrac34+\left(-\dfrac56\right)+\dfrac13=\dfrac9{12}-\dfrac{10}{12}+\dfrac4{12}=\dfrac3{12}=\dfrac14.$$
@@ -124,8 +122,6 @@ $$S=\dfrac34+\left(-\dfrac56\right)+\dfrac13=\dfrac9{12}-\dfrac{10}{12}+\dfrac4{
 Vì $S>0$ nên quầy lãi. Đổi ra nghìn đồng: $\dfrac14\cdot1000=250$.
 
 Vậy sau ba ngày quầy lãi $250$ nghìn đồng.
-
-**Đáp số.** Lãi $250$ nghìn đồng.
 :::
 
 ### Dạng 3. Lũy thừa với số mũ tự nhiên của một số hữu tỉ
@@ -141,7 +137,7 @@ c) $\left(-\dfrac23\right)^n=\dfrac{16}{81}$.
 
 **Kiến thức:** lũy thừa bậc chẵn của hai số đối nhau thì bằng nhau; lũy thừa bậc lẻ của số âm là số âm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Câu a: $25=5^2$ và $36=6^2$; có hai số thoả mãn.
 2. Câu b: $27=3^3$ và $64=4^3$; kết quả là số âm.
 3. Câu c: viết ra các lũy thừa $\left(-\dfrac23\right)^1$, $\left(-\dfrac23\right)^2$, … cho đến khi gặp $\dfrac{16}{81}$.
@@ -170,7 +166,7 @@ c) $\dfrac12-\left(x-\dfrac13\right)=\dfrac16$.
 
 **Kiến thức:** thừa số chưa biết bằng tích chia cho thừa số đã biết; số bị chia bằng thương nhân số chia.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. b) Chuyển $-\dfrac12$ sang vế phải để được $x:\dfrac23=\dfrac34$.
 2. c) Bỏ ngoặc, đổi dấu, gộp số hạng rồi chuyển vế.
 
@@ -183,29 +179,53 @@ b) Chuyển vế: $x:\dfrac23=\dfrac14+\dfrac12=\dfrac34$. Suy ra $x=\dfrac34\cd
 c) Bỏ ngoặc: $\dfrac12-x+\dfrac13=\dfrac16$, tức là $\dfrac56-x=\dfrac16$. Chuyển vế: $-x=\dfrac16-\dfrac56=-\dfrac46$, nên $x=\dfrac23$.
 
 Vậy a) $x=-\dfrac32$; b) $x=\dfrac12$; c) $x=\dfrac23$.
-
-**Đáp số.** a) $-\dfrac32$; b) $\dfrac12$; c) $\dfrac23$.
 :::
 
 ## Những lỗi dễ mắc
 
 :::warning
-**So sánh số âm như số dương.** **Dòng sai** $-0{,}75>-0{,}7$ vì $0{,}75>0{,}7$. **Vì sao?** Số âm càng xa $O$ về bên trái thì càng nhỏ. **Sửa lại** $-0{,}75<-0{,}7$.
+**So sánh số âm như số dương.**
+
+**Dễ nhầm.** $-0{,}75>-0{,}7$ vì $0{,}75>0{,}7$.
+
+**Vì sao?** Số âm càng xa $O$ về bên trái thì càng nhỏ.
+
+**Sửa lại.** $-0{,}75<-0{,}7$.
 :::
 
 :::warning
-**Cộng tử với tử, mẫu với mẫu.** **Dòng sai** $\dfrac12+\dfrac13=\dfrac25$. **Vì sao?** $\dfrac25$ nhỏ hơn $\dfrac12$, trong khi ta vừa cộng thêm một số dương. **Sửa lại** $\dfrac36+\dfrac26=\dfrac56$.
+**Cộng tử với tử, mẫu với mẫu.**
+
+**Dễ nhầm.** $\dfrac12+\dfrac13=\dfrac25$.
+
+**Vì sao?** $\dfrac25$ nhỏ hơn $\dfrac12$, trong khi ta vừa cộng thêm một số dương.
+
+**Sửa lại.** $\dfrac36+\dfrac26=\dfrac56$.
 :::
 
 :::warning
-**Nhầm dấu.** **Dòng sai** $(-2)^2=-4$, hoặc $-2^2=4$. **Vì sao?** $(-2)^2$ nâng cả số $-2$ lên bình phương, còn $-2^2$ chỉ nâng số $2$ lên bình phương rồi mới lấy số đối. **Sửa lại** $(-2)^2=4$ và $-2^2=-4$.
+**Nhầm dấu.**
+
+**Dễ nhầm.** $(-2)^2=-4$, hoặc $-2^2=4$.
+
+**Vì sao?** $(-2)^2$ nâng cả số $-2$ lên bình phương, còn $-2^2$ chỉ nâng số $2$ lên bình phương rồi mới lấy số đối.
+
+**Sửa lại.** $(-2)^2=4$ và $-2^2=-4$.
 :::
 
 :::warning
-**Cộng trước, nhân sau.** **Dòng sai** $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac56\cdot\dfrac32$. **Vì sao?** Phép nhân phải làm trước phép cộng khi không có ngoặc. **Sửa lại** $\dfrac12+\dfrac12=1$.
+**Cộng trước, nhân sau.**
+
+**Dễ nhầm.** $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac56\cdot\dfrac32$.
+
+**Vì sao?** Phép nhân phải làm trước phép cộng khi không có ngoặc.
+
+**Sửa lại.** $\dfrac12+\dfrac12=1$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Thử giải cùng một phép tính bằng phân số và bằng số thập phân nếu phân số viết được dưới dạng số thập phân hữu hạn. Đối chiếu hai kết quả để tìm chỗ nhầm dấu.
 
 ### Nhận biết
 
@@ -223,7 +243,7 @@ d) $(-1)^{2027}$.
 ::hint
 **Kiến thức:** $\left(\dfrac ab\right)^n=\dfrac{a^n}{b^n}$; cơ số âm với số mũ chẵn cho kết quả dương, với số mũ lẻ cho kết quả âm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Ở câu a và b, nâng cả tử và mẫu lên lũy thừa.
 2. Ở câu d, số mũ $2027$ chẵn hay lẻ?
 
@@ -237,8 +257,6 @@ c) Số mũ $2$ chẵn nên kết quả dương: $(-0{,}4)^2=0{,}4\cdot0{,}4=0{,
 d) Số mũ $2027$ lẻ nên $(-1)^{2027}=-1$.
 
 Vậy kết quả là $\dfrac9{25}$; $-\dfrac1{32}$; $0{,}16$; $-1$.
-
-**Đáp số.** a) $\dfrac9{25}$. b) $-\dfrac1{32}$. c) $0{,}16$. d) $-1$.
 :::
 
 :::exercise Nhận biết
@@ -253,7 +271,7 @@ c) $-\dfrac7{10}-\dfrac1{15}$.
 ::hint
 **Kiến thức:** quy đồng mẫu số, cộng hoặc trừ các tử, rồi rút gọn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Mẫu số chung nhỏ nhất: a) $12$; b) $24$; c) $30$.
 2. Cộng, trừ các tử rồi xem kết quả có rút gọn được không.
 
@@ -265,8 +283,6 @@ b) Mẫu số chung là $24$. Ta có $\dfrac58-\dfrac7{12}=\dfrac{15}{24}-\dfrac
 c) Mẫu số chung là $30$. Ta có $-\dfrac7{10}-\dfrac1{15}=-\dfrac{21}{30}-\dfrac2{30}=-\dfrac{23}{30}$ (không rút gọn được vì $23$ là số nguyên tố).
 
 Vậy a) $-\dfrac5{12}$; b) $\dfrac1{24}$; c) $-\dfrac{23}{30}$.
-
-**Đáp số.** a) $-\dfrac5{12}$; b) $\dfrac1{24}$; c) $-\dfrac{23}{30}$.
 :::
 
 ### Thông hiểu
@@ -289,7 +305,7 @@ f) $-1{,}5\ldots\mathbb{Q}$.
 ::hint
 **Kiến thức:** $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}$; một số thuộc $\mathbb{Z}$ khi nó bằng một số nguyên.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Ở câu e), hãy tính $\dfrac{-6}{-3}$ trước khi kết luận.
 2. Ở câu f), viết $-1{,}5$ thành phân số $\dfrac{-3}{2}$.
 
@@ -325,7 +341,7 @@ d) $\dfrac56-\left(\dfrac12\right)^2:\dfrac32$.
 ::hint
 **Kiến thức:** luỹ thừa trước, rồi nhân và chia, rồi cộng và trừ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gạch chân phép tính làm trước trong từng câu.
 2. d) Tính $\left(\dfrac12\right)^2=\dfrac14$ rồi chia cho $\dfrac32$ trước khi trừ.
 
@@ -339,8 +355,6 @@ c) Luỹ thừa: $\left(-\dfrac12\right)^3=-\dfrac18$. Nhân: $\dfrac34\cdot\dfr
 d) Luỹ thừa: $\left(\dfrac12\right)^2=\dfrac14$. Chia: $\dfrac14:\dfrac32=\dfrac14\cdot\dfrac23=\dfrac16$. Trừ: $\dfrac56-\dfrac16=\dfrac46=\dfrac23$.
 
 Vậy kết quả lần lượt là $\dfrac5{12}$; $1$; $\dfrac18$; $\dfrac23$.
-
-**Đáp số.** a) $\dfrac5{12}$; b) $1$; c) $\dfrac18$; d) $\dfrac23$.
 :::
 
 :::exercise Thông hiểu
@@ -353,7 +367,7 @@ b) Điểm $N$ nằm giữa hai số nguyên liên tiếp nào?
 ::hint
 **Kiến thức:** mỗi phần dài $\dfrac16$ đơn vị; bên phải $O$ là số dương, bên trái $O$ là số âm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Điểm $M$ cách $O$ năm phần nên biểu diễn $\dfrac56$.
 2. Điểm $N$ cách $O$ tám phần về bên trái nên biểu diễn $-\dfrac86$; rút gọn rồi so sánh với $-1$ và $-2$ bằng cách quy đồng mẫu $6$.
 
@@ -377,7 +391,7 @@ Giả sử bạn Hà đọc một quyển sách trong ba ngày. Ngày thứ nh�
 ::hint
 **Kiến thức:** ba phần đã đọc cộng lại bằng cả quyển sách.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi $x$ là số trang, lập $x-\dfrac13x-\dfrac14x=15$.
 2. Tính $1-\dfrac13-\dfrac14$ rồi tìm $x$.
 
@@ -389,8 +403,6 @@ Vì $1-\dfrac13-\dfrac14=\dfrac{12-4-3}{12}=\dfrac5{12}$ nên $\dfrac5{12}x=15$,
 Kiểm tra: $\dfrac13\cdot36=12$ trang, $\dfrac14\cdot36=9$ trang, và $12+9+15=36$.
 
 Vậy quyển sách có $36$ trang.
-
-**Đáp số.** $36$ trang.
 :::
 
 :::exercise Vận dụng
@@ -399,7 +411,7 @@ Giả sử nhiệt độ buổi sáng là $-\dfrac32\,^\circ\mathrm{C}$ và mỗ
 ::hint
 **Kiến thức:** nhiệt độ sau $t$ giờ bằng nhiệt độ ban đầu cộng $t$ lần mức tăng mỗi giờ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập đẳng thức $-\dfrac32+\dfrac34\cdot t=3$.
 2. Chuyển $-\dfrac32$ sang vế phải rồi chia cho $\dfrac34$.
 
@@ -411,8 +423,6 @@ Chuyển vế: $\dfrac34\cdot t=3+\dfrac32=\dfrac92$. Suy ra $t=\dfrac92:\dfrac3
 Kiểm tra: $-\dfrac32+\dfrac34\cdot6=-\dfrac32+\dfrac92=3$.
 
 Vậy sau $6$ giờ nhiệt độ đạt $3\,^\circ\mathrm{C}$.
-
-**Đáp số.** $6$ giờ.
 :::
 
 :::exercise Vận dụng
@@ -421,7 +431,7 @@ Tính giá trị của biểu thức $A=\left(-\dfrac12\right)^3+\left(\dfrac23\
 ::hint
 **Kiến thức:** tính từng lũy thừa trước, rồi cộng hai số hữu tỉ bằng cách quy đồng mẫu số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $\left(-\dfrac12\right)^3=-\dfrac18$ và $\left(\dfrac23\right)^2=\dfrac49$.
 2. Mẫu chung của $8$ và $9$ là $72$.
 
@@ -433,8 +443,6 @@ Quy đồng mẫu số hai phân số với mẫu chung $72$:
 $$A=-\dfrac18+\dfrac49=-\dfrac{9}{72}+\dfrac{32}{72}=\dfrac{23}{72}.$$
 
 Vậy $A=\dfrac{23}{72}$.
-
-**Đáp số.** $A=\dfrac{23}{72}$.
 :::
 
 ### Vận dụng cao
@@ -447,7 +455,7 @@ b) Tính $S=\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\dfrac1{3\cdot4}+\dfrac1{4\cdot5}+
 ::hint
 **Kiến thức:** quy đồng hiệu hai phân số; $x+(-x)=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Quy đồng vế phải với mẫu số chung $n(n+1)$.
 2. b) Viết mỗi số hạng của $S$ thành hiệu hai phân số theo câu a), rồi gạch các cặp số đối nhau.
 
@@ -462,8 +470,6 @@ $$S=\left(1-\dfrac12\right)+\left(\dfrac12-\dfrac13\right)+\left(\dfrac13-\dfrac
 Theo tính chất kết hợp và $x+(-x)=0$, các cặp $\dfrac12$, $\dfrac13$, $\dfrac14$, $\dfrac15$ triệt tiêu nhau, nên $S=1-\dfrac16=\dfrac56$.
 
 Vậy $S=\dfrac56$.
-
-**Đáp số.** $S=\dfrac56$.
 :::
 
 :::exercise Vận dụng cao
@@ -476,11 +482,11 @@ Vì $\frac1{k(k+1)}=\frac1k-\frac1{k+1}$ nên các số hạng giữa triệt ti
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Tập hợp các số hữu tỉ](lesson:set-of-rational-numbers)
 - [Cộng, trừ, nhân, chia số hữu tỉ](lesson:rational-number-operations)
 - [Lũy thừa với số mũ tự nhiên của một số hữu tỉ](lesson:powers-of-rational-numbers)
 - [Thứ tự thực hiện các phép tính. Quy tắc chuyển vế](lesson:operations-and-transposition)
 
-Làm [bài kiểm tra ôn chương](review:g7-rational-numbers), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-rational-numbers). Bạn cũng có thể chọn mức luyện tập bên dưới.

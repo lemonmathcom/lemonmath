@@ -3,14 +3,12 @@ title: "Dữ liệu và biểu đồ (lớp 8)"
 slug: du-lieu-va-bieu-do-lop-8
 grade: 8
 chapter: g8-data-and-charts
-description: "Ôn Toán lớp 8 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Biểu đồ tròn thiếu số đếm có đủ thông tin không? Bạn hãy đọc các góc ở tâm."
+description: "Toán lớp 8 • Dữ liệu và biểu đồ (lớp 8). Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Biểu đồ tròn thiếu số đếm có đủ thông tin không? Bạn hãy đọc các góc ở tâm.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Cửa hàng A tăng doanh thu từ $100$ lên $120$ triệu đồng, còn B từ $400$ lên $440$ triệu đồng. Cửa hàng nào tăng nhanh hơn nếu tính theo phần trăm?
 
 ## Kiến thức cần nhớ
 
@@ -30,7 +28,7 @@ Khảo sát $40$ bạn về thể loại sách yêu thích: Truyện $16$ bạn,
 
 **Kiến thức:** số đo cung bằng tần số tương đối nhân $360^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia từng tần số cho $40$.
 2. Nhân với $360^\circ$.
 
@@ -46,8 +44,6 @@ Tần số tương đối của mỗi thể loại là tỉ số giữa số b�
 Kiểm tra: $144+108+36+72=360$ và $40\%+30\%+10\%+20\%=100\%$.
 
 Vậy tần số tương đối của bốn thể loại là $40\%$, $30\%$, $10\%$, $20\%$, và các cung tương ứng là $144^\circ$, $108^\circ$, $36^\circ$, $72^\circ$.
-
-**Đáp số.** $40\%$, $30\%$, $10\%$, $20\%$; cung $144^\circ$, $108^\circ$, $36^\circ$, $72^\circ$.
 :::
 
 ### Dạng 2. Phân tích số liệu thống kê dựa vào biểu đồ
@@ -57,7 +53,7 @@ Giả sử lượng mưa (mm) ở một địa phương các tháng $6$, $7$, $8
 
 **Kiến thức:** phần trăm thay đổi $=\dfrac{\text{mới}-\text{cũ}}{\text{cũ}}\cdot100\%$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Từ tháng $6$ đến tháng $8$: cũ là $100$, mới là $250$.
 2. Từ tháng $8$ sang tháng $9$: cũ là $250$, mới là $200$.
 
@@ -73,8 +69,6 @@ $$\frac{200-250}{250}\cdot100\%=-20\%.$$
 Kết quả âm nghĩa là lượng mưa giảm $20\%$.
 
 Vậy lượng mưa tăng $150\%$ từ tháng $6$ đến tháng $8$, rồi giảm $20\%$ từ tháng $8$ sang tháng $9$.
-
-**Đáp số.** Tăng $150\%$; giảm $20\%$.
 :::
 
 ### Dạng 3. Chọn cách thu thập
@@ -112,22 +106,48 @@ Vậy bánh mì $90$ bạn, xôi $60$ bạn, phở $30$ bạn, món khác $20$ b
 ## Những lỗi dễ mắc
 
 :::warning
-**Coi mọi số là dữ liệu định lượng.** **Dòng sai** "số điện thoại là dữ liệu định lượng". **Vì sao?** Số điện thoại chỉ dùng để gọi tên, tính tổng hay trung bình không có nghĩa. **Sửa lại** Đó là dữ liệu định tính.
+**Coi mọi số là dữ liệu định lượng.**
+
+**Dễ nhầm.** "số điện thoại là dữ liệu định lượng".
+
+**Vì sao?** Số điện thoại chỉ dùng để gọi tên, tính tổng hay trung bình không có nghĩa.
+
+**Sửa lại.** Đó là dữ liệu định tính.
 :::
 
 :::warning
-**So sánh số lượng khi tổng khác nhau.** **Dòng sai** "lớp A có $12$ bạn giỏi, lớp B có $15$ bạn giỏi nên lớp B giỏi hơn" khi lớp A có $40$ bạn, lớp B có $60$ bạn. **Vì sao?** $\dfrac{12}{40}=30\%$ còn $\dfrac{15}{60}=25\%$. **Sửa lại** So sánh bằng tỉ lệ phần trăm.
+**So sánh số lượng khi tổng khác nhau.**
+
+**Dễ nhầm.** "lớp A có $12$ bạn giỏi, lớp B có $15$ bạn giỏi nên lớp B giỏi hơn" khi lớp A có $40$ bạn, lớp B có $60$ bạn.
+
+**Vì sao?** $\dfrac{12}{40}=30\%$ còn $\dfrac{15}{60}=25\%$.
+
+**Sửa lại.** So sánh bằng tỉ lệ phần trăm.
 :::
 
 :::warning
-**Tần số tương đối không cộng thành $100\%$.** **Dòng sai** $20\%+30\%+15\%+30\%=95\%$ (ghi nhầm một giá trị). **Vì sao?** Các nhóm đủ và không trùng nhau thì tổng phải bằng $100\%$. **Sửa lại** Tính lại, $20\%+30\%+15\%+35\%=100\%$.
+**Tần số tương đối không cộng thành $100\%$.**
+
+**Dễ nhầm.** $20\%+30\%+15\%+30\%=95\%$ (ghi nhầm một giá trị).
+
+**Vì sao?** Các nhóm đủ và không trùng nhau thì tổng phải bằng $100\%$.
+
+**Sửa lại.** Tính lại, $20\%+30\%+15\%+35\%=100\%$.
 :::
 
 :::warning
-**Chia cho giá trị mới khi tính phần trăm tăng.** **Dòng sai** từ $52$ lên $56$, tăng $\dfrac{4}{56}\approx7{,}1\%$. **Vì sao?** Phần trăm thay đổi so với mức ban đầu. **Sửa lại** $\dfrac{4}{52}\approx7{,}7\%$.
+**Chia cho giá trị mới khi tính phần trăm tăng.**
+
+**Dễ nhầm.** Từ $52$ lên $56$, tăng $\dfrac{4}{56}\approx7{,}1\%$.
+
+**Vì sao?** Phần trăm thay đổi so với mức ban đầu.
+
+**Sửa lại.** $\dfrac{4}{52}\approx7{,}7\%$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Biểu đồ có trục tung bắt đầu ở đâu? Hãy so sánh các giá trị ghi trên trục trước khi kết luận một cột cao gấp đôi cột kia.
 
 ### Nhận biết
 
@@ -137,7 +157,7 @@ Biểu đồ hình quạt tròn cho biết $150$ học sinh chọn câu lạc b�
 ::hint
 **Kiến thức:** số học sinh bằng tỉ lệ phần trăm nhân với tổng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đổi phần trăm ra số thập phân.
 2. Nhân với $150$.
 
@@ -155,8 +175,6 @@ Cờ vua chiếm $10\%$: $150\cdot0{,}1=15$ (bạn).
 Kiểm tra: $60+45+30+15=150$ (đúng bằng tổng số học sinh).
 
 Vậy câu lạc bộ Bóng đá có $60$ bạn, Âm nhạc $45$ bạn, Mỹ thuật $30$ bạn, Cờ vua $15$ bạn.
-
-**Đáp số.** $60$; $45$; $30$; $15$ bạn.
 :::
 
 :::exercise Nhận biết
@@ -173,7 +191,7 @@ d) Tên các bài hát yêu thích.
 ::hint
 **Kiến thức:** dữ liệu định lượng là số đo hoặc số đếm được.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Hỏi: dữ liệu này có phải là số có ý nghĩa tính toán không?
 2. Phân loại từng dữ liệu.
 
@@ -205,7 +223,7 @@ b) Lượng mưa trung bình hằng năm của một thành phố trong $10$ nă
 ::hint
 **Kiến thức:** thu thập trực tiếp khi tự đo hoặc hỏi được; gián tiếp khi dữ liệu đã được tổ chức khác ghi lại.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Hỏi: ta có thể tự thu thập dữ liệu này không?
 2. Nếu không, dữ liệu có thể lấy từ nguồn nào?
 
@@ -225,7 +243,7 @@ Số bạn nam của năm lớp 8 được ghi lại: $18$; $20$; $2{,}5$; $19$;
 ::hint
 **Kiến thức:** số người phải là số tự nhiên.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Hỏi: có thể có một nửa bạn không?
 2. Chỉ ra giá trị không phù hợp.
 
@@ -233,8 +251,6 @@ Số bạn nam của năm lớp 8 được ghi lại: $18$; $20$; $2{,}5$; $19$;
 Số bạn nam là số đếm nên phải là số tự nhiên. Ta thấy $2{,}5$ không là số tự nhiên nên không hợp lí; có thể bạn ghi nhầm ($25$ chẳng hạn).
 
 Vậy giá trị $2{,}5$ không hợp lí.
-
-**Đáp số.** $2{,}5$.
 :::
 
 :::exercise Thông hiểu
@@ -243,7 +259,7 @@ Lớp 8C có $50$ học sinh, trong đó $15$ bạn đạt loại Tốt. Lớp 8
 ::hint
 **Kiến thức:** khi sĩ số khác nhau, so sánh bằng tỉ lệ phần trăm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính tỉ lệ của mỗi lớp.
 2. So sánh hai tỉ lệ.
 
@@ -251,8 +267,6 @@ Lớp 8C có $50$ học sinh, trong đó $15$ bạn đạt loại Tốt. Lớp 8
 Lớp 8C có $\dfrac{15}{50}=30\%$; lớp 8D có $\dfrac{12}{40}=30\%$. Hai tỉ lệ bằng nhau.
 
 Vậy hai lớp có tỉ lệ học sinh loại Tốt bằng nhau ($30\%$), dù số bạn khác nhau.
-
-**Đáp số.** Bằng nhau ($30\%$).
 :::
 
 ### Vận dụng
@@ -263,7 +277,7 @@ Một gia đình chi tiêu $15$ triệu đồng mỗi tháng (giả sử): ăn u
 ::hint
 **Kiến thức:** số tiền bằng phần trăm nhân tổng; cung bằng phần trăm nhân $360^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $15\cdot\dfrac{p}{100}$ cho từng khoản.
 2. Tính $25\%\cdot360^\circ$.
 
@@ -273,8 +287,6 @@ Ta có: ăn uống $15\cdot0{,}4=6$ (triệu đồng); nhà ở $15\cdot0{,}25=3
 Kiểm tra: $6+3{,}75+2{,}25+3=15$.
 
 Vậy các khoản lần lượt là $6$; $3{,}75$; $2{,}25$; $3$ triệu đồng và cung "nhà ở" là $90^\circ$.
-
-**Đáp số.** $6$; $3{,}75$; $2{,}25$; $3$ triệu đồng; $90^\circ$.
 :::
 
 :::exercise Vận dụng
@@ -283,7 +295,7 @@ Giả sử một bạn ghi lại số cốc nước uống mỗi ngày trong nă
 ::hint
 **Kiến thức:** tần số là số lần xuất hiện của một giá trị.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê các giá trị khác nhau.
 2. Đếm số lần mỗi giá trị xuất hiện.
 
@@ -305,7 +317,7 @@ b) Có bao nhiêu bạn chọn môn khác và chiếm bao nhiêu phần trăm?
 ::hint
 **Kiến thức:** số bạn bằng $\dfrac{\text{số đo cung}}{360^\circ}\cdot50$ hoặc phần trăm nhân $50$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tính tần số tương đối của Toán từ cung $108^\circ$.
 2. b) Tìm số bạn của Tiếng Anh, rồi lấy $50$ trừ các nhóm đã biết.
 
@@ -315,8 +327,6 @@ a) Tần số tương đối của Toán là $\dfrac{108}{360}=30\%$, nên có $
 b) Tiếng Anh có $50\cdot0{,}24=12$ bạn. Số bạn chọn môn khác là $50-15-12-10=13$, chiếm $\dfrac{13}{50}=26\%$.
 
 Vậy có $15$ bạn chọn Toán và $13$ bạn chọn môn khác ($26\%$).
-
-**Đáp số.** a) $15$ bạn. b) $13$ bạn, $26\%$.
 :::
 
 ### Vận dụng cao
@@ -327,11 +337,14 @@ Doanh thu của cửa hàng A tăng từ $100$ lên $120$ triệu đồng, của
 ::hint
 **Kiến thức:** hiệu cho biết tăng bao nhiêu tiền; phần trăm cho biết tăng so với mức ban đầu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính mức tăng của mỗi cửa hàng.
 2. Tính phần trăm tăng của mỗi cửa hàng rồi so sánh.
 
 ::solution
+
+Mỗi cửa hàng có một mức xuất phát riêng. Ta cần so phần tăng thêm với doanh thu ban đầu của chính cửa hàng ấy.
+
 Cửa hàng A tăng $120-100=20$ (triệu đồng); cửa hàng B tăng $440-400=40$ (triệu đồng), nên B tăng nhiều tiền hơn. Về phần trăm, A tăng $\dfrac{20}{100}=20\%$ còn B tăng $\dfrac{40}{400}=10\%$, nên A tăng nhanh hơn.
 
 Hai kết luận khác nhau vì B xuất phát từ mức doanh thu lớn hơn nhiều: cùng tăng $1$ triệu đồng thì B tăng ít hơn về phần trăm.
@@ -351,9 +364,9 @@ $2b+b+b+40=360$ nên $b=80$. Các góc là $160^\circ,80^\circ,120^\circ$. Nhân
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ](lesson:g8-collecting-classifying-data)
 - [Phân tích số liệu thống kê dựa vào biểu đồ](lesson:analysing-charts)
 
-Làm [bài kiểm tra ôn chương](review:g8-data-and-charts), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-data-and-charts). Bạn cũng có thể chọn mức luyện tập bên dưới.

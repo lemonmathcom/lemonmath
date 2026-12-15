@@ -3,14 +3,12 @@ title: "Số nguyên và các phép tính"
 slug: so-nguyen-va-cac-phep-tinh-lop-6
 grade: 6
 chapter: g6-integers
-description: "Ôn Toán lớp 6 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Số âm giúp bạn mô tả những thay đổi ngược chiều nhau. Một hành trình lên xuống cũng có thể trở thành bài toán thú vị."
+description: "Toán lớp 6 • Số nguyên và các phép tính. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Số âm giúp bạn mô tả những thay đổi ngược chiều nhau. Một hành trình lên xuống cũng có thể trở thành bài toán thú vị.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Trên trục số, bạn đứng ở điểm $-2$. Nếu đi đúng $5$ đơn vị, bạn có thể dừng ở những vị trí nào?
 
 ## Kiến thức cần nhớ
 
@@ -80,7 +78,7 @@ d) $-100\ \square\ -101$.
 
 **Kiến thức:** số âm nhỏ hơn $0$ và nhỏ hơn số dương; với hai số âm, số có phần số tự nhiên lớn hơn thì nhỏ hơn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định dấu của từng số.
 2. Áp dụng quy tắc so sánh.
 
@@ -112,7 +110,7 @@ c) $(53-170)-(53-70)$.
 
 **Kiến thức:** quy tắc dấu ngoặc. Trước ngoặc là dấu "$-$" thì đổi dấu tất cả các số hạng trong ngoặc.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xem dấu đứng trước mỗi ngoặc.
 2. Bỏ ngoặc, rồi nhóm các số đối nhau hoặc các số tròn chục, tròn trăm.
 
@@ -132,8 +130,6 @@ $$\begin{aligned}
 \end{aligned}$$
 
 Vậy kết quả lần lượt là $125$; $-130$; $-100$.
-
-**Đáp số.** a) $125$; b) $-130$; c) $-100$.
 :::
 
 ### Dạng 3. Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên
@@ -145,7 +141,7 @@ b) Tìm các bội của $6$ lớn hơn $-20$ và nhỏ hơn $15$.
 
 **Kiến thức:** nếu $b$ là ước của $a$ thì $-b$ cũng là ước của $a$; bội của $6$ có dạng $6\cdot q$ với $q$ nguyên.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm các ước dương của $12$, rồi thêm các số đối.
 2. Liệt kê các bội của $6$ (cả âm, cả $0$) rồi chọn số nằm trong khoảng đã cho.
 
@@ -183,22 +179,48 @@ Vậy $-4\notin\mathbb{N}$; $-4\in\mathbb{Z}$; $0\in\mathbb{Z}$; $9\in\mathbb{Z}
 ## Những lỗi dễ mắc
 
 :::warning
-**So sánh số âm như số tự nhiên.** **Dòng sai** $-8>-3$ vì $8>3$. **Vì sao?** Điểm $-8$ nằm bên trái điểm $-3$. **Sửa lại** $-8<-3$.
+**So sánh số âm như số tự nhiên.**
+
+**Dễ nhầm.** $-8>-3$ vì $8>3$.
+
+**Vì sao?** Điểm $-8$ nằm bên trái điểm $-3$.
+
+**Sửa lại.** $-8<-3$.
 :::
 
 :::warning
-**Cộng hai số âm lại ra số dương.** **Dòng sai** $(-7)+(-5)=12$. **Vì sao?** Nhầm với quy tắc "âm nhân âm ra dương" của phép nhân; nợ thêm thì chỉ nợ nhiều hơn. **Sửa lại** $(-7)+(-5)=-12$.
+**Cộng hai số âm lại ra số dương.**
+
+**Dễ nhầm.** $(-7)+(-5)=12$.
+
+**Vì sao?** Nhầm với quy tắc "âm nhân âm ra dương" của phép nhân; nợ thêm thì chỉ nợ nhiều hơn.
+
+**Sửa lại.** $(-7)+(-5)=-12$.
 :::
 
 :::warning
-**Âm nhân âm vẫn ra âm.** **Dòng sai** $(-7)\cdot(-8)=-56$. **Vì sao?** Hai thừa số cùng dấu thì tích dương. **Sửa lại** $(-7)\cdot(-8)=56$.
+**Âm nhân âm vẫn ra âm.**
+
+**Dễ nhầm.** $(-7)\cdot(-8)=-56$.
+
+**Vì sao?** Hai thừa số cùng dấu thì tích dương.
+
+**Sửa lại.** $(-7)\cdot(-8)=56$.
 :::
 
 :::warning
-**Cho rằng $0$ là số nguyên dương.** **Dòng sai** "$0$ là số nguyên dương nhỏ nhất." **Vì sao?** $0$ không dương cũng không âm. **Sửa lại** Số nguyên dương nhỏ nhất là $1$.
+**Cho rằng $0$ là số nguyên dương.**
+
+**Dễ nhầm.** "$0$ là số nguyên dương nhỏ nhất."
+
+**Vì sao?** $0$ không dương cũng không âm.
+
+**Sửa lại.** Số nguyên dương nhỏ nhất là $1$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Nếu còn phân vân về dấu, hãy đánh dấu số ban đầu trên trục số rồi vẽ mũi tên cho từng phép cộng hoặc trừ.
 
 ### Nhận biết
 
@@ -216,7 +238,7 @@ d) $(-20)\cdot(-5)\cdot(-3)$.
 ::hint
 **Kiến thức:** hai số khác dấu thì tích âm, hai số cùng dấu thì tích dương.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định dấu của tích.
 2. Nhân các phần số tự nhiên rồi đặt dấu.
 
@@ -231,8 +253,6 @@ d) Ta nhân hai thừa số đầu trước:
 $$(-20)\cdot(-5)\cdot(-3)=[(-20)\cdot(-5)]\cdot(-3)=100\cdot(-3)=-300.$$
 
 Vậy kết quả lần lượt là $-56$; $-99$; $52$; $-300$.
-
-**Đáp số.** a) $-56$; b) $-99$; c) $52$; d) $-300$.
 :::
 
 :::exercise Nhận biết
@@ -249,7 +269,7 @@ d) $(-63)+63$.
 ::hint
 **Kiến thức:** hai quy tắc cộng hai số nguyên cùng dấu và khác dấu; hai số đối nhau có tổng bằng $0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xem hai số cùng dấu hay khác dấu.
 2. Cùng dấu âm: cộng hai phần số, đặt dấu "$-$". Khác dấu: lấy phần số lớn trừ phần số nhỏ, đặt dấu của số có phần số lớn hơn.
 
@@ -263,8 +283,6 @@ c) Hai số khác dấu, $45>18$ nên tổng mang dấu "$+$": $45+(-18)=45-18=2
 d) Hai số $-63$ và $63$ đối nhau nên $(-63)+63=0$.
 
 Vậy kết quả lần lượt là $-45$; $-17$; $27$; $0$.
-
-**Đáp số.** a) $-45$; b) $-17$; c) $27$; d) $0$.
 :::
 
 ### Thông hiểu
@@ -275,7 +293,7 @@ Trong các số $-6$; $0$; $15$; $-1$; $8$; $-20$, số nào là số nguyên â
 ::hint
 **Kiến thức:** số nguyên âm có dấu "$-$" đứng trước một số tự nhiên khác $0$; số $0$ không âm không dương.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chọn ra các số có dấu "$-$".
 2. Đừng xếp số $0$ vào nhóm nào.
 
@@ -287,8 +305,6 @@ Các số $15$ và $8$ là số nguyên dương.
 Số $0$ không là số nguyên âm, cũng không là số nguyên dương.
 
 Vậy số nguyên âm: $-6$; $-1$; $-20$; số nguyên dương: $15$; $8$.
-
-**Đáp số.** Âm: $-6$; $-1$; $-20$. Dương: $15$; $8$.
 :::
 
 :::exercise Thông hiểu
@@ -301,7 +317,7 @@ b) $43\cdot(-28)+43\cdot(-72)$.
 ::hint
 **Kiến thức:** $8\cdot125=1000$; tính chất phân phối $a\cdot b+a\cdot c=a\cdot(b+c)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Câu a): nhóm hai thừa số có tích tròn nghìn.
 2. Câu b): đặt thừa số chung ra ngoài.
 
@@ -317,8 +333,6 @@ $$\begin{aligned}
 \end{aligned}$$
 
 Vậy kết quả lần lượt là $19\,000$ và $-4300$.
-
-**Đáp số.** a) $19\,000$; b) $-4300$.
 :::
 
 :::exercise Thông hiểu
@@ -331,7 +345,7 @@ b) $x:(-4)=-9$.
 ::hint
 **Kiến thức:** thừa số chưa biết bằng tích chia cho thừa số đã biết; số bị chia bằng thương nhân với số chia.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định vai trò của $x$ trong phép tính.
 2. Viết phép tính tìm $x$, chú ý dấu.
 
@@ -349,8 +363,6 @@ $$x=(-9)\cdot(-4)=36.$$
 Thử lại: $(-6)\cdot(-7)=42$ và $36:(-4)=-9$, đều đúng.
 
 Vậy a) $x=-7$; b) $x=36$.
-
-**Đáp số.** a) $x=-7$; b) $x=36$.
 :::
 
 ### Vận dụng
@@ -365,7 +377,7 @@ b) $(-1)\cdot(-2)\cdot(-3)\cdot(-4)\cdot(-5)$.
 ::hint
 **Kiến thức:** trong một tích các số khác $0$, số thừa số âm chẵn thì tích dương, lẻ thì tích âm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đếm số thừa số âm.
 2. Kết luận về dấu của tích.
 
@@ -379,8 +391,6 @@ b) Tích có $5$ thừa số âm. Bốn thừa số đầu cho tích dương, nh
 Do đó $(-1)\cdot(-2)\cdot(-3)\cdot(-4)\cdot(-5)<0$.
 
 Vậy tích ở câu a) lớn hơn $0$, tích ở câu b) nhỏ hơn $0$.
-
-**Đáp số.** a) Lớn hơn $0$; b) nhỏ hơn $0$.
 :::
 
 :::exercise Vận dụng
@@ -389,7 +399,7 @@ Một tủ cấp đông đang ở $6^\circ\text{C}$. Khi bật máy, cứ mỗi 
 ::hint
 **Kiến thức:** mỗi phút nhiệt độ thay đổi $-4^\circ\text{C}$; sau $5$ phút thay đổi $5\cdot(-4)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính tổng mức thay đổi nhiệt độ sau $5$ phút.
 2. Cộng với nhiệt độ ban đầu.
 
@@ -403,8 +413,6 @@ Nhiệt độ trong tủ lúc đó là
 $$6+(-20)=-14\ (^\circ\text{C}).$$
 
 Vậy sau $5$ phút, nhiệt độ trong tủ là $-14^\circ\text{C}$.
-
-**Đáp số.** $-14^\circ\text{C}$.
 :::
 
 :::exercise Vận dụng
@@ -413,7 +421,7 @@ Trong một cuộc thi có $20$ câu hỏi, mỗi câu trả lời đúng đư�
 ::hint
 **Kiến thức:** bị trừ $2$ điểm nghĩa là được $-2$ điểm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính điểm của các câu đúng và điểm của các câu sai.
 2. Cộng các kết quả lại.
 
@@ -428,8 +436,6 @@ Tổng số điểm của bạn An là
 $$70+(-10)+0=60\ (\text{điểm}).$$
 
 Vậy bạn An được $60$ điểm.
-
-**Đáp số.** $60$ điểm.
 :::
 
 ### Vận dụng cao
@@ -440,12 +446,13 @@ Trên trục số, điểm $A$ biểu diễn số $-2$. Điểm $B$ cách điể
 ::hint
 **Kiến thức:** đi sang phải thì số tăng, đi sang trái thì số giảm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xét trường hợp $B$ nằm bên phải $A$.
 2. Xét trường hợp $B$ nằm bên trái $A$.
 
 ::solution
-Có hai trường hợp.
+
+Khoảng cách cho biết bạn đi bao xa, còn hướng đi thì đề để ngỏ. Hãy đánh dấu điểm xuất phát trước khi tính.
 
 Nếu $B$ nằm bên phải $A$: từ $-2$ đi sang phải $5$ đơn vị, ta lần lượt qua $-1$; $0$; $1$; $2$; $3$. Do đó $B$ biểu diễn số $3$.
 
@@ -468,10 +475,10 @@ Nếu chỉ lặn, tàu ở $-52$ m. Mỗi lần đổi sang nổi tăng 12 m. S
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Tập hợp các số nguyên](lesson:set-of-integers)
 - [Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc](lesson:add-subtract-integers)
 - [Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên](lesson:multiplying-integers)
 
-Làm [bài kiểm tra ôn chương](review:g6-integers), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-integers). Bạn cũng có thể chọn mức luyện tập bên dưới.

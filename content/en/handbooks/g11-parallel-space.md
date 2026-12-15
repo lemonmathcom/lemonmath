@@ -50,7 +50,7 @@ Take a plane $(P)$ and a line $l$ that meets $(P)$. For every point $M$ in space
 ### Problem 1. Lines and planes in space
 
 :::example
-Take a pyramid $S.ABCD$ whose base is a quadrilateral $ABCD$ such that $AB$ meets $CD$ at $E$. Take a point $M$ on the edge $SD$. Find the point where the line $SC$ meets the plane $(MAB)$.
+The base of pyramid $S.ABCD$ is a convex quadrilateral. The lines $AB$ and $CD$ meet at $E$. Let $M$ lie strictly between $S$ and $D$. Find the point where the line $SC$ meets the plane $(MAB)$.
 
 **What you need:** choose an auxiliary plane containing $SC$, namely $(SCD)$; find the line of intersection of $(SCD)$ and $(MAB)$.
 
@@ -64,7 +64,7 @@ To find the point where $SC$ meets $(MAB)$, we choose the auxiliary plane contai
 
 The point $M\in SD$ and $SD\subset(SCD)$, so $M\in(SCD)$; also $M\in(MAB)$. The point $E\in CD$ and $CD\subset(SCD)$, so $E\in(SCD)$; also $E\in AB$ and $AB\subset(MAB)$, so $E\in(MAB)$. The points $M$, $E$ are two distinct common points, so the line of intersection of $(SCD)$ and $(MAB)$ is the line $ME$.
 
-In the plane $(SCD)$, the lines $ME$ and $SC$ meet at a point $N$. Since $N\in ME\subset(MAB)$ and $N\in SC$, $N$ is the point where $SC$ meets $(MAB)$.
+Since the base is convex, $E$ lies outside segment $CD$. In triangle $DSC$, the line through $M$ parallel to $SC$ meets $DC$ strictly between $D$ and $C$. Hence $ME$ cannot be parallel to $SC$. Both lines lie in the plane $(SCD)$, so they meet at a point $N$. Since $N\in ME\subset(MAB)$ and $N\in SC$, $N$ is the point where $SC$ meets $(MAB)$.
 
 So the point where $SC$ meets $(MAB)$ is $N=SC\cap ME$.
 

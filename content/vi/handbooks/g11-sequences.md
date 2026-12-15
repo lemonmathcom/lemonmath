@@ -3,14 +3,12 @@ title: "Dãy số, cấp số cộng và cấp số nhân"
 slug: day-so-cap-so-cong-va-cap-so-nhan-lop-11
 grade: 11
 chapter: sequences
-description: "Ôn Toán lớp 11 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một kế hoạch chạy bộ tăng đều 500 m mỗi tuần khác thế nào với kế hoạch tăng 10% mỗi tuần? Hãy thử viết ba số hạng đầu và so sánh cả hiệu lẫn thương của hai số hạng liên tiếp."
+description: "Toán lớp 11 • Dãy số, cấp số cộng và cấp số nhân. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một kế hoạch chạy bộ tăng đều 500 m mỗi tuần khác thế nào với kế hoạch tăng 10% mỗi tuần? Hãy thử viết ba số hạng đầu và so sánh cả hiệu lẫn thương của hai số hạng liên tiếp.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Với $u_n=\sin\dfrac{n\pi}{2}$, bạn sẽ tìm số hạng thứ $2027$ thế nào nếu chỉ được viết ra vài số hạng đầu?
 
 ## Kiến thức cần nhớ
 
@@ -49,7 +47,7 @@ Một rạp chiếu phim có hàng ghế thứ nhất gồm $20$ ghế, mỗi h�
 
 **Kiến thức:** $a_1=20$ và $a_{n+1}=a_n+2$; từ $a_1$ đến $a_n$ cộng $2$ đúng $n-1$ lần.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $a_n$ theo $n$.
 2. Tính $a_{15}$ và giải $a_n=40$.
 
@@ -68,8 +66,6 @@ $$18+2n=40\iff2n=22\iff n=11.$$
 Giá trị $n=11$ là số nguyên dương (thoả mãn điều kiện).
 
 Vậy $a_n=18+2n$; hàng thứ $15$ có $48$ ghế; hàng thứ $11$ có $40$ ghế.
-
-**Đáp số.** $a_n=18+2n$; hàng thứ $15$ có $48$ ghế; hàng thứ $11$ có $40$ ghế.
 :::
 
 ### Dạng 2. Cấp số cộng
@@ -79,7 +75,7 @@ Tính tổng $2+5+8+\dots+98$.
 
 **Kiến thức:** đây là cấp số cộng $u_1=2$, $d=3$; tìm số số hạng trước khi tính tổng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Giải $2+3(n-1)=98$ để tìm $n$.
 2. Dùng $S_n=\dfrac{n(u_1+u_n)}{2}$.
 
@@ -95,8 +91,6 @@ Vậy tổng có $33$ số hạng, $u_{33}=98$.
 $$S_{33}=\frac{33\cdot(2+98)}2=\frac{33\cdot100}2=1650.$$
 
 Vậy $2+5+8+\dots+98=1650$.
-
-**Đáp số.** $1650$.
 :::
 
 ### Dạng 3. Cấp số nhân
@@ -106,7 +100,7 @@ Tính a) $5+10+20+\dots$ ($8$ số hạng); b) tổng $5$ số hạng đầu c�
 
 **Kiến thức:** $S_n=\dfrac{u_1\left(1-q^n\right)}{1-q}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định $u_1$, $q$, $n$ trong từng câu.
 2. Thay vào công thức.
 
@@ -140,22 +134,48 @@ Vậy năm số hạng đầu là $\dfrac12, 1, \dfrac54, \dfrac75, \dfrac32$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Nhầm $n-1$ thành $n$ trong công thức số hạng tổng quát.** **Dòng sai** $u_n=u_1+nd$. **Vì sao?** Với $n=1$ công thức cho $u_1+d$ chứ không phải $u_1$. **Sửa lại** $u_n=u_1+(n-1)d$.
+**Nhầm $n-1$ thành $n$ trong công thức số hạng tổng quát.**
+
+**Dễ nhầm.** $u_n=u_1+nd$.
+
+**Vì sao?** Với $n=1$ công thức cho $u_1+d$ chứ không phải $u_1$.
+
+**Sửa lại.** $u_n=u_1+(n-1)d$.
 :::
 
 :::warning
-**Nhầm số mũ $n-1$ thành $n$.** **Dòng sai** $u_n=u_1q^n$. **Vì sao?** Với $n=1$ công thức cho $u_1q$ chứ không phải $u_1$. **Sửa lại** $u_n=u_1q^{n-1}$.
+**Nhầm số mũ $n-1$ thành $n$.**
+
+**Dễ nhầm.** $u_n=u_1q^n$.
+
+**Vì sao?** Với $n=1$ công thức cho $u_1q$ chứ không phải $u_1$.
+
+**Sửa lại.** $u_n=u_1q^{n-1}$.
 :::
 
 :::warning
-**Chỉ kiểm tra hai số hạng đầu rồi kết luận là cấp số cộng.** **Dòng sai** dãy $1, 3, 5, 8$ là cấp số cộng vì $3-1=5-3=2$. **Vì sao?** Hiệu tiếp theo là $8-5=3\ne2$. **Sửa lại** Phải kiểm tra $u_{k+1}-u_k$ bằng nhau với mọi $k$.
+**Chỉ kiểm tra hai số hạng đầu rồi kết luận là cấp số cộng.**
+
+**Dễ nhầm.** Dãy $1, 3, 5, 8$ là cấp số cộng vì $3-1=5-3=2$.
+
+**Vì sao?** Hiệu tiếp theo là $8-5=3\ne2$.
+
+**Sửa lại.** Phải kiểm tra $u_{k+1}-u_k$ bằng nhau với mọi $k$.
 :::
 
 :::warning
-**Chỉ kiểm tra hai số hạng đầu rồi kết luận là cấp số nhân.** **Dòng sai** $1, 2, 4, 9$ là cấp số nhân vì $\dfrac21=\dfrac42=2$. **Vì sao?** Thương tiếp theo là $\dfrac94\ne2$. **Sửa lại** Phải kiểm tra $\dfrac{u_{k+1}}{u_k}$ bằng nhau với mọi $k$.
+**Chỉ kiểm tra hai số hạng đầu rồi kết luận là cấp số nhân.**
+
+**Dễ nhầm.** $1, 2, 4, 9$ là cấp số nhân vì $\dfrac21=\dfrac42=2$.
+
+**Vì sao?** Thương tiếp theo là $\dfrac94\ne2$.
+
+**Sửa lại.** Phải kiểm tra $\dfrac{u_{k+1}}{u_k}$ bằng nhau với mọi $k$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Viết ba số hạng đầu từ công thức tổng quát. Kiểm tra chỉ số bắt đầu và đếm số lần bạn đã cộng công sai hoặc nhân công bội.
 
 ### Nhận biết
 
@@ -165,7 +185,7 @@ Chứng minh dãy số $(u_n)$ với $u_n=3n-5$ là cấp số cộng. Tìm $u_1
 ::hint
 **Kiến thức:** dãy là cấp số cộng nếu $u_{n+1}-u_n$ là hằng số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $u_{n+1}-u_n$.
 2. Tính $u_1$.
 
@@ -178,8 +198,6 @@ Hiệu này không phụ thuộc vào $n$ nên $(u_n)$ là cấp số cộng v�
 Số hạng đầu là $u_1=3\cdot1-5=-2$.
 
 Vậy $(u_n)$ là cấp số cộng với $u_1=-2$ và công sai $d=3$.
-
-**Đáp số.** Cấp số cộng với $u_1=-2$, $d=3$.
 :::
 
 :::exercise Nhận biết
@@ -188,7 +206,7 @@ Chứng minh dãy số $(u_n)$ với $u_n=5\cdot(-2)^n$ là cấp số nhân. T�
 ::hint
 **Kiến thức:** dãy là cấp số nhân nếu $\dfrac{u_{n+1}}{u_n}$ là hằng số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\dfrac{u_{n+1}}{u_n}$.
 2. Tính $u_1$.
 
@@ -202,8 +220,6 @@ không phụ thuộc vào $n$. Do đó $(u_n)$ là cấp số nhân với công 
 Số hạng đầu là $u_1=5\cdot(-2)^1=-10$.
 
 Vậy $(u_n)$ là cấp số nhân với $u_1=-10$ và công bội $q=-2$.
-
-**Đáp số.** Cấp số nhân với $u_1=-10$, $q=-2$.
 :::
 
 ### Thông hiểu
@@ -214,7 +230,7 @@ Cho dãy số $(u_n)$ với $u_n=n^2-3n$. Viết năm số hạng đầu. Số $
 ::hint
 **Kiến thức:** thay $n$ vào công thức; $28$ là số hạng khi phương trình $u_n=28$ có nghiệm nguyên dương.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $u_1, \dots, u_5$.
 2. Giải $n^2-3n=28$ và chọn nghiệm nguyên dương.
 
@@ -228,8 +244,6 @@ $$\begin{aligned}n^2-3n&=28\\n^2-3n-28&=0\\ (n-7)(n+4)&=0.\end{aligned}$$
 Suy ra $n=7$ hoặc $n=-4$. Chỉ có $n=7$ là số nguyên dương (thoả mãn điều kiện); $n=-4$ bị loại. Kiểm tra: $u_7=49-21=28$.
 
 Vậy năm số hạng đầu là $-2, -2, 0, 4, 10$; số $28$ là số hạng của dãy và là số hạng thứ $7$.
-
-**Đáp số.** $-2, -2, 0, 4, 10$; $28$ là số hạng thứ $7$.
 :::
 
 :::exercise Thông hiểu
@@ -238,7 +252,7 @@ Cho cấp số nhân có $u_2=-6$ và $u_5=48$. Tìm $u_1$, công bội $q$ và 
 ::hint
 **Kiến thức:** $u_5=u_2\cdot q^3$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm $q$ từ $q^3=\dfrac{u_5}{u_2}$.
 2. Tính $u_1=\dfrac{u_2}{q}$, rồi $u_8$.
 
@@ -256,8 +270,6 @@ Khi đó
 $$u_8=u_1q^7=3\cdot(-2)^7=3\cdot(-128)=-384.$$
 
 Vậy $u_1=3$, công bội $q=-2$ và $u_8=-384$.
-
-**Đáp số.** $u_1=3$, $q=-2$, $u_8=-384$.
 :::
 
 :::exercise Thông hiểu
@@ -266,7 +278,7 @@ Tìm $x$ để ba số $1$, $x+2$, $3x+4$ theo thứ tự lập thành một c�
 ::hint
 **Kiến thức:** ba số $a, b, c$ lập cấp số nhân khi $b^2=ac$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $(x+2)^2=1\cdot(3x+4)$.
 2. Giải phương trình bậc hai rồi thử lại.
 
@@ -302,7 +314,7 @@ d) $u_7=-\dfrac19$.
 ::hint
 **Kiến thức:** $q=\dfrac{u_2}{u_1}$; $u_n=u_1q^{n-1}$; dãy giảm khi $u_{n+1}<u_n$ với mọi $n$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm $q$ và $u_n$.
 2. c) So sánh $u_1$ và $u_2$, rồi $u_2$ và $u_3$.
 3. d) Tính $u_7$.
@@ -339,7 +351,7 @@ d) $1\le u_n<2$ với mọi $n$.
 ::hint
 **Kiến thức:** $u_n=2-\dfrac1n$; xét dấu $u_{n+1}-u_n$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Thay $n=4$.
 2. b) Tính $u_{n+1}-u_n=\dfrac1n-\dfrac{1}{n+1}$.
 3. c), d) Dùng $0<\dfrac1n\le1$.
@@ -377,7 +389,7 @@ d) Tổng $10$ số hạng đầu bằng $-130$.
 ::hint
 **Kiến thức:** $u_n=u_1+(n-1)d$; $S_n=\dfrac{n\left[2u_1+(n-1)d\right]}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm $d$ và $u_n$.
 2. c) Giải $u_n=-45$.
 3. d) Tính $S_{10}$.
@@ -407,11 +419,14 @@ Cho dãy số $(u_n)$ với $u_n=\sin\dfrac{n\pi}{2}$. Viết sáu số hạng �
 ::hint
 **Kiến thức:** hàm số $\sin$ tuần hoàn với chu kì $2\pi$; góc $\dfrac{n\pi}{2}$ tăng thêm $2\pi$ khi $n$ tăng thêm $4$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\sin\dfrac{\pi}{2}$, $\sin\pi$, $\sin\dfrac{3\pi}{2}$, ...
 2. Tìm số dư của $2027$ khi chia cho $4$.
 
 ::solution
+
+Hãy tìm xem sau bao nhiêu bước thì góc trong hàm sin tăng đúng một vòng. Khi đó, một nhóm nhỏ số hạng sẽ cho biết cả dãy.
+
 Sáu số hạng đầu. Thay $n=1,\dots,6$ vào $u_n=\sin\dfrac{n\pi}{2}$:
 $$\begin{aligned}u_1&=\sin\frac\pi2=1,&u_2&=\sin\pi=0,&u_3&=\sin\frac{3\pi}2=-1,\\u_4&=\sin2\pi=0,&u_5&=\sin\frac{5\pi}2=1,&u_6&=\sin3\pi=0.\end{aligned}$$
 
@@ -422,8 +437,6 @@ $$u_{n+4}=\sin\left(\frac{n\pi}{2}+2\pi\right)=\sin\frac{n\pi}{2}=u_n,$$
 nên dãy tuần hoàn với chu kì $4$: $u_n=u_{n+4}=u_{n+8}=\cdots$. Vì $2027=4\cdot506+3$ nên $u_{2027}=u_3=-1$.
 
 Vậy sáu số hạng đầu là $1, 0, -1, 0, 1, 0$; dãy bị chặn; $u_{2027}=-1$.
-
-**Đáp số.** $1, 0, -1, 0, 1, 0$; dãy bị chặn; $u_{2027}=-1$.
 :::
 
 :::exercise Vận dụng cao
@@ -436,10 +449,10 @@ $a_n=2+0,5(n-1)$. $a_n\ge5\Rightarrow n\ge7$. $a_8=5,5$; $S_8=4(2+5,5)=30$ km. K
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Dãy số](lesson:sequences-intro)
 - [Cấp số cộng](lesson:arithmetic-progressions)
 - [Cấp số nhân](lesson:geometric-progressions)
 
-Làm [bài kiểm tra ôn chương](review:sequences), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:sequences). Bạn cũng có thể chọn mức luyện tập bên dưới.

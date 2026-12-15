@@ -3,12 +3,12 @@ title: "Mẫu số liệu ghép nhóm: số đo xu thế trung tâm"
 slug: mau-so-lieu-ghep-nhom-so-do-xu-the-trung-tam-lop-11
 grade: 11
 chapter: grouped-central
-description: "Ôn Toán lớp 11 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Bạn có thể ước lượng điểm trung bình khi chỉ biết số bạn trong từng khoảng điểm không? Hãy bắt đầu bằng giá trị đại diện của mỗi nhóm."
+description: "Toán lớp 11 • Mẫu số liệu ghép nhóm: số đo xu thế trung tâm. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Bạn có thể ước lượng điểm trung bình khi chỉ biết số bạn trong từng khoảng điểm không? Hãy bắt đầu bằng giá trị đại diện của mỗi nhóm.
+Một cửa hàng ghi doanh thu trong $30$ ngày nhưng chỉ giữ lại số ngày trong từng khoảng tiền. Bạn còn có thể ước lượng trung vị và mốt bằng cách nào?
 
 ## Kiến thức cần nhớ
 
@@ -55,7 +55,7 @@ b) Giả sử các bạn trong mỗi nhóm có chiều cao phân bố đều, h�
 
 **Kiến thức:** giá trị đại diện là trung điểm của nhóm; $162{,}5$ là trung điểm của nhóm $[160; 165)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính trung điểm của từng nhóm.
 2. Cộng các nhóm hoàn toàn nằm dưới $162{,}5$ với một nửa nhóm $[160; 165)$.
 
@@ -73,8 +73,6 @@ $$\frac{14}{2}=7\ (\text{bạn}).$$
 Do đó số bạn cao dưới $162{,}5$ cm là khoảng $14+7=21$ bạn.
 
 Vậy các giá trị đại diện là $152{,}5; 157{,}5; 162{,}5; 167{,}5; 172{,}5$ và có khoảng $21$ bạn cao dưới $162{,}5$ cm.
-
-**Đáp số.** a) $152{,}5; 157{,}5; 162{,}5; 167{,}5; 172{,}5$; b) khoảng $21$ bạn.
 :::
 
 ### Dạng 2. Các số đặc trưng đo xu thế trung tâm
@@ -92,12 +90,14 @@ d) Mốt $M_o=22{,}5$.
 
 **Kiến thức:** tần số tích luỹ là $4, 13, 23, 28, 30$; $\dfrac n4=7{,}5$, $\dfrac n2=15$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tìm nhóm đầu tiên có $C_p\ge7{,}5$.
 2. b) Tính $M_e$ ở nhóm $[20; 25)$.
 3. c), d) Tính $\bar{x}$ và $M_o$.
 
 **Lời giải**
+
+Trung vị phụ thuộc vào vị trí của các quan sát, còn mốt phụ thuộc vào mức tập trung. Ta cần nhìn cả tần số lẫn tần số tích lũy.
 
 Cỡ mẫu là $n=4+9+10+5+2=30$. Tần số tích luỹ là $4$, $13$, $23$, $28$, $30$. Độ rộng nhóm là $h=5$.
 
@@ -168,18 +168,38 @@ Vậy $M_e=20$, $Q_1\approx12{,}86$, $Q_3\approx28{,}33$ phút.
 ## Những lỗi dễ mắc
 
 :::warning
-**Chia nhóm chồng lấn hoặc bỏ trống.** **Dòng sai** các nhóm $[10; 20]$ và $[20; 30]$. **Vì sao?** Số liệu bằng $20$ thuộc cả hai nhóm nên bị đếm hai lần. **Sửa lại** Dùng các nửa khoảng $[10; 20)$, $[20; 30)$.
+**Chia nhóm chồng lấn hoặc bỏ trống.**
+
+**Dễ nhầm.** Các nhóm $[10; 20]$ và $[20; 30]$.
+
+**Vì sao?** Số liệu bằng $20$ thuộc cả hai nhóm nên bị đếm hai lần.
+
+**Sửa lại.** Dùng các nửa khoảng $[10; 20)$, $[20; 30)$.
 :::
 
 :::warning
-**Quên nhân với tần số khi tính số trung bình.** Xét năm nhóm có tần số lần lượt là $6,14,12,6,2$. **Dòng sai** $\bar{x}=\dfrac{5+15+25+35+45}{5}=25$. **Vì sao?** Cách này coi mỗi nhóm có cùng số bạn. **Sửa lại** $\bar{x}=\dfrac{6\cdot5+14\cdot15+12\cdot25+6\cdot35+2\cdot45}{40}=21$.
+**Quên nhân với tần số khi tính số trung bình.** Xét năm nhóm có tần số lần lượt là $6,14,12,6,2$.
+
+**Dễ nhầm.** $\bar{x}=\dfrac{5+15+25+35+45}{5}=25$.
+
+**Vì sao?** Cách này coi mỗi nhóm có cùng số bạn.
+
+**Sửa lại.** $\bar{x}=\dfrac{6\cdot5+14\cdot15+12\cdot25+6\cdot35+2\cdot45}{40}=21$.
 :::
 
 :::warning
-**Nhầm tần số với tần số tương đối.** **Dòng sai** nhóm có $14$ bạn trong $40$ bạn chiếm $14\%$. **Vì sao?** $14$ là số bạn, không phải phần trăm. **Sửa lại** $\dfrac{14}{40}\cdot100\%=35\%$.
+**Nhầm tần số với tần số tương đối.**
+
+**Dễ nhầm.** Nhóm có $14$ bạn trong $40$ bạn chiếm $14\%$.
+
+**Vì sao?** $14$ là số bạn, không phải phần trăm.
+
+**Sửa lại.** $\dfrac{14}{40}\cdot100\%=35\%$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Hãy xác định nhóm chứa trung vị bằng tần số tích lũy trước khi nội suy. Giá trị ước lượng phải nằm trong khoảng giới hạn bởi hai đầu mút của nhóm.
 
 ### Nhận biết
 
@@ -189,7 +209,7 @@ Chiều cao (cm) của $20$ bạn: $152, 158, 161, 165, 149, 170, 155, 162, 168,
 ::hint
 **Kiến thức:** mỗi số liệu thuộc đúng một nhóm dạng $[a; b)$; kiểm tra tổng các tần số bằng $20$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi số, xác định nhóm chứa nó (chú ý $150$ thuộc $[150; 155)$).
 2. Đếm tần số rồi cộng lại để kiểm tra.
 
@@ -225,7 +245,7 @@ Cho mẫu số liệu ghép nhóm cỡ $50$ về chiều cao (cm): $[140; 150)$ 
 ::hint
 **Kiến thức:** $f_i=\dfrac{m_i}{n}\cdot100\%$; tần số tích luỹ là tổng cộng dồn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia từng tần số cho $50$ rồi nhân $100\%$.
 2. Cộng dồn các tần số.
 
@@ -264,7 +284,7 @@ b) $[40; 45)$, $[45; 50)$, $[55; 60)$, $[60; 65)$.
 ::hint
 **Kiến thức:** các nhóm phải liên tiếp, không chồng lấn và không bỏ trống.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xét đầu mút phải của mỗi nhóm có trùng đầu mút trái của nhóm kế không.
 2. Xem có khoảng nào chưa được phủ không.
 
@@ -276,8 +296,6 @@ a) Nhóm $[45; 50]$ chứa cả số $50$. Số $50$ cũng thuộc nhóm $[50; 5
 b) Sau nhóm $[45; 50)$ là nhóm $[55; 60)$, nên các số liệu từ $50$ đến dưới $55$ không thuộc nhóm nào. Ta sửa bằng cách thêm nhóm $[50; 55)$, được các nhóm $[40; 45)$, $[45; 50)$, $[50; 55)$, $[55; 60)$, $[60; 65)$.
 
 Vậy ở bảng a) lỗi là chồng lấn tại $50$, sửa thành $[45; 50)$; ở bảng b) lỗi là thiếu nhóm $[50; 55)$, sửa bằng cách thêm nhóm này.
-
-**Đáp số.** a) Chồng lấn tại $50$; sửa $[45; 50)$. b) Thiếu $[50; 55)$; thêm nhóm này.
 :::
 
 :::exercise Thông hiểu
@@ -286,7 +304,7 @@ Giả sử lượng nước sinh hoạt tiêu thụ mỗi tháng ($\text{m}^3$) 
 ::hint
 **Kiến thức:** tần số tích luỹ của nhóm $[10; 15)$ cho số hộ dùng dưới $15\ \text{m}^3$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng các tần số của ba nhóm đầu.
 2. Chia cho $50$ rồi nhân $100\%$.
 
@@ -300,8 +318,6 @@ Cỡ mẫu là $50$ hộ nên tỉ lệ phần trăm cần tìm là
 $$\frac{38}{50}\cdot100\%=76\%.$$
 
 Vậy có $76\%$ số hộ dùng dưới $15\ \text{m}^3$ một tháng.
-
-**Đáp số.** $76\%$.
 :::
 
 :::exercise Thông hiểu
@@ -310,7 +326,7 @@ Cho mẫu số liệu ghép nhóm: $[0; 10)$ có $5$, $[10; 20)$ có $x$, $[20; 
 ::hint
 **Kiến thức:** $n=25+x$; giá trị đại diện là $5, 15, 25, 35$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $\bar{x}$ theo $x$.
 2. Giải phương trình $\bar{x}=20$.
 
@@ -326,8 +342,6 @@ $$\frac{575+15x}{25+x}=20\iff575+15x=500+20x\iff5x=75\iff x=15.$$
 Giá trị $x=15$ là số nguyên dương nên thoả mãn.
 
 Vậy $x=15$.
-
-**Đáp số.** $x=15$.
 :::
 
 ### Vận dụng
@@ -346,7 +360,7 @@ d) Tần số tích luỹ của nhóm $[30; 40)$ là $38$.
 ::hint
 **Kiến thức:** tần số tương đối là $\dfrac{m_i}{n}\cdot100\%$ với $n=40$; tần số tích luỹ là tổng cộng dồn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) So sánh các tần số.
 2. b) Tính $\dfrac{12}{40}$.
 3. c), d) Cộng dồn các tần số.
@@ -373,7 +387,7 @@ Chứng minh rằng nếu các nhóm của một mẫu số liệu ghép nhóm c
 ::hint
 **Kiến thức:** nhóm thứ $i$ là $[a_i; a_i+h)$ và nhóm kế tiếp bắt đầu từ $a_{i+1}=a_i+h$; ở bài cấp số cộng, dãy có hiệu liên tiếp không đổi là cấp số cộng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết giá trị đại diện $c_i$ và $c_{i+1}$.
 2. Tính $c_{i+1}-c_i$.
 
@@ -400,7 +414,7 @@ Một mẫu số liệu ghép nhóm có $k$ nhóm cùng độ rộng $h$, tất 
 ::hint
 **Kiến thức:** các giá trị đại diện lập thành cấp số cộng công sai $h$; tổng $k$ số hạng đầu của cấp số cộng là $S_k=\dfrac{k(c_1+c_k)}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với cùng tần số $m$, $n=km$ và $\bar{x}=\dfrac{c_1+\dots+c_k}{k}$.
 2. Dùng $c_1=a_1+\dfrac h2$ và $c_k=a_{k+1}-\dfrac h2$.
 
@@ -430,7 +444,7 @@ Một bảng tần số ghép nhóm có năm nhóm $[0; 10)$, $[10; 20)$, $[20; 
 ::hint
 **Kiến thức:** $f_i=\dfrac{m_i}{n}\cdot100\%$ cho phép tìm $n$; tần số tích luỹ và tổng các tần số bằng $n$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Từ $\dfrac{18}{n}=36\%$ tìm $n$.
 2. Tìm tần số nhóm $[10; 20)$ từ tần số tích luỹ $14$.
 3. Tìm tần số nhóm $[30; 40)$ từ tổng bằng $n$.
@@ -462,9 +476,9 @@ $n=26$, tổng các tích của tần số với giá trị đại diện $700$:
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Mẫu số liệu ghép nhóm](lesson:grouped-data)
 - [Các số đặc trưng đo xu thế trung tâm](lesson:grouped-central-tendency)
 
-Làm [bài kiểm tra ôn chương](review:grouped-central), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:grouped-central). Bạn cũng có thể chọn mức luyện tập bên dưới.

@@ -3,14 +3,12 @@ title: "Phương pháp toạ độ trong không gian"
 slug: phuong-phap-toa-do-trong-khong-gian-lop-12
 grade: 12
 chapter: coordinates-space
-description: "Ôn Toán lớp 12 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Ba điểm không thẳng hàng xác định duy nhất một mặt phẳng. Bạn sẽ chọn vectơ nào để viết phương trình mặt phẳng đó và kiểm tra xem một điểm khác có thuộc mặt phẳng hay không?"
+description: "Toán lớp 12 • Phương pháp toạ độ trong không gian. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Ba điểm không thẳng hàng xác định duy nhất một mặt phẳng. Bạn sẽ chọn vectơ nào để viết phương trình mặt phẳng đó và kiểm tra xem một điểm khác có thuộc mặt phẳng hay không?
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Máy bay bay thẳng, mỗi giây dịch chuyển theo vectơ $(80;60;10)$ tính bằng mét. Khi máy bay đạt độ cao $1\,500$ m, hình chiếu của nó trên mặt đất cách điểm cất cánh bao xa?
 
 ## Kiến thức cần nhớ
 
@@ -72,7 +70,7 @@ Một mặt phẳng cắt các trục $Ox$, $Oy$, $Oz$ lần lượt tại $(2; 
 
 **Kiến thức:** phương trình theo đoạn chắn $\dfrac{x}{a}+\dfrac{y}{b}+\dfrac{z}{c}=1$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay $a=2$, $b=-3$, $c=6$.
 2. Nhân hai vế với $6$ để bỏ mẫu.
 
@@ -90,8 +88,6 @@ $$3x-2y+z=6\iff 3x-2y+z-6=0.$$
 Kiểm tra: thay $(2; 0; 0)$, $(0; -3; 0)$, $(0; 0; 6)$ vào vế trái, ta lần lượt có $6-6=0$, $6-6=0$, $6-6=0$ (thoả mãn).
 
 Vậy phương trình tổng quát của mặt phẳng là $3x-2y+z-6=0$.
-
-**Đáp số.** $3x-2y+z-6=0$.
 :::
 
 ### Dạng 2. Phương trình đường thẳng trong không gian
@@ -101,11 +97,13 @@ Một máy bay cất cánh từ điểm $O(0; 0; 0)$ và bay thẳng, mỗi giâ
 
 **Kiến thức:** vị trí sau $t$ giây là $(80t; 60t; 10t)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Giải $10t=1500$.
 2. Hình chiếu trên mặt đất là $(80t; 60t; 0)$; tính khoảng cách tới $O$.
 
 **Lời giải**
+
+Tọa độ thứ ba giúp xác định thời gian bay. Hai tọa độ đầu cho biết máy bay đã đi xa bao nhiêu theo từng phương trên mặt đất.
 
 Gọi $t$ (giây) là thời gian bay, $t>0$. Mỗi giây máy bay dịch chuyển theo vectơ $\vec{v}=(80; 60; 10)$ nên sau $t$ giây vị trí của máy bay là
 $$(80t; 60t; 10t)\ (\text{mét}).$$
@@ -120,8 +118,6 @@ $$\sqrt{12000^2+9000^2}=\sqrt{144000000+81000000}=\sqrt{225000000}=15000\ (\text
 Đổi đơn vị: $15000$ m $=15$ km.
 
 Vậy khi máy bay đạt độ cao $1500$ m, hình chiếu của nó trên mặt đất cách $O$ là $15$ kilômét.
-
-**Đáp số.** $15$.
 :::
 
 ### Dạng 3. Công thức tính góc trong không gian
@@ -131,7 +127,7 @@ Tính góc giữa hai mặt phẳng $(P): 2x-y+z-1=0$ và $(Q): x+y+2z+3=0$.
 
 **Kiến thức:** $\cos\varphi=\dfrac{|\vec{n}_1\cdot\vec{n}_2|}{|\vec{n}_1||\vec{n}_2|}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $\vec{n}_1=(2; -1; 1)$, $\vec{n}_2=(1; 1; 2)$.
 2. Tính côsin.
 
@@ -150,8 +146,6 @@ $$\cos\varphi=\frac{|3|}{\sqrt6\cdot\sqrt6}=\frac36=\frac12.$$
 Vì $0^\circ\le\varphi\le90^\circ$ nên $\varphi=60^\circ$.
 
 Vậy góc giữa hai mặt phẳng $(P)$ và $(Q)$ bằng $60^\circ$.
-
-**Đáp số.** $60^\circ$.
 :::
 
 ### Dạng 4. Phương trình mặt cầu
@@ -161,7 +155,7 @@ Viết phương trình mặt cầu đường kính $AB$ với $A(2; -1; 3)$, $B(
 
 **Kiến thức:** tâm là trung điểm của $AB$, $R=\dfrac{AB}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm trung điểm $I$.
 2. Tính $AB$ rồi $R$.
 
@@ -177,29 +171,53 @@ $$AB=\sqrt{(-2)^2+4^2+(-4)^2}=\sqrt{4+16+16}=6.$$
 Suy ra $R=\dfrac62=3$.
 
 Vậy mặt cầu có phương trình $(x-1)^2+(y-1)^2+(z-1)^2=9$.
-
-**Đáp số.** $(x-1)^2+(y-1)^2+(z-1)^2=9$.
 :::
 
 ## Những lỗi dễ mắc
 
 :::warning
-**Sai dấu khi thay điểm.** **Dòng sai** mặt phẳng qua $M(1; -2; 3)$ với $\vec{n}=(2; -1; 4)$ viết thành $2(x-1)-(y-2)+4(z-3)=0$. **Vì sao?** $y-y_0=y-(-2)=y+2$. **Sửa lại** $2(x-1)-(y+2)+4(z-3)=0$.
+**Sai dấu khi thay điểm.**
+
+**Dễ nhầm.** Mặt phẳng qua $M(1; -2; 3)$ với $\vec{n}=(2; -1; 4)$ viết thành $2(x-1)-(y-2)+4(z-3)=0$.
+
+**Vì sao?** $y-y_0=y-(-2)=y+2$.
+
+**Sửa lại.** $2(x-1)-(y+2)+4(z-3)=0$.
 :::
 
 :::warning
-**Sai dấu toạ độ tâm.** **Dòng sai** $(x+1)^2+(y-2)^2+z^2=9$ có tâm $(1; -2; 0)$. **Vì sao?** $x+1=x-(-1)$. **Sửa lại** Tâm $I(-1; 2; 0)$.
+**Sai dấu toạ độ tâm.**
+
+**Dễ nhầm.** $(x+1)^2+(y-2)^2+z^2=9$ có tâm $(1; -2; 0)$.
+
+**Vì sao?** $x+1=x-(-1)$.
+
+**Sửa lại.** Tâm $I(-1; 2; 0)$.
 :::
 
 :::warning
-**Quên $D$ hoặc quên căn trong công thức khoảng cách.** **Dòng sai** $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ hoặc $\dfrac{12}{9}$. **Vì sao?** Tử số là cả vế trái $Ax_0+By_0+Cz_0+D$, mẫu số là $\sqrt{A^2+B^2+C^2}$. **Sửa lại** $\dfrac{12}{3}=4$.
+**Quên $D$ hoặc quên căn trong công thức khoảng cách.**
+
+**Dễ nhầm.** $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ hoặc $\dfrac{12}{9}$.
+
+**Vì sao?** Tử số là cả vế trái $Ax_0+By_0+Cz_0+D$, mẫu số là $\sqrt{A^2+B^2+C^2}$.
+
+**Sửa lại.** $\dfrac{12}{3}=4$.
 :::
 
 :::warning
-**Nhầm $R$ với $R^2$.** **Dòng sai** mặt cầu tâm $I(1; -2; 3)$, bán kính $4$ là $(x-1)^2+(y+2)^2+(z-3)^2=4$. **Vì sao?** Vế phải là bình phương của bán kính, không phải chính bán kính. **Sửa lại** Vế phải là $R^2=16$.
+**Nhầm $R$ với $R^2$.**
+
+**Dễ nhầm.** Mặt cầu tâm $I(1; -2; 3)$, bán kính $4$ là $(x-1)^2+(y+2)^2+(z-3)^2=4$.
+
+**Vì sao?** Vế phải là bình phương của bán kính, không phải chính bán kính.
+
+**Sửa lại.** Vế phải là $R^2=16$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Thế tọa độ một điểm đã biết vào phương trình vừa lập. Sau đó kiểm tra riêng hướng của đường thẳng hoặc vectơ pháp tuyến của mặt phẳng.
 
 ### Nhận biết
 
@@ -209,7 +227,7 @@ Viết phương trình mặt phẳng đi qua $M(2; 1; -1)$ và có vectơ pháp 
 ::hint
 **Kiến thức:** $A(x-x_0)+B(y-y_0)+C(z-z_0)=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay $x_0=2$, $y_0=1$, $z_0=-1$ và $A=1$, $B=-3$, $C=2$.
 2. Khai triển và rút gọn.
 
@@ -223,8 +241,6 @@ $$\begin{aligned}1\cdot(x-2)-3(y-1)+2(z+1)&=0\\ x-2-3y+3+2z+2&=0\\ x-3y+2z+3&=0.
 Kiểm tra: thay toạ độ $M$ vào vế trái, ta có $2-3\cdot1+2\cdot(-1)+3=2-3-2+3=0$ (thoả mãn).
 
 Vậy phương trình mặt phẳng cần tìm là $x-3y+2z+3=0$.
-
-**Đáp số.** $x-3y+2z+3=0$.
 :::
 
 :::exercise Nhận biết
@@ -233,7 +249,7 @@ Viết phương trình mặt cầu tâm $I(-1; 2; 0)$, bán kính $3$. Điểm $
 ::hint
 **Kiến thức:** $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; so sánh $IA$ với $R$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay $a=-1$, $b=2$, $c=0$, $R=3$.
 2. Tính $IA^2$.
 
@@ -250,8 +266,6 @@ $$IA^2=2^2+1^2+2^2=9=R^2.$$
 Suy ra $IA=R$ (vì $IA>0$ và $R>0$). Do đó $A$ nằm trên mặt cầu.
 
 Vậy mặt cầu có phương trình $(x+1)^2+(y-2)^2+z^2=9$ và điểm $A$ nằm trên mặt cầu.
-
-**Đáp số.** $(x+1)^2+(y-2)^2+z^2=9$; $A$ nằm trên mặt cầu.
 :::
 
 ### Thông hiểu
@@ -262,7 +276,7 @@ Viết phương trình tham số của đường thẳng đi qua $A(2; -1; 3)$ v
 ::hint
 **Kiến thức:** $x=x_0+at$, $y=y_0+bt$, $z=z_0+ct$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết phương trình tham số.
 2. Thay $t=-1$.
 3. Tìm $t$ từ hoành độ của $B$ rồi kiểm tra hai toạ độ còn lại.
@@ -279,8 +293,6 @@ $$y=-1+4\cdot2=7,\qquad z=3-2\cdot2=-1.$$
 Các giá trị này trùng với toạ độ $y$, $z$ của $B$.
 
 Vậy điểm ứng với $t=-1$ là $(1; -5; 5)$ và $B$ thuộc đường thẳng (ứng với $t=2$).
-
-**Đáp số.** $(1; -5; 5)$; $B$ thuộc đường thẳng (ứng với $t=2$).
 :::
 
 :::exercise Thông hiểu
@@ -289,7 +301,7 @@ Tính góc giữa $d_1: x=1+t$, $y=2t$, $z=-t$ và $d_2: \dfrac{x-1}{2}=\dfrac{y
 ::hint
 **Kiến thức:** $\cos\varphi=\dfrac{|\vec{u}_1\cdot\vec{u}_2|}{|\vec{u}_1||\vec{u}_2|}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đọc $\vec{u}_1=(1; 2; -1)$, $\vec{u}_2=(2; -1; 1)$.
 2. Tính tích vô hướng và hai độ dài.
 
@@ -307,8 +319,6 @@ $$\cos\varphi=\frac{|-1|}{\sqrt6\cdot\sqrt6}=\frac16.$$
 Suy ra $\varphi\approx80{,}4^\circ$.
 
 Vậy góc giữa $d_1$ và $d_2$ khoảng $80{,}4^\circ$.
-
-**Đáp số.** Khoảng $80{,}4^\circ$.
 :::
 
 :::exercise Thông hiểu
@@ -317,7 +327,7 @@ Viết phương trình đường thẳng $d$ đi qua $M(1; -1; 2)$ và vuông g�
 ::hint
 **Kiến thức:** $d\perp(P)$ thì $\vec{u}_d=\vec{n}_P$; giao điểm: thay phương trình tham số vào $(P)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $d$ với $\vec{u}=(2; -1; 3)$.
 2. Thay vào $(P)$, giải $t$.
 
@@ -331,8 +341,6 @@ $$2(1+2t)-(-1-t)+3(2+3t)+5=14+14t=0\iff t=-1.$$
 Thay $t=-1$ vào phương trình của $d$: $x=1-2=-1$, $y=-1+1=0$, $z=2-3=-1$.
 
 Vậy giao điểm của $d$ và $(P)$ là $(-1; 0; -1)$.
-
-**Đáp số.** $(-1; 0; -1)$.
 :::
 
 ### Vận dụng
@@ -343,7 +351,7 @@ Tính góc giữa đường thẳng $\Delta: \dfrac{x-1}{2}=\dfrac{y+1}{-2}=\dfr
 ::hint
 **Kiến thức:** $(Oxy)$ có vectơ pháp tuyến $\vec{k}=(0; 0; 1)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $\vec{u}=(2; -2; 1)$, $|\vec{u}|=3$.
 2. Tính $\sin\varphi$.
 
@@ -361,8 +369,6 @@ $$\sin\varphi=\frac{|1|}{3\cdot1}=\frac13.$$
 Suy ra $\varphi\approx19{,}5^\circ$.
 
 Vậy góc giữa đường thẳng $\Delta$ và mặt phẳng $(Oxy)$ khoảng $19{,}5^\circ$.
-
-**Đáp số.** Khoảng $19{,}5^\circ$.
 :::
 
 :::exercise Vận dụng
@@ -379,7 +385,7 @@ d) Góc giữa hai đường thẳng $AC'$ và $BD$ bằng $60^\circ$.
 ::hint
 **Kiến thức:** ba công thức góc; $(A'BD): x+y+z-1=0$ (phương trình theo đoạn chắn).
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết toạ độ các vectơ $\overrightarrow{AC}$, $\overrightarrow{B'D'}$, $\overrightarrow{A'C}$, $\overrightarrow{AC'}$, $\overrightarrow{BD}$.
 2. Áp dụng đúng công thức cho từng loại góc.
 
@@ -408,7 +414,7 @@ Xét vị trí của hai đường thẳng $d_1: x=1+t$, $y=1-t$, $z=2t$ và $d_
 ::hint
 **Kiến thức:** vectơ chỉ phương không cùng phương thì giải hệ theo $t$, $s$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. So sánh $(1; -1; 2)$ và $(2; 1; -1)$.
 2. Giải hai phương trình đầu, rồi thử phương trình thứ ba.
 
@@ -425,8 +431,6 @@ Thay $t=2$, $s=1$ vào phương trình thứ ba: $2\cdot2=4$ và $5-1=4$, đẳn
 Thay $t=2$ vào $d_1$: $x=1+2=3$, $y=1-2=-1$, $z=2\cdot2=4$. (Thay $s=1$ vào $d_2$ cũng được $(3; -1; 4)$.)
 
 Vậy $d_1$ và $d_2$ cắt nhau tại điểm $(3; -1; 4)$.
-
-**Đáp số.** Cắt nhau tại $(3; -1; 4)$.
 :::
 
 ### Vận dụng cao
@@ -437,7 +441,7 @@ Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $AB=3$, $AD=4$, $SA$ 
 ::hint
 **Kiến thức:** đặt $A$ ở gốc; $(ABCD)$ là $(Oxy)$, $(SAB)$ là $(Ozx): y=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $B(3; 0; 0)$, $D(0; 4; 0)$, $S(0; 0; 5)$, $C(3; 4; 0)$.
 2. $\overrightarrow{SC}=(3; 4; -5)$; dùng $\sin\varphi$ với $(0; 0; 1)$ và $(0; 1; 0)$.
 
@@ -455,8 +459,6 @@ $$\sin\varphi_2=\frac{|\overrightarrow{SC}\cdot\vec{j}|}{|\overrightarrow{SC}|\c
 suy ra $\varphi_2\approx34{,}4^\circ$.
 
 Vậy góc giữa $SC$ và mặt đáy bằng $45^\circ$, góc giữa $SC$ và mặt phẳng $(SAB)$ khoảng $34{,}4^\circ$.
-
-**Đáp số.** $45^\circ$ và khoảng $34{,}4^\circ$.
 :::
 
 :::exercise Vận dụng cao
@@ -469,11 +471,11 @@ $\vec{AB}\times\vec{AC}=(6,3,2)$, nên $(ABC):6x+3y+2z-6=0$. $d=6/\sqrt{49}=6/7$
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Phương trình mặt phẳng](lesson:plane-equation)
 - [Phương trình đường thẳng trong không gian](lesson:line-equation-space)
 - [Công thức tính góc trong không gian](lesson:angle-formulas-space)
 - [Phương trình mặt cầu](lesson:sphere-equation)
 
-Làm [bài kiểm tra ôn chương](review:coordinates-space), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:coordinates-space). Bạn cũng có thể chọn mức luyện tập bên dưới.

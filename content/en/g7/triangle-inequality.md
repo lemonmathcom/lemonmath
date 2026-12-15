@@ -213,7 +213,7 @@ c) $5$; $6$; $12$.
 ::solution
 a) We have $6+8=14>10$, so a triangle exists.
 
-b) We have $4+9=13$, which is not less than $13$, so no triangle exists.
+b) Since $4+9=13$, the two shorter segments can span the longest one only if they lie on a straight line. Their lengths must add up to more than the longest side to form a triangle. These three segments therefore cannot form a triangle.
 
 c) We have $5+6=11<12$, so no triangle exists.
 

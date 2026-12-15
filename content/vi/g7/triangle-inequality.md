@@ -213,7 +213,7 @@ c) $5$; $6$; $12$.
 ::solution
 a) Ta có $6+8=14>10$, nên có tam giác.
 
-b) Ta có $4+9=13$, không nhỏ hơn $13$, nên không có tam giác.
+b) Vì $4+9=13$, hai cạnh ngắn ghép thẳng hàng mới vừa bằng cạnh dài nhất. Tổng độ dài hai cạnh ngắn phải lớn hơn độ dài cạnh còn lại mới tạo được tam giác. Vì vậy, ba đoạn này không tạo thành tam giác.
 
 c) Ta có $5+6=11<12$, nên không có tam giác.
 

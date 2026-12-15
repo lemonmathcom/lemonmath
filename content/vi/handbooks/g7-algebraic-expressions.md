@@ -3,14 +3,12 @@ title: "Biểu thức đại số và đa thức một biến"
 slug: bieu-thuc-dai-so-va-da-thuc-mot-bien-lop-7
 grade: 7
 chapter: g7-algebraic-expressions
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Hai giá trị của đa thức có thể tiết lộ những hệ số chưa biết. Bạn hãy khai thác tính đối xứng của hai đầu vào đối nhau."
+description: "Toán lớp 7 • Biểu thức đại số và đa thức một biến. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Hai giá trị của đa thức có thể tiết lộ những hệ số chưa biết. Bạn hãy khai thác tính đối xứng của hai đầu vào đối nhau.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Biết thể tích hộp là $x^3+6x^2+8x$ cm³, chiều cao $x$ cm và chiều rộng $x+2$ cm, bạn tìm chiều dài bằng cách nào?
 
 ## Kiến thức cần nhớ
 
@@ -59,7 +57,7 @@ b) Trong các số $0$, $1$, $2$, số nào là nghiệm của $P(x)$?
 
 **Kiến thức:** $a$ là nghiệm của $P(x)$ khi $P(a)=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Thay lần lượt $x=0$, $x=1$, $x=2$ vào $P(x)$.
 2. b) So sánh từng giá trị với $0$.
 
@@ -85,7 +83,7 @@ b) $(2x+3)(x-1)$.
 
 **Kiến thức:** nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia, rồi gộp các hạng tử đồng dạng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Có $6$ tích; hai cặp hạng tử sẽ triệt tiêu nhau.
 2. b) Có $4$ tích; gộp $-2x$ và $3x$.
 
@@ -103,8 +101,6 @@ b) Ta có
 $$(2x+3)(x-1)=2x^2-2x+3x-3=2x^2+x-3.$$
 
 Vậy a) kết quả là $x^3-8$; b) kết quả là $2x^2+x-3$.
-
-**Đáp số.** a) $x^3-8$; b) $2x^2+x-3$.
 :::
 
 ### Dạng 3. Phép chia đa thức một biến
@@ -118,7 +114,7 @@ b) $(x^3+x^2-4x+5):(x-1)$.
 
 **Kiến thức:** phép chia có dư dừng khi bậc của số dư nhỏ hơn bậc của số chia.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Hai bước chia, số dư là một số.
 2. b) Ba bước chia; chú ý dấu khi trừ.
 
@@ -152,22 +148,48 @@ Vậy a) chu vi $4x+8$, diện tích $x(x+4)$; b) khi $x=6$ thì chu vi là $32$
 ## Những lỗi dễ mắc
 
 :::warning
-**Tìm bậc khi chưa thu gọn.** **Dòng sai** $x^3-x^3+2x$ có bậc $3$. **Vì sao?** Hai hạng tử $x^3$ triệt tiêu nhau. **Sửa lại** Thu gọn thành $2x$, bậc $1$.
+**Tìm bậc khi chưa thu gọn.**
+
+**Dễ nhầm.** $x^3-x^3+2x$ có bậc $3$.
+
+**Vì sao?** Hai hạng tử $x^3$ triệt tiêu nhau.
+
+**Sửa lại.** Thu gọn thành $2x$, bậc $1$.
 :::
 
 :::warning
-**Quên đổi dấu khi trừ đa thức.** **Dòng sai** $(2x^2+3x)-(x^2-3x)=2x^2+3x-x^2-3x=x^2$. **Vì sao?** Dấu trừ trước ngoặc đổi dấu cả hai hạng tử bên trong, nên $-(-3x)=+3x$. **Sửa lại** $2x^2+3x-x^2+3x=x^2+6x$.
+**Quên đổi dấu khi trừ đa thức.**
+
+**Dễ nhầm.** $(2x^2+3x)-(x^2-3x)=2x^2+3x-x^2-3x=x^2$.
+
+**Vì sao?** Dấu trừ trước ngoặc đổi dấu cả hai hạng tử bên trong, nên $-(-3x)=+3x$.
+
+**Sửa lại.** $2x^2+3x-x^2+3x=x^2+6x$.
 :::
 
 :::warning
-**Chia từng hạng tử cho hạng tử đầu của số chia.** **Dòng sai** $(x^2+7x+10):(x+2)=x^2:x+7x:x+10:2=x+7+5$. **Vì sao?** Quy tắc chia từng hạng tử chỉ dùng khi số chia là đơn thức, còn $x+2$ có hai hạng tử. **Sửa lại** Đặt phép chia từng bước, được $x+5$.
+**Chia từng hạng tử cho hạng tử đầu của số chia.**
+
+**Dễ nhầm.** $(x^2+7x+10):(x+2)=x^2:x+7x:x+10:2=x+7+5$.
+
+**Vì sao?** Quy tắc chia từng hạng tử chỉ dùng khi số chia là đơn thức, còn $x+2$ có hai hạng tử.
+
+**Sửa lại.** Đặt phép chia từng bước, được $x+5$.
 :::
 
 :::warning
-**Sai dấu khi bình phương số âm.** **Dòng sai** $3\cdot(-2)^2=-12$. **Vì sao?** $(-2)^2=(-2)(-2)=4$, không phải $-4$. **Sửa lại** $3\cdot4=12$.
+**Sai dấu khi bình phương số âm.**
+
+**Dễ nhầm.** $3\cdot(-2)^2=-12$.
+
+**Vì sao?** $(-2)^2=(-2)(-2)=4$, không phải $-4$.
+
+**Sửa lại.** $3\cdot4=12$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Thay $x=0$ rồi $x=1$ vào biểu thức ban đầu và kết quả thu gọn. Nếu có lần cho hai giá trị khác nhau, hãy kiểm tra lại các hệ số.
 
 ### Nhận biết
 
@@ -183,7 +205,7 @@ c) $15x^3:(-5x^3)$.
 ::hint
 **Kiến thức:** $ax^m:bx^n=\dfrac ab\,x^{m-n}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia hệ số cho hệ số.
 2. Lấy số mũ của số bị chia trừ số mũ của số chia.
 
@@ -195,8 +217,6 @@ b) Ta có $(-18):6=-3$ và $x^4:x=x^3$, nên $(-18x^4):(6x)=-3x^3$.
 c) Ta có $15:(-5)=-3$ và $x^3:x^3=1$, nên $15x^3:(-5x^3)=-3$.
 
 Vậy a) $4x^4$; b) $-3x^3$; c) $-3$.
-
-**Đáp số.** a) $4x^4$; b) $-3x^3$; c) $-3$.
 :::
 
 :::exercise Nhận biết
@@ -205,7 +225,7 @@ Cho $A=4x^2-3x+7$ và $B=x^2+5x-2$. Tính $A+B$ và $A-B$.
 ::hint
 **Kiến thức:** cộng thì gộp hạng tử đồng dạng; trừ thì đổi dấu mọi hạng tử của $B$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gộp $4x^2+x^2$, $-3x+5x$ và $7-2$.
 2. Với $A-B$, viết $-x^2-5x+2$ sau khi bỏ ngoặc.
 
@@ -219,8 +239,6 @@ Ta có
 $$\begin{aligned}A-B&=4x^2-3x+7-x^2-5x+2\\&=(4x^2-x^2)+(-3x-5x)+(7+2)\\&=3x^2-8x+9.\end{aligned}$$
 
 Vậy $A+B=5x^2+2x+5$ và $A-B=3x^2-8x+9$.
-
-**Đáp số.** $A+B=5x^2+2x+5$; $A-B=3x^2-8x+9$.
 :::
 
 ### Thông hiểu
@@ -235,7 +253,7 @@ b) Tính tổng số tiền khi $a=3$, $b=2$.
 ::hint
 **Kiến thức:** tiền vé bằng số vé nhân với giá một vé.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tiền vé người lớn là $40a$, tiền vé trẻ em là $25b$.
 2. b) Thay $a=3$, $b=2$ vào biểu thức vừa viết.
 
@@ -245,8 +263,6 @@ a) Tiền vé người lớn là $40a$ (nghìn đồng), tiền vé trẻ em là
 b) Thay $a=3$, $b=2$, ta được $40\cdot3+25\cdot2=120+50=170$.
 
 Vậy a) tổng số tiền là $40a+25b$ nghìn đồng; b) khi $a=3$, $b=2$ thì nhóm phải trả $170$ nghìn đồng.
-
-**Đáp số.** a) $40a+25b$; b) $170$ nghìn đồng.
 :::
 
 :::exercise Thông hiểu
@@ -259,7 +275,7 @@ b) Cho biết bậc, hệ số cao nhất và hệ số tự do của $A(x)$.
 ::hint
 **Kiến thức:** gộp các hạng tử có cùng luỹ thừa của biến.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Gộp $2x^2+x^2$ và $3x-2x$.
 2. b) Đọc từ đa thức đã sắp xếp.
 
@@ -269,8 +285,6 @@ a) Ta có $A(x)=-x^3+(2x^2+x^2)+(3x-2x)-4=-x^3+3x^2+x-4$.
 b) Số mũ lớn nhất là $3$, nên bậc là $3$. Hệ số cao nhất là $-1$. Hệ số tự do là $-4$.
 
 Vậy $A(x)=-x^3+3x^2+x-4$, bậc $3$, hệ số cao nhất $-1$, hệ số tự do $-4$.
-
-**Đáp số.** a) $-x^3+3x^2+x-4$; b) bậc $3$, $-1$, $-4$.
 :::
 
 :::exercise Thông hiểu
@@ -279,7 +293,7 @@ Thực hiện phép chia $(x^3+2x^2-x-2):(x+2)$.
 ::hint
 **Kiến thức:** sau bước đầu, kết quả của phép trừ có thể bị mất một hạng tử.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia $x^3$ cho $x$, nhân với $x+2$ rồi trừ; hạng tử $2x^2$ triệt tiêu.
 2. Hạ hạng tử tiếp theo xuống và tiếp tục.
 
@@ -303,7 +317,7 @@ Thực hiện phép chia $(x^4-16):(x-2)$.
 ::hint
 **Kiến thức:** viết thêm các hạng tử thiếu: $x^4-16=x^4+0x^3+0x^2+0x-16$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Mỗi bước, hạng tử của thương tăng thêm một bậc theo thứ tự giảm dần.
 2. Có $4$ bước chia.
 
@@ -331,11 +345,14 @@ c) Tính chiều dài đáy khi $x=2$.
 ::hint
 **Kiến thức:** thể tích bằng diện tích đáy nhân chiều cao; diện tích đáy bằng chiều dài nhân chiều rộng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Chia thể tích cho chiều cao $x$.
 2. b) Chia diện tích đáy cho $x+2$.
 
 ::solution
+
+Hãy làm ngược quá trình tính thể tích. Mỗi lần chia cho một kích thước đã biết, ta loại được một thừa số.
+
 a) Diện tích đáy bằng thể tích chia cho chiều cao: $(x^3+6x^2+8x):x=x^2+6x+8$ (cm²).
 
 b) Chiều dài đáy bằng diện tích đáy chia cho chiều rộng $x+2$. Bước 1: $x^2:x=x$; $x(x+2)=x^2+2x$; $(x^2+6x+8)-(x^2+2x)=4x+8$. Bước 2: $4x:x=4$; $4(x+2)=4x+8$; hiệu bằng $0$. Vậy chiều dài đáy là $x+4$ (cm).
@@ -343,8 +360,6 @@ b) Chiều dài đáy bằng diện tích đáy chia cho chiều rộng $x+2$. B
 c) Khi $x=2$, chiều dài đáy là $2+4=6$ (cm). Kiểm tra: thể tích là $8+24+16=48$ (cm³) và $4\cdot6\cdot2=48$.
 
 Vậy a) $x^2+6x+8$ (cm²); b) $x+4$ (cm); c) $6$ cm.
-
-**Đáp số.** a) $x^2+6x+8$; b) $x+4$; c) $6$ cm.
 :::
 
 :::exercise Vận dụng
@@ -353,7 +368,7 @@ Vậy a) $x^2+6x+8$ (cm²); b) $x+4$ (cm); c) $6$ cm.
 ::hint
 **Kiến thức:** $A=B\cdot Q+R$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia xong bước đầu, kết quả của phép trừ chỉ còn $x+4$.
 2. Nhân $(x-2)$ với thương rồi cộng số dư.
 
@@ -363,8 +378,6 @@ Bước 1: $x^3:x=x^2$; $x^2(x-2)=x^3-2x^2$; $(x^3-2x^2)-(x^3-2x^2)=0$, hạ $x$
 Thương là $x^2+1$ và số dư là $6$. Kiểm tra: $(x-2)(x^2+1)=x^3+x-2x^2-2=x^3-2x^2+x-2$ và $x^3-2x^2+x-2+6=x^3-2x^2+x+4$, đúng.
 
 Vậy $x^3-2x^2+x+4=(x-2)(x^2+1)+6$.
-
-**Đáp số.** Thương $x^2+1$, dư $6$.
 :::
 
 ### Vận dụng cao
@@ -377,7 +390,7 @@ b) Tìm nghiệm của đa thức $(x-1)(x+2)$.
 ::hint
 **Kiến thức:** bình phương của mọi số đều không âm; tích hai số bằng $0$ khi một trong hai số bằng $0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) So sánh $x^2$ với $0$ rồi suy ra $x^2+4$.
 2. b) Cho từng thừa số bằng $0$.
 
@@ -387,8 +400,6 @@ a) Với mọi số $x$ ta có $x^2\geq0$, nên $x^2+4\geq4>0$. Vậy giá trị
 b) Tích $(x-1)(x+2)$ bằng $0$ khi $x-1=0$ hoặc $x+2=0$, tức là $x=1$ hoặc $x=-2$. Ta thấy khi $x=1$ thì $(1-1)(1+2)=0$, và khi $x=-2$ thì $(-2-1)(-2+2)=0$.
 
 Vậy a) đa thức $x^2+4$ không có nghiệm; b) hai nghiệm là $x=1$ và $x=-2$.
-
-**Đáp số.** a) không có nghiệm; b) $x=1$, $x=-2$.
 :::
 
 :::exercise Vận dụng cao
@@ -401,10 +412,10 @@ Ta có $4a+2b=12$, $4a-2b=4$. Cộng được $8a=16$, nên $a=2$; suy ra $b=2$.
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Biểu thức đại số. Đa thức một biến](lesson:algebraic-expressions)
 - [Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến](lesson:g7-add-subtract-polynomials)
 - [Phép chia đa thức một biến](lesson:dividing-polynomials)
 
-Làm [bài kiểm tra ôn chương](review:g7-algebraic-expressions), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-algebraic-expressions). Bạn cũng có thể chọn mức luyện tập bên dưới.

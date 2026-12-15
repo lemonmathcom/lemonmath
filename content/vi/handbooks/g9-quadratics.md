@@ -3,14 +3,12 @@ title: "Hàm số y = ax², phương trình bậc hai và định lí Viète"
 slug: ham-so-y-ax2-phuong-trinh-bac-hai-va-dinh-li-viete-lop-9
 grade: 9
 chapter: g9-quadratics
-description: "Ôn Toán lớp 9 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Bạn có thể tìm tham số từ hai giao điểm không? Viète giúp bạn tránh tìm từng nghiệm."
+description: "Toán lớp 9 • Hàm số y = ax², phương trình bậc hai và định lí Viète. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Bạn có thể tìm tham số từ hai giao điểm không? Viète giúp bạn tránh tìm từng nghiệm.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Một chiếc điện thoại giá $5$ triệu đồng, sau hai lần giảm cùng một tỉ lệ chỉ còn $4{,}05$ triệu đồng. Mỗi lần cửa hàng đã giảm bao nhiêu phần trăm?
 
 ## Kiến thức cần nhớ
 
@@ -74,8 +72,7 @@ Trong các điểm $A(1; 2)$, $B(-2; 8)$, $C(3; 18)$, $D(-1; -2)$, điểm nào 
 
 **Kiến thức:** $M(x_0; y_0)$ thuộc đồ thị khi và chỉ khi $y_0=2x_0^2$.
 
-**Gợi ý các bước:**
-1. Tính $2x_0^2$ cho từng điểm và so sánh với $y_0$.
+**Gợi ý.** Tính $2x_0^2$ cho từng điểm và so sánh với $y_0$.
 
 **Lời giải**
 
@@ -102,7 +99,7 @@ b) $x(x+2)=3(x+4)$.
 
 **Kiến thức:** khai triển, chuyển vế để đưa về dạng $ax^2+bx+c=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Khai triển hai vế, chuyển tất cả sang vế trái.
 2. Giải phương trình bậc hai nhận được.
 
@@ -144,7 +141,7 @@ c) $x_1^2x_2+x_1x_2^2$.
 
 **Kiến thức:** $S=x_1+x_2$, $P=x_1x_2$; viết mỗi biểu thức theo $S$, $P$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Kiểm tra phương trình có hai nghiệm, tính $S$, $P$.
 2. Dùng $S^2-2P$, $\dfrac SP$ và $x_1x_2(x_1+x_2)=PS$.
 
@@ -163,8 +160,6 @@ c) Đặt nhân tử chung, ta có
 $$x_1^2x_2+x_1x_2^2=x_1x_2\left(x_1+x_2\right)=PS=(-5)\cdot3=-15.$$
 
 Vậy a) $x_1^2+x_2^2=19$; b) $\dfrac1{x_1}+\dfrac1{x_2}=-\dfrac35$; c) $x_1^2x_2+x_1x_2^2=-15$.
-
-**Đáp số.** a) $19$; b) $-\dfrac35$; c) $-15$.
 :::
 
 ### Dạng 4. Giải bài toán bằng cách lập phương trình
@@ -174,7 +169,7 @@ Theo kế hoạch, một tổ sản xuất phải làm $600$ sản phẩm, mỗi
 
 **Kiến thức:** $\text{số ngày}=\dfrac{\text{tổng số sản phẩm}}{\text{năng suất}}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi năng suất kế hoạch là $x$ (sản phẩm/ngày), $x\in\mathbb{N}^*$.
 2. Lập phương trình $\dfrac{600}{x}-\dfrac{600}{x+10}=2$.
 
@@ -187,14 +182,18 @@ $$\frac{600}{x}-\frac{600}{x+10}=2\Leftrightarrow6000=2x(x+10)\Leftrightarrow x^
 Ta có $\Delta'=25+3000=3025$, $\sqrt{\Delta'}=55$, nên $x=-5+55=50$ (thoả mãn) hoặc $x=-60$ (loại).
 
 Vậy theo kế hoạch, mỗi ngày tổ phải làm $50$ sản phẩm.
-
-**Đáp số.** $50$ sản phẩm.
 :::
 
 ## Những lỗi dễ mắc
 
 :::warning
-**Bình phương cả hệ số.** **Dòng sai** với $y=-2x^2$, tại $x=-3$ tính $y=(-2\cdot(-3))^2=36$. **Vì sao?** Chỉ $x$ được bình phương. **Sửa lại** $y=-2\cdot(-3)^2=-18$. Chỗ này nhiều bạn hay nhầm.
+**Bình phương cả hệ số.**
+
+**Dễ nhầm.** Với $y=-2x^2$, tại $x=-3$ tính $y=(-2\cdot(-3))^2=36$.
+
+**Vì sao?** Chỉ $x$ được bình phương.
+
+**Sửa lại.** $y=-2\cdot(-3)^2=-18$. Chỗ này nhiều bạn hay nhầm.
 :::
 
 :::warning
@@ -211,6 +210,8 @@ Vậy theo kế hoạch, mỗi ngày tổ phải làm $50$ sản phẩm.
 
 ## Tự luyện theo bốn mức
 
+**Tự kiểm tra.** Nếu đã có hai nghiệm, thử tính tổng và tích của chúng trước khi thay từng nghiệm vào phương trình. Hai kết quả có khớp với hệ số không?
+
 ### Nhận biết
 
 :::exercise Nhận biết
@@ -219,7 +220,7 @@ Cho hàm số $y=3x^2$. Tính giá trị của $y$ khi $x=-2$; $x=0$; $x=\dfrac1
 ::hint
 **Kiến thức:** thay giá trị của $x$ vào công thức, bình phương trước rồi nhân với $3$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $x^2$ cho từng giá trị.
 2. Nhân kết quả với $3$.
 
@@ -232,8 +233,6 @@ Thay lần lượt từng giá trị của $x$ vào công thức $y=3x^2$, ta đ
 - Với $x=\sqrt3$: $y=3\cdot\left(\sqrt3\right)^2=3\cdot3=9$.
 
 Vậy các giá trị của $y$ lần lượt là $12$; $0$; $\dfrac13$; $9$.
-
-**Đáp số.** $12$; $0$; $\dfrac13$; $9$.
 :::
 
 :::exercise Nhận biết
@@ -246,7 +245,7 @@ b) $-2x^2+6x=0$.
 ::hint
 **Kiến thức:** $b=0$ thì đưa về $x^2=k$; $c=0$ thì đặt nhân tử chung.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Chuyển vế, chia cho $5$.
 2. b) Viết $-2x(x-3)=0$.
 
@@ -281,7 +280,7 @@ c) $x^2+x+1=0$.
 ::hint
 **Kiến thức:** định lí Viète, chỉ dùng khi phương trình có nghiệm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Kiểm tra $\Delta\geq0$ hoặc $a$, $c$ trái dấu.
 2. Tính $-\dfrac ba$ và $\dfrac ca$.
 
@@ -297,8 +296,6 @@ $$x_1+x_2=-\frac53;\qquad x_1x_2=-\frac43.$$
 c) Phương trình $x^2+x+1=0$ có $\Delta=1^2-4\cdot1\cdot1=-3<0$, nên vô nghiệm; không tính tổng và tích các nghiệm.
 
 Vậy a) tổng bằng $6$, tích bằng $2$; b) tổng bằng $-\dfrac53$, tích bằng $-\dfrac43$; c) phương trình vô nghiệm.
-
-**Đáp số.** a) $6$ và $2$; b) $-\dfrac53$ và $-\dfrac43$; c) phương trình vô nghiệm.
 :::
 
 :::exercise Thông hiểu
@@ -307,7 +304,7 @@ Lập bảng giá trị và vẽ đồ thị của hàm số $y=-\dfrac12x^2$ v�
 ::hint
 **Kiến thức:** $a<0$ thì parabol nằm phía dưới trục hoành, $O$ là điểm cao nhất.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $y$ tại các giá trị của $x$.
 2. Biểu diễn các điểm và nối bằng đường cong trơn.
 
@@ -329,7 +326,7 @@ Tìm hai số tự nhiên chẵn liên tiếp có tích bằng $224$.
 ::hint
 **Kiến thức:** hai số chẵn liên tiếp hơn kém nhau $2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi số nhỏ là $x$, số lớn là $x+2$.
 2. Giải $x(x+2)=224$.
 
@@ -337,8 +334,6 @@ Tìm hai số tự nhiên chẵn liên tiếp có tích bằng $224$.
 Gọi số nhỏ là $x$ ($x$ là số tự nhiên chẵn). Ta có phương trình $x(x+2)=224\Leftrightarrow x^2+2x-224=0$. Ta có $\Delta'=1+224=225$, nên $x=-1+15=14$ (thoả mãn) hoặc $x=-1-15=-16$ (loại).
 
 Vậy hai số cần tìm là $14$ và $16$.
-
-**Đáp số.** $14$ và $16$.
 :::
 
 ### Vận dụng
@@ -349,11 +344,14 @@ Giả sử giá bán một chiếc điện thoại sau hai lần giảm giá, m�
 ::hint
 **Kiến thức:** mỗi lần giảm $r$ thì giá được nhân với $1-r$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập phương trình $5(1-r)^2=4{,}05$ với $0<r<1$.
 2. Giải dạng $X^2=k$.
 
 ::solution
+
+Sau mỗi lần giảm, giá mới bằng giá ngay trước đó nhân với cùng một hệ số. Hai lần giảm khiến hệ số ấy xuất hiện hai lần trong tích.
+
 Gọi tỉ lệ giảm mỗi lần là $r$ ($0<r<1$). Theo đề bài ta có phương trình
 
 $$5(1-r)^2=4{,}05\Leftrightarrow(1-r)^2=0{,}81\Leftrightarrow1-r=0{,}9\ \text{(vì }1-r>0).$$
@@ -361,8 +359,6 @@ $$5(1-r)^2=4{,}05\Leftrightarrow(1-r)^2=0{,}81\Leftrightarrow1-r=0{,}9\ \text{(v
 Suy ra $r=0{,}1$.
 
 Vậy mỗi lần giá giảm $10\%$.
-
-**Đáp số.** $10\%$.
 :::
 
 :::exercise Vận dụng
@@ -371,7 +367,7 @@ Giả sử một sân bóng rổ ngoài trời kèm khu khán đài hình chữ 
 ::hint
 **Kiến thức:** hai cạnh có tổng $S=60$ và tích $P=875$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập phương trình $x^2-60x+875=0$.
 2. Giải bằng công thức nghiệm thu gọn.
 
@@ -379,8 +375,6 @@ Giả sử một sân bóng rổ ngoài trời kèm khu khán đài hình chữ 
 Hai cạnh của sân là nghiệm của $x^2-60x+875=0$. Ta có $\Delta'=900-875=25$, nên $x=30\pm5$, tức $x=35$ hoặc $x=25$.
 
 Vậy sân dài $35$ m và rộng $25$ m.
-
-**Đáp số.** $35$ m và $25$ m.
 :::
 
 :::exercise Vận dụng
@@ -393,7 +387,7 @@ c) Giải phương trình $x^2-2\sqrt2x-6=0$.
 ::hint
 **Kiến thức:** công thức nghiệm; giao điểm của $(P)$ và $(d)$ có hoành độ là nghiệm của $x^2=x+2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tính $\Delta$.
 2. b) Giải $x^2-x-2=0$, rồi tính $y=x^2$.
 3. c) Dùng $b'=-\sqrt2$.
@@ -439,7 +433,7 @@ b) Quả bóng có động năng $45$ J thì vận tốc của nó bằng bao nh
 ::hint
 **Kiến thức:** $W=0{,}2v^2$ là hàm số dạng $y=ax^2$ với $a=0{,}2$; vận tốc $v>0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay $v=10$.
 2. Giải $0{,}2v^2=45$.
 
@@ -465,11 +459,11 @@ Viète: $x_1+x_2=m,x_1x_2=-4$. Do đó $17=x_1^2+x_2^2=m^2+8$, suy ra $m=3$. Tha
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Hàm số y = ax² (a ≠ 0)](lesson:function-y-equals-ax2)
 - [Phương trình bậc hai một ẩn](lesson:quadratic-equations)
 - [Định lí Viète và ứng dụng](lesson:vietes-theorem)
 - [Giải bài toán bằng cách lập phương trình](lesson:g9-equation-word-problems)
 
-Làm [bài kiểm tra ôn chương](review:g9-quadratics), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-quadratics). Bạn cũng có thể chọn mức luyện tập bên dưới.

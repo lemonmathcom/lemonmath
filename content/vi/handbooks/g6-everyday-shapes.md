@@ -3,14 +3,12 @@ title: "Hình phẳng trong thực tiễn: chu vi và diện tích"
 slug: hinh-phang-trong-thuc-tien-chu-vi-va-dien-tich-lop-6
 grade: 6
 chapter: g6-everyday-shapes
-description: "Ôn Toán lớp 6 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một khu vườn có thể thay đổi diện tích mà vẫn giữ nguyên chu vi. Bạn hãy khám phá điều đó qua những đường cắt."
+description: "Toán lớp 6 • Hình phẳng trong thực tiễn: chu vi và diện tích. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một khu vườn có thể thay đổi diện tích mà vẫn giữ nguyên chu vi. Bạn hãy khám phá điều đó qua những đường cắt.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Ghép hai mặt bàn hình thang cân theo đáy lớn, bạn sẽ được hình gì? Thử hình dung đường viền mới khi đáy lớn dài $120$ cm và ba cạnh còn lại cùng dài $60$ cm.
 
 ## Kiến thức cần nhớ
 
@@ -74,7 +72,7 @@ Cho hình chữ nhật $MNPQ$ có $MN=12$ cm, $NP=5$ cm và đường chéo $MP=
 
 **Kiến thức:** hình chữ nhật có cạnh đối bằng nhau; hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm cạnh đối của $MN$ và của $NP$.
 2. Dùng $NQ=MP$ và $O$ là trung điểm của $MP$.
 
@@ -90,8 +88,6 @@ $$NQ=MP=13\ \text{cm}.$$
 $$OM=MP:2=13:2=6{,}5\ (\text{cm}).$$
 
 Vậy $PQ=12$ cm, $QM=5$ cm, $NQ=13$ cm và $OM=6{,}5$ cm.
-
-**Đáp số.** $PQ=12$ cm; $QM=5$ cm; $NQ=13$ cm; $OM=6{,}5$ cm.
 :::
 
 ### Dạng 2. Chu vi và diện tích của một số tứ giác đã học
@@ -101,7 +97,7 @@ Một hình thang có hai đáy dài $7$ m và $13$ m, chiều cao $5$ m. Tính 
 
 **Kiến thức:** $S=\dfrac{(a+b)\cdot h}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng hai đáy.
 2. Nhân với chiều cao rồi chia $2$.
 
@@ -113,8 +109,6 @@ Diện tích của hình thang là
 $$S=\dfrac{(7+13)\cdot5}{2}=\dfrac{20\cdot5}{2}=50\ (\text{m}^2).$$
 
 Vậy hình thang có diện tích $50\ \text{m}^2$.
-
-**Đáp số.** $50\ \text{m}^2$.
 :::
 
 ### Dạng 3. Cạnh và góc của tam giác đều
@@ -157,22 +151,48 @@ Vậy mảnh vườn có chu vi $40$ m và diện tích $96\ \text{m}^2$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Cho rằng hình thoi nào cũng có góc vuông.** **Dòng sai** "Hình thoi có bốn cạnh bằng nhau nên có bốn góc vuông." **Vì sao?** Bốn cạnh bằng nhau không buộc các góc phải vuông; hình thoi có thể "dẹt". **Sửa lại** Chỉ hình vuông mới vừa có bốn cạnh bằng nhau, vừa có bốn góc vuông.
+**Cho rằng hình thoi nào cũng có góc vuông.**
+
+**Dễ nhầm.** "Hình thoi có bốn cạnh bằng nhau nên có bốn góc vuông."
+
+**Vì sao?** Bốn cạnh bằng nhau không buộc các góc phải vuông; hình thoi có thể "dẹt".
+
+**Sửa lại.** Chỉ hình vuông mới vừa có bốn cạnh bằng nhau, vừa có bốn góc vuông.
 :::
 
 :::warning
-**Lẫn chu vi với diện tích.** **Dòng sai** "Vườn dài $12$ m, rộng $8$ m thì cần $96$ m lưới rào." **Vì sao?** $96$ là diện tích ($\text{m}^2$), còn lưới rào chạy theo đường bao. **Sửa lại** Cần $2\cdot(12+8)=40$ m lưới.
+**Lẫn chu vi với diện tích.**
+
+**Dễ nhầm.** "Vườn dài $12$ m, rộng $8$ m thì cần $96$ m lưới rào."
+
+**Vì sao?** $96$ là diện tích ($\text{m}^2$), còn lưới rào chạy theo đường bao.
+
+**Sửa lại.** Cần $2\cdot(12+8)=40$ m lưới.
 :::
 
 :::warning
-**Cho rằng hình bình hành có hai đường chéo bằng nhau.** **Dòng sai** "$ABCD$ là hình bình hành nên $AC=BD$." **Vì sao?** Khi đẩy nghiêng hình chữ nhật, một đường chéo dài ra, đường kia ngắn lại. **Sửa lại** Hai đường chéo của hình bình hành cắt nhau tại trung điểm mỗi đường, nhưng nói chung không bằng nhau.
+**Cho rằng hình bình hành có hai đường chéo bằng nhau.**
+
+**Dễ nhầm.** "$ABCD$ là hình bình hành nên $AC=BD$."
+
+**Vì sao?** Khi đẩy nghiêng hình chữ nhật, một đường chéo dài ra, đường kia ngắn lại.
+
+**Sửa lại.** Hai đường chéo của hình bình hành cắt nhau tại trung điểm mỗi đường, nhưng nói chung không bằng nhau.
 :::
 
 :::warning
-**Tính diện tích hình bình hành bằng tích hai cạnh kề.** **Dòng sai** hình bình hành cạnh $10$ cm và $6$ cm có $S=10\cdot6=60\ \text{cm}^2$. **Vì sao?** Phải nhân cạnh với chiều cao ứng với nó, mà chiều cao ngắn hơn cạnh bên. **Sửa lại** Với chiều cao $5$ cm thì $S=10\cdot5=50\ \text{cm}^2$.
+**Tính diện tích hình bình hành bằng tích hai cạnh kề.**
+
+**Dễ nhầm.** Hình bình hành cạnh $10$ cm và $6$ cm có $S=10\cdot6=60\ \text{cm}^2$.
+
+**Vì sao?** Phải nhân cạnh với chiều cao ứng với nó, mà chiều cao ngắn hơn cạnh bên.
+
+**Sửa lại.** Với chiều cao $5$ cm thì $S=10\cdot5=50\ \text{cm}^2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Hãy thử vẽ hai hình chữ nhật có cùng chu vi nhưng khác diện tích. Bạn sẽ thấy vì sao biết độ dài hàng rào vẫn chưa đủ để tính lượng cỏ cần trồng.
 
 ### Nhận biết
 
@@ -182,7 +202,7 @@ Tính chu vi và diện tích của hình vuông có cạnh $9$ cm.
 ::hint
 **Kiến thức:** hình vuông cạnh $a$ có $C=4a$, $S=a^2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lấy cạnh nhân $4$ để được chu vi.
 2. Lấy cạnh nhân cạnh để được diện tích.
 
@@ -210,7 +230,7 @@ c) Nêu số đo góc $M$.
 ::hint
 **Kiến thức:** tam giác đều có ba cạnh bằng nhau, ba góc cùng bằng $60^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Dùng tính chất ba cạnh bằng nhau.
 2. Cộng ba cạnh, hoặc lấy một cạnh nhân $3$.
 
@@ -224,8 +244,6 @@ $$7\cdot3=21\ (\text{cm}).$$
 c) Tam giác $MNP$ đều nên mỗi góc bằng $60^\circ$. Do đó góc $M$ bằng $60^\circ$.
 
 Vậy $NP=PM=7$ cm; tổng ba cạnh bằng $21$ cm; góc $M$ bằng $60^\circ$.
-
-**Đáp số.** a) $7$ cm; $7$ cm. b) $21$ cm. c) $60^\circ$.
 :::
 
 ### Thông hiểu
@@ -240,7 +258,7 @@ b) Không cần đo, hãy cho biết độ dài đường chéo $BD$.
 ::hint
 **Kiến thức:** hình vuông có bốn cạnh bằng nhau và hai đường chéo bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Dùng tính chất bốn cạnh bằng nhau.
 2. Dùng tính chất hai đường chéo bằng nhau.
 
@@ -251,8 +269,6 @@ $$BC=CD=DA=AB=4\ \text{cm}.$$
 b) Hình vuông có hai đường chéo bằng nhau nên $BD=AC$. Do đó $BD$ dài khoảng $5{,}7$ cm.
 
 Vậy $BC=CD=DA=4$ cm và $BD$ dài khoảng $5{,}7$ cm.
-
-**Đáp số.** a) $4$ cm. b) Khoảng $5{,}7$ cm.
 :::
 
 :::exercise Thông hiểu
@@ -261,7 +277,7 @@ Một hình bình hành có hai cạnh kề nhau dài $14$ cm và $8$ cm. Chiề
 ::hint
 **Kiến thức:** hình bình hành có $C=2(a+b)$, $S=a\cdot h$ với $h$ là chiều cao ứng với cạnh $a$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chu vi: dùng hai cạnh kề.
 2. Diện tích: dùng cạnh $14$ cm và chiều cao $6$ cm.
 
@@ -283,7 +299,7 @@ Một hình thoi có cạnh dài $10$ cm, hai đường chéo dài $16$ cm và $
 ::hint
 **Kiến thức:** hình thoi có $C=4a$, $S=\dfrac{m\cdot n}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chu vi: lấy cạnh nhân $4$.
 2. Diện tích: nhân hai đường chéo rồi chia $2$.
 
@@ -307,7 +323,7 @@ Một mảnh vườn hình chữ nhật có chu vi $70$ m và chiều dài $20$ 
 ::hint
 **Kiến thức:** nửa chu vi bằng chiều dài cộng chiều rộng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính nửa chu vi.
 2. Lấy nửa chu vi trừ chiều dài để được chiều rộng, rồi tính diện tích.
 
@@ -322,8 +338,6 @@ Diện tích của mảnh vườn là
 $$S=20\cdot15=300\ (\text{m}^2).$$
 
 Vậy mảnh vườn có chiều rộng $15$ m và diện tích $300\ \text{m}^2$.
-
-**Đáp số.** Chiều rộng $15$ m; diện tích $300\ \text{m}^2$.
 :::
 
 :::exercise Vận dụng
@@ -338,7 +352,7 @@ c) hai cặp cạnh đối song song.
 ::hint
 **Kiến thức:** bảng so sánh ở mục "Bức tranh chung" và các hộp định nghĩa.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi câu, xét lần lượt từng hình.
 2. Chỉ chọn hình mà tính chất đó luôn đúng.
 
@@ -360,7 +374,7 @@ Một khu đất hình thang có hai đáy dài $20$ m và $30$ m, chiều cao $
 ::hint
 **Kiến thức:** diện tích hình thang $S=\dfrac{(a+b)\cdot h}{2}$; diện tích hình bình hành $S=a\cdot h$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính diện tích cả khu đất và diện tích lối đi.
 2. Lấy hiệu để được diện tích trồng cỏ, rồi nhân với giá tiền.
 
@@ -378,8 +392,6 @@ Số tiền mua cỏ là
 $$276\cdot40=11\,040\ (\text{nghìn đồng}).$$
 
 Vậy số tiền mua cỏ là $11\,040$ nghìn đồng, tức là $11$ triệu $40$ nghìn đồng.
-
-**Đáp số.** $11\,040$ nghìn đồng.
 :::
 
 ### Vận dụng cao
@@ -394,24 +406,27 @@ b) Ghép hai mặt bàn như thế sát nhau theo đáy lớn, ta được một
 ::hint
 **Kiến thức:** lục giác đều có đường chéo chính dài gấp đôi cạnh; một đường chéo chính chia lục giác đều thành hai hình thang cân bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Câu a): cộng bốn cạnh của hình thang cân.
 2. Câu b): khi ghép theo đáy lớn, đáy lớn nằm bên trong; đếm và đo các cạnh còn lại ở bên ngoài.
 
 ::solution
+
+Hãy dùng ngón tay lần theo mép bàn. Cạnh bạn đi qua khi hai bàn còn rời có thể trở thành đường ghép ở bên trong.
+
 a) Độ dài nẹp bằng tổng độ dài bốn cạnh của hình thang cân:
 $$60+120+60+60=300\ (\text{cm}).$$
 
 b) Khi ghép hai mặt bàn theo đáy lớn, hai đáy lớn trùng nhau và nằm bên trong. Các cạnh nằm bên ngoài gồm hai đáy nhỏ và bốn cạnh bên, cả sáu cạnh cùng dài $60$ cm.
 
-Hình ghép có sáu cạnh bằng nhau, đoạn nối hai đỉnh đối diện (đáy lớn cũ) dài $120$ cm, gấp đôi cạnh. Đây đúng là một lục giác đều cạnh $60$ cm, với đáy lớn cũ là một đường chéo chính.
+Sáu cạnh bằng nhau đã đủ để kết luận hình ghép là lục giác đều chưa? Ta kiểm tra thêm bằng cách nối trung điểm $O$ của đáy lớn với hai đầu đáy nhỏ trên mỗi mặt bàn.
+
+Mỗi nửa đáy lớn dài $60$ cm, bằng và song song với đáy nhỏ. Ghép đáy nhỏ với từng nửa đáy lớn, ta được hai hình bình hành. Vì các cạnh bên của hình thang đều dài $60$ cm nên hai đoạn vừa nối từ $O$ cũng dài $60$ cm. Mỗi mặt bàn được chia thành ba tam giác đều. Cả sáu tam giác đều cùng chung đỉnh $O$ ghép thành một lục giác đều.
 
 Tổng độ dài các cạnh của mặt bàn lớn là
 $$60\cdot6=360\ (\text{cm}).$$
 
 Vậy cần $300$ cm nẹp cho một mặt bàn; mặt bàn lớn có dạng lục giác đều, tổng độ dài các cạnh là $360$ cm.
-
-**Đáp số.** a) $300$ cm. b) Lục giác đều; $360$ cm.
 :::
 
 :::exercise Vận dụng cao
@@ -426,9 +441,9 @@ Mỗi góc mất hai đoạn 4 cm nhưng thêm hai đoạn 4 cm. Chu vi vẫn l�
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân](lesson:triangles-squares-hexagons)
 - [Chu vi và diện tích của một số tứ giác đã học](lesson:quadrilateral-perimeter-area)
 
-Làm [bài kiểm tra ôn chương](review:g6-everyday-shapes), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-everyday-shapes). Bạn cũng có thể chọn mức luyện tập bên dưới.

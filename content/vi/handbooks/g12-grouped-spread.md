@@ -3,14 +3,12 @@ title: "Mẫu số liệu ghép nhóm: số đo độ phân tán"
 slug: mau-so-lieu-ghep-nhom-so-do-do-phan-tan-lop-12
 grade: 12
 chapter: grouped-spread
-description: "Ôn Toán lớp 12 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Hai nhóm có cùng số trung bình thì kết quả có ổn định như nhau không? Hãy so sánh khoảng tứ phân vị và độ lệch chuẩn để xem dữ liệu phân tán đến đâu."
+description: "Toán lớp 12 • Mẫu số liệu ghép nhóm: số đo độ phân tán. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Hai nhóm có cùng số trung bình thì kết quả có ổn định như nhau không? Hãy so sánh khoảng tứ phân vị và độ lệch chuẩn để xem dữ liệu phân tán đến đâu.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Hai mẫu điện thoại cùng có thời lượng pin trải từ nhóm 8–10 giờ đến nhóm 16–18 giờ. Nếu muốn pin dùng được ổn định giữa các máy, bạn chọn mẫu nào?
 
 ## Kiến thức cần nhớ
 
@@ -60,7 +58,7 @@ d) Khoảng tứ phân vị lớn hơn $4$.
 
 **Kiến thức:** $R=u_{k+1}-u_1$; nhóm chứa $Q_1$ là nhóm đầu tiên có tần số tích luỹ $\ge\frac n4$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tần số tích luỹ: $3$, $10$, $20$, $26$, $30$; $\frac n4=7{,}5$, $\frac{3n}{4}=22{,}5$.
 2. Tính $Q_1$, $Q_3$ rồi $\Delta_Q$.
 
@@ -99,7 +97,7 @@ Tính thời gian trung bình và độ lệch chuẩn của mỗi đơn vị. �
 
 **Kiến thức:** cùng trung bình thì $s$ nhỏ hơn nghĩa là ổn định hơn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Trung điểm $22{,}5$; $27{,}5$; …; $42{,}5$. Cả hai bảng đối xứng quanh $32{,}5$.
 2. Các độ lệch là $-10$, $-5$, $0$, $5$, $10$.
 
@@ -184,11 +182,23 @@ Vậy trung bình mỗi bạn ngủ $6{,}85$ giờ, với độ lệch chuẩn k
 ## Những lỗi dễ mắc
 
 :::warning
-**Sai đầu mút khi tính $R$.** **Dòng sai** với lớp 12A, $R=40-0=40$ (lấy đầu mút trái của nhóm cuối). **Vì sao?** Giá trị lớn nhất có thể gần $50$. **Sửa lại** $R=u_{k+1}-u_1=50$.
+**Sai đầu mút khi tính $R$.**
+
+**Dễ nhầm.** Với lớp 12A, $R=40-0=40$ (lấy đầu mút trái của nhóm cuối).
+
+**Vì sao?** Giá trị lớn nhất có thể gần $50$.
+
+**Sửa lại.** $R=u_{k+1}-u_1=50$.
 :::
 
 :::warning
-**Quên nhân với tần số.** **Dòng sai** với máy A, $s^2=\dfrac{64+16+0+16+64}{5}=32$. **Vì sao?** Mỗi giá trị đại diện thay cho $n_i$ túi chứ không phải một túi. **Sửa lại** $s^2=\dfrac{512}{50}=10{,}24$.
+**Quên nhân với tần số.**
+
+**Dễ nhầm.** Với máy A, $s^2=\dfrac{64+16+0+16+64}{5}=32$.
+
+**Vì sao?** Mỗi giá trị đại diện thay cho $n_i$ túi chứ không phải một túi.
+
+**Sửa lại.** $s^2=\dfrac{512}{50}=10{,}24$.
 :::
 
 :::warning
@@ -200,6 +210,8 @@ Vậy trung bình mỗi bạn ngủ $6{,}85$ giờ, với độ lệch chuẩn k
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Nếu cộng cùng một số vào mọi giá trị, trung bình thay đổi. Hãy dự đoán khoảng biến thiên và độ lệch chuẩn có thay đổi theo không.
 
 ### Nhận biết
 
@@ -213,7 +225,7 @@ Thời gian dùng điện thoại mỗi ngày (giờ) của $20$ học sinh đư
 ::hint
 **Kiến thức:** $s^2=\dfrac1n\sum n_i(x_i-\bar{x})^2$ với $x_i$ là trung điểm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Trung điểm $2$, $6$, $10$, $14$; tính $\bar{x}$.
 2. Tính các độ lệch, bình phương, nhân với tần số.
 
@@ -229,8 +241,6 @@ $$s^2=\frac{3\cdot(-6)^2+7\cdot(-2)^2+7\cdot2^2+3\cdot6^2}{20}=\frac{3\cdot36+7\
 Độ lệch chuẩn là $s=\sqrt{s^2}=\sqrt{13{,}6}\approx3{,}69$.
 
 Vậy phương sai là $s^2=13{,}6$ và độ lệch chuẩn là $s\approx3{,}69$ giờ.
-
-**Đáp số.** $s^2=13{,}6$; $s\approx3{,}69$ giờ.
 :::
 
 :::exercise Nhận biết
@@ -243,7 +253,7 @@ Khối lượng (g) của $40$ quả táo được cho trong bảng. Tính $R$, 
 ::hint
 **Kiến thức:** $R=u_{k+1}-u_1$; công thức $Q_1$, $Q_3$ của mẫu ghép nhóm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập dãy tần số tích luỹ.
 2. Tìm nhóm chứa vị trí $10$ và vị trí $30$.
 3. Thay vào công thức.
@@ -262,8 +272,6 @@ $$Q_3=180+\frac{30-28}{8}\cdot10=182{,}5.$$
 Khoảng tứ phân vị là $\Delta_Q=Q_3-Q_1=182{,}5-166=16{,}5$.
 
 Vậy $R=50$ g, $Q_1=166$, $Q_3=182{,}5$ và $\Delta_Q=16{,}5$ g.
-
-**Đáp số.** $R=50$ g, $Q_1=166$, $Q_3=182{,}5$, $\Delta_Q=16{,}5$ g.
 :::
 
 ### Thông hiểu
@@ -278,7 +286,7 @@ Thời gian đọc sách mỗi ngày (phút) của $50$ học sinh được cho 
 ::hint
 **Kiến thức:** vị trí của $Q_1$ là $\frac n4=12{,}5$, của $Q_3$ là $\frac{3n}{4}=37{,}5$; độ rộng nhóm là $20$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tần số tích luỹ: $5$, $14$, $30$, $42$, $50$.
 2. Chọn nhóm cho mỗi vị trí và thay vào công thức.
 
@@ -294,8 +302,6 @@ $$Q_3=60+\frac{37{,}5-30}{12}\cdot20=72{,}5.$$
 Khoảng tứ phân vị là $\Delta_Q=72{,}5-\dfrac{110}{3}\approx35{,}83$.
 
 Vậy $Q_1\approx36{,}67$ phút, $Q_3=72{,}5$ phút và $\Delta_Q\approx35{,}83$ phút.
-
-**Đáp số.** $Q_1\approx36{,}67$; $Q_3=72{,}5$; $\Delta_Q\approx35{,}83$ phút.
 :::
 
 :::exercise Thông hiểu
@@ -308,7 +314,7 @@ Vậy $Q_1\approx36{,}67$ phút, $Q_3=72{,}5$ phút và $\Delta_Q\approx35{,}83$
 ::hint
 **Kiến thức:** $s^2=\dfrac1n\sum n_ix_i^2-\bar{x}^2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Trung điểm $4{,}5$; $5{,}5$; …; $9{,}5$.
 2. Tính $\sum n_ix_i$ và $\sum n_ix_i^2$.
 
@@ -336,8 +342,6 @@ $$s^2=\frac{2136}{40}-7{,}2^2=53{,}4-51{,}84=1{,}56.$$
 Độ lệch chuẩn là $s=\sqrt{1{,}56}\approx1{,}25$.
 
 Vậy $\bar{x}=7{,}2$; $s^2=1{,}56$; $s\approx1{,}25$.
-
-**Đáp số.** $\bar{x}=7{,}2$; $s^2=1{,}56$; $s\approx1{,}25$.
 :::
 
 :::exercise Thông hiểu
@@ -353,11 +357,14 @@ Tính khoảng tứ phân vị của mỗi loại. Nếu khách hàng cần th�
 ::hint
 **Kiến thức:** $\Delta_Q$ nhỏ hơn thì số liệu ở giữa tập trung hơn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Vị trí $12{,}5$ và $37{,}5$; lập tần số tích luỹ cho từng loại.
 2. Tính $Q_1$, $Q_3$ rồi $\Delta_Q$ cho mỗi loại và so sánh.
 
 ::solution
+
+Hai khoảng biến thiên bằng nhau vẫn có thể che khuất sự khác biệt ở giữa bảng. Khoảng tứ phân vị cho biết nửa giữa của mỗi mẫu trải rộng đến đâu.
+
 Mỗi loại có $n=50$ chiếc nên $\dfrac n4=12{,}5$ và $\dfrac{3n}{4}=37{,}5$.
 
 Loại X: tần số tích luỹ là $3$, $13$, $37$, $47$, $50$. Vì $3<12{,}5\le13$ nên $Q_1$ thuộc nhóm $[10; 12)$; vì $37<37{,}5\le47$ nên $Q_3$ thuộc nhóm $[14; 16)$. Do đó
@@ -369,8 +376,6 @@ $$Q_1=10+\frac{12{,}5-8}{12}\cdot2=10{,}75,\qquad Q_3=14+\frac{37{,}5-30}{12}\cd
 Hai loại có cùng khoảng biến thiên $R=18-8=10$ giờ, nên $R$ không phân biệt được. Khoảng tứ phân vị càng nhỏ thì nửa giữa của mẫu số liệu càng tập trung, tức là thời lượng pin càng ổn định. Vì $2{,}2<4{,}5$ nên $\Delta_Q$ của X nhỏ hơn nhiều.
 
 Vậy $\Delta_Q=2{,}2$ giờ (loại X) và $\Delta_Q=4{,}5$ giờ (loại Y); khách hàng cần thời lượng pin ổn định nên chọn loại X.
-
-**Đáp số.** $\Delta_Q=2{,}2$ giờ (X) và $4{,}5$ giờ (Y); nên chọn loại X.
 :::
 
 ### Vận dụng
@@ -385,7 +390,7 @@ Cân nặng (kg) của $40$ học sinh được cho trong bảng. Tính khoảng
 ::hint
 **Kiến thức:** công thức $Q_1$, $Q_3$; độ rộng nhóm là $5$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tần số tích luỹ: $4$, $13$, $28$, $36$, $40$.
 2. Vị trí $10$ thuộc $[45; 50)$, vị trí $30$ thuộc $[55; 60)$.
 
@@ -404,8 +409,6 @@ $$\Delta_Q=Q_3-Q_1=56{,}25-\frac{145}{3}\approx7{,}9167.$$
 Làm tròn đến hàng phần trăm, ta được $\Delta_Q\approx7{,}92$.
 
 Vậy khoảng tứ phân vị của mẫu số liệu là khoảng $7{,}92$ kg.
-
-**Đáp số.** $7{,}92$.
 :::
 
 :::exercise Vận dụng
@@ -418,7 +421,7 @@ Chiều cao (cm) của $50$ học sinh được cho trong bảng. Tính độ l�
 ::hint
 **Kiến thức:** $s^2=\dfrac1n\sum n_ix_i^2-\bar{x}^2$; không làm tròn $\bar{x}$ giữa chừng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Trung điểm $152{,}5$; $157{,}5$; …; $172{,}5$.
 2. Tính $\bar{x}$ rồi $s^2$, cuối cùng mới khai căn và làm tròn.
 
@@ -438,8 +441,6 @@ $$s^2=\frac{1318612{,}5}{50}-162{,}3^2=26372{,}25-26341{,}29=30{,}96.$$
 Do đó $s=\sqrt{30{,}96}\approx5{,}564$, làm tròn đến hàng phần trăm được $5{,}56$.
 
 Vậy độ lệch chuẩn của chiều cao là khoảng $5{,}56$ cm.
-
-**Đáp số.** $5{,}56$.
 :::
 
 :::exercise Vận dụng
@@ -448,7 +449,7 @@ Vậy độ lệch chuẩn của chiều cao là khoảng $5{,}56$ cm.
 ::hint
 **Kiến thức:** giá trị bất thường nếu lớn hơn $Q_3+1{,}5\,\Delta_Q$ hoặc nhỏ hơn $Q_1-1{,}5\,\Delta_Q$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\Delta_Q$ và $1{,}5\,\Delta_Q$.
 2. Tính ngưỡng trên và so sánh với $62$.
 
@@ -463,8 +464,6 @@ $$Q_3+1{,}5\,\Delta_Q=32{,}5+26{,}25=58{,}75.$$
 Vì $62>58{,}75$ nên thời gian $62$ phút vượt ngưỡng trên.
 
 Vậy $62$ phút là giá trị bất thường so với lớp.
-
-**Đáp số.** Có, $62$ phút là giá trị bất thường so với lớp.
 :::
 
 ### Vận dụng cao
@@ -481,7 +480,7 @@ Biết $Q_1=13{,}75$ và $Q_1$ thuộc nhóm $[10; 20)$. Tìm $x$.
 ::hint
 **Kiến thức:** $n=20+x$; $Q_1=u_m+\dfrac{\frac n4-C}{n_m}\cdot h$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $Q_1$ theo $x$ với $u_m=10$, $C=4$, $n_m=x$, $h=10$.
 2. Giải phương trình rồi kiểm tra điều kiện chọn nhóm.
 
@@ -495,8 +494,6 @@ $$10+\frac{x+4}{4x}\cdot10=13{,}75\iff\frac{x+4}{4x}\cdot10=3{,}75\iff 10x+40=15
 Kiểm tra: $x=8$ là số nguyên dương. Khi đó $n=28$, $\dfrac n4=7$ và $4<7\le12$ nên $Q_1$ đúng là thuộc nhóm $[10; 20)$; thật vậy, $Q_1=10+\dfrac{7-4}{8}\cdot10=13{,}75$.
 
 Vậy $x=8$.
-
-**Đáp số.** $x=8$.
 :::
 
 :::exercise Vận dụng cao
@@ -509,9 +506,9 @@ Cả hai có $\bar x=20$. $s_A^2=[2(15^2)+18(5^2)]/20=45$; $s_B^2=[10(15^2)+10(5
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Khoảng biến thiên và khoảng tứ phân vị](lesson:grouped-range-iqr)
 - [Phương sai và độ lệch chuẩn](lesson:grouped-variance-sd)
 
-Làm [bài kiểm tra ôn chương](review:grouped-spread), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:grouped-spread). Bạn cũng có thể chọn mức luyện tập bên dưới.

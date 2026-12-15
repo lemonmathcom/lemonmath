@@ -3,14 +3,12 @@ title: "Tỉ lệ thức và đại lượng tỉ lệ"
 slug: ti-le-thuc-va-dai-luong-ti-le-lop-7
 grade: 7
 chapter: g7-proportion
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Khi năng suất không đổi, số người và thời gian có mối liên hệ đặc biệt. Bạn hãy tính tác động của việc thay đổi nhân lực giữa chừng."
+description: "Toán lớp 7 • Tỉ lệ thức và đại lượng tỉ lệ. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Khi năng suất không đổi, số người và thời gian có mối liên hệ đặc biệt. Bạn hãy tính tác động của việc thay đổi nhân lực giữa chừng.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Mười hai công nhân dự tính làm xong một công việc trong $30$ ngày. Sau $10$ ngày, một nửa chuyển đi. Nếu năng suất mỗi người như nhau, nhóm ở lại cần thêm bao lâu?
 
 ## Kiến thức cần nhớ
 
@@ -63,7 +61,7 @@ Một tổ có ba thợ làm việc lần lượt $6$ ngày, $8$ ngày và $10$ 
 
 **Kiến thức:** tiền thưởng của mỗi người tỉ lệ với số ngày công của người đó.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi tiền thưởng của ba người là $x$, $y$, $z$ và lập $\dfrac x6=\dfrac y8=\dfrac z{10}$.
 2. Cộng các mẫu: $6+8+10=24$, rồi dùng $x+y+z=12$.
 
@@ -76,8 +74,6 @@ $$\frac x6=\frac y8=\frac z{10}=\frac{x+y+z}{6+8+10}=\frac{12}{24}=\frac12.$$
 Suy ra $x=6\cdot\dfrac12=3$, $y=8\cdot\dfrac12=4$, $z=10\cdot\dfrac12=5$. Ta thấy $3+4+5=12$ (thoả mãn).
 
 Vậy ba thợ được thưởng lần lượt $3$ triệu đồng, $4$ triệu đồng và $5$ triệu đồng.
-
-**Đáp số.** $3$; $4$; $5$ (triệu đồng).
 :::
 
 ### Dạng 2. Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch
@@ -87,7 +83,7 @@ Số đo ba góc $A$, $B$, $C$ của tam giác $ABC$ tỉ lệ thuận với $2$
 
 **Kiến thức:** tổng ba góc của một tam giác bằng $180^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi ba góc là $\widehat A$, $\widehat B$, $\widehat C$ và lập $\dfrac{\widehat A}2=\dfrac{\widehat B}3=\dfrac{\widehat C}4$.
 2. Dùng $\widehat A+\widehat B+\widehat C=180^\circ$ và $2+3+4=9$.
 
@@ -98,8 +94,6 @@ $$\frac{\widehat A}2=\frac{\widehat B}3=\frac{\widehat C}4=\frac{\widehat A+\wid
 Suy ra $\widehat A=2\cdot20^\circ=40^\circ$, $\widehat B=3\cdot20^\circ=60^\circ$, $\widehat C=4\cdot20^\circ=80^\circ$. Ta thấy $40^\circ+60^\circ+80^\circ=180^\circ$ (thoả mãn).
 
 Vậy $\widehat A=40^\circ$, $\widehat B=60^\circ$, $\widehat C=80^\circ$.
-
-**Đáp số.** $40^\circ$; $60^\circ$; $80^\circ$.
 :::
 
 ### Dạng 3. Nhận biết tỉ lệ thức
@@ -165,22 +159,48 @@ Vậy a) tỉ lệ thuận, $k=3$; b) tỉ lệ nghịch, $a=12$; c) không tỉ
 ## Những lỗi dễ mắc
 
 :::warning
-**Nhân chéo nhầm vị trí.** **Dòng sai** từ $\dfrac3x=\dfrac{12}{20}$ viết $x=\dfrac{3\cdot12}{20}=1{,}8$. **Vì sao?** Tích chéo là $3\cdot20$ và $12\cdot x$, không phải $3\cdot12$. **Sửa lại** $12x=3\cdot20=60$, nên $x=5$.
+**Nhân chéo nhầm vị trí.**
+
+**Dễ nhầm.** Từ $\dfrac3x=\dfrac{12}{20}$ viết $x=\dfrac{3\cdot12}{20}=1{,}8$.
+
+**Vì sao?** Tích chéo là $3\cdot20$ và $12\cdot x$, không phải $3\cdot12$.
+
+**Sửa lại.** $12x=3\cdot20=60$, nên $x=5$.
 :::
 
 :::warning
-**Cho rằng "một đại lượng tăng thì đại lượng kia tăng" là tỉ lệ thuận.** **Dòng sai** với $y=x+2$, khi $x$ tăng thì $y$ cũng tăng nên $y$ tỉ lệ thuận với $x$. **Vì sao?** $\dfrac{y}{x}$ không đổi mới là tỉ lệ thuận, mà ở đây $\dfrac31$, $\dfrac42$, $\dfrac53$ khác nhau. **Sửa lại** Phải kiểm tra thương $\dfrac yx$ có không đổi hay không.
+**Cho rằng "một đại lượng tăng thì đại lượng kia tăng" là tỉ lệ thuận.**
+
+**Dễ nhầm.** Với $y=x+2$, khi $x$ tăng thì $y$ cũng tăng nên $y$ tỉ lệ thuận với $x$.
+
+**Vì sao?** $\dfrac{y}{x}$ không đổi mới là tỉ lệ thuận, mà ở đây $\dfrac31$, $\dfrac42$, $\dfrac53$ khác nhau.
+
+**Sửa lại.** Phải kiểm tra thương $\dfrac yx$ có không đổi hay không.
 :::
 
 :::warning
-**Cộng cùng một số vào tử và mẫu.** **Dòng sai** "$\dfrac23=\dfrac45$ vì $2+2=4$ và $3+2=5$". **Vì sao?** $2\cdot5=10$ nhưng $3\cdot4=12$. **Sửa lại** Muốn giữ nguyên tỉ số thì nhân (hoặc chia) cả tử và mẫu với cùng một số khác $0$, chẳng hạn $\dfrac23=\dfrac46$.
+**Cộng cùng một số vào tử và mẫu.**
+
+**Dễ nhầm.** "$\dfrac23=\dfrac45$ vì $2+2=4$ và $3+2=5$".
+
+**Vì sao?** $2\cdot5=10$ nhưng $3\cdot4=12$.
+
+**Sửa lại.** Muốn giữ nguyên tỉ số thì nhân (hoặc chia) cả tử và mẫu với cùng một số khác $0$, chẳng hạn $\dfrac23=\dfrac46$.
 :::
 
 :::warning
-**Dùng tỉ lệ thuận cho bài tỉ lệ nghịch.** **Dòng sai** $6$ công nhân làm $20$ ngày thì $8$ công nhân làm $\dfrac{20\cdot8}6\approx26{,}7$ ngày. **Vì sao?** Thêm người thì phải làm nhanh hơn, số ngày không thể tăng. **Sửa lại** $x=\dfrac{6\cdot20}8=15$ ngày.
+**Dùng tỉ lệ thuận cho bài tỉ lệ nghịch.**
+
+**Dễ nhầm.** $6$ công nhân làm $20$ ngày thì $8$ công nhân làm $\dfrac{20\cdot8}6\approx26{,}7$ ngày.
+
+**Vì sao?** Thêm người thì phải làm nhanh hơn, số ngày không thể tăng.
+
+**Sửa lại.** $x=\dfrac{6\cdot20}8=15$ ngày.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Nếu một đại lượng tăng gấp đôi thì đại lượng kia thay đổi thế nào? Dùng dự đoán ấy để kiểm tra xem bạn đã chọn đúng kiểu tỉ lệ chưa.
 
 ### Nhận biết
 
@@ -196,7 +216,7 @@ c) $1{,}5:2{,}5$ và $3:5$.
 ::hint
 **Kiến thức:** hai tỉ số lập được tỉ lệ thức khi tích chéo bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tính $15\cdot35$ và $21\cdot25$.
 2. b) Tính $7\cdot35$ và $12\cdot21$.
 3. c) Viết $1{,}5:2{,}5=\dfrac{1{,}5}{2{,}5}$, rồi tính $1{,}5\cdot5$ và $2{,}5\cdot3$.
@@ -225,7 +245,7 @@ c) Diện tích $S$ của hình vuông và độ dài cạnh $a$ của nó.
 ::hint
 **Kiến thức:** $y=kx$ là tỉ lệ thuận, $y=\dfrac ax$ là tỉ lệ nghịch.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Viết $C$ theo $a$.
 2. b) Viết công thức diện tích hình chữ nhật.
 3. c) Viết $S$ theo $a$ rồi so sánh với hai dạng công thức.
@@ -248,7 +268,7 @@ Tìm hai số $x$, $y$, biết $\dfrac x5=\dfrac y7$ và $x+y=60$.
 ::hint
 **Kiến thức:** $\dfrac x5=\dfrac y7=\dfrac{x+y}{5+7}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\dfrac{x+y}{5+7}=\dfrac{60}{12}$.
 2. Dùng giá trị đó để tính $x$ và $y$.
 
@@ -258,8 +278,6 @@ $$\frac x5=\frac y7=\frac{x+y}{5+7}=\frac{60}{12}=5.$$
 Suy ra $x=5\cdot5=25$ và $y=7\cdot5=35$. Ta thấy $25+35=60$ (thoả mãn).
 
 Vậy $x=25$ và $y=35$.
-
-**Đáp số.** $x=25$, $y=35$.
 :::
 
 :::exercise Thông hiểu
@@ -268,7 +286,7 @@ Tìm ba số $a$, $b$, $c$, biết $\dfrac a3=\dfrac b4=\dfrac c6$ và $a+b+c=65
 ::hint
 **Kiến thức:** với ba tỉ số bằng nhau, $\dfrac a3=\dfrac b4=\dfrac c6=\dfrac{a+b+c}{3+4+6}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng các mẫu: $3+4+6=13$.
 2. Tính $\dfrac{65}{13}$ rồi nhân với $3$, $4$, $6$.
 
@@ -278,8 +296,6 @@ $$\frac a3=\frac b4=\frac c6=\frac{a+b+c}{3+4+6}=\frac{65}{13}=5.$$
 Suy ra $a=3\cdot5=15$, $b=4\cdot5=20$, $c=6\cdot5=30$. Ta thấy $15+20+30=65$ (thoả mãn).
 
 Vậy $a=15$, $b=20$, $c=30$.
-
-**Đáp số.** $a=15$, $b=20$, $c=30$.
 :::
 
 :::exercise Thông hiểu
@@ -288,7 +304,7 @@ Giả sử $9$ máy cày (cùng công suất) cày xong một cánh đồng tron
 ::hint
 **Kiến thức:** số máy tăng thì số ngày giảm, nên hai đại lượng tỉ lệ nghịch: $x_1y_1=x_2y_2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi $x$ là số ngày cần tìm.
 2. Lập $9\cdot10=15\cdot x$.
 
@@ -296,8 +312,6 @@ Giả sử $9$ máy cày (cùng công suất) cày xong một cánh đồng tron
 Số máy cày và số ngày cày xong cánh đồng là hai đại lượng tỉ lệ nghịch. Gọi $x$ là số ngày để $15$ máy cày xong cánh đồng ($x>0$). Theo tính chất của hai đại lượng tỉ lệ nghịch, ta có $9\cdot10=15\cdot x$. Suy ra $x=\dfrac{90}{15}=6$.
 
 Vậy $15$ máy cày xong cánh đồng trong $6$ ngày.
-
-**Đáp số.** $6$ ngày.
 :::
 
 ### Vận dụng
@@ -308,7 +322,7 @@ Giả sử một loại bê tông được trộn từ xi măng, cát và đá t
 ::hint
 **Kiến thức:** tỉ lệ $1:2:4$ nghĩa là $\dfrac x1=\dfrac y2=\dfrac z4$ với $x$, $y$, $z$ là khối lượng ba loại.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập dãy tỉ số và dùng $x+y+z=1\,400$.
 2. Cộng các mẫu: $1+2+4=7$.
 
@@ -320,8 +334,6 @@ $$\frac x1=\frac y2=\frac z4=\frac{x+y+z}{1+2+4}=\frac{1\,400}{7}=200.$$
 Suy ra $x=200$, $y=2\cdot200=400$, $z=4\cdot200=800$. Ta thấy $200+400+800=1\,400$ (thoả mãn).
 
 Vậy cần $200$ kg xi măng, $400$ kg cát và $800$ kg đá.
-
-**Đáp số.** $200$ kg; $400$ kg; $800$ kg.
 :::
 
 :::exercise Vận dụng
@@ -330,7 +342,7 @@ Cho $\dfrac ab=\dfrac cd$ ($b\neq0$, $d\neq0$). Chứng minh rằng $\dfrac{a+b}
 ::hint
 **Kiến thức:** cộng phân số cùng mẫu, $\dfrac{a+b}b=\dfrac ab+\dfrac bb=\dfrac ab+1$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tách vế trái thành $\dfrac ab+1$.
 2. Tách vế phải thành $\dfrac cd+1$ rồi dùng giả thiết.
 
@@ -358,7 +370,7 @@ Biết $y$ tỉ lệ thuận với $x$ theo hệ số $k$, và $x$ tỉ lệ thu
 ::hint
 **Kiến thức:** $y=kx$ và $x=hz$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay $x=hz$ vào $y=kx$.
 2. So sánh kết quả với dạng $y=\text{hằng số}\cdot z$.
 
@@ -382,11 +394,14 @@ Giả sử $12$ công nhân dự định làm xong một công việc trong $30$
 ::hint
 **Kiến thức:** khối lượng công việc đo bằng "công" (một người làm một ngày là một công); số công không đổi khi số người đổi.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tổng số công của cả công việc là $12\cdot30$.
 2. Trừ đi số công đã làm trong $10$ ngày đầu, rồi chia cho số người còn lại.
 
 ::solution
+
+Đừng vội nhân đôi cả thời gian dự kiến. Chỉ phần công việc còn lại sau khi nhóm thay đổi mới do sáu người đảm nhiệm.
+
 Tổng khối lượng công việc là $12\cdot30=360$ (công).
 
 Trong $10$ ngày đầu, $12$ công nhân làm được $12\cdot10=120$ (công). Số công còn lại là $360-120=240$ (công).
@@ -394,8 +409,6 @@ Trong $10$ ngày đầu, $12$ công nhân làm được $12\cdot10=120$ (công).
 Gọi $x$ là số ngày $6$ công nhân còn lại làm nốt công việc ($x>0$). Vì số người và số ngày là hai đại lượng tỉ lệ nghịch nên $6\cdot x=240$. Suy ra $x=\dfrac{240}6=40$.
 
 Vậy $6$ công nhân còn lại phải làm thêm $40$ ngày nữa mới xong công việc.
-
-**Đáp số.** $40$ ngày.
 :::
 
 :::exercise Vận dụng cao
@@ -410,9 +423,9 @@ Tổng việc là $6\cdot12=72$ công-ngày. Đã làm 24, còn 48. Bốn ngư�
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau](lesson:proportions)
 - [Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch](lesson:direct-proportion)
 
-Làm [bài kiểm tra ôn chương](review:g7-proportion), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-proportion). Bạn cũng có thể chọn mức luyện tập bên dưới.

@@ -3,14 +3,12 @@ title: "Hằng đẳng thức đáng nhớ và phân tích đa thức thành nh�
 slug: hang-dang-thuc-dang-nho-va-phan-tich-da-thuc-thanh-nhan-tu-lop-8
 grade: 8
 chapter: g8-special-identities
-description: "Ôn Toán lớp 8 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Bạn có thể tính tổng hai lập phương mà chưa biết từng số không? Hằng đẳng thức giúp nối các dữ kiện tưởng như rời nhau."
+description: "Toán lớp 8 • Hằng đẳng thức đáng nhớ và phân tích đa thức thành nhân tử. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Bạn có thể tính tổng hai lập phương mà chưa biết từng số không? Hằng đẳng thức giúp nối các dữ kiện tưởng như rời nhau.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Chọn một số nguyên, lấy lập phương của nó rồi trừ đi chính nó. Vì sao kết quả luôn chia hết cho $6$?
 
 ## Kiến thức cần nhớ
 
@@ -67,7 +65,7 @@ c) $\ldots-36=(x-6)(x+6)$.
 
 **Kiến thức:** so sánh với $a^2\pm2ab+b^2$ và $a^2-b^2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm $a$ và $b$ từ các hạng tử đã cho.
 2. Tính hạng tử còn thiếu.
 
@@ -80,8 +78,6 @@ b) Ta có $a=3x$, $b=2$ nên hạng tử giữa là $2\cdot3x\cdot2=12x$. Do đ�
 c) Ta có $(x-6)(x+6)=x^2-36$, nên chỗ trống là $x^2$.
 
 Vậy a) $25$ và $5$; b) $12x$; c) $x^2$.
-
-**Đáp số.** a) $25$; $5$. b) $12x$. c) $x^2$.
 :::
 
 ### Dạng 2. Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương
@@ -97,7 +93,7 @@ c) $27+x^3$.
 
 **Kiến thức:** đọc các hằng đẳng thức theo chiều ngược lại.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhận ra $a$ và $b$ (hạng tử đầu và cuối là các lập phương).
 2. Chọn hằng đẳng thức phù hợp.
 
@@ -113,8 +109,6 @@ c) Ta có $27=3^3$. Áp dụng tổng hai lập phương $a^3+b^3=(a+b)(a^2-ab+b
 $$27+x^3=3^3+x^3=(3+x)\left(9-3x+x^2\right).$$
 
 Vậy a) $(x+4)^3$; b) $(2x-5)(4x^2+10x+25)$; c) $(3+x)(9-3x+x^2)$.
-
-**Đáp số.** a) $(x+4)^3$. b) $(2x-5)(4x^2+10x+25)$. c) $(3+x)(9-3x+x^2)$.
 :::
 
 ### Dạng 3. Phân tích đa thức thành nhân tử
@@ -130,7 +124,7 @@ c) $a^2-ab-4a+4b$.
 
 **Kiến thức:** ghép các hạng tử để mỗi nhóm có nhân tử chung và các nhóm có nhân tử chung mới.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhóm hai hạng tử đầu và hai hạng tử cuối.
 2. Đặt nhân tử chung trong mỗi nhóm rồi đặt nhân tử chung mới.
 
@@ -148,8 +142,6 @@ c) Nhóm hai hạng tử đầu và hai hạng tử sau:
 $$a^2-ab-4a+4b=(a^2-ab)-(4a-4b)=a(a-b)-4(a-b)=(a-b)(a-4).$$
 
 Vậy a) $(y+2)(x+3)$; b) $(x-2y)(x+1)$; c) $(a-b)(a-4)$.
-
-**Đáp số.** a) $(y+2)(x+3)$. b) $(x-2y)(x+1)$. c) $(a-b)(a-4)$.
 :::
 
 ### Dạng 4. Khai triển bình phương
@@ -175,22 +167,48 @@ Vậy a) $x^2+8x+16$; b) $9x^2-12xy+4y^2$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Quên hạng tử $2ab$.** **Dòng sai** $(x+3)^2=x^2+9$. **Vì sao?** Bỏ mất hai tích chéo $3x+3x$. **Sửa lại** $(x+3)^2=x^2+6x+9$.
+**Quên hạng tử $2ab$.**
+
+**Dễ nhầm.** $(x+3)^2=x^2+9$.
+
+**Vì sao?** Bỏ mất hai tích chéo $3x+3x$.
+
+**Sửa lại.** $(x+3)^2=x^2+6x+9$.
 :::
 
 :::warning
-**Bỏ hai hạng tử giữa.** **Dòng sai** $(x+2)^3=x^3+8$. **Vì sao?** Thiếu $3\cdot x^2\cdot2$ và $3\cdot x\cdot2^2$. **Sửa lại** $(x+2)^3=x^3+6x^2+12x+8$.
+**Bỏ hai hạng tử giữa.**
+
+**Dễ nhầm.** $(x+2)^3=x^3+8$.
+
+**Vì sao?** Thiếu $3\cdot x^2\cdot2$ và $3\cdot x\cdot2^2$.
+
+**Sửa lại.** $(x+2)^3=x^3+6x^2+12x+8$.
 :::
 
 :::warning
-**Đặt nhân tử chung chưa đầy đủ.** **Dòng sai** $6x^2y-9xy^2=3x(2xy-3y^2)$. **Vì sao?** Các hạng tử trong ngoặc vẫn còn nhân tử chung $y$. **Sửa lại** $6x^2y-9xy^2=3xy(2x-3y)$.
+**Đặt nhân tử chung chưa đầy đủ.**
+
+**Dễ nhầm.** $6x^2y-9xy^2=3x(2xy-3y^2)$.
+
+**Vì sao?** Các hạng tử trong ngoặc vẫn còn nhân tử chung $y$.
+
+**Sửa lại.** $6x^2y-9xy^2=3xy(2x-3y)$.
 :::
 
 :::warning
-**Sai dấu của hạng tử cuối.** **Dòng sai** $(x-4)^2=x^2-8x-16$. **Vì sao?** $(-4)^2=+16$. **Sửa lại** $(x-4)^2=x^2-8x+16$.
+**Sai dấu của hạng tử cuối.**
+
+**Dễ nhầm.** $(x-4)^2=x^2-8x-16$.
+
+**Vì sao?** $(-4)^2=+16$.
+
+**Sửa lại.** $(x-4)^2=x^2-8x+16$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Sau khi phân tích thành nhân tử, hãy nhân trở lại. Hạng tử ở giữa thường giúp bạn phát hiện ngay một dấu bị viết nhầm.
 
 ### Nhận biết
 
@@ -206,7 +224,7 @@ c) $(2x+1)^2$.
 ::hint
 **Kiến thức:** $(a+b)^2=a^2+2ab+b^2$ và $(a-b)^2=a^2-2ab+b^2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định $a$ và $b$.
 2. Viết ba hạng tử $a^2$, $\pm2ab$, $b^2$.
 
@@ -224,8 +242,6 @@ c) Với $A=2x$ và $B=1$, ta có
 $$(2x+1)^2=(2x)^2+2\cdot2x\cdot1+1^2=4x^2+4x+1.$$
 
 Vậy a) $x^2+14x+49$; b) $x^2-12x+36$; c) $4x^2+4x+1$.
-
-**Đáp số.** a) $x^2+14x+49$. b) $x^2-12x+36$. c) $4x^2+4x+1$.
 :::
 
 :::exercise Nhận biết
@@ -240,7 +256,7 @@ c) $(2x+1)^3$.
 ::hint
 **Kiến thức:** $(a+b)^3=a^3+3a^2b+3ab^2+b^3$ và $(a-b)^3=a^3-3a^2b+3ab^2-b^3$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định $a$ và $b$.
 2. Viết bốn hạng tử, chú ý dấu.
 
@@ -257,8 +273,6 @@ c) Với $A=2x$, $B=1$, ta có
 $$(2x+1)^3=(2x)^3+3\cdot(2x)^2\cdot1+3\cdot2x\cdot1^2+1^3=8x^3+12x^2+6x+1.$$
 
 Vậy a) $x^3+3x^2+3x+1$; b) $x^3-9x^2+27x-27$; c) $8x^3+12x^2+6x+1$.
-
-**Đáp số.** a) $x^3+3x^2+3x+1$. b) $x^3-9x^2+27x-27$. c) $8x^3+12x^2+6x+1$.
 :::
 
 ### Thông hiểu
@@ -275,7 +289,7 @@ c) $5x(y-2)-3(y-2)$.
 ::hint
 **Kiến thức:** $AB+AC=A(B+C)$; nhân tử chung gồm ước chung lớn nhất của các hệ số và các biến chung có số mũ nhỏ nhất.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm nhân tử chung.
 2. Chia từng hạng tử cho nhân tử chung rồi viết vào ngoặc.
 
@@ -292,8 +306,6 @@ c) Hai hạng tử có nhân tử chung là $(y-2)$. Ta có
 $$5x(y-2)-3(y-2)=(y-2)(5x-3).$$
 
 Vậy a) $2x(2x-3)$; b) $6x^2y(2x-3y)$; c) $(y-2)(5x-3)$.
-
-**Đáp số.** a) $2x(2x-3)$. b) $6x^2y(2x-3y)$. c) $(y-2)(5x-3)$.
 :::
 
 :::exercise Thông hiểu
@@ -308,7 +320,7 @@ c) $4x^2+12x+9$.
 ::hint
 **Kiến thức:** $A^2-B^2=(A-B)(A+B)$ và $A^2\pm2AB+B^2=(A\pm B)^2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhận ra dạng của đa thức.
 2. Xác định $A$ và $B$ rồi viết kết quả.
 
@@ -323,8 +335,6 @@ c) Ta có $4x^2=(2x)^2$, $9=3^2$ và $12x=2\cdot2x\cdot3$. Áp dụng bình phư
 $$4x^2+12x+9=(2x)^2+2\cdot2x\cdot3+3^2=(2x+3)^2.$$
 
 Vậy a) $(3x-4y)(3x+4y)$; b) $(x-5)^2$; c) $(2x+3)^2$.
-
-**Đáp số.** a) $(3x-4y)(3x+4y)$. b) $(x-5)^2$. c) $(2x+3)^2$.
 :::
 
 :::exercise Thông hiểu
@@ -339,7 +349,7 @@ c) $61\cdot59$.
 ::hint
 **Kiến thức:** viết số đã cho thành tổng hoặc hiệu của một số tròn chục (tròn trăm) với một số nhỏ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $103=100+3$, $98=100-2$, $61\cdot59=(60+1)(60-1)$.
 2. Áp dụng hằng đẳng thức tương ứng.
 
@@ -356,8 +366,6 @@ c) Ta có $61=60+1$ và $59=60-1$, nên theo hằng đẳng thức hiệu hai b�
 $$61\cdot59=(60+1)(60-1)=60^2-1^2=3600-1=3599.$$
 
 Vậy a) $10\,609$; b) $9604$; c) $3599$.
-
-**Đáp số.** a) $10\,609$. b) $9604$. c) $3599$.
 :::
 
 ### Vận dụng
@@ -374,7 +382,7 @@ c) $x^4-16$.
 ::hint
 **Kiến thức:** đặt nhân tử chung trước, rồi dùng hằng đẳng thức; tiếp tục cho đến khi không phân tích được nữa.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm nhân tử chung của tất cả hạng tử (nếu có).
 2. Phân tích phần còn lại bằng hằng đẳng thức.
 
@@ -393,8 +401,6 @@ $$x^4-16=\left(x^2\right)^2-4^2=\left(x^2-4\right)\left(x^2+4\right)=(x-2)(x+2)\
 Nhân tử $x^2+4$ không phân tích được nữa (với hệ số thực).
 
 Vậy a) $3x(x-2)(x+2)$; b) $2(x-3)^2$; c) $(x-2)(x+2)(x^2+4)$.
-
-**Đáp số.** a) $3x(x-2)(x+2)$. b) $2(x-3)^2$. c) $(x-2)(x+2)(x^2+4)$.
 :::
 
 :::exercise Vận dụng
@@ -403,7 +409,7 @@ Giả sử một mảnh đất hình chữ nhật có chu vi $20$ m và diện t
 ::hint
 **Kiến thức:** $a^2+b^2=(a+b)^2-2ab$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm $a+b$ từ chu vi và $ab$ từ diện tích.
 2. Thay vào công thức.
 
@@ -423,7 +429,7 @@ Nhớ lại bài về hiệu hai bình phương. Giả sử một tấm bìa hì
 ::hint
 **Kiến thức:** diện tích phần còn lại $=12^2-8^2=(12-8)(12+8)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết hiệu hai bình phương.
 2. Phân tích thành tích rồi tính.
 
@@ -437,8 +443,6 @@ $$S=(12-8)(12+8)=4\cdot20=80\ (\text{cm}^2).$$
 Kiểm tra: $12^2-8^2=144-64=80$.
 
 Vậy diện tích phần còn lại là $80\ \text{cm}^2$.
-
-**Đáp số.** $80\ \text{cm}^2$.
 :::
 
 ### Vận dụng cao
@@ -449,11 +453,14 @@ Chứng minh rằng với mọi số nguyên $n$, biểu thức $n^3-n$ chia h�
 ::hint
 **Kiến thức:** $n^3-n=n(n^2-1)$; trong ba số nguyên liên tiếp có một số chia hết cho $3$ và có ít nhất một số chẵn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Phân tích $n^3-n$ thành tích ba số nguyên liên tiếp.
 2. Lập luận chia hết cho $2$ và cho $3$.
 
 ::solution
+
+Để tìm cả thừa số $2$ lẫn thừa số $3$, ta thử viết hiệu này thành tích của những số nguyên liên tiếp.
+
 Ta có $n^3-n=n(n^2-1)=n(n-1)(n+1)=(n-1)\,n\,(n+1)$, là tích của ba số nguyên liên tiếp.
 
 Trong ba số nguyên liên tiếp có ít nhất một số chẵn, nên tích chia hết cho $2$. Cũng trong ba số đó có đúng một số chia hết cho $3$, nên tích chia hết cho $3$. Vì $2$ và $3$ nguyên tố cùng nhau nên tích chia hết cho $2\cdot3=6$.
@@ -473,10 +480,10 @@ $2xy=49-29=20$ nên $xy=10$. Do đó $x^3+y^3=(x+y)[(x+y)^2-3xy]=7(49-30)=133$. 
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Hiệu hai bình phương. Bình phương của một tổng hay một hiệu](lesson:squares-identities)
 - [Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương](lesson:cubes-of-sums-differences)
 - [Phân tích đa thức thành nhân tử](lesson:factorising-polynomials)
 
-Làm [bài kiểm tra ôn chương](review:g8-special-identities), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-special-identities). Bạn cũng có thể chọn mức luyện tập bên dưới.

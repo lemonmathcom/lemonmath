@@ -3,14 +3,12 @@ title: "Hàm số bậc nhất và đồ thị"
 slug: ham-so-bac-nhat-va-do-thi-lop-8
 grade: 8
 chapter: g8-linear-equations-functions
-description: "Ôn Toán lớp 8 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một đường thẳng có thể kể câu chuyện về chi phí. Bạn hãy tìm điểm mà hai lựa chọn có cùng giá."
+description: "Toán lớp 8 • Hàm số bậc nhất và đồ thị. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một đường thẳng có thể kể câu chuyện về chi phí. Bạn hãy tìm điểm mà hai lựa chọn có cùng giá.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Đường thẳng $y=-\dfrac12x+3$ cắt mỗi trục tọa độ ở đâu? Hãy thử tìm cả hai điểm trước khi cầm thước kẻ.
 
 ## Kiến thức cần nhớ
 
@@ -63,7 +61,7 @@ Trong các điểm $A(1; 2)$, $B(2; 2)$, $C(0; 3)$, $D(-1; 4)$, những điểm 
 
 **Kiến thức:** điểm $(a; b)$ thuộc đồ thị khi $b=f(a)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $-a+3$ cho từng điểm.
 2. So sánh với tung độ.
 
@@ -91,7 +89,7 @@ Vẽ đồ thị hàm số $y=2x+6$ bằng hai giao điểm với các trục to
 
 **Kiến thức:** trên trục tung, $x=0$; trên trục hoành, $y=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm hai điểm $P$, $Q$.
 2. Vẽ đường thẳng $PQ$.
 
@@ -106,8 +104,6 @@ Giao điểm với trục hoành: cho $y=0$, ta được $2x+6=0$, suy ra $2x=-6
 Cách vẽ: trên mặt phẳng toạ độ $Oxy$, ta vẽ các điểm $P(0; 6)$ và $Q(-3; 0)$, rồi kẻ đường thẳng đi qua hai điểm đó.
 
 Vậy đồ thị của hàm số $y=2x+6$ là đường thẳng $PQ$ đi qua $P(0; 6)$ và $Q(-3; 0)$.
-
-**Đáp số.** Đường thẳng qua $(0; 6)$ và $(-3; 0)$.
 :::
 
 ### Dạng 3. Hệ số góc của đường thẳng
@@ -117,7 +113,7 @@ Vẽ đồ thị của hàm số $y=\dfrac{x}{2}+1$.
 
 **Kiến thức:** vẽ đường thẳng chỉ cần hai điểm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chọn hai giá trị $x$ dễ tính, ví dụ $0$ và $2$.
 2. Tính $y$ rồi nối hai điểm.
 
@@ -138,8 +134,6 @@ Ta có bảng giá trị:
 Vẽ hệ trục toạ độ $Oxy$, biểu diễn hai điểm $(0; 1)$ và $(2; 2)$ rồi nối chúng, ta được đường thẳng cần vẽ. Vì $a=\dfrac12>0$ nên đường thẳng đi lên. Đường thẳng này còn đi qua điểm $(-2; 0)$, vì khi $x=-2$ thì $y=\dfrac{-2}{2}+1=0$.
 
 Vậy đồ thị của hàm số $y=\dfrac{x}{2}+1$ là đường thẳng đi qua hai điểm $(0; 1)$ và $(2; 2)$.
-
-**Đáp số.** Đường thẳng đi qua $(0; 1)$ và $(2; 2)$.
 :::
 
 ### Dạng 4. Nhận biết hàm số cho bởi bảng
@@ -169,7 +163,13 @@ b) Giá trị $x=2$ ứng với hai giá trị $y=4$ và $y=5$. Vậy $y$ không
 ## Những lỗi dễ mắc
 
 :::warning
-**Nhầm hàm số với quan hệ một–một.** **Dòng sai** "bảng $x:1,2$ ứng với $y:5,5$ không phải hàm số vì hai $y$ bằng nhau". **Vì sao?** Định nghĩa chỉ đòi mỗi $x$ có đúng một $y$. **Sửa lại** Đó vẫn là hàm số; hàm số bị loại khi một $x$ cho hai $y$ khác nhau.
+**Nhầm hàm số với quan hệ một–một.**
+
+**Dễ nhầm.** "bảng $x:1,2$ ứng với $y:5,5$ không phải hàm số vì hai $y$ bằng nhau".
+
+**Vì sao?** Định nghĩa chỉ đòi mỗi $x$ có đúng một $y$.
+
+**Sửa lại.** Đó vẫn là hàm số; hàm số bị loại khi một $x$ cho hai $y$ khác nhau.
 :::
 
 :::warning
@@ -177,14 +177,28 @@ b) Giá trị $x=2$ ứng với hai giá trị $y=4$ và $y=5$. Vậy $y$ không
 :::
 
 :::warning
-**Lấy hệ số tự do làm hệ số góc.** **Dòng sai** hệ số góc của $y=3x-2$ là $-2$. **Vì sao?** Hệ số góc là hệ số của $x$, còn $-2$ là tung độ của giao điểm với trục tung. **Sửa lại** Hệ số góc của $y=3x-2$ là $3$.
+**Lấy hệ số tự do làm hệ số góc.**
+
+**Dễ nhầm.** Hệ số góc của $y=3x-2$ là $-2$.
+
+**Vì sao?** Hệ số góc là hệ số của $x$, còn $-2$ là tung độ của giao điểm với trục tung.
+
+**Sửa lại.** Hệ số góc của $y=3x-2$ là $3$.
 :::
 
 :::warning
-**Tính giá trị tại điểm không thuộc tập xác định.** **Dòng sai** $f(2)=\dfrac{3}{2-2}=\dfrac30=0$ với $f(x)=\dfrac{3}{x-2}$. **Vì sao?** Không chia được cho $0$, nên $f(2)$ không xác định. **Sửa lại** Kiểm tra tập xác định trước khi thay.
+**Tính giá trị tại điểm không thuộc tập xác định.**
+
+**Dễ nhầm.** $f(2)=\dfrac{3}{2-2}=\dfrac30=0$ với $f(x)=\dfrac{3}{x-2}$.
+
+**Vì sao?** Không chia được cho $0$, nên $f(2)$ không xác định.
+
+**Sửa lại.** Kiểm tra tập xác định trước khi thay.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Chọn hai điểm trên đồ thị. Khi hoành độ tăng một đơn vị, tung độ thay đổi bao nhiêu? Đối chiếu với hệ số của $x$.
 
 ### Nhận biết
 
@@ -202,7 +216,7 @@ d) $y=7x$.
 ::hint
 **Kiến thức:** viết về dạng $y=ax+b$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Sắp xếp số hạng chứa $x$ trước.
 2. Đọc $a$ và $b$.
 
@@ -218,8 +232,6 @@ c) Ta có $y=4-2x=-2x+4$ nên $a=-2$, $b=4$.
 d) Ta có $y=7x=7x+0$ nên $a=7$, $b=0$.
 
 Vậy a) $(a; b)=(-3; 5)$; b) $\left(\dfrac14; -1\right)$; c) $(-2; 4)$; d) $(7; 0)$.
-
-**Đáp số.** a) $(-3; 5)$. b) $\left(\dfrac14; -1\right)$. c) $(-2; 4)$. d) $(7; 0)$.
 :::
 
 :::exercise Nhận biết
@@ -230,7 +242,7 @@ a) $y=4x+1$; b) $y=-3x$; c) $y=6$; d) $y=x^2-4$.
 ::hint
 **Kiến thức:** hàm số bậc nhất có dạng $y=ax+b$ với $a\ne0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đưa về dạng $y=ax+b$ nếu có thể.
 2. Loại $a=0$ và công thức chứa $x^2$.
 
@@ -262,7 +274,7 @@ b) $x:1,1,2$ và $y:2,3,4$.
 ::hint
 **Kiến thức:** mỗi giá trị của $x$ phải ứng với đúng một giá trị của $y$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xem có giá trị $x$ nào lặp lại không.
 2. Nếu lặp, so sánh các giá trị $y$ tương ứng.
 
@@ -288,7 +300,7 @@ b) $A(0; 5)$ và $B(4; 1)$.
 ::hint
 **Kiến thức:** $a=\dfrac{y_2-y_1}{x_2-x_1}$, rồi tìm $b$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính hệ số góc $a$.
 2. Thay toạ độ một điểm để tìm $b$.
 
@@ -310,8 +322,6 @@ $$a=\frac{1-5}{4-0}=\frac{-4}{4}=-1.$$
 Kiểm tra với $B$: $-4+5=1$, đúng.
 
 Vậy a) $y=2x-1$; b) $y=-x+5$.
-
-**Đáp số.** a) $y=2x-1$. b) $y=-x+5$.
 :::
 
 :::exercise Thông hiểu
@@ -326,7 +336,7 @@ c) $y=x^2+1$.
 ::hint
 **Kiến thức:** mẫu phải khác $0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cho mẫu bằng $0$ và giải để tìm giá trị cần loại.
 2. Với c), không có mẫu.
 
@@ -340,8 +350,6 @@ b) Biểu thức $\dfrac{x-1}{2x-6}$ có nghĩa khi $2x-6\neq0$, tức là $2x\n
 c) Biểu thức $x^2+1$ là đa thức nên có nghĩa với mọi giá trị của $x$. Do đó tập xác định là $\mathbb R$.
 
 Vậy tập xác định của các hàm số lần lượt là: a) $x\neq-3$; b) $x\neq3$; c) $\mathbb R$.
-
-**Đáp số.** a) $x\neq-3$. b) $x\neq3$. c) $\mathbb R$.
 :::
 
 ### Vận dụng
@@ -352,7 +360,7 @@ Lập bảng giá trị của hàm số $y=x+1$ với $x=-2,-1,0,1,2$ và nêu h
 ::hint
 **Kiến thức:** đồ thị là tập các điểm $(x; y)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $y$ cho từng giá trị $x$.
 2. Đánh dấu các điểm và quan sát chúng.
 
@@ -376,11 +384,14 @@ Không cần vẽ, hãy tìm giao điểm của đồ thị $y=-\dfrac12x+3$ v�
 ::hint
 **Kiến thức:** trên trục tung, $x=0$; trên trục hoành, $y=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cho $x=0$.
 2. Giải $-\dfrac12x+3=0$.
 
 ::solution
+
+Điều ta đã biết về một điểm nằm trên trục tọa độ là một trong hai tọa độ của nó bằng không.
+
 Giao điểm với trục tung có hoành độ $x=0$; giao điểm với trục hoành có tung độ $y=0$.
 
 Giao điểm với trục tung: cho $x=0$, ta được $y=-\dfrac12\cdot0+3=3$. Giao điểm là $(0; 3)$.
@@ -390,8 +401,6 @@ $$-\frac12x+3=0.$$
 Suy ra $-\dfrac12x=-3$, nhân hai vế với $-2$, ta được $x=6$. Giao điểm là $(6; 0)$.
 
 Vậy đồ thị cắt trục tung tại $(0; 3)$ và cắt trục hoành tại $(6; 0)$.
-
-**Đáp số.** $(0; 3)$ và $(6; 0)$.
 :::
 
 :::exercise Vận dụng
@@ -402,7 +411,7 @@ a) Viết công thức của $C$ theo $t$. b) Tính phí gửi $5$ giờ. c) Nê
 ::hint
 **Kiến thức:** tổng chi phí bằng phí ban đầu cộng phí theo thời gian.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập công thức dạng $C=at+b$.
 2. Thay $t=5$, rồi thay hai giá trị biên $t=0$, $t=8$.
 
@@ -421,8 +430,6 @@ Khi $t=0$: $C=4\cdot0+12=12$, được điểm $(0; 12)$.
 Khi $t=8$: $C=4\cdot8+12=44$, được điểm $(8; 44)$.
 
 Vậy a) $C=4t+12$; b) phí gửi $5$ giờ là $32$ nghìn đồng; c) hai đầu mút của phần đồ thị là $(0; 12)$ và $(8; 44)$.
-
-**Đáp số.** a) $C=4t+12$; b) $32$ nghìn đồng; c) $(0; 12)$ và $(8; 44)$.
 :::
 
 ### Vận dụng cao
@@ -433,7 +440,7 @@ Chứng minh ba điểm $A(1; 3)$, $B(2; 5)$, $C(4; 9)$ thẳng hàng.
 ::hint
 **Kiến thức:** ba điểm thẳng hàng khi các hệ số góc $AB$ và $AC$ bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính hệ số góc của đường thẳng $AB$.
 2. Tính hệ số góc của đường thẳng $AC$ rồi so sánh.
 
@@ -441,8 +448,6 @@ Chứng minh ba điểm $A(1; 3)$, $B(2; 5)$, $C(4; 9)$ thẳng hàng.
 Hệ số góc của $AB$ là $\dfrac{5-3}{2-1}=2$. Hệ số góc của $AC$ là $\dfrac{9-3}{4-1}=\dfrac63=2$. Hai hệ số góc bằng nhau và hai đường thẳng $AB$, $AC$ cùng đi qua $A$ nên trùng nhau.
 
 Vậy $A$, $B$, $C$ thẳng hàng (cùng nằm trên đường thẳng $y=2x+1$).
-
-**Đáp số.** Đã chứng minh.
 :::
 
 :::exercise Vận dụng cao
@@ -457,10 +462,10 @@ Giải $30+8x=54+5x$ được $x=8$, $y=94$. Giao điểm $(8;94)$. Khi $x=12$, 
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Khái niệm hàm số và đồ thị của hàm số](lesson:intro-functions-graphs)
 - [Hàm số bậc nhất và đồ thị của hàm số bậc nhất](lesson:linear-functions-graphs)
 - [Hệ số góc của đường thẳng](lesson:gradient-of-a-line)
 
-Làm [bài kiểm tra ôn chương](review:g8-linear-equations-functions), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-linear-equations-functions). Bạn cũng có thể chọn mức luyện tập bên dưới.

@@ -3,14 +3,12 @@ title: "Điểm, đường thẳng, tia, đoạn thẳng và góc"
 slug: diem-duong-thang-tia-doan-thang-va-goc-lop-6
 grade: 6
 chapter: g6-basic-geometry
-description: "Ôn Toán lớp 6 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một vài điểm trên đường thẳng có thể tạo nên nhiều đoạn thẳng liên hệ với nhau. Bạn hãy tìm độ dài ẩn từ các tổng đã biết."
+description: "Toán lớp 6 • Điểm, đường thẳng, tia, đoạn thẳng và góc. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một vài điểm trên đường thẳng có thể tạo nên nhiều đoạn thẳng liên hệ với nhau. Bạn hãy tìm độ dài ẩn từ các tổng đã biết.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Lan muốn đánh dấu trung điểm một thanh nhôm dài $1{,}6$ m. Không có thước, chỉ có sợi dây và chiếc kéo, bạn sẽ giúp Lan thế nào?
 
 ## Kiến thức cần nhớ
 
@@ -61,7 +59,7 @@ Cho sáu điểm, trong đó không có ba điểm nào thẳng hàng. Kẻ các
 
 **Kiến thức:** với $n$ điểm, không có ba điểm nào thẳng hàng, số đường thẳng là $\dfrac{n(n-1)}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Mỗi điểm nối với $5$ điểm còn lại.
 2. Mỗi đường thẳng được đếm hai lần.
 
@@ -73,8 +71,6 @@ Mỗi đường thẳng được đếm hai lần, nên số đường thẳng l
 $$\dfrac{6\cdot5}{2}=15.$$
 
 Vậy có tất cả $15$ đường thẳng.
-
-**Đáp số.** $15$ đường thẳng.
 :::
 
 ### Dạng 2. Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng
@@ -84,7 +80,7 @@ Cho $I$ là trung điểm của đoạn thẳng $PQ$ với $PQ=9$ cm. Tính $IP$
 
 **Kiến thức:** $IP=IQ=\dfrac{PQ}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết công thức.
 2. Thay số.
 
@@ -94,8 +90,6 @@ Vì $I$ là trung điểm của $PQ$ nên
 $$IP=IQ=\dfrac{PQ}{2}=\dfrac{9}{2}=4{,}5\ (\text{cm}).$$
 
 Vậy $IP=IQ=4{,}5$ cm.
-
-**Đáp số.** $IP=IQ=4{,}5$ cm.
 :::
 
 ### Dạng 3. Góc. Số đo góc
@@ -105,7 +99,7 @@ Mỗi góc có số đo sau là góc gì: $60^\circ$; $150^\circ$; $90^\circ$; $
 
 **Kiến thức:** so sánh số đo với $90^\circ$ và $180^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhỏ hơn $90^\circ$: nhọn; bằng $90^\circ$: vuông.
 2. Giữa $90^\circ$ và $180^\circ$: tù; bằng $180^\circ$: bẹt.
 
@@ -120,8 +114,6 @@ Các góc $150^\circ$ và $179^\circ$ lớn hơn $90^\circ$ và nhỏ hơn $180^
 Góc $180^\circ$ là góc bẹt.
 
 Vậy góc nhọn: $60^\circ$, $15^\circ$; góc vuông: $90^\circ$; góc tù: $150^\circ$, $179^\circ$; góc bẹt: $180^\circ$.
-
-**Đáp số.** Nhọn: $60^\circ$, $15^\circ$; vuông: $90^\circ$; tù: $150^\circ$, $179^\circ$; bẹt: $180^\circ$.
 :::
 
 ### Dạng 4. Đếm số đường thẳng qua bốn điểm
@@ -145,22 +137,48 @@ Vậy có tất cả $3+2+1=6$ đường thẳng: $AB$, $AC$, $AD$, $BC$, $BD$, 
 ## Những lỗi dễ mắc
 
 :::warning
-**Cộng độ dài khi chưa biết điểm nào nằm giữa.** **Dòng sai** $AB=5$ cm, $BC=3$ cm, nên $AC=8$ cm. **Vì sao?** Chỉ đúng khi $B$ nằm giữa $A$ và $C$; nếu $C$ nằm giữa $A$ và $B$ thì $AC=2$ cm. **Sửa lại** Xác định điểm nằm giữa trước rồi mới cộng hay trừ.
+**Cộng độ dài khi chưa biết điểm nào nằm giữa.**
+
+**Dễ nhầm.** $AB=5$ cm, $BC=3$ cm, nên $AC=8$ cm.
+
+**Vì sao?** Chỉ đúng khi $B$ nằm giữa $A$ và $C$; nếu $C$ nằm giữa $A$ và $B$ thì $AC=2$ cm.
+
+**Sửa lại.** Xác định điểm nằm giữa trước rồi mới cộng hay trừ.
 :::
 
 :::warning
-**Viết đỉnh không ở giữa.** **Dòng sai** góc có đỉnh $O$, hai cạnh $Ox$, $Oy$ viết là $\widehat{Oxy}$. **Vì sao?** Trong tên ba chữ, chữ ở giữa là đỉnh. **Sửa lại** $\widehat{xOy}$.
+**Viết đỉnh không ở giữa.**
+
+**Dễ nhầm.** Góc có đỉnh $O$, hai cạnh $Ox$, $Oy$ viết là $\widehat{Oxy}$.
+
+**Vì sao?** Trong tên ba chữ, chữ ở giữa là đỉnh.
+
+**Sửa lại.** $\widehat{xOy}$.
 :::
 
 :::warning
-**Cho rằng cứ cách đều hai đầu là trung điểm.** **Dòng sai** $MA=MB$ thì $M$ là trung điểm của $AB$. **Vì sao?** $M$ còn phải nằm giữa $A$ và $B$. **Sửa lại** Trung điểm phải thoả mãn cả hai điều kiện.
+**Cho rằng cứ cách đều hai đầu là trung điểm.**
+
+**Dễ nhầm.** $MA=MB$ thì $M$ là trung điểm của $AB$.
+
+**Vì sao?** $M$ còn phải nằm giữa $A$ và $B$.
+
+**Sửa lại.** Trung điểm phải thoả mãn cả hai điều kiện.
 :::
 
 :::warning
-**Đọc nhầm thang trên thước đo góc.** **Dòng sai** góc nhọn mà đọc ra $115^\circ$. **Vì sao?** Phải đọc trên thang có vạch $0$ nằm ở cạnh thứ nhất. **Sửa lại** Đọc trên cùng thang, được $65^\circ$.
+**Đọc nhầm thang trên thước đo góc.**
+
+**Dễ nhầm.** Góc nhọn mà đọc ra $115^\circ$.
+
+**Vì sao?** Phải đọc trên thang có vạch $0$ nằm ở cạnh thứ nhất.
+
+**Sửa lại.** Đọc trên cùng thang, được $65^\circ$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Vẽ lại hình sau khi đổi vị trí các điểm. Miễn là các giả thiết vẫn được giữ nguyên, kết luận nào không thay đổi?
 
 ### Nhận biết
 
@@ -170,7 +188,7 @@ Cho góc $\widehat{ABC}$. Cho biết đỉnh và các cạnh của góc.
 ::hint
 **Kiến thức:** chữ ở giữa là đỉnh; hai cạnh là hai tia xuất phát từ đỉnh.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định chữ ở giữa.
 2. Viết hai tia gốc tại đỉnh đi qua hai điểm còn lại.
 
@@ -190,7 +208,7 @@ Cho bốn điểm $A$, $B$, $C$, $D$ thẳng hàng theo thứ tự đó. Có bao
 ::hint
 **Kiến thức:** mỗi cặp điểm cho một đoạn thẳng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê các đoạn thẳng có mút $A$, rồi mút $B$, … không lặp lại.
 2. Đếm.
 
@@ -204,8 +222,6 @@ Có mút $B$ (trừ $AB$): $BC$, $BD$.
 Có mút $C$ (trừ những đoạn đã kể): $CD$.
 
 Vậy có $3+2+1=6$ đoạn thẳng: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
-
-**Đáp số.** $6$ đoạn thẳng.
 :::
 
 ### Thông hiểu
@@ -216,7 +232,7 @@ Vẽ đường thẳng $a$. Lấy hai điểm $M$, $N$ thuộc đường thẳng
 ::hint
 **Kiến thức:** $\in$ nghĩa là "thuộc", $\notin$ nghĩa là "không thuộc".
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Vẽ đường thẳng và đánh dấu các điểm.
 2. Viết bốn kí hiệu.
 
@@ -236,7 +252,7 @@ Vậy $M\in a$; $N\in a$; $P\notin a$; $Q\notin a$.
 ::hint
 **Kiến thức:** $AC+CB=AB$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $CB=AB-AC$.
 2. So sánh hai số.
 
@@ -257,7 +273,7 @@ Tính góc tạo bởi kim giờ và kim phút lúc $1$ giờ đúng, $5$ giờ 
 ::hint
 **Kiến thức:** khoảng giữa hai số liền nhau trên mặt đồng hồ ứng với $30^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đếm số khoảng giữa hai kim.
 2. Nhân với $30^\circ$.
 
@@ -269,8 +285,6 @@ Lúc $5$ giờ, giữa hai kim có $5$ khoảng, nên góc là $5\cdot30^\circ=1
 Lúc $6$ giờ, giữa hai kim có $6$ khoảng, nên góc là $6\cdot30^\circ=180^\circ$, là góc bẹt.
 
 Vậy lần lượt là $30^\circ$ (nhọn), $150^\circ$ (tù), $180^\circ$ (bẹt).
-
-**Đáp số.** $30^\circ$; $150^\circ$; $180^\circ$.
 :::
 
 ### Vận dụng
@@ -281,7 +295,7 @@ Trên đường thẳng $xy$ lấy ba điểm $A$, $B$, $C$ theo thứ tự đó
 ::hint
 **Kiến thức:** mỗi điểm trên một đường thẳng là gốc của đúng hai tia đối nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi điểm, kể hai tia gốc tại điểm đó.
 2. Đếm tổng số tia.
 
@@ -297,8 +311,6 @@ Gốc $C$: tia $Cx$ và tia $Cy$.
 Các tia này có gốc khác nhau hoặc hướng khác nhau, nên không có hai tia nào trùng nhau. Có tất cả $3\cdot2=6$ tia.
 
 Vậy có $6$ tia: $Ax$, $Ay$, $Bx$, $By$, $Cx$, $Cy$.
-
-**Đáp số.** $6$ tia.
 :::
 
 :::exercise Vận dụng
@@ -307,11 +319,14 @@ Bạn Lan có một thanh nhôm dài $1{,}6$ m nhưng không có thước. Lan c
 ::hint
 **Kiến thức:** trung điểm chia đoạn thẳng thành hai phần bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cắt sợi dây bằng đúng chiều dài thanh nhôm.
 2. Gập đôi sợi dây; nếp gập là trung điểm của sợi dây.
 
 ::solution
+
+Ta không thể gập thanh nhôm, nhưng có thể chuyển độ dài của nó sang một vật mềm rồi chia đôi độ dài ấy.
+
 Lan làm như sau:
 
 Đặt sợi dây dọc theo thanh nhôm và cắt cho sợi dây dài đúng bằng thanh nhôm.
@@ -324,8 +339,6 @@ Mỗi nửa thanh nhôm dài
 $$\dfrac{1{,}6}{2}=0{,}8\ (\text{m}).$$
 
 Vậy dùng sợi dây gập đôi để tìm trung điểm; mỗi nửa thanh dài $0{,}8$ m.
-
-**Đáp số.** Gập đôi sợi dây dài bằng thanh nhôm; mỗi nửa dài $0{,}8$ m.
 :::
 
 :::exercise Vận dụng
@@ -334,7 +347,7 @@ Tam giác $ABC$ có $\widehat{A}=50^\circ$, $\widehat{B}=60^\circ$, $\widehat{C}
 ::hint
 **Kiến thức:** góc tại đỉnh $A$ của tam giác $ABC$ là $\widehat{BAC}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết tên mỗi góc với đỉnh ở giữa.
 2. So sánh số đo với $90^\circ$.
 
@@ -356,7 +369,7 @@ Cho ba điểm $A$, $B$, $C$ thẳng hàng, biết $AB=5$ cm và $BC=3$ cm. Tín
 ::hint
 **Kiến thức:** trong ba điểm thẳng hàng có đúng một điểm nằm giữa hai điểm còn lại; chưa biết điểm nào, phải xét từng trường hợp.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xét ba trường hợp: $B$ nằm giữa, $C$ nằm giữa, $A$ nằm giữa.
 2. Loại trường hợp không thể xảy ra.
 
@@ -388,10 +401,10 @@ $BC=14+18-25=7$ cm. Suy ra $AB=14-7=7$ cm, $CD=18-7=11$ cm. Kiểm tra: $7+7+11=
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia](lesson:points-and-lines)
 - [Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng](lesson:line-segments)
 - [Góc. Số đo góc](lesson:intro-to-angles)
 
-Làm [bài kiểm tra ôn chương](review:g6-basic-geometry), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-basic-geometry). Bạn cũng có thể chọn mức luyện tập bên dưới.

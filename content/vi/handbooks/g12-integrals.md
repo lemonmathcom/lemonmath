@@ -3,14 +3,12 @@ title: "Nguyên hàm và tích phân"
 slug: nguyen-ham-va-tich-phan-lop-12
 grade: 12
 chapter: integrals
-description: "Ôn Toán lớp 12 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Làm sao tính lượng nước chảy vào bể nếu lưu lượng thay đổi từng phút? Tích phân cho biết tổng lượng nước từ tốc độ dòng chảy, còn đạo hàm giúp kiểm tra nguyên hàm bạn vừa tìm."
+description: "Toán lớp 12 • Nguyên hàm và tích phân. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Làm sao tính lượng nước chảy vào bể nếu lưu lượng thay đổi từng phút? Tích phân cho biết tổng lượng nước từ tốc độ dòng chảy, còn đạo hàm giúp kiểm tra nguyên hàm bạn vừa tìm.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Một ô cửa sổ vòm parabol rộng $2$ m, cao $1{,}5$ m. Nếu kính có giá $800$ nghìn đồng mỗi mét vuông, bạn sẽ dự trù bao nhiêu tiền kính?
 
 ## Kiến thức cần nhớ
 
@@ -79,7 +77,7 @@ d) Với $G(x)$ ở ý c), ta có $G\left(\dfrac{\pi}{2}\right)=\dfrac{\pi^3}{8}
 
 **Kiến thức:** $F$ là nguyên hàm của $f$ khi $F'=f$; điều kiện $G(0)=1$ xác định hằng số $C$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lấy đạo hàm các hàm ở a), b).
 2. Tìm $C$ ở c), rồi thay $x=\dfrac{\pi}{2}$ cho d).
 
@@ -108,7 +106,7 @@ Biết $\displaystyle\int_1^3 f(x)\,dx=5$ và $\displaystyle\int_1^3 g(x)\,dx=-2
 
 **Kiến thức:** tách tổng, đưa hằng số ra ngoài dấu tích phân.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết thành $3\cdot5-2\cdot(-2)+\displaystyle\int_1^3x\,dx$.
 2. Tính $\displaystyle\int_1^3x\,dx$.
 
@@ -124,8 +122,6 @@ Thay $\displaystyle\int_1^3f(x)\,dx=5$, $\displaystyle\int_1^3g(x)\,dx=-2$ và $
 $$3\cdot5-2\cdot(-2)+4=15+4+4=23.$$
 
 Vậy tích phân cần tính bằng $23$.
-
-**Đáp số.** $23$.
 :::
 
 ### Dạng 3. Ứng dụng hình học của tích phân
@@ -143,7 +139,7 @@ d) Quay $H$ quanh trục $Ox$ được khối tròn xoay có thể tích $\dfrac
 
 **Kiến thức:** $x^2-4\le0$ trên $[-2; 2]$; $V=\pi\displaystyle\int f^2dx$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm giao điểm với trục hoành.
 2. Tính diện tích với hàm $4-x^2$, rồi tính $\pi\displaystyle\int_{-2}^2(x^2-4)^2dx$.
 
@@ -160,8 +156,8 @@ không thể là diện tích của $H$.
 c) **Đúng.** Vì $x^2-4\le0$ trên $[-2; 2]$ nên diện tích của $H$ là
 $$S=\int_{-2}^2|x^2-4|\,dx=\int_{-2}^2(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_{-2}^2=\frac{16}{3}-\left(-\frac{16}{3}\right)=\frac{32}{3}.$$
 
-d) **Đúng.** Thể tích khối tròn xoay khi quay $H$ quanh trục $Ox$ là $V=\pi\displaystyle\int_{-2}^2(x^2-4)^2\,dx$. Ta có $(x^2-4)^2=x^4-8x^2+16$, nên
-$$V=\pi\left[\frac{x^5}{5}-\frac{8x^3}{3}+16x\right]_{-2}^2=\pi\left(\frac{64}{5}-\frac{128}{3}+64\right)=\frac{512\pi}{15}.$$
+d) **Đúng.** Thể tích khối tròn xoay khi quay $H$ quanh trục $Ox$ là $V=\pi\displaystyle\int_{-2}^2(x^2-4)^2\,dx$. Khai triển $(x^2-4)^2=x^4-8x^2+16$. Nguyên hàm ta chọn là hàm lẻ nên giá trị tại $-2$ là số đối của giá trị tại $2$. Vì thế, khi thay cận, ta lấy hai lần giá trị tại $2$.
+$$V=\pi\left[\frac{x^5}{5}-\frac{8x^3}{3}+16x\right]_{-2}^2=2\pi\left(\frac{32}{5}-\frac{64}{3}+32\right)=\frac{512\pi}{15}.$$
 
 Vậy các mệnh đề a), c), d) đúng; mệnh đề b) sai.
 
@@ -187,22 +183,48 @@ Vậy $\displaystyle\int(3x^2-4x+5)\,dx=x^3-2x^2+5x+C$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Dùng công thức luỹ thừa cho $\dfrac1x$.** **Dòng sai** $\displaystyle\int x^{-1}dx=\frac{x^0}{0}+C$. **Vì sao?** Công thức $\dfrac{x^{\alpha+1}}{\alpha+1}$ chỉ dùng khi $\alpha\neq-1$. **Sửa lại** $\displaystyle\int\frac1x\,dx=\ln\lvert x\rvert+C$.
+**Dùng công thức luỹ thừa cho $\dfrac1x$.**
+
+**Dễ nhầm.** $\displaystyle\int x^{-1}dx=\frac{x^0}{0}+C$.
+
+**Vì sao?** Công thức $\dfrac{x^{\alpha+1}}{\alpha+1}$ chỉ dùng khi $\alpha\neq-1$.
+
+**Sửa lại.** $\displaystyle\int\frac1x\,dx=\ln\lvert x\rvert+C$.
 :::
 
 :::warning
-**Trừ ngược.** **Dòng sai** $\displaystyle\int_1^2(3x^2-2x+1)\,dx=F(1)-F(2)=-5$. **Vì sao?** Định nghĩa là $F(\text{cận trên})-F(\text{cận dưới})$. **Sửa lại** $F(2)-F(1)=5$.
+**Trừ ngược.**
+
+**Dễ nhầm.** $\displaystyle\int_1^2(3x^2-2x+1)\,dx=F(1)-F(2)=-5$.
+
+**Vì sao?** Định nghĩa là $F(\text{cận trên})-F(\text{cận dưới})$.
+
+**Sửa lại.** $F(2)-F(1)=5$.
 :::
 
 :::warning
-**Quên dấu giá trị tuyệt đối.** **Dòng sai** diện tích giới hạn bởi $y=x^2-2x$, $Ox$, $x=0$, $x=3$ là $\displaystyle\int_0^3(x^2-2x)\,dx=0$. **Vì sao?** Phần dưới trục hoành cho tích phân âm. **Sửa lại** Tách tại $x=2$, được $\dfrac83$.
+**Quên dấu giá trị tuyệt đối.**
+
+**Dễ nhầm.** Diện tích giới hạn bởi $y=x^2-2x$, $Ox$, $x=0$, $x=3$ là $\displaystyle\int_0^3(x^2-2x)\,dx=0$.
+
+**Vì sao?** Phần dưới trục hoành cho tích phân âm.
+
+**Sửa lại.** Tách tại $x=2$, được $\dfrac83$.
 :::
 
 :::warning
-**Sai dấu với $\sin x$.** **Dòng sai** $\displaystyle\int\sin x\,dx=\cos x+C$. **Vì sao?** $(\cos x)'=-\sin x$. **Sửa lại** $\displaystyle\int\sin x\,dx=-\cos x+C$.
+**Sai dấu với $\sin x$.**
+
+**Dễ nhầm.** $\displaystyle\int\sin x\,dx=\cos x+C$.
+
+**Vì sao?** $(\cos x)'=-\sin x$.
+
+**Sửa lại.** $\displaystyle\int\sin x\,dx=-\cos x+C$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Tìm nguyên hàm xong, hãy lấy đạo hàm để thử lại. Khi tính diện tích, nhớ kiểm tra nơi hàm số đổi dấu trong đoạn đang xét.
 
 ### Nhận biết
 
@@ -212,7 +234,7 @@ Tính $\displaystyle\int_0^2(x^3-2x+3)\,dx$.
 ::hint
 **Kiến thức:** $\displaystyle\int_a^b f(x)\,dx=F(b)-F(a)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm một nguyên hàm $F(x)=\dfrac{x^4}{4}-x^2+3x$.
 2. Tính $F(2)-F(0)$.
 
@@ -221,8 +243,6 @@ Một nguyên hàm của $f(x)=x^3-2x+3$ là $F(x)=\dfrac{x^4}{4}-x^2+3x$. Áp d
 $$\begin{aligned}\int_0^2(x^3-2x+3)\,dx&=\left[\frac{x^4}{4}-x^2+3x\right]_0^2\\&=\left(\frac{2^4}{4}-2^2+3\cdot2\right)-0\\&=(4-4+6)-0=6.\end{aligned}$$
 
 Vậy tích phân bằng $6$.
-
-**Đáp số.** $6$.
 :::
 
 :::exercise Nhận biết
@@ -231,7 +251,7 @@ Tìm $\displaystyle\int(4x^3-6x+7)\,dx$.
 ::hint
 **Kiến thức:** $\displaystyle\int x^\alpha dx=\frac{x^{\alpha+1}}{\alpha+1}+C$ và tính chất tách tổng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm nguyên hàm của từng số hạng.
 2. Cộng một hằng số $C$ và kiểm tra bằng đạo hàm.
 
@@ -242,8 +262,6 @@ Ta có
 $$\int(4x^3-6x+7)\,dx=4\cdot\frac{x^4}{4}-6\cdot\frac{x^2}{2}+7x+C=x^4-3x^2+7x+C.$$
 
 Vậy họ nguyên hàm cần tìm là $x^4-3x^2+7x+C$.
-
-**Đáp số.** $x^4-3x^2+7x+C$.
 :::
 
 ### Thông hiểu
@@ -254,7 +272,7 @@ Tính diện tích hình phẳng giới hạn bởi đồ thị $y=x^3$, trục 
 ::hint
 **Kiến thức:** $x^3<0$ khi $x<0$, nên phải tách tại $x=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\displaystyle\int_{-1}^0x^3dx$ và $\displaystyle\int_0^2x^3dx$.
 2. Lấy trị tuyệt đối từng phần rồi cộng.
 
@@ -271,8 +289,6 @@ Suy ra
 $$S=\left|-\frac14\right|+|4|=\frac14+4=\frac{17}{4}.$$
 
 Vậy diện tích hình phẳng bằng $\dfrac{17}{4}$.
-
-**Đáp số.** $\dfrac{17}{4}$.
 :::
 
 :::exercise Thông hiểu
@@ -281,7 +297,7 @@ Tìm $\displaystyle\int\left(5e^x-2\sin x+\frac{1}{\sin^2x}\right)dx$.
 ::hint
 **Kiến thức:** các dòng $e^x$, $\sin x$ và $\dfrac{1}{\sin^2x}$ của bảng nguyên hàm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết nguyên hàm của từng số hạng, chú ý hai dấu trừ.
 2. Gộp lại và cộng $C$.
 
@@ -292,8 +308,6 @@ Hàm số dưới dấu tích phân xác định trên mỗi khoảng mà $\sin 
 $$\int\left(5e^x-2\sin x+\frac{1}{\sin^2x}\right)dx=5e^x-2(-\cos x)+(-\cot x)+C=5e^x+2\cos x-\cot x+C.$$
 
 Vậy họ nguyên hàm cần tìm là $5e^x+2\cos x-\cot x+C$.
-
-**Đáp số.** $5e^x+2\cos x-\cot x+C$.
 :::
 
 :::exercise Thông hiểu
@@ -302,7 +316,7 @@ Tìm $\displaystyle\int(2x-1)^2\,dx$.
 ::hint
 **Kiến thức:** không tìm nguyên hàm của bình phương bằng cách "bình phương nguyên hàm"; hãy khai triển trước.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Khai triển $(2x-1)^2=4x^2-4x+1$.
 2. Tìm nguyên hàm của đa thức.
 
@@ -313,8 +327,6 @@ Do đó
 $$\int(2x-1)^2\,dx=\int(4x^2-4x+1)\,dx=4\cdot\frac{x^3}{3}-4\cdot\frac{x^2}{2}+x+C=\frac{4x^3}{3}-2x^2+x+C.$$
 
 Vậy họ nguyên hàm cần tìm là $\dfrac43x^3-2x^2+x+C$.
-
-**Đáp số.** $\dfrac43x^3-2x^2+x+C$.
 :::
 
 ### Vận dụng
@@ -333,7 +345,7 @@ d) $\displaystyle\int_3^0\lvert x-2\rvert\,dx=\dfrac52$.
 ::hint
 **Kiến thức:** tách đoạn tại chỗ $x-2$ đổi dấu; đổi cận thì đổi dấu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xét dấu $x-2$ trên $[0; 2]$ và $[2; 3]$.
 2. Tính hai tích phân con rồi cộng.
 
@@ -362,7 +374,7 @@ Một bể chứa sẵn $200$ lít nước. Người ta mở vòi bơm thêm nư
 ::hint
 **Kiến thức:** lượng nước $V(t)$ là một nguyên hàm của $V'(t)$; lúc đầu $V(0)=200$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm $V(t)=3t^2+20t+C$.
 2. Dùng $V(0)=200$ tìm $C$, rồi tính $V(10)$.
 
@@ -370,8 +382,6 @@ Một bể chứa sẵn $200$ lít nước. Người ta mở vòi bơm thêm nư
 Gọi $V(t)$ (lít) là lượng nước trong bể sau $t$ phút. Ta có $V(t)=\displaystyle\int(6t+20)\,dt=3t^2+20t+C$. Vì $V(0)=C=200$ nên $V(t)=3t^2+20t+200$.
 
 Vậy sau $10$ phút trong bể có $V(10)=300+200+200=700$ lít nước.
-
-**Đáp số.** $700$ lít.
 :::
 
 :::exercise Vận dụng
@@ -380,11 +390,14 @@ Một ô cửa sổ có dạng hình phẳng giới hạn bởi parabol $y=1{,}5
 ::hint
 **Kiến thức:** diện tích cửa là tích phân của hàm không âm trên đoạn giữa hai giao điểm với trục hoành.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Giao điểm với trục hoành: $x=\pm1$.
 2. Tính $S=\displaystyle\int_{-1}^1(1{,}5-1{,}5x^2)\,dx$ rồi nhân với giá kính.
 
 ::solution
+
+Nếu tính theo hình chữ nhật bao ngoài, ta sẽ tính cả hai góc nằm ngoài vòm. Tích phân cho phép tính đúng phần dưới đường cong.
+
 Gọi $S$ (m²) là diện tích ô cửa sổ và $T$ (nghìn đồng) là số tiền mua kính.
 
 Parabol $y=1{,}5-1{,}5x^2$ cắt trục hoành khi $1{,}5-1{,}5x^2=0\iff x^2=1\iff x=\pm1$. Do đó ô cửa rộng $2$ m, đúng như đề bài, và $y\ge0$ trên $[-1; 1]$.
@@ -408,7 +421,7 @@ Tìm $\displaystyle\int\sin^2\frac{x}{2}\,dx$.
 ::hint
 **Kiến thức:** công thức hạ bậc (lớp 11): $\cos x=1-2\sin^2\dfrac x2$, tức $\sin^2\dfrac x2=\dfrac{1-\cos x}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay $\sin^2\dfrac x2$ bằng $\dfrac12-\dfrac12\cos x$.
 2. Tìm nguyên hàm từng số hạng.
 
@@ -422,8 +435,6 @@ $$\int\sin^2\frac x2\,dx=\int\left(\frac12-\frac12\cos x\right)dx=\frac x2-\frac
 Kiểm tra: $\left(\dfrac x2-\dfrac12\sin x\right)'=\dfrac12-\dfrac12\cos x=\dfrac{1-\cos x}{2}=\sin^2\dfrac x2$ (đúng).
 
 Vậy $\displaystyle\int\sin^2\frac x2\,dx=\dfrac x2-\dfrac{\sin x}{2}+C$.
-
-**Đáp số.** $\dfrac x2-\dfrac{\sin x}{2}+C$.
 :::
 
 :::exercise Vận dụng cao
@@ -436,10 +447,10 @@ $V=\int_0^4q(t)dt=[t^3-6t^2+15t]_0^4=28$ lít. Lưu lượng TB $=28/4=7$ lít/p
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Nguyên hàm](lesson:antiderivatives)
 - [Tích phân](lesson:definite-integrals)
 - [Ứng dụng hình học của tích phân](lesson:integral-applications)
 
-Làm [bài kiểm tra ôn chương](review:integrals), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:integrals). Bạn cũng có thể chọn mức luyện tập bên dưới.

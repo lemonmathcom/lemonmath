@@ -3,14 +3,12 @@ title: "Tam giác bằng nhau"
 slug: tam-giac-bang-nhau-lop-7
 grade: 7
 chapter: g7-congruent-triangles
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Hai tam giác bằng nhau có thể giúp bạn chứng minh nhiều hơn sự bằng nhau của các cạnh. Hãy khám phá tính đối xứng bằng lập luận."
+description: "Toán lớp 7 • Tam giác bằng nhau. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Hai tam giác bằng nhau có thể giúp bạn chứng minh nhiều hơn sự bằng nhau của các cạnh. Hãy khám phá tính đối xứng bằng lập luận.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Khung diều có hai cặp cạnh kề bằng nhau từng đôi một. Vì sao thanh nan chạy dọc lại chia góc ở đỉnh diều thành hai góc bằng nhau?
 
 ## Kiến thức cần nhớ
 
@@ -69,7 +67,7 @@ Tam giác $ABC$ có $\widehat A=x^\circ$, $\widehat B=(2x-10)^\circ$, $\widehat 
 
 **Kiến thức:** tổng ba góc của tam giác bằng $180^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng ba biểu thức và cho bằng $180$.
 2. Giải phương trình rồi thay lại.
 
@@ -85,22 +83,22 @@ Thay $x=30$ vào, ta được $\widehat A=30^\circ$, $\widehat B=2\cdot30^\circ-
 Kiểm tra: $30+50+100=180$ (đúng) và cả ba góc đều dương.
 
 Vậy $x=30$ và ba góc là $\widehat A=30^\circ$, $\widehat B=50^\circ$, $\widehat C=100^\circ$.
-
-**Đáp số.** $x=30$; $30^\circ$, $50^\circ$, $100^\circ$.
 :::
 
 ### Dạng 2. Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác
 
 :::example
-Một chiếc diều hình cánh diều $ABCD$ có $AB=AD=40$ cm và $CB=CD=65$ cm. Chứng minh rằng $\widehat{ABC}=\widehat{ADC}$ và thanh nan $AC$ là tia phân giác của góc $BAD$.
+Khung một chiếc diều có dạng tứ giác lồi $ABCD$ có $AB=AD=40$ cm và $CB=CD=65$ cm. Chứng minh rằng $\widehat{ABC}=\widehat{ADC}$ và tia $AC$ đi dọc theo thanh nan là tia phân giác của góc $BAD$.
 
 **Kiến thức:** c.c.c; tia phân giác chia góc thành hai góc bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chọn hai tam giác có chung cạnh $AC$.
 2. Từ hai tam giác bằng nhau, đọc ra cặp góc ở đỉnh $B$, $D$ và cặp góc ở đỉnh $A$.
 
 **Lời giải**
+
+Thanh nan dọc vừa chia khung diều thành hai tam giác vừa là cạnh mà cả hai tam giác cùng có.
 
 Xét tam giác $ABC$ và tam giác $ADC$ có:
 
@@ -113,8 +111,6 @@ Do đó $\triangle ABC=\triangle ADC$ (c.c.c). Suy ra $\widehat{ABC}=\widehat{AD
 Vì tia $AC$ nằm trong góc $BAD$ và $\widehat{BAC}=\widehat{DAC}$ nên $AC$ là tia phân giác của góc $BAD$.
 
 Vậy $\widehat{ABC}=\widehat{ADC}$ và $AC$ là tia phân giác của góc $BAD$.
-
-**Đáp số.** Chứng minh xong.
 :::
 
 ### Dạng 3. Trường hợp bằng nhau thứ hai và thứ ba của tam giác
@@ -128,7 +124,7 @@ b) Chứng minh $AB\parallel CD$.
 
 **Kiến thức:** c.g.c; hai góc đối đỉnh; hai góc so le trong bằng nhau thì hai đường thẳng song song.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tìm hai cặp cạnh bằng nhau và góc xen giữa chúng.
 2. b) Từ a), chọn cặp góc so le trong đối với $AB$, $CD$ cắt bởi $AD$.
 
@@ -156,7 +152,7 @@ Cho điểm $M$ nằm trong góc $xOy$. Kẻ $MA\perp Ox$ tại $A$ và $MB\perp
 
 **Kiến thức:** cạnh huyền – cạnh góc vuông.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xét hai tam giác vuông $OAM$ và $OBM$.
 2. Cạnh huyền chung là cạnh nào?
 
@@ -170,29 +166,53 @@ Xét tam giác $OAM$ vuông tại $A$ và tam giác $OBM$ vuông tại $B$ có:
 Do đó $\triangle OAM=\triangle OBM$ (cạnh huyền – cạnh góc vuông). Suy ra $OA=OB$ (hai cạnh tương ứng).
 
 Vậy $OA=OB$.
-
-**Đáp số.** Chứng minh xong.
 :::
 
 ## Những lỗi dễ mắc
 
 :::warning
-**Quên trừ cả hai góc.** **Dòng sai** "$\widehat C=180^\circ-65^\circ+48^\circ=163^\circ$". **Vì sao?** Phải trừ tổng của hai góc đã biết. **Sửa lại** $\widehat C=180^\circ-(65^\circ+48^\circ)=67^\circ$.
+**Quên trừ cả hai góc.**
+
+**Dễ nhầm.** "$\widehat C=180^\circ-65^\circ+48^\circ=163^\circ$".
+
+**Vì sao?** Phải trừ tổng của hai góc đã biết.
+
+**Sửa lại.** $\widehat C=180^\circ-(65^\circ+48^\circ)=67^\circ$.
 :::
 
 :::warning
-**Viết sai thứ tự đỉnh.** **Dòng sai** có $AB=MN$, $BC=NP$ nhưng lại viết $\triangle ABC=\triangle NMP$. **Vì sao?** Viết như vậy là nói $A$ ứng với $N$, trong khi $A$ ứng với $M$. **Sửa lại** $\triangle ABC=\triangle MNP$.
+**Viết sai thứ tự đỉnh.**
+
+**Dễ nhầm.** Có $AB=MN$, $BC=NP$ nhưng lại viết $\triangle ABC=\triangle NMP$.
+
+**Vì sao?** Viết như vậy là nói $A$ ứng với $N$, trong khi $A$ ứng với $M$.
+
+**Sửa lại.** $\triangle ABC=\triangle MNP$.
 :::
 
 :::warning
-**Góc không xen giữa.** **Dòng sai** "$AB=DE$, $AC=DF$ và $\widehat B=\widehat E$ nên hai tam giác bằng nhau (c.g.c)". **Vì sao?** Góc $B$ không nằm giữa $AB$ và $AC$. Chẳng hạn, vẽ góc $\widehat{xBy}=30^\circ$, lấy $A$ trên $Bx$ với $BA=5$ cm; đường tròn tâm $A$ bán kính $3$ cm cắt tia $By$ tại hai điểm $C$ khác nhau, cho hai tam giác không bằng nhau nhưng cùng có $AB=5$ cm, $AC=3$ cm, $\widehat B=30^\circ$. **Sửa lại** Phải có góc xen giữa hai cạnh.
+**Góc không xen giữa.**
+
+**Dễ nhầm.** "$AB=DE$, $AC=DF$ và $\widehat B=\widehat E$ nên hai tam giác bằng nhau (c.g.c)".
+
+**Vì sao?** Góc $B$ không nằm giữa $AB$ và $AC$. Chẳng hạn, vẽ góc $\widehat{xBy}=30^\circ$, lấy $A$ trên $Bx$ với $BA=5$ cm; đường tròn tâm $A$ bán kính $3$ cm cắt tia $By$ tại hai điểm $C$ khác nhau, cho hai tam giác không bằng nhau nhưng cùng có $AB=5$ cm, $AC=3$ cm, $\widehat B=30^\circ$.
+
+**Sửa lại.** Phải có góc xen giữa hai cạnh.
 :::
 
 :::warning
-**Quên nêu tam giác vuông.** **Dòng sai** "$\triangle OAM$, $\triangle OBM$ có $OM$ chung và $MA=MB$ nên bằng nhau." **Vì sao?** Hai cạnh bằng nhau chưa đủ, ta cần góc vuông để dùng được trường hợp cạnh huyền – cạnh góc vuông. **Sửa lại** Viết "tam giác $OAM$ vuông tại $A$ và tam giác $OBM$ vuông tại $B$", rồi mới nêu hai cạnh.
+**Quên nêu tam giác vuông.**
+
+**Dễ nhầm.** "$\triangle OAM$, $\triangle OBM$ có $OM$ chung và $MA=MB$ nên bằng nhau."
+
+**Vì sao?** Hai cạnh bằng nhau chưa đủ, ta cần góc vuông để dùng được trường hợp cạnh huyền – cạnh góc vuông.
+
+**Sửa lại.** Viết "tam giác $OAM$ vuông tại $A$ và tam giác $OBM$ vuông tại $B$", rồi mới nêu hai cạnh.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Khi viết hai tam giác bằng nhau, hãy đọc lần lượt tên các đỉnh tương ứng. Kiểm tra xem hai cạnh bạn định suy ra có thật sự nằm cùng vị trí không.
 
 ### Nhận biết
 
@@ -206,7 +226,7 @@ b) Biết $BC=10$ cm, tính $NP$.
 ::hint
 **Kiến thức:** hai cạnh góc vuông bằng nhau thì hai tam giác vuông bằng nhau; hai cạnh huyền tương ứng bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định hai cạnh góc vuông của mỗi tam giác.
 2. Cạnh $NP$ tương ứng với cạnh nào của tam giác $ABC$?
 
@@ -222,8 +242,6 @@ Do đó $\triangle ABC=\triangle MNP$ (hai cạnh góc vuông).
 b) Suy ra $NP=BC=10$ cm (hai cạnh huyền tương ứng).
 
 Vậy $\triangle ABC=\triangle MNP$ và $NP=10$ cm.
-
-**Đáp số.** $NP=10$ cm.
 :::
 
 :::exercise Nhận biết
@@ -234,7 +252,7 @@ b) Tam giác $DEF$ cân tại $D$ có $\widehat E=50^\circ$. Tính $\widehat D$.
 ::hint
 **Kiến thức:** hai góc ở đáy của tam giác cân bằng nhau; tổng ba góc bằng $180^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Hai góc ở đáy là $\widehat B$ và $\widehat C$; tính tổng của chúng.
 2. b) Góc ở đáy $\widehat E$ bằng góc nào?
 
@@ -244,8 +262,6 @@ a) Vì tam giác $ABC$ cân tại $A$ nên $\widehat B=\widehat C$. Ta có $\wid
 b) Vì tam giác $DEF$ cân tại $D$ nên $\widehat F=\widehat E=50^\circ$. Suy ra $\widehat D=180^\circ-50^\circ-50^\circ=80^\circ$.
 
 Vậy $\widehat B=55^\circ$ và $\widehat D=80^\circ$.
-
-**Đáp số.** a) $55^\circ$. b) $80^\circ$.
 :::
 
 ### Thông hiểu
@@ -256,7 +272,7 @@ Cho $\triangle ABC=\triangle DEF$ có $AB=4$ cm, $\widehat A=50^\circ$ và $\wid
 ::hint
 **Kiến thức:** các đỉnh $A$, $B$, $C$ ứng với $D$, $E$, $F$; tổng ba góc của tam giác bằng $180^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cạnh $DE$ tương ứng với cạnh $AB$.
 2. Góc $F$ tương ứng với góc $C$; tính $\widehat C$ trong tam giác $ABC$.
 
@@ -270,8 +286,6 @@ Xét tam giác $ABC$, ta có $\widehat C=180^\circ-\widehat A-\widehat B=180^\ci
 Vì $\widehat F=\widehat C$ (hai góc tương ứng) nên $\widehat F=60^\circ$.
 
 Vậy $DE=4$ cm và $\widehat F=60^\circ$.
-
-**Đáp số.** $DE=4$ cm; $\widehat F=60^\circ$.
 :::
 
 :::exercise Thông hiểu
@@ -286,7 +300,7 @@ c) $AC=MP$.
 ::hint
 **Kiến thức:** c.c.c, c.g.c; góc xen giữa hai cạnh $AB$, $BC$ là góc $B$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định góc nằm giữa $AB$ và $BC$.
 2. Với mỗi điều kiện, đếm xem đã đủ ba yếu tố của trường hợp nào chưa.
 
@@ -314,7 +328,7 @@ c) $\widehat A=\widehat B=65^\circ$. Tính $\widehat C$.
 ::hint
 **Kiến thức:** tổng ba góc của tam giác bằng $180^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng hai góc đã cho.
 2. Lấy $180^\circ$ trừ tổng đó.
 
@@ -329,8 +343,6 @@ b) Thay $\widehat A=100^\circ$, $\widehat B=35^\circ$, ta được $\widehat C=1
 c) Thay $\widehat A=\widehat B=65^\circ$, ta được $\widehat C=180^\circ-(65^\circ+65^\circ)=180^\circ-130^\circ=50^\circ$.
 
 Vậy $\widehat C=70^\circ$ ở câu a), $\widehat C=45^\circ$ ở câu b), $\widehat C=50^\circ$ ở câu c).
-
-**Đáp số.** a) $70^\circ$; b) $45^\circ$; c) $50^\circ$.
 :::
 
 ### Vận dụng
@@ -345,7 +357,7 @@ b) Tính $\widehat D$.
 ::hint
 **Kiến thức:** g.c.g; tổng ba góc của tam giác bằng $180^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cạnh $BC$ có nằm giữa hai góc $B$, $C$ không?
 2. Góc $D$ tương ứng với góc $A$; tính $\widehat A$.
 
@@ -361,8 +373,6 @@ Do đó $\triangle ABC=\triangle DEF$ (g.c.g).
 b) Xét tam giác $ABC$, ta có $\widehat A=180^\circ-60^\circ-80^\circ=40^\circ$ (tổng ba góc). Vì $\widehat D=\widehat A$ (hai góc tương ứng) nên $\widehat D=40^\circ$.
 
 Vậy $\widehat D=40^\circ$.
-
-**Đáp số.** $\widehat D=40^\circ$.
 :::
 
 :::exercise Vận dụng
@@ -377,7 +387,7 @@ Chứng minh $\widehat{A'O'B'}=\widehat{AOB}$.
 ::hint
 **Kiến thức:** c.c.c; các đoạn là bán kính của cùng một cung tròn thì bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xét hai tam giác $OAB$ và $O'A'B'$.
 2. Tìm ba cặp cạnh bằng nhau, mỗi cặp là bán kính của một cung tròn.
 
@@ -391,8 +401,6 @@ Xét tam giác $OAB$ và tam giác $O'A'B'$ có:
 Do đó $\triangle OAB=\triangle O'A'B'$ (c.c.c). Suy ra $\widehat{AOB}=\widehat{A'O'B'}$ (hai góc tương ứng).
 
 Vậy $\widehat{A'O'B'}=\widehat{AOB}$.
-
-**Đáp số.** Chứng minh xong.
 :::
 
 :::exercise Vận dụng
@@ -401,7 +409,7 @@ Một cột cờ $OC$ dựng thẳng đứng trên mặt đất phẳng. Hai s�
 ::hint
 **Kiến thức:** c.g.c; cột thẳng đứng nên $OC\perp$ mặt đất.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xét hai tam giác $COA$ và $COB$.
 2. Góc xen giữa $OC$ và $OA$, xen giữa $OC$ và $OB$ là góc nào?
 
@@ -415,8 +423,6 @@ Xét tam giác $COA$ và tam giác $COB$ có:
 Do đó $\triangle COA=\triangle COB$ (c.g.c). Suy ra $CA=CB$, mà $CA=9{,}8$ m nên $CB=9{,}8$ m.
 
 Vậy hai dây dài bằng nhau và $CB=9{,}8$ m.
-
-**Đáp số.** $CB=9{,}8$ m.
 :::
 
 ### Vận dụng cao
@@ -427,7 +433,7 @@ Tam giác $ABC$ có góc ngoài tại đỉnh $B$ bằng $130^\circ$ và $\wideh
 ::hint
 **Kiến thức:** góc ngoài tại $B$ bằng tổng hai góc trong không kề với nó, là $\widehat A$ và $\widehat C$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết góc ngoài bằng $\widehat A+\widehat C$.
 2. Giải tìm $\widehat C$.
 
@@ -437,8 +443,6 @@ Theo tính chất góc ngoài của tam giác, góc ngoài tại đỉnh $B$ b�
 Thay số, ta có $45^\circ+\widehat C=130^\circ$, suy ra $\widehat C=130^\circ-45^\circ=85^\circ$.
 
 Vậy $\widehat C=85^\circ$.
-
-**Đáp số.** $85^\circ$.
 :::
 
 :::exercise Vận dụng cao
@@ -451,7 +455,7 @@ Vì $AB=AC$, $BD=CD$, $AD$ chung nên $\triangle ABD=\triangle ACD$ theo c.c.c. 
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Tổng các góc trong một tam giác](lesson:triangle-angle-sum)
 - [Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác](lesson:congruent-triangles-sss)
@@ -459,4 +463,4 @@ Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài 
 - [Các trường hợp bằng nhau của tam giác vuông](lesson:right-triangle-congruence)
 - [Tam giác cân. Đường trung trực của đoạn thẳng](lesson:isosceles-perpendicular-bisector)
 
-Làm [bài kiểm tra ôn chương](review:g7-congruent-triangles), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-congruent-triangles). Bạn cũng có thể chọn mức luyện tập bên dưới.

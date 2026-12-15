@@ -3,14 +3,12 @@ title: "Giới hạn và hàm số liên tục"
 slug: gioi-han-va-ham-so-lien-tuc-lop-11
 grade: 11
 chapter: limits
-description: "Ôn Toán lớp 11 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Có thể điền một giá trị vào chỗ khuyết của đồ thị để hàm số liên tục không? Hãy kiểm tra xem hai phía của đồ thị có cùng tiến tới một độ cao hay không."
+description: "Toán lớp 11 • Giới hạn và hàm số liên tục. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Có thể điền một giá trị vào chỗ khuyết của đồ thị để hàm số liên tục không? Hãy kiểm tra xem hai phía của đồ thị có cùng tiến tới một độ cao hay không.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Thả quả bóng từ độ cao $5$ m. Sau mỗi lần chạm đất, bóng nảy lên bằng $80\%$ độ cao trước đó. Trong mô hình này, vô số lần nảy có thể tạo nên một quãng đường hữu hạn không?
 
 ## Kiến thức cần nhớ
 
@@ -60,7 +58,7 @@ Tính a) $1+\dfrac13+\dfrac19+\dfrac1{27}+\dots$; b) viết $0{,}(6)=0{,}666\dot
 
 **Kiến thức:** $S=\dfrac{u_1}{1-q}$ với $|q|<1$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định $u_1$ và $q$.
 2. Với câu b, viết $0{,}6+0{,}06+\dots$.
 
@@ -75,8 +73,6 @@ b) Ta viết $0{,}(6)=0{,}6+0{,}06+0{,}006+\dots$. Đây là tổng của cấp 
 $$0{,}(6)=\frac{0{,}6}{1-0{,}1}=\frac{0{,}6}{0{,}9}=\frac23.$$
 
 Vậy a) tổng bằng $\dfrac32$; b) $0{,}(6)=\dfrac23$.
-
-**Đáp số.** a) $\dfrac32$; b) $\dfrac23$.
 :::
 
 ### Dạng 2. Giới hạn của hàm số
@@ -86,7 +82,7 @@ Với vật rơi tự do $s(t)=4{,}9t^2$ (mét), tính vận tốc tức thời 
 
 **Kiến thức:** $\dfrac{s(2+h)-s(2)}{h}$, rút gọn $h$ trước khi cho $h\to0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Khai triển $(2+h)^2=4+4h+h^2$.
 2. Rút gọn rồi lấy giới hạn.
 
@@ -102,8 +98,6 @@ Vận tốc tức thời tại $t=2$ là giới hạn của vận tốc trung b�
 $$v(2)=\lim_{h\to0}(19{,}6+4{,}9h)=19{,}6.$$
 
 Vậy vận tốc tức thời của vật tại $t=2$ giây là $19{,}6$ m/s.
-
-**Đáp số.** $19{,}6$ m/s.
 :::
 
 ### Dạng 3. Hàm số liên tục
@@ -115,7 +109,7 @@ tại $x=2$.
 
 **Kiến thức:** so sánh giới hạn trái, giới hạn phải và $f(2)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $f(2)$ bằng công thức thứ hai.
 2. Tính hai giới hạn một bên.
 
@@ -134,8 +128,6 @@ $$\lim_{x\to2^+}f(x)=\lim_{x\to2^+}(2x-1)=2\cdot2-1=3.$$
 Ta có $\lim_{x\to2^-}f(x)=\lim_{x\to2^+}f(x)=3$, nên $\lim_{x\to2}f(x)=3$. Giá trị này bằng $f(2)=3$.
 
 Vậy $f$ liên tục tại $x=2$.
-
-**Đáp số.** $f$ liên tục tại $x=2$.
 :::
 
 ### Dạng 4. Giới hạn của phân thức
@@ -153,22 +145,48 @@ Vậy giới hạn bằng $2$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Cho rằng giới hạn là một số hạng của dãy.** **Dòng sai** $\lim\dfrac1n=0$ nên có số hạng $\dfrac1n=0$. **Vì sao?** $\dfrac1n>0$ với mọi $n$. **Sửa lại** Giới hạn là giá trị mà dãy tiến tới, dãy không nhất thiết đạt tới.
+**Cho rằng giới hạn là một số hạng của dãy.**
+
+**Dễ nhầm.** $\lim\dfrac1n=0$ nên có số hạng $\dfrac1n=0$.
+
+**Vì sao?** $\dfrac1n>0$ với mọi $n$.
+
+**Sửa lại.** Giới hạn là giá trị mà dãy tiến tới, dãy không nhất thiết đạt tới.
 :::
 
 :::warning
-**Cho rằng hàm số không xác định tại $x_0$ thì không có giới hạn tại $x_0$.** **Dòng sai** $f(x)=\dfrac{x^2-1}{x-1}$ không xác định tại $1$ nên không có giới hạn tại $1$. **Vì sao?** Giới hạn chỉ xét các giá trị $x$ gần $x_0$ và khác $x_0$. **Sửa lại** $\lim\limits_{x\to1}f(x)=2$.
+**Cho rằng hàm số không xác định tại $x_0$ thì không có giới hạn tại $x_0$.**
+
+**Dễ nhầm.** $f(x)=\dfrac{x^2-1}{x-1}$ không xác định tại $1$ nên không có giới hạn tại $1$.
+
+**Vì sao?** Giới hạn chỉ xét các giá trị $x$ gần $x_0$ và khác $x_0$.
+
+**Sửa lại.** $\lim\limits_{x\to1}f(x)=2$.
 :::
 
 :::warning
-**Chỉ cần giới hạn tồn tại là liên tục.** **Dòng sai** $\lim_{x\to2}\dfrac{x^2-4}{x-2}=4$ nên hàm số liên tục tại $2$ (dù $f(2)=3$). **Vì sao?** Phải có $\lim_{x\to2}f(x)=f(2)$, tức $4=3$, điều này sai. **Sửa lại** $f$ gián đoạn tại $2$.
+**Chỉ cần giới hạn tồn tại là liên tục.**
+
+**Dễ nhầm.** $\lim_{x\to2}\dfrac{x^2-4}{x-2}=4$ nên hàm số liên tục tại $2$ (dù $f(2)=3$).
+
+**Vì sao?** Phải có $\lim_{x\to2}f(x)=f(2)$, tức $4=3$, điều này sai.
+
+**Sửa lại.** $f$ gián đoạn tại $2$.
 :::
 
 :::warning
-**Coi hiệu của hai dãy cùng tiến ra vô cực là $0$.** **Dòng sai** $\lim(n^2-n)=\lim n^2-\lim n=\infty-\infty=0$. **Vì sao?** $\infty-\infty$ không xác định được. **Sửa lại** $n^2-n=n^2\left(1-\dfrac1n\right)\to+\infty$.
+**Coi hiệu của hai dãy cùng tiến ra vô cực là $0$.**
+
+**Dễ nhầm.** $\lim(n^2-n)=\lim n^2-\lim n=\infty-\infty=0$.
+
+**Vì sao?** $\infty-\infty$ không xác định được.
+
+**Sửa lại.** $n^2-n=n^2\left(1-\dfrac1n\right)\to+\infty$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Thử tiến đến cùng một điểm từ hai phía. Ngay cả khi hai giới hạn một bên bằng nhau, bạn còn phải kiểm tra gì để kết luận hàm số liên tục?
 
 ### Nhận biết
 
@@ -178,7 +196,7 @@ Cho hàm số $f(x)=x^2-3x+5$. Chứng minh rằng $f$ liên tục tại $x=2$.
 ::hint
 **Kiến thức:** $f$ liên tục tại $x_0$ khi $\lim_{x\to x_0}f(x)=f(x_0)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $f(2)$.
 2. Tính $\lim_{x\to2}f(x)$ rồi so sánh.
 
@@ -193,8 +211,6 @@ $$\lim_{x\to2}\left(x^2-3x+5\right)=2^2-3\cdot2+5=3.$$
 Suy ra $\lim_{x\to2}f(x)=3=f(2)$.
 
 Vậy $f$ liên tục tại $x=2$.
-
-**Đáp số.** $f$ liên tục tại $x=2$.
 :::
 
 :::exercise Nhận biết
@@ -203,7 +219,7 @@ Tính a) $\lim\limits_{x\to3}(x^2-2x+1)$; b) $\lim\limits_{x\to-1}\dfrac{2x+3}{x
 ::hint
 **Kiến thức:** đa thức và phân thức có mẫu khác $0$: thay $x=x_0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay giá trị $x_0$.
 2. Với câu b, kiểm tra mẫu khác $0$.
 
@@ -215,8 +231,6 @@ b) Hàm số $\dfrac{2x+3}{x^2+2}$ xác định tại $x=-1$ vì mẫu tại đ�
 $$\lim_{x\to-1}\frac{2x+3}{x^2+2}=\frac{2\cdot(-1)+3}{(-1)^2+2}=\frac13.$$
 
 Vậy a) giới hạn bằng $4$; b) giới hạn bằng $\dfrac13$.
-
-**Đáp số.** a) $4$; b) $\dfrac13$.
 :::
 
 ### Thông hiểu
@@ -227,7 +241,7 @@ Tính a) $\lim\dfrac{2n+1}{n}$; b) $\lim\left(1-\dfrac3n\right)$; c) $\lim\dfrac
 ::hint
 **Kiến thức:** $\lim\dfrac1n=0$; chia tử và mẫu cho $n$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia từng số hạng cho luỹ thừa cao nhất của $n$.
 2. Thay $\dfrac1n\to0$.
 
@@ -246,8 +260,6 @@ Vì tử có giới hạn $1+0=1$ và mẫu có giới hạn $2-0=2\neq0$ nên
 $$\lim\frac{n+5}{2n-1}=\frac12.$$
 
 Vậy a) $2$; b) $1$; c) $\dfrac12$.
-
-**Đáp số.** a) $2$; b) $1$; c) $\dfrac12$.
 :::
 
 :::exercise Thông hiểu
@@ -256,8 +268,7 @@ Tính $\lim\dfrac{2^n+5^n}{5^n+1}$.
 ::hint
 **Kiến thức:** chia tử và mẫu cho $5^n$; $\lim q^n=0$ khi $|q|<1$.
 
-**Gợi ý các bước:**
-1. Chia cho $5^n$ rồi dùng $\left(\dfrac25\right)^n\to0$ và $\dfrac1{5^n}\to0$.
+**Gợi ý.** Chia cho $5^n$ rồi dùng $\left(\dfrac25\right)^n\to0$ và $\dfrac1{5^n}\to0$.
 
 ::solution
 Trong tử và mẫu, số hạng lớn nhất là $5^n$, nên ta chia cả tử và mẫu cho $5^n>0$:
@@ -267,8 +278,6 @@ Vì $\left|\dfrac25\right|<1$ và $\left|\dfrac15\right|<1$ nên $\lim\left(\dfr
 $$\lim\frac{2^n+5^n}{5^n+1}=\frac{0+1}{1+0}=1.$$
 
 Vậy $\lim\dfrac{2^n+5^n}{5^n+1}=1$.
-
-**Đáp số.** $1$.
 :::
 
 :::exercise Thông hiểu
@@ -277,7 +286,7 @@ Cho $u_n=\dfrac{2n-1}{n}$. Chứng tỏ $\lim u_n=2$ và tìm số $n$ nhỏ nh�
 ::hint
 **Kiến thức:** $|u_n-2|=\dfrac1n$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $u_n-2$.
 2. Giải $\dfrac1n<0{,}001$.
 
@@ -292,8 +301,6 @@ $$\frac1n<0{,}001\iff n>1000.$$
 Số nguyên dương nhỏ nhất thoả mãn là $n=1001$. (Kiểm tra: với $n=1000$ thì $\dfrac1{1000}=0{,}001$, không nhỏ hơn $0{,}001$.) Vì $\dfrac1n$ giảm khi $n$ tăng nên với mọi $n\ge1001$ ta đều có $|u_n-2|<0{,}001$.
 
 Vậy $\lim u_n=2$ và bất đẳng thức $|u_n-2|<0{,}001$ đúng với mọi số hạng từ số hạng thứ $1001$ trở đi.
-
-**Đáp số.** $\lim u_n=2$; từ số hạng thứ $1001$ trở đi.
 :::
 
 ### Vận dụng
@@ -304,11 +311,14 @@ Một quả bóng được thả từ độ cao $5$ m; mỗi lần chạm đất
 ::hint
 **Kiến thức:** các độ cao nảy lập thành cấp số nhân lùi vô hạn; mỗi độ cao đi hai lần.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Độ cao nảy đầu tiên là $4$ m, công bội $0{,}8$.
 2. Tổng quãng đường $=5+2\cdot S$.
 
 ::solution
+
+Hãy vẽ vài nhịp nảy và đánh dấu mỗi đoạn đi lên, đi xuống. Chỉ lần rơi đầu tiên là không có đoạn đi lên tương ứng.
+
 Quãng đường gồm lần rơi đầu tiên $5$ m, rồi với mỗi lần nảy, bóng đi lên một đoạn và rơi xuống đúng đoạn đó.
 
 Độ cao các lần nảy lần lượt là $5\cdot0{,}8=4$ (m), $4\cdot0{,}8=3{,}2$ (m), ... Chúng lập thành cấp số nhân lùi vô hạn có $u_1=4$ và $q=0{,}8$ ($|q|<1$). Tổng các độ cao nảy là
@@ -318,8 +328,6 @@ Mỗi độ cao nảy được đi hai lần (lên rồi xuống), nên tổng q
 $$5+2\cdot20=45\ \text{(m)}.$$
 
 Vậy tổng quãng đường quả bóng đi được cho đến khi dừng hẳn là $45$ m.
-
-**Đáp số.** $45$ m.
 :::
 
 :::exercise Vận dụng
@@ -328,8 +336,7 @@ Tính $\lim\dfrac{6n^2+n}{2n^2-3}$.
 ::hint
 **Kiến thức:** chia tử và mẫu cho $n^2$.
 
-**Gợi ý các bước:**
-1. Viết $\dfrac{6+\frac1n}{2-\frac3{n^2}}$.
+**Gợi ý.** Viết $\dfrac{6+\frac1n}{2-\frac3{n^2}}$.
 
 ::solution
 Tử và mẫu đều có bậc cao nhất là $n^2$, nên ta chia cả tử và mẫu cho $n^2$ (với $n\ge2$ thì $2n^2-3\neq0$):
@@ -339,8 +346,6 @@ Vì $\lim\dfrac1n=0$ và $\lim\dfrac3{n^2}=0$ nên tử có giới hạn $6$ và
 $$\lim\frac{6n^2+n}{2n^2-3}=\frac62=3.$$
 
 Vậy $\lim\dfrac{6n^2+n}{2n^2-3}=3$.
-
-**Đáp số.** $3$.
 :::
 
 :::exercise Vận dụng
@@ -349,7 +354,7 @@ Cấp số nhân $(u_n)$ có $u_1=4$ và $q=\dfrac12$. Dùng công thức tổng
 ::hint
 **Kiến thức:** $S_n=\dfrac{u_1(1-q^n)}{1-q}$; $S=\dfrac{u_1}{1-q}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $S_5$ và $S$.
 2. $S-S_n=\dfrac{u_1q^n}{1-q}$.
 
@@ -368,8 +373,6 @@ $$S-S_n=8-8\left(1-\frac1{2^n}\right)=\frac{8}{2^n}.$$
 Biểu thức này dương, nên $|S-S_n|<0{,}01\iff\dfrac8{2^n}<0{,}01\iff2^n>800$. Vì $2^9=512<800<1024=2^{10}$ nên số nguyên dương $n$ nhỏ nhất thoả mãn là $n=10$. (Kiểm tra: $n=9$ cho $\dfrac8{512}=0{,}015625>0{,}01$; $n=10$ cho $\dfrac8{1024}=0{,}0078125<0{,}01$.)
 
 Vậy $S_5=7{,}75$; $S=8$; và $n=10$ là số nhỏ nhất để $|S-S_n|<0{,}01$.
-
-**Đáp số.** $S_5=7{,}75$; $S=8$; $n=10$.
 :::
 
 ### Vận dụng cao
@@ -380,7 +383,7 @@ Tính $\lim\limits_{x\to0}\dfrac{\sqrt{1+x}-\sqrt{1-x}}{x}$.
 ::hint
 **Kiến thức:** nhân tử và mẫu với $\sqrt{1+x}+\sqrt{1-x}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tử số thành $(1+x)-(1-x)=2x$.
 2. Rút gọn $x$.
 
@@ -392,8 +395,6 @@ Do đó
 $$\lim_{x\to0}\frac{\sqrt{1+x}-\sqrt{1-x}}{x}=\lim_{x\to0}\frac{2}{\sqrt{1+x}+\sqrt{1-x}}=\frac{2}{1+1}=1.$$
 
 Vậy giới hạn cần tìm bằng $1$.
-
-**Đáp số.** $1$.
 :::
 
 :::exercise Vận dụng cao
@@ -408,10 +409,10 @@ $4+2a-6=0\Rightarrow a=1$. Tử thành $(x-2)(x+3)$; giới hạn bằng $5=f(2)
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Giới hạn của dãy số](lesson:sequence-limits)
 - [Giới hạn của hàm số](lesson:function-limits)
 - [Hàm số liên tục](lesson:continuity)
 
-Làm [bài kiểm tra ôn chương](review:limits), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:limits). Bạn cũng có thể chọn mức luyện tập bên dưới.

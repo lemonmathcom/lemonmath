@@ -404,7 +404,9 @@ $$60+120+60+60=300\ (\text{cm}).$$
 
 b) When the two desk tops are joined along their long bases, the two long bases coincide and lie inside. The sides on the outside are the two short bases and the four legs, and all six are $60$ cm long.
 
-The combined shape has six equal sides, and the segment joining two opposite vertices (the old long base) is $120$ cm, twice a side. This is exactly a regular hexagon of side $60$ cm, with the old long base as a main diagonal.
+Six equal sides alone do not guarantee a regular hexagon. Mark the midpoint $O$ of the long base and join it to both ends of the short base on each desk top.
+
+Each half of the long base is $60$ cm long, equal and parallel to the short base. Taking the short base and either half as opposite sides gives a parallelogram. Its other two sides are equal, so each segment we drew from $O$ is as long as a leg of the trapezium, namely $60$ cm. This divides each desk top into three equilateral triangles. The six equilateral triangles around $O$ form a regular hexagon.
 
 The total length of the sides of the big table top is
 $$60\cdot6=360\ (\text{cm}).$$

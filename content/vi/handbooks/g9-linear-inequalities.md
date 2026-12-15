@@ -3,14 +3,12 @@ title: "Phương trình quy về bậc nhất và bất phương trình bậc nh
 slug: phuong-trinh-quy-ve-bac-nhat-va-bat-phuong-trinh-bac-nhat-mot-an-lop-9
 grade: 9
 chapter: g9-linear-inequalities
-description: "Ôn Toán lớp 9 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một biểu thức tưởng như bậc hai có thể ẩn điều kiện bậc nhất không? Bạn hãy tìm các hạng tử triệt tiêu."
+description: "Toán lớp 9 • Phương trình quy về bậc nhất và bất phương trình bậc nhất một ẩn. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một biểu thức tưởng như bậc hai có thể ẩn điều kiện bậc nhất không? Bạn hãy tìm các hạng tử triệt tiêu.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Để mua đủ số vở cho năm học, Linh có hai lựa chọn. Mua loại I thì hết $120$ nghìn đồng, chọn loại II thì hết $90$ nghìn đồng. Biết mỗi quyển loại I đắt hơn $2$ nghìn đồng, bạn tìm giá mỗi loại thế nào?
 
 ## Kiến thức cần nhớ
 
@@ -59,7 +57,7 @@ Giải phương trình $\dfrac{x+1}{x-3}=2+\dfrac{4}{x-3}$.
 
 **Kiến thức:** khi khử mẫu, nhân **mọi** số hạng với mẫu chung.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Điều kiện: $x\neq3$.
 2. Nhân hai vế với $x-3$.
 3. Đối chiếu điều kiện.
@@ -89,7 +87,7 @@ Chứng minh: nếu $a>2$ thì $3a-1>5$.
 
 **Kiến thức:** nhân với số dương, rồi cộng cùng một số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhân hai vế với $3$.
 2. Cộng $-1$ vào hai vế.
 
@@ -102,8 +100,6 @@ Nhân hai vế với $3$. Vì $3>0$ nên bất đẳng thức giữ nguyên chi�
 Cộng $-1$ vào hai vế, ta được $3a-1>6-1$, tức là $3a-1>5$.
 
 Vậy nếu $a>2$ thì $3a-1>5$ (điều phải chứng minh).
-
-**Đáp số.** Đã chứng minh.
 :::
 
 ### Dạng 3. Bất phương trình bậc nhất một ẩn
@@ -113,7 +109,7 @@ Giải bất phương trình $\dfrac{2x-1}{3}\ge\dfrac{x+2}{4}$.
 
 **Kiến thức:** nhân hai vế với mẫu chung dương $12$, chiều không đổi.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhân hai vế với $12$.
 2. Phá ngoặc, chuyển vế, chia cho hệ số của $x$.
 
@@ -131,8 +127,6 @@ x&\ge2.
 \end{aligned}$$
 
 Vậy nghiệm của bất phương trình là $x\ge2$.
-
-**Đáp số.** $x\ge2$.
 :::
 
 ### Dạng 4. Phương trình tích
@@ -152,7 +146,13 @@ Vậy phương trình có hai nghiệm $x=3$ và $x=-4$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Chia hai vế cho biểu thức chứa ẩn.** **Dòng sai** từ $(x-1)(2x+1)=(x-1)(x+4)$ chia hai vế cho $x-1$ được $x=3$. **Vì sao?** Ta làm mất nghiệm $x=1$. **Sửa lại** Chuyển vế, đặt nhân tử chung.
+**Chia hai vế cho biểu thức chứa ẩn.**
+
+**Dễ nhầm.** Từ $(x-1)(2x+1)=(x-1)(x+4)$ chia hai vế cho $x-1$ được $x=3$.
+
+**Vì sao?** Ta làm mất nghiệm $x=1$.
+
+**Sửa lại.** Chuyển vế, đặt nhân tử chung.
 :::
 
 :::warning
@@ -160,7 +160,13 @@ Vậy phương trình có hai nghiệm $x=3$ và $x=-4$.
 :::
 
 :::warning
-**Quên đối chiếu điều kiện xác định.** **Dòng sai** kết luận phương trình $x^2/x=0$ có nghiệm $x=0$. Nhiều bạn hay nhầm chỗ này, vì giải ra nghiệm là thấy xong việc. **Vì sao?** Tại $x=0$ mẫu bằng $0$. **Sửa lại** Loại $x=0$.
+**Quên đối chiếu điều kiện xác định.**
+
+**Dễ nhầm.** Kết luận phương trình $x^2/x=0$ có nghiệm $x=0$. Nhiều bạn hay nhầm chỗ này, vì giải ra nghiệm là thấy xong việc.
+
+**Vì sao?** Tại $x=0$ mẫu bằng $0$.
+
+**Sửa lại.** Loại $x=0$.
 :::
 
 :::warning
@@ -168,6 +174,8 @@ Vậy phương trình có hai nghiệm $x=3$ và $x=-4$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Thay nghiệm vào phương trình ban đầu. Với bất phương trình bậc nhất, chọn thêm một số ở mỗi phía của mốc vừa tìm để kiểm tra chiều của dấu.
 
 ### Nhận biết
 
@@ -177,7 +185,7 @@ Giải phương trình $(x-5)(3x+6)=0$.
 ::hint
 **Kiến thức:** $A\cdot B=0\iff A=0$ hoặc $B=0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cho $x-5=0$.
 2. Cho $3x+6=0$.
 
@@ -200,7 +208,7 @@ Trong các số $-1$, $0$, $3$, số nào là nghiệm của bất phương trì
 ::hint
 **Kiến thức:** $x_0$ là nghiệm nếu thay vào được khẳng định đúng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay từng số vào $2x+1$.
 2. So sánh với $0$.
 
@@ -212,8 +220,6 @@ Ta thay lần lượt từng số vào bất phương trình $2x+1>0$:
 - Với $x=3$, ta có $2\cdot3+1=7$. Vì $7>0$ là khẳng định đúng nên $x=3$ là nghiệm.
 
 Vậy trong ba số đã cho, các số $0$ và $3$ là nghiệm của bất phương trình.
-
-**Đáp số.** $0$ và $3$.
 :::
 
 ### Thông hiểu
@@ -228,7 +234,7 @@ c) Nhiệt độ $T$ ($^\circ$C) dưới $0$.
 ::hint
 **Kiến thức:** "không quá" là $\le$, "ít nhất" là $\ge$, "dưới" là $<$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định dấu cho từng cụm từ.
 2. Viết bất đẳng thức.
 
@@ -240,8 +246,6 @@ b) "Ít nhất là $50$" nghĩa là lớn hơn hoặc bằng $50$. Ta có bất 
 c) "Dưới $0$" nghĩa là nhỏ hơn $0$. Ta có bất đẳng thức $T<0$.
 
 Vậy các bất đẳng thức cần viết là $n\le45$; $p\ge50$; $T<0$.
-
-**Đáp số.** $n\le45$; $p\ge50$; $T<0$.
 :::
 
 :::exercise Thông hiểu
@@ -250,7 +254,7 @@ Giải phương trình $(2x-1)^2-(x+4)^2=0$.
 ::hint
 **Kiến thức:** hằng đẳng thức $A^2-B^2=(A-B)(A+B)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Phân tích vế trái thành tích của $(2x-1)-(x+4)$ và $(2x-1)+(x+4)$.
 2. Rút gọn từng thừa số rồi giải.
 
@@ -277,7 +281,7 @@ Biết $-2a+3<-2b+3$. So sánh $a$ và $b$.
 ::hint
 **Kiến thức:** cộng $-3$ vào hai vế, rồi chia cho $-2$ (đổi chiều).
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Bỏ số $3$ ở hai vế.
 2. Chia cho $-2$.
 
@@ -301,7 +305,7 @@ Giải phương trình $\dfrac{2}{x+1}-\dfrac{1}{x-1}=\dfrac{3x-11}{x^2-1}$.
 ::hint
 **Kiến thức:** $x^2-1=(x-1)(x+1)$ là mẫu chung.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Điều kiện: $x\neq1$, $x\neq-1$.
 2. Nhân hai vế với $(x-1)(x+1)$.
 3. Giải và đối chiếu.
@@ -319,8 +323,6 @@ Suy ra $x-3=3x-11$, hay $2x=8$, tức là $x=4$.
 Ta thấy $x=4$ thoả mãn điều kiện xác định.
 
 Vậy phương trình đã cho có nghiệm $x=4$.
-
-**Đáp số.** $x=4$.
 :::
 
 :::exercise Vận dụng
@@ -329,11 +331,14 @@ Với $120$ nghìn đồng, bạn Linh mua được số vở loại I bằng s�
 ::hint
 **Kiến thức:** số quyển vở $=$ số tiền $:$ giá một quyển.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi giá vở loại II là $x$ nghìn đồng ($x>0$), loại I là $x+2$.
 2. Lập phương trình $\dfrac{120}{x+2}=\dfrac{90}{x}$ và giải.
 
 ::solution
+
+Điểm mấu chốt là hai lần mua được cùng số vở. Ta chia số tiền mỗi lần cho đơn giá tương ứng rồi đặt hai thương bằng nhau.
+
 Gọi $x$ (nghìn đồng) là giá mỗi quyển vở loại II ($x>0$).
 
 Khi đó giá mỗi quyển vở loại I là $x+2$ (nghìn đồng).
@@ -350,8 +355,6 @@ Suy ra $120x=90x+180$, hay $30x=180$, tức là $x=6$.
 Ta thấy $x=6$ thoả mãn điều kiện $x>0$. Thử lại: $120:8=15$ (quyển) và $90:6=15$ (quyển).
 
 Vậy giá mỗi quyển vở loại II là $6$ nghìn đồng.
-
-**Đáp số.** $6$ nghìn đồng.
 :::
 
 :::exercise Vận dụng
@@ -366,7 +369,7 @@ c) Tìm $x$ để $A=\dfrac12$.
 ::hint
 **Kiến thức:** $x^2-9=(x-3)(x+3)$; phân tích $x^2-x-6$ bằng cách tách $-x=-3x+2x$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Mọi mẫu khác $0$.
 2. b) Quy đồng với mẫu chung $(x-3)(x+3)$ rồi rút gọn.
 3. c) Giải $\dfrac{x+2}{x+3}=\dfrac12$, đối chiếu điều kiện.
@@ -408,7 +411,7 @@ Chứng minh rằng với mọi số $a$, $b$: $a^2+b^2+2\ge2(a+b)$. Khi nào x�
 ::hint
 **Kiến thức:** bình phương của mọi số đều không âm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chuyển hết sang vế trái.
 2. Viết vế trái thành $(a-1)^2+(b-1)^2$.
 
@@ -427,8 +430,6 @@ Do đó $a^2+b^2+2-2(a+b)\ge0$, tức là $a^2+b^2+2\ge2(a+b)$.
 Dấu bằng xảy ra khi và chỉ khi $(a-1)^2=0$ và $(b-1)^2=0$, tức là $a=1$ và $b=1$.
 
 Vậy $a^2+b^2+2\ge2(a+b)$ với mọi số $a$, $b$; dấu bằng xảy ra khi $a=b=1$.
-
-**Đáp số.** Bất đẳng thức đúng; dấu bằng khi $a=b=1$.
 :::
 
 :::exercise Vận dụng cao
@@ -441,10 +442,10 @@ Khai triển rồi khử mẫu ở bất phương trình thứ hai.
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Phương trình quy về phương trình bậc nhất một ẩn](lesson:equations-reducible-to-linear)
 - [Bất đẳng thức và tính chất](lesson:inequalities-and-properties)
 - [Bất phương trình bậc nhất một ẩn](lesson:linear-inequalities-one-unknown)
 
-Làm [bài kiểm tra ôn chương](review:g9-linear-inequalities), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-linear-inequalities). Bạn cũng có thể chọn mức luyện tập bên dưới.

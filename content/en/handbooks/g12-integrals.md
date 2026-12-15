@@ -160,8 +160,8 @@ so it cannot be the area of $H$.
 c) **True.** Since $x^2-4\le0$ on $[-2, 2]$, the area of $H$ is
 $$S=\int_{-2}^2|x^2-4|\,dx=\int_{-2}^2(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_{-2}^2=\frac{16}{3}-\left(-\frac{16}{3}\right)=\frac{32}{3}.$$
 
-d) **True.** The volume of the solid obtained by rotating $H$ about the $x$-axis is $V=\pi\displaystyle\int_{-2}^2(x^2-4)^2\,dx$. We have $(x^2-4)^2=x^4-8x^2+16$, so
-$$V=\pi\left[\frac{x^5}{5}-\frac{8x^3}{3}+16x\right]_{-2}^2=\pi\left(\frac{64}{5}-\frac{128}{3}+64\right)=\frac{512\pi}{15}.$$
+d) **True.** The volume of the solid obtained by rotating $H$ about the $x$-axis is $V=\pi\displaystyle\int_{-2}^2(x^2-4)^2\,dx$. Expand $(x^2-4)^2=x^4-8x^2+16$. The antiderivative below is odd, so its value at $-2$ is the negative of its value at $2$. Subtracting the lower endpoint therefore doubles the value at $2$.
+$$V=\pi\left[\frac{x^5}{5}-\frac{8x^3}{3}+16x\right]_{-2}^2=2\pi\left(\frac{32}{5}-\frac{64}{3}+32\right)=\frac{512\pi}{15}.$$
 
 So statements a), c), d) are true; statement b) is false.
 

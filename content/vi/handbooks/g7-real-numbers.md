@@ -3,14 +3,12 @@ title: "Số thực, căn bậc hai số học và giá trị tuyệt đối"
 slug: so-thuc-can-bac-hai-so-hoc-va-gia-tri-tuyet-doi-lop-7
 grade: 7
 chapter: g7-real-numbers
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Giá trị tuyệt đối biến phép trừ thành khoảng cách. Bạn hãy kết hợp khoảng cách với căn bậc hai."
+description: "Toán lớp 7 • Số thực, căn bậc hai số học và giá trị tuyệt đối. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Giá trị tuyệt đối biến phép trừ thành khoảng cách. Bạn hãy kết hợp khoảng cách với căn bậc hai.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Không dùng máy tính, bạn có thể đặt $-\sqrt{30}$ vào đúng khoảng giữa hai số nguyên liên tiếp trên trục số không?
 
 ## Kiến thức cần nhớ
 
@@ -59,7 +57,7 @@ d) $2{,}5$.
 
 **Kiến thức:** số thập phân hữu hạn hoặc vô hạn tuần hoàn là số hữu tỉ; vô hạn không tuần hoàn là số vô tỉ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định mỗi số là loại số thập phân nào.
 2. c) Tìm xem có nhóm chữ số nào lặp lại mãi không.
 
@@ -91,11 +89,13 @@ c) $-\sqrt{30}$.
 
 **Kiến thức:** nếu $m^2<a<n^2$ ($m$, $n$ dương) thì $m<\sqrt a<n$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tìm hai số chính phương liên tiếp quanh $20$ ($16$ và $25$).
 2. c) Tìm hai số nguyên quanh $\sqrt{30}$ rồi đổi dấu và đổi chiều.
 
 **Lời giải**
+
+Hãy tìm hai số chính phương liên tiếp nằm hai bên số dưới dấu căn. Với số âm, nhớ đảo chiều bất đẳng thức khi nhân cả ba vế với $-1$.
 
 a) Vì $16<20<25$ nên $4<\sqrt{20}<5$.
 
@@ -104,8 +104,6 @@ b) Vì $49<50<64$ nên $7<\sqrt{50}<8$.
 c) Vì $25<30<36$ nên $5<\sqrt{30}<6$. Đổi dấu các vế, ta được $-6<-\sqrt{30}<-5$.
 
 Vậy a) $4$ và $5$; b) $7$ và $8$; c) $-6$ và $-5$.
-
-**Đáp số.** a) $4$; $5$. b) $7$; $8$. c) $-6$; $-5$.
 :::
 
 ### Dạng 3. Nhận biết loại số thập phân
@@ -161,22 +159,48 @@ Vậy số hữu tỉ là $-5$, $\dfrac23$, $0{,}25$, $\sqrt{16}$, $0{,}(6)$; s�
 ## Những lỗi dễ mắc
 
 :::warning
-**Xét mẫu khi chưa rút gọn.** **Dòng sai** $\dfrac9{15}$ có mẫu chia hết cho $3$ nên là số thập phân vô hạn tuần hoàn. **Vì sao?** Phải rút gọn trước. **Sửa lại** $\dfrac9{15}=\dfrac35=0{,}6$ là số thập phân hữu hạn.
+**Xét mẫu khi chưa rút gọn.**
+
+**Dễ nhầm.** $\dfrac9{15}$ có mẫu chia hết cho $3$ nên là số thập phân vô hạn tuần hoàn.
+
+**Vì sao?** Phải rút gọn trước.
+
+**Sửa lại.** $\dfrac9{15}=\dfrac35=0{,}6$ là số thập phân hữu hạn.
 :::
 
 :::warning
-**Cho rằng căn bậc hai nào cũng là số vô tỉ.** **Dòng sai** "$\sqrt{16}$ là số vô tỉ". **Vì sao?** $\sqrt{16}=4$ là số nguyên. **Sửa lại** $\sqrt{16}$ là số hữu tỉ, còn $\sqrt{17}$ mới là số vô tỉ.
+**Cho rằng căn bậc hai nào cũng là số vô tỉ.**
+
+**Dễ nhầm.** "$\sqrt{16}$ là số vô tỉ".
+
+**Vì sao?** $\sqrt{16}=4$ là số nguyên.
+
+**Sửa lại.** $\sqrt{16}$ là số hữu tỉ, còn $\sqrt{17}$ mới là số vô tỉ.
 :::
 
 :::warning
-**Viết căn bậc hai số học có hai giá trị.** **Dòng sai** $\sqrt9=\pm3$. **Vì sao?** Căn bậc hai số học là số không âm. **Sửa lại** $\sqrt9=3$.
+**Viết căn bậc hai số học có hai giá trị.**
+
+**Dễ nhầm.** $\sqrt9=\pm3$.
+
+**Vì sao?** Căn bậc hai số học là số không âm.
+
+**Sửa lại.** $\sqrt9=3$.
 :::
 
 :::warning
-**Quên đổi chiều khi lấy số đối.** **Dòng sai** "$\sqrt7>2{,}6$ nên $-\sqrt7>-2{,}6$". **Vì sao?** Lấy số đối làm đổi thứ tự. **Sửa lại** $-\sqrt7<-2{,}6$.
+**Quên đổi chiều khi lấy số đối.**
+
+**Dễ nhầm.** "$\sqrt7>2{,}6$ nên $-\sqrt7>-2{,}6$".
+
+**Vì sao?** Lấy số đối làm đổi thứ tự.
+
+**Sửa lại.** $-\sqrt7<-2{,}6$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Hãy đặt số cần xét lên trục số. Vị trí cho biết dấu của số ấy, còn khoảng cách đến gốc cho biết giá trị tuyệt đối.
 
 ### Nhận biết
 
@@ -186,7 +210,7 @@ Không thực hiện phép chia, hãy cho biết phân số nào viết được
 ::hint
 **Kiến thức:** rút gọn phân số, rồi xét mẫu: chỉ có ước nguyên tố $2$ và $5$ thì hữu hạn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Rút gọn $\dfrac9{12}$ trước khi xét mẫu.
 2. Phân tích các mẫu $8,15,4,40,18$ ra thừa số nguyên tố.
 
@@ -202,8 +226,6 @@ $\dfrac{13}{40}$ tối giản, mẫu $40=2^3\cdot5$, hữu hạn.
 $\dfrac5{18}$ tối giản, mẫu $18=2\cdot3^2$ có ước $3$, vô hạn tuần hoàn.
 
 Vậy hữu hạn: $\dfrac38$, $\dfrac9{12}$, $\dfrac{13}{40}$.
-
-**Đáp số.** $\dfrac38$; $\dfrac9{12}$; $\dfrac{13}{40}$.
 :::
 
 :::exercise Nhận biết
@@ -222,7 +244,7 @@ e) $\mathbb{Q}\ ...\ \mathbb{R}$.
 ::hint
 **Kiến thức:** số hữu tỉ viết được thành phân số; $\in$ và $\notin$ dùng cho một số với một tập hợp, $\subset$ dùng cho hai tập hợp.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\sqrt{25}$ trước khi kết luận ở câu c).
 2. Câu e) là quan hệ giữa hai tập hợp.
 
@@ -258,7 +280,7 @@ d) $\dfrac7{12}$.
 ::hint
 **Kiến thức:** chia tử cho mẫu cho tới khi dừng hoặc thấy số dư lặp lại.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Dùng dấu hiệu ở mẫu để biết trước hữu hạn hay tuần hoàn.
 2. d) Chú ý chữ số $5$ và $8$ không lặp, chỉ chữ số $3$ lặp.
 
@@ -277,8 +299,6 @@ d) Ta có $7:12=0{,}58333\ldots$ Sau hai chữ số $58$, số dư lặp lại n
 $$\frac7{12}=0{,}58(3).$$
 
 Vậy $\dfrac38=0{,}375$; $\dfrac49=0{,}(4)$; $\dfrac5{11}=0{,}(45)$; $\dfrac7{12}=0{,}58(3)$.
-
-**Đáp số.** a) $0{,}375$; b) $0{,}(4)$; c) $0{,}(45)$; d) $0{,}58(3)$.
 :::
 
 :::exercise Thông hiểu
@@ -287,7 +307,7 @@ Giả sử cắt $11$ m vải thành $7$ mảnh bằng nhau. Mỗi mảnh dài b
 ::hint
 **Kiến thức:** độ dài mỗi mảnh bằng $11:7$ m; $1$ m $=100$ cm, làm tròn đến cm là đến hai chữ số sau dấu phẩy khi tính bằng mét.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $11:7$ đến vài chữ số thập phân.
 2. Xét chữ số hàng phần nghìn để làm tròn.
 
@@ -307,7 +327,7 @@ Sắp xếp các số $-1{,}5$; $\sqrt2$; $-\sqrt3$; $1{,}4$; $0$ theo thứ t�
 ::hint
 **Kiến thức:** số âm nhỏ hơn $0$, $0$ nhỏ hơn số dương; so $1{,}5^2$ với $3$ và $1{,}4^2$ với $2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tách thành nhóm số âm ($-1{,}5$, $-\sqrt3$) và số dương ($\sqrt2$, $1{,}4$).
 2. So sánh $\sqrt3$ với $1{,}5$ rồi đổi chiều.
 
@@ -337,7 +357,7 @@ c) $x^2=-9$.
 ::hint
 **Kiến thức:** bình phương của một số thực luôn lớn hơn hoặc bằng $0$; $x^2=k$ ($k>0$) cho hai số $x=\pm\sqrt k$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. b) Chuyển vế, chia cho $3$ để được $x^2=4$.
 2. c) Hỏi: có số thực nào bình phương lên mà ra số âm không?
 
@@ -365,7 +385,7 @@ c) $\sqrt x-\dfrac12=\dfrac32$.
 ::hint
 **Kiến thức:** $\sqrt x=k$ ($k\geq0$) thì $x=k^2$; dùng quy tắc chuyển vế để tìm $\sqrt x$ trước.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. b), c) Chuyển số hạng đã biết sang vế phải để được $\sqrt x=\ldots$.
 2. Bình phương kết quả để tìm $x$.
 
@@ -377,8 +397,6 @@ b) Chuyển vế: $\sqrt x=7-3=4$, suy ra $x=4^2=16$.
 c) Chuyển vế: $\sqrt x=\dfrac32+\dfrac12=2$, suy ra $x=2^2=4$.
 
 Vậy a) $x=144$; b) $x=16$; c) $x=4$.
-
-**Đáp số.** a) $144$; b) $16$; c) $4$.
 :::
 
 :::exercise Vận dụng
@@ -387,7 +405,7 @@ Giả sử một bánh xe đạp có đường kính $0{,}65$ m. Chu vi bánh xe
 ::hint
 **Kiến thức:** quãng đường đi được sau một vòng bằng chu vi bánh xe; $\pi$ là số vô tỉ nên ta dùng giá trị gần đúng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính chu vi bánh xe với $\pi\approx3{,}14$.
 2. Nhân với $100$ rồi làm tròn.
 
@@ -397,8 +415,6 @@ Chu vi bánh xe là $0{,}65\cdot\pi\approx0{,}65\cdot3{,}14=2{,}041$ (m).
 Quãng đường sau $100$ vòng là $2{,}041\cdot100=204{,}1$ (m), làm tròn đến hàng đơn vị là $204$ m.
 
 Vậy xe đi được khoảng $204$ m.
-
-**Đáp số.** Khoảng $204$ m.
 :::
 
 ### Vận dụng cao
@@ -411,7 +427,7 @@ b) Chỉ ra một số hữu tỉ và một số vô tỉ khác $\sqrt2$, cùng 
 ::hint
 **Kiến thức:** so sánh $1{,}41^2$ và $1{,}42^2$ với $2$; số vô tỉ có thể tạo bằng quy luật viết thập phân vô hạn không tuần hoàn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tính $1{,}41^2$ và $1{,}42^2$.
 2. b) Số hữu tỉ: chọn số thập phân hữu hạn như $1{,}415$. Số vô tỉ: bắt đầu bằng $1{,}41$ rồi thêm các chữ số theo quy luật không lặp lại.
 
@@ -439,9 +455,9 @@ Ta có $\lvert x-7\rvert=5$, nên $x=12$ hoặc $x=2$. Chỉ $12$ thỏa mãn $\
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học](lesson:recurring-decimals)
 - [Tập hợp các số thực](lesson:set-of-real-numbers)
 
-Làm [bài kiểm tra ôn chương](review:g7-real-numbers), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-real-numbers). Bạn cũng có thể chọn mức luyện tập bên dưới.

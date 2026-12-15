@@ -3,14 +3,12 @@ title: "Tính đối xứng của hình phẳng"
 slug: tinh-doi-xung-cua-hinh-phang-lop-6
 grade: 6
 chapter: g6-symmetry
-description: "Ôn Toán lớp 6 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Đối xứng giúp bạn tạo nên những hoa văn cân bằng. Đôi khi chỉ cần tô thêm vài ô là cả hình trở nên hài hòa."
+description: "Toán lớp 6 • Tính đối xứng của hình phẳng. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Đối xứng giúp bạn tạo nên những hoa văn cân bằng. Đôi khi chỉ cần tô thêm vài ô là cả hình trở nên hài hòa.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Một hoa văn gồm đúng $17$ chấm và có tâm đối xứng $O$. Chưa nhìn hình, bạn có biết ngay tại $O$ có chấm nào không?
 
 ## Kiến thức cần nhớ
 
@@ -125,22 +123,48 @@ Vậy Mai được một hình thang cân có diện tích $50\ \text{cm}^2$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Coi đường chéo của mọi hình chữ nhật là trục đối xứng.** **Dòng sai** "Đường chéo chia hình chữ nhật thành hai nửa bằng nhau nên là trục đối xứng." **Vì sao?** Gấp theo đường chéo, hai nửa không chồng khít. **Sửa lại** Hình chữ nhật không phải hình vuông chỉ có $2$ trục đối xứng, là hai đường nối trung điểm các cặp cạnh đối.
+**Coi đường chéo của mọi hình chữ nhật là trục đối xứng.**
+
+**Dễ nhầm.** "Đường chéo chia hình chữ nhật thành hai nửa bằng nhau nên là trục đối xứng."
+
+**Vì sao?** Gấp theo đường chéo, hai nửa không chồng khít.
+
+**Sửa lại.** Hình chữ nhật không phải hình vuông chỉ có $2$ trục đối xứng, là hai đường nối trung điểm các cặp cạnh đối.
 :::
 
 :::warning
-**Cho rằng mọi hình bình hành đều có trục đối xứng.** **Dòng sai** "Hình bình hành cân đối nên có trục đối xứng." **Vì sao?** Sự cân đối của nó là do xoay nửa vòng, không phải do gấp. **Sửa lại** Hình bình hành luôn có tâm đối xứng. Nếu không phải hình chữ nhật hay hình thoi thì nó không có trục đối xứng.
+**Cho rằng mọi hình bình hành đều có trục đối xứng.**
+
+**Dễ nhầm.** "Hình bình hành cân đối nên có trục đối xứng."
+
+**Vì sao?** Sự cân đối của nó là do xoay nửa vòng, không phải do gấp.
+
+**Sửa lại.** Hình bình hành luôn có tâm đối xứng. Nếu không phải hình chữ nhật hay hình thoi thì nó không có trục đối xứng.
 :::
 
 :::warning
-**Cho rằng hình nào có trục đối xứng cũng có tâm đối xứng.** **Dòng sai** "Tam giác đều có $3$ trục đối xứng nên có tâm đối xứng." **Vì sao?** Xoay tam giác đều nửa vòng thì nó bị lộn ngược. **Sửa lại** Tam giác đều không có tâm đối xứng.
+**Cho rằng hình nào có trục đối xứng cũng có tâm đối xứng.**
+
+**Dễ nhầm.** "Tam giác đều có $3$ trục đối xứng nên có tâm đối xứng."
+
+**Vì sao?** Xoay tam giác đều nửa vòng thì nó bị lộn ngược.
+
+**Sửa lại.** Tam giác đều không có tâm đối xứng.
 :::
 
 :::warning
-**Xoay chưa đủ nửa vòng.** **Dòng sai** "Xoay hình vuông một phần tư vòng thấy trùng, nên điểm đó là tâm đối xứng." **Vì sao?** Tâm đối xứng được định nghĩa bằng phép xoay **nửa vòng**. **Sửa lại** Hình vuông có tâm đối xứng vì xoay nửa vòng nó cũng trùng với chính nó.
+**Xoay chưa đủ nửa vòng.**
+
+**Dễ nhầm.** "Xoay hình vuông một phần tư vòng thấy trùng, nên điểm đó là tâm đối xứng."
+
+**Vì sao?** Tâm đối xứng được định nghĩa bằng phép xoay **nửa vòng**.
+
+**Sửa lại.** Hình vuông có tâm đối xứng vì xoay nửa vòng nó cũng trùng với chính nó.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Bạn có thể thử bằng giấy. Gấp để kiểm tra trục đối xứng, rồi mở ra và xoay nửa vòng để tìm tâm đối xứng.
 
 ### Nhận biết
 
@@ -172,7 +196,7 @@ b) Chữ nào có tâm đối xứng?
 ::hint
 **Kiến thức:** trục đối xứng gắn với gấp, tâm đối xứng gắn với xoay nửa vòng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi chữ, thử gấp dọc, gấp ngang.
 2. Thử xoay chữ nửa vòng (lộn ngược tờ giấy).
 
@@ -204,7 +228,7 @@ b) Tính $OA$ và $OB$.
 ::hint
 **Kiến thức:** tâm đối xứng của hình chữ nhật là giao điểm hai đường chéo; hai đường chéo của hình chữ nhật bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $O$ là trung điểm của $AC$ và của $BD$.
 2. Dùng $BD=AC$.
 
@@ -236,7 +260,7 @@ c) Tính diện tích của hình thoi.
 ::hint
 **Kiến thức:** hình thoi có hai trục đối xứng là hai đường chéo, tâm đối xứng là giao điểm của chúng; $S=\dfrac{m\cdot n}{2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $O$ là tâm đối xứng nên là trung điểm của mỗi đường chéo.
 2. Diện tích bằng nửa tích hai đường chéo.
 
@@ -250,8 +274,6 @@ c) Diện tích của hình thoi là
 $$S=\dfrac{12\cdot16}{2}=\dfrac{192}{2}=96\ (\text{cm}^2).$$
 
 Vậy hình thoi có hai trục đối xứng $AC$, $BD$, tâm đối xứng $O$; $OA=6$ cm, $OB=8$ cm; diện tích $96\ \text{cm}^2$.
-
-**Đáp số.** a) Trục $AC$, $BD$; tâm $O$. b) $OA=6$ cm; $OB=8$ cm. c) $96\ \text{cm}^2$.
 :::
 
 ### Vận dụng
@@ -266,7 +288,7 @@ b) Tấm biển có tâm đối xứng không?
 ::hint
 **Kiến thức:** một đường thẳng là trục đối xứng của cả tấm biển khi nó là trục đối xứng của cả hình tròn lẫn vạch chữ nhật.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Hình tròn có vô số trục, nhưng vạch chữ nhật chỉ có $2$ trục.
 2. Xét xem khi quay nửa vòng quanh tâm, hình tròn và vạch chữ nhật có trùng lại không.
 
@@ -278,8 +300,6 @@ Do đó tấm biển có $2$ trục đối xứng: một đường nằm ngang v
 b) Quay nửa vòng quanh tâm, hình tròn trùng với chính nó và vạch chữ nhật cũng trùng với chính nó. Do đó tấm biển có tâm đối xứng là tâm của hình tròn.
 
 Vậy tấm biển có $2$ trục đối xứng và có tâm đối xứng.
-
-**Đáp số.** a) $2$ trục. b) Có, là tâm của hình tròn.
 :::
 
 :::exercise Vận dụng
@@ -288,7 +308,7 @@ Bạn Lan gấp đôi một tờ giấy rồi cắt một tam giác vuông sát 
 ::hint
 **Kiến thức:** nếp gấp là trục đối xứng; hai nửa đối xứng thì bằng nhau. Diện tích tam giác vuông bằng nửa tích hai cạnh góc vuông.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cạnh đáy gồm hai đoạn $4$ cm ở hai phía của nếp gấp.
 2. Tính diện tích một nửa rồi nhân đôi.
 
@@ -305,8 +325,6 @@ Diện tích của tam giác thu được là
 $$12\cdot2=24\ (\text{cm}^2).$$
 
 Vậy tam giác thu được có cạnh đáy $8$ cm và diện tích $24\ \text{cm}^2$.
-
-**Đáp số.** Cạnh đáy $8$ cm; diện tích $24\ \text{cm}^2$.
 :::
 
 :::exercise Vận dụng
@@ -315,7 +333,7 @@ Một tấm bìa hình chữ nhật dài $8$ cm, rộng $4$ cm có tâm đối x
 ::hint
 **Kiến thức:** quay nửa vòng quanh tâm đối xứng, hình trùng với chính nó; một đường thẳng đi qua $O$ khi quay nửa vòng quanh $O$ cũng trùng với chính nó.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nghĩ xem khi quay cả tấm bìa nửa vòng quanh $O$, mảnh thứ nhất đi tới đâu.
 2. Hai mảnh chồng khít lên nhau thì có diện tích bằng nhau.
 
@@ -333,8 +351,6 @@ Diện tích mỗi mảnh là
 $$32:2=16\ (\text{cm}^2).$$
 
 Vậy hai mảnh có diện tích bằng nhau, mỗi mảnh $16\ \text{cm}^2$.
-
-**Đáp số.** Mỗi mảnh $16\ \text{cm}^2$.
 :::
 
 ### Vận dụng cao
@@ -344,6 +360,9 @@ Một hoa văn có tâm đối xứng $O$, gồm $17$ chấm khác nhau. Tại $
 ::hint
 Ghép các chấm khác tâm thành đôi.
 ::solution
+
+Hãy tưởng tượng xoay cả hoa văn nửa vòng quanh $O$. Chấm nào có thể giữ nguyên vị trí sau khi xoay?
+
 Mỗi chấm ngoài tâm có đúng một chấm đối diện và hai chấm này khác nhau. Vì $17$ lẻ nên một chấm phải đứng riêng tại $O$. Có $8$ đôi và một chấm giữa.
 :::
 
@@ -359,7 +378,7 @@ Tìm ảnh của từng ô qua hai trục.
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Các ví dụ và bài luyện được biên tập từ bài học dưới đây. Bạn có thể mở lại bài để xem từng bước.
 
 - [Hình có trục đối xứng. Hình có tâm đối xứng](lesson:line-symmetry)
 

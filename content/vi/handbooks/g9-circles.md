@@ -3,14 +3,12 @@ title: "Đường tròn"
 slug: duong-tron-lop-9
 grade: 9
 chapter: g9-circles
-description: "Ôn Toán lớp 9 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Hai dây cung có thể tiết lộ bán kính không? Bạn hãy xét khoảng cách từ tâm tới dây."
+description: "Toán lớp 9 • Đường tròn. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Hai dây cung có thể tiết lộ bán kính không? Bạn hãy xét khoảng cách từ tâm tới dây.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Từ đỉnh tháp cao $80$ m nhìn ra biển, bạn thấy đường chân trời. Làm sao ước tính khoảng cách từ mắt bạn đến đó?
 
 ## Kiến thức cần nhớ
 
@@ -79,8 +77,7 @@ Một chiếc loa đặt tại $O$ nghe rõ trong bán kính $30$ m. Từ $O$, n
 
 **Kiến thức:** định lí Pythagore; so sánh với $R=30$.
 
-**Gợi ý các bước:**
-1. Tính $OH_1$, $OH_2$, $OH_3$ rồi so sánh với $30$.
+**Gợi ý.** Tính $OH_1$, $OH_2$, $OH_3$ rồi so sánh với $30$.
 
 **Lời giải**
 
@@ -89,8 +86,6 @@ Ta có
 $$OH_1=\sqrt{18^2+24^2}=30,\quad OH_2=\sqrt{1025}\approx32{,}0>30,\quad OH_3=\sqrt{829}\approx28{,}8<30.$$
 
 Vậy $H_3$ nghe rõ, $H_1$ ở đúng biên, $H_2$ ở ngoài vùng nghe rõ.
-
-**Đáp số.** $H_3$ nghe rõ; $H_1$ ở đúng biên; $H_2$ ở ngoài vùng nghe rõ.
 :::
 
 ### Dạng 2. Cung và dây của một đường tròn
@@ -100,7 +95,7 @@ Cho đường tròn $(O; 13\text{ cm})$ và dây $AB=24$ cm. Tính khoảng các
 
 **Kiến thức:** chân đường vuông góc $H$ là trung điểm của $AB$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $HA=12$ cm.
 2. Dùng định lí Pythagore trong tam giác $OHA$.
 
@@ -109,8 +104,6 @@ Cho đường tròn $(O; 13\text{ cm})$ và dây $AB=24$ cm. Tính khoảng các
 Kẻ $OH\perp AB$, ta có $HA=\dfrac{24}{2}=12$ (cm). Xét tam giác $OHA$ vuông tại $H$, ta có $OH=\sqrt{13^2-12^2}=5$ (cm).
 
 Vậy khoảng cách từ $O$ đến $AB$ là $5$ cm.
-
-**Đáp số.** $5$ cm.
 :::
 
 ### Dạng 3. Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên
@@ -120,8 +113,7 @@ Một cung $90^\circ$ có độ dài $4\pi$ cm. Tính bán kính của đường
 
 **Kiến thức:** $l=\dfrac{\pi Rn}{180}$, suy ra $R=\dfrac{180l}{\pi n}$.
 
-**Gợi ý các bước:**
-1. Thay $l=4\pi$, $n=90$.
+**Gợi ý.** Thay $l=4\pi$, $n=90$.
 
 **Lời giải**
 
@@ -144,19 +136,19 @@ Từ đỉnh $M$ của một tháp cao $80$ m, ta nhìn ra biển đến đườ
 
 **Kiến thức:** $OA\perp MA$; đổi $80$ m $=0{,}08$ km.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $OM=6400+0{,}08$ (km).
 2. Dùng định lí Pythagore trong tam giác $OAM$ vuông tại $A$.
 
 **Lời giải**
+
+Tia nhìn vừa chạm mặt biển tại chân trời. Bán kính đi qua tiếp điểm vuông góc với tia nhìn, tạo ra tam giác vuông cần tìm.
 
 Ta có $OM=6400{,}08$ km, tam giác $OAM$ vuông tại $A$, nên
 
 $$MA=\sqrt{6400{,}08^2-6400^2}\approx\sqrt{1024}=32\ \text{(km)}.$$
 
 Vậy từ đỉnh tháp có thể nhìn xa khoảng $32$ km.
-
-**Đáp số.** Khoảng $32$ km.
 :::
 
 ## Những lỗi dễ mắc
@@ -170,7 +162,13 @@ Vậy từ đỉnh tháp có thể nhìn xa khoảng $32$ km.
 :::
 
 :::warning
-**Đo $d$ đến một điểm bất kì của đường thẳng.** **Dòng sai** "$M\in a$, $OM=7>5$ nên $a$ không giao $(O; 5)$". **Vì sao?** $d=OH$ với $OH\perp a$, ngắn hơn $OM$. **Sửa lại** Tính $OH$.
+**Đo $d$ đến một điểm bất kì của đường thẳng.**
+
+**Dễ nhầm.** "$M\in a$, $OM=7>5$ nên $a$ không giao $(O; 5)$".
+
+**Vì sao?** $d=OH$ với $OH\perp a$, ngắn hơn $OM$.
+
+**Sửa lại.** Tính $OH$.
 :::
 
 :::warning
@@ -178,6 +176,8 @@ Vậy từ đỉnh tháp có thể nhìn xa khoảng $32$ km.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Nối tâm với tiếp điểm hoặc trung điểm của một dây không đi qua tâm. Góc vuông vừa xuất hiện giúp bạn tìm độ dài nào?
 
 ### Nhận biết
 
@@ -187,8 +187,7 @@ Cho góc ở tâm $\widehat{AOB}=65^\circ$. Tính số đo cung nhỏ $AB$ và c
 ::hint
 **Kiến thức:** cung nhỏ bằng góc ở tâm; cung lớn bằng $360^\circ$ trừ cung nhỏ.
 
-**Gợi ý các bước:**
-1. Đọc số đo cung nhỏ, rồi lấy $360^\circ$ trừ đi.
+**Gợi ý.** Đọc số đo cung nhỏ, rồi lấy $360^\circ$ trừ đi.
 
 ::solution
 Số đo của cung nhỏ bằng số đo của góc ở tâm chắn cung đó. Do đó
@@ -198,8 +197,6 @@ Số đo của cung lớn bằng hiệu giữa $360^\circ$ và số đo của cu
 $$\text{sđ}\,\overset{\frown}{AB}_{\text{lớn}}=360^\circ-65^\circ=295^\circ.$$
 
 Vậy cung nhỏ $AB$ có số đo $65^\circ$, cung lớn $AB$ có số đo $295^\circ$.
-
-**Đáp số.** Cung nhỏ $65^\circ$, cung lớn $295^\circ$.
 :::
 
 :::exercise Nhận biết
@@ -208,8 +205,7 @@ Cho đường tròn $(O; 4\text{ cm})$ và ba điểm $A$, $B$, $C$ với $OA=3$
 ::hint
 **Kiến thức:** so sánh khoảng cách đến tâm với $R$.
 
-**Gợi ý các bước:**
-1. So sánh $OA$, $OB$, $OC$ với $4$.
+**Gợi ý.** So sánh $OA$, $OB$, $OC$ với $4$.
 
 ::solution
 Ta so sánh khoảng cách từ tâm $O$ đến mỗi điểm với bán kính $R=4$ cm:
@@ -243,8 +239,7 @@ e) $OO'=1$ cm.
 ::hint
 **Kiến thức:** so sánh $d$ với $R+r=10$ và $R-r=2$.
 
-**Gợi ý các bước:**
-1. Tính $R+r$ và $R-r$, rồi so sánh với từng giá trị.
+**Gợi ý.** Tính $R+r$ và $R-r$, rồi so sánh với từng giá trị.
 
 ::solution
 Ta có $R=6$ cm, $r=4$ cm, nên $R+r=10$ cm và $R-r=2$ cm. Ta so sánh đoạn nối tâm $d=OO'$ với $R+r$ và $R-r$.
@@ -270,8 +265,7 @@ Vậy a) ở ngoài nhau; b) tiếp xúc ngoài; c) cắt nhau; d) tiếp xúc t
 ::hint
 **Kiến thức:** tiếp xúc trong thì $d=R-r$.
 
-**Gợi ý các bước:**
-1. Giải phương trình $9-r=4$.
+**Gợi ý.** Giải phương trình $9-r=4$.
 
 ::solution
 Hai đường tròn $(O; 9\text{ cm})$ và $(O'; r)$ với $r<9$ cm tiếp xúc trong, nên đoạn nối tâm bằng hiệu hai bán kính:
@@ -282,8 +276,6 @@ Theo đề bài $OO'=4$ cm, nên $9-r=4$, suy ra $r=5$ cm.
 Giá trị $r=5$ thoả mãn điều kiện $r<9$.
 
 Vậy $r=5$ cm.
-
-**Đáp số.** $r=5$ cm.
 :::
 
 :::exercise Thông hiểu
@@ -292,8 +284,7 @@ Từ điểm $M$ cách tâm $O$ là $15$ cm, kẻ tiếp tuyến $MA$ của đư
 ::hint
 **Kiến thức:** $OA\perp MA$, tam giác $OAM$ vuông tại $A$.
 
-**Gợi ý các bước:**
-1. Dùng định lí Pythagore với cạnh huyền $OM$.
+**Gợi ý.** Dùng định lí Pythagore với cạnh huyền $OM$.
 
 ::solution
 Vì $MA$ là tiếp tuyến của đường tròn $(O)$ tại $A$ nên $MA\perp OA$, tức là tam giác $OAM$ vuông tại $A$.
@@ -302,8 +293,6 @@ Trong tam giác $OAM$, ta có $OM=15$ cm và $OA=9$ cm (bán kính). Theo địn
 $$MA=\sqrt{OM^2-OA^2}=\sqrt{15^2-9^2}=\sqrt{144}=12\ \text{(cm)}.$$
 
 Vậy $MA=12$ cm.
-
-**Đáp số.** $MA=12$ cm.
 :::
 
 ### Vận dụng
@@ -314,8 +303,7 @@ Hai đường tròn $(O; 7\text{ cm})$ và $(O'; 3\text{ cm})$ tiếp xúc nhau.
 ::hint
 **Kiến thức:** tiếp xúc ngoài: $d=R+r$; tiếp xúc trong: $d=R-r$.
 
-**Gợi ý các bước:**
-1. Xét hai trường hợp.
+**Gợi ý.** Xét hai trường hợp.
 
 ::solution
 Hai đường tròn tiếp xúc nhau có thể tiếp xúc ngoài hoặc tiếp xúc trong, nên ta xét hai trường hợp.
@@ -340,7 +328,7 @@ c) Tính số đo cung lớn $AB$.
 ::hint
 **Kiến thức:** trong tam giác cân, đường trung tuyến cũng là đường cao, đường phân giác.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Dùng tam giác $OAB$ cân, rồi định lí Pythagore.
 2. Tính $\tan\widehat{AOH}$, suy ra $\widehat{AOB}=2\widehat{AOH}$.
 3. Lấy $360^\circ$ trừ số đo cung nhỏ.
@@ -353,8 +341,6 @@ b) Xét tam giác $OHA$ vuông tại $H$, ta có $\tan\widehat{AOH}=\dfrac{8}{6}
 c) Số đo cung lớn $AB$ là $360^\circ-106{,}26^\circ\approx254^\circ$.
 
 Vậy $OH=6$ cm, $\widehat{AOB}\approx106^\circ$, cung lớn $AB$ khoảng $254^\circ$.
-
-**Đáp số.** a) $OH=6$ cm; b) $\widehat{AOB}\approx106^\circ$; c) khoảng $254^\circ$.
 :::
 
 :::exercise Vận dụng
@@ -363,8 +349,7 @@ Từ điểm $M$ ngoài đường tròn $(O)$, kẻ hai tiếp tuyến $MA$, $MB
 ::hint
 **Kiến thức:** tính chất hai tiếp tuyến cắt nhau tại $D$ và tại $E$.
 
-**Gợi ý các bước:**
-1. Chỉ ra $DC=DA$, $EC=EB$, rồi viết chu vi theo $MA$, $MB$.
+**Gợi ý.** Chỉ ra $DC=DA$, $EC=EB$, rồi viết chu vi theo $MA$, $MB$.
 
 ::solution
 Ta có $DC=DA$ (hai tiếp tuyến từ $D$) và $EC=EB$ (hai tiếp tuyến từ $E$). Do đó
@@ -372,8 +357,6 @@ Ta có $DC=DA$ (hai tiếp tuyến từ $D$) và $EC=EB$ (hai tiếp tuyến t�
 $$MD+DE+EM=MD+DC+CE+EM=(MD+DA)+(EB+EM)=MA+MB=20\ \text{(cm)}.$$
 
 Vậy chu vi tam giác $MDE$ bằng $20$ cm.
-
-**Đáp số.** $20$ cm.
 :::
 
 ### Vận dụng cao
@@ -384,7 +367,7 @@ Hai đường tròn $(O; 9\text{ cm})$ và $(O'; 4\text{ cm})$ tiếp xúc ngoà
 ::hint
 **Kiến thức:** $OB\perp BC$, $O'C\perp BC$ (tính chất tiếp tuyến).
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Kẻ $O'K\perp OB$ tại $K$; chỉ ra $BCO'K$ là hình chữ nhật.
 2. Tính $OK$, $OO'$, rồi $O'K$ theo định lí Pythagore.
 
@@ -394,8 +377,6 @@ Ta có $OB\perp BC$ và $O'C\perp BC$, nên $OB\parallel O'C$. Kẻ $O'K\perp OB
 $$O'K=\sqrt{13^2-5^2}=12\ \text{(cm)}.$$
 
 Vậy $BC=12$ cm.
-
-**Đáp số.** $BC=12$ cm.
 :::
 
 :::exercise Vận dụng cao
@@ -408,7 +389,7 @@ Gọi $a,b$ là khoảng cách tới dây dài, ngắn. Ta có $a+b=14$, $R^2=a^
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Mở đầu về đường tròn](lesson:intro-to-circles)
 - [Cung và dây của một đường tròn](lesson:arcs-and-chords)
@@ -416,4 +397,4 @@ Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài 
 - [Vị trí tương đối của đường thẳng và đường tròn](lesson:line-circle-positions)
 - [Vị trí tương đối của hai đường tròn](lesson:two-circle-positions)
 
-Làm [bài kiểm tra ôn chương](review:g9-circles), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-circles). Bạn cũng có thể chọn mức luyện tập bên dưới.

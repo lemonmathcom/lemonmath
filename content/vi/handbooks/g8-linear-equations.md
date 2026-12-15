@@ -3,14 +3,12 @@ title: "Phương trình bậc nhất một ẩn và giải bài toán bằng cá
 slug: phuong-trinh-bac-nhat-mot-an-va-giai-bai-toan-bang-cach-lap-phuong-trinh-lop-8
 grade: 8
 chapter: g8-linear-equations-functions
-description: "Ôn Toán lớp 8 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một thay đổi nhỏ có thể làm hai đại lượng bằng nhau. Bạn hãy dùng phương trình để tìm thời điểm cân bằng."
+description: "Toán lớp 8 • Phương trình bậc nhất một ẩn và giải bài toán bằng cách lập phương trình. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một thay đổi nhỏ có thể làm hai đại lượng bằng nhau. Bạn hãy dùng phương trình để tìm thời điểm cân bằng.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Bạn đạp xe trên cùng một tuyến đường với vận tốc $12$ km/h lúc đi và $10$ km/h lúc về. Nếu cả hai lượt mất $4$ giờ $24$ phút, điểm quay đầu cách nhà bao xa?
 
 ## Kiến thức cần nhớ
 
@@ -36,7 +34,7 @@ Giải phương trình $\dfrac{2x-1}{3}-\dfrac{x+2}{4}=1$.
 
 **Kiến thức:** khử mẫu bằng cách nhân hai vế với mẫu số chung.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Mẫu số chung là $12$; nhân mọi hạng tử với $12$.
 2. Bỏ ngoặc, chuyển vế, thu gọn.
 
@@ -47,8 +45,6 @@ Nhân hai vế với $12$: $4(2x-1)-3(x+2)=12$. Bỏ ngoặc: $8x-4-3x-6=12$, t�
 Kiểm tra: $\dfrac{8{,}8-1}{3}-\dfrac{6{,}4}{4}=2{,}6-1{,}6=1$.
 
 Vậy phương trình có nghiệm $x=\dfrac{22}{5}$.
-
-**Đáp số.** $x=\dfrac{22}{5}$.
 :::
 
 ### Dạng 2. Giải bài toán bằng cách lập phương trình
@@ -58,7 +54,7 @@ Một món hàng giảm giá $15\%$, giá sau khi giảm là $255\,000$ đồng.
 
 **Kiến thức:** giảm $15\%$ thì giá còn $85\%$ giá ban đầu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi $x$ là giá ban đầu.
 2. Lập $0{,}85x=255\,000$.
 
@@ -69,8 +65,6 @@ Gọi giá ban đầu là $x$ (đồng), $x>0$. Ta có $x-0{,}15x=255\,000$, t�
 Kiểm tra: $300\,000\cdot0{,}85=255\,000$.
 
 Vậy giá ban đầu là $300\,000$ đồng.
-
-**Đáp số.** $300\,000$ đồng.
 :::
 
 ### Dạng 3. Nhận biết phương trình bậc nhất một ẩn
@@ -128,22 +122,48 @@ Vậy chiều rộng $12$ m, chiều dài $18$ m.
 ## Những lỗi dễ mắc
 
 :::warning
-**Chuyển vế không đổi dấu.** **Dòng sai** $x+3=7\Rightarrow x=7+3=10$. **Vì sao?** Chuyển $+3$ sang vế phải phải đổi thành $-3$; thử lại $10+3=13\neq7$. **Sửa lại** $x=7-3=4$.
+**Chuyển vế không đổi dấu.**
+
+**Dễ nhầm.** $x+3=7\Rightarrow x=7+3=10$.
+
+**Vì sao?** Chuyển $+3$ sang vế phải phải đổi thành $-3$; thử lại $10+3=13\neq7$.
+
+**Sửa lại.** $x=7-3=4$.
 :::
 
 :::warning
-**Không đối chiếu nghiệm với điều kiện.** **Dòng sai** trả lời "hai số là $19{,}5$ và $20{,}5$" cho bài hai số tự nhiên liên tiếp có tổng $40$. **Vì sao?** Số tự nhiên không thể có phần thập phân. **Sửa lại** Loại nghiệm và kết luận không có hai số như vậy.
+**Không đối chiếu nghiệm với điều kiện.**
+
+**Dễ nhầm.** Trả lời "hai số là $19{,}5$ và $20{,}5$" cho bài hai số tự nhiên liên tiếp có tổng $40$.
+
+**Vì sao?** Số tự nhiên không thể có phần thập phân.
+
+**Sửa lại.** Loại nghiệm và kết luận không có hai số như vậy.
 :::
 
 :::warning
-**Quên nhân cho mọi hạng tử khi khử mẫu.** **Dòng sai** $\dfrac{x+1}{2}-\dfrac{2x-1}{3}=1\Rightarrow3(x+1)-2(2x-1)=1$. **Vì sao?** Số $1$ ở vế phải cũng phải nhân với $6$. **Sửa lại** $3(x+1)-2(2x-1)=6$.
+**Quên nhân cho mọi hạng tử khi khử mẫu.**
+
+**Dễ nhầm.** $\dfrac{x+1}{2}-\dfrac{2x-1}{3}=1\Rightarrow3(x+1)-2(2x-1)=1$.
+
+**Vì sao?** Số $1$ ở vế phải cũng phải nhân với $6$.
+
+**Sửa lại.** $3(x+1)-2(2x-1)=6$.
 :::
 
 :::warning
-**Không thống nhất đơn vị.** **Dòng sai** viết $40(x+30)$ khi vận tốc tính theo km/h còn thời gian chênh lệch là $30$ phút. **Vì sao?** $x$ tính bằng giờ nên $30$ phút phải đổi thành $0{,}5$ giờ. **Sửa lại** $40(x+0{,}5)$.
+**Không thống nhất đơn vị.**
+
+**Dễ nhầm.** Viết $40(x+30)$ khi vận tốc tính theo km/h còn thời gian chênh lệch là $30$ phút.
+
+**Vì sao?** $x$ tính bằng giờ nên $30$ phút phải đổi thành $0{,}5$ giờ.
+
+**Sửa lại.** $40(x+0{,}5)$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Thử kể lại phương trình bằng lời. Mỗi hạng tử biểu thị đại lượng nào, và hai vế đã dùng cùng đơn vị chưa?
 
 ### Nhận biết
 
@@ -153,7 +173,7 @@ Tìm hai số biết tổng của chúng bằng $65$ và hiệu của chúng b�
 ::hint
 **Kiến thức:** gọi số bé là $x$ thì số lớn là $x+11$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập phương trình $x+(x+11)=65$.
 2. Giải rồi tìm số lớn.
 
@@ -163,8 +183,6 @@ Gọi số bé là $x$, số lớn là $x+11$. Ta có $x+(x+11)=65$, suy ra $2x=
 Kiểm tra: $27+38=65$ và $38-27=11$.
 
 Vậy hai số là $27$ và $38$.
-
-**Đáp số.** $27$ và $38$.
 :::
 
 :::exercise Nhận biết
@@ -181,7 +199,7 @@ d) $7-2t=0$.
 ::hint
 **Kiến thức:** dạng $ax+b=0$ với $a\neq0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định ẩn và số mũ của ẩn.
 2. Kiểm tra hệ số $a$ khác $0$.
 
@@ -209,7 +227,7 @@ Giải phương trình $5x-3=2x+9$.
 ::hint
 **Kiến thức:** chuyển các hạng tử chứa ẩn về một vế, các số về vế kia.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chuyển $2x$ sang vế trái và $-3$ sang vế phải.
 2. Thu gọn rồi chia hai vế.
 
@@ -222,8 +240,6 @@ Thu gọn, ta được $3x=12$. Chia hai vế cho $3$, ta được $x=4$.
 Kiểm tra: vế trái $5\cdot4-3=17$; vế phải $2\cdot4+9=17$. Hai vế bằng nhau.
 
 Vậy phương trình có nghiệm $x=4$.
-
-**Đáp số.** $x=4$.
 :::
 
 :::exercise Thông hiểu
@@ -232,7 +248,7 @@ Giải phương trình $4(x-1)-3=2(x+5)$.
 ::hint
 **Kiến thức:** bỏ ngoặc bằng tính chất phân phối.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Bỏ ngoặc ở hai vế.
 2. Chuyển vế và thu gọn.
 
@@ -252,7 +268,7 @@ Một tổ may mỗi ngày dự định may $20$ chiếc áo. Nếu mỗi ngày 
 ::hint
 **Kiến thức:** thời gian bằng tổng số áo chia số áo may mỗi ngày.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi $x$ là số áo; thời gian dự định $\dfrac x{20}$ ngày, thực tế $\dfrac{x}{24}$ ngày.
 2. Lập $\dfrac{x}{20}-\dfrac{x}{24}=2$.
 
@@ -262,8 +278,6 @@ Gọi số áo là $x$, $x>0$. Ta có $\dfrac{x}{20}-\dfrac{x}{24}=2$. Nhân hai
 Kiểm tra: $\dfrac{240}{20}=12$ ngày, $\dfrac{240}{24}=10$ ngày, hơn kém $2$ ngày.
 
 Vậy tổ phải may $240$ chiếc áo.
-
-**Đáp số.** $240$ chiếc áo.
 :::
 
 ### Vận dụng
@@ -274,7 +288,7 @@ Giả sử một hãng taxi tính cước mở cửa $12\,000$ đồng và $14\,
 ::hint
 **Kiến thức:** lập phương trình từ số tiền phải trả.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi $x$ là số ki-lô-mét; viết $14\,000x+12\,000=96\,000$.
 2. Giải phương trình.
 
@@ -289,8 +303,6 @@ Chuyển $12\,000$ sang vế phải, ta được $14\,000x=84\,000$. Chia hai v�
 Kiểm tra: $14\,000\cdot6+12\,000=84\,000+12\,000=96\,000$ (đồng).
 
 Vậy hành khách đã đi $6$ km.
-
-**Đáp số.** $6$ km.
 :::
 
 :::exercise Vận dụng
@@ -299,7 +311,7 @@ Giả sử có hai cách thuê xe đạp. Cách A: $30\,000$ đồng cộng $5\,
 ::hint
 **Kiến thức:** cho hai biểu thức chi phí bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi $x$ là số giờ; viết $30\,000+5\,000x=10\,000+7\,000x$.
 2. Giải rồi tính chi phí.
 
@@ -309,8 +321,6 @@ Phương trình: $30\,000+5\,000x=10\,000+7\,000x$. Chuyển vế: $30\,000-10\,
 Kiểm tra cách B: $10\,000+7\,000\cdot10=80\,000$.
 
 Vậy thuê $10$ giờ thì hai cách bằng nhau, tốn $80\,000$ đồng.
-
-**Đáp số.** $10$ giờ; $80\,000$ đồng.
 :::
 
 :::exercise Vận dụng
@@ -319,7 +329,7 @@ Trong các số $-2$, $0$, $2$, số nào là nghiệm của phương trình $3x
 ::hint
 **Kiến thức:** nghiệm là giá trị làm hai vế bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay lần lượt từng số vào hai vế.
 2. So sánh hai vế.
 
@@ -333,8 +343,6 @@ Với $x=0$: vế trái $3\cdot0+7=7$, vế phải $0+3=3$. Vì $7\neq3$ nên $0
 Với $x=2$: vế trái $3\cdot2+7=13$, vế phải $2+3=5$. Vì $13\neq5$ nên $2$ không là nghiệm.
 
 Vậy trong các số đã cho, chỉ có $x=-2$ là nghiệm của phương trình.
-
-**Đáp số.** $-2$.
 :::
 
 ### Vận dụng cao
@@ -345,18 +353,19 @@ Một người đi xe đạp từ A đến B với vận tốc $12$ km/h. Lúc v
 ::hint
 **Kiến thức:** $4$ giờ $24$ phút $=4{,}4$ giờ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi $x$ là quãng đường AB; thời gian đi $\dfrac{x}{12}$, thời gian về $\dfrac{x}{10}$.
 2. Lập $\dfrac{x}{12}+\dfrac{x}{10}=4{,}4$ rồi khử mẫu.
 
 ::solution
+
+Hai lượt đi cùng một quãng đường nên chỉ cần một ẩn. Ta sẽ cộng hai khoảng thời gian, vì đó là đại lượng đề đã cho biết tổng.
+
 Đổi $4$ giờ $24$ phút $=4{,}4$ giờ. Gọi quãng đường AB là $x$ (km), $x>0$. Ta có $\dfrac{x}{12}+\dfrac{x}{10}=4{,}4$. Nhân hai vế với $60$: $5x+6x=264$, suy ra $11x=264$ và $x=24$.
 
 Kiểm tra: $\dfrac{24}{12}+\dfrac{24}{10}=2+2{,}4=4{,}4$ giờ.
 
 Vậy quãng đường AB dài $24$ km.
-
-**Đáp số.** $24$ km.
 :::
 
 :::exercise Vận dụng cao
@@ -371,9 +380,9 @@ Ta có $60+4x=2(120-4x)$. Suy ra $12x=180$, nên $x=15$ phút. Kiểm tra: hai b
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Phương trình bậc nhất một ẩn](lesson:linear-equations-one-unknown)
 - [Giải bài toán bằng cách lập phương trình](lesson:g8-equation-word-problems)
 
-Làm [bài kiểm tra ôn chương](review:g8-linear-equations-functions), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-linear-equations-functions). Bạn cũng có thể chọn mức luyện tập bên dưới.

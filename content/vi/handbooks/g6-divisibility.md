@@ -3,14 +3,12 @@ title: "Tính chia hết, số nguyên tố, ƯCLN và BCNN"
 slug: tinh-chia-het-so-nguyen-to-ucln-va-bcnn-lop-6
 grade: 6
 chapter: g6-divisibility
-description: "Ôn Toán lớp 6 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Những số nguyên tố nhỏ có thể quyết định cách các số lớn kết hợp với nhau. Bạn hãy khám phá bí mật của việc chia đều."
+description: "Toán lớp 6 • Tính chia hết, số nguyên tố, ƯCLN và BCNN. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Những số nguyên tố nhỏ có thể quyết định cách các số lớn kết hợp với nhau. Bạn hãy khám phá bí mật của việc chia đều.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Hai số nguyên tố có tổng bằng $31$. Bạn có thể tìm cả hai mà không cần thử lần lượt từng cặp không?
 
 ## Kiến thức cần nhớ
 
@@ -59,11 +57,11 @@ Muốn tìm BCNN của hai hay nhiều số lớn hơn $1$, ta làm như sau:
 ### Dạng 1. Quan hệ chia hết và tính chất. Dấu hiệu chia hết
 
 :::example
-Trong các số $1827$; $5142$; $7305$; $2468$, số nào chia hết cho $3$? số nào chia hết cho $9$?
+Trong các số $1827$; $5142$; $7305$; $2468$, số nào chia hết cho $3$? Số nào chia hết cho $9$?
 
 **Kiến thức:** tính tổng các chữ số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính tổng chữ số từng số.
 2. Xét tổng có chia hết cho $3$, cho $9$ không.
 
@@ -81,7 +79,7 @@ Biết $100=2^2\cdot5^2$. Hãy viết tất cả các ước của $100$.
 
 **Kiến thức:** mỗi ước là tích một luỹ thừa của $2$ với một luỹ thừa của $5$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Luỹ thừa của $2$ có thể là $1$, $2$, $4$; của $5$ có thể là $1$, $5$, $25$.
 2. Lập bảng nhân $3\times3$.
 
@@ -92,8 +90,6 @@ Mỗi ước của $100$ có dạng (một trong $1$, $2$, $4$) nhân (một tro
 Nhân lần lượt, ta được các ước: $1$; $5$; $25$; $2$; $10$; $50$; $4$; $20$; $100$.
 
 Vậy $100$ có $9$ ước là $1$; $2$; $4$; $5$; $10$; $20$; $25$; $50$; $100$.
-
-**Đáp số.** $1$; $2$; $4$; $5$; $10$; $20$; $25$; $50$; $100$.
 :::
 
 ### Dạng 3. Ước chung. Ước chung lớn nhất
@@ -103,7 +99,7 @@ Tìm $\text{ƯCLN}(36,60,84)$ rồi suy ra tập hợp các ước chung của b
 
 **Kiến thức:** các ước chung là các ước của ƯCLN.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Phân tích ba số ra thừa số nguyên tố.
 2. Tìm ƯCLN, rồi liệt kê các ước của ƯCLN.
 
@@ -129,7 +125,7 @@ Tìm $\text{BCNN}(10,12,15)$ rồi viết các bội chung của ba số đó nh
 
 **Kiến thức:** các bội chung là các bội của BCNN.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Phân tích ba số ra thừa số nguyên tố và tìm BCNN.
 2. Nhân BCNN với $0$, $1$, $2$, … cho đến khi vượt quá $200$.
 
@@ -151,22 +147,48 @@ Vậy $\text{BCNN}(10,12,15)=60$ và các bội chung nhỏ hơn $200$ là $0$; 
 ## Những lỗi dễ mắc
 
 :::warning
-**Cho rằng $0$ không là bội.** **Dòng sai** $0$ không phải bội của $7$. **Vì sao?** $0=7\times0$. **Sửa lại** $0$ là bội của mọi số khác $0$.
+**Cho rằng $0$ không là bội.**
+
+**Dễ nhầm.** $0$ không phải bội của $7$.
+
+**Vì sao?** $0=7\times0$.
+
+**Sửa lại.** $0$ là bội của mọi số khác $0$.
 :::
 
 :::warning
-**Cho rằng $1$ là số nguyên tố.** **Dòng sai** "Các số nguyên tố nhỏ hơn $10$ là $1$, $2$, $3$, $5$, $7$." **Vì sao?** $1$ chỉ có một ước. **Sửa lại** $2$, $3$, $5$, $7$.
+**Cho rằng $1$ là số nguyên tố.**
+
+**Dễ nhầm.** "Các số nguyên tố nhỏ hơn $10$ là $1$, $2$, $3$, $5$, $7$."
+
+**Vì sao?** $1$ chỉ có một ước.
+
+**Sửa lại.** $2$, $3$, $5$, $7$.
 :::
 
 :::warning
-**Lấy cả thừa số không chung.** **Dòng sai** $\text{ƯCLN}(48,72,120)=2^3\cdot3\cdot5=120$. **Vì sao?** Thừa số $5$ không có trong $48$ và $72$. **Sửa lại** $2^3\cdot3=24$.
+**Lấy cả thừa số không chung.**
+
+**Dễ nhầm.** $\text{ƯCLN}(48,72,120)=2^3\cdot3\cdot5=120$.
+
+**Vì sao?** Thừa số $5$ không có trong $48$ và $72$.
+
+**Sửa lại.** $2^3\cdot3=24$.
 :::
 
 :::warning
-**Nhầm BCNN với ƯCLN.** **Dòng sai** $\text{BCNN}(12,18)=6$. **Vì sao?** $6$ nhỏ hơn cả $12$, không thể là bội của $12$. **Sửa lại** $\text{BCNN}(12,18)=36$.
+**Nhầm BCNN với ƯCLN.**
+
+**Dễ nhầm.** $\text{BCNN}(12,18)=6$.
+
+**Vì sao?** $6$ nhỏ hơn cả $12$, không thể là bội của $12$.
+
+**Sửa lại.** $\text{BCNN}(12,18)=36$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Khi đề nói “chia đều”, hãy hỏi mình đang tìm số nhóm hay số phần trong mỗi nhóm. Thử chia ngược lại để xem có dư không.
 
 ### Nhận biết
 
@@ -176,7 +198,7 @@ Viết tập hợp $\text{Ư}(20)$ và tập hợp các bội của $5$ nhỏ h�
 ::hint
 **Kiến thức:** ước của $20$ là số mà $20$ chia hết; bội của $5$ là $5\times q$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm các cặp thừa số có tích $20$.
 2. Liệt kê $0$, $5$, $10$, ... cho tới khi chạm $30$.
 
@@ -192,7 +214,7 @@ Trong các số $2$; $15$; $23$; $27$; $31$; $49$, số nào là số nguyên t�
 ::hint
 **Kiến thức:** số nguyên tố chỉ có hai ước là $1$ và chính nó.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Dùng dấu hiệu chia hết cho $3$, $5$ để loại nhanh.
 2. Với số còn lại, thử chia cho $7$.
 
@@ -202,8 +224,6 @@ Ta có $15=3\cdot5$; $27=3\cdot9$; $49=7\cdot7$. Do đó $15$, $27$, $49$ là h�
 Các số $2$, $23$, $31$ chỉ có hai ước là $1$ và chính nó.
 
 Vậy các số nguyên tố là $2$; $23$; $31$.
-
-**Đáp số.** $2$; $23$; $31$.
 :::
 
 ### Thông hiểu
@@ -214,7 +234,7 @@ Tìm $\text{ƯC}(12,18)$ bằng cách liệt kê các ước, rồi cho biết $
 ::hint
 **Kiến thức:** ước chung là số có mặt trong cả hai tập hợp ước.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $\text{Ư}(12)$ và $\text{Ư}(18)$.
 2. Chọn các số chung, rồi lấy số lớn nhất.
 
@@ -224,8 +244,6 @@ Ta có $\text{Ư}(12)=\{1;2;3;4;6;12\}$ và $\text{Ư}(18)=\{1;2;3;6;9;18\}$.
 Các số có mặt ở cả hai tập hợp là $1$, $2$, $3$, $6$.
 
 Vậy $\text{ƯC}(12,18)=\{1;2;3;6\}$ và $\text{ƯCLN}(12,18)=6$.
-
-**Đáp số.** $\text{ƯC}(12,18)=\{1;2;3;6\}$; $\text{ƯCLN}(12,18)=6$.
 :::
 
 :::exercise Thông hiểu
@@ -238,7 +256,7 @@ b) $28$ và $42$.
 ::hint
 **Kiến thức:** lấy các thừa số chung và riêng, mỗi thừa số với số mũ lớn nhất.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Phân tích mỗi số ra thừa số nguyên tố.
 2. Nhân các thừa số đã chọn.
 
@@ -256,8 +274,6 @@ Các thừa số chung và riêng là $2$, $3$, $7$ với số mũ lớn nhất 
 Do đó $\text{BCNN}(28,42)=2^2\cdot3\cdot7=84$.
 
 Vậy $\text{BCNN}(15,20)=60$ và $\text{BCNN}(28,42)=84$.
-
-**Đáp số.** a) $60$; b) $84$.
 :::
 
 :::exercise Thông hiểu
@@ -266,7 +282,7 @@ Có $36$ học sinh xếp thành các hàng đều nhau, mỗi hàng ít nhất 
 ::hint
 **Kiến thức:** số bạn mỗi hàng là ước của $36$; có ít nhất $2$ hàng nên mỗi hàng nhiều nhất $18$ bạn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đề cho biết gì? Hỏi gì?
 2. Tìm $\text{Ư}(36)$.
 3. Giữ các ước từ $2$ đến $18$.
@@ -289,7 +305,7 @@ b) $\dfrac{7}{10}-\dfrac{4}{15}$.
 ::hint
 **Kiến thức:** quy đồng mẫu với mẫu chung là BCNN của các mẫu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm BCNN của hai mẫu.
 2. Tìm thừa số phụ của mỗi mẫu, quy đồng rồi cộng hoặc trừ các tử.
 
@@ -305,8 +321,6 @@ Vì $30:10=3$ và $30:15=2$, ta có
 $$\dfrac{7}{10}-\dfrac{4}{15}=\dfrac{21}{30}-\dfrac{8}{30}=\dfrac{13}{30}.$$
 
 Vậy kết quả là $\dfrac{19}{24}$ và $\dfrac{13}{30}$.
-
-**Đáp số.** a) $\dfrac{19}{24}$; b) $\dfrac{13}{30}$.
 :::
 
 :::exercise Vận dụng
@@ -315,7 +329,7 @@ Một đội đồng diễn có $48$ bạn nam và $60$ bạn nữ. Thầy giáo
 ::hint
 **Kiến thức:** số hàng phải là ước chung của $48$ và $60$; "nhiều nhất" dẫn đến ƯCLN.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi số hàng là $h$; nêu điều kiện của $h$.
 2. Tìm $\text{ƯCLN}(48,60)$, rồi tính số nam, số nữ mỗi hàng.
 
@@ -329,8 +343,6 @@ Do đó $\text{ƯCLN}(48,60)=2^2\cdot3=12$, tức là $h=12$.
 Mỗi hàng có $48:12=4$ (bạn nam) và $60:12=5$ (bạn nữ).
 
 Vậy xếp được nhiều nhất $12$ hàng, mỗi hàng $4$ bạn nam và $5$ bạn nữ.
-
-**Đáp số.** $12$ hàng; mỗi hàng $4$ nam, $5$ nữ.
 :::
 
 :::exercise Vận dụng
@@ -339,7 +351,7 @@ Dùng ba chữ số $0$, $4$, $5$, mỗi chữ số dùng đúng một lần, l�
 ::hint
 **Kiến thức:** chữ số hàng trăm khác $0$; số chia hết cho $5$ tận cùng $0$ hoặc $5$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê các số có ba chữ số.
 2. Chọn các số tận cùng $0$ hoặc $5$.
 3. Xét tổng các chữ số.
@@ -358,11 +370,14 @@ Tổng của hai số nguyên tố bằng $31$. Tìm hai số đó.
 ::hint
 **Kiến thức:** tổng của hai số lẻ là số chẵn; $2$ là số nguyên tố chẵn duy nhất.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Vì $31$ là số lẻ, một trong hai số phải là số chẵn.
 2. Số nguyên tố chẵn là số nào? Tìm số còn lại và kiểm tra.
 
 ::solution
+
+Nếu bắt đầu bằng cách liệt kê, ta phải thử khá nhiều cặp. Tính chẵn lẻ của tổng sẽ giúp thu hẹp ngay những khả năng cần xét.
+
 Nếu cả hai số đều lẻ thì tổng của chúng là số chẵn, trái với $31$ là số lẻ.
 
 Do đó một trong hai số là số chẵn. Số nguyên tố chẵn duy nhất là $2$.
@@ -370,8 +385,6 @@ Do đó một trong hai số là số chẵn. Số nguyên tố chẵn duy nhấ
 Suy ra số còn lại là $31-2=29$, và $29$ là số nguyên tố.
 
 Vậy hai số cần tìm là $2$ và $29$.
-
-**Đáp số.** $2$ và $29$.
 :::
 
 :::exercise Vận dụng cao
@@ -386,11 +399,11 @@ BCNN$(12,18,30)=180$. Số cần tìm có dạng $180k+5$. Với $k=1$ được 
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Quan hệ chia hết và tính chất. Dấu hiệu chia hết](lesson:divisibility-and-properties)
 - [Số nguyên tố](lesson:prime-numbers)
 - [Ước chung. Ước chung lớn nhất](lesson:highest-common-factor)
 - [Bội chung. Bội chung nhỏ nhất](lesson:lowest-common-multiple)
 
-Làm [bài kiểm tra ôn chương](review:g6-divisibility), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-divisibility). Bạn cũng có thể chọn mức luyện tập bên dưới.

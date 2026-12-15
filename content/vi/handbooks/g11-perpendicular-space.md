@@ -3,14 +3,12 @@ title: "Quan hệ vuông góc: góc, khoảng cách, thể tích"
 slug: quan-he-vuong-goc-goc-khoang-cach-the-tich-lop-11
 grade: 11
 chapter: perpendicular-space
-description: "Ôn Toán lớp 11 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Góc giữa đường chéo của khối lập phương và đáy nằm trong tam giác nào? Hãy dựng hình chiếu của đường chéo lên đáy trước khi chọn một tỉ số lượng giác."
+description: "Toán lớp 11 • Quan hệ vuông góc: góc, khoảng cách, thể tích. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Góc giữa đường chéo của khối lập phương và đáy nằm trong tam giác nào? Hãy dựng hình chiếu của đường chéo lên đáy trước khi chọn một tỉ số lượng giác.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Một mái nhà hình chóp tứ giác đều có đáy vuông cạnh $6$ m và cạnh bên dài $5$ m. Khoảng không dưới mái có thể tích bao nhiêu?
 
 ## Kiến thức cần nhớ
 
@@ -67,7 +65,7 @@ Giả sử khung một giá sách có dạng hình hộp chữ nhật $ABCD.A'B'
 
 **Kiến thức:** $B'D'\parallel BD$; định lí côsin cho tam giác $OAB$ với $O$ là tâm hình chữ nhật.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $AC$ và $OA$, $OB$.
 2. Tính $\cos\widehat{AOB}$ rồi lấy góc nhọn.
 
@@ -85,8 +83,6 @@ $$\cos\widehat{AOB}=\frac{OA^2+OB^2-AB^2}{2\cdot OA\cdot OB}=\frac{2\cdot2425-40
 Vì $\cos\widehat{AOB}>0$ nên $\widehat{AOB}$ là góc nhọn và $\widehat{AOB}\approx47{,}9^\circ$. Đây chính là góc giữa hai đường thẳng $AC$ và $BD$.
 
 Vậy hai thanh chéo hợp với nhau góc khoảng $47{,}9^\circ$.
-
-**Đáp số.** Khoảng $47{,}9^\circ$.
 :::
 
 ### Dạng 2. Đường thẳng vuông góc với mặt phẳng
@@ -104,7 +100,7 @@ d) $BC\perp(SAB)$.
 
 **Kiến thức:** điều kiện vuông góc với hai đường cắt nhau; hai đường chéo hình vuông vuông góc.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi câu, tìm hai đường thẳng cắt nhau trong mặt phẳng cần xét.
 2. Kiểm tra từng đường có vuông góc với đường thẳng đã cho không.
 
@@ -140,7 +136,7 @@ d) Nếu $d$ cắt $(P)$ mà không vuông góc thì góc giữa $d$ và $(P)$ l
 
 **Kiến thức:** định nghĩa góc giữa đường thẳng và mặt phẳng; góc thuộc đoạn từ $0^\circ$ đến $90^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xét từng trường hợp: vuông góc, song song, cắt.
 2. Nhớ giới hạn của góc.
 
@@ -176,7 +172,7 @@ d) Góc giữa $(SCD)$ và $(ABCD)$ bằng $45^\circ$.
 
 **Kiến thức:** điều kiện hai mặt phẳng vuông góc; góc phẳng nhị diện qua giao tuyến.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) $(SAB)$ chứa $SA$.
 2. b) Chứng minh $CD\perp(SAD)$.
 3. c), d) Tìm góc $\widehat{SBA}$ và $\widehat{SDA}$.
@@ -203,22 +199,48 @@ Vậy các mệnh đề a), b), d) đúng; mệnh đề c) sai.
 ## Những lỗi dễ mắc
 
 :::warning
-**Hai đường thẳng cùng vuông góc với đường thứ ba thì song song.** **Dòng sai** $AB\perp AA'$ và $AD\perp AA'$ nên $AB\parallel AD$. **Vì sao?** Điều này chỉ đúng trong một mặt phẳng; trong không gian hai đường đó có thể cắt nhau hoặc chéo nhau. **Sửa lại** $AB$ và $AD$ cắt nhau và vuông góc với nhau.
+**Hai đường thẳng cùng vuông góc với đường thứ ba thì song song.**
+
+**Dễ nhầm.** $AB\perp AA'$ và $AD\perp AA'$ nên $AB\parallel AD$.
+
+**Vì sao?** Điều này chỉ đúng trong một mặt phẳng; trong không gian hai đường đó có thể cắt nhau hoặc chéo nhau.
+
+**Sửa lại.** $AB$ và $AD$ cắt nhau và vuông góc với nhau.
 :::
 
 :::warning
-**Chỉ cần vuông góc với một đường thẳng.** **Dòng sai** $d\perp a$ và $a\subset(P)$ nên $d\perp(P)$. **Vì sao?** Một đường vuông góc có vô số vị trí nghiêng quanh nó. **Sửa lại** Cần $d$ vuông góc với hai đường thẳng cắt nhau trong $(P)$.
+**Chỉ cần vuông góc với một đường thẳng.**
+
+**Dễ nhầm.** $d\perp a$ và $a\subset(P)$ nên $d\perp(P)$.
+
+**Vì sao?** Một đường vuông góc có vô số vị trí nghiêng quanh nó.
+
+**Sửa lại.** Cần $d$ vuông góc với hai đường thẳng cắt nhau trong $(P)$.
 :::
 
 :::warning
-**Góc giữa đường thẳng và mặt phẳng là góc với một đường tuỳ ý của mặt phẳng.** **Dòng sai** lấy một đường bất kì trong $(P)$ cắt $d$ rồi đo góc. **Vì sao?** Mỗi đường trong $(P)$ cho một góc khác nhau. **Sửa lại** Dùng đường hình chiếu $d'$, vì đó là góc nhỏ nhất.
+**Góc giữa đường thẳng và mặt phẳng là góc với một đường tuỳ ý của mặt phẳng.**
+
+**Dễ nhầm.** Lấy một đường bất kì trong $(P)$ cắt $d$ rồi đo góc.
+
+**Vì sao?** Mỗi đường trong $(P)$ cho một góc khác nhau.
+
+**Sửa lại.** Dùng đường hình chiếu $d'$, vì đó là góc nhỏ nhất.
 :::
 
 :::warning
-**Lấy hai đường thẳng tuỳ ý.** **Dòng sai** góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng bất kì, mỗi đường nằm trong một mặt phẳng. **Vì sao?** Hai đường thẳng đó có thể không vuông góc với giao tuyến. **Sửa lại** Lấy hai đường thẳng cùng vuông góc với giao tuyến tại một điểm.
+**Lấy hai đường thẳng tuỳ ý.**
+
+**Dễ nhầm.** Góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng bất kì, mỗi đường nằm trong một mặt phẳng.
+
+**Vì sao?** Hai đường thẳng đó có thể không vuông góc với giao tuyến.
+
+**Sửa lại.** Lấy hai đường thẳng cùng vuông góc với giao tuyến tại một điểm.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Trước khi tính khoảng cách, hãy chỉ ra chân đường vuông góc và giải thích vì sao nó nằm trên đường thẳng hoặc mặt phẳng cần xét.
 
 ### Nhận biết
 
@@ -228,7 +250,7 @@ Cho hình chóp $S.ABC$ có $SA\perp(ABC)$, tam giác $ABC$ vuông tại $A$, $A
 ::hint
 **Kiến thức:** đường cao trong tam giác vuông; dựng $AH\perp SK$ với $K$ là chân đường cao từ $A$ trong tam giác $ABC$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $BC$ rồi $AK$.
 2. Chứng minh $BC\perp(SAK)$, kẻ $AH\perp SK$ và tính $AH$.
 
@@ -246,7 +268,7 @@ Hai mặt phẳng $(\alpha)$ và $(\beta)$ cắt nhau theo đường thẳng $d$
 ::hint
 **Kiến thức:** góc giữa hai mặt phẳng không vượt quá $90^\circ$; nếu góc phẳng $\varphi>90^\circ$ thì góc giữa là $180^\circ-\varphi$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. So sánh $135^\circ$ với $90^\circ$.
 2. Lấy góc bù.
 
@@ -256,8 +278,6 @@ Góc giữa hai mặt phẳng cắt nhau là góc nhỏ nhất trong các góc p
 Vì $135^\circ>90^\circ$ nên góc nhị diện còn lại có góc phẳng là $180^\circ-135^\circ=45^\circ$.
 
 Vậy góc giữa $(\alpha)$ và $(\beta)$ bằng $45^\circ$.
-
-**Đáp số.** $45^\circ$.
 :::
 
 ### Thông hiểu
@@ -268,7 +288,7 @@ Một khối lập phương có cạnh $4$. Tính thể tích. Một khối hộ
 ::hint
 **Kiến thức:** $V=a^3$; $V=abc$; đường chéo $\sqrt{a^2+b^2+c^2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính thể tích khối lập phương.
 2. Tính đường chéo, rồi thể tích khối hộp chữ nhật.
 
@@ -279,8 +299,6 @@ Khối hộp chữ nhật có ba kích thước $a$, $b$, $c$ có đường ché
 $$d=\sqrt{3^2+4^2+12^2}=\sqrt{9+16+144}=\sqrt{169}=13,\qquad V=3\cdot4\cdot12=144.$$
 
 Vậy khối lập phương có thể tích $64$; khối hộp chữ nhật có đường chéo $13$ và thể tích $144$.
-
-**Đáp số.** $64$; đường chéo $13$ và thể tích $144$.
 :::
 
 :::exercise Thông hiểu
@@ -289,7 +307,7 @@ Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB=3$, $
 ::hint
 **Kiến thức:** hình chiếu của $SC$ lên đáy là $AC$; tam giác $SAC$ vuông tại $A$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $AC$ bằng định lí Pythagore.
 2. Tính $\tan\widehat{SCA}=\dfrac{SA}{AC}$.
 
@@ -305,8 +323,6 @@ $$\tan\widehat{SCA}=\frac{SA}{AC}=\frac55=1.$$
 Suy ra $\widehat{SCA}=45^\circ$.
 
 Vậy góc giữa $SC$ và $(ABCD)$ bằng $45^\circ$ (tức $45{,}0^\circ$ khi làm tròn đến hàng phần mười).
-
-**Đáp số.** $45^\circ$.
 :::
 
 :::exercise Thông hiểu
@@ -321,7 +337,7 @@ c) $AB'$ và $A'D$.
 ::hint
 **Kiến thức:** dời một đường thẳng về cắt đường kia; các đường chéo của mặt hình vuông bằng nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm đường thẳng song song với đường đã cho, đi qua một điểm của đường còn lại.
 2. Xét tam giác tạo thành.
 
@@ -339,8 +355,6 @@ $$\widehat{(AB', A'D)}=\widehat{(AB', B'C)}=\widehat{AB'C}.$$
 Tam giác $AB'C$ có ba cạnh $AB'$, $B'C$, $AC$ là đường chéo của các mặt hình vuông bằng nhau nên $AB'=B'C=CA$, tức là tam giác đều. Do đó $\widehat{AB'C}=60^\circ$.
 
 Vậy góc giữa $AB$ và $A'D'$ là $90^\circ$, giữa $AC$ và $B'D'$ là $90^\circ$, giữa $AB'$ và $A'D$ là $60^\circ$.
-
-**Đáp số.** a) $90^\circ$; b) $90^\circ$; c) $60^\circ$.
 :::
 
 ### Vận dụng
@@ -357,7 +371,7 @@ c) $A'C'\perp(BDD'B')$.
 ::hint
 **Kiến thức:** điều kiện vuông góc với hai đường cắt nhau; nếu $a\parallel b$ và $a\perp(P)$ thì $b\perp(P)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm hai đường thẳng cắt nhau trong mặt phẳng và vuông góc với đường đã cho.
 2. Ở câu c, dời $A'C'$ về $AC$.
 
@@ -381,11 +395,14 @@ Giả sử một mái chóp có dạng khối chóp đều $S.ABCD$ với đáy 
 ::hint
 **Kiến thức:** chân đường cao là tâm $O$ của đáy; $SO=\sqrt{SA^2-OA^2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $OA$ rồi $SO$.
 2. Dùng $V=\dfrac13Bh$.
 
 ::solution
+
+Cạnh bên nối đỉnh với một góc của đáy. Nối góc ấy với tâm đáy, ta có ngay một tam giác vuông để tìm chiều cao.
+
 Gọi $O$ là tâm của hình vuông $ABCD$. Vì $S.ABCD$ là khối chóp đều nên $SO\perp(ABCD)$, tức là $SO$ là chiều cao của khối chóp.
 
 Đáy là hình vuông cạnh $6$ m nên đường chéo $AC=6\sqrt2$ và $OA=\dfrac{AC}{2}=3\sqrt2$ (m). Diện tích đáy là $B=6^2=36$ m$^2$.
@@ -397,8 +414,6 @@ $$SO=\sqrt{SA^2-OA^2}=\sqrt{25-18}=\sqrt7\ \text{(m)}.$$
 $$V=\frac13\cdot36\cdot\sqrt7=12\sqrt7\approx31{,}7\ \text{m}^3.$$
 
 Vậy thể tích khoảng không bên trong mái khoảng $31{,}7$ m$^3$.
-
-**Đáp số.** Khoảng $31{,}7$ m$^3$.
 :::
 
 :::exercise Vận dụng
@@ -407,7 +422,7 @@ Giả sử một mái chóp có dạng hình chóp $S.ABCD$ với đáy $ABCD$ l
 ::hint
 **Kiến thức:** tam giác cân có đường trung tuyến cũng là đường cao.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chỉ ra $SO\perp AC$ và $SO\perp BD$.
 2. Tính $OA$ rồi $SO$ trong tam giác $SOA$ vuông tại $O$.
 
@@ -432,7 +447,7 @@ Giả sử một khung mái hình lăng trụ tam giác đều $ABC.A'B'C'$ có 
 ::hint
 **Kiến thức:** $A'C'\parallel AC$; các mặt bên là hình vuông, nên $AB'=B'C=3\sqrt2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Dời $A'C'$ về $AC$ và xét tam giác $AB'C$.
 2. Dùng định lí côsin.
 
@@ -448,8 +463,6 @@ $$\cos\widehat{B'AC}=\frac{AB'^2+AC^2-B'C^2}{2\cdot AB'\cdot AC}=\frac{18+9-18}{
 Suy ra $\widehat{B'AC}\approx69{,}3^\circ$. Góc này nhọn nên đó là góc giữa $AB'$ và $A'C'$.
 
 Vậy góc giữa thanh $AB'$ và thanh $A'C'$ khoảng $69{,}3^\circ$.
-
-**Đáp số.** $69{,}3^\circ$.
 :::
 
 :::exercise Vận dụng cao
@@ -464,7 +477,7 @@ $\tan\alpha=CC'/AC=1/\sqrt2$, nên $\alpha\approx35,3^\circ$. $d=AB=6$. Diện t
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Hai đường thẳng vuông góc](lesson:perpendicular-lines-space)
 - [Đường thẳng vuông góc với mặt phẳng](lesson:line-perpendicular-plane)
@@ -473,4 +486,4 @@ Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài 
 - [Khoảng cách trong không gian](lesson:distances-space)
 - [Thể tích](lesson:volumes)
 
-Làm [bài kiểm tra ôn chương](review:perpendicular-space), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:perpendicular-space). Bạn cũng có thể chọn mức luyện tập bên dưới.

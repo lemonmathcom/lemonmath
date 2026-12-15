@@ -3,14 +3,12 @@ title: "Tỉ số lượng giác và hệ thức lượng trong tam giác vuông
 slug: ti-so-luong-giac-va-he-thuc-luong-trong-tam-giac-vuong-lop-9
 grade: 9
 chapter: g9-right-triangle-trig
-description: "Ôn Toán lớp 9 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một đường cao có thể tiết lộ cả góc chưa biết không? Bạn hãy kết nối hệ thức lượng với tỉ số lượng giác."
+description: "Toán lớp 9 • Tỉ số lượng giác và hệ thức lượng trong tam giác vuông. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một đường cao có thể tiết lộ cả góc chưa biết không? Bạn hãy kết nối hệ thức lượng với tỉ số lượng giác.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Hai bạn đứng cùng phía với một tòa nhà, thẳng hàng với chân tòa nhà và cách nhau $20$ m. Bỏ qua chiều cao của mắt, chỉ với hai góc nâng $45^\circ$ và $30^\circ$, họ có thể tìm chiều cao tòa nhà bằng cách nào?
 
 ## Kiến thức cần nhớ
 
@@ -41,7 +39,7 @@ Không dùng máy tính, tính $M=\dfrac{\sin32^\circ}{\cos58^\circ}+\tan17^\cir
 
 **Kiến thức:** góc phụ nhau và $\tan\alpha\cdot\cot\alpha=1$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $\cos58^\circ=\sin32^\circ$.
 2. Viết $\tan73^\circ=\cot17^\circ$.
 
@@ -55,8 +53,6 @@ Do đó
 $$M=\frac{\sin32^\circ}{\sin32^\circ}+\tan17^\circ\cdot\cot17^\circ=1+1=2.$$
 
 Vậy $M=2$.
-
-**Đáp số.** $M=2$.
 :::
 
 ### Dạng 2. Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng
@@ -66,7 +62,7 @@ Giải tam giác $ABC$ vuông tại $A$, biết $AC=4$ cm, $\widehat{B}=50^\circ
 
 **Kiến thức:** $c=b\cot B$; $b=a\sin B$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $\widehat C=90^\circ-50^\circ$.
 2. $AB=AC\cot B=\dfrac{AC}{\tan B}$; $BC=\dfrac{AC}{\sin B}$.
 
@@ -122,7 +118,13 @@ Vậy $AC\approx7{,}71$ cm và $AB\approx9{,}19$ cm.
 :::
 
 :::warning
-**Chọn sai tỉ số.** **Dòng sai** $AC=BC\cos B$. **Vì sao?** $AC$ đối diện góc $B$, nên đi với sin. **Sửa lại** $AC=BC\sin B$ (hoặc $BC\cos C$).
+**Chọn sai tỉ số.**
+
+**Dễ nhầm.** $AC=BC\cos B$.
+
+**Vì sao?** $AC$ đối diện góc $B$, nên đi với sin.
+
+**Sửa lại.** $AC=BC\sin B$ (hoặc $BC\cos C$).
 :::
 
 :::warning
@@ -130,10 +132,18 @@ Vậy $AC\approx7{,}71$ cm và $AB\approx9{,}19$ cm.
 :::
 
 :::warning
-**Chia thay vì nhân.** **Dòng sai** $AC=\dfrac{AB}{\tan B}$. **Vì sao?** $\tan B=\dfrac{AC}{AB}$ nên $AC=AB\tan B$. **Sửa lại** Chỉ chia khi cần tìm cạnh ở mẫu, ví dụ $BC=\dfrac{AC}{\sin B}$.
+**Chia thay vì nhân.**
+
+**Dễ nhầm.** $AC=\dfrac{AB}{\tan B}$.
+
+**Vì sao?** $\tan B=\dfrac{AC}{AB}$ nên $AC=AB\tan B$.
+
+**Sửa lại.** Chỉ chia khi cần tìm cạnh ở mẫu, ví dụ $BC=\dfrac{AC}{\sin B}$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Đổi góc nhọn đang xét rồi gọi lại tên cạnh đối và cạnh kề. Cạnh nào vẫn giữ nguyên tên?
 
 ### Nhận biết
 
@@ -143,7 +153,7 @@ Cho tam giác $ABC$ vuông tại $A$ có $BC=8$ cm, $\widehat{C}=30^\circ$. Tín
 ::hint
 **Kiến thức:** $c=a\sin C$, $b=a\cos C$; $\sin30^\circ=\dfrac12$, $\cos30^\circ=\dfrac{\sqrt3}2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $AB$ đối diện góc $C$.
 2. $AC$ kề góc $C$.
 
@@ -153,8 +163,6 @@ $$AB=BC\cdot\sin C=8\cdot\sin30^\circ=8\cdot\frac12=4\ \text{(cm)};$$
 $$AC=BC\cdot\cos C=8\cdot\cos30^\circ=8\cdot\frac{\sqrt3}{2}=4\sqrt3\approx6{,}93\ \text{(cm)}.$$
 
 Vậy $AB=4$ cm và $AC=4\sqrt3\approx6{,}93$ cm.
-
-**Đáp số.** $AB=4$ cm, $AC=4\sqrt3\approx6{,}93$ cm.
 :::
 
 :::exercise Nhận biết
@@ -163,7 +171,7 @@ Cho tam giác $ABC$ vuông tại $A$ có $AB=3$, $AC=4$. Tính các tỉ số l�
 ::hint
 **Kiến thức:** định nghĩa bốn tỉ số; định lí Pythagore.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $BC$.
 2. Với góc $B$: đối là $AC$, kề là $AB$.
 
@@ -176,8 +184,6 @@ suy ra $BC=5$.
 $$\sin B=\frac{AC}{BC}=\frac45;\quad \cos B=\frac{AB}{BC}=\frac35;\quad \tan B=\frac{AC}{AB}=\frac43;\quad \cot B=\frac{AB}{AC}=\frac34.$$
 
 Vậy $\sin B=\dfrac45$, $\cos B=\dfrac35$, $\tan B=\dfrac43$, $\cot B=\dfrac34$.
-
-**Đáp số.** $\dfrac45$; $\dfrac35$; $\dfrac43$; $\dfrac34$.
 :::
 
 ### Thông hiểu
@@ -188,7 +194,7 @@ Cho tam giác $ABC$ vuông tại $A$ có $BC=17$, $AB=8$. Tính các tỉ số l
 ::hint
 **Kiến thức:** $AC^2=BC^2-AB^2$; với góc $C$, cạnh đối là $AB$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $AC$.
 2. Lập bốn tỉ số.
 
@@ -201,8 +207,6 @@ suy ra $AC=15$.
 $$\sin C=\frac{AB}{BC}=\frac8{17};\quad \cos C=\frac{AC}{BC}=\frac{15}{17};\quad \tan C=\frac{AB}{AC}=\frac8{15};\quad \cot C=\frac{AC}{AB}=\frac{15}8.$$
 
 Vậy $\sin C=\dfrac8{17}$, $\cos C=\dfrac{15}{17}$, $\tan C=\dfrac8{15}$, $\cot C=\dfrac{15}8$.
-
-**Đáp số.** $\dfrac8{17}$; $\dfrac{15}{17}$; $\dfrac8{15}$; $\dfrac{15}8$.
 :::
 
 :::exercise Thông hiểu
@@ -214,7 +218,7 @@ b) $\tan60^\circ-\cot30^\circ+\tan45^\circ$.
 ::hint
 **Kiến thức:** bảng tỉ số lượng giác của các góc đặc biệt.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay giá trị.
 2. Tính.
 
@@ -228,8 +232,6 @@ b) Ta có $\tan60^\circ=\sqrt3$, $\cot30^\circ=\sqrt3$, $\tan45^\circ=1$. Do đ�
 $$\tan60^\circ-\cot30^\circ+\tan45^\circ=\sqrt3-\sqrt3+1=1.$$
 
 Vậy giá trị của hai biểu thức lần lượt là $\dfrac12$ và $1$.
-
-**Đáp số.** a) $\dfrac12$; b) $1$.
 :::
 
 :::exercise Thông hiểu
@@ -238,7 +240,7 @@ Giải tam giác $ABC$ vuông tại $A$, biết $AB=9$ cm, $BC=15$ cm (góc làm
 ::hint
 **Kiến thức:** định lí Pythagore; $\sin C=\dfrac{AB}{BC}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $AC$.
 2. Tính góc $C$, rồi góc $B=90^\circ-\widehat C$.
 
@@ -266,7 +268,7 @@ Một chiếc thang dài $6$ m dựa vào tường, tạo với mặt đất gó
 ::hint
 **Kiến thức:** thang là cạnh huyền; khoảng cách đến tường kề góc $70^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Khoảng cách $=6\cos70^\circ$.
 2. Độ cao $=6\sin70^\circ$.
 
@@ -280,8 +282,6 @@ $$BC=AB\cdot\cos70^\circ=6\cos70^\circ\approx2{,}05\ \text{(m)}.$$
 $$AC=AB\cdot\sin70^\circ=6\sin70^\circ\approx5{,}64\ \text{(m)}.$$
 
 Vậy chân thang cách tường khoảng $2{,}05$ m và đỉnh thang cao khoảng $5{,}64$ m.
-
-**Đáp số.** Khoảng $2{,}05$ m và $5{,}64$ m.
 :::
 
 :::exercise Vận dụng
@@ -290,7 +290,7 @@ Lúc tia nắng tạo với mặt đất góc $52^\circ$, một cây có bóng d
 ::hint
 **Kiến thức:** chiều cao đối diện góc $52^\circ$, bóng kề góc đó.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Vẽ tam giác vuông: cây, bóng, tia nắng.
 2. Chiều cao $=9\tan52^\circ$.
 
@@ -301,8 +301,6 @@ Trong tam giác $AHB$, ta có
 $$AH=HB\cdot\tan B=9\tan52^\circ\approx11{,}5\ \text{(m)}.$$
 
 Vậy cây cao khoảng $11{,}5$ m.
-
-**Đáp số.** Khoảng $11{,}5$ m.
 :::
 
 :::exercise Vận dụng
@@ -319,7 +317,7 @@ d) Tìm số đo góc $B$ (làm tròn đến độ).
 ::hint
 **Kiến thức:** $\sin B=\dfrac{AC}{BC}$; định lí Pythagore; $\cos C=\sin B$ vì hai góc phụ nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $AC=BC\cdot\sin B$.
 2. $AB=\sqrt{BC^2-AC^2}$.
 3. Lập các tỉ số; bấm `SHIFT` `sin` $0{,}6$.
@@ -357,11 +355,14 @@ Hai bạn đứng trên cùng một đường thẳng với chân một toà nh�
 ::hint
 **Kiến thức:** khoảng cách đến chân nhà $=h\cot\alpha$; trục căn thức ở mẫu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi $h$ là chiều cao. Khoảng cách của hai bạn là $h\cot45^\circ=h$ và $h\cot30^\circ=h\sqrt3$.
 2. Lập phương trình $h\sqrt3-h=20$ và giải.
 
 ::solution
+
+Vẽ hai tam giác vuông chung chiều cao. Hiệu khoảng cách từ hai bạn đến chân tòa nhà chính là đoạn đường giữa hai vị trí quan sát.
+
 Gọi $h$ (m) là chiều cao toà nhà ($h>0$), $H$ là chân toà nhà, $A$ là đỉnh toà nhà; $M$ và $N$ lần lượt là vị trí bạn đứng gần và bạn đứng xa.
 
 Xét tam giác $AHM$ vuông tại $H$, có $\widehat{AMH}=45^\circ$. Ta có $HM=AH\cdot\cot45^\circ=h$.
@@ -391,9 +392,9 @@ $BH\cdot CH=36$ nên $(BH+CH)^2=25+144=169$. Suy ra $BC=13,BH=4,CH=9$. Vậy $\t
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Tỉ số lượng giác của góc nhọn](lesson:acute-angle-trig-ratios)
 - [Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng](lesson:right-triangle-side-angle-relations)
 
-Làm [bài kiểm tra ôn chương](review:g9-right-triangle-trig), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-right-triangle-trig). Bạn cũng có thể chọn mức luyện tập bên dưới.

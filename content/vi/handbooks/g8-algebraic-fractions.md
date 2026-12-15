@@ -3,14 +3,12 @@ title: "Phân thức đại số"
 slug: phan-thuc-dai-so-lop-8
 grade: 8
 chapter: g8-algebraic-fractions
-description: "Ôn Toán lớp 8 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một phân thức có thể che giấu biểu thức rất đơn giản. Bạn hãy khám phá điều kiện để phép rút gọn luôn hợp lệ."
+description: "Toán lớp 8 • Phân thức đại số. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một phân thức có thể che giấu biểu thức rất đơn giản. Bạn hãy khám phá điều kiện để phép rút gọn luôn hợp lệ.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Tiền mở cửa taxi là $12\,000$ đồng, mỗi ki-lô-mét thêm $14\,000$ đồng. Vì sao đi càng xa, giá trung bình mỗi ki-lô-mét lại càng thấp?
 
 ## Kiến thức cần nhớ
 
@@ -55,7 +53,7 @@ b) $\dfrac{4x^2y}{6xy^2}=\dfrac{2x}{\ ?\ }$.
 
 **Kiến thức:** tính chất cơ bản của phân thức.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Mẫu mới gấp mẫu cũ bao nhiêu lần?
 2. b) Chia tử và mẫu cho nhân tử chung $2xy$.
 
@@ -66,8 +64,6 @@ a) Vì $x^2+2x=x(x+2)$ nên nhân cả tử và mẫu với $x$: $\dfrac{x-1}{x+
 b) Chia cả tử và mẫu cho $2xy$: $\dfrac{4x^2y}{6xy^2}=\dfrac{2x}{3y}$.
 
 Vậy a) $x^2-x$; b) $3y$.
-
-**Đáp số.** a) $x^2-x$. b) $3y$.
 :::
 
 ### Dạng 2. Phép cộng và phép trừ phân thức đại số
@@ -77,7 +73,7 @@ Thực hiện phép tính $\dfrac{3}{x-2}-\dfrac{5}{2-x}$.
 
 **Kiến thức:** $\dfrac{5}{2-x}=\dfrac{-5}{x-2}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đổi dấu để hai mẫu giống nhau.
 2. Trừ hai tử, chú ý dấu.
 
@@ -87,8 +83,6 @@ Ta có $-\dfrac{5}{2-x}=\dfrac{5}{x-2}$. Do đó
 $$\frac{3}{x-2}-\frac{5}{2-x}=\frac{3}{x-2}+\frac{5}{x-2}=\frac{8}{x-2}.$$
 
 Vậy kết quả là $\dfrac{8}{x-2}$.
-
-**Đáp số.** $\dfrac{8}{x-2}$.
 :::
 
 ### Dạng 3. Phép nhân và phép chia phân thức đại số
@@ -98,7 +92,7 @@ Thực hiện phép tính $\dfrac{x^2-1}{x-2}:\dfrac{1-x}{x^2-4}$.
 
 **Kiến thức:** $1-x=-(x-1)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhân với phân thức nghịch đảo.
 2. Đổi dấu rồi rút gọn.
 
@@ -108,8 +102,6 @@ Ta có
 $$\frac{(x-1)(x+1)}{x-2}\cdot\frac{(x-2)(x+2)}{-(x-1)}=-(x+1)(x+2).$$
 
 Vậy kết quả là $-(x+1)(x+2)$.
-
-**Đáp số.** $-(x+1)(x+2)$.
 :::
 
 ### Dạng 4. Nhận biết phân thức
@@ -143,22 +135,48 @@ Vậy a), b), c) là phân thức đại số.
 ## Những lỗi dễ mắc
 
 :::warning
-**Cộng tử với tử, mẫu với mẫu.** **Dòng sai** $\dfrac1x+\dfrac1y=\dfrac{2}{x+y}$. **Vì sao?** Với $x=y=1$ vế trái bằng $2$ còn vế phải bằng $1$. **Sửa lại** $\dfrac1x+\dfrac1y=\dfrac{y+x}{xy}$.
+**Cộng tử với tử, mẫu với mẫu.**
+
+**Dễ nhầm.** $\dfrac1x+\dfrac1y=\dfrac{2}{x+y}$.
+
+**Vì sao?** Với $x=y=1$ vế trái bằng $2$ còn vế phải bằng $1$.
+
+**Sửa lại.** $\dfrac1x+\dfrac1y=\dfrac{y+x}{xy}$.
 :::
 
 :::warning
-**Chia mà không lật ngược số chia.** **Dòng sai** $\dfrac12:\dfrac14=\dfrac12\cdot\dfrac14=\dfrac18$. **Vì sao?** $\dfrac12$ chứa $\dfrac14$ được $2$ lần, không phải $\dfrac18$. **Sửa lại** $\dfrac12\cdot\dfrac41=2$.
+**Chia mà không lật ngược số chia.**
+
+**Dễ nhầm.** $\dfrac12:\dfrac14=\dfrac12\cdot\dfrac14=\dfrac18$.
+
+**Vì sao?** $\dfrac12$ chứa $\dfrac14$ được $2$ lần, không phải $\dfrac18$.
+
+**Sửa lại.** $\dfrac12\cdot\dfrac41=2$.
 :::
 
 :::warning
-**Quên đổi dấu khi trừ.** **Dòng sai** $\dfrac{x+3}{x}-\dfrac{x-1}{x}=\dfrac{x+3-x-1}{x}=\dfrac2x$. **Vì sao?** Dấu trừ phải đổi dấu cả $-1$ trong tử thứ hai. **Sửa lại** $\dfrac{x+3-(x-1)}{x}=\dfrac4x$.
+**Quên đổi dấu khi trừ.**
+
+**Dễ nhầm.** $\dfrac{x+3}{x}-\dfrac{x-1}{x}=\dfrac{x+3-x-1}{x}=\dfrac2x$.
+
+**Vì sao?** Dấu trừ phải đổi dấu cả $-1$ trong tử thứ hai.
+
+**Sửa lại.** $\dfrac{x+3-(x-1)}{x}=\dfrac4x$.
 :::
 
 :::warning
-**Không nhân mẫu với mẫu.** **Dòng sai** $\dfrac2x\cdot\dfrac3x=\dfrac6x$. **Vì sao?** Với $x=2$, vế trái bằng $1\cdot1{,}5=1{,}5$, vế phải bằng $3$. **Sửa lại** $\dfrac2x\cdot\dfrac3x=\dfrac{6}{x^2}$.
+**Không nhân mẫu với mẫu.**
+
+**Dễ nhầm.** $\dfrac2x\cdot\dfrac3x=\dfrac6x$.
+
+**Vì sao?** Với $x=2$, vế trái bằng $1\cdot1{,}5=1{,}5$, vế phải bằng $3$.
+
+**Sửa lại.** $\dfrac2x\cdot\dfrac3x=\dfrac{6}{x^2}$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Ghi điều kiện xác định ở lề bài trước khi rút gọn. Cuối cùng, kiểm tra xem mẫu ban đầu có bằng không tại giá trị nào vừa tìm được không.
 
 ### Nhận biết
 
@@ -176,7 +194,7 @@ d) $4x-5$.
 ::hint
 **Kiến thức:** phân thức là $\dfrac{A}{B}$ với $A$, $B$ là đa thức và $B\neq0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Kiểm tra tử và mẫu có là đa thức không.
 2. Kiểm tra mẫu có khác $0$ không.
 
@@ -206,7 +224,7 @@ b) $\dfrac{4x-5}{x^2+1}-\dfrac{x-2}{x^2+1}$.
 ::hint
 **Kiến thức:** cùng mẫu thì cộng (trừ) các tử, giữ nguyên mẫu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Cộng các tử rồi rút gọn.
 2. b) Đặt tử thứ hai trong ngoặc khi trừ.
 
@@ -221,8 +239,6 @@ b) Điều kiện xác định: $x^2+1\neq0$, luôn thoả mãn vì $x^2+1\ge1>0
 $$\frac{4x-5}{x^2+1}-\frac{x-2}{x^2+1}=\frac{4x-5-(x-2)}{x^2+1}=\frac{4x-5-x+2}{x^2+1}=\frac{3x-3}{x^2+1}.$$
 
 Vậy kết quả là $3$ (với $x\neq-3$) và $\dfrac{3x-3}{x^2+1}$.
-
-**Đáp số.** a) $3$. b) $\dfrac{3x-3}{x^2+1}$.
 :::
 
 ### Thông hiểu
@@ -237,7 +253,7 @@ b) $\dfrac{x^2-1}{x}\cdot\dfrac{x^2}{x+1}$.
 ::hint
 **Kiến thức:** nhân tử với tử, mẫu với mẫu, rồi rút gọn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Nhân rồi rút gọn các lũy thừa.
 2. b) Phân tích $x^2-1=(x-1)(x+1)$.
 
@@ -253,8 +269,6 @@ $$\frac{x^2-1}{x}\cdot\frac{x^2}{x+1}=\frac{(x-1)(x+1)\cdot x^2}{x(x+1)}.$$
 Chia cả tử và mẫu cho nhân tử chung $x(x+1)$, ta được $x(x-1)$.
 
 Vậy a) kết quả là $\dfrac{2xy}{3}$; b) kết quả là $x(x-1)$.
-
-**Đáp số.** a) $\dfrac{2xy}{3}$. b) $x(x-1)$.
 :::
 
 :::exercise Thông hiểu
@@ -263,7 +277,7 @@ Thực hiện phép tính $\dfrac{x}{x^2-4}+\dfrac{1}{x+2}$.
 ::hint
 **Kiến thức:** $x^2-4=(x-2)(x+2)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Mẫu thức chung là $x^2-4$.
 2. Nhân tử phụ của $\dfrac{1}{x+2}$ là $x-2$.
 
@@ -272,8 +286,6 @@ Ta có
 $$\frac{x}{x^2-4}+\frac{1}{x+2}=\frac{x+(x-2)}{(x-2)(x+2)}=\frac{2x-2}{x^2-4}.$$
 
 Vậy kết quả là $\dfrac{2x-2}{x^2-4}$.
-
-**Đáp số.** $\dfrac{2x-2}{x^2-4}$.
 :::
 
 :::exercise Thông hiểu
@@ -288,7 +300,7 @@ c) $\dfrac{x-2}{x+3}$.
 ::hint
 **Kiến thức:** nghịch đảo của $\dfrac AB$ ($A\neq0$) là $\dfrac BA$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đổi chỗ tử và mẫu.
 2. Nêu điều kiện để phân thức ban đầu khác $0$.
 
@@ -302,8 +314,6 @@ b) Đa thức $x^2+1$ viết được thành phân thức $\dfrac{x^2+1}{1}$. Ph
 c) Phân thức $\dfrac{x-2}{x+3}$ xác định khi $x\neq-3$. Để có phân thức nghịch đảo, phân thức này phải khác $0$, tức là $x-2\neq0$, suy ra $x\neq2$. Phân thức nghịch đảo là $\dfrac{x+3}{x-2}$, với điều kiện $x\neq2$ và $x\neq-3$.
 
 Vậy các phân thức nghịch đảo lần lượt là: a) $\dfrac{x-1}{5}$; b) $\dfrac{1}{x^2+1}$; c) $\dfrac{x+3}{x-2}$.
-
-**Đáp số.** a) $\dfrac{x-1}{5}$. b) $\dfrac{1}{x^2+1}$. c) $\dfrac{x+3}{x-2}$.
 :::
 
 ### Vận dụng
@@ -314,7 +324,7 @@ Giả sử một mảnh vải hình chữ nhật có chiều dài $\dfrac{x^2-4}
 ::hint
 **Kiến thức:** diện tích bằng chiều dài nhân chiều rộng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết tích $\dfrac{x^2-4}{x}\cdot\dfrac{x}{x+2}$.
 2. Rút gọn rồi thay $x=5$.
 
@@ -326,8 +336,6 @@ Với $x=5$: diện tích là $5-2=3$ (m²).
 Kiểm tra: chiều dài $\dfrac{21}{5}=4{,}2$ m, chiều rộng $\dfrac57$ m và $4{,}2\cdot\dfrac57=3$.
 
 Vậy diện tích là $(x-2)$ m² và bằng $3$ m² khi $x=5$.
-
-**Đáp số.** $x-2$ (m²); $3$ m².
 :::
 
 :::exercise Vận dụng
@@ -336,7 +344,7 @@ Một xe đi quãng đường $120$ km với vận tốc $x$ km/h. Viết phân 
 ::hint
 **Kiến thức:** thời gian bằng quãng đường chia vận tốc.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết thời gian $=\dfrac{120}{x}$ với $x>0$.
 2. Thay $x=40$ và $x=60$, rồi lấy hiệu.
 
@@ -354,18 +362,19 @@ Giả sử một hãng taxi tính cước mở cửa $12\,000$ đồng cộng $1
 ::hint
 **Kiến thức:** giá trung bình mỗi ki-lô-mét bằng tổng cước chia số ki-lô-mét.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết tổng cước là $12\,000+14\,000x$.
 2. Đặt nhân tử chung $2\,000$ ở tử, rồi thay $x=10$.
 
 ::solution
+
+Cước mở cửa chỉ tính một lần cho cả chuyến. Chia đều khoản ấy cho quãng đường đi được sẽ cho thấy phần nào của đơn giá thay đổi.
+
 Giá trung bình mỗi ki-lô-mét là $\dfrac{12\,000+14\,000x}{x}=\dfrac{2\,000(6+7x)}{x}$ (đồng). Với $x=10$: $\dfrac{2\,000\cdot76}{10}=15\,200$ (đồng).
 
 Kiểm tra: tổng cước $12\,000+140\,000=152\,000$ và $152\,000:10=15\,200$.
 
 Vậy giá trung bình là $\dfrac{2\,000(6+7x)}{x}$ đồng mỗi km và bằng $15\,200$ đồng khi đi $10$ km.
-
-**Đáp số.** $\dfrac{2\,000(6+7x)}{x}$; $15\,200$ đồng.
 :::
 
 ### Vận dụng cao
@@ -377,7 +386,7 @@ $$\frac{1}{x(x+1)}+\frac{1}{(x+1)(x+2)}+\frac{1}{(x+2)(x+3)}=\frac{3}{x(x+3)}.$$
 ::hint
 **Kiến thức:** $\dfrac{1}{n(n+1)}=\dfrac1n-\dfrac{1}{n+1}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết mỗi phân thức thành hiệu hai phân thức.
 2. Cộng lại và để ý các số hạng triệt tiêu nhau.
 
@@ -387,8 +396,6 @@ $$\left(\frac1x-\frac1{x+1}\right)+\left(\frac1{x+1}-\frac1{x+2}\right)+\left(\f
 Quy đồng: $\dfrac1x-\dfrac1{x+3}=\dfrac{(x+3)-x}{x(x+3)}=\dfrac{3}{x(x+3)}$.
 
 Vậy đẳng thức được chứng minh.
-
-**Đáp số.** Đã chứng minh.
 :::
 
 :::exercise Vận dụng cao
@@ -403,10 +410,10 @@ Phân tích tử thành $(x+1)(x+2)$. Ghi điều kiện của phân thức ban 
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Phân thức đại số. Tính chất cơ bản của phân thức đại số](lesson:intro-algebraic-fractions)
 - [Phép cộng và phép trừ phân thức đại số](lesson:add-subtract-algebraic-fractions)
 - [Phép nhân và phép chia phân thức đại số](lesson:multiply-divide-algebraic-fractions)
 
-Làm [bài kiểm tra ôn chương](review:g8-algebraic-fractions), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-algebraic-fractions). Bạn cũng có thể chọn mức luyện tập bên dưới.

@@ -3,14 +3,12 @@ title: "Đa thức nhiều biến và các phép tính"
 slug: da-thuc-nhieu-bien-va-cac-phep-tinh-lop-8
 grade: 8
 chapter: g8-polynomials
-description: "Ôn Toán lớp 8 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Các hạng tử bậc hai có thể triệt tiêu để lộ thông tin gì? Bạn hãy thử thu gọn trước khi thay số."
+description: "Toán lớp 8 • Đa thức nhiều biến và các phép tính. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Các hạng tử bậc hai có thể triệt tiêu để lộ thông tin gì? Bạn hãy thử thu gọn trước khi thay số.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Ở bài luyện thứ chín, biểu thức $E$ có cả $x^2$, $xy$ và $y^2$. Thế mà thay bất kì cặp số nào vào cũng cho cùng một kết quả. Làm sao nhận ra điều đó trước khi thử số?
 
 ## Kiến thức cần nhớ
 
@@ -80,7 +78,7 @@ c) bậc của đơn thức.
 
 **Kiến thức:** hệ số là số đứng đầu; bậc là tổng các số mũ (nhớ $y=y^1$).
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm số đứng đầu.
 2. Viết phần biến còn lại.
 3. Cộng các số mũ $3$, $1$, $2$.
@@ -96,8 +94,6 @@ b) Phần biến của đơn thức gồm các biến cùng số mũ của chún
 c) Bậc của đơn thức là tổng các số mũ của các biến: $3+1+2=6$ (biến $y$ có số mũ $1$).
 
 Vậy hệ số là $-4$, phần biến là $x^3yz^2$ và bậc là $6$.
-
-**Đáp số.** a) $-4$; b) $x^3yz^2$; c) $6$.
 :::
 
 ### Dạng 2. Đa thức. Phép cộng và phép trừ đa thức
@@ -107,7 +103,7 @@ Cho $M=x^2+2xy-y^2$ và $N=3x^2-xy+2y^2$. Tính $M+N$ và $M-N$.
 
 **Kiến thức:** cộng, trừ đa thức hai biến cũng làm như đa thức một biến.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng các hạng tử cùng phần biến $x^2$, $xy$, $y^2$.
 2. Với $M-N$, đổi dấu các hạng tử của $N$.
 
@@ -120,8 +116,6 @@ Trừ hai đa thức: bỏ dấu ngoặc có dấu $-$ đứng trước nên đ�
 $$\begin{aligned}M-N&=(x^2+2xy-y^2)-(3x^2-xy+2y^2)\\&=x^2+2xy-y^2-3x^2+xy-2y^2\\&=(x^2-3x^2)+(2xy+xy)+(-y^2-2y^2)\\&=-2x^2+3xy-3y^2.\end{aligned}$$
 
 Vậy $M+N=4x^2+xy+y^2$ và $M-N=-2x^2+3xy-3y^2$.
-
-**Đáp số.** $4x^2+xy+y^2$; $-2x^2+3xy-3y^2$.
 :::
 
 ### Dạng 3. Phép nhân đa thức. Phép chia đa thức cho đơn thức
@@ -137,7 +131,7 @@ c) $(8x^3-4x^2+6x):(2x)$.
 
 **Kiến thức:** chia hệ số, chia lũy thừa cùng biến ($x^m:x^n=x^{m-n}$); chia đa thức cho đơn thức thì chia từng hạng tử.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia hệ số cho hệ số.
 2. Chia các lũy thừa cùng biến rồi cộng các thương.
 
@@ -155,8 +149,6 @@ c) Chia từng hạng tử cho $2x$:
 $$(8x^3-4x^2+6x):(2x)=8x^3:(2x)-4x^2:(2x)+6x:(2x)=4x^2-2x+3.$$
 
 Vậy a) $-3x^2y$; b) $3x^3y^2-2xy+1$; c) $4x^2-2x+3$.
-
-**Đáp số.** a) $-3x^2y$. b) $3x^3y^2-2xy+1$. c) $4x^2-2x+3$.
 :::
 
 ### Dạng 4. Nhận biết đơn thức
@@ -184,11 +176,23 @@ Vậy có ba đơn thức: $5$, $-x^2y$ và $\dfrac{1}{3}xy^2$.
 :::
 
 :::warning
-**Không đổi dấu khi bỏ ngoặc có dấu trừ.** **Dòng sai** $(x^2-3x)-(2x^2-x)=x^2-3x-2x^2-x$. **Vì sao?** Dấu $-$ trước ngoặc tác động lên cả $2x^2$ và $-x$. **Sửa lại** $x^2-3x-2x^2+x=-x^2-2x$.
+**Không đổi dấu khi bỏ ngoặc có dấu trừ.**
+
+**Dễ nhầm.** $(x^2-3x)-(2x^2-x)=x^2-3x-2x^2-x$.
+
+**Vì sao?** Dấu $-$ trước ngoặc tác động lên cả $2x^2$ và $-x$.
+
+**Sửa lại.** $x^2-3x-2x^2+x=-x^2-2x$.
 :::
 
 :::warning
-**Sai dấu khi nhân với số âm.** **Dòng sai** $-2x(x-3)=-2x^2-6x$. **Vì sao?** $(-2x)\cdot(-3)=+6x$. **Sửa lại** $-2x(x-3)=-2x^2+6x$.
+**Sai dấu khi nhân với số âm.**
+
+**Dễ nhầm.** $-2x(x-3)=-2x^2-6x$.
+
+**Vì sao?** $(-2x)\cdot(-3)=+6x$.
+
+**Sửa lại.** $-2x(x-3)=-2x^2+6x$.
 :::
 
 :::warning
@@ -196,6 +200,8 @@ Vậy có ba đơn thức: $5$, $-x^2y$ và $\dfrac{1}{3}xy^2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Khi thu gọn, hãy che các hệ số và nhìn phần biến trước. Chỉ những hạng tử có phần biến giống hệt nhau mới gộp được.
 
 ### Nhận biết
 
@@ -211,7 +217,7 @@ c) $15$.
 ::hint
 **Kiến thức:** bậc của đơn thức là tổng số mũ của các biến; số khác $0$ có bậc $0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết đơn thức dưới dạng "số nhân phần biến".
 2. Cộng các số mũ.
 
@@ -223,8 +229,6 @@ b) Hệ số $-1$, bậc $2+1+1=4$.
 c) Hệ số $15$, bậc $0$.
 
 Vậy a) $6$ và $5$; b) $-1$ và $4$; c) $15$ và $0$.
-
-**Đáp số.** a) $6$; $5$. b) $-1$; $4$. c) $15$; $0$.
 :::
 
 :::exercise Nhận biết
@@ -239,7 +243,7 @@ c) $\dfrac12x(4x^2-6x+2)$.
 ::hint
 **Kiến thức:** nhân đơn thức với từng hạng tử của đa thức; $x^m\cdot x^n=x^{m+n}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhân đơn thức với hạng tử thứ nhất, thứ hai, thứ ba.
 2. Chú ý dấu của từng tích.
 
@@ -256,8 +260,6 @@ c) Nhân $\dfrac12x$ với từng hạng tử trong ngoặc:
 $$\frac12x(4x^2-6x+2)=\frac12x\cdot4x^2-\frac12x\cdot6x+\frac12x\cdot2=2x^3-3x^2+x.$$
 
 Vậy a) $6x^3-15x^2$; b) $-2x^3y+6xy^2-2xy$; c) $2x^3-3x^2+x$.
-
-**Đáp số.** a) $6x^3-15x^2$. b) $-2x^3y+6xy^2-2xy$. c) $2x^3-3x^2+x$.
 :::
 
 ### Thông hiểu
@@ -268,7 +270,7 @@ Trong các biểu thức $-3$, $x^2y$, $x-2y$, $\dfrac{5}{x}$, $\dfrac{2}{3}ab$,
 ::hint
 **Kiến thức:** đơn thức là số, biến, hoặc tích của số và các biến.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xem biểu thức có phép cộng, trừ không.
 2. Xem có biến nào ở mẫu không.
 
@@ -288,8 +290,6 @@ Biểu thức $\dfrac23ab$ là tích của một số và các biến nên là �
 Biểu thức $y^3$ là luỹ thừa của một biến nên là đơn thức.
 
 Vậy các đơn thức là $-3$, $x^2y$, $\dfrac23ab$, $y^3$.
-
-**Đáp số.** $-3$, $x^2y$, $\dfrac23ab$, $y^3$.
 :::
 
 :::exercise Thông hiểu
@@ -302,7 +302,7 @@ b) $9x^3y-4x^3y-x^3y$.
 ::hint
 **Kiến thức:** các đơn thức đồng dạng: cộng, trừ các hệ số và giữ nguyên phần biến.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Kiểm tra các đơn thức có cùng phần biến.
 2. Tính tổng đại số các hệ số.
 
@@ -316,8 +316,6 @@ b) Ta có
 $$9x^3y-4x^3y-x^3y=(9-4-1)x^3y=4x^3y.$$
 
 Vậy a) kết quả là $5xy^2$; b) kết quả là $4x^3y$.
-
-**Đáp số.** a) $5xy^2$; b) $4x^3y$.
 :::
 
 :::exercise Thông hiểu
@@ -326,7 +324,7 @@ Cho $A=2x^2-3x+5$ và $B=-x^2+4x-1$. Tính $A+B$ và $A-B$.
 ::hint
 **Kiến thức:** $A-B=A+(-B)$; bỏ ngoặc có dấu $-$ thì đổi dấu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $A+B$ rồi nhóm các hạng tử đồng dạng.
 2. Viết $A-B$, đổi dấu các hạng tử của $B$, rồi nhóm.
 
@@ -338,8 +336,6 @@ Trừ hai đa thức: khi bỏ dấu ngoặc có dấu $-$ đứng trước, ta 
 $$\begin{aligned}A-B&=(2x^2-3x+5)-(-x^2+4x-1)\\&=2x^2-3x+5+x^2-4x+1\\&=(2x^2+x^2)+(-3x-4x)+(5+1)\\&=3x^2-7x+6.\end{aligned}$$
 
 Vậy $A+B=x^2+x+4$ và $A-B=3x^2-7x+6$.
-
-**Đáp số.** $x^2+x+4$; $3x^2-7x+6$.
 :::
 
 ### Vận dụng
@@ -350,7 +346,7 @@ Giả sử một cửa hàng bán mỗi ngày $(2x+5)$ kg gạo với giá $(x+3
 ::hint
 **Kiến thức:** doanh thu $=$ số ki-lô-gam $\times$ giá một ki-lô-gam.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhân hai đa thức.
 2. Thay $x=10$.
 
@@ -360,8 +356,6 @@ Doanh thu là $(2x+5)(x+3)=2x^2+6x+5x+15=2x^2+11x+15$ (nghìn đồng).
 Khi $x=10$, doanh thu là $2\cdot100+11\cdot10+15=325$ (nghìn đồng). (Kiểm tra: $25\cdot13=325$.)
 
 Vậy doanh thu là $2x^2+11x+15$ nghìn đồng, và bằng $325$ nghìn đồng khi $x=10$.
-
-**Đáp số.** $2x^2+11x+15$; $325$ nghìn đồng.
 :::
 
 :::exercise Vận dụng
@@ -376,7 +370,7 @@ c) Bậc của đơn thức $5x^3y$ là $3$.
 ::hint
 **Kiến thức:** cộng đơn thức đồng dạng giữ nguyên phần biến; nhân đơn thức thì cộng số mũ; bậc là tổng các số mũ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xem mỗi câu dùng đúng quy tắc nào.
 2. Thử lại bằng cách thay $x=2$.
 
@@ -393,8 +387,6 @@ $$(-2x)\cdot(3x^2)=(-2\cdot3)\cdot x^3=-6x^3.$$
 c) Bậc của đơn thức là tổng các số mũ của các biến. Bạn Hà đã quên số mũ của $y$ (bằng $1$). Lời giải đúng là bậc của $5x^3y$ bằng $3+1=4$.
 
 Vậy bạn Hà sai ở cả ba câu; kết quả đúng là a) $7x^2$; b) $-6x^3$; c) bậc $4$.
-
-**Đáp số.** a) $7x^2$; b) $-6x^3$; c) bậc $4$.
 :::
 
 :::exercise Vận dụng
@@ -403,7 +395,7 @@ Tìm đa thức $C$ sao cho $C+(x^2-2xy)=3x^2+xy-y^2$.
 ::hint
 **Kiến thức:** nếu $C+B=A$ thì $C=A-B$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $C=(3x^2+xy-y^2)-(x^2-2xy)$.
 2. Bỏ ngoặc (đổi dấu) rồi thu gọn.
 
@@ -415,8 +407,6 @@ Bỏ dấu ngoặc có dấu $-$ đứng trước (đổi dấu mọi hạng t�
 $$\begin{aligned}C&=3x^2+xy-y^2-x^2+2xy\\&=(3x^2-x^2)+(xy+2xy)-y^2\\&=2x^2+3xy-y^2.\end{aligned}$$
 
 Vậy $C=2x^2+3xy-y^2$.
-
-**Đáp số.** $C=2x^2+3xy-y^2$.
 :::
 
 ### Vận dụng cao
@@ -429,16 +419,17 @@ không phụ thuộc vào $x$ và $y$.
 ::hint
 **Kiến thức:** thu gọn đa thức; nếu mọi hạng tử chứa biến triệt tiêu thì còn lại một số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Bỏ ngoặc, đổi dấu ở ngoặc thứ ba.
 2. Nhóm các hạng tử cùng phần biến $x^2$, $xy$, $y^2$.
 
 ::solution
+
+Hãy nhìn dấu trừ trước ngoặc cuối. Chỉ cần bỏ sót một lần đổi dấu là các hạng tử đồng dạng sẽ không còn triệt tiêu hết.
+
 Ta có $E=4x^2-3xy+y^2+7-x^2+2xy-3y^2-3x^2+xy+2y^2$. Nhóm các hạng tử đồng dạng:
 $$\begin{aligned} E&=(4x^2-x^2-3x^2)+(-3xy+2xy+xy)+(y^2-3y^2+2y^2)+7\\ &=0+0+0+7=7. \end{aligned}$$
 Vậy $E=7$ với mọi $x$, $y$, nên giá trị của $E$ không phụ thuộc vào $x$ và $y$.
-
-**Đáp số.** $E=7$.
 :::
 
 :::exercise Vận dụng cao
@@ -451,10 +442,10 @@ Vế trái bằng $2xy+2y^2=2y(x+y)=14y$. Vậy $y=3,x=4$. Kiểm tra: $x+y=7$ v
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Đơn thức](lesson:monomials)
 - [Đa thức. Phép cộng và phép trừ đa thức](lesson:polynomials-several-variables)
 - [Phép nhân đa thức. Phép chia đa thức cho đơn thức](lesson:g8-multiplying-polynomials)
 
-Làm [bài kiểm tra ôn chương](review:g8-polynomials), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-polynomials). Bạn cũng có thể chọn mức luyện tập bên dưới.

@@ -3,14 +3,12 @@ title: "Phân số"
 slug: phan-so-lop-6
 grade: 6
 chapter: g6-fractions
-description: "Ôn Toán lớp 6 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Cùng một phân số nhưng áp dụng vào những lượng khác nhau sẽ cho kết quả khác nhau. Bạn hãy tìm cách khôi phục lượng ban đầu."
+description: "Toán lớp 6 • Phân số. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Cùng một phân số nhưng áp dụng vào những lượng khác nhau sẽ cho kết quả khác nhau. Bạn hãy tìm cách khôi phục lượng ban đầu.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Nhà An và nhà Bình cách trường như nhau. An đi hết $\dfrac25$ giờ, Bình đi hết $\dfrac5{12}$ giờ. Ai đến trường nhanh hơn nếu cả hai cùng xuất phát một lúc?
 
 ## Kiến thức cần nhớ
 
@@ -80,7 +78,7 @@ d) $\dfrac{121}{-33}$.
 
 **Kiến thức:** chia cả tử và mẫu cho ƯCLN của phần số tự nhiên của chúng; nên đưa về mẫu dương trước.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết phân số với mẫu dương.
 2. Tìm ƯCLN rồi chia cả tử và mẫu.
 
@@ -95,8 +93,6 @@ c) Ta có $\dfrac{-60}{-84}=\dfrac{60}{84}$. Vì ƯCLN$(60, 84)=12$ nên $\dfrac
 d) Ta có $\dfrac{121}{-33}=\dfrac{-121}{33}$. Vì ƯCLN$(121, 33)=11$ nên $\dfrac{-121}{33}=\dfrac{-121:11}{33:11}=\dfrac{-11}{3}$.
 
 Vậy kết quả lần lượt là $\dfrac{-2}{3}$; $\dfrac{-5}{7}$; $\dfrac{5}{7}$; $\dfrac{-11}{3}$.
-
-**Đáp số.** a) $\dfrac{-2}{3}$; b) $\dfrac{-5}{7}$; c) $\dfrac{5}{7}$; d) $\dfrac{-11}{3}$.
 :::
 
 ### Dạng 2. So sánh phân số. Hỗn số dương
@@ -108,7 +104,7 @@ b) Viết các hỗn số $4\dfrac{2}{9}$ và $1\dfrac{7}{10}$ dưới dạng ph
 
 **Kiến thức:** chia tử cho mẫu để được phần nguyên và số dư; ngược lại, lấy phần nguyên nhân mẫu rồi cộng tử.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Câu a): thực hiện phép chia có dư.
 2. Câu b): tính tử mới, giữ nguyên mẫu.
 
@@ -123,8 +119,6 @@ b) Ta có $4\dfrac{2}{9}=\dfrac{4\cdot9+2}{9}=\dfrac{38}{9}$.
 Ta có $1\dfrac{7}{10}=\dfrac{1\cdot10+7}{10}=\dfrac{17}{10}$.
 
 Vậy a) $3\dfrac56$ và $5\dfrac18$; b) $\dfrac{38}{9}$ và $\dfrac{17}{10}$.
-
-**Đáp số.** a) $3\dfrac56$; $5\dfrac18$. b) $\dfrac{38}{9}$; $\dfrac{17}{10}$.
 :::
 
 ### Dạng 3. Phép cộng và phép trừ phân số
@@ -140,7 +134,7 @@ c) $\dfrac{1}{2}-\left(\dfrac{-2}{3}\right)$.
 
 **Kiến thức:** $\dfrac{a}{b}-\dfrac{c}{d}=\dfrac{a}{b}+\left(-\dfrac{c}{d}\right)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đổi phép trừ thành phép cộng với số đối.
 2. Quy đồng mẫu rồi cộng.
 
@@ -156,8 +150,6 @@ c) Số đối của $\dfrac{-2}{3}$ là $\dfrac23$, nên
 $$\dfrac{1}{2}-\left(\dfrac{-2}{3}\right)=\dfrac{1}{2}+\dfrac{2}{3}=\dfrac{3}{6}+\dfrac{4}{6}=\dfrac{7}{6}.$$
 
 Vậy kết quả lần lượt là $\dfrac{-1}{12}$; $\dfrac{-7}{18}$; $\dfrac{7}{6}$.
-
-**Đáp số.** a) $\dfrac{-1}{12}$; b) $\dfrac{-7}{18}$; c) $\dfrac{7}{6}$.
 :::
 
 ### Dạng 4. Phép nhân và phép chia phân số
@@ -171,7 +163,7 @@ b) $\dfrac{2}{3}:x=\dfrac{-4}{9}$.
 
 **Kiến thức:** thừa số chưa biết bằng tích chia cho thừa số đã biết; số chia bằng số bị chia chia cho thương.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết phép tính tìm $x$.
 2. Đổi phép chia thành phép nhân với số nghịch đảo.
 
@@ -186,29 +178,53 @@ $$x=\dfrac{2}{3}:\dfrac{-4}{9}=\dfrac{2}{3}\cdot\dfrac{-9}{4}=\dfrac{1\cdot(-3)}
 Thử lại: $\dfrac{-6}{5}\cdot\dfrac34=\dfrac{-18}{20}=\dfrac{-9}{10}$; $\dfrac23:\dfrac{-3}{2}=\dfrac23\cdot\dfrac{-2}{3}=\dfrac{-4}{9}$. Cả hai đều đúng.
 
 Vậy a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
-
-**Đáp số.** a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 :::
 
 ## Những lỗi dễ mắc
 
 :::warning
-**Coi $\dfrac{a}{0}$ là phân số.** **Dòng sai** "$\dfrac{3}{0}$ là phân số có tử $3$, mẫu $0$." **Vì sao?** Không có phép chia cho $0$. **Sửa lại** Mẫu của phân số phải khác $0$; còn tử thì được phép bằng $0$, ví dụ $\dfrac{0}{3}=0$.
+**Coi $\dfrac{a}{0}$ là phân số.**
+
+**Dễ nhầm.** "$\dfrac{3}{0}$ là phân số có tử $3$, mẫu $0$."
+
+**Vì sao?** Không có phép chia cho $0$.
+
+**Sửa lại.** Mẫu của phân số phải khác $0$; còn tử thì được phép bằng $0$, ví dụ $\dfrac{0}{3}=0$.
 :::
 
 :::warning
-**So sánh riêng tử, riêng mẫu khi khác mẫu.** **Dòng sai** $\dfrac{7}{10}>\dfrac{3}{4}$ "vì $7>3$ và $10>4$". **Vì sao?** Mẫu khác nhau thì các phần to nhỏ khác nhau, không so tử trực tiếp được. **Sửa lại** Quy đồng thành $\dfrac{14}{20}<\dfrac{15}{20}$, nên $\dfrac{7}{10}<\dfrac{3}{4}$.
+**So sánh riêng tử, riêng mẫu khi khác mẫu.**
+
+**Dễ nhầm.** $\dfrac{7}{10}>\dfrac{3}{4}$ "vì $7>3$ và $10>4$".
+
+**Vì sao?** Mẫu khác nhau thì các phần to nhỏ khác nhau, không so tử trực tiếp được.
+
+**Sửa lại.** Quy đồng thành $\dfrac{14}{20}<\dfrac{15}{20}$, nên $\dfrac{7}{10}<\dfrac{3}{4}$.
 :::
 
 :::warning
-**Cộng tử với tử, mẫu với mẫu.** **Dòng sai** $\dfrac13+\dfrac14=\dfrac27$. **Vì sao?** Kết quả còn nhỏ hơn $\dfrac13$ dù vừa rót thêm nước. Một phần ba lít và một phần tư lít có kích thước khác nhau. **Sửa lại** $\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
+**Cộng tử với tử, mẫu với mẫu.**
+
+**Dễ nhầm.** $\dfrac13+\dfrac14=\dfrac27$.
+
+**Vì sao?** Kết quả còn nhỏ hơn $\dfrac13$ dù vừa rót thêm nước. Một phần ba lít và một phần tư lít có kích thước khác nhau.
+
+**Sửa lại.** $\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
 :::
 
 :::warning
-**Quy đồng mẫu khi nhân.** **Dòng sai** $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$. **Vì sao?** Quy đồng chỉ cần cho phép cộng và trừ; khi nhân, ta nhân tử với tử, mẫu với mẫu. **Sửa lại** $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
+**Quy đồng mẫu khi nhân.**
+
+**Dễ nhầm.** $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$.
+
+**Vì sao?** Quy đồng chỉ cần cho phép cộng và trừ; khi nhân, ta nhân tử với tử, mẫu với mẫu.
+
+**Sửa lại.** $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Trước khi quy đồng, thử đoán mỗi phân số nằm ở phía nào của $\dfrac12$. Đôi khi chỉ một mốc so sánh đã đủ.
 
 ### Nhận biết
 
@@ -224,7 +240,7 @@ c) $\dfrac{3}{4}$ của $\dfrac{2}{9}$.
 ::hint
 **Kiến thức:** $\dfrac{m}{n}$ của $b$ là $b\cdot\dfrac{m}{n}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết phép nhân.
 2. Rút gọn rồi tính.
 
@@ -237,8 +253,6 @@ c) $\dfrac{3}{4}$ của $\dfrac{2}{9}$ là
 $$\dfrac{2}{9}\cdot\dfrac{3}{4}=\dfrac{2\cdot3}{9\cdot4}=\dfrac{1\cdot1}{3\cdot2}=\dfrac{1}{6}.$$
 
 Vậy kết quả lần lượt là $18$; $40$; $\dfrac16$.
-
-**Đáp số.** a) $18$; b) $40$; c) $\dfrac16$.
 :::
 
 :::exercise Nhận biết
@@ -253,7 +267,7 @@ c) $(-11):(-3)$.
 ::hint
 **Kiến thức:** $a:b=\dfrac{a}{b}$ với $a$, $b$ nguyên, $b\ne0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Số bị chia là tử, số chia là mẫu.
 2. Giữ nguyên dấu của từng số.
 
@@ -265,8 +279,6 @@ b) Ta có $(-4):7=\dfrac{-4}{7}$, tử là $-4$, mẫu là $7$.
 c) Ta có $(-11):(-3)=\dfrac{-11}{-3}$, tử là $-11$, mẫu là $-3$.
 
 Vậy các phân số lần lượt là $\dfrac{5}{-9}$; $\dfrac{-4}{7}$; $\dfrac{-11}{-3}$.
-
-**Đáp số.** a) $\dfrac{5}{-9}$; b) $\dfrac{-4}{7}$; c) $\dfrac{-11}{-3}$.
 :::
 
 ### Thông hiểu
@@ -283,7 +295,7 @@ c) $\dfrac{5}{-9}+\dfrac{2}{9}$.
 ::hint
 **Kiến thức:** $\dfrac{a}{m}+\dfrac{b}{m}=\dfrac{a+b}{m}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đưa về mẫu dương nếu cần.
 2. Cộng hai tử, giữ nguyên mẫu, rút gọn.
 
@@ -296,8 +308,6 @@ c) Ta có $\dfrac{5}{-9}=\dfrac{-5}{9}$, nên
 $$\dfrac{-5}{9}+\dfrac{2}{9}=\dfrac{-5+2}{9}=\dfrac{-3}{9}=\dfrac{-1}{3}.$$
 
 Vậy kết quả lần lượt là $\dfrac{-5}{11}$; $\dfrac{-11}{15}$; $\dfrac{-1}{3}$.
-
-**Đáp số.** a) $\dfrac{-5}{11}$; b) $\dfrac{-11}{15}$; c) $\dfrac{-1}{3}$.
 :::
 
 :::exercise Thông hiểu
@@ -312,7 +322,7 @@ c) $\dfrac{-3}{8}\cdot16$.
 ::hint
 **Kiến thức:** $\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}$; cùng dấu thì tích dương, khác dấu thì tích âm.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Xác định dấu của tích.
 2. Rút gọn chéo rồi nhân.
 
@@ -327,8 +337,6 @@ c) Ta có
 $$\dfrac{-3}{8}\cdot16=\dfrac{(-3)\cdot16}{8}=(-3)\cdot2=-6.$$
 
 Vậy kết quả lần lượt là $\dfrac{-4}{5}$; $\dfrac{3}{4}$; $-6$.
-
-**Đáp số.** a) $\dfrac{-4}{5}$; b) $\dfrac{3}{4}$; c) $-6$.
 :::
 
 :::exercise Thông hiểu
@@ -343,7 +351,7 @@ c) $\dfrac{1}{4}$; $\dfrac{-2}{3}$ và $\dfrac{5}{8}$.
 ::hint
 **Kiến thức:** mẫu chung là BCNN của các mẫu; thừa số phụ bằng mẫu chung chia cho từng mẫu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm BCNN của các mẫu.
 2. Nhân cả tử và mẫu của mỗi phân số với thừa số phụ tương ứng.
 
@@ -358,8 +366,6 @@ c) Ta có $\text{BCNN}(4, 3, 8)=24$. Thừa số phụ lần lượt là $6$; $8
 $$\dfrac{1}{4}=\dfrac{6}{24},\qquad \dfrac{-2}{3}=\dfrac{-16}{24},\qquad \dfrac{5}{8}=\dfrac{15}{24}.$$
 
 Vậy a) $\dfrac{14}{35}$ và $\dfrac{-15}{35}$; b) $\dfrac{-15}{18}$ và $\dfrac{14}{18}$; c) $\dfrac{6}{24}$; $\dfrac{-16}{24}$ và $\dfrac{15}{24}$.
-
-**Đáp số.** a) $\dfrac{14}{35}$; $\dfrac{-15}{35}$. b) $\dfrac{-15}{18}$; $\dfrac{14}{18}$. c) $\dfrac{6}{24}$; $\dfrac{-16}{24}$; $\dfrac{15}{24}$.
 :::
 
 ### Vận dụng
@@ -370,7 +376,7 @@ Một mảnh vườn có diện tích $360\ \text{m}^2$. Người ta dùng $\dfr
 ::hint
 **Kiến thức:** diện tích cả vườn đã biết, tìm phân số của nó bằng phép nhân.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính diện tích trồng rau và trồng hoa.
 2. Lấy diện tích cả vườn trừ đi hai phần trên.
 
@@ -385,8 +391,6 @@ Diện tích làm lối đi là
 $$360-150-120=90\ (\text{m}^2).$$
 
 Vậy diện tích trồng rau, trồng hoa và làm lối đi lần lượt là $150\ \text{m}^2$; $120\ \text{m}^2$; $90\ \text{m}^2$.
-
-**Đáp số.** Rau $150\ \text{m}^2$; hoa $120\ \text{m}^2$; lối đi $90\ \text{m}^2$.
 :::
 
 :::exercise Vận dụng
@@ -395,7 +399,7 @@ Tìm các số nguyên $x$, $y$, biết $\dfrac{-2}{3}=\dfrac{x}{12}=\dfrac{10}{
 ::hint
 **Kiến thức:** tính chất cơ bản của phân số: nhân cả tử và mẫu với cùng một số nguyên khác $0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Từ mẫu $3$ sang mẫu $12$: đã nhân với mấy?
 2. Từ tử $-2$ sang tử $10$: đã nhân với mấy?
 
@@ -409,8 +413,6 @@ $$\dfrac{-2}{3}=\dfrac{(-2)\cdot(-5)}{3\cdot(-5)}=\dfrac{10}{-15}.$$
 Suy ra $y=-15$.
 
 Vậy $x=-8$ và $y=-15$.
-
-**Đáp số.** $x=-8$; $y=-15$.
 :::
 
 :::exercise Vận dụng
@@ -419,11 +421,14 @@ Nhà An và nhà Bình cùng cách trường một quãng đường như nhau. S
 ::hint
 **Kiến thức:** cùng quãng đường, ai đi hết ít thời gian hơn thì đi nhanh hơn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Quy đồng mẫu $\dfrac25$ và $\dfrac{5}{12}$.
 2. So sánh hai thời gian.
 
 ::solution
+
+Vì hai bạn đi quãng đường dài như nhau, ta chỉ cần so sánh thời gian. Đổi cả hai khoảng thời gian sang phút cũng là một cách quy đồng.
+
 Ta có $\text{BCNN}(5, 12)=60$. Quy đồng mẫu:
 $$\dfrac{2}{5}=\dfrac{2\cdot12}{5\cdot12}=\dfrac{24}{60},\qquad \dfrac{5}{12}=\dfrac{5\cdot5}{12\cdot5}=\dfrac{25}{60}.$$
 
@@ -444,7 +449,7 @@ Một cửa hàng bán hết một lô gạo trong ba ngày. Ngày thứ nhất 
 ::hint
 **Kiến thức:** quy đồng ba phân số về cùng một mẫu rồi so sánh tử.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm BCNN của $10$; $4$; $20$.
 2. Quy đồng và xếp thứ tự.
 
@@ -472,7 +477,7 @@ Sau hai lần còn $\frac23\cdot\frac34=\frac12$ lượng ban đầu. Vậy có 
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Mở rộng phân số. Phân số bằng nhau](lesson:g6-equivalent-fractions)
 - [So sánh phân số. Hỗn số dương](lesson:comparing-fractions-mixed-numbers)
@@ -480,4 +485,4 @@ Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài 
 - [Phép nhân và phép chia phân số](lesson:g6-multiply-divide-fractions)
 - [Hai bài toán về phân số](lesson:two-fraction-problems)
 
-Làm [bài kiểm tra ôn chương](review:g6-fractions), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-fractions). Bạn cũng có thể chọn mức luyện tập bên dưới.

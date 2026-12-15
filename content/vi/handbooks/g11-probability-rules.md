@@ -3,14 +3,12 @@ title: "Quy tắc tính xác suất"
 slug: quy-tac-tinh-xac-suat-lop-11
 grade: 11
 chapter: probability-rules
-description: "Ôn Toán lớp 11 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Khi rút hai viên bi, biến cố “đúng một viên đỏ” xảy ra theo mấy thứ tự? Viết riêng từng thứ tự để biết lúc nào cần cộng, lúc nào cần nhân xác suất."
+description: "Toán lớp 11 • Quy tắc tính xác suất. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Khi rút hai viên bi, biến cố “đúng một viên đỏ” xảy ra theo mấy thứ tự? Viết riêng từng thứ tự để biết lúc nào cần cộng, lúc nào cần nhân xác suất.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Hai chuyến giao hàng độc lập có xác suất đến đúng giờ lần lượt là $92\%$ và $85\%$. Khả năng có đúng một chuyến đến muộn là bao nhiêu?
 
 ## Kiến thức cần nhớ
 
@@ -71,7 +69,7 @@ d) Biến cố $A\cup B$ chỉ xảy ra khi cả $A$ và $B$ cùng xảy ra.
 
 **Kiến thức:** các định nghĩa.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. So từng mệnh đề với định nghĩa.
 2. Phân biệt xung khắc và độc lập.
 
@@ -97,7 +95,7 @@ Tung một đồng xu cân đối ba lần. Tính xác suất có ít nhất m�
 
 **Kiến thức:** dùng biến cố đối "cả ba lần đều sấp".
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính xác suất ba lần đều sấp.
 2. Lấy $1$ trừ đi.
 
@@ -111,8 +109,6 @@ $$P(\overline A)=\frac12\cdot\frac12\cdot\frac12=\left(\frac12\right)^3=\frac18.
 Suy ra $P(A)=1-P(\overline A)=1-\dfrac18=\dfrac78$.
 
 Vậy xác suất để có ít nhất một lần ra mặt ngửa là $\dfrac78$.
-
-**Đáp số.** $\dfrac78$.
 :::
 
 ### Dạng 3. Công thức nhân xác suất cho hai biến cố độc lập
@@ -122,7 +118,7 @@ Một cầu thủ thực hiện hai cú sút độc lập. Xác suất ghi bàn 
 
 **Kiến thức:** “đúng một” gồm hai trường hợp xung khắc: ghi bàn rồi không ghi, hoặc không ghi rồi ghi bàn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính xác suất từng trường hợp bằng công thức nhân.
 2. Cộng hai kết quả.
 
@@ -139,8 +135,6 @@ Cầu thủ ghi đúng một bàn trong hai trường hợp xung khắc nhau:
 $$P(\text{đúng một bàn})=0{,}3+0{,}15=0{,}45.$$
 
 Vậy xác suất cầu thủ ghi đúng một bàn là $0{,}45$.
-
-**Đáp số.** $0{,}45$.
 :::
 
 ### Dạng 4. Rút một lá bài
@@ -178,6 +172,8 @@ Hai lỗi đầu là chỗ nhiều bạn hay vấp nhất. Trước khi nhân, b
 
 ## Tự luyện theo bốn mức
 
+**Tự kiểm tra.** Thử vẽ hai biến cố bằng hai miền trên giấy. Khi cộng xác suất, phần nào có thể bị đếm hai lần?
+
 ### Nhận biết
 
 :::exercise Nhận biết
@@ -186,7 +182,7 @@ Gieo một con xúc xắc cân đối. Tính xác suất số chấm là số ch
 ::hint
 **Kiến thức:** $P(A\cup B)=P(A)+P(B)-P(AB)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê $A=\{2,4,6\}$ và $B=\{3,6\}$.
 2. Tìm giao rồi áp dụng công thức.
 
@@ -199,8 +195,6 @@ Ta có $A=\{2; 4; 6\}$ nên $P(A)=\dfrac36$; $B=\{3; 6\}$ nên $P(B)=\dfrac26$. 
 $$P(A\cup B)=\frac36+\frac26-\frac16=\frac46=\frac23.$$
 
 Vậy xác suất để số chấm là số chẵn hoặc chia hết cho $3$ bằng $\dfrac23$.
-
-**Đáp số.** $\dfrac23$.
 :::
 
 :::exercise Nhận biết
@@ -209,7 +203,7 @@ Gieo một con xúc xắc cân đối. Gọi $A$: "số chấm chia hết cho $3
 ::hint
 **Kiến thức:** liệt kê tập kết quả thuận lợi; hợp và giao.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê $A$ và $B$.
 2. Tìm hợp, giao rồi chia cho $6$.
 
@@ -226,8 +220,6 @@ Do đó $n(A\cup B)=4$ và $n(A\cap B)=1$, suy ra
 $$P(A\cup B)=\frac46=\frac23,\qquad P(A\cap B)=\frac16.$$
 
 Vậy $P(A\cup B)=\dfrac23$ và $P(A\cap B)=\dfrac16$.
-
-**Đáp số.** $\dfrac23$ và $\dfrac16$.
 :::
 
 ### Thông hiểu
@@ -238,7 +230,7 @@ Gieo một con xúc xắc cân đối và tung một đồng xu cân đối. Tí
 ::hint
 **Kiến thức:** kết quả của xúc xắc và đồng xu độc lập, nên xác suất của giao bằng tích hai xác suất.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính xác suất số chấm là $3$ hoặc $6$.
 2. Nhân với xác suất xuất hiện mặt sấp.
 
@@ -253,8 +245,6 @@ Xúc xắc có $6$ mặt đồng khả năng; các số chấm là bội của $
 $$P(A\cap B)=P(A)\cdot P(B)=\frac13\cdot\frac12=\frac16.$$
 
 Vậy xác suất để số chấm là bội của $3$ và đồng xu xuất hiện mặt sấp bằng $\dfrac16$.
-
-**Đáp số.** $\dfrac16$.
 :::
 
 :::exercise Thông hiểu
@@ -263,7 +253,7 @@ Tung một đồng xu cân đối ba lần. Gọi $A$: "có ít nhất hai mặt
 ::hint
 **Kiến thức:** có $8$ kết quả đồng khả năng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê các kết quả thuận lợi cho $A$ và $B$ (N: ngửa, S: sấp).
 2. Tìm hợp và giao.
 
@@ -282,8 +272,6 @@ Do đó
 $$P(A\cup B)=\frac78,\qquad P(A\cap B)=\frac18.$$
 
 Vậy $P(A\cup B)=\dfrac78$ và $P(A\cap B)=\dfrac18$.
-
-**Đáp số.** $\dfrac78$ và $\dfrac18$.
 :::
 
 :::exercise Thông hiểu
@@ -292,7 +280,7 @@ Cho $P(A)=0{,}5$, $P(B)=0{,}4$ và $P(AB)=0{,}2$. Tính $P(A\cup B)$ và xác su
 ::hint
 **Kiến thức:** công thức cộng; biến cố đối của hợp.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $P(A\cup B)$.
 2. Lấy $1$ trừ đi kết quả.
 
@@ -304,8 +292,6 @@ Biến cố "không có biến cố nào trong hai biến cố $A$, $B$ xảy ra
 $$P\left(\overline{A\cup B}\right)=1-P(A\cup B)=1-0{,}7=0{,}3.$$
 
 Vậy $P(A\cup B)=0{,}7$ và xác suất không có biến cố nào trong hai biến cố xảy ra là $0{,}3$.
-
-**Đáp số.** $0{,}7$ và $0{,}3$.
 :::
 
 ### Vận dụng
@@ -324,7 +310,7 @@ d) $A$ và $B$ là hai biến cố xung khắc.
 ::hint
 **Kiến thức:** dùng công thức nhân cho giao và công thức cộng $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $P(A\cap B)$ và $P(\overline A\cap B)$.
 2. Dùng công thức cộng cho hợp.
 3. So sánh $P(A\cap B)$ với $0$ để xét xung khắc.
@@ -351,12 +337,15 @@ Hai chuyến giao hàng độc lập có xác suất đến đúng giờ lần l
 ::hint
 **Kiến thức:** “đúng một chuyến muộn” gồm: chuyến đầu đúng giờ, chuyến sau muộn; hoặc chuyến đầu muộn, chuyến sau đúng giờ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính xác suất đến muộn của từng chuyến.
 2. Tính và cộng xác suất hai trường hợp xung khắc.
 3. Đổi sang phần trăm và làm tròn.
 
 ::solution
+
+Cụm từ “đúng một” loại cả trường hợp hai chuyến cùng muộn. Ta xét riêng chuyến nào muộn và chuyến nào đúng giờ.
+
 Gọi $A$ là biến cố "chuyến thứ nhất đến muộn" và $B$ là biến cố "chuyến thứ hai đến muộn". Hai chuyến độc lập, với xác suất đến đúng giờ lần lượt là $0{,}92$ và $0{,}85$. Suy ra $P(A)=1-0{,}92=0{,}08$ và $P(B)=1-0{,}85=0{,}15$.
 
 Có đúng một chuyến đến muộn trong hai trường hợp xung khắc:
@@ -370,8 +359,6 @@ $$P=0{,}138+0{,}068=0{,}206.$$
 Đổi sang phần trăm: $0{,}206=20{,}6\%$ (đã ở hàng phần mười).
 
 Vậy xác suất có đúng một chuyến đến muộn là $20{,}6\%$.
-
-**Đáp số.** $20{,}6\%$.
 :::
 
 :::exercise Vận dụng
@@ -380,7 +367,7 @@ Vậy xác suất có đúng một chuyến đến muộn là $20{,}6\%$.
 ::hint
 **Kiến thức:** có hoàn lại thì hai lần rút độc lập.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính xác suất rút lá cơ ở một lần.
 2. Nhân hai xác suất.
 
@@ -394,8 +381,6 @@ Cả hai lần đều rút được lá cơ là biến cố $A_1A_2$, nên
 $$P(A_1A_2)=P(A_1)\,P(A_2)=\frac14\cdot\frac14=\frac1{16}.$$
 
 Vậy xác suất cả hai lần đều rút được lá cơ là $\dfrac1{16}$.
-
-**Đáp số.** $\dfrac1{16}$.
 :::
 
 ### Vận dụng cao
@@ -406,7 +391,7 @@ Chứng minh rằng nếu $A$ và $B$ độc lập thì $A$ và $\overline B$ c�
 ::hint
 **Kiến thức:** $A=AB\cup A\overline B$ và hai biến cố này xung khắc, nên $P(A)=P(AB)+P(A\overline B)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Biểu diễn $P(A\overline B)$ theo $P(A)$ và $P(AB)$.
 2. Thay $P(AB)=P(A)P(B)$.
 
@@ -420,8 +405,6 @@ Thay $P(AB)=P(A)\,P(B)$ vào, ta được
 $$\begin{aligned}P(A\overline B)&=P(A)-P(A)\,P(B)\\&=P(A)\,\bigl(1-P(B)\bigr)\\&=P(A)\,P(\overline B).\end{aligned}$$
 
 Vậy nếu $A$ và $B$ độc lập thì $A$ và $\overline B$ cũng độc lập.
-
-**Đáp số.** Đã chứng minh.
 :::
 
 :::exercise Vận dụng cao
@@ -436,10 +419,10 @@ $P=\frac49\cdot\frac58+\frac59\cdot\frac48=\frac59$. Hai trường hợp rời n
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Biến cố hợp, biến cố giao, biến cố độc lập](lesson:union-intersection-events)
 - [Công thức cộng xác suất](lesson:addition-rule)
 - [Công thức nhân xác suất cho hai biến cố độc lập](lesson:multiplication-rule)
 
-Làm [bài kiểm tra ôn chương](review:probability-rules), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:probability-rules). Bạn cũng có thể chọn mức luyện tập bên dưới.

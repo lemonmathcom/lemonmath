@@ -3,14 +3,12 @@ title: "Hình chóp tam giác đều và hình chóp tứ giác đều"
 slug: hinh-chop-tam-giac-deu-va-hinh-chop-tu-giac-deu-lop-8
 grade: 8
 chapter: g8-pyramids
-description: "Ôn Toán lớp 8 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một hình chóp có những độ dài ẩn bên trong. Bạn hãy phân biệt chiều cao mặt bên và chiều cao khối chóp."
+description: "Toán lớp 8 • Hình chóp tam giác đều và hình chóp tứ giác đều. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một hình chóp có những độ dài ẩn bên trong. Bạn hãy phân biệt chiều cao mặt bên và chiều cao khối chóp.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Một chiếc phễu có miệng vuông cạnh $30$ cm, sâu $40$ cm và thu về một đỉnh. Nếu bịt kín đầu phễu, bạn có thể rót vào đó bao nhiêu lít nước?
 
 ## Kiến thức cần nhớ
 
@@ -86,7 +84,7 @@ Cho hình chóp tam giác đều có cạnh đáy $8$ cm và trung đoạn $3$ c
 
 **Kiến thức:** $S_{xq}=p\cdot d$ với $p$ là nửa chu vi đáy.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính nửa chu vi đáy.
 2. Nhân với trung đoạn.
 
@@ -105,29 +103,53 @@ $$S_{xq}=12\cdot3=36\ \text{(cm}^2\text{)}.$$
 Kiểm tra: mỗi mặt bên là tam giác cân có đáy $8$ cm và đường cao ứng với đáy là trung đoạn $3$ cm nên có diện tích $\dfrac12\cdot8\cdot3=12$ cm²; ba mặt bên có diện tích $3\cdot12=36$ cm².
 
 Vậy diện tích xung quanh của hình chóp là $36$ cm².
-
-**Đáp số.** $36$ cm².
 :::
 
 ## Những lỗi dễ mắc
 
 :::warning
-**Dùng chiều cao thay cho trung đoạn.** **Dòng sai** với chiếc lều ($a=4$, $h=1{,}5$), tính $S_{xq}=8\cdot1{,}5=12$ m². **Vì sao?** Công thức dùng đường cao của mặt bên $SM$, không phải đường cao $SO$ của hình chóp. **Sửa lại** $d=2{,}5$ nên $S_{xq}=8\cdot2{,}5=20$ m².
+**Dùng chiều cao thay cho trung đoạn.**
+
+**Dễ nhầm.** Với chiếc lều ($a=4$, $h=1{,}5$), tính $S_{xq}=8\cdot1{,}5=12$ m².
+
+**Vì sao?** Công thức dùng đường cao của mặt bên $SM$, không phải đường cao $SO$ của hình chóp.
+
+**Sửa lại.** $d=2{,}5$ nên $S_{xq}=8\cdot2{,}5=20$ m².
 :::
 
 :::warning
-**Quên hệ số $\dfrac13$ khi tính thể tích.** **Dòng sai** $V=4^2\cdot1{,}5=24$ m³. **Vì sao?** Đó là thể tích hình hộp cùng đáy, cùng chiều cao. **Sửa lại** $V=\dfrac13\cdot24=8$ m³.
+**Quên hệ số $\dfrac13$ khi tính thể tích.**
+
+**Dễ nhầm.** $V=4^2\cdot1{,}5=24$ m³.
+
+**Vì sao?** Đó là thể tích hình hộp cùng đáy, cùng chiều cao.
+
+**Sửa lại.** $V=\dfrac13\cdot24=8$ m³.
 :::
 
 :::warning
-**Cho rằng mặt bên là tam giác đều.** **Dòng sai** hình chóp tam giác đều có ba mặt bên là ba tam giác đều. **Vì sao?** Mặt bên chỉ là tam giác cân; ở ví dụ đầu, cạnh bên $\sqrt{13}\approx3{,}6$ cm khác cạnh đáy $6$ cm. **Sửa lại** Mặt bên là các tam giác cân bằng nhau.
+**Cho rằng mặt bên là tam giác đều.**
+
+**Dễ nhầm.** Hình chóp tam giác đều có ba mặt bên là ba tam giác đều.
+
+**Vì sao?** Mặt bên chỉ là tam giác cân; ở ví dụ đầu, cạnh bên $\sqrt{13}\approx3{,}6$ cm khác cạnh đáy $6$ cm.
+
+**Sửa lại.** Mặt bên là các tam giác cân bằng nhau.
 :::
 
 :::warning
-**Nhầm khoảng cách $OM$.** **Dòng sai** ở hình chóp tam giác đều cạnh đáy $a$, lấy $OM=\dfrac a2$. **Vì sao?** $\dfrac a2$ là $BM$; $O$ là trọng tâm nên $OM=\dfrac13AM=\dfrac{a\sqrt3}6$. **Sửa lại** Chỉ ở hình vuông mới có $OM=\dfrac a2$.
+**Nhầm khoảng cách $OM$.**
+
+**Dễ nhầm.** ở hình chóp tam giác đều cạnh đáy $a$, lấy $OM=\dfrac a2$.
+
+**Vì sao?** $\dfrac a2$ là $BM$; $O$ là trọng tâm nên $OM=\dfrac13AM=\dfrac{a\sqrt3}6$.
+
+**Sửa lại.** Chỉ ở hình vuông mới có $OM=\dfrac a2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Hãy vẽ riêng một mặt bên và một thiết diện qua đỉnh, tâm đáy, trung điểm cạnh đáy. Bạn cần chiều cao nào để tính diện tích, chiều cao nào để tính thể tích?
 
 ### Nhận biết
 
@@ -145,7 +167,7 @@ d) Tứ diện đều là một hình chóp tam giác đều.
 ::hint
 **Kiến thức:** định nghĩa hình chóp đều và tứ diện đều.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhớ các mặt bên của hình chóp đều là tam giác gì.
 2. Với d), kiểm tra đáy và chân đường cao của tứ diện đều.
 
@@ -171,7 +193,7 @@ Cho hình chóp tứ giác đều có cạnh đáy $8$ cm và trung đoạn $5$ 
 ::hint
 **Kiến thức:** $S_{xq}=p\cdot d$; $d^2=h^2+\left(\dfrac a2\right)^2$; $V=\dfrac13a^2h$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $S_{xq}$ và $S_{tp}$.
 2. Tìm $h$ từ tam giác vuông $SOM$ với $OM=4$, rồi tính $V$.
 
@@ -191,8 +213,6 @@ Thể tích. Thể tích hình chóp bằng $\dfrac13$ tích của diện tích 
 $$V=\frac13\cdot64\cdot3=64\ \text{(cm}^3\text{)}.$$
 
 Vậy $S_{xq}=80$ cm²; $S_{tp}=144$ cm²; chiều cao $h=3$ cm; thể tích $V=64$ cm³.
-
-**Đáp số.** $S_{xq}=80$ cm²; $S_{tp}=144$ cm²; $h=3$ cm; $V=64$ cm³.
 :::
 
 ### Thông hiểu
@@ -211,7 +231,7 @@ Cho hình chóp tam giác đều $S.ABC$ có cạnh đáy $6$ cm và chiều cao
 ::hint
 **Kiến thức:** $SA^2=h^2+OA^2$ với $OA=\dfrac{a\sqrt3}3$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $OA$.
 2. Xét tam giác $SOA$ vuông tại $O$.
 
@@ -227,8 +247,6 @@ $$SA^2=SO^2+OA^2=1^2+\left(2\sqrt3\right)^2=1+12=13.$$
 Suy ra $SA=\sqrt{13}\approx3{,}6$ (cm), làm tròn đến hàng phần mười.
 
 Vậy cạnh bên $SA\approx3{,}6$ cm.
-
-**Đáp số.** $SA\approx3{,}6$ cm.
 :::
 
 :::exercise Thông hiểu
@@ -237,7 +255,7 @@ Nhớ lại định lí Pythagore. Cho hình chóp tứ giác đều có cạnh 
 ::hint
 **Kiến thức:** $d^2=h^2+OM^2$ với $OM=\dfrac a2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $d$ bằng tam giác vuông $SOM$.
 2. Dùng các công thức của $S_{xq}$ và $V$.
 
@@ -254,8 +272,6 @@ Thể tích. Diện tích đáy là $10^2=100$ cm², nên
 $$V=\frac13\cdot10^2\cdot12=400\ \text{(cm}^3\text{)}.$$
 
 Vậy trung đoạn $d=13$ cm, diện tích xung quanh $S_{xq}=260$ cm² và thể tích $V=400$ cm³.
-
-**Đáp số.** $d=13$ cm; $S_{xq}=260$ cm²; $V=400$ cm³.
 :::
 
 ### Vận dụng
@@ -266,7 +282,7 @@ Một khối thuỷ tinh có dạng hình chóp tam giác đều với cạnh đ
 ::hint
 **Kiến thức:** tìm trung đoạn từ $d^2=h^2+OM^2$ với $OM=\dfrac{a\sqrt3}6$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $OM$ rồi $d$.
 2. Tính $S_{xq}$ và $V$.
 
@@ -296,7 +312,7 @@ Mái của một ngôi đình có dạng hình chóp tứ giác đều với c�
 ::hint
 **Kiến thức:** diện tích mái là diện tích xung quanh; tìm trung đoạn trước.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $d$ từ tam giác $SOM$ với $OM=3$.
 2. Tính $S_{xq}$ rồi nhân với giá tiền.
 
@@ -313,8 +329,6 @@ Gọi $T$ (đồng) là chi phí lợp ngói. Mỗi mét vuông lợp ngói hế
 $$T=60\cdot180\,000=10\,800\,000\ \text{(đồng)}.$$
 
 Vậy chi phí lợp ngói cho bốn mặt của mái là $10\,800\,000$ đồng.
-
-**Đáp số.** $10\,800\,000$ đồng.
 :::
 
 :::exercise Vận dụng
@@ -323,11 +337,14 @@ Một cái phễu có dạng hình chóp tứ giác đều đặt đỉnh xuốn
 ::hint
 **Kiến thức:** $V=\dfrac13S_{\text{đáy}}\cdot h$; đổi cm³ ra lít.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính diện tích miệng phễu.
 2. Tính $V$ rồi đổi đơn vị.
 
 ::solution
+
+Hãy hình dung lật ngược chiếc phễu. Miệng vuông trở thành mặt đáy, còn chiều sâu chính là chiều cao của hình chóp.
+
 Phễu có dạng hình chóp tứ giác đều đặt đỉnh xuống dưới, miệng phễu là hình vuông đáy cạnh $30$ cm. Chiều sâu của phễu chính là chiều cao của hình chóp, bằng $40$ cm. Lượng nước tối đa phễu chứa được bằng thể tích $V$ (cm³) của hình chóp.
 
 Diện tích miệng phễu (diện tích đáy) là $30^2=900$ cm².
@@ -338,8 +355,6 @@ $$V=\frac13\cdot900\cdot40=12\,000\ \text{(cm}^3\text{)}.$$
 Đổi đơn vị: $1$ lít $=1000$ cm³ nên $12\,000$ cm³ $=12\,000:1000=12$ lít.
 
 Vậy phễu chứa được tối đa $12$ lít nước.
-
-**Đáp số.** $12$ lít.
 :::
 
 ### Vận dụng cao
@@ -350,7 +365,7 @@ Cho tứ diện đều $ABCD$ có cạnh bằng $6$. Tính chiều cao hạ từ
 ::hint
 **Kiến thức:** tứ diện đều là hình chóp tam giác đều có cạnh bên bằng cạnh đáy; $DO^2=DA^2-OA^2$ với $OA=\dfrac{a\sqrt3}3$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $OA$ cho đáy $ABC$ có cạnh $6$.
 2. Tính $h=DO$ rồi $V$.
 
@@ -366,8 +381,6 @@ Diện tích đáy là $\dfrac{\sqrt3}{4}\cdot6^2=9\sqrt3$. Thể tích của t�
 $$V=\frac13\cdot9\sqrt3\cdot2\sqrt6=6\sqrt{18}=18\sqrt2\approx25{,}5.$$
 
 Vậy chiều cao hạ từ $D$ là $h=2\sqrt6\approx4{,}9$ và thể tích tứ diện là $V=18\sqrt2\approx25{,}5$.
-
-**Đáp số.** $h=2\sqrt6\approx4{,}9$; $V=18\sqrt2\approx25{,}5$.
 :::
 
 :::exercise Vận dụng cao
@@ -382,7 +395,7 @@ Trung đoạn $d=240/(4\cdot12/2)=10$. Chiều cao $h=\sqrt{10^2-6^2}=8$. Vậy 
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Các ví dụ và bài luyện được biên tập từ bài học dưới đây. Bạn có thể mở lại bài để xem từng bước.
 
 - [Hình chóp tam giác đều. Hình chóp tứ giác đều](lesson:regular-triangular-pyramids)
 

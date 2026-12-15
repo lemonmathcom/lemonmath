@@ -3,14 +3,12 @@ title: "Hàm số mũ và hàm số lôgarit"
 slug: ham-so-mu-va-ham-so-logarit-lop-11
 grade: 11
 chapter: exp-log
-description: "Ôn Toán lớp 11 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Nếu một đại lượng tăng cùng một tỉ lệ phần trăm sau mỗi năm, bạn dự đoán bao lâu thì nó tăng gấp năm lần? Hàm mũ mô tả mức tăng, còn lôgarit giúp bạn tìm thời gian."
+description: "Toán lớp 11 • Hàm số mũ và hàm số lôgarit. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Nếu một đại lượng tăng cùng một tỉ lệ phần trăm sau mỗi năm, bạn dự đoán bao lâu thì nó tăng gấp năm lần? Hàm mũ mô tả mức tăng, còn lôgarit giúp bạn tìm thời gian.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Giả sử một khoản tiền tăng $5\%$ mỗi năm và phần lãi được nhập vào vốn. Phải qua ít nhất bao nhiêu năm trọn vẹn thì số tiền mới tăng gấp đôi?
 
 ## Kiến thức cần nhớ
 
@@ -76,7 +74,7 @@ c) $\dfrac{1}{a\sqrt{a}}$.
 
 **Kiến thức:** $\sqrt[n]{a}=a^{1/n}$ và các tính chất của luỹ thừa.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đổi mọi căn thành luỹ thừa số mũ hữu tỉ.
 2. Cộng hoặc trừ các số mũ.
 
@@ -94,8 +92,6 @@ c) Ta có $a\sqrt a=a\cdot a^{1/2}=a^{1+\frac12}=a^{3/2}$, do đó
 $$\frac{1}{a\sqrt a}=\frac{1}{a^{3/2}}=a^{-3/2}.$$
 
 Vậy a) $a^{5/6}$; b) $a^{5/3}$; c) $a^{-3/2}$.
-
-**Đáp số.** a) $a^{5/6}$; b) $a^{5/3}$; c) $a^{-3/2}$.
 :::
 
 ### Dạng 2. Lôgarit
@@ -109,7 +105,7 @@ b) Một dung dịch có $\mathrm{pH}=6{,}5$. Tìm $[\mathrm{H}^+]$, viết dư�
 
 **Kiến thức:** $\mathrm{pH}=-\lg[\mathrm{H}^+]$ và $[\mathrm{H}^+]=10^{-\mathrm{pH}}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tách $\lg\left(2\cdot10^{-4}\right)=\lg2-4$.
 2. b) Viết $10^{-6{,}5}=10^{0{,}5}\cdot10^{-7}$.
 
@@ -126,8 +122,6 @@ $$[\mathrm{H}^+]=10^{-6{,}5}=10^{0{,}5}\cdot10^{-7}.$$
 Dùng máy tính, $10^{0{,}5}=\sqrt{10}\approx3{,}16\approx3{,}2$ (làm tròn đến hàng phần mười), nên $[\mathrm{H}^+]\approx3{,}2\cdot10^{-7}$.
 
 Vậy a) $\mathrm{pH}\approx3{,}70$; b) $[\mathrm{H}^+]\approx3{,}2\cdot10^{-7}$ mol/lít.
-
-**Đáp số.** a) $3{,}70$; b) $3{,}2\cdot10^{-7}$ mol/lít.
 :::
 
 ### Dạng 3. Hàm số mũ và hàm số lôgarit
@@ -137,11 +131,13 @@ Giả sử một khoản tiền gửi tăng $5\%$ mỗi năm, lãi kép (số li
 
 **Kiến thức:** số tiền sau $n$ năm là $A\cdot1{,}05^n$; hàm $1{,}05^n$ đồng biến.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lập điều kiện $1{,}05^n\ge2$.
 2. Tính $n_0=\log_{1{,}05}2$ rồi lấy số nguyên đủ lớn nhất cần thiết.
 
 **Lời giải**
+
+Vì số năm cần tìm nằm ở số mũ, ta dùng lôgarit để tìm ngưỡng rồi chọn năm nguyên đầu tiên đạt ngưỡng đó.
 
 Gọi $A$ là số tiền ban đầu và $n$ là số năm nguyên ($n\in\mathbb{N}^*$). Vì tiền tăng $5\%$ mỗi năm theo lãi kép nên sau $n$ năm số tiền là $A\cdot1{,}05^n$.
 
@@ -156,8 +152,6 @@ Vì $n$ nguyên nên $n\ge15$, giá trị nhỏ nhất là $n=15$.
 Kiểm tra: $1{,}05^{14}\approx1{,}98<2$ và $1{,}05^{15}\approx2{,}08\ge2$.
 
 Vậy sau ít nhất $15$ năm thì số tiền ít nhất gấp đôi số ban đầu.
-
-**Đáp số.** $15$ năm.
 :::
 
 ### Dạng 4. Phương trình, bất phương trình mũ và lôgarit
@@ -175,7 +169,7 @@ d) Phương trình $\log_3(x^2)=4$ có hai nghiệm.
 
 **Kiến thức:** $a^x>0$; tính đơn điệu; $\log_3(x^2)=4\Leftrightarrow x^2=3^4$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Thay trực tiếp giá trị vào (câu b).
 2. Câu c, đảo chiều khi cơ số nhỏ hơn $1$; câu d, giải $x^2=81$.
 
@@ -197,22 +191,48 @@ Vậy các mệnh đề a), d) đúng; các mệnh đề b), c) sai.
 ## Những lỗi dễ mắc
 
 :::warning
-**Nhân số mũ khi nhân hai luỹ thừa cùng cơ số.** **Dòng sai** $2^3\cdot2^4=2^{12}$. **Vì sao?** Khi nhân luỹ thừa cùng cơ số ta cộng số mũ. **Sửa lại** $2^3\cdot2^4=2^7$.
+**Nhân số mũ khi nhân hai luỹ thừa cùng cơ số.**
+
+**Dễ nhầm.** $2^3\cdot2^4=2^{12}$.
+
+**Vì sao?** Khi nhân luỹ thừa cùng cơ số ta cộng số mũ.
+
+**Sửa lại.** $2^3\cdot2^4=2^7$.
 :::
 
 :::warning
-**Lôgarit của một tổng.** **Dòng sai** $\log_2(4+4)=\log_24+\log_24=4$. **Vì sao?** Quy tắc chỉ có cho tích; $\log_a(M+N)$ không tách được. **Sửa lại** $\log_2(4+4)=\log_28=3$.
+**Lôgarit của một tổng.**
+
+**Dễ nhầm.** $\log_2(4+4)=\log_24+\log_24=4$.
+
+**Vì sao?** Quy tắc chỉ có cho tích; $\log_a(M+N)$ không tách được.
+
+**Sửa lại.** $\log_2(4+4)=\log_28=3$.
 :::
 
 :::warning
-**Nhầm chiều biến thiên.** **Dòng sai** $y=\left(\dfrac12\right)^x$ đồng biến vì $\dfrac12>0$. **Vì sao?** Chiều biến thiên phụ thuộc cơ số lớn hay nhỏ hơn $1$, không phải dấu của cơ số. **Sửa lại** Cơ số $\dfrac12<1$ nên hàm số nghịch biến.
+**Nhầm chiều biến thiên.**
+
+**Dễ nhầm.** $y=\left(\dfrac12\right)^x$ đồng biến vì $\dfrac12>0$.
+
+**Vì sao?** Chiều biến thiên phụ thuộc cơ số lớn hay nhỏ hơn $1$, không phải dấu của cơ số.
+
+**Sửa lại.** Cơ số $\dfrac12<1$ nên hàm số nghịch biến.
 :::
 
 :::warning
-**Bỏ điều kiện của lôgarit.** **Dòng sai** giải $\log_2(x+1)+\log_2(x-1)=3$ được $x=\pm3$ và nhận cả hai. **Vì sao?** Với $x=-3$ thì $x+1=-2<0$, lôgarit không có nghĩa. **Sửa lại** Loại $x=-3$, nghiệm là $x=3$.
+**Bỏ điều kiện của lôgarit.**
+
+**Dễ nhầm.** Giải $\log_2(x+1)+\log_2(x-1)=3$ được $x=\pm3$ và nhận cả hai.
+
+**Vì sao?** Với $x=-3$ thì $x+1=-2<0$, lôgarit không có nghĩa.
+
+**Sửa lại.** Loại $x=-3$, nghiệm là $x=3$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Khoanh cơ số và biểu thức bên trong mỗi lôgarit. Khi giải bất phương trình, cơ số nằm ở phía nào của $1$?
 
 ### Nhận biết
 
@@ -230,7 +250,7 @@ d) $\ln e^5$.
 ::hint
 **Kiến thức:** $\log_ab=\alpha\Leftrightarrow a^{\alpha}=b$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết số trong dấu lôgarit thành luỹ thừa của cơ số.
 2. Đọc số mũ.
 
@@ -244,8 +264,6 @@ c) Vì $\left(\dfrac13\right)^{-2}=9$ nên $\log_{1/3}9=-2$.
 d) Ta có $\ln e^5=\log_ee^5=5$.
 
 Vậy a) $3$; b) $-3$; c) $-2$; d) $5$.
-
-**Đáp số.** a) $3$; b) $-3$; c) $-2$; d) $5$.
 :::
 
 :::exercise Nhận biết
@@ -262,7 +280,7 @@ d) $4^x=9$ (làm tròn đến hàng phần trăm).
 ::hint
 **Kiến thức:** $a^{f}=a^{g}\Leftrightarrow f=g$; $a^x=b$ ($b>0$) có nghiệm $x=\log_ab$; $a^x>0$ với mọi $x$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết vế phải là luỹ thừa của cơ số (câu a, b).
 2. Câu c: nhận xét dấu của vế phải; câu d: dùng $\log_4$.
 
@@ -276,8 +294,6 @@ c) $2^x>0$ với mọi $x$ nên phương trình vô nghiệm.
 d) $x=\log_49=\dfrac{\ln9}{\ln4}\approx1{,}58$.
 
 Vậy a) $x=2$; b) $x=-4$; c) vô nghiệm; d) $x\approx1{,}58$.
-
-**Đáp số.** a) $2$; b) $-4$; c) vô nghiệm; d) $1{,}58$.
 :::
 
 ### Thông hiểu
@@ -296,7 +312,7 @@ d) $y=\ln(2-|x|)$.
 ::hint
 **Kiến thức:** $\log_au$ cần $u>0$; hàm mũ xác định khi số mũ có nghĩa.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết điều kiện cho đối số hoặc số mũ.
 2. Giải bất phương trình hoặc điều kiện mẫu khác $0$.
 
@@ -310,8 +326,6 @@ c) Cần $x-1\neq0$, tức $x\neq1$.
 d) Cần $2-|x|>0$, tức $|x|<2$ hay $-2<x<2$.
 
 Vậy a) $(-2; +\infty)$; b) $(-\infty; 2)\cup(3; +\infty)$; c) $\mathbb{R}\setminus\{1\}$; d) $(-2; 2)$.
-
-**Đáp số.** a) $(-2; +\infty)$; b) $(-\infty; 2)\cup(3; +\infty)$; c) $\mathbb{R}\setminus\{1\}$; d) $(-2; 2)$.
 :::
 
 :::exercise Thông hiểu
@@ -326,7 +340,7 @@ c) $\left(\dfrac23\right)^{-2}$.
 ::hint
 **Kiến thức:** $a^{-n}=\dfrac{1}{a^n}$ với $a\neq0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết mỗi luỹ thừa dưới dạng $\dfrac{1}{a^n}$.
 2. Chú ý dấu ở câu b và nghịch đảo phân số ở câu c.
 
@@ -343,8 +357,6 @@ c) Ta có
 $$\left(\frac23\right)^{-2}=\left(\frac32\right)^2=\frac{3^2}{2^2}=\frac94.$$
 
 Vậy a) $\dfrac1{32}$; b) $-\dfrac1{27}$; c) $\dfrac94$.
-
-**Đáp số.** a) $\dfrac1{32}$; b) $-\dfrac1{27}$; c) $\dfrac94$.
 :::
 
 :::exercise Thông hiểu
@@ -359,7 +371,7 @@ c) $4^{\sqrt3}\cdot2^{2-2\sqrt3}$.
 ::hint
 **Kiến thức:** $\dfrac{a^{\alpha}}{a^{\beta}}=a^{\alpha-\beta}$, $(a^{\alpha})^{\beta}=a^{\alpha\beta}$; viết $4=2^2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đưa về cùng một cơ số.
 2. Cộng, trừ hoặc nhân các số mũ.
 
@@ -376,8 +388,6 @@ c) Vì $4=2^2$ nên $4^{\sqrt3}=\left(2^2\right)^{\sqrt3}=2^{2\sqrt3}$. Do đó
 $$4^{\sqrt3}\cdot2^{2-2\sqrt3}=2^{2\sqrt3+\left(2-2\sqrt3\right)}=2^2=4.$$
 
 Vậy a) $49$; b) $9$; c) $4$.
-
-**Đáp số.** a) $49$; b) $9$; c) $4$.
 :::
 
 ### Vận dụng
@@ -392,7 +402,7 @@ b) Sau bao nhiêu ngày thì còn $10$ g (làm tròn đến hàng phần mười
 ::hint
 **Kiến thức:** $m(t)$ là hàm mũ cơ số $\dfrac12$; $\left(\dfrac12\right)^{u}=c\Leftrightarrow u=\log_{1/2}c$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Thay $t=12$ rồi bấm máy.
 2. b) Giải $\left(\dfrac12\right)^{t/5}=0{,}1$, tìm $\dfrac t5$ bằng lôgarit.
 
@@ -420,7 +430,7 @@ Tính giá trị của biểu thức $\left(3^{\sqrt5-1}\right)^{\sqrt5+1}$.
 ::hint
 **Kiến thức:** $(a^{\alpha})^{\beta}=a^{\alpha\beta}$ và $(x-1)(x+1)=x^2-1$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhân hai số mũ.
 2. Tính $3$ mũ kết quả.
 
@@ -432,8 +442,6 @@ Theo hằng đẳng thức hiệu hai bình phương, $(\sqrt5-1)(\sqrt5+1)=(\sq
 $$3^{(\sqrt5-1)(\sqrt5+1)}=3^4=81.$$
 
 Vậy giá trị của biểu thức bằng $81$.
-
-**Đáp số.** $81$.
 :::
 
 :::exercise Vận dụng
@@ -446,7 +454,7 @@ b) $\log_a\dfrac{a}{\sqrt[3]{a}}$.
 ::hint
 **Kiến thức:** $\sqrt[n]{a}=a^{1/n}$ và $\log_a\left(a^{\alpha}\right)=\alpha$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết biểu thức trong dấu lôgarit dưới dạng $a^{r}$.
 2. Đọc số mũ $r$.
 
@@ -462,8 +470,6 @@ $$\frac{a}{\sqrt[3]a}=\frac{a^1}{a^{\frac13}}=a^{1-\frac13}=a^{\frac23}.$$
 Do đó $\log_a\dfrac{a}{\sqrt[3]a}=\log_aa^{\frac23}=\dfrac23$.
 
 Vậy a) $\dfrac52$; b) $\dfrac23$.
-
-**Đáp số.** a) $\dfrac52$; b) $\dfrac23$.
 :::
 
 ### Vận dụng cao
@@ -474,7 +480,7 @@ Giải phương trình $2^x+3^x=5^x$.
 ::hint
 **Kiến thức:** chia hai vế cho $5^x$ để được tổng của hai hàm nghịch biến; một hàm đơn điệu nhận mỗi giá trị đúng một lần.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đoán một nghiệm bằng cách thử số nguyên nhỏ.
 2. Chia cho $5^x$ và chứng minh nghiệm đó duy nhất.
 
@@ -498,11 +504,11 @@ $t\ge\ln5/\ln1,5\approx3,97$, nên năm đầu là 4. Kiểm tra $N(3)=675<1000<
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Luỹ thừa với số mũ thực](lesson:real-exponents)
 - [Lôgarit](lesson:logarithms)
 - [Hàm số mũ và hàm số lôgarit](lesson:exp-log-functions)
 - [Phương trình, bất phương trình mũ và lôgarit](lesson:exp-log-equations)
 
-Làm [bài kiểm tra ôn chương](review:exp-log), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:exp-log). Bạn cũng có thể chọn mức luyện tập bên dưới.

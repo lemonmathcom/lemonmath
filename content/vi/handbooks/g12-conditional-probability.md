@@ -3,14 +3,12 @@ title: "Xác suất có điều kiện"
 slug: xac-suat-co-dieu-kien-lop-12
 grade: 12
 chapter: conditional-probability
-description: "Ôn Toán lớp 12 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Trong nhóm chơi bóng đá, có bao nhiêu bạn cũng chơi bóng rổ? Nếu đổi vai trò của hai môn, số bạn chơi cả hai vẫn giữ nguyên nhưng mẫu số khi tính xác suất có thể thay đổi."
+description: "Toán lớp 12 • Xác suất có điều kiện. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Trong nhóm chơi bóng đá, có bao nhiêu bạn cũng chơi bóng rổ? Nếu đổi vai trò của hai môn, số bạn chơi cả hai vẫn giữ nguyên nhưng mẫu số khi tính xác suất có thể thay đổi.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Trong một bài toán giả định, $2\%$ dân số mắc bệnh. Xét nghiệm cho kết quả dương tính ở $90\%$ người mắc bệnh và $4\%$ người không mắc bệnh. Trong số những người dương tính, bao nhiêu phần trăm thực sự mắc bệnh?
 
 ## Kiến thức cần nhớ
 
@@ -47,7 +45,7 @@ Một hộp có $4$ viên bi trắng và $6$ viên bi đen. Lấy lần lượt 
 
 **Kiến thức:** công thức nhân $P(A\cap B)=P(A)\cdot P(B\mid A)$; sau lần lấy đầu, hộp còn $9$ viên.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $P(\text{đen lần 1})=\dfrac{6}{10}$, $P(\text{đen lần 2}\mid\text{đen lần 1})=\dfrac59$.
 2. Nếu lần đầu đen thì còn $4$ trắng trong $9$ viên.
 
@@ -62,8 +60,6 @@ Xác suất viên thứ hai trắng biết viên thứ nhất đen. Sau khi lấ
 $$P(T_2\mid A_1)=\frac49.$$
 
 Vậy xác suất cả hai viên đều đen bằng $\dfrac13$, và xác suất viên thứ hai trắng biết viên thứ nhất đen bằng $\dfrac49$.
-
-**Đáp số.** $\dfrac13$ và $\dfrac49$.
 :::
 
 ### Dạng 2. Công thức xác suất toàn phần và công thức Bayes
@@ -73,7 +69,7 @@ Hộp I có $4$ bi đỏ, $6$ bi xanh; hộp II có $7$ bi đỏ, $3$ bi xanh. G
 
 **Kiến thức:** $P(\text{hộp I})=\dfrac26=\dfrac13$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $P(\text{đỏ})=\dfrac13\cdot\dfrac4{10}+\dfrac23\cdot\dfrac7{10}$.
 2. Dùng công thức Bayes.
 
@@ -92,8 +88,6 @@ Theo công thức Bayes,
 $$P(B\mid A)=\frac{P(B)P(A\mid B)}{P(A)}=\frac{\frac{4}{30}}{\frac{18}{30}}=\frac{4}{18}=\frac29.$$
 
 Vậy xác suất lấy được bi đỏ là $\dfrac35$, và xác suất bi đỏ đó từ hộp I là $\dfrac29$.
-
-**Đáp số.** $\dfrac35$ và $\dfrac29$.
 :::
 
 ### Dạng 3. Lấy bi không hoàn lại
@@ -127,11 +121,23 @@ Vậy xác suất sản phẩm bị lỗi là $0{,}032$, tức $3{,}2\%$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Nhầm $P(A\mid B)$ với $P(B\mid A)$.** Trong một ví dụ giả định, có $45$ trong số $50$ người bệnh nhận kết quả dương tính và tổng cộng có $140$ người dương tính. **Dòng sai** "xét nghiệm đúng với $90\%$ người bệnh, nên người dương tính có $90\%$ khả năng mắc bệnh". **Vì sao?** Đó là $P(\text{dương}\mid\text{bệnh})$, không phải $P(\text{bệnh}\mid\text{dương})$. **Sửa lại** $P(\text{bệnh}\mid\text{dương})=\dfrac{45}{140}\approx0{,}32$.
+**Nhầm $P(A\mid B)$ với $P(B\mid A)$.** Trong một ví dụ giả định, có $45$ trong số $50$ người bệnh nhận kết quả dương tính và tổng cộng có $140$ người dương tính.
+
+**Dễ nhầm.** "xét nghiệm đúng với $90\%$ người bệnh, nên người dương tính có $90\%$ khả năng mắc bệnh".
+
+**Vì sao?** Đó là $P(\text{dương}\mid\text{bệnh})$, không phải $P(\text{bệnh}\mid\text{dương})$.
+
+**Sửa lại.** $P(\text{bệnh}\mid\text{dương})=\dfrac{45}{140}\approx0{,}32$.
 :::
 
 :::warning
-**Chia cho cả không gian mẫu.** **Dòng sai** khi gieo hai xúc xắc cân đối, gọi $B$ là biến cố tổng bằng $6$ và $A$ là biến cố xúc xắc đầu tiên ra số chẵn. Nếu tính trên cả $36$ kết quả, bạn sẽ ghi sai $P(A\mid B)=\dfrac{2}{36}$. **Vì sao?** Khi đã biết $B$ xảy ra thì chỉ còn $5$ kết quả. **Sửa lại** $\dfrac25$.
+**Chia cho cả không gian mẫu.**
+
+**Dễ nhầm.** Khi gieo hai xúc xắc cân đối, gọi $B$ là biến cố tổng bằng $6$ và $A$ là biến cố xúc xắc đầu tiên ra số chẵn. Nếu tính trên cả $36$ kết quả, bạn sẽ ghi sai $P(A\mid B)=\dfrac{2}{36}$.
+
+**Vì sao?** Khi đã biết $B$ xảy ra thì chỉ còn $5$ kết quả.
+
+**Sửa lại.** $\dfrac25$.
 :::
 
 :::warning
@@ -144,6 +150,8 @@ Vậy xác suất sản phẩm bị lỗi là $0{,}032$, tức $3{,}2\%$.
 
 ## Tự luyện theo bốn mức
 
+**Tự kiểm tra.** Đọc điều kiện sau dấu gạch đứng trước. Khi đã biết điều kiện ấy xảy ra, những trường hợp nào còn được tính trong mẫu số?
+
 ### Nhận biết
 
 :::exercise Nhận biết
@@ -152,7 +160,7 @@ Gieo một con xúc xắc cân đối. Biết xuất hiện mặt lẻ, tính x�
 ::hint
 **Kiến thức:** $P(A\mid B)=\dfrac{n(A\cap B)}{n(B)}$ khi các kết quả đồng khả năng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê $B=\{1; 3; 5\}$.
 2. Đếm các phần tử của $B$ không vượt quá $3$.
 
@@ -167,8 +175,6 @@ Các kết quả thuận lợi cho cả $A$ và $B$ là $A\cap B=\{1; 3\}$, nên
 $$P(A\mid B)=\frac23.$$
 
 Vậy xác suất số chấm không vượt quá $3$, biết xuất hiện mặt lẻ, bằng $\dfrac23$.
-
-**Đáp số.** $\dfrac23$.
 :::
 
 :::exercise Nhận biết
@@ -177,7 +183,7 @@ Cho $P(A)=0{,}5$, $P(B)=0{,}4$, $P(A\cap B)=0{,}2$. Tính $P(A\mid B)$, $P(B\mid
 ::hint
 **Kiến thức:** định nghĩa xác suất có điều kiện; độc lập khi $P(A\mid B)=P(A)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia $P(A\cap B)$ cho $P(B)$, rồi cho $P(A)$.
 2. So sánh $P(A\mid B)$ với $P(A)$.
 
@@ -188,8 +194,6 @@ $$P(A\mid B)=\frac{0{,}2}{0{,}4}=0{,}5,\qquad P(B\mid A)=\frac{0{,}2}{0{,}5}=0{,
 Xét tính độc lập. Ta có $P(A\mid B)=0{,}5=P(A)$. Ngoài ra $P(A)\cdot P(B)=0{,}5\cdot0{,}4=0{,}2=P(A\cap B)$.
 
 Vậy $P(A\mid B)=0{,}5$, $P(B\mid A)=0{,}4$ và hai biến cố $A$, $B$ độc lập.
-
-**Đáp số.** $0{,}5$; $0{,}4$; độc lập.
 :::
 
 ### Thông hiểu
@@ -200,7 +204,7 @@ Một lớp có $40$ học sinh: $20$ nam, trong đó $14$ bạn thích môn To�
 ::hint
 **Kiến thức:** lập bảng hai chiều; điều kiện nằm ở hàng nào (cột nào) thì chỉ đọc hàng (cột) đó.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Số bạn thích Toán: $14+10=24$.
 2. Tính $\dfrac{10}{20}$ và $\dfrac{14}{24}$.
 
@@ -217,8 +221,6 @@ Xác suất bạn đó là nam biết bạn thích Toán:
 $$P(M\mid A)=\frac{P(A\cap M)}{P(A)}=\frac{14/40}{24/40}=\frac{14}{24}=\frac7{12}.$$
 
 Vậy xác suất bạn đó thích Toán biết là bạn nữ bằng $\dfrac12$, và xác suất bạn đó là nam biết bạn thích Toán bằng $\dfrac7{12}$.
-
-**Đáp số.** $\dfrac12$ và $\dfrac7{12}$.
 :::
 
 :::exercise Thông hiểu
@@ -227,7 +229,7 @@ Một trường có hai cơ sở: $70\%$ học sinh học ở cơ sở 1, $30\%$
 ::hint
 **Kiến thức:** hai cơ sở là hai trường hợp đối nhau.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng hai đường đi dẫn đến "đi xe đạp".
 2. Chia đường đi qua cơ sở 2 cho tổng.
 
@@ -242,8 +244,6 @@ Theo công thức Bayes,
 $$P(B\mid A)=\frac{P(B)P(A\mid B)}{P(A)}=\frac{0{,}15}{0{,}29}=\frac{15}{29}\approx0{,}517.$$
 
 Vậy xác suất học sinh đi xe đạp là $0{,}29$; nếu học sinh đi xe đạp thì xác suất bạn ấy học ở cơ sở 2 là $\dfrac{15}{29}\approx0{,}517$.
-
-**Đáp số.** $0{,}29$ và $\dfrac{15}{29}\approx0{,}517$.
 :::
 
 :::exercise Thông hiểu
@@ -252,7 +252,7 @@ Cho $P(B)=0{,}3$, $P(A\mid B)=0{,}6$ và $P(A\mid\overline B)=0{,}2$. Tính $P(A
 ::hint
 **Kiến thức:** công thức xác suất toàn phần và công thức Bayes.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $P(\overline B)=0{,}7$.
 2. Tính $P(A)$, rồi chia $0{,}3\cdot0{,}6$ cho $P(A)$.
 
@@ -266,8 +266,6 @@ Theo công thức Bayes,
 $$P(B\mid A)=\frac{P(B)\cdot P(A\mid B)}{P(A)}=\frac{0{,}18}{0{,}32}=\frac{9}{16}=0{,}5625.$$
 
 Vậy $P(A)=0{,}32$ và $P(B\mid A)=0{,}5625$.
-
-**Đáp số.** $P(A)=0{,}32$; $P(B\mid A)=0{,}5625$.
 :::
 
 ### Vận dụng
@@ -286,7 +284,7 @@ d) $A$ và $B$ không độc lập.
 ::hint
 **Kiến thức:** $P(A\mid B)=\dfrac{n(A\cap B)}{n(B)}$; độc lập khi $P(A\mid B)=P(A)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê $B=\{7; 8; 9; 10\}$ và $A\cap B=\{8; 10\}$.
 2. So sánh $P(A\mid B)$ với $P(A)=\dfrac12$.
 
@@ -320,7 +318,7 @@ d) Biết xe không đến trễ, xác suất trời mưa nhỏ hơn $0{,}25$.
 ::hint
 **Kiến thức:** công thức xác suất toàn phần và công thức Bayes; $P(\text{không trễ}\mid\text{mưa})=1-0{,}6$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $P(\text{trễ})$.
 2. Áp dụng công thức Bayes cho "trễ" và cho "không trễ".
 
@@ -350,7 +348,7 @@ Gieo một đồng xu cân đối ba lần. Gọi $A$: "lần đầu xuất hi�
 ::hint
 **Kiến thức:** liệt kê $8$ kết quả đồng khả năng; độc lập khi $P(A\mid B)=P(A)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $B$ (kí hiệu N là ngửa, S là sấp): NNS, NSN, SNN, NNN.
 2. Đếm $A\cap B$, rồi chia cho $n(B)$ và cho $n(A)=4$.
 
@@ -369,8 +367,6 @@ $$P(A\mid B)=\frac{P(A\cap B)}{P(B)}=\frac{3/8}{4/8}=\frac34,\qquad P(B\mid A)=\
 Xét tính độc lập. Ta có $P(A)=\dfrac12\neq\dfrac34=P(A\mid B)$ (hay $P(A)\cdot P(B)=\dfrac14\neq\dfrac38=P(A\cap B)$), nên $A$ và $B$ không độc lập: biết lần đầu ngửa thì dễ có ít nhất hai mặt ngửa hơn.
 
 Vậy $P(A\mid B)=\dfrac34$, $P(B\mid A)=\dfrac34$ và hai biến cố $A$, $B$ không độc lập.
-
-**Đáp số.** $\dfrac34$; $\dfrac34$; không độc lập.
 :::
 
 ### Vận dụng cao
@@ -384,11 +380,14 @@ b) Người đó làm lại xét nghiệm và vẫn dương tính (hai lần xé
 ::hint
 **Kiến thức:** công thức Bayes; với hai lần độc lập, xác suất hai lần dương tính là $0{,}9^2$ nếu bệnh và $0{,}04^2$ nếu không bệnh.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tử số $0{,}02\cdot0{,}9$; mẫu số cộng thêm $0{,}98\cdot0{,}04$.
 2. b) Thay $0{,}9$ bằng $0{,}81$ và $0{,}04$ bằng $0{,}0016$.
 
 ::solution
+
+Nhóm có kết quả dương tính gồm cả người mắc bệnh lẫn người không mắc bệnh. Cần tính xác suất của cả hai nhánh trước khi lập tỉ số.
+
 Gọi $B$ là biến cố "Người đó mắc bệnh". Ta có $P(B)=0{,}02$ và $P\left(\overline B\right)=0{,}98$.
 
 a) Gọi $D$ là biến cố "Xét nghiệm dương tính". Ta có $P(D\mid B)=0{,}9$ và $P\left(D\mid\overline B\right)=0{,}04$.
@@ -422,9 +421,9 @@ $P(R|D)=10/24=5/12$; $P(D|R)=10/18=5/9$. Kiểm tra hợp có $24+18-10=32\le40$
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Xác suất có điều kiện](lesson:conditional-probability-intro)
 - [Công thức xác suất toàn phần và công thức Bayes](lesson:total-probability-bayes)
 
-Làm [bài kiểm tra ôn chương](review:conditional-probability), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:conditional-probability). Bạn cũng có thể chọn mức luyện tập bên dưới.

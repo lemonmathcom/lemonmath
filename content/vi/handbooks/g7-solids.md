@@ -3,14 +3,12 @@ title: "Hình hộp chữ nhật, hình lập phương và lăng trụ đứng"
 slug: hinh-hop-chu-nhat-hinh-lap-phuong-va-lang-tru-dung-lop-7
 grade: 7
 chapter: g7-solids
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Cùng một thể tích, các chiếc hộp có thể cần lượng vật liệu khác nhau. Bạn hãy khám phá cách đóng gói tiết kiệm."
+description: "Toán lớp 7 • Hình hộp chữ nhật, hình lập phương và lăng trụ đứng. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Cùng một thể tích, các chiếc hộp có thể cần lượng vật liệu khác nhau. Bạn hãy khám phá cách đóng gói tiết kiệm.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Nếu thay một bể nước hình lập phương bằng bể có cạnh dài gấp đôi, lượng nước tối đa bể chứa được có tăng gấp đôi không?
 
 ## Kiến thức cần nhớ
 
@@ -96,22 +94,48 @@ Vậy $V=182\ \text{cm}^3$ và $S_{tp}=206\ \text{cm}^2$.
 ## Những lỗi dễ mắc
 
 :::warning
-**Quên đổi đơn vị.** **Dòng sai** bể $60\cdot30\cdot40=72000$ nên chứa $72000$ lít. **Vì sao?** $72000$ có đơn vị $\text{cm}^3$, mà $1$ lít $=1000\ \text{cm}^3$. **Sửa lại** $72000\ \text{cm}^3=72$ lít.
+**Quên đổi đơn vị.**
+
+**Dễ nhầm.** Bể $60\cdot30\cdot40=72000$ nên chứa $72000$ lít.
+
+**Vì sao?** $72000$ có đơn vị $\text{cm}^3$, mà $1$ lít $=1000\ \text{cm}^3$.
+
+**Sửa lại.** $72000\ \text{cm}^3=72$ lít.
 :::
 
 :::warning
-**Nhầm diện tích xung quanh với diện tích toàn phần.** **Dòng sai** lấy $S_{xq}$ làm lượng kính cho bể có đáy. **Vì sao?** $S_{xq}$ chỉ gồm các mặt bên. **Sửa lại** $S_{tp}=S_{xq}+2S_{\text{đ}}$, và bể không nắp thì chỉ cộng một đáy.
+**Nhầm diện tích xung quanh với diện tích toàn phần.**
+
+**Dễ nhầm.** Lấy $S_{xq}$ làm lượng kính cho bể có đáy.
+
+**Vì sao?** $S_{xq}$ chỉ gồm các mặt bên.
+
+**Sửa lại.** $S_{tp}=S_{xq}+2S_{\text{đ}}$, và bể không nắp thì chỉ cộng một đáy.
 :::
 
 :::warning
-**Quên $\dfrac12$ khi đáy là tam giác.** **Dòng sai** đáy tam giác vuông cạnh $3$, $4$ cao $10$ có $V=3\cdot4\cdot10=120$. **Vì sao?** $3\cdot4$ là diện tích hình chữ nhật, gấp đôi diện tích tam giác. **Sửa lại** $V=\dfrac12\cdot3\cdot4\cdot10=60$.
+**Quên $\dfrac12$ khi đáy là tam giác.**
+
+**Dễ nhầm.** Đáy tam giác vuông cạnh $3$, $4$ cao $10$ có $V=3\cdot4\cdot10=120$.
+
+**Vì sao?** $3\cdot4$ là diện tích hình chữ nhật, gấp đôi diện tích tam giác.
+
+**Sửa lại.** $V=\dfrac12\cdot3\cdot4\cdot10=60$.
 :::
 
 :::warning
-**Nhầm hai "chiều cao".** **Dòng sai** dùng chiều cao của tam giác đáy làm chiều cao lăng trụ. **Vì sao?** Chiều cao lăng trụ là độ dài cạnh bên. **Sửa lại** Chiều cao đáy dùng để tính $S_{\text{đ}}$, chiều cao lăng trụ $h$ dùng để nhân với $S_{\text{đ}}$.
+**Nhầm hai "chiều cao".**
+
+**Dễ nhầm.** Dùng chiều cao của tam giác đáy làm chiều cao lăng trụ.
+
+**Vì sao?** Chiều cao lăng trụ là độ dài cạnh bên.
+
+**Sửa lại.** Chiều cao đáy dùng để tính $S_{\text{đ}}$, chiều cao lăng trụ $h$ dùng để nhân với $S_{\text{đ}}$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Nếu khó hình dung diện tích xung quanh, hãy tưởng tượng cắt dọc một cạnh bên rồi trải phẳng các mặt bên. Mỗi chiều trên hình trải ứng với độ dài nào?
 
 ### Nhận biết
 
@@ -121,7 +145,7 @@ Tính thể tích và diện tích toàn phần của hình hộp chữ nhật c
 ::hint
 **Kiến thức:** $V=abc$ và $S_{tp}=2(ab+bc+ca)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính tích ba kích thước.
 2. Tính ba diện tích $ab$, $bc$, $ca$ rồi nhân đôi tổng.
 
@@ -135,8 +159,6 @@ Các diện tích các mặt khác nhau là $ab=9\cdot6=54$, $bc=6\cdot4=24$, $c
 $$S_{tp}=2(54+24+36)=2\cdot114=228\ (\text{cm}^2).$$
 
 Vậy $V=216\ \text{cm}^3$ và $S_{tp}=228\ \text{cm}^2$.
-
-**Đáp số.** $216\ \text{cm}^3$; $228\ \text{cm}^2$.
 :::
 
 :::exercise Nhận biết
@@ -145,7 +167,7 @@ Tính thể tích và diện tích toàn phần của hình lập phương có c
 ::hint
 **Kiến thức:** $V=a^3$ và $S_{tp}=6a^2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $7^3$.
 2. Tính $6\cdot7^2$.
 
@@ -159,8 +181,6 @@ Diện tích một mặt là $7^2=49$ (cm²), và hình lập phương có $6$ m
 $$S_{tp}=6\cdot49=294\ (\text{cm}^2).$$
 
 Vậy $V=343\ \text{cm}^3$ và $S_{tp}=294\ \text{cm}^2$.
-
-**Đáp số.** $343\ \text{cm}^3$; $294\ \text{cm}^2$.
 :::
 
 ### Thông hiểu
@@ -171,7 +191,7 @@ Một hình hộp chữ nhật có thể tích $210\ \text{cm}^3$, đáy là hì
 ::hint
 **Kiến thức:** $V=S_{\text{đ}}\cdot h$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính diện tích đáy.
 2. Chia thể tích cho diện tích đáy.
 
@@ -185,8 +205,6 @@ Thay $V=210\ \text{cm}^3$ vào công thức, ta được
 $$h=\frac{210}{35}=6\ (\text{cm}).$$
 
 Vậy chiều cao của hình hộp là $6$ cm.
-
-**Đáp số.** $6$ cm.
 :::
 
 :::exercise Thông hiểu
@@ -195,7 +213,7 @@ Một thùng nước hình hộp chữ nhật không nắp có chiều dài $80$
 ::hint
 **Kiến thức:** $V=abc$ và $1$ lít $=1000\ \text{cm}^3$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính thể tích cả thùng rồi đổi ra lít.
 2. Tính thể tích phần nước có chiều cao $45$ cm.
 
@@ -203,8 +221,6 @@ Một thùng nước hình hộp chữ nhật không nắp có chiều dài $80$
 Thể tích thùng là $80\cdot50\cdot60=240\,000\ \text{cm}^3=240$ lít. Thể tích nước cao $45$ cm là $80\cdot50\cdot45=180\,000\ \text{cm}^3=180$ lít.
 
 Vậy thùng chứa đầy $240$ lít và khi cao $45$ cm có $180$ lít.
-
-**Đáp số.** $240$ lít; $180$ lít.
 :::
 
 :::exercise Thông hiểu
@@ -213,7 +229,7 @@ Một căn phòng hình hộp chữ nhật dài $6$ m, rộng $4$ m, cao $3$ m, 
 ::hint
 **Kiến thức:** diện tích bốn bức tường là $S_{xq}=2(a+b)c$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $S_{xq}$ rồi trừ diện tích cửa.
 2. Nhân với $2$ lớp rồi chia cho $9$.
 
@@ -221,8 +237,6 @@ Một căn phòng hình hộp chữ nhật dài $6$ m, rộng $4$ m, cao $3$ m, 
 Diện tích bốn bức tường là $2(6+4)\cdot3=60\ (\text{m}^2)$. Diện tích cần sơn là $60-6=54\ (\text{m}^2)$. Hai lớp sơn có diện tích $54\cdot2=108\ (\text{m}^2)$, nên lượng sơn là $108:9=12$ (lít).
 
 Vậy cần $12$ lít sơn.
-
-**Đáp số.** $12$ lít.
 :::
 
 ### Vận dụng
@@ -233,7 +247,7 @@ Một hình lăng trụ đứng có đáy là tam giác vuông với hai cạnh 
 ::hint
 **Kiến thức:** $V=S_{\text{đ}}\cdot h$ và $S_{tp}=C_{\text{đ}}\cdot h+2S_{\text{đ}}$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $S_{\text{đ}}$ và $C_{\text{đ}}$.
 2. Áp dụng công thức.
 
@@ -253,8 +267,6 @@ Diện tích xung quanh là $S_{xq}=24\cdot9=216$ (cm²). Diện tích toàn ph�
 $$S_{tp}=24\cdot9+2\cdot24=216+48=264\ (\text{cm}^2).$$
 
 Vậy $V=216\ \text{cm}^3$ và $S_{tp}=264\ \text{cm}^2$.
-
-**Đáp số.** $216\ \text{cm}^3$; $264\ \text{cm}^2$.
 :::
 
 :::exercise Vận dụng
@@ -263,7 +275,7 @@ Một hình lăng trụ đứng tứ giác có đáy là hình bình hành với
 ::hint
 **Kiến thức:** diện tích hình bình hành bằng cạnh nhân đường cao tương ứng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính diện tích đáy và chu vi đáy.
 2. Áp dụng $V=S_{\text{đ}}\cdot h$ và $S_{xq}=C_{\text{đ}}\cdot h$.
 
@@ -283,8 +295,6 @@ Diện tích xung quanh là
 $$S_{xq}=28\cdot10=280\ (\text{cm}^2).$$
 
 Vậy $V=400\ \text{cm}^3$ và $S_{xq}=280\ \text{cm}^2$.
-
-**Đáp số.** $400\ \text{cm}^3$; $280\ \text{cm}^2$.
 :::
 
 :::exercise Vận dụng
@@ -293,7 +303,7 @@ Nhớ lại bài về bất đẳng thức tam giác. Một hình lăng trụ đ
 ::hint
 **Kiến thức:** $S_{xq}=C_{\text{đ}}\cdot h$; cạnh thứ ba $c$ thoả mãn $|9-5|<c<9+5$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tìm khoảng của $c$.
 2. Tìm chu vi nhỏ nhất, lớn nhất rồi nhân với $10$.
 
@@ -303,8 +313,6 @@ Ta có $9-5<c<9+5$, tức $4<c<14$. Vì $c$ nguyên nên $5\le c\le13$.
 Chu vi đáy là $14+c$, nhỏ nhất là $19$ (khi $c=5$) và lớn nhất là $27$ (khi $c=13$). Do đó $S_{xq}$ nhỏ nhất là $19\cdot10=190\ (\text{cm}^2)$ và lớn nhất là $27\cdot10=270\ (\text{cm}^2)$.
 
 Vậy diện tích xung quanh nhỏ nhất là $190\ \text{cm}^2$ và lớn nhất là $270\ \text{cm}^2$.
-
-**Đáp số.** $190\ \text{cm}^2$; $270\ \text{cm}^2$.
 :::
 
 ### Vận dụng cao
@@ -315,18 +323,19 @@ Một bể nước hình lập phương được thay bằng bể có cạnh g�
 ::hint
 **Kiến thức:** $V=a^3$ và $S_{tp}=6a^2$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Gọi cạnh bể cũ là $a$, cạnh bể mới là $2a$.
 2. So sánh $V$ và $S_{tp}$ của hai bể.
 
 ::solution
+
+Hãy đếm số chiều được nhân đôi. Một mặt bể có hai chiều, còn phần không gian chứa nước có cả chiều thứ ba.
+
 Bể cũ có $V=a^3$, $S_{tp}=6a^2$. Bể mới có cạnh $2a$, nên $V'=(2a)^3=8a^3$ và $S_{tp}'=6(2a)^2=24a^2$.
 
 Do đó $V'=8V$ và $S_{tp}'=4S_{tp}$.
 
 Vậy thể tích gấp $8$ lần và diện tích toàn phần gấp $4$ lần.
-
-**Đáp số.** $8$ lần; $4$ lần.
 :::
 
 :::exercise Vận dụng cao
@@ -341,7 +350,7 @@ Gọi hai kích thước đáy là $a,b$ theo đơn vị cm. Khi ấy $3ab=36$ v
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Các ví dụ và bài luyện được biên tập từ bài học dưới đây. Bạn có thể mở lại bài để xem từng bước.
 
 - [Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác](lesson:g7-cuboids-and-cubes)
 

@@ -3,12 +3,12 @@ title: "Thu thập và biểu diễn dữ liệu (lớp 7)"
 slug: thu-thap-va-bieu-dien-du-lieu-lop-7
 grade: 7
 chapter: g7-collecting-data
-description: "Ôn Toán lớp 7 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một biểu đồ có thể chứa thông tin chưa được ghi rõ. Bạn hãy khôi phục dữ liệu từ các tỉ lệ đã biết."
+description: "Toán lớp 7 • Thu thập và biểu diễn dữ liệu (lớp 7). Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một biểu đồ có thể chứa thông tin chưa được ghi rõ. Bạn hãy khôi phục dữ liệu từ các tỉ lệ đã biết.
+Muốn biết cả khối 7 thích nghe thể loại nhạc nào, Mai chỉ hỏi các thành viên câu lạc bộ âm nhạc. Kết quả ấy có đại diện cho cả khối không?
 
 ## Kiến thức cần nhớ
 
@@ -46,7 +46,7 @@ b) Hai nhóm đó có tất cả bao nhiêu bạn?
 
 **Kiến thức:** cộng các tỉ lệ phần trăm; số bạn $=$ tỉ lệ $\cdot$ sĩ số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đọc tỉ lệ của xe đạp ($30\%$) và xe buýt ($20\%$) rồi cộng lại.
 2. Nhân tổng tỉ lệ với $40$.
 
@@ -59,8 +59,6 @@ b) Số bạn của hai nhóm là $40\cdot50\%=40\cdot0{,}5=20$ (bạn).
 Kiểm tra: $12+8=20$, đúng với số liệu ban đầu.
 
 Vậy a) $50\%$; b) $20$ bạn.
-
-**Đáp số.** a) $50\%$; b) $20$ bạn.
 :::
 
 ### Dạng 2. Biểu đồ đoạn thẳng
@@ -80,7 +78,7 @@ c) Tính lượng nước trung bình mỗi tháng. Những tháng nào dùng nh
 
 **Kiến thức:** số trung bình bằng tổng các số liệu chia cho số lượng số liệu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tìm số lớn nhất.
 2. b) Tính hiệu hai số liệu liên tiếp.
 3. c) Cộng sáu số liệu, chia cho $6$, rồi so sánh từng tháng.
@@ -153,7 +151,13 @@ Vậy a) $29$ °C; b) $34$ °C lúc 14 giờ; c) tăng từ 6 giờ đến 14 gi
 ## Những lỗi dễ mắc
 
 :::warning
-**Chia trục không đều.** **Dòng sai** trục đứng ghi $20$; $25$; $30$; $40$ nhưng các vạch cách đều nhau. **Vì sao?** Một khoảng thì ứng với $5$, một khoảng lại ứng với $10$, nên độ dốc của các đoạn thẳng bị méo. **Sửa lại** Chia đều $20$; $25$; $30$; $35$; $40$.
+**Chia trục không đều.**
+
+**Dễ nhầm.** Trục đứng ghi $20$; $25$; $30$; $40$ nhưng các vạch cách đều nhau.
+
+**Vì sao?** Một khoảng thì ứng với $5$, một khoảng lại ứng với $10$, nên độ dốc của các đoạn thẳng bị méo.
+
+**Sửa lại.** Chia đều $20$; $25$; $30$; $35$; $40$.
 :::
 
 :::warning
@@ -161,10 +165,18 @@ Vậy a) $29$ °C; b) $34$ °C lúc 14 giờ; c) tăng từ 6 giờ đến 14 gi
 :::
 
 :::warning
-**Dùng cho dữ liệu không có thứ tự thời gian.** **Dòng sai** nối các môn thể thao yêu thích bằng đoạn thẳng. **Vì sao?** Giữa "bóng đá" và "bơi" không có "khoảng giữa", nên đoạn thẳng không có nghĩa. **Sửa lại** Dùng biểu đồ cột.
+**Dùng cho dữ liệu không có thứ tự thời gian.**
+
+**Dễ nhầm.** Nối các môn thể thao yêu thích bằng đoạn thẳng.
+
+**Vì sao?** Giữa "bóng đá" và "bơi" không có "khoảng giữa", nên đoạn thẳng không có nghĩa.
+
+**Sửa lại.** Dùng biểu đồ cột.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Thử kể lại biểu đồ bằng một câu có đủ đại lượng, đơn vị và khoảng thời gian. Một người không nhìn biểu đồ có hiểu ý bạn không?
 
 ### Nhận biết
 
@@ -182,7 +194,7 @@ d) Loại nhạc cụ mỗi bạn muốn học.
 ::hint
 **Kiến thức:** dữ liệu là số đếm hoặc số đo thì định lượng; dữ liệu là tên gọi, tính chất thì định tính.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Với mỗi câu, tự hỏi: câu trả lời của mỗi bạn là một số hay một cái tên?
 2. Câu b) đếm số quyển, câu c) đo thời gian.
 
@@ -218,7 +230,7 @@ c) Số lượt mượn tăng nhiều nhất ở khoảng nào giữa hai ngày 
 ::hint
 **Kiến thức:** mức thay đổi giữa hai ngày liên tiếp bằng số liệu ngày sau trừ số liệu ngày trước.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tìm số lớn nhất trong bảng.
 2. b) Lấy $30-35$ và xét dấu.
 3. c) Tính mức thay đổi của bốn khoảng rồi chọn mức tăng lớn nhất.
@@ -243,18 +255,19 @@ b) Mai muốn biết thể loại nhạc yêu thích của cả khối 7 nên ch
 ::hint
 **Kiến thức:** dữ liệu hợp lí phải chính xác và đại diện cho đối tượng cần tìm hiểu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Một ngày chỉ có $24$ giờ: số giờ ngủ $30$ có xảy ra được không?
 2. Các thành viên câu lạc bộ âm nhạc có giống toàn khối 7 về sở thích nhạc không?
 
 ::solution
+
+Có hai điều cần kiểm tra riêng. Mỗi con số có thể xảy ra trong thực tế không? Những người được hỏi có đại diện cho cả nhóm không?
+
 a) Một ngày chỉ có $24$ giờ nên không ai ngủ $30$ giờ mỗi đêm. Vậy số liệu $30$ không hợp lí, có thể do ghi nhầm (chẳng hạn $3$ hoặc $8$). Ta cần hỏi lại bạn đó chứ không tự sửa.
 
 b) Các thành viên câu lạc bộ âm nhạc thường quan tâm đến nhạc nhiều hơn các bạn khác, nên mẫu này nghiêng về một nhóm. Vậy dữ liệu không đại diện cho cả khối 7. Mai nên phát phiếu cho các bạn ở nhiều lớp, nhiều sở thích khác nhau.
 
 Vậy a) số liệu $30$ không hợp lí; b) cách làm không hợp lí.
-
-**Đáp số.** a) $30$; b) không hợp lí.
 :::
 
 :::exercise Thông hiểu
@@ -273,7 +286,7 @@ c) Đoạn thẳng nào dốc nhất?
 ::hint
 **Kiến thức:** các bước vẽ biểu đồ đoạn thẳng; đoạn nằm ngang là không đổi, đoạn dốc nhất ứng với mức tăng lớn nhất.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Số liệu lớn nhất là $8$, chọn trục đứng từ $0$ đến $8$.
 2. b) Tìm hai tháng liên tiếp có cùng cân nặng.
 3. c) Tính mức thay đổi từng khoảng.
@@ -307,7 +320,7 @@ Khảo sát $20$ bạn lớp 7B về thể loại phim yêu thích (mỗi bạn 
 ::hint
 **Kiến thức:** tỉ lệ $=\dfrac{n}{N}\cdot100\%$, góc ở tâm $=\dfrac{n}{N}\cdot360^\circ$, với $N=20$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\dfrac{9}{20}$, $\dfrac{6}{20}$, $\dfrac{3}{20}$, $\dfrac{2}{20}$ dưới dạng số thập phân.
 2. Đổi sang phần trăm và nhân $360^\circ$; cuối cùng cộng lại để kiểm tra.
 
@@ -325,8 +338,6 @@ Hài: $\dfrac{2}{20}=0{,}1=10\%$; góc ở tâm $0{,}1\cdot360^\circ=36^\circ$.
 Kiểm tra: $45+30+15+10=100$ và $162+108+54+36=360$.
 
 Vậy các tỉ lệ là $45\%$; $30\%$; $15\%$; $10\%$ và các góc ở tâm là $162^\circ$; $108^\circ$; $54^\circ$; $36^\circ$.
-
-**Đáp số.** $45\%$, $162^\circ$; $30\%$, $108^\circ$; $15\%$, $54^\circ$; $10\%$, $36^\circ$.
 :::
 
 ### Vận dụng
@@ -347,7 +358,7 @@ c) Số xe tăng nhiều nhất ở khoảng nào?
 ::hint
 **Kiến thức:** tỉ số phần trăm của $a$ và $b$ là $\dfrac{a}{b}\cdot100\%$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tìm số lớn nhất.
 2. b) Lấy $300-150$, rồi chia cho $300$ và nhân $100\%$.
 3. c) Tính mức thay đổi từng khoảng.
@@ -376,7 +387,7 @@ c) Tính góc ở tâm của hình quạt "Khá".
 ::hint
 **Kiến thức:** tổng các tỉ lệ phần trăm bằng $100\%$; số học sinh $=$ tỉ lệ $\cdot$ $40$; góc ở tâm $=$ tỉ lệ $\cdot3{,}6^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng $25+45+20$ rồi lấy $100$ trừ đi.
 2. Nhân từng tỉ lệ với $40$, rồi cộng để kiểm tra bằng $40$.
 
@@ -400,8 +411,6 @@ Kiểm tra: $10+18+8+4=40$.
 c) Góc ở tâm của hình quạt "Khá" là $45\cdot3{,}6^\circ=162^\circ$.
 
 Vậy a) $x=10$; b) $10$; $18$; $8$; $4$ học sinh; c) $162^\circ$.
-
-**Đáp số.** a) $10$; b) $10$, $18$, $8$, $4$; c) $162^\circ$.
 :::
 
 :::exercise Vận dụng
@@ -420,7 +429,7 @@ c) Số bạn đi muộn ở tuần 5 giảm bao nhiêu phần trăm so với tu
 ::hint
 **Kiến thức:** phần trăm giảm bằng mức giảm chia cho số liệu ban đầu, rồi nhân $100\%$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Cộng năm số liệu.
 2. b) Tính hiệu hai số liên tiếp và tìm mức giảm lớn nhất.
 3. c) Lấy $(6-1):6$.
@@ -453,7 +462,7 @@ b) Với mỗi thành phố, hiệu giữa nhiệt độ cao nhất và thấp n
 ::hint
 **Kiến thức:** chênh lệch của hai số là số lớn trừ số nhỏ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. a) Tính chênh lệch của $A$ và $B$ tại từng giờ.
 2. b) Tìm số lớn nhất và nhỏ nhất của từng thành phố.
 
@@ -477,9 +486,9 @@ Bóng rổ chiếm $100-35-30-20=15$%. Số bạn là $40\cdot0,15=6$; góc là 
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn](lesson:g7-collecting-classifying-data)
 - [Biểu đồ đoạn thẳng](lesson:line-graphs)
 
-Làm [bài kiểm tra ôn chương](review:g7-collecting-data), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-collecting-data). Bạn cũng có thể chọn mức luyện tập bên dưới.

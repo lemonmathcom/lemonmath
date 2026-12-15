@@ -3,14 +3,12 @@ title: "Tần số và tần số tương đối"
 slug: tan-so-va-tan-so-tuong-doi-lop-9
 grade: 9
 chapter: g9-frequency
-description: "Ôn Toán lớp 9 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Tỉ lệ thay đổi có thể tiết lộ cỡ mẫu không? Bạn hãy theo dõi số đếm và tổng."
+description: "Toán lớp 9 • Tần số và tần số tương đối. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Tỉ lệ thay đổi có thể tiết lộ cỡ mẫu không? Bạn hãy theo dõi số đếm và tổng.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Cả lớp 9C và lớp 9D đều có $14$ bạn ngủ từ tám giờ trở lên mỗi đêm. Nếu một lớp có $40$ bạn, lớp kia có $35$ bạn, hai tỉ lệ có bằng nhau không?
 
 ## Kiến thức cần nhớ
 
@@ -47,7 +45,7 @@ b) Nếu tất cả số người này đi xe buýt 40 chỗ thì cần ít nh�
 
 **Kiến thức:** tổng dữ liệu $x_1m_1+\ldots+x_km_k$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $1\cdot21+2\cdot34+3\cdot5$.
 2. Chia cho $40$ rồi làm tròn lên.
 
@@ -80,7 +78,7 @@ Một mẫu dữ liệu có bốn giá trị với tần số tương đối $25
 
 **Kiến thức:** góc ở tâm $\alpha_i=f_i\cdot360^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Nhân mỗi tần số tương đối với $360^\circ$.
 2. Kiểm tra tổng bằng $360^\circ$.
 
@@ -92,8 +90,6 @@ $$25\%\cdot360^\circ=90^\circ;\quad 40\%\cdot360^\circ=144^\circ;\quad 20\%\cdot
 Kiểm tra: $90^\circ+144^\circ+72^\circ+54^\circ=360^\circ$.
 
 Vậy các góc ở tâm lần lượt là $90^\circ$, $144^\circ$, $72^\circ$, $54^\circ$.
-
-**Đáp số.** $90^\circ$, $144^\circ$, $72^\circ$, $54^\circ$.
 :::
 
 ### Dạng 3. Bảng tần số, tần số tương đối ghép nhóm và biểu đồ
@@ -107,7 +103,7 @@ b) Bao nhiêu phần trăm số hộ thải từ 4 kg rác trở lên mỗi ngà
 
 **Kiến thức:** $f_i=\dfrac{m_i}{n}\cdot100\%$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia mỗi tần số cho $50$.
 2. Cộng tần số tương đối của hai nhóm cuối.
 
@@ -180,6 +176,8 @@ Vậy cả giải có $37$ bàn thắng.
 
 ## Tự luyện theo bốn mức
 
+**Tự kiểm tra.** Cộng các tần số rồi đối chiếu với cỡ mẫu. Nếu tổng các tỉ lệ hơi lệch $100\%$, hãy xem bạn đã làm tròn ở bước nào.
+
 ### Nhận biết
 
 :::exercise Nhận biết
@@ -194,7 +192,7 @@ b) Có bao nhiêu gia đình có từ 3 con trở lên?
 ::hint
 **Kiến thức:** tần số là số lần xuất hiện; tổng các tần số bằng cỡ mẫu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đếm số lần xuất hiện của $1, 2, 3, 4$.
 2. Cộng tần số của $3$ và $4$.
 
@@ -216,7 +214,7 @@ Lập bảng tần số và tần số tương đối ghép nhóm với các nh�
 ::hint
 **Kiến thức:** số $x$ thuộc nhóm $[a; b)$ khi $a\leq x<b$; $f_i=\dfrac{m_i}{n}\cdot100\%$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Đếm số số liệu trong mỗi nhóm, kiểm tra tổng bằng $20$.
 2. Chia mỗi tần số cho $20$.
 
@@ -236,7 +234,7 @@ Giả sử số con trong 25 gia đình có bảng tần số: giá trị $1, 2,
 ::hint
 **Kiến thức:** $f_i=\dfrac{m_i}{n}\cdot100\%$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia mỗi tần số cho $25$.
 2. Kiểm tra tổng bằng $100\%$.
 
@@ -253,8 +251,6 @@ Ta có bảng tần số tương đối:
 Kiểm tra: $28\%+48\%+20\%+4\%=100\%$.
 
 Vậy các giá trị $1, 2, 3, 4$ có tần số tương đối lần lượt là $28\%, 48\%, 20\%, 4\%$.
-
-**Đáp số.** $28\%$, $48\%$, $20\%$, $4\%$.
 :::
 
 :::exercise Thông hiểu
@@ -267,7 +263,7 @@ b) Nên dùng biểu đồ cột hay biểu đồ đoạn thẳng cho dữ liệ
 ::hint
 **Kiến thức:** tổng các tần số bằng cỡ mẫu; biểu đồ đoạn thẳng chỉ dùng cho giá trị là số.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Lấy $36$ trừ ba tần số đã biết.
 2. Tên môn có phải là số không?
 
@@ -285,7 +281,7 @@ Biểu đồ tần số dạng đoạn thẳng về số lỗi chính tả của
 ::hint
 **Kiến thức:** điểm $(x_i; m_i)$ cho giá trị $x_i$ và tần số $m_i$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Cộng các tung độ để được cỡ mẫu.
 2. Cộng các tích $x\cdot m$.
 
@@ -295,8 +291,6 @@ Ta có $n=4+9+7+3+1=24$. Tổng số lỗi là
 $$0\cdot4+1\cdot9+2\cdot7+3\cdot3+4\cdot1=36.$$
 
 Vậy nhóm có $24$ học sinh, mắc $36$ lỗi.
-
-**Đáp số.** $24$ học sinh; $36$ lỗi.
 :::
 
 ### Vận dụng
@@ -307,7 +301,7 @@ Giả sử khảo sát tại hai cổng trường: cổng 1 có $160$ người �
 ::hint
 **Kiến thức:** hai mẫu có cỡ khác nhau thì so sánh tần số tương đối.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính tỉ lệ không đội mũ ở mỗi cổng.
 2. So sánh.
 
@@ -315,8 +309,6 @@ Giả sử khảo sát tại hai cổng trường: cổng 1 có $160$ người �
 Ta có $\dfrac{12}{160}\cdot100\%=7{,}5\%$ và $\dfrac{9}{90}\cdot100\%=10\%$.
 
 Vậy cổng 2 có tỉ lệ không đội mũ cao hơn ($10\%>7{,}5\%$) nên cần tuyên truyền nhiều hơn, dù số người vi phạm ít hơn.
-
-**Đáp số.** Cổng 2 ($10\%$ so với $7{,}5\%$).
 :::
 
 :::exercise Vận dụng
@@ -325,11 +317,14 @@ Giả sử lớp 9C (40 học sinh) có $14$ bạn ngủ từ 8 giờ trở lên
 ::hint
 **Kiến thức:** hai mẫu có cỡ khác nhau thì so sánh số lượng *so với* cỡ mẫu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính tỉ số giữa số bạn ngủ đủ và sĩ số mỗi lớp.
 2. So sánh hai tỉ số.
 
 ::solution
+
+Hãy đọc mỗi con số theo cách “bao nhiêu bạn trong tổng số bao nhiêu bạn”. Mẫu số sẽ cho thấy điểm khác nhau giữa hai lớp.
+
 Hai lớp có sĩ số khác nhau nên ta không so sánh số học sinh mà so sánh tần số tương đối (tỉ lệ) học sinh ngủ đủ giấc.
 
 Ở lớp 9C, tần số tương đối là $\dfrac{14}{40}=0{,}35=35\%$.
@@ -349,7 +344,7 @@ Một mẫu dữ liệu gồm 15 số, mỗi số là $1$, $2$ hoặc $3$. Tổn
 ::hint
 **Kiến thức:** gọi tần số của $1, 2, 3$ là $a, b, c$; dùng cỡ mẫu và tổng dữ liệu.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Viết $a+b+c=15$, $a+2b+3c=34$, $c=2a$.
 2. Thay $c=2a$ để còn hệ hai ẩn.
 
@@ -359,8 +354,6 @@ Gọi $a$, $b$, $c$ là tần số của $1$, $2$, $3$ ($a, b, c\in\mathbb{N}$).
 Thay $c=2a$, ta được $3a+b=15$ và $7a+2b=34$. Thay $b=15-3a$ vào phương trình sau: $7a+30-6a=34$, suy ra $a=4$, do đó $b=3$, $c=8$.
 
 Vậy các giá trị $1, 2, 3$ có tần số lần lượt là $4, 3, 8$.
-
-**Đáp số.** $4$, $3$, $8$.
 :::
 
 ### Vận dụng cao
@@ -371,7 +364,7 @@ Một biểu đồ hình quạt tròn biểu diễn kết quả khảo sát 120 
 ::hint
 **Kiến thức:** góc $=f\cdot360^\circ$, nên $f=\dfrac{\text{góc}}{360^\circ}$; ba góc có tổng $360^\circ$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính góc của A và B từ tổng $360^\circ-72^\circ$.
 2. Đổi mỗi góc thành tần số: $m=\dfrac{\text{góc}}{360^\circ}\cdot120$.
 
@@ -383,8 +376,6 @@ Do đó số người mỗi nhóm là
 $$\frac{192}{360}\cdot120=64,\qquad \frac{96}{360}\cdot120=32,\qquad \frac{72}{360}\cdot120=24.$$
 
 Vậy nhóm A có $64$ người, nhóm B có $32$ người, nhóm C có $24$ người.
-
-**Đáp số.** $64$, $32$, $24$.
 :::
 
 :::exercise Vận dụng cao
@@ -397,10 +388,10 @@ $n/4+6=2(n+6)/5$ nên $n=24$. Có 6 điểm 8, còn 18 lượt chia theo tỉ l�
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Bảng tần số và biểu đồ tần số](lesson:frequency-tables-charts)
 - [Bảng tần số tương đối và biểu đồ tần số tương đối](lesson:relative-frequency-tables)
 - [Bảng tần số, tần số tương đối ghép nhóm và biểu đồ](lesson:grouped-frequency-tables)
 
-Làm [bài kiểm tra ôn chương](review:g9-frequency), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-frequency). Bạn cũng có thể chọn mức luyện tập bên dưới.

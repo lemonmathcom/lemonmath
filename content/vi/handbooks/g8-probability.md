@@ -3,14 +3,12 @@ title: "Xác suất của biến cố (lớp 8)"
 slug: xac-suat-cua-bien-co-lop-8
 grade: 8
 chapter: g8-probability
-description: "Ôn Toán lớp 8 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một trò chơi công bằng không nhất thiết có các kết quả giống nhau. Bạn hãy dùng xác suất để thiết kế sự công bằng."
+description: "Toán lớp 8 • Xác suất của biến cố (lớp 8). Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một trò chơi công bằng không nhất thiết có các kết quả giống nhau. Bạn hãy dùng xác suất để thiết kế sự công bằng.
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Trong $72$ lần gieo hai con xúc xắc, có $15$ lần tổng số chấm bằng $7$. Dùng kết quả này để dự đoán cho $600$ lần gieo, bạn có được cùng con số như khi tính theo lí thuyết không?
 
 ## Kiến thức cần nhớ
 
@@ -41,7 +39,7 @@ Tung một đồng xu cân đối hai lần. Tính xác suất của biến cố
 
 **Kiến thức:** liệt kê $4$ kết quả $SS$, $SN$, $NS$, $NN$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chọn các kết quả thuận lợi cho từng biến cố.
 2. Tính tỉ số với $n=4$.
 
@@ -54,8 +52,6 @@ Biến cố "hai mặt khác nhau" có các kết quả thuận lợi là $SN$ v
 Biến cố "cả hai mặt đều ngửa" có một kết quả thuận lợi là $NN$, tức là $k=1$. Xác suất là $\dfrac14$.
 
 Vậy xác suất của biến cố "hai mặt khác nhau" là $\dfrac12$ và của biến cố "cả hai mặt đều ngửa" là $\dfrac14$.
-
-**Đáp số.** $\dfrac12$; $\dfrac14$.
 :::
 
 ### Dạng 2. Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng
@@ -65,7 +61,7 @@ Giả sử trong $40$ ngày hè có $14$ ngày nắng nóng. Ước lượng xá
 
 **Kiến thức:** xác suất thực nghiệm rồi nhân với số ngày.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\dfrac{14}{40}$.
 2. Nhân với $60$.
 
@@ -74,8 +70,6 @@ Giả sử trong $40$ ngày hè có $14$ ngày nắng nóng. Ước lượng xá
 Xác suất thực nghiệm là $\dfrac{14}{40}=35\%$. Số ngày nắng nóng dự đoán là $60\cdot0{,}35=21$.
 
 Vậy xác suất khoảng $35\%$ và dự đoán khoảng $21$ ngày nắng nóng.
-
-**Đáp số.** $35\%$; khoảng $21$ ngày.
 :::
 
 ### Dạng 3. Liệt kê kết quả có thể
@@ -109,22 +103,48 @@ Vậy xác suất thực nghiệm là $\dfrac15$, hơi lớn hơn xác suất l�
 ## Những lỗi dễ mắc
 
 :::warning
-**Coi các kết quả không đồng khả năng là đồng khả năng.** **Dòng sai** tung hai đồng xu có $3$ kết quả "hai ngửa", "hai sấp", "một ngửa một sấp", nên xác suất "một ngửa một sấp" là $\dfrac13$. **Vì sao?** "một ngửa một sấp" gồm hai kết quả $SN$ và $NS$ nên khả năng gấp đôi các kết quả còn lại. **Sửa lại** Có $4$ kết quả đồng khả năng và xác suất là $\dfrac24=\dfrac12$.
+**Coi các kết quả không đồng khả năng là đồng khả năng.**
+
+**Dễ nhầm.** Tung hai đồng xu có $3$ kết quả "hai ngửa", "hai sấp", "một ngửa một sấp", nên xác suất "một ngửa một sấp" là $\dfrac13$.
+
+**Vì sao?** "một ngửa một sấp" gồm hai kết quả $SN$ và $NS$ nên khả năng gấp đôi các kết quả còn lại.
+
+**Sửa lại.** Có $4$ kết quả đồng khả năng và xác suất là $\dfrac24=\dfrac12$.
 :::
 
 :::warning
-**Cho rằng xác suất thực nghiệm phải bằng xác suất lí thuyết.** **Dòng sai** tung đồng xu $10$ lần thì phải ra đúng $5$ lần ngửa. **Vì sao?** Với số lần thử nhỏ, kết quả dao động; chỉ khi số lần thử lớn, xác suất thực nghiệm mới gần xác suất lí thuyết. **Sửa lại** $7$ lần ngửa trong $10$ lần là hoàn toàn bình thường.
+**Cho rằng xác suất thực nghiệm phải bằng xác suất lí thuyết.**
+
+**Dễ nhầm.** Tung đồng xu $10$ lần thì phải ra đúng $5$ lần ngửa.
+
+**Vì sao?** Với số lần thử nhỏ, kết quả dao động; chỉ khi số lần thử lớn, xác suất thực nghiệm mới gần xác suất lí thuyết.
+
+**Sửa lại.** $7$ lần ngửa trong $10$ lần là hoàn toàn bình thường.
 :::
 
 :::warning
-**Lấy tỉ số thuận lợi trên không thuận lợi.** **Dòng sai** $P(\text{đỏ})=\dfrac37$ khi hộp có $3$ bi đỏ và $7$ bi khác. **Vì sao?** Mẫu số phải là tổng số kết quả có thể $3+7=10$. **Sửa lại** $P(\text{đỏ})=\dfrac{3}{10}$.
+**Lấy tỉ số thuận lợi trên không thuận lợi.**
+
+**Dễ nhầm.** $P(\text{đỏ})=\dfrac37$ khi hộp có $3$ bi đỏ và $7$ bi khác.
+
+**Vì sao?** Mẫu số phải là tổng số kết quả có thể $3+7=10$.
+
+**Sửa lại.** $P(\text{đỏ})=\dfrac{3}{10}$.
 :::
 
 :::warning
-**Tin rằng kết quả trước ảnh hưởng lần sau.** **Dòng sai** sau $5$ lần liên tiếp ra mặt sấp thì lần sau nhiều khả năng ra mặt ngửa hơn. **Vì sao?** Các lần tung độc lập nhau, đồng xu không "nhớ" kết quả trước. **Sửa lại** Xác suất ra mặt ngửa vẫn là $\dfrac12$.
+**Tin rằng kết quả trước ảnh hưởng lần sau.**
+
+**Dễ nhầm.** Sau $5$ lần liên tiếp ra mặt sấp thì lần sau nhiều khả năng ra mặt ngửa hơn.
+
+**Vì sao?** Các lần tung độc lập nhau, đồng xu không "nhớ" kết quả trước.
+
+**Sửa lại.** Xác suất ra mặt ngửa vẫn là $\dfrac12$.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Đổi số lần thử nhưng giữ nguyên mô hình. Theo bạn, đại lượng nào có thể thay đổi và xác suất lí thuyết nào vẫn giữ nguyên?
 
 ### Nhận biết
 
@@ -134,7 +154,7 @@ Gieo một con xúc xắc cân đối. Nêu các kết quả có thể, các k�
 ::hint
 **Kiến thức:** $P(E)=\dfrac kn$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê $6$ kết quả có thể.
 2. Chọn các số chia hết cho $3$.
 
@@ -142,8 +162,6 @@ Gieo một con xúc xắc cân đối. Nêu các kết quả có thể, các k�
 Các kết quả có thể là $1$, $2$, $3$, $4$, $5$, $6$, nên $n=6$. Các kết quả thuận lợi là $3$ và $6$, nên $k=2$. Do đó xác suất là $\dfrac26=\dfrac13$.
 
 Vậy xác suất là $\dfrac13$.
-
-**Đáp số.** $\dfrac13$.
 :::
 
 :::exercise Nhận biết
@@ -152,7 +170,7 @@ Tung một đồng xu $50$ lần, được $27$ lần ngửa. Tính xác suất 
 ::hint
 **Kiến thức:** xác suất thực nghiệm bằng số lần xảy ra chia cho số lần thử.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính số lần sấp.
 2. Tính hai xác suất thực nghiệm.
 
@@ -160,8 +178,6 @@ Tung một đồng xu $50$ lần, được $27$ lần ngửa. Tính xác suất 
 Số lần sấp là $50-27=23$. Xác suất thực nghiệm của ngửa là $\dfrac{27}{50}=54\%$; của sấp là $\dfrac{23}{50}=46\%$. Cả hai gần $50\%$.
 
 Vậy $54\%$ và $46\%$, gần xác suất lí thuyết $50\%$.
-
-**Đáp số.** $54\%$; $46\%$.
 :::
 
 ### Thông hiểu
@@ -172,7 +188,7 @@ Nhà máy kiểm tra ngẫu nhiên $250$ bóng đèn và thấy $5$ bóng hỏng
 ::hint
 **Kiến thức:** dự đoán bằng $n\cdot p$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính xác suất thực nghiệm $\dfrac{5}{250}$.
 2. Nhân với $20\,000$.
 
@@ -180,8 +196,6 @@ Nhà máy kiểm tra ngẫu nhiên $250$ bóng đèn và thấy $5$ bóng hỏng
 Xác suất thực nghiệm là $\dfrac{5}{250}=0{,}02=2\%$. Số bóng hỏng dự đoán là $20\,000\cdot0{,}02=400$.
 
 Vậy xác suất hỏng khoảng $2\%$ và lô có khoảng $400$ bóng hỏng.
-
-**Đáp số.** $2\%$; khoảng $400$ bóng.
 :::
 
 :::exercise Thông hiểu
@@ -190,7 +204,7 @@ Một hộp có $4$ bi trắng và $6$ bi đen, cùng kích thước. Lấy ng�
 ::hint
 **Kiến thức:** $n$ là tổng số bi.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $n=4+6$.
 2. Tính hai xác suất và cộng lại.
 
@@ -206,8 +220,6 @@ $$P(T)+P(D)=\frac25+\frac35=1.$$
 Kết quả này bằng $1$ vì $T$ và $D$ là hai biến cố đối nhau: mỗi lần lấy chắc chắn được một bi trắng hoặc một bi đen, không thể được cả hai.
 
 Vậy xác suất lấy được bi trắng là $\dfrac25$, bi đen là $\dfrac35$ và tổng hai xác suất bằng $1$.
-
-**Đáp số.** $\dfrac25$; $\dfrac35$; tổng bằng $1$.
 :::
 
 :::exercise Thông hiểu
@@ -222,7 +234,7 @@ c) $C$: "số $10$".
 ::hint
 **Kiến thức:** biến cố chắc chắn có xác suất $1$, biến cố không thể có xác suất $0$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê các kết quả thuận lợi.
 2. Chú ý các trường hợp đặc biệt.
 
@@ -236,8 +248,6 @@ b) Mọi số từ $1$ đến $8$ đều nhỏ hơn $9$. Có $k=8$ kết quả t
 c) Trên vòng quay không có số $10$. Có $k=0$ kết quả thuận lợi, nên $P(C)=\dfrac08=0$. Đây là biến cố không thể.
 
 Vậy $P(A)=\dfrac14$, $P(B)=1$, $P(C)=0$.
-
-**Đáp số.** a) $\dfrac14$. b) $1$. c) $0$.
 :::
 
 ### Vận dụng
@@ -248,7 +258,7 @@ Lớp 8A có $40$ học sinh, trong đó $18$ bạn nam. Chọn ngẫu nhiên m�
 ::hint
 **Kiến thức:** số học sinh nữ bằng tổng trừ số nam.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính số bạn nữ.
 2. Tính hai xác suất.
 
@@ -274,7 +284,7 @@ Một hộp có $5$ bi đỏ và $15$ bi xanh. Lấy ngẫu nhiên một bi, ghi
 ::hint
 **Kiến thức:** xác suất lí thuyết $\dfrac kn$; dự đoán bằng $n\cdot p$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính xác suất lí thuyết của bi đỏ.
 2. Nhân với $200$.
 
@@ -292,7 +302,7 @@ Lập các số có hai chữ số khác nhau từ các chữ số $1$, $2$, $3$
 ::hint
 **Kiến thức:** số chẵn có chữ số tận cùng chẵn.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Liệt kê các số có hai chữ số khác nhau.
 2. Đếm các số chẵn.
 
@@ -305,8 +315,6 @@ Xác suất của biến cố $A$ là $\dfrac26$. Chia cả tử và mẫu cho �
 $$P(A)=\frac26=\frac13.$$
 
 Vậy xác suất để số được chọn là số chẵn bằng $\dfrac13$.
-
-**Đáp số.** $\dfrac13$.
 :::
 
 ### Vận dụng cao
@@ -317,11 +325,14 @@ Gieo cùng lúc hai con xúc xắc $72$ lần; tổng số chấm bằng $7$ xu�
 ::hint
 **Kiến thức:** dự đoán bằng $n\cdot p$ với $p$ thực nghiệm hoặc lí thuyết.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $\dfrac{15}{72}$ và $72\cdot\dfrac16$.
 2. Tính $600\cdot\dfrac{15}{72}$ và $600\cdot\dfrac16$.
 
 ::solution
+
+Hãy giữ riêng hai cách ước tính. Một cách dựa trên những lần đã gieo, cách kia dựa trên các kết quả đồng khả năng của hai con xúc xắc cân đối.
+
 Gọi $A$ là biến cố "tổng số chấm của hai con xúc xắc bằng $7$".
 
 Xác suất thực nghiệm của $A$ là
@@ -338,8 +349,6 @@ $$600\cdot\frac16=100\ (\text{lần}).$$
 *Nhận xét.* $72$ lần thử còn ít nên xác suất thực nghiệm chưa đáng tin; với tổng cặp đồng khả năng ta nên dùng xác suất lí thuyết $\dfrac16$.
 
 Vậy xác suất thực nghiệm là $\dfrac{5}{24}$, lớn hơn xác suất lí thuyết $\dfrac16$; dự đoán theo thực nghiệm là $125$ lần, còn theo lí thuyết là $100$ lần.
-
-**Đáp số.** $\dfrac{5}{24}$; $125$ lần so với $100$ lần.
 :::
 
 :::exercise Vận dụng cao
@@ -354,9 +363,9 @@ Gọi $n$ là số bi vàng thêm vào. Ta có $\frac{3+n}{8+n}=\frac23$, suy ra
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số](lesson:possible-favourable-outcomes)
 - [Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng](lesson:experimental-theoretical-probability)
 
-Làm [bài kiểm tra ôn chương](review:g8-probability), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-probability). Bạn cũng có thể chọn mức luyện tập bên dưới.

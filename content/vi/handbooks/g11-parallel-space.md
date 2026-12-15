@@ -3,14 +3,12 @@ title: "Quan hệ song song trong không gian"
 slug: quan-he-song-song-trong-khong-gian-lop-11
 grade: 11
 chapter: parallel-space
-description: "Ôn Toán lớp 11 qua 4 ví dụ và 10 bài luyện có gợi ý, lời giải. Một mặt phẳng cắt ba cạnh bên của hình chóp. Làm sao biết thiết diện song song với đáy nếu bạn chỉ có các tỉ số độ dài trên ba cạnh ấy?"
+description: "Toán lớp 11 • Quan hệ song song trong không gian. Học qua 4 ví dụ và tự thử sức với 10 bài tập có gợi ý và lời giải từng bước."
 ---
 
 ## Mở đầu
 
-Một mặt phẳng cắt ba cạnh bên của hình chóp. Làm sao biết thiết diện song song với đáy nếu bạn chỉ có các tỉ số độ dài trên ba cạnh ấy?
-
-**Cách tự kiểm tra.** Đọc đề của từng ví dụ và viết ra bước đầu tiên trước khi xem cách làm. Nếu bạn chọn một hướng khác, hãy thử lại bằng dữ kiện của đề. Ở phần luyện tập, chỉ mở gợi ý sau khi bạn đã xác định được chỗ mình mắc.
+Một người cao $1{,}7$ m có bóng dài $1{,}2$ m. Cùng lúc ấy, trên cùng mặt đất nằm ngang, bóng của tòa nhà bên cạnh dài $24$ m. Bạn có thể đo chiều cao tòa nhà mà không cần lên mái không?
 
 ## Kiến thức cần nhớ
 
@@ -50,11 +48,11 @@ Cho mặt phẳng $(P)$ và đường thẳng $l$ cắt $(P)$. Với mỗi đi�
 ### Dạng 1. Đường thẳng và mặt phẳng trong không gian
 
 :::example
-Cho hình chóp $S.ABCD$ có đáy là tứ giác $ABCD$ sao cho $AB$ cắt $CD$ tại $E$. Lấy điểm $M$ thuộc cạnh $SD$. Tìm giao điểm của đường thẳng $SC$ và mặt phẳng $(MAB)$.
+Cho hình chóp $S.ABCD$ có đáy là tứ giác lồi $ABCD$. Hai đường thẳng $AB$ và $CD$ cắt nhau tại $E$. Lấy $M$ nằm giữa $S$ và $D$. Tìm giao điểm của đường thẳng $SC$ và mặt phẳng $(MAB)$.
 
 **Kiến thức:** chọn mặt phẳng phụ chứa $SC$, đó là $(SCD)$; tìm giao tuyến của $(SCD)$ và $(MAB)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chỉ ra hai điểm chung $M$ và $E$.
 2. Tìm giao điểm của đường thẳng $ME$ với $SC$ trong $(SCD)$.
 
@@ -64,7 +62,7 @@ Cho hình chóp $S.ABCD$ có đáy là tứ giác $ABCD$ sao cho $AB$ cắt $CD$
 
 Điểm $M\in SD$ và $SD\subset(SCD)$ nên $M\in(SCD)$; đồng thời $M\in(MAB)$. Điểm $E\in CD$ và $CD\subset(SCD)$ nên $E\in(SCD)$; đồng thời $E\in AB$ và $AB\subset(MAB)$ nên $E\in(MAB)$. Hai điểm $M$, $E$ là hai điểm chung phân biệt, nên giao tuyến của $(SCD)$ và $(MAB)$ là đường thẳng $ME$.
 
-Trong mặt phẳng $(SCD)$, hai đường thẳng $ME$ và $SC$ cắt nhau tại một điểm $N$. Vì $N\in ME\subset(MAB)$ và $N\in SC$ nên $N$ là giao điểm của $SC$ với $(MAB)$.
+Vì đáy là tứ giác lồi nên $E$ nằm ngoài đoạn $CD$. Trong tam giác $DSC$, đường thẳng qua $M$ và song song với $SC$ phải cắt đoạn $DC$ tại một điểm nằm giữa $D$ và $C$. Do đó $ME$ không song song với $SC$. Hai đường thẳng này cùng nằm trong mặt phẳng $(SCD)$ nên cắt nhau tại một điểm $N$. Vì $N\in ME\subset(MAB)$ và $N\in SC$ nên $N$ là giao điểm của $SC$ với $(MAB)$.
 
 Vậy giao điểm của $SC$ và $(MAB)$ là $N=SC\cap ME$.
 
@@ -78,7 +76,7 @@ Cho hình chóp $S.ABCD$ có đáy là hình bình hành $ABCD$. Tìm giao tuy�
 
 **Kiến thức:** nếu hai mặt phẳng lần lượt chứa hai đường thẳng song song thì giao tuyến song song với chúng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chỉ ra $AD\parallel BC$.
 2. $S$ là điểm chung; giao tuyến qua $S$.
 
@@ -104,7 +102,7 @@ Cho hình chóp $S.ABCD$ có đáy là hình bình hành $ABCD$. Gọi $M$ là t
 
 **Kiến thức:** $BC\parallel AD$ nên $BC\parallel(ADM)$; $(SBC)\cap(ADM)=MN$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chứng minh $BC\parallel(ADM)$.
 2. Áp dụng tính chất 1 với mặt phẳng $(SBC)$.
 
@@ -128,8 +126,7 @@ Hình lăng trụ có đáy là đa giác $12$ cạnh có bao nhiêu đỉnh, c�
 
 **Kiến thức:** lăng trụ đáy $n$-giác có $2n$ đỉnh, $3n$ cạnh, $n+2$ mặt.
 
-**Gợi ý các bước:**
-1. Thay $n=12$.
+**Gợi ý.** Thay $n=12$.
 
 **Lời giải**
 
@@ -138,29 +135,53 @@ Xét hình lăng trụ có đáy là đa giác $n$ cạnh. Mỗi đáy có $n$ �
 Với $n=12$, ta có $2n=24$ đỉnh, $3n=36$ cạnh và $n+2=14$ mặt.
 
 Vậy hình lăng trụ có đáy là đa giác $12$ cạnh có $24$ đỉnh, $36$ cạnh và $14$ mặt.
-
-**Đáp số.** $24$ đỉnh, $36$ cạnh, $14$ mặt.
 :::
 
 ## Những lỗi dễ mắc
 
 :::warning
-**Cho rằng ba điểm bất kì xác định một mặt phẳng.** **Dòng sai** ba điểm thẳng hàng $A$, $B$, $C$ xác định duy nhất một mặt phẳng. **Vì sao?** Qua một đường thẳng có vô số mặt phẳng, như các trang sách mở quanh gáy sách. **Sửa lại** Ba điểm phải không thẳng hàng.
+**Cho rằng ba điểm bất kì xác định một mặt phẳng.**
+
+**Dễ nhầm.** Ba điểm thẳng hàng $A$, $B$, $C$ xác định duy nhất một mặt phẳng.
+
+**Vì sao?** Qua một đường thẳng có vô số mặt phẳng, như các trang sách mở quanh gáy sách.
+
+**Sửa lại.** Ba điểm phải không thẳng hàng.
 :::
 
 :::warning
-**Cho rằng hai đường thẳng không có điểm chung thì song song.** **Dòng sai** $AB$ và $CC'$ của hình hộp không có điểm chung nên song song. **Vì sao?** Chúng không đồng phẳng, nên chéo nhau. **Sửa lại** Song song cần cả điều kiện đồng phẳng.
+**Cho rằng hai đường thẳng không có điểm chung thì song song.**
+
+**Dễ nhầm.** $AB$ và $CC'$ của hình hộp không có điểm chung nên song song.
+
+**Vì sao?** Chúng không đồng phẳng, nên chéo nhau.
+
+**Sửa lại.** Song song cần cả điều kiện đồng phẳng.
 :::
 
 :::warning
-**Quên điều kiện $d\not\subset(P)$.** **Dòng sai** $d\parallel a$ và $a\subset(P)$ nên $d\parallel(P)$. **Vì sao?** $d$ có thể nằm trong $(P)$. **Sửa lại** Cần thêm $d\not\subset(P)$.
+**Quên điều kiện $d\not\subset(P)$.**
+
+**Dễ nhầm.** $d\parallel a$ và $a\subset(P)$ nên $d\parallel(P)$.
+
+**Vì sao?** $d$ có thể nằm trong $(P)$.
+
+**Sửa lại.** Cần thêm $d\not\subset(P)$.
 :::
 
 :::warning
-**Chỉ cần hai đường thẳng song song với $(Q)$ là đủ.** **Dòng sai** $(P)$ chứa hai đường thẳng $a\parallel b$ cùng song song với $(Q)$ nên $(P)\parallel(Q)$. **Vì sao?** Hai mặt phẳng cắt nhau theo đường thẳng $c$ chứa hai đường song song $a$, $b$ cùng song song với $c$. **Sửa lại** Hai đường thẳng phải cắt nhau.
+**Chỉ cần hai đường thẳng song song với $(Q)$ là đủ.**
+
+**Dễ nhầm.** $(P)$ chứa hai đường thẳng $a\parallel b$ cùng song song với $(Q)$ nên $(P)\parallel(Q)$.
+
+**Vì sao?** Hai mặt phẳng cắt nhau theo đường thẳng $c$ chứa hai đường song song $a$, $b$ cùng song song với $c$.
+
+**Sửa lại.** Hai đường thẳng phải cắt nhau.
 :::
 
 ## Tự luyện theo bốn mức
+
+**Tự kiểm tra.** Khi hai đường thẳng trên hình vẽ có vẻ cắt nhau, hãy tìm một mặt phẳng chứa cả hai. Nếu không có mặt phẳng ấy, bạn đang nhìn hai đường chéo nhau.
 
 ### Nhận biết
 
@@ -170,8 +191,7 @@ Hình chóp có đáy là đa giác $7$ cạnh có bao nhiêu mặt, cạnh và 
 ::hint
 **Kiến thức:** hình chóp đáy $n$-giác có $n+1$ mặt, $2n$ cạnh, $n+1$ đỉnh.
 
-**Gợi ý các bước:**
-1. Thay $n=7$.
+**Gợi ý.** Thay $n=7$.
 
 ::solution
 Hình chóp có đáy là đa giác $n$ cạnh gồm $n$ mặt bên (mỗi mặt bên là một tam giác) và $1$ mặt đáy; có $n$ cạnh đáy và $n$ cạnh bên; có $n$ đỉnh đáy và $1$ đỉnh chóp.
@@ -180,8 +200,6 @@ Với $n=7$:
 $$\text{số mặt}=n+1=8,\quad\text{số cạnh}=n+n=2n=14,\quad\text{số đỉnh}=n+1=8.$$
 
 Vậy hình chóp có đáy $7$ cạnh có $8$ mặt, $14$ cạnh và $8$ đỉnh.
-
-**Đáp số.** $8$ mặt, $14$ cạnh, $8$ đỉnh.
 :::
 
 :::exercise Nhận biết
@@ -190,8 +208,7 @@ Cùng một thời điểm, một cái cây thẳng đứng có bóng dài $12$ 
 ::hint
 **Kiến thức:** $\dfrac{\text{chiều cao}}{\text{bóng}}$ bằng nhau với mọi vật thẳng đứng.
 
-**Gợi ý các bước:**
-1. Lập tỉ lệ $\dfrac{h}{12}=\dfrac{2}{1{,}6}$.
+**Gợi ý.** Lập tỉ lệ $\dfrac{h}{12}=\dfrac{2}{1{,}6}$.
 
 ::solution
 Cùng một thời điểm, các tia nắng song song, nên bóng của các vật thẳng đứng trên mặt đất phẳng là hình chiếu song song của chúng. Phép chiếu song song giữ nguyên tỉ số độ dài, nên chiều cao và độ dài bóng của hai vật tỉ lệ với nhau.
@@ -203,8 +220,6 @@ Suy ra
 $$h=\frac{12\cdot2}{1{,}6}=15.$$
 
 Vậy cây cao $15$ m.
-
-**Đáp số.** Cây cao $15$ m.
 :::
 
 ### Thông hiểu
@@ -215,7 +230,7 @@ Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh $(ABB'A')\parallel(CDD'C')$.
 ::hint
 **Kiến thức:** điều kiện để hai mặt phẳng song song; các mặt của hình hộp là hình bình hành.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chứng minh $AB\parallel(CDD'C')$ và $AA'\parallel(CDD'C')$.
 2. $AB$ và $AA'$ cắt nhau tại $A$.
 
@@ -239,7 +254,7 @@ Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh $AB\parallel(CDD'C')$ và $AC\para
 ::hint
 **Kiến thức:** các mặt của hình hộp là hình bình hành; $d\parallel a\subset(P)$ và $d\not\subset(P)$ thì $d\parallel(P)$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. $AB\parallel CD$ và $CD\subset(CDD'C')$.
 2. $AC\parallel A'C'$ và $A'C'\subset(A'B'C'D')$.
 
@@ -261,8 +276,7 @@ Cho tứ diện $ABCD$. Chứng minh hai đường thẳng $AC$ và $BD$ chéo n
 ::hint
 **Kiến thức:** nếu hai đường thẳng đồng phẳng thì các điểm của chúng đồng phẳng.
 
-**Gợi ý các bước:**
-1. Giả sử $AC$ và $BD$ đồng phẳng rồi tìm mâu thuẫn.
+**Gợi ý.** Giả sử $AC$ và $BD$ đồng phẳng rồi tìm mâu thuẫn.
 
 ::solution
 Giả sử $AC$ và $BD$ nằm trong một mặt phẳng. Khi đó bốn điểm $A$, $B$, $C$, $D$ đồng phẳng, mâu thuẫn với $ABCD$ là tứ diện. Vậy $AC$ và $BD$ chéo nhau.
@@ -278,7 +292,7 @@ Ba mặt phẳng song song cắt hai cát tuyến $d$, $d'$ tại $A$, $B$, $C$ 
 ::hint
 **Kiến thức:** $\dfrac{AB}{AC}=\dfrac{A'B'}{A'C'}$ với $AC=AB+BC$.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính $AC$.
 2. Tính $A'B'$ rồi $B'C'=A'C'-A'B'$.
 
@@ -294,8 +308,6 @@ $$\frac{A'B'}{24}=\frac38\ \Rightarrow\ A'B'=\frac38\cdot24=9.$$
 Vì $B'$ nằm giữa $A'$ và $C'$ nên $B'C'=A'C'-A'B'=24-9=15$.
 
 Vậy $A'B'=9$ và $B'C'=15$.
-
-**Đáp số.** $A'B'=9$, $B'C'=15$.
 :::
 
 :::exercise Vận dụng
@@ -304,7 +316,7 @@ Giả sử ba tấm ván song song của một giá sách chia một thanh gỗ 
 ::hint
 **Kiến thức:** theo Thalès trong không gian, cả hai thanh được chia theo cùng tỉ lệ.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Chia $1{,}2$ m theo tỉ lệ $3:5$.
 2. Chia $2{,}4$ m theo cùng tỉ lệ.
 
@@ -322,8 +334,6 @@ $$\frac38\cdot2{,}4=0{,}9\ \text{(m)},$$
 và đoạn dưới dài $2{,}4-0{,}9=1{,}5$ m.
 
 Vậy thanh $1{,}2$ m được chia thành các đoạn $0{,}45$ m và $0{,}75$ m; thanh $2{,}4$ m được chia thành các đoạn $0{,}9$ m và $1{,}5$ m.
-
-**Đáp số.** Thanh $1{,}2$ m: $0{,}45$ m và $0{,}75$ m; thanh $2{,}4$ m: $0{,}9$ m và $1{,}5$ m.
 :::
 
 :::exercise Vận dụng
@@ -340,7 +350,7 @@ d) Có đúng $3$ mặt phẳng đi qua ba trong bốn điểm đã cho.
 ::hint
 **Kiến thức:** nếu hai đường thẳng cắt nhau thì chúng cùng nằm trên một mặt phẳng.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. b) Nếu $AB$ cắt $CD$ thì bốn điểm có đồng phẳng không?
 2. c) $A$, $B$ là hai điểm chung.
 3. d) Đếm các bộ ba.
@@ -367,11 +377,14 @@ Vào một thời điểm, một người cao $1{,}7$ m đứng thẳng có bón
 ::hint
 **Kiến thức:** tỉ số chiều cao trên bóng bằng nhau với mọi vật thẳng đứng cùng lúc.
 
-**Gợi ý các bước:**
+**Các bước gợi ý**
 1. Tính tỉ số $\dfrac{1{,}7}{1{,}2}$.
 2. Nhân với $24$.
 
 ::solution
+
+Hãy nối đỉnh của mỗi vật với đầu mút bóng của nó. Trên mặt đất nằm ngang, hai tam giác vuông tạo thành có cùng góc nghiêng của tia nắng.
+
 Cùng một thời điểm, các tia nắng song song, nên chiều cao của vật thẳng đứng tỉ lệ với độ dài bóng của nó trên mặt đất phẳng.
 
 Gọi $h$ (m) là chiều cao của toà nhà ($h>0$). Ta có
@@ -381,8 +394,6 @@ Suy ra
 $$h=\frac{24\cdot1{,}7}{1{,}2}=34.$$
 
 Vậy toà nhà cao $34$ m.
-
-**Đáp số.** $34$ m.
 :::
 
 :::exercise Vận dụng cao
@@ -395,7 +406,7 @@ Trong $SAB,SAC$, $MN\parallel AB$, $MP\parallel AC$. Hai cặp đường cắt n
 
 ## Học tiếp
 
-Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài luyện trong cẩm nang được tuyển chọn, biên tập và bổ sung từ những bài học sau của Lemonmath.
+Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần đó trong các bài học gốc của Lemonmath.
 
 - [Đường thẳng và mặt phẳng trong không gian](lesson:lines-planes-space)
 - [Hai đường thẳng song song](lesson:parallel-lines-space)
@@ -403,4 +414,4 @@ Chọn bài tương ứng với bước bạn cần ôn. Các ví dụ và bài 
 - [Hai mặt phẳng song song](lesson:parallel-planes)
 - [Phép chiếu song song](lesson:parallel-projection)
 
-Làm [bài kiểm tra ôn chương](review:parallel-space), rồi chọn mức luyện phù hợp bên dưới.
+Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:parallel-space). Bạn cũng có thể chọn mức luyện tập bên dưới.
