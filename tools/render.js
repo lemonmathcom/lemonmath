@@ -321,7 +321,8 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
 
 function addHeadingIds(html, store, list, prefix = '') {
   const seen = {};
-  return html.replace(/<h([23])(?:\s[^>]*)?>([\s\S]*?)<\/h\1>/g, (m, level, inner) => {
+  const appendix = html.indexOf('<section class="print-answers"');
+  return html.replace(/<h([23])(?:\s[^>]*)?>([\s\S]*?)<\/h\1>/g, (m, level, inner, offset) => {
     const plain = inner
       .replace(/⟦M(\d+)⟧/g, (x, i) => ' ' + store[+i].tex.replace(/[\\{}^_$]/g, '') + ' ')
       .replace(/<[^>]+>/g, '')
@@ -329,7 +330,12 @@ function addHeadingIds(html, store, list, prefix = '') {
     const base = slugify(plain) || 'section';
     seen[base] = (seen[base] || 0) + 1;
     const id = prefix + (seen[base] > 1 ? base + '-' + seen[base] : base);
-    if (level === '2') list.push({ id, html: inner });
+    if (level === '2' && (appendix < 0 || offset < appendix)) {
+      // The on-screen contents list already supplies its own numbering.
+      const number = /^(\d+)\.\s+/.exec(inner);
+      const label = number && Number(number[1]) === list.length + 1 ? inner.slice(number[0].length) : inner;
+      list.push({ id, html: label });
+    }
     return '<h' + level + ' id="' + id + '">' + inner + '</h' + level + '>';
   });
 }
