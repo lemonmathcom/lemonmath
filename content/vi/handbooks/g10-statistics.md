@@ -100,7 +100,7 @@ Nhận xét: cộng cùng một số $c$ vào mọi giá trị thì $\bar x$ tă
 :::example Phân số và hai phép đo
 a) Tính sai số tuyệt đối và sai số tương đối của số gần đúng $0{,}78$ của $\dfrac79$.
 
-b) Một bình nước được đo có dung tích $2{,}35 \pm 0{,}01$ lít; một bể chứa được đo có dung tích $1\,250 \pm 5$ lít. Phép đo nào chính xác hơn?
+b) Một bình nước được đo có dung tích $2{,}35 \pm 0{,}01$ lít; một bể chứa được đo có dung tích $1\,250 \pm 5$ lít. Phép đo nào có cận trên của sai số tương đối nhỏ hơn?
 
 **Lời giải.**
 a) Ta có $\dfrac79=0{,}777\ldots$ Sai số tuyệt đối là
@@ -112,9 +112,9 @@ $$\delta=\frac{\Delta}{0{,}78}=\frac{1}{450\cdot0{,}78}\approx0{,}0028=0{,}28\%.
 b) Sai số tương đối của hai phép đo thoả mãn
 $$\delta_1\le\frac{0{,}01}{2{,}35}\approx0{,}43\%,\qquad \delta_2\le\frac{5}{1\,250}=0{,}4\%.$$
 
-Vì $0{,}4\%<0{,}43\%$ nên phép đo bể chứa chính xác hơn.
+So với dung tích đo được, $5$ lít ở bể chứa chiếm tỉ lệ nhỏ hơn $0{,}01$ lít ở bình nước.
 
-Vậy ở ý a) $\Delta=\dfrac{1}{450}\approx0{,}00222$ và $\delta\approx0{,}28\%$; ở ý b) phép đo bể chứa chính xác hơn, dù độ chính xác $5$ lít của nó lớn hơn rất nhiều so với $0{,}01$ lít.
+Vậy ở ý a) $\Delta=\dfrac{1}{450}\approx0{,}00222$ và $\delta\approx0{,}28\%$; ở ý b) cận trên của sai số tương đối khi đo bể chứa là $0{,}4\%$, nhỏ hơn mức khoảng $0{,}43\%$ khi đo bình nước. Chỉ từ hai cận trên này, ta chưa thể kết luận phép đo nào có sai số tương đối thực tế nhỏ hơn.
 :::
 
 :::warning So sánh độ chính xác bằng $d$
@@ -351,7 +351,7 @@ Vậy a) $x=7$, $M_e=7$, $s\approx2{,}76$; b) điểm trung bình của cả hai
 ### Mức cơ bản
 
 :::exercise
-Đo chiều cao một cây nhiều lần, các kết quả đều nằm trong đoạn $[3{,}42; 3{,}50]$ (m). Hãy viết chiều cao $h$ của cây dưới dạng $h=\bar h\pm d$ và ước lượng sai số tương đối.
+Sau nhiều lần đo, người ta xác định được chiều cao thật của một cây nằm trong đoạn $[3{,}42; 3{,}50]$ (m). Lấy trung điểm của đoạn này làm giá trị gần đúng, hãy viết chiều cao $h$ dưới dạng $h=\bar h\pm d$ và tìm một cận trên của sai số tương đối.
 
 ::hint
 **Kiến thức:** chọn $\bar h$ là trung điểm đoạn, $d$ là nửa độ dài đoạn; $\delta\le\dfrac{d}{|\bar h|}$.
@@ -367,7 +367,7 @@ $$\bar h=\frac{3{,}42+3{,}50}{2}=3{,}46,\qquad d=\frac{3{,}50-3{,}42}{2}=0{,}04.
 Khi đó $h=3{,}46\pm0{,}04$ (m) và sai số tương đối thoả mãn
 $$\delta\le\frac{0{,}04}{3{,}46}\approx1{,}16\%.$$
 
-Vậy $h=3{,}46\pm0{,}04$ m với sai số tương đối không quá khoảng $1{,}16\%$.
+Vậy $h=3{,}46\pm0{,}04$ m với sai số tương đối không vượt quá $1{,}16\%$.
 
 **Đáp số.** $h=3{,}46\pm0{,}04$ m; $\delta\le1{,}16\%$.
 :::

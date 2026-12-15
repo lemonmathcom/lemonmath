@@ -353,16 +353,18 @@ a) $A=40^\circ$, $a=7$, $b=10$;
 b) $A=50^\circ$, $a=9$, $b=6$.
 
 **Lời giải.**
+Khi tính độ dài cạnh, hãy giữ nguyên giá trị góc trên máy tính. Các số đo góc ghi dưới đây đã được làm tròn đến hàng phần trăm của độ.
+
 a) Theo định lí sin,
 $$\sin B=\frac{b\sin A}{a}=\frac{10\sin40^\circ}{7}\approx0{,}9183.$$
 
 Có hai góc thoả mãn: $B_1\approx66{,}67^\circ$ và $B_2\approx180^\circ-66{,}67^\circ=113{,}33^\circ$. Cả hai đều dùng được vì $40^\circ+113{,}33^\circ<180^\circ$.
 
 Với $B_1\approx66{,}67^\circ$: $C_1\approx180^\circ-40^\circ-66{,}67^\circ=73{,}33^\circ$ và
-$$c_1=\frac{a\sin C_1}{\sin A}=\frac{7\sin73{,}33^\circ}{\sin40^\circ}\approx10{,}43.$$
+$$c_1=\frac{a\sin C_1}{\sin A}\approx\frac{7\sin73{,}33^\circ}{\sin40^\circ}\approx10{,}43.$$
 
 Với $B_2\approx113{,}33^\circ$: $C_2\approx180^\circ-40^\circ-113{,}33^\circ=26{,}67^\circ$ và
-$$c_2=\frac{7\sin26{,}67^\circ}{\sin40^\circ}\approx4{,}89.$$
+$$c_2=\frac{7\sin C_2}{\sin40^\circ}\approx\frac{7\sin26{,}67^\circ}{\sin40^\circ}\approx4{,}89.$$
 
 b) Theo định lí sin,
 $$\sin B=\frac{b\sin A}{a}=\frac{6\sin50^\circ}{9}\approx0{,}5107.$$
@@ -370,7 +372,7 @@ $$\sin B=\frac{b\sin A}{a}=\frac{6\sin50^\circ}{9}\approx0{,}5107.$$
 Vì $b<a$ nên $B<A$, do đó $B$ là góc nhọn: $B\approx30{,}71^\circ$. (Góc $180^\circ-30{,}71^\circ=149{,}29^\circ$ bị loại vì $50^\circ+149{,}29^\circ>180^\circ$.)
 
 Suy ra $C\approx180^\circ-50^\circ-30{,}71^\circ=99{,}29^\circ$ và
-$$c=\frac{a\sin C}{\sin A}=\frac{9\sin99{,}29^\circ}{\sin50^\circ}\approx11{,}59.$$
+$$c=\frac{a\sin C}{\sin A}\approx\frac{9\sin99{,}29^\circ}{\sin50^\circ}\approx11{,}59.$$
 
 Vậy ở câu a) có hai tam giác: $B\approx66{,}67^\circ$, $C\approx73{,}33^\circ$, $c\approx10{,}43$ hoặc $B\approx113{,}33^\circ$, $C\approx26{,}67^\circ$, $c\approx4{,}89$; ở câu b) có một tam giác: $B\approx30{,}71^\circ$, $C\approx99{,}29^\circ$, $c\approx11{,}59$.
 :::

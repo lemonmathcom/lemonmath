@@ -100,7 +100,7 @@ Note: adding the same number $c$ to every value increases $\bar x$ by $c$ but le
 :::example Estimating errors in fractions and measurements
 a) Find the absolute error and the relative error of the approximation $0.78$ to $\dfrac79$.
 
-b) A water bottle is measured to hold $2.35 \pm 0.01$ litres; a storage tank is measured to hold $1\,250 \pm 5$ litres. Which measurement is more accurate?
+b) A water bottle is measured to hold $2.35 \pm 0.01$ litres; a storage tank is measured to hold $1\,250 \pm 5$ litres. Which measurement has the smaller relative error bound?
 
 **Solution**
 
@@ -113,9 +113,9 @@ $$\delta=\frac{\Delta}{0.78}=\frac{1}{450\cdot0.78}\approx0.0028=0.28\%.$$
 b) The relative errors for the two measurements satisfy
 $$\delta_1\le\frac{0.01}{2.35}\approx0.43\%,\qquad \delta_2\le\frac{5}{1\,250}=0.4\%.$$
 
-Since $0.4\%<0.43\%$, the measurement of the tank is more accurate.
+The tank has the smaller relative error bound. Its absolute error could be as large as $5$ litres, but that is a smaller fraction of the measured volume than $0.01$ litres is for the bottle.
 
-So in a) $\Delta=\dfrac{1}{450}\approx0.00222$ and $\delta\approx0.28\%$; in b) the tank is measured more accurately, even though its error bound of $5$ litres is far larger than $0.01$ litres.
+So in a) $\Delta=\dfrac{1}{450}\approx0.00222$ and $\delta\approx0.28\%$; in b) the bounds are about $0.43\%$ for the bottle and $0.4\%$ for the tank. The bounds alone do not tell us which measurement has the smaller actual relative error.
 :::
 
 :::warning Comparing accuracy by $d$ alone
@@ -360,7 +360,7 @@ So a) $x=7$, $M=7$, $s\approx2.76$; b) the mean score of the two classes is abou
 ### Getting started
 
 :::exercise
-A tree is measured several times and every result lies in the interval $[3.42, 3.50]$ (m). Write the height $h$ of the tree in the form $h=\bar h\pm d$ and estimate the relative error.
+After measuring a tree several times, a surveyor establishes that its true height lies between $3.42$ m and $3.50$ m, inclusive. Use the midpoint to write the height $h$ in the form $h=\bar h\pm d$. Find an upper bound for the relative error.
 
 ::hint
 Take $\bar h$ as the interval midpoint and $d$ as half its width, then bound relative error with $\delta\le\dfrac{d}{|\bar h|}$.
@@ -376,7 +376,7 @@ $$\bar h=\frac{3.42+3.50}{2}=3.46,\qquad d=\frac{3.50-3.42}{2}=0.04.$$
 Then $h=3.46\pm0.04$ (m), and the relative error satisfies
 $$\delta\le\frac{0.04}{3.46}\approx1.16\%.$$
 
-So $h=3.46\pm0.04$ m, with relative error at most about $1.16\%$.
+So $h=3.46\pm0.04$ m, and the relative error cannot exceed $1.16\%$.
 
 **Answer.** $h=3.46\pm0.04$ m; $\delta\le1.16\%$.
 :::

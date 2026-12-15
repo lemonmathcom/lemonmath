@@ -362,16 +362,18 @@ b) $A=50^\circ$, $a=9$, $b=6$.
 
 **Solution**
 
+Keep the full precision of each angle on your calculator when finding the sides. The angles shown below are rounded to two decimal places.
+
 a) By the sine rule,
 $$\sin B=\frac{b\sin A}{a}=\frac{10\sin40^\circ}{7}\approx0.9183.$$
 
 Two angles have this sine: $B_1\approx66.67^\circ$ and $B_2\approx180^\circ-66.67^\circ=113.33^\circ$. Both are possible, because $40^\circ+113.33^\circ<180^\circ$.
 
 With $B_1\approx66.67^\circ$: $C_1\approx180^\circ-40^\circ-66.67^\circ=73.33^\circ$ and
-$$c_1=\frac{a\sin C_1}{\sin A}=\frac{7\sin73.33^\circ}{\sin40^\circ}\approx10.43.$$
+$$c_1=\frac{a\sin C_1}{\sin A}\approx\frac{7\sin73.33^\circ}{\sin40^\circ}\approx10.43.$$
 
 With $B_2\approx113.33^\circ$: $C_2\approx180^\circ-40^\circ-113.33^\circ=26.67^\circ$ and
-$$c_2=\frac{7\sin26.67^\circ}{\sin40^\circ}\approx4.89.$$
+$$c_2=\frac{7\sin C_2}{\sin40^\circ}\approx\frac{7\sin26.67^\circ}{\sin40^\circ}\approx4.89.$$
 
 b) By the sine rule,
 $$\sin B=\frac{b\sin A}{a}=\frac{6\sin50^\circ}{9}\approx0.5107.$$
@@ -379,7 +381,7 @@ $$\sin B=\frac{b\sin A}{a}=\frac{6\sin50^\circ}{9}\approx0.5107.$$
 Since $b<a$, we have $B<A$, so $B$ is acute: $B\approx30.71^\circ$. (The angle $180^\circ-30.71^\circ=149.29^\circ$ is rejected because $50^\circ+149.29^\circ>180^\circ$.)
 
 Hence $C\approx180^\circ-50^\circ-30.71^\circ=99.29^\circ$ and
-$$c=\frac{a\sin C}{\sin A}=\frac{9\sin99.29^\circ}{\sin50^\circ}\approx11.59.$$
+$$c=\frac{a\sin C}{\sin A}\approx\frac{9\sin99.29^\circ}{\sin50^\circ}\approx11.59.$$
 
 So in part a) there are two triangles: $B\approx66.67^\circ$, $C\approx73.33^\circ$, $c\approx10.43$, or $B\approx113.33^\circ$, $C\approx26.67^\circ$, $c\approx4.89$; in part b) there is one triangle: $B\approx30.71^\circ$, $C\approx99.29^\circ$, $c\approx11.59$.
 :::
