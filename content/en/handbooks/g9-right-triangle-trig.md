@@ -1,0 +1,399 @@
+---
+title: "Trigonometric ratios and right-triangle relations"
+slug: trigonometric-ratios-and-right-triangle-relations-grade-9
+grade: 9
+chapter: g9-right-triangle-trig
+description: "Review Grade 9 maths with 4 worked examples and 10 practice problems with hints and solutions. Can an altitude reveal an unknown angle? Connect metric relations with trigonometric ratios."
+---
+
+## Getting started
+
+Can an altitude reveal an unknown angle? Connect metric relations with trigonometric ratios.
+
+**Check your thinking.** Write down a first step for each example before reading the method. If you choose a different route, test your result against the original information. In the practice section, open a hint once you can say where you got stuck.
+
+## Key ideas
+
+:::definition Trigonometric ratios of an acute angle
+In a right-angled triangle with an acute angle $\alpha$:
+$$\sin\alpha=\frac{\text{opposite}}{\text{hypotenuse}},\quad \cos\alpha=\frac{\text{adjacent}}{\text{hypotenuse}},\quad \tan\alpha=\frac{\text{opposite}}{\text{adjacent}},\quad \cot\alpha=\frac{\text{adjacent}}{\text{opposite}}.$$
+:::
+
+:::theorem Complementary angles
+If $\alpha+\beta=90^\circ$, then
+$$\sin\alpha=\cos\beta,\quad \cos\alpha=\sin\beta,\quad \tan\alpha=\cot\beta,\quad \cot\alpha=\tan\beta.$$
+:::
+
+:::theorem Relations between sides and angles in a right-angled triangle
+In triangle $ABC$ with a right angle at $A$:
+- Each leg equals the hypotenuse times the sine of the opposite angle, or times the cosine of the adjacent angle:
+$$b=a\sin B=a\cos C,\qquad c=a\sin C=a\cos B.$$
+- Each leg equals the other leg times the tangent of the opposite angle, or times the cotangent of the adjacent angle:
+$$b=c\tan B=c\cot C,\qquad c=b\tan C=b\cot B.$$
+:::
+
+## Four worked problems
+
+### Problem 1. Trigonometric ratios of acute angles
+
+:::example
+Without a calculator, evaluate $M=\dfrac{\sin32^\circ}{\cos58^\circ}+\tan17^\circ\cdot\tan73^\circ$.
+
+**What you need:** complementary angles and $\tan\alpha\cdot\cot\alpha=1$.
+
+**Steps:**
+1. Write $\cos58^\circ=\sin32^\circ$.
+2. Write $\tan73^\circ=\cot17^\circ$.
+
+**Solution**
+
+Since $58^\circ+32^\circ=90^\circ$, we have $\cos58^\circ=\sin32^\circ$.
+
+Since $73^\circ+17^\circ=90^\circ$, we have $\tan73^\circ=\cot17^\circ$. Also $\tan17^\circ\cdot\cot17^\circ=1$.
+
+Hence
+$$M=\frac{\sin32^\circ}{\sin32^\circ}+\tan17^\circ\cdot\cot17^\circ=1+1=2.$$
+
+So $M=2$.
+
+**Answer.** $M=2$.
+:::
+
+### Problem 2. Relations between sides and angles in a right-angled triangle, with applications
+
+:::example
+Solve triangle $ABC$ with a right angle at $A$, given $AC=4$ cm and $\angle B=50^\circ$ (sides to two decimal places).
+
+**What you need:** $c=b\cot B$; $b=a\sin B$.
+
+**Steps:**
+1. $\angle C=90^\circ-50^\circ$.
+2. $AB=AC\cot B=\dfrac{AC}{\tan B}$; $BC=\dfrac{AC}{\sin B}$.
+
+**Solution**
+
+Consider triangle $ABC$ with a right angle at $A$. We need to find $\widehat C$, $AB$ and $BC$.
+
+Since $\widehat B+\widehat C=90^\circ$, we have $\widehat C=90^\circ-50^\circ=40^\circ$.
+
+For the angle $B$, the side $AC$ is opposite and the side $AB$ is adjacent. We have $AC=AB\cdot\tan B$, so
+$$AB=\frac{AC}{\tan B}=\frac{4}{\tan50^\circ}\approx3.36\ \text{(cm)}.$$
+
+We have $AC=BC\cdot\sin B$, so
+$$BC=\frac{AC}{\sin B}=\frac{4}{\sin50^\circ}\approx5.22\ \text{(cm)}.$$
+
+So $\widehat C=40^\circ$, $AB\approx3.36$ cm, $BC\approx5.22$ cm.
+
+**Answer.** $\widehat{C}=40^\circ$, $AB\approx3.36$ cm, $BC\approx5.22$ cm.
+:::
+
+### Problem 3. Finding the four ratios
+
+:::example
+Triangle $ABC$ has a right angle at $A$, $AB=8$ cm and $AC=6$ cm. Find the trigonometric ratios of angle $B$.
+
+**Solution**
+
+In the right-angled triangle $ABC$, $BC^2=AB^2+AC^2$ (Pythagoras' theorem). For angle $B$, the opposite side is $AC$ and the adjacent side is $AB$. Hence
+
+$$BC=\sqrt{8^2+6^2}=\sqrt{100}=10;\qquad \sin B=\frac{6}{10}=\frac35,\quad \cos B=\frac{8}{10}=\frac45,\quad \tan B=\frac68=\frac34,\quad \cot B=\frac86=\frac43.$$
+
+So $\sin B=\dfrac35$, $\cos B=\dfrac45$, $\tan B=\dfrac34$, $\cot B=\dfrac43$.
+:::
+
+### Problem 4. Given the hypotenuse and an acute angle
+
+:::example
+Triangle $ABC$ has a right angle at $A$, $BC=12$ cm and $\angle B=40^\circ$. Find $AC$ and $AB$ (rounded to two decimal places).
+
+**Solution**
+
+Applying the side–angle relations to triangle $ABC$ with a right angle at $A$ ($AC$ is opposite angle $B$, $AB$ is adjacent to it), we get
+
+$$AC=BC\sin B=12\sin40^\circ\approx7.71;\qquad AB=BC\cos B=12\cos40^\circ\approx9.19.$$
+
+So $AC\approx7.71$ cm and $AB\approx9.19$ cm.
+:::
+
+## Common mistakes
+
+:::warning
+**Mixing up opposite and adjacent.** Many people write, in a triangle with a right angle at $A$, $\sin C=\dfrac{AC}{BC}$. That is wrong, because the side opposite $C$ is $AB$. Right: $\sin C=\dfrac{AB}{BC}$.
+:::
+
+:::warning
+**Choosing the wrong ratio.** **Incorrect** $AC=BC\cos B$. **Why?** $AC$ is opposite angle $B$, so it goes with sine. **Correction** $AC=BC\sin B$ (or $BC\cos C$).
+:::
+
+:::warning
+**Putting the hypotenuse on top.** Some people write $\cos B=\dfrac{BC}{AB}$. This ratio is greater than $1$, but $\cos B<1$. Right: $\cos B=\dfrac{AB}{BC}$.
+:::
+
+:::warning
+**Dividing instead of multiplying.** **Incorrect** $AC=\dfrac{AB}{\tan B}$. **Why?** $\tan B=\dfrac{AC}{AB}$, so $AC=AB\tan B$. **Correction** Divide only when the side you want is in the denominator, for example $BC=\dfrac{AC}{\sin B}$.
+:::
+
+## Practice at four levels
+
+### Recall
+
+:::exercise Recall
+Triangle $ABC$ has a right angle at $A$, $BC=8$ cm and $\angle C=30^\circ$. Find $AB$ and $AC$.
+
+::hint
+**What you need:** $c=a\sin C$, $b=a\cos C$; $\sin30^\circ=\dfrac12$, $\cos30^\circ=\dfrac{\sqrt3}2$.
+
+**Steps:**
+1. $AB$ is opposite angle $C$.
+2. $AC$ is adjacent to angle $C$.
+
+::solution
+Consider triangle $ABC$ with a right angle at $A$. The side $AB$ is opposite the angle $C$ and the side $AC$ is adjacent to it. Using the relations between the sides and angles of a right-angled triangle, we have
+$$AB=BC\cdot\sin C=8\cdot\sin30^\circ=8\cdot\frac12=4\ \text{(cm)};$$
+$$AC=BC\cdot\cos C=8\cdot\cos30^\circ=8\cdot\frac{\sqrt3}{2}=4\sqrt3\approx6.93\ \text{(cm)}.$$
+
+So $AB=4$ cm and $AC=4\sqrt3\approx6.93$ cm.
+
+**Answer.** $AB=4$ cm, $AC=4\sqrt3\approx6.93$ cm.
+:::
+
+:::exercise Recall
+Triangle $ABC$ has a right angle at $A$, $AB=3$ and $AC=4$. Find the trigonometric ratios of angle $B$.
+
+::hint
+**What you need:** the definitions of the four ratios; Pythagoras' theorem.
+
+**Steps:**
+1. Find $BC$.
+2. For angle $B$: the opposite side is $AC$, the adjacent side is $AB$.
+
+::solution
+Consider triangle $ABC$ with a right angle at $A$. By Pythagoras' theorem, we have
+$$BC^2=AB^2+AC^2=3^2+4^2=25,$$
+so $BC=5$.
+
+For the angle $B$: the opposite side is $AC=4$, the adjacent side is $AB=3$ and the hypotenuse is $BC=5$. Hence
+$$\sin B=\frac{AC}{BC}=\frac45;\quad \cos B=\frac{AB}{BC}=\frac35;\quad \tan B=\frac{AC}{AB}=\frac43;\quad \cot B=\frac{AB}{AC}=\frac34.$$
+
+So $\sin B=\dfrac45$, $\cos B=\dfrac35$, $\tan B=\dfrac43$, $\cot B=\dfrac34$.
+
+**Answer.** $\dfrac45$; $\dfrac35$; $\dfrac43$; $\dfrac34$.
+:::
+
+### Understanding
+
+:::exercise Understanding
+Triangle $ABC$ has a right angle at $A$, $BC=17$ and $AB=8$. Find the trigonometric ratios of angle $C$.
+
+::hint
+**What you need:** $AC^2=BC^2-AB^2$; for angle $C$, the opposite side is $AB$.
+
+**Steps:**
+1. Find $AC$.
+2. Write the four ratios.
+
+::solution
+Consider triangle $ABC$ with a right angle at $A$. By Pythagoras' theorem, we have
+$$AC^2=BC^2-AB^2=17^2-8^2=289-64=225,$$
+so $AC=15$.
+
+For the angle $C$: the opposite side is $AB=8$, the adjacent side is $AC=15$ and the hypotenuse is $BC=17$. Hence
+$$\sin C=\frac{AB}{BC}=\frac8{17};\quad \cos C=\frac{AC}{BC}=\frac{15}{17};\quad \tan C=\frac{AB}{AC}=\frac8{15};\quad \cot C=\frac{AC}{AB}=\frac{15}8.$$
+
+So $\sin C=\dfrac8{17}$, $\cos C=\dfrac{15}{17}$, $\tan C=\dfrac8{15}$, $\cot C=\dfrac{15}8$.
+
+**Answer.** $\dfrac8{17}$; $\dfrac{15}{17}$; $\dfrac8{15}$; $\dfrac{15}8$.
+:::
+
+:::exercise Understanding
+Calculate:
+
+a) $\sin45^\circ\cdot\cos45^\circ$;
+b) $\tan60^\circ-\cot30^\circ+\tan45^\circ$.
+
+::hint
+**What you need:** the table of special-angle ratios.
+
+**Steps:**
+1. Substitute the values.
+2. Work it out.
+
+::solution
+We use the table of trigonometric ratios of special angles.
+
+a) We have $\sin45^\circ=\cos45^\circ=\dfrac{\sqrt2}{2}$. Hence
+$$\sin45^\circ\cdot\cos45^\circ=\frac{\sqrt2}2\cdot\frac{\sqrt2}2=\frac24=\frac12.$$
+
+b) We have $\tan60^\circ=\sqrt3$, $\cot30^\circ=\sqrt3$, $\tan45^\circ=1$. Hence
+$$\tan60^\circ-\cot30^\circ+\tan45^\circ=\sqrt3-\sqrt3+1=1.$$
+
+So the values of the two expressions are $\dfrac12$ and $1$ respectively.
+
+**Answer.** a) $\dfrac12$; b) $1$.
+:::
+
+:::exercise Understanding
+Solve triangle $ABC$ with a right angle at $A$, given $AB=9$ cm and $BC=15$ cm (angles to the nearest degree).
+
+::hint
+**What you need:** Pythagoras' theorem; $\sin C=\dfrac{AB}{BC}$.
+
+**Steps:**
+1. Find $AC$.
+2. Find angle $C$, then angle $B=90^\circ-\angle C$.
+
+::solution
+Solving a right-angled triangle means finding all the remaining sides and angles: here $AC$, $\widehat C$ and $\widehat B$.
+
+Consider triangle $ABC$ with a right angle at $A$. By Pythagoras' theorem, we have
+$$AC^2=BC^2-AB^2=15^2-9^2=225-81=144,$$
+so $AC=12$ cm.
+
+We have $\sin C=\dfrac{AB}{BC}=\dfrac{9}{15}=0.6$, so $\widehat C\approx37^\circ$.
+
+Since $\widehat B+\widehat C=90^\circ$, we have $\widehat B\approx90^\circ-37^\circ=53^\circ$.
+
+So $AC=12$ cm, $\widehat C\approx37^\circ$, $\widehat B\approx53^\circ$.
+
+**Answer.** $AC=12$ cm, $\widehat{C}\approx37^\circ$, $\widehat{B}\approx53^\circ$.
+:::
+
+### Application
+
+:::exercise Application
+A $6$ m ladder leans against a wall and makes an angle of $70^\circ$ with the ground. How far is its foot from the wall, and how high is its top (rounded to two decimal places)?
+
+::hint
+**What you need:** the ladder is the hypotenuse; the distance to the wall is adjacent to the $70^\circ$ angle.
+
+**Steps:**
+1. Distance $=6\cos70^\circ$.
+2. Height $=6\sin70^\circ$.
+
+::solution
+Let $A$ be the top of the ladder (touching the wall), $B$ its foot and $C$ the foot of the wall. Then triangle $ABC$ has a right angle at $C$, hypotenuse $AB=6$ m and $\widehat{ABC}=70^\circ$.
+
+The distance from the foot of the ladder to the wall is
+$$BC=AB\cdot\cos70^\circ=6\cos70^\circ\approx2.05\ \text{(m)}.$$
+
+The height of the top of the ladder is
+$$AC=AB\cdot\sin70^\circ=6\sin70^\circ\approx5.64\ \text{(m)}.$$
+
+So the foot of the ladder is about $2.05$ m from the wall and its top is about $5.64$ m high.
+
+**Answer.** About $2.05$ m and $5.64$ m.
+:::
+
+:::exercise Application
+When the sun's rays make an angle of $52^\circ$ with the ground, a tree casts a shadow $9$ m long on flat ground. Find the height of the tree (rounded to one decimal place).
+
+::hint
+**What you need:** the height is opposite the $52^\circ$ angle and the shadow is adjacent to it.
+
+**Steps:**
+1. Draw the right-angled triangle: tree, shadow, sun's ray.
+2. Height $=9\tan52^\circ$.
+
+::solution
+Let $A$ be the top of the tree, $H$ its foot and $B$ the end of its shadow on the ground. Then triangle $AHB$ has a right angle at $H$, with $HB=9$ m, and the angle between the sun's rays and the ground is $\widehat{ABH}=52^\circ$.
+
+In triangle $AHB$, we have
+$$AH=HB\cdot\tan B=9\tan52^\circ\approx11.5\ \text{(m)}.$$
+
+So the tree is about $11.5$ m tall.
+
+**Answer.** About $11.5$ m.
+:::
+
+:::exercise Application
+Triangle $ABC$ has a right angle at $A$, $BC=10$ cm and $\sin B=0.6$.
+
+a) Find $AC$.
+
+b) Find $AB$.
+
+c) Find $\tan B$ and $\cos C$.
+
+d) Find the size of angle $B$ (to the nearest degree).
+
+::hint
+**What you need:** $\sin B=\dfrac{AC}{BC}$; Pythagoras' theorem; $\cos C=\sin B$ because the angles are complementary.
+
+**Steps:**
+1. $AC=BC\cdot\sin B$.
+2. $AB=\sqrt{BC^2-AC^2}$.
+3. Write the ratios; press `SHIFT` `sin` $0.6$.
+
+::solution
+a) Consider triangle $ABC$ with a right angle at $A$. We have $\sin B=\dfrac{AC}{BC}$, so
+$$AC=BC\cdot\sin B=10\cdot0.6=6\ \text{(cm)}.$$
+
+So $AC=6$ cm.
+
+b) By Pythagoras' theorem, we have
+$$AB^2=BC^2-AC^2=10^2-6^2=64,$$
+so $AB=8$ cm.
+
+So $AB=8$ cm.
+
+c) We have $\tan B=\dfrac{AC}{AB}=\dfrac68=0.75$.
+
+Since $\widehat B+\widehat C=90^\circ$ (complementary angles), we have $\cos C=\sin B=0.6$.
+
+So $\tan B=0.75$ and $\cos C=0.6$.
+
+d) From $\sin B=0.6$, using a calculator, we get $\widehat B\approx36.87^\circ\approx37^\circ$.
+
+So $\widehat B\approx37^\circ$.
+
+**Answer.** a) $6$ cm; b) $8$ cm; c) $0.75$ and $0.6$; d) $37^\circ$.
+:::
+
+### Challenge
+
+:::exercise Challenge
+Two friends stand on the same straight line through the foot of a building, on the same side, $20$ m apart. The nearer one sees the top of the building at an angle of elevation of $45^\circ$, the farther one at $30^\circ$. Find the height of the building (ignore eye height; give an exact form, then round to two decimal places).
+
+::hint
+**What you need:** the distance to the foot of the building is $h\cot\alpha$; rationalising the denominator.
+
+**Steps:**
+1. Let $h$ be the height. The two distances are $h\cot45^\circ=h$ and $h\cot30^\circ=h\sqrt3$.
+2. Form the equation $h\sqrt3-h=20$ and solve it.
+
+::solution
+Let $h$ (m) be the height of the building ($h>0$), $H$ its foot and $A$ its top; let $M$ and $N$ be the positions of the nearer and the farther friend.
+
+Consider triangle $AHM$ with a right angle at $H$ and $\widehat{AMH}=45^\circ$. We have $HM=AH\cdot\cot45^\circ=h$.
+
+Consider triangle $AHN$ with a right angle at $H$ and $\widehat{ANH}=30^\circ$. We have $HN=AH\cdot\cot30^\circ=h\sqrt3$.
+
+The two friends are on the same side and $20$ m apart, so $HN-HM=20$, that is
+$$h\sqrt3-h=20.$$
+
+It follows that $h\left(\sqrt3-1\right)=20$, so
+$$h=\frac{20}{\sqrt3-1}=\frac{20\left(\sqrt3+1\right)}{\left(\sqrt3-1\right)\left(\sqrt3+1\right)}=\frac{20\left(\sqrt3+1\right)}{2}=10\left(\sqrt3+1\right)\approx27.32.$$
+
+This value satisfies the condition $h>0$.
+
+So the building is $10\left(\sqrt3+1\right)$ m tall, about $27.32$ m.
+
+**Answer.** $10\left(\sqrt3+1\right)\approx27.32$ m.
+:::
+
+:::exercise Challenge
+Triangle $ABC$ is right-angled at $A$, with altitude $AH=6$ and $CH-BH=5$. Find $\tan B$.
+::hint
+Find $BH+CH$ from their product and difference.
+::solution
+$BH\cdot CH=36$, so $(BH+CH)^2=25+144=169$. Hence $BC=13,BH=4,CH=9$. Thus $\tan B=6/4=3/2$. Check $9-4=5,4\cdot9=36$.
+:::
+
+## Keep learning
+
+Choose the lesson that covers the step you want to revisit. This guide adapts and extends examples and exercises from the following Lemonmath lessons.
+
+- [Trigonometric ratios of acute angles](lesson:acute-angle-trig-ratios)
+- [Relations between sides and angles in a right-angled triangle, with applications](lesson:right-triangle-side-angle-relations)
+
+Take the [chapter review test](review:g9-right-triangle-trig), then choose a practice level below.
