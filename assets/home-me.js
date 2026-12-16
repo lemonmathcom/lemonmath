@@ -3,7 +3,10 @@
  *   lm-role  'student' | 'parent' | 'teacher'   (the device's)
  *   lm-grade 'g10'                              (the learner's: each learner on the device keeps their own, see lmMe in site.js)
  * Next time the card says hello and offers "Học tiếp" (the last lesson opened, lm-last) and "Hôm nay học gì?" (the grade page).
- * Without JavaScript the card stays hidden and the three plain links above it do the job. */
+ * Without JavaScript the card stays hidden and the three plain links above it do the job.
+ * The build writes this file into the home page itself, right after the grade list (16/12/2026, page speed check): the card
+ * then shows its right step before the first paint, instead of appearing later and pushing the grade list down. site.js
+ * (the learner's name and picture) and the bottom tab bar come later, so the card is drawn once more when the page is ready. */
 (function () {
   'use strict';
   var d = document, box = d.getElementById('home-me');
@@ -84,4 +87,5 @@
   if (aud) aud.hidden = true;
   box.hidden = false;
   draw();
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', draw);
 })();

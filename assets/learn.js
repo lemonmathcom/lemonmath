@@ -378,10 +378,13 @@
       setTimeout(progress, 50);
     }
   }
+  // the build may have kept the bar's place with a still copy (lp-wait): the real bar takes its place, or the copy goes
+  var wait = $('.lp-wait', art);
   if (bar.firstChild || young) {
     bar.appendChild(focus);
-    prose.parentNode.insertBefore(bar, prose);
-  }
+    if (wait) wait.parentNode.replaceChild(bar, wait);
+    else prose.parentNode.insertBefore(bar, prose);
+  } else if (wait) wait.parentNode.removeChild(wait);
   initVoice();
   if (bar.parentNode) {
     place();

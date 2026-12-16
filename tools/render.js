@@ -466,8 +466,42 @@ function render(md, opts) {
   headings.forEach((h) => { h.html = drawMath(h.html); });
   html = markPictureParagraphs(html);
   html = html.replace(/<img /g, '<img loading="lazy" decoding="async" ');
+  html = sizeImages(html);
 
   return { html, headings, math: store.length };
+}
+
+/* A picture with its width and height written in the page keeps its place while it loads, so the text under it
+ * does not jump (16/12/2026, page speed check: an unsized figure in "Nhị thức Newton" moved the page). The size is
+ * read from the file itself (SVG width/height or viewBox, PNG header); CSS keeps it responsive (img { max-width: 100%; height: auto }). */
+const imgSizes = new Map();
+function imageSize(src) {
+  if (imgSizes.has(src)) return imgSizes.get(src);
+  let size = null;
+  try {
+    const fs = require('fs'), path = require('path');
+    const file = path.join(__dirname, '..', decodeURIComponent(src.split(/[?#]/)[0]));
+    if (/\.svg$/i.test(file)) {
+      const head = fs.readFileSync(file, 'utf8').slice(0, 2000), tag = (head.match(/<svg\b[^>]*>/i) || [''])[0];
+      const num = (name) => { const m = tag.match(new RegExp('\\s' + name + '="\\s*([0-9.]+)\\s*(px)?\\s*"')); return m ? +m[1] : 0; };
+      let w = num('width'), h = num('height');
+      if (!(w && h)) { const vb = tag.match(/viewBox="\s*[-0-9.]+[\s,]+[-0-9.]+[\s,]+([0-9.]+)[\s,]+([0-9.]+)\s*"/); if (vb) { w = +vb[1]; h = +vb[2]; } }
+      if (w > 0 && h > 0) size = [Math.round(w), Math.round(h)];
+    } else if (/\.png$/i.test(file)) {
+      const b = Buffer.alloc(24), fd = fs.openSync(file, 'r');
+      fs.readSync(fd, b, 0, 24, 0); fs.closeSync(fd);
+      if (b.readUInt32BE(12) === 0x49484452) size = [b.readUInt32BE(16), b.readUInt32BE(20)];
+    }
+  } catch (e) { size = null; }
+  imgSizes.set(src, size);
+  return size;
+}
+function sizeImages(html) {
+  return html.replace(/<img\b[^>]*>/g, (tag) => {
+    if (/\s(width|height)=/.test(tag)) return tag;
+    const m = tag.match(/\ssrc="(\/assets\/[^"]+)"/), size = m && imageSize(m[1]);
+    return size ? tag.replace(/^<img\b/, '<img width="' + size[0] + '" height="' + size[1] + '"') : tag;
+  });
 }
 
 /* A paragraph holding only pictures is a figure: it gets class "img-p" so print sheets and exam

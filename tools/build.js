@@ -522,10 +522,14 @@ function shell(o) {
     (lang === 'vi' ? '<link rel="preload" as="font" type="font/woff2" crossorigin href="' + A('assets/fonts/be-vietnam-pro-vietnamese-400-normal.woff2') + '">' : ''),
     '<link rel="stylesheet" href="' + A('assets/fonts.css') + '">',
     '<link rel="stylesheet" href="' + A('assets/style.css') + '">',
+    // headings (700) and menus and buttons (600) start loading with the page too, after the style sheets: text no longer
+    // changes width and pushes lines down when the bold letters arrive late (16/12/2026, page speed check)
+    ...['600', '700'].flatMap((w) => ['latin'].concat(lang === 'vi' ? ['vietnamese'] : []).map((sub) =>
+      '<link rel="preload" as="font" type="font/woff2" crossorigin href="' + A('assets/fonts/be-vietnam-pro-' + sub + '-' + w + '-normal.woff2') + '">')),
     ...(o.styles || []).map((file) => '<link rel="stylesheet" href="' + A(file) + '">'),
     '<link rel="stylesheet" href="' + A('assets/document-settings.css') + '"><script src="' + A('assets/document-parts.js') + '" defer></script><script src="' + A('assets/document-settings.js') + '" defer></script>',
     o.math ? '<link rel="stylesheet" href="' + A('assets/katex/katex.min.css') + '">' : '',
-    '<script>(function(){var r=document.documentElement;r.classList.add("js");try{var t=localStorage.getItem("lm-theme");if(t)r.setAttribute("data-theme",t)}catch(e){}})()</script>'
+    '<script>(function(){var r=document.documentElement;r.classList.add("js");if("serviceWorker"in navigator&&"caches"in window)r.classList.add("sw");try{var t=localStorage.getItem("lm-theme");if(t)r.setAttribute("data-theme",t)}catch(e){}})()</script>'
   ].concat((o.jsonld || []).map(ldTag)).filter(Boolean).join('\n');
 
   const switchLink = '<a class="lang-btn" href="' + relDir(d, o.altDir) + '" hreflang="' + altLang + '" lang="' + altLang + '" data-lang="' + altLang + '" title="' + esc(T.switchTitle) + '">' + icon('globe', 18) + '<span>' + LANG[altLang].name + '</span><b class="lang-short" aria-hidden="true">' + altLang.toUpperCase() + '</b></a>';
@@ -879,6 +883,8 @@ function questionBankPage(lang, bank) {
   }), isoDay(gitDate('tools/question-bank-sources.json')));
 }
 
+// assets/home-me.js goes into the home page itself (see homePage); "</" cannot end the script early
+const HOME_ME_JS = fs.readFileSync(path.join(__dirname, '..', 'assets', 'home-me.js'), 'utf8').replace(/<\//g, '<\\/');
 function homePage(lang) {
   const T = UI[lang], d = homeDir(lang), alt = homeDir(other(lang));
   const g10 = grades.find((g) => g.n === 10);
@@ -956,6 +962,8 @@ function homePage(lang) {
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') +
     '<button type="button" class="hm-all" hidden>' + esc(M.allGrades) + '</button>' +
     '<p class="home-progress">' + esc(T.gradeProgress) + '</p></section></div>\n' +
+    // the card's script runs here, before the first paint, so the card and the grade list do not move later (16/12/2026)
+    '<script>' + HOME_ME_JS + '</script>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
@@ -965,7 +973,7 @@ function homePage(lang) {
     '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
     '<details class="featured home-more"><summary id="g10-h">' + esc(T.featuredG10) + '</summary><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></details>';
   put(lang, d, alt, shell({
-    lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true, scripts: ['assets/home-me.js'],
+    lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true,
     jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(homeDir('en')), inLanguage: LANGS },
       { '@context': 'https://schema.org', '@type': 'EducationalOrganization', name: site.name, url: site.url + '/', logo: site.url + '/assets/icons/icon-512.png',
         email: (site.contact || {}).email, sameAs: Object.entries((site.contact || {}).social || {}).filter(([k]) => ['facebook', 'x'].includes(k)).map(([, v]) => v) }]
@@ -1009,8 +1017,47 @@ function todayBox(lang, d, g, full) {
   const X = UI[lang].today, practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
   const t = { young: g.n <= 5, h: X.h, review: X.review, next: X.next, start: X.start, practise: X.practise, all: X.all, who: X.who, whyReview: X.whyReview('{x}'), whyFresh: X.whyFresh('{x}'), whyFresh1: X.whyFresh1,
     whyStart: X.whyStart, whyPractise: X.whyPractise('{x}'), allDone: X.allDone, empty: X.empty };
-  return '<section id="hom-nay" class="today-card" hidden aria-labelledby="hom-nay-h" data-journey="' + relDir(d, journeyDir(lang)) + '"' +
-    (practice ? ' data-practice="' + relDir(d, toolDir(lang, practice)) + '?grade=g' + g.n + '&amp;level="' : '') + " data-t='" + JSON.stringify(t).replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;') + "'></section>\n";
+  const journey = relDir(d, journeyDir(lang)), practiceUrl = practice ? relDir(d, toolDir(lang, practice)) + '?grade=g' + g.n + '&level=' : '';
+  // The card is written here as assets/today.js draws it for a learner who has not started yet (16/12/2026, page speed check):
+  // with JavaScript on it shows from the first paint (.js .today-card[hidden] in style.css), so it no longer appears late and
+  // pushes the chapter list down; today.js then draws it again from this learner's own journal. Keep the two in step.
+  const ch0 = g.chapters.find((c) => c.lessons.length), ls0 = ch0 && ch0.lessons[0];
+  let inner = '';
+  if (ls0) {
+    const href = relDir(d, lessonDir(lang, ls0)), chName = ch0[lang];
+    const card = (icon, label, title, why, url) => '<a class="jr-step" href="' + esc(url) + '"><span class="jr-ico" aria-hidden="true">' + icon + '</span><span class="jr-st"><small>' + esc(label) +
+      '</small><b>' + esc(title) + '</b><span>' + esc(why) + '</span></span><span class="jr-go" aria-hidden="true">→</span></a>';
+    const who = g.n <= 5 ? 'em' : 'bạn';
+    inner = '<div class="today-head"><h2 id="hom-nay-h">📅 ' + esc(t.h) + '</h2><button type="button" class="today-who" aria-label="' + esc(t.who) + '"><span aria-hidden="true">🍋</span> ' + esc(t.who) + ' <span aria-hidden="true">⇄</span></button></div>' +
+      '<div class="jr-steps">' + card('🚀', t.start, ls0.content[lang].meta.title, t.whyStart, href) +
+      (practiceUrl ? card('🎯', t.practise, chName, t.whyPractise.replace('{x}', chName), practiceUrl + '&chapter=' + encodeURIComponent(href.split('/')[0])) : '') + '</div>' +
+      '<p class="tool-mini lm-bubble"><span class="lm-face" aria-hidden="true"></span>' + esc(t.empty) + '</p>' +
+      '<p class="today-more"><a href="' + esc(journey) + '">' + esc(t.all) + ' →</a></p>' +
+      '<a class="week-link" href="' + esc(journey) + '#jr-week">' + esc(lang === 'vi' ? 'Tuần mới bắt đầu rồi, ' + who + ' học một bài là đã có ngày đầu tiên!' : 'A fresh week! One lesson gives you your first study day.') + '</a>';
+  }
+  return '<section id="hom-nay" class="today-card" hidden aria-labelledby="hom-nay-h" data-journey="' + journey + '"' +
+    (practiceUrl ? ' data-practice="' + esc(practiceUrl) + '"' : '') + " data-t='" + JSON.stringify(t).replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;') + "'>" + inner + '</section>\n';
+}
+
+/* The lesson's bar "1 Học · 2 Ví dụ · 3 Luyện tập · Mục lục · Tập trung" is made by assets/learn.js after the page loads.
+ * When the lesson will get one (three or more headings, an example, then an exercise or quiz), the page keeps its place
+ * from the first paint with a still copy of the same bar, so the lesson does not move down when the real bar arrives
+ * (16/12/2026, page speed check). learn.js puts the real bar in its place, or takes the copy away. Keep the words in step with learn.js. */
+const PARTS_BAR = {
+  vi: { parts: ['Học', 'Ví dụ', 'Luyện tập'], toc: 'Mục lục', focus: '🎯 Tập trung' },
+  en: { parts: ['Learn', 'Examples', 'Practice'], toc: 'Contents', focus: '🎯 Focus' }
+};
+function partsBarSlot(lang, html) {
+  let depth = 0, heads = 0;
+  html.replace(/<(\/?)(section|aside|div|details|figure|blockquote|table)\b[^>]*>|<h2 id=/g, (m, close) => {
+    if (m === '<h2 id=') { if (!depth) heads++; } else depth = Math.max(0, depth + (close ? -1 : 1));
+    return m;
+  });
+  const ex = html.search(/class="box box-example\b/), pr = html.search(/class="box box-(?:exercise|quiz)\b/);
+  if (heads < 3 || ex < 0 || pr < ex) return '';
+  const B = PARTS_BAR[lang];
+  return '<div class="lp-bar lp-wait" aria-hidden="true" inert hidden><ol class="lp-parts">' + B.parts.map((t, i) => '<li><a><b>' + (i + 1) + '</b> ' + esc(t) + '</a><i></i></li>').join('') +
+    '</ol><details class="lp-toc"><summary>' + esc(B.toc) + '</summary></details><button type="button" class="lp-focus" tabindex="-1">' + esc(B.focus) + '</button></div>\n';
 }
 
 function gradePage(lang, g) {
@@ -1252,7 +1299,7 @@ function lessonPage(lang, ls) {
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
-    video +
+    video + (!young && !isPaper ? partsBarSlot(lang, lessonHtml) : '') +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
