@@ -297,6 +297,15 @@ So the greatest value of $MA$ is $8$ cm ($A$ at $A_2$) and the least is $2$ cm (
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $d=2r,\ r=4\Rightarrow d=?$
+= $8$
+? Fill the gap. $r=3\Rightarrow\pi r^2=?$
+= $9\pi$
+? What is the diameter if the radius is $5$?
+= $10$
+:::
+
 :::quiz
 ::mc NB
 Consider the circle $(O, 6\text{ cm})$ and a point $M$ with $OM=5$ cm. Which of the following statements is true?

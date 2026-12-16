@@ -321,6 +321,15 @@ So $BC=12$ cm.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $5+3=?$
+= $8$
+? Fill the gap. $\lvert3-5\rvert=?$
+= $2$
+? True or false? $2<6<8$
+= True.
+:::
+
 :::quiz
 ::mc TH
 Consider the circles $(O, 8\text{ cm})$ and $(O', 3\text{ cm})$ with $OO'=5$ cm. The relative position of the two circles is that they

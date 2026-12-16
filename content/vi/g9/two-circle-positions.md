@@ -321,6 +321,15 @@ Vậy $BC=12$ cm.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $5+3=?$
+= $8$
+? Điền dấu hoặc số thích hợp. $\lvert3-5\rvert=?$
+= $2$
+? Đúng hay sai? $2<6<8$
+= Đúng.
+:::
+
 :::quiz
 ::mc TH
 Cho hai đường tròn $(O; 8\text{ cm})$ và $(O'; 3\text{ cm})$ với $OO'=5$ cm. Vị trí tương đối của hai đường tròn là

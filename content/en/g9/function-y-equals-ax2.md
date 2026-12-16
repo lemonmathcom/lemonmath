@@ -422,6 +422,15 @@ So the lorry can get through the arch.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $y=2x^2,\ x=-2\Rightarrow y=?$
+= $8$
+? Fill the gap. $y=-x^2,\ x=3\Rightarrow y=?$
+= $-9$
+? Fill the gap. $y=3x^2,\ x=0\Rightarrow y=?$
+= $0$
+:::
+
 :::quiz
 ::mc NB
 Which of the following functions has the form $y=ax^2$ with $a\neq0$?

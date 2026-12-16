@@ -328,6 +328,15 @@ Vậy khoảng cách giữa hai dây là $2$ cm hoặc $14$ cm.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $360^\circ-120^\circ=?$
+= $240^\circ$
+? Điền dấu hoặc số thích hợp. $180^\circ/2=?$
+= $90^\circ$
+? Điền dấu hoặc số thích hợp. $r=6\Rightarrow 2r=?$
+= $12$
+:::
+
 :::quiz
 ::mc TH
 Góc ở tâm $\widehat{AOB}=50^\circ$. Số đo cung lớn $AB$ là

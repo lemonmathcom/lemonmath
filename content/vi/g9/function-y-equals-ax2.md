@@ -422,6 +422,15 @@ Vậy xe tải đi qua cổng được.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $y=2x^2,\ x=-2\Rightarrow y=?$
+= $8$
+? Điền dấu hoặc số thích hợp. $y=-x^2,\ x=3\Rightarrow y=?$
+= $-9$
+? Điền dấu hoặc số thích hợp. $y=3x^2,\ x=0\Rightarrow y=?$
+= $0$
+:::
+
 :::quiz
 ::mc NB
 Hàm số nào sau đây có dạng $y=ax^2$ với $a\neq0$?

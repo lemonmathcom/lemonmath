@@ -494,6 +494,15 @@ So the side of each square is $3$ cm and the box holds $1008$ cm³.
 
 ## Mini test
 
+:::warmup
+? What is the coefficient of $x$ in $x^2-5x+6$?
+= $-5$
+? Fill the gap. $(-5)^2-4\cdot6=?$
+= $1$
+? Fill the gap. $(x-2)(x-3)=0\Rightarrow x\in ?$
+= $\{2,3\}$
+:::
+
 :::quiz
 ::mc NB
 Which of the following is a quadratic equation in one unknown?

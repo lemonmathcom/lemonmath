@@ -412,6 +412,15 @@ Vậy toà nhà cao $10\left(\sqrt3+1\right)$ m, khoảng $27{,}32$ m.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $10\sin30^\circ=?$
+= $5$
+? Điền dấu hoặc số thích hợp. $6\tan45^\circ=?$
+= $6$
+? Điền dấu hoặc số thích hợp. $8\cos60^\circ=?$
+= $4$
+:::
+
 :::quiz
 ::mc TH
 Tam giác $ABC$ vuông tại $A$ có $BC=a$, $CA=b$. Khi đó

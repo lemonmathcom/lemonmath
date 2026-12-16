@@ -412,6 +412,15 @@ So the building is $10\left(\sqrt3+1\right)$ m tall, about $27.32$ m.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $10\sin30^\circ=?$
+= $5$
+? Fill the gap. $6\tan45^\circ=?$
+= $6$
+? Fill the gap. $8\cos60^\circ=?$
+= $4$
+:::
+
 :::quiz
 ::mc TH
 Triangle $ABC$ has a right angle at $A$, $BC=a$ and $CA=b$. Then

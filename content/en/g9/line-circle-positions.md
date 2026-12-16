@@ -332,6 +332,15 @@ So the perimeter of the triangle $MDE$ is $20$ cm.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $3^2+4^2=?$
+= $25$
+? Fill the gap. $\sqrt{25-9}=?$
+= $4$
+? Fill the gap. $90^\circ+?=180^\circ$
+= $90^\circ$
+:::
+
 :::quiz
 ::mc NB
 Consider the circle $(O, 7\text{ cm})$ and a line $a$ at distance $7$ cm from $O$. Which of the following statements is true?

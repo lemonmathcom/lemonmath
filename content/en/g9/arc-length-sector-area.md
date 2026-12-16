@@ -338,6 +338,15 @@ So the area of the segment is about $3.26$ cm².
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $2\pi\cdot5=?$
+= $10\pi$
+? Fill the gap. $\pi\cdot4^2=?$
+= $16\pi$
+? Fill the gap. $\frac{90}{360}\cdot16\pi=?$
+= $4\pi$
+:::
+
 :::quiz
 ::mc TH
 The length of an arc of $40^\circ$ on a circle of radius $9$ cm is
