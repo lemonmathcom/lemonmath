@@ -559,3 +559,21 @@ Tam giác $ABC$ có $A(1; 2)$, $B(4; -2)$, $C(5; 3)$. Tính diện tích tam gi�
 ::key 9,5
 $\overrightarrow{AB}=(3; -4)$ nên $AB=5$ và đường thẳng $AB$ có vectơ pháp tuyến $(4; 3)$: $4x+3y-10=0$. Khoảng cách từ $C$ đến $AB$ là $\dfrac{|20+9-10|}{5}=\dfrac{19}{5}$, nên $S=\dfrac12\cdot5\cdot\dfrac{19}{5}=9{,}5$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $d:x+y-2=0,O(0,0)$.
+Bước 1. $1^2+1^2=2$.
+Bước 2. $0+0-2=-2$.
+Bước 3. $d(O,d)=-2/\sqrt2$.
+Bước 4. $\sqrt2>0$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét ${-}(-2)=2$.
+
+Bước 3 sai. Viết đúng là $d(O,d)=2/\sqrt2$.
+:::

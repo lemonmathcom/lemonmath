@@ -537,3 +537,21 @@ Một nhóm $12$ bạn có tuổi trung bình là $15$. Khi cô giáo vào nhóm
 ::key 41
 Tổng tuổi của $12$ bạn là $12\cdot15=180$, của $13$ người là $13\cdot17=221$. Vậy cô giáo $221-180=41$ tuổi.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $2,4,9$.
+Bước 1. $2+4+9=15$.
+Bước 2. $\bar{x}=15/2$.
+Bước 3. $M_e=4$.
+Bước 4. $9-2=7$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $n=3$.
+
+Bước 2 sai. Viết đúng là $\bar{x}=15/3=5$.
+:::

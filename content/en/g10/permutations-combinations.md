@@ -491,3 +491,21 @@ Using the digits $0, 1, 2, 3, 4, 5$, how many even three-digit numbers with dist
 ::key 52
 Ending in $0$: the first two digits are an arrangement of $2$ of the other $5$ digits, $P(5, 2)=20$ numbers. Ending in $2$ or $4$: the first digit has $4$ choices (not $0$ and not the last digit) and the middle digit has $4$ choices, giving $2\cdot4\cdot4=32$ numbers. In total $20+32=52$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $\binom52$.
+Step 1. $5!=120$.
+Step 2. $2!=1$.
+Step 3. $3!=6$.
+Step 4. $5-2=3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $2\cdot1=2$.
+
+Step 2 is incorrect. The correct step is $2!=2$.
+:::

@@ -525,3 +525,21 @@ A boat is pulled towards the bank by a rope tied to a point $5$ m above the wate
 ::key 12
 The rope is the hypotenuse: $\sqrt{x^2+25}=x+1$ with $x>0$. Squaring: $x^2+25=x^2+2x+1\iff 2x=24\iff x=12$. Check: $\sqrt{169}=13=12+1$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $\sqrt{x+2}=x$.
+Step 1. $x\ge0$.
+Step 2. $x+2=x^2$.
+Step 3. $x^2-x+2=0$.
+Step 4. $x=2\Rightarrow\sqrt{4}=2$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using $x^2-(x+2)=0$.
+
+Step 3 is incorrect. The correct step is $x^2-x-2=0$.
+:::

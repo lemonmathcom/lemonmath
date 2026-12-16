@@ -563,3 +563,21 @@ A gateway is half an ellipse, $10$ m wide at the base and $4$ m high at the top.
 ::key 6
 Put the origin at the middle of the base: $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. For $y=3.2$: $x^2=25(1-0.64)=9$, so $x=\pm3$. The lorry can be at most $6$ m wide.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $x^2/25+y^2/9=1$.
+Step 1. $a=5$.
+Step 2. $b=3$.
+Step 3. $c^2=25-9$.
+Step 4. $c=16$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $4^2=16$.
+
+Step 4 is incorrect. The correct step is $c=4$.
+:::

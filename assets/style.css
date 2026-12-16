@@ -2183,3 +2183,10 @@ body.lm-focus.has-tabbar { padding-bottom: 0; }
 .jr-qr { text-align: center; }
 .jr-qr img { display: block; margin: .6rem auto; background: white; min-width: 200px; }
 @media print { .jr-qr { display: none !important; } }
+
+/* Đợt 3 · N8 */
+.mistake-book { overflow-wrap: anywhere; }
+.mistake-book > summary { cursor: pointer; font: 700 1.15rem var(--head); min-height: 44px; padding-block: 10px; }
+.mistake-book .btn { min-height: 44px; }
+.qz-item:target { outline: 2px solid var(--lvl-ink); scroll-margin-top: 6rem; }
+@media print { .mistake-book .tool-actions { display: none; } }

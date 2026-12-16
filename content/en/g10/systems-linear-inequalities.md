@@ -572,3 +572,21 @@ A bakery makes $x$ batches of bread and $y$ batches of cake a day. A batch of br
 ::key 3200
 The system is $3x+2y\le 18$, $x+2y\le 10$, $x, y\ge 0$, with vertices $(0, 0)$, $(6, 0)$, $(4, 3)$, $(0, 5)$. The profit $F=500x+400y$ at the vertices is $0$, $3000$, $3200$, $2000$; the largest is $3200$ thousand dong ($4$ batches of bread and $3$ of cake).
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $x+y\le3,\ x-y>0,\ M(1,2)$.
+Step 1. $1+2=3$.
+Step 2. $1-2=-1$.
+Step 3. $-1>0$.
+Step 4. $3\le3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using $1<2$.
+
+Step 3 is incorrect. The correct step is $-1<0$.
+:::

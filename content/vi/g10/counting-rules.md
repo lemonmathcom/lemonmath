@@ -556,3 +556,21 @@ Có bao nhiêu số có bốn chữ số mà trong đó có ít nhất một ch�
 ::key 2439
 Có tất cả $9\cdot10^3=9000$ số có bốn chữ số. Số không có chữ số $0$ nào là $9^4=6561$. Vậy có $9000-6561=2439$ số.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $A=\{1,2\},B=\{3,4,5\}$.
+Bước 1. $2\in A$.
+Bước 2. $3\in B$.
+Bước 3. $A\cap B=\varnothing$.
+Bước 4. $n(A\cup B)=2\cdot3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $A\cap B=\varnothing$.
+
+Bước 4 sai. Viết đúng là $n(A\cup B)=2+3=5$.
+:::

@@ -527,3 +527,21 @@ A tour group of $12$ people includes $5$ people from Hanoi. Three people are cho
 ::key 0.84
 $n(\Omega)=\binom{12}{3}=220$. The complement "nobody from Hanoi" has $\binom{7}{3}=35$ outcomes. So $P=1-\dfrac{35}{220}=\dfrac{37}{44}\approx0.84$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $\Omega=\{1,2,3,4\},A=\{2,4\}$.
+Step 1. $n(\Omega)=4$.
+Step 2. $n(A)=4$.
+Step 3. $1\notin A$.
+Step 4. $4\in A$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $A=\{2,4\}$.
+
+Step 2 is incorrect. The correct step is $n(A)=2$.
+:::

@@ -577,3 +577,21 @@ Vé xem phim cho học sinh giá $25$ nghìn đồng, vé người lớn giá $4
 ::key 5
 Gọi $y$ là số vé học sinh: $25y+40\cdot4\le300\iff 25y\le140\iff y\le5{,}6$. Số vé là số tự nhiên nên nhiều nhất là $5$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $x+y\le3,M(1,2)$.
+Bước 1. $x_M=1$.
+Bước 2. $y_M=2$.
+Bước 3. $1+2=3$.
+Bước 4. $3\not\leq3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $1+2=3$.
+
+Bước 4 sai. Viết đúng là $3\le3$.
+:::

@@ -521,3 +521,21 @@ Hai nghiệm là $-1$ và $6$, nên $-1<x<6$. Các số nguyên là $0, 1, 2, 3,
 ::key 2
 $-5t^2+30t>40\iff t^2-6t+8<0\iff 2<t<4$. Khoảng thời gian dài $2$ giây.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $f(x)=(x-1)(x-3)$.
+Bước 1. $f(2)>0$.
+Bước 2. $f(1)=0$.
+Bước 3. $f(3)=0$.
+Bước 4. $f(4)=3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $1\cdot(-1)=-1$.
+
+Bước 1 sai. Viết đúng là $f(2)=-1<0$.
+:::

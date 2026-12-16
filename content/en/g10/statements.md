@@ -569,3 +569,21 @@ Consider the claim "For every natural number $n$, the number $n^2+n+41$ is prime
 ::key 40
 For $n=40$: $40^2+40+41=40\cdot41+41=41^2=1681$, which is not prime. A computer check of $n=0, 1, \dots, 39$ gives primes every time, so $40$ is the smallest counter-example.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $P:\ 2<3$.
+Step 1. $2-3=-1$.
+Step 2. $-1<0$.
+Step 3. $2\ne3$.
+Step 4. $\neg P:\ 2>3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $\neg(a<b)\iff a\ge b$.
+
+Step 4 is incorrect. The correct step is $\neg P:\ 2\ge3$.
+:::

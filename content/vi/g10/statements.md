@@ -567,3 +567,21 @@ Xét khẳng định "Với mọi số tự nhiên $n$, số $n^2+n+41$ là số
 ::key 40
 Với $n=40$: $40^2+40+41=40\cdot41+41=41^2=1681$, không phải số nguyên tố. Kiểm tra bằng máy với $n=0, 1, \dots, 39$ đều cho số nguyên tố, nên $40$ là phản ví dụ nhỏ nhất.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $P:\ 2<3$.
+Bước 1. $2-3=-1$.
+Bước 2. $-1<0$.
+Bước 3. $2\ne3$.
+Bước 4. $\neg P:\ 2>3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $\neg(a<b)\iff a\ge b$.
+
+Bước 4 sai. Viết đúng là $\neg P:\ 2\ge3$.
+:::

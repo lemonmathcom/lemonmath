@@ -539,3 +539,21 @@ Two points $A$ and $B$ are $100$ m apart on the same bank of a river; $C$ is a t
 ::key 92
 $\angle ACB=180^\circ-50^\circ-60^\circ=70^\circ$. By the sine rule, $AC=\dfrac{AB\sin B}{\sin C}=\dfrac{100\sin60^\circ}{\sin70^\circ}\approx92.2$, which rounds to $92$ m.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $a=3,b=4,C=90^\circ$.
+Step 1. $\cos C=0$.
+Step 2. $c^2=9+16-24$.
+Step 3. $\sin C=1$.
+Step 4. $S=3\cdot4/2$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $2ab\cos C=0$.
+
+Step 2 is incorrect. The correct step is $c^2=9+16=25$.
+:::

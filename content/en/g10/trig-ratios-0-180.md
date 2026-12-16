@@ -628,3 +628,21 @@ In the coordinate plane, the point $M$ lies on the semicircle with centre $O$ an
 ::key -3.1
 Scale the unit semicircle by $4$: the $x$-coordinate of $M$ is $4\cos140^\circ\approx4\cdot(-0.766)\approx-3.06$, which rounds to $-3.1$. It is negative because the obtuse angle puts $M$ to the left of the $y$-axis.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $\alpha=120^\circ$.
+Step 1. $\cos\alpha=1/2$.
+Step 2. $\sin\alpha=\sqrt3/2$.
+Step 3. $180^\circ-\alpha=60^\circ$.
+Step 4. $\tan\alpha=-\sqrt3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key A
+Check using $\cos(180^\circ-x)=-\cos x$.
+
+Step 1 is incorrect. The correct step is $\cos\alpha=-1/2$.
+:::

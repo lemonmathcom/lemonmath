@@ -561,3 +561,21 @@ Cho $A(2; 1)$ và $B(6; 4)$. Đường thẳng $AB$ cắt trục $Oy$ tại đi�
 ::key -0,5
 $M(0; t)$. Cần $\overrightarrow{AM}=(-2;\ t-1)$ cùng phương với $\overrightarrow{AB}=(4; 3)$: $(-2)\cdot3-4(t-1)=0\iff 4t=-2\iff t=-0{,}5$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $A(2,1),B(5,3)$.
+Bước 1. $5-2=3$.
+Bước 2. $\overrightarrow{AB}=(-3,-2)$.
+Bước 3. $3-1=2$.
+Bước 4. $AB=\sqrt{13}$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $\overrightarrow{AB}=(5-2,3-1)$.
+
+Bước 2 sai. Viết đúng là $\overrightarrow{AB}=(3,2)$.
+:::

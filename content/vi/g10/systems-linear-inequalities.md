@@ -570,3 +570,21 @@ Một tiệm bánh làm $x$ mẻ bánh mì và $y$ mẻ bánh ngọt mỗi ngày
 ::key 3200
 Hệ: $3x+2y\le 18$, $x+2y\le 10$, $x, y\ge 0$, với các đỉnh $(0; 0)$, $(6; 0)$, $(4; 3)$, $(0; 5)$. Lãi $F=500x+400y$ tại các đỉnh là $0$, $3000$, $3200$, $2000$; lớn nhất là $3200$ nghìn đồng (làm $4$ mẻ bánh mì, $3$ mẻ bánh ngọt).
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $x+y\le3,\ x-y>0,\ M(1,2)$.
+Bước 1. $1+2=3$.
+Bước 2. $1-2=-1$.
+Bước 3. $-1>0$.
+Bước 4. $3\le3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét $1<2$.
+
+Bước 3 sai. Viết đúng là $-1<0$.
+:::

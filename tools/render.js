@@ -293,7 +293,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         html += '</div>';
       });
       const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (kids ? K.kind : title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' && !kids ? ' ' + esc(title) : '') + '</div>';
-      out += '<section class="box box-quiz' + (kids ? ' qz-kids' : '') + '" data-quiz' + (opts.chapterReview ? ' data-chapter-review' : '') + (title === 'test' || kids ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
+      out += '<section class="box box-quiz' + (kids ? ' qz-kids' : '') + '" data-quiz' + (['Tìm lỗi sai', 'Spot the mistake'].includes(title) ? ' data-spot' : '') + (opts.chapterReview ? ' data-chapter-review' : '') + (title === 'test' || kids ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
         '<p class="qz-note">' + (kids ? K.note(items.length) : title === 'test' ? L.noteTest : PAPER || opts.extraQuiz ? paperNote(L, items) : quizNote(L, items, opts.chapterReview)) + '</p>' + html +
         '<p class="qz-actions"><button type="button" class="btn qz-submit" hidden>' + (kids ? K.submit : L.submit) + '</button> <button type="button" class="btn btn-outline qz-retry" hidden>' + L.retry + '</button> <span class="qz-score" aria-live="polite"></span></p>' +
         '<details class="qz-keys"><summary>' + L.keys + '</summary><ol>' + keys + '</ol></details></div></section>';

@@ -574,3 +574,21 @@ Triangle $ABC$ has $AB=4$, $AC=6$, $\angle BAC=60^\circ$ and centroid $G$. Find 
 ::key 2.9
 With $M$ the midpoint of $BC$: $\overrightarrow{AG}=\dfrac23\overrightarrow{AM}=\dfrac13(\overrightarrow{AB}+\overrightarrow{AC})$. Completing the parallelogram $ABDC$ gives $AD^2=4^2+6^2-2\cdot4\cdot6\cos120^\circ=76$, so $AG=\dfrac{AD}{3}=\dfrac{\sqrt{76}}{3}\approx2.91$, which rounds to $2.9$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $u=(2,-3),k=-2$.
+Step 1. $k\cdot2=-4$.
+Step 2. $k(-3)=6$.
+Step 3. $ku=(-4,-6)$.
+Step 4. $k<0$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using $(-2)(-3)=6$.
+
+Step 3 is incorrect. The correct step is $ku=(-4,6)$.
+:::

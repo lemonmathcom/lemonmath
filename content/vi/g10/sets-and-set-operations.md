@@ -578,3 +578,21 @@ Lớp 10B có $40$ học sinh, trong đó $25$ bạn thích môn Toán, $18$ b�
 ::key 29
 Chỉ thích Toán: $25-7=18$; chỉ thích Văn: $18-7=11$. Thích đúng một môn: $18+11=29$ bạn (cộng $25+18-7=36$ là số bạn thích ít nhất một môn).
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $A=\{1,3\},B=\{3,5\}$.
+Bước 1. $3\in A$.
+Bước 2. $A\cap B=\{1,3,5\}$.
+Bước 3. $3\in B$.
+Bước 4. $5\notin A$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $1\notin B,\ 5\notin A$.
+
+Bước 2 sai. Viết đúng là $A\cap B=\{3\}$.
+:::

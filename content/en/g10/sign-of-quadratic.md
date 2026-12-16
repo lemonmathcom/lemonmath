@@ -523,3 +523,21 @@ The height of a ball after $t$ seconds is $h(t)=-5t^2+30t$ metres. For how many 
 ::key 2
 $-5t^2+30t>40\iff t^2-6t+8<0\iff 2<t<4$. That is $2$ seconds.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $f(x)=(x-1)(x-3)$.
+Step 1. $f(2)>0$.
+Step 2. $f(1)=0$.
+Step 3. $f(3)=0$.
+Step 4. $f(4)=3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key A
+Check using $1\cdot(-1)=-1$.
+
+Step 1 is incorrect. The correct step is $f(2)=-1<0$.
+:::

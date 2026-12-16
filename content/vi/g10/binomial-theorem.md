@@ -515,3 +515,21 @@ Tìm hệ số của $x^3$ trong khai triển $(x+2)(x-1)^4$.
 ::key -2
 $(x-1)^4=x^4-4x^3+6x^2-4x+1$. Số hạng $x^3$ của tích đến từ $x\cdot6x^2$ và $2\cdot(-4x^3)$, nên hệ số là $6-8=-2$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $(x+2)^3$.
+Bước 1. $\binom31=3$.
+Bước 2. $\binom32=3$.
+Bước 3. $3x^2\cdot2=3x^2$.
+Bước 4. $2^3=8$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét $3\cdot2=6$.
+
+Bước 3 sai. Viết đúng là $3x^2\cdot2=6x^2$.
+:::

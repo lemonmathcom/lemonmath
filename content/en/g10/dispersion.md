@@ -565,3 +565,21 @@ Find the standard deviation of the data set $10, 12, 14, 16, 18$ (rounded to two
 ::key 2.83
 $\bar x=14$ and the deviations are $-4, -2, 0, 2, 4$, so $s^2=\dfrac{16+4+0+4+16}{5}=8$ and $s=\sqrt8\approx2.83$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $1,3,5$.
+Step 1. $\bar{x}=3$.
+Step 2. $s^2=(4+0+4)/2$.
+Step 3. $(3-3)^2=0$.
+Step 4. $(5-3)^2=4$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $n=3$.
+
+Step 2 is incorrect. The correct step is $s^2=8/3$.
+:::

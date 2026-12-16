@@ -628,3 +628,21 @@ Trên mặt phẳng toạ độ, điểm $M$ nằm trên nửa đường tròn t
 ::key -3,1
 Phóng to nửa đường tròn đơn vị lên $4$ lần: hoành độ của $M$ là $4\cos140^\circ\approx4\cdot(-0{,}766)\approx-3{,}06$, làm tròn được $-3{,}1$. Hoành độ âm vì góc tù đưa $M$ sang bên trái trục tung.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $\alpha=120^\circ$.
+Bước 1. $\cos\alpha=1/2$.
+Bước 2. $\sin\alpha=\sqrt3/2$.
+Bước 3. $180^\circ-\alpha=60^\circ$.
+Bước 4. $\tan\alpha=-\sqrt3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $\cos(180^\circ-x)=-\cos x$.
+
+Bước 1 sai. Viết đúng là $\cos\alpha=-1/2$.
+:::

@@ -1171,10 +1171,13 @@ function lessonPage(lang, ls) {
     : '';
   const isPaper = meta.type === 'paper';
   const paperText = isPaper || meta.type === 'test' || meta.type === 'exam';
-  const miniTests = paperText || young || meta.type === 'guide' ? null : renderMiniTests(C.body, gFolder(g) + '/' + ls.id, {
+  const miniTests = paperText || young || meta.type === 'guide' ? null : renderMiniTests(C.body.split(/^:::quiz (?:Tìm lỗi sai|Spot the mistake)/m)[0], gFolder(g) + '/' + ls.id, {
     marked, katex, lang, warn: (m) => warn(C.rel + ' (mini test): ' + m)
   });
-  const lessonHtml = r.html + (miniTests ? miniTests.html : '');
+  // New quizzes follow even the generated tests, preserving journal indices.
+  const spot = r.html.indexOf('<section class="box box-quiz" data-quiz data-spot');
+  const splitAt = spot < 0 ? r.html.length : spot;
+  const lessonHtml = r.html.slice(0, splitAt) + (miniTests ? miniTests.html : '') + r.html.slice(splitAt);
   const quizCount = (lessonHtml.match(/<section class="box box-quiz(?: qz-kids)?" data-quiz\b/g) || []).length;
   C.practiceCount = isPaper ? Number(quizCount > 0 || /class="box box-exercise paper-q"[^>]*\bdata-pts=/.test(lessonHtml)) : quizCount;
   const metaLine = esc(isPaper ? (lang === 'vi' ? 'Đề' : 'Paper') : T.lesson) + ' ' + ls.number + (meta.minutes && !isPaper ? ' · ' + meta.minutes + ' ' + T.minRead : '') +
@@ -1209,7 +1212,7 @@ function lessonPage(lang, ls) {
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
     styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : []),
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -1830,7 +1833,7 @@ function journeyPage(lang) {
     (API_URL ? ' data-classwork="' + relDir(d, homeworkDir(lang)) + '"' : '') + ' hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, math: true, noindex: true,
     styles: API_URL ? ['assets/family.css'] : [],
-    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/journey.js', 'assets/learn.js'] : ['assets/journey-planner.js', 'assets/journey.js', 'assets/learn.js'] }), null, true);
+    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/mistakes.js', 'assets/journey.js', 'assets/learn.js'] : ['assets/journey-planner.js', 'assets/mistakes.js', 'assets/journey.js', 'assets/learn.js'] }), null, true);
 }
 
 function insightPage(lang) {
@@ -2192,7 +2195,7 @@ function writePwa() {
   fs.writeFileSync(path.join(OUT, 'offline-data', 'packs.json'), JSON.stringify(index));
 
   // Files saved on the device at install time, so the app opens with no network.
-  const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/assets/plan.js', '/assets/today.js', '/assets/path.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
+  const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/assets/plan.js', '/assets/today.js', '/assets/path.js', '/assets/mistakes.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
     ...['400', '600', '700'].flatMap((w) => ['latin', 'vietnamese'].map((s) => '/assets/fonts/be-vietnam-pro-' + s + '-' + w + '-normal.woff2')),
     '/assets/document-settings.css', '/assets/document-parts.js', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];

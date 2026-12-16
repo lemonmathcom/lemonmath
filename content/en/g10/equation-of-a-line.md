@@ -578,3 +578,21 @@ On a sea chart (units: km), a ship leaves the point $A(1, 2)$ and every hour cov
 ::key 6
 After $t$ hours the ship is at $(1+3t, 2-t)$. Substituting into the equation of the coast: $1+3t+2-t-15=0\iff 2t=12\iff t=6$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $A(1,2),B(3,4)$.
+Step 1. $\overrightarrow{AB}=(2,2)$.
+Step 2. $2-2=0$.
+Step 3. $1-2=-1$.
+Step 4. $AB:x-y=1$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $1-2=-1$.
+
+Step 4 is incorrect. The correct step is $AB:x-y=-1$.
+:::

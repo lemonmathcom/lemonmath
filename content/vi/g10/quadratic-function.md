@@ -595,3 +595,21 @@ Một quán bán nước với giá $p$ nghìn đồng một cốc ($10\le p\le 
 ::key 1800
 Doanh thu $R(p)=p(120-2p)=-2p^2+120p$ có $a<0$, lớn nhất tại $p=\dfrac{120}{4}=30$ (thuộc $[10; 50]$). Khi đó $R(30)=30\cdot60=1800$ nghìn đồng.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $y=x^2-4x+1$.
+Bước 1. $a=1$.
+Bước 2. $b=-4$.
+Bước 3. $c=1$.
+Bước 4. $x_I=-4/2$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $x_I=-b/(2a)$.
+
+Bước 4 sai. Viết đúng là $x_I=4/2=2$.
+:::

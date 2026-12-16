@@ -550,3 +550,21 @@ Một người kéo một thùng hàng trượt trên sàn bằng một sợi d�
 ::key 383
 $W=\vec F\cdot\vec d=50\cdot10\cdot\cos40^\circ\approx383$ (J).
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $u=(1,2),v=(3,-1)$.
+Bước 1. $u\cdot v=3+2$.
+Bước 2. $1\cdot3=3$.
+Bước 3. $2(-1)=-2$.
+Bước 4. $3-2=1$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $2(-1)=-2$.
+
+Bước 1 sai. Viết đúng là $u\cdot v=3-2=1$.
+:::

@@ -537,3 +537,21 @@ The mean age of a group of $12$ friends is $15$. When their teacher joins the gr
 ::key 41
 The $12$ friends' ages add up to $12\cdot15=180$, and the $13$ people's to $13\cdot17=221$. So the teacher is $221-180=41$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $2,4,9$.
+Step 1. $2+4+9=15$.
+Step 2. $\bar{x}=15/2$.
+Step 3. $M_e=4$.
+Step 4. $9-2=7$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $n=3$.
+
+Step 2 is incorrect. The correct step is $\bar{x}=15/3=5$.
+:::

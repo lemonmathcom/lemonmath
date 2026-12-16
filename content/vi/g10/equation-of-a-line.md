@@ -578,3 +578,21 @@ Trên hải đồ (đơn vị: km), một con tàu rời điểm $A(1; 2)$ và m
 ::key 6
 Sau $t$ giờ tàu ở $(1+3t; 2-t)$. Thay vào phương trình bờ: $1+3t+2-t-15=0\iff 2t=12\iff t=6$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $A(1,2),B(3,4)$.
+Bước 1. $\overrightarrow{AB}=(2,2)$.
+Bước 2. $2-2=0$.
+Bước 3. $1-2=-1$.
+Bước 4. $AB:x-y=1$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $1-2=-1$.
+
+Bước 4 sai. Viết đúng là $AB:x-y=-1$.
+:::

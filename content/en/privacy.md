@@ -23,6 +23,7 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 
 - **Reading lessons, taking tests, ticking lessons as complete, opening My learning journey:** lessons done, scores, dates, weekly goal, a nickname if you choose one. Used to suggest what to learn next and what to review. Your starting assessment result, target score and study plan are stored in the browser you use.
 - Each learner’s weekly count of correct answers after hints stays on this device.
+- The local mistake notebook keeps up to 200 question excerpts, choices, dates and reasons. Fixed mistakes leave the notebook after seven days.
 - **Saving lessons for offline study:** the lesson pages, so you can read without an internet connection.
 - **Playing Lemon Arena on your own or taking today's challenge:** scores, best scores, games played, your nickname and picture. Used to show your best score and stars for each deck.
 - **Building a test or analysing class scores in the Maths Teaching Assistant:** the names and scores the teacher pastes in are worked out on the teacher's own device.

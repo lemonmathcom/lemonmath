@@ -442,6 +442,7 @@
     if (API && !viewing) out += '<section class="jr-sec jr-save" id="jr-save">' + saveHtml() + '</section>';
     else if (API && viewing) out += '<p class="jr-forget"><button type="button" class="tool-link" id="jr-forget">' + T.forget + '</button></p>';
     app.innerHTML = out;
+    if (!viewing && window.lmMistakes) window.lmMistakes.mount(app, IDX);
     var slot = $('#jr-classwork-slot', app);
     if (slot) {
       if (!classwork) {

@@ -537,3 +537,21 @@ Hai điểm $A$, $B$ cách nhau $100$ m trên cùng một bờ sông; $C$ là m�
 ::key 92
 $\widehat{ACB}=180^\circ-50^\circ-60^\circ=70^\circ$. Theo định lí sin, $AC=\dfrac{AB\sin B}{\sin C}=\dfrac{100\sin60^\circ}{\sin70^\circ}\approx92{,}2$, làm tròn được $92$ m.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $a=3,b=4,C=90^\circ$.
+Bước 1. $\cos C=0$.
+Bước 2. $c^2=9+16-24$.
+Bước 3. $\sin C=1$.
+Bước 4. $S=3\cdot4/2$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $2ab\cos C=0$.
+
+Bước 2 sai. Viết đúng là $c^2=9+16=25$.
+:::

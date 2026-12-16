@@ -546,3 +546,21 @@ A leaf is measured several times and every result lies between $7.42$ cm and $7.
 ::key 1.07
 $\bar a=\dfrac{7.42+7.58}{2}=7.5$ and $d=\dfrac{7.58-7.42}{2}=0.08$, so $\delta\le\dfrac{0.08}{7.5}\approx1.07\%$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $3.146$.
+Step 1. $3<3.146<4$.
+Step 2. $3.14<3.146<3.15$.
+Step 3. $3.146-3.14=0.006$.
+Step 4. $3.15-3.146=0.006$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $3150-3146=4$.
+
+Step 4 is incorrect. The correct step is $3.15-3.146=0.004$.
+:::

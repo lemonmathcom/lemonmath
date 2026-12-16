@@ -550,3 +550,21 @@ A worker drags a crate across the floor with a rope, using a force of $50$ N; th
 ::key 383
 $W=\vec F\cdot\vec d=50\cdot10\cdot\cos40^\circ\approx383$ J.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $u=(1,2),v=(3,-1)$.
+Step 1. $u\cdot v=3+2$.
+Step 2. $1\cdot3=3$.
+Step 3. $2(-1)=-2$.
+Step 4. $3-2=1$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key A
+Check using $2(-1)=-2$.
+
+Step 1 is incorrect. The correct step is $u\cdot v=3-2=1$.
+:::

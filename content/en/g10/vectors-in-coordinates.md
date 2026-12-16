@@ -561,3 +561,21 @@ Let $A(2, 1)$ and $B(6, 4)$. The line $AB$ meets the $y$-axis at the point $M$. 
 ::key -0.5
 $M(0, t)$. We need $\overrightarrow{AM}=(-2,\ t-1)$ to be collinear with $\overrightarrow{AB}=(4, 3)$: $(-2)\cdot3-4(t-1)=0\iff 4t=-2\iff t=-0.5$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $A(2,1),B(5,3)$.
+Step 1. $5-2=3$.
+Step 2. $\overrightarrow{AB}=(-3,-2)$.
+Step 3. $3-1=2$.
+Step 4. $AB=\sqrt{13}$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $\overrightarrow{AB}=(5-2,3-1)$.
+
+Step 2 is incorrect. The correct step is $\overrightarrow{AB}=(3,2)$.
+:::

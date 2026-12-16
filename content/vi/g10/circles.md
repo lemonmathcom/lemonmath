@@ -548,3 +548,21 @@ Trên bản đồ (đơn vị: km), một trạm phát sóng đặt tại gốc 
 ::key 14,1
 $d=\dfrac{|-10|}{\sqrt2}=5\sqrt2<10$, nên đoạn có sóng là dây cung dài $2\sqrt{100-50}=10\sqrt2\approx14{,}1$ km.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $(x-2)^2+(y+1)^2=9$.
+Bước 1. $R=9$.
+Bước 2. $I=(2,-1)$.
+Bước 3. $A=(5,-1)$.
+Bước 4. $(5-2)^2+0^2=9$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $R^2=9$.
+
+Bước 1 sai. Viết đúng là $R=\sqrt9=3$.
+:::

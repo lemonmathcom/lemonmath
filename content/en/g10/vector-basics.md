@@ -575,3 +575,21 @@ Rhombus $ABCD$ has side $5$ and $\angle BAD=60^\circ$. Find $|\overrightarrow{AC
 ::key 8.7
 The diagonal $AC$ bisects the angle $A$ and is perpendicular to $BD$, so $AC=2\cdot5\cos30^\circ=5\sqrt3\approx8.66$, which rounds to $8.7$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $A(0,0),B(1,2)$.
+Step 1. $\overrightarrow{AB}=(1,2)$.
+Step 2. $\overrightarrow{BA}=(-1,-2)$.
+Step 3. $AB=\sqrt5$.
+Step 4. $\overrightarrow{AB}=\overrightarrow{BA}$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $\overrightarrow{AB}+\overrightarrow{BA}=\vec0$.
+
+Step 4 is incorrect. The correct step is $\overrightarrow{AB}=-\overrightarrow{BA}$.
+:::

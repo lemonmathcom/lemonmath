@@ -577,3 +577,21 @@ A student cinema ticket costs $25$ thousand dong and an adult ticket $40$ thousa
 ::key 5
 Let $y$ be the number of student tickets: $25y+40\cdot4\le300\iff 25y\le140\iff y\le5.6$. The number of tickets is a whole number, so it is at most $5$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $x+y\le3,M(1,2)$.
+Step 1. $x_M=1$.
+Step 2. $y_M=2$.
+Step 3. $1+2=3$.
+Step 4. $3\not\leq3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $1+2=3$.
+
+Step 4 is incorrect. The correct step is $3\le3$.
+:::

@@ -573,3 +573,21 @@ Hình thoi $ABCD$ có cạnh $5$ và $\widehat{BAD}=60^\circ$. Tính $|\overrigh
 ::key 8,7
 Đường chéo $AC$ là phân giác góc $A$ và vuông góc với $BD$, nên $AC=2\cdot5\cos30^\circ=5\sqrt3\approx8{,}66$, làm tròn được $8{,}7$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $A(0,0),B(1,2)$.
+Bước 1. $\overrightarrow{AB}=(1,2)$.
+Bước 2. $\overrightarrow{BA}=(-1,-2)$.
+Bước 3. $AB=\sqrt5$.
+Bước 4. $\overrightarrow{AB}=\overrightarrow{BA}$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $\overrightarrow{AB}+\overrightarrow{BA}=\vec0$.
+
+Bước 4 sai. Viết đúng là $\overrightarrow{AB}=-\overrightarrow{BA}$.
+:::

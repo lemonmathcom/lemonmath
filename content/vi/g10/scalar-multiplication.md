@@ -572,3 +572,21 @@ Tam giác $ABC$ có $AB=4$, $AC=6$, $\widehat{BAC}=60^\circ$ và trọng tâm $G
 ::key 2,9
 Với $M$ là trung điểm của $BC$: $\overrightarrow{AG}=\dfrac23\overrightarrow{AM}=\dfrac13(\overrightarrow{AB}+\overrightarrow{AC})$. Dựng hình bình hành $ABDC$ thì $AD^2=4^2+6^2-2\cdot4\cdot6\cos120^\circ=76$, nên $AG=\dfrac{AD}{3}=\dfrac{\sqrt{76}}{3}\approx2{,}91$, làm tròn được $2{,}9$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $u=(2,-3),k=-2$.
+Bước 1. $k\cdot2=-4$.
+Bước 2. $k(-3)=6$.
+Bước 3. $ku=(-4,-6)$.
+Bước 4. $k<0$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét $(-2)(-3)=6$.
+
+Bước 3 sai. Viết đúng là $ku=(-4,6)$.
+:::

@@ -563,3 +563,21 @@ Một cổng có dạng nửa elip, rộng $10$ m ở chân và cao $4$ m ở đ
 ::key 6
 Đặt gốc toạ độ ở giữa chân cổng: $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. Với $y=3{,}2$: $x^2=25(1-0{,}64)=9$, $x=\pm3$. Vậy thùng xe rộng nhiều nhất $6$ m.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $x^2/25+y^2/9=1$.
+Bước 1. $a=5$.
+Bước 2. $b=3$.
+Bước 3. $c^2=25-9$.
+Bước 4. $c=16$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $4^2=16$.
+
+Bước 4 sai. Viết đúng là $c=4$.
+:::

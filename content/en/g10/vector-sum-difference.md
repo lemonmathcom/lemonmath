@@ -596,3 +596,21 @@ Two forces of magnitudes $30$ N and $40$ N act on the same point at an angle of 
 ::key 61
 The resultant is the diagonal of the parallelogram on the two forces; in the triangle formed by the sides $30$, $40$ and this diagonal, the included angle is $180^\circ-60^\circ=120^\circ$. By the cosine rule, $F^2=900+1600-2\cdot30\cdot40\cos120^\circ=3700$, so $F\approx60.8$, which rounds to $61$ N.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $u=(2,1),v=(3,4)$.
+Step 1. $2+3=5$.
+Step 2. $1+4=5$.
+Step 3. $u-v=(1,3)$.
+Step 4. $u+v=(5,5)$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using $(2-3,1-4)=(-1,-3)$.
+
+Step 3 is incorrect. The correct step is $u-v=(-1,-3)$.
+:::

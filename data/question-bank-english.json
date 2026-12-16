@@ -58560,6 +58560,9 @@
     "e387ac01488e5b65a9b4f630": {"source":"[[LM0]]Không biết được [[LM1]]\n","en":"[[LM0]]You cannot tell [[LM1]]\n"},
     "e94ff8783acf7e3bc1eb8735": {"source":"[[LM0]]Chia càng ít phần thì mỗi phần càng to, nên [[LM1]] lớn hơn [[LM2]].[[LM3]]\n","en":"[[LM0]]Fewer parts means bigger parts, so [[LM1]] is bigger than [[LM2]].[[LM3]]\n"},
     "e4e58ab27a476a78e1a06336": {"source":"[[LM0]]Có [[LM1]] quả cam. [[LM2]] số cam là mấy quả?[[LM3]]\n","en":"[[LM0]]There are [[LM1]] oranges. How many is [[LM2]] of them?[[LM3]]\n"},
-    "c4d34f3255af1b2838d908dd": {"source":"[[LM0]][[LM1]] quả.[[LM2]]\n","en":"[[LM0]][[LM1]] oranges.[[LM2]]\n"}
+    "c4d34f3255af1b2838d908dd": {"source":"[[LM0]][[LM1]] quả.[[LM2]]\n","en":"[[LM0]][[LM1]] oranges.[[LM2]]\n"},
+    "126f8f67a552ba46218d4772": {"source":"[[LM0]]Xét [[LM1]].\nBước [[LMONE2]]. [[LM3]].\nBước [[LM4]]. [[LM5]].\nBước [[LM6]]. [[LM7]].\nBước [[LM8]]. [[LM9]].\nLời giải trên sai từ bước nào?[[LM10]]\n","en":"[[LM0]]Consider [[LM1]].\nStep [[LMONE2]]. [[LM3]].\nStep [[LM4]]. [[LM5]].\nStep [[LM6]]. [[LM7]].\nStep [[LM8]]. [[LM9]].\nWhich step is incorrect?[[LM10]]\n"},
+    "e28f631a465d3fed66711baa": {"source":"[[LM0]]Kiểm tra lại bằng nhận xét [[LM1]].[[LM2]]\n[[LM3]]Bước [[LM4]] sai. Viết đúng là [[LM5]].[[LM6]]\n","en":"[[LM0]]Check using [[LM1]].[[LM2]]\n[[LM3]]Step [[LM4]] is incorrect. The correct step is [[LM5]].[[LM6]]\n"},
+    "91297593fe281a8bb69a386a": {"source":"[[LM0]]Kiểm tra lại bằng nhận xét [[LM1]].[[LM2]]\n[[LM3]]Bước [[LMONE4]] sai. Viết đúng là [[LM5]].[[LM6]]\n","en":"[[LM0]]Check using [[LM1]].[[LM2]]\n[[LM3]]Step [[LMONE4]] is incorrect. The correct step is [[LM5]].[[LM6]]\n"}
   }
 }

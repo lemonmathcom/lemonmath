@@ -515,3 +515,21 @@ A batch of $10$ items contains $3$ faulty ones. Two items are chosen at random. 
 ::key 0.53
 The complementary event is "both items are good": $\binom{7}{2}=21$ of the $\binom{10}{2}=45$ outcomes. $P=1-\dfrac{21}{45}=\dfrac{8}{15}\approx0.53$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $P(A)=0.3$.
+Step 1. $P(\overline A)=1+0.3$.
+Step 2. $0\le P(A)$.
+Step 3. $P(A)\le1$.
+Step 4. $P(\Omega)=1$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key A
+Check using $P(A)+P(\overline A)=1$.
+
+Step 1 is incorrect. The correct step is $P(\overline A)=1-0.3=0.7$.
+:::

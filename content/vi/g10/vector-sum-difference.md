@@ -594,3 +594,21 @@ Hai lực có độ lớn $30$ N và $40$ N cùng tác động vào một điể
 ::key 61
 Hợp lực là đường chéo của hình bình hành dựng trên hai lực; trong tam giác tạo bởi hai cạnh $30$, $40$ và đường chéo, góc xen giữa là $180^\circ-60^\circ=120^\circ$. Theo định lí côsin, $F^2=900+1600-2\cdot30\cdot40\cos120^\circ=3700$, nên $F\approx60{,}8$, làm tròn được $61$ N.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $u=(2,1),v=(3,4)$.
+Bước 1. $2+3=5$.
+Bước 2. $1+4=5$.
+Bước 3. $u-v=(1,3)$.
+Bước 4. $u+v=(5,5)$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét $(2-3,1-4)=(-1,-3)$.
+
+Bước 3 sai. Viết đúng là $u-v=(-1,-3)$.
+:::

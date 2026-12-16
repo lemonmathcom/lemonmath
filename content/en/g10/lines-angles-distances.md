@@ -559,3 +559,21 @@ Triangle $ABC$ has $A(1, 2)$, $B(4, -2)$, $C(5, 3)$. Find the area of triangle $
 ::key 9.5
 $\overrightarrow{AB}=(3, -4)$, so $AB=5$ and the line $AB$ has normal vector $(4, 3)$: $4x+3y-10=0$. The distance from $C$ to $AB$ is $\dfrac{|20+9-10|}{5}=\dfrac{19}{5}$, so $S=\dfrac12\cdot5\cdot\dfrac{19}{5}=9.5$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $d:x+y-2=0,O(0,0)$.
+Step 1. $1^2+1^2=2$.
+Step 2. $0+0-2=-2$.
+Step 3. $d(O,d)=-2/\sqrt2$.
+Step 4. $\sqrt2>0$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using ${-}(-2)=2$.
+
+Step 3 is incorrect. The correct step is $d(O,d)=2/\sqrt2$.
+:::

@@ -515,3 +515,21 @@ Find the coefficient of $x^3$ in the expansion of $(x+2)(x-1)^4$.
 ::key -2
 $(x-1)^4=x^4-4x^3+6x^2-4x+1$. The $x^3$ term of the product comes from $x\cdot6x^2$ and $2\cdot(-4x^3)$, so the coefficient is $6-8=-2$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $(x+2)^3$.
+Step 1. $\binom31=3$.
+Step 2. $\binom32=3$.
+Step 3. $3x^2\cdot2=3x^2$.
+Step 4. $2^3=8$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using $3\cdot2=6$.
+
+Step 3 is incorrect. The correct step is $3x^2\cdot2=6x^2$.
+:::
