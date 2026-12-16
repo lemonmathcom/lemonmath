@@ -74,5 +74,32 @@
     return { states: states, next: nx, last: last, review: review, allDone: allDone };
   }
   function states(lessons, doc, now) { return schedule(lessons, doc, now).states; }
-  return { schedule: schedule, states: states };
+  // lm-effort holds only the current ISO week and the number correct after hints.
+  function week(doc, now) {
+    doc = doc || {};
+    var monday = dayKey(now) - (dayKey(now) + 3) % 7;
+    var start = monday * DAY - VN, year = new Date((monday + 3) * DAY).getUTCFullYear();
+    var w = year + '-W' + (1 + Math.floor((monday + 3 - Date.UTC(year, 0, 1) / DAY) / 7));
+    var days = new Set(), previous = Object.create(null), improved = 0;
+    var completed = Object.keys(doc.done || {}).filter(function (id) {
+      var t = doc.done[id];
+      if (!Number.isFinite(t) || t < start || t > now) return false;
+      days.add(dayKey(t));
+      return true;
+    });
+    (Array.isArray(doc.log) ? doc.log : []).filter(function (e) {
+      return valid(e, now) && e.t <= now;
+    }).sort(function (a, b) { return a.t - b.t; }).forEach(function (e) {
+      var key = JSON.stringify([e.l, e.q, e.k]), score = e.g / e.m;
+      if (e.t >= start) {
+        days.add(dayKey(e.t));
+        if (score > previous[key]) improved++;
+      }
+      previous[key] = score;
+    });
+    var n = doc.effort && doc.effort.w === w && doc.effort.hint;
+    return { w: w, start: start, days: days.size, completed: completed, improved: improved,
+      hint: Number.isSafeInteger(n) && n > 0 ? n : 0 };
+  }
+  return { schedule: schedule, states: states, week: week };
 });

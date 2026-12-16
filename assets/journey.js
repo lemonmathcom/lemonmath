@@ -397,7 +397,7 @@
 
       // Weekly goal and streak
       var goal = doc.goal || 3, wn = Math.min(A.week, goal);
-      out += '<section class="jr-sec"><h2>' + T.goal + '</h2><div class="jr-week"><div><p class="jr-big">' + esc(T.lessonsWk(A.week, goal)) + '</p><p class="jr-bar"><i style="width:' + Math.round(100 * wn / goal) + '%"></i></p>' +
+      out += '<section class="jr-sec" id="jr-week"><h2>' + T.goal + '</h2><div class="jr-week"><div><p class="jr-big">' + esc(T.lessonsWk(A.week, goal)) + '</p><p class="jr-bar"><i style="width:' + Math.round(100 * wn / goal) + '%"></i></p>' +
         (A.week >= goal ? '<p class="jr-ok">' + T.goalMet + '</p>' : '') +
         (viewing ? '' : '<label class="jr-goal">' + T.goalSel + ' <select id="jr-goal">' + [1, 2, 3, 4, 5, 6, 7, 10, 14].map(function (n) { return '<option value="' + n + '"' + (n === goal ? ' selected' : '') + '>' + esc(T.perWeek(n)) + '</option>'; }).join('') + '</select></label>') + '</div>' +
         '<div><p class="jr-big">🔥 ' + esc(T.streak(A.streak)) + '</p><ol class="jr-days">' + T.daysWk.map(function (w, i) { return '<li class="' + (A.weekDays[i] ? 'on' : '') + '"><span>' + w + '</span></li>'; }).join('') + '</ol><p class="tool-mini">' + T.streakTip + '</p></div></div></section>';
@@ -581,6 +581,7 @@
     var vc = API && ls('lm-view-code');
     if (vc) return post('/v1/journey/view', { code: vc }).then(function (r) { if (r.status === 200) viewing = { doc: r.data, at: r.at }; else if (r.status === 404) ls('lm-view-code', null); render(); });
     render();
+    if (location.hash === '#jr-week' && $('#jr-week')) $('#jr-week').scrollIntoView();
     if (location.hash === '#jr-save' && $('#jr-save')) $('#jr-save').scrollIntoView({ block: 'start' });
     // a linked device: fetch what was done elsewhere, then draw again
     if (ls('lm-code')) J.sync(true).then(function (r) { if (r && !viewing) { render(); syncMocks(); } });

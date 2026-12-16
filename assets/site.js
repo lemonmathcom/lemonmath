@@ -393,7 +393,7 @@
      lm-last      { u, t, g, at } the last lesson this learner opened (the home page's "Học tiếp" button) */
   var me = (function () {
     var KEYS = ['lm-done', 'lm-done-at', 'lm-log', 'lm-nick', 'lm-nick-t', 'lm-goal', 'lm-goal-t', 'lm-code', 'lm-synced', 'lm-groups', 'lm-groups-at',
-      'lm-groups-cur', 'lm-arena', 'lm-arena-pref', 'lm-arena-room', 'lm-av', 'lm-journey-plan', 'lm-student-report-view', 'lm-grade', 'lm-last', 'lm-aha'];
+      'lm-groups-cur', 'lm-arena', 'lm-arena-pref', 'lm-arena-room', 'lm-av', 'lm-journey-plan', 'lm-student-report-view', 'lm-grade', 'lm-last', 'lm-aha', 'lm-effort'];
     var PREFIXES = ['lm-group:', 'lm-group-seen:', 'lm-score:', 'lm-paper-end:', 'lm-mock:', 'lm-mock-generated:', 'lm-hw:', 'lm:insight:v1:', 'lm-tl-math-practice:'];
     var AV = ['🍋', '🦊', '🐼', '🐯', '🐸', '🐧', '🦉', '🐳', '🦄', '🐝', '🐢', '🐙', '🌻', '🚀', '⭐', '🎈'];   // the same as the arena and groups
     var T = isVi ? { who: 'Ai đang học?', now: 'đang học', add: '＋ Thêm người học', name: 'Tên hoặc biệt danh', pick: 'Chọn hình đại diện', ok: 'Thêm và chuyển sang',

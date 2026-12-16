@@ -480,6 +480,15 @@
       const right = marks.filter((label) => label === 'correct').length;
       const unfinished = marks.filter((label) => label === 'incomplete').length;
       if (unfinished && !root.confirm(text.missing(unfinished))) return;
+      if (work.hidden) return;
+      const earned = marks.filter((m, i) => m === 'correct' && hintsUsed[i]).length;
+      if (earned && root.lmPlan) {
+        try {
+          const effort = root.lmJournal.read('lm-effort', {});
+          const week = root.lmPlan.week({ effort }, Date.now());
+          root.localStorage.setItem('lm-effort', JSON.stringify({ w: week.w, hint: week.hint + earned }));
+        } catch (_) { /* Private browsing can disable storage. */ }
+      }
       work.hidden = true;
       result.hidden = false;
       $('score').innerHTML = '<p class="mpb-score">' + text.score + ' <strong>' + fmt.format(10 * right / questions.length) + ' / 10</strong></p>' +

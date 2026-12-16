@@ -46,6 +46,19 @@
   html += '<div class="jr-steps">' + steps.join('') + '</div>';
   if (!last) html += '<p class="tool-mini">' + esc(T.empty) + '</p>';
   html += '<p class="today-more"><a href="' + esc(box.getAttribute('data-journey')) + '">' + esc(T.all) + ' →</a></p>';
+  var doc = J.doc(), whoText = T.young ? 'em' : 'bạn';
+  doc.effort = J.read('lm-effort', {});
+  var week = window.lmPlan.week(doc, Date.now()), parts = [];
+  function add(n, icon, vn, en) {
+    if (n) parts.push(icon + ' ' + n + ' ' + (vi ? vn : en.replace('(s)', n === 1 ? '' : 's')));
+  }
+  add(week.days, '🗓', 'ngày học', 'study day(s)');
+  add(week.completed.length, '✅', 'bài xong', 'lesson(s) finished');
+  add(week.hint, '💡', 'câu đúng sau gợi ý', 'correct after hints');
+  add(week.improved, '↗', 'lần tăng điểm', 'improved score(s)');
+  var line = parts.length ? (vi ? 'Tuần này của ' + whoText + ' · ' : 'Your week · ') + parts.join(' · ') :
+    (vi ? 'Tuần mới bắt đầu rồi, ' + whoText + ' học một bài là đã có ngày đầu tiên!' : 'A fresh week! One lesson gives you your first study day.');
+  html += '<a class="week-link" href="' + esc(box.dataset.journey) + '#jr-week">' + esc(line) + '</a>';
   box.innerHTML = html;
   box.hidden = false;
   var who = box.querySelector('.today-who');

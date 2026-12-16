@@ -973,7 +973,7 @@ function gradeTools(lang, d, g) {
 function todayBox(lang, d, g, full) {
   if (!full || g.exam) return '';
   const X = UI[lang].today, practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
-  const t = { h: X.h, review: X.review, next: X.next, start: X.start, practise: X.practise, all: X.all, who: X.who, whyReview: X.whyReview('{x}'), whyFresh: X.whyFresh('{x}'), whyFresh1: X.whyFresh1,
+  const t = { young: g.n <= 5, h: X.h, review: X.review, next: X.next, start: X.start, practise: X.practise, all: X.all, who: X.who, whyReview: X.whyReview('{x}'), whyFresh: X.whyFresh('{x}'), whyFresh1: X.whyFresh1,
     whyStart: X.whyStart, whyPractise: X.whyPractise('{x}'), allDone: X.allDone, empty: X.empty };
   return '<section id="hom-nay" class="today-card" hidden aria-labelledby="hom-nay-h" data-journey="' + relDir(d, journeyDir(lang)) + '"' +
     (practice ? ' data-practice="' + relDir(d, toolDir(lang, practice)) + '?grade=g' + g.n + '&amp;level="' : '') + " data-t='" + JSON.stringify(t).replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;') + "'></section>\n";

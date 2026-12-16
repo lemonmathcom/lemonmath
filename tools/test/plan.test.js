@@ -19,3 +19,18 @@ cases.forEach(([doc, statuses, next, review], i) => test('Path and original Toda
   assert.equal(x.next && x.next.id, next);
   assert.equal(x.review && x.review.id, review);
 }));
+
+const w = (doc, t = now) => plan.week(doc, t);
+test('Empty week', () => assert.equal(w({}).days,0));
+test('Monday and Wednesday, distinct dates', () => {
+  const x = w({log:[row(4,2),row(7,0)],done:{a:now}});
+  assert.deepEqual([x.days,x.completed.length,x.improved],[2,1,1]);
+});
+test('Exclude previous Sunday', () => assert.equal(w({log:[row(9,3)]}).days,0));
+test('Vietnam Sunday 23:30', () => assert.equal(w({},Date.UTC(2026,11,20,16,30)).w,w({}).w));
+test('Reset hint counter on Monday', () => {
+  const doc = {effort:{w:w({}).w,hint:3}};
+  assert.equal(w(doc).hint,3);
+  assert.equal(w(doc,Date.UTC(2026,11,20,17)).hint,0);
+  assert.equal(w({}, Date.UTC(2027,0,1)).w,'2026-W53');
+});

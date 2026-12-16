@@ -2174,3 +2174,7 @@ body.lm-focus.has-tabbar { padding-bottom: 0; }
   .path-dots { display: flex; gap: 7px; margin-top: auto; padding: 6px 3px; flex-wrap: wrap; }
 }
 @media print { .path-dots, .path-label, .path .tick { display: none !important; } }
+
+/* Đợt 3 · T6 */
+.week-link { display: block; padding: 12px 0; min-height: 44px; font-size: .95rem; }
+#jr-week { scroll-margin-top: 6rem; }
