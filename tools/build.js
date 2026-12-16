@@ -451,6 +451,9 @@ function pageActions(lang, d, o) {
   const T = UI[lang]; o = o || {};
   return '<p class="ws-link">' + (o.before || '') +
     '<button type="button" class="btn btn-outline print-lesson" onclick="window.lmPrint?lmPrint():print()">' + (o.before ? '📄 ' : '🖨 ') + esc(o.lesson ? T.printLesson : o.printLabel || T.printPage) + '</button> ' +
+    // the footer choice is drawn here already (document-settings.js only wires it up): adding it later pushed the
+    // whole lesson down on phones while the page loaded (16/12/2026, page speed check)
+    '<label class="lm-doc-footer-toggle no-print"><input type="checkbox" data-doc-footer checked>' + (lang === 'vi' ? 'In kèm chân trang Lemonmath' : 'Print with the Lemonmath footer') + '</label> ' +
     '<button type="button" class="btn btn-outline share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.share) + '</button>' +
     (o.why ? ' <a class="ws-why" href="' + relDir(d, paperDir(lang)) + '">' + esc(T.paperWhy) + '</a>' : '') + '</p>\n';
 }

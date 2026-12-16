@@ -40,14 +40,17 @@
 
   function settings() { return { ...state }; }
 
-  function footerToggle() {
-    const label = document.createElement('label');
-    label.className = 'lm-doc-footer-toggle no-print';
-    const control = document.createElement('input');
-    control.type = 'checkbox';
-    control.dataset.docFooter = '';
+  function footerToggle(label) {   // label: one the build already drew next to the print button (keeps the page still)
+    let control = label && label.querySelector('[data-doc-footer]');
+    if (!control) {
+      label = document.createElement('label');
+      label.className = 'lm-doc-footer-toggle no-print';
+      control = document.createElement('input');
+      control.type = 'checkbox';
+      control.dataset.docFooter = '';
+      label.append(control, T.footer);
+    }
     control.checked = state.footer;
-    label.append(control, T.footer);
     control.addEventListener('change', () => {
       state.footer = control.checked;
       try { localStorage.setItem(footerKey, state.footer ? 'on' : 'off'); } catch {}
@@ -519,7 +522,11 @@
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
 
-  for (const button of document.querySelectorAll('.print-lesson, .foot-print')) button.after(footerToggle());
+  for (const button of document.querySelectorAll('.print-lesson, .foot-print')) {
+    const next = button.nextElementSibling;
+    if (next && next.classList.contains('lm-doc-footer-toggle')) footerToggle(next);
+    else button.after(footerToggle());
+  }
   // Keep the footer options visible. Build the QR code only on print intent.
   const ensureFooter = () => pageFooterReady || preparePageFooter();
   if (document.currentScript.hasAttribute('data-print-on-demand')) {

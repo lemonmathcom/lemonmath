@@ -23,6 +23,7 @@
 .lm-doc-ending { margin: 3mm 0 0; text-align: center; font-weight: bold; break-inside: avoid; break-before: avoid; }
 .lm-doc-ending::before, .lm-doc-ending::after { content: ""; display: inline-block; width: 25mm; border-bottom: .7pt solid; vertical-align: middle; margin: 0 2mm; }
 .lm-doc-credit { font-size: 9pt; font-weight: normal; }
+html:not(.js) .lm-doc-footer-toggle { display: none; }   /* the build draws it; without scripts it would do nothing */
 .lm-doc-footer-toggle { display: inline-flex; align-items: center; gap: .4em; margin: .25em .5em; font: 500 .9rem/1.35 system-ui, sans-serif; }
 .lm-doc-footer { box-sizing: border-box; height: 16mm; display: grid; grid-template-columns: 9mm minmax(0, 1fr) 26mm 15mm; align-items: center; gap: 2mm; border-top: .2mm solid #ccc; color: #555; font: 8pt/1.23 Arial, sans-serif; text-align: left; }
 .lm-doc-footer-narrow { grid-template-columns: 9mm minmax(0, 1fr) 19mm 15mm; }
