@@ -1,7 +1,7 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
-Việc tiếp theo: 4.0 Tạo nhánh `dot4`, ghi số liệu ban đầu (dot4)
-Cập nhật lần cuối: 2026-12-16 11:52 (giờ Việt Nam)
+Việc tiếp theo: 4.1 T4 Hình kéo thả cho 10 bài lớp 10 (dot4)
+Cập nhật lần cuối: 2026-12-16 11:53 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
 
@@ -31,8 +31,8 @@ Cập nhật lần cuối: 2026-12-16 11:52 (giờ Việt Nam)
 | 3.8 | N3 "Toán để làm gì?" | XONG | 0eebd28 | 18 hộp ứng dụng, 9 nguồn đã mở. |
 | 3.9 | N9 Bài tương ứng trong ba bộ sách | XONG | e542fed | 81 ô đối chiếu qua sáu mục lục NXB. Bờm soát giúp cột Cánh Diều. |
 | 3.10 | N5 Câu chuyện toán học | XONG | 550fc0b | 9 chuyện, 18 bản từ 252 đến 271 từ. Đủ hai nguồn mỗi chuyện. |
-| 3.11 | Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | XONG | HEAD | 236/236, kiểm tra nội dung và dựng đạt. 12 tổ hợp giao diện cùng thử ngoại tuyến đạt. |
-| 4.0 | Tạo nhánh `dot4`, ghi số liệu ban đầu | CHƯA |  |  |
+| 3.11 | Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | XONG | 4deb56e | 236/236, kiểm tra nội dung và dựng đạt. 12 tổ hợp giao diện cùng thử ngoại tuyến đạt. |
+| 4.0 | Tạo nhánh `dot4`, ghi số liệu ban đầu | XONG | HEAD | Từ dot3 4deb56e. Mốc gợi ý VI 3493/4991, EN 3445/4948. |
 | 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | CHƯA |  |  |
 | 4.2 | N10 Câu sinh theo tham số, chương Vectơ | CHƯA |  |  |
 | 4.3 | N2 Khởi động và gợi ý từng bước (theo lô, định mức ở 4.3) | CHƯA |  |  |
@@ -130,3 +130,9 @@ Dùng lại lemonmath-mark.svg. Một khung lời khuyên tại một thời đi
 
 ### 3.11 · XONG · 2026-12-16 11:52
 236/236, kiểm tra nội dung và dựng đạt. 12 tổ hợp giao diện cùng thử ngoại tuyến đạt.
+
+### 4.0 · ĐANG LÀM · 2026-12-16 11:53
+
+
+### 4.0 · XONG · 2026-12-16 11:53
+Từ dot3 4deb56e. Mốc gợi ý VI 3493/4991, EN 3445/4948.
