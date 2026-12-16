@@ -63,3 +63,14 @@ Các tình huống lớp học là ví dụ tự soạn từ nguyên lí trong t
 - coordinate-geometry · [Google Maps SDK](https://developers.google.com/maps/documentation/android-sdk/shapes)
 - combinatorics · [LibreTexts · Zhang](https://math.libretexts.org/Courses/Chabot_College/Math_in_Society_%28Zhang%29/08%3A_Counting/8.02%3A_Permutations_and_Combinations)
 - probability · [LibreTexts · FSW](https://math.libretexts.org/Courses/Florida_SouthWestern_State_College/Introductory_Statistics_STA_2023/04%3A_Probability/4.01%3A_Fundamental__Concepts_of_Probability)
+
+## 3.9 · Mục lục Toán 10 đọc ngày 16/12/2026
+
+- [Cánh Diều, tập một](https://www.hoc10.vn/doc-sach/toan-10-tap-1/1/155/4/)
+- [Cánh Diều, tập hai](https://www.hoc10.vn/doc-sach/toan-10-tap-2/1/156/4/)
+- [Kết nối tri thức, tập một](https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-10-tap-mot-11011)
+- [Chân trời sáng tạo, tập một](https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-10-tap-mot-11093) · tr. 4–5
+- [Kết nối tri thức, tập hai](https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-10-tap-hai-11012)
+- [Chân trời sáng tạo, tập hai](https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-10-tap-hai-11094) · tr. 4
+
+Đối chiếu trực tiếp tr. 4 Cánh Diều tập một để đọc góc 0° và 180°. Các cột theo đúng thứ tự bộ sách trong data/textbooks.json.

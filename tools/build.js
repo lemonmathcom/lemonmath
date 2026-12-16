@@ -1171,6 +1171,17 @@ function paperHead(lang, meta) {
     '<p class="paper-rights">' + P.rights + '</p></aside>\n';
 }
 
+function textbookLine(lang, id) {
+  if (lang !== 'vi') return '';
+  const row = require('../data/textbooks.json')[id];
+  if (!row) return '';
+  const series = { kntt: 'Kết nối tri thức', ctst: 'Chân trời sáng tạo', cd: 'Cánh Diều' };
+  const text = Object.keys(series).filter(k => row[k]).map(k => series[k] + ' – ' + esc(row[k])).join(' · ');
+  if (!text) return '';
+  return '<div class="textbook"><small>📚 Trong sách giáo khoa · ' + text +
+    '</small><details><summary>📚 Bài này trong sách giáo khoa</summary>' + text + '</details></div>';
+}
+
 function lessonPage(lang, ls) {
   const T = UI[lang], d = lessonDir(lang, ls), alt = lessonDir(other(lang), ls), ch = ls.chapter, g = ls.grade;
   const C = ls.content[lang], r = C.rendered, meta = C.meta;
@@ -1203,7 +1214,7 @@ function lessonPage(lang, ls) {
   const video = coreSkills.lessonVideo(lang, ls.id);
   const quick = checks.lesson(lang, ls.id, checkHref(lang, d));
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
-    '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
+    '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
     video +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +

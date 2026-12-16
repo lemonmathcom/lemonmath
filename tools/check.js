@@ -178,6 +178,10 @@ function stats(file) {
 
 // Chapter notebooks are not lesson quizzes and never enter the public bank.
 const chapters = require('../data/curriculum.json').grades.find(g => g.n === 10).chapters;
+const textbook = require('../data/textbooks.json');
+const lessons10 = new Set(chapters.flatMap(ch => ch.lessons.map(l => l.id)));
+for (const id of Object.keys(textbook)) if (!lessons10.has(id)) problem('Sai mã bài trong textbooks.json ' + id);
+for (const id of lessons10) if (!['kntt', 'ctst', 'cd'].every(k => typeof textbook[id]?.[k] === 'string')) problem('Thiếu thông tin sách ' + id);
 const dir = lang => path.join(ROOT, 'content', lang, 'chapters/g10');
 const files = new Set(['vi', 'en'].flatMap(lang => fs.existsSync(dir(lang)) ? fs.readdirSync(dir(lang)) : []));
 for (const file of files) {

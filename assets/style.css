@@ -2218,3 +2218,12 @@ body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
 /* Đợt 3 · N3 */
 .box-why { padding: 16px; border-inline-start: 4px solid var(--lvl-ink); margin-block: 14px; }
 .box-why > h2 { font-size: 1.2rem; margin: 0; }
+
+/* Đợt 3 · N9 */
+.textbook { font-size: .95rem; line-height: 1.55; margin-block: .4rem; }
+.textbook details { display: none; }
+@media screen and (max-width: 720px) {
+  .textbook details { display: block; }
+  .textbook > small { display: none; }
+  .textbook summary { cursor: pointer; padding-block: 10px; min-height: 44px; font-size: .89rem; }
+}
