@@ -1,7 +1,7 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
-Việc tiếp theo: 3.3 T5 Mã QR cho mã học tập (dot3)
-Cập nhật lần cuối: 2026-12-16 11:21 (giờ Việt Nam)
+Việc tiếp theo: 3.4 N8 Sổ lỗi sai + câu "Tìm lỗi sai" lớp 10 (dot3)
+Cập nhật lần cuối: 2026-12-16 11:22 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
 
@@ -21,8 +21,8 @@ Cập nhật lần cuối: 2026-12-16 11:21 (giờ Việt Nam)
 | 2.5 | Chốt Đợt 2: commit, đẩy `dot2`, tóm tắt đợt trong sổ | ĐÃ LÊN TRANG | 6eb573c |  |
 | 3.0 | Tạo nhánh `dot3`, ghi số liệu ban đầu | XONG | 5707e63 | Tạo từ main 6eb573c đã chứa dot2. |
 | 3.1 | G3 Con đường bài học (và `assets/plan.js`) | XONG | 14dec51 | 10 ca lịch học đạt. Kiểm tra tích hợp ở 3.11. |
-| 3.2 | T6 Ghi nhận nỗ lực trong tuần | XONG | HEAD | 15 ca lịch và tuần đạt, gồm giao tuần chủ nhật và đầu năm. |
-| 3.3 | T5 Mã QR cho mã học tập | CHƯA |  |  |
+| 3.2 | T6 Ghi nhận nỗ lực trong tuần | XONG | 046d3a7 | 15 ca lịch và tuần đạt, gồm giao tuần chủ nhật và đầu năm. |
+| 3.3 | T5 Mã QR cho mã học tập | XONG | HEAD | Dùng thư viện QR sẵn có. Cần thử quét trên điện thoại thật. |
 | 3.4 | N8 Sổ lỗi sai + câu "Tìm lỗi sai" lớp 10 | CHƯA |  |  |
 | 3.5 | G5 Lemon dẫn đường | CHƯA |  |  |
 | 3.6 | T11 Tóm tắt tuần cho bố mẹ | CHƯA |  |  |
@@ -64,3 +64,9 @@ Tạo từ main 6eb573c đã chứa dot2.
 
 ### 3.2 · XONG · 2026-12-16 11:21
 15 ca lịch và tuần đạt, gồm giao tuần chủ nhật và đầu năm.
+
+### 3.3 · ĐANG LÀM · 2026-12-16 11:21
+
+
+### 3.3 · XONG · 2026-12-16 11:22
+Dùng thư viện QR sẵn có. Cần thử quét trên điện thoại thật.

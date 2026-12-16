@@ -465,14 +465,48 @@
   }
 
   /* ------------------------------------------------------------ learning code */
-  var way = 'make', fresh = '';
+  var scanned = '', fresh = '';
+  if (/^#ma=/i.test(location.hash)) {
+    var input = location.hash.slice(4).toUpperCase();
+    history.replaceState(history.state, '', location.pathname + location.search);
+    if (/^[A-Z0-9]{4}(-[A-Z0-9]{4}){2}$/.test(input)) scanned = input;
+  }
+  var way = scanned ? 'have' : 'make';
+  var qrShow = vi ? 'Hiện mã QR' : 'Show QR code', qrHide = vi ? 'Ẩn mã QR' : 'Hide QR code';
+  function toggleQR() {
+    var b = this, box = $('#jr-qr-box'), profile = window.lmMe && window.lmMe.cur();
+    if (!box.hidden) {
+      box.hidden = true;
+      box.textContent = '';
+      b.textContent = qrShow;
+      b.setAttribute('aria-expanded', 'false');
+      return;
+    }
+    var code = ls('lm-code');
+    if (!/^[A-Z0-9]{4}(-[A-Z0-9]{4}){2}$/.test(code)) return;
+    var url = 'https://lemonmath.com' + (vi ? '/vi/hanh-trinh/' : '/my-progress/') + '#ma=' + code;
+    busy(b, true);
+    import('./question-bank-qr.js').then(function (mod) {
+      return mod.default.toDataURL(url, { margin: 4, scale: 8 });
+    }).then(function (png) {
+      if (ls('lm-code') !== code || !box.isConnected) return;
+      box.innerHTML = '<strong>' + esc((profile && profile.name) || ls('lm-nick') || T.yourCode) +
+        '</strong><img width="224" height="224" alt="QR" src="' + esc(png) + '"><p>' +
+        (vi ? 'Quét bằng máy ảnh của máy kia. Ai có mã này đều xem được tiến độ của bạn, nên chỉ cho người nhà quét.' :
+          'Scan with the other device’s camera. Anyone with this code can see your progress. Only share it with your family.') + '</p>';
+      box.hidden = false;
+      b.textContent = qrHide;
+      b.setAttribute('aria-expanded', 'true');
+    }).catch(function () { msg(T.errs.net); }).finally(function () { busy(b, false); });
+  }
   var mockHistory = '<p><a href="' + esc(app.getAttribute('data-mocks')) + '">' + esc(T.mocks) + '</a></p>';
   function saveHtml() {
     var code = ls('lm-code');
-    if (code) {
+    if (code && !scanned) {
       var at = +(ls('lm-synced') || 0);
       return '<h2>' + T.save + '</h2>' + (fresh ? '<div class="jr-fresh"><p>' + T.yourCode + '</p><p class="jr-code">' + esc(fresh) + '</p><p>' + T.keepCode + '</p></div>' : '') +
         '<p>' + T.linked + ' <b class="jr-codei">' + esc(code) + '</b></p><p class="tool-mini" id="jr-syncat">' + esc(T.synced(at ? fWhen(at) : T.never)) + '</p>' +
+        '<div class="jr-qr"><div id="jr-qr-box" hidden></div><button class="btn btn-outline" type="button" id="jr-qr" aria-expanded="false" aria-controls="jr-qr-box">' + qrShow + '</button></div>' +
         '<p class="tool-actions"><button type="button" class="btn" id="jr-sync">' + T.syncNow + '</button><button type="button" class="btn btn-outline" id="jr-copy">' + T.copy + '</button></p>' +
         '<p class="tool-msg" id="jr-msg" aria-live="polite"></p>' + mockHistory + '<p class="tool-mini" id="jr-mock-sync" role="status"></p>' +
         '<details class="cr-dz"><summary>' + T.more + '</summary><p><button type="button" class="btn btn-outline" id="jr-unlink">' + T.unlink + '</button></p><p class="tool-mini">' + T.unlinkNote + '</p>' +
@@ -531,7 +565,7 @@
       post('/v1/journey/sync', { code: c, data: J.doc() }).then(function (r) {
         busy(b, false);
         if (r.status !== 200) { msg(err(r)); return; }
-        J.apply(r.data); ls('lm-code', c); ls('lm-synced', String(r.at)); render();
+        scanned = ''; J.apply(r.data); ls('lm-code', c); ls('lm-synced', String(r.at)); render();
         syncMocks();
       });
     });
@@ -553,6 +587,7 @@
         fresh = ''; render(); syncMocks();
       });
     });
+    on('jr-qr', toggleQR);
     on('jr-copy', function () {
       var b = this, c = ls('lm-code') || '';
       var done = function () { b.textContent = T.copied; setTimeout(function () { b.textContent = T.copy; }, 1800); };
@@ -578,9 +613,15 @@
   fetch('lessons.json').then(function (r) { return r.json(); }).then(function (j) {
     DATA = j; indexLessons();
     if (planner && window.lmJourneyPlanner) window.lmJourneyPlanner(planner, DATA);
-    var vc = API && ls('lm-view-code');
+    var vc = !scanned && API && ls('lm-view-code');
     if (vc) return post('/v1/journey/view', { code: vc }).then(function (r) { if (r.status === 200) viewing = { doc: r.data, at: r.at }; else if (r.status === 404) ls('lm-view-code', null); render(); });
     render();
+    if (scanned && $('#jr-code')) {
+      $('#jr-code').value = scanned;
+      $('#jr-code').focus();
+      $('#jr-save').scrollIntoView();
+      return;
+    }
     if (location.hash === '#jr-week' && $('#jr-week')) $('#jr-week').scrollIntoView();
     if (location.hash === '#jr-save' && $('#jr-save')) $('#jr-save').scrollIntoView({ block: 'start' });
     // a linked device: fetch what was done elsewhere, then draw again
