@@ -11,6 +11,12 @@ minutes: 25
 - Chọn số đặc trưng mô tả tốt nhất cho một tình huống.
 :::
 
+:::guess
+Một cửa hàng có $6$ người, lương mỗi tháng (triệu đồng) là $8, 8, 9, 10, 10$ và $65$ (chủ cửa hàng). Lương trung bình khoảng bao nhiêu, và con số đó có tả đúng lương của đa số không?
+::reveal
+Trung bình là $\dfrac{110}{6}\approx 18{,}3$ triệu đồng, cao gấp đôi lương của năm người còn lại. Một giá trị rất lớn kéo số trung bình lên. Trung vị là $9{,}5$ triệu đồng, tả đúng hơn. Bài này giúp bạn chọn số đặc trưng phù hợp.
+:::
+
 Một tổ có $10$ bạn vừa làm bài kiểm tra, điểm như sau: $3, 5, 6, 6, 7, 8, 8, 8, 9, 10$. Tổ trưởng nói: "Điểm trung bình của tổ là $7$." Một bạn nói: "Một nửa tổ được từ $7{,}5$ trở lên." Bạn khác nói: "Điểm hay gặp nhất là $8$." Ai nói đúng?
 
 Nghe thì tưởng phải có người sai, nhưng thật ra cả ba đều đúng. Mỗi bạn đang tìm một con số đại diện cho cả tổ, chỉ là mỗi người nhìn "chỗ giữa" của dãy điểm theo một kiểu. Khi gặp một bảng số liệu dài, ta cũng cần một con số như thế để nói gọn "nhìn chung thì thế này". Cái khó là chọn cho đúng con số, vì mỗi cách có lúc hợp, có lúc lại dễ đánh lừa người đọc.
@@ -465,6 +471,15 @@ Vậy điều kiện là $x+y\ge17$ (với $0\le x, y\le10$); cặp $(8; 9)$ tho
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Số trung bình của $2, 4, 6, 8$ là bao nhiêu?
+= $\dfrac{20}{4}=5$.
+? Trung vị của $3, 7, 1, 9, 5$ là bao nhiêu?
+= Sắp xếp thành $1, 3, 5, 7, 9$; số ở giữa là $5$.
+? Mốt của $2, 3, 3, 5, 3, 2$ là bao nhiêu?
+= $3$, giá trị xuất hiện nhiều nhất (ba lần).
+:::
 
 :::quiz
 ::mc NB

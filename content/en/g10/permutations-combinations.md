@@ -11,6 +11,12 @@ minutes: 22
 - Solve problems about choosing groups, handshakes, diagonals and conditions such as "two people together".
 :::
 
+:::guess
+In a class of $30$, everyone shakes hands with everyone else once. How many handshakes are there: about $60$, $435$ or $900$?
+::reveal
+It is $435$. Each student shakes $29$ hands, but $30\cdot 29$ counts every handshake twice, so there are $\dfrac{30\cdot 29}{2}=435$. That is the number of ways to choose $2$ students from $30$, the combination $\binom{30}{2}$ of this lesson.
+:::
+
 The school maths club has $6$ members. At the end of the year the club must do three things: line up all $6$ members for a photo; elect $3$ members as president, vice-president and treasurer; and send $3$ members to a competition. Can the three tasks be done in the same number of ways?
 
 At first glance the three tasks look alike: each one picks some members and puts them somewhere. But think a little more carefully. In the photo, who stands at the front of the row makes a difference. In the election, who is president and who is treasurer also makes a difference. When we send a team to the competition, though, three people simply go together, and nobody comes before anybody else. The difference is **order**. Once you can see whether order matters, you can pick the right formula and count quickly without listing everything.
@@ -419,6 +425,15 @@ So $108$ numbers satisfy the requirement.
 :::
 
 ## Mini test
+
+:::warmup
+? What is $4!$?
+= $4\cdot 3\cdot 2\cdot 1=24$.
+? How many ways are there to choose $2$ friends from $5$ (order does not matter)?
+= $\binom52=10$.
+? How many ways to pick a class president and a deputy from $5$ students?
+= $5\cdot 4=20$, because the two roles differ, so order matters.
+:::
 
 :::quiz
 ::mc TH

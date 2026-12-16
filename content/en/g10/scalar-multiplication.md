@@ -11,6 +11,12 @@ minutes: 25
 - Use $\overrightarrow{OM} = \frac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB})$ and $\overrightarrow{OG} = \frac{1}{3}(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC})$, and write a vector in terms of two non-collinear vectors.
 :::
 
+:::guess
+Take a vector $\vec a$ and multiply it by $-2$. Is the new vector longer or shorter than $\vec a$? Same direction or opposite?
+::reveal
+Twice as long and pointing the **opposite** way. The $2$ tells you how many times longer, and the minus sign turns it round. This multiplication lets the lesson write facts like "$M$ is the midpoint" or "three points lie on a line" as one short vector equation.
+:::
+
 Three friends cycle away from the school gate. The first rides $3$ km east; call her displacement $\vec{a}$. The second rides $6$ km east and the third rides $3$ km west. Can we write the displacements of the other two using only $\vec{a}$ and a number?
 
 The question sounds small, but the answer opens up a very useful tool. Once you can multiply a vector by a number, you can prove that three points lie on a line, or that a geometric identity holds, in a few lines of working, without drawing any extra construction lines.
@@ -502,6 +508,15 @@ So $x=2$ and $y=3$.
 :::
 
 ## Mini test
+
+:::warmup
+? How many times as long as $\vec a$ is $-3\vec a$, and which way does it point?
+= $3$ times as long, opposite to $\vec a$.
+? $M$ is the midpoint of $AB$ exactly when $\overrightarrow{MA}+\overrightarrow{MB}=\;?$
+= $\vec 0$.
+? If $G$ is the centroid of triangle $ABC$, then $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\;?$
+= $\vec 0$.
+:::
 
 :::quiz
 ::mc NB

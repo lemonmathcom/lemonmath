@@ -11,6 +11,12 @@ minutes: 25
 - Dùng toạ độ cho trung điểm, trọng tâm, tính thẳng hàng và đỉnh còn thiếu của hình bình hành.
 :::
 
+:::guess
+Một robot bắt đầu ở gốc toạ độ và đi lần lượt ba bước: $(2;1)$, rồi $(-1;3)$, rồi $(4;-2)$. Cuối cùng robot đứng ở điểm nào?
+::reveal
+Ở điểm $(5;2)$: chỉ cần cộng riêng các hoành độ $2-1+4=5$ và riêng các tung độ $1+3-2=2$. Khi có toạ độ, việc vẽ và nối mũi tên biến thành phép cộng số. Đó là sức mạnh của toạ độ vectơ trong bài này.
+:::
+
 Trên bản đồ một khu phố kẻ ô vuông, nhà Lan ở điểm $(0; 0)$. Ứng dụng chỉ đường bảo Lan "đi $3$ dãy nhà về phía đông, rồi $2$ dãy nhà về phía bắc" để tới trường. Nhà Minh ở điểm $(1; 4)$, và Minh làm đúng hai thao tác ấy. Minh sẽ đến điểm nào? Ta trả lời được mà không cần vẽ bản đồ, chỉ cần một phép cộng. Đó cũng là ý tưởng của cả bài: gắn cho mỗi bước đi một cặp số, rồi tính toán với các cặp số ấy.
 
 ## Toạ độ của vectơ
@@ -489,6 +495,15 @@ Vậy $M(3; 0)$ và giá trị nhỏ nhất của $\left|\overrightarrow{MA}+\ov
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Cho $A(1;2)$, $B(4;6)$. Toạ độ của $\overrightarrow{AB}$ là gì?
+= $\overrightarrow{AB}=(4-1;6-2)=(3;4)$.
+? Độ dài của $\overrightarrow{AB}=(3;4)$ bằng bao nhiêu?
+= $\sqrt{3^2+4^2}=5$.
+? Trung điểm của đoạn $AB$ với $A(1;2)$, $B(4;6)$ có toạ độ là gì?
+= $\left(\dfrac{1+4}{2};\dfrac{2+6}{2}\right)=(2{,}5;4)$.
+:::
 
 :::quiz
 ::mc NB

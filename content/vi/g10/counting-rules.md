@@ -11,6 +11,12 @@ minutes: 20
 - Đếm các tình huống "có ít nhất một" bằng cách đếm phần bù.
 :::
 
+:::guess
+Khoá xe đạp có $3$ vòng số, mỗi vòng từ $0$ đến $9$. Thử mỗi giây một mã thì lâu nhất mất bao lâu mới mở được: khoảng $30$ giây, khoảng $17$ phút, hay cả ngày?
+::reveal
+Khoảng $17$ phút. Mỗi vòng có $10$ cách chọn, ba vòng có $10\cdot 10\cdot 10=1000$ mã, tức $1000$ giây, bằng $16$ phút $40$ giây. Thêm một vòng nữa là $10000$ mã, gần $3$ giờ. Phép nhân các lựa chọn như thế là quy tắc nhân của bài này.
+:::
+
 Thư viện trường cấp cho mỗi bạn đọc một mã thẻ gồm một chữ cái trong năm chữ $A, B, C, D, E$, theo sau là ba chữ số. Thư viện có $4\,800$ bạn đọc. Liệu có đủ mã để mỗi bạn một mã khác nhau không? Và nếu quy định ba chữ số trong mã phải khác nhau thì sao?
 
 Bạn có thể thử ngồi viết ra từng mã: $A000$, $A001$, $A002$, … Nhưng chỉ sau vài chục mã là đã thấy mỏi tay, mà còn dễ sót. Cách khôn hơn là nhìn vào *cách* một mã được tạo ra: chọn chữ cái trước, rồi đến từng chữ số. Các **quy tắc đếm** trong bài này giúp ta đếm theo cấu trúc ấy, không cần liệt kê. Về sau, hoán vị, tổ hợp và cả xác suất đều đứng trên hai quy tắc nhỏ này.
@@ -484,6 +490,15 @@ Vậy có $15$ số có ba chữ số mà tổng các chữ số bằng $5$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Có $3$ áo và $4$ quần. Có bao nhiêu cách chọn một bộ gồm một áo và một quần?
+= $3\cdot4=12$ cách (quy tắc nhân).
+? Đi từ A đến B có $2$ tuyến xe buýt hoặc $3$ tuyến tàu. Có bao nhiêu cách đi?
+= $2+3=5$ cách (quy tắc cộng).
+? Có bao nhiêu số tự nhiên có hai chữ số?
+= $9\cdot10=90$ số: chữ số hàng chục có $9$ cách (khác $0$), hàng đơn vị $10$ cách.
+:::
 
 :::quiz
 ::mc NB

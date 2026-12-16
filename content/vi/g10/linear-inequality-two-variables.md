@@ -11,6 +11,12 @@ minutes: 25
 - Chuyển một giới hạn thực tế (ngân sách, giá vé) thành bất phương trình và đọc đáp số từ miền nghiệm.
 :::
 
+:::guess
+Bạn có $100$ nghìn đồng để mua vở giá $10$ nghìn đồng một quyển và bút giá $5$ nghìn đồng một chiếc (không nhất thiết tiêu hết tiền). Có bao nhiêu cách mua khác nhau: khoảng $20$, khoảng $50$, hay hơn $100$?
+::reveal
+Hơn $100$: có tới $121$ cách (kể cả cách không mua gì). Mua $x$ quyển vở và $y$ chiếc bút thì phải có $10x+5y\le 100$. Với $x=0$ có $21$ cách chọn $y$, với $x=1$ có $19$ cách, …, với $x=10$ còn $1$ cách; cộng lại được $121$. Mỗi cách là một điểm trong miền nghiệm của một bất phương trình bậc nhất hai ẩn, thứ ta sẽ vẽ trong bài này.
+:::
+
 Lớp bạn có $300$ nghìn đồng để mua vé xem phim ngoại khóa. Vé người lớn giá $60$ nghìn đồng, còn vé học sinh giá $30$ nghìn đồng. Việc mua $3$ vé người lớn và $4$ vé học sinh có đủ tiền không? Còn $4$ vé người lớn và $3$ vé học sinh thì sao?
 
 Hai câu này, bạn cứ nhân rồi cộng là trả lời được. Nhưng nếu cô giáo hỏi "lớp mình có những cách mua nào?" thì sao? Để ý rằng mỗi cách mua là một **cặp** số: số vé người lớn và số vé học sinh. Thay vì thử từng cặp mãi, ta sẽ tìm một cách nhìn thấy cùng lúc tất cả các cặp "mua được", và cách đó hoá ra là một vùng trên mặt phẳng toạ độ.
@@ -505,6 +511,15 @@ Mệnh đề phủ định của mệnh đề "Với mọi $x$, $A(x)$" là "T�
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Điểm $(1;1)$ có thuộc miền nghiệm của $2x+y<4$ không?
+= Có, vì $2\cdot1+1=3<4$.
+? Điểm $(2;1)$ có thuộc miền nghiệm của $2x+y<4$ không?
+= Không, vì $2\cdot2+1=5$, không nhỏ hơn $4$.
+? Khi vẽ miền nghiệm của $2x+y<4$, đường thẳng $2x+y=4$ được vẽ nét liền hay nét đứt?
+= Nét đứt, vì dấu $<$ không lấy các điểm nằm trên đường thẳng.
+:::
 
 :::quiz
 ::mc NB

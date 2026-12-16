@@ -11,6 +11,12 @@ minutes: 30
 - Use the form $y=a(x-p)^2+q$ and solve problems about thrown objects, areas and profit.
 :::
 
+:::guess
+You throw a ball straight up, and its height after $t$ seconds is $h=-5t^2+20t$ metres. When is it highest: after $1$, $2$ or $4$ seconds?
+::reveal
+After $2$ seconds, at a height of $20$ m. The ball lands again at $t=4$, and the top is exactly halfway, at $t=-\dfrac{20}{2\cdot(-5)}=2$. The graph of height against time is a parabola, and its vertex is the first thing this lesson helps you find.
+:::
+
 A farmer has $40$ m of netting and wants to fence a rectangular chicken run against a straight wall (the side along the wall needs no netting). Which dimensions give the largest area?
 
 At first many people guess that a square run must be best. But here the wall gives us one side for free, so the answer is not that simple. This lesson gives you a tool to answer for certain rather than guess: the quadratic function and its graph.
@@ -525,6 +531,15 @@ So $a=1$ and $b=-4$.
 :::
 
 ## Mini test
+
+:::warmup
+? Does the graph of $y=x^2-4x+3$ open upwards or downwards?
+= Upwards, since $a=1>0$.
+? What is the $x$-coordinate of the vertex of $y=x^2-4x+3$?
+= $x=-\dfrac{b}{2a}=\dfrac{4}{2}=2$.
+? Where does $y=x^2-4x+3$ cross the $y$-axis?
+= At $(0, 3)$: put $x=0$ to get $y=3$.
+:::
 
 :::quiz
 ::mc NB

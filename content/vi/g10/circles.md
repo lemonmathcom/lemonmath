@@ -11,6 +11,12 @@ minutes: 28
 - Viết tiếp tuyến tại một điểm, xét vị trí của một điểm và một đường thẳng đối với đường tròn.
 :::
 
+:::guess
+Phương trình $x^2+y^2-6x+8y=0$ là một đường tròn. Đoán xem bán kính của nó bằng bao nhiêu, và nó có đi qua gốc toạ độ không?
+::reveal
+Bán kính bằng $5$ và đường tròn **đi qua** gốc toạ độ, vì thay $x=y=0$ thì vế trái bằng $0$. Thêm bớt để được $(x-3)^2+(y+4)^2=25$: tâm $(3;-4)$, bán kính $5$, và tâm cách gốc đúng $5$. Bài này dạy bạn "đọc" tâm và bán kính từ phương trình như vậy.
+:::
+
 Một trạm phát sóng điện thoại đặt tại điểm $I(1; 2)$ trên bản đồ (đơn vị: km) và phủ sóng mọi nơi cách nó không quá $5$ km. Một ngôi nhà ở $P(5; 1)$. Ngôi nhà có sóng không? Một con đường chạy theo đường thẳng $3x+4y-31=0$: đoạn đường có sóng dài bao nhiêu?
 
 Nếu vẽ ra giấy, bạn sẽ thấy ngay biên của vùng phủ sóng là một đường tròn. Nhưng vẽ thì khó chính xác, nhất là khi phải đo một đoạn đường dài bao nhiêu ki-lô-mét. Ta sẽ làm như đã làm với đường thẳng: viết đường tròn thành một phương trình, để mọi câu hỏi về nó trở thành phép tính.
@@ -476,6 +482,15 @@ Vậy phương trình đường tròn là $(x-4)^2+y^2=10$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Đường tròn $(x-1)^2+(y+2)^2=9$ có tâm và bán kính là gì?
+= Tâm $(1;-2)$, bán kính $3$.
+? Viết phương trình đường tròn tâm $O(0;0)$, bán kính $5$.
+= $x^2+y^2=25$.
+? Điểm $(3;4)$ nằm trong, trên hay ngoài đường tròn $x^2+y^2=25$?
+= Nằm trên, vì $3^2+4^2=25$.
+:::
 
 :::quiz
 ::mc NB

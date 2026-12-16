@@ -11,6 +11,12 @@ minutes: 25
 - Choose the measure that best describes a situation.
 :::
 
+:::guess
+A shop has $6$ people, earning per month (million đồng) $8, 8, 9, 10, 10$ and $65$ (the owner). What is the mean, and does it describe what most of them earn?
+::reveal
+The mean is $\dfrac{110}{6}\approx 18.3$ million đồng, about twice what the other five earn. One very large value pulls the mean up. The median, $9.5$ million đồng, describes them better. This lesson helps you choose the right average.
+:::
+
 A group of $10$ students has just taken a test, with these marks: $3, 5, 6, 6, 7, 8, 8, 8, 9, 10$. The group leader says: "Our average mark is $7$." Another student says: "Half of the group got $7.5$ or more." A third says: "The most common mark is $8$." Who is right?
 
 It sounds as if someone must be wrong, but in fact all three are right. Each student is looking for one number that stands for the whole group; they just look at the "middle" of the marks in different ways. Whenever we face a long list of data, we want a number like that, to say briefly "on the whole, it looks like this". The hard part is choosing the right one, because each kind suits some situations and can mislead in others.
@@ -465,6 +471,15 @@ So the condition is $x+y\ge17$ (with $0\le x, y\le10$); the pair $(8, 9)$ satisf
 :::
 
 ## Mini test
+
+:::warmup
+? What is the mean of $2, 4, 6, 8$?
+= $\dfrac{20}{4}=5$.
+? What is the median of $3, 7, 1, 9, 5$?
+= In order, $1, 3, 5, 7, 9$; the middle value is $5$.
+? What is the mode of $2, 3, 3, 5, 3, 2$?
+= $3$, the value that appears most often (three times).
+:::
 
 :::quiz
 ::mc NB

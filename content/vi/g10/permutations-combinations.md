@@ -11,6 +11,12 @@ minutes: 22
 - Giải các bài toán về chọn nhóm, bắt tay, đường chéo và điều kiện như "hai người đứng cạnh nhau".
 :::
 
+:::guess
+Lớp có $30$ bạn, mỗi hai bạn bắt tay nhau đúng một lần. Có tất cả bao nhiêu cái bắt tay: khoảng $60$, $435$ hay $900$?
+::reveal
+Là $435$. Mỗi bạn bắt tay $29$ bạn khác, nhưng $30\cdot 29$ đếm mỗi cái bắt tay hai lần, nên có $\dfrac{30\cdot 29}{2}=435$. Đây là số cách chọn $2$ bạn trong $30$ bạn, tức tổ hợp $C_{30}^2$ của bài này.
+:::
+
 Câu lạc bộ Toán của trường có $6$ thành viên. Vào cuối năm, câu lạc bộ cần thực hiện ba việc gồm xếp tất cả $6$ bạn thành một hàng để chụp ảnh, bầu ra $3$ bạn giữ các chức vụ chủ nhiệm, phó chủ nhiệm cùng thủ quỹ, và cử $3$ bạn đi thi đấu. Ba công việc này có chung số cách thực hiện không?
 
 Thoạt nhìn, ba việc khá giống nhau: việc nào cũng là chọn vài bạn rồi xếp vào chỗ. Nhưng thử nghĩ kĩ một chút. Khi chụp ảnh, ai đứng đầu hàng là chuyện khác hẳn. Khi bầu ban chủ nhiệm, ai làm chủ nhiệm, ai làm thủ quỹ cũng khác. Còn khi cử đi thi, ba bạn đi cùng nhau là xong, chẳng ai đứng trước ai. Chỗ khác nhau nằm ở **thứ tự**. Khi đã nhìn ra thứ tự có quan trọng hay không, bạn sẽ chọn đúng công thức và đếm được nhanh mà không phải liệt kê.
@@ -419,6 +425,15 @@ Vậy lập được $108$ số thoả mãn yêu cầu.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? $4!$ bằng bao nhiêu?
+= $4\cdot3\cdot2\cdot1=24$.
+? Chọn $2$ bạn trong $5$ bạn (không xếp thứ tự): có bao nhiêu cách?
+= $C_5^2=10$ cách.
+? Chọn lớp trưởng và lớp phó từ $5$ bạn: có bao nhiêu cách?
+= $A_5^2=5\cdot4=20$ cách, vì hai chức vụ khác nhau nên thứ tự có ý nghĩa.
+:::
 
 :::quiz
 ::mc TH

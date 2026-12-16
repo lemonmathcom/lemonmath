@@ -11,6 +11,12 @@ minutes: 20
 - Find the sum of the coefficients and approximate powers such as $1.05^4$.
 :::
 
+:::guess
+You save $1$ million đồng at $1\%$ interest per period, with the interest added each time. After $10$ periods you have about: $1.1$ million, $1.105$ million or $1.2$ million đồng?
+::reveal
+About $1.105$ million đồng, since $(1.01)^{10}\approx 1.1046$. The binomial theorem gives $(1+0.01)^{10}=1+10\cdot 0.01+45\cdot 0.0001+\dots=1+0.1+0.0045+\dots$: the "interest on interest", $0.0045$, is small but not zero. This lesson gives you that expansion.
+:::
+
 Minh puts $20$ million dong into a savings account at $5\%$ interest a year, and the interest is added to the balance at the end of each year. After $4$ years he has $20\cdot1.05^4$ million dong. Without a calculator, how can we compute $1.05^4$ quickly and exactly? And if we only need to know roughly how many million he has, is there a shorter way to estimate it?
 
 The first trick is to split the awkward number into two easy ones: $1.05^4=(1+0.05)^4$. Now the question is: what do you get when you multiply $(a+b)$ by itself four times? Doing it by hand is long, and it is easy to drop a term. Luckily the coefficients in the answer are not random at all; they are the very numbers you met when counting in [Permutations, arrangements and combinations](lesson:permutations-combinations). Once you see why, you can write the expansion almost without working.
@@ -443,6 +449,15 @@ So $1.1^5>1.6$.
 :::
 
 ## Mini test
+
+:::warmup
+? Expand $(a+b)^2$.
+= $a^2+2ab+b^2$.
+? How many terms does the expansion of $(a+b)^4$ have?
+= $5$ terms (always one more than the power).
+? What is the coefficient of $x^3$ in $(1+x)^4$?
+= $\binom43=4$.
+:::
 
 :::quiz
 ::mc NB

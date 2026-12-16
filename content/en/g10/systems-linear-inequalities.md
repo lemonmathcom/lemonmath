@@ -11,6 +11,12 @@ minutes: 30
 - Solve a simple production or diet problem with two unknowns.
 :::
 
+:::guess
+A workshop makes two products. Product A earns $3$ million đồng and needs $2$ machine hours; product B earns $2$ million đồng and needs $1$ machine hour. Each day there are $10$ machine hours and material for $8$ products in all. Is the profit highest making only A, only B, or some of each?
+::reveal
+Some of each: $2$ of A and $6$ of B earn $3\cdot 2+2\cdot 6=18$ million đồng, more than only A ($5$ products, $15$ million đồng) or only B ($8$ products, $16$ million đồng). The best plan sits at a "corner" of the solution region, and this lesson shows you how to find it.
+:::
+
 The school craft club makes bracelets and necklaces to raise money. Each day the club has $10$ units of beads and $8$ hours of work. A bracelet needs $2$ units of beads and $1$ hour; a necklace needs $1$ unit of beads and $2$ hours. Each bracelet makes a profit of $30$ thousand dong and each necklace $40$ thousand dong. How many of each should the club make to earn the most?
 
 Worrying only about beads would be easy, and so would worrying only about hours. The hard part is that **both** limits must hold **at the same time**: more bracelets use up beads, more necklaces use up hours. When several conditions must all be true together, we have a system of inequalities. By the end of this lesson you will find the most profitable plan without guessing.
@@ -500,6 +506,15 @@ So $A\in D_1\cap D_2$; $B\in D_1\setminus D_2$; $C\in D_2\setminus D_1$; $E\noti
 :::
 
 ## Mini test
+
+:::warmup
+? Is $O(0, 0)$ in the solution region of $x\ge 0$, $y\ge 0$, $x+y\le 5$?
+= Yes: all three inequalities hold when $x=y=0$.
+? Is $(3, 3)$ in that region?
+= No, since $3+3=6>5$.
+? Where does $F=x+2y$ reach its largest value on a polygon-shaped region?
+= At a vertex of the polygon: work out $F$ at each vertex and compare.
+:::
 
 :::quiz
 ::mc NB

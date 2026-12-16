@@ -11,6 +11,12 @@ minutes: 28
 - Làm việc với các tình huống thực tế: hộp bóng, ban đại diện, xúc xắc, kiểm tra chất lượng, xổ số và bộ bài.
 :::
 
+:::guess
+Một lớp có $23$ bạn. Khả năng có ít nhất hai bạn trùng ngày sinh (cùng ngày, cùng tháng) là bao nhiêu: dưới $10\%$, khoảng $50\%$, hay trên $90\%$?
+::reveal
+Khoảng $50\%$, chính xác là khoảng $50{,}7\%$, cao hơn hẳn điều đa số người đoán. Lý do: với $23$ bạn có tới $253$ cặp bạn, và chỉ cần một cặp trùng ngày là đủ. Cách tính đi qua biến cố đối, "không ai trùng ai", là một kĩ thuật bạn sẽ luyện trong bài này.
+:::
+
 Câu lạc bộ toán của trường có $6$ bạn nam và $4$ bạn nữ. Thầy giáo chọn ngẫu nhiên $3$ bạn đi thi. Khả năng cả ba bạn được chọn đều là nữ là bao nhiêu? Khả năng có ít nhất một bạn nữ là bao nhiêu?
 
 Có tất cả $120$ cách chọn $3$ bạn. Ngồi viết hết ra thì mỏi tay mà dễ sót. May là ta không cần liệt kê: chỉ cần **đếm** cho đúng, bằng tổ hợp, rồi chia theo định nghĩa cổ điển của xác suất. Bài này là để luyện cho cách đếm ấy thật vững tay.
@@ -445,6 +451,15 @@ Vậy xác suất để An và Bình ngồi cạnh nhau là $\dfrac25$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Tung hai đồng xu. Xác suất cả hai đều sấp là bao nhiêu?
+= $\dfrac14$: có $4$ kết quả đồng khả năng, chỉ $1$ kết quả là SS.
+? Hộp có $3$ bi đỏ, $2$ bi xanh. Lấy ngẫu nhiên $1$ bi. Xác suất lấy được bi xanh?
+= $\dfrac25$.
+? Xác suất của một biến cố luôn nằm trong đoạn nào?
+= Trong đoạn $[0;1]$.
+:::
 
 :::quiz
 ::mc TH

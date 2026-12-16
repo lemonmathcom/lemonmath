@@ -11,6 +11,12 @@ minutes: 25
 - Set up and solve real-life problems that lead to an equation with a square root.
 :::
 
+:::guess
+To solve $\sqrt{x+2}=x$ you square both sides and get $x^2-x-2=0$, with roots $x=2$ and $x=-1$. Do both solve the original equation?
+::reveal
+Only $x=2$. Try $x=-1$: the left side is $\sqrt{1}=1$ but the right side is $-1$. Squaring both sides can add extra roots, so this lesson always ends with a check or a condition.
+:::
+
 A $10$ m ladder leans against a wall. Let $d$ be the distance from the foot of the ladder to the wall. By Pythagoras' theorem, the top of the ladder is at height $\sqrt{100-d^2}$ metres. The builder wants the top to be exactly $2$ m higher than $d$. How far from the wall should the foot of the ladder stand?
 
 Written as an equation, we need to solve $\sqrt{100-d^2}=d+2$. The unknown sits under a square root, and that is the awkward part. The most natural idea is to **square** both sides to get rid of the root, then solve a familiar quadratic. That idea points the right way, but there is a small trap hidden in the squaring. This lesson helps you see the trap and step around it.
@@ -453,6 +459,15 @@ So the solution set is $S=\{4\}$.
 :::
 
 ## Mini test
+
+:::warmup
+? When is $\sqrt{x-1}$ defined?
+= When $x-1\ge 0$, that is $x\ge 1$.
+? For $\sqrt{f(x)}=g(x)$, what condition must the right side meet?
+= $g(x)\ge 0$, because a square root is never negative.
+? Solve $\sqrt{x+3}=2$.
+= Square both sides: $x+3=4$, so $x=1$; it checks out.
+:::
 
 :::quiz
 ::mc TH

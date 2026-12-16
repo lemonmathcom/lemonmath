@@ -11,6 +11,12 @@ minutes: 28
 - Write the tangent at a point, and find the position of a point or a line relative to a circle.
 :::
 
+:::guess
+The equation $x^2+y^2-6x+8y=0$ is a circle. Guess its radius. Does it pass through the origin?
+::reveal
+The radius is $5$ and the circle **does** pass through the origin, since $x=y=0$ makes the left side $0$. Completing the squares gives $(x-3)^2+(y+4)^2=25$: centre $(3, -4)$, radius $5$, and the centre is exactly $5$ from the origin. This lesson teaches you to read the centre and radius from such an equation.
+:::
+
 A mobile phone mast stands at the point $I(1, 2)$ on a map (units: km) and covers every place within $5$ km of it. A house stands at $P(5, 1)$. Does the house have signal? A road runs along the line $3x+4y-31=0$: how long is the stretch of road with signal?
 
 If you sketch it, you will see at once that the edge of the coverage zone is a circle. But a sketch is never quite accurate, especially when you need to know how many kilometres of road are covered. So we do what we did with lines: write the circle as an equation, so that every question about it becomes a calculation.
@@ -476,6 +482,15 @@ So the equation of the circle is $(x-4)^2+y^2=10$.
 :::
 
 ## Mini test
+
+:::warmup
+? What are the centre and radius of $(x-1)^2+(y+2)^2=9$?
+= Centre $(1, -2)$, radius $3$.
+? Write the circle with centre $O(0, 0)$ and radius $5$.
+= $x^2+y^2=25$.
+? Is $(3, 4)$ inside, on or outside $x^2+y^2=25$?
+= On it, since $3^2+4^2=25$.
+:::
 
 :::quiz
 ::mc NB

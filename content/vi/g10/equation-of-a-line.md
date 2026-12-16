@@ -11,6 +11,12 @@ minutes: 28
 - Dùng giao điểm với các trục để vẽ đường thẳng.
 :::
 
+:::guess
+Cho $A(1;2)$ và $B(3;6)$. Điểm $C(10;20)$ có nằm trên đường thẳng $AB$ không?
+::reveal
+Có. Từ $A$ đến $B$, hoành độ tăng $2$ thì tung độ tăng $4$, tức tung độ luôn gấp đôi hoành độ: đường thẳng là $y=2x$, và $20=2\cdot 10$. Bài này cho bạn cách viết phương trình của mọi đường thẳng để trả lời những câu như vậy trong một dòng.
+:::
+
 Một robot hút bụi xuất phát tại điểm $M(1; 2)$ trên sàn nhà (đơn vị: mét). Mỗi giây nó dịch chuyển theo vectơ $\vec{u}=(2; 3)$, tức là sang phải $2$ m và lên trên $3$ m. Robot có đi qua điểm $N(9; 14)$ không, và nếu có thì sau bao nhiêu giây?
 
 Bạn có thể vẽ từng vị trí của robot rồi dò xem nó có chạm $N$ không. Nhưng thử nghĩ xem: chỉ cần biết robot xuất phát ở đâu và mỗi giây nó đi về hướng nào, ta đã đoán được nó sẽ đi qua những chỗ nào trên sàn. Một **điểm** và một **hướng** là đủ để xác định cả một đường thẳng. Việc của ta trong bài này là viết điều đó thành phương trình, để không cần vẽ mà vẫn trả lời được những câu hỏi như thế.
@@ -506,6 +512,15 @@ Vậy tam giác $ABC$ vuông tại $A$; đường cao $AH$ có phương trình $
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Đường thẳng $2x-y+3=0$ có một vectơ pháp tuyến là gì?
+= $\vec n=(2;-1)$, lấy từ hai hệ số của $x$ và $y$.
+? Điểm $(0;3)$ có thuộc đường thẳng $2x-y+3=0$ không?
+= Có, vì $2\cdot0-3+3=0$.
+? Đường thẳng có vectơ chỉ phương $(1;2)$ thì có hệ số góc bằng bao nhiêu?
+= $k=\dfrac21=2$.
+:::
 
 :::quiz
 ::mc NB

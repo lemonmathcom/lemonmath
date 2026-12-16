@@ -383,6 +383,127 @@
   })();
   window.lmGroups = groups;
 
+  /* ---------- who is learning on this device (Đợt 1, 16/12/2026) ----------
+     Several children can share one phone or computer. Each learner keeps their own ticks, tests, nickname, avatar,
+     learning code, groups, arena games and practice settings. The learner using the site now keeps their data in the
+     usual keys; the others' data waits in "lm-prof:<id>" until someone switches to them, and then the page reloads.
+     lm-profiles  [{ id, name, av }]      lm-prof-cur  the id of the learner using the site now
+     lm-role      'student' | 'parent' | 'teacher' (asked once on the home page; it belongs to the device)
+     lm-grade     the grade this learner chose on the home page ('g10')
+     lm-last      { u, t, g, at } the last lesson this learner opened (the home page's "Học tiếp" button) */
+  var me = (function () {
+    var KEYS = ['lm-done', 'lm-done-at', 'lm-log', 'lm-nick', 'lm-nick-t', 'lm-goal', 'lm-goal-t', 'lm-code', 'lm-synced', 'lm-groups', 'lm-groups-at',
+      'lm-groups-cur', 'lm-arena', 'lm-arena-pref', 'lm-arena-room', 'lm-av', 'lm-journey-plan', 'lm-student-report-view', 'lm-grade', 'lm-last'];
+    var PREFIXES = ['lm-group:', 'lm-group-seen:', 'lm-score:', 'lm-paper-end:', 'lm-mock:', 'lm-mock-generated:', 'lm-hw:', 'lm:insight:v1:', 'lm-tl-math-practice:'];
+    var AV = ['🍋', '🦊', '🐼', '🐯', '🐸', '🐧', '🦉', '🐳', '🦄', '🐝', '🐢', '🐙', '🌻', '🚀', '⭐', '🎈'];   // the same as the arena and groups
+    var T = isVi ? { who: 'Ai đang học?', now: 'đang học', add: '＋ Thêm người học', name: 'Tên hoặc biệt danh', pick: 'Chọn hình đại diện', ok: 'Thêm và chuyển sang',
+      cancel: 'Đóng', drop: 'Bỏ', dropQ: function (n) { return 'Bỏ ' + n + ' khỏi máy này? Bài đã đánh dấu và điểm của ' + n + ' trên máy này sẽ mất (bản đã lưu bằng mã học tập vẫn còn).'; },
+      note: 'Mỗi người học có tiến độ, điểm và mã học tập riêng. Tất cả chỉ lưu trên máy này.', first: 'Bạn 1', full: 'Tối đa 6 người học trên một máy.' }
+      : { who: 'Who is learning?', now: 'learning now', add: '＋ Add a learner', name: 'Name or nickname', pick: 'Choose a picture', ok: 'Add and switch',
+      cancel: 'Close', drop: 'Remove', dropQ: function (n) { return 'Remove ' + n + ' from this device? ' + n + '’s ticks and scores on this device will be lost (a copy saved with a learning code stays).'; },
+      note: 'Each learner has their own progress, scores and learning code. Everything stays on this device.', first: 'Learner 1', full: 'Up to 6 learners on one device.' };
+    function lsDel(k) { try { localStorage.removeItem(k); } catch (e) {} }
+    function mine(k) { return KEYS.indexOf(k) >= 0 || PREFIXES.some(function (p) { return k.indexOf(p) === 0; }); }
+    function keys() { var out = []; try { for (var i = 0; i < localStorage.length; i++) out.push(localStorage.key(i)); } catch (e) {} return out.filter(Boolean); }
+    function list() { var l = journal.read('lm-profiles', []); return Array.isArray(l) ? l.filter(function (x) { return x && x.id && x.name; }) : []; }
+    function save(l) { lsSet('lm-profiles', JSON.stringify(l)); }
+    function av() { var a = lsGet('lm-av'); return AV.indexOf(a) >= 0 ? a : AV[0]; }
+    function cur() {
+      var l = list(), id = lsGet('lm-prof-cur'), c = l.filter(function (x) { return x.id === id; })[0] || l[0] || null;
+      // the arena and groups can change the nickname and picture: the list follows them
+      if (c && ((lsGet('lm-nick') && lsGet('lm-nick') !== c.name) || av() !== c.av)) { c.name = lsGet('lm-nick') || c.name; c.av = av(); save(l); }
+      return c || { id: '', name: lsGet('lm-nick') || '', av: av() };
+    }
+    function newId() { return 'p' + Math.random().toString(36).slice(2, 8); }
+    function ensure() {             // the learner who has used this device so far becomes the first one
+      var l = list();
+      if (!l.length) { l = [{ id: newId(), name: lsGet('lm-nick') || T.first, av: av() }]; save(l); lsSet('lm-prof-cur', l[0].id); }
+      return l;
+    }
+    function go(to) {
+      var l = ensure(), c = cur();
+      if (!to || to === c.id || !l.some(function (x) { return x.id === to; })) return;
+      // send what is waiting for this learner's learning code first (at most 3 seconds)
+      Promise.race([journal.sync(true), new Promise(function (r) { setTimeout(r, 3000); })]).then(function () {
+        var o = {};
+        keys().forEach(function (k) { if (mine(k)) o[k] = lsGet(k); });
+        lsSet('lm-prof:' + c.id, JSON.stringify(o));
+        keys().forEach(function (k) { if (mine(k)) lsDel(k); });
+        var next = journal.read('lm-prof:' + to, {});
+        Object.keys(next || {}).forEach(function (k) { if (mine(k) && typeof next[k] === 'string') lsSet(k, next[k]); });
+        lsDel('lm-prof:' + to);
+        lsSet('lm-prof-cur', to);
+        location.reload();
+      });
+    }
+    function add(name, pic) {
+      var l = ensure();
+      if (l.length >= 6) return null;
+      var p = { id: newId(), name: String(name).trim().slice(0, 24), av: AV.indexOf(pic) >= 0 ? pic : AV[0] };
+      l.push(p); save(l);
+      lsSet('lm-prof:' + p.id, JSON.stringify({ 'lm-nick': p.name, 'lm-nick-t': String(Date.now()), 'lm-av': p.av }));
+      return p;
+    }
+    function drop(id) {
+      if (!id || id === cur().id) return;
+      save(list().filter(function (x) { return x.id !== id; })); lsDel('lm-prof:' + id);
+    }
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    // the "Ai đang học?" box: any page can open it (the home page and the grade pages have a button)
+    function open(back) {
+      var old = $('#lm-who'); if (old) old.remove();
+      var box = d.createElement('dialog'); box.id = 'lm-who'; box.className = 'who-box'; box.setAttribute('aria-labelledby', 'lm-who-h');
+      var draw = function (adding) {
+        var l = ensure(), c = cur(), pick = AV[(l.length) % AV.length];
+        box.innerHTML = '<h2 id="lm-who-h">' + T.who + '</h2><ul class="who-list">' + l.map(function (p) {
+          var on = p.id === c.id;
+          return '<li><button type="button" class="who-p' + (on ? ' on' : '') + '" data-to="' + esc(p.id) + '"' + (on ? ' aria-current="true"' : '') + '><span class="who-av" aria-hidden="true">' + esc(p.av) + '</span><b>' + esc(p.name) + '</b>' +
+            (on ? '<small>' + T.now + '</small>' : '') + '</button>' + (on ? '' : '<button type="button" class="who-drop" data-drop="' + esc(p.id) + '" aria-label="' + T.drop + ' ' + esc(p.name) + '">✕</button>') + '</li>';
+        }).join('') + '</ul>' +
+          (adding ? '<form class="who-add"><label>' + T.name + '<input id="who-name" maxlength="24" required autocomplete="off"></label><p class="who-pick-h">' + T.pick + '</p><div class="ar-avs">' +
+            AV.map(function (a) { return '<button type="button" class="ar-avb' + (a === pick ? ' on' : '') + '" data-av="' + a + '" aria-label="' + a + '">' + a + '</button>'; }).join('') +
+            '</div><p><button class="btn" type="submit">' + T.ok + '</button></p></form>'
+            : l.length < 6 ? '<p><button type="button" class="btn btn-outline" id="who-add">' + T.add + '</button></p>' : '<p class="who-note">' + T.full + '</p>') +
+          '<p class="who-note">' + T.note + '</p><p><button type="button" class="btn btn-outline btn-sm" id="who-close">' + T.cancel + '</button></p>';
+        var f = $('.who-add', box);
+        if (f) {
+          $('#who-name', box).focus();
+          $$('.ar-avb', box).forEach(function (b) { b.addEventListener('click', function () { $$('.ar-avb', box).forEach(function (x) { x.classList.toggle('on', x === b); }); }); });
+          f.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var n = $('#who-name', box).value.trim(); if (!n) return;
+            var p = add(n, ($('.ar-avb.on', box) || {}).getAttribute ? $('.ar-avb.on', box).getAttribute('data-av') : AV[0]);
+            if (p) go(p.id);
+          });
+        }
+      };
+      box.addEventListener('click', function (e) {
+        var t = e.target.closest ? e.target.closest('button') : null;
+        if (!t) return;
+        if (t.id === 'who-close') { box.close ? box.close() : box.remove(); return; }
+        if (t.id === 'who-add') { draw(true); return; }
+        if (t.hasAttribute('data-drop')) {
+          var p = list().filter(function (x) { return x.id === t.getAttribute('data-drop'); })[0];
+          if (p && window.confirm(T.dropQ(p.name))) { drop(p.id); draw(false); }
+          return;
+        }
+        if (t.hasAttribute('data-to') && !t.classList.contains('on')) go(t.getAttribute('data-to'));
+      });
+      box.addEventListener('close', function () { box.remove(); if (back && back.focus) back.focus(); });
+      d.body.appendChild(box);
+      draw(false);
+      if (box.showModal) box.showModal(); else box.setAttribute('open', '');
+    }
+    // remember the last lesson opened, for "Học tiếp" on the home page
+    var lessonBtn = $('#done-btn'), h1 = $('.main h1');
+    if (lessonBtn && h1) lsSet('lm-last', JSON.stringify({ u: location.pathname, t: h1.textContent.trim().slice(0, 120), g: (($('.side-title') || {}).textContent || '').trim(), at: Date.now() }));
+    // a link from the "today" card goes straight to the lesson's test
+    if (location.hash === '#on-tap' || location.hash === '#review') setTimeout(function () { var q = $('[data-quiz]'); if (q) q.scrollIntoView({ block: 'start' }); }, 300);
+    $$('[data-who-open]').forEach(function (b) { b.hidden = false; b.addEventListener('click', function () { open(b); }); });
+    return { list: list, cur: cur, go: go, add: add, drop: drop, open: open, avatars: AV, read: journal.read };
+  })();
+  window.lmMe = me;
+
   /* the menu groups (Practice, Resources) close when you click elsewhere or press Escape; opening one closes the other */
   var menus = $$('.nav-more');
   if (menus.length) {
@@ -1010,6 +1131,45 @@
     fill(); a.addEventListener('click', fill);
     a.textContent = vi ? '⚑ Báo lỗi câu này' : '⚑ Report this question';
     p.appendChild(a); expl.appendChild(p);
+  });
+})();
+
+/* "Em sai vì đâu?" (Đợt 1, N12): under a question the pupil got wrong, four short reasons to pick from.
+   A pick shows one plain tip for that kind of mistake. Nothing is marked or saved: it only helps the pupil
+   notice how they went wrong, which is the habit that stops the same mistake next time. */
+(function () {
+  var d = document, vi = (d.documentElement.lang || '').slice(0, 2) === 'vi';
+  var R = vi ? [
+    ['Chưa hiểu bài', 'Đọc lại phần kiến thức của bài, rồi thử nói lại bằng lời của em. Hiểu rồi hãy làm lại câu này.'],
+    ['Quên điều kiện', 'Trước khi giải, viết ra các điều kiện (mẫu khác 0, biểu thức dưới căn không âm…), rồi đối chiếu đáp án với chúng.'],
+    ['Tính nhầm', 'Làm lại từng bước thật chậm, rồi thay kết quả vào đề để thử lại.'],
+    ['Đọc đề vội', 'Gạch chân điều đề hỏi và các số liệu, đọc lại câu hỏi một lần nữa rồi mới chọn.']
+  ] : [
+    ['Not clear on the idea', 'Read the lesson part again and try to say it in your own words. Then try this question again.'],
+    ['Forgot a condition', 'Before solving, write down the conditions (a denominator is not 0, what is under a root is not negative…) and check the answer against them.'],
+    ['Slip in working', 'Redo it one step at a time, slowly, then put your answer back into the question to check it.'],
+    ['Read too fast', 'Underline what the question asks and the numbers it gives, read it once more, then choose.']
+  ];
+  d.querySelectorAll('[data-quiz] .qz-item').forEach(function (it) {
+    var expl = it.querySelector('.qz-expl'); if (!expl) return;
+    var box = d.createElement('div'); box.className = 'qz-why';
+    var h = d.createElement('p'); h.className = 'qz-why-h'; h.textContent = vi ? 'Em sai vì đâu?' : 'Why did it go wrong?';
+    var row = d.createElement('div'); row.className = 'qz-why-row';
+    var tip = d.createElement('p'); tip.className = 'qz-why-tip'; tip.hidden = true; tip.setAttribute('aria-live', 'polite');
+    R.forEach(function (r) {
+      var b = d.createElement('button'); b.type = 'button'; b.textContent = r[0]; b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        row.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        tip.textContent = '💡 ' + r[1]; tip.hidden = false;
+      });
+      row.appendChild(b);
+    });
+    box.appendChild(h); box.appendChild(row); box.appendChild(tip);
+    expl.insertBefore(box, expl.firstChild);
+    var qz = it.closest('[data-quiz]'), retry = qz.querySelector('.qz-retry');
+    if (retry) retry.addEventListener('click', function () {
+      tip.hidden = true; row.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    });
   });
 })();
 

@@ -1976,3 +1976,73 @@ h1, h2, h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
 }
 @media print { .card, .gtile, .feat, .lesson-list a, .pager a, .box, .tool, .level, .gradehead, .paper-head, .fb, .off-hub, .fsvg, .btn { box-shadow: none !important; transform: none !important; } }
 .cards + .ws-link { margin-top: 18px; }   /* grade pages: print and share under the chapter list (14/12/2026) */
+
+/* ---------- Đợt 1 (16/12/2026): "Bạn là…" card on the home page, "Hôm nay học gì?" on grade pages, "Ai đang học?" box ---------- */
+.home-audiences[hidden], .home-me[hidden], .home-me [data-step][hidden], .hm-all[hidden], .today-card[hidden], .hm-last[hidden], .hm-acts .btn[hidden], .hm-who[hidden] { display: none; }
+.home-me { margin-top: 14px; padding: clamp(14px, 2vw, 22px); background: var(--surface2); border: 1px solid var(--line); border-radius: 18px; }
+.hm-q { margin: 0 0 10px; font-size: clamp(1.2rem, 1.8vw, 1.45rem); font-weight: 800; }
+.hm-roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.hm-role { display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 76px; padding: 10px 6px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; font-weight: 800; cursor: pointer; }
+.hm-role span { font-size: 1.6rem; line-height: 1; }
+.hm-role:is(:hover, :focus-visible), .hm-g:is(:hover, :focus-visible) { background: var(--lemon); color: var(--lemon-ink); }
+.hm-grades { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+.hm-g { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 1.3rem; font-weight: 800; text-decoration: none; }
+.hm-g.soon { opacity: .75; }
+.hm-hi { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; }
+.hm-who, .today-who { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font: inherit; font-weight: 800; cursor: pointer; }
+.hm-av { font-size: 1.4rem; line-height: 1; } .hm-sw { color: var(--muted); font-size: .9em; }
+.hm-gname { color: var(--muted); }
+.hm-last { margin: 0 0 10px; } .hm-last small { display: block; color: var(--muted); font-weight: 800; text-transform: uppercase; letter-spacing: .04em; font-size: .75rem; }
+.hm-last-t { font-weight: 700; }
+.hm-acts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
+.hm-small { margin: 8px 0 0; font-size: .92rem; color: var(--muted); }
+.hm-link { padding: 4px 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
+.hm-teach { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.hm-teach a { padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font-weight: 700; text-decoration: none; }
+.hm-teach a:hover { border-color: var(--lemon-ink); }
+.home-grades.hm-one .home-level:not(.hm-keep) { display: none; }
+.home-grade.mine, .gtile.mine { box-shadow: inset 0 0 0 3px currentColor; }
+.hm-all { margin-top: 8px; padding: 6px 0; border: 0; background: none; color: var(--link); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+@media (max-width: 520px) { .hm-grades { grid-template-columns: repeat(4, minmax(0, 1fr)); } .hm-role { min-height: 68px; font-size: .95rem; } }
+.today-card { margin: 0 0 22px; padding: clamp(14px, 2vw, 20px); border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+.today-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.today-head h2 { margin: 0; font-size: 1.25rem; }
+.today-more { margin: 10px 0 0; font-size: .95rem; }
+.who-box { max-width: min(440px, calc(100vw - 32px)); padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--ink); }
+.who-box::backdrop { background: rgba(0, 0, 0, .35); }
+.who-box h2 { margin: 0 0 12px; font-size: 1.25rem; }
+.who-list { display: grid; gap: 8px; margin: 0 0 12px; padding: 0; list-style: none; }
+.who-list li { display: flex; gap: 6px; }
+.who-p { flex: 1; display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.who-p.on { border-color: var(--lemon-ink); background: var(--surface2); cursor: default; }
+.who-p small { margin-left: auto; color: var(--muted); font-weight: 700; }
+.who-av { font-size: 1.5rem; line-height: 1; }
+.who-drop { min-width: 44px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); color: var(--muted); cursor: pointer; }
+.who-add label { display: grid; gap: 4px; font-weight: 700; }
+.who-add input { min-height: 44px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; font: inherit; background: var(--bg); color: var(--ink); }
+.who-pick-h { margin: 10px 0 4px; font-weight: 700; }
+.who-note { font-size: .9rem; color: var(--muted); }
+@media print { .home-me, .today-card { display: none !important; } }
+/* :::guess, a 30-second guess before a lesson (N11, Đợt 1) */
+.box-guess { border-color: #F59E0B; background: color-mix(in srgb, var(--surface2) 70%, var(--surface)); }
+.box-guess .box-kind::before { content: '🤔 '; }
+.guess-r { margin-top: 8px; }
+.guess-r > summary { cursor: pointer; font-weight: 800; color: var(--link); min-height: 40px; display: flex; align-items: center; }
+.guess-b { padding-top: 4px; }
+@media print { .guess-r:not([open]) .guess-b { display: none; } }
+/* :::warmup, quick recall questions before the mini test (N2, Đợt 1) */
+.box-warmup .box-kind::before { content: '⚡ '; }
+.wu-list { margin: 0; padding-left: 1.4em; display: grid; gap: 10px; }
+.wu-a > summary { cursor: pointer; color: var(--link); font-weight: 700; min-height: 36px; display: inline-flex; align-items: center; }
+.wu-a > div { padding: 2px 0 4px; }
+
+/* Đợt 1, N12: "Em sai vì đâu?" shows only under a question marked wrong */
+.qz-why{margin:.2rem 0 .7rem;padding:.6rem .75rem;border-radius:10px;background:var(--surface2)}
+.qz-item:not(.qz-no) .qz-why{display:none}
+.qz-why-h{margin:0 0 .4rem;font-weight:600}
+.qz-why-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.qz-why-row button{font:inherit;font-size:.92em;padding:.35rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:inherit;cursor:pointer}
+.qz-why-row button[aria-pressed="true"]{background:var(--lemon);color:var(--lemon-ink);border-color:var(--edge);font-weight:600}
+.qz-why-tip{margin:.5rem 0 0}
+.qz-why-tip[hidden]{display:none}
+@media print{.qz-why{display:none}}

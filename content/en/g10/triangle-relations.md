@@ -11,6 +11,12 @@ minutes: 30
 - Apply these tools to distances that cannot be measured directly.
 :::
 
+:::guess
+Two fences $3$ m and $5$ m long meet at an angle of $120^\circ$. How long is the gap between their far ends: $6$ m, $7$ m or $8$ m?
+::reveal
+Exactly $7$ m. The cosine rule gives $c^2=3^2+5^2-2\cdot 3\cdot 5\cdot\cos 120^\circ=9+25+15=49$, so $c=7$. The obtuse angle makes the opposite side longer than a right angle would (about $5.8$ m), yet still shorter than $3+5=8$ m. This lesson shows you how to find the sides and angles of any triangle.
+:::
+
 You want the distance between two points $A$ and $B$ on opposite sides of a pond, but you cannot walk across. Standing at a point $C$ on the shore, you measure $CA=120$ m, $CB=95$ m and $\angle ACB=70^\circ$. Can you work out $AB$ from these three measurements?
 
 If the angle at $C$ were a right angle, it would be easy: Pythagoras' theorem and we are done. But here the angle is $70^\circ$, and in real life right angles are rare. The good news is that you already have the tools: in [the previous lesson](lesson:trig-ratios-0-180) you learned $\sin$ and $\cos$ for every angle from $0^\circ$ to $180^\circ$. This lesson uses them to find the sides, angles and area of any triangle, right-angled or not.
@@ -467,6 +473,15 @@ So $\sin A=\dfrac45$, the area is $S=8$ and the side is $a=\sqrt{65}\approx8.06$
 :::
 
 ## Mini test
+
+:::warmup
+? Write the cosine rule for side $a$ of triangle $ABC$.
+= $a^2=b^2+c^2-2bc\cos A$.
+? What does the sine rule say?
+= $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}=2R$, where $R$ is the circumradius.
+? A triangle has $b=4$, $c=5$ and $A=30^\circ$. What is its area?
+= $S=\dfrac12 bc\sin A=\dfrac12\cdot 4\cdot 5\cdot\dfrac12=5$.
+:::
 
 :::quiz
 ::mc TH

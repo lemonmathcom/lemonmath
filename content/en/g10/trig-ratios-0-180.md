@@ -11,6 +11,12 @@ minutes: 25
 - Compute trigonometric values and find angles with a calculator.
 :::
 
+:::guess
+You know that $\sin 30^\circ=\dfrac12$. What about $\sin 150^\circ$: negative, $0$, or positive?
+::reveal
+Positive, and exactly $\dfrac12$, the same as $\sin 30^\circ$. On the unit semicircle, $150^\circ$ and $30^\circ$ give two points that mirror each other across the vertical axis, at the same height, while their cosines have opposite signs. This lesson helps you "see" trigonometric values on that semicircle.
+:::
+
 A barrier arm $1$ m long turns about a pivot $O$ at road level. When the arm makes $30^\circ$ with the road, its tip is $0.5$ m high and about $0.87$ m to the right of $O$. If the arm keeps turning until it reaches $150^\circ$, where is the tip: how high, on which side of $O$, and how far?
 
 For $30^\circ$ we can draw a right-angled triangle and work it out at once. But $150^\circ$ does not fit inside any right-angled triangle, because the sine and cosine you met in grade 9 are only for acute angles. This lesson extends them to every angle from $0^\circ$ to $180^\circ$. The extension is very natural, and it answers the barrier question too: which side the tip is on, and how high.
@@ -556,6 +562,15 @@ $\tan\alpha=0$ only when $y_0=0$, that is, $\alpha=0^\circ$ or $180^\circ$; ther
 :::
 
 ## Mini test
+
+:::warmup
+? What is $\cos 90^\circ$?
+= $\cos 90^\circ=0$.
+? Is $\cos 120^\circ$ negative or positive?
+= Negative: $\cos 120^\circ=-\dfrac12$, since an obtuse angle has a negative cosine.
+? Fill in the blank: $\sin(180^\circ-\alpha)=\;?$
+= $\sin(180^\circ-\alpha)=\sin\alpha$.
+:::
 
 :::quiz
 ::mc TH

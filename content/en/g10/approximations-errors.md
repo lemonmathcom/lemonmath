@@ -11,6 +11,12 @@ minutes: 20
 - Write the rounded form of an approximate value when its error bound is known.
 :::
 
+:::guess
+Two ways to approximate $\pi$: $3.14$ and $\dfrac{22}{7}$. Which is closer?
+::reveal
+$\dfrac{22}{7}\approx 3.142857$ is closer. With $\pi\approx 3.141593$, the error of $\dfrac{22}{7}$ is about $0.0013$ and that of $3.14$ about $0.0016$. The two are very close, and this lesson teaches you to measure how close with the error.
+:::
+
 A bicycle wheel has a diameter of $60$ cm. Its true circumference is $60\pi$ cm, but $\pi$ has infinitely many decimal places, so nobody can compute it "all the way". An uses $\pi\approx3.14$ and gets a circumference of $188.4$ cm. Binh uses $\pi\approx\dfrac{22}{7}$ and gets about $188.57$ cm. Whose result is closer to the true circumference, and by how much can it be off?
 
 Look around: the height on a health record, the weight printed on a bag of rice, the distance on a map. Almost every one of them is an **approximate value**. Nobody can measure anything perfectly, so asking "is this number exact?" nearly always gets the answer "no". The more useful question is: "how far off can this number be?". Once you can answer that, you know how much to trust a number.
@@ -474,6 +480,15 @@ So the smallest area is $592.92$ m², the largest is $603.1$ m², $S=598\pm5.1$ 
 :::
 
 ## Mini test
+
+:::warmup
+? Round $3.14159$ to two decimal places.
+= $3.14$.
+? A length is measured as $12.5\pm 0.1$ cm. What is the largest absolute error?
+= $0.1$ cm.
+? For that measurement, about what is the relative error?
+= $\dfrac{0.1}{12.5}=0.008=0.8\%$.
+:::
 
 :::quiz
 ::mc NB

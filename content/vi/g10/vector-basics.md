@@ -11,6 +11,12 @@ minutes: 25
 - Dùng vectơ để mô tả lực, vận tốc và độ dời.
 :::
 
+:::guess
+Hai bạn cùng chạy $100$ m với cùng tốc độ, xuất phát từ cùng một chỗ. Sau đó họ đứng ở cùng một điểm không? Bạn cần biết thêm điều gì?
+::reveal
+Chưa chắc. Cần biết thêm **hướng** chạy: chạy về hai phía ngược nhau thì cách nhau $200$ m. Một đại lượng có cả độ lớn và hướng được biểu diễn bằng một vectơ, và hai vectơ chỉ bằng nhau khi cùng độ dài **và** cùng hướng.
+:::
+
 Từ cổng trường, Lan đi thẳng $200$ m về hướng bắc, còn Minh đi thẳng $200$ m về hướng đông. Hai bạn đi quãng đường như nhau. Vậy hai bạn có đứng ở cùng một chỗ không?
 
 Chắc chắn là không. Hai bạn đi xa như nhau nhưng theo hai **hướng** khác nhau, nên đứng ở hai chỗ cách nhau khá xa. Con số $200$ m chỉ kể được một nửa câu chuyện: đi bao xa. Nửa còn lại là đi về đâu. Gói cả độ lớn lẫn hướng vào một đối tượng, ta có **vectơ**. Lực đẩy, vận tốc, độ dời ngoài đời đều cần cả hai thông tin ấy, nên vectơ là thứ ngôn ngữ mà vật lí, bản đồ dẫn đường và đồ hoạ máy tính đều dùng hằng ngày.
@@ -501,6 +507,15 @@ Vậy có $12$ vectơ khác $\vec{0}$ có điểm đầu và điểm cuối thu�
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Vectơ $\overrightarrow{AB}$ có điểm đầu và điểm cuối là gì?
+= Điểm đầu $A$, điểm cuối $B$.
+? Hai vectơ bằng nhau khi nào?
+= Khi chúng cùng hướng và có cùng độ dài.
+? Cho hình bình hành $ABCD$. Vectơ nào bằng $\overrightarrow{AB}$?
+= $\overrightarrow{DC}$ (chú ý thứ tự: từ $D$ đến $C$).
+:::
 
 :::quiz
 ::mc TH

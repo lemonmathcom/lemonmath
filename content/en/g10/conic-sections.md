@@ -11,6 +11,12 @@ minutes: 28
 - Recognise conics in real life.
 :::
 
+:::guess
+Put two pins $8$ cm apart, tie the ends of a $10$ cm string to them, and draw round with a pencil keeping the string tight. The shape is $10$ cm across at its widest. How wide is it at its narrowest: $8$ cm, $6$ cm or $2$ cm?
+::reveal
+It is $6$ cm. You have drawn an ellipse with $2a=10$ and focal distance $2c=8$, so $b=\sqrt{a^2-c^2}=\sqrt{25-16}=3$ and the minor axis is $2b=6$ cm. Move the pins closer and the ellipse gets rounder; move them apart and it gets flatter.
+:::
+
 A gardener wants an oval flower bed. He drives two stakes into the ground $8$ m apart, ties the ends of a $10$ m rope to the stakes, pulls the rope tight with a stick and walks the stick all the way round. The stick traces a closed curve. How long and how wide is the flower bed, and what is the equation of the curve?
 
 That curve is an **ellipse**. Drawing with a rope and two stakes sounds homely, but it holds the curve's whole secret: the sum of the distances to the two stakes never changes. The ellipse has two relatives, the hyperbola and the parabola; together they form the family of **conic sections**. You meet them more often than you might think: planets move on ellipses, a satellite dish has a parabolic cross-section, and power-station cooling towers have the shape of a hyperbola. For each curve we go from a property about distances to a neat equation.
@@ -491,6 +497,15 @@ So there are four such points: $\left(\dfrac{5\sqrt7}{4}, \dfrac94\right)$, $\le
 :::
 
 ## Mini test
+
+:::warmup
+? What are $a$ and $b$ for the ellipse $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$?
+= $a=5$, $b=3$.
+? For that ellipse, find $c$ (half the focal distance).
+= $c=\sqrt{a^2-b^2}=\sqrt{16}=4$.
+? Where is the focus of the parabola $y^2=8x$?
+= $y^2=2px$ with $p=4$, so the focus is $F\left(\dfrac p2, 0\right)=(2, 0)$.
+:::
 
 :::quiz
 ::mc TH

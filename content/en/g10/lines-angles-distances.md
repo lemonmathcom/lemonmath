@@ -11,6 +11,12 @@ minutes: 28
 - Use these tools to find heights and areas of triangles.
 :::
 
+:::guess
+How far is the origin $O$ from the line $3x+4y-10=0$: $2$, $2.5$ or $10$?
+::reveal
+It is $2$. The formula in this lesson gives $\dfrac{|3\cdot 0+4\cdot 0-10|}{\sqrt{3^2+4^2}}=\dfrac{10}{5}=2$. The $10$ is only half done: it must be divided by the length of the normal vector $(3, 4)$, which is $5$.
+:::
+
 On a map (units: km), a road runs along the line $d_1: x+y-3=0$ and a railway runs along $d_2: 2x-y=0$. A house stands at the point $M(4, 3)$. Where do the road and the railway meet, and at what angle? How far is the house from the road?
 
 You could draw it all very carefully and measure with a ruler and a protractor, but a hand drawing is rarely exact. In fact we do not need a drawing at all: all three questions can be answered from the equations of the two lines alone. The key is the **normal vector**, a small arrow perpendicular to each line that tells us which way the line "faces".
@@ -487,6 +493,15 @@ So $\angle BAC\approx 123.69^\circ$ and the angle between the lines $AB$ and $AC
 :::
 
 ## Mini test
+
+:::warmup
+? Are the lines $x+y=0$ and $x-y=0$ perpendicular?
+= Yes: their normals $(1, 1)$ and $(1, -1)$ have dot product $1-1=0$.
+? Write the distance from $M(x_0, y_0)$ to the line $ax+by+c=0$.
+= $d=\dfrac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$.
+? How do the lines $2x+y=1$ and $4x+2y=5$ lie?
+= Parallel: the coefficients are in ratio $\dfrac24=\dfrac12$, but $\dfrac{-1}{-5}$ is not $\dfrac12$.
+:::
 
 :::quiz
 ::mc TH

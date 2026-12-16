@@ -11,6 +11,12 @@ minutes: 30
 - Dùng dạng $y=a(x-p)^2+q$ và giải các bài toán về vật ném, diện tích và lợi nhuận.
 :::
 
+:::guess
+Bạn tung một quả bóng thẳng lên, độ cao sau $t$ giây là $h=-5t^2+20t$ (mét). Bóng lên cao nhất vào lúc nào: sau $1$ giây, $2$ giây hay $4$ giây?
+::reveal
+Sau $2$ giây, khi bóng ở độ cao $20$ m. Bóng chạm đất lại lúc $t=4$, và đỉnh nằm chính giữa, tại $t=-\dfrac{20}{2\cdot(-5)}=2$. Đồ thị của độ cao theo thời gian là một parabol, và đỉnh của parabol là điều đầu tiên bài này giúp bạn tìm.
+:::
+
 Một bác nông dân có $40$ m lưới và muốn quây một chuồng gà hình chữ nhật, một cạnh dựa vào bức tường thẳng (cạnh này không cần lưới). Chuồng có kích thước bao nhiêu thì diện tích lớn nhất?
 
 Thoạt nghe, nhiều người nghĩ cứ làm chuồng hình vuông là rộng nhất. Nhưng ở đây có một bức tường giúp ta một cạnh, nên câu trả lời không đơn giản thế. Bài này cho bạn một công cụ để trả lời chắc chắn, không phải đoán: hàm số bậc hai và đồ thị của nó.
@@ -523,6 +529,15 @@ Vậy $a=1$ và $b=-4$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Đồ thị $y=x^2-4x+3$ quay bề lõm lên hay xuống?
+= Lên trên, vì $a=1>0$.
+? Hoành độ đỉnh của parabol $y=x^2-4x+3$ là bao nhiêu?
+= $x=-\dfrac{b}{2a}=\dfrac{4}{2}=2$.
+? Parabol $y=x^2-4x+3$ cắt trục tung tại điểm nào?
+= Tại $(0;3)$: thay $x=0$ được $y=3$.
+:::
 
 :::quiz
 ::mc NB

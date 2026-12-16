@@ -11,6 +11,12 @@ minutes: 25
 - Work with piecewise functions such as a taxi fare or an electricity bill.
 :::
 
+:::guess
+Two ways to read a table of measurements: "your height by age" and "your age by height". Which one gives a function?
+::reveal
+Only the first. At each age you have exactly one height. But once you stop growing you stay the same height for years, so one height can match many ages, and "age by height" is not a function. "Each $x$ gives exactly one $y$" is the definition in this lesson.
+:::
+
 A taxi company charges $15$ thousand dong for the first kilometre (or less) and $12$ thousand dong for each further kilometre. How much does a $3$ km trip cost? And if you know the price, do you always know the distance?
 
 The first question is easy: a little adding and multiplying. The second is more interesting. It sounds as if the answer must be yes, but try a few short trips and something goes wrong. That small surprise leads us to the idea of a function, one of the most important ideas in school mathematics.
@@ -477,6 +483,15 @@ So plan B is cheaper than plan A when $4<x<10$ (GB).
 :::
 
 ## Mini test
+
+:::warmup
+? Let $f(x)=2x+1$. Find $f(3)$.
+= $f(3)=2\cdot 3+1=7$.
+? What is the domain of $y=\dfrac{1}{x-2}$?
+= $D=\mathbb R\setminus\{2\}$, because the denominator cannot be $0$.
+? Is $y=-x+5$ increasing or decreasing on $\mathbb R$?
+= Decreasing, since the coefficient of $x$ is $-1<0$.
+:::
 
 :::quiz
 ::mc TH

@@ -11,6 +11,12 @@ minutes: 20
 - Count "at least one" situations by counting the complement.
 :::
 
+:::guess
+A bike lock has $3$ dials, each from $0$ to $9$. Trying one code a second, what is the longest it could take to open: about $30$ seconds, about $17$ minutes, or a whole day?
+::reveal
+About $17$ minutes. Each dial has $10$ choices, so three dials give $10\cdot 10\cdot 10=1000$ codes: $1000$ seconds, which is $16$ minutes $40$ seconds. One more dial makes $10000$ codes, nearly $3$ hours. Multiplying the choices like this is the multiplication rule of this lesson.
+:::
+
 The school library gives each reader a card code made of one letter from the five letters $A, B, C, D, E$, followed by three digits. The library has $4\,800$ readers. Are there enough codes for every reader to get a different one? And what if the three digits in a code must be different?
 
 You could try writing the codes out: $A000$, $A001$, $A002$, … After a few dozen your hand is tired, and it is easy to miss some. A smarter way is to look at *how* a code is made: choose the letter first, then each digit in turn. The **counting rules** in this lesson let us count along that structure without listing anything. Later on, permutations, combinations and probability all stand on these two small rules.
@@ -484,6 +490,15 @@ So there are $15$ three-digit numbers with digit sum $5$.
 :::
 
 ## Mini test
+
+:::warmup
+? There are $3$ shirts and $4$ pairs of trousers. How many outfits of one of each?
+= $3\cdot 4=12$ (the multiplication rule).
+? From A to B there are $2$ bus routes or $3$ train routes. How many ways to go?
+= $2+3=5$ (the addition rule).
+? How many two-digit whole numbers are there?
+= $9\cdot 10=90$: $9$ choices for the tens digit (not $0$) and $10$ for the units.
+:::
 
 :::quiz
 ::mc NB

@@ -10,6 +10,12 @@ minutes: 25
 - Solve simple quotient inequalities and real-life problems.
 :::
 
+:::guess
+Is $x^2-6x+10$ ever negative? Guess before you try any numbers.
+::reveal
+Never. Rewrite it as $x^2-6x+10=(x-3)^2+1$; since $(x-3)^2\ge 0$, the expression is always at least $1$. The sign of a quadratic can always be read from its discriminant $\Delta$ and the coefficient $a$, as this lesson shows.
+:::
+
 Minh throws a ball straight up. Its height after $t$ seconds is $h=-5t^2+20t$ (metres). After $1$ second the ball is at $15$ m, after $2$ seconds at $20$ m, and after $3$ seconds back at $15$ m. So during which time interval is the ball **higher** than $15$ m?
 
 Looking at the numbers, we would guess "between second $1$ and second $3$". But a guess from a few values is not certain: what if the ball dipped below $15$ m somewhere in between? The question is really a quadratic inequality. To answer it for sure, we need to know where a quadratic expression is positive and where it is negative, and this lesson gives you exactly that tool.
@@ -451,6 +457,15 @@ So the domain of the function is $D=(-\infty, -1]\cup[4, +\infty)$.
 :::
 
 ## Mini test
+
+:::warmup
+? What is the discriminant $\Delta$ of $x^2+x+1$?
+= $\Delta=1-4=-3$.
+? When $\Delta<0$ and $a>0$, what sign does the quadratic always have?
+= Always positive, for every $x$.
+? $x^2-5x+6$ has roots $2$ and $3$. When is it negative?
+= When $2<x<3$: between the roots it has the opposite sign to $a=1>0$.
+:::
 
 :::quiz
 ::mc TH

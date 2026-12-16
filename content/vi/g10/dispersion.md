@@ -11,6 +11,12 @@ minutes: 25
 - Phát hiện giá trị ngoại lệ bằng quy tắc $1{,}5$ lần khoảng tứ phân vị.
 :::
 
+:::guess
+Hai xạ thủ cùng bắn $4$ phát. A được $9, 9, 9, 9$; B được $10, 8, 10, 8$. Cả hai cùng trung bình $9$ điểm. Bạn chọn ai đi thi, và vì sao?
+::reveal
+Phần lớn sẽ chọn A, vì A ổn định hơn. Điểm của A không lệch khỏi $9$ chút nào, còn mỗi phát của B lệch $1$ điểm: phương sai của A là $0$, của B là $1$. Số trung bình không cho thấy sự khác nhau đó; các số đo độ phân tán trong bài này thì có.
+:::
+
 Hai cầu thủ bóng rổ cùng ghi trung bình $8$ điểm mỗi trận. Trong ba trận gần nhất, cầu thủ An ghi $7, 8, 9$ điểm, còn cầu thủ Bảo ghi $0, 8, 16$ điểm. Huấn luyện viên cần một người ghi điểm đều đặn. Số trung bình như nhau, vậy dựa vào đâu để chọn?
 
 Nhìn qua cũng thấy An đều tay hơn: lúc nào cũng quanh quanh $8$ điểm. Còn Bảo thì có trận không ghi được điểm nào, có trận lại ghi gấp đôi. Số trung bình chỉ cho biết "trung tâm" của số liệu, chứ không nói gì về chuyện các giá trị **trải rộng** quanh trung tâm ấy ra sao. Muốn so sánh cho rõ, ta cần những con số đo được độ trải rộng đó.
@@ -493,6 +499,15 @@ Vậy phương sai của mẫu bằng $5$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Khoảng biến thiên của $4, 9, 2, 7$ là bao nhiêu?
+= $9-2=7$.
+? Độ lệch chuẩn liên hệ với phương sai thế nào?
+= Độ lệch chuẩn là căn bậc hai của phương sai.
+? Phương sai của dãy $5, 5, 5, 5$ bằng bao nhiêu?
+= $0$: mọi giá trị đều bằng số trung bình.
+:::
 
 :::quiz
 ::mc NB

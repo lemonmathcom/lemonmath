@@ -11,6 +11,12 @@ minutes: 25
 - Làm việc với hàm số cho bởi nhiều công thức, như cước taxi hay tiền điện.
 :::
 
+:::guess
+Hai cách đọc một bảng số đo: "chiều cao của bạn theo tuổi" và "tuổi của bạn theo chiều cao". Cách nào cho ta một hàm số?
+::reveal
+Chỉ cách thứ nhất. Ở mỗi tuổi, bạn có đúng một chiều cao. Nhưng khi đã lớn hẳn, nhiều năm liền bạn vẫn cao như nhau, nên một chiều cao có thể ứng với nhiều tuổi, và "tuổi theo chiều cao" không phải hàm số. Điều kiện "mỗi $x$ cho đúng một $y$" chính là định nghĩa trong bài này.
+:::
+
 Một hãng taxi tính $15$ nghìn đồng cho kilômét đầu tiên (hoặc ít hơn) và $12$ nghìn đồng cho mỗi kilômét tiếp theo. Một chuyến đi $3$ km hết bao nhiêu tiền? Và nếu biết số tiền, ta có luôn biết được quãng đường không?
 
 Câu hỏi đầu dễ, chỉ cần cộng và nhân. Câu thứ hai mới thú vị: nghe thì tưởng tất nhiên là được, nhưng thử vài chuyến đi ngắn là thấy có chuyện. Chính chỗ "có chuyện" ấy dẫn ta đến khái niệm hàm số, một trong những ý quan trọng nhất của toán phổ thông.
@@ -475,6 +481,15 @@ Vậy gói B rẻ hơn gói A khi $4<x<10$ (GB).
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Cho $f(x)=2x+1$. Tính $f(3)$.
+= $f(3)=2\cdot3+1=7$.
+? Tập xác định của $y=\dfrac{1}{x-2}$ là gì?
+= $D=\mathbb R\setminus\{2\}$, vì mẫu phải khác $0$.
+? Hàm số $y=-x+5$ đồng biến hay nghịch biến trên $\mathbb R$?
+= Nghịch biến, vì hệ số của $x$ là $-1<0$.
+:::
 
 :::quiz
 ::mc TH

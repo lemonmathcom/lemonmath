@@ -38,6 +38,8 @@ const KINDS = {
 // Grades 1–5 (opts.young): a primary pupil remembers a rule, so the "theorem" box gets an everyday name (16/12/2026).
 const YOUNG_KINDS = { en: { theorem: 'Remember' }, vi: { theorem: 'Em ghi nhớ' } };
 const SOLUTION = { en: 'Show solution', vi: 'Xem lời giải' };
+const WARMUP = { en: { kind: 'Warm-up', sub: (n) => n + ' quick questions, about 30 seconds each', show: 'Show answer' }, vi: { kind: 'Khởi động', sub: (n) => n + ' câu nhanh, mỗi câu khoảng 30 giây', show: 'Xem đáp án' } };
+const GUESS = { en: { kind: 'Quick guess', sub: '30 seconds, no working out', reveal: 'Made your guess? See what happens' }, vi: { kind: 'Đoán nhanh', sub: '30 giây, chưa cần tính', reveal: 'Đoán xong rồi? Bấm xem' } };
 const APPENDIX = { en: 'Solutions and answers', vi: 'Lời giải và đáp án', note: { en: 'Try each exercise on your own first, then check here.', vi: 'Hãy tự làm từng bài trước, rồi mới đối chiếu ở đây.' }, quiz: { en: 'Mini test: answers', vi: 'Kiểm tra mini: đáp án' } };
 const EXERCISE = { en: 'Exercise', vi: 'Bài' };
 const HINTS = { en: 'What you need and how to start', vi: 'Kiến thức và gợi ý cách làm' };
@@ -294,6 +296,24 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         (sol.trim() ? '<details class="ex-sol"><summary>' + SOLUTION[lang] + '</summary><div class="ex-sol-b">' + parse(sol) + '</div></details>' : '') +
         '<div class="ex-write" aria-hidden="true"></div></div></section>';
       if (sol.trim()) apx += '<div class="pa-item"><b>' + (PAPER && title ? esc(title) : EXERCISE[lang] + ' ' + exNo) + '.</b>' + parse(sol) + '</div>';
+    } else if (type === 'warmup') {
+      // :::warmup  "? question" / "= answer" lines: quick recall questions before the mini test, not marked or logged (N2, Đợt 1)
+      const items = [];
+      body.split('\n').forEach((l) => {
+        const m2 = /^([?=])\s+(.*)$/.exec(l.trim());
+        if (!m2) { if (l.trim()) warn(':::warmup: dòng không bắt đầu bằng "? " hoặc "= ": "' + l.trim() + '"'); return; }
+        if (m2[1] === '?') items.push({ q: m2[2], a: '' }); else if (items.length) items[items.length - 1].a += (items[items.length - 1].a ? ' ' : '') + m2[2];
+      });
+      items.forEach((x, i) => { if (!x.a) warn(':::warmup: câu ' + (i + 1) + ' thiếu đáp án "= …"'); });
+      const one = (t) => parse(t).replace(/^<p>|<\/p>\s*$/g, '').trim();
+      out += '<aside class="box box-warmup"><div class="box-title"><span class="box-kind">' + WARMUP[lang].kind + '</span> ' + esc(title || WARMUP[lang].sub(items.length)) +
+        '</div><div class="box-body"><ol class="wu-list">' + items.map((x) => '<li><div class="wu-q">' + one(x.q) + '</div><details class="wu-a"><summary>' + WARMUP[lang].show + '</summary><div>' + one(x.a) + '</div></details></li>').join('') + '</ol></div></aside>';
+    } else if (type === 'guess') {
+      // :::guess  a question to guess in 30 seconds before the lesson  ::reveal  what happens  ::: (N11, Đợt 1, 16/12/2026)
+      const parts = body.split(/^::reveal[ \t]*$/m);
+      if (parts.length < 2) warn(':::guess thiếu phần ::reveal');
+      out += '<aside class="box box-guess"><div class="box-title"><span class="box-kind">' + GUESS[lang].kind + '</span> ' + esc(title || GUESS[lang].sub) +
+        '</div><div class="box-body">' + parse(parts[0]) + (parts[1] && parts[1].trim() ? '<details class="guess-r"><summary>' + GUESS[lang].reveal + '</summary><div class="guess-b">' + parse(parts.slice(1).join('')) + '</div></details>' : '') + '</div></aside>';
     } else if (type === 'terms') {
       const rows = body.split('\n').map((l) => l.trim()).filter(Boolean).map((l) => {
         const parts = l.replace(/^[-*]\s*/, '').split(/\s+\|\s+/);

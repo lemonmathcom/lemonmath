@@ -11,6 +11,12 @@ minutes: 20
 - Đọc và phủ định được mệnh đề có kí hiệu $\forall$, $\exists$; bác bỏ một khẳng định bằng phản ví dụ.
 :::
 
+:::guess
+Câu "Mọi số lẻ lớn hơn $1$ đều là số nguyên tố" sai. Theo bạn, cần bao nhiêu ví dụ để chứng tỏ nó sai: một, mười, hay phải thử hết mọi số lẻ?
+::reveal
+Chỉ cần **một** ví dụ: $9=3\cdot 3$ là số lẻ lớn hơn $1$ nhưng không phải số nguyên tố. Một câu nói về "mọi" số chỉ cần một phản ví dụ là đổ. Ngược lại, muốn chứng tỏ nó đúng thì thử bao nhiêu ví dụ cũng chưa đủ. Bài này giải thích vì sao.
+:::
+
 Bạn An đưa ra một khẳng định: "Với mọi số tự nhiên $n$, số $n^2-n+11$ là số nguyên tố." An thử $n=0, 1, 2, 3, 4, 5$ và được $11, 11, 13, 17, 23, 31$, toàn là số nguyên tố. An có được phép kết luận khẳng định của mình là đúng không?
 
 Sáu lần thử, sáu lần đúng, nghe rất thuyết phục. Nhưng khẳng định của An nói về **mọi** số tự nhiên, mà số tự nhiên thì nhiều vô kể. Vậy cần bao nhiêu bằng chứng mới đủ để tin một câu như thế, và cần bao nhiêu để bác bỏ nó? Muốn trả lời rõ ràng, trước hết ta phải nói cho thật chính xác thế nào là một câu "đúng" hay "sai". Cách nghĩ chính xác này sẽ theo bạn suốt môn Toán, vì mọi định lí đều là những câu như vậy.
@@ -495,6 +501,15 @@ nên $n^2$ chia $3$ dư $1$. Vậy nếu $n^2$ chia hết cho $3$ thì $n$ phả
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Câu "Hôm nay trời đẹp quá!" có phải là mệnh đề không?
+= Không. Đây là câu cảm thán, không có tính đúng sai.
+? Phủ định của mệnh đề "$5$ là số chẵn" là gì, và nó đúng hay sai?
+= "$5$ không phải là số chẵn", một mệnh đề đúng.
+? Phủ định của "$\forall x\in\mathbb R, x^2\ge 0$" là gì?
+= "$\exists x\in\mathbb R, x^2<0$": đổi $\forall$ thành $\exists$ và phủ định phần sau.
+:::
 
 :::quiz
 ::mc NB

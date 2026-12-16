@@ -11,6 +11,12 @@ minutes: 22
 - Đếm phần tử bằng công thức $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 :::
 
+:::guess
+Lớp có $40$ bạn: $25$ bạn thích bóng đá, $20$ bạn thích cầu lông, $3$ bạn không thích môn nào. Bạn đoán có bao nhiêu bạn thích cả hai môn: $5$, $8$ hay $12$?
+::reveal
+Là $8$ bạn. Số bạn thích ít nhất một môn là $40-3=37$, còn $25+20=45$ đã đếm hai lần những bạn thích cả hai. Vậy số bạn thích cả hai là $45-37=8$. Vẽ hai vòng tròn chồng lên nhau, bạn sẽ thấy ngay vì sao, và đó chính là phép giao của hai tập hợp.
+:::
+
 Lớp 10A có $38$ học sinh. Có $21$ bạn tham gia câu lạc bộ bóng rổ, $17$ bạn tham gia câu lạc bộ cờ vua và $5$ bạn không tham gia câu lạc bộ nào. Cộng $21+17=38$ thì vừa bằng sĩ số, nhưng vẫn có $5$ bạn đứng ngoài. Vậy có bao nhiêu bạn tham gia cả hai câu lạc bộ?
 
 Chỗ vướng nằm ở những bạn chơi cả hai môn: khi cộng $21+17$, mỗi bạn ấy bị đếm hai lần. Muốn gỡ cho gọn, ta cần ngôn ngữ **tập hợp**: gom các bạn bóng rổ thành một tập, các bạn cờ vua thành một tập, rồi xem hai tập "chồng lên nhau" thế nào. Ngôn ngữ này bạn sẽ dùng suốt ba năm cấp ba, từ tập nghiệm của bất phương trình đến xác suất, nên học kĩ bây giờ là rất đáng.
@@ -506,6 +512,15 @@ Vậy có $8$ tập hợp $X$ thoả mãn.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Cho $A=\{1;2;3\}$, $B=\{2;3;4\}$. Tìm $A\cap B$.
+= $A\cap B=\{2;3\}$: các phần tử thuộc cả hai tập.
+? Với hai tập trên, tìm $A\cup B$.
+= $A\cup B=\{1;2;3;4\}$: các phần tử thuộc ít nhất một tập.
+? Với hai tập trên, tìm $A\setminus B$.
+= $A\setminus B=\{1\}$: thuộc $A$ nhưng không thuộc $B$.
+:::
 
 :::quiz
 ::mc TH

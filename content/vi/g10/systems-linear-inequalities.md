@@ -11,6 +11,12 @@ minutes: 30
 - Giải một bài toán sản xuất hoặc khẩu phần ăn đơn giản với hai ẩn.
 :::
 
+:::guess
+Một xưởng làm hai loại hàng. Loại A lãi $3$ triệu đồng, cần $2$ giờ máy; loại B lãi $2$ triệu đồng, cần $1$ giờ máy. Mỗi ngày có $10$ giờ máy và nguyên liệu đủ cho tổng cộng $8$ sản phẩm. Lãi nhiều nhất khi làm toàn loại A, toàn loại B, hay mỗi loại một ít?
+::reveal
+Mỗi loại một ít: $2$ sản phẩm A và $6$ sản phẩm B cho lãi $3\cdot 2+2\cdot 6=18$ triệu đồng, nhiều hơn làm toàn A ($5$ sản phẩm, $15$ triệu đồng) hay toàn B ($8$ sản phẩm, $16$ triệu đồng). Lời giải tốt nhất nằm ở một "góc" của miền nghiệm, và bài này chỉ cho bạn cách tìm góc đó.
+:::
+
 Câu lạc bộ thủ công của trường làm vòng tay và dây chuyền để bán gây quỹ. Mỗi ngày câu lạc bộ có $10$ đơn vị hạt cườm và $8$ giờ công. Một vòng tay cần $2$ đơn vị hạt cườm và $1$ giờ công; một dây chuyền cần $1$ đơn vị hạt cườm và $2$ giờ công. Mỗi vòng tay lãi $30$ nghìn đồng, mỗi dây chuyền lãi $40$ nghìn đồng. Nên làm bao nhiêu chiếc mỗi loại để lãi nhiều nhất?
 
 Nếu chỉ lo hạt cườm thì dễ, chỉ lo giờ công cũng dễ. Cái khó là phải lo **cả hai** giới hạn **cùng một lúc**: làm nhiều vòng tay thì tốn hạt cườm, làm nhiều dây chuyền thì tốn giờ công. Khi nhiều điều kiện phải đúng cùng nhau như thế, ta có một hệ bất phương trình. Học xong bài này, bạn sẽ tìm ra phương án lãi nhất mà không phải đoán mò.
@@ -498,6 +504,15 @@ Vậy $A\in D_1\cap D_2$; $B\in D_1\setminus D_2$; $C\in D_2\setminus D_1$; $E\n
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Điểm $O(0;0)$ có thuộc miền nghiệm của hệ $x\ge0$, $y\ge0$, $x+y\le5$ không?
+= Có: cả ba bất phương trình đều đúng với $x=y=0$.
+? Điểm $(3;3)$ có thuộc miền nghiệm của hệ trên không?
+= Không, vì $3+3=6>5$.
+? Giá trị lớn nhất của $F=x+2y$ trên một đa giác miền nghiệm đạt ở đâu?
+= Tại một đỉnh của đa giác: ta chỉ cần tính $F$ ở các đỉnh rồi so sánh.
+:::
 
 :::quiz
 ::mc NB

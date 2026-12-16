@@ -11,6 +11,12 @@ minutes: 25
 - Detect outliers with the $1.5$ times interquartile range rule.
 :::
 
+:::guess
+Two shooters fire $4$ shots each. A scores $9, 9, 9, 9$; B scores $10, 8, 10, 8$. Both have a mean of $9$. Whom would you send to a competition, and why?
+::reveal
+Most people choose A, who is steadier. A's shots never move away from $9$, while each of B's is $1$ point away: A's variance is $0$ and B's is $1$. The mean cannot show that difference; the measures of spread in this lesson can.
+:::
+
 Two basketball players both score $8$ points per game on average. In the last three games, An scored $7, 8, 9$ points and Bao scored $0, 8, 16$ points. The coach needs a player who scores steadily. The means are equal, so what should the choice be based on?
 
 At a glance An looks steadier: always somewhere around $8$ points. Bao, on the other hand, scored nothing in one game and twice as much in another. The mean only tells us the "centre" of the data; it says nothing about how widely the values **spread** around that centre. To compare the players properly, we need numbers that measure that spread.
@@ -493,6 +499,15 @@ So the variance of the data set is $5$.
 :::
 
 ## Mini test
+
+:::warmup
+? What is the range of $4, 9, 2, 7$?
+= $9-2=7$.
+? How is the standard deviation related to the variance?
+= The standard deviation is the square root of the variance.
+? What is the variance of $5, 5, 5, 5$?
+= $0$: every value equals the mean.
+:::
 
 :::quiz
 ::mc NB

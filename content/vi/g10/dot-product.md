@@ -11,6 +11,12 @@ minutes: 25
 - Tìm góc giữa hai vectơ và các góc của tam giác từ toạ độ.
 :::
 
+:::guess
+Bạn kéo vali bằng lực $50$ N theo sợi dây nghiêng $60^\circ$ so với mặt đường, đi được $10$ m. Công của lực kéo là bao nhiêu: $500$ J, $250$ J hay $0$ J?
+::reveal
+Là $250$ J. Chỉ phần lực dọc theo mặt đường mới làm vali tiến lên, và phần đó bằng $50\cos 60^\circ=25$ N, nên công là $25\cdot 10=250$ J. Công thức "lực nhân quãng đường nhân côsin góc xen giữa" chính là tích vô hướng của hai vectơ.
+:::
+
 Bạn kéo một chiếc xe hàng trên mặt sân bằng một sợi dây, với lực $10$ N. Sợi dây hợp với mặt đất góc $60^\circ$, và xe đi được $5$ m. Lực kéo đã sinh công bao nhiêu? Nếu dây nằm ngang, câu trả lời là $10\cdot5=50$ J. Nhưng dây đang chếch lên, vậy có còn là $50$ J không?
 
 Cảm giác mách bảo là không: khi kéo chếch lên, một phần sức của bạn như bị "phí" vào việc nhấc xe lên chứ không đẩy xe đi. Câu hỏi là phí mất bao nhiêu. Trả lời được điều đó, ta sẽ gặp một phép toán mới giữa hai vectơ, và phép toán này hoá ra dùng được ở rất nhiều chỗ: xét hai đường vuông góc, tìm góc, tính độ dài.
@@ -478,6 +484,15 @@ Vậy nếu $|\vec{a}|=|\vec{b}|$ thì $(\vec{a}+\vec{b})\perp(\vec{a}-\vec{b})$
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Tích vô hướng $\vec a\cdot\vec b$ của $\vec a=(1;2)$ và $\vec b=(3;-1)$ bằng bao nhiêu?
+= $1\cdot3+2\cdot(-1)=1$.
+? Hai vectơ khác $\vec 0$ vuông góc với nhau khi tích vô hướng của chúng bằng bao nhiêu?
+= Bằng $0$.
+? $|\vec a|=2$, $|\vec b|=3$, góc giữa hai vectơ là $60^\circ$. Tính $\vec a\cdot\vec b$.
+= $2\cdot3\cdot\cos60^\circ=3$.
+:::
 
 :::quiz
 ::mc NB

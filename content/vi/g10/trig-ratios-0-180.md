@@ -11,6 +11,12 @@ minutes: 25
 - Tính giá trị lượng giác và tìm góc bằng máy tính cầm tay.
 :::
 
+:::guess
+Bạn đã biết $\sin 30^\circ=\dfrac12$. Còn $\sin 150^\circ$ thì sao: âm, bằng $0$, hay dương?
+::reveal
+Dương, và bằng đúng $\dfrac12$, như $\sin 30^\circ$. Trên nửa đường tròn đơn vị, góc $150^\circ$ và góc $30^\circ$ cho hai điểm đối xứng nhau qua trục tung, cùng một độ cao. Còn côsin của chúng thì trái dấu. Bài này giúp bạn "nhìn" thấy các giá trị lượng giác trên nửa đường tròn đó.
+:::
+
 Một thanh chắn dài $1$ m quay quanh trục $O$ đặt sát mặt đường. Khi thanh nghiêng $30^\circ$ so với mặt đường, đầu thanh cao $0{,}5$ m và ở bên phải $O$ khoảng $0{,}87$ m. Nếu thanh quay tiếp đến $150^\circ$ thì đầu thanh ở đâu: cao bao nhiêu, bên nào của $O$, cách bao xa?
 
 Với góc $30^\circ$, ta vẽ một tam giác vuông là tính được ngay. Nhưng góc $150^\circ$ thì không nằm gọn trong tam giác vuông nào cả, vì sin và côsin bạn học ở lớp 9 chỉ dành cho góc nhọn. Bài này mở rộng chúng cho mọi góc từ $0^\circ$ đến $180^\circ$. Cách mở rộng rất tự nhiên, và nó sẽ trả lời luôn câu hỏi về thanh chắn: đầu thanh ở bên nào, cao bao nhiêu.
@@ -556,6 +562,15 @@ $\tan\alpha=0$ chỉ khi $y_0=0$, tức $\alpha=0^\circ$ hoặc $180^\circ$; khi
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? $\cos 90^\circ$ bằng bao nhiêu?
+= $\cos 90^\circ=0$.
+? $\cos 120^\circ$ âm hay dương?
+= Âm: $\cos 120^\circ=-\dfrac12$, vì góc tù có côsin âm.
+? Điền vào chỗ trống: $\sin(180^\circ-\alpha)=\;?$
+= $\sin(180^\circ-\alpha)=\sin\alpha$.
+:::
 
 :::quiz
 ::mc TH

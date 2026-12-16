@@ -11,6 +11,12 @@ minutes: 25
 - Use vectors to describe forces, velocities and displacements.
 :::
 
+:::guess
+Two friends each run $100$ m at the same speed from the same spot. Do they end up at the same point? What else do you need to know?
+::reveal
+Not necessarily. You also need the **direction**: running opposite ways, they end up $200$ m apart. A quantity with both a size and a direction is shown by a vector, and two vectors are equal only when they have the same length **and** the same direction.
+:::
+
 From the school gate, Lan walks $200$ m straight towards the north, while Minh walks $200$ m straight towards the east. They cover the same distance. Are they standing in the same place?
 
 Certainly not. They walked the same distance but in different **directions**, so they end up quite far apart. The number $200$ m tells only half the story: how far. The other half is where to. Wrap the size and the direction into one object and you have a **vector**. A push, a velocity, a displacement in real life all need both pieces of information, which is why vectors are a language that physics, navigation maps and computer graphics use every day.
@@ -503,6 +509,15 @@ So there are $12$ non-zero vectors with both endpoints among these four points, 
 :::
 
 ## Mini test
+
+:::warmup
+? What are the start and end points of $\overrightarrow{AB}$?
+= It starts at $A$ and ends at $B$.
+? When are two vectors equal?
+= When they have the same direction and the same length.
+? In parallelogram $ABCD$, which vector equals $\overrightarrow{AB}$?
+= $\overrightarrow{DC}$ (mind the order: from $D$ to $C$).
+:::
 
 :::quiz
 ::mc TH

@@ -11,6 +11,12 @@ minutes: 20
 - Tính tổng các hệ số và tính gần đúng các luỹ thừa như $1{,}05^4$.
 :::
 
+:::guess
+Gửi $1$ triệu đồng, mỗi kì lãi $1\%$ và lãi nhập vào gốc. Sau $10$ kì bạn có khoảng bao nhiêu: $1{,}1$ triệu, $1{,}105$ triệu hay $1{,}2$ triệu đồng?
+::reveal
+Khoảng $1{,}105$ triệu đồng, vì $(1{,}01)^{10}\approx 1{,}1046$. Khai triển nhị thức Newton cho $(1+0{,}01)^{10}=1+10\cdot 0{,}01+45\cdot 0{,}0001+\dots=1+0{,}1+0{,}0045+\dots$: phần "lãi của lãi" $0{,}0045$ nhỏ nhưng không bằng $0$. Bài này cho bạn công thức khai triển ấy.
+:::
+
 Bạn Minh gửi tiết kiệm $20$ triệu đồng với lãi suất $5\%$ một năm, lãi được nhập vào gốc sau mỗi năm. Sau $4$ năm, số tiền là $20\cdot1{,}05^4$ triệu đồng. Không có máy tính, làm sao tính $1{,}05^4$ nhanh và chính xác? Và nếu chỉ cần biết số tiền khoảng bao nhiêu triệu, có cách nào ước lượng gọn hơn không?
 
 Mẹo đầu tiên là tách số khó thành tổng của hai số dễ: $1{,}05^4=(1+0{,}05)^4$. Câu hỏi bây giờ thành: nhân $(a+b)$ với chính nó bốn lần thì được gì? Nhân tay thì dài và dễ sót. May là các hệ số trong kết quả không hề ngẫu nhiên; chúng chính là những con số bạn đã gặp khi đếm ở bài [Hoán vị, chỉnh hợp và tổ hợp](lesson:permutations-combinations). Hiểu được vì sao, bạn sẽ viết ra khai triển gần như không cần nháp.
@@ -443,6 +449,15 @@ Vậy $1{,}1^5>1{,}6$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Khai triển $(a+b)^2$.
+= $a^2+2ab+b^2$.
+? Khai triển $(a+b)^4$ có bao nhiêu số hạng?
+= $5$ số hạng (luôn nhiều hơn số mũ $1$).
+? Hệ số của $x^3$ trong khai triển $(1+x)^4$ là bao nhiêu?
+= $C_4^3=4$.
+:::
 
 :::quiz
 ::mc NB

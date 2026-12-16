@@ -10,6 +10,12 @@ minutes: 25
 - Giải bất phương trình dạng thương đơn giản và bài toán thực tế.
 :::
 
+:::guess
+Biểu thức $x^2-6x+10$ có bao giờ nhận giá trị âm không? Thử đoán trước khi thay số.
+::reveal
+Không bao giờ. Viết lại $x^2-6x+10=(x-3)^2+1$, mà $(x-3)^2\ge 0$, nên biểu thức luôn lớn hơn hoặc bằng $1$. Dấu của một tam thức bậc hai luôn đọc được từ biệt thức $\Delta$ và hệ số $a$, như bài này sẽ chỉ.
+:::
+
 Bạn Minh ném một quả bóng thẳng lên cao. Độ cao của bóng sau $t$ giây là $h=-5t^2+20t$ (mét). Sau $1$ giây bóng ở độ cao $15$ m, sau $2$ giây ở $20$ m, sau $3$ giây lại về $15$ m. Vậy trong khoảng thời gian nào bóng cao **hơn** $15$ m?
 
 Nhìn bảng số, ta đoán ngay là "giữa giây thứ $1$ và giây thứ $3$". Nhưng đoán từ vài con số thì chưa chắc: biết đâu bóng lại xuống dưới $15$ m ở đâu đó trong khoảng ấy? Câu hỏi này thật ra là một bất phương trình bậc hai. Để trả lời chắc chắn, ta cần biết một tam thức bậc hai dương ở đâu, âm ở đâu, và bài này cho bạn đúng công cụ đó.
@@ -449,6 +455,15 @@ Vậy tập xác định của hàm số là $D=(-\infty; -1]\cup[4; +\infty)$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Tam thức $x^2+x+1$ có biệt thức $\Delta$ bằng bao nhiêu?
+= $\Delta=1-4=-3$.
+? Với $\Delta<0$ và $a>0$, tam thức luôn mang dấu gì?
+= Luôn dương với mọi $x$.
+? $x^2-5x+6$ có hai nghiệm $2$ và $3$. Nó âm khi nào?
+= Khi $2<x<3$: "trong trái, ngoài cùng" với $a=1>0$.
+:::
 
 :::quiz
 ::mc TH

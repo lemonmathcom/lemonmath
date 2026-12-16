@@ -11,6 +11,12 @@ minutes: 25
 - Use coordinates for midpoints, centroids, collinearity and a missing vertex of a parallelogram.
 :::
 
+:::guess
+A robot starts at the origin and takes three steps in turn: $(2, 1)$, then $(-1, 3)$, then $(4, -2)$. Where does it end up?
+::reveal
+At $(5, 2)$: just add the first coordinates, $2-1+4=5$, and the second coordinates, $1+3-2=2$. With coordinates, drawing and joining arrows turns into adding numbers. That is the power of vector coordinates in this lesson.
+:::
+
 On a map of a neighbourhood drawn on a square grid, Lan's house is at the point $(0, 0)$. A map app tells Lan "walk $3$ blocks east, then $2$ blocks north" to reach school. Minh's house is at the point $(1, 4)$, and Minh follows exactly the same two instructions. Where does Minh end up? We can answer without drawing the map, using only addition. That is the idea of this lesson: give every move a pair of numbers, then calculate with those pairs.
 
 ## Coordinates of a vector
@@ -489,6 +495,15 @@ So $M(3, 0)$ and the smallest value of $\left|\overrightarrow{MA}+\overrightarro
 :::
 
 ## Mini test
+
+:::warmup
+? Take $A(1, 2)$ and $B(4, 6)$. What are the coordinates of $\overrightarrow{AB}$?
+= $\overrightarrow{AB}=(4-1, 6-2)=(3, 4)$.
+? How long is $\overrightarrow{AB}=(3, 4)$?
+= $\sqrt{3^2+4^2}=5$.
+? What is the midpoint of $AB$ for $A(1, 2)$ and $B(4, 6)$?
+= $\left(\dfrac{1+4}{2}, \dfrac{2+6}{2}\right)=(2.5, 4)$.
+:::
 
 :::quiz
 ::mc NB

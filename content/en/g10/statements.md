@@ -11,6 +11,12 @@ minutes: 20
 - Read and negate statements with $\forall$ and $\exists$, and disprove a claim with a counter-example.
 :::
 
+:::guess
+The claim "Every odd number greater than $1$ is prime" is false. How many examples do you need to show that: one, ten, or every odd number?
+::reveal
+Just **one**: $9=3\cdot 3$ is odd, greater than $1$ and not prime. A claim about "every" number falls with a single counter-example, while no number of examples can prove it true. This lesson explains why.
+:::
+
 An makes a claim: "For every natural number $n$, the number $n^2-n+11$ is prime." He tries $n=0, 1, 2, 3, 4, 5$ and gets $11, 11, 13, 17, 23, 31$, all of them primes. Is An allowed to conclude that his claim is true?
 
 Six tries, six successes: that sounds convincing. But An's claim is about **every** natural number, and there are endlessly many of those. So how much evidence is enough to believe a sentence like this, and how much does it take to knock it down? To answer clearly, we first have to say very precisely what it means for a sentence to be "true" or "false". This careful way of thinking will stay with you through all of mathematics, because every theorem is a sentence of this kind.
@@ -497,6 +503,15 @@ so $n^2$ leaves remainder $1$. Hence if $n^2$ is divisible by $3$, $n$ must be d
 :::
 
 ## Mini test
+
+:::warmup
+? Is "What a lovely day!" a statement?
+= No. It is an exclamation, so it is neither true nor false.
+? What is the negation of "$5$ is even", and is it true?
+= "$5$ is not even", which is true.
+? What is the negation of "$\forall x\in\mathbb R, x^2\ge 0$"?
+= "$\exists x\in\mathbb R, x^2<0$": swap $\forall$ for $\exists$ and negate the rest.
+:::
 
 :::quiz
 ::mc NB

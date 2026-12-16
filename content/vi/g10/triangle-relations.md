@@ -11,6 +11,12 @@ minutes: 30
 - Áp dụng vào những khoảng cách không thể đo trực tiếp.
 :::
 
+:::guess
+Hai bờ rào dài $3$ m và $5$ m gặp nhau tạo thành góc $120^\circ$. Đoạn nối hai đầu rào dài bao nhiêu: $6$ m, $7$ m hay $8$ m?
+::reveal
+Đúng $7$ m. Định lí côsin cho $c^2=3^2+5^2-2\cdot 3\cdot 5\cdot\cos 120^\circ=9+25+15=49$, nên $c=7$. Góc tù làm cạnh đối dài hơn so với góc vuông (khi đó chỉ khoảng $5{,}8$ m), nhưng vẫn ngắn hơn $3+5=8$ m. Bài này dạy bạn tính cạnh và góc của mọi tam giác như thế.
+:::
+
 Bạn muốn biết khoảng cách giữa hai điểm $A$ và $B$ ở hai bờ đối diện của một cái ao, nhưng không thể lội qua. Đứng ở điểm $C$ trên bờ, bạn đo được $CA=120$ m, $CB=95$ m và $\widehat{ACB}=70^\circ$. Từ ba số đo đó, có tính được $AB$ không?
 
 Nếu góc $C$ là góc vuông thì quá dễ: dùng định lí Pythagore là xong. Nhưng ở đây góc $C$ bằng $70^\circ$, mà ngoài đời hiếm khi ta gặp đúng góc vuông. Tin vui là bạn đã có sẵn công cụ: ở [bài trước](lesson:trig-ratios-0-180) bạn đã biết $\sin$ và $\cos$ của mọi góc từ $0^\circ$ đến $180^\circ$. Bài này dùng chúng để tính cạnh, góc và diện tích của bất kì tam giác nào, vuông hay không vuông.
@@ -465,6 +471,15 @@ Vậy $\sin A=\dfrac45$, diện tích $S=8$ và cạnh $a=\sqrt{65}\approx8{,}06
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Viết định lí côsin cho cạnh $a$ của tam giác $ABC$.
+= $a^2=b^2+c^2-2bc\cos A$.
+? Định lí sin nói gì?
+= $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}=2R$, với $R$ là bán kính đường tròn ngoại tiếp.
+? Tam giác có $b=4$, $c=5$, $A=30^\circ$. Diện tích bằng bao nhiêu?
+= $S=\dfrac12 bc\sin A=\dfrac12\cdot4\cdot5\cdot\dfrac12=5$.
+:::
 
 :::quiz
 ::mc TH

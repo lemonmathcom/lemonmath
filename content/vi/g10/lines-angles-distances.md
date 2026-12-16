@@ -11,6 +11,12 @@ minutes: 28
 - Dùng các công cụ này để tính đường cao và diện tích tam giác.
 :::
 
+:::guess
+Khoảng cách từ gốc toạ độ $O$ đến đường thẳng $3x+4y-10=0$ là bao nhiêu: $2$, $2{,}5$ hay $10$?
+::reveal
+Là $2$. Công thức trong bài này cho $\dfrac{|3\cdot 0+4\cdot 0-10|}{\sqrt{3^2+4^2}}=\dfrac{10}{5}=2$. Con số $10$ chỉ là "chưa chia": phải chia cho độ dài vectơ pháp tuyến $(3;4)$ là $5$.
+:::
+
 Trên một bản đồ (đơn vị: km), một con đường chạy theo đường thẳng $d_1: x+y-3=0$ và một đường sắt chạy theo $d_2: 2x-y=0$. Một ngôi nhà ở điểm $M(4; 3)$. Đường bộ và đường sắt gặp nhau ở đâu, dưới góc bao nhiêu độ? Ngôi nhà cách con đường bao xa?
 
 Bạn có thể vẽ thật cẩn thận rồi đo bằng thước và thước đo góc, nhưng hình vẽ tay khó mà chính xác. Thật ra ta chẳng cần vẽ: cả ba câu hỏi đều trả lời được chỉ từ phương trình của hai đường thẳng. Chìa khoá là **vectơ pháp tuyến**, mũi tên nhỏ vuông góc với mỗi đường, cho ta biết đường ấy "quay mặt" về hướng nào.
@@ -487,6 +493,15 @@ Vậy $\widehat{BAC}\approx 123{,}69^\circ$ và góc giữa hai đường thẳn
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Hai đường thẳng $x+y=0$ và $x-y=0$ có vuông góc không?
+= Có: hai vectơ pháp tuyến $(1;1)$ và $(1;-1)$ có tích vô hướng $1-1=0$.
+? Viết công thức khoảng cách từ $M(x_0;y_0)$ đến đường thẳng $ax+by+c=0$.
+= $d=\dfrac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$.
+? Hai đường thẳng $2x+y=1$ và $4x+2y=5$ có vị trí thế nào?
+= Song song: hệ số tỉ lệ $\dfrac24=\dfrac12$ nhưng $\dfrac{-1}{-5}$ khác $\dfrac12$.
+:::
 
 :::quiz
 ::mc TH

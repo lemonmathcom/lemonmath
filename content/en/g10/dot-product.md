@@ -11,6 +11,12 @@ minutes: 25
 - Find the angle between two vectors and the angles of a triangle from coordinates.
 :::
 
+:::guess
+You pull a suitcase with a force of $50$ N along a strap at $60^\circ$ to the ground and walk $10$ m. How much work does the pull do: $500$ J, $250$ J or $0$ J?
+::reveal
+It is $250$ J. Only the part of the force along the ground moves the suitcase forward, and that part is $50\cos 60^\circ=25$ N, so the work is $25\cdot 10=250$ J. "Force times distance times the cosine of the angle between them" is exactly the dot product of two vectors.
+:::
+
 You pull a trolley across a playground with a rope, using a force of $10$ N. The rope makes an angle of $60^\circ$ with the ground, and the trolley moves $5$ m. How much work does the pull do? If the rope were horizontal, the answer would be $10\cdot5=50$ J. But the rope slopes upwards, so is it still $50$ J?
 
 Your instinct probably says no: when you pull at a slant, some of your effort seems to go into lifting the trolley rather than moving it along. The question is how much. Answering it leads us to a new operation between two vectors, and this operation turns out to be useful in many places: testing whether lines are perpendicular, finding angles, finding lengths.
@@ -478,6 +484,15 @@ So if $|\vec{a}|=|\vec{b}|$ then $(\vec{a}+\vec{b})\perp(\vec{a}-\vec{b})$; this
 :::
 
 ## Mini test
+
+:::warmup
+? What is $\vec a\cdot\vec b$ for $\vec a=(1, 2)$ and $\vec b=(3, -1)$?
+= $1\cdot 3+2\cdot(-1)=1$.
+? Two non-zero vectors are perpendicular when their dot product equals what?
+= $0$.
+? $|\vec a|=2$, $|\vec b|=3$ and the angle between them is $60^\circ$. Find $\vec a\cdot\vec b$.
+= $2\cdot 3\cdot\cos 60^\circ=3$.
+:::
 
 :::quiz
 ::mc NB

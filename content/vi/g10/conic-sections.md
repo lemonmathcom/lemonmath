@@ -11,6 +11,12 @@ minutes: 28
 - Nhận ra các đường conic trong thực tế.
 :::
 
+:::guess
+Đóng hai chiếc đinh cách nhau $8$ cm, buộc một sợi dây dài $10$ cm vào hai đinh rồi dùng bút kéo căng dây và vẽ một vòng. Hình được vẽ rộng nhất $10$ cm. Chỗ hẹp nhất của nó là bao nhiêu: $8$ cm, $6$ cm hay $2$ cm?
+::reveal
+Là $6$ cm. Hình vẽ được là một elip với $2a=10$ và tiêu cự $2c=8$, nên $b=\sqrt{a^2-c^2}=\sqrt{25-16}=3$ và trục nhỏ dài $2b=6$ cm. Đưa hai đinh lại gần nhau thì elip tròn dần; tách xa ra thì elip dẹt dần.
+:::
+
 Một người làm vườn muốn tạo một bồn hoa hình bầu dục. Anh cắm hai cọc cách nhau $8$ m, buộc hai đầu một sợi dây dài $10$ m vào hai cọc, rồi căng dây bằng một que và kéo que đi một vòng. Que vạch ra một đường cong khép kín. Bồn hoa dài bao nhiêu, rộng bao nhiêu, và đường cong đó có phương trình gì?
 
 Đường cong ấy là một **elip**. Cách vẽ bằng dây và cọc nghe có vẻ mộc mạc, nhưng nó chứa đúng bí mật của đường cong: tổng hai khoảng cách đến hai cọc không bao giờ đổi. Elip có hai "người anh em" là hypebol và parabol; cả ba hợp thành nhóm các **đường conic**. Bạn gặp chúng nhiều hơn bạn tưởng: quỹ đạo hành tinh là elip, mặt cắt chảo ăn-ten là parabol, tháp làm mát nhà máy điện có dạng hypebol. Với mỗi đường, ta sẽ đi từ một tính chất về khoảng cách đến một phương trình gọn gàng.
@@ -491,6 +497,15 @@ Vậy có bốn điểm thoả mãn: $\left(\dfrac{5\sqrt7}{4}; \dfrac94\right)$
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Elip $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$ có $a$ và $b$ bằng bao nhiêu?
+= $a=5$, $b=3$.
+? Với elip trên, tính $c$ (nửa tiêu cự).
+= $c=\sqrt{a^2-b^2}=\sqrt{16}=4$.
+? Parabol $y^2=8x$ có tiêu điểm ở đâu?
+= $y^2=2px$ với $p=4$, nên tiêu điểm $F\left(\dfrac p2;0\right)=(2;0)$.
+:::
 
 :::quiz
 ::mc TH

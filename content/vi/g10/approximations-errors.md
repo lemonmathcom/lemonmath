@@ -11,6 +11,12 @@ minutes: 20
 - Viết được số quy tròn của một số gần đúng khi biết độ chính xác của nó.
 :::
 
+:::guess
+Hai cách lấy gần đúng số $\pi$: $3{,}14$ và $\dfrac{22}{7}$. Cách nào gần $\pi$ hơn?
+::reveal
+$\dfrac{22}{7}\approx 3{,}142857$ gần hơn. Với $\pi\approx 3{,}141593$, sai số của $\dfrac{22}{7}$ khoảng $0{,}0013$, còn của $3{,}14$ khoảng $0{,}0016$. Hai cách chênh nhau rất ít, và bài này dạy bạn đo "gần" đến mức nào bằng sai số.
+:::
+
 Một bánh xe đạp có đường kính $60$ cm. Chu vi đúng của nó là $60\pi$ cm, nhưng $\pi$ có vô số chữ số thập phân nên không ai tính "hết" được. Bạn An dùng $\pi\approx3{,}14$ và được chu vi $188{,}4$ cm. Bạn Bình dùng $\pi\approx\dfrac{22}{7}$ và được khoảng $188{,}57$ cm. Kết quả của ai gần với chu vi đúng hơn, và lệch nhiều nhất bao nhiêu?
 
 Bạn để ý mà xem: chiều cao ghi trong sổ khám sức khoẻ, cân nặng trên bao gạo, quãng đường trên bản đồ, gần như số nào cũng là **số gần đúng**. Không ai đo được tuyệt đối đúng, nên hỏi "số này có chính xác không?" thì câu trả lời gần như luôn là "không". Câu hỏi đáng hỏi hơn là: "số này có thể lệch nhiều nhất bao nhiêu?". Biết được điều đó, bạn sẽ biết nên tin một con số đến đâu.
@@ -474,6 +480,15 @@ Vậy diện tích nhỏ nhất là $592{,}92$ m², lớn nhất là $603{,}1$ m
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Làm tròn $3{,}14159$ đến hàng phần trăm.
+= $3{,}14$.
+? Đo được $a=12{,}5\pm0{,}1$ cm. Sai số tuyệt đối không vượt quá bao nhiêu?
+= $0{,}1$ cm.
+? Với số đo trên, sai số tương đối khoảng bao nhiêu phần trăm?
+= $\dfrac{0{,}1}{12{,}5}=0{,}008=0{,}8\%$.
+:::
 
 :::quiz
 ::mc NB

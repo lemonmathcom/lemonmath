@@ -11,6 +11,12 @@ minutes: 25
 - Dùng $\overrightarrow{OM} = \frac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB})$ và $\overrightarrow{OG} = \frac{1}{3}(\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC})$, và phân tích một vectơ theo hai vectơ không cùng phương.
 :::
 
+:::guess
+Lấy một vectơ $\vec a$ rồi nhân với $-2$. Vectơ mới dài hơn hay ngắn hơn $\vec a$? Cùng hướng hay ngược hướng?
+::reveal
+Dài gấp đôi và **ngược hướng**. Số $2$ cho biết độ dài nhân lên bao nhiêu lần, còn dấu trừ làm đổi hướng. Nhờ phép nhân này, bài học viết được những điều như "$M$ là trung điểm" hay "ba điểm thẳng hàng" thành một đẳng thức vectơ ngắn gọn.
+:::
+
 Ba bạn cùng đạp xe từ cổng trường. Bạn thứ nhất đi $3$ km về phía đông; gọi độ dời của bạn ấy là $\vec{a}$. Bạn thứ hai đi $6$ km về phía đông, bạn thứ ba đi $3$ km về phía tây. Có cách nào viết độ dời của hai bạn sau chỉ bằng $\vec{a}$ và một con số không?
 
 Câu hỏi nghe đơn giản, nhưng câu trả lời mở ra một công cụ rất mạnh. Khi biết nhân vectơ với một số, bạn sẽ chứng minh được ba điểm thẳng hàng hay một hệ thức hình học chỉ bằng vài dòng tính toán, không cần vẽ thêm đường phụ nào.
@@ -500,6 +506,15 @@ Vậy $x=2$ và $y=3$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Vectơ $-3\vec a$ có độ dài gấp mấy lần $\vec a$ và có hướng thế nào?
+= Gấp $3$ lần, ngược hướng với $\vec a$.
+? $M$ là trung điểm của $AB$ khi và chỉ khi $\overrightarrow{MA}+\overrightarrow{MB}=\;?$
+= $\vec 0$.
+? $G$ là trọng tâm tam giác $ABC$ thì $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\;?$
+= $\vec 0$.
+:::
 
 :::quiz
 ::mc NB

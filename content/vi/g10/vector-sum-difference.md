@@ -11,6 +11,12 @@ minutes: 25
 - Dùng hệ thức trung điểm, trọng tâm và cộng các lực, vận tốc.
 :::
 
+:::guess
+Bạn đi bộ $3$ km về phía đông rồi $4$ km về phía bắc. Lúc đó bạn cách chỗ xuất phát bao xa: $7$ km, $5$ km hay $1$ km?
+::reveal
+Là $5$ km. Bạn đã đi $7$ km, nhưng khoảng cách tới chỗ xuất phát là cạnh huyền của tam giác vuông có hai cạnh $3$ và $4$: $\sqrt{3^2+4^2}=5$. Cộng hai lần di chuyển chính là cộng hai vectơ, theo quy tắc ba điểm trong bài này.
+:::
+
 Từ nhà, bạn đi $300$ m về phía đông đến cổng trường, rồi đi tiếp $400$ m về phía bắc đến thư viện. Bạn đã đi tổng cộng $700$ m. Vậy thư viện cách nhà bạn bao xa, và theo hướng nào?
 
 Nhiều bạn sẽ trả lời ngay "$700$ m". Nhưng nếu có một con đường chéo đi thẳng từ nhà đến thư viện, chắc chắn nó ngắn hơn. Vì hai chặng đi theo hai hướng khác nhau, ta không thể cộng độ dài một cách đơn giản. Bài này dạy cách "cộng" những đại lượng có hướng như thế, gọi là cộng vectơ.
@@ -522,6 +528,15 @@ Vậy với sáu điểm $A, B, C, D, E, F$ bất kì, $\overrightarrow{AD}+\ove
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Theo quy tắc ba điểm, $\overrightarrow{AB}+\overrightarrow{BC}=\;?$
+= $\overrightarrow{AC}$.
+? Cho hình bình hành $ABCD$. $\overrightarrow{AB}+\overrightarrow{AD}=\;?$
+= $\overrightarrow{AC}$ (quy tắc hình bình hành).
+? $\overrightarrow{OB}-\overrightarrow{OA}=\;?$
+= $\overrightarrow{AB}$.
+:::
 
 :::quiz
 ::mc TH

@@ -558,9 +558,10 @@ function shell(o) {
   const gradesMenu = '<details class="nav-more' + (here === 'grades' ? ' here' : '') + '"><summary>' + esc(T.allGrades) + '</summary><div class="nav-pop nav-grades">' + gradeCols +
     '<a class="nav-all" href="' + relDir(d, homeDir(lang)) + '#grades">' + esc(T.navGradesAll) + ' →</a></div></details>';
   // Practice is for students only; things to download, print or make sit under Resources (14/12/2026).
-  const practiceItems = [item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
-    item(journeyDir(lang), T.jrNav, D.journey), item(arenaDir(lang), T.arNav, D.arena), API_URL ? item(groupsDir(lang), T.grNav, D.groups) : '',
-    API_URL ? item(studentResultsDir(lang), T.studentResults, T.studentResultsDesc) : ''].filter(Boolean);
+  // G2 (Đợt 1, 16/12/2026): five items, the journey first since it says what to do today; "Kết quả của em" moved to the footer
+  // (students reach it from their teacher's link) and stays in the drawer.
+  const practiceItems = [item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
+    item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), item(arenaDir(lang), T.arNav, D.arena), API_URL ? item(groupsDir(lang), T.grNav, D.groups) : ''].filter(Boolean);
   const examBank = pastPaperTrack ? examTarget(lang, pastPaperTrack) : null;
   const resourceItems = [item(handbooksDir(lang), HB_TEXT[lang].nav, HB_TEXT[lang].navDesc), item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
     item(questionBankDir(lang), questionBankText[lang].title, D.bank), item(formulasDir(lang), T.fcTitle, D.formulas),
@@ -568,7 +569,8 @@ function shell(o) {
   const group = (key, label, items, right) => '<details class="nav-more' + (here === key ? ' here' : '') + '"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
   const teach = teachParts(lang);
   const packItem = { dir: teachersDir(lang), name: T.review.packIndexH, desc: T.review.packNote, hash: lang === 'vi' ? '#goi-in' : '#print-packs' };
-  const teachItems = teach.concat([packItem]);
+  // G2: the Teachers menu keeps the four parts used most and one link to every tool on the Teachers page (it was eight items).
+  const teachItems = teach.filter((x) => ['home', 'test', 'classes', 'bank'].includes(x.k)).concat([{ dir: teachersDir(lang), name: T.teachAll, desc: T.teachAllDesc, hash: '#teach-all' }]);
   const topLinks = gradesMenu + NLh('exams', examsDir(lang), T.examsNav) + group('practice', T.navPractice, practiceItems) + group('resources', T.navResources, resourceItems) +
     (TOOLS ? NLh('tools', toolsDir(lang), T.tlTop) : '') + NLh('parents', parentsDir(lang), T.parents) + group('teach', T.teachMenuH, teachItems.map((x) => item(x.dir, x.name, x.desc, x.hash)), true);   // "About" stays in the footer
   const sideHead = (text) => '<p class="side-h">' + esc(text) + '</p>';
@@ -584,7 +586,7 @@ function shell(o) {
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
     fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
-    fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
+    fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
@@ -878,15 +880,36 @@ function homePage(lang) {
     }).join('') + '</ul></section>\n';
   const audienceLink = (dir, [title, task]) => '<a href="' + relDir(d, dir) + '"><strong>' + esc(title) +
     '</strong><span class="sr"> ' + esc(task) + '</span><b aria-hidden="true">→</b></a>';
+  // Đợt 1 (16/12/2026): one question first, "Bạn là…", then "Em học lớp mấy?"; the answer stays on the device and next time the
+  // card offers "Học tiếp" (assets/home-me.js). Without JavaScript the three plain links stay.
+  const M = T.me;
+  const meGrades = grades.map((g) => '<a class="hm-g' + (isFull(g) ? '' : ' soon') + '" data-g="g' + g.n + '" data-name="' + esc(gName(lang, g)) + '" href="' + relDir(d, gradeDir(lang, g)) + '">' + g.n + '<span class="sr"> ' + esc(gName(lang, g)) + '</span></a>').join('');
+  const meTeach = [[teachersDir(lang), teachParts(lang)[0].name, ''], [teachersDir(lang), T.teachParts.test[0], '#tq-app'], API_URL ? [classroomDir(lang), T.teachParts.classes[0], ''] : null,
+    [questionBankDir(lang), questionBankText[lang].title, ''], [teachersDir(lang), T.review.packIndexH, lang === 'vi' ? '#goi-in' : '#print-packs']].filter(Boolean);
+  const meCard = '<div id="home-me" class="home-me" hidden data-journey="' + relDir(d, journeyDir(lang)) + '" data-today="' + esc(M.today) + '" data-go="' + esc(M.go) + '" data-go-start="' + esc(M.goStart) + '" data-soon="' + esc(M.soon) + '">' +
+    '<div data-step="role"><p class="hm-q">' + esc(M.hi) + '</p><div class="hm-roles">' + M.roles.map(([k, ic, name]) => '<button type="button" class="hm-role" data-role="' + k + '"><span aria-hidden="true">' + ic + '</span> ' + esc(name) + '</button>').join('') + '</div></div>' +
+    '<div data-step="grade" hidden><p class="hm-q" data-q-student="' + esc(M.qStudent) + '" data-q-parent="' + esc(M.qParent) + '">' + esc(M.qStudent) + '</p><div class="hm-grades">' + meGrades + '</div>' +
+    '<p class="hm-small"><button type="button" class="hm-link" data-act="role">← ' + esc(M.changeRole) + '</button></p></div>' +
+    '<div data-step="student" hidden><p class="hm-hi"><button type="button" class="hm-who" data-who-open hidden aria-label="' + esc(M.who) + '"><span class="hm-av" aria-hidden="true"></span> <b class="hm-name"></b> <span class="hm-sw" aria-hidden="true">⇄</span></button> <span class="hm-gname"></span></p>' +
+    '<p class="hm-last" hidden><small>' + esc(M.last) + '</small> <span class="hm-last-t"></span></p>' +
+    '<p class="hm-acts"><a class="btn hm-go" href="#grades">' + esc(M.go) + '</a> <a class="btn btn-outline hm-today" href="#grades">📅 ' + esc(M.today) + '</a></p>' +
+    '<p class="hm-small"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
+    '<div data-step="parent" hidden><p class="hm-hi"><span class="hm-gname"></span></p><p class="hm-acts"><a class="btn hm-pgo" href="#grades">' + esc(M.parentGo) + '</a> <a class="btn btn-outline" href="' + relDir(d, parentsDir(lang)) + '">' + esc(M.parentCorner) + '</a></p>' +
+    '<p class="hm-small"><a href="' + relDir(d, journeyDir(lang)) + '">' + esc(M.parentJourney) + ' →</a></p>' +
+    '<p class="hm-small"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
+    '<div data-step="teacher" hidden><p class="hm-q">' + esc(M.teacherIntro) + '</p><p class="hm-teach">' + meTeach.map(([dir, name, hash]) => '<a href="' + relDir(d, dir) + hash + '">' + esc(name) + '</a>').join('') + '</p>' +
+    '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div></div>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
     '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '<span class="home-wordmark">Lemonmath</span></span>' +
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
-    audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav></div>' +
+    audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav>' + meCard + '</div>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') +
+    '<button type="button" class="hm-all" hidden>' + esc(M.allGrades) + '</button>' +
     '<p class="home-progress">' + esc(T.gradeProgress) + '</p></section></div>\n' +
-    quickLinks + strengths + examSection + toolsHome(lang, d) +
+    // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
+    quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
     // "Học cùng nhau" and "Bốn bước tự học" left the home page (14/12/2026, owner: "có"): the arena and groups stay in the Practice menu,
     // parents and teachers have their own links at the top of the page.
@@ -894,7 +917,7 @@ function homePage(lang) {
     '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
     '<details class="featured home-more"><summary id="g10-h">' + esc(T.featuredG10) + '</summary><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></details>';
   put(lang, d, alt, shell({
-    lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true,
+    lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true, scripts: ['assets/home-me.js'],
     jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(homeDir('en')), inLanguage: LANGS },
       { '@context': 'https://schema.org', '@type': 'EducationalOrganization', name: site.name, url: site.url + '/', logo: site.url + '/assets/icons/icon-512.png',
         email: (site.contact || {}).email, sameAs: Object.entries((site.contact || {}).social || {}).filter(([k]) => ['facebook', 'x'].includes(k)).map(([, v]) => v) }]
@@ -930,6 +953,16 @@ function gradeTools(lang, d, g) {
   return links ? '<nav class="grade-tools" aria-label="' + esc(T.quickLinks) + '">' + links + '</nav>' : '';
 }
 
+/* "Hôm nay học gì?" (Đợt 1, 16/12/2026): an empty box that assets/today.js fills from this browser's journal (grades with lessons only). */
+function todayBox(lang, d, g, full) {
+  if (!full || g.exam) return '';
+  const X = UI[lang].today, practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
+  const t = { h: X.h, review: X.review, next: X.next, start: X.start, practise: X.practise, all: X.all, who: X.who, whyReview: X.whyReview('{x}'), whyFresh: X.whyFresh('{x}'), whyFresh1: X.whyFresh1,
+    whyStart: X.whyStart, whyPractise: X.whyPractise('{x}'), allDone: X.allDone, empty: X.empty };
+  return '<section id="hom-nay" class="today-card" hidden aria-labelledby="hom-nay-h" data-journey="' + relDir(d, journeyDir(lang)) + '"' +
+    (practice ? ' data-practice="' + relDir(d, toolDir(lang, practice)) + '?grade=g' + g.n + '&amp;level="' : '') + " data-t='" + JSON.stringify(t).replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;') + "'></section>\n";
+}
+
 function gradePage(lang, g) {
   if (g === pastPaperTrack && pastPaperCount) return pastPapersPage(lang, g);
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
@@ -949,7 +982,7 @@ function gradePage(lang, g) {
     '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(gName(lang, g)) + '</h1>' +
     '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: full ? 'happy' : 'wow' }) + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
-    (starter ? starter.html : '') +
+    (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
     // print and share sit under the chapter list (14/12/2026, owner: "Có, đổi luôn"), so the chapters are the first thing a learner sees
     pageActions(lang, d, actions ? { printLabel: T.printChapters } : null) +
@@ -961,7 +994,7 @@ function gradePage(lang, g) {
   const desc = starter ? starter.description : g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: desc, body, level: g.level, noindex: !full,
-    styles: skills ? [checks.style] : [],
+    styles: skills ? [checks.style] : [], scripts: full && !g.exam ? ['assets/today.js'] : [],
     side: full ? { grade: g } : null,
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(d) }])].concat(full ? [{
       '@context': 'https://schema.org', '@type': 'Course', name: gTitle, description: desc, url: abs(d), inLanguage: LANG[lang].htmlLang,
@@ -1675,7 +1708,7 @@ function teacherTasks(lang, d, packs) {
     const style = key === 'test' ? ' tp-main' : key === 'classes' ? ' tp-class' : '';
     return '<a class="tp-card' + style + '" href="' + href + '">' + esc(vi ? label : english) + '</a>';
   });
-  return '<nav class="teach-parts" aria-labelledby="tp-h"><h2 id="tp-h">' + (vi ? 'Thầy cô muốn làm gì?' : 'What would you like to do?') +
+  return '<nav class="teach-parts" id="teach-all" tabindex="-1" aria-labelledby="tp-h"><h2 id="tp-h">' + (vi ? 'Thầy cô muốn làm gì?' : 'What would you like to do?') +
     '</h2><div class="tp-grid">' + links.join('') + '</div></nav>';
 }
 

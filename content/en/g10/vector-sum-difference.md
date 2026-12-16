@@ -11,6 +11,12 @@ minutes: 25
 - Use the midpoint and centroid identities, and add forces or velocities.
 :::
 
+:::guess
+You walk $3$ km east and then $4$ km north. How far are you from where you started: $7$ km, $5$ km or $1$ km?
+::reveal
+It is $5$ km. You walked $7$ km, but the distance back to the start is the hypotenuse of a right triangle with legs $3$ and $4$: $\sqrt{3^2+4^2}=5$. Putting two moves together is adding two vectors, with the triangle rule in this lesson.
+:::
+
 From home you walk $300$ m east to the school gate, and then $400$ m north to the library. You have walked $700$ m in total. So how far is the library from your home, and in which direction?
 
 Many people would answer "$700$ m" straight away. But if there were a path cutting straight across from home to the library, it would surely be shorter. Because the two legs go in different directions, we cannot simply add the lengths. This lesson shows how to "add" quantities with a direction like these; it is called adding vectors.
@@ -524,6 +530,15 @@ So for any six points $A, B, C, D, E, F$, $\overrightarrow{AD}+\overrightarrow{B
 :::
 
 ## Mini test
+
+:::warmup
+? By the triangle rule, $\overrightarrow{AB}+\overrightarrow{BC}=\;?$
+= $\overrightarrow{AC}$.
+? In parallelogram $ABCD$, $\overrightarrow{AB}+\overrightarrow{AD}=\;?$
+= $\overrightarrow{AC}$ (the parallelogram rule).
+? $\overrightarrow{OB}-\overrightarrow{OA}=\;?$
+= $\overrightarrow{AB}$.
+:::
 
 :::quiz
 ::mc TH

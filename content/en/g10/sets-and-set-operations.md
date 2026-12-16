@@ -11,6 +11,12 @@ minutes: 22
 - Count elements with $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 :::
 
+:::guess
+A class has $40$ students: $25$ like football, $20$ like badminton and $3$ like neither. Guess how many like both: $5$, $8$ or $12$?
+::reveal
+It is $8$. The students who like at least one sport number $40-3=37$, while $25+20=45$ counts the ones who like both twice. So $45-37=8$ like both. Draw two overlapping circles and you will see why: that overlap is the intersection of two sets.
+:::
+
 Class 10A has $38$ students. $21$ of them are in the basketball club, $17$ are in the chess club and $5$ are in no club at all. Adding $21+17=38$ gives exactly the class size, yet $5$ students are left out. So how many students are in both clubs?
 
 The trouble lies with the students who play both: when we add $21+17$, each of them is counted twice. To sort this out neatly we need the language of **sets**: put the basketball players in one set, the chess players in another, and look at how the two sets overlap. You will use this language for the rest of secondary school, from solution sets of inequalities to probability, so it is well worth learning carefully now.
@@ -508,6 +514,15 @@ So there are $8$ sets $X$ satisfying the condition.
 :::
 
 ## Mini test
+
+:::warmup
+? Let $A=\{1, 2, 3\}$ and $B=\{2, 3, 4\}$. Find $A\cap B$.
+= $A\cap B=\{2, 3\}$: the elements in both sets.
+? For the same sets, find $A\cup B$.
+= $A\cup B=\{1, 2, 3, 4\}$: the elements in at least one set.
+? For the same sets, find $A\setminus B$.
+= $A\setminus B=\{1\}$: in $A$ but not in $B$.
+:::
 
 :::quiz
 ::mc TH

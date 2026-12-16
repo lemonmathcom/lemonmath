@@ -11,6 +11,12 @@ minutes: 28
 - Work with real situations: boxes of balls, committees, dice, quality control, lotteries and decks of cards.
 :::
 
+:::guess
+A class has $23$ students. What is the chance that at least two share a birthday (same day and month): under $10\%$, about $50\%$, or over $90\%$?
+::reveal
+About $50\%$, in fact about $50.7\%$, far higher than most people guess. The reason: $23$ students make $253$ pairs, and one matching pair is enough. Working through the complement, "nobody shares", is a technique you will practise in this lesson.
+:::
+
 The school maths club has $6$ boys and $4$ girls. The teacher picks $3$ members at random for a competition. How likely is it that all three are girls? How likely is it that at least one is a girl?
 
 There are $120$ ways to choose $3$ members. Writing them all out would take ages, and it is easy to miss one. Luckily we do not need the list: we only need to **count** correctly, using combinations, and then divide as the classical definition of probability says. This lesson is practice in counting like that until it feels steady.
@@ -443,6 +449,15 @@ So the probability that An and Binh sit next to each other is $\dfrac25$.
 :::
 
 ## Mini test
+
+:::warmup
+? Toss two coins. What is the probability of two heads?
+= $\dfrac14$: there are $4$ equally likely outcomes and only $1$ is HH.
+? A box holds $3$ red and $2$ blue balls. You take one at random. What is the probability it is blue?
+= $\dfrac25$.
+? Between which values does a probability always lie?
+= Between $0$ and $1$, inclusive: $[0, 1]$.
+:::
 
 :::quiz
 ::mc TH

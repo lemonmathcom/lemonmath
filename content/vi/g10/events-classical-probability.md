@@ -11,6 +11,12 @@ minutes: 22
 - Dùng các tính chất $0\le P(A)\le 1$ và $P(\overline{A})=1-P(A)$.
 :::
 
+:::guess
+Gieo hai con xúc xắc. Tổng bằng $7$ hay tổng bằng $12$ dễ xảy ra hơn, và hơn bao nhiêu lần?
+::reveal
+Tổng $7$ dễ hơn gấp $6$ lần. Có $36$ kết quả đồng khả năng; tổng $7$ có $6$ kết quả ($1+6, 2+5, \dots, 6+1$) còn tổng $12$ chỉ có $1$ kết quả ($6+6$). Đếm kết quả thuận lợi trên tổng số kết quả là định nghĩa cổ điển của xác suất trong bài này.
+:::
+
 Lớp 10A có $40$ học sinh, gồm $22$ bạn nữ và $18$ bạn nam. Cô giáo bốc thăm ngẫu nhiên $2$ bạn đi dự lễ kỉ niệm của trường. Khả năng cả hai bạn được chọn đều là nữ là bao nhiêu? Và khả năng có ít nhất một bạn nam là bao nhiêu?
 
 Không ai biết trước tờ thăm nào sẽ được bốc. Vậy mà ta vẫn có thể nói khá chắc rằng chuyện này "dễ xảy ra" hơn chuyện kia. Toán học làm cho cảm giác ấy trở nên chính xác: nó đo **khả năng** xảy ra bằng một con số từ $0$ đến $1$. Muốn có con số đó, việc đầu tiên bao giờ cũng là liệt kê (hoặc đếm) cho cẩn thận **những điều có thể xảy ra**.
@@ -455,6 +461,15 @@ Vậy xác suất để An và Bình đứng cạnh nhau là $\dfrac25$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Gieo một con xúc xắc. Không gian mẫu có bao nhiêu phần tử?
+= $6$ phần tử: $\{1;2;3;4;5;6\}$.
+? Xác suất gieo được mặt chẵn là bao nhiêu?
+= $\dfrac36=\dfrac12$.
+? $P(A)=0{,}3$. Xác suất của biến cố đối $\overline A$ là bao nhiêu?
+= $1-0{,}3=0{,}7$.
+:::
 
 :::quiz
 ::mc TH

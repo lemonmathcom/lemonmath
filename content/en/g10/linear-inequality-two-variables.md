@@ -11,6 +11,12 @@ minutes: 25
 - Turn a real-life limit (a budget, a ticket price) into an inequality and read answers from the region.
 :::
 
+:::guess
+You have $100$ thousand đồng for notebooks at $10$ thousand đồng each and pens at $5$ thousand đồng each (you need not spend it all). How many different ways can you shop: about $20$, about $50$, or more than $100$?
+::reveal
+More than $100$: there are $121$ ways (buying nothing counts). Buying $x$ notebooks and $y$ pens needs $10x+5y\le 100$. With $x=0$ there are $21$ choices of $y$, with $x=1$ there are $19$, …, with $x=10$ just $1$; together that makes $121$. Each way is a point in the solution region of a linear inequality in two variables, which you will draw in this lesson.
+:::
+
 Your class has $300$ thousand dong to buy cinema tickets for a school outing. An adult ticket costs $60$ thousand dong and a student ticket costs $30$ thousand dong. Is there enough money for $3$ adult and $4$ student tickets? What about $4$ adult and $3$ student tickets?
 
 You can answer both questions by multiplying and adding. But what if your teacher asks, "Which ways of buying can we afford?" Notice that each way of buying is a **pair** of numbers: the number of adult tickets and the number of student tickets. Rather than testing pairs one by one for ever, we will find a way to see all the "affordable" pairs at once, and it turns out to be a region of the coordinate plane.
@@ -505,6 +511,15 @@ The negation of "For every $x$, $A(x)$" is "There exists $x$ such that $A(x)$ is
 :::
 
 ## Mini test
+
+:::warmup
+? Is $(1, 1)$ in the solution region of $2x+y<4$?
+= Yes, since $2\cdot 1+1=3<4$.
+? Is $(2, 1)$ in the solution region of $2x+y<4$?
+= No, since $2\cdot 2+1=5$, which is not less than $4$.
+? When you shade $2x+y<4$, is the line $2x+y=4$ drawn solid or dashed?
+= Dashed, because $<$ leaves out the points on the line.
+:::
 
 :::quiz
 ::mc NB

@@ -11,6 +11,12 @@ minutes: 22
 - Use the properties $0\le P(A)\le 1$ and $P(\overline{A})=1-P(A)$.
 :::
 
+:::guess
+Roll two dice. Is a total of $7$ or a total of $12$ more likely, and by how much?
+::reveal
+A total of $7$ is $6$ times as likely. There are $36$ equally likely outcomes; a total of $7$ comes from $6$ of them ($1+6, 2+5, \dots, 6+1$), a total of $12$ from just $1$ ($6+6$). Counting favourable outcomes over all outcomes is the classical definition of probability in this lesson.
+:::
+
 Class 10A has $40$ students: $22$ girls and $18$ boys. The teacher draws $2$ students at random to attend the school's anniversary ceremony. How likely is it that both chosen students are girls? And how likely is it that at least one is a boy?
 
 Nobody knows in advance which names will be drawn. Even so, we can say with some confidence that one thing is "more likely" than another. Mathematics makes that feeling precise: it measures the **likelihood** with a number between $0$ and $1$. To get that number, the first job is always to list (or count) carefully **what can happen**.
@@ -455,6 +461,15 @@ So the probability that An and Binh stand next to each other is $\dfrac25$.
 :::
 
 ## Mini test
+
+:::warmup
+? Roll one die. How many outcomes are in the sample space?
+= $6$: $\{1, 2, 3, 4, 5, 6\}$.
+? What is the probability of an even number?
+= $\dfrac36=\dfrac12$.
+? $P(A)=0.3$. What is the probability of the complement $\overline A$?
+= $1-0.3=0.7$.
+:::
 
 :::quiz
 ::mc TH

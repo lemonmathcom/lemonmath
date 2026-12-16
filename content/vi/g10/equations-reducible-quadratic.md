@@ -11,6 +11,12 @@ minutes: 25
 - Lập và giải bài toán thực tế dẫn đến phương trình chứa căn.
 :::
 
+:::guess
+Giải $\sqrt{x+2}=x$, bạn bình phương hai vế được $x^2-x-2=0$, có hai nghiệm $x=2$ và $x=-1$. Cả hai đều là nghiệm của phương trình ban đầu chứ?
+::reveal
+Chỉ $x=2$. Thử $x=-1$: vế trái $\sqrt{1}=1$ còn vế phải là $-1$, không bằng nhau. Bình phương hai vế có thể "đẻ" thêm nghiệm lạ, nên bài này luôn kèm một bước thử lại hoặc đặt điều kiện.
+:::
+
 Một chiếc thang dài $10$ m dựa vào tường. Gọi $d$ là khoảng cách từ chân thang đến tường. Theo định lí Pythagore, đầu thang ở độ cao $\sqrt{100-d^2}$ mét. Người thợ muốn đầu thang cao hơn $d$ đúng $2$ m. Chân thang phải đặt cách tường bao xa?
 
 Viết thành phương trình, ta cần giải $\sqrt{100-d^2}=d+2$. Ẩn nằm dưới dấu căn, và đó là chỗ khó. Ý tự nhiên nhất là **bình phương** hai vế cho mất căn, rồi giải phương trình bậc hai quen thuộc. Ý ấy đúng hướng, nhưng có một cái bẫy nhỏ nằm ngay trong phép bình phương. Bài này giúp bạn nhìn ra cái bẫy đó và biết cách tránh.
@@ -453,6 +459,15 @@ Vậy phương trình có tập nghiệm $S=\{4\}$.
 :::
 
 ## Kiểm tra mini
+
+:::warmup
+? Điều kiện để $\sqrt{x-1}$ có nghĩa là gì?
+= $x-1\ge0$, tức $x\ge1$.
+? Phương trình $\sqrt{f(x)}=g(x)$ cần thêm điều kiện gì cho vế phải?
+= $g(x)\ge0$, vì căn bậc hai không âm.
+? Giải $\sqrt{x+3}=2$.
+= Bình phương: $x+3=4$, nên $x=1$; thử lại thấy đúng.
+:::
 
 :::quiz
 ::mc TH

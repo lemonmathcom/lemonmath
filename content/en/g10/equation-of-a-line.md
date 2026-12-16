@@ -11,6 +11,12 @@ minutes: 28
 - Use the intercepts with the axes to draw a line.
 :::
 
+:::guess
+Take $A(1, 2)$ and $B(3, 6)$. Is $C(10, 20)$ on the line $AB$?
+::reveal
+Yes. From $A$ to $B$ the first coordinate goes up by $2$ and the second by $4$, so the second is always twice the first: the line is $y=2x$, and $20=2\cdot 10$. This lesson shows you how to write the equation of any line and answer such questions in one line.
+:::
+
 A robot vacuum cleaner starts at the point $M(1, 2)$ on a floor (units: metres). Every second it moves by the vector $\vec{u}=(2, 3)$, that is $2$ m to the right and $3$ m up. Does the robot pass through the point $N(9, 14)$, and if so, after how many seconds?
 
 You could plot the robot's positions one by one and see whether it reaches $N$. But think about it: once you know where the robot starts and which way it moves each second, you can already tell which spots on the floor it will pass through. A **point** and a **direction** are enough to fix a whole line. Our job in this lesson is to turn that into equations, so we can answer questions like this without drawing at all.
@@ -506,6 +512,15 @@ So the triangle $ABC$ is right-angled at $A$; the altitude $AH$ has equation $3x
 :::
 
 ## Mini test
+
+:::warmup
+? Give a normal vector of the line $2x-y+3=0$.
+= $\vec n=(2, -1)$, from the coefficients of $x$ and $y$.
+? Is $(0, 3)$ on the line $2x-y+3=0$?
+= Yes, since $2\cdot 0-3+3=0$.
+? A line has direction vector $(1, 2)$. What is its gradient?
+= $k=\dfrac21=2$.
+:::
 
 :::quiz
 ::mc NB
