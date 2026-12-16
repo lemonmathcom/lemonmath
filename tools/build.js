@@ -119,8 +119,8 @@ if (!/^https:\/\/[^\s/]+$/.test(site.url)) fail('data/curriculum.json: "url" ph�
 
 const LANGS = ['en', 'vi'];
 const LANG = {
-  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', paper: 'learn-on-paper', parents: 'parents', news: 'new-materials', week: 'this-week', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
-  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', paper: 'hoc-tren-giay', parents: 'phu-huynh', news: 'nhan-tai-lieu', week: 'bai-cua-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
+  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', paper: 'learn-on-paper', parents: 'parents', news: 'new-materials', week: 'this-week', puzzle: 'weekly-puzzle', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
+  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', paper: 'hoc-tren-giay', parents: 'phu-huynh', news: 'nhan-tai-lieu', week: 'bai-cua-tuan', puzzle: 'cau-do-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
 };
 const LEVEL = (n) => (n <= 5 ? 'primary' : n <= 9 ? 'middle' : 'high');
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -161,6 +161,9 @@ tracks.forEach((g) => {
 const homeDir = (lang) => LANG[lang].prefix;
 const examsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].exams);
 const examBankDir = (lang) => px.join(examsDir(lang), lang === 'vi' ? 'ngan-hang' : 'question-bank');
+const PUZZLE_NAV = { en: '🧩 Weekly puzzle', vi: '🧩 Câu đố tuần' };
+const TABBAR = { en: { label: 'Quick links', learn: 'Lessons', practice: 'Practice', tools: 'Tools', journey: 'Journey' },
+  vi: { label: 'Lối tắt', learn: 'Bài học', practice: 'Luyện tập', tools: 'Tiện ích', journey: 'Hành trình' } };
 const gradeDir = (lang, g) => (g.exam ? px.join(examsDir(lang), g.id) : px.join(LANG[lang].prefix, LANG[lang].gradeSlug(g.n)));
 const chapterDir = (lang, ch) => px.join(gradeDir(lang, ch.grade), ch.id);
 const lessonDir = (lang, ls) => px.join(chapterDir(lang, ls.chapter), ls.id);
@@ -173,6 +176,7 @@ const paperDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].paper);
 const parentsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].parents);
 const newsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].news);
 const weekDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].week);
+const puzzleDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].puzzle);   // N4 (Đợt 2): Câu đố tuần
 const teachersDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].teachers);
 const offlineDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].offline);
 const levelDir = (lang, lvl) => px.join(LANG[lang].prefix, LANG[lang].levels[lvl]);
@@ -586,7 +590,7 @@ function shell(o) {
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
     fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
-    fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
+    fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
@@ -595,7 +599,16 @@ function shell(o) {
     ? '<aside id="sidebar" class="sidebar" aria-label="' + esc(T.lessonsLabel) + '">\n' + drawerTop + '<p class="side-title">' + esc(gName(lang, o.side.grade)) + '</p>\n<nav id="nav" aria-label="' + esc(T.chaptersAndLessons) + '">\n' + navHtml(lang, d, o.side.grade, o.side.lesson, o.side.chapter) + '\n</nav>\n</aside>\n'
     : '<aside id="sidebar" class="sidebar nav-only" aria-label="' + esc(T.mainNav) + '">\n' + drawerTop + '</aside>\n') + '<div id="scrim" class="scrim" hidden></div>\n';
 
-  const bodyCls = ['lvl-' + (o.level || 'home'), o.side ? 'has-side' : ''].filter(Boolean).join(' ');
+  // G10 (Đợt 2, 16/12/2026): on phones a bar of four big buttons at the bottom, in reach of a thumb.
+  // "Bài học" opens this grade (or, via site.js, the grade the learner chose on the home page).
+  const TB = TABBAR[lang], tbHere = (dir) => (d === dir ? ' aria-current="page"' : '');
+  const tbLearn = o.side && o.side.grade && !o.side.grade.exam ? relDir(d, gradeDir(lang, o.side.grade)) : relDir(d, homeDir(lang)) + '#grades';
+  const tabbar = '<nav class="tabbar" aria-label="' + esc(TB.label) + '">' +
+    '<a href="' + tbLearn + '"' + (o.side ? '' : ' data-gtpl="' + esc(relDir(d, px.join(LANG[lang].prefix, LANG[lang].gradeSlug('NN')))) + '"') + '><span aria-hidden="true">📚</span>' + esc(TB.learn) + '</a>' +
+    (practiceTool ? '<a href="' + relDir(d, toolDir(lang, practiceTool)) + '"' + tbHere(toolDir(lang, practiceTool)) + '><span aria-hidden="true">✏️</span>' + esc(TB.practice) + '</a>' : '') +
+    (TOOLS ? '<a href="' + relDir(d, toolsDir(lang)) + '"' + tbHere(toolsDir(lang)) + '><span aria-hidden="true">🧰</span>' + esc(TB.tools) + '</a>' : '') +
+    '<a href="' + relDir(d, journeyDir(lang)) + '"' + tbHere(journeyDir(lang)) + '><span aria-hidden="true">📈</span>' + esc(TB.journey) + '</a></nav>\n';
+  const bodyCls = ['lvl-' + (o.level || 'home'), o.side ? 'has-side' : '', 'has-tabbar'].filter(Boolean).join(' ');
   return '<!doctype html>\n<html lang="' + L.htmlLang + '" data-root="' + esc(rel0(d, L.prefix)) + '">\n<head>\n' + head + '\n</head>\n<body class="' + bodyCls + '"' + (o.documentCredit ? ' data-doc-credit="' + esc(o.documentCredit) + '"' : '') +
     (footerUrl ? ' data-doc-url="' + esc(footerUrl) + '"' : '') + '>\n' +
     '<a class="skip" href="#main">' + esc(T.skip) + '</a>\n' +
@@ -615,6 +628,7 @@ function shell(o) {
     spreadHtml(lang, canonical, o.title) +
     '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + mascot({ cls: 'foot-mark' }) + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
     '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></div>\n</footer>\n' +
+    tabbar +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
 
@@ -941,6 +955,7 @@ function pastPapersPage(lang, g) {
     }), maxDay(['data/library.json', 'data/library-web-papers.json'].map((file) => isoDay(gitDate(file)))));
 }
 
+const MIX_LABEL = { en: '🔀 Mixed review: 10 questions', vi: '🔀 Ôn trộn 10 câu' };
 function gradeTools(lang, d, g) {
   if (!TOOLS || g.exam) return '';
   const T = UI[lang];
@@ -948,7 +963,8 @@ function gradeTools(lang, d, g) {
     const tool = TOOLS.live.find(t => t.id === id);
     return tool ? '<a class="btn' + cls + '" href="' + relDir(d, toolDir(lang, tool)) + '?grade=g' + g.n + query + '">' + esc(label) + '</a>' : '';
   }
-  const links = link('math-practice', T.gradePractice(g.n), '', '&amp;level=') +
+  // T2 (Đợt 2, 16/12/2026): "Ôn trộn 10 câu" mixes the chapters this learner has studied (assets/tools/math-practice-bank.js)
+  const links = link('math-practice', T.gradePractice(g.n), '', '&amp;level=') + link('math-practice', MIX_LABEL[lang], ' btn-outline', '&amp;mix=1') +
     link('worksheet-generator', T.gradeWorksheet(g.n), ' btn-outline', '');
   return links ? '<nav class="grade-tools" aria-label="' + esc(T.quickLinks) + '">' + links + '</nav>' : '';
 }
@@ -1066,8 +1082,8 @@ function reviewParts(body) {
   if (wi >= 0) for (let i = wi + 1; i < lines.length && !/^:::\s*$/.test(lines[i]); i++) mistakes.push(lines[i]);
   // mini test questions: chunks of the first :::quiz box after "## Kiểm tra mini" / "## Mini test"
   const questions = [];
-  const qh = lines.findIndex((l) => /^## (Kiểm tra mini|Mini test)\s*$/.test(l));
-  const qi = qh >= 0 ? lines.findIndex((l, i) => i > qh && /^:::quiz\s*$/.test(l)) : -1;
+  const qh = lines.findIndex((l) => /^## (Kiểm tra mini|Mini test|Em tự kiểm tra|Check yourself)\s*$/.test(l));   // the last two: primary lessons (Đợt 2)
+  const qi = qh >= 0 ? lines.findIndex((l, i) => i > qh && /^:::quiz(?:[ \t]+kids)?\s*$/.test(l)) : -1;
   if (qi >= 0) {
     let cur = null;
     for (let i = qi + 1; i < lines.length && !/^:::\s*$/.test(lines[i]); i++) {
@@ -1148,16 +1164,17 @@ function lessonPage(lang, ls) {
   const prev = inGrade[idx - 1], next = inGrade[idx + 1];
   const link = (to) => relDir(d, to);
 
-  const toc = r.headings.length >= 3
+  const young = meta.young === 'true'; // N1 (Đợt 2): primary lesson, one idea per screen (assets/learn.js), no long table of contents or extra tests
+  const toc = !young && r.headings.length >= 3
     ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((h) => '<li><a href="#' + h.id + '">' + h.html + '</a></li>').join('') + '</ol></nav>'
     : '';
   const isPaper = meta.type === 'paper';
   const paperText = isPaper || meta.type === 'test' || meta.type === 'exam';
-  const miniTests = paperText || meta.type === 'guide' ? null : renderMiniTests(C.body, gFolder(g) + '/' + ls.id, {
+  const miniTests = paperText || young || meta.type === 'guide' ? null : renderMiniTests(C.body, gFolder(g) + '/' + ls.id, {
     marked, katex, lang, warn: (m) => warn(C.rel + ' (mini test): ' + m)
   });
   const lessonHtml = r.html + (miniTests ? miniTests.html : '');
-  const quizCount = (lessonHtml.match(/<section class="box box-quiz" data-quiz\b/g) || []).length;
+  const quizCount = (lessonHtml.match(/<section class="box box-quiz(?: qz-kids)?" data-quiz\b/g) || []).length;
   C.practiceCount = isPaper ? Number(quizCount > 0 || /class="box box-exercise paper-q"[^>]*\bdata-pts=/.test(lessonHtml)) : quizCount;
   const metaLine = esc(isPaper ? (lang === 'vi' ? 'Đề' : 'Paper') : T.lesson) + ' ' + ls.number + (meta.minutes && !isPaper ? ' · ' + meta.minutes + ' ' + T.minRead : '') +
     (C.modified ? ' · ' + esc(T.updated) + ' <time datetime="' + C.modified + '">' + new Date(C.modified + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) + '</time>' : '');
@@ -1167,7 +1184,7 @@ function lessonPage(lang, ls) {
       : '<a class="pager-next" href="' + link(gradeDir(lang, g)) + '"><small>' + esc(T.end) + '</small><span>' + esc(T.backToGrade) + '</span></a>') + '\n</nav>';
   const video = coreSkills.lessonVideo(lang, ls.id);
   const quick = checks.lesson(lang, ls.id, checkHref(lang, d));
-  const body = '<article class="lesson" data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
+  const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
     video +
@@ -1191,7 +1208,7 @@ function lessonPage(lang, ls) {
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
     styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : []),
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -1303,9 +1320,11 @@ function aboutPage(lang, page, dirFn) {
   const T = UI[lang], d = dirFn(lang), alt = dirFn(other(lang));
   const family = dirFn === parentsDir && API_URL;
   const dashboard = family ? '<section id="pa-app" class="pa-panel" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-journey="' + relDir(d, journeyDir(lang)) + '" aria-label="' + (lang === 'vi' ? 'Bảng theo dõi của gia đình' : 'Family learning dashboard') + '"><noscript><p>' + esc(T.noJs) + '</p></noscript></section>' : '';
-  const body = '<article class="lesson about"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + (dirFn === parentsDir ? familyStart(lang, d, dashboard) : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'about').replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family,
-    styles: dirFn === parentsDir ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : [],
+  // N4: the solution of last week's puzzle stays folded until the date in "opens:" (assets/learn.js shows a note before then)
+  const gate = (html) => dirFn === puzzleDir && page.meta.opens ? html.replace(/<details class="box box-solution">/g, '<details class="box box-solution pz-sol" data-from="' + esc(page.meta.opens) + '">') : html;
+  const body = '<article class="lesson about' + (dirFn === puzzleDir ? ' puzzle' : '') + '"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + (dirFn === parentsDir ? familyStart(lang, d, dashboard) : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + gate(resolveLinks(page.rendered.html, d, lang, 'about')).replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family || (dirFn === puzzleDir && page.rendered.math > 0),
+    styles: dirFn === parentsDir ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : dirFn === puzzleDir ? ['assets/learn.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -1804,12 +1823,13 @@ function journeyPage(lang) {
   const body = '<article class="lesson about journey"><h1>' + esc(T.jrTitle) + '</h1>\n<p class="lead">' + esc(T.jrLead) + '</p>\n<p class="jr-more">🏟️ <a href="' + relDir(d, arenaDir(lang)) + '">' + esc(T.arTitle) + '</a>' + (API_URL ? ' · 👥 <a href="' + relDir(d, groupsDir(lang)) + '">' + esc(T.grTitle) + '</a>' : '') + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     (API_URL ? '<section id="jr-family" class="pa-panel" hidden></section>\n' : '') +
     '<section class="jr-sec jr-planner" id="jr-planner" aria-labelledby="jr-plan-title" hidden></section>\n' +
+    '<section id="aha-book" class="jr-sec aha-book" hidden></section>\n' +   // T12 (Đợt 2): the lines the learner wrote at the end of lessons (assets/learn.js)
     '<div id="jr-app" data-api="' + esc(API_URL) + '" data-home="' + relDir(d, homeDir(lang)) + '" data-parents="' + relDir(d, parentsDir(lang)) +
     '" data-mocks="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '#lich-su"' +
     (API_URL ? ' data-classwork="' + relDir(d, homeworkDir(lang)) + '"' : '') + ' hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, math: true, noindex: true,
     styles: API_URL ? ['assets/family.css'] : [],
-    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/journey.js'] : ['assets/journey-planner.js', 'assets/journey.js'] }), null, true);
+    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/journey.js', 'assets/learn.js'] : ['assets/journey-planner.js', 'assets/journey.js', 'assets/learn.js'] }), null, true);
 }
 
 function insightPage(lang) {
@@ -2336,8 +2356,8 @@ async function main() {
   loadLessons();
   console.log(`Loaded ${lessons.length} lessons. Preparing bilingual questions…`);
   const about = {}, privacy = {}, terms = {}, contact = {}, aiGuide = {};
-  const paper = {}, parents = {}, week = {}, teach = {}, offline = {};
-  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
+  const paper = {}, parents = {}, week = {}, puzzle = {}, teach = {}, offline = {};
+  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); puzzle[l] = loadPage(l, 'weekly-puzzle'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
   loadParentArticles();
   loadHandbooks();
   const examsIntro = {};
@@ -2391,6 +2411,7 @@ async function main() {
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) { aboutPage(lang, parents[lang], parentsDir); PARENT_ARTICLES[lang].forEach((a) => parentArticlePage(lang, a)); }
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
+    if (puzzle[lang]) aboutPage(lang, puzzle[lang], puzzleDir);
     if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
     if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);
     if (teach[lang] && LIVE_DB) joinPage(lang);

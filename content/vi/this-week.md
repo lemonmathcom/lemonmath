@@ -25,6 +25,8 @@ Bài: [Ôn tập chương Vectơ](review:vectors).
 
 Xem thêm: [hướng dẫn kèm con 15 phút mỗi ngày](../phu-huynh/).
 
+Cả nhà muốn thử sức cùng nhau? Mời xem [Câu đố tuần](../cau-do-tuan/): ai cũng bắt đầu được, ai thích thì đi xa đến đâu cũng được.
+
 ## Tuần tới · 21–27/12/2026
 
 ### Lớp 3 · Chia bi vào túi

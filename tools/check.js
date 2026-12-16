@@ -57,7 +57,7 @@ function stats(file) {
   const s = {
     lang, file, meta, sections: r.headings.length, math: r.math, words: body.split(/\s+/).length,
     examples: count(/^:::example/gm), figures: count(/^:::(graph|diagram)/gm), exercises: nEx, solutions: nSol,
-    goals: count(/^:::goals/gm), terms: count(/^:::terms/gm), definitions: count(/^:::(definition|theorem)/gm)
+    goals: count(/^:::goals/gm), objects: count(/^:::objects/gm), terms: count(/^:::terms/gm), definitions: count(/^:::(definition|theorem)/gm)
   };
   if (meta.type === 'guide') { // exam overview / study-skills article: prose, no exercises or mini test required
     if (!s.goals) problem(file + ': thiếu hộp :::goals');
@@ -120,6 +120,33 @@ function stats(file) {
     }
     if (nEx < 10) problem(file + ': đề luyện chỉ có ' + nEx + ' câu (cần ≥ 10)');
     if (nSol !== nEx) problem(file + ': số lời giải (' + nSol + ') khác số câu (' + nEx + ')');
+    return s;
+  }
+  if (meta.young === 'true') { // N1 (Đợt 2, 16/12/2026): primary-school lesson, one idea per screen, picture/number check
+    s.young = true;
+    const qk = /^:::quiz[ \t]+kids[ \t]*\n([\s\S]*?)^:::[ \t]*$/m.exec(body);
+    if (!qk) problem(file + ': bài tiểu học (young: true) cần hộp ":::quiz kids" ở cuối bài');
+    else {
+      const it = require('./render.js').parseQuiz(qk[1]);
+      s.quiz = it.length + '';
+      if (it.length < 3 || it.length > 5) problem(file + ': ":::quiz kids" cần 3–5 câu (đang có ' + it.length + ')');
+      it.forEach((i, k) => {
+        if (i.type === 'tf') problem(file + ': ":::quiz kids" câu ' + (k + 1) + ': bài tiểu học không dùng câu đúng/sai 4 ý, hãy dùng ::mc (chọn hình) hoặc ::sa (điền số)');
+        if (i.type === 'mc' && (i.opts.length < 2 || i.opts.length > 4 || !/^[A-D]$/.test(i.key))) problem(file + ': ":::quiz kids" câu ' + (k + 1) + ' cần 2–4 phương án và ::key A–D');
+        if (i.type === 'sa' && (!/^\d+$/.test(i.key) || i.key.length > 4)) problem(file + ': ":::quiz kids" câu ' + (k + 1) + ': ::key phải là số tự nhiên tối đa 4 chữ số');
+        if (!i.expl) problem(file + ': ":::quiz kids" câu ' + (k + 1) + ' thiếu lời giải thích sau ::key');
+      });
+    }
+    if (!s.goals) problem(file + ': thiếu hộp :::goals');
+    if (!count(/^:::game/gm)) problem(file + ': bài tiểu học cần hộp ":::game" (Trò chơi 5 phút với bố mẹ) ở cuối bài');
+    if (!count(/^:::objects/gm)) problem(file + ': bài tiểu học cần ít nhất một hình đồ vật thật (":::objects")');
+    if (s.examples < 2) problem(file + ': chỉ có ' + s.examples + ' ví dụ (cần ≥ 2)');
+    if (nEx < 4) problem(file + ': chỉ có ' + nEx + ' bài tập (cần ≥ 4)');
+    if (nSol !== nEx) problem(file + ': số lời giải (' + nSol + ') khác số bài tập (' + nEx + ')');
+    if (s.sections < 3) problem(file + ': chỉ có ' + s.sections + ' mục ## (cần ≥ 3, mỗi mục một màn)');
+    if (lang === 'vi' && /định lí|định lý/i.test(body)) problem(file + ': bài tiểu học không dùng từ "định lí"');
+    const long = body.replace(/^:::(?:diagram|figure)[^\n]*\n[\s\S]*?^:::[ \t]*$/gm, '').replace(/^(?:!\[.*|[a-z]+:.*)$/gm, '').replace(/^:::.*$/gm, '').split(/(?<=[.!?])\s+/).filter((x) => !/\$|\||^::/.test(x) && x.split(/\s+/).length > 28);
+    if (long.length) problem(file + ': có ' + long.length + ' câu quá dài cho học sinh tiểu học (> 28 từ), ví dụ: "' + long[0].slice(0, 80) + '…"');
     return s;
   }
   // mini test: 3 parts like the graduation exam

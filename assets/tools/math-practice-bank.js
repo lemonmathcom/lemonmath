@@ -97,7 +97,7 @@
   root.LMPracticeBank = function (panel, ctx, url) {
     const { esc, sampleIndexes } = root.LMT;
     const text = ctx.vi ? {
-      grade: 'Lớp', pickGrade: 'Chọn lớp', topic: 'Chủ đề', allTopics: 'Tất cả chủ đề',
+      grade: 'Lớp', pickGrade: 'Chọn lớp', topic: 'Chủ đề', allTopics: 'Tất cả chủ đề', mix: '🔀 Ôn trộn: các chương em đã học',
       level: 'Độ khó', allLevels: 'Tất cả mức độ', levels: ['Nhận biết', 'Thông hiểu', 'Vận dụng', 'Vận dụng cao'],
       count: 'Số câu', start: 'Bắt đầu luyện', retry: 'Thử tải lại', selectFirst: 'Chọn lớp để xem các chủ đề có thể luyện.',
       loading: 'Đang tải ngân hàng câu hỏi…', loadingSet: 'Đang lấy bộ câu hỏi…',
@@ -119,7 +119,7 @@
       hintsDone: 'Bạn đã xem hết gợi ý. Thử tự làm tiếp nhé, lời giải đầy đủ có ở phần kết quả.',
       hintsUsed: (n, total) => '💡 Bạn đã xem ' + n + '/' + total + ' gợi ý ở câu này.'
     } : {
-      grade: 'Grade', pickGrade: 'Choose a grade', topic: 'Topic', allTopics: 'All topics',
+      grade: 'Grade', pickGrade: 'Choose a grade', topic: 'Topic', allTopics: 'All topics', mix: '🔀 Mixed review: chapters you have studied',
       level: 'Difficulty', allLevels: 'All levels', levels: ['Recall', 'Understanding', 'Application', 'Advanced application'],
       count: 'Questions', start: 'Start practice', retry: 'Try loading again', selectFirst: 'Choose a grade to see available topics.',
       loading: 'Loading the question bank…', loadingSet: 'Picking your questions…',
@@ -149,6 +149,17 @@
     const linkedChapter = linked.get('chapter') || '';
     if (/^g(?:[1-9]|1[0-2])$/.test(linked.get('grade') || '')) { settings.grade = linked.get('grade'); settings.topic = ''; }
     if (linked.has('level')) settings.level = levels.includes(linked.get('level')) ? linked.get('level') : '';
+    // T2 "Ôn trộn" (Đợt 2, 16/12/2026): ?grade=g3&mix=1 starts 10 questions mixed from the chapters this learner has studied
+    // (lessons ticked or tested on this device; all chapters when there is nothing yet), one chapter after another.
+    const linkedMix = linked.get('mix') === '1';
+    let mixStart = linkedMix;
+    if (linkedMix) { settings.topic = 'mix'; settings.level = ''; settings.count = 10; }
+    const studied = new Set();
+    try {
+      (JSON.parse(localStorage.getItem('lm-done') || '[]') || []).forEach((id) => studied.add(String(id)));
+      (JSON.parse(localStorage.getItem('lm-log') || '[]') || []).forEach((x) => { if (x && x.l) studied.add(String(x.l)); });
+    } catch { /* private mode: mix every chapter */ }
+    const chapterOf = new Map();
     const cache = new Map();
     const fmt = new Intl.NumberFormat(ctx.vi ? 'vi' : 'en', { maximumFractionDigits: 2 });
     let topics = new Map(), index, pool = [], questions = [], answers = [], hints = [], hintsUsed = [], previous = new Set(), current = 0, topicLoad = 0;
@@ -254,6 +265,7 @@
         if (version !== topicLoad) return;
         index = data;
         const all = [];
+        topic.append(option(text.mix, 'mix'));
         data.chapters.forEach((chapter, ci) => {
           const block = document.createElement('optgroup');
           block.label = chapter.title;
@@ -270,11 +282,18 @@
           all.push(...chapterItems);
         });
         topics.set('', all);
+        // the mixed review: chapters with a studied lesson, or every chapter
+        const seen = data.chapters.filter((chapter) => chapter.lessons.some((lesson) => lesson.id && studied.has(lesson.id)));
+        const mixFrom = seen.length >= 2 ? seen : data.chapters;
+        chapterOf.clear();
+        mixFrom.forEach((chapter) => chapter.lessons.forEach((lesson) => lesson.items.forEach((item) => chapterOf.set(item, chapter.id))));
+        topics.set('mix', Array.from(chapterOf.keys()));
         const linkedAt = linkedChapter && selected === settings.grade ? data.chapters.findIndex((chapter) => chapter.id === linkedChapter) : -1;
         if (linkedAt >= 0) preferred = String(linkedAt);
         topic.value = topics.has(preferred) ? preferred : '';
         topic.disabled = !all.length;
         updatePool();
+        if (mixStart && topic.value === 'mix' && !start.disabled) { mixStart = false; startSet(); }
       } catch {
         if (version !== topicLoad) return;
         notice(text.loadError, true);
@@ -299,12 +318,24 @@
       notice(!pool.length ? text.noMatch : !valid && count.value ? text.countError : text.have(pool.length));
     }
 
+    // one question from each chapter in turn, so the set mixes topics (interleaving) instead of grouping them
+    function mixQuestions(items, wanted, seenBefore) {
+      const groups = new Map();
+      items.forEach((item) => { const c = chapterOf.get(item) || ''; if (!groups.has(c)) groups.set(c, []); groups.get(c).push(item); });
+      const queues = Array.from(groups.values()).map((g) => selectQuestions(g, g.length, seenBefore, sampleIndexes));
+      const order = sampleIndexes(queues.length, queues.length).map((i) => queues[i]);
+      const out = [];
+      while (out.length < wanted && order.some((q) => q.length)) order.forEach((q) => { if (q.length && out.length < wanted) out.push(q.shift()); });
+      return out;
+    }
+
     async function startSet() {
       if (start.disabled) return;
       const selected = grade.value, wanted = count.valueAsNumber;
       const config = { grade: selected, topic: topic.value, level: level.value, count: wanted };
       const source = index.sources;
-      const refs = selectQuestions(pool, wanted, settings.grade === selected ? previous : new Set(), sampleIndexes);
+      const seenBefore = settings.grade === selected ? previous : new Set();
+      const refs = topic.value === 'mix' ? mixQuestions(pool, wanted, seenBefore) : selectQuestions(pool, wanted, seenBefore, sampleIndexes);
       const formFields = setup.querySelector('fieldset');
       formFields.disabled = start.disabled = true;
       retry.hidden = true;
