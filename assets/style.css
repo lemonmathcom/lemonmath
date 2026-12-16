@@ -2227,3 +2227,7 @@ body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
   .textbook > small { display: none; }
   .textbook summary { cursor: pointer; padding-block: 10px; min-height: 44px; font-size: .89rem; }
 }
+
+/* Đợt 3 · N5 */
+.box-story > summary { min-height: 44px; cursor: pointer; padding: 12px; font-weight: 700; }
+@media print { .box-story::details-content { content-visibility: visible; display: block; } .box-story > .box-body { display: block !important; } }

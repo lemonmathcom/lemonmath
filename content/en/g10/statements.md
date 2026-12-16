@@ -587,3 +587,15 @@ Check using $\neg(a<b)\iff a\ge b$.
 
 Step 4 is incorrect. The correct step is $\neg P:\ 2\ge3$.
 :::
+
+:::story
+Imagine looking after the class library for an afternoon. A friend wants a mystery book with illustrations. You write down the titles of all the mysteries on one sheet and the titles of all the illustrated books on another. You keep the titles that appear on both sheets. You have just done a calculation without adding up a single page count.
+
+In the nineteenth century, George Boole explored how algebra could help us understand reasoning. In a book published in 1854 he used symbols to represent classes of objects and operations on them. That raises a lovely question. How many of the rules you know from ordinary arithmetic still work when a letter stands for a collection of things?
+
+Try an experiment with your bookshelf. Call the operation of selecting illustrated books A. You go through the shelf once. Then a friend goes through the books you selected, following exactly the same rule. No further book will be removed. Think about how unusual that is. If you take an ordinary number and square it, you do not always get the original number back.
+
+Now change just one word in the request. Your friend would like a mystery or a book with illustrations. A mystery without pictures suddenly looks interesting. Should you take it off the shelf? How about an illustrated mystery that appears on both lists? When you hesitate between “and” and “or”, picture the book in your hand. You have found a way to check a logical statement with an object you already know well.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Boole/) · [University College Cork](https://www.ucc.ie/en/heritage/history/people/ucc-staff/professor-george-boole/)</small>
+:::

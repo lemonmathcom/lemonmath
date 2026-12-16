@@ -615,3 +615,17 @@ Check using $x_I=-b/(2a)$.
 
 Step 4 is incorrect. The correct step is $x_I=4/2=2$.
 :::
+
+:::story
+Make a short video of a ball in flight. Imagine pausing it at regular intervals and marking the position of the ball on a transparent sheet. You get a gently curving row of dots. Could you make sense of that curve by looking sideways and then looking up and down?
+
+Galileo Galilei studied the motion of objects thrown through the air. In an ideal model we can ignore air resistance and take the acceleration due to gravity to be constant. Then we can separate the motion into two parts. Horizontally the ball moves at a constant speed. Vertically its velocity changes at a steady rate. Combining the two motions gives a parabola whenever the horizontal speed is nonzero.
+
+Imagine a ball rolling horizontally off the edge of a table. Choose units so that during the first time interval it travels one square sideways and falls one square. After two such intervals it has moved two squares sideways but has fallen four squares from the height of the table. After three intervals the drop is nine squares.
+
+Put those three dots on squared paper. What familiar sequence of numbers can you see? Cover one dot at a time and ask a classmate to work out where it belongs.
+
+The real video may look slightly different. Air resistance and the position of your camera can both affect what you see. By studying quadratic functions in this lesson, you now have a mathematical model that you can compare with the path you recorded with your own camera.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/galileo.pdf#page=5) · [Rice University](https://galileo.library.rice.edu/lib/student_work/experiment96/trajectorybackground.html)</small>
+:::

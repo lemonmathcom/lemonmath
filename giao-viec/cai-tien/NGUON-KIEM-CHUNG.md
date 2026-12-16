@@ -74,3 +74,17 @@ Các tình huống lớp học là ví dụ tự soạn từ nguyên lí trong t
 - [Chân trời sáng tạo, tập hai](https://hanhtrangso.nxbgd.vn/sach-dien-tu/toan-10-tap-hai-11094) · tr. 4
 
 Đối chiếu trực tiếp tr. 4 Cánh Diều tập một để đọc góc 0° và 180°. Các cột theo đúng thứ tự bộ sách trong data/textbooks.json.
+
+## 3.10 · Lịch sử toán học, đọc ngày 16/12/2026
+
+Các hoạt động với đồ dùng, bài toán và lời dẫn là minh hoạ do Lemonmath biên soạn.
+
+- statements · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Boole/) · [University College Cork](https://www.ucc.ie/en/heritage/history/people/ucc-staff/professor-george-boole/)
+- systems-linear-inequalities · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Dantzig_George/) · [Stanford University](https://msande.stanford.edu/timeline-mses-history)
+- triangle-relations · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies//Eratosthenes/) · [Ohio State University](https://www.astronomy.ohio-state.edu/thompson.1847/1101/lecture_aristarchus.html)
+- vector-basics · [MacTutor](https://mathshistory.st-andrews.ac.uk/Miller/mathword/v/) · [Wolfram MathWorld](https://mathworld.wolfram.com/Quaternion.html)
+- central-tendency · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Nightingale/) · [Royal Society](https://royalsociety.org/blog/2021/08/depicting-data/)
+- quadratic-function · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/galileo.pdf#page=5) · [Rice University](https://galileo.library.rice.edu/lib/student_work/experiment96/trajectorybackground.html)
+- equation-of-a-line · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/descartes.pdf#page=2) · [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/descartes-mathematics/index.html)
+- binomial-theorem · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/Pascal.pdf#page=3) · [Wolfram MathWorld](https://mathworld.wolfram.com/PascalsTriangle.html)
+- events-classical-probability · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/) · [University of California, Irvine](https://sites.socsci.uci.edu/~bskyrms/bio/readings/pascal_fermat.pdf#page=15)

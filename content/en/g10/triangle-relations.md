@@ -557,3 +557,17 @@ Check using $2ab\cos C=0$.
 
 Step 2 is incorrect. The correct step is $c^2=9+16=25$.
 :::
+
+:::story
+How long a tape would you need to measure all the way round Earth? Eratosthenes found a way to tackle that question using something you can see at your feet on a sunny day. A shadow.
+
+His own account of the measurement has been lost. Accounts by other writers let us reconstruct the main idea. At noon on the summer solstice, the Sun was almost directly overhead at Syene. At Alexandria a vertical object still cast a shadow. Why should the shadows look different on the same day?
+
+Take an orange and mark two places along an imaginary line of longitude. Picture a straight line from the centre of the orange to each mark. Each line gives the local direction of “up”. The sunlight reaching the marks travels along almost parallel lines, yet the two local verticals make an angle with each other.
+
+Back in Alexandria, the height of a stick and the length of its shadow give us the two shorter sides of a right triangle. We can use them to find the angle between the stick and a ray of sunlight. In the idealised picture that angle is also the angle we need at the centre of Earth.
+
+If the angle is one fiftieth of a full turn, the arc between the towns is one fiftieth of the circumference. Knowing the length of the arc gives us the whole distance around Earth. Next time you find an angle in a triangle, ask yourself what length beyond your reach that little angle might help you measure.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies//Eratosthenes/) · [Ohio State University](https://www.astronomy.ohio-state.edu/thompson.1847/1101/lecture_aristarchus.html)</small>
+:::

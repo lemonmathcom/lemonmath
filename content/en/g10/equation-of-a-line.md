@@ -596,3 +596,17 @@ Check using $1-2=-1$.
 
 Step 4 is incorrect. The correct step is $AB:x-y=-1$.
 :::
+
+:::story
+You and a friend in another town both have squared paper. You have just drawn a very long straight line. How could you send a message that lets your friend draw exactly the same line without sending a photograph?
+
+In 1637 René Descartes published a work called La Géométrie. He used algebraic relationships to investigate problems in geometry. The drawings in his book may surprise you if you expect the familiar pair of axes with arrowheads and a neat square grid. The idea of connecting geometry with algebra has a longer history than the particular way we lay out our school notebooks today.
+
+Try sending a message in modern mathematical language. First agree on a common origin, the direction of each axis and the length of a unit. Tell your friend that the vertical coordinate of every point on the line is twice its horizontal coordinate plus one.
+
+Your friend chooses zero for the horizontal coordinate and gets one for the vertical coordinate. Choosing two gives a vertical coordinate of five. Joining the two points and extending the line in both directions is enough to recover the drawing.
+
+Now your friend sends a pair of coordinates back to you. Even after putting away your sheet of paper, you can tell whether the point belongs to your line. What would you do if the message contained a negative coordinate? Each time you substitute coordinates into the equation of a line in this lesson, you are learning to read a geometric picture through a sentence written in algebra.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/descartes.pdf#page=2) · [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/descartes-mathematics/index.html)</small>
+:::

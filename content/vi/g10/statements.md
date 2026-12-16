@@ -585,3 +585,15 @@ Kiểm tra lại bằng nhận xét $\neg(a<b)\iff a\ge b$.
 
 Bước 4 sai. Viết đúng là $\neg P:\ 2\ge3$.
 :::
+
+:::story
+Bạn nhận trực thư viện lớp. Một bạn nhờ tìm những cuốn vừa là truyện trinh thám vừa có tranh. Bạn lấy hai tờ giấy, ghi mỗi tờ một danh sách. Khi so hai tờ, bạn giữ lại những tên xuất hiện ở cả hai. Vậy là bạn vừa làm một phép tính mà chẳng phải cộng số trang nào.
+
+Vào thế kỉ mười chín, George Boole tìm cách dùng đại số để nghiên cứu cách con người suy luận. Trong cuốn sách xuất bản năm 1854, ông dùng kí hiệu để nói về những lớp đối tượng và các phép toán trên chúng. Cách làm ấy mở ra một câu hỏi thú vị. Những quy tắc tính toán quen thuộc còn đúng bao nhiêu khi chữ cái chỉ một nhóm đồ vật?
+
+Thử với giá sách nhé. Gọi thao tác chọn sách có tranh là A. Bạn lọc một lần, rồi nhờ một người bạn lọc đúng theo yêu cầu ấy thêm lần nữa. Không cuốn nào bị loại thêm. Đó là điều đặc biệt của phép chọn này. Nếu thay A bằng một số bất kì rồi đem bình phương, bạn đâu luôn nhận lại số ban đầu.
+
+Bây giờ thử đổi đúng một từ trong lời nhờ ban đầu. Bạn ấy muốn tìm truyện trinh thám hoặc sách có tranh. Một cuốn truyện trinh thám không có hình minh hoạ có được lấy ra không? Khi phân vân giữa “và” với “hoặc”, hãy nghĩ tới cuốn sách trên tay. Bạn vừa tìm ra cách tự kiểm tra một mệnh đề bằng một vật rất quen.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Boole/) · [University College Cork](https://www.ucc.ie/en/heritage/history/people/ucc-staff/professor-george-boole/)</small>
+:::

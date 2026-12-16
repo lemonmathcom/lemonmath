@@ -1,7 +1,7 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
-Việc tiếp theo: 3.10 N5 Câu chuyện toán học (dot3)
-Cập nhật lần cuối: 2026-12-16 11:36 (giờ Việt Nam)
+Việc tiếp theo: 3.11 Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt (dot3)
+Cập nhật lần cuối: 2026-12-16 11:39 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
 
@@ -28,8 +28,8 @@ Cập nhật lần cuối: 2026-12-16 11:36 (giờ Việt Nam)
 | 3.6 | T11 Tóm tắt tuần cho bố mẹ | XONG | 002939d | 5 ca kiểm thử đạt. Chỉ chia sẻ khi người học chủ động chọn. |
 | 3.7 | T3 "Bạn đã sẵn sàng?" (và cách đặt nội dung theo chương) | XONG | 8ef401c | 45 câu có nguồn từ bài nền, 18 tệp qua kiểm tra. |
 | 3.8 | N3 "Toán để làm gì?" | XONG | 0eebd28 | 18 hộp ứng dụng, 9 nguồn đã mở. |
-| 3.9 | N9 Bài tương ứng trong ba bộ sách | XONG | HEAD | 81 ô đối chiếu qua sáu mục lục NXB. Bờm soát giúp cột Cánh Diều. |
-| 3.10 | N5 Câu chuyện toán học | CHƯA |  |  |
+| 3.9 | N9 Bài tương ứng trong ba bộ sách | XONG | e542fed | 81 ô đối chiếu qua sáu mục lục NXB. Bờm soát giúp cột Cánh Diều. |
+| 3.10 | N5 Câu chuyện toán học | XONG | HEAD | 9 chuyện, 18 bản từ 252 đến 271 từ. Đủ hai nguồn mỗi chuyện. |
 | 3.11 | Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | CHƯA |  |  |
 | 4.0 | Tạo nhánh `dot4`, ghi số liệu ban đầu | CHƯA |  |  |
 | 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | CHƯA |  |  |
@@ -110,3 +110,9 @@ Dùng lại lemonmath-mark.svg. Một khung lời khuyên tại một thời đi
 
 ### 3.9 · XONG · 2026-12-16 11:36
 81 ô đối chiếu qua sáu mục lục NXB. Bờm soát giúp cột Cánh Diều.
+
+### 3.10 · ĐANG LÀM · 2026-12-16 11:36
+
+
+### 3.10 · XONG · 2026-12-16 11:39
+9 chuyện, 18 bản từ 252 đến 271 từ. Đủ hai nguồn mỗi chuyện.

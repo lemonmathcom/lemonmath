@@ -590,3 +590,17 @@ Check using $1<2$.
 
 Step 3 is incorrect. The correct step is $-1<0$.
 :::
+
+:::story
+George Dantzig recalled arriving late for a class at Berkeley. He saw two problems on the board and copied them down, assuming they were homework. A few days later he apologised to his teacher for taking so long. Only later did he discover that he had solved two open problems in statistics.
+
+Another part of Dantzig’s work is surprisingly easy to explore with a sheet of squared paper. In 1947 he developed the simplex method for solving linear programming problems. An early test involved finding a diet that met a set of nutritional requirements at the lowest possible cost.
+
+Let’s invent a smaller problem for your class. You have a sheet of card and one afternoon to make greeting cards and book labels. Each greeting card uses more material than a label. Each label takes longer to finish because you have to write someone’s name carefully by hand. Which combinations could you actually finish?
+
+On the grid, put a dot at each possible pair of quantities. Cross out every plan that needs too much material. Change the colour of your pencil and cross out every plan that needs too much time. Keep in mind that you need whole numbers here. Nobody wants to receive half a greeting card.
+
+Take a moment to look at the dots that remain. If your class wants to give a present to as many people as possible, which dot would you try first? The feasible region of the system of inequalities you have just studied tells you exactly where to start looking.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Dantzig_George/) · [Stanford University](https://msande.stanford.edu/timeline-mses-history)</small>
+:::

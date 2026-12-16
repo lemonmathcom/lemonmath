@@ -588,3 +588,17 @@ Kiểm tra lại bằng nhận xét $1<2$.
 
 Bước 3 sai. Viết đúng là $-1<0$.
 :::
+
+:::story
+George Dantzig kể rằng hồi học ở Berkeley, có lần ông đến lớp muộn. Thấy hai bài toán trên bảng, ông chép lại, tưởng đó là bài tập về nhà. Mấy hôm sau ông còn xin lỗi thầy vì làm hơi lâu. Mãi sau ông mới biết mình đã giải được hai vấn đề thống kê còn để ngỏ.
+
+Có một công trình khác của Dantzig mà bạn có thể chạm tới ngay trên giấy kẻ ô. Năm 1947, ông phát triển phương pháp đơn hình để giải những bài toán quy hoạch tuyến tính. Một thử nghiệm thời đầu là tìm khẩu phần đáp ứng các yêu cầu dinh dưỡng với chi phí thấp nhất.
+
+Hãy thử một phiên bản nhỏ do lớp mình đặt ra. Bạn có một tấm bìa và một buổi chiều để làm thiệp cùng nhãn sách. Mỗi chiếc thiệp cần nhiều bìa hơn một chiếc nhãn. Còn nhãn sách phải viết tên từng người nên tốn thời gian. Bạn muốn biết những phương án nào có thể làm xong.
+
+Trên giấy, đánh dấu một điểm cho mỗi cặp số lượng thiệp và nhãn. Gạch đi những phương án cần quá nhiều bìa. Đổi màu bút, gạch đi những phương án vượt thời gian. Nhớ rằng bạn cần số nguyên vì chẳng ai nhận nửa tấm thiệp.
+
+Bây giờ nhìn những chấm còn lại. Nếu lớp muốn tặng quà cho thật nhiều người, bạn sẽ thử chấm nào trước? Miền nghiệm của hệ bất phương trình vừa học giúp bạn biết chính xác nên tìm ở đâu.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Dantzig_George/) · [Stanford University](https://msande.stanford.edu/timeline-mses-history)</small>
+:::

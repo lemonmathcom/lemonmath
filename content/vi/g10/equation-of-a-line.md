@@ -596,3 +596,17 @@ Kiểm tra lại bằng nhận xét $1-2=-1$.
 
 Bước 4 sai. Viết đúng là $AB:x-y=-1$.
 :::
+
+:::story
+Bạn và một người bạn ở xa cùng có giấy kẻ ô. Bạn vừa vẽ một đường thẳng rất dài. Làm sao nhắn cho người ấy vẽ đúng đường thẳng của mình mà không gửi ảnh?
+
+Năm 1637, René Descartes công bố tác phẩm La Géométrie. Trong đó ông dùng những quan hệ đại số để nghiên cứu các bài toán hình học. Hình vẽ trong sách của ông có thể khiến bạn ngạc nhiên nếu đang chờ nhìn thấy hệ trục có mũi tên và lưới ô vuông như trong vở hôm nay. Ý tưởng nối hình học với đại số có một lịch sử dài hơn cách trình bày quen thuộc ở trường.
+
+Thử gửi một tin nhắn bằng ngôn ngữ hiện đại nhé. Hai bạn thống nhất cùng một gốc toạ độ, chiều các trục và độ dài đơn vị. Bạn bảo rằng tung độ của mỗi điểm trên đường thẳng bằng hai lần hoành độ rồi cộng thêm một.
+
+Người bạn chọn hoành độ bằng không và tìm được tung độ bằng một. Chọn hoành độ bằng hai thì tung độ bằng năm. Chỉ cần nối hai điểm vừa tìm và kéo dài về hai phía là đường thẳng hiện ra.
+
+Bây giờ bạn ấy nhắn ngược lại một cặp toạ độ. Bạn có thể biết điểm đó có nằm trên đường thẳng của mình dù đã cất tờ giấy đi. Mỗi lần thay toạ độ vào phương trình đường thẳng trong bài này, bạn đang thử đọc một hình vẽ qua một câu đại số.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/descartes.pdf#page=2) · [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/descartes-mathematics/index.html)</small>
+:::

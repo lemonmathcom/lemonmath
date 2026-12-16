@@ -533,3 +533,17 @@ Kiểm tra lại bằng nhận xét $3\cdot2=6$.
 
 Bước 3 sai. Viết đúng là $3x^2\cdot2=6x^2$.
 :::
+
+:::story
+Gấp tờ giấy làm đôi theo chiều dọc, mở ra rồi viết số một ở đầu nếp gấp. Ở hàng kế tiếp, viết hai số một nằm hai bên. Từ đây, mỗi hàng đều bắt đầu và kết thúc bằng một. Số ở giữa bằng tổng hai số nằm ngay phía trên nó, một bên trái và một bên phải.
+
+Bạn đang dựng tam giác số thường mang tên Blaise Pascal. Những cách sắp xếp như vậy đã được biết đến từ trước Pascal. Điều thú vị trong công trình của ông là cách ông tìm và chứng minh những quan hệ giữa các số trong tam giác. Một hình nhỏ có thể dùng để suy nghĩ về nhiều bài toán tưởng như rất xa nhau.
+
+Hãy nhìn hàng có bốn số. Bạn đọc được một, ba, ba, một. Bây giờ viết ba ngoặc giống nhau, mỗi ngoặc là tổng của a và b. Khi nhân, bạn phải chọn một chữ từ mỗi ngoặc.
+
+Muốn thu được tích gồm hai chữ a và một chữ b, bạn có thể lấy b ở ngoặc đầu, ngoặc giữa hoặc ngoặc cuối. Ba cách chọn tạo ra cùng một hạng tử. Thế là số ba trên giấy đã có một lời giải thích.
+
+Còn số ba nằm đối xứng qua nếp gấp thì sao? Thử đổi vai hai chữ rồi kể lại câu chuyện bằng lời của bạn. Lần sau khi quên một hệ số trong khai triển nhị thức, bạn có thể tự tìm lại bằng cách đếm những lựa chọn như thế.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/Pascal.pdf#page=3) · [Wolfram MathWorld](https://mathworld.wolfram.com/PascalsTriangle.html)</small>
+:::
