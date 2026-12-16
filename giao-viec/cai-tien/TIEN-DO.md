@@ -1,7 +1,7 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
 Việc tiếp theo: 4.4 N1 Khuôn bài tiểu học lớp 1–2 (theo lô, định mức ở 4.4) (dot4)
-Cập nhật lần cuối: 2026-12-16 12:10 (giờ Việt Nam)
+Cập nhật lần cuối: 2026-12-16 12:11 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
 
@@ -36,7 +36,7 @@ Cập nhật lần cuối: 2026-12-16 12:10 (giờ Việt Nam)
 | 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | XONG | eb0a731 | Đủ 10 hình × 2 ngôn ngữ. 30 vị trí tính tay cùng số đo đối chiếu ghi ở tools/test/drag.test.js. Chrome 360 px kéo chạm mô phỏng, 1280 px kéo chuột, cả hai dùng phím và kiểm tra SVG khi in, 20/20 đạt. |
 | 4.2 | N10 Câu sinh theo tham số, chương Vectơ | XONG | 035f699 | 9 dạng NB/TH, 180.000 lượt sinh được đối chiếu độc lập. Chrome 360 px mỗi ngôn ngữ 20 đề khác nhau, chấm đúng, mở lại theo seed và type. Mở rộng bằng cách tạo mô đun như vector-questions.js, trả q/o/k/e/seed/kind, khai báo ở data/tools.json, lọc chương khi chọn chế độ và bổ sung kiểm thử độc lập từng dạng. Không lưu câu sinh vào Góc giáo viên. Dời thanh công cụ phía trên hình động để không che điểm kéo. |
 | 4.3 | N2 Khởi động và gợi ý từng bước (theo lô, định mức ở 4.3) | XONG | 805111e | Lời giải lô 13 · thêm 40 câu có gợi ý mỗi ngôn ngữ, cộng dồn 520 câu. Lớp 9 đã đủ 43 bài khởi động. Lớp 10 trước đợt VI 3493/4991 và EN 3445/4948. |
-| 4.4 | N1 Khuôn bài tiểu học lớp 1–2 (theo lô, định mức ở 4.4) | ĐANG LÀM | HEAD | Lớp 1 lô 4 · 5 bài song ngữ, qua check.js. |
+| 4.4 | N1 Khuôn bài tiểu học lớp 1–2 (theo lô, định mức ở 4.4) | ĐANG LÀM | HEAD | Lớp 2 lô 1 · 5 bài song ngữ, qua check.js. |
 | 4.5 | Chốt Đợt 4: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | CHƯA |  |  |
 
 ## Lựa chọn tự quyết
@@ -220,3 +220,6 @@ Lớp 1 lô 3 · 5 bài song ngữ, qua check.js.
 
 ### 4.4 · LÔ · 2026-12-16 12:10
 Lớp 1 lô 4 · 5 bài song ngữ, qua check.js.
+
+### 4.4 · LÔ · 2026-12-16 12:11
+Lớp 2 lô 1 · 5 bài song ngữ, qua check.js.
