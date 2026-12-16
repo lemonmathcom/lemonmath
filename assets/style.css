@@ -2156,3 +2156,21 @@ body.lm-focus.has-tabbar { padding-bottom: 0; }
   .tabbar, .lesson > .lp-bar, .ly-nav, .ly-all, .lm-say, .lm-try, .lm-try-note, .lm-show, .lm-more, .aha, .pz-sol[hidden] { display: none !important; }
   .ly-screen[hidden], .lm-fold, .lm-hide { display: block !important; }
 }
+
+/* Đợt 3 · G3 */
+@media screen {
+  .path { padding-left: 24px; }
+  .path > li { position: relative; min-width: 0; }
+  .path > li:not(:last-child)::before { content: ""; position: absolute; left: -16px; top: 50%; height: calc(100% + 12px); width: 3px; background: var(--line); }
+  .path > li[data-state=done]::before { background: var(--lvl-ink); }
+  .path .tick { display: none; }
+  .path > li::after, .path-dots i { content: ""; display: block; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--muted); background: var(--surface); }
+  .path > li::after { position: absolute; left: -14.5px; top: 50%; transform: translate(-50%,-50%); }
+  .path > [data-state=done]::after, .path-dots [data-state=done] { background: var(--lvl-ink); border-color: var(--lvl-ink); }
+  .path > [data-state=current]::after, .path-dots [data-state=current] { outline: 2px solid var(--lvl-ink); outline-offset: 2px; }
+  .path > [data-state=review]::after, .path-dots [data-state=review] { background: #FFD43B; border-radius: 3px; }
+  .path-label { display: block; width: fit-content; margin-top: 4px; color: var(--lvl-ink); }
+  .path [aria-current] .path-label { padding: 5px 10px; background: #FFD43B; color: #2B2A33; border-radius: 12px; }
+  .path-dots { display: flex; gap: 7px; margin-top: auto; padding: 6px 3px; flex-wrap: wrap; }
+}
+@media print { .path-dots, .path-label, .path .tick { display: none !important; } }
