@@ -1833,7 +1833,7 @@ function journeyPage(lang) {
     (API_URL ? ' data-classwork="' + relDir(d, homeworkDir(lang)) + '"' : '') + ' hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, math: true, noindex: true,
     styles: API_URL ? ['assets/family.css'] : [],
-    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/mistakes.js', 'assets/journey.js', 'assets/learn.js'] : ['assets/journey-planner.js', 'assets/mistakes.js', 'assets/journey.js', 'assets/learn.js'] }), null, true);
+    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/mistakes.js', 'assets/plan.js', 'assets/week-note.js', 'assets/journey.js', 'assets/learn.js'] : ['assets/journey-planner.js', 'assets/mistakes.js', 'assets/plan.js', 'assets/week-note.js', 'assets/journey.js', 'assets/learn.js'] }), null, true);
 }
 
 function insightPage(lang) {
@@ -2195,7 +2195,7 @@ function writePwa() {
   fs.writeFileSync(path.join(OUT, 'offline-data', 'packs.json'), JSON.stringify(index));
 
   // Files saved on the device at install time, so the app opens with no network.
-  const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/assets/plan.js', '/assets/today.js', '/assets/path.js', '/assets/mistakes.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
+  const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/assets/plan.js', '/assets/today.js', '/assets/path.js', '/assets/mistakes.js', '/assets/week-note.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
     ...['400', '600', '700'].flatMap((w) => ['latin', 'vietnamese'].map((s) => '/assets/fonts/be-vietnam-pro-' + s + '-' + w + '-normal.woff2')),
     '/assets/document-settings.css', '/assets/document-parts.js', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];

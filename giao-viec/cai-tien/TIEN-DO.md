@@ -1,7 +1,7 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
-Việc tiếp theo: 3.6 T11 Tóm tắt tuần cho bố mẹ (dot3)
-Cập nhật lần cuối: 2026-12-16 11:25 (giờ Việt Nam)
+Việc tiếp theo: 3.7 T3 "Bạn đã sẵn sàng?" (và cách đặt nội dung theo chương) (dot3)
+Cập nhật lần cuối: 2026-12-16 11:26 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
 
@@ -24,8 +24,8 @@ Cập nhật lần cuối: 2026-12-16 11:25 (giờ Việt Nam)
 | 3.2 | T6 Ghi nhận nỗ lực trong tuần | XONG | 046d3a7 | 15 ca lịch và tuần đạt, gồm giao tuần chủ nhật và đầu năm. |
 | 3.3 | T5 Mã QR cho mã học tập | XONG | 3159f94 | Dùng thư viện QR sẵn có. Cần thử quét trên điện thoại thật. |
 | 3.4 | N8 Sổ lỗi sai + câu "Tìm lỗi sai" lớp 10 | XONG | 3062b26 | 27 câu song ngữ, 3 mẫu mới, remaining 0. Bốn ca sổ lỗi đạt. |
-| 3.5 | G5 Lemon dẫn đường | XONG | HEAD | Dùng lại lemonmath-mark.svg. Một khung lời khuyên tại một thời điểm. |
-| 3.6 | T11 Tóm tắt tuần cho bố mẹ | CHƯA |  |  |
+| 3.5 | G5 Lemon dẫn đường | XONG | e3aec88 | Dùng lại lemonmath-mark.svg. Một khung lời khuyên tại một thời điểm. |
+| 3.6 | T11 Tóm tắt tuần cho bố mẹ | XONG | HEAD | 5 ca kiểm thử đạt. Chỉ chia sẻ khi người học chủ động chọn. |
 | 3.7 | T3 "Bạn đã sẵn sàng?" (và cách đặt nội dung theo chương) | CHƯA |  |  |
 | 3.8 | N3 "Toán để làm gì?" | CHƯA |  |  |
 | 3.9 | N9 Bài tương ứng trong ba bộ sách | CHƯA |  |  |
@@ -43,6 +43,8 @@ Cập nhật lần cuối: 2026-12-16 11:25 (giờ Việt Nam)
 - 3.1 Giữ ngưỡng 5 điểm cho gợi ý cũ và 8 điểm cho trạng thái trên đường học. Gộp lượt dựng đầy đủ ở mốc chốt đợt.
 
 - 3.4 Đặt câu tìm lỗi sau đề tạo tự động để giữ số thứ tự q.
+
+- 3.6 Rút ngắn danh sách và tên dài khi bản tóm tắt vượt 119 từ.
 
 ## Tóm tắt từng đợt
 
@@ -84,3 +86,9 @@ Dùng thư viện QR sẵn có. Cần thử quét trên điện thoại thật.
 
 ### 3.5 · XONG · 2026-12-16 11:25
 Dùng lại lemonmath-mark.svg. Một khung lời khuyên tại một thời điểm.
+
+### 3.6 · ĐANG LÀM · 2026-12-16 11:25
+
+
+### 3.6 · XONG · 2026-12-16 11:26
+5 ca kiểm thử đạt. Chỉ chia sẻ khi người học chủ động chọn.

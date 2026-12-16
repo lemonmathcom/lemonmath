@@ -2197,3 +2197,13 @@ body.lm-focus.has-tabbar { padding-bottom: 0; }
 .lm-bubble .btn { display: block; min-height: 44px; margin-top: 8px; }
 body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
 @media print { .lm-face, .lm-bubble .btn { display: none !important; } .lm-bubble { padding: 0; min-height: 0; } }
+
+/* Đợt 3 · T11 */
+#week-note { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 18px; width: min(32rem,94vw); white-space: pre-line; overflow-wrap: anywhere; }
+#week-note::backdrop { background: #12152688; }
+#week-note .btn { min-height: 44px; }
+@media print {
+  body:has(#week-note[open]) > :not(#week-note), #week-note .tool-actions { display: none !important; }
+  #week-note[open] { position: static; margin: 0; width: 100%; max-height: none; border: 0; }
+  #week-note::backdrop { background: transparent; }
+}
