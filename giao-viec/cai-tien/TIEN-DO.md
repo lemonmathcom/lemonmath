@@ -1,0 +1,54 @@
+# Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
+
+Việc tiếp theo: 3.1 G3 Con đường bài học (và `assets/plan.js`) (dot3)
+Cập nhật lần cuối: 2026-12-16 11:18 (giờ Việt Nam)
+
+## Số liệu ban đầu và sau mỗi đợt
+
+| Lúc | Bài test đạt | Cảnh báo khi dựng | Số file dist | Dung lượng dist | Gói vi-g10 (byte) | Gói en-g10 (byte) |
+|---|---|---|---|---|---|---|
+| Đầu Đợt 2 | 210 | Thiếu 26 mẫu | — | — | — | — |
+| Cuối Đợt 2 / đầu Đợt 3 | 212 | 2 | 12971 | 716 MB | 1973757 | 1885939 |
+
+## Bảng việc
+
+| Mã | Việc | Trạng thái | Commit | Ghi chú ngắn |
+|---|---|---|---|---|
+| 2.1 | Lấy code, ghi số liệu ban đầu, mở sổ tiến độ | ĐÃ LÊN TRANG | 6eb573c |  |
+| 2.2 | Thêm 26 mẫu câu tiếng Anh còn thiếu | ĐÃ LÊN TRANG | 6eb573c |  |
+| 2.3 | Chạy đủ bộ kiểm tra như GitHub Actions | ĐÃ LÊN TRANG | 6eb573c |  |
+| 2.4 | Xem thử Đợt 2 trên trình duyệt, sửa lỗi nhỏ | ĐÃ LÊN TRANG | 6eb573c |  |
+| 2.5 | Chốt Đợt 2: commit, đẩy `dot2`, tóm tắt đợt trong sổ | ĐÃ LÊN TRANG | 6eb573c |  |
+| 3.0 | Tạo nhánh `dot3`, ghi số liệu ban đầu | XONG | 6eb573c | Tạo từ main 6eb573c đã chứa dot2. |
+| 3.1 | G3 Con đường bài học (và `assets/plan.js`) | ĐANG LÀM | — |  |
+| 3.2 | T6 Ghi nhận nỗ lực trong tuần | CHƯA |  |  |
+| 3.3 | T5 Mã QR cho mã học tập | CHƯA |  |  |
+| 3.4 | N8 Sổ lỗi sai + câu "Tìm lỗi sai" lớp 10 | CHƯA |  |  |
+| 3.5 | G5 Lemon dẫn đường | CHƯA |  |  |
+| 3.6 | T11 Tóm tắt tuần cho bố mẹ | CHƯA |  |  |
+| 3.7 | T3 "Bạn đã sẵn sàng?" (và cách đặt nội dung theo chương) | CHƯA |  |  |
+| 3.8 | N3 "Toán để làm gì?" | CHƯA |  |  |
+| 3.9 | N9 Bài tương ứng trong ba bộ sách | CHƯA |  |  |
+| 3.10 | N5 Câu chuyện toán học | CHƯA |  |  |
+| 3.11 | Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | CHƯA |  |  |
+| 4.0 | Tạo nhánh `dot4`, ghi số liệu ban đầu | CHƯA |  |  |
+| 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | CHƯA |  |  |
+| 4.2 | N10 Câu sinh theo tham số, chương Vectơ | CHƯA |  |  |
+| 4.3 | N2 Khởi động và gợi ý từng bước (theo lô, định mức ở 4.3) | CHƯA |  |  |
+| 4.4 | N1 Khuôn bài tiểu học lớp 1–2 (theo lô, định mức ở 4.4) | CHƯA |  |  |
+| 4.5 | Chốt Đợt 4: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | CHƯA |  |  |
+
+## Lựa chọn tự quyết
+
+## Tóm tắt từng đợt
+
+### Đợt 2
+5/5 đã lên trang, dot2 57cd46b, main 6eb573c. Đủ 26 mẫu. Đã xem /vi/ và / trên trang thật ngày 16/12/2026.
+
+## Nhật kí
+
+### 3.0 · XONG · 2026-12-16 11:18
+Tạo từ main 6eb573c đã chứa dot2.
+
+### 3.1 · ĐANG LÀM · 2026-12-16 11:18
+
