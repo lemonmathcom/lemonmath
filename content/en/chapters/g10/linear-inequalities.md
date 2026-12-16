@@ -2,6 +2,15 @@
 chapter: linear-inequalities
 ---
 
+:::why
+- Use an inequality to keep spending on drinks and snacks within your class budget.
+- Add a constraint for table space to narrow down the possible displays.
+
+*Which arrangement would serve the most classmates?*
+
+<small>Source · [Google OR-Tools](https://developers.google.com/optimization/math_opt/basic_example)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Which is a linear inequality in one unknown?

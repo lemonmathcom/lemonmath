@@ -2,6 +2,15 @@
 chapter: linear-inequalities
 ---
 
+:::why
+- Khi làm gian hàng lớp, bạn có thể dùng bất phương trình để giữ chi phí bánh và nước trong ngân sách.
+- Thêm giới hạn chỗ trên bàn, bạn lọc được các cách bày hàng khả thi.
+
+*Bạn sẽ chọn cách nào nếu muốn phục vụ nhiều bạn nhất?*
+
+<small>Nguồn · [Google OR-Tools](https://developers.google.com/optimization/math_opt/basic_example)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Bất phương trình nào là bất phương trình bậc nhất một ẩn?

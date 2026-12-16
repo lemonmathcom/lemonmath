@@ -2,6 +2,15 @@
 chapter: coordinate-geometry
 ---
 
+:::why
+- Trên bản đồ, nối các điểm liên tiếp để vẽ lộ trình xe buýt.
+- Chọn tâm và bán kính để khoanh vùng quanh trường.
+
+*Vì sao hai bạn ở gần trường như nhau lại có thể đi bộ xa khác nhau?*
+
+<small>Nguồn · [Google Maps SDK](https://developers.google.com/maps/documentation/android-sdk/shapes)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Cho $f(x)=2x-3$. Giá trị $f(4)$ bằng

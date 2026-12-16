@@ -2,6 +2,15 @@
 chapter: triangle-relations
 ---
 
+:::why
+- Đứng ở hai chỗ trên bờ, bạn có thể dùng góc ngắm và khoảng cách giữa hai chỗ để tính khoảng cách tới thuyền.
+- Cách này cũng giúp đo tới một gốc cây bên kia sông.
+
+*Bạn sẽ đặt hai điểm ngắm ở đâu để dễ đo?*
+
+<small>Nguồn · [LibreTexts · Yoshiwara](https://math.libretexts.org/Bookshelves/Precalculus/Trigonometry_%28Yoshiwara%29/03%3A_Laws_of_Sines_and_Cosines/3.01%3A_The_Law_of_Sines)</small>
+:::
+
 :::quiz ready
 ::mc NB
 $\tan60^\circ$ bằng

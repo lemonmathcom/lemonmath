@@ -49,3 +49,17 @@
 | probability | 3 | experimental-theoretical-probability | 1 | B |
 | probability | 4 | event-probability-experiments | 1 | D |
 | probability | 5 | permutations-combinations | 3 | C |
+
+## 3.8 · Ứng dụng, đọc ngày 16/12/2026
+
+Các tình huống lớp học là ví dụ tự soạn từ nguyên lí trong tài liệu.
+
+- statements-sets · [Google Gmail](https://support.google.com/mail/answer/7190?hl=en)
+- linear-inequalities · [Google OR-Tools](https://developers.google.com/optimization/math_opt/basic_example)
+- triangle-relations · [LibreTexts · Yoshiwara](https://math.libretexts.org/Bookshelves/Precalculus/Trigonometry_%28Yoshiwara%29/03%3A_Laws_of_Sines_and_Cosines/3.01%3A_The_Law_of_Sines)
+- vectors · [Godot Engine](https://docs.godotengine.org/en/4.6/tutorials/math/vector_math.html)
+- statistics · [NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm)
+- functions-quadratics · [LibreTexts · FHSU](https://math.libretexts.org/Workbench/FHSU_College_Algebra/02%3A_Quadratic_Equations_and_Functions/2.07%3A_Solving_Applications_with_Quadratic_Functions)
+- coordinate-geometry · [Google Maps SDK](https://developers.google.com/maps/documentation/android-sdk/shapes)
+- combinatorics · [LibreTexts · Zhang](https://math.libretexts.org/Courses/Chabot_College/Math_in_Society_%28Zhang%29/08%3A_Counting/8.02%3A_Permutations_and_Combinations)
+- probability · [LibreTexts · FSW](https://math.libretexts.org/Courses/Florida_SouthWestern_State_College/Introductory_Statistics_STA_2023/04%3A_Probability/4.01%3A_Fundamental__Concepts_of_Probability)

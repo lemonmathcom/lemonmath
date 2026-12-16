@@ -2,6 +2,15 @@
 chapter: statements-sets
 ---
 
+:::why
+- Tìm thư của thầy có tệp đính kèm là lấy phần chung của hai tập thư.
+- Tìm thư của cô hoặc của lớp là gộp hai tập thư lại.
+
+*Nếu một thư thuộc cả hai tập, bạn đếm nó mấy lần?*
+
+<small>Nguồn · [Google Gmail](https://support.google.com/mail/answer/7190?hl=en)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Cho $A=\{2;4;6;8\}$. Phát biểu nào sau đây đúng?

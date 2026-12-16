@@ -2,6 +2,15 @@
 chapter: statistics
 ---
 
+:::why
+- Average your journey times to plan when to leave for school.
+- If your bike broke down one morning, try the median for a typical day.
+
+*Which measure would you give a new classmate, and why?*
+
+<small>Source · [NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm)</small>
+:::
+
 :::quiz ready
 ::mc NB
 $8\,652$ rounded to the nearest hundred is

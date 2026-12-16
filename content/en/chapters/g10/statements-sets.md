@@ -2,6 +2,15 @@
 chapter: statements-sets
 ---
 
+:::why
+- Find messages from your teacher with an attachment by intersecting two sets.
+- Combine two sets to find mail from either your teacher or your class.
+
+*How often should you count a message that belongs to both sets?*
+
+<small>Source · [Google Gmail](https://support.google.com/mail/answer/7190?hl=en)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Let $A=\{2,4,6,8\}$. Which statement is true?

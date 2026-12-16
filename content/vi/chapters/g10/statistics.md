@@ -2,6 +2,15 @@
 chapter: statistics
 ---
 
+:::why
+- Tính thời gian đi học trung bình giúp bạn dự trù giờ xuất phát.
+- Nếu có hôm xe hỏng, thử xem trung vị để hình dung một ngày thường.
+
+*Bạn chọn số nào để kể với bạn mới về quãng đường đến lớp?*
+
+<small>Nguồn · [NIST](https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Làm tròn số $8\,652$ đến hàng trăm, ta được

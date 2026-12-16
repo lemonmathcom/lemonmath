@@ -2,6 +2,15 @@
 chapter: triangle-relations
 ---
 
+:::why
+- Use two angles and a measured stretch of shore to find the distance to a boat.
+- Try the same idea with a tree across a river.
+
+*Where would you stand to make the angles easy to measure?*
+
+<small>Source · [LibreTexts · Yoshiwara](https://math.libretexts.org/Bookshelves/Precalculus/Trigonometry_%28Yoshiwara%29/03%3A_Laws_of_Sines_and_Cosines/3.01%3A_The_Law_of_Sines)</small>
+:::
+
 :::quiz ready
 ::mc NB
 $\tan60^\circ$ equals

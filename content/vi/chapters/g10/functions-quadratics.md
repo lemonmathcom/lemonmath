@@ -2,6 +2,15 @@
 chapter: functions-quadratics
 ---
 
+:::why
+- Khi mô hình hoá độ cao quả bóng bằng hàm bậc hai, đỉnh parabol cho biết lúc bóng lên cao nhất.
+- Giải phương trình độ cao bằng không để tìm lúc bóng chạm sân.
+
+*Nếu có hai nghiệm, bạn dựa vào đâu để chọn thời điểm bóng rơi?*
+
+<small>Nguồn · [LibreTexts · FHSU](https://math.libretexts.org/Workbench/FHSU_College_Algebra/02%3A_Quadratic_Equations_and_Functions/2.07%3A_Solving_Applications_with_Quadratic_Functions)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Hàm số nào sau đây là hàm số bậc nhất?

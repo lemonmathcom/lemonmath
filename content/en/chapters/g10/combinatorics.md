@@ -2,6 +2,15 @@
 chapter: combinatorics
 ---
 
+:::why
+- Use combinations to count teams when everyone has the same role.
+- When assigning a captain and a secretary, swapping roles gives a new assignment.
+
+*Once the team is chosen, how many ways can you assign the roles?*
+
+<small>Source · [LibreTexts · Zhang](https://math.libretexts.org/Courses/Chabot_College/Math_in_Society_%28Zhang%29/08%3A_Counting/8.02%3A_Permutations_and_Combinations)</small>
+:::
+
 :::quiz ready
 ::mc NB
 The value of $2^5$ is

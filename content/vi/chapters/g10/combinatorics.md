@@ -2,6 +2,15 @@
 chapter: combinatorics
 ---
 
+:::why
+- Dùng tổ hợp để đếm cách chọn một đội thi khi các thành viên có vai trò giống nhau.
+- Khi phân công đội trưởng và thư kí, đổi vai tạo ra một cách phân công mới.
+
+*Nếu đội đã được chọn, còn bao nhiêu cách chia vai?*
+
+<small>Nguồn · [LibreTexts · Zhang](https://math.libretexts.org/Courses/Chabot_College/Math_in_Society_%28Zhang%29/08%3A_Counting/8.02%3A_Permutations_and_Combinations)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Giá trị của $2^5$ là

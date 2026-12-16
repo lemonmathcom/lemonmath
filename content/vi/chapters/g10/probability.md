@@ -2,6 +2,15 @@
 chapter: probability
 ---
 
+:::why
+- Khi tự làm trò chơi, liệt kê các cặp mặt của hai xúc xắc cân đối gieo độc lập để tính cơ hội thắng.
+- So sánh xác suất để chọn luật chơi công bằng.
+
+*Hai người chọn hai tổng khác nhau có luôn cùng cơ hội thắng không?*
+
+<small>Nguồn · [LibreTexts · FSW](https://math.libretexts.org/Courses/Florida_SouthWestern_State_College/Introductory_Statistics_STA_2023/04%3A_Probability/4.01%3A_Fundamental__Concepts_of_Probability)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Gieo một con xúc xắc cân đối. Biến cố nào sau đây là biến cố không thể?

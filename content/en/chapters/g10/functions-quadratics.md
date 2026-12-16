@@ -2,6 +2,15 @@
 chapter: functions-quadratics
 ---
 
+:::why
+- Model a ball’s height with a quadratic. The vertex tells you when it peaks.
+- Set the height to zero to find when it hits the ground.
+
+*If you get two roots, how would you identify the landing time?*
+
+<small>Source · [LibreTexts · FHSU](https://math.libretexts.org/Workbench/FHSU_College_Algebra/02%3A_Quadratic_Equations_and_Functions/2.07%3A_Solving_Applications_with_Quadratic_Functions)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Which of the following is a linear function?

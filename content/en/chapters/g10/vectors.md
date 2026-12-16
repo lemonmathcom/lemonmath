@@ -2,6 +2,15 @@
 chapter: vectors
 ---
 
+:::why
+- In a game, add a displacement vector to update a character’s position.
+- Subtract the current position from the target to find which way to run.
+
+*Which vectors would you add on a moving walkway going the other way?*
+
+<small>Source · [Godot Engine](https://docs.godotengine.org/en/4.6/tutorials/math/vector_math.html)</small>
+:::
+
 :::quiz ready
 ::mc NB
 The parallelogram $ABCD$ has $AB=7$ cm and $AD=4$ cm. Its perimeter equals

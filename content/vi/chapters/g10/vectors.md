@@ -2,6 +2,15 @@
 chapter: vectors
 ---
 
+:::why
+- Trong trò chơi, cộng vectơ dịch chuyển vào vị trí cũ để biết nhân vật đi tới đâu.
+- Lấy vị trí đích trừ vị trí nhân vật để tìm hướng chạy tới đích.
+
+*Nếu nhân vật chạy trên băng chuyền ngược chiều, bạn sẽ cộng những vectơ nào?*
+
+<small>Nguồn · [Godot Engine](https://docs.godotengine.org/en/4.6/tutorials/math/vector_math.html)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Hình bình hành $ABCD$ có $AB=7$ cm và $AD=4$ cm. Chu vi bằng

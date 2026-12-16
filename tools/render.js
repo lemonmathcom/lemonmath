@@ -257,6 +257,8 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         (sol.trim() ? '<details class="ex-sol"><summary>' + SOLUTION[lang] + '</summary><div class="ex-sol-b">' + parse(sol) + '</div></details>' : '') +
         '<div class="ex-write" aria-hidden="true"></div></div></section>';
       apx += '<div class="pa-item"><b>' + A.kind + ' ' + anNo + '.</b> ' + A.key + ': ' + esc(key) + '.' + (sol.trim() ? parse(sol) : '') + '</div>';
+    } else if (type === 'why') {
+      out += '<aside class="box box-why prose"><h2>' + (lang === 'vi' ? 'Toán để làm gì?' : 'What is this for?') + '</h2>' + parse(body) + '</aside>';
     } else if (type === 'quiz') {
       qzNo++;
       const L = QZ[lang], items = parseQuiz(body);

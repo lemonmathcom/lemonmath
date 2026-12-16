@@ -2,6 +2,15 @@
 chapter: coordinate-geometry
 ---
 
+:::why
+- Connect successive points to trace a bus route on a map.
+- Choose a centre and radius to mark the area around school.
+
+*Why might two homes equally far from school have different walking distances?*
+
+<small>Source · [Google Maps SDK](https://developers.google.com/maps/documentation/android-sdk/shapes)</small>
+:::
+
 :::quiz ready
 ::mc NB
 Let $f(x)=2x-3$. The value $f(4)$ is

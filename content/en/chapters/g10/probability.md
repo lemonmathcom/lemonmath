@@ -2,6 +2,15 @@
 chapter: probability
 ---
 
+:::why
+- List the pairs of faces on two independent fair dice to find your chance of winning.
+- Compare probabilities to choose fair rules for a game.
+
+*If two players choose different totals, are their chances always equal?*
+
+<small>Source · [LibreTexts · FSW](https://math.libretexts.org/Courses/Florida_SouthWestern_State_College/Introductory_Statistics_STA_2023/04%3A_Probability/4.01%3A_Fundamental__Concepts_of_Probability)</small>
+:::
+
 :::quiz ready
 ::mc NB
 A fair dice is rolled. Which of the following events is impossible?

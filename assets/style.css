@@ -2214,3 +2214,7 @@ body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
 .ready-result:not(:empty) { padding: 16px; background: var(--surface2); }
 .ready-result a { display: block; padding: 10px; min-height: 44px; }
 @media print { .ready { display: none; } }
+
+/* Đợt 3 · N3 */
+.box-why { padding: 16px; border-inline-start: 4px solid var(--lvl-ink); margin-block: 14px; }
+.box-why > h2 { font-size: 1.2rem; margin: 0; }
