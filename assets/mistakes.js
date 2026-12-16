@@ -63,7 +63,7 @@
           book.querySelector('summary').focus();
         };
       });
-      if (!body.firstChild) add(body, 'p', T[2]).className = 'mistake-empty';
+      if (!body.firstChild) root.lmSay(add(body, 'p', T[2]));
     }
     draw();
   }

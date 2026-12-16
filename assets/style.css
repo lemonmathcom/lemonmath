@@ -2190,3 +2190,10 @@ body.lm-focus.has-tabbar { padding-bottom: 0; }
 .mistake-book .btn { min-height: 44px; }
 .qz-item:target { outline: 2px solid var(--lvl-ink); scroll-margin-top: 6rem; }
 @media print { .mistake-book .tool-actions { display: none; } }
+
+/* Đợt 3 · G5 */
+.lm-bubble { position: relative; padding: 12px 12px 12px 62px; min-height: 60px; border-radius: 18px; background: var(--surface2); color: var(--ink); overflow-wrap: anywhere; }
+.lm-face { position: absolute; top: 8px; left: 8px; width: 44px; height: 44px; background: url(lemonmath-mark.svg) center/contain no-repeat; }
+.lm-bubble .btn { display: block; min-height: 44px; margin-top: 8px; }
+body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
+@media print { .lm-face, .lm-bubble .btn { display: none !important; } .lm-bubble { padding: 0; min-height: 0; } }

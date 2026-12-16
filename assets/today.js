@@ -61,6 +61,7 @@
   html += '<a class="week-link" href="' + esc(box.dataset.journey) + '#jr-week">' + esc(line) + '</a>';
   box.innerHTML = html;
   box.hidden = false;
+  if (!last && !(doc.log || []).length && !Object.keys(doc.done).length) window.lmSay(box.querySelector('.tool-mini'));
   var who = box.querySelector('.today-who');
   if (who) who.addEventListener('click', function () { window.lmMe.open(who); });
   if (location.hash === '#hom-nay') box.scrollIntoView({ block: 'start' });

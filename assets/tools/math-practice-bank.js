@@ -505,6 +505,27 @@
           (hintsUsed[i] ? '<p class="tl-help">' + text.hintsUsed(hintsUsed[i], hints[i].length) + '</p>' : '') +
           '<h4>' + text.solution + '</h4>' + item.e + source + '</div></details>';
       }).join(''));
+      const help = marks.findIndex((m, i) => m === 'wrong' && hints[i].length && !hintsUsed[i]);
+      if (help >= 0 && root.lmSay) {
+        const box = $('review').querySelectorAll('.mpb-review')[help];
+        box.open = true;
+        const note = document.createElement('div'), btn = document.createElement('button');
+        const who = /^g[1-5]$/.test(grade.value) ? 'em' : 'bạn';
+        note.textContent = ctx.vi ? 'Sai câu này là bình thường, ' + who + ' xem gợi ý bước đầu nhé.' : 'Mistakes help us learn. Try the first hint.';
+        btn.type = 'button';
+        btn.className = 'btn btn-outline';
+        btn.textContent = ctx.vi ? 'Xem gợi ý' : 'See hint';
+        note.appendChild(btn);
+        box.querySelector('.mpb-answer').before(note);
+        root.lmSay(note);
+        btn.onclick = () => {
+          const step = document.createElement('div');
+          btn.replaceWith(step);
+          render(step, hints[help][0]);
+          step.tabIndex = -1;
+          step.focus();
+        };
+      }
       $('result-heading').focus({ preventScroll: true });
       result.scrollIntoView({ block: 'start' });
     }

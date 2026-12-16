@@ -827,8 +827,7 @@
         (withParent ? '<p class="fb-parent"><b>' + (isVi ? 'Dành cho bố mẹ' : 'For parents') + ':</b> ' + PARENT[s < 5 ? 0 : k >= 4 ? 2 : 1] + ' <a href="' + parentsUrl + '">' + (isVi ? 'Cách đồng hành cùng con' : 'How to support your child') + ' →</a></p>' : '');
       // on the site's own tests (not homework or a live class): where the journey continues
       if (!ctx) { var jr = d.createElement('p'); jr.className = 'fb-jr'; jr.innerHTML = '<a href="' + journeyUrl + '">' + (isVi ? '📈 Hành trình học của tôi' : '📈 My learning journey') + '</a>'; box.appendChild(jr); }
-      var art = $('.foot-mark');
-      if (art) { var c = art.cloneNode(true); c.setAttribute('class', 'fb-mascot'); c.setAttribute('aria-hidden', 'true'); $('.fb-art', box).appendChild(c); }
+      window.lmSay($('.fb-cute', box));
       host.parentNode.insertBefore(box, host.nextSibling);
       if (key) lsSet(key, String(s));
     }
@@ -839,6 +838,17 @@
 
   /* ---------- mini test: mark like the graduation exam ---------- */
   var miniTests = $('.mini-tests');
+  // One shared companion. Move the marker when the learner asks for a more specific tip.
+  window.lmSay = function (el) {
+    if (!el) return;
+    var old = $('.lm-bubble');
+    if (old) { old.classList.remove('lm-bubble'); var icon = $('.lm-face', old); if (icon) icon.remove(); }
+    var face = d.createElement('span');
+    face.className = 'lm-face';
+    face.setAttribute('aria-hidden', 'true');
+    el.classList.add('lm-bubble');
+    el.prepend(face);
+  };
   var initialQuiz = miniTests && $('[data-quiz]', miniTests.closest('article'));
   var similarTest = miniTests && $('#mini-test-similar', miniTests);
   var harderTest = miniTests && $('#mini-test-harder', miniTests);
@@ -1163,7 +1173,7 @@
       var b = d.createElement('button'); b.type = 'button'; b.textContent = r[0]; b.setAttribute('aria-pressed', 'false');
       b.addEventListener('click', function () {
         row.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-        tip.textContent = '💡 ' + r[1]; tip.hidden = false;
+        tip.textContent = '💡 ' + r[1]; tip.hidden = false; window.lmSay(tip);
       });
       row.appendChild(b);
     });
