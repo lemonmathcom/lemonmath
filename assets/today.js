@@ -7,13 +7,11 @@
   'use strict';
   var d = document, box = d.getElementById('hom-nay'), J = window.lmJournal;
   if (!box || !J) return;
-  var vi = d.documentElement.lang === 'vi', DAY = 864e5, VN = 7 * 3600e3, PASS = 5, WEAK = 6.5, GOOD = 8;
+  var vi = d.documentElement.lang === 'vi';
   var T = JSON.parse(box.getAttribute('data-t') || '{}');
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function fmt(x) { var t = (Math.round(x * 10) / 10).toString(); return vi ? t.replace('.', ',') : t; }
-  function dayKey(t) { return Math.floor((t + VN) / DAY); }
-  function midnight(t) { return dayKey(t) * DAY - VN; }
   function fill(s, x) { return String(s || '').replace('{x}', x); }
 
   // the lessons of this grade, in order, from the side menu
@@ -27,53 +25,16 @@
   });
   if (!lessons.length) return;
 
-  var doc = J.doc(), now = Date.now(), dn = doc.done || {}, per = Object.create(null), lastT = 0, last = null;
-  (Array.isArray(doc.log) ? doc.log : []).forEach(function (e) {
-    if (!e || !idx[e.l] || !(e.m > 0) || !(e.t > 0) || e.t > now + 6e4) return;
-    var r = { t: e.t, s: Math.min(10, e.g / e.m * 10) };
-    (per[e.l] = per[e.l] || []).push(r);
-    if (e.t > lastT) { lastT = e.t; last = idx[e.l]; }
-  });
-  Object.keys(dn).forEach(function (id) { if (idx[id] && dn[id] > lastT && dn[id] <= now + 6e4) { lastT = dn[id]; last = idx[id]; } });
-  Object.keys(per).forEach(function (k) { per[k].sort(function (a, b) { return a.t - b.t; }); });
-  function best(id) { var p = per[id]; return p ? Math.max.apply(null, p.map(function (x) { return x.s; })) : null; }
-  function isDone(id) { var b = best(id); return dn[id] > 0 || (b != null && b >= PASS); }
-
-  var steps = [], used = Object.create(null);
+  var plan = window.lmPlan.schedule(lessons, J.doc(), Date.now()), steps = [];
+  var last = plan.last, nx = plan.next, due = plan.review, allDone = plan.allDone;
   function card(icon, label, title, why, url) {
     return '<a class="jr-step" href="' + esc(url) + '"><span class="jr-ico" aria-hidden="true">' + icon + '</span><span class="jr-st"><small>' + esc(label) + '</small><b>' + esc(title) + '</b><span>' + esc(why) + '</span></span><span class="jr-go" aria-hidden="true">→</span></a>';
   }
-  // 1. a review that is due (a low score), or else a lesson ticked 1, 3 or 7 days ago and not tested since
-  var due = [];
-  Object.keys(per).forEach(function (id) {
-    var p = per[id], z = p[p.length - 1];
-    if (z.s >= GOOD) return;
-    var low = 0; for (var i = p.length - 1; i >= 0 && p[i].s < WEAK; i--) low++;
-    var gap = z.s >= WEAK ? 7 : low <= 1 ? 1 : low === 2 ? 3 : 7;
-    if (midnight(z.t) + gap * DAY <= now) due.push({ id: id, s: z.s, due: midnight(z.t) + gap * DAY });
-  });
-  due.sort(function (a, b) { return a.due - b.due || a.s - b.s; });
-  if (due.length) {
-    var r = idx[due[0].id]; used[r.id] = 1;
-    steps.push(card('🔁', T.review, r.title, fill(T.whyReview, fmt(due[0].s)), r.href + '#on-tap'));
-  } else {
-    var fresh = lessons.filter(function (x) {
-      var t = dn[x.id]; if (!(t > 1)) return false;
-      var n = dayKey(now) - dayKey(t), p = per[x.id];
-      return (n === 1 || n === 3 || n === 7) && !(p && p[p.length - 1].t > t);
-    });
-    if (fresh.length) { var f = fresh[0]; used[f.id] = 1; var ago = dayKey(now) - dayKey(dn[f.id]); steps.push(card('🔁', T.review, f.title, ago === 1 ? T.whyFresh1 : fill(T.whyFresh, ago), f.href + '#on-tap')); }
+  if (due) {
+    var x = idx[due.id];
+    steps.push(card('🔁', T.review, x.title, due.ago ? (due.ago === 1 ? T.whyFresh1 : fill(T.whyFresh, due.ago)) : fill(T.whyReview, fmt(due.s)), x.href + '#on-tap'));
   }
-  // 2. the next lesson after the last one touched (or the first lesson of the grade)
-  var nx = null, allDone = false;
-  if (!last) nx = lessons[0];
-  else {
-    var free = function (x) { return !isDone(x.id) && !used[x.id]; };
-    for (var i = last.i + 1; i < lessons.length && !nx; i++) if (free(lessons[i])) nx = lessons[i];
-    for (i = 0; i < last.i && !nx; i++) if (free(lessons[i])) nx = lessons[i];
-    if (!nx) allDone = lessons.every(function (x) { return isDone(x.id); });
-  }
-  if (nx) { used[nx.id] = 1; steps.push(card(last ? '📘' : '🚀', last ? T.next : T.start, nx.title, last ? nx.chName : T.whyStart, nx.href)); }
+  if (nx) { steps.push(card(last ? '📘' : '🚀', last ? T.next : T.start, nx.title, last ? nx.chName : T.whyStart, nx.href)); }
   // 3. practice on the chapter in hand
   var chOf = nx || last, practice = box.getAttribute('data-practice');
   if (chOf && practice && (last || nx)) steps.push(card('🎯', T.practise, chOf.chName, fill(T.whyPractise, chOf.chName), practice + '&chapter=' + encodeURIComponent(chOf.ch)));
@@ -85,8 +46,22 @@
   html += '<div class="jr-steps">' + steps.join('') + '</div>';
   if (!last) html += '<p class="tool-mini">' + esc(T.empty) + '</p>';
   html += '<p class="today-more"><a href="' + esc(box.getAttribute('data-journey')) + '">' + esc(T.all) + ' →</a></p>';
+  var doc = J.doc(), whoText = T.young ? 'em' : 'bạn';
+  doc.effort = J.read('lm-effort', {});
+  var week = window.lmPlan.week(doc, Date.now()), parts = [];
+  function add(n, icon, vn, en) {
+    if (n) parts.push(icon + ' ' + n + ' ' + (vi ? vn : en.replace('(s)', n === 1 ? '' : 's')));
+  }
+  add(week.days, '🗓', 'ngày học', 'study day(s)');
+  add(week.completed.length, '✅', 'bài xong', 'lesson(s) finished');
+  add(week.hint, '💡', 'câu đúng sau gợi ý', 'correct after hints');
+  add(week.improved, '↗', 'lần tăng điểm', 'improved score(s)');
+  var line = parts.length ? (vi ? 'Tuần này của ' + whoText + ' · ' : 'Your week · ') + parts.join(' · ') :
+    (vi ? 'Tuần mới bắt đầu rồi, ' + whoText + ' học một bài là đã có ngày đầu tiên!' : 'A fresh week! One lesson gives you your first study day.');
+  html += '<a class="week-link" href="' + esc(box.dataset.journey) + '#jr-week">' + esc(line) + '</a>';
   box.innerHTML = html;
   box.hidden = false;
+  if (!last && !(doc.log || []).length && !Object.keys(doc.done).length) window.lmSay(box.querySelector('.tool-mini'));
   var who = box.querySelector('.today-who');
   if (who) who.addEventListener('click', function () { window.lmMe.open(who); });
   if (location.hash === '#hom-nay') box.scrollIntoView({ block: 'start' });

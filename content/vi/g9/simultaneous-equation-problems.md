@@ -402,6 +402,15 @@ Vậy quãng đường từ nhà đến trường dài $9$ km và Hà cần $0{,
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $x+y=12,\ x=7\Rightarrow y=?$
+= $5$
+? Điền dấu hoặc số thích hợp. $3x+2y=31,\ y=5\Rightarrow x=?$
+= $7$
+? Điền dấu hoặc số thích hợp. $s=vt,\ v=4,\ t=3\Rightarrow s=?$
+= $12$
+:::
+
 :::quiz
 ::mc TH
 Hai số có tổng bằng $50$ và hiệu bằng $14$. Số nhỏ hơn là

@@ -368,6 +368,15 @@ $$B=(\sqrt2-1)+(\sqrt3-\sqrt2)+\dots+(3-\sqrt8)=3-1=2.$$
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt{50}=?\sqrt2$
+= $5$
+? Điền dấu hoặc số thích hợp. $\sqrt{16/9}=?$
+= $4/3$
+? Điền dấu hoặc số thích hợp. $2\sqrt3+\sqrt3=?\sqrt3$
+= $3$
+:::
+
 :::quiz
 ::mc TH
 Giá trị rút gọn của $\sqrt{48}-\sqrt{12}$ là

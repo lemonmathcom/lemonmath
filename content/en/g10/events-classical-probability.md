@@ -527,3 +527,35 @@ A tour group of $12$ people includes $5$ people from Hanoi. Three people are cho
 ::key 0.84
 $n(\Omega)=\binom{12}{3}=220$. The complement "nobody from Hanoi" has $\binom{7}{3}=35$ outcomes. So $P=1-\dfrac{35}{220}=\dfrac{37}{44}\approx0.84$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $\Omega=\{1,2,3,4\},A=\{2,4\}$.
+Step 1. $n(\Omega)=4$.
+Step 2. $n(A)=4$.
+Step 3. $1\notin A$.
+Step 4. $4\in A$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $A=\{2,4\}$.
+
+Step 2 is incorrect. The correct step is $n(A)=2$.
+:::
+
+:::story
+Two friends play a game for a prize. Each player has the same chance of winning each round, and the rounds are independent. The first to win three rounds gets the whole bag of sweets. An is leading Binh by two rounds to one when their ride arrives. They have to stop. What would be a fair way to share the sweets?
+
+This is a small version of a puzzle that has occupied many minds. In the summer of 1654, Blaise Pascal and Pierre de Fermat exchanged letters about probability. One question concerned how to divide the stakes when a game was interrupted.
+
+You might suggest dividing the prize according to the rounds already won. Now look ahead at the rounds still to come. An needs just one more win. Binh needs two wins in a row. Imagine tossing a fair coin twice, even if the first toss has already settled the contest.
+
+Write down a winner for each toss. There are four equally likely pairs. An then An, An then Binh, Binh then An, and Binh then Binh. Only the last pair gives Binh the prize. When An wins the first round, the second toss simply keeps our way of counting consistent.
+
+Sharing according to the chances of winning gives An three quarters and Binh one quarter. Try explaining to both players why you counted a round that might never take place. That explanation is where the classical definition of probability you have just studied makes a real difference to the game.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/) · [University of California, Irvine](https://sites.socsci.uci.edu/~bskyrms/bio/readings/pascal_fermat.pdf#page=15)</small>
+:::

@@ -2,29 +2,27 @@
 title: Cubes and cuboids
 description: Learn to spot cubes and cuboids, know that each has 6 faces, and say whether the faces are squares or rectangles.
 minutes: 15
+young: true
 ---
 
 :::goals
-- Spot cubes and cuboids.
-- Know that each has $6$ faces and name the shape of the faces.
-- Find these solid shapes in things around you.
+- Recognise cubes and cuboids.
 :::
 
-You have a dice and a box of chalk. Both are solid shapes, not flat like a sheet of paper. How are they different, and what do you call them?
+## Dice and a box
 
-You have already learned addition and subtraction. Now we turn to things you can hold in your hand, like a dice or a box of chalk. Once you know what these shapes are called and how to spot them, you will see them everywhere around you.
+:::objects Dice and a box
+🎲 2
+📦 1
+:::
 
-## Let's explore
+Turn a die. Every face is a square. Compare it with a shoe box.
 
-Pick up the dice and run your fingers over each of its flat faces.
+A cube has $6$ equal square faces. A cuboid has $6$ rectangular faces.
 
-- The dice has $6$ faces.
-- Each face is a square, and the squares are all the same.
+## Look closely 1
 
-Now do the same with the box of chalk: pick it up and feel each face.
-
-- The chalk box also has $6$ faces.
-- Each face is a rectangle.
+What do you notice?
 
 :::diagram A cube
 alt: A drawing of a cube seen from an angle; visible edges are solid lines and hidden edges are dashed lines
@@ -50,269 +48,70 @@ segment E F dashed
 segment E H dashed
 :::
 
-:::theorem Two familiar solid shapes
-1. A cube has $6$ faces, and each face is a square. For example: a dice.
-2. A cuboid has $6$ faces, and each face is a rectangle. For example: a chalk box, a milk carton.
-3. Squares and rectangles are flat shapes, but cubes and cuboids are solid shapes.
+## Try together 1
+
+:::example What shape is a die?
+Its square faces match. It is a cube.
 :::
 
-Why is looking at the faces enough? Because the shape of the faces tells you the name of the solid. Square faces mean a cube. Rectangle faces mean a cuboid.
+## Try together 2
 
-## Examples
-
-We start with something you have just held: the dice.
-
-:::example A dice
-What solid shape is a dice?
-
-![A cube-shaped die shown with three visible faces](/assets/img/g1/g1-cubes-and-cuboids-01.svg)
-
-**Solution.** Every face of the dice is a square, and they are all the same.
-
-So the dice is a cube.
+:::example What shape is a shoe box?
+It has rectangular faces. It is a cuboid.
 :::
 
-A milk carton is another solid shape you know well. Let us name it.
+## Your turn
 
-:::example A milk carton
-A milk carton has $6$ faces. All the faces are rectangles. What solid shape is it?
+:::exercise
+How many faces has a cube?
 
-![A rectangular milk carton with a straw](/assets/img/g1/g1-cubes-and-cuboids-02.svg)
+::hint
+Turn a box and look at each face.
 
-**Solution.** A solid shape whose faces are rectangles is a cuboid.
-
-So the milk carton is a cuboid.
+::solution
+Three opposite pairs make $6$ faces.
 :::
 
-There is one more thing to find out: how many faces a cube has. Count slowly, one face at a time, so that none is missed.
+:::exercise
+What shape is one face of a die?
 
-:::example Counting faces
-How many faces does a cube have?
+::hint
+Turn a box and look at each face.
 
-**Solution.** Count the faces of the dice: the top, the bottom and four faces around. You count: "one, two, three, four, five, six".
-
-So a cube has $6$ faces.
+::solution
+Four equal sides and four square corners make a square.
 :::
 
-Here the solid shapes meet the addition you already know. Read the word "altogether" in the question carefully.
+## Two more to try
 
-:::example Stacking blocks
-You have $5$ cubes and $3$ cuboids. How many solid shapes do you have altogether?
+:::exercise
+How many faces has a closed shoe box?
 
-**Solution.** "Altogether" means putting together, so we add:
-$$5+3=8\ \text{(solid shapes)}.$$
-So you have $8$ solid shapes.
+::hint
+Turn a box and look at each face.
+
+::solution
+Top, bottom and four sides make $6$.
 :::
 
-:::warning Mistakes to watch out for
-- **Mixing up a flat shape and a solid shape.** Many children mix these up at first. Wrong: a square drawn on paper is a cube. Why it is wrong: a square is flat, and you cannot hold it like a block. Right: a square is a flat shape; a dice is a cube.
-- **Mixing up a cuboid and a cube.** **Incorrect** a chalk box is a cube because it has $6$ faces. **Why?** a cube has $6$ faces too, but the faces of a chalk box are rectangles, not equal squares. **Correction** a chalk box is a cuboid.
-- **Missing some faces.** **Incorrect** a cube has $4$ faces. **Why?** You forgot the top and the bottom. Counting in order helps you not to miss any. **Correction** It has $6$ faces.
-:::
+:::exercise
+Join two matching cubes face to face. What do you get?
 
-## Key terms
+::hint
+Turn a box and look at each face.
 
-:::terms
-- cube | khối lập phương
-- cuboid | khối hộp chữ nhật
-- face | mặt
-- solid shape | hình khối
-- flat shape | hình phẳng
-- dice | xúc xắc
+::solution
+A longer box. It is a cuboid.
 :::
 
 ## Summary
 
-- A cube has $6$ square faces (a dice).
-- A cuboid has $6$ rectangle faces (a chalk box, a milk carton).
-- Squares and rectangles are flat shapes; cubes and cuboids are solid shapes.
+- A cube has $6$ equal square faces.
+- A cuboid has $6$ rectangular faces.
 
-Back to the opening question: a dice is a cube and a chalk box is a cuboid, and the faces tell you which is which. Look around you and see how many of these solid shapes you can find.
+## Check yourself
 
-## Practice
-
-**A question to start with.** Which faces can the die rest on?
-
-:::exercise
-What solid shape is a dice?
-
-::hint
-**What you need:** a solid shape with square faces, all the same, is a cube.
-
-**Steps:**
-1. What shape are the faces of a dice?
-2. Choose the name.
-
-::solution
-A dice has $6$ faces, and all its faces are equal squares.
-
-A solid whose faces are all equal squares is a cube.
-
-So a dice is a cube.
-
-**Answer.** A cube.
-:::
-
-:::exercise
-What solid shape is a chalk box?
-
-::hint
-**What you need:** a solid shape with rectangle faces is a cuboid.
-
-**Steps:**
-1. What shape are the faces of a chalk box?
-2. Choose the name.
-
-::solution
-The faces of a chalk box are rectangles.
-
-A solid whose faces are rectangles is a cuboid.
-
-So a chalk box is a cuboid.
-
-**Answer.** A cuboid.
-:::
-
-:::exercise
-Remember the last lesson: work out $9-5$. Then check with addition.
-
-::hint
-**What you need:** count back five numbers from $9$; check with addition.
-
-**Steps:**
-1. Count back: eight, seven, six, five, four.
-2. Work out $\square+5$.
-
-::solution
-To work out $9-5$, we count back $5$ from $9$: $8$, $7$, $6$, $5$, $4$. Counting back $5$ times gives $4$, so $9-5=4$.
-
-Check with addition: $4+5=9$. Correct.
-
-So $9-5=4$.
-
-**Answer.** $9-5=4$.
-:::
-
-:::exercise
-a) What shape are the faces of a cube?
-b) What shape are the faces of a cuboid?
-
-::hint
-**What you need:** remember the faces of a dice and a chalk box.
-
-**Steps:**
-1. Feel the faces of a dice.
-2. Feel the faces of a chalk box.
-
-::solution
-a) A cube has faces that are all squares, so the faces of a cube are squares.
-
-b) A cuboid has faces that are rectangles, so the faces of a cuboid are rectangles.
-
-So a) the faces of a cube are squares; b) the faces of a cuboid are rectangles.
-
-**Answer.** a) Squares. b) Rectangles.
-:::
-
-:::exercise
-Nam says: "A chalk box is a cube because it has $6$ faces." Is Nam right? Why?
-
-::hint
-**What you need:** the faces of a cube are equal squares.
-
-**Steps:**
-1. Are the faces of a chalk box long and short?
-2. Choose the right name.
-
-::solution
-A cube has $6$ faces, but a cuboid also has $6$ faces. So having $6$ faces is not enough to say that a chalk box is a cube.
-
-The faces of a chalk box are rectangles, not squares. A cube must have faces that are squares.
-
-So Nam is wrong; a chalk box is a cuboid.
-
-**Answer.** No. A chalk box is a cuboid.
-:::
-
-:::exercise
-Mai says: "A square drawn on paper is a cube." Where did Mai go wrong? Say it correctly.
-
-::hint
-**What you need:** a square is a flat shape; a cube is a solid shape.
-
-**Steps:**
-1. Can you hold a square drawn on paper like a dice?
-2. Say it correctly.
-
-::solution
-A square drawn on paper is a flat shape, so Mai is wrong to call it a cube.
-
-A cube is a solid shape with $6$ square faces, like a dice.
-
-So the correct statement is: a square drawn on paper is a flat shape; a dice is a cube.
-
-**Answer.** A square is a flat shape; a dice is a cube.
-:::
-
-:::exercise
-The table shows how many things are on a shelf:
-
-| Thing | Dice | Biscuit boxes | Pencil cases |
-|---|---|---|---|
-| Number | $4$ | $3$ | $2$ |
-
-![A shelf with dice, snack boxes and pencil cases](/assets/img/g1/g1-cubes-and-cuboids-03.svg)
-
-a) How many cubes are there?
-b) How many cuboids are there altogether?
-
-::hint
-**What you need:** a dice is a cube; a biscuit box and a pencil case are cuboids.
-
-**Steps:**
-1. Find the number of dice.
-2. Put the biscuit boxes and pencil cases together.
-
-::solution
-By the table, the shelf has $4$ dice, $3$ biscuit boxes and $2$ pencil cases.
-
-a) A dice is a cube. There are $4$ dice, so there are $4$ cubes.
-
-b) Biscuit boxes and pencil cases are cuboids. The number of cuboids is
-$$3+2=5\ \text{(cuboids)}.$$
-
-So a) there are $4$ cubes; b) there are $5$ cuboids altogether.
-
-**Answer.** a) $4$ cubes. b) $5$ cuboids.
-:::
-
-:::exercise Challenge
-You put two cubes side by side to make a long block. What solid shape is the new block? What shape is its long face?
-
-![Two equal cubes joined face to face to form a longer solid](/assets/img/g1/g1-cubes-and-cuboids-04.svg)
-
-::hint
-**What you need:** two squares side by side make a rectangle.
-
-**Steps:**
-1. Put two squares side by side. What shape do you get?
-2. Choose the name of the solid shape.
-
-::solution
-The two equal cubes are placed face to face to make a long block.
-
-The long face is made of two squares joined together, so the long face is a rectangle.
-
-*Check.* The new block looks like a chalk box. Correct.
-
-So the new block is a cuboid, and its long face is a rectangle.
-
-**Answer.** A cuboid; its long face is a rectangle.
-:::
-
-## Mini test
-
-:::quiz
+:::quiz kids
 ::mc NB
 A dice is the shape of a
 A. cuboid.
@@ -323,40 +122,13 @@ D. cannot tell.
 The faces of a dice are equal squares.
 
 ::mc NB
-A long pencil case has rectangle faces. It is the shape of a
-A. cube.
-B. not a solid shape.
-C. cuboid.
-D. cannot tell.
-::key C
-A solid shape with rectangle faces is a cuboid. Option A is the mistake of mixing it up with a dice.
-
-::mc NB
 Each face of a cube is a
 A. circle.
 B. triangle.
 C. rectangle.
 D. square.
 ::key D
-The faces of a cube are squares. Option C mixes it up with a cuboid.
-
-::mc TH
-Which thing is the shape of a cuboid?
-A. A ball.
-B. A biscuit box.
-C. A dice.
-D. A clock face.
-::key B
-A biscuit box has rectangle faces. A dice is a cube.
-
-::tf NB NB TH NB
-Look at these solid shapes.
-a) A dice is a cube.
-b) The faces of a cube are circles.
-c) A chalk box is the shape of a cuboid.
-d) A cuboid has $4$ faces.
-::key T F T F
-a) True. b) False: the faces are squares. c) True. d) False: a cuboid has $6$ faces.
+The faces of a cube are squares.
 
 ::sa NB
 How many faces does a cube have?
@@ -367,4 +139,12 @@ Count: the top, the bottom and four faces around, $6$ faces in all.
 You have $3$ cubes and $4$ cuboids. How many solid shapes do you have altogether?
 ::key 7
 Put together: $3+4=7$.
+:::
+
+## Play with your family
+
+:::game
+1. Find a biscuit box and a die.
+2. Trace their faces on paper.
+3. Compare the outlines.
 :::

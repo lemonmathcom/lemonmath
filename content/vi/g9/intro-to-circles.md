@@ -297,6 +297,15 @@ Vậy $MA$ lớn nhất bằng $8$ cm ($A$ trùng $A_2$), nhỏ nhất bằng $2
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $d=2r,\ r=4\Rightarrow d=?$
+= $8$
+? Điền dấu hoặc số thích hợp. $r=3\Rightarrow\pi r^2=?$
+= $9\pi$
+? Đường kính bằng bao nhiêu nếu bán kính bằng $5$?
+= $10$
+:::
+
 :::quiz
 ::mc NB
 Cho đường tròn $(O; 6\text{ cm})$ và điểm $M$ với $OM=5$ cm. Khẳng định nào sau đây đúng?

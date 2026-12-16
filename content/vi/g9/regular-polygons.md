@@ -372,6 +372,15 @@ Vậy cạnh bát giác đều là $10\sqrt2-10\approx4{,}14$ cm.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $360^\circ/6=?$
+= $60^\circ$
+? Điền dấu hoặc số thích hợp. $180^\circ-60^\circ=?$
+= $120^\circ$
+? Điền dấu hoặc số thích hợp. $360^\circ/4=?$
+= $90^\circ$
+:::
+
 :::quiz
 ::mc NB
 Số đo mỗi góc của lục giác đều là

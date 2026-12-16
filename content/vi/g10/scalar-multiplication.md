@@ -38,6 +38,7 @@ Ta quy ước $0\vec{a} = \vec{0}$ và $k\vec{0} = \vec{0}$.
 :::
 
 :::diagram Các vectơ $\vec{a}$, $2\vec{a}$ và $-\frac{1}{2}\vec{a}$
+drag: scale
 alt: Ba mũi tên song song. Mũi tên a hướng sang phải. Mũi tên 2a hướng sang phải và dài gấp đôi. Mũi tên -a/2 hướng sang trái và dài bằng một nửa.
 point P 0,0 ""
 point Q 2,0 ""
@@ -571,4 +572,22 @@ Ta cần $\vec{v}=t\vec{u}$: so sánh hệ số của $\vec{b}$ được $-2t=4$
 Tam giác $ABC$ có $AB=4$, $AC=6$, $\widehat{BAC}=60^\circ$ và trọng tâm $G$. Tính $AG$ (làm tròn đến hàng phần mười).
 ::key 2,9
 Với $M$ là trung điểm của $BC$: $\overrightarrow{AG}=\dfrac23\overrightarrow{AM}=\dfrac13(\overrightarrow{AB}+\overrightarrow{AC})$. Dựng hình bình hành $ABDC$ thì $AD^2=4^2+6^2-2\cdot4\cdot6\cos120^\circ=76$, nên $AG=\dfrac{AD}{3}=\dfrac{\sqrt{76}}{3}\approx2{,}91$, làm tròn được $2{,}9$.
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $u=(2,-3),k=-2$.
+Bước 1. $k\cdot2=-4$.
+Bước 2. $k(-3)=6$.
+Bước 3. $ku=(-4,-6)$.
+Bước 4. $k<0$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét $(-2)(-3)=6$.
+
+Bước 3 sai. Viết đúng là $ku=(-4,6)$.
 :::

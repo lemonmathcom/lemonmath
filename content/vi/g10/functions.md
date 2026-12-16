@@ -547,3 +547,21 @@ Một công ty nước tính giá $8$ nghìn đồng mỗi m³ cho $10$ m³ đ�
 ::key 18
 $10$ m³ đầu tiên giá $80$ nghìn đồng $<176$, nên lượng nước $x>10$ và $80+12(x-10)=176\iff 12(x-10)=96\iff x=18$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $f(x)=x^2-3$.
+Bước 1. $f(-2)=-4-3$.
+Bước 2. $f(0)=-3$.
+Bước 3. $f(1)=-2$.
+Bước 4. $f(2)=1$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $(-2)^2=4$.
+
+Bước 1 sai. Viết đúng là $f(-2)=4-3=1$.
+:::

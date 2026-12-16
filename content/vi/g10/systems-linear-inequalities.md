@@ -77,6 +77,7 @@ Vậy miền nghiệm là tứ giác có các đỉnh $(0; 0)$, $(3; 0)$, $(3; 1
 :::
 
 :::graph Miền nghiệm của hệ ở Ví dụ 2
+drag: system
 alt: Một tứ giác được tô màu có các đỉnh (0; 0), (3; 0), (3; 1) và (0; 4)
 x: -1..6
 y: -1..6
@@ -569,4 +570,36 @@ Với $x=0, 1, 2, 3$, số giá trị của $y$ lần lượt là $4, 3, 2, 1$. 
 Một tiệm bánh làm $x$ mẻ bánh mì và $y$ mẻ bánh ngọt mỗi ngày. Mỗi mẻ bánh mì cần $3$ kg bột và $1$ giờ lò; mỗi mẻ bánh ngọt cần $2$ kg bột và $2$ giờ lò. Mỗi ngày tiệm có $18$ kg bột và $10$ giờ lò. Mỗi mẻ bánh mì lãi $500$ nghìn đồng, mỗi mẻ bánh ngọt lãi $400$ nghìn đồng. Tiền lãi lớn nhất trong một ngày là bao nhiêu nghìn đồng?
 ::key 3200
 Hệ: $3x+2y\le 18$, $x+2y\le 10$, $x, y\ge 0$, với các đỉnh $(0; 0)$, $(6; 0)$, $(4; 3)$, $(0; 5)$. Lãi $F=500x+400y$ tại các đỉnh là $0$, $3000$, $3200$, $2000$; lớn nhất là $3200$ nghìn đồng (làm $4$ mẻ bánh mì, $3$ mẻ bánh ngọt).
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $x+y\le3,\ x-y>0,\ M(1,2)$.
+Bước 1. $1+2=3$.
+Bước 2. $1-2=-1$.
+Bước 3. $-1>0$.
+Bước 4. $3\le3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét $1<2$.
+
+Bước 3 sai. Viết đúng là $-1<0$.
+:::
+
+:::story
+George Dantzig kể rằng hồi học ở Berkeley, có lần ông đến lớp muộn. Thấy hai bài toán trên bảng, ông chép lại, tưởng đó là bài tập về nhà. Mấy hôm sau ông còn xin lỗi thầy vì làm hơi lâu. Mãi sau ông mới biết mình đã giải được hai vấn đề thống kê còn để ngỏ.
+
+Có một công trình khác của Dantzig mà bạn có thể chạm tới ngay trên giấy kẻ ô. Năm 1947, ông phát triển phương pháp đơn hình để giải những bài toán quy hoạch tuyến tính. Một thử nghiệm thời đầu là tìm khẩu phần đáp ứng các yêu cầu dinh dưỡng với chi phí thấp nhất.
+
+Hãy thử một phiên bản nhỏ do lớp mình đặt ra. Bạn có một tấm bìa và một buổi chiều để làm thiệp cùng nhãn sách. Mỗi chiếc thiệp cần nhiều bìa hơn một chiếc nhãn. Còn nhãn sách phải viết tên từng người nên tốn thời gian. Bạn muốn biết những phương án nào có thể làm xong.
+
+Trên giấy, đánh dấu một điểm cho mỗi cặp số lượng thiệp và nhãn. Gạch đi những phương án cần quá nhiều bìa. Đổi màu bút, gạch đi những phương án vượt thời gian. Nhớ rằng bạn cần số nguyên vì chẳng ai nhận nửa tấm thiệp.
+
+Bây giờ nhìn những chấm còn lại. Nếu lớp muốn tặng quà cho thật nhiều người, bạn sẽ thử chấm nào trước? Miền nghiệm của hệ bất phương trình vừa học giúp bạn biết chính xác nên tìm ở đâu.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Dantzig_George/) · [Stanford University](https://msande.stanford.edu/timeline-mses-history)</small>
 :::

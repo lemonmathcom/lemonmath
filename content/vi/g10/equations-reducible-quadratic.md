@@ -525,3 +525,21 @@ Một con thuyền được kéo vào bờ bằng một sợi dây buộc vào m
 ::key 12
 Đoạn dây là cạnh huyền: $\sqrt{x^2+25}=x+1$ với $x>0$. Bình phương: $x^2+25=x^2+2x+1\iff 2x=24\iff x=12$. Thử lại: $\sqrt{169}=13=12+1$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $\sqrt{x+2}=x$.
+Bước 1. $x\ge0$.
+Bước 2. $x+2=x^2$.
+Bước 3. $x^2-x+2=0$.
+Bước 4. $x=2\Rightarrow\sqrt{4}=2$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét $x^2-(x+2)=0$.
+
+Bước 3 sai. Viết đúng là $x^2-x-2=0$.
+:::

@@ -108,6 +108,7 @@ So the circle is $(x-2)^2+(y-1)^2=5$.
 Picture a ruler laid against the edge of a plate: it touches the plate at exactly one point. A line is **tangent** to a circle when it has exactly one point in common with the circle. The tangent at $M_0$ is perpendicular to the radius $IM_0$, so $\overrightarrow{IM_0}$ is a normal vector of it.
 
 :::graph The tangent to a circle at $M$
+drag: circle
 alt: The circle with centre I(1, 1) and radius 5 and a line touching it at the point M(4, 5)
 x: -5..8
 y: -5..8
@@ -547,4 +548,22 @@ A circle is tangent to a line when $R$ equals the distance from the centre to th
 On a map (units: km), a phone mast stands at the origin $O$ and covers a radius of $10$ km. A road runs along the line $x+y-10=0$. How long, in kilometres, is the stretch of road with signal? (Round to one decimal place.)
 ::key 14.1
 $d=\dfrac{|-10|}{\sqrt2}=5\sqrt2<10$, so the stretch with signal is a chord of length $2\sqrt{100-50}=10\sqrt2\approx14.1$ km.
+:::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $(x-2)^2+(y+1)^2=9$.
+Step 1. $R=9$.
+Step 2. $I=(2,-1)$.
+Step 3. $A=(5,-1)$.
+Step 4. $(5-2)^2+0^2=9$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key A
+Check using $R^2=9$.
+
+Step 1 is incorrect. The correct step is $R=\sqrt9=3$.
 :::

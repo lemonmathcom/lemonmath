@@ -404,6 +404,15 @@ Vậy phương trình đã cho có ba nghiệm $x=-2$, $x=1$ và $x=-1$.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $2x-4=0\Rightarrow x=?$
+= $2$
+? Điền dấu hoặc số thích hợp. $(x-1)(x+3)=0\Rightarrow x\in ?$
+= $\{1,-3\}$
+? Điền điều kiện xác định. $\frac1{x+5}\Rightarrow x\ne ?$
+= $-5$
+:::
+
 :::quiz
 ::mc TH
 Tập nghiệm của phương trình $(x-2)(3x+9)=0$ là

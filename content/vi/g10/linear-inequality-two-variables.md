@@ -65,6 +65,7 @@ Ta bắt đầu với một bất phương trình thật gọn: $x+y\le 3$. Ph�
 **Vì sao như vậy?** Bạn thử đứng ở một điểm trên đường thẳng, giữ $x$ cố định rồi bước dần lên trên, tức là cho $y$ tăng. Tổng $x+y$ cũng tăng theo. Vậy cứ ở phía trên đường thẳng thì $x+y>3$, ở phía dưới thì $x+y<3$. Do đó nghiệm của $x+y\le 3$ là nửa mặt phẳng phía dưới, kể cả đường thẳng (gọi là **bờ**).
 
 :::graph Miền nghiệm của $x+y\le 3$
+drag: half
 alt: Mặt phẳng toạ độ có đường thẳng x+y=3 và nửa mặt phẳng phía dưới đường thẳng được tô màu, chứa gốc toạ độ
 x: -2..6
 y: -2..6
@@ -576,4 +577,22 @@ Thay $x=a$, $y=2$: $3a-2\le7\iff a\le3$. Vậy giá trị lớn nhất của $a$
 Vé xem phim cho học sinh giá $25$ nghìn đồng, vé người lớn giá $40$ nghìn đồng. Một nhóm có $4$ người lớn và có không quá $300$ nghìn đồng. Nhóm có thể mua nhiều nhất bao nhiêu vé học sinh?
 ::key 5
 Gọi $y$ là số vé học sinh: $25y+40\cdot4\le300\iff 25y\le140\iff y\le5{,}6$. Số vé là số tự nhiên nên nhiều nhất là $5$.
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $x+y\le3,M(1,2)$.
+Bước 1. $x_M=1$.
+Bước 2. $y_M=2$.
+Bước 3. $1+2=3$.
+Bước 4. $3\not\leq3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $1+2=3$.
+
+Bước 4 sai. Viết đúng là $3\le3$.
 :::

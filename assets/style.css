@@ -2156,3 +2156,87 @@ body.lm-focus.has-tabbar { padding-bottom: 0; }
   .tabbar, .lesson > .lp-bar, .ly-nav, .ly-all, .lm-say, .lm-try, .lm-try-note, .lm-show, .lm-more, .aha, .pz-sol[hidden] { display: none !important; }
   .ly-screen[hidden], .lm-fold, .lm-hide { display: block !important; }
 }
+
+/* Đợt 3 · G3 */
+@media screen {
+  .path { padding-left: 24px; }
+  .path > li { position: relative; min-width: 0; }
+  .path > li:not(:last-child)::before { content: ""; position: absolute; left: -16px; top: 50%; height: calc(100% + 12px); width: 3px; background: var(--line); }
+  .path > li[data-state=done]::before { background: var(--lvl-ink); }
+  .path .tick { display: none; }
+  .path > li::after, .path-dots i { content: ""; display: block; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--muted); background: var(--surface); }
+  .path > li::after { position: absolute; left: -14.5px; top: 50%; transform: translate(-50%,-50%); }
+  .path > [data-state=done]::after, .path-dots [data-state=done] { background: var(--lvl-ink); border-color: var(--lvl-ink); }
+  .path > [data-state=current]::after, .path-dots [data-state=current] { outline: 2px solid var(--lvl-ink); outline-offset: 2px; }
+  .path > [data-state=review]::after, .path-dots [data-state=review] { background: #FFD43B; border-radius: 3px; }
+  .path-label { display: block; width: fit-content; margin-top: 4px; color: var(--lvl-ink); }
+  .path [aria-current] .path-label { padding: 5px 10px; background: #FFD43B; color: #2B2A33; border-radius: 12px; }
+  .path-dots { display: flex; gap: 7px; margin-top: auto; padding: 6px 3px; flex-wrap: wrap; }
+}
+@media print { .path-dots, .path-label, .path .tick { display: none !important; } }
+
+/* Đợt 3 · T6 */
+.week-link { display: block; padding: 12px 0; min-height: 44px; font-size: .95rem; }
+#jr-week { scroll-margin-top: 6rem; }
+
+/* Đợt 3 · T5 */
+.jr-qr { text-align: center; }
+.jr-qr img { display: block; margin: .6rem auto; background: white; min-width: 200px; }
+@media print { .jr-qr { display: none !important; } }
+
+/* Đợt 3 · N8 */
+.mistake-book { overflow-wrap: anywhere; }
+.mistake-book > summary { cursor: pointer; font: 700 1.15rem var(--head); min-height: 44px; padding-block: 10px; }
+.mistake-book .btn { min-height: 44px; }
+.qz-item:target { outline: 2px solid var(--lvl-ink); scroll-margin-top: 6rem; }
+@media print { .mistake-book .tool-actions { display: none; } }
+
+/* Đợt 3 · G5 */
+.lm-bubble { position: relative; padding: 12px 12px 12px 62px; min-height: 60px; border-radius: 18px; background: var(--surface2); color: var(--ink); overflow-wrap: anywhere; }
+.lm-face { position: absolute; top: 8px; left: 8px; width: 44px; height: 44px; background: url(lemonmath-mark.svg) center/contain no-repeat; }
+.lm-bubble .btn { display: block; min-height: 44px; margin-top: 8px; }
+body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
+@media print { .lm-face, .lm-bubble .btn { display: none !important; } .lm-bubble { padding: 0; min-height: 0; } }
+
+/* Đợt 3 · T11 */
+#week-note { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 18px; width: min(32rem,94vw); white-space: pre-line; overflow-wrap: anywhere; }
+#week-note::backdrop { background: #12152688; }
+#week-note .btn { min-height: 44px; }
+@media print {
+  body:has(#week-note[open]) > :not(#week-note), #week-note .tool-actions { display: none !important; }
+  #week-note[open] { position: static; margin: 0; width: 100%; max-height: none; border: 0; }
+  #week-note::backdrop { background: transparent; }
+}
+
+/* Đợt 3 · T3 */
+.ready { margin-block: 1rem; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.ready > summary { padding: 14px; cursor: pointer; font-weight: 700; }
+.ready-result:not(:empty) { padding: 16px; background: var(--surface2); }
+.ready-result a { display: block; padding: 10px; min-height: 44px; }
+@media print { .ready.prose { display: none !important; } }
+
+/* Đợt 3 · N3 */
+.box-why { padding: 16px; border-inline-start: 4px solid var(--lvl-ink); margin-block: 14px; }
+.box-why > h2 { font-size: 1.2rem; margin: 0; }
+
+/* Đợt 3 · N9 */
+.textbook { font-size: .95rem; line-height: 1.55; margin-block: .4rem; }
+.textbook details { display: none; }
+@media screen and (max-width: 720px) {
+  .textbook details { display: block; }
+  .textbook > small { display: none; }
+  .textbook summary { cursor: pointer; padding-block: 10px; min-height: 44px; font-size: .89rem; }
+}
+
+/* Đợt 3 · N5 */
+.box-story > summary { min-height: 44px; cursor: pointer; padding: 12px; font-weight: 700; }
+@media print { .box-story::details-content { content-visibility: visible; display: block; } .box-story > .box-body { display: block !important; } }
+
+/* Đợt 4 · T4 */
+.drag-read { display: block; white-space: pre-line; overflow-wrap: anywhere; font-weight: 700; padding: 8px; }
+.lmg-live:has(.drag-read) .lmg-board { touch-action: none; }
+.lmg-live:has(.drag-read) input[type=range] { min-height: 44px; width: min(75%,18rem); vertical-align: middle; }
+.lmg-live:has(.drag-read) label { display: block; }
+.lmg-board [tabindex]:focus-visible { outline: 3px solid var(--lvl-ink); }
+
+.lmg-live:has(.drag-read) .lmg-tools { position: static; justify-content: flex-end; margin-bottom: 6px; }

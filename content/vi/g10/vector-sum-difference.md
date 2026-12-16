@@ -60,6 +60,7 @@ $$\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{OC}.$$
 **Vì sao?** Trong hình bình hành $OACD$ có $\overrightarrow{AC} = \overrightarrow{OD}$. Thay vào rồi dùng quy tắc ba điểm: $\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{OA} + \overrightarrow{AC} = \overrightarrow{OC}$.
 
 :::diagram Quy tắc hình bình hành
+drag: sum
 alt: Hình bình hành có các đỉnh O, A, C, D. Các mũi tên a từ O đến A và b từ O đến D cùng xuất phát từ O, còn đường chéo a+b đi từ O đến C.
 point O 0,0 below-left
 point A 4,0 below-right
@@ -593,4 +594,22 @@ $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$, nên tổng bằn
 Hai lực có độ lớn $30$ N và $40$ N cùng tác động vào một điểm và tạo với nhau góc $60^\circ$. Tính độ lớn của hợp lực theo niutơn (làm tròn đến hàng đơn vị).
 ::key 61
 Hợp lực là đường chéo của hình bình hành dựng trên hai lực; trong tam giác tạo bởi hai cạnh $30$, $40$ và đường chéo, góc xen giữa là $180^\circ-60^\circ=120^\circ$. Theo định lí côsin, $F^2=900+1600-2\cdot30\cdot40\cos120^\circ=3700$, nên $F\approx60{,}8$, làm tròn được $61$ N.
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $u=(2,1),v=(3,4)$.
+Bước 1. $2+3=5$.
+Bước 2. $1+4=5$.
+Bước 3. $u-v=(1,3)$.
+Bước 4. $u+v=(5,5)$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key C
+Kiểm tra lại bằng nhận xét $(2-3,1-4)=(-1,-3)$.
+
+Bước 3 sai. Viết đúng là $u-v=(-1,-3)$.
 :::

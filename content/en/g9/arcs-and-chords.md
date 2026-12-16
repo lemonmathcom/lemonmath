@@ -328,6 +328,15 @@ So the distance between the chords is $2$ cm or $14$ cm.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $360^\circ-120^\circ=?$
+= $240^\circ$
+? Fill the gap. $180^\circ/2=?$
+= $90^\circ$
+? Fill the gap. $r=6\Rightarrow 2r=?$
+= $12$
+:::
+
 :::quiz
 ::mc TH
 An angle at the centre has $\angle AOB=50^\circ$. The major arc $AB$ measures

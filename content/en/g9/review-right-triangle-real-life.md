@@ -350,6 +350,15 @@ Let $h$ (m) be the height of the tower. We have $AH=h\sqrt3$ and $BH=h$. Since $
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\tan45^\circ=?$
+= $1$
+? Fill the gap. $20\sin30^\circ=?$
+= $10$
+? Fill the gap. $\sqrt{5^2+12^2}=?$
+= $13$
+:::
+
 :::quiz
 ::mc TH
 Triangle $ABC$ is right-angled at $A$ with $AB=3$ and $AC=4$. The value of $\sin C$ is

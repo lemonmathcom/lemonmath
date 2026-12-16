@@ -338,6 +338,15 @@ Vậy diện tích hình viên phân khoảng $3{,}26$ cm².
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $2\pi\cdot5=?$
+= $10\pi$
+? Điền dấu hoặc số thích hợp. $\pi\cdot4^2=?$
+= $16\pi$
+? Điền dấu hoặc số thích hợp. $\frac{90}{360}\cdot16\pi=?$
+= $4\pi$
+:::
+
 :::quiz
 ::mc TH
 Độ dài cung $40^\circ$ của đường tròn bán kính $9$ cm là

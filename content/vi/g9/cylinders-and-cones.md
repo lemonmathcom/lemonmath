@@ -440,6 +440,15 @@ Vậy $r=10$ cm, $h=10\sqrt3\approx17{,}32$ cm và $V\approx1814$ cm³.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\pi\cdot3^2=?$
+= $9\pi$
+? Điền dấu hoặc số thích hợp. $9\pi\cdot4=?$
+= $36\pi$
+? Điền dấu hoặc số thích hợp. $\frac13\cdot36\pi=?$
+= $12\pi$
+:::
+
 :::quiz
 ::mc NB
 Diện tích xung quanh của hình trụ có bán kính đáy $2$ cm, chiều cao $5$ cm là

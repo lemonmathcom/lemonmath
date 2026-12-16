@@ -626,7 +626,7 @@ function shell(o) {
     '<div class="layout">\n' + side +
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
-    '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + mascot({ cls: 'foot-mark' }) + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
+    '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
     '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></div>\n</footer>\n' +
     tabbar +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
@@ -973,7 +973,7 @@ function gradeTools(lang, d, g) {
 function todayBox(lang, d, g, full) {
   if (!full || g.exam) return '';
   const X = UI[lang].today, practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
-  const t = { h: X.h, review: X.review, next: X.next, start: X.start, practise: X.practise, all: X.all, who: X.who, whyReview: X.whyReview('{x}'), whyFresh: X.whyFresh('{x}'), whyFresh1: X.whyFresh1,
+  const t = { young: g.n <= 5, h: X.h, review: X.review, next: X.next, start: X.start, practise: X.practise, all: X.all, who: X.who, whyReview: X.whyReview('{x}'), whyFresh: X.whyFresh('{x}'), whyFresh1: X.whyFresh1,
     whyStart: X.whyStart, whyPractise: X.whyPractise('{x}'), allDone: X.allDone, empty: X.empty };
   return '<section id="hom-nay" class="today-card" hidden aria-labelledby="hom-nay-h" data-journey="' + relDir(d, journeyDir(lang)) + '"' +
     (practice ? ' data-practice="' + relDir(d, toolDir(lang, practice)) + '?grade=g' + g.n + '&amp;level="' : '') + " data-t='" + JSON.stringify(t).replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;') + "'></section>\n";
@@ -996,7 +996,7 @@ function gradePage(lang, g) {
   const upCrumb = g.exam ? '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a>' : '';
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + upCrumb + '</nav>\n' +
     '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(gName(lang, g)) + '</h1>' +
-    '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: full ? 'happy' : 'wow' }) + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
+    '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + '<img class="grade-mascot" src="' + relDir(d, 'assets') + 'lemonmath-mark.svg" alt="" aria-hidden="true">' + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
     (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
@@ -1010,7 +1010,7 @@ function gradePage(lang, g) {
   const desc = starter ? starter.description : g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: desc, body, level: g.level, noindex: !full,
-    styles: skills ? [checks.style] : [], scripts: full && !g.exam ? ['assets/today.js'] : [],
+    styles: skills ? [checks.style] : [], scripts: full && !g.exam ? ['assets/plan.js', 'assets/path.js', 'assets/today.js'] : [],
     side: full ? { grade: g } : null,
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(d) }])].concat(full ? [{
       '@context': 'https://schema.org', '@type': 'Course', name: gTitle, description: desc, url: abs(d), inLanguage: LANG[lang].htmlLang,
@@ -1019,10 +1019,24 @@ function gradePage(lang, g) {
   }), maxDay([vectors && isoDay(gitDate('tools/grade-10-starter.js'))].concat(...g.chapters.map((c) => c.lessons.map((l) => l.content[lang].modified)))), !full);
 }
 
+function chapterIntro(lang, ch, d) {
+  const rel = 'content/' + lang + '/chapters/g' + ch.grade.n + '/' + ch.id + '.md';
+  const file = path.join(ROOT, rel);
+  if (!fs.existsSync(file)) return '';
+  const { body } = parseFront(fs.readFileSync(file, 'utf8'), rel);
+  const { html } = render(body, { marked, katex, lang, warn: m => warn(rel + ': ' + m) });
+  const quiz = html.indexOf('<section class="box box-quiz"');
+  if (quiz < 0) return resolveLinks(html, d, lang, rel);
+  const heading = lang === 'vi' ? 'Bạn đã sẵn sàng cho chương này? · 5 câu, khoảng 3 phút' : 'Ready for this chapter? · 5 questions, about 3 minutes';
+  return resolveLinks(html.slice(0, quiz) + '<details class="ready prose"><summary>🧭 ' + heading + '</summary>' +
+    html.slice(quiz).replace('data-quiz', 'data-quiz data-nolog data-ready') + '</details>', d, lang, rel);
+}
+
 function chapterPage(lang, ch) {
   const T = UI[lang], d = chapterDir(lang, ch), alt = chapterDir(other(lang), ch), g = ch.grade;
   const formulas = checks.chapter(lang, ch.id, checkHref(lang, d));
   const skills = ch.id === 'skills-core';
+  const extra = chapterIntro(lang, ch, d);
   const intro = skills ? checks.copy[lang].chapterDesc : ch.summary[lang];
   const items = ch.lessons.map((l) =>
     '<li><a href="' + relDir(d, lessonDir(lang, l)) + '" data-lesson="' + l.id + '"><span class="tick" aria-hidden="true"></span>' +
@@ -1032,10 +1046,10 @@ function chapterPage(lang, ch) {
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(intro) + '</p></div></header>\n' + pageActions(lang, d) +
-    formulas +
+    formulas + extra +
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
-    '<ol class="lesson-list">\n' + items + '\n</ol>\n' +
-    (hasReview(ch) ? '<a class="review-card" href="' + relDir(d, reviewDir(lang, ch)) + '"><b>📝 ' + esc(T.review.cardH) + '</b><span>' + esc(T.review.cardText) + '</span></a>\n' : '') +
+    '<ol class="lesson-list path">\n' + items +
+    (hasReview(ch) ? '<li><a href="' + relDir(d, reviewDir(lang, ch)) + '"><span class="tick" aria-hidden="true"></span><span class="ll-title">📝 ' + esc(T.review.cardH) + '</span></a></li>' : '') + '</ol>\n' +
     levelPractice(lang, d, ch, 'lp-chapter') +
     chapterHandbookLinks(lang, d, ch) +
     (ch.pack && ch.pack[lang] ? '<p class="pack-link"><a href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(T.review.packLink) + '</a> <small>' + esc(T.review.packNote) + '</small></p>\n' : '') +
@@ -1043,6 +1057,7 @@ function chapterPage(lang, ch) {
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
+    math: !!extra, scripts: ['assets/plan.js', 'assets/path.js'],
     styles: formulas || skills ? [checks.style] : [],
     side: { grade: g, chapter: ch.id },
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(d) }])]
@@ -1156,6 +1171,17 @@ function paperHead(lang, meta) {
     '<p class="paper-rights">' + P.rights + '</p></aside>\n';
 }
 
+function textbookLine(lang, id) {
+  if (lang !== 'vi') return '';
+  const row = require('../data/textbooks.json')[id];
+  if (!row) return '';
+  const series = { kntt: 'Kết nối tri thức', ctst: 'Chân trời sáng tạo', cd: 'Cánh Diều' };
+  const text = Object.keys(series).filter(k => row[k]).map(k => series[k] + ' – ' + esc(row[k])).join(' · ');
+  if (!text) return '';
+  return '<div class="textbook"><small>📚 Trong sách giáo khoa · ' + text +
+    '</small><details><summary>📚 Bài này trong sách giáo khoa</summary>' + text + '</details></div>';
+}
+
 function lessonPage(lang, ls) {
   const T = UI[lang], d = lessonDir(lang, ls), alt = lessonDir(other(lang), ls), ch = ls.chapter, g = ls.grade;
   const C = ls.content[lang], r = C.rendered, meta = C.meta;
@@ -1170,10 +1196,13 @@ function lessonPage(lang, ls) {
     : '';
   const isPaper = meta.type === 'paper';
   const paperText = isPaper || meta.type === 'test' || meta.type === 'exam';
-  const miniTests = paperText || young || meta.type === 'guide' ? null : renderMiniTests(C.body, gFolder(g) + '/' + ls.id, {
+  const miniTests = paperText || young || meta.type === 'guide' ? null : renderMiniTests(C.body.split(/^:::quiz (?:Tìm lỗi sai|Spot the mistake)/m)[0], gFolder(g) + '/' + ls.id, {
     marked, katex, lang, warn: (m) => warn(C.rel + ' (mini test): ' + m)
   });
-  const lessonHtml = r.html + (miniTests ? miniTests.html : '');
+  // New quizzes follow even the generated tests, preserving journal indices.
+  const spot = r.html.indexOf('<section class="box box-quiz" data-quiz data-spot');
+  const splitAt = spot < 0 ? r.html.length : spot;
+  const lessonHtml = r.html.slice(0, splitAt) + (miniTests ? miniTests.html : '') + r.html.slice(splitAt);
   const quizCount = (lessonHtml.match(/<section class="box box-quiz(?: qz-kids)?" data-quiz\b/g) || []).length;
   C.practiceCount = isPaper ? Number(quizCount > 0 || /class="box box-exercise paper-q"[^>]*\bdata-pts=/.test(lessonHtml)) : quizCount;
   const metaLine = esc(isPaper ? (lang === 'vi' ? 'Đề' : 'Paper') : T.lesson) + ' ' + ls.number + (meta.minutes && !isPaper ? ' · ' + meta.minutes + ' ' + T.minRead : '') +
@@ -1185,7 +1214,7 @@ function lessonPage(lang, ls) {
   const video = coreSkills.lessonVideo(lang, ls.id);
   const quick = checks.lesson(lang, ls.id, checkHref(lang, d));
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
-    '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
+    '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
     video +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +
@@ -1208,7 +1237,7 @@ function lessonPage(lang, ls) {
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
     styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : []),
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -1640,7 +1669,8 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
       used.add(id);
       mine.forEach((it) => {
         if (!srcAt.has(it.s)) { srcAt.set(it.s, idx.src.length); idx.src.push(extra.titles[it.s] || it.s); }
-        items.push({ ...it, l: ui, s: srcAt.get(it.s) });
+        const item = key === 'g10' ? require('./practice-steps')(it, ls.id, lang) : it;
+        items.push({ ...item, l: ui, s: srcAt.get(it.s) });
       });
       lessons.push({ i: ui, id: ls.id, t: C.meta.title, b });
       ui++;
@@ -1829,7 +1859,7 @@ function journeyPage(lang) {
     (API_URL ? ' data-classwork="' + relDir(d, homeworkDir(lang)) + '"' : '') + ' hidden></div></article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.jrTitle + ' | ' + site.name, description: T.jrDesc, body, math: true, noindex: true,
     styles: API_URL ? ['assets/family.css'] : [],
-    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/journey.js', 'assets/learn.js'] : ['assets/journey-planner.js', 'assets/journey.js', 'assets/learn.js'] }), null, true);
+    scripts: API_URL ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-journey.js', 'assets/vietnam-mock-history.js', 'assets/student-report.js', 'assets/classwork-priority.js', 'assets/journey-planner.js', 'assets/mistakes.js', 'assets/plan.js', 'assets/week-note.js', 'assets/journey.js', 'assets/learn.js'] : ['assets/journey-planner.js', 'assets/mistakes.js', 'assets/plan.js', 'assets/week-note.js', 'assets/journey.js', 'assets/learn.js'] }), null, true);
 }
 
 function insightPage(lang) {
@@ -2191,12 +2221,16 @@ function writePwa() {
   fs.writeFileSync(path.join(OUT, 'offline-data', 'packs.json'), JSON.stringify(index));
 
   // Files saved on the device at install time, so the app opens with no network.
-  const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
+  const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/assets/plan.js', '/assets/today.js', '/assets/path.js', '/assets/mistakes.js', '/assets/week-note.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
     ...['400', '600', '700'].flatMap((w) => ['latin', 'vietnamese'].map((s) => '/assets/fonts/be-vietnam-pro-' + s + '-' + w + '-normal.woff2')),
     '/assets/document-settings.css', '/assets/document-parts.js', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
-  if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js');
-  core.push('/assets/journey-planner.js');
+  if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js',
+    '/assets/family-journey.js', '/assets/family-paper.js', '/assets/vietnam-mock-history.js');
+  core.push('/assets/family.css',
+    ...['400', '600', '700'].map(w => '/assets/fonts/be-vietnam-pro-latin-ext-' + w + '-normal.woff2'),
+    ...['latin', 'latin-ext', 'vietnamese'].map(s => '/assets/fonts/be-vietnam-pro-' + s + '-400-italic.woff2'));
+  core.push('/assets/learn.js', '/assets/journey-planner.js', '/assets/graph.js', '/assets/drag.js', '/assets/tools/expr.js');
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');
   const tpl = fs.readFileSync(path.join(__dirname, 'sw.template.js'), 'utf8');

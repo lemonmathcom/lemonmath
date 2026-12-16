@@ -286,6 +286,15 @@ Ta có $\dfrac1a+\dfrac1b=\dfrac{a+b}{ab}=\dfrac2{ab}$. Vì $0<ab\leq1$ nên $\d
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt{64}=?$
+= $8$
+? Điền dấu hoặc số thích hợp. $2x+1=9\Rightarrow x=?$
+= $4$
+? Điền dấu hoặc số thích hợp. $180^\circ-120^\circ=?$
+= $60^\circ$
+:::
+
 :::quiz
 ::mc NB
 Với $x=9$, giá trị của $B=\dfrac{\sqrt x-1}{\sqrt x+1}$ là

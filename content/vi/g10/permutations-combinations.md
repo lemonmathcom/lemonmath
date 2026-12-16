@@ -491,3 +491,21 @@ Từ các chữ số $0, 1, 2, 3, 4, 5$ lập được bao nhiêu số chẵn c�
 ::key 52
 Tận cùng là $0$: hai chữ số đầu là một chỉnh hợp chập $2$ của $5$ chữ số còn lại, $A_5^2=20$ số. Tận cùng là $2$ hoặc $4$: chữ số đầu có $4$ cách (khác $0$ và khác chữ số cuối), chữ số giữa có $4$ cách, được $2\cdot4\cdot4=32$ số. Tổng cộng $20+32=52$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $\binom52$.
+Bước 1. $5!=120$.
+Bước 2. $2!=1$.
+Bước 3. $3!=6$.
+Bước 4. $5-2=3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $2\cdot1=2$.
+
+Bước 2 sai. Viết đúng là $2!=2$.
+:::

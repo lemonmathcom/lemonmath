@@ -565,3 +565,21 @@ Tính độ lệch chuẩn của mẫu số liệu $10, 12, 14, 16, 18$ (làm tr
 ::key 2,83
 $\bar x=14$, các độ lệch là $-4, -2, 0, 2, 4$, nên $s^2=\dfrac{16+4+0+4+16}{5}=8$ và $s=\sqrt8\approx2{,}83$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $1,3,5$.
+Bước 1. $\bar{x}=3$.
+Bước 2. $s^2=(4+0+4)/2$.
+Bước 3. $(3-3)^2=0$.
+Bước 4. $(5-3)^2=4$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $n=3$.
+
+Bước 2 sai. Viết đúng là $s^2=8/3$.
+:::

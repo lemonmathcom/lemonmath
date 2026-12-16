@@ -350,6 +350,15 @@ Với mục tiêu $8{,}0$, tổng cần là $4\cdot8{,}0=32$, đề thứ tư c�
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt{81}=?$
+= $9$
+? Điền dấu hoặc số thích hợp. $3x=12\Rightarrow x=?$
+= $4$
+? Điền dấu hoặc số thích hợp. $180^\circ-35^\circ-55^\circ=?$
+= $90^\circ$
+:::
+
 :::quiz
 ::mc VD
 Một đề thi có thời gian làm bài $90$ phút, thang điểm $10$. Dành $10$ phút để đọc đề và kiểm tra lại, phần còn lại chia theo điểm. Thời gian cho một bài $3$ điểm là

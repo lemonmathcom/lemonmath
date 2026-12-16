@@ -406,6 +406,15 @@ So the equation has three solutions, $x=-2$, $x=1$ and $x=-1$.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $2x-4=0\Rightarrow x=?$
+= $2$
+? Fill the gap. $(x-1)(x+3)=0\Rightarrow x\in ?$
+= $\{1,-3\}$
+? Complete the domain restriction. $\frac1{x+5}\Rightarrow x\ne ?$
+= $-5$
+:::
+
 :::quiz
 ::mc TH
 The solution set of the equation $(x-2)(3x+9)=0$ is

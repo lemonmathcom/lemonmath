@@ -406,6 +406,15 @@ Vậy hệ phương trình đã cho có nghiệm duy nhất $(x; y)=(3; 2)$.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $x+y=8,\ x-y=2\Rightarrow 2x=?$
+= $10$
+? Điền dấu hoặc số thích hợp. $2x=10\Rightarrow x=?$
+= $5$
+? Điền dấu hoặc số thích hợp. $5+y=8\Rightarrow y=?$
+= $3$
+:::
+
 :::quiz
 ::mc TH
 Nghiệm của hệ $\begin{cases} x+y=5\\ x-y=3 \end{cases}$ là

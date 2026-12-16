@@ -28,6 +28,7 @@ Với góc $30^\circ$, ta vẽ một tam giác vuông là tính được ngay. N
 Lấy một góc $\alpha$ từ $0^\circ$ đến $180^\circ$. Bạn cứ hình dung chính thanh chắn ở đầu bài: xuất phát nằm trên tia $Ox$ rồi quay ngược chiều kim đồng hồ một góc $\alpha$. Tia này cắt nửa đường tròn tại đúng một điểm $M(x_0; y_0)$.
 
 :::graph Điểm $M$ ứng với góc $\alpha$
+drag: trig
 alt: Nửa đường tròn đơn vị tâm O. Điểm M trên nửa đường tròn được nối với O, góc alpha giữa trục hoành và OM được đánh dấu, và chân H của đường vuông góc hạ từ M xuống trục hoành.
 x: -1.5..1.5
 y: -0.3..1.3
@@ -627,4 +628,22 @@ $\sin65^\circ=\cos25^\circ$ (hai góc phụ nhau) nên $\sin^2 25^\circ+\sin^2 6
 Trên mặt phẳng toạ độ, điểm $M$ nằm trên nửa đường tròn tâm $O$ bán kính $4$ (phía trên trục hoành) với $\widehat{xOM}=140^\circ$. Tìm hoành độ của $M$ (làm tròn đến hàng phần mười).
 ::key -3,1
 Phóng to nửa đường tròn đơn vị lên $4$ lần: hoành độ của $M$ là $4\cos140^\circ\approx4\cdot(-0{,}766)\approx-3{,}06$, làm tròn được $-3{,}1$. Hoành độ âm vì góc tù đưa $M$ sang bên trái trục tung.
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $\alpha=120^\circ$.
+Bước 1. $\cos\alpha=1/2$.
+Bước 2. $\sin\alpha=\sqrt3/2$.
+Bước 3. $180^\circ-\alpha=60^\circ$.
+Bước 4. $\tan\alpha=-\sqrt3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $\cos(180^\circ-x)=-\cos x$.
+
+Bước 1 sai. Viết đúng là $\cos\alpha=-1/2$.
 :::

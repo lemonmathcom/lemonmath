@@ -440,6 +440,15 @@ Vậy có $34$ số nguyên $x$ thoả mãn điều kiện đã cho.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt[3]{8}=?$
+= $2$
+? Điền dấu hoặc số thích hợp. $\sqrt[3]{-27}=?$
+= $-3$
+? Điền dấu hoặc số thích hợp. $\sqrt[3]{0}=?$
+= $0$
+:::
+
 :::quiz
 ::mc NB
 $\sqrt[3]{-27}$ bằng

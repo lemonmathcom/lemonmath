@@ -404,6 +404,15 @@ So the distance from home to school is $9$ km and Hà needs $0.7$ hour, that is 
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $x+y=12,\ x=7\Rightarrow y=?$
+= $5$
+? Fill the gap. $3x+2y=31,\ y=5\Rightarrow x=?$
+= $7$
+? Fill the gap. $s=vt,\ v=4,\ t=3\Rightarrow s=?$
+= $12$
+:::
+
 :::quiz
 ::mc TH
 Two numbers have sum $50$ and difference $14$. The smaller number is

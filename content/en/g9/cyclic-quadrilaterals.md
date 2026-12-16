@@ -351,6 +351,15 @@ So $ABCD$ is an isosceles trapezium with area $289$ cm².
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $180^\circ-110^\circ=?$
+= $70^\circ$
+? Fill the gap. $180^\circ-75^\circ=?$
+= $105^\circ$
+? Fill the gap. $90^\circ+90^\circ=?$
+= $180^\circ$
+:::
+
 :::quiz
 ::mc NB
 The quadrilateral $ABCD$ is cyclic with $\angle A=65^\circ$. The angle $\angle C$ is

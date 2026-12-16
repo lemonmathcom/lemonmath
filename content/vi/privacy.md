@@ -22,6 +22,8 @@ Lemonmath (lemonmath.com) do cá nhân **Nguyễn Văn Chanh** thiết lập và
 ### Chỉ nằm trên máy của bạn, Lemonmath không nhận được
 
 - **Đọc bài, làm bài test, đánh dấu đã học, xem Hành trình học của tôi:** bài đã học, điểm, ngày làm, mục tiêu tuần, biệt danh (nếu bạn đặt). Dùng để gợi ý nên học gì tiếp, nên ôn gì. Kết quả đánh giá đầu vào, điểm mục tiêu và lộ trình theo điểm được lưu trên trình duyệt đang dùng.
+- Số câu đúng sau gợi ý trong tuần chỉ lưu trên máy này, riêng cho từng người học.
+- Sổ lỗi sai giữ tối đa 200 câu trên máy này, gồm trích đoạn đề, phương án đã chọn, ngày và lí do. Câu đã sửa tự rời sổ sau 7 ngày.
 - **Tải bài để học offline:** nội dung bài học, để đọc khi không có mạng.
 - **Chơi ở Đấu trường Lemon một mình hoặc làm Thử thách hôm nay:** điểm, kỷ lục, các trận đã chơi, biệt danh và hình đại diện. Dùng để hiện kỷ lục và sao của từng bộ câu.
 - **Tạo đề, phân tích điểm ở Trợ lý Giảng dạy Toán:** danh sách tên và điểm thầy cô dán vào chỉ được tính ngay trên máy của thầy cô.

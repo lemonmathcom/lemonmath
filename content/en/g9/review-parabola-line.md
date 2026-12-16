@@ -358,6 +358,15 @@ The equation for the $x$-coordinates, $x^2-x-2=0$, has roots $x=2$ and $x=-1$, s
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $x^2=4\Rightarrow x\in ?$
+= $\{-2,2\}$
+? Fill the gap. $x+2=5\Rightarrow x=?$
+= $3$
+? Fill the gap. $(-2)^2=?$
+= $4$
+:::
+
 :::quiz
 ::mc NB
 Which of the following points lies on the graph of $y=-3x^2$?

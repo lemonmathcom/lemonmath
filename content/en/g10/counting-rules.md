@@ -556,3 +556,21 @@ How many four-digit numbers contain at least one digit $0$?
 ::key 2439
 There are $9\cdot10^3=9000$ four-digit numbers in all, and $9^4=6561$ of them contain no $0$. So $9000-6561=2439$ numbers contain at least one $0$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $A=\{1,2\},B=\{3,4,5\}$.
+Step 1. $2\in A$.
+Step 2. $3\in B$.
+Step 3. $A\cap B=\varnothing$.
+Step 4. $n(A\cup B)=2\cdot3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $A\cap B=\varnothing$.
+
+Step 4 is incorrect. The correct step is $n(A\cup B)=2+3=5$.
+:::

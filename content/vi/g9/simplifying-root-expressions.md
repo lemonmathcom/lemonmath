@@ -444,6 +444,15 @@ Vậy $C=2\sqrt3$.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt{12}=?\sqrt3$
+= $2$
+? Điền dấu hoặc số thích hợp. $3\sqrt5-\sqrt5=?\sqrt5$
+= $2$
+? Điền dấu hoặc số thích hợp. $\sqrt{18}+\sqrt2=?\sqrt2$
+= $4$
+:::
+
 :::quiz
 ::mc TH
 $\sqrt{72}$ bằng

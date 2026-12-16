@@ -494,6 +494,15 @@ Vậy cạnh hình vuông là $3$ cm và hộp chứa được $1008$ cm³.
 
 ## Kiểm tra mini
 
+:::warmup
+? Hệ số của $x$ trong $x^2-5x+6$ bằng bao nhiêu?
+= $-5$
+? Điền dấu hoặc số thích hợp. $(-5)^2-4\cdot6=?$
+= $1$
+? Điền dấu hoặc số thích hợp. $(x-2)(x-3)=0\Rightarrow x\in ?$
+= $\{2,3\}$
+:::
+
 :::quiz
 ::mc NB
 Phương trình nào sau đây là phương trình bậc hai một ẩn?

@@ -597,3 +597,35 @@ A café that sells drinks at $p$ thousand dong a cup ($10\le p\le 50$) sells $12
 ::key 1800
 The revenue $R(p)=p(120-2p)=-2p^2+120p$ has $a<0$, so it is largest at $p=\dfrac{120}{4}=30$ (which lies in $[10, 50]$). Then $R(30)=30\cdot60=1800$ thousand dong.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $y=x^2-4x+1$.
+Step 1. $a=1$.
+Step 2. $b=-4$.
+Step 3. $c=1$.
+Step 4. $x_I=-4/2$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $x_I=-b/(2a)$.
+
+Step 4 is incorrect. The correct step is $x_I=4/2=2$.
+:::
+
+:::story
+Make a short video of a ball in flight. Imagine pausing it at regular intervals and marking the position of the ball on a transparent sheet. You get a gently curving row of dots. Could you make sense of that curve by looking sideways and then looking up and down?
+
+Galileo Galilei studied the motion of objects thrown through the air. In an ideal model we can ignore air resistance and take the acceleration due to gravity to be constant. Then we can separate the motion into two parts. Horizontally the ball moves at a constant speed. Vertically its velocity changes at a steady rate. Combining the two motions gives a parabola whenever the horizontal speed is nonzero.
+
+Imagine a ball rolling horizontally off the edge of a table. Choose units so that during the first time interval it travels one square sideways and falls one square. After two such intervals it has moved two squares sideways but has fallen four squares from the height of the table. After three intervals the drop is nine squares.
+
+Put those three dots on squared paper. What familiar sequence of numbers can you see? Cover one dot at a time and ask a classmate to work out where it belongs.
+
+The real video may look slightly different. Air resistance and the position of your camera can both affect what you see. By studying quadratic functions in this lesson, you now have a mathematical model that you can compare with the path you recorded with your own camera.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/galileo.pdf#page=5) · [Rice University](https://galileo.library.rice.edu/lib/student_work/experiment96/trajectorybackground.html)</small>
+:::

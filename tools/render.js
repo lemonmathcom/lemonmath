@@ -257,6 +257,11 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         (sol.trim() ? '<details class="ex-sol"><summary>' + SOLUTION[lang] + '</summary><div class="ex-sol-b">' + parse(sol) + '</div></details>' : '') +
         '<div class="ex-write" aria-hidden="true"></div></div></section>';
       apx += '<div class="pa-item"><b>' + A.kind + ' ' + anNo + '.</b> ' + A.key + ': ' + esc(key) + '.' + (sol.trim() ? parse(sol) : '') + '</div>';
+    } else if (type === 'story') {
+      out += '<details class="box box-story"><summary>' + (lang === 'vi' ? 'Câu chuyện toán học' : 'A story from maths') +
+        '</summary><div class="box-body">' + parse(body) + '</div></details>';
+    } else if (type === 'why') {
+      out += '<aside class="box box-why prose"><h2>' + (lang === 'vi' ? 'Toán để làm gì?' : 'What is this for?') + '</h2>' + parse(body) + '</aside>';
     } else if (type === 'quiz') {
       qzNo++;
       const L = QZ[lang], items = parseQuiz(body);
@@ -292,8 +297,8 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         });
         html += '</div>';
       });
-      const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (kids ? K.kind : title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' && !kids ? ' ' + esc(title) : '') + '</div>';
-      out += '<section class="box box-quiz' + (kids ? ' qz-kids' : '') + '" data-quiz' + (opts.chapterReview ? ' data-chapter-review' : '') + (title === 'test' || kids ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
+      const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (kids ? K.kind : title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' && title !== 'ready' && !kids ? ' ' + esc(title) : '') + '</div>';
+      out += '<section class="box box-quiz' + (kids ? ' qz-kids' : '') + '" data-quiz' + (['Tìm lỗi sai', 'Spot the mistake'].includes(title) ? ' data-spot' : '') + (opts.chapterReview ? ' data-chapter-review' : '') + (title === 'test' || kids ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
         '<p class="qz-note">' + (kids ? K.note(items.length) : title === 'test' ? L.noteTest : PAPER || opts.extraQuiz ? paperNote(L, items) : quizNote(L, items, opts.chapterReview)) + '</p>' + html +
         '<p class="qz-actions"><button type="button" class="btn qz-submit" hidden>' + (kids ? K.submit : L.submit) + '</button> <button type="button" class="btn btn-outline qz-retry" hidden>' + L.retry + '</button> <span class="qz-score" aria-live="polite"></span></p>' +
         '<details class="qz-keys"><summary>' + L.keys + '</summary><ol>' + keys + '</ol></details></div></section>';

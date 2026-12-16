@@ -88,7 +88,18 @@ function splitPoint(s) {
   }
   return null;
 }
+function exploration(body) {
+  const rows = body.split('\n').filter(l => /^\s*drag\s*:/.test(l));
+  if (!rows.length) return null;
+  const kind = rows[0].split(':').slice(1).join(':').trim();
+  if (rows.length > 1 || !'half system trig sum scale dot sign line circle ellipse'.split(' ').includes(kind))
+    throw Error('drag: cần đúng một kiểu hình hợp lệ, nhận được ' + rows.join(', '));
+  const range = kind === 'trig' ? 1.4 : kind === 'line' ? 11 : 7;
+  return { drag: kind, x: [-range, range], y: [-range, range], plots: [] };
+}
 function graph(body, o) {
+  const drag = exploration(body);
+  if (drag) body = body.replace(/^ *drag *:.*\n?/m, '');
   const cfg = { plots: [], points: [], hlines: [], vlines: [], segs: [], regions: [], fills: [], labels: [], sliders: [], alt: '' };
   let xr = null, yr = null;
   const lines = body.split('\n').map((l) => l.trim()).filter(Boolean);
@@ -284,11 +295,13 @@ function graph(body, o) {
     sliders: cfg.sliders.length ? cfg.sliders : undefined
   } : null;
   PARAMS = {};
-  return wrap(svg, o, data);
+  return wrap(svg, o, drag || data);
 }
 
 /* ---------------- :::diagram ---------------- */
 function diagram(body, o) {
+  const drag = exploration(body);
+  if (drag) body = body.replace(/^ *drag *:.*\n?/m, '');
   const pts = {};
   const items = [];
   let alt = '', axes = false, grid = false;
@@ -419,7 +432,7 @@ function diagram(body, o) {
   });
   const fit = fitViewBox(W, H);
   const svg = '<svg class="fsvg" viewBox="' + fit.vb + '" style="max-width:' + fit.w + 'px" role="img" aria-label="' + esc(alt) + '">' + s + '</svg>';
-  return wrap(svg, o);
+  return wrap(svg, o, drag);
 }
 
 module.exports = { graph, diagram, compile };

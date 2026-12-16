@@ -460,6 +460,15 @@ So $x=3$.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sqrt{49}=?$
+= $7$
+? Fill the gap. $\sqrt{(-3)^2}=?$
+= $3$
+? Complete the domain restriction. $\sqrt{x+2}\Rightarrow x\ge ?$
+= $-2$
+:::
+
 :::quiz
 ::mc NB
 The principal square root of $49$ is

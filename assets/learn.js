@@ -390,3 +390,11 @@
   if (hashIn) hashIn();
   if (toHash) toHash();
 })();
+
+/* Print the story even when it was folded for reading. */
+(function () {
+  var story = document.querySelector('.box-story'), closed;
+  if (!story) return;
+  window.addEventListener('beforeprint', function () { closed = !story.open; story.open = true; });
+  window.addEventListener('afterprint', function () { if (closed) story.open = false; });
+})();

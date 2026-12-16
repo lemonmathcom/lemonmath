@@ -50,6 +50,7 @@ $$MF_1=a+\frac{c}{a}x,\qquad MF_2=a-\frac{c}{a}x.$$
 Substituting into $MF_2^2=(x-c)^2+y^2$ and simplifying gives $\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2-c^2}=1$. The two formulas for $MF_1$, $MF_2$ above are called the **focal radii**; they will be useful in the practice.
 
 :::graph The ellipse $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$
+drag: ellipse
 alt: A horizontal ellipse with foci at (-4, 0) and (4, 0) and vertices at (±5, 0) and (0, ±3)
 x: -7..7
 y: -5..5
@@ -562,4 +563,22 @@ By definition $|MF_1-MF_2|=2a=6$. On the right-hand branch $M$ is closer to $F_2
 A gateway is half an ellipse, $10$ m wide at the base and $4$ m high at the top. A lorry $3.2$ m high wants to drive through. At most how many metres wide can its body be?
 ::key 6
 Put the origin at the middle of the base: $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. For $y=3.2$: $x^2=25(1-0.64)=9$, so $x=\pm3$. The lorry can be at most $6$ m wide.
+:::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $x^2/25+y^2/9=1$.
+Step 1. $a=5$.
+Step 2. $b=3$.
+Step 3. $c^2=25-9$.
+Step 4. $c=16$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $4^2=16$.
+
+Step 4 is incorrect. The correct step is $c=4$.
 :::

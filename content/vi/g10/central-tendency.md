@@ -537,3 +537,35 @@ Một nhóm $12$ bạn có tuổi trung bình là $15$. Khi cô giáo vào nhóm
 ::key 41
 Tổng tuổi của $12$ bạn là $12\cdot15=180$, của $13$ người là $13\cdot17=221$. Vậy cô giáo $221-180=41$ tuổi.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $2,4,9$.
+Bước 1. $2+4+9=15$.
+Bước 2. $\bar{x}=15/2$.
+Bước 3. $M_e=4$.
+Bước 4. $9-2=7$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $n=3$.
+
+Bước 2 sai. Viết đúng là $\bar{x}=15/3=5$.
+:::
+
+:::story
+Trước mặt bạn là một bảng ghi chép dài kín số. Bạn có một phút để chỉ cho người khác thấy điều quan trọng nhất. Bạn sẽ đọc lần lượt từng dòng, khoanh một con số hay vẽ một hình?
+
+Florence Nightingale đã gặp một vấn đề như thế khi tìm hiểu tình trạng sức khoẻ của binh lính trong chiến tranh Crimea. Bà thu thập và phân tích dữ liệu về những người đã mất. Trong đó có một câu chuyện rất buồn mà những dãy số dài dễ che khuất. Nhiều người qua đời vì bệnh tật có thể phòng tránh.
+
+Ở một biểu đồ nổi tiếng của bà, mỗi tháng chiếm một phần hình tròn giống như một miếng quạt. Những màu khác nhau cho biết các nhóm nguyên nhân. Điều dễ bỏ lỡ là diện tích phần được tô mới biểu thị độ lớn của số liệu. Nếu chỉ nhìn xem miếng quạt vươn xa đến đâu, mắt mình có thể đánh lừa mình.
+
+Bạn thử vẽ hai hình quạt có cùng góc ở tâm, bán kính hình sau gấp đôi hình trước. Theo công thức diện tích, phần giấy cần tô ở hình sau nhiều gấp bốn lần. Một lựa chọn khi vẽ có thể thay đổi hẳn cảm giác của người đọc.
+
+Giờ hãy nghĩ đến bảng thời gian đi học của lớp. Một con số trung bình có cho biết hôm nào trời mưa khiến nhiều bạn đến muộn không? Khi học các số đặc trưng, bạn hãy tập hỏi cả điều dữ liệu kể được và điều còn ẩn phía sau.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Nightingale/) · [Royal Society](https://royalsociety.org/blog/2021/08/depicting-data/)</small>
+:::

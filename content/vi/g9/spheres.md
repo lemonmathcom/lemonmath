@@ -368,6 +368,15 @@ Vậy bán kính hình cầu là $5$ cm.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $4\pi\cdot2^2=?$
+= $16\pi$
+? Điền dấu hoặc số thích hợp. $\frac43\pi\cdot3^3=?$
+= $36\pi$
+? Điền dấu hoặc số thích hợp. $2r=10\Rightarrow r=?$
+= $5$
+:::
+
 :::quiz
 ::mc NB
 Diện tích mặt cầu bán kính $2$ cm là

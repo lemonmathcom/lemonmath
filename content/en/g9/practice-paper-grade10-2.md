@@ -288,6 +288,15 @@ Let $t=x-1$; since $x>1$, $t>0$. Then $B=t+\dfrac4t+1\geq2\sqrt{t\cdot\dfrac4t}+
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sqrt[3]{125}=?$
+= $5$
+? Fill the gap. $(x-3)^2=0\Rightarrow x=?$
+= $3$
+? Fill the gap. $2\pi\cdot3=?$
+= $6\pi$
+:::
+
 :::quiz
 ::mc NB
 For $x=16$, the value of $P=\dfrac{\sqrt x}{\sqrt x+2}$ is

@@ -537,3 +537,35 @@ The mean age of a group of $12$ friends is $15$. When their teacher joins the gr
 ::key 41
 The $12$ friends' ages add up to $12\cdot15=180$, and the $13$ people's to $13\cdot17=221$. So the teacher is $221-180=41$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $2,4,9$.
+Step 1. $2+4+9=15$.
+Step 2. $\bar{x}=15/2$.
+Step 3. $M_e=4$.
+Step 4. $9-2=7$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $n=3$.
+
+Step 2 is incorrect. The correct step is $\bar{x}=15/3=5$.
+:::
+
+:::story
+A long table of numbers lies in front of you. You have a minute to show someone the most important thing in it. Would you read down the rows, circle a single number or draw a picture?
+
+Florence Nightingale faced a question like this when she investigated the health of soldiers during the Crimean War. She collected and analysed records of the people who had died. A very sad story could easily disappear among the long columns of figures. Many soldiers had died from diseases that could have been prevented.
+
+In one of her famous diagrams, each month occupies a slice of a circle, a little like a folding fan. Different colours stand for different groups of causes. There is a detail that is easy to miss. The area covered by the colour represents the size of the figure. If you look only at how far a slice reaches from the centre, your eyes can mislead you.
+
+Draw two sectors with the same central angle. Make the radius of the second twice the radius of the first. The area formula tells you that you will need to colour four times as much paper. A choice about drawing can change the impression a reader takes away.
+
+Now imagine a table of journey times for your class. Can a single average tell you which morning heavy rain delayed many people? As you learn to summarise data in this lesson, practise asking what a measure tells you and what might still be hidden behind it.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Nightingale/) · [Royal Society](https://royalsociety.org/blog/2021/08/depicting-data/)</small>
+:::

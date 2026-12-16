@@ -527,3 +527,35 @@ Một đoàn $12$ người có $5$ người đến từ Hà Nội. Chọn ngẫu
 ::key 0,84
 $n(\Omega)=C_{12}^3=220$. Biến cố đối "không ai đến từ Hà Nội": $C_7^3=35$ cách. Vậy $P=1-\dfrac{35}{220}=\dfrac{37}{44}\approx0{,}84$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $\Omega=\{1,2,3,4\},A=\{2,4\}$.
+Bước 1. $n(\Omega)=4$.
+Bước 2. $n(A)=4$.
+Bước 3. $1\notin A$.
+Bước 4. $4\in A$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $A=\{2,4\}$.
+
+Bước 2 sai. Viết đúng là $n(A)=2$.
+:::
+
+:::story
+Hai bạn chơi một trò có thưởng. Mỗi ván, cơ hội thắng của hai người bằng nhau và kết quả các ván độc lập. Ai thắng đủ ba ván trước sẽ nhận cả túi kẹo. Khi An đang dẫn Bình hai ván so với một thì xe đến đón. Hai bạn phải dừng chơi. Chia kẹo thế nào cho công bằng?
+
+Đây là phiên bản nhỏ của bài toán chia phần từng khiến nhiều người suy nghĩ. Mùa hè năm 1654, Blaise Pascal và Pierre de Fermat trao đổi thư về những câu hỏi xác suất, trong đó có việc chia tiền cược khi trò chơi bị gián đoạn.
+
+Bạn có thể đề nghị chia theo số ván đã thắng. Nhưng hãy nhìn về những ván chưa chơi. An chỉ cần thắng thêm một ván, còn Bình phải thắng liên tiếp hai ván. Hãy tưởng tượng tung một đồng xu cân đối hai lần, kể cả khi lần đầu đã phân định kết quả.
+
+Viết tên người thắng tương ứng với mỗi lần tung. Ta có bốn cặp khả năng như nhau. An rồi An, An rồi Bình, Bình rồi An, Bình rồi Bình. Chỉ cặp cuối giúp Bình nhận túi kẹo. Nếu An thắng ngay lần đầu, lần tung thứ hai chỉ giúp cách đếm của mình được đồng đều.
+
+Với cách chia theo cơ hội thắng, An nhận ba phần tư và Bình nhận một phần tư. Bạn thử giải thích cho hai người chơi vì sao mình lại đếm cả ván thừa. Đó chính là lúc định nghĩa xác suất cổ điển trong bài trở nên hữu ích.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/) · [University of California, Irvine](https://sites.socsci.uci.edu/~bskyrms/bio/readings/pascal_fermat.pdf#page=15)</small>
+:::

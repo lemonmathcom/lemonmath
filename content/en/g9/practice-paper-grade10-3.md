@@ -291,6 +291,15 @@ Expanding: $(x+y+z)\left(\dfrac1x+\dfrac1y+\dfrac1z\right)=3+\left(\dfrac xy+\df
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sqrt{36/4}=?$
+= $3$
+? Fill the gap. $x^2=9,\ x>0\Rightarrow x=?$
+= $3$
+? Fill the gap. $360^\circ/8=?$
+= $45^\circ$
+:::
+
 :::quiz
 ::mc VD
 The value of $A=\sqrt{7-4\sqrt3}+\sqrt{12}$ is

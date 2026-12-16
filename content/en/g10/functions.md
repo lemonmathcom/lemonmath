@@ -549,3 +549,21 @@ A water company charges $8$ thousand dong per m³ for the first $10$ m³ and $12
 ::key 18
 The first $10$ m³ cost $80$ thousand dong $<176$, so the amount used is $x>10$ and $80+12(x-10)=176\iff 12(x-10)=96\iff x=18$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $f(x)=x^2-3$.
+Step 1. $f(-2)=-4-3$.
+Step 2. $f(0)=-3$.
+Step 3. $f(1)=-2$.
+Step 4. $f(2)=1$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key A
+Check using $(-2)^2=4$.
+
+Step 1 is incorrect. The correct step is $f(-2)=4-3=1$.
+:::

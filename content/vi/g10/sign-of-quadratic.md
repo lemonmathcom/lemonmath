@@ -34,6 +34,7 @@ Trước khi có định lí, ta cứ tò mò tính thử. Xét $f(x)=x^2-5x+6$ 
 Bạn để ý hàng cuối: tam thức dương ở hai bên và âm ở giữa. Dấu chỉ đổi tại $x=2$ và $x=3$, mà đó lại đúng là hai nghiệm của $f(x)=0$. Nghĩ một chút thì thấy hợp lí: muốn đổi từ dương sang âm, đồ thị phải đi qua trục hoành, tức là phải đi qua một nghiệm.
 
 :::graph Parabol $y=x^2-5x+6$
+drag: sign
 alt: Parabol quay lên cắt trục hoành tại x bằng 2 và x bằng 3, nằm dưới trục hoành giữa hai nghiệm
 x: -1..6
 y: -2..8
@@ -520,4 +521,22 @@ Hai nghiệm là $-1$ và $6$, nên $-1<x<6$. Các số nguyên là $0, 1, 2, 3,
 Độ cao của một quả bóng sau $t$ giây là $h(t)=-5t^2+30t$ (mét). Bóng ở độ cao trên $40$ m trong bao nhiêu giây?
 ::key 2
 $-5t^2+30t>40\iff t^2-6t+8<0\iff 2<t<4$. Khoảng thời gian dài $2$ giây.
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $f(x)=(x-1)(x-3)$.
+Bước 1. $f(2)>0$.
+Bước 2. $f(1)=0$.
+Bước 3. $f(3)=0$.
+Bước 4. $f(4)=3$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $1\cdot(-1)=-1$.
+
+Bước 1 sai. Viết đúng là $f(2)=-1<0$.
 :::

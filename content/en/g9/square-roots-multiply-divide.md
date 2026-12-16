@@ -440,6 +440,15 @@ So $A=2$.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sqrt{4\cdot9}=?$
+= $6$
+? Fill the gap. $\sqrt{25/16}=?$
+= $5/4$
+? Fill the gap. $\sqrt2\cdot\sqrt8=?$
+= $4$
+:::
+
 :::quiz
 ::mc TH
 $\sqrt{0.4\cdot90}$ equals

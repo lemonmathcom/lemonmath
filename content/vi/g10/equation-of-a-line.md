@@ -90,6 +90,7 @@ Vậy đường thẳng có phương trình tổng quát $3x-2y+1=0$ và phươn
 Nhiều khi đề bài không cho sẵn vectơ nào, chỉ cho hai điểm. Không sao cả: hai điểm nằm trên đường thẳng thì vectơ nối chúng chạy dọc theo đường thẳng, nên nó chính là một vectơ chỉ phương.
 
 :::graph Đường thẳng đi qua $A$ và $B$
+drag: line
 alt: Đường thẳng có hệ số góc dương đi qua A(1; 3) và B(4; 9)
 x: -2..6
 y: -2..10
@@ -577,4 +578,36 @@ $\overrightarrow{AB}=(3; 6)=3(1; 2)$ nên $\vec n=(2; -1)$: $2(x+1)-(y-3)=0\iff 
 Trên hải đồ (đơn vị: km), một con tàu rời điểm $A(1; 2)$ và mỗi giờ đi được một độ dời bằng vectơ $\vec v=(3; -1)$. Bờ biển là đường thẳng $x+y-15=0$. Sau bao nhiêu giờ thì tàu chạm bờ?
 ::key 6
 Sau $t$ giờ tàu ở $(1+3t; 2-t)$. Thay vào phương trình bờ: $1+3t+2-t-15=0\iff 2t=12\iff t=6$.
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $A(1,2),B(3,4)$.
+Bước 1. $\overrightarrow{AB}=(2,2)$.
+Bước 2. $2-2=0$.
+Bước 3. $1-2=-1$.
+Bước 4. $AB:x-y=1$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $1-2=-1$.
+
+Bước 4 sai. Viết đúng là $AB:x-y=-1$.
+:::
+
+:::story
+Bạn và một người bạn ở xa cùng có giấy kẻ ô. Bạn vừa vẽ một đường thẳng rất dài. Làm sao nhắn cho người ấy vẽ đúng đường thẳng của mình mà không gửi ảnh?
+
+Năm 1637, René Descartes công bố tác phẩm La Géométrie. Trong đó ông dùng những quan hệ đại số để nghiên cứu các bài toán hình học. Hình vẽ trong sách của ông có thể khiến bạn ngạc nhiên nếu đang chờ nhìn thấy hệ trục có mũi tên và lưới ô vuông như trong vở hôm nay. Ý tưởng nối hình học với đại số có một lịch sử dài hơn cách trình bày quen thuộc ở trường.
+
+Thử gửi một tin nhắn bằng ngôn ngữ hiện đại nhé. Hai bạn thống nhất cùng một gốc toạ độ, chiều các trục và độ dài đơn vị. Bạn bảo rằng tung độ của mỗi điểm trên đường thẳng bằng hai lần hoành độ rồi cộng thêm một.
+
+Người bạn chọn hoành độ bằng không và tìm được tung độ bằng một. Chọn hoành độ bằng hai thì tung độ bằng năm. Chỉ cần nối hai điểm vừa tìm và kéo dài về hai phía là đường thẳng hiện ra.
+
+Bây giờ bạn ấy nhắn ngược lại một cặp toạ độ. Bạn có thể biết điểm đó có nằm trên đường thẳng của mình dù đã cất tờ giấy đi. Mỗi lần thay toạ độ vào phương trình đường thẳng trong bài này, bạn đang thử đọc một hình vẽ qua một câu đại số.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/descartes.pdf#page=2) · [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/descartes-mathematics/index.html)</small>
 :::

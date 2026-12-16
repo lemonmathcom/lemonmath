@@ -287,6 +287,15 @@ Let half the distance be $s$ (km), $s>0$. The time for the first half is $\dfrac
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $x+y=20,\ x=8\Rightarrow y=?$
+= $12$
+? Fill the gap. $5x=40\Rightarrow x=?$
+= $8$
+? Fill the gap. $4\cdot12=?$
+= $48$
+:::
+
 :::quiz
 ::mc TH
 A boat has a downstream speed of $24$ km/h and an upstream speed of $16$ km/h. The speed of the current is

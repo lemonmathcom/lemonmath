@@ -431,6 +431,15 @@ So $AH=2\sqrt3$ cm and $AB=4\sqrt3$ cm.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sin30^\circ=?$
+= $1/2$
+? Fill the gap. $\cos60^\circ=?$
+= $1/2$
+? Fill the gap. $\tan45^\circ=?$
+= $1$
+:::
+
 :::quiz
 ::mc NB
 Triangle $ABC$ has a right angle at $A$. Then $\sin B$ equals

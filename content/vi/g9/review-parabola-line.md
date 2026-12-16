@@ -358,6 +358,15 @@ Phương trình hoành độ giao điểm: $x^2-x-2=0$ có nghiệm $x=2$ và $x
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $x^2=4\Rightarrow x\in ?$
+= $\{-2,2\}$
+? Điền dấu hoặc số thích hợp. $x+2=5\Rightarrow x=?$
+= $3$
+? Điền dấu hoặc số thích hợp. $(-2)^2=?$
+= $4$
+:::
+
 :::quiz
 ::mc NB
 Điểm nào sau đây thuộc đồ thị hàm số $y=-3x^2$?

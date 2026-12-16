@@ -520,7 +520,9 @@
   }
 
   for (const button of document.querySelectorAll('.print-lesson, .foot-print')) button.after(footerToggle());
-  preparePageFooter();
+  // The progress page only needs a printable footer when the user chooses Print.
+  if (document.getElementById('jr-app')) window.addEventListener('beforeprint', preparePageFooter, { once: true });
+  else preparePageFooter();
   window.lmDocument = { settings, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord,
     footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, renderExportMath, pageFooterReady: () => pageFooterReady, text: T };
 })();

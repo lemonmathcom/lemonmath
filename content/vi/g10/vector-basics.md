@@ -573,3 +573,35 @@ Hình thoi $ABCD$ có cạnh $5$ và $\widehat{BAD}=60^\circ$. Tính $|\overrigh
 ::key 8,7
 Đường chéo $AC$ là phân giác góc $A$ và vuông góc với $BD$, nên $AC=2\cdot5\cos30^\circ=5\sqrt3\approx8{,}66$, làm tròn được $8{,}7$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $A(0,0),B(1,2)$.
+Bước 1. $\overrightarrow{AB}=(1,2)$.
+Bước 2. $\overrightarrow{BA}=(-1,-2)$.
+Bước 3. $AB=\sqrt5$.
+Bước 4. $\overrightarrow{AB}=\overrightarrow{BA}$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $\overrightarrow{AB}+\overrightarrow{BA}=\vec0$.
+
+Bước 4 sai. Viết đúng là $\overrightarrow{AB}=-\overrightarrow{BA}$.
+:::
+
+:::story
+Trên bản đồ, bạn dùng ngón tay vạch một đường từ trường ra bến xe. Bạn mình lấy thước đo rồi ghi độ dài đoạn ấy. Nếu chỉ giữ mẩu giấy ghi độ dài, liệu một bạn mới đến có biết phải rẽ về phía nào không?
+
+Sự khác nhau giữa một con số và một đại lượng có hướng đã từng khiến các nhà toán học phải tìm từ để gọi tên. Trong những nghiên cứu về một hệ số đặc biệt gọi là quaternion, William Rowan Hamilton dùng hai chữ “scalar” và “vector”. Cả hai đã xuất hiện trong một bài ông trình bày năm 1844. Ngày nay bạn gặp chúng khi học về đại lượng vô hướng và vectơ.
+
+Có một cách để cảm nhận điều Hamilton quan tâm mà chưa cần học hệ số ấy. Lấy một tờ giấy ô vuông. Từ một góc ô, đi sang phải ba ô rồi lên trên hai ô. Nối điểm đầu và điểm cuối bằng một mũi tên. Đưa tờ giấy cho bạn cùng bàn và nhờ bạn ấy vẽ lại mũi tên từ một chỗ khác.
+
+Hai bạn có thể kiểm tra bằng cách đếm ô theo từng hướng. Bây giờ hãy quay ngược một mũi tên. Thước đo vẫn cho cùng độ dài, nhưng nếu đi theo chỉ dẫn mới, bạn sẽ đi xa bến xe thêm đấy.
+
+Đó là lí do trong bài này, mỗi khi muốn kết luận hai vectơ bằng nhau, bạn hãy nhìn cả độ dài lẫn hướng của chúng.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Miller/mathword/v/) · [Wolfram MathWorld](https://mathworld.wolfram.com/Quaternion.html)</small>
+:::

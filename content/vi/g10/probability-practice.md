@@ -517,3 +517,21 @@ Một lô hàng có $10$ sản phẩm, trong đó có $3$ phế phẩm. Lấy ng
 ::key 0,53
 Biến cố đối là "cả hai sản phẩm đều tốt": $C_7^2=21$ trong $C_{10}^2=45$ kết quả. $P=1-\dfrac{21}{45}=\dfrac{8}{15}\approx0{,}53$.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $P(A)=0.3$.
+Bước 1. $P(\overline A)=1+0.3$.
+Bước 2. $0\le P(A)$.
+Bước 3. $P(A)\le1$.
+Bước 4. $P(\Omega)=1$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $P(A)+P(\overline A)=1$.
+
+Bước 1 sai. Viết đúng là $P(\overline A)=1-0.3=0.7$.
+:::

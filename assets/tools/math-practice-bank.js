@@ -148,6 +148,7 @@
     const linked = new URLSearchParams(root.location.search);
     const linkedChapter = linked.get('chapter') || '';
     if (/^g(?:[1-9]|1[0-2])$/.test(linked.get('grade') || '')) { settings.grade = linked.get('grade'); settings.topic = ''; }
+    if (linked.has('seed')) settings.level = '';
     if (linked.has('level')) settings.level = levels.includes(linked.get('level')) ? linked.get('level') : '';
     // T2 "Ôn trộn" (Đợt 2, 16/12/2026): ?grade=g3&mix=1 starts 10 questions mixed from the chapters this learner has studied
     // (lessons ticked or tested on this device; all chapters when there is nothing yet), one chapter after another.
@@ -173,6 +174,7 @@
             ${levels.map((level, i) => '<option value="' + level + '">' + text.levels[i] + '</option>').join('')}</select></label>
           <label class="mp-f">${text.count}<input id="mpb-count" type="number" min="1" max="${maxCount}" step="1" inputmode="numeric" required></label>
         </div></fieldset>
+        <label id="mpb-unlimited" hidden><input type="checkbox" id="mpb-vectors"> ${ctx.vi ? '🔁 Luyện không giới hạn (câu mới mỗi lần)' : '🔁 Unlimited practice (fresh questions every time)'}</label>
         <p class="tl-help" id="mpb-status" role="status"></p>
         <div class="tl-row">
           <button class="btn" id="mpb-start" disabled>${text.start}</button>
@@ -210,6 +212,30 @@
     const status = $('status'), question = $('question'), jump = work.querySelector('.mpb-jump');
     level.value = levels.includes(settings.level) ? settings.level : '';
     count.value = Number.isInteger(settings.count) && settings.count >= 1 && settings.count <= maxCount ? settings.count : 10;
+    const vectorMode = $('vectors'), recent = new Set();
+    let shared = /^\d{1,10}$/.test(linked.get('seed')) ? Number(linked.get('seed')) >>> 0 : null;
+    function generatedSet(wanted) {
+      const seed = shared ?? (Math.random() * 4294967296 >>> 0);
+      const types = level.value === 'NB' ? [0,1,2,3,5] : level.value === 'TH' ? [4,6,7,8] : [0,1,2,3,4,5,6,7,8];
+      const list = [], seen = new Set();
+      if (shared !== null && /^[0-8]$/.test(linked.get('type'))) {
+        const one = root.lmVectorQuestion(shared, +linked.get('type'), ctx.vi);
+        shared = null;
+        return [one];
+      }
+      for (let i = 0; list.length < wanted && i < 5000; i++) {
+        const item = root.lmVectorQuestion((seed + i) >>> 0, types[(seed+i) % types.length], ctx.vi);
+        if (seen.has(item.q) || (shared === null && recent.has(item.q))) continue;
+        seen.add(item.q);
+        list.push(item);
+      }
+      if (list.length !== wanted) throw Error('Could not fill the set');
+      for (const q of seen) recent.add(q);
+      while (recent.size > 400) recent.delete(recent.values().next().value);
+      shared = null;
+      return list;
+    }
+    vectorMode.onchange = updatePool;
     const option = (label, value) => new Option(label, value);
 
     function getJSON(file) {
@@ -292,7 +318,9 @@
         if (linkedAt >= 0) preferred = String(linkedAt);
         topic.value = topics.has(preferred) ? preferred : '';
         topic.disabled = !all.length;
+        vectorMode.checked = shared !== null && linkedChapter === 'vectors';
         updatePool();
+        if (vectorMode.checked && shared !== null) { count.value = 1; updatePool(); startSet(); }
         if (mixStart && topic.value === 'mix' && !start.disabled) { mixStart = false; startSet(); }
       } catch {
         if (version !== topicLoad) return;
@@ -304,6 +332,9 @@
 
     function updatePool() {
       if (!index) return;
+      const canGenerate = grade.value === 'g10' && index.chapters[topic.value]?.id === 'vectors' && ['', 'NB', 'TH'].includes(level.value);
+      $('unlimited').hidden = !canGenerate;
+      if (!canGenerate) vectorMode.checked = false;
       const unique = new Map();
       for (const item of topics.get(topic.value)) {
       if (level.value && item.level !== level.value) continue;
@@ -312,6 +343,12 @@
       pool = Array.from(unique.values());
       const wanted = count.valueAsNumber;
       const valid = Number.isInteger(wanted) && wanted >= 1 && wanted <= maxCount;
+      if (vectorMode.checked) {
+        start.disabled = !valid;
+        fewer.hidden = true;
+        notice(valid ? (ctx.vi ? 'Chọn số câu rồi bắt đầu nhé.' : 'Choose how many questions to try.') : text.countError);
+        return;
+      }
       start.disabled = !valid || wanted > pool.length;
       fewer.hidden = !(valid && pool.length && wanted > pool.length);
       if (!fewer.hidden) fewer.textContent = text.fewer(pool.length);
@@ -335,13 +372,13 @@
       const config = { grade: selected, topic: topic.value, level: level.value, count: wanted };
       const source = index.sources;
       const seenBefore = settings.grade === selected ? previous : new Set();
-      const refs = topic.value === 'mix' ? mixQuestions(pool, wanted, seenBefore) : selectQuestions(pool, wanted, seenBefore, sampleIndexes);
+      const refs = vectorMode.checked ? [] : topic.value === 'mix' ? mixQuestions(pool, wanted, seenBefore) : selectQuestions(pool, wanted, seenBefore, sampleIndexes);
       const formFields = setup.querySelector('fieldset');
       formFields.disabled = start.disabled = true;
       retry.hidden = true;
       notice(text.loadingSet);
       try {
-        questions = await Promise.all(refs.map(async ({ file, at }) => {
+        questions = vectorMode.checked ? generatedSet(wanted) : await Promise.all(refs.map(async ({ file, at }) => {
           const data = await getJSON(file === 'base' ? selected + '.json' : 'nh/' + selected + '-' + file + '.json');
           const item = data.items[at];
           if (!item?.e) throw new Error('Question unavailable');
@@ -430,6 +467,14 @@
       const item = questions[i];
       $('heading').textContent = text.position(i + 1, questions.length);
       render(question, '<div class="mpb-content">' + item.q + '</div>' + choices(item, answers[i]) + '<div id="mpb-hint-box"></div>');
+      if (item.seed !== undefined) {
+        const link = document.createElement('a');
+        const url = new URL(root.location.pathname, root.location.origin);
+        url.search = new URLSearchParams({ grade:'g10', chapter:'vectors', seed:item.seed, type:item.kind });
+        link.href = url.href;
+        link.textContent = ctx.vi ? 'Mở riêng câu này' : 'Open this question';
+        question.appendChild(link);
+      }
       showHints();
       $('back').disabled = i === 0;
       $('next').disabled = i === questions.length - 1;
@@ -480,6 +525,15 @@
       const right = marks.filter((label) => label === 'correct').length;
       const unfinished = marks.filter((label) => label === 'incomplete').length;
       if (unfinished && !root.confirm(text.missing(unfinished))) return;
+      if (work.hidden) return;
+      const earned = marks.filter((m, i) => m === 'correct' && hintsUsed[i]).length;
+      if (earned && root.lmPlan) {
+        try {
+          const effort = root.lmJournal.read('lm-effort', {});
+          const week = root.lmPlan.week({ effort }, Date.now());
+          root.localStorage.setItem('lm-effort', JSON.stringify({ w: week.w, hint: week.hint + earned }));
+        } catch (_) { /* Private browsing can disable storage. */ }
+      }
       work.hidden = true;
       result.hidden = false;
       $('score').innerHTML = '<p class="mpb-score">' + text.score + ' <strong>' + fmt.format(10 * right / questions.length) + ' / 10</strong></p>' +
@@ -496,6 +550,27 @@
           (hintsUsed[i] ? '<p class="tl-help">' + text.hintsUsed(hintsUsed[i], hints[i].length) + '</p>' : '') +
           '<h4>' + text.solution + '</h4>' + item.e + source + '</div></details>';
       }).join(''));
+      const help = marks.findIndex((m, i) => m === 'wrong' && hints[i].length && !hintsUsed[i]);
+      if (help >= 0 && root.lmSay) {
+        const box = $('review').querySelectorAll('.mpb-review')[help];
+        box.open = true;
+        const note = document.createElement('div'), btn = document.createElement('button');
+        const who = /^g[1-5]$/.test(grade.value) ? 'em' : 'bạn';
+        note.textContent = ctx.vi ? 'Sai câu này là bình thường, ' + who + ' xem gợi ý bước đầu nhé.' : 'Mistakes help us learn. Try the first hint.';
+        btn.type = 'button';
+        btn.className = 'btn btn-outline';
+        btn.textContent = ctx.vi ? 'Xem gợi ý' : 'See hint';
+        note.appendChild(btn);
+        box.querySelector('.mpb-answer').before(note);
+        root.lmSay(note);
+        btn.onclick = () => {
+          const step = document.createElement('div');
+          btn.replaceWith(step);
+          render(step, hints[help][0]);
+          step.tabIndex = -1;
+          step.focus();
+        };
+      }
       $('result-heading').focus({ preventScroll: true });
       result.scrollIntoView({ block: 'start' });
     }

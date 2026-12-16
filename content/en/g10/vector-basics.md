@@ -575,3 +575,35 @@ Rhombus $ABCD$ has side $5$ and $\angle BAD=60^\circ$. Find $|\overrightarrow{AC
 ::key 8.7
 The diagonal $AC$ bisects the angle $A$ and is perpendicular to $BD$, so $AC=2\cdot5\cos30^\circ=5\sqrt3\approx8.66$, which rounds to $8.7$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $A(0,0),B(1,2)$.
+Step 1. $\overrightarrow{AB}=(1,2)$.
+Step 2. $\overrightarrow{BA}=(-1,-2)$.
+Step 3. $AB=\sqrt5$.
+Step 4. $\overrightarrow{AB}=\overrightarrow{BA}$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key D
+Check using $\overrightarrow{AB}+\overrightarrow{BA}=\vec0$.
+
+Step 4 is incorrect. The correct step is $\overrightarrow{AB}=-\overrightarrow{BA}$.
+:::
+
+:::story
+Trace a straight route from your school to the bus stop on a map. Your friend measures the segment and writes its length on a piece of paper. If you keep only that piece of paper, could someone new to the neighbourhood tell which way to go?
+
+Mathematicians once had to find words for the difference between a number and a quantity with a direction. William Rowan Hamilton used the terms “scalar” and “vector” while investigating a special number system called quaternions. Both words appeared in a paper he presented in 1844. Today you are meeting them in the language of geometry.
+
+Here is a way to get a feel for the distinction without learning the new number system. Take a sheet of squared paper. Starting at a corner of a square, go three squares right and two squares up. Draw an arrow from your starting point to your finishing point. Hand the paper to a classmate and ask them to copy your arrow starting somewhere else.
+
+You can check the copy together by counting squares in each direction. Now reverse one arrow. A ruler will still give you exactly the same length. Yet someone who followed those new directions from school would end up further away from the bus stop. Imagine how confusing the scrap of paper would be for that person.
+
+That is why, whenever you think two vectors in this lesson might be equal, you need to look at both their length and the direction in which the arrows point.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Miller/mathword/v/) · [Wolfram MathWorld](https://mathworld.wolfram.com/Quaternion.html)</small>
+:::

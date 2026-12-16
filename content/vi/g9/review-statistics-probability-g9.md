@@ -384,6 +384,15 @@ Tổng số bi là $x+6$ nên $\dfrac6{x+6}=\dfrac25$. Suy ra $2(x+6)=30$, tức
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $2/5=?\%$
+= $40$
+? Điền dấu hoặc số thích hợp. $1-0{,}4=?$
+= $0{,}6$
+? Điền dấu hoặc số thích hợp. $(3+4+8)/3=?$
+= $5$
+:::
+
 :::quiz
 ::mc NB
 Trong $20$ bạn làm bài kiểm tra, có $6$ bạn được $8$ điểm. Tần số tương đối của điểm $8$ là

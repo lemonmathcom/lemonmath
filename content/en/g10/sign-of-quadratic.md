@@ -34,6 +34,7 @@ Before any theorem, let us just be curious and try some values. Take $f(x)=x^2-5
 Look at the last row: the quadratic is positive on both sides and negative in the middle. The sign changes only at $x=2$ and $x=3$, which are exactly the roots of $f(x)=0$. That makes sense when you think about it: to go from positive to negative, the graph has to cross the $x$-axis, that is, pass through a root.
 
 :::graph The parabola $y=x^2-5x+6$
+drag: sign
 alt: An upward parabola crossing the x-axis at x equal 2 and x equal 3, below the axis between the roots
 x: -1..6
 y: -2..8
@@ -522,4 +523,22 @@ The roots are $-1$ and $6$, so $-1<x<6$. The integers are $0, 1, 2, 3, 4, 5$: th
 The height of a ball after $t$ seconds is $h(t)=-5t^2+30t$ metres. For how many seconds is the ball higher than $40$ m?
 ::key 2
 $-5t^2+30t>40\iff t^2-6t+8<0\iff 2<t<4$. That is $2$ seconds.
+:::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $f(x)=(x-1)(x-3)$.
+Step 1. $f(2)>0$.
+Step 2. $f(1)=0$.
+Step 3. $f(3)=0$.
+Step 4. $f(4)=3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key A
+Check using $1\cdot(-1)=-1$.
+
+Step 1 is incorrect. The correct step is $f(2)=-1<0$.
 :::

@@ -108,6 +108,7 @@ Vậy đường tròn là $(x-2)^2+(y-1)^2=5$.
 Hãy hình dung một chiếc thước đặt sát mép một cái đĩa: nó chạm đĩa đúng một điểm. Đường thẳng **tiếp xúc** với đường tròn khi nó có đúng một điểm chung với đường tròn. Tiếp tuyến tại $M_0$ vuông góc với bán kính $IM_0$, nên nhận $\overrightarrow{IM_0}$ làm vectơ pháp tuyến.
 
 :::graph Tiếp tuyến của đường tròn tại $M$
+drag: circle
 alt: Đường tròn tâm I(1; 1) bán kính 5 và một đường thẳng tiếp xúc với nó tại điểm M(4; 5)
 x: -5..8
 y: -5..8
@@ -547,4 +548,22 @@ a) Sai: $-2a=-4$, $-2b=6$ nên tâm là $(2; -3)$. b) Đúng: $R^2=4+9+12=25$. c
 Trên bản đồ (đơn vị: km), một trạm phát sóng đặt tại gốc toạ độ $O$ và phủ sóng trong bán kính $10$ km. Một con đường chạy dọc đường thẳng $x+y-10=0$. Đoạn đường có sóng dài bao nhiêu ki-lô-mét? (Làm tròn đến hàng phần mười.)
 ::key 14,1
 $d=\dfrac{|-10|}{\sqrt2}=5\sqrt2<10$, nên đoạn có sóng là dây cung dài $2\sqrt{100-50}=10\sqrt2\approx14{,}1$ km.
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $(x-2)^2+(y+1)^2=9$.
+Bước 1. $R=9$.
+Bước 2. $I=(2,-1)$.
+Bước 3. $A=(5,-1)$.
+Bước 4. $(5-2)^2+0^2=9$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key A
+Kiểm tra lại bằng nhận xét $R^2=9$.
+
+Bước 1 sai. Viết đúng là $R=\sqrt9=3$.
 :::

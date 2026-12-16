@@ -370,6 +370,15 @@ Vậy có $12$ kết quả.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $2\cdot2=?$
+= $4$
+? Điền dấu hoặc số thích hợp. $2\cdot6=?$
+= $12$
+? Điền dấu hoặc số thích hợp. $6^2=?$
+= $36$
+:::
+
 :::quiz
 ::mc NB
 Gieo một con xúc xắc. Số phần tử của không gian mẫu là

@@ -384,6 +384,15 @@ The total number of balls is $x+6$, so $\dfrac6{x+6}=\dfrac25$. So $2(x+6)=30$, 
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $2/5=?\%$
+= $40$
+? Fill the gap. $1-0.4=?$
+= $0.6$
+? Fill the gap. $(3+4+8)/3=?$
+= $5$
+:::
+
 :::quiz
 ::mc NB
 Among $20$ students taking a test, $6$ students got $8$. The relative frequency of the mark $8$ is

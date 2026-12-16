@@ -1,0 +1,137 @@
+{
+  "statements": {
+    "kntt": "Chương I, Bài 1. Mệnh đề",
+    "ctst": "Chương I, Bài 1. Mệnh đề",
+    "cd": "Chương I, Bài 1. Mệnh đề toán học"
+  },
+  "sets-and-set-operations": {
+    "kntt": "Chương I, Bài 2. Tập hợp và các phép toán trên tập hợp",
+    "ctst": "Chương I, Bài 2. Tập hợp; Chương I, Bài 3. Các phép toán trên tập hợp",
+    "cd": "Chương I, Bài 2. Tập hợp. Các phép toán trên tập hợp"
+  },
+  "linear-inequality-two-variables": {
+    "kntt": "Chương II, Bài 3. Bất phương trình bậc nhất hai ẩn",
+    "ctst": "Chương II, Bài 1. Bất phương trình bậc nhất hai ẩn",
+    "cd": "Chương II, Bài 1. Bất phương trình bậc nhất hai ẩn"
+  },
+  "systems-linear-inequalities": {
+    "kntt": "Chương II, Bài 4. Hệ bất phương trình bậc nhất hai ẩn",
+    "ctst": "Chương II, Bài 2. Hệ bất phương trình bậc nhất hai ẩn",
+    "cd": "Chương II, Bài 2. Hệ bất phương trình bậc nhất hai ẩn"
+  },
+  "trig-ratios-0-180": {
+    "kntt": "Chương III, Bài 5. Giá trị lượng giác của một góc từ 0˚ đến 180˚",
+    "ctst": "Chương IV, Bài 1. Giá trị lượng giác của một góc từ 0˚ đến 180˚",
+    "cd": "Chương IV, Bài 1. Giá trị lượng giác của một góc từ 0° đến 180°. Định lí côsin và định lí sin trong tam giác"
+  },
+  "triangle-relations": {
+    "kntt": "Chương III, Bài 6. Hệ thức lượng trong tam giác",
+    "ctst": "Chương IV, Bài 2. Định lí côsin và định lí sin; Chương IV, Bài 3. Giải tam giác và ứng dụng thực tế",
+    "cd": "Chương IV, Bài 1. Giá trị lượng giác của một góc từ 0° đến 180°. Định lí côsin và định lí sin trong tam giác; Chương IV, Bài 2. Giải tam giác. Tính diện tích tam giác"
+  },
+  "vector-basics": {
+    "kntt": "Chương IV, Bài 7. Các khái niệm mở đầu",
+    "ctst": "Chương V, Bài 1. Khái niệm vectơ",
+    "cd": "Chương IV, Bài 3. Khái niệm vectơ"
+  },
+  "vector-sum-difference": {
+    "kntt": "Chương IV, Bài 8. Tổng và hiệu của hai vectơ",
+    "ctst": "Chương V, Bài 2. Tổng và hiệu của hai vectơ",
+    "cd": "Chương IV, Bài 4. Tổng và hiệu của hai vectơ"
+  },
+  "scalar-multiplication": {
+    "kntt": "Chương IV, Bài 9. Tích của một vectơ với một số",
+    "ctst": "Chương V, Bài 3. Tích của một số với một vectơ",
+    "cd": "Chương IV, Bài 5. Tích của một số với một vectơ"
+  },
+  "vectors-in-coordinates": {
+    "kntt": "Chương IV, Bài 10. Vectơ trong mặt phẳng tọa độ",
+    "ctst": "Chương IX, Bài 1. Tọa độ của vectơ",
+    "cd": "Chương VII, Bài 1. Tọa độ của vectơ; Chương VII, Bài 2. Biểu thức tọa độ của các phép toán vectơ"
+  },
+  "dot-product": {
+    "kntt": "Chương IV, Bài 11. Tích vô hướng của hai vectơ",
+    "ctst": "Chương V, Bài 4. Tích vô hướng của hai vectơ",
+    "cd": "Chương IV, Bài 6. Tích vô hướng của hai vectơ"
+  },
+  "approximations-errors": {
+    "kntt": "Chương V, Bài 12. Số gần đúng và sai số",
+    "ctst": "Chương VI, Bài 1. Số gần đúng và sai số",
+    "cd": "Chương VI, Bài 1. Số gần đúng. Sai số"
+  },
+  "central-tendency": {
+    "kntt": "Chương V, Bài 13. Các số đặc trưng đo xu thế trung tâm",
+    "ctst": "Chương VI, Bài 3. Các số đặc trưng đo xu thế trung tâm của mẫu số liệu",
+    "cd": "Chương VI, Bài 2. Các đặc trưng đo xu thế trung tâm cho mẫu số liệu không ghép nhóm"
+  },
+  "dispersion": {
+    "kntt": "Chương V, Bài 14. Các số đặc trưng đo độ phân tán",
+    "ctst": "Chương VI, Bài 4. Các số đặc trưng đo mức độ phân tán của mẫu số liệu",
+    "cd": "Chương VI, Bài 3. Các đặc trưng đo mức độ phân tán cho mẫu số liệu không ghép nhóm"
+  },
+  "functions": {
+    "kntt": "Chương VI, Bài 15. Hàm số",
+    "ctst": "Chương III, Bài 1. Hàm số và đồ thị",
+    "cd": "Chương III, Bài 1. Hàm số và đồ thị"
+  },
+  "quadratic-function": {
+    "kntt": "Chương VI, Bài 16. Hàm số bậc hai",
+    "ctst": "Chương III, Bài 2. Hàm số bậc hai",
+    "cd": "Chương III, Bài 2. Hàm số bậc hai. Đồ thị hàm số bậc hai và ứng dụng"
+  },
+  "sign-of-quadratic": {
+    "kntt": "Chương VI, Bài 17. Dấu của tam thức bậc hai",
+    "ctst": "Chương VII, Bài 1. Dấu của tam thức bậc hai; Chương VII, Bài 2. Giải bất phương trình bậc hai một ẩn",
+    "cd": "Chương III, Bài 3. Dấu của tam thức bậc hai; Chương III, Bài 4. Bất phương trình bậc hai một ẩn"
+  },
+  "equations-reducible-quadratic": {
+    "kntt": "Chương VI, Bài 18. Phương trình quy về phương trình bậc hai",
+    "ctst": "Chương VII, Bài 3. Phương trình quy về phương trình bậc hai",
+    "cd": "Chương III, Bài 5. Hai dạng phương trình quy về phương trình bậc hai"
+  },
+  "equation-of-a-line": {
+    "kntt": "Chương VII, Bài 19. Phương trình đường thẳng",
+    "ctst": "Chương IX, Bài 2. Đường thẳng trong mặt phẳng tọa độ",
+    "cd": "Chương VII, Bài 3. Phương trình đường thẳng"
+  },
+  "lines-angles-distances": {
+    "kntt": "Chương VII, Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
+    "ctst": "Chương IX, Bài 2. Đường thẳng trong mặt phẳng tọa độ",
+    "cd": "Chương VII, Bài 4. Vị trí tương đối và góc giữa hai đường thẳng. Khoảng cách từ một điểm đến một đường thẳng"
+  },
+  "circles": {
+    "kntt": "Chương VII, Bài 21. Đường tròn trong mặt phẳng tọa độ",
+    "ctst": "Chương IX, Bài 3. Đường tròn trong mặt phẳng tọa độ",
+    "cd": "Chương VII, Bài 5. Phương trình đường tròn"
+  },
+  "conic-sections": {
+    "kntt": "Chương VII, Bài 22. Ba đường conic",
+    "ctst": "Chương IX, Bài 4. Ba đường conic trong mặt phẳng tọa độ",
+    "cd": "Chương VII, Bài 6. Ba đường conic"
+  },
+  "counting-rules": {
+    "kntt": "Chương VIII, Bài 23. Quy tắc đếm",
+    "ctst": "Chương VIII, Bài 1. Quy tắc cộng và quy tắc nhân",
+    "cd": "Chương V, Bài 1. Quy tắc cộng. Quy tắc nhân. Sơ đồ hình cây"
+  },
+  "permutations-combinations": {
+    "kntt": "Chương VIII, Bài 24. Hoán vị, chỉnh hợp và tổ hợp",
+    "ctst": "Chương VIII, Bài 2. Hoán vị, chỉnh hợp và tổ hợp",
+    "cd": "Chương V, Bài 2. Hoán vị. Chỉnh hợp; Chương V, Bài 3. Tổ hợp"
+  },
+  "binomial-theorem": {
+    "kntt": "Chương VIII, Bài 25. Nhị thức Newton",
+    "ctst": "Chương VIII, Bài 3. Nhị thức Newton",
+    "cd": "Chương V, Bài 4. Nhị thức Newton"
+  },
+  "events-classical-probability": {
+    "kntt": "Chương IX, Bài 26. Biến cố và định nghĩa cổ điển của xác suất",
+    "ctst": "Chương X, Bài 1. Không gian mẫu và biến cố; Chương X, Bài 2. Xác suất của biến cố",
+    "cd": "Chương VI, Bài 4. Xác suất của biến cố trong một số trò chơi đơn giản; Chương VI, Bài 5. Xác suất của biến cố"
+  },
+  "probability-practice": {
+    "kntt": "Chương IX, Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển",
+    "ctst": "Chương X, Bài 2. Xác suất của biến cố",
+    "cd": "Chương VI, Bài 4. Xác suất của biến cố trong một số trò chơi đơn giản; Chương VI, Bài 5. Xác suất của biến cố"
+  }
+}

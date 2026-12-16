@@ -374,6 +374,15 @@ So the values $1, 2, 3$ have frequencies $4, 3, 8$.
 
 ## Mini test
 
+:::warmup
+? How often does $2$ occur in $2,1,2,3$?
+= $2$
+? Fill the gap. $1+2+2+3=?$
+= $8$
+? Fill the gap. $8/4=?$
+= $2$
+:::
+
 :::quiz
 ::mc NB
 Consider the data set $3, 5, 4, 5, 2, 5, 4, 3, 5, 1$. The frequency of the value $5$ is

@@ -50,6 +50,7 @@ $$MF_1=a+\frac{c}{a}x,\qquad MF_2=a-\frac{c}{a}x.$$
 Thay vào $MF_2^2=(x-c)^2+y^2$ rồi rút gọn, ta được $\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2-c^2}=1$. Hai công thức $MF_1$, $MF_2$ ở trên gọi là **bán kính qua tiêu**, sẽ có ích trong phần luyện tập.
 
 :::graph Elip $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$
+drag: ellipse
 alt: Elip dài theo phương ngang với các tiêu điểm tại (-4; 0) và (4; 0), các đỉnh tại (±5; 0) và (0; ±3)
 x: -7..7
 y: -5..5
@@ -562,4 +563,22 @@ Theo định nghĩa, $|MF_1-MF_2|=2a=6$. Trên nhánh bên phải, $M$ gần $F_
 Một cổng có dạng nửa elip, rộng $10$ m ở chân và cao $4$ m ở đỉnh. Một xe tải cao $3{,}2$ m muốn đi qua cổng. Thùng xe được rộng nhiều nhất bao nhiêu mét?
 ::key 6
 Đặt gốc toạ độ ở giữa chân cổng: $\dfrac{x^2}{25}+\dfrac{y^2}{16}=1$. Với $y=3{,}2$: $x^2=25(1-0{,}64)=9$, $x=\pm3$. Vậy thùng xe rộng nhiều nhất $6$ m.
+:::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $x^2/25+y^2/9=1$.
+Bước 1. $a=5$.
+Bước 2. $b=3$.
+Bước 3. $c^2=25-9$.
+Bước 4. $c=16$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $4^2=16$.
+
+Bước 4 sai. Viết đúng là $c=4$.
 :::

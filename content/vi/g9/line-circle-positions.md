@@ -332,6 +332,15 @@ Vậy chu vi tam giác $MDE$ bằng $20$ cm.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $3^2+4^2=?$
+= $25$
+? Điền dấu hoặc số thích hợp. $\sqrt{25-9}=?$
+= $4$
+? Điền dấu hoặc số thích hợp. $90^\circ+?=180^\circ$
+= $90^\circ$
+:::
+
 :::quiz
 ::mc NB
 Cho đường tròn $(O; 7\text{ cm})$ và đường thẳng $a$ cách $O$ một khoảng $7$ cm. Khẳng định nào sau đây đúng?

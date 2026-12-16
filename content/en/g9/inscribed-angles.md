@@ -358,6 +358,15 @@ So $IC=3$ cm and $ID=8$ cm.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $60^\circ/2=?$
+= $30^\circ$
+? Fill the gap. $2\cdot45^\circ=?$
+= $90^\circ$
+? Fill the gap. $180^\circ/2=?$
+= $90^\circ$
+:::
+
 :::quiz
 ::mc NB
 An inscribed angle subtending an arc of $100^\circ$ measures

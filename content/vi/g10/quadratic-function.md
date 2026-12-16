@@ -595,3 +595,35 @@ Một quán bán nước với giá $p$ nghìn đồng một cốc ($10\le p\le 
 ::key 1800
 Doanh thu $R(p)=p(120-2p)=-2p^2+120p$ có $a<0$, lớn nhất tại $p=\dfrac{120}{4}=30$ (thuộc $[10; 50]$). Khi đó $R(30)=30\cdot60=1800$ nghìn đồng.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $y=x^2-4x+1$.
+Bước 1. $a=1$.
+Bước 2. $b=-4$.
+Bước 3. $c=1$.
+Bước 4. $x_I=-4/2$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key D
+Kiểm tra lại bằng nhận xét $x_I=-b/(2a)$.
+
+Bước 4 sai. Viết đúng là $x_I=4/2=2$.
+:::
+
+:::story
+Bạn quay một đoạn phim ngắn về quả bóng đang bay. Nếu dừng phim đều đặn và chấm vị trí của bóng lên một tờ giấy trong, bạn sẽ nhận được một dãy chấm cong cong. Có cách nào hiểu đường cong ấy bằng cách nhìn riêng sang ngang rồi nhìn lên xuống không?
+
+Galileo Galilei đã nghiên cứu chuyển động của vật được ném đi. Trong mô hình lí tưởng, bỏ qua sức cản không khí và coi gia tốc trọng trường không đổi, ta có thể tách chuyển động thành hai phần. Theo phương ngang, vật đi đều. Theo phương thẳng đứng, vận tốc thay đổi đều. Ghép chúng lại, ta thu được một parabol nếu vận tốc ngang khác không.
+
+Thử cho một quả bóng tưởng tượng lăn ngang ra khỏi mép bàn. Ta chọn đơn vị sao cho sau khoảng thời gian đầu tiên, bóng đi ngang một ô và rơi xuống một ô. Sau hai khoảng thời gian như thế, bóng đi ngang hai ô nhưng đã rơi xuống bốn ô tính từ mép bàn. Sau ba khoảng, độ rơi là chín ô.
+
+Đặt ba dấu chấm ấy lên giấy kẻ ô. Bạn thấy dãy số quen thuộc nào xuất hiện? Thử che từng chấm rồi nhờ bạn cùng bàn tìm lại vị trí của nó.
+
+Đoạn phim thật có thể cho kết quả hơi khác vì còn có không khí và cách đặt máy. Khi học hàm số bậc hai, bạn đang có trong tay một mô hình để so sánh với những gì mắt mình nhìn thấy.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/galileo.pdf#page=5) · [Rice University](https://galileo.library.rice.edu/lib/student_work/experiment96/trajectorybackground.html)</small>
+:::

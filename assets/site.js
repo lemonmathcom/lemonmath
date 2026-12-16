@@ -393,7 +393,7 @@
      lm-last      { u, t, g, at } the last lesson this learner opened (the home page's "Học tiếp" button) */
   var me = (function () {
     var KEYS = ['lm-done', 'lm-done-at', 'lm-log', 'lm-nick', 'lm-nick-t', 'lm-goal', 'lm-goal-t', 'lm-code', 'lm-synced', 'lm-groups', 'lm-groups-at',
-      'lm-groups-cur', 'lm-arena', 'lm-arena-pref', 'lm-arena-room', 'lm-av', 'lm-journey-plan', 'lm-student-report-view', 'lm-grade', 'lm-last', 'lm-aha'];
+      'lm-groups-cur', 'lm-arena', 'lm-arena-pref', 'lm-arena-room', 'lm-av', 'lm-journey-plan', 'lm-student-report-view', 'lm-grade', 'lm-last', 'lm-aha', 'lm-effort', 'lm-mistakes'];
     var PREFIXES = ['lm-group:', 'lm-group-seen:', 'lm-score:', 'lm-paper-end:', 'lm-mock:', 'lm-mock-generated:', 'lm-hw:', 'lm:insight:v1:', 'lm-tl-math-practice:'];
     var AV = ['🍋', '🦊', '🐼', '🐯', '🐸', '🐧', '🦉', '🐳', '🦄', '🐝', '🐢', '🐙', '🌻', '🚀', '⭐', '🎈'];   // the same as the arena and groups
     var T = isVi ? { who: 'Ai đang học?', now: 'đang học', add: '＋ Thêm người học', name: 'Tên hoặc biệt danh', pick: 'Chọn hình đại diện', ok: 'Thêm và chuyển sang',
@@ -827,8 +827,7 @@
         (withParent ? '<p class="fb-parent"><b>' + (isVi ? 'Dành cho bố mẹ' : 'For parents') + ':</b> ' + PARENT[s < 5 ? 0 : k >= 4 ? 2 : 1] + ' <a href="' + parentsUrl + '">' + (isVi ? 'Cách đồng hành cùng con' : 'How to support your child') + ' →</a></p>' : '');
       // on the site's own tests (not homework or a live class): where the journey continues
       if (!ctx) { var jr = d.createElement('p'); jr.className = 'fb-jr'; jr.innerHTML = '<a href="' + journeyUrl + '">' + (isVi ? '📈 Hành trình học của tôi' : '📈 My learning journey') + '</a>'; box.appendChild(jr); }
-      var art = $('.foot-mark');
-      if (art) { var c = art.cloneNode(true); c.setAttribute('class', 'fb-mascot'); c.setAttribute('aria-hidden', 'true'); $('.fb-art', box).appendChild(c); }
+      window.lmSay($('.fb-cute', box));
       host.parentNode.insertBefore(box, host.nextSibling);
       if (key) lsSet(key, String(s));
     }
@@ -839,6 +838,17 @@
 
   /* ---------- mini test: mark like the graduation exam ---------- */
   var miniTests = $('.mini-tests');
+  // One shared companion. Move the marker when the learner asks for a more specific tip.
+  window.lmSay = function (el) {
+    if (!el) return;
+    var old = $('.lm-bubble');
+    if (old) { old.classList.remove('lm-bubble'); var icon = $('.lm-face', old); if (icon) icon.remove(); }
+    var face = d.createElement('span');
+    face.className = 'lm-face';
+    face.setAttribute('aria-hidden', 'true');
+    el.classList.add('lm-bubble');
+    el.prepend(face);
+  };
   var initialQuiz = miniTests && $('[data-quiz]', miniTests.closest('article'));
   var similarTest = miniTests && $('#mini-test-similar', miniTests);
   var harderTest = miniTests && $('#mini-test-harder', miniTests);
@@ -950,9 +960,9 @@
       qz.lmStats = st; qz.lmLv = lv;
       submit.hidden = true; retry.hidden = false;
       if (note && max) recommendMiniTest(qz, got, max, note);
-      if (!qz.hasAttribute('data-paper') && max) journal.add({ q: $$('[data-quiz]').indexOf(qz), k: plain ? 'test' : 'quiz', g: Math.round(got * 1000) / 1000, m: max, v: lv });
-      if (!qz.hasAttribute('data-paper')) feedback.show(submit.parentNode, got, max, st, 'lm-score:' + location.pathname + '#' + $$('[data-quiz]').indexOf(qz));
-      d.dispatchEvent(new CustomEvent('lm-quiz-marked'));
+      if (!qz.matches('[data-paper],[data-nolog]') && max) journal.add({ q: $$('[data-quiz]').indexOf(qz), k: plain ? 'test' : 'quiz', g: Math.round(got * 1000) / 1000, m: max, v: lv });
+      if (!qz.matches('[data-paper],[data-nolog]')) feedback.show(submit.parentNode, got, max, st, 'lm-score:' + location.pathname + '#' + $$('[data-quiz]').indexOf(qz));
+      d.dispatchEvent(new CustomEvent('lm-quiz-marked', { detail: qz }));
     });
     retry.addEventListener('click', function () {
       $$('input', qz).forEach(function (i) { if (i.type === 'text') i.value = ''; else i.checked = false; });
@@ -1163,7 +1173,7 @@
       var b = d.createElement('button'); b.type = 'button'; b.textContent = r[0]; b.setAttribute('aria-pressed', 'false');
       b.addEventListener('click', function () {
         row.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-        tip.textContent = '💡 ' + r[1]; tip.hidden = false;
+        tip.textContent = '💡 ' + r[1]; tip.hidden = false; window.lmSay(tip);
       });
       row.appendChild(b);
     });

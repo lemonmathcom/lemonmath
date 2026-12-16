@@ -77,6 +77,7 @@ So the solution region is the quadrilateral with vertices $(0, 0)$, $(3, 0)$, $(
 :::
 
 :::graph Solution region of the system in Example 2
+drag: system
 alt: A shaded quadrilateral with vertices (0, 0), (3, 0), (3, 1) and (0, 4)
 x: -1..6
 y: -1..6
@@ -571,4 +572,36 @@ For $x=0, 1, 2, 3$ the number of possible values of $y$ is $4, 3, 2, 1$. In tota
 A bakery makes $x$ batches of bread and $y$ batches of cake a day. A batch of bread needs $3$ kg of flour and $1$ hour of oven time; a batch of cake needs $2$ kg of flour and $2$ hours of oven time. Each day the bakery has $18$ kg of flour and $10$ hours of oven time. Each batch of bread makes a profit of $500$ thousand dong and each batch of cake $400$ thousand dong. What is the largest profit in one day, in thousand dong?
 ::key 3200
 The system is $3x+2y\le 18$, $x+2y\le 10$, $x, y\ge 0$, with vertices $(0, 0)$, $(6, 0)$, $(4, 3)$, $(0, 5)$. The profit $F=500x+400y$ at the vertices is $0$, $3000$, $3200$, $2000$; the largest is $3200$ thousand dong ($4$ batches of bread and $3$ of cake).
+:::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $x+y\le3,\ x-y>0,\ M(1,2)$.
+Step 1. $1+2=3$.
+Step 2. $1-2=-1$.
+Step 3. $-1>0$.
+Step 4. $3\le3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using $1<2$.
+
+Step 3 is incorrect. The correct step is $-1<0$.
+:::
+
+:::story
+George Dantzig recalled arriving late for a class at Berkeley. He saw two problems on the board and copied them down, assuming they were homework. A few days later he apologised to his teacher for taking so long. Only later did he discover that he had solved two open problems in statistics.
+
+Another part of Dantzig’s work is surprisingly easy to explore with a sheet of squared paper. In 1947 he developed the simplex method for solving linear programming problems. An early test involved finding a diet that met a set of nutritional requirements at the lowest possible cost.
+
+Let’s invent a smaller problem for your class. You have a sheet of card and one afternoon to make greeting cards and book labels. Each greeting card uses more material than a label. Each label takes longer to finish because you have to write someone’s name carefully by hand. Which combinations could you actually finish?
+
+On the grid, put a dot at each possible pair of quantities. Cross out every plan that needs too much material. Change the colour of your pencil and cross out every plan that needs too much time. Keep in mind that you need whole numbers here. Nobody wants to receive half a greeting card.
+
+Take a moment to look at the dots that remain. If your class wants to give a present to as many people as possible, which dot would you try first? The feasible region of the system of inequalities you have just studied tells you exactly where to start looking.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Dantzig_George/) · [Stanford University](https://msande.stanford.edu/timeline-mses-history)</small>
 :::

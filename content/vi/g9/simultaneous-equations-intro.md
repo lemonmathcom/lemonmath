@@ -362,6 +362,15 @@ Vậy có hai cách mua: $5$ tờ loại $3$ nghìn đồng và $5$ tờ loại 
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $2(1)+3(2)=?$
+= $8$
+? Điền dấu hoặc số thích hợp. $x+y=7,\ x=2\Rightarrow y=?$
+= $5$
+? Điền dấu hoặc số thích hợp. $(x,y)=(3,1)\Rightarrow x-y=?$
+= $2$
+:::
+
 :::quiz
 ::mc NB
 Phương trình nào sau đây là phương trình bậc nhất hai ẩn?

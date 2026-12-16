@@ -433,6 +433,15 @@ So you must call for at least $23$ minutes in a month for plan B to be cheaper t
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $2x<6\Rightarrow x\ ?\ 3$
+= $<$
+? Fill the gap. $-x>2\Rightarrow x\ ?\ -2$
+= $<$
+? Fill the gap. $x-4\ge 1\Rightarrow x\ ?\ 5$
+= $\ge$
+:::
+
 :::quiz
 ::mc NB
 Which is a linear inequality in one unknown?

@@ -60,6 +60,7 @@ $$\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{OC}.$$
 **Why?** In the parallelogram $OACD$ we have $\overrightarrow{AC} = \overrightarrow{OD}$. Substitute and use the triangle rule: $\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{OA} + \overrightarrow{AC} = \overrightarrow{OC}$.
 
 :::diagram The parallelogram rule
+drag: sum
 alt: A parallelogram with vertices O, A, C, D. Arrows a from O to A and b from O to D start at O, and the diagonal arrow a+b goes from O to C.
 point O 0,0 below-left
 point A 4,0 below-right
@@ -595,4 +596,22 @@ $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$, so the sum is $\o
 Two forces of magnitudes $30$ N and $40$ N act on the same point at an angle of $60^\circ$ to each other. Find the magnitude of the resultant in newtons (rounded to the nearest whole number).
 ::key 61
 The resultant is the diagonal of the parallelogram on the two forces; in the triangle formed by the sides $30$, $40$ and this diagonal, the included angle is $180^\circ-60^\circ=120^\circ$. By the cosine rule, $F^2=900+1600-2\cdot30\cdot40\cos120^\circ=3700$, so $F\approx60.8$, which rounds to $61$ N.
+:::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $u=(2,1),v=(3,4)$.
+Step 1. $2+3=5$.
+Step 2. $1+4=5$.
+Step 3. $u-v=(1,3)$.
+Step 4. $u+v=(5,5)$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using $(2-3,1-4)=(-1,-3)$.
+
+Step 3 is incorrect. The correct step is $u-v=(-1,-3)$.
 :::

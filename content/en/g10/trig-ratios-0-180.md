@@ -28,6 +28,7 @@ The idea is to replace the right-angled triangle with a shape that never "runs o
 Take an angle $\alpha$ from $0^\circ$ to $180^\circ$. Think of the barrier arm from the start: it begins lying along the ray $Ox$ and turns anticlockwise through $\alpha$. This ray meets the semicircle at exactly one point $M(x_0, y_0)$.
 
 :::graph The point $M$ for the angle $\alpha$
+drag: trig
 alt: The unit semicircle with centre O. A point M on the semicircle is joined to O, the angle alpha between the x-axis and OM is marked, and the foot H of the perpendicular from M to the x-axis is shown.
 x: -1.5..1.5
 y: -0.3..1.3
@@ -627,4 +628,22 @@ $\sin65^\circ=\cos25^\circ$ (complementary angles), so $\sin^2 25^\circ+\sin^2 6
 In the coordinate plane, the point $M$ lies on the semicircle with centre $O$ and radius $4$ (above the $x$-axis), with $\angle xOM=140^\circ$. Find the $x$-coordinate of $M$ (rounded to one decimal place).
 ::key -3.1
 Scale the unit semicircle by $4$: the $x$-coordinate of $M$ is $4\cos140^\circ\approx4\cdot(-0.766)\approx-3.06$, which rounds to $-3.1$. It is negative because the obtuse angle puts $M$ to the left of the $y$-axis.
+:::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $\alpha=120^\circ$.
+Step 1. $\cos\alpha=1/2$.
+Step 2. $\sin\alpha=\sqrt3/2$.
+Step 3. $180^\circ-\alpha=60^\circ$.
+Step 4. $\tan\alpha=-\sqrt3$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key A
+Check using $\cos(180^\circ-x)=-\cos x$.
+
+Step 1 is incorrect. The correct step is $\cos\alpha=-1/2$.
 :::

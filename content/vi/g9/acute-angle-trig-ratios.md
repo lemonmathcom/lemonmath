@@ -431,6 +431,15 @@ Vậy $AH=2\sqrt3$ cm và $AB=4\sqrt3$ cm.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sin30^\circ=?$
+= $1/2$
+? Điền dấu hoặc số thích hợp. $\cos60^\circ=?$
+= $1/2$
+? Điền dấu hoặc số thích hợp. $\tan45^\circ=?$
+= $1$
+:::
+
 :::quiz
 ::mc NB
 Cho tam giác $ABC$ vuông tại $A$. Khi đó $\sin B$ bằng

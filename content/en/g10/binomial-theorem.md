@@ -515,3 +515,35 @@ Find the coefficient of $x^3$ in the expansion of $(x+2)(x-1)^4$.
 ::key -2
 $(x-1)^4=x^4-4x^3+6x^2-4x+1$. The $x^3$ term of the product comes from $x\cdot6x^2$ and $2\cdot(-4x^3)$, so the coefficient is $6-8=-2$.
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $(x+2)^3$.
+Step 1. $\binom31=3$.
+Step 2. $\binom32=3$.
+Step 3. $3x^2\cdot2=3x^2$.
+Step 4. $2^3=8$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key C
+Check using $3\cdot2=6$.
+
+Step 3 is incorrect. The correct step is $3x^2\cdot2=6x^2$.
+:::
+
+:::story
+Fold a sheet of paper in half lengthwise. Open it and write a one at the top of the crease. On the next row write two ones, one on either side. From now on each row begins and ends with one. Each number in between is the sum of the two numbers just above it, one to the left and one to the right.
+
+You are building the triangle often named after Blaise Pascal. Arrangements like this were known well before Pascal. A fascinating part of his work was the way he found and proved relationships among the numbers in the triangle. One small picture can help us think about problems that seem quite far apart.
+
+Look at the row with four entries. You can read one, three, three, one. Now write three identical brackets, each containing the sum of a and b. When multiplying them out, you choose one letter from each bracket.
+
+To make a product with two copies of a and one copy of b, you can choose b from the first bracket, the middle bracket or the last one. Three different choices give the same term. Suddenly the three on your sheet of paper has an explanation.
+
+What about the other three across the crease? Swap the roles of the two letters and tell the story in your own words. Next time you forget a coefficient in a binomial expansion, see if you can recover it by counting the choices that produce that particular term in the product.
+
+<small>Sources · [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/Pascal.pdf#page=3) · [Wolfram MathWorld](https://mathworld.wolfram.com/PascalsTriangle.html)</small>
+:::

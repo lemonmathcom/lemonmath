@@ -580,3 +580,21 @@ Class 10B has $40$ students: $25$ like maths, $18$ like literature and $7$ like 
 ::key 29
 Maths only: $25-7=18$; literature only: $18-7=11$. Exactly one subject: $18+11=29$ students (the sum $25+18-7=36$ is the number who like at least one subject).
 :::
+
+:::quiz Spot the mistake
+::mc TH
+Consider $A=\{1,3\},B=\{3,5\}$.
+Step 1. $3\in A$.
+Step 2. $A\cap B=\{1,3,5\}$.
+Step 3. $3\in B$.
+Step 4. $5\notin A$.
+Which step is incorrect?
+A. Step 1.
+B. Step 2.
+C. Step 3.
+D. Step 4.
+::key B
+Check using $1\notin B,\ 5\notin A$.
+
+Step 2 is incorrect. The correct step is $A\cap B=\{3\}$.
+:::

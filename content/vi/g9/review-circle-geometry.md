@@ -355,6 +355,15 @@ Vì $AB$, $AC$ là hai tiếp tuyến cắt nhau nên $AB=AC$. Tam giác $ABC$ c
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $360^\circ/3=?$
+= $120^\circ$
+? Điền dấu hoặc số thích hợp. $120^\circ/2=?$
+= $60^\circ$
+? Điền dấu hoặc số thích hợp. $180^\circ-70^\circ=?$
+= $110^\circ$
+:::
+
 :::quiz
 ::mc NB
 Tam giác $ABC$ nội tiếp đường tròn $(O)$ có góc ở tâm $\widehat{BOC}=80^\circ$ (cùng chắn cung $BC$ với $\widehat{BAC}$). Số đo $\widehat{BAC}$ là

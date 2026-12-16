@@ -537,3 +537,35 @@ Hai điểm $A$, $B$ cách nhau $100$ m trên cùng một bờ sông; $C$ là m�
 ::key 92
 $\widehat{ACB}=180^\circ-50^\circ-60^\circ=70^\circ$. Theo định lí sin, $AC=\dfrac{AB\sin B}{\sin C}=\dfrac{100\sin60^\circ}{\sin70^\circ}\approx92{,}2$, làm tròn được $92$ m.
 :::
+
+:::quiz Tìm lỗi sai
+::mc TH
+Xét $a=3,b=4,C=90^\circ$.
+Bước 1. $\cos C=0$.
+Bước 2. $c^2=9+16-24$.
+Bước 3. $\sin C=1$.
+Bước 4. $S=3\cdot4/2$.
+Lời giải trên sai từ bước nào?
+A. Bước 1.
+B. Bước 2.
+C. Bước 3.
+D. Bước 4.
+::key B
+Kiểm tra lại bằng nhận xét $2ab\cos C=0$.
+
+Bước 2 sai. Viết đúng là $c^2=9+16=25$.
+:::
+
+:::story
+Muốn đo một vòng quanh Trái Đất, bạn sẽ cần thước dây dài bao nhiêu? Eratosthenes đã tìm cách trả lời bằng một thứ có ngay dưới chân mình vào ngày nắng. Đó là cái bóng.
+
+Bản viết của ông về phép đo này đã thất lạc. Qua lời kể còn lại, ta có thể hình dung ý tưởng như sau. Vào buổi trưa ngày hạ chí, ở Syene, Mặt Trời gần như ở ngay trên đỉnh đầu. Còn ở Alexandria, một vật dựng thẳng vẫn đổ bóng. Vì sao cùng một ngày mà chiếc bóng lại khác nhau?
+
+Lấy một quả cam, đánh dấu hai điểm trên cùng một đường kinh tuyến tưởng tượng. Vẽ hai đoạn từ tâm ra hai điểm ấy. Mỗi đoạn cho ta phương thẳng đứng tại một nơi. Dù ánh nắng tới hai nơi gần như song song, hai phương thẳng đứng lại hợp với nhau một góc.
+
+Trở lại Alexandria, chiều cao của cọc và chiều dài bóng tạo thành hai cạnh góc vuông của một tam giác. Từ đó ta có thể tìm góc giữa tia nắng và cọc. Trong mô hình lí tưởng, đó cũng là góc ở tâm mà ta cần.
+
+Nếu góc ấy bằng một phần năm mươi vòng tròn, cung giữa hai nơi cũng chiếm một phần năm mươi chu vi. Biết độ dài cung là ta suy ra cả vòng. Lần tới khi bạn tính góc trong một tam giác, thử nghĩ xem có độ dài nào ngoài tầm với mà góc nhỏ ấy giúp bạn tìm ra không.
+
+<small>Nguồn · [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies//Eratosthenes/) · [Ohio State University](https://www.astronomy.ohio-state.edu/thompson.1847/1101/lecture_aristarchus.html)</small>
+:::
