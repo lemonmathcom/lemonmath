@@ -1,7 +1,7 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
-Việc tiếp theo: 3.11 Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt (dot3)
-Cập nhật lần cuối: 2026-12-16 11:39 (giờ Việt Nam)
+Việc tiếp theo: 4.0 Tạo nhánh `dot4`, ghi số liệu ban đầu (dot4)
+Cập nhật lần cuối: 2026-12-16 11:52 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
 
@@ -9,6 +9,7 @@ Cập nhật lần cuối: 2026-12-16 11:39 (giờ Việt Nam)
 |---|---|---|---|---|---|---|
 | Đầu Đợt 2 | 210 | Thiếu 26 mẫu | — | — | — | — |
 | Cuối Đợt 2 / đầu Đợt 3 | 212 | 2 | 12971 | 716 MB | 1973757 | 1885939 |
+| Cuối Đợt 3 / đầu Đợt 4 | 236 | 2 | 12975 | 714 MB | 2052791 | 1944005 |
 
 ## Bảng việc
 
@@ -29,8 +30,8 @@ Cập nhật lần cuối: 2026-12-16 11:39 (giờ Việt Nam)
 | 3.7 | T3 "Bạn đã sẵn sàng?" (và cách đặt nội dung theo chương) | XONG | 8ef401c | 45 câu có nguồn từ bài nền, 18 tệp qua kiểm tra. |
 | 3.8 | N3 "Toán để làm gì?" | XONG | 0eebd28 | 18 hộp ứng dụng, 9 nguồn đã mở. |
 | 3.9 | N9 Bài tương ứng trong ba bộ sách | XONG | e542fed | 81 ô đối chiếu qua sáu mục lục NXB. Bờm soát giúp cột Cánh Diều. |
-| 3.10 | N5 Câu chuyện toán học | XONG | HEAD | 9 chuyện, 18 bản từ 252 đến 271 từ. Đủ hai nguồn mỗi chuyện. |
-| 3.11 | Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | CHƯA |  |  |
+| 3.10 | N5 Câu chuyện toán học | XONG | 550fc0b | 9 chuyện, 18 bản từ 252 đến 271 từ. Đủ hai nguồn mỗi chuyện. |
+| 3.11 | Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | XONG | HEAD | 236/236, kiểm tra nội dung và dựng đạt. 12 tổ hợp giao diện cùng thử ngoại tuyến đạt. |
 | 4.0 | Tạo nhánh `dot4`, ghi số liệu ban đầu | CHƯA |  |  |
 | 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | CHƯA |  |  |
 | 4.2 | N10 Câu sinh theo tham số, chương Vectơ | CHƯA |  |  |
@@ -50,6 +51,13 @@ Cập nhật lần cuối: 2026-12-16 11:39 (giờ Việt Nam)
 
 ### Đợt 2
 5/5 đã lên trang, dot2 57cd46b, main 6eb573c. Đủ 26 mẫu. Đã xem /vi/ và / trên trang thật ngày 16/12/2026.
+
+### Đợt 3 · dot3
+- 12 mục từ 3.0–3.11. Chưa phát hành. Xem /vi/lop-10/statements-sets/, /grade-10/statements-sets/, /vi/hanh-trinh/ và /my-progress/.
+- npm ci hoàn tất, npm không chạy script cài của canvas và core-js theo cấu hình. Kiểm tiếng Anh 14/14, audit 0 lỗi và 0 cần xem lại. 236/236 kiểm thử và check --all đạt. 51.443 câu song ngữ. Hai cảnh báo cũ nh/g12-6.json. Số tệp tăng 0,03%. Gói lớp 10 tăng 4,00% và 3,08%.
+- Chrome mô phỏng 360, 390, 1280 px sáng/tối VI/EN. Kiểm tra gợi ý bằng câu có thật với danh sách rút gọn. Điểm kiểm tra nền không vào nhật kí. Sai 2 và 4 trả đúng hai bài. Thử hai hồ sơ, đường dẫn quay lại sổ sai, mã thử không tự gộp và không còn trong URL. Chưa quét bằng máy ảnh thật.
+- Sửa xung đột CSS bản in, nạp QR chân trang theo yêu cầu và bổ sung tài nguyên thiếu khi tắt mạng. Đóng gói lại tài nguyên thay đổi và service worker sau lượt dựng. Tải gói vi-g10, ngắt mạng, mở chương, bài và Hành trình thành công.
+- Đã gộp các lượt kiểm thử toàn kho ở mốc tích hợp, kiểm thử riêng từng tính năng. Còn cần kiểm tra thiết bị thật, bản in giấy và soát biên tập. Đề nghị xem cột Cánh Diều và NGUON-KIEM-CHUNG.md.
 
 ## Nhật kí
 
@@ -116,3 +124,9 @@ Dùng lại lemonmath-mark.svg. Một khung lời khuyên tại một thời đi
 
 ### 3.10 · XONG · 2026-12-16 11:39
 9 chuyện, 18 bản từ 252 đến 271 từ. Đủ hai nguồn mỗi chuyện.
+
+### 3.11 · ĐANG LÀM · 2026-12-16 11:39
+
+
+### 3.11 · XONG · 2026-12-16 11:52
+236/236, kiểm tra nội dung và dựng đạt. 12 tổ hợp giao diện cùng thử ngoại tuyến đạt.

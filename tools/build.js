@@ -2224,8 +2224,12 @@ function writePwa() {
     ...['400', '600', '700'].flatMap((w) => ['latin', 'vietnamese'].map((s) => '/assets/fonts/be-vietnam-pro-' + s + '-' + w + '-normal.woff2')),
     '/assets/document-settings.css', '/assets/document-parts.js', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
-  if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js');
-  core.push('/assets/journey-planner.js');
+  if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js',
+    '/assets/family-journey.js', '/assets/family-paper.js', '/assets/vietnam-mock-history.js');
+  core.push('/assets/family.css',
+    ...['400', '600', '700'].map(w => '/assets/fonts/be-vietnam-pro-latin-ext-' + w + '-normal.woff2'),
+    ...['latin', 'latin-ext', 'vietnamese'].map(s => '/assets/fonts/be-vietnam-pro-' + s + '-400-italic.woff2'));
+  core.push('/assets/learn.js', '/assets/journey-planner.js');
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');
   const tpl = fs.readFileSync(path.join(__dirname, 'sw.template.js'), 'utf8');
