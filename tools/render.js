@@ -278,8 +278,12 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
           html += '<div class="qz-item" data-type="' + t + '" data-key="' + esc(t === 'sa' ? it.key.replace(',', '.') : it.key) + '"' + (it.lv && it.lv.length ? ' data-lv="' + esc(it.lv.join(' ')) + '"' : '') + '><div class="qz-q"><b>' + L.q + ' ' + (j + 1) + '.</b> ' + inl(it.q) + '</div>';
           if (t === 'mc') html += '<ul class="qz-opts cols-' + optCols(it.opts) + '">' + it.opts.map((o, i) => {
             const c = 'ABCD'[i];
+            // Each space in a picture answer separates two boxes, trays, etc.
+            const value = o.replace(/\.\s*$/, '').trimEnd();
+            const pictures = /^(?:\p{Extended_Pictographic}\uFE0F?)+(?: +(?:\p{Extended_Pictographic}\uFE0F?)+)*$/u.test(value);
+            const answer = pictures ? value.split(/ +/).map(group => '<span class="qz-group">' + esc(group) + '</span>').join(' ') : inl(value);
             return '<li><label><input type="radio" name="' + name + '" value="' + c + '"> <b>' + c + '.</b> ' +
-              '<span class="qz-option">' + inl(o.replace(/\.\s*$/, '')) + '</span></label></li>';
+              '<span class="qz-option">' + answer + '</span></label></li>';
           }).join('') + '</ul>';
           if (t === 'tf') html += '<table class="qz-tf"><tbody>' + it.opts.map((o, i) => { const c = 'abcd'[i]; return '<tr><td><b>' + c + ')</b> ' + inl(o) + '</td><td><label><input type="radio" name="' + name + c + '" value="T"> ' + L.T + '</label></td><td><label><input type="radio" name="' + name + c + '" value="F"> ' + L.F + '</label></td></tr>'; }).join('') + '</tbody></table>';
           if (t === 'sa') html += '<p class="qz-sa"><input type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="' + L.saPh + '" aria-label="' + L.answer + '"><span class="qz-boxes" aria-hidden="true"><i></i><i></i><i></i><i></i></span></p>';
@@ -346,8 +350,9 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         warn('hộp ":::' + type + '" không có trong danh sách, sẽ hiển thị như hộp note');
         type = 'note';
       }
-      out += '<aside class="box box-' + type + '"><div class="box-title"><span class="box-kind">' +
-        ((opts.young && YOUNG_KINDS[lang][type]) || KINDS[lang][type]) + (type === 'example' ? ' ' + (++egNo) : '') + '</span>' + (title ? ' ' + esc(title) : '') +
+      const example = type === 'example' ? ++egNo : 0;
+      out += '<aside class="box box-' + type + '"' + (example ? ' id="example-' + example + '"' : '') + '><div class="box-title"><span class="box-kind">' +
+        ((opts.young && YOUNG_KINDS[lang][type]) || KINDS[lang][type]) + (example ? ' ' + example : '') + '</span>' + (title ? ' ' + esc(title) : '') +
         '</div><div class="box-body">' + parse(body) + '</div></aside>';
     }
     last = re.lastIndex;

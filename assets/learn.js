@@ -160,7 +160,7 @@
     var unfold = function () { extra.forEach(function (x) { x.classList.remove('lm-fold'); }); if (more.parentNode) more.remove(); };
     more.addEventListener('click', function () { unfold(); extra[0].scrollIntoView({ block: 'start' }); });
     var hashIn = function () { var t = location.hash && d.getElementById(decodeURIComponent(location.hash.slice(1))); if (t && extra.some(function (x) { return x.contains(t); })) { unfold(); t.scrollIntoView(); } };
-    hashIn(); w.addEventListener('hashchange', hashIn);
+    w.addEventListener('hashchange', hashIn);
   }
 
   /* ---------- the bar at the top: parts and progress (G4), contents and Focus (G10) ---------- */
@@ -181,6 +181,7 @@
   function place() {   // the bar sits just under the sticky top bar
     var sticky = topbar && !body.classList.contains('lm-focus') && getComputedStyle(topbar).position === 'sticky';
     bar.style.top = (sticky ? topbar.offsetHeight : 0) + 'px';
+    prose.style.setProperty('--lesson-bar-height', bar.offsetHeight + 'px');
   }
   w.addEventListener('resize', place);
 
@@ -213,12 +214,12 @@
   function talk(btn, text) {
     var again = speaking === btn;
     stopTalk();
-    if (again || !text) return;
+    if (again || !text || !voice) return;
     var u = new w.SpeechSynthesisUtterance(text);
     u.voice = voice; u.lang = voice.lang; u.rate = 0.85;
     u.onend = u.onerror = function () { if (speaking === btn) stopTalk(); };
     speaking = btn; btn.classList.add('on'); btn.textContent = T.stop;
-    synth.speak(u);
+    try { synth.speak(u); } catch (e) { stopTalk(); }
   }
   function sayBtn(label, getText) {
     var b = el('button', 'lm-say', label);
@@ -248,9 +249,10 @@
       var vs = synth.getVoices() || [];
       voice = vs.filter(function (v) { return (v.lang || '').toLowerCase().replace('_', '-').indexOf(want) === 0; })[0] || null;
       if (voice && !tried) { tried = true; addListen(); }
+      if (tried) $$('.lm-say', art).forEach(function (button) { button.hidden = !voice; });
     }
     pick();
-    if (!voice && 'onvoiceschanged' in synth) synth.addEventListener('voiceschanged', pick);
+    if ('onvoiceschanged' in synth) synth.addEventListener('voiceschanged', pick);
     w.addEventListener('pagehide', stopTalk);
   }
 
@@ -295,7 +297,11 @@
       prev.disabled = at === 0;
       next.hidden = at === n - 1;
       art.classList.toggle('ly-notlast', at < n - 1);
-      if (scroll) { var top = bar.getBoundingClientRect().top + w.pageYOffset - (parseInt(bar.style.top, 10) || 0) - 8; w.scrollTo(0, Math.max(0, top)); var hh = $('h2', screens[at]); if (hh) { hh.tabIndex = -1; hh.focus({ preventScroll: true }); } }
+      if (scroll) {
+        screens[at].scrollIntoView({ block: 'start', behavior: 'instant' });
+        var hh = $('h2', screens[at]);
+        if (hh) { hh.tabIndex = -1; hh.focus({ preventScroll: true }); }
+      }
     };
     var whole = false;
     allBtn.addEventListener('click', function () {
@@ -307,7 +313,8 @@
     prev.addEventListener('click', function () { show(at - 1, true); });
     next.addEventListener('click', function () { show(at + 1, true); });
     var toHash = function () {
-      var t = location.hash && d.getElementById(decodeURIComponent(location.hash.slice(1)));
+      var t = /^#(on-tap|review)$/.test(location.hash) ? $('[data-quiz]', prose) :
+        location.hash && d.getElementById(decodeURIComponent(location.hash.slice(1)));
       if (!t || whole) return;
       screens.some(function (s, k) { if (s.contains(t)) { show(k, false); t.scrollIntoView(); return true; } return false; });
     };
@@ -318,7 +325,6 @@
     prose.appendChild(allBtn);
     art.classList.add('ly-on');
     show(0, false);
-    toHash();
     screensApi = {
       listen: function () {
         var b = sayBtn(T.listenScreen, function () { return sayText(screens[at]); });
@@ -375,7 +381,12 @@
   if (bar.firstChild || young) {
     bar.appendChild(focus);
     prose.parentNode.insertBefore(bar, prose);
-    place();
   }
   initVoice();
+  if (bar.parentNode) {
+    place();
+    if (w.ResizeObserver) new ResizeObserver(place).observe(bar);
+  }
+  if (hashIn) hashIn();
+  if (toHash) toHash();
 })();

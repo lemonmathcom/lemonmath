@@ -44,6 +44,8 @@
       show('grade'); focusGrade(null); return;
     }
     var url = link.getAttribute('href'), name = link.getAttribute('data-name'), soon = link.classList.contains('soon');
+    var lessons = $('.tabbar a[data-gtpl]');
+    if (lessons) lessons.setAttribute('href', url);
     focusGrade(link);
     if (role === 'parent') {
       show('parent');

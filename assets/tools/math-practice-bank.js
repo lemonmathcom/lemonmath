@@ -265,6 +265,7 @@
         if (version !== topicLoad) return;
         index = data;
         const all = [];
+        topic.append(option(text.mix, 'mix'));
         data.chapters.forEach((chapter, ci) => {
           const block = document.createElement('optgroup');
           block.label = chapter.title;
@@ -287,7 +288,6 @@
         chapterOf.clear();
         mixFrom.forEach((chapter) => chapter.lessons.forEach((lesson) => lesson.items.forEach((item) => chapterOf.set(item, chapter.id))));
         topics.set('mix', Array.from(chapterOf.keys()));
-        topic.insertBefore(option(text.mix, 'mix'), topic.options[1] || null);
         const linkedAt = linkedChapter && selected === settings.grade ? data.chapters.findIndex((chapter) => chapter.id === linkedChapter) : -1;
         if (linkedAt >= 0) preferred = String(linkedAt);
         topic.value = topics.has(preferred) ? preferred : '';
