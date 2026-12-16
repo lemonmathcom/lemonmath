@@ -2231,3 +2231,10 @@ body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
 /* Đợt 3 · N5 */
 .box-story > summary { min-height: 44px; cursor: pointer; padding: 12px; font-weight: 700; }
 @media print { .box-story::details-content { content-visibility: visible; display: block; } .box-story > .box-body { display: block !important; } }
+
+/* Đợt 4 · T4 */
+.drag-read { display: block; white-space: pre-line; overflow-wrap: anywhere; font-weight: 700; padding: 8px; }
+.lmg-live:has(.drag-read) .lmg-board { touch-action: none; }
+.lmg-live:has(.drag-read) input[type=range] { min-height: 44px; width: min(75%,18rem); vertical-align: middle; }
+.lmg-live:has(.drag-read) label { display: block; }
+.lmg-board [tabindex]:focus-visible { outline: 3px solid var(--lvl-ink); }

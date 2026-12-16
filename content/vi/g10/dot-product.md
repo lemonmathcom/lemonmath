@@ -32,6 +32,7 @@ Chỉ phần này kéo xe đi; phần thẳng đứng chỉ nhấc nhẹ xe lên
 Muốn vậy, trước hết phải nói cho rõ "góc giữa hai vectơ" là góc nào, vì hai vectơ có thể nằm ở hai chỗ khác nhau trên mặt phẳng. Đặt hai vectơ khác $\vec{0}$ là $\vec{a}$ và $\vec{b}$ sao cho chúng cùng xuất phát từ một điểm $O$: $\overrightarrow{OA}=\vec{a}$, $\overrightarrow{OB}=\vec{b}$. **Góc giữa** hai vectơ, kí hiệu $(\vec{a}, \vec{b})$, là góc $\widehat{AOB}$, với $0^\circ\le(\vec{a}, \vec{b})\le 180^\circ$.
 
 :::diagram Góc $\theta$ giữa $\vec{a}$ và $\vec{b}$
+drag: dot
 alt: Hai mũi tên a và b xuất phát từ gốc O, có cung tròn đánh dấu góc theta giữa chúng
 point O 0,0 below-left
 point A 4,0 below ""

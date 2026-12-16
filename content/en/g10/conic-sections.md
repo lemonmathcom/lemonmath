@@ -50,6 +50,7 @@ $$MF_1=a+\frac{c}{a}x,\qquad MF_2=a-\frac{c}{a}x.$$
 Substituting into $MF_2^2=(x-c)^2+y^2$ and simplifying gives $\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2-c^2}=1$. The two formulas for $MF_1$, $MF_2$ above are called the **focal radii**; they will be useful in the practice.
 
 :::graph The ellipse $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$
+drag: ellipse
 alt: A horizontal ellipse with foci at (-4, 0) and (4, 0) and vertices at (±5, 0) and (0, ±3)
 x: -7..7
 y: -5..5

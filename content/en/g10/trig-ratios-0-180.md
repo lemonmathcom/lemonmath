@@ -28,6 +28,7 @@ The idea is to replace the right-angled triangle with a shape that never "runs o
 Take an angle $\alpha$ from $0^\circ$ to $180^\circ$. Think of the barrier arm from the start: it begins lying along the ray $Ox$ and turns anticlockwise through $\alpha$. This ray meets the semicircle at exactly one point $M(x_0, y_0)$.
 
 :::graph The point $M$ for the angle $\alpha$
+drag: trig
 alt: The unit semicircle with centre O. A point M on the semicircle is joined to O, the angle alpha between the x-axis and OM is marked, and the foot H of the perpendicular from M to the x-axis is shown.
 x: -1.5..1.5
 y: -0.3..1.3

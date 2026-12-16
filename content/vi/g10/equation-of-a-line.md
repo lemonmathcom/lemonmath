@@ -90,6 +90,7 @@ Vậy đường thẳng có phương trình tổng quát $3x-2y+1=0$ và phươn
 Nhiều khi đề bài không cho sẵn vectơ nào, chỉ cho hai điểm. Không sao cả: hai điểm nằm trên đường thẳng thì vectơ nối chúng chạy dọc theo đường thẳng, nên nó chính là một vectơ chỉ phương.
 
 :::graph Đường thẳng đi qua $A$ và $B$
+drag: line
 alt: Đường thẳng có hệ số góc dương đi qua A(1; 3) và B(4; 9)
 x: -2..6
 y: -2..10

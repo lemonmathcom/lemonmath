@@ -195,7 +195,7 @@
     btn.addEventListener('click', function () {
       if (live) return;
       btn.disabled = true; btn.textContent = T.loading;
-      load().then(function () {
+      Promise.all([load(), spec.drag && !window.lmDrag ? script('/assets/drag.js') : null]).then(function () {
         var holder = d.createElement('div');
         holder.className = 'lmg-live';
         holder.innerHTML = '<div class="lmg-tools"><button type="button" data-z="1" title="' + T.zin + '" aria-label="' + T.zin + '">+</button><button type="button" data-z="-1" title="' + T.zout + '" aria-label="' + T.zout + '">−</button>' +
@@ -204,8 +204,9 @@
         fig.insertBefore(holder, fig.firstChild);
         fig.classList.add('lmg-on');
         var api = mount(holder, spec, { lessonMode: true });
-        sliders(holder, spec, api);
-        var help = d.createElement('p'); help.className = 'lmg-help'; help.textContent = T.help; holder.appendChild(help);
+        if (spec.drag) window.lmDrag(holder, api, spec.drag, vi);
+        else sliders(holder, spec, api);
+        var help = d.createElement('p'); help.className = 'lmg-help'; help.textContent = T.help; if (!spec.drag) holder.appendChild(help);
         live = { api: api, holder: holder };
         holder.addEventListener('click', function (e) {
           var b = e.target.closest('button');
@@ -218,6 +219,9 @@
         d.addEventListener('fullscreenchange', function () { if (live) setTimeout(function () { try { api.board.resizeContainer(holder.querySelector('.lmg-board').clientWidth, holder.querySelector('.lmg-board').clientHeight); api.home(); } catch (e) {} }, 60); });
         bar.hidden = true;
       }).catch(function () {
+        var broken = fig.querySelector('.lmg-live');
+        if (broken) broken.remove();
+        fig.classList.remove('lmg-on');
         btn.disabled = false; btn.textContent = T.open;
         var p = d.createElement('p'); p.className = 'lmg-help'; p.textContent = T.fail; bar.appendChild(p);
       });

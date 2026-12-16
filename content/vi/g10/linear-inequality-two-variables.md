@@ -65,6 +65,7 @@ Ta bắt đầu với một bất phương trình thật gọn: $x+y\le 3$. Ph�
 **Vì sao như vậy?** Bạn thử đứng ở một điểm trên đường thẳng, giữ $x$ cố định rồi bước dần lên trên, tức là cho $y$ tăng. Tổng $x+y$ cũng tăng theo. Vậy cứ ở phía trên đường thẳng thì $x+y>3$, ở phía dưới thì $x+y<3$. Do đó nghiệm của $x+y\le 3$ là nửa mặt phẳng phía dưới, kể cả đường thẳng (gọi là **bờ**).
 
 :::graph Miền nghiệm của $x+y\le 3$
+drag: half
 alt: Mặt phẳng toạ độ có đường thẳng x+y=3 và nửa mặt phẳng phía dưới đường thẳng được tô màu, chứa gốc toạ độ
 x: -2..6
 y: -2..6

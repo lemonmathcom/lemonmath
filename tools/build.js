@@ -2229,7 +2229,7 @@ function writePwa() {
   core.push('/assets/family.css',
     ...['400', '600', '700'].map(w => '/assets/fonts/be-vietnam-pro-latin-ext-' + w + '-normal.woff2'),
     ...['latin', 'latin-ext', 'vietnamese'].map(s => '/assets/fonts/be-vietnam-pro-' + s + '-400-italic.woff2'));
-  core.push('/assets/learn.js', '/assets/journey-planner.js');
+  core.push('/assets/learn.js', '/assets/journey-planner.js', '/assets/graph.js', '/assets/drag.js', '/assets/tools/expr.js');
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');
   const tpl = fs.readFileSync(path.join(__dirname, 'sw.template.js'), 'utf8');

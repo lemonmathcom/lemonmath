@@ -38,6 +38,7 @@ Ta quy ước $0\vec{a} = \vec{0}$ và $k\vec{0} = \vec{0}$.
 :::
 
 :::diagram Các vectơ $\vec{a}$, $2\vec{a}$ và $-\frac{1}{2}\vec{a}$
+drag: scale
 alt: Ba mũi tên song song. Mũi tên a hướng sang phải. Mũi tên 2a hướng sang phải và dài gấp đôi. Mũi tên -a/2 hướng sang trái và dài bằng một nửa.
 point P 0,0 ""
 point Q 2,0 ""

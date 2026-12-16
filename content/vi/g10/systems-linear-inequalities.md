@@ -77,6 +77,7 @@ Vậy miền nghiệm là tứ giác có các đỉnh $(0; 0)$, $(3; 0)$, $(3; 1
 :::
 
 :::graph Miền nghiệm của hệ ở Ví dụ 2
+drag: system
 alt: Một tứ giác được tô màu có các đỉnh (0; 0), (3; 0), (3; 1) và (0; 4)
 x: -1..6
 y: -1..6

@@ -38,6 +38,7 @@ We also set $0\vec{a} = \vec{0}$ and $k\vec{0} = \vec{0}$.
 :::
 
 :::diagram The vectors $\vec{a}$, $2\vec{a}$ and $-\frac{1}{2}\vec{a}$
+drag: scale
 alt: Three parallel arrows. The arrow a points right. The arrow 2a points right and is twice as long. The arrow -a/2 points left and is half as long.
 point P 0,0 ""
 point Q 2,0 ""

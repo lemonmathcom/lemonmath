@@ -77,6 +77,7 @@ So the solution region is the quadrilateral with vertices $(0, 0)$, $(3, 0)$, $(
 :::
 
 :::graph Solution region of the system in Example 2
+drag: system
 alt: A shaded quadrilateral with vertices (0, 0), (3, 0), (3, 1) and (0, 4)
 x: -1..6
 y: -1..6

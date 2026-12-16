@@ -60,6 +60,7 @@ $$\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{OC}.$$
 **Vì sao?** Trong hình bình hành $OACD$ có $\overrightarrow{AC} = \overrightarrow{OD}$. Thay vào rồi dùng quy tắc ba điểm: $\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{OA} + \overrightarrow{AC} = \overrightarrow{OC}$.
 
 :::diagram Quy tắc hình bình hành
+drag: sum
 alt: Hình bình hành có các đỉnh O, A, C, D. Các mũi tên a từ O đến A và b từ O đến D cùng xuất phát từ O, còn đường chéo a+b đi từ O đến C.
 point O 0,0 below-left
 point A 4,0 below-right

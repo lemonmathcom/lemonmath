@@ -34,6 +34,7 @@ Before any theorem, let us just be curious and try some values. Take $f(x)=x^2-5
 Look at the last row: the quadratic is positive on both sides and negative in the middle. The sign changes only at $x=2$ and $x=3$, which are exactly the roots of $f(x)=0$. That makes sense when you think about it: to go from positive to negative, the graph has to cross the $x$-axis, that is, pass through a root.
 
 :::graph The parabola $y=x^2-5x+6$
+drag: sign
 alt: An upward parabola crossing the x-axis at x equal 2 and x equal 3, below the axis between the roots
 x: -1..6
 y: -2..8

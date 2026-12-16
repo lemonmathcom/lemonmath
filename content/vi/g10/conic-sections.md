@@ -50,6 +50,7 @@ $$MF_1=a+\frac{c}{a}x,\qquad MF_2=a-\frac{c}{a}x.$$
 Thay vào $MF_2^2=(x-c)^2+y^2$ rồi rút gọn, ta được $\dfrac{x^2}{a^2}+\dfrac{y^2}{a^2-c^2}=1$. Hai công thức $MF_1$, $MF_2$ ở trên gọi là **bán kính qua tiêu**, sẽ có ích trong phần luyện tập.
 
 :::graph Elip $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$
+drag: ellipse
 alt: Elip dài theo phương ngang với các tiêu điểm tại (-4; 0) và (4; 0), các đỉnh tại (±5; 0) và (0; ±3)
 x: -7..7
 y: -5..5

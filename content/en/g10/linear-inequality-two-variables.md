@@ -65,6 +65,7 @@ We begin with a very simple inequality: $x+y\le 3$. Its "equals" part, the equat
 **Why is that?** Imagine standing at a point on the line, keeping $x$ fixed and stepping upwards, so that $y$ increases. The sum $x+y$ increases too. So anywhere above the line $x+y>3$, and anywhere below it $x+y<3$. Therefore the solutions of $x+y\le 3$ form the lower half-plane together with the line (called the **boundary**).
 
 :::graph The region $x+y\le 3$
+drag: half
 alt: A coordinate plane with the line x+y=3 and the half-plane below it shaded, containing the origin
 x: -2..6
 y: -2..6

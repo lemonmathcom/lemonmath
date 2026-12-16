@@ -108,6 +108,7 @@ Vậy đường tròn là $(x-2)^2+(y-1)^2=5$.
 Hãy hình dung một chiếc thước đặt sát mép một cái đĩa: nó chạm đĩa đúng một điểm. Đường thẳng **tiếp xúc** với đường tròn khi nó có đúng một điểm chung với đường tròn. Tiếp tuyến tại $M_0$ vuông góc với bán kính $IM_0$, nên nhận $\overrightarrow{IM_0}$ làm vectơ pháp tuyến.
 
 :::graph Tiếp tuyến của đường tròn tại $M$
+drag: circle
 alt: Đường tròn tâm I(1; 1) bán kính 5 và một đường thẳng tiếp xúc với nó tại điểm M(4; 5)
 x: -5..8
 y: -5..8

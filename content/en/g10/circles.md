@@ -108,6 +108,7 @@ So the circle is $(x-2)^2+(y-1)^2=5$.
 Picture a ruler laid against the edge of a plate: it touches the plate at exactly one point. A line is **tangent** to a circle when it has exactly one point in common with the circle. The tangent at $M_0$ is perpendicular to the radius $IM_0$, so $\overrightarrow{IM_0}$ is a normal vector of it.
 
 :::graph The tangent to a circle at $M$
+drag: circle
 alt: The circle with centre I(1, 1) and radius 5 and a line touching it at the point M(4, 5)
 x: -5..8
 y: -5..8

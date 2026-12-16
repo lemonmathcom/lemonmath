@@ -60,6 +60,7 @@ $$\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{OC}.$$
 **Why?** In the parallelogram $OACD$ we have $\overrightarrow{AC} = \overrightarrow{OD}$. Substitute and use the triangle rule: $\overrightarrow{OA} + \overrightarrow{OD} = \overrightarrow{OA} + \overrightarrow{AC} = \overrightarrow{OC}$.
 
 :::diagram The parallelogram rule
+drag: sum
 alt: A parallelogram with vertices O, A, C, D. Arrows a from O to A and b from O to D start at O, and the diagonal arrow a+b goes from O to C.
 point O 0,0 below-left
 point A 4,0 below-right

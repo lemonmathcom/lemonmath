@@ -34,6 +34,7 @@ Trước khi có định lí, ta cứ tò mò tính thử. Xét $f(x)=x^2-5x+6$ 
 Bạn để ý hàng cuối: tam thức dương ở hai bên và âm ở giữa. Dấu chỉ đổi tại $x=2$ và $x=3$, mà đó lại đúng là hai nghiệm của $f(x)=0$. Nghĩ một chút thì thấy hợp lí: muốn đổi từ dương sang âm, đồ thị phải đi qua trục hoành, tức là phải đi qua một nghiệm.
 
 :::graph Parabol $y=x^2-5x+6$
+drag: sign
 alt: Parabol quay lên cắt trục hoành tại x bằng 2 và x bằng 3, nằm dưới trục hoành giữa hai nghiệm
 x: -1..6
 y: -2..8

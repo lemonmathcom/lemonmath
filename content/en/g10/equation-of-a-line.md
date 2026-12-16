@@ -90,6 +90,7 @@ So the line has general equation $3x-2y+1=0$ and parametric equations $\begin{ca
 Often a question gives no vector at all, only two points. That is fine: both points lie on the line, so the vector joining them runs along the line, and that makes it a direction vector.
 
 :::graph The line through $A$ and $B$
+drag: line
 alt: A line with positive gradient through A(1, 3) and B(4, 9)
 x: -2..6
 y: -2..10
