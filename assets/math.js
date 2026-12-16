@@ -103,23 +103,19 @@
   }, { rootMargin: '1500px 0px' });
   todo.forEach(function (el) { io.observe(el); });
 
-  /* 2. Leave time for scrolling and taps. Even a timed-out idle callback makes
-     progress on one formula. Near-screen, anchor and print paths stay immediate. */
+  /* 2. the rest, in slices of about 40 ms when the browser is idle; the layout pass runs once at the end */
   var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 30); }; // Safari has no requestIdleCallback
-  function slice(deadline) {
-    var end = performance.now() + 12;
+  function slice() {
+    if (!todo.length) return; // printing already drew and fitted everything
+    var t = Date.now();
     while (todo.length && !todo[0].parentNode) todo.shift();
     steady(todo.slice(0, 80), function () {
       var n = 0;
-      while (todo.length && n < 80) {
-        if (n && (performance.now() >= end || (deadline && deadline.timeRemaining() < 2))) break;
-        draw(todo.shift());
-        n++;
-      }
+      while (todo.length && n < 80 && Date.now() - t < 40) { draw(todo.shift()); n++; }
     });
     if (todo.length) { idle(slice, { timeout: 200 }); return; }
     if (io) io.disconnect();
-    clearTimeout(fitT);
+    clearTimeout(fitT); // the final fit below replaces the pending near-screen pass
     fitT = 0;
     if (window.lmFitMath) steady(null, window.lmFitMath);
   }
