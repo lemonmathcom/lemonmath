@@ -2238,3 +2238,5 @@ body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
 .lmg-live:has(.drag-read) input[type=range] { min-height: 44px; width: min(75%,18rem); vertical-align: middle; }
 .lmg-live:has(.drag-read) label { display: block; }
 .lmg-board [tabindex]:focus-visible { outline: 3px solid var(--lvl-ink); }
+
+.lmg-live:has(.drag-read) .lmg-tools { position: static; justify-content: flex-end; margin-bottom: 6px; }

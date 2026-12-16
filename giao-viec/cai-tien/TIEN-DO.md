@@ -1,6 +1,6 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
-Việc tiếp theo: 4.2 N10 Câu sinh theo tham số, chương Vectơ (dot4)
+Việc tiếp theo: 4.3 N2 Khởi động và gợi ý từng bước (theo lô, định mức ở 4.3) (dot4)
 Cập nhật lần cuối: 2026-12-16 11:56 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
@@ -33,8 +33,8 @@ Cập nhật lần cuối: 2026-12-16 11:56 (giờ Việt Nam)
 | 3.10 | N5 Câu chuyện toán học | XONG | 550fc0b | 9 chuyện, 18 bản từ 252 đến 271 từ. Đủ hai nguồn mỗi chuyện. |
 | 3.11 | Chốt Đợt 3: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | XONG | 4deb56e | 236/236, kiểm tra nội dung và dựng đạt. 12 tổ hợp giao diện cùng thử ngoại tuyến đạt. |
 | 4.0 | Tạo nhánh `dot4`, ghi số liệu ban đầu | XONG | bd028ea | Từ dot3 4deb56e. Mốc gợi ý VI 3493/4991, EN 3445/4948. |
-| 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | XONG | HEAD | Đủ 10 hình × 2 ngôn ngữ. 30 vị trí tính tay cùng số đo đối chiếu ghi ở tools/test/drag.test.js. Chrome 360 px kéo chạm mô phỏng, 1280 px kéo chuột, cả hai dùng phím và kiểm tra SVG khi in, 20/20 đạt. |
-| 4.2 | N10 Câu sinh theo tham số, chương Vectơ | CHƯA |  |  |
+| 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | XONG | eb0a731 | Đủ 10 hình × 2 ngôn ngữ. 30 vị trí tính tay cùng số đo đối chiếu ghi ở tools/test/drag.test.js. Chrome 360 px kéo chạm mô phỏng, 1280 px kéo chuột, cả hai dùng phím và kiểm tra SVG khi in, 20/20 đạt. |
+| 4.2 | N10 Câu sinh theo tham số, chương Vectơ | XONG | HEAD | 9 dạng NB/TH, 180.000 lượt sinh được đối chiếu độc lập. Chrome 360 px mỗi ngôn ngữ 20 đề khác nhau, chấm đúng, mở lại theo seed và type. Mở rộng bằng cách tạo mô đun như vector-questions.js, trả q/o/k/e/seed/kind, khai báo ở data/tools.json, lọc chương khi chọn chế độ và bổ sung kiểm thử độc lập từng dạng. Không lưu câu sinh vào Góc giáo viên. Dời thanh công cụ phía trên hình động để không che điểm kéo. |
 | 4.3 | N2 Khởi động và gợi ý từng bước (theo lô, định mức ở 4.3) | CHƯA |  |  |
 | 4.4 | N1 Khuôn bài tiểu học lớp 1–2 (theo lô, định mức ở 4.4) | CHƯA |  |  |
 | 4.5 | Chốt Đợt 4: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | CHƯA |  |  |
@@ -142,3 +142,9 @@ Từ dot3 4deb56e. Mốc gợi ý VI 3493/4991, EN 3445/4948.
 
 ### 4.1 · XONG · 2026-12-16 11:56
 Đủ 10 hình × 2 ngôn ngữ. 30 vị trí tính tay cùng số đo đối chiếu ghi ở tools/test/drag.test.js. Chrome 360 px kéo chạm mô phỏng, 1280 px kéo chuột, cả hai dùng phím và kiểm tra SVG khi in, 20/20 đạt.
+
+### 4.2 · ĐANG LÀM · 2026-12-16 11:56
+
+
+### 4.2 · XONG · 2026-12-16 11:56
+9 dạng NB/TH, 180.000 lượt sinh được đối chiếu độc lập. Chrome 360 px mỗi ngôn ngữ 20 đề khác nhau, chấm đúng, mở lại theo seed và type. Mở rộng bằng cách tạo mô đun như vector-questions.js, trả q/o/k/e/seed/kind, khai báo ở data/tools.json, lọc chương khi chọn chế độ và bổ sung kiểm thử độc lập từng dạng. Không lưu câu sinh vào Góc giáo viên. Dời thanh công cụ phía trên hình động để không che điểm kéo.
