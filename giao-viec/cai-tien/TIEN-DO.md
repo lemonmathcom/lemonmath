@@ -35,7 +35,7 @@ Cập nhật lần cuối: 2026-12-16 12:00 (giờ Việt Nam)
 | 4.0 | Tạo nhánh `dot4`, ghi số liệu ban đầu | XONG | bd028ea | Từ dot3 4deb56e. Mốc gợi ý VI 3493/4991, EN 3445/4948. |
 | 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | XONG | eb0a731 | Đủ 10 hình × 2 ngôn ngữ. 30 vị trí tính tay cùng số đo đối chiếu ghi ở tools/test/drag.test.js. Chrome 360 px kéo chạm mô phỏng, 1280 px kéo chuột, cả hai dùng phím và kiểm tra SVG khi in, 20/20 đạt. |
 | 4.2 | N10 Câu sinh theo tham số, chương Vectơ | XONG | 035f699 | 9 dạng NB/TH, 180.000 lượt sinh được đối chiếu độc lập. Chrome 360 px mỗi ngôn ngữ 20 đề khác nhau, chấm đúng, mở lại theo seed và type. Mở rộng bằng cách tạo mô đun như vector-questions.js, trả q/o/k/e/seed/kind, khai báo ở data/tools.json, lọc chương khi chọn chế độ và bổ sung kiểm thử độc lập từng dạng. Không lưu câu sinh vào Góc giáo viên. Dời thanh công cụ phía trên hình động để không che điểm kéo. |
-| 4.3 | N2 Khởi động và gợi ý từng bước (theo lô, định mức ở 4.3) | ĐANG LÀM | HEAD | Lời giải lô 9 · thêm 40 câu có gợi ý mỗi ngôn ngữ, cộng dồn 360 câu. |
+| 4.3 | N2 Khởi động và gợi ý từng bước (theo lô, định mức ở 4.3) | ĐANG LÀM | HEAD | Lời giải lô 10 · thêm 40 câu có gợi ý mỗi ngôn ngữ, cộng dồn 400 câu. |
 | 4.4 | N1 Khuôn bài tiểu học lớp 1–2 (theo lô, định mức ở 4.4) | CHƯA |  |  |
 | 4.5 | Chốt Đợt 4: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | CHƯA |  |  |
 
@@ -193,3 +193,6 @@ Lời giải lô 8 · thêm 40 câu có gợi ý mỗi ngôn ngữ, cộng dồn
 
 ### 4.3 · LÔ · 2026-12-16 12:00
 Lời giải lô 9 · thêm 40 câu có gợi ý mỗi ngôn ngữ, cộng dồn 360 câu.
+
+### 4.3 · LÔ · 2026-12-16 12:00
+Lời giải lô 10 · thêm 40 câu có gợi ý mỗi ngôn ngữ, cộng dồn 400 câu.
