@@ -368,6 +368,15 @@ $$B=(\sqrt2-1)+(\sqrt3-\sqrt2)+\dots+(3-\sqrt8)=3-1=2.$$
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sqrt{50}=?\sqrt2$
+= $5$
+? Fill the gap. $\sqrt{16/9}=?$
+= $4/3$
+? Fill the gap. $2\sqrt3+\sqrt3=?\sqrt3$
+= $3$
+:::
+
 :::quiz
 ::mc TH
 The simplified value of $\sqrt{48}-\sqrt{12}$ is

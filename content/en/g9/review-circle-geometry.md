@@ -354,6 +354,15 @@ Since $AB$ and $AC$ are two tangents meeting at $A$, $AB=AC$. Triangle $ABC$ is 
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $360^\circ/3=?$
+= $120^\circ$
+? Fill the gap. $120^\circ/2=?$
+= $60^\circ$
+? Fill the gap. $180^\circ-70^\circ=?$
+= $110^\circ$
+:::
+
 :::quiz
 ::mc NB
 Triangle $ABC$ is inscribed in a circle $(O)$ and the angle at the centre $\angle BOC=80^\circ$ (standing on the same arc $BC$ as $\angle BAC$). The measure of $\angle BAC$ is

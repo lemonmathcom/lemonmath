@@ -350,6 +350,15 @@ Gọi $h$ (m) là chiều cao tháp. Ta có $AH=h\sqrt3$ và $BH=h$. Vì $AH-BH=
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\tan45^\circ=?$
+= $1$
+? Điền dấu hoặc số thích hợp. $20\sin30^\circ=?$
+= $10$
+? Điền dấu hoặc số thích hợp. $\sqrt{5^2+12^2}=?$
+= $13$
+:::
+
 :::quiz
 ::mc TH
 Tam giác $ABC$ vuông tại $A$ có $AB=3$ và $AC=4$. Giá trị của $\sin C$ là

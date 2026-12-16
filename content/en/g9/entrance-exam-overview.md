@@ -350,6 +350,15 @@ For a mean of $8.0$ the total must be $4\cdot8.0=32$, so the fourth paper would 
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sqrt{81}=?$
+= $9$
+? Fill the gap. $3x=12\Rightarrow x=?$
+= $4$
+? Fill the gap. $180^\circ-35^\circ-55^\circ=?$
+= $90^\circ$
+:::
+
 :::quiz
 ::mc VD
 An exam allows $90$ minutes and is marked out of $10$. A student spends $10$ minutes reading and checking, and shares the rest by marks. The time for a $3$-mark question is

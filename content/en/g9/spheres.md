@@ -368,6 +368,15 @@ So the radius of the sphere is $5$ cm.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $4\pi\cdot2^2=?$
+= $16\pi$
+? Fill the gap. $\frac43\pi\cdot3^3=?$
+= $36\pi$
+? Fill the gap. $2r=10\Rightarrow r=?$
+= $5$
+:::
+
 :::quiz
 ::mc NB
 The surface area of a sphere with radius $2$ cm is

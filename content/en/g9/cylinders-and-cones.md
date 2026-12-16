@@ -442,6 +442,15 @@ So $r=10$ cm, $h=10\sqrt3\approx17.32$ cm and $V\approx1814$ cm³.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\pi\cdot3^2=?$
+= $9\pi$
+? Fill the gap. $9\pi\cdot4=?$
+= $36\pi$
+? Fill the gap. $\frac13\cdot36\pi=?$
+= $12\pi$
+:::
+
 :::quiz
 ::mc NB
 The curved surface area of a cylinder with base radius $2$ cm and height $5$ cm is

@@ -287,6 +287,15 @@ Gọi nửa quãng đường là $s$ (km), $s>0$. Thời gian đi nửa đầu l
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $x+y=20,\ x=8\Rightarrow y=?$
+= $12$
+? Điền dấu hoặc số thích hợp. $5x=40\Rightarrow x=?$
+= $8$
+? Điền dấu hoặc số thích hợp. $4\cdot12=?$
+= $48$
+:::
+
 :::quiz
 ::mc TH
 Một ca nô có vận tốc xuôi dòng là $24$ km/h và vận tốc ngược dòng là $16$ km/h. Vận tốc của dòng nước là
