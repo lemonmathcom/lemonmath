@@ -123,6 +123,25 @@
     download.textContent = '⬇ ' + [panel.dataset.download, entry.kind, entry.size].filter(Boolean).join(' · ');
   }
 
+  // PDF.js styles are only needed once a preview opens. Keep site overrides last.
+  let viewerStyles;
+  function loadViewerStyles() {
+    if (!viewerStyles) viewerStyles = new Promise((resolve, reject) => {
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = new URL('vendor/pdfjs/web/pdf_viewer.css', assetRoot).href;
+      link.onload = resolve;
+      link.onerror = () => {
+        link.remove();
+        viewerStyles = undefined;
+        reject(new Error('PDF stylesheet unavailable'));
+      };
+      const custom = document.querySelector('link[href$="dropbox-pdf-preview.css"]');
+      document.head.insertBefore(link, custom);
+    });
+    return viewerStyles;
+  }
+
   async function loadReader(state) {
     scroller.scrollTop = 0;
     status.textContent = panel.dataset.loading;
@@ -137,7 +156,7 @@
         readerModule = undefined;
         throw error;
       });
-      const { openPdf } = await readerModule;
+      const [{ openPdf }] = await Promise.all([readerModule, loadViewerStyles()]);
       if (active !== state) return;
       state.reader = openPdf(scroller, state.entry.id, state.entry.version, update);
       await state.reader.ready;

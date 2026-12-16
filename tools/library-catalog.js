@@ -35,7 +35,7 @@ function catalogFilters(lang, T, archive) {
       `<button type="button" data-pick="lop" aria-label="${grades[from+i]}" aria-pressed="false" value="${from+i}">${from+i}</button>`).join('')}</div>`).join('');
   const json = JSON.stringify({ archive, grades, groups, types, periods }).replaceAll('<', '\\u003c');
   return `<script type="application/json" id="library-data">${json}</script>
-  <form id="library-catalog" class="library-filters" aria-label="${T.filters}" hidden>
+  <form id="library-catalog" class="library-filters" aria-label="${T.filters}" inert>
     <label class="library-search">${labels('Tìm trong thư viện', 'Search the library')}
       <input name="q" type="search" aria-controls="library-results" placeholder="${labels('Ví dụ: vectơ, giữa HK1 lớp 8, đề vào 10', 'Topic, school, year or exam')}">
     </label>

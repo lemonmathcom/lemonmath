@@ -226,8 +226,16 @@
   var fitT, fitSoon = function () { clearTimeout(fitT); fitT = setTimeout(fitMath, 150); };
   if ($('.main .katex') || $(optionSelector) || $('.lm-m') || !observer) {
     fitMath();
-    window.addEventListener('load', fitMath);
-    if (d.fonts && d.fonts.ready) d.fonts.ready.then(fitMath);
+    // The last font and the load event often settle in the same frame.
+    // Measure immediately above, then share a single follow-up layout pass.
+    var fitQueued = false;
+    function queueFit() {
+      if (fitQueued) return;
+      fitQueued = true;
+      window.requestAnimationFrame(function () { fitQueued = false; fitMath(); });
+    }
+    window.addEventListener('load', queueFit);
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(queueFit);
     window.addEventListener('resize', fitSoon);
     d.addEventListener('toggle', function () { fitMath(); }, true);
   }

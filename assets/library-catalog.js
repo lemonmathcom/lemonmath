@@ -185,4 +185,5 @@
   window.addEventListener('popstate', () => { if (location.search !== current) read(); });
   read();
   form.hidden = false;
+  form.removeAttribute('inert');
 })();

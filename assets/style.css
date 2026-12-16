@@ -229,7 +229,7 @@ a.card:hover { transform: translateY(-3px); }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
 .katex { font-size: 1.1em; }
 /* a formula the browser has not drawn yet (assets/math.js); its TeX only stays visible when scripts are off */
-.lm-m { color: var(--muted); overflow-wrap: anywhere; }
+.lm-m { color: var(--muted); white-space: normal; overflow-wrap: anywhere; }
 .lm-d { display: block; text-align: center; margin: 1em 0; }
 
 .box { margin: 1.3em 0; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 6px 18px rgba(0, 0, 0, .05); overflow: hidden; --b: #2563EB; --bs: #DBEAFE; --bi: #1E3A8A; }
@@ -2073,6 +2073,12 @@ h1, h2, h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
 
 /* N1: one screen at a time (assets/learn.js); without JavaScript and on paper the whole lesson shows */
 .ly-screen[hidden] { display: none; }
+/* While all screens are still stacked, the links after the lesson belong
+   several screens further down. Lay them out with the first screen instead. */
+@media screen {
+  .js .lesson-young:has(> .lp-wait .ly-dots) > .prose ~ *,
+  .js .lesson-young:has(> .lp-wait .ly-dots) + .pager { display: none; }
+}
 .lesson .prose :is(.ly-screen, [id], [data-quiz]) { scroll-margin-top: var(--lesson-bar-height, 0px); }
 .ly-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 1.6em 0 .6em; padding-top: 14px; border-top: 2px dashed var(--line); }
 .ly-pos { font-weight: 800; color: var(--muted); }

@@ -66,6 +66,17 @@
 .tl-head .tl-ico { width: 60px; height: 60px; font-size: 2rem; border-radius: 18px; background: var(--lemon); }
 .tl-favbtn { padding: 8px 14px; font-size: .95rem; }
 .tl-app { margin: 0 0 1.2em; }
+@media screen {
+  /* Keep room for the favourite button and the tall worksheet form until core.js starts it. */
+  .js #tl-fav[hidden] { display: inline-flex !important; visibility: hidden; }
+  .js #tl-app[data-tool="worksheet-generator"][hidden]:not([data-ready]) {
+    display: block !important; min-height: min(100vh, 940px);
+  }
+  .js #tl-app[data-tool="worksheet-generator"][hidden]::before {
+    content: attr(aria-label) "…"; display: block; padding: 1em;
+    background: var(--surface2); border-radius: var(--r); color: var(--muted);
+  }
+}
 .tl-panel { padding: 16px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); }
 .tl-panel + .tl-panel { margin-top: 12px; }
 .tl-panel h2 { margin: 0 0 .5em; font-size: 1.15rem; }

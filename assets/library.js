@@ -188,4 +188,5 @@ function createLibraryPager(count, refresh) {
   window.addEventListener('popstate', readFilters);
   readFilters();
   filters.hidden = false;
+  filters.removeAttribute('inert');
 })();

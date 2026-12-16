@@ -327,7 +327,7 @@ function renderLibraryResults(lang, rows, count, searchLabel, titles) {
   const grades = [...new Set(rows.map((row) => row.lop))].sort((a, b) => a - b);
   const types = [...new Set(rows.map((row) => row.loai))];
   const periods = rows.map(studyPeriod);
-  const form = `<form class="library-filters" aria-label="${esc(T.filters)}" data-library-filters hidden>
+  const form = `<form class="library-filters" aria-label="${esc(T.filters)}" data-library-filters inert>
     ${searchLabel ? `<label class="library-search">${esc(searchLabel)} <input name="q" type="search" aria-controls="library-results"></label>` : ''}
     <label>${esc(T.grade)} <select name="lop" aria-controls="library-results">
       ${option('', T.allGrades)}${grades.map((n) => option(n, T.gradeName(n))).join('')}

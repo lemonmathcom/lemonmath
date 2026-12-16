@@ -7,7 +7,7 @@
 // A row is any element with data-dropbox-preview="<id for /api/dropbox-preview/>"; inside it, the link with
 // data-preview-open (or data-preview-download) opens the viewer on click; data-preview-hover / the first link shows
 // the quick preview; data-preview-kind (Word, PDF…) and data-preview-size label the download button.
-const PDF_PREVIEW_STYLES = ['assets/vendor/pdfjs/web/pdf_viewer.css', 'assets/dropbox-pdf-preview.css'];
+const PDF_PREVIEW_STYLES = ['assets/dropbox-pdf-preview.css'];
 const PDF_PREVIEW_SCRIPT = 'assets/dropbox-pdf-preview.js';
 
 function fileSize(lang, bytes) {

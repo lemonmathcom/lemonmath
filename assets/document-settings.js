@@ -527,15 +527,25 @@
     if (next && next.classList.contains('lm-doc-footer-toggle')) footerToggle(next);
     else button.after(footerToggle());
   }
-  // Keep the footer options visible. Build the QR code only on print intent.
+  // Print buttons await this promise. Warm the QR after reading starts as native
+  // print menus cannot wait for asynchronous work in beforeprint.
   const ensureFooter = () => pageFooterReady || preparePageFooter();
-  if (document.currentScript.hasAttribute('data-print-on-demand')) {
+  const idlePrint = document.currentScript.hasAttribute('data-print-idle');
+  if (document.getElementById('jr-app')) {
+    window.addEventListener('beforeprint', ensureFooter, { once: true });
+  } else if (idlePrint || document.currentScript.hasAttribute('data-print-on-demand')) {
     window.addEventListener('beforeprint', ensureFooter);
     window.addEventListener('keydown', e => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'p') ensureFooter();
     });
-  } else if (document.getElementById('jr-app')) window.addEventListener('beforeprint', preparePageFooter, { once: true });
-  else preparePageFooter();
+    if (idlePrint && !navigator.connection?.saveData) {
+      window.addEventListener('load', () => setTimeout(() => {
+        if (pageFooterReady) return;
+        if (window.requestIdleCallback) window.requestIdleCallback(ensureFooter, { timeout: 2000 });
+        else ensureFooter();
+      }, 4000), { once: true });
+    }
+  } else preparePageFooter();
   window.lmDocument = { settings, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord,
     footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, renderExportMath, pageFooterReady: ensureFooter, text: T };
 })();

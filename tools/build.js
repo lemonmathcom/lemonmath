@@ -485,6 +485,10 @@ function shell(o) {
   const A = (f) => relFile(d, f);
   const canonical = abs(d);
   const footerUrl = documentLink(d, lang, o.documentSlug);
+  // Only these export tools use lmDocumentParts. Keep their dependencies in defer order.
+  const exportTools = ['assets/teacher.js', 'assets/classroom.js', 'assets/question-bank.js', 'assets/tools/worksheet-generator.js'];
+  const exportsDocuments = (o.scripts || []).some(script => exportTools.includes(script));
+  const printMode = o.lightPrint ? ' data-print-on-demand' : exportsDocuments ? '' : ' data-print-idle';
   const ogImage = site.url + (lang === 'vi' ? '/assets/og-image-vi.png' : '/assets/og-image.png');
   const altLang = other(lang);
   const alternates = o.noindex ? '' : (lang === 'en'
@@ -531,8 +535,8 @@ function shell(o) {
       '<link rel="preload" as="font" type="font/woff2" crossorigin href="' + A('assets/fonts/be-vietnam-pro-' + sub + '-' + w + '-normal.woff2') + '">')),
     ...(o.styles || []).map((file) => '<link rel="stylesheet" href="' + A(file) + '">'),
     '<link rel="stylesheet" href="' + A('assets/document-settings.css') + '">' +
-      (o.lightPrint ? '' : '<script src="' + A('assets/document-parts.js') + '" defer></script>') +
-      '<script src="' + A('assets/document-settings.js') + '" defer' + (o.lightPrint ? ' data-print-on-demand' : '') + '></script>',
+      (exportsDocuments ? '<script src="' + A('assets/document-parts.js') + '" defer></script>' : '') +
+      '<script src="' + A('assets/document-settings.js') + '" defer' + printMode + '></script>',
     o.math ? '<link rel="stylesheet" href="' + A('assets/katex/katex.min.css') + '">' : '',
     '<script>(function(){var r=document.documentElement;r.classList.add("js");if("serviceWorker"in navigator&&"caches"in window)r.classList.add("sw");try{var t=localStorage.getItem("lm-theme");if(t)r.setAttribute("data-theme",t)}catch(e){}})()</script>'
   ].concat((o.jsonld || []).map(ldTag)).filter(Boolean).join('\n');
@@ -1070,12 +1074,20 @@ const PARTS_BAR = {
   vi: { parts: ['Học', 'Ví dụ', 'Luyện tập'], toc: 'Mục lục', focus: '🎯 Tập trung' },
   en: { parts: ['Learn', 'Examples', 'Practice'], toc: 'Contents', focus: '🎯 Focus' }
 };
-function partsBarSlot(lang, html) {
+function partsBarSlot(lang, html, young) {
   let depth = 0, heads = 0;
   html.replace(/<(\/?)(section|aside|div|details|figure|blockquote|table)\b[^>]*>|<h2 id=/g, (m, close) => {
     if (m === '<h2 id=') { if (!depth) heads++; } else depth = Math.max(0, depth + (close ? -1 : 1));
     return m;
   });
+  if (young) {
+    // learn.js splits at top-level headings, with one initial screen for the goals.
+    const count = heads < 2 ? 0 : heads + Number(!html.trimStart().startsWith('<h2 '));
+    const dots = Array.from({ length: count }, (_, i) => '<li><button type="button" tabindex="-1">' + (i + 1) + '</button></li>');
+    return '<div class="lp-bar ly-bar lp-wait" aria-hidden="true" inert hidden>' +
+      (count ? '<ol class="ly-dots">' + dots.join('') + '</ol>' : '') +
+      '<button type="button" class="lp-focus" tabindex="-1">' + esc(PARTS_BAR[lang].focus) + '</button></div>\n';
+  }
   const ex = html.search(/class="box box-example\b/), pr = html.search(/class="box box-(?:exercise|quiz)\b/);
   if (heads < 3 || ex < 0 || pr < ex) return '';
   const B = PARTS_BAR[lang];
@@ -1322,7 +1334,7 @@ function lessonPage(lang, ls) {
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
-    video + (!young && !isPaper ? partsBarSlot(lang, lessonHtml) : '') +
+    video + (!isPaper ? partsBarSlot(lang, lessonHtml, young) : '') +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +

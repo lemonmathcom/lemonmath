@@ -1,4 +1,8 @@
 .library-head { margin-bottom: 20px; }
+/* Let the real controls reserve their responsive height during initialization.
+   Without scripts, leave the static list immediately accessible. */
+html:not(.js) .library-filters { display: none; }
+.library-filters[inert] { opacity: .65; }
 .library-filters {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 2fr) auto;
