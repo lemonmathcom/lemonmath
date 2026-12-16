@@ -12,7 +12,7 @@ young: true
 ## Tất và bàn tay
 
 :::objects Tất và bàn tay
-🧦 2 4
+🧦 1 4
 🖐️ 2
 :::
 

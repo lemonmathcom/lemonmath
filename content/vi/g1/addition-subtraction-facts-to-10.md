@@ -12,7 +12,7 @@ young: true
 ## Ba đôi tất
 
 :::objects Ba đôi tất
-🧦 2 3
+🧦 1 3
 :::
 
 Hai đôi đầu có $4$ chiếc. Thêm một đôi được $6$ chiếc. Cất đôi ấy còn mấy chiếc?
@@ -91,11 +91,11 @@ Thử đổi chỗ hai phần của phép cộng.
 :::quiz kids
 ::mc NB
 Hình nào có đủ $3$ đôi tất?
-A. 🧦🧦🧦🧦🧦
-B. 🧦🧦🧦🧦🧦🧦🧦
-C. 🧦🧦🧦🧦🧦🧦
+A. 🧦🧦
+B. 🧦🧦🧦🧦
+C. 🧦🧦🧦
 ::key C
-Đếm được $6$ hình.
+Đếm được $3$ hình.
 
 ::mc NB
 Kết quả của $7-3$ là

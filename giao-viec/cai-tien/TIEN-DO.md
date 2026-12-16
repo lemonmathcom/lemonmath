@@ -1,7 +1,7 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
-Việc tiếp theo: 4.5 Chốt Đợt 4: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt (dot4)
-Cập nhật lần cuối: 2026-12-16 12:13 (giờ Việt Nam)
+Việc tiếp theo: Xin duyệt phát hành
+Cập nhật lần cuối: 2026-12-16 12:38 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
 
@@ -10,6 +10,7 @@ Cập nhật lần cuối: 2026-12-16 12:13 (giờ Việt Nam)
 | Đầu Đợt 2 | 210 | Thiếu 26 mẫu | — | — | — | — |
 | Cuối Đợt 2 / đầu Đợt 3 | 212 | 2 | 12971 | 716 MB | 1973757 | 1885939 |
 | Cuối Đợt 3 / đầu Đợt 4 | 236 | 2 | 12975 | 714 MB | 2052791 | 1944005 |
+| Cuối Đợt 4 | 271 | 2 | 12971 | 708 MB | 2052950 | 1944135 |
 
 ## Bảng việc
 
@@ -36,8 +37,8 @@ Cập nhật lần cuối: 2026-12-16 12:13 (giờ Việt Nam)
 | 4.1 | T4 Hình kéo thả cho 10 bài lớp 10 | XONG | eb0a731 | Đủ 10 hình × 2 ngôn ngữ. 30 vị trí tính tay cùng số đo đối chiếu ghi ở tools/test/drag.test.js. Chrome 360 px kéo chạm mô phỏng, 1280 px kéo chuột, cả hai dùng phím và kiểm tra SVG khi in, 20/20 đạt. |
 | 4.2 | N10 Câu sinh theo tham số, chương Vectơ | XONG | 035f699 | 9 dạng NB/TH, 180.000 lượt sinh được đối chiếu độc lập. Chrome 360 px mỗi ngôn ngữ 20 đề khác nhau, chấm đúng, mở lại theo seed và type. Mở rộng bằng cách tạo mô đun như vector-questions.js, trả q/o/k/e/seed/kind, khai báo ở data/tools.json, lọc chương khi chọn chế độ và bổ sung kiểm thử độc lập từng dạng. Không lưu câu sinh vào Góc giáo viên. Dời thanh công cụ phía trên hình động để không che điểm kéo. |
 | 4.3 | N2 Khởi động và gợi ý từng bước (theo lô, định mức ở 4.3) | XONG | 805111e | Lời giải lô 13 · thêm 40 câu có gợi ý mỗi ngôn ngữ, cộng dồn 520 câu. Lớp 9 đã đủ 43 bài khởi động. Lớp 10 trước đợt VI 3493/4991 và EN 3445/4948. |
-| 4.4 | N1 Khuôn bài tiểu học lớp 1–2 (theo lô, định mức ở 4.4) | XONG | HEAD | Lớp 2 lô 7 · 1 bài song ngữ, qua check.js. |
-| 4.5 | Chốt Đợt 4: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | CHƯA |  |  |
+| 4.4 | N1 Khuôn bài tiểu học lớp 1–2 (theo lô, định mức ở 4.4) | XONG | 90ed2ae | Lớp 2 lô 7 · 1 bài song ngữ, qua check.js. |
+| 4.5 | Chốt Đợt 4: bộ kiểm tra đầy đủ, xem thử, tóm tắt đợt | XONG | HEAD | Đủ 29 lô. 271/271 kiểm thử, kiểm nội dung và dựng đạt. 708 MB, 12.971 tệp. Gợi ý VI 80,40%, EN 80,13%. Chờ duyệt phát hành. |
 
 ## Lựa chọn tự quyết
 
@@ -58,6 +59,23 @@ Cập nhật lần cuối: 2026-12-16 12:13 (giờ Việt Nam)
 - Chrome mô phỏng 360, 390, 1280 px sáng/tối VI/EN. Kiểm tra gợi ý bằng câu có thật với danh sách rút gọn. Điểm kiểm tra nền không vào nhật kí. Sai 2 và 4 trả đúng hai bài. Thử hai hồ sơ, đường dẫn quay lại sổ sai, mã thử không tự gộp và không còn trong URL. Chưa quét bằng máy ảnh thật.
 - Sửa xung đột CSS bản in, nạp QR chân trang theo yêu cầu và bổ sung tài nguyên thiếu khi tắt mạng. Đóng gói lại tài nguyên thay đổi và service worker sau lượt dựng. Tải gói vi-g10, ngắt mạng, mở chương, bài và Hành trình thành công.
 - Đã gộp các lượt kiểm thử toàn kho ở mốc tích hợp, kiểm thử riêng từng tính năng. Còn cần kiểm tra thiết bị thật, bản in giấy và soát biên tập. Đề nghị xem cột Cánh Diều và NGUON-KIEM-CHUNG.md.
+
+### Đợt 4 · dot4
+- 6 mục từ 4.0 đến 4.5, 29 lô nội dung. Nhánh gồm cả Đợt 3. Trang thật vẫn ở Đợt 2.
+- Hình động lớp 10 có bản in tĩnh. Xem [30 vị trí đối chiếu](../../tools/test/drag.test.js). Chín dạng Vectơ trên trình duyệt, 10.000 hạt giống mỗi dạng mỗi ngôn ngữ. Phiên thử 20 đề liên tiếp mỗi ngôn ngữ không trùng và mở lại đúng đề.
+- Khởi động cho 43 bài lớp 9, 5 lô, mỗi bài 3 câu. Bổ sung 13 lô, mỗi lô 40 cặp lời giải NB/TH lớp 10. Bước dẫn nhập theo dạng bài được gắn với từng câu theo nội dung đề, phương án và đáp án. Phần tính toán gốc được giữ lại. Công cụ đo dùng đúng hintSteps trong Luyện toán. Trước khi chốt, kiểm tra tăng 40 câu mỗi lô trên dữ liệu Đợt 3. Kết quả đo lại trên dữ liệu dựng mới ở bảng dưới.
+- 11 lô tiểu học, 20 bài lớp 1 và 31 bài lớp 2. Bài tự kiểm tra ngắn hơn làm số câu công khai của toàn bộ ngân hàng chuyển từ 51.443 xuống 51.284. Còn 111 câu riêng cho phiếu bài tập. Thêm 55 mẫu Anh, kể cả biến thể lời giải. Câu sinh riêng cho Luyện toán không vào ngân hàng. 14 chương có trang ôn tập với 90 câu hỏi ở mỗi ngôn ngữ. Sáu chương đơn bài vẫn ôn ngay trong bài như trước.
+- Dựng 708 MB, 12971 tệp (thay đổi -0,03%). Gói VI 2052950 byte (0,01%), EN 1944135 byte (0,01%). 2 cảnh báo kích thước nh/g12-6.json có từ trước.
+- npm ci theo tệp khoá. npm giữ chặn script cài canvas và core-js. Kiểm tiếng Anh 14/14, 51.395 câu đối chiếu, 56.740 mẫu, 0 thiếu, 0 lỗi và 0 cần xem lại. 271/271 bài kiểm thử cùng check.js --all đạt. Có kiểm tra phép tính đơn giản, số đồ vật theo khai báo và khóa đáp án song ngữ. Hai gợi ý dự phòng từng bị nhận nhầm là tiết lộ đáp án do mở đầu bằng “Choose a”. Đã sửa câu chữ và chạy lại toàn bộ kiểm thử.
+- Dùng kiểm tra riêng từng lô, gộp kiểm tra toàn kho và dựng toàn trang tại mốc tích hợp. Xem trên Chrome mô phỏng, không có thiết bị thật hay bản in giấy. Thử 102 trang tiểu học ở 360 px trên bản dựng chọn lọc cùng nguồn, 1.024 màn, 414 lần chấm theo khóa, thử xem cả bài và chế độ in. Có giọng Anh trên máy. Giọng Việt vắng nên đã kiểm tra nút ẩn đúng và thử đường gọi đọc bằng giọng mô phỏng. Cần nghe thử trên điện thoại có giọng Việt.
+- Thử năm câu mỗi lô gợi ý ở mỗi ngôn ngữ bằng cách thu gọn danh sách trong trình duyệt. Đã đối chiếu phép tính và nội dung bằng chương trình cùng các mẫu thủ công, vẫn cần người dạy soát toàn bộ nếu muốn xác nhận từng lời giải. Chưa thử trực tiếp cùng trẻ.
+- Sau khi xem ảnh chụp, sửa mỗi biểu tượng tất thành một đôi, dùng hình một quả táo thay cho chùm quả. Chạy lại toàn bộ kiểm thử, kiểm nội dung, đối chiếu Anh, dựng toàn trang và thử lại sáu trang vừa thay. Chrome đạt 12 tổ hợp ngôn ngữ, khổ và giao diện sáng/tối, 20 lượt hình tương tác có kéo, phím và SVG in. Đã lưu lớp 10 tiếng Việt và mở chương, bài, Hành trình khi không có mạng. Không dùng máy ảnh thật để quét QR.
+- Hãy soát cột Cánh Diều trong [bảng đối chiếu](../../data/textbooks.json) và [nguồn kiểm chứng](NGUON-KIEM-CHUNG.md). Câu đố tuần cần người viết mới mỗi tuần.
+
+| Luyện toán lớp 10 | Trước | Sau | Tăng |
+|---|---|---|---|
+| Tiếng Việt | 3.493/4.991 (69,99%) | 4.013/4.991 (80,40%) | 520 |
+| Tiếng Anh | 3.445/4.948 (69,62%) | 3.965/4.948 (80,13%) | 520 |
 
 ## Nhật kí
 
@@ -241,3 +259,8 @@ Lớp 2 lô 6 · 5 bài song ngữ, qua check.js.
 
 ### 4.4 · XONG · 2026-12-16 12:13
 Lớp 2 lô 7 · 1 bài song ngữ, qua check.js.
+
+### 4.5 · ĐANG LÀM · 2026-12-16 12:13
+
+### 4.5 · XONG · 2026-12-16 12:38
+Đủ 29 lô. 271/271 kiểm thử, kiểm nội dung và dựng đạt. 708 MB, 12.971 tệp. Gợi ý VI 80,40%, EN 80,13%. Chờ duyệt phát hành.

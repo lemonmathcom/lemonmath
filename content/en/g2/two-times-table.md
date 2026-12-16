@@ -12,7 +12,7 @@ young: true
 ## Socks and hands
 
 :::objects Socks and hands
-🧦 2 4
+🧦 1 4
 🖐️ 2
 :::
 

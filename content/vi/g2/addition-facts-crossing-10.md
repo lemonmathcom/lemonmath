@@ -9,11 +9,11 @@ young: true
 - Dùng bảng cộng qua $10$ để tính nhẩm.
 :::
 
-## Hai nhóm quả anh đào
+## Hai nhóm quả táo
 
-:::objects Hai nhóm quả anh đào
-🍒 9
-🍒 4
+:::objects Hai nhóm quả táo
+🍎 9
+🍎 4
 :::
 
 Lấy $1$ quả từ nhóm $4$ để bù cho $9$. Được $10$ và còn $3$.

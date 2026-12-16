@@ -10,7 +10,7 @@
     "statements",
     "Chọn một mệnh đề để kiểm tra trước.",
     "Tìm phản ví dụ cho một khẳng định về mọi phần tử.",
-    "Choose a statement to check first.",
+    "Start by testing one statement.",
     "Try a counterexample for a claim about every element."
   ],
   [
@@ -66,7 +66,7 @@
     "vector-basics",
     "Chọn điểm đầu rồi liệt kê các điểm cuối được phép.",
     "Đổi chiều mũi tên và xem cách đếm có thay đổi không.",
-    "Choose a starting point and list eligible endpoints.",
+    "Mark the start and list eligible endpoints.",
     "Reverse the arrow and check how that affects the count."
   ],
   [

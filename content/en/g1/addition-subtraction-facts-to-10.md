@@ -12,7 +12,7 @@ young: true
 ## Three pairs of socks
 
 :::objects Three pairs of socks
-🧦 2 3
+🧦 1 3
 :::
 
 The first two pairs make $4$ socks. Add a pair to make $6$. How many remain if you remove that pair?
@@ -91,11 +91,11 @@ Count on $5$ from $3$. $3+5=8$.
 :::quiz kids
 ::mc NB
 Which picture has exactly $3$ pairs of socks?
-A. 🧦🧦🧦🧦🧦
-B. 🧦🧦🧦🧦🧦🧦🧦
-C. 🧦🧦🧦🧦🧦🧦
+A. 🧦🧦
+B. 🧦🧦🧦🧦
+C. 🧦🧦🧦
 ::key C
-Count $6$ pictures.
+Count $3$ pictures.
 
 ::mc NB
 $7-3$ equals

@@ -9,14 +9,14 @@ young: true
 - Use addition facts that cross $10$.
 :::
 
-## Two groups of cherries
+## Two groups of apples
 
-:::objects Two groups of cherries
-🍒 9
-🍒 4
+:::objects Two groups of apples
+🍎 9
+🍎 4
 :::
 
-Move $1$ cherry from the $4$ to the $9$. That makes $10$ with $3$ left.
+Move $1$ apple from the $4$ to the $9$. That makes $10$ with $3$ left.
 
 Split a number to make ten. Both $9+4$ and $4+9$ equal $13$.
 
