@@ -1019,10 +1019,24 @@ function gradePage(lang, g) {
   }), maxDay([vectors && isoDay(gitDate('tools/grade-10-starter.js'))].concat(...g.chapters.map((c) => c.lessons.map((l) => l.content[lang].modified)))), !full);
 }
 
+function chapterIntro(lang, ch, d) {
+  const rel = 'content/' + lang + '/chapters/g' + ch.grade.n + '/' + ch.id + '.md';
+  const file = path.join(ROOT, rel);
+  if (!fs.existsSync(file)) return '';
+  const { body } = parseFront(fs.readFileSync(file, 'utf8'), rel);
+  const { html } = render(body, { marked, katex, lang, warn: m => warn(rel + ': ' + m) });
+  const quiz = html.indexOf('<section class="box box-quiz"');
+  if (quiz < 0) return resolveLinks(html, d, lang, rel);
+  const heading = lang === 'vi' ? 'Bạn đã sẵn sàng cho chương này? · 5 câu, khoảng 3 phút' : 'Ready for this chapter? · 5 questions, about 3 minutes';
+  return resolveLinks(html.slice(0, quiz) + '<details class="ready prose"><summary>🧭 ' + heading + '</summary>' +
+    html.slice(quiz).replace('data-quiz', 'data-quiz data-nolog data-ready') + '</details>', d, lang, rel);
+}
+
 function chapterPage(lang, ch) {
   const T = UI[lang], d = chapterDir(lang, ch), alt = chapterDir(other(lang), ch), g = ch.grade;
   const formulas = checks.chapter(lang, ch.id, checkHref(lang, d));
   const skills = ch.id === 'skills-core';
+  const extra = chapterIntro(lang, ch, d);
   const intro = skills ? checks.copy[lang].chapterDesc : ch.summary[lang];
   const items = ch.lessons.map((l) =>
     '<li><a href="' + relDir(d, lessonDir(lang, l)) + '" data-lesson="' + l.id + '"><span class="tick" aria-hidden="true"></span>' +
@@ -1032,7 +1046,7 @@ function chapterPage(lang, ch) {
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(intro) + '</p></div></header>\n' + pageActions(lang, d) +
-    formulas +
+    formulas + extra +
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
     '<ol class="lesson-list path">\n' + items +
     (hasReview(ch) ? '<li><a href="' + relDir(d, reviewDir(lang, ch)) + '"><span class="tick" aria-hidden="true"></span><span class="ll-title">📝 ' + esc(T.review.cardH) + '</span></a></li>' : '') + '</ol>\n' +
@@ -1043,7 +1057,7 @@ function chapterPage(lang, ch) {
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
-    scripts: ['assets/plan.js', 'assets/path.js'],
+    math: !!extra, scripts: ['assets/plan.js', 'assets/path.js'],
     styles: formulas || skills ? [checks.style] : [],
     side: { grade: g, chapter: ch.id },
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(d) }])]

@@ -14,6 +14,34 @@
     return window.lmPlan.states(ids.map(function (id) { return { id: id }; }), doc, now);
   }
   var links = Array.from(document.querySelectorAll('.path a[data-lesson]'));
+  var ready = document.querySelector('[data-ready]');
+  if (ready) {
+    var result = document.createElement('div');
+    result.className = 'ready-result';
+    result.setAttribute('role', 'status');
+    ready.appendChild(result);
+    ready.querySelector('.qz-retry').addEventListener('click', function () { result.textContent = ''; });
+    document.addEventListener('lm-quiz-marked', function (ev) {
+      if (ev.detail !== ready) return;
+      var missed = Array.from(ready.querySelectorAll('.qz-item')).filter(function (it) {
+        var answer = it.querySelector('input:checked');
+        return !answer || answer.value !== it.dataset.key;
+      });
+      var pass = missed.length <= 1;
+      result.textContent = pass ? (vi ? 'Bạn đã sẵn sàng! Bắt đầu bài 1 nhé.' : 'You’re ready! Let’s start lesson 1.') :
+        (vi ? 'Dành khoảng 15 phút ôn lại mấy bài này, bạn sẽ vào chương mới nhẹ nhàng hơn nhiều.' : 'Take about 15 minutes to revisit these lessons for an easier start.');
+      var seen = new Set();
+      (pass ? [links[0]] : missed.map(function (it) { return it.querySelector('.qz-expl a:last-of-type'); })).forEach(function (a) {
+        if (!a || seen.has(a.href)) return;
+        seen.add(a.href);
+        var link = document.createElement('a');
+        link.href = a.href;
+        link.textContent = pass ? (vi ? 'Học bài 1' : 'Start lesson 1') : a.textContent;
+        result.appendChild(link);
+      });
+      result.scrollIntoView({ block: 'nearest' });
+    });
+  }
   var path = states(links.map(function (a) { return a.dataset.lesson; }));
   links.forEach(function (a) {
     var st = path[a.dataset.lesson].status;

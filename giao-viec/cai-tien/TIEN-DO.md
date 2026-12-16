@@ -1,7 +1,7 @@
 # Sổ tiến độ cải tiến lemonmath.com (Đợt 2–4)
 
-Việc tiếp theo: 3.7 T3 "Bạn đã sẵn sàng?" (và cách đặt nội dung theo chương) (dot3)
-Cập nhật lần cuối: 2026-12-16 11:26 (giờ Việt Nam)
+Việc tiếp theo: 3.8 N3 "Toán để làm gì?" (dot3)
+Cập nhật lần cuối: 2026-12-16 11:27 (giờ Việt Nam)
 
 ## Số liệu ban đầu và sau mỗi đợt
 
@@ -25,8 +25,8 @@ Cập nhật lần cuối: 2026-12-16 11:26 (giờ Việt Nam)
 | 3.3 | T5 Mã QR cho mã học tập | XONG | 3159f94 | Dùng thư viện QR sẵn có. Cần thử quét trên điện thoại thật. |
 | 3.4 | N8 Sổ lỗi sai + câu "Tìm lỗi sai" lớp 10 | XONG | 3062b26 | 27 câu song ngữ, 3 mẫu mới, remaining 0. Bốn ca sổ lỗi đạt. |
 | 3.5 | G5 Lemon dẫn đường | XONG | e3aec88 | Dùng lại lemonmath-mark.svg. Một khung lời khuyên tại một thời điểm. |
-| 3.6 | T11 Tóm tắt tuần cho bố mẹ | XONG | HEAD | 5 ca kiểm thử đạt. Chỉ chia sẻ khi người học chủ động chọn. |
-| 3.7 | T3 "Bạn đã sẵn sàng?" (và cách đặt nội dung theo chương) | CHƯA |  |  |
+| 3.6 | T11 Tóm tắt tuần cho bố mẹ | XONG | 002939d | 5 ca kiểm thử đạt. Chỉ chia sẻ khi người học chủ động chọn. |
+| 3.7 | T3 "Bạn đã sẵn sàng?" (và cách đặt nội dung theo chương) | XONG | HEAD | 45 câu có nguồn từ bài nền, 18 tệp qua kiểm tra. |
 | 3.8 | N3 "Toán để làm gì?" | CHƯA |  |  |
 | 3.9 | N9 Bài tương ứng trong ba bộ sách | CHƯA |  |  |
 | 3.10 | N5 Câu chuyện toán học | CHƯA |  |  |
@@ -92,3 +92,9 @@ Dùng lại lemonmath-mark.svg. Một khung lời khuyên tại một thời đi
 
 ### 3.6 · XONG · 2026-12-16 11:26
 5 ca kiểm thử đạt. Chỉ chia sẻ khi người học chủ động chọn.
+
+### 3.7 · ĐANG LÀM · 2026-12-16 11:26
+
+
+### 3.7 · XONG · 2026-12-16 11:27
+45 câu có nguồn từ bài nền, 18 tệp qua kiểm tra.

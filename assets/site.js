@@ -960,8 +960,8 @@
       qz.lmStats = st; qz.lmLv = lv;
       submit.hidden = true; retry.hidden = false;
       if (note && max) recommendMiniTest(qz, got, max, note);
-      if (!qz.hasAttribute('data-paper') && max) journal.add({ q: $$('[data-quiz]').indexOf(qz), k: plain ? 'test' : 'quiz', g: Math.round(got * 1000) / 1000, m: max, v: lv });
-      if (!qz.hasAttribute('data-paper')) feedback.show(submit.parentNode, got, max, st, 'lm-score:' + location.pathname + '#' + $$('[data-quiz]').indexOf(qz));
+      if (!qz.matches('[data-paper],[data-nolog]') && max) journal.add({ q: $$('[data-quiz]').indexOf(qz), k: plain ? 'test' : 'quiz', g: Math.round(got * 1000) / 1000, m: max, v: lv });
+      if (!qz.matches('[data-paper],[data-nolog]')) feedback.show(submit.parentNode, got, max, st, 'lm-score:' + location.pathname + '#' + $$('[data-quiz]').indexOf(qz));
       d.dispatchEvent(new CustomEvent('lm-quiz-marked', { detail: qz }));
     });
     retry.addEventListener('click', function () {

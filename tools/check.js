@@ -176,6 +176,27 @@ function stats(file) {
   return s;
 }
 
+// Chapter notebooks are not lesson quizzes and never enter the public bank.
+const chapters = require('../data/curriculum.json').grades.find(g => g.n === 10).chapters;
+const dir = lang => path.join(ROOT, 'content', lang, 'chapters/g10');
+const files = new Set(['vi', 'en'].flatMap(lang => fs.existsSync(dir(lang)) ? fs.readdirSync(dir(lang)) : []));
+for (const file of files) {
+  const counts = ['vi', 'en'].map(lang => {
+    const f = path.join(dir(lang), file);
+    if (!fs.existsSync(f)) { problem('Thiếu bản ' + lang + ' ' + file); return -1; }
+    const s = fs.readFileSync(f, 'utf8').replace(/\r/g, '');
+    const id = (s.match(/^chapter: (.+)$/m) || [])[1];
+    if (file !== id + '.md' || !chapters.some(c => c.id === id)) problem('Sai mã chương ' + file);
+    const quiz = (s.match(/^:::quiz ready\n([\s\S]*?)^:::$/m) || [])[1] || '';
+    const qs = require('./render').parseQuiz(quiz);
+    if (qs.length !== 5 || new Set(qs.map(x => x.key)).size !== 4 ||
+        qs.some(x => x.opts.length !== 4 || !x.expl.includes('(lesson:'))) problem('Kiểm tra lại 5 câu ' + f);
+    try { render(s.replace(/^---[\s\S]*?---/, ''), { marked, katex, lang, warn: m => problem(f + ' ' + m) }); }
+    catch (e) { problem(f + ' ' + e.message); }
+    return qs.length;
+  });
+  if (counts[0] !== counts[1]) problem('Lệch số câu ' + file);
+}
 const seen = {};
 args.forEach((a) => {
   // a lesson id may live in any grade folder (g10, g11, g12 ...); find it in either language
