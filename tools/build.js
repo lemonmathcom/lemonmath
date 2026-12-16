@@ -1669,7 +1669,8 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
       used.add(id);
       mine.forEach((it) => {
         if (!srcAt.has(it.s)) { srcAt.set(it.s, idx.src.length); idx.src.push(extra.titles[it.s] || it.s); }
-        items.push({ ...it, l: ui, s: srcAt.get(it.s) });
+        const item = key === 'g10' ? require('./practice-steps')(it, ls.id, lang) : it;
+        items.push({ ...item, l: ui, s: srcAt.get(it.s) });
       });
       lessons.push({ i: ui, id: ls.id, t: C.meta.title, b });
       ui++;

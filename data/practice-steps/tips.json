@@ -1,0 +1,373 @@
+[
+  [
+    "statements",
+    "Gạch dưới điều cần bác bỏ, kể cả từ chỉ số lượng nếu có.",
+    "Nếu có “mọi” hoặc “tồn tại”, đổi lượng từ rồi phủ định điều kiện.",
+    "Underline the claim and any quantifier.",
+    "If present, swap “every” and “there exists”, then negate the condition."
+  ],
+  [
+    "statements",
+    "Chọn một mệnh đề để kiểm tra trước.",
+    "Tìm phản ví dụ cho một khẳng định về mọi phần tử.",
+    "Choose a statement to check first.",
+    "Try a counterexample for a claim about every element."
+  ],
+  [
+    "sets-and-set-operations",
+    "Đánh dấu phần tử thuộc từng tập trên cùng một sơ đồ.",
+    "Tô phần chung khi gặp phép giao, toàn bộ hai phần khi gặp phép hợp.",
+    "Mark the members of both sets on one diagram.",
+    "Shade only the overlap for intersection and both regions for union."
+  ],
+  [
+    "sets-and-set-operations",
+    "Đọc kĩ điều kiện của từng phần tử.",
+    "Liệt kê các giá trị thoả mãn và gạch bỏ giá trị lặp.",
+    "Read the membership conditions carefully.",
+    "List eligible values and cross out duplicates."
+  ],
+  [
+    "linear-inequality-two-variables",
+    "Gọi số kiện từng loại là hai ẩn không âm.",
+    "Cộng khối lượng của hai loại rồi so với sức chứa.",
+    "Use a nonnegative variable for each type of parcel.",
+    "Compare the combined weight with the capacity."
+  ],
+  [
+    "linear-inequality-two-variables",
+    "Đặt từng cặp số theo đúng thứ tự của hai ẩn.",
+    "Thay lần lượt rồi đối chiếu hai vế với dấu đã cho.",
+    "Match each ordered pair to the variables in order.",
+    "Substitute and compare both sides using the given sign."
+  ],
+  [
+    "systems-linear-inequalities",
+    "Tìm hai điểm thuộc mỗi đường biên trên hình.",
+    "Thử một điểm trong phần cần giữ và xét đường biên có được lấy không.",
+    "Locate two points on each boundary line.",
+    "Test a point in the desired region and check whether the boundary is included."
+  ],
+  [
+    "triangle-relations",
+    "Khoanh hai cạnh và góc xen giữa nếu đã biết.",
+    "Có thể dùng nửa tích hai cạnh nhân sin góc xen giữa.",
+    "Mark any two known sides and their included angle.",
+    "Consider half their product times the sine of the included angle."
+  ],
+  [
+    "triangle-relations",
+    "Tổng ba góc của tam giác là một góc bẹt.",
+    "Thay tổng hai góc bằng góc bù của góc còn lại.",
+    "The three angles add up to a straight angle.",
+    "Replace two angles by the supplement of the third."
+  ],
+  [
+    "vector-basics",
+    "Chọn điểm đầu rồi liệt kê các điểm cuối được phép.",
+    "Đổi chiều mũi tên và xem cách đếm có thay đổi không.",
+    "Choose a starting point and list eligible endpoints.",
+    "Reverse the arrow and check how that affects the count."
+  ],
+  [
+    "vector-sum-difference",
+    "Vẽ hai mũi tên từ trung điểm tới hai đầu đoạn thẳng.",
+    "Hai vectơ này đối nhau nên có thể ghép để triệt tiêu.",
+    "Draw arrows from the midpoint to the endpoints.",
+    "These opposite vectors can cancel in a sum."
+  ],
+  [
+    "vectors-in-coordinates",
+    "Viết hai cặp toạ độ thẳng cột.",
+    "Toạ độ trung điểm là trung bình của mỗi cột.",
+    "Align the two coordinate pairs.",
+    "Average each column to find the midpoint."
+  ],
+  [
+    "vectors-in-coordinates",
+    "Ghi toạ độ ba đỉnh thành ba hàng.",
+    "Lấy trung bình mỗi cột để liên hệ với trọng tâm.",
+    "Write the three vertices in three rows.",
+    "Average each column to relate it to the centroid."
+  ],
+  [
+    "vectors-in-coordinates",
+    "Dóng điểm xuống trục hoành rồi sang trục tung.",
+    "Kiểm tra dấu theo phía của điểm so với từng trục.",
+    "Project the point onto each axis.",
+    "Check each sign using the side of the axis."
+  ],
+  [
+    "dot-product",
+    "Biểu diễn hai hướng bằng hai vectơ khác vectơ không.",
+    "Đặt tích vô hướng bằng không rồi xét điều kiện còn lại.",
+    "Represent the directions by nonzero vectors.",
+    "Set the dot product to zero and check any remaining conditions."
+  ],
+  [
+    "functions",
+    "Đọc hệ số bậc hai và bậc nhất cả dấu.",
+    "Trục đối xứng đi qua đỉnh, với hoành độ là âm b chia cho hai lần a.",
+    "Identify the signed quadratic and linear coefficients.",
+    "The axis passes through the vertex with x-coordinate −b divided by twice a."
+  ],
+  [
+    "functions",
+    "Chọn một điểm dễ đọc trên hình hoặc trong đề.",
+    "Thử thay hoành độ và đối chiếu tung độ.",
+    "Choose an easy point from the graph or question.",
+    "Substitute its x-coordinate and check the y-coordinate."
+  ],
+  [
+    "equation-of-a-line",
+    "Đưa phương trình đường thẳng về dạng tổng quát.",
+    "Thay toạ độ điểm, lấy trị tuyệt đối rồi chia cho độ dài vectơ pháp tuyến.",
+    "Put the line in general form.",
+    "Substitute the point, take the absolute value and divide by the normal’s length."
+  ],
+  [
+    "circles",
+    "Nối tâm và tiếp điểm.",
+    "Bán kính qua tiếp điểm vuông góc với tiếp tuyến.",
+    "Join the centre to the point of contact.",
+    "This radius is perpendicular to the tangent."
+  ],
+  [
+    "statements",
+    "Khoanh lượng từ và gạch dưới phần khẳng định.",
+    "Đổi lượng từ, rồi phủ định phần khẳng định bên trong.",
+    "Circle the quantifier and underline the claim.",
+    "Switch the quantifier and negate the claim inside it."
+  ],
+  [
+    "statements",
+    "Tách giả thiết khỏi kết luận.",
+    "Tìm trường hợp giả thiết đúng mà kết luận sai.",
+    "Separate the assumption from the conclusion.",
+    "Look for a true assumption with a false conclusion."
+  ],
+  [
+    "statements",
+    "Đánh dấu giả thiết và kết luận.",
+    "Đổi chỗ chúng rồi kiểm tra câu mới.",
+    "Mark the assumption and conclusion.",
+    "Swap them and test the resulting statement."
+  ],
+  [
+    "statements",
+    "Xác định điều câu nói khẳng định và đối tượng được nhắc tới.",
+    "Thử xem có thể xác định đúng sai mà không cần thêm dữ kiện không.",
+    "Identify the claim and what it refers to.",
+    "Check whether you can decide its truth without more information."
+  ],
+  [
+    "sets-and-set-operations",
+    "Vẽ trục số và đánh dấu các đầu mút.",
+    "Dùng chấm đặc cho đầu mút được lấy, chấm rỗng cho đầu mút bị loại.",
+    "Mark the endpoints on a number line.",
+    "Use filled dots for included endpoints and hollow dots for excluded ones."
+  ],
+  [
+    "sets-and-set-operations",
+    "Liệt kê các phần tử khác nhau của tập ban đầu.",
+    "Với từng phần tử, xét khả năng lấy hoặc bỏ nó.",
+    "List the distinct elements in the original set.",
+    "For each element, consider including it or leaving it out."
+  ],
+  [
+    "sets-and-set-operations",
+    "Vẽ một vòng cho mỗi nhóm được nêu.",
+    "Điền phần chung trước để không đếm trùng.",
+    "Draw a loop for each group mentioned.",
+    "Fill the overlap first to avoid counting twice."
+  ],
+  [
+    "sets-and-set-operations",
+    "Viết điều kiện để một phần tử thuộc từng tập.",
+    "Thử từng điều kiện riêng rồi kết hợp theo phép toán đã cho.",
+    "Write the membership rule for each set.",
+    "Test each rule separately and then combine the results using the given operation."
+  ],
+  [
+    "linear-inequality-two-variables",
+    "Tìm đường biên bằng cách thay dấu bất đẳng thức bằng dấu bằng.",
+    "Thử một điểm ngoài đường biên và kiểm tra xem có lấy biên không.",
+    "Replace the inequality sign with equality to get the boundary.",
+    "Test a point off the boundary and decide whether to include the line."
+  ],
+  [
+    "linear-inequality-two-variables",
+    "Chuyển các hạng tử chứa ẩn sang cùng một vế.",
+    "Kiểm tra bậc của từng hạng tử trước khi so sánh.",
+    "Collect the terms with variables on one side.",
+    "Check the degree of each term before comparing."
+  ],
+  [
+    "systems-linear-inequalities",
+    "Vẽ đường biên của từng bất phương trình.",
+    "Thử một điểm ở mỗi vùng rồi giữ phần thoả mọi điều kiện.",
+    "Draw the boundary of each inequality.",
+    "Test a point in each region and keep only the common part."
+  ],
+  [
+    "systems-linear-inequalities",
+    "Viết từng bất phương trình trên một dòng.",
+    "Thử cặp toạ độ vào từng dòng và loại ngay khi một dòng sai.",
+    "Write each inequality on its own line.",
+    "Test a coordinate pair against each line and reject it as soon as one fails."
+  ],
+  [
+    "systems-linear-inequalities",
+    "Gọi hai đại lượng cần chọn là hai ẩn.",
+    "Viết riêng giới hạn của từng đại lượng và giới hạn chung.",
+    "Use a variable for each quantity to choose.",
+    "List individual bounds and then the constraints linking both quantities."
+  ],
+  [
+    "triangle-relations",
+    "Ghi cạnh đối diện bên cạnh tên mỗi góc.",
+    "Kiểm tra xem bạn biết một cặp cạnh và góc đối diện hay hai cạnh cùng góc xen giữa.",
+    "Match each angle to its opposite side.",
+    "Check whether you have an opposite pair or two sides with their included angle."
+  ],
+  [
+    "vector-basics",
+    "Đánh dấu gốc và ngọn mỗi mũi tên.",
+    "So sánh hướng và độ dài riêng rẽ.",
+    "Mark the tail and tip of each arrow.",
+    "Compare directions and lengths separately."
+  ],
+  [
+    "vector-sum-difference",
+    "Đổi phép trừ thành phép cộng với vectơ đối.",
+    "Sắp xếp để ngọn mũi tên trước trùng gốc mũi tên sau.",
+    "Turn subtraction into addition of the opposite vector.",
+    "Arrange arrows so that each tip meets the next tail."
+  ],
+  [
+    "vectors-in-coordinates",
+    "Viết riêng hàng hoành độ và hàng tung độ.",
+    "Thực hiện cùng phép toán trên hai hàng rồi ghép lại.",
+    "Write horizontal and vertical components in separate rows.",
+    "Apply the same operation to both rows and recombine."
+  ],
+  [
+    "dot-product",
+    "Xem đề cho toạ độ hay độ dài và góc.",
+    "Dùng tổng các tích cùng vị trí hoặc tích hai độ dài nhân côsin góc xen giữa.",
+    "Check for components or for lengths and an angle.",
+    "Use matching component products or the lengths and cosine of the included angle."
+  ],
+  [
+    "approximations-errors",
+    "Xác định hàng cuối cùng cần giữ.",
+    "Nhìn chữ số ngay bên phải để quyết định có tăng hàng giữ lại không.",
+    "Identify the last place to keep.",
+    "Inspect the digit immediately to its right to decide whether to round up."
+  ],
+  [
+    "central-tendency",
+    "Xếp các giá trị theo thứ tự tăng dần.",
+    "Đếm số giá trị để biết cần lấy một hay hai vị trí giữa.",
+    "Sort the data in increasing order.",
+    "Count the observations to decide how many middle positions to use."
+  ],
+  [
+    "central-tendency",
+    "Ghi số lần xuất hiện của mỗi giá trị.",
+    "Nhân từng giá trị với số lần xuất hiện trước khi cộng.",
+    "Record the frequency of each value.",
+    "Multiply each value by its frequency before adding."
+  ],
+  [
+    "functions",
+    "Tìm mẫu số và biểu thức dưới dấu căn bậc chẵn.",
+    "Loại điểm làm mẫu bằng không và giữ phần có biểu thức dưới căn không âm.",
+    "Locate denominators and even roots.",
+    "Exclude zero denominators and require nonnegative radicands."
+  ],
+  [
+    "functions",
+    "Đọc các giá trị theo chiều tăng của biến đầu vào.",
+    "Tách các khoảng tại chỗ đổi chiều hoặc gián đoạn.",
+    "Read values as the input increases.",
+    "Separate intervals at turning points or breaks."
+  ],
+  [
+    "functions",
+    "Đọc đồ thị hoặc bảng từ trái sang phải.",
+    "Tìm khoảng mà giá trị đầu ra giảm khi đầu vào tăng.",
+    "Read the graph or table from left to right.",
+    "Look for outputs that decrease as inputs increase."
+  ],
+  [
+    "functions",
+    "Xác định đâu là đầu vào và đâu là đầu ra.",
+    "Ghi từng cặp giá trị tương ứng và kiểm tra điều kiện của đầu vào.",
+    "Identify the input and the output.",
+    "Record matching pairs of values and check the domain restrictions."
+  ],
+  [
+    "quadratic-function",
+    "Đọc hệ số của từng luỹ thừa cùng cả dấu.",
+    "Tìm trục đối xứng trước rồi thay hoành độ đỉnh vào hàm số.",
+    "Read each coefficient with its sign.",
+    "Find the axis of symmetry before evaluating the function at the vertex."
+  ],
+  [
+    "sign-of-quadratic",
+    "Chuyển các hạng tử về cùng một vế.",
+    "Dùng nghiệm thực chia trục số rồi thử dấu trên từng khoảng.",
+    "Gather the terms on one side.",
+    "Split the number line at the real roots and test each interval."
+  ],
+  [
+    "equation-of-a-line",
+    "Xác định một điểm và hướng của đường thẳng.",
+    "Phân biệt vectơ dọc đường thẳng với vectơ vuông góc với nó.",
+    "Identify a point and the direction of the line.",
+    "Distinguish a vector along the line from a perpendicular vector."
+  ],
+  [
+    "circles",
+    "Gom các hạng tử theo từng biến.",
+    "Hoàn thành bình phương để đọc tâm và bình phương bán kính.",
+    "Group the terms by variable.",
+    "Complete the squares to identify the centre and squared radius."
+  ],
+  [
+    "conic-sections",
+    "Nhìn xem biến nào xuất hiện dưới dạng bình phương.",
+    "Đối chiếu dấu của các hệ số và đưa về dạng chính tắc.",
+    "Identify the variables that appear squared.",
+    "Compare the signs of their coefficients and rewrite in standard form."
+  ],
+  [
+    "counting-rules",
+    "Vẽ sơ đồ cây cho vài lựa chọn đầu tiên.",
+    "Nhân số cách qua các bước liên tiếp và cộng các trường hợp rời nhau.",
+    "Sketch a tree for the first few choices.",
+    "Multiply across successive stages and add disjoint alternatives."
+  ],
+  [
+    "permutations-combinations",
+    "Thử đổi vị trí hai đối tượng được chọn.",
+    "Nếu kết quả đổi theo, thứ tự cần được tính đến.",
+    "Swap the positions of two chosen objects.",
+    "Decide whether the swap creates a different outcome."
+  ],
+  [
+    "binomial-theorem",
+    "Gọi chỉ số của số hạng đang xét là k, bắt đầu từ không.",
+    "Trong mỗi tích, tổng số lần chọn hai hạng bằng số mũ của nhị thức.",
+    "Index the terms by k, starting at zero.",
+    "In each product, the numbers of selections of the two terms add up to the binomial exponent."
+  ],
+  [
+    "events-classical-probability",
+    "Mô tả một kết quả sơ cấp của phép thử.",
+    "Tách các kết quả thuận lợi và kiểm tra tính đồng khả năng.",
+    "Describe one elementary outcome.",
+    "Identify favourable outcomes and check whether outcomes are equally likely."
+  ]
+]
