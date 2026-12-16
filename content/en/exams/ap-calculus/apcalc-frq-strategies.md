@@ -12,7 +12,7 @@ type: guide
 - Avoid the presentation errors that cost points even when the mathematics is right.
 :::
 
-Have you ever done the mathematics correctly and still lost points? On the free-response section of AP Calculus, it happens all the time. This section is half of your AP Calculus score: six questions of nine points each. Unlike the multiple-choice section, every point is tied to something you write down. Many students understand the calculus but lose points on presentation, and the remedy is concrete: learn what graders look for, and practise writing it. Everything in this guide comes from the published instructions and scoring guidelines on AP Central. Do read the scoring guidelines for a few recent questions yourself.
+Have you ever done the mathematics correctly and still lost points? On the free-response section of AP Calculus, it happens all the time. This section is half of your AP Calculus score: six questions of nine points each. Unlike the multiple-choice section, every point is tied to something you write down. Many students understand the calculus but lose points on presentation, and the remedy is concrete: learn what graders look for, and practise writing it. See the [published scoring guidelines and sample responses on AP Central](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions). The practice at the end uses Lemonmath’s own criteria. Do read the scoring guidelines for a few recent questions yourself.
 
 Cover your working and leave just the conclusion about a maximum. If a reader asks “How do you know?”, which line would you uncover?
 
@@ -108,3 +108,48 @@ Do not worry if your first self-scored papers look low. Log the errors, practise
 :::
 
 The AP Calculus AB and AP Calculus BC exam pages on AP Central have released questions from past years, with scoring guidelines and sample responses. Use the guidelines to see how the graders award points for each step. To come back to where we began: losing points with correct mathematics is real, but it can be trained away. Remember that every point is tied to something you write down. Pick one question, set a timer and begin this week.
+
+<section id="practice-ab" tabindex="-1">
+
+## AP Calculus quick practice · Justifying an extremum
+
+**Round A · 7 minutes.** Write your solution by hand, including units and justification. Then open the guide. Award one practice point for each criterion met. Lemonmath wrote this four-point checklist for practice. It is not an official AP scoring guide. Your check marks are used only on this page.
+
+A tank initially contains 10 litres of water. For $0\le t\le 4$ minutes the net rate of change of the amount of water is $r(t)=6-2t$ litres per minute. Find the amount after 4 minutes. At what time is the amount greatest over the given interval? Justify your answer.
+
+<div class="drill-mark">
+
+:::solution Check your work and score round A
+1. <span data-drill-skill="calc.accumulate"></span>Set up the final amount correctly, $V(4)=10+\int_0^4(6-2t)\,dt$.
+2. <span data-drill-skill="calc.accumulate"></span>Calculate $V(4)=10+24-16=18$ litres, with units.
+3. <span data-drill-skill="calc.extrema"></span>Identify $t=3$ minutes by solving $r(t)=0$.
+4. <span data-drill-skill="calc.extrema"></span>Explain that $r(t)>0$ before minute 3 and $r(t)<0$ afterwards, so the amount increases and then decreases. You can also compare $V(0)=10$, $V(3)=19$ and $V(4)=18$.
+
+**A response worth 3/4.** “$V(4)=10+\int_0^4(6-2t)\,dt=18$ litres. The amount is greatest at $t=3$ minutes because $r(3)=0$.” This stops at step 3. A zero rate alone does not distinguish a maximum from a minimum.
+:::
+
+</div>
+
+**Repair the reasoning.** Cover the solution and write a sentence beginning “The amount of water increases until…”. If you missed the initial amount, review [accumulation and the fundamental theorem](lesson:apcalc-accumulation-ftc).
+
+<details class="drill-b" id="practice-b">
+<summary>Round B · 7 min · Try again in three days</summary>
+
+A particle starts at $x(0)=12$ metres. Its velocity graph consists of two straight line segments joining $(0,-4)$, $(2,0)$ and $(5,3)$ in order. Time is in seconds and velocity is in metres per second. Find $x(5)$ and the time at which the position is smallest on $[0,5]$. Justify your answer.
+
+<div class="drill-mark">
+
+:::solution Check your work and score round B
+1. <span data-drill-skill="calc.accumulate"></span>Find the signed area of the two triangles, $-\frac{2\cdot4}{2}+\frac{3\cdot3}{2}=-4+4.5=0.5$ metres.
+2. <span data-drill-skill="calc.accumulate"></span>Add the initial position to obtain $x(5)=12+0.5=12.5$ metres.
+3. <span data-drill-skill="calc.extrema"></span>Identify $t=2$ seconds as the time of minimum position.
+4. <span data-drill-skill="calc.extrema"></span>Explain that the velocity changes from negative to positive, so the position decreases and then increases. Alternatively, compare $x(0)=12$, $x(2)=8$ and $x(5)=12.5$.
+
+If you got $8.5$ metres, you found the distance travelled. If you got $0.5$ metres, you found the displacement. The question asks for final position.
+:::
+
+</div>
+
+</details>
+
+</section>

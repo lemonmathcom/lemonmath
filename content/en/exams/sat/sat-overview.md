@@ -28,9 +28,11 @@ Read one SAT Math problem. Circle the phrase that says what to find and restate 
 | Reference sheet | Common geometry formulas are available in the app |
 | Score | 200–800 for Math |
 
-Two details shape your strategy beyond the numbers in the table.
+**Breaks.** Under standard timing, the 10-minute break comes after Reading and Writing, before Math. The two Math modules run back to back. If you bring your own calculator, check that it is permitted. Calculators with CAS functionality are not allowed.
 
-**The test is adaptive by stage.** Everyone gets a first module with a mix of easy, medium and hard questions. How you do on it decides whether your second module is the harder or the easier version. A high score is only possible through the harder second module. That is why accuracy in module 1 is worth more than speed.
+Checked on 16 December 2026 against College Board guidance on [SAT structure](https://satsuite.collegeboard.org/sat/whats-on-the-test/structure), [permitted calculators](https://satsuite.collegeboard.org/in-school-assessments/calculator-policy) and [scoring](https://satsuite.collegeboard.org/scores/what-scores-mean/how-scores-calculated).
+
+**Adaptive testing.** The first module mixes easy, medium and hard questions. Your performance determines the difficulty of the second module. You cannot infer your score from how hard the questions feel. Check your work before time runs out in each module.
 
 **There is no penalty for a wrong answer.** So never leave a question blank: pick an option or type your best answer. Each module also contains 2 unscored trial questions. You cannot tell which ones they are, so treat every question as real.
 
@@ -123,3 +125,60 @@ College Board publishes full-length digital practice tests inside the Bluebook a
 3. Spend ten minutes exploring Desmos: graph a line, a parabola and find where they cross.
 
 So what does SAT Math test, and how do you prepare? The test has a clear structure, and so does the plan. Remember to take a real practice test early, to record your mistakes, and to return to old topics every week. The first item on the list is all you need to begin.
+
+<section id="practice-ab" tabindex="-1">
+
+## SAT Math quick practice · Read the condition first
+
+**Round A · 4 minutes.** Circle the words that set a limit and write down what the question asks for. If you open the hint, try a fresh problem in a few days without it.
+
+:::solution Hint for round A
+“At most” sets an upper bound. “Whole number of hours” rules out fractional hours. For the second question, identify which year represents 100%.
+:::
+
+:::quiz retry
+::mc TH
+<span data-drill-skill="sat.bounds"></span>A bike rental costs 6 dollars plus 4 dollars per hour. A rider can spend **at most** 33 dollars. What is the greatest whole number of hours the rider can rent the bike?
+A. 8
+B. 7
+C. 6.75
+D. 6
+::key D
+Let $h$ be the rental time in hours. From $6+4h\le 33$ we get $h\le 6.75$. Six hours cost 30 dollars, while seven cost 34. C overlooks the whole-number condition. B rounds beyond the budget and A ignores the initial fee.
+
+::mc TH
+<span data-drill-skill="sat.base"></span>A club has 240 members this year, which is 20% more than last year. How many members did it have last year?
+A. 192
+B. 200
+C. 220
+D. 288
+::key B
+Let $x$ be last year's membership. Then $1.2x=240$, giving $x=200$. Check that 20% of 200 is 40. A subtracts 20% of 240, using the wrong base.
+:::
+
+**Repair the reasoning.** If the inequality is right but the answer is wrong, test both neighbouring integers. If you wrote the wrong inequality, restate the limit in words. Review [inequalities](lesson:sat-linear-functions-inequalities) or [percentages](lesson:sat-ratios-percentages-units) as needed.
+
+<details class="drill-b" id="practice-b">
+<summary>Round B · 4 min · Try again in three days</summary>
+
+Decide for yourself which way to round this time.
+
+:::quiz retry
+::mc VD
+<span data-drill-skill="sat.bounds"></span>A tank holds 17 liters of water. Each full bucket adds 6 liters. The tank must contain **at least** 50 liters. What is the minimum number of full buckets to add?
+A. 5
+B. 5.5
+C. 6
+D. 9
+::key C
+“At least” sets a lower bound. We need $17+6b\ge 50$, so $b\ge 5.5$. Five buckets give only 47 litres, while six give 53. We need 6 full buckets. Here you take the higher integer, unlike the rental problem.
+
+::sa VD
+<span data-drill-skill="sat.base"></span>An item sells for 84 dollars after a 30% discount. What was the original price in dollars?
+::key 120
+The 84 dollars represent 70% of the original price. Divide $84$ by $0.7$ to get $120$. Check that $120-0.30\cdot120=84$. Adding 30% of the sale price would use the wrong base.
+:::
+
+</details>
+
+</section>

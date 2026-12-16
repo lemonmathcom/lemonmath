@@ -704,6 +704,40 @@ function levelPage(lang, lvl) {
   }), maxDay(gs.flatMap((g) => g.chapters.flatMap((c) => c.lessons.map((l) => l.content[lang].modified)))));
 }
 
+const examDrills = [
+  { id: 'v-act-huong-dan', exam: 'V-ACT', mins: 5, vi: 'Đọc bảng và so sánh tỉ lệ', en: 'Compare rates in a table' },
+  { id: 'sat-overview', exam: 'SAT Math', mins: 4, vi: 'Đọc đúng “at most” và “at least”', en: 'Read “at most” and “at least”' },
+  { id: 'apcalc-frq-strategies', exam: 'AP Calculus', mins: 7, vi: 'Tự chấm lời giải về cực trị', en: 'Check your reasoning about extrema' }
+];
+
+const reviewSkills = {
+  'sat.bounds': ['sat-linear-functions-inequalities', 'Đổi “at most” và “at least” thành bất phương trình rồi thử hai số nguyên kề nhau', 'Translate the bound into an inequality and test both neighbouring integers'],
+  'sat.base': ['sat-ratios-percentages-units', 'Tìm đại lượng ứng với 100% trước khi tính ngược', 'Identify the original 100% before working backwards'],
+  'vact.rates': ['ratio-percentage-problems', 'Tính tỉ lệ trong từng nhóm trước khi trừ hai tỉ lệ', 'Calculate each group’s rate before subtracting the percentages'],
+  'vact.evidence': ['apstats-collecting-data', 'Phân biệt điều quan sát được với kết luận về nguyên nhân', 'Distinguish an observed difference from a causal claim'],
+  'calc.accumulate': ['apcalc-accumulation-ftc', 'Cộng tích phân có dấu vào giá trị ban đầu và kiểm tra đơn vị', 'Add the signed integral to the initial value and check units'],
+  'calc.extrema': ['apcalc-analytical-applications', 'Xét dấu đạo hàm hai bên điểm tới hạn để giải thích cực trị', 'Justify the extremum using the derivative’s sign on each side']
+};
+
+function linkReviewSkills(html, lang, d) {
+  const href = checkHref(lang, d);
+  return html.replace(/data-drill-skill="([^"]+)"/g, (tag, skill) => {
+    const [id, vi, en] = reviewSkills[skill];
+    return tag + ' data-review-url="' + esc(href(id)) + '" data-review-title="' + esc(lang === 'vi' ? vi : en) + '"';
+  });
+}
+
+function examDrillLinks(lang, d) {
+  const vi = lang === 'vi';
+  const href = checkHref(lang, d);
+  return '<section class="level lvl-exam" aria-labelledby="drills-title"><div class="level-head"><h2 id="drills-title">' +
+    (vi ? 'Luyện nhanh theo lỗi thường gặp' : 'Practise common trouble spots') + '</h2><p>' +
+    (vi ? 'Làm bài A hôm nay, thử bài B sau 3 ngày.' : 'Try A today and B in three days.') + '</p></div><div class="cards">' +
+    examDrills.map(item => '<a class="card" href="' + href(item.id) + '#practice-ab"><span class="card-num">' +
+      esc(item.exam) + ' · ' + item.mins + (vi ? ' phút' : ' min') + '</span><h3>' + esc(item[lang]) + ' →</h3></a>').join('') +
+    '</div></section>';
+}
+
 function examsPage(lang, intro) {
   const T = UI[lang], d = examsDir(lang), alt = examsDir(other(lang));
   const block = (key) => {
@@ -717,7 +751,7 @@ function examsPage(lang, intro) {
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), collectionId)) + '">' + esc(collectionTitle[lang]) + '</a></p>' +
-    ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
+    examDrillLinks(lang, d) + ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: intro.meta.title + ' | ' + site.name, description: intro.meta.description, body, wide: true, level: 'exam',
@@ -1213,11 +1247,13 @@ function lessonPage(lang, ls) {
       : '<a class="pager-next" href="' + link(gradeDir(lang, g)) + '"><small>' + esc(T.end) + '</small><span>' + esc(T.backToGrade) + '</span></a>') + '\n</nav>';
   const video = coreSkills.lessonVideo(lang, ls.id);
   const quick = checks.lesson(lang, ls.id, checkHref(lang, d));
+  const drill = examDrills.find(item => item.id === ls.id);
+  if (drill && !lessonHtml.includes('id="practice-ab"')) fail(C.rel + ': missing practice-ab anchor');
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
     video +
-    '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(lessonHtml, d, lang, C.rel) + '\n</div>\n' +
+    '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
@@ -1236,8 +1272,8 @@ function lessonPage(lang, ls) {
     math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
-    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : []),
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : []),
+    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : []),
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -1606,6 +1642,8 @@ function writeBank(lang, questionBank) {
         const re = /^:::quiz[ \t]*[^\n]*\n([\s\S]*?)^:::[ \t]*$/gm;
         let m;
         while ((m = re.exec(C.body))) {
+          // A/B rounds may rely on a table outside the quiz. Keep the pair in its lesson.
+          if (/^:::quiz[ \t]+retry[ \t]*$/m.test(m[0])) continue;
           parseQuiz(m[1]).forEach((it) => {
             if (!it.key || !it.q || (it.type !== 'sa' && it.opts.length !== 4)) return;
             if (BANK_CONTEXT.test(it.q)) return; // the question leans on another question of its own test
@@ -1684,12 +1722,15 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
   const nhDir = path.join(OUT, dir, 'bank', 'nh');
   fs.mkdirSync(nhDir, { recursive: true });
   files.forEach(([ci, items]) => {
+    // Older links, parents and worksheets use the original full chapter and offsets.
     const json = JSON.stringify({ items });
     fs.writeFileSync(path.join(nhDir, key + '-' + ci + '.json'), json);
-    if (Buffer.byteLength(json) > 2 * 1048576) warn('ngân hàng câu hỏi nh/' + key + '-' + ci + '.json nặng ' + (Buffer.byteLength(json) / 1048576).toFixed(1) + ' MB: nên chia nhỏ chương này.');
   });
   fs.writeFileSync(path.join(nhDir, key + '.json'), JSON.stringify(idx));
-  return { idx, files, total };
+  const practiceFiles = require('./practice-parts')(files, (part, json) => {
+    fs.writeFileSync(path.join(nhDir, key + '-' + part + '.json'), json);
+  });
+  return { idx, files: practiceFiles, total };
 }
 
 // a few maths tools on the home page, so they are easy to find (owner's request, 01/12/2026)
@@ -2191,6 +2232,10 @@ function writePwa() {
         const html = fs.readFileSync(f, 'utf8');
         h.update(u); h.update(html);
         if (html.includes(checks.style)) assets.add('/' + checks.style);
+        if (html.includes('assets/exam-drill.js')) {
+          assets.add('/assets/exam-drill.js');
+          assets.add('/assets/exam-drill.css');
+        }
         html.replace(/src="([^"#?]+\.(?:svg|png|jpe?g|webp|gif))"/g, (m, src) => { if (!/^[a-z]+:/.test(src)) assets.add(px.join('/', dir, src)); return m; });
         const w = gz(f); wire += w;
         return { u, w };

@@ -18,6 +18,8 @@ Underline the verb in a statistics question. Are you being asked to calculate a 
 
 ## The exam from May 2027
 
+Exam format and timing checked against College Board guidance for [AP Statistics](https://apcentral.collegeboard.org/courses/ap-statistics/exam) on 16 December 2026.
+
 First, how you will sit the exam. The whole exam is taken in the **Bluebook** app. A graphing calculator is allowed, Desmos is built into Bluebook, and a formula sheet with tables is provided. The table below shows the two sections.
 
 | Section | Questions | Time | Weight |

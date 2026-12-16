@@ -28,9 +28,11 @@ Thử đọc một câu SAT Math bằng tiếng Anh. Khoanh cụm từ cho biế
 | Bảng công thức | Các công thức hình học thông dụng có sẵn trong ứng dụng |
 | Thang điểm | 200–800 cho phần Toán |
 
-Ngoài các con số trong bảng, có hai chi tiết quyết định chiến thuật làm bài của bạn.
+**Giờ nghỉ.** Theo lịch thi tiêu chuẩn, bạn nghỉ 10 phút sau phần Đọc và Viết, trước khi bắt đầu phần Toán. Hai module Toán diễn ra liên tiếp. Nếu dùng máy tính riêng, hãy kiểm tra danh sách máy được phép dùng. Máy có chức năng CAS không được phép.
 
-**Bài thi thích ứng theo chặng.** Mọi thí sinh nhận module 1 gồm các câu dễ, trung bình và khó. Kết quả module 1 quyết định module 2 của bạn là bản khó hơn hay bản dễ hơn. Điểm cao chỉ có được khi bạn vào module 2 bản khó. Vì vậy ở module 1, hãy ưu tiên làm chính xác hơn làm nhanh.
+Đối chiếu ngày 16/12/2026 với College Board về [cấu trúc SAT](https://satsuite.collegeboard.org/sat/whats-on-the-test/structure), [máy tính được phép dùng](https://satsuite.collegeboard.org/in-school-assessments/calculator-policy) và [cách tính điểm](https://satsuite.collegeboard.org/scores/what-scores-mean/how-scores-calculated).
+
+**Bài thi thích ứng theo chặng.** Module đầu có câu dễ, vừa và khó. Kết quả phần này quyết định mức độ khó của module thứ hai. Đừng đoán điểm từ cảm giác đề khó hay dễ. Hãy dành thời gian kiểm tra các câu đã làm trong mỗi module trước khi hết giờ.
 
 **Làm sai không bị trừ điểm.** Vì vậy đừng bao giờ bỏ trống câu nào, cứ chọn một phương án hoặc điền một đáp số. Mỗi module còn có 2 câu thử nghiệm không tính điểm. Bạn không biết đó là câu nào, nên hãy coi mọi câu đều tính điểm.
 
@@ -123,3 +125,60 @@ College Board phát hành các đề luyện trọn vẹn ngay trong ứng dụn
 3. Dành mười phút khám phá Desmos: vẽ một đường thẳng, một parabol và tìm giao điểm của chúng.
 
 Vậy SAT Math gồm những gì, và ôn thế nào? Bài thi có cấu trúc rõ ràng, và kế hoạch ôn cũng vậy. Điều cần nhớ là làm đề thật sớm, ghi lại lỗi sai và quay lại chủ đề cũ đều đặn mỗi tuần. Bắt đầu từ việc đầu tiên trong danh sách là đủ.
+
+<section id="practice-ab" tabindex="-1">
+
+## Luyện nhanh SAT Math · Đọc điều kiện trước khi tính
+
+**Lượt A · 4 phút.** Đọc câu hỏi bằng tiếng Anh trước. Khoanh từ chỉ giới hạn và viết đại lượng cần tìm. Nếu phải mở gợi ý, thử làm lại sau vài ngày mà không xem bản dịch.
+
+:::solution Gợi ý tiếng Việt cho lượt A
+“At most” nghĩa là không quá. “Whole number of hours” yêu cầu số giờ nguyên. Trong câu thứ hai, hãy tìm xem năm nào được coi là mốc 100%.
+:::
+
+:::quiz retry
+::mc TH
+<span data-drill-skill="sat.bounds"></span>A bike rental costs 6 dollars plus 4 dollars per hour. A rider can spend **at most** 33 dollars. What is the greatest whole number of hours the rider can rent the bike?
+A. 8
+B. 7
+C. 6.75
+D. 6
+::key D
+Gọi $h$ là số giờ thuê. Từ $6+4h\le 33$ suy ra $h\le 6{,}75$. Thuê 6 giờ mất 30 đô la, còn 7 giờ mất 34 đô la. Nếu chọn C, em đã quên điều kiện số nguyên. B làm tròn vượt ngân sách, A bỏ qua phí ban đầu.
+
+::mc TH
+<span data-drill-skill="sat.base"></span>A club has 240 members this year, which is 20% more than last year. How many members did it have last year?
+A. 192
+B. 200
+C. 220
+D. 288
+::key B
+Gọi số thành viên năm trước là $x$. Năm nay có $1{,}2x=240$ nên $x=200$. Kiểm tra lại, 20% của 200 là 40. Nếu chọn A, em đã trừ 20% của 240, tức dùng sai mốc ban đầu.
+:::
+
+**Bước tự sửa.** Nếu bất phương trình đúng mà đáp số sai, thử cả hai số nguyên kề nhau. Nếu viết sai ngay từ đầu, hãy diễn đạt điều kiện bằng lời. Ôn [bất phương trình](lesson:sat-linear-functions-inequalities) hoặc [tỉ lệ phần trăm](lesson:sat-ratios-percentages-units) theo chỗ em vướng.
+
+<details class="drill-b" id="practice-b">
+<summary>Lượt B · 4 phút · Thử lại sau 3 ngày</summary>
+
+Đọc lại bằng tiếng Anh. Tự quyết định lần này cần làm tròn lên hay xuống.
+
+:::quiz retry
+::mc VD
+<span data-drill-skill="sat.bounds"></span>A tank holds 17 liters of water. Each full bucket adds 6 liters. The tank must contain **at least** 50 liters. What is the minimum number of full buckets to add?
+A. 5
+B. 5.5
+C. 6
+D. 9
+::key C
+“At least” nghĩa là ít nhất. Ta cần $17+6b\ge 50$, tức $b\ge 5{,}5$. Năm xô chỉ cho 47 lít, sáu xô cho 53 lít. Cần 6 xô đầy. Ở lượt A em chọn số nguyên phía dưới, còn ở đây phải chọn số phía trên.
+
+::sa VD
+<span data-drill-skill="sat.base"></span>An item sells for 84 dollars after a 30% discount. What was the original price in dollars?
+::key 120
+Số tiền 84 đô la bằng 70% giá ban đầu. Chia $84$ cho $0{,}7$ được $120$. Thử lại, $120-0{,}30\cdot120=84$. Cộng thêm 30% của giá đã giảm sẽ dùng sai mốc.
+:::
+
+</details>
+
+</section>

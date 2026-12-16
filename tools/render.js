@@ -218,7 +218,9 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
   while ((m = re.exec(text))) {
     out += parse(text.slice(last, m.index));
     let type = m[1];
-    const title = restoreCode(m[2].trim());
+    const rawTitle = restoreCode(m[2].trim());
+    const retry = type === 'quiz' && rawTitle === 'retry';
+    const title = retry ? 'test' : rawTitle;
     const body = m[3];
     if (type === 'solution') {
       out += '<details class="box box-solution"><summary>' + esc(title || SOLUTION[lang]) +
@@ -264,7 +266,12 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       out += '<aside class="box box-why prose"><h2>' + (lang === 'vi' ? 'Toán để làm gì?' : 'What is this for?') + '</h2>' + parse(body) + '</aside>';
     } else if (type === 'quiz') {
       qzNo++;
-      const L = QZ[lang], items = parseQuiz(body);
+      // Short A/B practice uses the ordinary quiz, notebook and one-mark scoring.
+      const L = retry ? { ...QZ[lang],
+        examKind: lang === 'vi' ? 'Luyện nhanh' : 'Quick practice',
+        noteTest: lang === 'vi' ? 'Làm cả hai câu rồi xem lời giải. Mỗi câu đúng được một điểm.' : 'Try both questions before checking the solutions. One point per correct answer.'
+      } : QZ[lang];
+      const items = parseQuiz(body);
       const inl = (md) => { const h = parse(md).trim(); return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 1) === -1 ? h.slice(3, -4) : h; };
       let n = 0, html = '', keys = '';
       // international practice tests (":::quiz test") keep the questions in the order written, numbered 1, 2, 3 …

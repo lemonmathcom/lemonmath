@@ -15,15 +15,17 @@ If you took the first test, try changing one habit. For instance, note when you 
 |---|---|---|
 | Questions | 22 | 22 |
 | Time | 35 minutes | 35 minutes |
-| Calculator | allowed (Desmos or your own) | allowed |
+| Calculator | Desmos or a permitted personal calculator | same as Module 1 |
 
-1. Set a timer for 35 minutes and do Module 1 without stopping. Submit it to see your score.
-2. Take a break of 10 minutes at most, then do Module 2 in another 35 minutes.
+1. Set a 35-minute timer for Module 1. When time is up, leave your answers in place and move on to Module 2. Wait until the end to check both modules.
+2. Start Module 2 immediately and work for 35 minutes. Under standard timing there is no break between the two Math modules. The 10-minute break comes after Reading and Writing, before Math.
 3. For questions where you type your own answer, enter a number: a whole number, a decimal with a point (for example `0.25`) or a negative number with a minus sign. The real test also accepts fractions such as `7/2`, so it is worth getting used to writing them.
 4. When you finish, open the answers and read the explanation for every question you missed. Then add each one to your error log: that log will show you what to revise first.
-Keep to the timing and take it seriously from the start, so that your score shows what you can really do.
 
-One thing is different from the real test. There, Module 2 adapts to how you do on Module 1. Here we keep both modules fixed, and Module 2 is a little harder than Module 1, like the harder second module you would meet on the real test. So don't be surprised if the second half feels heavier.
+
+Both practice modules are fixed. On the SAT, the difficulty of the second module depends on your performance in the first. Check that your own calculator is permitted. Calculators with computer algebra system (CAS) functionality are not allowed.
+
+Checked on 16 December 2026 against College Board guidance on [SAT structure](https://satsuite.collegeboard.org/sat/whats-on-the-test/structure), [permitted calculators](https://satsuite.collegeboard.org/in-school-assessments/calculator-policy) and [scoring](https://satsuite.collegeboard.org/scores/what-scores-mean/how-scores-calculated).
 
 ## Module 1
 
@@ -381,7 +383,7 @@ $x^2-kx+4=0$ has one solution when $k^2-16=0$, so $k=4$.
 
 ## After the test
 
-Each module is marked out of 22. The score is only half the story. The other half is in the questions you missed: each one points to a gap you can fill, and the table below shows which lesson to revise for it. A score of 18 or more in each module suggests you are ready for the hardest SAT questions. Below 12, don't be discouraged: go back to the lessons first, then take another full test.
+Count your correct answers out of 22 in each module. This practice result cannot be converted into an SAT score. Pick a question you missed or got right by guessing. Use the table to find the lesson, note the first step that gave you trouble and try a fresh question on that skill in a few days.
 
 | Question | Module 1 | Module 2 |
 |---|---|---|

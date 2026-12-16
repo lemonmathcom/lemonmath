@@ -28,6 +28,8 @@ Which one should you choose? If your school or university plan allows it and you
 
 ## The exam format (from May 2027)
 
+Exam format and timing checked against College Board guidance for [AP Calculus AB](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam) and [AP Calculus BC](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam) on 16 December 2026.
+
 In structure, the two exams are the same. The multiple-choice section is taken in the Bluebook app, and you write your free-response answers by hand in a booklet. The table shows how long each part lasts and when a calculator is allowed.
 
 | Section | Part | Questions | Time | Calculator | Weight |

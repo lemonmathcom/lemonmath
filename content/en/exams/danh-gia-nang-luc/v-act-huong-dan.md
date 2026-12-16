@@ -16,6 +16,8 @@ V-ACT is run by Vietnam National University Ho Chi Minh City. The maths section 
 
 The 2026 test has 120 four-option questions and takes 150 minutes on paper. Language has 60 questions, split equally between Vietnamese and English. Mathematics and scientific reasoning each have 30. Each reported component has a maximum of 300, out of 1,200 overall. Scoring uses item response theory, so different items can have different weights.
 
+The [VNU-HCM test structure](https://cetqa.vnuhcm.edu.vn/tin-tuc/4cau-truc-de-thi-dgnl-nam-2026-nhu-the-nao-p-200.html) and provisional schedule were checked on 16 December 2026.
+
 The provisional 2027 plan retains the paper format and structure. The first sitting is planned for 28 March 2027, with registration from 22 January to 12 February. The second is planned for 23 May, with registration from 12 to 22 April. Confirm dates through the organiser before making arrangements.
 
 ## How to prepare for the maths
@@ -78,3 +80,76 @@ A warms at $9/6=1.5$ and B at $11/10=1.1$ degrees per minute. Subtract to find $
 - [2026 specification and scoring](https://cetqa.vnuhcm.edu.vn/Files/Tai%20Nguyen/DGNL/Van%20ban%20-%20Quy%20dinh/Quyet%20dinh%20phe%20duyet%20De%20an%20to%20chuc%20Ky%20thi%20DGNL%20DHQGHCM%20nam%202026.pdf#page=9)
 
 See the [comparison and exam selection guide](lesson:dgnl-tong-quan).
+
+<section id="practice-ab" tabindex="-1">
+
+## V-ACT quick practice · Comparing rates in a table
+
+**Round A · 5 minutes.** Students chose how to revise. Each student joined only one group. These are fictional data. Find each group's success rate before you compare them.
+
+| Format | Students | Met goal | Sessions |
+|---|---:|---:|---:|
+| Online | 80 | 52 | 8 |
+| In class | 40 | 30 | 10 |
+
+:::quiz retry
+::mc TH
+<span data-drill-skill="vact.rates"></span>By how many **percentage points** did the in-class success rate exceed the online rate?
+A. 10
+B. 15.38
+C. 22
+D. 25
+::key A
+In class, $30/40=75\%$ met the goal. Online, $52/80=65\%$ did. Subtract to get $75-65=10$ percentage points. B gives the approximate relative increase by dividing the gap by the original rate. The difference in counts is 22, and 25 is the percentage who missed the goal in class.
+
+::mc VD
+<span data-drill-skill="vact.evidence"></span>Which conclusion does the table support?
+A. In-class study always works better.
+B. Two extra sessions definitely caused the difference.
+C. More online students met the goal, even though their success rate was lower.
+D. Since 52 exceeds 30, the online success rate was higher.
+::key C
+Compare counts, $52>30$, then rates, $65\%<75\%$. Students chose their group, and the groups had different numbers of sessions. We cannot isolate the effect of the teaching format or the number of sessions.
+:::
+
+**Repair the reasoning.** Write the group name next to each denominator. If you picked a claim of certainty, find a different explanation that also fits the data.
+
+<details class="drill-b" id="practice-b">
+<summary>Round B · 5 min · Try again in three days</summary>
+
+Each passenger chose one bus route. These are fictional data. Anyone who was not late was on time.
+
+| Route | Passengers | Late |
+|---|---:|---:|
+| X | 200 | 15% |
+| Y | 100 | 8% |
+
+:::quiz retry
+::mc TH
+<span data-drill-skill="vact.rates"></span>How many percentage points higher was the on-time rate for Y than for X?
+A. 3.5
+B. 7
+C. 15
+D. 22
+::key B
+The on-time rates were $100\%-8\%=92\%$ for Y and $100\%-15\%=85\%$ for X. The gap was 7 percentage points. If you got 22, you compared late passenger counts, $30-8$, instead of rates.
+
+::mc VD
+<span data-drill-skill="vact.evidence"></span>Which statement is justified?
+A. Switching everyone to Y would definitely reduce the number arriving late.
+B. More people arrived on time on X, so X had a higher on-time rate.
+C. We cannot compare rates for groups of different sizes.
+D. In this sample, Y had a higher on-time rate, but the reason is unclear.
+::key D
+On X, 170 out of 200 were on time. On Y, 92 out of 100 were. Rates account for group size. Without controlling for factors such as departure time or distance, we cannot claim that the route caused the difference.
+:::
+
+**One more step.** What percentage arrived on time across both routes?
+
+:::solution Check the combined denominator
+There were $170+92=262$ on-time passengers out of $300$, or about $87.3\%$. Averaging $85\%$ and $92\%$ would give both groups equal weight even though X had twice as many passengers.
+:::
+
+</details>
+
+</section>

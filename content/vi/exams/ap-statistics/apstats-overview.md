@@ -18,6 +18,8 @@ Mở một câu thống kê và gạch dưới động từ trong yêu cầu. Đ
 
 ## Đề thi từ tháng 5/2027
 
+Đối chiếu định dạng và thời lượng thi với hướng dẫn [AP Statistics](https://apcentral.collegeboard.org/courses/ap-statistics/exam) của College Board ngày 16/12/2026.
+
 Trước hết là chuyện bạn sẽ thi như thế nào. Toàn bộ bài thi làm trên ứng dụng **Bluebook**. Bạn được dùng máy tính đồ thị, Bluebook có sẵn Desmos, và đề có bảng công thức kèm các bảng tra. Bảng dưới đây ghi hai phần của bài thi.
 
 | Phần | Số câu | Thời gian | Tỉ trọng |

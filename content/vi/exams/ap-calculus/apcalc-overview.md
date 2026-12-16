@@ -28,6 +28,8 @@ Vậy nên chọn AB hay BC? Nếu kế hoạch học tập cho phép và bạn 
 
 ## Cấu trúc đề (từ tháng 5/2027)
 
+Đối chiếu định dạng và thời lượng thi với hướng dẫn [AP Calculus AB](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam) và [AP Calculus BC](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam) của College Board ngày 16/12/2026.
+
 Về cấu trúc, AB và BC giống nhau. Phần trắc nghiệm làm trên ứng dụng Bluebook, còn phần tự luận bạn viết tay vào tập bài làm. Bảng dưới cho biết mỗi phần dài bao lâu và khi nào được dùng máy tính.
 
 | Phần | Nhánh | Số câu | Thời gian | Máy tính | Tỉ trọng |

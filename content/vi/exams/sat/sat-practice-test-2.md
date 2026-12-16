@@ -15,15 +15,17 @@ Nếu đã làm đề trước, chọn một việc muốn thử khác đi lần
 |---|---|---|
 | Số câu | 22 | 22 |
 | Thời gian | 35 phút | 35 phút |
-| Máy tính | được dùng (Desmos hoặc máy của bạn) | được dùng |
+| Máy tính | Desmos hoặc máy cá nhân được phép dùng | như Module 1 |
 
-1. Đặt đồng hồ 35 phút và làm Module 1 liền một mạch, đừng dừng giữa chừng. Làm xong thì nộp bài để xem điểm.
-2. Nghỉ tối đa 10 phút, rồi làm Module 2 trong 35 phút tiếp theo.
+1. Đặt đồng hồ 35 phút cho Module 1. Khi hết giờ, giữ nguyên câu trả lời và chuyển sang Module 2. Để dành phần chấm và xem lời giải đến cuối buổi.
+2. Làm ngay Module 2 trong 35 phút. Theo giờ thi tiêu chuẩn, hai module Toán nối tiếp nhau. Khoảng nghỉ 10 phút nằm giữa phần Đọc và Viết và phần Toán.
 3. Với câu tự điền đáp số, bạn nhập một số: số nguyên, số thập phân hoặc số âm (ở đây nhập dấu phẩy hay dấu chấm đều được). Chỗ này nhiều bạn hay quên: trong đề thật, SAT dùng dấu chấm, ví dụ `0.25`, và chấp nhận cả phân số như `7/2`. Nên làm quen với cách viết đó ngay từ bây giờ.
 4. Làm xong, mở phần đáp án. Đọc kĩ lời giải của mọi câu sai rồi ghi vào sổ lỗi sai. Chính cuốn sổ này sẽ chỉ cho bạn nên ôn gì trước.
-Bạn bấm giờ và làm nghiêm túc ngay từ đầu thì điểm số mới cho thấy đúng sức của mình.
 
-Có một điểm khác với đề thật mà bạn nên biết. Ở đề thật, Module 2 thay đổi theo kết quả Module 1. Ở đây ta không làm vậy: cả hai module đều cố định, và Module 2 khó hơn Module 1 một chút, giống như module 2 bản khó của đề thật. Vì thế, đừng giật mình nếu nửa sau thấy nặng tay hơn.
+
+Hai module của đề luyện này cố định. Trong kì thi SAT, độ khó của module thứ hai phụ thuộc vào kết quả module đầu. Nếu mang máy tính riêng, hãy kiểm tra mẫu máy được phép dùng. Máy có chức năng đại số máy tính (CAS) không được phép.
+
+Đối chiếu ngày 16/12/2026 với College Board về [cấu trúc SAT](https://satsuite.collegeboard.org/sat/whats-on-the-test/structure), [máy tính được phép dùng](https://satsuite.collegeboard.org/in-school-assessments/calculator-policy) và [cách tính điểm](https://satsuite.collegeboard.org/scores/what-scores-mean/how-scores-calculated).
 
 ## Module 1
 
@@ -381,7 +383,7 @@ $x^2-kx+4=0$ có một nghiệm khi $k^2-16=0$, nên $k=4$.
 
 ## Sau khi làm đề
 
-Mỗi module được chấm trên 22 câu. Điểm số chỉ là một nửa câu chuyện. Nửa còn lại nằm ở những câu sai: mỗi câu sai cho bạn biết một chỗ còn hổng, và bảng dưới đây chỉ ra bài nào cần ôn lại cho từng câu. Nếu đạt từ 18 câu trở lên ở mỗi module, bạn đã sẵn sàng với những câu khó nhất của SAT. Nếu dưới 12 câu, đừng nản: hãy quay lại các bài học trước, rồi hẵng làm đề mới.
+Đếm số câu đúng trên 22 ở từng module. Đây là kết quả luyện tập, không quy đổi sang thang điểm SAT. Chọn một câu sai hoặc một câu đúng nhờ đoán. Dùng bảng dưới để tìm bài cần ôn, ghi lại bước đầu tiên còn vướng rồi thử một câu mới cùng kĩ năng sau vài ngày.
 
 | Câu | Module 1 | Module 2 |
 |---|---|---|

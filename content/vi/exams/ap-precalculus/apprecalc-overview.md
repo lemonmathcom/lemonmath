@@ -18,6 +18,8 @@ Thử mô tả cùng một hàm số bằng một bảng giá trị, một đồ
 
 ## Đề thi từ tháng 5/2027
 
+Đối chiếu định dạng và thời lượng thi với hướng dẫn [AP Precalculus](https://apcentral.collegeboard.org/courses/ap-precalculus/exam) của College Board ngày 16/12/2026.
+
 Bảng dưới đây cho thấy từng phần của đề. Từ tháng 5/2027, đề thi theo hình thức **kết hợp (hybrid)**: bạn làm phần trắc nghiệm trên ứng dụng Bluebook và viết tay phần tự luận. Hãy để ý cột máy tính: có phần cấm hẳn, có phần bắt buộc dùng.
 
 | | Phần | Số câu | Thời gian | Máy tính | Tỉ trọng |

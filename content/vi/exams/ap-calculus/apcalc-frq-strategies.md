@@ -12,7 +12,7 @@ type: guide
 - Tránh các lỗi trình bày làm mất điểm dù phần toán đã đúng.
 :::
 
-Bạn đã bao giờ làm đúng toán mà vẫn bị trừ điểm chưa? Ở phần tự luận AP Calculus, chuyện đó xảy ra thường xuyên. Phần này chiếm một nửa điểm: sáu câu, mỗi câu chín điểm. Khác với trắc nghiệm, mỗi điểm ở đây gắn với một điều bạn viết ra giấy. Nhiều bạn hiểu giải tích nhưng mất điểm vì cách trình bày, và cách khắc phục khá cụ thể: biết người chấm tìm gì, rồi tập viết đúng điều đó. Mọi điều trong bài đều lấy từ hướng dẫn làm bài và hướng dẫn chấm công bố trên AP Central. Bạn nên tự đọc hướng dẫn chấm của vài câu gần đây để thấy tận mắt.
+Bạn đã bao giờ làm đúng toán mà vẫn bị trừ điểm chưa? Ở phần tự luận AP Calculus, chuyện đó xảy ra thường xuyên. Phần này chiếm một nửa điểm: sáu câu, mỗi câu chín điểm. Khác với trắc nghiệm, mỗi điểm ở đây gắn với một điều bạn viết ra giấy. Nhiều bạn hiểu giải tích nhưng mất điểm vì cách trình bày, và cách khắc phục khá cụ thể: biết người chấm tìm gì, rồi tập viết đúng điều đó. Hãy tham khảo [hướng dẫn chấm và bài mẫu của AP Central](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions). Bài luyện cuối trang dùng tiêu chí riêng của Lemonmath. Bạn nên tự đọc hướng dẫn chấm của vài câu gần đây để thấy tận mắt.
 
 Che lời giải của bạn, chỉ để lộ kết luận về cực đại. Nếu người chấm hỏi “Dựa vào đâu?”, bạn sẽ chỉ vào dòng nào trong bài làm?
 
@@ -108,3 +108,48 @@ Những lỗi này đều sửa được bằng thói quen, không cần học t
 :::
 
 Trên AP Central, trang kì thi AP Calculus AB và AP Calculus BC có các câu tự luận đã công bố của nhiều năm, kèm hướng dẫn chấm và bài làm mẫu. Khi luyện, hãy dùng hướng dẫn chấm để xem từng bước được tính điểm thế nào. Quay lại câu hỏi ban đầu: làm đúng toán mà vẫn mất điểm là chuyện có thật, nhưng cũng là chuyện luyện được. Hãy nhớ một điều: mỗi điểm gắn với một điều bạn viết ra. Chọn một câu, bấm giờ và bắt đầu từ tuần này.
+
+<section id="practice-ab" tabindex="-1">
+
+## Luyện nhanh AP Calculus · Tự chấm lời giải về cực trị
+
+**Lượt A · 7 phút.** Viết lời giải trên giấy, gồm cả đơn vị và lý do. Mở hướng dẫn sau khi viết xong. Mỗi bước đủ ý được một điểm luyện tập. Đây là thang bốn điểm do Lemonmath tự soạn, không phải thang chấm chính thức của AP. Các dấu chọn chỉ dùng trên trang này.
+
+Một bể ban đầu chứa 10 lít nước. Trong khoảng $0\le t\le 4$ phút, tốc độ thay đổi lượng nước trong bể là $r(t)=6-2t$ lít/phút. Sau 4 phút, bể chứa bao nhiêu lít? Lúc nào lượng nước trong bể lớn nhất trên khoảng thời gian đã cho? Giải thích.
+
+<div class="drill-mark">
+
+:::solution Đối chiếu và tự chấm lượt A
+1. <span data-drill-skill="calc.accumulate"></span>Lập đúng biểu thức cho lượng nước cuối kì, $V(4)=10+\int_0^4(6-2t)\,dt$.
+2. <span data-drill-skill="calc.accumulate"></span>Tính được $V(4)=10+24-16=18$ lít, có đơn vị.
+3. <span data-drill-skill="calc.extrema"></span>Tìm được thời điểm $t=3$ phút từ $r(t)=0$.
+4. <span data-drill-skill="calc.extrema"></span>Nêu được $r(t)>0$ trước phút thứ 3 và $r(t)<0$ sau đó, nên lượng nước tăng rồi giảm. Cũng có thể so sánh $V(0)=10$, $V(3)=19$ và $V(4)=18$.
+
+**Bài được 3/4.** “$V(4)=10+\int_0^4(6-2t)\,dt=18$ lít. Lượng nước lớn nhất lúc $t=3$ phút vì $r(3)=0$.” Bài này dừng ở bước 3. Tốc độ bằng 0 tại một điểm chưa cho biết hàm đạt cực đại hay cực tiểu.
+:::
+
+</div>
+
+**Bước tự sửa.** Che phần trên và viết một câu giải thích bằng tiếng Anh, bắt đầu bằng “The amount of water increases until…”. Nếu quên lượng nước ban đầu, hãy ôn [tích lũy và định lý cơ bản](lesson:apcalc-accumulation-ftc).
+
+<details class="drill-b" id="practice-b">
+<summary>Lượt B · 7 phút · Thử lại sau 3 ngày</summary>
+
+Một chất điểm xuất phát từ $x(0)=12$ mét. Đồ thị vận tốc theo thời gian gồm hai đoạn thẳng nối lần lượt $(0,-4)$, $(2,0)$ và $(5,3)$. Thời gian tính bằng giây, vận tốc tính bằng mét/giây. Tìm $x(5)$ và thời điểm vị trí nhỏ nhất trên $[0,5]$. Giải thích.
+
+<div class="drill-mark">
+
+:::solution Đối chiếu và tự chấm lượt B
+1. <span data-drill-skill="calc.accumulate"></span>Tính diện tích có dấu của hai tam giác, $-\frac{2\cdot4}{2}+\frac{3\cdot3}{2}=-4+4{,}5=0{,}5$ mét.
+2. <span data-drill-skill="calc.accumulate"></span>Cộng vị trí ban đầu để được $x(5)=12+0{,}5=12{,}5$ mét.
+3. <span data-drill-skill="calc.extrema"></span>Xác định thời điểm vị trí nhỏ nhất là $t=2$ giây.
+4. <span data-drill-skill="calc.extrema"></span>Giải thích rằng vận tốc chuyển từ âm sang dương nên vị trí giảm rồi tăng. Hoặc so sánh $x(0)=12$, $x(2)=8$ và $x(5)=12{,}5$.
+
+Nếu ra $8{,}5$ mét, em đã tính quãng đường. Nếu ra $0{,}5$ mét, em mới tính độ dịch chuyển. Câu hỏi yêu cầu vị trí cuối.
+:::
+
+</div>
+
+</details>
+
+</section>

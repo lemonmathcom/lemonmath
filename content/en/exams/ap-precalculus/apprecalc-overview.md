@@ -18,6 +18,8 @@ Try representing one function with a table, a graph and a formula. Which took lo
 
 ## The exam from May 2027
 
+Exam format and timing checked against College Board guidance for [AP Precalculus](https://apcentral.collegeboard.org/courses/ap-precalculus/exam) on 16 December 2026.
+
 The table below shows each part of the exam. From May 2027 the exam is **hybrid**: you answer the multiple-choice section in the Bluebook app and write the free-response answers by hand. Look at the calculator column: some parts forbid a calculator and some require one.
 
 | | Part | Questions | Time | Calculator | Weight |
