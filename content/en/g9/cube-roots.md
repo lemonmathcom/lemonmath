@@ -440,6 +440,15 @@ So $34$ integers $x$ satisfy the condition.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sqrt[3]{8}=?$
+= $2$
+? Fill the gap. $\sqrt[3]{-27}=?$
+= $-3$
+? Fill the gap. $\sqrt[3]{0}=?$
+= $0$
+:::
+
 :::quiz
 ::mc NB
 $\sqrt[3]{-27}$ equals

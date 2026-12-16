@@ -408,6 +408,15 @@ So the system has the unique solution $(x, y)=(3, 2)$.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $x+y=8,\ x-y=2\Rightarrow 2x=?$
+= $10$
+? Fill the gap. $2x=10\Rightarrow x=?$
+= $5$
+? Fill the gap. $5+y=8\Rightarrow y=?$
+= $3$
+:::
+
 :::quiz
 ::mc TH
 The solution of $\begin{cases} x+y=5\\ x-y=3 \end{cases}$ is

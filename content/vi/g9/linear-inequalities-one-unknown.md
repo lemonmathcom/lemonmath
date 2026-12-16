@@ -433,6 +433,15 @@ Vậy phải gọi ít nhất $23$ phút trong một tháng thì gói B rẻ hơ
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $2x<6\Rightarrow x\ ?\ 3$
+= $<$
+? Điền dấu hoặc số thích hợp. $-x>2\Rightarrow x\ ?\ -2$
+= $<$
+? Điền dấu hoặc số thích hợp. $x-4\ge 1\Rightarrow x\ ?\ 5$
+= $\ge$
+:::
+
 :::quiz
 ::mc NB
 Bất phương trình nào là bất phương trình bậc nhất một ẩn?

@@ -393,6 +393,15 @@ Vậy $a^2+b^2+2\ge2(a+b)$ với mọi số $a$, $b$; dấu bằng xảy ra khi 
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $a<b\Rightarrow a+3\ ?\ b+3$
+= $<$
+? Điền dấu hoặc số thích hợp. $a<b\Rightarrow -a\ ?\ -b$
+= $>$
+? Điền dấu hoặc số thích hợp. $a\le b\Rightarrow 2a\ ?\ 2b$
+= $\le$
+:::
+
 :::quiz
 ::mc NB
 "$x$ không vượt quá $5$" được viết là

@@ -446,6 +446,15 @@ So $C=2\sqrt3$.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $\sqrt{12}=?\sqrt3$
+= $2$
+? Fill the gap. $3\sqrt5-\sqrt5=?\sqrt5$
+= $2$
+? Fill the gap. $\sqrt{18}+\sqrt2=?\sqrt2$
+= $4$
+:::
+
 :::quiz
 ::mc TH
 $\sqrt{72}$ equals

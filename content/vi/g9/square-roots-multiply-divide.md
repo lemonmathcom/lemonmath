@@ -440,6 +440,15 @@ Vậy $A=2$.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt{4\cdot9}=?$
+= $6$
+? Điền dấu hoặc số thích hợp. $\sqrt{25/16}=?$
+= $5/4$
+? Điền dấu hoặc số thích hợp. $\sqrt2\cdot\sqrt8=?$
+= $4$
+:::
+
 :::quiz
 ::mc TH
 $\sqrt{0{,}4\cdot90}$ bằng

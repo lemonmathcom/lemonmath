@@ -460,6 +460,15 @@ Vậy $x=3$.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt{49}=?$
+= $7$
+? Điền dấu hoặc số thích hợp. $\sqrt{(-3)^2}=?$
+= $3$
+? Điền điều kiện xác định. $\sqrt{x+2}\Rightarrow x\ge ?$
+= $-2$
+:::
+
 :::quiz
 ::mc NB
 Căn bậc hai số học của $49$ là

@@ -393,6 +393,15 @@ So $a^2+b^2+2\ge2(a+b)$ for all numbers $a$, $b$; equality holds when $a=b=1$.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $a<b\Rightarrow a+3\ ?\ b+3$
+= $<$
+? Fill the gap. $a<b\Rightarrow -a\ ?\ -b$
+= $>$
+? Fill the gap. $a\le b\Rightarrow 2a\ ?\ 2b$
+= $\le$
+:::
+
 :::quiz
 ::mc NB
 "$x$ does not exceed $5$" is written

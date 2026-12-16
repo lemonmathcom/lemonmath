@@ -364,6 +364,15 @@ So there are two ways to buy: $5$ stickers at $3$ thousand đồng and $5$ at $5
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $2(1)+3(2)=?$
+= $8$
+? Fill the gap. $x+y=7,\ x=2\Rightarrow y=?$
+= $5$
+? Fill the gap. $(x,y)=(3,1)\Rightarrow x-y=?$
+= $2$
+:::
+
 :::quiz
 ::mc NB
 Which of these is a linear equation in two unknowns?
