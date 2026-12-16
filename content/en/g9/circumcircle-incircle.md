@@ -388,6 +388,15 @@ So $r=4$ cm.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $6/2=?$
+= $3$
+? Fill the gap. $3^2+4^2=?$
+= $25$
+? Fill the gap. $\sqrt{25}/2=?$
+= $5/2$
+:::
+
 :::quiz
 ::mc NB
 The circumcentre of a triangle is the point where the three lines of which kind meet?

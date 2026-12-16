@@ -377,6 +377,15 @@ Vậy nhóm A có $64$ người, nhóm B có $32$ người, nhóm C có $24$ ng�
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $3/12=?\%$
+= $25$
+? Điền dấu hoặc số thích hợp. $0{,}4=?\%$
+= $40$
+? Điền dấu hoặc số thích hợp. $100\%-35\%=?$
+= $65\%$
+:::
+
 :::quiz
 ::mc TH
 Một giá trị có tần số $9$ trong mẫu dữ liệu cỡ $36$. Tần số tương đối của giá trị đó là

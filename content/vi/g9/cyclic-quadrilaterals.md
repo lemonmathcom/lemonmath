@@ -351,6 +351,15 @@ Vậy $ABCD$ là hình thang cân có diện tích $289$ cm².
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $180^\circ-110^\circ=?$
+= $70^\circ$
+? Điền dấu hoặc số thích hợp. $180^\circ-75^\circ=?$
+= $105^\circ$
+? Điền dấu hoặc số thích hợp. $90^\circ+90^\circ=?$
+= $180^\circ$
+:::
+
 :::quiz
 ::mc NB
 Tứ giác $ABCD$ nội tiếp đường tròn có $\widehat{A}=65^\circ$. Số đo $\widehat{C}$ là

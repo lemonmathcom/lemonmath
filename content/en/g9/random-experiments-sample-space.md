@@ -370,6 +370,15 @@ So there are $12$ outcomes.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $2\cdot2=?$
+= $4$
+? Fill the gap. $2\cdot6=?$
+= $12$
+? Fill the gap. $6^2=?$
+= $36$
+:::
+
 :::quiz
 ::mc NB
 A dice is rolled. The number of elements in the sample space is

@@ -374,6 +374,15 @@ Vậy các giá trị $1, 2, 3$ có tần số lần lượt là $4, 3, 8$.
 
 ## Kiểm tra mini
 
+:::warmup
+? Số $2$ xuất hiện mấy lần trong dãy $2,1,2,3$?
+= $2$
+? Điền dấu hoặc số thích hợp. $1+2+2+3=?$
+= $8$
+? Điền dấu hoặc số thích hợp. $8/4=?$
+= $2$
+:::
+
 :::quiz
 ::mc NB
 Cho mẫu dữ liệu $3, 5, 4, 5, 2, 5, 4, 3, 5, 1$. Tần số của giá trị $5$ là

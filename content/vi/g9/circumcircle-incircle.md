@@ -388,6 +388,15 @@ Vậy $r=4$ cm.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $6/2=?$
+= $3$
+? Điền dấu hoặc số thích hợp. $3^2+4^2=?$
+= $25$
+? Điền dấu hoặc số thích hợp. $\sqrt{25}/2=?$
+= $5/2$
+:::
+
 :::quiz
 ::mc NB
 Tâm đường tròn ngoại tiếp một tam giác là giao điểm của ba đường

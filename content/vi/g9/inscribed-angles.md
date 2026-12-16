@@ -358,6 +358,15 @@ Vậy $IC=3$ cm và $ID=8$ cm.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $60^\circ/2=?$
+= $30^\circ$
+? Điền dấu hoặc số thích hợp. $2\cdot45^\circ=?$
+= $90^\circ$
+? Điền dấu hoặc số thích hợp. $180^\circ/2=?$
+= $90^\circ$
+:::
+
 :::quiz
 ::mc NB
 Góc nội tiếp chắn cung có số đo $100^\circ$ có số đo là

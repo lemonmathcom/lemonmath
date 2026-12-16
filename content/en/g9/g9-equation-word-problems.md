@@ -352,6 +352,15 @@ So the new ticket price is $40$ thousand dong.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $x(x+1)=12\Rightarrow x^2+x=?$
+= $12$
+? Fill the gap. $3\cdot4=?$
+= $12$
+? Fill the gap. $(-4)(-3)=?$
+= $12$
+:::
+
 :::quiz
 ::mc TH
 The product of two consecutive natural numbers is $110$. If the smaller number is $x$, which equation is correct?

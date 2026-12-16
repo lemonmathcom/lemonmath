@@ -352,6 +352,15 @@ Vậy giá vé mới là $40$ nghìn đồng.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $x(x+1)=12\Rightarrow x^2+x=?$
+= $12$
+? Điền dấu hoặc số thích hợp. $3\cdot4=?$
+= $12$
+? Điền dấu hoặc số thích hợp. $(-4)(-3)=?$
+= $12$
+:::
+
 :::quiz
 ::mc TH
 Hai số tự nhiên liên tiếp có tích bằng $110$. Gọi số nhỏ là $x$, phương trình nào sau đây đúng?

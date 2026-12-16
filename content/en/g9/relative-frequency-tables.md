@@ -377,6 +377,15 @@ So group A has $64$ people, group B $32$ and group C $24$.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $3/12=?\%$
+= $25$
+? Fill the gap. $0.4=?\%$
+= $40$
+? Fill the gap. $100\%-35\%=?$
+= $65\%$
+:::
+
 :::quiz
 ::mc TH
 A value has frequency $9$ in a data set of size $36$. The relative frequency of that value is

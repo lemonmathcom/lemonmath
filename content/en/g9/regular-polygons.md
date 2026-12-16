@@ -372,6 +372,15 @@ So the side of the regular octagon is $10\sqrt2-10\approx4.14$ cm.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $360^\circ/6=?$
+= $60^\circ$
+? Fill the gap. $180^\circ-60^\circ=?$
+= $120^\circ$
+? Fill the gap. $360^\circ/4=?$
+= $90^\circ$
+:::
+
 :::quiz
 ::mc NB
 Each angle of a regular hexagon is

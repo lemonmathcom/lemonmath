@@ -376,6 +376,15 @@ Vậy có $24+21=45$ số liệu thuộc $[20; 40)$ (hai nhóm giữa).
 
 ## Kiểm tra mini
 
+:::warmup
+? Đúng hay sai? $12\in[10,15)$
+= Đúng.
+? Đúng hay sai? $15\in[10,15)$
+= Sai.
+? Điền dấu hoặc số thích hợp. $15-10=?$
+= $5$
+:::
+
 :::quiz
 ::mc TH
 Với các nhóm $[145; 150)$, $[150; 155)$, $[155; 160)$, số liệu $155$ thuộc nhóm

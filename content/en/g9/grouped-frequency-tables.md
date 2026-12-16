@@ -376,6 +376,15 @@ So $24+21=45$ data values lie in $[20, 40)$ (the two middle classes).
 
 ## Mini test
 
+:::warmup
+? True or false? $12\in[10,15)$
+= True.
+? True or false? $15\in[10,15)$
+= False.
+? Fill the gap. $15-10=?$
+= $5$
+:::
+
 :::quiz
 ::mc TH
 With the classes $[145, 150)$, $[150, 155)$, $[155, 160)$, the value $155$ belongs to

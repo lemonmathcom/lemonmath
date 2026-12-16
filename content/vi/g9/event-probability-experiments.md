@@ -341,6 +341,15 @@ Vậy xác suất cần tìm là $\dfrac29$.
 
 ## Kiểm tra mini
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $3/6=?\%$
+= $50$
+? Điền dấu hoặc số thích hợp. $1-\frac13=?$
+= $\frac23$
+? Điền dấu hoặc số thích hợp. $0\le P(A)\le ?$
+= $1$
+:::
+
 :::quiz
 ::mc TH
 Gieo một con xúc xắc cân đối. Xác suất để xuất hiện mặt có số chấm lẻ là

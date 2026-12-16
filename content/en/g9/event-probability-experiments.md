@@ -343,6 +343,15 @@ So the required probability is $\dfrac29$.
 
 ## Mini test
 
+:::warmup
+? Fill the gap. $3/6=?\%$
+= $50$
+? Fill the gap. $1-\frac13=?$
+= $\frac23$
+? Fill the gap. $0\le P(A)\le ?$
+= $1$
+:::
+
 :::quiz
 ::mc TH
 A fair dice is rolled. The probability of getting an odd number is
