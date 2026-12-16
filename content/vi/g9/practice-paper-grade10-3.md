@@ -291,6 +291,15 @@ Khai triển: $(x+y+z)\left(\dfrac1x+\dfrac1y+\dfrac1z\right)=3+\left(\dfrac xy+
 
 ## Bài kiểm tra nhanh
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt{36/4}=?$
+= $3$
+? Điền dấu hoặc số thích hợp. $x^2=9,\ x>0\Rightarrow x=?$
+= $3$
+? Điền dấu hoặc số thích hợp. $360^\circ/8=?$
+= $45^\circ$
+:::
+
 :::quiz
 ::mc VD
 Giá trị của $A=\sqrt{7-4\sqrt3}+\sqrt{12}$ là

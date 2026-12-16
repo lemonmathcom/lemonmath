@@ -288,6 +288,15 @@ Với $x>1$, tìm giá trị nhỏ nhất của $B=x+\dfrac4{x-1}$.
 
 ## Bài kiểm tra nhanh
 
+:::warmup
+? Điền dấu hoặc số thích hợp. $\sqrt[3]{125}=?$
+= $5$
+? Điền dấu hoặc số thích hợp. $(x-3)^2=0\Rightarrow x=?$
+= $3$
+? Điền dấu hoặc số thích hợp. $2\pi\cdot3=?$
+= $6\pi$
+:::
+
 :::quiz
 ::mc NB
 Với $x=16$, giá trị của $P=\dfrac{\sqrt x}{\sqrt x+2}$ là
