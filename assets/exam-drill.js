@@ -51,12 +51,18 @@
       const attempted = rows.filter(row => row.dataset.type === 'sa' ?
         row.querySelector('input').value.trim() : row.querySelector('input:checked'));
       showReview(panel, attempted.filter(row => row.classList.contains('qz-no')), attempted.length < rows.length);
-      if (attempted.length === rows.length && !roundB.contains(quiz)) suggestDate();
+      if (attempted.length === rows.length) {
+        if (roundB.contains(quiz)) finish();
+        else suggestDate();
+      }
     });
     quiz.querySelector('.qz-retry').addEventListener('click', function () {
       panel.hidden = true;
       panel.replaceChildren();
-      if (!roundB.contains(quiz)) note.hidden = true;
+      if (!roundB.contains(quiz)) {
+        note.hidden = true;
+        drill.dispatchEvent(new Event('lm-review-reset'));
+      }
     });
   });
   drill.querySelectorAll('.drill-mark ol').forEach(function (list) {
@@ -85,6 +91,7 @@
     const assess = function () {
       showReview(panel, points.filter(p => !p.checked).map(p => p.closest('li')), false);
       if (!roundB.contains(list)) suggestDate();
+      else finish();
     };
     review.addEventListener('click', assess);
     list.addEventListener('change', function () { if (!panel.hidden) assess(); });
@@ -95,15 +102,21 @@
   // Suggest a date on completion, without saving the learner's responses.
   const roundB = drill.querySelector('.drill-b');
   const note = document.createElement('p');
+  note.dataset.suggestDate = '';
   note.setAttribute('role', 'status');
   note.hidden = true;
   roundB.before(note);
+  function finish() {
+    note.hidden = true;
+    drill.dispatchEvent(new Event('lm-review-complete'));
+  }
   function suggestDate() {
     const next = new Date();
     next.setDate(next.getDate() + 3);
     note.textContent = (vi ? 'Ngày gợi ý làm lượt B: ' : 'Suggested date for round B: ') +
       next.toLocaleDateString(vi ? 'vi-VN' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
     note.hidden = false;
+    drill.dispatchEvent(new Event('lm-review-offer'));
   }
   const first = drill.querySelector('.drill-mark ol');
   if (first) first.addEventListener('change', suggestDate, { once: true });

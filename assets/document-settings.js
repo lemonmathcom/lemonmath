@@ -375,7 +375,7 @@
     return ready.then(() => nativeFooter(info, foot));
   }
 
-  let pageFooterReady = Promise.resolve();
+  let pageFooterReady;
   function preparePageFooter() {
     const target = document.querySelector('.ws-sheet') || document.body;
     const credit = document.body.dataset.docCredit || '';
@@ -520,9 +520,15 @@
   }
 
   for (const button of document.querySelectorAll('.print-lesson, .foot-print')) button.after(footerToggle());
-  // The progress page only needs a printable footer when the user chooses Print.
-  if (document.getElementById('jr-app')) window.addEventListener('beforeprint', preparePageFooter, { once: true });
+  // Keep the footer options visible. Build the QR code only on print intent.
+  const ensureFooter = () => pageFooterReady || preparePageFooter();
+  if (document.currentScript.hasAttribute('data-print-on-demand')) {
+    window.addEventListener('beforeprint', ensureFooter);
+    window.addEventListener('keydown', e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'p') ensureFooter();
+    });
+  } else if (document.getElementById('jr-app')) window.addEventListener('beforeprint', preparePageFooter, { once: true });
   else preparePageFooter();
   window.lmDocument = { settings, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord,
-    footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, renderExportMath, pageFooterReady: () => pageFooterReady, text: T };
+    footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, renderExportMath, pageFooterReady: ensureFooter, text: T };
 })();

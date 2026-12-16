@@ -1,0 +1,39 @@
+#exam-diagnostic { max-width: 48rem; margin-inline: auto; }
+#exam-diagnostic h1 { font-size: clamp(1.65rem,5vw,2.45rem); line-height: 1.2; }
+#exam-diagnostic :is(fieldset, .dx-report, .dx-picks, input) { scroll-margin-top: 7rem; }
+#exam-diagnostic [hidden] { display: none; }
+.dx-picks, .dx-tools, .dx-end { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 1.2rem; align-items: center; }
+.dx-picks button {
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 2rem;
+  padding: .6rem 1rem; min-height: 44px; font: inherit; font-size: .94rem; font-weight: 700; cursor: pointer;
+}
+.dx-picks button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
+.dx-tools { justify-content: space-between; padding-block: .6rem; border-block: 1px solid var(--line); }
+.dx-tools output { font-weight: 700; }
+.dx-question, .dx-report {
+  min-width: 0; margin: 1.1rem 0; padding: 1rem; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--r); line-height: 1.65;
+}
+.dx-question legend { float: left; width: 100%; padding: 0 0 .65rem; font-weight: 600; }
+.dx-question label { clear: both; display: flex; align-items: flex-start; min-height: 44px; gap: .7rem; padding: .55rem; border-radius: .8rem; cursor: pointer; }
+.dx-question label:has(input:checked) { background: #ffedac; color: #282413; }
+.dx-question input { flex: none; width: 1.2rem; height: 1.2rem; margin: .16rem 0 0; accent-color: #67309e; }
+.dx-question summary { padding: .65rem 0; cursor: pointer; font-weight: 700; }
+.dx-question[data-mark=right] { border-left: 5px solid #269660; }
+.dx-question[data-mark=wrong] { border-left: 5px solid #dd6250; }
+.dx-question[data-mark=blank] { border-style: dashed; }
+.dx-report { border: 2px solid var(--lvl-ink); }
+.dx-report h2 { margin-top: 0; }
+#exam-diagnostic a { color: var(--lvl-ink); text-decoration: underline; text-underline-offset: .2em; }
+.dx-report li { margin-block: .5rem; }
+.dx-drill { display: inline-block; font-weight: 700; margin-bottom: 1rem; }
+@media (max-width: 520px) {
+  .dx-picks { display: grid; grid-template-columns: 1fr 1fr; }
+  .dx-picks button { padding-inline: .4rem; }
+  .dx-question { padding: .75rem; }
+}
+@media print {
+  .dx-end, .dx-tools, .dx-picks, .dx-report, .dx-drill, .dx-question details { display: none !important; }
+  .dx-question { break-inside: avoid; padding: 0; border: none !important; }
+  .dx-question label { padding: 0; min-height: 0; }
+}

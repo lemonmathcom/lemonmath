@@ -527,7 +527,9 @@ function shell(o) {
     ...['600', '700'].flatMap((w) => ['latin'].concat(lang === 'vi' ? ['vietnamese'] : []).map((sub) =>
       '<link rel="preload" as="font" type="font/woff2" crossorigin href="' + A('assets/fonts/be-vietnam-pro-' + sub + '-' + w + '-normal.woff2') + '">')),
     ...(o.styles || []).map((file) => '<link rel="stylesheet" href="' + A(file) + '">'),
-    '<link rel="stylesheet" href="' + A('assets/document-settings.css') + '"><script src="' + A('assets/document-parts.js') + '" defer></script><script src="' + A('assets/document-settings.js') + '" defer></script>',
+    '<link rel="stylesheet" href="' + A('assets/document-settings.css') + '">' +
+      (o.lightPrint ? '' : '<script src="' + A('assets/document-parts.js') + '" defer></script>') +
+      '<script src="' + A('assets/document-settings.js') + '" defer' + (o.lightPrint ? ' data-print-on-demand' : '') + '></script>',
     o.math ? '<link rel="stylesheet" href="' + A('assets/katex/katex.min.css') + '">' : '',
     '<script>(function(){var r=document.documentElement;r.classList.add("js");if("serviceWorker"in navigator&&"caches"in window)r.classList.add("sw");try{var t=localStorage.getItem("lm-theme");if(t)r.setAttribute("data-theme",t)}catch(e){}})()</script>'
   ].concat((o.jsonld || []).map(ldTag)).filter(Boolean).join('\n');
@@ -723,21 +725,37 @@ const reviewSkills = {
   'calc.extrema': ['apcalc-analytical-applications', 'Xét dấu đạo hàm hai bên điểm tới hạn để giải thích cực trị', 'Justify the extremum using the derivative’s sign on each side']
 };
 
-function linkReviewSkills(html, lang, d) {
+function linkReviewSkills(html, lang, d, id) {
   const href = checkHref(lang, d);
+  html = html.replace('id="practice-ab"', 'id="practice-ab" data-exam-id="' + esc(id) + '"');
   return html.replace(/data-drill-skill="([^"]+)"/g, (tag, skill) => {
     const [id, vi, en] = reviewSkills[skill];
     return tag + ' data-review-url="' + esc(href(id)) + '" data-review-title="' + esc(lang === 'vi' ? vi : en) + '"';
   });
 }
 
+const diagnosticDir = lang => px.join(examsDir(lang), lang === 'vi' ? 'chan-doan' : 'diagnostic');
+const diagnosticTitle = lang => lang === 'vi' ? 'Chẩn đoán kỹ năng ôn thi' : 'Exam skills check';
+function diagnosticPage(lang) {
+  const d = diagnosticDir(lang), altDir = diagnosticDir(other(lang));
+  const title = diagnosticTitle(lang);
+  const body = '<nav class="crumbs"><a href="' + relDir(d, examsDir(lang)) + '">' + esc(UI[lang].examsNav) + '</a><span>›</span>' +
+    esc(title) + '</nav>' + require('./exam-diagnostic').diagnostic(lang, reviewSkills, checkHref(lang, d)) + pageActions(lang, d);
+  put(lang, d, altDir, shell({
+    lang, dir: d, altDir, title: title + ' | ' + site.name, body, level: 'exam', lightPrint: true, noCalc: true,
+    description: lang === 'vi' ? 'Thử 12 câu SAT Math, V-ACT và AP Calculus để chọn kỹ năng cần ôn. Có lời giải từng câu.' :
+      'Try 12 SAT Math, V-ACT and AP Calculus questions with worked answers and a suggested review plan.',
+    scripts: ['assets/exam-diagnostic.js'], styles: ['assets/exam-diagnostic.css']
+  }), isoDay(gitDate('tools/exam-diagnostic.js')));
+}
+
 function examDrillLinks(lang, d) {
   const vi = lang === 'vi';
   const href = checkHref(lang, d);
-  return '<section class="level lvl-exam" aria-labelledby="drills-title"><div class="level-head"><h2 id="drills-title">' +
+  return '<section class="level lvl-exam" data-exam-hub aria-labelledby="drills-title"><div class="level-head"><h2 id="drills-title">' +
     (vi ? 'Luyện nhanh theo lỗi thường gặp' : 'Practise common trouble spots') + '</h2><p>' +
     (vi ? 'Làm bài A hôm nay, thử bài B sau 3 ngày.' : 'Try A today and B in three days.') + '</p></div><div class="cards">' +
-    examDrills.map(item => '<a class="card" href="' + href(item.id) + '#practice-ab"><span class="card-num">' +
+    examDrills.map(item => '<a class="card" data-round="' + item.id + '" data-name="' + item.exam + '" href="' + href(item.id) + '#practice-ab"><span class="card-num">' +
       esc(item.exam) + ' · ' + item.mins + (vi ? ' phút' : ' min') + '</span><h3>' + esc(item[lang]) + ' →</h3></a>').join('') +
     '</div></section>';
 }
@@ -752,6 +770,7 @@ function examsPage(lang, intro) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.lead || intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions">' +
+    '<a class="btn" href="' + relDir(d, diagnosticDir(lang)) + '">' + (lang === 'vi' ? 'Làm đề chẩn đoán · 12 câu' : 'Try the 12-question skills check') + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), collectionId)) + '">' + esc(collectionTitle[lang]) + '</a></p>' +
@@ -759,6 +778,7 @@ function examsPage(lang, intro) {
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: intro.meta.title + ' | ' + site.name, description: intro.meta.description, body, wide: true, level: 'exam',
+    lightPrint: true, scripts: ['assets/exam-reminder.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.examsNav, url: abs(d) }])]
   }), intro.modified);
 }
@@ -1300,7 +1320,7 @@ function lessonPage(lang, ls) {
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
     video + (!young && !isPaper ? partsBarSlot(lang, lessonHtml) : '') +
-    '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
+    '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
@@ -1320,7 +1340,8 @@ function lessonPage(lang, ls) {
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
     styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : []),
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js'] : []),
+    lightPrint: !!drill,
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -2085,6 +2106,7 @@ function searchIndex(lang) {
   const rows = [];
   if (lang === 'vi') rows.push({ t: 'Luyện Toán theo kỹ năng', s: 'Theo bước, thao tác và tự luận', u: skillPractice.directory.slice(3) });
   rows.push({ t: T.examsNav, s: T.examsHome, u: examsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
+  rows.push({ t: diagnosticTitle(lang), s: 'SAT Math · V-ACT · AP Calculus', u: diagnosticDir(lang).slice(lang === 'vi' ? 3 : 0) });
   rows.push({ t: T.teachTitle, s: T.teachers, u: teachersDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   if (API_URL) rows.push({ t: T.crTitle, s: T.teachers, u: classroomDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   if (API_URL) rows.push({ t: T.studentResults, s: T.navPractice, u: studentResultsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
@@ -2201,7 +2223,10 @@ function copyAssets() {
     const base = path.join(ROOT, 'node_modules', pkg);
     if (!fs.existsSync(base)) { fail('thiếu font ' + pkg + ' (chạy "npm ci" trước).'); return; }
     const text = fs.readFileSync(path.join(base, cssName), 'utf8');
-    (text.match(/\/\* [^*]+ \*\/\s*@font-face \{[\s\S]*?\}/g) || []).forEach((block) => {
+    // Overlapping letters (ă, đ, ơ, ư…) should come from the preloaded Vietnamese
+    // subset. Browsers prefer the last matching face; retain all other scripts.
+    const faces = text.match(/\/\* [^*]+ \*\/\s*@font-face \{[\s\S]*?\}/g) || [];
+    faces.sort((a, b) => Number(a.includes('-vietnamese-')) - Number(b.includes('-vietnamese-'))).forEach((block) => {
       const name = /\/\* ([^ ]+) \*\//.exec(block)[1];
       if (!keep.test(name)) return;
       const file = /url\(\.\/files\/([^)]+\.woff2)\)/.exec(block)[1];
@@ -2280,6 +2305,7 @@ function writePwa() {
         h.update(u); h.update(html);
         if (html.includes(checks.style)) assets.add('/' + checks.style);
         if (html.includes('assets/exam-drill.js')) {
+          assets.add('/assets/exam-reminder.js');
           assets.add('/assets/exam-drill.js');
           assets.add('/assets/exam-drill.css');
         }
@@ -2511,6 +2537,7 @@ async function main() {
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
     questionBankPage(lang, localizedBank);
     examsPage(lang, examsIntro[lang]);
+    diagnosticPage(lang);
     writeExamBank(lang, questionBank);
     if (lang === 'vi') {
       const dir = skillPractice.directory, alt = px.join(toolsDir('en'), 'math-practice');
