@@ -32,14 +32,28 @@ const documentParts = require('../assets/document-parts.js');
 const { lmTex } = require('../assets/tex-style.js');
 
 const KINDS = {
-  en: { definition: 'Definition', theorem: 'Theorem', example: 'Example', note: 'Note', tip: 'Tip', warning: 'Watch out', practice: 'Practice', goals: 'Learning goals', terms: 'Key terms' },
-  vi: { definition: 'Định nghĩa', theorem: 'Định lí', example: 'Ví dụ', note: 'Ghi chú', tip: 'Mẹo', warning: 'Chú ý', practice: 'Luyện tập', goals: 'Mục tiêu bài học', terms: 'Thuật ngữ' }
+  en: { definition: 'Definition', theorem: 'Theorem', example: 'Example', note: 'Note', tip: 'Tip', warning: 'Watch out', practice: 'Practice', goals: 'Learning goals', terms: 'Key terms', game: '5-minute game with a grown-up' },
+  vi: { definition: 'Định nghĩa', theorem: 'Định lí', example: 'Ví dụ', note: 'Ghi chú', tip: 'Mẹo', warning: 'Chú ý', practice: 'Luyện tập', goals: 'Mục tiêu bài học', terms: 'Thuật ngữ', game: 'Trò chơi 5 phút với bố mẹ' }
 };
 // Grades 1–5 (opts.young): a primary pupil remembers a rule, so the "theorem" box gets an everyday name (16/12/2026).
 const YOUNG_KINDS = { en: { theorem: 'Remember' }, vi: { theorem: 'Em ghi nhớ' } };
 const SOLUTION = { en: 'Show solution', vi: 'Xem lời giải' };
 const WARMUP = { en: { kind: 'Warm-up', sub: (n) => n + ' quick questions, about 30 seconds each', show: 'Show answer' }, vi: { kind: 'Khởi động', sub: (n) => n + ' câu nhanh, mỗi câu khoảng 30 giây', show: 'Xem đáp án' } };
 const GUESS = { en: { kind: 'Quick guess', sub: '30 seconds, no working out', reveal: 'Made your guess? See what happens' }, vi: { kind: 'Đoán nhanh', sub: '30 giây, chưa cần tính', reveal: 'Đoán xong rồi? Bấm xem' } };
+// ":::quiz kids" (N1/N7, Đợt 2, 16/12/2026): 3–5 picture or number questions for grades 1–5, in the order written, 1 point each.
+const KIDS_QZ = { en: { kind: 'Check yourself', note: (n) => n + ' short questions. Pick a picture or type a number, then press the button.', submit: 'Check my answers' },
+  vi: { kind: 'Em tự kiểm tra', note: (n) => 'Có ' + n + ' câu ngắn. Em chọn hình đúng hoặc điền số, rồi bấm nút bên dưới nhé.', submit: 'Xem em làm đúng mấy câu' } };
+// ":::objects caption" + lines "<emoji> <per group> <groups>": real things drawn in groups (N1, Đợt 2), e.g. "🥚 6 3" = 3 boxes of 6 eggs.
+function objectsBox(title, body, esc) {
+  const rows = body.split('\n').map((l) => l.trim()).filter(Boolean).map((l) => {
+    const m = /^(\S+)\s+(\d{1,2})(?:\s+(\d{1,2}))?$/u.exec(l);
+    if (!m) throw new Error(':::objects: dòng "' + l + '" phải có dạng "<hình> <số trong mỗi nhóm> [số nhóm]", ví dụ "🥚 6 3"');
+    const per = +m[2], n = +(m[3] || 1);
+    if (per < 1 || per > 20 || n < 1 || n > 12) throw new Error(':::objects: "' + l + '": mỗi nhóm 1–20 vật, 1–12 nhóm');
+    return '<span class="obj-row">' + Array.from({ length: n }, () => '<span class="obj-g">' + m[1].repeat(per) + '</span>').join('') + '</span>';
+  });
+  return '<figure class="objects" role="img" aria-label="' + esc(title) + '">' + rows.join('') + (title ? '<figcaption>' + esc(title) + '</figcaption>' : '') + '</figure>';
+}
 const APPENDIX = { en: 'Solutions and answers', vi: 'Lời giải và đáp án', note: { en: 'Try each exercise on your own first, then check here.', vi: 'Hãy tự làm từng bài trước, rồi mới đối chiếu ở đây.' }, quiz: { en: 'Mini test: answers', vi: 'Kiểm tra mini: đáp án' } };
 const EXERCISE = { en: 'Exercise', vi: 'Bài' };
 const HINTS = { en: 'What you need and how to start', vi: 'Kiến thức và gợi ý cách làm' };
@@ -249,7 +263,8 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       const inl = (md) => { const h = parse(md).trim(); return /^<p>[\s\S]*<\/p>$/.test(h) && h.indexOf('<p>', 1) === -1 ? h.slice(3, -4) : h; };
       let n = 0, html = '', keys = '';
       // international practice tests (":::quiz test") keep the questions in the order written, numbered 1, 2, 3 …
-      const groups = title === 'test' ? [['all', -1]] : [['mc', 0], ['tf', 1], ['sa', 2]];
+      const kids = title === 'kids', K = KIDS_QZ[lang];
+      const groups = title === 'test' || kids ? [['all', -1]] : [['mc', 0], ['tf', 1], ['sa', 2]];
       let position = 0;
       groups.forEach(([g, pi]) => {
         const list = g === 'all' ? items : items.filter((it) => it.type === g);
@@ -273,10 +288,10 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         });
         html += '</div>';
       });
-      const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' ? ' ' + esc(title) : '') + '</div>';
-      out += '<section class="box box-quiz" data-quiz' + (opts.chapterReview ? ' data-chapter-review' : '') + (title === 'test' ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
-        '<p class="qz-note">' + (title === 'test' ? L.noteTest : PAPER || opts.extraQuiz ? paperNote(L, items) : quizNote(L, items, opts.chapterReview)) + '</p>' + html +
-        '<p class="qz-actions"><button type="button" class="btn qz-submit" hidden>' + L.submit + '</button> <button type="button" class="btn btn-outline qz-retry" hidden>' + L.retry + '</button> <span class="qz-score" aria-live="polite"></span></p>' +
+      const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (kids ? K.kind : title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' && !kids ? ' ' + esc(title) : '') + '</div>';
+      out += '<section class="box box-quiz' + (kids ? ' qz-kids' : '') + '" data-quiz' + (opts.chapterReview ? ' data-chapter-review' : '') + (title === 'test' || kids ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
+        '<p class="qz-note">' + (kids ? K.note(items.length) : title === 'test' ? L.noteTest : PAPER || opts.extraQuiz ? paperNote(L, items) : quizNote(L, items, opts.chapterReview)) + '</p>' + html +
+        '<p class="qz-actions"><button type="button" class="btn qz-submit" hidden>' + (kids ? K.submit : L.submit) + '</button> <button type="button" class="btn btn-outline qz-retry" hidden>' + L.retry + '</button> <span class="qz-score" aria-live="polite"></span></p>' +
         '<details class="qz-keys"><summary>' + L.keys + '</summary><ol>' + keys + '</ol></details></div></section>';
       if (!opts.extraQuiz) apx += '<h3>' + (title === 'exam' || title === 'test' ? L.keys : APPENDIX.quiz[lang]) + '</h3><ol class="pa-keys">' + keys + '</ol>';
     } else if (type === 'exercise') {
@@ -314,6 +329,8 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       if (parts.length < 2) warn(':::guess thiếu phần ::reveal');
       out += '<aside class="box box-guess"><div class="box-title"><span class="box-kind">' + GUESS[lang].kind + '</span> ' + esc(title || GUESS[lang].sub) +
         '</div><div class="box-body">' + parse(parts[0]) + (parts[1] && parts[1].trim() ? '<details class="guess-r"><summary>' + GUESS[lang].reveal + '</summary><div class="guess-b">' + parse(parts.slice(1).join('')) + '</div></details>' : '') + '</div></aside>';
+    } else if (type === 'objects') {
+      out += objectsBox(title, body, esc);
     } else if (type === 'terms') {
       const rows = body.split('\n').map((l) => l.trim()).filter(Boolean).map((l) => {
         const parts = l.replace(/^[-*]\s*/, '').split(/\s+\|\s+/);

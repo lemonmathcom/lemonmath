@@ -25,6 +25,8 @@ Read **Key ideas, lesson by lesson** and **Common mistakes**, then take the chap
 
 See also: [helping your child for 15 minutes a day](../parents/).
 
+Want something to try together as a family? Have a go at the [weekly puzzle](../weekly-puzzle/): anyone can make a start, and keen solvers can go as far as they like.
+
 ## Next week · 21–27 December 2026
 
 ### Grade 3 · Sharing marbles

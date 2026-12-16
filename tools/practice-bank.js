@@ -50,6 +50,7 @@ function practiceBank(base, extra, needsContext) {
       id: ch.id,
       title: ch.t,
       lessons: ch.lessons.filter((ls) => topicItems.has(ls.i)).map((ls) => ({
+        ...(ls.id ? { id: ls.id } : {}),   // T2 "Ôn trộn" (Đợt 2): the practice tool mixes chapters the learner has studied
         title: ls.t,
         items: topicItems.get(ls.i).map(({ file, at, level, key, generated }) => {
           if (!ids.has(key)) ids.set(key, {

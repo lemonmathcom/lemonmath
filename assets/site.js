@@ -393,7 +393,7 @@
      lm-last      { u, t, g, at } the last lesson this learner opened (the home page's "Học tiếp" button) */
   var me = (function () {
     var KEYS = ['lm-done', 'lm-done-at', 'lm-log', 'lm-nick', 'lm-nick-t', 'lm-goal', 'lm-goal-t', 'lm-code', 'lm-synced', 'lm-groups', 'lm-groups-at',
-      'lm-groups-cur', 'lm-arena', 'lm-arena-pref', 'lm-arena-room', 'lm-av', 'lm-journey-plan', 'lm-student-report-view', 'lm-grade', 'lm-last'];
+      'lm-groups-cur', 'lm-arena', 'lm-arena-pref', 'lm-arena-room', 'lm-av', 'lm-journey-plan', 'lm-student-report-view', 'lm-grade', 'lm-last', 'lm-aha'];
     var PREFIXES = ['lm-group:', 'lm-group-seen:', 'lm-score:', 'lm-paper-end:', 'lm-mock:', 'lm-mock-generated:', 'lm-hw:', 'lm:insight:v1:', 'lm-tl-math-practice:'];
     var AV = ['🍋', '🦊', '🐼', '🐯', '🐸', '🐧', '🦉', '🐳', '🦄', '🐝', '🐢', '🐙', '🌻', '🚀', '⭐', '🎈'];   // the same as the arena and groups
     var T = isVi ? { who: 'Ai đang học?', now: 'đang học', add: '＋ Thêm người học', name: 'Tên hoặc biệt danh', pick: 'Chọn hình đại diện', ok: 'Thêm và chuyển sang',
@@ -497,6 +497,9 @@
     // remember the last lesson opened, for "Học tiếp" on the home page
     var lessonBtn = $('#done-btn'), h1 = $('.main h1');
     if (lessonBtn && h1) lsSet('lm-last', JSON.stringify({ u: location.pathname, t: h1.textContent.trim().slice(0, 120), g: (($('.side-title') || {}).textContent || '').trim(), at: Date.now() }));
+    // G10 (Đợt 2): the phone bar's "Bài học" opens the grade this learner chose on the home page
+    var tbg = $('.tabbar a[data-gtpl]'), myG = /^g(\d{1,2})$/.exec(lsGet('lm-grade') || '');
+    if (tbg && myG) tbg.href = tbg.getAttribute('data-gtpl').replace('NN', myG[1]);
     // a link from the "today" card goes straight to the lesson's test
     if (location.hash === '#on-tap' || location.hash === '#review') setTimeout(function () { var q = $('[data-quiz]'); if (q) q.scrollIntoView({ block: 'start' }); }, 300);
     $$('[data-who-open]').forEach(function (b) { b.hidden = false; b.addEventListener('click', function () { open(b); }); });

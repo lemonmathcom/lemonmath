@@ -2046,3 +2046,109 @@ h1, h2, h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
 .qz-why-tip{margin:.5rem 0 0}
 .qz-why-tip[hidden]{display:none}
 @media print{.qz-why{display:none}}
+
+/* ================= Đợt 2 (16/12/2026) ================= */
+/* G7: text on lemon yellow (#FFD43B) is always the dark ink (about 11:1), and lemon text only sits on the dark ink, in both themes */
+.langbar { background: #2B2A33; color: #FFFBEA; } .langbar a { color: #FFD43B; }
+.results mark, .lv-board td.on, .cr-legend i.on { color: #2B2A33; }
+.spread a:not(.btn), .paper-timer a, .lv-top a:not(.btn), .jn-bar a:not(.btn), .ar-bar a:not(.btn), .tp-card.tp-main a:not(.btn) { color: #2B2A33; text-decoration: underline; }
+
+/* N1: real objects in groups, the parents' game */
+.objects { margin: 1em 0; padding: 12px 14px; border: 2px dashed var(--line); border-radius: 16px; background: var(--surface); text-align: center; }
+.obj-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 4px 0; }
+.obj-g { display: inline-block; max-width: 100%; padding: 4px 8px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface2); font-size: 1.55rem; line-height: 1.3; letter-spacing: 2px; word-break: break-all; }
+.objects figcaption { margin-top: 6px; color: var(--muted); font-weight: 700; font-size: .95rem; }
+.box-game { --b: #7C3AED; --bs: #EDE9FE; --bi: #4C1D95; }
+:root[data-theme="dark"] .box-game { --bs: #2E2050; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .box-game { --bs: #2E2050; } }
+.lesson-young .prose { font-size: 1.12rem; line-height: 1.7; }
+.lesson-young .prose h2 { font-size: 1.45rem; }
+.qz-kids .qz-opts li { font-size: 1.15rem; }
+.qz-kids .qz-option { font-size: 1.25rem; }
+
+/* N1: one screen at a time (assets/learn.js); without JavaScript and on paper the whole lesson shows */
+.ly-screen[hidden] { display: none; }
+.ly-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 1.6em 0 .6em; padding-top: 14px; border-top: 2px dashed var(--line); }
+.ly-pos { font-weight: 800; color: var(--muted); }
+.ly-nav .btn[disabled] { opacity: .45; cursor: default; transform: none; }
+.ly-all { display: block; margin: 0 auto 1em; border: 0; background: none; color: var(--link); font: 700 .95rem var(--font); text-decoration: underline; cursor: pointer; }
+.ly-whole .ly-nav { display: none; }
+.ly-notlast > .aha, .ly-notlast > .lesson-actions { display: none; }
+.ly-dots { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.ly-dots button { min-width: 36px; height: 36px; border: 2px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font: 800 .95rem var(--font); cursor: pointer; }
+.ly-dots button.seen { background: var(--surface2); }
+.ly-dots button.on { background: #FFD43B; color: #2B2A33; border-color: #2B2A33; }
+.ly-whole .ly-dots { display: none; }
+
+/* G4 + G10: the lesson bar (parts and progress, contents, Focus) */
+.lp-bar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 1em; padding: 8px 10px; border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--bg) 92%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.lp-parts { display: flex; flex: 1 1 260px; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.lp-parts li { position: relative; flex: 1; overflow: hidden; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+.lp-parts a { position: relative; z-index: 1; display: block; padding: 6px 10px; color: var(--ink); font-weight: 700; font-size: .92rem; text-decoration: none; white-space: nowrap; text-align: center; }
+.lp-parts a b { display: inline-grid; place-items: center; width: 1.4em; height: 1.4em; border-radius: 50%; background: var(--surface2); font-size: .8rem; }
+.lp-parts i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: #FFD43B; opacity: .55; transition: width .15s; }
+.lp-parts li.on { border-color: var(--edge); } .lp-parts li.on a { color: var(--ink); }
+:root[data-theme="dark"] .lp-parts i { opacity: .3; }
+.lp-toc { position: relative; }
+.lp-toc summary { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-weight: 700; font-size: .92rem; cursor: pointer; list-style: none; }
+.lp-toc summary::-webkit-details-marker { display: none; }
+.lp-toc summary::before { content: '☰ '; }
+.lp-toc ol { position: absolute; right: 0; top: calc(100% + 6px); z-index: 2; width: min(340px, 86vw); max-height: 60vh; overflow: auto; margin: 0; padding: 10px 12px 10px 30px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: 0 8px 24px rgba(0, 0, 0, .12); }
+.lp-toc li { margin: 4px 0; } .lp-toc li a { display: inline-block; padding: 4px 0; }
+.lp-focus, .lm-say { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font: 700 .92rem var(--font); cursor: pointer; }
+.lp-focus[aria-pressed="true"] { background: #2B2A33; color: #FFD43B; border-color: #2B2A33; }
+body.lm-focus .topbar, body.lm-focus .sidebar, body.lm-focus .footer, body.lm-focus .spread, body.lm-focus .tabbar, body.lm-focus .langbar,
+body.lm-focus .crumbs, body.lm-focus .install-bar, body.lm-focus .off-chip, body.lm-focus .ai-tip { display: none !important; }
+body.lm-focus .layout { display: block; }
+body.lm-focus.has-tabbar { padding-bottom: 0; }
+
+/* G4: folded examples, "Tự làm trước" */
+.js .lm-fold, .lm-hide { display: none; }
+.lm-more { margin: .6em 0 1em; }
+.lm-try { float: right; margin: -2px 0 0 8px; padding: 2px 10px; border: 1px solid currentColor; border-radius: 999px; background: var(--surface); color: inherit; font: 700 .85rem var(--font); cursor: pointer; }
+.lm-try[hidden] { display: none; }
+.lm-try-note { margin: .6em 0; padding: 8px 12px; border-radius: 10px; background: var(--surface2); font-weight: 600; }
+.lm-show { margin: .2em 0 .6em; }
+
+/* T9: read aloud */
+.lm-say { margin: 4px 0 4px 8px; padding: 3px 10px; font-size: .85rem; vertical-align: middle; }
+.lm-say.on { background: #2B2A33; color: #FFD43B; border-color: #2B2A33; }
+
+/* T12: the A-ha notebook */
+.aha { margin: 1.6em 0 1em; padding: 14px 16px; border: 2px dashed #F59E0B; border-radius: 16px; background: var(--surface); }
+.aha-h { margin: 0 0 .3em; font-size: 1.2rem; }
+.aha-lead { margin: 0 0 .6em; color: var(--muted); }
+.aha-start { display: block; margin-bottom: 4px; font-weight: 800; }
+.aha textarea { box-sizing: border-box; width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); font: 600 1rem/1.5 var(--font); resize: vertical; }
+.aha-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: .6em 0 0; }
+.aha-msg { color: #15803D; font-weight: 700; }
+:root[data-theme="dark"] .aha-msg { color: #4ADE80; }
+.aha .btn-sm, .btn.lm-more, .btn.lm-show { padding: 8px 16px; font-size: .95rem; }
+.aha-list { margin: 0; padding: 0; list-style: none; }
+.aha-list li { margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
+.aha-src { margin: 0 0 4px; font-size: .9rem; color: var(--muted); }
+.aha-q { margin: 0; padding: 0 0 0 10px; border-left: 4px solid #FFD43B; font-weight: 600; }
+.aha-del { padding: 0 6px; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
+
+/* N4: weekly puzzle */
+.pz-wait { padding: 10px 14px; border-radius: 12px; background: var(--surface2); font-weight: 700; }
+
+/* G10: four big buttons at the bottom on phones */
+.tabbar { display: none; }
+@media (max-width: 720px) {
+  .tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 28; display: flex; padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 94%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  .tabbar a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 52px; border-radius: 12px; color: var(--ink); font-weight: 700; font-size: .78rem; text-decoration: none; }
+  .tabbar a span { font-size: 1.35rem; line-height: 1.1; }
+  .tabbar a[aria-current="page"] { background: #FFD43B; color: #2B2A33; }
+  body.has-tabbar { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }
+  body.has-tabbar .to-top { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  body.has-tabbar .install-bar, body.has-tabbar .off-chip { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+  body.has-tabbar .lmc-fab { bottom: calc(134px + env(safe-area-inset-bottom, 0px)) !important; }
+  .lp-bar { margin-left: -6px; margin-right: -6px; padding: 6px; }
+  .lp-parts a { padding: 6px 4px; font-size: .84rem; }
+}
+
+@media print {
+  .tabbar, .lp-bar, .ly-nav, .ly-all, .lm-say, .lm-try, .lm-try-note, .lm-show, .lm-more, .aha, .pz-wait { display: none !important; }
+  .ly-screen[hidden], .lm-fold, .lm-hide, .pz-sol[hidden] { display: block !important; }
+}
