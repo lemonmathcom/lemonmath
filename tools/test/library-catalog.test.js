@@ -22,7 +22,9 @@ for (const lang of ['vi','en']) {
 }
 test('Reviewed worksheets and lesson plans are routed to the correct folders', () => {
   const rows = libraryArchive('vi');
-  assert.ok(rows.some(([g,k,t]) => g === 11 && k === 'giao-an-bai-giang' && /Hàm số mũ/.test(t)));
+  // 17/12/2026 the owner had every lesson plan, teaching plan and book removed from the library ("Gỡ hết và xóa bỏ"):
+  // these folders stay empty, so a new import that lands there fails here instead of going online.
+  assert.ok(!rows.some(([, k]) => ['giao-an-bai-giang', 'ke-hoach-day-hoc', 'sach-tham-khao'].includes(k)));
   assert.ok(rows.some(([g,k,t]) => g === 10 && /Khái niệm vectơ và ứng dụng/.test(t)));
   for (const [g,k,t] of rows) {
     if (g > 0 && g <= 5) assert.doesNotMatch(t,/đạo hàm|tích phân|hình chóp|mặt cầu|vect[oơ]|mặt phẳng|cấp số cộng/i);

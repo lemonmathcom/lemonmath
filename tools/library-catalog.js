@@ -24,6 +24,12 @@ function catalogFilters(lang, T, archive) {
   const groups = vi
     ? { de: 'Đề thi và đề luyện', phieu: 'Phiếu bài tập', cd: 'Chuyên đề và đề cương', gv: 'Giáo án và kế hoạch', sach: 'Sách' }
     : { de: 'Exams and practice tests', phieu: 'Worksheets', cd: 'Topics and guides', gv: 'Teaching resources', sach: 'Books' };
+  // Lesson plans, teaching plans and books left the library on 17/12/2026 (owner: "Gỡ hết và xóa bỏ"): a filter with
+  // nothing behind it is not offered.
+  const present = new Set((archive || []).map((row) => row[1]));
+  ['giao-an-bai-giang', 'ke-hoach-day-hoc', 'sach-tham-khao'].forEach((k) => { if (!present.has(k)) delete types[k]; });
+  if (!present.has('giao-an-bai-giang') && !present.has('ke-hoach-day-hoc')) delete groups.gv;
+  if (!present.has('sach-tham-khao')) delete groups.sach;
   const buttons = (key, map) => Object.entries(map).map(([id, label]) =>
     `<button type="button" data-pick="${key}" value="${id}" aria-pressed="false" aria-controls="library-results">${esc(label)}</button>`).join('');
   const select = (label, name, options) => `<label>${esc(label)}<select name="${name}" aria-controls="library-results">

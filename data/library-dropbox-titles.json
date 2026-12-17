@@ -240,22 +240,10 @@
     "title": "Cực trị của hàm số – Bài tập Toán 12 có lời giải",
     "description": "Bài tập về cực trị của hàm số cho lớp 12."
   },
-  "Lớp 08/GA-Toan-8-KNTT-HK1.docx": {
-    "grade": 8,
-    "title": "Đa thức và đơn thức, học kỳ I – Giáo án Toán 8",
-    "description": "Kế hoạch bài dạy Toán 8 học kỳ I, bộ Kết nối tri thức.",
-    "libraryFolder": "giao-an-bai-giang"
-  },
   "Dùng chung/CHUYÊN ĐỀ GIẢI BÀI TOÁN BẰNG CÁCH LẬP HỆ PHƯỜNG TRÌNH.1. CƠ BẢN. HS.docx": {
     "grade": 9,
     "title": "Giải bài toán bằng cách lập hệ phương trình – Bài tập Toán 9 có lời giải",
     "description": "Bài tập về giải bài toán bằng cách lập hệ phương trình cho lớp 9."
-  },
-  "Lớp 11/Chương VI. Bài 3 Hàm số mũ. Hàm số lôgarit-CTST-PTDTNT Bảo yên.docx": {
-    "grade": 11,
-    "title": "Hàm số mũ và hàm số lôgarit – Giáo án Toán 11",
-    "description": "Giáo án về hàm số mũ và hàm số lôgarit cho lớp 11.",
-    "libraryFolder": "giao-an-bai-giang"
   },
   "Lớp 12/PHAN A. LY THUYET (2a3a43ebb7-1).docx": {
     "grade": 12,
@@ -328,41 +316,5 @@
     "title": "Ôn tập hình học chương III – Bài tập Toán 8",
     "description": "Bài tập về hình bình hành và các bài chứng minh hình học lớp 8.",
     "period": "gk2"
-  },
-  "Lớp 10/GA-Toan-10-Tich-hop-nang-luc-so-HK1.docx": {
-    "grade": 10,
-    "title": "Tích hợp năng lực số, học kỳ I – Giáo án Toán 10",
-    "description": "Giáo án về tích hợp năng lực số, học kỳ I cho lớp 10.",
-    "libraryFolder": "giao-an-bai-giang"
-  },
-  "Lớp 10/thuvienhoclieu.com-GA-Toan-10-Tich-hop-nang-luc-so-HK1.docx": {
-    "grade": 10,
-    "title": "Tích hợp năng lực số, học kỳ I, bản bổ sung – Giáo án Toán 10",
-    "description": "Giáo án về tích hợp năng lực số, học kỳ I, bản bổ sung cho lớp 10.",
-    "libraryFolder": "giao-an-bai-giang"
-  },
-  "Lớp 12/Giáo án môn Toán 12 KNTT BAI 13. UNG DUNG HINH HOC CUA  TICH PHAN.docx": {
-    "grade": 12,
-    "title": "Ứng dụng hình học của tích phân – Giáo án Toán 12",
-    "description": "Giáo án về ứng dụng hình học của tích phân cho lớp 12.",
-    "libraryFolder": "giao-an-bai-giang"
-  },
-  "Lớp 10/Giáo án CV 5512 - Toán 10 - Chân Trời Sáng Tạo - HK2 - File word.docx": {
-    "grade": 10,
-    "title": "Chân trời sáng tạo, học kỳ II – Giáo án Toán 10",
-    "description": "Giáo án về chân trời sáng tạo, học kỳ II cho lớp 10.",
-    "libraryFolder": "giao-an-bai-giang"
-  },
-  "Lớp 10/Giáo án cv 5512 -Toán 10 - Chân trời sáng tạo - HK1 - P1.docx": {
-    "grade": 10,
-    "title": "Chân trời sáng tạo, học kỳ I, phần 1 – Giáo án Toán 10",
-    "description": "Giáo án về chân trời sáng tạo, học kỳ I, phần 1 cho lớp 10.",
-    "libraryFolder": "giao-an-bai-giang"
-  },
-  "Lớp 10/Giáo án cv 5512 -Toán 10 - Chân trời sáng tạo - HK1 - P2.docx": {
-    "grade": 10,
-    "title": "Chân trời sáng tạo, học kỳ I, phần 2 – Giáo án Toán 10",
-    "description": "Giáo án về chân trời sáng tạo, học kỳ I, phần 2 cho lớp 10.",
-    "libraryFolder": "giao-an-bai-giang"
   }
 }

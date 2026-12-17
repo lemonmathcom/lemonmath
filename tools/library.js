@@ -51,7 +51,7 @@ const termPaths = { 'giua-hk1': 'gk1', 'cuoi-hk1': 'ck1', 'giua-hk2': 'gk2', 'cu
 const libraryText = {
   en: {
     nav: 'Library', title: 'Maths resource library',
-    lead: 'Find Vietnamese maths papers, worksheets, topics, lesson plans and books by grade or exam.',
+    lead: 'Find Vietnamese maths papers, worksheets, topics and revision guides by grade or exam.',
     filters: 'Filter the library', grade: 'Grade', gradeName: (n) => 'Grade ' + n,
     allGrades: 'All grades', type: 'Resource type', allTypes: 'All types', clear: 'Clear filters',
     period: 'When to revise', allPeriods: 'Any time', purpose: 'Revision goal',
@@ -81,7 +81,7 @@ const libraryText = {
   },
   vi: {
     nav: 'Thư viện', title: 'Thư viện tài liệu Toán',
-    lead: 'Tìm đề, phiếu bài tập, chuyên đề, giáo án và sách theo lớp hoặc kỳ thi.',
+    lead: 'Tìm đề, phiếu bài tập, chuyên đề và đề cương theo lớp hoặc kì thi.',
     filters: 'Lọc tài liệu', grade: 'Lớp', gradeName: (n) => 'Lớp ' + n,
     allGrades: 'Tất cả', type: 'Loại tài liệu', allTypes: 'Tất cả', clear: 'Xóa bộ lọc',
     period: 'Thời điểm luyện tập', allPeriods: 'Tất cả', purpose: 'Mục đích ôn tập',

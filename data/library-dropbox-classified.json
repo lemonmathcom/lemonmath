@@ -6,12 +6,6 @@
     "grade": 5,
     "title": "Bộ đề kiểm tra cuối học kỳ 2 Toán 5 có đáp án"
   },
-  "Dùng chung/BÀI TOÁN THỰC TẾ CẤP SỐ CỘNG - CẤP SỐ NHÂN.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề cấp số cộng. Có phần lời giải.",
-    "grade": 11,
-    "title": "Cấp số cộng – Giáo án Toán 11 có lời giải"
-  },
   "Dùng chung/BÀI TOÁN THỰC TẾ.pdf": {
     "category": "kho-phieu",
     "description": "Tóm tắt công thức thể tích và diện tích, kèm bài toán thực tế về các khối tròn xoay.",
@@ -390,12 +384,6 @@
     "description": "Bài tập Toán 8 chủ đề tứ giác.",
     "grade": 8,
     "title": "Tứ giác – Bài tập Toán 8"
-  },
-  "Lớp 08/GA-Toan-8-KNTT-HK1.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 8 chủ đề đơn thức (2 tiết). Có mục đáp án.",
-    "grade": 8,
-    "title": "Đơn thức (2 tiết) – Bài tập Toán 8 có đáp án"
   },
   "Lớp 08/cac chuyen de nang cao toan 8.pdf": {
     "category": "kho-tai-lieu",
@@ -2364,35 +2352,11 @@
     "grade": 10,
     "title": "Xác suất – Bài tập Toán 10 có đáp án"
   },
-  "Lớp 10/C10 B2 Xac suat cua bien co.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề xác suất của biến cố.",
-    "grade": 10,
-    "title": "Xác suất của biến cố – Giáo án Toán 10"
-  },
-  "Lớp 10/C1B1 Mệnh đề toán học _ Tiết 1, 2.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề mệnh đề.",
-    "grade": 10,
-    "title": "Mệnh đề – Giáo án Toán 10"
-  },
   "Lớp 10/C1B1 Mệnh đề toán học_Tiết 3.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề mệnh đề. Có mục đáp án.",
     "grade": 10,
     "title": "Mệnh đề – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/C1B2 TẬP HỢP VÀ CÁC PHÉP TOÁN TRÊN TẬP HỢP.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề tập hợp và các phép toán trên tập hợp. Có mục đáp án.",
-    "grade": 10,
-    "title": "Tập hợp và các phép toán trên tập hợp – Giáo án Toán 10 có đáp án"
-  },
-  "Lớp 10/C2 B1 Bat phuong trinh bac nhat hai an.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề bất phương trình bậc nhất hai ẩn. Có mục đáp án.",
-    "grade": 10,
-    "title": "Bất phương trình bậc nhất hai ẩn – Giáo án Toán 10 có đáp án"
   },
   "Lớp 10/C2 B2 He bat phuong trinh.docx": {
     "category": "kho-phieu",
@@ -2406,71 +2370,11 @@
     "grade": 10,
     "title": "Bất phương trình bậc nhất hai ẩn (2 tiết) – Bài tập Toán 10"
   },
-  "Lớp 10/C2B3 Ôn tập chương 2_tiết 1.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề hệ bất phương trình bậc nhất hai ẩn. Có phần lời giải.",
-    "grade": 10,
-    "title": "Hệ bất phương trình bậc nhất hai ẩn – Giáo án Toán 10 có lời giải"
-  },
-  "Lớp 10/C3 B1 Ham so.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề hàm số và đồ thị. Có phần lời giải.",
-    "grade": 10,
-    "title": "Hàm số và đồ thị – Giáo án Toán 10 có lời giải"
-  },
-  "Lớp 10/C3 B2 Ham so bac hai.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề hàm số bậc hai. Có phần lời giải.",
-    "grade": 10,
-    "title": "Hàm số bậc hai – Giáo án Toán 10 có lời giải"
-  },
-  "Lớp 10/C3B1 Hàm số và đồ thị.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề hàm số.",
-    "grade": 10,
-    "title": "Hàm số – Giáo án Toán 10"
-  },
   "Lớp 10/C3B2 Hàm số bậc hai. Đồ thị hàm số bậc hai và ứng dụng.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề hàm số bậc hai, đồ thị hàm số bậc hai và ứng dụng. Có phần lời giải.",
     "grade": 10,
     "title": "Hàm số bậc hai, đồ thị hàm số bậc hai và ứng dụng – Bài tập Toán 10 có lời giải"
-  },
-  "Lớp 10/C3B3 Dấu tam thức bậc hai - Cương Nguyễn Hoàng.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề dấu của tam thức bậc hai.",
-    "grade": 10,
-    "title": "Dấu của tam thức bậc hai – Giáo án Toán 10"
-  },
-  "Lớp 10/C3B4 Bất phương trình bậc hai một ẩn.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề bất phương trình bậc hai một ẩn. Có phần lời giải.",
-    "grade": 10,
-    "title": "Bất phương trình bậc hai một ẩn – Giáo án Toán 10 có lời giải"
-  },
-  "Lớp 10/C3B5 HAI DẠNG PHƯƠNG TRÌNH QUY VỀ PHƯƠNG TRÌNH BẬC HAI.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề phương trình quy về phương trình bậc hai.",
-    "grade": 10,
-    "title": "Phương trình quy về phương trình bậc hai – Giáo án Toán 10"
-  },
-  "Lớp 10/C3B6 BÀI TẬP CUỐI CHƯƠNG III.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Bài giảng Toán 10 chủ đề hàm số bậc hai.",
-    "grade": 10,
-    "title": "Hàm số bậc hai – Bài giảng Toán 10"
-  },
-  "Lớp 10/C4 B1 GTLG cua mot goc.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề giá trị lượng giác của một góc bất kì từ 00 đến 1800.",
-    "grade": 10,
-    "title": "Giá trị lượng giác của một góc bất kì từ 00 đến 1800 – Giáo án Toán 10"
-  },
-  "Lớp 10/C4 B2 Dinh li ham so cos va sin.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề hệ thức lượng trong tam giác.",
-    "grade": 10,
-    "title": "Hệ thức lượng trong tam giác – Giáo án Toán 10"
   },
   "Lớp 10/C4B1 Gia tri luong giac cua goc 0 den 180 do.doc": {
     "category": "kho-phieu",
@@ -2478,155 +2382,17 @@
     "grade": 10,
     "title": "Giá trị lượng giác của một góc từ đến . – Bài tập Toán 10 có lời giải"
   },
-  "Lớp 10/C4B3 Khái niệm vectơ.doc": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về vectơ cho Toán lớp 10. Có mục đáp án.",
-    "grade": 10,
-    "title": "Vectơ – Giáo án Toán 10 có đáp án"
-  },
-  "Lớp 10/C4B4 Tổng và hiệu của hai véctơ.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề tổng và hiệu của hai vectơ. Có mục đáp án.",
-    "grade": 10,
-    "title": "Tổng và hiệu của hai vectơ – Giáo án Toán 10 có đáp án"
-  },
-  "Lớp 10/C4B6 DẠY TÍCH VÔ HƯỚNG CỦA HAI VECTƠ (2 TIẾT)_CÁNH DIỀU.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề tích vô hướng của hai vectơ.",
-    "grade": 10,
-    "title": "Tích vô hướng của hai vectơ – Giáo án Toán 10"
-  },
-  "Lớp 10/C5 B1  Dinh nghia vecto.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề các khái niệm mở đầu. Có mục đáp án.",
-    "grade": 10,
-    "title": "Các khái niệm mở đầu – Giáo án Toán 10 có đáp án"
-  },
-  "Lớp 10/C5 B2 Tong hieu cua hai vecto.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về vectơ cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Vectơ – Giáo án Toán 10"
-  },
-  "Lớp 10/C5B1 Quy tắc cộng.Quy tắc nhân.Sơ đồ hình cây.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề đại số tổ hợp.",
-    "grade": 10,
-    "title": "Đại số tổ hợp – Giáo án Toán 10"
-  },
-  "Lớp 10/C5B3 Tổ hợp.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về tổ hợp cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Tổ hợp – Giáo án Toán 10"
-  },
-  "Lớp 10/C5B4 Nhị thức Newton copy.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề nhị thức Newton.",
-    "grade": 10,
-    "title": "Nhị thức Newton – Giáo án Toán 10"
-  },
-  "Lớp 10/C6 B1 CHƯƠNG 6 SỐ GẦN ĐÚNG VÀ SAI SỐ.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề số gần đúng và sai số.",
-    "grade": 10,
-    "title": "Số gần đúng và sai số – Giáo án Toán 10"
-  },
-  "Lớp 10/C6 B2 Mo ta và bieu dien du lieu tren bang và bieu do.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về mô tả và biểu diễn dữ liệu trong các bảng và biểu đồ cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Mô tả và biểu diễn dữ liệu trong các bảng và biểu đồ – Giáo án Toán 10"
-  },
-  "Lớp 10/C6 B3-Các số đặc trưng đo xu thế trung tâm mẫu số liệu.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề các số đặc trưng đo xu thế trung tâm của mẫu số liệu.",
-    "grade": 10,
-    "title": "Các số đặc trưng đo xu thế trung tâm của mẫu số liệu – Giáo án Toán 10"
-  },
-  "Lớp 10/C6 B4-Các số đặc trưng đo mức độ phân tán mẫu số liệu.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về các số đặc trưng đo mức độ phân tán của mẫu số liệu cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Các số đặc trưng đo mức độ phân tán của mẫu số liệu – Giáo án Toán 10"
-  },
-  "Lớp 10/C6B1 So gan dung - Sai so.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về dãy số cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Dãy số – Giáo án Toán 10"
-  },
-  "Lớp 10/C6B4 Xác suất của biến cố trong một số trò chơi đơn giản (2 tiết).docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về xác suất của biến cố trong một số trò chơi đơn giản cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Xác suất của biến cố trong một số trò chơi đơn giản – Giáo án Toán 10"
-  },
-  "Lớp 10/C7 B2 Giai BPT bac 2 mot an.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về giải bất phương trình bậc hai một ẩn cho Toán lớp 10. Có phần lời giải.",
-    "grade": 10,
-    "title": "Giải bất phương trình bậc hai một ẩn – Giáo án Toán 10 có lời giải"
-  },
   "Lớp 10/C7 B3 Phuong trinh quy ve bac pt bac 2.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề phương trình quy về phương trình bậc hai.",
     "grade": 10,
     "title": "Phương trình quy về phương trình bậc hai – Bài tập Toán 10"
   },
-  "Lớp 10/C7B3 Phương trình đường thẳng.doc": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề phương trình đường thẳng.",
-    "grade": 10,
-    "title": "Phương trình đường thẳng – Giáo án Toán 10"
-  },
-  "Lớp 10/C7B4 Vị trí tương đối và góc giữa hai đường thẳng. Khoảng cách từ một điểm đến một đường thẳng - Nga Bùi.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về vị trí tương đối và góc giữa hai đường thẳng cho Toán lớp 10. Có mục đáp án.",
-    "grade": 10,
-    "title": "Vị trí tương đối và góc giữa hai đường thẳng – Giáo án Toán 10 có đáp án"
-  },
-  "Lớp 10/C7B5 PHƯƠNG TRÌNH ĐƯỜNG TRÒN.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề phương trình đường tròn.",
-    "grade": 10,
-    "title": "Phương trình đường tròn – Giáo án Toán 10"
-  },
-  "Lớp 10/C7B6 Ba duong conic.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề ba đường conic.",
-    "grade": 10,
-    "title": "Ba đường conic – Giáo án Toán 10"
-  },
-  "Lớp 10/C7B7 BÀI TẬP CUỐI CHƯƠNG VII.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề đường tròn.",
-    "grade": 10,
-    "title": "Đường tròn – Giáo án Toán 10"
-  },
-  "Lớp 10/C8 B1 Quy tac cong va quy tac nhan.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về quy tắc cộng, quy tắc nhân cho Toán lớp 10.",
-    "grade": 10,
-    "title": "Quy tắc cộng, quy tắc nhân – Giáo án Toán 10"
-  },
   "Lớp 10/C8 B2 Hoan vi, chinh hop va to hop.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề hOÁN VỊ, CHỈNH HỢP VÀ TỔ HỢP (4 tiết).",
     "grade": 10,
     "title": "HOÁN VỊ, CHỈNH HỢP VÀ TỔ HỢP (4 tiết) – Bài tập Toán 10"
-  },
-  "Lớp 10/C9 B1 Toa do vecto.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề tọa độ của vectơ.",
-    "grade": 10,
-    "title": "Tọa độ của vectơ – Giáo án Toán 10"
-  },
-  "Lớp 10/C9 B3 Duong tron trong mat phang.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề đường tròn trong mặt phẳng tọa độ.",
-    "grade": 10,
-    "title": "Đường tròn trong mặt phẳng tọa độ – Giáo án Toán 10"
   },
   "Lớp 10/CB - DAP-AN-CHI-TIET-Ma_de_132-10CB.docx": {
     "category": "kho-de",
@@ -2646,12 +2412,6 @@
     "description": "Chuyên đề Toán 10 chủ đề pHƯƠNG PHÁP QUY NẠP TOÁN HỌC(4 tiết). Có mục đáp án.",
     "grade": 10,
     "title": "PHƯƠNG PHÁP QUY NẠP TOÁN HỌC(4 tiết) – Chuyên đề Toán 10 có đáp án"
-  },
-  "Lớp 10/CD3 B4 TC CHUNG CUA BA DUONG CONIC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề tính chất chung của ba đường conic.",
-    "grade": 10,
-    "title": "Tính chất chung của ba đường conic – Giáo án Toán 10"
   },
   "Lớp 10/CHI - KHUNG_CHUONG_TRINH_TOAN_10.docx": {
     "category": "kho-phieu",
@@ -2772,18 +2532,6 @@
     "grade": 10,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 10 Trường THPT Trần Phú 2024–2025 – Mã đề 101 có đáp án"
   },
-  "Lớp 10/GA-Toan-10-KNTT-HK1.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề mệnh đề. Có mục đáp án.",
-    "grade": 10,
-    "title": "Mệnh đề – Giáo án Toán 10 có đáp án"
-  },
-  "Lớp 10/GA-Toan-10-KNTT-HK2.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề các số đặc trưng đo xu thế trung tâm. Có phần lời giải.",
-    "grade": 10,
-    "title": "Các số đặc trưng đo xu thế trung tâm – Giáo án Toán 10 có lời giải"
-  },
   "Lớp 10/GHK I Toán 10 - THPT Thanh Bình 1 - Đồng Tháp.docx": {
     "category": "kho-de",
     "description": "Tài liệu đề thi, Trường THPT Thanh Bình 1, 2023–2024. Tệp có mục đáp án.",
@@ -2846,18 +2594,6 @@
     "examCollection": "kiem-tra-hoc-ki",
     "grade": 10,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 10 Trường THPT Phan Châu Trinh 2024–2025 có đáp án"
-  },
-  "Lớp 10/Giáo án CV 5512 - Toán 10 - Chân Trời Sáng Tạo - HK2 - File word.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề dẤU CỦA TAM THỨC BẬC HAI (3 tiết). Có mục đáp án.",
-    "grade": 10,
-    "title": "DẤU CỦA TAM THỨC BẬC HAI (3 tiết) – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Giáo án cv 5512 -Toán 10 - Chân trời sáng tạo - HK1 - P2.docx": {
-    "category": "kho-phieu",
-    "description": "Bài tập Toán 10 chủ đề hÀM SỐ VÀ ĐỒ THỊ (2 tiết). Có mục đáp án.",
-    "grade": 10,
-    "title": "HÀM SỐ VÀ ĐỒ THỊ (2 tiết) – Bài tập Toán 10 có đáp án"
   },
   "Lớp 10/KNTT-GK1-TOÁN 10-THPT AN2 .docx": {
     "category": "kho-de",
@@ -3237,24 +2973,12 @@
     "grade": 10,
     "title": "Xác suất – Bài tập Toán 10 có lời giải"
   },
-  "Lớp 10/thuvienhoclieu.com-GA-Toan-10-Tich-hop-nang-luc-so-HK2.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về hàm số cho Toán lớp 10. Có mục đáp án.",
-    "grade": 10,
-    "title": "Hàm số – Giáo án Toán 10 có đáp án"
-  },
   "Lớp 10/thuvienhoclieu.com-TOAN-9-TUYEN-SINH-10-CHU-DE-5.-GIAI-TOAN-BANG-CAC-LAP-PHUONG-TRINH.docx": {
     "category": "kho-de",
     "description": "Tài liệu đề luyện. Tệp có phần lời giải.",
     "examCollection": "de-luyen",
     "grade": 9,
     "title": "Đề luyện Toán 9 – Đề số 5 – Giải bài toán bằng cách lập phương trình có lời giải"
-  },
-  "Lớp 10/ÔN TẬP CUỐI NĂM ĐẠI SỐ 10.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về đồ thị hàm số cho Toán lớp 10. Có phần lời giải.",
-    "grade": 10,
-    "title": "Đồ thị hàm số – Giáo án Toán 10 có lời giải"
   },
   "Lớp 10/ĐÁP ÁN GK10.docx": {
     "category": "kho-de",
@@ -3925,12 +3649,6 @@
     "grade": 11,
     "title": "Hàm số lượng giác và đồ thị (2 tiết) – Bài tập Toán 11 có đáp án"
   },
-  "Lớp 11/4. Bài 4 - PT lượng giác cơ bản.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề phương trình lượng giác cơ bản. Có phần lời giải.",
-    "grade": 11,
-    "title": "Phương trình lượng giác cơ bản – Giáo án Toán 11 có lời giải"
-  },
   "Lớp 11/50-cau-trac-nghiem-On-chuong-1-Ham-so-luong-giac-va-Phuong-trinh-luong-Giac-Lop-11.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề giá trị lượng giác của góc lượng giác. Có mục đáp án.",
@@ -3955,47 +3673,17 @@
     "grade": 11,
     "title": "Phép dời hình – Bài tập Toán 11 có lời giải"
   },
-  "Lớp 11/BAI-TAP-CUOI-CHUONG-IX.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề xác suất. Có mục đáp án.",
-    "grade": 11,
-    "title": "Xác suất – Giáo án Toán 11 có đáp án"
-  },
   "Lớp 11/Bai_02_Hai_duong_thang_song_song_03_tiet_Tuan_Hiep.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề hai đường thẳng song song. Có phần lời giải.",
     "grade": 11,
     "title": "Hai đường thẳng song song – Bài tập Toán 11 có lời giải"
   },
-  "Lớp 11/Bai_03_Duong_thang_song_song_mat_phang_03_tiet_Dung.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đường thẳng và mặt phẳng song song.",
-    "grade": 11,
-    "title": "Đường thẳng và mặt phẳng song song – Giáo án Toán 11"
-  },
-  "Lớp 11/Bai_04_Hai_mat_phang_song_song_03_tiet_Lam_P_Hang.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hai mặt phẳng song song.",
-    "grade": 11,
-    "title": "Hai mặt phẳng song song – Giáo án Toán 11"
-  },
-  "Lớp 11/Bai_05_Phep_chieu_song_song_02_tiet_Thuy.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề phép chiếu song song. Có phần lời giải.",
-    "grade": 11,
-    "title": "Phép chiếu song song – Giáo án Toán 11 có lời giải"
-  },
   "Lớp 11/Bai_06_On_tap_chuong_02_tiet_N_Hang.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề đường thẳng và mặt phẳng trong không gian. Có phần lời giải.",
     "grade": 11,
     "title": "Đường thẳng và mặt phẳng trong không gian – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/BÀI 1- GIỚI HẠN CỦA DÃY SỐ.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề giới hạn của dãy số.",
-    "grade": 11,
-    "title": "Giới hạn của dãy số – Giáo án Toán 11"
   },
   "Lớp 11/BÀI 1. GOC LUONG GIAC - TRALOINGAN.docx": {
     "category": "kho-phieu",
@@ -4015,47 +3703,11 @@
     "grade": 11,
     "title": "Hình chóp – Bài tập Toán 11 trả lời ngắn có lời giải"
   },
-  "Lớp 11/BÀI 18 LŨY THỪA VỚI SỐ MŨ THỰC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề luỹ thừa với số mũ thực. Có phần lời giải.",
-    "grade": 11,
-    "title": "Luỹ thừa với số mũ thực – Giáo án Toán 11 có lời giải"
-  },
   "Lớp 11/BÀI 2 PHÉP ĐỒNG DẠNG.docx": {
     "category": "kho-phieu",
     "description": "Bài tập về phép đồng dạng cho Toán lớp 11. Có phần lời giải.",
     "grade": 11,
     "title": "Phép đồng dạng – Bài tập Toán 11 có lời giải"
-  },
-  "Lớp 11/BÀI 2-Giới hạn của hàm số.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề giới hạn của hàm số.",
-    "grade": 11,
-    "title": "Giới hạn của hàm số – Giáo án Toán 11"
-  },
-  "Lớp 11/BÀI 21 PHƯƠNG TRÌNH BPT MŨ VF LOGA.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề bất phương trình. Có phần lời giải.",
-    "grade": 11,
-    "title": "Bất phương trình – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/BÀI 25 HAI MẶT PHẲNG VUÔNG GÓC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hai mặt phẳng vuông góc. Có phần lời giải.",
-    "grade": 11,
-    "title": "Hai mặt phẳng vuông góc – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/BÀI 27. THỂ TÍCH (KNTT).docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề thể tích. Có phần lời giải.",
-    "grade": 11,
-    "title": "Thể tích – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/BÀI 3-hàm số liên tục.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hàm số liên tục.",
-    "grade": 11,
-    "title": "Hàm số liên tục – Giáo án Toán 11"
   },
   "Lớp 11/BÀI 30. BIEN CO GIAO VA QUY TAC NHAN - TRALOINGAN.docx": {
     "category": "kho-phieu",
@@ -4068,12 +3720,6 @@
     "description": "Bài tập về số thập phân cho Toán lớp 11. Có phần lời giải.",
     "grade": 11,
     "title": "Số thập phân – Bài tập Toán 11 trả lời ngắn có lời giải"
-  },
-  "Lớp 11/BÀI TẬP CUOIS CHƯƠNG VI.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về lũy thừa và lôgarit cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Lũy thừa và lôgarit – Giáo án Toán 11 có lời giải"
   },
   "Lớp 11/Bài 01. Hai đường thẳng vuông góc_GV.docx": {
     "category": "kho-phieu",
@@ -4092,12 +3738,6 @@
     "description": "Bài tập Toán 11 chủ đề quan hệ vuông góc trong không gian.",
     "grade": 11,
     "title": "Quan hệ vuông góc trong không gian – Bài tập Toán 11"
-  },
-  "Lớp 11/Bài 01.ĐIỂM, ĐƯỜNG THẲNG VÀ MẶT PHẲNG TRONG KHÔNG GIAN.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về hình chóp cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Hình chóp – Giáo án Toán 11 có lời giải"
   },
   "Lớp 11/Bài 01_Dạng 01. Lý thuyết và bài tập về mẫu số liệu ghép nhóm_GV.pdf": {
     "category": "kho-phieu",
@@ -4765,18 +4405,6 @@
     "grade": 11,
     "title": "Đơn vị đo góc – Bài tập Toán 11 tự luận có lời giải"
   },
-  "Lớp 11/Bài 19 - Logarit.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về lôgarit cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Lôgarit – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Bài 20 - Ham so mu va ham so logarit.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về lôgarit cho Toán lớp 11.",
-    "grade": 11,
-    "title": "Lôgarit – Giáo án Toán 11"
-  },
   "Lớp 11/Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập_GV.docx": {
     "category": "kho-phieu",
     "description": "Bài tập về biến cố hợp, biến cố giao, biến cố độc lập cho Toán lớp 11. Có phần lời giải.",
@@ -4789,41 +4417,11 @@
     "grade": 11,
     "title": "Công thức cộng xác suất – Bài tập Toán 11 có lời giải"
   },
-  "Lớp 11/Bát xát 3 Bài đường thẳng vuông góc với mặt phẳng. toán 11. cánh diều.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đường thẳng vuông góc với mặt phẳng. Có phần lời giải.",
-    "grade": 11,
-    "title": "Đường thẳng vuông góc với mặt phẳng – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/C4 Bài 10.  Đường thẳng và mp trong kgian KNTT.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đường thẳng và mặt phẳng trong không gian.",
-    "grade": 11,
-    "title": "Đường thẳng và mặt phẳng trong không gian – Giáo án Toán 11"
-  },
   "Lớp 11/C4 Bài 14 Phép chiếu song song KNTT.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề phép chiếu song song ( 2 tiết). Có mục đáp án.",
     "grade": 11,
     "title": "Phép chiếu song song ( 2 tiết) – Bài tập Toán 11 có đáp án"
-  },
-  "Lớp 11/C4-Bài 11. Hai-duong-thang-cheo-nhau-và-hai-đường-thẳng-song-song sua.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về đường thẳng trong không gian cho Toán lớp 11. Có phần lời giải.",
-    "grade": 11,
-    "title": "Đường thẳng trong không gian – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/C9_B1_Bien co giao va QT nhan xac suat.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề xác suất. Có phần lời giải.",
-    "grade": 11,
-    "title": "Xác suất – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/CHUONG VIII - Bài 28. BIẾN CỐ HỢP, BIẾN CỐ GIAO, BIẾN CỐ ĐỘC LẬP-Số 2 Bảo Yên.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề biến cố hợp, biến cố giao, biến cố độc lập. Có phần lời giải.",
-    "grade": 11,
-    "title": "Biến cố hợp, biến cố giao, biến cố độc lập – Giáo án Toán 11 có lời giải"
   },
   "Lớp 11/CHUYÊN ĐỀ HSG PHẦN DÃY SỐ 11.docx": {
     "category": "kho-tai-lieu",
@@ -4849,36 +4447,6 @@
     "grade": 11,
     "title": "Phép dời hình – Chuyên đề Toán 11 có lời giải"
   },
-  "Lớp 11/CHƯƠNG 1 - BÀI 5. PTLG CƠ BẢN - CTST - THPT SỐ 4 TP LÀO CAI.doc": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề phương trình lượng giác cơ bản.",
-    "grade": 11,
-    "title": "Phương trình lượng giác cơ bản – Giáo án Toán 11"
-  },
-  "Lớp 11/CHƯƠNG 8- BÀI 3-HAI MẶT THẲNG VUÔNG GÓC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hai mặt phẳng vuông góc.",
-    "grade": 11,
-    "title": "Hai mặt phẳng vuông góc – Giáo án Toán 11"
-  },
-  "Lớp 11/CHƯƠNG I- BÀI 1. GÓC LƯỢNG GIÁC- CTST- TRƯỜNG THPT SỐ 4 TPLC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đường tròn. Có phần lời giải.",
-    "grade": 11,
-    "title": "Đường tròn – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/CHƯƠNG I- BÀI 3- CÁC CÔNG THỨC LƯỢNG GIÁC- CTST- TRƯỜNG THPT SỐ 4 TPLC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề công thức lượng giác. Có phần lời giải.",
-    "grade": 11,
-    "title": "Công thức lượng giác – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/CHương IV. HĐTH và TN.CDD1. Một số hình thức đầu tư tài chính.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về một số hình thức đầu tư tài chính cho Toán lớp 11.",
-    "grade": 11,
-    "title": "Một số hình thức đầu tư tài chính – Giáo án Toán 11"
-  },
   "Lớp 11/Cac-dang-toan-bai-ham-so-mu-va-logarit-HAY.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề tính chất và đồ thị của hàm số mũ, hàm số lôgarit.",
@@ -4891,119 +4459,11 @@
     "grade": 11,
     "title": "Dãy số (2 tiết) – Bài tập Toán 11"
   },
-  "Lớp 11/Chuong 2-Bai 7-Cap so nhan-KNTT-THPT So 3 Bảo Thang.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề cấp sô nhân.",
-    "grade": 11,
-    "title": "Cấp sô nhân – Giáo án Toán 11"
-  },
-  "Lớp 11/Chuong 2-On tap chuong 2-KNTT-THPT So 3 Bảo Thang.doc": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề cấp số cộng.",
-    "grade": 11,
-    "title": "Cấp số cộng – Giáo án Toán 11"
-  },
-  "Lớp 11/Chương 1 - Bài 1 -GTLG của 1 góc LG - Kết nối TT - THPT số 1 Bat Xat.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hàm số lượng giác và phương trình lượng giác.",
-    "grade": 11,
-    "title": "Hàm số lượng giác và phương trình lượng giác – Giáo án Toán 11"
-  },
-  "Lớp 11/Chương 1- Bài 4- Phương trình lượng giác cơ bản.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề phương trình lượng giác cơ bản. Có mục đáp án.",
-    "grade": 11,
-    "title": "Phương trình lượng giác cơ bản – Giáo án Toán 11 có đáp án"
-  },
-  "Lớp 11/Chương 1-Bài 4.  Hàm số lượng giác và đồ thị - CTST- Số 4 TPLC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hàm số lượng giác.",
-    "grade": 11,
-    "title": "Hàm số lượng giác – Giáo án Toán 11"
-  },
-  "Lớp 11/Chương 3 - Bài 8 - Mẫu số liệu ghép nhóm - KNTT - THPT số 2 Bắc Hà.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề mẫu số liệu ghép nhóm.",
-    "grade": 11,
-    "title": "Mẫu số liệu ghép nhóm – Giáo án Toán 11"
-  },
-  "Lớp 11/Chương 4 - Bài tập cuối chương IV - Kết nối tri thức - THPT Số 2 Si Ma cai.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về quan hệ song song trong không gian cho Toán lớp 11. Có mục đáp án.",
-    "grade": 11,
-    "title": "Quan hệ song song trong không gian – Giáo án Toán 11 có đáp án"
-  },
-  "Lớp 11/Chương 7 . Bài 1. Đạo hàm.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án 3 tiết với hoạt động hình thành định nghĩa đạo hàm và vận dụng vào bài toán vận tốc.",
-    "grade": 11,
-    "title": "Giáo án Đạo hàm Toán 11 – Định nghĩa và vận tốc tức thời"
-  },
-  "Lớp 11/Chương 7 . Bài 2. Các quy tắc tính đạo hàm . CTST .Nội trú Sapa (1).doc": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề các quy tắc tính đạo hàm. Có phần lời giải.",
-    "grade": 11,
-    "title": "Các quy tắc tính đạo hàm – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Chương 8 - Ôn tập chương - Sách Cánh diều - THPT số 1 MK.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đường thẳng và mặt phẳng song song. Có mục đáp án.",
-    "grade": 11,
-    "title": "Đường thẳng và mặt phẳng song song – Giáo án Toán 11 có đáp án"
-  },
-  "Lớp 11/Chương II - Bài 1 Dãy số - Cánh Diều - THPT số 4 Văn Bàn.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề dãy số. Có phần lời giải.",
-    "grade": 11,
-    "title": "Dãy số – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Chương II - Bài 3 - Tiết 14-Cấp số nhân - CTST - Trường THPT DTNT tỉnh LC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề cấp số nhân. Có phần lời giải.",
-    "grade": 11,
-    "title": "Cấp số nhân – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Chương II- Bài 2- CSC- CTST- THPT DTNT Tinh.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề cấp số cộng. Có mục đáp án.",
-    "grade": 11,
-    "title": "Cấp số cộng – Giáo án Toán 11 có đáp án"
-  },
   "Lớp 11/Chương II-Bài 1- DÃY SỐ.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề dãy số (2 tiết). Có mục đáp án.",
     "grade": 11,
     "title": "Dãy số (2 tiết) – Bài tập Toán 11 có đáp án"
-  },
-  "Lớp 11/Chương III-ÔN TẬP CHƯƠNG III-CD-THPT S1 Văn Bàn.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về dãy số cho Toán lớp 11.",
-    "grade": 11,
-    "title": "Dãy số – Giáo án Toán 11"
-  },
-  "Lớp 11/Chương IV.Bài 1. Đường thẳng và mặt phẳng trong không gian.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đường thẳng và mặt phẳng trong không gian. Có mục đáp án.",
-    "grade": 11,
-    "title": "Đường thẳng và mặt phẳng trong không gian – Giáo án Toán 11 có đáp án"
-  },
-  "Lớp 11/Chương IV.Bài 2. Hai đường thẳng song song.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hai đường thẳng song song. Có phần lời giải.",
-    "grade": 11,
-    "title": "Hai đường thẳng song song – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Chương IV.Bài 3. Đường thẳng và mặt phẳng song song-Cánh diều 11 (1).docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đường thẳng và mặt phẳng song song. Có phần lời giải.",
-    "grade": 11,
-    "title": "Đường thẳng và mặt phẳng song song – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Chương IX- ôn tập chương IX- KNTT-số 2 Bát Xát.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đạo hàm.",
-    "grade": 11,
-    "title": "Đạo hàm – Giáo án Toán 11"
   },
   "Lớp 11/Chương V - Bài 1 - Hậu- Sp2- CÁC SỐ ĐẶC TRƯNG ĐO XU THẾ TRUNG TÂM CHO MẪU SỐ LIỆU GHÉP NHÓM.docx": {
     "category": "kho-phieu",
@@ -5011,66 +4471,12 @@
     "grade": 11,
     "title": "Các số đặc trưng đo xu thế trung tâm cho mẫu số liệu ghép nhóm – Bài tập Toán 11 có lời giải"
   },
-  "Lớp 11/Chương V - Bài 16. GIỚI HẠN CỦA HÀM SỐ  - Kết nối TT - THPT số 2 TPLC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề giới hạn của hàm số. Có phần lời giải.",
-    "grade": 11,
-    "title": "Giới hạn của hàm số – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Chương V - Bài tập cuối chương 5 -KNTT - THPT số 2 TPLC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề giới hạn. Hàm số liên tục.",
-    "grade": 11,
-    "title": "Giới hạn. Hàm số liên tục – Giáo án Toán 11"
-  },
-  "Lớp 11/Chương V-Bài 3- Bài tập cuối chương V-CTST-NT Bắc Hà.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề các số đặc trưng đo xu thế trung tâm. Có phần lời giải.",
-    "grade": 11,
-    "title": "Các số đặc trưng đo xu thế trung tâm – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Chương VI - Bài 1- Phép tính lũy thừa - CTST - TT GDNN-GDTX Văn Bàn.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hàm số mũ và hàm số lôgarit.",
-    "grade": 11,
-    "title": "Hàm số mũ và hàm số lôgarit – Giáo án Toán 11"
-  },
   "Lớp 11/Chương VI - Bài 4 - PT, BPT mũ và lôgarit - Cánh diều - THPT Số 1 Bắc Hà( 1).docx": {
     "category": "kho-de",
     "description": "Tài liệu đề luyện. Tệp có phần lời giải.",
     "examCollection": "de-luyen",
     "grade": 11,
     "title": "Đề luyện Toán 11 – Bất phương trình có lời giải"
-  },
-  "Lớp 11/Chương VI - Bài tập cuối chương VI - Cánh diều - THPT số 1 Bắc Hà.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về hàm số mũ và lôgarit cho Toán lớp 11. Có mục đáp án.",
-    "grade": 11,
-    "title": "Hàm số mũ và lôgarit – Giáo án Toán 11 có đáp án"
-  },
-  "Lớp 11/Chương VI-Bài 1 Phép tính lũy thừa với số mũ thực- Cánh diều- THPT Số 1 Bắc Hà.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề phép tính lũy thừa với số mũ thực. Có phần lời giải.",
-    "grade": 11,
-    "title": "Phép tính lũy thừa với số mũ thực – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/Chương VI-Bài 4. Phương trình, bất phương trình mũ và Logarit.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án 2 tiết về cách nhận dạng và giải phương trình, bất phương trình mũ và lôgarit cơ bản.",
-    "grade": 11,
-    "title": "Giáo án Toán 11 về phương trình và bất phương trình mũ, lôgarit"
-  },
-  "Lớp 11/Chương VI. Bài 3 Hàm số mũ. Hàm số lôgarit-CTST-PTDTNT Bảo yên.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 10 chủ đề hàm số mũ – hàm số logarit.",
-    "grade": 10,
-    "title": "Hàm số mũ – hàm số logarit – Giáo án Toán 10"
-  },
-  "Lớp 11/Chương VII - Bài 3. Đạo hàm cấp hai - Số 1 SMC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đạo hàm cấp hai.",
-    "grade": 11,
-    "title": "Đạo hàm cấp hai – Giáo án Toán 11"
   },
   "Lớp 11/D00 - Các câu hỏi chưa phân dạng - Muc do 1 (cd20ec1bc6-1).doc": {
     "category": "kho-tai-lieu",
@@ -5169,12 +4575,6 @@
     "grade": 11,
     "title": "Đề luyện Toán 11 2024–2025 – Mã đề 111 có đáp án"
   },
-  "Lớp 11/GA-Tich-hop-nang-luc-so-Toan-11-HK1.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề giá trị lượng giác của góc lượng giác. Có mục đáp án.",
-    "grade": 11,
-    "title": "Giá trị lượng giác của góc lượng giác – Giáo án Toán 11 có đáp án"
-  },
   "Lớp 11/GHK1-K11-KNTT.docx.docx": {
     "category": "kho-de",
     "description": "Tài liệu đề thi, 2024–2025.",
@@ -5224,42 +4624,12 @@
     "grade": 11,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 Trường THPT Nguyễn Văn Linh 2024–2025 – Đề số 201 có lời giải"
   },
-  "Lớp 11/H11.C8-BÀI 1.HAI ĐƯỜNG THẲNG VUÔNG GÓC-CTST-BẢO YÊN 1.doc": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề hai đường thẳng vuông góc. Có phần lời giải.",
-    "grade": 11,
-    "title": "Hai đường thẳng vuông góc – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/HĐTHTN-LỰC CĂNG MẶT NGOÀI CỦA NƯỚC.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề mẫu số liệu ghép nhóm. Có phần lời giải.",
-    "grade": 11,
-    "title": "Mẫu số liệu ghép nhóm – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/KHBD - Khoảng cách TT GDNN - GDTX Si Ma Cai, chương 8, bài 5,.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề khoảng cách. Có phần lời giải.",
-    "grade": 11,
-    "title": "Khoảng cách – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/KHBD TOÁN 11- HK II- ĐÃ SỬA (1).docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề luỹ thừa với số mũ thực. Có mục đáp án.",
-    "grade": 11,
-    "title": "Luỹ thừa với số mũ thực – Giáo án Toán 11 có đáp án"
-  },
   "Lớp 11/KNTT_MỸ LỘC_NAM ĐỊNH_ĐỀ LỚP 11_HK1_NĂM 2023-2024.docx": {
     "category": "kho-de",
     "description": "Tài liệu đề luyện, Trường THPT Mỹ Lộc, 2023–2024. Tệp có phần lời giải.",
     "examCollection": "de-luyen",
     "grade": 11,
     "title": "Đề luyện Toán 11 Trường THPT Mỹ Lộc 2023–2024 – Mã đề 102 có lời giải"
-  },
-  "Lớp 11/Khoảng cách trong không gian.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề khoảng cách trong không gian. Có phần lời giải.",
-    "grade": 11,
-    "title": "Khoảng cách trong không gian – Giáo án Toán 11 có lời giải"
   },
   "Lớp 11/Ma_de_0111.docx": {
     "category": "kho-de",
@@ -5496,12 +4866,6 @@
     "grade": 11,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 Trường THPT Ngô Gia Tựtổ Toán -Tin 2024–2025 – Mã đề 101 có đáp án"
   },
-  "Lớp 11/TT Mường Khương BÀI 2 CHƯƠNG 5.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề quy tắc tính xác suất. Có phần lời giải.",
-    "grade": 11,
-    "title": "Quy tắc tính xác suất – Giáo án Toán 11 có lời giải"
-  },
   "Lớp 11/Toan-11-Dang-1-Ap-dung-cong-thuc-cong.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 11 chủ đề áp dụng công thức cộng lượng giác. Có mục đáp án.",
@@ -5596,18 +4960,6 @@
     "description": "Chuyên đề Toán 11 chủ đề giá trị lượng giác của góc lượng giác. Có phần lời giải.",
     "grade": 11,
     "title": "Giá trị lượng giác của góc lượng giác – Chuyên đề Toán 11 có lời giải"
-  },
-  "Lớp 11/chương IX- bài 31. ĐN và ý nghĩa đạo hàm- KNTT-THPT số 2 BX.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đạo hàm. Có phần lời giải.",
-    "grade": 11,
-    "title": "Đạo hàm – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/chương IX- bài 33. Đạo hàm cấp 2- KNTT-THPT số 2 BX.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đạo hàm cấp hai. Có phần lời giải.",
-    "grade": 11,
-    "title": "Đạo hàm cấp hai – Giáo án Toán 11 có lời giải"
   },
   "Lớp 11/de-cuoi-hoc-ky-1-toan-11-nam-2025-2026(1) (1).pdf": {
     "category": "kho-de",
@@ -5722,24 +5074,6 @@
     "grade": 11,
     "title": "Bộ đề học sinh giỏi Toán 11"
   },
-  "Lớp 11/ÔN TẬP C VII HH 11.doc": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề quan hệ vuông góc trong không gian. Có phần lời giải.",
-    "grade": 11,
-    "title": "Quan hệ vuông góc trong không gian – Giáo án Toán 11 có lời giải"
-  },
-  "Lớp 11/ÔN TẬP HỌC KÌ 2 Toán 11 KNTT.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề quan hệ vuông góc trong không gian.",
-    "grade": 11,
-    "title": "Quan hệ vuông góc trong không gian – Giáo án Toán 11"
-  },
-  "Lớp 11/ôn tập chương 7 - CTST - Nội trú Mường Khương(đã sửa).docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đạo hàm. Có mục đáp án.",
-    "grade": 11,
-    "title": "Đạo hàm – Giáo án Toán 11 có đáp án"
-  },
   "Lớp 11/ĐÁP ÁN DE THI GIUA KI 1 NAM 24-25 LOP 11.docx": {
     "category": "kho-de",
     "description": "Tài liệu đề thi, Trường THPT Chuyên, 2024–2025. Tệp có mục đáp án.",
@@ -5760,12 +5094,6 @@
     "examCollection": "kiem-tra-hoc-ki",
     "grade": 11,
     "title": "Đáp án đề kiểm tra giữa học kỳ 1 Toán 11 2025–2026 – Đề số 1"
-  },
-  "Lớp 11/ĐƯỜNG THẲNG VUÔNG GÓC VỚI MẶT PHẲNG.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 11 chủ đề đường thẳng vuông góc với mặt phẳng.",
-    "grade": 11,
-    "title": "Đường thẳng vuông góc với mặt phẳng – Giáo án Toán 11"
   },
   "Lớp 11/ĐỀ GIỮA KÌ 1 TOÁN 11-2024-241.doc": {
     "category": "kho-de",
@@ -7982,120 +7310,6 @@
     "grade": 12,
     "title": "Vị trí tương đối liên quan đến mặt cầu và ứng dụng thực tế – Bài tập Toán 12"
   },
-  "Lớp 12/Bài 1 Tính đơn điệu và cực trị.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề tính đơn điệu và cực trị của hàm số.",
-    "grade": 12,
-    "title": "Tính đơn điệu và cực trị của hàm số – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 10 Phương sai. Độ lệch chuẩn.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về phương sai. độ lệch chuẩn cho Toán lớp 12. Có mục đáp án.",
-    "grade": 12,
-    "title": "Phương sai. độ lệch chuẩn – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 11 Nguyên hàm.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề nguyên hàm.",
-    "grade": 12,
-    "title": "Nguyên hàm – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 12 Tích phân.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề tích phân. Có mục đáp án.",
-    "grade": 12,
-    "title": "Tích phân – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 13 Ứng dụng HH của TP.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề ứng dụng hình học của tích phân.",
-    "grade": 12,
-    "title": "Ứng dụng hình học của tích phân – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 14 PT Mặt phẳng.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề phương trình mặt phẳng.",
-    "grade": 12,
-    "title": "Phương trình mặt phẳng – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 15 PT ĐT trong KG.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề phương trình đường thẳng trong không gian.",
-    "grade": 12,
-    "title": "Phương trình đường thẳng trong không gian – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 16 Công thức tính góc trong KG.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề công thức tính góc trong không gian. Có mục đáp án.",
-    "grade": 12,
-    "title": "Công thức tính góc trong không gian – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 17 PT Mặt cầu.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề phương trình mặt cầu.",
-    "grade": 12,
-    "title": "Phương trình mặt cầu – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 18 XS có ĐK.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề xác suất có điều kiện. Có mục đáp án.",
-    "grade": 12,
-    "title": "Xác suất có điều kiện – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 19 Công thức XS.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề công thức xác suất toàn phần và công thức bayes. Có mục đáp án.",
-    "grade": 12,
-    "title": "Công thức xác suất toàn phần và công thức bayes – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 2 GTLN GTNN của hàm số.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề giá trị lớn nhât, giá trị nhỏ nhất của hàm số. Có mục đáp án.",
-    "grade": 12,
-    "title": "Giá trị lớn nhât, giá trị nhỏ nhất của hàm số – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 3 Đường tiệm cận.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề đường tiệm cận của đồ thị hàm số. Có mục đáp án.",
-    "grade": 12,
-    "title": "Đường tiệm cận của đồ thị hàm số – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 4 KS và vẽ ĐT hàm số.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề khảo sát sự biến thiên và vẽ đồ thị hàm số. Có mục đáp án.",
-    "grade": 12,
-    "title": "Khảo sát sự biến thiên và vẽ đồ thị hàm số – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 5 Ứng dụng của ĐH vào thực tiễn.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề ứng dụng đạo hàm để giải quyết.",
-    "grade": 12,
-    "title": "Ứng dụng đạo hàm để giải quyết – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 6 Vecto trong KG.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề vectơ trong không gian.",
-    "grade": 12,
-    "title": "Vectơ trong không gian – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 7 Hệ trục toạ độ trong KG.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề hệ trục toạ độ trong không gian. Có mục đáp án.",
-    "grade": 12,
-    "title": "Hệ trục toạ độ trong không gian – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Bài 8 Biểu thức toạ độ.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề biểu thức toạ độ của các phép toán vectơ.",
-    "grade": 12,
-    "title": "Biểu thức toạ độ của các phép toán vectơ – Giáo án Toán 12"
-  },
-  "Lớp 12/Bài 9 Khoảng BT và khoảng tứ phân vị.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề khoảng biến thiên và khoảng tứ phân vị.",
-    "grade": 12,
-    "title": "Khoảng biến thiên và khoảng tứ phân vị – Giáo án Toán 12"
-  },
   "Lớp 12/Bộ đề minh họa đề giữa kì 1 Toán 12.gv.docx": {
     "category": "kho-de",
     "description": "Tài liệu đề thi. Tệp có phần lời giải.",
@@ -8389,96 +7603,6 @@
     "description": "Bài tập về cực trị lên quan đến giá trị biểu thức cho Toán lớp 12. Có phần lời giải.",
     "grade": 12,
     "title": "Cực trị lên quan đến giá trị biểu thức – Bài tập Toán 12 có lời giải"
-  },
-  "Lớp 12/Chương 1. Bài 1. Tính đơn điệu của hàm số.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về tính đơn điệu của hàm số cho Toán lớp 12.",
-    "grade": 12,
-    "title": "Tính đơn điệu của hàm số – Giáo án Toán 12"
-  },
-  "Lớp 12/Chương 1. Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề giá trị lớn nhất và giá trị nhỏ nhất của hàm số.",
-    "grade": 12,
-    "title": "Giá trị lớn nhất và giá trị nhỏ nhất của hàm số – Giáo án Toán 12"
-  },
-  "Lớp 12/Chương 1. Bài tập cuối chương 1.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề đạo hàm. Có phần lời giải.",
-    "grade": 12,
-    "title": "Đạo hàm – Giáo án Toán 12 có lời giải"
-  },
-  "Lớp 12/Chương 2. Bài 2. Toa độ vec tơ.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề tên bài dạy: tọa độ của véc tơ. Có mục đáp án.",
-    "grade": 12,
-    "title": "Tên bài dạy: tọa độ của véc tơ – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Chương 2. Bài tập cuối chương 2.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề biểu thức toạ độ của các phép toán vectơ. Có mục đáp án.",
-    "grade": 12,
-    "title": "Biểu thức toạ độ của các phép toán vectơ – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Chương 3. Bài 1. Khoảng biến thiên, khoảng tứ phân vị của MSL ghép nhóm.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề khoảng biến thiên , khoảng tứ phân vị của mẫu số liệu ghép nhóm. Có phần lời giải.",
-    "grade": 12,
-    "title": "Khoảng biến thiên , khoảng tứ phân vị của mẫu số liệu ghép nhóm – Giáo án Toán 12 có lời giải"
-  },
-  "Lớp 12/Chương 3. Bài 2. Phương sai độ lệch chuẩn của mẫu số liệu ghép nhóm.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về phương sai độ lệch chuẩn của mẫu số liệu ghép nhóm cho Toán lớp 12. Có mục đáp án.",
-    "grade": 12,
-    "title": "Phương sai độ lệch chuẩn của mẫu số liệu ghép nhóm – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Chương 4. Bài 3. Tích phân.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề tích phân.",
-    "grade": 12,
-    "title": "Tích phân – Giáo án Toán 12"
-  },
-  "Lớp 12/Chương 4. Bài 4. Ứng dụng hình học của tích phân.doc": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề ứng dụng của tích phân trong hình học.",
-    "grade": 12,
-    "title": "Ứng dụng của tích phân trong hình học – Giáo án Toán 12"
-  },
-  "Lớp 12/Chương 4. Bài tập cuối chương 4.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề nguyên hàm. Có phần lời giải.",
-    "grade": 12,
-    "title": "Nguyên hàm – Giáo án Toán 12 có lời giải"
-  },
-  "Lớp 12/Chương 5. Bài 3. Phương trình mặt cầu.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề phương trình mặt cầu. Có mục đáp án.",
-    "grade": 12,
-    "title": "Phương trình mặt cầu – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Chương 5. Bài tập cuối chương 5.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề phương trình mặt phẳng. Có mục đáp án.",
-    "grade": 12,
-    "title": "Phương trình mặt phẳng – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/Chương 6. Bài 1. Xác suất có điều kiện.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề xác suất có điều kiện. Có phần lời giải.",
-    "grade": 12,
-    "title": "Xác suất có điều kiện – Giáo án Toán 12 có lời giải"
-  },
-  "Lớp 12/Chương 6. Bài 2. Công thức xác suất toàn phần, công thức Bayes.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề công thức Bayes.",
-    "grade": 12,
-    "title": "Công thức Bayes – Giáo án Toán 12"
-  },
-  "Lớp 12/Chương 6. Bài tập cuối chương 6.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về xác suất cho Toán lớp 12. Có phần lời giải.",
-    "grade": 12,
-    "title": "Xác suất – Giáo án Toán 12 có lời giải"
   },
   "Lớp 12/Chủ đề Bóng cứu hạn Toán 12-1.docx": {
     "category": "kho-phieu",
@@ -9126,71 +8250,11 @@
     "grade": 12,
     "title": "Hệ trục toạ độ trong không gian – Bài tập Toán 12"
   },
-  "Lớp 12/HĐTHTN 1 KS và VĐT với phần mền Geogebra.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề khảo sát và vẽ đồ thị hàm số.",
-    "grade": 12,
-    "title": "Khảo sát và vẽ đồ thị hàm số – Giáo án Toán 12"
-  },
-  "Lớp 12/HĐTHTN 2 Vẽ vectơ tổng của 3 VT.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về vectơ cho Toán lớp 12.",
-    "grade": 12,
-    "title": "Vectơ – Giáo án Toán 12"
-  },
-  "Lớp 12/HĐTHTN 5 Vẽ đồ hoạ 3D với Geogebra.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Tài liệu về đồ thị hàm số cho Toán lớp 12.",
-    "grade": 12,
-    "title": "Đồ thị hàm số – Giáo án Toán 12"
-  },
   "Lớp 12/HĐTHTN. Một só vấn đề về thuế.docx": {
     "category": "kho-phieu",
     "description": "Bài tập về một số vấn đề về thuế cho Toán lớp 12. Có phần lời giải.",
     "grade": 12,
     "title": "Một số vấn đề về thuế – Bài tập Toán 12 có lời giải"
-  },
-  "Lớp 12/KHBD-CDHT Toan 12.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề phương sai và độ lệch chuẩn. Có mục đáp án.",
-    "grade": 12,
-    "title": "Phương sai và độ lệch chuẩn – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/KHBD-GT12 - CTST-C1-B3 DUONG TIEM CAN CUA DTHS.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề đường tiệm cận của đồ thị hàm số.",
-    "grade": 12,
-    "title": "Đường tiệm cận của đồ thị hàm số – Giáo án Toán 12"
-  },
-  "Lớp 12/KHBD-GT12 - CTST-C1-BT CUOI CHUONG 1.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề đạo hàm. Có mục đáp án.",
-    "grade": 12,
-    "title": "Đạo hàm – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/KHBD-GT12 - CTST-C2-B1 VECTO VA CAC PHEP TOAN TRONG KG.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề vectơ và các phép toán trong không gian. Có phần lời giải.",
-    "grade": 12,
-    "title": "Vectơ và các phép toán trong không gian – Giáo án Toán 12 có lời giải"
-  },
-  "Lớp 12/KHBD-GT12 - CTST-C2-B2 TOA DO VECTO TRONG KG.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề tọa độ của vectơ trong không gian.",
-    "grade": 12,
-    "title": "Tọa độ của vectơ trong không gian – Giáo án Toán 12"
-  },
-  "Lớp 12/KHBD-GT12 - CTST-C3-B1 KHOANG NIEN THIEN VA KHOANG TU PHAN VI.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề khoảng biến thiên khoảng tứ phân vị.",
-    "grade": 12,
-    "title": "Khoảng biến thiên khoảng tứ phân vị – Giáo án Toán 12"
-  },
-  "Lớp 12/KHBD-GT12 - CTST-C3-B2 PHUONG SAI VA DO LECH CHUAN.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm.",
-    "grade": 12,
-    "title": "Phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm – Giáo án Toán 12"
   },
   "Lớp 12/KHBD-GT12 - CTST-FULL CHUONG 1- 0774860155.docx": {
     "category": "kho-de",
@@ -9198,24 +8262,6 @@
     "examCollection": "de-luyen",
     "grade": 12,
     "title": "Đề khảo sát Toán 12 – Tính đơn điệu và cực trị của hàm số"
-  },
-  "Lớp 12/KHBD-Toan 12_Chương 1 - Bai 4-5,ônchuong (6b3f925767-1).docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề khảo sát sự biến thiên và vẽ đồ thị của hàm số.",
-    "grade": 12,
-    "title": "Khảo sát sự biến thiên và vẽ đồ thị của hàm số – Giáo án Toán 12"
-  },
-  "Lớp 12/KHBD-Toan 12_Chương 2 (9083f6253a-1).docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề vectơ trong không gian. Có mục đáp án.",
-    "grade": 12,
-    "title": "Vectơ trong không gian – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/KHBD-Toan 12_HĐTN+matran(X).docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề khảo sát và vẽ đồ thị hàm số. Có phần lời giải.",
-    "grade": 12,
-    "title": "Khảo sát và vẽ đồ thị hàm số – Giáo án Toán 12 có lời giải"
   },
   "Lớp 12/LyThuyet-Mu_logarit.doc": {
     "category": "kho-phieu",
@@ -10389,18 +9435,6 @@
     "grade": 12,
     "title": "Đề luyện Toán 12 – Biểu thức toạ độ của các phép toán vectơ có lời giải"
   },
-  "Lớp 12/thuvienhoclieu.com-GA-NLS-Toan-12-KNTT-HK1.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề tính đơn điệu và cực trị của hàm số. Có mục đáp án.",
-    "grade": 12,
-    "title": "Tính đơn điệu và cực trị của hàm số – Giáo án Toán 12 có đáp án"
-  },
-  "Lớp 12/thuvienhoclieu.com-GA-NLS-Toan-12-KNTT-HK2.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề nguyên hàm. Có mục đáp án.",
-    "grade": 12,
-    "title": "Nguyên hàm – Giáo án Toán 12 có đáp án"
-  },
   "Lớp 12/thuvienhoclieu.com-Trac-nghiem-DUNG-SAI-bieu-thuc-toa-do-cacphep-toan-vecto-trong-khong-gian-lop-12-hay.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 12 chủ đề các phép toán vectơ.",
@@ -10419,24 +9453,6 @@
     "description": "Bài tập Toán 12 chủ đề nguyên hàm.",
     "grade": 12,
     "title": "Nguyên hàm – Bài tập Toán 12"
-  },
-  "Lớp 12/Ôn tập chương 2.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề hệ trục toạ độ trong không gian.",
-    "grade": 12,
-    "title": "Hệ trục toạ độ trong không gian – Giáo án Toán 12"
-  },
-  "Lớp 12/Ôn tập chương 5.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề phương pháp toạ độ trong không gian.",
-    "grade": 12,
-    "title": "Phương pháp toạ độ trong không gian – Giáo án Toán 12"
-  },
-  "Lớp 12/Ôn tập chương 6.docx": {
-    "category": "kho-tai-lieu",
-    "description": "Giáo án Toán 12 chủ đề xác suất có điều kiện.",
-    "grade": 12,
-    "title": "Xác suất có điều kiện – Giáo án Toán 12"
   },
   "Lớp 12/ĐỀ TOÁN 12 NĂM 2025.doc": {
     "category": "kho-de",
