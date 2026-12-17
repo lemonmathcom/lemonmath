@@ -53,7 +53,7 @@ function catalogFilters(lang, T, archive) {
     <fieldset><legend>${labels('Theo lớp', 'By grade')}</legend>${levelRows}${buttons('lop', { 0: grades[0] })}</fieldset>
     <fieldset><legend>${labels('Theo loại tài liệu', 'By resource type')}</legend><div class="lc-groups">${buttons('nhom', groups)}</div></fieldset>
     <div class="lc-controls">
-      ${select(labels('Kỳ thi và thời điểm', 'Exam or period'), 'dot', periods)}
+      ${select(labels('Kì thi và thời điểm', 'Exam or period'), 'dot', periods)}
       ${select(labels('Loại cụ thể', 'Specific type'), 'loai', types)}
       ${select(labels('Định dạng', 'Format'), 'dinhdang', { PDF:'PDF', Word:'Word', web:labels('Trang web','Web page') })}
       <button class="btn btn-ghost" type="reset">${T.clear}</button>

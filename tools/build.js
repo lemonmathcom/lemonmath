@@ -653,7 +653,9 @@ function shell(o) {
     NL(formulasDir(lang), T.fcTitle) + (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
     sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teachItems.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
   // Footer in four labelled columns (14/12/2026, grouped links read faster than one long row); the report link and print button stay.
-  const fcol = (title, links) => '<div class="foot-col"><p class="foot-h">' + esc(title) + '</p>' + links.filter(Boolean).join('') + '</div>';
+  // UX2 TC5 (17/12/2026): each group is a <details>, open by default (no script, computers); assets/site.js closes them on
+  // phones, where the four groups stacked made the footer almost two screens long
+  const fcol = (title, links) => '<details class="foot-col" open><summary class="foot-h">' + esc(title) + '</summary><div class="foot-links">' + links.filter(Boolean).join('') + '</div></details>';
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
     fcol(T.footCols[0], [FL(pressDir(lang), 'News'), FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
@@ -692,7 +694,7 @@ function shell(o) {
     '<div class="layout">\n' + side +
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
-    '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
+    '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p class="foot-slogan">' + esc(T.slogan) + '</p><p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
     '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button>' +
     // Gọn nút (18/12/2026): light/dark moved here from the top bar; the print button hides on pages that have their own (style.css)
     '<button id="theme-btn" class="foot-theme" type="button" aria-label="' + esc(T.theme) + '" hidden>' + THEME_ICON + '<span class="foot-theme-t">' + esc(T.themeShort) + '</span></button></div>\n</footer>\n' +
@@ -984,8 +986,9 @@ function homePage(lang) {
   };
   const quickLinks = '<nav class="home-quick" id="quick-links" tabindex="-1" aria-label="' + esc(T.quickLinks) + '">' +
     shortcut(examTarget(lang, pastPaperTrack), pastPaperTrack[lang], 'search') +
-    toolShortcut('math-practice', 'target', T.practiceTopic) + toolShortcut('worksheet-generator', 'ruler') +
-    shortcut(libraryDir(lang), T.readyLibrary, 'shapes') + '</nav>';
+    // the same names as the menu (17/12/2026, UX2 ĐH1): "Luyện theo chủ đề" opened Luyện toán and "Tài liệu có sẵn" opened Thư viện
+    toolShortcut('math-practice', 'target') + toolShortcut('worksheet-generator', 'ruler') +
+    shortcut(libraryDir(lang), libraryText[lang].nav, 'shapes') + '</nav>';
   // The past papers bank already has a direct shortcut above the exam tracks.
   const featured = new Set(['vao-10', 'thpt', 'danh-gia-nang-luc']);
   const examCards = (list) => '<div class="cards">' + list.map((e) => examCard(lang, d, e)).join('\n') + '</div>';
@@ -1041,7 +1044,9 @@ function homePage(lang) {
     '<div data-step="teacher" hidden><p class="hm-q">' + esc(M.teacherIntro) + '</p><p class="hm-teach">' + meTeach.map(([dir, name, hash]) => '<a href="' + relDir(d, dir) + hash + '">' + esc(name) + '</a>').join('') + '</p>' +
     '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div></div>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
-    '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '<span class="home-wordmark">Lemonmath</span></span>' +
+    '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) +
+    // UX2 TC1–TC2 (17/12/2026): say what the site is on the first screen, and bring back the slogan in small print
+    '<span class="home-name"><span class="home-wordmark">Lemonmath</span><span class="home-tag">' + esc(T.homeTag) + '</span><span class="home-slogan">' + esc(T.slogan) + '</span></span></span>' +
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
     audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav>' + meCard + '</div>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
@@ -1102,12 +1107,18 @@ function gradeTools(lang, d, g) {
   return links ? '<nav class="grade-tools" aria-label="' + esc(T.quickLinks) + '">' + links + '</nav>' : '';
 }
 
+/* Vietnamese words written for primary learners ("em") turned into the words for grade 6 and up ("bạn"). Only the pronoun
+ * itself changes: "em" between spaces or punctuation, never inside a word (xem, kem). */
+const ban = (s) => String(s).replace(/(^|[\s(“"'])([Ee])m(?=$|[\s,.!?…:;)”"'])/g, (m, pre, e) => pre + (e === 'E' ? 'Bạn' : 'bạn'));
+
 /* "Hôm nay học gì?" (Đợt 1, 16/12/2026): an empty box that assets/today.js fills from this browser's journal (grades with lessons only). */
 function todayBox(lang, d, g, full) {
   if (!full || g.exam) return '';
   const X = UI[lang].today, practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
   const t = { young: g.n <= 5, h: X.h, review: X.review, next: X.next, start: X.start, practise: X.practise, all: X.all, who: X.who, whyReview: X.whyReview('{x}'), whyFresh: X.whyFresh('{x}'), whyFresh1: X.whyFresh1,
     whyStart: X.whyStart, whyPractise: X.whyPractise('{x}'), allDone: X.allDone, empty: X.empty };
+  // the words say "em"; from grade 6 up Lemonmath says "bạn" (17/12/2026, UX2 BH4)
+  if (lang === 'vi' && !t.young) Object.keys(t).forEach((k) => { if (typeof t[k] === 'string') t[k] = ban(t[k]); });
   const journey = relDir(d, journeyDir(lang)), practiceUrl = practice ? relDir(d, toolDir(lang, practice)) + '?grade=g' + g.n + '&level=' : '';
   // The card is written here as assets/today.js draws it for a learner who has not started yet (16/12/2026, page speed check):
   // with JavaScript on it shows from the first paint (.js .today-card[hidden] in style.css), so it no longer appears late and
@@ -2304,7 +2315,7 @@ const TOOLS = (function () {
   });
   return { cats, all, live: all.filter((t) => t.status === 'live') };
 })();
-const NEW_DAYS = 45; // a tool shows the "New" badge for this many days after "added"
+const NEW_DAYS = 14; // a tool shows the "New" badge for this many days after "added" (45 until 17/12/2026: every tool wore it)
 
 function toolCard(lang, d, t) {
   const T = UI[lang], c = TOOLS.cats.find((x) => x.id === t.cat);

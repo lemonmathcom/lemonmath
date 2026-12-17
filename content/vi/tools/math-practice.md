@@ -5,7 +5,7 @@ description: Tự luyện Toán lớp 1 đến lớp 12. Chọn chủ đề, đ�
 
 ## Thử một ví dụ
 
-Nếu em thường nhầm dấu khi trừ, hãy chọn một bài có phép trừ và làm vài câu trên giấy. Khi xem kết quả, đặt hai cách làm cạnh nhau. Dấu nào khác nhau đầu tiên?
+Nếu bạn thường nhầm dấu khi trừ, hãy chọn một bài có phép trừ và làm vài câu trên giấy. Khi xem kết quả, đặt hai cách làm cạnh nhau. Dấu nào khác nhau đầu tiên?
 
 ## Luyện từ ngân hàng câu hỏi
 

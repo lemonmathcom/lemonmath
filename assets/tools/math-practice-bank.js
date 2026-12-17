@@ -97,7 +97,7 @@
   root.LMPracticeBank = function (panel, ctx, url) {
     const { esc, sampleIndexes } = root.LMT;
     const text = ctx.vi ? {
-      grade: 'Lớp', pickGrade: 'Chọn lớp', topic: 'Chủ đề', allTopics: 'Tất cả chủ đề', mix: '🔀 Ôn trộn: các chương em đã học',
+      grade: 'Lớp', pickGrade: 'Chọn lớp', topic: 'Chủ đề', allTopics: 'Tất cả chủ đề', mix: '🔀 Ôn trộn: các chương đã học',
       level: 'Độ khó', allLevels: 'Tất cả mức độ', levels: ['Nhận biết', 'Thông hiểu', 'Vận dụng', 'Vận dụng cao'],
       count: 'Số câu', start: 'Bắt đầu luyện', retry: 'Thử tải lại', selectFirst: 'Chọn lớp để xem các chủ đề có thể luyện.',
       loading: 'Đang tải ngân hàng câu hỏi…', loadingSet: 'Đang lấy bộ câu hỏi…',
