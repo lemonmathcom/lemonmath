@@ -80,7 +80,7 @@ def solve(g,code,n,imgs,other,key):
     validate(g,ids,answers)
     def compare(data):
         validate(g,ids,data)
-        require(all(re.sub(r'\s+','',x)==re.sub(r'\s+','',y) for x,y in zip(answers,data)))
+        require(all(x.strip()==y.strip() for x,y in zip(answers,data)))
     b=ask(B,task+'Independently calculate and verify by substitution or another method. Reject unless all questions are legible and fully solved. Return {"answers":["final answer per question in order"]}.',other,2600,73)
     compare(b['answers'])
     if key:

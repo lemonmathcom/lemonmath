@@ -9,11 +9,13 @@ for g in [5,9,12]:
     require(eligible(g,dt.datetime(2026,12,18,15,35)))
 validate(12,labels(12,22),['B']*12+['ĐSSĐ']*4+['3,5']*6)
 im=Image.new('RGB',(800,480),'white')
-ImageDraw.Draw(im).text((40,120),'12 x 7 = ?',font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',64),fill='black')
+ImageDraw.Draw(im).text((40,120),'12 × 7 = ?',font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',64),fill='black')
 buf=io.BytesIO()
 im.save(buf,'PNG')
+passed=[]
 for model in (A,B):
-    result=ask(model,'Calculate the multiplication in this image. Return {"answer":"number"}',[base64.b64encode(buf.getvalue()).decode()],128)
-    require(str(result['answer'])=='84')
-    print(model,'vision arithmetic OK',flush=True)
+    result=ask(model,'Read the expression and perform multiplication. Return the expression and a numeric result in JSON. Keys: expression, answer.',[base64.b64encode(buf.getvalue()).decode()],128)
+    print(model,result,flush=True)
+    passed.append(str(result['answer'])=='84')
+require(all(passed))
 print('Candidates', {g:len(v) for g,v in discover([5,9,12]).items()})
