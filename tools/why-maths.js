@@ -315,7 +315,7 @@ function render(lang, parent, lessonUrl, chapterLinks = () => '') {
     </section>`).join('');
   const body = `<article class="wm" data-pagefind-body>
     <h1>${title[lang]}</h1>
-    <p class="wm-lead">${vi ? 'Em muốn chia đủ cốc cho các bạn? Hay muốn biết mình được trả lại bao nhiêu tiền? Chọn lớp, mở danh sách tình huống rồi chọn chương. Trong chương, em mở “Ứng dụng của từng bài học” để chọn bài.' : 'Can you find enough cups for your friends or check the change you get at a shop? Choose a grade, open the list of problems and pick a chapter. Then open “Everyday uses of each lesson” to choose a lesson.'}</p>
+    <p class="wm-lead">${vi ? 'Em muốn chia đủ cốc cho các bạn? Hay muốn biết mình được trả lại bao nhiêu tiền? Chọn lớp, mở danh sách tình huống rồi chọn chương. Trong chương, em mở “Ứng dụng của từng bài học” để chọn bài. Trong mỗi bài, em có thể thử hai mô phỏng có hình và xem cách làm từng bước.' : 'Can you find enough cups for your friends or check the change you get at a shop? Choose a grade, open the list of problems and pick a chapter. Then open “Everyday uses of each lesson” to choose a lesson.'}</p>
     ${gradeStories(lang, lessonUrl, chapterLinks)}
     <h2>${vi ? 'Ba thử thách có thanh trượt' : 'Three more challenges with sliders'}</h2>
     <p>${vi ? 'Chọn một thử thách. Kéo thanh trượt trong lời giải để xem điều gì thay đổi.' : 'Choose a challenge and move the slider in the solution to see what changes.'}</p>

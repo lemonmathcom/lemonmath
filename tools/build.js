@@ -41,6 +41,7 @@ const coreSkills = require('./core-skills.js');
 const whyMaths = require('./why-maths.js');
 const whyChapters = require('./why-chapters.js');
 const whyLessons = require('./why-lessons.js');
+const labs = require('./labs/index.cjs');
 function whyMathsPage(lang) {
   const d = whyMaths.dir(lang), altDir = whyMaths.dir(other(lang));
   const article = PARENT_ARTICLES[lang].find(a => a.id === 'why-learn-maths');
@@ -354,7 +355,7 @@ function loadLessons() {
           try {
             rendered = render(body, { marked, katex, lang, young: g.n >= 1 && g.n <= 5, paper: meta.type === 'paper', warn: (m) => warn(rel + ': ' + m) });
           } catch (e) { fail(rel + ': ' + e.message); return; }
-          const modified = maxDay([isoDay(gitDate(rel)), quick && checkDate[lang], !g.exam && lessonStoriesDate]);
+          const modified = maxDay([isoDay(gitDate(rel)), quick && checkDate[lang], !g.exam && lessonStoriesDate, !g.exam && lang === 'vi' && labDate]);
           ls.content[lang] = { meta, rendered, rel, body, modified, words: body.length };
         });
         return ok && ls.content.en && ls.content.vi;
@@ -1206,6 +1207,7 @@ function chapterIntro(lang, ch, d) {
 
 const examplesDate = isoDay(gitDate('data/why-chapters.json'));
 const lessonStoriesDate = isoDay(gitDate('data/why-lessons.json'));
+const labDate = isoDay(gitDate('tools/labs'));
 function chapterPage(lang, ch) {
   const T = UI[lang], d = chapterDir(lang, ch), alt = chapterDir(other(lang), ch), g = ch.grade;
   const formulas = checks.chapter(lang, ch.id, checkHref(lang, d));
@@ -1360,6 +1362,7 @@ function textbookLine(lang, id) {
 }
 
 function lessonPage(lang, ls) {
+  const hasLab = lang === 'vi' && !ls.grade.exam;
   const T = UI[lang], d = lessonDir(lang, ls), alt = lessonDir(other(lang), ls), ch = ls.chapter, g = ls.grade;
   const C = ls.content[lang], r = C.rendered, meta = C.meta;
   const inGrade = lessons.filter((x) => x.grade === g);
@@ -1395,6 +1398,7 @@ function lessonPage(lang, ls) {
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     (g.exam ? '' : whyLessons.show(lang, ls, link(chapterDir(lang, ch)))) +
+    (hasLab ? labs.render(ls.id) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
     video + (!isPaper ? partsBarSlot(lang, lessonHtml, young) : '') +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
@@ -1418,9 +1422,9 @@ function lessonPage(lang, ls) {
     math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
-    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : [], g.exam ? [] : ['assets/why-lessons.css']),
+    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : [], g.exam ? [] : ['assets/why-lessons.css'], hasLab ? ['assets/lesson-labs.css'] : []),
     lightPrint: !!drill,
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : []),
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : [], hasLab ? ['assets/lesson-labs.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -2566,7 +2570,7 @@ function writePwa() {
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
   if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js',
     '/assets/family-journey.js', '/assets/family-paper.js', '/assets/vietnam-mock-history.js');
-  core.push('/assets/why-lessons.css', '/assets/why-chapters.css', '/assets/why-maths.css');
+  core.push('/assets/lesson-labs.css', '/assets/lesson-labs.js', '/assets/why-lessons.css', '/assets/why-chapters.css', '/assets/why-maths.css');
   core.push('/assets/family.css',
     ...['400', '600', '700'].map(w => '/assets/fonts/be-vietnam-pro-latin-ext-' + w + '-normal.woff2'),
     ...['latin', 'latin-ext', 'vietnamese'].map(s => '/assets/fonts/be-vietnam-pro-' + s + '-400-italic.woff2'));

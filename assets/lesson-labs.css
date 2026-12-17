@@ -1,0 +1,53 @@
+.lm-explore {
+  margin: 1rem 0 1.4rem;
+  padding: .9rem clamp(.65rem, 3vw, 1.2rem);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  border-radius: 1rem;
+  background: var(--surface2);
+  scroll-margin-top: calc(var(--topbar) + 1rem);
+}
+.lesson .lm-explore h2 { margin: 0; font-size: 1.22rem; }
+.lesson:is([data-grade="1"],[data-grade="2"],[data-grade="3"]) .lm-explore { font-size: max(18px, 1.125rem); }
+.lm-explore p { margin: .4rem 0 .8rem; }
+.lm-explore small { display: block; font-size: .88em; color: var(--muted); }
+.lm-demo { background: var(--surface); border: 1px solid var(--line); border-radius: .9rem; margin-block: .6rem; }
+.lm-explore summary { cursor: pointer; padding: .7rem; min-height: 46px; font-weight: 700; color: var(--link); }
+.lm-demo summary b { color: var(--lemon-ink); background: var(--lemon); border-radius: 50%; display: inline-block; text-align: center; width: 1.65em; line-height: 1.65; margin-right: .3rem; }
+.lm-desk { padding: 0 .8rem .8rem; }
+.lm-explore fieldset { min-width: 0; padding: 0; margin: .6rem 0; border: 0; }
+.lm-explore legend { font-size: .96em; font-weight: bold; margin-bottom: .25rem; }
+.lm-explore label { display: inline-block; max-width: 100%; position: relative; margin: .18rem .3rem .18rem 0; }
+.lm-explore label input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.lm-explore label span, .lm-explore button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: .5rem .8rem;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lm-explore :checked + span, .lm-explore .lm-next-step { background: var(--ink); color: var(--surface); }
+.lm-explore :checked + span::before { content: '✓ '; padding-right: .25em; }
+.lm-explore input:focus-visible + span, .lm-explore :is(summary,button):focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.lm-explore [hidden] { display: none !important; }
+.lm-explore figure { max-width: 28rem; margin: .6rem auto; padding: 0; }
+.lm-explore svg { display: block; width: 100%; height: auto; border-radius: .85rem; background: #f5f9fc; border: 1px solid #d6e3ed; color: #193459; fill: #193459; }
+.lm-explore figcaption { font-size: 1em; padding: .65rem 0; text-align: left; }
+.lm-explore .lm-reason { border-top: 1px solid var(--line); }
+.lm-reason summary { padding-left: 0; }
+.lm-reason ol { padding-left: 1.65rem; margin: 0 0 .6rem; }
+.lm-reason li { margin-bottom: .65rem; padding: .3rem; scroll-margin-block: 7rem; }
+.lm-reason li::marker { font-weight: 800; color: var(--link); }
+.lm-reason li:last-child { background: var(--surface2); border-radius: .55rem; padding: .65rem; }
+.lm-explore button { margin: .2rem .4rem .2rem 0; }
+@media print {
+  .lm-explore fieldset, .lm-explore button, .lm-explore > p { display: none; }
+  .lm-explore figure { width: 80mm; }
+  .lm-demo { break-inside: avoid; }
+}
