@@ -138,3 +138,9 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 ## Gợi ý từng bước khi luyện (14/12/2026, commit 07505a8)
 - assets/tools/math-practice-bank.js: hintSteps(item) cắt lời giải có sẵn (item.e) thành bước, dừng trước bước lộ đáp án (nêu phương án/đáp án, chứa nội dung phương án đúng, chứa đáp số); luôn giữ lại bước cuối trước đáp án; câu Đúng/Sai thì che chữ Đúng/Sai. Tối đa 3 gợi ý. Khoảng 52% câu có gợi ý. Không dùng AI.
 - Học sinh mở từng gợi ý (nút #mpb-hint); phần kết quả ghi số gợi ý đã xem. Kiểm tra: tools/test/practice-bank.test.js.
+
+## Lịch sử Toán học (17/12/2026, chủ dự án: "Làm nghiên cứu về lịch sử toán đăng lên web")
+- Một bài nghiên cứu song ngữ: content/<lang>/history-of-maths.md (frontmatter title, seotitle, description, date) → /vi/lich-su-toan-hoc/ và /history-of-maths/ (historyPage, historyDir, HIST_TEXT trong tools/build.js; JSON-LD Article; mục lục khi có từ 3 mục ##). Liên kết ở cột "Học" của chân trang.
+- Thân bài dùng cú pháp bài học (:::example, :::story, :::exercise ::hint ::solution) và liên kết lesson:<id> sang bài học liên quan; id bài bị đổi/xoá thì build báo lỗi.
+- Mọi dữ kiện có nguồn ở mục "Nguồn tham khảo" / "Sources" cuối bài (MacTutor, bảo tàng, IMU, IMO, báo chí…). Thêm dữ kiện mới thì thêm nguồn; chỗ còn tranh luận (Lương Thế Vinh và Đại thành toán pháp, năm đỗ trạng nguyên) viết rõ là còn bàn.
+

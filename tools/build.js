@@ -138,8 +138,8 @@ if (!/^https:\/\/[^\s/]+$/.test(site.url)) fail('data/curriculum.json: "url" ph�
 
 const LANGS = ['en', 'vi'];
 const LANG = {
-  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', paper: 'learn-on-paper', parents: 'parents', news: 'new-materials', week: 'this-week', puzzle: 'weekly-puzzle', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
-  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', paper: 'hoc-tren-giay', parents: 'phu-huynh', news: 'nhan-tai-lieu', week: 'bai-cua-tuan', puzzle: 'cau-do-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
+  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', history: 'history-of-maths', paper: 'learn-on-paper', parents: 'parents', news: 'new-materials', week: 'this-week', puzzle: 'weekly-puzzle', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
+  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', history: 'lich-su-toan-hoc', paper: 'hoc-tren-giay', parents: 'phu-huynh', news: 'nhan-tai-lieu', week: 'bai-cua-tuan', puzzle: 'cau-do-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
 };
 const LEVEL = (n) => (n <= 5 ? 'primary' : n <= 9 ? 'middle' : 'high');
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -191,6 +191,7 @@ const privacyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].privacy);
 const termsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].terms);   // terms for teachers (My classes)
 const contactDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].contact);
 const aiDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].ai);   // Learning maths with AI (content/<lang>/learning-with-ai.md)
+const historyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].history);   // A history of maths (content/<lang>/history-of-maths.md, 17/12/2026)
 const paperDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].paper);
 const parentsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].parents);
 const newsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].news);
@@ -621,7 +622,7 @@ function shell(o) {
   const fcol = (title, links) => '<div class="foot-col"><p class="foot-h">' + esc(title) + '</p>' + links.filter(Boolean).join('') + '</div>';
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
-    fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
+    fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
     fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
@@ -1500,6 +1501,34 @@ function aboutPage(lang, page, dirFn) {
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family || (dirFn === puzzleDir && page.rendered.math > 0),
     styles: dirFn === parentsDir ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : dirFn === puzzleDir ? ['assets/learn.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
+}
+
+/*
+ * A history of maths (17/12/2026, owner: "Làm nghiên cứu về lịch sử toán đăng lên web"): one researched article per
+ * language, content/<lang>/history-of-maths.md (frontmatter title, seotitle, description, date), with the lesson syntax
+ * (:::example, :::story, :::exercise ::hint ::solution) and lesson:<id> links. Pages /vi/lich-su-toan-hoc/ and
+ * /history-of-maths/, linked from the "Learn" column of the footer. Every fact carries a source at the end of the article.
+ */
+const HIST_TEXT = {
+  vi: { nav: 'Lịch sử Toán học', by: 'Lemonmath', mins: (n) => n + ' phút đọc', type: 'bài đọc lịch sử toán học' },
+  en: { nav: 'History of maths', by: 'Lemonmath', mins: (n) => n + ' min read', type: 'history of mathematics reading' }
+};
+function historyPage(lang, page) {
+  const T = UI[lang], H = HIST_TEXT[lang], d = historyDir(lang), alt = historyDir(other(lang)), r = page.rendered, meta = page.meta;
+  const date = meta.date || page.modified;
+  const day = (x) => new Date(x + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  // reading time from the source text, formulas and link addresses left out (rendered formulas are long runs of tags)
+  const src = fs.readFileSync(path.join(ROOT, 'content', lang, 'history-of-maths.md'), 'utf8').replace(/^---[\s\S]*?\n---\n/, '').split(/\n## (?:Nguồn tham khảo|Sources)\n/)[0];
+  const words = src.replace(/\$\$[\s\S]*?\$\$|\$[^$\n]*\$/g, ' ').replace(/\]\([^)]*\)/g, ']').split(/\s+/).filter(Boolean).length;
+  const toc = r.headings.length >= 3 ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((x) => '<li><a href="#' + x.id + '">' + x.html + '</a></li>').join('') + '</ol></nav>' : '';
+  const body = '<article class="lesson about hist-page" data-pagefind-body><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
+    '<h1>' + esc(meta.title) + '</h1>\n<p class="meta">' + esc(H.by) + (date ? ' · <time datetime="' + esc(date) + '">' + esc(day(date)) + '</time>' : '') + ' · ' + esc(H.mins(Math.max(5, Math.round(words / (lang === 'vi' ? 280 : 220)))))  /* Vietnamese counts syllables */ + '</p>\n' +
+    pageActions(lang, d) + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, 'content/' + lang + '/history-of-maths.md') + '\n</div></article>';
+  const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
+    datePublished: date || undefined, dateModified: page.modified || date || undefined, mainEntityOfPage: abs(d), learningResourceType: H.type,
+    author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || seoTitle(meta.title), description: meta.description, body, ogType: 'article', math: r.math > 0,
+    jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: meta.title, url: abs(d) }])] }), page.modified || date);
 }
 
 /*
@@ -2550,9 +2579,9 @@ async function main() {
   console.log('Loading bilingual lessons…');
   loadLessons();
   console.log(`Loaded ${lessons.length} lessons. Preparing bilingual questions…`);
-  const about = {}, privacy = {}, terms = {}, contact = {}, aiGuide = {};
+  const about = {}, privacy = {}, terms = {}, contact = {}, aiGuide = {}, history = {};
   const paper = {}, parents = {}, week = {}, puzzle = {}, teach = {}, offline = {};
-  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); puzzle[l] = loadPage(l, 'weekly-puzzle'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
+  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); history[l] = loadPage(l, 'history-of-maths'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); puzzle[l] = loadPage(l, 'weekly-puzzle'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
   loadParentArticles();
   loadHandbooks();
   const examsIntro = {};
@@ -2605,6 +2634,7 @@ async function main() {
     if (terms[lang]) aboutPage(lang, terms[lang], termsDir);
     if (contact[lang]) aboutPage(lang, contact[lang], contactDir);
     if (aiGuide[lang]) aboutPage(lang, aiGuide[lang], aiDir);
+    if (history[lang]) historyPage(lang, history[lang]);
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) { aboutPage(lang, parents[lang], parentsDir); PARENT_ARTICLES[lang].forEach((a) => parentArticlePage(lang, a)); }
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
