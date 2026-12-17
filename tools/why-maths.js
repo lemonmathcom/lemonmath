@@ -12,7 +12,28 @@ const challenges = [
       question: '14 bạn cùng sang sông một lượt. Mỗi thuyền có chỗ cho tối đa 4 bạn. Em cần ít nhất mấy thuyền?',
       choices: ['3 thuyền', '4 thuyền', '5 thuyền'],
       feedback: ['Ba thuyền chỉ có 12 chỗ. Hai bạn vẫn ở trên bến.', 'Đủ chỗ rồi! Thuyền cuối có hai bạn.', 'Đủ chỗ, nhưng nếu bớt một thuyền thì cả nhóm vẫn đi được.'],
-      solution: '14 chia 4 được 3 dư 2. Em có thể xếp 4, 4, 4 và 2 bạn vào bốn thuyền. Máy tính hiện 3,5. Chính em biết vì sao phải lấy tròn lên để cả nhóm cùng đi.',
+      hints: [
+        'Vẽ 14 chấm, mỗi chấm là một bạn. Khoanh từng nhóm 4 chấm.',
+        'Đếm các nhóm đủ 4 bạn. Ngoài những nhóm đó, còn mấy bạn chưa có chỗ?',
+        '14 : 4 = 3 dư 2. Nếu chỉ thuê 3 thuyền, hai bạn còn lại sẽ ngồi đâu?'
+      ],
+      steps: [
+        ['Tìm số chỗ trong 3 thuyền', '3 × 4 = 12 chỗ. Có 14 bạn nên còn 14 − 12 = 2 bạn trên bến.'],
+        ['Xếp chỗ cho 2 bạn cuối', 'Hai bạn có thể ngồi chung một thuyền nữa. Em xếp lần lượt 4, 4, 4 và 2 bạn. Cả 14 bạn đều đi được.'],
+        ['Kiểm tra từ “ít nhất”', '4 thuyền có 4 × 4 = 16 chỗ, thừa 2 chỗ. Bớt một thuyền thì thiếu chỗ. Vậy 4 là số thuyền ít nhất.']
+      ],
+      why: 'Nếu hỏi “Có mấy thuyền đầy?”, em trả lời 3. Nếu hỏi “Làm sao để ai cũng được đi?”, em cần 4. Cùng một phép chia, câu hỏi giúp em quyết định cách dùng số dư.',
+      observe: '16 bạn ngồi vừa 4 thuyền. Chỉ thêm 1 bạn là em cần thuyền thứ 5, dù thuyền đó còn trống 3 chỗ.',
+      check: {
+        question: 'Lần này có 17 bạn. Mỗi thuyền có 5 chỗ cho các bạn. Cần ít nhất mấy thuyền để đi cùng một lượt?',
+        choices: ['3 thuyền', '4 thuyền', '5 thuyền'], answer: 1,
+        feedback: [
+          '3 × 5 = 15. Hai bạn vẫn chưa có chỗ.',
+          '3 thuyền chở 15 bạn. Hai bạn còn lại đi chung thuyền thứ 4.',
+          'Hai bạn còn lại có thể ngồi chung thuyền. Em thử bớt một thuyền nhé.'
+        ]
+      },
+      say: 'Nếu phép chia có dư, khi nào em phải lấy thêm một thuyền?',
       experiment: 'Số bạn cùng đi', try: 'Đổi từ 16 lên 17 bạn. Khi nào phải thêm một thuyền?',
       link: 'Phép chia có dư'
     },
@@ -21,7 +42,28 @@ const challenges = [
       question: '14 friends want to cross a river together in one trip. Each boat has room for up to 4 of them. What’s the smallest number of boats they need?',
       choices: ['3 boats', '4 boats', '5 boats'],
       feedback: ['Three boats have just 12 seats. Two friends are still on the dock.', 'Everyone fits! Two friends can take the last boat.', 'Everyone fits, but you could leave one boat behind.'],
-      solution: '14 divided by 4 is 3 with 2 left over. Seat 4, 4, 4 and 2 friends in four boats. A calculator gives you 3.5. You know why you need to round up to get everyone across.',
+      hints: [
+        'Draw 14 dots, one per friend. Circle groups of 4.',
+        'Count the full groups. How many friends are still waiting for a seat?',
+        '14 ÷ 4 gives 3 with 2 left over. If you hire just 3 boats, where will those two friends sit?'
+      ],
+      steps: [
+        ['Count the seats in 3 boats', '3 × 4 = 12 seats. That leaves 14 − 12 = 2 friends on the dock.'],
+        ['Seat the last two friends', 'The two can share one more boat. Put 4, 4, 4 and 2 friends in the boats. All 14 can go.'],
+        ['Check “smallest”', '4 boats give you 4 × 4 = 16 seats, with 2 to spare. One fewer boat would leave people behind. So 4 is the minimum.']
+      ],
+      why: 'How many boats are full? Three. How many do you need for everyone to go? Four. The question tells you what to do with the remainder.',
+      observe: '16 friends fill 4 boats. Just one more friend means you need a fifth boat, even though it has 3 empty seats.',
+      check: {
+        question: 'This time 17 friends want to cross together. Each boat has room for 5 friends. What is the smallest number of boats they need?',
+        choices: ['3 boats', '4 boats', '5 boats'], answer: 1,
+        feedback: [
+          '3 × 5 = 15. Two friends are still waiting.',
+          '3 boats take 15 friends. The last two share the fourth boat.',
+          'The last two friends can share a boat. Try using one fewer.'
+        ]
+      },
+      say: 'When does a remainder mean you need one more boat?',
       experiment: 'Number of friends', try: 'Go from 16 friends to 17. When do you need another boat?',
       link: 'Division with remainders'
     }, min: 5, max: 32, value: 14
@@ -33,7 +75,28 @@ const challenges = [
       question: 'Một chiếc ba lô giá 500.000 đồng được giảm 20%. Hôm sau, cửa hàng tăng 20% trên giá đã giảm. Bây giờ ba lô giá bao nhiêu?',
       choices: ['480.000 đồng', '500.000 đồng', '520.000 đồng'],
       feedback: ['Chính xác. Em vẫn tiết kiệm được 20.000 đồng.', 'Hai lần đều là 20%, nhưng 20% của số nào?', 'Lần tăng tính trên số tiền nhỏ hơn nên không thể bù hết lần giảm.'],
-      solution: 'Giảm 20% của 500.000 đồng là bớt 100.000 đồng. Tăng 20% của 400.000 đồng chỉ thêm 80.000 đồng. Giá mới là 480.000 đồng. Lần sau thấy quảng cáo ghi phần trăm, em biết cần hỏi giá nào được dùng làm mốc.',
+      hints: [
+        'Viết hai dòng “Giảm 20% của …” và “Tăng 20% của …”. Hai chỗ trống có cùng một số không?',
+        '20% là một phần năm. Chia 500.000 đồng cho 5 để tìm số tiền được giảm, rồi trừ đi số tiền đó.',
+        'Giá sau khi giảm là 400.000 đồng. Muốn tính số tiền tăng thêm, em lấy một phần năm của giá nào?'
+      ],
+      steps: [
+        ['Tính số tiền được giảm', '20% = 20/100 = 1/5. Một phần năm của 500.000 đồng là 100.000 đồng. Giá mới còn 500.000 − 100.000 = 400.000 đồng.'],
+        ['Đổi mốc trước khi tính lần tăng', 'Bây giờ 100% là 400.000 đồng. Một phần năm của giá này là 80.000 đồng. Em phải trả 400.000 + 80.000 = 480.000 đồng.'],
+        ['Kiểm tra bằng tiền chênh lệch', 'Bớt 100.000 rồi thêm 80.000 thì vẫn bớt 20.000 đồng. So với giá ban đầu, em tiết kiệm 20.000 ÷ 500.000 = 4%.']
+      ],
+      why: 'Cùng ghi 20% nhưng hai số tiền khác nhau vì giá làm mốc đã đổi. Khi so khuyến mãi, em hãy hỏi “Phần trăm của số nào?” rồi tính số tiền thực trả.',
+      observe: 'Cần thêm 100.000 đồng trên mức 400.000 đồng. Vì 100.000 ÷ 400.000 = 1/4, mức tăng cần thiết là 25%.',
+      check: {
+        question: 'Vẫn là chiếc ba lô 500.000 đồng. Nếu tăng 20% trước, rồi giảm 20% trên giá vừa tăng, em trả bao nhiêu?',
+        choices: ['500.000 đồng', '520.000 đồng', '480.000 đồng'], answer: 2,
+        feedback: [
+          'Sau lần tăng, giá là 600.000 đồng. Số tiền giảm có còn là 100.000 đồng không?',
+          'Em thử tính lại 20% của 600.000 đồng. Lần giảm này lớn hơn lần tăng ban đầu.',
+          'Giá tăng lên 600.000 đồng, rồi giảm 120.000 đồng. Hai thứ tự đều cho 480.000 đồng vì 1,2 × 0,8 = 0,8 × 1,2.'
+        ]
+      },
+      say: 'Vì sao tăng 20% sau khi giảm 20% vẫn chưa đủ để về giá cũ?',
       experiment: 'Mức tăng sau khi giảm (%)', try: 'Thử tìm mức tăng để giá từ 400.000 đồng trở về 500.000 đồng.',
       link: 'Bài toán về tỉ số phần trăm'
     },
@@ -42,7 +105,28 @@ const challenges = [
       question: 'A shop takes 20% off a backpack priced at 500,000 đồng. The next day it puts the reduced price up by 20%. What does the backpack cost now?',
       choices: ['480,000 đồng', '500,000 đồng', '520,000 đồng'],
       feedback: ['Exactly. You still save 20,000 đồng.', 'Both changes are 20%, but 20% of what?', 'The rise is based on a smaller amount, so it cannot cover the full discount.'],
-      solution: 'Taking 20% off 500,000 đồng saves you 100,000 đồng. Adding 20% to 400,000 đồng puts back just 80,000 đồng. The new price is 480,000 đồng. Next time you see a percentage in an advert, check which price it refers to.',
+      hints: [
+        'Write “20% off …” and “20% of … added back”. Do the gaps stand for the same amount?',
+        '20% is one fifth. Divide 500,000 đồng by 5 to find the discount, then subtract it.',
+        'The reduced price is 400,000 đồng. Which amount do you divide by five to find the increase?'
+      ],
+      steps: [
+        ['Find the discount', '20% = 20/100 = 1/5. One fifth of 500,000 đồng is 100,000 đồng. The new price is 500,000 − 100,000 = 400,000 đồng.'],
+        ['Change the starting amount', 'Now 100% means 400,000 đồng. One fifth of that is 80,000 đồng. You pay 400,000 + 80,000 = 480,000 đồng.'],
+        ['Check the difference', 'You take off 100,000 and add back 80,000. You still save 20,000 đồng. As a fraction of the original price, that is 20,000 ÷ 500,000 = 4%.']
+      ],
+      why: 'Both labels say 20%, but the starting price has changed. When comparing offers, ask “What is this a percentage of?” and work out what you will actually pay.',
+      observe: 'You need to add 100,000 đồng to 400,000 đồng. Since 100,000 ÷ 400,000 = 1/4, the price must rise by 25%.',
+      check: {
+        question: 'Start at 500,000 đồng again. What if the price rises by 20% first, then falls by 20% of the higher price?',
+        choices: ['500,000 đồng', '520,000 đồng', '480,000 đồng'], answer: 2,
+        feedback: [
+          'The new price is 600,000 đồng. Is the discount still 100,000 đồng?',
+          'Check 20% of 600,000 đồng. This discount is larger than the original increase.',
+          'The price rises to 600,000 đồng and falls by 120,000 đồng. Both orders give 480,000 đồng because 1.2 × 0.8 = 0.8 × 1.2.'
+        ]
+      },
+      say: 'Why does a 20% rise after a 20% cut leave you short of the original price?',
       experiment: 'Increase after the discount (%)', try: 'What increase would take the price from 400,000 đồng back to 500,000 đồng?',
       link: 'Problems with percentages'
     }, min: 0, max: 50, value: 20
@@ -53,9 +137,30 @@ const challenges = [
       level: 'THPT', heading: 'Hai bạn cùng sinh nhật?',
       question: 'Lớp có 23 bạn. Xác suất có ít nhất hai bạn trùng ngày và tháng sinh gần với số nào nhất? Giả sử ngày sinh của từng bạn độc lập với nhau, 365 ngày đều có khả năng như nhau và bỏ qua ngày 29/2.',
       choices: ['6%', '25%', '51%'],
-      feedback: ['23 chia 365 chưa tính hết các cặp có thể trùng nhau.', 'Hãy thử đếm theo cách ngược lại. Nếu tất cả đều khác ngày sinh thì sao?', 'Đúng rồi! Cơ hội trùng ngày sinh còn nhỉnh hơn một nửa.'],
-      solution: 'Có 23 × 22 ÷ 2 = 253 cặp để so sánh. Để không ai trùng, bạn đầu có thể sinh vào ngày bất kỳ, bạn thứ hai phải tránh 1 ngày, bạn thứ ba tránh 2 ngày và bạn cuối tránh 22 ngày.',
-      formula: 'Xác suất không trùng là (364/365) × (363/365) × … × (343/365) ≈ 49,27%. Vậy xác suất có ít nhất một cặp trùng là 100% − 49,27% ≈ 50,73%.',
+      feedback: ['Có thể em đã lấy 23 chia cho 365. Thử liệt kê các cặp trong nhóm 3 bạn, rồi đếm số cặp trong lớp 23 bạn.', 'Nếu xác suất trùng là 25% thì xác suất không trùng phải là 75%. Em thử tính con số thứ hai xem có đúng không.', 'Đúng rồi! Cơ hội trùng ngày sinh còn nhỉnh hơn một nửa.'],
+      hints: [
+        'Với ba bạn An, Bình, Chi, có ba cặp là An–Bình, An–Chi, Bình–Chi. Nếu chỉ so sinh nhật của An với các bạn, em bỏ sót cặp nào?',
+        'Thử xét điều ngược lại. Để không ai trùng sinh nhật, mỗi bạn mới cần tránh những ngày nào?',
+        'Nếu các bạn trước đều sinh khác ngày, bạn thứ hai có 364 ngày để tránh trùng, bạn thứ ba có 363 ngày. Đến bạn thứ 23 thì còn bao nhiêu ngày?'
+      ],
+      steps: [
+        ['Xác định điều cần tìm', 'Chỉ cần một cặp bất kỳ trùng ngày sinh là đủ. Mỗi bạn có 22 bạn để so. Vì An–Bình và Bình–An là cùng một cặp, ta có 23 × 22 ÷ 2 = 253 cặp.'],
+        ['Đổi sang câu hỏi dễ đếm hơn', 'Nếu ba bạn cùng sinh nhật, ta đếm được ba cặp trùng trong cùng một lớp. Cộng xác suất của từng cặp sẽ đếm lặp. Hãy tính xác suất cả lớp có ngày sinh khác nhau.'],
+        ['Xét lần lượt từng bạn', 'Bạn đầu tiên sinh ngày nào cũng được. Bạn thứ hai phải tránh 1 ngày nên có xác suất 364/365 để khác bạn đầu. Nếu hai bạn đã khác ngày, bạn thứ ba phải tránh 2 ngày. Đến bạn thứ 23, còn 365 − 22 = 343 ngày phù hợp.'],
+        ['Lấy phần còn lại', 'Muốn tất cả đều khác ngày, từng bạn phải lần lượt tránh các ngày đã có. Nhân các xác suất theo từng bước được (364/365) × (363/365) × … × (343/365) ≈ 49,27%. Hai khả năng “không trùng” và “có trùng” chiếm toàn bộ 100%. Vậy xác suất có trùng là khoảng 100% − 49,27% = 50,73%.']
+      ],
+      why: '“Có ai trùng sinh nhật với em?” chỉ xét 22 cặp có em. “Có hai bạn nào trùng sinh nhật?” xét cả 253 cặp. Trước khi tin một con số, hãy kiểm tra xem nó trả lời đúng câu hỏi chưa.',
+      observe: 'Bạn mới có thể ghép với cả 22 bạn cũ. Số cặp tăng từ 231 lên 253 và xác suất tăng từ 47,57% lên 50,73%. Một lớp cụ thể vẫn có thể không có cặp nào trùng.',
+      check: {
+        question: 'Vẫn với giả định trên, lớp có 30 bạn. Xác suất có ít nhất một cặp trùng sinh nhật gần số nào nhất?',
+        choices: ['71%', '8%', '100%'], answer: 0,
+        feedback: [
+          'Có 435 cặp. Xác suất không trùng là (364/365) × … × (336/365) ≈ 29,37%. Lấy phần còn lại được khoảng 70,63%.',
+          '30 ÷ 365 không xét hết các cặp. Với 23 bạn, xác suất đã hơn 50%. Thêm bạn có làm mất cặp đã trùng không?',
+          '30 bạn vẫn có thể sinh vào 30 ngày khác nhau. Thử kéo thanh trượt tới 30 để kiểm tra.'
+        ]
+      },
+      say: 'Vì sao có thể tính xác suất có trùng bằng cách xét trường hợp không ai trùng?',
       experiment: 'Sĩ số lớp', try: 'Kéo từ 22 lên 23 bạn. Vì sao chỉ thêm một bạn mà có thêm tới 22 cặp?',
       link: 'Biến cố và xác suất cổ điển'
     },
@@ -63,14 +168,42 @@ const challenges = [
       level: 'Upper secondary', heading: 'A shared birthday?',
       question: 'In a class of 23, what is the chance that at least two students share a birthday, ignoring the year? Pick the closest estimate. Assume birthdays are independent, all 365 days are equally likely and ignore 29 February.',
       choices: ['6%', '25%', '51%'],
-      feedback: ['Dividing 23 by 365 misses the many pairs that could match.', 'Try reversing the question. What if every birthday is different?', 'Yes! A shared birthday is slightly more likely than no match.'],
-      solution: 'There are 23 × 22 ÷ 2 = 253 pairs to compare. For all birthdays to be different, the first student can have any birthday, the second must avoid one date, the third must avoid two and the last must avoid 22.',
-      formula: 'The chance of no match is (364/365) × (363/365) × … × (343/365) ≈ 49.27%. So the chance of at least one match is 100% − 49.27% ≈ 50.73%.',
+      feedback: ['Did you divide 23 by 365? List all the pairs in a group of 3, then count the pairs in a class of 23.', 'A 25% chance of a match would mean a 75% chance of no match. Can you check that second number?', 'Yes! A shared birthday is slightly more likely than no match.'],
+      hints: [
+        'With Alex, Bo and Charlie the pairs are Alex–Bo, Alex–Charlie and Bo–Charlie. Which pair would you miss if you only checked Alex’s birthday?',
+        'Try the opposite event. For every birthday to be different, which dates must each new student avoid?',
+        'If earlier birthdays are all different, the second student has 364 dates to avoid a match and the third has 363. How many are left for student 23?'
+      ],
+      steps: [
+        ['Decide what counts as a match', 'Any pair will do. Each student can be compared with 22 others. Alex–Bo and Bo–Alex are the same pair, so there are 23 × 22 ÷ 2 = 253 pairs.'],
+        ['Count the opposite event', 'If three students share a birthday, three pairs match in the same class. Adding the probabilities for all pairs would count some cases more than once. Instead, find the chance that all birthdays are different.'],
+        ['Take one student at a time', 'The first birthday can be any day. The second student must avoid one date, a 364/365 chance of success. If those birthdays differ, the third student must avoid two dates. For student 23 there are 365 − 22 = 343 dates left.'],
+        ['Find what remains', 'For all birthdays to differ, each student in turn must avoid the dates already taken. Multiply the chances at each step to get (364/365) × (363/365) × … × (343/365) ≈ 49.27%. No match and at least one match cover all possibilities. The chance of a match is about 100% − 49.27% = 50.73%.']
+      ],
+      why: '“Does anyone share my birthday?” checks only the 22 pairs that include you. “Do any two students share a birthday?” covers all 253 pairs. Before trusting a number, check which question it answers.',
+      observe: 'The newcomer can pair up with each of the 22 others. The pair count rises from 231 to 253 and the chance rises from 47.57% to 50.73%. A particular class may still have no match.',
+      check: {
+        question: 'With the same assumptions, which estimate is closest to the chance of a shared birthday in a class of 30?',
+        choices: ['71%', '8%', '100%'], answer: 0,
+        feedback: [
+          'There are 435 pairs. The chance of no match is (364/365) × … × (336/365) ≈ 29.37%. The remaining chance is about 70.63%.',
+          '30 ÷ 365 misses many pairs. With 23 students the chance already exceeds 50%. Can adding students undo a match?',
+          'All 30 students could still have different birthdays. Try moving the slider to 30.'
+        ]
+      },
+      say: 'Why can you find the chance of a match by counting cases with no matches?',
       experiment: 'Class size', try: 'Go from 22 students to 23. Why does just one more student add 22 pairs?',
       link: 'Events and classical probability'
     }, min: 2, max: 60, value: 23
   }
 ];
+
+function options(id, question, answer) {
+  return `<div role="group" aria-labelledby="${id}-question" class="wm-options" data-answer="${answer}">
+    ${question.choices.map((choice, i) => `<button type="button" aria-pressed="false" data-feedback="${esc(question.feedback[i])}">${esc(choice)}</button>`).join('')}
+  </div>
+  <p class="wm-response" role="status"></p>`;
+}
 
 function render(lang, parent, lessonUrl) {
   const vi = lang === 'vi';
@@ -82,19 +215,38 @@ function render(lang, parent, lessonUrl) {
       <p class="wm-step">0${index + 1} · ${c.level}</p>
       <h2 id="${id}-title">${c.heading}</h2>
       <p id="${id}-question">${c.question}</p>
-      <div role="group" aria-labelledby="${id}-question" class="wm-options" data-answer="${answer}">
-        ${c.choices.map((choice,i) => `<button type="button" aria-pressed="false" data-feedback="${esc(c.feedback[i])}">${choice}</button>`).join('')}
+      ${options(id, c, answer)}
+      <div class="wm-hints">
+        ${c.hints.map((hint, n) => `<details>
+          <summary>${vi ? 'Gợi ý' : 'Hint'} ${n + 1}</summary>
+          <p>${esc(hint)}</p>
+        </details>`).join('')}
       </div>
-      <p class="wm-response" role="status"></p>
-      <details open>
-        <summary>${vi ? 'Xem cách tính' : 'See the working'}</summary>
-        <p>${c.solution}</p>${c.formula ? '<p>' + c.formula + '</p>' : ''}
+      <details class="wm-solution">
+        <summary>${vi ? 'Xem lời giải từng bước' : 'See the step-by-step solution'}</summary>
+        <ol>${c.steps.map(([label, text]) => `<li><strong>${esc(label)}</strong><p>${esc(text)}</p></li>`).join('')}</ol>
+        <div class="wm-why"><strong>${vi ? 'Toán giúp em điều gì?' : 'How does maths help?'}</strong>
+          <p>${esc(c.why)}</p>
+        </div>
         <div class="wm-lab" hidden>
           <p>${c.try}</p>
           <label for="${id}-range">${c.experiment}</label>
           <input type="range" id="${id}-range" min="${min}" max="${max}" value="${value}">
           <output for="${id}-range"></output>
+          ${id === 'boats' ? '<div class="wm-seats" aria-hidden="true"></div>' : ''}
+          <details><summary>${vi ? 'Đối chiếu kết quả' : 'Check your prediction'}</summary>
+            <p>${esc(c.observe)}</p>
+          </details>
         </div>
+        <div class="wm-check">
+          <h3>${vi ? 'Đến lượt em' : 'Your turn'}</h3>
+          <p id="${id}-check-question">${esc(c.check.question)}</p>
+          ${options(id + '-check', c.check, c.check.answer)}
+          <noscript><details><summary>${vi ? 'Đáp án' : 'Answer'}</summary>
+            <p>${esc(c.check.feedback[c.check.answer])}</p>
+          </details></noscript>
+        </div>
+        <p class="wm-say"><strong>${vi ? 'Giải thích cho bạn nghe' : 'Explain it to a friend'}</strong> ${esc(c.say)}</p>
         <a href="${lessonUrl(lesson)}">${c.link} →</a>
       </details>
     </section>`).join('');
@@ -102,10 +254,11 @@ function render(lang, parent, lessonUrl) {
     <h1>${title[lang]}</h1>
     <p class="wm-lead">${vi ? 'Máy tính bảo cần 3,5 chiếc thuyền. Em sẽ thuê mấy chiếc? Học Toán giúp em biết phải hỏi gì, kiểm tra câu trả lời và tự quyết định.' : 'Your calculator says you need 3.5 boats. How many would you hire? Maths helps you ask the right question, check the answer and decide what to do.'}</p>
     <nav aria-label="${vi ? 'Chọn cấp học' : 'Choose a level'}">${challenges.map(c => `<a href="#${c.id}">${c[lang].level}</a>`).join('')}</nav>
-    <p class="wm-tip">${vi ? 'Chọn một đáp án, rồi kéo thanh trượt để thử với số khác.' : 'Pick an answer, then move the slider to try different numbers.'}</p>
+    <p class="wm-tip">${vi ? 'Em thử chọn một đáp án. Nếu bí, mở gợi ý đầu tiên. Sau khi chọn, em có thể thử lại, xem từng bước và làm một câu mới.' : 'Make a guess or open the first hint. After you choose, try again, check each step and tackle a new question.'}</p>
     ${cards}
     <h2>${vi ? 'Nếu AI đã giải giúp em thì sao?' : 'What if AI does the maths for you?'}</h2>
     <p>${vi ? 'Giả sử AI trả lời “Giảm 20% rồi tăng 20% thì giá không đổi”. Em chỉ cần thử với 100 đồng. Còn 80 đồng, tăng thêm 16 đồng, thành 96 đồng. Một ví dụ nhỏ cũng đủ để em phát hiện lỗi và giải thích cho bạn khác hiểu.' : 'Suppose AI says “A 20% cut and a 20% rise cancel out.” Test it with 100 coins. You have 80 left, then gain 16 to reach 96. One small example lets you spot the mistake and explain it to a friend.'}</p>
+    <p>${vi ? 'Lần tới, trước khi đọc lời giải của AI, em hãy viết ra điều cần tìm và dự đoán kết quả. Đọc xong, thử thay một dữ kiện, tự tính lại rồi giải thích vì sao kết quả đổi hoặc giữ nguyên.' : 'Next time, write down what you need to find and predict the answer before reading an AI solution. Then change one detail, work it out yourself and explain why the answer changes or stays the same.'}</p>
     <a class="wm-parent" href="${parent}">${vi ? 'Dành cho bố mẹ · Học Toán để làm gì?' : 'For parents · What does research say about learning maths?'} →</a>
   </article>`;
   return { title: title[lang], description, body };

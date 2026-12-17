@@ -19,27 +19,57 @@
       : `${n} students · ${pairs} pairs → ${chance}% chance of a match`;
   }
 
-  for (const card of document.querySelectorAll('.wm-card')) {
-    const group = card.querySelector('.wm-options');
+  function bindChoices(group, onChoice) {
     const buttons = [...group.querySelectorAll('button')];
-    const details = card.querySelector('details');
-    const response = card.querySelector('.wm-response');
-    const slider = card.querySelector('input');
-    const update = () => {
-      card.querySelector('output').value = result(card.id, slider.valueAsNumber);
-    };
-    slider.addEventListener('input', update);
-    update();
-    card.querySelector('.wm-lab').hidden = false;
-    details.open = false;
-    details.hidden = true;
+    const response = group.nextElementSibling;
     buttons.forEach((button, i) => button.addEventListener('click', () => {
       for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
       const correct = i === Number(group.dataset.answer);
       response.textContent = (correct ? '✓ ' : (vi ? 'Thử lại nhé. ' : 'Try again. ')) + button.dataset.feedback;
-      details.hidden = false;
-      details.open = true;
+      if (onChoice) onChoice(correct);
     }));
+  }
+
+  // A row of four dots represents one boat. The output above gives the same counts in text.
+  function showSeats(container, count) {
+    container.replaceChildren();
+    for (let start = 0; start < count; start += 4) {
+      const boat = document.createElement('span');
+      for (let seat = 0; seat < 4; seat++) {
+        const dot = document.createElement('i');
+        if (start + seat < count) dot.className = 'wm-filled';
+        boat.append(dot);
+      }
+      container.append(boat);
+    }
+  }
+
+  for (const card of document.querySelectorAll('.wm-card')) {
+    const solution = card.querySelector('.wm-solution');
+    const hints = [...card.querySelectorAll('.wm-hints details')];
+    const slider = card.querySelector('input');
+    const seats = card.querySelector('.wm-seats');
+    const update = () => {
+      card.querySelector('output').value = result(card.id, slider.valueAsNumber);
+      if (seats) showSeats(seats, slider.valueAsNumber);
+    };
+    slider.addEventListener('input', update);
+    update();
+    card.querySelector('.wm-lab').hidden = false;
+    solution.hidden = true;
+    hints[1].hidden = hints[2].hidden = true;
+    hints[1].addEventListener('toggle', () => {
+      if (hints[1].open) hints[2].hidden = false;
+    });
+    bindChoices(card.querySelector('.wm-options'), correct => {
+      solution.hidden = false;
+      hints[1].hidden = false;
+      if (correct) {
+        for (const hint of hints) hint.open = false;
+        solution.open = true;
+      }
+    });
+    bindChoices(card.querySelector('.wm-check .wm-options'));
   }
   document.querySelector('.wm').classList.add('wm-interactive');
 })();
