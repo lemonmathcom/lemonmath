@@ -101,6 +101,13 @@ So a) $7.5$; $12.3$; $0.6$; b) $3.200$.
 - **Adding the digit $0$ straight after the decimal point.** **Incorrect** $3.2=3.02$. **Why?** The digit $2$ is pushed into the hundredths place. **Correction** $3.2=3.20$.
 :::
 
+:::play number-line Zoom in on the number line
+from: 0
+to: 3
+at: 1
+Press Zoom in to see the tenths, then zoom in again to see the hundredths. Drag the yellow point to $1.35$. Which two numbers with one decimal place is $1.35$ between?
+:::
+
 ## Comparing decimals
 
 ### Let's explore

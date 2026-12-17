@@ -125,6 +125,12 @@ Tiết học kết thúc lúc $7$ giờ $+$ $1$ giờ $5$ phút, tức là $8$ g
 **Nhìn lại.** Em thử lại bằng phép tính ngược: từ $7$ giờ $30$ phút đến $8$ giờ $5$ phút là $30+5=35$ phút. Đúng. Nếu tiết học kéo dài $45$ phút thì có $30+45=75$ phút, tức là $1$ giờ $15$ phút, và tiết học kết thúc lúc $8$ giờ $15$ phút.
 :::
 
+:::play clock Đồng hồ quay kim
+time: 7:15
+ask: 9:40
+Em kéo kim phút để đồng hồ chỉ $9$ giờ $40$ phút. Để ý kim giờ: lúc $9$ giờ $40$ phút, kim giờ đã gần chạm số $10$ chưa?
+:::
+
 ## Tháng và năm
 
 Một năm có $12$ tháng. Các tháng không có số ngày bằng nhau. Em dùng bảng sau để nhớ:

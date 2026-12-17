@@ -40,6 +40,10 @@ const YOUNG_KINDS = { en: { theorem: 'Remember' }, vi: { theorem: 'Em ghi nhớ'
 const SOLUTION = { en: 'Show solution', vi: 'Xem lời giải' };
 const WARMUP = { en: { kind: 'Warm-up', sub: (n) => n + ' quick questions, about 30 seconds each', show: 'Show answer' }, vi: { kind: 'Khởi động', sub: (n) => n + ' câu nhanh, mỗi câu khoảng 30 giây', show: 'Xem đáp án' } };
 const GUESS = { en: { kind: 'Quick guess', sub: '30 seconds, no working out', reveal: 'Made your guess? See what happens' }, vi: { kind: 'Đoán nhanh', sub: '30 giây, chưa cần tính', reveal: 'Đoán xong rồi? Bấm xem' } };
+// ":::play <kind> [title]" (Góc khám phá, 17/12/2026): a hands-on exploration drawn by assets/play.js. Lines "key: value" set it up,
+// the rest is the question that guides the student.
+const PLAY = { en: { kind: 'Explore', noJs: 'Turn on JavaScript to try this.' }, vi: { kind: 'Khám phá', noJs: 'Bật JavaScript để thử phần này.' } };
+const PLAY_KINDS = ['fractions', 'clock', 'place-value', 'number-line', 'balance', 'area', 'angle', 'pythagoras'];
 // ":::quiz kids" (N1/N7, Đợt 2, 16/12/2026): 3–5 picture or number questions for grades 1–5, in the order written, 1 point each.
 const KIDS_QZ = { en: { kind: 'Check yourself', note: (n) => n + ' short questions. Pick a picture or type a number, then press the button.', submit: 'Check my answers' },
   vi: { kind: 'Em tự kiểm tra', note: (n) => 'Có ' + n + ' câu ngắn. Em chọn hình đúng hoặc điền số, rồi bấm nút bên dưới nhé.', submit: 'Xem em làm đúng mấy câu' } };
@@ -347,6 +351,17 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         '</div><div class="box-body">' + parse(parts[0]) + (parts[1] && parts[1].trim() ? '<details class="guess-r"><summary>' + GUESS[lang].reveal + '</summary><div class="guess-b">' + parse(parts.slice(1).join('')) + '</div></details>' : '') + '</div></aside>';
     } else if (type === 'objects') {
       out += objectsBox(title, body, esc);
+    } else if (type === 'play') {
+      const kind = (rawTitle.split(/\s+/)[0] || '').toLowerCase(), name = rawTitle.slice(kind.length).trim();
+      if (!PLAY_KINDS.includes(kind)) throw new Error(':::play cần một trong các loại ' + PLAY_KINDS.join(', ') + ' (đang ghi "' + kind + '")');
+      const opts = {}, text = [];
+      body.split('\n').forEach((l) => {
+        const kv = /^([a-z]+):[ \t]*(\S.*?)\s*$/.exec(l);
+        if (kv && !text.join('').trim()) opts[kv[1]] = kv[2]; else text.push(l);
+      });
+      out += '<aside class="box box-play" data-play="' + kind + '" data-opts="' + esc(JSON.stringify(opts)) + '"><div class="box-title"><span class="box-kind">' + PLAY[lang].kind + '</span>' + (name ? ' ' + esc(name) : '') +
+        '</div><div class="box-body">' + (text.join('\n').trim() ? '<div class="pl-q">' + parse(text.join('\n')) + '</div>' : '') +
+        '<div class="pl-app" hidden></div><noscript><p>' + PLAY[lang].noJs + '</p></noscript></div></aside>';
     } else if (type === 'terms') {
       const rows = body.split('\n').map((l) => l.trim()).filter(Boolean).map((l) => {
         const parts = l.replace(/^[-*]\s*/, '').split(/\s+\|\s+/);

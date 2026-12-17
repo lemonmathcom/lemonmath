@@ -41,6 +41,12 @@ label 5.5,3.5 "25"
 
 We see that $9+16=25$: the total area of the squares on the two legs equals the area of the square on the hypotenuse. Is this true for every right-angled triangle? This lesson answers that.
 
+:::play pythagoras Three squares on three sides
+a: 3
+b: 4
+Drag the two yellow dots to change the legs. What is the area of the square on the hypotenuse always equal to? Find another right triangle whose three sides are all whole numbers, for example legs $6$ and $8$.
+:::
+
 ## Pythagoras' theorem
 
 :::theorem Pythagoras' theorem

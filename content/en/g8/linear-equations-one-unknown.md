@@ -61,6 +61,11 @@ e) The unknown is in a denominator: it is not.
 So a) and d) are linear equations in one unknown.
 :::
 
+:::play balance The balance scale
+equation: 3x + 2 = 11
+Each yellow box weighs $x$ and each pink weight weighs $1$. The scale balances, so $3x+2=11$. Do the same thing to both pans so it stays balanced, until only one box $x$ is left on the left. Which rule below matches each step you took?
+:::
+
 ## Solving linear equations
 
 Two equations with the same solutions are called **equivalent equations**. We change an equation into simpler equivalent equations using two rules:

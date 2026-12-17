@@ -25,6 +25,11 @@ What do you notice?
 
 ![Four place-value blocks representing 1, 10, 100, and 1,000](/assets/img/g2/g2-ones-tens-hundreds-thousands-01.svg)
 
+:::play place-value Sticks and bundles
+number: 37
+Press + under Ones until there are $10$ loose sticks, then press "Group 10 into 1". Did the number change? What do ten tens make?
+:::
+
 ## Try together 1
 
 :::example $10$ is how many tens?

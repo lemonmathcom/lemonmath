@@ -52,6 +52,12 @@ label -1.39,0.8 "10"
 label -0.8,1.39 "11"
 :::
 
+:::play clock Turn the hands
+time: 3:00
+ask: 7:00
+Drag the yellow dot at the end of the long hand all the way round. Where does the short hand go? Then turn it so the clock shows $7$ o’clock.
+:::
+
 ## Try together 1
 
 :::example 🕗 Short hand at $8$, long hand at $12$. What time?

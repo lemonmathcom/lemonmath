@@ -61,6 +61,11 @@ e) Ẩn nằm ở mẫu: không phải.
 Vậy a) và d) là phương trình bậc nhất một ẩn.
 :::
 
+:::play balance Chiếc cân thăng bằng
+equation: 3x + 2 = 11
+Mỗi hộp vàng nặng $x$, mỗi quả cân hồng nặng $1$. Cân đang thăng bằng nên $3x+2=11$. Hãy làm cùng một việc ở cả hai đĩa để cân vẫn thăng bằng, cho đến khi bên trái chỉ còn một hộp $x$. Mỗi bước bạn làm ứng với quy tắc nào ở phần dưới?
+:::
+
 ## Cách giải phương trình bậc nhất
 
 Hai phương trình có cùng tập nghiệm gọi là hai phương trình **tương đương**. Ta biến đổi phương trình thành những phương trình tương đương đơn giản hơn nhờ hai quy tắc:

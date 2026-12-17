@@ -41,6 +41,12 @@ label 5.5,3.5 "25"
 
 Ta thấy $9+16=25$: tổng diện tích hai hình vuông trên hai cạnh góc vuông bằng diện tích hình vuông trên cạnh huyền. Điều này có đúng với mọi tam giác vuông không? Bài này cho câu trả lời.
 
+:::play pythagoras Ba hình vuông trên ba cạnh
+a: 3
+b: 4
+Kéo hai chấm vàng để đổi độ dài hai cạnh góc vuông. Diện tích hình vuông trên cạnh huyền luôn bằng gì? Thử tìm thêm một tam giác vuông có cả ba cạnh là số nguyên, ví dụ hai cạnh góc vuông $6$ và $8$.
+:::
+
 ## Định lí Pythagore
 
 :::theorem Định lí Pythagore

@@ -125,6 +125,12 @@ Answer: $5$ minutes past $8$.
 **Look back.** Check with the inverse operation: from $30$ minutes past $7$ to $5$ minutes past $8$ is $30+5=35$ minutes. Correct. If the lesson lasted $45$ minutes, we would have $30+45=75$ minutes, which is $1$ hour $15$ minutes, and the lesson would end at $15$ minutes past $8$.
 :::
 
+:::play clock Turn the hands
+time: 7:15
+ask: 9:40
+Drag the minute hand so the clock shows $9{:}40$. Watch the hour hand: at $9{:}40$, is it already close to the $10$?
+:::
+
 ## Months and years
 
 A year has $12$ months. The months do not all have the same number of days. Use this table to remember them:

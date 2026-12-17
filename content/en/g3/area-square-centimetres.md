@@ -73,6 +73,13 @@ A shape is made of two rows of $1\ \text{cm}^2$ squares: the top row has $4$ squ
 So the area of the shape is $7\ \text{cm}^2$.
 :::
 
+:::play area Drag the corner
+width: 4
+height: 3
+max: 10
+Drag the yellow dot to change the length and the width, then count the squares inside. Is there a quicker way than counting one by one? Try to find two different rectangles that both have $12$ squares.
+:::
+
 ## Area of rectangles and squares
 
 ### Let's explore

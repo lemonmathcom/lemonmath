@@ -25,6 +25,11 @@ Em nhận ra điều gì?
 
 ![Bốn khối đếm lần lượt biểu diễn 1, 10, 100 và 1 000](/assets/img/g2/g2-ones-tens-hundreds-thousands-01.svg)
 
+:::play place-value Que tính và bó chục
+number: 37
+Em bấm dấu + ở cột Đơn vị cho đến khi có $10$ que rời, rồi bấm "Gộp 10 thành 1". Số que tính có thay đổi không? Mười chục thì gộp được thành gì?
+:::
+
 ## Cùng làm 1
 
 :::example $10$ bằng mấy chục?

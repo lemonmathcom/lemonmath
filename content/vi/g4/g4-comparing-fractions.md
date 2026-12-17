@@ -46,6 +46,12 @@ Vì sao quy đồng rồi so sánh tử số được? Quy đồng không làm �
 
 **Kết nối.** Bài này dùng quy đồng mẫu số và rút gọn ở bài trước. Nó chuẩn bị cho việc cộng, trừ phân số khác mẫu số.
 
+:::play fractions Hai băng phân số
+a: 2/3
+b: 3/4
+Băng nào được tô nhiều hơn, $\dfrac{2}{3}$ hay $\dfrac{3}{4}$? Em thử đổi thành $\dfrac{8}{12}$ và $\dfrac{9}{12}$: phần tô có đổi không? Rồi em tự đặt hai phân số khác để so sánh nhé.
+:::
+
 ## Ví dụ
 
 Bắt đầu với hai phân số cùng mẫu số.

@@ -101,6 +101,13 @@ Vậy a) $7{,}5$; $12{,}3$; $0{,}6$; b) $3{,}200$.
 - **Thêm chữ số $0$ ngay sau dấu phẩy.** **Dòng sai** $3{,}2=3{,}02$. **Vì sao?** Chữ số $2$ bị đẩy sang hàng phần trăm. **Sửa lại** $3{,}2=3{,}20$.
 :::
 
+:::play number-line Phóng to trục số
+from: 0
+to: 3
+at: 1
+Bấm Phóng to để thấy các vạch $0{,}1$, rồi phóng to thêm lần nữa để thấy các vạch $0{,}01$. Em kéo điểm vàng đến $1{,}35$. Số $1{,}35$ nằm giữa hai số nào có một chữ số thập phân?
+:::
+
 ## So sánh các số thập phân
 
 ### Cùng khám phá

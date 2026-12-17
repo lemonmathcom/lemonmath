@@ -57,6 +57,13 @@ point: (5, 0) "5" below
 
 The point that shows the integer $a$ on the number line is called **the point $a$**. A number line can also stand upright, like the scale on a thermometer: then the positive direction is upwards.
 
+:::play number-line A point on the number line
+from: -6
+to: 6
+at: -2
+Drag the yellow point to $-2$, then to $2$. How far is each one from $0$? Try $-5$ and $5$ too: what do you notice about opposite numbers?
+:::
+
 ## Opposite numbers
 
 On the number line, the points $3$ and $-3$ are on opposite sides of $0$ and at the same distance from $0$: each is three units away.

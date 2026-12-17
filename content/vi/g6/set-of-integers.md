@@ -57,6 +57,13 @@ point: (5, 0) "5" below
 
 Điểm biểu diễn số nguyên $a$ trên trục số gọi là **điểm $a$**. Trục số dựng đứng cũng được, như cột nhiệt kế: khi đó chiều dương hướng lên trên.
 
+:::play number-line Điểm trên trục số
+from: -6
+to: 6
+at: -2
+Kéo điểm vàng đến $-2$, rồi đến $2$. Hai điểm này cách $0$ bao xa? Thử thêm với $-5$ và $5$: ta thấy gì về hai số đối nhau?
+:::
+
 ## Số đối
 
 Trên trục số, điểm $3$ và điểm $-3$ nằm về hai phía của điểm $0$ và cách đều điểm $0$, mỗi điểm cách $0$ ba đơn vị.

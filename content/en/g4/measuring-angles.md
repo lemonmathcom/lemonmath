@@ -86,6 +86,11 @@ segment B A
 segment B C
 :::
 
+:::play angle Open the angle
+at: 40
+Drag the yellow dot to open the angle wider. At what size does an acute angle become a right angle? When does it become a straight angle?
+:::
+
 ## Acute, right, obtuse and straight angles
 
 Compare the size of each angle with a right angle $90^\circ$ and with $180^\circ$.

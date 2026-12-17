@@ -235,6 +235,10 @@ const toolDir = (lang, t) => px.join(toolsDir(lang), t.slug[lang]);
 const calcDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].calc);
 const CALC_FROM = 8;
 const calcOn = (o) => cfg.site.calc !== false && !o.noCalc && (o.level === 'exam' || !!(o.side && o.side.grade && (o.side.grade.exam || o.side.grade.n >= CALC_FROM)));
+/* Giấy nháp (assets/scratch.js, 17/12/2026): the "📝" button on lesson, chapter, grade and exam pages and the practice tools,
+   for writing working right next to a question. The script shows the button only when the page has a question on it.
+   "site" → "scratch": false in data/curriculum.json turns it off everywhere. */
+const scratchOn = (o) => cfg.site.scratch !== false && !o.noScratch && (o.level === 'exam' || !!o.scratch || !!(o.side && o.side.grade));
 const abs = (dir) => site.url + '/' + (dir ? dir + '/' : '');
 const documentLinks = new Map();
 
@@ -661,7 +665,7 @@ function shell(o) {
     '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
     '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></div>\n</footer>\n' +
     tabbar +
-    '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
+    '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : [], scratchOn(o) ? ['assets/scratch.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
 
 function put(lang, dir, altDir, html, lastmod, noindex) {
@@ -1187,7 +1191,7 @@ function chapterPage(lang, ch) {
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(intro) + '</p></div></header>\n' + pageActions(lang, d) +
     formulas + extra +
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
-    '<ol class="lesson-list path">\n' + items +
+    '<ol class="lesson-list path" data-review="' + (hasReview(ch) ? '/' + reviewDir(lang, ch) + '/' : '') + '">\n' + items +
     (hasReview(ch) ? '<li><a href="' + relDir(d, reviewDir(lang, ch)) + '"><span class="tick" aria-hidden="true"></span><span class="ll-title">📝 ' + esc(T.review.cardH) + '</span></a></li>' : '') + '</ol>\n' +
     levelPractice(lang, d, ch, 'lp-chapter') +
     chapterHandbookLinks(lang, d, ch) +
@@ -1196,7 +1200,7 @@ function chapterPage(lang, ch) {
   const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
-    math: !!extra, scripts: ['assets/plan.js', 'assets/path.js'],
+    math: !!extra, scripts: ['assets/plan.js', 'assets/path.js', 'assets/mastery.js'],
     styles: formulas || skills ? [checks.style] : [],
     side: { grade: g, chapter: ch.id },
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(d) }])]
@@ -1361,7 +1365,7 @@ function lessonPage(lang, ls) {
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
-    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
+    '<div class="lesson-actions"' + (isPaper ? '' : ' data-mastery data-review="' + (ch && hasReview(ch) ? '/' + reviewDir(lang, ch) + '/' : '') + '"') + '><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
     (isPaper ? '' : '<p class="ai-tip">🤖 ' + esc(T.aiTip) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiTipLink) + ' →</a></p>\n') +
     '</article>\n' + pager;
   const learning = {
@@ -1379,7 +1383,7 @@ function lessonPage(lang, ls) {
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
     styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : []),
     lightPrint: !!drill,
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : []),
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js', 'assets/mastery.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], r.html.indexOf('data-play=') >= 0 ? ['assets/play.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -2138,7 +2142,7 @@ function toolPage(lang, t) {
     '<p class="tl-privacy">🔒 ' + esc(T.tlPrivacy) + ' <button type="button" class="tl-clear" data-scope="' + t.id + '" hidden>' + esc(T.tlClear) + '</button></p>\n</article>';
   const title = (guide && guide.meta.title) || t.name[lang];
   const description = (guide && guide.meta.description) || t.short[lang];
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, math: !!((guide && guide.rendered.html.indexOf('class="katex') >= 0) || (t.deps || []).indexOf('assets/katex/katex.min.js') >= 0), styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js'].concat(t.deps || [], ['assets/tools/' + t.id + '.js']),   // deps: shared scripts a tool needs first (e.g. assets/graph.js)
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, scratch: t.id === 'math-practice', math: !!((guide && guide.rendered.html.indexOf('class="katex') >= 0) || (t.deps || []).indexOf('assets/katex/katex.min.js') >= 0), styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js'].concat(t.deps || [], ['assets/tools/' + t.id + '.js']),   // deps: shared scripts a tool needs first (e.g. assets/graph.js)
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(toolsDir(lang)) }, { name: t.name[lang], url: abs(d) }])] }),
   maxDay([isoDay(gitDate('assets/tools/' + t.id + '.js')), guide && guide.modified]));
 }
@@ -2382,16 +2386,16 @@ function writePwa() {
   fs.writeFileSync(path.join(OUT, 'offline-data', 'packs.json'), JSON.stringify(index));
 
   // Files saved on the device at install time, so the app opens with no network.
-  const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/assets/plan.js', '/assets/today.js', '/assets/path.js', '/assets/mistakes.js', '/assets/week-note.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
+  const core = ['/', '/vi/', '/offline.html', '/' + offlineDir('en') + '/', '/' + offlineDir('vi') + '/', '/' + journeyDir('en') + '/', '/' + journeyDir('vi') + '/', '/' + journeyDir('en') + '/lessons.json', '/' + journeyDir('vi') + '/lessons.json', '/assets/journey.js', '/assets/plan.js', '/assets/today.js', '/assets/path.js', '/assets/mastery.js', '/assets/mistakes.js', '/assets/week-note.js', '/offline-data/packs.json', '/assets/style.css', '/assets/print.css', '/assets/site.js', '/assets/fonts.css', '/assets/katex/katex.min.css',
     ...['400', '600', '700'].flatMap((w) => ['latin', 'vietnamese'].map((s) => '/assets/fonts/be-vietnam-pro-' + s + '-' + w + '-normal.woff2')),
     '/assets/document-settings.css', '/assets/document-parts.js', '/assets/document-settings.js', '/assets/lemonmath-mark.svg', '/assets/question-bank-qr.js',
-    '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
+    '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js', '/assets/scratch.js'];
   if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js',
     '/assets/family-journey.js', '/assets/family-paper.js', '/assets/vietnam-mock-history.js');
   core.push('/assets/family.css',
     ...['400', '600', '700'].map(w => '/assets/fonts/be-vietnam-pro-latin-ext-' + w + '-normal.woff2'),
     ...['latin', 'latin-ext', 'vietnamese'].map(s => '/assets/fonts/be-vietnam-pro-' + s + '-400-italic.woff2'));
-  core.push('/assets/learn.js', '/assets/journey-planner.js', '/assets/graph.js', '/assets/drag.js', '/assets/tools/expr.js');
+  core.push('/assets/learn.js', '/assets/journey-planner.js', '/assets/graph.js', '/assets/drag.js', '/assets/tools/expr.js', '/assets/play.js');
   if (HYBRID) core.push('/assets/katex/katex.min.js', '/assets/math.js'); // pages draw part of their formulas in the browser, also offline
   const h = crypto.createHash('sha1');
   const tpl = fs.readFileSync(path.join(__dirname, 'sw.template.js'), 'utf8');
@@ -2588,7 +2592,7 @@ async function main() {
       put(lang, dir, alt, shell({
         lang, dir, altDir: alt, title: seoTitle('Luyện Toán theo kỹ năng'),
         description: 'Bài luyện Toán theo từng bước, công cụ thao tác và đề tự luận vào lớp 10.',
-        body: skillPractice.practiceBody(), wide: true, styles: ['assets/skill-practice.css'], scripts: ['assets/skill-practice.js']
+        body: skillPractice.practiceBody(), wide: true, scratch: true, styles: ['assets/skill-practice.css'], scripts: ['assets/skill-practice.js']
       }), isoDay(gitDate('data/skill-practice.json')));
       fs.writeFileSync(path.join(OUT, dir, 'bai-luyen.json'), JSON.stringify(skillPractice.bank()));
     }

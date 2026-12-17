@@ -52,6 +52,12 @@ label -1.39,0.8 "10"
 label -0.8,1.39 "11"
 :::
 
+:::play clock Đồng hồ quay kim
+time: 3:00
+ask: 7:00
+Em kéo chấm vàng ở đầu kim dài cho kim quay một vòng. Kim ngắn đi đến đâu? Rồi em quay để đồng hồ chỉ đúng $7$ giờ nhé.
+:::
+
 ## Cùng làm 1
 
 :::example 🕗 Kim ngắn chỉ $8$, kim dài chỉ $12$. Mấy giờ?

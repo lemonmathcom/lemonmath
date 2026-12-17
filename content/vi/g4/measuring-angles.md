@@ -86,6 +86,11 @@ segment B A
 segment B C
 :::
 
+:::play angle Mở góc
+at: 40
+Em kéo chấm vàng để mở góc rộng dần. Góc nhọn trở thành góc vuông ở số đo nào? Khi nào góc thành góc bẹt?
+:::
+
 ## Góc nhọn, góc vuông, góc tù, góc bẹt
 
 Em so sánh số đo mỗi góc với góc vuông $90^\circ$ và với $180^\circ$.

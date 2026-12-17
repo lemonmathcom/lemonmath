@@ -73,6 +73,13 @@ Một hình gồm hai hàng ô vuông $1\ \text{cm}^2$: hàng trên có $4$ ô, 
 Vậy diện tích của hình là $7\ \text{cm}^2$.
 :::
 
+:::play area Kéo góc hình chữ nhật
+width: 4
+height: 3
+max: 10
+Em kéo chấm vàng để đổi chiều dài và chiều rộng, rồi đếm số ô vuông bên trong. Có cách nào tính số ô nhanh hơn là đếm từng ô không? Em thử tìm hai hình chữ nhật khác nhau cùng có $12$ ô vuông.
+:::
+
 ## Diện tích hình chữ nhật, diện tích hình vuông
 
 ### Cùng khám phá

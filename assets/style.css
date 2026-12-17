@@ -2251,3 +2251,60 @@ body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
 .lmg-board [tabindex]:focus-visible { outline: 3px solid var(--lvl-ink); }
 
 .lmg-live:has(.drag-read) .lmg-tools { position: static; justify-content: flex-end; margin-bottom: 6px; }
+
+/* Mức thành thạo (assets/mastery.js, 17/12/2026): a level line on lesson pages and a small tag beside each lesson on chapter pages */
+.ms-box { margin: 18px 0 6px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.ms-box p { margin: 0; }
+.ms-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.ms-next { color: var(--muted); font-size: .92rem; line-height: 1.45; margin-top: 2px !important; }
+.ms-dots { display: inline-flex; gap: 3px; vertical-align: middle; }
+.ms-dots i { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--muted); box-sizing: border-box; }
+.ms-dots i.on { background: var(--lvl, #3F9142); border-color: var(--lvl, #3F9142); }
+.ms-tag { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; color: var(--muted); font-size: .8rem; white-space: nowrap; }
+.ms-chapter { display: flex; align-items: center; gap: 8px; margin: 8px 0; color: var(--muted); font-size: .95rem; }
+@media print { .ms-box, .ms-tag, .ms-chapter { display: none; } }
+
+/* Góc khám phá (":::play", assets/play.js, 17/12/2026): hands-on explorations for grades 1–9 */
+.box-play { border-color: #3F9142; background: color-mix(in srgb, #3F9142 6%, var(--surface)); }
+.box-play .box-kind::before { content: '🧩 '; }
+.pl-q > :last-child { margin-bottom: 8px; }
+.pl-app { display: grid; gap: 8px; justify-items: center; }
+.pl-svg { width: 100%; max-width: 520px; height: auto; touch-action: none; user-select: none; -webkit-user-select: none; overflow: visible; }
+.pl-svg text { fill: var(--ink); font-family: var(--font); }
+.pl-big { font-size: 20px; font-weight: 700; }
+.pl-small { font-size: 14px; }
+.pl-tiny { font-size: 12px; font-weight: 700; fill: #2B2A33 !important; }
+.pl-stroke { stroke: var(--ink); stroke-width: 2; fill: none; }
+.pl-thin { stroke: var(--muted); stroke-width: 1.2; }
+.pl-none { fill: none; }
+.pl-grid { stroke: var(--line); stroke-width: 1; }
+.pl-face { fill: var(--surface); stroke: var(--ink); stroke-width: 3; }
+.pl-hour { stroke: var(--ink); stroke-width: 7; stroke-linecap: round; }
+.pl-minute { stroke: #3684ed; stroke-width: 4; stroke-linecap: round; }
+.pl-dot { fill: var(--ink); }
+.pl-knob { fill: #FFD43B; stroke: #2B2A33; stroke-width: 2.5; cursor: grab; }
+.pl-handle:focus { outline: none; }
+.pl-handle:focus-visible { stroke: #3684ed; stroke-width: 4; }
+.pl-fill { fill: #FFD43B; stroke: #2B2A33; stroke-width: 1.5; }
+.pl-fill2 { fill: #7cc4fa; stroke: #2B2A33; stroke-width: 1.5; }
+.pl-fill3 { fill: #f8a5c2; stroke: #2B2A33; stroke-width: 1.5; }
+.pl-empty { fill: var(--surface); stroke: var(--ink); stroke-width: 1.5; }
+.pl-col { fill: color-mix(in srgb, var(--surface2) 60%, transparent); stroke: var(--line); }
+.pl-pan { fill: var(--muted); }
+.pl-beam { stroke: var(--ink); stroke-width: 6; stroke-linecap: round; }
+.pl-area { fill: color-mix(in srgb, #FFD43B 55%, transparent); stroke: #2B2A33; stroke-width: 2.5; }
+.pl-ray { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+.pl-arcfill { fill: color-mix(in srgb, #3684ed 25%, transparent); stroke: #3684ed; stroke-width: 2; }
+.pl-tri { fill: var(--surface); stroke: var(--ink); stroke-width: 2.5; }
+.pl-sq { opacity: .85; }
+.pl-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
+.pl-group { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 999px; }
+.pl-btn { min-height: 40px; min-width: 40px; padding: 4px 12px; }
+.pl-btn:disabled { opacity: .45; cursor: not-allowed; }
+.pl-tag { font-weight: 800; padding: 0 6px; border-radius: 6px; color: #2B2A33; }
+.pl-tag1 { background: #FFD43B; } .pl-tag2 { background: #7cc4fa; }
+.pl-out { margin: 0; font-weight: 700; text-align: center; }
+.pl-out.pl-ok { color: #2E7D32; }
+:root[data-theme="dark"] .pl-out.pl-ok { color: #86EFAC; }
+.pl-goal { margin: 0; text-align: center; }
+@media print { .pl-app .pl-row { display: none; } }

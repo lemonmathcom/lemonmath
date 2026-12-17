@@ -46,6 +46,12 @@ Why can we compare numerators after using a common denominator? Writing over a c
 
 **Connection.** This lesson uses the common denominator and simplifying from the last lesson. It prepares you for adding and subtracting fractions with different denominators.
 
+:::play fractions Two fraction bars
+a: 2/3
+b: 3/4
+Which bar has more shaded, $\dfrac{2}{3}$ or $\dfrac{3}{4}$? Change them to $\dfrac{8}{12}$ and $\dfrac{9}{12}$: does the shaded part change? Then make two fractions of your own to compare.
+:::
+
 ## Examples
 
 We start with two fractions with the same denominator.
