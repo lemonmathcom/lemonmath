@@ -1,0 +1,578 @@
+[
+  {
+    "grade": 1,
+    "lesson": "subtraction-within-10",
+    "step": 2,
+    "reasonPos": 1,
+    "answerPos": 1,
+    "answers": [
+      "6",
+      "10",
+      "5"
+    ],
+    "vi": {
+      "title": "Cho đi, còn lại",
+      "question": "Lan có 9 quả cam. Lan cho bạn 4 quả. Lan còn mấy quả cam?",
+      "steps": [
+        "Lúc đầu Lan có 9 quả.",
+        "Lan cho bạn 4 quả nên cộng thêm 4.",
+        "Lan còn 9 + 4 = 13 quả."
+      ],
+      "check": "Đúng là dòng 2. Hãy nghĩ xem số cam của Lan thay đổi thế nào.",
+      "reasons": [
+        "Lan cho đi nên số cam của Lan ít đi.",
+        "Bạn nhận thêm 4 quả nên Lan cũng có thêm 4 quả."
+      ],
+      "fix": "Lan còn 9 − 4 = 5 quả. Đếm lại cả phần đã cho thì có 5 + 4 = 9 quả.",
+      "next": "Nam có 8 viên bi. Nam cho em 2 viên. Nam còn mấy viên bi?",
+      "solution": "Nam còn 8 − 2 = 6 viên bi. Thử lại, 6 + 2 = 8.",
+      "home": "Con lấy 8 đồ vật, đưa bố mẹ 2 cái rồi đếm xem con còn bao nhiêu nhé?"
+    },
+    "en": {
+      "title": "Giving some away",
+      "question": "Lan has 9 oranges. She gives 4 to a friend. How many does Lan have left?",
+      "steps": [
+        "Lan starts with 9 oranges.",
+        "She gives away 4, so add 4.",
+        "She has 9 + 4 = 13 oranges left."
+      ],
+      "check": "Line 2 is the first mistake. Think about what happens to Lan’s pile.",
+      "reasons": [
+        "Lan gives some away, so she has fewer oranges.",
+        "Her friend gets 4 more, so Lan gets 4 more too."
+      ],
+      "fix": "Lan has 9 − 4 = 5 left. Count all the oranges again. 5 + 4 = 9.",
+      "next": "Nam has 8 marbles. He gives 2 to his sister. How many does he have left?",
+      "solution": "Nam has 8 − 2 = 6 marbles left. Check that 6 + 2 = 8.",
+      "home": "Can you start with 8 objects, give me 2 and count how many you have left?"
+    }
+  },
+  {
+    "grade": 2,
+    "lesson": "addition-crossing-10",
+    "step": 3,
+    "reasonPos": 0,
+    "answerPos": 2,
+    "answers": [
+      "15",
+      "14",
+      "16"
+    ],
+    "vi": {
+      "title": "Cộng qua 10",
+      "question": "Tính 8 + 5.",
+      "steps": [
+        "Tách 5 = 2 + 3.",
+        "8 + 2 = 10.",
+        "10 + 3 = 12."
+      ],
+      "check": "Dòng 3 là dòng cần sửa. Đếm tiếp từ 10 nhé.",
+      "reasons": [
+        "Thêm 3 là đếm tiếp 11, 12, 13.",
+        "Phải đếm cả số 10 vào ba số đếm thêm."
+      ],
+      "fix": "8 + 5 = 10 + 3 = 13. Bớt lại 5 thì được 8.",
+      "next": "Tính 9 + 6.",
+      "solution": "Tách 6 = 1 + 5. Ta có 9 + 1 = 10, rồi 10 + 5 = 15.",
+      "home": "Con lấy mấy đơn vị từ 6 để ghép với 9 thành 10?"
+    },
+    "en": {
+      "title": "Making ten",
+      "question": "Find 8 + 5.",
+      "steps": [
+        "Split 5 into 2 + 3.",
+        "8 + 2 = 10.",
+        "10 + 3 = 12."
+      ],
+      "check": "Line 3 needs a change. Count on from 10.",
+      "reasons": [
+        "Adding 3 means counting on to 11, 12, 13.",
+        "Count 10 as the first of the three extra numbers."
+      ],
+      "fix": "8 + 5 = 10 + 3 = 13. Take away 5 to get back to 8.",
+      "next": "Find 9 + 6.",
+      "solution": "Split 6 into 1 + 5. First 9 + 1 = 10, then 10 + 5 = 15.",
+      "home": "How much of the 6 do you need to make ten with 9?"
+    }
+  },
+  {
+    "grade": 3,
+    "lesson": "scaling-up",
+    "step": 1,
+    "reasonPos": 0,
+    "answerPos": 0,
+    "answers": [
+      "20",
+      "9",
+      "25"
+    ],
+    "vi": {
+      "title": "Gấp một số lên nhiều lần",
+      "question": "Gấp số 4 lên 3 lần thì được bao nhiêu?",
+      "steps": [
+        "Gấp 3 lần nghĩa là cộng thêm 3.",
+        "4 + 3 = 7.",
+        "Vậy kết quả là 7."
+      ],
+      "check": "Sai từ dòng 1. Hãy vẽ ba nhóm bằng nhau.",
+      "reasons": [
+        "Cần 3 nhóm, mỗi nhóm có 4.",
+        "Cần 1 nhóm có 4 rồi thêm 3 đơn vị."
+      ],
+      "fix": "4 + 4 + 4 = 4 × 3 = 12. Còn 4 + 3 là thêm 3 đơn vị.",
+      "next": "Gấp số 5 lên 4 lần thì được bao nhiêu?",
+      "solution": "5 × 4 = 20. Chia lại thành 4 nhóm bằng nhau thì mỗi nhóm có 5.",
+      "home": "Con vẽ giúp bố mẹ xem thêm 4 và gấp 4 lần khác nhau thế nào nhé?"
+    },
+    "en": {
+      "title": "Equal groups",
+      "question": "There are 3 bags with 4 apples in each. How many apples are there altogether?",
+      "steps": [
+        "Start with 4 apples and add 3 for the bags.",
+        "4 + 3 = 7.",
+        "The result is 7."
+      ],
+      "check": "The mistake starts on line 1. Draw three equal groups.",
+      "reasons": [
+        "We need 3 groups of 4.",
+        "We need 1 group of 4 and 3 extra units."
+      ],
+      "fix": "4 + 4 + 4 = 12. Adding 3 gives just 3 extra units.",
+      "next": "There are 4 boxes with 5 pencils in each. How many pencils are there altogether?",
+      "solution": "4 × 5 = 20. Split 20 into 4 equal groups to get 5 in each.",
+      "home": "Can you draw the difference between adding 4 and multiplying by 4?"
+    }
+  },
+  {
+    "grade": 4,
+    "lesson": "basic-property-of-fractions",
+    "step": 2,
+    "reasonPos": 1,
+    "answerPos": 2,
+    "answers": [
+      "9",
+      "3",
+      "13"
+    ],
+    "vi": {
+      "title": "Phân số bằng nhau",
+      "question": "Viết 2/3 thành phân số bằng nó có mẫu số 12.",
+      "steps": [
+        "3 × 4 = 12.",
+        "Chỉ nhân mẫu số với 4, giữ nguyên tử số.",
+        "Vậy 2/3 = 2/12."
+      ],
+      "check": "Dòng 2 làm thay đổi giá trị phân số.",
+      "reasons": [
+        "Khi chia mỗi phần thành 4 phần nhỏ, số phần được chọn cũng gấp 4 lần.",
+        "Chỉ cần đúng mẫu số 12 là hai phân số bằng nhau."
+      ],
+      "fix": "Nhân cả tử và mẫu với 4. Ta được 2/3 = 8/12.",
+      "next": "Viết 3/5 thành phân số bằng nó có mẫu số 15. Tử số mới là bao nhiêu?",
+      "solution": "5 × 3 = 15 nên tử số là 3 × 3 = 9. Rút gọn 9/15 được 3/5.",
+      "home": "Nếu con chia mỗi phần nhỏ thành ba phần nữa, con có thêm bánh không?"
+    },
+    "en": {
+      "title": "Equivalent fractions",
+      "question": "Write 2/3 as an equivalent fraction with denominator 12.",
+      "steps": [
+        "3 × 4 = 12.",
+        "Multiply only the denominator by 4, leaving the numerator unchanged.",
+        "So 2/3 = 2/12."
+      ],
+      "check": "Line 2 changes the value of the fraction.",
+      "reasons": [
+        "Splitting each part into 4 smaller pieces also multiplies the number of selected pieces by 4.",
+        "Having the required denominator of 12 is enough for the fractions to be equal."
+      ],
+      "fix": "Multiply both numerator and denominator by 4 to get 2/3 = 8/12.",
+      "next": "Write 3/5 as an equivalent fraction with denominator 15. What is the new numerator?",
+      "solution": "5 × 3 = 15, so the numerator is 3 × 3 = 9. Reducing 9/15 gives 3/5.",
+      "home": "If you cut each piece of cake into three smaller pieces, do you get more cake?"
+    }
+  },
+  {
+    "grade": 5,
+    "lesson": "percentage-of-an-amount",
+    "step": 3,
+    "reasonPos": 0,
+    "answerPos": 1,
+    "answers": [
+      "54",
+      "6",
+      "50"
+    ],
+    "vi": {
+      "title": "Giá sau khi giảm",
+      "question": "Một chiếc mũ giá 80 nghìn đồng, giảm 25%. Người mua phải trả bao nhiêu nghìn đồng?",
+      "steps": [
+        "25% = 1/4.",
+        "Số tiền được giảm là 80 : 4 = 20 nghìn đồng.",
+        "Người mua trả 20 nghìn đồng."
+      ],
+      "check": "Dòng 3 đã nhầm hai khoản tiền.",
+      "reasons": [
+        "20 nghìn là tiền được bớt, cần trừ khoản này khỏi giá ban đầu.",
+        "Giảm 25% nghĩa là chỉ trả một phần tư giá ban đầu."
+      ],
+      "fix": "Số tiền phải trả là 80 − 20 = 60 nghìn đồng.",
+      "next": "Quyển sách giá 60 nghìn đồng, giảm 10%. Em phải trả bao nhiêu nghìn đồng?",
+      "solution": "Tiền giảm là 60 × 10% = 6 nghìn đồng. Em trả 60 − 6 = 54 nghìn đồng.",
+      "home": "Cộng tiền con trả và tiền được giảm thì được bao nhiêu?"
+    },
+    "en": {
+      "title": "Sale price",
+      "question": "A hat costs 80 dollars before a 25% discount. How many dollars do you pay?",
+      "steps": [
+        "25% = 1/4.",
+        "The saving is 80 ÷ 4 = 20 dollars.",
+        "You pay 20 dollars."
+      ],
+      "check": "Line 3 confuses two amounts.",
+      "reasons": [
+        "The 20 dollars are the saving. Subtract that from the original price.",
+        "A 25% discount means paying a quarter of the original price."
+      ],
+      "fix": "You pay 80 − 20 = 60 dollars.",
+      "next": "A book costs 60 dollars before a 10% discount. How many dollars do you pay?",
+      "solution": "You save 60 × 10% = 6 dollars, so you pay 60 − 6 = 54 dollars.",
+      "home": "What do you get if you add the saving back to the amount you paid?"
+    }
+  },
+  {
+    "grade": 6,
+    "lesson": "g6-add-subtract-fractions",
+    "step": 1,
+    "reasonPos": 1,
+    "answerPos": 0,
+    "answers": [
+      "5/12",
+      "2/10",
+      "5/24"
+    ],
+    "vi": {
+      "title": "Cộng phân số khác mẫu",
+      "question": "Tính 1/2 + 1/3.",
+      "steps": [
+        "Cộng hai tử số và cộng hai mẫu số.",
+        "Viết tổng thành (1 + 1)/(2 + 3).",
+        "Kết quả là 2/5."
+      ],
+      "check": "Sai từ cách cộng ở dòng 1. Thử so sánh 2/5 với 1/2.",
+      "reasons": [
+        "Cần đếm các phần cùng cỡ. Một nửa và một phần ba có kích thước khác nhau.",
+        "Cộng hai phân số dương luôn cho kết quả nhỏ hơn từng số hạng."
+      ],
+      "fix": "1/2 + 1/3 = 3/6 + 2/6 = 5/6. Tổng phải lớn hơn 1/2.",
+      "next": "Tính 1/4 + 1/6.",
+      "solution": "1/4 = 3/12 và 1/6 = 2/12. Tổng bằng 5/12.",
+      "home": "Vì sao con chọn chia thành 12 phần bằng nhau?"
+    },
+    "en": {
+      "title": "Adding unlike fractions",
+      "question": "Find 1/2 + 1/3.",
+      "steps": [
+        "Add the numerators and add the denominators.",
+        "Write the sum as (1 + 1)/(2 + 3).",
+        "The result is 2/5."
+      ],
+      "check": "The rule in line 1 is wrong. Compare 2/5 with 1/2.",
+      "reasons": [
+        "We need equal-sized pieces. Halves and thirds have different sizes.",
+        "Adding positive fractions always gives a result smaller than either fraction."
+      ],
+      "fix": "1/2 + 1/3 = 3/6 + 2/6 = 5/6. The sum must be greater than 1/2.",
+      "next": "Find 1/4 + 1/6.",
+      "solution": "1/4 = 3/12 and 1/6 = 2/12. The sum is 5/12.",
+      "home": "Why did you choose to divide the whole into 12 equal parts?"
+    }
+  },
+  {
+    "grade": 7,
+    "lesson": "direct-proportion",
+    "step": 2,
+    "reasonPos": 1,
+    "answerPos": 2,
+    "answers": [
+      "35",
+      "23",
+      "28"
+    ],
+    "vi": {
+      "title": "Đơn giá và số lượng",
+      "question": "Ba chiếc bút cùng loại giá 12 nghìn đồng. Mua 5 chiếc cùng đơn giá thì trả bao nhiêu nghìn đồng?",
+      "steps": [
+        "Mỗi chiếc giá 12 : 3 = 4 nghìn đồng.",
+        "Thêm 2 chiếc thì trả thêm 2 nghìn đồng.",
+        "Vậy trả 12 + 2 = 14 nghìn đồng."
+      ],
+      "check": "Xem lại đơn vị của số 2 ở dòng 2.",
+      "reasons": [
+        "Hai chiếc thêm vào có giá 2 × 4 nghìn đồng.",
+        "Số tiền tính bằng nghìn đồng luôn tăng đúng bằng số bút thêm vào."
+      ],
+      "fix": "Tổng tiền tỉ lệ thuận với số bút. Năm chiếc giá 5 × 4 = 20 nghìn đồng.",
+      "next": "Bốn quyển vở giá 20 nghìn đồng. Bảy quyển cùng đơn giá thì bao nhiêu nghìn đồng?",
+      "solution": "Một quyển giá 20 : 4 = 5 nghìn đồng. Bảy quyển giá 7 × 5 = 35 nghìn đồng.",
+      "home": "Nếu mua gấp đôi số vở mà đơn giá không đổi thì số tiền thay đổi thế nào?"
+    },
+    "en": {
+      "title": "Direct proportion",
+      "question": "Three pens cost 12 dollars. What is the cost in dollars of 5 pens at the same unit price?",
+      "steps": [
+        "Each pen costs 12 ÷ 3 = 4 dollars.",
+        "Two more pens cost 2 more dollars.",
+        "So we pay 12 + 2 = 14 dollars."
+      ],
+      "check": "Check the units for the 2 in line 2.",
+      "reasons": [
+        "The two extra pens cost 2 × 4 dollars.",
+        "The increase in dollars always equals the number of extra pens."
+      ],
+      "fix": "Cost is proportional to quantity. Five pens cost 5 × 4 = 20 dollars.",
+      "next": "Four notebooks cost 20 dollars. How many dollars do 7 notebooks cost at that unit price?",
+      "solution": "One costs 20 ÷ 4 = 5 dollars. Seven cost 7 × 5 = 35 dollars.",
+      "home": "What happens to the cost if you double the number of notebooks at the same unit price?"
+    }
+  },
+  {
+    "grade": 8,
+    "lesson": "linear-equations-one-unknown",
+    "step": 3,
+    "reasonPos": 0,
+    "answerPos": 0,
+    "answers": [
+      "5",
+      "7",
+      "3"
+    ],
+    "vi": {
+      "title": "Giữ hai vế bằng nhau",
+      "question": "Giải phương trình 2x + 3 = 11.",
+      "steps": [
+        "2x = 11 − 3.",
+        "2x = 8.",
+        "x = 8 − 2 = 6."
+      ],
+      "check": "Dòng 3 cần sửa. Thay x = 6 vào vế trái thì được 15.",
+      "reasons": [
+        "2x nghĩa là 2 nhân x, nên chia cả hai vế cho 2.",
+        "Muốn bỏ số 2 đứng trước x, luôn trừ 2 ở hai vế."
+      ],
+      "fix": "x = 8 : 2 = 4. Kiểm tra lại, 2 × 4 + 3 = 11.",
+      "next": "Giải phương trình 3x − 4 = 11.",
+      "solution": "3x = 15 nên x = 5. Thử lại, 3 × 5 − 4 = 11.",
+      "home": "Con thay số vừa tìm vào đề thì hai vế có bằng nhau không?"
+    },
+    "en": {
+      "title": "Keeping both sides equal",
+      "question": "Solve 2x + 3 = 11.",
+      "steps": [
+        "2x = 11 − 3.",
+        "2x = 8.",
+        "x = 8 − 2 = 6."
+      ],
+      "check": "Line 3 needs a correction. Substituting 6 gives 15 on the left.",
+      "reasons": [
+        "2x means 2 times x, so divide both sides by 2.",
+        "To remove a 2 before x, always subtract 2 from both sides."
+      ],
+      "fix": "x = 8 ÷ 2 = 4. Check that 2 × 4 + 3 = 11.",
+      "next": "Solve 3x − 4 = 11.",
+      "solution": "3x = 15, so x = 5. Check that 3 × 5 − 4 = 11.",
+      "home": "If you put your answer into the original equation, do the two sides match?"
+    }
+  },
+  {
+    "grade": 9,
+    "lesson": "square-roots-radicals",
+    "step": 1,
+    "reasonPos": 1,
+    "answerPos": 1,
+    "answers": [
+      "7",
+      "−7",
+      "±7"
+    ],
+    "vi": {
+      "title": "Căn của một bình phương",
+      "question": "Tính √((−5)²).",
+      "steps": [
+        "Với mọi số thực a, √(a²) = a.",
+        "Thay a = −5, giữ nguyên dấu âm.",
+        "Vậy √((−5)²) = −5."
+      ],
+      "check": "Dòng 1 chưa đúng với mọi số thực. Xét trường hợp a âm.",
+      "reasons": [
+        "Căn bậc hai số học không âm, nên phải lấy giá trị tuyệt đối của a.",
+        "Dấu căn luôn cho hai kết quả trái dấu."
+      ],
+      "fix": "Với mọi số thực a, √(a²) = |a|. Vậy √((−5)²) = |−5| = 5.",
+      "next": "Tính √((−7)²).",
+      "solution": "Bình phương −7 được 49. Căn bậc hai số học của 49 là 7.",
+      "home": "Tìm √49 khác gì với giải phương trình x² = 49?"
+    },
+    "en": {
+      "title": "Square root of a square",
+      "question": "Evaluate √((−5)²).",
+      "steps": [
+        "For every real number a, √(a²) = a.",
+        "Substitute a = −5 and keep the minus sign.",
+        "So √((−5)²) = −5."
+      ],
+      "check": "Line 1 fails for some real numbers. Consider a negative value.",
+      "reasons": [
+        "The principal square root is nonnegative, so we need the absolute value of a.",
+        "The square root symbol always gives two opposite values."
+      ],
+      "fix": "For every real number a, √(a²) = |a|. Thus √((−5)²) = |−5| = 5.",
+      "next": "Evaluate √((−7)²).",
+      "solution": "Squaring −7 gives 49. The principal square root of 49 is 7.",
+      "home": "How does finding √49 differ from solving x² = 49?"
+    }
+  },
+  {
+    "grade": 10,
+    "lesson": "quadratic-function",
+    "step": 2,
+    "reasonPos": 0,
+    "answerPos": 0,
+    "answers": [
+      "−2",
+      "2",
+      "−4"
+    ],
+    "vi": {
+      "title": "Đỉnh parabol",
+      "question": "Tìm hoành độ đỉnh của parabol y = x² − 6x + 2.",
+      "steps": [
+        "Ta có a = 1, b = −6.",
+        "Dùng công thức hoành độ đỉnh x = b/(2a).",
+        "Vậy x = −3."
+      ],
+      "check": "Công thức ở dòng 2 cần sửa. Chú ý dấu của b.",
+      "reasons": [
+        "Hoành độ đỉnh là −b/(2a).",
+        "Hoành độ đỉnh là −b/a."
+      ],
+      "fix": "x = −(−6)/2 = 3. Có thể kiểm tra bằng y = (x − 3)² − 7.",
+      "next": "Tìm hoành độ đỉnh của parabol y = 2x² + 8x − 1.",
+      "solution": "x = −8/(2 × 2) = −2. Viết lại y = 2(x + 2)² − 9 cũng cho cùng kết quả.",
+      "home": "Con chọn hai giá trị x nào để kiểm tra trục đối xứng?"
+    },
+    "en": {
+      "title": "Vertex of a parabola",
+      "question": "Find the x-coordinate of the vertex of y = x² − 6x + 2.",
+      "steps": [
+        "We have a = 1 and b = −6.",
+        "Use the vertex formula x = b/(2a).",
+        "So x = −3."
+      ],
+      "check": "The formula in line 2 needs a correction. Check the sign of b.",
+      "reasons": [
+        "The x-coordinate is −b/(2a).",
+        "The x-coordinate is −b/a."
+      ],
+      "fix": "x = −(−6)/2 = 3. Check by rewriting y = (x − 3)² − 7.",
+      "next": "Find the x-coordinate of the vertex of y = 2x² + 8x − 1.",
+      "solution": "x = −8/(2 × 2) = −2. Writing y = 2(x + 2)² − 9 confirms the result.",
+      "home": "Which two x-values could you use to check the axis of symmetry?"
+    }
+  },
+  {
+    "grade": 11,
+    "lesson": "addition-rule",
+    "step": 3,
+    "reasonPos": 1,
+    "answerPos": 2,
+    "answers": [
+      "5/6",
+      "1",
+      "2/3"
+    ],
+    "vi": {
+      "title": "Biến cố có phần chung",
+      "question": "Gieo một con xúc xắc cân đối sáu mặt đánh số từ 1 đến 6. A là ra số chẵn, B là ra số lớn hơn 3. Tính P(A ∪ B).",
+      "steps": [
+        "P(A) = P(B) = 1/2.",
+        "Cả 4 và 6 đều thuộc hai biến cố nên P(A ∩ B) = 2/6.",
+        "P(A ∪ B) = 1/2 + 1/2 = 1."
+      ],
+      "check": "Dòng 3 chưa dùng thông tin ở dòng 2.",
+      "reasons": [
+        "Khi cộng, các kết quả 4 và 6 đều bị đếm hai lần.",
+        "Muốn tính xác suất hợp thì luôn nhân hai xác suất."
+      ],
+      "fix": "Trừ phần chung một lần. P(A ∪ B) = 1/2 + 1/2 − 2/6 = 2/3, ứng với các mặt 2, 4, 5, 6.",
+      "next": "Vẫn gieo xúc xắc ấy một lần. Xác suất ra số chẵn hoặc số nguyên tố là bao nhiêu?",
+      "solution": "Các số chẵn là 2, 4, 6. Các số nguyên tố là 2, 3, 5. Đếm 2 một lần, ta có 5 kết quả thuận lợi trên 6, nên xác suất là 5/6.",
+      "home": "Mặt nào thỏa cả hai điều kiện của bài mới? Con đã đếm mặt ấy mấy lần?"
+    },
+    "en": {
+      "title": "Overlapping events",
+      "question": "Roll a fair die numbered 1 to 6. A means an even number and B means a number greater than 3. Find P(A ∪ B).",
+      "steps": [
+        "P(A) = P(B) = 1/2.",
+        "Both 4 and 6 belong to both events, so P(A ∩ B) = 2/6.",
+        "P(A ∪ B) = 1/2 + 1/2 = 1."
+      ],
+      "check": "Line 3 ignores the information in line 2.",
+      "reasons": [
+        "The sum counts both 4 and 6 twice.",
+        "To find the probability of a union, always multiply the two probabilities."
+      ],
+      "fix": "Subtract the overlap once. P(A ∪ B) = 1/2 + 1/2 − 2/6 = 2/3, from outcomes 2, 4, 5, 6.",
+      "next": "Roll the same die once. What is the probability of an even number or a prime number?",
+      "solution": "The even numbers are 2, 4, 6. The primes are 2, 3, 5. Count 2 only once to get 5 favourable outcomes out of 6, giving 5/6.",
+      "home": "Which number meets both conditions in the new problem? How often did you count it?"
+    }
+  },
+  {
+    "grade": 12,
+    "lesson": "antiderivatives",
+    "step": 3,
+    "reasonPos": 0,
+    "answerPos": 1,
+    "answers": [
+      "5",
+      "2",
+      "7"
+    ],
+    "vi": {
+      "title": "Họ nguyên hàm",
+      "question": "Tìm tất cả nguyên hàm của f(x) = 2x trên ℝ.",
+      "steps": [
+        "Đạo hàm của x² là 2x.",
+        "Vậy x² là một nguyên hàm của f.",
+        "Do đó chỉ có duy nhất nguyên hàm x²."
+      ],
+      "check": "Sai ở kết luận duy nhất trong dòng 3.",
+      "reasons": [
+        "Cộng một hằng số bất kỳ không làm đổi đạo hàm.",
+        "Nhân với một hằng số bất kỳ không làm đổi đạo hàm."
+      ],
+      "fix": "Mọi nguyên hàm có dạng x² + C với C là số thực. Chẳng hạn x² + 1 cũng có đạo hàm 2x.",
+      "next": "Cho F′(x) = 4x trên ℝ và F(0) = 3. Tính F(1).",
+      "solution": "F(x) = 2x² + C. Thay x = 0 được C = 3. Vậy F(1) = 2 + 3 = 5.",
+      "home": "Nếu bỏ điều kiện F(0) = 3, con có thể tìm hai đáp số khác nhau không?"
+    },
+    "en": {
+      "title": "Families of antiderivatives",
+      "question": "Find all antiderivatives of f(x) = 2x on ℝ.",
+      "steps": [
+        "The derivative of x² is 2x.",
+        "So x² is an antiderivative of f.",
+        "Therefore x² is the only antiderivative."
+      ],
+      "check": "The uniqueness claim on line 3 is the mistake.",
+      "reasons": [
+        "Adding any constant leaves the derivative unchanged.",
+        "Multiplying by any constant leaves the derivative unchanged."
+      ],
+      "fix": "All antiderivatives have the form x² + C for real C. For example, x² + 1 also has derivative 2x.",
+      "next": "Given F′(x) = 4x on ℝ and F(0) = 3, find F(1).",
+      "solution": "F(x) = 2x² + C. Setting x = 0 gives C = 3. Thus F(1) = 2 + 3 = 5.",
+      "home": "Without the condition F(0) = 3, can you find two different answers?"
+    }
+  }
+]

@@ -38,6 +38,25 @@ const { journeyDiagnostic } = require('./journey-diagnostic.js');
 const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, schoolGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
 const skillPractice = require('./skill-practice.js');
 const coreSkills = require('./core-skills.js');
+const spot = require('./spot-error.js');
+
+function spotLink(lang, d, vi, en) {
+  return '<a href="' + relDir(d, spot.dir(lang)) + '">' + (lang === 'vi' ? vi : en) + ' →</a>';
+}
+function notebookHref(lang, d) {
+  return relDir(d, journeyDir(lang)) + '#mistakes';
+}
+function spotPage(lang) {
+  const d = spot.dir(lang), altDir = spot.dir(other(lang));
+  const page = spot.render(lang, item => {
+    const found = lessons.filter(l => l.id === item.lesson);
+    if (found.length !== 1 || found[0].chapter.grade.n !== item.grade) throw Error('Check lesson for grade ' + item.grade);
+    return relDir(d, lessonDir(lang, found[0]));
+  }, notebookHref(lang,d));
+  put(lang,d,altDir,shell({...page, title: page.title + ' | ' + site.name, lang, dir:d, altDir, noCalc:true, lightPrint:true,
+    styles:['assets/spot-error.css'], scripts:['assets/spot-error.js']
+  }), isoDay(gitDate('data/spot-error.json')));
+}
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
 const checks = require('./quick-checks.js');
@@ -942,6 +961,8 @@ function homePage(lang) {
 
   const aiRole = '<section class="features ai-role" aria-labelledby="ai-h"><h2 id="ai-h">' + esc(T.aiH) + '</h2><p class="lead">' + esc(T.aiLead) + '</p><ul class="feat-grid">' +
     T.aiCards.map((c) => '<li class="feat"><span class="feat-ico" aria-hidden="true">' + c[0] + '</span><h3>' + esc(c[1]) + '</h3><p>' + esc(c[2]) + '</p></li>').join('') + '</ul>' +
+    '<p class="loop-teach">' + spotLink(lang, d, 'Tìm bước sai · Lớp 1–12', 'Spot the error · Grades 1–12') +
+    ' · <a href="' + notebookHref(lang,d) + '">' + (lang === 'vi' ? 'Ôn lại từ Sổ lỗi sai' : 'Review my mistakes') + '</a></p>' +
     '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
   // What the site offers, counted at build time (14/12/2026, owner asked the home page to show Lemonmath's strengths).
   // Each item links to where it is; an item with nothing to count is left out.
@@ -966,6 +987,7 @@ function homePage(lang) {
   const M = T.me;
   const meGrades = grades.map((g) => '<a class="hm-g' + (isFull(g) ? '' : ' soon') + '" data-g="g' + g.n + '" data-name="' + esc(gName(lang, g)) + '" href="' + relDir(d, gradeDir(lang, g)) + '">' + g.n + '<span class="sr"> ' + esc(gName(lang, g)) + '</span></a>').join('');
   const meTeach = [[teachersDir(lang), teachParts(lang)[0].name, ''], [teachersDir(lang), T.teachParts.test[0], '#tq-app'], API_URL ? [classroomDir(lang), T.teachParts.classes[0], ''] : null,
+    [spot.dir(lang), lang === 'vi' ? 'Tìm bước sai' : 'Spot the error', ''],
     [questionBankDir(lang), questionBankText[lang].title, ''], [teachersDir(lang), T.review.packIndexH, lang === 'vi' ? '#goi-in' : '#print-packs']].filter(Boolean);
   const meCard = '<div id="home-me" class="home-me" hidden data-journey="' + relDir(d, journeyDir(lang)) + '" data-today="' + esc(M.today) + '" data-go="' + esc(M.go) + '" data-go-start="' + esc(M.goStart) + '" data-soon="' + esc(M.soon) + '">' +
     '<div data-step="role"><p class="hm-q">' + esc(M.hi) + '</p><div class="hm-roles">' + M.roles.map(([k, ic, name]) => '<button type="button" class="hm-role" data-role="' + k + '"><span aria-hidden="true">' + ic + '</span> ' + esc(name) + '</button>').join('') + '</div></div>' +
@@ -974,6 +996,7 @@ function homePage(lang) {
     '<div data-step="student" hidden><p class="hm-hi"><button type="button" class="hm-who" data-who-open hidden aria-label="' + esc(M.who) + '"><span class="hm-av" aria-hidden="true"></span> <b class="hm-name"></b> <span class="hm-sw" aria-hidden="true">⇄</span></button> <span class="hm-gname"></span></p>' +
     '<p class="hm-last" hidden><small>' + esc(M.last) + '</small> <span class="hm-last-t"></span></p>' +
     '<p class="hm-acts"><a class="btn hm-go" href="#grades">' + esc(M.go) + '</a> <a class="btn btn-outline hm-today" href="#grades">📅 ' + esc(M.today) + '</a></p>' +
+    '<p class="hm-small"><a href="' + notebookHref(lang,d) + '">' + (lang === 'vi' ? 'Ôn lại từ Sổ lỗi sai' : 'Review my mistakes') + ' →</a></p>' +
     '<p class="hm-small"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
     '<div data-step="parent" hidden><p class="hm-hi"><span class="hm-gname"></span></p><p class="hm-acts"><a class="btn hm-pgo" href="#grades">' + esc(M.parentGo) + '</a> <a class="btn btn-outline" href="' + relDir(d, parentsDir(lang)) + '">' + esc(M.parentCorner) + '</a></p>' +
     '<p class="hm-small"><a href="' + relDir(d, journeyDir(lang)) + '">' + esc(M.parentJourney) + ' →</a></p>' +
@@ -1470,7 +1493,10 @@ function aboutPage(lang, page, dirFn) {
   const dashboard = family ? '<section id="pa-app" class="pa-panel" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-journey="' + relDir(d, journeyDir(lang)) + '" aria-label="' + (lang === 'vi' ? 'Bảng theo dõi của gia đình' : 'Family learning dashboard') + '"><noscript><p>' + esc(T.noJs) + '</p></noscript></section>' : '';
   // N4: the solution of last week's puzzle stays folded until the date in "opens:" (assets/learn.js shows a note before then)
   const gate = (html) => dirFn === puzzleDir && page.meta.opens ? html.replace(/<details class="box box-solution">/g, '<details class="box box-solution pz-sol" data-from="' + esc(page.meta.opens) + '">') : html;
-  const body = '<article class="lesson about' + (dirFn === puzzleDir ? ' puzzle' : '') + '"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + (dirFn === parentsDir ? familyStart(lang, d, dashboard) : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + gate(resolveLinks(page.rendered.html, d, lang, 'about')).replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
+  const body = '<article class="lesson about' + (dirFn === puzzleDir ? ' puzzle' : '') + '"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + (dirFn === parentsDir ? familyStart(lang, d, dashboard) : '') +
+    (dirFn === parentsDir || dirFn === aiDir ? '<p class="core-invite">' +
+      (dirFn === parentsDir ? spotLink(lang,d,'Cùng con tìm bước sai trong lời giải','Spot the error with your child') :
+        spotLink(lang,d,'Thử kiểm tra một lời giải · Tìm bước sai','Check a worked solution · Spot the error')) + '</p>' : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + gate(resolveLinks(page.rendered.html, d, lang, 'about')).replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family || (dirFn === puzzleDir && page.rendered.math > 0),
     styles: dirFn === parentsDir ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : dirFn === puzzleDir ? ['assets/learn.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
@@ -1893,6 +1919,7 @@ function teachersPage(lang, page, questionBank) {
     (page.meta.subtitle ? '<p class="teach-sub">' + esc(page.meta.subtitle) + '</p>\n' : '') +   // the line under the title (owner's wording, 01/12/2026: "Trợ lý Giảng dạy Toán")
     '<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     teacherTasks(lang, d, packs) +
+    '<p class="core-invite">' + spotLink(lang,d,'Tìm bước sai · Gửi liên kết hoặc in phiếu đầu giờ','Spot the error · Share or print a lesson starter') + '</p>' +
     coreSkills.link(lang, null, relDir(d, coreSkills.dir(lang))) +
     '<section id="tq-app" class="tool" data-bank="bank/" data-total="' + total.n + '" data-nh="' + total.nh + '"' + (API_URL ? ' data-api="' + esc(API_URL) + '"' : '') +
     (LIVE_DB ? ' data-live="' + esc(LIVE_DB) + '" data-join="' + esc(abs(joinDir(lang))) + '"' : '') + ' hidden></section>\n' +
@@ -2122,6 +2149,7 @@ function searchIndex(lang) {
   if (lang === 'vi') rows.push({ t: 'Luyện Toán theo kỹ năng', s: 'Theo bước, thao tác và tự luận', u: skillPractice.directory.slice(3) });
   rows.push({ t: T.examsNav, s: T.examsHome, u: examsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   rows.push({ t: diagnosticTitle(lang), s: 'SAT Math · V-ACT · AP Calculus', u: diagnosticDir(lang).slice(lang === 'vi' ? 3 : 0) });
+  rows.push({ t: lang === 'vi' ? 'Tìm bước sai' : 'Spot the error', s: T.aiNav, u: spot.dir(lang).slice(lang === 'vi' ? 3 : 0) });
   rows.push({ t: T.teachTitle, s: T.teachers, u: teachersDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   if (API_URL) rows.push({ t: T.crTitle, s: T.teachers, u: classroomDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   if (API_URL) rows.push({ t: T.studentResults, s: T.navPractice, u: studentResultsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
@@ -2546,6 +2574,7 @@ async function main() {
   LANGS.forEach((lang) => {
     console.log(`Writing ${lang} pages and practice data…`);
     const localizedBank = lang === 'en' ? englishQuestionBank : questionBank;
+    spotPage(lang);
     coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);

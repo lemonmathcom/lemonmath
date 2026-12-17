@@ -624,6 +624,7 @@
       $('#jr-save').scrollIntoView();
       return;
     }
+    if (location.hash === '#mistakes' && $('#mistakes')) $('#mistakes').scrollIntoView({ block: 'start' });
     if (location.hash === '#jr-week' && $('#jr-week')) $('#jr-week').scrollIntoView();
     if (location.hash === '#jr-save' && $('#jr-save')) $('#jr-save').scrollIntoView({ block: 'start' });
     // a linked device: fetch what was done elsewhere, then draw again

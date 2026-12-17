@@ -34,6 +34,8 @@
     var book = add(app, 'details');
     book.className = 'jr-sec mistake-book';
     book.id = 'mistakes';
+    book.open = root.location.hash === '#mistakes';
+    book.style.scrollMarginTop = '6rem';
     add(book, 'summary', T[0]);
     add(book, 'small', T[1]);
     var body = add(book, 'div');
