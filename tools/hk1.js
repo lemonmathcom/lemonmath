@@ -50,7 +50,7 @@ module.exports = async function buildReview(out, analytics) {
         return `<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>${hub?'':solution?'Lời giải · ':'3 câu ôn học kì I · '}${heading} | Lemonmath</title>
 <style>${style}</style>${analytics}<body><header><a href="/vi/">Lemonmath</a> ÔN HỌC KÌ I</header>
-<main><h1>${heading}</h1>${body}</main>
+<main>${require('./hn18/render').available ? '<a class="screen" href="/vi/on-hk1/ha-noi-2026/">Đề và đáp án Toán Hà Nội ngày 18/12/2026</a>' : ''}<h1>${heading}</h1>${body}</main>
 ${hub?'':`<footer><img src="${qr}" alt="Mã QR mở bài lớp ${grade}"><div>Quét để tự làm và chấm bài<small>lemonmath.com/${root}qr/${grade}/</small></div></footer>
 <div class="screen"><a href="/vi/lop-${grade}/${lesson}/">Ôn thêm · ${title}</a><p><a href="/vi/tim-buoc-sai/#g${grade}">Bài tiếp theo · Tìm bước sai</a></p></div>`}</body></html>`;
       }

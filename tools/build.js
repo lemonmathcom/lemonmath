@@ -975,6 +975,7 @@ function homePage(lang) {
     return t ? shortcut(toolDir(lang, t), label || (t.nameShort || t.name)[lang], symbol) : '';
   };
   const quickLinks = '<nav class="home-quick" id="quick-links" tabindex="-1" aria-label="' + esc(T.quickLinks) + '">' +
+    (lang === 'vi' && require('./hn18/render').available ? shortcut('vi/on-hk1/ha-noi-2026/', 'Đáp án Toán Hà Nội 18/12', 'search') : '') +
     shortcut(examTarget(lang, pastPaperTrack), pastPaperTrack[lang], 'search') +
     toolShortcut('math-practice', 'target', T.practiceTopic) + toolShortcut('worksheet-generator', 'ruler') +
     shortcut(libraryDir(lang), T.readyLibrary, 'shapes') + '</nav>';
@@ -2824,6 +2825,7 @@ async function main() {
   writePwa();
   writeSitemap();
   await require('./hk1')(OUT, ANALYTICS);
+  require('./hn18/render')(OUT, ANALYTICS);
   const size = sizeFuse();
   report();
   console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file)');
