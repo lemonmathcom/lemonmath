@@ -24,6 +24,14 @@ migrations_dir = "migrations"
 binding = "WORKSHEET_ASSETS"
 bucket_name = "lemonmath-assets"
 
+# Photos of students' written work (private: no public address; the API hands them only to the student and the teacher).
+# Created by .github/workflows/api.yml; if it cannot be created, the workflow removes this block and photos stay off.
+# BEGIN essay-photos
+[[r2_buckets]]
+binding = "ESSAY_PHOTOS"
+bucket_name = "lemonmath-bai-lam"
+# END essay-photos
+
 # 19:17 UTC = 02:17 in Vietnam: archive report data and remove expired work, reports and sessions.
 # 19:47 UTC = 02:47 in Vietnam: accounts unused for two years (e-mail, then removal) and live rooms nobody closed.
 [triggers]
