@@ -45,7 +45,7 @@ function whyMathsPage(lang) {
   const page = whyMaths.render(lang, relDir(d, articleDir(lang, article)), id => relDir(d, lessonDir(lang, byId[id])));
   put(lang, d, altDir, shell({ ...page, title: seoTitle(page.title), lang, dir: d, altDir, noCalc: true,
     styles: ['assets/why-maths.css'], scripts: ['assets/why-maths.js']
-  }), isoDay(gitDate('tools/why-maths.js')));
+  }), maxDay(['tools/why-maths.js', 'data/why-grades.json'].map(f => isoDay(gitDate(f)))));
 }
 
 const spot = require('./spot-error.js');
@@ -1041,7 +1041,7 @@ function homePage(lang) {
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
-    (lang === 'vi' ? 'Thử 3 tình huống từ tiểu học đến THPT.' : 'Try three challenges from primary to upper secondary.') + '</p>' +
+    (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
     '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
     // "Học cùng nhau" and "Bốn bước tự học" left the home page (14/12/2026, owner: "có"): the arena and groups stay in the Practice menu,
     // parents and teachers have their own links at the top of the page.
@@ -1148,7 +1148,10 @@ function gradePage(lang, g) {
   if (g === pastPaperTrack && pastPaperCount) return pastPapersPage(lang, g);
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
-  const actions = full ? gradeTools(lang, d, g) : '';
+  const everyday = !g.exam && g.n >= 1 && g.n <= 12
+    ? '<p class="core-invite"><a href="' + relDir(d, whyMaths.dir(lang)) + '#' + whyMaths.storyId(lang, g.n) + '">' +
+      (lang === 'vi' ? 'Vì sao cần học Toán? Thử tình huống lớp ' : 'Why learn maths? Try the real-life problem for grade ') + g.n + ' →</a></p>' : '';
+  const actions = full ? gradeTools(lang, d, g) + everyday : '';
   // Try a worked example on the English Grade 10 index only.
   const vectors = full && !g.exam && lang === 'en' && g.n === 10 &&
     g.chapters.find(c => c.id === 'vectors')?.lessons.find(l => l.id === 'vector-sum-difference');
@@ -1647,7 +1650,7 @@ function parentArticlePage(lang, a) {
   const body = '<article class="lesson about par-article"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, pd) + '">' + esc(T.parents) + '</a></nav>\n' +
     '<h1>' + esc(meta.title) + '</h1>\n<p class="par-meta">' + esc(P.by) + (dateText ? ' · ' + esc(dateText) : '') + ' · ' + esc(P.mins(Math.max(3, Math.round(a.words / 220)))) + '</p>\n' + pageActions(lang, d) +
     (a.id === 'why-learn-maths' ? '<p><a class="btn" href="' + relDir(d, whyMaths.dir(lang)) + '">' +
-      (lang === 'vi' ? 'Cùng con thử 3 tình huống →' : 'Try three challenges with your child →') + '</a></p>' : '') +
+      (lang === 'vi' ? 'Cùng con chọn tình huống theo lớp →' : 'Choose a problem for your child’s grade →') + '</a></p>' : '') +
     '<div class="prose">\n' + resolveLinks(a.rendered.html, d, lang, a.rel) + '\n</div>\n' +
     '<section class="par-more"><h2>' + esc(P.moreH) + '</h2>' + guideCard(lang, d) + articleList(lang, d, a) + '<p><a href="' + relDir(d, pd) + '#bai-viet">← ' + esc(P.back) + '</a></p></section></article>';
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
@@ -2232,7 +2235,7 @@ function searchIndex(lang) {
   const T = UI[lang];
   const rows = [];
   if (lang === 'vi') rows.push({ t: 'Luyện Toán theo kỹ năng', s: 'Theo bước, thao tác và tự luận', u: skillPractice.directory.slice(3) });
-  rows.push({ t: whyMaths.title[lang], s: lang === 'vi' ? 'Ba thử thách thực tế' : 'Three real-life challenges', u: whyMaths.dir(lang).slice(lang === 'vi' ? 3 : 0) });
+  rows.push({ t: whyMaths.title[lang], s: lang === 'vi' ? 'Toán trong đời sống · Lớp 1–12' : 'Everyday maths · Grades 1–12', u: whyMaths.dir(lang).slice(lang === 'vi' ? 3 : 0) });
   rows.push({ t: T.examsNav, s: T.examsHome, u: examsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   rows.push({ t: diagnosticTitle(lang), s: 'SAT Math · V-ACT · AP Calculus', u: diagnosticDir(lang).slice(lang === 'vi' ? 3 : 0) });
   rows.push({ t: lang === 'vi' ? 'Tìm bước sai' : 'Spot the error', s: T.aiNav, u: spot.dir(lang).slice(lang === 'vi' ? 3 : 0) });

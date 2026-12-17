@@ -205,11 +205,73 @@ function options(id, question, answer) {
   <p class="wm-response" role="status"></p>`;
 }
 
+const stories = require('../data/why-grades.json');
+const storyId = (lang, grade) => (lang === 'vi' ? 'lop-' : 'grade-') + grade;
+
+function illustration(grade, vi) {
+  if (grade === 1) {
+    const face = '<circle cx="16" cy="16" r="14" fill="#ffdd65"/><path d="M11 12v2m10-2v2m-11 5q6 8 12 0" fill="none" stroke="#392b25" stroke-width="2" stroke-linecap="round"/>';
+    const cups = Array.from({ length: 8 }, (_, i) => `<g transform="translate(${i * 36 + 2} 2)">${face}
+      <path d="M5 40h22l-3 21H8Z" ${i < 5 ? 'fill="#179482" stroke="#116c60"' : 'fill="none" stroke="currentColor" stroke-dasharray="3 3"'} stroke-width="1.6"/></g>`).join('');
+    return `<figure><svg viewBox="0 0 288 67" aria-hidden="true">${cups}</svg>
+      <figcaption>${vi ? 'Nhìn dưới từng khuôn mặt. Đếm chỗ còn thiếu cốc nhé.' : 'Look below each face. Count the empty spaces for cups.'}</figcaption></figure>`;
+  }
+  if (grade === 2) {
+    return `<figure class="wg-shop" aria-hidden="true"><div>${vi ? 'Vở ô li' : 'Notebook'}<b>${vi ? '8 nghìn' : '8 thousand'}</b></div><div>${vi ? 'Vở vẽ' : 'Sketchbook'}<b>${vi ? '7 nghìn' : '7 thousand'}</b></div></figure>`;
+  }
+  if (![3, 8, 12].includes(grade)) return '';
+  const garden = grade === 12;
+  const w = garden ? '20 − 2x' : grade === 3 ? '12 cm' : '8 m';
+  const h = garden ? 'x' : grade === 3 ? '8 cm' : '6 m';
+  return `<figure><svg viewBox="0 0 300 178" aria-hidden="true" font-size="17" text-anchor="middle" fill="currentColor">
+    <rect x="61" y="29" width="178" height="118" rx="2" fill="var(--surface)" stroke="var(--link)" stroke-width="3"/>
+    ${garden ? `<path d="M38 29H262" stroke="currentColor" stroke-width="7"/><text x="150" y="17">${vi ? 'Tường' : 'Wall'}</text>` : `<text x="150" y="20">${w}</text>`}
+    <text x="150" y="170">${w}</text><text x="30" y="94">${h}</text><text x="270" y="94">${h}</text>
+    ${grade === 8 ? '<path d="M61 29L239 147M61 132h15v15" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 3"/><text x="162" y="78">d</text>' : ''}
+    ${grade === 3 ? '<circle cx="61" cy="29" r="6" fill="currentColor"/><path d="M140 22l16 7-16 7M232 81l7 16 7-16M160 140l-16 7 16 7M54 96l7-16 7 16" fill="currentColor"/>' : ''}
+  </svg><figcaption>${grade === 3 ? (vi ? 'Bắt đầu ở chấm tròn. Đi theo mũi tên quanh mép thiệp.' : 'Start at the dot. Follow the arrows around the card.') :
+    garden ? (vi ? 'Em rào hai cạnh bên và cạnh đối diện tường.' : 'Only the two sides and the bottom edge need fencing.') :
+    (vi ? 'Dây nối hai góc đối diện. Hình minh họa không theo tỉ lệ.' : 'The rope joins opposite corners. Diagram not to scale.')}</figcaption></figure>`;
+}
+
+function gradeStories(lang, lessonUrl) {
+  const vi = lang === 'vi';
+  const label = grade => (vi ? 'Lớp ' : 'Grade ') + grade;
+  const picker = stories.map(({ grade }) => `<a href="#${storyId(lang, grade)}">${label(grade)}</a>`).join('');
+  const pages = stories.map(({grade, lesson, answer, [lang]: c}) => {
+    const id = storyId(lang, grade);
+    return `<section id="${id}" class="wg-story${grade <= 3 ? ' wg-young' : ''}" tabindex="-1" aria-labelledby="${id}-heading">
+      <a class="wg-back" href="#grades">${vi ? '↑ Chọn lớp khác' : '↑ Change grade'}</a>
+      <h3 id="${id}-heading">${label(grade)} · ${esc(c.title)}</h3>
+      <p class="wg-prompt" id="${id}-question">${esc(c.question)}</p>
+      ${illustration(grade, vi)}
+      <div class="wg-choices" role="group" aria-labelledby="${id}-question" data-answer="${answer}">
+        ${c.choices.map((choice,i) => `<button type="button" aria-pressed="false" data-feedback="${esc(c.feedback[i])}">${esc(choice)}</button>`).join('')}
+      </div>
+      <p role="status" class="wm-response"></p>
+      <details class="wg-hint"><summary>${vi ? 'Gợi ý cho em' : 'Give me a hint'}</summary><p>${esc(c.hint)}</p></details>
+      <details class="wg-working"><summary>${vi ? 'Cùng làm từng bước' : 'Work through it together'}</summary>
+        <ol>${c.steps.map(step=>`<li>${esc(step)}</li>`).join('')}</ol>
+        <div class="wm-why"><strong>${vi ? 'Toán giúp em điều gì?' : 'How does maths help?'}</strong><p>${esc(c.why)}</p></div>
+      </details>
+      <div class="wm-check">
+        <h4>${vi ? 'Em thử một bài nữa nhé' : 'Try one more'}</h4>
+        <p>${esc(c.practice)}</p>
+        <details><summary>${vi ? 'Xem cách làm và đáp số' : 'Check your reasoning'}</summary><p>${esc(c.solution)}</p></details>
+      </div>
+      <a class="wg-lesson" href="${lessonUrl(lesson)}">${vi ? 'Học tiếp bài liên quan' : 'Explore the related lesson'} →</a>
+    </section>`;
+  }).join('');
+  return `<h2 id="grades" tabindex="-1">${vi ? 'Em học lớp mấy?' : 'Which grade are you in?'}</h2>
+    <nav class="wg-grades" aria-labelledby="grades">${picker}</nav>
+    ${pages}`;
+}
+
 function render(lang, parent, lessonUrl) {
   const vi = lang === 'vi';
   const description = vi
-    ? 'Thử xếp chỗ trên thuyền, tính giá ba lô và đoán xác suất trùng sinh nhật. Ba thử thách giúp em tự kiểm tra một đáp số có đáng tin hay không.'
-    : 'Plan a boat trip, check a discount and predict a shared birthday. Try three challenges to see how maths helps you decide whether an answer makes sense.';
+    ? 'Từ chia cốc cho bạn đến rào vườn rau, 12 tình huống thực tế từ lớp 1 đến lớp 12 có gợi ý, lời giải từng bước và bài cho em tự thử.'
+    : 'From sharing cups to fencing a garden, try 12 real-life maths problems for grades 1–12 with hints, worked solutions and practice.';
   const cards = challenges.map(({ id, lesson, answer, min, max, value, [lang]: c }, index) => `
     <section class="wm-card" id="${id}" aria-labelledby="${id}-title">
       <p class="wm-step">0${index + 1} · ${c.level}</p>
@@ -252,7 +314,10 @@ function render(lang, parent, lessonUrl) {
     </section>`).join('');
   const body = `<article class="wm" data-pagefind-body>
     <h1>${title[lang]}</h1>
-    <p class="wm-lead">${vi ? 'Máy tính bảo cần 3,5 chiếc thuyền. Em sẽ thuê mấy chiếc? Học Toán giúp em biết phải hỏi gì, kiểm tra câu trả lời và tự quyết định.' : 'Your calculator says you need 3.5 boats. How many would you hire? Maths helps you ask the right question, check the answer and decide what to do.'}</p>
+    <p class="wm-lead">${vi ? 'Em muốn chia đủ cốc cho các bạn? Hay muốn biết mình được trả lại bao nhiêu tiền? Chọn lớp của em rồi cùng thử nhé.' : 'Can you find enough cups for your friends or check the change you get at a shop? Choose your grade to try a problem.'}</p>
+    ${gradeStories(lang, lessonUrl)}
+    <h2>${vi ? 'Ba thử thách có thanh trượt' : 'Three more challenges with sliders'}</h2>
+    <p>${vi ? 'Chọn một thử thách. Kéo thanh trượt trong lời giải để xem điều gì thay đổi.' : 'Choose a challenge and move the slider in the solution to see what changes.'}</p>
     <nav aria-label="${vi ? 'Chọn cấp học' : 'Choose a level'}">${challenges.map(c => `<a href="#${c.id}">${c[lang].level}</a>`).join('')}</nav>
     <p class="wm-tip">${vi ? 'Em thử chọn một đáp án. Nếu bí, mở gợi ý đầu tiên. Sau khi chọn, em có thể thử lại, xem từng bước và làm một câu mới.' : 'Make a guess or open the first hint. After you choose, try again, check each step and tackle a new question.'}</p>
     ${cards}
@@ -264,4 +329,4 @@ function render(lang, parent, lessonUrl) {
   return { title: title[lang], description, body };
 }
 
-module.exports = { dir, title, render };
+module.exports = { dir, title, render, storyId };

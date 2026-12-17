@@ -1,0 +1,644 @@
+[
+  {
+    "grade": 1,
+    "lesson": "subtraction-within-10",
+    "answer": 1,
+    "vi": {
+      "title": "Ai còn thiếu cốc?",
+      "question": "Có 8 bạn đến chơi. Mỗi bạn cần 1 cái cốc. Trên bàn có 5 cái cốc. Em cần lấy thêm mấy cái cốc?",
+      "choices": [
+        "2 cốc",
+        "3 cốc",
+        "5 cốc"
+      ],
+      "hint": "Chỉ vào từng bạn trong hình. Nhìn xuống ngay dưới mỗi bạn. Bạn nào chưa có cốc?",
+      "feedback": [
+        "Thêm 2 cốc thì có 7 cốc. Còn bạn nào chưa có cốc?",
+        "Đủ rồi! Mỗi bạn có một cốc.",
+        "Trên bàn đã có 5 cốc. Em đếm các chỗ còn trống nhé."
+      ],
+      "steps": [
+        "Em giơ 8 ngón tay. Mỗi ngón là một bạn.",
+        "Em gập 5 ngón tay xuống. Đó là 5 bạn đã có cốc.",
+        "Đếm các ngón còn giơ lên. Một, hai, ba! Vẫn còn 3 bạn chưa có cốc.",
+        "Em viết 8 − 5 = 3. Vậy em lấy thêm 3 cái cốc.",
+        "Em đếm lại nhé. 5 + 3 = 8. Vừa đủ cho 8 bạn!"
+      ],
+      "why": "Lúc dọn bàn, em ghép từng đôi. Một bạn, một cốc. Em biết cần lấy thêm mấy cốc. Ai cũng có nước uống.",
+      "practice": "Thêm một bạn nữa đến chơi. Bây giờ có 9 bạn. Trên bàn vẫn chỉ có 5 cốc. Em cần lấy thêm mấy cốc?",
+      "solution": "Em tính 9 − 5 = 4. Em lấy thêm 4 cốc. Đếm lại, 5 + 4 = 9. Đủ cả 9 bạn rồi!"
+    },
+    "en": {
+      "title": "Who still needs a cup?",
+      "question": "8 friends come to play. Each friend needs 1 cup. There are 5 cups on the table. How many more cups do you need?",
+      "choices": [
+        "2 cups",
+        "3 cups",
+        "5 cups"
+      ],
+      "hint": "Point to each face. Look just below it. Who has no cup?",
+      "feedback": [
+        "2 more make 7 cups. Does everyone have one?",
+        "Everyone has a cup now!",
+        "5 cups are already on the table. Count the empty spaces."
+      ],
+      "steps": [
+        "Hold up 8 fingers. Each finger stands for a friend.",
+        "Fold down 5 fingers. Those friends have cups.",
+        "Count the fingers still up. One, two, three! 3 friends still need cups.",
+        "Write 8 − 5 = 3. Bring 3 more cups.",
+        "Count again. 5 cups plus 3 more make 8. Just enough for 8 friends!"
+      ],
+      "why": "When you set the table, match one cup to each friend. That tells you how many more to bring so everyone can have a drink.",
+      "practice": "One more friend arrives. Now there are 9 friends. There are still only 5 cups. How many more cups do you need?",
+      "solution": "9 − 5 = 4. Bring 4 more cups. Check that 5 + 4 = 9. All 9 friends have a cup!"
+    }
+  },
+  {
+    "grade": 2,
+    "lesson": "vietnamese-money",
+    "answer": 0,
+    "vi": {
+      "title": "Cô bán hàng trả lại bao nhiêu?",
+      "question": "Lan mua hai quyển vở. Vở ô li giá 8 nghìn đồng. Vở vẽ giá 7 nghìn đồng. Lan đưa cô 20 nghìn đồng. Cô trả lại Lan bao nhiêu tiền?",
+      "choices": [
+        "5 nghìn đồng",
+        "12 nghìn đồng",
+        "15 nghìn đồng"
+      ],
+      "hint": "Em lấy 20 que tính. Mỗi que là một nghìn đồng. Để riêng 8 que, rồi 7 que nữa. Còn lại mấy que?",
+      "feedback": [
+        "Đúng rồi! Lan nhận lại 5 nghìn đồng.",
+        "Em mới trả tiền vở ô li. Em còn phải trả tiền vở nào?",
+        "Đó là tiền mua cả hai quyển. Cô giữ phần đó. Cô trả lại phần nào?"
+      ],
+      "steps": [
+        "Mình cùng tính theo nghìn đồng nhé. Lan mua cả hai quyển. Em cộng giá hai quyển lại.",
+        "8 + 7 = 15. Cô giữ 15 nghìn đồng.",
+        "Lan đã đưa 20 nghìn đồng. Em bớt phần cô giữ đi nhé. 20 − 15 = 5. Lan nhận lại 5 nghìn đồng.",
+        "Em cộng lại để kiểm tra. 15 + 5 = 20. Vừa đúng số tiền Lan đưa."
+      ],
+      "why": "Nếu cô đưa lại 4 nghìn đồng thì sao? 15 + 4 chỉ bằng 19. Em biết còn thiếu 1 nghìn đồng. Em có thể nhờ cô đếm lại.",
+      "practice": "Vở xanh giá 6 nghìn đồng. Vở đỏ giá 8 nghìn đồng. Em mua cả hai quyển. Em đưa cô 20 nghìn đồng. Em nhận lại bao nhiêu tiền?",
+      "solution": "Hai quyển giá 6 + 8 = 14 nghìn đồng. Em nhận lại 20 − 14 = 6 nghìn đồng. Thử lại, 14 + 6 = 20."
+    },
+    "en": {
+      "title": "How much change does Lan get?",
+      "question": "Lan buys two books. A notebook costs 8 thousand đồng. A sketchbook costs 7 thousand đồng. Lan hands over 20 thousand đồng. How much does she get back?",
+      "choices": [
+        "5 thousand đồng",
+        "12 thousand đồng",
+        "15 thousand đồng"
+      ],
+      "hint": "Take 20 sticks. Each stands for a thousand đồng. Set aside 8 sticks, then 7 more. Count what is left.",
+      "feedback": [
+        "Yes! Lan gets 5 thousand đồng back.",
+        "You paid for the notebook. What else did Lan buy?",
+        "That is the cost of both books. The shop keeps it. What is left?"
+      ],
+      "steps": [
+        "Count in thousands of đồng. Lan buys both books. Add the two prices.",
+        "8 + 7 = 15. The shop keeps 15 thousand đồng.",
+        "Lan handed over 20 thousand đồng. Take away what the shop keeps. 20 − 15 = 5. Lan gets 5 thousand đồng back.",
+        "Add the two parts. 15 + 5 = 20. That is exactly what Lan handed over."
+      ],
+      "why": "What if you get only 4 thousand đồng back? 15 + 4 makes just 19. You are short by a thousand đồng. You can ask the shopkeeper to count again.",
+      "practice": "A blue notebook costs 6 thousand đồng. A red one costs 8 thousand đồng. You buy both with 20 thousand đồng. How much change do you get?",
+      "solution": "The books cost 6 + 8 = 14 thousand đồng. You get 20 − 14 = 6 thousand đồng back. Check that 14 + 6 = 20."
+    }
+  },
+  {
+    "grade": 3,
+    "lesson": "perimeter-of-shapes",
+    "answer": 2,
+    "vi": {
+      "title": "Viền thiệp tặng bà",
+      "question": "Em làm tấm thiệp hình chữ nhật. Thiệp dài 12 cm, rộng 8 cm. Em dán dây quanh cả bốn cạnh. Hai đầu dây vừa chạm nhau. Em cần đoạn dây dài bao nhiêu?",
+      "choices": [
+        "20 cm",
+        "24 cm",
+        "40 cm"
+      ],
+      "hint": "Đặt ngón tay ở một góc thiệp. Đi men theo mép thiệp. Dừng khi về đúng góc ban đầu. Em đã đi qua mấy cạnh?",
+      "feedback": [
+        "Em mới đi qua hai cạnh. Em đã về góc ban đầu chưa?",
+        "Hai cạnh dài cộng lại được 24 cm. Còn hai cạnh nào chưa có dây?",
+        "Đúng! Dây vừa đủ một vòng."
+      ],
+      "steps": [
+        "Em bắt đầu ở góc trên bên trái. Đi sang phải hết 12 cm. Đi xuống thêm 8 cm.",
+        "Hai cạnh vừa đi dài 12 + 8 = 20 cm. Bây giờ em ở góc dưới bên phải.",
+        "Đi sang trái rồi đi lên. Hai cạnh này cũng dài 20 cm. Em đã về chỗ bắt đầu.",
+        "Một vòng dài 20 + 20 = 40 cm. Độ dài cả vòng gọi là chu vi. Em cần 40 cm dây.",
+        "Em cộng lại từng cạnh nhé. 12 + 8 + 12 + 8 = 40 cm."
+      ],
+      "why": "Biết chu vi, em cắt vừa đủ dây. Nếu muốn thắt nơ, em nhớ chừa thêm dây cho chiếc nơ.",
+      "practice": "Thiệp mới dài 15 cm, rộng 10 cm. Em vẫn viền đúng một vòng. Em cần bao nhiêu xăng-ti-mét dây?",
+      "solution": "Hai cạnh liền nhau dài 15 + 10 = 25 cm. Hai cạnh còn lại cũng dài 25 cm. Em cần 25 + 25 = 50 cm dây."
+    },
+    "en": {
+      "title": "A card for Grandma",
+      "question": "Your card is a rectangle. It is 12 cm long and 8 cm wide. You glue ribbon along all four edges. The ends just meet. How long must the ribbon be?",
+      "choices": [
+        "20 cm",
+        "24 cm",
+        "40 cm"
+      ],
+      "hint": "Start at one corner. Trace the edges with your finger. Stop when you get back to the start. How many edges did you trace?",
+      "feedback": [
+        "You have covered two edges. Are you back at the start?",
+        "The two long edges total 24 cm. Which edges still need ribbon?",
+        "Yes! The ribbon goes all the way round."
+      ],
+      "steps": [
+        "Start at the top left. Go right for 12 cm. Go down for 8 cm.",
+        "Those two sides total 12 + 8 = 20 cm. You are at the bottom right.",
+        "Go left and then up. These sides also total 20 cm. You are back at the start.",
+        "The distance around the card is 20 + 20 = 40 cm. We call this the perimeter. You need 40 cm of ribbon.",
+        "Check each edge in turn. 12 + 8 + 12 + 8 = 40 cm."
+      ],
+      "why": "The perimeter tells you how much ribbon to cut. If you want a bow, leave extra ribbon for it.",
+      "practice": "Your next card is 15 cm long and 10 cm wide. How much ribbon goes around it once?",
+      "solution": "Two neighbouring sides total 15 + 10 = 25 cm. The other two total another 25 cm. You need 25 + 25 = 50 cm of ribbon."
+    }
+  },
+  {
+    "grade": 4,
+    "lesson": "fraction-of-an-amount",
+    "answer": 0,
+    "vi": {
+      "title": "Xếp sách vào ba ngăn",
+      "question": "Góc đọc có 36 quyển sách. Truyện chiếm 1/3 tổng số sách. Sách khoa học chiếm 1/4 tổng số sách. Truyện ở ngăn đầu. Sách khoa học ở ngăn thứ hai. Mỗi quyển chỉ thuộc một nhóm. Ngăn thứ ba dành cho các sách còn lại. Em cần chừa chỗ cho mấy quyển ở ngăn đó?",
+      "choices": [
+        "15 quyển",
+        "9 quyển",
+        "12 quyển"
+      ],
+      "hint": "Hãy tưởng tượng em chia cả 36 quyển thành 3 chồng bằng nhau. Một chồng có bao nhiêu quyển? Khi tìm số sách khoa học, em lại bắt đầu từ cả 36 quyển nhé.",
+      "feedback": [
+        "Đúng rồi! Cả ba ngăn vừa đủ cho 36 quyển.",
+        "9 là số sách khoa học. Em còn phải trừ cả số truyện khỏi tổng số sách.",
+        "12 là số truyện ở ngăn đầu. Còn ngăn sách khoa học thì sao?"
+      ],
+      "steps": [
+        "Tìm số truyện. Một phần ba nghĩa là lấy một trong ba phần bằng nhau. Chia 36 quyển thành 3 phần, mỗi phần có 36 : 3 = 12 quyển.",
+        "Tìm số sách khoa học. Đề nói một phần tư của cả 36 quyển. Vậy có 36 : 4 = 9 quyển sách khoa học.",
+        "Hai ngăn đầu đã có 12 + 9 = 21 quyển. Lấy tổng số sách trừ đi số đã xếp. Ngăn thứ ba cần chỗ cho 36 − 21 = 15 quyển.",
+        "Cộng sách ở ba ngăn. 12 + 9 + 15 = 36. Không còn quyển nào trên bàn."
+      ],
+      "why": "Khi ghi nhãn cho kệ, em biết ngăn nào cần nhiều chỗ nhất. Nếu sách dày bằng nhau, hãy dành ngăn rộng nhất cho 15 quyển còn lại.",
+      "practice": "Có 48 quyển sách. Truyện chiếm 1/4, sách khoa học chiếm 1/3 tổng số sách. Còn bao nhiêu quyển thuộc nhóm khác?",
+      "solution": "Có 48 : 4 = 12 quyển truyện và 48 : 3 = 16 quyển khoa học. Hai nhóm có 28 quyển. Còn 48 − 28 = 20 quyển."
+    },
+    "en": {
+      "title": "Three shelves for our books",
+      "question": "There are 36 books. Of these, 1/3 are stories and 1/4 are science books. Put stories on the first shelf and science books on the second. Each book belongs to just one group. All other books go on the third shelf. How many books must fit there?",
+      "choices": [
+        "15 books",
+        "9 books",
+        "12 books"
+      ],
+      "hint": "Imagine 3 equal piles of 36 books in total. How many books are in one pile? Start from all 36 again for the science books.",
+      "feedback": [
+        "Yes! The three shelves account for all 36 books.",
+        "9 is the science count. Remember to take the stories out of the total too.",
+        "12 is the story count. What about the science shelf?"
+      ],
+      "steps": [
+        "Find the stories. One third means one of three equal shares. Split 36 books into 3 equal piles. Each has 36 ÷ 3 = 12 books.",
+        "Find the science books. The quarter refers to all 36 books. There are 36 ÷ 4 = 9 science books.",
+        "The first two shelves hold 12 + 9 = 21 books. Take these away from the total. The third shelf needs room for 36 − 21 = 15 books.",
+        "Add the three counts. 12 + 9 + 15 = 36. No books are left on the table."
+      ],
+      "why": "You know which shelf needs the most space. If all books are equally thick, save the widest shelf for the 15 remaining books.",
+      "practice": "There are 48 books. Of these, 1/4 are stories and 1/3 are science books. How many other books are there?",
+      "solution": "There are 48 ÷ 4 = 12 stories and 48 ÷ 3 = 16 science books. That makes 28 books. The other group has 48 − 28 = 20."
+    }
+  },
+  {
+    "grade": 5,
+    "lesson": "volume-of-a-cuboid",
+    "answer": 2,
+    "vi": {
+      "title": "Đổ nước đến vạch nào?",
+      "question": "Bể cá hình hộp chữ nhật đang trống. Đo bên trong, bể dài 60 cm, rộng 30 cm và cao 40 cm. Em đánh dấu một vạch thấp hơn miệng bể 5 cm. Cần bao nhiêu lít nước để mặt nước vừa chạm vạch?",
+      "choices": [
+        "72 lít",
+        "9 lít",
+        "63 lít"
+      ],
+      "hint": "Vẽ một đường ngang làm mặt nước. Khoảng 5 cm nằm phía trên hay phía dưới đường đó? Chỉ tính phần có nước.",
+      "feedback": [
+        "72 lít sẽ đầy tới miệng bể. Em cần để trống một phần.",
+        "9 lít là thể tích phần để trống phía trên. Em cần tìm phần phía dưới.",
+        "Đúng! Mặt nước còn cách miệng bể 5 cm."
+      ],
+      "steps": [
+        "Tìm chiều cao của nước. Từ đáy đến miệng bể là 40 cm. Bớt khoảng trống 5 cm, nước cao 40 − 5 = 35 cm.",
+        "Đổi sang đề-xi-mét để dễ tính ra lít. Vì 10 cm = 1 dm, ta được chiều dài 6 dm, chiều rộng 3 dm và chiều cao nước 3,5 dm.",
+        "Đáy bể có diện tích 6 × 3 = 18 dm². Nhân với chiều cao của nước, ta có 18 × 3,5 = 63 dm³. Mỗi dm³ chứa 1 lít. Em cần 63 lít.",
+        "Kiểm tra theo cách khác. Đầy bể là 18 × 4 = 72 lít. Phần trống ứng với 18 × 0,5 = 9 lít. Bớt đi 9 lít thì còn 63 lít."
+      ],
+      "why": "Em có thể chuẩn bị nước trước khi đổ. Nếu dùng bình 10 lít, em cần 6 bình đầy và thêm 3 lít nữa.",
+      "practice": "Một bể trống khác có kích thước trong lòng là 50 cm × 30 cm, cao 35 cm. Mặt nước vẫn cách miệng bể 5 cm. Em cần bao nhiêu lít?",
+      "solution": "Nước cao 35 − 5 = 30 cm, tức 3 dm. Thể tích nước là 5 × 3 × 3 = 45 dm³. Em cần 45 lít."
+    },
+    "en": {
+      "title": "Where is the water line?",
+      "question": "An empty rectangular fish tank measures 60 cm long, 30 cm wide and 40 cm high inside. Mark a line 5 cm below the rim. How many litres will bring the water up to that line?",
+      "choices": [
+        "72 litres",
+        "9 litres",
+        "63 litres"
+      ],
+      "hint": "Draw a line for the water surface. Is the 5 cm gap above or below it? Count only the part filled with water.",
+      "feedback": [
+        "72 litres would reach the rim. Leave a gap at the top.",
+        "9 litres is the space above the water. Find the volume below it.",
+        "Yes! The water stops 5 cm below the rim."
+      ],
+      "steps": [
+        "Find the water depth. The tank is 40 cm high. Leave a gap of 5 cm. The water is 40 − 5 = 35 cm deep.",
+        "Use decimetres to make the conversion to litres easy. Since 10 cm = 1 dm, the water measures 6 dm by 3 dm by 3.5 dm.",
+        "The base has area 6 × 3 = 18 dm². Multiply by the depth to get 18 × 3.5 = 63 dm³. Each cubic decimetre holds one litre. You need 63 litres.",
+        "Check another way. A full tank holds 18 × 4 = 72 litres. The gap holds 18 × 0.5 = 9 litres. Subtract 9 to get 63 litres."
+      ],
+      "why": "You can prepare the water before you pour. With a 10-litre bucket, that is 6 full buckets and another 3 litres.",
+      "practice": "Another empty tank measures 50 cm by 30 cm inside and is 35 cm high. Leave a 5 cm gap again. How many litres do you need?",
+      "solution": "The depth is 35 − 5 = 30 cm, or 3 dm. The water takes up 5 × 3 × 3 = 45 dm³. You need 45 litres."
+    }
+  },
+  {
+    "grade": 6,
+    "lesson": "highest-common-factor",
+    "answer": 1,
+    "vi": {
+      "title": "Chia quà cho nhiều bạn nhất",
+      "question": "Lớp có 48 quyển vở và 60 bút chì. Em muốn dùng hết để gói quà. Mỗi túi có cùng số vở và cùng số bút như mọi túi khác. Mỗi bạn nhận một túi. Nhiều nhất có bao nhiêu bạn nhận quà?",
+      "choices": [
+        "6 bạn",
+        "12 bạn",
+        "24 bạn"
+      ],
+      "hint": "Nếu gói 6 túi thì mỗi túi được mấy quyển vở, mấy bút chì? Có thể tách mỗi túi ấy thành hai túi giống nhau nữa không?",
+      "feedback": [
+        "6 túi chia vừa, nhưng mỗi túi có 8 vở và 10 bút. Thử chia đôi từng túi.",
+        "Chính xác! Mỗi bạn được 4 vở và 5 bút chì.",
+        "48 vở chia đều cho 24 bạn được. Còn 60 bút chì có chia đều được không?"
+      ],
+      "steps": [
+        "Ta chia đều cả vở và bút. Vì thế, 48 và 60 đều phải chia hết cho số túi. Ta cần tìm ước chung lớn nhất, tức số lớn nhất mà khi lấy 48 hoặc 60 chia cho nó đều không dư.",
+        "Thử ghép một bút với một vở trong mỗi túi. Sau khi ghép hết 48 vở, còn 60 − 48 = 12 bút. Những bút này cũng phải chia đều vào các túi.",
+        "Mỗi túi phải có ít nhất một bút dư sau khi ghép. Vì chỉ còn 12 bút, không thể có hơn 12 túi.",
+        "Thử gói 12 túi. Mỗi túi có 48 : 12 = 4 vở và 60 : 12 = 5 bút. Kiểm tra lại, 12 × 4 = 48 và 12 × 5 = 60. Vậy 12 túi vừa đủ và là nhiều nhất."
+      ],
+      "why": "Khi số bạn đăng ký nhận quà tăng, em biết ngay có thể chia nhỏ các phần nữa hay cần chuẩn bị thêm đồ.",
+      "practice": "Nếu có 36 quyển vở và 54 bút chì, em gói được nhiều nhất mấy túi giống nhau? Mỗi túi có gì?",
+      "solution": "Ghép một bút với một vở, còn 54 − 36 = 18 bút nên có nhiều nhất 18 túi. Chia thử, 36 : 18 = 2 và 54 : 18 = 3. Đúng 18 túi, mỗi túi có 2 vở và 3 bút."
+    },
+    "en": {
+      "title": "How many friends can get a gift?",
+      "question": "Pack all 48 notebooks and 60 pencils into identical bags. Each bag must have the same number of notebooks and the same number of pencils as every other bag. Give one bag to each friend. What is the largest possible number of friends?",
+      "choices": [
+        "6 friends",
+        "12 friends",
+        "24 friends"
+      ],
+      "hint": "If you make 6 bags, what goes into each one? Could you split each bag equally in two?",
+      "feedback": [
+        "6 works, but each bag has 8 notebooks and 10 pencils. Try splitting each bag in half.",
+        "Exactly! Each friend gets 4 notebooks and 5 pencils.",
+        "48 notebooks split evenly among 24 friends. Do 60 pencils split evenly too?"
+      ],
+      "steps": [
+        "Both 48 and 60 must divide evenly by the bag count. We want their highest common factor, the largest number that divides both with no remainder.",
+        "In each bag, pair one pencil with each notebook. After pairing all 48 notebooks, there are 60 − 48 = 12 extra pencils. Those extras must also split evenly across the bags.",
+        "Each bag must get at least one extra pencil. With only 12 extras you cannot make more than 12 bags.",
+        "Try 12 bags. Each gets 48 ÷ 12 = 4 notebooks and 60 ÷ 12 = 5 pencils. Check that 12 × 4 = 48 and 12 × 5 = 60. So 12 works and is the largest possible count."
+      ],
+      "why": "If more friends sign up, you can tell whether to split the gifts further or get more supplies.",
+      "practice": "What is the largest number of identical bags you can make with 36 notebooks and 54 pencils? What goes in each?",
+      "solution": "Pair the pencils and notebooks. The 54 − 36 = 18 extras limit you to 18 bags. Since 36 ÷ 18 = 2 and 54 ÷ 18 = 3, you can make 18 bags with 2 notebooks and 3 pencils each."
+    }
+  },
+  {
+    "grade": 7,
+    "lesson": "direct-proportion",
+    "answer": 2,
+    "vi": {
+      "title": "Pha thêm nước chanh cho hai bạn",
+      "question": "Để pha 4 cốc như nhau, Mai dùng 40 ml nước cốt chanh và 320 ml nước lọc. Hai bạn nữa cùng đến. Mai muốn pha đủ 6 cốc, mỗi cốc vẫn đầy như cũ và có cùng vị chua. Mai cần tổng cộng bao nhiêu nước lọc?",
+      "choices": [
+        "160 ml",
+        "320 ml",
+        "480 ml"
+      ],
+      "hint": "Hãy tìm lượng nước lọc trong một cốc. Tưởng tượng rót đều 320 ml vào 4 cốc. Sau đó nghĩ đến 6 cốc như vậy.",
+      "feedback": [
+        "160 ml là phần thêm cho 2 bạn. Đề hỏi tổng lượng nước lọc cho cả 6 bạn.",
+        "Nếu chia 320 ml cho 6 cốc, mỗi cốc sẽ ít nước hơn trước.",
+        "Đúng! Mỗi cốc vẫn có 80 ml nước lọc."
+      ],
+      "steps": [
+        "Chia công thức cũ cho 4. Mỗi cốc có 320 : 4 = 80 ml nước lọc và 40 : 4 = 10 ml nước cốt chanh.",
+        "Pha 6 cốc như vậy cần 80 × 6 = 480 ml nước lọc và 10 × 6 = 60 ml nước cốt chanh.",
+        "Kiểm tra vị chua. Ban đầu cứ 1 phần nước cốt đi với 320 : 40 = 8 phần nước lọc. Bây giờ 480 : 60 cũng bằng 8. Tỉ lệ vẫn giữ nguyên.",
+        "Số cốc gấp 6 : 4 = 1,5 lần. Lượng từng nguyên liệu cũng gấp 1,5 lần. Đây là hai ví dụ về tỉ lệ thuận."
+      ],
+      "why": "Em có thể pha nhiều hay ít tùy số bạn. Nhớ tăng cả hai nguyên liệu theo cùng tỉ lệ để nước chanh không bị nhạt đi.",
+      "practice": "Một công thức khác dùng 40 ml nước cốt chanh và 280 ml nước lọc cho 4 cốc. Để pha 6 cốc như thế, em cần bao nhiêu mỗi loại?",
+      "solution": "Mỗi cốc dùng 10 ml nước cốt và 70 ml nước lọc. Nhân cả hai với 6, em cần 60 ml nước cốt và 420 ml nước lọc. Kiểm tra, 420 : 60 = 280 : 40 = 7."
+    },
+    "en": {
+      "title": "Lemonade for two more friends",
+      "question": "Mai mixes 40 ml of lemon juice and 320 ml of water for 4 equal drinks. Two more friends arrive. She wants 6 drinks of the same size and strength. How much water does she need in total?",
+      "choices": [
+        "160 ml",
+        "320 ml",
+        "480 ml"
+      ],
+      "hint": "Share the 320 ml equally among 4 cups. How much water goes into one? Now picture 6 such cups.",
+      "feedback": [
+        "160 ml is the extra water for 2 friends. Find the total for all 6.",
+        "Splitting 320 ml among 6 cups would give each less water than before.",
+        "Yes! Every cup still gets 80 ml of water."
+      ],
+      "steps": [
+        "Divide the original amounts by 4. One cup gets 320 ÷ 4 = 80 ml of water and 40 ÷ 4 = 10 ml of lemon juice.",
+        "For 6 cups, use 80 × 6 = 480 ml of water and 10 × 6 = 60 ml of lemon juice.",
+        "Check the strength. Originally there were 320 ÷ 40 = 8 parts of water per part of juice. Now 480 ÷ 60 is also 8. The ratio is unchanged.",
+        "There are 6 ÷ 4 = 1.5 times as many cups. The amount of each ingredient is also multiplied by 1.5. Both amounts are directly proportional to the number of cups."
+      ],
+      "why": "You can adapt a recipe to the number of friends. Scale both ingredients by the same factor to keep the flavour.",
+      "practice": "Another recipe uses 40 ml of juice and 280 ml of water for 4 cups. How much of each do you need for 6?",
+      "solution": "One cup takes 10 ml of juice and 70 ml of water. Multiply each by 6 to get 60 ml of juice and 420 ml of water. Check that 420 ÷ 60 = 280 ÷ 40 = 7."
+    }
+  },
+  {
+    "grade": 8,
+    "lesson": "pythagoras-theorem",
+    "answer": 0,
+    "vi": {
+      "title": "Sợi dây có đủ dài không?",
+      "question": "Trong giờ thể dục, lớp em dùng dây đánh dấu đường chéo của sân hình chữ nhật dài 8 m, rộng 6 m. Dây nằm thẳng trên mặt sân, nối hai góc đối diện. Không tính phần buộc nút, đoạn dây cần dài bao nhiêu?",
+      "choices": [
+        "10 m",
+        "14 m",
+        "100 m"
+      ],
+      "hint": "Vẽ sân rồi kẻ đường chéo. Chọn một trong hai tam giác vừa tạo. Cạnh nào nằm đối diện góc vuông?",
+      "feedback": [
+        "Đúng! Sợi dây dài 10 m vừa nối được hai góc.",
+        "14 m là quãng đường đi dọc hai mép sân. Sợi dây đi thẳng qua sân.",
+        "100 là bình phương độ dài đường chéo. Số dương nào nhân với chính nó được 100?"
+      ],
+      "steps": [
+        "Hai mép sân dài 8 m và 6 m gặp nhau ở góc vuông. Sợi dây là cạnh đối diện góc vuông, gọi là cạnh huyền. Gọi độ dài dây theo mét là d.",
+        "Theo định lí Pythagore, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông. Ta có d² = 8² + 6² = 64 + 36 = 100.",
+        "Vì d là độ dài nên d dương. Ta có 10 × 10 = 100. Vậy d = 10, cần 10 m dây.",
+        "Kiểm tra bằng cách tìm lại chiều rộng. Lấy 10² − 8² = 36. Vì 6² = 36 nên chiều rộng là 6 m, đúng như đề bài."
+      ],
+      "why": "Em có thể chọn dây từ trong kho trước khi ra sân. Đoạn 9 m sẽ thiếu 1 m dù nó dài hơn cả hai cạnh sân.",
+      "practice": "Sân khác dài 12 m, rộng 5 m. Đoạn dây 13 m có vừa đúng đường chéo không?",
+      "solution": "Bình phương đường chéo bằng 12² + 5² = 144 + 25 = 169. Vì 13 × 13 = 169 nên đoạn dây 13 m vừa đủ."
+    },
+    "en": {
+      "title": "Will the rope reach?",
+      "question": "For a PE lesson you mark the diagonal of a rectangular court 8 m long and 6 m wide. A rope lies straight on the ground between opposite corners. Ignoring knots, how long must it be?",
+      "choices": [
+        "10 m",
+        "14 m",
+        "100 m"
+      ],
+      "hint": "Draw the court and a diagonal. Look at either triangle. Which side is opposite the right angle?",
+      "feedback": [
+        "Yes! A 10 m rope reaches exactly.",
+        "14 m takes you along two edges. Your rope goes straight across.",
+        "100 is the square of the length. Which positive number times itself makes 100?"
+      ],
+      "steps": [
+        "The 8 m and 6 m sides meet at a right angle. The rope lies opposite that angle, so it is the hypotenuse. Call its length in metres d.",
+        "By Pythagoras’ theorem, the square of the hypotenuse equals the sum of the squares of the other sides. So d² = 8² + 6² = 64 + 36 = 100.",
+        "A length is positive here. Since 10 × 10 = 100, d = 10. The rope must be 10 m long.",
+        "Recover the width as a check. Subtract 10² − 8² = 36. Since 6² = 36, the width is 6 m, as given."
+      ],
+      "why": "You can choose the rope before leaving the equipment room. A 9 m rope is longer than either side but still falls 1 m short.",
+      "practice": "Another court is 12 m by 5 m. Will a 13 m rope fit the diagonal exactly?",
+      "solution": "The square of the diagonal is 12² + 5² = 144 + 25 = 169. Since 13 × 13 = 169, the 13 m rope fits exactly."
+    }
+  },
+  {
+    "grade": 9,
+    "lesson": "simultaneous-equation-problems",
+    "answer": 1,
+    "vi": {
+      "title": "Có bao nhiêu xe ba bánh?",
+      "question": "Phiếu kiểm kê của khu vui chơi ghi 10 xe với tổng cộng 24 bánh. Chỉ có xe đạp hai bánh và xe ba bánh. Mỗi xe đều đủ bánh. Em cần ghi vào phiếu số xe mỗi loại. Có bao nhiêu xe ba bánh?",
+      "choices": [
+        "2 xe",
+        "4 xe",
+        "6 xe"
+      ],
+      "hint": "Tạm coi cả 10 xe đều là xe đạp. So với 24 bánh thực tế, em còn thiếu mấy bánh? Mỗi lần đổi một xe đạp thành xe ba bánh, tổng tăng bao nhiêu?",
+      "feedback": [
+        "Nếu có 2 xe ba bánh và 8 xe đạp thì chỉ có 22 bánh. Em còn thiếu mấy bánh?",
+        "Đúng! Mỗi xe ba bánh góp thêm đúng 1 bánh so với xe đạp.",
+        "6 là số xe đạp. Nếu 6 xe có ba bánh thì tổng sẽ là 26 bánh."
+      ],
+      "steps": [
+        "Gọi x là số xe đạp, y là số xe ba bánh. Đếm xe được x + y = 10. Đếm bánh được 2x + 3y = 24 vì mỗi loại có số bánh khác nhau.",
+        "Nếu xe nào cũng có 2 bánh, ta có 2 × 10 = 20 bánh. Trong hệ phương trình, nhân hai vế của phương trình đầu với 2 được 2x + 2y = 20.",
+        "Lấy số bánh thực trừ số bánh giả định. Hai phần 2x triệt tiêu, còn 3y − 2y = 24 − 20. Vậy y = 4. Có 4 xe ba bánh và x = 10 − 4 = 6 xe đạp.",
+        "Thử lại cả hai dòng của phiếu. Có 6 + 4 = 10 xe và 6 × 2 + 4 × 3 = 24 bánh."
+      ],
+      "why": "Khi phiếu chỉ có hai số tổng, em vẫn tìm được số xe từng loại. Kiểm tra cả số xe lẫn số bánh giúp em phát hiện nếu ghi nhầm hai cột.",
+      "practice": "Một phiếu khác ghi 12 xe cùng hai loại trên và 29 bánh. Có mấy xe mỗi loại?",
+      "solution": "Nếu đều là xe đạp thì có 12 × 2 = 24 bánh. Có thêm 29 − 24 = 5 bánh nên có 5 xe ba bánh. Còn 12 − 5 = 7 xe đạp. Kiểm tra, 7 × 2 + 5 × 3 = 29."
+    },
+    "en": {
+      "title": "How many tricycles?",
+      "question": "A play centre lists 10 vehicles with 24 wheels altogether. It has only two-wheel bicycles and three-wheel tricycles. All wheels are present. To complete the inventory, how many tricycles should you record?",
+      "choices": [
+        "2 tricycles",
+        "4 tricycles",
+        "6 tricycles"
+      ],
+      "hint": "Imagine all 10 are bicycles. How many wheels short of 24 are you? How many wheels does one swap to a tricycle add?",
+      "feedback": [
+        "2 tricycles and 8 bicycles have only 22 wheels. How many more wheels do you need?",
+        "Yes! Each tricycle adds one wheel compared with a bicycle.",
+        "6 is the bicycle count. With 6 tricycles there would be 26 wheels."
+      ],
+      "steps": [
+        "Let x count bicycles and y count tricycles. Counting vehicles gives x + y = 10. Counting wheels gives 2x + 3y = 24 because the two types have different numbers of wheels.",
+        "With 2 wheels on each vehicle there would be 2 × 10 = 20 wheels. In symbols, double both sides of the first equation to get 2x + 2y = 20.",
+        "Subtract the imagined wheel count from the actual one. The two 2x terms cancel, leaving 3y − 2y = 24 − 20. So y = 4 tricycles and x = 10 − 4 = 6 bicycles.",
+        "Check both totals. There are 6 + 4 = 10 vehicles and 6 × 2 + 4 × 3 = 24 wheels."
+      ],
+      "why": "Two totals let you recover the two missing counts. Checking both totals helps you spot a mix-up between columns.",
+      "practice": "Another list shows 12 vehicles of the same two kinds with 29 wheels. How many of each are there?",
+      "solution": "12 bicycles would have 12 × 2 = 24 wheels. The 29 − 24 = 5 extra wheels mean 5 tricycles. That leaves 12 − 5 = 7 bicycles. Check that 7 × 2 + 5 × 3 = 29."
+    }
+  },
+  {
+    "grade": 10,
+    "lesson": "central-tendency",
+    "answer": 1,
+    "vi": {
+      "title": "Đi xe buýt thường mất bao lâu?",
+      "question": "Bảy lần đi cùng một tuyến xe buýt, em ghi thời gian theo phút là 22, 18, 70, 21, 23, 20 và 22. Hôm mất 70 phút, xe bị kẹt đường. Em muốn mô tả một chuyến đi thường ngày bằng số ở giữa sau khi xếp theo thứ tự. Số đó gọi là trung vị. Trung vị là bao nhiêu?",
+      "choices": [
+        "21 phút",
+        "22 phút",
+        "28 phút"
+      ],
+      "hint": "Viết mỗi thời gian lên một mảnh giấy. Xếp từ bé đến lớn. Gạt dần một mảnh ở mỗi đầu cho đến khi còn một mảnh.",
+      "feedback": [
+        "Em hãy xem lại thứ tự. Có hai chuyến kéo dài 22 phút. Em nhớ ghi đủ cả hai chuyến nhé.",
+        "Đúng! Sau khi sắp xếp, 22 là số thứ tư trong bảy số.",
+        "28 phút là trung bình cộng. Em thử tìm số đứng giữa dãy đã sắp xếp."
+      ],
+      "steps": [
+        "Xếp từ ít phút đến nhiều phút. Ta có 18, 20, 21, 22, 22, 23, 70. Giữ cả hai số 22 vì chúng ghi lại hai chuyến khác nhau.",
+        "Có 7 số. Để mỗi bên có 3 số, em chọn số thứ 4. Đó là 22 phút.",
+        "Thử bỏ từng cặp ở hai đầu. Bỏ 18 và 70, rồi 20 và 23, sau đó 21 và một số 22. Số còn lại là 22.",
+        "Vì sao có bạn tính ra 28 phút? Tổng là 196 phút. Chia 7 được 28 phút. Hôm kẹt xe kéo trung bình cộng lên, trong khi 6 chuyến còn lại chỉ mất 18 đến 23 phút."
+      ],
+      "why": "Nếu bạn hỏi một chuyến thường mất bao lâu, em có thể nói khoảng 22 phút và kể thêm hôm kẹt xe. Khi cần đến đúng giờ, em vẫn nên dành thời gian dự phòng.",
+      "practice": "Năm chuyến khác mất 14, 50, 16, 15 và 17 phút. Tìm trung vị. Nếu chuyến 50 phút thành 60 phút, trung vị có đổi không?",
+      "solution": "Xếp lại được 14, 15, 16, 17, 50. Số thứ 3 là 16. Thay 50 bằng 60 chỉ đổi số cuối nên trung vị vẫn là 16 phút."
+    },
+    "en": {
+      "title": "How long is a typical bus ride?",
+      "question": "Seven rides on the same bus route took 22, 18, 70, 21, 23, 20 and 22 minutes. Traffic delayed the 70-minute trip. You want to describe a typical ride using the middle value after sorting. This is called the median. What is it?",
+      "choices": [
+        "21 minutes",
+        "22 minutes",
+        "28 minutes"
+      ],
+      "hint": "Write each time on a separate slip of paper. Sort the slips from smallest to largest. Remove one from each end until one is left.",
+      "feedback": [
+        "Two trips took 22 minutes. Keep both when you sort the times.",
+        "Yes! After sorting, 22 is the fourth of seven values.",
+        "28 minutes is the mean. Try finding the middle entry in the sorted list."
+      ],
+      "steps": [
+        "Sort the times to get 18, 20, 21, 22, 22, 23, 70. Keep both entries of 22 because they represent different trips.",
+        "With 7 times, the fourth has 3 on either side. It is 22 minutes.",
+        "Check by removing the ends. Remove 18 and 70, then 20 and 23, then 21 and one 22. You are left with 22.",
+        "Where does 28 come from? The total is 196 minutes. Dividing by 7 gives a mean of 28 minutes. The delay pulls up the mean even though the other 6 rides took just 18 to 23 minutes."
+      ],
+      "why": "You can tell a friend a typical ride took about 22 minutes and mention the delay. Allow extra time when arriving on time matters.",
+      "practice": "Five other rides took 14, 50, 16, 15 and 17 minutes. Find the median. Would it change if the 50-minute ride took 60 minutes?",
+      "solution": "Sorting gives 14, 15, 16, 17, 50. The third value is 16. Replacing 50 with 60 changes only the last entry. The median stays at 16 minutes."
+    }
+  },
+  {
+    "grade": 11,
+    "lesson": "arithmetic-progressions",
+    "answer": 2,
+    "vi": {
+      "title": "Hội trường có đủ ghế không?",
+      "question": "Lớp em phụ trách xếp chỗ cho 400 khách. Hội trường có 15 hàng. Hàng đầu có 12 ghế. Mỗi hàng sau nhiều hơn hàng ngay trước 2 ghế. Mỗi khách cần một ghế. Em phải kê thêm ít nhất bao nhiêu ghế?",
+      "choices": [
+        "0 ghế",
+        "5 ghế",
+        "10 ghế"
+      ],
+      "hint": "Viết số ghế ba hàng đầu. Từ hàng 1 đến hàng 15 có mấy lần thêm 2 ghế? Thử ghép hàng đầu với hàng cuối.",
+      "feedback": [
+        "Nếu em tính 15 lần tăng, hãy xem lại. Hàng đầu đã có sẵn 12 ghế.",
+        "Hãy kiểm tra tổng bằng số ghế của hàng giữa nhân với 15.",
+        "Đúng! Có 390 ghế nên thiếu 10 ghế."
+      ],
+      "steps": [
+        "Các hàng có 12, 14, 16, … ghế. Mỗi lần tăng cùng một lượng nên đây là cấp số cộng. Từ hàng 1 đến hàng 15 chỉ có 14 lần tăng. Hàng cuối có 12 + 14 × 2 = 40 ghế.",
+        "Ghép hàng 1 với hàng 15 được 12 + 40 = 52 ghế. Hàng 2 với hàng 14 có 14 + 38 = 52 ghế. Cứ tiến vào giữa, một hàng thêm 2 còn hàng kia bớt 2.",
+        "Có 7 cặp như vậy và một hàng giữa. Hàng thứ 8 có 12 + 7 × 2 = 26 ghế. Tổng số ghế là 7 × 52 + 26 = 390.",
+        "Mỗi cặp có trung bình 52 : 2 = 26 ghế một hàng. Hàng giữa cũng có 26 ghế nên tính lại được 15 × 26 = 390. Vậy cần thêm 400 − 390 = 10 ghế."
+      ],
+      "why": "Em có thể báo trước cho ban tổ chức cần kê thêm bao nhiêu ghế. Chỉ cần biết quy luật xếp hàng, em đỡ phải đếm từng chiếc.",
+      "practice": "Phòng khác có 12 hàng. Hàng đầu có 10 ghế. Mỗi hàng sau thêm 3 ghế. Phòng này có bao nhiêu ghế?",
+      "solution": "Hàng cuối có 10 + 11 × 3 = 43 ghế. Ghép từ hai đầu được 6 cặp, mỗi cặp có 10 + 43 = 53 ghế. Tổng là 6 × 53 = 318 ghế."
+    },
+    "en": {
+      "title": "Are there enough seats?",
+      "question": "You need seats for 400 guests. A hall has 15 rows. The first row has 12 chairs. Each following row has 2 more than the row before it. Each guest needs one chair. What is the minimum number of extra chairs needed?",
+      "choices": [
+        "0 chairs",
+        "5 chairs",
+        "10 chairs"
+      ],
+      "hint": "Write the first three row sizes. How many increases are there from row 1 to row 15? Try pairing the first row with the last.",
+      "feedback": [
+        "If you counted 15 increases, remember that row 1 already has 12 chairs.",
+        "Check the total by multiplying the middle row size by 15.",
+        "Yes! With 390 chairs you need 10 more."
+      ],
+      "steps": [
+        "The rows have 12, 14, 16, … chairs. A constant increase makes this an arithmetic sequence. There are only 14 increases from row 1 to row 15. The last row has 12 + 14 × 2 = 40 chairs.",
+        "Rows 1 and 15 have 12 + 40 = 52 chairs. Rows 2 and 14 have 14 + 38 = 52. Each step inwards adds 2 on one side and takes 2 away on the other.",
+        "There are 7 pairs and one middle row. Row 8 has 12 + 7 × 2 = 26 chairs. The total is 7 × 52 + 26 = 390.",
+        "Each pair averages 52 ÷ 2 = 26 per row. The middle row has 26 too, so 15 × 26 = 390 confirms the count. You need 400 − 390 = 10 extra chairs."
+      ],
+      "why": "You can tell the organisers how many chairs to bring before guests arrive. The row pattern saves you counting every chair.",
+      "practice": "Another room has 12 rows, starting with 10 chairs. Each new row adds 3 chairs. How many chairs are there?",
+      "solution": "The last row has 10 + 11 × 3 = 43 chairs. Pair the ends to get 6 pairs of 10 + 43 = 53 chairs. The total is 6 × 53 = 318."
+    }
+  },
+  {
+    "grade": 12,
+    "lesson": "derivative-real-problems",
+    "answer": 0,
+    "vi": {
+      "title": "Rào vườn thế nào để trồng được nhiều rau?",
+      "question": "Trường có 20 m lưới để rào một vườn rau hình chữ nhật. Một cạnh nằm sát bức tường thẳng đủ dài nên không cần rào. Dùng hết lưới cho ba cạnh còn lại, diện tích lớn nhất có thể là bao nhiêu?",
+      "choices": [
+        "50 m²",
+        "25 m²",
+        "100 m²"
+      ],
+      "hint": "Vẽ bức tường nằm ngang. Hai cạnh vuông góc với tường dài bằng nhau. Nếu mỗi cạnh dài x mét, em còn bao nhiêu mét lưới cho cạnh đối diện tường?",
+      "feedback": [
+        "Đúng! Hai cạnh bên dài 5 m mỗi cạnh. Cạnh còn lại dài 10 m.",
+        "Hình vuông cạnh 5 m chỉ dùng 15 m lưới cho ba cạnh. Em vẫn còn 5 m.",
+        "Vườn 10 m × 10 m cần 30 m lưới cho ba cạnh. Em chỉ có 20 m."
+      ],
+      "steps": [
+        "Gọi x là độ dài mỗi cạnh bên, tính bằng mét. Hai cạnh này dùng 2x mét lưới. Cạnh đối diện tường còn 20 − 2x mét. Cả hai kích thước phải dương nên 0 < x < 10.",
+        "Diện tích bằng tích hai kích thước. Theo mét vuông, S(x) = x(20 − 2x) = 20x − 2x². Tăng x làm hai cạnh bên dài hơn nhưng cạnh còn lại ngắn đi.",
+        "Đạo hàm S′(x) = 20 − 4x cho biết diện tích tăng hay giảm. Giải 20 − 4x = 0 được x = 5. Khi x nhỏ hơn 5, đạo hàm dương nên diện tích tăng. Khi x lớn hơn 5, đạo hàm âm nên diện tích giảm.",
+        "Vì vậy diện tích lớn nhất đạt tại x = 5. Cạnh còn lại dài 20 − 2 × 5 = 10 m. Vườn rộng 5 × 10 = 50 m². Kiểm tra, 5 + 10 + 5 = 20 m.",
+        "Thử cách kiểm tra thứ hai. Viết S(x) = 50 − 2(x − 5)². Bình phương luôn không âm nên diện tích không vượt quá 50 m². Dấu bằng xảy ra khi x = 5."
+      ],
+      "why": "Nếu chọn cạnh bên 4 m, em còn 12 m cho cạnh kia và chỉ có 48 m² đất. Đổi cách đặt cọc giúp em có thêm 2 m² trồng rau mà không phải mua thêm lưới.",
+      "practice": "Vẫn dựa vào tường, nếu có 32 m lưới thì mỗi cạnh nên dài bao nhiêu? Diện tích lớn nhất bằng bao nhiêu?",
+      "solution": "Với 0 < x < 16, ta có S(x) = x(32 − 2x). Đạo hàm 32 − 4x đổi từ dương sang âm tại x = 8. Hai cạnh bên dài 8 m mỗi cạnh. Cạnh còn lại dài 16 m. Diện tích lớn nhất là 8 × 16 = 128 m²."
+    },
+    "en": {
+      "title": "How much garden can we fence?",
+      "question": "The school has 20 m of fencing for a rectangular vegetable garden. One side runs along a straight wall long enough for the garden. That side needs no fence. Using all the fencing on the other three sides, what is the largest possible area?",
+      "choices": [
+        "50 m²",
+        "25 m²",
+        "100 m²"
+      ],
+      "hint": "Draw the wall horizontally. The two sides at right angles to the wall are equal. If each is x metres, how much fencing is left for the side opposite the wall?",
+      "feedback": [
+        "Yes! Two sides are 5 m each and the third is 10 m.",
+        "A 5 m square uses only 15 m along three sides. There are 5 m left.",
+        "A 10 m square needs 30 m along three sides. You have only 20 m."
+      ],
+      "steps": [
+        "Let x be the length in metres of each side perpendicular to the wall. Together they use 2x metres. The remaining side measures 20 − 2x metres. Both lengths must be positive, so 0 < x < 10.",
+        "Multiply the dimensions. In square metres the area is S(x) = x(20 − 2x) = 20x − 2x². Increasing x makes two sides longer but the other one shorter.",
+        "The derivative S′(x) = 20 − 4x tells us when area increases or decreases. Solving 20 − 4x = 0 gives x = 5. Below 5 the derivative is positive and area grows. Above 5 it is negative and area falls.",
+        "The maximum is at x = 5. The remaining side is 20 − 2 × 5 = 10 m. The area is 5 × 10 = 50 m². Check the fence length, 5 + 10 + 5 = 20 m.",
+        "For another check, write S(x) = 50 − 2(x − 5)². A square is never negative, so the area cannot exceed 50 m². It equals 50 when x = 5."
+      ],
+      "why": "With 4 m sides, the remaining side is 12 m and the area is only 48 m². Moving the posts gives you another 2 m² to plant with the same fencing.",
+      "practice": "With the wall and 32 m of fencing, which lengths give the most space? What is the largest area?",
+      "solution": "For 0 < x < 16, S(x) = x(32 − 2x). The derivative 32 − 4x changes from positive to negative at x = 8. Use two sides of 8 m and one of 16 m. The maximum area is 8 × 16 = 128 m²."
+    }
+  }
+]

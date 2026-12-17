@@ -71,5 +71,31 @@
     });
     bindChoices(card.querySelector('.wm-check .wm-options'));
   }
+  const stories = [...document.querySelectorAll('.wg-story')];
+  const links = [...document.querySelectorAll('.wg-grades a')];
+  const language = document.querySelector('.lang-btn');
+  function chooseStory() {
+    const target = stories.find(story => '#' + story.id === location.hash);
+    const current = target || stories.find(story => !story.hidden);
+    if (!current) return;
+    stories.forEach(story => { story.hidden = story !== current; });
+    links.forEach(link => {
+      if (link.hash === '#' + current.id) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+    if (language) language.hash = (vi ? 'grade-' : 'lop-') + current.id.split('-').pop();
+    if (target) {
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: 'start' });
+    }
+  }
+  for (const story of stories) {
+    const solution = story.querySelector('.wg-working');
+    bindChoices(story.querySelector('.wg-choices'), correct => {
+      if (correct) solution.open = true;
+    });
+  }
+  chooseStory();
+  window.addEventListener('hashchange', chooseStory);
   document.querySelector('.wm').classList.add('wm-interactive');
 })();

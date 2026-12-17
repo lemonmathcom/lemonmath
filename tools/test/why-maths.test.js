@@ -25,7 +25,7 @@ for (const lang of ['vi', 'en']) {
       assert.match(card, /class="wm-say"/);
       assert.match(card, /<noscript><details>/);
     }
-    const marked = [...body.matchAll(/data-answer="(\d+)">([\s\S]*?)<\/div>/g)].map(([, key, choices]) => {
+    const marked = [...cards.join('').matchAll(/data-answer="(\d+)">([\s\S]*?)<\/div>/g)].map(([, key, choices]) => {
       const label = [...choices.matchAll(/<button [^>]+>([^<]+)<\/button>/g)][Number(key)][1];
       return Number(label.replace(/\D/g, ''));
     });
