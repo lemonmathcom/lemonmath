@@ -1563,18 +1563,47 @@ function portraitShelf(lang, d) {
     people.map((p,i) => (people[i-1]?.era!==p.era?`<h4>${eras[p.era]}</h4>`:'')+
       `<a href="${relDir(d,personDir(lang,p))}"><span>${String(i+1).padStart(2,'0')}</span><div><strong>${esc(p.name)}</strong><br>${esc(p[lang].title)}<small>${p.tale?(vi?'Thế kỉ XV':'15th century'):p.date} · ${esc(p[lang].game)}</small></div></a>`).join('') + '</section>';
 }
-function historyPeople(lang) {
+const worldPeople = require('../data/history-world.json');
+const worldScenes = require('../assets/history-world');
+const worldDir = lang => px.join(historyDir(lang),lang==='vi'?'the-gioi':'world');
+const worldPersonDir = (lang,p) => px.join(worldDir(lang),p.id);
+function worldShelf(lang) {
+  const vi=lang==='vi', d=worldDir(lang), parent=historyDir(lang);
+  const eras=vi?{ancient:'Thế giới cổ đại',medieval:'Thế kỉ IX–XIII',earlyModern:'Thế kỉ XVII–XVIII',modern:'Thế kỉ XIX–XXI'}:
+    {ancient:'The ancient world',medieval:'9th–13th centuries',earlyModern:'17th–18th centuries',modern:'19th–21st centuries'};
+  const title=vi?'Chuyện các nhà toán học thế giới':'Stories of world mathematicians';
+  const description=vi?'Từ lớp học của Euclid đến đường bay của Katherine Johnson. Chọn một câu chuyện rồi thử làm toán bằng chính đôi tay em.':
+    'From Euclid’s classroom to Katherine Johnson’s flight checks. Pick a story and try a puzzle with your own hands.';
+  const body=`<article class="lesson about hist-page wp-shelf" data-pagefind-body>
+    <nav class="crumbs"><a href="${relDir(d,parent)}">${HIST_TEXT[lang].nav}</a> › ${vi?'Thế giới':'World'}</nav>
+    <h1>${title}</h1><p>${description}</p>
+    <nav class="ht-menu">${Object.entries(eras).map(([key,label])=>`<a href="#${key}">${label}</a>`).join('')}</nav>`+
+    Object.entries(eras).map(([key,label])=>`<section><h2 id="${key}">${label}</h2><div class="wp-grid">`+
+      worldPeople.filter(p=>p.era===key).map(p=>`<a class="wp-card" href="${relDir(d,worldPersonDir(lang,p))}">
+        ${worldScenes.draw(p.id,p.preview,lang).art}<div><small>${esc(p[lang].date)}</small>
+        <strong>${esc(p[lang].name||p.name)}</strong>${esc(p[lang].game)} →</div></a>`).join('')+'</div></section>').join('')+
+    `<nav class="ht-menu"><a href="${relDir(d,parent)}#viet-nam">${vi?'Gặp các nhà toán học Việt Nam':'Meet Vietnamese mathematicians'} →</a></nav></article>`;
+  put(lang,d,worldDir(other(lang)),shell({lang,dir:d,altDir:worldDir(other(lang)),title:seoTitle(title),
+    description,body,styles:['assets/history.css'],jsonld:[crumbLD([{name:UI[lang].home,url:abs(homeDir(lang))},
+      {name:HIST_TEXT[lang].nav,url:abs(parent)},{name:title,url:abs(d)}])]}),'2026-12-17');
+}
+
+function historyPeople(lang, world=false) {
+  const list=world?worldPeople:people, renderer=world?worldScenes:portraits;
+  const directory=world?worldPersonDir:personDir;
   const vi = lang==='vi', parent = historyDir(lang), nav = HIST_TEXT[lang].nav;
-  people.forEach((p,i) => {
-    const story=p[lang], d=personDir(lang,p), alt=personDir(other(lang),p);
-    const back=relDir(d,parent), next=people[(i+1)%people.length];
-    const first=portraits.draw(p.id,0,lang);
-    const title=p.name+' · '+story.title;
-    const trail=[{name:UI[lang].home,url:abs(homeDir(lang))},{name:nav,url:abs(parent)},{name:title,url:abs(d)}];
+  list.forEach((p,i) => {
+    const story=p[lang], d=directory(lang,p), alt=directory(other(lang),p);
+    const back=relDir(d,parent), next=list[(i+1)%list.length];
+    const shelf=world?relDir(d,worldDir(lang)):back+"#viet-nam";
+    const first=renderer.draw(p.id,0,lang);
+    const title=(story.name||p.name)+' · '+story.title;
+    const trail=[{name:UI[lang].home,url:abs(homeDir(lang))},{name:nav,url:abs(parent)},
+      ...(world?[{name:vi?'Thế giới':'World',url:abs(worldDir(lang))}]:[]),{name:title,url:abs(d)}];
     const body=`<article class="lesson about hist-page vp-page" data-pagefind-body>
-      <nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${back}">${esc(nav)}</a> › <a href="${back}#viet-nam">${vi?'Toán Việt Nam':'Vietnam'}</a></nav>
-      <div class="vp-tag">${vi?'Chuyện nhà toán học':'Maths stories'} · ${String(i+1).padStart(2,'0')} / ${people.length} · ${p.tale?(vi?'Thế kỉ XV':'15th century'):p.date}${p.tale?(vi?' · Giai thoại':' · Folk tale'):''}</div>
-      <h1>${esc(p.name)}<span>${esc(story.title)}</span></h1>
+      <nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${back}">${esc(nav)}</a> › <a href="${shelf}">${world?(vi?'Thế giới':'World'):(vi?'Toán Việt Nam':'Vietnam')}</a></nav>
+      <div class="vp-tag">${vi?'Chuyện nhà toán học':'Maths stories'} · ${String(i+1).padStart(2,'0')} / ${list.length} · ${world?story.date:p.tale?(vi?'Thế kỉ XV':'15th century'):p.date}${p.tale?(vi?' · Giai thoại':' · Folk tale'):''}</div>
+      <h1>${esc(story.name||p.name)}<span>${esc(story.title)}</span></h1>
       <div class="prose"><p><strong>${esc(story.hook)}</strong></p><p>${esc(story.first)}</p><p>${esc(story.second)}</p></div>
       <section class="vp-play" data-portrait="${p.id}" aria-labelledby="play">
         <h2 id="play">${esc(story.game)}</h2><p>${esc(story.goal)}</p>
@@ -1583,14 +1612,14 @@ function historyPeople(lang) {
         <p class="vp-paper"><b>${vi?'Thử trên giấy':'On paper'}</b> · ${esc(story.paper)}</p>
       </section>
       <details class="hl-reading"><summary>${esc(story.question)}</summary><div>${esc(story.answer)}</div></details>
-      <nav class="ht-menu"><a href="${back}#viet-nam">← ${vi?'Chọn câu chuyện':'All stories'}</a>
-      <a href="${relDir(d,personDir(lang,next))}">${vi?'Đọc tiếp':'Next'} · ${next.name} →</a></nav>
+      <nav class="ht-menu"><a href="${shelf}">← ${vi?'Chọn câu chuyện':'All stories'}</a>
+      <a href="${relDir(d,directory(lang,next))}">${vi?'Đọc tiếp':'Next'} · ${esc(next[lang].name||next.name)} →</a></nav>
       <div class="vp-sources"><strong>${vi?'Tư liệu cho câu chuyện':'Story sources'}</strong>
       ${p.sources.map(s=>'<a href="'+esc(s.url)+'">'+esc(s.label)+' ↗</a>').join('')}</div>
       ${pageActions(lang,d)}
     </article>`;
     put(lang,d,alt,shell({lang,dir:d,altDir:alt,title:seoTitle(title),description:story.hook+' '+story.goal,
-      body,styles:['assets/history.css'],scripts:['assets/history-people.js'],jsonld:[crumbLD(trail)]}),'2026-12-17');
+      body,styles:['assets/history.css'],scripts:[world?'assets/history-world.js':'assets/history-people.js'],jsonld:[crumbLD(trail)]}),'2026-12-17');
   });
 }
 const HIST_TEXT = {
@@ -1614,7 +1643,7 @@ function historyLessonLink(lang, d, lesson) {
     (lang === 'vi' ? 'Thử thách lịch sử Toán học · ' : 'Maths history challenge · ') + task.html + ' →</a></p>';
 }
 function historyPage(lang, page, practice = false) {
-  if (!practice) historyPeople(lang);
+  if (!practice) { historyPeople(lang); worldShelf(lang); historyPeople(lang,true); }
   const dir = practice ? historyTasksDir : historyDir;
   const file = practice ? 'history-challenges.md' : 'history-of-maths.md';
   const T = UI[lang], H = HIST_TEXT[lang], d = dir(lang), alt = dir(other(lang)), r = page.rendered, meta = page.meta;
@@ -1627,7 +1656,9 @@ function historyPage(lang, page, practice = false) {
   const jump = practice ? '' : '<p class="history-jump"><a href="' + relDir(d, historyTasksDir(lang)) + '">' +
     (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
-  const intro = practice ? '' : '<nav class="ht-menu"><a href="#vn-tour">' +
+  const intro = practice ? '' : '<nav class="ht-menu"><a href="' + relDir(d,worldDir(lang)) + '">' +
+    worldPeople.length + (lang === 'vi' ? ' chuyện nhà toán học thế giới' : ' world maths stories') +
+    ' →</a><a href="#vn-tour">' +
     (lang === 'vi' ? 'Toán Việt Nam · 5 hoạt động' : 'Vietnam · 5 activities') + ' ↓</a><a href="#viet-nam">' +
     (lang === 'vi' ? people.length + ' chuyện nhà toán học Việt Nam' : people.length + ' Vietnamese maths stories') + ' ↓</a></nav>' +
     historyLab.render('g6-add-subtract-fractions', lang);

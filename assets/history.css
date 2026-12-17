@@ -214,3 +214,22 @@
   @keyframes vp-draw { from { stroke-dashoffset:100; } }
   @keyframes vp-drive { from { transform:translate(-184px,calc(-1 * var(--dy))); } }
 }
+
+/* World history reading room */
+.wp-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.hist-page .wp-card { display:grid; align-items:center; grid-template-columns:42% minmax(0,1fr); border-radius:18px; background:var(--surface); border:1px solid var(--line); color:inherit; box-shadow:0 3px 0 var(--line); text-decoration:none; overflow:hidden; break-inside:avoid; }
+.wp-card > div { padding:.9rem .7rem; font-size:.92rem; line-height:1.45; overflow-wrap:anywhere; }
+.wp-card small { color:inherit; font-weight:700; }
+.wp-card strong { display:block; margin:.22em 0; font-size:1.12rem; }
+.wp-card svg { width:100%; display:block; border-radius:12px; margin-left:5%; max-width:94%; }
+.wp-card:hover, .wp-card:focus-visible { outline:3px solid currentColor; }
+.wp-card * { animation:none !important; }
+.wp-shelf h2 { margin:1.9rem 0 1rem; }
+@media(max-width:790px){ .wp-grid { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:no-preference) {
+  .wp-trace path { stroke-dasharray:100; animation:wp-ray .65s ease-out; }
+  @keyframes wp-ray { from { stroke-dashoffset:100; } }
+}
+@media print { .wp-shelf .ht-menu { display:none; } .wp-card svg { print-color-adjust:exact; } }
+
+.vp-play [data-beam] { transform-origin:180px 112px; }

@@ -1,0 +1,600 @@
+[
+  {
+    "id": "euclid",
+    "name": "Euclid",
+    "era": "ancient",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+        "label": "MacTutor · Euclid"
+      },
+      {
+        "url": "https://www.claymath.org/library/historical/euclid/files/elem.7.2.html",
+        "label": "Clay Mathematics Institute · Elements VII.2"
+      }
+    ],
+    "vi": {
+      "date": "≈ 300 TCN",
+      "title": "Tấm thảm không một đường cắt",
+      "hook": "Một căn phòng dài 30 bước, rộng 18 bước. Muốn lát kín bằng những tấm thảm vuông bằng nhau, em chọn cạnh lớn đến đâu?",
+      "first": "Ở thành Alexandria thuộc Ai Cập, Euclid dạy hình học. Nhiều thế kỉ sau, người ta kể rằng một vị vua từng hỏi ông có lối tắt để học hình học không. Đó là giai thoại. Còn một cách tìm đường tắt trong tính toán vẫn nằm ngay trong bộ sách Cơ sở của ông.",
+      "second": "Ở quyển VII, Euclid chỉ cách tìm số lớn nhất cùng đo vừa hai số đã cho. Em hãy tưởng tượng mỗi lần mình lấy một hình vuông lớn nhất có thể, phần thừa lại là một căn phòng nhỏ hơn. Ta tiếp tục với căn phòng ấy.",
+      "game": "Lát thảm bằng phép trừ",
+      "goal": "Xếp những hình vuông tạm để tìm cạnh chung. Cuối cùng, thay tất cả bằng thảm vuông cùng cỡ.",
+      "paper": "Vẽ khung 30 × 18 ô. Tách một hình vuông cạnh 18 rồi làm tiếp trên phần còn lại.",
+      "question": "Cần bao nhiêu tấm thảm cạnh 6?",
+      "answer": "Dọc theo chiều dài có 5 tấm, chiều rộng có 3 tấm. Tổng cộng 15 tấm."
+    },
+    "en": {
+      "date": "c. 300 BCE",
+      "title": "The uncut carpet",
+      "hook": "A room is 30 steps long and 18 wide. How large can identical square rugs be if they must fit exactly?",
+      "first": "Euclid taught geometry in Alexandria, Egypt. A story told centuries later says a king once asked him for a shortcut to learning geometry. That part is a tale. A genuine shortcut for calculating survives in his book Elements.",
+      "second": "In Book VII Euclid found the greatest measure shared by two numbers. Imagine taking the biggest square you can fit. The leftover room is smaller, and you can try the same trick again.",
+      "game": "Tile by subtraction",
+      "goal": "Use temporary squares to find a common side. Then replace them with rugs of equal size.",
+      "paper": "Draw a 30 by 18 grid. Mark off a square of side 18 and continue in the remaining space.",
+      "question": "How many rugs of side 6 do you need?",
+      "answer": "Five fit along the length and three across. That makes 15 rugs."
+    },
+    "preview": 2
+  },
+  {
+    "id": "archimedes",
+    "name": "Archimedes",
+    "era": "ancient",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+        "label": "MacTutor · Archimedes"
+      },
+      {
+        "url": "https://math.nyu.edu/Archimedes/Lever/LeverLaw.html",
+        "label": "New York University · Archimedes’ Law of the Lever"
+      }
+    ],
+    "vi": {
+      "date": "Thế kỉ III TCN",
+      "title": "Một bạn nhẹ, một bạn nặng",
+      "hook": "Trên bập bênh, bạn nhẹ hơn nên ngồi gần hay xa chỗ tựa?",
+      "first": "Ở thành Syracuse trên đảo Sicily, Archimedes tìm hiểu cách các vật giữ thăng bằng. Trong một cuốn sách, ông dùng hình học để giải thích điều ta có thể thử với một thanh ngang và một điểm tựa.",
+      "second": "Một vật nhẹ ở xa điểm tựa có thể cân bằng một vật nặng ở gần. Muốn so hai bên, hãy nhân số quả cân với số vạch từ chỗ treo tới điểm tựa. Trong trò này, thanh ngang tự nó đã cân bằng.",
+      "game": "Bập bênh của Archimedes",
+      "goal": "Bên trái có 3 quả cân cách tâm 2 vạch. Em hãy trượt 2 quả bên phải cho thanh nằm ngang.",
+      "paper": "Vẽ 3 chấm cách tâm 2 ô về bên trái. Vẽ 2 chấm bên phải sao cho hai tích bằng nhau.",
+      "question": "Nếu bên phải chỉ còn một quả thì sao?",
+      "answer": "Đặt quả ấy cách tâm 6 vạch, vì 1 × 6 = 3 × 2."
+    },
+    "en": {
+      "date": "3rd century BCE",
+      "title": "Balancing a seesaw",
+      "hook": "Should the lighter rider sit closer to the middle or farther out?",
+      "first": "In Syracuse on the island of Sicily, Archimedes studied how objects balance. In one book he used geometry to explain something we can explore with a beam and a pivot.",
+      "second": "A lighter object farther out can balance a heavier one closer in. Multiply the number of identical weights by their distance from the pivot. The unloaded beam in this game balances on its own.",
+      "game": "The seesaw",
+      "goal": "Three weights sit two marks to the left. Slide two weights on the right until the beam is level.",
+      "paper": "Draw three dots two steps left of a pivot. Place two dots on the right so both products match.",
+      "question": "What if only one weight remained on the right?",
+      "answer": "Place it six marks out, since 1 × 6 = 3 × 2."
+    },
+    "preview": 1
+  },
+  {
+    "id": "liu-hui",
+    "name": "Lưu Huy",
+    "era": "ancient",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/",
+        "label": "MacTutor · Liu Hui"
+      }
+    ],
+    "vi": {
+      "date": "Thế kỉ III",
+      "title": "Đuổi theo đường tròn",
+      "hook": "Có thể làm một hình toàn cạnh thẳng trông tròn đến mức em khó nhận ra các góc không?",
+      "first": "Lưu Huy kể rằng hồi nhỏ ông đã đọc Cửu chương toán thuật, một bộ sách toán của Trung Hoa. Lớn lên ông trở lại với cuốn sách, tìm hiểu kĩ và viết lời giải thích để người đọc biết vì sao các cách tính lại đúng.",
+      "second": "Để tìm hiểu hình tròn, ông xét các đa giác đều nằm trong đường tròn và tăng gấp đôi số cạnh. Hãy để mắt tới phần màu vàng còn hở. Nó kể cho em nghe hình nào gần với hình tròn hơn.",
+      "game": "Gấp đôi số cạnh",
+      "goal": "Bắt đầu từ sáu cạnh. Mỗi lần thêm một đỉnh giữa hai đỉnh cũ trên cung tròn. Quan sát các khe vàng.",
+      "paper": "Vẽ một đường tròn. Đánh dấu 12 vị trí như trên đồng hồ. Nối cách một điểm, rồi nối đủ cả 12 điểm.",
+      "question": "Có thật 48 cạnh tạo thành đường tròn không?",
+      "answer": "Vẫn là 48 đoạn thẳng. Phóng to một cạnh, em vẫn thấy khe giữa nó và cung tròn."
+    },
+    "en": {
+      "date": "3rd century",
+      "title": "Chasing a circle",
+      "hook": "Can straight sides make a figure look so round that you can hardly spot a corner?",
+      "first": "Liu Hui remembered reading the Chinese classic Nine Chapters on the Mathematical Art as a boy. He returned to it later and wrote explanations so readers could understand why its methods worked.",
+      "second": "To study a circle he examined regular polygons inside it, doubling their number of sides. Watch the yellow gaps. They tell you which shape comes closer to filling the circle.",
+      "game": "Double the sides",
+      "goal": "Start with six sides. Add a point halfway along each arc between neighbouring corners. Watch the gaps.",
+      "paper": "Mark 12 clock positions on a circle. Join every other point, then join all 12.",
+      "question": "Do 48 sides really make a circle?",
+      "answer": "There are still 48 straight segments. Zoom in on one and a gap remains between it and the arc.",
+      "name": "Liu Hui"
+    },
+    "preview": 1
+  },
+  {
+    "id": "brahmagupta",
+    "name": "Brahmagupta",
+    "era": "ancient",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+        "label": "MacTutor · Brahmagupta"
+      }
+    ],
+    "vi": {
+      "date": "628",
+      "title": "Bảy đồng xu chưa có trong túi",
+      "hook": "Em nợ bạn 7 xu và vừa nhận 12 xu. Liệu em có thể mua món đồ giá 6 xu sau khi trả nợ?",
+      "first": "Năm 628, ở vùng đất nay thuộc Ấn Độ, Brahmagupta viết một cuốn sách bàn về cả bầu trời và các con số. Ông dùng hai hình ảnh dễ nhớ để giải thích số dương và số âm. Một bên là của cải mình có, bên kia là món nợ mình phải trả.",
+      "second": "Em hãy tưởng tượng mỗi tờ giấy đỏ ghi một xu nợ. Ghép một xu vàng với một tờ giấy đỏ thì món nợ ấy được xóa. Nếu ghép hết giấy mà vẫn còn xu, chúng thuộc về em.",
+      "game": "Quầy đổi xu",
+      "goal": "Đi từ −7 đến 0 bằng cách trả nợ. Sau đó xem còn lại bao nhiêu trong số 12 xu vừa nhận.",
+      "paper": "Dùng 7 mảnh giấy ghi nợ và 12 hạt đậu làm xu. Ghép từng cặp rồi đếm số hạt còn lại.",
+      "question": "Nếu chỉ nhận 5 xu thì sao?",
+      "answer": "Em trả được 5 trong 7 xu. Còn nợ 2 xu, nên số dư là −2."
+    },
+    "en": {
+      "date": "628",
+      "title": "Seven missing coins",
+      "hook": "You owe a friend 7 coins and receive 12. After paying your friend, can you buy a toy costing 6?",
+      "first": "In 628, in what is now India, Brahmagupta wrote about both the sky and numbers. To explain positive and negative numbers he used familiar ideas, the wealth you own and the debts you owe.",
+      "second": "Imagine each red slip means you owe one coin. Match a gold coin to a slip to cancel the debt. Any coins left once the slips are gone are yours to keep.",
+      "game": "The coin counter",
+      "goal": "Go from −7 to zero by paying the debt. Find what remains of the 12 coins you received.",
+      "paper": "Match 7 paper debt slips with 12 beans used as coins. Count the beans left over.",
+      "question": "What if you received only 5 coins?",
+      "answer": "You could repay 5 of the 7. You would still owe 2, a balance of −2."
+    },
+    "preview": 1
+  },
+  {
+    "id": "al-khwarizmi",
+    "name": "Al-Khwarizmi",
+    "era": "medieval",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+        "label": "MacTutor · Al-Khwarizmi"
+      }
+    ],
+    "vi": {
+      "date": "Thế kỉ IX",
+      "title": "Ba túi bi bí mật",
+      "hook": "Có cách nào biết mỗi túi đựng mấy viên bi mà chẳng cần mở túi?",
+      "first": "Trong một trung tâm học thuật ở Baghdad thường được gọi là Ngôi nhà Trí tuệ, Al-Khwarizmi nghiên cứu toán học và thiên văn. Khi viết về đại số, ông nghĩ đến những việc cụ thể như chia tài sản, mua bán và đo đất.",
+      "second": "Ông diễn đạt những bài toán bằng lời. Trong câu đố mới này, ta dùng chiếc cân làm hình ảnh cho hai lượng bằng nhau. Nếu lấy đi cùng một lượng ở mỗi bên thì cân vẫn thăng bằng.",
+      "game": "Cân bằng hai vế",
+      "goal": "Ba túi giống nhau, mỗi túi có cùng số bi, cộng 4 viên rời thì cân với 19 viên. Bỏ qua khối lượng vỏ túi. Các viên bi nặng như nhau.",
+      "paper": "Vẽ 3 túi và 4 chấm bên trái, 19 chấm bên phải. Gạch 4 chấm ở mỗi bên rồi chia đều phần còn lại.",
+      "question": "Nếu có tới 22 viên ở bên phải thì mỗi túi đựng bao nhiêu?",
+      "answer": "Bớt 4 còn 18. Chia cho 3 túi được 6 viên mỗi túi."
+    },
+    "en": {
+      "date": "9th century",
+      "title": "Three mystery bags",
+      "hook": "Can you tell how many marbles are in each bag without opening one?",
+      "first": "At a centre of scholarship in Baghdad known as the House of Wisdom, Al-Khwarizmi studied maths and astronomy. When writing about algebra he had practical needs in mind, like dividing property, trading and measuring land.",
+      "second": "He described problems in words. In our new puzzle a balance represents two equal amounts. Take the same amount from both sides and they stay equal.",
+      "game": "Balance both sides",
+      "goal": "Three bags with equal numbers of marbles plus 4 loose marbles balance 19 marbles. The marbles weigh the same. Ignore the bags’ weight.",
+      "paper": "Draw three bags and four dots opposite 19 dots. Cross out four dots on each side and share the rest equally.",
+      "question": "What if there were 22 marbles on the right?",
+      "answer": "Take away 4 to leave 18. Divide among 3 bags for 6 marbles each."
+    },
+    "preview": 2
+  },
+  {
+    "id": "bhaskara",
+    "name": "Bhāskara II",
+    "era": "medieval",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/",
+        "label": "MacTutor · Bhaskara II"
+      }
+    ],
+    "vi": {
+      "date": "Thế kỉ XII",
+      "title": "Một phép nhân, hai lối đi",
+      "hook": "Nếu quên mất 13 × 7, em có thể nhờ những phép nhân dễ hơn giúp mình không?",
+      "first": "Trong cuốn Līlāvatī ở Ấn Độ, Bhāskara II trình bày nhiều cách tính, trong đó có hai cách nhân. Ông còn dành riêng sự chú ý cho việc nhân một số với chính nó.",
+      "second": "Mình cũng thử tìm hai đường tới cùng một đáp án. Đây là cách chơi mới với những viên gạch màu. Em có thể tách 13 thành 10 và 3, hoặc thành 8 và 5. Khi đường chia di chuyển, có viên gạch nào biến mất không?",
+      "game": "Bức tường hai màu",
+      "goal": "Có 7 hàng, mỗi hàng 13 viên. Dịch đường chia rồi so hai tổng.",
+      "paper": "Kẻ hình chữ nhật 13 × 7 ô. Cắt dọc theo cột thứ 10 rồi tính số ô ở hai mảnh.",
+      "question": "Nếu tách thành 6 và 7 cột thì sao?",
+      "answer": "6 × 7 + 7 × 7 = 42 + 49 = 91. Cùng một bức tường!"
+    },
+    "en": {
+      "date": "12th century",
+      "title": "One product, two paths",
+      "hook": "If 13 × 7 slips your mind, can easier products come to the rescue?",
+      "first": "In India, Bhāskara II described several calculation techniques in his book Līlāvatī, including two ways to multiply. He even paid special attention to multiplying a number by itself.",
+      "second": "Let us find two paths to one answer in a new puzzle with coloured bricks. Split 13 into 10 and 3, or into 8 and 5. As the dividing line moves, does a single brick disappear?",
+      "game": "The two-colour wall",
+      "goal": "There are 7 rows of 13 bricks. Move the dividing line and compare the sums.",
+      "paper": "Draw a 13 by 7 grid. Cut after the tenth column and count the squares in each piece.",
+      "question": "What if you split it into 6 and 7 columns?",
+      "answer": "6 × 7 + 7 × 7 = 42 + 49 = 91. The very same wall!"
+    },
+    "preview": 1
+  },
+  {
+    "id": "fibonacci",
+    "name": "Fibonacci",
+    "era": "medieval",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "label": "MacTutor · Fibonacci"
+      }
+    ],
+    "vi": {
+      "date": "1202",
+      "title": "Một lớp học bên bến cảng",
+      "hook": "Mua ba quả táo hết hai xu. Nếu mua cả tá mà giá mỗi quả vẫn thế, em trả bao nhiêu?",
+      "first": "Leonardo xứ Pisa còn được gọi là Fibonacci. Cha ông làm việc với các thương nhân ở cảng Béjaïa, nay thuộc Algeria. Ở đó, Leonardo học toán. Những chuyến đi giúp ông nhìn thấy nhiều cách tính khác nhau.",
+      "second": "Năm 1202, ông viết Liber abaci, giới thiệu cho độc giả cách tính với hệ chữ số Ấn Độ – Ả Rập. Hãy tưởng tượng em đang giúp một người bán trái cây. Bí quyết lần này là giữ nguyên giá của mỗi nhóm ba quả.",
+      "game": "Quầy táo ở cảng",
+      "goal": "Mỗi giỏ có 3 quả và giá 2 xu. Đặt đủ 12 quả lên quầy rồi tính tiền.",
+      "paper": "Khoanh 12 chấm thành từng nhóm 3. Đặt 2 đồng xu giấy bên cạnh mỗi nhóm.",
+      "question": "Có 10 xu thì mua được bao nhiêu quả?",
+      "answer": "10 xu mua 5 giỏ, mỗi giỏ 3 quả, cả thảy 15 quả."
+    },
+    "en": {
+      "date": "1202",
+      "title": "School by the harbour",
+      "hook": "Three apples cost two coins. What does a dozen cost at the same rate?",
+      "first": "The father of Leonardo of Pisa, known as Fibonacci, worked with merchants in the port of Béjaïa in present-day Algeria. Leonardo studied maths there. Travelling introduced him to different ways of calculating.",
+      "second": "In 1202 he wrote Liber abaci, introducing readers to calculation with Hindu-Arabic numerals. Imagine helping a fruit seller. Keep the price of each group of three the same.",
+      "game": "Harbour market",
+      "goal": "Each basket holds 3 apples and costs 2 coins. Put 12 apples on the counter, then work out the bill.",
+      "paper": "Circle 12 dots in groups of three. Put two paper coins beside each group.",
+      "question": "How many apples will 10 coins buy?",
+      "answer": "Ten coins buy five baskets of three, or 15 apples."
+    },
+    "preview": 3
+  },
+  {
+    "id": "yang-hui",
+    "name": "Dương Huy",
+    "era": "medieval",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui/",
+        "label": "MacTutor · Yang Hui"
+      }
+    ],
+    "vi": {
+      "date": "Thế kỉ XIII",
+      "title": "Ô vuông có phép màu?",
+      "hook": "Chín con số có thể xếp sao cho cộng ngang, dọc hay chéo đều được cùng một kết quả không?",
+      "first": "Trong các sách toán ở Trung Hoa, Dương Huy đã giới thiệu những bảng số kì thú. Có bảng chỉ có ba hàng, có bảng lớn hơn nhiều. Ông xem chúng là cách khơi gợi trí tò mò về các con số.",
+      "second": "Ngày nay, ta gọi bảng đặc biệt ấy là ma phương. Trong trò chơi này, mỗi số từ 1 đến 9 chỉ xuất hiện một lần. Một ô bị che mất. Hãy dùng hàng đã đủ số làm manh mối.",
+      "game": "Giải cứu ô giữa",
+      "goal": "Cộng hàng trên trước. Tìm số ở tâm sao cho hàng giữa có cùng tổng, rồi kiểm tra cả hai đường chéo.",
+      "paper": "Viết ba hàng 8 1 6, 3 ? 7 và 4 9 2. Tìm số thiếu rồi kiểm tra cả ba cột.",
+      "question": "Vì sao hai ô đối diện qua tâm luôn cộng thành 10?",
+      "answer": "Mỗi đường thẳng qua tâm có tổng 15, trong đó ô tâm là 5. Hai ô còn lại phải có tổng 10."
+    },
+    "en": {
+      "date": "13th century",
+      "title": "A square with magical powers?",
+      "hook": "Can you arrange nine numbers so every row, column and diagonal adds to the same total?",
+      "first": "In his mathematical writings in China, Yang Hui shared intriguing number grids. Some had just three rows while others were much larger. He saw them as a way to spark curiosity about numbers.",
+      "second": "Today we call such a grid a magic square. In this puzzle each number from 1 to 9 appears once. One cell is hidden. Use a complete row as your clue.",
+      "game": "Rescue the centre",
+      "goal": "Add the top row. Find the centre that gives the middle row the same total, then check both diagonals.",
+      "paper": "Write rows 8 1 6, 3 ? 7 and 4 9 2. Fill the gap and check all three columns.",
+      "question": "Why do opposite cells across the centre always add to 10?",
+      "answer": "Each line through the centre totals 15, including the middle 5. The other two cells must add to 10.",
+      "name": "Yang Hui"
+    },
+    "preview": 1
+  },
+  {
+    "id": "pascal",
+    "name": "Blaise Pascal",
+    "era": "earlyModern",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/",
+        "label": "MacTutor · Blaise Pascal"
+      }
+    ],
+    "vi": {
+      "date": "1642",
+      "title": "Khi bánh xe biết nhớ một",
+      "hook": "Nếu chỉ có các chữ số từ 0 đến 9 trên mỗi bánh xe, làm sao chiếc máy đi từ 19 sang 20?",
+      "first": "Ở Pháp, cha của Blaise Pascal phải làm nhiều phép tính trong công việc thu thuế. Từ năm 1642, Pascal bắt tay vào chế tạo một chiếc máy tính cơ học để giúp cha. Công việc kéo dài nhiều năm.",
+      "second": "Thử hình dung mỗi hàng số có một bánh xe. Khi bánh đơn vị đi hết một vòng, nó đẩy bánh chục tiến thêm một nấc. Máy hai bánh dưới đây minh họa ý tưởng nhớ một bằng cách đếm từng bước.",
+      "game": "Vượt qua số 19",
+      "goal": "Máy đang chỉ 18. Thêm 5 đơn vị, mỗi lần quan sát cả hai bánh số.",
+      "paper": "Viết 18, 19, 20, 21, 22, 23. Khoanh bước mà cả hai chữ số cùng thay đổi.",
+      "question": "Nếu máy có ba bánh và đang chỉ 099, thêm 1 sẽ ra sao?",
+      "answer": "Hai bánh bên phải cùng về 0 và bánh trăm nhích lên 1. Ta được 100."
+    },
+    "en": {
+      "date": "1642",
+      "title": "A wheel that remembers",
+      "hook": "With only the digits 0 to 9 on each wheel, how can a machine move from 19 to 20?",
+      "first": "In France, Blaise Pascal’s father had many calculations to make as a tax official. In 1642 Pascal began working on a mechanical calculator to help him. It took years of work.",
+      "second": "Imagine a wheel for each place. When the ones wheel completes a turn it nudges the tens wheel forward one step. This two-wheel model shows how carrying works.",
+      "game": "Past nineteen",
+      "goal": "Start at 18 and add 5 ones. Watch both wheels as you go.",
+      "paper": "Write 18, 19, 20, 21, 22, 23. Circle the step when both digits change.",
+      "question": "On a three-wheel machine what happens when you add 1 to 099?",
+      "answer": "The two right wheels return to 0 and the hundreds wheel advances to 1. You get 100."
+    },
+    "preview": 2
+  },
+  {
+    "id": "newton",
+    "name": "Isaac Newton",
+    "era": "earlyModern",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+        "label": "MacTutor · Isaac Newton"
+      },
+      {
+        "url": "https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms",
+        "label": "OpenStax · Dispersion, the rainbow and prisms"
+      }
+    ],
+    "vi": {
+      "date": "Thế kỉ XVII",
+      "title": "Dải màu trong nắng trắng",
+      "hook": "Một vệt nắng đi vào miếng thủy tinh. Vì sao ở phía bên kia lại hiện ra cả một dải màu?",
+      "first": "Isaac Newton cho một chùm nắng hẹp đi qua lăng kính, một khối thủy tinh có các mặt nghiêng. Trên màn hứng sáng, các màu hiện ra ở những vị trí khác nhau. Ông nhận ra trong ánh sáng trắng vốn có nhiều thành phần màu.",
+      "second": "Các tia màu đổi hướng khác nhau khi qua lăng kính. Sau khi ra khỏi kính, càng đi xa, chúng càng cách nhau. Ta dùng một hình vẽ có ô lưới để đo sự thay đổi ấy.",
+      "game": "Kéo màn hứng sáng",
+      "goal": "Trong hình minh họa, hai tia ngoài cùng cách nhau 1 ô ở vạch đầu. Di chuyển màn xa gấp đôi rồi gấp ba tính từ điểm tách tia. Đây là mô hình hình học đã giản lược.",
+      "paper": "Vẽ hai tia từ một điểm. Sau mỗi 3 ô sang phải, tia thứ nhất đi xuống 1 ô, tia kia đi xuống 2 ô. Đo khoảng cách dọc ở cột 3, 6 và 9.",
+      "question": "Nếu màn ở xa gấp bốn thì dải màu rộng mấy ô?",
+      "answer": "Bốn ô trong mô hình này. Hai tia thẳng tách xa thêm một ô sau mỗi khoảng như nhau."
+    },
+    "en": {
+      "date": "17th century",
+      "title": "Colours inside sunlight",
+      "hook": "A narrow beam enters a piece of glass. Why is there a whole band of colours on the other side?",
+      "first": "Isaac Newton passed a narrow beam of sunlight through a prism, a piece of glass with sloping faces. Colours appeared at different positions on a screen. He realised that white light already contains many colours.",
+      "second": "The colours change direction by different amounts in the prism. Once they emerge they spread farther apart as they travel. A grid lets us measure that change.",
+      "game": "Move the screen",
+      "goal": "In this simplified geometry model the outer rays are one square apart at the first marker. Move the screen twice and then three times as far from the split.",
+      "paper": "Draw two rays from one point. For every 3 squares across, go down 1 on the first ray and 2 on the second. Measure the gap at columns 3, 6 and 9.",
+      "question": "What happens at four times the distance?",
+      "answer": "The band is four squares wide in this model. The gap grows by one square for every equal step."
+    },
+    "preview": 3
+  },
+  {
+    "id": "euler",
+    "name": "Leonhard Euler",
+    "era": "earlyModern",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
+        "label": "MacTutor · Leonhard Euler"
+      },
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Topology_in_mathematics/",
+        "label": "MacTutor · A history of topology"
+      }
+    ],
+    "vi": {
+      "date": "1736",
+      "title": "Bảy cây cầu và một cuộc dạo chơi",
+      "hook": "Em có thể đi qua cả bảy cây cầu, mỗi cầu đúng một lần, nếu được chọn chỗ xuất phát và chỗ dừng không?",
+      "first": "Ở thành phố Königsberg có bốn vùng đất nối với nhau bằng bảy cây cầu. Năm 1736, Leonhard Euler công bố lời giải cho câu hỏi hóc búa về chuyến đi bộ ấy. Điều bất ngờ là chẳng cần biết cầu dài bao nhiêu.",
+      "second": "Mỗi lần tới một vùng đất rồi rời đi, em dùng hai đầu cầu. Chỉ nơi bắt đầu và nơi kết thúc mới có thể còn lẻ một đầu cầu. Hãy tự đi trên sơ đồ. Đến lúc mắc kẹt, thử đếm các đầu cầu.",
+      "game": "Chọn cầu để đi",
+      "goal": "Bắt đầu ở A. Chọn tên cầu để qua vùng kế bên. Cầu đã đi sẽ mờ đi. Thử các lối khác nhau hoặc dùng nút đếm để kiểm tra xem có lối nào đi hết không.",
+      "paper": "Vẽ bốn điểm. Nối A với B hai lần, A với C hai lần, rồi nối D với từng điểm A, B, C một lần. Đếm số đường chạm mỗi điểm.",
+      "question": "Nếu có hai nơi có số đầu cầu lẻ thì chúng phải đóng vai trò gì trong một đường đi qua mỗi cầu đúng một lần?",
+      "answer": "Một nơi là điểm đầu, nơi kia là điểm cuối. Các nơi khác đều có đủ cặp vào và ra."
+    },
+    "en": {
+      "date": "1736",
+      "title": "Seven bridges and a walk",
+      "hook": "Can you cross all seven bridges exactly once if you get to choose where to start and stop?",
+      "first": "In Königsberg seven bridges linked four areas of land. In 1736 Leonhard Euler published his solution to a tricky walking puzzle. The surprising part is that he never needed the lengths of the bridges.",
+      "second": "Each visit through a place uses two bridge ends, one in and one out. Only the start and finish can have an odd end left over. Try walking on the map. When you get stuck, count the ends.",
+      "game": "Pick a bridge",
+      "goal": "Start at A. Choose a bridge to reach the next area. Used bridges fade. Try different walks or count the ends to decide whether any walk could work.",
+      "paper": "Mark four points. Draw two lines from A to B, two from A to C and one from D to each of A, B and C. Count the lines touching each point.",
+      "question": "If two places have odd numbers of bridge ends, what must they be in a walk using each bridge once?",
+      "answer": "One must be the start and the other the finish. Every other place has matching entries and exits."
+    },
+    "preview": 0
+  },
+  {
+    "id": "gauss",
+    "name": "Carl Friedrich Gauss",
+    "era": "earlyModern",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/",
+        "label": "MacTutor · Carl Friedrich Gauss"
+      }
+    ],
+    "vi": {
+      "date": "Thế kỉ XVIII",
+      "title": "Đôi bạn ở hai đầu hàng",
+      "hook": "Nếu phải cộng từ 1 đến 10, em sẽ bắt đầu từ đâu? Thử nhìn hai đầu hàng cùng một lúc.",
+      "first": "Một giai thoại về thời đi học của Carl Friedrich Gauss kể rằng cậu bé đã khiến thầy giáo ngạc nhiên khi cộng một dãy số rất nhanh. Có phiên bản kể dãy ấy chạy từ 1 đến 100. Các chi tiết của câu chuyện có thể khác nhau, còn mẹo ghép đôi thì em tự kiểm tra được.",
+      "second": "Lấy số bé nhất ghép với số lớn nhất. Cặp tiếp theo có một số tăng 1 và một số giảm 1. Liệu tổng của từng cặp có giữ nguyên không?",
+      "game": "Kéo hai đầu lại gần",
+      "goal": "Ghép 1 với 10, rồi 2 với 9. Tìm tổng của cả mười thẻ mà không bỏ sót hay dùng lại thẻ nào.",
+      "paper": "Viết các số từ 1 đến 10 trên giấy. Nối hai đầu bằng cung tròn rồi dịch dần vào giữa.",
+      "question": "Nếu dãy chạy từ 1 tới 9 thì xử lí thẻ lẻ thế nào?",
+      "answer": "Bốn đôi cùng có tổng 10. Thẻ 5 ở giữa đứng riêng, nên tổng là 40 + 5 = 45."
+    },
+    "en": {
+      "date": "18th century",
+      "title": "Partners at opposite ends",
+      "hook": "Where would you start adding 1 through 10? Try looking at both ends at once.",
+      "first": "A school story about Carl Friedrich Gauss says he surprised his teacher by adding a long list of numbers very quickly. One version uses 1 through 100. Details of the tale vary, but you can test the pairing trick for yourself.",
+      "second": "Match the smallest number with the largest. In the next pair one number grows by 1 and the other shrinks by 1. Will the sum stay the same?",
+      "game": "Meet in the middle",
+      "goal": "Pair 1 with 10, then 2 with 9. Find the sum of all ten cards without missing or reusing any.",
+      "paper": "Write 1 to 10. Draw arcs joining opposite ends, working inwards.",
+      "question": "What if the numbers run from 1 to 9?",
+      "answer": "Four pairs each make 10. The middle card, 5, stands alone. The sum is 40 + 5 = 45."
+    },
+    "preview": 4
+  },
+  {
+    "id": "ada-lovelace",
+    "name": "Ada Lovelace",
+    "era": "modern",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lovelace/",
+        "label": "MacTutor · Ada Lovelace"
+      }
+    ],
+    "vi": {
+      "date": "1843",
+      "title": "Máy dệt và những con số",
+      "hook": "Nếu một chiếc máy có thể dệt hoa lá theo chỉ dẫn trên thẻ, liệu nó có thể làm theo thẻ để tính toán không?",
+      "first": "Ada Lovelace dịch một bài viết về Máy Phân tích do Charles Babbage thiết kế. Bà bổ sung nhiều ghi chú để giải thích cách ra lệnh cho chiếc máy. Bà còn so sánh công việc của máy với khung dệt dùng thẻ đục lỗ để tạo hoa văn.",
+      "second": "Em thử điều khiển một khung dệt tưởng tượng. Thay vì chỉ từng ô một, hãy tạo một mẫu nhỏ rồi bảo máy lặp lại. Hãy xem dải vải dài lên sau mỗi lần lặp.",
+      "game": "Thẻ lệnh dệt khăn",
+      "goal": "Một mẫu gồm hai ô xanh rồi một ô vàng. Dệt 4 lần mẫu đó. Em cần mấy ô vàng?",
+      "paper": "Vẽ ba ô xanh, xanh, vàng. Chép cả nhóm thêm ba lần. Đếm riêng từng màu.",
+      "question": "Muốn khăn có 18 ô thì phải lặp mấy lần?",
+      "answer": "Mỗi mẫu dài 3 ô. Lặp 6 lần được 18 ô, trong đó có 6 ô vàng."
+    },
+    "en": {
+      "date": "1843",
+      "title": "A loom for numbers",
+      "hook": "If a loom can weave flowers by following instructions on cards, could a machine follow cards to calculate?",
+      "first": "Ada Lovelace translated an article about Charles Babbage’s design for the Analytical Engine. She added extensive notes explaining how to give the machine instructions. She compared its work to a loom making patterns with punched cards.",
+      "second": "Try commanding an imaginary loom. Give it one small pattern and tell it to repeat instead of describing every stitch. Watch the cloth grow with each instruction.",
+      "game": "Weave a scarf",
+      "goal": "The pattern is two green squares and one gold square. Weave it four times. How many gold squares will you need?",
+      "paper": "Draw green, green, gold. Copy that whole group three more times. Count each colour.",
+      "question": "How many repeats for a scarf of 18 squares?",
+      "answer": "Each pattern is 3 squares long. Six repeats give 18 squares, including 6 gold ones."
+    },
+    "preview": 3
+  },
+  {
+    "id": "emmy-noether",
+    "name": "Emmy Noether",
+    "era": "modern",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+        "label": "MacTutor · Emmy Noether"
+      }
+    ],
+    "vi": {
+      "date": "1919",
+      "title": "Điều gì vẫn giữ nguyên?",
+      "hook": "Xoay một quân cờ, lật nó rồi chuyển sang chỗ khác. Có điều gì vẫn đúng sau từng ấy thay đổi?",
+      "first": "Ở Göttingen, Emmy Noether từng phải giảng những lớp được thông báo dưới tên đồng nghiệp David Hilbert vì bà chưa được phép đứng lớp dưới tên mình. Đến năm 1919, bà mới được cấp phép giảng dạy ở đó.",
+      "second": "Một kết quả nổi tiếng của bà nối tính đối xứng với các định luật bảo toàn trong vật lí. Trò lát bàn này mượn một câu hỏi đơn giản hơn nhiều. Dù đặt quân đô-mi-nô ở đâu, nó luôn che một ô màu đậm và một ô màu nhạt. Em dùng điều đó để giải đố nhé.",
+      "game": "Bàn cờ khuyết góc",
+      "goal": "Bàn 4 × 4 mất hai góc đối diện. Mỗi quân che hai ô chung cạnh. Hãy thử đặt vài quân rồi đếm màu. Bảy quân có thể phủ kín phần còn lại không?",
+      "paper": "Tô xen kẽ bàn 4 × 4. Cắt hai góc đối diện rồi đếm riêng từng màu. So với số ô mỗi màu mà 7 quân cần.",
+      "question": "Nếu bỏ hai ô sát nhau ở đầu hàng trên thì sao?",
+      "answer": "Lát một quân ngang vào hai ô còn lại của hàng ấy. Ba hàng dưới mỗi hàng đặt hai quân ngang, vừa đủ 7 quân."
+    },
+    "en": {
+      "date": "1919",
+      "title": "What stays the same?",
+      "hook": "Turn a tile, flip it and move it. What stays true through every change?",
+      "first": "In Göttingen, Emmy Noether once taught classes advertised under her colleague David Hilbert’s name because she could not yet teach under her own. She finally received permission there in 1919.",
+      "second": "Her famous theorem connects symmetry and conservation laws in physics. This tiling puzzle borrows a much simpler question. Wherever a domino goes, it covers one dark and one light square. Can you use that fact to solve the puzzle?",
+      "game": "Missing corners",
+      "goal": "Remove opposite corners of a 4 by 4 board. A domino covers two squares sharing an edge. Place a few and count colours. Can seven cover the remaining board?",
+      "paper": "Shade alternating squares on a 4 by 4 board. Cut off opposite corners. Compare the colour counts with what seven dominoes need.",
+      "question": "What if you remove two neighbouring squares at the start of the top row?",
+      "answer": "Lay one domino across the rest of that row and two across each of the three rows below. Seven fit exactly."
+    },
+    "preview": 2
+  },
+  {
+    "id": "katherine-johnson",
+    "name": "Katherine Johnson",
+    "era": "modern",
+    "sources": [
+      {
+        "url": "https://www.nasa.gov/history/katherine-johnson-biography/",
+        "label": "NASA · Katherine Johnson"
+      }
+    ],
+    "vi": {
+      "date": "1962",
+      "title": "Kiểm tra trước giờ phóng",
+      "hook": "Máy tính đã đưa ra kết quả. Tại sao phi hành gia còn muốn một người tính lại?",
+      "first": "Năm 1962, NASA chuẩn bị chuyến bay vòng quanh Trái Đất của John Glenn. Máy tính điện tử đã tính đường bay của tàu Friendship 7. Trước lúc cất cánh, Glenn muốn Katherine Johnson kiểm tra những con số đó.",
+      "second": "Bà làm lại các phép tính với máy tính cơ học để bàn. Em hãy thử vai người kiểm tra trong một chuyến bay tưởng tượng trên lưới ô vuông. Các con số trong trò chơi do Lemonmath đặt ra. Tàu thật đi theo quỹ đạo phức tạp hơn nhiều.",
+      "game": "Phòng kiểm tra đường bay",
+      "goal": "Mỗi phút, tàu đồ chơi đi 2 ô sang phải và 1 ô lên trên. Máy báo sau 4 phút tàu ở (8, 5). Đi từng phút để kiểm tra.",
+      "paper": "Vẽ trục ngang và dọc. Bắt đầu tại (0, 0), lặp lệnh sang phải 2, lên 1 đúng bốn lần.",
+      "question": "Lúc nào tàu tới độ cao 5 ô và khi đó nó ở đâu?",
+      "answer": "Sau 5 phút, tàu tới (10, 5). Máy ban đầu đã ghép hai kết quả ở hai thời điểm khác nhau."
+    },
+    "en": {
+      "date": "1962",
+      "title": "A check before launch",
+      "hook": "The computer had an answer. Why would an astronaut ask someone to calculate it again?",
+      "first": "In 1962 NASA was preparing John Glenn’s flight around Earth. Electronic computers had calculated the path of Friendship 7. Before launch Glenn wanted Katherine Johnson to check the numbers.",
+      "second": "She worked through the calculations on a mechanical desktop calculator. Take the job of checker on an imaginary grid flight. Lemonmath made up these numbers. A real orbit is much more complex.",
+      "game": "Flight check",
+      "goal": "Every minute a toy ship moves 2 squares right and 1 up. The computer reports (8, 5) after 4 minutes. Check one minute at a time.",
+      "paper": "Draw horizontal and vertical axes. Start at (0, 0) and repeat two right, one up exactly four times.",
+      "question": "When does the ship reach a height of 5 squares, and where is it?",
+      "answer": "After 5 minutes it reaches (10, 5). The computer mixed results from two different times."
+    },
+    "preview": 3
+  },
+  {
+    "id": "maryam-mirzakhani",
+    "name": "Maryam Mirzakhani",
+    "era": "modern",
+    "sources": [
+      {
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Mirzakhani/",
+        "label": "MacTutor · Maryam Mirzakhani"
+      },
+      {
+        "url": "https://news.stanford.edu/stories/2017/07/maryam-mirzakhani-stanford-mathematician-and-fields-medal-winner-dies",
+        "label": "Stanford University · Maryam Mirzakhani"
+      }
+    ],
+    "vi": {
+      "date": "2014",
+      "title": "Đường đi của viên bi",
+      "hook": "Bi đập vào thành bàn rồi nảy đi. Nếu có thể nhìn xuyên qua thành bàn, em có đoán được nơi nó tới không?",
+      "first": "Hồi nhỏ ở Iran, Maryam Mirzakhani thích tưởng tượng và kể chuyện. Khi trở thành nhà toán học, bà thường trải những tờ giấy lớn, vẽ hình và ghi công thức quanh hình. Năm 2014, bà là người phụ nữ đầu tiên nhận Huy chương Fields.",
+      "second": "Trong các bài toán bà cùng đồng nghiệp tìm hiểu có cả đường đi của bi trên bàn hình đa giác. Ta thử một bàn chữ nhật nhỏ. Hãy tưởng tượng gắn một bản sao lật ngược của bàn bên kia thành. Đường gấp khúc bỗng biến thành một đường thẳng!",
+      "game": "Chiếc bàn trong gương",
+      "goal": "Bi đi chéo từ góc dưới trái, mỗi bước sang phải 1 ô và lên 1 ô. Khi chạm cạnh trên thì đổi hướng dọc. Bàn rộng 6 ô, cao 4 ô. Bi tới cạnh phải ở độ cao nào?",
+      "paper": "Vẽ hai hình chữ nhật 6 × 4 chồng lên nhau và chung một cạnh. Vẽ đường chéo từ (0, 0) đến (6, 6), rồi gập giấy theo cạnh chung.",
+      "question": "Nếu bàn chỉ rộng 5 ô, cao vẫn là 4 ô thì sao?",
+      "answer": "Bi đi tới đỉnh ở bước 4 rồi xuống 1 ô. Nó gặp cạnh phải ở độ cao 3 ô."
+    },
+    "en": {
+      "date": "2014",
+      "title": "A bouncing ball",
+      "hook": "A ball hits the rail and bounces. Could looking through the rail help you predict where it goes?",
+      "first": "As a child in Iran, Maryam Mirzakhani loved making up stories. As a mathematician she spread out large sheets of paper, drawing pictures and writing formulas around them. In 2014 she became the first woman to receive the Fields Medal.",
+      "second": "Among the questions she and her collaborators studied were paths of billiard balls on polygonal tables. Try a little rectangle. Imagine a reflected copy of the table beyond the rail. The bent path becomes a straight line!",
+      "game": "Mirror table",
+      "goal": "The ball starts at bottom left, moving one square right and one up at each step. At the top it reverses its vertical direction. The table is 6 wide and 4 high. How high does it hit the right edge?",
+      "paper": "Draw two 6 by 4 rectangles sharing a horizontal edge. Draw the line from (0, 0) to (6, 6), then fold on the shared edge.",
+      "question": "What if the table were 5 squares wide and still 4 high?",
+      "answer": "The ball reaches the top on step 4, then drops one square. It hits the right edge at height 3."
+    },
+    "preview": 3
+  }
+]
