@@ -201,6 +201,7 @@ const privacyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].privacy);
 const termsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].terms);   // terms for teachers (My classes)
 const contactDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].contact);
 const aiDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].ai);   // Learning maths with AI (content/<lang>/learning-with-ai.md)
+const historyTasksDir = (lang) => px.join(historyDir(lang), lang === 'vi' ? 'thu-thach' : 'challenges');
 const historyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].history);   // A history of maths (content/<lang>/history-of-maths.md, 17/12/2026)
 const paperDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].paper);
 const parentsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].parents);
@@ -394,13 +395,13 @@ function formulasPage(lang) {
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.fcTitle + ' | ' + site.name, description: T.fcLead, body, math: true,
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.fcTitle, url: abs(d) }])] }), isoDay(gitDate('data/formulas.json')));
 }
-function loadPage(lang, name) {
+function loadPage(lang, name, options = {}) {
   const rel = 'content/' + lang + '/' + name + '.md';
   const file = path.join(ROOT, rel);
   if (!fs.existsSync(file)) { fail('thiếu file ' + rel); return null; }
   const { meta, body } = parseFront(fs.readFileSync(file, 'utf8'), rel);
   try {
-    return { meta, rendered: render(body, { marked, katex, lang, warn: (m) => warn(rel + ': ' + m) }), modified: isoDay(gitDate(rel)) };
+    return { meta, rendered: render(body, { ...options, marked, katex, lang, warn: (m) => warn(rel + ': ' + m) }), modified: isoDay(gitDate(rel)) };
   } catch (e) { fail(rel + ': ' + e.message); return null; }
 }
 
@@ -1374,6 +1375,7 @@ function lessonPage(lang, ls) {
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
+    historyLessonLink(lang, d, ls.id) +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
     (isPaper ? '' : '<p class="ai-tip">🤖 ' + esc(T.aiTip) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiTipLink) + ' →</a></p>\n') +
     '</article>\n' + pager;
@@ -1525,22 +1527,43 @@ const HIST_TEXT = {
   vi: { nav: 'Lịch sử Toán học', by: 'Lemonmath', mins: (n) => n + ' phút đọc', type: 'bài đọc lịch sử toán học' },
   en: { nav: 'History of maths', by: 'Lemonmath', mins: (n) => n + ' min read', type: 'history of mathematics reading' }
 };
-function historyPage(lang, page) {
-  const T = UI[lang], H = HIST_TEXT[lang], d = historyDir(lang), alt = historyDir(other(lang)), r = page.rendered, meta = page.meta;
+// Each challenge has one lesson link. Index these before rendering lessons so the links work both ways.
+const historyLinks = { vi: new Map(), en: new Map() };
+function indexHistoryTasks(lang, page) {
+  const sections = page.rendered.html.split(/<h2 id="/).slice(1, page.rendered.headings.length + 1);
+  for (const [i, heading] of page.rendered.headings.entries()) {
+    const lesson = sections[i].match(/href="lesson:([^"]+)"/);
+    if (!lesson || historyLinks[lang].has(lesson[1])) fail('history-challenges: expected one distinct lesson for ' + heading.id);
+    else historyLinks[lang].set(lesson[1], heading);
+  }
+}
+function historyLessonLink(lang, d, lesson) {
+  const task = historyLinks[lang].get(lesson);
+  if (!task) return '';
+  return '<p class="ai-tip"><a href="' + relDir(d, historyTasksDir(lang)) + '#' + task.id + '">' +
+    (lang === 'vi' ? 'Thử thách lịch sử Toán học · ' : 'Maths history challenge · ') + task.html + ' →</a></p>';
+}
+function historyPage(lang, page, practice = false) {
+  const dir = practice ? historyTasksDir : historyDir;
+  const file = practice ? 'history-challenges.md' : 'history-of-maths.md';
+  const T = UI[lang], H = HIST_TEXT[lang], d = dir(lang), alt = dir(other(lang)), r = page.rendered, meta = page.meta;
   const date = meta.date || page.modified;
   const day = (x) => new Date(x + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   // reading time from the source text, formulas and link addresses left out (rendered formulas are long runs of tags)
-  const src = fs.readFileSync(path.join(ROOT, 'content', lang, 'history-of-maths.md'), 'utf8').replace(/^---[\s\S]*?\n---\n/, '').split(/\n## (?:Nguồn tham khảo|Sources)\n/)[0];
+  const src = fs.readFileSync(path.join(ROOT, 'content', lang, file), 'utf8').replace(/^---[\s\S]*?\n---\n/, '').split(/\n## (?:Nguồn tham khảo|Sources)\n/)[0];
   const words = src.replace(/\$\$[\s\S]*?\$\$|\$[^$\n]*\$/g, ' ').replace(/\]\([^)]*\)/g, ']').split(/\s+/).filter(Boolean).length;
   const toc = r.headings.length >= 3 ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((x) => '<li><a href="#' + x.id + '">' + x.html + '</a></li>').join('') + '</ol></nav>' : '';
-  const body = '<article class="lesson about hist-page" data-pagefind-body><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
+  const jump = practice ? '' : '<p class="history-jump"><a href="' + relDir(d, historyTasksDir(lang)) + '">' +
+    (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
+  const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
+  const body = '<article class="lesson about hist-page' + (practice ? ' hist-tasks' : '') + '" data-pagefind-body><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + parent + '</nav>\n' +
     '<h1>' + esc(meta.title) + '</h1>\n<p class="meta">' + esc(H.by) + (date ? ' · <time datetime="' + esc(date) + '">' + esc(day(date)) + '</time>' : '') + ' · ' + esc(H.mins(Math.max(5, Math.round(words / (lang === 'vi' ? 280 : 220)))))  /* Vietnamese counts syllables */ + '</p>\n' +
-    pageActions(lang, d) + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, 'content/' + lang + '/history-of-maths.md') + '\n</div></article>';
+    pageActions(lang, d) + jump + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, 'content/' + lang + '/' + file) + '\n</div></article>';
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
-    datePublished: date || undefined, dateModified: page.modified || date || undefined, mainEntityOfPage: abs(d), learningResourceType: H.type,
+    datePublished: date || undefined, dateModified: page.modified || date || undefined, mainEntityOfPage: abs(d), learningResourceType: practice ? 'Exercise' : H.type,
     author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || seoTitle(meta.title), description: meta.description, body, ogType: 'article', math: r.math > 0,
-    jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: meta.title, url: abs(d) }])] }), page.modified || date);
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || seoTitle(meta.title), description: meta.description, body, ogType: 'article', math: r.math > 0, styles: ['assets/history.css'],
+    jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, ...(practice ? [{ name: H.nav, url: abs(historyDir(lang)) }] : []), { name: meta.title, url: abs(d) }])] }), page.modified || date);
 }
 
 /*
@@ -2594,6 +2617,11 @@ async function main() {
   console.log('Loading bilingual lessons…');
   loadLessons();
   console.log(`Loaded ${lessons.length} lessons. Preparing bilingual questions…`);
+  const historyTasks = {};
+  for (const lang of LANGS) {
+    historyTasks[lang] = loadPage(lang, 'history-challenges', { foldHints: true });
+    if (historyTasks[lang]) indexHistoryTasks(lang, historyTasks[lang]);
+  }
   const about = {}, privacy = {}, terms = {}, contact = {}, aiGuide = {}, history = {};
   const paper = {}, parents = {}, week = {}, puzzle = {}, teach = {}, offline = {};
   LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); history[l] = loadPage(l, 'history-of-maths'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); puzzle[l] = loadPage(l, 'weekly-puzzle'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
@@ -2651,6 +2679,7 @@ async function main() {
     if (contact[lang]) aboutPage(lang, contact[lang], contactDir);
     if (aiGuide[lang]) aboutPage(lang, aiGuide[lang], aiDir);
     if (history[lang]) historyPage(lang, history[lang]);
+    if (historyTasks[lang]) historyPage(lang, historyTasks[lang], true);
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) { aboutPage(lang, parents[lang], parentsDir); PARENT_ARTICLES[lang].forEach((a) => parentArticlePage(lang, a)); }
     if (week[lang]) aboutPage(lang, week[lang], weekDir);

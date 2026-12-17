@@ -1,0 +1,34 @@
+/* Keep wrapped contents aligned with their list markers on small screens. */
+.hist-page .toc li a { display: block; }
+.hist-page h2 { scroll-margin-top: 6rem; }
+.hist-page .history-jump a {
+  display: block;
+  padding: .9rem 1rem;
+  background: var(--lvl-soft);
+  color: var(--lvl-ink);
+  font-weight: 800;
+  border-radius: 14px;
+}
+.hist-tasks .toc { border: 1px solid var(--line); background: var(--surface2); }
+.hist-tasks .toc li::marker { color: var(--lvl-ink); font-weight: 800; }
+.hist-tasks .toc a { padding: .45rem 0; }
+.hist-tasks .ex-sol.folded-hint summary { background: var(--lvl-soft); color: var(--lvl-ink); }
+.hist-tasks .box-exercise + p { font-size: .93em; }
+.hist-tasks .number-triangle {
+  width: fit-content;
+  margin: 1rem auto;
+  padding: .75rem 1rem;
+  background: var(--lvl-soft);
+  color: var(--lvl-ink);
+  font: 700 1.18rem/1.5 monospace;
+  letter-spacing: .18em;
+  border-radius: 12px;
+}
+@media screen and (min-width: 680px) {
+  .hist-tasks .toc ol { columns: 2; column-gap: 3rem; }
+  .hist-tasks .toc li { break-inside: avoid; }
+}
+@media print {
+  .hist-page .history-jump, .hist-tasks .box-exercise + p { display: none; }
+  .hist-tasks .number-triangle { color: black; break-inside: avoid; }
+}

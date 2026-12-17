@@ -94,6 +94,8 @@ $$13\cdot24=192+96+24=312.$$
 Điều thú vị: tách $13=8+4+1$ chính là viết $13$ trong hệ nhị phân, $1101$. Bên trong máy tính, phép nhân các số nhị phân cũng dựa trên đúng ý tưởng gấp đôi rồi cộng này.
 :::
 
+**Thử sức** · [Năm ổ bánh cho sáu người](thu-thach/#nam-o-banh-cho-sau-nguoi)
+
 ## Hy Lạp: từ "tính ra" đến "chứng minh"
 
 Các văn bản toán còn lại của Lưỡng Hà và Ai Cập phần lớn ghi cách làm cho từng bài cụ thể: làm thế này, rồi thế kia, sẽ ra đáp số. Người Hy Lạp cổ đặt thêm một câu hỏi mới: **vì sao** cách làm ấy luôn đúng? Từ câu hỏi đó sinh ra phép chứng minh, linh hồn của toán học ngày nay.
@@ -119,6 +121,8 @@ Cách tính trên chính là công thức độ dài cung tròn mà bạn học 
 
 Tên gọi không phải lúc nào cũng chỉ người tìm ra đầu tiên. Quan hệ $a^2=b^2+c^2$ mang tên Pythagoras, nhưng người Lưỡng Hà đã dùng nó từ trước, và nhà toán học Trung Hoa Lưu Huy cũng có cách chứng minh riêng.
 
+**Thử sức** · [Cắt dây cùng Euclid](thu-thach/#cat-day-cung-euclid) · [Vì sao phải gạch số 49?](thu-thach/#vi-sao-phai-gach-so-49) · [Một vòng bánh xe](thu-thach/#mot-vong-banh-xe)
+
 ## Trung Hoa: que tính, số âm và con số π
 
 Cuốn *Cửu chương toán thuật* (Chín chương về nghệ thuật tính toán) được nhiều thế hệ học giả biên soạn và thành sách vào thời nhà Hán, cách đây khoảng 2.000 năm. Sách gồm 246 bài toán lấy từ đời sống: đo ruộng, đắp đê, đổi lúa gạo, chia thuế. Chương 8 giải những bài mà ngày nay ta gọi là hệ phương trình bậc nhất, bằng cách xếp que tính thành bảng, và nêu cả quy tắc tính với **số âm**, nhiều thế kỉ trước khi số âm được dùng rộng rãi ở châu Âu.
@@ -141,6 +145,8 @@ Vậy có $23$ con gà và $12$ con thỏ.
 
 Bài toán này sang Việt Nam từ rất sớm. Sách *Cửu chương lập thành toán pháp* của Phạm Hữu Chung (1713) đã có bài gà và thỏ với 36 đầu, 100 chân. Đến sách *Bút toán chỉ nam* của Nguyễn Cẩn (1909), con thỏ được thay bằng con chó quen thuộc hơn với người Việt. Còn câu "Vừa gà vừa chó, bó lại cho tròn…" mà bạn thuộc lòng thì có lẽ ra đời muộn hơn nữa: bản ghi bằng thơ sớm nhất mà các nhà nghiên cứu tìm thấy là năm 1950. Bạn sẽ tự giải nó ở cuối bài.
 
+**Thử sức** · [Nắm sỏi của Tôn Tử](thu-thach/#nam-soi-cua-ton-tu) · [Có bao nhiêu đường tới ô thứ ba?](thu-thach/#co-bao-nhieu-duong-toi-o-thu-ba)
+
 ## Ấn Độ: số 0 và cách viết số của cả thế giới
 
 Mười chữ số từ 0 đến 9 cùng cách ghi theo hàng đơn vị, hàng chục, hàng trăm mà bạn dùng mỗi ngày được hoàn thiện ở Ấn Độ. Điều đặc biệt nhất là số 0 không chỉ để giữ chỗ trống, mà được coi là một **con số** thật sự, có thể đem cộng, trừ, nhân.
@@ -154,6 +160,8 @@ Năm 628, nhà thiên văn và toán học Brahmagupta viết cuốn *Brahmasphu
 Ông còn thử định nghĩa cả phép chia cho $0$, và cho rằng $0:0=0$. Điều này về sau được biết là không đúng; ngày nay ta nói phép chia cho $0$ không có nghĩa. Ngay cả người khổng lồ cũng có lúc sai, và toán học tiến lên được là nhờ thế hệ sau dám sửa. Những quy tắc dấu ấy, bạn gặp lại trong bài [Phép nhân số nguyên](lesson:multiplying-integers) ở lớp 6.
 
 Khoảng năm 1400, ở vùng Kerala miền nam Ấn Độ, Madhava còn tìm ra cách viết $\pi$ thành một tổng vô hạn, ý tưởng mà mãi về sau châu Âu mới biết đến.
+
+**Thử sức** · [Xóa nợ, số dư tăng hay giảm?](thu-thach/#xoa-no-so-du-tang-hay-giam)
 
 ## Baghdad: đại số và thuật toán
 
@@ -197,6 +205,8 @@ Chuyện kể rằng khoảng những năm 1780, một thầy giáo ở Đức b
 
 Nhưng nhà báo khoa học Brian Hayes đã lần ngược hơn một trăm phiên bản của câu chuyện và thấy bản cổ nhất, trong một bài viết tưởng nhớ Gauss, không hề nói thầy giao bài toán gì. Chi tiết "cộng từ 1 đến 100" và cách ghép cặp là do người đời sau thêm vào. Gauss vẫn là một thiên tài thật sự, nhưng câu chuyện nhắc ta một thói quen tốt của người học toán: kiểm tra nguồn trước khi tin.
 :::
+
+**Thử sức** · [Chia quà khi cuộc chơi dừng lại](thu-thach/#chia-qua-khi-cuoc-choi-dung-lai)
 
 ## Thế kỉ 19 và 20: táo bạo, chặt chẽ và những bài toán lớn
 
@@ -316,6 +326,8 @@ Vậy $F_{12}=144$.
 
 Cộng lại, $F_n=F_{n-1}+F_{n-2}$. Trong *Liber Abaci*, Fibonacci bắt đầu từ một cặp thỏ đã trưởng thành nên con số cuối năm của ông là $377$, chính là $F_{14}$ của dãy này.
 :::
+
+**[Làm tiếp 8 thử thách lịch sử Toán học →](thu-thach/)**
 
 ## Nguồn tham khảo
 

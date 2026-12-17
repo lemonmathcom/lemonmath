@@ -323,7 +323,8 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       const pts = pm ? pm[1].replace(',', '.') : '';
       out += '<section class="box box-exercise' + (PAPER ? ' paper-q' : '') + '" id="ex-' + exNo + '"' + (pts ? ' data-pts="' + pts + '"' : '') + '><div class="box-title">' + (PAPER && title ? '<span class="box-kind">' + esc(title) + '</span>' : '<span class="box-kind">' + EXERCISE[lang] + ' ' + exNo + '</span>' + (title ? ' ' + esc(title) : '')) +
         '</div><div class="box-body"><div class="ex-q">' + parse(q) + '</div>' +
-        (hint.trim() ? '<div class="ex-hint"><div class="ex-hint-t">' + HINTS[lang] + '</div>' + parse(hint) + '</div>' : '') +
+        (hint.trim() && opts.foldHints ? '<details class="ex-sol folded-hint"><summary>' + (lang === 'vi' ? 'Gợi ý' : 'Hint') + '</summary><div class="ex-hint">' + parse(hint) + '</div></details>' :
+          hint.trim() ? '<div class="ex-hint"><div class="ex-hint-t">' + HINTS[lang] + '</div>' + parse(hint) + '</div>' : '') +
         (sol.trim() ? '<details class="ex-sol"><summary>' + SOLUTION[lang] + '</summary><div class="ex-sol-b">' + parse(sol) + '</div></details>' : '') +
         '<div class="ex-write" aria-hidden="true"></div></div></section>';
       if (sol.trim()) apx += '<div class="pa-item"><b>' + (PAPER && title ? esc(title) : EXERCISE[lang] + ' ' + exNo) + '.</b>' + parse(sol) + '</div>';

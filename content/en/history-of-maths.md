@@ -94,6 +94,8 @@ $$13\times24=192+96+24=312.$$
 Here is the fun part: splitting $13=8+4+1$ is the same as writing $13$ in binary, $1101$. Inside a computer, multiplying binary numbers rests on exactly this idea of doubling and adding.
 :::
 
+**Try it** · [Five loaves for six people](challenges/#five-loaves-for-six-people)
+
 ## Greece: from "working it out" to "proving it"
 
 Most of the maths texts that survive from Mesopotamia and Egypt describe how to solve particular problems: do this, then that, and you get the answer. The ancient Greeks asked a new question: **why** does the method always work? From that question came proof, the heart of mathematics today.
@@ -119,6 +121,8 @@ This is the arc length formula from the Grade 9 lesson [Arc length](lesson:arc-l
 
 A name does not always tell you who found something first. The relationship $a^2=b^2+c^2$ is named after Pythagoras, but the Babylonians used it earlier, and the Chinese mathematician Liu Hui gave his own proof.
 
+**Try it** · [Cutting string with Euclid](challenges/#cutting-string-with-euclid) · [Why cross out 49?](challenges/#why-cross-out-49) · [One turn of a wheel](challenges/#one-turn-of-a-wheel)
+
 ## China: counting rods, negative numbers and π
 
 *The Nine Chapters on the Mathematical Art* was put together by several generations of scholars and took its final form under the Han dynasty, about 2,000 years ago. It contains 246 problems from everyday life: surveying fields, building dykes, exchanging grain, sharing out taxes. Chapter 8 solves what we now call simultaneous linear equations by setting out counting rods in a grid, and it gives rules for working with **negative numbers**, centuries before they were widely used in Europe.
@@ -141,6 +145,8 @@ So there are $23$ chickens and $12$ rabbits.
 
 This problem reached Vietnam early. A Vietnamese book from 1713, Phạm Hữu Chung's *Cửu chương lập thành toán pháp*, has a chickens-and-rabbits problem with 36 heads and 100 feet. In Nguyễn Cẩn's *Bút toán chỉ nam* (1909), the rabbits became dogs, which were more familiar to Vietnamese readers. The rhyme "Vừa gà vừa chó, bó lại cho tròn…" (chickens and dogs, bundled together) that Vietnamese children learn by heart probably came later still: the earliest written verse version researchers have found dates from 1950. You will solve it yourself at the end of this page.
 
+**Try it** · [Sun Zi’s handful of pebbles](challenges/#sun-zi-s-handful-of-pebbles) · [How many paths reach the third spot?](challenges/#how-many-paths-reach-the-third-spot)
+
 ## India: zero and the way the whole world writes numbers
 
 The ten digits from 0 to 9, written in place value with ones, tens and hundreds as you use them every day, were perfected in India. Most remarkable of all, zero was not just a gap-filler but a **number** in its own right, something you could add, subtract and multiply.
@@ -154,6 +160,8 @@ In 628, the astronomer and mathematician Brahmagupta wrote the *Brahmasphutasidd
 He even tried to define division by $0$, and said that $0\div0=0$. We now know that is not right: today we say division by $0$ has no meaning. Even giants make mistakes, and maths moves forward because later generations dare to correct them. You will meet these sign rules again in the Grade 6 lesson [Multiplying integers](lesson:multiplying-integers).
 
 Around 1400, in Kerala in southern India, Madhava found a way to write $\pi$ as an infinite sum, an idea Europe met only much later.
+
+**Try it** · [What happens when a debt disappears?](challenges/#what-happens-when-a-debt-disappears)
 
 ## Baghdad: algebra and algorithms
 
@@ -197,6 +205,8 @@ The story goes that in the 1780s a German schoolteacher told his class to add up
 
 But the science writer Brian Hayes traced more than a hundred versions of the story and found that the earliest, in a memoir written after Gauss's death, does not say what sum the teacher set at all. The "1 to 100" detail and the pairing trick were added by later storytellers. Gauss really was a genius, but the story is a reminder of a good habit for anyone doing maths: check the source before you believe it.
 :::
+
+**Try it** · [Sharing prizes when play stops](challenges/#sharing-prizes-when-play-stops)
 
 ## The 19th and 20th centuries: bold ideas, rigour and great problems
 
@@ -316,6 +326,8 @@ So $F_{12}=144$.
 
 Adding them, $F_n=F_{n-1}+F_{n-2}$. In *Liber Abaci*, Fibonacci started with a pair that was already adult, so his total at the end of the year was $377$, which is $F_{14}$ in this sequence.
 :::
+
+**[Try 8 more maths history challenges →](challenges/)**
 
 ## Sources
 
