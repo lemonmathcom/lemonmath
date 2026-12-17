@@ -1445,3 +1445,10 @@
     Promise.all(waits).then(function () { window.print(); });
   };
 })();
+
+/* UX2 TC5 (17/12/2026): the four footer groups start folded on phones (they are <details open> in the HTML, so computers and
+ * pages without scripts show every link). The footer is below the first screen, so nothing visible moves. */
+(function () {
+  if (!window.matchMedia || !window.matchMedia('(max-width: 640px)').matches) return;
+  Array.prototype.forEach.call(document.querySelectorAll('details.foot-col[open]'), function (x) { x.open = false; });
+})();

@@ -591,7 +591,7 @@
   }
 
   const canPrint = (count) => count > 0 && count <= printLimit;
-  const countLabel = (count) => T.count.replace('{count}', count);
+  const countLabel = (count) => T.count.replace('{count}', Number(count).toLocaleString(lang === 'vi' ? 'vi-VN' : 'en-GB'));   // 51.284 câu, not 51284 (17/12/2026)
 
   function sheetQuestions() {
     if (!canPrint(picked.size || matching.length)) return [];

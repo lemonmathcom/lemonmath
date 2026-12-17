@@ -10,7 +10,7 @@
     invalidTarget: (max) => 'Nhập điểm lớn hơn 0 và không quá ' + max + ', tối đa hai chữ số thập phân.',
     saved: 'Đã lưu mục tiêu.', failed: 'Chưa lưu được mục tiêu. Hãy thử lại.', expired: 'Ngày thi đã qua. Nhập ngày mới để tiếp tục.',
     examToday: 'Hôm nay là ngày thi.', noGoal: 'Nhập ngày thi và điểm mục tiêu để tạo lịch.',
-    remaining: (n) => 'Còn ' + n + ' ngày đến kỳ thi.',
+    remaining: (n) => 'Còn ' + n + ' ngày đến kì thi.',
     latest: 'Điểm thi thử gần nhất', goal: 'Mục tiêu', gap: 'Còn thiếu', reached: 'Đã đạt mục tiêu ở lượt gần nhất.',
     noScore: 'Làm một đề thi thử để xác định mức điểm hiện tại.',
     note: 'Lịch gợi ý tối đa ba lượt mỗi tuần và tự sắp xếp khi có điểm mới. Mỗi dạng đã luyện và đề thi thử đã làm được tính một lượt trong tuần. Các tuần sau là dự kiến.',
