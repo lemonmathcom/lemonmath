@@ -1555,9 +1555,13 @@ const portraits = require('../assets/history-people');
 const personDir = (lang, person) => px.join(historyDir(lang), person.id);
 
 function portraitShelf(lang, d) {
-  const title = lang === 'vi' ? 'Gặp 5 nhà toán học Việt Nam' : 'Meet five Vietnamese mathematicians';
+  const vi=lang==='vi';
+  const title=vi?'Gặp '+people.length+' nhà toán học Việt Nam':'Meet '+people.length+' Vietnamese mathematicians';
+  const eras=vi?{early:'Thời Lê và Nguyễn',modern:'Thế kỉ XX',today:'Thế kỉ XXI'}:
+    {early:'Lê and Nguyễn dynasties',modern:'20th century',today:'21st century'};
   return `<section class="vp-shelf" id="viet-nam"><h3>${title}</h3>` +
-    people.map((p,i) => `<a href="${relDir(d,personDir(lang,p))}"><span>0${i+1}</span><div><strong>${esc(p.name)}</strong><br>${esc(p[lang].title)}</div></a>`).join('') + '</section>';
+    people.map((p,i) => (people[i-1]?.era!==p.era?`<h4>${eras[p.era]}</h4>`:'')+
+      `<a href="${relDir(d,personDir(lang,p))}"><span>${String(i+1).padStart(2,'0')}</span><div><strong>${esc(p.name)}</strong><br>${esc(p[lang].title)}<small>${p.tale?(vi?'Thế kỉ XV':'15th century'):p.date} · ${esc(p[lang].game)}</small></div></a>`).join('') + '</section>';
 }
 function historyPeople(lang) {
   const vi = lang==='vi', parent = historyDir(lang), nav = HIST_TEXT[lang].nav;
@@ -1569,7 +1573,7 @@ function historyPeople(lang) {
     const trail=[{name:UI[lang].home,url:abs(homeDir(lang))},{name:nav,url:abs(parent)},{name:title,url:abs(d)}];
     const body=`<article class="lesson about hist-page vp-page" data-pagefind-body>
       <nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${back}">${esc(nav)}</a> › <a href="${back}#viet-nam">${vi?'Toán Việt Nam':'Vietnam'}</a></nav>
-      <div class="vp-tag">${vi?'Chuyện nhà toán học':'Maths stories'} · 0${i+1} / 05 · ${i<2?(vi?'Thế kỉ XV':'15th century'):p.date}${i<2?(vi?' · Giai thoại':' · Folk tale'):''}</div>
+      <div class="vp-tag">${vi?'Chuyện nhà toán học':'Maths stories'} · ${String(i+1).padStart(2,'0')} / ${people.length} · ${p.tale?(vi?'Thế kỉ XV':'15th century'):p.date}${p.tale?(vi?' · Giai thoại':' · Folk tale'):''}</div>
       <h1>${esc(p.name)}<span>${esc(story.title)}</span></h1>
       <div class="prose"><p><strong>${esc(story.hook)}</strong></p><p>${esc(story.first)}</p><p>${esc(story.second)}</p></div>
       <section class="vp-play" data-portrait="${p.id}" aria-labelledby="play">
@@ -1625,7 +1629,7 @@ function historyPage(lang, page, practice = false) {
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
   const intro = practice ? '' : '<nav class="ht-menu"><a href="#vn-tour">' +
     (lang === 'vi' ? 'Toán Việt Nam · 5 hoạt động' : 'Vietnam · 5 activities') + ' ↓</a><a href="#viet-nam">' +
-    (lang === 'vi' ? '5 chuyện nhà toán học Việt Nam' : '5 Vietnamese maths stories') + ' ↓</a></nav>' +
+    (lang === 'vi' ? people.length + ' chuyện nhà toán học Việt Nam' : people.length + ' Vietnamese maths stories') + ' ↓</a></nav>' +
     historyLab.render('g6-add-subtract-fractions', lang);
   const lessonsForTasks = [...historyLinks[lang].keys()];
   let taskIndex = 0;

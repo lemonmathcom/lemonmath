@@ -1,11 +1,11 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const people=require('../../data/history-people.json');
-const {draw,route}=require('../../assets/history-people');
+const {draw,route,sandStep}=require('../../assets/history-people');
 
 test('Every Vietnamese maths story has sources, a paper version and a solvable game in both languages',()=>{
-  const solutions={'vu-huu':4,'luong-the-vinh':2,'le-van-thiem':10,'hoang-xuan-sinh':5,'ngo-bao-chau':4};
-  assert.deepEqual(people.map(p=>p.id),Object.keys(solutions));
+  const solutions={'vu-huu':4,'luong-the-vinh':2,'le-van-thiem':10,'hoang-xuan-sinh':5,'ngo-bao-chau':4,'pham-huu-chung':5,'nguyen-huu-than':4,'hoang-xuan-han':4,'hoang-tuy':3,'phan-dinh-dieu':4,'vu-ha-van':3,'le-thi-thanh-nhan':3,'phan-thi-ha-duong':5};
+  assert.deepEqual(people.map(p=>p.id).sort(),Object.keys(solutions).sort());
   for(const p of people){
     assert.ok(p.sources.length && p.sources.every(s=>new URL(s.url).protocol==='https:'));
     assert.deepEqual(Object.keys(p.vi),Object.keys(p.en));
@@ -41,4 +41,18 @@ test('Worked answers match the diagrams',()=>{
   assert.match(draw('luong-the-vinh',2,'en').note,/4 m tall/);
   assert.match(draw('hoang-xuan-sinh',4,'en').note,/top left.*bottom right/);
   assert.match(draw('ngo-bao-chau',4,'en').note,/25/);
+});
+
+test('Stories use chronological groups and a six-grain pile settles without losing grains',()=>{
+  const dates=people.map(p=>parseInt(p.date,10));
+  assert.deepEqual(dates,dates.slice().sort((a,b)=>a-b));
+  assert.deepEqual([...new Set(people.map(p=>p.era))],['early','modern','today']);
+  let h=[6,0,0,0];
+  for(let n=0;n<4;n++){
+    h=sandStep(h);
+    assert.equal(h.reduce((a,b)=>a+b),6);
+  }
+  assert.deepEqual(h,[3,2,1,0]);
+  assert.deepEqual(sandStep(h),h);
+  assert.deepEqual(sandStep([4,2,1,0]),[3,3,1,0]);
 });

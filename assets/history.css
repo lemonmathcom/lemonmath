@@ -205,3 +205,12 @@
   @keyframes vp-turn { from { transform:rotate(-90deg); } }
   @keyframes vp-flip { from { transform:scaleX(-1); } }
 }
+
+.vp-shelf h4 { grid-column:1/-1; margin:1rem 0 .25rem; font-size:1.1em; }
+.vp-shelf small { display:block; margin-top:.35rem; font-size:.85em; }
+@media (prefers-reduced-motion:no-preference) {
+  .vp-chalk { stroke-dasharray:100; animation:vp-draw 1s ease-in-out; }
+  .vp-drive { animation:vp-drive .8s ease-in-out; }
+  @keyframes vp-draw { from { stroke-dashoffset:100; } }
+  @keyframes vp-drive { from { transform:translate(-184px,calc(-1 * var(--dy))); } }
+}

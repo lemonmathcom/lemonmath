@@ -112,8 +112,101 @@
       t(`Hình vuông có ${side*side} ô. Hãy thêm một dải màu rồi đếm theo hàng.`,`The square has ${side*side} tiles. Add a border and count by rows.`);
     return frame(art,note,n<3?[['+ '+(2*side+1)+t(' ô',' tiles'),n+1]]:[['+ 9',4],['+ 10',5]],n===4);
   };
+  const line=(x,y,u,v,c,w=3)=>`<path d="M${x} ${y}L${u} ${v}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+  const move=(x,y,art)=>`<g transform="translate(${x} ${y})">${art}</g>`;
+  const quiz=(art,n,t,labels,options,answer,yes,no)=>{
+    const step=Math.min(n,labels.length-1),end=labels.length;
+    const note=n===end?yes:n===end+1?no:labels[step][0];
+    return frame(art,note,step<end-1?[[labels[step][1],step+1]]:options.map((v,i)=>[v,i===answer?end:end+1]),n===end);
+  };
+
+  games['pham-huu-chung']=(n,t)=>{
+    const k=Math.min(n,4);
+    const art=box(0,0,360,204,'#b6ece1')+times(24,i=>{
+      const j=Math.floor(i/6);
+      const bloom=path('M-15 -6Q-15 11 0 10Q15 11 15 -6L7 -3Q0 -25 -7 -3Z','#f58da4')+dot(0,2,4,gold);
+      return move(33+i%6*49,32+j*46,dot(0,0,19,teal)+(j<k?(j===n-1?pop(bloom,i%6):bloom):dot(0,0,5,'#77c99a')));
+    })+times(4,i=>text(325,37+i*46,i<k&&(i<3||n===5)?(i+1)*6:'?',18));
+    return quiz(art,n,t,Array.from({length:5},(_,i)=>[i===4?t('Bốn hàng đã nở. Sau 6, 12, 18 là số nào?','Four rows in bloom. What follows 6, 12, 18?'):t('Đã nở '+i*6+' bông. Nhịp tới thêm 6 bông.','Flowers open so far: '+i*6+'. Add six on the next beat.'),t('Gõ một nhịp','Tap a beat')]),['20','24','30'],1,t('6, 12, 18, 24! Bốn lần 6 là 24 bông.','6, 12, 18, 24! Four sixes make 24 flowers.'),t('Hàng thứ ba đã có tổng 18. Thêm 6 nữa nhé.','Three rows make 18. Add six more.'));
+  };
+
+  games['nguyen-huu-than']=(n,t)=>{
+    const k=Math.min(n,3),days=k<2?29:30;
+    const art=box(0,0,360,204,cream)+box(22,11,316,32,red)+t(['T2','T3','T4','T5','T6','T7','CN'],['Mo','Tu','We','Th','Fr','Sa','Su']).map((d,i)=>text(45+i*45,33,d,15,'white')).join('')+
+      times(days,i=>move(45+i%7*45,61+Math.floor(i/7)*30,(i<28&&k?box(-19,-13,38,26,'#b5e7cb'):i>=28?pop(dot(0,0,14,gold)):dot(0,0,13,'white'))+text(0,5,i+1,14)))+
+      (k===1||n===4?pop(text(days===29?90:135,186,'★',22,teal)):'');
+    return quiz(art,n,t,[[t('Mùng 1 là thứ Hai. Hãy gom 28 ngày đầu.','Day 1 is Monday. Group the first 28 days.'),t('Gom 4 tuần','Group 4 weeks')],
+      [t('Ngày 29 lại là thứ Hai. Ngôi sao đánh dấu ngày kế tiếp, thứ Ba.','Day 29 is Monday again. The star marks Tuesday, the next day.'),t('Thử tháng 30 ngày','Try 30 days')],
+      [t('Bây giờ có thêm ngày 30. Hãy tìm ngày ngay sau nó.','Now there is a day 30. Find the day after it.'),t('Đếm ngày dư','Count extra days')],
+      [t('30 ngày là 4 tuần và 2 ngày. Mùng 1 tiếp theo là thứ mấy?','30 days is four weeks plus two days. What day starts next month?')]],t(['Thứ Hai','Thứ Ba','Thứ Tư'],['Monday','Tuesday','Wednesday']),2,t('Thứ Tư! Từ thứ Hai đi thêm hai bước vì 30 = 4 × 7 + 2.','Wednesday! Move two steps from Monday because 30 = 4 × 7 + 2.'),t('Ngày 30 là thứ Ba. Mùng 1 ở ngay sau nó.','Day 30 is Tuesday. Go one day further.'));
+  };
+
+  games['hoang-xuan-han']=(n,t)=>{
+    const r=n<2?56:84;
+    const art=box(0,0,360,204,'#124f4e')+times(13,i=>line(12+28*i,0,12+28*i,204,'#33706b',1))+times(7,i=>line(0,18+i*28,360,18+i*28,'#33706b',1))+
+      (n?`<circle class="vp-chalk" cx="180" cy="102" r="${r}" fill="none" stroke="white" stroke-width="3" pathLength="100"/>`:'')+
+      line(180,102,180+r,102,gold,4)+dot(180,102,5,cream)+text(180,125,'O',16,cream)+text(180+r/2,93,r/28,17,gold)+
+      (n>=3?line(180-r,102,180,102,'#92efcf',4)+text(180-r/2,93,'3',17,cream):dot(180+r,102,6,red));
+    return quiz(art,n,t,[[t('Đầu bút cách O đúng 2 ô.','The pencil is 2 squares from O.'),t('Vẽ một vòng','Draw a circle')],[t('Nét phấn luôn cách O đúng 2 ô. Mở rộng thêm 1 ô.','Every point is 2 squares from O. Open one more square.'),t('Mở ra 3 ô','Open to 3')],[t('Bán kính là 3 ô. Kẻ thêm một bán kính đối diện.','The radius is 3 squares. Draw another on the opposite side.'),t('Kẻ qua tâm','Draw through O')],[t('Từ mép trái đến mép phải qua O dài mấy ô?','How many squares across through O?')]],['3','6','9'],1,t('3 + 3 = 6 ô. Đường kính dài gấp đôi bán kính.','3 + 3 = 6 squares. A diameter is twice a radius.'),t('Đếm cả đoạn xanh lẫn đoạn vàng nhé.','Count both the green and gold lengths.'));
+  };
+
+  games['hoang-tuy']=(n,t)=>{
+    const cross=n>=2,art=box(0,0,360,204,'#ddf3de')+
+      times(2,i=>times(2,j=>line(54,46+112*i,306,46+112*j,n&&(i!==j)===cross?teal:'#a1b8af',n&&(i!==j)===cross?7:3)))+
+      times(2,i=>box(15,23+i*112,46,46,ink,9)+text(38,52+112*i,i?'B':'A',19,'white')+box(301,23+i*112,44,46,red,9)+text(323,52+112*i,i+1,19,'white'))+
+      [[177,46,2],[118,75,4],[118,130,3],[177,158,9]].map(([x,y,k])=>box(x-25,y-12,50,24,cream)+text(x,y+5,k+' km',14)).join('')+
+      (n?times(2,i=>`<g class="vp-drive" style="--dy:${cross?(i?-112:112):0}px">${move(260,46+112*(cross?1-i:i),box(-16,-13,30,19,gold)+dot(-9,8,5,ink)+dot(9,8,5,ink)+text(0,1,i?'B':'A',12))}</g>`):'');
+    return quiz(art,n,t,[[t('Thử cho xe A đến trường 1 gần hơn trước.','Send A to the nearer school 1 first.'),t('A → 1, B → 2','A → 1, B → 2')],[t('Tổng là 2 + 9 = 11 km. Thử đổi trường cho hai xe.','Total distance is 2 + 9 = 11 km. Swap destinations.'),'A → 2, B → 1'],[t('Đường chéo cho tổng 4 + 3 = 7 km. Cách nào ngắn hơn?','Crossing routes total 4 + 3 = 7 km. Which plan is shorter?')]],['11 km','7 km'],1,t('Hai xe đi 7 km, bớt 4 km! Xe A đi xa thêm 2 km để xe B bớt tới 6 km.','7 km saves 4 km! A drives 2 km farther but B saves 6 km.'),t('Hãy so tổng của cả hai xe, 11 và 7.','Compare the totals for both vans, 11 and 7.'));
+  };
+
+  games['phan-dinh-dieu']=(n,t)=>{
+    const pos=n===5?0:n===6?1:n===7?2:n===8?3:n;
+    const x=Math.min(2,pos),y=Math.max(0,pos-2);
+    const art=box(0,0,360,204,'#deeff7')+times(9,i=>box(26+i%3*59,15+Math.floor(i/3)*59,55,55,'white',8))+
+      [53,112].map(a=>move(a,100,path('M-21 16L-13 -12L7 -18L22 16Z','#647689'))).join('')+
+      (pos===4?text(207,37,'★',22,red):text(171,52,'★',34,red))+move(53+x*59,159-y*59,pop(box(-19,-14,38,29,teal,8)+line(0,-14,0,-21,ink)+dot(0,-21,4,red)+dot(-7,-3,4,'white')+dot(7,-3,4,'white')+line(-5,8,5,8,gold)))+
+      text(272,71,t('Lệnh','Code'))+text(272,109,'→→↑↑'.slice(0,pos)||'…',21)+text(272,143,pos+' / 4');
+    const bad=n>=5;
+    return frame(art,bad?(pos<2?t('Có đá ở trên! Rô-bốt đứng yên. Thử sang phải.','A rock above! The robot stays put. Try right.'):t('Đã sát mép phải. Đi lên nhé.','Right edge reached. Try up.')):
+      pos===4?t('Đến sao rồi! Hai bước phải, hai bước lên. Em vừa viết một thuật toán gồm bốn lệnh.','Star reached! Two right, two up. Your algorithm has four commands.'):t('Đã sang phải '+x+' ô, đi lên '+y+' ô. Chọn lệnh tiếp theo.','Moved '+x+' right and '+y+' up. Choose the next command.'),
+      pos===4?[]:[[t('Phải →','Right →'),pos<2?pos+1:pos+5],[t('Lên ↑','Up ↑'),pos<2?pos+5:pos+1]],pos===4);
+  };
+
+  games['vu-ha-van']=(n,t)=>{
+    const art=box(0,0,360,204,'#ddf3de')+box(48,29,146,146,'#f9edcb',0)+
+      (n?times(4,i=>move(121,102,`<g transform="rotate(${90*i})">${line(-73,-73,73,-73,teal,6)}</g>`)):'')+
+      (n>=2?pop(line(48,29,194,175,red,4)+line(194,29,48,175,red,4)):'')+
+      [[48,29],[194,29],[194,175],[48,175]].map(([x,y],i)=>dot(x,y,21,teal)+dot(x-4,y-4,15,'#329358')+text(x,y+5,'ABCD'[i],16,'white')).join('')+
+      text(278,78,t('Số dây','Strings'))+text(278,115,n===0?0:n===1?4:6,30)+text(278,147,t('Mấy cỡ?','Lengths?'));
+    return quiz(art,n,t,[[t('Mỗi cây ở một góc. Nối các cây cạnh nhau.','One tree at each corner. Join neighbours.'),t('Nối bốn cạnh','Join sides')],[t('4 cạnh dài bằng nhau. Còn hai cặp đối diện.','Four equal sides. Two opposite pairs remain.'),t('Nối đường chéo','Add diagonals')],[t('4 cạnh bằng nhau. 2 đường chéo dài hơn và bằng nhau. Mấy cỡ dây?','Four equal sides and two equal, longer diagonals. How many lengths?')]],['2','4','6'],0,t('6 sợi nhưng chỉ có 2 cỡ. Dây quanh sân ngắn, dây chéo dài.','Six strings but just two lengths. Short sides and long diagonals.'),t('Gom những sợi dài bằng nhau vào chung một nhóm.','Group strings of equal length together.'));
+  };
+
+  games['le-thi-thanh-nhan']=(n,t)=>{
+    const cols=n<2?4:3,rows=12/cols;
+    const art=box(0,0,360,204,cream)+move(118,102,`<g class="${n===2?'vp-turn':''}">`+box(-cols*21,-rows*21,cols*42,rows*42,ink,12)+
+      times(n?12:0,i=>move((i%cols-(cols-1)/2)*42,(Math.floor(i/cols)-(rows-1)/2)*42,(n===1?pop:x=>x)(dot(0,0,16,[gold,'#94e3c4','#f5ac94'][cols===4?Math.floor(i/cols):2-i%3])+dot(-5,0,3,ink)+dot(5,0,3,ink),i)))+'</g>')+
+      text(277,85,rows+' × '+cols,21)+text(277,123,n===3?'= 12':'= ?',22,teal);
+    return quiz(art,n,t,[[t('Xếp ba hàng, mỗi hàng bốn cúc.','Make three rows of four buttons.'),t('Xếp lên khay','Fill tray')],[t('3 × 4 = 12. Xoay khay xem chuyện gì xảy ra.','3 × 4 = 12. Watch as the tray turns.'),t('Xoay khay','Turn tray')],[t('Đã thành 4 hàng, mỗi hàng 3 cúc. Tổng số cúc là bao nhiêu?','Now four rows of three. How many buttons?')]],['7','12','16'],1,t('3 × 4 = 4 × 3 = 12. Không thêm hay bớt cúc nào khi xoay.','3 × 4 = 4 × 3 = 12. Turning adds or removes no buttons.'),t('Đếm thêm ba mỗi hàng, bắt đầu từ 3, 6…','Count by threes, starting 3, 6…'));
+  };
+
+  function sandStep(h){
+    const i=h.findIndex((x,j)=>j+1<h.length && x-h[j+1]>=2);
+    if(i<0)return h;
+    return h.map((x,j)=>x-(j===i?1:0)+(j===i+1?1:0));
+  }
+  games['phan-thi-ha-duong']=(n,t)=>{
+    const k=Math.min(n,4);
+    let h=[6,0,0,0],prev=h;
+    for(let j=0;j<k;j++){prev=h;h=sandStep(h);}
+    const art=box(0,0,360,204,'#e2f4fb')+line(18,154,342,154,ink,4)+h.map((v,i)=>move(62+i*78,0,
+      times(v,j=>{const grain=box(-30,130-j*24,60,22,j%2?'#db9228':gold,10);
+        return j===v-1&&prev[i]<v?pop(grain):grain;})+text(0,185,v,20))).join('');
+    const note=t('Chiều cao từng cột là ','Heights are ')+h.join(', ')+'. ';
+    return frame(art,note+(k<4?t('So từng cặp từ trái qua. Cột nào cho đi một hạt?','Compare from the left. Which column passes a grain?'):n===4?t('Còn cặp nào chênh từ 2 hạt trở lên không?','Does any pair still differ by 2 or more?'):n===5?t('Dừng rồi! Mỗi cặp chênh đúng 1. Tổng vẫn là 6 hạt.','Stable! Every gap is 1. There are still six grains.'):t('Hãy lấy 3 trừ 2, 2 trừ 1 rồi 1 trừ 0.','Subtract 2 from 3, 1 from 2 and 0 from 1.')),
+      k<4?[[t('Chuyển một hạt','Move a grain'),n+1]]:[[t('Còn','Yes'),6],[t('Dừng lại','Stop'),5]],n===5);
+  };
   function draw(id,n,lang){return games[id](n,(vi,en)=>lang==='vi'?vi:en);}
-  if(typeof module!=='undefined'&&module.exports){module.exports={draw,route};return;}
+  if(typeof module!=='undefined'&&module.exports){module.exports={draw,route,sandStep};return;}
   const panel=document.querySelector('[data-portrait]');
   if(!panel)return;
   const controls=panel.querySelector('.ht-buttons'),note=panel.querySelector('.ht-note');
