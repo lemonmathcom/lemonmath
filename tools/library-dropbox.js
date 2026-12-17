@@ -67,7 +67,7 @@ const collections = [
   { id: 'tuyen-sinh-10', section: 'exam', vi: 'Đề tuyển sinh lớp 10', en: 'Grade 10 entrance papers' },
   { id: 'tuyen-sinh-6', section: 'exam', vi: 'Đề tuyển sinh lớp 6', en: 'Grade 6 entrance papers' },
   { id: 'tot-nghiep-thpt', section: 'exam', vi: 'Đề tốt nghiệp THPT', en: 'High school graduation papers' },
-  { id: 'kiem-tra-hoc-ki', section: 'exam', vi: 'Đề kiểm tra giữa kỳ và cuối kỳ', en: 'Midterm and end-of-term papers', byGrade: true },
+  { id: 'kiem-tra-hoc-ki', section: 'exam', vi: 'Đề kiểm tra giữa kì và cuối kì', en: 'Midterm and end-of-term papers', byGrade: true },
   { id: 'ma-tran-de-kiem-tra', section: 'exam', vi: 'Ma trận và bản đặc tả đề kiểm tra', en: 'Test blueprints and specifications', byGrade: true },
   { id: 'hoc-sinh-gioi', section: 'exam', vi: 'Đề học sinh giỏi', en: 'Maths competition papers', byGrade: true },
   { id: 'de-luyen', section: 'exam', vi: 'Đề luyện và đề khảo sát', en: 'Practice and assessment papers', byGrade: true },

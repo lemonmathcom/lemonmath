@@ -5,10 +5,10 @@
   const vi = document.documentElement.lang === 'vi';
   const T = vi ? {
     title: 'Bảng theo dõi của gia đình', lead: 'Xem kết quả từng con, giao bài và biết lúc nào con cần hỗ trợ.',
-    add: 'Thêm con', child: 'Chọn con', childName: 'Con', connect: 'Kết nối', code: 'Mã phụ huynh (20 ký tự)', shared: 'Nếu dùng chung máy, hãy bỏ trống ô này.', remember: 'Ghi nhớ mã trên máy riêng',
+    add: 'Thêm con', child: 'Chọn con', childName: 'Con', connect: 'Kết nối', code: 'Mã phụ huynh (20 kí tự)', shared: 'Nếu dùng chung máy, hãy bỏ trống ô này.', remember: 'Ghi nhớ mã trên máy riêng',
     setup: 'Trên thiết bị của con, mở Hành trình học, lưu bằng mã học tập rồi chọn Tạo mã phụ huynh trong mục Bài bố mẹ giao.',
     journey: 'Mở Hành trình học', remove: 'Bỏ khỏi thiết bị này', refresh: 'Cập nhật', synced: 'Con đồng bộ lúc',
-    load: 'Đang tải…', network: 'Chưa kết nối được. Hãy thử lại.', bad_parent_code: 'Nhập mã phụ huynh gồm 20 ký tự.',
+    load: 'Đang tải…', network: 'Chưa kết nối được. Hãy thử lại.', bad_parent_code: 'Nhập mã phụ huynh gồm 20 kí tự.',
     no_family: 'Mã này không còn dùng được. Hãy kiểm tra hoặc tạo mã mới trên thiết bị của con.',
     assignment_conflict: 'Bài này có thể đang chờ hoàn thành, hoặc danh sách đã đạt 150 bài. Hãy cập nhật trước khi giao lại.',
     assignment_closed: 'Bài đã thay đổi. Hãy cập nhật danh sách.', bad_due: 'Chọn hạn nộp từ hôm nay đến 90 ngày tới.',
@@ -244,9 +244,9 @@
     if (!openAdd) return '';
     return `<form id="pa-connect" class="pa-form"><p>${T.setup} <a href="${esc(journal)}#jr-family">${T.journey}</a></p>
       <label>${T.code}<input name="code" required type="password" aria-describedby="pa-length" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
-      <div class="pa-between"><small id="pa-length" role="status">${vi ? '0/20 ký tự · Bỏ qua dấu cách và gạch nối.' : '0/20 characters · Spaces and hyphens are ignored.'}</small>
+      <div class="pa-between"><small id="pa-length" role="status">${vi ? '0/20 kí tự · Bỏ qua dấu cách và gạch nối.' : '0/20 characters · Spaces and hyphens are ignored.'}</small>
         <label class="pa-check"><input type="checkbox" name="showCode"> ${vi ? 'Hiện mã' : 'Show code'}</label></div>
-      <button class="tool-link" type="button" data-act="fix-code" hidden>${vi ? 'Chọn ký tự cần sửa' : 'Select invalid character'}</button>
+      <button class="tool-link" type="button" data-act="fix-code" hidden>${vi ? 'Chọn kí tự cần sửa' : 'Select invalid character'}</button>
       <label class="pa-check"><input name="remember" type="checkbox" aria-describedby="pa-shared"> ${T.remember}</label>
       <small id="pa-shared">${T.shared}</small>
       <small role="status" data-connect-status></small>
@@ -261,13 +261,13 @@
     const invalid = index >= 0;
     const fix = target.form.querySelector('[data-act="fix-code"]');
     fix.hidden = !invalid;
-    const detail = invalid ? (vi ? 'Kiểm tra ký tự thứ ' + (index + 1) + ' sau khi bỏ dấu cách và gạch nối.'
+    const detail = invalid ? (vi ? 'Kiểm tra kí tự thứ ' + (index + 1) + ' sau khi bỏ dấu cách và gạch nối.'
       : 'Check character ' + (index + 1) + ', ignoring spaces and hyphens.')
       : code.length > 20 ? (vi ? 'Mã quá dài.' : 'Code too long.')
-      : code.length === 20 ? (vi ? 'Đủ ký tự.' : 'Complete.')
+      : code.length === 20 ? (vi ? 'Đủ kí tự.' : 'Complete.')
       : (vi ? 'Bỏ qua dấu cách và gạch nối.' : 'Spaces and hyphens are ignored.');
     target.setAttribute('aria-invalid', String(invalid || code.length > 20));
-    app.querySelector('#pa-length').textContent = code.length + (vi ? '/20 ký tự · ' : '/20 characters · ') + detail;
+    app.querySelector('#pa-length').textContent = code.length + (vi ? '/20 kí tự · ' : '/20 characters · ') + detail;
     target.form.querySelector('[data-connect-status]').textContent = '';
   });
   function lessonOptions(index) {

@@ -52,8 +52,10 @@ const worksheetPresets = {
 const questionBankText = {
   vi: {
     title: 'Ngân hàng đề',
+    // no counts in the lead (17/12/2026): "934 đề thi, tài liệu · 387 bài học" here read as a contradiction of the home page's
+    // "903 đề thi · 489 bài học", which count other things; the number of questions shows under the filters
     lead: (count, lessons = 0) => lessons
-      ? `Câu hỏi từ ${count} đề thi, tài liệu và ${lessons} bài học Toán lớp 1–12.`
+      ? 'Câu hỏi có đáp án và lời giải, lấy từ đề thi, tài liệu của các trường và bài học Toán lớp 1–12.'
       : `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
     grade: 'Lớp', lesson: 'Bài học', type: 'Dạng câu', level: 'Mức độ', all: 'Tất cả',
     selected: '{count} mục đã chọn', clearChoices: 'Bỏ chọn trong nhóm',
@@ -103,7 +105,7 @@ const questionBankText = {
       mode: 'Cách ghép phiếu', presets: 'Bộ có sẵn', custom: 'Tùy chỉnh', total: 'Tổng số câu',
       templates: 'Mẫu đã lưu', selectTemplate: 'Chọn mẫu', saveAsTemplate: 'Lưu thành mẫu',
       templateName: 'Tên mẫu', saveTemplate: 'Lưu mẫu',
-      invalidTemplateName: 'Nhập tên mẫu từ 1 đến {limit} ký tự.',
+      invalidTemplateName: 'Nhập tên mẫu từ 1 đến {limit} kí tự.',
       templateExists: 'Tên mẫu này đã có. Hãy nhập tên khác.',
       templateSaved: 'Đã lưu mẫu “{name}” trên trình duyệt này.',
       templateMissing: 'Không tìm thấy mẫu này trên trình duyệt.',
@@ -190,7 +192,7 @@ const questionBankText = {
   en: {
     title: 'Question bank',
     lead: (count, lessons = 0) => lessons
-      ? `Vietnamese questions from ${count} maths papers and resources and ${lessons} lessons for grades 1–12.`
+      ? 'Vietnamese questions with answers and worked solutions, from school papers, resources and lessons for grades 1–12.'
       : `Vietnamese questions from ${count} maths papers and resources for grades 6–12.`,
     grade: 'Grade', lesson: 'Lesson', type: 'Question type', level: 'Difficulty', all: 'All',
     selected: '{count} selected', clearChoices: 'Clear these selections',

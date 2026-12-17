@@ -51,7 +51,7 @@
     levelRule: 'Hai lượt củng cố liên tiếp đạt từ 80% sẽ mở bộ nâng cao cho dạng này.',
     advancedRule: 'Bộ luyện ưu tiên câu nâng cao. Nếu đạt dưới 65%, lượt sau sẽ quay về củng cố.',
     promoted: 'Bạn đã mở mức nâng cao cho dạng này.', resetLevel: 'Lượt tiếp theo sẽ củng cố lại dạng này.',
-    generating: 'Đang ghép đề theo cấu trúc kỳ thi…', generated: 'Đề mới từ ngân hàng câu hỏi',
+    generating: 'Đang ghép đề theo cấu trúc kì thi…', generated: 'Đề mới từ ngân hàng câu hỏi',
     generateFailed: 'Chưa tạo được đề. Hãy kiểm tra kết nối và thử lại.', generateAgain: 'Tạo đề khác',
     generateRetry: 'Thử tạo lại', fixedPaper: 'Mở đề mẫu'
   } : {

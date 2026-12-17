@@ -7,7 +7,7 @@
   const headingKey = 'lm-document-heading:' + location.pathname.replace(/\/+$/, '');
   const T = vi ? {
     options: 'Đầu đề và thương hiệu', exam: 'Dùng mẫu đề của trường hoặc Sở', brand: 'Gắn thương hiệu cá nhân',
-    authority: 'Cơ quan chủ quản', school: 'Trường hoặc đơn vị ra đề', examName: 'Tên kỳ kiểm tra', year: 'Năm học',
+    authority: 'Cơ quan chủ quản', school: 'Trường hoặc đơn vị ra đề', examName: 'Tên kì kiểm tra', year: 'Năm học',
     subject: 'Môn', grade: 'Lớp', duration: 'Thời gian làm bài',
     name: 'Tên giáo viên hoặc thương hiệu', line: 'Dòng phụ (lớp, đơn vị hoặc liên hệ)', logo: 'Logo cá nhân (PNG, JPG, WebP)',
     remove: 'Gỡ logo', invalid: 'Chọn ảnh PNG, JPG hoặc WebP có dung lượng tối đa 4 MB.',

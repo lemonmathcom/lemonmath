@@ -153,3 +153,11 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Trang lớp: hàng nút đầu trang = Luyện tập lớp N · Ôn trộn 10 câu · Tìm bước sai (Tạo phiếu ở menu Tài liệu/Giáo viên); bỏ dòng "Vì sao cần học Toán?", hàng In/Chia sẻ dưới danh sách chương, link "Xem cả hành trình học"; "Đổi người học" chỉ hiện khi máy có từ hai người học (today.js).
 - Bài học: mục lục dài (toc-nojs) ẩn khi có thanh "Học · Ví dụ · Luyện tập · Mục lục" (learn.js thêm toc-show nếu không có thanh); cuối bài một hàng: Đánh dấu đã học xong · Tìm bước sai · Ôn tập chương · Luyện cả chương (Hành trình ở thanh dưới); bỏ dòng "Cách học cùng AI".
 - Không đổi đường dẫn nào. Muốn thêm nút mới: hỏi "nút này có thật sự cần ở đây không, hay đã có ở menu/chân trang?".
+
+## UX2 Đợt 1 (17/12/2026 đề xuất, đăng 18/12/2026, chủ dự án chọn "Cài, đạt thì đưa lên")
+- Đề xuất: Claude Docs "Đề xuất cải thiện giao diện và nội dung lemonmath.com" (17/12/2026); mã ĐH, TC, BH, ND như trong tài liệu.
+- Trang chủ: dưới linh vật có tên, dòng "Dạy và học Toán lớp 1–12" (`homeTag`) và khẩu hiệu nhỏ (`.home-name`); lối tắt dùng đúng tên menu (Luyện toán, Thư viện).
+- Chân trang: mỗi nhóm là `<details class="foot-col" open>`, site.js gập lại ở màn ≤ 640 px; khẩu hiệu ở `.foot-slogan`.
+- Bài học trên điện thoại: hàng In chỉ còn nút (ô "In kèm chân trang" ẩn, vẫn in kèm chân trang theo mặc định).
+- Xưng hô: chữ giao diện viết "em"; từ lớp 6 và trang không có lớp, learn.js và hộp Hôm nay học gì (build.js `ban()`) đổi thành "bạn".
+- Số câu ngân hàng có dấu chấm nghìn; nhãn "N gói in"; nhãn Mới của tiện ích 14 ngày (NEW_DAYS); kì/kí ở chữ giao diện (không đổi tên bài trong curriculum.json).

@@ -94,7 +94,7 @@ function diagnostic(lang, skills, href) {
   const filters = [{ id: 'all', name: choose('Cả 12 câu', 'All 12') }, ...groups].map(({id, name}) =>
     '<button type="button" data-pick="' + id + '" aria-pressed="' + (id === 'all') + '">' + name + '</button>').join('');
   return '<article id="exam-diagnostic"><p class="eyebrow">Lemonmath · ' + choose('6 kỹ năng', '6 skills') + '</p><h1>' + heading + '</h1>' +
-    '<p>' + choose('Chọn 4 câu của một kỳ thi hoặc làm cả 12 câu. Mỗi kỹ năng có hai câu để gợi ý bài ôn. Bài do Lemonmath biên soạn, không quy đổi sang điểm thi.', 'Choose four questions for one exam or try all twelve. Two questions per skill guide your review. This Lemonmath practice set does not predict exam scores.') + '</p>' +
+    '<p>' + choose('Chọn 4 câu của một kì thi hoặc làm cả 12 câu. Mỗi kỹ năng có hai câu để gợi ý bài ôn. Bài do Lemonmath biên soạn, không quy đổi sang điểm thi.', 'Choose four questions for one exam or try all twelve. Two questions per skill guide your review. This Lemonmath practice set does not predict exam scores.') + '</p>' +
     '<div class="dx-picks" role="group" aria-label="' + choose('Chọn đề', 'Select a set') + '" hidden>' + filters + '</div>' +
     '<form autocomplete="off"><div class="dx-tools" hidden><output></output><button type="submit" class="btn">' + choose('Xem kết quả', 'Check answers') + '</button></div>' +
     '<section tabindex="-1" class="dx-report" hidden></section>' + html +

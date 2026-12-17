@@ -48,6 +48,17 @@
     ahaBookLead: 'Things you understood, in your own words.', ahaDel: 'Delete', ahaDelQ: 'Delete this line from your notebook?',
     pzWait: function (x) { return '🔒 The solution opens on ' + x + '. Keep trying a few more ways: right or wrong, every try counts!'; }
   };
+  // The Vietnamese words above say "em" (grades 1–5). From grade 6 up, and on pages with no grade (journey, weekly puzzle),
+  // Lemonmath says "bạn" (17/12/2026, UX2 BH4). Only the pronoun changes, never "xem", "kem"…
+  var lessonEl = $('article.lesson[data-grade]'), gradeN = lessonEl ? +lessonEl.getAttribute('data-grade') : 0;
+  if (vi && !(gradeN >= 1 && gradeN <= 5)) {
+    var ban = function (s) { return String(s).replace(/(^|[\s(“"'])([Ee])m(?=$|[\s,.!?…:;)”"'])/g, function (m, pre, e) { return pre + (e === 'E' ? 'Bạn' : 'bạn'); }); };
+    Object.keys(T).forEach(function (k) {
+      var v = T[k];
+      if (typeof v === 'string') T[k] = ban(v);
+      else if (typeof v === 'function') T[k] = (function (f) { return function () { return ban(f.apply(null, arguments)); }; })(v);
+    });
+  }
 
   /* ---------- N4: weekly puzzle, the solution waits for its date ---------- */
   $$('details.pz-sol[data-from]').forEach(function (box) {
