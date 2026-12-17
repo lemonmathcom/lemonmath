@@ -1572,7 +1572,9 @@ function historyPage(lang, page, practice = false) {
   const jump = practice ? '' : '<p class="history-jump"><a href="' + relDir(d, historyTasksDir(lang)) + '">' +
     (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
-  const intro = practice ? '' : historyLab.render('g6-add-subtract-fractions', lang);
+  const intro = practice ? '' : '<nav class="ht-menu"><a href="#vn-tour">' +
+    (lang === 'vi' ? 'Khám phá Toán Việt Nam · 5 hoạt động' : 'Explore Vietnamese maths · 5 activities') + ' ↓</a></nav>' +
+    historyLab.render('g6-add-subtract-fractions', lang);
   const lessonsForTasks = [...historyLinks[lang].keys()];
   let taskIndex = 0;
   const reading = practice ? r.html.replace(/<section class="box box-exercise"/g, start =>
@@ -1584,7 +1586,7 @@ function historyPage(lang, page, practice = false) {
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
     datePublished: date || undefined, dateModified: page.modified || date || undefined, mainEntityOfPage: abs(d), learningResourceType: practice ? 'Exercise' : H.type,
     author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || seoTitle(meta.title), description: meta.description, body, ogType: 'article', math: r.math > 0, styles: ['assets/history.css'], scripts: ['assets/history-lab.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || seoTitle(meta.title), description: meta.description, body, ogType: 'article', math: r.math > 0, styles: ['assets/history.css'], scripts: practice ? ['assets/history-lab.js'] : ['assets/history-lab.js', 'assets/history-tour.js'],
     jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, ...(practice ? [{ name: H.nav, url: abs(historyDir(lang)) }] : []), { name: meta.title, url: abs(d) }])] }), page.modified || date);
 }
 

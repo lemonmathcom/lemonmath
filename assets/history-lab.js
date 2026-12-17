@@ -346,7 +346,8 @@
       if(split.length===1)return part;
       const link=split[1].search(/<p><strong>(?:Thử sức|Try it)<\/strong>/);
       const deep=link<0?split[1]:split[1].slice(0,link);
-      const activity=i===9?render('farm',lang):'';
+      const activity=require('./history-tour').stage(i,lang)+
+        (i===9?'<div id="sim-farm">'+render('farm',lang)+'</div>':'');
       return split[0]+activity+'<details class="hl-reading"><summary>'+ln(v,'Tìm hiểu thêm','Explore further')+' · '+labels[i++]+'</summary>'+
         '<div>'+deep+'</div></details>'+(link<0?'':split[1].slice(link));
     }).join('');
