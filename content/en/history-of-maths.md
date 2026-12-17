@@ -5,11 +5,9 @@ description: The story of mathematics through Mesopotamia, Egypt, Greece, China,
 date: 2026-12-17
 ---
 
-Every time you look at a clock, you are using an idea about 4,000 years old. The people of ancient Mesopotamia counted in groups of 60, and their way of counting lives on in the 60 minutes of an hour and the 360 degrees of a full turn. Every time you write a zero, you are using an idea that mathematicians in India made complete. And the word "algorithm", which we hear every day in talk about computers and AI, comes from the name of a mathematician who worked in Baghdad about 1,200 years ago.
+**Where would you like to start?** For a mystery, look for [the bone with curious marks](#before-writing-notches-on-a-bone). For an experiment, take a pencil and a torch to [the Greek section](#greece-from-working-it-out-to-proving-it). For a family puzzle, peek behind the fence in [China](#china-counting-rods-negative-numbers-and).
 
-Maths did not arrive ready-made in a textbook. It grew bit by bit, in the hands of land surveyors, traders, astronomers and schoolchildren doing sums in their heads. Each civilisation added a brick, and many ideas travelled thousands of kilometres and hundreds of years before they reached your exercise book.
-
-This page takes you along that journey. At several stops there is an ancient problem for you to try the way people solved it back then: pick up a pencil and work it out on paper before you read the solution. Every fact here has a source at the bottom of the page, so you can check it yourself.
+Each stop starts with something to try. Open “Explore further” to find out how people did the maths. The imagined scenes illustrate the ideas. Sources for historical events are at the end.
 
 ## The story in one minute
 
@@ -37,15 +35,31 @@ This page takes you along that journey. At several stops there is an ancient pro
 
 ## Before writing: notches on a bone
 
+**Can you count without writing a number?**
+
+Imagine looking after a herd of goats. In the morning you make a mark in the dust for every goat that goes through the gate. In the evening you rub out one mark for every goat that comes home. Two marks remain. What could have happened?
+
+Two goats might still be outside. Or perhaps you made too many marks this morning. Marks alone cannot tell the whole story. Scientists faced a similar puzzle when they found an unusual bone.
+
+[[history-more]]
+
 In 1950 the Belgian geologist Jean de Heinzelin found a bone about the size of a pencil at Ishango, on the shore of Lake Edward (now in the Democratic Republic of the Congo). Its three sides carry 168 notches in all, arranged in groups. The bone, about 20,000 years old, is kept today at the Royal Belgian Institute of Natural Sciences in Brussels.
 
 What do the notches mean? Some people think it is a tally stick, some a calendar of the moon's phases, and some even see prime numbers in it. The honest answer is that nobody knows for sure. One thing is clear, though: people were counting and recording amounts long before they could write words. In southern Africa, archaeologists have found notched bones that are older still, more than 40,000 years old.
 
 ## Mesopotamia: counting in sixties
 
+**Why are there 60 minutes in an hour?**
+
+You and three friends have an hour to take turns on a swing. That gives each of you 15 minutes. One more friend arrives. Now each gets 12 minutes. Try sharing 100 minutes among three people. What makes 60 so handy?
+
+That is one reason why counting in sixties is useful. It is harder to know exactly why people first chose 60.
+
+[[history-more]]
+
 In the land between the Tigris and Euphrates rivers (mostly modern Iraq), people wrote by pressing a pointed stick into wet clay tablets. To write numbers they needed just two signs, one for 1 and one for 10, which they combined to make every number from 1 to 59. From 60 upwards they used place value much as we do, except that each place was worth 60 times the place to its right instead of 10 times. For a long time they had no zero to mark an empty place, so readers sometimes had to work out a number's size from the context.
 
-Why 60? Because 60 has 12 factors: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 and 60. Dividing 60 by 2, 3, 4, 5 or 6 always gives a whole number, so thirds, quarters and fifths are easy to work with. You still use base 60 every day: an hour has 60 minutes, a minute has 60 seconds, and a full turn has 360 degrees.
+The number 60 has 12 factors: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 and 60. Dividing 60 by 2, 3, 4, 5 or 6 always gives a whole number, so thirds, quarters and fifths are easy to work with. You still use base 60 every day: an hour has 60 minutes, a minute has 60 seconds, and a full turn has 360 degrees.
 
 The clay tablet YBC 7289, written in the Old Babylonian period (about the 19th to 17th centuries BCE) and now at Yale University, shows a square with its two diagonals. One side is labelled 30, and along a diagonal is a base-60 number with four digits: 1; 24, 51, 10. That number is $\sqrt2$, the ratio of the diagonal of any square to its side. So the people of Mesopotamia knew the relationship we call Pythagoras' theorem more than a thousand years before Pythagoras was born.
 
@@ -70,6 +84,14 @@ So the scribe was using $\sqrt2\approx1.41421$, correct to five decimal places. 
 You will meet $\sqrt2$ again in the Grade 7 lesson [Irrational numbers and square roots](lesson:recurring-decimals). It is a decimal that never ends and never repeats, so the Babylonians could only write it approximately, if astonishingly closely.
 
 ## Egypt: maths for measuring fields
+
+**From the bakery to a papyrus scroll**
+
+Remember the six plates? Fold a strip of paper in half. Mark thirds on another strip of the same length. Put a half and a third end to end. Compare them with a whole strip. One sixth is missing!
+
+Our bakery is imaginary. What Egyptian scribes really did leave on papyrus were calculations with fractions. We use modern symbols to show them here.
+
+[[history-more]]
 
 The Greek historian Herodotus wrote that geometry began in Egypt with re-measuring farmland after the yearly Nile floods washed away field boundaries. Egyptians also needed to work out food rations, share loaves of bread and find the volumes of grain stores. Our richest source on their maths is the Rhind Mathematical Papyrus, a scroll more than 5 metres long now in the British Museum in London. Around 1550 BCE the scribe Ahmes copied it from an older text, describing it as a guide to accurate reckoning for understanding all things. It contains 84 problems on sharing, areas and volumes.
 
@@ -98,6 +120,14 @@ Here is the fun part: splitting $13=8+4+1$ is the same as writing $13$ in binary
 
 ## Greece: from "working it out" to "proving it"
 
+**Can you measure with a shadow?**
+
+Stand a pencil upright on a table. Shine a torch straight down on it, then move the torch sideways. The shadow grows, but the pencil stays the same height. What else does the shadow tell you?
+
+It gives a clue to the angle of the light. Now think bigger. Could shadows measured at two places at the same time tell us how much the Earth curves?
+
+[[history-more]]
+
 Most of the maths texts that survive from Mesopotamia and Egypt describe how to solve particular problems: do this, then that, and you get the answer. The ancient Greeks asked a new question: **why** does the method always work? From that question came proof, the heart of mathematics today.
 
 Around 300 BCE, in the city of Alexandria (in Egypt, then ruled by Greeks), Euclid wrote the *Elements* in 13 books. He started from a few very simple definitions and axioms and, step by step, deduced hundreds of theorems. Among them is a short and beautiful proof that is still taught: there are infinitely many prime numbers. People learned geometry from this book for more than two thousand years.
@@ -125,6 +155,14 @@ A name does not always tell you who found something first. The relationship $a^2
 
 ## China: counting rods, negative numbers and π
 
+**Can you recognise an animal by counting feet?**
+
+Only chickens and rabbits live behind a fence. You count three heads and eight feet. Three chickens would have just six feet. Swap one chicken for a rabbit. Does the number of heads change? What about the feet?
+
+The swap adds two feet without changing the number of heads. There must be two chickens and one rabbit. You have just found a way into an ancient puzzle.
+
+[[history-more]]
+
 *The Nine Chapters on the Mathematical Art* was put together by several generations of scholars and took its final form under the Han dynasty, about 2,000 years ago. It contains 246 problems from everyday life: surveying fields, building dykes, exchanging grain, sharing out taxes. Chapter 8 solves what we now call simultaneous linear equations by setting out counting rods in a grid, and it gives rules for working with **negative numbers**, centuries before they were widely used in Europe.
 
 In 263, Liu Hui wrote a commentary on the book. One small story from it is worth remembering: when he could not find the right formula for the volume of a sphere, he honestly wrote that he would leave the problem to whoever could tell the truth. Two centuries later, Zu Chongzhi (429–501) used Liu Hui's method with polygons of very many sides and showed that $3.1415926<\pi<3.1415927$. He also gave the fraction $\dfrac{355}{113}$, which matches $\pi$ to six decimal places. His record for accuracy stood for more than 900 years.
@@ -149,6 +187,14 @@ This problem reached Vietnam early. A Vietnamese book from 1713, Phạm Hữu Ch
 
 ## India: zero and the way the whole world writes numbers
 
+**What does zero do all day?**
+
+Write 205. Now hide the 0 and slide the other digits together. You see 25. The 2 and the 5 are still there. How did the number get so much smaller?
+
+In 205 the 2 stands for two hundreds. The zero tells us there are no tens. Without it the 2 stands for just two tens. Recording an empty place makes a big difference.
+
+[[history-more]]
+
 The ten digits from 0 to 9, written in place value with ones, tens and hundreds as you use them every day, were perfected in India. Most remarkable of all, zero was not just a gap-filler but a **number** in its own right, something you could add, subtract and multiply.
 
 In 628, the astronomer and mathematician Brahmagupta wrote the *Brahmasphutasiddhanta*. He defined zero as the result of subtracting a number from itself, and gave rules for "fortunes" (positive numbers) and "debts" (negative numbers). In today's symbols, with $a>0$ and $b>0$:
@@ -164,6 +210,14 @@ Around 1400, in Kerala in southern India, Madhava found a way to write $\pi$ as 
 **Try it** · [What happens when a debt disappears?](challenges/#what-happens-when-a-debt-disappears)
 
 ## Baghdad: algebra and algorithms
+
+**The secret in the bag**
+
+There are some marbles in a bag. You add 5 and now there are 12. How many were in the bag at first? Take the 5 back out. That leaves 7!
+
+Call the hidden number $x$ and the story becomes $x+5=12$. Algebra helps us work back to a missing number. For a trickier problem, drawing the missing corners of a square can help.
+
+[[history-more]]
 
 In the 8th and 9th centuries Baghdad was a great centre of learning, and many Greek and Indian works of mathematics, including Brahmagupta's, were translated into Arabic. The best known scholar of all was al-Khwarizmi, who worked under the patronage of the caliph al-Mamun in the early 9th century. His most famous book, about solving equations, is called *Hisab al-jabr w'al-muqabala*. The word *al-jabr* (restoring, completing) later became *algebra*, and his own name, when it reached Europe, turned into the word *algorithm*.
 
@@ -185,6 +239,14 @@ Today we write this briefly as $x^2+10x+25=64$, that is, $(x+5)^2=64$. The equat
 You will use this "add what is needed to make a perfect square" step again and again in the Grade 9 lesson [Quadratic equations](lesson:quadratic-equations).
 
 ## Europe: new numerals, logarithms, coordinates and calculus
+
+**Two numbers on a treasure map**
+
+Draw a grid. From the bottom left corner, go right 3 squares and up 2. Mark a star. Start again and go right 2 and up 3. Do you land on the same star?
+
+Agree on where to start and which way to go first. Now you can tell a friend where to dig using just two numbers in the right order. Those are coordinates.
+
+[[history-more]]
 
 **1202, new numerals.** Leonardo of Pisa (Italy), later known as Fibonacci, learned Arabic methods of calculation in North Africa, where his father worked. In 1202 he wrote *Liber Abaci* (The Book of Calculation). It opens with "the nine figures of the Indians" and zero, and shows European merchants how much faster these numerals are than Roman ones. The book includes a problem about breeding rabbits, which produces the sequence $1, 1, 2, 3, 5, 8, \ldots$ named after him.
 
@@ -210,6 +272,14 @@ But the science writer Brian Hayes traced more than a hundred versions of the st
 
 ## The 19th and 20th centuries: bold ideas, rigour and great problems
 
+**Is trying three examples enough?**
+
+Try $1+3$, then $3+5$, then $5+7$. Each answer is even. But even if you kept going all night, you could never check every pair of odd numbers.
+
+Make two piles of sticks, each with an odd number. Pair up the sticks in each pile. One stick is left in each. Put the two spare sticks together to make the last pair. This works for any two odd numbers. That is what makes a proof powerful.
+
+[[history-more]]
+
 In 1829 and 1832, Nikolai Lobachevsky (Russia) and János Bolyai (Hungary), who knew nothing of each other, published a geometry in which many lines through a point are parallel to a given line. That geometry is not wrong; it is the geometry of a different kind of space. From then on, mathematicians understood that axioms are choices, not self-evident truths.
 
 In 1900, at the International Congress of Mathematicians in Paris, David Hilbert presented the problems he thought most important for the new century; his full list of 23 problems shaped research throughout the 20th century. Hilbert believed every problem would eventually be solved. But in 1931 Kurt Gödel proved that any consistent system of axioms strong enough for arithmetic contains true statements that cannot be proved within that system. In 1936 Alan Turing described an imaginary computing machine and showed that some problems cannot be solved by any algorithm. His imaginary machine became the theoretical foundation of today's computers.
@@ -222,6 +292,14 @@ In the early 2000s, Grigori Perelman (Russia) proved the Poincaré conjecture, o
 
 ## Mathematics in Vietnam
 
+**How a rabbit became a dog**
+
+Remember the three heads and eight feet behind the fence? Would you need to change your calculation if the rabbit became a dog?
+
+Rabbits and dogs both have four feet. The story changes but the arithmetic stays the same. Vietnamese maths books tell an interesting story of how a puzzle about chickens and rabbits became one about chickens and dogs.
+
+[[history-more]]
+
 **Lương Thế Vinh** (1441–1496), from Nam Định province, came first in the highest imperial examination under King Lê Thánh Tông (in 1463, according to the records usually cited). He was so good at measuring and calculating that people called him "Trạng Lường", the top scholar of measurement. Tradition links his name to the book *Đại thành toán pháp*, used for study and examinations for centuries, though historians of mathematics still discuss who compiled it and when, so this remains an open question. Many other Vietnamese mathematics books written in classical Chinese survive, such as Phạm Hữu Chung's *Cửu chương lập thành toán pháp* (1713) and Nguyễn Hữu Thận's *Ý Trai toán pháp nhất đắc lục* (1829).
 
 **Lê Văn Thiêm** (1918–1991), from Hà Tĩnh province, became the first Vietnamese person to earn a doctorate in mathematics, in 1945. In 1949 he left Europe to return home and join the resistance, teaching in the liberated zone, and he later became the first director of the Vietnam Institute of Mathematics, founded in 1970. He is regarded as the founder of modern Vietnamese mathematics.
@@ -233,6 +311,14 @@ In the early 2000s, Grigori Perelman (Russia) proved the Poincaré conjecture, o
 **Ngô Bảo Châu** (born in Hanoi in 1972) won IMO gold twice, in 1988 with a perfect score and in 1989. In 2010 he received the Fields Medal for proving the Fundamental Lemma in the theory of automorphic forms, a key step in the Langlands programme, using new methods from algebraic geometry. He was the first Vietnamese mathematician to receive the award.
 
 ## Today: mathematics meets artificial intelligence
+
+**Your turn to check the answer**
+
+Imagine a computer assistant saying, “Three chickens and a dog have eight feet.” Would you believe it or would you count?
+
+Three chickens have six feet. Four more make ten. Even a very confident answer can be wrong. Try asking, “Can you show me the steps?” Then check one for yourself.
+
+[[history-more]]
 
 In July 2025, at the 66th IMO in Australia, an advanced version of Gemini Deep Think (Google DeepMind) solved 5 of the 6 problems perfectly and scored 35 out of 42, a gold-medal score; its answers were marked by the IMO's own coordinators using the same criteria as for students. OpenAI also announced a model that scored 35, though its answers were marked by former IMO medallists rather than by the competition. Unlike the year before, the AI read the problems and wrote its solutions in ordinary language, with no one translating the problems into a computer language first.
 

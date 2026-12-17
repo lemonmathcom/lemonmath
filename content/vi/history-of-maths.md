@@ -5,11 +5,9 @@ description: Hành trình của Toán học qua Lưỡng Hà, Ai Cập, Hy Lạp
 date: 2026-12-17
 ---
 
-Mỗi lần xem đồng hồ, bạn đang dùng một di sản khoảng 4.000 năm tuổi. Người Lưỡng Hà xưa đếm theo nhóm 60, và cách đếm ấy vẫn sống trong 60 phút của một giờ, 360 độ của một vòng tròn. Mỗi lần viết số 0, bạn đang dùng một ý tưởng mà các nhà toán học Ấn Độ đã làm cho trọn vẹn. Còn chữ "thuật toán" mà ngày nào người ta cũng nhắc khi nói về máy tính và AI thì bắt nguồn từ tên một nhà toán học làm việc ở Baghdad cách đây khoảng 1.200 năm.
+**Em muốn bắt đầu từ đâu?** Nếu thích bí ẩn, hãy tìm [mẩu xương có những vạch khắc](#truoc-ca-chu-viet-nhung-vach-khac-tren-xuong). Nếu thích làm thí nghiệm, em chỉ cần một cây bút và chiếc đèn pin ở [chặng Hy Lạp](#hy-lap-tu-tinh-ra-den-chung-minh). Còn nếu thích đố cả nhà, hãy thử câu đố sau hàng rào ở [chặng Trung Hoa](#trung-hoa-que-tinh-so-am-va-con-so).
 
-Toán học không có sẵn trong sách giáo khoa từ đầu. Nó lớn lên từng chút một, qua tay người đo ruộng, người buôn bán, nhà thiên văn, và cả những cậu học trò ngồi tính nhẩm. Mỗi nền văn minh góp một viên gạch, và nhiều ý tưởng đã đi qua hàng nghìn cây số, hàng trăm năm mới đến được trang vở của bạn.
-
-Bài này đưa bạn đi một vòng hành trình ấy. Ở nhiều chặng có một bài toán cổ để bạn thử làm đúng như người xưa: cầm bút lên, làm ra giấy trước rồi hãy đọc lời giải nhé. Mọi dữ kiện trong bài đều có nguồn ở cuối trang để bạn tự kiểm tra.
+Mỗi chặng có một chuyện ngắn để em tự thử. Mở “Tìm hiểu thêm” khi em muốn biết người xưa đã làm thế nào. Những tình huống tưởng tượng dùng để giải thích ý tưởng. Nguồn cho các sự kiện lịch sử nằm ở cuối bài.
 
 ## Dòng thời gian trong một phút
 
@@ -37,15 +35,31 @@ Bài này đưa bạn đi một vòng hành trình ấy. Ở nhiều chặng có
 
 ## Trước cả chữ viết: những vạch khắc trên xương
 
+**Em có thể đếm mà không viết số không?**
+
+Hãy tưởng tượng em trông một đàn dê. Sáng nay, cứ một con đi qua cổng, em vạch một nét lên đất. Chiều về, mỗi con đi vào, em xóa một nét. Còn hai nét. Điều gì có thể đã xảy ra?
+
+Có thể hai con chưa về. Cũng có thể lúc sáng em vạch thừa. Chỉ nhìn các vạch, ta chưa thể biết chắc câu chuyện phía sau. Các nhà khoa học gặp đúng câu hỏi ấy khi tìm thấy một mẩu xương lạ.
+
+[[history-more]]
+
 Năm 1950, nhà địa chất người Bỉ Jean de Heinzelin tìm thấy ở Ishango, bên hồ Edward (nay thuộc Cộng hoà Dân chủ Congo), một mẩu xương dài cỡ cây bút chì. Ba mặt của nó có tất cả 168 vạch khắc, xếp thành từng nhóm. Mẩu xương khoảng 20.000 năm tuổi ấy nay được giữ ở Viện Khoa học Tự nhiên Hoàng gia Bỉ, tại Brussels.
 
 Các vạch ấy nghĩa là gì? Có người cho đó là que đếm, có người nghĩ là một cuốn lịch theo tuần trăng, có người còn nhìn ra các số nguyên tố trong đó. Câu trả lời thật thà nhất là: chưa ai biết chắc. Nhưng có một điều rõ ràng: con người biết đếm và ghi lại số lượng từ rất lâu trước khi biết viết chữ. Ở miền nam châu Phi, người ta còn tìm thấy những mẩu xương khắc vạch cổ hơn nữa, hơn 40.000 năm tuổi.
 
 ## Lưỡng Hà: đếm theo nhóm 60
 
+**Sao một giờ lại có 60 phút?**
+
+Em rủ ba bạn cùng chơi trong một giờ. Chia đều cho bốn người, mỗi người được 15 phút. Nếu có thêm một bạn, mỗi người được 12 phút. Bây giờ thử chia 100 phút cho ba người. Em thấy số 60 tiện ở điểm nào rồi chứ?
+
+Điều đó giúp ta hiểu vì sao cách đếm theo nhóm 60 rất tiện. Còn lí do chính xác người xưa chọn con số ấy thì khó biết chắc.
+
+[[history-more]]
+
 Ở vùng đất giữa hai sông Tigris và Euphrates (phần lớn nay thuộc Iraq), người xưa viết bằng que nhọn lên bảng đất sét còn ướt. Để viết số, họ chỉ cần hai kí hiệu: một cho số 1 và một cho số 10, ghép lại thành các số từ 1 đến 59. Từ 60 trở đi, họ ghi số theo hàng giống như ta, chỉ khác là mỗi hàng gấp 60 lần hàng bên phải chứ không phải 10 lần. Suốt một thời gian dài họ chưa có kí hiệu số 0 để giữ chỗ trống, nên nhiều khi phải đoán giá trị của số theo ngữ cảnh.
 
-Vì sao lại là 60? Vì 60 có tới 12 ước: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 và 60. Lấy 60 chia cho 2, 3, 4, 5 hay 6 đều được số tròn, nên tính một phần ba, một phần tư, một phần năm rất gọn. Ngày nay bạn vẫn dùng cơ số 60 mỗi ngày: 1 giờ có 60 phút, 1 phút có 60 giây, và một vòng tròn có 360 độ.
+Số 60 có tới 12 ước: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 và 60. Lấy 60 chia cho 2, 3, 4, 5 hay 6 đều được số tròn, nên tính một phần ba, một phần tư, một phần năm rất gọn. Ngày nay bạn vẫn dùng cơ số 60 mỗi ngày: 1 giờ có 60 phút, 1 phút có 60 giây, và một vòng tròn có 360 độ.
 
 Bảng đất sét YBC 7289, viết vào thời Babylon cổ (khoảng thế kỉ 19 đến 17 trước Công nguyên) và nay ở Đại học Yale, vẽ một hình vuông cùng hai đường chéo. Cạnh hình vuông ghi số 30, còn dọc đường chéo ghi một số cơ số 60 gồm bốn chữ số: 1; 24, 51, 10. Con số ấy chính là $\sqrt2$, tỉ số giữa đường chéo và cạnh của mọi hình vuông. Như vậy, người Lưỡng Hà đã biết quan hệ mà ta gọi là định lí Pythagore hơn một nghìn năm trước khi Pythagoras ra đời.
 
@@ -70,6 +84,14 @@ Vậy người viết bảng đã dùng $\sqrt2\approx1{,}41421$, đúng đến 
 Bạn sẽ gặp lại $\sqrt2$ trong bài [Số vô tỉ, căn bậc hai số học](lesson:recurring-decimals) ở lớp 7: đó là một số thập phân vô hạn không tuần hoàn, nên người Lưỡng Hà chỉ có thể viết gần đúng, dù gần đến kinh ngạc.
 
 ## Ai Cập: toán của người đo ruộng
+
+**Từ lò bánh đến cuộn giấy cói**
+
+Em còn nhớ sáu chiếc đĩa ở đầu bài chứ? Gấp một dải giấy làm đôi. Trên dải khác dài bằng thế, đánh dấu ba phần bằng nhau. Đặt một nửa và một phần ba nối đuôi nhau. Em thấy còn thiếu đúng một phần sáu dải giấy để được trọn một ổ.
+
+Câu chuyện ở lò bánh là do chúng ta tưởng tượng. Điều có thật là người Ai Cập đã để lại những cách tính với phân số trên giấy cói. Các phân số trong bài được viết bằng kí hiệu ngày nay.
+
+[[history-more]]
 
 Nhà sử học Hy Lạp Herodotus kể rằng hình học ở Ai Cập ra đời từ việc đo lại ruộng đất sau những mùa sông Nile dâng nước. Người Ai Cập còn phải tính lương thực, chia bánh mì, đo thể tích kho thóc. Tài liệu quý nhất về toán học của họ là cuộn giấy cói Rhind, dài hơn 5 mét, nay ở Bảo tàng Anh tại London. Khoảng năm 1550 trước Công nguyên, người viết chữ Ahmes đã chép nó lại từ một văn bản cổ hơn, và giới thiệu đó là cách tính chính xác để tìm hiểu mọi sự vật. Cuộn giấy có 84 bài toán về chia phần, tính diện tích và thể tích.
 
@@ -98,6 +120,14 @@ $$13\cdot24=192+96+24=312.$$
 
 ## Hy Lạp: từ "tính ra" đến "chứng minh"
 
+**Một chiếc bóng có thể làm thước đo không?**
+
+Dựng thẳng một chiếc bút trên bàn. Chiếu đèn pin từ trên xuống, rồi nghiêng đèn sang một bên. Bóng bút dài ra dù cây bút vẫn thế. Vậy cái bóng còn cho ta biết điều gì ngoài chiều cao của bút?
+
+Nó cho biết ánh sáng chiếu nghiêng đến mức nào. Bây giờ em thử nghĩ lớn hơn một chút. Nếu hai nơi cùng đo bóng vào một thời điểm, liệu ta có thể biết Trái Đất cong ra sao?
+
+[[history-more]]
+
 Các văn bản toán còn lại của Lưỡng Hà và Ai Cập phần lớn ghi cách làm cho từng bài cụ thể: làm thế này, rồi thế kia, sẽ ra đáp số. Người Hy Lạp cổ đặt thêm một câu hỏi mới: **vì sao** cách làm ấy luôn đúng? Từ câu hỏi đó sinh ra phép chứng minh, linh hồn của toán học ngày nay.
 
 Khoảng năm 300 trước Công nguyên, ở thành phố Alexandria (Ai Cập, khi ấy do người Hy Lạp cai quản), Euclid viết bộ *Cơ sở* gồm 13 quyển. Ông xuất phát từ vài định nghĩa và tiên đề thật đơn giản, rồi từng bước suy ra hàng trăm định lí. Trong đó có một chứng minh ngắn mà đẹp, đến nay vẫn được dạy: có vô số số nguyên tố. Bộ sách được dùng để học hình học suốt hơn hai nghìn năm.
@@ -125,6 +155,14 @@ Tên gọi không phải lúc nào cũng chỉ người tìm ra đầu tiên. Qu
 
 ## Trung Hoa: que tính, số âm và con số π
 
+**Chỉ nhìn chân, em có đoán được con vật?**
+
+Sau hàng rào chỉ có gà và thỏ. Em đếm được ba cái đầu và tám cái chân. Nếu cả ba đều là gà thì chỉ có sáu chân. Đổi một con gà thành một con thỏ, số đầu có đổi không? Số chân thì sao?
+
+Mỗi lần đổi, số đầu vẫn thế, số chân tăng hai. Vậy sau hàng rào có hai con gà và một con thỏ. Em vừa tìm được mẹo để giải một bài toán trong sách cổ.
+
+[[history-more]]
+
 Cuốn *Cửu chương toán thuật* (Chín chương về nghệ thuật tính toán) được nhiều thế hệ học giả biên soạn và thành sách vào thời nhà Hán, cách đây khoảng 2.000 năm. Sách gồm 246 bài toán lấy từ đời sống: đo ruộng, đắp đê, đổi lúa gạo, chia thuế. Chương 8 giải những bài mà ngày nay ta gọi là hệ phương trình bậc nhất, bằng cách xếp que tính thành bảng, và nêu cả quy tắc tính với **số âm**, nhiều thế kỉ trước khi số âm được dùng rộng rãi ở châu Âu.
 
 Năm 263, Lưu Huy viết lời bình cho cuốn sách. Có một chuyện nhỏ rất đáng học: khi chưa tìm ra công thức đúng cho thể tích hình cầu, ông thật thà ghi lại rằng xin để bài toán ấy cho người nào nói được sự thật. Hai thế kỉ sau, Tổ Xung Chi (429–501) dùng cách của Lưu Huy với những đa giác có rất nhiều cạnh và chỉ ra $3{,}1415926<\pi<3{,}1415927$. Ông còn đưa ra phân số $\dfrac{355}{113}$, gần đúng với $\pi$ đến sáu chữ số thập phân. Kỉ lục chính xác ấy đứng vững hơn 900 năm.
@@ -149,6 +187,14 @@ Bài toán này sang Việt Nam từ rất sớm. Sách *Cửu chương lập th
 
 ## Ấn Độ: số 0 và cách viết số của cả thế giới
 
+**Số 0 có làm gì đâu?**
+
+Thử viết 205, rồi che chữ số 0 đi. Số em nhìn thấy bây giờ là 25. Hai chữ số 2 và 5 còn nguyên, sao số lại nhỏ đi nhiều thế?
+
+Trong 205, chữ số 2 chỉ hai trăm. Số 0 báo rằng không có chục nào. Bỏ 0 và viết hai chữ số sát lại, 2 chỉ còn là hai chục. Một chỗ trống được ghi thật rõ đã giúp ta đọc đúng cả con số.
+
+[[history-more]]
+
 Mười chữ số từ 0 đến 9 cùng cách ghi theo hàng đơn vị, hàng chục, hàng trăm mà bạn dùng mỗi ngày được hoàn thiện ở Ấn Độ. Điều đặc biệt nhất là số 0 không chỉ để giữ chỗ trống, mà được coi là một **con số** thật sự, có thể đem cộng, trừ, nhân.
 
 Năm 628, nhà thiên văn và toán học Brahmagupta viết cuốn *Brahmasphutasiddhanta*. Ông định nghĩa số 0 là kết quả khi lấy một số trừ đi chính nó, và nêu luật tính với "của cải" (số dương) và "món nợ" (số âm). Viết bằng kí hiệu ngày nay, với $a>0$ và $b>0$:
@@ -164,6 +210,14 @@ Khoảng năm 1400, ở vùng Kerala miền nam Ấn Độ, Madhava còn tìm ra
 **Thử sức** · [Xóa nợ, số dư tăng hay giảm?](thu-thach/#xoa-no-so-du-tang-hay-giam)
 
 ## Baghdad: đại số và thuật toán
+
+**Bí mật của chiếc túi kín**
+
+Trong túi có vài viên bi. Em bỏ thêm 5 viên, đếm được tất cả 12 viên. Muốn biết lúc đầu có mấy viên, em chỉ việc lấy 5 viên vừa bỏ vào ra. Còn 7 viên!
+
+Nếu gọi số bi chưa biết là $x$, câu chuyện trở thành $x+5=12$. Tìm lại thứ đang ẩn đi chính là một việc người học đại số thường làm. Với bài khó hơn, có lúc ta cần ghép thêm cả một mảnh hình vuông.
+
+[[history-more]]
 
 Vào thế kỉ 8 và 9, Baghdad là một trung tâm học thuật lớn; nhiều sách toán của Hy Lạp và Ấn Độ, trong đó có sách của Brahmagupta, được dịch sang tiếng Ả Rập. Nổi bật nhất là al-Khwarizmi, làm việc dưới sự bảo trợ của khalip al-Mamun vào đầu thế kỉ 9. Cuốn sách nổi tiếng nhất của ông viết về cách giải phương trình, có tên *Hisab al-jabr w'al-muqabala*. Chữ *al-jabr* (khôi phục, bù vào) về sau thành *algebra*, nghĩa là "đại số"; còn tên ông, khi sang châu Âu, biến thành chữ *algorithm*, nghĩa là "thuật toán".
 
@@ -185,6 +239,14 @@ Ngày nay ta viết gọn: $x^2+10x+25=64$, tức là $(x+5)^2=64$. Phương tr�
 Phép "thêm vào để được bình phương đủ" này, bạn sẽ dùng lại nhiều lần khi học [Phương trình bậc hai một ẩn](lesson:quadratic-equations) ở lớp 9.
 
 ## Châu Âu: chữ số mới, logarit, toạ độ và giải tích
+
+**Một cặp số chỉ đường đến kho báu**
+
+Vẽ một bàn cờ trên giấy ô vuông. Bắt đầu ở góc dưới bên trái. Đi sang phải 3 ô, rồi đi lên 2 ô. Đánh một dấu sao ở đó. Bây giờ đổi lệnh thành sang phải 2 ô, lên 3 ô. Hai ngôi sao có trùng nhau không?
+
+Khi đã hẹn trước hướng đi và điểm xuất phát, chỉ cần gửi cho bạn hai số theo đúng thứ tự là bạn có thể tìm ra kho báu. Đó là ý tưởng của tọa độ.
+
+[[history-more]]
 
 **Năm 1202, chữ số mới.** Leonardo ở thành Pisa (Ý), sau này được gọi là Fibonacci, học cách tính của người Ả Rập khi theo cha sang Bắc Phi. Năm 1202, ông viết cuốn *Liber Abaci* (Sách tính toán), mở đầu bằng "chín chữ số của người Ấn Độ" cùng số 0, để chỉ cho người buôn bán châu Âu thấy chữ số mới tính nhanh hơn chữ số La Mã biết bao. Trong sách có bài toán đàn thỏ, sinh ra dãy số $1;\ 1;\ 2;\ 3;\ 5;\ 8;\ \ldots$ mang tên ông.
 
@@ -210,6 +272,14 @@ Nhưng nhà báo khoa học Brian Hayes đã lần ngược hơn một trăm phi
 
 ## Thế kỉ 19 và 20: táo bạo, chặt chẽ và những bài toán lớn
 
+**Thử đúng ba lần đã đủ chưa?**
+
+Em thử tính $1+3$, rồi $3+5$, rồi $5+7$. Kết quả đều là số chẵn. Nhưng nếu thử đến sáng mai, ta vẫn chưa thử được mọi cặp số lẻ.
+
+Hãy xếp mỗi số lẻ thành từng đôi que tính. Mỗi bên còn thừa một que. Ghép hai que lẻ lại, em có thêm một đôi. Cách giải thích này dùng được cho bất cứ hai số lẻ nào. Đó là sức mạnh của một chứng minh.
+
+[[history-more]]
+
 Năm 1829 và năm 1832, Nikolai Lobachevsky (Nga) và János Bolyai (Hungary), không hề biết nhau, lần lượt công bố một thứ hình học trong đó qua một điểm có nhiều đường thẳng song song với một đường thẳng cho trước. Hình học ấy không sai, nó chỉ là hình học của một không gian khác, và từ đó các nhà toán học hiểu rằng tiên đề là điều ta chọn, không phải điều hiển nhiên.
 
 Năm 1900, tại Đại hội Toán học Quốc tế ở Paris, David Hilbert nêu các bài toán mà ông cho là quan trọng nhất cho thế kỉ mới; danh sách đầy đủ gồm 23 bài và đã định hướng nghiên cứu toán học suốt thế kỉ 20. Hilbert tin rằng bài toán nào cũng sẽ có lời giải. Nhưng năm 1931, Kurt Gödel chứng minh rằng trong mọi hệ tiên đề đủ mạnh để làm số học và không mâu thuẫn, luôn có những mệnh đề đúng mà không chứng minh được bằng chính hệ ấy. Năm 1936, Alan Turing mô tả một chiếc máy tính tưởng tượng và chỉ ra có những bài toán mà không thuật toán nào giải được. Chiếc máy tưởng tượng ấy trở thành nền móng lí thuyết của máy tính ngày nay.
@@ -222,6 +292,14 @@ Còn câu đố bên lề sách của Fermat? Từ năm 1986, Andrew Wiles (Anh)
 
 ## Toán học ở Việt Nam
 
+**Từ con thỏ đến con chó**
+
+Em còn nhớ ba cái đầu và tám cái chân sau hàng rào không? Nếu thay con thỏ bằng con chó, em có phải tính lại không?
+
+Thỏ và chó đều có bốn chân. Câu chuyện đổi nhân vật mà phép tính vẫn y nguyên. Trong sách toán của người Việt cũng có một hành trình rất thú vị từ bài gà và thỏ đến câu đố gà và chó.
+
+[[history-more]]
+
 **Lương Thế Vinh** (1441–1496), quê Nam Định, đỗ trạng nguyên đời vua Lê Thánh Tông (theo sử liệu thường được dẫn là khoa Quý Mùi, năm 1463). Ông giỏi đo đạc, tính toán đến mức dân gian gọi là "Trạng Lường". Truyền thống gắn tên ông với bộ sách *Đại thành toán pháp*, được dùng trong học tập và thi cử nhiều thế kỉ; các nhà sử học toán vẫn còn bàn về việc ai biên soạn và biên soạn khi nào, nên đây vẫn là một câu hỏi mở đang chờ lời đáp. Nhiều sách toán chữ Hán khác của người Việt còn lưu lại đến nay, như *Cửu chương lập thành toán pháp* của Phạm Hữu Chung (1713) hay *Ý Trai toán pháp nhất đắc lục* của Nguyễn Hữu Thận (1829).
 
 **Lê Văn Thiêm** (1918–1991), quê Hà Tĩnh, năm 1945 trở thành người Việt Nam đầu tiên có bằng tiến sĩ toán học. Năm 1949, ông rời châu Âu về nước tham gia kháng chiến, dạy học trong vùng tự do, về sau là viện trưởng đầu tiên của Viện Toán học Việt Nam, thành lập năm 1970. Ông được coi là người khai sinh nền toán học Việt Nam hiện đại.
@@ -233,6 +311,14 @@ Còn câu đố bên lề sách của Fermat? Từ năm 1986, Andrew Wiles (Anh)
 **Ngô Bảo Châu** (sinh năm 1972 tại Hà Nội) hai lần giành huy chương vàng IMO, năm 1988 với số điểm tuyệt đối và năm 1989. Năm 2010, ông nhận Huy chương Fields vì đã chứng minh Bổ đề cơ bản trong lí thuyết dạng tự đẳng cấu, một bước then chốt của chương trình Langlands, bằng những phương pháp hình học đại số mới. Ông là người Việt Nam đầu tiên nhận giải thưởng này.
 
 ## Hôm nay: toán học gặp trí tuệ nhân tạo
+
+**Em làm người kiểm tra nhé!**
+
+Hãy tưởng tượng một trợ lí máy tính bảo rằng “Ba con gà và một con chó có tám chân”. Em tin ngay hay muốn đếm thử?
+
+Ba con gà có sáu chân, thêm bốn chân chó là mười. Một câu trả lời nghe rất tự tin vẫn có thể sai. Lần tới, thử hỏi “Bạn chỉ cho mình từng bước được không?” rồi tự kiểm tra một bước em hiểu rõ.
+
+[[history-more]]
 
 Tháng 7 năm 2025, tại IMO lần thứ 66 ở Úc, một phiên bản nâng cao của Gemini Deep Think (Google DeepMind) giải trọn vẹn 5 trong 6 bài, được 35 trên 42 điểm, tức mức huy chương vàng; bài làm do chính các giám khảo IMO chấm theo đúng tiêu chí dành cho học sinh. OpenAI cũng công bố một mô hình đạt 35 điểm, nhưng bài của mô hình này do các cựu thí sinh IMO tự chấm. Khác với năm trước, lần này AI đọc đề và viết lời giải bằng ngôn ngữ tự nhiên, không cần người dịch đề sang ngôn ngữ máy.
 

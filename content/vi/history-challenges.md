@@ -5,7 +5,7 @@ description: Thử cắt dây theo cách của Euclid, chia bánh bằng phân s
 date: 2026-12-17
 ---
 
-Chọn một câu hỏi và thử giải trên giấy trước khi mở gợi ý. Năm bài đầu chỉ cần kiến thức lớp 6. Các tình huống dưới đây được soạn lại từ những ý tưởng trong lịch sử Toán học. Bấm vào tên người hoặc tài liệu để xem nguồn.
+Em thích chia bánh, xếp sỏi hay lăn bánh xe? Hãy đoán trước, rồi thử trên hình. Em có thể làm lại bất cứ lúc nào. Phần “Đố cả nhà” có một câu mới để em thử cùng người thân. Dưới mỗi hình là bài toán đầy đủ, gợi ý và lời giải.
 
 ## Cắt dây cùng Euclid
 

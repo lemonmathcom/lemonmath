@@ -5,7 +5,7 @@ description: Cut string with Euclid, share bread using Egyptian fractions and di
 date: 2026-12-17
 ---
 
-Pick a question and try it on paper before opening the hint. Grade 6 maths is enough for the first five. These problems adapt historical ideas for today’s classroom. Follow the links in each introduction to explore the sources.
+Would you like to share bread, group stones or roll a wheel? Make a prediction, then try it on the picture. Start again whenever you like. “Ask your family” gives you a new puzzle to share. The full problem, a hint and the solution follow each activity.
 
 ## Cutting string with Euclid
 

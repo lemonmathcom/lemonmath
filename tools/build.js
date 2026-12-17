@@ -1535,6 +1535,7 @@ function aboutPage(lang, page, dirFn) {
  * (:::example, :::story, :::exercise ::hint ::solution) and lesson:<id> links. Pages /vi/lich-su-toan-hoc/ and
  * /history-of-maths/, linked from the "Learn" column of the footer. Every fact carries a source at the end of the article.
  */
+const historyLab = require('../assets/history-lab');
 const HIST_TEXT = {
   vi: { nav: 'Lịch sử Toán học', by: 'Lemonmath', mins: (n) => n + ' phút đọc', type: 'bài đọc lịch sử toán học' },
   en: { nav: 'History of maths', by: 'Lemonmath', mins: (n) => n + ' min read', type: 'history of mathematics reading' }
@@ -1568,13 +1569,19 @@ function historyPage(lang, page, practice = false) {
   const jump = practice ? '' : '<p class="history-jump"><a href="' + relDir(d, historyTasksDir(lang)) + '">' +
     (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
+  const intro = practice ? '' : historyLab.render('g6-add-subtract-fractions', lang);
+  const lessonsForTasks = [...historyLinks[lang].keys()];
+  let taskIndex = 0;
+  const reading = practice ? r.html.replace(/<section class="box box-exercise"/g, start =>
+    historyLab.render(lessonsForTasks[taskIndex++], lang) + start) : historyLab.chapters(r.html, lang);
   const body = '<article class="lesson about hist-page' + (practice ? ' hist-tasks' : '') + '" data-pagefind-body><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + parent + '</nav>\n' +
-    '<h1>' + esc(meta.title) + '</h1>\n<p class="meta">' + esc(H.by) + (date ? ' · <time datetime="' + esc(date) + '">' + esc(day(date)) + '</time>' : '') + ' · ' + esc(H.mins(Math.max(5, Math.round(words / (lang === 'vi' ? 280 : 220)))))  /* Vietnamese counts syllables */ + '</p>\n' +
-    pageActions(lang, d) + jump + toc + '\n<div class="prose">\n' + resolveLinks(r.html, d, lang, 'content/' + lang + '/' + file) + '\n</div></article>';
+    '<h1>' + esc(practice ? meta.title : H.nav) + '</h1>' + intro + '\n<p class="meta">' + esc(H.by) + (date ? ' · <time datetime="' + esc(date) + '">' + esc(day(date)) + '</time>' : '') + ' · ' + esc(H.mins(Math.max(5, Math.round(words / (lang === 'vi' ? 280 : 220)))))  /* Vietnamese counts syllables */ + '</p>\n' +
+    jump + pageActions(lang, d) + (practice ? toc : '<details class="hl-toc"><summary>' +
+      (lang === 'vi' ? 'Chọn một chặng lịch sử' : 'Choose a stop in history') + '</summary>' + toc + '</details>') + '\n<div class="prose">\n' + resolveLinks(reading, d, lang, 'content/' + lang + '/' + file) + '\n</div></article>';
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
     datePublished: date || undefined, dateModified: page.modified || date || undefined, mainEntityOfPage: abs(d), learningResourceType: practice ? 'Exercise' : H.type,
     author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || seoTitle(meta.title), description: meta.description, body, ogType: 'article', math: r.math > 0, styles: ['assets/history.css'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || seoTitle(meta.title), description: meta.description, body, ogType: 'article', math: r.math > 0, styles: ['assets/history.css'], scripts: ['assets/history-lab.js'],
     jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, ...(practice ? [{ name: H.nav, url: abs(historyDir(lang)) }] : []), { name: meta.title, url: abs(d) }])] }), page.modified || date);
 }
 
