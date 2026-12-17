@@ -1,0 +1,31 @@
+.wm { max-width: 45rem; margin: auto; padding-bottom: 2rem; overflow-wrap: anywhere; }
+.wm h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin-bottom: .5rem; }
+.wm h2 { font-size: clamp(1.25rem, 4vw, 1.55rem); line-height: 1.35; margin: 0; }
+.wm p { margin: .6rem 0 1rem; }
+.wm-lead { font-size: 1.08rem; }
+.wm nav, .wm-options { display: flex; gap: .55rem; flex-wrap: wrap; }
+.wm nav a, .wm button { padding: .55rem .9rem; min-height: 46px; border: 1px solid var(--line); border-radius: .75rem; color: var(--ink); background: var(--surface); font: inherit; font-weight: 700; text-align: center; }
+.wm nav a { display: inline-flex; align-items: center; border-radius: 2rem; text-decoration: none; }
+.wm button { flex: 1 1 10rem; cursor: pointer; border-color: var(--muted); }
+.wm nav a:hover, .wm button:hover { background: var(--surface2); }
+.wm button[aria-pressed=true] { background: var(--ink); color: var(--surface); }
+.wm :focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
+.wm-tip, .wm .wm-step { color: var(--muted); font-size: .94rem; }
+.wm .wm-step { font-weight: 700; margin: 0 0 .45rem; }
+.wm-card { scroll-margin-top: 6rem; margin: 1rem 0 1.6rem; padding: clamp(1rem, 4vw, 1.55rem); background: var(--surface); border: 1px solid var(--line); border-radius: 1.3rem; }
+.wm-card::before { content: ''; display: block; width: 3rem; height: .34rem; background: #25927b; border-radius: 1rem; margin-bottom: .7rem; }
+.wm #price::before { background: #dd9422; }
+.wm #birthdays::before { background: #7671cc; }
+.wm .wm-response { margin: .9rem 0 0; font-weight: 700; }
+.wm .wm-response:empty, .wm:not(.wm-interactive) :is(.wm-tip, .wm-options) { display: none; }
+.wm summary { cursor: pointer; padding: .7rem 0; min-height: 44px; font-weight: 700; }
+.wm-lab { padding: 1rem; margin: .5rem 0 1rem; border-radius: .9rem; background: var(--surface2); }
+.wm-lab p { margin-top: 0; }
+.wm-lab input { display: block; margin: 0; height: 44px; width: 100%; accent-color: var(--link); cursor: pointer; }
+.wm-lab output { display: block; font-weight: 750; font-variant-numeric: tabular-nums; }
+.wm-parent { font-weight: 700; }
+@media print {
+  .wm nav, .wm .wm-tip, .wm .wm-lab, .wm .wm-response { display: none; }
+  .wm-card { break-inside: avoid; }
+  .wm button[aria-pressed] { background: none; color: inherit; }
+}

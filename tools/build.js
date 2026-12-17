@@ -38,6 +38,16 @@ const { journeyDiagnostic } = require('./journey-diagnostic.js');
 const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, schoolGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
 const skillPractice = require('./skill-practice.js');
 const coreSkills = require('./core-skills.js');
+const whyMaths = require('./why-maths.js');
+function whyMathsPage(lang) {
+  const d = whyMaths.dir(lang), altDir = whyMaths.dir(other(lang));
+  const article = PARENT_ARTICLES[lang].find(a => a.id === 'why-learn-maths');
+  const page = whyMaths.render(lang, relDir(d, articleDir(lang, article)), id => relDir(d, lessonDir(lang, byId[id])));
+  put(lang, d, altDir, shell({ ...page, title: seoTitle(page.title), lang, dir: d, altDir, noCalc: true,
+    styles: ['assets/why-maths.css'], scripts: ['assets/why-maths.js']
+  }), isoDay(gitDate('tools/why-maths.js')));
+}
+
 const spot = require('./spot-error.js');
 
 function spotLink(lang, d, vi, en) {
@@ -1017,6 +1027,8 @@ function homePage(lang) {
     '<script>' + HOME_ME_JS + '</script>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
     quickLinks + examSection + strengths + toolsHome(lang, d) +
+    '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
+    (lang === 'vi' ? 'Thử 3 tình huống từ tiểu học đến THPT.' : 'Try three challenges from primary to upper secondary.') + '</p>' +
     '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
     // "Học cùng nhau" and "Bốn bước tự học" left the home page (14/12/2026, owner: "có"): the arena and groups stay in the Practice menu,
     // parents and teachers have their own links at the top of the page.
@@ -1592,6 +1604,8 @@ function parentArticlePage(lang, a) {
   const dateText = date ? new Date(date + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
   const body = '<article class="lesson about par-article"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, pd) + '">' + esc(T.parents) + '</a></nav>\n' +
     '<h1>' + esc(meta.title) + '</h1>\n<p class="par-meta">' + esc(P.by) + (dateText ? ' · ' + esc(dateText) : '') + ' · ' + esc(P.mins(Math.max(3, Math.round(a.words / 220)))) + '</p>\n' + pageActions(lang, d) +
+    (a.id === 'why-learn-maths' ? '<p><a class="btn" href="' + relDir(d, whyMaths.dir(lang)) + '">' +
+      (lang === 'vi' ? 'Cùng con thử 3 tình huống →' : 'Try three challenges with your child →') + '</a></p>' : '') +
     '<div class="prose">\n' + resolveLinks(a.rendered.html, d, lang, a.rel) + '\n</div>\n' +
     '<section class="par-more"><h2>' + esc(P.moreH) + '</h2>' + guideCard(lang, d) + articleList(lang, d, a) + '<p><a href="' + relDir(d, pd) + '#bai-viet">← ' + esc(P.back) + '</a></p></section></article>';
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
@@ -2176,6 +2190,7 @@ function searchIndex(lang) {
   const T = UI[lang];
   const rows = [];
   if (lang === 'vi') rows.push({ t: 'Luyện Toán theo kỹ năng', s: 'Theo bước, thao tác và tự luận', u: skillPractice.directory.slice(3) });
+  rows.push({ t: whyMaths.title[lang], s: lang === 'vi' ? 'Ba thử thách thực tế' : 'Three real-life challenges', u: whyMaths.dir(lang).slice(lang === 'vi' ? 3 : 0) });
   rows.push({ t: T.examsNav, s: T.examsHome, u: examsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   rows.push({ t: diagnosticTitle(lang), s: 'SAT Math · V-ACT · AP Calculus', u: diagnosticDir(lang).slice(lang === 'vi' ? 3 : 0) });
   rows.push({ t: lang === 'vi' ? 'Tìm bước sai' : 'Spot the error', s: T.aiNav, u: spot.dir(lang).slice(lang === 'vi' ? 3 : 0) });
@@ -2604,6 +2619,7 @@ async function main() {
     console.log(`Writing ${lang} pages and practice data…`);
     const localizedBank = lang === 'en' ? englishQuestionBank : questionBank;
     spotPage(lang);
+    whyMathsPage(lang);
     coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
