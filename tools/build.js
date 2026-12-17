@@ -39,13 +39,16 @@ const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, school
 const skillPractice = require('./skill-practice.js');
 const coreSkills = require('./core-skills.js');
 const whyMaths = require('./why-maths.js');
+const whyChapters = require('./why-chapters.js');
 function whyMathsPage(lang) {
   const d = whyMaths.dir(lang), altDir = whyMaths.dir(other(lang));
   const article = PARENT_ARTICLES[lang].find(a => a.id === 'why-learn-maths');
-  const page = whyMaths.render(lang, relDir(d, articleDir(lang, article)), id => relDir(d, lessonDir(lang, byId[id])));
+  const page = whyMaths.render(lang, relDir(d, articleDir(lang, article)),
+    id => relDir(d, lessonDir(lang, byId[id])),
+    n => whyChapters.links(lang, grades.find(g => g.n === n).chapters, ch => relDir(d, chapterDir(lang, ch))));
   put(lang, d, altDir, shell({ ...page, title: seoTitle(page.title), lang, dir: d, altDir, noCalc: true,
     styles: ['assets/why-maths.css'], scripts: ['assets/why-maths.js']
-  }), maxDay(['tools/why-maths.js', 'data/why-grades.json'].map(f => isoDay(gitDate(f)))));
+  }), maxDay(['tools/why-maths.js', 'data/why-grades.json', 'data/why-chapters.json'].map(f => isoDay(gitDate(f)))));
 }
 
 const spot = require('./spot-error.js');
@@ -1200,6 +1203,7 @@ function chapterIntro(lang, ch, d) {
     html.slice(quiz).replace('data-quiz', 'data-quiz data-nolog data-ready') + '</details>', d, lang, rel);
 }
 
+const examplesDate = isoDay(gitDate('data/why-chapters.json'));
 function chapterPage(lang, ch) {
   const T = UI[lang], d = chapterDir(lang, ch), alt = chapterDir(other(lang), ch), g = ch.grade;
   const formulas = checks.chapter(lang, ch.id, checkHref(lang, d));
@@ -1214,10 +1218,12 @@ function chapterPage(lang, ch) {
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(intro) + '</p></div></header>\n' + pageActions(lang, d) +
+    (g.exam ? '' : '<a class="wc-jump" href="#thuc-te">' + (lang === 'vi' ? 'Toán này dùng ở đâu? ↓' : 'Where can I use this maths? ↓') + '</a>') +
     formulas + extra +
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
     '<ol class="lesson-list path">\n' + items +
     (hasReview(ch) ? '<li><a href="' + relDir(d, reviewDir(lang, ch)) + '"><span class="tick" aria-hidden="true"></span><span class="ll-title">📝 ' + esc(T.review.cardH) + '</span></a></li>' : '') + '</ol>\n' +
+    (g.exam ? '' : whyChapters.examples(lang, ch, relDir(d, whyMaths.dir(lang)) + '#' + whyMaths.storyId(lang, g.n))) +
     spotInvite(lang, d, g, ch) + levelPractice(lang, d, ch, 'lp-chapter') +
     chapterHandbookLinks(lang, d, ch) +
     (ch.pack && ch.pack[lang] ? '<p class="pack-link"><a href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(T.review.packLink) + '</a> <small>' + esc(T.review.packNote) + '</small></p>\n' : '') +
@@ -1226,10 +1232,10 @@ function chapterPage(lang, ch) {
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
     math: !!extra, scripts: ['assets/plan.js', 'assets/path.js'],
-    styles: formulas || skills ? [checks.style] : [],
+    styles: (formulas || skills ? [checks.style] : []).concat(g.exam ? [] : ['assets/why-chapters.css']),
     side: { grade: g, chapter: ch.id },
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(d) }])]
-  }), maxDay(ch.lessons.map((l) => l.content[lang].modified)));
+  }), maxDay(ch.lessons.map((l) => l.content[lang].modified).concat(g.exam ? [] : [examplesDate])));
 }
 
 /*

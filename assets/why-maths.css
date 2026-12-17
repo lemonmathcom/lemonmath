@@ -73,3 +73,8 @@
   .wg-choices button { flex-basis: 100%; }
 }
 @media print { .wm .wg-grades, .wg-back { display: none; } }
+.wg-chapters { margin: .8rem 0; padding: 0 .9rem; border-radius: .75rem; background: var(--surface2); }
+.wg-chapters summary { color: var(--link); }
+.wg-chapters ol { padding: 0 0 .5rem 1.45rem; margin: 0; }
+.wg-chapters li { margin: 0; }
+.wg-chapters a { display: block; min-height: 44px; padding: .5rem 0; }

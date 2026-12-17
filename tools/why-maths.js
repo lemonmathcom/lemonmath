@@ -234,7 +234,7 @@ function illustration(grade, vi) {
     (vi ? 'Dây nối hai góc đối diện. Hình minh họa không theo tỉ lệ.' : 'The rope joins opposite corners. Diagram not to scale.')}</figcaption></figure>`;
 }
 
-function gradeStories(lang, lessonUrl) {
+function gradeStories(lang, lessonUrl, chapterLinks) {
   const vi = lang === 'vi';
   const label = grade => (vi ? 'Lớp ' : 'Grade ') + grade;
   const picker = stories.map(({ grade }) => `<a href="#${storyId(lang, grade)}">${label(grade)}</a>`).join('');
@@ -243,6 +243,7 @@ function gradeStories(lang, lessonUrl) {
     return `<section id="${id}" class="wg-story${grade <= 3 ? ' wg-young' : ''}" tabindex="-1" aria-labelledby="${id}-heading">
       <a class="wg-back" href="#grades">${vi ? '↑ Chọn lớp khác' : '↑ Change grade'}</a>
       <h3 id="${id}-heading">${label(grade)} · ${esc(c.title)}</h3>
+      ${chapterLinks(grade)}
       <p class="wg-prompt" id="${id}-question">${esc(c.question)}</p>
       ${illustration(grade, vi)}
       <div class="wg-choices" role="group" aria-labelledby="${id}-question" data-answer="${answer}">
@@ -267,11 +268,11 @@ function gradeStories(lang, lessonUrl) {
     ${pages}`;
 }
 
-function render(lang, parent, lessonUrl) {
+function render(lang, parent, lessonUrl, chapterLinks = () => '') {
   const vi = lang === 'vi';
   const description = vi
-    ? 'Từ chia cốc cho bạn đến rào vườn rau, 12 tình huống thực tế từ lớp 1 đến lớp 12 có gợi ý, lời giải từng bước và bài cho em tự thử.'
-    : 'From sharing cups to fencing a garden, try 12 real-life maths problems for grades 1–12 with hints, worked solutions and practice.';
+    ? 'Vì sao cần học Toán? Chọn lớp từ 1 đến 12 và tìm hai tình huống thực tế trong mỗi chương. Có gợi ý, lời giải từng bước và bài cho em tự thử.'
+    : 'Why learn maths? Choose your grade from 1 to 12 and explore two real-life problems per chapter with hints, worked solutions and practice.';
   const cards = challenges.map(({ id, lesson, answer, min, max, value, [lang]: c }, index) => `
     <section class="wm-card" id="${id}" aria-labelledby="${id}-title">
       <p class="wm-step">0${index + 1} · ${c.level}</p>
@@ -314,8 +315,8 @@ function render(lang, parent, lessonUrl) {
     </section>`).join('');
   const body = `<article class="wm" data-pagefind-body>
     <h1>${title[lang]}</h1>
-    <p class="wm-lead">${vi ? 'Em muốn chia đủ cốc cho các bạn? Hay muốn biết mình được trả lại bao nhiêu tiền? Chọn lớp của em rồi cùng thử nhé.' : 'Can you find enough cups for your friends or check the change you get at a shop? Choose your grade to try a problem.'}</p>
-    ${gradeStories(lang, lessonUrl)}
+    <p class="wm-lead">${vi ? 'Em muốn chia đủ cốc cho các bạn? Hay muốn biết mình được trả lại bao nhiêu tiền? Chọn lớp của em rồi mở danh sách tình huống theo chương hoặc thử câu hỏi ngay bên dưới.' : 'Can you find enough cups for your friends or check the change you get at a shop? Choose your grade, then browse the problems by chapter or try the question below.'}</p>
+    ${gradeStories(lang, lessonUrl, chapterLinks)}
     <h2>${vi ? 'Ba thử thách có thanh trượt' : 'Three more challenges with sliders'}</h2>
     <p>${vi ? 'Chọn một thử thách. Kéo thanh trượt trong lời giải để xem điều gì thay đổi.' : 'Choose a challenge and move the slider in the solution to see what changes.'}</p>
     <nav aria-label="${vi ? 'Chọn cấp học' : 'Choose a level'}">${challenges.map(c => `<a href="#${c.id}">${c[lang].level}</a>`).join('')}</nav>
