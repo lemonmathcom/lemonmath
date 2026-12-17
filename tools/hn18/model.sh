@@ -9,6 +9,8 @@ export PATH="$PWD/bin:$PATH" OLLAMA_NO_CLOUD=1
 ollama serve >server.log 2>&1 &
 trap 'kill "$!" || true' EXIT
 for i in {1..30}; do if curl -fsS http://localhost:11434/api/version; then break; fi; sleep 1; done
-ollama pull qwen3.5:4b >pull.log 2>&1 || { tail -c 350 pull.log; exit 1; }
+for model in qwen3.5:4b gemma4:e4b; do
+ollama pull "$model" >pull.log 2>&1 || { tail -c 350 pull.log; exit 1; }
+done
 cd "$GITHUB_WORKSPACE"
 "$@"
