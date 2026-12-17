@@ -1,0 +1,21 @@
+name: Hanoi local inference check
+on: push
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: tools/hn18
+          persist-credentials: false
+      - run: |
+          bash tools/hn18/model.sh python3 - <<'PY'
+          import urllib.request,json
+          payload=dict(model="qwen3.5:4b",stream=False,think=False,format="json",messages=[dict(role="user",content='Giải bài toán 12 x 7. Return JSON {"answer":"number"}')])
+          result=json.load(urllib.request.urlopen('http://localhost:11434/api/chat',json.dumps(payload).encode()))
+          assert str(json.loads(result['message']['content'])['answer'])=='84'
+          print('OK')
+          PY
