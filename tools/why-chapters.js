@@ -11,7 +11,7 @@ function links(lang, chapters, url) {
   </details>`;
 }
 
-function examples(lang, ch, back) {
+function examples(lang, ch, back, lessonMenu = '') {
   const vi = lang === 'vi';
   const n = ch.grade.n;
   const items = cases[ch.id];
@@ -32,6 +32,7 @@ function examples(lang, ch, back) {
         </details>
       </details>`;
     }).join('')}
+    ${lessonMenu}
     <a href="${esc(back)}">${vi ? 'Xem thêm câu chuyện Toán lớp ' : 'More maths stories for grade '}${n} →</a>
   </section>`;
 }

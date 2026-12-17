@@ -230,6 +230,7 @@
   }
   function addListen() {
     // per question: exercises, the check-yourself quiz, warm-ups and the statement of each example
+    $$('.wl-question, .wl details > p, .wl-work li', art).forEach(function (q) { q.appendChild(sayBtn(T.listen, function () { return sayText(q); })); });
     $$('.ex-q', prose).forEach(function (q) { q.appendChild(sayBtn(T.listen, function () { return sayText(q); })); });
     $$('.qz-item', prose).forEach(function (it) {
       var q = $('.qz-q', it);
@@ -396,8 +397,14 @@
 
 /* Print the story even when it was folded for reading. */
 (function () {
-  var story = document.querySelector('.box-story'), closed;
-  if (!story) return;
-  window.addEventListener('beforeprint', function () { closed = !story.open; story.open = true; });
-  window.addEventListener('afterprint', function () { if (closed) story.open = false; });
+  document.querySelectorAll('.box-story, .wl details').forEach(function (story) {
+    var closed = false;
+    window.addEventListener('beforeprint', function () {
+      if (!story.open) { closed = true; story.open = true; }
+    });
+    window.addEventListener('afterprint', function () {
+      if (closed) story.open = false;
+      closed = false;
+    });
+  });
 })();
