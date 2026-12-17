@@ -1,0 +1,171 @@
+[
+  {
+    "id": "vu-huu",
+    "name": "Vũ Hữu",
+    "date": "1463",
+    "sources": [
+      {
+        "url": "https://scov.gov.vn/van-hoc-nghe-thuat/giai-thoai-viet-nam/khong-thua-khong-thieu-mot-vien.html",
+        "label": "Vũ Ngọc Khánh · Kho tàng giai thoại Việt Nam"
+      }
+    ],
+    "vi": {
+      "title": "Viên gạch tưởng như thừa",
+      "hook": "Sửa xong cổng thành mà vẫn còn một viên gạch. Người tính nhầm rồi sao?",
+      "first": "Vũ Hữu quê ở Mộ Trạch, đỗ Hoàng giáp năm 1463. Người xưa kể một giai thoại về tài tính toán của ông. Một đêm, ông cùng mọi người đi đo các cổng thành. Sáng ra, ông đã biết cần chuẩn bị bao nhiêu gạch.",
+      "second": "Đến khi thợ đặt xong hàng gạch cuối, nhà vua thấy còn một viên. Lạ hơn nữa, nó khác cỡ những viên kia. Vũ Hữu đã để ý một chỗ mòn ở mặt bên kia tường. Ông đặt làm riêng viên ấy để vá đúng chỗ đó. Thế là vừa đủ!",
+      "game": "Chừa lối cho người đi",
+      "goal": "Trong cổng thành tưởng tượng của em, tường có 4 hàng, mỗi hàng 7 ô. Lối đi rộng 3 ô, cao 2 ô. Cần bao nhiêu viên gạch vuông?",
+      "paper": "Vẽ 4 hàng, mỗi hàng 7 ô. Xóa 3 ô giữa ở từng hàng trong hai hàng dưới. Đếm những ô còn lại.",
+      "question": "Nếu lối đi cao thêm một hàng, em bớt mấy viên?",
+      "answer": "Mỗi hàng cửa chiếm 3 ô. Em bớt 3 viên, còn 19 viên."
+    },
+    "en": {
+      "title": "The brick left over",
+      "hook": "The gate was finished. One brick remained. Had someone miscounted?",
+      "first": "Vũ Hữu came from Mộ Trạch and earned the rank of Hoàng giáp in 1463. An old tale tells how he and his helpers measured the city gates one night. By morning, he knew how many bricks to order.",
+      "second": "After the last row went in, the king spotted an extra brick. It was a different size! Vũ Hữu had noticed a worn patch on the other side of the wall. He had ordered that very brick to fit the gap. Every brick had a home.",
+      "game": "Leave room for a doorway",
+      "goal": "Your imaginary wall has 4 rows of 7 squares. The opening is 3 squares wide and 2 high. How many square bricks do you need?",
+      "paper": "Draw 4 rows of 7 squares. Erase the middle 3 squares in each of the two bottom rows. Count what remains.",
+      "question": "What if the doorway were one row taller?",
+      "answer": "One more row of the doorway uses 3 spaces. Subtract 3 bricks to get 19."
+    }
+  },
+  {
+    "id": "luong-the-vinh",
+    "name": "Lương Thế Vinh",
+    "date": "1463",
+    "sources": [
+      {
+        "url": "https://vnexpress.net/trang-nguyen-nao-duoc-menh-danh-trang-luong-3683453-p5.html",
+        "label": "VnExpress · Trạng Lường"
+      }
+    ],
+    "vi": {
+      "title": "Cái cây có chiếc thước dưới chân",
+      "hook": "Làm sao đo đến tận ngọn cây khi cả nhóm vẫn đứng dưới đất?",
+      "first": "Có một giai thoại về thuở nhỏ của Lương Thế Vinh, người sau này được dân gian gọi là Trạng Lường. Đám bạn muốn biết một cây cổ thụ cao bao nhiêu. Vinh nhìn xuống đất. Dưới chân cây có một thứ dài ngoẵng mà chẳng ai cần trèo lên để đo. Đó là cái bóng!",
+      "second": "Cậu dựng một chiếc gậy rồi đo cả bóng gậy lẫn bóng cây. Bí quyết nằm ở chữ “cùng”. Cây và gậy cùng đứng thẳng trên đất bằng, cùng hứng nắng một lúc. Bóng cây dài gấp mấy lần bóng gậy thì cây cũng cao gấp bấy nhiêu lần gậy.",
+      "game": "Đổi nắng, đo bóng",
+      "goal": "Trong trò chơi này gậy cao 1 m. Thử hai vị trí Mặt Trời. Bóng thay đổi, còn cây thì sao?",
+      "paper": "Vẽ gậy cao 1 m có bóng dài 2 m. Cùng lúc ấy bóng cây dài 8 m. Xếp mấy bóng gậy mới vừa bóng cây?",
+      "question": "Nếu bóng gậy chỉ dài nửa mét thì bóng cây dài bao nhiêu?",
+      "answer": "Cây cao gấp 4 lần gậy. Bốn đoạn nửa mét nối tiếp nhau dài 2 m."
+    },
+    "en": {
+      "title": "A ruler at the foot of a tree",
+      "hook": "How can you measure to the treetop with both feet on the ground?",
+      "first": "A childhood tale tells of Lương Thế Vinh, later nicknamed Trạng Lường for his skill at measuring. His friends wondered how tall an old tree was. Vinh looked down. Something long stretched across the ground, ready to measure. A shadow!",
+      "second": "He stood up a stick and measured both shadows. The key is timing. The tree and stick stand upright on level ground in the same sunlight. If the tree casts a shadow four times as long, it must be four times as tall.",
+      "game": "Move the sun",
+      "goal": "The stick is 1 m tall. Try both sun positions. The shadows change. What about the tree?",
+      "paper": "A 1 m stick casts a 2 m shadow. The tree’s shadow is 8 m at the same time. How many stick shadows fit?",
+      "question": "What if the stick’s shadow were half a metre?",
+      "answer": "The tree is four times as tall. Four half metres make 2 m."
+    }
+  },
+  {
+    "id": "le-van-thiem",
+    "name": "Lê Văn Thiêm",
+    "date": "1981–1982",
+    "sources": [
+      {
+        "url": "https://www.vms.org.vn/storage/attachments/TTTH_23S3.pdf",
+        "label": "Hội Toán học Việt Nam · Thông tin Toán học 23(3), tr. 1–3"
+      }
+    ],
+    "vi": {
+      "title": "Dòng nước trốn trong đất",
+      "hook": "Mặt đập trông khô ráo. Làm thế nào biết nước đang đi đâu ở bên trong?",
+      "first": "Giữa những mùa lũ năm 1981 và 1982, đập thủy điện Hòa Bình vẫn đang xây. Nước có thể len vào những khe rất nhỏ giữa các hạt đất. Các kĩ sư cần biết nước thấm qua đập ra sao để tìm chỗ cần gia cố.",
+      "second": "Từ trước đó, giáo sư Lê Văn Thiêm đã khuyến khích đồng nghiệp dùng toán giải những bài toán của sông nước. Ông cử người đi học thêm về tính toán. Nhóm nghiên cứu viết phần mềm tính dòng thấm. Kết quả đã giúp các kĩ sư ở công trình Hòa Bình lựa chọn cách gia cố đập.",
+      "game": "Theo dấu giọt nước",
+      "goal": "Ở mô hình ô vuông này, nước đi mỗi lượt một ô sang phải, trái, lên hoặc xuống qua đất màu nâu. Đá xám chặn nước. Hãy đoán đường nước đi. Đập thật phức tạp hơn nhiều.",
+      "paper": "Vẽ hai ô đất chỉ chạm nhau ở góc. Theo luật trên, nước có qua trực tiếp được không? Thêm một ô đất để nối chúng.",
+      "question": "Chỉ chạm góc có đủ cho nước đi qua không?",
+      "answer": "Trong trò chơi, hai ô phải chung một cạnh. Đặt ô nối ngay bên cạnh ô đầu và ngay trên hoặc dưới ô kia."
+    },
+    "en": {
+      "title": "Water hidden in the soil",
+      "hook": "The outside of a dam looks dry. How can you tell where water travels inside it?",
+      "first": "During the flood seasons of 1981 and 1982, the Hòa Bình hydropower dam was still being built. Water can creep through tiny spaces between grains of soil. Engineers needed to understand that seepage to decide where to strengthen the dam.",
+      "second": "Professor Lê Văn Thiêm had encouraged colleagues to use maths to study rivers and water. He sent researchers to study computing. The team developed software to calculate seepage. Their results helped engineers choose how to reinforce the dam at Hòa Bình.",
+      "game": "Trace a drop",
+      "goal": "In this grid model water moves one square per turn through brown soil, up, down, left or right. Grey rock blocks it. Predict its path. A real dam is far more complex.",
+      "paper": "Draw two soil squares touching only at a corner. Can water pass directly between them? Add a square to connect them.",
+      "question": "Is touching at a corner enough?",
+      "answer": "In this game squares must share an edge. Place a square beside the first and directly above or below the second."
+    }
+  },
+  {
+    "id": "hoang-xuan-sinh",
+    "name": "Hoàng Xuân Sính",
+    "date": "1975",
+    "sources": [
+      {
+        "url": "https://tuoitre.vn/cuoc-gap-dinh-menh-giua-giao-su-hoang-xuan-sinh-va-thien-tai-toan-hoc-alexander-grothendi-20250523180547718.htm",
+        "label": "Tuổi Trẻ / AFP · Hoàng Xuân Sính"
+      },
+      {
+        "url": "https://science.thanglong.edu.vn/index.php/volc/article/download/112/70/229",
+        "label": "John C. Baez · Hoàng Xuân Sính’s thesis"
+      }
+    ],
+    "vi": {
+      "title": "Những lá thư đầy toán",
+      "hook": "Nếu thầy ở cách em hàng nghìn cây số và không có cuộc gọi video, em sẽ hỏi bài thế nào?",
+      "first": "Khi nhà toán học Alexander Grothendieck đến Việt Nam giảng bài, cô giáo Hoàng Xuân Sính ghi chép bài giảng của ông. Sau đó, hai người trao đổi toán học qua thư. Ở Hà Nội năm 1972, có những đêm bà viết luận án bằng tay dưới ánh đèn dầu.",
+      "second": "Năm 1975, bà bảo vệ thành công luận án ở Pháp. Bà nghiên cứu những cấu trúc toán học giúp ta hiểu các kiểu đối xứng phức tạp. Ta thử một ý nhỏ trước nhé. Hai cách xoay và lật cùng một hình có luôn đưa nó về cùng một chỗ không?",
+      "game": "Con tem đổi hướng",
+      "goal": "Hãy tưởng tượng một con tem trong suốt có ngôi sao ở góc trên trái. Xoay là quay sang phải một phần tư vòng. Lật là đổi trái và phải như soi gương. Thử đổi thứ tự hai bước.",
+      "paper": "Đánh dấu một góc tờ giấy vuông. Xoay rồi lật trái phải. Đặt lại như cũ rồi lật trước, xoay sau.",
+      "question": "Muốn hoàn tác một lần xoay phải thì làm thế nào?",
+      "answer": "Xoay trái một phần tư vòng hoặc xoay phải thêm ba lần. Cả hai cách đều đưa tem về hướng ban đầu."
+    },
+    "en": {
+      "title": "Letters full of maths",
+      "hook": "How would you ask a teacher thousands of miles away for help without video calls?",
+      "first": "When mathematician Alexander Grothendieck lectured in Vietnam, teacher Hoàng Xuân Sính took notes. Later they exchanged mathematical ideas by letter. In Hanoi in 1972, she spent nights writing her thesis by hand in the light of an oil lamp.",
+      "second": "In 1975 she defended her thesis in France. Her work explored mathematical structures that help us study complex symmetries. Here is a first taste. Do two ways of turning and flipping a shape always put it in the same place?",
+      "game": "The turning stamp",
+      "goal": "Imagine a transparent stamp with a star at the top left. A turn rotates it a quarter clockwise. A flip swaps left and right like a mirror. Try reversing the order.",
+      "paper": "Mark a corner on a paper square. Turn then flip it left to right. Start over and flip before turning.",
+      "question": "How can you undo a clockwise quarter turn?",
+      "answer": "Turn a quarter anticlockwise or make three more clockwise quarter turns. Both return the stamp to its original orientation."
+    }
+  },
+  {
+    "id": "ngo-bao-chau",
+    "name": "Ngô Bảo Châu",
+    "date": "2010",
+    "sources": [
+      {
+        "url": "https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/wp-content/icmfiles/uploads/Ngo_Bao_Chau_profile1.pdf",
+        "label": "International Mathematical Union · Fields Medal 2010"
+      }
+    ],
+    "vi": {
+      "title": "Đổi cách nhìn một bài toán",
+      "hook": "Có khi nào em nhìn một hàng số mãi vẫn chưa hiểu, rồi vẽ một hình và bỗng thấy ngay điều bí mật?",
+      "first": "Trong toán học, một kết quả giúp ta chứng minh điều khác thường được gọi là bổ đề. Có một bổ đề mang tên “Bổ đề cơ bản” khiến nhiều nhà toán học trăn trở suốt khoảng ba mươi năm. Họ mới chứng minh được một số trường hợp đặc biệt.",
+      "second": "Ngô Bảo Châu tìm thấy một cách nhìn những đẳng thức rắc rối ấy qua hình học. Công trình chứng minh Bổ đề cơ bản đã mang về cho ông Huy chương Fields năm 2010. Em thử sức với một bài toán nhỏ khác, cũng dùng hình để giải thích vì sao hai cách tính lại khớp nhau.",
+      "game": "Bức tranh từ các số lẻ",
+      "goal": "Bắt đầu với một ô. Mỗi lần thêm một dải chữ L ôm cạnh phải và cạnh dưới, hình vuông lớn thêm một bậc. Em đoán được số ô tiếp theo chứ?",
+      "paper": "Vẽ một ô, rồi viền thêm 3, 5 và 7 ô bằng ba màu. Đếm theo màu và theo hàng.",
+      "question": "Vì sao dải chữ L tiếp theo luôn nhiều hơn dải trước 2 ô?",
+      "answer": "Mỗi nhánh dài thêm một ô. Góc chung vẫn chỉ tính một lần. Từ hình 5 × 5 lên 6 × 6 cần 6 + 5 = 11 ô."
+    },
+    "en": {
+      "title": "A new way to see a problem",
+      "hook": "Have you stared at a row of numbers, then drawn a picture and suddenly spotted the secret?",
+      "first": "A result that helps prove something else is often called a lemma. One called the Fundamental Lemma puzzled mathematicians for about thirty years. They had proved only a few special cases.",
+      "second": "Ngô Bảo Châu found a way to see the difficult equalities through geometry. His proof of the Fundamental Lemma earned him a Fields Medal in 2010. Try a different, much smaller puzzle in which a picture explains why two calculations agree.",
+      "game": "Painting with odd numbers",
+      "goal": "Start with one tile. Add an L along the right and bottom edges to grow the square. Can you predict how many tiles come next?",
+      "paper": "Draw a tile. Add borders of 3, 5 and 7 tiles in three colours. Count by colour and by row.",
+      "question": "Why does each L need two more tiles than the previous one?",
+      "answer": "Each arm grows by one. The shared corner still counts just once. Growing from 5 × 5 to 6 × 6 takes 6 + 5 = 11 tiles."
+    }
+  }
+]

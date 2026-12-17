@@ -168,3 +168,40 @@
   .ht .ht-inner, .ht .ht-paper { display:block !important; }
   .ht .ht-view, .ht summary b, .hist-page .ht-menu { display:none; }
 }
+
+/* Vietnamese maths stories */
+.vp-shelf { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr)); gap:10px; scroll-margin-top:6rem; margin:1.25rem 0; }
+.vp-shelf h3 { grid-column:1/-1; }
+.hist-page .vp-shelf a { display:flex; align-items:center; gap:.8rem; padding:1rem; background:var(--lvl-soft); color:var(--lvl-ink); border-radius:16px; text-decoration:none; line-height:1.45; }
+.vp-shelf a:hover { box-shadow:inset 0 0 0 2px currentColor; }
+.vp-shelf a span { padding:.55rem; background:#ffd56a; color:#173b50; border-radius:50%; font-weight:800; }
+.vp-shelf a:nth-of-type(even) span { background:#94e3c4; }
+.vp-tag { color:var(--lvl-ink); margin-top:1.6rem; font-weight:750; font-size:.94em; }
+.vp-page h1 span { display:block; font-size:.73em; margin-top:.3em; color:var(--lvl-ink); }
+.vp-page .vp-play { padding:clamp(12px,3vw,24px); border-radius:22px; border:1px solid var(--line); background:var(--surface); margin-top:1.3rem; break-inside:avoid; }
+.vp-play h2 { margin:0; font-size:1.35rem; }
+.vp-play .ht-scene { margin:1rem 0; }
+.vp-play .ht-buttons button:not(:last-child) { background:#106b60; color:white; }
+.vp-play .ht-buttons button:not(:last-child):hover { background:#174659; }
+.vp-play .ht-buttons button { scroll-margin:6rem; }
+.vp-play .ht-scene svg { max-width:510px; }
+.vp-live .vp-paper, .vp-play:not(.vp-live) .ht-note { display:none; }
+.vp-sources { display:grid; gap:.5em; font-size:.92em; margin:1.5em 0; }
+@media (prefers-reduced-motion:no-preference) {
+  .vp-pop { transform-box:fill-box; transform-origin:center; animation:vp-rise .38s cubic-bezier(.25,.8,.35,1.35) backwards; }
+  @keyframes vp-rise { from { opacity:.2; transform:translateY(-14px) scale(.8); } }
+}
+@media print {
+  .vp-play .ht-buttons, .vp-play .ht-note { display:none; }
+  .vp-play .vp-paper { display:block; }
+  .vp-play .ht-scene svg { max-width:80mm; print-color-adjust:exact; }
+  .vp-page .ht-menu { display:none; }
+}
+
+.vp-play [data-shadow] { transform-box:fill-box; transform-origin:left; }
+@media (prefers-reduced-motion:no-preference) {
+  .vp-turn, .vp-flip { transform-box:fill-box; transform-origin:center; animation:vp-turn .58s ease-in-out; }
+  .vp-flip { animation-name:vp-flip; }
+  @keyframes vp-turn { from { transform:rotate(-90deg); } }
+  @keyframes vp-flip { from { transform:scaleX(-1); } }
+}

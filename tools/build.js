@@ -1539,6 +1539,45 @@ function aboutPage(lang, page, dirFn) {
  * /history-of-maths/, linked from the "Learn" column of the footer. Every fact carries a source at the end of the article.
  */
 const historyLab = require('../assets/history-lab');
+const people = require('../data/history-people.json');
+const portraits = require('../assets/history-people');
+const personDir = (lang, person) => px.join(historyDir(lang), person.id);
+
+function portraitShelf(lang, d) {
+  const title = lang === 'vi' ? 'Gặp 5 nhà toán học Việt Nam' : 'Meet five Vietnamese mathematicians';
+  return `<section class="vp-shelf" id="viet-nam"><h3>${title}</h3>` +
+    people.map((p,i) => `<a href="${relDir(d,personDir(lang,p))}"><span>0${i+1}</span><div><strong>${esc(p.name)}</strong><br>${esc(p[lang].title)}</div></a>`).join('') + '</section>';
+}
+function historyPeople(lang) {
+  const vi = lang==='vi', parent = historyDir(lang), nav = HIST_TEXT[lang].nav;
+  people.forEach((p,i) => {
+    const story=p[lang], d=personDir(lang,p), alt=personDir(other(lang),p);
+    const back=relDir(d,parent), next=people[(i+1)%people.length];
+    const first=portraits.draw(p.id,0,lang);
+    const title=p.name+' · '+story.title;
+    const trail=[{name:UI[lang].home,url:abs(homeDir(lang))},{name:nav,url:abs(parent)},{name:title,url:abs(d)}];
+    const body=`<article class="lesson about hist-page vp-page" data-pagefind-body>
+      <nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${back}">${esc(nav)}</a> › <a href="${back}#viet-nam">${vi?'Toán Việt Nam':'Vietnam'}</a></nav>
+      <div class="vp-tag">${vi?'Chuyện nhà toán học':'Maths stories'} · 0${i+1} / 05 · ${i<2?(vi?'Thế kỉ XV':'15th century'):p.date}${i<2?(vi?' · Giai thoại':' · Folk tale'):''}</div>
+      <h1>${esc(p.name)}<span>${esc(story.title)}</span></h1>
+      <div class="prose"><p><strong>${esc(story.hook)}</strong></p><p>${esc(story.first)}</p><p>${esc(story.second)}</p></div>
+      <section class="vp-play" data-portrait="${p.id}" aria-labelledby="play">
+        <h2 id="play">${esc(story.game)}</h2><p>${esc(story.goal)}</p>
+        <div class="ht-scene">${first.art}</div>
+        <div class="ht-buttons"></div><div class="ht-note" role="status" aria-atomic="true">${esc(first.note)}</div>
+        <p class="vp-paper"><b>${vi?'Thử trên giấy':'On paper'}</b> · ${esc(story.paper)}</p>
+      </section>
+      <details class="hl-reading"><summary>${esc(story.question)}</summary><div>${esc(story.answer)}</div></details>
+      <nav class="ht-menu"><a href="${back}#viet-nam">← ${vi?'Chọn câu chuyện':'All stories'}</a>
+      <a href="${relDir(d,personDir(lang,next))}">${vi?'Đọc tiếp':'Next'} · ${next.name} →</a></nav>
+      <div class="vp-sources"><strong>${vi?'Tư liệu cho câu chuyện':'Story sources'}</strong>
+      ${p.sources.map(s=>'<a href="'+esc(s.url)+'">'+esc(s.label)+' ↗</a>').join('')}</div>
+      ${pageActions(lang,d)}
+    </article>`;
+    put(lang,d,alt,shell({lang,dir:d,altDir:alt,title:seoTitle(title),description:story.hook+' '+story.goal,
+      body,styles:['assets/history.css'],scripts:['assets/history-people.js'],jsonld:[crumbLD(trail)]}),'2026-12-17');
+  });
+}
 const HIST_TEXT = {
   vi: { nav: 'Lịch sử Toán học', by: 'Lemonmath', mins: (n) => n + ' phút đọc', type: 'bài đọc lịch sử toán học' },
   en: { nav: 'History of maths', by: 'Lemonmath', mins: (n) => n + ' min read', type: 'history of mathematics reading' }
@@ -1560,6 +1599,7 @@ function historyLessonLink(lang, d, lesson) {
     (lang === 'vi' ? 'Thử thách lịch sử Toán học · ' : 'Maths history challenge · ') + task.html + ' →</a></p>';
 }
 function historyPage(lang, page, practice = false) {
+  if (!practice) historyPeople(lang);
   const dir = practice ? historyTasksDir : historyDir;
   const file = practice ? 'history-challenges.md' : 'history-of-maths.md';
   const T = UI[lang], H = HIST_TEXT[lang], d = dir(lang), alt = dir(other(lang)), r = page.rendered, meta = page.meta;
@@ -1573,12 +1613,13 @@ function historyPage(lang, page, practice = false) {
     (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
   const intro = practice ? '' : '<nav class="ht-menu"><a href="#vn-tour">' +
-    (lang === 'vi' ? 'Khám phá Toán Việt Nam · 5 hoạt động' : 'Explore Vietnamese maths · 5 activities') + ' ↓</a></nav>' +
+    (lang === 'vi' ? 'Toán Việt Nam · 5 hoạt động' : 'Vietnam · 5 activities') + ' ↓</a><a href="#viet-nam">' +
+    (lang === 'vi' ? '5 chuyện nhà toán học Việt Nam' : '5 Vietnamese maths stories') + ' ↓</a></nav>' +
     historyLab.render('g6-add-subtract-fractions', lang);
   const lessonsForTasks = [...historyLinks[lang].keys()];
   let taskIndex = 0;
   const reading = practice ? r.html.replace(/<section class="box box-exercise"/g, start =>
-    historyLab.render(lessonsForTasks[taskIndex++], lang) + start) : historyLab.chapters(r.html, lang);
+    historyLab.render(lessonsForTasks[taskIndex++], lang) + start) : historyLab.chapters(r.html, lang).replace('<div id="sim-farm">', () => portraitShelf(lang,d) + '<div id="sim-farm">');
   const body = '<article class="lesson about hist-page' + (practice ? ' hist-tasks' : '') + '" data-pagefind-body><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + parent + '</nav>\n' +
     '<h1>' + esc(practice ? meta.title : H.nav) + '</h1>' + intro + '\n<p class="meta">' + esc(H.by) + (date ? ' · <time datetime="' + esc(date) + '">' + esc(day(date)) + '</time>' : '') + ' · ' + esc(H.mins(Math.max(5, Math.round(words / (lang === 'vi' ? 280 : 220)))))  /* Vietnamese counts syllables */ + '</p>\n' +
     jump + pageActions(lang, d) + (practice ? toc : '<details class="hl-toc"><summary>' +
