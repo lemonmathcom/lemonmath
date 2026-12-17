@@ -2823,6 +2823,7 @@ async function main() {
   await fullTextSearch();
   writePwa();
   writeSitemap();
+  await require('./hk1')(OUT, ANALYTICS);
   const size = sizeFuse();
   report();
   console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file)');
