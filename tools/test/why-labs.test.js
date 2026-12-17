@@ -38,3 +38,52 @@ for (const grade of grades) {
     }
   });
 }
+
+function numbers(label, lang) {
+  // Equal costs may be displayed as 92 nghìn and VND 92,000.
+  let text = String(label);
+  if (lang === 'en') text = text.replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
+  else text = text.replace(/(\d) (?=\d{3}(?!\d))/g, '$1').replace(/(\d),(?=\d)/g, '$1.');
+  return (text.match(/\d+(?:\.\d+)?/g) || []).map(Number);
+}
+
+test('English stories have matching settings and complete localised steps and diagrams', () => {
+  const titles = new Set();
+  for (const id of ids.flat()) {
+    const original = labs.cases(id);
+    const translated = labs.cases(id, 'en');
+    const html = labs.render(id, 'en');
+    assert.ok(html.includes('id="simulations"') && html.includes('Work through the steps'), id);
+    assert.ok(!/[À-ÖØ-öø-ÿĐđĂăƠơƯưẠ-ỹ]|NaN|Infinity|undefined|\[object Object\]|<script|<foreignObject/.test(html), id);
+    assert.equal(html.match(/class="lm-demo"/g).length, 2, id);
+    assert.equal(html.match(/<svg /g).length, original.flatMap(p=>p.frames).length, id);
+    for (const [k, item] of translated.entries()) {
+      const key = id + ' / ' + item.title;
+      assert.ok(item.title && item.question && item.control && !titles.has(item.title), key);
+      titles.add(item.title);
+      const drawings = item.frames.map(frame => frame.drawing);
+      const figures = drawings.map(d => diagram(d, drawings, 'en'));
+      assert.equal(new Set(figures).size, drawings.length, key);
+      assert.equal(new Set(item.frames.map(f => String(f.label))).size, drawings.length, key);
+      for (const [j, frame] of item.frames.entries()) {
+        const source = original[k].frames[j];
+        assert.equal(frame.steps.length, source.steps.length, key);
+        assert.ok(frame.caption && String(frame.label).trim() && frame.steps.every(s => s.trim()), key);
+        const vi = numbers(source.label, 'vi');
+        const en = numbers(frame.label, 'en');
+        if (String(source.label).includes('nghìn') && /VND/.test(frame.label) && !/thousand/i.test(frame.label)) {
+          assert.deepEqual(en, vi.map(n => 1000 * n), key);
+        } else {
+          assert.deepEqual(en, vi, key);
+        }
+      }
+    }
+  }
+});
+
+test('English decimal points and group membership appear in the worked solutions', () => {
+  const [music] = labs.cases('conditional-probability-intro', 'en');
+  assert.match(music.frames[1].steps.join(' '), /10\/20 = 50%/);
+  assert.match(diagram(['circle', 1.5], [['circle',1.5]], 'en'), />1\.5</);
+  assert.match(diagram(['circle', 1.5], [['circle',1.5]], 'vi'), />1,5</);
+});

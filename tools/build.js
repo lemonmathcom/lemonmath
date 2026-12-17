@@ -355,7 +355,7 @@ function loadLessons() {
           try {
             rendered = render(body, { marked, katex, lang, young: g.n >= 1 && g.n <= 5, paper: meta.type === 'paper', warn: (m) => warn(rel + ': ' + m) });
           } catch (e) { fail(rel + ': ' + e.message); return; }
-          const modified = maxDay([isoDay(gitDate(rel)), quick && checkDate[lang], !g.exam && lessonStoriesDate, !g.exam && lang === 'vi' && labDate]);
+          const modified = maxDay([isoDay(gitDate(rel)), quick && checkDate[lang], !g.exam && lessonStoriesDate, !g.exam && labDate]);
           ls.content[lang] = { meta, rendered, rel, body, modified, words: body.length };
         });
         return ok && ls.content.en && ls.content.vi;
@@ -1362,7 +1362,7 @@ function textbookLine(lang, id) {
 }
 
 function lessonPage(lang, ls) {
-  const hasLab = lang === 'vi' && !ls.grade.exam;
+  const hasLab = !ls.grade.exam;
   const T = UI[lang], d = lessonDir(lang, ls), alt = lessonDir(other(lang), ls), ch = ls.chapter, g = ls.grade;
   const C = ls.content[lang], r = C.rendered, meta = C.meta;
   const inGrade = lessons.filter((x) => x.grade === g);
@@ -1398,7 +1398,7 @@ function lessonPage(lang, ls) {
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     (g.exam ? '' : whyLessons.show(lang, ls, link(chapterDir(lang, ch)))) +
-    (hasLab ? labs.render(ls.id) : '') +
+    (hasLab ? labs.render(ls.id, lang) : '') +
     pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
     video + (!isPaper ? partsBarSlot(lang, lessonHtml, young) : '') +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +

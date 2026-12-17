@@ -3,14 +3,8 @@
 // The same scales apply to every setting of an experiment.
 const { esc } = require('../render');
 const teal = '#087e78', orange = '#cc5919', ink = '#193459', light = '#d5eee8', gold = '#ffcf69';
-const num = v => typeof v === 'number' ? String(+v.toFixed(4)).replace('.', ',') : v;
 const seq = (n, f) => Array.from({length:n}, (_, i) => f(i)).join('');
 const round = n => +n.toFixed(2);
-function text(x,y,t,size=14,fill=ink,max=110) {
-  const s = String(num(t));
-  const fit = s.length*size*.62 > max ? ' textLength="'+max+'" lengthAdjust="spacingAndGlyphs"' : '';
-  return `<text x="${round(x)}" y="${round(y)}" font-size="${size}" fill="${fill}" text-anchor="middle"${fit}>${esc(s)}</text>`;
-}
 const line = (x,y,u,v,c=ink,w=2) => `<path d="M${round(x)} ${round(y)}L${round(u)} ${round(v)}" stroke="${c}" stroke-width="${w}" fill="none"/>`;
 const disc = (x,y,r,c) => `<circle cx="${round(x)}" cy="${round(y)}" r="${round(r)}" fill="${c}"/>`;
 const box = (x,y,w,h,c,stroke='none',r=0) => `<rect x="${round(x)}" y="${round(y)}" width="${round(w)}" height="${round(h)}" rx="${r}" fill="${c}" stroke="${stroke}"/>`;
@@ -26,7 +20,15 @@ const icons = {
   dot:'<circle r="9"/>'
 };
 
-function picture(draw, family) {
+function picture(draw, family, lang) {
+  const num = v => typeof v !== 'number' ? v : lang === 'en'
+    ? v.toLocaleString('en-GB', {maximumFractionDigits: 4})
+    : String(+v.toFixed(4)).replace('.', ',');
+  function text(x,y,t,size=14,fill=ink,max=110) {
+    const s = String(num(t));
+    const fit = s.length*size*.62 > max ? ' textLength="'+max+'" lengthAdjust="spacingAndGlyphs"' : '';
+    return `<text x="${round(x)}" y="${round(y)}" font-size="${size}" fill="${fill}" text-anchor="middle"${fit}>${esc(s)}</text>`;
+  }
   const [kind,a,b,c] = draw;
   const same = family.filter(f=>f[0]===kind);
   const peak = col => Math.max(...same.map(f=>f[col]));
@@ -150,13 +152,13 @@ function picture(draw, family) {
       return s+`<polyline points="${a.map(p=>point(p).map(round).join(',')).join(' ')}" fill="none" stroke="${teal}" stroke-width="3" stroke-linejoin="round"/>`+
         (a.length<=12?a.map(p=>disc(...point(p),3.5,teal)).join(''):'')+
         disc(...point(a[pick]),6,orange)+disc(...point(a[pick]),2,'white')+
-        text(160,173,'('+num(a[pick][0])+'; '+num(a[pick][1])+')',13,ink,150);
+        text(160,173,'('+num(a[pick][0])+(lang === 'en' ? ', ' : '; ')+num(a[pick][1])+')',13,ink,150);
     }
     default: throw new Error('Unknown drawing '+kind);
   }
 }
-module.exports = function diagram(draw, family) {
-  const html=picture(draw,family);
+module.exports = function diagram(draw, family, lang = 'vi') {
+  const html=picture(draw,family,lang);
   if(!html || /NaN|Infinity|undefined|<script|<foreignObject|on\w+\s*=\s*["']javascript:/i.test(html))throw new Error('Invalid diagram: '+JSON.stringify(draw).slice(0,180));
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" aria-hidden="true" focusable="false" font-family="Arial,sans-serif" font-weight="600" stroke-linecap="round">${html}</svg>`;
 };

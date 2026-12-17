@@ -13,7 +13,7 @@ function show(lang, lesson, chapterUrl) {
     <h2 id="wl-title">${vi ? 'Học bài này để làm gì?' : 'Why learn this?'}</h2>
     <p class="wl-question">${question}</p>
     <p class="wl-note">${vi ? 'Em thử đoán nhé. Học xong, em có thể quay lại để kiểm tra.' : 'Take a guess. You can come back after the lesson to check.'}</p>
-    ${vi ? '<a href="#mo-phong">Thử 2 mô phỏng có hình ↓</a>' : ''}
+    ${vi ? '<a href="#mo-phong">Thử 2 mô phỏng có hình ↓</a>' : '<a href="#simulations">Try two interactive examples ↓</a>'}
     <details><summary>${vi ? 'Gợi ý' : 'Hint'}</summary><p>${hint}</p></details>
     <details class="wl-work">
       <summary>${vi ? 'Cùng làm từng bước' : 'Step-by-step solution'}</summary>

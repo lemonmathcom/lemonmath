@@ -2,6 +2,7 @@
 (function () {
   'use strict';
   document.querySelectorAll('.lm-demo').forEach(function (demo) {
+    var english = demo.closest('[lang]').lang.indexOf('en') === 0;
     var choices = Array.from(demo.querySelectorAll('input[type=radio]'));
     var frames = Array.from(demo.querySelectorAll('.lm-frame'));
     var field = demo.querySelector('fieldset');
@@ -13,7 +14,7 @@
       steps.forEach(function (item, i) { item.hidden = i >= progress; });
       var next = panel.querySelector('.lm-next-step');
       next.hidden = progress >= steps.length;
-      next.textContent = 'Xem bước ' + (progress + 1) + ' / ' + steps.length + ' →';
+      next.textContent = (english ? 'Show step ' : 'Xem bước ') + (progress + 1) + ' / ' + steps.length + ' →';
       panel.querySelector('.lm-start-over').hidden = progress === 1;
     }
     function update(announce) {
@@ -35,7 +36,7 @@
       next.type = restart.type = 'button';
       next.className = 'lm-next-step';
       restart.className = 'lm-start-over';
-      restart.textContent = 'Làm lại từ đầu';
+      restart.textContent = english ? 'Start again' : 'Làm lại từ đầu';
       panel.append(next, restart);
       next.addEventListener('click', function () {
         progress++;
