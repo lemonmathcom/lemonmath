@@ -56,16 +56,28 @@ function spotLink(lang, d, vi, en) {
 function notebookHref(lang, d) {
   return relDir(d, journeyDir(lang)) + '#mistakes';
 }
+function spotInvite(lang, d, g, ch) {
+  if (g.exam) return '';
+  const hash = ch ? spot.key(g.n, ch.id) : 'g' + g.n;
+  const label = lang === 'vi' ? 'Tìm bước sai' : 'Spot the error';
+  return '<p class="pack-link"><a href="' + relDir(d, spot.dir(lang)) + '#' + hash + '">' + label + ' →</a></p>\n';
+}
 function spotPage(lang) {
   const d = spot.dir(lang), altDir = spot.dir(other(lang));
   const page = spot.render(lang, item => {
     const found = lessons.filter(l => l.id === item.lesson);
     if (found.length !== 1 || found[0].chapter.grade.n !== item.grade) throw Error('Check lesson for grade ' + item.grade);
     return relDir(d, lessonDir(lang, found[0]));
-  }, notebookHref(lang,d));
+  }, notebookHref(lang,d), (grade, markup) => {
+    const hash = crypto.createHash('sha256').update(markup).digest('hex').slice(0,12);
+    const file = 'g' + grade + '-' + hash + '.json';
+    fs.mkdirSync(path.join(OUT, d), { recursive:true });
+    fs.writeFileSync(path.join(OUT, d, file), JSON.stringify(markup));
+    return file;
+  });
   put(lang,d,altDir,shell({...page, title: page.title + ' | ' + site.name, lang, dir:d, altDir, noCalc:true, lightPrint:true,
     styles:['assets/spot-error.css'], scripts:['assets/spot-error.js']
-  }), isoDay(gitDate('data/spot-error.json')));
+  }), maxDay(['data/spot-error.json','data/spot-topics.json'].map(f => isoDay(gitDate(f)))));
 }
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
@@ -1154,7 +1166,7 @@ function gradePage(lang, g) {
     (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
     // print and share sit under the chapter list (14/12/2026, owner: "Có, đổi luôn"), so the chapters are the first thing a learner sees
-    pageActions(lang, d, actions ? { printLabel: T.printChapters } : null) +
+    spotInvite(lang, d, g) + pageActions(lang, d, actions ? { printLabel: T.printChapters } : null) +
     '<nav class="pager" aria-label="' + esc(T.gradeNav) + '">' +
     (prev ? '<a class="pager-prev" href="' + relDir(d, gradeDir(lang, prev)) + '"><small>← ' + esc(g.exam ? T.prev : T.prevGrade) + '</small><span>' + esc(gName(lang, prev)) + '</span></a>' : '<span></span>') +
     (next ? '<a class="pager-next" href="' + relDir(d, gradeDir(lang, next)) + '"><small>' + esc(g.exam ? T.next : T.nextGrade) + ' →</small><span>' + esc(gName(lang, next)) + '</span></a>' : '<span></span>') + '</nav>';
@@ -1203,7 +1215,7 @@ function chapterPage(lang, ch) {
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
     '<ol class="lesson-list path">\n' + items +
     (hasReview(ch) ? '<li><a href="' + relDir(d, reviewDir(lang, ch)) + '"><span class="tick" aria-hidden="true"></span><span class="ll-title">📝 ' + esc(T.review.cardH) + '</span></a></li>' : '') + '</ol>\n' +
-    levelPractice(lang, d, ch, 'lp-chapter') +
+    spotInvite(lang, d, g, ch) + levelPractice(lang, d, ch, 'lp-chapter') +
     chapterHandbookLinks(lang, d, ch) +
     (ch.pack && ch.pack[lang] ? '<p class="pack-link"><a href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(T.review.packLink) + '</a> <small>' + esc(T.review.packNote) + '</small></p>\n' : '') +
     offBox(lang, d, g, ch);
