@@ -1568,7 +1568,7 @@ function parentArticlePage(lang, a) {
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
     datePublished: date || undefined, dateModified: a.modified || date || undefined, mainEntityOfPage: abs(d),
     author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || (meta.title + ' | ' + site.name), description: meta.description, body, ogType: 'article',
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || (meta.title + ' | ' + site.name), description: meta.description, body, ogType: 'article', math: a.rendered.math > 0,
     jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.parents, url: abs(pd) }, { name: meta.title, url: abs(d) }])] }), a.modified || date);
 }
 
