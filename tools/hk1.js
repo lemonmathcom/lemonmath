@@ -100,7 +100,7 @@ details p:last-child{margin-bottom:0}summary{cursor:pointer;padding:11px 0;font-
 <p>Chọn lớp, thử trả lời câu hỏi rồi mở cách giải. Em có thể làm thêm 3 câu tự chấm trong khoảng 5 phút mà không cần đăng nhập.</p>
 <nav aria-label="Chọn lớp">${grades.map(g=>`<a href="#lop-${g}">Lớp ${g}</a>`).join('')}</nav>
 ${sections}
-${require('./hn18/render').available ? '<p><a href="/vi/on-hk1/ha-noi-2026/">Đề và đáp án Toán Hà Nội ngày 18/12/2026</a></p>' : ''}
+${require('./hn18/render').available ? '<p>' + require('./hn18/render').link + '</p>' : ''}
 </main><footer><b>Dành cho thầy cô và bố mẹ</b>
 <p>Chọn “Làm 3 câu” ở lớp cần ôn rồi bấm “In phiếu”. Phiếu A4 có mã QR để học sinh tự kiểm tra. Điểm chỉ hiện trên máy làm bài.</p>
 <p>Mỗi lớp ôn một chủ đề. Các câu tự luyện không bao quát toàn bộ chương trình học kì I.</p>
@@ -127,7 +127,7 @@ module.exports = async function buildReview(out, analytics, siteUrl = 'https://l
         return `<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>${hub?'':solution?'Lời giải · ':'3 câu ôn học kì I · '}${heading} | Lemonmath</title>
 <style>${style}</style>${analytics}<body><header><a href="/vi/">Lemonmath</a> ÔN HỌC KÌ I</header>
-<main>${require('./hn18/render').available ? '<a class="screen" href="/vi/on-hk1/ha-noi-2026/">Đề và đáp án Toán Hà Nội ngày 18/12/2026</a>' : ''}<h1>${heading}</h1>${body}</main>
+<main>${require('./hn18/render').available ? '<p class="screen">' + require('./hn18/render').link + '</p>' : ''}<h1>${heading}</h1>${body}</main>
 ${hub?'':`<footer><img src="${qr}" alt="Mã QR mở bài lớp ${grade}"><div>Quét để tự làm và chấm bài<small>lemonmath.com/${root}qr/${grade}/</small></div></footer>
 <div class="screen"><a href="/vi/lop-${grade}/${lesson}/">Ôn thêm · ${title}</a><p><a href="/vi/tim-buoc-sai/#g${grade}">Bài tiếp theo · Tìm bước sai</a></p></div>`}</body></html>`;
       }

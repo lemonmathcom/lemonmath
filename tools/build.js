@@ -976,7 +976,6 @@ function homePage(lang) {
     return t ? shortcut(toolDir(lang, t), label || (t.nameShort || t.name)[lang], symbol) : '';
   };
   const quickLinks = '<nav class="home-quick" id="quick-links" tabindex="-1" aria-label="' + esc(T.quickLinks) + '">' +
-    (lang === 'vi' && require('./hn18/render').available ? shortcut('vi/on-hk1/ha-noi-2026/', 'Đáp án Toán Hà Nội 18/12', 'search') : '') +
     shortcut(examTarget(lang, pastPaperTrack), pastPaperTrack[lang], 'search') +
     toolShortcut('math-practice', 'target', T.practiceTopic) + toolShortcut('worksheet-generator', 'ruler') +
     shortcut(libraryDir(lang), T.readyLibrary, 'shapes') + '</nav>';
@@ -1046,6 +1045,7 @@ function homePage(lang) {
     // the card's script runs here, before the first paint, so the card and the grade list do not move later (16/12/2026)
     '<script>' + HOME_ME_JS + '</script>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
+    (lang === 'vi' && require('./hn18/render').available ? '<p style="max-width:60rem;margin:1rem auto;text-align:center;padding:0 1rem;font-weight:600">' + require('./hn18/render').link + '</p>' : '') +
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +

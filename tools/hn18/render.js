@@ -11,6 +11,9 @@ function rich(s) {
 }
 function check(ok,msg) { if (!ok) throw Error(msg); }
 const valid = s => typeof s === 'string' && s.trim() && !/TODO|TBD|\?\?\?|^\s*…\s*$/i.test(s);
+const examName='Kiểm tra định kỳ cuối học kỳ I năm học 2026–2027';
+const issuer='Sở Giáo dục và Đào tạo Hà Nội';
+const hubTitle=examName+' – Môn Toán – '+issuer+' – 18/12/2026';
 const files=[5,9,12].map(g=>path.join(__dirname,'papers',g+'.json')).filter(f=>fs.existsSync(f));
 module.exports = function publish(out,analytics='',papers=files.map(f=>JSON.parse(fs.readFileSync(f,'utf8')))) {
   const pages = new Map();
@@ -24,7 +27,7 @@ module.exports = function publish(out,analytics='',papers=files.map(f=>JSON.pars
     check(p.sourceChecked===true && links.length && links.every(l=>new URL(l).protocol==='https:'),'Chưa xác minh nguồn');
     check(Number.isInteger(p.count) && p.count>0 && q.length===p.count && new Set(q.map(r=>r.label)).size===p.count,'Thiếu hoặc trùng câu');
     for (const r of q) check([r.label,r.question,r.answer,r.solution].every(valid) && r.checked===true && r.answer.trim()===r.recheck.trim(),'Cần đối chiếu '+r.label);
-    const title='Đề và đáp án Toán '+g+' học kì I Hà Nội 18/12/2026'+(code?' · Mã '+code:'');
+    const title=examName+' – Môn Toán lớp '+g+' – '+issuer+' – 18/12/2026'+(code?' · Mã '+code:'');
     const body=p.edition==='hn5-print' ? require('./grade5')(p,out,dir,rich,esc) : '<p>Sở GD&amp;ĐT Hà Nội · '+(g===5?40:90)+' phút</p><p>Lời giải tham khảo do AI soạn và kiểm tra, có thể còn sai sót. Đây không phải đáp án chính thức của Sở. · Cập nhật '+new Date(updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})+'</p>'+
       links.map((l,i)=>'<a href="'+esc(l)+'">Xem đề gốc tại nguồn '+(i+1)+'</a>').join(' · ')+
       '<h2>Tra nhanh đáp án</h2><nav>'+q.map((r,i)=>'<a href="#c'+i+'">'+esc(r.label)+' · '+rich(r.answer)+'</a>').join('')+'</nav>'+
@@ -34,7 +37,7 @@ module.exports = function publish(out,analytics='',papers=files.map(f=>JSON.pars
   }
   if (!pages.size) return;
   const nav='<nav>'+[...pages].map(([dir,p])=>'<a href="'+root+dir+'">'+p.title+'</a>').join('')+'</nav>';
-  pages.set('',{title:'Đề Toán học kì I Hà Nội ngày 18/12/2026',body:'<p>Chọn đúng lớp và mã đề để đối chiếu lời giải tham khảo.</p>'+nav});
+  pages.set('',{title:hubTitle,body:'<p>Chọn đúng lớp và mã đề để đối chiếu lời giải tham khảo.</p>'+nav});
   for (const [dir,{title,body}] of pages) {
     const dest=path.join(out,root,dir);
     fs.mkdirSync(dest,{recursive:true});
@@ -43,3 +46,4 @@ module.exports = function publish(out,analytics='',papers=files.map(f=>JSON.pars
 };
 
 module.exports.available = files.length > 0;
+module.exports.link = files.length ? '<a href="/vi/on-hk1/ha-noi-2026/">Đề và lời giải · '+hubTitle+'</a>' : '';
