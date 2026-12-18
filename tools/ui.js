@@ -171,7 +171,9 @@ const UI = {
     readyLibrary: 'Ready-made resources', gradeProgress: '% of lessons done by the learner using this device. Each learner has their own progress.',
     me: { hi: 'Hello! Are you…', roles: [['student', '🎒', 'A learner'], ['parent', '👪', 'A parent'], ['teacher', '🧑‍🏫', 'A teacher']],
       qStudent: 'Which grade are you in?', qParent: 'Which grade is your child in?', changeRole: 'Change role', changeGrade: 'Change grade', changeBoth: 'Change grade or role', who: 'Switch learner',
-      go: 'Carry on', goStart: 'Start learning', today: 'What to do today', last: 'Your lesson', parentGo: 'See your child’s lessons', parentCorner: 'Parents’ corner', parentJourney: 'Follow your child’s journey',
+      go: 'Carry on', goStart: 'Start learning', today: 'What to do today', last: 'Your lesson',
+      hello: 'Hello!', helloName: 'Hello, {n}!', inGrade: 'You are in ', parentInGrade: 'Your child is in ', goLesson: 'Lesson: ',
+      goStartG: 'Start {g}', goStartSub: 'Lemon suggests a lesson for today', todayLink: 'What should I do today? See ideas', mistakes: 'Go over the questions I got wrong', parentGo: 'See your child’s lessons', parentCorner: 'Parents’ corner', parentJourney: 'Follow your child’s journey',
       teacherIntro: 'Places teachers use most:', allGrades: 'Show all grades', soon: 'Lessons for this grade are on the way: have a look at the plan.' },
     today: { h: 'What to do today', review: 'Review', next: 'Learn next', start: 'Start', practise: 'Practise', all: 'See my whole journey',
       whyReview: (s) => 'Last time ' + s + ' points. Take the end-of-lesson test again.', whyFresh: (n) => 'You learned this ' + n + ' days ago. Reviewing now helps it stick.', whyFresh1: 'You learned this yesterday. Reviewing now helps it stick.',
@@ -375,7 +377,10 @@ const UI = {
     // Đợt 1 (16/12/2026): the home page asks who you are and which grade, then offers "Học tiếp"; the grade page shows "Hôm nay học gì?"
     me: { hi: 'Chào bạn! Bạn là…', roles: [['student', '🎒', 'Học sinh'], ['parent', '👪', 'Phụ huynh'], ['teacher', '🧑‍🏫', 'Giáo viên']],
       qStudent: 'Bạn học lớp mấy?', qParent: 'Con bạn học lớp mấy?', changeRole: 'Đổi vai trò', changeGrade: 'Đổi lớp', changeBoth: 'Đổi lớp hoặc vai trò', who: 'Đổi người học',
-      go: 'Học tiếp', goStart: 'Vào học', today: 'Hôm nay học gì?', last: 'Bài đang học', parentGo: 'Xem bài của con', parentCorner: 'Góc phụ huynh', parentJourney: 'Xem hành trình học của con',
+      go: 'Học tiếp', goStart: 'Vào học', today: 'Hôm nay học gì?', last: 'Bài đang học',
+      // the returning learner's card in plain sentences (18/12/2026, owner: a pupil could not tell what "Bạn 1 ⇄ Lớp 12" meant)
+      hello: 'Chào bạn!', helloName: 'Chào {n}!', inGrade: 'Bạn đang học ', parentInGrade: 'Con bạn đang học ', goLesson: 'Bài: ',
+      goStartG: 'Bắt đầu học {g}', goStartSub: 'Lemon gợi ý bài nên học hôm nay', todayLink: 'Hôm nay nên học gì? Xem gợi ý', mistakes: 'Ôn lại những câu đã làm sai', parentGo: 'Xem bài của con', parentCorner: 'Góc phụ huynh', parentJourney: 'Xem hành trình học của con',
       teacherIntro: 'Mấy chỗ thầy cô hay dùng:', allGrades: 'Xem tất cả các lớp', soon: 'Lớp này đang soạn bài, xem trước lộ trình nhé.' },
     today: { h: 'Hôm nay học gì?', review: 'Ôn lại', next: 'Học tiếp', start: 'Bắt đầu', practise: 'Luyện thêm', all: 'Xem cả hành trình học',
       whyReview: (s) => 'Lần trước ' + s + ' điểm. Làm lại bài kiểm tra cuối bài nhé.', whyFresh: (n) => 'Em học bài này ' + n + ' ngày trước. Ôn lại lúc này là nhớ lâu nhất.', whyFresh1: 'Em học bài này hôm qua. Ôn lại lúc này là nhớ lâu nhất.',

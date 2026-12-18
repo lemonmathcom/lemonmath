@@ -2,7 +2,8 @@
  * "Bạn là…" (learner, parent, teacher), then "Em học lớp mấy?". The answers stay on this device:
  *   lm-role  'student' | 'parent' | 'teacher'   (the device's)
  *   lm-grade 'g10'                              (the learner's: each learner on the device keeps their own, see lmMe in site.js)
- * Next time the card says hello and offers "Học tiếp" (the last lesson opened, lm-last) and "Hôm nay học gì?" (the grade page).
+ * Next time the card says hello and which grade in one sentence, with one big button: "Học tiếp" (the last lesson opened, lm-last)
+ * or "Bắt đầu học Lớp N" (the grade page's "Hôm nay học gì?" box). Plain sentences since 18/12/2026: a pupil could not read "Bạn 1 ⇄ Lớp 12".
  * Without JavaScript the card stays hidden and the three plain links above it do the job.
  * The build writes this file into the home page itself, right after the grade list (16/12/2026, page speed check): the card
  * then shows its right step before the first paint, instead of appearing later and pushing the grade list down. site.js
@@ -57,19 +58,26 @@
       return;
     }
     show('student');
-    var me = window.lmMe ? window.lmMe.cur() : { name: '', av: '🍋' };
+    // "Chào Minh!" when the learner has a name of their own; the first learner's automatic name ("Bạn 1") just gets "Chào bạn!"
+    var me = window.lmMe ? window.lmMe.cur() : { name: '', av: '🍋' }, own = me.name && !/^(Bạn|Learner) \d+$/.test(me.name);
     $('.hm-av', box).textContent = me.av || '🍋';
-    $('.hm-name', box).textContent = me.name || $('.hm-who', box).getAttribute('aria-label');
+    $('.hm-hello-t', box).textContent = own ? box.getAttribute('data-hello-name').replace('{n}', me.name) : box.getAttribute('data-hello');
+    var whoW = $('.hm-who-w', box); if (whoW) whoW.hidden = !window.lmMe;
     $('[data-step="student"] .hm-gname', box).textContent = name;
-    var last = read('lm-last'), go = $('.hm-go', box), today = $('.hm-today', box), lastP = $('.hm-last', box);
-    // "Học tiếp" goes back to the last lesson opened, if it belongs to this grade (the grade page's side title names it)
-    var fits = last && last.u && (!last.g || last.g === name);
-    lastP.hidden = !fits;
-    if (fits) { $('.hm-last-t', box).textContent = last.t || ''; go.setAttribute('href', last.u); go.textContent = box.getAttribute('data-go'); }
-    else { go.setAttribute('href', url); go.textContent = box.getAttribute('data-go-start'); }
-    today.hidden = soon;
+    var last = read('lm-last'), go = $('.hm-go', box), today = $('.hm-today', box), goT = $('.hm-go-t', box), goS = $('.hm-go-s', box);
+    // one big button: back to the last lesson opened, if it belongs to this grade (the grade page's side title names it);
+    // otherwise to the grade page's "Hôm nay học gì?" box, which picks the first lesson. The "today" link then says the same thing, so it hides.
+    var fits = !soon && last && last.u && (!last.g || last.g === name);
+    if (fits) {
+      go.setAttribute('href', last.u); goT.textContent = box.getAttribute('data-go');
+      goS.textContent = last.t ? box.getAttribute('data-go-lesson') + last.t : '';
+    } else {
+      go.setAttribute('href', soon ? url : url + '#hom-nay'); goT.textContent = box.getAttribute('data-go-start').replace('{g}', name);
+      goS.textContent = soon ? box.getAttribute('data-soon') : box.getAttribute('data-go-start-sub');
+    }
+    goS.hidden = !goS.textContent;
+    today.parentNode.hidden = soon || !fits;
     today.setAttribute('href', url + '#hom-nay');
-    if (soon) { lastP.hidden = false; $('.hm-last-t', box).textContent = box.getAttribute('data-soon'); $('small', lastP).hidden = true; } else { $('small', lastP).hidden = false; }
   }
 
   box.addEventListener('click', function (e) {

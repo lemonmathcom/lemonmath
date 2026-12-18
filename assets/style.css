@@ -2017,6 +2017,15 @@ h1, h2, h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
 .hm-last { margin: 0 0 10px; } .hm-last small { display: block; color: var(--muted); font-weight: 800; text-transform: uppercase; letter-spacing: .04em; font-size: .75rem; }
 .hm-last-t { font-weight: 700; }
 .hm-acts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
+/* the returning learner's card in plain sentences (18/12/2026) */
+.hm-hello { display: flex; align-items: center; gap: 8px; margin: 0; font-size: clamp(1.25rem, 2vw, 1.5rem); font-weight: 800; }
+.hm-in { margin: 4px 0 12px; font-size: 1.05rem; } .hm-in b { font-weight: 800; }
+.hm-big { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; max-width: 30rem; padding: 12px 18px; text-align: left; font-size: 1.15rem; }
+.hm-big small { font-size: .9rem; font-weight: 600; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.hm-big small[hidden], .hm-more li[hidden], .hm-who-w[hidden] { display: none; }
+.hm-more { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
+.hm-more a { display: inline-block; padding: 4px 0; font-weight: 700; }
+.hm-change { margin-top: 12px; }
 .hm-small { margin: 8px 0 0; font-size: .92rem; color: var(--muted); }
 .hm-link { padding: 4px 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
 .hm-teach { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }

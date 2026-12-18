@@ -1059,18 +1059,23 @@ function homePage(lang) {
   const meTeach = [[teachersDir(lang), teachParts(lang)[0].name, ''], [teachersDir(lang), T.teachParts.test[0], '#tq-app'], API_URL ? [classroomDir(lang), T.teachParts.classes[0], ''] : null,
     [spot.dir(lang), lang === 'vi' ? 'Tìm bước sai' : 'Spot the error', ''],
     [questionBankDir(lang), questionBankText[lang].title, ''], [teachersDir(lang), T.review.packIndexH, lang === 'vi' ? '#goi-in' : '#print-packs']].filter(Boolean);
-  const meCard = '<div id="home-me" class="home-me" hidden data-journey="' + relDir(d, journeyDir(lang)) + '" data-today="' + esc(M.today) + '" data-go="' + esc(M.go) + '" data-go-start="' + esc(M.goStart) + '" data-soon="' + esc(M.soon) + '">' +
+  const meCard = '<div id="home-me" class="home-me" hidden data-journey="' + relDir(d, journeyDir(lang)) + '" data-today="' + esc(M.today) + '" data-go="' + esc(M.go) + '" data-go-start="' + esc(M.goStartG) + '" data-go-start-sub="' + esc(M.goStartSub) + '" data-go-lesson="' + esc(M.goLesson) + '" data-hello="' + esc(M.hello) + '" data-hello-name="' + esc(M.helloName) + '" data-soon="' + esc(M.soon) + '">' +
     '<div data-step="role"><p class="hm-q">' + esc(M.hi) + '</p><div class="hm-roles">' + M.roles.map(([k, ic, name]) => '<button type="button" class="hm-role" data-role="' + k + '"><span aria-hidden="true">' + ic + '</span> ' + esc(name) + '</button>').join('') + '</div></div>' +
     '<div data-step="grade" hidden><p class="hm-q" data-q-student="' + esc(M.qStudent) + '" data-q-parent="' + esc(M.qParent) + '">' + esc(M.qStudent) + '</p><div class="hm-grades">' + meGrades + '</div>' +
     '<p class="hm-small"><button type="button" class="hm-link" data-act="role">← ' + esc(M.changeRole) + '</button></p></div>' +
-    '<div data-step="student" hidden><p class="hm-hi"><button type="button" class="hm-who" data-who-open hidden aria-label="' + esc(M.who) + '"><span class="hm-av" aria-hidden="true"></span> <b class="hm-name"></b> <span class="hm-sw" aria-hidden="true">⇄</span></button> <span class="hm-gname"></span></p>' +
-    '<p class="hm-last" hidden><small>' + esc(M.last) + '</small> <span class="hm-last-t"></span></p>' +
-    '<p class="hm-acts"><a class="btn hm-go" href="#grades">' + esc(M.go) + '</a> <a class="btn btn-outline hm-today" href="#grades">📅 ' + esc(M.today) + '</a></p>' +
-    '<p class="hm-small"><a href="' + notebookHref(lang,d) + '">' + (lang === 'vi' ? 'Ôn lại từ Sổ lỗi sai' : 'Review my mistakes') + ' →</a></p>' +
-    '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeBoth) + '</button></p></div>' +
-    '<div data-step="parent" hidden><p class="hm-hi"><span class="hm-gname"></span></p><p class="hm-acts"><a class="btn hm-pgo" href="#grades">' + esc(M.parentGo) + '</a> <a class="btn btn-outline" href="' + relDir(d, parentsDir(lang)) + '">' + esc(M.parentCorner) + '</a></p>' +
+    // the returning learner's card (18/12/2026): who and which grade in one plain sentence, one big button that says where it goes,
+    // two links that say what they open, and the changes in small print (before: "Bạn 1 ⇄ Lớp 12", two buttons to the same page)
+    '<div data-step="student" hidden><p class="hm-hello"><span class="hm-av" aria-hidden="true"></span> <span class="hm-hello-t">' + esc(M.hello) + '</span></p>' +
+    '<p class="hm-in">' + esc(M.inGrade) + '<b class="hm-gname"></b>.</p>' +
+    '<p class="hm-acts"><a class="btn hm-go hm-big" href="#grades"><span class="hm-go-t">' + esc(M.go) + '</span> <small class="hm-go-s"></small></a></p>' +
+    '<ul class="hm-more"><li><a class="hm-today" href="#grades"><span aria-hidden="true">📅</span> ' + esc(M.todayLink) + ' →</a></li>' +
+    '<li><a href="' + notebookHref(lang,d) + '"><span aria-hidden="true">📝</span> ' + esc(M.mistakes) + ' →</a></li></ul>' +
+    '<p class="hm-small hm-change"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button>' +
+    '<span class="hm-who-w" hidden> · <button type="button" class="hm-link" data-who-open hidden>' + esc(M.who) + '</button></span>' +
+    ' · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
+    '<div data-step="parent" hidden><p class="hm-in">' + esc(M.parentInGrade) + '<b class="hm-gname"></b>.</p><p class="hm-acts"><a class="btn hm-pgo" href="#grades">' + esc(M.parentGo) + '</a> <a class="btn btn-outline" href="' + relDir(d, parentsDir(lang)) + '">' + esc(M.parentCorner) + '</a></p>' +
     '<p class="hm-small"><a href="' + relDir(d, journeyDir(lang)) + '">' + esc(M.parentJourney) + ' →</a></p>' +
-    '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeBoth) + '</button></p></div>' +
+    '<p class="hm-small hm-change"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
     '<div data-step="teacher" hidden><p class="hm-q">' + esc(M.teacherIntro) + '</p><p class="hm-teach">' + meTeach.map(([dir, name, hash]) => '<a href="' + relDir(d, dir) + hash + '">' + esc(name) + '</a>').join('') + '</p>' +
     '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div></div>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
