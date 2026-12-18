@@ -1660,7 +1660,7 @@ function historyPage(lang, page, practice = false) {
     const pdf = 'toan-hoc-qua-cac-thoi-ky.pdf';
     put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8'), '2026-12-18');
     fs.copyFileSync(path.join(source, pdf), path.join(OUT, meaningDir(), pdf));
-    const stories = 'bom-ke-chuyen-v2';
+    const stories = 'bom-ke-chuyen-v3';
     fs.cpSync(path.join(source, stories), path.join(OUT, meaningDir(), stories), { recursive: true });
   }
   const dir = practice ? historyTasksDir : historyDir;

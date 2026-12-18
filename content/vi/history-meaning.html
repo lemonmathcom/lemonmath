@@ -157,6 +157,48 @@ section:has(figure) .scene{display:none}
 @keyframes bobBom{50%{transform:translateY(-3px) rotate(-2deg)}}
 @media print{.voice-credit{display:none}}
 </style>
+<style>
+
+.story-words .now-reading{background:#ffdf80;color:#153738;border-radius:4px;box-shadow:0 0 0 2px #ffdf80;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.story .plate{position:relative;border:1px solid #dda94f75}
+.plate:after{content:"";display:block;position:absolute;bottom:0;left:0;width:100%;height:4px;background:#0b695e;transform:scaleX(var(--read,0));transform-origin:left}
+.scene .audio-tools .pace{font-size:.87rem;min-width:75px;white-space:nowrap}
+.scene .audio-tools .pace[aria-pressed=true]{background:#e2d8ff;color:#482480}
+.story .plate .mouth{transform-origin:center;transform-box:fill-box}
+.story .plate .mouth ellipse{display:none}
+.story.talking .plate .mouth ellipse{display:block}
+.story.talking .plate .mouth path{display:none}
+@media(max-width:410px){.scene .audio-tools .fx{flex:1 0 100%;min-height:44px}.scene .audio-tools .hear{flex-grow:2}}
+@media(prefers-reduced-motion:no-preference){
+ .story .plate svg{overflow:hidden}
+ .speaking .drift{animation:drift 12s linear infinite alternate}
+ .speaking .eyes{animation:blink 4.1s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+ .speaking .mouth{animation:chat .37s ease-in-out infinite alternate}
+ .speaking .swing,.speaking .petal,.speaking .prop-focus,.speaking .drip,.speaking .weave,.speaking .cue-ball,.speaking .turn,.speaking .sail,.speaking .float-up,.speaking .slide,.speaking .twinkle{transform-box:fill-box;transform-origin:center}
+ .speaking .swing{animation:swing 2.2s ease-in-out infinite alternate}
+ .speaking .petal,.speaking .twinkle{animation:bloom 1.6s ease-in-out infinite alternate}
+ .speaking .prop-focus,.speaking .float-up{animation:floatUp 1.7s ease-in-out infinite alternate}
+ .speaking .turn{animation:turn 8s linear infinite}
+ .speaking .sail{animation:sail 2.2s ease-in-out infinite alternate}
+ .speaking .slide,.speaking .weave{animation:travel 2.1s ease-in-out infinite alternate}
+ .speaking .cue-ball{animation:rebound 2.5s linear infinite}
+ .speaking .drip{animation:drip 1.8s ease-in infinite}
+ .story.speaking .plate:after{transition:transform .14s linear}
+ @keyframes drift{to{transform:translateX(-24px)}}
+ @keyframes blink{0%,58%,63%,100%{transform:scaleY(1)}60%{transform:scaleY(.08)}}
+ @keyframes chat{0%,65%{transform:scaleY(.5)}30%,100%{transform:scaleY(1.12)}}
+ @keyframes swing{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+ @keyframes bloom{to{transform:scale(1.08) rotate(6deg)}}
+ @keyframes turn{to{transform:rotate(360deg)}}
+ @keyframes sail{from{transform:translate(-4px,1px) rotate(-2deg)}to{transform:translate(3px,-2px) rotate(2deg)}}
+ @keyframes floatUp{to{transform:translateY(-5px)}}
+ @keyframes travel{from{transform:translateX(-6px)}to{transform:translateX(6px)}}
+ @keyframes rebound{0%{transform:translate(0,0)}40%{transform:translate(29px,-42px)}80%,100%{transform:translate(58px,0)}}
+ @keyframes drip{0%{opacity:0;transform:translateY(-6px)}25%{opacity:1}90%,100%{transform:translateY(20px);opacity:0}}
+}
+@media(prefers-reduced-motion:reduce){.story .plate:after{display:none}}
+
+</style>
 </head><body id="top"><header><div class="wrap">
 <div class="top"><a class="brand" href="https://lemonmath.com/vi/lich-su-toan-hoc/">← LEMONMATH &nbsp; / &nbsp; LỊCH SỬ TOÁN HỌC</a><div><a href="toan-hoc-qua-cac-thoi-ky.pdf" download>Tải PDF · 15 trang</a><button onclick="window.print()">In bài đọc</button></div></div>
 <div class="hero"><div><div class="tag">68 màn chơi &nbsp;·&nbsp; 68 chuyện kể</div>
@@ -320,7 +362,7 @@ section:has(figure) .scene{display:none}
 <p>Tính được một số gần π dẫn đến câu hỏi về sai số. Chứng minh được có những điều không thể dựng giúp ta ngừng tìm kiếm sai hướng. Khi máy có thể gợi ý một lời giải, ta lại cần biết ai đã kiểm tra từng bước và bằng cách nào.</p>
 
 <p><strong>Hãy thử hỏi mỗi khi gặp một công thức.</strong> Nó giúp mình biết thêm điều gì? Mình đã giả sử điều gì? Nếu đổi một giả thiết, phần nào của lời giải còn đúng?</p></section>
-<footer><p class="note voice-credit">Bờm là nhân vật tưởng tượng của Lemonmath. Lời kể được tổng hợp bằng <a href="https://huggingface.co/rhasspy/piper-voices/blob/main/vi/vi_VN/vais1000/medium/MODEL_CARD">Piper · giọng Việt VAIS 1000</a> với dữ liệu <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><p class="note">Các câu hỏi, tình huống và hình minh họa được biên soạn cho người học. Chúng không phải lời trích của nhân vật lịch sử. Các liên kết cuối từng mục dẫn tới hiện vật, nghiên cứu hoặc tài liệu tra cứu. MacTutor là kho tư liệu lịch sử toán học của Đại học St Andrews.</p>
+<footer><p class="note voice-credit">Bờm là nhân vật tưởng tượng của Lemonmath. Giọng kể tổng hợp gồm Minh của HeyGen ở 18 màn đầu và giọng nữ ở 50 màn tiếp theo dùng <a href="https://huggingface.co/rhasspy/piper-voices/blob/main/vi/vi_VN/vais1000/medium/MODEL_CARD">Piper · giọng Việt VAIS 1000</a> với dữ liệu <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><p class="note">Các câu hỏi, tình huống và hình minh họa được biên soạn cho người học. Chúng không phải lời trích của nhân vật lịch sử. Các liên kết cuối từng mục dẫn tới hiện vật, nghiên cứu hoặc tài liệu tra cứu. MacTutor là kho tư liệu lịch sử toán học của Đại học St Andrews.</p>
 <p><a class="up" href="#top">↑ Về đầu bài</a> &nbsp; <a href="https://lemonmath.com/vi/lich-su-toan-hoc/the-gioi/">Khám phá các nhà toán học thế giới</a> · <a href="https://lemonmath.com/vi/lich-su-toan-hoc/#viet-nam">Toán học Việt Nam</a></p></footer></main></div>
 <script>
 const el=id=>document.getElementById(id),fmt=(n,d=5)=>n.toLocaleString('vi-VN',{maximumFractionDigits:d}),draw=(x,y,t,anchor="middle")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+t+'</text>';
@@ -603,7 +645,15 @@ const menu=document.getElementById('jump');
 let active=null;
 const stop=()=>{if(active)active()};
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
-reduced.addEventListener?.('change',stop);
+reduced.addEventListener?.('change',()=>{
+ stop();
+ if(!reduced.matches)return;
+ for(const board of document.querySelectorAll('.arcade')){
+  for(const a of board.getAnimations?.({subtree:true})||[])a.cancel();
+  board.querySelectorAll('.celebration-dot').forEach(dot=>dot.remove());
+  board.querySelector('.story')?.classList.remove('talking');
+ }
+});
 window.addEventListener('beforeprint',stop);
 const visible='IntersectionObserver' in window?new IntersectionObserver(entries=>{
  for(const item of entries)if(!item.isIntersecting&&active?.panel===item.target)stop();
@@ -741,7 +791,7 @@ try{
 }catch{}
 const hub=document.createElement('div');
 hub.id='ban-do';hub.className='island';
-hub.innerHTML='<div class="island-top"><h2>Chọn trò để khám phá</h2><b class="tally"></b></div><p>Cùng Bờm chơi 39 màn theo chủ đề hoặc chọn thêm 29 màn về các nhà toán học. Chọn một trò, bấm “Nghe kể” rồi thử giải từng màn để nhận sao. Bấm ♪ nếu em muốn nghe tiếng động khi chơi.</p>'+
+hub.innerHTML='<div class="island-top"><h2>Chọn trò để khám phá</h2><b class="tally"></b></div><p>Chơi 39 màn theo chủ đề hoặc gặp 29 nhà toán học cùng Bờm. Bấm “Nghe kể” để nghe và đọc theo dòng chữ màu vàng. Em có thể chọn “Chậm lại” hoặc bật ♪ để nghe tiếng động khi chơi.</p>'+
  '<div class="tiles">'+games.map((g,i)=>'<a class="tile" href="#choi-'+g.id+'">'+emblem(i)+'<span>'+names[i]+'</span><small></small></a>').join('')+'</div>'+
  '<p class="saved">Sao của em được lưu trong trình duyệt này nếu thiết bị cho phép.</p>';
 document.querySelector('main').prepend(hub);
@@ -794,74 +844,74 @@ const pioneers=[
 {"id":"maryam-mirzakhani","name":"Maryam Mirzakhani","date":"2014","theme":5,"fact":"Bà nghiên cứu hình học của các mặt cong. Bàn bi phẳng là một trò tập hình dung đường đi."}
 ];
 const stories=[
-["Bếp cơm bên sông","Sáng nay, bạn Bờm phụ bà nấu cơm. Em chọn những bao nào để xe chở vừa đủ hai mươi lăm cân gạo?"],
-["Đơn hàng dính mưa","Mưa làm nhòe sổ kho. Bờm chỉ đọc được ba mươi bảy cân. Em thử ghép hai loại bao nhé!"],
-["Chuyến đò cuối","Đò sắp rời bến rồi. Bạn Bờm cần đúng bốn mươi sáu cân gạo. Nếu lỡ xếp thừa, em cứ nhấc một bao xuống."],
-["Vườn sen tròn","Bờm muốn ước lượng diện tích một đầm sen tròn. Em chia đường kính thành chín phần, rồi giữ lại tám phần nhé."],
-["Cánh đồng bên sông","Bờ ruộng mới rộng gấp đôi. Bờm vẫn giữ tám phần trong chín phần đường kính. Cạnh ô vuông sẽ dài bao nhiêu?"],
-["Hội gieo hạt","Cả làng chờ Bờm ước lượng đất gieo hạt. Em chỉnh cạnh hình vuông giúp bạn. Nhớ là mình chỉ đo gần đúng thôi nhé!"],
-["Hai sợi dây","Bờm căng một sợi dây phía trong và một sợi phía ngoài vành bánh. Em thử thêm cạnh xem hai số đo có gần nhau hơn không."],
-["Vành bánh xe","Bác thợ nhờ Bờm đo vành bánh xe thật sát. Mỗi lần gấp đôi số cạnh, em nhìn thanh màu cam xem nó thay đổi thế nào nhé."],
-["Khe hở tí hon","Mắt Bờm thấy hai đường gần như trùng nhau. Nhưng hai số đo đã đủ gần chưa? Hãy nhìn con số trước khi chốt nhé!"],
-["Bưu kiện lạc đường","Bờm tới nhà số hai trăm linh năm, nhưng tấm biển bị rơi mất một chữ số. Em xếp hạt để dựng lại số nhà nhé!"],
-["Ngăn tủ bí mật","Chìa khóa của Bờm ghi số ba trăm linh bảy. Em thử mở đúng ngăn tủ bằng bàn tính. Cột nào cần để trống nhỉ?"],
-["Vé lên tàu","Bờm tìm vé số bốn trăm sáu mươi. Lần này số không ở đâu? Em hãy đặt hạt đúng từng cột nhé."],
-["Bi ngoài túi","Bờm có mười ba viên bi. Bốn viên màu cam ở ngoài. Em chia số còn lại vào ba túi sao cho túi nào cũng bằng nhau nhé."],
-["Ba người bạn","Ba bạn rủ Bờm chơi bi. Cả nhóm đếm được mười chín viên, kể cả bốn viên rời. Chia thế nào để ba túi đều nhau?"],
-["Quầy bi ở hội làng","Quầy hội có hai mươi tám viên bi. Bờm giữ bốn viên để trưng bày. Mỗi lần bấm, em thêm một viên vào từng túi nhé!"],
-["Ốc vượt lá","Bạn Ốc chỉ bò một nửa đoạn còn lại mỗi lượt. Bờm cầm cờ chờ em hô dừng ngay lần đầu còn dưới mười lăm xăng ti mét."],
-["Cờ trên bãi cỏ","Ốc đã thấy ngọn cờ giữa bãi cỏ. Em giúp Bờm đếm từng lượt. Vừa còn dưới bốn xăng ti mét là dừng nhé!"],
-["Chiếc kính lúp","Bờm phải dùng kính lúp rồi! Em dừng ngay lần đầu khoảng cách còn dưới một xăng ti mét. Gần lắm rồi mà vẫn còn một khe nhỏ."],
-["Vệt bánh đầu tiên","Bờm bật đồng hồ khi xe ở mốc một mét. Em lái tới cờ rồi nhìn vệt cam. Riêng giây thứ hai xe đi thêm bao xa?"],
-["Khúc đường màu cam","Xe đã ở mốc bốn mét. Cờ ở mốc chín mét. Em lái tiếp và xem trong giây thứ ba xe đi thêm được bao nhiêu nhé!"],
-["Vòng đua cuối","Bờm đánh dấu chỗ xe đứng đầu giây thứ tư. Từ đây tới lá cờ, em cần đi thêm mấy mét? Nhớ tính từ dấu đó nhé."],
-["Trận đấu dở dang","An chỉ cần thắng thêm một ván, Bình cần hai. Hai bạn ngang sức. Em xem từng cặp kết quả rồi chia mười hai nhãn dán nhé."],
-["Đổi vai","Lần này Bình chỉ cần thắng thêm một ván, còn An cần hai. Em giúp Bờm kiểm tra từng ô trước khi chia mười sáu nhãn dán."],
-["Bốn phong bì","Bờm chia hai mươi nhãn dán vào bốn phong bì bằng nhau. An cần một ván, Bình cần hai. Mỗi phong bì sẽ thuộc về ai?"],
-["Bưu tá qua sông","Thành phố vừa mở thêm một cây cầu. Bờm muốn qua bốn cầu khác nhau để giao thư. Qua cầu nào rồi thì đừng bước lại nhé."],
-["Đèn bên bến nước","Sáu cây cầu đang chờ Bờm đi qua. Mỗi lần qua cầu, đường ấy đổi màu. Nếu hết lối, em cứ lùi một bước nhé!"],
-["Hành trình tám cầu","Bờm muốn qua đủ tám cầu, mỗi cầu đúng một lần. Có hai cây cầu cùng nối một cặp bờ. Em có nhận ra chúng không?"],
-["Dây ruy băng đỏ","Bờm dán ba đoạn ruy băng lên quả địa cầu. Hai góc dưới đã vuông. Em mở góc ở Bắc Cực cho đủ tổng góc nhé!"],
-["Tàu thám hiểm","Hai con tàu đi từ xích đạo về Bắc Cực. Mỗi lần em xoay một đường đi, góc gặp nhau đổi mười lăm độ. Hãy thử xem!"],
-["Tam giác trên bóng","Bờm nghe nói có tam giác với ba góc vuông. Trên mặt quả bóng, em thử xoay một cạnh để xem điều ấy có thể xảy ra không."],
-["Rô bốt tỉnh giấc","Bạn máy của Bờm thức dậy với số mười hai. Gặp số lẻ là bạn dừng ngay. Em dẫn bạn tới đúng số ba nhé!"],
-["Mật mã cửa kho","Cửa kho chỉ mở ở số bảy. Bờm lo bạn máy gặp một số lẻ khác rồi dừng sớm. Em sẽ gửi lệnh nào trước?"],
-["Năm ô lệnh","Bạn máy đang giữ số bốn mươi. Bờm cần số mười một để mở cổng. Em có tối đa năm lệnh. Đừng để bạn dừng sớm nhé!"],
-["Thư viện trên bánh xe","Hai trường đang đợi sách. Bờm muốn hai xe đi ít đường nhất khi cộng lại. Em thử tính cho cả hai xe nhé!"],
-["Đường ven đê","Đường ven đê vừa sửa xong, các số đo đã đổi. Bờm phân vân có nên đi đường cũ. Em tính lại cả hai cách nhé."],
-["Hai chuyến sách","Bờm giao sách cho hai trường miền núi. Đường vẽ ngắn chưa chắc đi ít cây số. Em hãy cộng các số ghi trên đường."],
-["Kính thám tử","Máy đoán rằng một số nguyên dương nhân với chính nó luôn lớn hơn số ban đầu. Em thử các thẻ xem máy có bỏ sót gì không."],
-["Chiếc máy quả quyết","Máy bảo bình phương của một số luôn lớn hơn hai lần số đó. Em tìm thẻ lớn nhất khiến máy phải sửa lời đoán nhé!"],
-["Vụ án dấu lớn hơn","Máy đoán bình phương luôn lớn hơn ba lần số em chọn. Nếu hai vế bằng nhau thì máy cũng sai. Em tìm thẻ lớn nhất làm máy sai nhé!"],
-["Cổng thành còn thiếu gì?","Nghe chuyện Vũ Hữu tính gạch, Bờm cũng thử xây một cổng nhỏ. Khoan đã! Nếu xếp kín cả bức tường thì chúng mình vào thành bằng lối nào?"],
-["Chiếc thước bằng nắng","Bờm nghe kể Trạng Lường từng đo cây bằng bóng nắng. Cọc cao một mét, bóng dài hai mét. Ô kìa, bóng cây dài tới tám mét! Cây cao bao nhiêu nhỉ?"],
-["Bài ca ao sen","Phạm Hữu Chung viết sách dạy tính bằng vần. Bờm thử đọc theo nhịp nhé. Một hàng bốn đóa, hai hàng tám bông. Thêm một hàng nữa thì sao?"],
-["Hẹn nhau ngày hội","Nguyễn Hữu Thận từng nghiên cứu cách tính lịch. Bờm có một câu đố nhỏ. Hôm nay thứ sáu, chín ngày nữa mở hội. Mình gặp nhau vào thứ mấy nhỉ?"],
-["Mẩu phấn đi lạc","Thầy Hoàng Xuân Hãn giúp học trò học khoa học bằng tiếng Việt. Bờm vẽ một đường tròn. Em chỉ giúp bạn đoạn nào là bán kính nhé!"],
-["Bữa cơm còn nóng","Học cách tìm đường đi ít tốn công của thầy Hoàng Tụy, Bờm mang cơm tới trường. Đường đầu tiên ngắn lắm! Nhưng cả chuyến thì sao?"],
-["Bạn máy nhặt sao","Thầy Phan Đình Diệu nghiên cứu máy tính. Còn bạn máy của Bờm thì đang đứng ngẩn ngơ. Em ra từng lệnh để bạn nhặt sao, nhớ tránh vũng nước nhé."],
-["Con dấu bí mật","Cô Hoàng Xuân Sính nghiên cứu đại số. Bờm có một trò xoay dấu. Mỗi lần xoay một phần tư vòng. Xoay mấy lần thì mũi tên lại chỉ lên trời?"],
-["Giọt nước tìm đường","Thầy Lê Văn Thiêm từng nghiên cứu nước thấm qua đất. Cùng Bờm làm một giọt nước tí hon nhé. Khe nào sẽ dẫn mình qua lớp đất này?"],
-["Dây diều đủ màu","Từ câu chuyện của thầy Vũ Hà Văn, Bờm căng dây giữa từng đôi cọc. Có sáu sợi dây. Liệu có đến sáu độ dài khác nhau không?"],
-["Tấm thảm biết lớn","Nghe chuyện giáo sư Ngô Bảo Châu tìm cách nối những ý tưởng, Bờm nghĩ ra trò này. Tấm thảm vuông mỗi cạnh ba ô. Thêm mấy ô để mỗi cạnh có bốn ô?"],
-["Chiếc khay cúc áo","Cô Lê Thị Thanh Nhàn nghiên cứu đại số. Bờm muốn thử nhìn một nhóm đồ vật theo hai cách. Xoay khay cúc áo đi, số cúc có thay đổi không nhỉ?"],
-["Hạt cát tinh nghịch","Cô Phan Thị Hà Dương nghiên cứu những mô hình đống cát. Trên bàn của Bờm, ô nào đủ bốn hạt sẽ chia cho bốn ô bên cạnh. Thử xem hạt nào chạy tiếp nhé!"],
-["Thợ lát sân","Bờm muốn lát sân bằng những viên gạch vuông to nhất có thể. Đừng cắt viên nào nhé! Em thử tìm cạnh gạch đo vừa cả chiều dài lẫn chiều rộng xem."],
-["Bập bênh ngoài biển","Một bên hai bao cát, bên kia chỉ có một. Bờm có cần thêm bao không nhỉ? Em thử kéo một bao ra xa trụ giữa xem nào!"],
-["Chiếc vòng của Lưu Huy","Lưu Huy tìm cách đo đường tròn bằng những cạnh thẳng. Bờm đặt một hình sáu cạnh vào trong vòng. Em gấp đôi số cạnh hai lượt rồi nhìn những khe sáng nhé."],
-["Quầy hàng hết nợ","Bờm còn nợ bác bán bánh bảy đồng. Bạn vừa kiếm được mười đồng. Trả xong rồi, trong túi còn mấy đồng nhỉ?"],
-["Những hộp chuông","Ba hộp giống nhau và hai quả chuông rời, tất cả là mười bảy quả chuông. Em giúp Bờm tìm số chuông giấu trong mỗi hộp nhé!"],
-["Vườn cam tách đôi","Có bốn hàng cam, mỗi hàng mười hai cây. Bờm muốn tách mỗi hàng thành một nhóm mười cây và một nhóm nhỏ. Em đặt hàng rào ở đâu?"],
-["Chợ quả bên cảng","Bờm bày táo vào giỏ. Giỏ sau có số táo bằng hai giỏ ngay trước cộng lại. Giỏ một quả, giỏ hai quả, giỏ ba quả. Giỏ tiếp theo thì sao?"],
-["Ô số giữa sân","Dương Huy từng giới thiệu những ô vuông rất lạ. Bờm làm rơi mất ô giữa rồi. Em tìm số để hàng ngang và cột dọc qua tâm đều có tổng bằng mười lăm nhé!"],
-["Bánh xe sang chục","Tách, tách! Bờm quay bánh xe đếm tiền. Đang là hai mươi tám. Em quay thêm ba nấc và xem lúc nào bánh hàng chục cũng nhúc nhích nhé!"],
-["Bắt một tia nắng","Bờm hứng một vệt nắng qua lăng kính. Ôi, bao nhiêu màu! Em di chuyển màn hứng để tia tím chạm đúng ngôi sao nhé."],
-["Bến nào lẻ đôi?","Bờm qua cầu, một lần vào rồi một lần ra. Có bến nào không ghép hết thành từng đôi được không? Em đánh dấu tất cả các bến có số đầu cầu lẻ nhé!"],
-["Đôi bạn mười một","Bờm xếp các thẻ từ một đến mười. Một ghép với mười, hai ghép với chín. Em ghép hết các đôi sao cho đôi nào cũng được mười một nhé!"],
-["Máy dệt khăn hoa","Bờm ra lệnh cho máy dệt. Hai ô xanh rồi một ô vàng. Em tìm cách lặp lại cả cụm ấy để dệt đủ chín ô nhé!"],
-["Vòng tay xoay tròn","Bờm xoay vòng hạt một chút, rồi xoay thêm chút nữa. Những hạt vàng chạy đi đâu hết rồi? Em thử đếm xem có gì vẫn giữ nguyên nhé."],
-["Đài chỉ huy","Trước khi tàu bay, từng con số phải được kiểm tra cẩn thận. Bờm nhờ em dẫn tàu tới điểm hẹn. Đi ngang ba ô, rồi lên hai ô. Sẵn sàng chưa?"],
-["Bàn bi gấp giấy","Bờm muốn bắn bi bật vào thành bàn phía trên, rồi lăn trúng đích. Em thử tưởng tượng một chiếc bàn lật ngược ở bên kia thành. Đường thẳng nào sẽ giúp mình?"]
+["Bếp cơm bên sông","Sáng nay, Bờm phụ bà nấu cơm. Bà cần đúng hai mươi lăm cân gạo. Em chọn bao nào để chất lên xe?",[0,2.458,4.626]],
+["Đơn hàng dính mưa","Ôi, mưa rồi! Sổ kho nhòe hết cả. Bờm chỉ đọc được ba mươi bảy cân. Mình thử ghép hai loại bao nhé!",[0,1.743,3.298,5.318]],
+["Chuyến đò cuối","Đò sắp rời bến rồi! Bờm cần đúng bốn mươi sáu cân gạo. Xếp thừa à? Em cứ nhấc một bao xuống.",[0,1.927,4.197,5.253]],
+["Vườn sen tròn","Mặt đầm tròn vo như chiếc đĩa! Bờm muốn đo bằng một hình vuông. Đường kính chia làm chín phần bằng nhau. Em lấy tám phần làm cạnh nhé!",[0,2.265,4.263,6.464]],
+["Cánh đồng bên sông","Đầm mới rộng gấp đôi rồi! Bờm vẫn lấy tám phần chín đường kính làm cạnh hình vuông. Vậy cạnh dài bao nhiêu mét nhỉ?",[0,1.857,4.935]],
+["Hội gieo hạt","Sắp đến hội gieo hạt rồi. Em giúp Bờm chỉnh cạnh hình vuông để ước lượng diện tích đầm nhé. Nhớ là mình chỉ đo gần đúng thôi!",[0,1.784,5.075]],
+["Hai sợi dây","Bờm uốn hai sợi dây thành hai hình nhiều cạnh. Một ở trong, một ở ngoài vành bánh. Thêm cạnh thì khoảng cách giữa hai số đo sẽ thế nào?",[0,2.849,5.652]],
+["Vành bánh xe","Bác thợ muốn đo vành bánh xe thật sát. Em thử gấp đôi số cạnh đi! Thanh màu cam thay đổi thế nào nhỉ?",[0,2.42,4.212]],
+["Khe hở tí hon","Nhìn kìa, hai đường gần như trùng nhau rồi! Nhưng khe hở có đủ nhỏ chưa? Bờm nhờ em xem kỹ hai số đo trước khi chốt nhé.",[0,3.273,5.315]],
+["Bưu kiện lạc đường","Ồ, tấm biển nhà rơi mất một chữ số rồi! Bờm cần tìm nhà số hai trăm linh năm. Em xếp hạt trên bàn tính giúp bạn nhé!",[0,3.241,5.579]],
+["Ngăn tủ bí mật","Chìa khóa ghi số ba trăm linh bảy. Bờm băn khoăn mãi. Cột nào trên bàn tính phải để trống nhỉ?",[0,2.114,3.862]],
+["Vé lên tàu","Tàu sắp chạy rồi! Vé của Bờm mang số bốn trăm sáu mươi. Lần này, chữ số không nằm ở đâu?",[0,1.774,4.327]],
+["Bi ngoài túi","Bờm có mười ba viên bi. Bốn viên nằm ngoài túi. Em chia số còn lại vào ba túi, sao cho túi nào cũng bằng nhau nhé!",[0,1.87,3.425]],
+["Ba người bạn","Ba bạn rủ Bờm chơi bi. Đếm cả bốn viên ngoài túi, nhóm có mười chín viên. Mỗi túi trong ba túi có mấy viên nhỉ?",[0,2.169,5.403]],
+["Quầy bi ở hội làng","Quầy hội có hai mươi tám viên bi. Bốn viên ở ngoài túi. Em bấm thử xem! Cả ba túi cùng được thêm bi đấy.",[0,2.178,3.665,4.895]],
+["Ốc vượt lá","Ốc ơi, cố lên! Mỗi lượt, Ốc bò một nửa đoạn đường còn lại. Em hô dừng ngay lần đầu còn dưới mười lăm xăng ti mét nhé.",[0,1.287,4.373]],
+["Cờ trên bãi cỏ","Ốc đã thấy ngọn cờ rồi! Em nhìn khoảng cách còn lại nhé. Lần đầu còn dưới bốn xăng ti mét, mình dừng ngay!",[0,1.533,3.304]],
+["Chiếc kính lúp","Gần đến mức Bờm phải dùng kính lúp rồi! Em dừng ngay lần đầu đoạn đường còn lại ngắn hơn một xăng ti mét nhé.",[0,2.355]],
+["Vệt bánh đầu tiên","Xe vừa tới mốc một mét. Bờm bấm giờ. Em lái đến cờ nhé! Trong giây thứ hai, xe đi thêm bao xa?",[0,1.488,2.361,3.861]],
+["Khúc đường màu cam","Giây thứ ba bắt đầu! Xe đang ở mốc bốn mét. Lá cờ ở mốc chín mét. Em cần lái thêm bao xa?",[0,1.422,2.772,4.231]],
+["Vòng đua cuối","Bắt đầu giây thứ tư, Bờm đánh dấu chỗ xe đang đứng. Nhìn từ dấu ấy tới lá cờ, em còn phải đi mấy mét?",[0,3.293]],
+["Trận đấu dở dang","Trận đấu phải dừng mất rồi! An cần thắng thêm một ván, Bình cần hai. Hai bạn ngang sức. Chia mười hai nhãn dán thế nào cho công bằng nhỉ?",[0,1.771,4.328,5.392]],
+["Đổi vai","Đổi vai nhé! Bình cần thắng thêm một ván, An cần hai. Em xem cả bốn ô kết quả rồi chia mười sáu nhãn dán nhé!",[0,1.182,3.862]],
+["Bốn phong bì","Bờm chia đều hai mươi nhãn dán vào bốn phong bì. An cần thắng thêm một ván, Bình cần hai. Mỗi ô kết quả ứng với một phong bì. Ai nhận phong bì nào?",[0,2.858,5.414,7.603]],
+["Bưu tá qua sông","Ô kìa, có thêm cây cầu màu cam! Bờm cần qua bốn cây cầu để giao thư. Em nhớ nhé, cầu đã qua thì mình không đi lại.",[0,2.275,4.677]],
+["Đèn bên bến nước","Đèn bên sông sáng rồi! Sáu cây cầu đang chờ Bờm. Qua cầu nào, cầu ấy đổi màu. Hết lối thì em cứ lùi một bước nhé!",[0,1.851,3.595,5.534]],
+["Hành trình tám cầu","Tám cây cầu, mỗi cầu chỉ đi một lần. Em nhìn kỹ xem! Có hai cây cầu cùng nối một cặp bờ đấy.",[0,2.416,3.736]],
+["Dây ruy băng đỏ","Bờm dán ba đoạn ruy băng lên quả địa cầu. Hai góc dưới đã vuông. Xoay góc trên cùng thế nào để tổng là hai trăm hai mươi lăm độ?",[0,2.591,3.934]],
+["Tàu thám hiểm","Hai con tàu đi từ xích đạo lên Bắc Cực. Mỗi lần em xoay một đường đi, góc gặp nhau đổi mười lăm độ. Mình thử nhé!",[0,2.463,5.99]],
+["Tam giác trên bóng","Trên mặt phẳng, ba góc của tam giác cộng lại được một trăm tám mươi độ. Còn trên quả bóng thì sao? Em thử xoay một cạnh xem!",[0,3.792,5.652]],
+["Rô bốt tỉnh giấc","Bíp! Bạn máy thức dậy với số mười hai. Gặp số lẻ là bạn dừng ngay. Em dẫn bạn tới đúng số ba nhé!",[0,0.641,2.548,4.415]],
+["Mật mã cửa kho","Cửa kho chỉ mở ở số bảy. Rô bốt đang giữ số hai mươi tư. Em có thể chia đôi, cộng một hoặc cộng hai. Cẩn thận, gặp số lẻ là bạn dừng đấy!",[0,1.662,3.847,6.608]],
+["Năm ô lệnh","Bạn máy của Bờm đang giữ số bốn mươi. Làm thế nào để tới số mười một trong năm lệnh trở xuống? Đừng để bạn dừng sớm nhé!",[0,2.492,5.541]],
+["Thư viện trên bánh xe","Hai trường đang chờ sách. Bờm có hai xe. Ghép mỗi xe với một trường thế nào để tổng quãng đường ngắn nhất nhỉ?",[0,1.43,2.726]],
+["Đường ven đê","Đường ven đê sửa xong rồi. Các số đo cũng đổi theo. Liệu đường cũ còn ngắn nhất không? Em tính lại cả hai cách nhé!",[0,1.882,3.493,5.389]],
+["Hai chuyến sách","Bờm giao sách lên miền núi. Trên bản đồ, đường vẽ ngắn chưa chắc đã gần đâu! Em thử cộng các số ghi trên đường nhé!",[0,1.743,4.709]],
+["Kính thám tử","Máy bảo, số nguyên dương nào nhân với chính nó cũng lớn hơn lúc đầu. Có đúng thế không? Em thử các thẻ xem nào!",[0,3.885,5.06]],
+["Chiếc máy quả quyết","Máy lại đoán rồi! Bình phương của một số luôn lớn hơn hai lần số ấy. Em tìm thẻ lớn nhất làm máy đoán sai nhé!",[0,1.398,4.101]],
+["Vụ án dấu lớn hơn","Lần này máy đoán, bình phương luôn lớn hơn ba lần số em chọn. Nếu hai bên bằng nhau thì sao nhỉ? Em tìm thẻ lớn nhất làm máy sai nhé!",[0,3.618,5.848]],
+["Cổng thành còn thiếu gì?","Nghe chuyện Vũ Hữu tính gạch, Bờm thử xây một cổng thành. Khoan đã! Nếu xếp kín cả bức tường, chúng mình vào thành bằng lối nào?",[0,3.252,3.971]],
+["Chiếc thước bằng nắng","Bờm nghe kể Trạng Lường từng đo cây bằng bóng nắng. Cọc cao một mét, bóng dài hai mét. Ô kìa, bóng cây dài tới tám mét! Cây cao bao nhiêu nhỉ?",[0,2.741,4.729,6.998]],
+["Bài ca ao sen","Phạm Hữu Chung viết sách dạy tính bằng vần. Bờm đọc thử nhé! Một hàng bốn đóa, hai hàng tám bông. Thêm một hàng nữa thì sao?",[0,2.115,3.362,5.448]],
+["Hẹn nhau ngày hội","Nguyễn Hữu Thận từng nghiên cứu cách tính lịch. Bờm đố em nhé! Hôm nay thứ sáu. Chín ngày nữa mở hội. Mình gặp nhau vào thứ mấy nhỉ?",[0,2.273,3.532,4.719,6.027]],
+["Mẩu phấn đi lạc","Thầy Hoàng Xuân Hãn giúp học trò học khoa học bằng tiếng Việt. Bờm vừa vẽ một đường tròn. Em chỉ giúp bạn đoạn nào là bán kính nhé!",[0,2.916,4.539]],
+["Bữa cơm còn nóng","Bờm mang cơm đến trường. Đoạn đầu ngắn lắm! Nhưng cả chuyến thì sao? Cùng học cách tìm đường đi ít tốn công của thầy Hoàng Tụy nhé!",[0,1.488,2.735,4.379]],
+["Bạn máy nhặt sao","Thầy Phan Đình Diệu nghiên cứu máy tính. Còn bạn máy của Bờm thì đang đứng ngẩn ngơ. Em ra từng lệnh cho bạn nhặt sao nhé. Nhớ tránh vũng nước đấy!",[0,2.068,4.3,6.55]],
+["Con dấu bí mật","Cô Hoàng Xuân Sính nghiên cứu đại số. Bờm có con dấu hình mũi tên chỉ lên trời. Mỗi lần xoay một phần tư vòng. Mấy lần thì mũi tên chỉ lên như cũ?",[0,2.196,4.741,6.456]],
+["Giọt nước tìm đường","Thầy Lê Văn Thiêm từng nghiên cứu nước thấm qua đất. Cùng Bờm làm một giọt nước tí hon nhé! Khe nào dẫn mình qua lớp đất này?",[0,2.672,5.032]],
+["Dây diều đủ màu","Nghe chuyện thầy Vũ Hà Văn, Bờm nối từng đôi trong bốn cọc bằng dây. Có sáu sợi dây. Liệu có tới sáu độ dài khác nhau không nhỉ?",[0,3.902,5.13]],
+["Tấm thảm biết lớn","Nghe chuyện giáo sư Ngô Bảo Châu nối những ý tưởng, Bờm nghĩ ra một trò. Thảm vuông mỗi cạnh ba ô. Thêm mấy ô để mỗi cạnh có bốn ô?",[0,4.019,5.536]],
+["Chiếc khay cúc áo","Cô Lê Thị Thanh Nhàn nghiên cứu đại số. Bờm rủ em nhìn cùng một khay cúc áo theo hai cách. Xoay khay đi, số cúc có đổi không nhỉ?",[0,2.312,5.49]],
+["Hạt cát tinh nghịch","Cô Phan Thị Hà Dương nghiên cứu mô hình đống cát. Trên bàn của Bờm, ô nào đủ bốn hạt sẽ chia cho bốn ô bên cạnh. Ô nào sẽ rải tiếp đây?",[0,2.625,6.407]],
+["Thợ lát sân","Bờm muốn lát sân bằng những viên gạch vuông to nhất có thể. Đừng cắt viên nào nhé! Em tìm cạnh gạch đo vừa cả chiều dài lẫn chiều rộng xem.",[0,2.904,4.356]],
+["Bập bênh ngoài biển","Thanh gỗ đặt trên một cái trụ. Bên trái hai bao cát, bên phải chỉ một bao. Em thử dời bao bên phải ra xa trụ xem. Bập bênh có cân không nhỉ?",[0,1.65,4.207,7.001]],
+["Chiếc vòng của Lưu Huy","Lưu Huy tìm cách đo đường tròn bằng những cạnh thẳng. Bờm đặt một hình sáu cạnh vào trong vòng. Em thử gấp đôi số cạnh hai lần. Khe sáng thay đổi thế nào?",[0,2.718,4.799,6.967]],
+["Quầy hàng hết nợ","Bờm còn nợ bác bán bánh bảy đồng. Bạn vừa kiếm được mười đồng. Trả xong rồi, trong túi còn mấy đồng nhỉ?",[0,1.917,3.469]],
+["Những hộp chuông","Ba hộp đựng số chuông bằng nhau. Tính cả hai quả chuông bên ngoài thì có mười bảy quả. Em đoán xem, mỗi hộp giấu mấy quả chuông?",[0,1.917,4.92]],
+["Vườn cam tách đôi","Vườn cam có bốn hàng. Mỗi hàng mười hai cây. Bờm muốn tách riêng mười cây đầu mỗi hàng. Em sẽ đặt rào ở đâu?",[0,1.453,2.835,5.293]],
+["Chợ quả bên cảng","Bờm bày táo vào giỏ. Số táo trong mỗi giỏ mới bằng hai giỏ liền trước cộng lại. Một quả, hai quả, ba quả. Giỏ tiếp theo thì sao?",[0,1.395,4.637,6.433]],
+["Ô số giữa sân","Dương Huy từng giới thiệu những bảng số rất lạ. Ô giữa rơi mất rồi! Em điền số nào để hàng và cột qua tâm đều có tổng là mười lăm?",[0,2.428,3.831]],
+["Bánh xe sang chục","Tách, tách! Bờm quay bánh xe đếm tiền. Đang là hai mươi tám. Em quay thêm ba nấc nhé. Khi nào bánh hàng chục cũng nhúc nhích?",[0,0.873,2.443,3.746,5.67]],
+["Bắt một tia nắng","Bờm hứng một vệt nắng qua lăng kính. Ôi, bao nhiêu màu! Em dịch ngôi sao trên màn hứng cho chạm đúng tia tím nhé!",[0,2.068,3.447]],
+["Bến nào lẻ đôi?","Bờm qua cầu, một lần vào rồi một lần ra. Có bến nào không ghép hết các đầu cầu thành từng đôi được không? Em đánh dấu những bến ấy nhé!",[0,2.84,6.038]],
+["Đôi bạn mười một","Bờm xếp các thẻ từ một đến mười. Một ghép với mười, hai ghép với chín. Em ghép tiếp sao cho đôi nào cũng được mười một nhé!",[0,2.068,4.342]],
+["Máy dệt khăn hoa","Bờm ra lệnh cho máy dệt. Hai ô xanh, rồi một ô vàng. Em thử lặp lại cả cụm nhé! Mình cần dệt đủ chín ô.",[0,1.511,3.417,5.386]],
+["Vòng tay xoay tròn","Bờm xoay vòng hạt một chút, rồi xoay thêm chút nữa. Những hạt vàng chạy đi đâu rồi? Em đếm lại xem, có gì vẫn giữ nguyên?",[0,3.223,5.143]],
+["Đài chỉ huy","Trước khi tàu bay, từng con số phải được kiểm tra cẩn thận. Bờm nhờ em dẫn tàu tới điểm hẹn. Sang phải ba ô, rồi lên hai ô. Sẵn sàng chưa?",[0,3.368,5.31,7.35]],
+["Bàn bi gấp giấy","Bờm muốn bắn bi bật vào thành trên, rồi lăn trúng đích. Em tưởng tượng có một chiếc bàn lật ngược bên kia thành nhé. Đường thẳng nào sẽ giúp mình?",[0,3.101,6.198]]
 ];
 
 // Bờm's picture book. The three props in each chapter follow its three stories.
@@ -888,9 +938,10 @@ function panorama(i,l,won){
  const packageBox=box(-21,-18,42,37,'#d49150',3)+box(-21,-18,42,9,apricot,2)+box(-5,-18,10,37,cream,1);
  const skyId='sk'+n;
  let scene='<defs><linearGradient id="'+skyId+'" x2="0%" y2="100%"><stop stop-color="'+palette[0]+'"/><stop offset="1" stop-color="'+palette[1]+'"/></linearGradient></defs>'+box(0,0,190,120,'url(#'+skyId+')',0)+
- circ([148,35,122][l],25,16,'#fff9c9')+cloud(84,23)+cloud(183,43)+
+ circ([148,35,122][l],25,16,'#fff9c9')+group(0,0,cloud(84,23)+cloud(183,43),'drift')+
  fill('M0 71L39 35L77 77L126 43L190 71V120H0Z',palette[2])+fill('M0 83Q52 61 109 83Q145 58 190 75V120H0Z','#aad479')+
  bush(12,84)+bush(183,79)+path('M0 103Q112 92 190 103V120H0Z','#83bd6e',1,'#83bd6e');
+ const landscape=scene;
  let item='';
  switch(i){
  case 0:
@@ -942,33 +993,101 @@ function panorama(i,l,won){
    item=box(94,34,82,54,ink)+box(99,40,72,41,leaf,3)+txt(119,69,['?','>','='][l],24)+path('M135 88V99M121 99H150',ink,4)+prop(151,66,.94,magnify);break;
  }
  function circleHub(){return circ(133,69,15,sun,ink)+txt(133,75,'π',18)}
- if(person)item=box(84,30,101,72,ink,9)+box(87,33,95,66,paper,7)+'<g transform="translate(88 39) scale(.28)">'+expedition(n-39,[]).art+'</g>';
+// Objects on Bờm's story cards, separate from the playable maths diagrams.
+function keepsake(k){
+ const rust='#93402e',wood='#a65830',aqua='#49c1c8',pink='#f586a8',purple='#7150ae',gold='#ffa72d';
+ const pin=(x,y,body,cls='prop-focus')=>group(x,y,body,cls);
+ const gem=(x,y,c,r=8)=>circ(x,y,r,c,ink,1.6)+circ(x-r*.3,y-r*.34,r*.24,'#fffce8');
+ const tag=(x,y,t,c=cream,w=29)=>box(x-w/2,y-13,w,27,ink,6)+box(x-w/2+2,y-11,w-4,23,c,4)+txt(x,y+6,t,16);
+ const rail=(d,c=ink,w=3)=>path(d,c,w);
+ const bloom=(x,y,c=pink)=>pin(x,y,many(6,j=>circ(10*Math.cos(j*Math.PI/3),10*Math.sin(j*Math.PI/3),7,c,ink,1))+gem(0,0,sun,6),'petal');
+ const pointer=rail('M0 17V-17M-10 -7L0 -17L10 -7',red,6);
+ const machine=box(-25,-20,50,38,ink,9)+box(-22,-17,44,32,sky,7)+box(-18,-12,36,21,ink,5)+circ(-9,-2,4,sun)+circ(9,-2,4,sun)+rail('M0 -19V-28')+gem(0,-29,coral,4)+rail('M-16 18v10M16 18v10',ink,6);
+ const apple=(x,y)=>group(x,y,gem(0,0,coral,10)+path('M0 -9Q1 -18 10 -15Q10 -9 0 -9Z',teal,1.2,leaf));
+ const bell=(x,y)=>group(x,y,gem(0,11,sun,4)+path('M-11 8Q-7 3 -7 -4Q0 -18 7 -4Q7 3 11 8Z',ink,2,sun)+rail('M-4 1V-3',paper,2));
+ const plank=box(-44,25,88,8,wood,3)+box(-41,25,82,3,apricot);
+ let a='';
+ switch(k){
+ case 0:a=many(4,y=>many(6,j=>((j===2||j===3)&&y>0?'':box(-42+j*14,-21+y*13,13,12,y%2===j%2?rust:coral,2))))+
+   path('M-48 -22L-23 -34H23L48 -22Z',ink,2,teal)+star(0,-24,9)+plank;break;
+ case 1:a=rail('M-17 28H44',purple,6)+rail('M-17 26V-18',wood,8)+many(3,j=>circ(-17+(j-1)*12,-10-(j%2)*15,16,[teal,leaf,'#199861'][j],ink,1.5))+rail('M-16 -34L43 25',red,2)+gem(31,-24,sun,11);break;
+ case 2:a=box(-46,0,93,32,aqua,16)+many(3,j=>rail('M'+(-26+26*j)+' 15q4 -10 0 -20',teal,3)+bloom(-26+26*j,j===1?-18:-3,j===1?sun:pink));break;
+ case 3:a=box(-33,-28,66,65,ink)+box(-30,-25,60,59,paper)+box(-30,-25,60,17,coral,3)+rail('M-16 -31v12M16 -31v12',ink,5)+many(14,j=>box(-27+j%7*8,-3+Math.floor(j/7)*12,6,9,sky,1))+pin(16,16,star(0,0,15,gold));break;
+ case 4:a=box(-41,-30,82,65,wood)+box(-38,-27,76,59,teal)+circ(0,2,22,'none',cream,2.6)+rail('M0 2L19 -9',sun,4)+gem(0,2,coral,4)+rail('M-23 25h10',paper,4);break;
+ case 5:a=rail('M-40 26Q19 20 -18 -2Q-32 -22 27 -21',cream,10)+house(26,-15,coral)+pin(-16,17,box(-19,-10,38,23,red)+box(-22,-12,44,9,cream,4)+rail('M-8 -12q8 -14 16 0',ink));break;
+ case 6:a=star(27,-26,13)+pin(-7,5,machine)+plank;break;
+ case 7:a=circ(0,0,33,paper,ink,3)+circ(0,0,27,cream,coral,3)+pin(0,0,pointer,'swing');break;
+ case 8:a=many(14,j=>box(-44+j%7*13,9+13*Math.floor(j/7),12,12,j%2?wood:rust,4))+pin(0,-11,path('M0 -25C-3 -13 -21 1 -14 12A16 16 0 0 0 14 12C21 0 3 -13 0 -25Z',ink,2,aqua)+circ(-6,4,5,paper));break;
+ case 9:a=many(4,j=>rail('M'+(-36+j*24)+' 27v-32',wood,5)+gem(-36+j*24,-6,[sun,pink,leaf,apricot][j],6))+many(3,j=>rail('M-36 -6 Q0 '+(-60+j*20)+' 36 -6',[red,teal,purple][j],2));break;
+ case 10:a=many(16,j=>box(-34+j%4*17,-33+Math.floor(j/4)*17,16,16,j%4===3||j>=12?sun:j%2?teal:aqua,3))+star(26,-24,10,coral);break;
+ case 11:a=box(-40,-29,80,61,wood)+box(-37,-26,74,55,cream)+many(12,j=>group(-27+(j%4)*18,Math.floor(j/4)*17-16,circ(0,0,7.6,[pink,leaf,sky][j%3],ink,1.25)+circ(-2.3,0,1.3,ink)+circ(2.3,0,1.3,ink)));break;
+ case 12:a=path('M-44 30Q-15 11 0 -5Q18 15 44 30Z',wood,2,sun)+many(9,j=>circ(-23+j*6,25-11*(j%2),2.5,wood))+pin(0,-20,gem(0,0,gold,6)+gem(10,-10,sun,4),'drip');break;
+ case 13:a=box(-44,-30,88,62,ink,4)+many(6,j=>box(-41+j%3*28,-27+Math.floor(j/3)*28,26,26,j%2?leaf:paper,2)+circ(-28+j%3*28,-14+Math.floor(j/3)*28,5,j%2?teal:gold));break;
+ case 14:a=path('M-13 29L0 0L13 29Z',ink,2,coral)+pin(0,0,rail('M-43 0H43',ink,7)+gem(-19,-12,sun,9)+gem(-19,-30,sun,9)+gem(38,-12,sun,9),'swing')+gem(0,0,paper,5);break;
+ case 15:a=circ(0,0,34,sun,ink)+pin(0,0,path('M-32 0L-16 -28H16L32 0L16 28H-16Z',ink,2,teal)+txt(0,7,'π',24,paper),'swing');break;
+ case 16:a=plank+many(3,j=>gem(-25+j*25,11,gold,12)+txt(-25+j*25,16,'1',15))+tag(0,-19,'−7',paper,41);break;
+ case 17:a=plank+many(3,j=>box(-42+j*29,0,26,25,[pink,sky,leaf][j],5)+txt(-29+j*29,18,'?',17))+pin(0,-20,bell(-14,0)+bell(14,0),'swing');break;
+ case 18:a=many(8,j=>group(-32+j%4*22,-12+Math.floor(j/4)*28,gem(0,0,gold,10)+rail('M0 -10l6 -4',teal,3)))+rail('M21 -33V33',rust,4);break;
+ case 19:a=apple(-24,1)+apple(23,1)+pin(0,-16,apple(0,0))+path('M-41 6H41L28 33H-28Z',ink,2,apricot)+rail('M-28 16H28M-22 24H22',wood,3);break;
+ case 20:a=many(9,j=>group(-24+j%3*24,-24+Math.floor(j/3)*24,box(-11,-11,22,22,j===4?sun:paper,5)+txt(0,6,[8,1,6,3,'?',7,4,9,2][j],16)));break;
+ case 21:a=plank+many(2,j=>group(-21+j*42,0,circ(0,0,21,j?sun:leaf,ink)+many(10,t=>circ(17*Math.cos(t*.628),17*Math.sin(t*.628),2,teal))+txt(0,6,j?'8':'2',19)));break;
+ case 22:a=box(-46,-31,94,66,ink)+rail('M-39 -8H-10',paper,5)+path('M-30 19L-9 -23L12 19Z',paper,2,sky)+many(7,j=>rail('M-4 -5L39 '+(-22+j*8),[coral,apricot,sun,leaf,aqua,sky,pink][j],4));break;
+ case 23:a=box(-43,-34,86,68,aqua,15)+rail('M-31 -22H31V22H-31ZM-31 -22L31 22',ink,6)+many(4,j=>gem(j%2?31:-31,j<2?-22:22,sun,10));break;
+ case 24:a=tag(-24,1,'1',sky)+txt(0,6,'+',18)+tag(25,1,'10',cream,34)+pin(0,-24,star(0,0,10));break;
+ case 25:a=box(-43,-25,86,54,wood,3)+many(18,j=>box(-39+j%6*13,-20+Math.floor(j/6)*15,12,14,j%3===2?sun:leaf,2))+pin(0,0,rail('M-25 -30H24',red,6),'weave');break;
+ case 26:a=pin(0,0,circ(0,0,30,'none',ink,3)+many(10,j=>gem(30*Math.sin(j*.628),30*Math.cos(j*.628),[0,3,4,7].includes(j)?sun:teal,8)),'swing');break;
+ case 27:a=star(-30,-27,9)+star(29,16,7)+pin(1,-2,path('M-7 22L-19 31L-13 5H13L19 31L7 22Z',ink,2,coral)+path('M0 -32Q19 -12 9 21H-9Q-19 -12 0 -32Z',ink,2,paper)+gem(0,-6,aqua)+path('M-6 22L0 36L6 22Z',red,2,sun));break;
+ case 28:a=box(-44,-31,88,63,wood,5)+box(-40,-27,80,55,teal,4)+rail('M-31 19L0 -26L31 19',cream,2)+gem(31,19,sun)+pin(-29,17,gem(0,0,paper),'cue-ball');break;
+ }
+ return group(135,66,a);
+}
+
+ if(person){
+  scene=landscape+([47,62].includes(n)?water:'');
+  item=keepsake(n-39);
+ }
+ else {
+  const motion=['sail','float-up','swing','slide','float-up','slide','slide','twinkle','sail','swing','float-up','slide','twinkle'][i];
+  item=group(0,0,item,motion);
+ }
+ item=group(0,0,item,'story-prop');
  const bom=group(49,70,path('M-15 21L-19 35h-8M14 21L18 35h8',ink,5)+path('M-21 6Q-36 11 -37 0M23 6Q37 3 38 -9',ink,4)+
   path('M-22 -19Q-15 -29 -1 -29Q10 -33 20 -24Q33 -11 29 6Q28 26 7 29Q-13 36 -25 20Q-36 7 -22 -19Z',ink,2.4,'#ffe15b')+
   path('M-18 -22Q-8 -35 -15 -44Q-2 -41 0 -34L6 -45Q14 -37 9 -33L21 -34Q16 -21 -4 -19Z',ink,2,'#6c3e28')+
   path('M-20 -10Q-17 -18 -11 -19','#fff9ba',4)+
   seed(-15,9,'#ffad68',4)+seed(21,7,'#ffad68',4)+
-  (won?path('M-14 0q4 -8 9 0M10 -1q5 -8 9 0',ink,3):circ(-8,-1,3.7,ink)+circ(14,-2,3.7,ink)+seed(-9,-2,paper,1)+seed(13,-3,paper,1))+
-  path('M-2 9q6 9 12 -1',ink,2.6)+path('M-19 23Q0 35 20 20L22 26Q2 42 -22 28Z',ink,1.5,[coral,sea,plum][l]),won?'happy':'voice-bom');
+  '<g class="eyes">'+(won?path('M-14 0q4 -8 9 0M10 -1q5 -8 9 0',ink,3):circ(-8,-1,3.7,ink)+circ(14,-2,3.7,ink)+seed(-9,-2,paper,1)+seed(13,-3,paper,1))+'</g>'+
+  '<g class="mouth">'+path('M-2 9q6 9 12 -1',ink,2.6)+'<ellipse cx="4" cy="11" rx="5" ry="4.7" fill="#753528"/></g>'+path('M-19 23Q0 35 20 20L22 26Q2 42 -22 28Z',ink,1.5,[coral,sea,plum][l]),won?'happy':'voice-bom');
  return '<svg viewBox="0 0 190 120" aria-hidden="true">'+scene+item+bom+(won?star(85,37,15)+glint(20,19)+glint(167,18):glint(75,45))+'</svg>';
 }
 
 // Nothing is fetched or played until the listener asks for it.
-const voiceFolder='bom-ke-chuyen-v2/';
+const voiceFolder='bom-ke-chuyen-v3/';
 let narrator=null,fxOn=false,ctx=null,lastSound=-Infinity;
 const tones=new Set();
+let slower=false;
+function setPace(on){
+ slower=on;
+ for(const btn of document.querySelectorAll('.pace')){
+  btn.setAttribute('aria-pressed',String(on));btn.textContent=on?'Chậm 0,85×':'Chậm lại';
+ }
+ if(narrator)narrator.clip.playbackRate=on ? .85 : 1;
+}
 function quietStory(){
  const old=narrator;narrator=null;if(!old)return;
- old.clip.onended=old.clip.onerror=null;
+ old.clip.onended=old.clip.onerror=old.clip.ontimeupdate=old.clip.onplaying=old.clip.onwaiting=null;
  old.clip.pause();old.clip.removeAttribute('src');old.clip.load();
  old.button.setAttribute('aria-pressed','false');old.button.textContent='▷ Nghe kể';
- old.button.closest('.story').classList.remove('speaking');
+ const wrap=old.button.closest('.story');
+ wrap.classList.remove('speaking','talking');wrap.style.removeProperty('--read');
+ wrap.querySelector('.now-reading')?.classList.remove('now-reading');
 }
 function readStory(no,button){
  const same=narrator?.button===button;
  quietStory();hush();if(same)return;
- const clip=new Audio();
- const note=button.closest('.story').querySelector('.story-note');
+ const clip=new Audio(),wrap=button.closest('.story');
+ const note=wrap.querySelector('.story-note'),sentences=wrap.querySelectorAll('.story-words span');
+ const starts=stories[no][2];
  note.textContent='';
  narrator={clip,button};
  const fail=()=>{
@@ -977,9 +1096,22 @@ function readStory(no,button){
  };
  clip.onended=()=>{if(narrator?.clip===clip)quietStory()};
  clip.onerror=fail;
+ const sync=()=>{
+  if(narrator?.clip!==clip)return;
+  const t=clip.currentTime;
+  let line=0;while(line+1<starts.length&&t>=starts[line+1])line++;
+  sentences.forEach((s,j)=>s.classList.toggle('now-reading',j===line));
+  if(Number.isFinite(clip.duration))wrap.style.setProperty('--read',Math.min(1,t/clip.duration));
+  const end=starts[line+1]||clip.duration;
+  wrap.classList.toggle('talking',!reduced.matches&&t<end-.16);
+ };
+ clip.onplaying=()=>{wrap.classList.add('speaking');sync()};
+ clip.onwaiting=()=>wrap.classList.remove('talking','speaking');
+ clip.ontimeupdate=sync;
  button.textContent='■ Dừng kể';button.setAttribute('aria-pressed','true');
- button.closest('.story').classList.add('speaking');
  clip.src=voiceFolder+String(no+1).padStart(2,'0')+'.mp3';
+ clip.defaultPlaybackRate=clip.playbackRate=slower ? .85 : 1;
+ clip.preservesPitch=true;
  try{clip.play()?.catch(fail)}catch{fail()}
 }
 function hush(){for(const o of tones){try{o.stop()}catch{}}tones.clear()}
@@ -1014,27 +1146,106 @@ function effect(game,kind,step=0){
  o.onended=()=>{tones.delete(o);o.disconnect();v.disconnect()};
  o.start(t);o.stop(t+len+.015)
  }
- if(kind==='won'){[523,659,784,1047].forEach((f,j)=>tone(f,j*.105,.35,f,'sine',.075));return}
+ // Short filtered noise adds the texture of sand, water, wood or paper.
+ function texture(mode,len,gain=.034){
+  const buffer=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*len),ctx.sampleRate);
+  const samples=buffer.getChannelData(0);
+  for(let j=0;j<samples.length;j++){
+   const t=j/samples.length;
+   samples[j]=(Math.random()*2-1)*Math.min(1,t*35)*Math.pow(1-t,1.8);
+  }
+  const src=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),vol=ctx.createGain();
+  src.buffer=buffer;filter.type='bandpass';filter.Q.value=mode==='wood'?2:.72;
+  const hz={wood:760,sand:3600,paper:1900,water:1200,air:450}[mode];
+  filter.frequency.setValueAtTime(hz,now);filter.frequency.exponentialRampToValueAtTime(hz*.55,now+len);
+  vol.gain.value=gain;
+  src.connect(filter).connect(vol).connect(ctx.destination);tones.add(src);
+  src.onended=()=>{tones.delete(src);src.disconnect();filter.disconnect();vol.disconnect()};
+  src.start(now);
+ }
+ function chime(f,d=.0){
+  tone(f,d,.32,f*.999,'sine',.044);tone(f*2.006,d,.12,f*2,'sine',.016);
+ }
+ const base=game<13?game:pioneers[game-13].theme;
+ const motif=game<13?['wood','water','wood','bead','glass','leaf','drive','paper','walk','air','robot','drive','key'][game]:
+  ['brick','leaf','bloom','paper','chalk','walk','robot','stamp','water','string','tile','bead','sand','tile','wood','string','coin','bell','leaf','bloom','tile','gear','light','walk','glass','loom','bead','launch','bounce'][game-13];
+ if(kind==='retry'){tone(370,0,.14,302,'triangle',.045);tone(302,.115,.15,276,'sine',.041);return}
+ if(kind==='won'){
+  const key=[1,1.122,1.26,1.335][base%4];
+  [392,494,587,784].forEach((f,j)=>chime(f*key,j*.102));texture('air',.46,.038);return;
+ }
  if(kind==='undo'){tone(430,0,.115,300);return}
  if(kind==='hint'){tone(580,0,.12);tone(775,.085,.21);return}
- if(kind==='ready'){tone(554,0,.13);tone(659,.1,.2);return}
- const rise=Math.min(6,step);
- switch(game){
- case 0:tone(206,0,.17,78,'triangle',.105);tone(125,.066,.15,90);break;
- case 1:tone(420,0,.13,540);tone(630,.066,.15,730);break;
- case 2:tone(390+rise*72,0,.17,440+rise*72,'triangle');break;
- case 3:tone(870,0,.075,540,'triangle',.095);tone(580,.042,.085,430);break;
- case 4:[0,.052,.104].forEach((t,j)=>tone(820+j*132,t,.085,660+j*132));break;
- case 5:tone(330+rise*25,0,.21,535+rise*25);break;
- case 6:tone(150,0,.24,295+rise*20,'triangle',.09);break;
- case 7:tone(620,0,.075,830);tone(880,.046,.08);break;
- case 8:tone(275,0,.13,126,'triangle',.1);tone(320,.118,.1,164,'triangle',.1);break;
- case 9:tone(390,0,.27,590+rise*20);break;
- case 10:tone(560,0,.07);tone(step%2?830:710,.068,.12);break;
- case 11:tone(440,0,.18);tone(554,.04,.19);break;
- case 12:tone(620,0,.15,330,'triangle');break;
+ if(kind==='ready'){chime(554);chime(659,.12);return}
+ const rising=[1,1.122,1.26,1.498,1.682,2][Math.min(step,5)];
+ switch(motif){
+ case 'sand':texture('sand',.35,.084);[0,.04,.07,.13].forEach((t,j)=>tone(810-j*90,t,.04,360,'triangle',.031));break;
+ case 'brick':case 'wood':case 'stamp':case 'tile':
+  texture('wood',.145,.14);tone(motif==='brick'?260:390,0,.126,127,'triangle',.07);tone(204,.055,.11,158);break;
+ case 'paper':case 'chalk':case 'leaf':texture(motif==='chalk'?'sand':'paper',.275,.052);tone(324*rising,.05,.11,402*rising,'sine',.035);break;
+ case 'walk':case 'loom':texture('wood',.14,.095);tone(254,0,.1,118,'triangle');tone(316,.113,.09,157,'triangle');break;
+ case 'water':case 'bloom':texture('water',.29,.06);tone(421,0,.126,907);tone(559,.123,.1,1120,'sine',.04);break;
+ case 'drive':case 'launch':case 'air':texture('air',.36,.108);tone(motif==='drive'?129:214,0,.28,340*rising,'triangle',.044);break;
+ case 'gear':case 'bead':case 'key':texture('wood',.08,.09);tone(990,0,.064,536,'triangle');tone(640,.05,.07,412);break;
+ case 'robot':tone(542,0,.08);tone(step%2?838:702,.089,.123);break;
+ case 'bounce':tone(324,0,.08,164,'triangle');tone(510,.124,.084,215,'triangle');break;
+ case 'coin':case 'bell':chime(884);chime(1110,.091);break;
+ case 'light':case 'glass':case 'string':chime(393*rising);tone(588*rising,.07,.17,589*rising,'sine',.032);break;
  }
  }catch{toggleFx(false);const msg=document.querySelector('.arcade:not([hidden]) .story-note');if(msg)msg.textContent='Máy này chưa phát được hiệu ứng. Em vẫn chơi được bằng hình và chữ.'}
+}
+// Animate changed pieces only and leave the mathematical end state in the SVG.
+function renderMove(area,art,show){
+ const old=[...area.children];
+ const marker=area.querySelector('.traveller');
+ const from=marker?.closest('[transform]')?.getAttribute('transform');
+ area.innerHTML=art;
+ if(!show||reduced.matches||!area.animate)return;
+ const piece=area.querySelector('.traveller');
+ const xy=t=>(t||'').match(/-?[0-9.]+/g)?.map(Number);
+ if(piece&&from){
+  const [a,b]=xy(from),[c,d]=xy(piece.closest('[transform]').getAttribute('transform'));
+  piece.animate([{transform:'translate('+(a-c)+'px,'+(b-d)+'px)'},{transform:'translate(0,0)'}],{duration:335,easing:'ease-out'});
+ }
+ const ball=area.querySelector('.rolling');
+ if(ball){
+  const dx=Number(ball.dataset.x),dy=Number(ball.dataset.y);
+  ball.animate([{transform:'translate(0,0)'},{transform:'translate('+dx+'px,'+dy+'px)',offset:.5},{transform:'translate('+(dx*2)+'px,0)'}],{duration:1050,fill:'forwards'});
+ }
+ const nodes=[...area.children],changed=nodes.filter((node,i)=>!old[i]||!node.isEqualNode(old[i]));
+ let count=0;
+ for(const node of changed){
+  if(count>=8||node.classList.contains('rolling')||node.querySelector('.traveller')||node.tagName==='text'||node.tagName==='defs')continue;
+  const prev=old[nodes.indexOf(node)];
+  if(prev?.tagName===node.tagName&&node.tagName==='circle'){
+   const dx=prev.cx.baseVal.value-node.cx.baseVal.value,dy=prev.cy.baseVal.value-node.cy.baseVal.value;
+   if(dx||dy){node.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'translate(0,0)'}],{duration:300,easing:'ease-out'});count++;continue}
+  }
+  const target=node.tagName==='g'?node.firstElementChild:node;
+  if(!target||target.hasAttribute('transform'))continue;
+  target.style.transformBox='fill-box';target.style.transformOrigin='center';
+  target.animate([{transform:'scale(.89)',opacity:.68},{transform:'scale(1.045)',offset:.7},{transform:'scale(1)',opacity:1}],{duration:245,delay:count++*15,easing:'ease-out'});
+ }
+}
+function respond(board,number,kind,step){
+ effect(number,kind,step);
+ if(reduced.matches)return;
+ const plate=board.querySelector('.plate');
+ if(!plate.animate)return;
+ const obj=plate.querySelector('.story-prop');
+ if(obj&&!narrator)obj.animate([{transform:'translateY(0)'},{transform:'translateY(-5px)'},{transform:'translateY(0)'}],{duration:350});
+ if(kind==='won'){
+  const title=board.querySelector('.game-title b');
+  title.animate([{transform:'scale(1)'},{transform:'scale(1.4) rotate(10deg)'},{transform:'scale(1)'}],460);
+  const svg=plate.querySelector('svg');
+  if(svg)for(let j=0;j<10;j++){
+   const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');
+   dot.setAttribute('class','celebration-dot');dot.setAttribute('cx',88);dot.setAttribute('cy',58);dot.setAttribute('fill',[red,paper,sun,plum][j%4]);dot.setAttribute('r',j%2?2:3);
+   svg.append(dot);
+   const dx=(j-4.5)*16;
+   dot.animate([{transform:'translate(0,0)'},{transform:'translate('+dx*.65+'px,'+(-22-6*(j%4))+'px)',offset:.42},{transform:'translate('+dx+'px,50px)',opacity:0}],{duration:610+27*j,easing:'ease-out'}).onfinish=()=>dot.remove();
+  }
+ }
 }
 function storyControls(board,i){
  const wrap=board.querySelector('.story'),speak=wrap.querySelector('.hear'),sound=wrap.querySelector('.fx');
@@ -1045,6 +1256,7 @@ function storyControls(board,i){
   details.setAttribute('aria-expanded',String(open));
   details.querySelector('span').textContent=open?'−':'+';
  }
+ wrap.querySelector('.pace').onclick=()=>setPace(!slower);
  details.onclick=()=>expand(copy.hidden);
  speak.onclick=()=>{expand(true);readStory(current,speak)};
  sound.onclick=()=>{toggleFx(!fxOn);if(fxOn)effect(i,'ready')};
@@ -1053,7 +1265,14 @@ function storyControls(board,i){
   if(no!==current||!steps){
    wrap.querySelector('.story-note').textContent='';
    details.querySelector('strong').textContent=stories[no][0];
-   copy.textContent=stories[no][1];
+   copy.replaceChildren();
+   stories[no][1].split(/(?<=[.!?]) /).forEach((sentence,j)=>{
+    if(j)copy.append(' ');
+    const span=document.createElement('span');span.textContent=sentence;copy.append(span);
+   });
+   wrap.dataset.story=String(no+1);
+   details.querySelector('strong').setAttribute('title','Màn '+(no+1)+' / 68');
+
    expand(true)
   }
   if(no!==current||won!==previousWin)wrap.querySelector('.plate').innerHTML=panorama(i,l,won);
@@ -1071,7 +1290,7 @@ function challenge(panel,i,g){
  board.innerHTML='<div class="game-nav"><a href="#ban-do">← Bản đồ</a><button class="watch">Xem mô phỏng</button></div>'+
  '<div class="game-title">'+emblem(i)+'<h3 tabindex="-1">'+names[i]+'</h3><b></b></div>'+
  '<div class="levels" role="group" aria-label="Chọn màn">'+many(3,l=>'<button>Màn '+(l+1)+'</button>')+'</div>'+
- '<div class="story"><div class="plate"></div><button class="story-toggle" aria-expanded="true"><strong></strong><span aria-hidden="true">−</span></button><p class="story-words"></p><div class="audio-tools"><button class="hear" aria-pressed="false">▷ Nghe kể</button><button class="fx" aria-pressed="false" title="Bật hoặc tắt âm thanh khi chơi">♪ Bật tiếng chơi</button></div><p class="story-note" role="status"></p></div>'+
+ '<div class="story"><div class="plate"></div><button class="story-toggle" aria-expanded="true"><strong></strong><span aria-hidden="true">−</span></button><p class="story-words"></p><div class="audio-tools"><button class="hear" aria-pressed="false">▷ Nghe kể</button><button class="pace" aria-pressed="false" title="Nghe chậm hơn, giữ nguyên cao độ">Chậm lại</button><button class="fx" aria-pressed="false" title="Bật hoặc tắt âm thanh khi chơi">♪ Bật tiếng chơi</button></div><p class="story-note" role="status"></p></div>'+
  '<div class="task"></div><svg class="arena" viewBox="0 0 330 180" role="img"></svg>'+
  '<div class="moves"></div><div class="feedback" role="status"></div>'+
  '<div class="game-tools"><button>Lùi</button><button>Làm lại</button><button aria-expanded="false">Gợi ý</button></div><p class="clue" hidden></p>'+
@@ -1091,7 +1310,7 @@ function challenge(panel,i,g){
  q('.game-title b').textContent=many(3,j=>earned.has(3*i+j)?'★':'☆');
  levels.forEach((btn,k)=>{btn.setAttribute('aria-pressed',String(level===k));btn.textContent='Màn '+(k+1)+(earned.has(3*i+k)?' ★':'')});
  q('.task').textContent=state.task;
- area.innerHTML=state.art;
+ renderMove(area,state.art,history.length>0);
  area.setAttribute('aria-label',state.task+' '+(solved?state.lesson:state.info));
  q('.clue').textContent=state.tip;
  const status=solved?'★ Em đã làm được! '+state.lesson:checked?'Chưa đúng. '+state.info+' '+state.tip:state.info;
@@ -1104,7 +1323,7 @@ function challenge(panel,i,g){
    checked=move==='check';
    if(!checked)history.push(move);
    paint();
-   if(solved)quietStory();effect(i,solved?'won':'move',history.length);
+   if(solved)quietStory();respond(board,i,solved?'won':checked?'retry':'move',history.length);
  };
  });
  undo.disabled=!history.length;hint.disabled=solved;
@@ -1262,7 +1481,7 @@ function openJourney(k){
   bioStory(k,solved,moves.length);
   q('.game-title b').textContent=earned.has(39+k)?'★':'☆';
   q('.task').textContent=state.task;
-  area.innerHTML=state.art;
+  renderMove(area,state.art,moves.length>0);
   area.setAttribute('aria-label',state.task+' '+(solved?state.lesson:state.info));
   q('.clue').textContent=state.tip;
   q('.feedback').textContent=solved?'★ '+state.lesson:checked?'Thử lại nhé. '+state.tip:state.info;
@@ -1270,7 +1489,7 @@ function openJourney(k){
   if(actions.children.length!==state.options.length)actions.innerHTML=many(state.options.length,()=>'<button></button>');
   state.options.forEach(([a,t,d],i)=>{
    const b=actions.children[i];b.textContent=t;b.disabled=solved||!!d;
-   b.onclick=()=>{checked=a==='check';if(!checked)moves.push(a);paint();if(solved)quietStory();effect(p.theme,solved?'won':'move',moves.length)};
+   b.onclick=()=>{checked=a==='check';if(!checked)moves.push(a);paint();if(solved)quietStory();respond(bioBoard,k+13,solved?'won':checked||q('.feedback').textContent.includes('Thử lại')?'retry':'move',moves.length)};
   });
   undo.disabled=!moves.length;hint.disabled=solved;prize.hidden=!solved;
   bioBoard.classList.toggle('complete',solved);
@@ -1319,13 +1538,13 @@ function expedition(k,m){
  }
  case 6:case 27:{
   const robot=k===6,cols=4,at=m.reduce((s,d)=>s+d,8),x=at%cols,y=Math.floor(at/cols),blocked=robot?[5,6]:[];
-  return trial(robot?'Đưa rô bốt từ góc dưới trái đến sao, tránh nước.':'Đi từ (0, 0) tới (3, 2). Số đầu chỉ bước sang phải, số sau chỉ bước lên.',grid(4,3,j=>box(-22,-19,44,38,blocked.includes(j)?sky:leaf,6)+(blocked.includes(j)?txt(0,6,'≈',26):'')+(j===3?star(0,0,17):'')+(at===j?circ(0,0,14,robot?teal:plum)+txt(0,5,robot?'••':'▲',15,paper):''),49,42)+label('Vị trí ('+x+', '+(2-y)+')'),[[1,'Phải →',x===3||blocked.includes(at+1)],[-4,'Lên ↑',y===0||blocked.includes(at-4)],[-1,'Trái ←',!x||blocked.includes(at-1)],[4,'Xuống ↓',y===2||blocked.includes(at+4)]],at===3,'Từ điểm đầu, đi hết hàng dưới rồi đi lên.',robot?'Mỗi lệnh chỉ một việc. Ghép các lệnh đúng thứ tự, máy sẽ tới đích.':'Tọa độ giúp hai người ở hai nơi chỉ đúng cùng một điểm.','Mỗi lần bấm đi đúng một ô.');
+  return trial(robot?'Đưa rô bốt từ góc dưới trái đến sao, tránh nước.':'Đi từ (0, 0) tới (3, 2). Số đầu chỉ bước sang phải, số sau chỉ bước lên.',grid(4,3,j=>box(-22,-19,44,38,blocked.includes(j)?sky:leaf,6)+(blocked.includes(j)?txt(0,6,'≈',26):'')+(j===3?star(0,0,17):'')+(at===j?'<g class="traveller">'+circ(0,0,14,robot?teal:plum)+txt(0,5,robot?'••':'▲',15,paper)+'</g>':''),49,42)+label('Vị trí ('+x+', '+(2-y)+')'),[[1,'Phải →',x===3||blocked.includes(at+1)],[-4,'Lên ↑',y===0||blocked.includes(at-4)],[-1,'Trái ←',!x||blocked.includes(at-1)],[4,'Xuống ↓',y===2||blocked.includes(at+4)]],at===3,'Từ điểm đầu, đi hết hàng dưới rồi đi lên.',robot?'Mỗi lệnh chỉ một việc. Ghép các lệnh đúng thứ tự, máy sẽ tới đích.':'Tọa độ giúp hai người ở hai nơi chỉ đúng cùng một điểm.','Mỗi lần bấm đi đúng một ô.');
  }
  case 7:
   return trial('Quay từng góc vuông đến khi mũi tên trở về hướng ban đầu.',circ(165,76,60,cream,teal,3)+many(4,i=>circ(165+50*Math.sin(i*Math.PI/2),76-50*Math.cos(i*Math.PI/2),6,i===0?red:sun))+arrow(165,76,n*90)+label(n+' lần • '+n*90+'°'),[[1,'Xoay ¼ vòng']],n===4,'Trên, phải, dưới, trái, rồi trở về đâu?','Bốn lần xoay một phần tư vòng cho cùng kết quả như để yên.','Tìm lúc mũi tên chỉ vào chấm đỏ lần nữa.');
  case 8:{
   const steps=[2,...m],pos=steps.at(-1),open=[2,7,8,6,11,13,18];
-  return trial('Dẫn giọt nước xuống đáy. Chỉ đi qua khe trắng, mỗi bước sang bên hoặc xuống.',grid(5,4,j=>box(-17,-15,34,30,open.includes(j)?paper:'#ae704c',6)+(pos===j?circ(0,0,11,'#1c78c2'):steps.includes(j)?circ(0,0,6,sky):''),39,34)+label('Đáy lớp đất'),[-1,1,5].map((a,i)=>[pos+a,['Trái ←','Phải →','Đi xuống'][i],!open.includes(pos+a)||steps.includes(pos+a)]),pos===18,'Đi xuống rồi chọn khe bên phải. Nếu gặp ngõ cụt, bấm Lùi.','Những khe nhỏ nối liền nhau tạo thành đường cho nước đi qua đất.','Ô nâu là đất kín. Ô trắng là khe trong mô hình.');
+  return trial('Dẫn giọt nước xuống đáy. Chỉ đi qua khe trắng, mỗi bước sang bên hoặc xuống.',grid(5,4,j=>box(-17,-15,34,30,open.includes(j)?paper:'#ae704c',6)+(pos===j?'<g class="traveller">'+circ(0,0,11,'#1c78c2')+'</g>':steps.includes(j)?circ(0,0,6,sky):''),39,34)+label('Đáy lớp đất'),[-1,1,5].map((a,i)=>[pos+a,['Trái ←','Phải →','Đi xuống'][i],!open.includes(pos+a)||steps.includes(pos+a)]),pos===18,'Đi xuống rồi chọn khe bên phải. Nếu gặp ngõ cụt, bấm Lùi.','Những khe nhỏ nối liền nhau tạo thành đường cho nước đi qua đất.','Ô nâu là đất kín. Ô trắng là khe trong mô hình.');
  }
  case 9:{
   const pts=[0,1,3,4],pairs=[[0,1],[1,2],[2,3],[0,2],[1,3],[0,3]];
@@ -1398,9 +1617,10 @@ function expedition(k,m){
  }
  case 28:{
   const x=v||105;
+  const ball=(y,dy)=>'<g class="rolling" data-x="'+(x-45)+'" data-y="'+dy+'">'+circ(45,y,9,paper,ink)+circ(42,y-3,3,sky)+'</g>';
   const mirror=box(16,12,298,74,sky)+box(16,86,298,74,leaf)+join(16,86,314,86,ink,4)+join(45,142,135,86,teal,4)+join(135,86,225,142,red,4)+
-   '<g stroke-dasharray="6 5">'+join(135,86,225,30,teal,3)+join(225,30,225,142,plum,2)+'</g>'+circ(45,142,9,paper,ink)+circ(225,142,9,sun,ink)+circ(225,30,9,sun,ink)+txt(26,146,'A')+txt(245,146,'B')+txt(268,35,'Ảnh B',14)+txt(68,34,'Bàn lật',15);
-  return pick('Chọn điểm chạm cạnh trên để bi từ A bật tới B. Hai góc ở chỗ bật phải bằng nhau.',x===135?mirror:box(16,39,298,107,leaf)+join(16,39,314,39,ink,6)+join(45,121,x,39,teal,4)+join(x,39,2*x-45,121,red,4)+many(3,i=>txt(105+i*30,27,i+1))+circ(45,121,10,paper,ink)+circ(225,121,12,sun,ink)+txt(45,105,'A')+txt(225,105,'B')+label('A và B cách cạnh trên bằng nhau'),[105,135,165],135,'Chọn điểm nằm chính giữa theo chiều ngang từ A tới B.','Lật B qua cạnh bàn. Đường gấp khúc tới B trở thành đường thẳng tới ảnh của B. Đây là một cách đổi góc nhìn.','Theo dõi đoạn đỏ sau khi bi bật.',x=>'Điểm '+((x-75)/30));
+   '<g stroke-dasharray="6 5">'+join(135,86,225,30,teal,3)+join(225,30,225,142,plum,2)+'</g>'+circ(45,142,9,paper,ink)+circ(225,142,9,sun,ink)+circ(225,30,9,sun,ink)+txt(26,146,'A')+txt(245,146,'B')+txt(268,35,'Ảnh B',14)+txt(68,34,'Bàn lật',15)+ball(142,-56);
+  return pick('Chọn điểm chạm cạnh trên để bi từ A bật tới B. Hai góc ở chỗ bật phải bằng nhau.',x===135?mirror:box(16,39,298,107,leaf)+join(16,39,314,39,ink,6)+join(45,121,x,39,teal,4)+join(x,39,2*x-45,121,red,4)+many(3,i=>txt(105+i*30,27,i+1))+circ(45,121,10,paper,ink)+circ(225,121,12,sun,ink)+txt(45,105,'A')+txt(225,105,'B')+label('A và B cách cạnh trên bằng nhau')+ball(121,-82),[105,135,165],135,'Chọn điểm nằm chính giữa theo chiều ngang từ A tới B.','Lật B qua cạnh bàn. Đường gấp khúc tới B trở thành đường thẳng tới ảnh của B. Đây là một cách đổi góc nhìn.','Theo dõi đoạn đỏ sau khi bi bật.',x=>'Điểm '+((x-75)/30));
  }
  }
 }
