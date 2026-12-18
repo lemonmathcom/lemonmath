@@ -1,0 +1,26 @@
+name: Check lookup page source
+on:
+  push:
+    branches: [codex/check-lookup-titles-1812]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check routing of the four grade review pages
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          TOKEN=$(printf %s "$TOKEN" | tr -d '[:space:]"')
+          ACCOUNT=$(printf %s "$ACCOUNT" | tr -d '[:space:]"')
+          cf() { curl --fail --silent --show-error "https://api.cloudflare.com/client/v4$1" -H "Authorization: Bearer $TOKEN"; }
+          zone=$(cf '/zones?name=lemonmath.com' | jq -er '.result[0].id')
+          routes=$(cf "/zones/$zone/workers/routes" | jq -c '[.result[] | select(.pattern | test("lemonmath[.]com/d(/|[*])")) | {pattern,script}]')
+          echo "$routes"
+          worker=$(echo "$routes" | jq -er 'map(select(.pattern|endswith("/d/*")))[0].script')
+          [[ "$worker" =~ ^[a-zA-Z0-9_-]+$ ]]
+          cf "/accounts/$ACCOUNT/workers/scripts/$worker/settings" | jq -c '[.result.bindings[]? | {type, bucket_name}]'
