@@ -4384,8 +4384,8 @@
         "en": "Check your syllabus code and exam year before planning your revision."
       },
       "summary": {
-        "vi": "Ba ví dụ tự đánh giá về Toán thuần túy, Thống kê và Cơ học cùng kế hoạch học sáu tuần.",
-        "en": "Three diagnostic examples in Pure Mathematics, Statistics and Mechanics, with a six-week study plan."
+        "vi": "Tự đánh giá, rồi ôn theo chuyên đề: hàm bậc hai và hàm số, phân bố nhị thức và chuẩn, chuyển động và định luật Newton.",
+        "en": "A self-check, then topic lessons: quadratics and functions, binomial and normal distributions, motion and Newton's laws."
       },
       "chapters": [
         {
@@ -4403,6 +4403,60 @@
               "vi": "A-level Mathematics: Hướng dẫn tự học",
               "en": "A-level Mathematics: A self-study guide",
               "minutes": 20
+            }
+          ]
+        },
+        {
+          "id": "alevel-pure",
+          "icon": "function",
+          "vi": "Pure Mathematics",
+          "en": "Pure Mathematics",
+          "summary": {
+            "vi": "Đại số, hàm số và các kĩ thuật làm nền cho cả chương trình.",
+            "en": "Algebra, functions and the techniques that support the whole course."
+          },
+          "lessons": [
+            {
+              "id": "alevel-pure-quadratics-functions",
+              "vi": "Toán thuần túy: hàm bậc hai và hàm số",
+              "en": "Pure Mathematics: quadratics and functions",
+              "minutes": 45
+            }
+          ]
+        },
+        {
+          "id": "alevel-stats",
+          "icon": "chart",
+          "vi": "Statistics",
+          "en": "Statistics",
+          "summary": {
+            "vi": "Xác suất và các phân bố dùng để mô hình hoá dữ liệu.",
+            "en": "Probability and the distributions used to model data."
+          },
+          "lessons": [
+            {
+              "id": "alevel-stats-binomial-normal",
+              "vi": "Thống kê: phân bố nhị thức và phân bố chuẩn",
+              "en": "Statistics: binomial and normal distributions",
+              "minutes": 45
+            }
+          ]
+        },
+        {
+          "id": "alevel-mech",
+          "icon": "ruler",
+          "vi": "Mechanics",
+          "en": "Mechanics",
+          "summary": {
+            "vi": "Chuyển động, lực và các định luật Newton.",
+            "en": "Motion, forces and Newton's laws."
+          },
+          "lessons": [
+            {
+              "id": "alevel-mech-kinematics-forces",
+              "vi": "Cơ học: chuyển động có gia tốc không đổi và các định luật Newton",
+              "en": "Mechanics: constant acceleration and Newton's laws",
+              "minutes": 50
             }
           ]
         }

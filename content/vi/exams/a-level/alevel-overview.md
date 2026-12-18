@@ -146,6 +146,8 @@ Mục tiêu là hiểu toán đủ sâu để vẫn giải được bài khi d�
 
 ## Học tiếp trên Lemonmath
 
+Bắt đầu với các chuyên đề của khoá này: [hàm bậc hai và hàm số](lesson:alevel-pure-quadratics-functions) trong Pure Mathematics, [phân bố nhị thức và phân bố chuẩn](lesson:alevel-stats-binomial-normal) trong Statistics, và [chuyển động có gia tốc không đổi và các định luật Newton](lesson:alevel-mech-kinematics-forces) trong Mechanics.
+
 Ôn [tính đơn điệu và cực trị](lesson:monotonicity-extrema) hoặc [ứng dụng đạo hàm trong thực tế](lesson:derivative-real-problems).
 
 Nếu bạn thi Cambridge 9709 năm 2026 hoặc 2027, hãy xem [các tổ hợp bài thi ở trang 12 của chương trình chính thức](https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf#page=12).
