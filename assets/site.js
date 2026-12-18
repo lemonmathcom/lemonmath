@@ -591,22 +591,48 @@
     var fold = function (s) {
       return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
     };
+    function searchTerms(q) {
+      var grade = q.match(isVi ? /\blop\s*(\d{1,2})\b/ : /\bgrade\s*(\d{1,2})\b/);
+      var topic = grade ? q.replace(grade[0], ' ').replace(isVi ? /^\s*toan\b/ : /\bmaths?\b/, '') : q;
+      return { topic: topic.trim().replace(/\s+/g, ' '), dir: grade && (isVi ? 'lop-' : 'grade-') + grade[1] };
+    }
+    function titleHits(rows, terms) {
+      var topic = terms.topic, dir = terms.dir;
+      var words = topic ? topic.split(' ') : [];
+      var matches = [];
+      rows.forEach(function (r) {
+        if (dir && r.u.split('/')[0] !== dir) return;
+        if (!words.every(function (w) { return r.k.indexOf(w) !== -1; })) return;
+        var t = r.titleKey;
+        var score = !topic ? Number(r.u === dir) : t === topic ? 5 : t.indexOf(topic) === 0 ? 4 :
+          t.indexOf(topic) !== -1 ? 3 : words.every(function (w) { return t.indexOf(w) !== -1; }) ? 2 : 1;
+        matches.push({ row: r, score: score });
+      });
+      var seen = new Set();
+      return matches.sort(function (a, b) { return b.score - a.score; }).filter(function (m) {
+        if (seen.has(m.row.u)) return false;
+        seen.add(m.row.u); return true;
+      }).slice(0, 6).map(function (m) { return m.row; });
+    }
     var load = function (cb) {
       if (index) return cb();
       if (loading) return;
       loading = true;
       fetch(prefix + 'search-index.json').then(function (r) { return r.json(); }).then(function (j) {
-        index = j.map(function (r) { r.k = fold(r.t + ' ' + r.s); return r; });
+        index = j.map(function (r) { r.titleKey = fold(r.t); r.k = r.titleKey + ' ' + fold(r.s); return r; });
         loading = false; cb();
       }).catch(function () { loading = false; });
     };
     var show = function () {
       var q = fold(input.value.trim());
+      clearTimeout(textT);
+      textSeq++;
+      list.scrollTop = 0;
       list.innerHTML = '';
       active = -1;
       if (!q || !index) { list.hidden = true; return; }
-      var words = q.split(/\s+/);
-      var hits = index.filter(function (r) { return words.every(function (w) { return r.k.indexOf(w) !== -1; }); }).slice(0, 6);
+      var terms = searchTerms(q);
+      var hits = titleHits(index, terms);
       if (!hits.length) {
         var none = d.createElement('li'); none.className = 'none';
         none.textContent = isVi ? 'Không tìm thấy kết quả' : 'Nothing found';
@@ -617,8 +643,8 @@
         a.href = prefix + r.u + '/'; a.textContent = r.t; s.textContent = r.s; a.appendChild(s); li.appendChild(a); list.appendChild(li);
       });
       list.hidden = false;
-      clearTimeout(textT);
-      if (q.length >= 3) textT = setTimeout(function () { inText(input.value.trim()); }, 250);
+      var raw = terms.dir ? terms.topic : input.value.trim();
+      if (raw.length >= 3) textT = setTimeout(function () { inText(raw, terms.dir); }, 250);
     };
     /* Full-text search (Pagefind, dist/pagefind/, 26/11/2026): "in lesson text" results under the title matches,
        only while online; offline the title search above still works. Pagefind ignores accents but not đ, so for
@@ -642,7 +668,7 @@
       });
       return out.slice(0, 8);
     };
-    var inText = function (raw) {
+    var inText = function (raw, dir) {
       var seq = ++textSeq;
       if (!raw || navigator.onLine === false) return;
       pagefind().then(function (m) {
@@ -659,6 +685,7 @@
         $$('a', list).forEach(function (a) { shown[a.pathname.replace(/\/?$/, '/')] = 1; });
         pages = pages.filter(function (p) {
           var u = new URL(p.url, location.href).pathname.replace(/\/?$/, '/');
+          if (dir && u.indexOf((isVi ? '/vi/' : '/') + dir + '/') !== 0) return false;
           if (shown[u]) return false;
           // the "đ" variants and the accent folding cast a wide net: keep a page only if every word typed is really there
           var k = fold((p.meta && p.meta.title || '') + ' ' + plain(p.excerpt));
@@ -691,8 +718,10 @@
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
         e.preventDefault();
         if (!items.length) return;
-        active = (active + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
+        active = active < 0 ? (e.key === 'ArrowDown' ? 0 : items.length - 1) :
+          (active + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
         items.forEach(function (a, i) { a.classList.toggle('active', i === active); });
+        items[active].scrollIntoView({ block: 'nearest' });
       } else if (e.key === 'Enter' && items.length) {
         e.preventDefault();
         location.href = items[active < 0 ? 0 : active].href;

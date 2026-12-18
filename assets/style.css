@@ -187,6 +187,13 @@ a.card:hover { transform: translateY(-3px); }
 .gradehead { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px; margin: 10px 0 14px; border: 1px solid var(--line); border-radius: 24px; background: var(--lvl-soft); box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 6px 18px rgba(0, 0, 0, .05); }
 .gradehead h1 { margin: 0; color: var(--lvl-ink); }
 .gradehead .lead { margin: .2em 0 0; color: var(--lvl-ink); }
+.chapter-jump { margin: 12px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.chapter-jump summary { cursor: pointer; padding: 12px 16px; font-weight: 700; }
+.chapter-jump ol { margin: 0; padding: 0 12px; list-style: none; }
+.chapter-jump li { display: flex; align-items: center; justify-content: space-between; gap: 8px; border-top: 1px solid var(--line); }
+.chapter-jump a { display: flex; align-items: center; min-height: 44px; padding: 8px 4px; overflow-wrap: anywhere; }
+.chapter-jump a + a { flex-shrink: 0; font-weight: 700; }
+@media print { .chapter-jump { display: none; } }
 .grade-mascot { width: 110px; height: 110px; flex: none; }
 .soon-note { padding: 12px 16px; border: 2px dashed var(--lvl); border-radius: 14px; background: var(--surface); font-weight: 700; }
 .chaphead { display: flex; gap: 18px; align-items: center; margin: 8px 0 18px; }

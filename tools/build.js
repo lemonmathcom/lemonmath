@@ -1173,12 +1173,21 @@ function gradePage(lang, g) {
   const ix = examTracks.indexOf(g);
   const prev = g.exam ? examTracks[ix - 1] : grades.find((x) => x.n === g.n - 1), next = g.exam ? examTracks[ix + 1] : grades.find((x) => x.n === g.n + 1);
   const total = [].concat(...g.chapters.map((c) => c.lessons)).length;
+  const heading = g.exam ? gName(lang, g) : lang === 'vi' ? 'Toán lớp ' + g.n : 'Grade ' + g.n + ' Maths';
+  const jump = full && !g.exam ? '<details class="chapter-jump"><summary>' +
+    (lang === 'vi' ? 'Chọn nhanh chương và bài ôn tập' : 'Jump to a chapter or review') + '</summary><ol>' +
+    g.chapters.filter(ch => ch.lessons.length).map(ch => {
+      const review = lang === 'vi' ? 'Ôn tập' : 'Review';
+      return '<li><a href="' + relDir(d, chapterDir(lang, ch)) + '">' + esc(ch.number + '. ' + ch[lang]) + '</a>' +
+        (hasReview(ch) ? '<a href="' + relDir(d, reviewDir(lang, ch)) + '">' + review +
+          '<span class="sr"> ' + esc(ch[lang]) + '</span></a>' : '') + '</li>';
+    }).join('') + '</ol></details>\n' : '';
   const upCrumb = g.exam ? '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a>' : '';
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + upCrumb + '</nav>\n' +
-    '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(gName(lang, g)) + '</h1>' +
+    '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(heading) + '</h1>' +
     '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + '<img class="grade-mascot" src="' + relDir(d, 'assets') + 'lemonmath-mark.svg" alt="" aria-hidden="true">' + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
-    (starter ? starter.html : '') + todayBox(lang, d, g, full) +
+    jump + (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
     // Gọn nút (18/12/2026): no print-and-share row here any more; the footer's print button and the closing share block do it,
     // and "Tìm bước sai" is in the row of buttons at the top (only shown here when that row is missing)
@@ -2380,6 +2389,7 @@ function searchIndex(lang) {
       const base = LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0;
       rows.push({ t: ch[lang], s: gName(lang, g) + ' · ' + T.chapterN(ch.number), u: (full && ch.lessons.length ? chapterDir(lang, ch) : gradeDir(lang, g)).slice(base) });
       ch.lessons.forEach((ls) => rows.push({ t: ls.content[lang].meta.title, s: gName(lang, g) + ' · ' + ch[lang], u: lessonDir(lang, ls).slice(base) }));
+      if (full && hasReview(ch)) rows.push({ t: (lang === 'vi' ? 'Ôn tập ' : 'Review · ') + ch[lang], s: gName(lang, g) + ' · ' + T.chapterN(ch.number), u: reviewDir(lang, ch).slice(base) });
     });
   });
   fs.mkdirSync(path.join(OUT, LANG[lang].prefix), { recursive: true });
