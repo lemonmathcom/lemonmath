@@ -5543,6 +5543,83 @@
       "status": "full"
     },
     {
+      "id": "olympiad",
+      "group": "intl",
+      "icon": "sigma",
+      "vi": "Luyện thi Olympic Toán (UKMT, AMC)",
+      "en": "Maths Olympiad prep (UKMT, AMC)",
+      "facts": {
+        "vi": "Kiểu UKMT IMC và AMC 10: 25 câu trắc nghiệm, không máy tính, câu khó dần; đề và bài do Lemonmath soạn.",
+        "en": "In the style of the UKMT IMC and AMC 10: 25 multiple-choice questions, no calculator, getting harder; all problems written by Lemonmath."
+      },
+      "summary": {
+        "vi": "Hướng dẫn tự học, chuyên đề Số học, Đếm và xác suất, và một đề luyện 25 câu.",
+        "en": "A self-study guide, topic lessons on number theory and on counting and probability, and a 25-question practice paper."
+      },
+      "chapters": [
+        {
+          "id": "oly-start",
+          "icon": "star",
+          "vi": "Bắt đầu luyện thi Olympic",
+          "en": "Getting started with maths competitions",
+          "summary": {
+            "vi": "Cấu trúc UKMT và AMC, năm mảng kiến thức, thói quen giải toán, lộ trình sáu tuần.",
+            "en": "The UKMT and AMC formats, the five topic areas, problem-solving habits and a six-week plan."
+          },
+          "lessons": [
+            {
+              "id": "olympiad-overview",
+              "vi": "Luyện thi Olympic Toán: hướng dẫn tự học",
+              "en": "Maths Olympiad prep: a self-study guide",
+              "minutes": 25
+            }
+          ]
+        },
+        {
+          "id": "oly-topics",
+          "icon": "number",
+          "vi": "Ôn theo chuyên đề",
+          "en": "Topic lessons",
+          "summary": {
+            "vi": "Các mảng hay gặp nhất trong đề thi Olympic.",
+            "en": "The areas that come up most often in competition papers."
+          },
+          "lessons": [
+            {
+              "id": "oly-number-theory",
+              "vi": "Số học: chia hết, số dư và chữ số tận cùng",
+              "en": "Number theory: divisibility, remainders and last digits",
+              "minutes": 45
+            },
+            {
+              "id": "oly-counting",
+              "vi": "Đếm và xác suất",
+              "en": "Counting and probability",
+              "minutes": 45
+            }
+          ]
+        },
+        {
+          "id": "oly-practice",
+          "icon": "clock",
+          "vi": "Đề luyện",
+          "en": "Practice papers",
+          "summary": {
+            "vi": "Làm đề bấm giờ, chấm ngay, có lời giải từng câu.",
+            "en": "Timed papers, marked instantly, with a solution to every question."
+          },
+          "lessons": [
+            {
+              "id": "oly-practice-test-1",
+              "vi": "Đề luyện Olympic số 1",
+              "en": "Olympiad practice test 1",
+              "minutes": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "study-skills",
       "group": "skills",
       "icon": "star",
