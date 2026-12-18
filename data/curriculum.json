@@ -5658,6 +5658,36 @@
               "minutes": 60
             }
           ]
+        },
+        {
+          "id": "oly-advanced",
+          "icon": "star",
+          "vi": "Olympic nâng cao",
+          "en": "Advanced olympiad",
+          "summary": {
+            "vi": "Bước tiếp theo sau các chuyên đề cơ bản: bất đẳng thức, đồng dư và một đề luyện ở mức UKMT Senior, AMC 12.",
+            "en": "The next step after the core topics: inequalities, congruences and a practice paper at UKMT Senior and AMC 12 level."
+          },
+          "lessons": [
+            {
+              "id": "oly-inequalities",
+              "vi": "Bất đẳng thức: bình phương, Cô-si và Bunhiacốpxki",
+              "en": "Inequalities: squares, AM-GM and Cauchy-Schwarz",
+              "minutes": 50
+            },
+            {
+              "id": "oly-congruences",
+              "vi": "Đồng dư: số dư, định lí Fermat nhỏ và phương trình nghiệm nguyên",
+              "en": "Congruences: remainders, Fermat's little theorem and integer equations",
+              "minutes": 50
+            },
+            {
+              "id": "oly-advanced-test-1",
+              "vi": "Đề luyện Olympic nâng cao số 1",
+              "en": "Advanced olympiad practice test 1",
+              "minutes": 75
+            }
+          ]
         }
       ]
     },

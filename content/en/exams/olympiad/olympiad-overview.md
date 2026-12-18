@@ -78,6 +78,8 @@ When you check your work, ask three questions about each mistake: did I misread,
 
 Lemonmath has five practice papers: [1](lesson:oly-practice-test-1), [2](lesson:oly-practice-test-2), [3](lesson:oly-practice-test-3), [4](lesson:oly-practice-test-4) and [5](lesson:oly-practice-test-5). They are written in the style of these competitions, but their questions are new and written by Lemonmath; they are not real UKMT or AMC questions. To fit the site, each question has **4 options** instead of 5, and the site gives one mark per correct answer. Use them to practise the rhythm of a real paper: quick and careful at the start, patient at the end. One paper a week, with time to study your mistakes in between, works better than several in one day.
 
+When you score well on these, move on to the advanced section: two lessons, [inequalities](lesson:oly-inequalities) and [congruences](lesson:oly-congruences), and an [advanced paper](lesson:oly-advanced-test-1) in the style of the UKMT Senior Challenge and the AMC 12.
+
 Most of all, enjoy the struggle. A problem you fight with for twenty minutes and then solve teaches you more than ten problems you solve at once. If a problem beats you today, put it aside and come back tomorrow: very often the idea arrives on the second try.
 
 :::terms
