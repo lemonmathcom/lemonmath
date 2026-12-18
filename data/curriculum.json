@@ -5596,6 +5596,18 @@
               "vi": "Đếm và xác suất",
               "en": "Counting and probability",
               "minutes": 45
+            },
+            {
+              "id": "oly-geometry",
+              "vi": "Hình học: góc, diện tích và tam giác vuông",
+              "en": "Geometry: angles, areas and right triangles",
+              "minutes": 45
+            },
+            {
+              "id": "oly-algebra",
+              "vi": "Đại số: hằng đẳng thức, phương trình và dãy số",
+              "en": "Algebra: identities, equations and sequences",
+              "minutes": 45
             }
           ]
         },
@@ -5613,6 +5625,12 @@
               "id": "oly-practice-test-1",
               "vi": "Đề luyện Olympic số 1",
               "en": "Olympiad practice test 1",
+              "minutes": 60
+            },
+            {
+              "id": "oly-practice-test-2",
+              "vi": "Đề luyện Olympic số 2",
+              "en": "Olympiad practice test 2",
               "minutes": 60
             }
           ]

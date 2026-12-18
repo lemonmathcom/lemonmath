@@ -249,30 +249,30 @@ Use this table to see which lesson to review for each question you missed.
 
 | Question | Review |
 |---|---|
-| 1 | Algebra (see the habits in [the self-study guide](lesson:olympiad-overview)) |
-| 2 | Algebra (see the habits in [the self-study guide](lesson:olympiad-overview)) |
-| 3 | Geometry (see the habits in [the self-study guide](lesson:olympiad-overview)) |
+| 1 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
+| 2 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
+| 3 | [Geometry: angles, areas and right triangles](lesson:oly-geometry) |
 | 4 | [Number theory: divisibility, remainders and last digits](lesson:oly-number-theory) |
 | 5 | Logic and reasoning (see [the self-study guide](lesson:olympiad-overview)) |
-| 6 | Algebra (see the habits in [the self-study guide](lesson:olympiad-overview)) |
+| 6 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
 | 7 | [Number theory: divisibility, remainders and last digits](lesson:oly-number-theory) |
-| 8 | Geometry (see the habits in [the self-study guide](lesson:olympiad-overview)) |
-| 9 | Algebra (see the habits in [the self-study guide](lesson:olympiad-overview)) |
+| 8 | [Geometry: angles, areas and right triangles](lesson:oly-geometry) |
+| 9 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
 | 10 | [Number theory: divisibility, remainders and last digits](lesson:oly-number-theory) |
 | 11 | [Counting and probability](lesson:oly-counting) |
 | 12 | [Number theory: divisibility, remainders and last digits](lesson:oly-number-theory) |
-| 13 | Algebra (see the habits in [the self-study guide](lesson:olympiad-overview)) |
+| 13 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
 | 14 | [Counting and probability](lesson:oly-counting) |
 | 15 | Logic and reasoning (see [the self-study guide](lesson:olympiad-overview)) |
-| 16 | Geometry (see the habits in [the self-study guide](lesson:olympiad-overview)) |
+| 16 | [Geometry: angles, areas and right triangles](lesson:oly-geometry) |
 | 17 | [Number theory: divisibility, remainders and last digits](lesson:oly-number-theory) |
 | 18 | [Counting and probability](lesson:oly-counting) |
-| 19 | Geometry (see the habits in [the self-study guide](lesson:olympiad-overview)) |
-| 20 | Algebra (see the habits in [the self-study guide](lesson:olympiad-overview)) |
+| 19 | [Geometry: angles, areas and right triangles](lesson:oly-geometry) |
+| 20 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
 | 21 | [Number theory: divisibility, remainders and last digits](lesson:oly-number-theory) |
-| 22 | Geometry (see the habits in [the self-study guide](lesson:olympiad-overview)) |
+| 22 | [Geometry: angles, areas and right triangles](lesson:oly-geometry) |
 | 23 | [Number theory: divisibility, remainders and last digits](lesson:oly-number-theory) |
 | 24 | [Counting and probability](lesson:oly-counting) |
-| 25 | Algebra (see the habits in [the self-study guide](lesson:olympiad-overview)) |
+| 25 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
 
 Then try the paper again in a week without looking at the solutions. If your score goes up, the ideas are sticking. Keep a notebook of every new trick: by the time you sit a real competition, it will be full of ideas you can use.

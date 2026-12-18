@@ -39,8 +39,8 @@ Gần như mọi bài toán thi đấu đều thuộc một trong các mảng sa
 
 1. **Số học:** chia hết, số nguyên tố, số dư, chữ số tận cùng, ước chung lớn nhất và bội chung nhỏ nhất. Bắt đầu với bài [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory).
 2. **Đếm và xác suất:** sắp xếp, chọn nhóm, đếm phần bù, xác suất bằng "số trường hợp thuận lợi chia cho tổng số trường hợp". Bắt đầu với bài [Đếm và xác suất](lesson:oly-counting).
-3. **Hình học:** tính góc, diện tích, định lí Pythagore, tam giác đồng dạng, đường tròn. Nhiều khi bước then chốt chỉ là kẻ thêm một đường.
-4. **Đại số:** phương trình, các hằng đẳng thức khéo như $\left(x+\dfrac1x\right)^2=x^2+2+\dfrac1{x^2}$, dãy số và tổng.
+3. **Hình học:** tính góc, diện tích, định lí Pythagore, tam giác đồng dạng, đường tròn. Nhiều khi bước then chốt chỉ là kẻ thêm một đường. Xem bài [Hình học](lesson:oly-geometry).
+4. **Đại số:** phương trình, các hằng đẳng thức khéo như $\left(x+\dfrac1x\right)^2=x^2+2+\dfrac1{x^2}$, dãy số và tổng. Xem bài [Đại số](lesson:oly-algebra).
 5. **Logic và lập luận:** câu đố có manh mối, đại lượng bất biến, "ai nói thật", suy ngược.
 
 Phần lớn các ý này em đã học ở trường. Khác biệt là một bài có thể cần hai mảng cùng lúc: đếm kết hợp số dư, hay đại số nằm trong một hình vẽ.

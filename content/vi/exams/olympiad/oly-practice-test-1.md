@@ -249,30 +249,30 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 
 | Câu | Nên ôn |
 |---|---|
-| 1 | Đại số (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
-| 2 | Đại số (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
-| 3 | Hình học (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 1 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
+| 2 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
+| 3 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
 | 4 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 | 5 | Logic và lập luận (xem [bài hướng dẫn tự học](lesson:olympiad-overview)) |
-| 6 | Đại số (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 6 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 7 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
-| 8 | Hình học (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
-| 9 | Đại số (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 8 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
+| 9 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 10 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 | 11 | [Đếm và xác suất](lesson:oly-counting) |
 | 12 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
-| 13 | Đại số (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 13 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 14 | [Đếm và xác suất](lesson:oly-counting) |
 | 15 | Logic và lập luận (xem [bài hướng dẫn tự học](lesson:olympiad-overview)) |
-| 16 | Hình học (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 16 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
 | 17 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 | 18 | [Đếm và xác suất](lesson:oly-counting) |
-| 19 | Hình học (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
-| 20 | Đại số (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 19 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
+| 20 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 21 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
-| 22 | Hình học (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 22 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
 | 23 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 | 24 | [Đếm và xác suất](lesson:oly-counting) |
-| 25 | Đại số (xem các thói quen trong [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 25 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 
 Sau đó, một tuần sau hãy làm lại đề mà không xem lời giải. Nếu điểm tăng, các ý tưởng đang "ngấm" dần. Hãy ghi mọi mẹo mới vào một cuốn sổ: đến khi đi thi thật, cuốn sổ ấy sẽ đầy những ý tưởng em dùng được.
