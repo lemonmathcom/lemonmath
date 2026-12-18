@@ -628,7 +628,7 @@ function shell(o) {
   const practiceItems = [item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
     item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), item(arenaDir(lang), T.arNav, D.arena), API_URL ? item(groupsDir(lang), T.grNav, D.groups) : ''].filter(Boolean);
   const examBank = pastPaperTrack ? examTarget(lang, pastPaperTrack) : null;
-  const resourceItems = [item(handbooksDir(lang), HB_TEXT[lang].nav, HB_TEXT[lang].navDesc), item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
+  const resourceItems = [item(pressDir(lang), 'News', lang === 'vi' ? 'Phân tích đề và tư vấn ôn tập' : 'Exam reviews and study advice'), item(handbooksDir(lang), HB_TEXT[lang].nav, HB_TEXT[lang].navDesc), item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
     item(questionBankDir(lang), questionBankText[lang].title, D.bank), item(formulasDir(lang), T.fcTitle, D.formulas),
     worksheetTool ? item(toolDir(lang, worksheetTool), worksheetTool.name[lang], D.worksheet) : '', item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)].filter(Boolean);
   const group = (key, label, items, right) => '<details class="nav-more' + (here === key ? ' here' : '') + '"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
@@ -643,14 +643,14 @@ function shell(o) {
   const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
     sideHead(T.navPractice) + NL(insightDir(lang), INSIGHT[lang].name) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
     NL(journeyDir(lang), T.jrNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) + NL(studentResultsDir(lang), T.studentResults) : '') +
-    sideHead(T.navResources) + NL(handbooksDir(lang), HB_TEXT[lang].nav) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
+    sideHead(T.navResources) + NL(pressDir(lang), 'News') + NL(handbooksDir(lang), HB_TEXT[lang].nav) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
     NL(formulasDir(lang), T.fcTitle) + (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
     sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teachItems.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
   // Footer in four labelled columns (14/12/2026, grouped links read faster than one long row); the report link and print button stay.
   const fcol = (title, links) => '<div class="foot-col"><p class="foot-h">' + esc(title) + '</p>' + links.filter(Boolean).join('') + '</div>';
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
-    fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
+    fcol(T.footCols[0], [FL(pressDir(lang), 'News'), FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
     fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
@@ -1046,6 +1046,7 @@ function homePage(lang) {
     '<script>' + HOME_ME_JS + '</script>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
     (lang === 'vi' && require('./hn18/render').available ? '<p style="max-width:60rem;margin:1rem auto;text-align:center;padding:0 1rem;font-weight:600">' + require('./hn18/render').link + '</p>' : '') +
+    '<p class="lead fc-home"><a href="' + relDir(d, pressDir(lang)) + '">News · ' + (lang === 'vi' ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December · 20 articles') + ' →</a></p>' +
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
@@ -1505,6 +1506,8 @@ function signupBox(lang, d, own) {
     '<button type="submit" class="btn sg-btn">' + esc(S.button) + '</button><p class="sg-msg" role="status" aria-live="polite"></p></form>' +
     (own ? '' : '<p class="sg-more"><a href="' + relDir(d, newsDir(lang)) + '">' + esc(S.more) + '</a></p>') + '</section>\n';
 }
+function pressDir(lang) { return lang === 'vi' ? 'vi/news' : 'news'; }
+
 function newsPage(lang) {
   const T = UI[lang], S = T.sub, d = newsDir(lang), alt = newsDir(other(lang));
   const list = (h, xs) => '<h2>' + esc(h) + '</h2><ul>' + xs.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>';
@@ -2833,6 +2836,7 @@ async function main() {
     formulasPage(lang);
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
+    require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });
     homePage(lang);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
