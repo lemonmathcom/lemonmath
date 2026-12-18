@@ -34,9 +34,13 @@ module.exports=function(p,out,dir,rich,esc){
   for(const suffix of ['.pdf','-va-loi-giai.pdf']){
     fs.copyFileSync(path.join(__dirname,'papers',base+suffix),path.join(dest,base+suffix));
     const name=base+suffix, solved=suffix!=='.pdf';
+    const qr=name.replace('.pdf','.png');
+    fs.copyFileSync(path.join(__dirname,'papers',qr),path.join(dest,qr));
     const size=Math.round(fs.statSync(path.join(dest,name)).size/1024);
     const label=solved?'Đề và lời giải chi tiết':'Đề kiểm tra';
-    downloads.push(`<li><div><b>${label} môn Toán lớp 5</b><br><small>PDF · ${solved?6:4} trang A4 · ${size} KB</small></div><div><a href="${name}" target="_blank" rel="noopener" aria-label="Xem ${label.toLowerCase()}">Xem PDF</a><a class="save" href="${name}" download aria-label="Tải ${label.toLowerCase()} môn Toán lớp 5">↓ Tải về</a></div></li>`);
+    downloads.push(`<li><div><b>${label} môn Toán lớp 5</b><br><small>PDF · ${solved?6:4} trang A4 · ${size} KB</small></div><div><a href="${name}" target="_blank" rel="noopener" aria-label="Xem ${label.toLowerCase()}">Xem PDF</a><a class="save" href="${name}" download aria-label="Tải ${label.toLowerCase()} môn Toán lớp 5">↓ Tải về</a></div>
+    <div class="pdf-qr"><img width="128" height="128" loading="lazy" src="${name.replace('.pdf','.png')}" alt="Mã QR tải ${label}">
+    <div><b>Quét mã QR hoặc tải trực tiếp</b><br><a href="${name}">https://lemonmath.com/vi/on-hk1/ha-noi-2026/${dir}${name}</a></div></div></li>`);
   }
   const q=p.questions;
   if(p.grade!==5 || q.length!==12)throw Error('Thiếu câu ở đề lớp 5');
@@ -57,6 +61,7 @@ module.exports=function(p,out,dir,rich,esc){
   .paper footer .save{background:#086353;color:white;text-decoration:none;border-radius:.5rem}
   @media print{.paper footer{display:none}}
   @media print{.paper details>*{display:block}.paper summary,.dl{display:none!important}}
+  footer .pdf-qr{width:100%;display:flex;gap:.6rem;align-items:center;font-size:.94rem}footer .pdf-qr div{min-width:0;overflow-wrap:anywhere}footer .pdf-qr img{width:clamp(100px,27vw,128px);height:auto}body footer li .pdf-qr a{padding:.3em 0;font-weight:400;overflow-wrap:anywhere}.reason{white-space:pre-line}
   </style><div class="paper">
   <p>Sở GDĐT Hà Nội · Năm học 2026–2027 · 40 phút</p>
   <nav class="dl"><a href="${base}.pdf" download>Tải đề 4 trang (PDF)</a><a href="${base}-va-loi-giai.pdf" download>Tải đề và lời giải (PDF)</a></nav>
@@ -66,7 +71,7 @@ module.exports=function(p,out,dir,rich,esc){
   ${q.map((r,i)=>`${i===0?'<h2>I. Trắc nghiệm (4,0 điểm)</h2><p>Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu.</p>':i===8?'<h2>II. Tự luận (6,0 điểm)</h2>':''}
   <section id="c${i}"><h3>${r.label}</h3><p>${rich(r.question)}</p>${figure(i)}${r.after?'<p>'+esc(r.after)+'</p>':''}
   ${r.options?'<div class="options">'+r.options.map((v,k)=>'<span>'+('ABCD'[k])+'. '+esc(v)+'</span>').join('')+'</div>':''}
-  <details><summary>Xem đáp án và lời giải</summary><strong>${esc(r.answer)}</strong>${i===8?columns:''}<p>${rich(r.solution)}</p></details></section>`).join('')}
+  <details><summary>Xem đáp án và hướng dẫn giải</summary><strong>${esc(r.answer)}</strong>${i===8?columns:''}<p>${rich(r.solution)}</p></details></section>`).join('')}
   <footer id="tai-tai-lieu"><h2>Tải tài liệu</h2>
   <ul>${downloads.join('')}</ul>
   <p>Cập nhật ${new Date(p.updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})} · <a href="/vi/lien-he/">Báo lỗi theo số câu</a></p></footer></div>`;

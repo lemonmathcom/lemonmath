@@ -10,9 +10,13 @@ module.exports=function(p,out,dir,rich,esc){
   const downloads=['.pdf','-va-loi-giai.pdf'].map((suffix,i)=>{
     const name=stem+suffix,src=path.join(__dirname,'papers',name);
     fs.copyFileSync(src,path.join(dest,name));
+    const qr=name.replace('.pdf','.png');
+    fs.copyFileSync(path.join(__dirname,'papers',qr),path.join(dest,qr));
     const size=Math.round(fs.statSync(src).size/1024);
     const label=(i?'Đề và lời giải chi tiết':'Đề kiểm tra')+' môn Toán lớp '+g+(is9?'':' · Mã 1216');
-    return `<li><div><b>${label}</b><br><small>PDF · ${(is9?[2,4]:[4,7])[i]} trang A4 · ${size} KB</small></div><div><a href="${name}" target="_blank" rel="noopener" aria-label="Xem ${label}">Xem PDF</a><a class="save" href="${name}" download aria-label="Tải ${label}">↓ Tải về</a></div></li>`;
+    return `<li><div><b>${label}</b><br><small>PDF · ${(is9?[2,4]:[4,7])[i]} trang A4 · ${size} KB</small></div><div><a href="${name}" target="_blank" rel="noopener" aria-label="Xem ${label}">Xem PDF</a><a class="save" href="${name}" download aria-label="Tải ${label}">↓ Tải về</a></div>
+    <div class="pdf-qr"><img width="128" height="128" loading="lazy" src="${name.replace('.pdf','.png')}" alt="Mã QR tải ${label}">
+    <div><b>Quét mã QR hoặc tải trực tiếp</b><br><a href="${name}">https://lemonmath.com/vi/on-hk1/ha-noi-2026/${dir}${name}</a></div></div></li>`;
   });
   const q=p.questions;
   return `<style>${common}
@@ -26,13 +30,14 @@ module.exports=function(p,out,dir,rich,esc){
   .exam12 footer li a{display:inline-block;padding:.65rem .8rem}.exam12 .save{background:#086353;color:white;text-decoration:none;border-radius:.5rem}
   @media(max-width:580px){.exam12 .opt{grid-template-columns:1fr 1fr}.exam12 .reason{font-size:1rem}}
   @media print{.exam12 footer,.exam12 nav{display:none}}
+  footer .pdf-qr{width:100%;display:flex;gap:.6rem;align-items:center;font-size:.94rem}footer .pdf-qr div{min-width:0;overflow-wrap:anywhere}footer .pdf-qr img{width:clamp(100px,27vw,128px);height:auto}body footer li .pdf-qr a{padding:.3em 0;font-weight:400;overflow-wrap:anywhere}.reason{white-space:pre-line}
   </style><div class="exam12">
   <p>Thời gian làm bài 90 phút · ${is9?'5 bài tự luận':'22 câu · Mã đề 1216'}</p>
   <nav><a class="save" href="${stem}.pdf" download>Tải đề PDF</a><a href="${stem}-va-loi-giai.pdf" download>Tải đề và lời giải</a></nav>
   <p>Đề được dàn lại từ bản chụp. Lời giải tham khảo của Lemonmath có sử dụng AI. Đây chưa phải đáp án chính thức của Sở.</p>
   <details><summary>Tra nhanh đáp án</summary><nav>${q.map((r,i)=>`<a href="#c${i+1}">${r.label} · ${esc(r.answer)}</a>`).join('')}</nav></details>
   ${q.map((r,i)=>(is9?nine(r,rich).replace('<article>',`<article id="c${i+1}">`):item(r,i+1,rich))+
-    `<details><summary>Xem đáp án và lời giải</summary><strong>${esc(r.answer)}</strong>${is9&&i===3?proof:''}<div class="reason">${rich(r.solution)}</div></details></article>`).join('')}
+    `<details><summary>Xem đáp án và hướng dẫn giải</summary><strong>${esc(r.answer)}</strong>${is9&&i===3?proof:''}<div class="reason">${rich(r.solution)}</div></details></article>`).join('')}
   <footer id="tai-tai-lieu"><h2>Tải tài liệu</h2><ul>${downloads.join('')}</ul>
   <p>Cập nhật ${new Date(p.updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})} · <a href="/vi/lien-he/">Báo lỗi theo số câu</a></p></footer></div>`;
 };
