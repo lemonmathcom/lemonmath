@@ -1658,6 +1658,8 @@ function historyPage(lang, page, practice = false) {
     const pdf = 'toan-hoc-qua-cac-thoi-ky.pdf';
     put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8'), '2026-12-18');
     fs.copyFileSync(path.join(source, pdf), path.join(OUT, meaningDir(), pdf));
+    const stories = 'chanh-ke-chuyen-v1';
+    fs.cpSync(path.join(source, stories), path.join(OUT, meaningDir(), stories), { recursive: true });
   }
   const dir = practice ? historyTasksDir : historyDir;
   const file = practice ? 'history-challenges.md' : 'history-of-maths.md';
@@ -1672,7 +1674,7 @@ function historyPage(lang, page, practice = false) {
     (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
   const intro = practice ? '' : '<nav class="ht-menu">' +
-    (showMeaning ? '<a href="' + relDir(d,meaningDir()) + '">Toán học thay đổi cách ta suy nghĩ thế nào? · 13 mô phỏng và 13 trò chơi →</a>' : '') +
+    (showMeaning ? '<a href="' + relDir(d,meaningDir()) + '">Toán học thay đổi cách ta suy nghĩ thế nào? · 13 mô phỏng, 13 trò chơi và 39 chuyện kể →</a>' : '') +
     '<a href="' + relDir(d,worldDir(lang)) + '">' +
     worldPeople.length + (lang === 'vi' ? ' chuyện nhà toán học thế giới' : ' world maths stories') +
     ' →</a><a href="#vn-tour">' +
