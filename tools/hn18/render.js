@@ -25,7 +25,7 @@ module.exports = function publish(out,analytics='',papers=files.map(f=>JSON.pars
     check(Number.isInteger(p.count) && p.count>0 && q.length===p.count && new Set(q.map(r=>r.label)).size===p.count,'Thiếu hoặc trùng câu');
     for (const r of q) check([r.label,r.question,r.answer,r.solution].every(valid) && r.checked===true && r.answer.trim()===r.recheck.trim(),'Cần đối chiếu '+r.label);
     const title='Đề và đáp án Toán '+g+' học kì I Hà Nội 18/12/2026'+(code?' · Mã '+code:'');
-    const body='<p>Sở GD&amp;ĐT Hà Nội · '+(g===5?40:90)+' phút</p><p>Lời giải tham khảo do AI soạn và kiểm tra, có thể còn sai sót. Đây không phải đáp án chính thức của Sở. · Cập nhật '+new Date(updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})+'</p>'+
+    const body=p.edition==='hn5-print' ? require('./grade5')(p,out,dir,rich,esc) : '<p>Sở GD&amp;ĐT Hà Nội · '+(g===5?40:90)+' phút</p><p>Lời giải tham khảo do AI soạn và kiểm tra, có thể còn sai sót. Đây không phải đáp án chính thức của Sở. · Cập nhật '+new Date(updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})+'</p>'+
       links.map((l,i)=>'<a href="'+esc(l)+'">Xem đề gốc tại nguồn '+(i+1)+'</a>').join(' · ')+
       '<h2>Tra nhanh đáp án</h2><nav>'+q.map((r,i)=>'<a href="#c'+i+'">'+esc(r.label)+' · '+rich(r.answer)+'</a>').join('')+'</nav>'+
       '<h2>Tóm tắt đề và lời giải</h2>'+q.map((r,i)=>'<section id="c'+i+'"><h3>'+esc(r.label)+'</h3><p>'+rich(r.question)+'</p><strong>'+rich(r.answer)+'</strong><p>'+rich(r.solution)+'</p></section>').join('')+
