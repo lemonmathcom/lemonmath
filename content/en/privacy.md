@@ -3,7 +3,7 @@ title: Privacy policy
 description: What data Lemonmath keeps, why, for how long, who else can reach it, and how you can see, correct or delete your own. Written plainly for students, parents and teachers.
 ---
 
-*Updated on 13 December 2026.* (The previous version took effect on 9 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
+*Updated on 19 December 2026.* (The previous version took effect on 13 December 2026.) Teachers using My classes should also read the [Terms for teachers](../teacher-terms/).
 
 When you only read lessons, take the tests and tick lessons as complete, everything stays on your own device and Lemonmath never receives it. Lemonmath keeps a little data only when you use a learning code, a study group, an arena room, a teacher account or a class, or sign up for new-materials emails, and only what that feature needs. It deletes it once it is no longer needed.
 
@@ -42,6 +42,9 @@ Lemonmath (lemonmath.com) is set up and run by **Nguyen Van Chanh**, a private i
 - **Study groups:** the group name, and for each member a nickname and a picture (one of 16 ready-made ones), practice sessions this week and last week, days practised this week, streak, today's challenge score, the cheers and nudges members send each other, and when the consent box was ticked. **No** full names, emails, phone numbers or messages (groups have no chat). Used so the group can follow its shared goal and cheer each other on; only members of the same group see it.
 - **Teacher accounts:** email, display name, school (if given), when you agreed and to which version of the terms, and when you last used the account (so that abandoned accounts can be deleted). For password accounts, the password and recovery code are kept only in one-way encrypted form. If you sign up with Google, Lemonmath asks Google only for your verified email address and account identifier (the openid and email scopes); it does not take your photo, contacts or any other Google data, and you type your display name yourself. Lemonmath uses that identifier to recognise your account the next time you sign in.
 - **Work a teacher sets for a class:** Lemonmath keeps students' full names (typed by the teacher or by the student), 4-digit personal codes, answers, scores and hand-in times to mark the work and report to the teacher. It also records how many times the student leaves the page during a test or when the teacher enables this option for homework. Anyone with the assignment code or link sees only numbers and short names in the name picker, such as “12. N. V. An”; full names are seen only by the class teacher. Names may not include phone numbers, dates of birth or email addresses: the server refuses them.
+- **Handing in photos of written work:** when an assignment has written questions, students work on paper and send photos. Lemonmath keeps the photos, with the teacher's pen marks, points and comment, so the teacher can mark them and the student can look back. The photos are kept in a private store with no public address: only the student (with their assignment code, on the device that sent them) and the class teacher can see them. Photos are made smaller on the device before they are sent. Students should photograph only their work, not their face, documents or other personal details.
+- **A teacher's own papers:** the title and the content the teacher pastes or types (questions, answers, explanations, marking guides). Only the teacher sees them; when a paper is set for a class, it is copied into the assignment like any other.
+- **Follow-up for each student:** a set of questions for each student, chosen from the ones they got wrong in the previous assignment. The sets are kept with the assignment, and each student sees only their own.
 - **Emails about new materials:** your email, the grade you chose (if any), the page language, when you agreed and when you confirmed. Lemonmath uses this address only to send new materials (chapter reviews, printable packs, tests, articles for parents): no advertising, never shared. The address is used only after you open the confirmation link in the mail Lemonmath sends, and every mail has a link to stop. The sign-up box is for parents and teachers.
 
 ### With our service providers
@@ -72,6 +75,8 @@ Parents who want to see or delete their child's data can follow "See, correct or
 | Data | Kept for |
 |---|---|
 | Assignment questions, student work and detailed answers | Deleted automatically **30 days** after the assignment closes |
+| Photos of written work, pen marks, points and the teacher's comments | Deleted with the work: **30 days** after the assignment closes, or sooner when the teacher resets the student's work or deletes the assignment, the class or the account. As a safety net, the photo store also deletes every photo after **100 days** |
+| A teacher's own papers | Until the teacher deletes the paper or the account |
 | Class report data, including assignment titles, deadlines, scores and submission status | Available to the class teacher through the end of the **next calendar year** after the due date, or until the class or teacher's account is deleted |
 | Classes and class lists | Until the teacher deletes the class or the account |
 | Teacher account, including the Google account identifier where applicable | Until the teacher deletes it (this deletes every class and assignment too). An account **not used for 2 years** is deleted with all its classes and work; Lemonmath emails the teacher 30 days before, and signing in once keeps it |
@@ -89,7 +94,7 @@ Parents who want to see or delete their child's data can follow "See, correct or
 
 Lemonmath does not share your data with anyone for their own use. To run the site we rely on a few service providers, who handle data only for the job they do for us:
 
-- **Cloudflare**: servers, the database for classes, learning codes, study groups and the new-materials email list, visitor statistics.
+- **Cloudflare**: servers, the database for classes, learning codes, study groups and the new-materials email list, the private store for photos of written work (Cloudflare R2), visitor statistics.
 - **Google Firebase**: live class tests and arena rooms (servers in Singapore).
 - **Sign in with Google**: authenticates teachers who choose to use Google.
 - **Resend**: sending teachers their recovery code and password reset codes, and sending subscribers the confirmation mail and new-materials emails.

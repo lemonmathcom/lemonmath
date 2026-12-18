@@ -3,7 +3,7 @@ title: Điều khoản dành cho thầy cô
 description: Những điều thầy cô đồng ý khi tạo tài khoản giáo viên và đưa danh sách học sinh lên Lớp học của tôi trên Lemonmath, và những điều Lemonmath cam kết với thầy cô, học sinh và phụ huynh.
 ---
 
-*Bản ngày 09/12/2026.* Điều khoản này đi cùng [Chính sách bảo mật](../bao-mat/) và viết theo Luật Bảo vệ dữ liệu cá nhân năm 2025, Nghị định 356/2025/NĐ-CP.
+*Bản ngày 19/12/2026.* (Bản trước ngày 09/12/2026; bản này thêm phần ảnh bài tự luận và đề riêng.) Điều khoản này đi cùng [Chính sách bảo mật](../bao-mat/) và viết theo Luật Bảo vệ dữ liệu cá nhân năm 2025, Nghị định 356/2025/NĐ-CP.
 
 Lớp học của tôi giúp thầy cô giao bài, chấm bài và theo dõi lớp mình dạy. Để làm được việc đó, thầy cô đưa lên Lemonmath họ tên của học sinh, phần lớn là các em chưa đủ 18 tuổi. Vì vậy, khi tạo tài khoản, thầy cô đồng ý với các điều dưới đây.
 
@@ -22,12 +22,15 @@ Lớp học của tôi giúp thầy cô giao bài, chấm bài và theo dõi l�
 6. **Xoá học sinh, xoá lớp khi không còn cần**, ví dụ khi hết năm học hoặc khi em chuyển lớp.
 7. **Chuyển cho Lemonmath** (support@lemonmath.com) yêu cầu của học sinh hay phụ huynh về dữ liệu mà thầy cô không tự xử lý được trong trang Lớp học.
 8. **Không dùng Lớp học** để thu thập dữ liệu ngoài việc dạy học, để quảng cáo, hay để làm điều trái pháp luật.
+9. **Với ảnh bài tự luận:** nhắc học sinh chỉ chụp phần bài làm; chỉ dùng ảnh để chấm và nhận xét; không tải ảnh về để đăng lên mạng hay gửi cho người ngoài lớp.
+10. **Với đề riêng:** chỉ dán đề thầy cô có quyền dùng (đề tự soạn, đề của trường hoặc tài liệu được phép sử dụng) và không ghi thông tin cá nhân của học sinh vào đề.
 
 ## 3. Lemonmath cam kết
 
 - Chỉ dùng dữ liệu lớp học để chấm bài và báo kết quả cho thầy cô (và cho học sinh, phụ huynh trong phạm vi thầy cô và các em cho phép). **Không bán**, không chạy quảng cáo, không gửi email quảng cáo.
 - Người có mã hoặc đường dẫn bài giao chỉ thấy số thứ tự và tên viết tắt của học sinh (ví dụ “12. N. V. An”); họ tên đầy đủ chỉ thầy cô của lớp thấy.
 - Tự xoá dữ liệu theo đúng thời hạn trong Chính sách bảo mật: bài làm và câu trả lời chi tiết sau 30 ngày kể từ khi bài đóng; điểm dùng cho báo cáo đến hết năm dương lịch kế tiếp.
+- Lưu ảnh bài tự luận trong kho riêng tư không có địa chỉ công khai, chỉ thầy cô của lớp và em đã nộp xem được, và xoá ảnh cùng bài làm.
 - Mã hoá kết nối, mã hoá một chiều mật khẩu và các mã bí mật, giới hạn số lần thử sai.
 - Cho thầy cô **tải về toàn bộ dữ liệu** của tài khoản (mục Tài khoản → Tải dữ liệu của tôi) và **xoá** từng bài, từng lớp hay cả tài khoản bất cứ lúc nào.
 - Trả lời yêu cầu về dữ liệu trong 7 ngày làm việc, và báo cho người bị ảnh hưởng, cơ quan có thẩm quyền khi có sự cố lộ dữ liệu theo quy định của pháp luật.

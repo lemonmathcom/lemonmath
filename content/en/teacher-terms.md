@@ -3,7 +3,7 @@ title: Terms for teachers
 description: What teachers agree to when they create a teacher account and put a class list on Lemonmath's My classes, and what Lemonmath promises teachers, students and parents.
 ---
 
-*Version of 9 December 2026.* These terms go with the [Privacy policy](../privacy/) and follow Vietnam's Personal Data Protection Law of 2025 and Decree 356/2025/ND-CP.
+*Version of 19 December 2026.* (Previous version 9 December 2026; this one adds photos of written work and your own papers.) These terms go with the [Privacy policy](../privacy/) and follow Vietnam's Personal Data Protection Law of 2025 and Decree 356/2025/ND-CP.
 
 My classes helps you set work, mark it and follow the classes you teach. To do that, you put your students' names on Lemonmath, and most of them are under 18. So when you create an account, you agree to what follows.
 
@@ -22,12 +22,15 @@ My classes helps you set work, mark it and follow the classes you teach. To do t
 6. **Remove students and delete classes once you no longer need them**, for example at the end of the school year or when a student moves class.
 7. **Pass on to Lemonmath** (support@lemonmath.com) any request from a student or parent about their data that you cannot handle yourself in My classes.
 8. **Not use My classes** to collect data for anything other than teaching, for advertising, or for anything unlawful.
+9. **For photos of written work:** remind students to photograph only their work; use the photos only to mark and comment; do not download them to post online or send to anyone outside the class.
+10. **For your own papers:** paste only papers you have the right to use (your own, your school's, or material you are allowed to use), and do not put students' personal details in them.
 
 ## 3. Lemonmath promises to
 
 - Use class data only to mark work and report to you (and to students and parents as far as you and they allow). **No selling**, no advertising, no marketing emails.
 - Show anyone with an assignment code or link only students' numbers and short names (such as “12. N. V. An”); full names are seen only by the class teacher.
 - Delete data on the schedule in the Privacy policy: work and detailed answers 30 days after the assignment closes; report scores through the end of the next calendar year.
+- Keep photos of written work in a private store with no public address, visible only to the class teacher and the student who sent them, and delete them with the work.
 - Encrypt connections, store passwords and secret codes only in one-way encrypted form, and limit wrong guesses.
 - Let you **download everything in your account** (Account → Download my data) and **delete** single assignments, classes or the whole account at any time.
 - Answer requests about data within 7 working days, and tell those affected and the authorities about a data breach as the law requires.

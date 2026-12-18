@@ -55,7 +55,7 @@
     },
     email: 'Email', pw: 'Mật khẩu', pw2: 'Nhập lại mật khẩu', pwNew: 'Mật khẩu mới', name: 'Họ tên hiển thị', nameHint: 'Học sinh và phụ huynh sẽ thấy tên này. Ví dụ: Cô Nguyễn Thị Lan', pwHint: 'Ít nhất 8 kí tự', newAcc: 'Tạo tài khoản', forgotQ: 'Quên mật khẩu?', backLogin: '← Quay lại đăng nhập', resetH: 'Đặt lại mật khẩu', school: 'Trường (không bắt buộc)', rc: 'Mã khôi phục (12 kí tự)',
     agree: 'Tôi là giáo viên. Tôi đồng ý để Lemonmath lưu danh sách học sinh, mã cá nhân và bài làm của lớp tôi để chấm bài và báo kết quả cho tôi. Bài làm tự xóa 30 ngày sau khi bài đóng. Điểm và trạng thái nộp dùng cho báo cáo được lưu đến hết năm dương lịch kế tiếp tính theo hạn nộp. Tôi có thể xóa lớp hoặc tài khoản bất cứ lúc nào và sẽ báo cho học sinh, phụ huynh biết. Tôi đã đọc và đồng ý với <a href="/vi/dieu-khoan-giao-vien/" target="_blank" rel="noopener">Điều khoản dành cho thầy cô</a> và <a href="/vi/bao-mat/" target="_blank" rel="noopener">Chính sách bảo mật</a>.',
-    consentH: 'Điều khoản đã được cập nhật', consentLead: 'Lemonmath vừa cập nhật Điều khoản dành cho thầy cô và Chính sách bảo mật (bản ngày 09/12/2026) theo Luật Bảo vệ dữ liệu cá nhân 2025. Thầy cô đọc và đánh dấu đồng ý để tiếp tục dùng Lớp học. Nếu không đồng ý, thầy cô có thể tải dữ liệu về rồi xóa tài khoản ở mục Tài khoản.', consentGo: 'Đồng ý và tiếp tục',
+    consentH: 'Điều khoản đã được cập nhật', consentLead: 'Lemonmath vừa cập nhật Điều khoản dành cho thầy cô và Chính sách bảo mật (bản ngày 19/12/2026): thêm phần ảnh bài tự luận học sinh nộp và đề riêng của thầy cô. Thầy cô đọc và đánh dấu đồng ý để tiếp tục dùng Lớp học. Nếu không đồng ý, thầy cô có thể tải dữ liệu về rồi xóa tài khoản ở mục Tài khoản.', consentGo: 'Đồng ý và tiếp tục',
     namesHint: 'Chỉ nhập họ tên (hoặc tên thường gọi). Không nhập ngày sinh, số điện thoại, email hay địa chỉ. Ở trang làm bài, người có mã bài chỉ thấy tên viết tắt, ví dụ “12. N. V. An”; họ tên đầy đủ chỉ thầy cô thấy.',
     privName: function (n) { return 'Dòng “' + n + '” có số điện thoại, ngày sinh, email hoặc địa chỉ web. Thầy cô chỉ để lại họ tên rồi bấm lại nhé.'; },
     exportH: 'Tải dữ liệu của tôi', exportLead: 'Một tệp JSON gồm thông tin tài khoản, các lớp, danh sách học sinh, bài đã giao, bài làm và điểm còn lưu. Thầy cô cất ở chỗ an toàn vì tệp có họ tên học sinh.', exportGo: 'Tải dữ liệu (JSON)',
@@ -148,7 +148,7 @@
     },
     email: 'Email', pw: 'Password', pw2: 'Password again', pwNew: 'New password', name: 'Display name', nameHint: 'Students and parents will see it. For example: Ms Lan Nguyen', pwHint: 'At least 8 characters', newAcc: 'Create an account', forgotQ: 'Forgot your password?', backLogin: '← Back to log in', resetH: 'Reset your password', school: 'School (optional)', rc: 'Recovery code (12 characters)',
     agree: 'I am a teacher. I agree that Lemonmath keeps my class list, the personal codes and my students’ answers to mark the work and report to me. Answers are deleted 30 days after an assignment closes. Report scores and submission statuses are kept through the next calendar year after the due date. I can delete a class or the account at any time and will let my students and their parents know. I have read and agree to the <a href="/teacher-terms/" target="_blank" rel="noopener">Terms for teachers</a> and the <a href="/privacy/" target="_blank" rel="noopener">Privacy policy</a>.',
-    consentH: 'Our terms have been updated', consentLead: 'Lemonmath has updated its Terms for teachers and Privacy policy (version of 9 December 2026) under Vietnam’s 2025 Personal Data Protection Law. Please read them and tick the box to keep using My classes. If you do not agree, you can download your data and then delete the account under Account.', consentGo: 'Agree and continue',
+    consentH: 'Our terms have been updated', consentLead: 'Lemonmath has updated its Terms for teachers and Privacy policy (version of 19 December 2026) to cover photos of written work that students hand in and teachers’ own papers. Please read them and tick the box to keep using My classes. If you do not agree, you can download your data and then delete the account under Account.', consentGo: 'Agree and continue',
     namesHint: 'Names only (or the name they go by). No dates of birth, phone numbers, emails or addresses. On the homework page, people with the code see only short names such as “12. N. V. An”; full names are for you alone.',
     privName: function (n) { return 'The line “' + n + '” contains a phone number, date of birth, email or web address. Please leave just the name and try again.'; },
     exportH: 'Download my data', exportLead: 'A JSON file with your account details, classes, class lists, assignments, students’ work and the scores still kept. Store it safely: it contains students’ names.', exportGo: 'Download data (JSON)',
@@ -305,13 +305,23 @@
     if (h[0] === 'ket-qua') { studentReportView(h[1], h[2]); window.scrollTo(0, 0); return; }
     if (!me || !me.token) { if (h[0] === 'khoi-phuc' || h[0] === 'recover') authView('forgot'); else authView(h[0] === 'dang-ki' || h[0] === 'signup' ? 'signup' : 'login'); return; }
     if (me.teacher && me.teacher.consent_ok === false && h[0] !== 'tai-khoan') { consentView(); window.scrollTo(0, 0); return; }
-    if (h[0] === 'lop' && h[1] && h[2] === 'giao') newHwView(h[1]);
+    var o = ownKit();
+    if (o && o.route(h)) { window.scrollTo(0, 0); return; }
+    if (h[0] === 'lop' && h[1] && h[2] === 'giao') newHwView(h[1], h[3] === 'de' ? h[4] : '');
     else if (h[0] === 'lop' && h[1]) classView(h[1], h[2] === 'bao-cao' ? 'report' : h[2] === 'hoc-sinh' ? 'stu' : 'hw', Number(h[3]));
     else if (h[0] === 'bai' && h[1] && h[2] === 'sua') editView(h[1]);
     else if (h[0] === 'bai' && h[1]) hwView(h[1], h[2] === 'bao-cao' && /^\d{13}$/.test(h[3]) ? h[3] : '');
     else if (h[0] === 'tai-khoan') accountView();
     else homeView();
     window.scrollTo(0, 0);
+  }
+  /* the teacher's own papers, marking written answers and follow-up sets live in assets/classroom-own.js */
+  var own = null;
+  function ownKit() {
+    if (own || !window.lmOwn) return own;
+    own = window.lmOwn({ vi: vi, $: $, $$: $$, esc: esc, el: el, api: api, app: app, top: top, T: T, safe: safe, drawMath: drawMath, fmt: fmt, fmtDT: fmtDT, at: at, msgBox: msgBox, busy: busy, errText: errText, go: go,
+      shuffle: shuffle, BANK: BANK, API: API, token: function () { return me && me.token; }, pts: pts, has: has, MAXP: MAXP, lvOf: lvOf });
+    return own;
   }
   function top(extra) {
     return '<div class="cr-top"><span class="cr-me">' + T.hello + ', <b>' + esc(me.teacher.name) + '</b></span><span class="cr-links">' + (extra || '') + '<a href="#/tai-khoan">' + T.account + '</a></span></div>';
@@ -500,7 +510,8 @@
     return '<select id="' + id + '">' + o + '</select>';
   }
   function homeView() {
-    app.innerHTML = top() + '<h2>' + T.classes + '</h2><div id="cr-list" class="cr-cards"><p>' + T.loading + '</p></div>' +
+    var o = ownKit();
+    app.innerHTML = top(o ? '<a href="#/de-cua-toi">' + o.O.papersLink + '</a> · ' : '') + '<h2>' + T.classes + '</h2><div id="cr-list" class="cr-cards"><p>' + T.loading + '</p></div>' +
       '<section class="tool"><h3>' + T.newClass + '</h3><div class="tool-row"><label class="grow">' + T.className + ' <input type="text" id="cr-cn" maxlength="60"></label><label>' + T.grade + ' ' + gradeSelect('cr-cg', 10) + '</label></div>' +
       '<p class="cr-sub">' + T.rosterH + '</p><div class="cr-kinds">' + ['list', 'self'].map(function (w, i) {
         return '<label class="cr-kind"><input type="radio" name="cr-way" value="' + w + '"' + (i === 0 ? ' checked' : '') + '><span><b>' + T.ways2[w][0] + '</b><small>' + T.ways2[w][1] + '</small></span></label>';
@@ -1029,7 +1040,7 @@
     if (it.y === 'tf') { var v = Array.isArray(it.v) ? it.v : []; return v.length ? v.reduce(function (s, x) { return s + (TF_MIN[x] || 0.75); }, 0) : 3; }
     return LV_MIN[it.v] || 2;
   }
-  function newHwView(classId) {
+  function newHwView(classId, paperId) {
     app.innerHTML = top('<a href="#/lop/' + esc(classId) + '">' + T.backClass + '</a> · ') + '<p>' + T.loading + '</p>';
     Promise.all([api('GET', '/v1/classes/' + classId), fetch(BANK + 'index.json').then(function (r) { return r.json(); })]).then(function (res) {
       var c = res[0].class, nStu = res[0].students.length, banks = res[1], g = parseInt(c.grade, 10) || 0, primary = g >= 1 && g <= 5;
@@ -1037,15 +1048,16 @@
       var kinds = primary ? ['free'] : ['home', 'test'];
       var step = function (i, inner, id, hidden) { return '<fieldset class="tool-set cr-step"' + (id ? ' id="' + id + '"' : '') + (hidden ? ' hidden' : '') + '><legend><span class="cr-sn">' + (i + 1) + '</span> ' + T.steps[i] + '</legend>' + inner + '</fieldset>'; };
       var chip = function (cls, data, label) { return '<button type="button" class="cr-chip ' + cls + '" ' + data + '>' + label + '</button>'; };
+      var o = ownKit(), src = o ? o.source(paperId || '') : null;
       app.innerHTML = top('<a href="#/lop/' + esc(classId) + '">' + T.backClass + '</a> · ') + '<section class="tool cr-new"><h2>' + T.hwTitle + ' · ' + esc(c.name) + '</h2>' +
         step(0, '<div class="cr-kinds">' + kinds.map(function (m, i) {
           return '<label class="cr-kind"><input type="radio" name="nw-mode" value="' + m + '"' + (i === 0 ? ' checked' : '') + (kinds.length === 1 ? ' hidden' : '') + '><span><b>' + T.modes[m] + '</b><small>' + T.kindShort[m] + '</small></span></label>';
         }).join('') + '</div>' + (primary ? '<p class="tool-mini">' + T.freeNote + '</p>' : '')) +
-        step(1, '<label class="cr-field">' + T.hwName + '<input type="text" id="nw-title" maxlength="120" value="' + esc(T.hwNameV(today)) + '"></label>' +
-          '<label class="cr-field">' + T.bank + '<select id="nw-bank"><option value="">' + T.pickBank + '</option>' +
+        step(1, '<label class="cr-field">' + T.hwName + '<input type="text" id="nw-title" maxlength="120" value="' + esc(T.hwNameV(today)) + '"></label>' + (src ? src.html : '') +
+          '<div id="nw-bankbox"><label class="cr-field">' + T.bank + '<select id="nw-bank"><option value="">' + T.pickBank + '</option>' +
           banks.map(function (b) { return '<option value="' + esc(b.id) + '"' + (b.id === 'g' + g ? ' selected' : '') + '>' + esc(b.name) + ' (' + b.n + ')</option>'; }).join('') + '</select></label>' +
           '<div id="nw-ls" hidden><p class="cr-sub">' + T.lessons + ' <span class="tool-mini"><button type="button" class="tool-link" id="nw-all">' + T.all + '</button> · <button type="button" class="tool-link" id="nw-none">' + T.none + '</button></span></p><div id="nw-tree" class="cr-tree"></div></div>' +
-          '<p class="cr-sub">' + T.count + '</p><div class="cr-counts">' + ['mc', 'tf', 'sa'].map(function (k, i) { return '<label>' + T[k] + '<input type="number" id="nw-' + k + '" min="0" max="40" value="' + [10, 0, 0][i] + '" inputmode="numeric"><small id="nw-h-' + k + '"></small></label>'; }).join('') + '</div>' +
+          '<p class="cr-sub">' + T.count + '</p><div class="cr-counts">' + ['mc', 'tf', 'sa'].map(function (k, i) { return '<label>' + T[k] + '<input type="number" id="nw-' + k + '" min="0" max="40" value="' + [10, 0, 0][i] + '" inputmode="numeric"><small id="nw-h-' + k + '"></small></label>'; }).join('') + '</div></div>' +
           '<p class="cr-est" id="nw-est"></p>') +
         step(2, '<div class="cr-chips">' + T.presets.map(function (p, i) { return chip('cr-pre', 'data-p="' + i + '"', p); }).join('') + '</div>' +
           '<div class="cr-two"><label class="cr-field">' + T.from + '<input type="datetime-local" id="nw-open"></label><label class="cr-field">' + T.to + '<input type="datetime-local" id="nw-close"></label></div>' +
@@ -1114,6 +1126,7 @@
         var mode = kind(), times = mode === 'test' ? testWin() : { open: fromInput($('#nw-open').value), close: fromInput($('#nw-close').value) };
         var schedule = times.close > times.open ? fmtDT(times.open, true) + ' → ' + fmtDT(times.close, true) : T.errs.bad_time;
         $('#nw-summary').textContent = c.name + ' · ' + T.modes[mode] + ' · ' + schedule;
+        if (src && src.mine()) { var pm = src.minutes(minutesOf); box.textContent = pm ? T.est(pm) : ''; return; }
         if (!bank) { box.textContent = ''; return; }
         var ids = chosen(), mins = 0;
         ['mc', 'tf', 'sa'].forEach(function (k) {
@@ -1151,6 +1164,11 @@
         fetch(BANK + id + '.json').then(function (r) { return r.json(); }).then(function (b) { cache[id] = b; if ($('#nw-bank').value === id) { bank = b; drawTree(); } }).catch(function () { $('#nw-msg').textContent = T.loadErr; });
       };
       $('#nw-bank').addEventListener('change', loadBank); loadBank();
+      if (src) src.bind(function () {
+        var ti = $('#nw-title'), t = src.mine() && src.title();
+        if (t && (ti.value === T.hwNameV(today) || ti.value === T.testNameV(today) || ti.getAttribute('data-auto') === ti.value)) { ti.value = t; ti.setAttribute('data-auto', t); }
+        est();
+      });
       function lessonTitle(i) { var t = ''; bank.chapters.forEach(function (ch) { ch.lessons.forEach(function (l) { if (l.i === i) t = l.t; }); }); return t; }
       /* n questions of one kind, spread evenly over the chosen lessons */
       function take(kind, n, ids) {
@@ -1191,23 +1209,29 @@
       });
       $('#nw-go').addEventListener('click', function () {
         clearProblem();
-        var btn = this, msg = $('#nw-msg'), ids = chosen(), list = [];
-        if (!bank) return problem($('#nw-bank'), msg.textContent === T.loadErr ? T.loadErr : T.needLesson);
+        var btn = this, msg = $('#nw-msg'), ids = chosen(), list = [], paper = src && src.mine();
+        if (paper) {
+          if (!src.paper()) return problem(src.select(), o.O.needPaper);
+          list = src.paper().items;
+        }
+        else if (!bank) return problem($('#nw-bank'), msg.textContent === T.loadErr ? T.loadErr : T.needLesson);
         msg.textContent = '';
-        if (!ids.length) return problem($('input[data-ch]', tree) || $('#nw-bank'), T.needLesson);
-        ['mc', 'tf', 'sa'].forEach(function (k) { var n = Math.max(0, Math.min(40, parseInt($('#nw-' + k).value, 10) || 0)); if (n) list = list.concat(take(k, n, ids)); });
-        if (!list.length) return problem($('#nw-mc'), T.needCount);
+        if (!paper) {
+          if (!ids.length) return problem($('input[data-ch]', tree) || $('#nw-bank'), T.needLesson);
+          ['mc', 'tf', 'sa'].forEach(function (k) { var n = Math.max(0, Math.min(40, parseInt($('#nw-' + k).value, 10) || 0)); if (n) list = list.concat(take(k, n, ids)); });
+          if (!list.length) return problem($('#nw-mc'), T.needCount);
+        }
         var mode = kind(), test = mode === 'test', tw = testWin();
         var open = test ? tw.open : fromInput($('#nw-open').value), close = test ? tw.close : fromInput($('#nw-close').value);
         if (test && !(tw.dur >= 1)) return problem($('#nw-tdur'), T.errs.need_duration);
         if (!(close > open)) return problem($(test ? '#nw-tstart' : isNaN(open) ? '#nw-open' : '#nw-close'), T.errs.bad_time);
         busy(btn, true); msg.textContent = T.loading;
         api('POST', '/v1/assignments', {
-          class_id: classId, title: $('#nw-title').value, lang: vi ? 'vi' : 'en', bank: $('#nw-bank').value, mode: mode,
+          class_id: classId, title: $('#nw-title').value, lang: vi ? 'vi' : 'en', bank: paper ? '' : $('#nw-bank').value, mode: mode,
           open_at: open, close_at: close, duration_min: test ? tw.dur : parseInt($('#nw-dur').value, 10) || 0,
           require_pin: test || $('#nw-pin').checked, show_key: test ? 'close' : $('#nw-key').value, shuffle: test || $('#nw-shuf').checked,
           track_away: mode === 'home' && $('#nw-away').checked,
-          items: list.map(function (it) { var o = { y: it.y, q: it.q, k: it.k, e: it.e || '', lt: lessonTitle(it.l) }; if (it.o) o.o = it.o; if (it.c) o.c = it.c; if (it.x) o.x = 1; if (it.v) o.v = it.v; return o; })
+          items: paper ? list : list.map(function (it) { var o = { y: it.y, q: it.q, k: it.k, e: it.e || '', lt: lessonTitle(it.l) }; if (it.o) o.o = it.o; if (it.c) o.c = it.c; if (it.x) o.x = 1; if (it.v) o.v = it.v; return o; })
         }).then(function (r) { location.hash = '#/bai/' + r.assignment.code + '/gui'; })
           .catch(function (e) { busy(btn, false); msg.textContent = errText(e); });
       });
@@ -1248,17 +1272,18 @@
     var sub = [esc(cls), esc(T.modes[a.mode] || ''), T.nQ(items.length)].filter(Boolean).join(' · ');
     var test = ['<header class="tq-head"><h2>' + esc(a.title) + '</h2><p>' + sub + '</p><p class="tq-fields"><span>' + T.pName + ': <i></i></span><b class="tq-code">' + T.code + ' ' + esc(a.code) + '</b></p></header>'];
     var key = ['<header class="tq-head"><h2>' + T.keyH + '</h2><p>' + esc(a.title) + ' · ' + esc(cls) + ' · ' + T.code + ' ' + esc(a.code) + '</p></header>'], ex = [], lvc = {};
-    ['mc', 'tf', 'sa', 'tl'].forEach(function (y) {
+    ['mc', 'tf', 'sa', 'es'].forEach(function (y) {
       var idx = []; items.forEach(function (it, i) { if (it.y === y) idx.push(i); });
       if (!idx.length) return;
-      var language = vi ? 'vi' : 'en', parts = window.lmDocumentParts;
-      var title = parts.part(language, y, idx.length).title;
-      test.push(parts.heading(language, y, idx.length));
+      var language = vi ? 'vi' : 'en', parts = window.lmDocumentParts, py = y === 'es' ? 'tl' : y;   // written answers are part IV ("tl") on paper
+      var title = parts.part(language, py, idx.length).title;
+      test.push(parts.heading(language, py, idx.length));
       var cells = [];
       ex.push('<h3 class="lp-h" data-kwn>' + title + '</h3>');
       idx.forEach(function (i, j) {
         var it = items[i], ans = String(it.k), lv = lvOf(it), number = j + 1;
-        var body = '<div class="tq-stem"><b>' + T.q + ' ' + number + '.</b> ' + safe(it.q) + '</div>';
+        var body = '<div class="tq-stem"><b>' + T.q + ' ' + number + (y === 'es' ? ' (' + fmt(it.p) + (vi ? ' điểm' : it.p === 1 ? ' point' : ' points') + ')' : '') + '.</b> ' + safe(it.q) + '</div>';
+        if (y === 'es') { ans = vi ? 'xem hướng dẫn chấm' : 'see the marking guide'; body += '<div class="tq-space"></div>'; }
         if (y === 'mc') body += '<div class="tq-opts c' + (it.c || 1) + '">' + (it.o || []).map(function (o, n) { return '<span><b>' + 'ABCD'[n] + '.</b> ' + safe(o) + '</span>'; }).join('') + '</div>';
         else if (y === 'tf') {
           body += '<table class="tq-tf"><thead><tr><th></th><th>' + T.tT + '</th><th>' + T.tF + '</th></tr></thead><tbody>' + (it.o || []).map(function (o, n) { return '<tr><td><b>' + 'abcd'[n] + ')</b> ' + safe(o) + '</td><td><i></i></td><td><i></i></td></tr>'; }).join('') + '</tbody></table>';
@@ -1299,13 +1324,28 @@
       var stat = function (l, v) { return '<div class="sc-stat"><b>' + v + '</b><span>' + l + '</span></div>'; };
       var cnt = function (k) { return rows.filter(function (w) { return w.k === k; }).length; };
       // per question: share of points won by those who handed in, and the wrong option chosen most
+      // a follow-up gives each student their own set (x.ord), and written answers count once they are marked
+      var inSet = function (x, i) { return !x.ord || x.ord.indexOf(i) !== -1; };
+      var marked = function (x, i) { var g = x.essay && x.essay[i]; return g && typeof g.p === 'number' ? g.p : null; };
       var qs = items.map(function (it, i) {
-        var got = 0, opt = {};
-        done.forEach(function (w) { var ans = w.x.answers[i]; got += pts(it, ans) / MAXP[it.y]; if (it.y === 'mc' && ans) opt[ans] = (opt[ans] || 0) + 1; });
-        return { i: i, it: it, pc: n ? Math.round(100 * got / n) : null, opt: opt };
+        var got = 0, m = 0, opt = {};
+        done.forEach(function (w) {
+          if (!inSet(w.x, i)) return;
+          if (it.y === 'es') { var g = marked(w.x, i); if (g != null) { got += g / it.p; m++; } return; }
+          var ans = w.x.answers[i]; got += pts(it, ans) / MAXP[it.y]; m++; if (it.y === 'mc' && ans) opt[ans] = (opt[ans] || 0) + 1;
+        });
+        return { i: i, it: it, pc: m ? Math.round(100 * got / m) : null, opt: opt };
       });
-      var worst = qs.filter(function (q) { return q.pc != null && q.pc < 100; }).sort(function (p, q) { return p.pc - q.pc; }).slice(0, 3);
-      var cell = function (it, ans, sub) {
+      var o = ownKit(), hasEs = items.some(function (it) { return it.y === 'es'; }), waitN = o ? o.waitingOf(r) : 0;
+      var worst = qs.filter(function (q) { return q.pc != null && q.pc < 100 && q.it.y !== 'es'; }).sort(function (p, q) { return p.pc - q.pc; }).slice(0, 3);
+      var cell = function (it, x, i, sub) {
+        if (!inSet(x, i)) return '<td class="na">–</td>';
+        if (it.y === 'es') {
+          var g = marked(x, i), ph = (x.photos || []).filter(function (p) { return p.i === i; }).length;
+          if (g != null) { var f = g / it.p; return '<td class="' + (f >= 1 ? 'ok' : f > 0 ? 'half' : 'no') + ' es">' + fmt(g) + '</td>'; }
+          return ph ? (sub ? '<td class="wait">…</td>' : '<td class="on"></td>') : '<td class="' + (sub ? 'no' : '') + '">·</td>';
+        }
+        var ans = x.answers[i];
         if (!has(it, ans)) return '<td class="' + (sub ? 'no' : '') + '">·</td>';
         if (!sub) return '<td class="on"></td>';
         var p = pts(it, ans) / MAXP[it.y]; return '<td class="' + (p >= 1 ? 'ok' : p > 0 ? 'half' : 'no') + '">' + (p >= 1 ? '✓' : p > 0 ? '½' : '✗') + '</td>';
@@ -1329,6 +1369,9 @@
           : '<p class="cr-when">' + T.opens + ' <b>' + esc(fmtDT(a.open_at, true)) + '</b> → ' + T.due + ' <b>' + esc(fmtDT(a.close_at, true)) + '</b>' + (a.duration_min ? ' · ' + esc(T.perMax(a.duration_min)) : '') + '</p>') +
         (just ? '<p class="cr-saved" role="status">' + T.edSaved + (just.resend && s !== 'closed' ? ' ' + T.edResend : '') + '</p>' : '') +
         '<div class="cr-bar2">' + (s !== 'closed' && !share ? '<button type="button" class="btn" id="cr-sh">' + T.reshare + '</button>' : '') + '<a class="btn btn-outline" id="cr-ed" href="#/bai/' + esc(a.code) + '/sua">' + T.editBtn + '</a>' + (window.lmPaper ? '<button type="button" class="btn btn-outline" id="cr-pp" aria-expanded="' + paperOn + '">' + (paperOn ? T.paperHide : T.paperShow) + '</button>' : '') + '<button type="button" class="btn btn-outline" id="cr-rf">↻ ' + T.refresh + '</button></div>' +
+        (o && (hasEs || (!free && !a.own && n && items.some(function (it) { return it.y !== 'es'; }))) ? '<div class="cr-bar2 own-bar">' +
+          (hasEs ? '<a class="btn' + (waitN ? '' : ' btn-outline') + '" href="#/bai/' + esc(a.code) + '/cham">' + o.O.gradeBtn(waitN) + '</a>' : '') +
+          (!free && !a.own && n && items.some(function (it) { return it.y !== 'es'; }) ? '<a class="btn btn-outline" href="#/bai/' + esc(a.code) + '/chua">' + o.O.fuBtn + '</a>' : '') + '</div>' : '') +
         (s !== 'closed' ? '<details class="cr-more"><summary>' + T.adjust + '</summary><p class="cr-chips"><span class="cr-ext-l">' + T.extend + ':</span> ' + (test ? T.extT : T.extH).map(function (t, i) { return '<button type="button" class="cr-chip" data-ext="' + (test ? ['5', '15'][i] : ['60', '1440'][i]) + '">' + t + '</button>'; }).join('') + '</p>' +
           '<p><button type="button" class="btn btn-outline" id="cr-close">' + T.closeNow + '</button></p></details>' : '') +
         (share ? shareHtml(a, r.class.name, r.class.self_join) : '<div id="cr-sharebox"></div>') + '<div id="cr-paperbox"></div>' +
@@ -1337,7 +1380,7 @@
         '<div class="sc-stats cr-stats">' + stat(T.sum.n, n + '/' + active) + (test
             ? (n ? stat(T.sum.mean, fmt(mean)) + stat(T.sum.range, n > 1 ? fmt(xs[0]) + '–' + fmt(xs[n - 1]) : fmt(xs[0])) + stat(T.sum.pass, Math.round(100 * xs.filter(function (v) { return v >= 5; }).length / n) + '%') : '')
             : stat(T.sum.todo, cnt('none') + cnt('locked')) + (!free && n ? stat(T.sum.mean, fmt(mean)) : '')) + '</div>' +
-        '<p class="cr-live">' + T.nowLine(cnt('work'), cnt('none') + cnt('locked'), test) + '</p>' +
+        '<p class="cr-live">' + T.nowLine(cnt('work'), cnt('none') + cnt('locked'), test) + (waitN ? ' · ' + o.O.waitLine(waitN) : '') + '</p>' +
         (test ? distHtml : remindHtml + fixHtml) +
         (free ? '<p class="tool-mini">' + T.freeHide + '</p>' : '') +
         '<div class="cr-scroll"><table class="lv-board cr-board"><thead><tr><th>' + T.no + '</th><th class="l">' + T.sname + '</th><th class="l">' + T.status + '</th>' + (free ? '' : '<th>' + T.score + '</th>') + '<th>' + T.time + '</th>' + (trackAway ? '<th title="' + esc(T.awayTip) + '">' + T.away + '</th>' : '') +
@@ -1345,10 +1388,10 @@
         rows.map(function (w) {
           var x = w.x, sub = !!(x && x.submitted_at);
           return '<tr data-id="' + esc(w.st.id) + '" data-n="' + esc(w.st.name) + '"><td>' + w.st.no + '</td><td class="l">' + esc(w.st.name) + '</td><td class="l cr-s-' + w.k + '">' + (w.k === 'none' && !test ? T.sum.todo : T.s[w.k]) + '</td>' + (free ? '' : '<td class="s">' + (w.s10 != null ? fmt(w.s10) : '') + '</td>') + '<td class="cr-t">' + dur(x) + '</td>' + (trackAway ? '<td class="cr-away' + (x && x.away >= 3 ? ' hi' : '') + '">' + (x && x.started_at ? x.away || 0 : '') + '</td>' : '') +
-            items.map(function (it, i) { return x && x.started_at ? (free && sub ? '<td class="on"></td>' : cell(it, x.answers[i], sub)) : '<td></td>'; }).join('') +
+            items.map(function (it, i) { return x && x.started_at ? (free && sub ? '<td class="on"></td>' : cell(it, x, i, sub)) : '<td></td>'; }).join('') +
             '<td class="cr-act">' + (x ? '<button type="button" class="tool-link" data-reset="1">' + (w.k === 'locked' ? T.unlock : T.reset) + '</button>' : '') + '</td></tr>';
-        }).join('') + '</tbody>' + (n ? '<tfoot><tr><td></td><td class="l">' + T.right + '</td><td></td>' + (free ? '' : '<td></td>') + '<td></td>' + (trackAway ? '<td></td>' : '') + qs.map(function (q) { return '<td class="' + (q.pc < 50 ? 'lo' : '') + '">' + q.pc + '</td>'; }).join('') + '<td></td></tr></tfoot>' : '') + '</table></div>' +
-        (r.attempts.length ? '<p class="cr-legend">' + (free ? T.legendFree : T.legend) + '</p>' : '') +
+        }).join('') + '</tbody>' + (n ? '<tfoot><tr><td></td><td class="l">' + T.right + '</td><td></td>' + (free ? '' : '<td></td>') + '<td></td>' + (trackAway ? '<td></td>' : '') + qs.map(function (q) { return '<td class="' + (q.pc != null && q.pc < 50 ? 'lo' : '') + '">' + (q.pc == null ? '' : q.pc) + '</td>'; }).join('') + '<td></td></tr></tfoot>' : '') + '</table></div>' +
+        (r.attempts.length ? '<p class="cr-legend">' + (free ? T.legendFree : T.legend) + (o && hasEs && !free ? ' ' + o.O.legendEs : '') + (o && a.own ? ' ' + o.O.legendNa : '') + '</p>' : '') +
         (test ? fixHtml : '') +
         (!free && n ? '<p class="tool-actions"><button type="button" class="btn btn-outline" id="cr-copy">' + T.copyScores + '</button><button type="button" class="btn btn-outline" id="cr-csv">' + T.csv + '</button>' + (SC ? '<button type="button" class="btn" id="cr-tosc">' + T.toSc + '</button>' : '') + '</p>' : '') +
         '<details class="cr-dz"><summary>' + T.delHwH + '</summary><p class="tool-mini">' + T.sureDelHw + '</p><p><button type="button" class="btn btn-outline cr-danger" id="cr-delhw">' + T.delHw + '</button></p></details>' + msgBox('cr-msg');
@@ -1381,7 +1424,7 @@
       on('cr-csv', function () {
         var q = function (v) { v = String(v == null ? '' : v); return /[",;\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
         var csv = [[T.no, T.sname, T.status, T.score].concat(trackAway ? [T.away] : [], items.map(function (it, i) { return T.q + (i + 1); })).map(q).join(',')].concat(rows.map(function (w) {
-          return [w.st.no, w.st.name, (w.k === 'none' && !test ? T.sum.todo : T.s[w.k]), w.s10 != null ? fmt(w.s10) : ''].concat(trackAway ? [w.x && w.x.started_at ? w.x.away || 0 : ''] : [], items.map(function (it, i) { return w.x && w.x.answers[i] != null ? w.x.answers[i] : ''; })).map(q).join(',');
+          return [w.st.no, w.st.name, (w.k === 'none' && !test ? T.sum.todo : T.s[w.k]), w.s10 != null ? fmt(w.s10) : ''].concat(trackAway ? [w.x && w.x.started_at ? w.x.away || 0 : ''] : [], items.map(function (it, i) { return !w.x || !inSet(w.x, i) ? '' : it.y === 'es' ? (marked(w.x, i) != null ? fmt(marked(w.x, i)) : '') : w.x.answers[i] != null ? w.x.answers[i] : ''; })).map(q).join(',');
         })).join('\r\n');
         var b = new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' }), lk = el('a');
         lk.href = URL.createObjectURL(b); lk.download = 'lemonmath-' + a.code + '.csv'; d.body.appendChild(lk); lk.click(); lk.remove();

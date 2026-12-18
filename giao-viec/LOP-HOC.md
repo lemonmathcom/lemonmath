@@ -76,6 +76,16 @@ Người gửi: `Lemonmath <khong-tra-loi@lemonmath.com>` (biến MAIL_FROM tron
 - **Xem đề dạng PDF** (01/12/2026, chủ dự án yêu cầu: giao bài xong, thầy cô phải thấy ngay đề vừa tạo và tải được bản PDF): trang vừa giao (#/bai/<mã>/gui) hiện, dưới hộp "Gửi cho học sinh", đề + "Đáp án và lời giải" (đáp án, bài học, mức độ và lời giải từng câu) dàn thành trang A4 đúng như file PDF; nút "Tải PDF: Đề và đáp án / Chỉ đề" và "In". Số câu trùng bảng kết quả (thứ tự gốc; mỗi em vẫn nhận thứ tự trộn riêng). Lần sau mở bài: nút "📄 Xem đề (PDF)". PDF làm ngay trên máy giáo viên (assets/paper.js), không gửi gì lên máy chủ.
 - **Dữ liệu**. Bài giao và bài làm tự xóa 30 ngày sau giờ đóng (cron Worker chạy 02:17 giờ Việt Nam). Cơ sở dữ liệu giữ riêng tên bài, hạn nộp, điểm và trạng thái nộp phục vụ báo cáo Excel đến hết năm dương lịch kế tiếp. Xóa lớp hay xóa tài khoản sẽ xóa dữ liệu đi kèm.
 
+## Đề riêng, nộp ảnh bài tự luận, bài chữa riêng (19/12/2026)
+
+- **Đề riêng của thầy cô** (#/de-cua-toi): dán đề từ Word hoặc gõ. Mỗi câu bắt đầu "Câu 1.", phương án "A." đến "D.", dòng "Đáp án:" và "Lời giải:"; câu đúng sai có các ý "a)" đến "d)" và "Đáp án: Đ S Đ Đ"; câu trả lời ngắn có "Đáp án: 1,25"; câu có "(1 điểm)" sau số câu và không có đáp án là **tự luận**. Nút "Dán đề mẫu để xem thử" điền sẵn một đề đủ bốn loại. Đề lưu riêng cho từng thầy cô (bảng `papers`), xóa khi thầy cô xóa đề hoặc xóa tài khoản.
+- **Giao đề riêng**: trên trang đề bấm tên lớp, hoặc khi giao bài chọn "Câu hỏi lấy từ: Đề của tôi".
+- **Nộp ảnh** (trang làm bài, phần IV): mỗi câu tự luận tối đa 4 ảnh, ảnh được thu nhỏ trên điện thoại trước khi gửi. Chỉ học sinh đó (bằng mã bài) và thầy cô của lớp xem được. Ảnh ở bucket R2 riêng `lemonmath-bai-lam`.
+- **Chấm** (#/bai/<mã>/cham, nút "Chấm tự luận" trên bảng điểm): xem ảnh, bật bút đỏ hoặc xanh để khoanh, gạch; chọn điểm nhanh hoặc gõ điểm (bước 0,25), ghi lời phê, Lưu. Học sinh thấy điểm, lời phê và nét bút ngay khi mở lại kết quả, kể cả trước khi mở đáp án; hướng dẫn chấm chỉ hiện khi đáp án mở.
+- **Bài chữa riêng từng em** (#/bai/<mã>/chua): sau một bài có câu trắc nghiệm, mỗi em nhận vài câu tương tự đúng những câu mình sai (cùng bài học, cùng mức độ); em đúng hết nhận câu khó hơn. Thầy cô xem lại danh sách từng em rồi giao.
+- **Bật kho ảnh trên Cloudflare (chủ dự án làm một lần)**: trong Cloudflare, mục R2, bấm bật R2 (gói miễn phí 10 GB); sửa token của GitHub (lemonmath-github-api) thêm quyền "Account · Workers R2 Storage · Edit"; chạy lại workflow "Đăng máy chủ lớp học (API)". Chưa bật thì mọi thứ khác vẫn chạy, chỉ phần nộp ảnh báo chỗ nộp ảnh chưa mở và học sinh làm ra giấy.
+- **Thử**: `node api/test/own-work.test.mjs`; trên trình duyệt `python3 tools/test/own-work-e2e.py` hoặc workflow "Chạy thử Lớp học trên trình duyệt" (chụp màn hình điện thoại và máy tính).
+
 ## Dữ liệu cá nhân (09/12/2026)
 
 Theo Luật Bảo vệ dữ liệu cá nhân 2025 và Nghị định 356/2025 (chi tiết ở trang Bảo mật và trang Điều khoản dành cho thầy cô /vi/dieu-khoan-giao-vien/):

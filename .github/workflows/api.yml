@@ -73,6 +73,23 @@ jobs:
           sed -i "s/__D1_ID__/$ID/" wrangler.toml
           npx wrangler d1 migrations apply lemonmath --remote
 
+      - name: Private bucket for photos of written work (created once)
+        if: steps.ready.outputs.ok == 'true'
+        working-directory: api
+        run: |
+          B=lemonmath-bai-lam
+          if npx wrangler r2 bucket list 2>/dev/null | grep -q "name:\s*$B\b"; then
+            echo "Đã có bucket $B."
+          elif npx wrangler r2 bucket create "$B" --location apac; then
+            echo "Đã tạo bucket $B (riêng tư, không gắn tên miền công khai)."
+          else
+            echo "::warning::Không tạo được bucket $B: phần nộp ảnh bài tự luận tạm tắt, mọi thứ khác vẫn chạy."
+            sed -i '/# BEGIN essay-photos/,/# END essay-photos/d' wrangler.toml
+            exit 0
+          fi
+          # safety net: a photo older than 100 days is removed even if the daily clean-up missed it
+          timeout 120 npx wrangler r2 bucket lifecycle add "$B" xoa-sau-100-ngay bai-lam/ --expire-days 100 --force </dev/null 2>/dev/null || echo "Không đặt được hạn tự xóa (không sao: lịch dọn hằng ngày vẫn xóa ảnh)."
+
       - name: Deploy the Worker
         if: steps.ready.outputs.ok == 'true'
         id: deploy

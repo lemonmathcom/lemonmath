@@ -21,6 +21,9 @@
  *     (PATCH: title, open_at, close_at, duration_min, late_min (tests), show_key, require_pin, shuffle, track_away, close_now)
  *   GET  /v1/hw/:code      POST /v1/hw/:code/start   PUT /v1/hw/:code/save   POST /v1/hw/:code/submit   POST /v1/hw/:code/result
  *   POST /v1/hw/:code/join (a student types their own name, when the class allows it)
+ *   POST /v1/hw/:code/photo (a photo of written work)   POST /v1/hw/:code/photo/:id (see it)   POST /v1/hw/:code/photo/:id/delete
+ *   PUT  /v1/assignments/:code/essay (mark a written answer)   GET /v1/assignments/:code/photo/:id
+ *   GET|POST /v1/papers   GET|PUT|DELETE /v1/papers/:id (a teacher's own question papers, never public)
  *   POST /v1/journey/new | /sync | /view | /delete | /mocks (a student's learning code and saved mock exams)
  *   POST /v1/groups/new | /peek | /join | /sync | /cheer | /room | /admin | /leave | /delete (study groups, no accounts)
  *   GET  /v1/info (e-mail and Google availability)   POST /v1/auth/reset-request | /v1/auth/reset (6-digit code by e-mail)   POST /v1/me/recovery (new recovery code)
@@ -53,7 +56,7 @@ const MAIL_PER_DAY = 90;           // Resend's free plan allows 100 e-mails a da
 const RESET_MIN = 15, RESET_TRIES = 5, RESET_PER_HOUR = 3;
 // Date of the privacy policy and teacher terms in force. Change it (and the "updated" line of both pages) when a change
 // needs fresh consent: teachers then confirm again before they can use their classes.
-const CONSENT_VER = '2026-12-09';
+const CONSENT_VER = '2026-12-19';
 // New-materials mail list (13/12/2026): consent text version, confirmation mails a day (the rest of the Resend
 // allowance stays for teachers' codes), sign-ups a day from one network, one confirmation mail an hour per address.
 const SUB_CONSENT_VER = '2026-12-13', SUB_MAIL_PER_DAY = 30, SUB_PER_IP = 10, SUB_RESEND = 60 * MIN, SUB_PENDING = 7 * DAY;
@@ -175,6 +178,15 @@ async function route(req, env, ctx) {
     if (b && !c && m === 'PATCH') return patchAssignment(req, env, b.toUpperCase());
     if (b && !c && m === 'DELETE') return deleteAssignment(req, env, b.toUpperCase());
     if (b && c === 'reset' && m === 'POST') return resetAttempt(req, env, b.toUpperCase());
+    if (b && c === 'essay' && !p[4] && m === 'PUT') return markEssay(req, env, b.toUpperCase());
+    if (b && c === 'photo' && p[4] && !p[5] && m === 'GET') return teacherPhoto(req, env, b.toUpperCase(), p[4]);
+  }
+  if (a === 'papers') {
+    if (!b && m === 'GET') return listPapers(req, env);
+    if (!b && m === 'POST') return savePaper(req, env, null);
+    if (b && !c && m === 'GET') return getPaper(req, env, b);
+    if (b && !c && m === 'PUT') return savePaper(req, env, b);
+    if (b && !c && m === 'DELETE') return deletePaper(req, env, b);
   }
   if (a === 'hw' && b) {
     const code = b.toUpperCase();
@@ -184,6 +196,9 @@ async function route(req, env, ctx) {
     if (c === 'save' && (m === 'PUT' || m === 'POST')) return hwSave(req, env, code, false);   // POST: navigator.sendBeacon when the page is closed
     if (c === 'submit' && m === 'POST') return hwSave(req, env, code, true);
     if (c === 'result' && m === 'POST') return hwResult(req, env, code);
+    if (c === 'photo' && !p[4] && m === 'POST') return hwPhoto(req, env, code);
+    if (c === 'photo' && p[4] && p[5] === 'delete' && m === 'POST') return hwPhotoDelete(req, env, code, p[4]);
+    if (c === 'photo' && p[4] && !p[5] && m === 'POST') return hwPhotoView(req, env, code, p[4]);
   }
   fail(404, 'not_found');
 }
@@ -297,32 +312,38 @@ async function consentMe(req, env) {
 /* A copy of everything the account holds (the right to a copy of one's data). Five queries, whatever the size. */
 async function exportMe(req, env) {
   const t = await auth(req, env, true), all = async (sql) => (await env.DB.prepare(sql).bind(t.id).all()).results;
-  const [classes, students, assignments, attempts, report] = await Promise.all([
+  const [classes, students, assignments, attempts, report, papers, photos] = await Promise.all([
     all('SELECT id, name, grade, self_join, created_at FROM classes WHERE teacher_id = ? ORDER BY created_at'),
     all(`SELECT s.class_id, s.no, s.name, s.pin, s.active, s.self, s.joined_at FROM students s JOIN classes c ON c.id = s.class_id
       WHERE c.teacher_id = ? ORDER BY s.class_id, s.no`),
     all(`SELECT a.class_id, a.id AS code, a.title, a.mode, a.open_at, a.close_at, a.duration_min, a.n, a.created_at, a.purge_at
       FROM assignments a WHERE a.teacher_id = ? ORDER BY a.open_at`),
-    all(`SELECT x.assignment_id AS code, s.no, s.name, x.started_at, x.submitted_at, x.auto, x.late, x.score, x.max, x.answers
+    all(`SELECT x.assignment_id AS code, s.no, s.name, x.started_at, x.submitted_at, x.auto, x.late, x.score, x.max, x.answers, x.essay
       FROM attempts x JOIN assignments a ON a.id = x.assignment_id JOIN students s ON s.id = x.student_id
       WHERE a.teacher_id = ? ORDER BY x.assignment_id, s.no`),
     all(`SELECT r.class_id, r.id AS code, r.title, r.mode, r.open_at, r.close_at, s.no, s.name, x.submitted_at, x.score, x.max
       FROM class_report_assignments r JOIN classes c ON c.id = r.class_id JOIN class_report_scores x ON x.assignment_id = r.id
-      JOIN students s ON s.id = x.student_id WHERE c.teacher_id = ? ORDER BY r.close_at, s.no`)
+      JOIN students s ON s.id = x.student_id WHERE c.teacher_id = ? ORDER BY r.close_at, s.no`),
+    all('SELECT title, lang, items, created_at, updated_at FROM papers WHERE teacher_id = ? ORDER BY created_at'),
+    all(`SELECT p.assignment_id AS code, s.no, p.item, p.size, p.created_at FROM photos p JOIN attempts x ON x.id = p.attempt_id
+      JOIN assignments a ON a.id = p.assignment_id JOIN students s ON s.id = x.student_id WHERE a.teacher_id = ? ORDER BY p.assignment_id, s.no`)
   ]);
   const work = {};
-  attempts.forEach((x) => { let answers = {}; try { answers = JSON.parse(x.answers); } catch {} (work[x.code] = work[x.code] || []).push(Object.assign({}, x, { code: undefined, answers })); });
+  attempts.forEach((x) => { let answers = {}; try { answers = JSON.parse(x.answers); } catch {} (work[x.code] = work[x.code] || []).push(Object.assign({}, x, { code: undefined, answers, essay: parse(x.essay, undefined) })); });
   const out = classes.map((c) => ({
     name: c.name, grade: c.grade, students_type_names: !!c.self_join, created_at: c.created_at,
     students: students.filter((s) => s.class_id === c.id).map(({ class_id, ...s }) => s),
-    assignments: assignments.filter((a) => a.class_id === c.id).map(({ class_id, ...a }) => Object.assign(a, { work: work[a.code] || [] })),
+    assignments: assignments.filter((a) => a.class_id === c.id).map(({ class_id, ...a }) => Object.assign(a, { work: work[a.code] || [],
+      ...(photos.some((p) => p.code === a.code) ? { photos_of_written_work: photos.filter((p) => p.code === a.code).map(({ code, ...p }) => p) } : {}) })),
     report_scores: report.filter((r) => r.class_id === c.id).map(({ class_id, ...r }) => r)
   }));
   const body = {
     exported_at: Date.now(), service: 'lemonmath.com', times: 'milliseconds since 1970-01-01 UTC',
     teacher: { email: t.email, name: t.name, school: t.school, signed_up_with: t.google_sub ? 'google' : 'password', created_at: t.created_at,
       consent_version: t.consent_ver, consent_at: t.consent_at, last_used_at: t.seen_at },
-    classes: out
+    classes: out,
+    // the photos themselves stay in the account: open the assignment's results to see them
+    papers: papers.map((x) => ({ title: x.title, lang: x.lang, created_at: x.created_at, updated_at: x.updated_at, questions: parse(x.items, []) }))
   };
   return new Response(JSON.stringify(body, null, 2), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'content-disposition': 'attachment; filename="lemonmath-du-lieu-cua-toi.json"' } });
 }
@@ -337,6 +358,7 @@ function deleteTeacherStmts(env, id) {
     env.DB.prepare('DELETE FROM family_class_links WHERE class_id IN (SELECT id FROM classes WHERE teacher_id = ?)').bind(id),
     env.DB.prepare('DELETE FROM students WHERE class_id IN (SELECT id FROM classes WHERE teacher_id = ?)').bind(id),
     env.DB.prepare('DELETE FROM classes WHERE teacher_id = ?').bind(id),
+    env.DB.prepare('DELETE FROM papers WHERE teacher_id = ?').bind(id),
     env.DB.prepare('DELETE FROM sessions WHERE teacher_id = ?').bind(id),
     env.DB.prepare('DELETE FROM teachers WHERE id = ?').bind(id)
   ];
@@ -442,6 +464,7 @@ async function deleteMe(req, env) {
   const b = await readBody(req);
   if (normEmail(b.email) !== t.email) fail(400, 'confirm');
   await env.DB.batch(deleteTeacherStmts(env, t.id));
+  await sweepPhotos(env, null);
   return json({ ok: true });
 }
 
@@ -537,6 +560,7 @@ async function deleteClass(req, env, id) {
     env.DB.prepare('DELETE FROM students WHERE class_id = ?').bind(id),
     env.DB.prepare('DELETE FROM classes WHERE id = ?').bind(id)
   ]);
+  await sweepPhotos(env, null);
   return json({ ok: true });
 }
 
@@ -554,6 +578,14 @@ function cleanItems(list) {
     if (y === 'mc') { if (!/^[ABCD]$/.test(it.k)) fail(400, 'bad_items'); out.c = num(it.c, 1, 4, 1); out.x = it.x ? 1 : 0; }
     else if (y === 'tf') { if (!/^[TF]{4}$/.test(it.k)) fail(400, 'bad_items'); }
     else if (y === 'sa') { s(it.k, 40); if (!String(it.k).trim()) fail(400, 'bad_items'); }
+    else if (y === 'es') {
+      // written on paper and handed in as photos: no key, the teacher marks it; p = points, in quarters, 0.25 to 10
+      const p = Math.round(Number(it.p) * 4) / 4;
+      if (!(p >= 0.25 && p <= 10)) fail(400, 'bad_items');
+      out.p = p;
+      if (it.v != null) out.v = Array.isArray(it.v) ? it.v.slice(0, 4).map((x) => clean(x, 4)) : clean(it.v, 4);
+      return out;
+    }
     else fail(400, 'bad_items');
     out.k = it.k;
     if (it.v != null) out.v = Array.isArray(it.v) ? it.v.slice(0, 4).map((x) => clean(x, 4)) : clean(it.v, 4);
@@ -561,13 +593,34 @@ function cleanItems(list) {
   });
 }
 
+/* Follow-up work for each student: { "<student id>": [question numbers in the pool], "*": [for anyone else] }. */
+function cleanPer(per, n) {
+  if (per == null) return null;
+  if (typeof per !== 'object' || Array.isArray(per)) fail(400, 'bad_per');
+  const keys = Object.keys(per);
+  if (!keys.includes('*') || keys.length > MAX_STUDENTS + 1) fail(400, 'bad_per');
+  const out = {};
+  keys.forEach((k) => {
+    const v = per[k];
+    if ((k !== '*' && !/^[a-z0-9]{12}$/.test(k)) || !Array.isArray(v) || !v.length || v.length > 40) fail(400, 'bad_per');
+    if (!v.every((i) => Number.isInteger(i) && i >= 0 && i < n)) fail(400, 'bad_per');
+    out[k] = [...new Set(v)].sort((x, y) => x - y);
+  });
+  return out;
+}
+function perOf(a, sid) {
+  if (!a.per) return null;
+  const per = JSON.parse(a.per);
+  return per[sid] || per['*'] || null;
+}
+
 async function ownAssignment(env, t, code, withItems) {
-  const a = await env.DB.prepare('SELECT ' + (withItems ? '*' : 'id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, track_away, show_key, shuffle, n, created_at, purge_at') + ' FROM assignments WHERE id = ? AND teacher_id = ?').bind(code, t.id).first();
+  const a = await env.DB.prepare('SELECT ' + (withItems ? '*' : 'id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, track_away, show_key, shuffle, n, created_at, purge_at, per IS NOT NULL AS own') + ' FROM assignments WHERE id = ? AND teacher_id = ?').bind(code, t.id).first();
   if (!a) fail(404, 'no_assignment');
   return a;
 }
 function pubAssignment(a) {
-  return { code: a.id, class_id: a.class_id, title: a.title, lang: a.lang, bank: a.bank, mode: a.mode, open_at: a.open_at, close_at: a.close_at, duration_min: a.duration_min, require_pin: !!a.require_pin, track_away: tracksAway(a), show_key: a.show_key, shuffle: !!a.shuffle, n: a.n, created_at: a.created_at };
+  return { code: a.id, class_id: a.class_id, title: a.title, lang: a.lang, bank: a.bank, mode: a.mode, open_at: a.open_at, close_at: a.close_at, duration_min: a.duration_min, require_pin: !!a.require_pin, track_away: tracksAway(a), show_key: a.show_key, shuffle: !!a.shuffle, n: a.n, created_at: a.created_at, own: !!(a.own || a.per) };
 }
 function tracksAway(a) { return a.mode === 'test' || (a.mode === 'home' && !!a.track_away); }
 function window_(b, a) {
@@ -580,7 +633,7 @@ function window_(b, a) {
 
 async function createAssignment(req, env) {
   const t = await auth(req, env), b = await readBody(req, 1.8e6), c = await ownClass(env, t, String(b.class_id || ''));
-  const items = cleanItems(b.items), w = window_(b, null), title = clean(b.title, 120) || 'Bài tập';
+  const items = cleanItems(b.items), w = window_(b, null), title = clean(b.title, 120) || 'Bài tập', per = cleanPer(b.per, items.length);
   const mode = ['home', 'test', 'class2', 'free'].includes(b.mode) ? b.mode : 'home';
   const test = mode === 'test';
   if (test && !(num(b.duration_min, 0, 300, 0) >= 1)) fail(400, 'need_duration');
@@ -594,15 +647,15 @@ async function createAssignment(req, env) {
     if (!(await env.DB.prepare('SELECT 1 FROM assignments WHERE id = ? UNION ALL SELECT 1 FROM class_report_assignments WHERE id = ? LIMIT 1').bind(x, x).first())) code = x;
   }
   if (!code) fail(500, 'no_code');
-  const a = { id: code, class_id: c.id, title, lang: b.lang === 'en' ? 'en' : 'vi', bank: clean(b.bank, 20), mode, open_at: w.open, close_at: w.close, duration_min: num(b.duration_min, 0, 300, 0), require_pin: test || b.require_pin !== false ? 1 : 0, track_away: mode === 'home' && b.track_away === true ? 1 : 0, show_key: showKey, shuffle: test || b.shuffle !== false ? 1 : 0, n: items.length, created_at: Date.now() };
-  await env.DB.prepare('INSERT INTO assignments (id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, track_away, show_key, shuffle, n, items, created_at, purge_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
-    .bind(a.id, t.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n, JSON.stringify(items), a.created_at, a.close_at + KEEP_DAYS * DAY).run();
+  const a = { id: code, class_id: c.id, title, lang: b.lang === 'en' ? 'en' : 'vi', bank: clean(b.bank, 20), mode, open_at: w.open, close_at: w.close, duration_min: num(b.duration_min, 0, 300, 0), require_pin: test || b.require_pin !== false ? 1 : 0, track_away: mode === 'home' && b.track_away === true ? 1 : 0, show_key: showKey, shuffle: test || b.shuffle !== false ? 1 : 0, n: items.length, created_at: Date.now(), own: !!per };
+  await env.DB.prepare('INSERT INTO assignments (id, teacher_id, class_id, title, lang, bank, mode, open_at, close_at, duration_min, require_pin, track_away, show_key, shuffle, n, items, created_at, purge_at, per) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
+    .bind(a.id, t.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n, JSON.stringify(items), a.created_at, a.close_at + KEEP_DAYS * DAY, per ? JSON.stringify(per) : null).run();
   return json({ assignment: pubAssignment(a), now: Date.now() });
 }
 
 async function listAssignments(req, env, classId) {
   const t = await auth(req, env); await ownClass(env, t, classId);
-  const r = await env.DB.prepare('SELECT a.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n, a.created_at, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.started_at IS NOT NULL) AS started, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.submitted_at IS NOT NULL) AS done FROM assignments a WHERE a.class_id = ? ORDER BY a.open_at DESC').bind(classId).all();
+  const r = await env.DB.prepare('SELECT a.id, a.class_id, a.title, a.lang, a.bank, a.mode, a.open_at, a.close_at, a.duration_min, a.require_pin, a.track_away, a.show_key, a.shuffle, a.n, a.created_at, a.per IS NOT NULL AS own, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.started_at IS NOT NULL) AS started, (SELECT count(*) FROM attempts x WHERE x.assignment_id = a.id AND x.submitted_at IS NOT NULL) AS done FROM assignments a WHERE a.class_id = ? ORDER BY a.open_at DESC').bind(classId).all();
   return json({ assignments: r.results.map((a) => Object.assign(pubAssignment(a), { started: a.started, done: a.done })), now: Date.now() });
 }
 
@@ -659,7 +712,7 @@ async function classReportData(env, classId, { studentId = null, now = Date.now(
     env.DB.prepare('SELECT a.id AS code, a.title, a.mode, a.open_at, a.close_at, a.created_at FROM assignments a WHERE ' + liveScope + ' ORDER BY a.close_at, a.id').bind(...liveArgs),
     env.DB.prepare(`SELECT x.assignment_id, x.student_id, x.submitted_at, x.score, x.max,
       CASE WHEN x.submitted_at IS NULL AND ${due} THEN 1 ELSE 0 END AS due,
-      CASE WHEN x.submitted_at IS NULL AND (a.mode = 'test' OR (? = 1 AND a.mode IN ('home', 'class2'))) AND ${due} THEN x.answers END AS pending_answers
+      CASE WHEN x.submitted_at IS NULL AND (a.mode = 'test' OR (? = 1 AND a.mode IN ('home', 'class2'))) AND ${due} THEN x.answers END AS pending_answers, x.id AS attempt_id, x.frame AS pending_frame, x.essay AS pending_essay
       FROM assignments a JOIN attempts x ON x.assignment_id = a.id JOIN students s ON s.id = x.student_id
       WHERE ${liveScope} AND s.class_id = a.class_id AND s.active = 1 AND x.started_at IS NOT NULL AND (? IS NULL OR s.id = ?)`)
       .bind(MIN, GRACE, now, Number(studentId !== null || exportDetails), MIN, GRACE, now, ...liveArgs, studentId, studentId)
@@ -687,9 +740,10 @@ async function classReportData(env, classId, { studentId = null, now = Date.now(
     const items = await env.DB.prepare('SELECT id, items FROM assignments WHERE class_id = ? AND id IN (' + chunk.map(() => '?').join(',') + ')')
       .bind(classId, ...chunk).all();
     for (const row of items.results) {
-      const questions = JSON.parse(row.items);
+      const questions = JSON.parse(row.items), counts = await photoCounts(env, row.id, questions);
       for (const attempt of pendingTests.get(row.id)) {
-        Object.assign(attempt, { submitted_at: now }, mark(questions, JSON.parse(attempt.pending_answers)));
+        const sc = markAtt(questions, { id: attempt.attempt_id, answers: attempt.pending_answers, frame: attempt.pending_frame, essay: attempt.pending_essay }, counts);
+        Object.assign(attempt, { submitted_at: now, score: sc.score, max: sc.max });
       }
     }
   }
@@ -835,12 +889,18 @@ async function getAssignment(req, env, code) {
   const t = await auth(req, env), a = await ownAssignment(env, t, code, true), items = JSON.parse(a.items);
   await finalizeDue(env, a, items);
   const students = await studentsOf(env, a.class_id, true);
-  const r = await env.DB.prepare('SELECT student_id, answers, pin_fails, started_at, saved_at, submitted_at, auto, late, score, max, away FROM attempts WHERE assignment_id = ?').bind(code).all();
+  const r = await env.DB.prepare('SELECT id, student_id, answers, frame, essay, pin_fails, started_at, saved_at, submitted_at, auto, late, score, max, away FROM attempts WHERE assignment_id = ?').bind(code).all();
   const cls = await env.DB.prepare('SELECT name, grade, self_join FROM classes WHERE id = ?').bind(a.class_id).first();
+  const ph = hasEs(items) ? (await env.DB.prepare('SELECT id, attempt_id, item, ink FROM photos WHERE assignment_id = ? ORDER BY created_at').bind(code).all()).results : [];
   return json({
-    assignment: pubAssignment(a), class: cls, items, now: Date.now(),
+    assignment: pubAssignment(a), class: cls, items, now: Date.now(), per: parse(a.per, null), photos_on: !!env.ESSAY_PHOTOS,
     students: students.map((s) => ({ id: s.id, no: s.no, name: s.name, active: s.active })),
-    attempts: r.results.map((x) => ({ student_id: x.student_id, answers: JSON.parse(x.answers || '{}'), pin_locked: x.pin_fails >= MAX_PIN_FAILS, started_at: x.started_at, saved_at: x.saved_at, submitted_at: x.submitted_at, auto: !!x.auto, late: !!x.late, score: x.score, max: x.max, away: x.away || 0 }))
+    attempts: r.results.map((x) => {
+      const mine = ph.filter((p) => p.attempt_id === x.id), frame = parse(x.frame, null);
+      return { student_id: x.student_id, answers: JSON.parse(x.answers || '{}'), pin_locked: x.pin_fails >= MAX_PIN_FAILS, started_at: x.started_at, saved_at: x.saved_at, submitted_at: x.submitted_at, auto: !!x.auto, late: !!x.late, score: x.score, max: x.max, away: x.away || 0,
+        ...(frame && a.per ? { ord: frame.ord } : {}),
+        ...(ph.length || x.essay ? { essay: parse(x.essay, {}), photos: mine.map((p) => ({ id: p.id, i: p.item, ink: parse(p.ink, null) })), wait: x.submitted_at ? markAtt(items, x, countOf(x, mine)).wait : 0 } : {}) };
+    })
   });
 }
 
@@ -900,6 +960,7 @@ async function patchAssignment(req, env, code) {
 async function deleteAssignment(req, env, code) {
   const t = await auth(req, env); await ownAssignment(env, t, code, false);
   await env.DB.batch([env.DB.prepare('DELETE FROM attempts WHERE assignment_id = ?').bind(code), env.DB.prepare('DELETE FROM assignments WHERE id = ?').bind(code)]);
+  await sweepPhotos(env, code);
   return json({ ok: true });
 }
 
@@ -907,7 +968,134 @@ async function resetAttempt(req, env, code) {
   const t = await auth(req, env); await ownAssignment(env, t, code, false);
   const b = await readBody(req);
   await env.DB.prepare('DELETE FROM attempts WHERE assignment_id = ? AND student_id = ?').bind(code, String(b.student_id || '')).run();
+  await sweepPhotos(env, code);
   return json({ ok: true });
+}
+
+/* ------------------------------------------------------------------ written answers handed in as photos */
+const PHOTO_MAX = 900e3, PHOTOS_PER_Q = 4, PHOTOS_PER_ATTEMPT = 12, INK_MAX = 60e3;
+const photoKey = (id) => 'bai-lam/' + id + '.jpg';
+function photoStore(env) { if (!env.ESSAY_PHOTOS) fail(503, 'photos_off'); return env.ESSAY_PHOTOS; }
+async function photoBytes(env, id) {
+  const obj = await photoStore(env).get(photoKey(id));
+  if (!obj) fail(404, 'no_photo');
+  return new Response(obj.body, { headers: { 'Content-Type': 'image/jpeg', 'Cache-Control': 'private, no-store' } });
+}
+/* Photos whose attempt is gone (reset, removed after 30 days, a deleted assignment, class or account) leave the bucket. */
+async function sweepPhotos(env, code) {
+  const r = await env.DB.prepare('SELECT p.id FROM photos p WHERE (? IS NULL OR p.assignment_id = ?) AND NOT EXISTS (SELECT 1 FROM attempts x WHERE x.id = p.attempt_id) LIMIT 500').bind(code || null, code || null).all();
+  if (!r.results.length) return 0;
+  const ids = r.results.map((x) => x.id);
+  if (env.ESSAY_PHOTOS) await env.ESSAY_PHOTOS.delete(ids.map(photoKey));
+  await env.DB.prepare('DELETE FROM photos WHERE id IN (' + ids.map(() => '?').join(',') + ')').bind(...ids).run();
+  return ids.length;
+}
+
+/* a student adds a photo of the work for one written question (display number i), before handing in */
+async function hwPhoto(req, env, code) {
+  const store = photoStore(env), b = await readBody(req, 1.3e6), now = Date.now();
+  const a = await assignmentByCode(env, code, true), att = await attemptByToken(env, code, b.token), items = JSON.parse(a.items);
+  if (att.submitted_at) fail(409, 'submitted');
+  if (now > deadlineOf(a, att) + SLACK) fail(410, 'closed', { deadline: deadlineOf(a, att) });
+  const frame = JSON.parse(att.frame), ci = frame.ord[num(b.i, 0, 999, -1)];
+  if (ci == null || !items[ci] || items[ci].y !== 'es') fail(400, 'not_written');
+  if (typeof b.data !== 'string') fail(400, 'bad_photo');
+  let bytes;
+  try { bytes = Uint8Array.from(atob(b.data.replace(/^data:image\/jpeg;base64,/, '')), (c) => c.charCodeAt(0)); } catch { fail(400, 'bad_photo'); }
+  if (bytes.length < 200 || bytes.length > PHOTO_MAX || bytes[0] !== 0xff || bytes[1] !== 0xd8 || bytes[2] !== 0xff) fail(400, 'bad_photo');
+  const have = (await env.DB.prepare('SELECT item, count(*) AS n FROM photos WHERE attempt_id = ? GROUP BY item').bind(att.id).all()).results;
+  if (have.reduce((s, x) => s + x.n, 0) >= PHOTOS_PER_ATTEMPT || (have.find((x) => x.item === ci) || { n: 0 }).n >= PHOTOS_PER_Q) fail(429, 'too_many_photos');
+  const id = randId(20);
+  await store.put(photoKey(id), bytes, { httpMetadata: { contentType: 'image/jpeg' } });
+  await env.DB.prepare('INSERT INTO photos (id, assignment_id, attempt_id, item, size, created_at) VALUES (?, ?, ?, ?, ?, ?)').bind(id, code, att.id, ci, bytes.length, now).run();
+  return json({ photo: { id, i: frame.ord.indexOf(ci) }, now });
+}
+async function hwPhotoDelete(req, env, code, id) {
+  const b = await readBody(req), att = await attemptByToken(env, code, b.token);
+  if (att.submitted_at) fail(409, 'submitted');
+  const row = await env.DB.prepare('SELECT id FROM photos WHERE id = ? AND attempt_id = ?').bind(id, att.id).first();
+  if (!row) fail(404, 'no_photo');
+  await photoStore(env).delete(photoKey(id));
+  await env.DB.prepare('DELETE FROM photos WHERE id = ?').bind(id).run();
+  return json({ ok: true, now: Date.now() });
+}
+async function hwPhotoView(req, env, code, id) {
+  const b = await readBody(req), att = await attemptByToken(env, code, b.token);
+  if (!(await env.DB.prepare('SELECT 1 FROM photos WHERE id = ? AND attempt_id = ?').bind(id, att.id).first())) fail(404, 'no_photo');
+  return photoBytes(env, id);
+}
+async function teacherPhoto(req, env, code, id) {
+  const t = await auth(req, env); await ownAssignment(env, t, code, false);
+  if (!(await env.DB.prepare('SELECT 1 FROM photos WHERE id = ? AND assignment_id = ?').bind(id, code).first())) fail(404, 'no_photo');
+  return photoBytes(env, id);
+}
+/* The teacher marks one written question of one student: points (or null to clear), a comment, pen marks on photos. */
+async function markEssay(req, env, code) {
+  const t = await auth(req, env), a = await ownAssignment(env, t, code, true), items = JSON.parse(a.items), b = await readBody(req, 300e3);
+  const att = await env.DB.prepare('SELECT * FROM attempts WHERE assignment_id = ? AND student_id = ?').bind(code, String(b.student_id || '')).first();
+  if (!att || !att.started_at) fail(404, 'no_attempt');
+  const ci = num(b.i, 0, 999, -1), it = items[ci];
+  if (!it || it.y !== 'es') fail(400, 'not_written');
+  const essay = parse(att.essay, {});
+  if (b.p === null) delete essay[ci];
+  else {
+    const p = Math.round(Number(b.p) * 4) / 4;
+    if (!(p >= 0 && p <= it.p)) fail(400, 'bad_points');
+    essay[ci] = { p, c: clean(b.c, 500) };
+  }
+  const stmts = [];
+  if (b.ink && typeof b.ink === 'object') {
+    const mine = (await env.DB.prepare('SELECT id FROM photos WHERE attempt_id = ? AND item = ?').bind(att.id, ci).all()).results.map((x) => x.id);
+    Object.keys(b.ink).forEach((id) => {
+      if (!mine.includes(id)) fail(400, 'no_photo');
+      const ink = b.ink[id] == null ? null : JSON.stringify(cleanInk(b.ink[id]));
+      if (ink && ink.length > INK_MAX) fail(413, 'too_big');
+      stmts.push(env.DB.prepare('UPDATE photos SET ink = ? WHERE id = ?').bind(ink, id));
+    });
+  }
+  const photos = await photosOf(env, att, items), next = Object.assign({}, att, { essay: JSON.stringify(essay) }), sc = markAtt(items, next, countOf(att, photos));
+  stmts.push(env.DB.prepare('UPDATE attempts SET essay = ?, score = CASE WHEN submitted_at IS NULL THEN score ELSE ? END, max = CASE WHEN submitted_at IS NULL THEN max ELSE ? END WHERE id = ?').bind(JSON.stringify(essay), sc.score, sc.max, att.id));
+  await env.DB.batch(stmts);
+  return json({ essay, score: att.submitted_at ? sc.score : att.score, max: att.submitted_at ? sc.max : att.max, wait: sc.wait, now: Date.now() });
+}
+/* pen marks: up to 200 strokes of up to 400 points, each point x, y in 0..1000 of the photo; colour red or green */
+function cleanInk(ink) {
+  if (!Array.isArray(ink) || ink.length > 200) fail(400, 'bad_ink');
+  return ink.map((st) => {
+    if (!st || !Array.isArray(st.p) || st.p.length > 800) fail(400, 'bad_ink');
+    return { c: st.c === 'g' ? 'g' : 'r', p: st.p.map((v) => num(v, 0, 1000, 0)) };
+  });
+}
+
+/* ------------------------------------------------------------------ the teacher's own papers (never public) */
+const PAPERS_MAX = 300;
+async function listPapers(req, env) {
+  const t = await auth(req, env);
+  const r = await env.DB.prepare('SELECT id, title, lang, n, created_at, updated_at FROM papers WHERE teacher_id = ? ORDER BY updated_at DESC').bind(t.id).all();
+  return json({ papers: r.results, now: Date.now() });
+}
+async function getPaper(req, env, id) {
+  const t = await auth(req, env), x = await env.DB.prepare('SELECT * FROM papers WHERE id = ? AND teacher_id = ?').bind(id, t.id).first();
+  if (!x) fail(404, 'no_paper');
+  return json({ paper: { id: x.id, title: x.title, lang: x.lang, n: x.n, items: JSON.parse(x.items), created_at: x.created_at, updated_at: x.updated_at }, now: Date.now() });
+}
+async function savePaper(req, env, id) {
+  const t = await auth(req, env), b = await readBody(req, 1.8e6), items = cleanItems(b.items), now = Date.now();
+  const title = clean(b.title, 120) || 'Đề của tôi', lang = b.lang === 'en' ? 'en' : 'vi';
+  if (id) {
+    const r = await env.DB.prepare('UPDATE papers SET title = ?, lang = ?, items = ?, n = ?, updated_at = ? WHERE id = ? AND teacher_id = ?').bind(title, lang, JSON.stringify(items), items.length, now, id, t.id).run();
+    if (!r.meta.changes) fail(404, 'no_paper');
+  } else {
+    if ((await env.DB.prepare('SELECT count(*) AS n FROM papers WHERE teacher_id = ?').bind(t.id).first()).n >= PAPERS_MAX) fail(429, 'too_many_papers');
+    id = randId(12);
+    await env.DB.prepare('INSERT INTO papers (id, teacher_id, title, lang, items, n, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)').bind(id, t.id, title, lang, JSON.stringify(items), items.length, now, now).run();
+  }
+  return json({ paper: { id, title, lang, n: items.length, updated_at: now }, now });
+}
+async function deletePaper(req, env, id) {
+  const t = await auth(req, env);
+  await env.DB.prepare('DELETE FROM papers WHERE id = ? AND teacher_id = ?').bind(id, t.id).run();
+  return json({ ok: true, now: Date.now() });
 }
 
 /* ------------------------------------------------------------------ marking */
@@ -924,19 +1112,49 @@ function pts(it, a) {
   const n = (s) => String(s).toLowerCase().replace(/\s/g, '').replace(/,/g, '.');
   return n(a) === n(it.k) ? MAXP.sa : 0;
 }
-function mark(items, answers) {
-  let got = 0, max = 0;
-  items.forEach((it, i) => { got += pts(it, answers[i]); max += MAXP[it.y]; });
-  return { score: Math.round(got * 1000) / 1000, max: Math.round(max * 1000) / 1000 };
+const maxOf = (it) => it.y === 'es' ? it.p : MAXP[it.y];
+const r3 = (x) => Math.round(x * 1000) / 1000;
+/* ord: the questions this student got (all of them unless the work was made for each student).
+   Written answers (es) count once the teacher has marked them; one handed in with photos and not marked yet stays out
+   of both the score and the maximum (wait), one with no photo counts as 0. */
+function mark(items, answers, ord, essay, photoN) {
+  let got = 0, max = 0, wait = 0;
+  (ord || items.map((_, i) => i)).forEach((i) => {
+    const it = items[i];
+    if (!it) return;
+    if (it.y === 'es') {
+      const g = essay && essay[i];
+      if (g && typeof g.p === 'number') { got += Math.min(g.p, it.p); max += it.p; }
+      else if (photoN && photoN[i]) wait++;
+      else max += it.p;
+      return;
+    }
+    got += pts(it, answers[i]); max += MAXP[it.y];
+  });
+  return { score: r3(got), max: r3(max), wait };
+}
+const parse = (s, d) => { try { return s ? JSON.parse(s) : d; } catch { return d; } };
+const hasEs = (items) => items.some((it) => it.y === 'es');
+/* how many photos each attempt has for each written question: { attemptId: { index: n } } */
+async function photoCounts(env, code, items) {
+  const out = {};
+  if (!hasEs(items)) return out;
+  const r = await env.DB.prepare('SELECT attempt_id, item, count(*) AS n FROM photos WHERE assignment_id = ? GROUP BY attempt_id, item').bind(code).all();
+  r.results.forEach((x) => { (out[x.attempt_id] = out[x.attempt_id] || {})[x.item] = x.n; });
+  return out;
+}
+function markAtt(items, att, counts) {
+  const frame = parse(att.frame, null);
+  return mark(items, parse(att.answers, {}), frame ? frame.ord : null, parse(att.essay, {}), counts && counts[att.id]);
 }
 
 /* The student's own order of questions and options. Answers are kept in the teacher's order (canonical). */
-function makeFrame(items, shuffle) {
-  const idx = items.map((_, i) => i), perm = {};
+function makeFrame(items, shuffle, only) {
+  const idx = only || items.map((_, i) => i), perm = {};
   if (!shuffle) return { ord: idx, perm };
-  items.forEach((it, i) => { if (it.y === 'mc' && !it.x) perm[i] = shuffled([0, 1, 2, 3]); });
-  // keep the three parts (multiple choice, true/false, short answer) together, shuffle inside each part
-  const ord = [].concat(...['mc', 'tf', 'sa'].map((y) => shuffled(idx.filter((i) => items[i].y === y))));
+  idx.forEach((i) => { if (items[i].y === 'mc' && !items[i].x) perm[i] = shuffled([0, 1, 2, 3]); });
+  // keep the parts (multiple choice, true/false, short answer, written) together, shuffle inside each part
+  const ord = [].concat(...['mc', 'tf', 'sa', 'es'].map((y) => shuffled(idx.filter((i) => items[i].y === y))));
   return { ord, perm };
 }
 function toCanon(frame, items, disp) {
@@ -969,6 +1187,7 @@ function studentItems(items, frame) {
     const it = items[ci], p = frame.perm[ci], o = { y: it.y, q: it.q };
     if (it.o) o.o = p ? p.map((j) => it.o[j]) : it.o;
     if (it.c) o.c = it.c;
+    if (it.y === 'es') o.p = it.p;
     return o;
   });
 }
@@ -980,11 +1199,12 @@ function deadlineOf(a, att) {
 /* Attempts whose time is up but were never handed in: mark what was saved. */
 async function finalizeDue(env, a, items) {
   const now = Date.now();
-  const r = await env.DB.prepare('SELECT id, started_at, answers FROM attempts WHERE assignment_id = ? AND submitted_at IS NULL AND started_at IS NOT NULL').bind(a.id).all();
+  const r = await env.DB.prepare('SELECT id, started_at, answers, frame, essay FROM attempts WHERE assignment_id = ? AND submitted_at IS NULL AND started_at IS NOT NULL').bind(a.id).all();
   const due = r.results.filter((x) => deadlineOf(a, x) + GRACE < now);
   if (!due.length) return;
+  const counts = await photoCounts(env, a.id, items);
   await env.DB.batch(due.map((x) => {
-    const s = mark(items, JSON.parse(x.answers || '{}'));
+    const s = markAtt(items, x, counts);
     return env.DB.prepare('UPDATE attempts SET submitted_at = ?, auto = 1, score = ?, max = ? WHERE id = ? AND submitted_at IS NULL').bind(deadlineOf(a, x), s.score, s.max, x.id);
   }));
 }
@@ -1001,11 +1221,13 @@ async function hwInfo(env, code) {
   const a = await assignmentByCode(env, code, true), items = JSON.parse(a.items);
   // Anyone with the code can open this, so full names stay with the teacher: the list shows "12. N. V. An".
   const roster = (await studentsOf(env, a.class_id, false)).map((s) => ({ id: s.id, no: s.no, nick: shortName(s.name), code: studentCode(a.student_code_prefix, s.no) }));
-  const parts = { mc: 0, tf: 0, sa: 0 }; items.forEach((it) => { parts[it.y]++; });
+  // work made for each student: the numbers shown before starting are those of the general set ("*")
+  const only = perOf(a, '*'), parts = { mc: 0, tf: 0, sa: 0 };
+  (only || items.map((_, i) => i)).forEach((i) => { parts[items[i].y] = (parts[items[i].y] || 0) + 1; });
   return json({
     code: a.id, title: a.title, class_name: a.class_name, teacher: a.teacher_name, lang: a.lang, mode: a.mode,
     open_at: a.open_at, close_at: a.close_at, duration_min: a.duration_min, require_pin: !!a.require_pin, track_away: tracksAway(a), show_key: a.show_key,
-    n: a.n, parts, roster, self_join: !!a.self_join, now: Date.now()
+    n: only ? only.length : a.n, own: !!only, photos_on: !!env.ESSAY_PHOTOS, parts, roster, self_join: !!a.self_join, now: Date.now()
   });
 }
 
@@ -1037,13 +1259,25 @@ async function attemptByToken(env, code, token) {
   return x;
 }
 
-function resultOf(a, items, frame, att, now) {
-  const canon = JSON.parse(att.answers || '{}'), disp = toDisp(frame, canon), sitems = studentItems(items, frame);
+/* photos: this attempt's photos ({ id, item, ink }), for the written questions */
+function resultOf(a, items, frame, att, now, photos) {
+  const canon = JSON.parse(att.answers || '{}'), disp = toDisp(frame, canon), sitems = studentItems(items, frame), essay = parse(att.essay, {});
   const open = a.show_key === 'submit' || now >= a.close_at;
-  const st = { n: items.length, blank: 0, wrong: [], tf: { pts: 0, max: 0 }, sa: { n: 0, ok: 0 }, written: [] };
+  const st = { n: frame.ord.length, blank: 0, wrong: [], tf: { pts: 0, max: 0 }, sa: { n: 0, ok: 0 }, written: [], es: { n: 0, wait: 0 } };
   let got = 0, max = 0;
+  const mine = (ci) => (photos || []).filter((x) => x.item === ci).map((x) => ({ id: x.id, ink: parse(x.ink, null) }));
   const review = frame.ord.map((ci, d) => {
-    const it = items[ci], p = pts(it, canon[ci]);
+    const it = items[ci];
+    if (it.y === 'es') {
+      // marked by the teacher; the marks, comment and pen marks show as soon as they are given
+      const g = essay[ci], ph = mine(ci), marked = !!(g && typeof g.p === 'number'), p = marked ? Math.min(g.p, it.p) : 0;
+      st.es.n++;
+      if (marked || !ph.length) { got += p; max += it.p; if (p < it.p) st.wrong.push(String(d + 1)); }
+      else st.es.wait++;
+      if (!ph.length) st.blank++;
+      return { ...sitems[d], e: open ? it.e || '' : '', photos: ph, pts: marked ? p : null, max: it.p, c: g && g.c ? g.c : '', lt: it.lt || '', v: it.v };
+    }
+    const p = pts(it, canon[ci]);
     got += p; max += MAXP[it.y];
     if (p < MAXP[it.y]) st.wrong.push(String(d + 1));
     if (!has(it, canon[ci])) st.blank++;
@@ -1057,7 +1291,9 @@ function resultOf(a, items, frame, att, now) {
       lt: it.lt || '', v: it.v, grade: it.grade, lesson_id: it.lesson_id, topic_id: it.topic_id, topic_title: it.topic_title,
       ...(it.x ? { x: 1 } : {}) };
   });
-  return { got: Math.round(got * 1000) / 1000, max: Math.round(max * 1000) / 1000, stats: st, auto: !!att.auto, late: !!att.late, submitted_at: att.submitted_at, review: open ? review : null, key_at: open ? null : a.close_at };
+  // written answers come back with the teacher's marks even before the key opens; the other questions stay hidden
+  return { got: r3(got), max: r3(max), stats: st, auto: !!att.auto, late: !!att.late, submitted_at: att.submitted_at, review: open ? review : null, key_at: open ? null : a.close_at,
+    ...(st.es.n && !open ? { written: frame.ord.map((ci, d) => items[ci].y === 'es' ? Object.assign({ n: d + 1 }, review[d]) : null).filter(Boolean) } : {}) };
 }
 
 async function hwStart(req, env, code) {
@@ -1090,26 +1326,38 @@ async function hwStart(req, env, code) {
     if (a.mode === 'test' && a.duration_min && !(att && att.started_at) && now > a.close_at - a.duration_min * MIN + SLACK) fail(410, 'late_start', { last_start: a.close_at - a.duration_min * MIN });
     token = hex(randBytes(32));
     const th = await sha256(token);
+    const frame0 = JSON.stringify(makeFrame(items, a.shuffle, perOf(a, sid)));
     if (att) {
-      await env.DB.prepare('UPDATE attempts SET token = ?, pin_fails = 0, started_at = COALESCE(started_at, ?), frame = COALESCE(frame, ?) WHERE id = ?').bind(th, now, JSON.stringify(makeFrame(items, a.shuffle)), att.id).run();
+      await env.DB.prepare('UPDATE attempts SET token = ?, pin_fails = 0, started_at = COALESCE(started_at, ?), frame = COALESCE(frame, ?) WHERE id = ?').bind(th, now, frame0, att.id).run();
     } else {
-      await env.DB.prepare('INSERT INTO attempts (id, assignment_id, student_id, token, frame, started_at) VALUES (?, ?, ?, ?, ?, ?)').bind(randId(16), code, sid, th, JSON.stringify(makeFrame(items, a.shuffle)), now).run();
+      await env.DB.prepare('INSERT INTO attempts (id, assignment_id, student_id, token, frame, started_at) VALUES (?, ?, ?, ?, ?, ?)').bind(randId(16), code, sid, th, frame0, now).run();
     }
     att = await env.DB.prepare('SELECT * FROM attempts WHERE assignment_id = ? AND student_id = ?').bind(code, sid).first();
   } else if (now < a.open_at) fail(425, 'not_open', { open_at: a.open_at });
   const s = await env.DB.prepare('SELECT name, no FROM students WHERE id = ?').bind(att.student_id).first();
-  const frame = JSON.parse(att.frame), deadline = deadlineOf(a, att);
+  const frame = JSON.parse(att.frame), deadline = deadlineOf(a, att), photos = await photosOf(env, att, items);
   if (!att.submitted_at && deadline + GRACE < now) {
-    const sc = mark(items, JSON.parse(att.answers || '{}'));
+    const sc = markAtt(items, att, countOf(att, photos));
     await env.DB.prepare('UPDATE attempts SET submitted_at = ?, auto = 1, score = ?, max = ? WHERE id = ?').bind(deadline, sc.score, sc.max, att.id).run();
     att.submitted_at = deadline; att.auto = 1; att.score = sc.score; att.max = sc.max;
   }
   return json({
+    photos: photos.map((x) => ({ id: x.id, i: frame.ord.indexOf(x.item) })),
     // without a personal code anyone could start as anyone, so the page then gets only the given name
     token, name: s ? (a.require_pin ? s.name : nickOf(s.name)) : '', no: s ? s.no : 0, now, deadline, close_at: a.close_at, started_at: att.started_at, duration_min: a.duration_min, submitted: !!att.submitted_at,
     items: studentItems(items, frame), answers: toDisp(frame, JSON.parse(att.answers || '{}')), away: att.away || 0,
-    result: att.submitted_at ? resultOf(a, items, frame, att, now) : null
+    result: att.submitted_at ? resultOf(a, items, frame, att, now, photos) : null
   });
+}
+/* one attempt's photos (only when the work has written questions) */
+async function photosOf(env, att, items) {
+  if (!hasEs(items)) return [];
+  return (await env.DB.prepare('SELECT id, item, ink FROM photos WHERE attempt_id = ? ORDER BY created_at').bind(att.id).all()).results;
+}
+function countOf(att, photos) {
+  const n = {};
+  photos.forEach((x) => { n[x.item] = (n[x.item] || 0) + 1; });
+  return { [att.id]: n };
 }
 
 /* save = keep a draft; submit = hand in and get marked. body: { token, answers (student's order), locked_at? } */
@@ -1134,22 +1382,22 @@ async function hwSave(req, env, code, submit) {
     await env.DB.prepare('UPDATE attempts SET answers = ?, saved_at = ?, away = MAX(away, ?) WHERE id = ? AND submitted_at IS NULL').bind(JSON.stringify(canon), now, away, att.id).run();
     return json({ ok: true, now, deadline });
   }
-  const sc = mark(items, canon);
+  const photos = await photosOf(env, att, items), sc = markAtt(items, Object.assign({}, att, { answers: JSON.stringify(canon) }), countOf(att, photos));
   await env.DB.prepare('UPDATE attempts SET answers = ?, saved_at = ?, submitted_at = ?, late = ?, score = ?, max = ?, away = MAX(away, ?) WHERE id = ? AND submitted_at IS NULL').bind(JSON.stringify(canon), now, now, late, sc.score, sc.max, away, att.id).run();
   const done = Object.assign({}, att, { answers: JSON.stringify(canon), submitted_at: now, late, score: sc.score, max: sc.max });
-  return json({ ok: true, now, deadline, result: resultOf(a, items, frame, done, now) });
+  return json({ ok: true, now, deadline, result: resultOf(a, items, frame, done, now, photos) });
 }
 
 async function hwResult(req, env, code) {
   const b = await readBody(req), now = Date.now(), a = await assignmentByCode(env, code, true), att = await attemptByToken(env, code, b.token), items = JSON.parse(a.items);
-  const frame = JSON.parse(att.frame), deadline = deadlineOf(a, att);
+  const frame = JSON.parse(att.frame), deadline = deadlineOf(a, att), photos = await photosOf(env, att, items);
   if (!att.submitted_at) {
     if (deadline + GRACE >= now) return json({ result: null, now, deadline });
-    const sc = mark(items, JSON.parse(att.answers || '{}'));
+    const sc = markAtt(items, att, countOf(att, photos));
     await env.DB.prepare('UPDATE attempts SET submitted_at = ?, auto = 1, score = ?, max = ? WHERE id = ?').bind(deadline, sc.score, sc.max, att.id).run();
     att.submitted_at = deadline; att.auto = 1;
   }
-  return json({ result: resultOf(a, items, frame, att, now), now, deadline });
+  return json({ result: resultOf(a, items, frame, att, now, photos), now, deadline });
 }
 
 /* ------------------------------------------------------------------ e-mail (Resend) */
@@ -2329,6 +2577,8 @@ async function cleanup(env) {
     env.DB.prepare('DELETE FROM groups WHERE updated_at < ? OR id NOT IN (SELECT DISTINCT gid FROM group_members)').bind(now - G_IDLE),
     env.DB.prepare('UPDATE groups SET owner = (SELECT mid FROM group_members WHERE gid = groups.id ORDER BY joined_at, mid LIMIT 1) WHERE owner NOT IN (SELECT mid FROM group_members WHERE gid = groups.id)')
   ]);
+  // photos of written work go with their attempts (a few rounds of 500, within one run's limits)
+  for (let k = 0; k < 6 && (await sweepPhotos(env, null)) === 500; k++);
 }
 
 /* ------------------------------------------------------------------ privacy upkeep (second daily cron) */
