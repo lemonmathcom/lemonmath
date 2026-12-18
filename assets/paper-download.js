@@ -13,11 +13,11 @@
   var vi = d.documentElement.lang === 'vi';
   var source = d.currentScript && d.currentScript.src;
   var T = vi ? {
-    q: 'Câu', name: 'Họ, tên thí sinh', number: 'Số báo danh', minutes: function (m) { return 'Thời gian làm bài: ' + m + ' phút'; },
+    q: 'Câu', name: 'Họ, tên thí sinh', number: 'Số báo danh', minutes: function (m) { return m + ' phút'; },
     from: 'Nguồn', key: 'Đáp án và lời giải', answer: 'Đáp án', blank: 'Đáp số', tl: 'Bài làm',
     loading: 'Đang chuẩn bị bản tải về…', fail: 'Chưa mở được bản tải về (có thể do mất mạng). Bạn thử lại sau ít phút nhé.'
   } : {
-    q: 'Question', name: 'Candidate name', number: 'Candidate number', minutes: function (m) { return 'Time allowed: ' + m + ' minutes'; },
+    q: 'Question', name: 'Candidate name', number: 'Candidate number', minutes: function (m) { return m + ' minutes'; },
     from: 'Source', key: 'Answers and solutions', answer: 'Answer', blank: 'Answer', tl: 'Working',
     loading: 'Getting the download ready…', fail: 'The download could not be prepared (perhaps you are offline). Please try again in a moment.'
   };
@@ -71,7 +71,7 @@
     var sheet = d.querySelector('.online-worksheet');
     var title = box.getAttribute('data-title') || d.title;
     var minutes = box.getAttribute('data-minutes'), credit = d.body.getAttribute('data-doc-credit') || '';
-    var sub = [minutes ? T.minutes(minutes) : '', credit ? T.from + ': ' + credit : ''].filter(Boolean).join(' · ');
+    var sub = credit ? T.from + ': ' + credit : '';   // the time goes in the paper's own heading (duration)
     var test = ['<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
       '<p class="tq-fields"><span>' + T.name + ': <i></i></span><span>' + T.number + ': <i></i></span></p></header>'];
     var key = ['<header class="tq-head"><h2>' + T.key + '</h2><p>' + esc(title) + '</p></header>'];
@@ -115,7 +115,7 @@
         test.push('<div class="tq-q' + (type === 'tl' ? ' tq-tlq' : '') + '">' + body + '</div>');
       });
     });
-    return [{ blocks: test }, { blocks: key, key: true, label: T.key }];
+    return [{ blocks: test, duration: minutes ? T.minutes(minutes) : '' }, { blocks: key, key: true, label: T.key }];
   }
 
   var button = box.querySelector('[data-paper-open]'), out = box.querySelector('.paper-dl-out'), note = box.querySelector('.paper-dl-note');
