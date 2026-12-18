@@ -161,3 +161,7 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Bài học trên điện thoại: hàng In chỉ còn nút (ô "In kèm chân trang" ẩn, vẫn in kèm chân trang theo mặc định).
 - Xưng hô: chữ giao diện viết "em"; từ lớp 6 và trang không có lớp, learn.js và hộp Hôm nay học gì (build.js `ban()`) đổi thành "bạn".
 - Số câu ngân hàng có dấu chấm nghìn; nhãn "N gói in"; nhãn Mới của tiện ích 14 ngày (NEW_DAYS); kì/kí ở chữ giao diện (không đổi tên bài trong curriculum.json).
+
+## Khung chào trang chủ viết thành câu (18/12/2026, chủ dự án gửi ảnh: học sinh không hiểu "Bạn 1 ⇄ · Lớp 12 · Vào học · Hôm nay học gì?")
+- Bước học sinh (meCard trong build.js, home-me.js): "Chào bạn!" (tên riêng nếu người học tự đặt; tên tự động "Bạn N"/"Learner N" không hiện), "Bạn đang học Lớp N.", một nút lớn: "Học tiếp · Bài: <tên bài>" khi bài mở gần nhất thuộc lớp đó, ngược lại "Bắt đầu học Lớp N · Lemon gợi ý bài nên học hôm nay" (tới #hom-nay); hai liên kết có lời: "Hôm nay nên học gì? Xem gợi ý" (ẩn khi nút lớn đã dẫn tới đó), "Ôn lại những câu đã làm sai"; dòng nhỏ "Đổi lớp · Đổi người học · Đổi vai trò". Bước phụ huynh: "Con bạn đang học Lớp N." Chữ ở `me` trong tools/ui.js (hello, inGrade, goStartG…).
+- Lớp không có mặc định: trang nhớ lớp đã bấm chọn trên máy (lm-grade); người mới được hỏi lớp trước.
