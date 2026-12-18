@@ -97,6 +97,8 @@ details p:last-child{margin-bottom:0}summary{cursor:pointer;padding:11px 0;font-
 </style>${analytics}</head><body>
 <header><a href="/vi/">Lemonmath</a><a href="/vi/on-thi/">Ôn thi Toán</a></header>
 <main><h1>${title}</h1>
+<p><strong>10 đề luyện mỗi lớp theo mẫu Hà Nội ngày 18/12/2026</strong><br>
+${grades.map(g=>`<a href="luyen-2026/${g}/">Toán ${g} · Đề và lời giải</a>`).join(' · ')}</p>
 <p>Chọn lớp, thử trả lời câu hỏi rồi mở cách giải. Em có thể làm thêm 3 câu tự chấm trong khoảng 5 phút mà không cần đăng nhập.</p>
 <nav aria-label="Chọn lớp">${grades.map(g=>`<a href="#lop-${g}">Lớp ${g}</a>`).join('')}</nav>
 ${sections}
@@ -115,6 +117,26 @@ module.exports = async function buildReview(out, analytics, siteUrl = 'https://l
     fs.writeFileSync(path.join(dest,'index.html'), html);
   }
   write('', reviewHome(analytics, siteUrl + '/' + root));
+  for (const [grade, info] of Object.entries({
+    5: '40 phút · 4 trang · 8 câu trắc nghiệm và 4 bài tự luận',
+    9: '90 phút · 2 trang · 5 bài tự luận',
+    12: '90 phút · 4 trang · 12 câu chọn đáp án, 4 câu đúng sai và 6 câu trả lời ngắn'
+  })) {
+    const dir = 'luyen-2026/' + grade + '/';
+    const title = '10 đề luyện học kì I môn Toán lớp ' + grade;
+    const rows = Array.from({length:10}, (_, i) => {
+      const id = String(i+1).padStart(2,'0');
+      return `<li><a href="de-${id}.pdf">Đề ${id}${grade==='12'?' · 12'+id:''}</a><a href="giai-${id}.pdf" aria-label="Lời giải đề ${id}">Lời giải</a></li>`;
+    }).join('');
+    write(dir, `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title} theo mẫu Hà Nội | Lemonmath</title><link rel="canonical" href="${siteUrl}/${root}${dir}">
+<style>body{font:17px/1.55 system-ui;color:#173832;max-width:660px;padding:20px;margin:auto}h1{font-size:clamp(26px,5vw,36px);line-height:1.2}a{color:#005a4d;font-weight:600}ul{padding:0}li,nav{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #c9ded7;padding:10px 0}li a{padding:10px}li a:first-child{background:#005a4d;color:white;border-radius:9px;padding:10px 18px;text-decoration:none}small{color:#47625b}</style>${analytics}</head>
+<body><nav><a href="/vi/">Lemonmath</a><a href="../../">Ôn học kì I</a></nav><main><h1>${title}</h1><b>${info}</b>
+<p>Lemonmath biên soạn theo <a href="../../ha-noi-2026/">mẫu đề Hà Nội ngày 18/12/2026</a>. Đây là các đề luyện tập cùng dạng, có thay đổi dữ kiện.</p>
+<p>Chọn một đề PDF, in khổ A4 và bấm giờ. Làm xong, em mở lời giải cùng số và làm lại những câu còn vướng.</p>
+<ul>${rows}</ul></main><nav aria-label="Chọn lớp"><a href="../5/">Lớp 5</a><a href="../9/">Lớp 9</a><a href="../12/">Lớp 12</a></nav></body></html>`);
+    fs.cpSync(path.join(__dirname,'hn30',grade),path.join(out,root,dir),{recursive:true});
+  }
   for (const [grade,[topic,lesson,title,qs]] of Object.entries(lessons)) {
     const url = 'https://lemonmath.com/' + root + 'qr/' + grade + '/';
     const qr = await QR.toDataURL(url,{margin:4,width:196});
