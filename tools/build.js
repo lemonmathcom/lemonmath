@@ -515,7 +515,7 @@ function spreadHtml(lang, url, title) {
   const T = UI[lang];
   const fb = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
   const mail = 'mailto:?subject=' + encodeURIComponent(T.spreadSubject) + '&body=' + encodeURIComponent(T.spreadBody + '\n' + title + '\n' + url);
-  return '<section class="spread" aria-labelledby="spread-h">\n  <div class="spread-in">' + mascot({ cls: 'spread-mark', mood: 'wow' }) + '<div><h2 id="spread-h">' + esc(T.spreadH) + '</h2>\n  <p>' + esc(T.spreadP) + '</p>\n' +
+  return '<section class="spread" data-nosnippet aria-labelledby="spread-h">\n  <div class="spread-in">' + mascot({ cls: 'spread-mark', mood: 'wow' }) + '<div><h2 id="spread-h">' + esc(T.spreadH) + '</h2>\n  <p>' + esc(T.spreadP) + '</p>\n' +
     // Gọn nút (18/12/2026): one share button (the phone's share sheet, or copy the link on a computer); Zalo, Facebook,
     // Email and "copy the link" wait in a small menu beside it instead of five buttons in a row.
     // Zalo (16/12/2026): Vietnamese parents and teachers mostly pass links on through Zalo, which has no simple
@@ -534,6 +534,11 @@ function reportHref(lang, url, title) {
   const mail = (site.contact && site.contact.email) || 'support@lemonmath.com';
   return 'mailto:' + mail + '?subject=' + encodeURIComponent(UI[lang].reportSubject + ': ' + title) + '&body=' + encodeURIComponent(UI[lang].reportBody + '\n' + url + '\n\n');
 }
+
+// Menus, footer, share box and the phone tab bar carry data-nosnippet (18/12/2026, after a Gemini review of Google results):
+// Google was quoting menu words ("Skip to content", "Menu ✕ All grades", "Facebook Email Sao chép liên kết") as a page's
+// search snippet. The wrapper uses display: contents (.ns in style.css), so the layout does not change.
+const NOSNIP = (html) => '<div class="ns" data-nosnippet>' + html + '</div>';
 
 function shell(o) {
   const lang = o.lang, d = o.dir, T = UI[lang], L = LANG[lang];
@@ -596,7 +601,7 @@ function shell(o) {
     '<script>(function(){var r=document.documentElement;r.classList.add("js");if("serviceWorker"in navigator&&"caches"in window)r.classList.add("sw");try{var t=localStorage.getItem("lm-theme");if(t)r.setAttribute("data-theme",t)}catch(e){}})()</script>'
   ].concat((o.jsonld || []).map(ldTag)).filter(Boolean).join('\n');
 
-  const switchLink = '<a class="lang-btn" href="' + relDir(d, o.altDir) + '" hreflang="' + altLang + '" lang="' + altLang + '" data-lang="' + altLang + '" title="' + esc(T.switchTitle) + '">' + icon('globe', 18) + '<span>' + LANG[altLang].name + '</span><b class="lang-short" aria-hidden="true">' + altLang.toUpperCase() + '</b></a>';
+  const switchLink = '<a class="lang-btn" href="' + relDir(d, o.altDir) + '" hreflang="' + altLang + '" lang="' + altLang + '" data-lang="' + altLang + '" title="' + esc(T.switchTitle) + '">' + icon('globe', 18) + '<span data-nosnippet>' + LANG[altLang].name + '</span><b class="lang-short" aria-hidden="true" data-nosnippet>' + altLang.toUpperCase() + '</b></a>';
 
   // the top menu shows the main places and keeps the rest under "More"; the drawer (phones, tablets) lists everything.
   // The maths tools sit in the top menu itself (owner's request, 01/12/2026: under "More" they were hard to find).
@@ -666,39 +671,39 @@ function shell(o) {
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
   const drawerTop = '<div class="side-top"><span>Menu</span><button id="menu-close" class="icon-btn side-close" type="button" aria-label="' + esc(T.closeMenu) + '" hidden>✕</button></div>\n<nav class="side-main" aria-label="' + esc(T.mainNav) + '">' + mainLinks + '</nav>\n';
   const side = (o.side
-    ? '<aside id="sidebar" class="sidebar" aria-label="' + esc(T.lessonsLabel) + '">\n' + drawerTop + '<p class="side-title">' + esc(gName(lang, o.side.grade)) + '</p>\n<nav id="nav" aria-label="' + esc(T.chaptersAndLessons) + '">\n' + navHtml(lang, d, o.side.grade, o.side.lesson, o.side.chapter) + '\n</nav>\n</aside>\n'
-    : '<aside id="sidebar" class="sidebar nav-only" aria-label="' + esc(T.mainNav) + '">\n' + drawerTop + '</aside>\n') + '<div id="scrim" class="scrim" hidden></div>\n';
+    ? '<aside id="sidebar" class="sidebar" aria-label="' + esc(T.lessonsLabel) + '">\n' + NOSNIP(drawerTop + '<p class="side-title">' + esc(gName(lang, o.side.grade)) + '</p>\n<nav id="nav" aria-label="' + esc(T.chaptersAndLessons) + '">\n' + navHtml(lang, d, o.side.grade, o.side.lesson, o.side.chapter) + '\n</nav>\n') + '</aside>\n'
+    : '<aside id="sidebar" class="sidebar nav-only" aria-label="' + esc(T.mainNav) + '">\n' + NOSNIP(drawerTop) + '</aside>\n') + '<div id="scrim" class="scrim" hidden></div>\n';
 
   // G10 (Đợt 2, 16/12/2026): on phones a bar of four big buttons at the bottom, in reach of a thumb.
   // "Bài học" opens this grade (or, via site.js, the grade the learner chose on the home page).
   const TB = TABBAR[lang], tbHere = (dir) => (d === dir ? ' aria-current="page"' : '');
   const tbLearn = o.side && o.side.grade && !o.side.grade.exam ? relDir(d, gradeDir(lang, o.side.grade)) : relDir(d, homeDir(lang)) + '#grades';
-  const tabbar = '<nav class="tabbar" aria-label="' + esc(TB.label) + '">' +
+  const tabbar = '<nav class="tabbar" aria-label="' + esc(TB.label) + '"><div class="ns" data-nosnippet>' +
     '<a href="' + tbLearn + '"' + (o.side ? '' : ' data-gtpl="' + esc(relDir(d, px.join(LANG[lang].prefix, LANG[lang].gradeSlug('NN')))) + '"') + '><span aria-hidden="true">📚</span>' + esc(TB.learn) + '</a>' +
     (practiceTool ? '<a href="' + relDir(d, toolDir(lang, practiceTool)) + '"' + tbHere(toolDir(lang, practiceTool)) + '><span aria-hidden="true">✏️</span>' + esc(TB.practice) + '</a>' : '') +
     (TOOLS ? '<a href="' + relDir(d, toolsDir(lang)) + '"' + tbHere(toolsDir(lang)) + '><span aria-hidden="true">🧰</span>' + esc(TB.tools) + '</a>' : '') +
-    '<a href="' + relDir(d, journeyDir(lang)) + '"' + tbHere(journeyDir(lang)) + '><span aria-hidden="true">📈</span>' + esc(TB.journey) + '</a></nav>\n';
+    '<a href="' + relDir(d, journeyDir(lang)) + '"' + tbHere(journeyDir(lang)) + '><span aria-hidden="true">📈</span>' + esc(TB.journey) + '</a></div></nav>\n';
   const bodyCls = ['lvl-' + (o.level || 'home'), o.side ? 'has-side' : '', 'has-tabbar'].filter(Boolean).join(' ');
   return '<!doctype html>\n<html lang="' + L.htmlLang + '" data-root="' + esc(rel0(d, L.prefix)) + '">\n<head>\n' + head + '\n</head>\n<body class="' + bodyCls + '"' + (o.documentCredit ? ' data-doc-credit="' + esc(o.documentCredit) + '"' : '') +
     (footerUrl ? ' data-doc-url="' + esc(footerUrl) + '"' : '') + '>\n' +
-    '<a class="skip" href="#main">' + esc(T.skip) + '</a>\n' +
+    '<a class="skip" href="#main"><span data-nosnippet>' + esc(T.skip) + '</span></a>\n' +
     '<header class="topbar">\n' +
     '  <button id="menu-btn" class="icon-btn" type="button" aria-label="' + esc(o.side ? T.menu : T.openMenu) + '" aria-expanded="false" aria-controls="sidebar" hidden>☰</button>\n' +
     '  <a class="brand" href="' + relDir(d, homeDir(lang)) + '" aria-label="Lemonmath – ' + esc(T.home) + '">' + mascot({ cls: 'brand-mark' }) + '<span>Lemon<b>math</b></span></a>\n' +
-    '  <nav class="topnav" aria-label="' + esc(T.mainNav) + '">' + topLinks + '</nav>\n' +
+    '  <nav class="topnav" aria-label="' + esc(T.mainNav) + '">' + NOSNIP(topLinks) + '</nav>\n' +
     '  <div class="spacer"></div>\n' +
     '  <button id="search-btn" class="icon-btn" type="button" aria-label="' + esc(T.search) + '" aria-expanded="false" hidden>' + icon('search', 20) + '</button>\n' +
-    '  <div class="searchbox" hidden><label class="sr" for="q">' + esc(T.search) + '</label>' + icon('search', 18) + '<input id="q" type="search" placeholder="' + esc(T.searchPh) + '" autocomplete="off" aria-controls="results"><ul id="results" class="results" hidden></ul></div>\n' +
+    '  <div class="searchbox" hidden><label class="sr" for="q"><span data-nosnippet>' + esc(T.search) + '</span></label>' + icon('search', 18) + '<input id="q" type="search" placeholder="' + esc(T.searchPh) + '" autocomplete="off" aria-controls="results"><ul id="results" class="results" hidden></ul></div>\n' +
     '  <button id="search-close" class="icon-btn" type="button" aria-label="' + esc(T.closeSearch) + '" hidden>✕</button>\n' +
     '  ' + switchLink + '\n' +
     '</header>\n' +
     '<div class="layout">\n' + side +
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
-    '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p class="foot-slogan">' + esc(T.slogan) + '</p><p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
+    '<footer class="footer">\n  <div class="ns" data-nosnippet>' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p class="foot-slogan">' + esc(T.slogan) + '</p><p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
     '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button>' +
     // Gọn nút (18/12/2026): light/dark moved here from the top bar; the print button hides on pages that have their own (style.css)
-    '<button id="theme-btn" class="foot-theme" type="button" aria-label="' + esc(T.theme) + '" hidden>' + THEME_ICON + '<span class="foot-theme-t">' + esc(T.themeShort) + '</span></button></div>\n</footer>\n' +
+    '<button id="theme-btn" class="foot-theme" type="button" aria-label="' + esc(T.theme) + '" hidden>' + THEME_ICON + '<span class="foot-theme-t">' + esc(T.themeShort) + '</span></button></div></div>\n</footer>\n' +
     tabbar +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
@@ -1105,7 +1110,8 @@ function homePage(lang) {
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true,
     jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(homeDir('en')), inLanguage: LANGS },
-      { '@context': 'https://schema.org', '@type': 'EducationalOrganization', name: site.name, url: site.url + '/', logo: site.url + '/assets/icons/icon-512.png',
+      { '@context': 'https://schema.org', '@type': 'EducationalOrganization', '@id': site.url + '/#organization', name: site.name, alternateName: ['Lemonmath.com', 'Lemon Math'],
+        description: UI.en.homeDesc, url: site.url + '/', logo: site.url + '/assets/icons/icon-512.png', areaServed: 'VN', knowsLanguage: ['vi', 'en'],
         email: (site.contact || {}).email, sameAs: Object.entries((site.contact || {}).social || {}).filter(([k]) => ['facebook', 'x'].includes(k)).map(([, v]) => v) }]
   }), maxDay(lessons.map((l) => l.content[lang].modified)));
 }
