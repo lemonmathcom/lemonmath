@@ -56,7 +56,7 @@ const MAIL_PER_DAY = 90;           // Resend's free plan allows 100 e-mails a da
 const RESET_MIN = 15, RESET_TRIES = 5, RESET_PER_HOUR = 3;
 // Date of the privacy policy and teacher terms in force. Change it (and the "updated" line of both pages) when a change
 // needs fresh consent: teachers then confirm again before they can use their classes.
-const CONSENT_VER = '2026-12-09';
+const CONSENT_VER = '2026-12-19';
 // New-materials mail list (13/12/2026): consent text version, confirmation mails a day (the rest of the Resend
 // allowance stays for teachers' codes), sign-ups a day from one network, one confirmation mail an hour per address.
 const SUB_CONSENT_VER = '2026-12-13', SUB_MAIL_PER_DAY = 30, SUB_PER_IP = 10, SUB_RESEND = 60 * MIN, SUB_PENDING = 7 * DAY;

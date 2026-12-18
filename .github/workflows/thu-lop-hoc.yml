@@ -1,0 +1,52 @@
+name: Chạy thử Lớp học trên trình duyệt
+
+# Checks the classroom (a teacher's own paper, photos of written work, marking with the pen, follow-up work) in a real
+# Chrome against a local copy of the classroom API, on a phone and a computer screen. Takes screenshots.
+# Runs by hand ("Run workflow") or on a push to a branch whose name starts with thu-lop/ or vuot-azota. Never deploys.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['vuot-azota', 'thu-lop/**']
+
+permissions:
+  contents: read
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install
+        run: |
+          npm ci
+          cd api && npm ci
+          pip install --quiet playwright
+      - name: Classroom API on this machine
+        run: |
+          cd api
+          printf 'PEPPER=%s\nALLOW_LOCALHOST=1\n' "$(openssl rand -hex 24)" > .dev.vars
+          npx wrangler d1 migrations apply lemonmath --local
+          nohup npx wrangler dev --local --port 8787 > /tmp/wrangler.log 2>&1 &
+          for i in $(seq 60); do curl -sf http://127.0.0.1:8787/v1/info && break; sleep 2; done
+          node test/own-work.test.mjs
+      - name: Build the site against it
+        run: API_URL=http://127.0.0.1:8787 OUT_DIR=/tmp/lm-dist npm run build
+      - name: Check in Chrome
+        run: |
+          nohup python3 -m http.server 8124 --directory /tmp/lm-dist > /tmp/http.log 2>&1 &
+          sleep 2
+          CHROME=$(command -v google-chrome) python3 tools/test/own-work-e2e.py http://localhost:8124 --shots /tmp/anh-thu
+      - name: Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: anh-thu-lop-hoc
+          path: |
+            /tmp/anh-thu
+            /tmp/wrangler.log
+          retention-days: 7

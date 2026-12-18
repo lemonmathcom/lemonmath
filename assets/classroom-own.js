@@ -63,7 +63,9 @@
       pen: { red: '✏️ Bút đỏ', green: '✏️ Bút xanh', off: '✋ Cuộn trang', undo: '↶ Hoàn tác', clear: 'Xóa nét' },
       allDone: 'Thầy cô đã chấm xong câu này. 🎉', photoErr: 'Chưa tải được ảnh, thầy cô bấm ↻ để thử lại.', noneYet: 'Chưa có em nào nộp bài.',
       photosOff: 'Chỗ lưu ảnh bài làm chưa bật, nên các em nộp bài viết trên giấy. Thầy cô vẫn ghi điểm ở đây được.',
-      badPoints: 'Điểm phải từ 0 đến điểm tối đa của câu, bước 0,25.', photoN: function (n) { return n + ' ảnh'; }
+      badPoints: 'Điểm phải từ 0 đến điểm tối đa của câu, bước 0,25.', photoN: function (n) { return n + ' ảnh'; },
+      legendEs: 'Câu tự luận: số là điểm thầy cô đã chấm, … là bài đã nộp ảnh đang chờ chấm.', legendNa: '– là câu không có trong bộ câu của em đó.',
+      waitLine: function (k) { return k + ' bài tự luận đang chờ thầy cô chấm.'; }
     } : {
       fuBtn: 'Follow-up for each student', fuH: 'Follow-up for each student',
       fuLead: 'Each student gets a few questions like the ones they got wrong: same lesson, same level, different numbers or wording. Students who got everything right get a few slightly harder ones. The class shares one code, and each student sees only their own set.',
@@ -114,7 +116,9 @@
       pen: { red: '✏️ Red pen', green: '✏️ Green pen', off: '✋ Scroll', undo: '↶ Undo', clear: 'Clear' },
       allDone: 'You have marked everything for this question. 🎉', photoErr: 'The photo did not load. Press ↻ to try again.', noneYet: 'No one has handed in yet.',
       photosOff: 'Photo storage is not switched on, so students hand in their written work on paper. You can still give points here.',
-      badPoints: 'Points go from 0 to the question\'s maximum, in steps of 0.25.', photoN: function (n) { return n + (n === 1 ? ' photo' : ' photos'); }
+      badPoints: 'Points go from 0 to the question\'s maximum, in steps of 0.25.', photoN: function (n) { return n + (n === 1 ? ' photo' : ' photos'); },
+      legendEs: 'Written questions: a number is the points you gave, … is work handed in with photos and waiting to be marked.', legendNa: '– means the question is not in that student\'s set.',
+      waitLine: function (k) { return k + (k === 1 ? ' written answer is' : ' written answers are') + ' waiting to be marked.'; }
     };
     var ERRS = vi ? { too_many_papers: 'Mỗi tài khoản lưu tối đa 300 đề.', no_paper: 'Không tìm thấy đề này.', bad_items: 'Đề có câu chưa đúng dạng. Thầy cô xem lại phần xem trước nhé.', bad_per: 'Bộ câu của từng em chưa đúng. Thầy cô thử lại nhé.', bad_points: 'Điểm phải từ 0 đến điểm tối đa của câu.', no_attempt: 'Em này chưa làm bài.' }
       : { too_many_papers: 'An account can keep up to 300 papers.', no_paper: 'That paper was not found.', bad_items: 'A question is not in the right form. Check the preview.', bad_per: 'Something is wrong with the students\' sets. Please try again.', bad_points: 'Points must be between 0 and the question\'s maximum.', no_attempt: 'This student has not started.' };
