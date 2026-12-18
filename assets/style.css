@@ -834,6 +834,20 @@ body.menu-open .install-bar { display: none; }
   .online-worksheet .worksheet-choice-list.columns-2 { grid-template-columns: 1fr; }
 }
 .library-source-print { display: none; }
+/* "Tải đề về máy" at the end of online practice papers (paperDownloadFooter in build.js, assets/paper-download.js; 18/12/2026) */
+.paper-dl { margin: 2.2em 0 1em; padding: 1.1em 1.2em 1em; border: 2px solid var(--lemon); border-radius: var(--r); background: var(--surface2); color: var(--ink); }
+.paper-dl h2 { margin: 0 0 .35em; font-size: 1.3rem; }
+.paper-dl p { margin: .4em 0; overflow-wrap: anywhere; }
+.paper-dl-actions { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin-top: .8em !important; }
+.paper-dl-actions .btn { margin: 0; white-space: normal; text-align: center; }
+.paper-dl-free { font-size: .9rem; color: var(--muted); }
+.paper-dl-note { font-weight: 600; }
+.paper-dl-out { margin-top: .6em; }
+.paper-dl .lm-doc-options, .paper-dl .lp-bar .lm-doc-footer-toggle, .paper-dl .lp-grp:has([data-lp="print"]), .paper-dl .lp-bar > [data-lp="print"] { display: none; }
+.lp-page .tq-opts p, .lp-page .tq-statements > div p, .lp-page .tq-ka p { display: inline; margin: 0; }
+.lp-page .lp-dl-key { margin-bottom: 1.6mm; }
+.lp-page .lp-dl-key p { margin: .4mm 0; }
+@media (max-width: 480px) { .paper-dl { padding: .9em .85em; border-radius: 14px; } .paper-dl-actions .btn { width: 100%; } }
 @media print {
   .library-source-details { display: none; }
   .library-source-print { display: block; }

@@ -863,6 +863,35 @@ function libraryPage(lang, bank) {
     .map((file) => isoDay(gitDate(file)))));
 }
 
+// "Tải đề về máy": the footer that invites a download at the end of every online practice paper (18/12/2026, chủ dự án:
+// "Tạo ra các bộ đề thi đăng web và đính chân trang kêu gọi tải về"). assets/paper-download.js turns the questions and
+// solutions on the page into A4 pages (PDF or Word, test and answers or test only), each page with the Lemonmath QR footer.
+const paperDownloadText = {
+  vi: {
+    h: 'Tải đề về máy, luyện trên giấy',
+    p: 'Ngồi vào bàn, bấm giờ và làm hết đề trên giấy như một buổi thi thật là cách luyện tốt nhất trước mỗi kì thi. Bạn tải đề về, in ra hoặc gửi cho bạn bè cùng luyện nhé. Đáp án và lời giải nằm ở các trang cuối để bạn tự chấm sau khi làm xong, mỗi trang có mã QR dẫn về đây.',
+    btn: '⬇ Tải đề về máy (PDF, Word)', more: 'Xem thêm đề trong Kho đề thi', free: 'Miễn phí, không cần đăng kí. File được tạo ngay trên máy của bạn.'
+  },
+  en: {
+    h: 'Download the paper and practise on paper',
+    p: 'Sitting down with a timer and working through the whole paper by hand, just like the real exam, is the best rehearsal there is. Download it, print it or send it to a friend to practise together. The answers and worked solutions are on the last pages so you can mark your own work afterwards, and every page has a QR code that leads back here.',
+    btn: '⬇ Download the paper (PDF, Word)', more: 'More papers in the past papers bank', free: 'Free, no sign-up. The file is made right on your device.'
+  }
+};
+function paperDownloadFooter(lang, d, sheet, title) {
+  if (sheet.loai !== 'de-luyen') return '';
+  const T = paperDownloadText[lang];
+  const bank = pastPaperTrack ? relDir(d, examTarget(lang, pastPaperTrack)) : '';
+  return `<section class="paper-dl no-print" id="tai-de" aria-labelledby="tai-de-h" data-title="${esc(title)}" data-file="${esc(sheet.slug)}"${sheet.phut ? ` data-minutes="${esc(sheet.phut)}"` : ''}>
+    <h2 id="tai-de-h">${esc(T.h)}</h2>
+    <p>${esc(T.p)}</p>
+    <p class="paper-dl-actions"><button type="button" class="btn" data-paper-open>${esc(T.btn)}</button>${bank ? ` <a class="btn btn-ghost" href="${bank}">${esc(T.more)}</a>` : ''}</p>
+    <p class="paper-dl-free">${esc(T.free)}</p>
+    <p class="paper-dl-note" role="status" hidden></p>
+    <div class="paper-dl-out" hidden></div>
+  </section>`;
+}
+
 function onlineWorksheetPage(lang, sheet, bank) {
   const d = onlineWorksheetDir(lang, sheet), alt = onlineWorksheetDir(other(lang), sheet);
   const library = relDir(d, libraryDir(lang));
@@ -881,9 +910,9 @@ function onlineWorksheetPage(lang, sheet, bank) {
     `<a class="btn btn-ghost" href="${esc(worksheetDownload(file))}" download>${esc(label)}</a>`);
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
     <header class="gradehead"><div><h1 class="paper-title" lang="${lang}">${esc(title)}</h1><p class="lead">${esc(lead)}</p></div></header>
-    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet, lang, bank)}`;
+    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet, lang, bank)}${paperDownloadFooter(lang, d, sheet, title)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
-    documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan }),
+    documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan, scripts: sheet.loai === 'de-luyen' ? ['assets/paper-download.js'] : [] }),
     isoDay(gitDate('data/library-online.json')));
 }
 
