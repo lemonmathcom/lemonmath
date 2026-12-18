@@ -31,13 +31,90 @@ button[type=submit]{width:100%;padding:14px}strong{color:#006457}footer{font-siz
 @media print{body{background:white;color:black;padding:0}nav,button,.screen,#score,section p{display:none}section{margin:22px 0;padding:15px}label:has(:checked),label{background:white;border:none}input{display:none}footer{break-inside:avoid}}
 `;
 
-module.exports = async function buildReview(out, analytics) {
-  const root = 'vi/on-hk1/';
+const reviewDir = 'vi/on-hk1';
+const examples = {
+  5: {
+    heading: 'Còn nước, sao không rót đầy thêm một chai?',
+    question: 'Có 2,9 lít nước và nhiều chai rỗng, mỗi chai đựng được 0,5 lít. Em rót đầy được nhiều nhất mấy chai?',
+    work: 'Năm chai cần 5 × 0,5 = 2,5 lít. Em còn 2,9 − 2,5 = 0,4 lít, ít hơn 0,5 lít. Vậy em chỉ rót đầy được <b>5 chai</b>. Dù 2,9 : 0,5 = 5,8, làm tròn lên sẽ tính cả một chai chưa đầy.',
+    next: 'Nếu vẫn có 2,9 lít nước nhưng mỗi chai chỉ đựng 0,4 lít thì sao?',
+    answer: 'Em rót đầy 7 chai vì 7 × 0,4 = 2,8 lít. Còn 0,1 lít, chưa đủ cho chai thứ tám.'
+  },
+  9: {
+    heading: 'Lấy căn sau khi bình phương có luôn được số ban đầu?',
+    question: 'Một bạn viết √((−7)²) = −7. Em có đồng ý không?',
+    work: 'Ta có (−7)² = 49. Cả 7 và −7 đều là nghiệm của phương trình x² = 49, nhưng kí hiệu √49 chỉ căn bậc hai số học, luôn không âm. Do đó √((−7)²) = |−7| = <b>7</b>.',
+    next: 'Tính √((3 − 8)²) + (3 − 8).',
+    answer: 'Vì 3 − 8 = −5 nên biểu thức bằng |−5| + (−5) = 5 − 5 = 0.'
+  },
+  12: {
+    heading: 'Tìm giá trị lớn nhất, em đã xét hai đầu mút chưa?',
+    question: 'Cho f(x) = x² − 4x trên [0; 5]. Chỉ giải phương trình f′(x) = 0 có đủ để tìm giá trị lớn nhất không?',
+    work: 'Hàm đa thức liên tục trên đoạn và có đạo hàm tại mọi điểm. Trong (0; 5), f′(x) = 2x − 4 chỉ bằng 0 tại x = 2. So sánh f(0) = 0, f(2) = −4 và f(5) = 5. Giá trị lớn nhất là <b>5 tại x = 5</b>. Nếu chỉ xét x = 2, em sẽ bỏ sót cả hai đầu mút.',
+    next: 'Nếu thu hẹp đoạn thành [0; 3], giá trị lớn nhất thay đổi thế nào?',
+    answer: 'So sánh f(0) = 0, f(2) = −4 và f(3) = −3. Giá trị lớn nhất bây giờ là 0 tại x = 0.'
+  }
+};
+
+function reviewHome(analytics, canonical) {
+  const title = 'Ôn Toán học kì I lớp 5, 9 và 12';
+  const description = 'Ôn số thập phân, căn bậc hai và khảo sát hàm số qua bài mẫu có lời giải. Mỗi lớp có 3 câu tự chấm trong khoảng 5 phút và phiếu in A4.';
+  const grades = Object.keys(lessons);
+  const sections = grades.map(grade => {
+    const [topic, lesson, name] = lessons[grade];
+    const ex = examples[grade];
+    return `<section id="lop-${grade}" aria-labelledby="q-${grade}">
+      <strong>Lớp ${grade} · ${topic}</strong>
+      <h2 id="q-${grade}">${ex.heading}</h2>
+      <p>${ex.question}</p>
+      <details><summary>Xem cách giải</summary>
+        <p>${ex.work}</p>
+        <p><b>Thử thêm.</b> ${ex.next}</p>
+        <details><summary>Đối chiếu câu mới</summary><p>${ex.answer}</p></details>
+      </details>
+      <div class="row"><a class="start" href="/${reviewDir}/${grade}/">Làm 3 câu lớp ${grade} →</a>
+      <a href="/vi/lop-${grade}/${lesson}/">Ôn lại bài · ${name}</a></div>
+    </section>`;
+  }).join('\n');
+  return `<!doctype html><html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title} · Bài tập có lời giải | Lemonmath</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonical}">
+<meta property="og:title" content="${title}"><meta property="og:description" content="${description}">
+<meta property="og:type" content="website"><meta property="og:url" content="${canonical}">
+<style>${style}
+body{line-height:1.55;max-width:760px}header{border-bottom:1px solid #c6d9ce;padding:6px 0 14px}
+header a:first-child{font-size:19px;text-decoration:none}h2{font-size:clamp(20px,4vw,24px);line-height:1.3;margin:8px 0}
+a{text-underline-offset:4px}section{padding:clamp(14px,4vw,24px);scroll-margin-top:12px;margin:18px 0}
+nav a{font-weight:bold}nav a:hover,nav a:focus-visible{background:#ffed93}
+details{background:#fff7d2;border-radius:10px;padding:0 14px;margin-bottom:16px}
+details details{background:#fffdf4;border:1px solid #e7d78b}details[open]{padding-bottom:12px}
+details p:last-child{margin-bottom:0}summary{cursor:pointer;padding:11px 0;font-weight:bold}
+.start{background:#005a4d;color:white;font-weight:600;text-decoration:none;border-radius:12px;padding:11px 15px}
+.row{gap:12px 20px}.row a:last-child{font-size:16px}footer{display:block}
+@media print{section p{display:block}.row,footer{display:none}}
+</style>${analytics}</head><body>
+<header><a href="/vi/">Lemonmath</a><a href="/vi/on-thi/">Ôn thi Toán</a></header>
+<main><h1>${title}</h1>
+<p>Chọn lớp, thử trả lời câu hỏi rồi mở cách giải. Em có thể làm thêm 3 câu tự chấm trong khoảng 5 phút mà không cần đăng nhập.</p>
+<nav aria-label="Chọn lớp">${grades.map(g=>`<a href="#lop-${g}">Lớp ${g}</a>`).join('')}</nav>
+${sections}
+${require('./hn18/render').available ? '<p><a href="/vi/on-hk1/ha-noi-2026/">Đề và đáp án Toán Hà Nội ngày 18/12/2026</a></p>' : ''}
+</main><footer><b>Dành cho thầy cô và bố mẹ</b>
+<p>Chọn “Làm 3 câu” ở lớp cần ôn rồi bấm “In phiếu”. Phiếu A4 có mã QR để học sinh tự kiểm tra. Điểm chỉ hiện trên máy làm bài.</p>
+<p>Mỗi lớp ôn một chủ đề. Các câu tự luyện không bao quát toàn bộ chương trình học kì I.</p>
+<a href="/vi/tim-buoc-sai/">Luyện tiếp · Tìm bước sai trong lời giải</a></footer></body></html>`;
+}
+
+module.exports = async function buildReview(out, analytics, siteUrl = 'https://lemonmath.com') {
+  const root = reviewDir + '/';
   function write(dir, html) {
     const dest = path.join(out, root, dir);
     fs.mkdirSync(dest, {recursive:true});
     fs.writeFileSync(path.join(dest,'index.html'), html);
   }
+  write('', reviewHome(analytics, siteUrl + '/' + root));
   for (const [grade,[topic,lesson,title,qs]] of Object.entries(lessons)) {
     const url = 'https://lemonmath.com/' + root + 'qr/' + grade + '/';
     const qr = await QR.toDataURL(url,{margin:4,width:196});
@@ -78,7 +155,8 @@ document.querySelector('#retry').onclick=()=>{quiz.reset();result.hidden=true;qu
 submit.disabled=false;
 </script>`));
       write(dir+'giai/',page(`<h2>Lời giải</h2>${qs.map(([q,opts,k,why],i)=>`<section>${i+1}. ${q}<h3>${'ABC'[k]}. ${opts[k]}</h3>${why}</section>`).join('')}<a href="../">Làm lại 3 câu</a>`,true));
-      if(grade==='9') write(channel,page(`<p>Chọn lớp để làm 3 câu trong khoảng 5 phút.</p><nav>${nav.replace('aria-current="page"','')}</nav>`,false,true));
+      if(channel && grade==='9') write(channel,page(`<p>Chọn lớp để làm 3 câu trong khoảng 5 phút.</p><nav>${nav.replace('aria-current="page"','')}</nav>`,false,true));
     }
   }
+  return reviewDir;
 };

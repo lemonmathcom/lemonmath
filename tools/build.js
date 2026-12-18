@@ -825,6 +825,7 @@ function examsPage(lang, intro) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.lead || intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions">' +
+    (lang === 'vi' ? '<a class="btn btn-ghost" href="' + relDir(d, 'vi/on-hk1') + '">Ôn học kì I · Lớp 5, 9, 12</a> ' : '') +
     '<a class="btn" href="' + relDir(d, diagnosticDir(lang)) + '">' + (lang === 'vi' ? 'Làm đề chẩn đoán · 12 câu' : 'Try the 12-question skills check') + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a> ' +
@@ -2839,8 +2840,9 @@ async function main() {
   slimPages(); // before writePwa: offline packs measure and hash the pages as they will be served
   await fullTextSearch();
   writePwa();
+  const reviewDir = await require('./hk1')(OUT, ANALYTICS, site.url);
+  urls.push({lang: 'vi', dir: reviewDir, altDir: null});
   writeSitemap();
-  await require('./hk1')(OUT, ANALYTICS);
   require('./hn18/render')(OUT, ANALYTICS);
   const size = sizeFuse();
   report();
