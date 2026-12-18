@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.request import urlopen
 from urllib.parse import urlsplit
 from PIL import Image, ImageOps
-from find import discover, eligible, get, media, norm, now, safe
+from find import bom, discover, eligible, get, media, norm, now, safe
 
 Image.MAX_IMAGE_PIXELS=16000000
 def pages(link):
@@ -69,18 +69,25 @@ def validate(g,ids,answers):
         if g==12:
             require(re.fullmatch({'I':r'[ABCD]','II':r'[ĐS]{4}','III':r'-?\d+(?:,\d+)?'}[label.split('.')[0]],a))
 
-def solve(g,code,n,imgs,other,key):
+def solve(g,code,n,imgs,other,key,draft=None):
     ids=labels(g,n)
     style='For multiple choice give only capital letter. For true/false give four characters Đ or S in order, no spaces. Numeric answers use decimal comma. For written questions give every subpart in order separated by "; ", no explanations or units unless required, use plain Unicode math. '
     task=f'Grade {g}, code {code or "none"}. Questions in printed order {ids}. '+style
-    a=ask(A,task+'Solve from scratch. Write concise Vietnamese for students. Include relevant values, refer to linked original for diagrams. Return {"rows":[{"id":"question id","question":"tóm tắt đề bằng lời riêng","solution":"các bước giải ngắn gọn, đầy đủ mọi ý","answer":"final"}]} in order. No HTML, Markdown or dollar signs.',imgs,9400)
-    rows=a['rows']
+    if draft:
+        require(draft['code']==code and draft['grade']==g and draft['count']==n and len(draft['questions'])==n)
+        rows=[dict(id=i,question=r['question'],answer=r['answer'],solution=r['solution']) for i,r in zip(ids,draft['questions'])]
+    else:
+        a=ask(A,task+'Solve from scratch. Write detailed Vietnamese explanations for students. Include relevant values, refer to linked original for diagrams. Return {"rows":[{"id":"question id","question":"tóm tắt đề bằng lời riêng","solution":"trình bày từng bước, công thức, phép tính, kết luận đầy đủ mọi ý","answer":"final"}]} in order. No HTML, Markdown or dollar signs.',imgs,9400)
+        rows=a['rows']
     require([r['id'] for r in rows]==ids)
     answers=[r['answer'] for r in rows]
     validate(g,ids,answers)
     def compare(data):
         validate(g,ids,data)
         require(all(x.strip()==y.strip() for x,y in zip(answers,data)))
+    if draft:
+        independent=ask(A,task+'Solve each question independently, verify every subpart. Return {"answers":["final answer per question in order"]}.',imgs,2600,38)
+        compare(independent['answers'])
     b=ask(B,task+'Independently calculate and verify by substitution or another method. Reject unless all questions are legible and fully solved. Return {"answers":["final answer per question in order"]}.',other,2600,73)
     compare(b['answers'])
     if key:
@@ -116,11 +123,13 @@ def run(g,until):
                 verified[u]=(code,n,pp,kk,digest)
             except Exception as e:
                 print('Source held',type(e).__name__,flush=True)
+        draft=bom(g)
         for u,(code,n,pp,kk,digest) in verified.items():
             domain=lambda x:'.'.join(urlsplit(x).hostname.split('.')[-2:])
             second=next((v for v,(c,m,p,k,h) in verified.items() if (c,m)==(code,n) and domain(v)!=domain(u)),None)
             if not kk and not second: continue
-            token=(u,digest,second,verified[second][4] if second else None)
+            candidate=draft if draft and draft['code']==code and u in draft['links'] and draft['count']==n else None
+            token=(u,digest,second,verified[second][4] if second else None,json.dumps(candidate,sort_keys=True))
             if token in tried: continue
             tried.add(token)
             try:
@@ -128,7 +137,14 @@ def run(g,until):
                 if second and other!=pp:
                     check=ask(B,f'First {len(pp)} images are paper A, remaining images are paper B. Verify every question, number, option order, code and diagram is identical. Return {{"identical":true}} only if all match.',pp+other,120)
                     require(check['identical'] is True)
-                rows=solve(g,code,n,pp,other,kk)
+                try:
+                    rows=solve(g,code,n,pp,other,kk,candidate)
+                except (KeyError,TypeError,ValueError):
+                    if not candidate: raise
+                    print('Claude draft held, checking separate solution',flush=True)
+                    candidate=None
+                    rows=solve(g,code,n,pp,other,kk)
+                print('Verified draft from Claude' if candidate else 'Verified independent draft',flush=True)
                 require(eligible(g,now()))
                 data=dict(grade=g,code=code,questions=rows,count=n,links=[u]+([second] if second else []),
                           updated=now().isoformat(timespec='seconds'),sourceChecked=True,keyCompared=bool(kk))
@@ -136,8 +152,8 @@ def run(g,until):
                 print('Verified',g,n,flush=True)
                 return
             except Exception as e: print('Answers held',type(e).__name__,flush=True)
-        if now().timestamp()+300>=until: break
-        time.sleep(300)
+        if now().timestamp()+180>=until: break
+        time.sleep(180)
         links=discover([g])[g]
     print('No complete verified paper')
 
