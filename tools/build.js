@@ -24,6 +24,7 @@ const katex = require('../assets/tex-style.js').patch(require('katex')); // SGK 
 const { marked } = require('marked');
 const { render, esc, parseQuiz, optCols } = require('./render.js');
 const { renderMiniTests } = require('./lesson-mini-tests.js');
+const recovery = require('./recovery');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
@@ -2396,15 +2397,6 @@ function searchIndex(lang) {
   fs.writeFileSync(path.join(OUT, LANG[lang].prefix, 'search-index.json'), JSON.stringify(rows));
 }
 
-function notFoundHtml() {
-  return '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
-    '<title>Page not found · Không tìm thấy trang | ' + esc(site.name) + '</title>\n<meta name="robots" content="noindex">\n<style>\n' +
-    'body{margin:0;min-height:100vh;display:grid;place-items:center;font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#FFFBEA;color:#2B2A33;text-align:center;padding:24px}\n' +
-    'a{color:#B45309;font-weight:800}h1{font-size:2rem;margin:.2em 0}p{margin:.4em 0}svg{width:120px;height:120px}\n@media (prefers-color-scheme:dark){body{background:#17161C;color:#F4F1E8}a{color:#FDBA74}}\n</style>\n</head>\n<body>\n<main>\n' +
-    mascot({ mood: 'wow' }) + '\n<h1>Oops! Page not found</h1>\n<p>Sorry, we could not find that page. <a href="/">Go to the Lemonmath home page</a>.</p>\n' +
-    '<h1>Ôi! Không tìm thấy trang</h1>\n<p>Rất tiếc, trang này không tồn tại. <a href="/vi/">Về trang chủ Lemonmath</a>.</p>\n</main>\n</body>\n</html>\n';
-}
-
 /* ------------------------------------------------------------------ */
 /* Static files                                                        */
 /* ------------------------------------------------------------------ */
@@ -2510,18 +2502,6 @@ function copyAssets() {
 /* Install as an app (PWA): manifest, offline page, service worker     */
 /* ------------------------------------------------------------------ */
 
-function offlineHtml() {
-  return '<!doctype html>\n<html lang="vi">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
-    '<title>Không có mạng · Offline | ' + esc(site.name) + '</title>\n<meta name="robots" content="noindex">\n<style>\n' +
-    'body{margin:0;min-height:100vh;display:grid;place-items:center;font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#FFFBEA;color:#2B2A33;text-align:center;padding:24px}\n' +
-    'a,button{color:#B45309;font:inherit;font-weight:800}button{background:#FFD43B;color:#2B2A33;border:2px solid #2B2A33;border-radius:999px;padding:8px 22px;cursor:pointer;margin:.6em 0}h1{font-size:1.7rem;margin:.2em 0}p{margin:.4em 0}svg{width:120px;height:120px}hr{border:0;border-top:2px dashed #EFE6B8;margin:1.2em auto;width:60%}\n@media (prefers-color-scheme:dark){body{background:#17161C;color:#F4F1E8}a{color:#FDBA74}hr{border-color:#3A3647}}\n</style>\n</head>\n<body>\n<main>\n' +
-    mascot({ mood: 'wow' }) + '\n<h1>Bạn đang không có mạng</h1>\n<p>Trang này chưa được lưu trên máy. Những bài bạn đã mở trước đó vẫn đọc lại được.</p>\n<p><a href="/vi/">Về trang chủ Lemonmath</a></p>\n' +
-    '<hr>\n<h1 lang="en">You are offline</h1>\n<p lang="en">This page has not been saved on your device yet. Lessons you opened before can still be read.</p>\n<p lang="en"><a href="/">Go to the Lemonmath home page</a></p>\n' +
-    '<p><button type="button" onclick="location.reload()">Thử lại · Try again</button></p>\n' +
-    '<div id="saved" hidden><hr>\n<h1>Bài đã tải về máy · Saved on this device</h1>\n<p id="saved-list"></p></div>\n' +
-    '<script>(function(){try{var m=JSON.parse(localStorage.getItem("lm-off")||"{}"),k=Object.keys(m),h="";k.forEach(function(x){if(m[x]&&m[x].u){var a=document.createElement("a");a.href=m[x].u;a.textContent=m[x].t||x;h+=a.outerHTML+"<br>"}});if(h){document.getElementById("saved-list").innerHTML=h;document.getElementById("saved").hidden=false}}catch(e){}})()</script>\n</main>\n</body>\n</html>\n';
-}
-
 const T_ch = (lang, ch) => UI[lang].chapterN(ch.number) + ': ' + ch[lang];
 function writePwa() {
   const icons = [
@@ -2544,7 +2524,7 @@ function writePwa() {
     };
     fs.writeFileSync(path.join(OUT, LANG[lang].prefix, 'manifest.webmanifest'), JSON.stringify(m, null, 1));
   });
-  fs.writeFileSync(path.join(OUT, 'offline.html'), offlineHtml());
+  fs.writeFileSync(path.join(OUT, 'offline.html'), recovery(site.name, true));
 
   /*
    * Offline packs. For every language and every grade (or exam track) that has lessons:
@@ -2859,7 +2839,7 @@ async function main() {
     searchIndex(lang);
   });
 
-  fs.writeFileSync(path.join(OUT, '404.html'), notFoundHtml());
+  fs.writeFileSync(path.join(OUT, '404.html'), recovery(site.name, false));
   writeDocumentLinks();
   slimPages(); // before writePwa: offline packs measure and hash the pages as they will be served
   await fullTextSearch();
