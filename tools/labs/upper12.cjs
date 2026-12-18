@@ -18,7 +18,7 @@ const peak=(title,item,unit,goal,c,vals=levels)=>L(title,`Trong mô hình ${item
  const f=x=>c+2*a*x-x*x;
  return [plot(f,6,a),`Đọc x từ trái sang phải. Độ cao đường cong biểu diễn ${unit}. Mốc cam nằm ở đỉnh.`,
  `Khi a = ${a}, lấy đạo hàm theo x được y′ = ${2*a} − 2x. Giải y′ = 0 được x = ${a}.`,
- `Trước ${a}, đạo hàm dương nên y tăng. Sau ${a}, đạo hàm âm nên y giảm. Đỉnh có giá trị ${c} + ${a}² = ${f(a)}.`,
+ `Khi 0 < x < ${a}, đạo hàm dương nên y tăng. Khi ${a} < x < 6, đạo hàm âm nên y giảm. Đỉnh có giá trị ${c} + ${a}² = ${f(a)}.`,
  `Hai đầu có giá trị ${f(0)} và ${f(6)}. Chọn x = ${a} để đạt mức cao nhất ${f(a)}, đúng chỗ đường cong đổi chiều.`];
 });
 const cost=(title,thing,unit,vals)=>L(title,`Mô hình ${thing} có chi phí C(x) = x + a/x điểm với x > 0. Nên chọn ${unit} x thế nào để chi phí nhỏ nhất?`,'Hệ số a',vals,a=>{
@@ -38,7 +38,7 @@ const curve=(t,obj,unit,vals)=>L(t,`Trong mô phỏng ${obj}, độ cao so với
  'Đạo hàm dương bên ngoài hai nghiệm và âm ở giữa. Đường đi lên tới −1, đi xuống tới 1 rồi lại đi lên.',
  `Tại −1, độ cao đạt cực đại ${N(2*a)} ${unit}. Tại 1, cực tiểu là −${N(2*a)} ${unit}. Chênh lệch hai mức là ${N(4*a)} ${unit}.`]);
 function move(t,obj,w,d,vals,mode) {
- return L(t,`${obj} đi từ O theo ba hướng vuông góc. Đi sang phải ${w} m, tiến ${d} m rồi lên cao h mét. ${mode===0?'Cách điểm đầu bao xa theo đường thẳng?':mode===1?'Tọa độ cuối và hình chiếu xuống sàn là gì?':'Cần vectơ nào để về thẳng O?'}`,'Độ cao h',vals,h=>{
+ return L(t,`${obj} đi từ O theo ba hướng đôi một vuông góc. Chọn chiều dương của các trục Ox, Oy, Oz lần lượt là sang phải, tiến về trước và lên trên. Đi sang phải ${w} m, tiến ${d} m rồi lên cao h mét. ${mode===0?'Cách điểm đầu bao xa theo đường thẳng?':mode===1?'Tọa độ cuối và hình chiếu xuống sàn là gì?':'Cần vectơ nào để về thẳng O?'}`,'Độ cao h',vals,h=>{
  const l=w*w+d*d+h*h;return [V(w,d,h),`Chọn gốc ở góc trước bên trái phía dưới. Ba cạnh biểu diễn ba độ dịch chuyển. Điểm cuối là góc đối diện phía trên.`,
  `Lần lượt chọn Ox sang phải, Oy hướng vào trong, Oz hướng lên. Các độ dời cộng lại thành (${w}; ${d}; ${h}).`,
  mode===0?`Trên sàn, bình phương khoảng cách là ${w}² + ${d}² = ${w*w+d*d}. Cộng thêm ${h}² theo chiều đứng được ${l}.`:mode===1?`Hạ điểm cuối thẳng xuống sàn. Hoành độ và tung độ giữ nguyên, chỉ cao độ giảm từ ${h} xuống 0.`:`Đảo chiều từng thành phần. Vectơ trở về là (−${w}; −${d}; −${h}).`,
@@ -59,11 +59,11 @@ const primitive=(t,obj,rate,unit,vals)=>L(t,`${obj} có sẵn a ${unit}. Mỗi p
  `Tìm một hàm có đạo hàm 2t + ${rate}. Ta có F(t) = t² + ${rate}t + C.`,
  `Thế t = 0 ta được F(0) = C = ${a}. Vì thế F(3) = 9 + ${3*rate} + ${a} = ${9+3*rate+a}.`,
  `Ghi tổng ${9+3*rate+a} ${unit}. Riêng phần bổ sung là ${9+3*rate} ${unit}. Thử đổi a để kiểm tra phần bổ sung không đổi.`]);
-const integral=(t,obj,unit,clock,k,base,vals)=>L(t,`${obj} thay đổi theo r(t) = ${base} + ${k}t ${unit}/${clock}. Tính tổng lượng tích lũy từ lúc bắt đầu tới thời điểm đã chọn.`,'Thời gian',vals,x=>{
+const integral=(t,obj,unit,clock,k,base,vals)=>L(t,`${obj} thay đổi theo r(t) = ${base?base+" + ":""}${k===1?"":k}t ${unit}/${clock}. Tính tổng lượng tích lũy từ lúc bắt đầu tới thời điểm đã chọn.`,'Thời gian',vals,x=>{
  const y=base*x+k*x*x/2;
  return [plot(z=>base+k*z,Math.max(...vals),x),`Trục ngang là ${clock}. Từ 0 tới chấm cam, phần dưới đồ thị tốc độ cho biết tổng lượng.`,
  `Chia thời gian thành những khoảng rất ngắn. Cộng tốc độ nhân độ dài từng khoảng dẫn đến tích phân của r từ 0 đến ${x}.`,
- `Một nguyên hàm là F(t) = ${base}t + ${N(k/2)}t². Hiệu F(${x}) − F(0) = ${N(base*x)} + ${N(k*x*x/2)} = ${N(y)} ${unit}.`,
+ `Một nguyên hàm là F(t) = ${base?base+"t + ":""}${k===2?"":N(k/2)}t². Hiệu F(${x}) − F(0) = ${N(base*x)} + ${N(k*x*x/2)} = ${N(y)} ${unit}.`,
  `Kiểm tra bằng tốc độ trung bình vì tốc độ tăng đều. Lấy (${base} + ${N(base+k*x)})/2 nhân ${x}, em cũng được ${N(y)} ${unit}.`];},' '+clock);
 const area=(t,obj,u,vals)=>L(t,`${obj} nằm giữa y = ax và y = x² trên đoạn từ 0 tới a. Hai trục tính bằng ${u}. Diện tích cần phủ là bao nhiêu?`,'Chọn a',vals,a=>{
  const ratio=a/Math.max(...vals), w=240*ratio, h=127*ratio**2;
@@ -97,7 +97,7 @@ const sphere=(t,obj,z,d,vals)=>L(t,`Trong trò chơi, ${obj} tác động trong 
 const cond=(t,group,n,feature,vals)=>L(t,`Chọn ngẫu nhiên một bạn trong trường. Biết bạn thuộc nhóm ${group} gồm ${n} người. Xác suất bạn đó ${feature} là bao nhiêu?`,'Số bạn trong nhóm thỏa điều kiện',vals,x=>[
  ['dots',x,n-x,'dot'],`Mỗi chấm là một thành viên. ${x} chấm xanh thỏa yêu cầu, ${n-x} chấm cam còn lại không thỏa.`,
  `Vì đã biết nhóm, ta chỉ đếm trong ${n} bạn. Những bạn ngoài nhóm không còn là khả năng được chọn.`,
- `Xác suất có điều kiện bằng số bạn vừa thuộc nhóm vừa ${feature}, chia cho tổng thành viên. Ta được ${x}/${n} = ${N(100*x/n)}%.`,
+ `Xác suất có điều kiện bằng số bạn vừa thuộc nhóm vừa ${feature}, chia cho tổng thành viên. Ta được ${x}/${n} ${100*x%n?"≈":"="} ${N(100*x/n)}%.`,
  `Kiểm tra phần còn lại bằng ${n-x}/${n}. Hai phần cộng thành 1. Không thể dùng tỉ lệ này cho toàn trường nếu chưa có thêm dữ liệu.`]);
 const bayes=(t,a,b,item,p,q)=>L(t,`Trong 100 sản phẩm, ${a} chiếm x%, còn lại do ${b}. Tỉ lệ ${item} lần lượt là ${p}% và ${q}%. Chọn ngẫu nhiên một sản phẩm đã biết ${item}. Xác suất đến từ ${a} là bao nhiêu?`,'Tỉ lệ của nguồn đầu',[20,40,60],x=>{
  const u=x*p/100,v=(100-x)*q/100;return [B([u,v],'Nguồn 1','Nguồn 2'),`Hai cột chỉ đếm sản phẩm ${item}. Nguồn 1 là ${a}, nguồn 2 là ${b}.`,

@@ -54,7 +54,7 @@ function calc(t,q,c,A,B,minus,unit,done,why,labels=['Ban đầu','Thay đổi'])
   else if(a<20&&minus&&r<10)steps=[`Bớt ${a-10} để còn 10. Cần bớt tiếp ${b} − ${a-10} = ${b-a+10}.`,`Còn lại 10 − ${b-a+10} = ${r}.`];
   else if(a<10&&r>10&&!minus)steps=[`Từ ${a} cần thêm ${10-a} để được 10. Tách ${b} thành ${10-a} và ${r-10}.`,`Gộp phần còn lại với 10, được 10 + ${r-10} = ${r}.`];
   else steps=arithmetic(a,b,minus);
-  return [`${num(b)} ${unit}`,drawing,`${labels[0]} có ${num(a)} ${unit}. ${labels[1]} có ${num(b)} ${unit}.`,why,...steps,`${num(a)} ${op} ${num(b)} = ${num(r)}. ${done(num(r),b)}`];
+  return [`${num(b)} ${unit}`,drawing,`Quan sát hình từ trái sang phải. Nhóm đầu có ${num(a)} ${unit}, nhóm tiếp theo có ${num(b)} ${unit}.`,why,...steps,`${num(a)} ${op} ${num(b)} = ${num(r)}. ${done(num(r),b)}`];
  });
 }
 function table(t,q,c,vals,k,unit,group,success,divide=false){
@@ -62,7 +62,7 @@ function table(t,q,c,vals,k,unit,group,success,divide=false){
   const total=n*k, items=Array.from({length:n},(_,i)=>k*(i+1));
   const label=divide?`${total} ${unit}`:`${n} ${group}`;
   return [label,['grid',k,n,total],`Mỗi ô thay cho một ${unit}. Mỗi hàng là một ${group} gồm ${k} ${unit}. ${divide?'Có tất cả '+total+' '+unit:'Có '+n+' '+group}.`,
-    divide?`Tìm xem ${total} ${unit} xếp được mấy nhóm, mỗi nhóm ${k} ${unit}.`:`Các nhóm đều nhau. Em lấy ${k} lặp lại ${n} lần.`,
+    divide?`Tìm xem ${total} ${unit} xếp được mấy nhóm, mỗi nhóm ${k} ${unit}.`:`Các nhóm đều nhau. Mỗi hàng có ${k} ô. Em cộng ${k} với chính nó cho đủ ${n} số hạng.`,
     `Đếm theo từng hàng, em được ${items.join(', ')}. ${k} × ${n} = ${total}.`,
     divide?`Từ phép nhân, suy ra ${total} ÷ ${k} = ${n}. ${success(n,total)}`:success(n,total)
   ];

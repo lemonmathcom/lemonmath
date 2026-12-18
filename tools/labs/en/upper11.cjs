@@ -68,7 +68,7 @@ const later11=[
   `The derivative of 1/x is −1/x² and that of a constant is 0. So C′(${x}) = −${a}/${x}² ≈ −${N(a/x**2)}.`,
   `For one more item, the derivative predicts a fall of about ${N(a/x**2)} thousand VND per item. Direct subtraction gives a fall of about ${N(a/x-a/(x+1))} thousand VND.`]))],
 ()=>[
- ...[['An on-screen train','train',2,1],['A slider on a rail','slider',1,4]].map(([t,obj,a,b])=>L(t,`The model gives the position of a ${obj} as s(t) = ${a}t³ + ${b}t metres after t seconds. What is its acceleration at your chosen time?`,'Time',seq,x=>[
+ ...[['An on-screen train','train',2,1],['A slider on a rail','slider',1,4]].map(([t,obj,a,b])=>L(t,`The model gives the position of a ${obj} as s(t) = ${a===1?"":a}t³ + ${b===1?"":b}t metres after t seconds. What is its acceleration at your chosen time?`,'Time',seq,x=>[
   plot(z=>3*a*z*z+b,4,x),'The graph shows velocity against time. Its slope at the orange point gives acceleration.',
   `Differentiate position once to find velocity. v(t) = ${3*a}t² + ${b} metres per second.`,
   `Differentiate again to get a(t) = ${6*a}t. At t = ${x}, the acceleration is ${6*a*x} m/s².`,
@@ -79,9 +79,9 @@ const later11=[
   'Move both direction vectors to the same origin without rotating them. They make a 90° angle if their dot product is zero.',
   `Compute 3 × (${k}) + 0 × 3 + 0 × 0 = ${3*k}.`,
   `The directions are ${k===0?'perpendicular because the product is 0':'not perpendicular. Set k to 0 to correct the angle'}. We can compare directions even when the lines do not meet.`]);
- return [q('Camera rail','A ceiling rail runs across a room. A line on the floor moves k squares along the rail’s direction for every 3 squares forward. Are their directions perpendicular?'),q('Flight over a pitch','A toy plane flies level above a pitch marked with an eastward line. Its flight takes it k metres east and 3 metres north. Negative k means west. Is its direction perpendicular to the line?')];},
+ return [q('Camera rail','A ceiling rail runs across a room. A line on the floor moves k squares along the rail’s direction for every 3 squares forward. Forward is perpendicular to the rail. Are their directions perpendicular?'),q('Flight over a pitch','A toy plane flies level above a pitch marked with an eastward line. Its flight takes it k metres east and 3 metres north. Negative k means west. Is its direction perpendicular to the line?')];},
 ()=>[
- ...[['Model flagpole','flagpole',3],['A display stand','lamp post',4]].map(([t,obj,k])=>L(t,`A model ${obj} is ${k} cm long. At its foot O it is perpendicular to one line on the ground. Choose M on a second ground line crossing the first at O. How far must the top S be from M for the post to be perpendicular to the ground?`,'Distance OM',range.map(x=>x*k),x=>{
+ ...[['Model flagpole','flagpole',3],['A display stand','lamp post',4]].map(([t,obj,k])=>L(t,`A model ${obj} is ${k} cm long. At its foot O it is perpendicular to one line on the ground. Choose a point M other than O on a second ground line that crosses the first at O. How far must the top S be from M for the post to be perpendicular to the ground?`,'Distance OM',range.map(x=>x*k),x=>{
   const d=Math.hypot(k,x);return [T(x,k),`The cross-section shows the upright post and the second line. The perpendicular sides are ${x} cm and ${k} cm.`,
   'Check that the post is perpendicular to two intersecting lines in the ground plane. The first is known, so test angle SOM.',
   `By Pythagoras, SM² = ${k}² + ${x}² = ${k*k+x*x}. So SM = √${k*k+x*x} ≈ ${N(d)} cm.`,
@@ -117,7 +117,7 @@ const later11=[
   `There ${k===4?"are":"is"} ${Math.floor(k/2)} even ${k===4?"numbers":"number"} in the intersection. Compare P(A ∩ B) = ${Math.floor(k/2)}/${n} with P(A) × P(B) = ${k}/${2*n}.`,
   `The probabilities ${k%2?'differ so A and B are dependent':'match so A and B are independent'}. Knowing the number lies in the shaded region ${k%2?'changes':'does not change'} the chance of an even number.`]))],
 ()=>[
- ...[['A book fair stall','buy a storybook','buy a pen',16,12],['Music rehearsals','come on Saturday','come on Sunday',20,10]].map(([t,u,v,a,b])=>L(t,`Among 40 pupils, ${a} ${u} and ${b} ${v}. Choose a pupil at random. What is the probability they do at least one of these activities?`,'Pupils doing both',even,x=>[
+ ...[['A book fair stall','buy a storybook','buy a pen',16,12],['Music rehearsals','come on Saturday','come on Sunday',20,10]].map(([t,u,v,a,b])=>L(t,`Among 40 pupils, ${a} ${u} and ${b} ${v}. Choose a pupil at random. What is the probability they ${u==="buy a storybook"?"receive a bookmark":"attend at least one rehearsal"}?`,'Pupils doing both',even,x=>[
   B([a-x,x,b-x,40-a-b+x],'A only','Both','B only','Neither'),`Activity A is “${u}” and B is “${v}”. Each pupil belongs to exactly one bar.`,
   `Adding ${a} and ${b} counts ${x} pupils twice. Subtract the overlap once.`,
   `The count is ${a} + ${b} − ${x} = ${a+b-x}. The probability is ${a+b-x}/40 = ${N((a+b-x)*2.5)}%.`,

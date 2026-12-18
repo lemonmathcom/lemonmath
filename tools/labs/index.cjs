@@ -30,13 +30,22 @@ function geometry(d) {
   return d;
 }
 
+const openings = require('./openings.json');
+function withOpening(id, pair, lang) {
+  if (!openings[id]) return pair;
+  return pair.map((item, k) => ({
+    ...item,
+    question: openings[id][k][lang] + ' ' + item.question
+  }));
+}
+
 function cases(id, lang = 'vi') {
   const [g,i] = byLesson.get(id);
   const pair = g <= 3 || g === 10 ? primary(g,i,id) :
     g <= 6 ? middle(g,i,id) : g <= 9 ? secondary(g,i,id) :
     g === 11 ? (i < 17 ? early11(i) : late11(i)) : final(i);
   if (pair.length !== 2) throw new Error('Missing experiments for '+id);
-  if (lang === 'vi') return pair;
+  if (lang === 'vi') return withOpening(id, pair, lang);
   if (lang !== 'en') throw new Error('Unsupported lesson language: ' + lang);
   const translated = englishPair(g, i, id);
   if (translated.length !== pair.length) throw new Error('Missing English simulations for ' + id);
@@ -52,7 +61,7 @@ function cases(id, lang = 'vi') {
       else if (!['svg','flow'].includes(drawing[0])) frame.drawing = drawing;
     }
   }
-  return translated;
+  return withOpening(id, translated, lang);
 }
 
 function lab(item, k, lang) {

@@ -87,3 +87,19 @@ test('English decimal points and group membership appear in the worked solutions
   assert.match(diagram(['circle', 1.5], [['circle',1.5]], 'en'), />1\.5</);
   assert.match(diagram(['circle', 1.5], [['circle',1.5]], 'vi'), />1,5</);
 });
+
+test('bilingual openings use valid lesson slots and appear once per story', () => {
+  const openings = require('../labs/openings.json');
+  for (const [id, pair] of Object.entries(openings)) {
+    assert.ok(ids.flat().includes(id), id);
+    assert.equal(pair.length, 2);
+    for (const lang of ['vi', 'en']) {
+      const stories = labs.cases(id, lang);
+      pair.forEach((entry, i) => {
+        const intro = entry[lang];
+        assert.ok(intro && stories[i].question.startsWith(intro + ' '), id);
+        assert.equal(stories[i].question.split(intro).length, 2, id);
+      });
+    }
+  }
+});

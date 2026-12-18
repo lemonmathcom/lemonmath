@@ -62,13 +62,13 @@ const later11=[
  lift('Tốc độ xe đồ chơi','Trên đường thẳng, xe đi được f(t) = 2t² + 3t mét sau t giây. Đồng hồ vận tốc chỉ bao nhiêu ở mốc em chọn?',2,3,'quãng đường','m/s',seq),
  lift('Máy cuộn chỉ','Sau t phút, máy đã cuộn f(t) = t² + 5t mét chỉ. Ngay tại mốc t, máy đang cuộn nhanh thế nào?',1,5,'chiều dài','m/phút',even)],
 ()=>[
- ...[['In thiệp','in thiệp',120,3],['Đóng huy hiệu','đóng huy hiệu',60,5]].map(([t,job,a,b])=>L(t,`Chi phí ${job} gồm ${a} nghìn tiền chuẩn bị và ${b} nghìn mỗi chiếc. Chi phí trung bình mỗi chiếc biến đổi nhanh thế nào ở quy mô x?`,'Số chiếc x',[10,20,30],x=>[
+ ...[['In thiệp','in thiệp',120,3],['Đóng huy hiệu','đóng huy hiệu',60,5]].map(([t,job,a,b])=>L(t,`Chi phí ${job} gồm ${a} nghìn đồng tiền chuẩn bị và ${b} nghìn đồng mỗi chiếc. Chi phí trung bình mỗi chiếc biến đổi nhanh thế nào ở quy mô x?`,'Số chiếc x',[10,20,30],x=>[
   plot(z=>a/z+b,35,x,5),`Trục ngang là số chiếc, trục đứng là chi phí trung bình tính bằng nghìn đồng. Ta dùng mô hình liên tục để ước tính.`,
   `Chia tổng chi phí cho x. Ta được C(x) = (${a} + ${b}x)/x = ${a}/x + ${b}.`,
   `Đạo hàm của 1/x là −1/x², của hằng số là 0. Vậy C′(${x}) = −${a}/${x}² ≈ −${N(a/x**2)}.`,
-  `Ở quy mô này, thêm một chiếc làm giá trung bình giảm khoảng ${N(a/x**2)} nghìn đồng theo đạo hàm. Mức giảm chính xác là ${N(a/x-a/(x+1))} nghìn đồng.`]))],
+  `Ở quy mô này, thêm một chiếc làm giá trung bình giảm khoảng ${N(a/x**2)} nghìn đồng theo đạo hàm. Tính trực tiếp rồi làm tròn, ta được mức giảm khoảng ${N(a/x-a/(x+1))} nghìn đồng.`]))],
 ()=>[
- ...[['Tàu trên màn hình','tàu',2,1],['Con trượt trên ray','con trượt',1,4]].map(([t,obj,a,b])=>L(t,`Trong mô phỏng, vị trí ${obj} là s(t) = ${a}t³ + ${b}t mét, t tính bằng giây. Gia tốc ở mốc em chọn bằng bao nhiêu?`,'Thời điểm',seq,x=>[
+ ...[['Tàu trên màn hình','tàu',2,1],['Con trượt trên ray','con trượt',1,4]].map(([t,obj,a,b])=>L(t,`Trong mô phỏng, vị trí ${obj} là s(t) = ${a===1?"":a}t³ + ${b===1?"":b}t mét, t tính bằng giây. Gia tốc ở mốc em chọn bằng bao nhiêu?`,'Thời điểm',seq,x=>[
   plot(z=>3*a*z*z+b,4,x),`Hình vẽ vận tốc theo thời gian. Độ dốc tại điểm cam cho biết gia tốc.`,
   `Lấy đạo hàm vị trí lần thứ nhất, ta có v(t) = ${3*a}t² + ${b} mét mỗi giây.`,
   `Đạo hàm lần nữa cho gia tốc a(t) = ${6*a}t. Thế t = ${x}, được ${6*a*x} m/s².`,
@@ -79,9 +79,9 @@ const later11=[
   'Tịnh tiến hai hướng về cùng gốc mà không xoay chúng. Hai đường có góc 90° khi tích vô hướng bằng 0.',
   `Tính 3 × (${k}) + 0 × 3 + 0 × 0 = ${3*k}.`,
   `Hai hướng ${k===0?'vuông góc vì tích bằng 0':'chưa vuông góc. Đưa k về 0 để chỉnh lại góc'}. Điều này không đòi hỏi hai đường phải cắt nhau.`]);
- return [q('Ray máy quay','Ray trên trần chạy dọc gian phòng. Đường kẻ dưới sàn lệch ngang k ô khi đi 3 ô về trước. Hai hướng có vuông góc không?'),q('Đường bay qua sân','Máy bay đồ chơi bay ngang trên vạch sân hướng đông. Dịch điểm đến về đông k mét (k âm nghĩa là đi về tây) và về bắc 3 mét so với điểm đầu. Hướng bay có vuông góc vạch sân không?')];},
+ return [q('Ray máy quay','Ray trên trần chạy ngang từ trái sang phải. Đường kẻ dưới sàn lệch ngang k ô khi đi 3 ô về trước. Hướng về trước vuông góc với hướng ray. Hai hướng có vuông góc không?'),q('Đường bay qua sân','Máy bay đồ chơi bay ngang trên vạch sân hướng đông. Dịch điểm đến về đông k mét (k âm nghĩa là đi về tây) và về bắc 3 mét so với điểm đầu. Hướng bay có vuông góc vạch sân không?')];},
 ()=>[
- ...[['Cột trên mô hình','cột cờ',3],['Cọc trưng bày','trụ của giá đèn',4]].map(([t,obj,k])=>L(t,`Trong mô hình, ${obj} dài ${k} cm và vuông góc với cạnh thứ nhất qua chân O trên nền. Trên cạnh thứ hai qua O, lấy M cách O một đoạn đã chọn. Đầu trên S phải cách M bao nhiêu để trụ vuông góc với nền? Hai cạnh khác hướng.`,'Khoảng cách OM',range.map(x=>x*k),x=>{
+ ...[['Cột trên mô hình','cột cờ',3],['Cọc trưng bày','trụ của giá đèn',4]].map(([t,obj,k])=>L(t,`Trong mô hình, ${obj} dài ${k} cm và vuông góc với cạnh thứ nhất qua chân O trên nền. Trên cạnh thứ hai qua O, lấy điểm M khác O, cách O một đoạn đã chọn. Đầu trên S phải cách M bao nhiêu để trụ vuông góc với nền? Hai cạnh khác hướng.`,'Khoảng cách OM',range.map(x=>x*k),x=>{
   const d=Math.hypot(k,x);return [T(x,k),`Hình cắt qua trụ và cạnh thứ hai khi đã chỉnh thẳng. Hai cạnh góc vuông là ${x} và ${k} cm.`,
   'Muốn vuông góc với nền, trụ phải vuông góc với hai đường thẳng cắt nhau trong nền. Còn phải kiểm tra góc SOM.',
   `Theo định lí Pythagore, SM² = ${k}² + ${x}² = ${k*k+x*x}. Do đó SM = √${k*k+x*x} ≈ ${N(d)} cm.`,
@@ -117,7 +117,7 @@ const later11=[
   `Phần giao có ${Math.floor(k/2)} số chẵn. So P(A ∩ B) = ${Math.floor(k/2)}/${n} với P(A) × P(B) = ${k}/${2*n}.`,
   `Hai xác suất ${k%2?'khác nhau nên A và B không độc lập':'bằng nhau nên A và B độc lập'}. Biết số ở vùng tô ${k%2?'làm thay đổi':'không làm thay đổi'} cơ hội nhận số chẵn.`]))],
 ()=>[
- ...[['Gian hàng hội sách','mua truyện','mua bút',16,12],['Hẹn tập nhạc','đến thứ bảy','đến chủ nhật',20,10]].map(([t,u,v,a,b])=>L(t,`Trong 40 bạn, ${a} bạn ${u}, ${b} bạn ${v}. Chọn ngẫu nhiên một bạn. Xác suất bạn ấy tham gia ít nhất một hoạt động là bao nhiêu?`,'Số bạn làm cả hai',even,x=>[
+ ...[['Gian hàng hội sách','mua truyện','mua bút',16,12],['Hẹn tập nhạc','đến thứ bảy','đến chủ nhật',20,10]].map(([t,u,v,a,b])=>L(t,`Trong 40 bạn, ${a} bạn ${u}, ${b} bạn ${v}. Chọn ngẫu nhiên một bạn. Xác suất bạn ấy ${u==="mua truyện"?"được nhận thẻ đánh dấu trang":"đến tập ít nhất một ngày"} là bao nhiêu?`,'Số bạn làm cả hai',even,x=>[
   B([a-x,x,b-x,40-a-b+x],'Chỉ A','Cả hai','Chỉ B','Không'),`A là ${u}, B là ${v}. Mỗi bạn chỉ thuộc một trong bốn cột.`,
   `Cộng ${a} và ${b} sẽ đếm ${x} bạn hai lần. Cần trừ phần giao đúng một lần.`,
   `Có ${a} + ${b} − ${x} = ${a+b-x} bạn thỏa yêu cầu. Xác suất bằng ${a+b-x}/40 = ${N((a+b-x)*2.5)}%.`,

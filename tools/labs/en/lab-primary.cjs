@@ -56,14 +56,14 @@ function calc(t,q,c,A,B,minus,unit,done,why,labels=['Start','Change']){
   else if(a<20&&minus&&r<10)steps=[`Take away ${a-10} to make 10. You still need to take away ${b} − ${a-10} = ${b-a+10}.`,`That leaves 10 − ${b-a+10} = ${r}.`];
   else if(a<10&&r>10&&!minus)steps=[`Start with ${a}. Add ${10-a} to make 10. Split ${b} into ${10-a} and ${r-10}.`,`Add the rest to 10. You get 10 + ${r-10} = ${r}.`];
   else steps=arithmetic(a,b,minus);
-  return [`${num(b)} ${noun}`,drawing,`${labels[0]} shows ${num(a)} ${unit}. ${labels[1]} shows ${num(b)} ${noun}.`,why,...steps,`${num(a)} ${op} ${num(b)} = ${num(r)}. ${done(num(r),b)}`];
+  return [`${num(b)} ${noun}`,drawing,`Look at the two groups. The first has ${num(a)} ${unit}. The second has ${num(b)} ${noun}.`,why,...steps,`${num(a)} ${op} ${num(b)} = ${num(r)}. ${done(num(r),b)}`];
  });
 }
 function table(t,q,c,vals,k,unit,group,success,divide=false){
  return C(t,q,c,vals,n=>{
   const total=n*k, items=Array.from({length:n},(_,i)=>k*(i+1));
   const label=divide?`${total} ${unit}`:`${n} ${group}`;
-  return [label,['grid',k,n,total],`Each square stands for one item. Each row holds ${k} ${unit}. ${divide?'In total, '+total+' '+unit:'Count '+n+' '+group}.`,
+  return [label,['grid',k,n,total],`Each square stands for one item. Each row stands for a group of ${k} ${unit}. ${divide?'In total, '+total+' '+unit:'Count '+n+' '+group}.`,
     divide?`How many groups can you make from ${total} ${unit} with ${k} in each?`:`The groups are equal. Add ${k} a total of ${n} times.`,
     `Count row by row. Say ${items.join(', ')}. ${k} × ${n} = ${total}.`,
     divide?`Use the multiplication fact to divide. ${total} ÷ ${k} = ${n}. ${success(n,total)}`:success(n,total)

@@ -27,7 +27,7 @@ const H = (...v) => ['cube',...v]
 
 module.exports = {
   "simultaneous-equations-intro": () => [
-    C("Toy train", "Build an 8-carriage train with 4-seat and 6-seat carriages. Which mix gives 40 seats?", "Small carriages", [2,4,6], (x,i) => {
+    C("Toy train", "Build an 8-carriage toy train for 40 passengers. Small carriages seat 4 and large ones seat 6. How many small carriages give everyone a seat with none to spare?", "Small carriages", [2,4,6], (x,i) => {
       return [`Small: ${f(x)}`, B([x,8-x],'Small','Large'),
         `Count ${f(x)} small and ${f(8-x)} large carriages.`,
         `Let a count small ones and b large ones. Require a + b = 8 and 4a + 6b = 40.`,
@@ -35,7 +35,7 @@ module.exports = {
         `${x===4?'Both equations hold. Assemble the train.':'The count is right but the seats do not total 40. Try again.'}`
       ]
     }),
-    C("Packing pens", "Bag A holds 3 pens and B holds 5. You need 30 pens. How many whole A bags can you use?", "B bags", [2,3,6], (x,i) => {
+    C("Packing pens", "You need exactly 30 pens for gifts. Pack A holds 3 pens and pack B holds 5. Choose the number of B packs. Can whole A packs complete the order?", "B bags", [2,3,6], (x,i) => {
       return [`B bags: ${f(x)}`, B([5*x,30-5*x],'B pens','Still needed'),
         `The ${f(x)} B bags hold ${f(5*x)} pens. Put the rest in A bags.`,
         `For a and b bags of each kind, solve 3a + 5b = 30 in whole numbers.`,
@@ -45,7 +45,7 @@ module.exports = {
     }),
   ],
   "solving-simultaneous-equations": () => [
-    C("Two coaches", "The first coach carries 6 more passengers than the second. Use the total to find both counts.", "Passengers", [28,32,40], (x,i) => {
+    C("Two coaches", "Two coaches leave for a trip. The first has 6 more passengers than the second. Given the total, how many packed lunches does each coach need, one per passenger?", "Passengers", [28,32,40], (x,i) => {
       return [`${f(x)} passengers`, B([x/2+3,x/2-3],'First','Second'),
         `The bars total ${f(x)} people and differ by 6.`,
         `Call the counts a and b. Then a + b = ${f(x)} and a − b = 6.`,
@@ -53,7 +53,7 @@ module.exports = {
         `Seat ${f(x/2+3)} in the first coach and ${f(x/2-3)} in the second. Check the difference is 6.`
       ]
     }),
-    C("Paint prices", "One paint set and two brushes cost VND 70,000. Choose the cost of two sets and one brush. Find each price.", "Second order", [80,95,110], (x,i) => {
+    C("Paint prices", "One paint set and two brushes cost VND 70,000. A friend buys two sets and one brush at the same prices. Can you use the second bill to find each price?", "Second order", [80,95,110], (x,i) => {
       const a=(2*x-70)/3,b=(70-a)/2
       return [`VND ${f(x)},000`, B([a,b],'Set','Brush'),
         `The bars show prices in thousands of dong for a second order of ${f(x)} thousand.`,
@@ -64,7 +64,7 @@ module.exports = {
     }),
   ],
   "simultaneous-equation-problems": () => [
-    C("Paper animals", "Make 15 animals from two-legged chickens and four-legged rabbits. Find each count from the legs.", "Total legs", [36,44,54], (x,i) => {
+    C("Paper animals", "A display holds 15 paper animals, all chickens with two legs or rabbits with four. You can count the legs. How many of each animal are behind the glass?", "Total legs", [36,44,54], (x,i) => {
       const y=(x-30)/2
       return [`${f(x)} legs`, B([15-y,y],'Chickens','Rabbits'),
         `The bars count animals. Aim for ${f(x)} legs.`,
@@ -73,7 +73,7 @@ module.exports = {
         `Make ${f(15-y)} chickens and ${f(y)} rabbits. Check ${f(2*(15-y))} + ${f(4*y)} = ${f(x)} legs.`
       ]
     }),
-    C("Mixing dye", "A contains 10% dye and B contains 40%. Make 1,000 ml at the chosen strength. Assuming volumes add, how much comes from each?", "Dye content", [16,25,34], (x,i) => {
+    C("Mixing dye", "Mix 1,000 ml of dye solution for a stage backdrop. A contains 10% dye and B contains 40% by volume. Assuming volumes add, how much of each gives your chosen concentration?", "Dye content", [16,25,34], (x,i) => {
       const y=(10*x-100)/.3
       return [`${f(x)}%`, B([1000-y,y],'Bottle A','Bottle B'),
         `The bars show ml needed from each bottle for ${f(x)}% dye.`,
@@ -84,7 +84,7 @@ module.exports = {
     }),
   ],
   "equations-reducible-to-linear": () => [
-    C("Two more players share the court", "Hiring a court costs VND 240,000. Two friends join before play. Use each person's new share to find the original group size.", "Each share", [20,24,30], (x,i) => {
+    C("Two more players share the court", "A group hires a court for VND 240,000. Two more friends arrive and everyone shares the cost equally. Use the new cost per person to find the original group size.", "Each share", [20,24,30], (x,i) => {
       return [`VND ${f(x)},000`, F('240k VND',x+'k each',240/x+' players'),
         `Divide the total into shares of VND ${f(x)},000.`,
         `Let a count the original players. Solve 240/(a + 2) = ${f(x)} in thousands of dong.`,
@@ -92,7 +92,7 @@ module.exports = {
         `Originally there were ${f(240/x-2)} players. With two more they pay ${f(240/x)} × ${f(x)} = 240 thousand dong.`
       ]
     }),
-    C("Original card size", "Remove a 2 cm square from a square of side a cm. Rearrange the rest into a strip of width a − 2 cm. Recover a from the length.", "Strip length", [7,10,14], (x,i) => {
+    C("Original card size", "Cut a square of side 2 cm from a corner of a square card of side a cm. Rearrange the rest into a strip a − 2 cm wide. Use the strip length to recover the original side.", "Strip length", [7,10,14], (x,i) => {
       return [`${f(x)} cm`, R(x,x-4),
         `The strip is ${f(x)} cm long. Its width is 2 cm less than the original side.`,
         `Since a > 2, the denominator is greater than 0. Divide to get (a² − 4)/(a − 2) = ${f(x)}.`,
@@ -102,7 +102,7 @@ module.exports = {
     }),
   ],
   "inequalities-and-properties": () => [
-    C("Equal bonuses", "Team A has 24 points and B has 29. Can A overtake B if both get the same bonus?", "Bonus", [3,8,15], (x,i) => {
+    C("Equal bonuses", "Before the bonus round, team A has 24 points and team B has 29. Both earn the same bonus. Could it put A in the lead?", "Bonus", [3,8,15], (x,i) => {
       return [`${f(x)} points`, B([24+x,29+x],'Team A','Team B'),
         `Both teams receive ${f(x)} points.`,
         `Adding the same number preserves an inequality.`,
@@ -110,7 +110,7 @@ module.exports = {
         `A still trails by 5. Equal bonuses preserve the lead.`
       ]
     }),
-    C("Penalty points", "Lan makes 2 errors and Binh makes 5. Both start with 50 points and lose the same amount per error. Who leads?", "Penalty per error", [1,3,6], (x,i) => {
+    C("Penalty points", "Lan and Binh each start with 50 points. Lan makes 2 mistakes and Binh makes 5. Each mistake costs the same positive number of points. Does changing the penalty change who leads?", "Penalty per error", [1,3,6], (x,i) => {
       return [`Points: ${f(x)}`, B([50-2*x,50-5*x],'Lan','Binh'),
         `Each error costs ${f(x)} ${x===1?"point":"points"} from 50.`,
         `Multiply 2 < 5 by −${f(x)}. The inequality reverses to −${f(2*x)} > −${f(5*x)}.`,
@@ -120,7 +120,7 @@ module.exports = {
     }),
   ],
   "linear-inequalities-one-unknown": () => [
-    C("Loading boxes", "A van carries up to 500 kg. With some cargo already inside, how many more 35 kg boxes can it take?", "Current load", [80,130,210], (x,i) => {
+    C("Loading boxes", "A van can carry up to 500 kg of goods. Check the weight already loaded. What is the largest number of complete 35 kg boxes that can still go in?", "Current load", [80,130,210], (x,i) => {
       const y=floor((500-x)/35)
       return [`${f(x)} kg`, B([x,35*y,500],'Current','Added','Limit'),
         `Compare the existing and added loads with the 500 kg limit.`,
@@ -129,7 +129,7 @@ module.exports = {
         `Load ${f(y)} boxes for ${f(x+35*y)} kg. One more would give ${f(x+35*y+35)} kg, over the limit.`
       ]
     }),
-    C("Finishing a story", "You read up to 18 pages each evening. How many evenings will you need to finish?", "Pages left", [72,89,112], (x,i) => {
+    C("Finishing a story", "You want to finish a library book before it is due. You can read up to 18 pages each evening. How many evenings will you need at least, including a shorter final one?", "Pages left", [72,89,112], (x,i) => {
       return [`${f(x)} pages`, F(x+' pages','18 per night',ceil(x/18)+' nights'),
         `Finish ${f(x)} pages at 18 per evening.`,
         `For n evenings you need 18n ≥ ${f(x)}.`,
@@ -139,7 +139,7 @@ module.exports = {
     }),
   ],
   "square-roots-radicals": () => [
-    C("Card diagonal", "A rectangular card is 6 cm wide. Find its diagonal as a square root. Can a 15 cm ruler measure it in one go?", "Length", [8,12,16], (x,i) => {
+    C("Card diagonal", "Draw a diagonal across a rectangular card 6 cm wide. Choose the length, express the diagonal as a square root and check whether a 15 cm ruler spans it in one go.", "Length", [8,12,16], (x,i) => {
       const a=36+x*x
       return [`${f(x)} cm`, T(x,6),
         `The diagonal is the hypotenuse with shorter sides ${f(x)} cm and 6 cm.`,
@@ -148,7 +148,7 @@ module.exports = {
         `Since ${f(a)} ${f(a<=225?'<':'>')} 15², the ruler is ${a<=225?'long enough':'too short'} for one measurement.`
       ]
     }),
-    C("Square mosaic", "Can you use all the unit tiles to make a square with a whole number along each side?", "Tiles", [36,42,64], (x,i) => {
+    C("Square mosaic", "Build a square mosaic from unit squares. Can you use them all without cuts or gaps, with the same whole number of tiles along each side?", "Tiles", [36,42,64], (x,i) => {
       const n=floor(sqrt(x))
       return [`${f(x)} tiles`, B([x,floor(sqrt(x))**2],'Current','Used'),
         `Compare ${f(x)} tiles with the largest square you can fill.`,
@@ -159,7 +159,7 @@ module.exports = {
     }),
   ],
   "square-roots-multiply-divide": () => [
-    C("Window panes", "A 900 cm² square window is divided into a square grid of identical square panes. How long is each side of a pane?", "Panes", [4,9,25], (x,i) => {
+    C("Window panes", "A square window has area 900 cm². Divide it into a square grid of equal square panes. What side length should you cut for each coloured pane?", "Panes", [4,9,25], (x,i) => {
       return [`${f(x)} panes`, G(sqrt(x),sqrt(x),x),
         `Count ${f(sqrt(x))} panes each way and ${f(x)} in total.`,
         `Each pane has area 900/${f(x)} cm². Take its square root.`,
@@ -167,7 +167,7 @@ module.exports = {
         `Cut ${f(30/sqrt(x))} cm squares. Line up ${f(sqrt(x))} panes for 30 cm.`
       ]
     }),
-    C("Scaling a court", "A square court covers 49 m². Choose the area multiplier for a larger square. How long is its side?", "Area factor", [4,9,16], (x,i) => {
+    C("Scaling a court", "A square playground covers 49 m². Design a new square playground with the chosen multiple of that area. How long is each new side?", "Area factor", [4,9,16], (x,i) => {
       return [`× ${f(x)}`, R(7*sqrt(x),7*sqrt(x)),
         `The new area is 49 × ${f(x)} = ${f(49*x)} m².`,
         `Take the square root of the area to find the side.`,
@@ -177,7 +177,7 @@ module.exports = {
     }),
   ],
   "simplifying-root-expressions": () => [
-    C("Diagonal lights", "Each 3 m square panel needs a string of lights between opposite corners. How much string covers all panels?", "Panels", [2,3,5], (x,i) => {
+    C("Diagonal lights", "Each square stage panel has 3 m sides. Run a string of lights along one diagonal of each panel. How many metres do you need, excluding links between panels?", "Panels", [2,3,5], (x,i) => {
       return [`Panels: ${f(x)}`, B([x*3,3*x*sqrt(2)],'Sides','Diagonals'),
         `Compare ${f(x)} sides with ${f(x)} diagonals in metres.`,
         `One diagonal is √(3² + 3²) = √18 = √(9 × 2) = 3√2 m.`,
@@ -185,7 +185,7 @@ module.exports = {
         `Buying whole metres, round up to at least ${f(ceil(3*x*sqrt(2)))} m.`
       ]
     }),
-    C("Joining bamboo", "Join a √75 dm pole to a second pole without overlap. Simplify the total length.", "Second pole", [12,27,48], (x,i) => {
+    C("Joining bamboo", "Join a bamboo rod of length √75 dm to a second rod to make a flagpole. Their ends meet without overlapping. Choose the second rod and simplify the total length.", "Second pole", [12,27,48], (x,i) => {
       const n=sqrt(x/3)
       return [`√${f(x)} dm`, B([sqrt(75),sqrt(x)],'Bar A','Bar B'),
         `The bars show √75 and √${f(x)} dm.`,
@@ -196,7 +196,7 @@ module.exports = {
     }),
   ],
   "cube-roots": () => [
-    C("Ice cube mould", "Choose the volume of a cube of ice. What internal side length should its mould have?", "Volume", [27,64,216], (x,i) => {
+    C("Ice cube mould", "Make a cube of ice for a model. Given the required volume of the finished cube, what inside edge length in centimetres should the mould have?", "Volume", [27,64,216], (x,i) => {
       const n=round(Math.cbrt(x))
       return [`${f(x)} cm³`, H(n,n,n),
         `All dimensions are equal. The mould holds ${f(x)} cm³.`,
@@ -205,7 +205,7 @@ module.exports = {
         `Choose ${f(n)} cm inside. Check the height too. A square base alone is insufficient.`
       ]
     }),
-    C("Stacking cubes", "Make a solid cube from small cubes with 2 cm edges. How high is it?", "Small cubes", [8,27,125], (x,i) => {
+    C("Stacking cubes", "Pack small cubes with 2 cm edges into a solid larger cube. Given the number of small cubes, how much height should you leave on the shelf?", "Small cubes", [8,27,125], (x,i) => {
       const n=round(Math.cbrt(x))
       return [`${f(x)} cubes`, H(2*n,2*n,2*n),
         `The same count goes each way among ${f(x)} cubes.`,
@@ -216,7 +216,7 @@ module.exports = {
     }),
   ],
   "acute-angle-trig-ratios": () => [
-    C("Skate ramp", "A model ramp runs 8 dm horizontally. Raise one end. What is the tangent of its angle with the floor?", "Height", [2,4,6], (x,i) => {
+    C("Skate ramp", "Test model ramps with a fixed horizontal run of 8 dm. Change the rise. What is the tangent of the angle between the ramp and the floor?", "Height", [2,4,6], (x,i) => {
       return [`${f(x)} dm`, T(8,x),
         `The ramp runs 8 dm across and rises ${f(x)} dm.`,
         `Use the angle at the foot. Height is opposite and the horizontal run adjacent.`,
@@ -224,7 +224,7 @@ module.exports = {
         `Record tan α = ${f(x/8)}. A greater rise over the same run makes the ramp steeper.`
       ]
     }),
-    C("Sail rope", "A straight rope measures 10 m. Choose the difference in height between its ends. Find the sine of its angle with the horizontal.", "Rise", [3,6,8], (x,i) => {
+    C("Sail rope", "Stretch a 10 m cord taut between hooks at different heights. Use the difference in height to find the sine of the angle the cord makes with the horizontal.", "Rise", [3,6,8], (x,i) => {
       return [`${f(x)} m`, T(sqrt(100-x*x),x),
         `The rope is the 10 m hypotenuse. The rise is ${f(x)} m.`,
         `The vertical side faces the angle at the lower end.`,
@@ -234,7 +234,7 @@ module.exports = {
     }),
   ],
   "right-triangle-side-angle-relations": () => [
-    C("Crane reach", "A model crane arm is 12 cm long. Choose its angle to the horizontal. How far out does its tip reach?", "Angle of elevation", [30,45,60], (x,i) => {
+    C("Crane reach", "A model crane has a 12 cm arm. Raise it to the chosen angle above the horizontal. How far horizontally does its tip reach from the pivot?", "Angle of elevation", [30,45,60], (x,i) => {
       const a=x*PI/180
       return [`${f(x)}°`, T(12*cos(a),12*sin(a)),
         `The sloping arm is 12 cm long and makes ${f(x)}° with the base.`,
@@ -243,7 +243,7 @@ module.exports = {
         `Mark about ${f(fmt(12*cos(a)))} cm horizontally. Raising the angle shortens the reach.`
       ]
     }),
-    C("Tent height", "A vertical section of a tent measures 2 m along the ground from the edge to directly beneath the peak. Find the height from the slope.", "Slope angle", [30,45,60], (x,i) => {
+    C("Tent height", "Viewed end-on, the tent edge is 2 m horizontally from the point below the peak. Use the roof angle to the ground in this view to find the tent height.", "Slope angle", [30,45,60], (x,i) => {
       const h=2*tan(x*PI/180)
       return [`${f(x)}°`, T(2,h),
         `The base is 2 m and the angle at the edge is ${f(x)}°.`,
@@ -254,7 +254,7 @@ module.exports = {
     }),
   ],
   "intro-to-circles": () => [
-    C("Wheel spokes", "A spoke runs from the centre of a wheel to its rim. How long is it before allowing for fittings?", "Diameter", [36,48,64], (x,i) => {
+    C("Wheel spokes", "Make a model wheel with straight spokes from the centre to the rim. Given the diameter, how long should each spoke be, ignoring the fittings?", "Diameter", [36,48,64], (x,i) => {
       return [`${f(x)} cm`, O(x/2),
         `The axle is at the centre of a wheel ${f(x)} cm across.`,
         `Every point on the rim lies one radius from the centre. This is half the diameter.`,
@@ -262,7 +262,7 @@ module.exports = {
         `Use ${f(x/2)} cm spokes. Two pointing in opposite directions span the ${f(x)} cm diameter.`
       ]
     }),
-    C("Pond bridges", "A straight bridge crosses a circular pond through its centre. Which is longer, this or a parallel off-centre bridge?", "Radius", [3,5,7], (x,i) => {
+    C("Pond bridges", "Sketch two parallel bridges across a circular pond, one through the centre and one to the side. Which spans more water? How long is the central span?", "Radius", [3,5,7], (x,i) => {
       return [`${f(x)} m`, O(x),
         `Imagine a straight crossing through the centre of a pond of radius ${f(x)} m.`,
         `This crossing is a diameter, the longest chord.`,
@@ -272,7 +272,7 @@ module.exports = {
     }),
   ],
   "arcs-and-chords": () => [
-    C("Across a drum", "A wooden strip forms a chord on a drum of radius 10 cm. Choose its distance from the centre. How long is the strip?", "Distance to centre", [6,8,9], (x,i) => {
+    C("Across a drum", "Lay a wooden strip across a drum of radius 10 cm so both ends meet the rim. Given its perpendicular distance from the centre, how long should you cut the strip?", "Distance to centre", [6,8,9], (x,i) => {
       const n=sqrt(100-x*x)
       return [`${f(x)} cm`, T(sqrt(100-x*x),x),
         `The hypotenuse is 10 cm. One shorter side is ${f(x)} cm.`,
@@ -281,7 +281,7 @@ module.exports = {
         `Cut about ${f(fmt(2*n))} cm. Chords shorten as they move away from the centre.`
       ]
     }),
-    C("Turntable marks", "Two marks divide a circular rim into two arcs. Choose the central angle for the minor arc. What is the major arc's angle?", "Central angle", [50,90,140], (x,i) => {
+    C("Turntable marks", "Mark two points on a circular tray to colour the longer arc. You measure the central angle for the shorter arc. How many degrees does the longer arc cover?", "Central angle", [50,90,140], (x,i) => {
       return [`${f(x)}°`, W(x,360),
         `The sector spans ${f(x)}° between the marks.`,
         `The minor arc has the same angular measure as its central angle. Both arcs form one turn.`,
@@ -291,7 +291,7 @@ module.exports = {
     }),
   ],
   "arc-length-sector-area": () => [
-    C("Circular running track", "A track has radius 30 m. Choose a central angle. How far do you run along its arc using π ≈ 3.14?", "Angle", [60,90,120], (x,i) => {
+    C("Circular running track", "Run between two flags on a circular track of radius 30 m along the chosen arc. Use its central angle to find the distance, taking π ≈ 3.14.", "Angle", [60,90,120], (x,i) => {
       return [`${f(x)}°`, W(x,360),
         `Run around the curved edge of the ${f(x)}° sector.`,
         `One lap is about 2 × 3.14 × 30 = 188.4 m. Use ${f(x)}/360 of it.`,
@@ -299,7 +299,7 @@ module.exports = {
         `Record about ${f(188.4*x/360)} m. Measure along the curve. A straight line would be shorter.`
       ]
     }),
-    C("Cake slice", "Cut from the centre to the edge of a cake of radius 12 cm twice. What is the top area of the slice?", "Slice angle", [45,90,135], (x,i) => {
+    C("Cake slice", "Cut a round cake of radius 12 cm from the centre to the edge along two radii. How much top surface needs icing on the slice with your chosen angle? Keep π in your calculation, then round to two decimal places.", "Slice angle", [45,90,135], (x,i) => {
       return [`${f(x)}°`, W(x,360),
         `The two radii enclose an angle of ${f(x)}°.`,
         `The full top covers π × 12² = 144π cm². Take ${f(x)}/360 of this.`,
@@ -309,7 +309,7 @@ module.exports = {
     }),
   ],
   "line-circle-positions": () => [
-    C("A rail near a wheel", "A straight model rail passes near a circle of radius 6 cm. Does it cross, touch or miss the circle?", "Distance to centre", [4,6,9], (x,i) => {
+    C("A rail near a wheel", "Position a straight model rail near a circle of radius 6 cm. Change its perpendicular distance from the centre. Does it cross the circle twice, touch once or miss it?", "Distance to centre", [4,6,9], (x,i) => {
       return [`${f(x)} cm`, B([x,6],'Distance','Radius'),
         `Compare the perpendicular distance with the radius.`,
         `Distance below the radius means two crossings. Equality means tangency. A greater distance misses.`,
@@ -317,7 +317,7 @@ module.exports = {
         `${x===6?'Mark one point of contact.':x<6?'Mark two crossings.':'The rail misses the circle. There are no crossings to mark.'}`
       ]
     }),
-    C("Tangent ribbon", "Stretch a ribbon from P outside a circle of radius 5 cm to tangent point T. Change the distance to centre O. Find PT.", "Length OP", [13,10,8], (x,i) => {
+    C("Tangent ribbon", "Stretch ribbon from P outside a circular frame so its line is tangent at T. The frame has centre O and radius 5 cm. Given OP, what length PT should you cut?", "Length OP", [13,10,8], (x,i) => {
       return [`${f(x)} cm`, T(sqrt(x*x-25),5),
         `OT is 5 cm. The hypotenuse OP measures ${f(x)} cm.`,
         `Radius OT meets tangent PT at right angles. Use Pythagoras.`,
@@ -327,7 +327,7 @@ module.exports = {
     }),
   ],
   "two-circle-positions": () => [
-    C("Model gears", "Treat two gears as circles in one plane with radii 3 and 5 cm. How far apart should their centres be for external contact?", "Centre distance", [7,8,10], (x,i) => {
+    C("Model gears", "Lay two flat wheels of radii 3 cm and 5 cm on a table. How far apart should their centres be for the rims to touch externally without overlap?", "Centre distance", [7,8,10], (x,i) => {
       return [`${f(x)} cm`, B([x,8],'Centres','Radius sum'),
         `Compare ${f(x)} cm between centres with the sum of radii.`,
         `For external tangency the centres must be 3 + 5 = 8 cm apart.`,
@@ -335,7 +335,7 @@ module.exports = {
         `${x===8?'The rims just touch externally.':x<8?'The discs overlap. Move the centres 1 cm further apart.':'A 2 cm gap remains. Move the centres 2 cm closer.'}`
       ]
     }),
-    C("A hole in a badge", "A badge has radius 9 cm. Cut a hole of radius 2 cm. Change the offset between centres. Does the hole clear the rim?", "Offset", [4,7,8], (x,i) => {
+    C("A hole in a badge", "Plan a hole of radius 2 cm in a circular badge of radius 9 cm. Move the hole away from the badge centre. When does a strip of material still separate the two edges?", "Offset", [4,7,8], (x,i) => {
       return [`${f(x)} cm`, B([x+2,9],'Farthest','Rim'),
         `The far edge of the hole is ${f(x+2)} cm from the badge centre.`,
         `For clearance, offset plus hole radius must be less than the outer radius.`,
@@ -345,7 +345,7 @@ module.exports = {
     }),
   ],
   "function-y-equals-ax2": () => [
-    C("Fountain jet", "The drop from the peak is y = 0.2x² metres, where x measures horizontal displacement in metres. How far does the jet drop?", "Horizontal distance", [1,2,4], (x,i) => {
+    C("Fountain jet", "Watch a fountain jet. At a horizontal distance x metres from its peak, the jet has dropped y = 0.2x² metres. How does the drop change as you look farther from the peak?", "Horizontal distance", [1,2,4], (x,i) => {
       return [`${f(x)} m`, P(...Array.from({length:2*x+1},(_,j)=>[j-x,.2*(j-x)**2])),
         `The vertical axis shows drop. Compare points ${f(x)} m either side of the peak.`,
         `Square the horizontal displacement before multiplying by 0.2.`,
@@ -353,7 +353,7 @@ module.exports = {
         `Record ${f(.2*x*x)} m at both points. A larger drop means a lower jet.`
       ]
     }),
-    C("Square printing", "Printing costs VND 5,000 per dm². How does the price of a square print change with its side x in dm?", "Side length", [2,3,5], (x,i) => {
+    C("Square printing", "A print shop charges VND 5,000 per dm². You want a square print of side x dm. Try several sizes. How does the price change as the side grows?", "Side length", [2,3,5], (x,i) => {
       return [`${f(x)} dm`, P(...Array.from({length:x+1},(_,j)=>[j,5*j*j])),
         `Read length across and cost in thousands of dong up.`,
         `Area is x², so y = 5x² for positive x.`,
@@ -363,7 +363,7 @@ module.exports = {
     }),
   ],
   "quadratic-equations": () => [
-    C("Playground fencing", "A playground is x m wide and 3 m longer than it is wide. Find its width from the area to plan fencing.", "Area", [28,54,88], (x,i) => {
+    C("Playground fencing", "A rectangular yard is x m wide and 3 m longer than it is wide. The record gives only the area. Find the width so you can plan the fence.", "Area", [28,54,88], (x,i) => {
       const y=(sqrt(9+4*x)-3)/2
       return [`${f(x)} m²`, R(y+3,y),
         `The sides differ by 3 m and enclose ${f(x)} m².`,
@@ -372,7 +372,7 @@ module.exports = {
         `Fence a rectangle ${f(y)} m by ${f(y+3)} m. Reject negative lengths and check the product is ${f(x)} m².`
       ]
     }),
-    C("Confetti in a game", "Height after t seconds is h = 8t − t² metres. At what times does the confetti reach your chosen height?", "Target height", [7,12,16], (x,i) => {
+    C("Confetti in a game", "In a game a ball reaches height h = 8t − t² metres after t seconds. You want a photo level with a chosen mark. At which times can you take it?", "Target height", [7,12,16], (x,i) => {
       const n=sqrt(16-x)
       return [`${f(x)} m`, S(...Array.from({length:8},(_,j)=>[j,8*j-j*j,j+1,8*(j+1)-(j+1)**2]),[0,x,8,x]),
         `Read seconds across and height up. Look for ${f(x)} m.`,
@@ -383,7 +383,7 @@ module.exports = {
     }),
   ],
   "vietes-theorem": () => [
-    C("Joining lengths", "Two lengths in cm are the positive roots of t² − bt + 12 = 0. Find their sum without solving for each.", "Coefficient b", [7,8,13], (x,i) => {
+    C("Joining lengths", "Cut two pieces whose lengths in cm are the positive roots of t² − bt + 12 = 0. With no waste, how long must the original strip be? Find the sum without solving for each root.", "Coefficient b", [7,8,13], (x,i) => {
       const a=(x-sqrt(x*x-48))/2,b=x-a
       return [`b = ${f(x)}`, B([a,b],'Bar A','Bar B'),
         `The bars show the roots for b = ${f(x)}.`,
@@ -392,7 +392,7 @@ module.exports = {
         `Allow ${f(x)} cm before cutting losses. Check that ${f(a)} and ${f(b)} multiply to 12.`
       ]
     }),
-    C("Table dimensions", "The sides of a rectangular table in dm are the roots of t² − 12t + c = 0. How do area and perimeter change with c?", "Coefficient c", [20,27,35], (x,i) => {
+    C("Table dimensions", "The side lengths of a rectangular tabletop in dm are the roots of t² − 12t + c = 0. Change c. Does the area of wood change, the length of edging, or both?", "Coefficient c", [20,27,35], (x,i) => {
       const a=6+sqrt(36-x),b=12-a
       return [`c = ${f(x)}`, R(a,b),
         `The sides are the positive roots for c = ${f(x)}.`,
@@ -403,7 +403,7 @@ module.exports = {
     }),
   ],
   "g9-equation-word-problems": () => [
-    C("Miniature train", "There are 2 fewer carriages than seats per carriage. Find the carriage count from the total seats.", "Seats", [15,35,63], (x,i) => {
+    C("Miniature train", "Design a model train with 2 more seats in each carriage than the number of carriages. Given the total seats, how many identical carriages must you build?", "Seats", [15,35,63], (x,i) => {
       const n=sqrt(1+x)-1
       return [`${f(x)} seats`, G(n+2,n,x),
         `Each row is one carriage. There are ${f(x)} seats in all.`,
@@ -412,7 +412,7 @@ module.exports = {
         `Use ${f(n)} carriages of ${f(n+2)} seats. Check ${f(n)} × ${f(n+2)} = ${f(x)}.`
       ]
     }),
-    C("Making crafts", "A group makes 6 items per hour one day and 9 per hour the next, working equally long. Use the extra output to find daily working time.", "Extra items", [9,15,21], (x,i) => {
+    C("Making crafts", "Your team makes 6 items per hour one day and 9 per hour the next, working equally long each day. Use the extra output to find the hours worked each day.", "Extra items", [9,15,21], (x,i) => {
       return [`${f(x)} items`, B([2*x,3*x],'First','Next'),
         `The second bar exceeds the first by ${f(x)} items.`,
         `For t hours each day, the totals are 6t and 9t.`,
@@ -422,7 +422,7 @@ module.exports = {
     }),
   ],
   "frequency-tables-charts": () => [
-    C("Team shirt sizes", "Eight players choose small and ten choose medium. Change the large count. Which sizes occur most often?", "Large shirts", [6,10,14], (x,i) => {
+    C("Team shirt sizes", "For team shirts, 8 players choose small and 10 choose medium. Add the large orders. Which size is most popular? Could two sizes share first place?", "Large shirts", [6,10,14], (x,i) => {
       return [`${f(x)} shirts`, B([8,10,x],'Small','Medium','Large'),
         `The third bar shows ${f(x)} large shirts.`,
         `Frequency counts votes for a size. Every size with the highest frequency is a mode.`,
@@ -430,7 +430,7 @@ module.exports = {
         `${x===10?'Medium and large are joint modes. Order 10 of each.':x>10?'Large is the mode. Allow 14 large shirts.':'Medium is the mode. Allow 10 medium shirts.'}`
       ]
     }),
-    C("Library duties", "There are 30 monthly shifts including 12 mornings. Choose the afternoon count. How many evening shifts remain?", "Afternoons", [7,11,16], (x,i) => {
+    C("Library duties", "The monthly rota has 30 shifts including 12 mornings. Enter the afternoon count. How many evening shifts fill the gap in the table?", "Afternoons", [7,11,16], (x,i) => {
       return [`${f(x)} shifts`, B([12,x,18-x],'Morning','Afternoon','Evening'),
         `Frequency counts shifts. The afternoon bar shows ${f(x)}.`,
         `Every shift belongs to one category. Frequencies must total 30.`,
@@ -440,7 +440,7 @@ module.exports = {
     }),
   ],
   "relative-frequency-tables": () => [
-    C("Book vote", "Each of 50 pupils votes for a genre. What is the relative frequency of science fiction?", "Science fiction votes", [9,20,32], (x,i) => {
+    C("Book vote", "Each of 50 readers votes for one favourite genre. Use the votes for science stories to find their percentage of all votes.", "Science fiction votes", [9,20,32], (x,i) => {
       return [`${f(x)} votes`, W(x,50),
         `The sector covers ${f(x)} of 50 votes.`,
         `Divide votes for this genre by all votes. Multiply by 100 for a percentage.`,
@@ -448,7 +448,7 @@ module.exports = {
         `Record ${f(2*x)}% for science fiction and ${f(100-2*x)}% for other genres.`
       ]
     }),
-    C("Device loans", "Room A records 12 loans in 40 visits. Room B has 60 visits. Which room has the higher borrowing rate?", "Loans in B", [15,18,24], (x,i) => {
+    C("Device loans", "Room A records 12 loans in 40 visits. Room B has 60 visits. Each visit allows at most one loan. Enter the loans in B. Which room has the higher loan rate?", "Loans in B", [15,18,24], (x,i) => {
       return [`${f(x)} loans`, B([30,x/60*100],'A (%)','B (%)'),
         `Each bar shows the percentage of visits with a loan.`,
         `Different visit counts require relative frequencies.`,
@@ -458,7 +458,7 @@ module.exports = {
     }),
   ],
   "grouped-frequency-tables": () => [
-    C("Grouping throws", "Sort a ball throw into a distance group in metres, from 0 to under 5, 5 to under 10 or 10 to under 15.", "Distance", [4.8,5,10], (x,i) => {
+    C("Grouping throws", "Log a throw at sports day. The groups run from 0 to under 5 m, 5 to under 10 m and 10 to under 15 m. Where does the latest throw belong?", "Distance", [4.8,5,10], (x,i) => {
       return [`${f(x)} m`, L(0,x,0,15),
         `The scale ends at 15 m. The arrow reaches ${f(x)} m.`,
         `Each interval includes its lower limit and excludes its upper limit.`,
@@ -466,7 +466,7 @@ module.exports = {
         `Add one to the group from ${f(i*5)} to under ${f(i*5+5)} m. Count each throw once.`
       ]
     }),
-    C("Game times", "Group 40 games by time, under 2 minutes, 2 to under 4 minutes, or 4 minutes and above. The first group has 8 games. What percentage falls in the middle?", "Final group", [6,12,20], (x,i) => {
+    C("Game times", "Review 40 games. Of these, 8 took under 2 minutes. Enter the number lasting at least 4 minutes. What percentage lasted from 2 to under 4 minutes?", "Final group", [6,12,20], (x,i) => {
       return [`${f(x)} games`, B([8,32-x,x],'Under 2','2 to <4','4 or more'),
         `The bars run from fastest to slowest. The last contains ${f(x)} games.`,
         `The groups cover all 40 games without overlap.`,
@@ -476,7 +476,7 @@ module.exports = {
     }),
   ],
   "random-experiments-sample-space": () => [
-    C("Training outfits", "Pick one of 3 different tops and one of several different pairs of shorts. How many outfits are in the sample space?", "Pairs of shorts", [2,4,5], (x,i) => {
+    C("Training outfits", "Your wardrobe has 3 different tops and several different pairs of trousers. Pick one of each at random. How many outfits are in your sample space?", "Pairs of shorts", [2,4,5], (x,i) => {
       return [`${f(x)} pairs`, G(x,3,x*3),
         `Each row is a top. Each column is a pair of shorts.`,
         `Each outcome combines one top with one of ${f(x)} pairs of shorts.`,
@@ -484,7 +484,7 @@ module.exports = {
         `List ${f(3*x)} outfits row by row. Changing the shorts creates a different outcome.`
       ]
     }),
-    C("Repeated coin tosses", "Toss a coin several times. Each toss gives heads or tails and order matters. How many sequences are possible?", "Tosses", [2,3,4], (x,i) => {
+    C("Repeated coin tosses", "Toss a coin repeatedly and record heads or tails in order. For each number of tosses, how many lines do you need to list all possible sequences?", "Tosses", [2,3,4], (x,i) => {
       return [`${f(x)} tosses`, D(2**(x-1),2**(x-1)),
         `Each dot is a sequence. Colours split the possibilities into two equal groups.`,
         `Each extra toss extends every sequence in two possible ways.`,
@@ -494,7 +494,7 @@ module.exports = {
     }),
   ],
   "event-probability-experiments": () => [
-    C("Matching digits", "Pick two digits independently and uniformly from 1 to n, allowing repeats. What is the probability of a match?", "Limit n", [2,3,5], (x,i) => {
+    C("Matching digits", "A game has two independent displays. Each is equally likely to show any digit from 1 to n. You win if the digits match. What is your chance of winning?", "Limit n", [2,3,5], (x,i) => {
       return [`n = ${f(x)}`, B([x,x*x],'Matches','All pairs'),
         `Each place has ${f(x)} choices. The first bar counts matching pairs.`,
         `Order matters. Multiply the two choice counts to count ordered pairs.`,
@@ -502,7 +502,7 @@ module.exports = {
         `Record 1/${f(x)}. Once the first digit is known, just one second choice matches.`
       ]
     }),
-    C("Two marble draws", "A bag holds 3 green marbles and some red ones. Draw one randomly, replace it, mix and draw again. What is the chance both are green?", "Red marbles", [1,2,3], (x,i) => {
+    C("Two marble draws", "A bag holds 3 green marbles and some red ones. Draw one at random, replace it, mix well and draw again. How likely are two green draws?", "Red marbles", [1,2,3], (x,i) => {
       return [`Red: ${f(x)}`, D(3,x,'ball'),
         `There are 3 green and ${f(x)} red marbles. Both draws use the same bag contents.`,
         `Number each marble. Each draw has ${f(x+3)} choices, giving ${f(x+3)} × ${f(x+3)} ordered pairs.`,
@@ -512,7 +512,7 @@ module.exports = {
     }),
   ],
   "inscribed-angles": () => [
-    C("Viewing a screen", "A and B mark the ends of a screen on a circle. From M on major arc AB, measure the viewing angle. What is the measure of minor arc AB?", "Viewing angle AMB", [25,40,65], (x,i) => {
+    C("Viewing a screen", "The ends A and B of a screen lie on a circular boundary. From M on the major arc AB you measure viewing angle AMB. What is the measure of the minor arc AB?", "Viewing angle AMB", [25,40,65], (x,i) => {
       return [`${f(x)}°`, A(x),
         `M is on the circle. The viewing angle is ${f(x)}°.`,
         `An angle at the circumference is half the measure of the arc opposite it.`,
@@ -520,7 +520,7 @@ module.exports = {
         `Mark an arc of ${f(2*x)}°. The central angle over it must also measure ${f(2*x)}°.`
       ]
     }),
-    C("Circular frame", "AB spans a frame through the centre. Put peg C elsewhere on the rim. Does angle ACB change with the diameter?", "Diameter", [20,28,36], (x,i) => {
+    C("Circular frame", "Bar AB runs across a circular frame through its centre. Put peg C elsewhere on the rim. If you use another diameter, does angle ACB change?", "Diameter", [20,28,36], (x,i) => {
       return [`${f(x)} cm`, O(x/2),
         `The frame is ${f(x)} cm across. C sits on a semicircle.`,
         `Diameter AB divides the rim into arcs of 180° each.`,
@@ -530,7 +530,7 @@ module.exports = {
     }),
   ],
   "circumcircle-incircle": () => [
-    C("Badge circle", "Draw an inscribed circle inside an equilateral badge of height h. What radius fits?", "Height", [6,9,15], (x,i) => {
+    C("Badge circle", "Draw a circle just touching all three sides of an equilateral badge of height h. What radius should you set on the compasses?", "Height", [6,9,15], (x,i) => {
       return [`${f(x)} cm`, O(x/3),
         `The circle touches all three sides. The triangle is ${f(x)} cm high.`,
         `In an equilateral triangle, the altitude is also a median. The incentre coincides with the centroid.`,
@@ -538,7 +538,7 @@ module.exports = {
         `Open the compasses to ${f(x/3)} cm. Check the circle just touches each side.`
       ]
     }),
-    C("Light ring", "Three lights form an equilateral triangle. Find the radius of a ring passing through all three.", "Height", [3,4.5,6], (x,i) => {
+    C("Light ring", "Three lights form an equilateral triangle. Bend a hoop to pass through all three. Given the triangle height, what radius should the hoop have?", "Height", [3,4.5,6], (x,i) => {
       return [`${f(x)} m`, O(2*x/3),
         `The ring is the circumcircle. The triangle is ${f(x)} m high.`,
         `In an equilateral triangle, perpendicular bisectors coincide with medians. The centre is the centroid.`,
@@ -548,7 +548,7 @@ module.exports = {
     }),
   ],
   "cyclic-quadrilaterals": () => [
-    C("Four chairs", "Join four chair centres in order to make a convex quadrilateral. One angle is 86°. Choose the opposite angle. Can one circle pass through all four centres?", "Opposite angle", [90,94,98], (x,i) => {
+    C("Four chairs", "Join the centres of four chairs in order to form a convex quadrilateral. One angle is 86°. Which opposite angle puts all four centres on one circle?", "Opposite angle", [90,94,98], (x,i) => {
       return [`${f(x)}°`, B([86,x],'Angle A','Angle C'),
         `The bars show opposite angles of 86° and ${f(x)}°.`,
         `A convex quadrilateral is cyclic exactly when opposite angles sum to 180°.`,
@@ -556,7 +556,7 @@ module.exports = {
         `${x===94?'Exactly 180°. One circle passes through all four centres.':'The sum differs from 180°. Adjust the opposite angle to 94°.'}`
       ]
     }),
-    C("Round tray outline", "Pins A, B, C and D lie in order on a circle. Extend AB beyond B. Find the exterior angle there from angle D.", "Angle D", [62,80,112], (x,i) => {
+    C("Round tray outline", "Stretch string between pins A, B, C and D in order around a circle. Extend AB past B. Use angle D to find the exterior angle between that extension and BC.", "Angle D", [62,80,112], (x,i) => {
       return [`${f(x)}°`, A(x),
         `D measures ${f(x)}°. The exterior angle supplements B.`,
         `Opposite angles of a cyclic quadrilateral sum to 180°. Hence B = 180° − ${f(x)}° = ${f(180-x)}°.`,
@@ -566,7 +566,7 @@ module.exports = {
     }),
   ],
   "regular-polygons": () => [
-    C("Wreath lights", "Space lights evenly around a circular wreath. What is the central angle between neighbours?", "Lights", [5,8,10], (x,i) => {
+    C("Wreath lights", "Space lights evenly around a circular rim. Through how many degrees should you turn a radius to mark the next light?", "Lights", [5,8,10], (x,i) => {
       return [`${f(x)} lights`, W(1,x),
         `The shading marks one gap among ${f(x)} equal gaps.`,
         `The lights form a regular polygon. Split one full turn equally.`,
@@ -574,7 +574,7 @@ module.exports = {
         `Mark every ${f(360/x)}°. Multiply by ${f(x)} to check the gaps cover 360°.`
       ]
     }),
-    C("Regular tiles", "Fit identical regular polygons edge to edge around a point. Will the chosen tile leave a gap?", "Sides", [5,6,8], (x,i) => {
+    C("Regular tiles", "Fit identical regular tiles around a point, matching whole edges. Will the shape you choose fit without gaps or overlaps?", "Sides", [5,6,8], (x,i) => {
       const a=180-360/x
       return [`${f(x)} sides`, A(a),
         `The angle shows one corner of a regular ${f(x)}-sided tile.`,
@@ -585,7 +585,7 @@ module.exports = {
     }),
   ],
   "cylinders-and-cones": () => [
-    C("Poster tube", "A tube has radius 4 cm. How much paper wraps once around the curved surface? Use π ≈ 3.14 and ignore thickness and overlaps.", "Length", [18,25,32], (x,i) => {
+    C("Poster tube", "Wrap paper once around a cylinder of radius 4 cm. Choose the length and find the paper area using π ≈ 3.14. Ignore wall thickness and overlap.", "Length", [18,25,32], (x,i) => {
       return [`${f(x)} cm`, R(25.12,x),
         `Unroll the tube into a rectangle of length ${f(x)} cm.`,
         `The other side equals the circumference, about 2 × 3.14 × 4 = 25.12 cm.`,
@@ -593,7 +593,7 @@ module.exports = {
         `Cut about ${f(25.12*x)} cm² as a rectangle. Allow separately for any circular ends.`
       ]
     }),
-    C("Party hat", "An open cone has radius 6 cm. Choose the slant height from tip to rim. How much paper is needed with π ≈ 3.14?", "Slant height", [10,15,20], (x,i) => {
+    C("Party hat", "Make an open paper cone hat of rim radius 6 cm. Given the slant height from tip to rim, how much paper do you need without overlap? Use π ≈ 3.14.", "Slant height", [10,15,20], (x,i) => {
       return [`${f(x)} cm`, F('r = 6','l = '+x,f(18.84*x)+' cm²'),
         `Use radius 6 cm and slant height ${f(x)} cm.`,
         `Unrolling gives a sector with area π times radius times slant height.`,
@@ -603,7 +603,7 @@ module.exports = {
     }),
   ],
   "spheres": () => [
-    C("Painting a globe", "Change the globe's radius. Find the area for one coat of paint using π ≈ 3.14.", "Radius", [5,8,12], (x,i) => {
+    C("Painting a globe", "Give a globe one full coat of paint before drawing the map. Choose the radius and find the surface area to paint using π ≈ 3.14.", "Radius", [5,8,12], (x,i) => {
       return [`${f(x)} cm`, O(x),
         `A circular section through the centre has radius ${f(x)} cm.`,
         `The surface area is four times the area of that circle.`,
@@ -611,7 +611,7 @@ module.exports = {
         `Allow for about ${f(12.56*x*x)} cm². A single πr² covers just one quarter of the sphere.`
       ]
     }),
-    C("Wax sphere", "A solid wax sphere has the chosen diameter. How many cubic centimetres of wax does it take? Use π ≈ 3.14.", "Diameter", [6,12,18], (x,i) => {
+    C("Wax sphere", "Make a solid wax ball. Given the inside diameter of the mould, how many cm³ of wax fill it? Use π ≈ 3.14 and ignore waste.", "Diameter", [6,12,18], (x,i) => {
       return [`${f(x)} cm`, O(x/2),
         `A diameter of ${f(x)} cm gives a radius of ${f(x/2)} cm.`,
         `Use sphere volume V = 4πr³/3. Cube the radius.`,
@@ -621,7 +621,7 @@ module.exports = {
     }),
   ],
   "entrance-exam-overview": () => [
-    C("Revision timetable", "A practice paper has 4 sections. Reserve 10 minutes to read and 10 at the end for corrections. Share the remaining time equally.", "Total time", [80,100,120], (x,i) => {
+    C("Revision timetable", "Your practice paper has 4 sections. Reserve the first 10 minutes for reading and the last 10 for checking. How many minutes per section are left if you divide the time equally?", "Total time", [80,100,120], (x,i) => {
       return [`${f(x)} min`, B([10,x-20,10],'Read','Solve','Review'),
         `The session lasts ${f(x)} minutes. The short bars show reserved time.`,
         `Subtract both reservations before dividing.`,
@@ -629,7 +629,7 @@ module.exports = {
         `Set a timer for ${f((x-20)/4)} minutes per section. Mark difficult questions to revisit during corrections.`
       ]
     }),
-    C("Choosing what to revise", "A test has 8 geometry questions out of 20. You missed 2 of the other 12. Change the geometry mistakes. Which section has a higher error rate?", "Geometry mistakes", [1,2,4], (x,i) => {
+    C("Choosing what to revise", "A test has 20 questions including 8 on geometry. You missed 2 of the other 12. Add your geometry mistakes. Which topic has the higher error rate and needs attention first?", "Geometry mistakes", [1,2,4], (x,i) => {
       return [`Mistakes: ${f(x)}`, B([x/8*100,100/6],'Geometry %','Other %'),
         `Compare the percentage wrong in each section.`,
         `Divide mistakes by questions in that section.`,
@@ -639,7 +639,7 @@ module.exports = {
     }),
   ],
   "review-radical-expressions": () => [
-    C("A sloping route", "Two stretches measure √8 m and √(2x²) m for positive x. Simplify their total length.", "Value of x", [2,3,6], (x,i) => {
+    C("A sloping route", "A route has two stages of lengths √8 m and √(2x²) m, with x positive. Simplify the total distance for the map label.", "Value of x", [2,3,6], (x,i) => {
       return [`x = ${f(x)}`, B([sqrt(8),x*sqrt(2)],'First','Next'),
         `The second stretch measures √${f(2*x*x)} m when x = ${f(x)}.`,
         `Take square factors outside each root. Since x is positive, √(x²) = x.`,
@@ -647,7 +647,7 @@ module.exports = {
         `Record about ${f(fmt((x+2)*sqrt(2)))} m. Only round after adding the like roots.`
       ]
     }),
-    C("Loops of cord", "A reel holds x − 4 metres. Each loop uses √x + 2 metres. How many whole loops use the entire reel without waste?", "Value of x", [9,16,36], (x,i) => {
+    C("Loops of cord", "You have x − 4 metres of cord for decorations, each loop taking √x + 2 metres. For each given x, how many complete loops use the cord exactly with no waste?", "Value of x", [9,16,36], (x,i) => {
       return [`x = ${f(x)}`, F((x-4)+' m',(sqrt(x)+2)+' m/loop',sqrt(x)-2+(x===9?' loop':' loops')),
         `Divide ${f(x-4)} m by the length needed per loop.`,
         `For x > 4 the denominator is positive. Factor x − 4 = (√x − 2)(√x + 2).`,
@@ -657,7 +657,7 @@ module.exports = {
     }),
   ],
   "review-quadratic-vieta": () => [
-    C("Glass frame", "Adjacent sides of a rectangle total 10 dm. Use the area and Vieta's formula to find both sides.", "Area", [9,16,24], (x,i) => {
+    C("Glass frame", "Two adjacent sides of a rectangular picture opening total 10 dm. Given its area, use Vieta’s formulas to find the dimensions for trimming a photo to fit.", "Area", [9,16,24], (x,i) => {
       const a=5+sqrt(25-x)
       return [`${f(x)} dm²`, R(a,10-a),
         `The dimensions sum to 10 dm and multiply to ${f(x)} dm².`,
@@ -666,7 +666,7 @@ module.exports = {
         `Cut a frame ${f(a)} dm by ${f(10-a)} dm. Check the sum is 10 and the product is ${f(x)}.`
       ]
     }),
-    C("Two grooves", "Groove lengths in cm are the roots of t² − bt + 16 = 0. Find their difference without solving separately.", "Coefficient b", [8,10,17], (x,i) => {
+    C("Two grooves", "Two grooves have lengths in cm given by the roots of t² − bt + 16 = 0. How much must you add to the shorter groove to match the longer one? Find the difference without solving for each root.", "Coefficient b", [8,10,17], (x,i) => {
       return [`b = ${f(x)}`, B([x*x,64],'Sum²','4 × product'),
         `Compare the squared sum with four times the product.`,
         `Vieta gives u + v = ${f(x)} and uv = 16. Use (u − v)² = (u + v)² − 4uv.`,
@@ -676,7 +676,7 @@ module.exports = {
     }),
   ],
   "review-word-problems-equations": () => [
-    C("Two kinds of tree", "A garden has 30 trees. Each orange tree gets 2 litres and each guava tree gets 3 litres. Use the total water to find both counts.", "Water used", [66,75,84], (x,i) => {
+    C("Two kinds of tree", "A garden has 30 orange and guava trees in all. Each orange tree gets 2 litres of water and each guava tree 3 litres. Use the total water to find each tree count.", "Water used", [66,75,84], (x,i) => {
       return [`${f(x)} litres`, D(90-x,x-60,'flower'),
         `The two groups represent orange and guava trees using ${f(x)} litres.`,
         `Call the counts a and b. Then a + b = 30 and 2a + 3b = ${f(x)}.`,
@@ -684,7 +684,7 @@ module.exports = {
         `Water ${f(90-x)} orange and ${f(x-60)} guava trees. Check ${f(2*(90-x))} + ${f(3*(x-60))} = ${f(x)} litres.`
       ]
     }),
-    C("Meeting on the road", "Two friends start simultaneously at opposite ends of a road. They walk towards each other at 4 and 6 km/h. When do they meet?", "Road length", [5,10,15], (x,i) => {
+    C("Meeting on the road", "Two friends set off together from opposite ends of a path. They walk towards each other at 4 and 6 km/h. Given the path length, how long until they meet?", "Road length", [5,10,15], (x,i) => {
       return [`${f(x)} km`, L(0,.4*x,0,x),
         `The arrow shows the slower walker's share of ${f(x)} km.`,
         `In t hours the distances add to the road length.`,
@@ -694,7 +694,7 @@ module.exports = {
     }),
   ],
   "review-parabola-line": () => [
-    C("A bar across a trough", "A trough has cross-section y = x² in dm. A bar at height h spans both sides. How long is it?", "Height h", [1,4,9], (x,i) => {
+    C("A bar across a trough", "A trough has cross-section y = x² with coordinates in dm. Fit a horizontal brace at height h between its sides. How long should you cut it?", "Height h", [1,4,9], (x,i) => {
       const n=sqrt(x)
       return [`${f(x)} dm`, S(...Array.from({length:12},(_,j)=>[j/2-3,(j/2-3)**2,j/2-2.5,(j/2-2.5)**2]),[-n,x,n,x]),
         `The line y = ${f(x)} meets both branches of the parabola.`,
@@ -703,7 +703,7 @@ module.exports = {
         `Cut a ${f(2*n)} dm bar. Its midpoint lies on the symmetry axis x = 0.`
       ]
     }),
-    C("Line and arch", "A curve follows y = x². Move the line y = 2x + b by changing b. How many points do they share?", "Offset b", [-2,-1,0], (x,i) => {
+    C("Line and arch", "Sketch a curved edge y = x². Slide a straightedge along parallel positions y = 2x + b. For each b, how many contact points should you mark?", "Offset b", [-2,-1,0], (x,i) => {
       return [`b = ${f(x)}`, S(...Array.from({length:8},(_,j)=>[j/2-1,(j/2-1)**2,j/2-.5,(j/2-.5)**2]),[-1,x-2,3,x+6]),
         `Move the sloping line vertically with b = ${f(x)}.`,
         `Set x² = 2x + b and complete the square to get (x − 1)² = 1 + b.`,
@@ -713,7 +713,7 @@ module.exports = {
     }),
   ],
   "review-circle-geometry": () => [
-    C("A bar across a circle", "Bar AB spans a circular board through its centre. Peg C on the rim is 6 cm from A. How far is it from B?", "Length AB", [10,12,15], (x,i) => {
+    C("A bar across a circle", "Bar AB spans a circular board through the centre. Pin C is on the rim 6 cm from A. Choose the length AB and find how much string joins C to B.", "Length AB", [10,12,15], (x,i) => {
       const n=sqrt(x*x-36)
       return [`${f(x)} cm`, T(6,n),
         `The hypotenuse AB measures ${f(x)} cm and AC measures 6 cm.`,
@@ -722,7 +722,7 @@ module.exports = {
         `Join C to B with about ${f(fmt(n))} cm. Check AC still measures 6 cm.`
       ]
     }),
-    C("Crossing diameters", "Diameters AB and CD of a circle meet at centre O. Choose angle AOC. Find angle ABC on the rim.", "Angle AOC", [40,100,150], (x,i) => {
+    C("Crossing diameters", "Draw two diameters AB and CD of a circle with centre O. Use the central angle AOC to predict angle ABC on the rim before checking with a protractor.", "Angle AOC", [40,100,150], (x,i) => {
       return [`${f(x)}°`, W(x,360),
         `The sector spans ${f(x)}°. B is opposite A.`,
         `Angle ABC stands on minor arc AC. Its central angle is twice as large.`,
@@ -732,7 +732,7 @@ module.exports = {
     }),
   ],
   "review-right-triangle-real-life": () => [
-    C("Street flags", "A mark on level ground is 6 m from a wall. Look up from the mark at the end of a flag line attached to the wall. How high is it?", "Angle of elevation", [30,45,60], (x,i) => {
+    C("Street flags", "A taut cord runs from a mark on level ground to a vertical wall 6 m away along the ground. Choose its angle to the ground. How high is the fixing on the wall?", "Angle of elevation", [30,45,60], (x,i) => {
       const n=6*tan(x*PI/180)
       return [`${f(x)}°`, T(6,n),
         `The angle is ${f(x)}° and the adjacent side measures 6 m.`,
@@ -741,7 +741,7 @@ module.exports = {
         `Mark about ${f(fmt(n))} m. Set your calculator to degrees before finding the tangent.`
       ]
     }),
-    C("Projector position", "A 10 m beam slopes down to the centre of a vertical screen in a plane perpendicular to it. How far horizontally is the projector from the screen?", "Downward angle", [15,30,45], (x,i) => {
+    C("Projector position", "A 10 m beam slopes down from a projector to the centre of a vertical screen. The beam lies in a vertical plane perpendicular to the screen. Find the horizontal gap.", "Downward angle", [15,30,45], (x,i) => {
       const a=x*PI/180
       return [`${f(x)}°`, T(10*cos(a),10*sin(a)),
         `The 10 m beam makes ${f(x)}° with the horizontal.`,
@@ -752,7 +752,7 @@ module.exports = {
     }),
   ],
   "review-statistics-probability-g9": () => [
-    C("Forecasting library visits", "Ask 100 randomly selected pupils about visiting the library on Saturday. If the other 300 respond similarly, how many more visits do you expect?", "Yes responses", [24,38,52], (x,i) => {
+    C("Forecasting library visits", "The library asks 100 randomly chosen pupils about visiting on Saturday. If the same proportion of the remaining 300 plan to visit, how many extra visitors should it expect?", "Yes responses", [24,38,52], (x,i) => {
       return [`${f(x)} pupils`, W(x,100),
         `The shaded share shows ${f(x)} yes responses among 100.`,
         `Estimate the rate from the sample. Apply it to the remaining group.`,
@@ -760,7 +760,7 @@ module.exports = {
         `Expect about ${f(3*x)} more visits. The actual count may differ because this is a sample.`
       ]
     }),
-    C("Contest cards", "Draw one of 20 cards numbered 1 to 20 uniformly at random. What is the probability that your number is divisible by the chosen divisor?", "Divisor", [3,4,5], (x,i) => {
+    C("Contest cards", "Shuffle 20 cards numbered from 1 to 20, each number once. Draw a card. You win if its number is divisible by the chosen divisor. What is your chance?", "Divisor", [3,4,5], (x,i) => {
       return [`${f(x)}`, D(floor(20/x),20-floor(20/x)),
         `Green marks multiples of ${f(x)} greater than 0 and at most 20.`,
         `Count from ${f(x)} up to the largest multiple within the range.`,
@@ -770,7 +770,7 @@ module.exports = {
     }),
   ],
   "practice-paper-grade10-1": () => [
-    C("Practice with printers", "Two printers work at 15 and 10 pages per minute. Share the pages according to speed. How long will both take together?", "Total pages", [150,225,350], (x,i) => {
+    C("Practice with printers", "Two printers start together at 15 and 10 pages per minute. Share the pages in proportion to their speeds so they finish together. How long will the job take?", "Total pages", [150,225,350], (x,i) => {
       return [`${f(x)} pages`, B([.6*x,.4*x],'Printer A','Printer B'),
         `The bars split ${f(x)} pages between the printers.`,
         `In t minutes the printers complete 15t and 10t pages.`,
@@ -778,7 +778,7 @@ module.exports = {
         `Run both for ${f(x/25)} minutes. Give the faster one ${f(.6*x)} pages and the slower one ${f(.4*x)} to finish together.`
       ]
     }),
-    C("Footbridge lights", "A bridge arch follows y = 9 − x² in metres. Place a lamp a chosen horizontal distance from the central axis. How high is it above water level y = 0?", "Distance from axis", [0.5,1,2], (x,i) => {
+    C("Footbridge lights", "A footbridge arch follows y = 9 − x² in metres. Hang a lamp on the arch at the chosen horizontal distance from its centre line. How high is it above water level y = 0?", "Distance from axis", [0.5,1,2], (x,i) => {
       return [`${f(x)} m`, S(...Array.from({length:12},(_,j)=>[j/2-3,9-(j/2-3)**2,j/2-2.5,9-(j/2-2.5)**2]),[0,0,x,0],[x,0,x,9-x*x]),
         `Move ${f(x)} m sideways from the middle at water level.`,
         `Equal distances on either side give equal heights because x is squared.`,
@@ -788,7 +788,7 @@ module.exports = {
     }),
   ],
   "practice-paper-grade10-2": () => [
-    C("Path around a lake", "Pave a 1 m wide path around the outside of a circular lake. Find its area with π ≈ 3.14.", "Diameter", [8,12,20], (x,i) => {
+    C("Path around a lake", "Plan a path 1 m wide all the way round the outside of a circular pond. Given the pond diameter, how much paving should you order? Use π ≈ 3.14.", "Diameter", [8,12,20], (x,i) => {
       const n=x/2
       return [`${f(x)} m`, B([n*n*3.14,(n+1)**2*3.14],'Lake','Total'),
         `Compare the lake area with the whole area including the path.`,
@@ -797,7 +797,7 @@ module.exports = {
         `Budget for about ${f(3.14*(2*n+1))} m² of paving. Subtract the lake area only once.`
       ]
     }),
-    C("Backpack discount", "A backpack has a new price after a 20% discount. Find the original price in thousands of dong.", "New price", [160,200,280], (x,i) => {
+    C("Backpack discount", "A backpack label shows only the price after a 20% discount. Recover the original price in thousands of VND and check how much you save.", "New price", [160,200,280], (x,i) => {
       return [`VND ${f(x)},000`, B([x/0.8,x],'Original','Sale'),
         `The new price is ${f(x)} thousand dong after the discount.`,
         `Let a be the original price in thousands. After 20% off you pay 80%, or 0.8a.`,
@@ -807,7 +807,7 @@ module.exports = {
     }),
   ],
   "practice-paper-grade10-3": () => [
-    C("A shipment of boxes", "A shipment of 60 boxes contains small 2 kg boxes and large 5 kg boxes. Find both counts from the total mass.", "Total mass", [150,210,270], (x,i) => {
+    C("A shipment of boxes", "A delivery note lists 60 boxes, small ones of 2 kg and large ones of 5 kg. Use the total mass to recover the count of each size.", "Total mass", [150,210,270], (x,i) => {
       const n=(x-120)/3
       return [`${f(x)} kg`, B([60-n,n],'Small','Large'),
         `The counts give a combined mass of ${f(x)} kg.`,
@@ -816,7 +816,7 @@ module.exports = {
         `Mark ${f(60-n)} small and ${f(n)} large boxes. Check ${f(2*(60-n))} + ${f(5*n)} = ${f(x)} kg.`
       ]
     }),
-    C("Water in a fish tank", "A cylindrical tank has radius 1 m. Find the water volume in litres using π ≈ 3.14 and 1 m³ = 1,000 litres.", "Water depth", [0.3,0.5,0.8], (x,i) => {
+    C("Water in a fish tank", "A cylindrical tank has an inside radius of 1 m. Measure the water depth to find how many litres remain. Use π ≈ 3.14 and remember that 1 m³ = 1,000 litres.", "Water depth", [0.3,0.5,0.8], (x,i) => {
       return [`${f(x)} m`, F('3.14 m²',f(x)+' m',f(3140*x)+' litres'),
         `Follow the diagram from a base of about 3.14 m² through water depth ${f(x)} m to litres.`,
         `Base area ≈ 3.14 × 1² = 3.14 m². Multiply by water depth.`,

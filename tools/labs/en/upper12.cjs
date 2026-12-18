@@ -18,7 +18,7 @@ const peak=(title,item,unit,goal,c,vals=levels)=>L(title,`In this model of ${ite
  const f=x=>c+2*a*x-x*x;
  return [plot(f,6,a),`Read x from left to right. The height of the curve shows ${unit}. The orange point marks the peak.`,
  `For a = ${a}, differentiate with respect to x to get y′ = ${2*a} − 2x. Setting y′ = 0 gives x = ${a}.`,
- `Before ${a} the derivative is positive, so y rises. After ${a} it is negative, so y falls. The peak value is ${c} + ${a}² = ${f(a)}.`,
+ `For 0 < x < ${a}, the derivative is positive, so y rises. For ${a} < x < 6, it is negative, so y falls. The peak value is ${c} + ${a}² = ${f(a)}.`,
  `The endpoint values are ${f(0)} and ${f(6)}. At x = ${a} the curve changes from rising to falling and reaches its maximum of ${f(a)}.`];
 });
 const cost=(title,thing,unit,vals)=>L(title,`In a model of ${thing} the cost is C(x) = x + a/x points for x > 0. Which value of x, the ${unit}, gives the lowest cost?`,'Coefficient a',vals,a=>{
@@ -38,7 +38,7 @@ const curve=(t,obj,unit,vals)=>L(t,`In this model of ${obj}, height relative to 
  'The derivative is positive outside the two roots and negative between them. The curve rises to −1, falls to 1 and then rises again.',
  `At −1 the local maximum is ${N(2*a)} ${unit}. At 1 the local minimum is −${N(2*a)} ${unit}. The height difference is ${N(4*a)} ${unit}.`]);
 function move(t,obj,w,d,vals,mode) {
- return L(t,`${obj} starts at O and moves along three mutually perpendicular directions. It moves ${w} m to the right, ${d} m forwards and h metres up. ${mode===0?'How far is it from the start in a straight line?':mode===1?'Find the final coordinates and their projection on the floor.':'Which vector leads straight back to O?'}`,'Height h',vals,h=>{
+ return L(t,`${obj} starts at O and moves along three mutually perpendicular directions. The positive x, y and z directions are right, forwards and up, respectively. It moves ${w} m to the right, ${d} m forwards and h metres up. ${mode===0?'How far is it from the start in a straight line?':mode===1?'Find the final coordinates and their projection on the floor.':'Which vector leads straight back to O?'}`,'Height h',vals,h=>{
  const l=w*w+d*d+h*h;return [V(w,d,h),`Start at the lower front left corner. The three edges show the movements. Finish at the opposite upper corner.`,
  `Point the x-axis to the right, y into the box and z upwards. The displacements add up to (${w}, ${d}, ${h}).`,
  mode===0?`On the floor the squared distance is ${w}² + ${d}² = ${w*w+d*d}. Add the vertical contribution ${h}² to get ${l}.`:mode===1?`Drop a vertical line to the floor. The x and y coordinates stay the same while the height falls from ${h} to 0.`:`Reverse each component to return to O. The return vector is (−${w}, −${d}, −${h}).`,
@@ -59,11 +59,11 @@ const primitive=(t,obj,rate,unit,vals)=>L(t,`${obj} starts with an amount a meas
  `Find a function with derivative 2t + ${rate}. An antiderivative is F(t) = t² + ${rate}t + C.`,
  `Substitute t = 0 to get F(0) = C = ${a}. Hence F(3) = 9 + ${3*rate} + ${a} = ${9+3*rate+a}.`,
  `The total is ${9+3*rate+a} ${unit}. The increase alone is ${9+3*rate} ${unit}. Change a to check that the increase stays the same.`]);
-const integral=(t,obj,unit,clock,k,base,vals)=>L(t,`${obj} follows r(t) = ${base} + ${k}t ${unit} per ${clock.slice(0,-1)}. How much accumulates from the start up to the chosen time?`,'Time',vals,x=>{
+const integral=(t,obj,unit,clock,k,base,vals)=>L(t,`${obj} follows r(t) = ${base?base+" + ":""}${k===1?"":k}t ${unit} per ${clock.slice(0,-1)}. How much accumulates from the start up to the chosen time?`,'Time',vals,x=>{
  const y=base*x+k*x*x/2;
  return [plot(z=>base+k*z,Math.max(...vals),x),`Time is measured in ${clock}. The area under the rate graph from 0 to the orange point represents the total.`,
  `Split the time into short intervals. Adding rate times duration over smaller and smaller intervals gives the integral of r from 0 to ${x}.`,
- `An antiderivative is F(t) = ${base}t + ${N(k/2)}t². Subtract to get F(${x}) − F(0) = ${N(base*x)} + ${N(k*x*x/2)} = ${N(y)} ${unit}.`,
+ `An antiderivative is F(t) = ${base?base+"t + ":""}${k===2?"":N(k/2)}t². Subtract to get F(${x}) − F(0) = ${N(base*x)} + ${N(k*x*x/2)} = ${N(y)} ${unit}.`,
  `The rate increases steadily, so check with its mean. Multiply (${base} + ${N(base+k*x)})/2 by ${x} to get the same ${N(y)} ${unit}.`];},' '+clock);
 const area=(t,obj,u,vals)=>L(t,`${obj} lies between y = ax and y = x² from 0 to a. Both axes are in ${u}. What area needs covering?`,'Choose a',vals,a=>{
  const ratio=a/Math.max(...vals), w=240*ratio, h=127*ratio**2;
@@ -97,7 +97,7 @@ const sphere=(t,obj,z,d,vals)=>L(t,`In a game, ${obj} covers a ball centred at I
 const cond=(t,group,n,feature,vals)=>L(t,`A pupil chosen at random from the school belongs to the ${group} group of ${n} pupils. What is the probability that this pupil ${feature}?`,'Members meeting the condition',vals,x=>[
  ['dots',x,n-x,'dot'],`Each dot is a member. The ${x} green dots meet the condition. The other ${n-x} dots are orange.`,
  `We know the group, so only its ${n} members can be the chosen pupil.`,
- `Count each group member who ${feature}. Divide by the group size to get the conditional probability ${x}/${n} = ${N(100*x/n)}%.`,
+ `Count each group member who ${feature}. Divide by the group size to get the conditional probability ${x}/${n} ${100*x%n?"≈":"="} ${N(100*x/n)}%.`,
  `The remaining fraction is ${n-x}/${n}. The two fractions sum to 1. We need more information to estimate the proportion for the whole school.`]);
 const bayes=(t,a,b,item,p,q)=>L(t,`Out of 100 items, ${a} supplies x% and ${b} supplies the rest. The percentages of items ${item} are ${p}% and ${q}% respectively. A randomly chosen item is known to be one ${item}. What is the probability it came from ${a}?`,'Share from the first source',[20,40,60],x=>{
  const u=x*p/100,v=(100-x)*q/100;return [B([u,v],'Source 1','Source 2'),`Both bars count only items ${item}. Source 1 is ${a} and source 2 is ${b}.`,
