@@ -262,7 +262,7 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 | 11 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 12 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
 | 13 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
-| 14 | Logic và lập luận (xem [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 14 | [Logic và lập luận](lesson:oly-logic) |
 | 15 | [Đếm và xác suất](lesson:oly-counting) |
 | 16 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 17 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |

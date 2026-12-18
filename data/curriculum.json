@@ -5608,6 +5608,12 @@
               "vi": "Đại số: hằng đẳng thức, phương trình và dãy số",
               "en": "Algebra: identities, equations and sequences",
               "minutes": 45
+            },
+            {
+              "id": "oly-logic",
+              "vi": "Logic và lập luận: nói thật, suy ngược, bất biến",
+              "en": "Logic and reasoning: truth-tellers, working backwards, invariants",
+              "minutes": 45
             }
           ]
         },
@@ -5631,6 +5637,12 @@
               "id": "oly-practice-test-2",
               "vi": "Đề luyện Olympic số 2",
               "en": "Olympiad practice test 2",
+              "minutes": 60
+            },
+            {
+              "id": "oly-practice-test-3",
+              "vi": "Đề luyện Olympic số 3",
+              "en": "Olympiad practice test 3",
               "minutes": 60
             }
           ]

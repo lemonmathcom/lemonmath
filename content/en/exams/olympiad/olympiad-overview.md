@@ -41,7 +41,7 @@ Almost every competition problem comes from one of these areas:
 2. **Counting and probability:** arrangements, choosing groups, counting the complement, probability as "favourable over total". Start with [Counting and probability](lesson:oly-counting).
 3. **Geometry:** angle chasing, areas, Pythagoras' theorem, similar triangles, circles. Often the key step is one extra line in the diagram. See the [Geometry lesson](lesson:oly-geometry).
 4. **Algebra:** equations, clever identities such as $\left(x+\dfrac1x\right)^2=x^2+2+\dfrac1{x^2}$, sequences and sums. See the [Algebra lesson](lesson:oly-algebra).
-5. **Logic and reasoning:** puzzles with clues, invariants, "who is telling the truth", working backwards.
+5. **Logic and reasoning:** puzzles with clues, invariants, "who is telling the truth", working backwards. See the [Logic lesson](lesson:oly-logic).
 
 You already know most of the ideas from school. The difference is that one problem may need two areas at once: counting with remainders, or algebra inside a geometry diagram.
 

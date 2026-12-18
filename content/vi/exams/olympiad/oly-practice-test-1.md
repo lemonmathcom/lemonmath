@@ -253,7 +253,7 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 | 2 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 3 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
 | 4 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
-| 5 | Logic và lập luận (xem [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 5 | [Logic và lập luận](lesson:oly-logic) |
 | 6 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 7 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 | 8 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
@@ -263,7 +263,7 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 | 12 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 | 13 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 | 14 | [Đếm và xác suất](lesson:oly-counting) |
-| 15 | Logic và lập luận (xem [bài hướng dẫn tự học](lesson:olympiad-overview)) |
+| 15 | [Logic và lập luận](lesson:oly-logic) |
 | 16 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
 | 17 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 | 18 | [Đếm và xác suất](lesson:oly-counting) |

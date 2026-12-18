@@ -262,7 +262,7 @@ Use this table to see which lesson to review for each question you missed.
 | 11 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
 | 12 | [Geometry: angles, areas and right triangles](lesson:oly-geometry) |
 | 13 | [Number theory: divisibility, remainders and last digits](lesson:oly-number-theory) |
-| 14 | Logic and reasoning (see [the self-study guide](lesson:olympiad-overview)) |
+| 14 | [Logic and reasoning](lesson:oly-logic) |
 | 15 | [Counting and probability](lesson:oly-counting) |
 | 16 | [Algebra: identities, equations and sequences](lesson:oly-algebra) |
 | 17 | [Geometry: angles, areas and right triangles](lesson:oly-geometry) |
