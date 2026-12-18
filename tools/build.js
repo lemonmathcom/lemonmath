@@ -27,6 +27,7 @@ const { renderMiniTests } = require('./lesson-mini-tests.js');
 const recovery = require('./recovery');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
+const { lessonMeta } = require('./lesson-meta');
 const { gradeMeta, chapterMeta } = require('./curriculum-meta');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit, worksheetDownload,
@@ -1488,8 +1489,9 @@ function lessonPage(lang, ls) {
     // Gọn nút (18/12/2026): one row at the end of the lesson; the journey is in the bottom bar, "Tìm bước sai" moved into this row
     (g.exam ? '' : ' <a class="jr-link" href="' + spotHref(lang, d, g, ch, ls) + '">🔎 ' + (lang === 'vi' ? 'Tìm bước sai' : 'Spot the error') + '</a>') + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
     '</article>\n' + pager;
+  const search = lessonMeta(lang, ls);
   const learning = {
-    '@context': 'https://schema.org', '@type': 'LearningResource', name: meta.title, description: meta.description, url: abs(d),
+    '@context': 'https://schema.org', '@type': 'LearningResource', name: meta.title, description: search.description, url: abs(d),
     inLanguage: LANG[lang].htmlLang, learningResourceType: isPaper ? 'exam paper' : 'lesson', educationalLevel: gName(lang, g),
     author: { '@type': 'Organization', name: site.name, url: site.url + '/' },
     isPartOf: { '@type': 'Course', name: ch[lang], url: abs(chapterDir(lang, ch)), provider: { '@type': 'Organization', name: site.name, url: abs(homeDir(lang)) } }
@@ -1497,7 +1499,7 @@ function lessonPage(lang, ls) {
   if (meta.minutes) learning.timeRequired = 'PT' + meta.minutes + 'M';
   if (C.modified) learning.dateModified = C.modified;
   put(lang, d, alt, shell({
-    lang, dir: d, altDir: alt, title: seoTitle(meta.title + ' | ' + (g.exam ? g[lang] : (lang === 'vi' ? 'Toán lớp ' + g.n : 'Grade ' + g.n + ' Maths'))), description: meta.description, ogType: 'article', body,
+    lang, dir: d, altDir: alt, title: seoTitle(search.title), description: search.description, ogType: 'article', body,
     math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
