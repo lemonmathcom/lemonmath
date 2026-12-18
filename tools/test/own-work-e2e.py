@@ -121,9 +121,11 @@ def run(br):
     t.goto(CR + '#/bai/' + code + '/cham'); t.wait_for_selector('.ink-box img', timeout=20000)
     t.wait_for_function('document.querySelector(".ink-box img").complete && document.querySelector(".ink-box img").naturalWidth > 0', timeout=10000)
     t.click('.ink-t.ink-r')
+    t.evaluate('window.scrollBy(0, document.querySelector(".ink-layer").getBoundingClientRect().top - 120)'); t.wait_for_timeout(300)
     box = t.locator('.ink-layer').first.bounding_box()
-    t.mouse.move(box['x'] + box['width'] * .15, box['y'] + box['height'] * .52); t.mouse.down()
-    for k in range(1, 12): t.mouse.move(box['x'] + box['width'] * (.15 + k * .03), box['y'] + box['height'] * (.52 + (k % 2) * .01))
+    y0 = box['y'] + min(box['height'], 900 - box['y']) * .45
+    t.mouse.move(box['x'] + box['width'] * .15, y0); t.mouse.down()
+    for k in range(1, 12): t.mouse.move(box['x'] + box['width'] * (.15 + k * .03), y0 + (k % 2) * 6, steps=2)
     t.mouse.up()
     check(t.locator('.ink-layer path').count() == 1, 'the red pen draws on the photo')
     t.click('.og-q[data-v="1"]'); t.fill('.og-c', 'Lời giải gọn, đúng. Nhớ ghi kết luận nhé!')
@@ -131,7 +133,7 @@ def run(br):
     t.click('.og-save'); t.wait_for_function('document.querySelector(".og-msg") && /lưu/i.test(document.querySelector(".og-msg").textContent)', timeout=10000)
     a = api('GET', '/v1/assignments/' + code, None, tok)
     at = next(x for x in a['attempts'] if x['student_id'] == an['id'])
-    check(at['essay']['3']['p'] == 1 and at['wait'] == 0 and len(at['photos'][0]['ink']) == 1, 'saved: 1 point, the comment and the pen mark')
+    check(at['essay']['3']['p'] == 1 and at['wait'] == 0 and len(at['photos'][0].get('ink') or []) == 1, 'saved: 1 point, the comment and the pen mark')
 
     dx, dk = ctx(PHONE, dark=True)
     dk.goto(CR + '#/bai/' + code + '/cham'); dk.wait_for_selector('#og-only', timeout=20000)

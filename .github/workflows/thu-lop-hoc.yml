@@ -9,7 +9,7 @@ on:
     branches: ['vuot-azota', 'thu-lop/**']
 
 permissions:
-  contents: read
+  contents: write   # only to keep the screenshots on the branch anh-thu-lop-hoc (replaced on each run)
 
 jobs:
   e2e:
@@ -50,3 +50,11 @@ jobs:
             /tmp/anh-thu
             /tmp/wrangler.log
           retention-days: 7
+      - name: Keep the screenshots on the branch anh-thu-lop-hoc
+        if: always()
+        run: |
+          [ -d /tmp/anh-thu ] || exit 0
+          cd /tmp/anh-thu && rm -f bai-lam.jpg
+          git init -q -b anh-thu-lop-hoc && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -q -m "Ảnh chạy thử Lớp học (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" anh-thu-lop-hoc

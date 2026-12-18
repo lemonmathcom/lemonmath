@@ -7,6 +7,8 @@ Soạn ngày 17/12/2026. Chủ dự án (Bờm) chọn ba tính năng ngày 17/1
 
 KHÔNG làm: chấm phiếu trắc nghiệm bằng camera. KHÔNG đưa AI vào website.
 
+**Trạng thái 18/12/2026 (tối):** Claude làm xong D1–D7 trên nhánh `vuot-azota` (commit f85c1ec): giao diện đã nối, điều khoản và bảo mật bản 19/12/2026, kiểm thử máy chủ và trang đạt, chạy thử trên Chrome bằng workflow "Chạy thử Lớp học trên trình duyệt". Chờ Bờm đồng ý rồi mới gộp vào main. Không cần giao FPT phần này nữa.
+
 Nhánh làm việc: `vuot-azota` trên https://github.com/lemonmathcom/lemonmath (tách từ main 3ddf7c5). Mọi việc tiếp theo làm trên nhánh này.
 
 ---
