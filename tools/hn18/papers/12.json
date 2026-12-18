@@ -1,0 +1,313 @@
+{
+  "grade": 12,
+  "code": "1216",
+  "count": 22,
+  "questions": [
+    {
+      "label": "I.1",
+      "question": "Trong không gian $Oxyz$, cho hai vectơ $\\vec a(2;3;1)$ và $\\vec b(1;1;0)$. Tọa độ của vectơ $\\vec a-\\vec b$ là",
+      "options": [
+        "$(-3;-4;-1)$.",
+        "$(-1;-2;-1)$.",
+        "$(3;4;1)$.",
+        "$(1;2;1)$."
+      ],
+      "tail": "",
+      "answer": "D",
+      "solution": "Trừ từng cặp tọa độ tương ứng: $\\vec a-\\vec b=(2-1;3-1;1-0)=(1;2;1)$.",
+      "checked": true,
+      "recheck": "D"
+    },
+    {
+      "label": "I.2",
+      "question": "Cho hàm số $y=f(x)$ có bảng biến thiên như hình dưới đây:",
+      "options": [
+        "$-5$.",
+        "$1$.",
+        "$3$.",
+        "$-3$."
+      ],
+      "tail": "Giá trị cực tiểu của hàm số đã cho bằng",
+      "answer": "C",
+      "solution": "Tại $x=1$, dấu của $f'(x)$ đổi từ âm sang dương. Hàm số giảm rồi tăng nên đạt cực tiểu tại $x=1$. Giá trị cực tiểu là $f(1)=3$.",
+      "checked": true,
+      "recheck": "C"
+    },
+    {
+      "label": "I.3",
+      "question": "Đường tiệm cận xiên của đồ thị hàm số $y=x+1-\\dfrac{1}{x}$ có phương trình là",
+      "options": [
+        "$y=x-1$.",
+        "$y=x+1$.",
+        "$y=x$.",
+        "$y=-x$."
+      ],
+      "tail": "",
+      "answer": "B",
+      "solution": "Hiệu giữa hàm số và $x+1$ là $-\\frac1x$. Khi $x\\to\\pm\\infty$, hiệu này tiến tới 0. Vậy tiệm cận xiên là $y=x+1$.",
+      "checked": true,
+      "recheck": "B"
+    },
+    {
+      "label": "I.4",
+      "question": "Cho một mẫu số liệu ghép nhóm có phương sai bằng $0{,}25$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho bằng",
+      "options": [
+        "0,5.",
+        "0,05.",
+        "0,0625.",
+        "0,125."
+      ],
+      "tail": "",
+      "answer": "A",
+      "solution": "Độ lệch chuẩn bằng căn bậc hai số học của phương sai: $s=\\sqrt{s^2}=\\sqrt{0{,}25}=0{,}5$.",
+      "checked": true,
+      "recheck": "A"
+    },
+    {
+      "label": "I.5",
+      "question": "Cho mẫu số liệu ghép nhóm có các tứ phân vị thứ nhất, thứ hai, thứ ba lần lượt là $Q_1,Q_2,Q_3$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đã cho bằng",
+      "options": [
+        "$Q_2-Q_1$.",
+        "$Q_3-Q_1$.",
+        "$Q_1-Q_3$.",
+        "$Q_3+Q_1-Q_2$."
+      ],
+      "tail": "",
+      "answer": "B",
+      "solution": "Khoảng tứ phân vị đo độ trải rộng của 50% số liệu ở giữa. Theo định nghĩa, ta lấy tứ phân vị thứ ba trừ tứ phân vị thứ nhất: $\\Delta_Q=Q_3-Q_1$.",
+      "checked": true,
+      "recheck": "B"
+    },
+    {
+      "label": "I.6",
+      "question": "Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "$(-\\infty;-1)$.",
+        "$(1;+\\infty)$.",
+        "$(-1;1)$.",
+        "$(-2;2)$."
+      ],
+      "tail": "",
+      "answer": "C",
+      "solution": "Đọc đồ thị từ trái sang phải: từ điểm $(-1;2)$ đến $(1;-2)$, đường cong đi xuống liên tục. Do đó hàm số nghịch biến trên $(-1;1)$.",
+      "checked": true,
+      "recheck": "C"
+    },
+    {
+      "label": "I.7",
+      "question": "Trong không gian $Oxyz$, cho vectơ $\\overrightarrow{OM}=2\\vec i+3\\vec j-\\vec k$. Tọa độ của điểm $M$ là",
+      "options": [
+        "$(2;3;1)$.",
+        "$(-2;3;1)$.",
+        "$(2;3;-1)$.",
+        "$(2;-3;-1)$."
+      ],
+      "tail": "",
+      "answer": "C",
+      "solution": "Tọa độ điểm $M$ là các hệ số của $\\vec i,\\vec j,\\vec k$ trong $\\overrightarrow{OM}$. Hệ số của $\\vec k$ là $-1$, nên $M(2;3;-1)$.",
+      "checked": true,
+      "recheck": "C"
+    },
+    {
+      "label": "I.8",
+      "question": "Khảo sát thời gian (đơn vị: phút) truy cập internet trong một ngày của 100 học sinh lớp 12, người ta thu được mẫu số liệu ghép nhóm như sau:",
+      "options": [
+        "80.",
+        "60.",
+        "50.",
+        "10."
+      ],
+      "tail": "Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
+      "answer": "C",
+      "solution": "Nhóm đầu có đầu mút trái là 30, nhóm cuối có đầu mút phải là 80. Khoảng biến thiên của mẫu ghép nhóm là $R=80-30=50$ phút.",
+      "checked": true,
+      "recheck": "C"
+    },
+    {
+      "label": "I.9",
+      "question": "Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Trên đoạn $[-1;2]$, hàm số đã cho đạt giá trị nhỏ nhất tại",
+      "options": [
+        "$x=0$.",
+        "$x=3$.",
+        "$x=1$.",
+        "$x=-1$."
+      ],
+      "tail": "",
+      "answer": "A",
+      "solution": "Trên $[-1;2]$, đồ thị đi từ $(-1;3)$ xuống $(0;-1)$ rồi lên $(2;3)$. Giá trị nhỏ nhất là $-1$, đạt tại $x=0$. Đề hỏi hoành độ của điểm thấp nhất.",
+      "checked": true,
+      "recheck": "A"
+    },
+    {
+      "label": "I.10",
+      "question": "Trong không gian $Oxyz$, cho hai điểm $M(1;-2;2)$ và $N(1;0;4)$. Gọi $I$ là trung điểm của đoạn thẳng $MN$, tọa độ của điểm $I$ là",
+      "options": [
+        "$(0;2;2)$.",
+        "$(2;-2;6)$.",
+        "$(1;0;3)$.",
+        "$(1;-1;3)$."
+      ],
+      "tail": "",
+      "answer": "D",
+      "solution": "Tọa độ trung điểm bằng trung bình cộng từng cặp tọa độ của hai đầu mút:\n$I\\left(\\dfrac{1+1}{2};\\dfrac{-2+0}{2};\\dfrac{2+4}{2}\\right)=(1;-1;3)$.",
+      "checked": true,
+      "recheck": "D"
+    },
+    {
+      "label": "I.11",
+      "question": "Cho hàm số $y=\\dfrac{ax+b}{cx+d}$ $(c\\ne0,ad-bc\\ne0)$ có đồ thị như hình vẽ. Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là",
+      "options": [
+        "$x=1$.",
+        "$x=2$.",
+        "$y=2$.",
+        "$y=1$."
+      ],
+      "tail": "",
+      "answer": "A",
+      "solution": "Đường nét đứt song song với trục tung đi qua điểm có hoành độ 1. Hai nhánh tiến ra vô cực khi $x$ tiến đến 1 từ hai phía. Vậy tiệm cận đứng là $x=1$. Đường $y=2$ là tiệm cận ngang.",
+      "checked": true,
+      "recheck": "A"
+    },
+    {
+      "label": "I.12",
+      "question": "Cho hình lăng trụ $ABC.A'B'C'$ (tham khảo hình vẽ). Vectơ nào sau đây bằng vectơ $\\overrightarrow{BC}$?",
+      "options": [
+        "$\\overrightarrow{B'C'}$.",
+        "$\\overrightarrow{B'C}$.",
+        "$\\overrightarrow{AB'}$.",
+        "$\\overrightarrow{A'B'}$."
+      ],
+      "tail": "",
+      "answer": "A",
+      "solution": "Mặt bên $BCC'B'$ là hình bình hành. Hai cạnh $BC$ và $B'C'$ song song, cùng độ dài và cùng hướng khi đi từ $B$ đến $C$ và từ $B'$ đến $C'$. Vậy $\\overrightarrow{BC}=\\overrightarrow{B'C'}$.",
+      "checked": true,
+      "recheck": "A"
+    },
+    {
+      "label": "II.1",
+      "question": "Kiểm tra khối lượng 50 gói cà phê của một dây chuyền đóng gói, người ta thu được mẫu số liệu ghép nhóm như sau:",
+      "options": [
+        "Số gói cà phê có khối lượng nhỏ hơn 500 gam là 7 gói.",
+        "Giá trị đại diện của nhóm $[500;502)$ là 500.",
+        "Trong mẫu số liệu ghép nhóm trên, khối lượng trung bình của các gói cà phê là 502,24 gam.",
+        "Phương sai của mẫu số liệu ghép nhóm trên lớn hơn 5,5."
+      ],
+      "tail": "",
+      "answer": "ĐSĐS",
+      "solution": "a) Đúng. Hai nhóm $[496;498)$ và $[498;500)$ chứa các gói nhẹ hơn 500 gam. Có $2+5=7$ gói.\nb) Sai. Trung điểm của nhóm $[500;502)$ là $(500+502)/2=501$ gam.\nc) Đúng. Các giá trị đại diện là 497, 499, 501, 503, 505, 507. Nhân từng giá trị với tần số tương ứng rồi cộng, ta được:\n$2\\cdot497+5\\cdot499+17\\cdot501+15\\cdot503+8\\cdot505+3\\cdot507=25\\,112$.\nVậy $\\bar x=25\\,112/50=502{,}24$ gam.\nd) Sai. Để tính gọn, trừ 502 khỏi từng giá trị đại diện. Các độ lệch là $-5,-3,-1,1,3,5$, có trung bình $0{,}24$. Tổng bình phương độ lệch có trọng số bằng $2\\cdot25+5\\cdot9+17+15+8\\cdot9+3\\cdot25=274$.\nPhương sai là $s^2=274/50-0{,}24^2=5{,}4224<5{,}5$.",
+      "checked": true,
+      "recheck": "ĐSĐS"
+    },
+    {
+      "label": "II.2",
+      "question": "Cho hàm số $y=f(x)=\\dfrac{x+1}{x-5}$.",
+      "options": [
+        "Tập xác định của hàm số $y=f(x)$ là $\\mathbb R\\setminus\\{5\\}$.",
+        "Hàm số $y=f(x)$ có đạo hàm là $y'=\\dfrac{6}{(x-5)^2}$.",
+        "Hàm số $y=f(x)$ đồng biến trên khoảng $(-\\infty;+\\infty)$.",
+        "Đồ thị của hàm số $y=f(x)$ không có điểm cực trị."
+      ],
+      "tail": "",
+      "answer": "ĐSSĐ",
+      "solution": "a) Đúng. Mẫu số khác 0 khi $x\\ne5$. Tập xác định là $\\mathbb R\\setminus\\{5\\}$.\nb) Sai. Viết $f(x)=1+\\dfrac6{x-5}$, suy ra $f'(x)=-\\dfrac6{(x-5)^2}$. Mệnh đề thiếu dấu trừ.\nc) Sai. Đạo hàm âm trên từng khoảng $(-\\infty;5)$ và $(5;+\\infty)$, nên hàm số nghịch biến trên từng khoảng đó. Hơn nữa, hàm số không xác định tại 5.\nd) Đúng. Đạo hàm tồn tại và khác 0 tại mọi điểm thuộc tập xác định. Không có điểm cực trị.",
+      "checked": true,
+      "recheck": "ĐSSĐ"
+    },
+    {
+      "label": "II.3",
+      "question": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$. Biết $AB=6, AC=3$ và $AA'=3$. Xét hệ tọa độ $Oxyz$ với gốc tọa độ $O$ trùng với điểm $A$ và các tia $Ox,Oy,Oz$ lần lượt trùng với các tia $AB,AC,AA'$ (tham khảo hình vẽ). Gọi $G$ là trọng tâm của tam giác $A'BC$.",
+      "options": [
+        "Tọa độ của điểm $B$ là $(6;0;0)$.",
+        "Tọa độ của điểm $G$ là $(6;3;3)$.",
+        "$\\overrightarrow{AB'}=(6;0;3)$.",
+        "Gọi $\\alpha$ là số đo của góc giữa hai vectơ $\\overrightarrow{AG}$ và $\\overrightarrow{AB'}$. Khi đó $\\cos\\alpha=\\dfrac{\\sqrt{30}}6$."
+      ],
+      "tail": "",
+      "answer": "ĐSĐĐ",
+      "solution": "a) Đúng. Gốc tọa độ là $A$, điểm $B$ nằm trên tia $Ox$ và $AB=6$, nên $B(6;0;0)$.\nb) Sai. Ta có $A'(0;0;3)$ và $C(0;3;0)$. Trọng tâm tam giác $A'BC$ có tọa độ là trung bình cộng tọa độ ba đỉnh, tức $G(6/3;3/3;3/3)=G(2;1;1)$.\nc) Đúng. Từ $B$ đi theo hướng $Oz$ thêm 3 đơn vị được $B'(6;0;3)$, nên $\\overrightarrow{AB'}=(6;0;3)$.\nd) Đúng. Tích vô hướng của $(2;1;1)$ và $(6;0;3)$ bằng $2\\cdot6+1\\cdot0+1\\cdot3=15$. Độ dài hai vectơ lần lượt là $\\sqrt6$ và $\\sqrt{45}$. Do đó $\\cos\\alpha=\\dfrac{15}{\\sqrt6\\sqrt{45}}=\\dfrac{\\sqrt{30}}6$.",
+      "checked": true,
+      "recheck": "ĐSĐĐ"
+    },
+    {
+      "label": "II.4",
+      "question": "Một cơ sở X chuyên lắp ráp một loại sản phẩm và bán ra thị trường với giá 40 triệu đồng cho mỗi sản phẩm. Chi phí mỗi tháng của cơ sở X là $C(x)=0{,}0005x^3+0{,}015x^2+22x+600$ (triệu đồng), với $x$ là số sản phẩm lắp ráp được trong tháng đó. Biết rằng, mỗi tháng cơ sở X lắp ráp được không quá 150 sản phẩm và số sản phẩm lắp ráp đều được bán hết trong tháng đó. Gọi $P(x)$ là lợi nhuận trong một tháng của cơ sở X (đơn vị: triệu đồng).",
+      "options": [
+        "Doanh thu trong một tháng của cơ sở X là $40x$ (triệu đồng).",
+        "$P(x)=-0{,}0005x^3-0{,}015x^2+18x-600$.",
+        "$P'(x)=-0{,}0015x^2-0{,}03x+18$.",
+        "Lợi nhuận trong một tháng mà cơ sở X đạt được có thể lớn hơn 550 triệu đồng."
+      ],
+      "tail": "",
+      "answer": "ĐĐĐS",
+      "solution": "a) Đúng. Bán hết $x$ sản phẩm với giá 40 triệu đồng mỗi sản phẩm, doanh thu là $40x$ triệu đồng.\nb) Đúng. Lợi nhuận bằng doanh thu trừ chi phí:\n$P(x)=40x-C(x)=-0{,}0005x^3-0{,}015x^2+18x-600$.\nc) Đúng. Lấy đạo hàm từng số hạng, được $P'(x)=-0{,}0015x^2-0{,}03x+18$.\nd) Sai. Phân tích $P'(x)=-0{,}0015(x-100)(x+120)$. Trên $[0;150]$, lợi nhuận tăng đến $x=100$ rồi giảm. Vì 100 là số nguyên hợp lệ, lợi nhuận lớn nhất là $P(100)=-500-150+1800-600=550$ triệu đồng. Cơ sở đạt đúng 550 triệu đồng, không thể vượt mức đó.",
+      "checked": true,
+      "recheck": "ĐĐĐS"
+    },
+    {
+      "label": "III.1",
+      "question": "Cho hàm số $y=f(x)=\\dfrac{x^2-x+m}{x-n}$ (với $m,n$ là hằng số) có đồ thị như hình vẽ:",
+      "options": [],
+      "tail": "Giá trị của $m+n$ bằng bao nhiêu?",
+      "answer": "2",
+      "solution": "Tiệm cận đứng trên hình là $x=1$, nên mẫu số $x-n$ bằng 0 tại 1, tức $n=1$.\nĐồ thị cắt trục tung tại $(0;-1)$, do đó $f(0)=\\dfrac{m}{-1}=-1$. Suy ra $m=1$. Vậy $m+n=2$.",
+      "checked": true,
+      "recheck": "2"
+    },
+    {
+      "label": "III.2",
+      "question": "Trong không gian $Oxyz$, cho hai vectơ $\\vec u(1;1;2)$ và $\\vec v(2;y;z)$. Biết rằng, vectơ $\\vec u$ cùng phương với vectơ $\\vec v$. Giá trị của $y^2+z^2$ bằng bao nhiêu?",
+      "options": [],
+      "tail": "",
+      "answer": "20",
+      "solution": "Vì $\\vec u$ và $\\vec v$ cùng phương và $\\vec u\\ne\\vec 0$, tồn tại $k$ sao cho $\\vec v=k\\vec u$.\nSo sánh tọa độ thứ nhất: $2=k\\cdot1$, nên $k=2$. Suy ra $y=2$, $z=4$. Vậy $y^2+z^2=2^2+4^2=20$.",
+      "checked": true,
+      "recheck": "20"
+    },
+    {
+      "label": "III.3",
+      "question": "Trong không gian với một hệ trục tọa độ $Oxyz$ cho trước có một đơn vị dài trên mỗi trục tương ứng với 1 km trên thực tế. Một chiếc máy bay di chuyển theo hướng và tốc độ không đổi từ điểm $B(240;250;8)$ đến điểm $C(170;225;8)$ trong 5 phút. Máy bay tiếp tục giữ nguyên hướng và tốc độ bay trong 2 phút tiếp theo thì đến điểm $D(x;y;z)$. Khi đó, máy bay (ở vị trí $D$) cách đài kiểm soát không lưu đặt tại điểm $A\\left(0;0;\\dfrac{3}{100}\\right)$ bao nhiêu ki-lô-mét (làm tròn kết quả đến hàng đơn vị)?",
+      "options": [],
+      "tail": "",
+      "answer": "258",
+      "solution": "Trong 5 phút, độ dời của máy bay là $\\overrightarrow{BC}=(-70;-25;0)$ km. Trong 2 phút tiếp theo, độ dời là $\\overrightarrow{CD}=\\dfrac25\\overrightarrow{BC}=(-28;-10;0)$ km.\nVậy $D(170-28;225-10;8)=D(142;215;8)$. Đài kiểm soát ở độ cao $3/100=0{,}03$ km nên chênh lệch độ cao là $7{,}97$ km.\n$AD=\\sqrt{142^2+215^2+7{,}97^2}\\approx257{,}784$ km. Làm tròn đến hàng đơn vị được 258 km.",
+      "checked": true,
+      "recheck": "258"
+    },
+    {
+      "label": "III.4",
+      "question": "Từ đoạn dây thép thẳng dài 280 cm, bạn Khuê dự định làm khung của một mô hình có dạng khối chóp cụt tứ giác đều với độ dài cạnh của đáy lớn gấp ba lần độ dài cạnh của đáy nhỏ. Đoạn dây thép này được sử dụng vừa đủ để làm tất cả 12 cạnh của khung gồm: 4 cạnh đáy lớn, 4 cạnh đáy nhỏ và 4 cạnh bên (tham khảo hình vẽ). Bạn Khuê cần chọn độ dài cạnh của đáy nhỏ bằng bao nhiêu xăng-ti-mét để thể tích mô hình khối chóp cụt đều lớn nhất (phần hao hụt ở các mối cắt và mối nối coi là không đáng kể)?",
+      "options": [],
+      "tail": "",
+      "answer": "10",
+      "solution": "Gọi cạnh đáy nhỏ là $x$ (cm), cạnh đáy lớn là $3x$ và cạnh bên là $l$. Tổng độ dài 12 cạnh là $4x+12x+4l=280$, nên $l=70-4x$.\nHai đáy là hai hình vuông đồng tâm khi chiếu vuông góc xuống đáy lớn. Hai đỉnh tương ứng lệch nhau $(3x-x)/2=x$ theo mỗi chiều. Hình chiếu của cạnh bên dài $x\\sqrt2$.\nTheo định lý Pythagore, chiều cao $h=\\sqrt{(70-4x)^2-2x^2}$. Điều kiện $l>x\\sqrt2$ cho $0<x<70/(4+\\sqrt2)$.\nThể tích là $V=\\dfrac h3(9x^2+x^2+\\sqrt{9x^4})=\\dfrac{13}3x^2h$.\nVì $V>0$, chỉ cần tìm giá trị lớn nhất của $F(x)=x^4h^2=x^4(4900-560x+14x^2)$.\nTa có $F'(x)=28x^3(x-10)(3x-70)$. Nghiệm $70/3$ nằm ngoài miền xét. Trong miền đã cho, đạo hàm dương khi $x<10$ và âm khi $x>10$. Vậy thể tích lớn nhất khi cạnh đáy nhỏ dài 10 cm.",
+      "checked": true,
+      "recheck": "10"
+    },
+    {
+      "label": "III.5",
+      "question": "Cho hàm số $y=f(x)$ có đạo hàm $f'(x)=x(x^2-25),\\forall x\\in\\mathbb R$. Hàm số $y=f(x)$ có tất cả bao nhiêu điểm cực trị?",
+      "options": [],
+      "tail": "",
+      "answer": "3",
+      "solution": "Phân tích $f'(x)=x(x-5)(x+5)$. Đạo hàm có ba nghiệm đơn $-5,0,5$.\nTừ trái sang phải, dấu của đạo hàm trên bốn khoảng là $-,+,-,+$. Đạo hàm đổi dấu qua cả ba nghiệm, nên hàm số có 3 điểm cực trị.",
+      "checked": true,
+      "recheck": "3"
+    },
+    {
+      "label": "III.6",
+      "question": "Cho tứ diện $OABC$ có các cạnh $OA,OB,OC$ đôi một vuông góc và $OA=OB=OC=6$. Gọi $M$ là trung điểm của cạnh $AC$. Tích vô hướng $\\overrightarrow{OA}\\cdot\\overrightarrow{BM}$ bằng bao nhiêu?",
+      "options": [],
+      "tail": "",
+      "answer": "18",
+      "solution": "Chọn các trục $Ox,Oy,Oz$ lần lượt theo các tia $OA,OB,OC$. Khi đó $A(6;0;0)$, $B(0;6;0)$, $C(0;0;6)$.\nTrung điểm của $AC$ là $M(3;0;3)$. Suy ra $\\overrightarrow{BM}=(3;-6;3)$ và $\\overrightarrow{OA}=(6;0;0)$.\nVậy $\\overrightarrow{OA}\\cdot\\overrightarrow{BM}=6\\cdot3+0\\cdot(-6)+0\\cdot3=18$.",
+      "checked": true,
+      "recheck": "18"
+    }
+  ],
+  "links": [
+    "https://lemonmath.com/vi/on-hk1/ha-noi-2026/12/1216/Toan-12-Ha-Noi-18-12-2026-ma-1216.pdf"
+  ],
+  "sourceChecked": true,
+  "updated": "2026-12-18T16:52:46+07:00",
+  "edition": "hn12-print"
+}

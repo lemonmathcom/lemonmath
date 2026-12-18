@@ -28,22 +28,47 @@ module.exports = function publish(out,analytics='',papers=files.map(f=>JSON.pars
     check(Number.isInteger(p.count) && p.count>0 && q.length===p.count && new Set(q.map(r=>r.label)).size===p.count,'Thiếu hoặc trùng câu');
     for (const r of q) check([r.label,r.question,r.answer,r.solution].every(valid) && r.checked===true && r.answer.trim()===r.recheck.trim(),'Cần đối chiếu '+r.label);
     const title=examName+' – Môn Toán lớp '+g+' – '+issuer+' – 18/12/2026'+(code?' · Mã '+code:'');
-    const body=p.edition==='hn5-print' ? require('./grade5')(p,out,dir,rich,esc) : '<p>Sở GD&amp;ĐT Hà Nội · '+(g===5?40:90)+' phút</p><p>Lời giải tham khảo do AI soạn và kiểm tra, có thể còn sai sót. Đây không phải đáp án chính thức của Sở. · Cập nhật '+new Date(updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})+'</p>'+
+    const body=['hn9-print','hn12-print'].includes(p.edition) ? require('./paper')(p,out,dir,rich,esc) : p.edition==='hn5-print' ? require('./grade5')(p,out,dir,rich,esc) : '<p>Sở GD&amp;ĐT Hà Nội · '+(g===5?40:90)+' phút</p><p>Lời giải tham khảo do AI soạn và kiểm tra, có thể còn sai sót. Đây không phải đáp án chính thức của Sở. · Cập nhật '+new Date(updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})+'</p>'+
       links.map((l,i)=>'<a href="'+esc(l)+'">Xem đề gốc tại nguồn '+(i+1)+'</a>').join(' · ')+
       '<h2>Tra nhanh đáp án</h2><nav>'+q.map((r,i)=>'<a href="#c'+i+'">'+esc(r.label)+' · '+rich(r.answer)+'</a>').join('')+'</nav>'+
       '<h2>Tóm tắt đề và lời giải</h2>'+q.map((r,i)=>'<section id="c'+i+'"><h3>'+esc(r.label)+'</h3><p>'+rich(r.question)+'</p><strong>'+rich(r.answer)+'</strong><p>'+rich(r.solution)+'</p></section>').join('')+
       '<a href="/vi/lien-he/">Báo lỗi kèm lớp, mã đề và số câu</a>';
-    pages.set(dir,{title,body});
+    const short='Đề và đáp án Toán lớp '+g+' Hà Nội 18/12/2026'+(code?' – Mã đề '+code:'')+' | Học kỳ I';
+    const desc='Tải đề kiểm tra định kỳ cuối học kỳ I môn Toán lớp '+g+' của Sở GDĐT Hà Nội năm học 2026–2027'+(code?', mã đề '+code:'')+'. '+({5:'8 câu trắc nghiệm và 4 bài tự luận.',9:'Lời giải 5 bài, có hình minh họa.',12:'Lời giải 22 câu, đủ cả 3 phần.'})[g];
+    pages.set(dir,{title,body,short,desc,g,code});
   }
   if (!pages.size) return;
   const nav='<nav>'+[...pages].map(([dir,p])=>'<a href="'+root+dir+'">'+p.title+'</a>').join('')+'</nav>';
   pages.set('',{title:hubTitle,body:'<p>Chọn đúng lớp và mã đề để đối chiếu lời giải tham khảo.</p>'+nav});
-  for (const [dir,{title,body}] of pages) {
+  for (const [dir,{title,body,short,desc,g,code}] of pages) {
+    const description=desc||'Tải đề Toán lớp 5, 9, 12 Hà Nội ngày 18/12/2026 và lời giải chi tiết từng câu. Có bản PDF để in, xem đáp án trực tiếp trên điện thoại.';
+    const url='https://lemonmath.com'+root+dir;
+    const data={'@context':'https://schema.org','@type':dir?'LearningResource':'CollectionPage',name:title,url,description,inLanguage:'vi-VN',...(g?{educationalLevel:'Lớp '+g,learningResourceType:'Đề kiểm tra có lời giải',about:'Toán học'}:{})};
+    const seo='<meta name="description" content="'+esc(description)+'"><meta property="og:title" content="'+esc(short||title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><script type="application/ld+json">'+JSON.stringify(data)+'</script>';
+
     const dest=path.join(out,root,dir);
     fs.mkdirSync(dest,{recursive:true});
-    fs.writeFileSync(path.join(dest,'index.html'),'<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+' | Lemonmath</title><link rel="canonical" href="https://lemonmath.com'+root+dir+'"><style>body{max-width:46rem;margin:auto;padding:1rem;color:#18352f;font:1.1rem/1.6 system-ui;overflow-wrap:anywhere}h1{font-size:1.65rem;line-height:1.3}a,strong{color:#086353}nav{display:flex;flex-wrap:wrap;gap:.5rem}nav a{background:#eef7ed;padding:.65rem;border-radius:.5rem;max-width:100%;overflow:auto}section{border-top:1px solid #bfd8cd;margin-top:1rem}p,strong{display:block;white-space:pre-line;overflow:auto;padding:.2rem 0}math{font-size:1.15em}@media print{nav a{padding:.15rem}section{break-inside:avoid}}</style>'+analytics+'<body><a href="/vi/">Lemonmath</a> · <a href="'+(dir?root:'/vi/on-hk1/')+'">'+(dir?'Chọn lớp và mã đề':'Ôn học kì I')+'</a><main><h1>'+title+'</h1>'+body+'</main></body></html>');
+    fs.writeFileSync(path.join(dest,'index.html'),'<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+seo+'<title>'+(short||'Đề và đáp án Toán lớp 5, 9, 12 Hà Nội 18/12/2026')+' | Lemonmath</title><link rel="canonical" href="https://lemonmath.com'+root+dir+'"><style>body{max-width:46rem;margin:auto;padding:1rem;color:#18352f;font:1.1rem/1.6 system-ui;overflow-wrap:anywhere}h1{font-size:1.65rem;line-height:1.3}a,strong{color:#086353}nav{display:flex;flex-wrap:wrap;gap:.5rem}nav a{background:#eef7ed;padding:.65rem;border-radius:.5rem;max-width:100%;overflow:auto}section{border-top:1px solid #bfd8cd;margin-top:1rem}p,strong{display:block;white-space:pre-line;overflow:auto;padding:.2rem 0}math{font-size:1.15em}@media print{nav a{padding:.15rem}section{break-inside:avoid}}</style>'+analytics+'<body><a href="/vi/">Lemonmath</a> · <a href="'+(dir?root:'/vi/on-hk1/')+'">'+(dir?'Chọn lớp và mã đề':'Ôn học kì I')+'</a><main><h1>'+title+'</h1>'+body+'</main></body></html>');
   }
 };
 
 module.exports.available = files.length > 0;
-module.exports.link = files.length ? '<a href="/vi/on-hk1/ha-noi-2026/">Đề và lời giải · '+hubTitle+'</a>' : '';
+module.exports.link = files.length ? '<a href="/vi/on-hk1/ha-noi-2026/">Đề và lời giải · '+hubTitle+'</a><br>'+files.map(f=>{
+  const {grade,code}=JSON.parse(fs.readFileSync(f,'utf8'));
+  return '<a href="'+root+grade+'/'+(code?code+'/':'')+'">Toán lớp '+grade+(code?' – Mã đề '+code:'')+'</a>';
+}).join(' · ') : '';
+module.exports.sitemap = out=>{
+  if(!files.length)return [];
+  const prefix=root.slice(1);
+  const entries=[{lang:'vi',dir:prefix.slice(0,-1),altDir:null,lastmod:'2026-12-18'}];
+  for(const f of files){
+    const {grade,code,updated}=JSON.parse(fs.readFileSync(f,'utf8'));
+    const dir=prefix+grade+(code?'/'+code:'');
+    const lastmod=updated.slice(0,10);
+    entries.push({lang:'vi',dir,altDir:null,lastmod});
+    for(const file of fs.readdirSync(path.join(out,dir)).filter(x=>x.endsWith('.pdf'))){
+      entries.push({lang:'vi',dir:dir+'/'+file,altDir:null,lastmod,isFile:true});
+    }
+  }
+  return entries;
+};

@@ -2711,7 +2711,7 @@ function writeSitemap() {
   urls.forEach((u) => { byKey[u.lang + ':' + u.dir] = u; });
   const rows = urls.map((u) => {
     // A standalone article with no corresponding translation has no alternate URL.
-    if (u.altDir === null) return '  <url><loc>' + esc(abs(u.dir)) + '</loc>' + (u.lastmod ? '<lastmod>' + u.lastmod + '</lastmod>' : '') + '</url>';
+    if (u.altDir === null) return '  <url><loc>' + esc(u.isFile ? site.url + '/' + u.dir : abs(u.dir)) + '</loc>' + (u.lastmod ? '<lastmod>' + u.lastmod + '</lastmod>' : '') + '</url>';
     const en = u.lang === 'en' ? u.dir : u.altDir, vi = u.lang === 'vi' ? u.dir : u.altDir;
     return '  <url><loc>' + esc(abs(u.dir)) + '</loc>' + (u.lastmod ? '<lastmod>' + u.lastmod + '</lastmod>' : '') +
       '<xhtml:link rel="alternate" hreflang="en" href="' + esc(abs(en)) + '"/><xhtml:link rel="alternate" hreflang="vi" href="' + esc(abs(vi)) + '"/>' +
@@ -2844,8 +2844,9 @@ async function main() {
   writePwa();
   const reviewDir = await require('./hk1')(OUT, ANALYTICS, site.url);
   urls.push({lang: 'vi', dir: reviewDir, altDir: null});
-  writeSitemap();
   require('./hn18/render')(OUT, ANALYTICS);
+  urls.push(...require('./hn18/render').sitemap(OUT));
+  writeSitemap();
   const size = sizeFuse();
   report();
   console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file)');
