@@ -1558,6 +1558,8 @@ const historyLab = require('../assets/history-lab');
 const people = require('../data/history-people.json');
 const portraits = require('../assets/history-people');
 const personDir = (lang, person) => px.join(historyDir(lang), person.id);
+const meaningDir = () => px.join(historyDir('vi'), 'y-nghia-cac-buoc-tien');
+const relatedIdeas = { 'liu-hui': 'chung-minh', 'al-khwarizmi': 'dai-so', euler: 'cau-truc', 'hoang-tuy': 'viet-nam' };
 
 function portraitShelf(lang, d) {
   const vi=lang==='vi';
@@ -1618,6 +1620,7 @@ function historyPeople(lang, world=false) {
       </section>
       <details class="hl-reading"><summary>${esc(story.question)}</summary><div>${esc(story.answer)}</div></details>
       <nav class="ht-menu"><a href="${shelf}">← ${vi?'Chọn câu chuyện':'All stories'}</a>
+      ${vi && relatedIdeas[p.id] ? '<a href="'+relDir(d,meaningDir())+'#'+relatedIdeas[p.id]+'">Ý nghĩa của bước tiến này</a>' : ''}
       <a href="${relDir(d,directory(lang,next))}">${vi?'Đọc tiếp':'Next'} · ${esc(next[lang].name||next.name)} →</a></nav>
       <div class="vp-sources"><strong>${vi?'Tư liệu cho câu chuyện':'Story sources'}</strong>
       ${p.sources.map(s=>'<a href="'+esc(s.url)+'">'+esc(s.label)+' ↗</a>').join('')}</div>
@@ -1649,6 +1652,13 @@ function historyLessonLink(lang, d, lesson) {
 }
 function historyPage(lang, page, practice = false) {
   if (!practice) { historyPeople(lang); worldShelf(lang); historyPeople(lang,true); }
+  const showMeaning = lang === 'vi' && !practice;
+  if (showMeaning) {
+    const source = path.join(ROOT, 'content', 'vi');
+    const pdf = 'toan-hoc-qua-cac-thoi-ky.pdf';
+    put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8'), '2026-12-18');
+    fs.copyFileSync(path.join(source, pdf), path.join(OUT, meaningDir(), pdf));
+  }
   const dir = practice ? historyTasksDir : historyDir;
   const file = practice ? 'history-challenges.md' : 'history-of-maths.md';
   const T = UI[lang], H = HIST_TEXT[lang], d = dir(lang), alt = dir(other(lang)), r = page.rendered, meta = page.meta;
@@ -1661,7 +1671,9 @@ function historyPage(lang, page, practice = false) {
   const jump = practice ? '' : '<p class="history-jump"><a href="' + relDir(d, historyTasksDir(lang)) + '">' +
     (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
-  const intro = practice ? '' : '<nav class="ht-menu"><a href="' + relDir(d,worldDir(lang)) + '">' +
+  const intro = practice ? '' : '<nav class="ht-menu">' +
+    (showMeaning ? '<a href="' + relDir(d,meaningDir()) + '">Toán học thay đổi cách ta suy nghĩ thế nào? · 5 mô phỏng →</a>' : '') +
+    '<a href="' + relDir(d,worldDir(lang)) + '">' +
     worldPeople.length + (lang === 'vi' ? ' chuyện nhà toán học thế giới' : ' world maths stories') +
     ' →</a><a href="#vn-tour">' +
     (lang === 'vi' ? 'Toán Việt Nam · 5 hoạt động' : 'Vietnam · 5 activities') + ' ↓</a><a href="#viet-nam">' +
@@ -2693,6 +2705,8 @@ function writeSitemap() {
   const byKey = {};
   urls.forEach((u) => { byKey[u.lang + ':' + u.dir] = u; });
   const rows = urls.map((u) => {
+    // A standalone article with no corresponding translation has no alternate URL.
+    if (u.altDir === null) return '  <url><loc>' + esc(abs(u.dir)) + '</loc>' + (u.lastmod ? '<lastmod>' + u.lastmod + '</lastmod>' : '') + '</url>';
     const en = u.lang === 'en' ? u.dir : u.altDir, vi = u.lang === 'vi' ? u.dir : u.altDir;
     return '  <url><loc>' + esc(abs(u.dir)) + '</loc>' + (u.lastmod ? '<lastmod>' + u.lastmod + '</lastmod>' : '') +
       '<xhtml:link rel="alternate" hreflang="en" href="' + esc(abs(en)) + '"/><xhtml:link rel="alternate" hreflang="vi" href="' + esc(abs(vi)) + '"/>' +
