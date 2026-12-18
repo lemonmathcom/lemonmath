@@ -30,8 +30,13 @@ const columns=`<div class="columns"><pre>   48,34
 module.exports=function(p,out,dir,rich,esc){
   const dest=path.join(out,'vi/on-hk1/ha-noi-2026',dir);
   fs.mkdirSync(dest,{recursive:true});
+  const downloads=[];
   for(const suffix of ['.pdf','-va-loi-giai.pdf']){
     fs.copyFileSync(path.join(__dirname,'papers',base+suffix),path.join(dest,base+suffix));
+    const name=base+suffix, solved=suffix!=='.pdf';
+    const size=Math.round(fs.statSync(path.join(dest,name)).size/1024);
+    const label=solved?'Đề và lời giải chi tiết':'Đề kiểm tra';
+    downloads.push(`<li><div><b>${label} môn Toán lớp 5</b><br><small>PDF · ${solved?6:4} trang A4 · ${size} KB</small></div><div><a href="${name}" target="_blank" rel="noopener" aria-label="Xem ${label.toLowerCase()}">Xem PDF</a><a class="save" href="${name}" download aria-label="Tải ${label.toLowerCase()} môn Toán lớp 5">↓ Tải về</a></div></li>`);
   }
   const q=p.questions;
   if(p.grade!==5 || q.length!==12)throw Error('Thiếu câu ở đề lớp 5');
@@ -46,6 +51,11 @@ module.exports=function(p,out,dir,rich,esc){
   .paper summary{cursor:pointer;font-weight:bold;color:#075844;min-height:1.8rem}
   .options,.columns{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.columns pre{font-size:clamp(13px,3.4vw,18px);margin:.6rem 0}
   .paper section:target{border-top:3px solid #087152}.paper section{scroll-margin-top:1rem}
+  .paper footer{margin-top:2rem;border-top:2px solid #086353}
+  .paper footer ul{padding:0;list-style:none}.paper footer li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.65rem;padding:1rem 0;border-bottom:1px solid #bfd8cd}
+  .paper footer small{color:#47665d}.paper footer li a{display:inline-block;padding:.6rem .8rem}
+  .paper footer .save{background:#086353;color:white;text-decoration:none;border-radius:.5rem}
+  @media print{.paper footer{display:none}}
   @media print{.paper details>*{display:block}.paper summary,.dl{display:none!important}}
   </style><div class="paper">
   <p>Sở GDĐT Hà Nội · Năm học 2026–2027 · 40 phút</p>
@@ -57,5 +67,7 @@ module.exports=function(p,out,dir,rich,esc){
   <section id="c${i}"><h3>${r.label}</h3><p>${rich(r.question)}</p>${figure(i)}${r.after?'<p>'+esc(r.after)+'</p>':''}
   ${r.options?'<div class="options">'+r.options.map((v,k)=>'<span>'+('ABCD'[k])+'. '+esc(v)+'</span>').join('')+'</div>':''}
   <details><summary>Xem đáp án và lời giải</summary><strong>${esc(r.answer)}</strong>${i===8?columns:''}<p>${rich(r.solution)}</p></details></section>`).join('')}
-  <p>Cập nhật ${new Date(p.updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})} · <a href="/vi/lien-he/">Báo lỗi theo số câu</a></p></div>`;
+  <footer id="tai-tai-lieu"><h2>Tải tài liệu</h2>
+  <ul>${downloads.join('')}</ul>
+  <p>Cập nhật ${new Date(p.updated).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})} · <a href="/vi/lien-he/">Báo lỗi theo số câu</a></p></footer></div>`;
 };
