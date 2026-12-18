@@ -67,6 +67,7 @@ module.exports=function(p,out,dir,rich,esc){
   <nav class="dl"><a href="${base}.pdf" download>Tải đề 4 trang (PDF)</a><a href="${base}-va-loi-giai.pdf" download>Tải đề và lời giải (PDF)</a></nav>
   <p>Đề được dàn lại từ bản chụp. <a href="${esc(p.links[0])}">Đối chiếu trên Tuyensinh247</a>.</p>
   <p>Lời giải tham khảo của Lemonmath có sử dụng AI. Đây chưa phải đáp án chính thức của Sở.</p>
+  ${require('./topics')(p.grade)}
   <details><summary>Tra nhanh đáp án của cả hai phần</summary><nav>${q.map((r,i)=>`<a href="#c${i}">${r.label} · ${esc(r.answer)}</a>`).join('')}</nav></details>
   ${q.map((r,i)=>`${i===0?'<h2>I. Trắc nghiệm (4,0 điểm)</h2><p>Khoanh vào chữ cái trước đáp án đúng hoặc thực hiện theo yêu cầu.</p>':i===8?'<h2>II. Tự luận (6,0 điểm)</h2>':''}
   <section id="c${i}"><h3>${r.label}</h3><p>${rich(r.question)}</p>${figure(i)}${r.after?'<p>'+esc(r.after)+'</p>':''}

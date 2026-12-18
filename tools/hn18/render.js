@@ -33,13 +33,17 @@ module.exports = function publish(out,analytics='',papers=files.map(f=>JSON.pars
       '<h2>Tra nhanh đáp án</h2><nav>'+q.map((r,i)=>'<a href="#c'+i+'">'+esc(r.label)+' · '+rich(r.answer)+'</a>').join('')+'</nav>'+
       '<h2>Tóm tắt đề và lời giải</h2>'+q.map((r,i)=>'<section id="c'+i+'"><h3>'+esc(r.label)+'</h3><p>'+rich(r.question)+'</p><strong>'+rich(r.answer)+'</strong><p>'+rich(r.solution)+'</p></section>').join('')+
       '<a href="/vi/lien-he/">Báo lỗi kèm lớp, mã đề và số câu</a>';
-    const short='Đề và đáp án Toán lớp '+g+' Hà Nội 18/12/2026'+(code?' – Mã đề '+code:'')+' | Học kỳ I';
-    const desc='Tải đề kiểm tra định kỳ cuối học kỳ I môn Toán lớp '+g+' của Sở GDĐT Hà Nội năm học 2026–2027'+(code?', mã đề '+code:'')+'. '+({5:'8 câu trắc nghiệm và 4 bài tự luận.',9:'Lời giải 5 bài, có hình minh họa.',12:'Lời giải 22 câu, đủ cả 3 phần.'})[g];
+    const short='Đề kiểm tra học kì 1 Toán lớp '+g+' Hà Nội 2026'+(code?' mã '+code:'')+' có đáp án';
+    const desc='Tải PDF đề Toán lớp '+g+' của Sở GDĐT Hà Nội ngày 18/12/2026'+(code?', mã đề '+code:'')+'. '+({
+      5:'Tra đáp án 8 câu trắc nghiệm và lời giải 4 bài tự luận về số thập phân, hình thang và tính nhanh.',
+      9:'Xem lời giải 5 bài tự luận, từ rút gọn căn thức đến chứng minh ON ⟂ BK bằng hình vẽ.',
+      12:'Tra đáp án 22 câu và xem cách tính lợi nhuận, tọa độ máy bay và thể tích chóp cụt.'
+    })[g];
     pages.set(dir,{title,body,short,desc,g,code});
   }
   if (!pages.size) return;
-  const nav='<nav>'+[...pages].map(([dir,p])=>'<a href="'+root+dir+'">'+p.title+'</a>').join('')+'</nav>';
-  pages.set('',{title:hubTitle,body:'<p>Chọn đúng lớp và mã đề để đối chiếu lời giải tham khảo.</p>'+nav});
+  const nav='<nav>'+[...pages].map(([dir,p])=>'<a href="'+root+dir+'">'+p.short+'</a>').join('')+'</nav>';
+  pages.set('',{title:hubTitle,short:'Đề Toán học kì 1 Hà Nội 2026 lớp 5, 9, 12 và đáp án',body:'<p>Chọn lớp để tải đề PDF, tra đáp án và xem lời giải tham khảo từng câu. Lớp 5 làm bài trong 40 phút, lớp 9 và lớp 12 trong 90 phút.</p>'+nav});
   for (const [dir,{title,body,short,desc,g,code}] of pages) {
     const description=desc||'Tải đề Toán lớp 5, 9, 12 Hà Nội ngày 18/12/2026 và lời giải chi tiết từng câu. Có bản PDF để in, xem đáp án trực tiếp trên điện thoại.';
     const url='https://lemonmath.com'+root+dir;
@@ -48,7 +52,7 @@ module.exports = function publish(out,analytics='',papers=files.map(f=>JSON.pars
 
     const dest=path.join(out,root,dir);
     fs.mkdirSync(dest,{recursive:true});
-    fs.writeFileSync(path.join(dest,'index.html'),'<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+seo+'<title>'+(short||'Đề và đáp án Toán lớp 5, 9, 12 Hà Nội 18/12/2026')+' | Lemonmath</title><link rel="canonical" href="https://lemonmath.com'+root+dir+'"><style>body{max-width:46rem;margin:auto;padding:1rem;color:#18352f;font:1.1rem/1.6 system-ui;overflow-wrap:anywhere}h1{font-size:1.65rem;line-height:1.3}a,strong{color:#086353}nav{display:flex;flex-wrap:wrap;gap:.5rem}nav a{background:#eef7ed;padding:.65rem;border-radius:.5rem;max-width:100%;overflow:auto}section{border-top:1px solid #bfd8cd;margin-top:1rem}p,strong{display:block;white-space:pre-line;overflow:auto;padding:.2rem 0}math{font-size:1.15em}@media print{nav a{padding:.15rem}section{break-inside:avoid}}</style>'+analytics+'<body><a href="/vi/">Lemonmath</a> · <a href="'+(dir?root:'/vi/on-hk1/')+'">'+(dir?'Chọn lớp và mã đề':'Ôn học kì I')+'</a><main><h1>'+title+'</h1>'+body+'</main></body></html>');
+    fs.writeFileSync(path.join(dest,'index.html'),'<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+seo+'<title>'+(short||'Đề và đáp án Toán lớp 5, 9, 12 Hà Nội 18/12/2026')+' | Lemonmath</title><link rel="canonical" href="https://lemonmath.com'+root+dir+'"><style>body{max-width:46rem;margin:auto;padding:1rem;color:#18352f;font:1.1rem/1.6 system-ui;overflow-wrap:anywhere}h1{font-size:1.65rem;line-height:1.3}a,strong{color:#086353}nav{display:flex;flex-wrap:wrap;gap:.5rem}nav a{background:#eef7ed;padding:.65rem;border-radius:.5rem;max-width:100%;overflow:auto}section{border-top:1px solid #bfd8cd;margin-top:1rem}p,strong{display:block;white-space:pre-line;overflow:auto;padding:.2rem 0}math{font-size:1.15em}.topics{font-size:.94rem;margin:1rem 0}.topics a{padding:.4rem .6rem}main [id]:target{scroll-margin-top:1rem;outline:2px solid #32836a;outline-offset:4px}@media print{.topics{display:none}}@media print{nav a{padding:.15rem}section{break-inside:avoid}}</style>'+analytics+'<body><a href="/vi/">Lemonmath</a> · <a href="'+(dir?root:'/vi/on-hk1/')+'">'+(dir?'Chọn lớp và mã đề':'Ôn học kì I')+'</a><main><h1>'+title+'</h1>'+body+'</main></body></html>');
   }
 };
 
@@ -57,15 +61,20 @@ module.exports.link = files.length ? '<a href="/vi/on-hk1/ha-noi-2026/">Đề v�
   const {grade,code}=JSON.parse(fs.readFileSync(f,'utf8'));
   return '<a href="'+root+grade+'/'+(code?code+'/':'')+'">Toán lớp '+grade+(code?' – Mã đề '+code:'')+'</a>';
 }).join(' · ') : '';
+module.exports.gradeLink = grade => files.map(f=>{
+  const {grade:g,code}=JSON.parse(fs.readFileSync(f,'utf8'));
+  if (grade!==g) return '';
+  return '<p><a href="'+root+g+'/'+(code?code+'/':'')+'">Đề Toán lớp '+g+' cuối học kì 1 Hà Nội 18/12/2026'+(code?' · Mã đề '+code:'')+' · Đáp án và lời giải</a></p>';
+}).join('');
 module.exports.sitemap = out=>{
   if(!files.length)return [];
   const prefix=root.slice(1);
-  const entries=[{lang:'vi',dir:prefix.slice(0,-1),altDir:null,lastmod:'2026-12-18'}];
+  const entries=[{lang:'vi',dir:prefix.slice(0,-1),altDir:null,lastmod:'2026-12-19'}];
   for(const f of files){
     const {grade,code,updated}=JSON.parse(fs.readFileSync(f,'utf8'));
     const dir=prefix+grade+(code?'/'+code:'');
     const lastmod=updated.slice(0,10);
-    entries.push({lang:'vi',dir,altDir:null,lastmod});
+    entries.push({lang:'vi',dir,altDir:null,lastmod:lastmod>'2026-12-19'?lastmod:'2026-12-19'});
     for(const file of fs.readdirSync(path.join(out,dir)).filter(x=>x.endsWith('.pdf'))){
       entries.push({lang:'vi',dir:dir+'/'+file,altDir:null,lastmod,isFile:true});
     }

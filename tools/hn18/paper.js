@@ -35,6 +35,7 @@ module.exports=function(p,out,dir,rich,esc){
   <p>Thời gian làm bài 90 phút · ${is9?'5 bài tự luận':'22 câu · Mã đề 1216'}</p>
   <nav><a class="save" href="${stem}.pdf" download>Tải đề PDF</a><a href="${stem}-va-loi-giai.pdf" download>Tải đề và lời giải</a></nav>
   <p>Đề được dàn lại từ bản chụp. Lời giải tham khảo của Lemonmath có sử dụng AI. Đây chưa phải đáp án chính thức của Sở.</p>
+  ${require('./topics')(p.grade)}
   <details><summary>Tra nhanh đáp án</summary><nav>${q.map((r,i)=>`<a href="#c${i+1}">${r.label} · ${esc(r.answer)}</a>`).join('')}</nav></details>
   ${q.map((r,i)=>(is9?nine(r,rich).replace('<article>',`<article id="c${i+1}">`):item(r,i+1,rich))+
     `<details><summary>Xem đáp án và hướng dẫn giải</summary><strong>${esc(r.answer)}</strong>${is9&&i===3?proof:''}<div class="reason">${rich(r.solution)}</div></details></article>`).join('')}
