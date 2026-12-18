@@ -1380,7 +1380,7 @@
         '<div class="sc-stats cr-stats">' + stat(T.sum.n, n + '/' + active) + (test
             ? (n ? stat(T.sum.mean, fmt(mean)) + stat(T.sum.range, n > 1 ? fmt(xs[0]) + '–' + fmt(xs[n - 1]) : fmt(xs[0])) + stat(T.sum.pass, Math.round(100 * xs.filter(function (v) { return v >= 5; }).length / n) + '%') : '')
             : stat(T.sum.todo, cnt('none') + cnt('locked')) + (!free && n ? stat(T.sum.mean, fmt(mean)) : '')) + '</div>' +
-        '<p class="cr-live">' + T.nowLine(cnt('work'), cnt('none') + cnt('locked'), test) + (waitN ? ' ' + o.O.waitLine(waitN) : '') + '</p>' +
+        '<p class="cr-live">' + T.nowLine(cnt('work'), cnt('none') + cnt('locked'), test) + (waitN ? ' · ' + o.O.waitLine(waitN) : '') + '</p>' +
         (test ? distHtml : remindHtml + fixHtml) +
         (free ? '<p class="tool-mini">' + T.freeHide + '</p>' : '') +
         '<div class="cr-scroll"><table class="lv-board cr-board"><thead><tr><th>' + T.no + '</th><th class="l">' + T.sname + '</th><th class="l">' + T.status + '</th>' + (free ? '' : '<th>' + T.score + '</th>') + '<th>' + T.time + '</th>' + (trackAway ? '<th title="' + esc(T.awayTip) + '">' + T.away + '</th>' : '') +
