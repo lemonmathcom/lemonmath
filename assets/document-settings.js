@@ -522,7 +522,8 @@
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
 
-  for (const button of document.querySelectorAll('.print-lesson, .foot-print')) {
+  // Gọn nút (18/12/2026): the footer's print button gets no checkbox of its own (and hides where the page has its own print row)
+  for (const button of document.querySelectorAll('.print-lesson')) {
     const next = button.nextElementSibling;
     if (next && next.classList.contains('lm-doc-footer-toggle')) footerToggle(next);
     else button.after(footerToggle());

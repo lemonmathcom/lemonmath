@@ -6,7 +6,7 @@ const UI = {
   en: {
     skip: 'Skip to content',
     menu: 'Open the menu and lesson list', openMenu: 'Open the menu', closeMenu: 'Close the menu', closeSearch: 'Close search',
-    theme: 'Switch between light and dark mode',
+    theme: 'Switch between light and dark mode', themeShort: 'Light or dark',
     search: 'Search lessons and topics',
     searchPh: 'Search lessons and topics…',
     switchTitle: 'Xem bằng tiếng Việt',
@@ -33,7 +33,7 @@ const UI = {
     aiTip: 'Using AI with this lesson? Try each exercise yourself first, ask only for hints, then check against the solutions above.', aiTipLink: 'How to learn with AI',
     teachers: 'Teachers',
     spreadH: 'Finding Lemonmath useful?', spreadP: 'Share a lesson, practice set or teaching tool with someone who could use it.',
-    spreadShare: 'Share this page', spreadCopy: 'Copy the link', spreadMail: 'Email', spreadSubject: 'A site for learning maths step by step', spreadBody: 'I found this useful for learning maths step by step:',
+    spreadShare: 'Share this page', spreadMore: 'Send another way', spreadCopy: 'Copy the link', spreadMail: 'Email', spreadSubject: 'A site for learning maths step by step', spreadBody: 'I found this useful for learning maths step by step:',
     loopH: 'Four steps to study on your own',
     loopParent: 'Help your child study for 15 minutes a day.', loopParentLink: 'Parent guide',
     loop: [
@@ -169,7 +169,7 @@ const UI = {
     practiceTopic: 'Topic practice',
     readyLibrary: 'Ready-made resources', gradeProgress: '% of lessons done by the learner using this device. Each learner has their own progress.',
     me: { hi: 'Hello! Are you…', roles: [['student', '🎒', 'A learner'], ['parent', '👪', 'A parent'], ['teacher', '🧑‍🏫', 'A teacher']],
-      qStudent: 'Which grade are you in?', qParent: 'Which grade is your child in?', changeRole: 'Change role', changeGrade: 'Change grade', who: 'Switch learner',
+      qStudent: 'Which grade are you in?', qParent: 'Which grade is your child in?', changeRole: 'Change role', changeGrade: 'Change grade', changeBoth: 'Change grade or role', who: 'Switch learner',
       go: 'Carry on', goStart: 'Start learning', today: 'What to do today', last: 'Your lesson', parentGo: 'See your child’s lessons', parentCorner: 'Parents’ corner', parentJourney: 'Follow your child’s journey',
       teacherIntro: 'Places teachers use most:', allGrades: 'Show all grades', soon: 'Lessons for this grade are on the way: have a look at the plan.' },
     today: { h: 'What to do today', review: 'Review', next: 'Learn next', start: 'Start', practise: 'Practise', all: 'See my whole journey',
@@ -207,7 +207,7 @@ const UI = {
   vi: {
     skip: 'Bỏ qua, đến nội dung chính',
     menu: 'Mở menu và danh sách bài học', openMenu: 'Mở menu', closeMenu: 'Đóng menu', closeSearch: 'Đóng ô tìm kiếm',
-    theme: 'Chuyển giữa giao diện sáng và tối',
+    theme: 'Chuyển giữa giao diện sáng và tối', themeShort: 'Sáng hoặc tối',
     search: 'Tìm bài học và chủ đề',
     searchPh: 'Tìm bài học, chủ đề…',
     switchTitle: 'Read in English',
@@ -234,7 +234,7 @@ const UI = {
     aiTip: 'Có dùng AI khi học bài này? Hãy tự làm từng bài trước, chỉ xin gợi ý, rồi đối chiếu với lời giải ở trên.', aiTipLink: 'Cách học cùng AI',
     teachers: 'Giáo viên',
     spreadH: 'Bạn thấy Lemonmath hữu ích?', spreadP: 'Gửi bài học, đề luyện hoặc công cụ giảng dạy cho người có thể dùng đến.',
-    spreadShare: 'Chia sẻ trang này', spreadZalo: 'Gửi qua Zalo', spreadZaloDone: 'Đã chép link, dán vào Zalo nhé', spreadCopy: 'Sao chép liên kết', spreadMail: 'Email', spreadSubject: 'Trang tự học Toán từng bước', spreadBody: 'Mình thấy trang này hữu ích để tự học toán từng bước:',
+    spreadShare: 'Chia sẻ trang này', spreadMore: 'Gửi qua Zalo, Facebook, Email', spreadZalo: 'Gửi qua Zalo', spreadZaloDone: 'Đã chép link, dán vào Zalo nhé', spreadCopy: 'Sao chép liên kết', spreadMail: 'Email', spreadSubject: 'Trang tự học Toán từng bước', spreadBody: 'Mình thấy trang này hữu ích để tự học toán từng bước:',
     loopH: 'Bốn bước tự học',
     loopParent: 'Cùng con học 15 phút mỗi ngày.', loopParentLink: 'Hướng dẫn cho phụ huynh',
     loop: [
@@ -371,7 +371,7 @@ const UI = {
     readyLibrary: 'Tài liệu có sẵn', gradeProgress: '% bài đã học của người đang học trên máy này. Mỗi người học có tiến độ riêng.',
     // Đợt 1 (16/12/2026): the home page asks who you are and which grade, then offers "Học tiếp"; the grade page shows "Hôm nay học gì?"
     me: { hi: 'Chào bạn! Bạn là…', roles: [['student', '🎒', 'Học sinh'], ['parent', '👪', 'Phụ huynh'], ['teacher', '🧑‍🏫', 'Giáo viên']],
-      qStudent: 'Em học lớp mấy?', qParent: 'Con bạn học lớp mấy?', changeRole: 'Đổi vai trò', changeGrade: 'Đổi lớp', who: 'Đổi người học',
+      qStudent: 'Em học lớp mấy?', qParent: 'Con bạn học lớp mấy?', changeRole: 'Đổi vai trò', changeGrade: 'Đổi lớp', changeBoth: 'Đổi lớp hoặc vai trò', who: 'Đổi người học',
       go: 'Học tiếp', goStart: 'Vào học', today: 'Hôm nay học gì?', last: 'Bài đang học', parentGo: 'Xem bài của con', parentCorner: 'Góc phụ huynh', parentJourney: 'Xem hành trình học của con',
       teacherIntro: 'Mấy chỗ thầy cô hay dùng:', allGrades: 'Xem tất cả các lớp', soon: 'Lớp này đang soạn bài, em xem trước lộ trình nhé.' },
     today: { h: 'Hôm nay học gì?', review: 'Ôn lại', next: 'Học tiếp', start: 'Bắt đầu', practise: 'Luyện thêm', all: 'Xem cả hành trình học',

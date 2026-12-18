@@ -61,11 +61,14 @@ function spotLink(lang, d, vi, en) {
 function notebookHref(lang, d) {
   return relDir(d, journeyDir(lang)) + '#mistakes';
 }
+function spotHref(lang, d, g, ch, lesson) {
+  const hash = lesson ? spot.lessonKey(g.n, lesson.id) : ch ? spot.key(g.n, ch.id) : 'g' + g.n;
+  return relDir(d, spot.dir(lang)) + '#' + hash;
+}
 function spotInvite(lang, d, g, ch, lesson) {
   if (g.exam) return '';
-  const hash = lesson ? spot.lessonKey(g.n, lesson.id) : ch ? spot.key(g.n, ch.id) : 'g' + g.n;
   const label = lang === 'vi' ? 'Tìm bước sai' : 'Spot the error';
-  return '<p class="pack-link"><a href="' + relDir(d, spot.dir(lang)) + '#' + hash + '">' + label + ' →</a></p>\n';
+  return '<p class="pack-link"><a href="' + spotHref(lang, d, g, ch, lesson) + '">' + label + ' →</a></p>\n';
 }
 function spotPage(lang) {
   const d = spot.dir(lang), altDir = spot.dir(other(lang));
@@ -501,9 +504,9 @@ function pageActions(lang, d, o) {
     '<button type="button" class="btn btn-outline print-lesson" onclick="window.lmPrint?lmPrint():print()">' + (o.before ? '📄 ' : '🖨 ') + esc(o.lesson ? T.printLesson : o.printLabel || T.printPage) + '</button> ' +
     // the footer choice is drawn here already (document-settings.js only wires it up): adding it later pushed the
     // whole lesson down on phones while the page loaded (16/12/2026, page speed check)
-    '<label class="lm-doc-footer-toggle no-print"><input type="checkbox" data-doc-footer checked>' + (lang === 'vi' ? 'In kèm chân trang Lemonmath' : 'Print with the Lemonmath footer') + '</label> ' +
-    '<button type="button" class="btn btn-outline share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.share) + '</button>' +
-    (o.why ? ' <a class="ws-why" href="' + relDir(d, paperDir(lang)) + '">' + esc(T.paperWhy) + '</a>' : '') + '</p>\n';
+    // Gọn nút (18/12/2026, owner: as few buttons as possible): sharing lives only in the closing block of every page, and
+    // "Vì sao nên in?" only in the Resources menu ("Học trên giấy").
+    '<label class="lm-doc-footer-toggle no-print"><input type="checkbox" data-doc-footer checked>' + (lang === 'vi' ? 'In kèm chân trang Lemonmath' : 'Print with the Lemonmath footer') + '</label></p>\n';
 }
 
 /* Closing block of every page: an invitation to pass the page on (works without JavaScript through the plain links). */
@@ -512,13 +515,16 @@ function spreadHtml(lang, url, title) {
   const fb = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
   const mail = 'mailto:?subject=' + encodeURIComponent(T.spreadSubject) + '&body=' + encodeURIComponent(T.spreadBody + '\n' + title + '\n' + url);
   return '<section class="spread" aria-labelledby="spread-h">\n  <div class="spread-in">' + mascot({ cls: 'spread-mark', mood: 'wow' }) + '<div><h2 id="spread-h">' + esc(T.spreadH) + '</h2>\n  <p>' + esc(T.spreadP) + '</p>\n' +
-    '  <p class="spread-actions"><button type="button" class="btn share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.spreadShare) + '</button> ' +
+    // Gọn nút (18/12/2026): one share button (the phone's share sheet, or copy the link on a computer); Zalo, Facebook,
+    // Email and "copy the link" wait in a small menu beside it instead of five buttons in a row.
     // Zalo (16/12/2026): Vietnamese parents and teachers mostly pass links on through Zalo, which has no simple
     // share address; the button copies the link, then opens the phone's share sheet or Zalo on the web (site.js).
-    (T.spreadZalo ? '<button type="button" class="btn btn-outline zalo-share" data-copied="' + esc(T.spreadZaloDone) + '">' + esc(T.spreadZalo) + '</button> ' : '') +
-    '<a class="btn btn-outline" href="' + esc(fb) + '" target="_blank" rel="noopener nofollow">Facebook</a> ' +
-    '<a class="btn btn-outline" href="' + esc(mail) + '">✉ ' + esc(T.spreadMail) + '</a> ' +
-    '<button type="button" class="btn btn-outline copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></p></div></div>\n</section>\n';
+    '  <div class="spread-actions"><button type="button" class="btn share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.spreadShare) + '</button>' +
+    '<details class="spread-more"><summary>' + esc(T.spreadMore) + '</summary><div class="spread-pop">' +
+    (T.spreadZalo ? '<button type="button" class="zalo-share" data-copied="' + esc(T.spreadZaloDone) + '">' + esc(T.spreadZalo) + '</button>' : '') +
+    '<a href="' + esc(fb) + '" target="_blank" rel="noopener nofollow">Facebook</a>' +
+    '<a href="' + esc(mail) + '">✉ ' + esc(T.spreadMail) + '</a>' +
+    '<button type="button" class="copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></div></details></div></div></div>\n</section>\n';
 }
 
 // "Report a mistake" in the footer: an email to Lemonmath with the page's title and address filled in, so a parent or
@@ -682,13 +688,14 @@ function shell(o) {
     '  <div class="searchbox" hidden><label class="sr" for="q">' + esc(T.search) + '</label>' + icon('search', 18) + '<input id="q" type="search" placeholder="' + esc(T.searchPh) + '" autocomplete="off" aria-controls="results"><ul id="results" class="results" hidden></ul></div>\n' +
     '  <button id="search-close" class="icon-btn" type="button" aria-label="' + esc(T.closeSearch) + '" hidden>✕</button>\n' +
     '  ' + switchLink + '\n' +
-    '  <button id="theme-btn" class="icon-btn" type="button" aria-label="' + esc(T.theme) + '" hidden>' + THEME_ICON + '</button>\n' +
     '</header>\n' +
     '<div class="layout">\n' + side +
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
     '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
-    '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></div>\n</footer>\n' +
+    '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button>' +
+    // Gọn nút (18/12/2026): light/dark moved here from the top bar; the print button hides on pages that have their own (style.css)
+    '<button id="theme-btn" class="foot-theme" type="button" aria-label="' + esc(T.theme) + '" hidden>' + THEME_ICON + '<span class="foot-theme-t">' + esc(T.themeShort) + '</span></button></div>\n</footer>\n' +
     tabbar +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
@@ -991,8 +998,8 @@ function homePage(lang) {
 
   const aiRole = '<section class="features ai-role" aria-labelledby="ai-h"><h2 id="ai-h">' + esc(T.aiH) + '</h2><p class="lead">' + esc(T.aiLead) + '</p><ul class="feat-grid">' +
     T.aiCards.map((c) => '<li class="feat"><span class="feat-ico" aria-hidden="true">' + c[0] + '</span><h3>' + esc(c[1]) + '</h3><p>' + esc(c[2]) + '</p></li>').join('') + '</ul>' +
-    '<p class="loop-teach">' + spotLink(lang, d, 'Tìm bước sai · Lớp 1–12', 'Spot the error · Grades 1–12') +
-    ' · <a href="' + notebookHref(lang,d) + '">' + (lang === 'vi' ? 'Ôn lại từ Sổ lỗi sai' : 'Review my mistakes') + '</a></p>' +
+    // the mistakes notebook is one tap away in the card at the top of the page (Gọn nút, 18/12/2026)
+    '<p class="loop-teach">' + spotLink(lang, d, 'Tìm bước sai · Lớp 1–12', 'Spot the error · Grades 1–12') + '</p>' +
     '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
   // What the site offers, counted at build time (14/12/2026, owner asked the home page to show Lemonmath's strengths).
   // Each item links to where it is; an item with nothing to count is left out.
@@ -1027,10 +1034,10 @@ function homePage(lang) {
     '<p class="hm-last" hidden><small>' + esc(M.last) + '</small> <span class="hm-last-t"></span></p>' +
     '<p class="hm-acts"><a class="btn hm-go" href="#grades">' + esc(M.go) + '</a> <a class="btn btn-outline hm-today" href="#grades">📅 ' + esc(M.today) + '</a></p>' +
     '<p class="hm-small"><a href="' + notebookHref(lang,d) + '">' + (lang === 'vi' ? 'Ôn lại từ Sổ lỗi sai' : 'Review my mistakes') + ' →</a></p>' +
-    '<p class="hm-small"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
+    '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeBoth) + '</button></p></div>' +
     '<div data-step="parent" hidden><p class="hm-hi"><span class="hm-gname"></span></p><p class="hm-acts"><a class="btn hm-pgo" href="#grades">' + esc(M.parentGo) + '</a> <a class="btn btn-outline" href="' + relDir(d, parentsDir(lang)) + '">' + esc(M.parentCorner) + '</a></p>' +
     '<p class="hm-small"><a href="' + relDir(d, journeyDir(lang)) + '">' + esc(M.parentJourney) + ' →</a></p>' +
-    '<p class="hm-small"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
+    '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeBoth) + '</button></p></div>' +
     '<div data-step="teacher" hidden><p class="hm-q">' + esc(M.teacherIntro) + '</p><p class="hm-teach">' + meTeach.map(([dir, name, hash]) => '<a href="' + relDir(d, dir) + hash + '">' + esc(name) + '</a>').join('') + '</p>' +
     '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div></div>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
@@ -1050,11 +1057,10 @@ function homePage(lang) {
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
-    '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
+    // Gọn nút (18/12/2026): the formula sheets (Resources menu) and learning offline (footer and grade pages) left the home page
     // "Học cùng nhau" and "Bốn bước tự học" left the home page (14/12/2026, owner: "có"): the arena and groups stay in the Practice menu,
     // parents and teachers have their own links at the top of the page.
     aiRole +
-    '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
     '<details class="featured home-more"><summary id="g10-h">' + esc(T.featuredG10) + '</summary><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></details>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true,
@@ -1090,8 +1096,9 @@ function gradeTools(lang, d, g) {
     return tool ? '<a class="btn' + cls + '" href="' + relDir(d, toolDir(lang, tool)) + '?grade=g' + g.n + query + '">' + esc(label) + '</a>' : '';
   }
   // T2 (Đợt 2, 16/12/2026): "Ôn trộn 10 câu" mixes the chapters this learner has studied (assets/tools/math-practice-bank.js)
+  // Gọn nút (18/12/2026): "Tạo phiếu" is a teachers' tool (Resources and Teachers menus); "Tìm bước sai" joins this row
   const links = link('math-practice', T.gradePractice(g.n), '', '&amp;level=') + link('math-practice', MIX_LABEL[lang], ' btn-outline', '&amp;mix=1') +
-    link('worksheet-generator', T.gradeWorksheet(g.n), ' btn-outline', '');
+    '<a class="btn btn-outline" href="' + spotHref(lang, d, g) + '">' + (lang === 'vi' ? 'Tìm bước sai' : 'Spot the error') + '</a>';
   return links ? '<nav class="grade-tools" aria-label="' + esc(T.quickLinks) + '">' + links + '</nav>' : '';
 }
 
@@ -1112,11 +1119,10 @@ function todayBox(lang, d, g, full) {
     const card = (icon, label, title, why, url) => '<a class="jr-step" href="' + esc(url) + '"><span class="jr-ico" aria-hidden="true">' + icon + '</span><span class="jr-st"><small>' + esc(label) +
       '</small><b>' + esc(title) + '</b><span>' + esc(why) + '</span></span><span class="jr-go" aria-hidden="true">→</span></a>';
     const who = g.n <= 5 ? 'em' : 'bạn';
-    inner = '<div class="today-head"><h2 id="hom-nay-h">📅 ' + esc(t.h) + '</h2><button type="button" class="today-who" aria-label="' + esc(t.who) + '"><span aria-hidden="true">🍋</span> ' + esc(t.who) + ' <span aria-hidden="true">⇄</span></button></div>' +
+    inner = '<div class="today-head"><h2 id="hom-nay-h">📅 ' + esc(t.h) + '</h2></div>' +   // "Đổi người học" is added by today.js only when this device has two learners or more
       '<div class="jr-steps">' + card('🚀', t.start, ls0.content[lang].meta.title, t.whyStart, href) +
       (practiceUrl ? card('🎯', t.practise, chName, t.whyPractise.replace('{x}', chName), practiceUrl + '&chapter=' + encodeURIComponent(href.split('/')[0])) : '') + '</div>' +
       '<p class="tool-mini lm-bubble"><span class="lm-face" aria-hidden="true"></span>' + esc(t.empty) + '</p>' +
-      '<p class="today-more"><a href="' + esc(journey) + '">' + esc(t.all) + ' →</a></p>' +
       '<a class="week-link" href="' + esc(journey) + '#jr-week">' + esc(lang === 'vi' ? 'Tuần mới bắt đầu rồi, ' + who + ' học một bài là đã có ngày đầu tiên!' : 'A fresh week! One lesson gives you your first study day.') + '</a>';
   }
   return '<section id="hom-nay" class="today-card" hidden aria-labelledby="hom-nay-h" data-journey="' + journey + '"' +
@@ -1156,10 +1162,8 @@ function gradePage(lang, g) {
   if (g === pastPaperTrack && pastPaperCount) return pastPapersPage(lang, g);
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
-  const everyday = !g.exam && g.n >= 1 && g.n <= 12
-    ? '<p class="core-invite"><a href="' + relDir(d, whyMaths.dir(lang)) + '#' + whyMaths.storyId(lang, g.n) + '">' +
-      (lang === 'vi' ? 'Vì sao cần học Toán? Thử tình huống lớp ' : 'Why learn maths? Try the real-life problem for grade ') + g.n + ' →</a></p>' : '';
-  const actions = full ? gradeTools(lang, d, g) + everyday : '';
+  // Gọn nút (18/12/2026): the why-maths line stays on the home page and in chapter pages, not above the chapter list
+  const actions = full ? gradeTools(lang, d, g) : '';
   // Try a worked example on the English Grade 10 index only.
   const vectors = full && !g.exam && lang === 'en' && g.n === 10 &&
     g.chapters.find(c => c.id === 'vectors')?.lessons.find(l => l.id === 'vector-sum-difference');
@@ -1176,8 +1180,9 @@ function gradePage(lang, g) {
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
     (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
-    // print and share sit under the chapter list (14/12/2026, owner: "Có, đổi luôn"), so the chapters are the first thing a learner sees
-    spotInvite(lang, d, g) + pageActions(lang, d, actions ? { printLabel: T.printChapters } : null) +
+    // Gọn nút (18/12/2026): no print-and-share row here any more; the footer's print button and the closing share block do it,
+    // and "Tìm bước sai" is in the row of buttons at the top (only shown here when that row is missing)
+    (actions ? '' : spotInvite(lang, d, g)) +
     '<nav class="pager" aria-label="' + esc(T.gradeNav) + '">' +
     (prev ? '<a class="pager-prev" href="' + relDir(d, gradeDir(lang, prev)) + '"><small>← ' + esc(g.exam ? T.prev : T.prevGrade) + '</small><span>' + esc(gName(lang, prev)) + '</span></a>' : '<span></span>') +
     (next ? '<a class="pager-next" href="' + relDir(d, gradeDir(lang, next)) + '"><small>' + esc(g.exam ? T.next : T.nextGrade) + ' →</small><span>' + esc(gName(lang, next)) + '</span></a>' : '<span></span>') + '</nav>';
@@ -1398,20 +1403,23 @@ function lessonPage(lang, ls) {
   const quick = checks.lesson(lang, ls.id, checkHref(lang, d));
   const drill = examDrills.find(item => item.id === ls.id);
   if (drill && !lessonHtml.includes('id="practice-ab"')) fail(C.rel + ': missing practice-ab anchor');
+  // Gọn nút (18/12/2026): the parts bar's "Mục lục" holds the same headings as the long contents list, so with the bar
+  // the list is drawn for readers without JavaScript only (toc-nojs; learn.js shows it again if the bar is not made)
+  const bar = isPaper ? '' : partsBarSlot(lang, lessonHtml, young);
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     (g.exam ? '' : whyLessons.show(lang, ls, link(chapterDir(lang, ch)))) +
     (hasLab ? labs.render(ls.id, lang) : '') +
-    pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
-    video + (!isPaper ? partsBarSlot(lang, lessonHtml, young) : '') +
+    pageActions(lang, d, { lesson: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + (bar ? toc.replace('<nav class="toc"', '<nav class="toc toc-nojs"') : toc) + '\n' +
+    video + bar +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
-    spotInvite(lang, d, g, ch, ls) +
     historyLessonLink(lang, d, ls.id) +
     (g.exam ? '' : '<a class="wl-return" href="#wl-thuc-te">' + (lang === 'vi' ? '↑ Quay lại câu hỏi đầu bài' : '↑ Revisit the opening question') + '</a>') +
-    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
-    (isPaper ? '' : '<p class="ai-tip">🤖 ' + esc(T.aiTip) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiTipLink) + ' →</a></p>\n') +
+    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button>' +
+    // Gọn nút (18/12/2026): one row at the end of the lesson; the journey is in the bottom bar, "Tìm bước sai" moved into this row
+    (g.exam ? '' : ' <a class="jr-link" href="' + spotHref(lang, d, g, ch, ls) + '">🔎 ' + (lang === 'vi' ? 'Tìm bước sai' : 'Spot the error') + '</a>') + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
     '</article>\n' + pager;
   const learning = {
     '@context': 'https://schema.org', '@type': 'LearningResource', name: meta.title, description: meta.description, url: abs(d),

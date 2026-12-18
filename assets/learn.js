@@ -386,6 +386,9 @@
     if (wait) wait.parentNode.replaceChild(bar, wait);
     else prose.parentNode.insertBefore(bar, prose);
   } else if (wait) wait.parentNode.removeChild(wait);
+  // Gọn nút (18/12/2026): the long contents list (toc-nojs) is hidden while the bar's "Mục lục" holds the same headings
+  var tocList = $('.toc-nojs', art);
+  if (tocList && !(bar.parentNode && $('.lp-toc', bar))) tocList.classList.add('toc-show');
   initVoice();
   if (bar.parentNode) {
     place();

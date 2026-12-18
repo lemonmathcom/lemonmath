@@ -144,3 +144,12 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Thân bài dùng cú pháp bài học (:::example, :::story, :::exercise ::hint ::solution) và liên kết lesson:<id> sang bài học liên quan; id bài bị đổi/xoá thì build báo lỗi.
 - Mọi dữ kiện có nguồn ở mục "Nguồn tham khảo" / "Sources" cuối bài (MacTutor, bảo tàng, IMU, IMO, báo chí…). Thêm dữ kiện mới thì thêm nguồn; chỗ còn tranh luận (Lương Thế Vinh và Đại thành toán pháp, năm đỗ trạng nguyên) viết rõ là còn bàn.
 
+
+## Gọn nút (18/12/2026, chủ dự án: "giảm thiểu số nút … nút chỉ xuất hiện ở chỗ thật sự cần thiết")
+- Mỗi trang chỉ một nút In: trang có hàng In riêng (.print-lesson) thì nút In ở chân trang ẩn (style.css); ô "In kèm chân trang" chỉ đi cùng hàng In đó (document-settings.js).
+- Chia sẻ chỉ ở khối cuối trang (spreadHtml): một nút "Chia sẻ trang này" + menu nhỏ "Gửi qua Zalo, Facebook, Email" (Zalo, Facebook, Email, Sao chép liên kết). pageActions không còn nút Chia sẻ và link "Vì sao nên in?".
+- Nút sáng/tối (#theme-btn) chuyển từ thanh trên xuống dòng cuối chân trang (chữ "Sáng hoặc tối"); hw.js vẫn mượn nó cho thanh làm bài.
+- Trang chủ: một link "Đổi lớp hoặc vai trò" (data-act="role"); bỏ dòng Công thức, dòng Học không cần mạng và link Sổ lỗi sai thứ hai ở mục AI.
+- Trang lớp: hàng nút đầu trang = Luyện tập lớp N · Ôn trộn 10 câu · Tìm bước sai (Tạo phiếu ở menu Tài liệu/Giáo viên); bỏ dòng "Vì sao cần học Toán?", hàng In/Chia sẻ dưới danh sách chương, link "Xem cả hành trình học"; "Đổi người học" chỉ hiện khi máy có từ hai người học (today.js).
+- Bài học: mục lục dài (toc-nojs) ẩn khi có thanh "Học · Ví dụ · Luyện tập · Mục lục" (learn.js thêm toc-show nếu không có thanh); cuối bài một hàng: Đánh dấu đã học xong · Tìm bước sai · Ôn tập chương · Luyện cả chương (Hành trình ở thanh dưới); bỏ dòng "Cách học cùng AI".
+- Không đổi đường dẫn nào. Muốn thêm nút mới: hỏi "nút này có thật sự cần ở đây không, hay đã có ở menu/chân trang?".

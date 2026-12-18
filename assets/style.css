@@ -1387,6 +1387,7 @@ button.cr-report-metric:hover:not(:disabled) { border-color: currentColor; }
 }
 .hw-focus .jn-who { white-space: normal; }
 .hw-focus .jn-bar #theme-btn {
+  display: inline-flex; align-items: center; justify-content: center; height: 44px; border: 1px solid; border-radius: 999px; cursor: pointer;
   order: 1; width: 44px; padding: 0;
   background: var(--surface); color: var(--ink); border-color: var(--hw-edge);
   box-shadow: none; transform: none;
@@ -2251,3 +2252,27 @@ body:has(.today-card .lm-bubble) .grade-mascot { display: none; }
 .lmg-board [tabindex]:focus-visible { outline: 3px solid var(--lvl-ink); }
 
 .lmg-live:has(.drag-read) .lmg-tools { position: static; justify-content: flex-end; margin-bottom: 6px; }
+
+/* Gọn nút (18/12/2026, owner: as few buttons as possible, only where they are needed) */
+/* one print button per page: the footer's hides where the page has its own print row */
+body:has(.print-lesson) .foot-print { display: none; }
+/* light/dark: a small text button at the foot of the page instead of an icon in the top bar */
+.foot-theme { display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; padding: 8px 4px; color: var(--link); font: inherit; cursor: pointer; }
+.foot-theme[hidden] { display: none; }
+.foot-theme svg { width: 16px; height: 16px; }
+.foot-theme-t { text-decoration: underline; text-underline-offset: 3px; }
+.jn-bar #theme-btn .foot-theme-t { display: none; }
+/* the closing share block: one button, other ways in a small menu */
+.spread-actions { align-items: center; }
+.spread-more { position: relative; }
+.spread-more > summary { list-style: none; cursor: pointer; padding: 9px 6px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.spread-more > summary::-webkit-details-marker { display: none; }
+.spread-more > summary::after { content: " ▾"; }
+.spread-more[open] > summary::after { content: " ▴"; }
+.spread-pop { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; padding: 6px 0 2px; }
+.spread-pop a, .spread-pop button { border: 0; background: transparent; padding: 6px 2px; color: #2B2A33; font: 700 1rem var(--font); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.spread-pop button[hidden] { display: none; }
+@media (min-width: 761px) { .spread-more[open] { flex-basis: 100%; } .spread-pop { justify-content: flex-start; } }
+@media (max-width: 760px) { .spread-more { flex-basis: 100%; } }
+/* lessons with the parts bar: its "Mục lục" replaces the long contents list (learn.js adds toc-show when there is no bar) */
+.js .toc-nojs:not(.toc-show) { display: none; }
