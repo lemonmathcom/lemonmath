@@ -39,13 +39,13 @@
   var chOf = nx || last, practice = box.getAttribute('data-practice');
   if (chOf && practice && (last || nx)) steps.push(card('🎯', T.practise, chOf.chName, fill(T.whyPractise, chOf.chName), practice + '&chapter=' + encodeURIComponent(chOf.ch)));
 
-  var me = window.lmMe ? window.lmMe.cur() : null;
+  // Gọn nút (18/12/2026): "Đổi người học" only when this device has two learners or more (the home page card adds learners)
+  var me = window.lmMe && window.lmMe.list().length > 1 ? window.lmMe.cur() : null;
   var html = '<div class="today-head"><h2 id="hom-nay-h">📅 ' + esc(T.h) + '</h2>' +
     (me ? '<button type="button" class="today-who" aria-label="' + esc(T.who) + '"><span aria-hidden="true">' + esc(me.av || '🍋') + '</span> ' + esc(me.name || T.who) + ' <span aria-hidden="true">⇄</span></button>' : '') + '</div>';
   if (allDone) html += '<p class="jr-done">🏆 ' + esc(T.allDone) + '</p>';
   html += '<div class="jr-steps">' + steps.join('') + '</div>';
   if (!last) html += '<p class="tool-mini">' + esc(T.empty) + '</p>';
-  html += '<p class="today-more"><a href="' + esc(box.getAttribute('data-journey')) + '">' + esc(T.all) + ' →</a></p>';
   var doc = J.doc(), whoText = T.young ? 'em' : 'bạn';
   doc.effort = J.read('lm-effort', {});
   var week = window.lmPlan.week(doc, Date.now()), parts = [];

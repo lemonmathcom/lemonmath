@@ -1,0 +1,472 @@
+{
+  "real-exponents": [
+    {
+      "vi": "Lớp mình gói những khối gỗ nhiều màu để tặng góc đồ chơi của các em nhỏ.",
+      "en": "Your class is wrapping colourful wooden blocks for the younger pupils’ play corner."
+    },
+    {
+      "vi": "Tấm ảnh vuông chụp cả đội sắp được phóng lớn để treo ở hành lang. Linh muốn giữ nguyên khuôn hình.",
+      "en": "Linh is enlarging a square team photo for the school corridor. She wants to keep its shape."
+    }
+  ],
+  "logarithms": [
+    {
+      "vi": "Cô giáo muốn các nhóm múa tỏa dần ra khắp sân khấu.",
+      "en": "The dance teacher wants small groups to spread across the stage as the music builds."
+    },
+    {
+      "vi": "Tại gian trưng bày vô tuyến, Nam thấy tín hiệu tăng gấp nhiều lần mà con số trên màn hình chỉ nhích lên một chút.",
+      "en": "At a radio exhibition, Nam notices that a much stronger signal barely changes the display."
+    }
+  ],
+  "exp-log-functions": [
+    {
+      "vi": "Mai đang vẽ một cành lá để làm đường viền cho trang sách.",
+      "en": "Mai is drawing a leafy border for a page in her book."
+    },
+    {
+      "vi": "Trong hang đá của trò chơi, tiếng gọi của em cứ nhỏ dần sau mỗi nhịp vang.",
+      "en": "Your call fades with each echo in a cave in the game."
+    }
+  ],
+  "exp-log-equations": [
+    {
+      "vi": "Đội phim muốn gửi đoạn kết vở kịch cho cả lớp nhưng hộp thư giới hạn kích thước tệp.",
+      "en": "The film club wants to share the last scene of the play, but the file must fit an email attachment limit."
+    },
+    {
+      "vi": "Bình viết một quy tắc đơn giản để vẽ tán cây mỗi lúc một rậm hơn.",
+      "en": "Binh writes a drawing rule that makes a tree grow bushier with each round."
+    }
+  ],
+  "derivative-definition": [
+    {
+      "vi": "Chiếc xe đồ chơi tăng tốc trên đường đua. Hà dừng đoạn phim đúng một khung hình và muốn biết lúc ấy xe chạy nhanh đến đâu.",
+      "en": "Ha pauses a film of a toy car speeding up on a track. She wants to know its speed at that instant."
+    },
+    {
+      "vi": "Cuộn chỉ lớn dần trên trục máy. Thợ dệt muốn biết tốc độ cuốn ở đúng khoảnh khắc em chọn.",
+      "en": "As the reel grows, a weaver wants to know the winding speed at a particular instant."
+    }
+  ],
+  "differentiation-rules": [
+    {
+      "vi": "Lớp đang in thiệp mời ông bà tới xem văn nghệ. Nếu đặt thêm thiệp, mỗi chiếc sẽ rẻ đi bao nhiêu?",
+      "en": "Your class is printing invitations for a grandparents’ concert. Will an extra card make much difference to the average price?"
+    },
+    {
+      "vi": "Nhóm tình nguyện cân nhắc đặt thêm huy hiệu. Các bạn muốn biết tiền làm khuôn chia cho mỗi chiếc giảm nhanh đến đâu.",
+      "en": "A volunteer group may order extra badges. How quickly will each badge’s share of the set-up cost fall?"
+    }
+  ],
+  "second-derivative": [
+    {
+      "vi": "Người làm trò chơi đang chỉnh cảnh đoàn tàu rời ga. Muốn chuyển động tự nhiên, bạn ấy cần biết vận tốc tăng nhanh đến đâu.",
+      "en": "A game designer animating a train leaving a station wants to know how quickly its speed increases."
+    },
+    {
+      "vi": "Trong phòng thực hành, em xem lại chuyển động của một con trượt trên thanh ray thẳng.",
+      "en": "In the school lab you replay the motion of a slider on a straight rail."
+    }
+  ],
+  "perpendicular-lines-space": [
+    {
+      "vi": "Khi quay từ trên cao, đạo diễn muốn máy quay chạy ngang qua hướng di chuyển của diễn viên đúng một góc vuông.",
+      "en": "For an overhead shot, the director wants the camera to travel at right angles to an actor’s path."
+    },
+    {
+      "vi": "Nhóm điều khiển máy bay muốn mô hình bay ngang qua một vạch sơn trên sân theo hướng vuông góc.",
+      "en": "The flying club wants a model plane to cross a painted line on the pitch at right angles."
+    }
+  ],
+  "line-perpendicular-plane": [
+    {
+      "vi": "Sau khi dựng cột cờ trên sa bàn, Khôi muốn kiểm tra xem cột đã thẳng đứng chưa bằng một sợi chỉ căng.",
+      "en": "Khoi stretches a thread from the top of a model flagpole to check whether the pole stands upright."
+    },
+    {
+      "vi": "Lan muốn kiểm tra trụ đèn trên mô hình phòng đọc trước khi dán cố định.",
+      "en": "Lan checks a lamp post in a model reading room before gluing it in place."
+    }
+  ],
+  "orthogonal-projection-angle": [
+    {
+      "vi": "Ánh đèn sân khấu cần rọi đúng vào dấu chân của diễn viên trên sàn.",
+      "en": "A stage light needs to shine straight onto the mark where the actor will stand."
+    },
+    {
+      "vi": "Trong trò chơi, em vạch một đường bay thẳng từ khinh khí cầu xuống bến đỗ.",
+      "en": "You are plotting a straight descent from a balloon to its landing spot in a game."
+    }
+  ],
+  "perpendicular-planes": [
+    {
+      "vi": "Vy mở máy tính để cả nhóm cùng xem ảnh. Bạn tò mò vì sao mở rộng thêm có lúc lại làm mép trên thấp xuống.",
+      "en": "Vy opens a laptop to show the group some photos. Why does opening it wider sometimes lower the top edge?"
+    },
+    {
+      "vi": "Tấm thiệp sinh nhật có một trang bật lên khi mở. Em muốn biết lúc nào trang ấy dựng cao nhất.",
+      "en": "One panel of a birthday card pops up as the card opens. You want to find when it stands tallest."
+    }
+  ],
+  "distances-space": [
+    {
+      "vi": "Duy dùng một sợi chỉ để tìm đoạn nối ngắn nhất giữa hai đường thẳng chứa hai mép hộp bút.",
+      "en": "Duy uses thread to find the shortest link between the lines along two edges of a pencil box."
+    },
+    {
+      "vi": "Người làm mô hình cần đo khoảng cách ngắn nhất giữa hai đường thẳng chứa hai thanh của khung trưng bày.",
+      "en": "A model maker needs the shortest distance between the lines along two rails of a display frame."
+    }
+  ],
+  "volumes": [
+    {
+      "vi": "Mai dùng ca đong để san bột vào hộp, rồi gạt mặt bột cho phẳng.",
+      "en": "Mai pours flour into a container with a measuring jug and levels the surface."
+    },
+    {
+      "vi": "Trước khi gieo hạt, tổ làm vườn cần đong vừa đủ đất để rải đều trong khay.",
+      "en": "Before sowing, the gardening group measures out enough soil for an even layer in a tray."
+    }
+  ],
+  "union-intersection-events": [
+    {
+      "vi": "Trước cuộc chạy tiếp sức, em rút một thẻ úp. Bạn chỉ bật mí rằng số trên thẻ không vượt quá k. Thông tin ấy có làm đổi cơ hội rút được số chẵn không?",
+      "en": "Before a relay you draw a face-down card. A friend says its number is at most k. Does that clue change the chance of an even number?"
+    },
+    {
+      "vi": "Ở hội chợ, phần thưởng dành cho người quay được số chẵn. Em nghe người dẫn trò báo số vừa quay không lớn hơn k.",
+      "en": "At the fair, an even number wins a prize. The host tells you the number the pointer landed on is at most k."
+    }
+  ],
+  "addition-rule": [
+    {
+      "vi": "Gian hàng tặng một chiếc thẻ đánh dấu trang cho mỗi bạn mua truyện hoặc bút, kể cả khi bạn mua cả hai.",
+      "en": "The stall gives one bookmark to each pupil who buys a book or a pen, even if they buy both."
+    },
+    {
+      "vi": "Ban nhạc muốn biết bao nhiêu bạn có mặt ít nhất một buổi cuối tuần. Một số bạn tập cả hai ngày.",
+      "en": "The band wants to count everyone who rehearsed at the weekend. Some pupils came on both days."
+    }
+  ],
+  "multiplication-rule": [
+    {
+      "vi": "Em cần quay trúng hình bông hoa trên cả hai vòng quay khác nhau để ghép đủ một cặp.",
+      "en": "You need a flower on each of two different spinners to complete a matching pair."
+    },
+    {
+      "vi": "Trò ném vòng có hai cọc ở hai khoảng cách khác nhau. Muốn nhận quà, em phải ném trúng cả hai.",
+      "en": "A ring-toss game has two pegs at different distances. To win a prize you need a ring on each peg."
+    }
+  ],
+  "monotonicity-extrema": [
+    {
+      "vi": "Mẻ xoài đang sấy. Lan theo dõi nhiệt độ y theo thời gian x tính bằng phút để biết lúc nào buồng sấy bắt đầu nguội.",
+      "en": "Mango slices are drying. Lan tracks the temperature y after x minutes to see when the dryer starts to cool."
+    },
+    {
+      "vi": "Nhóm em làm sa bàn công viên. Trên bản vẽ, x đo vị trí dọc tuyến và y là độ cao của xe.",
+      "en": "Your team is building a model park. On the plan, x marks the position along the ride and y gives the height of the car."
+    }
+  ],
+  "max-min-values": [
+    {
+      "vi": "Quầy sách hội trường cần thêm một bạn vào lúc đông khách nhất. Gọi x là số giờ từ khi mở cửa, y là số lượt khách dự kiến mỗi giờ.",
+      "en": "The school bookstall needs a helper at its busiest time. Let x be the hours since opening and y the expected number of visits per hour."
+    },
+    {
+      "vi": "Khi em đẩy máy thu dọc thanh ray, điểm tín hiệu y thay đổi theo khoảng cách x tính từ đầu ray.",
+      "en": "As you slide a receiver along a rail, its signal score y changes with the distance x from the start."
+    }
+  ],
+  "asymptotes": [
+    {
+      "vi": "Mai bấm giờ từ lúc bật máy đến khi xong cả lô. Em thử tính thời gian trung bình cho một nhãn nhé.",
+      "en": "Mai times a whole batch from the moment she switches on the machine. How much time does each label take on average?"
+    },
+    {
+      "vi": "Lớp em đặt may áo đồng phục. Tiền chuẩn bị mẫu được chia đều cho tất cả các áo.",
+      "en": "Your class orders matching shirts. Everyone shares the cost of setting up the pattern equally."
+    }
+  ],
+  "graphing-functions": [
+    {
+      "vi": "Em cho xe chạy từ trái sang phải. Hãy tìm nơi xe vừa leo hết dốc và nơi xe vừa xuống tới đáy.",
+      "en": "Roll a toy car from left to right. Look for the crest of the hill and the bottom of the dip."
+    },
+    {
+      "vi": "Nhóm khảo sát vẽ mặt cắt dọc đáy kênh. Chỗ nào đáy kênh chuyển từ cao dần sang thấp dần hoặc ngược lại?",
+      "en": "A survey team draws the canal bed in profile. Where does it switch from rising to falling or back again?"
+    }
+  ],
+  "derivative-real-problems": [
+    {
+      "vi": "Trong trò điều hành đường sắt, chạy nhanh tốn thêm năng lượng còn chạy chậm lại mất thời gian.",
+      "en": "In a railway game, going faster uses more energy while going slower costs time."
+    },
+    {
+      "vi": "Cửa hàng cần giao hết đơn trong ngày. Đi ít chuyến thì mỗi chuyến lại phải chở nhiều hàng hơn.",
+      "en": "A shop has to deliver every order today. Fewer trips mean a heavier load on each trip."
+    }
+  ],
+  "vectors-in-space": [
+    {
+      "vi": "Em điều khiển cần cẩu trên mô hình bến cảng. Hãy tưởng tượng căng một sợi chỉ nối điểm đầu và điểm cuối.",
+      "en": "You operate a crane in a model harbour. Imagine stretching a thread between the start and finish."
+    },
+    {
+      "vi": "Đến lúc hạ màn, em muốn đưa con rối về đúng dấu phấn trên sân khấu bằng một chuyển động.",
+      "en": "As the curtain falls, bring the puppet back to its chalk mark in one move."
+    }
+  ],
+  "coordinate-system-space": [
+    {
+      "vi": "Đạo diễn muốn đánh dấu đúng chỗ trên sàn ngay dưới chiếc đèn vừa di chuyển.",
+      "en": "The director wants a floor mark directly beneath the light after it moves."
+    },
+    {
+      "vi": "Em dừng trò chơi giữa chừng và nhìn quả bóng từ trên cao. Bóng đang ở ngay trên điểm nào của sàn nhà bóng?",
+      "en": "Pause the game and look down from above. Which point on the floor of the ball pit is directly below the ball?"
+    }
+  ],
+  "vector-coordinate-operations": [
+    {
+      "vi": "Trong trò thám hiểm, em cần lập lệnh đưa tàu về trạm xuất phát bằng đường ngắn nhất.",
+      "en": "In an exploration game, you need one command to take the craft straight back to base."
+    },
+    {
+      "vi": "Trên bản vẽ nhà kính, em muốn nối nguồn nước với đầu phun bằng một đoạn ống thẳng.",
+      "en": "On a greenhouse plan, you want a straight pipe from the water supply to the sprinkler."
+    }
+  ],
+  "grouped-range-iqr": [
+    {
+      "vi": "Thư viện chỉ lưu bảng thống kê của 40 lượt đọc. Em muốn so độ trải rộng của cả bảng với phần chứa 50% lượt ở giữa.",
+      "en": "The library kept a grouped record of 40 reading times. Compare the full spread with the spread of the middle half."
+    },
+    {
+      "vi": "Sau 40 lần thử bộ sạc, nhóm em chỉ còn bảng tần số. Hãy ước lượng mức chênh lệch giữa các lần sạc.",
+      "en": "After 40 charger trials, your team has only a frequency table. Estimate how widely the charging times vary."
+    }
+  ],
+  "grouped-variance-sd": [
+    {
+      "vi": "Hai giỏ táo có thể nặng như nhau dù một giỏ có nhiều quả to lẫn quả nhỏ. Ta đo độ đồng đều của từng quả nhé.",
+      "en": "Two baskets can weigh the same even if one mixes large and small apples. Find out how closely the individual weights match."
+    },
+    {
+      "vi": "Để ghép kệ cho thư viện, bác thợ muốn chọn những thanh gỗ dài gần bằng nhau.",
+      "en": "A carpenter needs boards of nearly the same length for the library shelves."
+    }
+  ],
+  "antiderivatives": [
+    {
+      "vi": "Khi em bắt đầu bấm giờ, trong bồn đã có nước. Hãy nhớ cộng cả phần nước ấy.",
+      "en": "There is already water in the tank when you start the timer. Remember to include it."
+    },
+    {
+      "vi": "Máy quấn dây chạy nhanh dần. Em cần biết cả cuộn dài bao nhiêu khi máy dừng.",
+      "en": "A winding machine speeds up. Find the full length of wire on the reel when it stops."
+    }
+  ],
+  "definite-integrals": [
+    {
+      "vi": "Em mở vòi rồi nhìn dòng nước mạnh dần. Hãy tính riêng lượng nước đã chảy qua vòi.",
+      "en": "You turn on a tap and watch the flow grow stronger. Find how much water has passed through the tap."
+    },
+    {
+      "vi": "Một dấu phấn trên vải vừa đi qua con lăn. Từ lúc ấy đến khi dừng máy, bao nhiêu mét vải đã đi qua?",
+      "en": "A chalk mark on the fabric passes a roller. How much fabric passes from then until the machine stops?"
+    }
+  ],
+  "integral-applications": [
+    {
+      "vi": "Mai in hình chiếc lá lên túi vải. Một mép lá thẳng, mép kia cong.",
+      "en": "Mai prints a leaf on a cloth bag. One edge is straight and the other curves."
+    },
+    {
+      "vi": "Đội lát sân cần biết phần hoa văn rộng bao nhiêu để dự trù gạch.",
+      "en": "The paving team needs the area of a pattern to plan how many tiles to order."
+    }
+  ],
+  "plane-equation": [
+    {
+      "vi": "Em dựng bảng nghiêng cho triển lãm. Thanh đỡ ở chính giữa cần cao tới đâu?",
+      "en": "You are setting up a sloping display. How tall should the support in the middle be?"
+    },
+    {
+      "vi": "Trên mô hình nhà, em cần cắt một trụ đỡ chạm vừa mặt mái ở chính giữa nhịp.",
+      "en": "For a model house, cut a support that just reaches the roof halfway across the span."
+    }
+  ],
+  "line-equation-space": [
+    {
+      "vi": "Trong bản đồ cáp treo, em muốn đánh dấu nơi cabin đã đi được đúng một nửa quãng đường.",
+      "en": "Mark the spot on a cable car map where the cabin has covered half the distance."
+    },
+    {
+      "vi": "Em lập trình để đèn đổi màu khi đi được nửa đường. Hãy tìm vị trí đổi màu.",
+      "en": "You program a light to change colour halfway along its path. Find the point where it changes."
+    }
+  ],
+  "angle-formulas-space": [
+    {
+      "vi": "Em đặt thước đo góc ở chân dốc trên bản vẽ. Một cạnh thước nằm ngang.",
+      "en": "Place a protractor at the foot of the ramp on your drawing. Keep its base horizontal."
+    },
+    {
+      "vi": "Khi vẽ dây treo cờ, em đã biết hai đầu dây cách nhau bao xa theo chiều ngang và chiều cao.",
+      "en": "To draw a flag line, you know how far apart its ends are horizontally and vertically."
+    }
+  ],
+  "sphere-equation": [
+    {
+      "vi": "Nhân vật của em đứng tại M. Cảm biến sáng ngay khi nhân vật chạm ranh giới vùng nhận biết.",
+      "en": "Your character stands at M. The sensor lights up as soon as the character touches the edge of its range."
+    },
+    {
+      "vi": "Em điều khiển nhân vật tới M và chờ ngôi sao hiện lên. Hãy so khoảng cách tới tâm với bán kính.",
+      "en": "Move to M and wait for a star. Compare your distance from the centre with the radius."
+    }
+  ],
+  "conditional-probability-intro": [
+    {
+      "vi": "Cô đã bật mí người được chọn có học nhạc. Em thử xem còn bao nhiêu bạn có thể là người ấy.",
+      "en": "Your teacher reveals that the chosen pupil studies music. How many pupils could still be the one?"
+    },
+    {
+      "vi": "Một lá thăm đã được rút. Em biết người có tên trên đó thuộc nhóm học bơi.",
+      "en": "A name has been drawn. Your clue is that the pupil takes swimming lessons."
+    }
+  ],
+  "total-probability-bayes": [
+    {
+      "vi": "Hội chợ có hai tổ gói quà. Em thấy một hộp thắt nơ và muốn đoán tổ nào đã gói hộp ấy.",
+      "en": "Two teams wrap gifts at the fair. A bow on a box gives you a clue about which team wrapped it."
+    },
+    {
+      "vi": "Thư viện nhận vở từ hai xưởng. Màu bìa là manh mối để tìm nơi làm ra cuốn vở.",
+      "en": "The library receives notebooks from two workshops. The cover colour gives you a clue to a notebook’s origin."
+    }
+  ],
+  "exam-format-strategy": [
+    {
+      "vi": "Minh muốn kịp đọc lại lời giải trước khi hết giờ. Em hãy giúp Minh lập kế hoạch.",
+      "en": "Minh wants time to check each answer before the bell. Help him plan his work."
+    },
+    {
+      "vi": "Nhóm em cùng làm thử một đề rồi đối chiếu đáp án. Cả nhóm thống nhất chừa vài phút kiểm tra cuối giờ.",
+      "en": "Your study group is trying a practice paper together. Everyone agrees to save a few minutes at the end to check answers."
+    }
+  ],
+  "review-functions-derivatives": [
+    {
+      "vi": "Em chụp lại một gợn sóng. Hãy lần theo đường mặt nước từ trái sang phải để tìm đỉnh và đáy sóng.",
+      "en": "You photograph a ripple. Trace the water from left to right to find the crest and trough."
+    },
+    {
+      "vi": "Em muốn đặt bức tượng nhỏ ở chỗ sáng nhất trên kệ. Gọi x là khoảng cách từ đầu kệ và y là độ sáng.",
+      "en": "Find the brightest spot for a small statue. Let x be the distance from one end of the shelf and y the brightness."
+    }
+  ],
+  "review-optimisation-real-life": [
+    {
+      "vi": "Mỗi lô cần một lần đóng gói, còn lô quá lớn lại khó vận chuyển. Hãy tìm cách chia hợp lí.",
+      "en": "Each batch needs packing, yet very large batches are hard to move. Find a good balance."
+    },
+    {
+      "vi": "Nhóm làm báo trường đang thử các tốc độ in. Điểm càng thấp thì càng tiết kiệm.",
+      "en": "The school newspaper team tests printer speeds. A lower score means a lower cost."
+    }
+  ],
+  "review-integrals": [
+    {
+      "vi": "Lúc mưa bắt đầu, ống đo còn trống. Em muốn biết lớp nước trong ống đã cao bao nhiêu.",
+      "en": "The rain gauge is empty when the shower begins. Find the depth of rain collected."
+    },
+    {
+      "vi": "Tàu rời ga và tăng tốc. Hãy tính quãng đường từ sân ga tới vị trí em chọn.",
+      "en": "A tram pulls away and speeds up. Find the distance it travels from the platform."
+    }
+  ],
+  "review-space-geometry": [
+    {
+      "vi": "Em đặt máy ảnh dưới sân và hướng ống kính lên lá cờ. Hãy đo xem hướng nhìn chếch lên bao nhiêu so với phương ngang.",
+      "en": "From the yard, aim your camera up at a flag. How far above the horizontal is your line of sight?"
+    },
+    {
+      "vi": "Em nối hai điểm trong mô hình khối kính bằng dây. Độ dài ngắn nhất chính là khoảng cách thẳng giữa hai điểm.",
+      "en": "Join two points in a model glass block with wire. The shortest possible length is the straight distance between them."
+    }
+  ],
+  "review-coordinates-space": [
+    {
+      "vi": "Máy ảnh trượt trên ray để quay một cảnh phim. Đạo diễn muốn chụp một tấm đúng giữa hành trình.",
+      "en": "A camera glides along a track. The director wants a still shot halfway through the move."
+    },
+    {
+      "vi": "Nhân vật đứng ở M đang chờ bản tin. Hãy xem tín hiệu của trạm có tới được đó không.",
+      "en": "Your character is waiting at M for a message. Does the station’s signal reach that far?"
+    }
+  ],
+  "review-trig-exp-log-sequences": [
+    {
+      "vi": "Hãy tưởng tượng mỗi lần gấp đôi tờ giấy, các lớp áp sát nhau và không có khe hở.",
+      "en": "Imagine folding a sheet of paper in half each time, with no gaps between the layers."
+    },
+    {
+      "vi": "Em thu nhỏ một hình trên màn hình. Sau mỗi lần bấm, chiều dài còn một nửa.",
+      "en": "You shrink a picture on screen. Each click halves its length."
+    }
+  ],
+  "review-statistics-probability": [
+    {
+      "vi": "Trong trò đoán hình, chỉ cần đúng một lần là em được qua vòng. Hãy thử tính khả năng trượt cả hai lần trước.",
+      "en": "One correct guess gets you through a picture quiz. Try finding the chance of missing both guesses first."
+    },
+    {
+      "vi": "Hai loại pin có thể dùng được cùng số giờ trung bình. Em muốn biết từng viên có bền gần như nhau không.",
+      "en": "Two types of battery can have the same average life. How closely do the individual lifetimes match?"
+    }
+  ],
+  "practice-paper-thpt-1": [
+    {
+      "vi": "Từ đài quan sát, em nhìn về một khinh khí cầu trên cao. Hãy vẽ tam giác vuông nối hai vị trí.",
+      "en": "From a lookout, you spot a hot-air balloon above you. Sketch a right triangle linking the two positions."
+    },
+    {
+      "vi": "Lớp đặt làm huy hiệu kỉ niệm. Càng nhiều bạn đặt, tiền khuôn chia cho mỗi chiếc càng ít.",
+      "en": "Your class orders souvenir badges. More orders spread the cost of the mould over more badges."
+    }
+  ],
+  "practice-paper-thpt-2": [
+    {
+      "vi": "Khi đội ghi điểm, chỉ cần một trong hai chuông reo là khán giả nghe thấy.",
+      "en": "When the team scores, the crowd can hear the signal if either bell rings."
+    },
+    {
+      "vi": "Nước ấm nguội dần. Em đang theo dõi phần nhiệt độ cao hơn nhiệt độ phòng.",
+      "en": "Warm water cools down. Track how many degrees warmer it is than the room."
+    }
+  ],
+  "practice-paper-thpt-3": [
+    {
+      "vi": "Trong trò làm vườn, mỗi lần lên cấp em nhận thêm 20% diện tích đang có.",
+      "en": "In a gardening game, each level adds 20% of the area you already have."
+    },
+    {
+      "vi": "Em cắt một miếng phim mờ để trang trí cửa sổ. Một mép thẳng và một mép cong tạo nên hình cần cắt.",
+      "en": "Cut a piece of frosted film for a window. One straight edge and one curved edge outline the shape."
+    }
+  ],
+  "practice-paper-thpt-4": [
+    {
+      "vi": "Hai nhóm làm thiệp cho ngày hội. Dấu sao trên thiệp giúp em đoán xem nhóm nào đã làm.",
+      "en": "Two teams make cards for a festival. A star on a card gives you a clue about which team made it."
+    },
+    {
+      "vi": "Em gửi một đoạn phim cho lớp. Đồng hồ báo tốc độ tải lên từng giây, còn em muốn biết đã gửi được bao nhiêu MB.",
+      "en": "You share a video with your class. The screen shows the upload speed, and you want to know how many MB have already been sent."
+    }
+  ]
+}

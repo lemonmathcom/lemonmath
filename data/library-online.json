@@ -28587,5 +28587,944 @@
         "solution": "Ta có $\\overrightarrow{AC'}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=(6;\\,8;\\,24)$, nên $C'(6;\\,8;\\,24)$. Do đó $AC'=\\sqrt{6^2+8^2+24^2}=\\sqrt{36+64+576}=\\sqrt{676}=26$."
       }
     ]
+  },
+  {
+    "ma": "lmsxck",
+    "ngay_dang": "2026-12-18",
+    "lop": 6,
+    "loai": "de-luyen",
+    "slug": "de-luyen-toan-6-cuoi-ki-1-de-1",
+    "tieu_de": "Đề luyện Toán 6 · Cuối kì I · Đề 1",
+    "phut": 90,
+    "nguon": "Đề ôn tập cuối học kì I theo chương trình Toán 6 Kết nối tri thức: số tự nhiên, tính chia hết, số nguyên, hình phẳng và tính đối xứng. Thời lượng gợi ý là 90 phút.",
+    "nguon_chan_trang": "Lemonmath",
+    "questions": [
+      {
+        "sourceNumber": "I.1",
+        "type": "mc",
+        "lesson": "g6/intro-to-sets",
+        "skill": "Tập hợp và phần tử",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Cho tập hợp $A=\\{x\\in\\mathbb N\\mid 3\\le x<8\\}$. Tập hợp $A$ có bao nhiêu phần tử?",
+        "answer": "B",
+        "solution": "Các số tự nhiên từ $3$ đến dưới $8$ là $3,4,5,6,7$. Em đếm được $5$ phần tử. Chú ý $8$ không thuộc $A$ vì đề ghi $x<8$.",
+        "options": [
+          "$4$",
+          "$5$",
+          "$6$",
+          "$8$"
+        ]
+      },
+      {
+        "sourceNumber": "I.2",
+        "type": "mc",
+        "lesson": "g6/powers-natural-exponents",
+        "skill": "Nhân hai lũy thừa cùng cơ số",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Viết tích $2^3\\cdot 2^4$ dưới dạng một lũy thừa.",
+        "answer": "C",
+        "solution": "Nhân hai lũy thừa cùng cơ số thì giữ nguyên cơ số và cộng các số mũ: $2^3\\cdot2^4=2^{3+4}=2^7$.",
+        "options": [
+          "$2^{12}$",
+          "$4^7$",
+          "$2^7$",
+          "$4^{12}$"
+        ]
+      },
+      {
+        "sourceNumber": "I.3",
+        "type": "mc",
+        "lesson": "g6/divisibility-and-properties",
+        "skill": "Dấu hiệu chia hết cho 2, 3, 5, 9",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Số nào sau đây chia hết cho cả $2$, $3$, $5$ và $9$?",
+        "answer": "B",
+        "solution": "Số cần tìm phải có chữ số tận cùng là $0$ (chia hết cho cả $2$ và $5$) và tổng các chữ số chia hết cho $9$. Số $2430$ tận cùng là $0$, tổng các chữ số $2+4+3+0=9$ nên thỏa mãn. Số $1035$ chia hết cho $5$ và $9$ nhưng là số lẻ; $4520$ có tổng chữ số $11$; $6375$ là số lẻ.",
+        "options": [
+          "$1035$",
+          "$2430$",
+          "$4520$",
+          "$6375$"
+        ]
+      },
+      {
+        "sourceNumber": "I.4",
+        "type": "mc",
+        "lesson": "g6/prime-numbers",
+        "skill": "Nhận biết số nguyên tố",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Trong các số sau, số nào là số nguyên tố?",
+        "answer": "C",
+        "solution": "Số $29$ chỉ có hai ước là $1$ và $29$ nên là số nguyên tố. Số $1$ không phải số nguyên tố, $21=3\\cdot7$ và $51=3\\cdot17$ là hợp số. Với $51$ em dễ nhầm, hãy thử chia cho $3$ nhé!",
+        "options": [
+          "$1$",
+          "$21$",
+          "$29$",
+          "$51$"
+        ]
+      },
+      {
+        "sourceNumber": "I.5",
+        "type": "mc",
+        "lesson": "g6/highest-common-factor",
+        "skill": "Tìm ước chung lớn nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Ước chung lớn nhất của $24$ và $36$ là",
+        "answer": "B",
+        "solution": "Ta có $24=2^3\\cdot3$ và $36=2^2\\cdot3^2$. Lấy các thừa số chung với số mũ nhỏ nhất: $2^2\\cdot3=12$.",
+        "options": [
+          "$6$",
+          "$12$",
+          "$72$",
+          "$4$"
+        ]
+      },
+      {
+        "sourceNumber": "I.6",
+        "type": "mc",
+        "lesson": "g6/add-subtract-integers",
+        "skill": "Cộng số nguyên trong tình huống thực tế",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Buổi sáng nhiệt độ ở một đỉnh núi là $-3^\\circ\\mathrm C$, đến trưa nhiệt độ tăng thêm $8^\\circ\\mathrm C$. Nhiệt độ buổi trưa là",
+        "answer": "C",
+        "solution": "Nhiệt độ tăng thêm nghĩa là cộng: $-3+8=5$. Vậy buổi trưa nhiệt độ là $5^\\circ\\mathrm C$.",
+        "options": [
+          "$-11^\\circ\\mathrm C$",
+          "$11^\\circ\\mathrm C$",
+          "$5^\\circ\\mathrm C$",
+          "$-5^\\circ\\mathrm C$"
+        ]
+      },
+      {
+        "sourceNumber": "I.7",
+        "type": "mc",
+        "lesson": "g6/line-symmetry",
+        "skill": "Nhận biết hình có trục đối xứng",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hình nào sau đây không có trục đối xứng?",
+        "answer": "C",
+        "solution": "Hình vuông có $4$ trục đối xứng, tam giác đều có $3$ trục, lục giác đều có $6$ trục. Hình bình hành có hai cạnh kề không bằng nhau và không có góc vuông thì không có trục đối xứng nào (nó chỉ có tâm đối xứng).",
+        "options": [
+          "Hình vuông",
+          "Tam giác đều",
+          "Hình bình hành có hai cạnh kề không bằng nhau và không có góc vuông",
+          "Lục giác đều"
+        ]
+      },
+      {
+        "sourceNumber": "I.8",
+        "type": "mc",
+        "lesson": "g6/quadrilateral-perimeter-area",
+        "skill": "Chu vi hình chữ nhật",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Một hình chữ nhật có chiều dài $12\\text{ cm}$ và chiều rộng $5\\text{ cm}$. Chu vi của hình chữ nhật đó là",
+        "answer": "B",
+        "solution": "Chu vi hình chữ nhật bằng hai lần tổng chiều dài và chiều rộng: $2\\cdot(12+5)=34\\text{ (cm)}$.",
+        "options": [
+          "$17\\text{ cm}$",
+          "$34\\text{ cm}$",
+          "$60\\text{ cm}$",
+          "$120\\text{ cm}$"
+        ]
+      },
+      {
+        "sourceNumber": "II.1",
+        "type": "tf",
+        "lesson": "g6/multiplying-integers",
+        "skill": "Các phép tính với số nguyên",
+        "levels": [
+          "NB",
+          "TH",
+          "NB",
+          "TH"
+        ],
+        "prompt": "Xét tính đúng, sai của các khẳng định sau về số nguyên.",
+        "answer": "TFTF",
+        "solution": "a) Trên trục số, $-7$ nằm bên trái $-5$ nên $-7<-5$: đúng.\n\nb) Tích hai số nguyên cùng dấu là số dương: $(-3)\\cdot(-4)=12$, nên khẳng định sai.\n\nc) Số đối của $-9$ là $9$: đúng.\n\nd) Trừ một số âm là cộng với số đối của nó: $15-(-5)=15+5=20$, nên khẳng định sai.",
+        "options": [
+          "$-7<-5$.",
+          "$(-3)\\cdot(-4)=-12$.",
+          "Số đối của $-9$ là $9$.",
+          "$15-(-5)=10$."
+        ]
+      },
+      {
+        "sourceNumber": "II.2",
+        "type": "tf",
+        "lesson": "g6/highest-common-factor",
+        "skill": "Bài toán thực tế về ước chung",
+        "levels": [
+          "TH",
+          "VD",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Lớp 6A có $24$ bạn nam và $18$ bạn nữ. Cô giáo muốn chia lớp thành các nhóm sao cho số bạn nam ở các nhóm bằng nhau và số bạn nữ ở các nhóm cũng bằng nhau.",
+        "answer": "TTFF",
+        "solution": "a) Số nhóm phải chia hết cả $24$ bạn nam và $18$ bạn nữ, nên là ước chung của $24$ và $18$: đúng.\n\nb) Số nhóm nhiều nhất là $\\text{ƯCLN}(24,18)=6$: đúng.\n\nc) Khi chia $6$ nhóm, mỗi nhóm có $24:6=4$ bạn nam và $18:6=3$ bạn nữ, không phải $3$ nam và $4$ nữ: sai.\n\nd) $4$ là ước của $24$ nhưng không là ước của $18$, nên không chia được $4$ nhóm: sai.",
+        "options": [
+          "Số nhóm phải là một ước chung của $24$ và $18$.",
+          "Có thể chia lớp được nhiều nhất $6$ nhóm.",
+          "Nếu chia thành $6$ nhóm thì mỗi nhóm có $3$ bạn nam và $4$ bạn nữ.",
+          "Có thể chia lớp thành $4$ nhóm."
+        ]
+      },
+      {
+        "sourceNumber": "III.1",
+        "type": "sa",
+        "lesson": "g6/add-subtract-natural-numbers",
+        "skill": "Tính nhanh với số tự nhiên",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính nhanh $25\\cdot37\\cdot4$.",
+        "answer": "3700",
+        "solution": "Ghép $25\\cdot4=100$ trước cho dễ: $25\\cdot37\\cdot4=(25\\cdot4)\\cdot37=100\\cdot37=3700$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.2",
+        "type": "sa",
+        "lesson": "g6/order-of-operations",
+        "skill": "Tìm số chưa biết",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm số tự nhiên $x$, biết $3x+12=45$.",
+        "answer": "11",
+        "solution": "Ta có $3x=45-12=33$, nên $x=33:3=11$. Em thử lại: $3\\cdot11+12=45$, đúng rồi!",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.3",
+        "type": "sa",
+        "lesson": "g6/lowest-common-multiple",
+        "skill": "Tìm bội chung nhỏ nhất",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $\\text{BCNN}(12,18)$.",
+        "answer": "36",
+        "solution": "Ta có $12=2^2\\cdot3$ và $18=2\\cdot3^2$. Lấy các thừa số chung và riêng với số mũ lớn nhất: $2^2\\cdot3^2=36$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.4",
+        "type": "sa",
+        "lesson": "g6/add-subtract-integers",
+        "skill": "Cộng, trừ số nguyên",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $(-15)+28-(-7)$.",
+        "answer": "20",
+        "solution": "Ta có $(-15)+28=13$. Trừ $-7$ là cộng $7$: $13+7=20$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.1",
+        "type": "tl",
+        "lesson": "g6/order-of-operations",
+        "skill": "Thực hiện phép tính",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Thực hiện phép tính (tính hợp lí nếu có thể):\n\na) $47\\cdot63+47\\cdot37$;\n\nb) $5^2\\cdot2-\\left[36:(8-5)^2\\right]+2026^0$.",
+        "answer": "a) $4700$; b) $47$.",
+        "solution": "a) Dùng tính chất phân phối: $47\\cdot63+47\\cdot37=47\\cdot(63+37)=47\\cdot100=4700$.\n\nb) Làm trong ngoặc tròn trước, rồi lũy thừa, rồi ngoặc vuông: $(8-5)^2=3^2=9$ và $36:9=4$. Nhớ rằng $2026^0=1$. Vậy biểu thức bằng $25\\cdot2-4+1=50-4+1=47$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.2",
+        "type": "tl",
+        "lesson": "g6/powers-natural-exponents",
+        "skill": "Tìm số chưa biết",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $x$, biết:\n\na) $x-(-12)=5$ (với $x$ là số nguyên);\n\nb) $2^{x+1}=32$ (với $x$ là số tự nhiên).",
+        "answer": "a) $x=-7$; b) $x=4$.",
+        "solution": "a) $x-(-12)=x+12=5$, nên $x=5-12=-7$.\n\nb) Viết $32=2^5$. Hai lũy thừa cùng cơ số $2$ bằng nhau thì số mũ bằng nhau: $x+1=5$, nên $x=4$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.3",
+        "type": "tl",
+        "lesson": "g6/lowest-common-multiple",
+        "skill": "Bài toán thực tế về bội chung",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Một thư viện có một số cuốn sách. Nếu xếp thành từng bó $10$ cuốn, $12$ cuốn hay $15$ cuốn thì đều vừa đủ, không thừa cuốn nào. Biết số sách lớn hơn $200$ và nhỏ hơn $300$. Hỏi thư viện có bao nhiêu cuốn sách?",
+        "answer": "$240$ cuốn sách.",
+        "solution": "Gọi số sách là $a$. Vì xếp bó $10$, $12$ hay $15$ cuốn đều vừa đủ nên $a$ là bội chung của $10$, $12$ và $15$.\n\nTa có $10=2\\cdot5$, $12=2^2\\cdot3$, $15=3\\cdot5$, nên $\\text{BCNN}(10,12,15)=2^2\\cdot3\\cdot5=60$. Các bội chung là $0, 60, 120, 180, 240, 300,\\ldots$\n\nTrong các số đó chỉ có $240$ lớn hơn $200$ và nhỏ hơn $300$. Vậy thư viện có $240$ cuốn sách.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.4",
+        "type": "tl",
+        "lesson": "g6/quadrilateral-perimeter-area",
+        "skill": "Chu vi và diện tích trong thực tế",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Bác An có một mảnh vườn hình chữ nhật dài $20\\text{ m}$, rộng $12\\text{ m}$. Bác dành một khoảnh hình vuông cạnh $6\\text{ m}$ để trồng hoa, phần còn lại trồng rau.\n\na) Tính diện tích phần đất trồng rau.\n\nb) Bác rào lưới quanh mảnh vườn, chừa một lối vào rộng $2\\text{ m}$ không rào. Mỗi mét lưới giá $25\\,000$ đồng. Bác cần bao nhiêu tiền mua lưới?",
+        "answer": "a) $204\\text{ m}^2$; b) $1\\,550\\,000$ đồng.",
+        "solution": "a) Diện tích cả mảnh vườn là $20\\cdot12=240\\text{ (m}^2)$. Khoảnh trồng hoa có diện tích $6\\cdot6=36\\text{ (m}^2)$. Phần trồng rau rộng $240-36=204\\text{ (m}^2)$.\n\nb) Chu vi mảnh vườn là $2\\cdot(20+12)=64\\text{ (m)}$. Bớt lối vào $2\\text{ m}$, cần rào $64-2=62\\text{ (m)}$. Số tiền mua lưới là $62\\cdot25\\,000=1\\,550\\,000$ (đồng).",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.5",
+        "type": "tl",
+        "lesson": "g6/divisibility-and-properties",
+        "skill": "Chứng minh chia hết",
+        "levels": [
+          "VDC"
+        ],
+        "prompt": "Cho $A=1+3+3^2+3^3+\\dots+3^{11}$. Chứng minh $A$ chia hết cho $13$.",
+        "answer": "$A=13\\cdot(1+3^3+3^6+3^9)$ nên $A$ chia hết cho $13$.",
+        "solution": "Tổng $A$ có $12$ số hạng. Em để ý $1+3+3^2=13$, nên ghép thành $4$ nhóm, mỗi nhóm $3$ số hạng liên tiếp:\n\n$A=(1+3+3^2)+3^3(1+3+3^2)+3^6(1+3+3^2)+3^9(1+3+3^2)$\n\n$=13\\cdot(1+3^3+3^6+3^9)$.\n\nVì có thừa số $13$ nên $A$ chia hết cho $13$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "lmbyck",
+    "ngay_dang": "2026-12-18",
+    "lop": 7,
+    "loai": "de-luyen",
+    "slug": "de-luyen-toan-7-cuoi-ki-1-de-1",
+    "tieu_de": "Đề luyện Toán 7 · Cuối kì I · Đề 1",
+    "phut": 90,
+    "nguon": "Đề ôn tập cuối học kì I theo chương trình Toán 7 Kết nối tri thức: số hữu tỉ, số thực, góc và đường thẳng song song, tam giác bằng nhau, thu thập và biểu diễn dữ liệu. Thời lượng gợi ý là 90 phút.",
+    "nguon_chan_trang": "Lemonmath",
+    "questions": [
+      {
+        "sourceNumber": "I.1",
+        "type": "mc",
+        "lesson": "g7/set-of-rational-numbers",
+        "skill": "Nhận biết số hữu tỉ âm",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Số nào sau đây là số hữu tỉ âm?",
+        "answer": "B",
+        "solution": "Số hữu tỉ âm là số hữu tỉ nhỏ hơn $0$. Chỉ có $-\\frac25<0$. Số $0$ không âm cũng không dương, còn $\\frac{-6}{-7}=\\frac67>0$.",
+        "options": [
+          "$\\frac34$",
+          "$-\\frac25$",
+          "$0$",
+          "$\\frac{-6}{-7}$"
+        ]
+      },
+      {
+        "sourceNumber": "I.2",
+        "type": "mc",
+        "lesson": "g7/powers-of-rational-numbers",
+        "skill": "Lũy thừa của số hữu tỉ",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Kết quả của $\\left(\\frac23\\right)^3$ là",
+        "answer": "C",
+        "solution": "Lũy thừa của một phân số: nâng cả tử và mẫu lên lũy thừa đó. $\\left(\\frac23\\right)^3=\\frac{2^3}{3^3}=\\frac{8}{27}$.",
+        "options": [
+          "$\\frac69$",
+          "$\\frac89$",
+          "$\\frac{8}{27}$",
+          "$\\frac{2}{27}$"
+        ]
+      },
+      {
+        "sourceNumber": "I.3",
+        "type": "mc",
+        "lesson": "g7/set-of-real-numbers",
+        "skill": "Căn bậc hai số học",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Giá trị của $\\sqrt{81}$ là",
+        "answer": "B",
+        "solution": "Căn bậc hai số học của $81$ là số không âm có bình phương bằng $81$, đó là $9$. Kết quả không bao giờ âm, nên $-9$ và $\\pm9$ đều không đúng.",
+        "options": [
+          "$-9$",
+          "$9$",
+          "$\\pm9$",
+          "$81$"
+        ]
+      },
+      {
+        "sourceNumber": "I.4",
+        "type": "mc",
+        "lesson": "g7/set-of-real-numbers",
+        "skill": "Nhận biết số vô tỉ",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Số nào sau đây là số vô tỉ?",
+        "answer": "C",
+        "solution": "$\\sqrt{16}=4$ là số nguyên, $0{,}(3)=\\frac13$ là số thập phân vô hạn tuần hoàn và $-\\frac13$ là phân số, nên cả ba đều là số hữu tỉ. Còn $\\sqrt2=1{,}41421\\ldots$ là số thập phân vô hạn không tuần hoàn, nên là số vô tỉ.",
+        "options": [
+          "$\\sqrt{16}$",
+          "$0{,}(3)$",
+          "$\\sqrt2$",
+          "$-\\frac13$"
+        ]
+      },
+      {
+        "sourceNumber": "I.5",
+        "type": "mc",
+        "lesson": "g7/angle-pairs-bisectors",
+        "skill": "Hai góc kề bù",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Hai góc kề bù, trong đó một góc bằng $65^\\circ$. Góc còn lại bằng",
+        "answer": "B",
+        "solution": "Hai góc kề bù có tổng bằng $180^\\circ$, nên góc còn lại bằng $180^\\circ-65^\\circ=115^\\circ$.",
+        "options": [
+          "$25^\\circ$",
+          "$115^\\circ$",
+          "$65^\\circ$",
+          "$125^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "I.6",
+        "type": "mc",
+        "lesson": "g7/identifying-parallel-lines",
+        "skill": "Dấu hiệu nhận biết hai đường thẳng song song",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Đường thẳng $c$ cắt hai đường thẳng phân biệt $a$ và $b$, tạo thành một cặp góc so le trong bằng nhau. Khi đó",
+        "answer": "B",
+        "solution": "Đây chính là dấu hiệu nhận biết: nếu đường thẳng $c$ cắt hai đường thẳng $a$, $b$ và trong các góc tạo thành có một cặp góc so le trong bằng nhau thì $a\\parallel b$.",
+        "options": [
+          "$a$ cắt $b$",
+          "$a$ song song với $b$",
+          "$a$ vuông góc với $b$",
+          "$a$ trùng với $b$"
+        ]
+      },
+      {
+        "sourceNumber": "I.7",
+        "type": "mc",
+        "lesson": "g7/triangle-angle-sum",
+        "skill": "Tổng ba góc của tam giác",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tam giác $ABC$ có $\\widehat A=70^\\circ$ và $\\widehat B=50^\\circ$. Số đo góc $C$ là",
+        "answer": "A",
+        "solution": "Tổng ba góc của một tam giác bằng $180^\\circ$, nên $\\widehat C=180^\\circ-70^\\circ-50^\\circ=60^\\circ$.",
+        "options": [
+          "$60^\\circ$",
+          "$70^\\circ$",
+          "$50^\\circ$",
+          "$120^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "I.8",
+        "type": "mc",
+        "lesson": "g7/congruent-triangles-sss",
+        "skill": "Các cạnh và góc tương ứng của hai tam giác bằng nhau",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho $\\triangle ABC=\\triangle MNP$. Khẳng định nào sau đây đúng?",
+        "answer": "C",
+        "solution": "Viết theo đúng thứ tự đỉnh tương ứng: $A\\leftrightarrow M$, $B\\leftrightarrow N$, $C\\leftrightarrow P$. Do đó $AB=MN$, $AC=MP$, $BC=NP$ và $\\widehat B=\\widehat N$.",
+        "options": [
+          "$AB=MP$",
+          "$AC=NP$",
+          "$AB=MN$",
+          "$\\widehat B=\\widehat P$"
+        ]
+      },
+      {
+        "sourceNumber": "II.1",
+        "type": "tf",
+        "lesson": "g7/g7-collecting-classifying-data",
+        "skill": "Đọc và phân tích dữ liệu",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Lớp 7A có $40$ học sinh, mỗi bạn chọn đúng một môn thể thao yêu thích. Kết quả: bóng đá $14$ bạn, cầu lông $10$ bạn, bơi $6$ bạn, bóng rổ $10$ bạn.",
+        "answer": "TTTF",
+        "solution": "a) Bóng đá có $14$ bạn chọn, nhiều hơn các môn khác: đúng.\n\nb) Cầu lông và bóng rổ đều có $10$ bạn: đúng.\n\nc) Tỉ lệ bạn chọn bơi là $\\frac{6}{40}\\cdot100\\%=15\\%$: đúng.\n\nd) Tỉ lệ bạn chọn bóng đá là $\\frac{14}{40}\\cdot100\\%=35\\%$, không phải $30\\%$: sai.",
+        "options": [
+          "Bóng đá là môn được nhiều bạn chọn nhất.",
+          "Số bạn chọn cầu lông bằng số bạn chọn bóng rổ.",
+          "Số bạn chọn bơi chiếm $15\\%$ số học sinh cả lớp.",
+          "Trên biểu đồ hình quạt tròn, phần biểu diễn môn bóng đá chiếm $30\\%$ hình tròn."
+        ]
+      },
+      {
+        "sourceNumber": "II.2",
+        "type": "tf",
+        "lesson": "g7/operations-and-transposition",
+        "skill": "Tìm x với số hữu tỉ",
+        "levels": [
+          "TH",
+          "TH",
+          "NB",
+          "TH"
+        ],
+        "prompt": "Cho số hữu tỉ $x$ thỏa mãn $\\frac12x-\\frac13=\\frac56$.",
+        "answer": "TTFT",
+        "solution": "a) Chuyển $-\\frac13$ sang vế phải và đổi dấu: $\\frac12x=\\frac56+\\frac13=\\frac56+\\frac26=\\frac76$: đúng.\n\nb) $x=\\frac76:\\frac12=\\frac76\\cdot2=\\frac73$: đúng.\n\nc) $\\frac73$ không phải số nguyên vì $7$ không chia hết cho $3$: sai.\n\nd) $\\frac73=2\\frac13>2$: đúng.",
+        "options": [
+          "$\\frac12x=\\frac76$.",
+          "$x=\\frac73$.",
+          "$x$ là một số nguyên.",
+          "$x>2$."
+        ]
+      },
+      {
+        "sourceNumber": "III.1",
+        "type": "sa",
+        "lesson": "g7/rational-number-operations",
+        "skill": "Thứ tự thực hiện phép tính với số hữu tỉ",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính $\\left(-\\frac12\\right)^2\\cdot12+\\frac52\\cdot4$.",
+        "answer": "13",
+        "solution": "Lũy thừa trước: $\\left(-\\frac12\\right)^2=\\frac14$. Sau đó $\\frac14\\cdot12=3$ và $\\frac52\\cdot4=10$. Kết quả là $3+10=13$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.2",
+        "type": "sa",
+        "lesson": "g7/set-of-real-numbers",
+        "skill": "Căn bậc hai và bình phương",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $x$, biết $x^2=49$ và $x<0$.",
+        "answer": "-7",
+        "solution": "Có hai số có bình phương bằng $49$ là $7$ và $-7$. Vì $x<0$ nên $x=-7$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.3",
+        "type": "sa",
+        "lesson": "g7/identifying-parallel-lines",
+        "skill": "Tính chất hai đường thẳng song song",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Cho $a\\parallel b$. Đường thẳng $c$ cắt $a$ tại $A$ và cắt $b$ tại $B$. Biết một góc tại $A$ bằng $72^\\circ$. Tính số đo (độ) của góc tại $B$ nằm trong cùng phía với góc đó.",
+        "answer": "108",
+        "solution": "Hai đường thẳng song song thì hai góc trong cùng phía có tổng bằng $180^\\circ$. Vậy góc cần tìm bằng $180^\\circ-72^\\circ=108^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.4",
+        "type": "sa",
+        "lesson": "g7/isosceles-perpendicular-bisector",
+        "skill": "Góc của tam giác cân",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ cân tại $A$ có $\\widehat A=40^\\circ$. Tính số đo (độ) của góc $B$.",
+        "answer": "70",
+        "solution": "Tam giác cân tại $A$ nên $\\widehat B=\\widehat C$. Hai góc này có tổng $180^\\circ-40^\\circ=140^\\circ$, nên $\\widehat B=140^\\circ:2=70^\\circ$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.1",
+        "type": "tl",
+        "lesson": "g7/rational-number-operations",
+        "skill": "Tính hợp lí với số hữu tỉ",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính hợp lí:\n\na) $\\frac57\\cdot\\frac{3}{11}+\\frac57\\cdot\\frac{8}{11}-\\frac57$;\n\nb) $\\left(\\frac23\\right)^5:\\left(\\frac23\\right)^3+\\sqrt{\\frac19}$.",
+        "answer": "a) $0$; b) $\\frac79$.",
+        "solution": "a) Đặt $\\frac57$ ra ngoài: $\\frac57\\cdot\\left(\\frac{3}{11}+\\frac{8}{11}-1\\right)=\\frac57\\cdot(1-1)=\\frac57\\cdot0=0$.\n\nb) Chia hai lũy thừa cùng cơ số thì trừ số mũ: $\\left(\\frac23\\right)^{5-3}=\\left(\\frac23\\right)^2=\\frac49$. Lại có $\\sqrt{\\frac19}=\\frac13=\\frac39$. Kết quả là $\\frac49+\\frac39=\\frac79$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.2",
+        "type": "tl",
+        "lesson": "g7/set-of-real-numbers",
+        "skill": "Tìm x có giá trị tuyệt đối",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tìm $x$, biết:\n\na) $x+\\frac25=\\frac12$;\n\nb) $\\left|x-1\\right|=\\frac34$.",
+        "answer": "a) $x=\\frac{1}{10}$; b) $x=\\frac74$ hoặc $x=\\frac14$.",
+        "solution": "a) $x=\\frac12-\\frac25=\\frac{5}{10}-\\frac{4}{10}=\\frac{1}{10}$.\n\nb) Một số có giá trị tuyệt đối bằng $\\frac34$ thì số đó bằng $\\frac34$ hoặc $-\\frac34$. Em đừng quên trường hợp thứ hai nhé!\n\n- Nếu $x-1=\\frac34$ thì $x=\\frac74$.\n- Nếu $x-1=-\\frac34$ thì $x=\\frac14$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.3",
+        "type": "tl",
+        "lesson": "g7/rational-number-operations",
+        "skill": "Bài toán thực tế với số hữu tỉ",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Bạn Mai mua $3$ quyển vở, mỗi quyển giá $12\\,500$ đồng, và $2$ chiếc bút, mỗi chiếc giá $6\\,000$ đồng. Cửa hàng giảm $10\\%$ trên tổng số tiền. Mai đưa cô bán hàng tờ $100\\,000$ đồng. Hỏi Mai được trả lại bao nhiêu tiền?",
+        "answer": "$55\\,450$ đồng.",
+        "solution": "Tổng tiền trước khi giảm: $3\\cdot12\\,500+2\\cdot6\\,000=37\\,500+12\\,000=49\\,500$ (đồng).\n\nĐược giảm $10\\%$ nên Mai chỉ trả $90\\%$: $49\\,500\\cdot0{,}9=44\\,550$ (đồng).\n\nSố tiền được trả lại: $100\\,000-44\\,550=55\\,450$ (đồng).",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.4",
+        "type": "tl",
+        "lesson": "g7/isosceles-perpendicular-bisector",
+        "skill": "Chứng minh hai tam giác bằng nhau và hai đường thẳng song song",
+        "levels": [
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ cân tại $A$. Gọi $M$ là trung điểm của $BC$.\n\na) Chứng minh $\\triangle ABM=\\triangle ACM$.\n\nb) Chứng minh $AM\\perp BC$.\n\nc) Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD=MA$. Chứng minh $AB\\parallel CD$.",
+        "answer": "a) Hai tam giác bằng nhau theo trường hợp cạnh – cạnh – cạnh; b) $\\widehat{AMB}=\\widehat{AMC}=90^\\circ$; c) $\\widehat{BAM}=\\widehat{CDM}$ là cặp góc so le trong bằng nhau.",
+        "solution": "a) Xét $\\triangle ABM$ và $\\triangle ACM$: $AB=AC$ (tam giác cân tại $A$), $BM=CM$ ($M$ là trung điểm $BC$), $AM$ là cạnh chung. Vậy $\\triangle ABM=\\triangle ACM$ (c.c.c).\n\nb) Từ câu a suy ra $\\widehat{AMB}=\\widehat{AMC}$. Hai góc này kề bù nên tổng bằng $180^\\circ$, do đó mỗi góc bằng $90^\\circ$. Vậy $AM\\perp BC$.\n\nc) Xét $\\triangle AMB$ và $\\triangle DMC$: $MA=MD$ (giả thiết), $MB=MC$, $\\widehat{AMB}=\\widehat{DMC}$ (hai góc đối đỉnh). Vậy $\\triangle AMB=\\triangle DMC$ (c.g.c), suy ra $\\widehat{BAM}=\\widehat{CDM}$.\n\nHai góc này ở vị trí so le trong khi đường thẳng $AD$ cắt hai đường thẳng $AB$ và $CD$. Vậy $AB\\parallel CD$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.5",
+        "type": "tl",
+        "lesson": "g7/powers-of-rational-numbers",
+        "skill": "So sánh hai lũy thừa",
+        "levels": [
+          "VDC"
+        ],
+        "prompt": "So sánh $2^{300}$ và $3^{200}$.",
+        "answer": "$2^{300}<3^{200}$.",
+        "solution": "Hai số có cơ số và số mũ đều khác nhau, nên em đưa về cùng số mũ $100$:\n\n$2^{300}=\\left(2^3\\right)^{100}=8^{100}$ và $3^{200}=\\left(3^2\\right)^{100}=9^{100}$.\n\nVì $8<9$ nên $8^{100}<9^{100}$, tức là $2^{300}<3^{200}$.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "ma": "lmtmck",
+    "ngay_dang": "2026-12-18",
+    "lop": 8,
+    "loai": "de-luyen",
+    "slug": "de-luyen-toan-8-cuoi-ki-1-de-1",
+    "tieu_de": "Đề luyện Toán 8 · Cuối kì I · Đề 1",
+    "phut": 90,
+    "nguon": "Đề ôn tập cuối học kì I theo chương trình Toán 8 Kết nối tri thức: đa thức, hằng đẳng thức đáng nhớ, tứ giác, định lí Thalès, dữ liệu và biểu đồ. Thời lượng gợi ý là 90 phút.",
+    "nguon_chan_trang": "Lemonmath",
+    "questions": [
+      {
+        "sourceNumber": "I.1",
+        "type": "mc",
+        "lesson": "g8/monomials",
+        "skill": "Đơn thức đồng dạng",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Đơn thức nào sau đây đồng dạng với đơn thức $3x^2y$?",
+        "answer": "B",
+        "solution": "Hai đơn thức đồng dạng có hệ số khác $0$ và cùng phần biến. Chỉ $-5x^2y$ có phần biến $x^2y$ giống $3x^2y$.",
+        "options": [
+          "$3xy^2$",
+          "$-5x^2y$",
+          "$3x^2y^2$",
+          "$x^3y$"
+        ]
+      },
+      {
+        "sourceNumber": "I.2",
+        "type": "mc",
+        "lesson": "g8/polynomials-several-variables",
+        "skill": "Bậc của đa thức",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Bậc của đa thức $x^3y^2-4xy+7$ là",
+        "answer": "C",
+        "solution": "Bậc của đa thức là bậc của hạng tử có bậc cao nhất. Hạng tử $x^3y^2$ có bậc $3+2=5$, hạng tử $-4xy$ có bậc $2$, còn $7$ có bậc $0$. Vậy đa thức có bậc $5$.",
+        "options": [
+          "$3$",
+          "$2$",
+          "$5$",
+          "$7$"
+        ]
+      },
+      {
+        "sourceNumber": "I.3",
+        "type": "mc",
+        "lesson": "g8/squares-identities",
+        "skill": "Bình phương của một hiệu",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Khai triển $(x-3)^2$ ta được",
+        "answer": "B",
+        "solution": "Áp dụng $(A-B)^2=A^2-2AB+B^2$: $(x-3)^2=x^2-2\\cdot x\\cdot3+3^2=x^2-6x+9$.",
+        "options": [
+          "$x^2-9$",
+          "$x^2-6x+9$",
+          "$x^2-3x+9$",
+          "$x^2+6x+9$"
+        ]
+      },
+      {
+        "sourceNumber": "I.4",
+        "type": "mc",
+        "lesson": "g8/cubes-of-sums-differences",
+        "skill": "Hiệu hai lập phương",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Đa thức $x^3-8$ được viết thành tích là",
+        "answer": "C",
+        "solution": "Ta có $8=2^3$. Áp dụng $A^3-B^3=(A-B)(A^2+AB+B^2)$: $x^3-8=(x-2)(x^2+2x+4)$.",
+        "options": [
+          "$(x-2)(x^2-2x+4)$",
+          "$(x+2)(x^2-2x+4)$",
+          "$(x-2)(x^2+2x+4)$",
+          "$(x-2)^3$"
+        ]
+      },
+      {
+        "sourceNumber": "I.5",
+        "type": "mc",
+        "lesson": "g8/quadrilaterals",
+        "skill": "Tổng các góc của tứ giác",
+        "levels": [
+          "NB"
+        ],
+        "prompt": "Tổng số đo bốn góc của một tứ giác bằng",
+        "answer": "C",
+        "solution": "Kẻ một đường chéo, tứ giác được chia thành hai tam giác. Mỗi tam giác có tổng ba góc $180^\\circ$, nên tổng bốn góc của tứ giác là $2\\cdot180^\\circ=360^\\circ$.",
+        "options": [
+          "$180^\\circ$",
+          "$270^\\circ$",
+          "$360^\\circ$",
+          "$540^\\circ$"
+        ]
+      },
+      {
+        "sourceNumber": "I.6",
+        "type": "mc",
+        "lesson": "g8/rectangles",
+        "skill": "Dấu hiệu nhận biết hình chữ nhật",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Hình bình hành có thêm điều kiện nào sau đây thì là hình chữ nhật?",
+        "answer": "B",
+        "solution": "Hình bình hành có một góc vuông là hình chữ nhật. Ba điều kiện còn lại (hai cạnh kề bằng nhau, hai đường chéo vuông góc, một đường chéo là phân giác của một góc) là dấu hiệu nhận biết hình thoi.",
+        "options": [
+          "Hai cạnh kề bằng nhau",
+          "Có một góc vuông",
+          "Hai đường chéo vuông góc với nhau",
+          "Một đường chéo là đường phân giác của một góc"
+        ]
+      },
+      {
+        "sourceNumber": "I.7",
+        "type": "mc",
+        "lesson": "g8/triangle-midline",
+        "skill": "Tính chất đường trung bình của tam giác",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Cho tam giác $ABC$ có $M$, $N$ lần lượt là trung điểm của $AB$ và $AC$. Biết $BC=10\\text{ cm}$. Độ dài đoạn $MN$ là",
+        "answer": "C",
+        "solution": "$MN$ là đường trung bình của tam giác $ABC$ nên $MN\\parallel BC$ và $MN=\\frac12BC=\\frac12\\cdot10=5\\text{ (cm)}$.",
+        "options": [
+          "$20\\text{ cm}$",
+          "$10\\text{ cm}$",
+          "$5\\text{ cm}$",
+          "$2{,}5\\text{ cm}$"
+        ]
+      },
+      {
+        "sourceNumber": "I.8",
+        "type": "mc",
+        "lesson": "g8/angle-bisector-theorem",
+        "skill": "Tính chất đường phân giác của tam giác",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tam giác $ABC$ có $AB=6\\text{ cm}$, $AC=9\\text{ cm}$ và $AD$ là đường phân giác của góc $A$ ($D$ thuộc $BC$). Tỉ số $\\frac{DB}{DC}$ bằng",
+        "answer": "B",
+        "solution": "Đường phân giác chia cạnh đối diện thành hai đoạn tỉ lệ với hai cạnh kề: $\\frac{DB}{DC}=\\frac{AB}{AC}=\\frac69=\\frac23$.",
+        "options": [
+          "$\\frac32$",
+          "$\\frac23$",
+          "$\\frac{6}{15}$",
+          "$\\frac{9}{15}$"
+        ]
+      },
+      {
+        "sourceNumber": "II.1",
+        "type": "tf",
+        "lesson": "g8/squares-identities",
+        "skill": "Rút gọn biểu thức bằng hằng đẳng thức",
+        "levels": [
+          "NB",
+          "NB",
+          "TH",
+          "TH"
+        ],
+        "prompt": "Cho biểu thức $A=(x+2)(x-2)-(x-1)^2$.",
+        "answer": "TTFT",
+        "solution": "a) Hiệu hai bình phương: $(x+2)(x-2)=x^2-4$: đúng.\n\nb) Bình phương của một hiệu: $(x-1)^2=x^2-2x+1$: đúng.\n\nc) $A=x^2-4-(x^2-2x+1)=x^2-4-x^2+2x-1=2x-5$. Em nhớ đổi dấu cả ba hạng tử khi bỏ ngoặc có dấu trừ phía trước. Vậy $A=-2x-5$ là sai.\n\nd) Tại $x=3$: $A=2\\cdot3-5=1$: đúng.",
+        "options": [
+          "$(x+2)(x-2)=x^2-4$.",
+          "$(x-1)^2=x^2-2x+1$.",
+          "Rút gọn được $A=-2x-5$.",
+          "Giá trị của $A$ tại $x=3$ bằng $1$."
+        ]
+      },
+      {
+        "sourceNumber": "II.2",
+        "type": "tf",
+        "lesson": "g8/rhombuses-and-squares",
+        "skill": "Tính chất hình thoi",
+        "levels": [
+          "NB",
+          "TH",
+          "TH",
+          "VD"
+        ],
+        "prompt": "Cho hình thoi $ABCD$ có hai đường chéo cắt nhau tại $O$, biết $AC=8\\text{ cm}$ và $BD=6\\text{ cm}$.",
+        "answer": "TTFF",
+        "solution": "a) Hai đường chéo của hình thoi vuông góc với nhau: đúng.\n\nb) Hai đường chéo cắt nhau tại trung điểm mỗi đường, nên $OA=8:2=4\\text{ cm}$ và $OB=6:2=3\\text{ cm}$: đúng.\n\nc) Hình vuông có hai đường chéo bằng nhau, nhưng ở đây $AC\\ne BD$ nên $ABCD$ không phải hình vuông: sai.\n\nd) Diện tích hình thoi bằng nửa tích hai đường chéo: $\\frac12\\cdot8\\cdot6=24\\text{ (cm}^2)$, không phải $48\\text{ cm}^2$: sai.",
+        "options": [
+          "$AC\\perp BD$.",
+          "$OA=4\\text{ cm}$ và $OB=3\\text{ cm}$.",
+          "$ABCD$ là hình vuông.",
+          "Diện tích hình thoi $ABCD$ bằng $48\\text{ cm}^2$."
+        ]
+      },
+      {
+        "sourceNumber": "III.1",
+        "type": "sa",
+        "lesson": "g8/squares-identities",
+        "skill": "Tính nhanh bằng hằng đẳng thức",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tính giá trị của biểu thức $x^2+4x+4$ tại $x=98$.",
+        "answer": "10000",
+        "solution": "Nhận ra hằng đẳng thức: $x^2+4x+4=(x+2)^2$. Tại $x=98$, biểu thức bằng $(98+2)^2=100^2=10000$. Tính nhanh hơn nhiều so với thay số trực tiếp!",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.2",
+        "type": "sa",
+        "lesson": "g8/factorising-polynomials",
+        "skill": "Tìm x bằng phân tích thành nhân tử",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Tìm $x$, biết $x^2-9x=0$ và $x\\ne0$.",
+        "answer": "9",
+        "solution": "Đặt nhân tử chung: $x(x-9)=0$, nên $x=0$ hoặc $x=9$. Vì $x\\ne0$ nên $x=9$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.3",
+        "type": "sa",
+        "lesson": "g8/thales-theorem-triangle",
+        "skill": "Định lí Thalès trong tam giác",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Tam giác $ABC$ có $M$ thuộc $AB$, $N$ thuộc $AC$ sao cho $MN\\parallel BC$. Biết $AM=2\\text{ cm}$, $MB=3\\text{ cm}$ và $AN=4\\text{ cm}$. Tính độ dài $NC$ (cm).",
+        "answer": "6",
+        "solution": "Vì $MN\\parallel BC$, theo định lí Thalès: $\\frac{AM}{MB}=\\frac{AN}{NC}$, tức là $\\frac23=\\frac{4}{NC}$. Suy ra $NC=\\frac{4\\cdot3}{2}=6\\text{ (cm)}$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "III.4",
+        "type": "sa",
+        "lesson": "g8/analysing-charts",
+        "skill": "Tính tỉ lệ phần trăm từ dữ liệu",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Lớp 8B có $40$ học sinh, trong đó $12$ bạn đạt điểm giỏi môn Toán ở bài kiểm tra giữa kì. Số bạn đạt điểm giỏi chiếm bao nhiêu phần trăm số học sinh của lớp?",
+        "answer": "30",
+        "solution": "Tỉ lệ cần tìm là $\\frac{12}{40}\\cdot100\\%=30\\%$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.1",
+        "type": "tl",
+        "lesson": "g8/g8-multiplying-polynomials",
+        "skill": "Rút gọn biểu thức",
+        "levels": [
+          "TH"
+        ],
+        "prompt": "Rút gọn các biểu thức:\n\na) $(2x+1)(x-3)-2x(x-1)$;\n\nb) $(x+y)^2-(x-y)^2$.",
+        "answer": "a) $-3x-3$; b) $4xy$.",
+        "solution": "a) $(2x+1)(x-3)=2x^2-6x+x-3=2x^2-5x-3$ và $2x(x-1)=2x^2-2x$. Hiệu là $2x^2-5x-3-2x^2+2x=-3x-3$.\n\nb) Cách nhanh: dùng hiệu hai bình phương $A^2-B^2=(A-B)(A+B)$ với $A=x+y$, $B=x-y$:\n\n$(x+y)^2-(x-y)^2=\\big[(x+y)-(x-y)\\big]\\big[(x+y)+(x-y)\\big]=2y\\cdot2x=4xy$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.2",
+        "type": "tl",
+        "lesson": "g8/factorising-polynomials",
+        "skill": "Phân tích đa thức thành nhân tử",
+        "levels": [
+          "VD"
+        ],
+        "prompt": "Phân tích các đa thức sau thành nhân tử:\n\na) $x^2-xy+5x-5y$;\n\nb) $4x^2-12x+9-y^2$.",
+        "answer": "a) $(x-y)(x+5)$; b) $(2x-3-y)(2x-3+y)$.",
+        "solution": "a) Nhóm hai hạng tử đầu và hai hạng tử cuối: $x(x-y)+5(x-y)=(x-y)(x+5)$.\n\nb) Ba hạng tử đầu là một bình phương: $4x^2-12x+9=(2x-3)^2$. Khi đó biểu thức là hiệu hai bình phương: $(2x-3)^2-y^2=(2x-3-y)(2x-3+y)$.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.3",
+        "type": "tl",
+        "lesson": "g8/rectangles",
+        "skill": "Chứng minh tứ giác đặc biệt",
+        "levels": [
+          "TH",
+          "VD",
+          "VD"
+        ],
+        "prompt": "Cho tam giác $ABC$ vuông tại $A$, $M$ là trung điểm của $BC$. Kẻ $MD$ vuông góc với $AB$ ($D$ thuộc $AB$) và $ME$ vuông góc với $AC$ ($E$ thuộc $AC$).\n\na) Chứng minh tứ giác $ADME$ là hình chữ nhật.\n\nb) Chứng minh $D$ là trung điểm của $AB$.\n\nc) Gọi $F$ là điểm đối xứng với $M$ qua $D$. Chứng minh tứ giác $AMBF$ là hình thoi.",
+        "answer": "a) Tứ giác có ba góc vuông; b) $MD$ là đường thẳng qua trung điểm $M$ của $BC$ và song song với $AC$; c) hai đường chéo $AB$, $MF$ cắt nhau tại trung điểm mỗi đường và vuông góc với nhau.",
+        "solution": "a) Tứ giác $ADME$ có $\\widehat{DAE}=90^\\circ$ (tam giác vuông tại $A$), $\\widehat{ADM}=90^\\circ$ và $\\widehat{AEM}=90^\\circ$. Tứ giác có ba góc vuông là hình chữ nhật.\n\nb) Vì $MD\\perp AB$ và $AC\\perp AB$ nên $MD\\parallel AC$. Trong tam giác $ABC$, đường thẳng $MD$ đi qua trung điểm $M$ của $BC$ và song song với $AC$, nên nó đi qua trung điểm của $AB$. Vậy $D$ là trung điểm của $AB$.\n\nc) Tứ giác $AMBF$ có $D$ là trung điểm của $AB$ (câu b) và $D$ là trung điểm của $MF$ (vì $F$ đối xứng với $M$ qua $D$). Hai đường chéo cắt nhau tại trung điểm mỗi đường nên $AMBF$ là hình bình hành.\n\nHơn nữa $MF\\perp AB$ (vì $MD\\perp AB$), tức là hai đường chéo vuông góc. Hình bình hành có hai đường chéo vuông góc là hình thoi.",
+        "options": []
+      },
+      {
+        "sourceNumber": "IV.4",
+        "type": "tl",
+        "lesson": "g8/squares-identities",
+        "skill": "Tìm giá trị nhỏ nhất",
+        "levels": [
+          "VDC"
+        ],
+        "prompt": "Tìm giá trị nhỏ nhất của biểu thức $P=x^2-6x+11$.",
+        "answer": "Giá trị nhỏ nhất của $P$ là $2$, đạt khi $x=3$.",
+        "solution": "Em tách để tạo bình phương của một hiệu: $P=x^2-6x+9+2=(x-3)^2+2$.\n\nVì $(x-3)^2\\ge0$ với mọi $x$ nên $P\\ge2$. Dấu bằng xảy ra khi $x-3=0$, tức là $x=3$.\n\nVậy giá trị nhỏ nhất của $P$ là $2$, đạt được khi $x=3$.",
+        "options": []
+      }
+    ]
   }
 ]

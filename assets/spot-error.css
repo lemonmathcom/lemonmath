@@ -7,9 +7,17 @@
 .se-tools { display: flex; align-items: end; gap: .6rem; flex-wrap: wrap; margin: 1rem 0; }
 .se-tools label { flex: 1 1 16rem; min-width: 0; font-size: .92rem; font-weight: 700; }
 .se-tools select, .se-share input, .se-options button { width: 100%; min-height: 46px; border-radius: .8rem; font: inherit; padding: .65rem; color: var(--ink); background: var(--surface); border: 1px solid var(--muted); }
-.se-tools select { display: block; font-size: 1rem; }
+.se-tools select { display: block; font-size: 1rem; text-overflow: ellipsis; }
+.se-tools label:has([data-topics]) { flex: 3 1 20rem; }
+.se-tools label:has([data-lessons]) { flex: 1 1 100%; }
+.spot [data-next] { margin: .3rem .5rem .3rem 0; background: var(--lvl-soft); color: var(--lvl-ink); }
+.se-tools button:disabled { opacity: .6; cursor: wait; }
 .spot .btn { padding: .6rem .8rem; min-height: 46px; font-size: .95rem; box-shadow: none; border-color: var(--muted); }
 .se-sheet { border: 1px solid var(--line); border-radius: 1.25rem; margin: 1rem 0; padding: clamp(.85rem,3vw,1.6rem); background: var(--surface); }
+.se-vector { display: inline-block; position: relative; line-height: 1.1; padding: 0 .08em; }
+.se-vector::before, .se-vector::after { content: ""; position: absolute; right: 0; top: .04em; border-top: 1px solid; }
+.se-vector::before { left: 0; }
+.se-vector::after { width: .2em; height: .2em; border-right: 1px solid; transform: translateY(-50%) rotate(45deg); }
 .se-round, .se-result { margin-top: 1rem; padding-top: .7rem; border-top: 1px solid var(--line); }
 .se-options { display: grid; gap: .6rem; counter-reset: step; }
 .se-options button { cursor: pointer; display: flex; text-align: left; gap: .7rem; align-items: baseline; line-height: 1.5; }

@@ -24,6 +24,7 @@ const katex = require('../assets/tex-style.js').patch(require('katex')); // SGK 
 const { marked } = require('marked');
 const { render, esc, parseQuiz, optCols } = require('./render.js');
 const { renderMiniTests } = require('./lesson-mini-tests.js');
+const recovery = require('./recovery');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
@@ -38,6 +39,21 @@ const { journeyDiagnostic } = require('./journey-diagnostic.js');
 const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, schoolGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
 const skillPractice = require('./skill-practice.js');
 const coreSkills = require('./core-skills.js');
+const whyMaths = require('./why-maths.js');
+const whyChapters = require('./why-chapters.js');
+const whyLessons = require('./why-lessons.js');
+const labs = require('./labs/index.cjs');
+function whyMathsPage(lang) {
+  const d = whyMaths.dir(lang), altDir = whyMaths.dir(other(lang));
+  const article = PARENT_ARTICLES[lang].find(a => a.id === 'why-learn-maths');
+  const page = whyMaths.render(lang, relDir(d, articleDir(lang, article)),
+    id => relDir(d, lessonDir(lang, byId[id])),
+    n => whyChapters.links(lang, grades.find(g => g.n === n).chapters, ch => relDir(d, chapterDir(lang, ch))));
+  put(lang, d, altDir, shell({ ...page, title: seoTitle(page.title), lang, dir: d, altDir, noCalc: true,
+    styles: ['assets/why-maths.css'], scripts: ['assets/why-maths.js']
+  }), maxDay(['tools/why-maths.js', 'data/why-grades.json', 'data/why-chapters.json'].map(f => isoDay(gitDate(f)))));
+}
+
 const spot = require('./spot-error.js');
 
 function spotLink(lang, d, vi, en) {
@@ -46,16 +62,31 @@ function spotLink(lang, d, vi, en) {
 function notebookHref(lang, d) {
   return relDir(d, journeyDir(lang)) + '#mistakes';
 }
+function spotHref(lang, d, g, ch, lesson) {
+  const hash = lesson ? spot.lessonKey(g.n, lesson.id) : ch ? spot.key(g.n, ch.id) : 'g' + g.n;
+  return relDir(d, spot.dir(lang)) + '#' + hash;
+}
+function spotInvite(lang, d, g, ch, lesson) {
+  if (g.exam) return '';
+  const label = lang === 'vi' ? 'Tìm bước sai' : 'Spot the error';
+  return '<p class="pack-link"><a href="' + spotHref(lang, d, g, ch, lesson) + '">' + label + ' →</a></p>\n';
+}
 function spotPage(lang) {
   const d = spot.dir(lang), altDir = spot.dir(other(lang));
   const page = spot.render(lang, item => {
     const found = lessons.filter(l => l.id === item.lesson);
     if (found.length !== 1 || found[0].chapter.grade.n !== item.grade) throw Error('Check lesson for grade ' + item.grade);
     return relDir(d, lessonDir(lang, found[0]));
-  }, notebookHref(lang,d));
+  }, notebookHref(lang,d), (chapter, markup) => {
+    const hash = crypto.createHash('sha256').update(markup).digest('hex').slice(0,12);
+    const file = chapter + '-' + hash + '.json';
+    fs.mkdirSync(path.join(OUT, d), { recursive:true });
+    fs.writeFileSync(path.join(OUT, d, file), JSON.stringify(markup));
+    return file;
+  });
   put(lang,d,altDir,shell({...page, title: page.title + ' | ' + site.name, lang, dir:d, altDir, noCalc:true, lightPrint:true,
     styles:['assets/spot-error.css'], scripts:['assets/spot-error.js']
-  }), isoDay(gitDate('data/spot-error.json')));
+  }), maxDay(['data/spot-error.json','data/spot-topics.json','data/spot-lessons.json'].map(f => isoDay(gitDate(f)))));
 }
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
@@ -138,8 +169,8 @@ if (!/^https:\/\/[^\s/]+$/.test(site.url)) fail('data/curriculum.json: "url" ph�
 
 const LANGS = ['en', 'vi'];
 const LANG = {
-  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', paper: 'learn-on-paper', parents: 'parents', news: 'new-materials', week: 'this-week', puzzle: 'weekly-puzzle', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
-  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', paper: 'hoc-tren-giay', parents: 'phu-huynh', news: 'nhan-tai-lieu', week: 'bai-cua-tuan', puzzle: 'cau-do-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
+  en: { prefix: '', gradeSlug: (n) => 'grade-' + n, about: 'about', privacy: 'privacy', terms: 'teacher-terms', contact: 'contact', ai: 'learning-with-ai', history: 'history-of-maths', paper: 'learn-on-paper', parents: 'parents', news: 'new-materials', week: 'this-week', puzzle: 'weekly-puzzle', offline: 'offline', exams: 'exams', teachers: 'teachers', join: 'join', classroom: 'classroom', homework: 'homework', journey: 'my-progress', formulas: 'formulas', arena: 'arena', groups: 'study-groups', calc: 'calculator', tools: 'tools', levels: { primary: 'primary', middle: 'middle-school', high: 'high-school' }, htmlLang: 'en', locale: 'en-US', name: 'English' },
+  vi: { prefix: 'vi', gradeSlug: (n) => 'lop-' + n, about: 'gioi-thieu', privacy: 'bao-mat', terms: 'dieu-khoan-giao-vien', contact: 'lien-he', ai: 'hoc-cung-ai', history: 'lich-su-toan-hoc', paper: 'hoc-tren-giay', parents: 'phu-huynh', news: 'nhan-tai-lieu', week: 'bai-cua-tuan', puzzle: 'cau-do-tuan', offline: 'hoc-offline', exams: 'on-thi', teachers: 'giao-vien', join: 'vao-lop', classroom: 'lop-hoc', homework: 'lam-bai', journey: 'hanh-trinh', formulas: 'cong-thuc', arena: 'dau-truong', groups: 'nhom-hoc', calc: 'may-tinh', tools: 'tien-ich', levels: { primary: 'tieu-hoc', middle: 'thcs', high: 'thpt' }, htmlLang: 'vi', locale: 'vi-VN', name: 'Tiếng Việt' }
 };
 const LEVEL = (n) => (n <= 5 ? 'primary' : n <= 9 ? 'middle' : 'high');
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -191,6 +222,8 @@ const privacyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].privacy);
 const termsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].terms);   // terms for teachers (My classes)
 const contactDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].contact);
 const aiDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].ai);   // Learning maths with AI (content/<lang>/learning-with-ai.md)
+const historyTasksDir = (lang) => px.join(historyDir(lang), lang === 'vi' ? 'thu-thach' : 'challenges');
+const historyDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].history);   // A history of maths (content/<lang>/history-of-maths.md, 17/12/2026)
 const paperDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].paper);
 const parentsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].parents);
 const newsDir = (lang) => px.join(LANG[lang].prefix, LANG[lang].news);
@@ -326,7 +359,7 @@ function loadLessons() {
           try {
             rendered = render(body, { marked, katex, lang, young: g.n >= 1 && g.n <= 5, paper: meta.type === 'paper', warn: (m) => warn(rel + ': ' + m) });
           } catch (e) { fail(rel + ': ' + e.message); return; }
-          const modified = maxDay([isoDay(gitDate(rel)), quick && checkDate[lang]]);
+          const modified = maxDay([isoDay(gitDate(rel)), quick && checkDate[lang], !g.exam && lessonStoriesDate, !g.exam && labDate]);
           ls.content[lang] = { meta, rendered, rel, body, modified, words: body.length };
         });
         return ok && ls.content.en && ls.content.vi;
@@ -383,13 +416,13 @@ function formulasPage(lang) {
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.fcTitle + ' | ' + site.name, description: T.fcLead, body, math: true,
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.fcTitle, url: abs(d) }])] }), isoDay(gitDate('data/formulas.json')));
 }
-function loadPage(lang, name) {
+function loadPage(lang, name, options = {}) {
   const rel = 'content/' + lang + '/' + name + '.md';
   const file = path.join(ROOT, rel);
   if (!fs.existsSync(file)) { fail('thiếu file ' + rel); return null; }
   const { meta, body } = parseFront(fs.readFileSync(file, 'utf8'), rel);
   try {
-    return { meta, rendered: render(body, { marked, katex, lang, warn: (m) => warn(rel + ': ' + m) }), modified: isoDay(gitDate(rel)) };
+    return { meta, rendered: render(body, { ...options, marked, katex, lang, warn: (m) => warn(rel + ': ' + m) }), modified: isoDay(gitDate(rel)) };
   } catch (e) { fail(rel + ': ' + e.message); return null; }
 }
 
@@ -472,9 +505,9 @@ function pageActions(lang, d, o) {
     '<button type="button" class="btn btn-outline print-lesson" onclick="window.lmPrint?lmPrint():print()">' + (o.before ? '📄 ' : '🖨 ') + esc(o.lesson ? T.printLesson : o.printLabel || T.printPage) + '</button> ' +
     // the footer choice is drawn here already (document-settings.js only wires it up): adding it later pushed the
     // whole lesson down on phones while the page loaded (16/12/2026, page speed check)
-    '<label class="lm-doc-footer-toggle no-print"><input type="checkbox" data-doc-footer checked>' + (lang === 'vi' ? 'In kèm chân trang Lemonmath' : 'Print with the Lemonmath footer') + '</label> ' +
-    '<button type="button" class="btn btn-outline share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.share) + '</button>' +
-    (o.why ? ' <a class="ws-why" href="' + relDir(d, paperDir(lang)) + '">' + esc(T.paperWhy) + '</a>' : '') + '</p>\n';
+    // Gọn nút (18/12/2026, owner: as few buttons as possible): sharing lives only in the closing block of every page, and
+    // "Vì sao nên in?" only in the Resources menu ("Học trên giấy").
+    '<label class="lm-doc-footer-toggle no-print"><input type="checkbox" data-doc-footer checked>' + (lang === 'vi' ? 'In kèm chân trang Lemonmath' : 'Print with the Lemonmath footer') + '</label></p>\n';
 }
 
 /* Closing block of every page: an invitation to pass the page on (works without JavaScript through the plain links). */
@@ -483,13 +516,16 @@ function spreadHtml(lang, url, title) {
   const fb = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
   const mail = 'mailto:?subject=' + encodeURIComponent(T.spreadSubject) + '&body=' + encodeURIComponent(T.spreadBody + '\n' + title + '\n' + url);
   return '<section class="spread" aria-labelledby="spread-h">\n  <div class="spread-in">' + mascot({ cls: 'spread-mark', mood: 'wow' }) + '<div><h2 id="spread-h">' + esc(T.spreadH) + '</h2>\n  <p>' + esc(T.spreadP) + '</p>\n' +
-    '  <p class="spread-actions"><button type="button" class="btn share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.spreadShare) + '</button> ' +
+    // Gọn nút (18/12/2026): one share button (the phone's share sheet, or copy the link on a computer); Zalo, Facebook,
+    // Email and "copy the link" wait in a small menu beside it instead of five buttons in a row.
     // Zalo (16/12/2026): Vietnamese parents and teachers mostly pass links on through Zalo, which has no simple
     // share address; the button copies the link, then opens the phone's share sheet or Zalo on the web (site.js).
-    (T.spreadZalo ? '<button type="button" class="btn btn-outline zalo-share" data-copied="' + esc(T.spreadZaloDone) + '">' + esc(T.spreadZalo) + '</button> ' : '') +
-    '<a class="btn btn-outline" href="' + esc(fb) + '" target="_blank" rel="noopener nofollow">Facebook</a> ' +
-    '<a class="btn btn-outline" href="' + esc(mail) + '">✉ ' + esc(T.spreadMail) + '</a> ' +
-    '<button type="button" class="btn btn-outline copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></p></div></div>\n</section>\n';
+    '  <div class="spread-actions"><button type="button" class="btn share-lesson" data-copied="' + esc(T.copied) + '">🔗 ' + esc(T.spreadShare) + '</button>' +
+    '<details class="spread-more"><summary>' + esc(T.spreadMore) + '</summary><div class="spread-pop">' +
+    (T.spreadZalo ? '<button type="button" class="zalo-share" data-copied="' + esc(T.spreadZaloDone) + '">' + esc(T.spreadZalo) + '</button>' : '') +
+    '<a href="' + esc(fb) + '" target="_blank" rel="noopener nofollow">Facebook</a>' +
+    '<a href="' + esc(mail) + '">✉ ' + esc(T.spreadMail) + '</a>' +
+    '<button type="button" class="copy-link" data-copied="' + esc(T.copied) + '" hidden>' + esc(T.spreadCopy) + '</button></div></details></div></div></div>\n</section>\n';
 }
 
 // "Report a mistake" in the footer: an email to Lemonmath with the page's title and address filled in, so a parent or
@@ -508,7 +544,7 @@ function shell(o) {
   const exportTools = ['assets/teacher.js', 'assets/classroom.js', 'assets/question-bank.js', 'assets/tools/worksheet-generator.js'];
   const exportsDocuments = (o.scripts || []).some(script => exportTools.includes(script));
   const printMode = o.lightPrint ? ' data-print-on-demand' : exportsDocuments ? '' : ' data-print-idle';
-  const ogImage = site.url + (lang === 'vi' ? '/assets/og-image-vi.png' : '/assets/og-image.png');
+  const ogImage = site.url + (o.sharePhoto?.src || (lang === 'vi' ? '/assets/og-image-vi.png' : '/assets/og-image.png'));
   const altLang = other(lang);
   const alternates = o.noindex ? '' : (lang === 'en'
     ? [['en', d], ['vi', o.altDir], ['x-default', d]]
@@ -534,9 +570,9 @@ function shell(o) {
     '<meta property="og:url" content="' + esc(canonical) + '">',
     '<meta property="og:image" content="' + esc(ogImage) + '">',
     '<meta property="og:image:type" content="image/png">',
-    '<meta property="og:image:width" content="1200">',
-    '<meta property="og:image:height" content="630">',
-    '<meta property="og:image:alt" content="' + esc(T.shareImageAlt) + '">',
+    '<meta property="og:image:width" content="' + (o.sharePhoto?.width || 1200) + '">',
+    '<meta property="og:image:height" content="' + (o.sharePhoto?.height || 630) + '">',
+    '<meta property="og:image:alt" content="' + esc(o.sharePhoto?.alt || T.shareImageAlt) + '">',
     '<meta name="twitter:card" content="summary_large_image">',
     (d === L.prefix ? GVERIFY : ''),
     '<link rel="icon" type="image/png" sizes="192x192" href="' + A('assets/icons/icon-192.png') + '">',
@@ -599,7 +635,7 @@ function shell(o) {
   const practiceItems = [item(journeyDir(lang), T.jrNav, D.journey), practiceTool ? item(toolDir(lang, practiceTool), practiceTool.name[lang], D.practice) : '',
     item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), item(arenaDir(lang), T.arNav, D.arena), API_URL ? item(groupsDir(lang), T.grNav, D.groups) : ''].filter(Boolean);
   const examBank = pastPaperTrack ? examTarget(lang, pastPaperTrack) : null;
-  const resourceItems = [item(handbooksDir(lang), HB_TEXT[lang].nav, HB_TEXT[lang].navDesc), item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
+  const resourceItems = [item(pressDir(lang), 'News', lang === 'vi' ? 'Phân tích đề và tư vấn ôn tập' : 'Exam reviews and study advice'), item(handbooksDir(lang), HB_TEXT[lang].nav, HB_TEXT[lang].navDesc), item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
     item(questionBankDir(lang), questionBankText[lang].title, D.bank), item(formulasDir(lang), T.fcTitle, D.formulas),
     worksheetTool ? item(toolDir(lang, worksheetTool), worksheetTool.name[lang], D.worksheet) : '', item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)].filter(Boolean);
   const group = (key, label, items, right) => '<details class="nav-more' + (here === key ? ' here' : '') + '"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
@@ -614,14 +650,16 @@ function shell(o) {
   const mainLinks = NL(homeDir(lang), T.allGrades, '#grades') + NL(examsDir(lang), T.examsNav) + (TOOLS ? NL(toolsDir(lang), T.tlNav) : '') +
     sideHead(T.navPractice) + NL(insightDir(lang), INSIGHT[lang].name) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
     NL(journeyDir(lang), T.jrNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) + NL(studentResultsDir(lang), T.studentResults) : '') +
-    sideHead(T.navResources) + NL(handbooksDir(lang), HB_TEXT[lang].nav) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
+    sideHead(T.navResources) + NL(pressDir(lang), 'News') + NL(handbooksDir(lang), HB_TEXT[lang].nav) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
     NL(formulasDir(lang), T.fcTitle) + (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
     sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teachItems.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
   // Footer in four labelled columns (14/12/2026, grouped links read faster than one long row); the report link and print button stay.
-  const fcol = (title, links) => '<div class="foot-col"><p class="foot-h">' + esc(title) + '</p>' + links.filter(Boolean).join('') + '</div>';
+  // UX2 TC5 (17/12/2026): each group is a <details>, open by default (no script, computers); assets/site.js closes them on
+  // phones, where the four groups stacked made the footer almost two screens long
+  const fcol = (title, links) => '<details class="foot-col" open><summary class="foot-h">' + esc(title) + '</summary><div class="foot-links">' + links.filter(Boolean).join('') + '</div></details>';
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
-    fcol(T.footCols[0], [FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
+    fcol(T.footCols[0], [FL(pressDir(lang), 'News'), FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
     fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
@@ -653,13 +691,14 @@ function shell(o) {
     '  <div class="searchbox" hidden><label class="sr" for="q">' + esc(T.search) + '</label>' + icon('search', 18) + '<input id="q" type="search" placeholder="' + esc(T.searchPh) + '" autocomplete="off" aria-controls="results"><ul id="results" class="results" hidden></ul></div>\n' +
     '  <button id="search-close" class="icon-btn" type="button" aria-label="' + esc(T.closeSearch) + '" hidden>✕</button>\n' +
     '  ' + switchLink + '\n' +
-    '  <button id="theme-btn" class="icon-btn" type="button" aria-label="' + esc(T.theme) + '" hidden>' + THEME_ICON + '</button>\n' +
     '</header>\n' +
     '<div class="layout">\n' + side +
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
-    '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
-    '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button></div>\n</footer>\n' +
+    '<footer class="footer">\n  ' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p class="foot-slogan">' + esc(T.slogan) + '</p><p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
+    '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button>' +
+    // Gọn nút (18/12/2026): light/dark moved here from the top bar; the print button hides on pages that have their own (style.css)
+    '<button id="theme-btn" class="foot-theme" type="button" aria-label="' + esc(T.theme) + '" hidden>' + THEME_ICON + '<span class="foot-theme-t">' + esc(T.themeShort) + '</span></button></div>\n</footer>\n' +
     tabbar +
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
@@ -796,6 +835,7 @@ function examsPage(lang, intro) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.lead || intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions">' +
+    (lang === 'vi' ? '<a class="btn btn-ghost" href="' + relDir(d, 'vi/on-hk1') + '">Ôn học kì I · Lớp 5, 9, 12</a> ' : '') +
     '<a class="btn" href="' + relDir(d, diagnosticDir(lang)) + '">' + (lang === 'vi' ? 'Làm đề chẩn đoán · 12 câu' : 'Try the 12-question skills check') + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a> ' +
@@ -823,6 +863,35 @@ function libraryPage(lang, bank) {
     .map((file) => isoDay(gitDate(file)))));
 }
 
+// "Tải đề về máy": the footer that invites a download at the end of every online practice paper (18/12/2026, chủ dự án:
+// "Tạo ra các bộ đề thi đăng web và đính chân trang kêu gọi tải về"). assets/paper-download.js turns the questions and
+// solutions on the page into A4 pages (PDF or Word, test and answers or test only), each page with the Lemonmath QR footer.
+const paperDownloadText = {
+  vi: {
+    h: 'Tải đề về máy, luyện trên giấy',
+    p: 'Ngồi vào bàn, bấm giờ và làm hết đề trên giấy như một buổi thi thật là cách luyện tốt nhất trước mỗi kì thi. Bạn tải đề về, in ra hoặc gửi cho bạn bè cùng luyện nhé. Đáp án và lời giải nằm ở các trang cuối để bạn tự chấm sau khi làm xong, mỗi trang có mã QR dẫn về đây.',
+    btn: '⬇ Tải đề về máy (PDF, Word)', more: 'Xem thêm đề trong Kho đề thi', free: 'Miễn phí, không cần đăng kí. File được tạo ngay trên máy của bạn.'
+  },
+  en: {
+    h: 'Download the paper and practise on paper',
+    p: 'Sitting down with a timer and working through the whole paper by hand, just like the real exam, is the best rehearsal there is. Download it, print it or send it to a friend to practise together. The answers and worked solutions are on the last pages so you can mark your own work afterwards, and every page has a QR code that leads back here.',
+    btn: '⬇ Download the paper (PDF, Word)', more: 'More papers in the past papers bank', free: 'Free, no sign-up. The file is made right on your device.'
+  }
+};
+function paperDownloadFooter(lang, d, sheet, title) {
+  if (sheet.loai !== 'de-luyen') return '';
+  const T = paperDownloadText[lang];
+  const bank = pastPaperTrack ? relDir(d, examTarget(lang, pastPaperTrack)) : '';
+  return `<section class="paper-dl no-print" id="tai-de" aria-labelledby="tai-de-h" data-title="${esc(title)}" data-file="${esc(sheet.slug)}"${sheet.phut ? ` data-minutes="${esc(sheet.phut)}"` : ''}>
+    <h2 id="tai-de-h">${esc(T.h)}</h2>
+    <p>${esc(T.p)}</p>
+    <p class="paper-dl-actions"><button type="button" class="btn" data-paper-open>${esc(T.btn)}</button>${bank ? ` <a class="btn btn-ghost" href="${bank}">${esc(T.more)}</a>` : ''}</p>
+    <p class="paper-dl-free">${esc(T.free)}</p>
+    <p class="paper-dl-note" role="status" hidden></p>
+    <div class="paper-dl-out" hidden></div>
+  </section>`;
+}
+
 function onlineWorksheetPage(lang, sheet, bank) {
   const d = onlineWorksheetDir(lang, sheet), alt = onlineWorksheetDir(other(lang), sheet);
   const library = relDir(d, libraryDir(lang));
@@ -841,9 +910,9 @@ function onlineWorksheetPage(lang, sheet, bank) {
     `<a class="btn btn-ghost" href="${esc(worksheetDownload(file))}" download>${esc(label)}</a>`);
   const body = `<nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${library}">${esc(libraryText[lang].nav)}</a></nav>
     <header class="gradehead"><div><h1 class="paper-title" lang="${lang}">${esc(title)}</h1><p class="lead">${esc(lead)}</p></div></header>
-    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet, lang, bank)}`;
+    ${pageActions(lang, d)}${downloads.length ? `<p class="library-actions">${downloads.join(' ')}</p>` : ''}${renderOnlineWorksheet(sheet, lang, bank)}${paperDownloadFooter(lang, d, sheet, title)}`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, math: true, level: 'high',
-    documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan }),
+    documentCredit: onlineWorksheetCredit(sheet), documentSlug: sheet.duong_dan_ngan, scripts: sheet.loai === 'de-luyen' ? ['assets/paper-download.js'] : [] }),
     isoDay(gitDate('data/library-online.json')));
 }
 
@@ -947,8 +1016,9 @@ function homePage(lang) {
   };
   const quickLinks = '<nav class="home-quick" id="quick-links" tabindex="-1" aria-label="' + esc(T.quickLinks) + '">' +
     shortcut(examTarget(lang, pastPaperTrack), pastPaperTrack[lang], 'search') +
-    toolShortcut('math-practice', 'target', T.practiceTopic) + toolShortcut('worksheet-generator', 'ruler') +
-    shortcut(libraryDir(lang), T.readyLibrary, 'shapes') + '</nav>';
+    // the same names as the menu (17/12/2026, UX2 ĐH1): "Luyện theo chủ đề" opened Luyện toán and "Tài liệu có sẵn" opened Thư viện
+    toolShortcut('math-practice', 'target') + toolShortcut('worksheet-generator', 'ruler') +
+    shortcut(libraryDir(lang), libraryText[lang].nav, 'shapes') + '</nav>';
   // The past papers bank already has a direct shortcut above the exam tracks.
   const featured = new Set(['vao-10', 'thpt', 'danh-gia-nang-luc']);
   const examCards = (list) => '<div class="cards">' + list.map((e) => examCard(lang, d, e)).join('\n') + '</div>';
@@ -961,8 +1031,8 @@ function homePage(lang) {
 
   const aiRole = '<section class="features ai-role" aria-labelledby="ai-h"><h2 id="ai-h">' + esc(T.aiH) + '</h2><p class="lead">' + esc(T.aiLead) + '</p><ul class="feat-grid">' +
     T.aiCards.map((c) => '<li class="feat"><span class="feat-ico" aria-hidden="true">' + c[0] + '</span><h3>' + esc(c[1]) + '</h3><p>' + esc(c[2]) + '</p></li>').join('') + '</ul>' +
-    '<p class="loop-teach">' + spotLink(lang, d, 'Tìm bước sai · Lớp 1–12', 'Spot the error · Grades 1–12') +
-    ' · <a href="' + notebookHref(lang,d) + '">' + (lang === 'vi' ? 'Ôn lại từ Sổ lỗi sai' : 'Review my mistakes') + '</a></p>' +
+    // the mistakes notebook is one tap away in the card at the top of the page (Gọn nút, 18/12/2026)
+    '<p class="loop-teach">' + spotLink(lang, d, 'Tìm bước sai · Lớp 1–12', 'Spot the error · Grades 1–12') + '</p>' +
     '<p class="loop-teach">' + esc(T.aiMore) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiMoreLink) + ' →</a></p></section>\n';
   // What the site offers, counted at build time (14/12/2026, owner asked the home page to show Lemonmath's strengths).
   // Each item links to where it is; an item with nothing to count is left out.
@@ -997,14 +1067,16 @@ function homePage(lang) {
     '<p class="hm-last" hidden><small>' + esc(M.last) + '</small> <span class="hm-last-t"></span></p>' +
     '<p class="hm-acts"><a class="btn hm-go" href="#grades">' + esc(M.go) + '</a> <a class="btn btn-outline hm-today" href="#grades">📅 ' + esc(M.today) + '</a></p>' +
     '<p class="hm-small"><a href="' + notebookHref(lang,d) + '">' + (lang === 'vi' ? 'Ôn lại từ Sổ lỗi sai' : 'Review my mistakes') + ' →</a></p>' +
-    '<p class="hm-small"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
+    '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeBoth) + '</button></p></div>' +
     '<div data-step="parent" hidden><p class="hm-hi"><span class="hm-gname"></span></p><p class="hm-acts"><a class="btn hm-pgo" href="#grades">' + esc(M.parentGo) + '</a> <a class="btn btn-outline" href="' + relDir(d, parentsDir(lang)) + '">' + esc(M.parentCorner) + '</a></p>' +
     '<p class="hm-small"><a href="' + relDir(d, journeyDir(lang)) + '">' + esc(M.parentJourney) + ' →</a></p>' +
-    '<p class="hm-small"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
+    '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeBoth) + '</button></p></div>' +
     '<div data-step="teacher" hidden><p class="hm-q">' + esc(M.teacherIntro) + '</p><p class="hm-teach">' + meTeach.map(([dir, name, hash]) => '<a href="' + relDir(d, dir) + hash + '">' + esc(name) + '</a>').join('') + '</p>' +
     '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div></div>';
   const body = '<div class="hero home-start"><div class="hero-text">' +
-    '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) + '<span class="home-wordmark">Lemonmath</span></span>' +
+    '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) +
+    // UX2 TC1–TC2 (17/12/2026): say what the site is on the first screen, and bring back the slogan in small print
+    '<span class="home-name"><span class="home-wordmark">Lemonmath</span><span class="home-tag">' + esc(T.homeTag) + '</span><span class="home-slogan">' + esc(T.slogan) + '</span></span></span>' +
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
     audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav>' + meCard + '</div>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
@@ -1015,12 +1087,15 @@ function homePage(lang) {
     // the card's script runs here, before the first paint, so the card and the grade list do not move later (16/12/2026)
     '<script>' + HOME_ME_JS + '</script>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
+    (lang === 'vi' && require('./hn18/render').available ? '<p style="max-width:60rem;margin:1rem auto;text-align:center;padding:0 1rem;font-weight:600">' + require('./hn18/render').link + '</p>' : '') +
+    '<p class="lead fc-home"><a href="' + relDir(d, pressDir(lang)) + '">News · ' + (lang === 'vi' ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December · 20 articles') + ' →</a></p>' +
     quickLinks + examSection + strengths + toolsHome(lang, d) +
-    '<p class="lead fc-home">📐 <a href="' + relDir(d, formulasDir(lang)) + '">' + esc(T.fcTitle) + '</a>: ' + esc(T.fcHome) + '</p>\n' +
+    '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
+    (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
+    // Gọn nút (18/12/2026): the formula sheets (Resources menu) and learning offline (footer and grade pages) left the home page
     // "Học cùng nhau" and "Bốn bước tự học" left the home page (14/12/2026, owner: "có"): the arena and groups stay in the Practice menu,
     // parents and teachers have their own links at the top of the page.
     aiRole +
-    '<p class="off-promo"><a class="off-link" href="' + relDir(d, offlineDir(lang)) + '">' + esc(T.offHome[0]) + '</a> ' + esc(T.offHome[1]) + '</p>\n' +
     '<details class="featured home-more"><summary id="g10-h">' + esc(T.featuredG10) + '</summary><div class="cards">' + g10.chapters.map((ch) => chapterCard(lang, d, ch, true)).join('\n') + '</div></details>';
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: T.homeTitle, description: T.homeDesc, body, wide: true,
@@ -1056,10 +1131,15 @@ function gradeTools(lang, d, g) {
     return tool ? '<a class="btn' + cls + '" href="' + relDir(d, toolDir(lang, tool)) + '?grade=g' + g.n + query + '">' + esc(label) + '</a>' : '';
   }
   // T2 (Đợt 2, 16/12/2026): "Ôn trộn 10 câu" mixes the chapters this learner has studied (assets/tools/math-practice-bank.js)
+  // Gọn nút (18/12/2026): "Tạo phiếu" is a teachers' tool (Resources and Teachers menus); "Tìm bước sai" joins this row
   const links = link('math-practice', T.gradePractice(g.n), '', '&amp;level=') + link('math-practice', MIX_LABEL[lang], ' btn-outline', '&amp;mix=1') +
-    link('worksheet-generator', T.gradeWorksheet(g.n), ' btn-outline', '');
+    '<a class="btn btn-outline" href="' + spotHref(lang, d, g) + '">' + (lang === 'vi' ? 'Tìm bước sai' : 'Spot the error') + '</a>';
   return links ? '<nav class="grade-tools" aria-label="' + esc(T.quickLinks) + '">' + links + '</nav>' : '';
 }
+
+/* Vietnamese words written for primary learners ("em") turned into the words for grade 6 and up ("bạn"). Only the pronoun
+ * itself changes: "em" between spaces or punctuation, never inside a word (xem, kem). */
+const ban = (s) => String(s).replace(/(^|[\s(“"'])([Ee])m(?=$|[\s,.!?…:;)”"'])/g, (m, pre, e) => pre + (e === 'E' ? 'Bạn' : 'bạn'));
 
 /* "Hôm nay học gì?" (Đợt 1, 16/12/2026): an empty box that assets/today.js fills from this browser's journal (grades with lessons only). */
 function todayBox(lang, d, g, full) {
@@ -1067,6 +1147,8 @@ function todayBox(lang, d, g, full) {
   const X = UI[lang].today, practice = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
   const t = { young: g.n <= 5, h: X.h, review: X.review, next: X.next, start: X.start, practise: X.practise, all: X.all, who: X.who, whyReview: X.whyReview('{x}'), whyFresh: X.whyFresh('{x}'), whyFresh1: X.whyFresh1,
     whyStart: X.whyStart, whyPractise: X.whyPractise('{x}'), allDone: X.allDone, empty: X.empty };
+  // the words say "em"; from grade 6 up Lemonmath says "bạn" (17/12/2026, UX2 BH4)
+  if (lang === 'vi' && !t.young) Object.keys(t).forEach((k) => { if (typeof t[k] === 'string') t[k] = ban(t[k]); });
   const journey = relDir(d, journeyDir(lang)), practiceUrl = practice ? relDir(d, toolDir(lang, practice)) + '?grade=g' + g.n + '&level=' : '';
   // The card is written here as assets/today.js draws it for a learner who has not started yet (16/12/2026, page speed check):
   // with JavaScript on it shows from the first paint (.js .today-card[hidden] in style.css), so it no longer appears late and
@@ -1078,11 +1160,10 @@ function todayBox(lang, d, g, full) {
     const card = (icon, label, title, why, url) => '<a class="jr-step" href="' + esc(url) + '"><span class="jr-ico" aria-hidden="true">' + icon + '</span><span class="jr-st"><small>' + esc(label) +
       '</small><b>' + esc(title) + '</b><span>' + esc(why) + '</span></span><span class="jr-go" aria-hidden="true">→</span></a>';
     const who = g.n <= 5 ? 'em' : 'bạn';
-    inner = '<div class="today-head"><h2 id="hom-nay-h">📅 ' + esc(t.h) + '</h2><button type="button" class="today-who" aria-label="' + esc(t.who) + '"><span aria-hidden="true">🍋</span> ' + esc(t.who) + ' <span aria-hidden="true">⇄</span></button></div>' +
+    inner = '<div class="today-head"><h2 id="hom-nay-h">📅 ' + esc(t.h) + '</h2></div>' +   // "Đổi người học" is added by today.js only when this device has two learners or more
       '<div class="jr-steps">' + card('🚀', t.start, ls0.content[lang].meta.title, t.whyStart, href) +
       (practiceUrl ? card('🎯', t.practise, chName, t.whyPractise.replace('{x}', chName), practiceUrl + '&chapter=' + encodeURIComponent(href.split('/')[0])) : '') + '</div>' +
       '<p class="tool-mini lm-bubble"><span class="lm-face" aria-hidden="true"></span>' + esc(t.empty) + '</p>' +
-      '<p class="today-more"><a href="' + esc(journey) + '">' + esc(t.all) + ' →</a></p>' +
       '<a class="week-link" href="' + esc(journey) + '#jr-week">' + esc(lang === 'vi' ? 'Tuần mới bắt đầu rồi, ' + who + ' học một bài là đã có ngày đầu tiên!' : 'A fresh week! One lesson gives you your first study day.') + '</a>';
   }
   return '<section id="hom-nay" class="today-card" hidden aria-labelledby="hom-nay-h" data-journey="' + journey + '"' +
@@ -1122,6 +1203,7 @@ function gradePage(lang, g) {
   if (g === pastPaperTrack && pastPaperCount) return pastPapersPage(lang, g);
   const T = UI[lang], d = gradeDir(lang, g), alt = gradeDir(other(lang), g);
   const full = g.status === 'full' && g.chapters.some((c) => c.lessons.length);
+  // Gọn nút (18/12/2026): the why-maths line stays on the home page and in chapter pages, not above the chapter list
   const actions = full ? gradeTools(lang, d, g) : '';
   // Try a worked example on the English Grade 10 index only.
   const vectors = full && !g.exam && lang === 'en' && g.n === 10 &&
@@ -1132,21 +1214,35 @@ function gradePage(lang, g) {
   const ix = examTracks.indexOf(g);
   const prev = g.exam ? examTracks[ix - 1] : grades.find((x) => x.n === g.n - 1), next = g.exam ? examTracks[ix + 1] : grades.find((x) => x.n === g.n + 1);
   const total = [].concat(...g.chapters.map((c) => c.lessons)).length;
+  const heading = g.exam ? gName(lang, g) : lang === 'vi' ? 'Toán lớp ' + g.n : 'Grade ' + g.n + ' Maths';
+  const jump = full && !g.exam ? '<details class="chapter-jump"><summary>' +
+    (lang === 'vi' ? 'Chọn nhanh chương và bài ôn tập' : 'Jump to a chapter or review') + '</summary><ol>' +
+    g.chapters.filter(ch => ch.lessons.length).map(ch => {
+      const review = lang === 'vi' ? 'Ôn tập' : 'Review';
+      return '<li><a href="' + relDir(d, chapterDir(lang, ch)) + '">' + esc(ch.number + '. ' + ch[lang]) + '</a>' +
+        (hasReview(ch) ? '<a href="' + relDir(d, reviewDir(lang, ch)) + '">' + review +
+          '<span class="sr"> ' + esc(ch[lang]) + '</span></a>' : '') + '</li>';
+    }).join('') + '</ol></details>\n' : '';
   const upCrumb = g.exam ? '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a>' : '';
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + upCrumb + '</nav>\n' +
-    '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(gName(lang, g)) + '</h1>' +
+    '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(heading) + '</h1>' +
     '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + '<img class="grade-mascot" src="' + relDir(d, 'assets') + 'lemonmath-mark.svg" alt="" aria-hidden="true">' + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
-    (starter ? starter.html : '') + todayBox(lang, d, g, full) +
+    jump + (starter ? starter.html : '') + todayBox(lang, d, g, full) +
     '<div class="cards">' + g.chapters.map((ch) => chapterCard(lang, d, ch, full && ch.lessons.length > 0)).join('\n') + '</div>\n' +
-    // print and share sit under the chapter list (14/12/2026, owner: "Có, đổi luôn"), so the chapters are the first thing a learner sees
-    pageActions(lang, d, actions ? { printLabel: T.printChapters } : null) +
+    // Gọn nút (18/12/2026): no print-and-share row here any more; the footer's print button and the closing share block do it,
+    // and "Tìm bước sai" is in the row of buttons at the top (only shown here when that row is missing)
+    (actions ? '' : spotInvite(lang, d, g)) +
     '<nav class="pager" aria-label="' + esc(T.gradeNav) + '">' +
     (prev ? '<a class="pager-prev" href="' + relDir(d, gradeDir(lang, prev)) + '"><small>← ' + esc(g.exam ? T.prev : T.prevGrade) + '</small><span>' + esc(gName(lang, prev)) + '</span></a>' : '<span></span>') +
     (next ? '<a class="pager-next" href="' + relDir(d, gradeDir(lang, next)) + '"><small>' + esc(g.exam ? T.next : T.nextGrade) + ' →</small><span>' + esc(gName(lang, next)) + '</span></a>' : '<span></span>') + '</nav>';
-  const gTitle = g.exam ? T.examTitle(g[lang]) : T.gradeTitle(g.n);
+  const gradeFive = lang === 'vi' && full && !g.exam && g.n === 5;
+  const gTitle = gradeFive ? 'Toán lớp 5: bài học và bài tập có lời giải' :
+    g.exam ? T.examTitle(g[lang]) : T.gradeTitle(g.n);
   const title = gTitle + ' | ' + site.name;
-  const desc = starter ? starter.description : g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
+  const desc = gradeFive
+    ? `Chọn trong ${total} bài học Toán lớp 5 theo ${g.chapters.length} chương. Ôn số thập phân, tỉ số, diện tích và thể tích qua ví dụ, bài tập và lời giải từng bước.`
+    : starter ? starter.description : g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: desc, body, level: g.level, noindex: !full,
     styles: skills ? [checks.style] : [], scripts: full && !g.exam ? ['assets/plan.js', 'assets/path.js', 'assets/today.js'] : [],
@@ -1171,6 +1267,9 @@ function chapterIntro(lang, ch, d) {
     html.slice(quiz).replace('data-quiz', 'data-quiz data-nolog data-ready') + '</details>', d, lang, rel);
 }
 
+const examplesDate = isoDay(gitDate('data/why-chapters.json'));
+const lessonStoriesDate = isoDay(gitDate('data/why-lessons.json'));
+const labDate = isoDay(gitDate('tools/labs'));
 function chapterPage(lang, ch) {
   const T = UI[lang], d = chapterDir(lang, ch), alt = chapterDir(other(lang), ch), g = ch.grade;
   const formulas = checks.chapter(lang, ch.id, checkHref(lang, d));
@@ -1185,22 +1284,32 @@ function chapterPage(lang, ch) {
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(intro) + '</p></div></header>\n' + pageActions(lang, d) +
+    (g.exam ? '' : '<a class="wc-jump" href="#thuc-te">' + (lang === 'vi' ? 'Toán này dùng ở đâu? ↓' : 'Where can I use this maths? ↓') + '</a>') +
     formulas + extra +
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
     '<ol class="lesson-list path">\n' + items +
     (hasReview(ch) ? '<li><a href="' + relDir(d, reviewDir(lang, ch)) + '"><span class="tick" aria-hidden="true"></span><span class="ll-title">📝 ' + esc(T.review.cardH) + '</span></a></li>' : '') + '</ol>\n' +
-    levelPractice(lang, d, ch, 'lp-chapter') +
+    (g.exam ? '' : whyChapters.examples(lang, ch, relDir(d, whyMaths.dir(lang)) + '#' + whyMaths.storyId(lang, g.n),
+      whyLessons.menu(lang, ch.lessons, ls => relDir(d, lessonDir(lang, ls))))) +
+    spotInvite(lang, d, g, ch) + levelPractice(lang, d, ch, 'lp-chapter') +
     chapterHandbookLinks(lang, d, ch) +
     (ch.pack && ch.pack[lang] ? '<p class="pack-link"><a href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(T.review.packLink) + '</a> <small>' + esc(T.review.packNote) + '</small></p>\n' : '') +
     offBox(lang, d, g, ch);
-  const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
+  const derivatives = lang === 'vi' && !g.exam && g.n === 11 && ch.id === 'derivatives';
+  const practiceCount = derivatives && PRACTICE_COUNTS.vi.get('g11/derivatives')?.all;
+  const title = seoTitle(derivatives ? 'Đạo hàm lớp 11: quy tắc tính, bài tập có lời giải' :
+    g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
+  const description = derivatives
+    ? `Học định nghĩa đạo hàm, các quy tắc tính và đạo hàm cấp hai qua ${ch.lessons.length} bài có ví dụ và lời giải.` +
+      (practiceCount >= 5 ? ` Luyện ${practiceCount} câu hỏi theo mức độ.` : '')
+    : formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160);
   put(lang, d, alt, shell({
-    lang, dir: d, altDir: alt, title, description: formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
+    lang, dir: d, altDir: alt, title, description, body, level: g.level,
     math: !!extra, scripts: ['assets/plan.js', 'assets/path.js'],
-    styles: formulas || skills ? [checks.style] : [],
+    styles: (formulas || skills ? [checks.style] : []).concat(g.exam ? [] : ['assets/why-chapters.css']),
     side: { grade: g, chapter: ch.id },
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(d) }])]
-  }), maxDay(ch.lessons.map((l) => l.content[lang].modified)));
+  }), maxDay(ch.lessons.map((l) => l.content[lang].modified).concat(g.exam ? [] : [examplesDate])));
 }
 
 /*
@@ -1322,6 +1431,7 @@ function textbookLine(lang, id) {
 }
 
 function lessonPage(lang, ls) {
+  const hasLab = !ls.grade.exam;
   const T = UI[lang], d = lessonDir(lang, ls), alt = lessonDir(other(lang), ls), ch = ls.chapter, g = ls.grade;
   const C = ls.content[lang], r = C.rendered, meta = C.meta;
   const inGrade = lessons.filter((x) => x.grade === g);
@@ -1354,15 +1464,23 @@ function lessonPage(lang, ls) {
   const quick = checks.lesson(lang, ls.id, checkHref(lang, d));
   const drill = examDrills.find(item => item.id === ls.id);
   if (drill && !lessonHtml.includes('id="practice-ab"')) fail(C.rel + ': missing practice-ab anchor');
+  // Gọn nút (18/12/2026): the parts bar's "Mục lục" holds the same headings as the long contents list, so with the bar
+  // the list is drawn for readers without JavaScript only (toc-nojs; learn.js shows it again if the bar is not made)
+  const bar = isPaper ? '' : partsBarSlot(lang, lessonHtml, young);
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
-    pageActions(lang, d, { lesson: true, why: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + toc + '\n' +
-    video + (!isPaper ? partsBarSlot(lang, lessonHtml, young) : '') +
+    (g.exam ? '' : whyLessons.show(lang, ls, link(chapterDir(lang, ch)))) +
+    (hasLab ? labs.render(ls.id, lang) : '') +
+    pageActions(lang, d, { lesson: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + (bar ? toc.replace('<nav class="toc"', '<nav class="toc toc-nojs"') : toc) + '\n' +
+    video + bar +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
-    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
-    (isPaper ? '' : '<p class="ai-tip">🤖 ' + esc(T.aiTip) + ' <a href="' + relDir(d, aiDir(lang)) + '">' + esc(T.aiTipLink) + ' →</a></p>\n') +
+    historyLessonLink(lang, d, ls.id) +
+    (g.exam ? '' : '<a class="wl-return" href="#wl-thuc-te">' + (lang === 'vi' ? '↑ Quay lại câu hỏi đầu bài' : '↑ Revisit the opening question') + '</a>') +
+    '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button>' +
+    // Gọn nút (18/12/2026): one row at the end of the lesson; the journey is in the bottom bar, "Tìm bước sai" moved into this row
+    (g.exam ? '' : ' <a class="jr-link" href="' + spotHref(lang, d, g, ch, ls) + '">🔎 ' + (lang === 'vi' ? 'Tìm bước sai' : 'Spot the error') + '</a>') + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
     '</article>\n' + pager;
   const learning = {
     '@context': 'https://schema.org', '@type': 'LearningResource', name: meta.title, description: meta.description, url: abs(d),
@@ -1377,9 +1495,9 @@ function lessonPage(lang, ls) {
     math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
-    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : []),
+    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : [], g.exam ? [] : ['assets/why-lessons.css'], hasLab ? ['assets/lesson-labs.css'] : []),
     lightPrint: !!drill,
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : []),
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : [], hasLab ? ['assets/lesson-labs.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -1457,6 +1575,8 @@ function signupBox(lang, d, own) {
     '<button type="submit" class="btn sg-btn">' + esc(S.button) + '</button><p class="sg-msg" role="status" aria-live="polite"></p></form>' +
     (own ? '' : '<p class="sg-more"><a href="' + relDir(d, newsDir(lang)) + '">' + esc(S.more) + '</a></p>') + '</section>\n';
 }
+function pressDir(lang) { return lang === 'vi' ? 'vi/news' : 'news'; }
+
 function newsPage(lang) {
   const T = UI[lang], S = T.sub, d = newsDir(lang), alt = newsDir(other(lang));
   const list = (h, xs) => '<h2>' + esc(h) + '</h2><ul>' + xs.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>';
@@ -1500,6 +1620,155 @@ function aboutPage(lang, page, dirFn) {
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family || (dirFn === puzzleDir && page.rendered.math > 0),
     styles: dirFn === parentsDir ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : dirFn === puzzleDir ? ['assets/learn.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
+}
+
+/*
+ * A history of maths (17/12/2026, owner: "Làm nghiên cứu về lịch sử toán đăng lên web"): one researched article per
+ * language, content/<lang>/history-of-maths.md (frontmatter title, seotitle, description, date), with the lesson syntax
+ * (:::example, :::story, :::exercise ::hint ::solution) and lesson:<id> links. Pages /vi/lich-su-toan-hoc/ and
+ * /history-of-maths/, linked from the "Learn" column of the footer. Every fact carries a source at the end of the article.
+ */
+const historyLab = require('../assets/history-lab');
+const people = require('../data/history-people.json');
+const portraits = require('../assets/history-people');
+const personDir = (lang, person) => px.join(historyDir(lang), person.id);
+const meaningDir = () => px.join(historyDir('vi'), 'y-nghia-cac-buoc-tien');
+const relatedIdeas = { 'liu-hui': 'chung-minh', 'al-khwarizmi': 'dai-so', euler: 'cau-truc', 'hoang-tuy': 'viet-nam' };
+
+function portraitShelf(lang, d) {
+  const vi=lang==='vi';
+  const title=vi?'Gặp '+people.length+' nhà toán học Việt Nam':'Meet '+people.length+' Vietnamese mathematicians';
+  const eras=vi?{early:'Thời Lê và Nguyễn',modern:'Thế kỉ XX',today:'Thế kỉ XXI'}:
+    {early:'Lê and Nguyễn dynasties',modern:'20th century',today:'21st century'};
+  return `<section class="vp-shelf" id="viet-nam"><h3>${title}</h3>` +
+    people.map((p,i) => (people[i-1]?.era!==p.era?`<h4>${eras[p.era]}</h4>`:'')+
+      `<a href="${relDir(d,personDir(lang,p))}"><span>${String(i+1).padStart(2,'0')}</span><div><strong>${esc(p.name)}</strong><br>${esc(p[lang].title)}<small>${p.tale?(vi?'Thế kỉ XV':'15th century'):p.date} · ${esc(p[lang].game)}</small></div></a>`).join('') + '</section>';
+}
+const worldPeople = require('../data/history-world.json');
+const worldScenes = require('../assets/history-world');
+const worldDir = lang => px.join(historyDir(lang),lang==='vi'?'the-gioi':'world');
+const worldPersonDir = (lang,p) => px.join(worldDir(lang),p.id);
+function worldShelf(lang) {
+  const vi=lang==='vi', d=worldDir(lang), parent=historyDir(lang);
+  const eras=vi?{ancient:'Thế giới cổ đại',medieval:'Thế kỉ IX–XIII',earlyModern:'Thế kỉ XVII–XVIII',modern:'Thế kỉ XIX–XXI'}:
+    {ancient:'The ancient world',medieval:'9th–13th centuries',earlyModern:'17th–18th centuries',modern:'19th–21st centuries'};
+  const title=vi?'Chuyện các nhà toán học thế giới':'Stories of world mathematicians';
+  const description=vi?'Từ lớp học của Euclid đến đường bay của Katherine Johnson. Chọn một câu chuyện rồi thử làm toán bằng chính đôi tay em.':
+    'From Euclid’s classroom to Katherine Johnson’s flight checks. Pick a story and try a puzzle with your own hands.';
+  const body=`<article class="lesson about hist-page wp-shelf" data-pagefind-body>
+    <nav class="crumbs"><a href="${relDir(d,parent)}">${HIST_TEXT[lang].nav}</a> › ${vi?'Thế giới':'World'}</nav>
+    <h1>${title}</h1><p>${description}</p>
+    <nav class="ht-menu">${Object.entries(eras).map(([key,label])=>`<a href="#${key}">${label}</a>`).join('')}</nav>`+
+    Object.entries(eras).map(([key,label])=>`<section><h2 id="${key}">${label}</h2><div class="wp-grid">`+
+      worldPeople.filter(p=>p.era===key).map(p=>`<a class="wp-card" href="${relDir(d,worldPersonDir(lang,p))}">
+        ${worldScenes.draw(p.id,p.preview,lang).art}<div><small>${esc(p[lang].date)}</small>
+        <strong>${esc(p[lang].name||p.name)}</strong>${esc(p[lang].game)} →</div></a>`).join('')+'</div></section>').join('')+
+    `<nav class="ht-menu"><a href="${relDir(d,parent)}#viet-nam">${vi?'Gặp các nhà toán học Việt Nam':'Meet Vietnamese mathematicians'} →</a></nav></article>`;
+  put(lang,d,worldDir(other(lang)),shell({lang,dir:d,altDir:worldDir(other(lang)),title:seoTitle(title),
+    description,body,styles:['assets/history.css'],jsonld:[crumbLD([{name:UI[lang].home,url:abs(homeDir(lang))},
+      {name:HIST_TEXT[lang].nav,url:abs(parent)},{name:title,url:abs(d)}])]}),'2026-12-17');
+}
+
+function historyPeople(lang, world=false) {
+  const list=world?worldPeople:people, renderer=world?worldScenes:portraits;
+  const directory=world?worldPersonDir:personDir;
+  const vi = lang==='vi', parent = historyDir(lang), nav = HIST_TEXT[lang].nav;
+  list.forEach((p,i) => {
+    const story=p[lang], d=directory(lang,p), alt=directory(other(lang),p);
+    const back=relDir(d,parent), next=list[(i+1)%list.length];
+    const shelf=world?relDir(d,worldDir(lang)):back+"#viet-nam";
+    const first=renderer.draw(p.id,0,lang);
+    const title=(story.name||p.name)+' · '+story.title;
+    const trail=[{name:UI[lang].home,url:abs(homeDir(lang))},{name:nav,url:abs(parent)},
+      ...(world?[{name:vi?'Thế giới':'World',url:abs(worldDir(lang))}]:[]),{name:title,url:abs(d)}];
+    const body=`<article class="lesson about hist-page vp-page" data-pagefind-body>
+      <nav class="crumbs" aria-label="${esc(UI[lang].breadcrumb)}"><a href="${back}">${esc(nav)}</a> › <a href="${shelf}">${world?(vi?'Thế giới':'World'):(vi?'Toán Việt Nam':'Vietnam')}</a></nav>
+      <div class="vp-tag">${vi?'Chuyện nhà toán học':'Maths stories'} · ${String(i+1).padStart(2,'0')} / ${list.length} · ${world?story.date:p.tale?(vi?'Thế kỉ XV':'15th century'):p.date}${p.tale?(vi?' · Giai thoại':' · Folk tale'):''}</div>
+      <h1>${esc(story.name||p.name)}<span>${esc(story.title)}</span></h1>
+      <div class="prose"><p><strong>${esc(story.hook)}</strong></p><p>${esc(story.first)}</p><p>${esc(story.second)}</p></div>
+      <section class="vp-play" data-portrait="${p.id}" aria-labelledby="play">
+        <h2 id="play">${esc(story.game)}</h2><p>${esc(story.goal)}</p>
+        <div class="ht-scene">${first.art}</div>
+        <div class="ht-buttons"></div><div class="ht-note" role="status" aria-atomic="true">${esc(first.note)}</div>
+        <p class="vp-paper"><b>${vi?'Thử trên giấy':'On paper'}</b> · ${esc(story.paper)}</p>
+      </section>
+      <details class="hl-reading"><summary>${esc(story.question)}</summary><div>${esc(story.answer)}</div></details>
+      <nav class="ht-menu"><a href="${shelf}">← ${vi?'Chọn câu chuyện':'All stories'}</a>
+      ${vi ? '<a href="'+relDir(d,meaningDir())+'#bom-'+p.id+'">Chơi cùng Bờm →</a>' : ''}
+      ${vi && relatedIdeas[p.id] ? '<a href="'+relDir(d,meaningDir())+'#'+relatedIdeas[p.id]+'">Ý nghĩa của bước tiến này</a>' : ''}
+      <a href="${relDir(d,directory(lang,next))}">${vi?'Đọc tiếp':'Next'} · ${esc(next[lang].name||next.name)} →</a></nav>
+      <div class="vp-sources"><strong>${vi?'Tư liệu cho câu chuyện':'Story sources'}</strong>
+      ${p.sources.map(s=>'<a href="'+esc(s.url)+'">'+esc(s.label)+' ↗</a>').join('')}</div>
+      ${pageActions(lang,d)}
+    </article>`;
+    put(lang,d,alt,shell({lang,dir:d,altDir:alt,title:seoTitle(title),description:story.hook+' '+story.goal,
+      body,styles:['assets/history.css'],scripts:[world?'assets/history-world.js':'assets/history-people.js'],jsonld:[crumbLD(trail)]}),'2026-12-17');
+  });
+}
+const HIST_TEXT = {
+  vi: { nav: 'Lịch sử Toán học', by: 'Lemonmath', mins: (n) => n + ' phút đọc', type: 'bài đọc lịch sử toán học' },
+  en: { nav: 'History of maths', by: 'Lemonmath', mins: (n) => n + ' min read', type: 'history of mathematics reading' }
+};
+// Each challenge has one lesson link. Index these before rendering lessons so the links work both ways.
+const historyLinks = { vi: new Map(), en: new Map() };
+function indexHistoryTasks(lang, page) {
+  const sections = page.rendered.html.split(/<h2 id="/).slice(1, page.rendered.headings.length + 1);
+  for (const [i, heading] of page.rendered.headings.entries()) {
+    const lesson = sections[i].match(/href="lesson:([^"]+)"/);
+    if (!lesson || historyLinks[lang].has(lesson[1])) fail('history-challenges: expected one distinct lesson for ' + heading.id);
+    else historyLinks[lang].set(lesson[1], heading);
+  }
+}
+function historyLessonLink(lang, d, lesson) {
+  const task = historyLinks[lang].get(lesson);
+  if (!task) return '';
+  return '<p class="ai-tip"><a href="' + relDir(d, historyTasksDir(lang)) + '#' + task.id + '">' +
+    (lang === 'vi' ? 'Thử thách lịch sử Toán học · ' : 'Maths history challenge · ') + task.html + ' →</a></p>';
+}
+function historyPage(lang, page, practice = false) {
+  if (!practice) { historyPeople(lang); worldShelf(lang); historyPeople(lang,true); }
+  const showMeaning = lang === 'vi' && !practice;
+  if (showMeaning) {
+    const source = path.join(ROOT, 'content', 'vi');
+    const pdf = 'toan-hoc-qua-cac-thoi-ky.pdf';
+    put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8'), '2026-12-18');
+    fs.copyFileSync(path.join(source, pdf), path.join(OUT, meaningDir(), pdf));
+    const stories = 'bom-ke-chuyen-v4';
+    fs.cpSync(path.join(source, stories), path.join(OUT, meaningDir(), stories), { recursive: true });
+  }
+  const dir = practice ? historyTasksDir : historyDir;
+  const file = practice ? 'history-challenges.md' : 'history-of-maths.md';
+  const T = UI[lang], H = HIST_TEXT[lang], d = dir(lang), alt = dir(other(lang)), r = page.rendered, meta = page.meta;
+  const date = meta.date || page.modified;
+  const day = (x) => new Date(x + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  // reading time from the source text, formulas and link addresses left out (rendered formulas are long runs of tags)
+  const src = fs.readFileSync(path.join(ROOT, 'content', lang, file), 'utf8').replace(/^---[\s\S]*?\n---\n/, '').split(/\n## (?:Nguồn tham khảo|Sources)\n/)[0];
+  const words = src.replace(/\$\$[\s\S]*?\$\$|\$[^$\n]*\$/g, ' ').replace(/\]\([^)]*\)/g, ']').split(/\s+/).filter(Boolean).length;
+  const toc = r.headings.length >= 3 ? '<nav class="toc" aria-label="' + esc(T.onThisPage) + '"><p class="toc-title">' + esc(T.onThisPage) + '</p><ol>' + r.headings.map((x) => '<li><a href="#' + x.id + '">' + x.html + '</a></li>').join('') + '</ol></nav>' : '';
+  const jump = practice ? '' : '<p class="history-jump"><a href="' + relDir(d, historyTasksDir(lang)) + '">' +
+    (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
+  const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
+  const intro = practice ? '' : '<nav class="ht-menu">' +
+    (showMeaning ? '<a href="' + relDir(d,meaningDir()) + '">Toán học thay đổi cách ta suy nghĩ thế nào? · 13 mô phỏng và 68 màn chơi có lời kể →</a><a href="' + relDir(d,meaningDir()) + '#nha-toan-hoc">Cùng Bờm gặp 29 nhà toán học →</a>' : '') +
+    '<a href="' + relDir(d,worldDir(lang)) + '">' +
+    worldPeople.length + (lang === 'vi' ? ' chuyện nhà toán học thế giới' : ' world maths stories') +
+    ' →</a><a href="#vn-tour">' +
+    (lang === 'vi' ? 'Toán Việt Nam · 5 hoạt động' : 'Vietnam · 5 activities') + ' ↓</a><a href="#viet-nam">' +
+    (lang === 'vi' ? people.length + ' chuyện nhà toán học Việt Nam' : people.length + ' Vietnamese maths stories') + ' ↓</a></nav>' +
+    historyLab.render('g6-add-subtract-fractions', lang);
+  const lessonsForTasks = [...historyLinks[lang].keys()];
+  let taskIndex = 0;
+  const reading = practice ? r.html.replace(/<section class="box box-exercise"/g, start =>
+    historyLab.render(lessonsForTasks[taskIndex++], lang) + start) : historyLab.chapters(r.html, lang).replace('<div id="sim-farm">', () => portraitShelf(lang,d) + '<div id="sim-farm">');
+  const body = '<article class="lesson about hist-page' + (practice ? ' hist-tasks' : '') + '" data-pagefind-body><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + parent + '</nav>\n' +
+    '<h1>' + esc(practice ? meta.title : H.nav) + '</h1>' + intro + '\n<p class="meta">' + esc(H.by) + (date ? ' · <time datetime="' + esc(date) + '">' + esc(day(date)) + '</time>' : '') + ' · ' + esc(H.mins(Math.max(5, Math.round(words / (lang === 'vi' ? 280 : 220)))))  /* Vietnamese counts syllables */ + '</p>\n' +
+    jump + pageActions(lang, d) + (practice ? toc : '<details class="hl-toc"><summary>' +
+      (lang === 'vi' ? 'Chọn một chặng lịch sử' : 'Choose a stop in history') + '</summary>' + toc + '</details>') + '\n<div class="prose">\n' + resolveLinks(reading, d, lang, 'content/' + lang + '/' + file) + '\n</div></article>';
+  const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
+    datePublished: date || undefined, dateModified: page.modified || date || undefined, mainEntityOfPage: abs(d), learningResourceType: practice ? 'Exercise' : H.type,
+    author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || seoTitle(meta.title), description: meta.description, body, ogType: 'article', math: r.math > 0, styles: ['assets/history.css'], scripts: practice ? ['assets/history-lab.js'] : ['assets/history-lab.js', 'assets/history-tour.js'],
+    jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, ...(practice ? [{ name: H.nav, url: abs(historyDir(lang)) }] : []), { name: meta.title, url: abs(d) }])] }), page.modified || date);
 }
 
 /*
@@ -1563,12 +1832,14 @@ function parentArticlePage(lang, a) {
   const dateText = date ? new Date(date + 'T00:00:00Z').toLocaleDateString(LANG[lang].locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
   const body = '<article class="lesson about par-article"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, pd) + '">' + esc(T.parents) + '</a></nav>\n' +
     '<h1>' + esc(meta.title) + '</h1>\n<p class="par-meta">' + esc(P.by) + (dateText ? ' · ' + esc(dateText) : '') + ' · ' + esc(P.mins(Math.max(3, Math.round(a.words / 220)))) + '</p>\n' + pageActions(lang, d) +
+    (a.id === 'why-learn-maths' ? '<p><a class="btn" href="' + relDir(d, whyMaths.dir(lang)) + '">' +
+      (lang === 'vi' ? 'Cùng con chọn tình huống theo lớp →' : 'Choose a problem for your child’s grade →') + '</a></p>' : '') +
     '<div class="prose">\n' + resolveLinks(a.rendered.html, d, lang, a.rel) + '\n</div>\n' +
     '<section class="par-more"><h2>' + esc(P.moreH) + '</h2>' + guideCard(lang, d) + articleList(lang, d, a) + '<p><a href="' + relDir(d, pd) + '#bai-viet">← ' + esc(P.back) + '</a></p></section></article>';
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: meta.title, description: meta.description, inLanguage: LANG[lang].htmlLang,
     datePublished: date || undefined, dateModified: a.modified || date || undefined, mainEntityOfPage: abs(d),
     author: { '@type': 'Organization', name: site.name, url: site.url }, publisher: { '@type': 'Organization', name: site.name, url: site.url } };
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || (meta.title + ' | ' + site.name), description: meta.description, body, ogType: 'article',
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: meta.seotitle || (meta.title + ' | ' + site.name), description: meta.description, body, ogType: 'article', math: a.rendered.math > 0,
     jsonld: [article, crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.parents, url: abs(pd) }, { name: meta.title, url: abs(d) }])] }), a.modified || date);
 }
 
@@ -2085,7 +2356,7 @@ const TOOLS = (function () {
   });
   return { cats, all, live: all.filter((t) => t.status === 'live') };
 })();
-const NEW_DAYS = 45; // a tool shows the "New" badge for this many days after "added"
+const NEW_DAYS = 14; // a tool shows the "New" badge for this many days after "added" (45 until 17/12/2026: every tool wore it)
 
 function toolCard(lang, d, t) {
   const T = UI[lang], c = TOOLS.cats.find((x) => x.id === t.cat);
@@ -2147,6 +2418,7 @@ function searchIndex(lang) {
   const T = UI[lang];
   const rows = [];
   if (lang === 'vi') rows.push({ t: 'Luyện Toán theo kỹ năng', s: 'Theo bước, thao tác và tự luận', u: skillPractice.directory.slice(3) });
+  rows.push({ t: whyMaths.title[lang], s: lang === 'vi' ? 'Toán trong đời sống · Lớp 1–12' : 'Everyday maths · Grades 1–12', u: whyMaths.dir(lang).slice(lang === 'vi' ? 3 : 0) });
   rows.push({ t: T.examsNav, s: T.examsHome, u: examsDir(lang).slice(LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0) });
   rows.push({ t: diagnosticTitle(lang), s: 'SAT Math · V-ACT · AP Calculus', u: diagnosticDir(lang).slice(lang === 'vi' ? 3 : 0) });
   rows.push({ t: lang === 'vi' ? 'Tìm bước sai' : 'Spot the error', s: T.aiNav, u: spot.dir(lang).slice(lang === 'vi' ? 3 : 0) });
@@ -2169,19 +2441,11 @@ function searchIndex(lang) {
       const base = LANG[lang].prefix ? LANG[lang].prefix.length + 1 : 0;
       rows.push({ t: ch[lang], s: gName(lang, g) + ' · ' + T.chapterN(ch.number), u: (full && ch.lessons.length ? chapterDir(lang, ch) : gradeDir(lang, g)).slice(base) });
       ch.lessons.forEach((ls) => rows.push({ t: ls.content[lang].meta.title, s: gName(lang, g) + ' · ' + ch[lang], u: lessonDir(lang, ls).slice(base) }));
+      if (full && hasReview(ch)) rows.push({ t: (lang === 'vi' ? 'Ôn tập ' : 'Review · ') + ch[lang], s: gName(lang, g) + ' · ' + T.chapterN(ch.number), u: reviewDir(lang, ch).slice(base) });
     });
   });
   fs.mkdirSync(path.join(OUT, LANG[lang].prefix), { recursive: true });
   fs.writeFileSync(path.join(OUT, LANG[lang].prefix, 'search-index.json'), JSON.stringify(rows));
-}
-
-function notFoundHtml() {
-  return '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
-    '<title>Page not found · Không tìm thấy trang | ' + esc(site.name) + '</title>\n<meta name="robots" content="noindex">\n<style>\n' +
-    'body{margin:0;min-height:100vh;display:grid;place-items:center;font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#FFFBEA;color:#2B2A33;text-align:center;padding:24px}\n' +
-    'a{color:#B45309;font-weight:800}h1{font-size:2rem;margin:.2em 0}p{margin:.4em 0}svg{width:120px;height:120px}\n@media (prefers-color-scheme:dark){body{background:#17161C;color:#F4F1E8}a{color:#FDBA74}}\n</style>\n</head>\n<body>\n<main>\n' +
-    mascot({ mood: 'wow' }) + '\n<h1>Oops! Page not found</h1>\n<p>Sorry, we could not find that page. <a href="/">Go to the Lemonmath home page</a>.</p>\n' +
-    '<h1>Ôi! Không tìm thấy trang</h1>\n<p>Rất tiếc, trang này không tồn tại. <a href="/vi/">Về trang chủ Lemonmath</a>.</p>\n</main>\n</body>\n</html>\n';
 }
 
 /* ------------------------------------------------------------------ */
@@ -2289,18 +2553,6 @@ function copyAssets() {
 /* Install as an app (PWA): manifest, offline page, service worker     */
 /* ------------------------------------------------------------------ */
 
-function offlineHtml() {
-  return '<!doctype html>\n<html lang="vi">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
-    '<title>Không có mạng · Offline | ' + esc(site.name) + '</title>\n<meta name="robots" content="noindex">\n<style>\n' +
-    'body{margin:0;min-height:100vh;display:grid;place-items:center;font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#FFFBEA;color:#2B2A33;text-align:center;padding:24px}\n' +
-    'a,button{color:#B45309;font:inherit;font-weight:800}button{background:#FFD43B;color:#2B2A33;border:2px solid #2B2A33;border-radius:999px;padding:8px 22px;cursor:pointer;margin:.6em 0}h1{font-size:1.7rem;margin:.2em 0}p{margin:.4em 0}svg{width:120px;height:120px}hr{border:0;border-top:2px dashed #EFE6B8;margin:1.2em auto;width:60%}\n@media (prefers-color-scheme:dark){body{background:#17161C;color:#F4F1E8}a{color:#FDBA74}hr{border-color:#3A3647}}\n</style>\n</head>\n<body>\n<main>\n' +
-    mascot({ mood: 'wow' }) + '\n<h1>Bạn đang không có mạng</h1>\n<p>Trang này chưa được lưu trên máy. Những bài bạn đã mở trước đó vẫn đọc lại được.</p>\n<p><a href="/vi/">Về trang chủ Lemonmath</a></p>\n' +
-    '<hr>\n<h1 lang="en">You are offline</h1>\n<p lang="en">This page has not been saved on your device yet. Lessons you opened before can still be read.</p>\n<p lang="en"><a href="/">Go to the Lemonmath home page</a></p>\n' +
-    '<p><button type="button" onclick="location.reload()">Thử lại · Try again</button></p>\n' +
-    '<div id="saved" hidden><hr>\n<h1>Bài đã tải về máy · Saved on this device</h1>\n<p id="saved-list"></p></div>\n' +
-    '<script>(function(){try{var m=JSON.parse(localStorage.getItem("lm-off")||"{}"),k=Object.keys(m),h="";k.forEach(function(x){if(m[x]&&m[x].u){var a=document.createElement("a");a.href=m[x].u;a.textContent=m[x].t||x;h+=a.outerHTML+"<br>"}});if(h){document.getElementById("saved-list").innerHTML=h;document.getElementById("saved").hidden=false}}catch(e){}})()</script>\n</main>\n</body>\n</html>\n';
-}
-
 const T_ch = (lang, ch) => UI[lang].chapterN(ch.number) + ': ' + ch[lang];
 function writePwa() {
   const icons = [
@@ -2323,7 +2575,7 @@ function writePwa() {
     };
     fs.writeFileSync(path.join(OUT, LANG[lang].prefix, 'manifest.webmanifest'), JSON.stringify(m, null, 1));
   });
-  fs.writeFileSync(path.join(OUT, 'offline.html'), offlineHtml());
+  fs.writeFileSync(path.join(OUT, 'offline.html'), recovery(site.name, true));
 
   /*
    * Offline packs. For every language and every grade (or exam track) that has lessons:
@@ -2388,6 +2640,7 @@ function writePwa() {
     '/assets/icons/icon-192.png', '/search-index.json', '/vi/search-index.json', '/assets/calc.js', '/assets/calc-btn.js'];
   if (API_URL) core.push('/assets/student-report.js', '/assets/classwork-priority.js',
     '/assets/family-journey.js', '/assets/family-paper.js', '/assets/vietnam-mock-history.js');
+  core.push('/assets/lesson-labs.css', '/assets/lesson-labs.js', '/assets/why-lessons.css', '/assets/why-chapters.css', '/assets/why-maths.css');
   core.push('/assets/family.css',
     ...['400', '600', '700'].map(w => '/assets/fonts/be-vietnam-pro-latin-ext-' + w + '-normal.woff2'),
     ...['latin', 'latin-ext', 'vietnamese'].map(s => '/assets/fonts/be-vietnam-pro-' + s + '-400-italic.woff2'));
@@ -2509,6 +2762,8 @@ function writeSitemap() {
   const byKey = {};
   urls.forEach((u) => { byKey[u.lang + ':' + u.dir] = u; });
   const rows = urls.map((u) => {
+    // A standalone article with no corresponding translation has no alternate URL.
+    if (u.altDir === null) return '  <url><loc>' + esc(u.isFile ? site.url + '/' + u.dir : abs(u.dir)) + '</loc>' + (u.lastmod ? '<lastmod>' + u.lastmod + '</lastmod>' : '') + '</url>';
     const en = u.lang === 'en' ? u.dir : u.altDir, vi = u.lang === 'vi' ? u.dir : u.altDir;
     return '  <url><loc>' + esc(abs(u.dir)) + '</loc>' + (u.lastmod ? '<lastmod>' + u.lastmod + '</lastmod>' : '') +
       '<xhtml:link rel="alternate" hreflang="en" href="' + esc(abs(en)) + '"/><xhtml:link rel="alternate" hreflang="vi" href="' + esc(abs(vi)) + '"/>' +
@@ -2550,9 +2805,14 @@ async function main() {
   console.log('Loading bilingual lessons…');
   loadLessons();
   console.log(`Loaded ${lessons.length} lessons. Preparing bilingual questions…`);
-  const about = {}, privacy = {}, terms = {}, contact = {}, aiGuide = {};
+  const historyTasks = {};
+  for (const lang of LANGS) {
+    historyTasks[lang] = loadPage(lang, 'history-challenges', { foldHints: true });
+    if (historyTasks[lang]) indexHistoryTasks(lang, historyTasks[lang]);
+  }
+  const about = {}, privacy = {}, terms = {}, contact = {}, aiGuide = {}, history = {};
   const paper = {}, parents = {}, week = {}, puzzle = {}, teach = {}, offline = {};
-  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); puzzle[l] = loadPage(l, 'weekly-puzzle'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
+  LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); history[l] = loadPage(l, 'history-of-maths'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); puzzle[l] = loadPage(l, 'weekly-puzzle'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
   loadParentArticles();
   loadHandbooks();
   const examsIntro = {};
@@ -2575,6 +2835,7 @@ async function main() {
     console.log(`Writing ${lang} pages and practice data…`);
     const localizedBank = lang === 'en' ? englishQuestionBank : questionBank;
     spotPage(lang);
+    whyMathsPage(lang);
     coreSkills.write({ lang, lessons, lessonDir, relDir, other, put, shell });
     libraryPage(lang, localizedBank);
     dropboxLibraryPages(lang);
@@ -2605,6 +2866,8 @@ async function main() {
     if (terms[lang]) aboutPage(lang, terms[lang], termsDir);
     if (contact[lang]) aboutPage(lang, contact[lang], contactDir);
     if (aiGuide[lang]) aboutPage(lang, aiGuide[lang], aiDir);
+    if (history[lang]) historyPage(lang, history[lang]);
+    if (historyTasks[lang]) historyPage(lang, historyTasks[lang], true);
     if (paper[lang]) aboutPage(lang, paper[lang], paperDir);
     if (parents[lang]) { aboutPage(lang, parents[lang], parentsDir); PARENT_ARTICLES[lang].forEach((a) => parentArticlePage(lang, a)); }
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
@@ -2622,15 +2885,20 @@ async function main() {
     formulasPage(lang);
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
+    require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });
     homePage(lang);   // last: the home page counts lessons, practice questions and print packs made above
     searchIndex(lang);
   });
 
-  fs.writeFileSync(path.join(OUT, '404.html'), notFoundHtml());
+  fs.writeFileSync(path.join(OUT, '404.html'), recovery(site.name, false));
   writeDocumentLinks();
   slimPages(); // before writePwa: offline packs measure and hash the pages as they will be served
   await fullTextSearch();
   writePwa();
+  const reviewDir = await require('./hk1')(OUT, ANALYTICS, site.url);
+  urls.push({lang: 'vi', dir: reviewDir, altDir: null});
+  require('./hn18/render')(OUT, ANALYTICS);
+  urls.push(...require('./hn18/render').sitemap(OUT));
   writeSitemap();
   const size = sizeFuse();
   report();

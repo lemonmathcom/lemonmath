@@ -1,0 +1,105 @@
+name: Kiểm tra và đăng từng khối
+on:
+  workflow_call:
+    inputs:
+      grade:
+        required: true
+        type: number
+concurrency:
+  group: hn18-${{ inputs.grade }}
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 190
+    permissions:
+      contents: read
+    outputs:
+      paper: ${{ steps.result.outputs.paper }}
+    env:
+      GRADE: ${{ inputs.grade }}
+      TZ: Asia/Ho_Chi_Minh
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: tools/hn18
+      - id: window
+        run: |
+          case "$GRADE" in 5|9|12) ;; *) exit 1;; esac
+          if [[ $(date +%F) != 2026-12-18 || -f tools/hn18/papers/$GRADE.json ]]; then exit 0; fi
+          end=$(date -d '+125 minutes' +%s)
+          cutoff=$(date -d '2026-12-19 00:00:00' +%s)
+          if (( end > cutoff )); then end=$cutoff; fi
+          python3 tools/hn18/find.py "$GRADE" "$(date -d @$end -Iseconds)"
+          if [[ -s /tmp/hn-links ]]; then echo "until=$end" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.window.outputs.until
+        env:
+          END: ${{ steps.window.outputs.until }}
+        run: |
+          pip install pillow
+          command -v pdftoppm || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          bash tools/hn18/model.sh python3 tools/hn18/solve.py "$GRADE" "$END"
+      - id: result
+        run: |
+          if [[ -s /tmp/verified-paper.json ]]; then
+            echo "paper=$(base64 -w0 /tmp/verified-paper.json)" >> "$GITHUB_OUTPUT"
+          else
+            echo "Lớp $GRADE chưa có bản mới đủ điều kiện đăng." >> "$GITHUB_STEP_SUMMARY"
+          fi
+  publish:
+    needs: prepare
+    if: needs.prepare.outputs.paper && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GRADE: ${{ inputs.grade }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          sparse-checkout: tools/hn18
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node tools/hn18/test.cjs
+      - env:
+          PAPER: ${{ needs.prepare.outputs.paper }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          case "$GRADE" in 5|9|12) ;; *) exit 1;; esac
+          file="tools/hn18/papers/$GRADE.json"
+          if [[ -e "$file" ]]; then exit 0; fi
+          mkdir -p tools/hn18/papers
+          printf '%s' "$PAPER" | base64 -d > "$file"
+          python3 tools/hn18/validate.py "$GRADE"
+          node -e "require('./tools/hn18/render')('/tmp/preview')"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$file"
+          git commit -m "Đề và lời giải tham khảo Toán $GRADE Hà Nội 18/12/2026"
+          for i in 1 2 3 4; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              for j in 1 2 3; do
+                if gh workflow run deploy.yml --ref main; then exit 0; fi
+                sleep 10
+              done
+              exit 1
+            fi
+            sleep 5
+          done
+          exit 1
+      - name: Confirm live page
+        run: |
+          url="https://lemonmath.com/vi/on-hk1/ha-noi-2026/"
+          for i in {1..32}; do
+            if curl -fsSL "$url" | grep -Fq "ha-noi-2026/$GRADE/"; then
+              echo "[Lớp $GRADE]($url)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 25
+          done
+          exit 1

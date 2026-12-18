@@ -98,19 +98,28 @@ const remoteUrl = (src) => src.startsWith('/') ? SITE + src : src;
 // Results of the network check of this build: url -> 'ok' | 'missing' | 'unknown'.
 const remote = new Map();
 
-const MAGIC = [[0x89, 0x50, 0x4e, 0x47], [0xff, 0xd8, 0xff], [0x47, 0x49, 0x46], [0x52, 0x49, 0x46, 0x46], [0x3c]];
+// A CDN fallback can return an HTML error page with status 200, even for a .png.
+function imageHeader(head, type) {
+  const bytes = Buffer.from(head);
+  const text = bytes.toString('utf8').replace(/^\uFEFF/, '').trimStart();
+  if (/^(?:<\?xml[^>]*>\s*)?(?:<!--[\s\S]*?-->\s*)*<svg(?:\s|>)/i.test(text)) return true;
+  if (!bytes.length || text.startsWith('<')) return false;
+  if (bytes.subarray(0, 8).toString('hex') === '89504e470d0a1a0a' ||
+      bytes.subarray(0, 3).toString('hex') === 'ffd8ff' || /^GIF8[79]a/.test(text) ||
+      (text.startsWith('RIFF') && bytes.toString('latin1', 8, 12) === 'WEBP')) return true;
+  return /^image\/(?!png|jpeg|gif|webp|svg)/i.test(type);
+}
 async function probe(url, timeoutMs) {
   let last = 'unknown';
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const response = await fetch(url, { headers: { Range: 'bytes=0-15', 'User-Agent': 'lemonmath-build' }, redirect: 'follow',
+      const response = await fetch(url, { headers: { Range: 'bytes=0-511', 'User-Agent': 'lemonmath-build' }, redirect: 'follow',
         signal: AbortSignal.timeout(timeoutMs) });
-      if (response.status === 404 || response.status === 410) return 'missing';
+      if (response.status === 404 || response.status === 410) { await response.body?.cancel(); return 'missing'; }
       if (!response.ok) { last = 'unknown'; await response.body?.cancel(); continue; }
       const type = response.headers.get('content-type') || '';
-      const head = new Uint8Array(await response.arrayBuffer()).slice(0, 16);
-      if (!type.startsWith('image/') && !MAGIC.some((magic) => magic.every((byte, i) => head[i] === byte))) return 'missing';
-      return head.length ? 'ok' : 'missing';
+      const head = new Uint8Array(await response.arrayBuffer()).subarray(0, 512);
+      return imageHeader(head, type) ? 'ok' : 'missing';
     } catch { last = 'unknown'; }
     await new Promise((resolve) => setTimeout(resolve, 400 * (attempt + 1)));
   }

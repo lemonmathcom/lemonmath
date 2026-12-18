@@ -1,0 +1,35 @@
+.wl {
+  margin: 1rem 0;
+  padding: .9rem clamp(.9rem, 3vw, 1.3rem) .3rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: .35rem solid var(--lemon);
+  border-radius: 1rem;
+  scroll-margin-top: calc(var(--topbar) + 1rem);
+}
+.lesson .wl h2 { margin: 0; font-size: 1.2rem; line-height: 1.35; }
+.wl p { margin: .55rem 0; }
+.lesson:is([data-grade="1"],[data-grade="2"],[data-grade="3"]) .wl { font-size: max(18px, 1.125rem); }
+.wl .wl-note { color: var(--muted); font-size: .94em; }
+.wl summary, .wl a, .wl-return {
+  min-height: 44px;
+  padding-block: .6rem;
+  font-weight: 700;
+  color: var(--link);
+  cursor: pointer;
+  scroll-margin-block: 7rem;
+}
+.wl summary { border-top: 1px solid var(--line); }
+.wl a, .wl-return { display: inline-block; }
+.wl ol { padding-inline-start: 1.55em; margin: .5rem 0; }
+.wl li { padding-left: .3em; margin-bottom: .7rem; }
+.wl li::marker { font-weight: 800; color: var(--link); }
+.wl-result { padding: .8rem; background: var(--surface2); border-radius: .6rem; }
+.wl :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+@media print {
+  .wl { break-inside: avoid; padding: .5rem; }
+  .wl a, .wl-return, .wl-note { display: none; }
+  .wl summary { min-height: 0; padding: .2rem 0; }
+}

@@ -1,0 +1,279 @@
+0 overview
+Ba đề Toán Hà Nội ngày 18/12 đòi hỏi gì ngoài tính đúng?
+Khi con mang bài kiểm tra về, có lẽ điều bố mẹ muốn biết đầu tiên là con được mấy điểm. Mình cũng muốn biết thêm một chuyện nữa. Trong cả buổi làm bài hôm ấy, có câu nào con nghĩ mãi mới ra, hay câu nào vừa bước ra khỏi lớp con đã chợt nhớ mình quên mất một chi tiết?
+Những điều đáng hỏi con sau buổi thi
+Ở đề lớp 5, mình thích câu chuyện bạn Nam chạy quanh vườn. Chỉ cần lấy đầu bút men theo nét cong trên hình, con sẽ nhận ra mình còn phải chạy dọc đường kính mới về được chỗ xuất phát. Với một bạn nhỏ đã tính đúng cả đoạn cong mà quên đoạn thẳng, chắc hẳn lời nhắc “Con thử chạy thêm một vòng trên giấy xem sao” sẽ dễ hiểu hơn nhiều so với việc yêu cầu con học lại công thức chu vi.|Đến đề lớp 9, bố mẹ có thể gặp tình huống ngược lại. Con tính đúng tiền trồng hoa mà chưa chắc đã hiểu vì sao phải tính diện tích. Bồn hoa có bán kính 2 m, nên cả chu vi lẫn diện tích đều có trị số 12,56. Chỉ cần hỏi thêm “Nếu bồn hoa rộng gấp đôi thì tiền trồng hoa có gấp đôi không con?”, bố mẹ sẽ nghe được cách con suy nghĩ.|Trong năm bài của đề lớp 9, hai bài đại số đầu tiên chiếm 5,5 điểm. Nếu con đang lo vì chưa làm trọn bài hình 3 điểm, mình nghĩ cả nhà có thể dành ít phút xem lại những phần con đã làm được. Biết đâu con đã tự lập được hệ phương trình cho bài hai tổ sản xuất, một việc mà hồi đầu học kỳ con còn ngại.|Ở lớp 12, mã đề 1216 có 12 câu chọn đáp án, bốn câu đúng sai và sáu câu trả lời ngắn. Mình thấy đáng để các bạn làm lại nhất là câu khung dây ở phần cuối. Bạn có thể tính đạo hàm rất cẩn thận, nhưng đến khi thử cắt dây theo kết quả vừa tìm thì lại thấy chẳng còn đủ dây. Lúc ấy, chính hình vẽ mách cho bạn biết nên giữ nghiệm nào.|Qua ba đề hôm nay, điều mình muốn rủ các bạn thử là dừng lại một chút sau mỗi phép tính và tự hỏi con số ấy có ý nghĩa gì. Còn đề năm nay khó hơn năm trước bao nhiêu, hay năm tới sẽ thi vào đâu, chỉ đọc ba đề này thì chúng ta chưa thể biết được.
+Khi chữa bài, hãy chọn một kết quả đúng và thay một dữ kiện. Em dự đoán điều gì thay đổi trước khi tính lại?
+Khi mọi độ dài cùng tăng gấp đôi, Nam phải chạy xa gấp hai lần. Người trồng hoa cần phủ kín một diện tích gấp bốn lần nên tiền công cũng gấp bốn nếu đơn giá giữ nguyên. Còn mô hình đồng dạng của Khuê sẽ có thể tích gấp tám lần. Cùng một thay đổi mà ba kết quả lại khác nhau, bạn có thể giải thích bằng hình vẽ không?
+What did Hanoi’s three maths papers ask beyond accurate calculation?
+Two calculations in the Grade 9 paper give 12.56. Looking at the answer alone, how would you know whether your child priced the flowers correctly or got lucky? That question is worth keeping in mind as we look at all three papers.
+What would you ask your child on the way home?
+Grade 5 opens with eight questions followed by four written problems. Question 8 asks pupils to trace a complete lap. A correct arc length of 59.66 m still leaves a straight stretch. Written Problem 2 revisits this choice by separating the garden from the entire plot.|In Grade 9, Problems I and II carry 5.5 of the ten points, a useful starting place for algebra review. The one-point Problem III makes mistakes hard to detect from the answer alone because circumference and area share a numerical value. Problem IV asks students to turn midpoint information into ratios linking triangles.|Grade 12 paper 1216 has twelve multiple-choice questions, four true-or-false sets and six short answers. In III.4 students build a model from a wire frame. One root of the derivative equation would make an edge negative. The picture becomes a check on the algebra.|Across these three papers, explaining what a calculation means becomes increasingly demanding with grade level. Establishing a year-on-year trend or predicting an entrance paper would require comparable papers and results over several years.
+Choose a correct answer and change one measurement. Can you predict what will change before recalculating?
+For example, double every length. The run doubles, flower costs at the same unit price quadruple and the volume of a similar model rises eightfold. Explain the differences using metres, square metres and cubic centimetres.
+
+0 seven-days
+Bảy ngày chữa đề cùng con, bắt đầu từ dòng sai đầu tiên
+“Con biết làm mà, lúc thi con quên thôi.” Nghe con nói vậy, hẳn có lúc bố mẹ vừa thương vừa tiếc. Nếu con vừa đi thi về và vẫn còn buồn, mình nghĩ cứ để con nghỉ đã. Đến khi con muốn kể, cả nhà có thể bắt đầu từ đúng câu con thấy tiếc nhất.
+Mỗi tối, bố mẹ thử dành cho con một khoảng thời gian vừa đủ
+Tối đầu tiên, bố mẹ có thể ngồi cạnh con chừng 15 phút. Con chọn một bài mình làm sai và một câu mình đoán đúng. Trong lúc con làm lại, bố mẹ cứ để con viết theo cách của mình. Chỗ con dừng bút thường cho ta biết nhiều hơn dấu gạch đỏ ở cuối bài.|Sang tối thứ hai, cả nhà mới mở lời giải ra xem. Có khi con làm khác ngay từ dòng đầu mà vẫn đúng. Lúc ấy, mình thích câu hỏi “Con nghĩ ra cách này thế nào?” vì con có dịp kể lại điều mình đã hiểu, trước khi hai bên cùng tìm xem con bắt đầu lúng túng từ đâu.|Ngày thứ ba, con chỉ cần thử lại một việc nhỏ. Với lớp 5, con lấy bút vẽ lại đường chạy của Nam. Với lớp 9, con thay x = 2 vào Bài I.3. Với lớp 12, con tính xem sau khi cắt hai khung đáy ở câu III.4 thì còn bao nhiêu dây. Hôm sau, bố mẹ thử đổi vai, nhờ con giảng lại đoạn ấy cho mình nghe.|Đến ngày thứ năm, bố mẹ có thể dùng câu hỏi cuối mỗi bài trên Lemonmath để con thử với số liệu mới. Sang ngày thứ sáu, con chọn thêm một bài khác dạng và tự quyết định cách làm. Nếu con vẫn cần gợi ý ở cùng một chỗ, cả nhà cứ quay về ví dụ cũ. Mình dành hẳn một tuần cũng là để con có thời gian nghĩ lại mà không phải vội.|Tối cuối tuần, bố mẹ đưa con một tờ giấy trắng và bài gốc. Nếu lần này con tự dừng lại, khoanh được một chữ quan trọng hoặc tự sửa một dòng sai thì đó đã là một tiến bộ đáng mừng. Bố mẹ nhớ nói cho con biết mình đã nhìn thấy điều ấy nhé.
+Thử hỏi con “Nếu bỏ dòng này, điều gì có thể sai?” rồi chỉ vào một dòng con hay bỏ qua.
+Chẳng hạn, khi con nói “Nếu con chia cho x − 2 thì con sẽ mất nghiệm 2, vì lúc ấy con đang chia cho 0”, bố mẹ cứ để con thay số và chỉ cho mình xem. Được tự tay chứng minh điều mình vừa nói cũng là một niềm vui nho nhỏ sau cả tuần sửa bài.
+Seven days of exam review, starting at the first wrong line
+“I knew how to do it. I just forgot in the exam.” If that sounds familiar, put the answers away and hand your child a blank sheet of paper. Where the pencil stops is a good place to spend fifteen minutes together tonight.
+From the original question to a fresh situation
+On day one, choose one wrong answer and one lucky guess. Try both again with the solutions hidden. On day two, compare the working line by line. Mark where the methods diverge. If the child’s reasoning is still sound, keep looking for the first actual error.|On day three, pick a grade-specific task. Grade 5 can trace the missing stretch in Question 8. Grade 9 can substitute x = 2 before dividing in I.3. Grade 12 can write the domain for the wire frame in III.4 before differentiating. On day four, ask for one sentence explaining why that step matters.|On day five, change one input and keep the question. On day six, mix this task with a different type and let the student choose a method. Record when a hint is needed. If the same step still needs prompting, return to a diagram or a small numerical example.|On day seven, give the original problem again on blank paper. Look for independent recognition of the condition, a solution and a check on both versions. If they spot a mistake before you do, tell them you noticed. Catching an error on your own is a lovely way to end a week of practice.
+Point to a line the student often skips and ask what could go wrong without it.
+A testable answer might be “Dividing by x − 2 loses x = 2 because the divisor would be zero.” Let the student demonstrate by substitution before offering more help.
+
+5 decimal-places
+56,829 và 9,07 cho thấy hai cách đọc số thập phân
+Con viết đúng 56,829 ở câu đầu, vậy mà sang câu thứ hai lại viết 9,7. Trước khi nhắc con phải cẩn thận hơn, bố mẹ thử hỏi xem lúc viết số 7, con đang nghĩ đến bảy phần mười hay bảy phần trăm.
+Có một hàng mà đề bài không đọc thành tiếng
+Ở câu 1, khi đọc đến đâu, con có thể viết luôn đến đấy. Sau 56 đơn vị, đề cho lần lượt 8 phần mười, 2 phần trăm và 9 phần nghìn. Thế là con viết được 56,829. Bây giờ, bố mẹ thử chỉ vào số 2 và nhờ con đọc giá trị của riêng chữ số ấy.|Đến câu 2, đề chỉ cho 9 đơn vị và 7 phần trăm. Cái khó với con nằm ở chỗ chẳng ai đọc cho con nghe chữ “không” ở hàng phần mười. Nếu con cứ nghe số nào viết số ấy, con sẽ viết thành 9,7. Mình hiểu vì sao một bạn vừa làm đúng câu trước lại có thể nhầm ngay ở câu sau.|Bố mẹ hãy cùng con vẽ một ô vuông lớn gồm 100 ô nhỏ rồi tô 7 ô. Nếu muốn tô bảy phần mười hình vuông ấy, con phải tô tới 70 ô cơ. Khi nhìn hai phần đã tô cạnh nhau, con sẽ dễ hiểu vì sao mình cần viết 9,07. Để con tự điền số 0 vào chỗ trống cũng là một cách giúp con nhớ lâu hơn.
+Số nào lớn hơn, 4 đơn vị và 8 phần trăm hay 4 đơn vị và 1 phần mười? Hãy so sánh bằng một đơn vị chung.
+Em thử viết hai số thành 4,08 và 4,10 nhé. Cả hai đều có 4 đơn vị, nhưng số thứ hai có 10 phần trăm, nhiều hơn số thứ nhất 2 phần trăm. Vậy 4,1 lớn hơn 4,08 một lượng là 0,02.
+What 56.829 and 9.07 reveal about place value
+Your child writes 56.829 correctly, then puts 9.7 for the next answer. Before going back over both questions, try asking just one thing. “Where would you put the seven if I said seven hundredths?”
+Where does the zero go?
+Read Question 1 from left to right. After 56 whole units come eight tenths, two hundredths and nine thousandths. Read 56.829 back by place to catch a swap between the 2 and the 9.|In Question 2 the fractional part is 7/100. Writing 9.7 would give 70 hundredths, ten times the intended fraction. Shade seven squares on a hundred grid to see why 9.07 sits so close to 9.|If a child gets the first question right and misses the second, leave a different place empty next time. Say “six units and three thousandths” and ask what each zero in 6.003 does.
+Which is greater, four units and eight hundredths or four units and one tenth? Use a common unit.
+Write 4.08 and 4.10. The second has ten hundredths where the first has eight, a difference of 0.02. A trailing zero leaves 4.1 unchanged.
+
+5 digit-cards
+Làm sao biết mình đã xếp đủ sáu số ở câu 4?
+Em thử cắt năm mẩu giấy nhỏ, ghi lên đó các số 8, 2, 4, 5 và một dấu phẩy như trong câu 4. Nếu cứ xếp xong một số rồi trộn cả năm thẻ lại, đến lượt thứ năm có khi em sẽ tự hỏi “Hình như mình vừa viết số này rồi thì phải?”
+Mình cứ để yên hai tấm thẻ trước đã
+Đề yêu cầu phần thập phân có ba chữ số. Vậy bên trái dấu phẩy chỉ có chỗ cho một thẻ số thôi. Em thử đặt thẻ 4 vào đó xem. Dù ba thẻ còn lại xếp theo thứ tự nào thì số của mình cũng lớn hơn 4 mất rồi. Trong bốn thẻ, chỉ có thẻ 2 là dùng được ở đây.|Bây giờ em cứ để yên thẻ 2 và dấu phẩy trên bàn. Nếu em đặt thẻ 4 ngay sau dấu phẩy thì hai bạn 5 và 8 có thể đổi chỗ cho nhau. Mình vừa tìm được hai số là 2,458 và 2,485.|Khi em cho thẻ 5 hoặc thẻ 8 đứng ngay sau dấu phẩy, mỗi lần em lại tìm được hai số nữa. Vậy cả ba lượt có sáu số. Điều mình thích ở cách xếp này là em có thể chỉ ngay cho bạn bên cạnh thấy vì sao chẳng có số nào bị đếm hai lần. Chỉ cần nhìn chữ số đầu tiên sau dấu phẩy, em đã biết số ấy thuộc lượt nào rồi.
+Nếu thay điều kiện bằng nhỏ hơn 5 và giữ nguyên mọi thẻ thì số cách tăng thêm bao nhiêu?
+Lúc này, ngoài thẻ 2, em còn có thể đặt thẻ 4 ở trước dấu phẩy. Với thẻ 4, em xếp thêm được sáu số nữa. Vậy em có tất cả mười hai số, nhiều hơn lúc đầu sáu số.
+Six arrangements in Question 4. How can we be sure?
+How many numbers below 4 can you make with the cards 8, 2, 4, 5 and a decimal point? Shuffle all five after each go and by the fourth or fifth try it’s hard to remember which numbers you’ve already written.
+Start to the left of the decimal point
+Three decimal places leave just one digit for the whole part. Only 2 is less than 4. Starting with 4 fails because every possible fractional part is positive.|Make three rows starting with 2.4, 2.5 and 2.8. The first holds 2.458 and 2.485. Each other row also has two entries since the two remaining cards can trade places. That gives six numbers.|Imagine a friend says you’ve counted a number twice. How could you show them you haven’t? Numbers in different rows have different tenths digits. Even a list with six entries needs a check for repeats.
+Keep the same cards but change the bound to less than 5. How many extra numbers can you make?
+The whole part can now be 2 or 4. A leading 4 gives six more arrangements, bringing the total to twelve.
+
+5 units
+Đổi 256 dm² sang m² bằng cách lát một hình vuông
+“Một mét bằng mười đề-xi-mét. Vậy con chia cho 10, sao lại sai?” Nếu con hỏi thế khi chữa câu 7, bố mẹ thử lấy một tờ giấy kẻ ô vuông rồi cả nhà cùng đếm xem sao.
+Con đã đếm đủ một hàng, còn cả hình thì sao?
+Trên giấy, bố mẹ khoanh một hình vuông có mười hàng, mỗi hàng mười ô. Ta cứ hình dung mỗi ô nhỏ là một viên gạch hình vuông cạnh 1 dm. Khi con xếp xong hàng đầu tiên, con đã có một cạnh dài 1 m. Đến đây, con nhớ đúng rồi đấy.|Muốn lát kín cả hình vuông 1 m², con còn phải xếp thêm chín hàng nữa. Mười hàng như vậy cần 100 viên gạch, mỗi viên có diện tích 1 dm². Vậy 256 viên đủ lát hai mét vuông, còn dư 56 viên. Viết gọn lại, ta được 2,56 m². Lúc này con đã có thể tự giải thích vì sao số 25,6 m² ở ý a chưa đúng.|Sang ý b, bố mẹ cứ giữ nguyên hình vẽ ấy, chỉ đổi câu chuyện một chút. Bây giờ mỗi ô là một thửa ruộng vuông cạnh 100 m, rộng đúng 1 ha. Mười thửa xếp liền nhau được một hàng dài 1 km. Cả hình vuông rộng 1 km² có 100 thửa, nên một thửa chiếm 0,01 km². Lần này, con có thể tự tin đánh dấu đúng.
+Một tấm bìa rộng 5 dm, dài 8 dm. Diện tích có bằng 4 m² không?
+Tấm bìa có diện tích 40 dm², tức 0,4 m². Em cũng có thể hình dung mình đặt tấm bìa lên một mặt bàn vuông cạnh 1 m. Tấm bìa vẫn nằm gọn trên bàn, làm sao nó có thể rộng tới 4 m² được nhỉ?
+Converting 256 dm² with a tiled square
+“There are ten decimetres in a metre. Why was I wrong to divide by ten?” If Question 7 prompts that conversation, reach for some squared paper.
+Ten tiles in a row, but how many rows?
+Draw a square with sides of one metre. Divide each side into ten equal lengths of one decimetre. There are ten tiles in each of ten rows. So 1 m² contains 100 dm² and 256 dm² equals 2.56 m². The proposed 25.6 m² is false.|For the second statement, reuse the drawing at a different scale. A square plot 100 metres across covers a hectare. A square kilometre fits ten such plots along each side. One hectare is therefore 0.01 km².|Ask the child to put length labels along the edges and area labels inside the tiles. The positions help distinguish counting segments from counting squares.
+A card measures 5 dm by 8 dm. Could its area be 4 m²?
+Its 40 dm² is 0.4 m². Both sides are shorter than one metre, so the entire card fits inside one square metre. Four square metres is impossible.
+
+5 running
+Vì sao chạy mười vòng lại thiếu 380 mét?
+Nếu em tính ra 596,6 m ở câu 8 thì khoan tẩy bài nhé. Đoạn đường em vừa tính có thật trên hình đấy. Bây giờ, em thử đặt đầu bút vào chỗ Nam xuất phát rồi cùng bạn chạy một vòng xem còn thiếu đoạn nào.
+Nam đã về đến chỗ xuất phát chưa?
+Giả sử Nam đứng ở đầu bên trái của đường kính dài 38 m. Bạn chạy men theo luống hoa hình vòng cung sang đầu bên phải. Với π lấy bằng 3,14, quãng đường bạn vừa chạy dài 38 × 3,14 ÷ 2 = 59,66 m. Nếu trong vở em cũng có dòng này thì mình cứ giữ lại.|Em nhìn xem, lúc này Nam đang đứng bên phải, còn vạch xuất phát vẫn ở bên trái. Để khép kín một vòng, Nam phải chạy thêm 38 m dọc theo mép thẳng của vườn hoa. Vậy một vòng dài 59,66 + 38 = 97,66 m.|Mỗi sáng Nam chạy mười vòng nên bạn chạy được 976,6 m. Chỉ một đoạn thẳng thôi mà qua mười vòng, quãng đường mình tính thiếu đã lên tới 380 m. Lần sau gặp một hình hơi lạ, em cứ cho đầu bút đi trước một vòng như hôm nay nhé.
+Nếu hai vườn như vậy ghép sát nhau theo đường kính, chạy một vòng quanh mép ngoài dài bao nhiêu?
+Khi hai vườn ghép lại, đoạn đường kính nằm hẳn bên trong nên Nam chỉ chạy trên hai cung tròn. Bạn ấy chạy hết 59,66 × 2 = 119,32 m. Nếu em cộng chu vi hai vườn riêng rẽ thì em đã tính thừa hai đoạn thẳng, mỗi đoạn dài 38 m.
+How ten laps can come up 380 metres short
+Put your pencil on Nam’s starting line in Question 8 and follow the edge of the garden. When you reach the end of the curve, are you back where you started? That little journey explains an answer of 596.6 m.
+Trace one lap with a pencil
+Start at the left end of the 38 m diameter. Follow the semicircular arc to its right end. Using 3.14 for π, the distance so far is 38 × 3.14 ÷ 2 = 59.66 m. The starting line is still 38 m away.|Nam runs along the entire boundary, including the straight return. That makes 97.66 m per lap and 976.6 m over ten laps. Omitting the straight stretch ten times accounts for the missing 380 m.|When reviewing the paper, trace the arc in one colour and the straight section in another. Ask which marks would remain if the question asked only for the length of the arc.
+Join two identical gardens along their diameters. How far is one lap around the outside?
+The diameter is inside the new garden. The two arcs make a full circle of length 59.66 × 2 = 119.32 m. Adding the two original perimeters would count an extra 76 m.
+
+5 garden
+Bài 2 lớp 5 tính được 147 m² rồi, vì sao chưa thể báo giá cỏ?
+Nếu em đưa người bán cỏ số đo 147 m² vừa tính ở ý a, bác ấy sẽ giao cả phần cỏ đủ trải dưới nền nhà. Em thử nhìn lại hình xem bác Hoà muốn trồng cỏ ở đâu nhé.
+Đoạn đất rộng 3 m nằm ở đâu trên hình?
+Mảnh đất nhà bác Hoà có hai đáy dài 9 m và 12 m, chiều cao là 14 m. Em lấy trung bình cộng của hai đáy rồi nhân với chiều cao thì được 10,5 × 14 = 147 m². Đó là diện tích của cả nhà lẫn sân vườn.|Bây giờ em lấy tay che phần nhà hình chữ nhật đi. Phần đáy dài 12 m bị che mất đúng 9 m, nên mình còn nhìn thấy một đoạn dài 3 m. Đoạn ấy chính là đáy của mảnh sân hình tam giác. Chiều cao vẫn là 14 m nên diện tích sân bằng 3 × 14 ÷ 2 = 21 m².|Mỗi mét vuông cỏ có giá 90 000 đồng, vậy bác Hoà cần trả 1 890 000 đồng. Nếu lúc đầu em đã nghĩ đến chuyện lấy diện tích cả mảnh đất trừ đi diện tích nhà thì em cứ thử tiếp nhé. Phép tính 147 − 9 × 14 cũng cho đúng 21 m². Hai cách làm gặp nhau ở cùng một kết quả, mình yên tâm rồi.
+Nếu đáy dài tăng thêm 2 m, nhà và chiều cao giữ nguyên, tiền cỏ tăng bao nhiêu?
+Bác Hoà chỉ mua thêm cỏ cho phần sân vừa rộng ra. Diện tích tăng thêm là 2 × 14 ÷ 2 = 14 m², nên bác cần trả thêm 14 × 90 000 = 1 260 000 đồng. Phần nhà vẫn như cũ nên em chẳng cần tính lại đâu.
+Why 147 square metres cannot price the lawn
+Give the turf supplier your answer of 147 m² from part a and you’ll get enough grass to cover the floor of the house too. Which bit of the drawing actually needs turf?
+Find the hidden three metres
+The right trapezoid has parallel sides of 9 m and 12 m and a height of 14 m. Their average length times the height gives 10.5 × 14 = 147 m². That includes the house.|The rectangular house takes up 9 m along the longer base, leaving 12 − 9 = 3 m. The triangular garden has base 3 m and height 14 m, so it covers 21 m². At 90,000 dong per square metre, the grass costs 1,890,000 dong.|If you spotted the rectangle first, you may already have a shorter solution. Take the house area of 9 × 14 away from 147. Getting 21 by both routes checks the interpretation of the picture as well as the arithmetic.
+Extend the longer base by 2 m, keeping the house and height fixed. How much more will the grass cost?
+The triangle gains 2 × 14 ÷ 2 = 14 m². The extra cost is 1,260,000 dong. The house area never enters this calculation.
+
+5 mental-maths
+Bài cuối lớp 5 giấu số 100 ở đâu?
+Ba lần nhìn thấy số 20,26 trong Bài 4, có lẽ em đã muốn đặt tính ra nháp. Mình thử làm một việc nhỏ trước nhé. Nếu có 2 lít nước, em rót được bao nhiêu cốc, mỗi cốc đựng 0,1 lít?
+Từ những cốc nước đến phép chia ở giữa bài
+Cứ mỗi lít nước, em rót đầy được mười cốc. Với hai lít, em có hai mươi cốc. Như vậy, khi chia 2 cho 0,1, em thu được kết quả đúng bằng 2 nhân với 10. Bây giờ em thay số 2 bằng 20,26 thì cách tính vẫn như thế.|Ta đọc lại cả dòng trong đề bằng lời nhé. Lúc đầu mình có 36 lần số 20,26. Mình bớt đi 10 lần số ấy, sau đó lại thêm 74 lần. Nếu thích tính nhẩm, em có thể cộng 36 với 74 trước cho tròn 110 rồi bớt 10. Vậy là còn đúng 100 lần.|Đến đây, em chỉ cần tính 20,26 × 100 = 2026. Em có nhận ra năm nào vừa hiện ra trong đáp số không? Nếu kết quả của em lớn hơn một chút, em thử nhìn lại dấu trừ đứng ngay trước phép chia nhé.
+Giữ hai tích ban đầu nhưng thay phép chia cho 0,1 bằng chia cho 0,5. Kết quả tăng hay giảm bao nhiêu?
+Khi chia cho 0,5, em chỉ nhân với 2. Lúc trước mình bớt đi 10 lần số 20,26, bây giờ mình chỉ bớt 2 lần thôi. Vì thế, kết quả mới lớn hơn kết quả cũ 8 × 20,26 = 162,08.
+Where is the hidden hundred in the last Grade 5 problem?
+Three copies of 20.26 and a division in the middle. Before you start the long multiplication, try reading that division aloud. It might just save you all the written work.
+Turn division into a counting question
+There are ten tenths in a unit. Dividing 20.26 by 0.1 therefore multiplies it by ten. Try pouring two litres of water into cups holding 0.1 litres each. You fill twenty cups, so the quotient is larger than the dividend.|Read the expression in groups. Start with 36 copies of 20.26, remove ten and add 74. That leaves 36 − 10 + 74 = 100 copies. The result is 20.26 × 100 = 2026.|Pay attention to the subtraction. Adding all three coefficients to get 120 changes the meaning even if you spotted the common factor. Circle each sign together with the term that follows.
+Keep both products but replace the division by 0.1 with division by 0.5. How does the result change?
+Dividing by half doubles a number. You now remove two copies instead of ten, so the result rises by 8 × 20.26 = 162.08.
+
+9 missing-root
+Bài I.3 lớp 9 và phép chia làm mất nghiệm duy nhất
+Bạn tìm được x = −5, đối chiếu điều kiện rồi gạch đi. Nếu đến đây bạn đã viết “phương trình vô nghiệm” thì mình muốn rủ bạn thử thêm một việc. Bạn thay 2 vào đề bài xem hai vế có bằng nhau không nhé.
+Nghiệm x = 2 đã biến mất từ dòng nào?
+Thật lạ, cả hai vế đều bằng 0. Vậy mà khi giải, mình lại chẳng thấy nghiệm 2 đâu cả. Ta cùng trở lại chỗ vừa rút gọn xong biểu thức B. Khi ấy, phương trình của mình là 2(x − 2)/(x − 1) = (x − 2)/(x + 2).|Nhìn hai tử số giống nhau, hẳn bạn rất muốn gạch ngay x − 2 cho gọn. Nhưng ở đầu bài, ta chỉ biết x > 0 và x ≠ 1. Hai điều kiện ấy cho phép mình khử mẫu, còn khi x = 2 thì chính thứ mình định chia cho lại bằng 0.|Ta thử giữ x − 2 thêm một dòng nữa. Sau khi nhân hai vế với (x − 1)(x + 2) rồi chuyển vế, ta có (x − 2)[2(x + 2) − (x − 1)] = 0. Thu gọn phần trong ngoặc vuông, ta được (x − 2)(x + 5) = 0.|Đến đây, bạn thấy cả hai nghiệm 2 và −5 cùng xuất hiện rồi. Mình vẫn phải loại −5 như lúc đầu, nhưng lần này còn lại đúng nghiệm 2. Nếu bạn đã lỡ chia, hãy tập thói quen tự hỏi “Thứ mình vừa chia cho có lúc nào bằng 0 không?”. Chỉ một câu hỏi ấy cũng đủ giúp bạn tìm lại nghiệm trong bài này.
+Giải (x − 3)(x + 1) = 5(x − 3) trên tập số thực. Chia ngay cho x − 3 sẽ giữ lại nghiệm nào?
+Khi chuyển vế và đặt nhân tử chung, bạn được (x − 3)(x − 4) = 0. Cả 3 và 4 đều là nghiệm. Nếu chia ngay cho x − 3, bạn chỉ tìm được 4 và để mất nghiệm 3.
+The division that loses the only valid root in I.3
+You get x = −5, check the conditions and cross it out. Is that really the end of the problem? Try putting 2 into the original equation and see which line of your working needs another look.
+Which factors are safe to cancel?
+The paper gives x > 0 and x ≠ 1. Simplifying B leads to 2(x − 2)/(x − 1) = (x − 2)/(x + 2). Neither denominator vanishes in the given domain, so clearing them is safe.|But x − 2 can be zero. Move everything to one side and factor to get (x − 2)[2(x + 2) − (x − 1)] = 0. This becomes (x − 2)(x + 5) = 0. Only x = 2 meets the conditions, and substitution gives zero on both sides.|If your answer was “no solution”, keep your working. Go back to the first line where substituting 2 no longer works. What did you divide by to get there?
+Solve (x − 3)(x + 1) = 5(x − 3) over the reals. Which root would immediate division by x − 3 preserve?
+Rearrange to get (x − 3)(x − 4) = 0. The roots are 3 and 4. Dividing without a case check preserves only 4.
+
+9 output
+Hai tổ vượt 24 sản phẩm. Vì sao có thể bắt đầu từ 20?
+Một tổ làm vượt 10%, tổ kia vượt 15%. Nếu bạn đang phân vân không biết lấy 15% của số nào thì mình thử hình dung cả hai tổ đều vượt 10% trước nhé. Khi ấy, liệu họ có làm thêm được 24 sản phẩm như đề bài cho không?
+Bốn sản phẩm còn thiếu là của tổ nào?
+Hai tổ dự định làm tất cả 200 sản phẩm. Nếu tổ nào cũng làm thêm 10% phần việc của mình thì cả hai sẽ làm thêm 20 sản phẩm. So với con số 24 trong đề, ta còn thiếu bốn sản phẩm.|Sự chênh lệch ấy chỉ có thể đến từ tổ thứ hai, vì riêng tổ này làm vượt 15%. Bốn sản phẩm ứng với 5% chỉ tiêu ban đầu của tổ thứ hai. Vậy tổ này được giao 4 ÷ 0,05 = 80 sản phẩm, còn tổ thứ nhất được giao 120 sản phẩm.|Đến đây, bạn thử đóng vai người nhận hàng xem hai tổ giao đủ bao nhiêu. Tổ thứ nhất giao 132 sản phẩm, tổ thứ hai giao 92 sản phẩm. Tổng cộng là 224, vừa khớp với đề bài.|Nếu bạn quen lập hệ phương trình, cách nghĩ vừa rồi cũng giúp bạn kiểm tra dòng thứ hai. Khi x và y là hai chỉ tiêu ban đầu, bạn có thể viết 0,10x + 0,15y = 24 nếu đang đếm phần làm thêm. Còn nếu bạn viết 1,10x + 1,15y thì hãy nhớ rằng mình đã đếm cả phần được giao, nên vế phải sẽ là 224.
+Giữ nguyên kế hoạch tổng và hai tỉ lệ. Nếu số vượt là 27 thì tổ nào có chỉ tiêu lớn hơn?
+Lần này, hai tổ làm thêm nhiều hơn mức mình tạm tính 7 sản phẩm. Vậy tổ thứ hai được giao 7 ÷ 0,05 = 140 sản phẩm, còn tổ thứ nhất chỉ được giao 60 sản phẩm. Hai tổ đã đổi vai cho nhau rồi.
+Why start with 20 when the teams made 24 extra items?
+One team beats its target by 10%, the other by 15%. If you’re wondering what to take 15% of, imagine for a moment that both teams managed 10%.
+Where do the other four items come from?
+The combined target was 200 items. If both teams exceeded their targets by 10%, the extra output would be 20. The second team actually beat its target by 15%, so the remaining four items represent 5% of that team’s target.|Divide 4 by 0.05 to get 80 items. The first team planned 120. Check actual output by adding 132 and 92 to get 224.|For a simultaneous-equation solution, let x and y be the original targets. Pair x + y = 200 with 0.10x + 0.15y = 24. An equally valid second equation is 1.10x + 1.15y = 224. Mixing these versions puts different quantities on opposite sides.
+Keep both rates and the combined target. If the teams make 27 extra items, which team has the larger target?
+Seven items above the baseline of 20 give the second team a target of 7 ÷ 0.05 = 140. The first team planned 60.
+
+9 flowerbed
+Hai lần ra 12,56 ở Bài III có đủ để tin đáp án?
+Giả sử hai bạn cùng tính ra tiền trồng hoa là 1 884 000 đồng. Một bạn lấy diện tích nhân với đơn giá, bạn kia lại lấy chu vi nhân với đơn giá. Vì sao hai cách làm khác nhau đến thế mà cuối cùng lại ra cùng một số tiền?
+Một sự trùng hợp khá thú vị ở Bài III
+Bạn thử viết hai phép tính cạnh nhau trên giấy. Bồn hoa có bán kính 2 m nên chu vi bằng 2 × 3,14 × 2 = 12,56 m. Khi tính diện tích, ta có 3,14 × 2² = 12,56 m². Hoá ra ở đây, hai lần bán kính vừa khéo bằng bình phương bán kính về trị số.|Bây giờ, ta thử hình dung người trồng hoa đang tính tiền công. Bác ấy nhận 150 000 đồng để trồng kín mỗi mét vuông đất. Nếu mình chỉ đưa số đo đường viền, bác vẫn chưa biết phải trồng kín bao nhiêu đất. Bởi vậy, phép tính mà ta cần là 12,56 m² nhân với 150 000 đồng mỗi mét vuông, được 1 884 000 đồng.|Bài này chỉ chiếm một điểm, nhưng mình rất muốn bạn thử lại với một bán kính khác. Nếu đổi số mà hai cách tính bắt đầu cho hai kết quả khác nhau, bạn sẽ hiểu vì sao thầy cô thường nhắc mình ghi cả đơn vị sau mỗi dòng tính.
+Bán kính tăng từ 2 lên 4 m. Tiền trồng hoa tăng gấp đôi hay gấp bốn nếu đơn giá giữ nguyên?
+Khi bán kính tăng gấp đôi, đường viền dài gấp đôi, còn diện tích tăng gấp bốn. Bác thợ phải trồng hoa trên 50,24 m² đất, nên tiền công cũng tăng gấp bốn, thành 7 536 000 đồng.
+Can you trust two answers of 12.56 in Problem III?
+Cover the working and leave just the answer, 1,884,000 dong. Can you tell whether the student used the area formula? With the particular radius chosen for this flowerbed, it’s surprisingly hard to say.
+Change the radius before checking the solution
+The circumference is 2 × 3.14 × 2 = 12.56 m. The area is 3.14 × 2² = 12.56 m². The expressions 2r and r² have the same numerical value when r = 2. One measures the rim and the other the ground.|Planting costs 150,000 dong per square metre. Multiplying by area gives 1,884,000 dong. Keep units on every line and a multiplication by metres would leave an unwanted metre in the denominator.|Here’s a question I’d ask even if you earned the full mark. If the gardener had twice as far to walk round the edge, would it cost twice as much to plant the flowers?
+The radius grows from 2 to 4 m. Does the cost double or quadruple at the same rate?
+The circumference doubles while area quadruples. Planting 50.24 m² costs 7,536,000 dong.
+
+9 tangents
+Bài IV lớp 9 từ hai tiếp tuyến đến đường phụ quyết định
+Chứng minh xong AH × AM = AK × MO, có lẽ bạn sẽ hơi hụt hẫng. Đề còn hỏi vì sao ON vuông góc với BK, mà trong đẳng thức vừa rồi chẳng thấy N hay B đâu cả. Lúc này, bạn thử nhìn lại hai trung điểm trên hình xem sao.
+Vì sao ta lại nghĩ đến chuyện kéo dài KH?
+Mình cùng nhắc lại hai ý đầu vì lát nữa ta sẽ cần đến chúng. Hai bán kính OA và OB vuông góc với các tiếp tuyến MA và MB tại A và B, nên bốn điểm M, A, O, B cùng nằm trên đường tròn đường kính MO. Cả M lẫn O đều cách đều A và B. Vì thế, OM là đường trung trực của AB và cắt AB tại trung điểm H.|Từ H, ta hạ HK vuông góc với OA tại K. Bạn thử đánh dấu hai góc vuông ở K và A của hai tam giác AKH và MAO. Vì AK vuông góc với AM và AH vuông góc với MO nên hai góc nhọn KAH và AMO bằng nhau. Hai tam giác đồng dạng, từ đó AK/AM = AH/MO. Chỉ cần nhân chéo là ta đã có đẳng thức đề bài yêu cầu.|Đến đây, bạn đừng vội bỏ qua cặp cạnh còn lại. Ta còn có KH/AK = AO/AM. Trong khi đó, N là trung điểm của AM nên AN chỉ dài bằng một nửa AM. Muốn thay AM bằng AN ở mẫu bên phải, ta cần làm cho tỉ số bên trái lớn gấp đôi. Đó là lý do mình nghĩ đến việc kéo dài KH.|Ta lấy E đối xứng với K qua H. Lúc này, H vừa là trung điểm của KE, vừa là trung điểm của AB. Tứ giác AKBE là hình bình hành, vì hai đường chéo cắt nhau tại trung điểm của mỗi đường. Vậy KE = 2KH, BE = AK và BE song song với OA.|Bây giờ ta có KE/BE = AO/AN. Hai tam giác vuông KEB và OAN đồng dạng, nên góc KBE bằng góc ONA. Trên hình, khi quay tia BK về phía BE và tia NO về phía NA qua hai góc nhọn này, ta quay cùng chiều. Vì BE vuông góc với AN nên BK cũng vuông góc với ON.|Nếu ngày mai bạn thử vẽ lại hình, hãy che điểm E đi trước. Chỉ cần tự trả lời được câu hỏi “Mình cần gấp đôi đoạn nào?” thì bạn đã biết cách tìm ra đường phụ, kể cả khi không còn nhớ lời giải hôm nay.
+Nếu chỉ nhớ kết luận về tích mà quên tỉ số thứ hai, bạn có thể khôi phục nó từ cặp cạnh tương ứng nào?
+Bạn hãy ghép các đỉnh theo thứ tự trong tên hai tam giác AKH và MAO. Ta thấy KH ứng với AO, còn AK ứng với MA. Từ đó, bạn viết lại được KH/AK = AO/MA. Bây giờ mình đã có đoạn MA để liên hệ với trung điểm N rồi.
+From two tangents to the extra line in Problem IV
+You’ve just proved AH × AM = AK × MO. Now you need to show that ON is perpendicular to BK, yet neither N nor B appears in that equation. Where do you go next? Look again at the two midpoints.
+Why extend KH?
+MA and MB touch the circle with centre O at A and B. Right angles at A and B put all four points on the circle with diameter MO. Both M and O are equidistant from A and B, so OM bisects AB at right angles at H.|Drop HK perpendicular to OA at K. Mark the right angle at H in AHM separately from the one at K in AKH to keep the two perpendiculars distinct. Right triangles AKH and MAO are similar, since angles KAH and AMO have pairwise perpendicular sides and are acute. The ratio AK/AM = AH/MO gives the required product. Keep KH/AK = AO/AM for later.|N bisects AM, so AN = AM/2. To produce a matching factor of two, reflect K in H to get E. The diagonals of AKBE bisect each other, making it a parallelogram. Thus KE = 2KH, BE = AK and BE is parallel to OA.|Now KE/BE = AO/AN. Right triangles KEB and OAN are similar, so angles KBE and ONA are equal. The turns from BK to BE and from NO to NA have the same sense. Since BE is perpendicular to AN, BK is perpendicular to ON.
+If you remember the product but forget the second ratio, which corresponding sides recover it?
+In triangles AKH and MAO, KH corresponds to AO and AK to MA. Dividing gives KH/AK = AO/MA, the ratio needed to bring AN into play.
+
+9 rewards
+Thầy Pi phải mua gì để được tặng đủ 12 quyển vở?
+“Mỗi quyển vở giá 12 nghìn, quà tặng tối đa 150 nghìn. Vậy là được 12 quyển rồi.” Nếu bạn vừa nhẩm đến đây thì mình còn một câu hỏi nhỏ. Thầy Pi sẽ mua bao nhiêu máy tính và bao nhiêu ba lô để được cửa hàng tặng đúng 12 quyển vở ấy?
+Ta thử đi mua đồ cùng thầy Pi
+Thầy có 3 triệu đồng. Cửa hàng giới hạn quà tặng ở mức 5% số tiền mua hàng, tức 150 nghìn đồng. Nếu chia 150 cho 12, bạn sẽ được 12,5. Ở đây, chỉ cần lấy thêm quyển thứ 13 là tiền quà đã thành 156 nghìn đồng, vượt mức cửa hàng cho phép.|Ta đã biết thầy không thể nhận quá 12 quyển. Bây giờ, mình thử tìm một cách mua vừa hết tiền nhé. Gọi x là số máy tính và y là số ba lô. Tính theo nghìn đồng, ta có 600x + 200y = 3 000. Chia cả hai vế cho 200, ta được 3x + y = 15.|Mỗi máy tính đi kèm hai quyển vở, còn mỗi ba lô đi kèm một quyển. Số vở thầy nhận được là 2x + y. Bạn nhìn xem, biểu thức này chỉ kém 3x + y đúng một lượng x, nên ta viết ngay được 2x + y = 15 − x.|Muốn nhận 12 quyển, thầy chọn 3 máy tính và 6 ba lô. Bạn thử cộng lại hoá đơn sẽ thấy thầy đã dùng vừa hết 3 triệu đồng, còn quà tặng trị giá 144 nghìn đồng. Lúc này mình mới có thể yên tâm kết luận rằng 12 quyển là mức cao nhất thầy thực sự nhận được.
+Nếu mức trần đổi thành 120 nghìn và được phép mua toàn máy tính, phương án nào đạt nhiều vở nhất?
+Với 120 nghìn đồng, cửa hàng có thể tặng nhiều nhất 10 quyển vở. Từ 15 − x = 10, ta tìm được x = 5 và y = 0. Vậy thầy mua năm máy tính, vừa hết tiền và cũng vừa nhận đủ mười quyển vở.
+Why twelve notebooks need two proofs in Problem V
+“Each notebook is worth 12 thousand dong and the gift limit is 150 thousand. That makes twelve notebooks.” Nearly there. What combination of calculators and backpacks would actually earn all twelve?
+An upper bound and a purchase that works
+In thousands of dong, the gift limit is 5% of 3,000, or 150. Each notebook is worth 12, giving a quotient of 12.5. Rounding up to 13 would cost 156, over the limit. At most twelve notebooks are possible.|Let x count calculators and y count backpacks. Divide the budget equation by 200 to get 3x + y = 15. The gift count is 2x + y = 15 − x. To reach twelve, take x = 3 and y = 6.|Three calculators and six backpacks exhaust the budget and earn gifts worth 144 thousand dong. This proves the bound is attainable. Even under time pressure, reserve one line for the limit and one for a purchase that reaches it.
+Suppose the cap falls to 120 thousand dong and you can buy just calculators. What would you buy to earn the most notebooks?
+Ten notebooks are possible. Solving 15 − x = 10 gives x = 5 and y = 0. Five calculators use the whole budget and earn exactly ten notebooks.
+
+9 inequality
+Bài II.1b và phép thử mười giây với x = 0
+Bạn giải được x > −3, còn bạn ngồi bên cạnh lại ra x < −3. Trước khi hai bạn dò từng dòng biến đổi ở Bài II.1b, mình thử cho x bằng 0 nhé. Theo bạn, kết quả của ai còn có thể đúng?
+Mình thử một số trước, rồi cùng tìm dòng dễ nhầm
+Khi thay 0 vào (x − 1)² < x(x + 3) + 16, ta được 1 < 16. Bất đẳng thức này đúng, nên trong tập nghiệm phải có số 0. Như vậy, bạn nào chọn x < −3 đã có lý do để xem lại bài của mình.|Ta khai triển hai vế và được x² − 2x + 1 < x² + 3x + 16. Sau khi trừ x² ở cả hai vế, nếu bạn thích đưa phần chứa x sang trái thì sẽ được −5x < 15. Chỗ này rất dễ đi nhanh quá. Vì mình đang chia cả hai vế cho một số âm nên phải đổi chiều, và kết quả là x > −3.|Nếu bạn vẫn hay quên đổi chiều, lần sau bạn cứ thử đưa phần chứa x sang phải. Khi ấy, dòng cuối là −15 < 5x. Mình chia cho 5 rồi đọc từ phải sang trái, vẫn được x > −3.|Trước khi gấp vở, bạn thử thêm chính số −3. Hai vế cùng bằng 16, trong khi đề yêu cầu vế trái nhỏ hơn hẳn vế phải. Thế là mình biết vì sao tại −3 phải để một vòng tròn rỗng khi vẽ tập nghiệm.
+Nếu đổi dấu nhỏ hơn thành nhỏ hơn hoặc bằng, đồ thị nghiệm trên trục số thay đổi ở đâu?
+Bạn vẫn tô nửa trục bên phải, nhưng lần này bạn tô kín cả điểm −3. Khi thay −3 vào, hai vế đều bằng 16 và dấu mới cho phép điều đó.
+A ten-second check with x = 0 in II.1b
+You get x > −3. Your friend gets x < −3. Before comparing every line of algebra in II.1b, try zero in the original inequality. Which answer can you rule out?
+Keep the coefficient positive
+Expand (x − 1)² < x(x + 3) + 16 to get x² − 2x + 1 < x² + 3x + 16. Subtract x² from both sides, add 2x and subtract 16. This leaves −15 < 5x. Division by five gives x > −3.|Collecting the variable on the left gives −5x < 15. Division by negative five now reverses the inequality. Both routes work, but the first removes a sign decision.|Substituting zero in the original question gives the true statement 1 < 16. The chosen ray must include zero. At −3 both sides equal 16, so the endpoint is excluded. These quick checks can catch errors after the algebra.
+If the sign becomes less than or equal to, what changes on the number line?
+Keep the ray pointing right and fill in the point at −3. The new sign admits equality at 16.
+
+12 coffee
+Mã 1216, câu II.1 dùng số 501 ở đâu trong bảng cà phê?
+Một gói cà phê nặng đúng 500 g thì mình ghi vào cột nào? Và vì sao khi tính trung bình, lời giải lại dùng số 501 dù trên bảng chỉ thấy hai mốc 500 và 502? Nếu bạn cũng thắc mắc như vậy khi đọc câu II.1, ta thử đứng ở chỗ người cân cà phê một lát nhé.
+Khi nào mình cần đến con số 501?
+Giả sử chiếc cân vừa hiện đúng 500 g. Bạn nhìn vào nhóm từ 498 g đến dưới 500 g thì thấy đầu bên phải có dấu ngoặc tròn. Vậy gói cà phê trên cân phải sang nhóm kế tiếp. Để đếm những gói nhẹ hơn 500 g, mình chỉ cần cộng số gói ở hai nhóm đầu, được 2 + 5 = 7 gói.|Đến lúc tính trung bình, có một điều hơi tiếc là người cân chỉ ghi lại số gói trong từng nhóm. Chẳng hạn, trong 17 gói từ 500 g đến dưới 502 g, mình không còn biết từng gói nặng chính xác bao nhiêu. Vì vậy, ta lấy số ở giữa là 501 g làm đại diện cho cả nhóm.|Với sáu nhóm, các giá trị đại diện lần lượt là 497, 499, 501, 503, 505 và 507. Bạn nhân từng số với số gói tương ứng là 2, 5, 17, 15, 8 và 3 rồi cộng lại sẽ được 25 112. Chia cho 50 gói, ta được khối lượng trung bình của mẫu ghép nhóm là 502,24 g.|Ở ý d, mình thích lấy 502 làm mốc vì khi trừ đi 502, sáu con số chỉ còn −5, −3, −1, 1, 3 và 5. Sau khi bình phương từng số, nhân với tần số tương ứng rồi cộng lại, bạn được 274. Phương sai bằng 274/50 − 0,24² = 5,4224. Vì kết quả khá sát 5,5 nên bạn cứ giữ các chữ số ấy cho đến khi so sánh xong.
+Có thể biết chính xác bao nhiêu gói nhẹ hơn 501 g từ bảng này không?
+Mình chưa biết trong 17 gói từ 500 g đến dưới 502 g có bao nhiêu gói nhẹ hơn 501 g. Vì thế, số gói cần đếm có thể ít nhất là 7 và nhiều nhất là 24. Nếu muốn biết chính xác, ta phải xem lại số cân từng gói.
+Where does 501 belong in the coffee table in II.1?
+Which column gets a packet weighing exactly 500 g? And where does 501 come from when the table only shows 500 and 502? Those two questions go a long way towards making sense of II.1.
+What did the person weighing the coffee actually write down?
+The first two intervals, from 496 up to 498 and from 498 up to 500, exclude their upper endpoints. Their frequencies are 2 and 5. Exactly seven packets weigh less than 500 g. A packet at 500 g belongs in the next interval.|For the grouped mean, represent each class by its midpoint. The 17 packets in the class starting at 500 contribute 17 × 501. Weight the values 497, 499, 501, 503, 505 and 507 by 2, 5, 17, 15, 8 and 3. The total of 25,112 divided by 50 gives 502.24 g.|Part d is more delicate because the threshold of 5.5 is close. Subtract 502 from the midpoints before squaring. The weighted sum of squares is 274. The variance is 274/50 − 0.24² = 5.4224. Keep full precision until the comparison.
+Can the table give the exact number of packets lighter than 501 g?
+No. Any number of the 17 packets in the class starting at 500 could fall below 501. The total could range from 7 to 24. The midpoint only represents the group.
+
+12 profit
+Đạt 550 triệu có phải là vượt 550 triệu?
+Giả sử bạn vừa tính ra mức lãi cao nhất là 550 triệu đồng. Đọc đến đúng con số ấy ở ý d, có lẽ bạn đã định đánh dấu đúng rồi. Mình thử đọc lại hai chữ đứng ngay trước số 550 một lần nữa nhé.
+Nếu là chủ cơ sở, bạn có dám hứa sẽ lãi hơn 550 triệu đồng không?
+Mỗi sản phẩm bán được 40 triệu đồng nên khi bán hết x sản phẩm, cơ sở thu về 40x triệu đồng. Sau khi trừ chi phí, ta còn P(x) = −0,0005x³ − 0,015x² + 18x − 600. Bạn có thể tự kiểm tra dấu của số 600 bằng cách hình dung một tháng cơ sở không bán được sản phẩm nào. Khi đó, họ vẫn mất 600 triệu đồng chi phí cố định.|Ta tính đạo hàm rồi viết thành P′(x) = −0,0015(x − 100)(x + 120). Trong phạm vi từ 0 đến 150 sản phẩm, lợi nhuận tăng dần cho đến khi cơ sở làm được 100 sản phẩm. Từ đó trở đi, càng làm thêm thì lợi nhuận lại càng giảm.|Nếu muốn kiểm tra cho chắc, bạn có thể so cả ba mức sản lượng. Khi chưa làm sản phẩm nào, cơ sở lỗ 600 triệu đồng. Khi làm đủ 150 sản phẩm, họ lãi 75 triệu đồng. Còn khi làm 100 sản phẩm, mức lãi là −500 − 150 + 1 800 − 600 = 550 triệu đồng.|Bây giờ ta quay lại lời hứa ban đầu. Cơ sở có thể đạt đúng 550 triệu đồng, nhưng dù chọn sản lượng nào cũng không thể lãi hơn thế. Hai chữ “lớn hơn” khiến câu trả lời ở ý d phải là sai. Nếu bạn đã tính đúng mà vẫn tiếc vì chọn nhầm, lần sau hãy thử gạch chân cụm từ ấy ngay từ lúc đọc đề.
+Nếu chỉ được làm tối đa 90 sản phẩm, có cần giải lại phương trình đạo hàm không?
+Bạn có thể dùng ngay bảng biến thiên vừa lập. Vì lợi nhuận vẫn tăng từ 0 đến 90 sản phẩm nên cơ sở nên làm đủ 90 sản phẩm. Khi ấy, họ lãi −364,5 − 121,5 + 1 620 − 600 = 534 triệu đồng.
+Does reaching 550 million mean exceeding it?
+You’ve worked out a maximum profit of 550 million dong. There’s the same figure in part d. About to tick “true”? Read the words immediately before the number once more.
+From revenue to a comparison sign
+In millions of dong, selling x items yields 40x. Subtracting costs gives P(x) = −0.0005x³ − 0.015x² + 18x − 600. Check P(0) = −600. Fixed costs remain even without sales.|The derivative factors as −0.0015(x − 100)(x + 120). Between 0 and 150, profit rises until output reaches 100 and then falls. The candidate is a whole number within capacity, so it is feasible.|Check both endpoints, P(0) = −600 and P(150) = 75. At x = 100, substitution gives −500 − 150 + 1,800 − 600 = 550. The maximum reaches 550 million. The claim that it exceeds 550 million is false. When practising true-or-false questions, translate the key words into > or ≥ before calculating.
+If production is capped at 90 items, must you solve the derivative equation again?
+No. Profit increases throughout the interval from 0 to 90. At 90 items it is −364.5 − 121.5 + 1,620 − 600 = 534 million dong.
+
+12 flight
+Máy bay ở đâu sau hai phút tiếp theo?
+Máy bay vẫn bay ngang mà sau hai phút, phép tính của bạn lại cho độ cao giảm từ 8 km xuống 3,2 km. Chuyện gì vừa xảy ra vậy? Có lẽ bạn đã chọn đúng tỉ lệ 2/5 rồi, chỉ là mình cần xem lại đã nhân tỉ lệ ấy với đại lượng nào.
+Hai phút tiếp theo bắt đầu từ đâu?
+Bạn thử vẽ ba điểm B, C, D theo thứ tự máy bay đi qua. Từ B(240, 250, 8) đến C(170, 225, 8), máy bay mất năm phút. Trong khoảng thời gian ấy, toạ độ thứ nhất giảm 70 km, toạ độ thứ hai giảm 25 km, còn độ cao vẫn là 8 km.|Máy bay giữ nguyên hướng và tốc độ, nên trong hai phút tiếp theo, độ dời của nó bằng 2/5 độ dời trong năm phút trước. Vậy ta nhân 2/5 với (−70, −25, 0), được (−28, −10, 0). Lúc này, máy bay đã ở C rồi, nên mình cộng độ dời ấy vào C để được D(142, 215, 8). Bạn thấy đấy, độ cao vẫn nguyên 8 km như mình chờ đợi.|Có bạn thích tính luôn cả bảy phút. Cách ấy cũng rất hay, miễn là bạn xuất phát từ B và nhân độ dời trong năm phút với 7/5. Bạn có thể thử cả hai cách xem máy bay có về cùng một điểm không.|Đài kiểm soát ở độ cao 0,03 km, nên máy bay cao hơn đài 7,97 km. Khoảng cách cần tìm bằng căn bậc hai của 142² + 215² + 7,97², xấp xỉ 257,784 km. Khi làm tròn đến hàng đơn vị, ta được 258 km. Nếu chỉ nhìn đáp số tròn, mình rất khó nhận ra ai đã quên chiều cao của đài, nên bạn nhớ kiểm tra cả dòng trước đó nhé.
+Nếu bay tiếp đúng một phút từ D với cùng vận tốc, tọa độ mới là gì?
+Trong mỗi phút, máy bay dịch chuyển thêm một đoạn có vectơ độ dời là (−14, −5, 0). Khi cộng vào toạ độ của D, bạn được (128, 210, 8). Máy bay vẫn giữ độ cao 8 km.
+Where is the aircraft two minutes later?
+The plane is flying level, yet your calculation has it dropping from 8 km to 3.2 km in two minutes. What happened? Two fifths is the right fraction. The question is what you multiplied by it.
+Separate motion from position
+From B(240, 250, 8) to C(170, 225, 8), the aircraft moves −70 km along the first axis and −25 km along the second in five minutes. Its altitude stays constant. Two more minutes give two fifths of that displacement, or (−28, −10, 0).|The two minutes start at C. A seven-minute calculation would start at B. Add the two-minute displacement to C to get D(142, 215, 8). Scaling C itself by two fifths would put the plane at 3.2 km despite its level flight. This is an error you can catch without a calculator.|The station sits 0.03 km above the origin, leaving a vertical gap of 7.97 km. The square root of 142² + 215² + 7.97² is about 257.784 km, rounding to 258 km. Ignoring altitude can produce the same rounded answer, so inspect the expression first.
+After one further minute from D at the same velocity, where is the plane?
+Each minute adds (−14, −5, 0). The new position is (128, 210, 8). Both horizontal coordinates decrease and altitude stays fixed.
+
+12 wire
+Khung dây 280 cm và nghiệm 70/3 không dựng được
+Bạn vừa tìm được hai số 10 và 70/3 mà chưa biết nên giữ số nào. Mình thử đặt máy tính xuống một lát và quay về chỗ Khuê đang cắt dây. Sau khi bạn ấy uốn xong hai khung đáy, liệu còn đủ dây để nối chúng lại với nhau không?
+Nếu tự tay làm khung, bạn sẽ cắt dây thế nào?
+Giả sử mỗi cạnh của hình vuông nhỏ dài x cm. Mỗi cạnh của hình vuông lớn sẽ dài 3x cm. Khuê cần 4x + 12x = 16x cm dây cho hai hình vuông. Phần còn lại chia đều cho bốn cạnh bên, nên mỗi cạnh bên dài 70 − 4x cm. Chỉ đến đây thôi, bạn đã thấy nếu chọn x = 70/3 thì ngay cả hai khung đáy cũng đã tốn quá 280 cm dây.|Tuy nhiên, còn dây chưa chắc đã dựng được khung. Bạn thử nhìn mô hình từ trên xuống. Hai hình vuông có chung tâm, và từ một đỉnh của hình vuông nhỏ, bạn phải đi ngang x cm rồi đi dọc x cm mới đến đỉnh tương ứng của hình vuông lớn. Vì vậy, hình chiếu của cạnh bên dài x√2.|Muốn nâng đáy nhỏ lên khỏi mặt bàn, Khuê cần một cạnh bên dài hơn hình chiếu ấy. Ta có 70 − 4x > x√2, hay 0 < x < 70/(4 + √2). Cận trên chỉ khoảng 12,93 cm. Theo định lý Pythagore, chiều cao h thoả mãn h² = (70 − 4x)² − 2x².|Khi thay diện tích hai đáy vào công thức thể tích chóp cụt, ta được V = 13x²h/3. Vì V luôn dương trong khoảng vừa tìm, bạn có thể bình phương để khỏi phải lấy đạo hàm của một căn thức. Sau khi bỏ hệ số dương cố định, mình chỉ cần tìm giá trị lớn nhất của F(x) = x⁴(4900 − 560x + 14x²).|Ta có F′(x) = 28x³(x − 10)(3x − 70). Trong khoảng mà Khuê có thể dựng được khung, F tăng khi x còn nhỏ hơn 10 rồi giảm khi x vượt qua 10. Vậy Khuê nên cắt mỗi cạnh đáy nhỏ dài 10 cm. Nếu bạn muốn thử nhẩm lại, hai khung đáy dùng hết 160 cm, vừa còn 120 cm để cắt bốn cạnh bên dài 30 cm.
+Nếu chọn x = 13 cm, dây vẫn đủ cho các cạnh có độ dài dương. Vì sao không thể dựng khung?
+Mỗi cạnh bên chỉ dài 18 cm, trong khi hình chiếu của nó đã dài tới 13√2 cm. Nếu bạn thử tính, bạn sẽ được h² = 324 − 338 = −14. Không có chiều cao thực nào thoả mãn điều đó, dù Khuê vẫn cắt được đủ mười hai đoạn dây.
+The 280 cm wire frame and a root that cannot be built
+Torn between 10 and 70/3 after solving the derivative equation? Go back to the moment Khuê cuts the wire. Once the two square frames are complete, is there enough left for the four sloping edges?
+How long is the projection of a side edge?
+Let the small square have side x cm and the large one side 3x. Their perimeters use 16x cm of wire, leaving 70 − 4x for each lateral edge. Project both squares onto one plane. Corresponding corners differ by x in each of two perpendicular directions. The projected edge measures x√2.|Thus h² = (70 − 4x)² − 2x². A positive height requires the edge to exceed its projection. The domain is 0 < x < 70/(4 + √2), with an upper bound near 12.93 cm.|Volume is 13x²h/3. Since it is positive, maximise its square and drop the constant factor. Set F(x) = x⁴(4900 − 560x + 14x²). Its derivative is 28x³(x − 10)(3x − 70).|Try cutting the squares for x = 70/3. You’d run out of wire before you’d even finished the bases. In the feasible interval F rises to 10 and then falls. The optimal small side measures 10 cm. Try building each candidate mentally before accepting an algebraic result.
+At x = 13 cm every edge has positive length. Why is the frame still impossible?
+The lateral edge measures 18 cm, shorter than its projection of 13√2 cm. This gives h² = 324 − 338 = −14. Positive edge lengths alone cannot guarantee a real frame.
+
+12 graph
+Hai dấu mốc trên đồ thị giúp tìm m + n
+Nhìn đồ thị ở câu III.1, có lẽ bạn muốn tìm ngay toạ độ hai điểm cực trị. Trước khi làm thế, bạn thử lấy tay che phần uốn cong của đồ thị đi. Nếu chỉ còn thấy đường tiệm cận đứng và chỗ đồ thị cắt trục tung, mình có tìm được m và n không?
+Ta thử đọc từng nét trên hình
+Đề cho f(x) = (x² − x + m)/(x − n). Trên hình, khi bạn đưa mắt dọc theo đường tiệm cận đứng xuống trục hoành, bạn sẽ gặp số 1. Tại đó, mẫu x − n phải bằng 0. Thế là mình đã tìm được n = 1 mà chưa cần tính gì ở tử.|Bây giờ ta nhìn sang trục tung. Đồ thị đi qua điểm (0, −1), nghĩa là khi x bằng 0 thì giá trị của hàm số bằng −1. Mình thích chọn điểm này vì cả x² lẫn x đều biến mất ngay khi thay số. Phương trình chỉ còn m/(−1) = −1, nên m = 1. Vậy m + n = 2.|Nếu bạn còn băn khoăn liệu x = 1 có đúng là tiệm cận đứng hay không, hãy thử thay 1 vào tử số vừa tìm được. Tử bằng 1, còn mẫu tiến về 0. Chi tiết này quan trọng đấy, vì có những đồ thị cũng khuyết tại x = 1 nhưng lại chẳng có tiệm cận đứng nào ở đó. Mình thử ngay một trường hợp như vậy nhé.
+Giữ n = 1 nhưng đổi m thành 0. Đường x = 1 còn là tiệm cận đứng không?
+Với x khác 1, bạn có thể rút gọn x(x − 1)/(x − 1) thành x. Khi x tiến đến 1, giá trị hàm cũng tiến đến 1. Nếu bạn vẽ hình, bạn sẽ thấy một đường thẳng bị khuyết đúng điểm (1, 1).
+Two graph features that determine m + n
+It’s tempting to start by finding both turning points in III.1. Cover the bends in the curve for a moment. If you can still see the vertical asymptote and the crossing on the vertical axis, do you have enough?
+Read the line first and the intercept second
+For f(x) = (x² − x + m)/(x − n), the graph shows a vertical asymptote at x = 1. The denominator must vanish there, so n = 1. The line fixes one parameter immediately.|The curve crosses the vertical axis at (0, −1). Setting x = 0 removes both variable terms in the numerator, leaving m/(−1) = −1. Hence m = 1 and the sum is 2.|Check the numerator at x = 1. It equals 1, so no common factor cancels. Reading a given asymptote is a stronger starting point than just finding a zero of the denominator.
+Keep n = 1 but set m = 0. Is x = 1 still a vertical asymptote?
+For x different from 1, the fraction x(x − 1)/(x − 1) equals x. The limit at 1 is 1, leaving a hole at (1, 1).
+
+12 extrema
+Câu III.5 có ba nghiệm đạo hàm. Có phải lúc nào cũng có ba cực trị?
+Bạn giải f′(x) = 0, tìm được ba nghiệm rồi ghi số 3 vào ô trả lời. Với câu III.5 hôm nay, bạn đã có đáp án đúng. Nhưng nếu mình thêm một số mũ 2 vào đúng một chỗ, cả ba nghiệm vẫn còn mà số điểm cực trị lại thay đổi. Bạn thử đoán xem vì sao nhé.
+Khi đi qua mỗi nghiệm, hàm số có đổi chiều không?
+Mình thường bắt đầu từ phía bên phải của bảng xét dấu. Với f′(x) = x(x² − 25) = x(x − 5)(x + 5), khi x lớn hơn 5 thì cả ba thừa số đều dương. Vì vậy, ta điền dấu cộng vào khoảng ngoài cùng bên phải.|Bây giờ bạn thử đi ngược lại. Khi đi qua 5, chỉ có thừa số x − 5 đổi dấu. Qua 0, đến lượt thừa số x đổi dấu. Cuối cùng, khi qua −5, thừa số x + 5 cũng đổi dấu. Vậy nếu đọc bảng theo chiều từ trái sang phải như thường lệ, ta có bốn dấu lần lượt là âm, dương, âm, dương.|Bạn có thể hình dung mình đang đi trên một con đường. Tại −5, bạn vừa xuống hết dốc thì bắt đầu đi lên. Đến 0, bạn lên tới đỉnh rồi lại xuống. Đến 5, bạn gặp thêm một đáy dốc nữa. Như vậy, hàm số có hai điểm cực tiểu và một điểm cực đại.|Điều giúp mình kết luận có ba điểm cực trị là cả ba lần hàm số đều đổi chiều. Bây giờ, bạn thử thay thừa số x ở đầu đạo hàm bằng x² và xem chuyện gì xảy ra ở chính giữa con đường ấy.
+Đổi đạo hàm thành x²(x² − 25). Hàm mới có bao nhiêu điểm cực trị?
+Hàm số mới chỉ còn hai điểm cực trị. Ở hai bên của 0 và đủ gần 0, thừa số x² đều dương, còn x² − 25 đều âm. Vì thế, hàm vẫn giảm khi đi qua 0. Bạn chỉ gặp hai chỗ đổi chiều tại −5 và 5.
+Do three derivative zeros always give three extrema?
+You solve f′(x) = 0, find three roots and write 3 in the answer box. It works here. But put a small superscript 2 in just one place and the same three roots give a different number of turning points. Why?
+Four intervals and three changes of direction
+Paper 1216 gives f′(x) = x(x² − 25). Factoring as x(x − 5)(x + 5) gives three simple zeros at −5, 0 and 5. To the right of 5 all factors are positive. Crossing each simple zero flips exactly one factor.|From left to right the signs are negative, positive, negative and positive. The function turns upwards at −5, downwards at 0 and upwards again at 5. That gives two local minima and one local maximum.|Practise describing each change in words. This also separates the location of an extremum from its value. We know the locations here, but an unknown additive constant prevents us from giving exact heights.
+Change the derivative to x²(x² − 25). How many local extrema remain?
+Only two. Near zero the derivative is negative on both sides because x² is positive away from zero while x² − 25 is negative. Sign changes still occur at −5 and 5.

@@ -138,3 +138,26 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 ## Gợi ý từng bước khi luyện (14/12/2026, commit 07505a8)
 - assets/tools/math-practice-bank.js: hintSteps(item) cắt lời giải có sẵn (item.e) thành bước, dừng trước bước lộ đáp án (nêu phương án/đáp án, chứa nội dung phương án đúng, chứa đáp số); luôn giữ lại bước cuối trước đáp án; câu Đúng/Sai thì che chữ Đúng/Sai. Tối đa 3 gợi ý. Khoảng 52% câu có gợi ý. Không dùng AI.
 - Học sinh mở từng gợi ý (nút #mpb-hint); phần kết quả ghi số gợi ý đã xem. Kiểm tra: tools/test/practice-bank.test.js.
+
+## Lịch sử Toán học (17/12/2026, chủ dự án: "Làm nghiên cứu về lịch sử toán đăng lên web")
+- Một bài nghiên cứu song ngữ: content/<lang>/history-of-maths.md (frontmatter title, seotitle, description, date) → /vi/lich-su-toan-hoc/ và /history-of-maths/ (historyPage, historyDir, HIST_TEXT trong tools/build.js; JSON-LD Article; mục lục khi có từ 3 mục ##). Liên kết ở cột "Học" của chân trang.
+- Thân bài dùng cú pháp bài học (:::example, :::story, :::exercise ::hint ::solution) và liên kết lesson:<id> sang bài học liên quan; id bài bị đổi/xoá thì build báo lỗi.
+- Mọi dữ kiện có nguồn ở mục "Nguồn tham khảo" / "Sources" cuối bài (MacTutor, bảo tàng, IMU, IMO, báo chí…). Thêm dữ kiện mới thì thêm nguồn; chỗ còn tranh luận (Lương Thế Vinh và Đại thành toán pháp, năm đỗ trạng nguyên) viết rõ là còn bàn.
+
+
+## Gọn nút (18/12/2026, chủ dự án: "giảm thiểu số nút … nút chỉ xuất hiện ở chỗ thật sự cần thiết")
+- Mỗi trang chỉ một nút In: trang có hàng In riêng (.print-lesson) thì nút In ở chân trang ẩn (style.css); ô "In kèm chân trang" chỉ đi cùng hàng In đó (document-settings.js).
+- Chia sẻ chỉ ở khối cuối trang (spreadHtml): một nút "Chia sẻ trang này" + menu nhỏ "Gửi qua Zalo, Facebook, Email" (Zalo, Facebook, Email, Sao chép liên kết). pageActions không còn nút Chia sẻ và link "Vì sao nên in?".
+- Nút sáng/tối (#theme-btn) chuyển từ thanh trên xuống dòng cuối chân trang (chữ "Sáng hoặc tối"); hw.js vẫn mượn nó cho thanh làm bài.
+- Trang chủ: một link "Đổi lớp hoặc vai trò" (data-act="role"); bỏ dòng Công thức, dòng Học không cần mạng và link Sổ lỗi sai thứ hai ở mục AI.
+- Trang lớp: hàng nút đầu trang = Luyện tập lớp N · Ôn trộn 10 câu · Tìm bước sai (Tạo phiếu ở menu Tài liệu/Giáo viên); bỏ dòng "Vì sao cần học Toán?", hàng In/Chia sẻ dưới danh sách chương, link "Xem cả hành trình học"; "Đổi người học" chỉ hiện khi máy có từ hai người học (today.js).
+- Bài học: mục lục dài (toc-nojs) ẩn khi có thanh "Học · Ví dụ · Luyện tập · Mục lục" (learn.js thêm toc-show nếu không có thanh); cuối bài một hàng: Đánh dấu đã học xong · Tìm bước sai · Ôn tập chương · Luyện cả chương (Hành trình ở thanh dưới); bỏ dòng "Cách học cùng AI".
+- Không đổi đường dẫn nào. Muốn thêm nút mới: hỏi "nút này có thật sự cần ở đây không, hay đã có ở menu/chân trang?".
+
+## UX2 Đợt 1 (17/12/2026 đề xuất, đăng 18/12/2026, chủ dự án chọn "Cài, đạt thì đưa lên")
+- Đề xuất: Claude Docs "Đề xuất cải thiện giao diện và nội dung lemonmath.com" (17/12/2026); mã ĐH, TC, BH, ND như trong tài liệu.
+- Trang chủ: dưới linh vật có tên, dòng "Dạy và học Toán lớp 1–12" (`homeTag`) và khẩu hiệu nhỏ (`.home-name`); lối tắt dùng đúng tên menu (Luyện toán, Thư viện).
+- Chân trang: mỗi nhóm là `<details class="foot-col" open>`, site.js gập lại ở màn ≤ 640 px; khẩu hiệu ở `.foot-slogan`.
+- Bài học trên điện thoại: hàng In chỉ còn nút (ô "In kèm chân trang" ẩn, vẫn in kèm chân trang theo mặc định).
+- Xưng hô: chữ giao diện viết "em"; từ lớp 6 và trang không có lớp, learn.js và hộp Hôm nay học gì (build.js `ban()`) đổi thành "bạn".
+- Số câu ngân hàng có dấu chấm nghìn; nhãn "N gói in"; nhãn Mới của tiện ích 14 ngày (NEW_DAYS); kì/kí ở chữ giao diện (không đổi tên bài trong curriculum.json).

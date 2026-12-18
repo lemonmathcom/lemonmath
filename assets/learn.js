@@ -48,6 +48,17 @@
     ahaBookLead: 'Things you understood, in your own words.', ahaDel: 'Delete', ahaDelQ: 'Delete this line from your notebook?',
     pzWait: function (x) { return '🔒 The solution opens on ' + x + '. Keep trying a few more ways: right or wrong, every try counts!'; }
   };
+  // The Vietnamese words above say "em" (grades 1–5). From grade 6 up, and on pages with no grade (journey, weekly puzzle),
+  // Lemonmath says "bạn" (17/12/2026, UX2 BH4). Only the pronoun changes, never "xem", "kem"…
+  var lessonEl = $('article.lesson[data-grade]'), gradeN = lessonEl ? +lessonEl.getAttribute('data-grade') : 0;
+  if (vi && !(gradeN >= 1 && gradeN <= 5)) {
+    var ban = function (s) { return String(s).replace(/(^|[\s(“"'])([Ee])m(?=$|[\s,.!?…:;)”"'])/g, function (m, pre, e) { return pre + (e === 'E' ? 'Bạn' : 'bạn'); }); };
+    Object.keys(T).forEach(function (k) {
+      var v = T[k];
+      if (typeof v === 'string') T[k] = ban(v);
+      else if (typeof v === 'function') T[k] = (function (f) { return function () { return ban(f.apply(null, arguments)); }; })(v);
+    });
+  }
 
   /* ---------- N4: weekly puzzle, the solution waits for its date ---------- */
   $$('details.pz-sol[data-from]').forEach(function (box) {
@@ -230,6 +241,7 @@
   }
   function addListen() {
     // per question: exercises, the check-yourself quiz, warm-ups and the statement of each example
+    $$('.wl-question, .wl details > p, .wl-work li', art).forEach(function (q) { q.appendChild(sayBtn(T.listen, function () { return sayText(q); })); });
     $$('.ex-q', prose).forEach(function (q) { q.appendChild(sayBtn(T.listen, function () { return sayText(q); })); });
     $$('.qz-item', prose).forEach(function (it) {
       var q = $('.qz-q', it);
@@ -385,6 +397,9 @@
     if (wait) wait.parentNode.replaceChild(bar, wait);
     else prose.parentNode.insertBefore(bar, prose);
   } else if (wait) wait.parentNode.removeChild(wait);
+  // Gọn nút (18/12/2026): the long contents list (toc-nojs) is hidden while the bar's "Mục lục" holds the same headings
+  var tocList = $('.toc-nojs', art);
+  if (tocList && !(bar.parentNode && $('.lp-toc', bar))) tocList.classList.add('toc-show');
   initVoice();
   if (bar.parentNode) {
     place();
@@ -396,8 +411,14 @@
 
 /* Print the story even when it was folded for reading. */
 (function () {
-  var story = document.querySelector('.box-story'), closed;
-  if (!story) return;
-  window.addEventListener('beforeprint', function () { closed = !story.open; story.open = true; });
-  window.addEventListener('afterprint', function () { if (closed) story.open = false; });
+  document.querySelectorAll('.box-story, .wl details').forEach(function (story) {
+    var closed = false;
+    window.addEventListener('beforeprint', function () {
+      if (!story.open) { closed = true; story.open = true; }
+    });
+    window.addEventListener('afterprint', function () {
+      if (closed) story.open = false;
+      closed = false;
+    });
+  });
 })();

@@ -1,0 +1,466 @@
+[
+  {
+    "id": "vu-huu",
+    "name": "Vũ Hữu",
+    "date": "1463",
+    "sources": [
+      {
+        "url": "https://scov.gov.vn/van-hoc-nghe-thuat/giai-thoai-viet-nam/khong-thua-khong-thieu-mot-vien.html",
+        "label": "Vũ Ngọc Khánh · Kho tàng giai thoại Việt Nam"
+      }
+    ],
+    "vi": {
+      "title": "Viên gạch tưởng như thừa",
+      "hook": "Sửa xong cổng thành mà vẫn còn một viên gạch. Người tính nhầm rồi sao?",
+      "first": "Vũ Hữu quê ở Mộ Trạch, đỗ Hoàng giáp năm 1463. Người xưa kể một giai thoại về tài tính toán của ông. Một đêm, ông cùng mọi người đi đo các cổng thành. Sáng ra, ông đã biết cần chuẩn bị bao nhiêu gạch.",
+      "second": "Đến khi thợ đặt xong hàng gạch cuối, nhà vua thấy còn một viên. Lạ hơn nữa, nó khác cỡ những viên kia. Vũ Hữu đã để ý một chỗ mòn ở mặt bên kia tường. Ông đặt làm riêng viên ấy để vá đúng chỗ đó. Thế là vừa đủ!",
+      "game": "Chừa lối cho người đi",
+      "goal": "Trong cổng thành tưởng tượng của em, tường có 4 hàng, mỗi hàng 7 ô. Lối đi rộng 3 ô, cao 2 ô. Cần bao nhiêu viên gạch vuông?",
+      "paper": "Vẽ 4 hàng, mỗi hàng 7 ô. Xóa 3 ô giữa ở từng hàng trong hai hàng dưới. Đếm những ô còn lại.",
+      "question": "Nếu lối đi cao thêm một hàng, em bớt mấy viên?",
+      "answer": "Mỗi hàng cửa chiếm 3 ô. Em bớt 3 viên, còn 19 viên."
+    },
+    "en": {
+      "title": "The brick left over",
+      "hook": "The gate was finished. One brick remained. Had someone miscounted?",
+      "first": "Vũ Hữu came from Mộ Trạch and earned the rank of Hoàng giáp in 1463. An old tale tells how he and his helpers measured the city gates one night. By morning, he knew how many bricks to order.",
+      "second": "After the last row went in, the king spotted an extra brick. It was a different size! Vũ Hữu had noticed a worn patch on the other side of the wall. He had ordered that very brick to fit the gap. Every brick had a home.",
+      "game": "Leave room for a doorway",
+      "goal": "Your imaginary wall has 4 rows of 7 squares. The opening is 3 squares wide and 2 high. How many square bricks do you need?",
+      "paper": "Draw 4 rows of 7 squares. Erase the middle 3 squares in each of the two bottom rows. Count what remains.",
+      "question": "What if the doorway were one row taller?",
+      "answer": "One more row of the doorway uses 3 spaces. Subtract 3 bricks to get 19."
+    },
+    "era": "early",
+    "tale": true
+  },
+  {
+    "id": "luong-the-vinh",
+    "name": "Lương Thế Vinh",
+    "date": "1463",
+    "sources": [
+      {
+        "url": "https://vnexpress.net/trang-nguyen-nao-duoc-menh-danh-trang-luong-3683453-p5.html",
+        "label": "VnExpress · Trạng Lường"
+      }
+    ],
+    "vi": {
+      "title": "Cái cây có chiếc thước dưới chân",
+      "hook": "Làm sao đo đến tận ngọn cây khi cả nhóm vẫn đứng dưới đất?",
+      "first": "Có một giai thoại về thuở nhỏ của Lương Thế Vinh, người sau này được dân gian gọi là Trạng Lường. Đám bạn muốn biết một cây cổ thụ cao bao nhiêu. Vinh nhìn xuống đất. Dưới chân cây có một thứ dài ngoẵng mà chẳng ai cần trèo lên để đo. Đó là cái bóng!",
+      "second": "Cậu dựng một chiếc gậy rồi đo cả bóng gậy lẫn bóng cây. Bí quyết nằm ở chữ “cùng”. Cây và gậy cùng đứng thẳng trên đất bằng, cùng hứng nắng một lúc. Bóng cây dài gấp mấy lần bóng gậy thì cây cũng cao gấp bấy nhiêu lần gậy.",
+      "game": "Đổi nắng, đo bóng",
+      "goal": "Trong trò chơi này gậy cao 1 m. Thử hai vị trí Mặt Trời. Bóng thay đổi, còn cây thì sao?",
+      "paper": "Vẽ gậy cao 1 m có bóng dài 2 m. Cùng lúc ấy bóng cây dài 8 m. Xếp mấy bóng gậy mới vừa bóng cây?",
+      "question": "Nếu bóng gậy chỉ dài nửa mét thì bóng cây dài bao nhiêu?",
+      "answer": "Cây cao gấp 4 lần gậy. Bốn đoạn nửa mét nối tiếp nhau dài 2 m."
+    },
+    "en": {
+      "title": "A ruler at the foot of a tree",
+      "hook": "How can you measure to the treetop with both feet on the ground?",
+      "first": "A childhood tale tells of Lương Thế Vinh, later nicknamed Trạng Lường for his skill at measuring. His friends wondered how tall an old tree was. Vinh looked down. Something long stretched across the ground, ready to measure. A shadow!",
+      "second": "He stood up a stick and measured both shadows. The key is timing. The tree and stick stand upright on level ground in the same sunlight. If the tree casts a shadow four times as long, it must be four times as tall.",
+      "game": "Move the sun",
+      "goal": "The stick is 1 m tall. Try both sun positions. The shadows change. What about the tree?",
+      "paper": "A 1 m stick casts a 2 m shadow. The tree’s shadow is 8 m at the same time. How many stick shadows fit?",
+      "question": "What if the stick’s shadow were half a metre?",
+      "answer": "The tree is four times as tall. Four half metres make 2 m."
+    },
+    "era": "early",
+    "tale": true
+  },
+  {
+    "id": "pham-huu-chung",
+    "name": "Phạm Hữu Chung",
+    "date": "1713",
+    "sources": [
+      {
+        "url": "https://hannom.vass.gov.vn/?cid=61497&pageid=46955&sachid=1149",
+        "label": "Viện Nghiên cứu Hán Nôm · Cửu chương lập thành toán pháp, mục 638"
+      }
+    ],
+    "vi": {
+      "title": "Bảng nhân có thể hát được không?",
+      "hook": "Nếu gấp sách lại, em còn nhớ sáu nhân bốn bằng mấy không? Thử gõ nhịp lên bàn xem!",
+      "first": "Có một cuốn sách toán mà người đọc có thể ngân nga. Theo danh mục của Viện Nghiên cứu Hán Nôm, Phạm Hữu Chung soạn cuốn Cửu chương lập thành toán pháp. Sách in lần đầu năm 1713, khi nước ta còn ở thời Lê.",
+      "second": "Bên trong là những bài ca viết bằng chữ Nôm. Người đọc gặp cả bảng nhân lẫn cách tính diện tích ruộng và hình tròn. Hơn ba trăm năm sau, em thử tự đặt một điệu đọc cho phép nhân nhé. Ao sen dưới đây là trò mới của Lemonmath.",
+      "game": "Gõ nhịp cho sen nở",
+      "goal": "Mỗi nhịp nở một hàng 6 bông. Chạm từng nhịp và đọc to tổng số bông. Sau bốn nhịp, ao có bao nhiêu bông?",
+      "paper": "Vẽ 4 hàng, mỗi hàng 6 chấm. Gõ nhịp và đếm thêm 6 sau mỗi hàng.",
+      "question": "Muốn có 36 bông thì thêm mấy hàng nữa?",
+      "answer": "Thêm 2 hàng, vì 24 + 6 + 6 = 36."
+    },
+    "en": {
+      "title": "Can a times table sing?",
+      "hook": "Close your book. Can you remember six times four? Try tapping a beat on the table.",
+      "first": "One old maths book invites you to sing along. The Institute of Hán-Nôm Studies lists Phạm Hữu Chung as the author of Cửu chương lập thành toán pháp. It first went to print in 1713 during the Lê dynasty.",
+      "second": "Its verses in the Vietnamese Nôm script cover multiplication, measuring fields and finding the area of a circle. Over three centuries later, try making up your own rhythm. Lemonmath invented this lotus pond game.",
+      "game": "A beat for each bloom",
+      "goal": "Each beat opens a row of 6 flowers. Tap the beat and say the running total aloud. How many flowers after four beats?",
+      "paper": "Draw four rows of six dots. Tap once per row as you count in sixes.",
+      "question": "How many extra rows make 36 flowers?",
+      "answer": "Two extra rows, since 24 + 6 + 6 = 36."
+    },
+    "era": "early"
+  },
+  {
+    "id": "nguyen-huu-than",
+    "name": "Nguyễn Hữu Thận",
+    "date": "1813",
+    "sources": [
+      {
+        "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/quy-trinh-bien-soan-lich-hiep-ky-duoi-trieu-nguyen.htm",
+        "label": "Trung tâm Lưu trữ quốc gia I · Quy trình biên soạn lịch Hiệp kỷ dưới triều Nguyễn"
+      }
+    ],
+    "vi": {
+      "title": "Ai tính ngày đầu tháng?",
+      "hook": "Em chỉ mất một giây để lật tờ lịch. Trước khi có tờ lịch ấy, ai đã tính xem tháng sau bắt đầu vào ngày nào?",
+      "first": "Trong một chuyến đi sứ sang Trung Quốc, Nguyễn Hữu Thận tìm hiểu những tài liệu về cách tính lịch. Ông giỏi quan sát bầu trời và tính toán. Năm 1812, ông được giao giúp quản lý Khâm thiên giám, nơi lo việc thiên văn và làm lịch cho triều Nguyễn.",
+      "second": "Từ năm 1813, triều Nguyễn dùng lịch Hiệp kỷ với cách tính mới. Cả một nhóm cùng biên soạn lịch hằng năm. Còn trò dưới đây dùng tuần bảy ngày quen thuộc của em. Ta thử hai tháng tưởng tượng để xem chỉ một ngày thêm vào có thể đổi điều gì.",
+      "game": "Lật lịch qua bốn tuần",
+      "goal": "Mùng 1 là thứ Hai. Nếu tháng có 29 ngày, mùng 1 tiếp theo là thứ mấy? Thử lại với tháng có 30 ngày, cũng bắt đầu vào thứ Hai.",
+      "paper": "Viết bảy thứ thành vòng tròn. Đặt hạt đậu ở thứ Hai. Đi 29 bước, rồi thử lại từ đầu với 30 bước.",
+      "question": "Nếu một tháng tưởng tượng có đúng 28 ngày thì sao?",
+      "answer": "28 ngày tròn bốn tuần. Mùng 1 tháng sau lại là thứ Hai."
+    },
+    "en": {
+      "title": "Who finds the first day?",
+      "hook": "Turning a calendar page takes a second. Who worked out when the next month would begin?",
+      "first": "On a diplomatic trip to China, Nguyễn Hữu Thận explored ways to calculate calendars. He knew about the sky and numbers. In 1812 he was appointed to help run the Nguyễn court office in charge of astronomy and calendars.",
+      "second": "In 1813 the court began using the Hiệp kỷ calendar, calculated by a new method. A team prepared each year’s calendar. Our puzzle uses the seven-day week you know today. Compare two imaginary months and see what one extra day changes.",
+      "game": "Four weeks and a bit",
+      "goal": "Day 1 is Monday. What weekday starts the next month after 29 days? Try again with a 30-day month starting on Monday.",
+      "paper": "Write weekdays in a circle. Move a bean 29 steps from Monday. Start again and move 30 steps.",
+      "question": "What if a month lasted exactly 28 days?",
+      "answer": "Four full weeks bring you back to Monday."
+    },
+    "era": "early"
+  },
+  {
+    "id": "hoang-xuan-han",
+    "name": "Hoàng Xuân Hãn",
+    "date": "1936",
+    "sources": [
+      {
+        "url": "https://vnexpress.net/gs-hoang-xuan-han-hoc-gia-uyen-bac-yeu-nuoc-4929999.html",
+        "label": "VnExpress · GS Hoàng Xuân Hãn, học giả uyên bác yêu nước"
+      }
+    ],
+    "vi": {
+      "title": "Đường tròn trên bảng đen",
+      "hook": "Không có compa, em có vẽ được một đường tròn bằng một nét phấn không?",
+      "first": "Năm 1936, sau những năm học ở Pháp, Hoàng Xuân Hãn về nước và dạy ở Trường Bưởi tại Hà Nội. Học trò nhớ thầy thường bước vào lớp mà chẳng cần mang theo dụng cụ vẽ. Thầy có thể vẽ đường tròn rất đều bằng tay.",
+      "second": "Khi học trò còn bí, thầy kiên nhẫn để các bạn tự suy nghĩ. Ta cùng thử một câu hỏi về nét phấn ấy nhé. Điều gì cần giữ nguyên để đầu bút đi một vòng mà nét vẽ vẫn tròn đều?",
+      "game": "Chiếc compa tí hon",
+      "goal": "Giữ đầu nhọn ở tâm O. Thử hai độ mở rồi quay compa. Nếu từ tâm đến nét vẽ là 3 ô, đi xuyên qua tâm từ mép này sang mép kia dài mấy ô?",
+      "paper": "Đặt một sợi chỉ lên giấy, giữ một đầu cố định. Kéo căng chỉ, đặt bút ở đầu kia rồi vẽ một vòng.",
+      "question": "Nếu bán kính là 5 ô thì đường kính dài mấy ô?",
+      "answer": "Hai bán kính nối thẳng qua tâm tạo thành một đường kính. Vậy 5 + 5 = 10 ô."
+    },
+    "en": {
+      "title": "A circle on the blackboard",
+      "hook": "Could you draw a circle in one sweep of chalk without a compass?",
+      "first": "In 1936 Hoàng Xuân Hãn returned from France and taught at Bưởi School in Hanoi. A former pupil remembered how he often came to class without drawing tools. He could draw beautifully round circles by hand.",
+      "second": "When students were stuck, he patiently gave them time to think. Here is something to ponder about his chalk line. What needs to stay the same as the pencil travels all the way around?",
+      "game": "A tiny compass",
+      "goal": "Keep the point at O. Try two openings and swing the pencil. If the distance from centre to edge is 3 squares, how far is it across the centre from edge to edge?",
+      "paper": "Hold one end of a string still on paper. Stretch it tight and move a pencil around with the other end.",
+      "question": "What if the radius is 5 squares?",
+      "answer": "Two radii in a straight line make one diameter. That is 5 + 5 = 10 squares."
+    },
+    "era": "modern"
+  },
+  {
+    "id": "hoang-tuy",
+    "name": "Hoàng Tụy",
+    "date": "1961",
+    "sources": [
+      {
+        "url": "https://hus.vnu.edu.vn/70-dhth/gs-hoang-tuy-nguoi-khai-sinh-ly-thuyet-toi-uu-toan-cuc-145849",
+        "label": "Trường ĐH Khoa học Tự nhiên, ĐHQGHN · GS. Hoàng Tụy và tối ưu toàn cục"
+      }
+    ],
+    "vi": {
+      "title": "Hai chuyến xe chở sách",
+      "hook": "Xe nào cũng đi đường ngắn nhất thì cả đội sẽ đi ít nhất. Nghe có lí quá! Em thử kiểm tra xem.",
+      "first": "Đầu năm 1961, Hoàng Tụy khởi xướng việc dùng toán để sắp xếp công việc ở miền Bắc, bắt đầu từ giao thông vận tải. Cách dùng toán để chọn phương án tốt cho cả một hệ thống được gọi là vận trù học.",
+      "second": "Hãy tưởng tượng có hai xe đầy sách ở hai kho. Xe thứ nhất đi đến trường gần mình nhất thì xe thứ hai phải đi đường vòng rất xa. Bài toán nhỏ do Lemonmath đặt ra này mời em nhìn bản đồ bằng con mắt của người điều xe.",
+      "game": "Đưa sách đến hai trường",
+      "goal": "Mỗi xe đi một chuyến, mỗi trường nhận một xe. Từ A đến trường 1 và 2 là 2 km và 4 km. Từ B là 3 km và 9 km. Thử cả hai cách để tìm tổng ngắn nhất.",
+      "paper": "Viết hai phép cộng, mỗi phép dùng một đường từ A và một đường từ B tới hai trường khác nhau.",
+      "question": "Nếu đường từ B đến trường 2 chỉ dài 4 km thì sao?",
+      "answer": "Lúc ấy 2 + 4 = 6 km ngắn hơn 4 + 3 = 7 km. Ta nên đổi cách điều xe."
+    },
+    "en": {
+      "title": "Two vans full of books",
+      "hook": "If each van takes its shortest road, surely the team travels the least. Can you check?",
+      "first": "In early 1961 Hoàng Tụy helped launch a movement in northern Vietnam to use maths in everyday planning, beginning with transport. Finding good plans for a whole system is part of operations research.",
+      "second": "Imagine two vans full of books at two depots. If the first driver picks the closest school, the second driver may face a long detour. In this puzzle made by Lemonmath, you are in charge of both routes.",
+      "game": "Deliver to two schools",
+      "goal": "One trip per van, one van per school. From A the roads to schools 1 and 2 are 2 km and 4 km. From B they are 3 km and 9 km. Compare both plans.",
+      "paper": "Write two sums. Each must use one road from A and one from B to different schools.",
+      "question": "What if the road from B to school 2 were only 4 km?",
+      "answer": "Then 2 + 4 = 6 km beats 4 + 3 = 7 km. Switch the plan."
+    },
+    "era": "modern"
+  },
+  {
+    "id": "phan-dinh-dieu",
+    "name": "Phan Đình Diệu",
+    "date": "1971",
+    "sources": [
+      {
+        "url": "https://vnexpress.net/giao-su-phan-dinh-dieu-nguoi-di-truoc-thoi-dai-3751125.html",
+        "label": "VnExpress · Giáo sư Phan Đình Diệu, người đi trước thời đại"
+      }
+    ],
+    "vi": {
+      "title": "Máy tính có biết tự đoán?",
+      "hook": "Em bảo bạn đi tìm ngôi sao. Bạn nhìn thấy hòn đá thì tự bước vòng qua. Nếu em dặn một cỗ máy như vậy thì sao?",
+      "first": "Năm 1971, khi máy tính còn rất hiếm ở nước ta, nhà toán học Phan Đình Diệu được mời phụ trách một phòng nghiên cứu về tính toán. Ông muốn các đồng nghiệp vừa biết dùng máy, vừa tự nghiên cứu cách máy tính giải bài toán.",
+      "second": "Ông còn gợi ý cho học trò tìm hiểu trí tuệ nhân tạo. Trong trò chơi của em, chú rô-bốt thì chỉ biết hai lệnh rất nhỏ. Muốn nó tới đích, em phải xếp các lệnh thành một dãy thật rõ ràng. Đó là bước đầu của việc viết thuật toán.",
+      "game": "Tìm đường cho rô-bốt",
+      "goal": "Bắt đầu ở góc dưới trái. Ngôi sao ở góc trên phải. Mỗi lệnh đi một ô. Ô giữa và ô ngay trên điểm xuất phát có đá. Hãy tìm đường chỉ dùng lệnh sang phải và đi lên.",
+      "paper": "Vẽ bàn 3 × 3. Đánh dấu hai tảng đá như trong hình. Viết bốn mũi tên rồi nhờ bạn đi đúng từng lệnh.",
+      "question": "Nếu nhấc cả hai hòn đá ra, đi lên hai lần rồi sang phải hai lần có được không?",
+      "answer": "Được! Khi đó cả đường sát cạnh trái lẫn đường sát cạnh dưới đều thông."
+    },
+    "en": {
+      "title": "Can a computer guess?",
+      "hook": "Tell a friend to find a star. They see a rock and walk around it. What if you gave the same instruction to a machine?",
+      "first": "In 1971 computers were rare in Vietnam. Mathematician Phan Đình Diệu was invited to lead a computing research department. He wanted colleagues to learn to operate the machines and investigate how computers solve problems.",
+      "second": "He also encouraged students to explore artificial intelligence. Our toy robot knows only two tiny commands. To get it to the star, put the commands in a clear sequence. That is a first step towards writing an algorithm.",
+      "game": "Guide the robot",
+      "goal": "Start at bottom left and reach the star at top right. Each command moves one square. Rocks block the centre and the square above the start. Use only right and up.",
+      "paper": "Draw a 3 × 3 board with the two rocks. Write four arrows and ask a friend to follow them exactly.",
+      "question": "With both rocks gone, could you go up twice and then right twice?",
+      "answer": "Yes! Both the left edge and the bottom edge are clear."
+    },
+    "era": "modern"
+  },
+  {
+    "id": "hoang-xuan-sinh",
+    "name": "Hoàng Xuân Sính",
+    "date": "1975",
+    "sources": [
+      {
+        "url": "https://tuoitre.vn/cuoc-gap-dinh-menh-giua-giao-su-hoang-xuan-sinh-va-thien-tai-toan-hoc-alexander-grothendi-20250523180547718.htm",
+        "label": "Tuổi Trẻ / AFP · Hoàng Xuân Sính"
+      },
+      {
+        "url": "https://science.thanglong.edu.vn/index.php/volc/article/download/112/70/229",
+        "label": "John C. Baez · Hoàng Xuân Sính’s thesis"
+      }
+    ],
+    "vi": {
+      "title": "Những lá thư đầy toán",
+      "hook": "Nếu thầy ở cách em hàng nghìn cây số và không có cuộc gọi video, em sẽ hỏi bài thế nào?",
+      "first": "Khi nhà toán học Alexander Grothendieck đến Việt Nam giảng bài, cô giáo Hoàng Xuân Sính ghi chép bài giảng của ông. Sau đó, hai người trao đổi toán học qua thư. Ở Hà Nội năm 1972, có những đêm bà viết luận án bằng tay dưới ánh đèn dầu.",
+      "second": "Năm 1975, bà bảo vệ thành công luận án ở Pháp. Bà nghiên cứu những cấu trúc toán học giúp ta hiểu các kiểu đối xứng phức tạp. Ta thử một ý nhỏ trước nhé. Hai cách xoay và lật cùng một hình có luôn đưa nó về cùng một chỗ không?",
+      "game": "Con tem đổi hướng",
+      "goal": "Hãy tưởng tượng một con tem trong suốt có ngôi sao ở góc trên trái. Xoay là quay sang phải một phần tư vòng. Lật là đổi trái và phải như soi gương. Thử đổi thứ tự hai bước.",
+      "paper": "Đánh dấu một góc tờ giấy vuông. Xoay rồi lật trái phải. Đặt lại như cũ rồi lật trước, xoay sau.",
+      "question": "Muốn hoàn tác một lần xoay phải thì làm thế nào?",
+      "answer": "Xoay trái một phần tư vòng hoặc xoay phải thêm ba lần. Cả hai cách đều đưa tem về hướng ban đầu."
+    },
+    "en": {
+      "title": "Letters full of maths",
+      "hook": "How would you ask a teacher thousands of miles away for help without video calls?",
+      "first": "When mathematician Alexander Grothendieck lectured in Vietnam, teacher Hoàng Xuân Sính took notes. Later they exchanged mathematical ideas by letter. In Hanoi in 1972, she spent nights writing her thesis by hand in the light of an oil lamp.",
+      "second": "In 1975 she defended her thesis in France. Her work explored mathematical structures that help us study complex symmetries. Here is a first taste. Do two ways of turning and flipping a shape always put it in the same place?",
+      "game": "The turning stamp",
+      "goal": "Imagine a transparent stamp with a star at the top left. A turn rotates it a quarter clockwise. A flip swaps left and right like a mirror. Try reversing the order.",
+      "paper": "Mark a corner on a paper square. Turn then flip it left to right. Start over and flip before turning.",
+      "question": "How can you undo a clockwise quarter turn?",
+      "answer": "Turn a quarter anticlockwise or make three more clockwise quarter turns. Both return the stamp to its original orientation."
+    },
+    "era": "modern"
+  },
+  {
+    "id": "le-van-thiem",
+    "name": "Lê Văn Thiêm",
+    "date": "1981–1982",
+    "sources": [
+      {
+        "url": "https://www.vms.org.vn/storage/attachments/TTTH_23S3.pdf",
+        "label": "Hội Toán học Việt Nam · Thông tin Toán học 23(3), tr. 1–3"
+      }
+    ],
+    "vi": {
+      "title": "Dòng nước trốn trong đất",
+      "hook": "Mặt đập trông khô ráo. Làm thế nào biết nước đang đi đâu ở bên trong?",
+      "first": "Giữa những mùa lũ năm 1981 và 1982, đập thủy điện Hòa Bình vẫn đang xây. Nước có thể len vào những khe rất nhỏ giữa các hạt đất. Các kĩ sư cần biết nước thấm qua đập ra sao để tìm chỗ cần gia cố.",
+      "second": "Từ trước đó, giáo sư Lê Văn Thiêm đã khuyến khích đồng nghiệp dùng toán giải những bài toán của sông nước. Ông cử người đi học thêm về tính toán. Nhóm nghiên cứu viết phần mềm tính dòng thấm. Kết quả đã giúp các kĩ sư ở công trình Hòa Bình lựa chọn cách gia cố đập.",
+      "game": "Theo dấu giọt nước",
+      "goal": "Ở mô hình ô vuông này, nước đi mỗi lượt một ô sang phải, trái, lên hoặc xuống qua đất màu nâu. Đá xám chặn nước. Hãy đoán đường nước đi. Đập thật phức tạp hơn nhiều.",
+      "paper": "Vẽ hai ô đất chỉ chạm nhau ở góc. Theo luật trên, nước có qua trực tiếp được không? Thêm một ô đất để nối chúng.",
+      "question": "Chỉ chạm góc có đủ cho nước đi qua không?",
+      "answer": "Trong trò chơi, hai ô phải chung một cạnh. Đặt ô nối ngay bên cạnh ô đầu và ngay trên hoặc dưới ô kia."
+    },
+    "en": {
+      "title": "Water hidden in the soil",
+      "hook": "The outside of a dam looks dry. How can you tell where water travels inside it?",
+      "first": "During the flood seasons of 1981 and 1982, the Hòa Bình hydropower dam was still being built. Water can creep through tiny spaces between grains of soil. Engineers needed to understand that seepage to decide where to strengthen the dam.",
+      "second": "Professor Lê Văn Thiêm had encouraged colleagues to use maths to study rivers and water. He sent researchers to study computing. The team developed software to calculate seepage. Their results helped engineers choose how to reinforce the dam at Hòa Bình.",
+      "game": "Trace a drop",
+      "goal": "In this grid model water moves one square per turn through brown soil, up, down, left or right. Grey rock blocks it. Predict its path. A real dam is far more complex.",
+      "paper": "Draw two soil squares touching only at a corner. Can water pass directly between them? Add a square to connect them.",
+      "question": "Is touching at a corner enough?",
+      "answer": "In this game squares must share an edge. Place a square beside the first and directly above or below the second."
+    },
+    "era": "modern"
+  },
+  {
+    "id": "vu-ha-van",
+    "name": "Vũ Hà Văn",
+    "date": "2008",
+    "sources": [
+      {
+        "url": "https://bdi.vinuni.edu.vn/blog/bai-phong-van-giao-su-vu-ha-van/",
+        "label": "VinBigdata · Vũ Hà Văn trò chuyện với Toufik Mansour"
+      },
+      {
+        "url": "https://vinuni.edu.vn/vi/people/vu-ha-van-2/",
+        "label": "VinUniversity · Vũ Hà Văn"
+      }
+    ],
+    "vi": {
+      "title": "Bốn cái cây, sáu sợi dây",
+      "hook": "Nếu nối từng cặp cây ở bốn góc sân vuông, em cần mấy sợi dây? Có cần mua từng ấy cỡ dây không?",
+      "first": "Vũ Hà Văn kể rằng cô giáo tiểu học đã nhận ra ông có năng khiếu toán và nói với bố mẹ ông. Nhiều năm sau, ở Budapest, ông tham gia một câu lạc bộ toán. Một bài toán về các khoảng cách khác nhau khiến ông đặc biệt tò mò.",
+      "second": "Sau này ông nghiên cứu cả tổ hợp và xác suất. Năm 2008, ông nhận giải Pólya. Ta cùng thử một câu hỏi nhỏ gợi từ buổi sinh hoạt câu lạc bộ ấy. Đếm số cặp và đếm số độ dài khác nhau có giống nhau không?",
+      "game": "Nối các góc sân",
+      "goal": "Bốn cây A, B, C, D ở bốn đỉnh hình vuông. Mỗi cặp cây nối bằng một sợi dây kéo thẳng. Hãy nối quanh sân rồi nối chéo. Cần mấy độ dài dây khác nhau?",
+      "paper": "Vẽ hình vuông. Nối từng cặp đỉnh đúng một lần. Dùng sợi chỉ so các đoạn, gom những đoạn bằng nhau.",
+      "question": "Nếu sân là hình chữ nhật dài 4 m, rộng 3 m thì có mấy độ dài?",
+      "answer": "Ba độ dài. Hai cạnh dài bằng nhau, hai cạnh ngắn bằng nhau, còn hai đường chéo bằng nhau và dài hơn cả hai loại cạnh."
+    },
+    "en": {
+      "title": "Four trees, six strings",
+      "hook": "How many strings link every pair of trees at the corners of a square? Must each string be a different length?",
+      "first": "Vũ Hà Văn recalls that his primary teacher spotted his talent for maths and spoke to his parents. Years later in Budapest, he joined a maths club. A problem about distinct distances caught his imagination.",
+      "second": "He went on to study combinatorics and probability and won a Pólya Prize in 2008. Try a small question inspired by that club meeting. Is counting pairs the same as counting different lengths?",
+      "game": "Connect the corners",
+      "goal": "Trees A, B, C and D stand at the corners of a square. Stretch a straight string between each pair. Connect the edges and then the diagonals. How many lengths do you need?",
+      "paper": "Draw a square. Join each pair of corners once. Compare the lines with thread and group equal lengths.",
+      "question": "How many lengths for a rectangle 4 m long and 3 m wide?",
+      "answer": "Three. Opposite sides match and the two diagonals match each other. Both diagonals are longer than either side."
+    },
+    "era": "today"
+  },
+  {
+    "id": "ngo-bao-chau",
+    "name": "Ngô Bảo Châu",
+    "date": "2010",
+    "sources": [
+      {
+        "url": "https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/wp-content/icmfiles/uploads/Ngo_Bao_Chau_profile1.pdf",
+        "label": "International Mathematical Union · Fields Medal 2010"
+      }
+    ],
+    "vi": {
+      "title": "Đổi cách nhìn một bài toán",
+      "hook": "Có khi nào em nhìn một hàng số mãi vẫn chưa hiểu, rồi vẽ một hình và bỗng thấy ngay điều bí mật?",
+      "first": "Trong toán học, một kết quả giúp ta chứng minh điều khác thường được gọi là bổ đề. Có một bổ đề mang tên “Bổ đề cơ bản” khiến nhiều nhà toán học trăn trở suốt khoảng ba mươi năm. Họ mới chứng minh được một số trường hợp đặc biệt.",
+      "second": "Ngô Bảo Châu tìm thấy một cách nhìn những đẳng thức rắc rối ấy qua hình học. Công trình chứng minh Bổ đề cơ bản đã mang về cho ông Huy chương Fields năm 2010. Em thử sức với một bài toán nhỏ khác, cũng dùng hình để giải thích vì sao hai cách tính lại khớp nhau.",
+      "game": "Bức tranh từ các số lẻ",
+      "goal": "Bắt đầu với một ô. Mỗi lần thêm một dải chữ L ôm cạnh phải và cạnh dưới, hình vuông lớn thêm một bậc. Em đoán được số ô tiếp theo chứ?",
+      "paper": "Vẽ một ô, rồi viền thêm 3, 5 và 7 ô bằng ba màu. Đếm theo màu và theo hàng.",
+      "question": "Vì sao dải chữ L tiếp theo luôn nhiều hơn dải trước 2 ô?",
+      "answer": "Mỗi nhánh dài thêm một ô. Góc chung vẫn chỉ tính một lần. Từ hình 5 × 5 lên 6 × 6 cần 6 + 5 = 11 ô."
+    },
+    "en": {
+      "title": "A new way to see a problem",
+      "hook": "Have you stared at a row of numbers, then drawn a picture and suddenly spotted the secret?",
+      "first": "A result that helps prove something else is often called a lemma. One called the Fundamental Lemma puzzled mathematicians for about thirty years. They had proved only a few special cases.",
+      "second": "Ngô Bảo Châu found a way to see the difficult equalities through geometry. His proof of the Fundamental Lemma earned him a Fields Medal in 2010. Try a different, much smaller puzzle in which a picture explains why two calculations agree.",
+      "game": "Painting with odd numbers",
+      "goal": "Start with one tile. Add an L along the right and bottom edges to grow the square. Can you predict how many tiles come next?",
+      "paper": "Draw a tile. Add borders of 3, 5 and 7 tiles in three colours. Count by colour and by row.",
+      "question": "Why does each L need two more tiles than the previous one?",
+      "answer": "Each arm grows by one. The shared corner still counts just once. Growing from 5 × 5 to 6 × 6 takes 6 + 5 = 11 tiles."
+    },
+    "era": "today"
+  },
+  {
+    "id": "le-thi-thanh-nhan",
+    "name": "Lê Thị Thanh Nhàn",
+    "date": "2011",
+    "sources": [
+      {
+        "url": "https://lrc.tnu.edu.vn/Chi-tiet-tin/nu-gs-toan-thu-hai-%E2%80%9Ctoi-thich-toan-boi-su-chinh-xac-va-bat-ngo-2896.html",
+        "label": "Đại học Thái Nguyên · Câu chuyện của GS Lê Thị Thanh Nhàn"
+      },
+      {
+        "url": "https://baochinhphu.vn/trao-giai-kovalevskaia-cho-hai-nha-khoa-hoc-nu-tai-nang-102120995.htm",
+        "label": "Báo Chính phủ · Giải thưởng Kovalevskaia năm 2011"
+      }
+    ],
+    "vi": {
+      "title": "Một ước mơ từ Thái Nguyên",
+      "hook": "Hôm nay em thử làm cô giáo nhé. Hai bạn cùng đếm 12 chiếc cúc áo, nhưng một bạn viết 3 × 4, bạn kia viết 4 × 3. Em giải thích thế nào?",
+      "first": "Khi còn đi học ở Thái Nguyên, Lê Thị Thanh Nhàn mơ trở thành cô giáo dạy toán. Năm 16 tuổi, cô vào đại học. Ban ngày cô lên giảng đường, buổi tối học thêm ngoại ngữ. Tốt nghiệp năm 1990, cô được giữ lại trường giảng dạy.",
+      "second": "Cô tiếp tục nghiên cứu đại số giao hoán và nhận giải thưởng Kovalevskaia năm 2011. Để bắt đầu làm quen với chữ “giao hoán”, em hãy thử đổi chỗ hai số trong một phép nhân. Mấy chiếc cúc áo sẽ giúp em giải thích cho cả lớp.",
+      "game": "Xoay khay cúc áo",
+      "goal": "Xếp đủ 12 cúc thành 3 hàng đều nhau. Xoay khay một phần tư vòng rồi đếm lại số hàng và số cúc mỗi hàng. Tổng thay đổi thế nào?",
+      "paper": "Vẽ 3 hàng, mỗi hàng 4 chấm trên một tờ giấy nhỏ. Xoay tờ giấy để các hàng thành cột và đếm lại.",
+      "question": "Còn xếp 12 cúc thành những hình chữ nhật nào khác nếu bỏ qua cách xoay?",
+      "answer": "Có thêm 1 × 12 và 2 × 6. Cùng với 3 × 4, em tìm được ba kiểu."
+    },
+    "en": {
+      "title": "A dream in Thái Nguyên",
+      "hook": "Today you are the teacher. Two children count 12 buttons. One writes 3 × 4 and the other writes 4 × 3. How would you explain?",
+      "first": "As a schoolgirl in Thái Nguyên, Lê Thị Thanh Nhàn dreamed of teaching maths. She entered university at 16, attended lectures by day and took language classes in the evening. When she graduated in 1990, she stayed to teach.",
+      "second": "She went on to research commutative algebra and received the 2011 Kovalevskaia Prize. Here is a first taste of the word “commutative”. Swap two numbers in a multiplication. Some buttons can help you explain the result to the class.",
+      "game": "Turn the button tray",
+      "goal": "Put 12 buttons in 3 equal rows. Turn the tray a quarter turn. Count the rows and buttons per row again. What happens to the total?",
+      "paper": "Draw 3 rows of 4 dots on a small piece of paper. Turn it so the rows become columns. Count again.",
+      "question": "What other rectangles can you make with 12 buttons if rotations count as the same?",
+      "answer": "There are also 1 × 12 and 2 × 6. With 3 × 4 that gives three shapes."
+    },
+    "era": "today"
+  },
+  {
+    "id": "phan-thi-ha-duong",
+    "name": "Phan Thị Hà Dương",
+    "date": "2011",
+    "sources": [
+      {
+        "url": "https://tuoitre.vn/dat-me-711492.htm",
+        "label": "Tuổi Trẻ · Đất mẹ"
+      },
+      {
+        "url": "https://math.ac.vn/public/staff/phan-thi-ha-duong",
+        "label": "Viện Toán học · Phan Thị Hà Dương"
+      },
+      {
+        "url": "https://arxiv.org/abs/1207.0654",
+        "label": "Perrot, Phan & Phạm · Parallel Symmetric Sand Pile Model"
+      }
+    ],
+    "vi": {
+      "title": "Khi nào cát ngừng rơi?",
+      "hook": "Một hạt cát vừa lăn xuống. Liệu nó có làm một hạt khác lăn theo?",
+      "first": "Năm 1990, nữ sinh Hà Nội Phan Thị Hà Dương giành huy chương đồng Olympic Toán quốc tế ở Bắc Kinh. Sau thời gian học và làm việc ở Pháp, cô trở về Hà Nội. Cô là con gái nhà toán học Phan Đình Diệu, người em có thể gặp trong câu chuyện rô-bốt.",
+      "second": "Cô và các đồng nghiệp đã nghiên cứu điều gì xảy ra khi các hạt cát dịch chuyển giữa những cột cạnh nhau. Có thể cho nhiều hạt di chuyển cùng lúc hoặc xét từng bước. Ta thử một phiên bản nhỏ do Lemonmath đặt luật, chỉ cho hạt đi sang phải.",
+      "game": "Sáu hạt cát biết xếp hàng",
+      "goal": "Nếu một cột cao hơn cột bên phải ít nhất 2 hạt, hãy chuyển 1 hạt sang phải. Mỗi lượt chọn cột đầu tiên đủ điều kiện tính từ trái sang. Khi nào em phải dừng?",
+      "paper": "Xếp 6 hạt đậu vào cột đầu của bốn cột. Mỗi lượt chuyển một hạt theo luật rồi ghi chiều cao cả bốn cột.",
+      "question": "Nếu thêm một hạt vào cột đầu sau khi đã dừng, cột nào chuyển trước?",
+      "answer": "Cột đầu cao 4 hạt, cột kế cao 2. Chênh lệch là 2 nên cột đầu chuyển một hạt sang cột thứ hai."
+    },
+    "en": {
+      "title": "When will the sand stop?",
+      "hook": "One grain rolls down. Could it make another grain move?",
+      "first": "In 1990 Hanoi schoolgirl Phan Thị Hà Dương won a bronze medal at the International Mathematical Olympiad in Beijing. After studying and working in France she returned to Hanoi. Her father is mathematician Phan Đình Diệu, whom you can meet in the robot story.",
+      "second": "She and her colleagues studied what happens when grains move between neighbouring columns. Several moves can happen together, or one at a time. In this small version created by Lemonmath, grains move only to the right.",
+      "game": "Six grains in a row",
+      "goal": "If a column has at least 2 more grains than its right neighbour, move one grain to the right. Always start with the first eligible column from the left. When must you stop?",
+      "paper": "Put 6 beans in the first of four columns. Move one at a time by the rule and record all four heights.",
+      "question": "After the game ends, add a grain to the first column. Which column moves first?",
+      "answer": "The first column has 4 grains and the second has 2. The gap of 2 lets the first column pass a grain to the second."
+    },
+    "era": "today"
+  }
+]

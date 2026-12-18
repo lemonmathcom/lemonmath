@@ -1,0 +1,68 @@
+{
+  "grade": 9,
+  "code": "",
+  "count": 5,
+  "questions": [
+    {
+      "label": "Bài I",
+      "points": "2,0",
+      "question": "Cho hai biểu thức $A=\\dfrac{x-2}{\\sqrt x}$ và $B=\\dfrac1{\\sqrt x+1}+\\dfrac1{\\sqrt x-1}$ với $x>0,\\ x\\ne1$.\n1) Tính giá trị của biểu thức $A$ khi $x=4$.\n2) Chứng minh $B=\\dfrac{2\\sqrt x}{x-1}$.\n3) Tìm tất cả giá trị của $x$ để $A\\cdot B=\\dfrac{x-2}{x+2}$.",
+      "tail": "",
+      "options": [],
+      "answer": "1) 1 · 2) B = 2√x/(x − 1) · 3) x = 2",
+      "recheck": "1) 1 · 2) B = 2√x/(x − 1) · 3) x = 2",
+      "checked": true,
+      "solution": "1) Với $x=4$ thỏa mãn điều kiện, ta có $A=\\dfrac{4-2}{\\sqrt4}=\\dfrac22=1$.\n2) Vì $x>0$ và $x\\ne1$, ta quy đồng được:\n$B=\\dfrac{\\sqrt x-1+\\sqrt x+1}{(\\sqrt x+1)(\\sqrt x-1)}=\\dfrac{2\\sqrt x}{x-1}$.\n3) Từ câu 2, $A\\cdot B=\\dfrac{x-2}{\\sqrt x}\\cdot\\dfrac{2\\sqrt x}{x-1}=\\dfrac{2(x-2)}{x-1}$.\nDo $x-1\\ne0$ và $x+2>0$, nhân hai vế của đẳng thức cần giải với $(x-1)(x+2)$, ta có:\n$2(x-2)(x+2)=(x-2)(x-1)$\n$\\Leftrightarrow (x-2)(2x+4-x+1)=0$\n$\\Leftrightarrow (x-2)(x+5)=0$.\n$\\Leftrightarrow x=2$ hoặc $x=-5$.\nĐối chiếu với điều kiện $x>0,\\ x\\ne 1$, ta có $x=2$ thỏa mãn, $x=-5$ bị loại. Vậy $x=2$."
+    },
+    {
+      "label": "Bài II",
+      "points": "3,5",
+      "question": "1) Giải phương trình và bất phương trình sau:\na) $(x-7)\\left(2+\\dfrac x3\\right)=0$.\nb) $(x-1)^2<x(x+3)+16$.\n2) Theo kế hoạch, hai tổ phải sản xuất 200 sản phẩm trong một thời gian quy định. Do cải tiến kĩ thuật nên tổ thứ nhất đã làm vượt mức 10% và tổ thứ hai đã làm vượt mức 15% số sản phẩm so với kế hoạch. Vì vậy, trong thời gian quy định đó, hai tổ đã làm vượt mức 24 sản phẩm so với kế hoạch. Tính số sản phẩm mỗi tổ phải làm theo kế hoạch.",
+      "tail": "",
+      "options": [],
+      "answer": "1a) x = 7 hoặc x = −6 · 1b) x > −3 · 2) 120 và 80 sản phẩm",
+      "recheck": "1a) x = 7 hoặc x = −6 · 1b) x > −3 · 2) 120 và 80 sản phẩm",
+      "checked": true,
+      "solution": "1a) $(x-7)\\left(2+\\dfrac x3\\right)=0\\Leftrightarrow x-7=0$ hoặc $2+\\dfrac x3=0$.\nSuy ra $x=7$ hoặc $x=-6$. Vậy tập nghiệm của phương trình là $S=\\{-6;7\\}$.\n1b) $(x-1)^2<x(x+3)+16\\Leftrightarrow x^2-2x+1<x^2+3x+16$\n$\\Leftrightarrow -5x<15\\Leftrightarrow x>-3$.\nVậy nghiệm của bất phương trình là $x>-3$.\n2) Gọi $x,y$ lần lượt là số sản phẩm tổ thứ nhất, tổ thứ hai phải làm theo kế hoạch ($x,y$ là các số nguyên dương).\nTheo kế hoạch hai tổ phải làm 200 sản phẩm nên $x+y=200$. (1)\nHai tổ làm vượt mức lần lượt là $0{,}1x$ và $0{,}15y$ (sản phẩm) nên $0{,}1x+0{,}15y=24$. (2)\nThay $x=200-y$ từ (1) vào (2), ta được\n$0{,}1(200-y)+0{,}15y=24\\Leftrightarrow0{,}05y=4\\Leftrightarrow y=80$.\nSuy ra $x=120$. Các giá trị tìm được thỏa mãn điều kiện.\nVậy theo kế hoạch tổ thứ nhất phải làm 120 sản phẩm, tổ thứ hai phải làm 80 sản phẩm."
+    },
+    {
+      "label": "Bài III",
+      "points": "1,0",
+      "question": "Một bồn hoa có dạng hình tròn bán kính bằng 2 m. (Lấy $\\pi\\approx3{,}14$).\n1) Tính chu vi của bồn hoa.\n2) Chi phí để trồng hoa trên mỗi mét vuông là 150 nghìn đồng. Tính số tiền để trồng được một bồn hoa.",
+      "tail": "",
+      "options": [],
+      "answer": "1) 12,56 m · 2) 1 884 000 đồng",
+      "recheck": "1) 12,56 m · 2) 1 884 000 đồng",
+      "checked": true,
+      "solution": "1) Chu vi bồn hoa là $C=2\\pi r\\approx2\\cdot3{,}14\\cdot2=12{,}56$ m.\n2) Diện tích bồn hoa là $S=\\pi r^2\\approx3{,}14\\cdot2^2=12{,}56$ m².\nTiền trồng hoa là $12{,}56\\cdot150\\,000=1\\,884\\,000$ đồng."
+    },
+    {
+      "label": "Bài IV",
+      "points": "3,0",
+      "question": "Từ điểm $M$ nằm ngoài đường tròn $(O)$, kẻ hai tiếp tuyến $MA$, $MB$ với đường tròn $(O)$ ($A$, $B$ là hai tiếp điểm).\n1) Chứng minh bốn điểm $M,A,O,B$ cùng thuộc một đường tròn.\n2) Đường thẳng $OM$ cắt đường thẳng $AB$ tại điểm $H$. Chứng minh $H$ là trung điểm của đoạn thẳng $AB$.\n3) Gọi $N$ là trung điểm của đoạn thẳng $AM$. Gọi $K$ là chân đường vuông góc kẻ từ điểm $H$ đến đường thẳng $OA$. Chứng minh $AH\\cdot AM=AK\\cdot MO$ và đường thẳng $ON$ vuông góc với đường thẳng $BK$.",
+      "tail": "",
+      "options": [],
+      "answer": "Đường tròn đường kính MO · HA = HB · AH × AM = AK × MO · ON ⟂ BK",
+      "recheck": "Đường tròn đường kính MO · HA = HB · AH × AM = AK × MO · ON ⟂ BK",
+      "checked": true,
+      "solution": "1) Vì $MA,MB$ là hai tiếp tuyến nên $OA\\perp MA$ và $OB\\perp MB$. Do đó $\\angle MAO=\\angle MBO=90^\\circ$. Hai điểm $A,B$ cùng nằm trên đường tròn đường kính $MO$. Vậy $M,A,O,B$ cùng thuộc đường tròn này.\n2) Theo tính chất hai tiếp tuyến cắt nhau, $MA=MB$. Mặt khác $OA=OB$ vì là hai bán kính. Vậy cả $M$ và $O$ đều nằm trên đường trung trực của $AB$. Suy ra $MO$ là đường trung trực của $AB$. Vì $H=MO\\cap AB$, ta có $HA=HB$ và $AH\\perp MO$. Vậy $H$ là trung điểm của $AB$.\n3) Ta có $\\angle AKH=\\angle MAO=90^\\circ$ và $\\angle HAK=\\angle AMO$ vì hai góc nhọn này có các cạnh tương ứng vuông góc. Do đó $\\triangle AKH\\sim\\triangle MAO$ (góc – góc).\nSuy ra $\\dfrac{AK}{AM}=\\dfrac{AH}{MO}=\\dfrac{KH}{AO}$. Từ hai tỉ số đầu, $AH\\cdot AM=AK\\cdot MO$.\nLấy $E$ đối xứng với $K$ qua $H$. Tứ giác $AKBE$ có hai đường chéo $AB,KE$ cắt nhau tại trung điểm của mỗi đường nên là hình bình hành. Vì vậy $BE\\parallel AK$ và $BE=AK$.\nTa có $KE=2KH$, $AN=AM/2$ và $KH/AK=AO/AM$. Do đó:\n$\\dfrac{KE}{BE}=\\dfrac{2KH}{AK}=\\dfrac{2AO}{AM}=\\dfrac{AO}{AN}$.\nHai tam giác $KEB$ và $OAN$ có $\\angle KEB=\\angle OAN=90^\\circ$ và hai cặp cạnh góc vuông tương ứng tỉ lệ nên đồng dạng. Suy ra $\\angle KBE=\\angle ONA$.\nGọi $P$ là giao điểm của $BK$ và $ON$. Vì $BE\\parallel OK$ nên $\\angle OKP=\\angle KBE=\\angle ONA$. Mặt khác $\\angle KOP=\\angle AON$. Trong tam giác vuông $OAN$, hai góc $\\angle ONA$ và $\\angle AON$ có tổng bằng $90^\\circ$. Do đó $\\angle OPK=90^\\circ$, suy ra $ON\\perp BK$."
+    },
+    {
+      "label": "Bài V",
+      "points": "0,5",
+      "question": "Để chuẩn bị sơ kết học kì I, thầy Pi dự kiến mua máy tính cầm tay và ba lô để làm phần thưởng cho học sinh có thành tích xuất sắc. Nhân dịp khai trương, cửa hàng áp dụng chương trình tặng quà: khi mua mỗi chiếc máy tính cầm tay được tặng 2 quyển vở, mua mỗi chiếc ba lô được tặng 1 quyển vở và tổng giá trị quà tặng không vượt quá 5% tổng số tiền mua máy tính cầm tay và ba lô. Biết rằng giá một chiếc máy tính cầm tay là 600 nghìn đồng, giá một chiếc ba lô là 200 nghìn đồng và giá một quyển vở là 12 nghìn đồng. Để sử dụng hết số tiền 3 triệu đồng, thầy Pi cần mua bao nhiêu chiếc máy tính cầm tay và bao nhiêu chiếc ba lô để tổng số quyển vở được tặng là nhiều nhất?",
+      "tail": "",
+      "options": [],
+      "answer": "3 máy tính cầm tay, 6 ba lô, nhận 12 quyển vở",
+      "recheck": "3 máy tính cầm tay, 6 ba lô, nhận 12 quyển vở",
+      "checked": true,
+      "solution": "Gọi $x,y$ lần lượt là số máy tính cầm tay và số ba lô, với $x,y$ nguyên không âm. Tính tiền theo nghìn đồng. Vì thầy Pi dùng hết 3 triệu đồng nên:\n$600x+200y=3000\\Leftrightarrow 3x+y=15$.\nSố vở được tặng là $n=2x+y=15-x$. Tổng giá trị quà không vượt quá $5\\%\\cdot3000=150$ nghìn đồng nên $12n\\le150$, tức $n\\le12{,}5$. Số vở là số nguyên nên nhiều nhất 12 quyển.\nĐể nhận 12 quyển, cần $15-x=12$, suy ra $x=3$ và $y=15-3\\cdot3=6$.\nVới $x=3$, $y=6$, ta có $3\\cdot600+6\\cdot200=3000$ và $12\\cdot12=144\\le150$. Vậy mua 3 máy tính cầm tay và 6 ba lô sẽ nhận được nhiều nhất 12 quyển vở."
+    }
+  ],
+  "links": [
+    "https://lemonmath.com/vi/on-hk1/ha-noi-2026/9/Toan-9-Ha-Noi-18-12-2026.pdf"
+  ],
+  "sourceChecked": true,
+  "updated": "2026-12-18T17:08:53+07:00",
+  "edition": "hn9-print"
+}

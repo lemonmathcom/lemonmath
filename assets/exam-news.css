@@ -1,0 +1,20 @@
+.bulletin{max-width:54rem;margin:auto;overflow-wrap:anywhere}
+.bulletin .edition{font-weight:700;letter-spacing:.045em;border-top:4px solid #389176;padding-top:1rem}
+.bulletin .jump{display:flex;flex-wrap:wrap;gap:.6rem}
+.bulletin .jump a{padding:.55rem 1rem;border:1px solid;border-radius:2rem;font-weight:600}
+.bulletin .sources{line-height:2;padding-block:.8rem;border-block:1px solid #869f9966}
+.bulletin section{scroll-margin-top:6rem}
+.bulletin .stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem 2rem}
+.bulletin .stories>div{border-top:2px solid #389176}
+.bulletin .stories h3{line-height:1.45;margin:.8rem 0}
+.bulletin .stories p{margin:0}
+.bulletin aside{padding:1.2rem;border-inline-start:4px solid #389176;background:#55bd9314;margin-block:2rem}
+.bulletin aside h2{margin-top:0}
+.bulletin summary{font-weight:700;cursor:pointer;padding:.5rem 0}
+.bulletin li{margin:.7rem 0}
+.bulletin .exam-shots{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin:1.5rem auto}
+.bulletin .exam-shots figure{margin:0;min-width:0;flex:1 1 13rem;max-width:24rem}
+.bulletin .exam-shots img{display:block;width:100%;height:auto;box-sizing:border-box;border:1px solid #869f9980;border-radius:.4rem}
+.bulletin .exam-shots figcaption{font-size:.94rem;line-height:1.65;text-align:center;margin-top:.6rem}
+.bulletin .exam-shots figcaption a{display:inline-block;padding:.3rem 0;text-decoration:underline}
+@media(min-width:48rem){.bulletin .exam-shots:has(figure:only-child){float:right;width:39%;margin:0 0 1rem 1.5rem}.bulletin .prose aside{clear:both}}
