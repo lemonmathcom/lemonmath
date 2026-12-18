@@ -29,7 +29,7 @@
     active = sheet;
     active.hidden = false;
     shareButton.disabled = printButton.disabled = false;
-    sheet.querySelector('[data-next]').hidden = topics.selectedIndex === topics.length - 1;
+    sheet.querySelector('[data-next]').hidden = lessons.selectedIndex === lessons.length - 1 && topics.selectedIndex === topics.length - 1;
     sheet.querySelectorAll('.se-round').forEach((round, i) => {
       round.hidden = i !== 0;
       round.querySelector('.se-note').textContent = '';
@@ -48,6 +48,12 @@
     });
     sheet.querySelector('.se-result').hidden = true;
   }
+  const lessons = root.querySelector('[data-lessons]');
+  const chapterOf = new Map(), menus = new Map();
+  for (const tpl of root.querySelectorAll('template[data-chapter]')) {
+    menus.set(tpl.dataset.chapter, tpl);
+    for (const option of tpl.content.children) chapterOf.set(option.value, tpl.dataset.chapter);
+  }
   async function follow() {
     const version = ++request;
     const hash = location.hash.slice(1);
@@ -58,13 +64,17 @@
       topics.replaceChildren(root.querySelector('template[data-index="' + pick.value + '"]').content.cloneNode(true));
       topics.dataset.grade = pick.value;
     }
-    topics.value = [...topics.options].some(o => o.value === hash) ? hash : pilot.dataset.topic;
-    if (lang) lang.hash = topics.value;
-    if (topics.value === pilot.dataset.topic) return start(pilot);
+    // Chapter and grade links still open their original example.
+    topics.value = chapterOf.get(hash) || (menus.has(hash) ? hash : chapterOf.get(pilot.dataset.topic));
+    const menu = menus.get(topics.value);
+    lessons.replaceChildren(menu.content.cloneNode(true));
+    if (chapterOf.has(hash)) lessons.value = hash;
+    if (lang) lang.hash = lessons.value;
+    if (lessons.value === pilot.dataset.topic) return start(pilot);
     hideAll();
-    status.textContent = t('Đang tải chủ đề…','Loading topic…');
+    status.textContent = t('Đang tải bài…','Loading lesson…');
     status.hidden = false;
-    const file = pick.selectedOptions[0].dataset.pack;
+    const file = topics.selectedOptions[0].dataset.pack;
     try {
       if (!packs.has(file)) {
         packs.set(file, fetch(file).then(r => {
@@ -81,13 +91,13 @@
       }
       const rows = await packs.get(file);
       if (version !== request) return;
-      const sheet = rows.find(s => s.dataset.topic === topics.value);
+      const sheet = rows.find(s => s.dataset.topic === lessons.value);
       if (!sheet) throw Error();
       extra.replaceChildren(sheet);
       start(sheet);
     } catch {
       if (version !== request) return;
-      status.textContent = t('Chưa tải được chủ đề. Kiểm tra kết nối rồi thử lại.', 'Could not load this topic. Check your connection and try again.');
+      status.textContent = t('Chưa tải được bài học. Kiểm tra kết nối rồi thử lại.', 'Could not load this lesson. Check your connection and try again.');
       retryLoad.hidden = false;
     }
   }
@@ -95,6 +105,7 @@
   retryLoad.addEventListener('click', follow);
   pick.addEventListener('change', () => { location.hash = pick.value; });
   topics.addEventListener('change', () => { location.hash = topics.value; });
+  lessons.addEventListener('change', () => { location.hash = lessons.value; });
   follow();
   root.classList.add('se-ready');
   root.querySelector('[data-print]').addEventListener('click', () => window.print());
@@ -103,13 +114,13 @@
     url.hash = active.dataset.topic;
     try {
       await navigator.clipboard.writeText(url.href);
-      if (url.hash === '#' + topics.value) share.textContent = t('Đã chép liên kết chủ đề.', 'Topic link copied.');
+      if (url.hash === '#' + lessons.value) share.textContent = t('Đã chép liên kết bài học.', 'Lesson link copied.');
     } catch {
-      if (url.hash !== '#' + topics.value) return;
+      if (url.hash !== '#' + lessons.value) return;
       const field = document.createElement('input');
       field.readOnly = true;
       field.value = url.href;
-      field.setAttribute('aria-label', t('Liên kết chủ đề', 'Topic link'));
+      field.setAttribute('aria-label', t('Liên kết bài học', 'Lesson link'));
       share.replaceChildren(t('Chọn và sao chép liên kết này.', 'Select and copy this link.'), field);
       field.select();
     }
@@ -118,8 +129,12 @@
     const b = event.target.closest('button');
     if (!b || !active?.contains(b) || b.disabled) return;
     if (b.hasAttribute('data-next')) {
-      const next = topics.options[topics.selectedIndex + 1];
-      if (next) { location.hash = next.value; topics.focus(); }
+      const next = lessons.options[lessons.selectedIndex + 1];
+      const chapter = topics.options[topics.selectedIndex + 1];
+      if (next || chapter) {
+        location.hash = next ? next.value : menus.get(chapter.value).content.firstElementChild.value;
+        lessons.focus();
+      }
       return;
     }
     if (b.hasAttribute('data-reset')) {

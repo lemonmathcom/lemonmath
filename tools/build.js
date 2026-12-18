@@ -61,9 +61,9 @@ function spotLink(lang, d, vi, en) {
 function notebookHref(lang, d) {
   return relDir(d, journeyDir(lang)) + '#mistakes';
 }
-function spotInvite(lang, d, g, ch) {
+function spotInvite(lang, d, g, ch, lesson) {
   if (g.exam) return '';
-  const hash = ch ? spot.key(g.n, ch.id) : 'g' + g.n;
+  const hash = lesson ? spot.lessonKey(g.n, lesson.id) : ch ? spot.key(g.n, ch.id) : 'g' + g.n;
   const label = lang === 'vi' ? 'Tìm bước sai' : 'Spot the error';
   return '<p class="pack-link"><a href="' + relDir(d, spot.dir(lang)) + '#' + hash + '">' + label + ' →</a></p>\n';
 }
@@ -73,16 +73,16 @@ function spotPage(lang) {
     const found = lessons.filter(l => l.id === item.lesson);
     if (found.length !== 1 || found[0].chapter.grade.n !== item.grade) throw Error('Check lesson for grade ' + item.grade);
     return relDir(d, lessonDir(lang, found[0]));
-  }, notebookHref(lang,d), (grade, markup) => {
+  }, notebookHref(lang,d), (chapter, markup) => {
     const hash = crypto.createHash('sha256').update(markup).digest('hex').slice(0,12);
-    const file = 'g' + grade + '-' + hash + '.json';
+    const file = chapter + '-' + hash + '.json';
     fs.mkdirSync(path.join(OUT, d), { recursive:true });
     fs.writeFileSync(path.join(OUT, d, file), JSON.stringify(markup));
     return file;
   });
   put(lang,d,altDir,shell({...page, title: page.title + ' | ' + site.name, lang, dir:d, altDir, noCalc:true, lightPrint:true,
     styles:['assets/spot-error.css'], scripts:['assets/spot-error.js']
-  }), maxDay(['data/spot-error.json','data/spot-topics.json'].map(f => isoDay(gitDate(f)))));
+  }), maxDay(['data/spot-error.json','data/spot-topics.json','data/spot-lessons.json'].map(f => isoDay(gitDate(f)))));
 }
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
@@ -1406,6 +1406,7 @@ function lessonPage(lang, ls) {
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
+    spotInvite(lang, d, g, ch, ls) +
     historyLessonLink(lang, d, ls.id) +
     (g.exam ? '' : '<a class="wl-return" href="#wl-thuc-te">' + (lang === 'vi' ? '↑ Quay lại câu hỏi đầu bài' : '↑ Revisit the opening question') + '</a>') +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button> <a class="jr-link" href="' + relDir(d, journeyDir(lang)) + '">📈 ' + esc(T.jrNav) + '</a>' + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
