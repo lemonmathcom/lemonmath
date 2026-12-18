@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Toán học đã thay đổi cách ta suy nghĩ như thế nào? · Lemonmath</title>
 <link rel="canonical" href="https://lemonmath.com/vi/lich-su-toan-hoc/y-nghia-cac-buoc-tien/">
-<meta name="description" content="Khám phá ý nghĩa các bước tiến toán học từ vạch đếm đến AI qua 13 câu hỏi, 13 mô phỏng, 8 câu đố và những câu chuyện toán học Việt Nam.">
+<meta name="description" content="Khám phá ý nghĩa các bước tiến toán học từ vạch đếm đến AI qua 13 mô phỏng, 13 trò chơi, 8 câu đố và những câu chuyện toán học Việt Nam.">
 <link rel="icon" href="/assets/lemonmath-mark.svg">
 <style>
 *{box-sizing:border-box}html{scroll-padding-top:22px}body{margin:0;background:#fcfaf3;color:#173737;font:18px/1.72 "Segoe UI",Arial,sans-serif;--teal:#006960;--gold:#ffe483;--ink:#103d40}h1,h2,h3,p,figure{margin:0}a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;cursor:pointer;accent-color:#00756e}button,select{background:white;border:1px solid #89aca7;color:var(--ink);border-radius:12px;padding:7px 14px;font-weight:600}button:hover{background:var(--gold)}:focus-visible{outline:3px solid #ea863e;outline-offset:4px}.wrap{max-width:1140px;width:91%;margin:auto}header{color:#fffdf2;background:var(--ink)}.top,.row{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap}.top{padding:22px 0;border-bottom:1px solid #ffffff38;font-size:.83rem}.brand{font-weight:750;letter-spacing:.08em;color:var(--gold)}.hero{padding:54px 0 62px;display:grid;grid-template-columns:1fr 32%;gap:3%;align-items:center}.tag,small{font-size:.82rem;letter-spacing:.09em;font-weight:700;line-height:1.5;text-transform:uppercase}.tag{color:var(--gold)}h1,h2{font-family:Cambria,Georgia,serif;font-weight:700;text-wrap:balance}h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.1;margin:18px 0 23px;letter-spacing:-.02em}header p{max-width:620px;color:#d7f2e9;line-height:1.6}svg{max-width:100%;height:auto;display:block}.hero svg{margin:auto;width:100%}.layout{display:grid;grid-template-columns:220px minmax(0,765px);justify-content:space-between;gap:6%;align-items:start}nav{position:sticky;top:20px;padding:38px 0 10px;max-height:94vh;overflow:auto}nav a{display:block;padding:4px 0;font-size:.95rem;text-decoration:none;line-height:1.47}nav a:hover,nav a[aria-current]{font-weight:700;text-decoration:underline}nav b{display:inline-block;width:34px;color:#9b501f;font-size:.8rem}nav small{display:block;margin-bottom:14px}section{padding:48px 0 52px;border-bottom:1px solid #b8c9bf}h2{font-size:clamp(1.9rem,3.5vw,2.7rem);line-height:1.16;margin:13px 0 24px;color:var(--ink)}p+p{margin-top:16px}small{color:var(--teal)}.lead{font-size:1.24em;line-height:1.55;font-family:Cambria,Georgia,serif}.hint,.refs,.note{font-size:.91rem;color:#415e5c;line-height:1.6}.refs{border-left:3px solid #dcc160;padding-left:16px;margin-top:24px}.refs a{display:inline-block;margin-right:14px}.more{display:inline-block;font-weight:650;margin-top:18px;font-size:.95rem}figure{margin:25px 0 16px;background:#e8f4ee;border-radius:20px;padding:clamp(16px,3vw,30px);break-inside:avoid}h3{font-size:1.26rem;line-height:1.34;color:var(--ink);margin-bottom:10px}figure p,figure label{font-size:1rem}figure .row{margin:16px 0 6px;font-weight:650}input{max-width:100%;flex:auto;min-width:90px;height:29px}output{font-size:1.03rem;font-weight:650;display:block;background:white;padding:14px 18px;border-radius:12px;margin:16px 0 8px;line-height:1.55}figure svg{width:100%;margin:auto;max-height:245px}figure svg text{font:600 15px 'Segoe UI',Arial;fill:var(--ink)}.bar{background:#ffc968;display:flex;height:34px;border-radius:9px;overflow:hidden;margin:14px 0 0}.bar div{background:var(--teal);transition:width .25s ease}.dot{color:var(--teal)}.orange{color:#a14c12}#ket{margin:40px 0;background:#fff1ba;padding:6%;border:none;border-radius:20px}#ket h3{margin-top:18px}footer{padding:0 0 58px}.print{display:none}
@@ -51,14 +51,60 @@
 section:has(figure) .scene{display:none}
 }
 </style>
+<style>
+[hidden]{display:none!important}
+.island,.arcade{scroll-margin-top:12px;line-height:1.48}
+.island{padding:32px 0 22px;border-bottom:1px solid #bad5ca}
+.island-top,.game-nav,.game-title,.game-tools,.moves,.prize,.levels,.launch{display:flex;gap:8px;align-items:center}
+.island-top,.game-nav,.game-title{justify-content:space-between}
+.island-top h2{margin:0;font-size:clamp(1.6rem,4vw,2.1rem)}
+.tally{background:#124447;color:#ffea92;border-radius:15px;padding:8px 13px;white-space:nowrap}
+.island p{font-size:1rem;margin:10px 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:10px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 2px 6px;border:1px solid #bdd8d1;border-radius:18px;box-shadow:0 3px #c7dcd3;text-decoration:none;background:#eff9f4;font-size:.96rem;font-weight:700;color:#193f40}
+.tile:nth-child(3n+2){background:#fff5d3;border-color:#ecd699;box-shadow:0 3px #eddbac}
+.tile:nth-child(3n){background:#f3efff;border-color:#d7cfef;box-shadow:0 3px #dad5ef}
+.tile svg{width:56px;height:56px}.tile small,.game-title b{color:#965007;font:700 1.12rem/1.4 'Segoe UI Symbol',Arial;letter-spacing:2px}
+.tile:hover,.tile:focus-visible{background:#ffea92;transform:translateY(-2px)}.tile.allstars{outline:2px solid #c98420}
+.island .saved{font-size:.88rem;color:#456463;margin-bottom:0}
+.launch{width:100%;background:#ffdf77;color:#163637;border:0;justify-content:space-between;border-radius:16px;box-shadow:0 3px #d3a046;margin-bottom:18px}
+.launch svg{width:37px;height:37px;margin:0}.scene button.launch{padding:6px 13px;font-weight:750}
+.launch span,.game-title h3{flex:1;text-align:left}.launch b{font-size:1.45rem}.launch:hover{background:#ffe995}
+.arcade{background:#e5f4ef;border:1px solid #aacfc3;border-radius:22px;overflow:hidden;padding:clamp(12px,3vw,23px)}
+.game-nav{margin-bottom:8px}.game-nav a,.prize a{font-weight:bold;font-size:.95rem;display:inline-block;padding:10px 5px}
+.game-title h3{margin:0;font-size:1.45rem}.game-title svg{margin:0;width:48px;height:48px}
+.levels,.moves,.game-tools,.prize{margin-top:12px;flex-wrap:wrap}.levels button,.game-tools button,.moves button,.prize button{flex:1}
+.scene .arcade button{border-radius:13px;min-height:45px;line-height:1.28;padding:8px 10px}
+.levels button[aria-pressed=true]{background:#0f494a;color:white;border-color:#0f494a;font-weight:700}
+.task{font-weight:650;font-size:1.08rem;margin:15px 0 10px}
+.arcade svg.arena,.picture{background:radial-gradient(circle at 50% 0%,#fffdf5 25%,#fbfcf7 75%,#f5efe1);border-radius:15px;border:1px solid #cfdfd3}
+.arcade svg.arena{width:100%;height:auto;max-height:270px}
+.caption{background:#11494a;color:#fff7cf;text-align:center;padding:8px 12px;margin-top:6px;border-radius:11px;line-height:1.4;font-size:1rem;font-weight:700}.picture{padding:6px}.picture svg{max-height:270px}
+.scene-live h3{max-width:32em}
+.guide,.feedback,.lesson-end,.task,.clue{overflow-wrap:anywhere;text-wrap:pretty}
+.guide{border-left:4px solid #197f77;padding:2px 0 2px 13px;min-height:auto;margin:14px 0}
+.marks i.seen:last-child{background:#ed943f}
+.feedback,.clue{background:white;border-radius:14px;padding:12px 14px;margin-top:13px;line-height:1.5;font-size:1rem}
+.clue{background:#fff2ba}.feedback.won{background:#fff0ad;color:#573d17;font-weight:600}
+.moves button,.prize button{background:#0a6864;color:white;box-shadow:0 3px #084c49;border:none;min-width:50px}
+.moves button:enabled:hover,.prize button:hover{background:#115451}
+.arcade button:disabled{background:#d8e7e2;box-shadow:none;color:#49625e;cursor:default}
+.prize .again{background:#633a94;box-shadow:0 3px #3f2466}.prize a{flex:1;text-align:center}
+@media(max-width:600px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.tile{font-size:.86rem;min-height:108px;text-align:center}.tile svg{width:43px;height:43px}.tile small{font-size:.95rem}.task{font-size:1rem}.game-title h3{font-size:1.2rem}.game-title svg{width:40px;height:40px}.game-title b{font-size:.96rem}.levels,.moves,.game-tools{gap:6px}.scene .arcade button{padding:7px 6px;font-size:.91rem}.moves button{min-width:58px}.game-nav a{font-size:.9rem}.picture{padding:1px}.shortcuts a{font-size:.86rem}}
+@media(max-width:345px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.game-title{gap:5px}.game-title h3{font-size:1.06rem}.game-title svg{width:32px}}
+@media(prefers-reduced-motion:no-preference){.tile:hover svg{transform:rotate(-8deg)}.tile,.tile svg{transition:transform .18s}.picture svg,.arena>g,.won{animation:showStage .32s ease-out}.arcade.complete .game-title svg{animation:celebrate .48s ease-out}.moves button:active{transform:translateY(2px)}}
+@keyframes showStage{from{opacity:.5;transform:translateY(3px)}to{opacity:1;transform:none}}
+@keyframes celebrate{40%{transform:translateY(-6px) rotate(-12deg) scale(1.1)}}
+@media print{.island,.arcade,.launch,.shortcuts{display:none!important}}
+</style>
 </head><body id="top"><header><div class="wrap">
 <div class="top"><a class="brand" href="https://lemonmath.com/vi/lich-su-toan-hoc/">← LEMONMATH &nbsp; / &nbsp; LỊCH SỬ TOÁN HỌC</a><div><a href="toan-hoc-qua-cac-thoi-ky.pdf" download>Tải PDF · 15 trang</a><button onclick="window.print()">In bài đọc</button></div></div>
-<div class="hero"><div><div class="tag">13 câu hỏi &nbsp;·&nbsp; 13 mô phỏng</div>
+<div class="hero"><div><div class="tag">13 mô phỏng &nbsp;·&nbsp; 13 trò chơi</div>
 <h1>Toán học đã thay đổi cách ta suy nghĩ như thế nào?</h1>
 
-<p>Từ việc kiểm kho ở Lưỡng Hà đến kiểm tra lời giải của trí tuệ nhân tạo, có một câu hỏi vẫn theo chúng ta suốt hơn năm nghìn năm. Làm sao để một người khác cũng biết vì sao ta đúng?</p><div class="shortcuts"><a href="#mo">Bắt đầu đọc</a><a href="#mo-phong-chung-minh">Thử ngay với π</a><a href="#viet-nam">Toán Việt Nam</a></div></div>
+<p>Từ việc kiểm kho ở Lưỡng Hà đến kiểm tra lời giải của trí tuệ nhân tạo, có một câu hỏi vẫn theo chúng ta suốt hơn năm nghìn năm. Làm sao để một người khác cũng biết vì sao ta đúng?</p><div class="shortcuts"><a href="#ban-do">Chơi 13 trò ★</a><a href="#mo">Bắt đầu đọc</a><a href="#mo-phong-chung-minh">Thử ngay với π</a><a href="#viet-nam">Toán Việt Nam</a></div></div>
 <svg viewBox="0 0 320 320" aria-hidden="true"><circle cx="160" cy="160" r="154" fill="#195655"/><g fill="none" stroke-width="1.8"><circle cx="160" cy="160" r="122" stroke="#83d8bd"/><path d="M38 160H282M160 38V282M38 160L160 38 282 160 160 282Z" stroke="#72baae" stroke-dasharray="5 5"/><path d="M38 160L221 54.34V265.66Z" stroke="#ffe483" stroke-width="3.5"/><path d="M99 54.34L282 160 99 265.66Z" stroke="#ec9473" stroke-width="3.5"/></g><circle cx="160" cy="160" r="50" fill="#ffe483"/><text x="160" y="181" font-family="Georgia" font-size="79" text-anchor="middle" fill="#103d40">π</text><g fill="#fff7ce"><circle cx="38" cy="160" r="6"/><circle cx="221" cy="54.34" r="6"/><circle cx="221" cy="265.66" r="6"/><circle cx="282" cy="160" r="6"/><circle cx="99" cy="54.34" r="6"/><circle cx="99" cy="265.66" r="6"/></g></svg>
-</div></div></header><div class="wrap layout"><nav aria-label="Mục lục"><small>Chọn một câu hỏi</small><a href="#ghi"><b>01</b>Ghi chép</a><a href="#do"><b>02</b>Đo lường</a><a href="#chung-minh"><b>03</b>Chứng minh</a><a href="#so"><b>04</b>Số và kí hiệu</a><a href="#dai-so"><b>05</b>Đại số</a><a href="#vo-han"><b>06</b>Vô hạn</a><a href="#bien-doi"><b>07</b>Biến đổi</a><a href="#ngau-nhien"><b>08</b>Bất định</a><a href="#cau-truc"><b>09</b>Cấu trúc</a><a href="#nen-tang"><b>10</b>Nền tảng</a><a href="#may"><b>11</b>Giới hạn của máy</a><a href="#viet-nam"><b>12</b>Việt Nam</a><a href="#ai"><b>13</b>Trí tuệ nhân tạo</a><a href="#ket"><b>↳</b>Nhìn lại</a></nav><div class="jump"><label for="jump">Đi tới</label><select id="jump"><option value="top">Đầu bài</option><option value="ghi">01 · Ghi chép</option><option value="do">02 · Đo lường</option><option value="chung-minh">03 · Chứng minh</option><option value="so">04 · Số và kí hiệu</option><option value="dai-so">05 · Đại số</option><option value="vo-han">06 · Vô hạn</option><option value="bien-doi">07 · Biến đổi</option><option value="ngau-nhien">08 · Bất định</option><option value="cau-truc">09 · Cấu trúc</option><option value="nen-tang">10 · Nền tảng</option><option value="may">11 · Giới hạn của máy</option><option value="viet-nam">12 · Việt Nam</option><option value="ai">13 · Trí tuệ nhân tạo</option><option value="ket">Nhìn lại</option></select></div><main data-pagefind-body>
+</div></div></header><div class="wrap layout"><nav aria-label="Mục lục"><small>Chọn một câu hỏi</small><a href="#ban-do"><b>★</b>Bản đồ trò chơi</a><a href="#ghi"><b>01</b>Ghi chép</a><a href="#do"><b>02</b>Đo lường</a><a href="#chung-minh"><b>03</b>Chứng minh</a><a href="#so"><b>04</b>Số và kí hiệu</a><a href="#dai-so"><b>05</b>Đại số</a><a href="#vo-han"><b>06</b>Vô hạn</a><a href="#bien-doi"><b>07</b>Biến đổi</a><a href="#ngau-nhien"><b>08</b>Bất định</a><a href="#cau-truc"><b>09</b>Cấu trúc</a><a href="#nen-tang"><b>10</b>Nền tảng</a><a href="#may"><b>11</b>Giới hạn của máy</a><a href="#viet-nam"><b>12</b>Việt Nam</a><a href="#ai"><b>13</b>Trí tuệ nhân tạo</a><a href="#ket"><b>↳</b>Nhìn lại</a></nav><div class="jump"><label for="jump">Đi tới</label><select id="jump"><option value="top">Đầu bài</option><option value="ban-do">★ Bản đồ trò chơi</option><option value="ghi">01 · Ghi chép</option><option value="do">02 · Đo lường</option><option value="chung-minh">03 · Chứng minh</option><option value="so">04 · Số và kí hiệu</option><option value="dai-so">05 · Đại số</option><option value="vo-han">06 · Vô hạn</option><option value="bien-doi">07 · Biến đổi</option><option value="ngau-nhien">08 · Bất định</option><option value="cau-truc">09 · Cấu trúc</option><option value="nen-tang">10 · Nền tảng</option><option value="may">11 · Giới hạn của máy</option><option value="viet-nam">12 · Việt Nam</option><option value="ai">13 · Trí tuệ nhân tạo</option><option value="ket">Nhìn lại</option></select></div><main data-pagefind-body>
 <div id="stepCount">Đã trả lời đúng 0 / 13</div><section id="mo"><small>Đọc lịch sử qua một hình tròn</small>
 
 <h2>Một sợi dây, ba câu hỏi</h2>
@@ -247,7 +293,7 @@ el('routes').innerHTML=s+draw(8,36,'Kho A','start')+draw(8,156,'Kho B','start')+
 return 'Đi ngang hết 2 + '+d+' = '+a+' km. Đi chéo hết 4 + 3 = 7 km. '+(a===b?'Hai cách tốt như nhau.':(a<b?'Đi ngang':'Đi chéo')+' tiết kiệm '+Math.abs(a-b)+' km.')},' km');
 const jump=el("jump");
 jump.addEventListener("change",()=>{location.hash=jump.value;});
-let list=[...document.querySelectorAll('nav a')];function mark(){let active=list.filter(a=>el(a.hash.slice(1)).getBoundingClientRect().top<innerHeight*.32).pop();if(document.activeElement!==jump)jump.value=active?active.hash.slice(1):"top";for(let a of list)if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}window.addEventListener('scroll',mark,{passive:true});mark()
+let list=[...document.querySelectorAll('nav a')];function mark(){let active=list.filter(a=>el(a.hash.slice(1))?.getBoundingClientRect().top<innerHeight*.32).pop();if(document.activeElement!==jump)jump.value=active?active.hash.slice(1):"top";for(let a of list)if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}window.addEventListener('scroll',mark,{passive:true});mark()
 </script><script>
 /* Each activity has a question, keyframes, a short check and a takeaway. */
 (()=>{
@@ -502,12 +548,235 @@ window.addEventListener('beforeprint',stop);
 const visible='IntersectionObserver' in window?new IntersectionObserver(entries=>{
  for(const item of entries)if(!item.isIntersecting&&active?.panel===item.target)stop();
 }):null;
+
+// Mini-games. Each puzzle is a pure function of its level and the moves made so far.
+const apricot='#ffab66',coral='#e76744',sea='#107678',plum='#664694',lav='#e4defa';
+const orange='#ad4522';
+const flag=(x,y)=>group(x,y,path('M0 0v-37',ink,3)+path('M0 -37h23l-5 8 5 8H0Z',orange,1,apricot));
+const star=(x,y,r=10,c=sun)=>group(x,y,path('M'+Array.from({length:10},(_,i)=>{
+ const a=i*Math.PI/5-Math.PI/2;return [Math.cos(a)*r*(i%2?.5:1),Math.sin(a)*r*(i%2?.5:1)].join(' ')
+}).join('L')+'Z',ink,1.3,c),'pop');
+const callout=(label,hue=teal)=>tag(165,163,label,hue,280);
+const rowDots=(n,x,y,cols,space,color)=>many(n,i=>group(x+i%cols*space,y+Math.floor(i/cols)*space,dot(0,0,color,Math.min(7,space*.43)),'pop'));
+const banner=(x,t,c)=>tag(x,26,t,c,143);
+const trial=(task,art,options,won,tip,lesson,info)=>({task,art,options,won,tip,lesson,info});
+const most=a=>a[a.length-1];
+const sum=a=>a.reduce((t,x)=>t+x,0);
+const tests=[
+(l,m)=>{
+ const goal=[25,37,46][l], weights=[[5,10],[4,7],[6,11]][l],total=sum(m),delta=goal-total;
+ const art=banner(85,'Đơn hàng · '+goal+' kg',cream)+banner(245,'Đã xếp · '+total+' kg',leaf)+
+  box(26,113,274,12,teal,4)+box(250,66,45,48,coral,9)+box(258,73,30,20,sky,4)+box(266,95,46,24,coral,6)+box(278,105,27,5,cream,2)+many(3,k=>circ([62,100,273][k],125,13,ink)+circ([62,100,273][k],125,6,leaf))+path('M26 78V116M241 78V116',teal,5)+many(m.length,i=>group(47+i%6*35,95-Math.floor(i/6)*38,sack(0,0,m[i]===weights[0]?leaf:sun)+txt(0,9,m[i],13),'pop'))+callout(delta<0?'Thừa '+(-delta)+' kg':delta?'Còn thiếu '+delta+' kg':'Đủ hàng!',delta<0?red:teal);
+ return trial('Xếp đúng '+goal+' kg gạo lên xe. Mỗi lần bấm thêm một bao.',art,weights.map(w=>[w,'+ '+w+' kg',m.length>=12||delta<0]),!delta,'Thử xếp '+[1,4,4][l]+' bao '+weights[0]+' kg trước. Sau đó dùng bao lớn cho phần còn lại.','Khối lượng ghi trên bao giúp em giao đúng đơn, dù hai xe có thể chở số bao khác nhau.',delta<0?'Xe đang quá nặng. Bấm Lùi để lấy xuống một bao.':'Đã xếp '+total+' kg trong '+m.length+' bao.')
+},
+(l,m)=>{
+ const d=[9,18,27][l],target=d*8/9,side=Math.max(1,d-3-2*l)+sum(m),r=52,w=2*r*side/d;
+ let art=banner(85,'Đường kính '+d+' m',leaf)+banner(245,'Cạnh '+side+' m',sun)+circ(85,93,r,leaf,teal)+path('M33 93H137',ink,2)+
+ many(10,i=>path('M'+(33+i*104/9)+' 88v10',ink,1.5))+path('M125.45 93H137',red,4)+
+ box(245-w/2,93-w/2,w,w,sun,1)+many(7,i=>path('M'+(245-w/2+i*w/8+w/8)+' '+(93-w/2)+'v'+w,'#fff7d6',1.3))+
+ txt(245,98,side*side+' m²',16)+callout('Bớt '+(d-side)+' m từ đường kính',cream);
+ return trial('Chỉnh cạnh vuông bằng 8 phần trong 9 phần bằng nhau của đường kính.',art,[[-1,'− 1 m',side<=1],[1,'+ 1 m',side>=d]],side===target,'Mỗi phần dài '+d/9+' m. Chỉ cần bớt đúng một phần khỏi '+d+' m.','Cạnh '+side+' m cho diện tích gần đúng '+side**2+' m². Diện tích tròn theo công thức hiện nay xấp xỉ '+num(+(Math.PI*d*d/4).toFixed(2))+' m².','Cạnh đang dài '+side+' m. Hãy so với độ dài của 8 phần.')
+},
+(l,m)=>{
+ const n=6*2**m.length,a=Math.PI/n,lo=n===6?3:Math.floor(n*Math.sin(a)*1e5)/1e5,hi=Math.ceil(n*Math.tan(a)*1e5)/1e5,gap=+(hi-lo).toFixed(5),target=[.15,.04,.003][l];
+ const poly=(r,o,c)=>path('M'+many(n,i=>[88+r*Math.cos(2*a*i+o),86+r*Math.sin(2*a*i+o)].join(',')+(i<n-1?'L':''))+'Z',c,2.4,'none','trace');
+ const art=circ(88,77,56,cream,ink)+poly(56,0,teal)+poly(56/Math.cos(a),a,red)+txt(88,82,n+' cạnh')+
+ txt(240,30,'Hai cận của π')+txt(240,58,num(lo),17,teal)+txt(240,84,num(hi),17,red)+
+ box(173,101,134,13,lav)+box(240-gap*138,101,Math.max(1,gap*276),13,coral)+callout('Độ rộng · '+num(gap));
+ return trial('Thu hẹp khoảng giữa hai cận xuống dưới '+num(target)+'. Hãy tăng số cạnh rồi bấm Chốt.',art,[[1,'Gấp đôi số cạnh',n>=96],['check','Chốt']],gap<target,'Mỗi lần tăng gấp đôi số cạnh, nhìn số đo dưới hình. So nó với '+num(target)+'.','Chặn π từ hai phía cho biết ta còn chưa chắc trong khoảng rộng bao nhiêu. Hai đầu mút đều khác π.','Với '+n+' cạnh, khoảng rộng '+num(gap)+'.')
+},
+(l,m)=>{
+ const goal=[205,307,460][l],cols=[100,10,1],counts=cols.map(v=>m.filter(w=>v===w).length),value=sum(m);
+ return trial('Tạo số '+goal+' trên bàn tính. Chọn +100, +10 hoặc +1 để thêm một hạt.',many(3,i=>{
+ const x=65+100*i;
+ return txt(x,22,['Trăm','Chục','Đơn vị'][i])+box(x-3,30,6,91,'#b8824c')+many(counts[i],k=>group(x,112-9.5*k,box(-24,-4,48,8,[sea,plum,coral][i],4),'pop'))+
+ box(x-28,127,56,38,counts[i]?leaf:cream)+txt(x,154,counts[i],24)
+ }),cols.map((v,i)=>[v,'+ '+v,counts[i]>=9]),value===goal,'Nhìn từng chữ số từ trái qua phải. Cột ứng với chữ số 0 hãy để trống.','Số 0 ghi lại vị trí trống. Nhờ đó ta phân biệt được hàng trăm, hàng chục và hàng đơn vị.','Số hiện tại là '+value+'. '+(counts.some((v,i)=>v>Math.floor(goal/cols[i])%10)?'Có cột đã thừa hạt. Hãy lùi hoặc làm lại.':''))
+},
+(l,m)=>{
+ const need=[3,5,8][l],total=need*3+4,n=sum(m);
+ return trial('Ba túi phải có số bi bằng nhau. Thêm bi vào cả ba túi để đủ '+total+' viên, kể cả 4 viên ngoài túi.',many(3,i=>group(62+103*i,73,box(-43,-52,86,94,['#c3efda',lav,'#ffe2b3'][i],21)+path('M-28 -40H28',ink,2)+rowDots(n,-19,-25,3,19,teal)+txt(0,34,n,16)))+
+ rowDots(4,134,130,4,21,coral)+callout('Đã có '+(3*n+4)+' / '+total+' viên'),[[1,'+ 1 mỗi túi',n===9],[-1,'− 1 mỗi túi',n===0]],n===need,'Bớt 4 viên rời khỏi '+total+', rồi chia phần còn lại thành 3 nhóm bằng nhau.','Mỗi túi có '+need+' viên. Kiểm tra ngược lại bằng phép tính 3 × '+need+' + 4 = '+total+'.',n>need?'Đang thừa bi. Hãy bớt đều ở cả ba túi.':'Mỗi lần thêm đều, tổng tăng 3 viên.')
+},
+(l,m)=>{
+ const k=m.length,threshold=[15,4,1][l],rem=100/2**k,pos=28+2.64*(100-rem);
+ const art=flag(292,89)+box(28,90,264,12,sun)+box(28,90,pos-28,12,sea)+group(pos,80,box(-18,-6,33,11,teal)+circ(-4,-14,12,sun,ink)+path('M-3 -14q-6 -2 -2 -6q8 0 6 10',red,2)+circ(12,-9,7,leaf,teal)+circ(15,-12,2,ink),'pop')+
+ tag(115,28,'Lượt '+k+' · còn '+String(rem).replace('.',',')+' cm',cream,220)+txt(165,128,'Phóng to lượt vừa đi',14)+box(28,138,264,18,sun)+box(28,138,k?132:0,18,teal)+txt(165,174,k?'Đã đi một nửa, còn một nửa':'Phần vàng là đoạn còn lại',14);
+ return trial('Cho ốc bò đến lần đầu còn dưới '+threshold+' cm. Bấm Dừng đúng lúc.',art,[[1,'Bò nửa đoạn',k>=9],['check','Dừng']],rem<threshold&&rem*2>=threshold,'Số đo trên hình phải nhỏ hơn '+threshold+' cm, còn số đo ngay trước đó phải lớn hơn hoặc bằng '+threshold+' cm.','Sau '+k+' lượt chỉ còn '+String(rem).replace('.',',')+' cm. Ốc có thể đến rất gần mà vẫn chưa chạm đích.',rem*2<threshold?'Ốc đã đi quá lượt cần tìm. Bấm Lùi để thử lại.':'Còn '+String(rem).replace('.',',')+' cm.')
+},
+(l,m)=>{
+ const t=l+2,start=(t-1)**2,end=t*t,now=start+sum(m),scale=270/16;
+ const art=flag(30+end*scale,95)+tag(115,28,'Giây thứ '+t,cream,132)+box(30,92,270,18,ink)+box(30+start*scale,92,(now-start)*scale,18,coral,2)+
+ many(17,k=>path('M'+(30+k*scale)+' 104v6',paper,1.4)+(k%2?'':txt(30+k*scale,129,k,13)))+
+ wagon(30+now*scale,82,apricot)+callout('Từ '+start+' m đến '+now+' m');
+ return trial('Xe xuất phát từ mốc '+start+' m ở đầu giây thứ '+t+'. Đưa xe đến lá cờ ở mốc '+end+' m.',art,[[1,'Đi 1 m',now>=16],[2,'Đi 2 m',now>14],[-1,'Lùi 1 m',now<=start]],now===end,'Tính mốc cuối trừ mốc lúc bắt đầu giây này.','Xe ở mốc '+end+' m nhưng trong giây vừa rồi chỉ đi '+(end-start)+' m. Độ thay đổi khác với số trên đồng hồ quãng đường.','Quãng đường tính từ mốc đầu giây là '+(now-start)+' m.')
+},
+(l,m)=>{
+ const total=[12,16,20][l],n=m.length,an=m.filter(v=>v==='A').length,unit=total/4;
+ const seq=['AA','AB','BA','BB'],key=l===1?'ABBB':'AAAB',ok=m.every((v,i)=>key[i]===v);
+ return trial('Chia '+total+' nhãn theo cơ hội thắng. '+(l===1?'An cần 2 ván, Bình cần 1.':'An cần 1 ván, Bình cần 2.')+' Ai thắng ô đang sáng? A là An, B là Bình.',many(4,i=>{const x=47+79*i;
+ return box(x-35,14,70,106,i===n?sun:i<n?(m[i]===key[i]?leaf:'#ffc9b0'):lav)+txt(x,45,seq[i],20)+txt(x,79,m[i]?(m[i]==='A'?'An':'Bình'):'?',16)+txt(x,104,unit+' nhãn',13)+(i<n&&m[i]!==key[i]?txt(x+22,29,'×',20,red):'')
+ })+callout('An '+an*unit+'  ·  Bình '+(n-an)*unit),[['A','An',n===4],['B','Bình',n===4]],n===4&&ok,'Hai ván độc lập và ngang sức. Nếu đã đủ số ván thắng ngay ván đầu thì bỏ qua chữ thứ hai.','Bốn ô có cơ hội bằng nhau. Chia theo số ô thắng, An được '+an*unit+', Bình được '+(n-an)*unit+' nhãn.',!ok?'Ô có dấu × chưa đúng. Bấm Lùi để sửa người thắng.':n===4?'Đã chia hết nhãn.':'Mỗi ô ứng với '+unit+' nhãn dán. '+(n<4?'Đang xét '+seq[n]+'.':''))
+},
+(l,m)=>{
+ const edges=[['A','B','M92 90Q56 22 164 25'],['A','B','M92 90Q136 79 164 25'],['A','C','M92 90Q56 158 164 155'],['A','C','M92 90Q136 101 164 155'],['A','D','M92 90H258'],['B','D','M164 25Q258 17 258 90'],['C','D','M164 155Q258 163 258 90'],['A','D','M92 90Q174 6 258 90']];
+ const first=['B','C','B'][l],seq=[first,...m],used=new Set();
+ for(let i=1;i<seq.length;i++)used.add(edges.findIndex(([a,b],j)=>!used.has(j)&&[a,b].includes(seq[i-1])&&[a,b].includes(seq[i])));
+ const here=most(seq),nodes=['A','B','C','D'],target=[4,6,8][l];
+ const opts=nodes.map(x=>[x,'Đến '+x,x===here||!edges.some(([a,b],j)=>!used.has(j)&&[a,b].includes(here)&&[a,b].includes(x))]);
+ let art=box(0,0,330,180,sky,16)+box(0,0,330,39,leaf)+box(0,141,330,39,leaf)+box(61,68,60,44,leaf,20)+box(222,68,70,44,leaf,20)+
+ edges.map(([a,b,d],i)=>path(d,used.has(i)?'#708d97':ink,used.has(i)?4:9)+path(d,used.has(i)?'#dce6e4':i===7?apricot:sun,used.has(i)?2:5)).join('')+
+ [[92,90],[164,25],[164,155],[258,90]].map(([x,y],i)=>group(x,y,circ(0,0,18,nodes[i]===here?red:teal,paper,3)+txt(0,6,nodes[i],17,paper))).join('')+txt(39,24,m.length+' / '+target);
+ return trial('Đã thêm cầu cam A–D. Từ '+first+', qua '+target+' cầu khác nhau. Chọn vùng kế tiếp, mỗi cầu chỉ đi một lần.',art,opts,m.length===target,'Thử đi '+(l===1?'C → A → C → D → A → D → B':'B → A → B → D → A → D → C → A → C')+'. Giữa hai vùng có thể có hai cầu.',l===2?'Em đã đi qua cả 8 cầu. Chỉ B và C có số đầu cầu lẻ nên hành trình bắt đầu và kết thúc tại hai vùng đó.':'Hãy nhìn các cầu còn màu vàng hoặc cam. Mỗi khi qua một cầu, ta bớt một lựa chọn ở cả hai đầu.',seq.join(' → ')+(opts.every(o=>o[2])&&m.length<target?' · Hết lối rồi! Lùi lại để đổi đường.':' · Em ở '+here+'.'))
+},
+(l,m)=>{
+ const v=30+sum(m),goal=[225,255,270][l],total=180+v;
+ return trial('Xoay một kinh tuyến để tam giác trên quả cầu có tổng ba góc bằng '+goal+'°.',extras['nen-tang'][4](v)[0],[[15,'Mở 15°',v>=90],[-15,'Khép 15°',v<=15]],total===goal,'Hai góc tại xích đạo đã có 180°. Hãy lấy '+goal+'° trừ 180°.','Khi góc ở cực là '+v+'°, hai góc vuông còn lại đưa tổng lên '+total+'°. Trên mặt cầu tổng này có thể vượt 180°.','Góc ở Bắc Cực đang là '+v+'°. Tổng ba góc là '+total+'°.')
+},
+(l,m)=>{
+ const n=[12,24,40][l],v=m.reduce((a,x)=>x==='half'?a/2:a+x,n),goal=[3,7,11][l],odd=v%2===1,end=m.length>=5||odd;
+ const seq=[n];for(const op of m)seq.push(op==='half'?most(seq)/2:most(seq)+op);
+ return trial('Rô-bốt bắt đầu ở '+n+' và dừng ngay khi gặp số lẻ. Hãy đưa nó đến '+goal+' trong tối đa 5 lệnh.',box(16,24,78,63,teal,17)+box(25,34,60,28,cream,10)+circ(40,47,5,ink)+circ(69,47,5,ink)+path('M47 73H63M55 24V12',ink,3)+dot(55,10,coral,6)+tag(208,43,'Đích · '+goal,cream,160)+txt(208,80,odd?'Đã dừng':'Đang ở '+v,19)+
+ many(seq.length,i=>group(30+54*i,116,(i?path('M-37 0H-21',ink,2):'')+circ(0,0,20,i===seq.length-1?sun:leaf)+txt(0,6,seq[i],16),'pop'))+callout(m.length+' / 5 lệnh'),[['half','Chia 2',end],[2,'Cộng 2',end],[1,'Cộng 1',end]],v===goal,'Thử chia đôi 2 lần.'+(l?' Khi còn '+n/4+', hãy cộng 1.':''),'Một quy tắc dừng phụ thuộc vào cả lệnh và số đang có. Số '+v+' là số lẻ nên rô-bốt dừng.',odd&&v!==goal?'Gặp '+v+' lẻ nên rô-bốt đã dừng sớm. Bấm Lùi để sửa lệnh.':end&&v!==goal?'Hết 5 lệnh. Thử lùi để rút ngắn đường đi.':'Các số đã gặp · '+seq.join(' → '))
+},
+(l,m)=>{
+ const dist=[[2,4,3,9],[5,3,8,2],[4,6,2,7]][l],a=dist[0]+dist[3],b=dist[1]+dist[2],choice=most(m),best=Math.min(a,b);
+ const art=many(4,i=>{const x=74,y=i<2?40:132,u=250,v=i%2?132:40;
+ const chosen=choice===(i===0||i===3?'straight':'cross');
+ return path(link(x,y,u,v),chosen?teal:'#a8bdc4',chosen?6:3,'none',chosen?'trace':'')+txt(i===0||i===3?165:128,[28,52,129,155][i],dist[i]+' km',16,ink)})+
+ many(2,i=>{let y=i?132:40;return wagon(41,y,i?coral:sun)+txt(40,y+31,i?'Kho B':'Kho A',14)+group(288,y,box(-19,-6,38,22,leaf,2)+path('M-23 -6L0 -23L23 -6Z',red,2,apricot)+txt(0,10,i+1)+txt(0,34,'Trường '+(i+1),14))});
+ return trial('Mỗi kho giao sách cho một trường. Chọn cách ghép để hai xe đi ít ki-lô-mét nhất.',art,[['straight','A → 1, B → 2'],['cross','A → 2, B → 1']],choice===(a<b?'straight':'cross'),'Cộng hai đường ngang rồi cộng hai đường chéo. Em cần so hai tổng này.','Tổng hai đường ngang là '+a+' km và hai đường chéo là '+b+' km. Chọn '+best+' km tiết kiệm được '+Math.abs(a-b)+' km.',choice?'Tổng vừa chọn là '+(choice==='straight'?a:b)+' km. Thử cả phương án kia.':'Kho A đi 1 hay 2? Hãy tính cả quãng đường của kho B.')
+},
+(l,m)=>{
+ const n=most(m),c=l+1,t=n?n*n:0,bad=n&&t<=c*n;
+ return trial('Máy đoán “n × n luôn lớn hơn '+c+' × n với mọi số nguyên dương n”. Tìm số lớn nhất trong các thẻ làm lời đoán sai.',n?many(2,i=>{let k=i?c:n;return rowDots(k*n,84+i*160-(n-1)*10,70-(k-1)*10,n,20,i?plum:teal)+txt(84+i*160,139,(i?c:n)+' × '+n+' = '+k*n,16)})+
+ callout(t+(bad?t===c*n?' = ':' < ':' > ')+c*n,bad?teal:plum):
+ box(64,14,202,117,ink,18)+box(78,28,174,86,leaf,10)+txt(165,66,'n × n > '+c+' × n',20)+txt(165,96,'Luôn đúng?',16)+path('M165 131v19m-34 0h68',ink,7),
+ [1,2,3,4,5,6].map(x=>[x,String(x)]),n===c,'Thử chọn n đúng bằng '+c+'. Khi hai vế bằng nhau, dấu > còn đúng không?','Với n = '+c+', hai vế cùng bằng '+c*c+'. Chỉ một phản ví dụ đã đủ bác bỏ lời đoán. Khi n lớn hơn '+c+' thì nhân hai bên với n dương vẫn giữ dấu lớn hơn.',!n?'Chọn một thẻ và so hai nhóm chấm.':bad?'Đúng là phản ví dụ. Còn thẻ lớn hơn cũng làm câu này sai đấy!':'Thẻ này cho một ví dụ đúng. Thử một số nhỏ hơn.')
+}
+];
+
+const names=['Kho gạo','Ruộng tròn','Kẹp số π','Bàn tính','Ba túi bi','Ốc về đích','Đua xe','Chia giải','Qua cầu','Quả địa cầu','Lập trình','Giao sách','Bắt lỗi AI'];
+const icons=[
+ sack(0,1,sun),
+ circ(0,0,17,leaf,ink)+path('M-17 0H17M0 -17V17',teal,2),
+ circ(0,0,18,sun,ink)+txt(0,7,'π',25),
+ box(-19,-16,38,32,paper)+many(3,i=>path('M'+(-12+i*12)+' -15v30',ink,2)+dot(-12+i*12,[4,-7,7][i],[teal,plum,coral][i],6)),
+ rowDots(3,-12,7,3,12,teal)+rowDots(2,-6,-5,2,12,coral),
+ box(-19,5,38,9,sea)+circ(-4,0,14,sun,ink)+path('M-4 0q-7 -7 3 -7q7 3 0 12',red,2)+circ(13,1,7,leaf,ink)+circ(16,-1,2,ink),
+ wagon(0,0,coral),
+ star(0,0,18),
+ path('M-20 9Q0 -25 20 9M-17 -10H17M-17 -9V11M17 -9V11',ink,3)+path('M-19 16H19',sea,3),
+ circ(0,0,18,sky,teal)+path('M0 -18Q-15 0 0 18Q15 0 0 -18M-18 0Q0 7 18 0',teal,2),
+ box(-18,-11,36,26,ink)+box(-13,-6,26,13,leaf)+circ(-6,0,3,ink)+circ(6,0,3,ink)+path('M0 -11V-17',ink)+dot(0,-18,coral,4),
+ many(3,i=>box(-17+3*(i%2),-14+10*i,32,9,[teal,red,plum][i],3)+path('M-8 '+(-10+10*i)+'h20',paper,3)),
+ circ(-4,-4,13,paper,ink,4)+path('M6 6L17 17',ink,6)+txt(-4,2,'?',16)
+];
+const emblem=i=>'<svg viewBox="-25 -25 50 50" aria-hidden="true">'+icons[i]+'</svg>';
+const storageKey='lemonmath.history.stars.1';
+const earned=new Set();
+try{
+ const record=JSON.parse(localStorage.getItem(storageKey)||'[]');
+ if(Array.isArray(record))for(const n of record)if(Number.isInteger(n)&&n>=0&&n<39)earned.add(n);
+}catch{}
+const hub=document.createElement('div');
+hub.id='ban-do';hub.className='island';
+hub.innerHTML='<div class="island-top"><h2>Chọn trò để khám phá</h2><b class="tally"></b></div><p>Mỗi trò có 3 màn. Giải một màn để nhận một ngôi sao. Em có thể thử lại bao nhiêu lần tùy thích.</p>'+
+ '<div class="tiles">'+games.map((g,i)=>'<a class="tile" href="#choi-'+g.id+'">'+emblem(i)+'<span>'+names[i]+'</span><small></small></a>').join('')+'</div>'+
+ '<p class="saved">Sao của em được lưu trong trình duyệt này nếu thiết bị cho phép.</p>';
+document.querySelector('main').prepend(hub);
+const tiles=hub.querySelectorAll('.tile');
+function updateMap(){
+ hub.querySelector('.tally').textContent='★ '+earned.size+' / 39';
+ tiles.forEach((tile,i)=>{
+ const stars=many(3,j=>earned.has(3*i+j)?'★':'☆');
+ tile.querySelector('small').textContent=stars;
+ tile.classList.toggle('allstars',!stars.includes('☆'));
+ tile.setAttribute('aria-label',names[i]+' · '+String(stars.split('★').length-1)+' sao');
+ });
+}
+updateMap();
+function earn(i,l){
+ earned.add(3*i+l);updateMap();
+ try{localStorage.setItem(storageKey,JSON.stringify([...earned]))}
+ catch{hub.querySelector('.saved').textContent='Trình duyệt chặn lưu. Sao chỉ được giữ đến khi đóng trang.'}
+}
+const doors=[];
+function challenge(panel,i,g){
+ const open=document.createElement('button');
+ open.type='button';open.className='launch';open.innerHTML=emblem(i)+'<span>Chơi thử · '+names[i]+'</span><b aria-hidden="true">→</b>';
+ const live=panel.querySelector('.scene-live');
+ live.querySelector('h3').after(open);
+ const board=document.createElement('div');
+ board.className='arcade';board.hidden=true;board.id='choi-'+g.id;open.setAttribute('aria-controls',board.id);
+ board.innerHTML='<div class="game-nav"><a href="#ban-do">← Bản đồ</a><button class="watch">Xem mô phỏng</button></div>'+
+ '<div class="game-title">'+emblem(i)+'<h3 tabindex="-1">'+names[i]+'</h3><b></b></div>'+
+ '<div class="levels" role="group" aria-label="Chọn màn">'+many(3,l=>'<button>Màn '+(l+1)+'</button>')+'</div>'+
+ '<div class="task"></div><svg class="arena" viewBox="0 0 330 180" role="img"></svg>'+
+ '<div class="moves"></div><div class="feedback" role="status"></div>'+
+ '<div class="game-tools"><button>Lùi</button><button>Làm lại</button><button aria-expanded="false">Gợi ý</button></div><p class="clue" hidden></p>'+
+ '<div class="prize" hidden><button class="again">Màn tiếp →</button><a href="#'+(games[i+1]?'choi-'+games[i+1].id:'ban-do')+'">'+(games[i+1]?'Trò tiếp →':'Về bản đồ')+'</a></div>';
+ panel.append(board);
+ const q=s=>board.querySelector(s),levels=[...board.querySelectorAll('.levels button')];
+ const [undo,reset,hint]=board.querySelectorAll('.game-tools button');
+ const feedback=q('.feedback'),area=q('.arena'),tray=q('.moves'),prize=q('.prize');
+ let level=0,history=[],solved=false,checked=false;
+ const paint=()=>{
+ const state=tests[i](level,history);
+ const manual=state.options.some(o=>o[0]==='check');
+ solved=state.won&&(!manual||checked);
+ if(solved)earn(i,level);
+ q('.game-title b').textContent=many(3,j=>earned.has(3*i+j)?'★':'☆');
+ levels.forEach((btn,k)=>{btn.setAttribute('aria-pressed',String(level===k));btn.textContent='Màn '+(k+1)+(earned.has(3*i+k)?' ★':'')});
+ q('.task').textContent=state.task;
+ area.innerHTML=state.art;
+ area.setAttribute('aria-label',state.task+' '+(solved?state.lesson:state.info));
+ q('.clue').textContent=state.tip;
+ const status=solved?'★ Em đã làm được! '+state.lesson:checked?'Chưa đúng. '+state.info+' '+state.tip:state.info;
+ feedback.textContent=status; feedback.classList.toggle('won',solved);
+ if(tray.children.length!==state.options.length)tray.innerHTML=many(state.options.length,()=>'<button></button>');
+ state.options.forEach(([move,label,disabled],k)=>{
+ const btn=tray.children[k];btn.textContent=label;btn.disabled=solved||!!disabled;
+ btn.onclick=()=>{
+   if(solved)return;
+   checked=move==='check';
+   if(!checked)history.push(move);
+   paint();
+ };
+ });
+ undo.disabled=!history.length;hint.disabled=solved;
+ if(solved){q('.clue').hidden=true;hint.setAttribute('aria-expanded','false')}
+ prize.hidden=!solved;
+ q('.again').textContent=level<2?'Màn tiếp →':'Chơi từ đầu';
+ board.classList.toggle('complete',solved);
+ };
+ const start=k=>{level=k;history=[];solved=checked=false;q('.clue').hidden=true;hint.setAttribute('aria-expanded','false');paint()};
+ levels.forEach((b,k)=>b.onclick=()=>start(k));
+ reset.onclick=()=>start(level);
+ hint.onclick=()=>{q('.clue').hidden=!q('.clue').hidden;hint.setAttribute('aria-expanded',String(!q('.clue').hidden))};
+ undo.onclick=()=>{history.pop();checked=false;paint()};
+ q('.again').onclick=()=>{start((level+1)%3);board.scrollIntoView({block:'start'})};
+ open.onclick=()=>{location.hash=board.id};
+ q('.watch').onclick=()=>{location.hash=panel.id};
+ doors.push(isGame=>{
+   live.hidden=isGame;board.hidden=!isGame;open.setAttribute('aria-expanded',String(isGame));
+   if(isGame){stop();paint();board.scrollIntoView({block:'start'});q('h3').focus({preventScroll:true})}
+ });
+}
+function navigateGames(){
+ const hash=location.hash.slice(1);
+ const current=games.findIndex(g=>'choi-'+g.id===hash);
+ doors.forEach((set,i)=>set(i===current));
+ if(current<0&&hash)document.getElementById(hash)?.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',navigateGames);
+
 const completed=new Set();
 const progress=document.getElementById('stepCount');
 games.forEach((g,index)=>{
 const section=document.getElementById(g.id), panel=document.createElement('div'),last=g.steps.length-1;
 const title='scene-'+g.id;
-const svg=k=>'<svg viewBox="0 0 330 180" role="img" aria-label="'+g.steps[k]+'">'+g.art(k)+'</svg>';
+const svg=k=>'<svg viewBox="0 0 330 180" role="img" aria-label="'+g.steps[k]+'">'+g.art(k)+'</svg>';const captions=[['Đếm bao','Xem mỗi bao nặng bao nhiêu','Cùng đơn vị mới so được'],['Đo đường kính','Bớt một phần chín','So sánh hai diện tích'],['Bánh tròn','Đường tắt bên trong','Chặn cả hai phía','Khe hẹp dần'],['Đọc tên cột','Giữ chỗ bằng số 0','Chữ số 2 đổi giá trị'],['Đếm tất cả','Cất bi rời','Chia đều','Đổi số, giữ cách làm'],['1 mét = 100 cm','Còn một nửa','Còn một phần tư','Còn một phần tám','Gần đích, chưa chạm'],['Xe xuất phát','Đi thêm 1 m','Đi thêm 3 m','Đi thêm 5 m'],['Ai có lợi thế?','Bốn ô ngang cơ hội','Ai thắng mỗi ô?','Ba ô cho An, một ô cho Bình'],['Hai bờ sông, hai đảo','Đất thành điểm, cầu thành nét','Ghép một vào, một ra','Bốn điểm lẻ là quá nhiều'],['Trên giấy phẳng','Dọc theo kinh tuyến','Từ xích đạo về Bắc Cực','Ba góc vuông trên mặt cầu'],['Bắt đầu giống nhau','Hai lệnh khác nhau','Số nào luôn chẵn?','Một dừng, một đi tiếp'],['Hai xe, hai trường','Đường ngang · 11 km','Đường chéo · 7 km','Tiết kiệm 4 km'],['Kiểm tra lời đoán','Đúng với 3 số','Thử trường hợp bị bỏ sót','Vì sao câu sửa đúng?']][index];
 const nextGame=games[index+1];
 panel.className='scene';
 panel.id='mo-phong-'+g.id;
@@ -543,7 +812,7 @@ function pause(){
 }
 pause.panel=panel;
 function render(){
- find('.picture').innerHTML=svg(k);
+ find('.picture').innerHTML=svg(k)+'<div class="caption">'+captions[k]+'</div>';
  find('.at').textContent='Bước '+(k+1)+' / '+(last+1);
  find('.marks').innerHTML=many(last+1,i=>'<i class="'+(i<=k?'seen':'')+'"></i>');
  find('.guide').textContent=g.steps[k];
@@ -568,8 +837,9 @@ answers.forEach((a,i)=>{a.onclick=()=>{
  find('[role=status]').textContent=correct?'Đúng rồi! '+(completed.size===12&&!completed.has(g.id)?'Em đã giải đúng cả 13 câu.':'Em vừa giải được thử thách này.'):'Thử lại nhé. '+g.quiz[4];
  if(correct){completed.add(g.id);progress.textContent='Đã trả lời đúng '+completed.size+' / 13';const item=menu.querySelector('option[value="'+g.id+'"]');if(!item.textContent.startsWith('✓'))item.textContent='✓ '+item.textContent;document.querySelector('nav a[href="#'+g.id+'"]').classList.add('done')}
 }});
-visible?.observe(panel);render()
+challenge(panel,index,g);visible?.observe(panel);render()
 });
+if(location.hash.startsWith("#choi-"))navigateGames();
 })();
 </script>
 </body></html>
