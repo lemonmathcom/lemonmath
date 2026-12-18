@@ -1,0 +1,27 @@
+name: Publish four QR review titles
+on:
+  push:
+    branches: [codex/review-titles-1812]
+    paths: ['site/review-titles/**', '.github/workflows/review-titles.yml']
+permissions:
+  contents: read
+concurrency:
+  group: lemonmath-review-titles
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - run: node --test site/review-titles/test.mjs
+      - name: Publish four exact routes and verify their HTML
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node site/review-titles/publish.mjs --publish
