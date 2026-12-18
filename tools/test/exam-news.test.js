@@ -10,11 +10,28 @@ test('Hanoi News has 20 paired articles with practice, sources and working links
     put:(l,d,alt,page)=>{assert.equal(l,lang);assert.equal(alt,page.altDir);assert(!pages.has(d));pages.set(d,page);}
   });
   assert.equal(pages.size,42);
+  for(const key of ['title','description']) assert.equal(new Set([...pages.values()].map(p=>p[key])).size,42);
   for(const [d,p] of pages){
     assert.equal(pages.get(p.altDir).altDir,d);
     assert.match(p.body,/\/vi\/on-hk1\/ha-noi-2026\//);
     assert.doesNotMatch(p.body,/undefined|NaN|\[object Object\]/);
     if(p.jsonld.length){
+      assert.match(p.title,/Hà Nội|Hanoi/);
+      assert.match(p.description,/18\/12\/2026|18 December 2026/);
+      assert.match(p.body,/2026–(20)?27/);
+      const images=[...p.body.matchAll(/href="(\/vi\/on-hk1\/ha-noi-2026\/(\d+)\/(?:1216\/)?)"><img src="([^"]+)" width="(\d+)" height="(\d+)"[^>]+alt="([^"]+)"/g)];
+      assert.equal(images.length,/\/(overview|seven-days)$/.test(d)?3:1,d);
+      assert.equal(p.jsonld[0].image.length,images.length);
+      for(const [,path,g,src,width,height,alt] of images){
+        const png=require('node:fs').readFileSync(__dirname+'/../..'+src);
+        assert.equal(png.readUInt32BE(16),+width);
+        assert.equal(png.readUInt32BE(20),+height);
+        assert(alt.includes(g));
+        const n=src.match(/trang-(\d+)\.png$/)[1];
+        const pdf='Toan-'+g+'-Ha-Noi-18-12-2026'+(g==='12'?'-ma-1216':'')+'.pdf';
+        assert(require('node:fs').existsSync(__dirname+'/../hn18/papers/'+pdf));
+        assert(p.body.includes('href="'+path+pdf+'#page='+n+'"'));
+      }
       assert.match(p.body,/<details><summary>.+?<\/summary><p>.+?<\/p><\/details>/);
       assert.equal(p.jsonld[0].inLanguage,p.lang);
       assert.notEqual(p.title,pages.get(p.altDir).title);

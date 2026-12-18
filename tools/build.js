@@ -537,7 +537,7 @@ function shell(o) {
   const exportTools = ['assets/teacher.js', 'assets/classroom.js', 'assets/question-bank.js', 'assets/tools/worksheet-generator.js'];
   const exportsDocuments = (o.scripts || []).some(script => exportTools.includes(script));
   const printMode = o.lightPrint ? ' data-print-on-demand' : exportsDocuments ? '' : ' data-print-idle';
-  const ogImage = site.url + (lang === 'vi' ? '/assets/og-image-vi.png' : '/assets/og-image.png');
+  const ogImage = site.url + (o.sharePhoto?.src || (lang === 'vi' ? '/assets/og-image-vi.png' : '/assets/og-image.png'));
   const altLang = other(lang);
   const alternates = o.noindex ? '' : (lang === 'en'
     ? [['en', d], ['vi', o.altDir], ['x-default', d]]
@@ -563,9 +563,9 @@ function shell(o) {
     '<meta property="og:url" content="' + esc(canonical) + '">',
     '<meta property="og:image" content="' + esc(ogImage) + '">',
     '<meta property="og:image:type" content="image/png">',
-    '<meta property="og:image:width" content="1200">',
-    '<meta property="og:image:height" content="630">',
-    '<meta property="og:image:alt" content="' + esc(T.shareImageAlt) + '">',
+    '<meta property="og:image:width" content="' + (o.sharePhoto?.width || 1200) + '">',
+    '<meta property="og:image:height" content="' + (o.sharePhoto?.height || 630) + '">',
+    '<meta property="og:image:alt" content="' + esc(o.sharePhoto?.alt || T.shareImageAlt) + '">',
     '<meta name="twitter:card" content="summary_large_image">',
     (d === L.prefix ? GVERIFY : ''),
     '<link rel="icon" type="image/png" sizes="192x192" href="' + A('assets/icons/icon-192.png') + '">',

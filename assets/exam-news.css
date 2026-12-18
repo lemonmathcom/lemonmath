@@ -12,3 +12,9 @@
 .bulletin aside h2{margin-top:0}
 .bulletin summary{font-weight:700;cursor:pointer;padding:.5rem 0}
 .bulletin li{margin:.7rem 0}
+.bulletin .exam-shots{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin:1.5rem auto}
+.bulletin .exam-shots figure{margin:0;min-width:0;flex:1 1 13rem;max-width:24rem}
+.bulletin .exam-shots img{display:block;width:100%;height:auto;box-sizing:border-box;border:1px solid #869f9980;border-radius:.4rem}
+.bulletin .exam-shots figcaption{font-size:.94rem;line-height:1.65;text-align:center;margin-top:.6rem}
+.bulletin .exam-shots figcaption a{display:inline-block;padding:.3rem 0;text-decoration:underline}
+@media(min-width:48rem){.bulletin .exam-shots:has(figure:only-child){float:right;width:39%;margin:0 0 1rem 1.5rem}.bulletin .prose aside{clear:both}}
