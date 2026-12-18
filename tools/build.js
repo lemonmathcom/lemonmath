@@ -1621,6 +1621,7 @@ function historyPeople(lang, world=false) {
       </section>
       <details class="hl-reading"><summary>${esc(story.question)}</summary><div>${esc(story.answer)}</div></details>
       <nav class="ht-menu"><a href="${shelf}">← ${vi?'Chọn câu chuyện':'All stories'}</a>
+      ${vi ? '<a href="'+relDir(d,meaningDir())+'#bom-'+p.id+'">Chơi cùng Bờm →</a>' : ''}
       ${vi && relatedIdeas[p.id] ? '<a href="'+relDir(d,meaningDir())+'#'+relatedIdeas[p.id]+'">Ý nghĩa của bước tiến này</a>' : ''}
       <a href="${relDir(d,directory(lang,next))}">${vi?'Đọc tiếp':'Next'} · ${esc(next[lang].name||next.name)} →</a></nav>
       <div class="vp-sources"><strong>${vi?'Tư liệu cho câu chuyện':'Story sources'}</strong>
@@ -1659,7 +1660,7 @@ function historyPage(lang, page, practice = false) {
     const pdf = 'toan-hoc-qua-cac-thoi-ky.pdf';
     put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8'), '2026-12-18');
     fs.copyFileSync(path.join(source, pdf), path.join(OUT, meaningDir(), pdf));
-    const stories = 'chanh-ke-chuyen-v1';
+    const stories = 'bom-ke-chuyen-v2';
     fs.cpSync(path.join(source, stories), path.join(OUT, meaningDir(), stories), { recursive: true });
   }
   const dir = practice ? historyTasksDir : historyDir;
@@ -1675,7 +1676,7 @@ function historyPage(lang, page, practice = false) {
     (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
   const intro = practice ? '' : '<nav class="ht-menu">' +
-    (showMeaning ? '<a href="' + relDir(d,meaningDir()) + '">Toán học thay đổi cách ta suy nghĩ thế nào? · 13 mô phỏng, 13 trò chơi và 39 chuyện kể →</a>' : '') +
+    (showMeaning ? '<a href="' + relDir(d,meaningDir()) + '">Toán học thay đổi cách ta suy nghĩ thế nào? · 13 mô phỏng và 68 màn chơi có lời kể →</a><a href="' + relDir(d,meaningDir()) + '#nha-toan-hoc">Cùng Bờm gặp 29 nhà toán học →</a>' : '') +
     '<a href="' + relDir(d,worldDir(lang)) + '">' +
     worldPeople.length + (lang === 'vi' ? ' chuyện nhà toán học thế giới' : ' world maths stories') +
     ' →</a><a href="#vn-tour">' +
