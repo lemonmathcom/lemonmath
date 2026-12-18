@@ -1236,9 +1236,13 @@ function gradePage(lang, g) {
     '<nav class="pager" aria-label="' + esc(T.gradeNav) + '">' +
     (prev ? '<a class="pager-prev" href="' + relDir(d, gradeDir(lang, prev)) + '"><small>← ' + esc(g.exam ? T.prev : T.prevGrade) + '</small><span>' + esc(gName(lang, prev)) + '</span></a>' : '<span></span>') +
     (next ? '<a class="pager-next" href="' + relDir(d, gradeDir(lang, next)) + '"><small>' + esc(g.exam ? T.next : T.nextGrade) + ' →</small><span>' + esc(gName(lang, next)) + '</span></a>' : '<span></span>') + '</nav>';
-  const gTitle = g.exam ? T.examTitle(g[lang]) : T.gradeTitle(g.n);
+  const gradeFive = lang === 'vi' && full && !g.exam && g.n === 5;
+  const gTitle = gradeFive ? 'Toán lớp 5: bài học và bài tập có lời giải' :
+    g.exam ? T.examTitle(g[lang]) : T.gradeTitle(g.n);
   const title = gTitle + ' | ' + site.name;
-  const desc = starter ? starter.description : g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
+  const desc = gradeFive
+    ? `Chọn trong ${total} bài học Toán lớp 5 theo ${g.chapters.length} chương. Ôn số thập phân, tỉ số, diện tích và thể tích qua ví dụ, bài tập và lời giải từng bước.`
+    : starter ? starter.description : g.exam ? clip(g.facts[lang] + ' ' + g.summary[lang], 160) : full ? T.gradeFullDesc(g.n, total, g.chapters.length) : T.gradeRoadmapDesc(g.n, g.chapters.length);
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title, description: desc, body, level: g.level, noindex: !full,
     styles: skills ? [checks.style] : [], scripts: full && !g.exam ? ['assets/plan.js', 'assets/path.js', 'assets/today.js'] : [],
@@ -1291,9 +1295,16 @@ function chapterPage(lang, ch) {
     chapterHandbookLinks(lang, d, ch) +
     (ch.pack && ch.pack[lang] ? '<p class="pack-link"><a href="' + relDir(d, packDir(lang, ch)) + '">🖨 ' + esc(T.review.packLink) + '</a> <small>' + esc(T.review.packNote) + '</small></p>\n' : '') +
     offBox(lang, d, g, ch);
-  const title = seoTitle(g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
+  const derivatives = lang === 'vi' && !g.exam && g.n === 11 && ch.id === 'derivatives';
+  const practiceCount = derivatives && PRACTICE_COUNTS.vi.get('g11/derivatives')?.all;
+  const title = seoTitle(derivatives ? 'Đạo hàm lớp 11: quy tắc tính, bài tập có lời giải' :
+    g.exam ? ch[lang] + ' | ' + g[lang] : T.chapterTitle(ch.number, ch[lang], g.n));
+  const description = derivatives
+    ? `Học định nghĩa đạo hàm, các quy tắc tính và đạo hàm cấp hai qua ${ch.lessons.length} bài có ví dụ và lời giải.` +
+      (practiceCount >= 5 ? ` Luyện ${practiceCount} câu hỏi theo mức độ.` : '')
+    : formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160);
   put(lang, d, alt, shell({
-    lang, dir: d, altDir: alt, title, description: formulas ? checks.copy[lang].identityDesc : clip(intro + ' ' + (g.exam ? g[lang] + '.' : T.chapterDescTail(g.n)), 160), body, level: g.level,
+    lang, dir: d, altDir: alt, title, description, body, level: g.level,
     math: !!extra, scripts: ['assets/plan.js', 'assets/path.js'],
     styles: (formulas || skills ? [checks.style] : []).concat(g.exam ? [] : ['assets/why-chapters.css']),
     side: { grade: g, chapter: ch.id },
