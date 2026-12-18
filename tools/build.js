@@ -1672,7 +1672,7 @@ function historyPage(lang, page, practice = false) {
     (lang === 'vi' ? 'Thử sức với 8 bài toán lịch sử' : 'Try 8 maths history challenges') + ' →</a></p>';
   const parent = practice ? '<span aria-hidden="true">›</span><a href="' + relDir(d, historyDir(lang)) + '">' + H.nav + '</a>' : '';
   const intro = practice ? '' : '<nav class="ht-menu">' +
-    (showMeaning ? '<a href="' + relDir(d,meaningDir()) + '">Toán học thay đổi cách ta suy nghĩ thế nào? · 5 mô phỏng →</a>' : '') +
+    (showMeaning ? '<a href="' + relDir(d,meaningDir()) + '">Toán học thay đổi cách ta suy nghĩ thế nào? · 13 mô phỏng →</a>' : '') +
     '<a href="' + relDir(d,worldDir(lang)) + '">' +
     worldPeople.length + (lang === 'vi' ? ' chuyện nhà toán học thế giới' : ' world maths stories') +
     ' →</a><a href="#vn-tour">' +
