@@ -5644,6 +5644,18 @@
               "vi": "Đề luyện Olympic số 3",
               "en": "Olympiad practice test 3",
               "minutes": 60
+            },
+            {
+              "id": "oly-practice-test-4",
+              "vi": "Đề luyện Olympic số 4",
+              "en": "Olympiad practice test 4",
+              "minutes": 60
+            },
+            {
+              "id": "oly-practice-test-5",
+              "vi": "Đề luyện Olympic số 5",
+              "en": "Olympiad practice test 5",
+              "minutes": 60
             }
           ]
         }

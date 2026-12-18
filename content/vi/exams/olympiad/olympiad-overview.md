@@ -76,7 +76,7 @@ Khi chữa bài, với mỗi lỗi sai hãy tự hỏi: mình đọc nhầm đ�
 
 ## Dùng đề luyện trên Lemonmath
 
-Đề luyện trên Lemonmath được soạn theo phong cách các kì thi này, nhưng mọi câu hỏi đều mới, do Lemonmath soạn; đó không phải câu hỏi thật của UKMT hay AMC. Để hợp với trang, mỗi câu có **4 phương án** thay vì 5, và mỗi câu đúng được một điểm. Hãy dùng đề để quen nhịp làm bài thật: nhanh và cẩn thận ở đầu, kiên nhẫn ở cuối.
+Lemonmath có năm đề luyện: [số 1](lesson:oly-practice-test-1), [số 2](lesson:oly-practice-test-2), [số 3](lesson:oly-practice-test-3), [số 4](lesson:oly-practice-test-4) và [số 5](lesson:oly-practice-test-5). Các đề được soạn theo phong cách các kì thi này, nhưng mọi câu hỏi đều mới, do Lemonmath soạn; đó không phải câu hỏi thật của UKMT hay AMC. Để hợp với trang, mỗi câu có **4 phương án** thay vì 5, và mỗi câu đúng được một điểm. Hãy dùng đề để quen nhịp làm bài thật: nhanh và cẩn thận ở đầu, kiên nhẫn ở cuối. Mỗi tuần làm một đề, có thời gian chữa lỗi ở giữa, sẽ hiệu quả hơn làm nhiều đề trong một ngày.
 
 Quan trọng nhất, hãy tận hưởng lúc vật lộn với bài toán. Một bài em loay hoay hai mươi phút rồi giải được dạy em nhiều hơn mười bài giải ngay. Nếu hôm nay chưa giải được, hãy để đó và quay lại ngày mai: rất thường ý tưởng đến vào lần thử thứ hai.
 

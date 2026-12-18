@@ -18,13 +18,13 @@ This is the third Lemonmath olympiad paper. Like [the first](lesson:oly-practice
 
 :::quiz test
 ::mc NB
-What is the remainder when $2026$ is divided by $9$?
-A. $0$
-B. $1$
-C. $2$
-D. $8$
+What is the remainder when $999$ is divided by $8$?
+A. $1$
+B. $7$
+C. $3$
+D. $5$
 ::key B
-A number leaves the same remainder as its digit sum when divided by $9$. The digit sum is $2+0+2+6=10$, and $10$ leaves remainder $1$.
+$8\times124=992$ and $999-992=7$. A quicker way: $1000$ is a multiple of $8$, so $999=1000-1$ leaves remainder $8-1=7$.
 
 ::mc NB
 What is $2026-2025+2024-2023+\cdots+2-1$?

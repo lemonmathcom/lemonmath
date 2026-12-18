@@ -74,9 +74,9 @@ Thirty to forty minutes, four or five times a week, is enough. Regular short ses
 
 When you check your work, ask three questions about each mistake: did I misread, did I make a calculation slip, or did I not know the idea? The first two are fixed by slowing down. The third is where your notebook grows.
 
-## Using the practice test on Lemonmath
+## Using the practice papers on Lemonmath
 
-The practice test on Lemonmath is written in the style of these competitions, but its questions are new and written by Lemonmath; they are not real UKMT or AMC questions. To fit the site, each question has **4 options** instead of 5, and the site gives one mark per correct answer. Use it to practise the rhythm of a real paper: quick and careful at the start, patient at the end.
+Lemonmath has five practice papers: [1](lesson:oly-practice-test-1), [2](lesson:oly-practice-test-2), [3](lesson:oly-practice-test-3), [4](lesson:oly-practice-test-4) and [5](lesson:oly-practice-test-5). They are written in the style of these competitions, but their questions are new and written by Lemonmath; they are not real UKMT or AMC questions. To fit the site, each question has **4 options** instead of 5, and the site gives one mark per correct answer. Use them to practise the rhythm of a real paper: quick and careful at the start, patient at the end. One paper a week, with time to study your mistakes in between, works better than several in one day.
 
 Most of all, enjoy the struggle. A problem you fight with for twenty minutes and then solve teaches you more than ten problems you solve at once. If a problem beats you today, put it aside and come back tomorrow: very often the idea arrives on the second try.
 

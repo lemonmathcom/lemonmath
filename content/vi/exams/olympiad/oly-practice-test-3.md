@@ -18,13 +18,13 @@ type: test
 
 :::quiz test
 ::mc NB
-Số dư khi chia $2026$ cho $9$ là
-A. $0$
-B. $1$
-C. $2$
-D. $8$
+Số dư khi chia $999$ cho $8$ là
+A. $1$
+B. $7$
+C. $3$
+D. $5$
 ::key B
-Một số chia cho $9$ có cùng số dư với tổng các chữ số của nó. Tổng các chữ số là $2+0+2+6=10$, và $10$ chia $9$ dư $1$.
+$8\cdot124=992$ và $999-992=7$. Cách nhanh hơn: $1000$ chia hết cho $8$, nên $999=1000-1$ chia $8$ dư $8-1=7$.
 
 ::mc NB
 Giá trị của $2026-2025+2024-2023+\cdots+2-1$ là
