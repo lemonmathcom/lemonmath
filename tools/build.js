@@ -2906,6 +2906,8 @@ async function main() {
   writePwa();
   const reviewDir = await require('./hk1')(OUT, ANALYTICS, site.url);
   urls.push({lang: 'vi', dir: reviewDir, altDir: null});
+  for (const dir of [require('./hcm22/page').ROOT, ...['5', '9', '12'].map(g => require('./hcm22/page').ROOT + '/' + g)]) urls.push({lang: 'vi', dir, altDir: null});
+  urls.push(...require('./hcm22/de-that/page')(OUT, ANALYTICS, site.url).map((dir) => ({lang: 'vi', dir, altDir: null})));
   require('./hn18/render')(OUT, ANALYTICS);
   urls.push(...require('./hn18/render').sitemap(OUT));
   writeSitemap();
