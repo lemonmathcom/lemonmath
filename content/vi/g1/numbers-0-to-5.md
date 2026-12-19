@@ -15,13 +15,13 @@ young: true
 🍬 4
 :::
 
-Em chạm từng viên. Đếm một, hai, ba, bốn. Cất hết kẹo, còn $0$ viên.
+Em chạm vào từng viên kẹo và đếm theo từng lần chạm. Một, hai, ba, bốn. Khi cất hết kẹo đi, em còn $0$ viên.
 
-Mỗi viên chỉ đếm một lần. Đọc xuôi rồi đọc ngược dãy $0,1,2,3,4,5$.
+Để khỏi nhầm, em chỉ đếm mỗi viên một lần. Giờ em đọc xuôi rồi đọc ngược dãy $0,1,2,3,4,5$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Nhìn từ trái sang phải trên tia số, em thấy các số xếp theo thứ tự nào?
 
 :::graph Các số từ 0 đến 5 xếp thành hàng trên tia số
 alt: Tia số có các điểm 0, 1, 2, 3, 4, 5 xếp từ trái sang phải

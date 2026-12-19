@@ -16,13 +16,13 @@ young: true
 🥄 4
 :::
 
-Mỗi cốc nhận một thìa. Còn thừa $1$ thìa. Vậy thìa nhiều hơn cốc.
+Em ghép mỗi cốc với một chiếc thìa. Khi cốc nào cũng có thìa, vẫn còn thừa $1$ chiếc thìa. Vậy thìa nhiều hơn cốc.
 
-Ghép từng đôi. Nếu hai bên đều vừa hết thì chúng bằng nhau.
+Em cứ ghép từng đôi như thế. Nếu cả hai bên đều vừa hết thì hai nhóm có số đồ vật bằng nhau.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Khi ghép cốc với thìa trong hình dưới đây, em thấy điều gì giống hình đầu?
 
 ![Bốn cốc, mỗi cốc có một thìa, và một thìa thừa nằm riêng](/assets/img/g1/g1-more-fewer-same-01.svg)
 

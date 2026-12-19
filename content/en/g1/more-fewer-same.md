@@ -16,13 +16,13 @@ young: true
 🥄 4
 :::
 
-Give each cup a spoon. There is $1$ spoon left. There are more spoons than cups.
+When each cup gets a spoon, $1$ spoon is left over. So there are more spoons than cups.
 
-Make pairs. The groups are equal if nothing is left over.
+Keep making pairs. If nothing's left over on either side, the two groups have the same number of objects.
 
 ## Look closely 1
 
-What do you notice?
+When you match the cups and spoons in this picture, what stays the same?
 
 ![Four cups with one spoon in each and one extra spoon beside them](/assets/img/g1/g1-more-fewer-same-01.svg)
 

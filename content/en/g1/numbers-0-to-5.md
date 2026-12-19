@@ -15,13 +15,13 @@ young: true
 🍬 4
 :::
 
-Touch each sweet. Count one, two, three, four. Put them away. Now there are $0$.
+Touch each sweet as you count. One, two, three, four. Put them all away and you have $0$ sweets left.
 
-Count each sweet once. Read $0,1,2,3,4,5$ forwards and backwards.
+Count each sweet just once so you don't lose track. Then read $0,1,2,3,4,5$ forwards and backwards.
 
 ## Look closely 1
 
-What do you notice?
+What order are the numbers in as you move along the number line from left to right?
 
 :::graph The numbers from 0 to 5 in a row on a number line
 alt: A number line with the points 0, 1, 2, 3, 4, 5 from left to right
