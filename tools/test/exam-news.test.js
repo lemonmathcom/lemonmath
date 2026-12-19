@@ -2,20 +2,26 @@
 const {test} = require('node:test');
 const assert = require('node:assert/strict');
 const publish = require('../exam-news');
-test('Hanoi News has 20 paired articles with practice, sources and working links', () => {
+test('Exam News has 21 paired articles with practice, sources and working links', () => {
   const pages = new Map();
   for(const lang of ['en','vi']) publish(lang,{
     pressDir:l=>l==='vi'?'vi/news':'news',other:l=>l==='vi'?'en':'vi',
     abs:d=>'https://lemonmath.com/'+d+'/',esc:s=>s.replaceAll('<','&lt;'),shell:x=>x,
     put:(l,d,alt,page)=>{assert.equal(l,lang);assert.equal(alt,page.altDir);assert(!pages.has(d));pages.set(d,page);}
   });
-  assert.equal(pages.size,42);
-  for(const key of ['title','description']) assert.equal(new Set([...pages.values()].map(p=>p[key])).size,42);
+  assert.equal(pages.size,44);
+  for(const key of ['title','description']) assert.equal(new Set([...pages.values()].map(p=>p[key])).size,44);
   for(const [d,p] of pages){
     assert.equal(pages.get(p.altDir).altDir,d);
-    assert.match(p.body,/\/vi\/on-hk1\/ha-noi-2026\//);
+    const qn=d.endsWith("/quang-ninh-toan-9-hk1-2026");
+    if(!qn) assert.match(p.body,/\/vi\/on-hk1\/ha-noi-2026\//);
     assert.doesNotMatch(p.body,/undefined|NaN|\[object Object\]/);
-    if(p.jsonld.length){
+    if(qn){
+      assert.match(p.title,/Quảng Ninh/);
+      assert.equal(p.jsonld[0].datePublished,'2026-12-19');
+      assert.equal(p.body.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr>/g).length,10);
+      assert(pages.get(d.slice(0,d.lastIndexOf('/'))).body.includes('href="quang-ninh-toan-9-hk1-2026/"'));
+    } else if(p.jsonld.length){
       assert.match(p.title,/Hà Nội|Hanoi/);
       assert.match(p.description,/18\/12\/2026|18 December 2026/);
       assert.match(p.body,/2026–(20)?27/);

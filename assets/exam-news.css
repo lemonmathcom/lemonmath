@@ -18,3 +18,8 @@
 .bulletin .exam-shots figcaption{font-size:.94rem;line-height:1.65;text-align:center;margin-top:.6rem}
 .bulletin .exam-shots figcaption a{display:inline-block;padding:.3rem 0;text-decoration:underline}
 @media(min-width:48rem){.bulletin .exam-shots:has(figure:only-child){float:right;width:39%;margin:0 0 1rem 1.5rem}.bulletin .prose aside{clear:both}}
+
+.bulletin .marks{overflow-x:auto}
+.bulletin .marks table{min-width:38rem;width:100%;border-collapse:collapse}
+.bulletin .marks :is(td,th){padding:.55rem;text-align:left;border-bottom:1px solid #869f9966}
+.bulletin .marks thead{background:#38917620}

@@ -45,10 +45,10 @@ module.exports = function publish(lang, {pressDir, other, shell, esc, put, abs})
   const intro = pick('Trong 20 bài viết về đề Toán lớp 5, 9 và 12 của Sở GD&ĐT Hà Nội ngày 18/12/2026, bố mẹ và các con có thể chọn đúng câu mình muốn xem lại sau kỳ kiểm tra cuối học kỳ I.', 'Choose a question from the Hanoi Grade 5, 9 and 12 maths papers of 18 December 2026. These 20 articles offer families a way to revisit the Term 1 exams together.');
   const note = pick('Lemonmath đánh giá độ khó qua các bước giải. Chúng tôi chưa có thống kê điểm toàn thành phố.', 'Difficulty judgements reflect the reasoning involved. We have no citywide score data.');
   const link = x => '<a href="'+x.slug+'/">'+esc(x.title)+'</a>';
-  function page(slug, title, description, body, photos=[]) {
+  function page(slug, title, description, body, photos=[], published=date) {
     const dir=root+slug, altDir=pressDir(other(lang))+slug;
-    const jsonld=slug?[{'@context':'https://schema.org','@type':'Article',headline:title,description,image:photos.map(p=>new URL(p.src,abs(dir)).href),datePublished:date,inLanguage:lang,url:abs(dir),author:{'@type':'Organization',name:'Lemonmath'}}]:[];
-    put(lang,dir,altDir,shell({lang,dir,altDir,title:title+' | Lemonmath',description,sharePhoto:photos[0],ogType:slug?'article':'website',styles:['assets/exam-news.css'],jsonld,body:'<article class="lesson about bulletin" data-pagefind-body>'+body+'</article>'}),date);
+    const jsonld=slug?[{'@context':'https://schema.org','@type':'Article',headline:title,description,image:photos.map(p=>new URL(p.src,abs(dir)).href),datePublished:published,inLanguage:lang,url:abs(dir),author:{'@type':'Organization',name:'Lemonmath'}}]:[];
+    put(lang,dir,altDir,shell({lang,dir,altDir,title:title+' | Lemonmath',description,sharePhoto:photos[0],ogType:slug?'article':'website',styles:['assets/exam-news.css'],jsonld,body:'<article class="lesson about bulletin" data-pagefind-body>'+body+'</article>'}),published);
   }
   const papers = g => '<p class="sources">'+pick('Đề và lời giải tham khảo của Lemonmath','Papers and worked solutions in Vietnamese')+' · '+(g?[g]:groups.slice(1)).map(n=>'<a href="'+paperDir(n)+'">'+label(n)+(n===12?' · 1216':'')+'</a>').join(' · ')+'</p>';
   function photo(g,slug) {
@@ -64,9 +64,16 @@ module.exports = function publish(lang, {pressDir, other, shell, esc, put, abs})
       '<a href="'+pdf+'">'+pick('Mở trang này trong PDF','Open this page in the PDF')+'</a></figcaption></figure>';
     return {src,width,height,alt,html};
   }
-  page('', 'News · '+exam(0)+' 2026–2027',intro,
-    '<p class="edition">'+issue(0)+'</p><h1>News</h1><p class="lead">'+intro+'</p><nav class="jump">'+groups.map(g=>'<a href="#g'+g+'">'+label(g)+'</a>').join('')+'</nav>'+papers(0)+
-    groups.map(g=>'<section id="g'+g+'"><h2>'+label(g)+'</h2><div class="stories">'+items.filter(x=>x.g===g).map(x=>'<div><h3>'+link(x)+'</h3><p>'+esc(x.lead)+'</p></div>').join('')+'</div></section>').join('')+'<p>'+note+'</p>');
+  const qn = require('./quang-ninh-news')(pick);
+  const latest = '2026-12-19';
+  page('/'+qn.slug,qn.title,qn.lead,
+    '<nav class="crumbs"><a href="../">News</a> › <a href="../#g9">'+label(9)+'</a></nav>'+
+    '<p class="edition">Quảng Ninh · 19/12/2026</p><h1>'+esc(qn.title)+'</h1><p class="lead">'+esc(qn.lead)+'</p>'+qn.body,[],latest);
+  const feature='<div><h3>'+link(qn)+'</h3><p>'+esc(qn.lead)+'</p></div>';
+  page('', pick('News · Đề Toán cuối học kỳ I 2026–2027','News · Term 1 maths papers 2026–2027'),qn.lead+' '+intro,
+    '<h1>News</h1><div class="prose">'+feature+'</div><nav class="jump">'+groups.map(g=>'<a href="#g'+g+'">'+label(g)+'</a>').join('')+'</nav>'+
+    '<p class="edition">'+issue(0)+'</p><p class="lead">'+intro+'</p>'+papers(0)+
+    groups.map(g=>'<section id="g'+g+'"><h2>'+label(g)+'</h2><div class="stories">'+(g===9?[qn,...items]:items).filter(x=>x===qn||x.g===g).map(x=>'<div><h3>'+link(x)+'</h3><p>'+esc(x.lead)+'</p></div>').join('')+'</div></section>').join('')+'<p>'+note+'</p>',[],latest);
   for (const x of items) {
     const related=items.filter(y=>y.g===x.g && y!==x);
     const [vn,en,,vq,eq]=topics[x.slug];
