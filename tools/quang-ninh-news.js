@@ -23,14 +23,16 @@ module.exports = pick => {
     title:pick('Đề Toán lớp 9 cuối học kỳ I Quảng Ninh 2026–2027','Quảng Ninh Grade 9 maths · Term 1 exam 2026–2027'),
     lead:pick('Trong 90 phút, học sinh làm 12 câu trắc nghiệm (3 điểm) và 6 câu tự luận (7 điểm). Cùng LemonMath xem bảng phân bổ điểm và cách xử lý các câu về căn thức, tiếp tuyến và chi phí vật liệu.',
       'The 90-minute paper has 12 multiple-choice questions worth 3 marks and 6 written questions worth 7. Review the mark breakdown and tips for radicals, tangents and material costs.'),
-    body:`<div class="exam-shots">${[[1086,1448],[1100,1556]].map(([w,h],i)=>{
+    body:`<div class="prose"><aside id="luyen-tap">
+    <h2>${pick('Đề gốc, lời giải và 10 đề luyện Toán 9','Original paper, worked solutions and 10 practice papers')}</h2>
+    <p>${pick('Bản PDF 48 trang gồm đề Quảng Ninh được đánh máy lại, lời giải chi tiết, phân tích đề và 10 đề luyện có đáp án. Chọn số trang trong mục lục để đến từng đề hoặc lời giải.','The 48-page Vietnamese PDF includes the typeset Quảng Ninh paper, worked solutions, an exam analysis and 10 practice papers with answer keys and explanations.')}</p>
+    <p><a class="btn" download href="/assets/quang-ninh-2026/toan-9-hk1-quang-ninh-tron-bo.pdf">${pick('Tải trọn bộ PDF · 48 trang A4','Download the complete PDF · 48 A4 pages')}</a></p>
+    <p><small>${pick('In đề gốc ở trang 3–4 và 10 đề luyện ở trang 8–27. Đáp án nhanh của 10 đề nằm ở trang 28.','Print pages 3–4 for the original paper and 8–27 for the practice papers. The practice answer key is on page 28.')}</small></p>
+    </aside></div><div class="exam-shots">${[[1086,1448],[1100,1556]].map(([w,h],i)=>{
       const path='/assets/quang-ninh-2026/trang-'+(i+1)+'.jpg';
       const label=pick('Đề Toán 9 Quảng Ninh · Trang ','Quảng Ninh Grade 9 · Page ')+(i+1);
       return '<figure><a href="'+path+'"><img width="'+w+'" height="'+h+'" src="'+path+'" alt="'+label+'"></a><figcaption><a href="'+path+'">'+label+'</a></figcaption></figure>';
-    }).join('')}</div><div class="prose"><p class="sources"><a download href="/assets/quang-ninh-2026/toan-9-hk1.pdf">${pick('Tải đề gốc PDF · 2 trang A4','Download the original paper · 2 A4 pages')}</a></p>
-    <aside id="luyen-tap"><h2>${pick('10 đề luyện Toán 9 kèm đáp án và lời giải chi tiết','10 practice papers with worked solutions')}</h2>
-    <p>${pick('Mỗi đề gồm 12 câu trắc nghiệm và 6 câu tự luận trong 90 phút. In trang 2–21 để làm bài, tra đáp án trắc nghiệm ở trang 22 và xem lời giải từng câu từ trang 23.','Each 90-minute paper has 12 multiple-choice and 6 written questions. Print pages 2–21, check the key on page 22 and read the solutions from page 23. All papers and solutions are in Vietnamese.')}</p>
-    <p><a class="btn" download href="/assets/quang-ninh-2026/10-de-toan-9-hk1-loi-giai.pdf">${pick('Tải 10 đề và lời giải · PDF 42 trang','Download all 10 papers and solutions · 42-page PDF')}</a></p></aside>
+    }).join('')}</div><div class="prose">
     <h2>${pick('Lời giải tham khảo của LemonMath','Worked solutions by LemonMath')}</h2>
     <aside><details><summary>${pick('Xem đáp án 12 câu trắc nghiệm','Show all 12 multiple-choice answers')}</summary>
     <p><strong>1B · 2D · 3B · 4A · 5C · 6D · 7C · 8D · 9C · 10C · 11C · 12B</strong></p>

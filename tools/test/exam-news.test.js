@@ -18,7 +18,7 @@ test('Exam News has 21 paired articles with practice, sources and working links'
     assert.doesNotMatch(p.body,/undefined|NaN|\[object Object\]/);
     if(qn){
       assert.match(p.title,/Quảng Ninh/);
-      assert(p.body.includes('href="/assets/quang-ninh-2026/10-de-toan-9-hk1-loi-giai.pdf"'));
+      assert(p.body.includes('href="/assets/quang-ninh-2026/toan-9-hk1-quang-ninh-tron-bo.pdf"'));
       assert.equal(p.jsonld[0].datePublished,'2026-12-19');
       assert.equal(p.body.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr>/g).length,10);
       assert(pages.get(d.slice(0,d.lastIndexOf('/'))).body.includes('href="quang-ninh-toan-9-hk1-2026/"'));
