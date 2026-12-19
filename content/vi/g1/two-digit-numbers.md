@@ -6,7 +6,7 @@ young: true
 ---
 
 :::goals
-- Đọc và viết số có hai chữ số theo chục và đơn vị.
+- Đọc và viết được số có hai chữ số theo hàng chục và hàng đơn vị.
 :::
 
 ## Một bó và ba bút rời
@@ -16,13 +16,13 @@ young: true
 ✏️ 3
 :::
 
-Bó $10$ bút thành một chục. Còn $3$ bút rời. Có tất cả $13$ bút.
+Khi gom $10$ chiếc bút lại thành một bó, em có ngay một chục. Thêm $3$ chiếc bút rời bên cạnh nữa, vậy là có tất cả $13$ chiếc bút.
 
-Đọc từ trái sang phải. Số $13$ có $1$ chục và $3$ đơn vị.
+Với số có hai chữ số, em luôn đọc từ trái sang phải. Nhìn vào số $13$, em sẽ thấy ngay số này gồm $1$ chục và $3$ đơn vị.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Em đếm được mấy bó chục và mấy que tính lẻ trong hình?
 
 ![Ba bó que tính, mỗi bó mười que, và bốn que lẻ](/assets/img/g1/g1-two-digit-numbers-01.svg)
 
@@ -44,7 +44,7 @@ $5$ chục, $0$ đơn vị. $50=50+0$.
 Tách số $14$.
 
 ::hint
-Nhìn số bó chục trước, rồi đếm các que rời.
+Chữ số bên trái cho biết số chục. Còn chữ số bên phải cho em biết gì?
 
 ::solution
 Đọc là mười bốn. $14=10+4$.
@@ -54,7 +54,7 @@ Nhìn số bó chục trước, rồi đếm các que rời.
 Viết thành số. ba mươi mốt
 
 ::hint
-Nhìn số bó chục trước, rồi đếm các que rời.
+Em nghe phần “ba mươi” để viết hàng chục trước. Tiếng “mốt” cho em biết hàng nào?
 
 ::solution
 $3$ chục, $1$ đơn vị. $31=30+1$.
@@ -66,7 +66,7 @@ $3$ chục, $1$ đơn vị. $31=30+1$.
 Tách số $60$.
 
 ::hint
-Nhìn số bó chục trước, rồi đếm các que rời.
+Khi không có que tính lẻ, em viết chữ số nào ở hàng đơn vị?
 
 ::solution
 Đọc là sáu mươi. $60=60+0$.
@@ -76,7 +76,7 @@ Nhìn số bó chục trước, rồi đếm các que rời.
 Viết thành số. chín mươi chín
 
 ::hint
-Nhìn số bó chục trước, rồi đếm các que rời.
+Em nghe thấy tiếng “chín” ở cả hai hàng. Hãy viết hai chữ số ấy cạnh nhau.
 
 ::solution
 $9$ chục, $9$ đơn vị. $99=90+9$.
@@ -84,8 +84,8 @@ $9$ chục, $9$ đơn vị. $99=90+9$.
 
 ## Tóm tắt
 
-- Đọc từ trái sang phải.
-- Số $13$ có $1$ chục và $3$ đơn vị.
+- Khi đọc số có hai chữ số, em luôn đọc từ trái sang phải: hàng chục trước, hàng đơn vị sau.
+- Chẳng hạn, số $13$ gồm $1$ chục và $3$ đơn vị.
 
 ## Em tự kiểm tra
 
@@ -130,7 +130,7 @@ $10+5=15$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Mỗi bó que có mười que.
-2. Bố mẹ đưa vài bó và vài que rời.
-3. Con viết số rồi đổi vai.
+1. Bố mẹ cùng con buộc sẵn vài bó que tính, mỗi bó đúng mười que.
+2. Bố mẹ bày ra một vài bó chục cùng vài que rời trước mặt con.
+3. Con đếm rồi viết số tương ứng. Sau đó, bố mẹ và con đổi vai nhé.
 :::

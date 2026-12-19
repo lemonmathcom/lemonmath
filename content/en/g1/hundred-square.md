@@ -6,7 +6,7 @@ young: true
 ---
 
 :::goals
-- Find numbers and patterns on the hundred square.
+- Find numbers quickly and spot patterns on the hundred square.
 :::
 
 ## Ten squares in a row
@@ -15,13 +15,13 @@ young: true
 🟩 5 2
 :::
 
-Count two groups of $5$ squares. Make a row of $10$. The hundred square has $10$ such rows.
+Put two groups of $5$ squares together, and you get a neat row of $10$. The hundred square is built from $10$ rows just like that.
 
-Move right one space in a row to add $1$. Move down one space to add $10$.
+Put your finger on a square. Move one space right in the same row to add $1$, or one space down in the same column to add $10$.
 
 ## Look closely 1
 
-What do you notice?
+Pick a column and read down it. Does the ones digit change?
 
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -53,7 +53,7 @@ Count back one. $30-1=29$.
 Use the chart. $56-10=\square$
 
 ::hint
-Find the starting number. Move across or down.
+Find the starting number. To take away a ten, do you move up or down a row?
 
 ::solution
 Go up a row. $56-10=46$.
@@ -63,7 +63,7 @@ Go up a row. $56-10=46$.
 Use the chart. $69+1=\square$
 
 ::hint
-Find the starting number. Move across or down.
+Find the starting number and move one space to the right.
 
 ::solution
 Count on one. $69+1=70$.
@@ -75,7 +75,7 @@ Count on one. $69+1=70$.
 Use the chart. $38-1=\square$
 
 ::hint
-Find the starting number. Move across or down.
+Start at the first number and move one space to the left in the same row.
 
 ::solution
 Count back one. $38-1=37$.
@@ -85,7 +85,7 @@ Count back one. $38-1=37$.
 Use the chart. $83+10=\square$
 
 ::hint
-Find the starting number. Move across or down.
+Find the first number and look just below it in the same column.
 
 ::solution
 Go down a row. $83+10=93$.
@@ -93,8 +93,8 @@ Go down a row. $83+10=93$.
 
 ## Summary
 
-- Move right one space in a row to add $1$.
-- Move down one space to add $10$.
+- Move one space right in the same row to add $1$.
+- Move one space down in the same column to add $10$.
 
 ## Check yourself
 
@@ -126,7 +126,7 @@ The number after is 1 more than 99: $99+1=100$.
 ## Play with your family
 
 :::game
-1. Cover a number on the chart.
-2. Guess it from a neighbour.
-3. Try hiding a whole row.
+1. Cover a single number on the chart with a small piece of paper.
+2. Use the neighbouring numbers beside, above, or below it to guess what's hidden.
+3. Ready for a bigger challenge? Try hiding a whole row and naming every number in it.
 :::

@@ -16,13 +16,13 @@ young: true
 ✏️ 3
 :::
 
-Bundle $10$ pencils into one ten. There are $3$ loose ones. That makes $13$.
+When you tie $10$ pencils together, you make one ten. Add $3$ loose pencils next to it, and you've got $13$ pencils in all.
 
-Read from left to right. The number $13$ has $1$ ten and $3$ ones.
+Always read a two-digit number from left to right. In $13$, the left digit shows $1$ ten and the right digit shows $3$ ones.
 
 ## Look closely 1
 
-What do you notice?
+How many bundles of ten and how many loose sticks can you see?
 
 ![Three bundles of ten counting sticks and four loose sticks](/assets/img/g1/g1-two-digit-numbers-01.svg)
 
@@ -44,7 +44,7 @@ $5$ tens, $0$ ones. $50=50+0$.
 Split $14$.
 
 ::hint
-Count bundles of ten, then loose sticks.
+The digit on the left tells you how many tens there are. What does the digit on the right tell you?
 
 ::solution
 Read it as fourteen. $14=10+4$.
@@ -54,7 +54,7 @@ Read it as fourteen. $14=10+4$.
 Write as a number. thirty-one
 
 ::hint
-Count bundles of ten, then loose sticks.
+Listen for “thirty” to get the tens digit. Then use “one” to write the ones digit.
 
 ::solution
 $3$ tens, $1$ one. $31=30+1$.
@@ -66,7 +66,7 @@ $3$ tens, $1$ one. $31=30+1$.
 Split $60$.
 
 ::hint
-Count bundles of ten, then loose sticks.
+If there are no loose sticks, what goes in the ones place?
 
 ::solution
 Read it as sixty. $60=60+0$.
@@ -76,7 +76,7 @@ Read it as sixty. $60=60+0$.
 Write as a number. ninety-nine
 
 ::hint
-Count bundles of ten, then loose sticks.
+The tens and ones are the same here. Write that digit twice.
 
 ::solution
 $9$ tens, $9$ ones. $99=90+9$.
@@ -84,8 +84,8 @@ $9$ tens, $9$ ones. $99=90+9$.
 
 ## Summary
 
-- Read from left to right.
-- The number $13$ has $1$ ten and $3$ ones.
+- Always read two-digit numbers from left to right: tens first, then ones.
+- For example, $13$ is made of $1$ ten and $3$ ones.
 
 ## Check yourself
 
@@ -130,7 +130,7 @@ $10+5=15$.
 ## Play with your family
 
 :::game
-1. Make bundles of ten sticks.
-2. Show some bundles and loose sticks.
-3. Write the number and swap roles.
+1. Make a few bundles of sticks, with ten sticks in each bundle.
+2. Lay out some bundles and a few loose sticks on the table.
+3. Write down the matching number, then swap roles and play again.
 :::

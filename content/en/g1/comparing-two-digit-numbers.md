@@ -16,9 +16,9 @@ young: true
 🍎 4
 :::
 
-You have $14$ apples. A friend has $17$. Both have $1$ ten. Compare $4$ with $7$.
+You have $14$ apples and a friend has $17$. You each have $1$ group of ten. Compare the apples left over. Which is more, $4$ or $7$?
 
-Compare tens first. If they match, compare ones. So $14<17$.
+To compare two-digit numbers, always check the tens first. Only if the tens match do you move on to the ones. That's why $14<17$.
 
 ## Try together 1
 
@@ -38,7 +38,7 @@ Compare the ones. $56>52$.
 $23\ \square\ 32$
 
 ::hint
-Compare the left digits first.
+Look at the digit on the left of each number. Which number has more tens?
 
 ::solution
 Compare the tens. $23<32$.
@@ -48,7 +48,7 @@ Compare the tens. $23<32$.
 $89\ \square\ 87$
 
 ::hint
-Compare the left digits first.
+The tens match, so which ones digit is larger?
 
 ::solution
 Compare the ones. $89>87$.
@@ -60,7 +60,7 @@ Compare the ones. $89>87$.
 $45\ \square\ 45$
 
 ::hint
-Compare the left digits first.
+Check both the tens and the ones—are the two numbers completely identical?
 
 ::solution
 All digits match. $45=45$.
@@ -70,7 +70,7 @@ All digits match. $45=45$.
 Order from least to greatest. $50,29,35$
 
 ::hint
-Compare the left digits first.
+Can you put the numbers in order just by looking at the tens digits?
 
 ::solution
 Compare the highest places first. $29<35<50$.
@@ -78,9 +78,9 @@ Compare the highest places first. $29<35<50$.
 
 ## Summary
 
-- Compare tens first.
-- If they match, compare ones.
-- So $14<17$.
+- Always compare the tens digits first.
+- If the tens are the same, compare the ones digits next.
+- In the apple example, $14<17$.
 
 ## Check yourself
 
@@ -117,7 +117,7 @@ $20+4=24$.
 ## Play with your family
 
 :::game
-1. Each player writes a two-digit number.
-2. Cover the ones and compare.
-3. When must you uncover them?
+1. Each player secretly writes a two-digit number on a slip of paper.
+2. Cover the ones digit with your finger and try to tell whose number is bigger.
+3. When do you need to uncover the ones digits to decide?
 :::

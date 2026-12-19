@@ -6,7 +6,7 @@ young: true
 ---
 
 :::goals
-- Tìm số và đọc quy luật trong bảng từ $1$ đến $100$.
+- Tìm nhanh các số và nhận ra quy luật trong bảng từ $1$ đến $100$.
 :::
 
 ## Mười ô trong một hàng
@@ -15,13 +15,13 @@ young: true
 🟩 5 2
 :::
 
-Đếm hai nhóm, mỗi nhóm $5$ ô. Ghép thành một hàng $10$ ô. Bảng $100$ có $10$ hàng như thế.
+Ghép hai nhóm, mỗi nhóm $5$ ô, em được một hàng $10$ ô. Bảng $100$ có $10$ hàng như thế.
 
-Sang phải một ô cùng hàng thì thêm $1$. Xuống một ô cùng cột thì thêm $10$.
+Em thử đặt ngón tay lên một ô. Sang phải một ô trên cùng hàng, em thêm $1$. Đi xuống một ô trong cùng cột, em thêm $10$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Em chọn một cột rồi đọc từ trên xuống. Chữ số hàng đơn vị có thay đổi không?
 
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -53,7 +53,7 @@ Xuống một hàng. $47+10=57$.
 Tìm trên bảng. $56-10=\square$
 
 ::hint
-Tìm số đầu tiên trên bảng. Đi ngang hoặc dọc.
+Em đặt tay vào ô đầu tiên của phép tính. Muốn bớt một chục, em đi lên hay đi xuống một hàng?
 
 ::solution
 Lên một hàng. $56-10=46$.
@@ -63,7 +63,7 @@ Lên một hàng. $56-10=46$.
 Tìm trên bảng. $69+1=\square$
 
 ::hint
-Tìm số đầu tiên trên bảng. Đi ngang hoặc dọc.
+Từ ô đầu tiên của phép tính, em thử dịch sang phải một ô nhé.
 
 ::solution
 Đếm thêm một. $69+1=70$.
@@ -75,7 +75,7 @@ Tìm số đầu tiên trên bảng. Đi ngang hoặc dọc.
 Tìm trên bảng. $38-1=\square$
 
 ::hint
-Tìm số đầu tiên trên bảng. Đi ngang hoặc dọc.
+Tìm số đầu tiên trong phép tính rồi lùi sang trái một ô trên cùng hàng.
 
 ::solution
 Đếm lùi một. $38-1=37$.
@@ -85,7 +85,7 @@ Tìm số đầu tiên trên bảng. Đi ngang hoặc dọc.
 Tìm trên bảng. $83+10=\square$
 
 ::hint
-Tìm số đầu tiên trên bảng. Đi ngang hoặc dọc.
+Em tìm số đầu tiên rồi nhìn xuống ô ngay bên dưới trong cùng cột.
 
 ::solution
 Xuống một hàng. $83+10=93$.
@@ -93,8 +93,8 @@ Xuống một hàng. $83+10=93$.
 
 ## Tóm tắt
 
-- Sang phải một ô cùng hàng thì thêm $1$.
-- Xuống một ô cùng cột thì thêm $10$.
+- Trên cùng một hàng, sang phải một ô là thêm $1$.
+- Trong cùng một cột, xuống một ô là thêm $10$.
 
 ## Em tự kiểm tra
 
@@ -126,7 +126,7 @@ Số liền sau hơn 99 một đơn vị: $99+1=100$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Che một ô trên bảng số.
-2. Con nhìn ô bên cạnh rồi đoán.
-3. Thử che cả một hàng.
+1. Bố mẹ dùng một mẩu giấy nhỏ che đi một ô bất kỳ trên bảng số.
+2. Con nhìn các ô bên cạnh hoặc ô trên dưới rồi đoán xem số bị che là số nào.
+3. Khi đã quen, bố mẹ thử che hẳn cả một hàng để con đọc nối tiếp nhé.
 :::

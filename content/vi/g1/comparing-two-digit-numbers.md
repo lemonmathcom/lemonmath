@@ -6,7 +6,7 @@ young: true
 ---
 
 :::goals
-- So sánh và xếp thứ tự số có hai chữ số.
+- So sánh và sắp xếp thứ tự các số có hai chữ số.
 :::
 
 ## Một túi mười và bốn quả rời
@@ -16,9 +16,9 @@ young: true
 🍎 4
 :::
 
-Em có $14$ quả táo. Bạn có $17$ quả. Cả hai đều có $1$ chục. So $4$ với $7$ nhé.
+Em có $14$ quả táo, còn bạn có $17$ quả. Mỗi bên đều có $1$ chục táo. Em thử so số táo còn lại ở hai bên xem, $4$ hay $7$ lớn hơn?
 
-So hàng chục trước. Nếu bằng nhau, so hàng đơn vị. Vậy $14<17$.
+Em so hàng chục trước. Nếu bằng nhau, em so hàng đơn vị. Vậy $14<17$.
 
 ## Cùng làm 1
 
@@ -38,7 +38,7 @@ So hàng đơn vị. $56>52$.
 $23\ \square\ 32$
 
 ::hint
-So chữ số bên trái trước.
+Em nhìn chữ số bên trái trước. Bên nào có nhiều chục hơn?
 
 ::solution
 So hàng chục. $23<32$.
@@ -48,7 +48,7 @@ So hàng chục. $23<32$.
 $89\ \square\ 87$
 
 ::hint
-So chữ số bên trái trước.
+Hai số có cùng số chục. Em so tiếp hai chữ số hàng đơn vị nhé.
 
 ::solution
 So hàng đơn vị. $89>87$.
@@ -60,7 +60,7 @@ So hàng đơn vị. $89>87$.
 $45\ \square\ 45$
 
 ::hint
-So chữ số bên trái trước.
+Cả hai hàng có giống nhau không?
 
 ::solution
 Mọi hàng đều bằng nhau. $45=45$.
@@ -70,7 +70,7 @@ Mọi hàng đều bằng nhau. $45=45$.
 Xếp từ bé đến lớn. $50,29,35$
 
 ::hint
-So chữ số bên trái trước.
+Chỉ nhìn hàng chục, em đã xếp được thứ tự chưa?
 
 ::solution
 So từ hàng lớn nhất. $29<35<50$.
@@ -78,9 +78,9 @@ So từ hàng lớn nhất. $29<35<50$.
 
 ## Tóm tắt
 
-- So hàng chục trước.
-- Nếu bằng nhau, so hàng đơn vị.
-- Vậy $14<17$.
+- Khi so sánh số có hai chữ số, em so hàng chục trước.
+- Nếu hàng chục bằng nhau thì em so tiếp hàng đơn vị.
+- Trong ví dụ về táo, ta có $14<17$.
 
 ## Em tự kiểm tra
 
@@ -117,7 +117,7 @@ $20+4=24$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Mỗi người viết một số có hai chữ số.
-2. Che hàng đơn vị rồi đoán số lớn hơn.
-3. Khi nào cần mở tay?
+1. Mỗi người bí mật viết một số có hai chữ số.
+2. Che hàng đơn vị rồi đoán số nào lớn hơn.
+3. Đố con biết khi nào mình cần mở tay ra mới so sánh được hai số?
 :::
