@@ -16,13 +16,13 @@ young: true
 📕 1
 :::
 
-Trace a round biscuit. Follow the edges of a book cover. It has $4$ corners.
+Trace a round biscuit with your finger, then follow the edges of a book cover. You'll feel $4$ corners.
 
-Circles have no corners. Triangles have $3$ sides. Rectangles have $4$ square corners. Squares also have $4$ equal sides.
+A circle has no corners, while a triangle has $3$ sides. A rectangle has $4$ square corners. A square also has $4$ equal sides.
 
 ## Look closely 1
 
-What do you notice?
+Look at all four shapes. How are their sides and corners different?
 
 :::diagram Four shapes: a square, a rectangle, a triangle and a circle
 alt: Four shapes: a square, a rectangle, a triangle and a circle
@@ -66,7 +66,7 @@ There are $3$ sides. It is a triangle.
 How many sides has a square?
 
 ::hint
-Trace the edge. Count the straight sides.
+Trace the edge of the square and count the straight sides as you go.
 
 ::solution
 Trace around it to find $4$ equal sides.
@@ -76,7 +76,7 @@ Trace around it to find $4$ equal sides.
 Draw a shape with $3$ sides.
 
 ::hint
-Trace the edge. Count the straight sides.
+Try drawing the shape in the air with your finger, then count the straight sides.
 
 ::solution
 Join three points off a single line into a triangle.
@@ -88,7 +88,7 @@ Join three points off a single line into a triangle.
 What shape is a notebook cover?
 
 ::hint
-Trace the edge. Count the straight sides.
+Trace the edge of your notebook cover. Which shape has an outline like that?
 
 ::solution
 Four square corners. It is a rectangle.
@@ -98,7 +98,7 @@ Four square corners. It is a rectangle.
 Which shape rolls like a wheel?
 
 ::hint
-Trace the edge. Count the straight sides.
+Trace each shape with your finger. Which one curves all the way round like a wheel?
 
 ::solution
 A circle has a round edge.
@@ -146,7 +146,7 @@ A rectangle has two long sides and two short sides, $4$ in all.
 ## Play with your family
 
 :::game
-1. Name a shape.
-2. Find an object with a face of that shape.
-3. Swap roles and try a triangle.
+1. Start by naming a shape.
+2. Find something nearby with a face of that shape.
+3. Then swap roles and try a triangle too.
 :::

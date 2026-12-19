@@ -16,13 +16,13 @@ young: true
 📕 1
 :::
 
-Vẽ quanh chiếc bánh tròn. Rê tay theo bìa sách. Bìa có $4$ góc.
+Em vẽ theo viền chiếc bánh tròn rồi đưa ngón tay dọc theo mép bìa sách. Em sẽ thấy bìa sách có $4$ góc.
 
-Hình tròn không có góc. Tam giác có $3$ cạnh. Hình chữ nhật có $4$ góc vuông. Hình vuông còn có $4$ cạnh bằng nhau.
+Hình tròn không có góc, còn hình tam giác có $3$ cạnh. Hình chữ nhật có $4$ góc vuông. Hình vuông còn có $4$ cạnh bằng nhau.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Nhìn cả bốn hình, em thấy các hình khác nhau thế nào về cạnh và góc?
 
 :::diagram Bốn hình: hình vuông, hình chữ nhật, hình tam giác, hình tròn
 alt: Bốn hình: hình vuông, hình chữ nhật, hình tam giác và hình tròn
@@ -66,7 +66,7 @@ Hình có $3$ cạnh. Đó là tam giác.
 Hình vuông có mấy cạnh?
 
 ::hint
-Rê ngón tay theo viền. Đếm các cạnh thẳng.
+Em đưa ngón tay theo viền hình vuông, vừa đi vừa đếm các cạnh thẳng.
 
 ::solution
 Đi quanh hình đếm được $4$ cạnh bằng nhau.
@@ -76,7 +76,7 @@ Rê ngón tay theo viền. Đếm các cạnh thẳng.
 Vẽ hình có $3$ cạnh.
 
 ::hint
-Rê ngón tay theo viền. Đếm các cạnh thẳng.
+Em dùng ngón tay vẽ thử trong không khí rồi đếm lại các cạnh thẳng.
 
 ::solution
 Nối ba điểm không thẳng hàng thành tam giác.
@@ -88,7 +88,7 @@ Nối ba điểm không thẳng hàng thành tam giác.
 Bìa vở thường giống hình gì?
 
 ::hint
-Rê ngón tay theo viền. Đếm các cạnh thẳng.
+Em đưa ngón tay dọc theo mép bìa vở, rồi tìm hình có đường viền giống thế.
 
 ::solution
 Bốn góc vuông. Đó là hình chữ nhật.
@@ -98,7 +98,7 @@ Bốn góc vuông. Đó là hình chữ nhật.
 Hình nào lăn được như bánh xe?
 
 ::hint
-Rê ngón tay theo viền. Đếm các cạnh thẳng.
+Em thử đưa ngón tay theo viền từng hình. Hình nào có đường viền cong như bánh xe?
 
 ::solution
 Chọn hình tròn vì viền tròn đều.
@@ -146,7 +146,7 @@ Hình chữ nhật có mấy cạnh?
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bố mẹ gọi tên một hình.
-2. Con tìm vật có mặt giống hình ấy.
-3. Đổi vai và thử cả hình tam giác.
+1. Bố mẹ gọi tên một hình trước.
+2. Con tìm quanh nhà một đồ vật có mặt giống hình ấy.
+3. Rồi cả nhà đổi vai và thử cả hình tam giác nhé.
 :::
