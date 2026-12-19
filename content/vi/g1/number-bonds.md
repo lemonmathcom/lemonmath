@@ -16,13 +16,13 @@ young: true
 🍊 3
 :::
 
-Đĩa đầu có $2$ quả. Đĩa sau có $3$ quả. Gộp lại được $5$ quả.
+Đĩa đầu có $2$ quả cam, đĩa sau có $3$ quả. Gộp lại, em được $5$ quả cam.
 
-Tách $5$ thành $2$ và $3$. Đổi chỗ hai đĩa vẫn có $5$ quả.
+Em thử tách $5$ thành $2$ và $3$. Dù em đổi chỗ hai đĩa thì vẫn có $5$ quả cam.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Một đĩa kẹo bị che rồi. Nếu đổi chỗ hai đĩa, tổng số kẹo có thay đổi không?
 
 ![Hai đĩa, đĩa trái có ba viên kẹo và đĩa phải được phủ khăn có dấu hỏi](/assets/img/g1/g1-number-bonds-01.svg)
 

@@ -15,13 +15,13 @@ young: true
 ✏️ 5 2
 :::
 
-Start with $5$ pencils. Count on through the next box. Six, seven, eight, nine, ten!
+There are $5$ pencils in the first box. Count on as you point to each pencil in the next box. Six, seven, eight, nine, ten!
 
-After $5$ come $6,7,8,9,10$. Write a $1$ then a $0$ for ten.
+After $5$ come $6,7,8,9,10$. To write ten, write a $1$ followed by a $0$.
 
 ## Look closely 1
 
-What do you notice?
+Which numbers can you see to the right of five on the number line?
 
 :::graph The numbers from 0 to 10 in a row on a number line
 alt: A number line with the points from 0 to 10; the numbers 6, 7, 8, 9, 10 are to the right of 5

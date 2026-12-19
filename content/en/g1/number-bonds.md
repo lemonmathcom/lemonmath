@@ -16,13 +16,13 @@ young: true
 🍊 3
 :::
 
-One plate holds $2$ oranges. The other holds $3$. Together they make $5$.
+One plate holds $2$ oranges and the other holds $3$. That makes $5$ oranges in all.
 
-Split $5$ into $2$ and $3$. Swap the plates. The total stays $5$.
+You can split $5$ into $2$ and $3$. Even if you swap the plates, the total stays $5$.
 
 ## Look closely 1
 
-What do you notice?
+One plate of sweets is covered. If you swap the plates, does the total number of sweets change?
 
 ![Two plates: three candies on the left plate and a question-mark cloth over the right plate](/assets/img/g1/g1-number-bonds-01.svg)
 

@@ -16,13 +16,13 @@ young: true
 🍐 5
 :::
 
-Match each apple with a pear. There are $2$ pears left. Write $3<5$.
+Match each apple with a pear. There are $2$ pears left over, so there are fewer apples than pears. Write $3<5$.
 
-The wide end faces the larger number. We have $5>3$ and $3=3$.
+The wide end of the sign faces the larger number, as in $5>3$. When the numbers are the same, use the equals sign, as in $3=3$.
 
 ## Look closely 1
 
-What do you notice?
+Which of the two marked numbers on the number line is larger?
 
 :::graph On the number line, the number on the right is greater
 alt: A number line from 0 to 10 with 6 and 8 marked; 8 is to the right of 6

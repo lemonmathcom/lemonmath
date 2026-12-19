@@ -15,13 +15,13 @@ young: true
 ✏️ 5 2
 :::
 
-Hộp đầu có $5$ bút. Đếm tiếp hộp sau. Sáu, bảy, tám, chín, mười!
+Hộp đầu có $5$ chiếc bút. Sang hộp thứ hai, em đếm tiếp nhé. Sáu, bảy, tám, chín, mười!
 
-Sau $5$ là $6,7,8,9,10$. Số mười viết bằng chữ số $1$ rồi $0$.
+Sau $5$ là các số $6,7,8,9,10$. Để viết số mười, em viết chữ số $1$ trước, rồi đến chữ số $0$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Trên tia số, em đọc được những số nào ở bên phải số năm?
 
 :::graph Các số từ 0 đến 10 xếp thành hàng trên tia số
 alt: Tia số có các điểm từ 0 đến 10, các số 6, 7, 8, 9, 10 nằm bên phải số 5

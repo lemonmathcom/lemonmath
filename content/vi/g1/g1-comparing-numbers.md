@@ -16,13 +16,13 @@ young: true
 🍐 5
 :::
 
-Ghép mỗi quả táo với một quả lê. Còn $2$ quả lê. Em viết $3<5$.
+Em ghép mỗi quả táo với một quả lê. Còn thừa $2$ quả lê, nên táo ít hơn lê. Em viết $3<5$.
 
-Miệng rộng của dấu quay về số lớn hơn. Ta có $5>3$ và $3=3$.
+Để nhớ chiều của dấu, em nhìn xem bên nào có số lớn hơn. Miệng rộng của dấu quay về phía đó, như trong $5>3$. Khi hai số bằng nhau, em dùng dấu bằng, chẳng hạn $3=3$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Trong hai số được đánh dấu trên tia số, số nào lớn hơn?
 
 :::graph Trên tia số, số bên phải lớn hơn số bên trái
 alt: Tia số từ 0 đến 10, đánh dấu số 6 và số 8, số 8 nằm bên phải số 6
