@@ -28,6 +28,9 @@ module.exports = pick => {
       const label=pick('Đề Toán 9 Quảng Ninh · Trang ','Quảng Ninh Grade 9 · Page ')+(i+1);
       return '<figure><a href="'+path+'"><img width="'+w+'" height="'+h+'" src="'+path+'" alt="'+label+'"></a><figcaption><a href="'+path+'">'+label+'</a></figcaption></figure>';
     }).join('')}</div><div class="prose"><p class="sources"><a download href="/assets/quang-ninh-2026/toan-9-hk1.pdf">${pick('Tải đề gốc PDF · 2 trang A4','Download the original paper · 2 A4 pages')}</a></p>
+    <aside id="luyen-tap"><h2>${pick('10 đề luyện Toán 9 kèm đáp án và lời giải chi tiết','10 practice papers with worked solutions')}</h2>
+    <p>${pick('Mỗi đề gồm 12 câu trắc nghiệm và 6 câu tự luận trong 90 phút. In trang 2–21 để làm bài, tra đáp án trắc nghiệm ở trang 22 và xem lời giải từng câu từ trang 23.','Each 90-minute paper has 12 multiple-choice and 6 written questions. Print pages 2–21, check the key on page 22 and read the solutions from page 23. All papers and solutions are in Vietnamese.')}</p>
+    <p><a class="btn" download href="/assets/quang-ninh-2026/10-de-toan-9-hk1-loi-giai.pdf">${pick('Tải 10 đề và lời giải · PDF 42 trang','Download all 10 papers and solutions · 42-page PDF')}</a></p></aside>
     <h2>${pick('Lời giải tham khảo của LemonMath','Worked solutions by LemonMath')}</h2>
     <aside><details><summary>${pick('Xem đáp án 12 câu trắc nghiệm','Show all 12 multiple-choice answers')}</summary>
     <p><strong>1B · 2D · 3B · 4A · 5C · 6D · 7C · 8D · 9C · 10C · 11C · 12B</strong></p>
