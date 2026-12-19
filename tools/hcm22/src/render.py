@@ -270,6 +270,8 @@ def build(story_fn, p, path, kind):
         canv.drawString(36 * mm, 14 * mm, f'Lemonmath.com   |   Toán {g} · Đề ôn tập TP.HCM {two(p["no"])}' + (' · Lời giải' if kind == 'giai' else ''))
         canv.setFont('TNR', 9); canv.setFillColor(colors.Color(.25, .35, .32))
         canv.drawString(36 * mm, 9.5 * mm, url)
+        canv.setFont('TNR-I', 8.5)
+        canv.drawString(36 * mm, 5.5 * mm, 'Đề ôn tập do Lemonmath biên soạn, không phải đề chính thức của Sở GD&ĐT.')
         canv.setFillColor(colors.black); canv.setFont('TNR', 10)
         tot = counter.get('total', '?')
         canv.drawRightString(192 * mm, 9.5 * mm, f'Trang {n}/{tot}' + (f' – Mã đề {p["code"]}' if p['code'] and kind == 'de' else ''))
