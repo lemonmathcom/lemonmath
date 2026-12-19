@@ -5,6 +5,15 @@ const { esc } = require('./render');
 // Inline so deep links and offline visits require no further requests.
 function enhance() {
   const path = location.pathname;
+  // A short link printed on a sheet (/mo/<slug>/) where the Worker is not in front, such as the GitHub Pages backup:
+  // look it up in the same table the Worker uses (dist/mo/links.json, tools/build.js writeDocumentLinks).
+  const short = path.match(/^\/mo\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/);
+  if (short) {
+    fetch('/mo/links.json').then((res) => res.json()).then((links) => {
+      const target = Object.prototype.hasOwnProperty.call(links, short[1]) ? links[short[1]] : '';
+      if (typeof target === 'string' && /^\/[^/]/.test(target)) location.replace(target);
+    }).catch(() => {});
+  }
   const vi = /^\/vi(?:\/|$)/.test(path) || path === '/offline.html';
   const lang = vi ? 'vi' : 'en';
   document.documentElement.lang = lang;

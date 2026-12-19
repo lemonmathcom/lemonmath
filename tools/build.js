@@ -288,17 +288,19 @@ function documentLink(dir, lang, shortName) {
   return abs(alias);
 }
 
+// Short links printed on sheets (lemonmath.com/mo/<slug>/) live in one table, dist/mo/links.json, instead of one
+// redirect page each (2.633 pages on 19/12/2026, owner chose "Làm cả 1 và 2" to stay under the Workers file limit).
+// The Worker answers /mo/* from the table (site/document-links.mjs); the 404 page does the same on the GitHub Pages
+// backup. Keys never change once printed: documentLink() keeps them stable.
 function writeDocumentLinks() {
-  for (const [alias, { dir, lang }] of documentLinks) {
+  const table = {};
+  for (const [alias, { dir }] of documentLinks) {
     const target = '/' + dir + '/';
-    const folder = path.join(OUT, alias);
     if (!fs.existsSync(path.join(OUT, dir, 'index.html'))) throw new Error('Missing document link target: ' + target);
-    fs.mkdirSync(folder, { recursive: true });
-    fs.writeFileSync(path.join(folder, 'index.html'), `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
-<title>Lemonmath</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="${esc(abs(dir))}">
-<meta http-equiv="refresh" content="0;url=${esc(target)}"></head>
-<body><a href="${esc(target)}">${lang === 'vi' ? 'Mở tài liệu trên Lemonmath' : 'Open the document on Lemonmath'}</a></body></html>\n`, { flag: 'wx' });
+    table[alias.slice('mo/'.length)] = target;
   }
+  fs.mkdirSync(path.join(OUT, 'mo'), { recursive: true });
+  fs.writeFileSync(path.join(OUT, 'mo', 'links.json'), JSON.stringify(table));
 }
 const other = (lang) => (lang === 'en' ? 'vi' : 'en');
 const checkDate = Object.fromEntries(['vi', 'en'].map(lang =>

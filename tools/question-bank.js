@@ -942,6 +942,8 @@ async function prepareQuestionBank(grades) {
   return finishQuestionBank(gathered);
 }
 
+const QUESTION_PART_BYTES = 4 * 1024 * 1024;
+
 async function writeQuestionBank(out, grades, lang = 'vi', original) {
   const source = original || await prepareQuestionBank(grades);
   const bank = lang === 'en' && source.language !== 'en' ? require('./question-bank-english').localize(source) : source;
@@ -952,15 +954,25 @@ async function writeQuestionBank(out, grades, lang = 'vi', original) {
   if (Buffer.byteLength(data) <= 8 * 1024 * 1024) {
     fs.writeFileSync(path.join(assets, dataName + '.json'), data);
   } else {
+    // Parts of up to ~4 MB (about 3.000 questions), not 500 questions each: the page loads every part anyway, and
+    // 207 small parts for the two languages cost the site files under the Workers 20.000-file limit (19/12/2026).
     const { questions, ...index } = shown;
     const questionFiles = [];
-    for (let i = 0; i < questions.length; i += 500) {
-      const group = JSON.stringify(questions.slice(i, i + 500));
+    const writePart = (rows) => {
+      const group = JSON.stringify(rows);
       const digest = createHash('sha256').update(group).digest('hex').slice(0, 16);
       const filename = dataName + '-' + digest + '.json';
       fs.writeFileSync(path.join(assets, filename), group);
       questionFiles.push(filename);
+    };
+    let rows = [], bytes = 2;
+    for (const question of questions) {
+      const size = Buffer.byteLength(JSON.stringify(question)) + 1;
+      if (rows.length && bytes + size > QUESTION_PART_BYTES) { writePart(rows); rows = []; bytes = 2; }
+      rows.push(question);
+      bytes += size;
     }
+    if (rows.length) writePart(rows);
     fs.writeFileSync(path.join(assets, dataName + '.json'), JSON.stringify({ ...index, questionFiles }));
   }
   fs.copyFileSync(path.join(__dirname, 'question-bank-client.js'), path.join(assets, 'question-bank.js'));

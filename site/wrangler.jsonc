@@ -18,7 +18,8 @@
   "assets": {
     "directory": "../dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/dropbox-preview/*", "/assets/skill-video/*"],
+    // /mo/*: short links printed on sheets, answered from dist/mo/links.json (site/document-links.mjs)
+    "run_worker_first": ["/api/dropbox-preview/*", "/assets/skill-video/*", "/mo/*"],
     // /vi/lop-10 -> /vi/lop-10/ and /vi/lop-10/index.html served for /vi/lop-10/, as on GitHub Pages
     "html_handling": "auto-trailing-slash",
     // a missing page gets 404.html with status 404, as on GitHub Pages
