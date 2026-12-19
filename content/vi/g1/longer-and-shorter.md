@@ -16,13 +16,13 @@ young: true
 📎 3
 :::
 
-Xếp kẹp cùng cỡ nối sát nhau. Hai hàng bắt đầu ngang nhau. Hàng $4$ kẹp dài hơn hàng $3$ kẹp.
+Em xếp những chiếc kẹp giấy cùng cỡ nối sát nhau thành hai hàng. Khi hai hàng bắt đầu ở cùng một vạch, em sẽ thấy hàng $4$ kẹp dài hơn hàng $3$ kẹp.
 
-Đo từ vạch $0$ của thước. Xăng-ti-mét viết là cm.
+Muốn biết chiếc bút dài bao nhiêu, em đặt một đầu bút ở vạch $0$ của thước rồi đọc số ở đầu kia. Xăng-ti-mét viết tắt là cm.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Ba cây bút chì đã thẳng hàng ở đầu bên trái. Nhìn sang bên phải, em thấy bút màu nào dài nhất, bút màu nào ngắn nhất?
 
 :::diagram Ba cây bút chì đặt cùng một đầu
 alt: Ba đoạn thẳng nằm ngang có đầu bên trái thẳng hàng; đoạn trên cùng dài nhất, đoạn ở giữa ngắn nhất
@@ -42,7 +42,7 @@ label -1.2,1 "vàng"
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Đoạn thẳng bắt đầu ở vạch không. Đầu kia nằm ở vạch nào trên thước?
 
 :::graph Trên thước: đoạn thẳng từ vạch 0 đến vạch 7 dài 7 cm
 alt: Một đoạn thẳng nằm ngang trên thước, bắt đầu ở vạch 0 và kết thúc ở vạch 7
@@ -71,7 +71,7 @@ Bắt đầu ở $0$. Đọc đầu kia được $7$ cm.
 Hai que dài $4$ cm và $5$ cm. Que nào ngắn hơn?
 
 ::hint
-Cùng bắt đầu ở vạch không. Nhớ ghi đơn vị.
+Cả hai que đều được đo bằng cm. Que ngắn hơn có số đo lớn hơn hay bé hơn?
 
 ::solution
 Vì $4<5$ nên que $4$ cm ngắn hơn.
@@ -81,7 +81,7 @@ Vì $4<5$ nên que $4$ cm ngắn hơn.
 Đo từ vạch $0$ đến vạch $9$ cm.
 
 ::hint
-Cùng bắt đầu ở vạch không. Nhớ ghi đơn vị.
+Em đọc số ở đầu kia của đoạn thẳng rồi viết thêm cm sau số đo nhé.
 
 ::solution
 Đọc vạch cuối được $9$ cm.
@@ -93,7 +93,7 @@ Cùng bắt đầu ở vạch không. Nhớ ghi đơn vị.
 Hai dải dài $3$ cm và $5$ cm. Nối lại dài mấy cm?
 
 ::hint
-Cùng bắt đầu ở vạch không. Nhớ ghi đơn vị.
+Khi nối hai dải lại, em gộp độ dài của chúng. Em sẽ dùng phép tính nào?
 
 ::solution
 $3+5=8$ cm.
@@ -103,7 +103,7 @@ $3+5=8$ cm.
 Bút dài $9$ cm. Gọt mất $1$ cm. Còn dài mấy cm?
 
 ::hint
-Cùng bắt đầu ở vạch không. Nhớ ghi đơn vị.
+Sau khi gọt, bút ngắn đi. Em cần bớt bao nhiêu xăng-ti-mét từ độ dài ban đầu?
 
 ::solution
 $9-1=8$ cm.
@@ -111,8 +111,8 @@ $9-1=8$ cm.
 
 ## Tóm tắt
 
-- Đo từ vạch $0$ của thước.
-- Xăng-ti-mét viết là cm.
+- Đặt một đầu vật ở vạch $0$ của thước rồi đọc số ở đầu kia.
+- Xăng-ti-mét là đơn vị đo độ dài, viết tắt là cm.
 
 ## Em tự kiểm tra
 
@@ -157,7 +157,7 @@ $8+7=15$ (cm).
 ## Chơi cùng bố mẹ
 
 :::game
-1. Cùng đo bút chì bằng kẹp giấy.
-2. Đo lại bằng thước.
-3. Ai đoán gần đúng số xăng-ti-mét nhất?
+1. Cả nhà cùng xếp kẹp giấy nối sát nhau dọc theo chiếc bút chì.
+2. Mỗi người đoán xem bút dài mấy xăng-ti-mét.
+3. Đo lại bằng thước để xem ai đoán gần đúng nhất.
 :::

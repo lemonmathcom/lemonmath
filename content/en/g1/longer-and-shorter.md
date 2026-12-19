@@ -16,13 +16,13 @@ young: true
 📎 3
 :::
 
-Line up equal clips end to end. Start both rows together. The row of $4$ is longer than the row of $3$.
+Line up paper clips of the same size end to end in two rows. Start both rows at the same spot. Now you can see why the row of $4$ clips is longer than the row of $3$.
 
-Start at the ruler’s $0$ mark. We write cm for centimetres.
+To measure a pencil, line up one end with the $0$ mark on your ruler. Read the number at the other end. We write cm for centimetres.
 
 ## Look closely 1
 
-What do you notice?
+The pencils line up on the left. Look at their tips on the right. Which pencil is longest? Which is shortest?
 
 :::diagram Three pencils placed with one end lined up
 alt: Three horizontal line segments with their left ends lined up; the top one is the longest and the middle one is the shortest
@@ -42,7 +42,7 @@ label -1.2,1 "yellow"
 
 ## Look closely 2
 
-What do you notice?
+The line starts at zero. Which mark does it reach at the other end?
 
 :::graph On the ruler: the line segment from the 0 mark to the 7 mark is 7 cm long
 alt: A horizontal line segment on a ruler, starting at the 0 mark and ending at the 7 mark
@@ -71,7 +71,7 @@ Start at $0$. Read $7$ cm at the other end.
 Sticks measure $4$ cm and $5$ cm. Which is shorter?
 
 ::hint
-Start at zero. Remember the unit.
+Both lengths are in centimetres. Does the shorter stick have the larger or the smaller number?
 
 ::solution
 Since $4<5$, the $4$ cm stick is shorter.
@@ -81,7 +81,7 @@ Since $4<5$, the $4$ cm stick is shorter.
 Measure from $0$ to $9$ cm.
 
 ::hint
-Start at zero. Remember the unit.
+Read the mark at the far end of the line and write cm after the number.
 
 ::solution
 Read $9$ cm at the end.
@@ -93,7 +93,7 @@ Read $9$ cm at the end.
 Join strips of $3$ cm and $5$ cm. Find the length.
 
 ::hint
-Start at zero. Remember the unit.
+Joining the strips puts their lengths together. Which operation does that suggest?
 
 ::solution
 $3+5=8$ cm.
@@ -103,7 +103,7 @@ $3+5=8$ cm.
 A pencil measures $9$ cm. Sharpen away $1$ cm. What remains?
 
 ::hint
-Start at zero. Remember the unit.
+Sharpening makes the pencil shorter. How much length do you need to take away?
 
 ::solution
 $9-1=8$ cm.
@@ -111,8 +111,8 @@ $9-1=8$ cm.
 
 ## Summary
 
-- Start at the ruler’s $0$ mark.
-- We write cm for centimetres.
+- Line up one end with the $0$ mark and read the number at the other end.
+- We write cm for centimetres, a unit of length.
 
 ## Check yourself
 
@@ -157,7 +157,7 @@ $8+7=15$ (cm).
 ## Play with your family
 
 :::game
-1. Measure a pencil with clips.
-2. Measure again with a ruler.
-3. Who guessed closest in centimetres?
+1. Line up paper clips end to end alongside a pencil.
+2. Take turns guessing how many centimetres long the pencil is.
+3. Measure it with a ruler to see whose guess came closest.
 :::
