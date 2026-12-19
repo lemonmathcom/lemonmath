@@ -1,0 +1,12 @@
+{
+  "grade": 12,
+  "code": "ĐIỀN MÃ ĐỀ 4 CHỮ SỐ",
+  "count": 22,
+  "updated": "2026-12-22T00:00:00+07:00",
+  "sourceChecked": false,
+  "keyCompared": false,
+  "links": ["https://ĐIỀN-ĐỊA-CHỈ-NGUỒN-ĐỀ"],
+  "questions": [
+    {"label": "Câu 1", "question": "ĐIỀN ĐỀ CÂU 1 (gõ lại nguyên văn, công thức viết bằng kí hiệu Unicode như trên các đề ôn)", "answer": "ĐIỀN", "recheck": "ĐIỀN (lần giải thứ hai, làm độc lập)", "solution": "ĐIỀN lời giải chi tiết", "checked": false}
+  ]
+}
