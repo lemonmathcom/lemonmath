@@ -23,26 +23,45 @@ module.exports = pick => {
     title:pick('Đề Toán lớp 9 cuối học kỳ I Quảng Ninh 2026–2027','Quảng Ninh Grade 9 maths · Term 1 exam 2026–2027'),
     lead:pick('Trong 90 phút, học sinh làm 12 câu trắc nghiệm (3 điểm) và 6 câu tự luận (7 điểm). Cùng LemonMath xem bảng phân bổ điểm và cách xử lý các câu về căn thức, tiếp tuyến và chi phí vật liệu.',
       'The 90-minute paper has 12 multiple-choice questions worth 3 marks and 6 written questions worth 7. Review the mark breakdown and tips for radicals, tangents and material costs.'),
-    body:'<div class="prose">'+pick(
-      '<p>Sở GD&amp;ĐT Quảng Ninh · Toán 9 · Chương trình GDPT 2018. Thời gian làm bài không kể thời gian phát đề.</p><h2>Bảng phân bổ kiến thức và điểm số</h2>',
-      '<p>Quảng Ninh Department of Education and Training · Grade 9 · 2018 curriculum. Distribution time is excluded.</p><h2>Topics and marks</h2>')+table+
-    pick(`<h2>Những câu dễ mất điểm</h2>
-    <h3>Trắc nghiệm 3, 4 và 6 · Khi nào cần dấu giá trị tuyệt đối?</h3>
-    <p>9 có hai căn bậc hai là 3 và −3, nhưng căn bậc hai số học của 9 chỉ là 3. Ở câu 6, với b ≥ 0, ta có √(a²b) = |a|√b. Nếu bỏ dấu giá trị tuyệt đối, hãy thử thay a = −2 và b = 9. Vế trái bằng 6, còn a√b bằng −6.</p>
-    <h3>Tự luận 2 · Từ hóa học đến cước taxi</h3>
-    <p>Ở câu 2a, đặt xH₂O₂ → yH₂O + O₂. Bảo toàn số nguyên tử hiđro và oxi cho ta 2x = 2y và 2x = y + 2. Suy ra x = y = 2. Phương trình cân bằng là <strong>2H₂O₂ → 2H₂O + O₂</strong>.</p>
-    <p>Ở câu 2b, hãy viết chi phí theo quãng đường rồi đặt điều kiện tổng cước không vượt quá số tiền có sẵn. Thay quãng đường vừa tìm được vào biểu giá để kiểm tra.</p>
-    <h3>Tự luận 5b · Chứng minh BC ⟂ ID</h3>
-    <p>Hãy đánh dấu các đoạn tiếp tuyến bằng nhau xuất phát từ cùng một điểm. Dùng tam giác đồng dạng để suy ra AC · BD = R². Từ đó, so sánh tỉ số các cạnh của hai tam giác vuông ABC và BDI để tìm hai góc phụ nhau.</p>
-    <h3>Tự luận 6 · Tính chi phí làm khuôn cửa thép</h3>
-    <p>Tách khung cửa thành các đoạn thẳng và cung tròn. Đổi các độ dài về cùng đơn vị với đơn giá thép, cộng chiều dài các phần rồi nhân với đơn giá. Chỉ làm tròn ở bước cuối.</p>
-    <aside><h2>Gợi ý ôn tập</h2><p>Nếu đặt mục tiêu 7–8 điểm, hãy luyện chắc phần trắc nghiệm và bốn câu tự luận đầu. Các câu này chiếm 8 điểm. Để hướng tới 9–10 điểm, hãy dành thời gian cho câu 5b và kiểm tra lại đơn vị ở câu 6.</p></aside>`,
-    `<h2>Where marks can slip away</h2>
-    <h3>Multiple choice 3, 4 and 6 · Square roots</h3><p>Both 3 and −3 square to 9, but √9 is 3. For b ≥ 0, √(a²b) = |a|√b. Try a = −2 and b = 9. The radical gives 6, while a√b gives −6.</p>
-    <h3>Written question 2 · Chemistry and fares</h3><p>Write xH₂O₂ → yH₂O + O₂. Counting hydrogen and oxygen atoms gives 2x = 2y and 2x = y + 2, so x = y = 2. For the taxi problem, express the fare in terms of distance, set it at or below the budget and check your distance against the tariff.</p>
-    <h3>Question 5b · Proving BC ⟂ ID</h3><p>Mark equal tangent lengths from each external point. Use similar triangles to obtain AC · BD = R². Compare side ratios in right triangles ABC and BDI to find complementary angles.</p>
-    <h3>Question 6 · Steel frame costs</h3><p>Separate straight segments from arcs. Convert lengths to the unit used in the price, add them and multiply by the unit price. Round only at the end.</p>
-    <aside><h2>Study plan</h2><p>The multiple-choice section and the first four written questions total 8 marks. For a score of 9 or 10, allow time for 5b and check the units in question 6.</p></aside>`)+
-    '<p><a href="../">← News</a></p></div>'
+    body:`<div class="exam-shots">${[[1086,1448],[1100,1556]].map(([w,h],i)=>{
+      const path='/assets/quang-ninh-2026/trang-'+(i+1)+'.jpg';
+      const label=pick('Đề Toán 9 Quảng Ninh · Trang ','Quảng Ninh Grade 9 · Page ')+(i+1);
+      return '<figure><a href="'+path+'"><img width="'+w+'" height="'+h+'" src="'+path+'" alt="'+label+'"></a><figcaption><a href="'+path+'">'+label+'</a></figcaption></figure>';
+    }).join('')}</div><div class="prose"><p class="sources"><a download href="/assets/quang-ninh-2026/toan-9-hk1.pdf">${pick('Tải đề gốc PDF · 2 trang A4','Download the original paper · 2 A4 pages')}</a></p>
+    <h2>${pick('Lời giải tham khảo của LemonMath','Worked solutions by LemonMath')}</h2>
+    <aside><details><summary>${pick('Xem đáp án 12 câu trắc nghiệm','Show all 12 multiple-choice answers')}</summary>
+    <p><strong>1B · 2D · 3B · 4A · 5C · 6D · 7C · 8D · 9C · 10C · 11C · 12B</strong></p>
+    ${pick('<p>16 có hai căn bậc hai là −4 và 4. Căn bậc hai số học của 7 là √7. Ở câu 6, √(a²b) = |a|√b vì b ≥ 0. Câu 8 yêu cầu chọn khẳng định sai. Ta có cot C = AC/AB = 3/4 nên chọn D.</p>',
+    '<p>16 has two square roots, −4 and 4. The principal square root of 7 is √7. In question 6, √(a²b) = |a|√b for b ≥ 0. Question 8 asks for the false statement. Since cot C = AC/AB = 3/4, choose D.</p>')}</details></aside>
+    <aside><details><summary>${pick('Xem lời giải 6 câu tự luận','Show solutions to the six written questions')}</summary>
+    ${pick(`<h3>Câu 1 · Phương trình và bất phương trình</h3>
+    <p>a) Tích bằng 0 khi x − 2 = 0 hoặc 3x + 1 = 0. Vậy x = 2 hoặc x = −1/3.</p>
+    <p>b) 3x + 2 ≥ 5x − 3 tương đương 2x ≤ 5, tức x ≤ 5/2.</p>
+    <p>c) Có, vì 3 × (−1) + 2 × 2 = 1.</p>
+    <h3>Câu 2 · Cân bằng phản ứng và tính cước taxi</h3>
+    <p>a) Trong xH₂O₂ → 2H₂O + yO₂, bảo toàn hiđro cho 2x = 4. Bảo toàn oxi cho 2x = 2 + 2y. Vậy <strong>x = 2, y = 1</strong>.</p>
+    <p>b) Sau 2 km đầu, An còn 200 000 − 29 000 = 171 000 đồng. Số tiền này đủ đi thêm 13 km với giá 169 000 đồng. Đi thêm 14 km sẽ tốn 182 000 đồng. Vậy An đi được tối đa <strong>15 km</strong>.</p>
+    <h3>Câu 3 · Rút gọn căn thức</h3>
+    <p>a) A = 5√2 + 3√2 = 8√2.</p>
+    <p>b) Với x &gt; 0 và x ≠ 4, quy đồng hai phân thức trong ngoặc rồi nhân với nghịch đảo của số chia. Ta được B = [2√x/(x − 4)] × [(√x − 2)/√x] = <strong>2/(√x + 2)</strong>.</p>
+    <h3>Câu 4 · Hình chiếu trên cạnh huyền</h3>
+    <p>cos B = AB/BC = 6/10 = 3/5. Trong tam giác ABH vuông tại H, BH = AB × cos B = 3,6 cm.</p>
+    <h3>Câu 5 · Tiếp tuyến và đường vuông góc</h3>
+    <p>a) Vì OA nằm trên AB nên OA ⟂ AC. Đường thẳng AC đi qua A và vuông góc với bán kính OA nên là tiếp tuyến tại A.</p>
+    <p>b) CA = CM do hai tiếp tuyến cùng xuất phát từ C. Lại có OA = OM nên C và O cùng thuộc đường trung trực của AM. Vậy OC là đường trung trực của AM.</p>
+    <p>Do OD ∥ AM nên OD ⟂ OC. Lại có BD ⟂ AB. Hai tam giác vuông OAC và DBO đồng dạng vì ∠AOC = ∠BDO (các cạnh tương ứng vuông góc). Suy ra AC · BD = OA · OB.</p>
+    <p>Vì AB = 2OA và BI = OB/2 nên AC · BD = AB · BI. Do đó AB/BD = AC/BI. Hai tam giác vuông BAC và DBI đồng dạng theo cạnh – góc – cạnh. Suy ra ∠ABC = ∠BDI. Vì AB ⟂ BD và C, D cùng phía đối với AB nên <strong>BC ⟂ ID</strong>.</p>
+    <h3>Câu 6 · Chi phí làm khuôn cửa</h3>
+    <p>Khung vuông dài 4 × 0,8 = 3,2 m. Bốn cung tròn ghép thành một đường tròn bán kính 0,4 m, dài 2 × 3,14 × 0,4 = 2,512 m. Tiền thép là (3,2 + 2,512) × 320 000 = 1 827 840 đồng. Làm tròn đến hàng nghìn được <strong>1 828 000 đồng</strong>.</p>`,
+    `<p><strong>1.</strong> Set each factor to zero to obtain x = 2 or −1/3. The inequality reduces to 2x ≤ 5, so x ≤ 5/2. The pair works because 3(−1) + 2(2) = 1.</p>
+    <p><strong>2.</strong> In xH₂O₂ → 2H₂O + yO₂, counting atoms gives 2x = 4 and 2x = 2 + 2y, so x = 2 and y = 1. After the first 2 km, 171,000 VND covers 13 more whole kilometres at 13,000 VND each. The maximum is 15 km.</p>
+    <p><strong>3.</strong> A = 5√2 + 3√2 = 8√2. For x &gt; 0 and x ≠ 4, B = [2√x/(x − 4)] × [(√x − 2)/√x] = 2/(√x + 2).</p>
+    <p><strong>4.</strong> cos B = AB/BC = 3/5, so BH = AB cos B = 3.6 cm.</p>
+    <p><strong>5.</strong> AC is tangent at A because OA ⟂ AC. Since CA = CM and OA = OM, OC is the perpendicular bisector of AM. Thus OD ⟂ OC. Right triangles OAC and DBO are similar since ∠AOC = ∠BDO. Hence AC · BD = OA · OB = AB · BI. Now AB/BD = AC/BI, so triangles BAC and DBI are similar by SAS. Since ∠ABC = ∠BDI and AB ⟂ BD with C and D on the same side of AB, BC ⟂ ID.</p>
+    <p><strong>6.</strong> The four arcs form a circle of radius 0.4 m. The steel costs (4 × 0.8 + 2 × 3.14 × 0.4) × 320,000 = 1,827,840 VND, or 1,828,000 VND to the nearest thousand.</p>`)}
+    </details></aside>
+    <h2>${pick('Bảng phân bổ kiến thức và điểm số','Topics and marks')}</h2>${table}
+    <p>${pick('Phần trắc nghiệm và bốn câu tự luận đầu chiếm 8 điểm. Để hướng tới 9–10 điểm, hãy dành thời gian cho câu 5b và kiểm tra đơn vị ở câu 6.','The multiple-choice section and the first four written questions total 8 marks. Allow time for 5b and check units in question 6.')}</p>
+    <p><a href="../">← News</a></p></div>`
   };
 };

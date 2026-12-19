@@ -44,6 +44,10 @@ test('Exam News has 21 paired articles with practice, sources and working links'
       assert(pages.get(d.slice(0,d.lastIndexOf('/'))).body.includes('href="'+d.split('/').pop()+'/"'));
     }
     for(const [,href] of p.body.matchAll(/href="([^"]+)"/g)){
+      if(qn && href.startsWith('/assets/quang-ninh-2026/')){
+        assert(require('node:fs').existsSync(__dirname+'/../..'+href));
+        continue;
+      }
       if(href.startsWith('/vi/on-hk1/'))continue;
       const u = new URL(href,'https://lemonmath.com/'+d+'/');
       const page=pages.get(u.pathname.slice(1,-1));
