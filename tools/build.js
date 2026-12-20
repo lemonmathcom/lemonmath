@@ -1087,19 +1087,16 @@ function homePage(lang) {
     '<p class="hm-small hm-change"><button type="button" class="hm-link" data-act="grade">' + esc(M.changeGrade) + '</button> · <button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div>' +
     '<div data-step="teacher" hidden><p class="hm-q">' + esc(M.teacherIntro) + '</p><p class="hm-teach">' + meTeach.map(([dir, name, hash]) => '<a href="' + relDir(d, dir) + hash + '">' + esc(name) + '</a>').join('') + '</p>' +
     '<p class="hm-small"><button type="button" class="hm-link" data-act="role">' + esc(M.changeRole) + '</button></p></div></div>';
-  const body = '<div class="hero home-start"><div class="hero-text">' +
-    '<h1 class="sr">' + esc(T.h1) + '</h1><span class="home-title" aria-hidden="true">' + mascot({ cls: 'home-lemon', mood: 'wow' }) +
-    // UX2 TC1–TC2 (17/12/2026): say what the site is on the first screen, and bring back the slogan in small print
-    '<span class="home-name"><span class="home-wordmark">Lemonmath</span><span class="home-tag">' + esc(T.homeTag) + '</span><span class="home-slogan">' + esc(T.slogan) + '</span></span></span>' +
+  // Đầu trang chủ thật gọn (20/12/2026, owner: "cả trang đầu chỉ nên để biểu tượng quả Chanh, các mục Học sinh, Giáo viên,
+  // Phụ huynh và các lớp"; no grade chosen in advance, no "Dạy và học Toán lớp 1–12", no slogan, no "Chào bạn" card).
+  // The "Bạn là…" card (meCard, assets/home-me.js) is no longer put on the page; the grade pages keep "Hôm nay học gì?".
+  const body = '<div class="home-start home-simple">' +
+    '<h1 class="sr">' + esc(T.h1) + '</h1>' + mascot({ cls: 'home-lemon', mood: 'wow' }) +
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
-    audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav>' + meCard + '</div>' +
+    audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
-    ['primary', 'middle', 'high'].map(levelBlock).join('\n') +
-    '<button type="button" class="hm-all" hidden>' + esc(M.allGrades) + '</button>' +
-    '<p class="home-progress">' + esc(T.gradeProgress) + '</p></section></div>\n' +
-    // the card's script runs here, before the first paint, so the card and the grade list do not move later (16/12/2026)
-    '<script>' + HOME_ME_JS + '</script>\n' +
+    ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
     // "Mới" (20/12/2026, owner: "chỉnh sửa giao diện bắt đầu trang"): the exam links and the news link sit in one small box
     // instead of two centred lines of underlined text (one written with an inline style)

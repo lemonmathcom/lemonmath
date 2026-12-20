@@ -2401,28 +2401,28 @@ body:has(.print-lesson) .foot-print { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .foot-col > summary::after { transition: none; } }
 
-/* ---------- Đầu trang chủ gọn (20/12/2026, chủ dự án: "chỉnh sửa giao diện bắt đầu trang") ----------
- * Both columns start at the same top line (before: the grade box floated half-way down beside the card); the mascot, the
- * site's words and the card line up on the left; on phones the card is as wide as the grade box under it, and the mascot is
- * smaller because the top bar already shows it. The exam and news links sit in one small "Mới trên Lemonmath" box. */
-.home-start { align-items: start; }
-.home-start .home-title { justify-content: flex-start; }
-.home-start .home-lemon { width: 92px; }
-.home-start .home-me { margin-top: 12px; }
-.home-new { margin: 22px 0 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+/* ---------- Đầu trang chủ thật gọn (20/12/2026, chủ dự án: "cả trang đầu chỉ nên để biểu tượng quả Chanh, các mục Học sinh,
+ * Giáo viên, Phụ huynh và các lớp để gọn nhẹ và dễ hiểu dễ dùng") ----------
+ * One column: the lemon, three buttons in one row, then every grade from 1 to 12 with none chosen in advance (no "Chào bạn"
+ * card, no site description, no slogan, no % badges). The exam and news links sit below in one small "Mới trên Lemonmath" box. */
+.home-simple { max-width: 760px; margin: 0 auto; padding: 10px 0 0; }
+.home-simple .home-lemon { display: block; width: 120px; height: auto; margin: 0 auto 14px; }
+.home-simple .home-audiences { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
+.home-simple .home-audiences a { justify-content: center; min-height: 64px; padding: 10px 8px; font-size: 1.3rem; text-align: center; }
+.home-simple .home-audiences b { display: none; }
+.home-simple .home-grades h2 { text-align: center; }
+.home-simple .gbadge { display: none; }
+.home-new { max-width: 760px; margin: 22px auto 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
 .home-new h2 { margin: 0 0 6px; font-size: 1rem; color: var(--muted); }
 .home-new ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .home-new li { display: flex; gap: 8px; line-height: 1.5; }
 .home-new a { font-weight: 700; }
-.home-new + .home-quick { margin-top: 16px; }
-@media (max-width: 880px) {
-  .home-start .hero-text { justify-content: flex-start; }
-  .home-start .home-title { flex: 1 1 100%; width: auto; }
-  .home-start .home-me { flex: 1 1 100%; min-width: 0; margin-top: 4px; }
-}
-@media screen and (max-width: 760px) {
-  .home-start .home-title { flex-direction: row; justify-content: flex-start; gap: 10px; }
-  .home-start .home-lemon { width: 48px; }
+.home-new + .home-quick { margin-top: 18px; }
+@media screen and (max-width: 520px) {
+  .home-simple { padding-top: 4px; }
+  .home-simple .home-lemon { width: 80px; margin-bottom: 10px; }
+  .home-simple .home-audiences { gap: 8px; margin-bottom: 14px; }
+  .home-simple .home-audiences a { min-height: 52px; padding: 8px 4px; font-size: 1.05rem; border-radius: 14px; }
   .home-new { margin-top: 16px; padding: 12px 14px; }
   .home-new li { font-size: .95rem; }
 }
