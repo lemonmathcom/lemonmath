@@ -78805,6 +78805,327 @@
    "answer": "B",
    "solution": "Số $7$ là số nguyên tố vì chỉ có hai ước là $1$ và $7$. Các số $9, 15, 21$ là hợp số.",
    "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nào sau đây bằng phân số $\\dfrac{-3}{10}$?",
+   "options": [
+    "$\\dfrac{6}{20}$",
+    "$\\dfrac{-10}{3}$",
+    "$\\dfrac{10}{3}$",
+    "$\\dfrac{-6}{20}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{-3}{10} = \\dfrac{-3 \\cdot 2}{10 \\cdot 2} = \\dfrac{-6}{20}$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Số đối của phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số $\\dfrac{-6}{11}$ là số nào?",
+   "options": [
+    "$\\dfrac{6}{11}$",
+    "$\\dfrac{11}{6}$",
+    "$\\dfrac{-11}{6}$",
+    "$\\dfrac{-6}{11}$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của phân số $\\dfrac{-6}{11}$ là $-\\left(\\dfrac{-6}{11}\\right) = \\dfrac{6}{11}$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tích phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $f(x)$ liên tục trên $[1;2]$ và có một nguyên hàm là $F(x)$. Công thức nào sau đây luôn đúng?",
+   "options": [
+    "$\\int_{1}^{2} f(x)\\,dx = F(2) - F(1)$",
+    "$\\int_{1}^{2} f(x)\\,dx = F(1) - F(2)$",
+    "$\\int_{1}^{2} f(x)\\,dx = F(2) + F(1)$",
+    "$\\int_{1}^{2} f(x)\\,dx = -F(2) - F(1)$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa tích phân, nếu $F(x)$ là nguyên hàm của $f(x)$ trên $[1;2]$ thì $\\int_{1}^{2} f(x)\\,dx = F(2) - F(1)$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g12/sphere-equation",
+   "skill": "Phương trình mặt cầu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt cầu $(S): x^2 + (y-1)^2 + z^2 = 9$. Điểm nào sau đây nằm trong mặt cầu $(S)$",
+   "options": [
+    "$P(1;2;3)$",
+    "$Q(3;1;1)$",
+    "$M(0;4;0)$",
+    "$N(2;1;2)$"
+   ],
+   "answer": "D",
+   "solution": "Mặt cầu có tâm $I(0;1;0)$ và bán kính $R=3$. Điểm $X$ nằm trong mặt cầu khi $IX^2<9$. Ta có $IP^2=11$, $IQ^2=10$, $IM^2=9$ và $IN^2=8$. Vậy chỉ có $N$ nằm trong mặt cầu.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tích phân",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết $\\int_{1}^{2} \\left(3x^2 + \\dfrac{2}{x^2}\\right)\\,dx = a + b\\ln 2$, với $a, b$ là số tự nhiên. Tính tổng $a + b$.",
+   "options": [],
+   "answer": "8",
+   "solution": "Ta có $\\int_{1}^{2} (3x^2 + 2x^{-2}) dx = [x^3 - 2x^{-1}]_1^2 = (2^3 - 2/2) - (1^3 - 2/1) = (8-1) - (1-2) = 7 - (-1) = 8$. Biểu thức dạng $a + b\\ln 2$ với $a=8, b=0$. Tổng $a+b = 8+0 = 8$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ước chung lớn nhất của $18$ và $60$ là bao nhiêu?",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "30"
+   ],
+   "answer": "A",
+   "solution": "Ta có $18=2\\cdot3^2$ và $60=2^2\\cdot3\\cdot5$. Ước chung lớn nhất là $2\\cdot3=6$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Giá trị phân số của một số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giả sử nước chiếm khoảng $\\dfrac{70}{100}$ khối lượng cơ thể Hậu. Hậu nặng $50\\text{ kg}$. Khối lượng nước trong cơ thể Hậu xấp xỉ bao nhiêu?",
+   "options": [
+    "$35\\text{ kg}$",
+    "$350\\text{ kg}$",
+    "$71\\text{ kg}$",
+    "$3500\\text{ kg}$"
+   ],
+   "answer": "A",
+   "solution": "Khối lượng nước có trong cơ thể Hậu là $50 \\cdot \\dfrac{70}{100} = 35\\text{ (kg)}$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g12/plane-equation",
+   "skill": "Mặt phẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho mặt phẳng $(P): \\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{4} = 1$. Điểm nào sau đây không thuộc mặt phẳng $(P)$?",
+   "options": [
+    "$M(2;0;0)$",
+    "$N(0;3;0)$",
+    "$Q(2;3;4)$",
+    "$P(0;0;4)$"
+   ],
+   "answer": "C",
+   "solution": "Thay tọa độ của $M,N,Q,P$ vào vế trái, ta lần lượt được $1,1,3,1$. Chỉ có $Q$ không thỏa mãn phương trình mặt phẳng.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g12/angle-formulas-space",
+   "skill": "Góc trong không gian",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho hai đường thẳng lần lượt có phương trình $d_1: \\dfrac{x-3}{-1} = \\dfrac{y-3}{-2} = \\dfrac{z+1}{1}$ và $d_2: \\begin{cases} x = 2 + t \\\\ y = 5 - t \\\\ z = 2t \\end{cases}$. Góc hợp bởi $d_1, d_2$ bằng",
+   "options": [
+    "$90^\\circ$",
+    "$30^\\circ$",
+    "$120^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Đường thẳng $d_1$ có vectơ chỉ phương $\\vec{u}_1 = (-1, -2, 1)$. Đường thẳng $d_2$ có vectơ chỉ phương $\\vec{u}_2 = (1, -1, 2)$. Gọi $\\alpha$ là góc giữa hai đường thẳng $d_1$ và $d_2$. Ta có $\\cos \\alpha = \\dfrac{|\\vec{u}_1 \\cdot \\vec{u}_2|}{|\\vec{u}_1| \\cdot |\\vec{u}_2|} = \\dfrac{|(-1)(1) + (-2)(-1) + (1)(2)|}{\\sqrt{(-1)^2 + (-2)^2 + 1^2} \\cdot \\sqrt{1^2 + (-1)^2 + 2^2}} = \\dfrac{|-1 + 2 + 2|}{\\sqrt{6} \\cdot \\sqrt{6}} = \\dfrac{3}{6} = \\dfrac{1}{2}$. Do đó $\\alpha = 60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g12/integral-applications",
+   "skill": "Ứng dụng tích phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[0;2]$. Diện tích giới hạn bởi đồ thị hàm số $y = f(x)$, trục hoành và hai đường thẳng $x = 0, x = 2$ được tính bởi công thức",
+   "options": [
+    "$\\int_{0}^{2} f^2(x)\\,dx$",
+    "$\\pi \\int_{0}^{2} f^2(x)\\,dx$",
+    "$\\int_{0}^{2} |f(x)|\\,dx$",
+    "$\\int_{0}^{2} f(x)\\,dx$"
+   ],
+   "answer": "C",
+   "solution": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = f(x)$, trục hoành và hai đường thẳng $x = 0, x = 2$ là $S = \\int_{0}^{2} |f(x)|\\,dx$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g12/plane-equation",
+   "skill": "Mặt phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho mặt phẳng $(P): 6x + 8y + 10z - 4 = 0$. Mặt phẳng nào sau đây song song với $(P)$?",
+   "options": [
+    "$3x + 4y + 5z - 2 = 0$",
+    "$-6x - 8y + 10z + 1 = 0$",
+    "$3x + 4y - 5z + 1 = 0$",
+    "$3x + 4y + 5z - 1 = 0$"
+   ],
+   "answer": "D",
+   "solution": "Mặt phẳng $(P): 6x + 8y + 10z - 4 = 0$ có thể viết lại thành $3x + 4y + 5z - 2 = 0$.\nMặt phẳng song song với $(P)$ phải có dạng $3x + 4y + 5z + D = 0$ với $D \\neq -2$.\nXét phương án $3x + 4y + 5z - 1 = 0$, ta thấy thỏa mãn điều kiện.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g12/antiderivatives",
+   "skill": "Định nghĩa nguyên hàm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số $f(x)$ xác định trên một khoảng $K$, $C$ là hằng số khác không. Hàm số $F(x)$ là một nguyên hàm của hàm số $f(x)$ trên $K$ nếu:",
+   "options": [
+    "$f'(x) = F(x), \\forall x \\in K$",
+    "$F'(x) = f(x), \\forall x \\in K$",
+    "$F'(x) = f(x) + C, \\forall x \\in K$",
+    "$f'(x) = F(x) + C, \\forall x \\in K$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa nguyên hàm, hàm số $F(x)$ là một nguyên hàm của hàm số $f(x)$ trên khoảng $K$ nếu $F'(x) = f(x)$ với mọi $x$ thuộc $K$.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tính chất tích phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $f(x)$ liên tục trên $[2;5]$ và có một nguyên hàm là $F(x)$. Tính $\\int_2^5 f(x)\\,dx$.",
+   "options": [
+    "$F(2) + F(5)$",
+    "$f(5) - f(2)$",
+    "$F(5) - F(2)$",
+    "$F(2) - F(5)$"
+   ],
+   "answer": "C",
+   "solution": "Theo định lý Newton-Leibniz, $\\int_{a}^{b} f(x) dx = F(b) - F(a)$. Do đó $\\int_{2}^{5} f(x) dx = F(5) - F(2)$.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g12/line-equation-space",
+   "skill": "Phương trình tham số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, phương trình nào sau đây là phương trình tham số của đường thẳng $d$ qua điểm $M(-2; 3; 1)$ và có véctơ chỉ phương $\\vec{a} = (1; -2; 2)$?",
+   "options": [
+    "$\\begin{cases} x = 2 + t \\\\ y = -3 - 2t \\\\ z = -1 + 2t \\end{cases}$",
+    "$\\begin{cases} x = 1 + 2t \\\\ y = -2 - 3t \\\\ z = 2 - t \\end{cases}$",
+    "$\\begin{cases} x = 1 - 2t \\\\ y = -2 - 3t \\\\ z = 2 + t \\end{cases}$",
+    "$\\begin{cases} x = -2 + t \\\\ y = 3 - 2t \\\\ z = 1 + 2t \\end{cases}$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình tham số của đường thẳng đi qua $M(x_0; y_0; z_0)$ và có vectơ chỉ phương $\\vec{u} = (a; b; c)$ là $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$. Thay số ta được $\\begin{cases} x = -2 + t \\\\ y = 3 - 2t \\\\ z = 1 + 2t \\end{cases}$.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g12/integral-applications",
+   "skill": "Ứng dụng tích phân",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xe mô tô đang chạy với vận tốc $20 \\text{ m/s}$ thì tài xế giảm ga và kéo phanh. Từ thời điểm đó, xe chuyển động chậm dần đều với vận tốc được mô tả bởi phương trình $v(t) = -4t + 20$ (m/s), trong đó thời gian $t$ được tính bằng giây. Hỏi từ lúc giảm ga và kéo phanh đến khi dừng hẳn, mô tô di chuyển được quãng đường bao nhiêu mét?",
+   "options": [],
+   "answer": "50",
+   "solution": "Xe dừng hẳn khi $v(t) = 0 \\Leftrightarrow -4t + 20 = 0 \\Leftrightarrow t = 5$ (s).\nQuãng đường xe đi được là $S = \\int_{0}^{5} (-4t + 20) dt = [-2t^2 + 20t]_0^5 = -2(25) + 20(5) = -50 + 100 = 50$ (m).",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-19",
+   "type": "sa",
+   "title": "Câu 19",
+   "lesson": "g12/plane-equation",
+   "skill": "Ứng dụng hình học",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Trong hệ tọa độ $Oxyz$ với đơn vị mét, mặt tiền tòa nhà thuộc mặt phẳng thẳng đứng $(P)$ đi qua $C(-50;-45;0)$ và $D(-20;-60;0)$. Một drone bay từ $O$ tới $A(-30;-30;40)$ rồi bay vuông góc với $(P)$ tới điểm giao hàng $B$ trên mặt phẳng đó. Tính $OB$ theo mét, làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "75,5",
+   "solution": "Mặt phẳng thẳng đứng qua hai điểm đã cho có phương trình $x+2y+140=0$. Đường thẳng qua $A$ vuông góc với mặt phẳng có dạng $(x;y;z)=(-30;-30;40)+t(1;2;0)$. Thay vào phương trình mặt phẳng được $50+5t=0$, nên $t=-10$ và $B(-40;-50;40)$. Vậy $OB=\\sqrt{40^2+50^2+40^2}=\\sqrt{5700}\\approx75{,}5$ m.",
+   "variant": false
   }
  ]
 }
