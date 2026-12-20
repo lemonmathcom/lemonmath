@@ -565,6 +565,21 @@
    "grade": 9,
    "title": "KIỂM TRA GIỮA HỌC KÌ I TOÁN 9 NĂM HỌC 2025 – 2026 – TRƯỜNG THCS PHẠM HUY THÔNG – ÂN THI – HƯNG YÊN",
    "href": ""
+  },
+  "7fh27i": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II MÔN TOÁN 8 - TRƯỜNG THCS BÍCH HOÀ - NĂM HỌC 2024-2025",
+   "href": ""
+  },
+  "m2qazy": {
+   "grade": 9,
+   "title": "ĐỀ KIỂM TRA GIỮA KỲ II, NĂM HỌC 2025-2026 MÔN: TOÁN – LỚP 9 – TRƯỜNG THCS HUỲNH THÚC KHÁNG",
+   "href": ""
+  },
+  "nfjisi": {
+   "grade": 9,
+   "title": "MA TRẬN, BẢN ĐẶC TẢ, ĐỀ KIỂM TRA GIỮA HỌC KÌ I LỚP 9 (CTST)",
+   "href": ""
   }
  },
  "questions": [
@@ -57411,6 +57426,1802 @@
    ],
    "answer": "A",
    "solution": "Biểu thức $\\dfrac{1}{\\sqrt{3-x}}$ có nghĩa khi $3-x > 0 \\Leftrightarrow x < 3$.",
+   "variant": false
+  },
+  {
+   "code": "2gug2q",
+   "anchor": "2gug2q-002-14",
+   "type": "tf",
+   "title": "Câu 14",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình vuông",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hình vuông $ABCD$ có $AB = 30 \\text{cm}$. Xét tính đúng/sai của các khẳng định sau",
+   "options": [
+    "Các góc của hình vuông bằng nhau và bằng 90 độ.",
+    "Độ dài $AC$ lớn hơn $BD$.",
+    "$BC = 20 \\text{cm}$.",
+    "Biết hình vuông $ABCD$ trên được ghép bởi 4 hình vuông nhỏ bằng nhau (sao cho không có hình nào xếp chồng lên nhau). Cạnh hình vuông nhỏ có độ dài là 15dm."
+   ],
+   "answer": "TFFF",
+   "solution": "a) Đúng, các góc hình vuông đều bằng 90 độ. b) Sai, hai đường chéo hình vuông bằng nhau. c) Sai, $BC = AB = 30 \\text{cm}$. d) Sai, cạnh hình vuông lớn là 30cm = 3dm, nếu ghép 4 hình vuông nhỏ thì cạnh hình vuông nhỏ là $30:2 = 15 \\text{cm} = 1,5 \\text{dm}$.",
+   "variant": false
+  },
+  {
+   "code": "3t34ze",
+   "anchor": "3t34ze-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/g6-bar-charts",
+   "skill": "Đọc biểu đồ cột",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tại các kỳ SEA Games $28,29,30,31$, Việt Nam lần lượt giành $73,58,98,205$ huy chương vàng. Kỳ nào có số huy chương vàng cao nhất?",
+   "options": [
+    "SEA Games 28",
+    "SEA Games 29",
+    "SEA Games 30",
+    "SEA Games 31"
+   ],
+   "answer": "D",
+   "solution": "Số lớn nhất là $205$, ứng với SEA Games $31$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Tìm một số khi biết giá trị phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Ở lớp 6A, 12 học sinh chiếm $\\dfrac{3}{5}$ số học sinh giỏi. Lớp có bao nhiêu học sinh giỏi?",
+   "options": [
+    "12",
+    "15",
+    "14",
+    "20"
+   ],
+   "answer": "D",
+   "solution": "$12 : \\dfrac{3}{5} = 20$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/points-and-lines",
+   "skill": "Lý thuyết về tia",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy chọn câu đúng trong các câu sau đây:",
+   "options": [
+    "Hai tia chung gốc là hai tia đối nhau",
+    "Hai tia đối nhau thì không có điểm chung",
+    "Hai tia trùng nhau thì đối nhau.",
+    "Hai tia Ox và Oy tạo thành đường thẳng xy thì đối nhau"
+   ],
+   "answer": "D",
+   "solution": "Hai tia đối nhau có chung gốc và hợp của chúng là một đường thẳng.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-006-07",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Lớp 6A1 có 46 em học sinh. Biết rằng số học sinh đi xe đạp chiếm $\\dfrac{1}{2}$ số học sinh cả lớp, $\\dfrac{3}{2}$ số học sinh đi xe buýt là 15 em, những học sinh còn lại đi bộ. a) Tính số học sinh đi xe đạp? b) Tính số học sinh đi bộ?",
+   "options": [],
+   "answer": "a) 23 học sinh; b) 13 học sinh",
+   "solution": "a) Số học sinh đi xe đạp là: $46 \\cdot \\dfrac{1}{2} = 23$ (học sinh). b) Số học sinh đi xe buýt là: $15 : \\dfrac{3}{2} = 10$ (học sinh). Số học sinh đi bộ là: $46 - (23 + 10) = 13$ (học sinh).",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau, cách viết nào không cho ta phân số?",
+   "options": [
+    "$\\dfrac{0}{2}$",
+    "$\\dfrac{3,1}{10}$",
+    "$\\dfrac{-5}{6}$",
+    "$\\dfrac{3}{-7}$"
+   ],
+   "answer": "B",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Cách viết $\\dfrac{3,1}{10}$ có tử số là $3,1$ không phải là số nguyên nên không phải là phân số.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Tìm một số khi biết giá trị phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ở lớp 6A, 12 học sinh chiếm $\\dfrac{2}{5}$ số học sinh giỏi. Lớp có bao nhiêu học sinh giỏi?",
+   "options": [
+    "12",
+    "15",
+    "14",
+    "30"
+   ],
+   "answer": "D",
+   "solution": "$12 : \\dfrac{2}{5} = 30$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-15",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Học sinh khối 6 của một trường có tổng cộng 150 em. Trong dịp tổng kết cuối học kỳ I thống kê được: Số học sinh xếp loại Tốt bằng $\\dfrac{1}{6}$ số học sinh cả khối, số học sinh Khá bằng $\\dfrac{2}{5}$ số học sinh cả khối. Số học sinh Đạt bằng $\\dfrac{1}{3}$ số học sinh cả khối, còn lại là học sinh Chưa đạt. Tính số học sinh mỗi loại của khối 6 trường đó.",
+   "options": [],
+   "answer": "Tốt: 25; Khá: 60; Đạt: 50; Chưa đạt: 15",
+   "solution": "Số học sinh xếp loại Tốt là: $150 \\cdot \\dfrac{1}{6} = 25$ (học sinh).\nSố học sinh xếp loại Khá là: $150 \\cdot \\dfrac{2}{5} = 60$ (học sinh).\nSố học sinh xếp loại Đạt là: $150 \\cdot \\dfrac{1}{3} = 50$ (học sinh).\nSố học sinh xếp loại Chưa đạt là: $150 - (25 + 60 + 50) = 15$ (học sinh).",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-16",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bạn Ánh đi tập gym mỗi ngày. Lượng calo tiêu hao trung bình khi tập mỗi buổi như sau: Chạy bộ 30 phút tiêu hao 240 calo; Nhảy dây 15 phút tiêu hao 150 calo; Gập bụng 10 phút tiêu hao 60 calo. Tính tổng lượng calo tiêu hao trong một buổi tập của bạn Ánh.",
+   "options": [],
+   "answer": "450 calo",
+   "solution": "Tổng lượng calo tiêu hao trong một buổi tập là: $240 + 150 + 60 = 450$ (calo).",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-17",
+   "type": "tl",
+   "title": "Bài 3b",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong bài toán này, mỗi buổi tập của Ánh tiêu hao 450 calo. Nếu tập mỗi ngày một buổi trong 7 ngày, tổng lượng calo tiêu hao có đạt 7 700 calo không?",
+   "options": [],
+   "answer": "Chưa đủ",
+   "solution": "Tổng cộng $450\\times7=3150$ calo. Vì $3150<7700$ nên chưa đạt mức đã cho.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-19",
+   "type": "tl",
+   "title": "Bài 4b",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình chữ nhật",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Vườn hình chữ nhật của Nam dài 12 m, rộng 8 m. Khu nghỉ hình chữ nhật dài 6 m, rộng 2 m nằm trong vườn. Phần còn lại trồng cây. Chi phí chăm cây là 15 000 đồng mỗi mét vuông mỗi tháng. Nam trả bao nhiêu mỗi tháng?",
+   "options": [],
+   "answer": "1 260 000 đồng",
+   "solution": "Diện tích trồng cây là $12\\times8-6\\times2=84$ m². Chi phí mỗi tháng là $84\\times15000=1260000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-20",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Chứng minh chia hết",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho số tự nhiên có 3 chữ số $\\overline{abc}$ thỏa mãn $\\overline{abc}$ chia hết cho 11. Hãy chứng tỏ rằng $a - b + c$ chia hết cho 11.",
+   "options": [],
+   "answer": "Đpcm",
+   "solution": "Ta có $\\overline{abc} = 100a + 10b + c = 99a + 11b + (a - b + c)$. Vì $99a$ chia hết cho 11 và $11b$ chia hết cho 11 nên $99a + 11b$ chia hết cho 11. Theo đề bài $\\overline{abc}$ chia hết cho 11, suy ra $(a - b + c)$ phải chia hết cho 11.",
+   "variant": false
+  },
+  {
+   "code": "apycpt",
+   "anchor": "apycpt-007-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Đọc viết số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào có phần nguyên là 74 và hai chữ số sau dấu phẩy lần lượt là 6 và 8?",
+   "options": [
+    "$68{,}74$",
+    "$74{,}68$",
+    "$\\dfrac{74}{68}$",
+    "$\\dfrac{68}{74}$"
+   ],
+   "answer": "B",
+   "solution": "Viết 74 rồi đến dấu phẩy và hai chữ số 6 và 8, ta được $74{,}68$.",
+   "variant": false
+  },
+  {
+   "code": "apycpt",
+   "anchor": "apycpt-007-15",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Để thể hiện lòng thành kính dâng lên các Vua Hùng, hội nghệ nhân của tỉnh Phú Thọ đã quyết định gói một chiếc bánh chưng khổng lồ có tổng khối lượng lên tới $2500$ kg. Các nguyên liệu được các nghệ nhân tính toán rất kỹ lưỡng: Lá dong chiếm $\\dfrac{1}{25}$ tổng khối lượng của chiếc bánh, khối lượng gạo nếp chiếm $\\dfrac{5}{8}$ khối lượng còn lại (sau khi đã trừ đi phần lá dong), toàn bộ khối lượng còn lại sau khi có lá và gạo chính là phần nhân bánh (gồm đậu xanh và thịt lợn). Biết rằng, để bánh có vị béo ngậy hài hòa, khối lượng đậu xanh được chuẩn bị bằng $\\dfrac{5}{4}$ khối lượng thịt lợn. Em hãy tính khối lượng của từng nguyên liệu (Lá dong, Gạo nếp, Đậu xanh, Thịt lợn) để làm nên chiếc bánh này?",
+   "options": [],
+   "answer": "Lá dong: $100$ kg; Gạo nếp: $1500$ kg; Đậu xanh: $500$ kg; Thịt lợn: $400$ kg",
+   "solution": "Khối lượng lá dong là: $2500 \\cdot \\dfrac{1}{25} = 100$ (kg).\n\nKhối lượng gạo nếp là: $(2500 - 100) \\cdot \\dfrac{5}{8} = 2400 \\cdot \\dfrac{5}{8} = 1500$ (kg).\n\nTổng khối lượng nhân bánh (đậu xanh + thịt lợn) là: $2500 - 100 - 1500 = 900$ (kg).\n\nTổng số phần bằng nhau của đậu xanh và thịt lợn là: $5 + 4 = 9$ (phần).\n\nKhối lượng thịt lợn là: $900 : 9 \\cdot 4 = 400$ (kg).\n\nKhối lượng đậu xanh là: $900 - 400 = 500$ (kg).\n\nVậy lá dong nặng $100$ kg, gạo nếp nặng $1500$ kg, đậu xanh nặng $500$ kg, thịt lợn nặng $400$ kg.",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-13",
+   "type": "tl",
+   "title": "Bài 5a",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Tìm số nguyên",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tìm số nguyên $n$ sao cho $n-3$ chia hết cho $n+2$.",
+   "options": [],
+   "answer": "$n\\in\\{-7;-3;-1;3\\}$",
+   "solution": "Vì $n-3=(n+2)-5$ nên $n+2$ là ước khác không của $5$. Do đó $n+2\\in\\{-5;-1;1;5\\}$, suy ra $n\\in\\{-7;-3;-1;3\\}$.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/data-collection",
+   "skill": "Đọc bảng số liệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nhiệt độ cùng lúc ở Anh, Việt Nam, Bắc Cực và Hàn Quốc lần lượt là $15^\\circ C,37^\\circ C,-4^\\circ C,28^\\circ C$. Phát biểu nào sai?",
+   "options": [
+    "Việt Nam là nơi nóng nhất trong bốn địa điểm.",
+    "Bắc Cực là nơi lạnh nhất trong bốn địa điểm.",
+    "Việt Nam là nơi lạnh nhất trong bốn địa điểm.",
+    "Việt Nam có nhiệt độ cao hơn ở Anh."
+   ],
+   "answer": "C",
+   "solution": "Việt Nam có nhiệt độ cao nhất nên C sai.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-14",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số nguyên $x$ trong mỗi phương trình. a) $8x-6=7-(-3)$, b) $(5x-4)\\cdot2=2^2\\cdot3$, c) $(5x-15)(4-x)=0$.",
+   "options": [],
+   "answer": "a) x = 2; b) x = 2; c) x = 3 hoặc x = 4",
+   "solution": "a) $8x=16\\Rightarrow x=2$. b) $5x-4=6\\Rightarrow x=2$. c) $5x-15=0$ hoặc $4-x=0$, nên $x=3$ hoặc $x=4$.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-15",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán BCNN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Có từ 500 đến 700 học sinh đi tham quan. Khi chia thành các nhóm có lần lượt $12,18,30$ học sinh, không lần nào có học sinh dư. Có bao nhiêu học sinh đi tham quan?",
+   "options": [],
+   "answer": "540",
+   "solution": "Bội chung nhỏ nhất của $12,18,30$ là $180$. Bội duy nhất của $180$ trong khoảng đã cho là $540$.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-17",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Chứng minh chia hết",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $A=3+3^2+\\cdots+3^{2024}$. Chứng minh $A$ chia hết cho $120$.",
+   "options": [],
+   "answer": "A chia hết cho 120",
+   "solution": "Chia tổng thành $2024:4=506$ nhóm liên tiếp. Mỗi nhóm có dạng $3^{4k}(3+9+27+81)=120\\cdot3^{4k}$ với $0\\le k\\le505$. Vì vậy tổng chia hết cho $120$.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ngày sinh của An là số nguyên tố lớn nhất nhỏ hơn 20. Số thứ tự tháng sinh là số nguyên tố nhỏ nhất. An sinh ngày nào?",
+   "options": [
+    "Ngày 19 tháng 3",
+    "Ngày 19 tháng 2",
+    "Ngày 7 tháng 2",
+    "Ngày 7 tháng 3"
+   ],
+   "answer": "B",
+   "solution": "Số nguyên tố lớn nhất nhỏ hơn 20 là 19. Số nguyên tố nhỏ nhất là 2. Vậy bạn An sinh ngày 19 tháng 2.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-14",
+   "type": "tf",
+   "title": "Câu 14",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình vuông",
+   "levels": [
+    "NB",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho hình vuông ABCD có cạnh bằng 4 cm. Khi đó:",
+   "options": [
+    "AB = BC = CD = DA = 4 cm.",
+    "AB và BD song song với nhau.",
+    "Mỗi góc ở các đỉnh của hình vuông bằng nhau và bằng 60°.",
+    "Dựng hai đoạn $AD=BC=4$ cm vuông góc với $AB$ tại $A$ và $B$, cùng phía với nhau đối với $AB$. Nối $C$ với $D$ thì được hình vuông."
+   ],
+   "answer": "TFFT",
+   "solution": "a) Đúng vì bốn cạnh bằng nhau. b) Sai vì cạnh $AB$ và đường chéo $BD$ cắt nhau tại $B$. c) Sai vì mỗi góc bằng $90^\\circ$. d) Đúng vì hình chữ nhật có hai cạnh kề bằng nhau là hình vuông.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-19",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính a) $123+154+77+146$ và b) $2025-(25\\cdot2^2+18:3^2)$. c) Tìm chữ số $x$ để $\\overline{12x}$ chia hết cho cả $3$ và $9$.",
+   "options": [],
+   "answer": "a) 500; b) 1923; c) x = 6",
+   "solution": "a) $(123+77)+(154+146)=500$. b) $2025-(100+2)=1923$. c) Tổng chữ số $3+x$ phải chia hết cho $9$. Vì $0\\le x\\le9$, chỉ có $x=6$.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-24",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Biểu diễn tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách nào mô tả đúng tập hợp $M=\\{1;2;3;4\\}$?",
+   "options": [
+    "$M=\\{x\\in\\mathbb{N} | x \\le 4\\}$",
+    "$M=\\{x\\in\\mathbb{N} | x < 4\\}$",
+    "$M=\\{x\\in\\mathbb{N}^* | x \\le 4\\}$",
+    "$M=\\{x\\in\\mathbb{N}^* | x < 4\\}$"
+   ],
+   "answer": "C",
+   "solution": "Các phần tử là những số tự nhiên dương không vượt quá $4$. Vì vậy $M=\\{x\\in\\mathbb{N}^*\\mid x\\le4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-38",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu số tự nhiên m sao cho 5 < m < 10 và chia hết cho 3?",
+   "options": [],
+   "answer": "2",
+   "solution": "Các bội của $3$ thỏa mãn $5<m<10$ là $6$ và $9$. Vậy có $2$ số.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-42",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một mảnh vườn hình chữ nhật có chiều dài 40m và chiều rộng 30m.\na) Tính chu vi và diện tích của mảnh vườn.\nb) Biết rằng mỗi túi hạt giống gieo vừa đủ 100 m² đất và mỗi túi hạt giống giá 40 000 đồng. Hỏi cần bao nhiêu túi hạt giống để gieo vừa hết mảnh vườn? Cần bao nhiêu tiền để mua các túi hạt giống trên?",
+   "options": [],
+   "answer": "a) Chu vi 140m, diện tích 1200m²; b) 12 túi, 480 000 đồng",
+   "solution": "a) $P=2(40+30)=140$ m, $S=40\\times30=1200$ m². b) Cần $1200:100=12$ túi, hết $12\\times40000=480000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết nào đúng cho tập hợp các số tự nhiên dương?",
+   "options": [
+    "$\\mathbb{N} = \\{0; 1; 2; 3; \\dots\\}$",
+    "$\\mathbb{N}^* = \\{1; 2; 3; \\dots\\}$",
+    "$\\mathbb{N} = \\{1; 2; 3; \\dots\\}$",
+    "$\\mathbb{N}^* = \\{0; 1; 2; 3; \\dots\\}$"
+   ],
+   "answer": "B",
+   "solution": "$\\mathbb{N}^*=\\mathbb{N}\\setminus\\{0\\}=\\{1;2;3;\\ldots\\}$.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-15",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một giáo viên chia hết 48 bút bi, 32 thước kẻ và 56 quyển vở thành các phần thưởng giống nhau. Có thể chia được nhiều nhất bao nhiêu phần?",
+   "options": [],
+   "answer": "8",
+   "solution": "Số phần lớn nhất là ước chung lớn nhất của $48,32,56$, bằng $8$.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-18",
+   "type": "tl",
+   "title": "Bài 5a",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Vẽ hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Vẽ hình chữ nhật có chiều dài $4\\text{cm}$, chiều rộng $2\\text{cm}$.",
+   "options": [],
+   "answer": "Học sinh tự vẽ hình",
+   "solution": "Vẽ $AB=4$ cm. Dựng $AD$ và $BC$ cùng vuông góc với $AB$, cùng phía và dài $2$ cm. Nối $C$ với $D$ để được hình chữ nhật $ABCD$.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-21",
+   "type": "tl",
+   "title": "Bài 6",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa với số mũ tự nhiên",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một máy tính xử lý 200 bản ghi mỗi giây. Tốc độ tăng gấp đôi mỗi năm. Sau 8 năm, máy xử lý bao nhiêu bản ghi mỗi giây?",
+   "options": [],
+   "answer": "51200",
+   "solution": "$200\\cdot2^8=200\\cdot256=51200$.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Ước của số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tập các ước nguyên của 5",
+   "options": [
+    "{1; 5}",
+    "{-1; -5}",
+    "{0; 5; 10; …}",
+    "{1; -1; 5; -5}"
+   ],
+   "answer": "D",
+   "solution": "Các ước nguyên của $5$ là $\\pm1,\\pm5$.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bội của số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp các bội nguyên của $3$ là tập nào?",
+   "options": [
+    "{0; 3; 6; 9; …}",
+    "{…; -6; -3; 0; 3; 6; …}",
+    "{…; -3; -1; 0; 1; 3; 6; …}",
+    "{…; -9; -6; -3; -1; 0}"
+   ],
+   "answer": "B",
+   "solution": "Mọi bội nguyên của $3$ có dạng $3k$ với $k\\in\\mathbb{Z}$. Chỉ B liệt kê đúng các bội đó.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tam giác có ba góc bằng nhau được phân loại chính xác nhất là tam giác nào?",
+   "options": [
+    "tam giác vuông",
+    "tam giác vuông cân",
+    "tam giác đều",
+    "tam giác có đúng hai cạnh bằng nhau"
+   ],
+   "answer": "C",
+   "solution": "Tam giác có 3 góc bằng nhau là tam giác đều.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-26",
+   "type": "tl",
+   "title": "Câu 26",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tính nhanh",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính giá trị các biểu thức sau. a) $(-37) + 14 + 26 + 37$ b) $82\\cdot(-30) + 18\\cdot(-30)$ c) $(-145) - (18 - 145)$ d) $150 : (-3) + 50$",
+   "options": [],
+   "answer": "a) 40; b) -3000; c) -18; d) 0",
+   "solution": "a) $(-37) + 14 + 26 + 37 = [(-37) + 37] + (14 + 26) = 0 + 40 = 40$.\nb) $82\\cdot(-30) + 18\\cdot(-30) = (-30)\\cdot (82 + 18) = (-30)\\cdot 100 = -3000$.\nc) $(-145) - (18 - 145) = -145 - 18 + 145 = (-145 + 145) - 18 = 0 - 18 = -18$.\nd) $150 : (-3) + 50 = -50 + 50 = 0$.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-28",
+   "type": "tl",
+   "title": "Câu 28",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi, diện tích",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho mảnh vườn hình chữ nhật có chiều dài 8 m, chiều rộng 5m.\na) Tính chu vi và diện tích mảnh vườn.\nb) Người ta trồng hoa hồng trong mảnh vườn trên. Nếu mỗi mét vuông trồng 4 cây hoa thì cần bao nhiêu cây hoa để trồng trên mảnh vườn đó?",
+   "options": [],
+   "answer": "a) 26 m, 40 m²; b) 160 cây",
+   "solution": "a) $P=2(8+5)=26$ m, $S=8\\times5=40$ m². b) Cần $40\\times4=160$ cây.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-16",
+   "type": "tl",
+   "title": "Bài 3(2)",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán tỉ số phần trăm",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Một lớp có 40 học sinh. Hạnh kiểm tốt chiếm $20\\%$ cả lớp. Trong số còn lại, $\\dfrac{3}{8}$ xếp loại đạt, còn lại xếp loại khá. Tính số học sinh mỗi loại và tỉ lệ phần trăm học sinh khá của lớp.",
+   "options": [],
+   "answer": "Tốt: 8, đạt: 12, khá: 20. Tỉ lệ khá: 50%.",
+   "solution": "Tốt: $40\\times20\\%=8$. Đạt: $(40-8)\\times\\dfrac{3}{8}=12$. Khá: $40-8-12=20$, chiếm $20:40=50\\%$.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bỏ dấu thanh nhưng giữ chữ Ă trong “CHĂM HỌC”. Cách liệt kê nào ghi mỗi chữ cái đúng một lần?",
+   "options": [
+    "{C; H; Ă; M; H; O; C}",
+    "{H; Ă; M; O}",
+    "{C; H; Ă; M; O}",
+    "{C; H; Ă; M; H; O}"
+   ],
+   "answer": "C",
+   "solution": "Sau khi bỏ dấu thanh, Ọ trở thành O. Liệt kê mỗi chữ cái một lần ta được {C; H; Ă; M; O}.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước của số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp các ước của số 20 là:",
+   "options": [
+    "{1; 2; 4; 5; 10; 20}",
+    "{0; 1; 2; 4; 5; 10}",
+    "{1; 2; 5; 10}",
+    "{1; 2; 10; 20}"
+   ],
+   "answer": "A",
+   "solution": "Các cặp thừa số dương của $20$ là $1\\times20,2\\times10,4\\times5$. Vậy các ước dương là $1,2,4,5,10,20$.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình thang",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình thang có độ dài hai đáy là 6 cm và 10 cm, chiều cao là 5 cm. Diện tích của hình thang là:",
+   "options": [
+    "40 cm²",
+    "50 cm²",
+    "60 cm²",
+    "70 cm²"
+   ],
+   "answer": "A",
+   "solution": "$S=\\dfrac{(6+10)\\times5}{2}=40\\,\\mathrm{cm}^2$.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-13",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Các phát biểu sau đây là đúng hay sai?",
+   "options": [
+    "Số 1975 là hợp số.",
+    "Mọi số nguyên tố đều là số lẻ.",
+    "Số 1 không là hợp số cũng không là số nguyên tố.",
+    "Tổng của hai số nguyên tố bất kì là một số chẵn."
+   ],
+   "answer": "TFTF",
+   "solution": "a) 1975 có tận cùng là 5 nên chia hết cho 5, vậy 1975 là hợp số (Đúng).\nb) Số 2 là số nguyên tố nhưng là số chẵn (Sai).\nc) Số 1 không phải là số nguyên tố cũng không phải là hợp số (Đúng).\nd) Tổng của hai số nguyên tố 2 và 3 là 5 (số lẻ) (Sai).",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số nguyên thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kính cận có độ tụ âm với độ lớn 1 điốp. Số nguyên nào biểu diễn độ tụ này?",
+   "options": [
+    "$+1$",
+    "$-1$",
+    "$1$",
+    "$-(-1)$"
+   ],
+   "answer": "B",
+   "solution": "Độ tụ âm nên số cần tìm là $-1$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết tích $3\\cdot 3\\cdot 3\\cdot 3\\cdot 3\\cdot 3$ dưới dạng lũy thừa.",
+   "options": [
+    "$18$",
+    "$3^6$",
+    "$6^3$",
+    "$3^3$"
+   ],
+   "answer": "B",
+   "solution": "Có $6$ thừa số đều bằng $3$ nên tích bằng $3^6$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình chữ nhật có chiều dài khác chiều rộng có bao nhiêu trục đối xứng?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "C",
+   "solution": "Hai đường thẳng đi qua trung điểm của từng cặp cạnh đối diện là hai trục đối xứng duy nhất.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-21",
+   "type": "tl",
+   "title": "Bài 5b",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mảnh đất hình chữ nhật dài 10 m, rộng 6 m. Một luống cà chua hình thoi nối trung điểm bốn cạnh. Mỗi túi hạt cải gieo được 3 m². Cần bao nhiêu túi để gieo phần đất ngoài hình thoi?",
+   "options": [],
+   "answer": "10",
+   "solution": "Hai đường chéo hình thoi dài 10 m và 6 m. Diện tích còn lại là $10\\times6-10\\times6:2=30$ m². Cần $30:3=10$ túi.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-26",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số nguyên thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kính cận có độ tụ âm với độ lớn 2 điốp. Số nguyên nào biểu diễn độ tụ này?",
+   "options": [
+    "$+2$",
+    "$-(-2)$",
+    "$2$",
+    "$-2$"
+   ],
+   "answer": "D",
+   "solution": "Độ tụ âm nên số cần tìm là $-2$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-27",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết tích $4\\cdot 4\\cdot 4\\cdot 4\\cdot 4\\cdot 4$ dưới dạng lũy thừa.",
+   "options": [
+    "$24$",
+    "$6^4$",
+    "$4^6$",
+    "$4^4$"
+   ],
+   "answer": "C",
+   "solution": "Có $6$ thừa số đều bằng $4$ nên tích bằng $4^6$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-43",
+   "type": "tl",
+   "title": "Bài 5b",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mảnh đất hình chữ nhật dài 10 m, rộng 8 m. Một luống cà chua hình thoi nối trung điểm bốn cạnh. Mỗi túi hạt cải gieo được 4 m². Cần bao nhiêu túi để gieo phần đất ngoài hình thoi?",
+   "options": [],
+   "answer": "10",
+   "solution": "Hai đường chéo hình thoi dài 10 m và 8 m. Diện tích còn lại là $10\\times8-10\\times8:2=40$ m². Cần $40:4=10$ túi.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/points-and-lines",
+   "skill": "Kí hiệu điểm thuộc đường thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ký hiệu nào cho biết điểm $A$ không thuộc đường thẳng $d$?",
+   "options": [
+    "$A \\in d$",
+    "$d \\in A$",
+    "$A \\notin d$",
+    "$A = d$"
+   ],
+   "answer": "C",
+   "solution": "Kí hiệu $\\notin$ nghĩa là không thuộc. Do đó ta viết $A \\notin d$.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-006-04",
+   "type": "tl",
+   "title": "15",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giả sử rừng chiếm $\\dfrac{2}{5}$ diện tích đất, trong đó $\\dfrac{7}{10}$ là rừng tự nhiên, phần còn lại là rừng trồng. Tính tỉ số diện tích rừng tự nhiên so với a) toàn bộ diện tích đất và b) diện tích rừng trồng.",
+   "options": [],
+   "answer": "a) $\\dfrac{7}{25}$; b) $\\dfrac{7}{3}$",
+   "solution": "a) Diện tích rừng tự nhiên bằng số phần diện tích đất của Việt Nam là: $\\dfrac{7}{10} \\cdot \\dfrac{2}{5} = \\dfrac{14}{50} = \\dfrac{7}{25}$ (phần).\nb) Diện tích đất của rừng trồng chiếm số phần diện tích rừng là: $1 - \\dfrac{7}{10} = \\dfrac{3}{10}$ (phần). Diện tích rừng tự nhiên bằng số phần diện tích đất của rừng trồng là: $\\dfrac{7}{10} : \\dfrac{3}{10} = \\dfrac{7}{3}$ (phần).",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/points-and-lines",
+   "skill": "Kí hiệu điểm thuộc đường thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Ký hiệu nào cho biết điểm $A$ thuộc đường thẳng $d$?",
+   "options": [
+    "$d \\in A$",
+    "$A \\in d$",
+    "$A \\notin d$",
+    "$A \\subset d$"
+   ],
+   "answer": "B",
+   "solution": "Điểm A thuộc đường thẳng d được kí hiệu là $A \\in d$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cặp số nào sau đây nguyên tố cùng nhau?",
+   "options": [
+    "2 và 6",
+    "3 và 10",
+    "6 và 9",
+    "15 và 33"
+   ],
+   "answer": "B",
+   "solution": "Hai số $3$ và $10$ chỉ có một ước chung dương là $1$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a=2^3\\cdot3$, $b=3^2\\cdot5^2$, $c=2\\cdot5$. Tìm ước chung lớn nhất của $a,b,c$.",
+   "options": [
+    "$2^3 \\cdot 3 \\cdot 5$",
+    "$30$",
+    "$2^3 \\cdot 3^2 \\cdot 5^2$",
+    "$1$"
+   ],
+   "answer": "D",
+   "solution": "Không có thừa số nguyên tố nào chung cho cả ba số nên ước chung lớn nhất là $1$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rãnh Mariana (Tây Bắc Thái Bình Dương) có độ sâu khoảng 10 929 m so với mực nước biển. Khi đó, ta nói độ cao của rãnh Mariana là",
+   "options": [
+    "-929 m",
+    "929 m",
+    "-10 929 m",
+    "10 929 m"
+   ],
+   "answer": "C",
+   "solution": "Độ sâu so với mực nước biển được biểu diễn bằng số nguyên âm, nên độ cao là -10 929 m.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/line-symmetry",
+   "skill": "Hình có trục đối xứng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Xét các chữ in hoa dạng khối chuẩn, nét đều. Phát biểu nào sai?",
+   "options": [
+    "Chữ H là hình vừa có trục đối xứng, vừa có tâm đối xứng.",
+    "Chữ N là hình có tâm đối xứng và không có trục đối xứng.",
+    "Chữ O là hình vừa có trục đối xứng vừa có tâm đối xứng.",
+    "Chữ I là hình có trục đối xứng và không có tâm đối xứng."
+   ],
+   "answer": "D",
+   "solution": "Chữ I có cả trục đối xứng và tâm đối xứng. Vậy phát biểu D là sai.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-13",
+   "type": "tf",
+   "title": "Câu 13",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bội chung nhỏ nhất",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Khối 6 có từ 300 đến 400 học sinh. Xếp hàng 12, 15 hay 18 học sinh đều vừa đủ. Xét tính đúng sai của từng phát biểu.",
+   "options": [
+    "Số học sinh khối 6 của trường A chia hết cho cả 12, 15 và 18.",
+    "$18=2^2\\cdot3,\\ 15=3\\cdot5,\\ 12=2\\cdot3^2$",
+    "Bội chung nhỏ nhất của $12,15,18$ là $2^2\\cdot3^2\\cdot5=180$.",
+    "Số học sinh khối 6 của trường A là 180 học sinh."
+   ],
+   "answer": "TFTF",
+   "solution": "a) Đúng vì không dư học sinh. b) Sai vì $18=2\\cdot3^2$ và $12=2^2\\cdot3$. c) Đúng vì lấy số mũ lớn nhất của từng thừa số nguyên tố được $180$. d) Sai vì bội duy nhất trong khoảng là $360$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-19",
+   "type": "tl",
+   "title": "Câu 19.1",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính giá trị các biểu thức sau. a) $58 \\cdot 19 + 58 \\cdot (-119)$ b) $15 + [(180 \\cdot 2^0 - 160) : 2^2 + 5^2] : 2$",
+   "options": [],
+   "answer": "a) -5800; b) 30",
+   "solution": "a) $58 \\cdot 19 + 58 \\cdot (-119) = 58 \\cdot (19 - 119) = 58 \\cdot (-100) = -5800$.\nb) $15 + [(180 \\cdot 1 - 160) : 4 + 25] : 2 = 15 + [20 : 4 + 25] : 2 = 15 + [5 + 25] : 2 = 15 + 30 : 2 = 15 + 15 = 30$.",
+   "variant": false
+  },
+  {
+   "code": "qd7hvf",
+   "anchor": "qd7hvf-005-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/line-segments",
+   "skill": "Bài toán thực tế về đoạn thẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Gấp sợi dây lại để hai đầu sợi dây trùng nhau. Đánh dấu điểm A là chỗ bị gấp. Khoảng cách từ điểm A đến mỗi đầu sợi dây là 2 m. Độ dài sợi dây là?",
+   "options": [
+    "4 m",
+    "3 m",
+    "2 m",
+    "1 m"
+   ],
+   "answer": "A",
+   "solution": "Khi gấp đôi sợi dây, điểm A là trung điểm của sợi dây. Khoảng cách từ trung điểm đến mỗi đầu là 2 m, nên độ dài sợi dây là $2 \\times 2 = 4$ (m).",
+   "variant": false
+  },
+  {
+   "code": "qd7hvf",
+   "anchor": "qd7hvf-005-12",
+   "type": "sa",
+   "title": "Câu 12",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán tỉ số phần trăm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Anh Quỳnh góp 15 tỉ đồng, chị Mai góp 25 tỉ đồng. Vốn của chị Mai chiếm bao nhiêu phần trăm tổng vốn hai người?",
+   "options": [],
+   "answer": "62,5%",
+   "solution": "Tổng số vốn là $15 + 25 = 40$ (tỉ). Tỉ số phần trăm vốn của chị Mai là $\\dfrac{25}{40} \\times 100\\% = 62,5\\%$.",
+   "variant": false
+  },
+  {
+   "code": "sj56ld",
+   "anchor": "sj56ld-004-13",
+   "type": "tl",
+   "title": "Câu 13",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính giá trị các biểu thức sau. a) $A = \\dfrac{2}{5} + \\dfrac{1}{3}$; b) $C = 6,3 + (-6,3) + 4,9$; c) $-\\dfrac{3}{7} + \\dfrac{5}{14} - \\dfrac{4}{7} + \\dfrac{3}{12} + \\dfrac{9}{14}$.",
+   "options": [],
+   "answer": "a) 11/15; b) 4,9; c) 1/4",
+   "solution": "a) $A = \\dfrac{6}{15} + \\dfrac{5}{15} = \\dfrac{11}{15}$.\nb) $C = [6,3 + (-6,3)] + 4,9 = 0 + 4,9 = 4,9$.\nc) $\\left(-\\dfrac{3}{7} - \\dfrac{4}{7}\\right) + \\left(\\dfrac{5}{14} + \\dfrac{9}{14}\\right) + \\dfrac{3}{12} = -1 + 1 + \\dfrac{1}{4} = \\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bội chung",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu số nguyên dương không vượt quá $50$ và chia hết cho $7$?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": "B",
+   "solution": "Các bội của 7 là $\\{0; 7; 14; 21; 28; 35; 42; 49; 56; ...\\}$. Vì $x \\in \\mathbb{N}^*$ và $x \\le 50$ nên $A = \\{7; 14; 21; 28; 35; 42; 49\\}$. Tập hợp A có 7 phần tử.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-12",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình chữ nhật",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một nền nhà hình chữ nhật của gia đình Bác An có chiều dài là 12m, chiều rộng là 8m.\na) Tính diện tích nền nhà hình chữ nhật đó.\nb) Bác An dự định lát nền bằng những viên gạch men hình vuông có cạnh là 40cm. Hỏi Bác An phải dùng hết bao nhiêu viên gạch men để lát kín nền nhà đó? (biết diện tích mạch vữa là không đáng kể).",
+   "options": [],
+   "answer": "a) 96 m²; b) 600 viên",
+   "solution": "a) Diện tích nền nhà là: $12 \\cdot 8 = 96 \\, (m^2)$.\nb) Đổi $40cm = 0,4m$.\nDiện tích một viên gạch là: $0,4 \\cdot 0,4 = 0,16 \\, (m^2)$.\nSố viên gạch cần dùng là: $96 : 0,16 = 600$ (viên).",
+   "variant": false
+  },
+  {
+   "code": "wkfbll",
+   "anchor": "wkfbll-008-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $A=\\{H;O;C;S;I;N\\}$. Phát biểu nào đúng?",
+   "options": [
+    "H∉ A",
+    "O∈ A",
+    "M ∈A",
+    "I∉A"
+   ],
+   "answer": "B",
+   "solution": "Tập hợp chứa $O,H,I$ nhưng không chứa $M$. Do đó B đúng.",
+   "variant": false
+  },
+  {
+   "code": "wkfbll",
+   "anchor": "wkfbll-008-03",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình bình hành",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính chất nào luôn đúng với hình bình hành?",
+   "options": [
+    "Các cạnh bằng nhau",
+    "Các góc đối bằng nhau",
+    "Hai đường chéo bằng nhau",
+    "Các góc kề bằng nhau"
+   ],
+   "answer": "B",
+   "solution": "Theo tính chất hình bình hành, các góc đối bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "wkfbll",
+   "anchor": "wkfbll-008-06",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Liệt kê các số tự nhiên dương nhỏ hơn 8 trong tập hợp A và cho biết số phần tử của A.",
+   "options": [],
+   "answer": "A = {1; 2; 3; 4; 5; 6; 7}; 7 phần tử",
+   "solution": "Tập hợp A các số tự nhiên khác 0 nhỏ hơn 8 là: $A = \\{1; 2; 3; 4; 5; 6; 7\\}$. \nTập hợp A có 7 phần tử.",
+   "variant": false
+  },
+  {
+   "code": "wkfbll",
+   "anchor": "wkfbll-008-07",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $S=\\{A;N;H;U;G\\}$. Phát biểu nào đúng?",
+   "options": [
+    "$H\\notin S$",
+    "$A\\in S$",
+    "$M\\in S$",
+    "$G\\notin S$"
+   ],
+   "answer": "B",
+   "solution": "Chữ $A$ là phần tử của $S$, còn $M$ không thuộc $S$. Cả $H$ và $G$ đều thuộc $S$.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-13",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "a) Sắp xếp $0;-1;12;-2025;1;-2024$ theo thứ tự giảm dần. b) Biểu diễn khoản nợ 10 triệu đồng bằng số nguyên theo đơn vị triệu đồng.",
+   "options": [],
+   "answer": "a) 12; 1; 0; -1; -2024; -2025; b) -10",
+   "solution": "a) $12>1>0>-1>-2024>-2025$. b) Khoản nợ được biểu diễn bằng số âm $-10$.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-16",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán BCNN",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Có từ 300 đến 500 học sinh đi tham quan. Khi chia thành các nhóm có lần lượt $12,30,45$ học sinh, không lần nào có học sinh dư. Có bao nhiêu học sinh đi tham quan?",
+   "options": [],
+   "answer": "360",
+   "solution": "Bội chung nhỏ nhất của $12,30,45$ là $180$. Bội duy nhất của $180$ trong khoảng đã cho là $360$.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-17",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi, diện tích",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mảnh vườn nhà cô Lan có dạng hình chữ nhật với chiều dài 24m, chiều rộng 15m\na) Tính chu vi của mảnh vườn đó.\nb) Cô Lan dự định cứ 5m$^2$ trồng một cây quất, biết một cây quất giống có giá 300 000 đồng. Tính số tiền cô Lan cần mua đủ số cây quất giống để trồng trên cả mảnh vườn.",
+   "options": [],
+   "answer": "a) 78m; b) 21 600 000 đồng",
+   "solution": "a) Chu vi là $2\\times(24+15)=78$ m. b) Diện tích là $24\\times15=360$ m². Cần $360:5=72$ cây, hết $72\\times300000=21600000$ đồng.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/points-and-lines",
+   "skill": "Tia và đường thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên một đường thẳng, bốn điểm phân biệt $x,A,B,y$ nằm theo thứ tự đó. Khẳng định nào sai?",
+   "options": [
+    "Hai tia Ax và By đối nhau",
+    "Hai tia BA và Bx trùng nhau",
+    "Hai tia Ay và AB trùng nhau",
+    "Hai tia Ax, Ay đối nhau"
+   ],
+   "answer": "A",
+   "solution": "Trên đường thẳng có các điểm theo thứ tự x, A, B, y. Tia Ax và By không đối nhau vì không chung gốc. Các khẳng định còn lại đúng.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Số đo góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc bẹt là góc có số đo là:",
+   "options": [
+    "$45^\\circ$",
+    "$90^\\circ$",
+    "$100^\\circ$",
+    "$180^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Góc bẹt có số đo $180^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-22",
+   "type": "mc",
+   "title": "Câu 22",
+   "lesson": "g6/line-segments",
+   "skill": "Độ dài đoạn thẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên tia $Ax$ có hai điểm $B,M$ sao cho $AB=8$ cm và $MB=2$ cm. Phương án nào liệt kê đầy đủ các giá trị có thể của $MA$?",
+   "options": [
+    "6cm",
+    "10cm",
+    "6cm hoặc 10cm",
+    "8cm"
+   ],
+   "answer": "C",
+   "solution": "Vì M thuộc tia Ax, có hai trường hợp: M nằm giữa A và B (MA = AB - MB = 8 - 2 = 6cm) hoặc B nằm giữa A và M (MA = AB + BM = 8 + 2 = 10cm).",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-23",
+   "type": "mc",
+   "title": "Câu 23",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm $K$ là trung điểm của $MN$ và $KN=5$ cm. Tính độ dài $MN$.",
+   "options": [
+    "2,5cm",
+    "10cm",
+    "25cm",
+    "5cm"
+   ],
+   "answer": "B",
+   "solution": "Vì K là trung điểm của MN nên MN = 2 * KN = 2 * 5 = 10cm.",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Nhận biết số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào là số thập phân âm không nguyên?",
+   "options": [
+    "75",
+    "– 75",
+    "– 7,5",
+    "7,5"
+   ],
+   "answer": "C",
+   "solution": "Chỉ $-7{,}5$ vừa nhỏ hơn không vừa không phải số nguyên.",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-16",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Học sinh khối 6 của một trường có tổng cộng 150 em. Trong dịp tổng kết cuối học kỳ I thống kê được: Số học sinh xếp loại Tốt bằng $\\dfrac{1}{6}$ số học sinh cả khối, số học sinh Tốt bằng $\\dfrac{5}{12}$ số học sinh Khá. Số học sinh Đạt bằng $\\dfrac{1}{3}$ số học sinh cả khối, còn lại là học sinh Chưa đạt. Tính số học sinh mỗi loại của khối 6 trường đó.",
+   "options": [],
+   "answer": "Tốt: 25; Khá: 60; Đạt: 50; Chưa đạt: 15",
+   "solution": "Số học sinh xếp loại Tốt là: $150 \\cdot \\dfrac{1}{6} = 25$ (học sinh).\nSố học sinh Khá là: $25 : \\dfrac{5}{12} = 25 \\cdot \\dfrac{12}{5} = 60$ (học sinh).\nSố học sinh Đạt là: $150 \\cdot \\dfrac{1}{3} = 50$ (học sinh).\nSố học sinh Chưa đạt là: $150 - (25 + 60 + 50) = 15$ (học sinh).",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-19",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "So sánh phân số",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $A = \\dfrac{1}{3^2} + \\dfrac{1}{4^2} + \\dfrac{1}{5^2} + ... + \\dfrac{1}{80^2}$. So sánh A với $\\dfrac{1}{4}$.",
+   "options": [],
+   "answer": "A > 1/4",
+   "solution": "Các số hạng đều dương. Chỉ xét bốn số hạng đầu đã có $A>\\dfrac{1}{9}+\\dfrac{1}{16}+\\dfrac{1}{25}+\\dfrac{1}{36}=\\dfrac{869}{3600}$. Thêm số hạng tiếp theo, $A>\\dfrac{869}{3600}+\\dfrac{1}{49}>\\dfrac{900}{3600}=\\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "3vsflt",
+   "anchor": "3vsflt-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Đường thẳng song song",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho ba đường thẳng phân biệt $a,b,c$ trong mặt phẳng, với $a\\parallel b$ và $b\\parallel c$. Kết luận nào đúng?",
+   "options": [
+    "$a \\perp c$",
+    "$a // c$",
+    "$c \\perp b$",
+    "$a \\perp b$"
+   ],
+   "answer": "B",
+   "solution": "Theo tính chất bắc cầu của đường thẳng song song, nếu $a // b$ và $b // c$ thì $a // c$.",
+   "variant": false
+  },
+  {
+   "code": "3vsflt",
+   "anchor": "3vsflt-004-16",
+   "type": "tl",
+   "title": "Câu 16",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong một bài toán về chi phí xét nghiệm, lớp 7A có 13 học sinh dùng mẫu gộp giá 40 000 đồng mỗi em và 22 học sinh dùng mẫu đơn giá 100 000 đồng mỗi em. Sau khi giảm $30\\%$, cả lớp trả bao nhiêu đồng?",
+   "options": [],
+   "answer": "1904000",
+   "solution": "Chi phí test khi chưa giảm giá là: $13 \\cdot 40000 + 22 \\cdot 100000 = 520000 + 2200000 = 2720000$ (đồng).\nChi phí test sau khi được giảm giá 30% là: $2720000 \\cdot (1 - 30\\%) = 2720000 \\cdot 0,7 = 1904000$ (đồng).",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa của số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $\\left(\\dfrac{1}{3}\\right)^3$ là?",
+   "options": [
+    "$\\dfrac{1}{9}$",
+    "$\\dfrac{1}{6}$",
+    "$\\dfrac{1}{27}$",
+    "$\\dfrac{3}{6}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\left(\\dfrac{1}{3}\\right)^3 = \\dfrac{1^3}{3^3} = \\dfrac{1}{27}$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa của số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với $x,y$ là các số hữu tỉ khác không và $m,n$ là các số nguyên dương, đẳng thức nào luôn đúng?",
+   "options": [
+    "$x^0 = 0$",
+    "$(x^m)^n = x^{m \\cdot n}$",
+    "$(x:y)^n = x^n \\cdot y^n$",
+    "$x^m + x^n = x^{m+n}$"
+   ],
+   "answer": "B",
+   "solution": "Theo quy tắc lũy thừa, $(x^m)^n = x^{m \\cdot n}$ là khẳng định đúng.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-22",
+   "type": "mc",
+   "title": "Câu 22",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Góc đối đỉnh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$. Góc đối đỉnh của góc $\\widehat{xOy'}$ là:",
+   "options": [
+    "$\\widehat{x'Oy'}$",
+    "$\\widehat{x'Oy}$",
+    "$\\widehat{xOy}$",
+    "$\\widehat{xOy^\\prime}$"
+   ],
+   "answer": "B",
+   "solution": "Góc đối đỉnh của $\\widehat{xOy'}$ là $\\widehat{x'Oy}$.",
+   "variant": false
+  },
+  {
+   "code": "4zozud",
+   "anchor": "4zozud-009-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Nhận biết số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu thức nào dưới đây không xác định một số hữu tỉ?",
+   "options": [
+    "$\\dfrac{3}{0}$",
+    "0,625",
+    "$\\dfrac{-2}{7}$",
+    "$3\\dfrac{2}{5}$"
+   ],
+   "answer": "A",
+   "solution": "Số hữu tỉ là số viết được dưới dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Số $\\dfrac{3}{0}$ có mẫu số bằng 0 nên không phải là số hữu tỉ.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm nghiệm của đa thức $2x-8$.",
+   "options": [
+    "4",
+    "2",
+    "0",
+    "6"
+   ],
+   "answer": "A",
+   "solution": "Cho $2x - 8 = 0 \\Rightarrow 2x = 8 \\Rightarrow x = 4$. Vậy nghiệm của đa thức là 4.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-15",
+   "type": "tl",
+   "title": "Câu 15",
+   "lesson": "g7/proportions",
+   "skill": "Bài toán tỉ lệ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Số học sinh giỏi, khá, trung bình của khối 7 lần lượt tỉ lệ với 2; 3; 5. Tính số học sinh giỏi, khá, trung bình, biết tổng số học sinh giỏi, khá và học sinh trung bình là 180 em.",
+   "options": [],
+   "answer": "36; 54; 90 học sinh",
+   "solution": "Gọi số học sinh giỏi, khá, trung bình lần lượt là $x, y, z$ (học sinh, $x, y, z \\in \\mathbb{N}^*$). Theo đề bài, ta có $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{5}$ và $x + y + z = 180$. Áp dụng tính chất dãy tỉ số bằng nhau, ta có $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{5} = \\dfrac{x+y+z}{2+3+5} = \\dfrac{180}{10} = 18$. Suy ra $x = 18 \\cdot 2 = 36$; $y = 18 \\cdot 3 = 54$; $z = 18 \\cdot 5 = 90$. Vậy số học sinh giỏi, khá, trung bình lần lượt là 36, 54, 90 học sinh.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-17",
+   "type": "tl",
+   "title": "Câu 17",
+   "lesson": "g7/proportions",
+   "skill": "Chứng minh tỉ lệ thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tỉ lệ thức $\\dfrac{a}{b} = \\dfrac{c}{d}$. Chứng minh: $\\dfrac{a+2b}{b} = \\dfrac{c+2d}{d}$.",
+   "options": [],
+   "answer": "Đã chứng minh",
+   "solution": "Ta có $\\dfrac{a}{b} = \\dfrac{c}{d} \\Rightarrow \\dfrac{a}{b} + 2 = \\dfrac{c}{d} + 2 \\Rightarrow \\dfrac{a+2b}{b} = \\dfrac{c+2d}{d}$ (đpcm).",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-002-01",
+   "type": "mc",
+   "title": "11",
+   "lesson": "g7/intro-to-events",
+   "skill": "Biến cố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Theo lịch Gregory, biến cố nào sau đây chắc chắn xảy ra?",
+   "options": [
+    "Tháng 2 năm 2024 có 31 ngày.",
+    "Tháng hai năm 2024 có 29 ngày.",
+    "Ngày 1/2/2026 trời có mưa vào buổi tối.",
+    "Năm 2026, có 6 cơn bão đổ bộ vào nước ta."
+   ],
+   "answer": "B",
+   "solution": "Năm $2024$ chia hết cho $4$ nhưng không chia hết cho $100$ nên là năm nhuận. Tháng hai năm đó có $29$ ngày.",
+   "variant": false
+  },
+  {
+   "code": "3aejjn",
+   "anchor": "3aejjn-006-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/squares-identities",
+   "skill": "Hằng đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân tích $x^2-25$ thành nhân tử.",
+   "options": [
+    "$x(x-9)$",
+    "$(x-5)(x+5)$",
+    "$(x-25)(x+25)$",
+    "$25x^2$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $x^2-25 = x^2-5^2 = (x-5)(x+5)$.",
+   "variant": false
+  },
+  {
+   "code": "7fh27i",
+   "anchor": "7fh27i-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $x\\ne0,\\ y\\ne0$, rút gọn $\\dfrac{15x^2y^3}{9x^3y^3}$.",
+   "options": [
+    "$\\dfrac{5x}{3}$",
+    "$\\dfrac{5}{3}$",
+    "$\\dfrac{5}{3xy}$",
+    "$\\dfrac{5}{3x}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{15x^2y^3}{9x^3y^3} = \\dfrac{15}{9} \\cdot \\dfrac{x^2}{x^3} \\cdot \\dfrac{y^3}{y^3} = \\dfrac{5}{3} \\cdot \\dfrac{1}{x} \\cdot 1 = \\dfrac{5}{3x}$.",
+   "variant": false
+  },
+  {
+   "code": "qcpy2t",
+   "anchor": "qcpy2t-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $x\\ne0,\\ y\\ne0$, rút gọn $\\dfrac{4x^2y^5}{10x^2y^3}$.",
+   "options": [
+    "$\\dfrac{2x}{5y}$",
+    "$\\dfrac{2}{5}$",
+    "$\\dfrac{2y^2}{5}$",
+    "$\\dfrac{2}{5y^2}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{4x^2y^5}{10x^2y^3} = \\dfrac{4}{10} \\cdot \\dfrac{x^2}{x^2} \\cdot \\dfrac{y^5}{y^3} = \\dfrac{2}{5} \\cdot 1 \\cdot y^{5-3} = \\dfrac{2y^2}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "qcpy2t",
+   "anchor": "qcpy2t-008-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $x\\ne0,\\ y\\ne0$, rút gọn $\\dfrac{4x^2y^5}{12x^5y^3}$.",
+   "options": [
+    "$\\dfrac{x}{3y}$",
+    "$\\dfrac{y^2}{3x^3}$",
+    "$\\dfrac{3y^2}{x^3}$",
+    "$\\dfrac{3}{x^2y^3}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{4x^2y^5}{12x^5y^3} = \\dfrac{4}{12} \\cdot \\dfrac{x^2}{x^5} \\cdot \\dfrac{y^5}{y^3} = \\dfrac{1}{3} \\cdot \\dfrac{1}{x^3} \\cdot y^2 = \\dfrac{y^2}{3x^3}$.",
+   "variant": false
+  },
+  {
+   "code": "wodobj",
+   "anchor": "wodobj-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Phương trình bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phương trình đã cho, phương trình nào bậc nhất một ẩn?",
+   "options": [
+    "$9x+5=0$",
+    "$7x-y=0$",
+    "$x^2=9$",
+    "$0x+1=0$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình bậc nhất một ẩn có dạng $ax+b=0$ với $a \\neq 0$. Chỉ có $9x+5=0$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "wodobj",
+   "anchor": "wodobj-001-17",
+   "type": "mc",
+   "title": "Câu 17",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $x\\ne4$, rút gọn $\\dfrac{x^2-16}{3x-12}$.",
+   "options": [
+    "$\\dfrac{x-4}{3}$",
+    "$3(x+4)$",
+    "$\\dfrac{x+4}{3}$",
+    "$\\dfrac{x-16}{-9}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $\\dfrac{x^2-16}{3x-12} = \\dfrac{(x-4)(x+4)}{3(x-4)} = \\dfrac{x+4}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Phép nhân phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $x\\ne0,\\ y\\ne0$, rút gọn $\\dfrac{x^2y}{3} \\cdot \\dfrac{-6}{x^2y}$.",
+   "options": [
+    "$18xy$",
+    "$3$",
+    "$-2$",
+    "$-3$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{x^2y}{3} \\cdot \\dfrac{-6}{x^2y} = \\dfrac{x^2y \\cdot (-6)}{3 \\cdot x^2y} = -2$.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Cộng phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $x\\ne0$, rút gọn $\\dfrac{x^2-3x}{2x^2} + \\dfrac{5x-x^2}{2x^2}$.",
+   "options": [],
+   "answer": "$\\dfrac{1}{x}$",
+   "solution": "Ta có: $\\dfrac{x^2-3x+5x-x^2}{2x^2} = \\dfrac{2x}{2x^2} = \\dfrac{1}{x}$.",
+   "variant": false
+  },
+  {
+   "code": "m2qazy",
+   "anchor": "m2qazy-006-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương án nào liệt kê đầy đủ nghiệm thực của $3x^2=27$?",
+   "options": [
+    "$x = 3$",
+    "$x = 9$",
+    "$x = 3$ và $x = -3$",
+    "$x = 9$ và $x = -9$"
+   ],
+   "answer": "C",
+   "solution": "$3x^2 = 27 \\Leftrightarrow x^2 = 9 \\Leftrightarrow x = \\pm 3$.",
+   "variant": false
+  },
+  {
+   "code": "nfjisi",
+   "anchor": "nfjisi-002-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm tập nghiệm của phương trình $x(x-2)-3x+6=0$.",
+   "options": [],
+   "answer": "$\\{2;3\\}$",
+   "solution": "Ta có $x(x-2)-3(x-2)=0 \\Leftrightarrow (x-3)(x-2)=0 \\Leftrightarrow x=3$ hoặc $x=2$.",
    "variant": false
   }
  ]
