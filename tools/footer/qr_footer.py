@@ -19,7 +19,6 @@ Cần:   pip install pymupdf qrcode pillow python-docx zxing-cpp
 """
 import argparse
 import collections
-from copy import deepcopy
 import io
 import os
 import re
@@ -36,10 +35,11 @@ TEXT = {
 }
 GREEN, GREY, INK = (0.18, 0.42, 0.29), (0.33, 0.33, 0.33), (0.13, 0.13, 0.14)
 BAND = 38          # room the QR footer needs at the foot of a page (≈ 13 mm)
-BAND_MINI = 15     # room the small line "lemonmath.com · Trang n/N" needs (≈ 5 mm)
+BAND_MINI = 24     # room the small lemon logo needs on the other pages (≈ 8 mm)
+LOGO = 18          # lemon logo side in points (≈ 6 mm)
 QR = 30            # QR code side in points (≈ 1 cm)
 LIGHT = (0.47, 0.47, 0.47)
-MARK = 'lemonmath.com chan-trang-qr 2'   # PDF producer of a stamped file (keywords: its link)
+MARK = 'lemonmath.com chan-trang-qr 3'   # PDF producer of a stamped file (keywords: its link)
 
 
 def first_font(paths):
@@ -101,7 +101,7 @@ def remove_old_footer(page):
         return 0
     for _, t in lines:                                      # "Trường THCS … · Tải miễn phí tại lemonmath.com · Trang 1/3"
         if 'lemonmath' in t.lower():
-            left = re.split(r'\s*[·/|]?\s*(?:T[aả]i mi[eễ]n ph[ií] t[aạ]i\s*)?lemonmath\.com', t, flags=re.I)[0].strip(' ·/|')
+            left = re.split(r'\s*[·/|]?\s*(?:T[aả]i mi[eễ]n ph[ií] t[aạ]i\s*)?(?:https?://)?(?:www\.)?lemonmath\.com', t, flags=re.I)[0].strip(' ·/|')
             if len(left) > 3 and not re.fullmatch(r'[\d\s/|·.-]+', left):
                 page.parent._lemon_credit = getattr(page.parent, '_lemon_credit', '') or left
     kill = [r for r, t in lines if any(abs(r.y0 - m.y0) < 9 for m in marks) and
@@ -147,22 +147,16 @@ def fit(font, text, size, width):
 
 
 def draw_footer(page, url, png, n, total, lang, source, fonts, full):
-    """Bản nhẹ (20/12/2026): a hairline, small grey text. full: the invitation, the link, the page number and a QR code
-    about 1 cm wide; otherwise one small line "lemonmath.com · Trang n/N"."""
+    """Bản nhẹ (21/12/2026). full (the last page): a hairline, small grey text, the link and a QR code about 1 cm wide;
+    every other page: only the small yellow lemon logo in the corner."""
     import pymupdf
     t = TEXT[lang]
     regular = fonts[0]
     w, h = page.rect.width, page.rect.height
     left, right = 28, w - 28
-    pagelabel = f'{t["page"]} {n}/{total}'
-    pw = regular.text_length(pagelabel, fontsize=6.5)
     if not full:
-        base = h - BAND_MINI + 9
-        tw = pymupdf.TextWriter(page.rect)
-        line = (source + ' · ' if source else '') + 'lemonmath.com'
-        tw.append((left, base), fit(regular, line, 6.5, right - left - pw - 10), font=regular, fontsize=6.5)
-        tw.append((right - pw, base), pagelabel, font=regular, fontsize=6.5)
-        tw.write_text(page, color=LIGHT)
+        page.show_pdf_page(pymupdf.Rect(left, h - LOGO - 5, left + LOGO, h - 5), lemon_logo(), 0)
+        page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, h - LOGO - 5, left + LOGO, h - 5), 'uri': url})
         return
     top = h - BAND + 3
     page.draw_line((left, top), (right, top), color=(0.87, 0.87, 0.87), width=0.4)
@@ -170,10 +164,9 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full):
     page.insert_image(qr, stream=png)
     text_right = qr.x0 - 6
     tw = pymupdf.TextWriter(page.rect)
-    tw.append((left, top + 11), fit(regular, t['prompt'], 7, text_right - pw - 8 - left), font=regular, fontsize=7)
+    tw.append((left, top + 11), fit(regular, t['prompt'], 7, text_right - left), font=regular, fontsize=7)
     if source:
         tw.append((left, top + 29), fit(regular, source, 6.5, text_right - left), font=regular, fontsize=6.5)
-    tw.append((text_right - pw, top + 11), pagelabel, font=regular, fontsize=6.5)
     tw.write_text(page, color=LIGHT)
     tw = pymupdf.TextWriter(page.rect)
     size = min(7.5, 7.5 * (text_right - left) / max(1, regular.text_length(label_of(url), fontsize=7.5)))
@@ -182,13 +175,21 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full):
     page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, top + 2, right, h - 2), 'uri': url})
 
 
+_LOGO = []
+
+
+def lemon_logo():
+    """The yellow lemon (tools/footer/lemon.svg) as a one-page PDF, made once."""
+    import pymupdf
+    if not _LOGO:
+        svg = pymupdf.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lemon.svg'))
+        _LOGO.append(pymupdf.open('pdf', svg.convert_to_pdf()))
+    return _LOGO[0]
+
+
 def qr_pages(rooms):
-    """Pages that carry the QR code: the first and the last page that have room for it, counted from each end; None when
-    no page has room (then the last page alone is made a little smaller)."""
-    fits = [i for i, room in enumerate(rooms) if room >= BAND + 2]
-    if not fits:
-        return None
-    return {fits[0], fits[-1]}
+    """The page that carries the QR code: the last page; None when it has no room (then it is made a little smaller)."""
+    return {len(rooms) - 1} if rooms and rooms[-1] >= BAND + 2 else None
 
 
 def stamp_pdf(data, url, lang='vi', source=''):
@@ -237,7 +238,7 @@ def stamp_pdf(data, url, lang='vi', source=''):
             report['trang có mã QR'] += 1
         elif rooms[i] >= BAND_MINI + 2:
             draw_footer(new, url, png, i + 1, total, lang, source, fonts, False)
-            report['trang có dòng nhỏ lemonmath.com'] += 1
+            report['trang chỉ có logo quả chanh'] += 1
         else:
             report['trang không còn chỗ, để nguyên'] += 1
     meta = {k: v for k, v in (src.metadata or {}).items() if v and k in ('title', 'author', 'subject')}
@@ -314,21 +315,6 @@ def stamp_docx(data, url, lang='vi', source=''):
         r.font.color.rgb = RGBColor(*color)
         return r
 
-    def field(p, code, size=7.5):
-        for kind, text in (('begin', None), (None, code), ('separate', None), (None, '1'), ('end', None)):
-            r = run(p, '', size, color=(0x77, 0x77, 0x77))
-            if kind:
-                el = OxmlElement('w:fldChar')
-                el.set(qn('w:fldCharType'), kind)
-                r._r.append(el)
-            elif text == code:
-                el = OxmlElement('w:instrText')
-                el.set(qn('xml:space'), 'preserve')
-                el.text = f' {code} '
-                r._r.append(el)
-            else:
-                r.text = text
-
     def hyperlink(p, part, text):
         rid = part.relate_to(url, 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink',
                              is_external=True)
@@ -357,7 +343,7 @@ def stamp_docx(data, url, lang='vi', source=''):
         texts = [''.join(x.text or '' for x in p.iter(qn('w:t'))) for p in paras]
         ours = [i for i, t in enumerate(texts) if 'lemonmath' in t.lower()]
         for i in [i for i in ours if i >= 0]:
-            left = re.split(r'\s*·?\s*(?:T[aả]i mi[eễ]n ph[ií] t[aạ]i\s*)?lemonmath\.com', texts[i], flags=re.I)[0].strip(' ·')
+            left = re.split(r'\s*·?\s*(?:T[aả]i mi[eễ]n ph[ií] t[aạ]i\s*)?(?:https?://)?(?:www\.)?lemonmath\.com', texts[i], flags=re.I)[0].strip(' ·')
             credit = credit or left
         rest = ' '.join(t for i, t in enumerate(texts) if i not in ours)
         if not ours and old_lemonmath_qr(hf):
@@ -375,19 +361,8 @@ def stamp_docx(data, url, lang='vi', source=''):
                     p.getparent().remove(p)
         return credit
 
-    def mini(hf, credit=''):
-        """Pages after the first: one small grey line "[school or author ·] lemonmath.com · Trang n/N"."""
-        credit = source or credit
-        p = hf.add_paragraph()
-        p.paragraph_format.space_before = Pt(2)
-        p.paragraph_format.space_after = Pt(0)
-        run(p, (credit + ' · ' if credit else '') + f'lemonmath.com · {t["page"]} ', 6.5, color=(0x77, 0x77, 0x77))
-        field(p, 'PAGE', 6.5)
-        run(p, '/', 6.5, color=(0x77, 0x77, 0x77))
-        field(p, 'NUMPAGES', 6.5)
-
     def full(hf, width, credit):
-        """The first page: the invitation, the link, the page number and a QR code about 1 cm wide (bản nhẹ, 20/12/2026)."""
+        """Every page: the invitation, the link and a QR code about 1 cm wide (bản nhẹ, 21/12/2026)."""
         credit = source or credit
         table = hf.add_table(rows=1, cols=2, width=width)
         table.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -416,10 +391,6 @@ def stamp_docx(data, url, lang='vi', source=''):
         p = a.add_paragraph()
         p.paragraph_format.space_after = Pt(0)
         hyperlink(p, hf.part, label_of(url))
-        run(p, f'     {t["page"]} ', 6.5, color=(0x77, 0x77, 0x77))
-        field(p, 'PAGE', 6.5)
-        run(p, '/', 6.5, color=(0x77, 0x77, 0x77))
-        field(p, 'NUMPAGES', 6.5)
         if credit:
             p = a.add_paragraph()
             p.paragraph_format.space_after = Pt(0)
@@ -448,7 +419,6 @@ def stamp_docx(data, url, lang='vi', source=''):
         return False
 
     even = d.settings.element.find(qn('w:evenAndOddHeaders')) is not None
-    pictures = lambda hf: any(x.tag in (qn('w:drawing'), qn('w:pict')) for x in hf._element.iter())   # noqa: E731
     for k, s in enumerate(d.sections):
         width = s.page_width - s.left_margin - s.right_margin
         if s.bottom_margin < Mm(17):                     # room for the footer below the text
@@ -460,31 +430,13 @@ def stamp_docx(data, url, lang='vi', source=''):
             continue
         s.footer.is_linked_to_previous = False
         credit = clean(s.footer)
-        if k == 0 and not s.different_first_page_header_footer and not pictures(s.footer) and not pictures(s.header):
-            # the QR code on the first page only: Word's "different first page", with a copy of the document's own
-            # header and footer there (text and page numbers only, so a plain copy is safe)
-            s.different_first_page_header_footer = True
-            for part, copy in ((s.header, s.first_page_header), (s.footer, s.first_page_footer)):
-                copy.is_linked_to_previous = False
-                for child in list(copy._element):
-                    copy._element.remove(child)
-                for child in part._element:
-                    copy._element.append(deepcopy(child))
-        if k == 0 and s.different_first_page_header_footer:
-            s.first_page_footer.is_linked_to_previous = False
-            credit = clean(s.first_page_footer) or credit
-            full(s.first_page_footer, width, credit)
-            mini(s.footer, credit)
-            report['trang đầu có mã QR, các trang sau có dòng nhỏ'] += 1
-        elif k == 0:
-            full(s.footer, width, credit)                # pictures in the document's own header or footer: every page
-            report['mọi trang có mã QR (đầu/chân trang có hình)'] += 1
-        else:
-            mini(s.footer, credit)
-            if s.different_first_page_header_footer and not s.first_page_footer.is_linked_to_previous:
-                mini(s.first_page_footer, clean(s.first_page_footer) or credit)
+        # bản nhẹ (21/12/2026): the same light footer (invitation, link, QR code about 1 cm) on every page
+        full(s.footer, width, credit)
+        report['mọi trang có chân trang mã QR bản nhẹ'] += 1
+        if s.different_first_page_header_footer and not s.first_page_footer.is_linked_to_previous:
+            full(s.first_page_footer, width, clean(s.first_page_footer) or credit)
         if even and not s.even_page_footer.is_linked_to_previous:
-            mini(s.even_page_footer, clean(s.even_page_footer) or credit)
+            full(s.even_page_footer, width, clean(s.even_page_footer) or credit)
     buf = io.BytesIO()
     d.save(buf)
     result = buf.getvalue()

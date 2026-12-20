@@ -270,6 +270,19 @@
 
   const logo = new URL('lemonmath-mark.svg', source).href;
   const qrCache = new Map();
+  let logoPng;
+  function footerLogo() {
+    logoPng ||= (async () => {
+      const image = new Image();
+      image.src = logo;
+      await image.decode();
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = 144;
+      canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
+      return canvas.toDataURL('image/png');
+    })().catch(() => logo);
+    return logoPng;
+  }
   function footerInfo({ credit = '', url, language = document.documentElement.lang } = {}) {
     const vietnamese = language === 'vi';
     const target = new URL(url || document.body.dataset.docUrl || document.querySelector('link[rel="canonical"]')?.href || location.pathname, 'https://lemonmath.com');
@@ -331,24 +344,24 @@
     return qrPathCache.get(url);
   }
 
-  /* The footer of a page. Bản nhẹ (20/12/2026): small grey text, no logo; the QR code and the link only on the first and
-   * the last page (full), the pages between get one small line "lemonmath.com · Trang 2/5" (mini). */
-  function footerElement(info, index, count, code, width = 188, mini = Boolean(index) && index !== 1 && index !== count) {
+  /* The footer of a page (21/12/2026, chủ dự án: "chỉ có trang cuối có link và mã QR như bản nhẹ…, các trang còn lại chỉ
+   * có logo quả chanh vàng"). The last page (full): small grey invitation, the link and a QR code about 1 cm wide; every
+   * other page (mini): the lemon logo alone (and the test code of a test with several versions). */
+  function footerElement(info, index, count, code, width = 188, mini = Boolean(index) && index !== count) {
     const foot = document.createElement('div');
     foot.className = 'lm-doc-footer' + (mini ? ' lm-doc-footer-mini' : '');
-    foot.innerHTML = mini ? '<div class="lm-doc-footer-copy"><div class="lm-doc-footer-main"><span>lemonmath.com</span></div></div><div class="lm-doc-footer-page"></div>' :
+    foot.innerHTML = mini ? '<img class="lm-doc-footer-logo" alt=""><div class="lm-doc-footer-copy"></div><div class="lm-doc-footer-page"></div>' :
       '<div class="lm-doc-footer-copy"><div class="lm-doc-footer-main"><span></span><a></a></div><div class="lm-doc-footer-note"></div></div><div class="lm-doc-footer-page"></div><a class="lm-doc-footer-qr"><img alt="QR Lemonmath"></a>';
     if (width < 150) foot.classList.add('lm-doc-footer-narrow');
-    if (index) {
-      const page = foot.querySelector('.lm-doc-footer-page');
-      page.textContent = pageLabel(index, count, '', info.language);
-      if (code) {
-        const line = document.createElement('div');
-        line.textContent = (info.language === 'vi' ? 'Mã đề thi ' : 'Test code ') + code;
-        page.append(line);
-      }
+    if (code) {
+      const line = document.createElement('div');
+      line.textContent = (info.language === 'vi' ? 'Mã đề thi ' : 'Test code ') + code;
+      foot.querySelector('.lm-doc-footer-page').append(line);
     }
-    if (mini) return { foot, ready: Promise.resolve() };
+    if (mini) {
+      const image = foot.querySelector('img');
+      return { foot, ready: footerLogo().then((png) => { image.src = png; return image.decode(); }).catch(() => {}) };
+    }
     foot.querySelector('span').textContent = info.prompt;
     const [link, qr] = foot.querySelectorAll('a');
     link.href = qr.href = info.url;
@@ -360,40 +373,29 @@
     return { foot, ready };
   }
 
+  let markSvg;
   async function nativeFooter(info, foot) {
-    const qr = await footerQrPath(info.url).catch(() => null);
-    const xml = (text) => text.replace(/[<&>"]/g, (character) => ({ '<': '&lt;', '&': '&amp;', '>': '&gt;', '"': '&quot;' })[character]);
-    const svg = (body) => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="12mm" viewBox="0 0 188 12"><path d="M0 .1H188" stroke="#ddd" stroke-width=".15"/><g fill="#777" font-family="Arial, sans-serif" font-size="2.47">${body}</g></svg>`)}")`;
-    // first page: the invitation, the link and the QR code; the pages after it: one small line (bản nhẹ, 20/12/2026)
-    const full = svg(`<text x="0" y="4.6">${xml(info.prompt)}<tspan fill="#2f6b4a">${xml(info.label)}</tspan></text>` +
-      (info.note ? `<text x="0" y="8">${xml(info.note)}</text>` : '') +
-      (qr ? `</g><g transform="translate(177 .6) scale(${(11 / qr.size).toFixed(5)})"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/><path fill="#333" d="${qr.d}"/>` : ''));
-    const mini = svg('<text x="0" y="4.6">lemonmath.com</text>');
+    // the page margin of every printed page: the lemon logo alone (the browser cannot tell which page is the last one,
+    // so the link and the QR code follow the content, after the last line: printFooter)
+    markSvg ||= fetch(info.logo).then((response) => response.ok ? response.text() : '').catch(() => '');
+    const mark = (await markSvg).replace('<svg ', '<svg x="0" y="1.5" width="7" height="7" ');
+    const asset = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="10mm" viewBox="0 0 188 10">${mark}</svg>`)}")`;
     const style = document.createElement('style');
-    const pageLabel = info.language === 'vi' ? 'Trang' : 'Page';
-    // The SVG spans the margin while the right margin box renders the browser's page counter.
     style.textContent = `@page lm-document {
-      @bottom-left { content: ${mini}; width: 145mm; overflow: visible; text-align: left; vertical-align: middle; }
-      @bottom-right { content: "${pageLabel} " counter(page) "/" counter(pages); }
-    }
-    @page lm-document:first { @bottom-left { content: ${full}; } }`;
+      @bottom-left { content: ${asset}; width: 145mm; overflow: visible; text-align: left; vertical-align: middle; }
+    }`;
     foot.append(style);
   }
 
   function printFooter(target, info) {
     target.querySelector(':scope > .lm-doc-print-footer')?.remove();
     target.classList.add('lm-doc-print-page');
-    const nativeMargins = 'CSSMarginRule' in window;
-    if (!info && nativeMargins) return Promise.resolve();
-    const { foot, ready } = info ? footerElement(info) : { foot: document.createElement('div'), ready: Promise.resolve() };
-    foot.classList.add('lm-doc-print-footer');
+    if (!info) return Promise.resolve();
+    // the link and the QR code once, after the last line of the document (on the last printed page)
+    const { foot, ready } = footerElement(info);
+    foot.classList.add('lm-doc-print-footer', 'lm-doc-print-fallback');
     target.append(foot);
-    if (!nativeMargins) {
-      // Keep the fallback's space in the document flow even when the footer is off.
-      foot.classList.add('lm-doc-footer', 'lm-doc-print-fallback');
-      if (!info) foot.style.visibility = 'hidden';
-      return ready;
-    }
+    if (!('CSSMarginRule' in window)) return ready;
     return ready.then(() => nativeFooter(info, foot));
   }
 
@@ -432,7 +434,7 @@
       pdf.setPage(index);
       const width = pdf.internal.pageSize.getWidth() - 22;
       const top = pdf.internal.pageSize.getHeight() - 21;
-      const mini = index !== 1 && index !== count;   // bản nhẹ: the QR code on the first and the last page only
+      const mini = index !== count;   // the link and the QR code on the last page, the lemon logo on the others
       const key = width + (mini ? '-mini' : '');
       if (!pictures.has(key)) {
         const canvas = await footerPicture(info, width, undefined, undefined, typography, mini);
@@ -440,8 +442,6 @@
         canvas.width = canvas.height = 0;
       }
       pdf.addImage(pictures.get(key), 'PNG', 11, top + 2, width, 12);
-      pdf.setFont('helvetica', 'normal').setFontSize(7).setTextColor(119);
-      pdf.text(pageLabel(index, count, '', info.language), width - (mini ? -11 : 3), top + 7.6, { align: 'right' });
       if (!mini) {
         pdf.link(11, top + 3, width - 40, 7, { url: info.url });
         pdf.link(width - 1, top + 2, 12, 12, { url: info.url });

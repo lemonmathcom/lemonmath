@@ -61,6 +61,7 @@
 .c-paper{display:none}
 @media print{
   .c-print-path>:not(.c-print-path,.c-print-target){display:none!important}
+  .c-print-path>.lm-doc-print-footer{display:grid!important}
   .c-print-path,.c-print-target{display:block!important;position:static!important;float:none!important;width:auto!important;max-width:none!important;min-height:0!important;height:auto!important;overflow:visible!important;border:none!important;margin:0!important;padding:0!important;background:white!important;color:black!important;box-shadow:none!important}
   .c-print-target :is(button,.c-actions,.c-lab,[role=status],input){display:none!important}
   .c-print-target .c-paper{display:block}

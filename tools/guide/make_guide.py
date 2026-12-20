@@ -319,9 +319,9 @@ def build(lang, outfile):
         canvas.drawCentredString(98 * mm, 9.5 * mm, first if n % 2 == 1 else second)
         canvas.setFont('BVP', 8.2)
         canvas.setFillColor(MUTED)
-        canvas.drawRightString((179 if n in (1, 4) else 192) * mm, 9.5 * mm, '%s %d/4' % (word, n))
-        # Chân trang mã QR, bản nhẹ (20/12/2026): lời mời, link và mã QR khoảng 1 cm ở trang đầu và trang cuối
-        if n in (1, 4):
+        canvas.drawRightString((179 if n == 4 else 192) * mm, 9.5 * mm, '%s %d/4' % (word, n))
+        # Chân trang mã QR, bản nhẹ (21/12/2026): lời mời, link và mã QR khoảng 1 cm chỉ ở trang cuối
+        if n == 4:
             canvas.setFont('BVP', 6.8)
             canvas.drawString(18 * mm, 5 * mm, prompt)
             x = 18 * mm + pdfmetrics.stringWidth(prompt, 'BVP', 6.8)

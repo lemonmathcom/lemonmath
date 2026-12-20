@@ -105,10 +105,10 @@ def builder(br, lang):
     word = download(page, '#tq-out [data-lp="word"][data-w="all"]')
     with ZipFile(word) as docx:
         layout = ET.fromstring(docx.read('word/document.xml')).findall('.//{*}pgMar')
-        # bản nhẹ (20/12/2026): footerNf.xml = first page of each part (link, QR), footerN.xml = the small line after it
+        # bản nhẹ (21/12/2026): one footer on every page (link, page number, QR)
         footers = [
             ''.join(ET.fromstring(docx.read(name)).itertext())
-            for name in docx.namelist() if re.fullmatch(r'word/footer[0-9]+f\.xml', name)
+            for name in docx.namelist() if re.fullmatch(r'word/footer[0-9]+\.xml', name)
         ]
     word_codes = [match.group(1) for footer in footers if (match := re.search(rf'{v} ([A-Z0-9]{{4}})', footer))]
     check(word_codes == codes, 'builder: Word footers match the preview')

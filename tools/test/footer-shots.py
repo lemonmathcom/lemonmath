@@ -34,10 +34,10 @@ def check(ok, what):
     bad += not ok
 
 
-def foot(pdf_path, name, page=0):
-    """Bottom of a PDF page as a picture; the QR codes read there."""
+def foot(pdf_path, name, page=-1):
+    """Bottom of a PDF page (the last one unless told) as a picture; the QR codes read there."""
     doc = pymupdf.open(pdf_path)
-    p = doc[min(page, doc.page_count - 1)]
+    p = doc[page if page >= 0 else doc.page_count - 1]
     clip = pymupdf.Rect(0, p.rect.height * 0.8, p.rect.width, p.rect.height)
     pix = p.get_pixmap(dpi=150, clip=clip)
     png = os.path.join(OUT, name + '.png')
@@ -45,6 +45,22 @@ def foot(pdf_path, name, page=0):
     big = p.get_pixmap(dpi=300, clip=clip)
     found = [r.text for r in zxingcpp.read_barcodes(Image.frombytes('RGB', (big.width, big.height), big.samples))]
     return found, doc.page_count
+
+
+def lemon(pdf_path, page):
+    """Whether the yellow lemon sits at the foot of that page."""
+    p = pymupdf.open(pdf_path)[page]
+    pix = p.get_pixmap(dpi=100, clip=pymupdf.Rect(0, p.rect.height * 0.85, p.rect.width, p.rect.height))
+    im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+    return sum(1 for r, g, b in im.getdata() if r > 230 and 190 < g < 235 and b < 120) > 15
+
+
+def other_pages(pdf, name, what):
+    """Pages before the last: no QR code, only the lemon logo."""
+    n = pymupdf.open(pdf).page_count
+    if n > 1:
+        qr1, _ = foot(pdf, name + '-trang-1', page=0)
+        check(not qr1 and lemon(pdf, 0), f'{what}: trang 1/{n} chỉ có logo quả chanh, không có QR {qr1}')
 
 
 def printed(page, name, wait=0):
@@ -69,25 +85,26 @@ with sync_playwright() as pw:
     url = '/' + os.path.relpath(lesson, os.environ.get('DIST', '/tmp/lm-dist')).replace('index.html', '')
     page.goto(SITE + url)
     check(page.locator('.lm-doc-footer-toggle').count() == 0, 'bài học: không còn ô bỏ chân trang')
-    qr, n = foot(printed(page, '1-bai-hoc', 800), '1-bai-hoc-chan-trang')
-    check(any(q.startswith('https://lemonmath.com/vi/lop-10/') for q in qr), f'bài học {url}: in ra có QR {qr}')
+    pdf = printed(page, '1-bai-hoc', 800)
+    qr, n = foot(pdf, '1-bai-hoc-chan-trang')
+    check(any(q.startswith('https://lemonmath.com/vi/lop-10/') for q in qr), f'bài học {url}: in ra, trang cuối có QR {qr}')
+    other_pages(pdf, '1-bai-hoc', 'bài học')
 
     # 2. a paper of the library
     page.goto(SITE + '/vi/tai-lieu/de-hsg-toan-10-trieu-son-4/')
     pdf = printed(page, '2-phieu-thu-vien', 800)
     qr, n = foot(pdf, '2-phieu-thu-vien-chan-trang')
-    check(any('lemonmath.com' in q for q in qr), f'phiếu Thư viện: in ra có QR {qr}')
-    if n > 1:
-        qr2, _ = foot(pdf, '2-phieu-thu-vien-trang-2', page=1)
-        text = pymupdf.open(pdf)[1].get_text()
-        check(not qr2, f'phiếu Thư viện: trang 2 chỉ có dòng nhỏ, không có QR {qr2}')
+    check(any('lemonmath.com' in q for q in qr), f'phiếu Thư viện: in ra, trang cuối có QR {qr}')
+    other_pages(pdf, '2-phieu-thu-vien', 'phiếu Thư viện')
 
     # 3. pages of their own
     for name, path in (('3-12-ky-nang-ngoai-tuyen', '/vi/12-ky-nang/offline/'),
                        ('4-y-nghia-cac-buoc-tien', '/vi/lich-su-toan-hoc/y-nghia-cac-buoc-tien/')):
         page.goto(SITE + path)
-        qr, n = foot(printed(page, name), name + '-chan-trang')
-        check(any('lemonmath.com' in q for q in qr), f'{path}: in ra có QR {qr}')
+        pdf = printed(page, name)
+        qr, n = foot(pdf, name + '-chan-trang')
+        check(any('lemonmath.com' in q for q in qr), f'{path}: in ra, trang cuối có QR {qr}')
+        other_pages(pdf, name, path)
 
     # 4. the teachers' test builder: own title, footer on by default, can be switched off
     page.goto(SITE + '/vi/giao-vien/#tq-app')
@@ -112,7 +129,8 @@ with sync_playwright() as pw:
     pdf = os.path.join(OUT, '5-tao-de.pdf')
     dl.value.save_as(pdf)
     qr, n = foot(pdf, '5-tao-de-pdf-chan-trang')
-    check(any('lemonmath.com' in q for q in qr), f'tạo đề: PDF tải về có QR {qr}')
+    check(any('lemonmath.com' in q for q in qr), f'tạo đề: PDF tải về, trang cuối có QR {qr}')
+    other_pages(pdf, '5-tao-de', 'tạo đề')
     page.locator('#tq-out [data-doc-footer]').uncheck()
     page.wait_for_function("!document.querySelector('#tq-out [data-lp]').disabled", timeout=90000)
     page.wait_for_timeout(500)
