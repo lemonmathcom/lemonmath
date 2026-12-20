@@ -16,25 +16,25 @@ young: true
 ⚽ 1
 :::
 
-Đặt lon đứng trên bàn. Thử đặt quả bóng như vậy. Vật nào dễ lăn đi hơn?
+Em đặt một chiếc lon đứng trên bàn rồi đặt quả bóng bên cạnh. Nếu đẩy nhẹ từng vật, em đoán vật nào dễ lăn đi hơn?
 
-Khối trụ có hai mặt đáy tròn bằng nhau. Khối cầu lăn được theo mọi hướng.
+Chiếc lon đứng vững trên một mặt đáy. Khối trụ có hai mặt đáy tròn bằng nhau. Còn khối cầu tròn đều nên lăn được theo mọi hướng.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Phần nào của lon sữa chạm mặt bàn? Quả bóng có mặt phẳng như thế không?
 
 ![Một lon sữa hình trụ và một quả bóng hình cầu](/assets/img/g2/g2-cylinders-and-spheres-01.svg)
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Em xếp các đồ vật trong hình thành hai nhóm nhé. Vật nào giống chiếc lon, vật nào giống quả bóng?
 
 ![Sáu đồ vật trên bàn: hộp bánh tròn, viên bi, cốc hình trụ, bóng đá, ống tre và bóng bàn](/assets/img/g2/g2-cylinders-and-spheres-02.svg)
 
 ## Em xem hình 3
 
-Em nhận ra điều gì?
+Nếu đẩy nhẹ các lon đang đứng và các quả bóng, nhóm nào dễ lăn đi hơn?
 
 ![Bốn lon sữa đứng cạnh ba quả bóng trên sàn](/assets/img/g2/g2-cylinders-and-spheres-03.svg)
 
@@ -56,7 +56,7 @@ Bóng tròn đều mọi phía. Đó là khối cầu.
 Khối trụ có mấy đáy?
 
 ::hint
-Thử đặt vật đứng rồi xoay nhẹ.
+Em nhìn cả phía trên và phía dưới chiếc lon rồi đếm các mặt tròn phẳng.
 
 ::solution
 Một trên, một dưới. Có $2$ đáy.
@@ -66,7 +66,7 @@ Một trên, một dưới. Có $2$ đáy.
 Khối cầu có mặt phẳng không?
 
 ::hint
-Thử đặt vật đứng rồi xoay nhẹ.
+Thử xoay quả bóng. Em có tìm được chỗ nào phẳng như đáy lon không?
 
 ::solution
 Không. Sờ quanh chỉ thấy mặt cong.
@@ -78,7 +78,7 @@ Không. Sờ quanh chỉ thấy mặt cong.
 Nêu tên vật giống khối cầu.
 
 ::hint
-Thử đặt vật đứng rồi xoay nhẹ.
+Ở sân chơi, em thấy đồ vật nào tròn đều và có thể lăn theo mọi hướng?
 
 ::solution
 Ví dụ, một viên bi.
@@ -88,7 +88,7 @@ Ví dụ, một viên bi.
 Đặt khối trụ thế nào để lăn?
 
 ::hint
-Thử đặt vật đứng rồi xoay nhẹ.
+Làm thế nào để phần cong của lon chạm mặt bàn thay cho đáy lon?
 
 ::solution
 Đặt nằm trên mặt cong rồi đẩy nhẹ.
@@ -96,8 +96,8 @@ Thử đặt vật đứng rồi xoay nhẹ.
 
 ## Tóm tắt
 
-- Khối trụ có hai mặt đáy tròn bằng nhau.
-- Khối cầu lăn được theo mọi hướng.
+- Khối trụ có hai đáy là hai hình tròn bằng nhau.
+- Khối cầu có thể lăn theo mọi hướng.
 
 ## Em tự kiểm tra
 
@@ -134,7 +134,7 @@ $15:5=3$ (chồng), vì $3\times5=15$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Cho lon nằm ngang rồi lăn nhẹ.
-2. So với quả bóng.
-3. Con thử tìm vật khác giống mỗi khối.
+1. Cùng con đặt lon nằm ngang trên bàn rồi đẩy nhẹ.
+2. Lăn thử quả bóng theo nhiều hướng rồi so sánh với cách lon lăn.
+3. Con tìm trong nhà một vật khác giống mỗi khối.
 :::
