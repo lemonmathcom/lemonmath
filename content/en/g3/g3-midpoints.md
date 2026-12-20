@@ -10,9 +10,9 @@ minutes: 15
 - Work out half of a segment, or the whole segment, when you know the midpoint.
 :::
 
-Picture a straight road with An's house, the school and Binh's house along it. From An's house to the school is $3$ km, and from the school to Binh's house is also $3$ km. Where does the school stand compared with the two houses? Is there anything special about that spot?
+Walk along a straight road from An's house to Binh's house. After $3$ km you reach the school. Another $3$ km takes you to Binh's house. What do you notice about the school's position?
 
-That spot has a name of its own. Once you know it, you can work out a length without measuring the whole road. We will name it and then put it to use.
+If you know how far An walks to school, can you work out the distance between the houses without measuring the whole road?
 
 ## Let's explore
 
@@ -42,7 +42,7 @@ Why do we halve? Because $MA$ and $MB$ are equal, so each one is $\dfrac{1}{2}$ 
 
 ## Examples
 
-First, practise spotting points between: walk from one point to another and see which points you pass.
+Trace the segment with your finger from one end to the other. Which points do you pass?
 
 :::example Points in between
 On a straight line there are four points $D$, $E$, $G$, $H$ in this order from left to right. Which points are between $D$ and $H$? Which point is between $E$ and $H$?
@@ -82,7 +82,7 @@ $$AM=12\div2=6\ \text{(cm)}.$$
 So $AM=6$ cm.
 :::
 
-Now go the other way: you know the half, and you find the whole segment.
+What if you know the length of just one half? How long is the whole segment?
 
 :::example Find $AB$
 $M$ is the midpoint of the line segment $AB$ and $MA=7$ cm. Find $AB$.
@@ -133,8 +133,8 @@ Many people slip up in these places, so don't worry if you do. Check your answer
 - Point $M$ is between $A$ and $B$ when going from $A$ to $B$ means passing through $M$.
 - $M$ is the midpoint of $AB$ when $M$ is between $A$ and $B$ and $MA=MB$.
 - When $M$ is the midpoint: $MA=AB\div2$ and $AB=MA\times2$.
-- Write the unit of length in the answer.
-So what about the question at the start? The school is between the two houses and the same distance from both, so it is the midpoint of the road. Remember: to find half, halve; to find the whole, double. A few practice questions will make it feel natural.
+- Write the unit of length after your answer.
+The school lies between the two houses, the same distance from each. It marks the midpoint of the stretch of road between them. Divide the full length by two to find half. Double the length of one half to find the full length.
 
 ## Practice
 
@@ -153,8 +153,8 @@ c) Which point is between $P$ and $Q$?
 **What you need:** $M$ is between $A$ and $B$ when going from $A$ to $B$ means passing through $M$.
 
 **Steps:**
-1. Go from the first point to the last and note the points you pass.
-2. Do not count the first and last points.
+1. Move from left to right and write down the points you pass.
+2. Leave out the two endpoints.
 
 ::solution
 Solution
@@ -186,7 +186,7 @@ c) $AB=30$ cm.
 
 **Steps:**
 1. Take the length of $AB$.
-2. Divide it by $2$, then check.
+2. Divide by $2$, then double your answer to check.
 
 ::solution
 Solution
@@ -212,7 +212,7 @@ Remember the last lesson on unit fractions. Find $\dfrac{1}{2}$ of $18$. Then le
 
 **Steps:**
 1. Work out $18\div2$.
-2. Compare with $AM$.
+2. Compare your result with $AM$.
 
 ::solution
 Solution
@@ -244,7 +244,7 @@ c) $MB=12$ cm.
 
 **Steps:**
 1. Take the length of one half.
-2. Multiply by $2$, then check.
+2. Multiply by $2$, then halve your answer to check.
 
 ::solution
 Solution
@@ -302,7 +302,7 @@ Ha says: "$AB=10$ cm and $M$ is between $A$ and $B$, so $AM=5$ cm". Where did Ha
 
 **Steps:**
 1. Can $AM$ be different from $5$ cm while $M$ is still between $A$ and $B$?
-2. Work out $MB$ and compare.
+2. Find $MB$ and compare the two lengths.
 
 ::solution
 Solution
@@ -328,7 +328,7 @@ b) The school is the midpoint of the road from Mai's house to Lan's house. From 
 **What you need:** when $M$ is the midpoint of $AB$, $MA=AB\div2$ and $AB=MA\times2$.
 
 **Steps:**
-1. Are we given the whole segment or one half?
+1. Do you know the full length or just half of it?
 2. Divide or multiply by $2$ and write the answer with its unit.
 
 ::solution
@@ -352,7 +352,7 @@ The line segment $AB$ is $16$ cm long. $M$ is the midpoint of $AB$ and $N$ is th
 **What you need:** a midpoint splits a segment into two equal parts. $N$ is between $A$ and $M$, and $M$ is between $N$ and $B$.
 
 **Steps:**
-1. Work out $AM$, then $AN$.
+1. Find $AM$ first, then $AN$.
 2. $NB=NM+MB$.
 
 ::solution

@@ -10,9 +10,9 @@ minutes: 15
 - Tính bán kính từ đường kính (và ngược lại), vẽ hình tròn bằng com-pa.
 :::
 
-Nam dùng com-pa vẽ một hình tròn. Bạn đặt đầu nhọn của com-pa tại điểm $O$ và mở com-pa ra $3$ cm. Hình tròn Nam vẽ có đường kính bao nhiêu xăng-ti-mét?
+Nam đặt đầu nhọn của com-pa ở điểm $O$, mở com-pa ra $3$ cm rồi vẽ một vòng. Theo em, đường kính hình tròn vừa vẽ dài bao nhiêu xăng-ti-mét?
 
-Muốn trả lời câu hỏi của Nam, trước hết ta cần gọi tên các phần của hình tròn. Khi biết tên và biết các phần ấy liên quan với nhau thế nào, em sẽ tìm ra đường kính chỉ bằng một phép tính ngắn.
+Em thử nhìn xem đầu nào của com-pa đứng yên, đầu nào vẽ nên đường tròn. Khoảng cách giữa hai đầu ấy giúp em tìm đường kính như thế nào?
 
 ## Cùng khám phá
 
@@ -35,7 +35,7 @@ Ta cùng nhìn hình và gọi tên từng phần:
 - Đoạn thẳng nối tâm $O$ với một điểm trên đường tròn (như $OA$, $OB$, $OC$) gọi là **bán kính**.
 - Đoạn thẳng $AB$ đi qua tâm $O$ và có hai đầu nằm trên đường tròn gọi là **đường kính**.
 
-Nhìn kĩ, đường kính $AB$ gồm hai bán kính $OA$ và $OB$ nối đuôi nhau. Vì vậy đường kính dài gấp đôi bán kính. Tâm $O$ nằm đúng giữa, nên là trung điểm của đường kính $AB$.
+Em lần theo đường kính $AB$. Hai bán kính $OA$ và $OB$ nối tiếp nhau, nên đường kính dài gấp đôi bán kính. Tâm $O$ chia đường kính thành hai phần bằng nhau và là trung điểm của $AB$.
 
 :::theorem Bán kính và đường kính
 Trong một hình tròn:
@@ -137,7 +137,7 @@ Vậy em cần mở com-pa $4$ cm.
 - Đường kính $=$ bán kính $\times2$; bán kính $=$ đường kính $:2$.
 - Độ mở com-pa bằng bán kính; ghi đơn vị trong đáp số.
 
-Vậy câu hỏi của Nam đã có lời đáp: com-pa mở bao nhiêu thì đó là bán kính, và đường kính gấp đôi bán kính. Em làm thêm vài bài ở phần luyện tập để nhớ lâu nhé.
+Em thử quay lại hình Nam vẽ. Độ mở của com-pa cho biết bán kính. Muốn tìm đường kính, em chỉ cần nhân đôi độ dài ấy.
 
 ## Luyện tập
 
@@ -157,7 +157,7 @@ c) $OB$ so với $OA$ như thế nào?
 
 **Gợi ý các bước:**
 1. Đoạn thẳng đó có đầu nào là tâm không?
-2. Có đi qua tâm và hai đầu trên đường tròn không?
+2. Đoạn đó có đi qua tâm và có cả hai đầu trên đường tròn không?
 
 ::solution
 Hình tròn có tâm $O$; hai điểm $A$, $B$ nằm trên đường tròn và $O$ nằm trên đoạn thẳng $AB$.
@@ -187,7 +187,7 @@ c) $10$ cm.
 
 **Gợi ý các bước:**
 1. Lấy bán kính.
-2. Nhân với $2$ rồi ghi đơn vị.
+2. Nhân với $2$ và ghi đơn vị đo.
 
 ::solution
 Trong một hình tròn, đường kính dài gấp hai lần bán kính, nên muốn tính đường kính ta lấy bán kính nhân với $2$.
@@ -211,7 +211,7 @@ Em hãy nhớ lại bài trước về trung điểm. Tâm $O$ là trung điểm
 
 **Gợi ý các bước:**
 1. $O$ là trung điểm của $AB$.
-2. Chia $AB$ cho $2$.
+2. Chia độ dài $AB$ cho $2$.
 
 ::solution
 Tâm $O$ là trung điểm của đường kính $AB$ nên $O$ chia $AB$ thành hai đoạn bằng nhau.
@@ -242,7 +242,7 @@ c) $30$ cm.
 
 **Gợi ý các bước:**
 1. Lấy đường kính.
-2. Chia cho $2$ rồi ghi đơn vị.
+2. Chia cho $2$ và ghi đơn vị đo.
 
 ::solution
 Trong một hình tròn, bán kính bằng một nửa đường kính, nên muốn tính bán kính ta lấy đường kính chia cho $2$.
@@ -272,7 +272,7 @@ c) Đường kính dài gấp đôi bán kính.
 
 **Gợi ý các bước:**
 1. Nhớ lại định nghĩa từng đoạn thẳng.
-2. Tìm ví dụ cho thấy câu sai.
+2. Nếu câu sai, em thử vẽ một ví dụ.
 
 ::solution
 a) **Đúng.** Mọi điểm trên đường tròn đều cách tâm một khoảng bằng nhau, nên mọi bán kính của một hình tròn đều bằng nhau.
@@ -294,7 +294,7 @@ Lan nói: "Hình tròn có đường kính $10$ cm thì bán kính là $20$ cm".
 
 **Gợi ý các bước:**
 1. Bán kính có thể lớn hơn đường kính không?
-2. Dùng phép tính đúng.
+2. Em cần nhân đôi hay chia đôi?
 
 ::solution
 Trong một hình tròn, bán kính bằng một nửa đường kính, nên muốn tìm bán kính ta phải chia đường kính cho $2$.
@@ -345,7 +345,7 @@ Ba hình tròn bằng nhau, mỗi hình có bán kính $4$ cm, được xếp th
 
 **Gợi ý các bước:**
 1. Tính đường kính mỗi hình tròn.
-2. Hàng gồm $3$ đường kính nối đuôi nhau.
+2. Em đếm được $3$ đường kính nối tiếp nhau.
 
 ::solution
 Bài giải

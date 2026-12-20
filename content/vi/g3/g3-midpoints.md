@@ -10,9 +10,9 @@ minutes: 15
 - Tính độ dài một nửa đoạn thẳng hoặc cả đoạn thẳng khi biết trung điểm.
 :::
 
-Nhà An, trường học và nhà Bình nằm trên cùng một con đường thẳng. Từ nhà An đến trường là $3$ km, từ trường đến nhà Bình cũng là $3$ km. Em thử nhìn xem: trường đứng ở đâu so với hai nhà? Vị trí ấy có gì đặc biệt?
+Từ nhà An đến trường rồi đến nhà Bình là một đường thẳng. An đi $3$ km thì tới trường. Từ đó, đi thêm $3$ km nữa là đến nhà Bình. Em thấy vị trí của trường có gì đặc biệt?
 
-Vị trí ấy có một cái tên riêng. Biết tên rồi, em tính được độ dài mà không cần đo cả con đường. Ta sẽ gọi tên nó, rồi dùng nó để tính.
+Nếu biết quãng đường từ nhà An đến trường, em có tìm được quãng đường từ nhà An đến nhà Bình mà không cần đo lại không?
 
 ## Cùng khám phá
 
@@ -42,7 +42,7 @@ Vì sao ta chia đôi? Vì $MA$ và $MB$ bằng nhau, nên mỗi đoạn là $\d
 
 ## Ví dụ
 
-Trước hết, ta luyện cách nhận ra điểm nằm giữa: đi từ điểm này sang điểm kia và xem mình đi qua những điểm nào.
+Em thử dùng ngón tay đi dọc theo đoạn thẳng từ đầu này đến đầu kia. Em đi qua những điểm nào?
 
 :::example Điểm ở giữa
 Trên một đường thẳng có bốn điểm $D$, $E$, $G$, $H$ theo thứ tự từ trái sang phải. Điểm nào nằm giữa $D$ và $H$? Điểm nào nằm giữa $E$ và $H$?
@@ -82,7 +82,7 @@ $$AM=12:2=6\ \text{(cm)}.$$
 Vậy $AM=6$ cm.
 :::
 
-Bây giờ làm ngược lại: biết một nửa, em tìm cả đoạn thẳng.
+Nếu chỉ biết độ dài một nửa, em tìm độ dài cả đoạn thế nào?
 
 :::example Tính $AB$
 $M$ là trung điểm của đoạn thẳng $AB$ và $MA=7$ cm. Tính $AB$.
@@ -133,8 +133,8 @@ Chỗ này nhiều bạn hay nhầm, em đừng lo. Làm xong, em thử lại b�
 - Điểm $M$ nằm giữa $A$ và $B$ khi đi từ $A$ đến $B$ phải qua $M$.
 - $M$ là trung điểm của $AB$ khi $M$ nằm giữa $A$, $B$ và $MA=MB$.
 - Khi $M$ là trung điểm: $MA=AB:2$ và $AB=MA\times2$.
-- Ghi đơn vị đo độ dài trong đáp số.
-Còn câu hỏi ở đầu bài? Trường nằm giữa hai nhà và cách đều hai nhà, nên trường là trung điểm của con đường. Em nhớ: muốn tìm một nửa thì chia đôi, muốn tìm cả đoạn thì nhân đôi. Em làm thêm vài bài luyện tập để quen tay nhé.
+- Em nhớ ghi đơn vị đo độ dài sau kết quả.
+Trường nằm giữa hai nhà và cách đều hai nhà. Vậy trường là trung điểm của đoạn đường nối hai nhà. Biết độ dài cả đoạn, em chia đôi để tìm một nửa. Biết độ dài một nửa, em nhân đôi để tìm cả đoạn.
 
 ## Luyện tập
 
@@ -153,8 +153,8 @@ c) Điểm nào nằm giữa $P$ và $Q$?
 **Kiến thức:** $M$ nằm giữa $A$ và $B$ khi đi từ $A$ đến $B$ phải qua $M$.
 
 **Gợi ý các bước:**
-1. Đi từ điểm đầu đến điểm cuối, ghi các điểm đi qua.
-2. Không tính hai điểm đầu và cuối.
+1. Em đi từ trái sang phải và ghi lại các điểm đi qua.
+2. Bỏ hai điểm ở hai đầu đoạn thẳng.
 
 ::solution
 Bài giải
@@ -186,7 +186,7 @@ c) $AB=30$ cm.
 
 **Gợi ý các bước:**
 1. Lấy độ dài $AB$.
-2. Chia cho $2$ rồi thử lại.
+2. Chia cho $2$ rồi nhân đôi để kiểm tra.
 
 ::solution
 Bài giải
@@ -212,7 +212,7 @@ Em hãy nhớ lại bài trước về một phần mấy. Tìm $\dfrac{1}{2}$ c
 
 **Gợi ý các bước:**
 1. Tính $18:2$.
-2. So sánh với $AM$.
+2. So sánh kết quả với $AM$.
 
 ::solution
 Bài giải
@@ -244,7 +244,7 @@ c) $MB=12$ cm.
 
 **Gợi ý các bước:**
 1. Lấy độ dài một nửa đoạn thẳng.
-2. Nhân với $2$ rồi thử lại.
+2. Nhân với $2$ rồi chia đôi để kiểm tra.
 
 ::solution
 Bài giải
@@ -302,7 +302,7 @@ Hà nói: "$AB=10$ cm, $M$ nằm giữa $A$ và $B$ nên $AM=5$ cm". Hà sai ở
 
 **Gợi ý các bước:**
 1. Có thể chọn $AM$ khác $5$ cm mà $M$ vẫn nằm giữa không?
-2. Tính $MB$ rồi so sánh.
+2. Tính $MB$ rồi so sánh hai đoạn.
 
 ::solution
 Bài giải
@@ -328,7 +328,7 @@ b) Trường học là trung điểm của đoạn đường từ nhà Mai đế
 **Kiến thức:** khi $M$ là trung điểm của $AB$ thì $MA=AB:2$ và $AB=MA\times2$.
 
 **Gợi ý các bước:**
-1. Đề cho cả đoạn hay một nửa đoạn?
+1. Em đã biết độ dài cả đoạn hay chỉ một nửa?
 2. Chọn chia hoặc nhân với $2$, ghi đáp số có đơn vị.
 
 ::solution
@@ -352,7 +352,7 @@ Vậy mỗi đoạn gỗ dài $8$ dm và từ nhà Mai đến nhà Lan dài $12$
 **Kiến thức:** trung điểm chia đoạn thẳng thành hai đoạn bằng nhau. $N$ nằm giữa $A$ và $M$, còn $M$ nằm giữa $N$ và $B$.
 
 **Gợi ý các bước:**
-1. Tính $AM$, rồi $AN$.
+1. Tìm $AM$ trước, rồi tính $AN$.
 2. $NB=NM+MB$.
 
 ::solution

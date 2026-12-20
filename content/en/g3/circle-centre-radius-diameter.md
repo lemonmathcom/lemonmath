@@ -10,9 +10,9 @@ minutes: 15
 - Work out the radius from the diameter (and the other way round) and draw a circle with compasses.
 :::
 
-Nam draws a circle with compasses. He puts the sharp point at a point $O$ and opens the compasses to $3$ cm. How many centimetres is the diameter of the circle he draws?
+Nam places the sharp point of his compasses at $O$, opens them to $3$ cm and draws a circle. What is the diameter of his circle in centimetres?
 
-To answer that, we first need names for the parts of a circle. Once you know the names and how the parts are linked, you can find the diameter with one short calculation.
+Which tip stays still as Nam draws? Which one traces the circle? Think about how the distance between the tips could help you find the diameter.
 
 ## Let's explore
 
@@ -35,7 +35,7 @@ Let's look at the picture and name each part:
 - A line segment from the centre $O$ to a point on the circle (such as $OA$, $OB$, $OC$) is called a **radius**.
 - The line segment $AB$ passes through the centre $O$ and has both ends on the circle. It is called a **diameter**.
 
-Look closely: the diameter $AB$ is made of two radii, $OA$ and $OB$, end to end. So the diameter is double the radius. The centre $O$ sits exactly in the middle, so it is the midpoint of the diameter $AB$.
+Trace the diameter $AB$ with your finger. The two radii $OA$ and $OB$ lie end to end, so the diameter is twice the radius. The centre $O$ divides the diameter into equal halves, making it the midpoint of $AB$.
 
 :::theorem Radius and diameter
 In a circle:
@@ -137,7 +137,7 @@ So you open the compasses to $4$ cm.
 - Diameter $=$ radius $\times2$; radius $=$ diameter $\div2$.
 - The opening of the compasses is the radius; write the unit in the answer.
 
-So Nam's question has an answer: the opening of the compasses is the radius, and the diameter is double it. Try a few questions in the practice section to remember it.
+Look back at Nam's circle. The distance between the tips of his compasses gives you the radius. Double that length to find the diameter.
 
 ## Practice
 
@@ -159,7 +159,7 @@ c) How does $OB$ compare with $OA$?
 
 **Steps:**
 1. Is one end of the segment the centre?
-2. Does it pass through the centre with both ends on the circle?
+2. Does it pass through the centre with both endpoints on the circle?
 
 ::solution
 In the circle with centre $O$, the points $A$ and $B$ are on the circle and $O$ is on the line segment $AB$.
@@ -189,7 +189,7 @@ c) $10$ cm.
 
 **Steps:**
 1. Take the radius.
-2. Multiply by $2$ and write the unit.
+2. Multiply by $2$ and include the unit.
 
 ::solution
 In a circle, the diameter is twice as long as the radius, so to find the diameter we multiply the radius by $2$.
@@ -213,7 +213,7 @@ Remember the last lesson on midpoints. The centre $O$ is the midpoint of the dia
 
 **Steps:**
 1. $O$ is the midpoint of $AB$.
-2. Divide $AB$ by $2$.
+2. Divide the length of $AB$ by $2$.
 
 ::solution
 The centre $O$ is the midpoint of the diameter $AB$, so $O$ divides $AB$ into two equal parts.
@@ -244,7 +244,7 @@ c) $30$ cm.
 
 **Steps:**
 1. Take the diameter.
-2. Divide by $2$ and write the unit.
+2. Divide by $2$ and include the unit.
 
 ::solution
 In a circle, the radius is half of the diameter, so to find the radius we divide the diameter by $2$.
@@ -274,7 +274,7 @@ c) The diameter is twice as long as the radius.
 
 **Steps:**
 1. Recall what each segment is.
-2. Look for an example that shows a statement is false.
+2. If a statement is false, try drawing an example that shows why.
 
 ::solution
 a) **True.** Every point on the circle is the same distance from the centre, so all radii of a circle are equal.
@@ -296,7 +296,7 @@ Lan says: "A circle with diameter $10$ cm has radius $20$ cm". Where did Lan go 
 
 **Steps:**
 1. Can a radius be longer than the diameter?
-2. Use the right operation.
+2. Should you double or halve?
 
 ::solution
 In a circle, the radius is half of the diameter, so to find the radius we must divide the diameter by $2$.
@@ -347,7 +347,7 @@ Three equal circles, each with radius $4$ cm, are placed in a row so that neighb
 
 **Steps:**
 1. Work out the diameter of each circle.
-2. The row is $3$ diameters end to end.
+2. Trace the $3$ diameters end to end.
 
 ::solution
 Solution
