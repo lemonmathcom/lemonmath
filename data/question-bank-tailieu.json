@@ -405,6 +405,36 @@
    "grade": 6,
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I MÔN TOÁN 6 – TRƯỜNG THCS TẢO DƯƠNG VĂN",
    "href": ""
+  },
+  "qd7hvf": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA ĐÁNH GIÁ CUỐI HỌC KỲ II MÔN TOÁN 6 NĂM HỌC 2025-2026 – TRƯỜNG THCS QUỲNH LIÊN",
+   "href": ""
+  },
+  "vcppa7": {
+   "grade": 6,
+   "title": "MA TRẬN ĐỀ KIỂM TRA GIỮA HỌC KÌ I - TOÁN 6 - NĂM HỌC 2025- 2026 – TRƯỜNG THCS BÍCH HÒA",
+   "href": ""
+  },
+  "xunhdm": {
+   "grade": 6,
+   "title": "KIỂM TRA CUỐI KÌ I NĂM HỌC: 2025 - 2026 MÔN TOÁN – LỚP 6 – TRƯỜNG THCS QUANG TRUNG",
+   "href": ""
+  },
+  "zykryr": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II – TRƯỜNG THCS BÍCH HÒA",
+   "href": ""
+  },
+  "4vlwl3": {
+   "grade": 7,
+   "title": "KIỂM TRA GIỮA HỌC KỲ I Môn: TOÁN 7 Năm học 2025 - 2026 – TRƯỜNG THCS PHẠM HUY THÔNG",
+   "href": ""
+  },
+  "a3hqw5": {
+   "grade": 7,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II MÔN TOÁN 7 NĂM HỌC 2025-2026 – TRƯỜNG THCS BÍCH HOÀ",
+   "href": ""
   }
  },
  "questions": [
@@ -50217,6 +50247,511 @@
    "options": [],
    "answer": "1700",
    "solution": "$17 \\cdot 85 + 15 \\cdot 17 = 17 \\cdot (85 + 15) = 17 \\cdot 100 = 1700$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nguyên $x$ thỏa mãn $25 - x = 55 + (-15)$ là:",
+   "options": [],
+   "answer": "-15",
+   "solution": "$25 - x = 40 \\Rightarrow x = 25 - 40 = -15$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-22",
+   "type": "tl",
+   "title": "Câu 21",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $A = 1 + 2 + 2^2 + 2^3 + \\dots + 2^{2023}$, $B = 2^{2025} : 2$. Tính $B - A$.",
+   "options": [],
+   "answer": "1",
+   "solution": "Ta có $A = 1 + 2 + 2^2 + \\dots + 2^{2023} \\Rightarrow 2A = 2 + 2^2 + \\dots + 2^{2024} \\Rightarrow A = 2A - A = 2^{2024} - 1$.\n$B = 2^{2025} : 2 = 2^{2024}$.\nVậy $B - A = 2^{2024} - (2^{2024} - 1) = 1$.",
+   "variant": false
+  },
+  {
+   "code": "qd7hvf",
+   "anchor": "qd7hvf-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Viết phân số dưới dạng số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số thập phân $\\dfrac{-3}{100}$ được viết dưới dạng số thập phân là",
+   "options": [
+    "– 0,003",
+    "– 0,3",
+    "– 3",
+    "– 0,03"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{-3}{100} = -0,03$.",
+   "variant": false
+  },
+  {
+   "code": "qd7hvf",
+   "anchor": "qd7hvf-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số 3,248 được làm tròn đến hàng phần mười là",
+   "options": [
+    "3,25",
+    "3,2",
+    "3",
+    "3,26"
+   ],
+   "answer": "B",
+   "solution": "Chữ số hàng phần trăm là 4 < 5 nên ta giữ nguyên chữ số hàng phần mười. Vậy 3,248 làm tròn đến hàng phần mười là 3,2.",
+   "variant": false
+  },
+  {
+   "code": "sj56ld",
+   "anchor": "sj56ld-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong cách viết sau đây, cách viết nào cho ta phân số?",
+   "options": [
+    "4/7",
+    "0,25/-3",
+    "5/0",
+    "6,23/7,4"
+   ],
+   "answer": "A",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Trong các phương án trên, chỉ có $\\dfrac{4}{7}$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "sj56ld",
+   "anchor": "sj56ld-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số đối của phân số $-\\dfrac{16}{25}$ là?",
+   "options": [
+    "16/25",
+    "25/16",
+    "6/8",
+    "10/75"
+   ],
+   "answer": "A",
+   "solution": "Phân số đối của $-\\dfrac{16}{25}$ là $\\dfrac{16}{25}$.",
+   "variant": false
+  },
+  {
+   "code": "sj56ld",
+   "anchor": "sj56ld-004-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán tỉ số phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $25\\%$ của $20$?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": "B",
+   "solution": "Ta có $25\\% \\cdot 20 = 0,25 \\cdot 20 = 5$.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây chia hết cho 2 và 5?",
+   "options": [
+    "1150",
+    "1155",
+    "5311",
+    "3536"
+   ],
+   "answer": "A",
+   "solution": "Số chia hết cho cả 2 và 5 phải có chữ số tận cùng là 0. Trong các số đã cho, chỉ có 1150 có tận cùng là 0.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Bài toán thực tế số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nhiệt độ lúc 12 giờ ở Bắc Kinh là $8^oC$, đến lúc 24 giờ cùng ngày, nhiệt độ đã giảm đi $10^oC$ so với lúc 12 giờ. Vậy nhiệt độ lúc 24 giờ trong ngày đó là:",
+   "options": [
+    "$0^oC$",
+    "$4^oC$",
+    "$18^oC$",
+    "$-2^oC$"
+   ],
+   "answer": "D",
+   "solution": "$8 - 10 = -2 (^oC)$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tính giá trị phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính $\\dfrac{3}{2}$ của $-36$ ta được kết quả là:",
+   "options": [
+    "$-24$",
+    "$-18$",
+    "$-54$",
+    "$-12$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $\\dfrac{3}{2} \\cdot (-36) = \\dfrac{3 \\cdot (-36)}{2} = \\dfrac{-108}{2} = -54$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Rút gọn phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Rút gọn phân số $\\dfrac{-32}{56}$ về tối giản, ta được:",
+   "options": [
+    "$\\dfrac{-16}{23}$",
+    "$\\dfrac{-16}{28}$",
+    "$\\dfrac{-4}{7}$",
+    "$\\dfrac{4}{7}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $\\dfrac{-32}{56} = \\dfrac{-32 : 8}{56 : 8} = \\dfrac{-4}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $x$ biết $x + 30\\% = \\dfrac{-1}{4}$:",
+   "options": [
+    "$\\dfrac{-5}{6}$",
+    "$\\dfrac{-11}{20}$",
+    "$\\dfrac{-20}{11}$",
+    "$\\dfrac{1}{20}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $x + \\dfrac{30}{100} = \\dfrac{-1}{4} \\Rightarrow x + \\dfrac{3}{10} = \\dfrac{-1}{4} \\Rightarrow x = \\dfrac{-1}{4} - \\dfrac{3}{10} = \\dfrac{-5}{20} - \\dfrac{6}{20} = \\dfrac{-11}{20}$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-18",
+   "type": "mc",
+   "title": "Câu 18",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Hỗn số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết hỗn số $-3\\dfrac{2}{3}$ dưới dạng phân số, ta được?",
+   "options": [
+    "$\\dfrac{-2}{1}$",
+    "$\\dfrac{-7}{3}$",
+    "$\\dfrac{-11}{3}$",
+    "$\\dfrac{11}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $-3\\dfrac{2}{3} = -\\left( 3 + \\dfrac{2}{3} \\right) = -\\left( \\dfrac{9}{3} + \\dfrac{2}{3} \\right) = -\\dfrac{11}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-19",
+   "type": "mc",
+   "title": "Câu 19",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $E$ là trung điểm của đoạn thẳng $MN = 16\\text{cm}$. Độ dài đoạn thẳng $EN$ là:",
+   "options": [
+    "$32\\text{cm}$",
+    "$16\\text{cm}$",
+    "$8\\text{cm}$",
+    "$4\\text{cm}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $E$ là trung điểm của $MN$ nên $EN = \\dfrac{MN}{2} = \\dfrac{16}{2} = 8\\text{cm}$.",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Chuyển hỗn số sang phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hỗn số $1\\dfrac{3}{4}$ viết dưới dạng phân số là:",
+   "options": [
+    "$\\dfrac{9}{4}$",
+    "$\\dfrac{7}{4}$",
+    "$\\dfrac{6}{4}$",
+    "$\\dfrac{8}{4}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $1\\dfrac{3}{4} = \\dfrac{1 \\cdot 4 + 3}{4} = \\dfrac{7}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-10",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tính toán phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $\\dfrac{7}{15} \\cdot \\dfrac{-23}{45} + \\dfrac{-7}{15} \\cdot \\dfrac{22}{45} - \\dfrac{8}{15}$",
+   "options": [],
+   "answer": "-1",
+   "solution": "Ta có: $\\dfrac{7}{15} \\cdot \\dfrac{-23}{45} + \\dfrac{-7}{15} \\cdot \\dfrac{22}{45} - \\dfrac{8}{15} = \\dfrac{7}{15} \\cdot \\left( \\dfrac{-23}{45} - \\dfrac{22}{45} \\right) - \\dfrac{8}{15} = \\dfrac{7}{15} \\cdot (-1) - \\dfrac{8}{15} = \\dfrac{-7}{15} - \\dfrac{8}{15} = \\dfrac{-15}{15} = -1.$",
+   "variant": false
+  },
+  {
+   "code": "3vsflt",
+   "anchor": "3vsflt-008-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $7^{10} : 7$ viết dưới dạng lũy thừa là",
+   "options": [
+    "$7^9$",
+    "$7^{11}$",
+    "$7^{10}$",
+    "$7^1$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $7^{10} : 7 = 7^{10} : 7^1 = 7^{10-1} = 7^9$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa của số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $3^2 \\cdot 3^3$ là?",
+   "options": [
+    "$3^5$",
+    "$3^6$",
+    "$3^3$",
+    "$3^7$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $3^2 \\cdot 3^3 = 3^{2+3} = 3^5$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Phép nhân số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $(-3,5) \\cdot \\dfrac{2}{7}$ bằng",
+   "options": [
+    "1",
+    "-1",
+    "-10",
+    "-0,1"
+   ],
+   "answer": "B",
+   "solution": "Ta có $(-3,5) \\cdot \\dfrac{2}{7} = \\dfrac{-7}{2} \\cdot \\dfrac{2}{7} = -1$.",
+   "variant": false
+  },
+  {
+   "code": "4zozud",
+   "anchor": "4zozud-009-14",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Phép tính số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $(-0,7) + 2\\dfrac{1}{5}$.",
+   "options": [],
+   "answer": "1,5",
+   "solution": "Ta có: $(-0,7) + 2\\dfrac{1}{5} = -\\dfrac{7}{10} + \\dfrac{11}{5} = -\\dfrac{7}{10} + \\dfrac{22}{10} = \\dfrac{15}{10} = \\dfrac{3}{2} = 1,5$.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nhận biết đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đa thức nào là đa thức một biến?",
+   "options": [
+    "$27x^2 - 3y + 15$",
+    "$2022x^3 - x^2 + 15$",
+    "$5xy - x^3 + 1$",
+    "$xyz - 2xy + 5$"
+   ],
+   "answer": "B",
+   "solution": "Đa thức một biến là đa thức chỉ chứa một loại biến. Trong các phương án trên, $2022x^3 - x^2 + 15$ chỉ chứa biến $x$ nên là đa thức một biến.",
+   "variant": false
+  },
+  {
+   "code": "frdyd5",
+   "anchor": "frdyd5-001-01",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Tìm số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số $\\dfrac{-2}{3}$ là",
+   "options": [
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{2}{3}$",
+    "$\\dfrac{-3}{2}$",
+    "0,66"
+   ],
+   "answer": "B",
+   "solution": "Số đối của số hữu tỉ $a$ là $-a$. Số đối của $\\dfrac{-2}{3}$ là $-\\left(\\dfrac{-2}{3}\\right) = \\dfrac{2}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "frdyd5",
+   "anchor": "frdyd5-001-14",
+   "type": "mc",
+   "title": "Câu 21",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $\\left(\\dfrac{-1}{2}\\right)^{2023} : \\left(\\dfrac{-1}{2}\\right)^3$ là",
+   "options": [
+    "$1^{2020}$",
+    "$1^{1011}$",
+    "$\\left(\\dfrac{-1}{2}\\right)^{2026}$",
+    "$\\left(\\dfrac{-1}{2}\\right)^{2020}$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng quy tắc chia hai lũy thừa cùng cơ số: $a^m : a^n = a^{m-n}$. Ta có $\\left(\\dfrac{-1}{2}\\right)^{2023} : \\left(\\dfrac{-1}{2}\\right)^3 = \\left(\\dfrac{-1}{2}\\right)^{2023-3} = \\left(\\dfrac{-1}{2}\\right)^{2020}$.",
+   "variant": false
+  },
+  {
+   "code": "frdyd5",
+   "anchor": "frdyd5-001-15",
+   "type": "mc",
+   "title": "Câu 22",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $(5^3)^4$ là",
+   "options": [
+    "$5^{15}$",
+    "$5^7$",
+    "$5^{12}$",
+    "$5^{81}$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng quy tắc lũy thừa của lũy thừa: $(a^m)^n = a^{m \\cdot n}$. Ta có $(5^3)^4 = 5^{3 \\cdot 4} = 5^{12}$.",
+   "variant": false
+  },
+  {
+   "code": "jn3day",
+   "anchor": "jn3day-007-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số $\\dfrac{2}{3}$ là",
+   "options": [
+    "$-\\dfrac{2}{3}$",
+    "$-\\dfrac{3}{2}$",
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{3}{-2}$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của số hữu tỉ $x$ là $-x$. Số đối của $\\dfrac{2}{3}$ là $-\\dfrac{2}{3}$.",
    "variant": false
   }
  ]
