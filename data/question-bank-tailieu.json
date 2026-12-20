@@ -355,6 +355,16 @@
    "grade": 8,
    "title": "ĐỀ KIỂM TRA CHẤT LƯỢNG CUỐI HỌC KÌ II NĂM HỌC 2025 – 2026 MÔN TOÁN 8 – THCS PHẠM HUY THÔNG",
    "href": ""
+  },
+  "2gug2q": {
+   "grade": 6,
+   "title": "MA TRẬN, BẢN ĐẶC TẢ, ĐỀ KIỂM TRA GIỮA HỌC KÌ I LỚP 6 (CTST)",
+   "href": ""
+  },
+  "3t34ze": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA CUỐI KỲ II MÔN TOÁN 6 – Trường THCS",
+   "href": ""
   }
  },
  "questions": [
@@ -49092,6 +49102,353 @@
    ],
    "answer": "D",
    "solution": "Ta có: $\\dfrac{12}{CD} = \\dfrac{2}{3} \\Rightarrow CD = \\dfrac{12 \\cdot 3}{2} = 18\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "2gug2q",
+   "anchor": "2gug2q-002-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp $P$ các số tự nhiên lớn hơn 9 có thể viết là",
+   "options": [
+    "$P = \\{x \\in \\mathbb{N} | x < 10\\}$",
+    "$P = \\{x \\in \\mathbb{N} | x \\le 10\\}$",
+    "$P = \\{x \\in \\mathbb{N} \\mid x > 10\\}$",
+    "$P = \\{x \\in \\mathbb{N} | x \\ge 10\\}$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp các số tự nhiên lớn hơn 9 là các số tự nhiên từ 10 trở lên, tức là $x \\ge 10$. Vậy $P = \\{x \\in \\mathbb{N} | x \\ge 10\\}$.",
+   "variant": false
+  },
+  {
+   "code": "2qvdzm",
+   "anchor": "2qvdzm-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Rút gọn phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn phân số $\\dfrac{-12}{18}$ về dạng phân số tối giản ta được kết quả là:",
+   "options": [
+    "$\\dfrac{-6}{9}$",
+    "$\\dfrac{-2}{3}$",
+    "$\\dfrac{-3}{4}$",
+    "$\\dfrac{-2}{6}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{-12}{18} = \\dfrac{-12:6}{18:6} = \\dfrac{-2}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "2qvdzm",
+   "anchor": "2qvdzm-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Phân số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số đối của $\\dfrac{11}{-15}$ là:",
+   "options": [
+    "$\\dfrac{-11}{15}$",
+    "$\\dfrac{15}{11}$",
+    "$\\dfrac{-15}{11}$",
+    "$\\dfrac{11}{15}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{11}{-15} = \\dfrac{-11}{15}$. Số đối của $\\dfrac{-11}{15}$ là $-\\dfrac{-11}{15} = \\dfrac{11}{15}$.",
+   "variant": false
+  },
+  {
+   "code": "2qvdzm",
+   "anchor": "2qvdzm-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm ẩn trong phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của $x$ trong đẳng thức $\\dfrac{x}{36} = \\dfrac{-5}{12}$ là",
+   "options": [
+    "$x = -10$",
+    "$x = -18$",
+    "$x = -15$",
+    "$x = -12$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{x}{36} = \\dfrac{-5}{12} \\implies x = \\dfrac{-5 \\cdot 36}{12} = -5 \\cdot 3 = -15$.",
+   "variant": false
+  },
+  {
+   "code": "3t34ze",
+   "anchor": "3t34ze-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tỉ số phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tỉ số phần trăm của $\\dfrac{3}{16}$ và $\\dfrac{1}{4}$ là:",
+   "options": [
+    "0,75%",
+    "7,5%",
+    "75%",
+    "750%"
+   ],
+   "answer": "C",
+   "solution": "Tỉ số phần trăm của $\\dfrac{3}{16}$ và $\\dfrac{1}{4}$ là: $\\left(\\dfrac{3}{16} : \\dfrac{1}{4}\\right) \\cdot 100\\% = \\left(\\dfrac{3}{16} \\cdot 4\\right) \\cdot 100\\% = \\dfrac{3}{4} \\cdot 100\\% = 75\\%$.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Số liền trước, liền sau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chỉ ra cặp số tự nhiên liền trước và liền sau của số 99.",
+   "options": [
+    "(97; 98)",
+    "(98; 100)",
+    "(100; 101)",
+    "(97; 101)"
+   ],
+   "answer": "B",
+   "solution": "Số liền trước của 99 là 98, số liền sau của 99 là 100.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả phép tính 13 – 5 + 3 là:",
+   "options": [
+    "11",
+    "12",
+    "8",
+    "10"
+   ],
+   "answer": "A",
+   "solution": "13 – 5 + 3 = 8 + 3 = 11.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả phép tính 2⁴ . 2 là:",
+   "options": [
+    "2⁴",
+    "2³",
+    "2⁶",
+    "2⁵"
+   ],
+   "answer": "D",
+   "solution": "2⁴ . 2 = 2⁴ . 2¹ = 2⁴⁺¹ = 2⁵.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/prime-numbers",
+   "skill": "Phân tích ra thừa số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số 75 được phân tích ra thừa số nguyên tố là:",
+   "options": [
+    "2 . 3 . 5",
+    "3 . 5 . 7",
+    "3 . 5²",
+    "3² . 5"
+   ],
+   "answer": "C",
+   "solution": "75 = 3 . 25 = 3 . 5².",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau đây, cách viết nào cho ta phân số:",
+   "options": [
+    "2025/-2026",
+    "-20,27/20,25",
+    "-2026/0",
+    "3004/19,75"
+   ],
+   "answer": "A",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Cách viết $\\dfrac{2025}{-2026}$ thỏa mãn điều kiện này.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tìm số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số đối của phân số $-\\dfrac{16}{25}$ là ?",
+   "options": [
+    "10/75",
+    "25/16",
+    "6/8",
+    "16/25"
+   ],
+   "answer": "D",
+   "solution": "Số đối của $-\\dfrac{16}{25}$ là $\\dfrac{16}{25}$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Chuyển hỗn số sang phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hỗn số $5\\dfrac{2}{3}$ được viết dưới dạng phân số là ?",
+   "options": [
+    "7/3",
+    "10/3",
+    "10/15",
+    "17/3"
+   ],
+   "answer": "D",
+   "solution": "$5\\dfrac{2}{3} = \\dfrac{5 \\cdot 3 + 2}{3} = \\dfrac{17}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Tính hợp lý biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính hợp lý biểu thức $\\dfrac{2}{11} - \\dfrac{3}{8} + \\dfrac{4}{11} - \\dfrac{6}{11} - \\dfrac{5}{8}$ được kết quả là:",
+   "options": [
+    "2/11",
+    "-1",
+    "-9/11",
+    "1"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\left(\\dfrac{2}{11} + \\dfrac{4}{11} - \\dfrac{6}{11}\\right) + \\left(-\\dfrac{3}{8} - \\dfrac{5}{8}\\right) = 0 + \\left(-\\dfrac{8}{8}\\right) = -1$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-006-08",
+   "type": "tl",
+   "title": "Bài 4a",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x biết: $5,02 - x = 7,02$.",
+   "options": [],
+   "answer": "-2",
+   "solution": "$5,02 - x = 7,02 \\implies x = 5,02 - 7,02 \\implies x = -2$.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số $2^4$ bằng:",
+   "options": [
+    "$4^2$",
+    "$3^3$",
+    "$1^5$",
+    "$2^2 + 2^2$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $2^4 = 16$ và $4^2 = 16$. Vậy $2^4 = 4^2$.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số sau đây, số nào chia hết cho $2^3$?",
+   "options": [
+    "$3^2$",
+    "$5^3$",
+    "$4^2$",
+    "$6^2$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $2^3 = 8$. Trong các số $3^2=9$, $5^3=125$, $4^2=16$, $6^2=36$, chỉ có $16$ chia hết cho $8$.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-09",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính (Tính hợp lí nếu có thể): $12 \\cdot 25 + 85 : 17 - 205$",
+   "options": [],
+   "answer": "100",
+   "solution": "Ta có $12 \\cdot 25 + 85 : 17 - 205 = 300 + 5 - 205 = 305 - 205 = 100$.",
    "variant": false
   }
  ]

@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51504,
+  "questionCount": 51521,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -59184,6 +59184,23 @@
     "6bfd7bf4affb38d5314a41df": {"source":"[[LM0]]Trong một đường tròn, hai góc nội tiếp bằng nhau thì cùng chắn một cung.[[LM1]]\n","en":"[[LM0]]In a circle, equal inscribed angles always subtend the same arc.[[LM1]]\n"},
     "85771da94def37d78395a38f": {"source":"[[LM0]]Hai góc nội tiếp bằng nhau chắn hai cung bằng nhau, nhưng không nhất thiết cùng chắn một cung.[[LM1]]\n","en":"[[LM0]]Equal inscribed angles subtend equal arcs, which need not be the same arc.[[LM1]]\n"},
     "24eae254f2238b4a515c4cd1": {"source":"[[LM0]]Cho tứ giác [[LM1]] là tứ giác nội tiếp. Khẳng định nào sau đây là đúng?[[LM2]]\n","en":"[[LM0]]Quadrilateral [[LM1]] is cyclic. Which statement is true?[[LM2]]\n"},
-    "8b347fb53d1dff576d286372": {"source":"[[LM0]]Trong tứ giác nội tiếp, tổng hai góc đối bằng [[LM1]]. Do đó [[LM2]].[[LM3]]\n","en":"[[LM0]]Opposite angles of a cyclic quadrilateral sum to [[LM1]]. Therefore [[LM2]].[[LM3]]\n"}
+    "8b347fb53d1dff576d286372": {"source":"[[LM0]]Trong tứ giác nội tiếp, tổng hai góc đối bằng [[LM1]]. Do đó [[LM2]].[[LM3]]\n","en":"[[LM0]]Opposite angles of a cyclic quadrilateral sum to [[LM1]]. Therefore [[LM2]].[[LM3]]\n"},
+    "24784be42477a0427656de61": {"source":"[[LM0]]Tập hợp các số tự nhiên lớn hơn [[LM1]] là các số tự nhiên từ [[LM2]] trở lên, tức là [[LM3]]. Vậy [[LM4]].[[LM5]]\n","en":"[[LM0]]The natural numbers greater than [[LM1]] start at [[LM2]], so [[LM3]]. Hence [[LM4]].[[LM5]]\n"},
+    "cc2a1e91d892c88aed6cf61c": {"source":"[[LM0]]Rút gọn phân số [[LM1]] về dạng phân số tối giản ta được kết quả là:[[LM2]]\n","en":"[[LM0]]Which is the simplest form of [[LM1]]?[[LM2]]\n"},
+    "36ce386e1caafb0884e9ef72": {"source":"[[LM0]]Phân số đối của [[LM1]] là:[[LM2]]\n","en":"[[LM0]]What is the additive inverse of [[LM1]]?[[LM2]]\n"},
+    "1828ae6d9e5cb1fd12e5303d": {"source":"[[LM0]]Giá trị của [[LM1]] trong đẳng thức [[LM2]] là[[LM3]]\n","en":"[[LM0]]The value of [[LM1]] in the equation [[LM2]] is[[LM3]]\n"},
+    "2cf08a3cf6ea4e2a74121343": {"source":"[[LM0]]Tỉ số phần trăm của [[LM1]] và [[LM2]] là:[[LM3]]\n","en":"[[LM0]]What percentage of [[LM2]] is [[LM1]]?[[LM3]]\n"},
+    "cfd458c1afd571adaeb0bc49": {"source":"[[LM0]]Chỉ ra cặp số tự nhiên liền trước và liền sau của số [[LM1]].[[LM2]]\n","en":"[[LM0]]Which natural numbers come immediately before and after [[LM1]], respectively?[[LM2]]\n"},
+    "5c3b18ce2cecbe341e350a41": {"source":"[[LM0]]Kết quả phép tính [[LM1]] – [[LM2]] + [[LM3]] là:[[LM4]]\n","en":"[[LM0]]Evaluate [[LM1]] – [[LM2]] + [[LM3]].[[LM4]]\n"},
+    "dfb5f9c36baf576e8a6fbc06": {"source":"[[LM0]]Kết quả phép tính [[LM1]]⁴ . [[LM2]] là:[[LM3]]\n","en":"[[LM0]]Evaluate [[LM1]]⁴ × [[LM2]].[[LM3]]\n"},
+    "f8bce98d1b675f312b8b75ee": {"source":"[[LM0]]Số [[LM1]] được phân tích ra thừa số nguyên tố là:[[LM2]]\n","en":"[[LM0]]What is the prime factorization of [[LM1]]?[[LM2]]\n"},
+    "e5070d63ec83928af2564da5": {"source":"[[LM0]]Phân số có dạng [[LM1]] với [[LM2]]. Cách viết [[LM3]] thỏa mãn điều kiện này.[[LM4]]\n","en":"[[LM0]]A fraction has the form [[LM1]], where [[LM2]]. The expression [[LM3]] meets these conditions.[[LM4]]\n"},
+    "6c6ba89ad3599e49ae37a688": {"source":"[[LM0]]Phân số đối của phân số [[LM1]] là ?[[LM2]]\n","en":"[[LM0]]What is the additive inverse of [[LM1]]?[[LM2]]\n"},
+    "410c6fe04640d518b03c3c60": {"source":"[[LM0]]Hỗn số [[LM1]] được viết dưới dạng phân số là ?[[LM2]]\n","en":"[[LM0]]Which fraction is equivalent to the mixed number [[LM1]]?[[LM2]]\n"},
+    "759529bf9221354f41d00023": {"source":"[[LM0]]Tính hợp lý biểu thức [[LM1]] được kết quả là:[[LM2]]\n","en":"[[LM0]]Evaluate [[LM1]] efficiently.[[LM2]]\n"},
+    "b3d9bc9a845cd0f50748e51f": {"source":"[[LM0]]Tìm x biết: [[LM1]].[[LM2]]\n","en":"[[LM0]]Find x if [[LM1]].[[LM2]]\n"},
+    "56ff6ac45d091db1ff8599ad": {"source":"[[LM0]]Số [[LM1]] bằng:[[LM2]]\n","en":"[[LM0]]Which expression is equal to [[LM1]]?[[LM2]]\n"},
+    "60ffcdc172d6b92ee87a85d6": {"source":"[[LM0]]Ta có [[LM1]]. Trong các số [[LM2]], [[LM3]], [[LM4]], [[LM5]], chỉ có [[LM6]] chia hết cho [[LM7]].[[LM8]]\n","en":"[[LM0]]We have [[LM1]]. Of the numbers [[LM2]], [[LM3]], [[LM4]] and [[LM5]], only [[LM6]] is divisible by [[LM7]].[[LM8]]\n"},
+    "04c1b5fc7a945ff60530f79b": {"source":"[[LM0]]Thực hiện phép tính (Tính hợp lí nếu có thể): [[LM1]][[LM2]]\n","en":"[[LM0]]Evaluate the following expression, simplifying where possible: [[LM1]][[LM2]]\n"}
   }
 }
