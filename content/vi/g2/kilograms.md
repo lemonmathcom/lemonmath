@@ -16,13 +16,13 @@ young: true
 🍚 1
 :::
 
-Mỗi hộp có $1$ lít nước. Hai hộp có $2$ lít. Túi gạo nặng $1$ ki-lô-gam.
+Em nhìn hai hộp nước và túi gạo nhé. Mỗi hộp có $1$ lít nước, vậy hai hộp có $2$ lít. Còn túi gạo nặng $1$ ki-lô-gam.
 
-Cân để biết nặng bao nhiêu ki-lô-gam (kg). Đong nước bằng lít (l).
+Muốn biết túi gạo nặng bao nhiêu ki-lô-gam (kg), em dùng cân. Muốn biết có bao nhiêu nước, em đong bằng lít (l).
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Trong hình, em thấy người ta dùng đơn vị nào để ghi lượng nước?
 
 ![Đong lượng nước bằng lít. Lít đo lượng chất lỏng, không đo khối lượng.](/assets/img/lemonmath80/vi/LM-008-g2-kilograms.svg)
 
@@ -44,7 +44,7 @@ Cộng cùng đơn vị. $4+3=7$ lít.
 Đo khối lượng mèo bằng gì?
 
 ::hint
-Chọn đơn vị trước. Xem mình đang cân hay đong.
+Khi khám cho mèo, bác sĩ đặt mèo lên dụng cụ nào để biết nó nặng bao nhiêu?
 
 ::solution
 Dùng cân, đọc số kg.
@@ -54,7 +54,7 @@ Dùng cân, đọc số kg.
 Đong nước dùng kg hay lít?
 
 ::hint
-Chọn đơn vị trước. Xem mình đang cân hay đong.
+Em nhớ lại đơn vị ghi trên bình đong nước trong bếp nhé.
 
 ::solution
 Đong bằng bình có vạch lít.
@@ -66,7 +66,7 @@ Chọn đơn vị trước. Xem mình đang cân hay đong.
 Hai túi nặng $5$ kg và $3$ kg. Tổng bao nhiêu?
 
 ::hint
-Chọn đơn vị trước. Xem mình đang cân hay đong.
+Gộp hai túi lại, em dùng phép tính nào? Nhớ ghi kg sau kết quả.
 
 ::solution
 $5+3=8$ kg.
@@ -76,7 +76,7 @@ $5+3=8$ kg.
 Bình có $10$ lít. Rót ra $2$ lít. Còn mấy lít?
 
 ::hint
-Chọn đơn vị trước. Xem mình đang cân hay đong.
+Rót nước ra thì lượng nước trong bình tăng hay giảm? Em chọn phép tính rồi ghi đơn vị lít nhé.
 
 ::solution
 $10-2=8$ lít.
@@ -84,8 +84,8 @@ $10-2=8$ lít.
 
 ## Tóm tắt
 
-- Cân để biết nặng bao nhiêu ki-lô-gam (kg).
-- Đong nước bằng lít (l).
+- Dùng cân để đo khối lượng theo ki-lô-gam (kg).
+- Dùng bình đong để đo lượng nước theo lít (l).
 
 ## Em tự kiểm tra
 
@@ -122,7 +122,7 @@ $16-7=9$ (l).
 ## Chơi cùng bố mẹ
 
 :::game
-1. Tìm chữ kg trên gói gạo.
-2. Tìm số lít trên chai nước.
-3. Con thử chọn dụng cụ để đo từng thứ.
+1. Cùng con tìm chữ kg trên một gói gạo trong bếp.
+2. Đọc nhãn chai nước xem chai đựng bao nhiêu lít.
+3. Con chọn dụng cụ để cân gạo và dụng cụ để đong nước.
 :::
