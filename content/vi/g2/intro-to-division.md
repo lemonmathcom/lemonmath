@@ -15,9 +15,9 @@ young: true
 🍊 3 2
 :::
 
-Chia $6$ quả vào $2$ đĩa. Mỗi lượt đặt lên mỗi đĩa một quả. Mỗi đĩa được $3$ quả.
+Em chia đều $6$ quả cam vào $2$ đĩa. Mỗi lượt, em đặt lên mỗi đĩa một quả cho đến khi hết cam. Vậy mỗi đĩa được $3$ quả.
 
-Đọc $6:2=3$ là sáu chia hai bằng ba. Tổng số là $6$, số nhóm là $2$. Mỗi nhóm có $3$. Thử lại bằng $3\times2=6$.
+Em đọc $6:2=3$ là sáu chia hai bằng ba. Có tất cả $6$ quả, chia đều thành $2$ nhóm, mỗi nhóm $3$ quả. Em thử nhân lại xem có đủ số cam ban đầu không nhé. Ta có $3\times2=6$.
 
 ## Cùng làm 1
 
@@ -37,7 +37,7 @@ Hai đĩa vừa đủ. $10:5=2$.
 Chia đều $6$ bánh cho $3$ bạn.
 
 ::hint
-Chia lần lượt, mỗi nhóm một vật mỗi lượt.
+Mỗi lượt, em phát cho mỗi bạn một chiếc bánh. Khi hết bánh, mỗi bạn có mấy chiếc?
 
 ::solution
 $6:3=2$. Mỗi bạn hai chiếc.
@@ -47,7 +47,7 @@ $6:3=2$. Mỗi bạn hai chiếc.
 Xếp $12$ hoa, mỗi lọ $2$ bông.
 
 ::hint
-Chia lần lượt, mỗi nhóm một vật mỗi lượt.
+Cứ hai bông hoa, em cắm vào một lọ. Em đếm xem cần mấy lọ nhé.
 
 ::solution
 $12:2=6$. Cần sáu lọ.
@@ -59,7 +59,7 @@ $12:2=6$. Cần sáu lọ.
 Đọc $15:5=3$.
 
 ::hint
-Chia lần lượt, mỗi nhóm một vật mỗi lượt.
+Em đọc từ trái sang phải, gặp dấu hai chấm thì đọc là “chia”, gặp dấu bằng thì đọc là “bằng”.
 
 ::solution
 Mười lăm chia năm bằng ba.
@@ -69,7 +69,7 @@ Mười lăm chia năm bằng ba.
 Thử lại $10:2=5$.
 
 ::hint
-Chia lần lượt, mỗi nhóm một vật mỗi lượt.
+Em nhân thương với số chia xem có được số bị chia không nhé.
 
 ::solution
 Nhân ngược lại. $5\times2=10$.
@@ -78,9 +78,9 @@ Nhân ngược lại. $5\times2=10$.
 ## Tóm tắt
 
 - Đọc $6:2=3$ là sáu chia hai bằng ba.
-- Tổng số là $6$, số nhóm là $2$.
-- Mỗi nhóm có $3$.
-- Thử lại bằng $3\times2=6$.
+- Có tất cả $6$ quả cam, chia đều thành $2$ nhóm.
+- Mỗi nhóm được $3$ quả cam.
+- Em nhân lại để kiểm tra bằng phép tính $3\times2=6$.
 
 ## Em tự kiểm tra
 
@@ -117,7 +117,7 @@ $16:2=8$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Chia đều mười chiếc bút cho hai người.
-2. Sau đó xếp mỗi nhóm hai bút.
-3. Đếm số nhóm.
+1. Chia đều mười chiếc bút cho hai người, mỗi lượt mỗi người một chiếc.
+2. Gom bút lại rồi xếp thành từng nhóm hai chiếc.
+3. Con đếm số nhóm rồi đọc phép chia tương ứng.
 :::

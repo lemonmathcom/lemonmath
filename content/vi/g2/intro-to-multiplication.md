@@ -15,9 +15,9 @@ young: true
 🍐 3 2
 :::
 
-Mỗi đĩa có $3$ quả lê. Có $2$ đĩa. Cộng $3+3=6$, hay viết $3\times2=6$.
+Em nhìn xem, mỗi đĩa có $3$ quả lê và có $2$ đĩa như thế. Ta có thể cộng $3+3=6$ hoặc viết gọn là $3\times2=6$.
 
-Ta nhân khi cộng các nhóm bằng nhau. Hai số đem nhân gọi là thừa số. Kết quả gọi là tích.
+Khi các nhóm có số vật bằng nhau, em có thể dùng phép nhân để tìm tổng. Hai số đem nhân gọi là thừa số, còn kết quả gọi là tích.
 
 ## Cùng làm 1
 
@@ -37,7 +37,7 @@ Hai nhân năm bằng mười. Thừa số là $2$ và $5$. Tích là $10$.
 $3+3+3+3$
 
 ::hint
-Đếm số nhóm và số vật trong từng nhóm.
+Số ba được cộng mấy lần? Em thử viết thành phép nhân nhé.
 
 ::solution
 Bốn nhóm ba. $3\times4=12$.
@@ -47,7 +47,7 @@ Bốn nhóm ba. $3\times4=12$.
 Viết $5\times3$ thành tổng.
 
 ::hint
-Đếm số nhóm và số vật trong từng nhóm.
+Em hãy viết phép cộng có ba số hạng, mỗi số hạng là năm.
 
 ::solution
 $5+5+5=15$.
@@ -59,7 +59,7 @@ $5+5+5=15$.
 Tìm thừa số trong $6\times2=12$.
 
 ::hint
-Đếm số nhóm và số vật trong từng nhóm.
+Hai số nào được nhân với nhau? Số nào là tích?
 
 ::solution
 Hai số đem nhân là $6$ và $2$.
@@ -69,7 +69,7 @@ Hai số đem nhân là $6$ và $2$.
 Có $3$ đôi giày. Mấy chiếc giày?
 
 ::hint
-Đếm số nhóm và số vật trong từng nhóm.
+Mỗi đôi có mấy chiếc giày? Em đếm theo từng đôi nhé.
 
 ::solution
 Mỗi đôi hai chiếc. $2\times3=6$.
@@ -77,9 +77,9 @@ Mỗi đôi hai chiếc. $2\times3=6$.
 
 ## Tóm tắt
 
-- Ta nhân khi cộng các nhóm bằng nhau.
+- Em có thể dùng phép nhân để cộng các nhóm bằng nhau.
 - Hai số đem nhân gọi là thừa số.
-- Kết quả gọi là tích.
+- Kết quả của phép nhân gọi là tích.
 
 ## Em tự kiểm tra
 
@@ -116,7 +116,7 @@ $3\times 4=12$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Xếp ba đĩa, mỗi đĩa hai thìa.
-2. Con đọc phép cộng rồi đọc phép nhân.
-3. Đổi số đĩa.
+1. Xếp ba chiếc đĩa, mỗi đĩa đặt hai chiếc thìa.
+2. Con đọc phép cộng rồi đọc phép nhân tương ứng.
+3. Đổi số đĩa, giữ nguyên số thìa mỗi đĩa rồi đố con đọc phép nhân mới.
 :::

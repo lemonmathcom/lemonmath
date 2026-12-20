@@ -16,13 +16,13 @@ young: true
 🖐️ 2
 :::
 
-Four pairs have $2\times4=8$ socks. Two hands have $5\times2=10$ fingers.
+Look for equal groups around you. Four pairs of socks give you $2\times4=8$ socks, and two hands have $5\times2=10$ fingers.
 
-Count in twos for the $2$ times table. Count in fives for the $5$ times table.
+Count socks in twos to build the $2$ times table. Count fingers in fives to build the $5$ times table.
 
 ## Look closely 1
 
-What do you notice?
+As you read down each column, how much does the product grow each time?
 
 | From $2\times1$ to $2\times5$ | From $2\times6$ to $2\times10$ |
 |---|---|
@@ -34,7 +34,7 @@ What do you notice?
 
 ## Look closely 2
 
-What do you notice?
+Look at the last digit of each product. Which digits take turns as you read down each column?
 
 | From $5\times1$ to $5\times5$ | From $5\times6$ to $5\times10$ |
 |---|---|
@@ -62,7 +62,7 @@ Count in groups. $5+5+5+5=20$. $5\times 4=20$.
 $2\times 9=\square$
 
 ::hint
-Count on in twos or fives.
+Count in twos nine times, or add two to the previous product.
 
 ::solution
 Count in groups. $2+2+2+2+2+2+2+2+2=18$. $2\times 9=18$.
@@ -72,7 +72,7 @@ Count in groups. $2+2+2+2+2+2+2+2+2=18$. $2\times 9=18$.
 $5\times 8=\square$
 
 ::hint
-Count on in twos or fives.
+Picture eight hands. Count on by five for each hand.
 
 ::solution
 Count in groups. $5+5+5+5+5+5+5+5=40$. $5\times 8=40$.
@@ -84,7 +84,7 @@ Count in groups. $5+5+5+5+5+5+5+5=40$. $5\times 8=40$.
 $2\times 7=\square$
 
 ::hint
-Count on in twos or fives.
+Think of seven pairs. Count in twos, one pair at a time.
 
 ::solution
 Count in groups. $2+2+2+2+2+2+2=14$. $2\times 7=14$.
@@ -94,7 +94,7 @@ Count in groups. $2+2+2+2+2+2+2=14$. $2\times 7=14$.
 $5\times 10=\square$
 
 ::hint
-Count on in twos or fives.
+Count in fives ten times, then check the last digit against the pattern.
 
 ::solution
 Count in groups. $5+5+5+5+5+5+5+5+5+5=50$. $5\times 10=50$.
@@ -102,8 +102,8 @@ Count in groups. $5+5+5+5+5+5+5+5+5+5=50$. $5\times 10=50$.
 
 ## Summary
 
-- Count in twos for the $2$ times table.
-- Count in fives for the $5$ times table.
+- Count on in twos to find the next product in the $2$ times table.
+- Count on in fives to find the next product in the $5$ times table.
 
 ## Check yourself
 
@@ -135,6 +135,6 @@ $5\times6=30$.
 ## Play with your family
 
 :::game
-1. Hold up hands and count fingers in fives.
-2. Now count socks in twos.
+1. Hold up your hands together. Count fingers in fives and say the multiplication fact.
+2. Line up pairs of socks and count the socks in twos.
 :::
