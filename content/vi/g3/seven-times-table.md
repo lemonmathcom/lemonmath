@@ -10,21 +10,21 @@ young: true
 - Dùng bảng nhân $7$ để chia cho $7$.
 :::
 
-Mỗi ngày đi học chăm, em được cô dán một ngôi sao. Một tuần có $7$ ngày. Sau $3$ tuần, em có bao nhiêu ngôi sao?
+Cô tặng em một ngôi sao cho mỗi ngày em chăm học, kể cả cuối tuần. Một tuần có $7$ ngày. Nếu ngày nào cũng được một ngôi sao thì sau $3$ tuần, em có bao nhiêu ngôi sao?
 
 ## Đếm theo nhóm 7
 
-Mỗi tuần là một nhóm $7$ ngôi sao.
+Em xếp sao theo tuần nhé. Mỗi tuần là một nhóm $7$ ngôi sao.
 
 :::objects 3 tuần, mỗi tuần 7 ngôi sao
 ⭐ 7 3
 :::
 
-Em đếm từng tuần: $7$, rồi $14$, rồi $21$.
+Em đếm số sao sau từng tuần, từ $7$ đến $14$ rồi $21$.
 
-Có $3$ nhóm, mỗi nhóm $7$. Em viết $7\times3=21$.
+Có $3$ nhóm, mỗi nhóm $7$ ngôi sao, nên em viết $7\times3=21$.
 
-Mỗi khi thêm một tuần, số sao tăng thêm $7$.
+Thêm một tuần nữa, em lại có thêm $7$ ngôi sao.
 
 ## Bảng nhân 7
 
@@ -38,7 +38,7 @@ Mỗi khi thêm một tuần, số sao tăng thêm $7$.
 | $42$ | $49$ | $56$ | $63$ | $70$ |
 :::
 
-Mẹo nhỏ: $7$ là $5$ với $2$. Em tính phần $5$, tính phần $2$, rồi cộng lại.
+Em thử tách $7$ thành $5$ và $2$. Nhân cùng một số với $5$ và với $2$ rồi cộng hai kết quả lại nhé.
 
 :::example Tính $7\times6$
 **Lời giải.** Em tách $7$ thành $5$ và $2$.
@@ -50,7 +50,7 @@ Vậy $7\times6=42$.
 
 ## Từ nhân sang chia
 
-Bạn Lan có $28$ ngôi sao. Mỗi tuần được $7$ sao. Lan đã đi học mấy tuần?
+Lan có $28$ ngôi sao. Mỗi tuần đi học, Lan được $7$ ngôi sao. Em tính xem Lan đã đi học mấy tuần nhé.
 
 :::objects 28 ngôi sao xếp thành 4 tuần
 ⭐ 7 4
@@ -74,7 +74,7 @@ Vậy $28:7=4$. Lan đã đi học $4$ tuần.
 Tính: $7\times2$, $7\times5$, $7\times8$.
 
 ::hint
-Em đếm thêm $7$ mỗi lần: $7,\ 14,\ 21,\ \dots$
+Em bắt đầu từ không, mỗi lần đếm thêm $7$. Em đọc theo dãy $7,\ 14,\ 21,\ \dots$.
 
 ::solution
 $7\times2=14$.
@@ -88,7 +88,7 @@ $7\times8=56$.
 Một tuần có $7$ ngày. Hỏi $5$ tuần có bao nhiêu ngày?
 
 ::hint
-Có $5$ nhóm, mỗi nhóm $7$ ngày. Em làm phép nhân.
+Có $5$ tuần, mỗi tuần $7$ ngày. Em dùng phép tính nào để tìm tổng số ngày?
 
 ::solution
 Số ngày là: $7\times5=35$ (ngày).
@@ -100,7 +100,7 @@ Số ngày là: $7\times5=35$ (ngày).
 Tính: $14:7$, $49:7$, $63:7$.
 
 ::hint
-Em tìm trong bảng nhân $7$ xem $7$ nhân mấy thì được số đó.
+Em dò từng số bị chia trong bảng nhân $7$. Lấy $7$ nhân với mấy thì được số đó?
 
 ::solution
 $7\times2=14$ nên $14:7=2$.
@@ -114,7 +114,7 @@ $7\times9=63$ nên $63:7=9$.
 Một chuyến đi chơi dài $56$ ngày. Hỏi chuyến đi dài mấy tuần?
 
 ::hint
-Mỗi tuần là một nhóm $7$ ngày. Em làm phép chia.
+Mỗi tuần có $7$ ngày. Em chia số ngày của chuyến đi cho số ngày trong một tuần nhé.
 
 ::solution
 Số tuần là: $56:7=8$ (tuần).
@@ -127,9 +127,9 @@ Thử lại: $7\times8=56$. Đúng.
 ## Tóm tắt
 
 - Bảng nhân $7$: $7,\ 14,\ 21,\ 28,\ 35,\ 42,\ 49,\ 56,\ 63,\ 70$.
-- Thêm một nhóm thì tích tăng thêm $7$.
-- Mẹo: $7$ là $5$ với $2$, nên $7\times n=5\times n+2\times n$.
-- Từ $7\times4=28$ ta có $28:7=4$.
+- Cứ thêm một nhóm, tích lại tăng thêm $7$.
+- Tách $7$ thành $5$ và $2$, ta có $7\times n=5\times n+2\times n$.
+- Từ phép nhân $7\times4=28$, em suy ra $28:7=4$.
 
 ## Em tự kiểm tra
 
@@ -168,10 +168,10 @@ $7\times5=35$ nên $35:7=5$ tuần.
 :::game
 **Cần có:** tờ lịch tháng này và một cây bút.
 
-1. Bố mẹ chỉ vào một ngày bất kì trên lịch.
-2. Con nhảy xuống ngày ở hàng dưới, ngay bên dưới. Ngày đó cách ngày cũ đúng $7$ ngày.
-3. Con nói phép tính, ví dụ "$3$ cộng $7$ bằng $10$".
-4. Thử nhảy $2$ hàng một lúc: con được thêm $7\times2=14$ ngày.
+1. Bố mẹ chỉ vào một ngày trên lịch có ngày khác ngay bên dưới.
+2. Con di ngón tay thẳng xuống một hàng. Ngày vừa chạm tới cách ngày đầu đúng $7$ ngày.
+3. Con đọc phép cộng, chẳng hạn “$3$ cộng $7$ bằng $10$”.
+4. Chọn ngày có đủ chỗ để nhảy xuống $2$ hàng. Lần này con tiến thêm $7\times2=14$ ngày.
 
 Chơi $5$ phút thôi, dừng khi con còn đang vui.
 :::

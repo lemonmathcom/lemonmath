@@ -10,21 +10,21 @@ young: true
 - Use the $8$ times table to divide by $8$.
 :::
 
-Our class has packs of colouring pencils. Each pack holds $8$ pencils. How many pencils are in $3$ packs? Let's count.
+Each pack of colouring pencils in our classroom holds $8$ pencils. How could you quickly count the pencils in $3$ packs?
 
 ## Counting in groups of 8
 
-Each pack is a group of $8$ pencils.
+Think of each pack as a group of $8$ pencils.
 
 :::objects 3 packs, 8 pencils in each pack
 ✏️ 8 3
 :::
 
-Count pack by pack: $8$, then $16$, then $24$.
+Point to each pack and count the pencils so far. You get $8$, then $16$, then $24$.
 
-There are $3$ groups of $8$. We write $8\times3=24$.
+That makes $3$ groups of $8$ pencils, so we write $8\times3=24$.
 
-Each time we add a pack, the number of pencils goes up by $8$.
+For each extra pack, count on another $8$ pencils.
 
 ## The 8 times table
 
@@ -38,7 +38,7 @@ Each time we add a pack, the number of pencils goes up by $8$.
 | $48$ | $56$ | $64$ | $72$ | $80$ |
 :::
 
-A little trick: $8$ is double $4$. Take the $4$ times table and double it.
+Since $8$ is double $4$, try doubling each answer in the $4$ times table.
 
 :::example Work out $8\times6$
 **Solution.** You know $4\times6=24$. Double it: $24+24=48$.
@@ -48,7 +48,7 @@ So $8\times6=48$.
 
 ## From multiplying to dividing
 
-The teacher has $32$ colouring pencils. She puts them into packs of $8$. How many packs does she need?
+Now the teacher has $32$ colouring pencils and puts $8$ in each pack. How many packs does she need?
 
 :::objects 32 pencils packed into 4 packs
 ✏️ 8 4
@@ -71,7 +71,7 @@ So $32\div8=4$. She needs $4$ packs.
 Work out $8\times2$, $8\times5$ and $8\times9$.
 
 ::hint
-Add $8$ each time: $8,\ 16,\ 24,\ \dots$
+Start at zero and count on by $8$. Follow the pattern $8,\ 16,\ 24,\ \dots$.
 
 ::solution
 $8\times2=16$.
@@ -85,7 +85,7 @@ $8\times9=72$.
 An octopus has $8$ legs. How many legs do $4$ octopuses have?
 
 ::hint
-There are $4$ groups of $8$ legs. Multiply.
+There are $4$ octopuses with $8$ legs each. Which operation gives the total number of legs?
 
 ::solution
 Number of legs: $8\times4=32$ (legs).
@@ -97,7 +97,7 @@ Answer: $32$ legs.
 Work out $16\div8$, $40\div8$ and $64\div8$.
 
 ::hint
-Look in the $8$ times table: $8$ times what gives that number?
+Read the $8$ times table backwards. What number times $8$ gives each dividend?
 
 ::solution
 $8\times2=16$, so $16\div8=2$.
@@ -111,7 +111,7 @@ $8\times8=64$, so $64\div8=8$.
 $56$ pupils split into teams of $8$. How many teams are there?
 
 ::hint
-Each team has $8$ pupils. Divide.
+Each team has $8$ pupils. Divide the total by the number of pupils on each team.
 
 ::solution
 Number of teams: $56\div8=7$ (teams).
@@ -124,9 +124,9 @@ Answer: $7$ teams.
 ## Summary
 
 - The $8$ times table: $8,\ 16,\ 24,\ 32,\ 40,\ 48,\ 56,\ 64,\ 72,\ 80$.
-- One more group adds $8$ to the answer.
-- Trick: $8\times n$ is double $4\times n$.
-- From $8\times4=32$ we get $32\div8=4$.
+- Each extra group adds $8$ to the product.
+- To find $8\times n$, double the result of $4\times n$.
+- Knowing $8\times4=32$ helps you work out $32\div8=4$.
 
 ## Check yourself
 
@@ -165,10 +165,10 @@ $8\times6=48$, so $48\div8=6$ packs.
 :::game
 **You need:** paper, a pencil and a timer (a phone will do).
 
-1. The grown-up draws an octopus and asks: "How many legs do $3$ octopuses have?"
-2. The child answers, then draws legs to check: $8,\ 16,\ 24$.
-3. The grown-up changes the number of octopuses, from $1$ to $10$.
-4. Swap: the child asks and the grown-up answers. Now and then the grown-up gets one wrong, and the child spots it.
+1. Sketch an octopus and ask, “How many legs do $3$ octopuses have?”
+2. Your child answers, then draws the other octopuses and counts the legs to check the running totals of $8,\ 16,\ 24$.
+3. Pick a different number of octopuses from $1$ to $10$ and ask again.
+4. Swap roles. Let your child ask the questions. Try giving a wrong answer now and then for your child to spot.
 
 Play for just $5$ minutes and stop while it is still fun.
 :::
