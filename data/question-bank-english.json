@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51389,
+  "questionCount": 51395,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -58886,6 +58886,18 @@
     "e644152049b5194b91cb34e3": {"source":"[[LM0]]Cho hệ phương trình [[LM1]], cặp số nào sau đây là nghiệm của hệ phương trình?[[LM2]]\n","en":"[[LM0]]Which of the following ordered pairs solves the system [[LM1]]?[[LM2]]\n"},
     "515640ca2627fecd140fc1c3": {"source":"[[LM0]]Từ [[LM1]] suy ra [[LM2]]. Thay vào phương trình đầu: [[LM3]], nên [[LM4]], [[LM5]].[[LM6]]\n","en":"[[LM0]]From [[LM1]] we obtain [[LM2]]. Substituting into the first equation gives [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
     "28ee93be1d78a1fa4d32b058": {"source":"[[LM0]]Các mẫu số phải khác [[LM1]]: [[LM2]] và [[LM3]]. Vậy [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]The denominators must differ from [[LM1]], so [[LM2]] and [[LM3]]. Thus [[LM4]] and [[LM5]].[[LM6]]\n"},
-    "970647d1526f293ac214dcc1": {"source":"[[LM0]]Cho hai góc [[LM1]] và [[LM2]] là hai góc phụ nhau tức [[LM3]] ta có:[[LM4]]\n","en":"[[LM0]]Angles [[LM1]] and [[LM2]] are complementary, so [[LM3]]. Which identity holds?[[LM4]]\n"}
+    "970647d1526f293ac214dcc1": {"source":"[[LM0]]Cho hai góc [[LM1]] và [[LM2]] là hai góc phụ nhau tức [[LM3]] ta có:[[LM4]]\n","en":"[[LM0]]Angles [[LM1]] and [[LM2]] are complementary, so [[LM3]]. Which identity holds?[[LM4]]\n"},
+    "bc73141a8c9084af7905a5aa": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Huỳnh Thúc Kháng (mã đề [[LMONE3]])","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Huỳnh Thúc Kháng Lower Secondary School (Paper [[LMONE3]])"},
+    "8cb5e03647268f980b8db1c0": {"source":"[[LM0]]Đơn thức đồng dạng với [[LM1]] là[[LM2]]\n","en":"[[LM0]]Which monomial is like [[LM1]]?[[LM2]]\n"},
+    "c653c83fcb85389f55510643": {"source":"[[LM0]]Hai đơn thức đồng dạng có cùng phần biến. Đơn thức [[LM1]] có cùng phần biến [[LM2]] với [[LM3]].[[LM4]]\n","en":"[[LM0]]Like monomials have the same variable part. The monomial [[LM1]] has the same variable part [[LM2]] as [[LM3]].[[LM4]]\n"},
+    "0a1600a731792be9893f0188": {"source":"[[LM0]]Viết [[LM1]] dưới dạng tích.[[LM2]]\n","en":"[[LM0]]Write [[LM1]] as a product.[[LM2]]\n"},
+    "72416088c6aa72fde3bf3262": {"source":"[[LM0]]Kết quả khai triển [[LM1]] bằng[[LM2]]\n","en":"[[LM0]]The expansion of [[LM1]] is[[LM2]]\n"},
+    "a24d53e9bd2e87bf0de9591c": {"source":"[[LM0]]Điền vào chỗ trống [[LM1]][[LM2]]\n","en":"[[LM0]]Fill in the blank in [[LM1]].[[LM2]]\n"},
+    "242068630a9c59debe30a4e6": {"source":"[[LM0]]Ta có [[LM1]]. Vậy biểu thức cần điền là [[LM2]].[[LM3]]\n","en":"[[LM0]]We have [[LM1]]. Thus the missing expression is [[LM2]].[[LM3]]\n"},
+    "768c53730ae2060f6c981efb": {"source":"[[LM0]]Cho tứ giác MNPQ có [[LM1]]. Tính số đo góc Q.[[LM2]]\n","en":"[[LM0]]In quadrilateral MNPQ, [[LM1]]. Find the measure of angle Q.[[LM2]]\n"},
+    "ab470cd355b4c4ab736f786d": {"source":"[[LM0]]Tổng các góc trong một tứ giác bằng [[LM1]], nên [[LM2]].[[LM3]]\n","en":"[[LM0]]The interior angles of a quadrilateral sum to [[LM1]], so [[LM2]].[[LM3]]\n"},
+    "c10d25ef751be8233be65f6e": {"source":"[[LM0]]Tứ giác có bốn cạnh bằng nhau là[[LM1]]\n","en":"[[LM0]]A quadrilateral with four equal sides is a[[LM1]]\n"},
+    "4ac9442cdda3d33200ad94a1": {"source":"[[LM0]]hình thang.[[LM1]]\n","en":"[[LM0]]trapezoid.[[LM1]]\n"},
+    "3fcc8de411a156ad2fdbf205": {"source":"[[LM0]]Theo định nghĩa, tứ giác có bốn cạnh bằng nhau là hình thoi.[[LM1]]\n","en":"[[LM0]]By definition, a quadrilateral with four equal sides is a rhombus.[[LM1]]\n"}
   }
 }
