@@ -65,6 +65,27 @@ def label_of(url):
 
 
 # ================================================================ PDF
+OWN_LINK = re.compile(r'https?://(?:www\.)?lemonmath\.com/d/[A-Za-z0-9]{4,12}/?')
+
+
+def credit_of(text):
+    """The school, author or note written before "lemonmath.com" on an older Lemonmath footer line ('' if none):
+    "Nguồn: Trường THCS … · Chuẩn hoá, đáp án và lời giải: lemonmath.com" gives "Nguồn: Trường THCS …"."""
+    left = re.split(r'\s*[·/|]?\s*(?:T[aả]i mi[eễ]n ph[ií] t[aạ]i\s*)?(?:https?://)?(?:www\.)?lemonmath\.com', text, flags=re.I)[0]
+    left = left.strip(' ·/|')
+    left = re.sub(r'\s*·[^·]*:$', '', left).strip(' ·/|')     # "… · Chuẩn hoá, đáp án và lời giải:"
+    if len(left) <= 3 or left.endswith(':') or re.fullmatch(r'[\d\s/|·.-]+', left):
+        return ''
+    return left
+
+
+def better_credit(old, new):
+    """Keep the first credit found, but a "Nguồn: …" line wins over anything else."""
+    if new and (not old or (new.lower().startswith('nguồn') and not old.lower().startswith('nguồn'))):
+        return new
+    return old
+
+
 def content_bottom(page):
     """Lowest point of anything painted on the page, page-size backgrounds left out."""
     import pymupdf
@@ -100,10 +121,11 @@ def remove_old_footer(page):
     if not marks:
         return 0
     for _, t in lines:                                      # "Trường THCS … · Tải miễn phí tại lemonmath.com · Trang 1/3"
+        m = re.search(r'lemonmath\.com/d/[A-Za-z0-9]{4,12}\b', t)
+        if m and not getattr(page.parent, '_lemon_link', ''):
+            page.parent._lemon_link = 'https://' + m.group(0)
         if 'lemonmath' in t.lower():
-            left = re.split(r'\s*[·/|]?\s*(?:T[aả]i mi[eễ]n ph[ií] t[aạ]i\s*)?(?:https?://)?(?:www\.)?lemonmath\.com', t, flags=re.I)[0].strip(' ·/|')
-            if len(left) > 3 and not re.fullmatch(r'[\d\s/|·.-]+', left):
-                page.parent._lemon_credit = getattr(page.parent, '_lemon_credit', '') or left
+            page.parent._lemon_credit = better_credit(getattr(page.parent, '_lemon_credit', ''), credit_of(t))
     kill = [r for r, t in lines if any(abs(r.y0 - m.y0) < 9 for m in marks) and
             ('lemonmath' in t.lower() or re.fullmatch(r'[\d\s/|·.-]+|(Trang|Page)\s*\d+\s*/\s*\d+', t))]
     top = min(r.y0 for r in kill)
@@ -198,8 +220,10 @@ def qr_pages(rooms):
 
 
 def stamp_pdf(data, url, lang='vi', source=''):
-    """Returns (new PDF bytes, report). Nothing is shrunk unless no page at all has room for the QR code."""
+    """Returns (new PDF bytes, report). Nothing is shrunk unless the last page has no room for the QR code. When the old
+    Lemonmath footer linked to the file itself (lemonmath.com/d/…), that link is kept for the QR code."""
     import pymupdf
+    given = url
     src = pymupdf.open(stream=data, filetype='pdf')
     if src.needs_pass:
         raise ValueError('tệp có mật khẩu')
@@ -208,14 +232,18 @@ def stamp_pdf(data, url, lang='vi', source=''):
     before = [collections.Counter(p.get_text().split()) for p in src]
     report = collections.Counter()
     removed = []
+    own = ''
     for page in src:
         old = collections.Counter(page.get_text().split())
         report['dòng chân trang cũ thay bằng chân trang mới'] += remove_old_footer(page)
         removed.append(set(old - collections.Counter(page.get_text().split())))
         for lk in page.get_links():                       # an older Lemonmath link at the foot is replaced too
             if 'lemonmath.com' in (lk.get('uri') or '') and lk['from'].y0 > page.rect.height - 60:
+                if not own and OWN_LINK.fullmatch(lk['uri']):
+                    own = lk['uri']                       # the old footer's link to this very file (lemonmath.com/d/…)
                 page.delete_link(lk)
     source = source or getattr(src, '_lemon_credit', '')    # school or author named on the old footer line
+    url = own or getattr(src, '_lemon_link', '') or url                                        # a link to the file itself beats a link to its page
     work = pymupdf.open(stream=src.tobytes(), filetype='pdf')
     for page in work:
         if page.rotation:
@@ -252,7 +280,10 @@ def stamp_pdf(data, url, lang='vi', source=''):
     out.subset_fonts()
     result = out.tobytes(garbage=4, deflate=True)
     check_pdf(result, url, before, total, removed, full)
-    return result, {k: v for k, v in report.items() if v}
+    report = {k: v for k, v in report.items() if v}
+    if url != given:
+        report['link của chính tệp (từ chân trang cũ)'] = url
+    return result, report
 
 
 def check_pdf(data, url, before, total, removed, full):
@@ -336,8 +367,7 @@ def stamp_docx(data, url, lang='vi', source=''):
         texts = [''.join(x.text or '' for x in p.iter(qn('w:t'))) for p in paras]
         ours = [i for i, t in enumerate(texts) if 'lemonmath' in t.lower()]
         for i in [i for i in ours if i >= 0]:
-            left = re.split(r'\s*·?\s*(?:T[aả]i mi[eễ]n ph[ií] t[aạ]i\s*)?(?:https?://)?(?:www\.)?lemonmath\.com', texts[i], flags=re.I)[0].strip(' ·')
-            credit = credit or left
+            credit = better_credit(credit, credit_of(texts[i]))
         rest = ' '.join(t for i, t in enumerate(texts) if i not in ours)
         if not ours and old_lemonmath_qr(hf):
             ours = [-1]                                  # a footer made of pictures: the Lemonmath QR code is one of them
@@ -412,6 +442,15 @@ def stamp_docx(data, url, lang='vi', source=''):
         return False
 
     even = d.settings.element.find(qn('w:evenAndOddHeaders')) is not None
+    given = url
+    for part in d.part.package.iter_parts():          # the old footer's link to this very file (lemonmath.com/d/…)
+        if not re.fullmatch(r'/word/footer\d*\.xml', str(part.partname)):
+            continue
+        links = [r.target_ref for r in part.rels.values() if r.is_external and OWN_LINK.fullmatch(r.target_ref)]
+        m = re.search(r'lemonmath\.com/d/[A-Za-z0-9]{4,12}\b', part.blob.decode('utf8', 'ignore'))
+        if links or m:
+            url = links[0] if links else 'https://' + m.group(0)
+            break
     for k, s in enumerate(d.sections):
         width = s.page_width - s.left_margin - s.right_margin
         if s.bottom_margin < Mm(17):                     # room for the footer below the text
@@ -434,7 +473,10 @@ def stamp_docx(data, url, lang='vi', source=''):
     d.save(buf)
     result = buf.getvalue()
     check_docx(result, url, words_before)
-    return result, dict(report)
+    report = dict(report)
+    if url != given:
+        report['link của chính tệp (từ chân trang cũ)'] = url
+    return result, report
 
 
 def check_docx(data, url, words_before):
