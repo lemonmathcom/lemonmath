@@ -1125,10 +1125,13 @@ function homePage(lang) {
     // "Học tiếp" (20/12/2026, owner: "học sinh có thể nhanh nhất vào được chỗ đang luyện tập tiếp của họ bằng một lối nhỏ"):
     // one small button back to the last lesson this learner opened (lm-last, written by site.js); hidden on a new device.
     // Only the words "Học tiếp", no lesson title after them (20/12/2026, owner: "không cần nội dung đằng sau")
-    '<p class="home-continue" hidden><a href="#grades"><span aria-hidden="true">▶</span> ' + esc(lang === 'vi' ? 'Học tiếp' : 'Continue') + '</a></p>' +
-    '<script>(function(){try{var l=JSON.parse(localStorage.getItem("lm-last")||"null");if(!l||typeof l.u!=="string"||l.u.charAt(0)!=="/")return;var p=document.currentScript.previousElementSibling,a=p.querySelector("a");a.setAttribute("href",l.u);if(l.t)a.setAttribute("title",l.t);p.hidden=false;}catch(e){}})();</script>' +
+    // Under the "Học sinh" button, a chunky Duolingo-like button with a nudging arrow (20/12/2026, owner: "chữ học tiếp nên bố trí
+    // dưới chân mục học sinh, có dấu mũi tên kích thích hành động kiểu doulingo"); CSS puts it in column 1, row 2 of the grid.
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
-    audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav>' +
+    audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) +
+    '<a class="home-continue" href="#grades" hidden>' + esc(lang === 'vi' ? 'Học tiếp' : 'Continue') + ' <span class="hc-arrow" aria-hidden="true">➜</span></a>' +
+    '<script>(function(){try{var l=JSON.parse(localStorage.getItem("lm-last")||"null");if(!l||typeof l.u!=="string"||l.u.charAt(0)!=="/")return;var a=document.currentScript.previousElementSibling;a.setAttribute("href",l.u);if(l.t)a.setAttribute("title",l.t);a.hidden=false;}catch(e){}})();</script>' +
+    '</nav>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
