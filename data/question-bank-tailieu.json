@@ -875,6 +875,26 @@
    "grade": 0,
    "href": "",
    "title": "Đề kiểm tra cuối học kì I môn Toán lớp 11 năm học 2025-2026"
+  },
+  "7hdrmk": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ II MÔN TOÁN 6 TRƯỜNG THCS GIA SINH"
+  },
+  "d5xsgy": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KỲ II - NĂM HỌC 2025 - 2026 Môn: TOÁN-LỚP 12 – TRƯỜNG THPT NGUYỄN TRÃI"
+  },
+  "dilvvb": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KỲ I TOÁN 6 – NĂM HỌC 2025-2026"
+  },
+  "becvzj": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA CUỐI KỲ II NĂM HỌC 2025-2026 MÔN TOÁN LỚP 12 - ĐỀ CHÍNH THỨC MÃ ĐỀ 262 – TRƯỜNG THPT NGŨ HÀNH SƠN - THÀNH PHỐ ĐÀ NẴNG"
   }
  },
  "questions": [
@@ -78379,6 +78399,411 @@
    "options": [],
    "answer": "Hàm số không liên tục tại $x_0 = -2$",
    "solution": "Với $x\\ne-2$, ta có $f(x)=\\dfrac{(x+2)(x-3)}{x+2}=x-3$. Vì $\\lim_{x\\to-2}f(x)=-5\\ne5=f(-2)$ nên hàm số gián đoạn tại $-2$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Cộng trừ phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $x = \\dfrac{-11}{3} + \\dfrac{-5}{3}$. Giá trị của $x$ là số nào?",
+   "options": [
+    "$\\dfrac{16}{3}$",
+    "$-16$",
+    "$\\dfrac{-16}{3}$",
+    "$\\dfrac{-16}{6}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $x = \\dfrac{-11 + (-5)}{3} = \\dfrac{-16}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Chia phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào là kết quả của phép tính $\\dfrac{-1}{4} : \\dfrac{1}{2}$?",
+   "options": [
+    "$\\dfrac{-1}{8}$",
+    "$\\dfrac{-1}{2}$",
+    "$\\dfrac{1}{4}$",
+    "$-8$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{-1}{4} : \\dfrac{1}{2} = \\dfrac{-1}{4} \\cdot \\dfrac{2}{1} = \\dfrac{-2}{4} = \\dfrac{-1}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g12/line-equation-space",
+   "skill": "Vectơ chỉ phương",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho đường thẳng $d: \\dfrac{x-2}{-1} = \\dfrac{y-1}{2} = \\dfrac{z}{1}$. Đường thẳng $d$ có một véctơ chỉ phương là",
+   "options": [
+    "$(2; 1; 0)$",
+    "$(-1; 2; 0)$",
+    "$(2; 1; 1)$",
+    "$(-1; 2; 1)$"
+   ],
+   "answer": "D",
+   "solution": "Đường thẳng $d: \\dfrac{x-2}{-1} = \\dfrac{y-1}{2} = \\dfrac{z}{1}$ có vectơ chỉ phương là $\\vec{u} = (-1; 2; 1)$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào chia hết cho $2$?",
+   "options": [
+    "803",
+    "135",
+    "1975",
+    "358"
+   ],
+   "answer": "D",
+   "solution": "Các số có chữ số tận cùng là chữ số chẵn thì chia hết cho $2$. Trong các số đã cho, số $358$ có tận cùng là $8$ nên chia hết cho $2$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào chia hết cho $9$?",
+   "options": [
+    "144",
+    "249",
+    "379",
+    "199"
+   ],
+   "answer": "A",
+   "solution": "Số $144$ có tổng các chữ số là $1 + 4 + 4 = 9$, chia hết cho $9$ nên số $144$ chia hết cho $9$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào chia hết cho $5$?",
+   "options": [
+    "553",
+    "12340",
+    "578",
+    "786"
+   ],
+   "answer": "B",
+   "solution": "Các số có chữ số tận cùng là $0$ hoặc $5$ thì chia hết cho $5$. Số $12340$ có tận cùng là $0$ nên chia hết cho $5$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết nào sau đây biểu diễn cho cách viết phân số?",
+   "options": [
+    "$\\dfrac{-11}{12}$",
+    "$\\dfrac{7{,}5}{2}$",
+    "$\\dfrac{-15}{0{,}4}$",
+    "$\\dfrac{-21}{0{,}4}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b$ là các số nguyên và $b \\neq 0$. Do đó $\\dfrac{-11}{12}$ là phân số.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Làm tròn số $537$ đến hàng trăm ta được kết quả là số nào?",
+   "options": [
+    "$530$",
+    "$500$",
+    "$600$",
+    "$538$"
+   ],
+   "answer": "B",
+   "solution": "Vì chữ số hàng chục là $3 < 5$ nên làm tròn số $537$ đến hàng trăm ta được số $500$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tỉ số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hãy chọn cách viết kí hiệu tỉ số của $34$ và $59$?",
+   "options": [
+    "$34 + 59$",
+    "$34 \\cdot 59$",
+    "$34 - 59$",
+    "$34 : 59$"
+   ],
+   "answer": "D",
+   "solution": "Tỉ số của hai số $a$ và $b$ (với $b \\neq 0$) được kí hiệu là $a : b$ hoặc $\\dfrac{a}{b}$. Do đó tỉ số của $34$ và $59$ kí hiệu là $34 : 59$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-18",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Sắp xếp số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số sau theo thứ tự tăng dần: $-2{,}9; 0{,}7; 1; -1{,}75; -2{,}99; 22{,}1$.",
+   "options": [],
+   "answer": "-2,99; -2,9; -1,75; 0,7; 1; 22,1",
+   "solution": "Ta sắp xếp các số theo thứ tự tăng dần như sau:\n$-2{,}99 < -2{,}9 < -1{,}75 < 0{,}7 < 1 < 22{,}1$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-20",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Gieo một con xúc xắc 6 mặt 100 lần ta được kết quả như sau:\n| Mặt | 1 chấm | 2 chấm | 3 chấm | 4 chấm | 5 chấm | 6 chấm |\n| --- | --- | --- | --- | --- | --- | --- |\n| Số lần xuất hiện | 17 | 18 | 15 | 14 | 16 | 20 |\n\nHãy tính xác suất thực nghiệm của sự kiện gieo được mặt có số lẻ chấm trong 100 lần gieo trên.",
+   "options": [],
+   "answer": "0,48",
+   "solution": "Các mặt có số lẻ chấm của con xúc xắc là mặt 1, 3, 5.\nSố lần gieo được mặt có số lẻ chấm là:\n$17 + 15 + 16 = 48$ (lần).\n\nXác suất thực nghiệm của sự kiện gieo được mặt có số lẻ chấm trong 100 lần là:\n$\\dfrac{48}{100} = 0{,}48$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g12/sphere-equation",
+   "skill": "Phương trình mặt cầu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt cầu $(S)$ có tâm $I(1;1;3)$ và tiếp xúc với mặt phẳng $(P): 4x + 8y + z + 3 = 0$ có phương trình là",
+   "options": [
+    "$(x+1)^2 + (y+1)^2 + (z+3)^2 = 2$",
+    "$(x+1)^2 + (y+1)^2 + (z+3)^2 = 4$",
+    "$(x-1)^2 + (y-1)^2 + (z-3)^2 = 4$",
+    "$(x-1)^2 + (y-1)^2 + (z-3)^2 = 2$"
+   ],
+   "answer": "C",
+   "solution": "Bán kính mặt cầu $(S)$ là khoảng cách từ tâm $I(1;1;3)$ đến mặt phẳng $(P)$:\n$R = d(I,(P)) = \\dfrac{|4(1) + 8(1) + 3 + 3|}{\\sqrt{4^2 + 8^2 + 1^2}} = \\dfrac{|18|}{\\sqrt{81}} = \\dfrac{18}{9} = 2$.\nPhương trình mặt cầu $(S)$ có tâm $I(1;1;3)$ và bán kính $R = 2$ là:\n$(x-1)^2 + (y-1)^2 + (z-3)^2 = 4$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g12/definite-integrals",
+   "skill": "Tích phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và $\\int_{0}^{3} f(x)\\,dx = 3$. Giá trị của $\\int_{0}^{3} 2f(x)\\,dx$ bằng",
+   "options": [
+    "$5$",
+    "$4$",
+    "$6$",
+    "$1$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $\\int_{0}^{3} 2f(x)\\,dx = 2\\int_{0}^{3} f(x)\\,dx = 2 \\cdot 3 = 6$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g12/sphere-equation",
+   "skill": "Phương trình mặt cầu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x+1)^2 + (y-3)^2 + (z+2)^2 = 4$. Tìm tọa độ tâm và bán kính của mặt cầu $(S)$",
+   "options": [
+    "$I(-1;3;-2), R = 4$",
+    "$I(1;-3;2), R = 2$",
+    "$I(-1;3;-2), R = 2$",
+    "$I(1;-3;2), R = 4$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình mặt cầu có dạng $(x-a)^2 + (y-b)^2 + (z-c)^2 = R^2$ có tâm $I(a;b;c)$ và bán kính $R$.\nDo đó mặt cầu $(S)$ có tâm $I(-1;3;-2)$ và bán kính $R = \\sqrt{4} = 2$.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g12/line-equation-space",
+   "skill": "Phương trình đường thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, đường thẳng $d: \\dfrac{x-1}{2} = \\dfrac{y+1}{-1} = \\dfrac{z}{2}$ có vectơ chỉ phương là",
+   "options": [
+    "$\\vec{u} = (2;-1;-2)$",
+    "$\\vec{u} = (-1;1;0)$",
+    "$\\vec{u} = (2;-1;2)$",
+    "$\\vec{u} = (1;-1;0)$"
+   ],
+   "answer": "C",
+   "solution": "Đường thẳng chính tắc $\\dfrac{x-x_0}{a} = \\dfrac{y-y_0}{b} = \\dfrac{z-z_0}{c}$ có vectơ chỉ phương là $\\vec{u} = (a;b;c)$.\nDo đó đường thẳng $d$ có vectơ chỉ phương $\\vec{u} = (2;-1;2)$.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g12/plane-equation",
+   "skill": "Vectơ pháp tuyến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt phẳng $x + 2y + z - 1 = 0$ có một véctơ pháp tuyến là",
+   "options": [
+    "$(2; 1; 1)$",
+    "$(2; 1; -1)$",
+    "$(1; -2; 1)$",
+    "$(1; 2; 1)$"
+   ],
+   "answer": "D",
+   "solution": "Mặt phẳng có phương trình $x + 2y + z - 1 = 0$ có vectơ pháp tuyến là $\\vec{n} = (1; 2; 1)$.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g12/plane-equation",
+   "skill": "Phương trình mặt phẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, mặt phẳng $(P)$ có véctơ pháp tuyến $\\vec{n} = (a; b; c)$ và đi qua điểm $M(1; 2; 3)$ có phương trình là",
+   "options": [
+    "$a(x - 1) + b(y - 2) + c(z - 3) = 0$",
+    "$1(x - a) + 2(y - b) + 3(z - c) = 1$",
+    "$1(x - a) + 2(y - b) + 3(z - c) = 0$",
+    "$a(x - 1) + b(y - 2) + c(z - 3) = 1$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình mặt phẳng đi qua điểm $M(x_0; y_0; z_0)$ và có vectơ pháp tuyến $\\vec{n} = (a; b; c)$ là $a(x - x_0) + b(y - y_0) + c(z - z_0) = 0$. Thay số ta được $a(x - 1) + b(y - 2) + c(z - 3) = 0$.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g12/antiderivatives",
+   "skill": "Nguyên hàm cơ bản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nguyên hàm $\\int 5x^4 dx$ bằng",
+   "options": [
+    "$20x^3 + C$",
+    "$\\dfrac{1}{5}x^5 + C$",
+    "$5x^5 + C$",
+    "$x^5 + C$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\int 5x^4 dx = 5 \\cdot \\dfrac{x^5}{5} + C = x^5 + C$.",
+   "variant": false
+  },
+  {
+   "code": "d5xsgy",
+   "anchor": "d5xsgy-001-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g12/plane-equation",
+   "skill": "Phương trình mặt phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho điểm $M(2;1;-3)$. Phương trình mặt phẳng $(\\alpha)$ đi qua $M$ và chứa trục $Ox$ có dạng $ax+3y+cz+d=0$. Tính $a-2c+d$.",
+   "options": [],
+   "answer": "-2",
+   "solution": "Trục $Ox$ đi qua điểm $O(0;0;0)$ và có véctơ chỉ phương $\\vec{i}=(1;0;0)$. Mặt phẳng $(\\alpha)$ chứa trục $Ox$ nên đi qua điểm $O(0;0;0)$ và nhận $\\vec{i}=(1;0;0)$ làm véctơ chỉ phương. Mặt khác, $(\\alpha)$ đi qua điểm $M(2;1;-3)$ nên nhận $\\vec{OM}=(2;1;-3)$ là một véctơ chỉ phương khác. Véctơ pháp tuyến của $(\\alpha)$ là $\\vec{n} = [\\vec{i}, \\vec{OM}] = (0; 3; 1)$. Phương trình mặt phẳng $(\\alpha)$ là: $0(x-0) + 3(y-0) + 1(z-0) = 0 \\iff 3y + z = 0$. Đồng nhất với phương trình $ax+3y+cz+d=0$, ta được $a=0$, $c=1$, $d=0$. Khi đó $a-2c+d = 0 - 2(1) + 0 = -2$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số $7; 9; 15; 21$, số nguyên tố là số",
+   "options": [
+    "9",
+    "7",
+    "15",
+    "21"
+   ],
+   "answer": "B",
+   "solution": "Số $7$ là số nguyên tố vì chỉ có hai ước là $1$ và $7$. Các số $9, 15, 21$ là hợp số.",
    "variant": false
   }
  ]
