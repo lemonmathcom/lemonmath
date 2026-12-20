@@ -3511,6 +3511,46 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "6ca0f6af8ea416cf9de02cfa81a1c6dc24c875f4"
+  },
+  "x7no2o": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 6 năm học 2025–2026 – Trường THCS Hát Môn",
+   "source": "Trường THCS Hát Môn",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "c2db3497ed0a3a3a5ed308bcf4522bc532c6322d"
+  },
+  "whib2s": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 7 năm học 2025–2026 – Trường THCS An Điền",
+   "source": "Trường THCS An Điền",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "1df163cf218f86d2f10879d12c3a3e4c0efe90ce"
+  },
+  "jqiusm": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 7 năm học 2025–2026 – Trường THCS Phúc Trìu",
+   "source": "Trường THCS Phúc Trìu",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "b8284fb855d81b9e1b76eeb0a6284f297aef39c3"
+  },
+  "zsl5tm": {
+   "grade": 6,
+   "title": "Đề khảo sát chất lượng học kì I môn Toán 6 năm học 2024–2025 – Trường THCS Mỹ Tiến",
+   "source": "Trường THCS Mỹ Tiến",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "bb8df2fd02691852efbe30d30e5d4a9710740db4"
+  },
+  "4x5fm4": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 8 năm học 2025–2026 – Trường THCS Phúc Trìu",
+   "source": "Trường THCS Phúc Trìu",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "64d79e8ba055fcd4ae5ca3bd75d163f858931a9d"
   }
  },
  "questions": [
@@ -47685,6 +47725,594 @@
    "answer": "$x = 20, y = 12$",
    "solution": "Đặt $\\frac{x}{5}=\\frac{y}{3}=k$. Khi đó $x=5k$ và $y=3k$. Từ $x-y=8$ suy ra $2k=8$, nên $k=4$. Vậy $x=20$ và $y=12$.",
    "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x7no2o",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Số thập phân. Tính toán với số thập phân",
+   "variant": false,
+   "prompt": "Kết quả của phép tính: $10{,}25+(-9{,}5)$ bằng",
+   "options": [
+    "0,75",
+    "-0,75",
+    "19,75",
+    "-1,2"
+   ],
+   "answer": "A",
+   "solution": "$10{,}25+(-9{,}5)=10{,}25-9{,}5=0{,}75$.",
+   "lesson": "g6/decimal-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x7no2o",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Làm tròn và ước lượng",
+   "variant": false,
+   "prompt": "Số $125{,}6571$ được làm tròn đến hàng phần mười là",
+   "options": [
+    "126",
+    "125,66",
+    "125,7",
+    "125,658"
+   ],
+   "answer": "C",
+   "solution": "Chữ số hàng phần mười là 6, chữ số liền sau là 5 nên làm tròn lên: $125{,}7$.",
+   "lesson": "g6/rounding-and-estimating",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x7no2o",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phép cộng và phép trừ phân số",
+   "variant": false,
+   "prompt": "Tổng $\\frac{1}{2}+\\frac{-3}{4}$ bằng",
+   "options": [
+    "$-\\frac{1}{4}$",
+    "$-1$",
+    "$\\frac{-5}{4}$",
+    "$1$"
+   ],
+   "answer": "A",
+   "solution": "$\\frac{1}{2}+\\frac{-3}{4}=\\frac{2}{4}+\\frac{-3}{4}=\\frac{-1}{4}$.",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x7no2o",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hai bài toán về phân số",
+   "variant": false,
+   "prompt": "Khánh có 45 chiếc kẹo. Khánh cho Linh $\\frac{1}{3}$ số kẹo đó. Hỏi Khánh cho Linh bao nhiêu chiếc kẹo?",
+   "options": [
+    "30 chiếc kẹo",
+    "15 chiếc kẹo",
+    "20 chiếc kẹo",
+    "18 chiếc kẹo"
+   ],
+   "answer": "B",
+   "solution": "$45\\cdot\\frac{1}{3}=15$ (chiếc).",
+   "lesson": "g6/two-fraction-problems",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x7no2o",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Một số bài toán về tỉ số và tỉ số phần trăm",
+   "variant": false,
+   "prompt": "Tỉ số phần trăm của 20 và 50 là",
+   "options": [
+    "0,4%",
+    "4%",
+    "40%",
+    "400%"
+   ],
+   "answer": "C",
+   "solution": "$\\frac{20}{50}\\cdot100\\%=40\\%$.",
+   "lesson": "g6/ratio-percentage-problems",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "x7no2o",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+   "variant": false,
+   "prompt": "Cho đoạn thẳng $AB=10$ cm, $C$ là điểm nằm giữa $A$, $B$. Gọi $M$ là trung điểm của $AC$ và $N$ là trung điểm của $CB$. Tính $MN$.",
+   "options": [
+    "$MN=20$ cm",
+    "$MN=5$ cm",
+    "$MN=8$ cm",
+    "$MN=10$ cm"
+   ],
+   "answer": "B",
+   "solution": "$C$ nằm giữa $A,B$ nên $M,N$ lần lượt nằm trên $AC$, $CB$. $MN=MC+CN=\\frac{AC}{2}+\\frac{CB}{2}=\\frac{AC+CB}{2}=\\frac{AB}{2}=5$ cm.",
+   "lesson": "g6/line-segments",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "whib2s",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Trong các số sau, số nào là số hữu tỉ:",
+   "options": [
+    "$\\sqrt{5}$",
+    "$-\\frac{2}{5}$",
+    "$-\\sqrt{3}$",
+    "$\\frac{6}{0}$"
+   ],
+   "answer": "B",
+   "solution": "$-\\frac{2}{5}$ là số hữu tỉ vì viết được dưới dạng phân số $\\frac{a}{b}$ với $a,b\\in\\mathbb{Z}, b\\ne0$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "whib2s",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{5^7}{5^3}$ là:",
+   "options": [
+    "$5^{10}$",
+    "$5^{21}$",
+    "$1$",
+    "$5^4$"
+   ],
+   "answer": "D",
+   "solution": "$\\frac{5^7}{5^3}=5^{7-3}=5^4$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "whib2s",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\sqrt{\\frac{4}{25}}$ là:",
+   "options": [
+    "$\\frac{2}{5}$",
+    "$\\frac{17}{5}$",
+    "$\\frac{5}{5}$",
+    "$\\frac{16}{5}$"
+   ],
+   "answer": "A",
+   "solution": "$\\sqrt{\\frac{4}{25}}=\\frac{\\sqrt4}{\\sqrt{25}}=\\frac25$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "whib2s",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Số đối của số $\\frac{4}{29}$ là:",
+   "options": [
+    "$-\\frac{2}{6}$",
+    "$-\\frac{4}{92}$",
+    "$-\\frac{4}{29}$",
+    "$\\frac{29}{4}$"
+   ],
+   "answer": "C",
+   "solution": "Số đối của $\\frac{4}{29}$ là $-\\frac{4}{29}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "whib2s",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả phép tính $-\\frac{7}{8}+1$ là:",
+   "options": [
+    "$-\\frac{1}{8}$",
+    "$-\\frac{2}{7}$",
+    "$-\\frac{4}{8}$",
+    "$\\frac{1}{8}$"
+   ],
+   "answer": "D",
+   "solution": "$-\\frac78+1=-\\frac78+\\frac88=\\frac18$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "whib2s",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Giá trị của $x$ trong tỉ lệ thức $\\frac{x}{27}=\\frac{-2}{3,6}$ là:",
+   "options": [
+    "1,5",
+    "1,8",
+    "12,5",
+    "-15"
+   ],
+   "answer": "D",
+   "solution": "$x=27\\cdot\\frac{-2}{3,6}=\\frac{-54}{3,6}=-15$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jqiusm",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây là đơn thức một biến?",
+   "options": [
+    "$2x$.",
+    "$x.y$.",
+    "$3x + y$.",
+    "$x - y$."
+   ],
+   "answer": "A",
+   "solution": "Đơn thức $2x$ chỉ chứa một biến là $x$. Các biểu thức còn lại đều chứa cả $x$ và $y$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "jqiusm",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Đa thức $P = 3x^4 + 11x - 28x^2 - 3x^5$. Cách biểu diễn nào sau đây là sắp xếp theo lũy thừa giảm dần của biến?",
+   "options": [
+    "$P = 3x^4 + 11x - 28x^2 - 3x^5$",
+    "$P = 3x^5 + 3x^4 - 28x^2 + 11x$",
+    "$P = 28x^2 + 11x - 3x^4 - 3x^5$",
+    "$P = -3x^5 + 3x^4 - 28x^2 + 11x$"
+   ],
+   "answer": "D",
+   "solution": "Sắp xếp các hạng tử theo số mũ giảm dần từ bậc $5$ đến bậc $1$ và giữ nguyên dấu được $P = -3x^5 + 3x^4 - 28x^2 + 11x$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jqiusm",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Hệ số tự do của đa thức $2x^3 + 3x - 5$ là",
+   "options": [
+    "$5$.",
+    "$2$.",
+    "$3$.",
+    "$-5$."
+   ],
+   "answer": "D",
+   "solution": "Hệ số tự do là hạng tử không chứa biến, tức là $-5$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "jqiusm",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Chọn ngẫu nhiên một số trong tập hợp $\\{2; 3; 5; 6\\}$. Biến cố chắc chắn là biến cố:",
+   "options": [
+    "Chọn được số nhỏ hơn $7$.",
+    "Chọn được số là số lẻ.",
+    "Chọn được số là số chẵn.",
+    "Chọn được số là số nguyên tố."
+   ],
+   "answer": "A",
+   "solution": "Tất cả các phần tử của tập hợp $\\{2; 3; 5; 6\\}$ đều nhỏ hơn $7$ nên biến cố ở A chắc chắn xảy ra.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jqiusm",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Biến cố : “Khi gieo một con xúc xắc số chấm xuất hiện trên con xúc xắc là 5” là biến cố",
+   "options": [
+    "ngẫu nhiên.",
+    "chắc chắn.",
+    "không thể.",
+    "không xác định."
+   ],
+   "answer": "A",
+   "solution": "Mặt $5$ chấm có thể xuất hiện hoặc không xuất hiện nên đây là biến cố ngẫu nhiên.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "jqiusm",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Một túi đựng các quả cầu có ghi số 12; 14; 16; 20 lấy một quả cầu bất kỳ. Biến cố không thể là biến cố:",
+   "options": [
+    "Lấy được quả cầu ghi số chẵn.",
+    "Lấy được quả cầu ghi số lẻ.",
+    "Lấy được quả cầu ghi số chia hết cho 4.",
+    "Lấy được quả cầu ghi số 14."
+   ],
+   "answer": "B",
+   "solution": "Các số $12; 14; 16; 20$ đều là số chẵn nên không thể lấy được quả cầu ghi số lẻ.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jqiusm",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Khi gieo 2 con xúc xắc biến cố ngẫu nhiên là biến cố:",
+   "options": [
+    "Tổng số chấm bằng 1.",
+    "Tổng số chấm lớn hơn 1",
+    "Tổng số chấm là 15.",
+    "Tổng số chấm là 10."
+   ],
+   "answer": "D",
+   "solution": "Tổng số chấm có thể từ $2$ đến $12$. Hai mặt $4$ và $6$ cho tổng $10$, còn hai mặt $1$ và $2$ cho tổng $3$. Do đó tổng bằng $10$ là biến cố ngẫu nhiên.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zsl5tm",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tập hợp các số nguyên",
+   "variant": false,
+   "prompt": "Sắp xếp các số $-9; 3; -1; 7; 0$ theo thứ tự giảm dần ta được",
+   "options": [
+    "$3; 0; -1; 7; -9$",
+    "$-9; 7; 3; -1; 0$",
+    "$7; 3; 0; -1; -9$",
+    "$3; 0; -9; 7; -1$"
+   ],
+   "answer": "C",
+   "solution": "Thứ tự giảm dần: $7; 3; 0; -1; -9$.",
+   "lesson": "g6/set-of-integers",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "zsl5tm",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc",
+   "variant": false,
+   "prompt": "Tổng các số nguyên $x$ thỏa mãn $-3 \\leq x < 2$ là",
+   "options": [
+    "$-5$",
+    "$-3$",
+    "$0$",
+    "$-7$"
+   ],
+   "answer": "A",
+   "solution": "Các số nguyên là $-3; -2; -1; 0; 1$. Tổng bằng $-5$.",
+   "lesson": "g6/add-subtract-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zsl5tm",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên",
+   "variant": false,
+   "prompt": "Tính giá trị của biểu thức $(-32)+[3\\cdot(-5)+32]$ ta được",
+   "options": [
+    "$15$",
+    "$49$",
+    "$-79$",
+    "$-15$"
+   ],
+   "answer": "D",
+   "solution": "$(-32)+[3\\cdot(-5)+32]=-32-15+32=-15$.",
+   "lesson": "g6/multiplying-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zsl5tm",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc",
+   "variant": false,
+   "prompt": "Một cửa hàng bán quần áo tháng thứ nhất lợi nhuận là $-18$ triệu đồng, tháng thứ hai lợi nhuận là $16$ triệu đồng. Chủ cửa hàng muốn lợi nhuận sau ba tháng là $20$ triệu đồng thì tháng thứ ba cửa hàng đó phải đạt lợi nhuận là",
+   "options": [
+    "$30$ triệu đồng.",
+    "$18$ triệu đồng.",
+    "$25$ triệu đồng.",
+    "$22$ triệu đồng."
+   ],
+   "answer": "D",
+   "solution": "$20-(-18)-16=22$ triệu đồng.",
+   "lesson": "g6/add-subtract-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "zsl5tm",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Chu vi và diện tích của một số tứ giác đã học",
+   "variant": false,
+   "prompt": "Bác An uốn một đoạn dây thép thành một móc treo đồ có dạng hình thang cân với độ dài đáy bé bằng $40\\ cm$, đáy lớn bằng $50\\ cm$, cạnh bên bằng $15\\ cm$, móc treo có độ dài $10\\ cm$. Hỏi bác An cần bao nhiêu mét dây thép?",
+   "options": [
+    "$130\\ m$.",
+    "$115\\ cm$.",
+    "$1,3\\ m$.",
+    "$13\\ m$."
+   ],
+   "answer": "C",
+   "solution": "Độ dài dây: $40+50+15\\cdot2+10=130\\ cm=1,3\\ m$.",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4x5fm4",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Phân thức $\\frac{5x-20}{x+4}$ xác định khi",
+   "options": [
+    "$x\\neq 0$",
+    "$x\\neq -4$",
+    "$x\\neq 4$",
+    "$x\\neq 5$"
+   ],
+   "answer": "B",
+   "solution": "Mẫu khác 0: $x+4\\neq 0\\Rightarrow x\\neq -4$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4x5fm4",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Trên mặt phẳng tọa độ, điểm N nằm trên trục hoành, có hoành độ bằng 1. Tọa độ của điểm N là",
+   "options": [
+    "$N(1;0)$",
+    "$N(0;1)$",
+    "$N(1;1)$",
+    "$N(-1;1)$"
+   ],
+   "answer": "A",
+   "solution": "Điểm trên trục hoành có tung độ bằng $0$, nên tọa độ của điểm là $N(1;0)$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "4x5fm4",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Biết rằng đồ thị hàm số $y=ax+2$ $(a\\neq 0)$ là một đường thẳng song song với đường thẳng $y=-3x-\\frac{3}{5}$. Giá trị của $a$ bằng",
+   "options": [
+    "-1.",
+    "-3.",
+    "$\\frac{3}{5}$.",
+    "$\\frac{-3}{5}$."
+   ],
+   "answer": "B",
+   "solution": "Hai đường thẳng song song nên hệ số góc bằng nhau: $a=-3$.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4x5fm4",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $\\widehat B=60^\\circ$ và tam giác $DEF$ vuông tại $D$. Biết $\\triangle ABC\\sim\\triangle DEF$. Khi đó số đo $\\widehat F$ bằng",
+   "options": [
+    "$60^\\circ$.",
+    "$40^\\circ$.",
+    "$50^\\circ$.",
+    "$30^\\circ$."
+   ],
+   "answer": "D",
+   "solution": "Hai góc tương ứng bằng nhau nên $\\widehat F=\\widehat C=90^\\circ-60^\\circ=30^\\circ$.",
+   "lesson": "g8/similar-triangles",
    "levels": [
     "TH"
    ]
