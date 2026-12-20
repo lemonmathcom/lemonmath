@@ -38,11 +38,16 @@ def foot(pdf_path, name, page=-1):
     """Bottom of a PDF page (the last one unless told) as a picture; the QR codes read there."""
     doc = pymupdf.open(pdf_path)
     p = doc[page if page >= 0 else doc.page_count - 1]
-    clip = pymupdf.Rect(0, p.rect.height * 0.8, p.rect.width, p.rect.height)
+    # the QR footer follows the last line of a printed page, so look at the whole page; the picture keeps the part with it
+    clip = p.rect
+    hits = p.search_for('lemonmath.com/')
+    if hits:
+        y = max(r.y1 for r in hits)
+        clip = pymupdf.Rect(0, max(0, y - 40), p.rect.width, min(p.rect.height, y + 40))
     pix = p.get_pixmap(dpi=150, clip=clip)
     png = os.path.join(OUT, name + '.png')
     pix.save(png)
-    big = p.get_pixmap(dpi=300, clip=clip)
+    big = p.get_pixmap(dpi=300 if hits else 200)
     found = [r.text for r in zxingcpp.read_barcodes(Image.frombytes('RGB', (big.width, big.height), big.samples))]
     return found, doc.page_count
 
@@ -129,8 +134,7 @@ with sync_playwright() as pw:
     pdf = os.path.join(OUT, '5-tao-de.pdf')
     dl.value.save_as(pdf)
     qr, n = foot(pdf, '5-tao-de-pdf-chan-trang')
-    check(any('lemonmath.com' in q for q in qr), f'tạo đề: PDF tải về, trang cuối có QR {qr}')
-    other_pages(pdf, '5-tao-de', 'tạo đề')
+    check(any('lemonmath.com' in q for q in qr), f'tạo đề: PDF tải về, trang cuối có QR {qr}')   # one page per test code
     page.locator('#tq-out [data-doc-footer]').uncheck()
     page.wait_for_function("!document.querySelector('#tq-out [data-lp]').disabled", timeout=90000)
     page.wait_for_timeout(500)

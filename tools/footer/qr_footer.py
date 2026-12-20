@@ -148,7 +148,8 @@ def fit(font, text, size, width):
 
 def draw_footer(page, url, png, n, total, lang, source, fonts, full):
     """Bản nhẹ (21/12/2026). full (the last page): a hairline, small grey text, the link and a QR code about 1 cm wide;
-    every other page: only the small yellow lemon logo in the corner."""
+    every other page: only the small yellow lemon logo in the corner (and, beside it in small grey, the source or the note
+    that stood on the old footer, such as a school's name or "Đề ôn tập do Lemonmath biên soạn, không phải đề chính thức")."""
     import pymupdf
     t = TEXT[lang]
     regular = fonts[0]
@@ -157,6 +158,10 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full):
     if not full:
         page.show_pdf_page(pymupdf.Rect(left, h - LOGO - 5, left + LOGO, h - 5), lemon_logo(), 0)
         page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, h - LOGO - 5, left + LOGO, h - 5), 'uri': url})
+        if source:
+            tw = pymupdf.TextWriter(page.rect)
+            tw.append((left + LOGO + 6, h - 5 - LOGO / 2 + 2.3), fit(regular, source, 6.5, right - left - LOGO - 6), font=regular, fontsize=6.5)
+            tw.write_text(page, color=LIGHT)
         return
     top = h - BAND + 3
     page.draw_line((left, top), (right, top), color=(0.87, 0.87, 0.87), width=0.4)
@@ -270,23 +275,11 @@ def check_pdf(data, url, before, total, removed, full):
 
 
 def pdf_has_qr(data, url=None):
-    """True when the file was stamped by this tool (for that url), or when every page already carries, at its foot, a
-    readable QR code and its link written out (Lemonmath files made before 20/12/2026)."""
+    """True when the file already carries this tool's current footer (for that url). Older Lemonmath footers (a QR code
+    on every page, made before 21/12/2026) are not: they are taken off and the light footer is put in their place."""
     import pymupdf
-    import zxingcpp
-    from PIL import Image
-    doc = pymupdf.open(stream=data, filetype='pdf')
-    if (doc.metadata or {}).get('producer') == MARK:
-        return url is None or (doc.metadata or {}).get('keywords') == url    # stamped by this tool
-    for page in doc:
-        h, w = page.rect.height, page.rect.width
-        pix = page.get_pixmap(matrix=pymupdf.Matrix(4, 4), clip=pymupdf.Rect(0, h - 90, w, h))
-        found = [r.text for r in zxingcpp.read_barcodes(Image.frombytes('RGB', (pix.width, pix.height), pix.samples))]
-        text = re.sub(r'\s+', '', page.get_text(clip=pymupdf.Rect(0, h - 90, w, h)))
-        # the QR code and, written out beside it, the same link
-        if not any('lemonmath.com' in f for f in found) or not re.search(r'lemonmath\.com/\S', text) or (url and url not in found):
-            return False
-    return True
+    meta = pymupdf.open(stream=data, filetype='pdf').metadata or {}
+    return meta.get('producer') == MARK and (url is None or meta.get('keywords') == url)
 
 
 # ================================================================ Word
