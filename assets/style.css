@@ -2415,9 +2415,8 @@ body:has(.print-lesson) .foot-print { display: none; }
 /* "Học tiếp": one small pill, only on a device that has opened a lesson before */
 .home-continue { margin: -4px 0 14px; text-align: center; }
 .home-continue[hidden] { display: none; }
-.home-continue a { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-height: 44px; padding: 8px 18px; border-radius: 999px; background: var(--lemon); color: var(--lemon-ink); font-weight: 600; text-decoration: none; box-shadow: var(--sh-1, none); }
+.home-continue a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 6px 16px; border-radius: 999px; background: var(--lemon); color: var(--lemon-ink); font-size: .95rem; font-weight: 700; text-decoration: none; box-shadow: var(--sh-1, none); }
 .home-continue a:is(:hover, :focus-visible) { filter: brightness(1.04); }
-.home-continue .hc-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
 /* "Mới bổ sung": a small box, one line per item, about six lines high; the rest scrolls inside the box */
 .home-new { max-width: 760px; margin: 18px auto 0; padding: 10px 14px 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .home-new h2 { margin: 0 0 4px; font-size: .9rem; color: var(--muted); letter-spacing: .02em; }
