@@ -845,6 +845,16 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II MÔN TOÁN 8 NĂM HỌC 2025 - 2026 – UBND PHƯỜNG PHÚ THẠNH TRƯỜNG THCS HÙNG VƯƠNG"
+  },
+  "5trljq": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì II năm học 2025-2026 môn Toán 6 – Trường TH&THCS Quang Hanh"
+  },
+  "55she4": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2025 - 2026 MÔN TOÁN - KHỐI 8 TRƯỜNG THCS NGÔ CHÍ QUỐC"
   }
  },
  "questions": [
@@ -77234,6 +77244,301 @@
    ],
    "answer": "C",
    "solution": "Hàm số bậc nhất là hàm số được cho bởi công thức $y = ax + b$ với $a, b$ là các số cho trước và $a \\neq 0$.\n\nDo đó hàm số $y = 3x + 2$ là hàm số bậc nhất.\n\nVậy chọn C.",
+   "variant": false
+  },
+  {
+   "code": "5trljq",
+   "anchor": "5trljq-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồng xu có hai mặt S và N. Trong $20$ lần tung, mặt S xuất hiện $11$ lần. Xác suất thực nghiệm của mặt N là bao nhiêu?",
+   "options": [
+    "$\\dfrac{11}{20}$",
+    "$\\dfrac{9}{20}$",
+    "$\\dfrac{11}{9}$",
+    "$\\dfrac{9}{11}$"
+   ],
+   "answer": "B",
+   "solution": "Số lần xuất hiện mặt N là: $20 - 11 = 9$ (lần).\nXác suất thực nghiệm xuất hiện mặt N là: $\\dfrac{9}{20}$.",
+   "variant": false
+  },
+  {
+   "code": "5trljq",
+   "anchor": "5trljq-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp kết quả",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong hộp có ba quả bóng có ba màu tương ứng là xanh (X), đỏ (Đ), vàng (V). Khi lấy ngẫu nhiên một quả bóng trong hộp thì tập hợp kết quả có thể xảy ra đối với màu của quả bóng được lấy ra là",
+   "options": [
+    "{X; Đ; V}",
+    "{X}",
+    "{Đ}",
+    "{V}"
+   ],
+   "answer": "A",
+   "solution": "Tập hợp các kết quả có thể xảy ra là tập hợp các màu của các quả bóng có trong hộp, tức là {X; Đ; V}.",
+   "variant": false
+  },
+  {
+   "code": "5trljq",
+   "anchor": "5trljq-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau, cách viết nào cho ta một phân số?",
+   "options": [
+    "$-0,6$",
+    "$\\dfrac{-3}{5}$",
+    "$\\dfrac{0,3}{-5}$",
+    "$\\dfrac{25}{0}$"
+   ],
+   "answer": "B",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Cách viết $\\dfrac{-3}{5}$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "5trljq",
+   "anchor": "5trljq-001-08",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/outcomes-and-events",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gieo $100$ lần một con xúc xắc cân đối và đồng chất ta được kết quả như sau:\n\n| Mặt | $1$ chấm | $2$ chấm | $3$ chấm | $4$ chấm | $5$ chấm | $6$ chấm |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Số lần xuất hiện | $15$ | $10$ | $17$ | $25$ | $14$ | $19$ |\n\nTính xác suất thực nghiệm của sự kiện “gieo được mặt $1$ chấm”.",
+   "options": [],
+   "answer": "$\\frac{3}{20}$",
+   "solution": "Xác suất thực nghiệm của sự kiện “gieo được mặt $1$ chấm” là:\n$$\\frac{15}{100} = \\frac{3}{20}$$",
+   "variant": false
+  },
+  {
+   "code": "5trljq",
+   "anchor": "5trljq-001-09",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Rút gọn và quy đồng phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "a) Rút gọn phân số sau về phân số tối giản: $\\dfrac{-63}{81}$\nb) Quy đồng mẫu các phân số sau: $\\dfrac{-2}{9}$ và $\\dfrac{4}{25}$",
+   "options": [],
+   "answer": "a) -7/9; b) -50/225 và 36/225",
+   "solution": "a) Ta có: $\\dfrac{-63}{81} = \\dfrac{-63 : 9}{81 : 9} = \\dfrac{-7}{9}$.\nb) Mẫu chung là $9 \\times 25 = 225$.\n$\\dfrac{-2}{9} = \\dfrac{-2 \\times 25}{9 \\times 25} = \\dfrac{-50}{225}$.\n$\\dfrac{4}{25} = \\dfrac{4 \\times 9}{25 \\times 9} = \\dfrac{36}{225}$.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào dưới đây là đơn thức?",
+   "options": [
+    "$3x^2$",
+    "$x^2 - 1$",
+    "$x\\sqrt{y}$",
+    "$2x + y$"
+   ],
+   "answer": "A",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến.\nBiểu thức $3x^2$ là đơn thức.\nVậy chọn A.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/squares-identities",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả khai triển hằng đẳng thức $(x - 3)^2$ là:",
+   "options": [
+    "$x^2 - 9$",
+    "$9x^2 - 4$",
+    "$x^2 - 6x + 9$",
+    "$x^2 + 12x + 9$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $(x - 3)^2 = x^2 - 2 \\cdot x \\cdot 3 + 3^2 = x^2 - 6x + 9$.\nVậy chọn C.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích đa thức $x^2 + 4xy + 4y^2$ thành nhân tử là:",
+   "options": [
+    "$(x - 4y)^2$",
+    "$(x + 2y)^2$",
+    "$(x - 2y)^2$",
+    "$(x + 4y)^2$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $x^2 + 4xy + 4y^2 = x^2 + 2 \\cdot x \\cdot 2y + (2y)^2 = (x + 2y)^2$.\nVậy chọn B.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điều kiện xác định của phân thức $\\dfrac{x^2 + 1}{x}$ là:",
+   "options": [
+    "$x \\neq 8$",
+    "$x \\neq 6$",
+    "$x \\neq 7$",
+    "$x \\neq 0$"
+   ],
+   "answer": "D",
+   "solution": "Phân thức $\\dfrac{x^2 + 1}{x}$ xác định khi mẫu thức khác 0, tức là $x \\neq 0$.\nVậy chọn D.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x\\ne0,\\ x\\ne-8$, rút gọn $\\dfrac{x^2-64}{x^2+8x}$.",
+   "options": [
+    "$\\dfrac{x + 8}{x}$",
+    "$8$",
+    "$x$",
+    "$\\dfrac{x - 8}{x}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $\\dfrac{x^2 - 64}{x^2 + 8x} = \\dfrac{(x - 8)(x + 8)}{x(x + 8)} = \\dfrac{x - 8}{x}$.\nVậy chọn D.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Diện tích xung quanh của hình chóp tứ giác đều có chiều cao của mặt bên xuất phát từ đỉnh là $7\\text{cm}$, cạnh đáy $6\\text{cm}$ là:",
+   "options": [
+    "$80\\text{cm}^2$",
+    "$42\\text{cm}^2$",
+    "$84\\text{cm}^2$",
+    "$48\\text{cm}^2$"
+   ],
+   "answer": "C",
+   "solution": "Nửa chu vi đáy của hình chóp tứ giác đều là: $p = \\dfrac{6 \\cdot 4}{2} = 12\\text{ (cm)}$.\nDiện tích xung quanh của hình chóp tứ giác đều là: $S_{xq} = p \\cdot d = 12 \\cdot 7 = 84\\text{ (cm}^2\\text{)}$.\nVậy chọn C.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thể tích của hình chóp tam giác đều có diện tích đáy $99\\text{cm}^2$, chiều cao $5\\text{dm}$ là:",
+   "options": [
+    "$800\\text{cm}^3$",
+    "$1650\\text{cm}^3$",
+    "$850\\text{cm}^3$",
+    "$165\\text{cm}^3$"
+   ],
+   "answer": "B",
+   "solution": "Đổi chiều cao $h = 5\\text{dm} = 50\\text{cm}$.\nThể tích của hình chóp tam giác đều là: $V = \\dfrac{1}{3} \\cdot S \\cdot h = \\dfrac{1}{3} \\cdot 99 \\cdot 50 = 1650\\text{ (cm}^3\\text{)}$.\nVậy chọn B.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/isosceles-trapeziums",
+   "skill": "Trắc nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình thang cân $ABCD$ ($AB \\parallel CD$) có $\\widehat{A} = 130^\\circ$. Số đo $\\widehat{C}$ bằng",
+   "options": [
+    "$50^\\circ$",
+    "$60^\\circ$",
+    "$70^\\circ$",
+    "$80^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Vì $ABCD$ là hình thang cân với $AB \\parallel CD$ nên hai góc kề một đáy bằng nhau, suy ra $\\widehat{C} = \\widehat{D}$.\nMặt khác, vì $AB \\parallel CD$ nên $\\widehat{A} + \\widehat{D} = 180^\\circ$ (hai góc trong cùng phía).\nDo đó $\\widehat{D} = 180^\\circ - 130^\\circ = 50^\\circ$.\nVậy $\\widehat{C} = 50^\\circ$. Chọn A.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-11",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích đa thức sau thành nhân tử:\na) $x^2 - 9x$;\nb) $16x^2 - y^2 - 2\\left(4x - \\dfrac{1}{2}\\right)$",
+   "options": [],
+   "answer": "a) $x(x-9)$; b) $(4x-1-y)(4x-1+y)$",
+   "solution": "a) $x^2 - 9x = x(x-9)$.\nb) $16x^2 - y^2 - 2(4x - \\dfrac{1}{2}) = 16x^2 - y^2 - 8x + 1 = (16x^2 - 8x + 1) - y^2 = (4x-1)^2 - y^2 = (4x-1-y)(4x-1+y)$.",
+   "variant": false
+  },
+  {
+   "code": "55she4",
+   "anchor": "55she4-001-09",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Tự luận",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính:\na) $3x(x^2 + 2)$;\nb) $(2x - 5)(5 + 2x) + (1 - 4x)^2$;\nc) $\\dfrac{5x - 8}{xy} + \\dfrac{8}{xy}$;\nd) $\\dfrac{3}{x + 4} + \\dfrac{1}{x} - \\dfrac{5x + 8}{x^2 + 4x}$ $\\quad (xy\\ne0,\\ x\\ne-4)$",
+   "options": [],
+   "answer": "a) $3x^3 + 6x$; b) $20x^2 - 8x - 24$; c) $\\dfrac{5}{y}$; d) $\\dfrac{-1}{x}$",
+   "solution": "a) $3x(x^2 + 2) = 3x^3 + 6x$.\n\nb) $(2x - 5)(5 + 2x) + (1 - 4x)^2 = (2x - 5)(2x + 5) + 1 - 8x + 16x^2 = 4x^2 - 25 + 1 - 8x + 16x^2 = 20x^2 - 8x - 24$.\n\nc) $\\dfrac{5x - 8}{xy} + \\dfrac{8}{xy} = \\dfrac{5x - 8 + 8}{xy} = \\dfrac{5x}{xy} = \\dfrac{5}{y}$.\n\nd) $\\dfrac{3}{x + 4} + \\dfrac{1}{x} - \\dfrac{5x + 8}{x^2 + 4x} = \\dfrac{3}{x + 4} + \\dfrac{1}{x} - \\dfrac{5x + 8}{x(x + 4)} = \\dfrac{3x + (x + 4) - (5x + 8)}{x(x + 4)} = \\dfrac{3x + x + 4 - 5x - 8}{x(x + 4)} = \\dfrac{-x - 4}{x(x + 4)} = \\dfrac{-(x + 4)}{x(x + 4)} = \\dfrac{-1}{x}$.",
    "variant": false
   }
  ]
