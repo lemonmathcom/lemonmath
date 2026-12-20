@@ -138,6 +138,7 @@ def main():
     ap.add_argument('--thu', type=int, default=0)
     ap.add_argument('--dem', action='store_true')
     ap.add_argument('--phut', type=float, default=100, help='dừng sau ngần này phút')
+    ap.add_argument('--khong-giu', action='store_true', help='không giữ bản cũ ở _truoc-chan-trang-qr/')
     a = ap.parse_args()
     files = catalogue(a.dist)
     state = load_state()
@@ -210,7 +211,8 @@ def main():
                 continue
             bucket, key = key_of(f)
             try:
-                wrangler('put', f'{bucket}/{BACKUP}{key}', '--file', src, '--content-type', MIME[kind])
+                if not a.khong_giu:
+                    wrangler('put', f'{bucket}/{BACKUP}{key}', '--file', src, '--content-type', MIME[kind])
                 wrangler('put', f'{bucket}/{key}', '--file', dst, '--content-type', MIME[kind])
             except Exception as e:      # noqa: BLE001
                 print(f'  [{i}] tải lên lỗi, để lượt sau: {f}: {str(e)[:200]}', flush=True)

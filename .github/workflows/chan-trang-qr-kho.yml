@@ -55,11 +55,13 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           THU: ${{ github.event.inputs.thu || '0' }}
           SO: ${{ github.event.inputs.so_tep || '600' }}
+          GIU_BAN_CU: '1'   # 1 = keep the old file at _truoc-chan-trang-qr/ (more space on R2), 0 = do not
         run: |
           if [ "$THU" != "0" ]; then
             python3 -u tools/footer/kho_qr.py /tmp/lm-dist --thu "$THU"
           else
-            python3 -u tools/footer/kho_qr.py /tmp/lm-dist --so "$SO" --phut 100
+            if [ "$GIU_BAN_CU" = "1" ]; then giu=""; else giu="--khong-giu"; fi
+            python3 -u tools/footer/kho_qr.py /tmp/lm-dist --so "$SO" --phut 100 $giu
           fi
       - if: always()
         uses: actions/upload-artifact@v4
