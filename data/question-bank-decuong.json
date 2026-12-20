@@ -3663,6 +3663,14 @@
    "year": "2025-2026",
    "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-07/7jjpwc/de-goc.pdf",
    "sha1": "d1b57a6829d0635d750c82e8688dcd5b229b1fb6"
+  },
+  "o6rpfp": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 8 năm học 2024–2025 – Phòng GD&ĐT Sơn Tịnh",
+   "source": "Phòng GD&ĐT Sơn Tịnh",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "50326d186d8a42105ce8b53c4e352472ece6e506"
   }
  },
  "questions": [
@@ -49853,6 +49861,132 @@
    "answer": "B",
    "solution": "Theo định nghĩa căn bậc hai, $x$ là căn bậc hai của $a$ khi $x^2=a$.",
    "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "o6rpfp",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Biểu thức nào dưới đây là đa thức?",
+   "options": [
+    "$4x^2-6x+9$",
+    "$\\frac{5}{\\sqrt{x}}$",
+    "$-8\\sqrt{2x}$",
+    "$y^3-\\frac{2}{y}$"
+   ],
+   "answer": "A",
+   "solution": "$4x^2-6x+9$ có các số mũ của biến là số nguyên không âm nên là đa thức. Các lựa chọn còn lại chứa biến ở mẫu hoặc dưới dấu căn.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "o6rpfp",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Viết biểu thức $(x-3)(x^2+3x+9)$ dưới dạng hiệu hai lập phương.",
+   "options": [
+    "$x^3-3^3$",
+    "$x^3+3^3$",
+    "$x^3-9^3$",
+    "$x^3+9$"
+   ],
+   "answer": "A",
+   "solution": "Dùng hằng đẳng thức $(a-b)(a^2+ab+b^2)=a^3-b^3$. Suy ra $(x-3)(x^2+3x+9)=x^3-3^3$.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "o6rpfp",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Đa thức $3xy-x^2$ được phân tích thành:",
+   "options": [
+    "$3x(y-x)$",
+    "$x(3y-x)$",
+    "$x(3y-x^2)$",
+    "$3y-x^2$"
+   ],
+   "answer": "B",
+   "solution": "Đặt nhân tử chung $x$: $3xy-x^2=x(3y-x)$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "o6rpfp",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Đẳng thức nào dưới đây là hằng đẳng thức?",
+   "options": [
+    "$4a^2-1=3a$",
+    "$(a+2)(a-2)=a^2-4$",
+    "$5a=3a+1$",
+    "$a^2-1=2a+1$"
+   ],
+   "answer": "B",
+   "solution": "Theo hằng đẳng thức hiệu hai bình phương: $(a+2)(a-2)=a^2-2^2=a^2-4$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "o6rpfp",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Biểu thức $\\frac{1}{9}x^2y^2+\\frac{2}{3}xy+1$ viết được dưới dạng hằng đẳng thức nào sau đây?",
+   "options": [
+    "$(\\frac{1}{9}xy+1)^2$",
+    "$(\\frac{1}{3}xy+1)^2$",
+    "$(xy-\\frac{1}{3})^2$",
+    "$(\\frac{1}{3}xy-1)^2$"
+   ],
+   "answer": "B",
+   "solution": "Dùng $(a+b)^2=a^2+2ab+b^2$: $(\\frac{1}{3}xy+1)^2=\\frac{1}{9}x^2y^2+\\frac{2}{3}xy+1$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "o6rpfp",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Khai triển $(\\frac{x}{2}+2y)^2$ ta được biểu thức nào dưới đây?",
+   "options": [
+    "$\\frac{x^2}{2}+2xy+4y^2$",
+    "$\\frac{x^2}{4}+xy+2y^2$",
+    "$\\frac{x^2}{4}+2xy+4y^2$",
+    "$\\frac{x^2}{2}-2xy+2y^2$"
+   ],
+   "answer": "C",
+   "solution": "$(\\frac{x}{2}+2y)^2=\\frac{x^2}{4}+2\\cdot\\frac{x}{2}\\cdot2y+4y^2=\\frac{x^2}{4}+2xy+4y^2$.",
+   "lesson": "g8/squares-identities",
    "levels": [
     "TH"
    ]

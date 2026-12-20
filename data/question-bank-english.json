@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51441,
+  "questionCount": 51447,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -59068,6 +59068,16 @@
     "5d60624af30f344617fba9ba": {"source":"[[LM0]]Với [[LM1]] là ba số hữu tỉ bất kì, nếu [[LM2]] thì[[LM3]]\n","en":"[[LM0]]For any three rational numbers [[LM1]], if [[LM2]], then[[LM3]]\n"},
     "dc61403f64a8bf2e43eef73b": {"source":"[[LM0]]Từ [[LM1]], cộng [[LM2]] vào hai vế, ta được [[LM3]].[[LM4]]\n","en":"[[LM0]]Starting with [[LM1]] and adding [[LM2]] to both sides gives [[LM3]].[[LM4]]\n"},
     "4b80cf04a371cfb639302506": {"source":"[[LM0]]Căn bậc [[LM1]] của số không âm [[LM2]] là số [[LM3]] sao cho[[LM4]]\n","en":"[[LM0]]A root of degree [[LM1]] of a nonnegative number [[LM2]] is a number [[LM3]] such that[[LM4]]\n"},
-    "a0e1a74af67353388599ef19": {"source":"[[LM0]]Theo định nghĩa căn bậc hai, [[LM1]] là căn bậc hai của [[LM2]] khi [[LM3]].[[LM4]]\n","en":"[[LM0]]By definition, [[LM1]] is a square root of [[LM2]] if [[LM3]].[[LM4]]\n"}
+    "a0e1a74af67353388599ef19": {"source":"[[LM0]]Theo định nghĩa căn bậc hai, [[LM1]] là căn bậc hai của [[LM2]] khi [[LM3]].[[LM4]]\n","en":"[[LM0]]By definition, [[LM1]] is a square root of [[LM2]] if [[LM3]].[[LM4]]\n"},
+    "fe8208b8e5ec663b1bced482": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Phòng GD&ĐT Sơn Tịnh","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Sơn Tịnh Division of Education and Training"},
+    "3231801eaa1f709a1e425774": {"source":"[[LM0]]Biểu thức nào dưới đây là đa thức?[[LM1]]\n","en":"[[LM0]]Which expression is a polynomial?[[LM1]]\n"},
+    "abbe5236b808b249a5d80968": {"source":"[[LM0]][[LM1]] có các số mũ của biến là số nguyên không âm nên là đa thức. Các lựa chọn còn lại chứa biến ở mẫu hoặc dưới dấu căn.[[LM2]]\n","en":"[[LM0]]In [[LM1]], the variable has only nonnegative integer exponents, so the expression is a polynomial. The other expressions contain a variable in a denominator or under a radical.[[LM2]]\n"},
+    "8bb7ba612d49798171e6bb65": {"source":"[[LM0]]Viết biểu thức [[LM1]] dưới dạng hiệu hai lập phương.[[LM2]]\n","en":"[[LM0]]Write [[LM1]] as a difference of two cubes.[[LM2]]\n"},
+    "43ed4f3d9b0ce7a06179dc3a": {"source":"[[LM0]]Dùng hằng đẳng thức [[LM1]]. Suy ra [[LM2]].[[LM3]]\n","en":"[[LM0]]Using the identity [[LM1]] gives [[LM2]].[[LM3]]\n"},
+    "a7a6e13c7e6a6d951480c6dc": {"source":"[[LM0]]Đẳng thức nào dưới đây là hằng đẳng thức?[[LM1]]\n","en":"[[LM0]]Which equation is an identity?[[LM1]]\n"},
+    "97f391c0f9d00cb20e3e7365": {"source":"[[LM0]]Theo hằng đẳng thức hiệu hai bình phương: [[LM1]].[[LM2]]\n","en":"[[LM0]]By the difference of squares identity, [[LM1]].[[LM2]]\n"},
+    "0419fe2901ac3d067d64836d": {"source":"[[LM0]]Biểu thức [[LM1]] viết được dưới dạng hằng đẳng thức nào sau đây?[[LM2]]\n","en":"[[LM0]]Which expression is identically equal to [[LM1]]?[[LM2]]\n"},
+    "b43c88b65c16e52e55be97ec": {"source":"[[LM0]]Dùng [[LM1]]: [[LM2]].[[LM3]]\n","en":"[[LM0]]Applying [[LM1]] gives [[LM2]].[[LM3]]\n"},
+    "34a6d1ee65356b01ceaf06f4": {"source":"[[LM0]]Khai triển [[LM1]] ta được biểu thức nào dưới đây?[[LM2]]\n","en":"[[LM0]]Which expression is the expansion of [[LM1]]?[[LM2]]\n"}
   }
 }
