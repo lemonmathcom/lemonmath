@@ -16,19 +16,19 @@ young: true
 📅 1
 :::
 
-The long hand points to $12$. The short hand points to $7$. It is $7$ o’clock! What day is it?
+Look at the clock. The long hand points to $12$ and the short hand points to $7$. It’s $7$ o’clock! What day is it today?
 
-On the hour, the long hand points to $12$. A week has $7$ days. Monday follows Sunday.
+When the long hand points to $12$, the short hand tells you the hour. A week has $7$ days. After Sunday, we’re back to Monday.
 
 ## Look closely 1
 
-What do you notice?
+Read the days below. Can you find today’s name in the list?
 
 Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday.
 
 ## Look closely 2
 
-What do you notice?
+The long hand points straight up. Where does the short hand point? What time is it?
 
 :::diagram A clock showing 3 o'clock
 alt: A round clock face with the numbers from 1 to 12; the long hand points to 12 and the short hand points to 3
@@ -70,7 +70,7 @@ Wednesday follows Tuesday.
 🕒 What time is it?
 
 ::hint
-Check the short hand or follow the days on a calendar.
+The long hand points straight up, so look at the number the short hand points to.
 
 ::solution
 The short hand shows $3$. It is $3$ o’clock.
@@ -80,7 +80,7 @@ The short hand shows $3$. It is $3$ o’clock.
 Draw a clock showing $5$ o’clock.
 
 ::hint
-Check the short hand or follow the days on a calendar.
+Draw the long hand pointing straight up. Where should the short hand point?
 
 ::solution
 Short hand at $5$, long hand at $12$.
@@ -92,7 +92,7 @@ Short hand at $5$, long hand at $12$.
 Which day comes before Sunday?
 
 ::hint
-Check the short hand or follow the days on a calendar.
+Find Sunday in the list and go back one day.
 
 ::solution
 Go back one day to Saturday.
@@ -102,7 +102,7 @@ Go back one day to Saturday.
 Name the days starting on Monday.
 
 ::hint
-Check the short hand or follow the days on a calendar.
+Start with Monday and say each day in order until you reach Sunday.
 
 ::solution
 Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday.
@@ -110,9 +110,9 @@ Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday.
 
 ## Summary
 
-- On the hour, the long hand points to $12$.
+- When the long hand points to $12$, the short hand tells you the hour.
 - A week has $7$ days.
-- Monday follows Sunday.
+- Monday comes right after Sunday.
 
 ## Check yourself
 
@@ -149,7 +149,7 @@ The days after Monday are Tuesday, Wednesday, Thursday and Friday, which is 4 da
 ## Play with your family
 
 :::game
-1. Draw a clock.
-2. Use a long and a short pencil as hands.
-3. Show school time and name the school days.
+1. Draw a clock face together and write in the numbers.
+2. Use a long pencil and a short pencil as the hands.
+3. Show what time you leave for school. Which days do you go to school?
 :::

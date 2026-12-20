@@ -16,19 +16,19 @@ young: true
 📅 1
 :::
 
-Kim dài chỉ $12$. Kim ngắn chỉ $7$. Đã $7$ giờ rồi! Hôm nay là thứ mấy?
+Em nhìn đồng hồ xem, kim dài chỉ số $12$, còn kim ngắn chỉ số $7$. Vậy là $7$ giờ rồi! Hôm nay là thứ mấy nhỉ?
 
-Giờ đúng, kim dài chỉ $12$. Một tuần có $7$ ngày. Sau Chủ nhật là thứ Hai.
+Khi kim dài chỉ số $12$, em nhìn kim ngắn để biết mấy giờ. Một tuần có $7$ ngày. Sau Chủ nhật lại đến thứ Hai.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Em đọc các ngày dưới đây rồi thử tìm ngày hôm nay nhé.
 
 Thứ Hai, thứ Ba, thứ Tư, thứ Năm, thứ Sáu, thứ Bảy, Chủ nhật.
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Kim dài chỉ thẳng lên trên. Kim ngắn chỉ số nào và đồng hồ báo mấy giờ?
 
 :::diagram Đồng hồ chỉ 3 giờ
 alt: Mặt đồng hồ tròn có các số từ 1 đến 12; kim dài chỉ số 12 và kim ngắn chỉ số 3
@@ -70,7 +70,7 @@ Sau thứ Ba là thứ Tư.
 🕒 Mấy giờ rồi?
 
 ::hint
-Nhìn kim ngắn hoặc lần theo các ngày trên lịch.
+Kim dài đã chỉ thẳng lên trên. Em nhìn xem kim ngắn chỉ số nào nhé.
 
 ::solution
 Kim ngắn chỉ $3$. Bây giờ là $3$ giờ.
@@ -80,7 +80,7 @@ Kim ngắn chỉ $3$. Bây giờ là $3$ giờ.
 Vẽ đồng hồ chỉ $5$ giờ.
 
 ::hint
-Nhìn kim ngắn hoặc lần theo các ngày trên lịch.
+Em vẽ kim dài chỉ thẳng lên trên. Kim ngắn cần chỉ vào số mấy?
 
 ::solution
 Kim ngắn chỉ $5$, kim dài chỉ $12$.
@@ -92,7 +92,7 @@ Kim ngắn chỉ $5$, kim dài chỉ $12$.
 Trước Chủ nhật là ngày nào?
 
 ::hint
-Nhìn kim ngắn hoặc lần theo các ngày trên lịch.
+Em tìm Chủ nhật trong dãy ngày rồi lùi lại một ngày.
 
 ::solution
 Lùi một ngày được thứ Bảy.
@@ -102,7 +102,7 @@ Lùi một ngày được thứ Bảy.
 Kể các ngày trong tuần từ thứ Hai.
 
 ::hint
-Nhìn kim ngắn hoặc lần theo các ngày trên lịch.
+Em bắt đầu từ thứ Hai, rồi kể lần lượt đến Chủ nhật.
 
 ::solution
 Thứ Hai, Ba, Tư, Năm, Sáu, Bảy và Chủ nhật.
@@ -110,9 +110,9 @@ Thứ Hai, Ba, Tư, Năm, Sáu, Bảy và Chủ nhật.
 
 ## Tóm tắt
 
-- Giờ đúng, kim dài chỉ $12$.
+- Khi kim dài chỉ số $12$, kim ngắn cho biết số giờ.
 - Một tuần có $7$ ngày.
-- Sau Chủ nhật là thứ Hai.
+- Hết Chủ nhật lại đến thứ Hai.
 
 ## Em tự kiểm tra
 
@@ -149,7 +149,7 @@ Hôm nay là thứ hai. Còn bao nhiêu ngày nữa đến thứ sáu?
 ## Chơi cùng bố mẹ
 
 :::game
-1. Vẽ đồng hồ trên giấy.
-2. Dùng hai bút dài ngắn làm kim.
-3. Đặt giờ đi học rồi kể tên các ngày đi học.
+1. Cả nhà cùng vẽ mặt đồng hồ trên giấy và ghi đủ các số.
+2. Dùng một chiếc bút dài và một chiếc bút ngắn làm kim.
+3. Em xoay kim để chỉ giờ đi học rồi kể tên những ngày em đến lớp.
 :::
