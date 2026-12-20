@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 52983,
+  "questionCount": 52993,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -63074,6 +63074,26 @@
     "eb9f915b370e1859f94f5384": {"source":"Hàm số không liên tục tại [[LM0]]","en":"The function is discontinuous at [[LM0]]"},
     "bee0a2b816dd1acdb3544082": {"source":"[[LM0]]Hàm số không liên tục tại [[LM1]][[LM2]]\n","en":"[[LM0]]The function is discontinuous at [[LM1]][[LM2]]\n"},
     "5545482350498b5c0aeaeb58": {"source":"[[LM0]]Với [[LM1]], ta có [[LM2]]. Vì [[LM3]] nên hàm số gián đoạn tại [[LM4]].[[LM5]]\n","en":"[[LM0]]For [[LM1]], we have [[LM2]]. Since [[LM3]], the function is discontinuous at [[LM4]].[[LM5]]\n"},
-    "82957f80a58ba7ef3bee2d7d": {"source":"Tính liên tục hàm số","en":"Continuity of functions"}
+    "82957f80a58ba7ef3bee2d7d": {"source":"Tính liên tục hàm số","en":"Continuity of functions"},
+    "e6ddba66d255996c91c2bf37": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Nguyễn Trãi","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Nguyễn Trãi Lower Secondary School"},
+    "2e72f47bc11b5ca40bbe0e83": {"source":"Đề kiểm tra giữa học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Phước Thạnh","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester II, School Year [[LM1]]–[[LM2]] – Phước Thạnh Lower Secondary School"},
+    "c4f036db303b19c479b67a43": {"source":"[[LM0]]Kết quả phép tính [[LM1]] được viết dưới dạng lũy thừa là[[LM2]]\n","en":"[[LM0]]Which power is equal to [[LM1]]?[[LM2]]\n"},
+    "0593c4b67fac14072959bc30": {"source":"[[LM0]]chia hết cho [[LM1]].[[LM2]]\n","en":"[[LM0]]is divisible by [[LM1]].[[LM2]]\n"},
+    "5cd6d0742fd8de02e1d27b84": {"source":"[[LM0]]chia hết cho cả [[LM1]] và [[LM2]].[[LM3]]\n","en":"[[LM0]]is divisible by both [[LM1]] and [[LM2]].[[LM3]]\n"},
+    "03131ed211965add0f3ce682": {"source":"[[LM0]]chia hết cho cả [[LM1]] và [[LM2]][[LM3]]\n","en":"[[LM0]]is divisible by both [[LM1]] and [[LM2]].[[LM3]]\n"},
+    "12996a242fe2c0b28a46cf63": {"source":"[[LM0]]chia hết cho [[LM1]] mà không chia hết cho [[LM2]].[[LM3]]\n","en":"[[LM0]]is divisible by [[LM1]] but not by [[LM2]].[[LM3]]\n"},
+    "04fee9da2700cb3def2fa55b": {"source":"[[LM0]]Tổng các chữ số của [[LM1]] là [[LM2]]. Vì [[LM3]] và [[LM4]] nên [[LM5]] chia hết cho cả [[LM6]] và [[LM7]].[[LM8]]\n","en":"[[LM0]]The sum of the digits of [[LM1]] is [[LM2]]. Since [[LM3]] and [[LM4]], the number [[LM5]] is divisible by both [[LM6]] and [[LM7]].[[LM8]]\n"},
+    "2155a01999da563efb3dc165": {"source":"[[LM0]]So sánh ba số [[LM1]], [[LM2]] và [[LM3]] ta được[[LM4]]\n","en":"[[LM0]]Which inequality correctly orders [[LM1]], [[LM2]] and [[LM3]]?[[LM4]]\n"},
+    "acf00a883a0f30873e2b5c1c": {"source":"[[LM0]]Vì số nguyên âm nhỏ hơn [[LM1]] và [[LM2]] nhỏ hơn số nguyên dương nên [[LM3]].[[LM4]]\n","en":"[[LM0]]Every negative integer is less than [[LM1]] and [[LM2]] is less than every positive integer. Therefore, [[LM3]].[[LM4]]\n"},
+    "6a8d38b618f006c342c14374": {"source":"[[LM0]]Tập hợp ước của [[LM1]] là[[LM2]]\n","en":"[[LM0]]The set of integer divisors of [[LM1]] is[[LM2]]\n"},
+    "f49dbadcc4ea7ac1625e63f8": {"source":"[[LM0]]Các ước tự nhiên của [[LM1]] là [[LM2]], suy ra tập hợp ước nguyên của [[LM3]] là [[LM4]].[[LM5]]\n","en":"[[LM0]]The positive divisors of [[LM1]] are [[LM2]], so the set of integer divisors of [[LM3]] is [[LM4]].[[LM5]]\n"},
+    "81e82f7d70ee8bcd76e22125": {"source":"[[LM0]]Ta có [[LM1]] nên [[LM2]] là bội của [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]], the number [[LM2]] is a multiple of [[LM3]].[[LM4]]\n"},
+    "790599903983797eaf82882c": {"source":"[[LM0]]Trong các phân số sau, phân số nào lớn hơn [[LM1]]?[[LM2]]\n","en":"[[LM0]]Which of the following fractions is greater than [[LM1]]?[[LM2]]\n"},
+    "35469a1dfbe87290882c2adc": {"source":"[[LM0]]Trong các phân số [[LM1]], phân số lớn nhất là[[LM2]]\n","en":"[[LM0]]Which of the fractions [[LM1]] is the greatest?[[LM2]]\n"},
+    "4a7dd506d60d1abc6a71a3bb": {"source":"[[LM0]]Ta có [[LM1]] và [[LM2]]. Vì [[LM3]] nên phân số lớn nhất là [[LM4]].[[LM5]]\n","en":"[[LM0]]We have [[LM1]] and [[LM2]]. Since [[LM3]], the greatest fraction is [[LM4]].[[LM5]]\n"},
+    "2dd31c428997b40c168cb9e1": {"source":"[[LM0]]Chọn khẳng định đúng trong các khẳng định sau đây[[LM1]]\n","en":"[[LM0]]Choose the correct statement.[[LM1]]\n"},
+    "76311c56856e84c50f07d98c": {"source":"[[LM0]]Phân số có tử và mẫu cùng dấu thì lớn hơn [[LM1]]: [[LM2]].[[LM3]]\n","en":"[[LM0]]A fraction whose numerator and denominator have the same sign is greater than [[LM1]]. In this case, [[LM2]].[[LM3]]\n"},
+    "701d9ba1ad545260cb768e4b": {"source":"[[LM0]]Điểm [[LM1]] không thuộc đường thẳng [[LM2]] được kí hiệu là[[LM3]]\n","en":"[[LM0]]Which notation shows that point [[LM1]] does not lie on line [[LM2]]?[[LM3]]\n"},
+    "38a30cdba801f9f849b1e20b": {"source":"[[LM0]]Kí hiệu điểm [[LM1]] không thuộc đường thẳng [[LM2]] là [[LM3]].[[LM4]]\n","en":"[[LM0]]We write that point [[LM1]] does not lie on line [[LM2]] as [[LM3]].[[LM4]]\n"}
   }
 }

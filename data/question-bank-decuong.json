@@ -3695,6 +3695,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "205176817a172de0d6a9c8c2533e414f0ec6ca97"
+  },
+  "ckxqdo": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 6 năm học 2024–2025 – Trường THCS Nguyễn Trãi",
+   "source": "Trường THCS Nguyễn Trãi",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "b0df5539c71499db5092175e95452db66fd11465"
+  },
+  "uy7dgo": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kì II môn Toán 6 năm học 2025–2026 – Trường THCS Phước Thạnh",
+   "source": "Trường THCS Phước Thạnh",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "f558f83172eb24cc9ac67fe820c96505c89cd065"
   }
  },
  "questions": [
@@ -50412,6 +50428,216 @@
    "lesson": "g6/intro-to-angles",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "ckxqdo",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lũy thừa với số mũ tự nhiên",
+   "variant": false,
+   "prompt": "Kết quả phép tính $3^8 \\cdot 3^2$ được viết dưới dạng lũy thừa là",
+   "options": [
+    "$3^{10}$.",
+    "$3^6$.",
+    "$3^{16}$.",
+    "$3^4$."
+   ],
+   "answer": "A",
+   "solution": "Ta có $3^8 \\cdot 3^2 = 3^{8+2} = 3^{10}$.",
+   "lesson": "g6/powers-natural-exponents",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ckxqdo",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Số $3636$",
+   "options": [
+    "chia hết cho 5.",
+    "chia hết cho cả 3 và 9.",
+    "chia hết cho cả 2 và 5",
+    "chia hết cho 3 mà không chia hết cho 9."
+   ],
+   "answer": "B",
+   "solution": "Tổng các chữ số của $3636$ là $3 + 6 + 3 + 6 = 18$. Vì $18 \\vdots 9$ và $18 \\vdots 3$ nên $3636$ chia hết cho cả $3$ và $9$.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ckxqdo",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tập hợp các số nguyên",
+   "variant": false,
+   "prompt": "So sánh ba số $0$, $3$ và $-12$ ta được",
+   "options": [
+    "$0 < 3 < -12$.",
+    "$0 < -12 < 3$.",
+    "$3 < -12 < 0$.",
+    "$-12 < 0 < 3$."
+   ],
+   "answer": "D",
+   "solution": "Vì số nguyên âm nhỏ hơn $0$ và $0$ nhỏ hơn số nguyên dương nên $-12 < 0 < 3$.",
+   "lesson": "g6/set-of-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ckxqdo",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên",
+   "variant": false,
+   "prompt": "Tập hợp ước của $-9$ là",
+   "options": [
+    "$\\{1; 3; 9\\}$.",
+    "$\\{-1; -2; -9\\}$.",
+    "$\\{-9; -3; -1; 0; 1; 3; 9\\}$.",
+    "$\\{1; -1; 3; -3; 9; -9\\}$."
+   ],
+   "answer": "D",
+   "solution": "Các ước tự nhiên của $9$ là $1; 3; 9$, suy ra tập hợp ước nguyên của $-9$ là $\\{1; -1; 3; -3; 9; -9\\}$.",
+   "lesson": "g6/multiplying-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ckxqdo",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên",
+   "variant": false,
+   "prompt": "Trong các số sau, số nào là bội của $-5$?",
+   "options": [
+    "$-24$.",
+    "$20$.",
+    "$18$.",
+    "$-54$."
+   ],
+   "answer": "B",
+   "solution": "Ta có $20 = (-5) \\cdot (-4)$ nên $20$ là bội của $-5$.",
+   "lesson": "g6/multiplying-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uy7dgo",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phép cộng và phép trừ phân số",
+   "variant": false,
+   "prompt": "Số đối của phân số $\\frac{-7}{4}$ là",
+   "options": [
+    "$\\frac{4}{7}$",
+    "$\\frac{-4}{7}$",
+    "$\\frac{7}{4}$",
+    "$\\frac{7}{-4}$"
+   ],
+   "answer": "C",
+   "solution": "Số đối của $\\frac{-7}{4}$ là $-\\left(\\frac{-7}{4}\\right) = \\frac{7}{4}$.",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "uy7dgo",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Trong các phân số sau, phân số nào lớn hơn $\\frac{-7}{9}$?",
+   "options": [
+    "$\\frac{-2}{9}$",
+    "$\\frac{8}{-9}$",
+    "$\\frac{-10}{9}$",
+    "$\\frac{-11}{9}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\frac{8}{-9} = \\frac{-8}{9}$. Vì $-2 > -7 > -8 > -10 > -11$ nên $\\frac{-2}{9} > \\frac{-7}{9}$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uy7dgo",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Trong các phân số $\\frac{-7}{-5}; \\frac{6}{5}; \\frac{-7}{5}; \\frac{6}{-5}$, phân số lớn nhất là",
+   "options": [
+    "$\\frac{-7}{-5}$",
+    "$\\frac{6}{5}$",
+    "$\\frac{-7}{5}$",
+    "$\\frac{6}{-5}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\frac{-7}{-5} = \\frac{7}{5}$ và $\\frac{6}{-5} = \\frac{-6}{5}$. Vì $7 > 6 > -6 > -7$ nên phân số lớn nhất là $\\frac{7}{5} = \\frac{-7}{-5}$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uy7dgo",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Chọn khẳng định đúng trong các khẳng định sau đây",
+   "options": [
+    "$\\frac{5}{-8} > 0$",
+    "$\\frac{-3}{-5} > 0$",
+    "$\\frac{-9}{7} > 0$",
+    "$\\frac{-3}{-11} < 0$"
+   ],
+   "answer": "B",
+   "solution": "Phân số có tử và mẫu cùng dấu thì lớn hơn $0$: $\\frac{-3}{-5} = \\frac{3}{5} > 0$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uy7dgo",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia",
+   "variant": false,
+   "prompt": "Điểm $M$ không thuộc đường thẳng $d$ được kí hiệu là",
+   "options": [
+    "$d \\in M$",
+    "$M \\in d$",
+    "$M \\notin d$",
+    "$d \\notin M$"
+   ],
+   "answer": "C",
+   "solution": "Kí hiệu điểm $M$ không thuộc đường thẳng $d$ là $M \\notin d$.",
+   "lesson": "g6/points-and-lines",
+   "levels": [
+    "NB"
    ]
   }
  ]
