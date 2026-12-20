@@ -17,13 +17,13 @@ young: true
 📕 4
 :::
 
-Each box holds $100$ books. Each stack holds $10$. Count $2$ hundreds, $3$ tens and $4$ ones.
+Each box holds $100$ books and each stack holds $10$. Count the boxes, stacks and loose books to get $2$ hundreds, $3$ tens and $4$ ones.
 
-Write hundreds, tens and ones in order. That gives $234$. Write $0$ for missing tens.
+Write the digits in that order to get $234$. If there are no tens, write $0$ in the middle to hold the place.
 
 ## Look closely 1
 
-What do you notice?
+Count the boxes, stacks and loose books below. What number do they show?
 
 ![Three book crates marked 100, four stacks marked 10, and five loose books](/assets/img/g2/g2-three-digit-numbers-01.svg)
 
@@ -45,7 +45,7 @@ $4$ hundreds, $0$ tens, $6$ ones. $406=400+6$.
 Split $582$.
 
 ::hint
-Use three boxes for hundreds, tens and ones.
+Name each place as you read from left to right.
 
 ::solution
 Read it as five hundred eighty-two. $582=500+80+2$.
@@ -55,7 +55,7 @@ Read it as five hundred eighty-two. $582=500+80+2$.
 Write as a number. nine hundred one
 
 ::hint
-Use three boxes for hundreds, tens and ones.
+No tens are mentioned. Which digit holds the middle place?
 
 ::solution
 $9$ hundreds, $0$ tens, $1$ one. $901=900+1$.
@@ -67,7 +67,7 @@ $9$ hundreds, $0$ tens, $1$ one. $901=900+1$.
 Split $650$.
 
 ::hint
-Use three boxes for hundreds, tens and ones.
+What does the last digit tell you about the ones?
 
 ::solution
 Read it as six hundred fifty. $650=600+50$.
@@ -77,7 +77,7 @@ Read it as six hundred fifty. $650=600+50$.
 Write as a number. two hundred seventy-three
 
 ::hint
-Use three boxes for hundreds, tens and ones.
+Write the hundreds first. Which place does “seventy” fill?
 
 ::solution
 $2$ hundreds, $7$ tens, $3$ ones. $273=200+70+3$.
@@ -85,9 +85,9 @@ $2$ hundreds, $7$ tens, $3$ ones. $273=200+70+3$.
 
 ## Summary
 
-- Write hundreds, tens and ones in order.
-- That gives $234$.
-- Write $0$ for missing tens.
+- Write the hundreds, tens and ones from left to right.
+- The first example gives $234$.
+- If there are no tens, write $0$ in the tens place.
 
 ## Check yourself
 
@@ -124,7 +124,7 @@ $400+20+3=423$.
 ## Play with your family
 
 :::game
-1. Label cups hundreds, tens and ones.
-2. Put sticks in each.
-3. Read the number, then empty the middle cup and try again.
+1. Label three cups hundreds, tens and ones from left to right.
+2. Put a few sticks in each cup.
+3. Read the number. Empty the middle cup and read the new number.
 :::

@@ -17,13 +17,13 @@ young: true
 📕 4
 :::
 
-Mỗi thùng có $100$ quyển. Mỗi chồng có $10$ quyển. Đếm được $2$ trăm, $3$ chục và $4$ đơn vị.
+Mỗi thùng có $100$ quyển sách, mỗi chồng có $10$ quyển. Đếm các thùng, các chồng rồi đến sách rời, em được $2$ trăm, $3$ chục và $4$ đơn vị.
 
-Viết từ hàng trăm đến hàng đơn vị. Ta được $234$. Hàng chục trống thì viết $0$ vào giữa.
+Viết các chữ số theo thứ tự ấy, em được $234$. Nếu không có chục nào, em viết $0$ ở giữa để giữ chỗ.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Hình dưới có mấy thùng, mấy chồng và mấy quyển rời? Em đọc số sách trong hình nhé.
 
 ![Ba thùng sách ghi 100, bốn chồng sách ghi 10 và năm quyển sách lẻ](/assets/img/g2/g2-three-digit-numbers-01.svg)
 
@@ -45,7 +45,7 @@ $4$ trăm, $0$ chục, $6$ đơn vị. $406=400+6$.
 Tách số $582$.
 
 ::hint
-Dùng ba ô trăm, chục, đơn vị.
+Chỉ vào từng chữ số từ trái sang phải và nói tên hàng của nó.
 
 ::solution
 Đọc là năm trăm tám mươi hai. $582=500+80+2$.
@@ -55,7 +55,7 @@ Dùng ba ô trăm, chục, đơn vị.
 Viết thành số. chín trăm linh một
 
 ::hint
-Dùng ba ô trăm, chục, đơn vị.
+Tiếng “linh” cho biết hàng chục trống. Em viết chữ số nào ở giữa?
 
 ::solution
 $9$ trăm, $0$ chục, $1$ đơn vị. $901=900+1$.
@@ -67,7 +67,7 @@ $9$ trăm, $0$ chục, $1$ đơn vị. $901=900+1$.
 Tách số $650$.
 
 ::hint
-Dùng ba ô trăm, chục, đơn vị.
+Nhìn chữ số cuối. Em có đơn vị lẻ nào không?
 
 ::solution
 Đọc là sáu trăm năm mươi. $650=600+50$.
@@ -77,7 +77,7 @@ Dùng ba ô trăm, chục, đơn vị.
 Viết thành số. hai trăm bảy mươi ba
 
 ::hint
-Dùng ba ô trăm, chục, đơn vị.
+Viết số trăm trước. Tiếng “bảy mươi” cho em biết chữ số ở hàng nào?
 
 ::solution
 $2$ trăm, $7$ chục, $3$ đơn vị. $273=200+70+3$.
@@ -85,9 +85,9 @@ $2$ trăm, $7$ chục, $3$ đơn vị. $273=200+70+3$.
 
 ## Tóm tắt
 
-- Viết từ hàng trăm đến hàng đơn vị.
-- Ta được $234$.
-- Hàng chục trống thì viết $0$ vào giữa.
+- Viết lần lượt chữ số hàng trăm, hàng chục rồi hàng đơn vị.
+- Ở ví dụ đầu bài, em viết được $234$.
+- Không có chục nào thì viết $0$ ở hàng chục.
 
 ## Em tự kiểm tra
 
@@ -124,7 +124,7 @@ $400+20+3=423$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Ghi trăm, chục, đơn vị trên ba cốc.
-2. Thả vài que vào mỗi cốc.
-3. Con đọc số, rồi thử để trống cốc giữa.
+1. Xếp ba cốc từ trái sang phải, ghi lần lượt “trăm”, “chục”, “đơn vị”.
+2. Thả vài que tính vào mỗi cốc.
+3. Con đọc số vừa tạo rồi lấy hết que ở cốc giữa và đọc số mới.
 :::

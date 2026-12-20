@@ -17,13 +17,13 @@ young: true
 📕 5
 :::
 
-Ba thùng trăm là $300$ quyển. Hai chồng mười là $20$ quyển. Thêm $5$ quyển rời.
+Ba thùng sách, mỗi thùng một trăm quyển, có tất cả $300$ quyển. Hai chồng mười có $20$ quyển. Bên cạnh còn $5$ quyển rời.
 
-Tách số theo từng hàng. Ta viết $325=300+20+5$.
+Em viết riêng số sách trong thùng, trong chồng và số sách rời rồi cộng lại. Ta có $325=300+20+5$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Các tấm trăm, thanh chục và khối đơn vị trong hình ghép lại thành số nào?
 
 ![Khối đếm gồm ba tấm trăm, bốn thanh chục và năm khối đơn vị](/assets/img/g2/g2-partitioning-hundreds-tens-ones-01.svg)
 
@@ -45,7 +45,7 @@ $6$ trăm, $0$ chục, $4$ đơn vị. $604=600+4$.
 Tách số $738$.
 
 ::hint
-Mỗi chữ số có giá trị bao nhiêu ở hàng đó?
+Tìm giá trị của từng chữ số rồi viết các giá trị ấy thành một tổng.
 
 ::solution
 Đọc là bảy trăm ba mươi tám. $738=700+30+8$.
@@ -55,7 +55,7 @@ Mỗi chữ số có giá trị bao nhiêu ở hàng đó?
 Viết thành số. $400+80$
 
 ::hint
-Mỗi chữ số có giá trị bao nhiêu ở hàng đó?
+Tổng này có trăm và chục. Em cần viết gì ở hàng đơn vị?
 
 ::solution
 $4$ trăm, $8$ chục, $0$ đơn vị. $480=400+80$.
@@ -67,7 +67,7 @@ $4$ trăm, $8$ chục, $0$ đơn vị. $480=400+80$.
 Tách số $905$.
 
 ::hint
-Mỗi chữ số có giá trị bao nhiêu ở hàng đó?
+Hàng chục bằng không. Em cần cộng giá trị của những hàng nào?
 
 ::solution
 Đọc là chín trăm linh năm. $905=900+5$.
@@ -77,7 +77,7 @@ Mỗi chữ số có giá trị bao nhiêu ở hàng đó?
 Viết thành số. $200+30+1$
 
 ::hint
-Mỗi chữ số có giá trị bao nhiêu ở hàng đó?
+Đọc từng số hạng để tìm số trăm, số chục và số đơn vị.
 
 ::solution
 $2$ trăm, $3$ chục, $1$ đơn vị. $231=200+30+1$.
@@ -85,8 +85,8 @@ $2$ trăm, $3$ chục, $1$ đơn vị. $231=200+30+1$.
 
 ## Tóm tắt
 
-- Tách số theo từng hàng.
-- Ta viết $325=300+20+5$.
+- Tách số theo giá trị của từng chữ số ở mỗi hàng.
+- Với số sách đầu bài, ta viết $325=300+20+5$.
 
 ## Em tự kiểm tra
 
@@ -123,7 +123,7 @@ $700+6=706$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bố mẹ viết một số có ba chữ số.
-2. Con tách thành ba thẻ giá trị.
-3. Ghép thẻ và kiểm tra.
+1. Bố mẹ viết một số có ba chữ số lên giấy.
+2. Con viết giá trị của mỗi chữ số lên một thẻ riêng.
+3. Cộng các số trên ba thẻ rồi so với số ban đầu.
 :::

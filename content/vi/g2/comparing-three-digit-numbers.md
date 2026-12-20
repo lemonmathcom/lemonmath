@@ -16,13 +16,13 @@ young: true
 📦 4
 :::
 
-Mỗi thùng đựng $100$ bút. Ba thùng và vài bút rời chưa đủ bốn thùng. Vậy $305<400$.
+Mỗi thùng đựng $100$ bút. Ba thùng và năm chiếc bút rời vẫn chưa đủ để xếp đầy bốn thùng. Vậy $305<400$.
 
-So hàng trăm trước, rồi hàng chục, cuối cùng là đơn vị. Dừng khi gặp hai chữ số khác nhau.
+Em so hàng trăm trước. Nếu bằng nhau, em so tiếp hàng chục rồi hàng đơn vị. Gặp hai chữ số khác nhau, em có thể dừng lại.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Trong hai điểm được đánh dấu, điểm nào ở bên phải? Số nào lớn hơn?
 
 :::graph Trên tia số: 378 đứng bên phải 352 nên 378 lớn hơn 352
 alt: Tia số từ 340 đến 390, đánh dấu các điểm 352 và 378; điểm 378 nằm bên phải điểm 352
@@ -51,7 +51,7 @@ So hàng chục. $567>541$.
 $551\ \square\ 554$
 
 ::hint
-Tìm hàng đầu tiên khác nhau từ bên trái.
+Hai số có cùng chữ số hàng trăm và hàng chục. Em so tiếp hàng nào?
 
 ::solution
 So hàng đơn vị. $551<554$.
@@ -61,7 +61,7 @@ So hàng đơn vị. $551<554$.
 $708\ \square\ 780$
 
 ::hint
-Tìm hàng đầu tiên khác nhau từ bên trái.
+Hàng trăm giống nhau. Em nhìn hai chữ số hàng chục xem chữ số nào lớn hơn.
 
 ::solution
 So hàng chục. $708<780$.
@@ -73,7 +73,7 @@ So hàng chục. $708<780$.
 $432\ \square\ 432$
 
 ::hint
-Tìm hàng đầu tiên khác nhau từ bên trái.
+So từng cặp chữ số cùng hàng. Có cặp nào khác nhau không?
 
 ::solution
 Mọi hàng đều bằng nhau. $432=432$.
@@ -83,7 +83,7 @@ Mọi hàng đều bằng nhau. $432=432$.
 Xếp từ bé đến lớn. $345,304,350$
 
 ::hint
-Tìm hàng đầu tiên khác nhau từ bên trái.
+Cả ba số có cùng chữ số hàng trăm. Em xếp theo chữ số hàng chục nhé.
 
 ::solution
 So từ hàng lớn nhất. $304<345<350$.
@@ -91,8 +91,8 @@ So từ hàng lớn nhất. $304<345<350$.
 
 ## Tóm tắt
 
-- So hàng trăm trước, rồi hàng chục, cuối cùng là đơn vị.
-- Dừng khi gặp hai chữ số khác nhau.
+- So từ trái sang phải, lần lượt ở hàng trăm, chục và đơn vị.
+- Ở hàng đầu tiên khác nhau, số có chữ số lớn hơn là số lớn hơn.
 
 ## Em tự kiểm tra
 
@@ -129,7 +129,7 @@ $230+10=240$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Viết hai số có ba chữ số.
-2. Mở từng hàng từ trái qua phải.
-3. Ai biết số lớn hơn trước thì vỗ tay.
+1. Viết hai số có ba chữ số rồi dùng thẻ che từng chữ số.
+2. Mở cùng lúc từng cặp chữ số cùng hàng, từ trái sang phải.
+3. Ai nhận ra số lớn hơn trước thì vỗ tay và giải thích.
 :::
