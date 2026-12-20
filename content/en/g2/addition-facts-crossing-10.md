@@ -16,13 +16,13 @@ young: true
 🍎 4
 :::
 
-Move $1$ apple from the $4$ to the $9$. That makes $10$ with $3$ left.
+Move $1$ apple from the group of $4$ to the group of $9$. Now you have $10$ in one group and $3$ in the other.
 
-Split a number to make ten. Both $9+4$ and $4+9$ equal $13$.
+Switching the numbers keeps the sum the same. Both $9+4$ and $4+9$ equal $13$.
 
 ## Look closely 1
 
-What do you notice?
+Which addition facts in the table have the same sum?
 
 | Second addend | 9 + … | 8 + … | 7 + … | 6 + … |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ Split $5=2+3$. $8+2=10$. $10+3=13$. $8+5=13$.
 $7+6=\square$
 
 ::hint
-Split the second number to make ten.
+How much of the second number do you need to make ten?
 
 ::solution
 Split $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
@@ -63,7 +63,7 @@ Split $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
 $6+5=\square$
 
 ::hint
-Split the second number to make ten.
+After you make ten, how many are left to add?
 
 ::solution
 Split $5=4+1$. $6+4=10$. $10+1=11$. $6+5=11$.
@@ -75,7 +75,7 @@ Split $5=4+1$. $6+4=10$. $10+1=11$. $6+5=11$.
 $9+9=\square$
 
 ::hint
-Split the second number to make ten.
+Move one from the second number to the first. What two numbers do you get?
 
 ::solution
 Split $9=1+8$. $9+1=10$. $10+8=18$. $9+9=18$.
@@ -85,7 +85,7 @@ Split $9=1+8$. $9+1=10$. $10+8=18$. $9+9=18$.
 $8+7=\square$
 
 ::hint
-Split the second number to make ten.
+You need two more to make ten. How could you split the second number?
 
 ::solution
 Split $7=2+5$. $8+2=10$. $10+5=15$. $8+7=15$.
@@ -93,8 +93,8 @@ Split $7=2+5$. $8+2=10$. $10+5=15$. $8+7=15$.
 
 ## Summary
 
-- Split a number to make ten.
-- Both $9+4$ and $4+9$ equal $13$.
+- Split the second number to make ten, then add the rest.
+- The order makes no difference. Both $9+4$ and $4+9$ equal $13$.
 
 ## Check yourself
 
@@ -126,7 +126,7 @@ $9+8=9+1+7=10+7=17$.
 ## Play with your family
 
 :::game
-1. Say “nine plus six”.
-2. Reply “ten plus five”.
-3. Find another pair with the same sum.
+1. Call out “nine plus six”.
+2. Your child replies “ten plus five” and gives the sum.
+3. Take turns finding another pair with the same sum.
 :::

@@ -16,13 +16,13 @@ young: true
 🍎 4
 :::
 
-Lấy $1$ quả từ nhóm $4$ để bù cho $9$. Được $10$ và còn $3$.
+Em chuyển $1$ quả táo từ nhóm $4$ quả sang nhóm $9$ quả. Một bên vừa đủ $10$ quả, bên kia còn $3$ quả.
 
-Tách số để làm tròn chục. Cả $9+4$ và $4+9$ đều bằng $13$.
+Đổi chỗ hai số hạng, tổng vẫn như cũ. Cả $9+4$ và $4+9$ đều bằng $13$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Em tìm được những phép cộng nào có cùng tổng trong bảng?
 
 | Số hạng thứ hai | 9 + … | 8 + … | 7 + … | 6 + … |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ Tách $5=2+3$. $8+2=10$. $10+3=13$. $8+5=13$.
 $7+6=\square$
 
 ::hint
-Tách số thứ hai để bù đủ mười.
+Số đầu thiếu mấy để đủ mười? Em tách số sau để bù nhé.
 
 ::solution
 Tách $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
@@ -63,7 +63,7 @@ Tách $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
 $6+5=\square$
 
 ::hint
-Tách số thứ hai để bù đủ mười.
+Sau khi bù cho đủ mười, em còn cộng thêm mấy?
 
 ::solution
 Tách $5=4+1$. $6+4=10$. $10+1=11$. $6+5=11$.
@@ -75,7 +75,7 @@ Tách $5=4+1$. $6+4=10$. $10+1=11$. $6+5=11$.
 $9+9=\square$
 
 ::hint
-Tách số thứ hai để bù đủ mười.
+Em chuyển một đơn vị từ số sau sang số đầu thì được hai số nào?
 
 ::solution
 Tách $9=1+8$. $9+1=10$. $10+8=18$. $9+9=18$.
@@ -85,7 +85,7 @@ Tách $9=1+8$. $9+1=10$. $10+8=18$. $9+9=18$.
 $8+7=\square$
 
 ::hint
-Tách số thứ hai để bù đủ mười.
+Số đầu cần thêm hai để đủ mười. Em tách số sau thế nào?
 
 ::solution
 Tách $7=2+5$. $8+2=10$. $10+5=15$. $8+7=15$.
@@ -93,8 +93,8 @@ Tách $7=2+5$. $8+2=10$. $10+5=15$. $8+7=15$.
 
 ## Tóm tắt
 
-- Tách số để làm tròn chục.
-- Cả $9+4$ và $4+9$ đều bằng $13$.
+- Tách số sau để gộp cho đủ một chục rồi cộng tiếp.
+- Đổi chỗ hai số hạng, tổng không đổi. Cả $9+4$ và $4+9$ đều bằng $13$.
 
 ## Em tự kiểm tra
 
@@ -126,7 +126,7 @@ $9+8=9+1+7=10+7=17$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bố mẹ nói “chín cộng sáu”.
-2. Con nói “mười cộng năm”.
-3. Nghĩ thêm một cặp có cùng tổng.
+1. Bố mẹ đố con “chín cộng sáu”.
+2. Con đổi thành “mười cộng năm” rồi nói kết quả.
+3. Cả nhà tìm thêm một cặp số có cùng tổng.
 :::

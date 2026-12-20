@@ -16,19 +16,19 @@ young: true
 🍓 5
 :::
 
-Chuyển $2$ quả từ đĩa sau sang đĩa đầu. Đĩa đầu đủ $10$. Đĩa sau còn $3$.
+Em chuyển $2$ quả dâu từ đĩa sau sang đĩa đầu. Đĩa đầu vừa đủ $10$ quả, đĩa sau còn $3$ quả.
 
-Làm tròn một chục trước. Ta có $8+5=10+3=13$.
+Gộp cho đủ một chục rồi cộng tiếp, ta được $8+5=10+3=13$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Khi hộp đầy, còn mấy cái kẹo bên ngoài?
 
 ![Gộp cho đủ 10: 8 + 5. Chuyển 2 cái kẹo sang hộp để làm đầy 10 ô.](/assets/img/lemonmath80/vi/LM-004-g2-addition-crossing-10.svg)
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Mỗi chặng trên tia số dài mấy bước?
 
 :::graph Trên tia số: từ 8, nhảy 2 bước đến 10, rồi nhảy 3 bước đến 13
 alt: Tia số từ 0 đến 20, đánh dấu các điểm 8, 10 và 13; đoạn từ 8 đến 10 và từ 10 đến 13
@@ -58,7 +58,7 @@ Tách $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
 $6+8=\square$
 
 ::hint
-Số đầu cần thêm mấy để đủ mười?
+Số đầu còn thiếu mấy để đủ một chục?
 
 ::solution
 Tách $8=4+4$. $6+4=10$. $10+4=14$. $6+8=14$.
@@ -68,7 +68,7 @@ Tách $8=4+4$. $6+4=10$. $10+4=14$. $6+8=14$.
 $8+3=\square$
 
 ::hint
-Số đầu cần thêm mấy để đủ mười?
+Sau khi bù cho đủ mười, em còn cộng thêm mấy?
 
 ::solution
 Tách $3=2+1$. $8+2=10$. $10+1=11$. $8+3=11$.
@@ -80,7 +80,7 @@ Tách $3=2+1$. $8+2=10$. $10+1=11$. $8+3=11$.
 $9+8=\square$
 
 ::hint
-Số đầu cần thêm mấy để đủ mười?
+Số đầu chỉ cách mười một bước. Em tách số sau thế nào?
 
 ::solution
 Tách $8=1+7$. $9+1=10$. $10+7=17$. $9+8=17$.
@@ -90,7 +90,7 @@ Tách $8=1+7$. $9+1=10$. $10+7=17$. $9+8=17$.
 $7+7=\square$
 
 ::hint
-Số đầu cần thêm mấy để đủ mười?
+Em lấy mấy đơn vị từ số thứ hai để số đầu đủ mười?
 
 ::solution
 Tách $7=3+4$. $7+3=10$. $10+4=14$. $7+7=14$.
@@ -98,8 +98,8 @@ Tách $7=3+4$. $7+3=10$. $10+4=14$. $7+7=14$.
 
 ## Tóm tắt
 
-- Làm tròn một chục trước.
-- Ta có $8+5=10+3=13$.
+- Gộp cho đủ một chục trước.
+- Cộng tiếp phần còn lại, ta được $8+5=10+3=13$.
 
 ## Em tự kiểm tra
 
@@ -136,7 +136,7 @@ $8+6=14$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Xếp tám thìa và năm thìa.
-2. Con chuyển thìa cho đủ chục.
-3. Thử lại với chín và bốn.
+1. Xếp hai nhóm gồm tám và năm chiếc thìa.
+2. Con chuyển thìa cho nhóm đầu đủ mười rồi đếm tất cả.
+3. Chơi lại với chín và bốn chiếc thìa.
 :::

@@ -16,19 +16,19 @@ young: true
 🍓 5
 :::
 
-Move $2$ berries from the second plate to the first. Now the first has $10$. The second has $3$.
+Move $2$ berries from the second plate to the first. Now you have $10$ on the first plate and $3$ on the second.
 
-Make ten first. We get $8+5=10+3=13$.
+Make ten, then add the rest to get $8+5=10+3=13$.
 
 ## Look closely 1
 
-What do you notice?
+How many sweets are left outside the full frame?
 
 ![Making ten: 8 + 5. Move 2 sweets into the frame to make ten.](/assets/img/lemonmath80/en/LM-004-g2-addition-crossing-10.svg)
 
 ## Look closely 2
 
-What do you notice?
+How many steps are in each hop on the number line?
 
 :::graph On the number line: from 8, jump 2 to reach 10, then jump 3 to reach 13
 alt: A number line from 0 to 20 with the points 8, 10 and 13 marked and the stretch from 8 to 13 highlighted
@@ -58,7 +58,7 @@ Split $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
 $6+8=\square$
 
 ::hint
-How many more does the first number need to make ten?
+How many more do you need to make ten?
 
 ::solution
 Split $8=4+4$. $6+4=10$. $10+4=14$. $6+8=14$.
@@ -68,7 +68,7 @@ Split $8=4+4$. $6+4=10$. $10+4=14$. $6+8=14$.
 $8+3=\square$
 
 ::hint
-How many more does the first number need to make ten?
+Once you make ten, how many are left to add?
 
 ::solution
 Split $3=2+1$. $8+2=10$. $10+1=11$. $8+3=11$.
@@ -80,7 +80,7 @@ Split $3=2+1$. $8+2=10$. $10+1=11$. $8+3=11$.
 $9+8=\square$
 
 ::hint
-How many more does the first number need to make ten?
+The first number is just one short of ten. How could you split the second?
 
 ::solution
 Split $8=1+7$. $9+1=10$. $10+7=17$. $9+8=17$.
@@ -90,7 +90,7 @@ Split $8=1+7$. $9+1=10$. $10+7=17$. $9+8=17$.
 $7+7=\square$
 
 ::hint
-How many more does the first number need to make ten?
+How much of the second number will bring the first up to ten?
 
 ::solution
 Split $7=3+4$. $7+3=10$. $10+4=14$. $7+7=14$.
@@ -98,8 +98,8 @@ Split $7=3+4$. $7+3=10$. $10+4=14$. $7+7=14$.
 
 ## Summary
 
-- Make ten first.
-- We get $8+5=10+3=13$.
+- Split the second number to make ten first.
+- Add the rest to get $8+5=10+3=13$.
 
 ## Check yourself
 
@@ -136,7 +136,7 @@ $8+6=14$.
 ## Play with your family
 
 :::game
-1. Make groups of eight and five spoons.
-2. Move spoons to make ten.
-3. Try nine and four.
+1. Lay out eight spoons in one group and five in another.
+2. Move spoons to make ten in the first group, then count them all.
+3. Play again with nine spoons and four spoons.
 :::
