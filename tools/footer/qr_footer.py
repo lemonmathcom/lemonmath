@@ -319,16 +319,18 @@ def stamp_docx(data, url, lang='vi', source=''):
         paras = list(hf._element.iter(qn('w:p')))
         texts = [''.join(x.text or '' for x in p.iter(qn('w:t'))) for p in paras]
         ours = [i for i, t in enumerate(texts) if 'lemonmath' in t.lower()]
-        for i in ours:
+        for i in [i for i in ours if i >= 0]:
             left = re.split(r'\s*·?\s*(?:Tải miễn phí tại\s*)?lemonmath\.com', texts[i], flags=re.I)[0].strip(' ·')
             credit = credit or left
         rest = ' '.join(t for i, t in enumerate(texts) if i not in ours)
+        if not ours and old_lemonmath_qr(hf):
+            ours = [-1]                                  # a footer made of pictures: the Lemonmath QR code is one of them
         if ours and not re.sub(r'[\d\s/|·.-]|Trang|Page|PAGE|NUMPAGES', '', rest):
             # nothing but an older Lemonmath footer (logo, page number, a small QR code): replaced as a whole
             for child in list(hf._element):
                 hf._element.remove(child)
         else:
-            for i in ours:
+            for i in [i for i in ours if i >= 0]:
                 p = paras[i]
                 while p.getparent() is not None and p.getparent().tag == qn('w:txbxContent'):
                     p = p.getparent()
@@ -376,6 +378,22 @@ def stamp_docx(data, url, lang='vi', source=''):
         p.paragraph_format.space_after = Pt(0)
         p.add_run().add_picture(io.BytesIO(png), width=Mm(12.5), height=Mm(12.5))
         hf._element.append(OxmlElement('w:p'))         # Word wants a paragraph after a table
+
+    def old_lemonmath_qr(hf):
+        import zxingcpp
+        from PIL import Image
+        for rel in hf.part.rels.values():
+            if not rel.reltype.endswith('/image') or rel.is_external:
+                continue
+            try:
+                image = Image.open(io.BytesIO(rel.target_part.blob)).convert('RGB')
+                if image.width < 600:
+                    image = image.resize((image.width * 3, image.height * 3), Image.NEAREST)
+                if any('lemonmath.com' in r.text for r in zxingcpp.read_barcodes(image)):
+                    return True
+            except Exception:                            # noqa: BLE001 (a picture Pillow cannot read is not ours)
+                continue
+        return False
 
     even = d.settings.element.find(qn('w:evenAndOddHeaders')) is not None
     for k, s in enumerate(d.sections):

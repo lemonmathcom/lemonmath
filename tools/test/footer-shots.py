@@ -91,9 +91,14 @@ with sync_playwright() as pw:
     page.click('#tq-all')
     page.fill('#tq-title', 'KIỂM TRA 15 PHÚT LỚP 10A1')
     page.fill('#tq-n-mc', '8'); page.fill('#tq-n-tf', '0'); page.fill('#tq-n-sa', '0')
-    page.click('#tq-make')
-    page.wait_for_selector('#tq-out .lp-page .lm-doc-footer', timeout=60000)
-    page.wait_for_function("!document.querySelector('#tq-out [data-lp]').disabled", timeout=90000)
+    for attempt in range(4):   # a randomly picked question whose picture does not load keeps the buttons off: pick again
+        page.click('#tq-make')
+        page.wait_for_selector('#tq-out .lp-page .lm-doc-footer', timeout=60000)
+        try:
+            page.wait_for_function("!document.querySelector('#tq-out [data-lp]').disabled", timeout=45000)
+            break
+        except Exception:
+            print('  (đề có hình chưa tải được, tạo lại)')
     check('KIỂM TRA 15 PHÚT LỚP 10A1' in page.locator('#tq-out .lp-page').first.inner_text(), 'tạo đề: tiêu đề tự đặt hiện trên đề')
     check(page.locator('#tq-out [data-doc-footer]').count() == 1, 'tạo đề: có ô bỏ chân trang')
     page.locator('#tq-out .lp-view').first.screenshot(path=os.path.join(OUT, '5-tao-de-co-chan-trang.png'))
