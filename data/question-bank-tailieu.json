@@ -76031,6 +76031,22 @@
    "answer": "Đpcm",
    "solution": "Vì tam giác ABC vuông tại A nên $\\widehat{B} + \\widehat{C} = 90^\\circ$, suy ra $\\cos C = \\sin B$. Do đó $\\sin B + \\cos C = \\sin B + \\sin B = 2\\sin B$ (đpcm).",
    "variant": false
+  },
+  {
+   "code": "ijiu4g",
+   "anchor": "ijiu4g-007-42",
+   "type": "tl",
+   "title": "Bài 3b",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Tìm giá trị nguyên",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $A=\\left(\\dfrac{4}{y+3}-\\dfrac{4}{y-3}\\right):\\dfrac{12-6y}{y^2-9}$ với $y\\ne\\pm3,\\ y\\ne2$. Tìm tất cả các số nguyên $y$ để $A$ là số nguyên.",
+   "options": [],
+   "answer": "$y\\in\\{-2,0,1,4,6\\}$",
+   "solution": "Trên miền xác định, $A=\\dfrac{-24}{y^2-9}\\cdot\\dfrac{y^2-9}{12-6y}=\\dfrac{4}{y-2}$. Để thương nguyên, cần và đủ $y-2\\in\\{-4,-2,-1,1,2,4\\}$. Loại $y=3$ do mẫu ban đầu bằng không, còn $y\\in\\{-2,0,1,4,6\\}$.",
+   "variant": false
   }
  ]
 }

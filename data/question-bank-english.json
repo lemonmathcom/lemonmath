@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 52868,
+  "questionCount": 52869,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -62770,6 +62770,9 @@
     "0690133f1a788891d985997f": {"source":"Giải bài toán bằng cách lập hệ","en":"Solve problems by setting up a system"},
     "c745f57b8b563c6f82db435c": {"source":"[[LM0]]Cho tam giác ABC có [[LM1]]. Chứng minh rằng [[LM2]].[[LM3]]\n","en":"[[LM0]]Given triangle ABC with [[LM1]]. Prove that [[LM2]].[[LM3]]\n"},
     "7011e0d062a45538421a0c73": {"source":"[[LM0]]Vì tam giác ABC vuông tại A nên [[LM1]], suy ra [[LM2]]. Do đó [[LM3]] (đpcm).[[LM4]]\n","en":"[[LM0]]Since triangle ABC is a right triangle at A, [[LM1]], implying [[LM2]]. Therefore [[LM3]] (as required).[[LM4]]\n"},
-    "9246a41a20e3d6205f510fbd": {"source":"Chứng minh đẳng thức lượng giác","en":"Prove trigonometric identity"}
+    "9246a41a20e3d6205f510fbd": {"source":"Chứng minh đẳng thức lượng giác","en":"Prove trigonometric identity"},
+    "cf4c08fd2bc5f5d4cca42622": {"source":"[[LM0]]Cho [[LM1]] với [[LM2]]. Tìm tất cả các số nguyên [[LM3]] để [[LM4]] là số nguyên.[[LM5]]\n","en":"[[LM0]]Let [[LM1]] with [[LM2]]. Find all integers [[LM3]] for which [[LM4]] is an integer.[[LM5]]\n"},
+    "45dd3c0bbcdec814d44ccfeb": {"source":"[[LM0]]Trên miền xác định, [[LM1]]. Để thương nguyên, cần và đủ [[LM2]]. Loại [[LM3]] do mẫu ban đầu bằng không, còn [[LM4]].[[LM5]]\n","en":"[[LM0]]On the stated domain, [[LM1]]. The quotient is an integer if and only if [[LM2]]. Exclude [[LM3]] because an original denominator vanishes. This leaves [[LM4]].[[LM5]]\n"},
+    "d7b0a92ee4e9c5b2341bd50f": {"source":"Tìm giá trị nguyên","en":"Find integer values"}
   }
 }
