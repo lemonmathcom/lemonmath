@@ -1,0 +1,227 @@
+"""Chân trang mã QR cho tài liệu trên kho R2 (20/12/2026).
+
+Chủ dự án: "mọi tài liệu tải về, xuất ra từ trang web đều có chân trang là mã QR và link tải tài liệu từ lemonmath.com".
+Tài liệu tải từ tai-lieu.lemonmath.com (bucket lemonmath-assets) và kho-goc.lemonmath.com (bucket lemonmath-tailieu) là
+tệp có sẵn, nên chân trang được gắn thẳng vào tệp (tools/footer/qr_footer.py), rồi tệp mới thay tệp cũ ở đúng địa chỉ cũ:
+không link nào trên trang phải đổi. Tệp cũ được giữ lại ở <bucket>/_truoc-chan-trang-qr/<đường dẫn> để có thể trả lại.
+
+Link trong chân trang: trang lemonmath.com cho tải tệp đó, tìm trong bản dựng của trang web (dist/): ưu tiên trang tiếng
+Việt, trang có địa chỉ cố định (không phải "trang-3/" của một danh sách dài), rồi trang ít link tải nhất (riêng nhất).
+Tệp chỉ có trong dữ liệu JSON thì dùng trang Thư viện.
+
+Kết quả ghi ở data/kho-chan-trang-qr.json: { "<địa chỉ tệp>": { "b": số byte sau khi gắn, "t": link trong chân trang } }
+và "loi": { "<địa chỉ>": lí do } cho tệp không gắn được (Word .doc cũ, tệp có mật khẩu, tệp hỏng…). Tệp mới đưa lên kho
+sau này có link trên trang thì được gắn ở lượt chạy sau.
+
+    python3 tools/footer/kho_qr.py dist --so 300            # gắn chân trang cho 300 tệp tiếp theo, tải lên R2
+    python3 tools/footer/kho_qr.py dist --thu 12            # chạy thử 12 tệp: ảnh trước/sau ở bao-cao/, không tải lên
+    python3 tools/footer/kho_qr.py dist --dem               # chỉ đếm còn bao nhiêu tệp
+Cần CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID và wrangler (npm ci --prefix api) để tải lên.
+"""
+import argparse
+import collections
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.parse
+from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from qr_footer import pdf_has_qr, stamp  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[2]
+STATE = ROOT / 'data' / 'kho-chan-trang-qr.json'
+BUCKETS = {'tai-lieu.lemonmath.com': 'lemonmath-assets', 'kho-goc.lemonmath.com': 'lemonmath-tailieu'}
+LINK = re.compile(r'https://(?:tai-lieu|kho-goc)\.lemonmath\.com/[^\s"\'<>?#\\]+?\.(?:pdf|docx|doc)(?=[?#"\'<>\s\\]|$)', re.I)
+MIME = {'pdf': 'application/pdf', 'docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}
+BACKUP = '_truoc-chan-trang-qr/'
+SITE = 'https://lemonmath.com/'
+
+
+def page_url(dist, path):
+    rel = path.relative_to(dist).as_posix()
+    if rel.endswith('index.html'):
+        rel = rel[:-len('index.html')]
+    return SITE + rel
+
+
+def catalogue(dist):
+    """{file url: page url} for every R2 document linked from the built site."""
+    dist = Path(dist)
+    pages = collections.defaultdict(set)      # file -> pages
+    count = {}                                 # page -> number of distinct R2 documents on it
+    loose = set()
+    for path in dist.rglob('*'):
+        if path.suffix not in ('.html', '.json') or not path.is_file() or 'pagefind' in path.parts:
+            continue
+        text = path.read_text('utf8', errors='ignore').replace('\\/', '/')
+        found = set(LINK.findall(text))
+        if not found:
+            continue
+        if path.suffix == '.html':
+            url = page_url(dist, path)
+            count[url] = len(found)
+            for f in found:
+                pages[f].add(url)
+        else:
+            loose |= found
+    out = {}
+    for f in pages.keys() | loose:
+        # a Vietnamese page first (the documents are Vietnamese), then a page whose address stays put (not "trang-3/" of
+        # a list that shifts as documents are added), then the page with the fewest documents (the most specific)
+        cands = sorted(pages.get(f, ()), key=lambda u: ('/vi/' not in u, bool(re.search(r'/trang-\d+/$', u)), count[u], len(u), u))
+        out[f] = cands[0] if cands else SITE + 'vi/tai-lieu/'
+    return out
+
+
+def load_state():
+    try:
+        return json.loads(STATE.read_text('utf8'))
+    except FileNotFoundError:
+        return {'xong': {}, 'loi': {}}
+
+
+def save_state(state):
+    state['xong'] = dict(sorted(state['xong'].items()))
+    state['loi'] = dict(sorted(state['loi'].items()))
+    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=0) + '\n', 'utf8')
+
+
+def run(args, timeout=600, cwd=None):
+    r = subprocess.run(args, capture_output=True, text=True, timeout=timeout, cwd=cwd)
+    if r.returncode:
+        raise RuntimeError((r.stderr or r.stdout).strip()[-400:])
+    return r.stdout
+
+
+def fetch(url, dst=None, head=False):
+    args = ['curl', '-sS', '--retry', '3', '--retry-delay', '5', '-A', 'Lemonmath footer', '-H', 'Cache-Control: no-cache']
+    if head:
+        out = run(args + ['-I', '-o', '/dev/null', '-w', '%{http_code} %header{content-length}', url]).split()
+    else:
+        out = run(args + ['-o', dst, '-w', '%{http_code} %{size_download}', url]).split()
+    return int(out[0]), int(out[1]) if len(out) > 1 and out[1].isdigit() else -1
+
+
+def wrangler(*args):
+    return run(['npx', '--no-install', 'wrangler', 'r2', 'object', *args, '--remote'], cwd=ROOT / 'api')
+
+
+def key_of(url):
+    u = urllib.parse.urlsplit(url)
+    return BUCKETS[u.netloc], urllib.parse.unquote(u.path.lstrip('/'))
+
+
+def snapshot(pdf_bytes, out_png):
+    import pymupdf
+    doc = pymupdf.open(stream=pdf_bytes, filetype='pdf')
+    page = doc[0]
+    clip = pymupdf.Rect(0, page.rect.height * 0.62, page.rect.width, page.rect.height)
+    page.get_pixmap(dpi=90, clip=clip).save(out_png)
+
+
+def to_pdf(docx_path):
+    """For the trial report only: a Word file as PDF (LibreOffice), to look at its footer."""
+    out = tempfile.mkdtemp()
+    run(['soffice', '--headless', '--convert-to', 'pdf', '--outdir', out, docx_path], timeout=300)
+    return (Path(out) / (Path(docx_path).stem + '.pdf')).read_bytes()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('dist')
+    ap.add_argument('--so', type=int, default=300)
+    ap.add_argument('--thu', type=int, default=0)
+    ap.add_argument('--dem', action='store_true')
+    ap.add_argument('--phut', type=float, default=100, help='dừng sau ngần này phút')
+    a = ap.parse_args()
+    files = catalogue(a.dist)
+    state = load_state()
+    todo = [f for f in sorted(files) if f not in state['xong'] and f not in state['loi']]
+    print(f'{len(files)} tài liệu trên kho R2 có link trên trang; đã gắn {len(state["xong"])}, '
+          f'không gắn được {len(state["loi"])}, còn {len(todo)}', flush=True)
+    if a.dem:
+        print(f'con={len(todo)}')
+        return
+    if a.thu:
+        # a spread of kinds: every folder of each host, PDF and Word
+        groups = collections.defaultdict(list)
+        for f in todo:
+            groups[(f.split('/')[2], '/'.join(f.split('/')[3:5]), f.rsplit('.', 1)[-1].lower())].append(f)
+        pick = []
+        while len(pick) < a.thu and any(groups.values()):
+            for g in list(groups):
+                if groups[g] and len(pick) < a.thu:
+                    pick.append(groups[g].pop(0))
+        todo = pick
+    else:
+        todo = todo[:a.so]
+    report = Path(ROOT / 'bao-cao')
+    report.mkdir(exist_ok=True)
+    started = time.time()
+    done = 0
+    for i, f in enumerate(todo, 1):
+        if time.time() - started > a.phut * 60:
+            print('hết giờ của lượt này', flush=True)
+            break
+        kind = f.rsplit('.', 1)[-1].lower()
+        page = files[f]
+        lang = 'vi' if page.startswith(SITE + 'vi/') or page == SITE + 'vi/' else 'en'
+        if kind == 'doc':
+            state['loi'][f] = 'Word .doc cũ: chưa gắn được chân trang (cần đổi sang .docx trước)'
+            continue
+        with tempfile.TemporaryDirectory() as tmp:
+            src = os.path.join(tmp, 'goc.' + kind)
+            try:
+                code, size = fetch(f, src)
+                if code != 200:
+                    print(f'  [{i}] bỏ qua lần này ({code}): {f}', flush=True)
+                    continue
+                data = Path(src).read_bytes()
+                if kind == 'pdf' and pdf_has_qr(data):
+                    state['xong'][f] = {'b': len(data), 't': 'có sẵn'}
+                    print(f'  [{i}] đã có chân trang QR: {f}', flush=True)
+                    continue
+                out, rep = stamp(data, kind, page, lang)
+            except Exception as e:      # noqa: BLE001 (one bad file must not stop the run)
+                msg = str(e).strip()[:200] or type(e).__name__
+                if 'curl' in msg or 'timed out' in msg:
+                    print(f'  [{i}] lỗi mạng, để lượt sau: {f}: {msg}', flush=True)
+                    continue
+                state['loi'][f] = msg
+                print(f'  [{i}] KHÔNG GẮN ĐƯỢC: {f}: {msg}', flush=True)
+                continue
+            dst = os.path.join(tmp, 'moi.' + kind)
+            Path(dst).write_bytes(out)
+            if a.thu:
+                name = re.sub(r'[^\w.-]+', '_', f.split('://', 1)[1])[-120:]
+                before = data if kind == 'pdf' else to_pdf(src)
+                after = out if kind == 'pdf' else to_pdf(dst)
+                snapshot(before, str(report / (name + '.1-truoc.png')))
+                snapshot(after, str(report / (name + '.2-sau.png')))
+                print(f'  [{i}] thử: {f} -> {page} {rep}', flush=True)
+                continue
+            bucket, key = key_of(f)
+            try:
+                wrangler('put', f'{bucket}/{BACKUP}{key}', '--file', src, '--content-type', MIME[kind])
+                wrangler('put', f'{bucket}/{key}', '--file', dst, '--content-type', MIME[kind])
+            except Exception as e:      # noqa: BLE001
+                print(f'  [{i}] tải lên lỗi, để lượt sau: {f}: {str(e)[:200]}', flush=True)
+                continue
+            state['xong'][f] = {'b': len(out), 't': page}
+            done += 1
+            print(f'  [{i}] xong: {f} -> {page} {rep}', flush=True)
+            if done % 25 == 0:
+                save_state(state)
+    if not a.thu:
+        save_state(state)
+    left = sum(1 for f in files if f not in state['xong'] and f not in state['loi'])
+    print(f'lượt này gắn {done} tệp; còn {left}', flush=True)
+
+
+if __name__ == '__main__':
+    main()

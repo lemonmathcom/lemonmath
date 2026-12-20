@@ -1,0 +1,101 @@
+name: Chân trang mã QR cho tài liệu trên kho R2
+
+# 20/12/2026, chủ dự án: "mọi tài liệu tải về, xuất ra từ trang web đều có chân trang là mã QR và link tải tài liệu từ
+# lemonmath.com". Builds the site to list every PDF and Word file on tai-lieu.lemonmath.com and kho-goc.lemonmath.com
+# that a page links to, adds the QR footer to the files that do not have it yet (tools/footer/qr_footer.py), keeps the
+# old file at <bucket>/_truoc-chan-trang-qr/<path> and puts the new one at the same address (no link changes), then
+# records the result in data/kho-chan-trang-qr.json on main. Runs every 3 hours until nothing is left (new documents
+# put on the library later are done by the next run), or by hand: Actions → this workflow → Run workflow.
+# "thu" = trial run of N files: before/after pictures in the artifact, nothing uploaded.
+# Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (same secrets as api.yml and lam-sach-kho.yml).
+
+on:
+  schedule:
+    - cron: '41 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      so_tep:
+        description: 'Số tệp gắn chân trang trong lượt này'
+        default: '600'
+      thu:
+        description: 'Chạy thử N tệp (không tải lên, chỉ xem ảnh trước/sau). 0 = chạy thật'
+        default: '0'
+
+permissions:
+  contents: write   # to record the result in data/kho-chan-trang-qr.json
+
+concurrency:
+  group: chan-trang-qr-kho
+  cancel-in-progress: false
+
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install tools
+        run: |
+          npm ci --no-audit --no-fund
+          npm ci --prefix api --no-audit --no-fund
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends fonts-dejavu-core libreoffice-writer >/dev/null
+          pip install -q pymupdf qrcode pillow python-docx zxing-cpp
+      - name: Build the site (to know which page offers each file)
+        run: OUT_DIR=/tmp/lm-dist npm run build > /tmp/build.log 2>&1 || (tail -40 /tmp/build.log; exit 1)
+      - name: Add the footer and upload
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          THU: ${{ github.event.inputs.thu || '0' }}
+          SO: ${{ github.event.inputs.so_tep || '600' }}
+        run: |
+          if [ "$THU" != "0" ]; then
+            python3 -u tools/footer/kho_qr.py /tmp/lm-dist --thu "$THU"
+          else
+            python3 -u tools/footer/kho_qr.py /tmp/lm-dist --so "$SO" --phut 100
+          fi
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bao-cao-chan-trang-qr
+          path: bao-cao/
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Record on main
+        if: always() && (github.event.inputs.thu || '0') == '0'
+        run: |
+          if git diff --quiet -- data/kho-chan-trang-qr.json && ! git ls-files --others --exclude-standard data/ | grep -q kho-chan-trang-qr; then
+            echo "Không có gì mới."; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          cp data/kho-chan-trang-qr.json "$RUNNER_TEMP/kq.json"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            # merge with what main has (another run may have recorded files meanwhile)
+            python3 - "$RUNNER_TEMP/kq.json" <<'PY'
+          import json, sys
+          path = 'data/kho-chan-trang-qr.json'
+          try: base = json.load(open(path))
+          except FileNotFoundError: base = {'xong': {}, 'loi': {}}
+          new = json.load(open(sys.argv[1]))
+          for k in ('xong', 'loi'):
+              base.setdefault(k, {}).update(new.get(k, {}))
+          base['loi'] = {u: v for u, v in base['loi'].items() if u not in base['xong']}
+          base['xong'] = dict(sorted(base['xong'].items())); base['loi'] = dict(sorted(base['loi'].items()))
+          open(path, 'w').write(json.dumps(base, ensure_ascii=False, indent=0) + '\n')
+          PY
+            git add data/kho-chan-trang-qr.json
+            n=$(python3 -c "import json;print(len(json.load(open('data/kho-chan-trang-qr.json'))['xong']))")
+            git diff --cached --quiet && break
+            git commit -q -m "Kho tài liệu: chân trang mã QR đã có ở $n tệp"
+            git push -q origin HEAD:main && break
+            sleep 10
+          done

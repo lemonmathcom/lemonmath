@@ -199,7 +199,7 @@
     var kind = options.kind || 'test';
     var host = el('div', 'lp-host'); host.setAttribute('aria-hidden', 'true'); d.body.appendChild(host);
     var documentTools = window.lmDocument;
-    var info = settings.footer && documentTools.footerInfo({ credit: options.credit, url: options.url, language: language });
+    var info = (options.teacher ? settings.teacherFooter : true) && documentTools.footerInfo({ credit: options.credit, url: options.url, language: language });
     var col = newPage(host, kind), stage = col.firstChild;
     col.style.height = 'auto'; stage.style.height = 'auto';             // a staging column as wide as a page: draw the maths, load the fonts
     var nodes = docs.map(function (doc) {
@@ -384,11 +384,14 @@
       timer = setTimeout(function () { refresh(settings); }, 160);
     };
     view.prepend(documentTools.editor(queueRefresh));
-    view.querySelector('.lp-bar').append(documentTools.footerToggle());
-    window.addEventListener('lm-document-footer-change', function updateFooter() {
-      if (view.isConnected) queueRefresh(documentTools.settings());
-      else window.removeEventListener('lm-document-footer-change', updateFooter);
-    });
+    // a test a teacher makes may leave out the Lemonmath footer (o.teacher); every other document keeps it
+    if (o.teacher) {
+      view.querySelector('.lp-bar').append(documentTools.footerToggle(undefined, true));
+      window.addEventListener('lm-document-footer-change', function updateFooter() {
+        if (view.isConnected) queueRefresh(documentTools.settings());
+        else window.removeEventListener('lm-document-footer-change', updateFooter);
+      });
+    }
     var ready = refresh(documentTools.settings()).then(function (result) {
       if (window.ResizeObserver) new ResizeObserver(fit).observe(box); else window.addEventListener('resize', fit);
       return result;
@@ -406,7 +409,7 @@
       if (action === 'word') {
         say(documentTools.text.wordBusy);
         var content = (testOnly ? sections.filter(function (section) { return !section.key; }) : sections).map(function (section) { return section.blocks; });
-        pending = documentTools.downloadWord(content, f.file, { language: o.language, exam: (o.kind || 'test') === 'test', credit: o.credit, url: o.url });
+        pending = documentTools.downloadWord(content, f.file, { language: o.language, exam: (o.kind || 'test') === 'test', credit: o.credit, url: o.url, teacher: o.teacher });
       } else pending = makePdf(list, f, say);
       pending.then(function () { say(action === 'pdf' ? T.done : summary()); setTimeout(function () { if (!busy && !updating) say(summary()); }, 6000); }, function (error) {
         console.error(error);

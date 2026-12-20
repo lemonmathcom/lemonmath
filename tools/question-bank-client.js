@@ -2051,7 +2051,7 @@
     const { questions, draft } = worksheet;
     const hash = previewQrHash(worksheet, mode);
     const documentTools = window.lmDocument;
-    const footer = documentTools.settings().footer ? documentTools.footerInfo() : null;
+    const footer = documentTools.footerOn(true) ? documentTools.footerInfo() : null;
     const run = new AbortController();
     pendingPdf = run;
     for (const button of pdfExportButtons) button.disabled = true;
@@ -2107,7 +2107,7 @@
       solutions?.remove();
       const sections = [[...snapshot.children]];
       if (solutions) sections.push([solutions]);
-      await settings.downloadWord(sections, filename, { imageProxy: root.dataset.pdfImageProxy });
+      await settings.downloadWord(sections, filename, { imageProxy: root.dataset.pdfImageProxy, teacher: true });
       draftFeedback(preview, '');
     } catch (error) {
       console.error(error);
@@ -2128,7 +2128,7 @@
     document.body.classList.add('qb-printing');
     drawMath(sheet);
     const tools = window.lmDocument;
-    await tools.printFooter(sheet, tools.settings().footer ? tools.footerInfo() : null);
+    await tools.printFooter(sheet, tools.footerOn(true) ? tools.footerInfo() : null);
     window.addEventListener('beforeprint', () => layoutWorksheet(sheet), { once: true });
     window.addEventListener('afterprint', () => {
       sheet.remove();
@@ -2437,8 +2437,8 @@
     if (event.target === printFields.studentQr) updateStudentPrintOptions();
   });
   printForm?.addEventListener('submit', previewWorksheet);
-  printForm?.querySelector('[data-qb-document-settings]').append(window.lmDocument.footerToggle(), window.lmDocument.editor(() => {}));
-  preview?.querySelector('.qb-preview-exports').append(window.lmDocument.footerToggle());
+  printForm?.querySelector('[data-qb-document-settings]').append(window.lmDocument.footerToggle(undefined, true), window.lmDocument.editor(() => {}));
+  preview?.querySelector('.qb-preview-exports').append(window.lmDocument.footerToggle(undefined, true));
   preview?.querySelector('[data-qb-preview-back]').addEventListener('click', () => {
     showPrintForm();
     printFields.namedItem('title').focus();

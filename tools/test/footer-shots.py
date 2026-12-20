@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Chân trang mã QR (20/12/2026): in và tải tài liệu trên bản dựng thử, chụp chân trang, đọc mã QR.
+
+  python3 -m http.server 8125 --directory /tmp/lm-dist &
+  CHROME=$(command -v google-chrome) python3 tools/test/footer-shots.py http://localhost:8125 /tmp/anh
+
+Kiểm: bài học, phiếu của Thư viện, bản ngoại tuyến 12 kĩ năng, trang Ý nghĩa các bước tiến in ra có chân trang QR đọc
+được và không còn ô bỏ chân trang; công cụ Tạo đề của giáo viên có ô bỏ chân trang, tiêu đề tự đặt hiện trên đề, PDF tải
+về có QR, bỏ ô thì đề không còn chân trang. Ảnh và ket-qua.txt ghi vào thư mục thứ hai.
+Cần Playwright, Chrome, pymupdf, zxing-cpp, Pillow.
+"""
+import os
+import sys
+import glob
+
+import pymupdf
+import zxingcpp
+from PIL import Image
+from playwright.sync_api import sync_playwright
+
+SITE = sys.argv[1].rstrip('/')
+OUT = sys.argv[2]
+CHROME = os.environ.get('CHROME', '/usr/bin/google-chrome')
+os.makedirs(OUT, exist_ok=True)
+log = open(os.path.join(OUT, 'ket-qua.txt'), 'w')
+bad = 0
+
+
+def check(ok, what):
+    global bad
+    line = ('  ok  ' if ok else '  ✗   ') + what
+    print(line)
+    log.write(line + '\n')
+    bad += not ok
+
+
+def foot(pdf_path, name, page=0):
+    """Bottom of a PDF page as a picture; the QR codes read there."""
+    doc = pymupdf.open(pdf_path)
+    p = doc[min(page, doc.page_count - 1)]
+    clip = pymupdf.Rect(0, p.rect.height * 0.8, p.rect.width, p.rect.height)
+    pix = p.get_pixmap(dpi=150, clip=clip)
+    png = os.path.join(OUT, name + '.png')
+    pix.save(png)
+    big = p.get_pixmap(dpi=300, clip=clip)
+    found = [r.text for r in zxingcpp.read_barcodes(Image.frombytes('RGB', (big.width, big.height), big.samples))]
+    return found, doc.page_count
+
+
+def printed(page, name, wait=0):
+    page.evaluate('window.print = function () {}')
+    if wait:
+        page.wait_for_timeout(wait)
+    page.evaluate('() => window.lmPrint ? new Promise(r => { window.print = r; window.lmPrint(); }) : null')
+    page.emulate_media(media='print')
+    path = os.path.join(OUT, name + '.pdf')
+    page.pdf(path=path, prefer_css_page_size=True)
+    page.emulate_media(media='screen')
+    return path
+
+
+with sync_playwright() as pw:
+    br = pw.chromium.launch(executable_path=CHROME)
+    ctx = br.new_context(viewport={'width': 1280, 'height': 900}, accept_downloads=True)
+    page = ctx.new_page()
+
+    # 1. a lesson
+    lesson = sorted(glob.glob(os.path.join(os.environ.get('DIST', '/tmp/lm-dist'), 'vi', 'lop-10', '*', 'index.html')))[0]
+    url = '/' + os.path.relpath(lesson, os.environ.get('DIST', '/tmp/lm-dist')).replace('index.html', '')
+    page.goto(SITE + url)
+    check(page.locator('.lm-doc-footer-toggle').count() == 0, 'bài học: không còn ô bỏ chân trang')
+    qr, n = foot(printed(page, '1-bai-hoc', 800), '1-bai-hoc-chan-trang')
+    check(any(q.startswith('https://lemonmath.com/vi/lop-10/') for q in qr), f'bài học {url}: in ra có QR {qr}')
+
+    # 2. a paper of the library
+    page.goto(SITE + '/vi/tai-lieu/de-hsg-toan-10-trieu-son-4/')
+    qr, n = foot(printed(page, '2-phieu-thu-vien', 800), '2-phieu-thu-vien-chan-trang')
+    check(any('lemonmath.com' in q for q in qr), f'phiếu Thư viện: in ra có QR {qr}')
+
+    # 3. pages of their own
+    for name, path in (('3-12-ky-nang-ngoai-tuyen', '/vi/12-ky-nang/offline/'),
+                       ('4-y-nghia-cac-buoc-tien', '/vi/lich-su-toan-hoc/y-nghia-cac-buoc-tien/')):
+        page.goto(SITE + path)
+        qr, n = foot(printed(page, name), name + '-chan-trang')
+        check(any('lemonmath.com' in q for q in qr), f'{path}: in ra có QR {qr}')
+
+    # 4. the teachers' test builder: own title, footer on by default, can be switched off
+    page.goto(SITE + '/vi/giao-vien/#tq-app')
+    page.select_option('#tq-grade', 'g10')
+    page.wait_for_selector('#tq-tree input[data-l]', state='attached', timeout=30000)
+    page.click('#tq-all')
+    page.fill('#tq-title', 'KIỂM TRA 15 PHÚT LỚP 10A1')
+    page.fill('#tq-n-mc', '8'); page.fill('#tq-n-tf', '0'); page.fill('#tq-n-sa', '0')
+    page.click('#tq-make')
+    page.wait_for_selector('#tq-out .lp-page .lm-doc-footer', timeout=60000)
+    page.wait_for_function("!document.querySelector('#tq-out [data-lp]').disabled", timeout=90000)
+    check('KIỂM TRA 15 PHÚT LỚP 10A1' in page.locator('#tq-out .lp-page').first.inner_text(), 'tạo đề: tiêu đề tự đặt hiện trên đề')
+    check(page.locator('#tq-out [data-doc-footer]').count() == 1, 'tạo đề: có ô bỏ chân trang')
+    page.locator('#tq-out .lp-view').first.screenshot(path=os.path.join(OUT, '5-tao-de-co-chan-trang.png'))
+    with page.expect_download(timeout=120000) as dl:
+        page.click('#tq-out [data-lp="pdf"][data-w="all"]')
+    pdf = os.path.join(OUT, '5-tao-de.pdf')
+    dl.value.save_as(pdf)
+    qr, n = foot(pdf, '5-tao-de-pdf-chan-trang')
+    check(any('lemonmath.com' in q for q in qr), f'tạo đề: PDF tải về có QR {qr}')
+    page.locator('#tq-out [data-doc-footer]').uncheck()
+    page.wait_for_function("!document.querySelector('#tq-out [data-lp]').disabled", timeout=90000)
+    page.wait_for_timeout(500)
+    check(page.locator('#tq-out .lm-doc-footer').count() == 0, 'tạo đề: bỏ ô thì đề không còn chân trang')
+    page.locator('#tq-out .lp-view').first.screenshot(path=os.path.join(OUT, '6-tao-de-bo-chan-trang.png'))
+    page.locator('#tq-out [data-doc-footer]').check()
+    br.close()
+
+log.write(f'\n{bad} lỗi\n')
+log.close()
+print(bad, 'lỗi')
+sys.exit(1 if bad else 0)

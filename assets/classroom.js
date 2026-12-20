@@ -979,7 +979,6 @@
             busy(this, false);
           }
         });
-        $('#cr-print').after(window.lmDocument.footerToggle());
         $('#cr-print').addEventListener('click', function () { printSlips(c, students); });
       }
       $('#cr-sj').addEventListener('change', function () { patch({ self_join: this.checked }, this); });
@@ -1028,7 +1027,7 @@
     }).join('');
     d.body.appendChild(box); d.documentElement.classList.add('cr-printing');
     var tools = window.lmDocument;
-    await tools.printFooter(box, tools.settings().footer ? tools.footerInfo({ url: HW }) : null);
+    await tools.printFooter(box, tools.footerInfo({ url: HW }));
     var done = function () { d.documentElement.classList.remove('cr-printing'); box.remove(); window.removeEventListener('afterprint', done); };
     window.addEventListener('afterprint', done);
     setTimeout(function () { window.print(); setTimeout(function () { if (d.documentElement.classList.contains('cr-printing') && !window.matchMedia('print').matches) done(); }, 1500); }, 50);
@@ -1400,7 +1399,7 @@
       // the test itself, as A4 pages + PDF: made once, then moved back in each time the board refreshes
       if (paperOn && window.lmPaper && $('#cr-paperbox')) {
         if (!paperEl) {
-          var pp = window.lmPaper.make({ docs: paperDocs(a, items, r.class.name), file: (window.lmPaper.slug(a.title) || (vi ? 'bai-tap' : 'assignment')) + '-' + a.code, title: a.title, kind: a.mode === 'test' ? 'test' : 'document' });
+          var pp = window.lmPaper.make({ docs: paperDocs(a, items, r.class.name), file: (window.lmPaper.slug(a.title) || (vi ? 'bai-tap' : 'assignment')) + '-' + a.code, title: a.title, kind: a.mode === 'test' ? 'test' : 'document', teacher: true });
           paperEl = el('section', 'cr-paper', '<h3>' + T.paperH + '</h3><p class="tool-mini">' + T.paperLead + (a.shuffle ? T.paperShuf : '') + '</p>');
           paperEl.appendChild(pp.el);
         }

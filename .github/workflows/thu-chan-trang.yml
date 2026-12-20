@@ -1,0 +1,51 @@
+name: Thử chân trang mã QR
+
+# 20/12/2026: on a branch whose name starts with thu-chan-trang/, builds the site, prints and downloads documents in
+# Chrome (tools/test/footer-shots.py) and tries the R2 footer on a sample of library files without uploading anything
+# (tools/footer/kho_qr.py --thu). Pictures and results go to the branch anh-thu-chan-trang. Never deploys, never uploads.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['thu-chan-trang/**']
+
+permissions:
+  contents: write   # only to keep the pictures on the branch anh-thu-chan-trang
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install
+        run: |
+          npm ci
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends fonts-dejavu-core libreoffice-writer >/dev/null
+          pip install --quiet playwright pymupdf qrcode pillow python-docx zxing-cpp
+      - name: Build the site
+        run: OUT_DIR=/tmp/lm-dist npm run build > /tmp/build.log 2>&1 || (tail -40 /tmp/build.log; exit 1)
+      - name: Print and download in Chrome
+        run: |
+          nohup python3 -m http.server 8125 --directory /tmp/lm-dist > /tmp/http.log 2>&1 &
+          sleep 2
+          DIST=/tmp/lm-dist CHROME=$(command -v google-chrome) python3 tools/test/footer-shots.py http://localhost:8125 /tmp/anh/trinh-duyet
+      - name: Library files on R2 (trial, nothing uploaded)
+        if: always()
+        run: |
+          python3 -u tools/footer/kho_qr.py /tmp/lm-dist --thu 24 | tee /tmp/kho.log
+          mkdir -p /tmp/anh/kho && cp bao-cao/*.png /tmp/anh/kho/ 2>/dev/null; cp /tmp/kho.log /tmp/anh/kho/ket-qua.txt
+      - name: Keep the pictures on the branch anh-thu-chan-trang
+        if: always()
+        run: |
+          [ -d /tmp/anh ] || exit 0
+          cd /tmp/anh
+          git init -q -b anh-thu-chan-trang && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -q -m "Ảnh chân trang (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" anh-thu-chan-trang

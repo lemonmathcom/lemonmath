@@ -55,7 +55,7 @@ def print_footer_layout(br):
     source_url = page.url
     check(page.locator('.lm-doc-print-footer .lm-doc-footer-main a').text_content() == 'lemonmath.com/mo/trieu-son-4',
           'source paper: the footer prints an address that can be typed')
-    toggle = page.locator('.print-lesson + .lm-doc-footer-toggle input')
+    check(page.locator('.lm-doc-footer-toggle').count() == 0, 'source paper: no footer checkbox (the QR footer always prints, 20/12/2026)')
     check(page.locator('.lm-doc-print-footer .lm-doc-footer-note').text_content() ==
           'Nguồn: Đề HSG Toán 10, Triệu Sơn 4, Thanh Hóa, năm học 2024–2025',
           'source paper: the footer credit ends at the school year')
@@ -65,31 +65,21 @@ def print_footer_layout(br):
           'source paper: print uses only the short credit and excludes original file links')
     page.emulate_media(media='screen')
     checked = os.path.join(SHOTS, 'trieu-son-4-co-chan-trang.pdf')
-    unchecked = os.path.join(SHOTS, 'trieu-son-4-bo-chan-trang.pdf')
-    for enabled, path in ((True, checked), (False, unchecked)):
-        toggle.set_checked(enabled)
-        page.evaluate('() => new Promise(resolve => { window.print = resolve; window.lmPrint(); })')
-        page.pdf(path=path, prefer_css_page_size=True)
+    page.evaluate('() => new Promise(resolve => { window.print = resolve; window.lmPrint(); })')
+    page.pdf(path=checked, prefer_css_page_size=True)
     page.goto(SITE + '/mo/trieu-son-4')
     page.wait_for_url(source_url)
     page.close()
 
-    count = npages(checked)
-    if count != npages(unchecked) or count < 2:
-        check(False, 'source paper: both copies use the same number of pages')
-        return
-
     def pixels(pdf, number, top, height):
         # At 72 dpi the 21 mm footer margin begins below pixel row 782 of an A4 sheet.
-        return subprocess.run(['pdftoppm', '-f', str(number), '-l', str(number), '-singlefile',
+        return subprocess.run(['pdftoppm', '-f', str(number), '-l', str(number), '-singlefile', '-gray',
                                '-r', '72', '-y', str(top), '-H', str(height), pdf],
                               capture_output=True, check=True).stdout
 
-    for number in range(1, count + 1):
-        check(pixels(checked, number, 0, 782) == pixels(unchecked, number, 0, 782),
-              f'source paper: page {number} body is identical')
-        check(pixels(checked, number, 782, 60) != pixels(unchecked, number, 782, 60),
-              f'source paper: page {number} footer changes')
+    for number in range(1, npages(checked) + 1):
+        foot = pixels(checked, number, 782, 60)
+        check(foot.count(b'\xff') < len(foot) - 2000, f'source paper: page {number} prints the footer')
 
 def builder(br, lang):
     page = br.new_context(viewport={'width': 1280, 'height': 900}, accept_downloads=True).new_page(); errs = []

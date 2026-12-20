@@ -513,12 +513,11 @@ const urls = []; // for the sitemap: {dir, alt:{en,vi}, lastmod}
 function pageActions(lang, d, o) {
   const T = UI[lang]; o = o || {};
   return '<p class="ws-link">' + (o.before || '') +
-    '<button type="button" class="btn btn-outline print-lesson" onclick="window.lmPrint?lmPrint():print()">' + (o.before ? '📄 ' : '🖨 ') + esc(o.lesson ? T.printLesson : o.printLabel || T.printPage) + '</button> ' +
-    // the footer choice is drawn here already (document-settings.js only wires it up): adding it later pushed the
-    // whole lesson down on phones while the page loaded (16/12/2026, page speed check)
+    '<button type="button" class="btn btn-outline print-lesson" onclick="window.lmPrint?lmPrint():print()">' + (o.before ? '📄 ' : '🖨 ') + esc(o.lesson ? T.printLesson : o.printLabel || T.printPage) + '</button>' +
     // Gọn nút (18/12/2026, owner: as few buttons as possible): sharing lives only in the closing block of every page, and
-    // "Vì sao nên in?" only in the Resources menu ("Học trên giấy").
-    '<label class="lm-doc-footer-toggle no-print"><input type="checkbox" data-doc-footer checked>' + (lang === 'vi' ? 'In kèm chân trang Lemonmath' : 'Print with the Lemonmath footer') + '</label></p>\n';
+    // "Vì sao nên in?" only in the Resources menu ("Học trên giấy"). No footer checkbox (20/12/2026): every printed page
+    // carries the Lemonmath footer with its QR code and link (assets/document-settings.js).
+    '</p>\n';
 }
 
 /* Closing block of every page: an invitation to pass the page on (works without JavaScript through the plain links). */
@@ -1776,7 +1775,9 @@ function historyPage(lang, page, practice = false) {
   if (showMeaning) {
     const source = path.join(ROOT, 'content', 'vi');
     const pdf = 'toan-hoc-qua-cac-thoi-ky.pdf';
-    put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8'), '2026-12-18');
+    // a page of its own (no shell): the QR footer for its printed pages is added here (tools/print-footer.js, 20/12/2026)
+    const meaningFooter = '<style>' + require('./print-footer').printFooterCss(abs(meaningDir()), 'vi') + '</style>';
+    put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8').replace('</head>', meaningFooter + '</head>'), '2026-12-18');
     fs.copyFileSync(path.join(source, pdf), path.join(OUT, meaningDir(), pdf));
     const stories = 'bom-ke-chuyen-v4';
     fs.cpSync(path.join(source, stories), path.join(OUT, meaningDir(), stories), { recursive: true });

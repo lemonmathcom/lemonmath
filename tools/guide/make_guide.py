@@ -4,7 +4,8 @@ Printable guide for parents, "Đồng hành cùng con học Toán" / "Maths at h
 
 Writes assets/guides/cam-nang-dong-hanh-cung-con-hoc-toan.pdf (vi) and assets/guides/parents-guide-to-maths-at-home.pdf (en):
 4 A4 pages each (2 sheets printed on both sides), footer on odd pages "Step by step", on even pages
-"Học với lòng hăng say và niềm phấn khởi" / "Study with passion and excitement".
+"Học với lòng hăng say và niềm phấn khởi" / "Study with passion and excitement", with a QR code and the link of the page
+the guide is downloaded from (20/12/2026).
 
 Needs reportlab and the Be Vietnam Pro TTF files (OFL, github.com/google/fonts, ofl/bevietnampro):
     python3 tools/guide/make_guide.py <folder with BeVietnamPro-Regular/-Bold/-SemiBold/-Italic/-ExtraBold.ttf>
@@ -14,6 +15,7 @@ import os
 import sys
 
 from reportlab.graphics.barcode import qr
+from reportlab.graphics import renderPDF
 from reportlab.graphics.shapes import Drawing
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
@@ -33,6 +35,8 @@ MUTED = colors.HexColor('#5F5E6B')
 AMBER = colors.HexColor('#B45309')
 LINE = colors.HexColor('#E6D98F')
 
+GREEN = colors.HexColor('#125631')
+PAGE = {'vi': 'https://lemonmath.com/vi/phu-huynh/', 'en': 'https://lemonmath.com/parents/'}   # where the guide is downloaded
 FOOT = {
     'vi': ('Step by step', 'Học với lòng hăng say và niềm phấn khởi', 'Trang'),
     'en': ('Step by step', 'Study with passion and excitement', 'Page'),
@@ -298,6 +302,8 @@ def story(lang):
 
 def build(lang, outfile):
     first, second, word = FOOT[lang]
+    link = PAGE[lang]
+    prompt = 'Tải tài liệu, đáp án, lời giải: ' if lang == 'vi' else 'Resources, answers and solutions: '
 
     def footer(canvas, doc):
         canvas.saveState()
@@ -310,10 +316,19 @@ def build(lang, outfile):
         canvas.drawString(18 * mm, 9.5 * mm, 'lemonmath.com')
         canvas.setFont('BVP-I', 8.2)
         canvas.setFillColor(AMBER)
-        canvas.drawCentredString(105 * mm, 9.5 * mm, first if n % 2 == 1 else second)
+        canvas.drawCentredString(98 * mm, 9.5 * mm, first if n % 2 == 1 else second)
         canvas.setFont('BVP', 8.2)
         canvas.setFillColor(MUTED)
-        canvas.drawRightString(192 * mm, 9.5 * mm, '%s %d/4' % (word, n))
+        canvas.drawRightString(177 * mm, 9.5 * mm, '%s %d/4' % (word, n))
+        # Chân trang mã QR (20/12/2026, chủ dự án: mọi tài liệu tải về có mã QR và link tải tài liệu từ lemonmath.com)
+        canvas.setFont('BVP', 7.4)
+        canvas.drawString(18 * mm, 5 * mm, prompt)
+        x = 18 * mm + pdfmetrics.stringWidth(prompt, 'BVP', 7.4)
+        canvas.setFont('BVP-SB', 7.4)
+        canvas.setFillColor(GREEN)
+        canvas.drawString(x, 5 * mm, link.replace('https://', '').rstrip('/'))
+        renderPDF.draw(qr_code(link, 11 * mm), canvas, 181 * mm, 2.6 * mm)
+        canvas.linkURL(link, (18 * mm, 2 * mm, 192 * mm, 14 * mm), relative=0)
         canvas.restoreState()
 
     doc = BaseDocTemplate(outfile, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=14 * mm, bottomMargin=18 * mm,

@@ -13,7 +13,7 @@
     remove: 'Gỡ logo', invalid: 'Chọn ảnh PNG, JPG hoặc WebP có dung lượng tối đa 4 MB.',
     saved: 'Thông tin được lưu trên trình duyệt này.', failed: 'Trình duyệt không lưu được cài đặt. Thay đổi vẫn dùng được trên trang này.',
     word: 'Tải Word (.docx)', wordBusy: 'Đang tạo file Word…', wordError: 'Chưa tạo được file Word. Hãy thử lại.',
-    pdfError: 'Chưa tạo được file PDF. Hãy thử lại.', footer: 'In kèm chân trang Lemonmath'
+    pdfError: 'Chưa tạo được file PDF. Hãy thử lại.', footer: 'Chân trang Lemonmath (mã QR, link tải)'
   } : {
     options: 'Document heading and branding', exam: 'Use a school or education authority exam heading', brand: 'Add personal branding',
     authority: 'Education authority', school: 'School or examining body', examName: 'Exam name', year: 'School year',
@@ -22,7 +22,7 @@
     remove: 'Remove logo', invalid: 'Choose a PNG, JPEG or WebP image up to 4 MB.',
     saved: 'These settings are saved in this browser.', failed: 'The browser could not save the settings. You can still use them on this page.',
     word: 'Download Word (.docx)', wordBusy: 'Creating the Word file…', wordError: 'The Word file could not be created. Please try again.',
-    pdfError: 'The PDF could not be created. Please try again.', footer: 'Print with the Lemonmath footer'
+    pdfError: 'The PDF could not be created. Please try again.', footer: 'Lemonmath footer (QR code, download link)'
   };
   const examFields = ['authority', 'school', 'examName', 'year', 'subject', 'grade', 'duration'];
   const brandFields = ['name', 'line'];
@@ -34,13 +34,25 @@
     catch { return {}; }
   };
   const state = { ...read(brandKey, profileFields), ...read(headingKey, headingFields) };
+  /* Chân trang mã QR (20/12/2026, chủ dự án: "mọi tài liệu tải về, xuất ra từ trang web đều có chân trang là mã QR và
+   * link tải tài liệu từ lemonmath.com, trừ đề kiểm tra được giáo viên tạo có lựa chọn bỏ chân trang mặc định đó và
+   * điều chỉnh tiêu đề theo ý người tạo"). Every print, PDF and Word file carries the footer (settings().footer is always
+   * true). Only a test a teacher makes (Tạo đề, Lớp học, the Ngân hàng câu hỏi paper builder) passes { teacher: true }:
+   * there the footer can be switched off (settings().teacherFooter, remembered in this browser). */
   const footerKey = 'lm-document-footer';
-  try { state.footer = localStorage.getItem(footerKey) !== 'off'; }
-  catch { state.footer = true; }
+  state.footer = true;
+  try { state.teacherFooter = localStorage.getItem(footerKey) !== 'off'; }
+  catch { state.teacherFooter = true; }
 
-  function settings() { return { ...state }; }
+  function settings() { return { ...state, footer: true }; }
+  const footerOn = (teacher) => teacher ? state.teacherFooter : true;
 
-  function footerToggle(label) {   // label: one the build already drew next to the print button (keeps the page still)
+  function footerToggle(label, teacher) {   // label: one the build already drew next to the print button (keeps the page still)
+    if (label === true) { teacher = true; label = undefined; }
+    if (!teacher) {   // documents of the site: the footer is not optional
+      label?.remove();
+      return document.createDocumentFragment();
+    }
     let control = label && label.querySelector('[data-doc-footer]');
     if (!control) {
       label = document.createElement('label');
@@ -50,19 +62,17 @@
       control.dataset.docFooter = '';
       label.append(control, T.footer);
     }
-    control.checked = state.footer;
+    control.checked = state.teacherFooter;
     control.addEventListener('change', () => {
-      state.footer = control.checked;
-      try { localStorage.setItem(footerKey, state.footer ? 'on' : 'off'); } catch {}
+      state.teacherFooter = control.checked;
+      try { localStorage.setItem(footerKey, state.teacherFooter ? 'on' : 'off'); } catch {}
       window.dispatchEvent(new Event('lm-document-footer-change'));
     });
     return label;
   }
 
   window.addEventListener('lm-document-footer-change', () => {
-    for (const control of document.querySelectorAll('[data-doc-footer]')) control.checked = state.footer;
-    if (document.body.classList.contains('qb-printing') || document.documentElement.classList.contains('lp-printing')) return;
-    preparePageFooter();
+    for (const control of document.querySelectorAll('[data-doc-footer]')) control.checked = state.teacherFooter;
   });
 
   function input(field) {
@@ -382,7 +392,7 @@
   function preparePageFooter() {
     const target = document.querySelector('.ws-sheet') || document.body;
     const credit = document.body.dataset.docCredit || '';
-    pageFooterReady = printFooter(target, state.footer ? footerInfo({ credit }) : null);
+    pageFooterReady = printFooter(target, footerInfo({ credit }));
     return pageFooterReady;
   }
 
@@ -507,7 +517,7 @@
   }
 
   async function downloadWord(sections, filename, options) {
-    const info = state.footer ? footerInfo(options) : null;
+    const info = footerOn(options?.teacher) ? footerInfo(options) : null;
     const { makeDocx } = await import(new URL('document-word.js', source).href);
     const qr = info && await footerQr(info.url).catch(() => '');
     const blob = await makeDocx(sections, { ...options, footer: info && { ...info, qr } });
@@ -522,12 +532,8 @@
     setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
 
-  // Gọn nút (18/12/2026): the footer's print button gets no checkbox of its own (and hides where the page has its own print row)
-  for (const button of document.querySelectorAll('.print-lesson')) {
-    const next = button.nextElementSibling;
-    if (next && next.classList.contains('lm-doc-footer-toggle')) footerToggle(next);
-    else button.after(footerToggle());
-  }
+  // older pages may still carry the footer checkbox next to their print button: the footer is no longer optional there
+  for (const label of document.querySelectorAll('.print-lesson + .lm-doc-footer-toggle')) label.remove();
   // Print buttons await this promise. Warm the QR after reading starts as native
   // print menus cannot wait for asynchronous work in beforeprint.
   const ensureFooter = () => pageFooterReady || preparePageFooter();
@@ -547,6 +553,6 @@
       }, 4000), { once: true });
     }
   } else preparePageFooter();
-  window.lmDocument = { settings, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord,
+  window.lmDocument = { settings, footerOn, editor, applyHeader, pageCount, pageLabel, removeSiteLinks, pdfLibraries, downloadWord,
     footerToggle, footerInfo, footerElement, footerPicture, addPdfFooters, frameFooters, printFooter, renderExportMath, pageFooterReady: ensureFooter, text: T };
 })();
