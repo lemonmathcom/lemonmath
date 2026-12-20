@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51406,
+  "questionCount": 51414,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -58921,6 +58921,24 @@
     "d3a2b8475df6ae605bfc05b6": {"source":"[[LM0]]Khi bỏ dấu ngoặc trong biểu thức [[LM1]] ta được:[[LM2]]\n","en":"[[LM0]]Removing the parentheses in [[LM1]] gives[[LM2]]\n"},
     "432354683b5be2c3e24ab9da": {"source":"[[LM0]]Khi bỏ dấu ngoặc có dấu [[LM1]] đằng trước, ta giữ nguyên dấu của các số hạng trong ngoặc: [[LM2]].[[LM3]]\n","en":"[[LM0]]When parentheses are preceded by [[LM1]], the terms inside keep their signs: [[LM2]].[[LM3]]\n"},
     "d7e90b7977bfe187cd3fd7a7": {"source":"[[LM0]]Một mảnh vườn hình chữ nhật có chiều dài [[LM1]] m và chiều rộng [[LM2]] m. Chu vi mảnh vườn là[[LM3]]\n","en":"[[LM0]]A rectangular garden is [[LM1]] m long and [[LM2]] m wide. Its perimeter is[[LM3]]\n"},
-    "957873aa81923f8a346a2fcd": {"source":"[[LM0]]Chu vi mảnh vườn hình chữ nhật là [[LM1]].[[LM2]]\n","en":"[[LM0]]The perimeter of the rectangular garden is [[LM1]].[[LM2]]\n"}
+    "957873aa81923f8a346a2fcd": {"source":"[[LM0]]Chu vi mảnh vườn hình chữ nhật là [[LM1]].[[LM2]]\n","en":"[[LM0]]The perimeter of the rectangular garden is [[LM1]].[[LM2]]\n"},
+    "5f950f4711e7bc60f6a086db": {"source":"Đề kiểm tra cuối học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Việt Hưng","en":"Grade [[LM0]] Mathematics Final Exam, Semester II, School Year [[LM1]]–[[LM2]] – Việt Hưng Lower Secondary School"},
+    "9f59f728c7e1e41190fdaa57": {"source":"Đề kiểm tra giữa học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Quế Thuận","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester II, School Year [[LM1]]–[[LM2]] – Quế Thuận Lower Secondary School"},
+    "fe4a10f077a13817abcd6d4e": {"source":"[[LM0]]Phân số nào sau đây là phân số âm:[[LM1]]\n","en":"[[LM0]]Which of the following fractions is negative?[[LM1]]\n"},
+    "4df5235f691ccc3b47f547b3": {"source":"[[LM0]]Phân số âm là phân số có tử và mẫu trái dấu. Chỉ có [[LM1]]; các phương án còn lại đều dương.[[LM2]]\n","en":"[[LM0]]A fraction is negative when its numerator and denominator have opposite signs. Only [[LM1]]. The other fractions are positive.[[LM2]]\n"},
+    "79573febc710a926e63a5758": {"source":"[[LM0]]Biểu thức nào không phải là phân thức đại số?[[LM1]]\n","en":"[[LM0]]Which expression is not an algebraic fraction?[[LM1]]\n"},
+    "927efffaf9b3a4fa0ac40a35": {"source":"[[LM0]]Phân thức đại số có dạng [[LM1]] với [[LM2]] là các đa thức và [[LM3]] khác đa thức [[LM4]]. Do đó [[LM5]] không phải là phân thức đại số.[[LM6]]\n","en":"[[LM0]]An algebraic fraction has the form [[LM1]] where [[LM2]] are polynomials and [[LM3]] is not the zero polynomial [[LM4]]. Thus [[LM5]] is not an algebraic fraction.[[LM6]]\n"},
+    "8beb242a88a1171e88f005b4": {"source":"[[LM0]]Cho [[LM1]]. Giá trị của [[LM2]] tại [[LM3]] là[[LM4]]\n","en":"[[LM0]]Given [[LM1]], the value of [[LM2]] at [[LM3]] is[[LM4]]\n"},
+    "ea05ef3c820ea1bb8eedd9b1": {"source":"[[LM0]]Thay [[LM1]] vào biểu thức [[LM2]]: [[LM3]].[[LM4]]\n","en":"[[LM0]]Substituting [[LM1]] into [[LM2]] gives [[LM3]].[[LM4]]\n"},
+    "62891eb7c24acf71179e423c": {"source":"[[LM0]]Rút gọn phân thức [[LM1]] được kết quả bằng[[LM2]]\n","en":"[[LM0]]Simplifying [[LM1]] gives[[LM2]]\n"},
+    "622ba0572d59e6c94ca21957": {"source":"[[LM0]]Chia cả tử và mẫu cho nhân tử chung [[LM1]]: [[LM2]].[[LM3]]\n","en":"[[LM0]]Dividing the numerator and denominator by the common factor [[LM1]] gives [[LM2]].[[LM3]]\n"},
+    "9ca43786c2f289752bccda9d": {"source":"[[LM0]]Phân thức [[LM1]] bằng phân thức nào sau đây?[[LM2]]\n","en":"[[LM0]]Which fraction is equivalent to [[LM1]]?[[LM2]]\n"},
+    "3ea62cef1821304889882296": {"source":"[[LM0]]Nhân cả tử và mẫu của phân thức [[LM1]] với [[LM2]] ta được [[LM3]].[[LM4]]\n","en":"[[LM0]]Multiplying the numerator and denominator of [[LM1]] by [[LM2]] gives [[LM3]].[[LM4]]\n"},
+    "e06578f2d392c2e23dd2a870": {"source":"[[LM0]]Mẫu thức chung của hai phân thức [[LM1]] và [[LM2]] là[[LM3]]\n","en":"[[LM0]]A common denominator of [[LM1]] and [[LM2]] is[[LM3]]\n"},
+    "e01c4a0e57479ecf5adce5d0": {"source":"[[LM0]]Ta có [[LM1]] chia hết cho [[LM2]], nên mẫu thức chung là [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] is divisible by [[LM2]], a common denominator is [[LM3]].[[LM4]]\n"},
+    "3c3c0abe8cd58516e7533821": {"source":"[[LM0]]Nếu [[LM1]] theo tỉ số đồng dạng [[LM2]] thì [[LM3]] theo tỉ số nào?[[LM4]]\n","en":"[[LM0]]If [[LM1]] with similarity ratio [[LM2]], what is the ratio for [[LM3]]?[[LM4]]\n"},
+    "bfb448b7f9614a3f789049b3": {"source":"[[LM0]]Nếu [[LM1]] theo tỉ số [[LM2]] thì [[LM3]] theo tỉ số [[LM4]].[[LM5]]\n","en":"[[LM0]]If [[LM1]] with ratio [[LM2]], then [[LM3]] with ratio [[LM4]].[[LM5]]\n"},
+    "c9c0b1ea2121da87a6f25163": {"source":"[[LM0]]Cho [[LM1]] và [[LM2]] có [[LM3]]. Để kết luận [[LM4]] theo trường hợp cạnh huyền – cạnh góc vuông, thì [[LM5]] bằng[[LM6]]\n","en":"[[LM0]]Given [[LM1]] and [[LM2]] with [[LM3]], to conclude that [[LM4]] by the hypotenuse-leg similarity criterion, which ratio must equal [[LM5]]?[[LM6]]\n"},
+    "bc505d27827252671f5556fd": {"source":"[[LM0]]Hai tam giác vuông tại [[LM1]] và [[LM2]] có cạnh huyền tương ứng là [[LM3]]; các cặp cạnh góc vuông tương ứng là [[LM4]] và [[LM5]]. Do đó [[LM6]].[[LM7]]\n","en":"[[LM0]]The triangles have right angles at [[LM1]] and [[LM2]]. The corresponding hypotenuses are [[LM3]]. The pairs of corresponding legs are [[LM4]] and [[LM5]]. Therefore [[LM6]].[[LM7]]\n"}
   }
 }

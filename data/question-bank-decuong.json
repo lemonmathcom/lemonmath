@@ -3607,6 +3607,22 @@
    "year": "2023-2024",
    "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-06/lhzqh3/de-goc.pdf",
    "sha1": "0203bd1cb0ecd580d55f7d58ccee9626db28c14b"
+  },
+  "wgsm3m": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 6 năm học 2025–2026 – Trường THCS Việt Hưng",
+   "source": "Trường THCS Việt Hưng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "1154f2baf4ce5defb12affe4b8c26c5ae04186d1"
+  },
+  "cy52ht": {
+   "grade": 8,
+   "title": "Đề kiểm tra giữa học kì II môn Toán 8 năm học 2024–2025 – Trường THCS Quế Thuận",
+   "source": "Trường THCS Quế Thuận",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "96367b4fb6768856a3a6db138ead414b3257bb81"
   }
  },
  "questions": [
@@ -49062,6 +49078,174 @@
    "answer": "C",
    "solution": "Chu vi mảnh vườn hình chữ nhật là $(90 + 40) \\cdot 2 = 130 \\cdot 2 = 260\\text{ m}$.",
    "lesson": "g6/quadrilateral-perimeter-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wgsm3m",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Phân số nào sau đây là phân số âm:",
+   "options": [
+    "$\\frac{-33}{15}$",
+    "$\\frac{33}{15}$",
+    "$-\\frac{-33}{15}$",
+    "$\\frac{-33}{-15}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số âm là phân số có tử và mẫu trái dấu. Chỉ có $\\frac{-33}{15}<0$; các phương án còn lại đều dương.",
+   "lesson": "g6/g6-equivalent-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cy52ht",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Biểu thức nào không phải là phân thức đại số?",
+   "options": [
+    "$\\frac{5y^3z}{x^2}$.",
+    "$\\frac{xy-z}{2}$.",
+    "$3x-2$.",
+    "$\\frac{y+z}{0}$."
+   ],
+   "answer": "D",
+   "solution": "Phân thức đại số có dạng $\\frac{A}{B}$ với $A, B$ là các đa thức và $B$ khác đa thức $0$. Do đó $\\frac{y+z}{0}$ không phải là phân thức đại số.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cy52ht",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Cho $M = \\frac{x+1}{2x}$. Giá trị của $M$ tại $x = 2$ là",
+   "options": [
+    "$M = \\frac{3}{4}$.",
+    "$M = \\frac{1}{4}$.",
+    "$M = \\frac{1}{2}$.",
+    "$M = \\frac{-1}{2}$."
+   ],
+   "answer": "A",
+   "solution": "Thay $x = 2$ vào biểu thức $M$: $M = \\frac{2+1}{2 \\cdot 2} = \\frac{3}{4}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cy52ht",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Rút gọn phân thức $\\frac{4x^2y^3}{10x^3y^3}$ được kết quả bằng",
+   "options": [
+    "$\\frac{2x}{5y}$.",
+    "$\\frac{2}{5}$.",
+    "$\\frac{2y}{5}$.",
+    "$\\frac{2}{5x}$."
+   ],
+   "answer": "D",
+   "solution": "Chia cả tử và mẫu cho nhân tử chung $2x^2y^3$: $\\frac{4x^2y^3}{10x^3y^3} = \\frac{2}{5x}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cy52ht",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Phân thức $\\frac{x}{-y}$ bằng phân thức nào sau đây?",
+   "options": [
+    "$\\frac{x}{y}$.",
+    "$\\frac{-x}{y}$.",
+    "$\\frac{-x}{-y}$.",
+    "$\\frac{y}{x}$."
+   ],
+   "answer": "B",
+   "solution": "Nhân cả tử và mẫu của phân thức $\\frac{x}{-y}$ với $-1$ ta được $\\frac{-x}{y}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cy52ht",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Mẫu thức chung của hai phân thức $\\frac{3x}{x^2-4}$ và $\\frac{x}{x+2}$ là",
+   "options": [
+    "$x^2 - 4$.",
+    "$x+2$.",
+    "$(x^2 - 2)(x + 2)$.",
+    "$x - 2$."
+   ],
+   "answer": "A",
+   "solution": "Ta có $x^2 - 4 = (x-2)(x+2)$ chia hết cho $x+2$, nên mẫu thức chung là $x^2 - 4$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cy52ht",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Nếu $\\Delta ABC \\sim \\Delta MNP$ theo tỉ số đồng dạng $\\frac{2}{5}$ thì $\\Delta MNP \\sim \\Delta ABC$ theo tỉ số nào?",
+   "options": [
+    "$\\frac{2}{5}$.",
+    "$\\frac{5}{2}$.",
+    "$\\frac{1}{2}$.",
+    "$\\frac{1}{5}$."
+   ],
+   "answer": "B",
+   "solution": "Nếu $\\Delta ABC \\sim \\Delta MNP$ theo tỉ số $k = \\frac{2}{5}$ thì $\\Delta MNP \\sim \\Delta ABC$ theo tỉ số $\\frac{1}{k} = \\frac{5}{2}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cy52ht",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Các trường hợp đồng dạng của hai tam giác vuông",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC$ và $\\Delta MNP$ có $\\widehat{A} = \\widehat{M} = 90^\\circ$. Để kết luận $\\Delta ABC \\sim \\Delta MNP$ theo trường hợp cạnh huyền – cạnh góc vuông, thì $\\frac{BC}{NP}$ bằng",
+   "options": [
+    "$\\frac{NP}{BC}$.",
+    "$\\frac{AC}{MN}$.",
+    "$\\frac{AB}{MN}$.",
+    "$\\frac{MP}{MN}$."
+   ],
+   "answer": "C",
+   "solution": "Hai tam giác vuông tại $A$ và $M$ có cạnh huyền tương ứng là $BC, NP$; các cặp cạnh góc vuông tương ứng là $(AB, MN)$ và $(AC, MP)$. Do đó $\\frac{BC}{NP} = \\frac{AB}{MN}$.",
+   "lesson": "g8/right-triangle-similarity",
    "levels": [
     "TH"
    ]
