@@ -15,13 +15,13 @@ young: true
 ✏️ 4
 :::
 
-Xếp bốn bút nối đầu nhau thành đường gấp khúc. Khép kín để được hình có bốn cạnh không cắt nhau.
+Em xếp bốn chiếc bút nối đầu nhau, đổi hướng ở mỗi chỗ nối để tạo đường gấp khúc. Thử khép hai đầu lại thành khung bốn cạnh sao cho các cạnh không cắt chéo nhau.
 
-Cộng độ dài các đoạn để đo đường gấp khúc. Hình tứ giác có $4$ cạnh và $4$ đỉnh.
+Muốn biết đường gấp khúc dài bao nhiêu, em cộng độ dài từng đoạn. Khung vừa khép là hình tứ giác có $4$ cạnh và $4$ đỉnh.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Lần tay theo đường gấp khúc. Em đi qua mấy đoạn và đổi hướng ở những điểm nào?
 
 :::diagram Đường kiến bò: A đến B, B đến C, C đến D
 alt: Đường gồm ba đoạn thẳng nối liền AB, BC và CD gấp lại ở B và C; đoạn AB dài 3 cm, đoạn BC dài 4 cm, đoạn CD dài 5 cm
@@ -43,7 +43,7 @@ label 5.8,0.7 "5 cm"
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Em đi một vòng quanh hình. Mỗi lần đổi hướng, ngón tay em chạm vào đỉnh nào?
 
 :::diagram Hình tứ giác ABCD
 alt: Hình có bốn cạnh AB, BC, CD, DA và bốn đỉnh A, B, C, D, khép kín
@@ -79,7 +79,7 @@ Bốn đỉnh là $A,B,C,D$.
 Đường gấp khúc $ABC$ gồm các đoạn nào?
 
 ::hint
-Rê tay theo từng đoạn, đừng bỏ sót đoạn cuối.
+Đọc tên đường gấp khúc theo thứ tự. Mỗi cặp điểm liền nhau cho em tên một đoạn.
 
 ::solution
 Lần theo nét vẽ được $AB$ và $BC$.
@@ -89,7 +89,7 @@ Lần theo nét vẽ được $AB$ và $BC$.
 Cộng ba đoạn $2$ cm, $5$ cm, $3$ cm.
 
 ::hint
-Rê tay theo từng đoạn, đừng bỏ sót đoạn cuối.
+Em cộng độ dài từng đoạn và nhớ ghi đơn vị xăng-ti-mét sau kết quả nhé.
 
 ::solution
 $2+5+3=10$ cm.
@@ -101,7 +101,7 @@ $2+5+3=10$ cm.
 Tứ giác $ABCD$ có các cạnh nào?
 
 ::hint
-Rê tay theo từng đoạn, đừng bỏ sót đoạn cuối.
+Đi từ đỉnh này đến đỉnh kế tiếp. Nhớ kể cả cạnh đưa em về nơi bắt đầu.
 
 ::solution
 Đi vòng quanh được $AB,BC,CD,DA$.
@@ -111,7 +111,7 @@ Rê tay theo từng đoạn, đừng bỏ sót đoạn cuối.
 Hình tam giác có phải hình tứ giác không?
 
 ::hint
-Rê tay theo từng đoạn, đừng bỏ sót đoạn cuối.
+Đếm số cạnh của tam giác rồi so với số cạnh của tứ giác.
 
 ::solution
 Không. Tam giác chỉ có $3$ cạnh.
@@ -119,8 +119,8 @@ Không. Tam giác chỉ có $3$ cạnh.
 
 ## Tóm tắt
 
-- Cộng độ dài các đoạn để đo đường gấp khúc.
-- Hình tứ giác có $4$ cạnh và $4$ đỉnh.
+- Độ dài đường gấp khúc bằng tổng độ dài các đoạn thẳng tạo nên nó.
+- Mỗi hình tứ giác có $4$ cạnh và $4$ đỉnh.
 
 ## Em tự kiểm tra
 
@@ -157,7 +157,7 @@ $4+6+5=15$ (cm).
 ## Chơi cùng bố mẹ
 
 :::game
-1. Dùng bốn que làm khung tranh.
-2. Con chỉ từng đỉnh.
-3. Mở khung rồi đo từng que và cộng lại.
+1. Cùng con xếp bốn que thành một khung tranh khép kín.
+2. Con chỉ lần lượt từng đỉnh của khung.
+3. Mở khung thành đường gấp khúc, đo từng que rồi cộng các độ dài.
 :::

@@ -15,13 +15,13 @@ young: true
 📍 3
 :::
 
-Mark three dots on paper. Place a ruler along two dots. Does the third lie on that edge?
+Mark three dots on paper. Line up the edge of a ruler with two dots. Does the third dot touch the same edge?
 
-A line segment has two ends. A straight line goes on forever in both directions. Bend a string to make a curve.
+Join two points along the ruler to draw a line segment. It has two endpoints. A straight line goes on forever in both directions. Bend a string to see a curve.
 
 ## Look closely 1
 
-What do you notice?
+Where does the horizontal segment start and end?
 
 :::diagram Line segment AB
 alt: A horizontal line segment AB with the two endpoints A and B
@@ -32,7 +32,7 @@ segment A B
 
 ## Look closely 2
 
-What do you notice?
+Can a straight ruler fit along this whole winding path?
 
 :::graph A curve
 alt: A curve that wiggles up and down and is not straight
@@ -43,7 +43,7 @@ plot: sin(x) ; 0..6
 
 ## Look closely 3
 
-What do you notice?
+Line up a ruler with the sloping line. Which point is off the edge?
 
 :::diagram Points A, B, C and point D
 alt: Three points A, B and C on the same straight line going up to the right, and point D above and to the left, off the line
@@ -72,7 +72,7 @@ A straight line.
 Mark a dot and name it.
 
 ::hint
-Try a pencil and the edge of a ruler.
+Make a small dot and write a capital letter beside it.
 
 ::solution
 Call it point $M$, for example.
@@ -82,7 +82,7 @@ Call it point $M$, for example.
 How many endpoints has segment $MN$?
 
 ::hint
-Try a pencil and the edge of a ruler.
+Point to where the segment starts and stops. Count the endpoints.
 
 ::solution
 Its two ends are $M$ and $N$.
@@ -94,7 +94,7 @@ Its two ends are $M$ and $N$.
 Is the outline of a coin straight or curved?
 
 ::hint
-Try a pencil and the edge of a ruler.
+Does your pencil turn as you trace the rim of a coin?
 
 ::solution
 The outline bends. It is curved.
@@ -104,7 +104,7 @@ The outline bends. It is curved.
 How can you check whether three points line up?
 
 ::hint
-Try a pencil and the edge of a ruler.
+Line up the ruler with two dots. Check the third against the same edge.
 
 ::solution
 Use a ruler. All three must lie on the same edge.
@@ -112,9 +112,9 @@ Use a ruler. All three must lie on the same edge.
 
 ## Summary
 
-- A line segment has two ends.
-- A straight line goes on forever in both directions.
-- Bend a string to make a curve.
+- A line segment has two endpoints.
+- A straight line continues forever in both directions.
+- A bent string can show a curve.
 
 ## Check yourself
 
@@ -151,7 +151,7 @@ $16-7=9$ and $3-1=2$, so $36-7=29$ (cm).
 ## Play with your family
 
 :::game
-1. A parent marks three dots.
-2. Use a ruler to check if they line up.
-3. Swap roles.
+1. Mark three dots, sometimes in a line and sometimes slightly off.
+2. Ask your child to check the dots with a ruler.
+3. Swap roles and let your child mark the dots.
 :::

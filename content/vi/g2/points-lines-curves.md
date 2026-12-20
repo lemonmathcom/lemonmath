@@ -15,13 +15,13 @@ young: true
 📍 3
 :::
 
-Em chấm ba điểm trên giấy. Kê mép thước qua hai điểm. Điểm thứ ba có nằm trên mép ấy không?
+Em chấm ba điểm trên giấy rồi đặt mép thước qua hai điểm. Nhìn dọc mép thước, em có thấy điểm thứ ba cũng nằm trên đó không?
 
-Đoạn thẳng có hai đầu. Đường thẳng kéo dài mãi về hai phía. Uốn sợi dây để thấy đường cong.
+Nối hai điểm theo mép thước, em được một đoạn thẳng có hai đầu. Đường thẳng kéo dài mãi về hai phía. Còn khi uốn sợi dây, em thấy một đường cong.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Nét thẳng nằm ngang bắt đầu và kết thúc ở những điểm nào?
 
 :::diagram Đoạn thẳng AB
 alt: Đoạn thẳng AB nằm ngang với hai đầu là hai điểm A và B
@@ -32,7 +32,7 @@ segment A B
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Em có thể đặt mép thước thẳng áp sát toàn bộ nét uốn lượn này không?
 
 :::graph Một đường cong
 alt: Một đường cong uốn lượn lên xuống, không thẳng
@@ -43,7 +43,7 @@ plot: sin(x) ; 0..6
 
 ## Em xem hình 3
 
-Em nhận ra điều gì?
+Em đặt thước theo nét xiên. Điểm nào nằm lệch khỏi mép thước?
 
 :::diagram Ba điểm A, B, C và điểm D
 alt: Ba điểm A, B, C nằm trên cùng một nét thẳng đi lên, điểm D nằm lệch phía trên bên trái
@@ -72,7 +72,7 @@ Ta được đường thẳng.
 Đánh dấu một chấm và đặt tên.
 
 ::hint
-Dùng bút và mép thước để thử.
+Chấm nhẹ đầu bút lên giấy rồi viết một chữ cái in hoa bên cạnh.
 
 ::solution
 Ví dụ, gọi là điểm $M$.
@@ -82,7 +82,7 @@ Ví dụ, gọi là điểm $M$.
 Đoạn thẳng $MN$ có mấy đầu?
 
 ::hint
-Dùng bút và mép thước để thử.
+Em chỉ vào nơi đoạn thẳng bắt đầu và nơi nó kết thúc rồi đếm nhé.
 
 ::solution
 Hai đầu là $M$ và $N$.
@@ -94,7 +94,7 @@ Hai đầu là $M$ và $N$.
 Nét vẽ quanh đồng xu thẳng hay cong?
 
 ::hint
-Dùng bút và mép thước để thử.
+Khi đi theo viền đồng xu, đầu bút có phải đổi hướng không?
 
 ::solution
 Nét uốn quanh đồng xu là đường cong.
@@ -104,7 +104,7 @@ Nét uốn quanh đồng xu là đường cong.
 Làm sao kiểm tra ba điểm thẳng hàng?
 
 ::hint
-Dùng bút và mép thước để thử.
+Đặt mép thước qua hai điểm rồi xem điểm còn lại có nằm trên mép ấy không.
 
 ::solution
 Kê thước. Cả ba điểm phải nằm cùng một mép thước.
@@ -112,9 +112,9 @@ Kê thước. Cả ba điểm phải nằm cùng một mép thước.
 
 ## Tóm tắt
 
-- Đoạn thẳng có hai đầu.
-- Đường thẳng kéo dài mãi về hai phía.
-- Uốn sợi dây để thấy đường cong.
+- Đoạn thẳng có hai đầu mút.
+- Đường thẳng kéo dài mãi về cả hai phía.
+- Sợi dây uốn cong cho em hình ảnh một đường cong.
 
 ## Em tự kiểm tra
 
@@ -151,7 +151,7 @@ $16-7=9$ và $3-1=2$, nên $36-7=29$ (cm).
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bố mẹ chấm ba điểm.
-2. Con dùng thước thử xem chúng có thẳng hàng không.
-3. Đổi vai.
+1. Bố mẹ chấm ba điểm trên giấy, lúc thẳng hàng, lúc hơi lệch.
+2. Con dùng mép thước kiểm tra xem ba điểm có thẳng hàng không.
+3. Đổi vai để con chấm điểm, bố mẹ kiểm tra.
 :::

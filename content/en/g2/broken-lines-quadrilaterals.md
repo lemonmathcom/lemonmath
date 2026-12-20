@@ -15,13 +15,13 @@ young: true
 ✏️ 4
 :::
 
-Join four pencils end to end in a zigzag. Close the shape with four sides that do not cross.
+Join four pencils end to end, turning at each joint to make a zigzag. Bring the ends together to make a frame with four sides that do not cross.
 
-Add the segment lengths to measure a broken line. A quadrilateral has $4$ sides and $4$ corners.
+Add the lengths of the segments to find the length of the broken line. The closed frame is a quadrilateral with $4$ sides and $4$ corners.
 
 ## Look closely 1
 
-What do you notice?
+Trace the path. How many segments do you follow, and where do you turn?
 
 :::diagram The ant's path: A to B, B to C, C to D
 alt: A path made of three connected line segments AB, BC and CD that bends at B and C; segment AB is 3 cm long, segment BC is 4 cm long and segment CD is 5 cm long
@@ -43,7 +43,7 @@ label 5.8,0.7 "5 cm"
 
 ## Look closely 2
 
-What do you notice?
+Trace the shape. Which vertex do you touch at each turn?
 
 :::diagram The quadrilateral ABCD
 alt: A closed shape with four sides AB, BC, CD and DA and four vertices A, B, C and D
@@ -79,7 +79,7 @@ The four corners are $A,B,C,D$.
 Which segments form broken line $ABC$?
 
 ::hint
-Trace every segment, including the last one.
+Read the letters in order. Each neighbouring pair names a segment.
 
 ::solution
 Trace $AB$ and $BC$.
@@ -89,7 +89,7 @@ Trace $AB$ and $BC$.
 Add lengths of $2$ cm, $5$ cm and $3$ cm.
 
 ::hint
-Trace every segment, including the last one.
+Add the lengths of all the segments. Give the answer in centimetres.
 
 ::solution
 $2+5+3=10$ cm.
@@ -101,7 +101,7 @@ $2+5+3=10$ cm.
 Name the sides of quadrilateral $ABCD$.
 
 ::hint
-Trace every segment, including the last one.
+Follow the vertices in order. Include the side that takes you back to the start.
 
 ::solution
 Go around it to find $AB,BC,CD,DA$.
@@ -111,7 +111,7 @@ Go around it to find $AB,BC,CD,DA$.
 Is a triangle a quadrilateral?
 
 ::hint
-Trace every segment, including the last one.
+Compare the number of sides of a triangle with that of a quadrilateral.
 
 ::solution
 No. Triangles have only $3$ sides.
@@ -119,8 +119,8 @@ No. Triangles have only $3$ sides.
 
 ## Summary
 
-- Add the segment lengths to measure a broken line.
-- A quadrilateral has $4$ sides and $4$ corners.
+- The length of a broken line is the sum of its segment lengths.
+- Each quadrilateral has $4$ sides and $4$ vertices.
 
 ## Check yourself
 
@@ -157,7 +157,7 @@ $4+6+5=15$ (cm).
 ## Play with your family
 
 :::game
-1. Make a frame with four sticks.
-2. Point to each corner.
-3. Open the frame and add the stick lengths.
+1. Make a closed picture frame with four sticks.
+2. Have your child point to each corner in turn.
+3. Open the frame into a zigzag. Measure each stick and add the lengths.
 :::
