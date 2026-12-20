@@ -201,6 +201,9 @@ def main():
                 name = re.sub(r'[^\w.-]+', '_', f.split('://', 1)[1])[-120:]
                 before = data if kind == 'pdf' else to_pdf(src)
                 after = out if kind == 'pdf' else to_pdf(dst)
+                if kind == 'docx':      # kept for a closer look at Word files
+                    Path(report / (name + '.goc.docx')).write_bytes(data)
+                    Path(report / (name + '.moi.docx')).write_bytes(out)
                 snapshot(before, str(report / (name + '.1-truoc.png')))
                 snapshot(after, str(report / (name + '.2-sau.png')))
                 print(f'  [{i}] thử: {f} -> {page} {rep}', flush=True)

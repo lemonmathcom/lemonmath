@@ -40,7 +40,7 @@ jobs:
         if: always()
         run: |
           python3 -u tools/footer/kho_qr.py /tmp/lm-dist --thu 24 | tee /tmp/kho.log
-          mkdir -p /tmp/anh/kho && cp bao-cao/*.png /tmp/anh/kho/ 2>/dev/null; cp /tmp/kho.log /tmp/anh/kho/ket-qua.txt
+          mkdir -p /tmp/anh/kho && cp bao-cao/*.png bao-cao/*.docx /tmp/anh/kho/ 2>/dev/null; cp /tmp/kho.log /tmp/anh/kho/ket-qua.txt
       - name: Keep the pictures on the branch anh-thu-chan-trang
         if: always()
         run: |
