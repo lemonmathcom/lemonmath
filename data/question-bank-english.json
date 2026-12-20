@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51378,
+  "questionCount": 51389,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -58867,6 +58867,25 @@
     "b82dd322e3ade5ae8224ac4d": {"source":"[[LM0]]Thay [[LM1]], [[LM2]] vào hệ, ta được [[LM3]] và [[LM4]]. Suy ra [[LM5]], [[LM6]], nên [[LM7]].[[LM8]]\n","en":"[[LM0]]Substituting [[LM1]] and [[LM2]] into the system gives [[LM3]] and [[LM4]]. Hence [[LM5]] and [[LM6]], so [[LM7]].[[LM8]]\n"},
     "4688d6a12ccc40bbdaf4ca74": {"source":"[[LM0]]Tìm điều kiện xác định của biểu thức [[LM1]].[[LM2]]\n","en":"[[LM0]]Find the condition under which the expression [[LM1]] is defined.[[LM2]]\n"},
     "dd25ca79dd8f8b8df5c9043f": {"source":"[[LM0]]Biểu thức xác định khi [[LM1]], tương đương [[LM2]].[[LM3]]\n","en":"[[LM0]]The expression is defined when [[LM1]], which is equivalent to [[LM2]].[[LM3]]\n"},
-    "f8292b321052308d4a97193d": {"source":"[[LM0]]Diện tích xung quanh của một hình trụ có bán kính đáy [[LM1]] cm và chiều cao [[LM2]] cm là[[LM3]]\n","en":"[[LM0]]The lateral surface area of a cylinder with base radius [[LM1]] cm and height [[LM2]] cm is[[LM3]]\n"}
+    "f8292b321052308d4a97193d": {"source":"[[LM0]]Diện tích xung quanh của một hình trụ có bán kính đáy [[LM1]] cm và chiều cao [[LM2]] cm là[[LM3]]\n","en":"[[LM0]]The lateral surface area of a cylinder with base radius [[LM1]] cm and height [[LM2]] cm is[[LM3]]\n"},
+    "4ddd82854a259a2c2742abbc": {"source":"Đề kiểm tra giữa học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Quảng Minh","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester II, School Year [[LM1]]–[[LM2]] – Quảng Minh Lower Secondary School"},
+    "2cc838d910cb0bcce7a397af": {"source":"Đề kiểm tra giữa học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Tân Sỏi","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester I, School Year [[LM1]]–[[LM2]] – Tân Sỏi Lower Secondary School"},
+    "0357a0fd524e0bf19d6b7c77": {"source":"[[LM0]]Các cặp phân số bằng nhau là:[[LM1]]\n","en":"[[LM0]]Which pair of fractions is equivalent?[[LM1]]\n"},
+    "1e43e9ba339076adcfb86555": {"source":"[[LM0]]Rút gọn [[LM1]] bằng cách chia cả tử và mẫu cho [[LM2]], ta được [[LM3]].[[LM4]]\n","en":"[[LM0]]Dividing both the numerator and denominator of [[LM1]] by [[LM2]] gives [[LM3]].[[LM4]]\n"},
+    "0e5ad56fa2c6d2514c16be1a": {"source":"[[LM0]][[LM1]]. ƯCLN[[LM2]] nên đã tối giản.[[LM3]]\n","en":"[[LM0]][[LM1]]. Since GCD[[LM2]], this fraction is in lowest terms.[[LM3]]\n"},
+    "b6578cd8abcedf4dd57fd1b0": {"source":"[[LM0]]Với x thỏa mãn [[LM1]] thì:[[LM2]]\n","en":"[[LM0]]If x satisfies [[LM1]], which statement is true?[[LM2]]\n"},
+    "dcf94b33cf00cbaeb6867b3b": {"source":"[[LM0]]Rút gọn phân số [[LM1]] ta được phân số tối giản là[[LM2]]\n","en":"[[LM0]]The fraction [[LM1]] in lowest terms is[[LM2]]\n"},
+    "e2c7462268937fb0e638c8f7": {"source":"[[LM0]]ƯCLN[[LM1]] nên [[LM2]]. [[LM3]] chưa tối giản.[[LM4]]\n","en":"[[LM0]]Since GCD[[LM1]], we get [[LM2]]. The fraction [[LM3]] is not in lowest terms.[[LM4]]\n"},
+    "87dec9548f1a35840b60443f": {"source":"[[LM0]]Thực hiện tìm x biết [[LM1]], ta được kết quả x =[[LM2]]\n","en":"[[LM0]]Solving [[LM1]] for x gives x =[[LM2]]\n"},
+    "d9683e6a38b6fb516a58285b": {"source":"[[LM0]]Số [[LM1]] có phần số nguyên là[[LM2]]\n","en":"[[LM0]]The integer part of [[LM1]] is[[LM2]]\n"},
+    "b84b22877434b6510400ada6": {"source":"[[LM0]]Phần số nguyên của số thập phân là phần đứng trước dấu phẩy, kèm dấu của số. Với [[LM1]] phần số nguyên là [[LM2]].[[LM3]]\n","en":"[[LM0]]The integer part consists of the digits before the decimal separator with the sign of the number. For [[LM1]], the integer part is [[LM2]].[[LM3]]\n"},
+    "9bd3948ac5dc6b3644acdd60": {"source":"[[LM0]]Trong các hệ thức sau, hệ thức nào không phải là phương trình bậc nhất hai ẩn?[[LM1]]\n","en":"[[LM0]]Which of the following is not a linear equation in two variables?[[LM1]]\n"},
+    "fb7e764bb4edd5789bdd98b0": {"source":"[[LM0]]Phương trình bậc nhất hai ẩn có dạng [[LM1]], với [[LM2]] không đồng thời bằng [[LM3]]. Ở phương án B, [[LM4]].[[LM5]]\n","en":"[[LM0]]A linear equation in two variables has the form [[LM1]], where [[LM2]] cannot both equal [[LM3]]. In option B, [[LM4]].[[LM5]]\n"},
+    "cb5fa3926b3d89ea7bf89bbe": {"source":"[[LM0]]Phương trình bậc nhất hai ẩn [[LM1]] có một nghiệm là:[[LM2]]\n","en":"[[LM0]]Which ordered pair is a solution of the linear equation [[LM1]]?[[LM2]]\n"},
+    "35fdc2f3dbf24c832f7d0bca": {"source":"[[LM0]]Thay [[LM1]]: [[LM2]]. Vậy [[LM3]] là nghiệm.[[LM4]]\n","en":"[[LM0]]Substituting [[LM1]] gives [[LM2]]. Therefore [[LM3]] is a solution.[[LM4]]\n"},
+    "e644152049b5194b91cb34e3": {"source":"[[LM0]]Cho hệ phương trình [[LM1]], cặp số nào sau đây là nghiệm của hệ phương trình?[[LM2]]\n","en":"[[LM0]]Which of the following ordered pairs solves the system [[LM1]]?[[LM2]]\n"},
+    "515640ca2627fecd140fc1c3": {"source":"[[LM0]]Từ [[LM1]] suy ra [[LM2]]. Thay vào phương trình đầu: [[LM3]], nên [[LM4]], [[LM5]].[[LM6]]\n","en":"[[LM0]]From [[LM1]] we obtain [[LM2]]. Substituting into the first equation gives [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
+    "28ee93be1d78a1fa4d32b058": {"source":"[[LM0]]Các mẫu số phải khác [[LM1]]: [[LM2]] và [[LM3]]. Vậy [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]The denominators must differ from [[LM1]], so [[LM2]] and [[LM3]]. Thus [[LM4]] and [[LM5]].[[LM6]]\n"},
+    "970647d1526f293ac214dcc1": {"source":"[[LM0]]Cho hai góc [[LM1]] và [[LM2]] là hai góc phụ nhau tức [[LM3]] ta có:[[LM4]]\n","en":"[[LM0]]Angles [[LM1]] and [[LM2]] are complementary, so [[LM3]]. Which identity holds?[[LM4]]\n"}
   }
 }
