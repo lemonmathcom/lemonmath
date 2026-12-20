@@ -3583,6 +3583,14 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "55870a025edd09dc8d9919ccd67bf0ed47192cc9"
+  },
+  "7ai3ah": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 8 năm học 2023–2024 – Trường THCS Đa Tốn (đề số 1)",
+   "source": "Trường THCS Đa Tốn",
+   "year": "2023-2024",
+   "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-08/7ai3ah/de-goc.pdf",
+   "sha1": "73c3d0fd95d2460751b3cf5fd3cae652adb2e8c3"
   }
  },
  "questions": [
@@ -48807,6 +48815,132 @@
    "answer": "A",
    "solution": "Theo định nghĩa, tứ giác có bốn cạnh bằng nhau là hình thoi.",
    "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ai3ah",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Đơn thức $6x^4y^3$ chia hết cho đơn thức nào sau đây?",
+   "options": [
+    "$6x^4y^3z$",
+    "$4x^5y$",
+    "$2x^3$",
+    "$3x^4y^4$"
+   ],
+   "answer": "C",
+   "solution": "$\\frac{6x^4y^3}{2x^3}=3xy^3$. Vậy đơn thức chia hết là $2x^3$.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ai3ah",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Giá trị biểu thức $x+y-x^2+y^2$ tại $x=8$ và $y=8$ bằng:",
+   "options": [
+    "$16$",
+    "$-16$",
+    "$-64$",
+    "$64$"
+   ],
+   "answer": "A",
+   "solution": "Thay $x=y=8$: $8+8-8^2+8^2=16$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ai3ah",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương",
+   "variant": false,
+   "prompt": "Trong các đẳng thức dưới đây, đẳng thức nào là đẳng thức đúng?",
+   "options": [
+    "$(A+B)^3=A^3+B^3$",
+    "$(A+B)^3=A^3+3A^2B+3AB^2+B^3$",
+    "$(A-B)^3=A^3-B^3$",
+    "$(A-B)^3=A^3-3A^2B-3AB^2-B^3$"
+   ],
+   "answer": "B",
+   "solution": "Theo hằng đẳng thức lập phương của một tổng: $(A+B)^3=A^3+3A^2B+3AB^2+B^3$.",
+   "lesson": "g8/cubes-of-sums-differences",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ai3ah",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Tích $(x-2)(x+2)$ bằng:",
+   "options": [
+    "$x^2-2x+25$",
+    "$x^2-2x+2$",
+    "$x^2-4$",
+    "$x^2-4x+4$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương: $(x-2)(x+2)=x^2-2^2=x^2-4$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ai3ah",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Các giá trị của $x$ thỏa mãn $x^3-25x=0$ là:",
+   "options": [
+    "$0;5$",
+    "$0;\\pm5$",
+    "$0$",
+    "$\\pm5$"
+   ],
+   "answer": "B",
+   "solution": "$x^3-25x=0\\Leftrightarrow x(x^2-25)=0\\Leftrightarrow x(x-5)(x+5)=0$. Suy ra $x=0$ hoặc $x=\\pm5$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7ai3ah",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hình bình hành",
+   "variant": false,
+   "prompt": "Tứ giác $ABCD$ là hình bình hành nếu thỏa mãn điều kiện nào dưới đây?",
+   "options": [
+    "$AB\\parallel CD,\\ AC=BD$.",
+    "$\\widehat A=\\widehat C$.",
+    "$AB=CD$.",
+    "$\\widehat A=\\widehat C;\\ \\widehat B=\\widehat D$."
+   ],
+   "answer": "D",
+   "solution": "Tứ giác có hai cặp góc đối bằng nhau là hình bình hành.",
+   "lesson": "g8/parallelograms",
    "levels": [
     "TH"
    ]

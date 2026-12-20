@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51395,
+  "questionCount": 51401,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -58898,6 +58898,14 @@
     "ab470cd355b4c4ab736f786d": {"source":"[[LM0]]Tổng các góc trong một tứ giác bằng [[LM1]], nên [[LM2]].[[LM3]]\n","en":"[[LM0]]The interior angles of a quadrilateral sum to [[LM1]], so [[LM2]].[[LM3]]\n"},
     "c10d25ef751be8233be65f6e": {"source":"[[LM0]]Tứ giác có bốn cạnh bằng nhau là[[LM1]]\n","en":"[[LM0]]A quadrilateral with four equal sides is a[[LM1]]\n"},
     "4ac9442cdda3d33200ad94a1": {"source":"[[LM0]]hình thang.[[LM1]]\n","en":"[[LM0]]trapezoid.[[LM1]]\n"},
-    "3fcc8de411a156ad2fdbf205": {"source":"[[LM0]]Theo định nghĩa, tứ giác có bốn cạnh bằng nhau là hình thoi.[[LM1]]\n","en":"[[LM0]]By definition, a quadrilateral with four equal sides is a rhombus.[[LM1]]\n"}
+    "3fcc8de411a156ad2fdbf205": {"source":"[[LM0]]Theo định nghĩa, tứ giác có bốn cạnh bằng nhau là hình thoi.[[LM1]]\n","en":"[[LM0]]By definition, a quadrilateral with four equal sides is a rhombus.[[LM1]]\n"},
+    "ace1eae540a09feb2c557e86": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Đa Tốn (đề số [[LMONE3]])","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Đa Tốn Lower Secondary School (Paper [[LMONE3]])"},
+    "5698e030b630b48115f8cddd": {"source":"[[LM0]]Đơn thức [[LM1]] chia hết cho đơn thức nào sau đây?[[LM2]]\n","en":"[[LM0]]The monomial [[LM1]] is divisible by which of the following monomials?[[LM2]]\n"},
+    "b00b2890125f25b58ced9ea2": {"source":"[[LM0]][[LM1]]. Vậy đơn thức chia hết là [[LM2]].[[LM3]]\n","en":"[[LM0]][[LM1]]. Hence the required divisor is [[LM2]].[[LM3]]\n"},
+    "570ee7a27538d4a58862c509": {"source":"[[LM0]]Giá trị biểu thức [[LM1]] tại [[LM2]] và [[LM3]] bằng:[[LM4]]\n","en":"[[LM0]]The value of [[LM1]] when [[LM2]] and [[LM3]] is[[LM4]]\n"},
+    "60d0f15d63b32341054d33f5": {"source":"[[LM0]]Trong các đẳng thức dưới đây, đẳng thức nào là đẳng thức đúng?[[LM1]]\n","en":"[[LM0]]Which of the following identities is correct?[[LM1]]\n"},
+    "93e80580b3f7a0a3a99fe58c": {"source":"[[LM0]]Theo hằng đẳng thức lập phương của một tổng: [[LM1]].[[LM2]]\n","en":"[[LM0]]By the identity for the cube of a sum, [[LM1]].[[LM2]]\n"},
+    "e0178e93c20c0a3bce3409a5": {"source":"[[LM0]][[LM1]]. Suy ra [[LM2]] hoặc [[LM3]].[[LM4]]\n","en":"[[LM0]][[LM1]]. Hence [[LM2]] or [[LM3]].[[LM4]]\n"},
+    "ebe238d3c441f833547219e2": {"source":"[[LM0]]Tứ giác [[LM1]] là hình bình hành nếu thỏa mãn điều kiện nào dưới đây?[[LM2]]\n","en":"[[LM0]]Which condition guarantees that quadrilateral [[LM1]] is a parallelogram?[[LM2]]\n"}
   }
 }
