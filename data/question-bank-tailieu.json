@@ -52175,6 +52175,917 @@
    "answer": "D",
    "solution": "Tỉ số của hai số $a$ và $b$ là $\\dfrac{a}{b} = \\dfrac{300}{75} = 4$.",
    "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-13",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g6/order-of-operations",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số tự nhiên $x$, biết: $150 - (x + 2^4) \\cdot 3 = 99$",
+   "options": [],
+   "answer": "1",
+   "solution": "Ta có $(x + 16) \\cdot 3 = 150 - 99 = 51$. Suy ra $x + 16 = 51 : 3 = 17$. Vậy $x = 17 - 16 = 1$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-005-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Người ta uốn một đoạn dây đồng vừa đủ thành một hình vuông cạnh 15 cm. Độ dài đoạn dây đồng đó bằng:",
+   "options": [
+    "$60 \\text{ cm}^2$",
+    "$15 \\text{ m}^2$",
+    "$225 \\text{ cm}$",
+    "$60 \\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Chu vi hình vuông là $15 \\cdot 4 = 60 \\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số tự nhiên sau, số nào là số nguyên tố?",
+   "options": [
+    "4",
+    "49",
+    "47",
+    "125"
+   ],
+   "answer": "C",
+   "solution": "Số 47 chỉ có hai ước là 1 và 47 nên là số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-29",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số tự nhiên sau, số nào là số nguyên tố?",
+   "options": [
+    "4",
+    "45",
+    "23",
+    "126"
+   ],
+   "answer": "C",
+   "solution": "Số 23 chỉ có hai ước là 1 và 23 nên là số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Phần tử tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập A = {2; 3; 4; 5}. Phần tử nào sau đây thuộc tập A?",
+   "options": [
+    "1",
+    "3",
+    "7",
+    "8"
+   ],
+   "answer": "B",
+   "solution": "Trong các số đã cho, chỉ có số 3 thuộc tập hợp A.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho 18 ⋮ x và 7 ≤ x < 18. Thì x có giá trị là:",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "9"
+   ],
+   "answer": "D",
+   "solution": "Các ước của 18 là {1; 2; 3; 6; 9; 18}. Số thỏa mãn 7 ≤ x < 18 là 9.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho x ∈ {5, 16, 25, 135} sao cho tổng 20 + 35 + x không chia hết cho 5. Thì x là:",
+   "options": [
+    "5",
+    "16",
+    "25",
+    "135"
+   ],
+   "answer": "B",
+   "solution": "Ta có 20 + 35 = 55 chia hết cho 5. Để tổng không chia hết cho 5 thì x không chia hết cho 5. Trong các số đã cho, chỉ có 16 không chia hết cho 5.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bội chung nhỏ nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "BCNN của 2 . 3³ và 3 . 5 là:",
+   "options": [
+    "2 . 3³ . 5",
+    "2 . 3 . 5",
+    "3 . 3³",
+    "3³"
+   ],
+   "answer": "A",
+   "solution": "BCNN(2 . 3³, 3 . 5) = 2 . 3³ . 5.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-19",
+   "type": "mc",
+   "title": "Câu 19",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình thoi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình thoi, biết độ dài hai đường chéo là 2 cm và 4 cm. Thì diện tích hình thoi là:",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "2"
+   ],
+   "answer": "A",
+   "solution": "Diện tích hình thoi là 1/2 . 2 . 4 = 4 cm².",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-22",
+   "type": "mc",
+   "title": "Câu 22",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp các chữ số a để 57a chia hết cho 3 là:",
+   "options": [
+    "{3}",
+    "{0; 3; 6; 9}",
+    "{0; 3; 9}",
+    "{6; 3}"
+   ],
+   "answer": "B",
+   "solution": "Tổng các chữ số là 5 + 7 + a = 12 + a. Để chia hết cho 3 thì a ∈ {0; 3; 6; 9}.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-23",
+   "type": "mc",
+   "title": "Câu 23",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng 3510 + 4353 chia hết cho:",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "9"
+   ],
+   "answer": "B",
+   "solution": "3510 chia hết cho 3, 4353 chia hết cho 3 nên tổng chia hết cho 3.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-24",
+   "type": "mc",
+   "title": "Câu 24",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "ƯCLN(8, 20, 4) là:",
+   "options": [
+    "1",
+    "20",
+    "4",
+    "8"
+   ],
+   "answer": "C",
+   "solution": "ƯCLN(8, 20, 4) = 4.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-28",
+   "type": "tl",
+   "title": "Câu 28",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi hình chữ nhật",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Mảnh vườn hình chữ nhật có chiều rộng bằng 8m và diện tích bằng 160m². Tính chu vi mảnh vườn hình chữ nhật đó?",
+   "options": [],
+   "answer": "56 m",
+   "solution": "Chiều dài mảnh vườn là 160 : 8 = 20 m. Chu vi mảnh vườn là 2 . (8 + 20) = 56 m.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn câu sai:",
+   "options": [
+    "2/3 < 1",
+    "17/16 > 1",
+    "20/30 > 2/3",
+    "30/40 = 3/4"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{20}{30} = \\dfrac{2}{3}$. Do đó $\\dfrac{20}{30} > \\dfrac{2}{3}$ là sai.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Xác định hàng của số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chữ số hàng phần trăm của số thập phân $-7235,3461$ là :",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": "C",
+   "solution": "Trong số $-7235,3461$, chữ số 3 ở hàng phần mười, chữ số 4 ở hàng phần trăm.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-005-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số $9,8562$ đến hàng phần mười ta được kết quả là số nào?",
+   "options": [
+    "9,84",
+    "9,85",
+    "9,9",
+    "9,8"
+   ],
+   "answer": "C",
+   "solution": "Chữ số hàng phần mười là 8, chữ số ngay sau là 5 nên ta làm tròn lên thành 9,9.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-006-03",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "So sánh các số sau: $\\dfrac{3}{4}$ và $\\dfrac{2}{3}$.",
+   "options": [],
+   "answer": "3/4 > 2/3",
+   "solution": "Ta có $\\dfrac{3}{4} = \\dfrac{3 \\cdot 3}{4 \\cdot 3} = \\dfrac{9}{12}$ và $\\dfrac{2}{3} = \\dfrac{2 \\cdot 4}{3 \\cdot 4} = \\dfrac{8}{12}$. Vì $9 > 8$ nên $\\dfrac{9}{12} > \\dfrac{8}{12}$, do đó $\\dfrac{3}{4} > \\dfrac{2}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-006-04",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số sau theo thứ tự tăng dần: 0; 20,12; -2025; -10; -20,12.",
+   "options": [],
+   "answer": "-2025; -20,12; -10; 0; 20,12",
+   "solution": "Các số được sắp xếp theo thứ tự tăng dần là: -2025; -20,12; -10; 0; 20,12.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-006-11",
+   "type": "tl",
+   "title": "Bài 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Tìm số tự nhiên",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tìm số tự nhiên có ba chữ số sao cho khi lấy số đó chia cho 11 thì được thương bằng tổng các chữ số của số phải tìm.",
+   "options": [],
+   "answer": "198",
+   "solution": "Gọi số cần tìm là $\\overline{xyz} = 100x + 10y + z$ ($1 \\le x \\le 9, 0 \\le y, z \\le 9$). Theo đề bài: $\\overline{xyz} : 11 = x + y + z \\implies \\overline{xyz} = 11(x + y + z) \\implies 100x + 10y + z = 11x + 11y + 11z \\implies 89x = y + 10z$. Vì $y, z \\le 9$ nên $y + 10z \\le 9 + 90 = 99$. Do đó $89x \\le 99 \\implies x = 1$. Thay $x=1$ vào ta có $89 = y + 10z \\implies z = 8, y = 9$. Vậy số cần tìm là 198.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Viết số thập phân thành phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết số thập phân $-0,75$ về dạng phân số ta được:",
+   "options": [
+    "$\\dfrac{7}{5}$",
+    "$\\dfrac{3}{4}$",
+    "$-\\dfrac{3}{4}$",
+    "$-\\dfrac{7}{5}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $-0,75 = -\\dfrac{75}{100} = -\\dfrac{3}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Xác định hàng của số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chữ số hàng phần mười của số thập phân $-7235,3461$ là:",
+   "options": [
+    "7.",
+    "3.",
+    "4.",
+    "6."
+   ],
+   "answer": "B",
+   "solution": "Trong số thập phân $-7235,3461$, chữ số hàng phần mười là chữ số ngay sau dấu phẩy, đó là chữ số 3.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Đếm số phần tử",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $A = \\{x \\in \\mathbb{N}^* \\mid x \\le 12\\}$. Tập hợp $A$ có số phần tử là:",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp $A = \\{1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12\\}$. Vậy tập hợp $A$ có 12 phần tử.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn An có 125 000 đồng mang đến tiệm tạp hóa để mua bút gel (bút nước), biết bút gel Thiên Long GEL-B01 có giá khoảng 6 900 đồng một chiếc. Hỏi bạn An có thể mua được nhiều nhất bao nhiêu chiếc bút gel Thiên Long GEL-B01?",
+   "options": [
+    "0 chiếc",
+    "18 chiếc",
+    "19 chiếc",
+    "10 chiếc"
+   ],
+   "answer": "B",
+   "solution": "Ta có $125000 : 6900 \\approx 18,11$. Vậy An có thể mua được nhiều nhất 18 chiếc bút.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-15",
+   "type": "tl",
+   "title": "Bài 2d",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm số tự nhiên $x$, biết: $\\overline{13x}$ chia hết cho 3 và 5 với $0 \\le x \\le 9$.",
+   "options": [],
+   "answer": "5",
+   "solution": "Để $\\overline{13x}$ chia hết cho 5 thì $x \\in \\{0; 5\\}$. Để $\\overline{13x}$ chia hết cho 3 thì tổng các chữ số $1 + 3 + x = 4 + x$ chia hết cho 3. Với $x=0$, $4+0=4$ (không chia hết cho 3). Với $x=5$, $4+5=9$ (chia hết cho 3). Vậy $x=5$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước của số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau số nào là ước của 30?",
+   "options": [
+    "30",
+    "60",
+    "90",
+    "120"
+   ],
+   "answer": "A",
+   "solution": "30 chia hết cho 30 nên 30 là ước của 30.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-005-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số tự nhiên nào sau đây chia cho 3 dư 2?",
+   "options": [
+    "7",
+    "12",
+    "11",
+    "15"
+   ],
+   "answer": "C",
+   "solution": "Ta có $11 = 3 \\cdot 3 + 2$, nên 11 chia cho 3 dư 2.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-005-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Thứ tự thực hiện phép tính nào sau đây là đúng đối với biểu thức có dấu ngoặc?",
+   "options": [
+    "$\\left\\{ \\right\\} \\to \\left[ \\right] \\to ( )$",
+    "$\\left[ \\right] \\to ( ) \\to \\left\\{ \\right\\}$",
+    "$( ) \\to \\left[ \\right] \\to \\left\\{ \\right\\}$",
+    "$\\left[ \\right] \\to \\left\\{ \\right\\} \\to ( )$"
+   ],
+   "answer": "C",
+   "solution": "Thứ tự thực hiện phép tính là $( ) \\to \\left[ \\right] \\to \\left\\{ \\right\\}$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-005-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho số $\\overline{42*}$. Có thể thay $*$ bởi chữ số nào để $\\overline{42*}$ chia hết cho cả 2 và 3.",
+   "options": [
+    "1",
+    "6",
+    "7",
+    "4"
+   ],
+   "answer": "B",
+   "solution": "Để $\\overline{42*}$ chia hết cho 2 thì $*$ phải là số chẵn (0, 2, 4, 6, 8). Để $\\overline{42*}$ chia hết cho 3 thì tổng các chữ số $4+2+* = 6+*$ phải chia hết cho 3. Nếu $*=6$ thì $6+6=12$ chia hết cho 3. Vậy $*=6$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "apycpt",
+   "anchor": "apycpt-007-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số tối giản",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số tối giản của phân số $\\dfrac{40}{25}$ là:",
+   "options": [
+    "$\\dfrac{32}{20}$",
+    "$\\dfrac{24}{15}$",
+    "$\\dfrac{16}{10}$",
+    "$\\dfrac{8}{5}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{40}{25} = \\dfrac{40 : 5}{25 : 5} = \\dfrac{8}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "apycpt",
+   "anchor": "apycpt-007-16",
+   "type": "tl",
+   "title": "Bài 4a",
+   "lesson": "g6/line-segments",
+   "skill": "Độ dài đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên tia Ox, lấy hai điểm A và B sao cho OA = 7cm và OB = 3cm.\n\na) Tính độ dài đoạn thẳng AB?",
+   "options": [],
+   "answer": "4 cm",
+   "solution": "Vì điểm B nằm giữa hai điểm O và A nên ta có:\n$OB + BA = OA$\n$3 + BA = 7$\n$BA = 7 - 3 = 4$ (cm).\nVậy AB = 4 cm.",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Quy tắc dấu ngoặc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu thức $a-(b+c-d)$ sau khi bỏ dấu ngoặc là:",
+   "options": [
+    "$a-b+c+d$",
+    "$a-b-c+d$",
+    "$a-b+c-d$",
+    "$a-b-c-d$"
+   ],
+   "answer": "B",
+   "solution": "Khi bỏ dấu ngoặc có dấu trừ đằng trước, ta đổi dấu các số hạng bên trong: $a-(b+c-d) = a-b-c+d$.",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nam đi mua 1 món đồ. Nam đưa cho nhân viên 50000 đồng, nhân viên đưa trả Nam 20000 đồng, Nam trả lại nhân viên 2000 đồng. Hỏi món đồ có giá trị bao nhiêu tiền?",
+   "options": [
+    "72000 đồng",
+    "48000 đồng",
+    "32000 đồng",
+    "28000 đồng"
+   ],
+   "answer": "C",
+   "solution": "Số tiền Nam thực trả cho món đồ là: $50000 - 20000 + 2000 = 32000$ (đồng).",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Chu vi hình tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tam giác đều có cạnh dài 5cm thì có chu vi là",
+   "options": [
+    "20cm",
+    "25cm",
+    "10cm",
+    "15cm"
+   ],
+   "answer": "D",
+   "solution": "Chu vi tam giác đều là: $5 \\times 3 = 15$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình chữ nhật có chu vi là 100cm, chiều rộng là 5cm. Chiều dài là",
+   "options": [
+    "20 cm",
+    "95 cm",
+    "45 cm",
+    "40 cm"
+   ],
+   "answer": "C",
+   "solution": "Nửa chu vi hình chữ nhật là: $100 : 2 = 50$ (cm). Chiều dài là: $50 - 5 = 45$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số chia hết cho 2; 3 và 5 là:",
+   "options": [
+    "500",
+    "492",
+    "645",
+    "240"
+   ],
+   "answer": "D",
+   "solution": "Số chia hết cho 2 và 5 phải có tận cùng là 0. Trong các đáp án, chỉ có 500 và 240 thỏa mãn. Số chia hết cho 3 phải có tổng các chữ số chia hết cho 3. Số 500 có tổng là 5 (không chia hết cho 3). Số 240 có tổng là 6 (chia hết cho 3). Vậy 240 là số cần tìm.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tổng các số nguyên",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tổng các số nguyên x thỏa mãn -6 < x < 5 là:",
+   "options": [
+    "0",
+    "-6",
+    "-5",
+    "5"
+   ],
+   "answer": "C",
+   "solution": "Các số nguyên x thỏa mãn -6 < x < 5 là: -5; -4; -3; -2; -1; 0; 1; 2; 3; 4. Tổng là: (-5) + (-4 + 4) + (-3 + 3) + (-2 + 2) + (-1 + 1) + 0 = -5.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng của hình tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình tròn có bao nhiêu trục đối xứng?",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "Vô số"
+   ],
+   "answer": "D",
+   "solution": "Hình tròn có vô số trục đối xứng (mọi đường thẳng đi qua tâm đều là trục đối xứng).",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số tự nhiên nào sau đây chia hết cho 9?",
+   "options": [
+    "1930",
+    "1945",
+    "1975",
+    "2025"
+   ],
+   "answer": "D",
+   "solution": "Số 2025 có tổng các chữ số là $2+0+2+5=9$, chia hết cho 9 nên 2025 chia hết cho 9.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Ước và bội",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số tự nhiên nào sau đây là ước của 12?",
+   "options": [
+    "0",
+    "4",
+    "5",
+    "10"
+   ],
+   "answer": "B",
+   "solution": "Trong các số đã cho, chỉ có 4 là ước của 12.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình nào trong các hình sau có 2 cạnh đối song song và 2 đường chéo bằng nhau?",
+   "options": [
+    "Hình bình hành.",
+    "Hình thang cân.",
+    "Hình thoi.",
+    "Hình tam giác đều."
+   ],
+   "answer": "B",
+   "solution": "Hình thang cân có hai cạnh đáy song song và hai đường chéo bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một trường Trung học cơ sở có 320 học sinh đi tham quan. Nhà trường cần thuê ít nhất bao nhiêu xe ô tô 45 chỗ ngồi để đủ chỗ cho tất cả học sinh?",
+   "options": [],
+   "answer": "8",
+   "solution": "Ta có 320 : 45 ≈ 7,11. Vậy cần ít nhất 8 xe để đủ chỗ cho 320 học sinh.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình chữ nhật có diện tích là 220 cm² và có chiều dài là 22 cm. Tính độ dài chiều rộng của hình chữ nhật (đơn vị: cm).",
+   "options": [],
+   "answer": "10",
+   "solution": "Chiều rộng hình chữ nhật là: 220 : 22 = 10 (cm).",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-27",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số tự nhiên nào sau đây chia hết cho 3?",
+   "options": [
+    "1930",
+    "1945",
+    "1975",
+    "2025"
+   ],
+   "answer": "D",
+   "solution": "Số 2025 có tổng các chữ số là $2+0+2+5=9$, chia hết cho 3.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-31",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Ước và bội",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số tự nhiên nào sau đây là ước của 10?",
+   "options": [
+    "0",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": "B",
+   "solution": "Trong các số đã cho, chỉ có 5 là ước của 10.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-37",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Thứ tự trong tập hợp số tự nhiên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu số tự nhiên n thỏa mãn 1 < n ≤ 9?",
+   "options": [],
+   "answer": "8",
+   "solution": "Các số tự nhiên n thỏa mãn 1 < n ≤ 9 là: 2, 3, 4, 5, 6, 7, 8, 9. Có tất cả 8 số.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-39",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình chữ nhật có diện tích là 120 cm² và có chiều dài là 12 cm. Tính độ dài chiều rộng của hình chữ nhật (đơn vị: cm).",
+   "options": [],
+   "answer": "10",
+   "solution": "Chiều rộng hình chữ nhật là: 120 : 12 = 10 (cm).",
+   "variant": false
   }
  ]
 }
