@@ -815,6 +815,36 @@
    "grade": 9,
    "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I MÔN: TOÁN 9 – NĂM HỌC 2025-2026 – TRƯỜNG THCS QUANG TRUNG",
    "href": ""
+  },
+  "2hnp4h": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì 1 môn Toán lớp 10 năm học 2025-2026 trường THPT Nguyễn Huệ"
+  },
+  "2powvx": {
+   "grade": 0,
+   "href": "",
+   "title": "KỲ KIỂM TRA HỌC KỲ II LỚP 10 - GDTHPT"
+  },
+  "4giuk3": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA CUỐI HỌC KÌ I - NĂM HỌC 2025 - 2026 MÔN TOÁN - LỚP 10 – TRƯỜNG THPT NGUYỄN HIỀN – DUY XUYÊN"
+  },
+  "2hyajf": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 7 - TRƯỜNG TH&THCS QUANG HANH – UBND PHƯỜNG QUANG HANH - TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "25xzp5": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề khảo sát chất lượng học kì I năm học 2025-2026 môn Toán lớp 8 – Trường THCS Hòa Hậu, UBND Xã Nam Lý"
+  },
+  "4mza5p": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II MÔN TOÁN 8 NĂM HỌC 2025 - 2026 – UBND PHƯỜNG PHÚ THẠNH TRƯỜNG THCS HÙNG VƯƠNG"
   }
  },
  "questions": [
@@ -76046,6 +76076,1164 @@
    "options": [],
    "answer": "$y\\in\\{-2,0,1,4,6\\}$",
    "solution": "Trên miền xác định, $A=\\dfrac{-24}{y^2-9}\\cdot\\dfrac{y^2-9}{12-6y}=\\dfrac{4}{y-2}$. Để thương nguyên, cần và đủ $y-2\\in\\{-4,-2,-1,1,2,4\\}$. Loại $y=3$ do mẫu ban đầu bằng không, còn $y\\in\\{-2,0,1,4,6\\}$.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g10/vector-basics",
+   "skill": "Vectơ trong tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác đều $ABC$ cạnh $a$. Mệnh đề nào đúng?",
+   "options": [
+    "$|\\overrightarrow{AB}|=a$",
+    "$\\overrightarrow{AB},\\overrightarrow{BC}$ cùng hướng",
+    "$|\\overrightarrow{AC}|=\\overrightarrow{BC}$",
+    "$\\overrightarrow{AC}=a$"
+   ],
+   "answer": "A",
+   "solution": "Độ dài vectơ $\\overrightarrow{AB}$ là độ dài cạnh $AB=a$. Các vectơ ở B khác phương. C và D đánh đồng một số với một vectơ.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tập hợp rỗng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các tập hợp sau, tập hợp nào là tập hợp rỗng?",
+   "options": [
+    "$\\{x \\in \\mathbb{Z} \\mid 7x^2 - 8x + 1 = 0\\}$.",
+    "$\\{x \\in \\mathbb{Z} \\mid |x| < 1\\}$.",
+    "$\\{x \\in \\mathbb{R} \\mid x^2 - 5x + 4 = 0\\}$.",
+    "$\\{x \\in \\mathbb{Q} \\mid x^2 - 6x + 4 = 0\\}$."
+   ],
+   "answer": "D",
+   "solution": "A: phương trình có nghiệm $x=\\dfrac{1}{7}$ hoặc $x=1$. B: số 0 thỏa mãn. C: phương trình có nghiệm $x=1$ hoặc $x=4$. D: $\\Delta=20$ dương, không là số chính phương nên hai nghiệm thực đều vô tỉ. Do đó chỉ tập ở phương án D rỗng.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điểm $P(3;-2)$ thuộc miền nghiệm của bất phương trình nào?",
+   "options": [
+    "$2x+7y>1$",
+    "$x+5y\\ge3$",
+    "$4x+2y<7$",
+    "$x-5y\\ge3$"
+   ],
+   "answer": "D",
+   "solution": "Thay $(3;-2)$ vào các vế trái lần lượt được $-8,-7,8,13$. Chỉ $13\\ge3$ đúng.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2\\sqrt{x} + 3y < 5$.",
+    "$x - 2xy \\leq 3$.",
+    "$\\dfrac{x}{3} + y \\ge 1$.",
+    "$x^2 + y > 1$."
+   ],
+   "answer": "C",
+   "solution": "Bất phương trình bậc nhất hai ẩn có dạng tổng quát là $ax + by \\le c$ (hoặc $<, >, \\ge$). Do đó $\\dfrac{x}{3} + y \\ge 1$ là bất phương trình bậc nhất hai ẩn.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Phép hợp của hai tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hai tập hợp $A = \\{-4; -3; 0; 1; 2\\}$; $B = \\{-3; -2; 1; 4\\}$. Tập $A \\cup B$ có kết quả là",
+   "options": [
+    "$\\{-4; -3; -2; 0; 1; 2; 4\\}$.",
+    "$\\{-3; 1\\}$.",
+    "$\\{-4; -2; 0; 2; 4\\}$.",
+    "$\\{-3; 1; 4\\}$."
+   ],
+   "answer": "A",
+   "solution": "Ta có $A \\cup B = \\{-4; -3; -2; 0; 1; 2; 4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g10/statements",
+   "skill": "Mệnh đề phủ định",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mệnh đề phủ định của mệnh đề $P: \"\\forall x \\in \\mathbb{R}, x^2 > x$\" là",
+   "options": [
+    "$\\bar{P}: \"\\forall x \\in \\mathbb{R}, x^2 \\le x$\".",
+    "$\\bar{P}: \"\\exists x \\in \\mathbb{R}, x^2 < x$\".",
+    "$\\bar{P}: \"\\exists x \\in \\mathbb{R}, x^2 \\le x$\".",
+    "$\\bar{P}: \"\\exists x \\in \\mathbb{R}, x^2 > x$\"."
+   ],
+   "answer": "C",
+   "solution": "Phủ định của mệnh đề với mọi $\\forall$ là tồn tại $\\exists$, và phủ định của bất đẳng thức $>$ là $\\le$. Do đó $\\bar{P}: \"\\exists x \\in \\mathbb{R}, x^2 \\le x$\".",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/triangle-relations",
+   "skill": "Định lý sin",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $\\widehat{B} = 60^\\circ, AC = 3$. Tính bán kính đường tròn ngoại tiếp tam giác $ABC$.",
+   "options": [
+    "$\\dfrac{1}{\\sqrt{3}}$",
+    "$2\\sqrt{3}$",
+    "$3$",
+    "$\\sqrt{3}$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng định lý sin trong tam giác $ABC$:\n$$\\dfrac{AC}{\\sin B} = 2R \\implies R = \\dfrac{AC}{2 \\sin B} = \\dfrac{3}{2 \\sin 60^\\circ} = \\dfrac{3}{2 \\cdot \\dfrac{\\sqrt{3}}{2}} = \\dfrac{3}{\\sqrt{3}} = \\sqrt{3}.$$",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-13",
+   "type": "tf",
+   "title": "Câu 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Các phép toán trên tập hợp",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho $A=(-3;+\\infty)$, $B=\\{x\\in\\mathbb R\\mid-7\\le x\\le20\\}$, $C=\\{x\\in\\mathbb R\\mid x\\le10\\}$ và tập khác rỗng $D=(4m-2;3m+4)$. Xét tính đúng sai của các mệnh đề.",
+   "options": [
+    "$A \\cap B = [-3; 20]$",
+    "$A \\cup B = [-7; +\\infty)$",
+    "Tập $A \\cap C$ chứa đúng 12 số nguyên",
+    "Tập hợp tất cả các giá trị của $m$ để $D \\subset A \\setminus C$ là $m \\ge 3$"
+   ],
+   "answer": "FTFF",
+   "solution": "a) Sai. $A\\cap B=(-3;20]$, không chứa $-3$.\nb) Đúng. Hai khoảng phủ từ $-7$ đến $+\\infty$.\nc) Sai. $A\\cap C=(-3;10]$ chứa 13 số nguyên từ $-2$ đến 10.\nd) Sai. Điều kiện $D\\ne\\varnothing$ cho $m<6$. Để $D\\subset A\\setminus C=(10;+\\infty)$ cần và đủ $4m-2\\ge10$, do đầu trái của $D$ là đầu mở. Tập tham số là $[3;6)$, không phải $[3;+\\infty)$.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g10/triangle-relations",
+   "skill": "Hệ thức lượng trong tam giác",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $AB = 5, BC = 4, AC = 7$. Gọi $R$ là bán kính đường tròn ngoại tiếp tam giác $ABC$. Khi đó, xét tính đúng sai của các mệnh đề sau:",
+   "options": [
+    "$\\cos A = \\dfrac{AB^2 + BC^2 - AC^2}{2AB \\cdot AC}$.",
+    "Diện tích tam giác $ABC$ bằng $4\\sqrt{6}$.",
+    "Góc $\\widehat{A}$ là góc nhọn.",
+    "$R(\\sin B + \\sin C) = 6$"
+   ],
+   "answer": "FTTT",
+   "solution": "a) Sai. $\\cos A=(AB^2+AC^2-BC^2)/(2AB\\cdot AC)=29/35$, khác giá trị ở đề.\nb) Đúng. Nửa chu vi là 8, theo công thức Heron, $S=\\sqrt{8\\cdot3\\cdot4\\cdot1}=4\\sqrt6$.\nc) Đúng vì $\\cos A>0$.\nd) Đúng. Theo định lí sin, $R(\\sin B+\\sin C)=(AC+AB)/2=6$.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Hiệu của hai tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tập hợp $A = \\{1; 2; 4; 6; 8; 9\\}$, $B = \\{2; 3; 4; 7; 9; 12\\}$. Xác định số phần tử của $B \\setminus A$.",
+   "options": [],
+   "answer": "3",
+   "solution": "Ta có $B \\setminus A$ là tập hợp gồm các phần tử thuộc $B$ nhưng không thuộc $A$.\nCác phần tử đó là: $3, 7, 12$.\nVậy số phần tử của $B \\setminus A$ là $3$.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Ứng dụng bất phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn An mang $200000$ đồng đi nhà sách để mua một số quyển tập và bút. Biết rằng giá một quyển tập là $9000$ đồng và giá một cây bút là $6000$ đồng. Bạn An có thể mua được tối đa bao nhiêu chiếc bút nếu bạn cần mua $16$ quyển tập.",
+   "options": [],
+   "answer": "9",
+   "solution": "Mua 16 quyển tập hết 144000 đồng. Số tiền còn lại là 200000 − 144000 = 56000 đồng. Chia cho 6000 được 9, dư 2000 đồng, nên mua tối đa 9 bút.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-18",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g10/triangle-relations",
+   "skill": "Định lý côsin",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $AB = 5, AC = 2, \\widehat{BAC} = 120^\\circ$. Tính $BC^2$.",
+   "options": [],
+   "answer": "39",
+   "solution": "Áp dụng định lý côsin trong tam giác $ABC$, ta có:\n$BC^2 = AB^2 + AC^2 - 2AB \\cdot AC \\cdot \\cos A$\n$BC^2 = 5^2 + 2^2 - 2 \\cdot 5 \\cdot 2 \\cdot \\cos 120^\\circ$\n$BC^2 = 25 + 4 - 20 \\cdot \\left(-\\dfrac{1}{2}\\right) = 29 + 10 = 39$.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-19",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Tập con và phép toán tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "a) Liệt kê các tập con có hai phần tử của $M=\\{4;5;6;7;8\\}$. b) Cho $A=(-2;7]$, $B=(3;10]$. Tìm $A\\setminus B$ và $A\\cap B$.",
+   "options": [],
+   "answer": "a) 10 tập con. b) $(-2;3]$ và $(3;7]$.",
+   "solution": "a) Ghép lần lượt mỗi số với một số lớn hơn. Các tập con là $\\{4;5\\},\\{4;6\\},\\{4;7\\},\\{4;8\\},\\{5;6\\},\\{5;7\\},\\{5;8\\},\\{6;7\\},\\{6;8\\},\\{7;8\\}$. Có $4+3+2+1=10$ tập.\nb) Điểm 3 thuộc $A$ nhưng không thuộc $B$, điểm 7 thuộc cả hai. Do đó $A\\setminus B=(-2;3]$ và $A\\cap B=(3;7]$.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-20",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Biểu diễn miền nghiệm bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu diễn miền nghiệm của bất phương trình: $x - 3y > 6$.",
+   "options": [],
+   "answer": "Nửa mặt phẳng không chứa gốc tọa độ có bờ $x-3y=6$, không kể đường bờ.",
+   "solution": "Kẻ đường thẳng nét đứt $x-3y=6$ qua $(6;0)$ và $(0;-2)$. Thay $O(0;0)$ vào bất phương trình được $0>6$, mệnh đề sai. Vì bất phương trình nghiêm ngặt, miền nghiệm là nửa mặt phẳng không chứa $O$, không lấy đường bờ.",
+   "variant": false
+  },
+  {
+   "code": "2hnp4h",
+   "anchor": "2hnp4h-001-22",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Phép hợp của các đoạn",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho hai tập hợp $A = [3m - 2; 3m + 3]$ và $B = [4m + 1; 4m + 6]$ (với $m$ là tham số thực). Tìm tất cả các giá trị của $m$ để $A \\cup B$ là một đoạn có độ dài bằng $7$.",
+   "options": [],
+   "answer": "$m=-5$ hoặc $m=-1$",
+   "solution": "Hai đoạn có cùng độ dài 5. Để hợp là một đoạn dài 7, khoảng cách hai đầu trái phải bằng 7 − 5 = 2. Giải $|(3m-2)-(4m+1)|=2$ được $m=-5$ hoặc $m=-1$. Cả hai thỏa vì 2 không vượt quá 5, nên hai đoạn giao nhau.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g10/sign-of-quadratic",
+   "skill": "Dấu tam thức bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam thức bậc hai $f(x) = -2x^2 + 5x - 3$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$f(x) > 0$ khi $x \\in \\left(1; \\dfrac{3}{2}\\right)$.",
+    "$f(x) > 0$ khi $x \\in \\left(\\dfrac{3}{2}; +\\infty\\right)$.",
+    "$f(x) > 0$ khi $x \\in (-\\infty; 1)$.",
+    "$f(x) > 0$ khi $x \\in \\mathbb{R}$."
+   ],
+   "answer": "A",
+   "solution": "Tam thức $f(x) = -2x^2 + 5x - 3$ có hai nghiệm phân biệt $x = 1$ và $x = \\dfrac{3}{2}$. Hệ số $a = -2 < 0$. Do đó $f(x) > 0$ khi $x \\in \\left(1; \\dfrac{3}{2}\\right)$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g10/functions",
+   "skill": "Tập xác định của hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm tập xác định $D$ của hàm số $y = \\sqrt{x + 5}$.",
+   "options": [
+    "$D = [0; +\\infty)$.",
+    "$D = \\mathbb{R}$.",
+    "$D = [-5; +\\infty)$.",
+    "$D = (5; +\\infty)$."
+   ],
+   "answer": "C",
+   "solution": "Hàm số xác định khi $x + 5 \\ge 0 \\Leftrightarrow x \\ge -5$. Vậy $D = [-5; +\\infty)$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g10/conic-sections",
+   "skill": "Ba đường conic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tọa độ các tiêu điểm của hypebol $(H): \\dfrac{x^2}{5} - \\dfrac{y^2}{4} = 1$ là",
+   "options": [
+    "$F_1 = (0; -9); F_2 = (0; 9)$.",
+    "$F_1 = (-3; 0); F_2 = (3; 0)$.",
+    "$F_1 = (-1; 0); F_2 = (1; 0)$.",
+    "$F_1 = (0; -\\sqrt{2}); F_2 = (0; \\sqrt{2})$."
+   ],
+   "answer": "B",
+   "solution": "Ta có $a^2 = 5$, $b^2 = 4 \\Rightarrow c^2 = a^2 + b^2 = 9 \\Rightarrow c = 3$. Vậy tọa độ các tiêu điểm là $F_1(-3; 0)$ và $F_2(3; 0)$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g10/conic-sections",
+   "skill": "Ba đường conic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tiêu cự của elip $(E): \\dfrac{x^2}{12} + \\dfrac{y^2}{11} = 1$ là",
+   "options": [
+    "$11$.",
+    "$12$.",
+    "$2$.",
+    "$1$."
+   ],
+   "answer": "C",
+   "solution": "Ta có $a^2 = 12$, $b^2 = 11 \\Rightarrow c^2 = a^2 - b^2 = 1 \\Rightarrow c = 1$. Tiêu cự của elip là $2c = 2$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g10/equations-reducible-quadratic",
+   "skill": "Phương trình quy về phương trình bậc hai",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tổng các nghiệm của phương trình $2x + 3 + 2\\sqrt{2x^2 + x + 3} = 5$ là",
+   "options": [
+    "$-3$.",
+    "$2$.",
+    "$6$.",
+    "$-2$."
+   ],
+   "answer": "A",
+   "solution": "Phương trình tương đương với $2\\sqrt{2x^2 + x + 3} = 2 - 2x \\Leftrightarrow \\sqrt{2x^2 + x + 3} = 1 - x$.\nĐiều kiện $1 - x \\ge 0 \\Leftrightarrow x \\le 1$.\nBình phương hai vế ta được: $2x^2 + x + 3 = (1 - x)^2 \\Leftrightarrow 2x^2 + x + 3 = 1 - 2x + x^2 \\Leftrightarrow x^2 + 3x + 2 = 0 \\Leftrightarrow \\begin{cases} x = -1 \\\\ x = -2 \\end{cases}$.\nCả hai nghiệm đều thỏa mãn điều kiện $x \\le 1$. Tổng các nghiệm là $(-1) + (-2) = -3$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/equations-reducible-quadratic",
+   "skill": "Phương trình quy về phương trình bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nghiệm của phương trình $\\sqrt{2x^2 - 2x + 1} = x$ là",
+   "options": [
+    "$x = 2$.",
+    "$x = -1$.",
+    "$x = 1$.",
+    "$x = 0$."
+   ],
+   "answer": "C",
+   "solution": "Bình phương hai vế được $2x^2-2x+1=(x)^2$. Giải phương trình bậc hai với $\\Delta=0$, được $x=1$. Với $x=1$, ta có $x=1$ không âm và hai vế ban đầu bằng nhau, nhận.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g10/equations-reducible-quadratic",
+   "skill": "Phương trình quy về phương trình bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình $\\sqrt{2x^2 - 3x} = \\sqrt{x^2 - 2}$ có nghiệm là",
+   "options": [
+    "$x = 2$.",
+    "$x = 3$.",
+    "$x = 1$.",
+    "$x = 1$ hoặc $x = 2$."
+   ],
+   "answer": "A",
+   "solution": "Bình phương hai vế được $2x^2-3x=x^2-2$. Giải phương trình bậc hai với $\\Delta=1$, được $x=1$ hoặc $x=2$. Với $x=1$, ta có $x^2-2=-1$ âm, loại. Với $x=2$, ta có $x^2-2=2$ không âm và hai vế ban đầu bằng nhau, nhận.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/functions",
+   "skill": "Tập xác định của hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm tập xác định $D$ của hàm số $y = \\dfrac{4x - 3}{2x - 1}$.",
+   "options": [
+    "$D = [2; +\\infty)$.",
+    "$D = \\mathbb{R} \\setminus \\left\\{\\dfrac{1}{2}\\right\\}$.",
+    "$D = \\left(\\dfrac{1}{2}; +\\infty\\right)$.",
+    "$D = \\mathbb{R}$."
+   ],
+   "answer": "B",
+   "solution": "Hàm số xác định khi $2x - 1 \\neq 0 \\Leftrightarrow x \\neq \\dfrac{1}{2}$. Vậy $D = \\mathbb{R} \\setminus \\left\\{\\dfrac{1}{2}\\right\\}$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g10/quadratic-function",
+   "skill": "Ứng dụng hàm số bậc hai",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một cửa hàng buôn giày nhập một đôi với giá là $30$ USD. Cửa hàng ước tính rằng nếu đôi giày được bán với giá $x$ USD thì mỗi tháng khách hàng sẽ mua $(90 - x)$ đôi. Hỏi cửa hàng bán một đôi giày giá bao nhiêu thì thu được nhiều lãi nhất?",
+   "options": [
+    "$120$ USD.",
+    "$90$ USD.",
+    "$30$ USD.",
+    "$60$ USD."
+   ],
+   "answer": "D",
+   "solution": "Tiền lãi thu được khi bán một đôi giày là $(x - 30)$ USD.\nTổng số tiền lãi thu được trong một tháng là $f(x) = (x - 30)(90 - x) = -x^2 + 120x - 2700$.\nĐây là một hàm số bậc hai có đồ thị là một parabol hướng bề lõm xuống dưới. Hoành độ đỉnh là $x = \\dfrac{-120}{2(-1)} = 60$.\nVậy cửa hàng bán một đôi giày với giá $60$ USD thì thu được nhiều lãi nhất.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g10/circles",
+   "skill": "Đường tròn trong mặt phẳng tọa độ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm tất cả giá trị của tham số $m$ để phương trình $x^2 + y^2 + 2mx - 6y + 2m = 0$ là phương trình đường tròn và có bán kính nhỏ nhất.",
+   "options": [
+    "$m = -2$.",
+    "$m = 1$.",
+    "$m = \\dfrac{1}{2}$.",
+    "$m = 2$."
+   ],
+   "answer": "B",
+   "solution": "$(x+m)^2+(y-3)^2=m^2-2m+9=(m-1)^2+8\\ge8>0$.\n$R_{\\min}=\\sqrt8\\Longleftrightarrow m=1$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/quadratic-function",
+   "skill": "Hàm số bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = x^2 - 2x - 2$ có đồ thị $(P)$. Tọa độ đỉnh của $(P)$ là",
+   "options": [
+    "$(2; -2)$.",
+    "$(1; -3)$.",
+    "$(1; -2)$.",
+    "$(0; -2)$."
+   ],
+   "answer": "B",
+   "solution": "Hoành độ đỉnh $x_I = \\dfrac{-(-2)}{2 \\cdot 1} = 1$.\nTung độ đỉnh $y_I = 1^2 - 2(1) - 2 = -3$.\nVậy tọa độ đỉnh là $(1; -3)$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g10/conic-sections",
+   "skill": "Ba đường conic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho parabol $(P)$ có phương trình $y^2 = 4x$. Tọa độ tiêu điểm của parabol $(P)$ là",
+   "options": [
+    "$F(-1; 0)$.",
+    "$F(0; 1)$.",
+    "$F(0; -1)$.",
+    "$F(1; 0)$."
+   ],
+   "answer": "D",
+   "solution": "Parabol $y^2 = 2px$ với $2p = 4 \\Rightarrow p = 2$. Tiêu điểm của parabol là $F\\left(\\dfrac{p}{2}; 0\\right) = (1; 0)$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g10/circles",
+   "skill": "Phương trình đường tròn",
+   "levels": [
+    "TH",
+    "TH",
+    "VD",
+    "VD"
+   ],
+   "prompt": "Trong mặt phẳng với hệ trục tọa độ $Oxy$, cho các điểm $M(2; -1)$, $N(-1; 2)$ và $P(3; 0)$.",
+   "options": [
+    "Nếu đường tròn có tâm là điểm $M$ và có đường kính bằng $3$ thì đường tròn có phương trình là $(x - 2)^2 + (y + 1)^2 = 9$.",
+    "Đường tròn $(x + 1)^2 + (y - 2)^2 = 16$ có tâm là điểm $N$ và có bán kính bằng $4$.",
+    "Nếu đường tròn có tâm là điểm $P$ và có đường kính bằng độ dài đoạn $MN$ thì đường tròn có phương trình là $(x - 3)^2 + y^2 = 6$.",
+    "Nếu đường tròn có đường kính là đoạn $NP$ thì đường tròn có phương trình là $(x - 1)^2 + (y - 1)^2 = 5$."
+   ],
+   "answer": "FTFT",
+   "solution": "a) Tâm $M(2; -1)$, đường kính bằng $3 \\implies$ bán kính $R = \\dfrac{3}{2}$. Phương trình là $(x - 2)^2 + (y + 1)^2 = \\dfrac{9}{4}$. Phát biểu ghi bằng $9$ là Sai.\nb) Đường tròn $(x + 1)^2 + (y - 2)^2 = 16$ có tâm $N(-1; 2)$ và bán kính $R = \\sqrt{16} = 4$. (Đúng)\nc) Đoạn $MN = \\sqrt{(-1 - 2)^2 + (2 - (-1))^2} = \\sqrt{9 + 9} = \\sqrt{18} = 3\\sqrt{2}$. Đường kính bằng $3\\sqrt{2} \\implies R = \\dfrac{3\\sqrt{2}}{2} \\implies R^2 = \\dfrac{9}{2} = 4{,}5$. Phương trình là $(x - 3)^2 + y^2 = 4{,}5 \\neq 6$. (Sai)\nd) Tọa độ trung điểm $I$ của $NP$ là $\\left(\\dfrac{-1 + 3}{2}; \\dfrac{2 + 0}{2}\\right) = (1; 1)$. Độ dài $NP = \\sqrt{(3 - (-1))^2 + (0 - 2)^2} = \\sqrt{16 + 4} = \\sqrt{20}$. Bán kính $R = \\dfrac{NP}{2} = \\sqrt{5} \\implies R^2 = 5$. Phương trình là $(x - 1)^2 + (y - 1)^2 = 5$. (Đúng)",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-15",
+   "type": "tf",
+   "title": "Câu 3",
+   "lesson": "g10/sign-of-quadratic",
+   "skill": "Dấu của tam thức bậc hai",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "VD"
+   ],
+   "prompt": "Cho tam thức bậc hai $f(x) = x^2 - (m + 2)x + 8m + 1$ với $m \\in \\mathbb{R}$.",
+   "options": [
+    "Khi $m=0$ thì $f(x)=x^2-x+1$.",
+    "Khi $m = 0$, phương trình $f(x) = 0$ có một nghiệm kép.",
+    "Khi $m = 0$ thì $f(x) > 0, \\forall x \\in \\mathbb{R}$.",
+    "Để $f(x)$ đổi dấu $2$ lần thì $m < 0$ hoặc $m > 28$."
+   ],
+   "answer": "FTFT",
+   "solution": "a) Sai. Thay $m=0$ được $x^2-2x+1=(x-1)^2$, khác biểu thức đã cho. b) Đúng vì nghiệm kép là 1. c) Sai vì $f(1)=0$ khi $m=0$. d) Đúng vì $\\Delta=(m+2)^2-4(8m+1)=m(m-28)>0$ khi và chỉ khi $m<0$ hoặc $m>28$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-16",
+   "type": "tf",
+   "title": "Câu 4",
+   "lesson": "g10/quadratic-function",
+   "skill": "Ứng dụng hàm số bậc hai",
+   "levels": [
+    "NB",
+    "TH",
+    "VD",
+    "VD"
+   ],
+   "prompt": "Quỹ đạo của một vật được ném lên từ gốc $O$ (được chọn là điểm ném) trong mặt phẳng tọa độ $Oxy$ là một parabol có phương trình $y = \\dfrac{-1}{200}x^2 + x$, trong đó $x$ (mét) là khoảng cách theo phương ngang trên mặt đất từ vị trí của vật đến gốc $O$, $y$ (mét) là độ cao của vật so với mặt đất.",
+   "options": [
+    "$y(0) = 0$.",
+    "Đồ thị hàm số cắt trục $Ox$ tại các điểm $O(0; 0), M(0; 200)$.",
+    "Độ cao lớn nhất của vật trong quá trình bay là $3m$.",
+    "Khoảng cách từ điểm chạm đất sau khi bay của vật đến gốc $O$ được gọi là tầm xa của quỹ đạo. Tầm xa bằng $200m$."
+   ],
+   "answer": "TFFT",
+   "solution": "a) Thế $x=0$ được $y=0$.\n\nb) Giải $x(-\\dfrac{1}{200}x+1)=0$ cho hai giao điểm $(0;0)$ và $(200;0)$.\n\nc) Parabol quay xuống có đỉnh tại $x=100$, độ cao lớn nhất là $50$ m.\n\nd) Vật trở lại mặt đất ở $x=200$, nên tầm xa là $200$ m.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-18",
+   "type": "tl",
+   "title": "Câu 2",
+   "lesson": "g10/equations-reducible-quadratic",
+   "skill": "Giải phương trình vô tỷ",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giải phương trình $\\sqrt{2x^2 - 2} = x + 1$.",
+   "options": [],
+   "answer": "$x=-1$ hoặc $x=3$",
+   "solution": "Bình phương hai vế được $2x^2-2=(x+1)^2$. Giải phương trình bậc hai với $\\Delta=16$, được $x=-1$ hoặc $x=3$. Với $x=-1$, ta có $x+1=0$ không âm và hai vế ban đầu bằng nhau, nhận. Với $x=3$, ta có $x+1=4$ không âm và hai vế ban đầu bằng nhau, nhận. Vậy $x=-1$ hoặc $x=3$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-19",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g10/conic-sections",
+   "skill": "Ba đường conic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho elip có phương trình $\\dfrac{x^2}{25} + \\dfrac{y^2}{16} = 1$. Tìm tiêu điểm và tiêu cự của elip.",
+   "options": [],
+   "answer": "F1(-3;0), F2(3;0); tiêu cự 6",
+   "solution": "Ta có $a^2 = 25 \\Rightarrow a = 5$, $b^2 = 16 \\Rightarrow b = 4$.\nTa tính $c^2 = a^2 - b^2 = 25 - 16 = 9 \\Rightarrow c = 3$.\nTọa độ các tiêu điểm của elip là $F_1(-3; 0)$ và $F_2(3; 0)$.\nTiêu cự của elip là $2c = 6$.",
+   "variant": false
+  },
+  {
+   "code": "2powvx",
+   "anchor": "2powvx-001-20",
+   "type": "tl",
+   "title": "Câu 4a",
+   "lesson": "g10/quadratic-function",
+   "skill": "Xác định parabol",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Xác định parabol $(P): y = ax^2 - 2x + c$ biết rằng hoành độ đỉnh của $(P)$ bằng $-1$ và $(P)$ đi qua điểm $M(1; 3)$.",
+   "options": [],
+   "answer": "$y=-x^2-2x+6$",
+   "solution": "Hoành độ đỉnh của $(P)$ là $x_I = \\dfrac{-(-2)}{2a} = \\dfrac{1}{a}$.\nTheo đề bài, $x_I = -1 \\implies \\dfrac{1}{a} = -1 \\implies a = -1$.\nKhi đó phương trình parabol trở thành $y = -x^2 - 2x + c$.\nVì $(P)$ đi qua điểm $M(1; 3)$ nên ta có:\n$$3 = -(1)^2 - 2(1) + c \\implies 3 = -1 - 2 + c \\implies c = 6$$\nVậy parabol cần tìm là $y = -x^2 - 2x + 6$.",
+   "variant": false
+  },
+  {
+   "code": "4giuk3",
+   "anchor": "4giuk3-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Phép toán tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $A=\\{-1; 1; 5\\}$; $B=\\{0; 1; 3; 5; 6\\}$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$A \\cap B = \\{0; 3; 6\\}$",
+    "$A \\cap B = \\{-1; 0; 1; 3; 5; 6\\}$",
+    "$A \\cap B = \\{-1\\}$",
+    "$A \\cap B = \\{1; 5\\}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có các phần tử chung của hai tập hợp $A$ và $B$ là $1$ và $5$.\nSuy ra $A \\cap B = \\{1; 5\\}$.\nVậy khẳng định đúng là $A \\cap B = \\{1; 5\\}$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Nhận biết số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau đây, số nào không phải là số hữu tỉ?",
+   "options": [
+    "$1{,}35$",
+    "$\\dfrac{1}{3}$",
+    "$\\sqrt{6}$",
+    "$0$"
+   ],
+   "answer": "C",
+   "solution": "Ta có các số $1{,}35$; $\\dfrac{1}{3}$; $0$ là các số hữu tỉ. Số $\\sqrt{6}$ không phải là số hữu tỉ.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Tìm số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của $-0{,}3$ là",
+   "options": [
+    "$0{,}3$",
+    "$3$",
+    "$\\dfrac{1}{3}$",
+    "$-0{,}3$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $-0{,}3$ là $0{,}3$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số $45{,}147$ đến hàng phần trăm được kết quả là:",
+   "options": [
+    "$45{,}14$",
+    "$45{,}15$",
+    "$45{,}147$",
+    "$45{,}157$"
+   ],
+   "answer": "B",
+   "solution": "Làm tròn số $45{,}147$ đến hàng phần trăm (chữ số hàng phần nghìn là $7 \\ge 5$) ta được kết quả là $45{,}15$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $a$ thì",
+   "options": [
+    "$x = ay$",
+    "$y = ax$",
+    "$y = \\dfrac{a}{x}$",
+    "$x=ay^2$"
+   ],
+   "answer": "B",
+   "solution": "Nếu đại lượng $y$ tỉ lệ thuận với đại lượng $x$ theo hệ số tỉ lệ $a$ thì $y = ax$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết đại lượng $y$ tỉ lệ nghịch với đại lượng $x$, ta có",
+   "options": [
+    "$\\dfrac{x_1}{x_2} = \\dfrac{y_1}{y_3}$",
+    "$\\dfrac{x_1}{x_2} = \\dfrac{y_2}{y_1}$",
+    "$\\dfrac{x_1}{x_3} = \\dfrac{y_3}{y_4}$",
+    "$\\dfrac{x_1}{x_2} = \\dfrac{y_1}{y_2}$"
+   ],
+   "answer": "B",
+   "solution": "Vì đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ nên $x_1y_1 = x_2y_2$, suy ra $\\dfrac{x_1}{x_2} = \\dfrac{y_2}{y_1}$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi số đo ba cạnh của một tam giác là $a, b, c$ tỉ lệ với $2; 3; 4$. Ta có dãy tỉ số bằng nhau sau:",
+   "options": [
+    "$\\dfrac{a}{2} = \\dfrac{b}{4} = \\dfrac{c}{3}$",
+    "$\\dfrac{a}{3} = \\dfrac{b}{4} = \\dfrac{c}{2}$",
+    "$\\dfrac{a}{4} = \\dfrac{b}{2} = \\dfrac{c}{3}$",
+    "$\\dfrac{a}{2} = \\dfrac{b}{3} = \\dfrac{c}{4}$"
+   ],
+   "answer": "D",
+   "solution": "Vì số đo ba cạnh của một tam giác là $a, b, c$ tỉ lệ với $2; 3; 4$ nên ta có dãy tỉ số bằng nhau là $\\dfrac{a}{2} = \\dfrac{b}{3} = \\dfrac{c}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ đẳng thức $(-3{,}2)\\cdot4=(-5{,}12)\\cdot2{,}5$, lập được tỉ lệ thức nào sau đây?",
+   "options": [
+    "$\\dfrac{-3{,}2}{-5{,}12} = \\dfrac{2{,}5}{4}$",
+    "$\\dfrac{-5{,}12}{4} = \\dfrac{2{,}5}{-3{,}2}$",
+    "$\\dfrac{2{,}5}{-5{,}12} = \\dfrac{4}{-3{,}2}$",
+    "$\\dfrac{-5{,}12}{2{,}5} = \\dfrac{4}{-3{,}2}$"
+   ],
+   "answer": "A",
+   "solution": "$(-3{,}2)\\cdot4=(-5{,}12)\\cdot2{,}5=-12{,}8\\Rightarrow\\dfrac{-3{,}2}{-5{,}12}=\\dfrac{2{,}5}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Góc đối đỉnh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai góc đối đỉnh thì:",
+   "options": [
+    "Có số đo bằng nhau",
+    "Bù nhau",
+    "Kề bù",
+    "Kề nhau"
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất, hai góc đối đỉnh thì bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Dấu hiệu nhận biết hai đường thẳng song song",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn đáp án sai “Nếu một đường thẳng cắt hai đường thẳng song song thì…”",
+   "options": [
+    "Hai góc so le trong bằng nhau",
+    "Hai góc đồng vị bằng nhau",
+    "Hai góc trong cùng phía luôn bằng nhau",
+    "Hai góc so le ngoài bằng nhau"
+   ],
+   "answer": "C",
+   "solution": "Nếu một đường thẳng cắt hai đường thẳng song song thì hai góc trong cùng phía bù nhau chứ không bằng nhau. Do đó phát biểu C là sai.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Tia phân giác của một góc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $Om$ là tia phân giác của góc $xOy$, biết góc $\\widehat{xOm} = 50^\\circ$. Góc $\\widehat{mOy}$ có số đo là:",
+   "options": [
+    "$120^\\circ$",
+    "$25^\\circ$",
+    "$50^\\circ$",
+    "$100^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Vì $Om$ là tia phân giác của góc $xOy$ nên $\\widehat{mOy} = \\widehat{xOm} = 50^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Tiên đề Euclid",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điền vào chỗ trống từ còn thiếu: “Qua một điểm ở ngoài một đường thẳng, chỉ có …. Đường thẳng song song với đường thẳng đó”",
+   "options": [
+    "một",
+    "hai",
+    "ba",
+    "vô số"
+   ],
+   "answer": "A",
+   "solution": "Theo Tiên đề Euclid: Qua một điểm ở ngoài một đường thẳng, chỉ có một đường thẳng song song với đường thẳng đó.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-13",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị biểu thức:\na) $\\sqrt{0{,}16} - \\sqrt{0{,}49} + \\sqrt{0{,}04}$\nb) $2025^0 + |-1{,}6| + \\sqrt{1{,}96} - \\left(\\dfrac{1}{0{,}1}\\right)^3 \\cdot (0{,}3)^3$",
+   "options": [],
+   "answer": "a) $-\\dfrac{1}{10}$; b) $-23$",
+   "solution": "a) Tính các căn số học và lũy thừa, ta có $\\sqrt{0{,}16} - \\sqrt{0{,}49} + \\sqrt{0{,}04}=\\dfrac{2}{5} - \\dfrac{7}{10} + \\dfrac{1}{5}=-\\dfrac{1}{10}$.\n\nb) Tính các căn số học và lũy thừa, ta có $2025^0 + |-1{,}6| + \\sqrt{1{,}96} - \\left(\\dfrac{1}{0{,}1}\\right)^3 \\cdot (0{,}3)^3=2025^0 + |-1{,}6| + \\dfrac{7}{5} - \\left(\\dfrac{1}{0{,}1}\\right)^3 \\cdot (0{,}3)^3=-23$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-14",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$:\na) $x : \\dfrac{4}{5} = \\dfrac{-12}{8}$\nb) $\\dfrac{x}{3} = \\dfrac{2{,}5}{1{,}5}$\nc) $\\left|x - \\dfrac{2}{3}\\right| = \\dfrac{5}{6}$",
+   "options": [],
+   "answer": "a) $x=-\\dfrac{6}{5}$; b) $x=5$; c) $x=-\\dfrac{1}{6}$ hoặc $x=\\dfrac{3}{2}$",
+   "solution": "a) $x=\\frac45\\cdot\\frac{-12}{8}=-\\frac65$.\nb) $x=3\\cdot\\frac{2{,}5}{1{,}5}=5$.\nc) $x=\\frac23\\pm\\frac56\\Rightarrow x\\in\\{-\\frac16,\\frac32\\}$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-15",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g7/proportions",
+   "skill": "Bài toán tỉ lệ thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một trại chăn nuôi gồm gà, vịt và heo. Biết số con gà, vịt và heo lần lượt tỉ lệ với $6; 5; 4$ và tổng số con là $150$ con. Tính số con mỗi loại.",
+   "options": [],
+   "answer": "gà: 60 con; vịt: 50 con; heo: 40 con",
+   "solution": "$6+5+4=15,\\quad150:15=10$.\n$(6\\cdot10,5\\cdot10,4\\cdot10)=(60,50,40)$.",
+   "variant": false
+  },
+  {
+   "code": "2hyajf",
+   "anchor": "2hyajf-001-17",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau nâng cao",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $\\dfrac{x}{-4} = \\dfrac{y}{-7} = \\dfrac{z}{3}$. Tính giá trị của biểu thức $A = \\dfrac{-2x + y + 5z}{2x - 3y - 6z}$ (với $x, y, z \\neq 0$ và $2x - 3y - 6z \\neq 0$).",
+   "options": [],
+   "answer": "$-\\dfrac{16}{5}$",
+   "solution": "Gọi tỉ số chung là $t$. Ta có $x=-4t, y=-7t, z=3t$. Mẫu khác 0 nên $t\\ne 0$. Thế vào, ta có $A=\\dfrac{16t}{-5t}=-\\dfrac{16}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "25xzp5",
+   "anchor": "25xzp5-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Phép nhân đơn thức với đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép nhân $x^2y(2x + 1)$ là",
+   "options": [
+    "$2x^3y + x^2y$",
+    "$2x^3y + x^2y + 1$",
+    "$2xy + x^2y$",
+    "$x^3y + x^2y$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $x^2y(2x + 1) = x^2y \\cdot 2x + x^2y \\cdot 1 = 2x^3y + x^2y$.",
+   "variant": false
+  },
+  {
+   "code": "25xzp5",
+   "anchor": "25xzp5-001-r02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/squares-identities",
+   "skill": "Hằng đẳng thức bình phương của một hiệu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khai triển biểu thức $\\left(2x - \\dfrac{1}{2}\\right)^2$ ta được",
+   "options": [
+    "$2x^2 - 2x + \\dfrac{1}{4}$",
+    "$4x^2 + \\dfrac{1}{4}$",
+    "$4x^2 - 2x + \\dfrac{1}{4}$",
+    "$4x^2 - 4x + \\dfrac{1}{4}$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng hằng đẳng thức $(a - b)^2 = a^2 - 2ab + b^2$, ta có $\\left(2x - \\dfrac{1}{2}\\right)^2 = (2x)^2 - 2 \\cdot 2x \\cdot \\dfrac{1}{2} + \\left(\\dfrac{1}{2}\\right)^2 = 4x^2 - 2x + \\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "25xzp5",
+   "anchor": "25xzp5-001-r03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/monomials",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bậc của đa thức $3x^2y - 5xy^3 - 9x^5$ là",
+   "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "answer": "D",
+   "solution": "Đa thức $3x^2y - 5xy^3 - 9x^5$ có các hạng tử với bậc lần lượt là: $3x^2y$ bậc $3$, $-5xy^3$ bậc $4$, $-9x^5$ bậc $5$. Bậc của đa thức là bậc cao nhất, tức là $5$.",
+   "variant": false
+  },
+  {
+   "code": "25xzp5",
+   "anchor": "25xzp5-001-r05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Nhận biết đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu thức nào sau đây là đa thức?",
+   "options": [
+    "$2 - x + y^2$.",
+    "$\\dfrac{3}{x} + y^2$.",
+    "$\\dfrac{x^2 - y}{xy^2}$.",
+    "$5 + \\sqrt{3x}$."
+   ],
+   "answer": "A",
+   "solution": "Đa thức là tổng của các đơn thức. Biểu thức $2 - x + y^2$ là đa thức. Các biểu thức còn lại chứa biến ở mẫu hoặc dưới dấu căn nên không phải là đa thức.",
+   "variant": false
+  },
+  {
+   "code": "25xzp5",
+   "anchor": "25xzp5-001-r06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Chia đa thức cho đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khi chia đa thức $5x^6y^2 - 3x^2y^3$ cho đơn thức $-x^2y^2$ ta được kết quả là",
+   "options": [
+    "$-5x^3 + 3xy$.",
+    "$-5x^4 + 3y$.",
+    "$5x^4 - 3y$.",
+    "$-5x^4 - 3y$."
+   ],
+   "answer": "B",
+   "solution": "$(5x^6y^2 - 3x^2y^3) : (-x^2y^2) = \\dfrac{5x^6y^2}{-x^2y^2} - \\dfrac{3x^2y^3}{-x^2y^2} = -5x^4 + 3y$.",
+   "variant": false
+  },
+  {
+   "code": "25xzp5",
+   "anchor": "25xzp5-003-r13",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Tìm x, y thỏa mãn đẳng thức",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tìm tất cả các số thực $x, y$ thoả mãn $(x^2 + xy)^2 + y^2 + 4 = 3x^2 + 6xy$.",
+   "options": [],
+   "answer": "x=1, y=1 hoặc x=-1, y=-1",
+   "solution": "Phương trình tương đương với $(x^2+xy-2)^2+(x-y)^2=0$. Hai bình phương đều không âm nên $x=y$ và $x^2+xy=2$. Do đó $2x^2=2$, suy ra $(x,y)=(1,1)$ hoặc $(x,y)=(-1,-1)$.",
+   "variant": false
+  },
+  {
+   "code": "25xzp5",
+   "anchor": "25xzp5-001-r10",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g8/monomials",
+   "skill": "Thu gọn, tìm hệ số và bậc của đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "1) Thu gọn, xác định hệ số và bậc của đơn thức $A=\\dfrac32 x^2y^3\\cdot(-2xy^2)$.\n2) Phân tích thành nhân tử. a) $2x^2-6xy$. b) $x^2+2xy-4+y^2$.\n3) Tìm $x$. a) $(x-2)^2-(x+3)(x-3)=1$. b) $x^2(x-3)+12-4x=0$.",
+   "options": [],
+   "answer": "1) $-3x^3y^5$, hệ số $-3$, bậc 8. 2) $2x(x-3y)$ và $(x+y-2)(x+y+2)$. 3) a) $x=3$. b) $x\\in\\{-2,2,3\\}$.",
+   "solution": "1) Nhân hệ số và cộng các số mũ cùng cơ số được $A=-3x^{2+1}y^{3+2}=-3x^3y^5$. Hệ số là $-3$, bậc bằng $3+5=8$.\n2a) Đặt $2x$ làm nhân tử chung được $2x(x-3y)$.\n2b) Nhóm thành $(x+y)^2-2^2=(x+y-2)(x+y+2)$.\n3a) Khai triển được $x^2-4x+4-x^2+9=1$, suy ra $4x=12$, tức $x=3$.\n3b) Vì $12-4x=-4(x-3)$, phương trình trở thành $(x-3)(x-2)(x+2)=0$. Vậy $x=3$, $x=2$ hoặc $x=-2$.",
+   "variant": false
+  },
+  {
+   "code": "25xzp5",
+   "anchor": "25xzp5-001-r04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/cubes-of-sums-differences",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính $x^3-3x^2+3x-1$ tại $x=21$.",
+   "options": [
+    "1000",
+    "10000",
+    "8000",
+    "80000"
+   ],
+   "answer": "C",
+   "solution": "Biểu thức bằng $(x-1)^3$. Thay $x=21$ được $20^3=8000$.",
+   "variant": false
+  },
+  {
+   "code": "4mza5p",
+   "anchor": "4mza5p-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Nhận biết hàm số bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số nào sau đây là hàm số bậc nhất?",
+   "options": [
+    "$y = 3$",
+    "$y = 4x^2$",
+    "$y = 3x + 2$",
+    "$y = \\dfrac{2}{x}$"
+   ],
+   "answer": "C",
+   "solution": "Hàm số bậc nhất là hàm số được cho bởi công thức $y = ax + b$ với $a, b$ là các số cho trước và $a \\neq 0$.\n\nDo đó hàm số $y = 3x + 2$ là hàm số bậc nhất.\n\nVậy chọn C.",
    "variant": false
   }
  ]

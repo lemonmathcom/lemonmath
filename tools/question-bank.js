@@ -12,6 +12,7 @@ const { figureProblem, imageSources, checkImages, uncheckedImages } = require('.
 const { asksForParameterM } = require('./parameter-m-filter.js');
 // Individually checked bilingual questions from the imported bank.
 const reviewedParameterM = new Set([
+  '2hnp4h#2hnp4h-001-22',
   'v7k55b#v7k55b-004-10',
   'cc4gxb#cc4gxb-006-10',
   'loiipm#loiipm-005-12',
