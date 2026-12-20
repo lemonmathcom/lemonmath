@@ -580,6 +580,91 @@
    "grade": 9,
    "title": "MA TRẬN, BẢN ĐẶC TẢ, ĐỀ KIỂM TRA GIỮA HỌC KÌ I LỚP 9 (CTST)",
    "href": ""
+  },
+  "qrxneo": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2025-2026 MÔN TOÁN LỚP 8 – TRƯỜNG THCS HUỲNH THÚC KHÁNG",
+   "href": ""
+  },
+  "2b6d7k": {
+   "grade": 9,
+   "title": "KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 9",
+   "href": ""
+  },
+  "ae7vu6": {
+   "grade": 8,
+   "title": "MA TRẬN ĐỀ KIỂM TRA GIỮA HỌC KỲ I - MÔN TOÁN – LỚP 8 – TRƯỜNG THCS QUANG TRUNG",
+   "href": ""
+  },
+  "hr5eaz": {
+   "grade": 9,
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ II NĂM HỌC 2025-2026 MÔN TOÁN – Lớp 9 – TRƯỜNG THCS NGUYỄN DU",
+   "href": ""
+  },
+  "gffadg": {
+   "grade": 7,
+   "title": "ĐỀ KIỂM TRA GIỮA KÌ II, NĂM HỌC 2025-2026, MÔN: TOÁN – LỚP 7 – TRƯỜNG THCS HUỲNH THÚC KHÁNG, UBND XÃ TAM ANH",
+   "href": ""
+  },
+  "z3xohy": {
+   "grade": 8,
+   "title": "KIỂM TRA HỌC KỲ II NĂM HỌC 2025-2026 MÔN: Toán 8",
+   "href": ""
+  },
+  "3gxlma": {
+   "grade": 9,
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I - NĂM HỌC 2025-2026 - MÔN TOÁN - LỚP 9 – TRƯỜNG THCS HUỲNH THÚC KHÁNG",
+   "href": ""
+  },
+  "grw5qs": {
+   "grade": 9,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ I NĂM HỌC 2024 - 2025 MÔN TOÁN 9 – UBND HUYỆN ... TRƯỜNG THCS ...",
+   "href": ""
+  },
+  "tdq6u4": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ I MÔN TOÁN 8 NĂM HỌC 2025 - 2026 – PHÒNG GDĐT HUYỆN HOÀI ĐỨC",
+   "href": ""
+  },
+  "neavj2": {
+   "grade": 9,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I - NĂM HỌC 2025 - 2026 MÔN TOÁN - LỚP 9",
+   "href": ""
+  },
+  "x54wbe": {
+   "grade": 7,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ 2 MÔN TOÁN – LỚP 7 NĂM HỌC 2025 - 2026 – TRƯỜNG THCS PHẠM HUY THÔNG – ÂN THI – HƯNG YÊN",
+   "href": ""
+  },
+  "x5ma3m": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA GIỮA HK II TOÁN 8 NĂM HỌC 2025 – 2026 – TRƯỜNG THCS PHẠM HUY THÔNG – ÂN THI – HƯNG YÊN",
+   "href": ""
+  },
+  "prdnry": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA ĐÁNH GIÁ CUỐI HỌC KỲ II MÔN TOÁN 8 NĂM HỌC 2025-2026 – TRƯỜNG THCS QUỲNH LIÊN",
+   "href": ""
+  },
+  "kk7soh": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA HỌC KÌ I, NĂM HỌC 2025-2026 MÔN: TOÁN – LỚP 8 – TRƯỜNG THCS HUỲNH THÚC KHÁNG",
+   "href": ""
+  },
+  "lxbffn": {
+   "grade": 9,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 9 – UBND XÃ TÂN AN. TRƯỜNG THCS HỒNG ĐỨC.",
+   "href": ""
+  },
+  "fd6ena": {
+   "grade": 7,
+   "title": "ĐỀ KIỂM TRA HỌC KỲ II MÔN TOÁN – LỚP 7 – TRƯỜNG THCS TÔN THẤT TÙNG",
+   "href": ""
+  },
+  "7ax77k": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA CUỐI HKI – TOÁN 8",
+   "href": ""
   }
  },
  "questions": [
@@ -59222,6 +59307,1140 @@
    "options": [],
    "answer": "$\\{2;3\\}$",
    "solution": "Ta có $x(x-2)-3(x-2)=0 \\Leftrightarrow (x-3)(x-2)=0 \\Leftrightarrow x=3$ hoặc $x=2$.",
+   "variant": false
+  },
+  {
+   "code": "4nhz4s",
+   "anchor": "4nhz4s-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/cube-roots",
+   "skill": "Căn bậc ba",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Căn bậc ba của 27 là",
+   "options": [
+    "8",
+    "3",
+    "2",
+    "0"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\sqrt[3]{27} = 3$ vì $3^3 = 27$.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-14",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Trừ phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $x\\ne y$, rút gọn $\\dfrac{x}{x-y} - \\dfrac{y}{x-y}$.",
+   "options": [],
+   "answer": "$1$",
+   "solution": "Ta có: $\\dfrac{x-y}{x-y} = 1$.",
+   "variant": false
+  },
+  {
+   "code": "imcusa",
+   "anchor": "imcusa-005-19",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/set-of-real-numbers",
+   "skill": "Kí hiệu tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp số thực kí hiệu là",
+   "options": [
+    "I",
+    "Q",
+    "R",
+    "N"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp số thực được kí hiệu là R.",
+   "variant": false
+  },
+  {
+   "code": "zjxmz3",
+   "anchor": "zjxmz3-003-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Hình lập phương",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình lập phương có bao nhiêu đỉnh:",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": "D",
+   "solution": "Hình lập phương có 8 đỉnh.",
+   "variant": false
+  },
+  {
+   "code": "ug3b63",
+   "anchor": "ug3b63-019-05",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số vô tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số $\\sqrt{5}$ là",
+   "options": [
+    "Số tự nhiên",
+    "Số nguyên",
+    "Số hữu tỉ",
+    "Số vô tỉ"
+   ],
+   "answer": "D",
+   "solution": "Số $\\sqrt{5}$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "lgqata",
+   "anchor": "lgqata-001-20",
+   "type": "tl",
+   "title": "Bài 4a",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x thỏa mãn: $|x| = 2,5$",
+   "options": [],
+   "answer": "x = 2,5; x = -2,5",
+   "solution": "Ta có $|x| = 2,5$ suy ra $x = 2,5$ hoặc $x = -2,5$.",
+   "variant": false
+  },
+  {
+   "code": "lgqata",
+   "anchor": "lgqata-001-22",
+   "type": "tl",
+   "title": "Bài 4c",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x thỏa mãn: $|x| = 4,8$",
+   "options": [],
+   "answer": "x = 4,8; x = -4,8",
+   "solution": "Ta có $|x| = 4,8$ suy ra $x = 4,8$ hoặc $x = -4,8$.",
+   "variant": false
+  },
+  {
+   "code": "jcdsey",
+   "anchor": "jcdsey-002-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Hình hộp chữ nhật",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình hộp chữ nhật có tất cả bao nhiêu mặt?",
+   "options": [
+    "$2$",
+    "$4$",
+    "$6$",
+    "$8$"
+   ],
+   "answer": "C",
+   "solution": "Hình hộp chữ nhật có 6 mặt.",
+   "variant": false
+  },
+  {
+   "code": "lgqata",
+   "anchor": "lgqata-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Nhận biết tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp số hữu tỉ được ký hiệu là:",
+   "options": [
+    "N",
+    "Z",
+    "I",
+    "Q"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp số hữu tỉ được ký hiệu là Q.",
+   "variant": false
+  },
+  {
+   "code": "x6zx7z",
+   "anchor": "x6zx7z-007-09",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Nhân đơn thức với đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $2x(3x-1)$",
+   "options": [],
+   "answer": "6x^2-2x",
+   "solution": "Ta có: $2x(3x-1) = 2x \\cdot 3x - 2x \\cdot 1 = 6x^2 - 2x$.",
+   "variant": false
+  },
+  {
+   "code": "qrxneo",
+   "anchor": "qrxneo-005-23",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Chia đa thức cho đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $xyz\\ne0$, rút gọn $4x^2yz^5 : (-2xyz^3)$.",
+   "options": [],
+   "answer": "-2xz^2",
+   "solution": "Ta có: $4x^2yz^5 : (-2xyz^3) = -2xz^2$.",
+   "variant": false
+  },
+  {
+   "code": "2b6d7k",
+   "anchor": "2b6d7k-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Viết bất đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất đẳng thức diễn tả x nhỏ hơn 7 là",
+   "options": [
+    "x < 7",
+    "x <= 7",
+    "x > 7",
+    "x >= 7"
+   ],
+   "answer": "A",
+   "solution": "x nhỏ hơn 7 được viết là x < 7.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Nhận biết phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân thức $\\dfrac{x^2+2x+1}{3x}$ có mẫu là",
+   "options": [
+    "$x^2+2x+1$",
+    "$3x$",
+    "$3$",
+    "$x$"
+   ],
+   "answer": "B",
+   "solution": "Phân thức $\\dfrac{A}{B}$ có mẫu là $B$. Ở đây mẫu là $3x$.",
+   "variant": false
+  },
+  {
+   "code": "ky24dl",
+   "anchor": "ky24dl-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/intro-functions-graphs",
+   "skill": "Tính giá trị hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của hàm số $y=f(x)=-x+4$ tại $x=-4$ là",
+   "options": [
+    "0",
+    "8",
+    "4",
+    "-5"
+   ],
+   "answer": "B",
+   "solution": "Thay $x=-4$ vào hàm số: $f(-4) = -(-4)+4 = 4+4 = 8$.",
+   "variant": false
+  },
+  {
+   "code": "ky24dl",
+   "anchor": "ky24dl-006-25",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/intro-functions-graphs",
+   "skill": "Tính giá trị hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của hàm số $y=f(x)=-x+1$ tại $x=-7$ là",
+   "options": [
+    "0",
+    "8",
+    "-8",
+    "-5"
+   ],
+   "answer": "B",
+   "solution": "Thay $x=-7$ vào hàm số: $f(-7) = -(-7)+1 = 7+1 = 8$.",
+   "variant": false
+  },
+  {
+   "code": "wodobj",
+   "anchor": "wodobj-001-21",
+   "type": "mc",
+   "title": "Câu 21",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Tính giá trị phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của phân thức $\\dfrac{x-1}{x+1}$ tại $x=1$ là",
+   "options": [
+    "$2$",
+    "$-1$",
+    "$0$",
+    "$1$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x=1$ vào phân thức: $\\dfrac{1-1}{1+1} = \\dfrac{0}{2} = 0$.",
+   "variant": false
+  },
+  {
+   "code": "ae7vu6",
+   "anchor": "ae7vu6-005-06",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Rút gọn biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn biểu thức: $xy(-x-y)+xy(x-y)$",
+   "options": [],
+   "answer": "-2xy^2",
+   "solution": "Ta có: $xy(-x-y)+xy(x-y) = -x^2y - xy^2 + x^2y - xy^2 = -2xy^2$.",
+   "variant": false
+  },
+  {
+   "code": "hr5eaz",
+   "anchor": "hr5eaz-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Nhận biết hệ số a",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong công thức $y=ax^2$, giá trị nào của $a$ cho hàm số $y=-x^2$?",
+   "options": [
+    "-1.",
+    "1.",
+    "2.",
+    "0."
+   ],
+   "answer": "A",
+   "solution": "Hàm số có dạng $y = ax^2$. Với $y = -x^2$, ta có $a = -1$.",
+   "variant": false
+  },
+  {
+   "code": "gffadg",
+   "anchor": "gffadg-006-24",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ thuận",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chu vi hình vuông tỉ lệ thuận với độ dài cạnh hình vuông, có hệ số tỉ lệ là",
+   "options": [
+    "2",
+    "6",
+    "4",
+    "1"
+   ],
+   "answer": "C",
+   "solution": "$P = 4a$, hệ số là 4.",
+   "variant": false
+  },
+  {
+   "code": "z3xohy",
+   "anchor": "z3xohy-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-functions-graphs",
+   "skill": "Đọc tọa độ điểm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điểm A(2;5) có hoành độ là",
+   "options": [
+    "2.",
+    "5.",
+    "0.",
+    "1."
+   ],
+   "answer": "A",
+   "solution": "Điểm A(x; y) có hoành độ là x. Vậy điểm A(2; 5) có hoành độ là 2.",
+   "variant": false
+  },
+  {
+   "code": "z3xohy",
+   "anchor": "z3xohy-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình bậc nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nghiệm của phương trình 3x - 6 = 0 là",
+   "options": [
+    "x = 2.",
+    "x = -2.",
+    "x = 6.",
+    "x = -6."
+   ],
+   "answer": "A",
+   "solution": "3x - 6 = 0 suy ra 3x = 6 suy ra x = 2.",
+   "variant": false
+  },
+  {
+   "code": "3gxlma",
+   "anchor": "3gxlma-006-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "So sánh căn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả so sánh đúng là",
+   "options": [
+    "$\\sqrt{5} < 3$",
+    "$2 \\ge \\sqrt{5}$",
+    "$2 < \\sqrt{2}$",
+    "$4 > \\sqrt{16}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sqrt{5} < \\sqrt{9} = 3$, nên $\\sqrt{5} < 3$ là đúng.",
+   "variant": false
+  },
+  {
+   "code": "grw5qs",
+   "anchor": "grw5qs-006-08",
+   "type": "tl",
+   "title": "Câu 8.1",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình $(x-3)(3x+1)=0$.",
+   "options": [],
+   "answer": "x = 3; x = -1/3",
+   "solution": "Ta có $(x-3)(3x+1)=0$. Suy ra $x-3=0$ hoặc $3x+1=0$. Vậy $x=3$ hoặc $x=-\\dfrac{1}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "jcdsey",
+   "anchor": "jcdsey-002-22",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $x^2 = \\dfrac{1}{16}$",
+   "options": [],
+   "answer": "x = 1/4 hoặc x = -1/4",
+   "solution": "$x^2 = \\left( \\dfrac{1}{4} \\right)^2$ hoặc $x^2 = \\left( -\\dfrac{1}{4} \\right)^2$. Vậy $x = \\dfrac{1}{4}$ hoặc $x = -\\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Mẫu thức chung",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai phân thức $\\dfrac{-2x}{x+1}$ và $\\dfrac{x}{x+1}$ có mẫu thức chung là",
+   "options": [
+    "$x$",
+    "$x+1$",
+    "$x+2$",
+    "$x-1$"
+   ],
+   "answer": "B",
+   "solution": "Hai phân thức đã có cùng mẫu là $x+1$.",
+   "variant": false
+  },
+  {
+   "code": "tdq6u4",
+   "anchor": "tdq6u4-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/quadrilaterals",
+   "skill": "Tứ giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tổng số đo các góc trong của một tứ giác bằng bao nhiêu?",
+   "options": [
+    "$90^\\circ$",
+    "$180^\\circ$",
+    "$270^\\circ$",
+    "$360^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Một đường chéo nằm trong tứ giác chia tứ giác thành hai tam giác nên tổng là $2\\cdot180^\\circ=360^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-15",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "skill": "Chia phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với điều kiện $x\\notin\\{-1;-\\frac12;\\frac12\\}$, rút gọn $\\dfrac{x^2+x}{4x^2-1} : \\dfrac{x+1}{2x+1}$.",
+   "options": [],
+   "answer": "$\\dfrac{x}{2x-1}$",
+   "solution": "Ta có: $\\dfrac{x(x+1)}{(2x-1)(2x+1)} \\cdot \\dfrac{2x+1}{x+1} = \\dfrac{x}{2x-1}$.",
+   "variant": false
+  },
+  {
+   "code": "wqkeuf",
+   "anchor": "wqkeuf-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương án nào liệt kê đầy đủ các căn bậc hai của $\\dfrac{4}{9}$?",
+   "options": [
+    "$\\dfrac{2}{3}$",
+    "$-\\dfrac{2}{3}$",
+    "$\\pm\\dfrac{2}{3}$",
+    "$\\dfrac{16}{81}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\left(\\dfrac23\\right)^2=\\dfrac49$, hai căn bậc hai là $\\pm\\dfrac23$.",
+   "variant": false
+  },
+  {
+   "code": "svmtcn",
+   "anchor": "svmtcn-002-12",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x biết: $x - \\dfrac{5}{2} = \\dfrac{23}{8}$",
+   "options": [],
+   "answer": "x = 43/8",
+   "solution": "Ta có: $x = \\dfrac{23}{8} + \\dfrac{5}{2} = \\dfrac{23}{8} + \\dfrac{20}{8} = \\dfrac{43}{8}$. Vậy $x = \\dfrac{43}{8}$.",
+   "variant": false
+  },
+  {
+   "code": "tdq6u4",
+   "anchor": "tdq6u4-001-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Chia đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $(x^2 + 2x + 1) : (x + 1)$",
+   "options": [],
+   "answer": "x + 1",
+   "solution": "Ta có: $(x^2 + 2x + 1) : (x + 1) = (x + 1)^2 : (x + 1) = x + 1$.",
+   "variant": false
+  },
+  {
+   "code": "ae7vu6",
+   "anchor": "ae7vu6-005-09",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Tìm đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm đơn thức A nếu $6x^3y^4 : 2x^2y^2 = A$",
+   "options": [],
+   "answer": "3xy^2",
+   "solution": "Ta có: $A = 6x^3y^4 : 2x^2y^2 = (6:2) \\cdot (x^3:x^2) \\cdot (y^4:y^2) = 3xy^2$.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn phân thức $\\dfrac{x^2-4}{x+2}$ (với $x \\neq -2$), ta được",
+   "options": [
+    "$x+2$",
+    "$x-2$",
+    "$x$",
+    "$-2$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{x^2-4}{x+2} = \\dfrac{(x-2)(x+2)}{x+2} = x-2$.",
+   "variant": false
+  },
+  {
+   "code": "x6zx7z",
+   "anchor": "x6zx7z-007-12",
+   "type": "tl",
+   "title": "Bài 1d",
+   "lesson": "g8/squares-identities",
+   "skill": "Rút gọn biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn biểu thức: $(x-3)^2-(x+3)^2$",
+   "options": [],
+   "answer": "-12x",
+   "solution": "Ta có: $(x-3)^2-(x+3)^2 = (x^2-6x+9) - (x^2+6x+9) = x^2-6x+9-x^2-6x-9 = -12x$.",
+   "variant": false
+  },
+  {
+   "code": "4nhz4s",
+   "anchor": "4nhz4s-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/intro-to-circles",
+   "skill": "Tâm đối xứng của đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số tâm đối xứng của đường tròn là",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "Vô số"
+   ],
+   "answer": "A",
+   "solution": "Đường tròn chỉ có duy nhất một tâm đối xứng là tâm của đường tròn đó.",
+   "variant": false
+  },
+  {
+   "code": "x6zx7z",
+   "anchor": "x6zx7z-007-10",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Chia đa thức cho đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $(5x^2y-10xy^2) : 5xy$",
+   "options": [],
+   "answer": "x-2y",
+   "solution": "Ta có: $(5x^2y-10xy^2) : 5xy = (5x^2y : 5xy) - (10xy^2 : 5xy) = x - 2y$.",
+   "variant": false
+  },
+  {
+   "code": "neavj2",
+   "anchor": "neavj2-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bất phương trình bậc nhất một ẩn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập nghiệm của bất phương trình $x+3<1$ là gì?",
+   "options": [
+    "x < -2",
+    "x < 2",
+    "x > 2",
+    "x < 4"
+   ],
+   "answer": "A",
+   "solution": "Ta có $x + 3 < 1 \\iff x < 1 - 3 \\iff x < -2$.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Tính chất cơ bản phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân thức bằng với phân thức $\\dfrac{x-1}{x+1}$ là",
+   "options": [
+    "$\\dfrac{x+1}{x-1}$",
+    "$\\dfrac{1-x}{1+x}$",
+    "$\\dfrac{1-x}{x-1}$",
+    "$\\dfrac{x-1}{1+x}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\dfrac{x-1}{x+1} = \\dfrac{x-1}{1+x}$.",
+   "variant": false
+  },
+  {
+   "code": "x54wbe",
+   "anchor": "x54wbe-007-03",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/proportions",
+   "skill": "Tìm x trong tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm x trong tỉ lệ thức: $\\dfrac{x}{6} = \\dfrac{8}{12}$",
+   "options": [],
+   "answer": "x = 4",
+   "solution": "Ta có $\\dfrac{x}{6} = \\dfrac{8}{12}$.\nSuy ra $x = \\dfrac{8 \\cdot 6}{12} = \\dfrac{48}{12} = 4$.\nVậy $x = 4$.",
+   "variant": false
+  },
+  {
+   "code": "qrxneo",
+   "anchor": "qrxneo-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đa thức $4x^2yz^5+3xy$ có bậc là",
+   "options": [
+    "8",
+    "7",
+    "6",
+    "5"
+   ],
+   "answer": "A",
+   "solution": "Hạng tử $4x^2yz^5$ có bậc là $2+1+5=8$. Hạng tử $3xy$ có bậc 2. Bậc của đa thức là 8.",
+   "variant": false
+  },
+  {
+   "code": "tdq6u4",
+   "anchor": "tdq6u4-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/squares-identities",
+   "skill": "Hằng đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tích $(x + 2y)(x - 2y)$ là:",
+   "options": [
+    "$x^2 - 2y^2$",
+    "$x^2 + 4y^2$",
+    "$x^2 - 4y^2$",
+    "$x - 4y$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $(x + 2y)(x - 2y) = x^2 - (2y)^2 = x^2 - 4y^2$.",
+   "variant": false
+  },
+  {
+   "code": "x5ma3m",
+   "anchor": "x5ma3m-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với điều kiện $x\\ne0$, rút gọn $\\dfrac{x^3-3x^2}{x^2}$.",
+   "options": [
+    "-(x+3)",
+    "x-3",
+    "-(x-3)",
+    "x+3"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\dfrac{x^3-3x^2}{x^2} = \\dfrac{x^2(x-3)}{x^2} = x-3$.",
+   "variant": false
+  },
+  {
+   "code": "qrxneo",
+   "anchor": "qrxneo-005-15",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Bậc và hệ số đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hệ số của hạng tử có bậc cao nhất trong đa thức $A=4x^2-3xy+(-5y^3)$ là",
+   "options": [
+    "4",
+    "-5",
+    "3",
+    "2"
+   ],
+   "answer": "B",
+   "solution": "Hạng tử bậc cao nhất là $-5y^3$, hệ số là -5.",
+   "variant": false
+  },
+  {
+   "code": "prdnry",
+   "anchor": "prdnry-006-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/gradient-of-a-line",
+   "skill": "Tìm hệ số góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hệ số góc của đường thẳng $y = 2x - 9$ là:",
+   "options": [
+    "1",
+    "2",
+    "9",
+    "-2"
+   ],
+   "answer": "B",
+   "solution": "Đường thẳng $y = ax + b$ có hệ số góc là $a$. Với $y = 2x - 9$, hệ số góc là $2$.",
+   "variant": false
+  },
+  {
+   "code": "2b6d7k",
+   "anchor": "2b6d7k-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "So sánh số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "So sánh hai số x và y, biết x + 5 >= y + 5",
+   "options": [
+    "x <= y",
+    "x >= y",
+    "x = y",
+    "x < y"
+   ],
+   "answer": "B",
+   "solution": "Từ x + 5 >= y + 5, trừ cả hai vế cho 5 ta được x >= y.",
+   "variant": false
+  },
+  {
+   "code": "2b6d7k",
+   "anchor": "2b6d7k-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tìm góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc nhọn $\\alpha$ có $\\sin\\alpha=0{,}5$. Tính số đo của $\\alpha$.",
+   "options": [
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$90^\\circ$",
+    "$0{,}5^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Vì $\\sin 30^\\circ=0{,}5$ và $\\alpha$ là góc nhọn nên $\\alpha=30^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "koqbw4",
+   "anchor": "koqbw4-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đa thức $x - 2$ có nghiệm là:",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$0$",
+    "$-\\dfrac{1}{2}$",
+    "$2$"
+   ],
+   "answer": "D",
+   "solution": "Cho đa thức bằng $0$: $x - 2 = 0 \\Rightarrow x = 2$. Vậy nghiệm của đa thức là $2$.",
+   "variant": false
+  },
+  {
+   "code": "vkplpu",
+   "anchor": "vkplpu-001-13",
+   "type": "tl",
+   "title": "Câu 1a",
+   "lesson": "g7/proportions",
+   "skill": "Tìm x trong tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm x biết: $\\dfrac{x}{5} = \\dfrac{-22}{10}$",
+   "options": [],
+   "answer": "x = -11",
+   "solution": "Ta có $\\dfrac{x}{5} = \\dfrac{-22}{10} \\Rightarrow x = \\dfrac{5 . (-22)}{10} = \\dfrac{-110}{10} = -11$. Vậy x = -11.",
+   "variant": false
+  },
+  {
+   "code": "kk7soh",
+   "anchor": "kk7soh-004-24",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/quadrilaterals",
+   "skill": "Định nghĩa tứ giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tứ giác có bốn góc vuông là",
+   "options": [
+    "hình thang cân.",
+    "hình vuông.",
+    "hình chữ nhật.",
+    "hình thoi."
+   ],
+   "answer": "C",
+   "solution": "Tứ giác có bốn góc vuông là hình chữ nhật.",
+   "variant": false
+  },
+  {
+   "code": "nfjisi",
+   "anchor": "nfjisi-002-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bất phương trình $4x-1<2x+9$ có nghiệm là",
+   "options": [
+    "x<-5",
+    "x<5",
+    "x>5",
+    "x>-5"
+   ],
+   "answer": "B",
+   "solution": "Ta có $4x-2x<9+1 \\Leftrightarrow 2x<10 \\Leftrightarrow x<5$. Chọn B.",
+   "variant": false
+  },
+  {
+   "code": "2b6d7k",
+   "anchor": "2b6d7k-001-14",
+   "type": "tl",
+   "title": "Câu 14a",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình: (x + 3)(2x – 8) = 0",
+   "options": [],
+   "answer": "x = -3 hoặc x = 4",
+   "solution": "Ta có (x + 3)(2x – 8) = 0 suy ra x + 3 = 0 hoặc 2x – 8 = 0. Vậy x = -3 hoặc x = 4.",
+   "variant": false
+  },
+  {
+   "code": "lxbffn",
+   "anchor": "lxbffn-003-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ vuông tại A có AB = 3cm; AC = 4cm. Tính cot B?",
+   "options": [],
+   "answer": "0,75",
+   "solution": "Ta có $\\cot B = \\text{kề} / \\text{đối} = AB/AC = 3/4 = 0,75$.",
+   "variant": false
+  },
+  {
+   "code": "fd6ena",
+   "anchor": "fd6ena-006-11",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Nhân đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính: $3x \\cdot (-3x^3 + 2x^2 - 1)$",
+   "options": [],
+   "answer": "-9x^4 + 6x^3 - 3x",
+   "solution": "Ta có: $3x \\cdot (-3x^3 + 2x^2 - 1) = 3x \\cdot (-3x^3) + 3x \\cdot (2x^2) + 3x \\cdot (-1) = -9x^4 + 6x^3 - 3x$.",
+   "variant": false
+  },
+  {
+   "code": "frdyd5",
+   "anchor": "frdyd5-001-10",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng ba góc tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tổng số đo ba góc của một tam giác là",
+   "options": [
+    "$45^\\circ$",
+    "$60^\\circ$",
+    "$90^\\circ$",
+    "$180^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Tổng ba góc trong một tam giác luôn bằng $180^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "ijiu4g",
+   "anchor": "ijiu4g-007-29",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "skill": "Mẫu thức chung",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mẫu thức chung có bậc nhỏ nhất của $\\dfrac{4x-1}{x+1}$ và $\\dfrac{x}{x^2-1}$ là gì?",
+   "options": [
+    "$x^2-1$",
+    "$x+1$",
+    "$(x^2-1)(x+1)$",
+    "$x-1$"
+   ],
+   "answer": "A",
+   "solution": "Mẫu thức chung là $x^2-1 = (x-1)(x+1)$.",
+   "variant": false
+  },
+  {
+   "code": "nfjisi",
+   "anchor": "nfjisi-002-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Làm tròn $\\tan 56^\\circ$ đến hàng phần trăm.",
+   "options": [],
+   "answer": "1,48",
+   "solution": "Sử dụng máy tính cầm tay, $\\tan 56^\\circ \\approx 1,48$.",
+   "variant": false
+  },
+  {
+   "code": "3aejjn",
+   "anchor": "3aejjn-006-21",
+   "type": "mc",
+   "title": "Câu 21",
+   "lesson": "g8/rhombuses-and-squares",
+   "skill": "Dấu hiệu nhận biết hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình thoi $ABCD$ là hình vuông khi có:",
+   "options": [
+    "$AC$ cắt $BD$",
+    "$AC \\perp BD$",
+    "$AC = BD$",
+    "$AB = BC$"
+   ],
+   "answer": "C",
+   "solution": "Hình thoi có hai đường chéo bằng nhau là hình vuông.",
+   "variant": false
+  },
+  {
+   "code": "eqqvqu",
+   "anchor": "eqqvqu-005-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/rhombuses-and-squares",
+   "skill": "Chu vi hình thoi",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình thoi có chu vi là 28m thì độ dài cạnh của nó là",
+   "options": [
+    "4m",
+    "8m",
+    "7m",
+    "12m"
+   ],
+   "answer": "C",
+   "solution": "Hình thoi có 4 cạnh bằng nhau. Độ dài cạnh là $28 : 4 = 7$ (m).",
+   "variant": false
+  },
+  {
+   "code": "tichai",
+   "anchor": "tichai-001-08",
+   "type": "tl",
+   "title": "Bài 3c",
+   "lesson": "g8/squares-identities",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $9x^2 = 30x - 25$.",
+   "options": [],
+   "answer": "x = 5/3",
+   "solution": "Ta có: $9x^2 - 30x + 25 = 0 \\Rightarrow (3x-5)^2 = 0 \\Rightarrow 3x-5=0 \\Rightarrow x = \\dfrac{5}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "7ax77k",
+   "anchor": "7ax77k-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/squares-identities",
+   "skill": "Khai triển hằng đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khai triển $(x-2)(x+2)$.",
+   "options": [
+    "$x^2+4x+4$",
+    "$x^2-4$",
+    "$x^2+4$",
+    "$x-16$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương: $(x-2)(x+2) = x^2 - 2^2 = x^2 - 4$.",
    "variant": false
   }
  ]
