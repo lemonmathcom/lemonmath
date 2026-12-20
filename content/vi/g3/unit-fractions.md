@@ -10,11 +10,11 @@ young: true
 - Tìm một phần mấy của một số bằng phép chia.
 :::
 
-Mẹ cắt một chiếc bánh để chia đều cho $4$ bạn. Mỗi bạn được bao nhiêu phần chiếc bánh? Mình cùng xem nhé.
+Mẹ chia đều một chiếc bánh cho $4$ bạn. Nếu em là một trong các bạn ấy, em sẽ được bao nhiêu phần chiếc bánh?
 
 ## Chia thành các phần bằng nhau
 
-Ta vẽ chiếc bánh thành một hình chữ nhật. Rồi chia thành $4$ phần bằng nhau.
+Em hãy tưởng tượng hình chữ nhật dưới đây là chiếc bánh. Mẹ cắt bánh thành $4$ phần bằng nhau.
 
 :::diagram Hình chữ nhật chia thành 4 phần bằng nhau
 alt: Hình chữ nhật chia thành bốn phần bằng nhau bằng ba đoạn thẳng đứng, mỗi phần ghi 1/4
@@ -38,13 +38,13 @@ label 5,1 "1/4"
 label 7,1 "1/4"
 :::
 
-Mỗi phần là **một phần tư** chiếc bánh. Em viết $\dfrac{1}{4}$.
+Em nhìn một phần vừa chia nhé. Đó là **một phần tư** chiếc bánh, viết là $\dfrac{1}{4}$.
 
-Các phần phải **bằng nhau**. Nếu có phần to, phần nhỏ thì không gọi là một phần tư.
+Các phần phải **bằng nhau**. Nếu miếng to, miếng nhỏ thì ta không thể gọi mỗi miếng là một phần tư chiếc bánh.
 
 ![Một sợi dây có hai vạch cắt chia thành ba đoạn bằng nhau](/assets/img/g3/g3-unit-fractions-01.svg)
 
-Sợi dây trên được cắt thành $3$ đoạn bằng nhau. Mỗi đoạn là **một phần ba** sợi dây, viết $\dfrac{1}{3}$.
+Em nhìn sợi dây phía trên nhé. Dây được cắt thành $3$ đoạn bằng nhau, nên mỗi đoạn là **một phần ba** sợi dây, viết là $\dfrac{1}{3}$.
 
 ## Đọc và viết
 
@@ -56,7 +56,7 @@ Chia một hình thành $2$ phần bằng nhau, mỗi phần là $\dfrac{1}{2}$ 
 | Đọc | một phần hai | một phần ba | một phần tư | một phần năm |
 :::
 
-Chia càng nhiều phần thì mỗi phần càng nhỏ. Chia bánh cho $2$ bạn, mỗi bạn được nhiều hơn khi chia cho $8$ bạn.
+Cùng một chiếc bánh, càng chia thành nhiều phần bằng nhau thì mỗi phần càng nhỏ. Nếu chia đều cho $2$ bạn, mỗi bạn sẽ được miếng bánh lớn hơn khi chia đều cho $8$ bạn.
 
 :::example Phần nào lớn hơn: $\dfrac{1}{2}$ hay $\dfrac{1}{8}$ chiếc bánh?
 **Lời giải.** Chiếc bánh chia $2$ phần thì mỗi phần to. Chia $8$ phần thì mỗi phần nhỏ hơn nhiều.
@@ -66,7 +66,7 @@ Vậy $\dfrac{1}{2}$ chiếc bánh lớn hơn $\dfrac{1}{8}$ chiếc bánh.
 
 ## Một phần mấy của một số
 
-Có $12$ cái kẹo. Em chia đều thành $3$ phần.
+Em thử chia đều $12$ cái kẹo thành $3$ phần. Mỗi phần được mấy cái?
 
 :::objects 12 cái kẹo chia thành 3 phần bằng nhau
 🍬 4 3
@@ -74,7 +74,7 @@ Có $12$ cái kẹo. Em chia đều thành $3$ phần.
 
 Mỗi phần có $4$ cái kẹo. Vậy $\dfrac{1}{3}$ của $12$ cái kẹo là $4$ cái kẹo.
 
-Muốn tìm một phần mấy của một số, em lấy số đó chia cho mấy.
+Muốn tìm một phần mấy của một số, em chia số đó cho số phần bằng nhau cần chia.
 
 :::example Tìm $\dfrac{1}{4}$ của $20$ quả táo
 **Lời giải.** Em chia $20$ quả thành $4$ phần bằng nhau: $20:4=5$.
@@ -95,7 +95,7 @@ Mỗi hình sau được chia thành các phần bằng nhau. Viết một phầ
 ![Ba hình phân số: hình tròn chia hai, hình chữ nhật chia ba và hình tròn chia tám, mỗi hình tô một phần](/assets/img/g3/g3-unit-fractions-02.svg)
 
 ::hint
-Em đếm xem hình được chia thành mấy phần bằng nhau.
+Em đếm số phần bằng nhau trong từng hình. Số nào cần viết dưới gạch ngang của phân số?
 
 ::solution
 a) Hình tròn chia $2$ phần: $\dfrac{1}{2}$.
@@ -109,7 +109,7 @@ c) Hình tròn chia $8$ phần: $\dfrac{1}{8}$.
 Tìm: $\dfrac{1}{2}$ của $10$; $\dfrac{1}{3}$ của $15$; $\dfrac{1}{5}$ của $30$.
 
 ::hint
-Em lấy số đó chia cho $2$, cho $3$, cho $5$.
+Em lấy số ở từng câu chia cho số dưới gạch ngang, lần lượt là $2$, $3$ và $5$.
 
 ::solution
 $\dfrac{1}{2}$ của $10$ là $10:2=5$.
@@ -123,7 +123,7 @@ $\dfrac{1}{5}$ của $30$ là $30:5=6$.
 Lớp có $24$ bạn. $\dfrac{1}{4}$ số bạn đi xe đạp đến trường. Hỏi có bao nhiêu bạn đi xe đạp?
 
 ::hint
-Em tìm $\dfrac{1}{4}$ của $24$ bằng phép chia.
+Để tìm $\dfrac{1}{4}$ của $24$, em thử chia đều cả lớp thành bốn nhóm. Một nhóm có mấy bạn?
 
 ::solution
 Số bạn đi xe đạp là: $24:4=6$ (bạn).
@@ -135,7 +135,7 @@ Số bạn đi xe đạp là: $24:4=6$ (bạn).
 Mai có một sợi ruy băng dài $18$ cm. Mai cắt lấy $\dfrac{1}{3}$ sợi ruy băng. Đoạn Mai cắt dài bao nhiêu xăng-ti-mét?
 
 ::hint
-Em tìm $\dfrac{1}{3}$ của $18$ bằng phép chia.
+Đoạn Mai cắt bằng $\dfrac{1}{3}$ sợi ruy băng dài $18$ cm. Em cần chia độ dài ấy thành mấy phần bằng nhau?
 
 ::solution
 Đoạn ruy băng Mai cắt dài: $18:3=6$ (cm).
@@ -146,8 +146,8 @@ Em tìm $\dfrac{1}{3}$ của $18$ bằng phép chia.
 ## Tóm tắt
 
 - Chia một hình thành $n$ phần bằng nhau, mỗi phần là $\dfrac{1}{n}$ hình.
-- Các phần phải bằng nhau.
-- Chia càng nhiều phần thì mỗi phần càng nhỏ.
+- Em nhớ kiểm tra xem các phần có bằng nhau không.
+- Với cùng một hình, càng chia thành nhiều phần bằng nhau thì mỗi phần càng nhỏ.
 - Muốn tìm $\dfrac{1}{n}$ của một số, em lấy số đó chia cho $n$.
 
 ## Em tự kiểm tra
@@ -187,10 +187,10 @@ $20:5=4$ quả.
 :::game
 **Cần có:** một tờ giấy vuông và một nắm kẹo hoặc hạt đậu.
 
-1. Con gấp tờ giấy làm đôi. Hai nửa có chồng khít lên nhau không? Mỗi nửa là $\dfrac{1}{2}$ tờ giấy.
-2. Gấp tiếp một lần nữa. Mở ra, con đếm được mấy phần? Mỗi phần là $\dfrac{1}{4}$.
-3. Bố mẹ đưa $12$ cái kẹo và nói "chia cho $3$ người". Con chia, rồi nói "$\dfrac{1}{3}$ của $12$ là $4$".
-4. Đổi số kẹo và số người. Ai chia đều trước thì thắng.
+1. Con gấp đôi tờ giấy vuông sao cho hai nửa chồng khít lên nhau. Mỗi nửa là $\dfrac{1}{2}$ tờ giấy.
+2. Con gấp đôi thêm một lần rồi mở ra. Con đếm được mấy phần bằng nhau? Mỗi phần là $\dfrac{1}{4}$ tờ giấy.
+3. Bố mẹ đưa con $12$ cái kẹo để chia đều cho $3$ người. Con chia xong rồi đọc “$\dfrac{1}{3}$ của $12$ là $4$”.
+4. Cả nhà đổi số kẹo và số người rồi thi xem ai chia đều nhanh hơn.
 
 Chơi $5$ phút thôi, dừng khi con còn đang vui.
 :::

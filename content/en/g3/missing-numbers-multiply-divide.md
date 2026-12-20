@@ -10,17 +10,17 @@ minutes: 15
 - Check the answer and solve word problems that ask for the number of groups or the starting number.
 :::
 
-Each box holds $6$ pens. A teacher has some such boxes, with $24$ pens altogether. How many boxes of pens does the teacher have?
+A teacher packs $6$ pens in each box. There are $24$ pens altogether. How many boxes does the teacher have?
 
-We do not know how many boxes there are, so we leave a gap and write $6\times\square=24$. How can we find the number that belongs in the gap without guessing? Once you know the method, you can find it quickly and then check it.
+Leave a space for the number of boxes and write $6\times\square=24$. Which multiplication fact could help you fill the space? Multiply to check that you get the right total.
 
 ## Let's explore
 
-Let us recall the $6$ times table: $6\times4=24$. In this multiplication, $6$ and $4$ are the numbers we multiply together, and we call them **factors**. The answer, $24$, is the **product**.
+Which fact in the $6$ times table gives the total number of pens? It’s $6\times4=24$. The numbers $6$ and $4$ are the **factors**, and the result, $24$, is the **product**.
 
 From $6\times4=24$ we can also write the divisions $24\div6=4$ and $24\div4=6$. Look at $24\div6=4$. The number $24$ is the **dividend**, $6$ is the **divisor** and $4$ is the **quotient**. Each number has its own name, and knowing the names helps you see which one you are looking for.
 
-Back to the teacher's story. There are $24$ pens altogether, shared equally into boxes with $6$ in each. To find the number of boxes, we ask how many times the pens in one box fit into all the pens. That is $24\div6=4$, and it answers the teacher's question.
+Picture the teacher packing $24$ pens into boxes of $6$. To find how many boxes that makes, work out $24\div6=4$. Now you know how many boxes the teacher has.
 
 ![Four boxes with six pens in each, for 24 pens in total.](/assets/img/lesson-figures/missing-numbers-multiply-divide.svg)
 
@@ -30,11 +30,11 @@ The missing factor is the product divided by the known factor.
 If $6\times\square=24$, then $\square=24\div6=4$.
 :::
 
-Now look at $24\div6=4$ again, but with one number hidden. How do we find the hidden number? Let us look at each case.
+Look at $24\div6=4$. What if you cover the number before the division sign? What changes if you cover the number after it?
 
 - If we know the divisor $6$ and the quotient $4$: each group has $6$, there are $4$ groups, so together they make the dividend, $4\times6=24$.
 - If we know the dividend $24$ and the quotient $4$: we split $24$ into $4$ equal groups, each group has $24\div4=6$, so the divisor is $6$.
-Notice that to find a dividend we multiply, and to find a divisor we divide.
+To find the dividend, multiply the quotient by the divisor. To find the divisor, divide the dividend by the quotient.
 
 :::theorem Finding a missing dividend or divisor
 The dividend is the quotient times the divisor.
@@ -44,11 +44,11 @@ The divisor is the dividend divided by the quotient.
 If $\square\div6=4$, then $\square=4\times6=24$. If $24\div\square=4$, then $\square=24\div4=6$.
 :::
 
-Why does this work? Multiplication and division undo each other. Multiply by a number and then divide by it, and you are back where you started. That is why we use the inverse operation to find a hidden number.
+Why use the inverse operation? Try multiplying by any number other than zero, then divide by that same number. You get back to where you started because multiplication and division undo each other.
 
 ## Examples
 
-We start with an example where the missing factor comes first. Name each number, then choose the operation.
+The missing factor comes first. Name the missing part before you choose an operation.
 
 :::example Find $\square$ when $\square\times7=35$
 **Solution.** $\square$ is a missing factor, so we divide the product by the known factor:
@@ -58,7 +58,7 @@ $$\square=35\div7=5.$$
 So $\square=5$.
 :::
 
-The missing factor can also come second. The method does not change: divide the product by the known factor.
+Now the second factor is missing. You can still divide the product by the known factor.
 
 :::example Find $\square$ when $8\times\square=56$
 **Solution.** Divide the product by the known factor, $8$:
@@ -68,7 +68,7 @@ $$\square=56\div8=7.$$
 So $\square=7$.
 :::
 
-This time the hidden number is the dividend. Should we multiply or divide? Have a think before you read the solution.
+The dividend is missing this time. Would you multiply or divide? Try deciding before you read the solution.
 
 :::example Find $\square$ when $\square\div4=9$
 **Solution.** $\square$ is the dividend, so we multiply the quotient by the divisor:
@@ -78,7 +78,7 @@ $$\square=9\times4=36.$$
 So $\square=36$.
 :::
 
-Now for a missing divisor. This is a spot where many learners slip, so we go slowly.
+Now the box comes after the division sign. Which two numbers will help you find the divisor?
 
 :::example Find $\square$ when $42\div\square=6$
 **Solution.** $\square$ is the divisor, so we divide the dividend by the quotient:
@@ -88,7 +88,7 @@ $$\square=42\div6=7.$$
 So $\square=7$.
 :::
 
-Now let us use the method on something from school life: standing in rows. We know how many pupils there are and how many stand in each row, and we need to find the number of rows.
+Imagine your class standing in equal rows. You know the total number of pupils and how many are in each row. How could you find the number of rows?
 
 :::example Standing in rows
 $45$ pupils stand in equal rows of $9$. How many rows are there?
@@ -126,8 +126,8 @@ A good habit is to check: put your answer in the gap and see whether the calcula
 - Missing factor $=$ product $\div$ known factor.
 - Missing dividend $=$ quotient $\times$ divisor.
 - Missing divisor $=$ dividend $\div$ quotient.
-- Use the times tables and division facts; always check by putting your answer in the box.
-The question at the start was how many boxes the teacher has. Now you know how to find any missing number: name each number, use the inverse operation, then check.
+- Use the times tables and division facts to calculate. Put the answer back in the box to check.
+Think back to the boxes of pens. You found the number of boxes and multiplied to check the total. Next time you see a gap, name the missing part before choosing an operation.
 
 ## Practice
 
@@ -148,7 +148,7 @@ c) $\square\times9=81$.
 **What you need:** the missing factor is the product divided by the known factor.
 
 **Steps:**
-1. What do we know? The product and one factor.
+1. Point to the product and the known factor in each multiplication.
 2. Divide the product by the known factor, then check.
 
 ::solution
@@ -183,7 +183,7 @@ c) $\square\div9=7$.
 
 **Steps:**
 1. Which numbers are the quotient and the divisor?
-2. Multiply them, then check.
+2. Multiply the quotient by the divisor and put the answer back in the box to check.
 
 ::solution
 In each division, $\square$ is the dividend. To find the dividend, we multiply the quotient by the divisor.
@@ -213,7 +213,7 @@ Remember the $9$ times table. Work out $9\times6$. Then find $\square$ when $\sq
 
 **Steps:**
 1. Work out $9\times6$.
-2. Compare with $\square\times9=54$.
+2. Compare your result with $\square\times9=54$. Does swapping the factors change the product?
 
 ::solution
 Work out $9\times6$: we have $9\times6=10\times6-6=60-6=54$.
@@ -243,7 +243,7 @@ c) $90\div\square=9$.
 **What you need:** the divisor is the dividend divided by the quotient.
 
 **Steps:**
-1. Which numbers are the dividend and the quotient?
+1. The divisor is missing. Which numbers give you the dividend and the quotient?
 2. Divide the dividend by the quotient, then check.
 
 ::solution
@@ -279,7 +279,7 @@ c) $48\div\square=6$.
 **What you need:** decide whether $\square$ is a factor, a dividend or a divisor.
 
 **Steps:**
-1. Name $\square$ in each sum.
+1. Look at the position of $\square$ in each calculation. Which part is missing?
 2. Use the matching rule.
 
 ::solution
@@ -307,7 +307,7 @@ Lan solved $36\div\square=4$ like this: "$\square=36\times4=144$". Where did Lan
 **What you need:** in $36\div\square=4$, $\square$ is the divisor.
 
 **Steps:**
-1. Which operation finds a missing divisor?
+1. Lan needs to find the divisor. Which number should she divide by which?
 2. Check Lan's answer: does $36\div144$ equal $4$?
 
 ::solution
@@ -334,8 +334,8 @@ b) Some pens are shared equally among $7$ children, $6$ pens each. How many pens
 **What you need:** read the story and decide whether the missing number is a factor, a dividend or a divisor.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Write a sum with a box, find the box, then write the answer with its unit.
+1. What does each story tell you, and what do you need to find?
+2. Write an equation with a box, find the missing number and give your answer with its unit.
 
 ::solution
 Solution
@@ -368,7 +368,7 @@ b) $63\div\square=3\times3$.
 **What you need:** work out the side you already know first, then find the missing number.
 
 **Steps:**
-1. Work out $4\times9$ and $3\times3$.
+1. Simplify the right side of each equation first by working out $4\times9$ and $3\times3$.
 2. Find $\square$ with the matching rule and check.
 
 ::solution

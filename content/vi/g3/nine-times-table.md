@@ -10,21 +10,21 @@ young: true
 - Dùng bảng nhân $9$ để chia cho $9$.
 :::
 
-Bà nướng bánh. Mỗi khay có $9$ cái bánh. Bà nướng $3$ khay thì được bao nhiêu cái bánh? Mình cùng đếm nhé.
+Bà vừa nướng bánh, mỗi khay có $9$ cái. Nếu bà nướng $3$ khay như thế, em sẽ đếm thế nào cho nhanh?
 
 ## Đếm theo nhóm 9
 
-Mỗi khay là một nhóm $9$ cái bánh.
+Em nhìn từng khay nhé. Mỗi khay là một nhóm $9$ cái bánh.
 
 :::objects 3 khay bánh, mỗi khay 9 cái
 🧁 9 3
 :::
 
-Em đếm từng khay: $9$, rồi $18$, rồi $27$.
+Em chỉ vào từng khay và đếm số bánh đã có. Ta được $9$, rồi $18$, rồi $27$.
 
-Có $3$ nhóm, mỗi nhóm $9$. Em viết $9\times3=27$.
+Có $3$ nhóm, mỗi nhóm $9$ cái bánh, nên em viết $9\times3=27$.
 
-Mỗi khi thêm một khay, số bánh tăng thêm $9$.
+Thêm một khay nữa, em chỉ cần đếm thêm $9$ cái bánh.
 
 ## Bảng nhân 9
 
@@ -38,7 +38,7 @@ Mỗi khi thêm một khay, số bánh tăng thêm $9$.
 | $54$ | $63$ | $72$ | $81$ | $90$ |
 :::
 
-Mẹo nhỏ: $9$ chỉ kém $10$ một chút. Em lấy $10$ lần, rồi bớt đi một lần.
+Vì $9$ kém $10$ một đơn vị, em có thể lấy $10$ lần số cần nhân rồi bớt đi một lần số ấy.
 
 :::example Tính $9\times4$
 **Lời giải.** Em tính $10\times4=40$. Bớt đi một lần $4$: $40-4=36$.
@@ -46,11 +46,11 @@ Mẹo nhỏ: $9$ chỉ kém $10$ một chút. Em lấy $10$ lần, rồi bớt �
 Vậy $9\times4=36$.
 :::
 
-Em nhìn bảng nhân $9$ thêm một lần. Cộng hai chữ số của mỗi tích, em luôn được $9$: $1+8=9$, $2+7=9$, $3+6=9$.
+Em thử cộng hai chữ số của từng tích có hai chữ số trong bảng nhân $9$ nhé. Tổng luôn bằng $9$, chẳng hạn $1+8=9$, $2+7=9$, $3+6=9$.
 
 ## Từ nhân sang chia
 
-Bà có $45$ cái bánh. Bà xếp lên các khay, mỗi khay $9$ cái. Bà cần mấy khay?
+Bây giờ bà có $45$ cái bánh, mỗi khay xếp được $9$ cái. Em thử tính ngược lại xem bà cần mấy khay nhé.
 
 :::objects 45 cái bánh xếp thành 5 khay
 🧁 9 5
@@ -73,7 +73,7 @@ Vậy $45:9=5$. Bà cần $5$ khay.
 Tính: $9\times2$, $9\times5$, $9\times7$.
 
 ::hint
-Em lấy $10$ lần rồi bớt đi một lần.
+Em lấy $10$ lần số thứ hai rồi trừ đi chính số thứ hai.
 
 ::solution
 $9\times2=20-2=18$.
@@ -87,7 +87,7 @@ $9\times7=70-7=63$.
 Mỗi khay có $9$ cái bánh. Hỏi $6$ khay có bao nhiêu cái bánh?
 
 ::hint
-Có $6$ nhóm, mỗi nhóm $9$ cái. Em làm phép nhân.
+Có $6$ khay, mỗi khay $9$ cái bánh. Phép tính nào cho em biết tổng số bánh?
 
 ::solution
 Số bánh là: $9\times6=54$ (cái bánh).
@@ -99,7 +99,7 @@ Số bánh là: $9\times6=54$ (cái bánh).
 Tính: $18:9$, $63:9$, $81:9$.
 
 ::hint
-Em tìm trong bảng nhân $9$ xem $9$ nhân mấy thì được số đó.
+Em tìm từng số bị chia trong bảng nhân $9$. Lấy $9$ nhân với mấy thì được số đó?
 
 ::solution
 $9\times2=18$ nên $18:9=2$.
@@ -113,7 +113,7 @@ $9\times9=81$ nên $81:9=9$.
 Có $72$ quả cam xếp đều vào $9$ cái giỏ. Hỏi mỗi giỏ có mấy quả cam?
 
 ::hint
-Chia $72$ quả thành $9$ phần bằng nhau. Em làm phép chia.
+Em chia đều $72$ quả cam vào $9$ giỏ. Muốn tìm số cam trong mỗi giỏ, em tính thế nào?
 
 ::solution
 Số cam mỗi giỏ là: $72:9=8$ (quả).
@@ -126,9 +126,9 @@ Thử lại: $9\times8=72$. Đúng.
 ## Tóm tắt
 
 - Bảng nhân $9$: $9,\ 18,\ 27,\ 36,\ 45,\ 54,\ 63,\ 72,\ 81,\ 90$.
-- Thêm một nhóm thì tích tăng thêm $9$.
-- Mẹo: $9\times n=10\times n-n$.
-- Từ $9\times5=45$ ta có $45:9=5$.
+- Cứ thêm một nhóm, tích lại tăng thêm $9$.
+- Em có thể nhẩm nhanh bằng cách tính $9\times n=10\times n-n$.
+- Biết $9\times5=45$, em suy ra $45:9=5$.
 
 ## Em tự kiểm tra
 
@@ -167,10 +167,10 @@ $9\times4=36$ nên $36:9=4$ khay.
 :::game
 **Mẹo bàn tay cho bảng nhân 9.**
 
-1. Con xòe $10$ ngón tay. Đếm từ trái sang phải, từ $1$ đến $10$.
+1. Con xòe cả $10$ ngón tay rồi đếm từ trái sang phải, từ $1$ đến $10$.
 2. Muốn tính $9\times3$, con gập ngón thứ $3$ xuống.
-3. Bên trái ngón gập có $2$ ngón, bên phải có $7$ ngón. Vậy $9\times3=27$.
-4. Bố mẹ đọc các phép tính khác, con dùng bàn tay để trả lời. Rồi đổi vai.
+3. Con đếm được $2$ ngón bên trái ngón gập và $7$ ngón bên phải. Đọc số chục rồi số đơn vị, con được $9\times3=27$.
+4. Bố mẹ đố con vài phép nhân khác trong bảng. Con dùng ngón tay để trả lời rồi hai bên đổi vai.
 
 Chơi $5$ phút thôi, dừng khi con còn đang vui.
 :::
