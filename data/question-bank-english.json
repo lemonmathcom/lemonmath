@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51431,
+  "questionCount": 51345,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -58790,6 +58790,21 @@
     "2b84407e2e9dfb8c84a6ab5b": {"source":"Giá trị nhỏ nhất của [[LM0]] là [[LM1]], đạt khi [[LM2]].","en":"The minimum value of [[LM0]] is [[LM1]], reached when [[LM2]]."},
     "c2b9b9bb40bb4b9c8be3f8b7": {"source":"[[LM0]]Giá trị nhỏ nhất của [[LM1]] là [[LM2]], đạt khi [[LM3]].[[LM4]]\n","en":"[[LM0]]The minimum value of [[LM1]] is [[LM2]], reached when [[LM3]].[[LM4]]\n"},
     "bb41a1d40f0c2ecce98c1e82": {"source":"[[LM0]]Em tách để tạo bình phương của một hiệu: [[LM1]].[[LM2]]\n[[LM3]]Vì [[LM4]] với mọi [[LM5]] nên [[LM6]]. Dấu bằng xảy ra khi [[LM7]], tức là [[LM8]].[[LM9]]\n[[LM10]]Vậy giá trị nhỏ nhất của [[LM11]] là [[LM12]], đạt được khi [[LM13]].[[LM14]]\n","en":"[[LM0]]Split the expression to make the square of a difference: [[LM1]].[[LM2]]\n[[LM3]]Since [[LM4]] for every [[LM5]], [[LM6]]. Equality holds when [[LM7]], that is, [[LM8]].[[LM9]]\n[[LM10]]So the minimum value of [[LM11]] is [[LM12]], reached when [[LM13]].[[LM14]]\n"},
-    "ffd42d0dd4b76c84e774ed68": {"source":"Tìm giá trị nhỏ nhất","en":"Finding a minimum value"}
+    "ffd42d0dd4b76c84e774ed68": {"source":"Tìm giá trị nhỏ nhất","en":"Finding a minimum value"},
+    "f95d3f509967604dc487fd07": {"source":"Đề kiểm tra giữa học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Nguyễn Huệ, huyện Châu Đức","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester II, [[LM1]]–[[LM2]] – Nguyễn Huệ Lower Secondary School, Châu Đức District"},
+    "32ac912c68a4c1666c1fe0e9": {"source":"[[LM0]]Đại lượng [[LM1]] tỉ lệ nghịch với đại lượng [[LM2]] theo hệ số tỉ lệ [[LM3]]. Công thức nào viết sai?[[LM4]]\n","en":"[[LM0]]The quantity [[LM1]] is inversely proportional to [[LM2]] with constant of proportionality [[LM3]]. Which equation is incorrect?[[LM4]]\n"},
+    "a1d95a38cd34b225339ef5c1": {"source":"[[LM0]]Từ [[LM1]] suy ra [[LM2]] và [[LM3]]. Chẳng hạn, khi [[LM4]] thì [[LM5]] nên [[LM6]]. Vì vậy công thức ở D sai.[[LM7]]\n","en":"[[LM0]]It follows from [[LM1]] that [[LM2]] and [[LM3]]. For example, when [[LM4]], we have [[LM5]], so [[LM6]]. Thus the equation in D is incorrect.[[LM7]]\n"},
+    "8269aed2414d42cff33b7d5a": {"source":"[[LM0]]Từ công thức [[LM1]] ta nói [[LM2]] và [[LM3]] tỉ lệ nghịch với nhau theo hệ số tỉ lệ:[[LM4]]\n","en":"[[LM0]]Given [[LM1]], what is the constant of inverse proportionality between [[LM2]] and [[LM3]]?[[LM4]]\n"},
+    "0f34a4f54b02b34beb2fd30e": {"source":"[[LM0]]Vì [[LM1]] nên [[LM2]]. Hệ số tỉ lệ nghịch là [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]], we have [[LM2]]. The constant of inverse proportionality is [[LM3]].[[LM4]]\n"},
+    "59967afd2c3d21b41b83406c": {"source":"[[LM0]]Cho [[LM1]], góc tương ứng với góc [[LM2]] là:[[LM3]]\n","en":"[[LM0]]Given [[LM1]], which angle corresponds to angle [[LM2]]?[[LM3]]\n"},
+    "12c408ac8a3f39e5fc916f75": {"source":"[[LM0]]góc A[[LM1]]\n","en":"[[LM0]]Angle A[[LM1]]\n"},
+    "101634feeeb1ffd5088cbb5f": {"source":"[[LM0]]góc B[[LM1]]\n","en":"[[LM0]]Angle B[[LM1]]\n"},
+    "6530507300bd3fb7bcb1c90f": {"source":"[[LM0]]góc C[[LM1]]\n","en":"[[LM0]]Angle C[[LM1]]\n"},
+    "53dcb9ad983c7e96b2d60c1f": {"source":"[[LM0]]Không có góc nào[[LM1]]\n","en":"[[LM0]]None of the angles[[LM1]]\n"},
+    "0fd6213ce673357dcc77aa7c": {"source":"[[LM0]]Do [[LM1]], các đỉnh tương ứng theo thứ tự là [[LM2]], [[LM3]], [[LM4]]. Vậy góc tương ứng với góc [[LM5]] là góc [[LM6]].[[LM7]]\n","en":"[[LM0]]Since [[LM1]], the corresponding vertices in order are [[LM2]], [[LM3]], and [[LM4]]. Therefore, angle [[LM5]] corresponds to angle [[LM6]].[[LM7]]\n"},
+    "6da4e83cfc7cbbd3f1b775a7": {"source":"[[LM0]][[LM1]] cân tại [[LM2]], cạnh [[LM3]] thì cạnh [[LM4]] có độ dài bao nhiêu?[[LM5]]\n","en":"[[LM0]]In [[LM1]], which is isosceles with vertex angle at [[LM2]], we have [[LM3]]. What is the length of [[LM4]]?[[LM5]]\n"},
+    "2050d3e51d6c0c01bab2a914": {"source":"[[LM0]]Tam giác [[LM1]] cân tại [[LM2]] nên hai cạnh bên bằng nhau: [[LM3]].[[LM4]]\n","en":"[[LM0]]Triangle [[LM1]] is isosceles with vertex angle at [[LM2]], so its two legs have equal lengths. Hence [[LM3]].[[LM4]]\n"},
+    "cdce004c9593c667ccb49658": {"source":"[[LM0]]Tìm [[LM1]] và [[LM2]], biết [[LM3]] và [[LM4]].[[LM5]]\n","en":"[[LM0]]Find [[LM1]] and [[LM2]] given [[LM3]] and [[LM4]].[[LM5]]\n"},
+    "05ff13db0e0ff3a4814c56e7": {"source":"[[LM0]]Đặt [[LM1]]. Khi đó [[LM2]] và [[LM3]]. Từ [[LM4]] suy ra [[LM5]], nên [[LM6]]. Vậy [[LM7]] và [[LM8]].[[LM9]]\n","en":"[[LM0]]Let [[LM1]]. Then [[LM2]] and [[LM3]]. From [[LM4]] we obtain [[LM5]], so [[LM6]]. Thus [[LM7]] and [[LM8]].[[LM9]]\n"}
   }
 }

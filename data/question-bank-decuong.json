@@ -3503,6 +3503,14 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "b4065b99f8b4a03db155af78af69747291d85bbc"
+  },
+  "tdlyw3": {
+   "grade": 7,
+   "title": "Đề kiểm tra giữa học kì II môn Toán 7 năm học 2024–2025 – Trường THCS Nguyễn Huệ, huyện Châu Đức",
+   "source": "Trường THCS Nguyễn Huệ, huyện Châu Đức",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "6ca0f6af8ea416cf9de02cfa81a1c6dc24c875f4"
   }
  },
  "questions": [
@@ -47579,6 +47587,106 @@
    "lesson": "g8/intro-algebraic-fractions",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "tdlyw3",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ $a = -5$. Công thức nào viết sai?",
+   "options": [
+    "$y = \\frac{-5}{x}$",
+    "$x = \\frac{-5}{y}$",
+    "$x . y = -5$",
+    "$x + y = -5$"
+   ],
+   "answer": "D",
+   "solution": "Từ $y=\\frac{-5}{x}$ suy ra $xy=-5$ và $x=\\frac{-5}{y}$. Chẳng hạn, khi $x=1$ thì $y=-5$ nên $x+y=-4$. Vì vậy công thức ở D sai.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "tdlyw3",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Từ công thức $v . t = 20$ ta nói $v$ và $t$ tỉ lệ nghịch với nhau theo hệ số tỉ lệ:",
+   "options": [
+    "$v$",
+    "$t$",
+    "$20$",
+    "$0$"
+   ],
+   "answer": "C",
+   "solution": "Vì $vt=20$ nên $v=\\frac{20}{t}$. Hệ số tỉ lệ nghịch là $20$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "tdlyw3",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\Delta ABC = \\Delta MNP$, góc tương ứng với góc $M$ là:",
+   "options": [
+    "góc A",
+    "góc B",
+    "góc C",
+    "Không có góc nào"
+   ],
+   "answer": "A",
+   "solution": "Do $\\Delta ABC = \\Delta MNP$, các đỉnh tương ứng theo thứ tự là $A \\leftrightarrow M$, $B \\leftrightarrow N$, $C \\leftrightarrow P$. Vậy góc tương ứng với góc $M$ là góc $A$.",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "NB"
+   ]
+  },
+  {
+   "code": "tdlyw3",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Tam giác cân. Đường trung trực của đoạn thẳng",
+   "variant": false,
+   "prompt": "$\\Delta ABC$ cân tại $A$, cạnh $AB = 6 \\text{ cm}$ thì cạnh $AC$ có độ dài bao nhiêu?",
+   "options": [
+    "6 cm",
+    "5 cm",
+    "7 cm",
+    "12 cm"
+   ],
+   "answer": "A",
+   "solution": "Tam giác $ABC$ cân tại $A$ nên hai cạnh bên bằng nhau: $AC = AB = 6 \\text{ cm}$.",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "tdlyw3",
+   "type": "tl",
+   "anchor": "bai-3",
+   "title": "Bài 3",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Tìm $x$ và $y$, biết $\\frac{x}{5} = \\frac{y}{3}$ và $x - y = 8$.",
+   "options": [],
+   "answer": "$x = 20, y = 12$",
+   "solution": "Đặt $\\frac{x}{5}=\\frac{y}{3}=k$. Khi đó $x=5k$ và $y=3k$. Từ $x-y=8$ suy ra $2k=8$, nên $k=4$. Vậy $x=20$ và $y=12$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
    ]
   }
  ]
