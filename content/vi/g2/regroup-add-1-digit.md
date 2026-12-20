@@ -17,9 +17,9 @@ young: true
 ✏️ 5
 :::
 
-Có $17$ bút. Thêm $5$ bút. Gộp $7+5=12$ bút rời thành một bó và hai bút.
+Em có $17$ chiếc bút, rồi thêm $5$ chiếc nữa. Nhìn những chiếc bút rời nhé. Gộp $7+5=12$ chiếc, em bó được một bó mười và còn hai chiếc rời.
 
-Viết $2$ đơn vị, nhớ $1$ chục. Ta có $17+5=22$.
+Hai chiếc rời cho biết em viết $2$ ở hàng đơn vị. Bó mới là $1$ chục cần nhớ. Vậy $17+5=22$.
 
 ## Cùng làm 1
 
@@ -39,7 +39,7 @@ Viết $2$ đơn vị, nhớ $1$ chục. Ta có $17+5=22$.
 $69+7=\square$
 
 ::hint
-Đủ mười que rời thì bó lại.
+Gộp chín với bảy. Sau khi bó một chục, còn mấy chiếc rời?
 
 ::solution
 Đơn vị · $9+7=16$. Viết $6$, nhớ $1$. Chục · $6+0+1=7$. $69+7=76$.
@@ -49,7 +49,7 @@ $69+7=\square$
 $24+8=\square$
 
 ::hint
-Đủ mười que rời thì bó lại.
+Cộng bốn với tám trước. Bó mới sẽ được cộng vào hàng nào?
 
 ::solution
 Đơn vị · $4+8=12$. Viết $2$, nhớ $1$. Chục · $2+0+1=3$. $24+8=32$.
@@ -61,7 +61,7 @@ $24+8=\square$
 $37+5=\square$
 
 ::hint
-Đủ mười que rời thì bó lại.
+Bảy cộng năm giống ví dụ bút chì. Lần này em có sẵn mấy chục?
 
 ::solution
 Đơn vị · $7+5=12$. Viết $2$, nhớ $1$. Chục · $3+0+1=4$. $37+5=42$.
@@ -71,7 +71,7 @@ $37+5=\square$
 $58+7=\square$
 
 ::hint
-Đủ mười que rời thì bó lại.
+Gộp tám với bảy rồi cộng chục mới vào năm chục ban đầu.
 
 ::solution
 Đơn vị · $8+7=15$. Viết $5$, nhớ $1$. Chục · $5+0+1=6$. $58+7=65$.
@@ -79,8 +79,8 @@ $58+7=\square$
 
 ## Tóm tắt
 
-- Viết $2$ đơn vị, nhớ $1$ chục.
-- Ta có $17+5=22$.
+- Với những chiếc bút này, em viết $2$ đơn vị, nhớ $1$ chục.
+- Tính cả bó mới, ta có $17+5=22$.
 
 ## Em tự kiểm tra
 
@@ -117,7 +117,7 @@ $38+5=43$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bó mười que bằng dây.
-2. Thêm tám que rồi bốn que.
-3. Con làm bó mới và đếm.
+1. Cùng con dùng dây buộc mười que thành một bó.
+2. Đặt cạnh bó ấy tám que rời, rồi thêm bốn que nữa.
+3. Con bó thêm một chục rồi đếm số bó và số que rời.
 :::

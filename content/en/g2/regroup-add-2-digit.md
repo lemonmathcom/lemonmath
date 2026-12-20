@@ -17,9 +17,9 @@ young: true
 🖍️ 4
 :::
 
-You have $18$ crayons and a friend has $14$. Together you have $8+4=12$ loose crayons. Pack another box of ten.
+You have $18$ crayons and your friend has $14$. Look outside the boxes. With $8+4=12$ loose crayons, you can fill another box of ten.
 
-Include the new ten when adding tens. So $18+14=32$.
+Count the new box when you add the tens. Together you have $18+14=32$ crayons.
 
 ## Try together 1
 
@@ -39,7 +39,7 @@ Ones · $8+6=14$. Write $4$ and carry $1$. Tens · $4+3+1=8$. $48+36=84$.
 $59+27=\square$
 
 ::hint
-Add ones first. Include any new ten.
+Add nine and seven. What joins the five tens and two tens?
 
 ::solution
 Ones · $9+7=16$. Write $6$ and carry $1$. Tens · $5+2+1=8$. $59+27=86$.
@@ -49,7 +49,7 @@ Ones · $9+7=16$. Write $6$ and carry $1$. Tens · $5+2+1=8$. $59+27=86$.
 $24+18=\square$
 
 ::hint
-Add ones first. Include any new ten.
+Four plus eight matches eight plus four in the example. What do you carry?
 
 ::solution
 Ones · $4+8=12$. Write $2$ and carry $1$. Tens · $2+1+1=4$. $24+18=42$.
@@ -61,7 +61,7 @@ Ones · $4+8=12$. Write $2$ and carry $1$. Tens · $2+1+1=4$. $24+18=42$.
 $37+25=\square$
 
 ::hint
-Add ones first. Include any new ten.
+Combine seven and five. Write the leftover ones before adding tens.
 
 ::solution
 Ones · $7+5=12$. Write $2$ and carry $1$. Tens · $3+2+1=6$. $37+25=62$.
@@ -71,7 +71,7 @@ Ones · $7+5=12$. Write $2$ and carry $1$. Tens · $3+2+1=6$. $37+25=62$.
 $33+39=\square$
 
 ::hint
-Add ones first. Include any new ten.
+Both numbers have three tens. What extra ten comes from adding three and nine?
 
 ::solution
 Ones · $3+9=12$. Write $2$ and carry $1$. Tens · $3+3+1=7$. $33+39=72$.
@@ -79,8 +79,8 @@ Ones · $3+9=12$. Write $2$ and carry $1$. Tens · $3+3+1=7$. $33+39=72$.
 
 ## Summary
 
-- Include the new ten when adding tens.
-- So $18+14=32$.
+- Include the ten made from the ones when adding tens.
+- Counting all the crayons gives $18+14=32$.
 
 ## Check yourself
 
@@ -117,7 +117,7 @@ $47+25=72$.
 ## Play with your family
 
 :::game
-1. Each draws a bundle of ten and six loose sticks.
-2. Circle another ten.
-3. Count bundles and ones.
+1. Each player draws a bundle of ten and six loose sticks.
+2. Circle ten loose sticks from both drawings to make another bundle.
+3. Count all the bundles and remaining loose sticks.
 :::
