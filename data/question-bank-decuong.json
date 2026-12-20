@@ -3623,6 +3623,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "96367b4fb6768856a3a6db138ead414b3257bb81"
+  },
+  "ox7pfz": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 8 năm học 2023–2024 – Phòng GD&ĐT Bố Trạch",
+   "source": "Phòng GD&ĐT Bố Trạch",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "05bccc46f9b9872316a6f35ce90f2d6092ae7e49"
+  },
+  "jmk2yn": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 8 năm học 2023–2024 – Phòng GD&ĐT Bình Lục",
+   "source": "Phòng GD&ĐT Bình Lục",
+   "year": "2023-2024",
+   "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-08/jmk2yn/de-goc.pdf",
+   "sha1": "0afb4dddb52588a1a0fbe2bb6a62f932d9db497d"
   }
  },
  "questions": [
@@ -49246,6 +49262,216 @@
    "answer": "C",
    "solution": "Hai tam giác vuông tại $A$ và $M$ có cạnh huyền tương ứng là $BC, NP$; các cặp cạnh góc vuông tương ứng là $(AB, MN)$ và $(AC, MP)$. Do đó $\\frac{BC}{NP} = \\frac{AB}{MN}$.",
    "lesson": "g8/right-triangle-similarity",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ox7pfz",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Trong các biểu thức, biểu thức nào không phải là đơn thức?",
+   "options": [
+    "$\\frac14$",
+    "$2x$",
+    "$-3xy^2z^4$",
+    "$x+y$"
+   ],
+   "answer": "D",
+   "solution": "Đơn thức chỉ gồm một số, một biến hoặc tích các số và biến. Biểu thức $x+y$ là tổng hai đơn thức nên không phải đơn thức.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ox7pfz",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Bậc của đa thức $x^6y^2+3x^2$ là",
+   "options": [
+    "$7$",
+    "$8$",
+    "$3$",
+    "$2$"
+   ],
+   "answer": "B",
+   "solution": "Bậc hạng tử thứ nhất là $6+2=8$, hạng tử thứ hai là $2$. Bậc đa thức là $\\max(8,2)=8$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ox7pfz",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Kết quả của tích $(3x+5y)(3x-5y)$ là",
+   "options": [
+    "$9x^2-25y^2$",
+    "$9x-25y$",
+    "$3x^2-5y^2$",
+    "$9x^2-5y^2$"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng hằng đẳng thức hiệu hai bình phương: $(3x+5y)(3x-5y)=(3x)^2-(5y)^2=9x^2-25y^2$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ox7pfz",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hình chữ nhật",
+   "variant": false,
+   "prompt": "Hình bình hành có hai đường chéo bằng nhau là:",
+   "options": [
+    "Hình thoi",
+    "Hình thang vuông",
+    "Hình vuông",
+    "Hình chữ nhật"
+   ],
+   "answer": "D",
+   "solution": "Hình bình hành có hai đường chéo bằng nhau là hình chữ nhật.",
+   "lesson": "g8/rectangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ox7pfz",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+   "variant": false,
+   "prompt": "Trong các dữ liệu sau, dữ liệu nào là số liệu liên tục?",
+   "options": [
+    "Số trường THCS tại các huyện, thị xã trong tỉnh.",
+    "Tên các huyện, thị xã trong tỉnh.",
+    "Số cân nặng của lần lượt các bạn học sinh trong lớp.",
+    "Kết quả xếp loại học lực của các bạn học sinh trong lớp."
+   ],
+   "answer": "C",
+   "solution": "Cân nặng là đại lượng đo được và có thể nhận các giá trị liên tục trong một khoảng.",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ox7pfz",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình chữ nhật",
+   "variant": false,
+   "prompt": "Hình bình hành MNPQ là hình chữ nhật khi",
+   "options": [
+    "$MN=NP$",
+    "$NP=QP$",
+    "$MP=NQ$",
+    "$MP\\perp NQ$"
+   ],
+   "answer": "C",
+   "solution": "Hình bình hành có hai đường chéo bằng nhau là hình chữ nhật. Điều kiện là $MP=NQ$.",
+   "lesson": "g8/rectangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ox7pfz",
+   "type": "mc",
+   "anchor": "cau-14",
+   "title": "Câu 14",
+   "skill": "Đường trung bình của tam giác",
+   "variant": false,
+   "prompt": "Cho $MN$ là đường trung bình của tam giác $ABC$ ($MN\\parallel BC$). Biết $BC=17\\text{cm}$, độ dài đoạn thẳng $MN$ là",
+   "options": [
+    "$30\\text{ cm}$",
+    "$15\\text{ cm}$",
+    "$10\\text{ cm}$",
+    "$8,5\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Đường trung bình bằng nửa cạnh thứ ba: $MN=\\frac{BC}{2}=\\frac{17}{2}=8,5\\text{ cm}$.",
+   "lesson": "g8/triangle-midline",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jmk2yn",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng",
+   "variant": false,
+   "prompt": "Khi gieo một con xúc xắc, bạn Lan nhận thấy trong 10 lần gieo thì mặt 6 chấm xuất hiện 4 lần. Xác suất thực nghiệm cho biến cố “ Mặt xuất hiện 6 chấm ” là",
+   "options": [
+    "$\\frac{3}{5}$.",
+    "$\\frac{1}{6}$.",
+    "$\\frac{10}{6}$.",
+    "$\\frac{2}{5}$."
+   ],
+   "answer": "D",
+   "solution": "Xác suất thực nghiệm của biến cố “mặt xuất hiện 6 chấm” là $\\frac{4}{10} = \\frac{2}{5}$.",
+   "lesson": "g8/experimental-theoretical-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jmk2yn",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng",
+   "variant": false,
+   "prompt": "Một hộp có 1 thẻ màu xanh, 1 thẻ màu đỏ và 1 thẻ màu vàng có kích thước và khối lượng như nhau. Mỗi lần bạn Sơn lấy ngẫu nhiên 1 thẻ trong hộp, ghi lại màu của thẻ và trả lại thẻ đó vào hộp. Trong 50 lần lấy thẻ liên tiếp, Sơn thấy thẻ màu xanh xuất hiện 14 lần, thẻ màu đỏ xuất hiện 13 lần. Xác suất thực nghiệm của biến cố “thẻ lấy ra là thẻ màu vàng” là",
+   "options": [
+    "$0,26$.",
+    "$0,28$.",
+    "$0,54$.",
+    "$0,46$."
+   ],
+   "answer": "D",
+   "solution": "Số lần lấy được thẻ màu vàng là $50 - 14 - 13 = 23$ lần. Xác suất thực nghiệm là $\\frac{23}{50} = 0,46$.",
+   "lesson": "g8/experimental-theoretical-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jmk2yn",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho $\\Delta A'B'C' \\sim \\Delta ABC$ theo tỉ số đồng dạng $k = \\frac{2}{3}$. Tỉ số chu vi của $\\Delta ABC$ và $\\Delta A'B'C'$ là",
+   "options": [
+    "$\\frac{4}{9}$.",
+    "$\\frac{2}{3}$.",
+    "$\\frac{3}{2}$.",
+    "$\\frac{3}{4}$."
+   ],
+   "answer": "C",
+   "solution": "Vì $\\Delta A'B'C' \\sim \\Delta ABC$ theo tỉ số $k = \\frac{2}{3}$ nên $\\Delta ABC \\sim \\Delta A'B'C'$ theo tỉ số $\\frac{3}{2}$. Tỉ số chu vi của hai tam giác đồng dạng bằng tỉ số đồng dạng nên bằng $\\frac{3}{2}$.",
+   "lesson": "g8/similar-triangles",
    "levels": [
     "TH"
    ]
