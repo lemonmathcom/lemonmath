@@ -61,6 +61,11 @@ module.exports.link = files.length ? '<a href="/vi/on-hk1/ha-noi-2026/">Đề v�
   const {grade,code}=JSON.parse(fs.readFileSync(f,'utf8'));
   return '<a href="'+root+grade+'/'+(code?code+'/':'')+'">Toán lớp '+grade+(code?' – Mã đề '+code:'')+'</a>';
 }).join(' · ') : '';
+// the home page's short line (20/12/2026): "Đề và lời giải Toán Hà Nội 18/12/2026: Lớp 5 · Lớp 9 · Lớp 12"
+module.exports.shortLink = files.length ? '<a href="'+root+'">Đề và lời giải Toán Hà Nội 18/12/2026</a>: '+files.map(f=>{
+  const {grade,code}=JSON.parse(fs.readFileSync(f,'utf8'));
+  return '<a href="'+root+grade+'/'+(code?code+'/':'')+'">Lớp '+grade+'</a>';
+}).join(' · ') : '';
 module.exports.gradeLink = grade => files.map(f=>{
   const {grade:g,code}=JSON.parse(fs.readFileSync(f,'utf8'));
   if (grade!==g) return '';

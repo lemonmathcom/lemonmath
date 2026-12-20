@@ -1101,8 +1101,11 @@ function homePage(lang) {
     // the card's script runs here, before the first paint, so the card and the grade list do not move later (16/12/2026)
     '<script>' + HOME_ME_JS + '</script>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
-    (lang === 'vi' && require('./hn18/render').available ? '<p style="max-width:60rem;margin:1rem auto;text-align:center;padding:0 1rem;font-weight:600">' + require('./hn18/render').link + '</p>' : '') +
-    '<p class="lead fc-home"><a href="' + relDir(d, pressDir(lang)) + '">News · ' + (lang === 'vi' ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December · 20 articles') + ' →</a></p>' +
+    // "Mới" (20/12/2026, owner: "chỉnh sửa giao diện bắt đầu trang"): the exam links and the news link sit in one small box
+    // instead of two centred lines of underlined text (one written with an inline style)
+    '<section class="home-new" aria-labelledby="new-h"><h2 id="new-h">' + (lang === 'vi' ? 'Mới trên Lemonmath' : 'New on Lemonmath') + '</h2><ul>' +
+    (lang === 'vi' && require('./hn18/render').available ? '<li><span aria-hidden="true">📝</span> <span>' + require('./hn18/render').shortLink + '</span></li>' : '') +
+    '<li><span aria-hidden="true">📰</span> <span><a href="' + relDir(d, pressDir(lang)) + '">' + (lang === 'vi' ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles') + '</a></span></li></ul></section>\n' +
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +
