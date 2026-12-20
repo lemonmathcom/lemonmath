@@ -44,7 +44,7 @@ One child needs a chair. We need $1$ more.
 There are $2$ vases and $3$ flowers. Which group has more?
 
 ::hint
-Match one object from each group.
+Put one flower in each vase. Which group has something left over?
 
 ::solution
 Put one in each vase. One remains, so there are more flowers.
@@ -54,7 +54,7 @@ Put one in each vase. One remains, so there are more flowers.
 There are $5$ bowls and $4$ spoons. Which group has fewer?
 
 ::hint
-Match one object from each group.
+Put a spoon beside each bowl. Which group runs out first?
 
 ::solution
 One bowl has no spoon. There are fewer spoons.
@@ -66,7 +66,7 @@ One bowl has no spoon. There are fewer spoons.
 Do $2$ left socks match $2$ right socks?
 
 ::hint
-Match one object from each group.
+Pair each left sock with a right sock. Is there a sock without a partner?
 
 ::solution
 Two complete pairs. The groups are equal.
@@ -76,7 +76,7 @@ Two complete pairs. The groups are equal.
 Share $4$ pencils among $3$ friends, one each. How many remain?
 
 ::hint
-Match one object from each group.
+Give each friend one pencil. Count the pencils still in your hand.
 
 ::solution
 Give one each. There is $1$ left.
@@ -84,8 +84,8 @@ Give one each. There is $1$ left.
 
 ## Summary
 
-- Make pairs.
-- The groups are equal if nothing is left over.
+- Match each object in one group with one in the other group.
+- If nothing is left over on either side, the groups have the same number of objects.
 
 ## Check yourself
 
@@ -130,7 +130,7 @@ Matching $6$ nests with $6$ birds leaves $1$ bird.
 ## Play with your family
 
 :::game
-1. Set the table together.
-2. Match each bowl with a pair of chopsticks.
-3. Remove one bowl and compare again.
+1. Set the table with your child.
+2. Put one pair of chopsticks beside each bowl so they match exactly.
+3. Take away one bowl but leave the chopsticks. Which group has more now?
 :::
