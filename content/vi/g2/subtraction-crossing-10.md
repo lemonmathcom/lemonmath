@@ -16,13 +16,13 @@ young: true
 🥚 3
 :::
 
-Dùng $5$ quả trong $13$ quả. Lấy $3$ quả rời trước. Lấy thêm $2$ quả trong hộp.
+Em cần lấy $5$ quả trong số $13$ quả trứng. Hãy lấy $3$ quả rời trước, rồi lấy thêm $2$ quả trong hộp là đủ.
 
-Trừ về $10$ rồi trừ tiếp. Ta có $13-5=10-2=8$.
+Lấy hết trứng rời thì còn đúng $10$ quả trong hộp. Trừ tiếp, ta được $13-5=10-2=8$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Từ điểm bên phải, em lùi đến điểm ở giữa rồi lùi tiếp đến điểm bên trái. Mỗi lần em lùi mấy bước?
 
 :::graph Trên tia số: từ 14 nhảy sang trái 4 đến 10, rồi nhảy tiếp 2 đến 8
 alt: Tia số từ 7 đến 15; đoạn từ 8 đến 14 được tô đậm, đánh dấu ba điểm 14, 10 và 8
@@ -36,7 +36,7 @@ point: (8, 0) "8" below
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Đọc từ trái sang phải trong một hàng, các hiệu thay đổi thế nào? Em tìm thử các ô có cùng kết quả nhé.
 
 | Số bị trừ | − 2 | − 3 | − 4 | − 5 | − 6 | − 7 | − 8 | − 9 |
 |---|---|---|---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Tách $7=5+2$. $15-5=10$. $10-2=8$. $15-7=8$.
 $12-5=\square$
 
 ::hint
-Bớt cho còn mười. Cần bớt thêm mấy nữa?
+Em bớt hai để còn mười. Trong năm đơn vị cần bớt, còn phải bớt mấy đơn vị nữa?
 
 ::solution
 Tách $5=2+3$. $12-2=10$. $10-3=7$. $12-5=7$.
@@ -77,7 +77,7 @@ Tách $5=2+3$. $12-2=10$. $10-3=7$. $12-5=7$.
 $14-8=\square$
 
 ::hint
-Bớt cho còn mười. Cần bớt thêm mấy nữa?
+Tách tám thành bốn và một phần nữa. Bớt bốn để còn mười rồi làm gì tiếp?
 
 ::solution
 Tách $8=4+4$. $14-4=10$. $10-4=6$. $14-8=6$.
@@ -89,7 +89,7 @@ Tách $8=4+4$. $14-4=10$. $10-4=6$. $14-8=6$.
 $11-9=\square$
 
 ::hint
-Bớt cho còn mười. Cần bớt thêm mấy nữa?
+Em chỉ cần bớt một để còn mười. Vậy còn phải bớt bao nhiêu cho đủ chín?
 
 ::solution
 Tách $9=1+8$. $11-1=10$. $10-8=2$. $11-9=2$.
@@ -99,7 +99,7 @@ Tách $9=1+8$. $11-1=10$. $10-8=2$. $11-9=2$.
 $17-8=\square$
 
 ::hint
-Bớt cho còn mười. Cần bớt thêm mấy nữa?
+Em bớt bảy trước để còn mười. Muốn bớt đủ tám, em làm gì tiếp?
 
 ::solution
 Tách $8=7+1$. $17-7=10$. $10-1=9$. $17-8=9$.
@@ -107,8 +107,8 @@ Tách $8=7+1$. $17-7=10$. $10-1=9$. $17-8=9$.
 
 ## Tóm tắt
 
-- Trừ về $10$ rồi trừ tiếp.
-- Ta có $13-5=10-2=8$.
+- Tách số trừ thành hai phần. Trừ phần đầu để còn $10$, rồi trừ phần còn lại.
+- Với trứng trong hộp và trứng rời, ta có $13-5=10-2=8$.
 
 ## Em tự kiểm tra
 
@@ -145,7 +145,7 @@ $16-8=8$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Vẽ mười ô và bốn chấm rời.
-2. Con gạch sáu hình, bắt đầu từ chấm rời.
-3. Cùng đếm phần còn lại.
+1. Cùng con vẽ một khung mười ô vuông và bốn chấm ở ngoài khung.
+2. Con gạch bỏ sáu hình, bắt đầu từ các chấm rời rồi mới gạch các ô.
+3. Cùng đếm các ô chưa gạch và đọc phép trừ vừa làm.
 :::
