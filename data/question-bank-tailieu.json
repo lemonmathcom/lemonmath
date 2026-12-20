@@ -895,6 +895,11 @@
    "grade": 0,
    "href": "",
    "title": "KIỂM TRA CUỐI KỲ II NĂM HỌC 2025-2026 MÔN TOÁN LỚP 12 - ĐỀ CHÍNH THỨC MÃ ĐỀ 262 – TRƯỜNG THPT NGŨ HÀNH SƠN - THÀNH PHỐ ĐÀ NẴNG"
+  },
+  "ci5o4b": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KỲ I MÔN TOÁN LỚP 12 NĂM HỌC 2025-2026 – TRƯỜNG THPT LÊ HỒNG PHONG - TỔ TOÁN - KHTN"
   }
  },
  "questions": [
@@ -79125,6 +79130,286 @@
    "options": [],
    "answer": "75,5",
    "solution": "Mặt phẳng thẳng đứng qua hai điểm đã cho có phương trình $x+2y+140=0$. Đường thẳng qua $A$ vuông góc với mặt phẳng có dạng $(x;y;z)=(-30;-30;40)+t(1;2;0)$. Thay vào phương trình mặt phẳng được $50+5t=0$, nên $t=-10$ và $B(-40;-50;40)$. Vậy $OB=\\sqrt{40^2+50^2+40^2}=\\sqrt{5700}\\approx75{,}5$ m.",
+   "variant": false
+  },
+  {
+   "code": "ci5o4b",
+   "anchor": "ci5o4b-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Cực trị của hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số $f$ liên tục trên $\\mathbb R$, tăng trên $(-\\infty;-1)$ và $(1;+\\infty)$, giảm trên $(-1;1)$. Biết $f(-1)=3$ và $f(1)=-1$. Giá trị cực tiểu của hàm số là bao nhiêu?",
+   "options": [
+    "$-3$",
+    "$3$",
+    "$1$",
+    "$-1$"
+   ],
+   "answer": "D",
+   "solution": "Hàm số chuyển từ giảm sang tăng tại $x=1$ nên giá trị cực tiểu là $f(1)=-1$.",
+   "variant": false
+  },
+  {
+   "code": "ci5o4b",
+   "anchor": "ci5o4b-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g12/max-min-values",
+   "skill": "Ứng dụng giá trị lớn nhất nhỏ nhất thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Công suất của một mạch điện được mô hình hóa bởi $P(I)=20I-I^2$ (W), trong đó $I\\ge0$ là cường độ dòng điện tính bằng ampe. Tìm công suất lớn nhất theo mô hình này.",
+   "options": [
+    "$12\\text{W}$",
+    "$10\\text{W}$",
+    "$144\\text{W}$",
+    "$100\\text{W}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $P(I)=100-(I-10)^2\\le100$. Dấu bằng xảy ra khi $I=10$ A, nên công suất lớn nhất là $100$ W.",
+   "variant": false
+  },
+  {
+   "code": "ci5o4b",
+   "anchor": "ci5o4b-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Ứng dụng đạo hàm giải quyết vấn đề thực tiễn",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một vật chuyển động theo quy luật $S(t) = -\\dfrac{1}{3}t^3 + 8t^2$ với $t$ (giây) là khoảng thời gian tính từ lúc bắt đầu chuyển động và $S$ (mét) là quãng đường vật đi được trong khoảng thời gian đó. Hỏi trong khoảng thời gian 10 giây, kể từ lúc bắt đầu chuyển động, vận tốc lớn nhất của vật đạt được bằng bao nhiêu?",
+   "options": [
+    "$216\\text{ m/s}$",
+    "$25\\text{ m/s}$",
+    "$405\\text{ m/s}$",
+    "$64\\text{ m/s}$"
+   ],
+   "answer": "D",
+   "solution": "Vận tốc là $v(t)=S^\\prime(t)=-t^2+16t=64-(t-8)^2$. Trên đoạn $[0;10]$, vận tốc lớn nhất là $64\\text{ m/s}$ tại $t=8$ giây.",
+   "variant": false
+  },
+  {
+   "code": "ci5o4b",
+   "anchor": "ci5o4b-001-19",
+   "type": "sa",
+   "title": "Câu 19",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Khoảng đơn điệu của hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = -(x - 4)(x + 2)(x + 1)^2$. Khoảng đồng biến lớn nhất của hàm số $y = f(x)$ là $(x_1; x_2)$. Tìm $P = x_2 - x_1$.",
+   "options": [],
+   "answer": "6",
+   "solution": "Đạo hàm âm trên $(-\\infty;-2)$ và $(4;+\\infty)$, dương trên $(-2;4)$ trừ tại $x=-1$, nơi đạo hàm bằng không và không đổi dấu. Do đó hàm số đồng biến trên $(-2;4)$ và $P=4-(-2)=6$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-15",
+   "type": "tl",
+   "title": "Câu 15",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính:\na) $36 - 36 : 6 + 24$\nb) $2 \\cdot 3^2 - 24 : (3 \\cdot 2^2)$",
+   "options": [],
+   "answer": "a) 54; b) 16",
+   "solution": "a) $36 - 36 : 6 + 24$\n$= 36 - 6 + 24$\n$= 30 + 24$\n$= 54$.\n\nb) $2 \\cdot 3^2 - 24 : (3 \\cdot 2^2)$\n$= 2 \\cdot 9 - 24 : (3 \\cdot 4)$\n$= 18 - 24 : 12$\n$= 18 - 2$\n$= 16$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-17",
+   "type": "tl",
+   "title": "Câu 17",
+   "lesson": "g6/prime-numbers",
+   "skill": "Phân tích số ra thừa số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích các số sau ra thừa số nguyên tố:\na) $60$\nb) $125$",
+   "options": [],
+   "answer": "a) $60 = 2^2 \\cdot 3 \\cdot 5$\nb) $125 = 5^3$",
+   "solution": "a) $60 = 4 \\cdot 15 = 2^2 \\cdot 3 \\cdot 5$.\nb) $125 = 5 \\cdot 5 \\cdot 5 = 5^3$.",
+   "variant": false
+  },
+  {
+   "code": "7hdrmk",
+   "anchor": "7hdrmk-004-19",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm của đoạn thẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho đoạn thẳng $AB$ dài $6\\text{ cm}$. Gọi $C$ là trung điểm của $AB$, $O$ là trung điểm của $AC$. Tính độ dài các đoạn thẳng $AC$, $CB$ và $AO$.",
+   "options": [],
+   "answer": "AC = 3 cm; CB = 3 cm; AO = 1,5 cm",
+   "solution": "Do $C$ là trung điểm của đoạn thẳng $AB$ nên ta có:\n$AC = CB = \\dfrac{AB}{2} = \\dfrac{6}{2} = 3\\text{ (cm)}$.\n\nDo $O$ là trung điểm của đoạn thẳng $AC$ nên ta có:\n$AO = \\dfrac{AC}{2} = \\dfrac{3}{2} = 1{,}5\\text{ (cm)}$.\n\nVậy $AC = 3\\text{ cm}$, $CB = 3\\text{ cm}$ và $AO = 1{,}5\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "ci5o4b",
+   "anchor": "ci5o4b-001-20",
+   "type": "sa",
+   "title": "Câu 20",
+   "lesson": "g12/asymptotes",
+   "skill": "Ứng dụng thực tiễn và giới hạn",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một bể ban đầu chứa $150$ lít nước sạch. Mỗi phút người ta thêm $50$ lít nước và $20$ gam chất khử trùng hòa tan, không có nước chảy ra. Bỏ qua thể tích chất tan. Khi thời gian tăng vô hạn, nồng độ chất khử trùng tiến tới giá trị nào tính bằng gam trên lít? Viết kết quả dưới dạng số thập phân.",
+   "options": [],
+   "answer": "0,4",
+   "solution": "Sau $t$ phút, nồng độ tính bằng gam trên lít là $f(t)=\\dfrac{20t}{150+50t}$. Do đó $\\lim_{t\\to+\\infty}f(t)=\\dfrac{20}{50}=0{,}4$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-19",
+   "type": "tl",
+   "title": "Câu 19",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Phép tính số nguyên",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thực hiện các phép tính:\na) $(-7) - 4$\nb) $(-137) + 86$",
+   "options": [],
+   "answer": "a) -11; b) -51",
+   "solution": "a) $(-7) - 4 = (-7) + (-4) = -(7 + 4) = -11$.\n\nb) $(-137) + 86 = -(137 - 86) = -51$.",
+   "variant": false
+  },
+  {
+   "code": "ci5o4b",
+   "anchor": "ci5o4b-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Tính đơn điệu của hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hàm số $f$ có tập xác định $\\mathbb R\\setminus\\{-1\\}$ và $f^\\prime(x)>0$ tại mọi điểm thuộc tập xác định. Khẳng định nào đúng?",
+   "options": [
+    "Hàm số đồng biến trên các khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$",
+    "Hàm số nghịch biến trên các khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$",
+    "Hàm số đồng biến trên $\\mathbb{R}$",
+    "Hàm số có $2$ cực trị"
+   ],
+   "answer": "A",
+   "solution": "Đạo hàm dương trên mỗi khoảng $(-\\infty;-1)$ và $(-1;+\\infty)$ nên hàm số đồng biến trên từng khoảng đó.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g12/antiderivatives",
+   "skill": "Nguyên hàm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trên khoảng $(-\\infty;0)$, họ nguyên hàm của $f(x)=\\dfrac1x$ là",
+   "options": [
+    "$\\ln |x| + C$",
+    "$-\\dfrac{1}{x^2} + C$",
+    "$\\ln x + C$",
+    "$\\dfrac{1}{x^2} + C$"
+   ],
+   "answer": "A",
+   "solution": "Vì $x<0$ nên $\\ln|x|=\\ln(-x)$ có đạo hàm bằng $\\dfrac1x$. Do đó họ nguyên hàm là $\\ln|x|+C$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "So sánh số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hãy so sánh hai số tự nhiên $n = 52136001$ và $m = 52135998$.",
+   "options": [
+    "$n = m$",
+    "$n > m$",
+    "$n < m$",
+    "$n \\le m$"
+   ],
+   "answer": "B",
+   "solution": "Vì $52136001 > 52135998$ nên $n > m$.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Phần tử và tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $M = \\{1; 2; 3; 4; 5; 6\\}$, khẳng định đúng là",
+   "options": [
+    "$5 \\in M$",
+    "$4 \\notin M$",
+    "$8 \\in M$",
+    "$6 \\notin M$"
+   ],
+   "answer": "A",
+   "solution": "Vì $5$ thuộc tập hợp $M$ nên khẳng định $5 \\in M$ là đúng.",
+   "variant": false
+  },
+  {
+   "code": "dilvvb",
+   "anchor": "dilvvb-009-18",
+   "type": "tl",
+   "title": "Câu 18",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Bài toán thực tế ƯCLN",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Một lớp có $24$ học sinh nam và $30$ học sinh nữ. Chia cả lớp thành nhiều nhóm nhất sao cho mọi nhóm có cùng số nam và mọi nhóm có cùng số nữ. a) Có bao nhiêu nhóm? b) Mỗi nhóm có bao nhiêu nam và bao nhiêu nữ?",
+   "options": [],
+   "answer": "a) 6 nhóm; b) 4 nam và 5 nữ",
+   "solution": "a) Số nhóm lớn nhất là ước chung lớn nhất của $24$ và $30$. Vì $24=2^3\\cdot3$ và $30=2\\cdot3\\cdot5$ nên có $2\\cdot3=6$ nhóm. b) Mỗi nhóm có $24:6=4$ nam và $30:6=5$ nữ.",
+   "variant": false
+  },
+  {
+   "code": "becvzj",
+   "anchor": "becvzj-002-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g12/line-equation-space",
+   "skill": "Phương trình đường thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, phương trình tham số của đường thẳng đi qua điểm $M(2;0;-1)$ có vectơ chỉ phương $\\vec{u} = (2;-3;1)$ là",
+   "options": [
+    "$\\begin{cases} x = 2 + 2t \\\\ y = -3t \\\\ z = -1 + t \\end{cases}$",
+    "$\\begin{cases} x = 2 + 2t \\\\ y = -3 \\\\ z = -1 \\end{cases}$",
+    "$\\begin{cases} x = -2 + 2t \\\\ y = -3t \\\\ z = 1 + t \\end{cases}$",
+    "$\\begin{cases} x = -2 + 4t \\\\ y = -6t \\\\ z = 1 - 2t \\end{cases}$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình tham số của đường thẳng đi qua điểm $M(x_0;y_0;z_0)$ và có vectơ chỉ phương $\\vec{u} = (a;b;c)$ là $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$.\nÁp dụng với $M(2;0;-1)$ và $\\vec{u} = (2;-3;1)$, ta được: $\\begin{cases} x = 2 + 2t \\\\ y = -3t \\\\ z = -1 + t \\end{cases}$.",
    "variant": false
   }
  ]
