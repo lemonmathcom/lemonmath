@@ -25,18 +25,18 @@
 .lm-doc-credit { font-size: 9pt; font-weight: normal; }
 html:not(.js) .lm-doc-footer-toggle { display: none; }   /* the build draws it; without scripts it would do nothing */
 .lm-doc-footer-toggle { display: inline-flex; align-items: center; gap: .4em; margin: .25em .5em; font: 500 .9rem/1.35 system-ui, sans-serif; }
-.lm-doc-footer { box-sizing: border-box; height: 16mm; display: grid; grid-template-columns: 9mm minmax(0, 1fr) 26mm 15mm; align-items: center; gap: 2mm; border-top: .2mm solid #ccc; color: #555; font: 8pt/1.23 Arial, sans-serif; text-align: left; }
-.lm-doc-footer-narrow { grid-template-columns: 9mm minmax(0, 1fr) 19mm 15mm; }
-.lm-doc-footer-narrow .lm-doc-footer-main :is(strong, span) { display: none; }
+.lm-doc-footer { box-sizing: border-box; height: 12mm; display: grid; grid-template-columns: minmax(0, 1fr) 24mm 11mm; align-items: center; gap: 2mm; border-top: .15mm solid #ddd; color: #777; font: 7pt/1.3 Arial, sans-serif; text-align: left; }
+/* bản nhẹ (20/12/2026): pages between the first and the last carry only "lemonmath.com" and the page number */
+.lm-doc-footer-mini { grid-template-columns: minmax(0, 1fr) 30mm; align-items: start; padding-top: 1.2mm; }
+.lm-doc-footer-narrow { grid-template-columns: minmax(0, 1fr) 19mm 11mm; }
+.lm-doc-footer-narrow.lm-doc-footer-mini { grid-template-columns: minmax(0, 1fr) 22mm; }
 .lm-doc-footer-copy { min-width: 0; }
 .lm-doc-footer-main, .lm-doc-footer-note { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.lm-doc-footer-main strong { color: #202124; font-family: var(--lm-footer-brand-font, Arial, sans-serif); font-size: var(--lm-footer-brand-size, 10pt); }
-.lm-doc-footer a { color: #125631; font-weight: bold; text-decoration: none; }
+.lm-doc-footer a { color: #2f6b4a; text-decoration: none; }
 .lm-doc-footer-note { margin-top: .2mm; }
 .lm-doc-footer-page { text-align: right; white-space: nowrap; }
-.lm-doc-footer .lm-doc-footer-logo { display: block; width: 9mm; height: 9mm; }
-.lm-doc-footer-qr { grid-column: 4; }
-.lm-doc-footer-qr img { display: block; width: 15mm; height: 15mm; }
+.lm-doc-footer-qr { grid-column: 3; }
+.lm-doc-footer-qr img { display: block; width: 11mm; height: 11mm; }
 .lm-doc-footer-stage { position: fixed; top: 0; left: 0; z-index: -1; background: #fff; }
 .lm-doc-frame-footer { position: absolute; left: 0; right: 0; bottom: 0; }
 .lm-doc-print-footer { display: none; }

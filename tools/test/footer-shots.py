@@ -74,8 +74,13 @@ with sync_playwright() as pw:
 
     # 2. a paper of the library
     page.goto(SITE + '/vi/tai-lieu/de-hsg-toan-10-trieu-son-4/')
-    qr, n = foot(printed(page, '2-phieu-thu-vien', 800), '2-phieu-thu-vien-chan-trang')
+    pdf = printed(page, '2-phieu-thu-vien', 800)
+    qr, n = foot(pdf, '2-phieu-thu-vien-chan-trang')
     check(any('lemonmath.com' in q for q in qr), f'phiếu Thư viện: in ra có QR {qr}')
+    if n > 1:
+        qr2, _ = foot(pdf, '2-phieu-thu-vien-trang-2', page=1)
+        text = pymupdf.open(pdf)[1].get_text()
+        check(not qr2, f'phiếu Thư viện: trang 2 chỉ có dòng nhỏ, không có QR {qr2}')
 
     # 3. pages of their own
     for name, path in (('3-12-ky-nang-ngoai-tuyen', '/vi/12-ky-nang/offline/'),

@@ -27,26 +27,28 @@ function qrPath(url) {
   return { d: d.join(''), size: n + 2 * quiet };
 }
 
-/* The footer picture, 188 mm × 16 mm: rule, text on the left, QR code towards the right (the page number sits after it). */
-function footerSvg(url, lang = 'vi') {
+/* The footer pictures, 188 mm × 12 mm, bản nhẹ (20/12/2026): a hairline and small grey text. full: the invitation, the link
+ * and a QR code about 1 cm wide (first page); otherwise only "lemonmath.com" (the pages after it). */
+function footerSvg(url, lang = 'vi', full = true) {
   const label = url.replace(/^https:\/\//, '').replace(/\/$/, '');
-  const prompt = lang === 'vi' ? 'Tải tài liệu, đáp án, lời giải: ' : 'Resources, answers and solutions: ';
+  const prompt = lang === 'vi' ? 'Quét mã để xem lời giải và tài liệu cùng chủ đề: ' : 'Scan for solutions and more on this topic: ';
+  const head = `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="12mm" viewBox="0 0 188 12">` +
+    `<path d="M0 .1H188" stroke="#ddd" stroke-width=".15"/><g font-family="Arial, sans-serif" font-size="2.47" fill="#777">`;
+  if (!full) return head + '<text x="0" y="4.6">lemonmath.com</text></g></svg>';
   const qr = qrPath(url);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="16mm" viewBox="0 0 188 16">` +
-    `<path d="M0 .1H188" stroke="#ccc" stroke-width=".2"/>` +
-    `<g font-family="Arial, sans-serif" font-size="2.82" fill="#555">` +
-    `<text x="0" y="6.2"><tspan fill="#202124" font-weight="bold">lemonmath.com</tspan><tspan> · ${xml(prompt)}</tspan></text>` +
-    `<text x="0" y="10"><tspan fill="#125631" font-weight="bold">${xml(label)}</tspan></text></g>` +
-    `<g transform="translate(152 .5) scale(${(15 / qr.size).toFixed(5)})"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/>` +
-    `<path d="${qr.d}" fill="#000"/></g></svg>`;
+  return head + `<text x="0" y="4.6">${xml(prompt)}<tspan fill="#2f6b4a">${xml(label)}</tspan></text></g>` +
+    `<g transform="translate(158 .6) scale(${(11 / qr.size).toFixed(5)})"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/>` +
+    `<path d="${qr.d}" fill="#333"/></g></svg>`;
 }
 
-/* CSS for a standalone page: every printed page gets the footer (browsers with @page margin boxes) and its page number. */
+/* CSS for a standalone page: the first printed page gets the QR footer, the others the small line, all a page number
+ * (browsers with @page margin boxes). */
 function printFooterCss(url, lang = 'vi') {
-  const asset = `url("data:image/svg+xml,${encodeURIComponent(footerSvg(url, lang))}")`;
+  const asset = (full) => `url("data:image/svg+xml,${encodeURIComponent(footerSvg(url, lang, full))}")`;
   const page = lang === 'vi' ? 'Trang' : 'Page';
-  return `@page{margin-bottom:20mm;@bottom-left{content:${asset};width:150mm;overflow:visible;vertical-align:middle;text-align:left}` +
-    `@bottom-right{content:"${page} " counter(page) "/" counter(pages);font:8pt Arial,sans-serif;color:#555}}`;
+  return `@page{margin-bottom:18mm;@bottom-left{content:${asset(false)};width:150mm;overflow:visible;vertical-align:middle;text-align:left}` +
+    `@bottom-right{content:"${page} " counter(page) "/" counter(pages);font:7pt Arial,sans-serif;color:#777}}` +
+    `@page:first{@bottom-left{content:${asset(true)}}}`;
 }
 
 module.exports = { footerSvg, printFooterCss, qrPath };

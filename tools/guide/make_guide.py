@@ -35,7 +35,7 @@ MUTED = colors.HexColor('#5F5E6B')
 AMBER = colors.HexColor('#B45309')
 LINE = colors.HexColor('#E6D98F')
 
-GREEN = colors.HexColor('#125631')
+GREEN = colors.HexColor('#2F6B4A')
 PAGE = {'vi': 'https://lemonmath.com/vi/phu-huynh/', 'en': 'https://lemonmath.com/parents/'}   # where the guide is downloaded
 FOOT = {
     'vi': ('Step by step', 'Học với lòng hăng say và niềm phấn khởi', 'Trang'),
@@ -303,7 +303,7 @@ def story(lang):
 def build(lang, outfile):
     first, second, word = FOOT[lang]
     link = PAGE[lang]
-    prompt = 'Tải tài liệu, đáp án, lời giải: ' if lang == 'vi' else 'Resources, answers and solutions: '
+    prompt = 'Quét mã để xem lời giải và tài liệu cùng chủ đề: ' if lang == 'vi' else 'Scan for solutions and more on this topic: '
 
     def footer(canvas, doc):
         canvas.saveState()
@@ -319,16 +319,16 @@ def build(lang, outfile):
         canvas.drawCentredString(98 * mm, 9.5 * mm, first if n % 2 == 1 else second)
         canvas.setFont('BVP', 8.2)
         canvas.setFillColor(MUTED)
-        canvas.drawRightString(177 * mm, 9.5 * mm, '%s %d/4' % (word, n))
-        # Chân trang mã QR (20/12/2026, chủ dự án: mọi tài liệu tải về có mã QR và link tải tài liệu từ lemonmath.com)
-        canvas.setFont('BVP', 7.4)
-        canvas.drawString(18 * mm, 5 * mm, prompt)
-        x = 18 * mm + pdfmetrics.stringWidth(prompt, 'BVP', 7.4)
-        canvas.setFont('BVP-SB', 7.4)
-        canvas.setFillColor(GREEN)
-        canvas.drawString(x, 5 * mm, link.replace('https://', '').rstrip('/'))
-        renderPDF.draw(qr_code(link, 11 * mm), canvas, 181 * mm, 2.6 * mm)
-        canvas.linkURL(link, (18 * mm, 2 * mm, 192 * mm, 14 * mm), relative=0)
+        canvas.drawRightString((179 if n in (1, 4) else 192) * mm, 9.5 * mm, '%s %d/4' % (word, n))
+        # Chân trang mã QR, bản nhẹ (20/12/2026): lời mời, link và mã QR khoảng 1 cm ở trang đầu và trang cuối
+        if n in (1, 4):
+            canvas.setFont('BVP', 6.8)
+            canvas.drawString(18 * mm, 5 * mm, prompt)
+            x = 18 * mm + pdfmetrics.stringWidth(prompt, 'BVP', 6.8)
+            canvas.setFillColor(GREEN)
+            canvas.drawString(x, 5 * mm, link.replace('https://', '').rstrip('/'))
+            renderPDF.draw(qr_code(link, 10 * mm), canvas, 182 * mm, 3 * mm)
+            canvas.linkURL(link, (18 * mm, 2 * mm, 192 * mm, 14 * mm), relative=0)
         canvas.restoreState()
 
     doc = BaseDocTemplate(outfile, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=14 * mm, bottomMargin=18 * mm,

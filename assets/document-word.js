@@ -452,30 +452,28 @@ function field(name, format = { size: 20 }) {
 }
 
 async function footerAssets(info, firstId) {
-  const [logo, qr] = await Promise.all([
-    png(info.logo, 34, 34, true).catch(() => null),
-    info.qr && png(info.qr, 57, 57, true).catch(() => null)
-  ]);
-  return {
-    logo: logo && { ...logo, id: firstId, alt: 'Lemonmath' },
-    qr: qr && { ...qr, id: firstId + 1, alt: 'QR Lemonmath' }
-  };
+  // bản nhẹ (20/12/2026): no logo, a QR code about 1 cm wide
+  const qr = info.qr && await png(info.qr, 42, 42, true).catch(() => null);
+  return { qr: qr && { ...qr, id: firstId + 1, alt: 'QR Lemonmath' } };
 }
 
-function footer(info, { logo, qr }, code, font) {
+/* The Word footer. Bản nhẹ (20/12/2026): small grey text; the invitation, the link and the QR code on the first page of each
+ * part (mini = false), one small line "lemonmath.com · Trang 2/5" on the pages after it (mini = true). */
+function footer(info, { qr }, code, font, mini = false) {
   const vi = info.language === 'vi';
-  const small = { font: 'Arial', size: 16, color: '555555' };
+  const small = { font: 'Arial', size: 14, color: '777777' };
   const link = (content) => `<w:hyperlink r:id="rIdSource">${content}</w:hyperlink>`;
-  const main = run('lemonmath.com', { font, bold: true, size: bodySize, color: '202124' }) +
-    run(' · ' + info.prompt, small) + link(run(info.label, { ...small, bold: true, color: '125631' }));
+  const main = mini ? run('lemonmath.com', small) : run(info.prompt, small) + link(run(info.label, { ...small, color: '2F6B4A' }));
   const numbers = run(vi ? 'Trang ' : 'Page ', small) + field('PAGE', small) + run('/', small) + field('SECTIONPAGES', small);
   const examCode = code ? run((vi ? 'Mã đề thi ' : 'Test code ') + code, small) : '';
-  const widths = [624, contentWidth - 624 - 1474 - 969, 1474, 969];
-  const p = (content, right = false) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>${right ? '<w:jc w:val="right"/>' : ''}<w:rPr><w:sz w:val="16"/></w:rPr></w:pPr>${content}</w:p>`;
-  const cell = (content, index) => `<w:tc><w:tcPr><w:tcW w:w="${widths[index]}" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>${content}</w:tc>`;
-  const cells = [p(logo ? picture(logo) : ''), p(main) + p(run(info.note, small)), p(numbers, true) + (examCode ? p(examCode, true) : ''), p(qr ? link(picture(qr)) : '', true)];
+  const widths = mini ? [contentWidth - 1474, 1474, 0] : [contentWidth - 1474 - 700, 1474, 700];
+  const p = (content, right = false) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>${right ? '<w:jc w:val="right"/>' : ''}<w:rPr><w:sz w:val="14"/></w:rPr></w:pPr>${content}</w:p>`;
+  const cell = (content, index) => `<w:tc><w:tcPr><w:tcW w:w="${widths[index]}" w:type="dxa"/><w:vAlign w:val="${mini ? 'top' : 'center'}"/></w:tcPr>${content}</w:tc>`;
+  const cells = [p(main) + (mini || !info.note ? '' : p(run(info.note, small))), p(numbers, true) + (examCode ? p(examCode, true) : '')]
+    .concat(mini ? [] : [p(qr ? link(picture(qr)) : '', true)]);
+  widths.length = cells.length;
   return `${xml}<w:ftr xmlns:w="${word}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="${wp}" xmlns:pic="${pic}"><w:tbl>
-    <w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/><w:tblBorders><w:top w:val="single" w:sz="4" w:color="CCCCCC"/></w:tblBorders><w:tblLayout w:type="fixed"/><w:tblCellMar><w:top w:w="44" w:type="dxa"/><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>
+    <w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/><w:tblBorders><w:top w:val="single" w:sz="2" w:color="DDDDDD"/></w:tblBorders><w:tblLayout w:type="fixed"/><w:tblCellMar><w:top w:w="44" w:type="dxa"/><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>
     <w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join('')}</w:tblGrid><w:tr>${cells.map(cell).join('')}</w:tr></w:tbl></w:ftr>`;
 }
 
@@ -505,7 +503,7 @@ export async function makeDocx(sections, { language = document.documentElement.l
     }));
   }
   const brand = info && await footerAssets(info, figures.length + 1);
-  const footerImages = brand ? [brand.logo, brand.qr].filter(Boolean) : [];
+  const footerImages = brand ? [brand.qr].filter(Boolean) : [];
   for (const image of footerImages) media[`word/media/image${image.id}.png`] = image.bytes;
   const footerRels = info && `<Relationships xmlns="${packageRels}"><Relationship Id="rIdSource" Type="${officeRels}/hyperlink" Target="${escape(info.url)}" TargetMode="External"/>${footerImages.map(({ id }) => `<Relationship Id="rIdImage${id}" Type="${officeRels}/image" Target="media/image${id}.png"/>`).join('')}</Relationships>`;
   const fonts = await fontsReady;
@@ -515,13 +513,16 @@ export async function makeDocx(sections, { language = document.documentElement.l
     let reference = '', type = '';
     if (info) {
       const code = sections[index].find((node) => node.hasAttribute('data-exam-code'))?.getAttribute('data-exam-code');
-      media[`word/footer${n}.xml`] = strToU8(footer(info, brand, code, font));
-      media[`word/_rels/footer${n}.xml.rels`] = strToU8(footerRels);
-      relationships.push(`<Relationship Id="rIdFooter${n}" Type="${officeRels}/footer" Target="footer${n}.xml"/>`);
-      reference = `<w:footerReference w:type="default" r:id="rIdFooter${n}"/>`;
-      type = `<Override PartName="/word/footer${n}.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>`;
+      // first page of each part: the full footer (titlePg); the pages after it: the small line
+      for (const [name, mini] of [[`footer${n}`, true], [`footer${n}f`, false]]) {
+        media[`word/${name}.xml`] = strToU8(footer(info, brand, code, font, mini));
+        media[`word/_rels/${name}.xml.rels`] = strToU8(footerRels);
+        relationships.push(`<Relationship Id="rId${name}" Type="${officeRels}/footer" Target="${name}.xml"/>`);
+        type += `<Override PartName="/word/${name}.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>`;
+      }
+      reference = `<w:footerReference w:type="default" r:id="rIdfooter${n}"/><w:footerReference w:type="first" r:id="rIdfooter${n}f"/>`;
     }
-    const props = `<w:sectPr>${reference}<w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="454" w:right="624" w:bottom="1345" w:left="624" w:header="0" w:footer="270" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
+    const props = `<w:sectPr>${reference}<w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="454" w:right="624" w:bottom="1345" w:left="624" w:header="0" w:footer="270" w:gutter="0"/><w:pgNumType w:start="1"/>${info ? '<w:titlePg/>' : ''}</w:sectPr>`;
     return { body: body + (n === sections.length ? props : `<w:p><w:pPr>${props}</w:pPr></w:p>`), type };
   });
   const fontType = fonts ? '<Default Extension="odttf" ContentType="application/vnd.openxmlformats-officedocument.obfuscatedFont"/>' : '';
