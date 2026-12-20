@@ -855,6 +855,26 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2025 - 2026 MÔN TOÁN - KHỐI 8 TRƯỜNG THCS NGÔ CHÍ QUỐC"
+  },
+  "67dgpd": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ I MÔN TOÁN 7 NĂM HỌC 2025 - 2026 – UBND PHƯỜNG QUANG HANH TRƯỜNG TH & THCS QUANG HANH"
+  },
+  "6bj2ui": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ I MÔN TOÁN LỚP 9 NĂM HỌC 2025 - 2026 TRƯỜNG THCS HẢI TRUNG – UBND XÃ HẢI HẬU TRƯỜNG THCS HẢI TRUNG"
+  },
+  "6bwppl": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA KỲ I - NĂM HỌC 2025 - 2026 - Môn: TOÁN-LỚP 12 - Trường THPT Nguyễn Trãi – Trường THPT Nguyễn Trãi, Tây Ninh"
+  },
+  "6fcoq7": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra cuối học kì I môn Toán lớp 11 năm học 2025-2026"
   }
  },
  "questions": [
@@ -77539,6 +77559,826 @@
    "options": [],
    "answer": "a) $3x^3 + 6x$; b) $20x^2 - 8x - 24$; c) $\\dfrac{5}{y}$; d) $\\dfrac{-1}{x}$",
    "solution": "a) $3x(x^2 + 2) = 3x^3 + 6x$.\n\nb) $(2x - 5)(5 + 2x) + (1 - 4x)^2 = (2x - 5)(2x + 5) + 1 - 8x + 16x^2 = 4x^2 - 25 + 1 - 8x + 16x^2 = 20x^2 - 8x - 24$.\n\nc) $\\dfrac{5x - 8}{xy} + \\dfrac{8}{xy} = \\dfrac{5x - 8 + 8}{xy} = \\dfrac{5x}{xy} = \\dfrac{5}{y}$.\n\nd) $\\dfrac{3}{x + 4} + \\dfrac{1}{x} - \\dfrac{5x + 8}{x^2 + 4x} = \\dfrac{3}{x + 4} + \\dfrac{1}{x} - \\dfrac{5x + 8}{x(x + 4)} = \\dfrac{3x + (x + 4) - (5x + 8)}{x(x + 4)} = \\dfrac{3x + x + 4 - 5x - 8}{x(x + 4)} = \\dfrac{-x - 4}{x(x + 4)} = \\dfrac{-(x + 4)}{x(x + 4)} = \\dfrac{-1}{x}$.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Quy tắc chuyển vế",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khi chuyển một số hạng từ vế này sang vế kia của một đẳng thức, ta phải",
+   "options": [
+    "Giữ nguyên dấu của số hạng đó;",
+    "Đổi dấu số hạng đó: dấu “+” đổi thành dấu “–” và dấu “–” đổi thành dấu “+”;",
+    "Giữ nguyên dấu “−” và dấu “+” đổi thành dấu “−”.",
+    "Giữ nguyên dấu “+” và dấu “–” đổi thành dấu “+”;"
+   ],
+   "answer": "B",
+   "solution": "Theo quy tắc chuyển vế, khi chuyển một số hạng từ vế này sang vế kia của một đẳng thức, ta phải đổi dấu số hạng đó: dấu “+” đổi thành dấu “–” và dấu “–” đổi thành dấu “+”.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Hình hộp chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Diện tích xung quanh của hình hộp chữ nhật có đáy với kích thước hai cạnh là $5\\text{ cm}$, $6\\text{ cm}$ và chiều cao $8\\text{ cm}$ là:",
+   "options": [
+    "$88\\text{ cm}^2$",
+    "$176\\text{ cm}^2$",
+    "$38\\text{ cm}^2$",
+    "$240\\text{ cm}^2$"
+   ],
+   "answer": "B",
+   "solution": "Chu vi đáy của hình hộp chữ nhật là:\n$2 \\cdot (5 + 6) = 22\\text{ (cm)}$.\nDiện tích xung quanh của hình hộp chữ nhật là:\n$22 \\cdot 8 = 176\\text{ (cm}^2\\text{)}$.\nVậy diện tích xung quanh là $176\\text{ cm}^2$.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho phép tính $\\dfrac{9}{8} - \\left(\\dfrac{1}{2} - 2\\right)$. Sau khi phá ngoặc ta được:",
+   "options": [
+    "$\\dfrac{9}{8} - \\dfrac{1}{2} + 2$",
+    "$\\dfrac{9}{8} - \\dfrac{1}{2} - 2$",
+    "$\\dfrac{9}{8} + \\dfrac{1}{2} - 2$",
+    "$\\dfrac{9}{8} + \\dfrac{1}{2} + 2$"
+   ],
+   "answer": "A",
+   "solution": "Khi phá ngoặc có dấu trừ đằng trước, ta đổi dấu tất cả các số hạng trong ngoặc:\n$\\dfrac{9}{8} - \\left(\\dfrac{1}{2} - 2\\right) = \\dfrac{9}{8} - \\dfrac{1}{2} + 2$.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số thập phân vô hạn tuần hoàn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết phân số $\\dfrac{15}{33}$ dưới dạng số thập phân vô hạn tuần hoàn",
+   "options": [
+    "$0{,}45$",
+    "$0,(45)$",
+    "$0,(54)$",
+    "$0,4(5)$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\dfrac{15}{33} = \\dfrac{5}{11}$.\nĐặt tính chia $\\dfrac{5}{11}$, ta được kết quả $0{,}454545... = 0,(45)$.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Nhận biết số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây là số hữu tỉ?",
+   "options": [
+    "$\\sqrt{5}$",
+    "$1\\dfrac38$",
+    "$\\sqrt{2}$",
+    "$\\dfrac20$"
+   ],
+   "answer": "B",
+   "solution": "Vì $1\\dfrac38=\\dfrac{11}{8}$ nên B là số hữu tỉ. Hai căn bậc hai ở A và C là số vô tỉ, còn phép chia cho không ở D không xác định.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số thập phân hữu hạn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nào trong các số dưới đây viết được dưới dạng số thập phân hữu hạn?",
+   "options": [
+    "$\\dfrac{9}{24}$",
+    "$\\dfrac{3}{11}$",
+    "$\\dfrac{5}{6}$",
+    "$-\\dfrac{4}{15}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số tối giản với mẫu dương mà mẫu không có ước nguyên tố khác $2$ và $5$ thì viết được dưới dạng số thập phân hữu hạn.\nTa có $\\dfrac{9}{24} = \\dfrac{3}{8} = \\dfrac{3}{2^3}$, mẫu chỉ có ước nguyên tố $2$ nên viết được dưới dạng số thập phân hữu hạn.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa với số mũ tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Luỹ thừa bậc $n$ của số hữu tỉ $x$ được viết là:",
+   "options": [
+    "$x \\cdot n$",
+    "$n^x$",
+    "$x : n$",
+    "$x^n$"
+   ],
+   "answer": "D",
+   "solution": "Theo định nghĩa, lũy thừa bậc $n$ của số hữu tỉ $x$ được kí hiệu là $x^n$.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Cộng trừ số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $\\dfrac{5}{12} + \\dfrac{-7}{12}$ là:",
+   "options": [
+    "$1$",
+    "$-\\dfrac{1}{6}$",
+    "$\\dfrac{1}{6}$",
+    "$-1$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\dfrac{5}{12} + \\dfrac{-7}{12} = \\dfrac{5 + (-7)}{12} = \\dfrac{-2}{12} = -\\dfrac{1}{6}$.",
+   "variant": false
+  },
+  {
+   "code": "67dgpd",
+   "anchor": "67dgpd-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Số nghịch đảo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nghịch đảo của số $\\dfrac{2}{3}$ là?",
+   "options": [
+    "$\\dfrac{3}{2}$",
+    "$-\\dfrac{2}{3}$",
+    "$-\\dfrac{3}{2}$",
+    "$\\dfrac{2}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Số nghịch đảo của $\\dfrac{2}{3}$ là $\\dfrac{3}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Nhận biết phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào sau đây là phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$8x-5y=3$",
+    "$10x+y=5xy$",
+    "$2x+0y=x^2$",
+    "$3x-y^2=5$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình bậc nhất hai ẩn có dạng $ax+by=c$ với $a, b$ không đồng thời bằng 0. Trong các phương trình đã cho, chỉ có $8x-5y=3$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g9/inequalities-and-properties",
+   "skill": "Tính chất bất đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $2024a > 2024b$. Kết quả nào sau đây là đúng khi so sánh $a$ và $b$",
+   "options": [
+    "$a>b$",
+    "$a=b$",
+    "$a<b$",
+    "$a\\le b$"
+   ],
+   "answer": "A",
+   "solution": "Vì $2024 > 0$ nên chia cả hai vế của bất đẳng thức cho 2024 ta được $a > b$.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Đưa thừa số vào trong dấu căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho biểu thức $P=m\\sqrt{5}$ với $m<0$. Đưa thừa số $m$ vào trong dấu căn ta được kết quả là",
+   "options": [
+    "$P=\\sqrt{5m^2}$",
+    "$P=\\sqrt{25m}$",
+    "$P=-\\sqrt{5m}$",
+    "$P=-\\sqrt{5m^2}$"
+   ],
+   "answer": "D",
+   "solution": "Vì $m < 0$ nên $m = -|m| = -\\sqrt{m^2}$. Do đó $P = m\\sqrt{5} = -\\sqrt{m^2}\\cdot\\sqrt{5} = -\\sqrt{5m^2}$.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình chứa ẩn ở mẫu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình $\\dfrac{x(x-2)}{x-2}=2$ có số nghiệm là",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "solution": "Điều kiện xác định: $x-2 \\ne 0 \\Leftrightarrow x \\ne 2$. Phương trình trở thành $x=2$. Đối chiếu điều kiện, phương trình vô nghiệm.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ vuông tại $A$ có $AB=18\\text{ cm}$, $AC=24\\text{ cm}$. Khi đó $\\sin B$ bằng",
+   "options": [
+    "$3/4$",
+    "$4/3$",
+    "$3/5$",
+    "$4/5$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $BC = \\sqrt{AB^2+AC^2} = \\sqrt{18^2+24^2} = \\sqrt{324+576} = \\sqrt{900} = 30\\text{ cm}$. $\\sin B = \\dfrac{AC}{BC} = \\dfrac{24}{30} = \\dfrac{4}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/intro-to-circles",
+   "skill": "Đường kính và dây cung",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đường tròn $(O; 5\\text{ cm})$. Dây cung lớn nhất của đường tròn $(O)$ có độ dài là",
+   "options": [
+    "5 cm",
+    "2,5 cm",
+    "10 cm",
+    "20 cm"
+   ],
+   "answer": "C",
+   "solution": "Dây cung lớn nhất của đường tròn là đường kính. Độ dài đường kính là $2R = 2 \\cdot 5 = 10\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/two-circle-positions",
+   "skill": "Vị trí tương đối của hai đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đường tròn $(O; 3\\text{ cm})$ và đường tròn $(I; 6\\text{ cm})$. Biết hai đường tròn tiếp xúc ngoài. Khi đó độ dài đoạn thẳng $OI$ là",
+   "options": [
+    "9 cm",
+    "3 cm",
+    "6 cm",
+    "2 cm"
+   ],
+   "answer": "A",
+   "solution": "Hai đường tròn tiếp xúc ngoài thì khoảng cách giữa hai tâm bằng tổng hai bán kính: $OI = R_1 + R_2 = 3 + 6 = 9\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-09",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "a. Chứng minh đẳng thức $\\sqrt{20}-2\\sqrt{(2-\\sqrt{5})^2}+\\sqrt[3]{-125}=-1$.\nb. Rút gọn biểu thức $\\left(\\dfrac{\\sqrt{x}}{\\sqrt{x}+3}-\\dfrac{\\sqrt{x}+1}{x-9}-1\\right):\\dfrac{\\sqrt{x}-2}{\\sqrt{x}-3}$ (với $x\\ge 0; x\\ne 4; x\\ne 9$).",
+   "options": [],
+   "answer": "a) $-1$. b) $-\\dfrac{4}{\\sqrt{x}+3}$.",
+   "solution": "a) $\\sqrt{20}-2|2-\\sqrt5|-5=2\\sqrt5-2(\\sqrt5-2)-5=-1$.\nb) Đặt $t=\\sqrt x$ với $t\\ge0,\\ t\\ne2,\\ t\\ne3$. Khi đó $\\dfrac{t}{t+3}-\\dfrac{t+1}{t^2-9}-1=\\dfrac{-4(t-2)}{(t-3)(t+3)}$. Chia cho $\\dfrac{t-2}{t-3}$ ta được $-\\dfrac4{t+3}=-\\dfrac4{\\sqrt x+3}$.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-10",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải các phương trình sau:\na) $(2x-1)(3x+5)=0$.\nb) $\\dfrac{x}{x+2}-\\dfrac{3}{x-2}=\\dfrac{2}{x^2-4}+1$.",
+   "options": [],
+   "answer": "a) $x=\\dfrac{1}{2}; x=-\\dfrac{5}{3}$; b) $x=-\\dfrac{4}{5}$",
+   "solution": "a) $(2x-1)(3x+5)=0\\Leftrightarrow x\\in\\{\\frac12,-\\frac53\\}$.\nb) Với $x\\ne\\pm2$, nhân hai vế với $x^2-4$ được $x(x-2)-3(x+2)=2+x^2-4\\Leftrightarrow -5x=4\\Leftrightarrow x=-\\frac45$. Nghiệm này thỏa mãn điều kiện.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-11",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g9/linear-inequalities-one-unknown",
+   "skill": "Giải bài toán bằng bất phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong một kì thi chuyển cấp gồm ba môn Toán, Ngữ văn và Tiếng Anh, điểm số môn Toán và Ngữ văn tính theo hệ số 2, điểm số môn Tiếng Anh tính theo hệ số 1. Để trúng tuyển, điểm số trung bình của ba môn ít nhất phải bằng 8. Bạn Lan đã đạt 9,5 điểm môn Toán và 6,5 điểm môn Ngữ văn. Hãy tìm điểm số môn Tiếng Anh tối thiểu mà bạn Lan phải đạt để trúng tuyển.",
+   "options": [],
+   "answer": "8",
+   "solution": "Gọi $x$ là điểm môn Tiếng Anh ($0 \\le x \\le 10$). Điểm trung bình là $\\dfrac{9,5 \\cdot 2 + 6,5 \\cdot 2 + x \\cdot 1}{5} \\ge 8 \\Leftrightarrow 19 + 13 + x \\ge 40 \\Leftrightarrow 32 + x \\ge 40 \\Leftrightarrow x \\ge 8$. Vậy điểm tối thiểu là 8.",
+   "variant": false
+  },
+  {
+   "code": "6bj2ui",
+   "anchor": "6bj2ui-001-12",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g9/simultaneous-equation-problems",
+   "skill": "Giải bài toán bằng cách lập hệ phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hoa mua một cuốn sách Toán và một cuốn sách Ngữ văn có tổng giá bìa $195000$ đồng. Sau khi giảm $20\\%$ cho sách Toán và $35\\%$ cho sách Ngữ văn, Hoa trả $138000$ đồng. Lập hệ phương trình để tìm giá bìa từng cuốn.",
+   "options": [],
+   "answer": "Toán: 75000 đồng; Văn: 120000 đồng",
+   "solution": "Gọi giá bìa sách Toán là $x$, sách Văn là $y$ (đồng, $0 < x, y < 195000$). Ta có hệ: $\\begin{cases} x+y=195000 \\\\ 0,8x+0,65y=138000 \\end{cases} \\Leftrightarrow \\begin{cases} x=75000 \\\\ y=120000 \\end{cases}$.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g12/max-min-values",
+   "skill": "Đọc bảng biến thiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số $f$ liên tục trên $D=[-3;8)$, tăng trên $[-3;2]$ và giảm trên $[2;8)$. Biết $f(-3)=-4,\\ f(2)=1$ và $\\lim_{x\\to8^-}f(x)=-5$. Mệnh đề nào đúng?",
+   "options": [
+    "$\\min_{D} f(x) = -4$",
+    "$\\max_{D} f(x) = 1$",
+    "$\\max_{D} f(x) = -4$",
+    "$\\min_{D} f(x) = -5$"
+   ],
+   "answer": "B",
+   "solution": "Hàm đạt giá trị lớn nhất $1$ tại $x=2$. Khi $x$ tiến tới $8$ từ bên trái, giá trị hàm tiến tới $-5$ nhưng không đạt tới giá trị đó. Vì vậy hàm không có giá trị nhỏ nhất.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Đọc bảng biến thiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hàm số $f$ khả vi trên $\\mathbb R$. Đạo hàm dương trên $(-\\infty;-1)$ và $(1;+\\infty)$, âm trên $(-1;1)$. Hàm số nghịch biến trên khoảng nào sau đây?",
+   "options": [
+    "$(1; +\\infty)$",
+    "$(-2; 0)$",
+    "$(-\\infty; -1)$",
+    "$(-1; 1)$"
+   ],
+   "answer": "D",
+   "solution": "Vì $f^\\prime(x)<0$ trên $(-1;1)$ nên hàm số nghịch biến trên khoảng này.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g12/vectors-in-space",
+   "skill": "Phép toán vectơ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình bình hành $ABCD$. Vectơ $\\vec{u} = \\vec{CB} + \\vec{CD}$ bằng vectơ nào dưới đây?",
+   "options": [
+    "$\\vec{BD}$",
+    "$\\vec{AD}$",
+    "$\\vec{AC}$",
+    "$\\vec{CA}$"
+   ],
+   "answer": "D",
+   "solution": "Theo quy tắc hình bình hành, ta có $\\vec{CB} + \\vec{CD} = \\vec{CA}$.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Số điểm cực trị",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đạo hàm của hàm số $f$ khả vi trên $\\mathbb R$ chỉ bằng không tại $-1,0,1$. Trên bốn khoảng liên tiếp do các điểm này chia ra, dấu của đạo hàm lần lượt là $+,-,-,+$. Hàm số có bao nhiêu điểm cực trị?",
+   "options": [
+    "1",
+    "0",
+    "3",
+    "2"
+   ],
+   "answer": "D",
+   "solution": "Đạo hàm đổi dấu từ dương sang âm tại $-1$ và từ âm sang dương tại $1$. Tại $0$, đạo hàm không đổi dấu. Vậy có $2$ điểm cực trị.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g12/vector-coordinate-operations",
+   "skill": "Tọa độ vectơ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian với hệ trục tọa độ $Oxyz$, cho $\\vec{a} = -\\vec{i} + 3\\vec{j} - 7\\vec{k}$. Tọa độ của vectơ $\\vec{a}$ là",
+   "options": [
+    "$(-1; 3; -7)$",
+    "$(1; 3; 7)$",
+    "$(0; -3; -7)$",
+    "$(3; 7; -1)$"
+   ],
+   "answer": "A",
+   "solution": "Vectơ $\\vec{a} = -1\\vec{i} + 3\\vec{j} - 7\\vec{k}$ có tọa độ là $(-1; 3; -7)$.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g12/vector-coordinate-operations",
+   "skill": "Tọa độ vectơ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian tọa độ $Oxyz$, cho $A(1; 1; -2)$ và $B(2; -1; 0)$. Tọa độ của vectơ $\\vec{AB}$ là:",
+   "options": [
+    "$\\vec{AB} = (3; 0; -2)$",
+    "$\\vec{AB} = (-1; 2; 2)$",
+    "$\\vec{AB} = (1; -2; 2)$",
+    "$\\vec{AB} = (1; 2; 2)$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\vec{AB} = (x_B - x_A; y_B - y_A; z_B - z_A) = (2 - 1; -1 - 1; 0 - (-2)) = (1; -2; 2)$.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-14",
+   "type": "tf",
+   "title": "Câu 14",
+   "lesson": "g12/asymptotes",
+   "skill": "Khảo sát hàm số",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho đồ thị $(C)$ của hàm số $y=\\dfrac{-4x^2+1}{x+3}$. Xét tính đúng sai của từng mệnh đề.",
+   "options": [
+    "Đồ thị hàm số $(C)$ có đường tiệm cận đứng là $x = -3$.",
+    "Đồ thị hàm số $(C)$ có đường tiệm cận xiên là $y = 4x+12$.",
+    "Tâm đối xứng của đồ thị hàm số $(C)$ là $I(-3; 0)$.",
+    "Đường tiệm cận xiên của đồ thị hàm số $(C)$ cắt hai trục toạ độ tại điểm $A$ và $B$. Khi đó diện tích của tam giác $OAB$ bằng 36 đơn vị diện tích."
+   ],
+   "answer": "TFFF",
+   "solution": "Ta có $y=-4x+12-\\dfrac{35}{x+3}$. Hai tiệm cận là $x=-3$ và $y=-4x+12$. Tâm đối xứng là giao điểm $(-3;24)$. Tiệm cận xiên cắt hai trục tại $(3;0)$ và $(0;12)$, nên diện tích bằng $\\frac12\\cdot3\\cdot12=18$. Chỉ mệnh đề đầu đúng.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-16",
+   "type": "tf",
+   "title": "Câu 16",
+   "lesson": "g12/max-min-values",
+   "skill": "Đọc bảng biến thiên",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Hàm số $f$ liên tục trên $\\mathbb R\\setminus\\{-1\\}$. Khi $x$ tăng từ $-\\infty$ đến $-2$, hàm giảm từ giới hạn $5$ xuống $f(-2)=3$, rồi tăng tới $+\\infty$ khi $x\\to-1^-$. Bên phải $-1$, hàm tăng từ giới hạn $-2$ lên $f(3)=1$, rồi giảm về giới hạn $-5$ khi $x\\to+\\infty$. Xét tính đúng sai của các mệnh đề.",
+   "options": [
+    "$\\max_{(-1; +\\infty)} f(x) = 1$.",
+    "$\\max_{(-\\infty; -2]} f(x) = 5$.",
+    "$\\min_{(-1; +\\infty)} f(x) = -5$.",
+    "$\\min_{(-2025; -1)} f(x) = 3$."
+   ],
+   "answer": "TFFT",
+   "solution": "a) Đúng. Nhánh phải đạt giá trị lớn nhất $1$ tại $x=3$. b) Sai. Trên $(-\\infty;-2]$, giới hạn $5$ không đạt được. c) Sai. Nhánh phải không đạt giá trị $-5$. d) Đúng. Khoảng $(-2025;-1)$ chứa $-2$, nơi hàm đạt giá trị nhỏ nhất $3$.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Ứng dụng đạo hàm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một xưởng gốm sản xuất và bán hết $x$ sản phẩm mỗi ngày với $x$ nguyên, $1\\le x\\le20$. Giá bán mỗi sản phẩm là $300$ nghìn đồng. Tổng chi phí tính bằng nghìn đồng là $C(x)=x^3-6x^2+120x+200$. Tính lợi nhuận lớn nhất mỗi ngày theo nghìn đồng.",
+   "options": [],
+   "answer": "1200",
+   "solution": "Lợi nhuận là $P(x)=300x-C(x)=-x^3+6x^2+180x-200$. Vì $P^\\prime(x)=-3(x-10)(x+6)$ đổi dấu từ dương sang âm tại $10$ trên miền đã cho, lợi nhuận lớn nhất là $P(10)=1200$ nghìn đồng.",
+   "variant": false
+  },
+  {
+   "code": "6bwppl",
+   "anchor": "6bwppl-001-20",
+   "type": "sa",
+   "title": "Câu 20",
+   "lesson": "g12/derivative-real-problems",
+   "skill": "Ứng dụng đạo hàm",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một chất điểm chuyển động theo phương trình $s(t) = t^3 - 6t^2 + 14t + 3$, với $0 \\le t \\le 10$. Trong đó $t$ tính bằng giây, $s$ tính bằng mét. Gọi $(a; b)$ là khoảng thời gian lâu nhất mà vận tốc tức thời của chất điểm tăng. Tìm $P = a + b$.",
+   "options": [],
+   "answer": "12",
+   "solution": "Vận tốc $v(t) = s'(t) = 3t^2 - 12t + 14$. Gia tốc $a(t) = v'(t) = 6t - 12$. Vận tốc tăng khi $a(t) > 0 \\iff 6t - 12 > 0 \\iff t > 2$. Trên đoạn $[0; 10]$, khoảng thời gian vận tốc tăng là $(2; 10)$. Vậy $a=2, b=10$. $P = a+b = 12$.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g11/sequence-limits",
+   "skill": "Giới hạn dãy số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Mệnh đề nào sau đây sai?",
+   "options": [
+    "$\\lim_{n \\to +\\infty} \\left(\\dfrac{2026}{2025}\\right)^n = +\\infty$",
+    "$\\lim_{n \\to +\\infty} (\\sqrt{3})^n = +\\infty$",
+    "$\\lim_{n \\to +\\infty} \\left(\\dfrac{1}{3}\\right)^n = 0$",
+    "$\\lim_{n \\to +\\infty} \\left(\\dfrac{5}{3}\\right)^n = 0$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\lim_{n \\to +\\infty} \\left(\\dfrac{5}{3}\\right)^n = +\\infty$ vì $\\dfrac{5}{3} > 1$. Vậy mệnh đề D sai.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g11/sequence-limits",
+   "skill": "Giới hạn dãy số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính $\\displaystyle\\lim_{n\\to+\\infty}\\dfrac{2n+1}{2-n}$.",
+   "options": [
+    "$2$",
+    "$+\\infty$",
+    "$-2$",
+    "$-\\infty$"
+   ],
+   "answer": "D",
+   "solution": "$\\displaystyle\\lim_{n\\to+\\infty}\\frac{2n+1}{2-n}=\\lim_{n\\to+\\infty}\\frac{2+1/n}{2/n-1}=-2$.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g11/grouped-data",
+   "skill": "Mẫu số liệu ghép nhóm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm Toán của $60$ thí sinh được chia thành các nhóm $[20;30),[30;40),[40;50),[50;60),[60;70),[70;80),[80;90),[90;100]$ với tần số tương ứng $4,6,15,12,10,6,4,3$. Có bao nhiêu thí sinh đạt dưới $50$ điểm?",
+   "options": [
+    "$35$",
+    "$10$",
+    "$23$",
+    "$25$"
+   ],
+   "answer": "D",
+   "solution": "Số học sinh dưới 50 điểm là tổng số học sinh ở các nhóm [20;30), [30;40), [40;50). Ta có: 4 + 6 + 15 = 25.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g11/lines-planes-space",
+   "skill": "Giao tuyến hai mặt phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $\\Delta$ là giao tuyến chung của hai mặt phẳng $(SAD)$ và $(SBC)$. Mệnh đề nào sau đây đúng?",
+   "options": [
+    "Đường thẳng $\\Delta$ đi qua S và song song với $AD$.",
+    "Đường thẳng $\\Delta$ đi qua S và song song với $AB$.",
+    "Đường thẳng $\\Delta$ đi qua S và song song với $SA$.",
+    "Đường thẳng $\\Delta$ đi qua S và song song với $AC$."
+   ],
+   "answer": "A",
+   "solution": "Vì $AD // BC$ (đáy là hình bình hành), nên giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua S và song song với $AD$ và $BC$.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/parallel-projection",
+   "skill": "Phép chiếu song song",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong phép chiếu song song không làm suy biến hình, khẳng định nào sau đây sai? Quy ước hình thang trong câu này chỉ có một cặp cạnh đối song song.",
+   "options": [
+    "Hình biểu diễn của hình thoi là hình bình hành.",
+    "Hình biểu diễn của hình chữ nhật là hình bình hành.",
+    "Hình biểu diễn của hình vuông là hình bình hành.",
+    "Hình biểu diễn của hình thang là hình bình hành."
+   ],
+   "answer": "D",
+   "solution": "Phép chiếu song song không suy biến bảo toàn tính song song và tính cắt nhau của các đường thẳng trong mặt phẳng hình. Vì vậy hình thang chỉ có một cặp cạnh đối song song không thể biến thành hình bình hành.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g11/function-limits",
+   "skill": "Giới hạn hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giá trị của giới hạn $\\lim_{x \\to 1} \\dfrac{-2x+4}{x+1}$.",
+   "options": [
+    "$+\\infty$",
+    "$1$",
+    "$-\\infty$",
+    "$-2$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x=1$ vào biểu thức: $\\dfrac{-2(1)+4}{1+1} = \\dfrac{2}{2} = 1$.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-14",
+   "type": "tf",
+   "title": "Câu 2",
+   "lesson": "g11/arithmetic-progressions",
+   "skill": "Cấp số cộng",
+   "levels": [
+    "TH",
+    "TH",
+    "TH",
+    "TH"
+   ],
+   "prompt": "Cho cấp số cộng $(u_n)$ thoả mãn: $\\begin{cases} u_1 = -2 \\\\ u_{n+1} = u_n + 5 \\end{cases}$ với $n \\ge 1, n \\in \\mathbb{N}$. Khi đó:",
+   "options": [
+    "Ba số hạng đầu tiên của cấp số cộng $(u_n)$ lần lượt là: $-2; 3; 8$.",
+    "$45$ là một số hạng của cấp số cộng đã cho.",
+    "Tổng 20 số hạng đầu của cấp số cộng $(u_n)$ bằng $910$.",
+    "Công thức số hạng tổng quát của cấp số cộng $(u_n)$ là: $u_n = 5n - 3$."
+   ],
+   "answer": "TFTF",
+   "solution": "a) $u_1=-2, u_2=-2+5=3, u_3=3+5=8$. Đúng. b) $u_n = -2 + (n-1)5 = 5n-7 = 45 \\implies 5n=52$ (loại). Sai. c) $S_{20} = \\dfrac{20}{2}(2(-2) + 19(5)) = 10(-4 + 95) = 910$. Đúng. d) $u_n = 5n-7$. Sai.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g11/grouped-central-tendency",
+   "skill": "Trung vị",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Chiều cao tính bằng centimét của $50$ học sinh được chia thành các nhóm $[145;150),[150;155),[155;160),[160;165),[165;170)$ với tần số lần lượt là $7,14,10,10,9$. Tính trung vị của mẫu số liệu ghép nhóm.",
+   "options": [],
+   "answer": "157",
+   "solution": "Tần số tích lũy trước nhóm $[155;160)$ là $7+14=21$. Nhóm này chứa vị trí $50/2=25$. Trung vị là $155+\\dfrac{25-21}{10}\\cdot5=157$ cm.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-16",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g11/function-limits",
+   "skill": "Giới hạn hàm số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Biết $\\displaystyle\\lim_{x\\to-\\infty}\\left(\\sqrt{x^2+ax-3}+x\\right)=3$. Tìm $a$.",
+   "options": [],
+   "answer": "-6",
+   "solution": "Nhân với biểu thức liên hợp rồi chia cả tử và mẫu cho $-x$ khi $x<0$, ta có $\\sqrt{x^2+ax-3}+x=\\dfrac{-a+3/x}{\\sqrt{1+a/x-3/x^2}+1}$. Do đó $-a/2=3\\Rightarrow a=-6$.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-19",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Phương trình lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải các phương trình lượng giác sau: a) $\\cos(x + \\dfrac{\\pi}{3}) = \\dfrac{\\sqrt{3}}{2}$. b) $\\sqrt{3} \\tan x + 1 = 0$.",
+   "options": [],
+   "answer": "a) $x = -\\dfrac{\\pi}{6} + k2\\pi$ hoặc $x = -\\dfrac{\\pi}{2} + k2\\pi$; b) $x = -\\dfrac{\\pi}{6} + k\\pi$, $k\\in\\mathbb Z$.",
+   "solution": "a) $\\cos(x + \\dfrac{\\pi}{3}) = \\cos(\\dfrac{\\pi}{6}) \\implies x + \\dfrac{\\pi}{3} = \\pm \\dfrac{\\pi}{6} + k2\\pi$. b) $\\tan x = -\\dfrac{1}{\\sqrt{3}} = \\tan(-\\dfrac{\\pi}{6}) \\implies x = -\\dfrac{\\pi}{6} + k\\pi$.",
+   "variant": false
+  },
+  {
+   "code": "6fcoq7",
+   "anchor": "6fcoq7-006-21",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g11/continuity",
+   "skill": "Tính liên tục hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $f(x)=\\dfrac{x^2-x-6}{x+2}$ khi $x\\ne-2$ và $f(-2)=1-2(-2)$. Xét tính liên tục tại $x_0=-2$.",
+   "options": [],
+   "answer": "Hàm số không liên tục tại $x_0 = -2$",
+   "solution": "Với $x\\ne-2$, ta có $f(x)=\\dfrac{(x+2)(x-3)}{x+2}=x-3$. Vì $\\lim_{x\\to-2}f(x)=-5\\ne5=f(-2)$ nên hàm số gián đoạn tại $-2$.",
    "variant": false
   }
  ]
