@@ -16,9 +16,9 @@ young: true
 💵 1
 :::
 
-Mỗi tờ trên là $1000$ đồng. Tờ dưới là $2000$ đồng. Hai nhóm có giá trị bằng nhau.
+Em nhìn hai hàng tiền nhé. Mỗi tờ ở hàng trên là $1000$ đồng. Tờ ở hàng dưới là $2000$ đồng. Hai hàng có số tờ khác nhau mà giá trị lại bằng nhau.
 
-Đọc số trên từng tờ rồi cộng. Ta có $1000+1000=2000$ đồng.
+Em đọc số tiền ghi trên từng tờ ở hàng trên rồi cộng lại. Ta có $1000+1000=2000$ đồng.
 
 ## Cùng làm 1
 
@@ -38,7 +38,7 @@ Hai tờ vì $5000+5000=10000$.
 Tờ $2000$ đồng hay $5000$ đồng lớn hơn?
 
 ::hint
-Đọc từng tờ. Cần gộp tiền hay tìm tiền thừa?
+Em so sánh số nghìn đồng ghi trên hai tờ tiền nhé.
 
 ::solution
 $5000>2000$. Chọn tờ $5000$ đồng.
@@ -48,7 +48,7 @@ $5000>2000$. Chọn tờ $5000$ đồng.
 Đọc $20000$ đồng.
 
 ::hint
-Đọc từng tờ. Cần gộp tiền hay tìm tiền thừa?
+Nhìn phần đứng trước ba chữ số không rồi đọc số nghìn, sau đó thêm tiếng “đồng”.
 
 ::solution
 Hai mươi nghìn đồng.
@@ -60,7 +60,7 @@ Hai mươi nghìn đồng.
 Thêm $2000$ đồng vào $5000$ đồng.
 
 ::hint
-Đọc từng tờ. Cần gộp tiền hay tìm tiền thừa?
+Hai khoản tiền được gộp lại. Em cộng số nghìn của từng khoản rồi đọc số tiền vừa tìm được.
 
 ::solution
 $5000+2000=7000$ đồng.
@@ -70,7 +70,7 @@ $5000+2000=7000$ đồng.
 Mua bút $3000$ đồng, đưa $5000$ đồng. Nhận lại bao nhiêu?
 
 ::hint
-Đọc từng tờ. Cần gộp tiền hay tìm tiền thừa?
+Em lấy số tiền đã đưa trừ đi giá chiếc bút để tìm tiền thừa.
 
 ::solution
 $5000-3000=2000$ đồng.
@@ -78,8 +78,8 @@ $5000-3000=2000$ đồng.
 
 ## Tóm tắt
 
-- Đọc số trên từng tờ rồi cộng.
-- Ta có $1000+1000=2000$ đồng.
+- Muốn biết có tất cả bao nhiêu tiền, em cộng giá trị từng tờ.
+- Hai tờ ở hàng trên có giá trị là $1000+1000=2000$ đồng.
 
 ## Em tự kiểm tra
 
@@ -116,7 +116,7 @@ $500+500=1000$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Làm tiền giấy để chơi bán hàng.
-2. Mua chiếc bút giá hai nghìn đồng.
-3. Tìm hai cách trả đủ.
+1. Cùng con ghi số tiền lên các mảnh giấy để chơi bán hàng.
+2. Hai người thay nhau mua chiếc bút giá hai nghìn đồng.
+3. Con thử chọn hai cách khác nhau để trả vừa đủ tiền.
 :::

@@ -15,13 +15,13 @@ young: true
 📏 2
 :::
 
-Each length is $1$ dm. Together they measure $2$ dm, or $20$ cm.
+Each strip is $1$ dm long. Place the two strips end to end with no gap. Together they measure $2$ dm, or $20$ cm.
 
-A decimetre is $10$ cm. A metre is $10$ dm. A kilometre is $1000$ m.
+On the ruler, one decimetre spans $10$ cm. One metre is $10$ dm. For longer distances, we use kilometres. One kilometre is $1000$ m.
 
 ## Look closely 1
 
-What do you notice?
+How many centimetre spaces can you count under the bracket on the ruler?
 
 ![A ruler from 0 to 10 cm with a bracket showing 1 dm equals 10 cm](/assets/img/g2/g2-decimetres-metres-kilometres-01.svg)
 
@@ -43,7 +43,7 @@ For long distances use kilometres (km).
 How many cm in $3$ dm?
 
 ::hint
-Picture a metre stick and its smaller parts.
+Count in tens of centimetres, once for each decimetre.
 
 ::solution
 Three tens. $3$ dm $=30$ cm.
@@ -53,7 +53,7 @@ Three tens. $3$ dm $=30$ cm.
 How many m in $40$ dm?
 
 ::hint
-Picture a metre stick and its smaller parts.
+Every ten decimetres make a metre. How many groups of ten can you make?
 
 ::solution
 Four tens of dm make $4$ m.
@@ -65,7 +65,7 @@ Four tens of dm make $4$ m.
 Which unit suits classroom length?
 
 ::hint
-Picture a metre stick and its smaller parts.
+A classroom is longer than a ruler but shorter than a road between towns. Which unit fits best?
 
 ::solution
 Use a metre stick. Read metres.
@@ -75,7 +75,7 @@ Use a metre stick. Read metres.
 How many m in $1$ km?
 
 ::hint
-Picture a metre stick and its smaller parts.
+Think back to the number of metres in a kilometre.
 
 ::solution
 One thousand metres. $1$ km $=1000$ m.
@@ -83,9 +83,9 @@ One thousand metres. $1$ km $=1000$ m.
 
 ## Summary
 
-- A decimetre is $10$ cm.
-- A metre is $10$ dm.
-- A kilometre is $1000$ m.
+- A decimetre spans $10$ cm on a ruler.
+- A metre measures $10$ dm.
+- A kilometre covers $1000$ m.
 
 ## Check yourself
 
@@ -122,7 +122,7 @@ $60$ dm has $6$ groups of $10$ dm, which is $6$ m.
 ## Play with your family
 
 :::game
-1. Make a paper strip one decimetre long.
-2. Mark ten lengths on the floor.
-3. Check with a metre stick.
+1. Measure and cut a paper strip one decimetre long.
+2. Mark ten lengths on the floor, starting each where the last ended.
+3. Check the full length with a metre stick.
 :::

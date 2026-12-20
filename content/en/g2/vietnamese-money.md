@@ -16,9 +16,9 @@ young: true
 💵 1
 :::
 
-Each top note is worth $1000$ đồng. The lower note is worth $2000$ đồng. Both rows have equal value.
+Each note in the top row is worth $1000$ đồng. The note below is worth $2000$ đồng. The rows have different numbers of notes but the same value.
 
-Read the value of each note, then add. We have $1000+1000=2000$ đồng.
+Read the values of the two top notes and add them. You get $1000+1000=2000$ đồng.
 
 ## Try together 1
 
@@ -38,7 +38,7 @@ Two notes since $5000+5000=10000$.
 Which is worth more, $2000$ or $5000$ đồng?
 
 ::hint
-Read each note. Are you combining notes or finding change?
+Compare how many thousands of đồng each note is worth.
 
 ::solution
 $5000>2000$. Pick $5000$ đồng.
@@ -48,7 +48,7 @@ $5000>2000$. Pick $5000$ đồng.
 Read $20000$ đồng.
 
 ::hint
-Read each note. Are you combining notes or finding change?
+Look before the last three zeros. Read the number of thousands, then say “đồng”.
 
 ::solution
 Twenty thousand đồng.
@@ -60,7 +60,7 @@ Twenty thousand đồng.
 Add $2000$ đồng to $5000$ đồng.
 
 ::hint
-Read each note. Are you combining notes or finding change?
+Combine the amounts by adding the thousands. Give your answer in đồng.
 
 ::solution
 $5000+2000=7000$ đồng.
@@ -70,7 +70,7 @@ $5000+2000=7000$ đồng.
 Pay $5000$ đồng for a $3000$ đồng pencil. What change?
 
 ::hint
-Read each note. Are you combining notes or finding change?
+Subtract the price from the amount handed over to find the change.
 
 ::solution
 $5000-3000=2000$ đồng.
@@ -78,8 +78,8 @@ $5000-3000=2000$ đồng.
 
 ## Summary
 
-- Read the value of each note, then add.
-- We have $1000+1000=2000$ đồng.
+- Add the values of the notes to find the total.
+- The top row is worth $1000+1000=2000$ đồng.
 
 ## Check yourself
 
@@ -116,7 +116,7 @@ $500+500=1000$.
 ## Play with your family
 
 :::game
-1. Make pretend money for a shop.
-2. Buy a pencil for two thousand đồng.
-3. Find two ways to pay exactly.
+1. Write amounts on slips of paper to make play money for a shop.
+2. Take turns buying a pencil for two thousand đồng.
+3. Find two different ways to pay the exact price.
 :::
