@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51544,
+  "questionCount": 51552,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -59221,6 +59221,26 @@
     "4320c8ee26fbe0896c0c5168": {"source":"[[LM0]]Số [[LM1]] chia hết cho [[LM2]] nên [[LM3]] là bội của [[LM4]].[[LM5]]\n","en":"[[LM0]]Since [[LM1]] is divisible by [[LM2]], [[LM3]] is a multiple of [[LM4]].[[LM5]]\n"},
     "4dad29b529d4e0f06ce8cbf8": {"source":"[[LM0]]Hình nào sau đây luôn có bốn cạnh bằng nhau?[[LM1]]\n","en":"[[LM0]]Which of the following shapes always has four equal sides?[[LM1]]\n"},
     "db5b3eceef19bd87479daaeb": {"source":"[[LM0]]Thực hiện các phép tính sau: [[LM1]][[LM2]]\n","en":"[[LM0]]Evaluate [[LM1]].[[LM2]]\n"},
-    "5d2ae89eb64fc12d97521418": {"source":"[[LM0]]Số nguyên nào dưới đây là kết quả của phép tính [[LM1]]?[[LM2]]\n","en":"[[LM0]]Which integer is the result of [[LM1]]?[[LM2]]\n"}
+    "5d2ae89eb64fc12d97521418": {"source":"[[LM0]]Số nguyên nào dưới đây là kết quả của phép tính [[LM1]]?[[LM2]]\n","en":"[[LM0]]Which integer is the result of [[LM1]]?[[LM2]]\n"},
+    "e7f534dbb427b080b863c7a1": {"source":"Đề kiểm tra cuối học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Đông Cương","en":"Grade [[LM0]] Mathematics Final Exam, Semester II, School Year [[LM1]]–[[LM2]] – Đông Cương Lower Secondary School"},
+    "7bacea308fd7f7e97d6e86cd": {"source":"[[LM0]]Hãy chọn khẳng định đúng:[[LM1]]\n","en":"[[LM0]]Choose the correct statement.[[LM1]]\n"},
+    "cdd58dbfa5b100a4cc5aeb44": {"source":"[[LM0]]Số lớn nhất trong các số sau: [[LM1]] là:[[LM2]]\n","en":"[[LM0]]Which number in the list [[LM1]] is the greatest?[[LM2]]\n"},
+    "873febc8ff79c5b365830243": {"source":"[[LM0]]Ta có [[LM1]]. Vì [[LM2]] nên số lớn nhất là [[LM3]].[[LM4]]\n","en":"[[LM0]]We have [[LM1]]. Since [[LM2]], the greatest number is [[LM3]].[[LM4]]\n"},
+    "377874002ada3bc4f5b601eb": {"source":"[[LM0]]Sắp xếp các phân số [[LM1]] theo thứ tự giảm dần là:[[LM2]]\n","en":"[[LM0]]Which list shows the fractions [[LM1]] in descending order?[[LM2]]\n"},
+    "fbb3dce9593ef7ba8fa13331": {"source":"[[LM0]]Ta có [[LM1]] và [[LM2]]. Vậy thứ tự giảm dần là [[LM3]].[[LM4]]\n","en":"[[LM0]]We have [[LM1]] and [[LM2]]. The descending order is therefore [[LM3]].[[LM4]]\n"},
+    "99895708e8790a96ff493123": {"source":"[[LM0]]Đổi số thập phân [[LM1]] ra phân số thập phân được:[[LM2]]\n","en":"[[LM0]]Write the decimal [[LM1]] as a fraction with a power of ten as its denominator.[[LM2]]\n"},
+    "8b08b0280a6c690fc9349813": {"source":"[[LM0]]Một mảnh đất hình chữ nhật có chiều dài [[LM1]] m và chiều rộng [[LM2]] m. Diện tích của mảnh đất đó là[[LM3]]\n","en":"[[LM0]]A rectangular plot of land is [[LM1]] m long and [[LM2]] m wide. Its area is[[LM3]]\n"},
+    "ae48f82d5b7c20f11a222c7d": {"source":"[[LM0]]Diện tích là [[LM1]].[[LM2]]\n","en":"[[LM0]]The area is [[LM1]].[[LM2]]\n"},
+    "6e452a4faee64d8fd307a195": {"source":"[[LM0]]Góc nhọn là góc có số đo:[[LM1]]\n","en":"[[LM0]]An acute angle measures[[LM1]]\n"},
+    "557d9fadb6759b147ff2cf49": {"source":"[[LM0]]Bằng [[LM1]]°[[LM2]]\n","en":"[[LM0]]Exactly [[LM1]]°[[LM2]]\n"},
+    "027a765f1b08b35bd61a1c4d": {"source":"[[LM0]]Nhỏ hơn [[LM1]]°[[LM2]]\n","en":"[[LM0]]Less than [[LM1]]°[[LM2]]\n"},
+    "b956cc3a106678fb43fcc9c2": {"source":"[[LM0]]Lớn hơn [[LM1]]°[[LM2]]\n","en":"[[LM0]]More than [[LM1]]°[[LM2]]\n"},
+    "5e5f845e1f300d40f780254f": {"source":"[[LM0]]Góc là hình gồm:[[LM1]]\n","en":"[[LM0]]An angle consists of[[LM1]]\n"},
+    "6883649ff8a06ea37b4aaaa8": {"source":"[[LM0]]Hai tia ở giữa hai nửa mặt phẳng đối nhau[[LM1]]\n","en":"[[LM0]]Two rays between two opposite half-planes[[LM1]]\n"},
+    "3e4019d4e7dad67ceb8c5c2c": {"source":"[[LM0]]Góc là hình gồm hai tia chung gốc. Gốc chung là đỉnh của góc.[[LM1]]\n","en":"[[LM0]]An angle consists of two rays with a common endpoint. That endpoint is the vertex of the angle.[[LM1]]\n"},
+    "927ad959cad82298f6e2131e": {"source":"[[LM0]]Biết rằng [[LM1]], câu nào sau đây không đúng?[[LM2]]\n","en":"[[LM0]]Given [[LM1]], which statement is false?[[LM2]]\n"},
+    "67df3e8dc230dd172520d35b": {"source":"[[LM0]]Hai tia [[LM1]] và [[LM2]] đối nhau[[LM3]]\n","en":"[[LM0]]Rays [[LM1]] and [[LM2]] are opposite rays[[LM3]]\n"},
+    "01b940ff883be6f9f363e869": {"source":"[[LM0]]Góc [[LM1]] là góc bẹt[[LM2]]\n","en":"[[LM0]]Angle [[LM1]] is a straight angle[[LM2]]\n"},
+    "2e32346af660c67d58af6af7": {"source":"[[LM0]]Vì [[LM1]] nên hai tia [[LM2]] và [[LM3]] đối nhau, không phải hai tia [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Since [[LM1]], the opposite rays are [[LM2]] and [[LM3]], not [[LM4]] and [[LM5]].[[LM6]]\n"}
   }
 }

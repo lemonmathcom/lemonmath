@@ -3687,6 +3687,14 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "26fbe511a6e4c53de15b53c6913a5bb69e797ab2"
+  },
+  "sid32b": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 6 năm học 2025–2026 – Trường THCS Đông Cương",
+   "source": "Trường THCS Đông Cương",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "205176817a172de0d6a9c8c2533e414f0ec6ca97"
   }
  },
  "questions": [
@@ -50234,6 +50242,174 @@
    "answer": "A",
    "solution": "Trong tứ giác nội tiếp, tổng hai góc đối bằng $180^\\circ$. Do đó $\\widehat{ABC}+\\widehat{ADC}=180^\\circ$.",
    "lesson": "g9/cyclic-quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sid32b",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Hãy chọn khẳng định đúng:",
+   "options": [
+    "$-\\frac{9}{13}=-\\frac{9}{-13}$",
+    "$\\frac{9}{13}=\\frac{9}{-13}$",
+    "$\\frac{1}{17}>\\frac{1}{20}$",
+    "$\\frac{0}{17}<\\frac{-2}{5}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $17<20$ nên $\\frac{1}{17}>\\frac{1}{20}$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sid32b",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Số lớn nhất trong các số sau: $\\frac{3}{8};\\frac{-5}{-8};\\frac{0}{17};\\frac{-2}{3}$ là:",
+   "options": [
+    "$\\frac{3}{8}$",
+    "$\\frac{-5}{-8}$",
+    "$\\frac{0}{17}$",
+    "$\\frac{-2}{3}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\frac{-5}{-8}=\\frac{5}{8}$. Vì $\\frac{5}{8}>\\frac{3}{8}>0>\\frac{-2}{3}$ nên số lớn nhất là $\\frac{5}{8}$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sid32b",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Sắp xếp các phân số $\\frac{3}{11};\\frac{-2}{5};\\frac{-1}{5};\\frac{4}{11}$ theo thứ tự giảm dần là:",
+   "options": [
+    "$\\frac{4}{11};\\frac{3}{11};\\frac{-1}{5};\\frac{-2}{5}$",
+    "$\\frac{-2}{5};\\frac{-1}{5};\\frac{3}{11};\\frac{4}{11}$",
+    "$\\frac{-1}{5};\\frac{-2}{5};\\frac{3}{11};\\frac{4}{11}$",
+    "$\\frac{-1}{5};\\frac{-2}{5};\\frac{4}{11};\\frac{3}{11}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\frac{4}{11}>\\frac{3}{11}$ và $\\frac{-1}{5}>\\frac{-2}{5}$. Vậy thứ tự giảm dần là $\\frac{4}{11};\\frac{3}{11};\\frac{-1}{5};\\frac{-2}{5}$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sid32b",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Số thập phân. Tính toán với số thập phân",
+   "variant": false,
+   "prompt": "Đổi số thập phân 0,08 ra phân số thập phân được:",
+   "options": [
+    "$\\frac{8}{100}$",
+    "$\\frac{0,8}{10}$",
+    "$\\frac{8}{10}$",
+    "$\\frac{8}{1000}$"
+   ],
+   "answer": "A",
+   "solution": "$0,08=\\frac{8}{100}$.",
+   "lesson": "g6/decimal-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sid32b",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Chu vi và diện tích của một số tứ giác đã học",
+   "variant": false,
+   "prompt": "Một mảnh đất hình chữ nhật có chiều dài $10,5$ m và chiều rộng $6$ m. Diện tích của mảnh đất đó là",
+   "options": [
+    "63 m",
+    "33 m²",
+    "62 m²",
+    "63 m²"
+   ],
+   "answer": "D",
+   "solution": "Diện tích là $10,5\\times6=63\\ (m^2)$.",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sid32b",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Góc. Số đo góc",
+   "variant": false,
+   "prompt": "Góc nhọn là góc có số đo:",
+   "options": [
+    "Bằng 180°",
+    "Nhỏ hơn 90°",
+    "Bằng 90°",
+    "Lớn hơn 90°"
+   ],
+   "answer": "B",
+   "solution": "Góc nhọn có số đo nhỏ hơn $90^\\circ$.",
+   "lesson": "g6/intro-to-angles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sid32b",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Góc. Số đo góc",
+   "variant": false,
+   "prompt": "Góc là hình gồm:",
+   "options": [
+    "Hai tia chung gốc",
+    "Hai tia cùng thuộc một mặt phẳng",
+    "Hai tia ở giữa hai nửa mặt phẳng đối nhau",
+    "Hai tia cắt nhau"
+   ],
+   "answer": "A",
+   "solution": "Góc là hình gồm hai tia chung gốc. Gốc chung là đỉnh của góc.",
+   "lesson": "g6/intro-to-angles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sid32b",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Góc. Số đo góc",
+   "variant": false,
+   "prompt": "Biết rằng $\\widehat{ABC}=180^\\circ$, câu nào sau đây không đúng?",
+   "options": [
+    "Ba điểm $A,B,C$ thẳng hàng",
+    "Hai tia $AB$ và $BC$ đối nhau",
+    "Hai tia $BA$ và $BC$ đối nhau",
+    "Góc $ABC$ là góc bẹt"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\widehat{ABC}=180^\\circ$ nên hai tia $BA$ và $BC$ đối nhau, không phải hai tia $AB$ và $BC$.",
+   "lesson": "g6/intro-to-angles",
    "levels": [
     "TH"
    ]
