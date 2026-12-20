@@ -10,6 +10,15 @@ const { mascot } = require('./art.js');
 const { browserQrcode } = require('./browser-qrcode.js');
 const { figureProblem, imageSources, checkImages, uncheckedImages } = require('./figure-rules.js');
 const { asksForParameterM } = require('./parameter-m-filter.js');
+// Individually checked bilingual questions from the imported bank.
+const reviewedParameterM = new Set([
+  'v7k55b#v7k55b-004-10',
+  'cc4gxb#cc4gxb-006-10',
+  'loiipm#loiipm-005-12',
+  'loiipm#loiipm-008-08',
+  'okhvyh#okhvyh-002-04',
+  'okhvyh#okhvyh-002-06',
+]);
 const library = require('../data/library.json');
 const { onlineWorksheets, onlineWorksheetUrl, onlineWorksheetCredit } = require('./library.js');
 const { dropboxDownloadUrl } = require('./library-dropbox.js');
@@ -892,7 +901,8 @@ function finishQuestionBank({ gathered, publishedLessons, libraryByCode, fromLes
   const questions = [], missingFigures = [];
   for (const question of gathered) {
     if (excludedQuestions.has(question.code + '#' + question.anchor) ||
-        asksForParameterM(question.prompt + ' ' + question.options.join(' '))) continue;
+        (!reviewedParameterM.has(question.code + '#' + question.anchor) &&
+         asksForParameterM(question.prompt + ' ' + question.options.join(' ')))) continue;
     const why = figureProblem(question);
     if (why) missingFigures.push({ code: question.code, anchor: question.anchor, sourceKind: question.sourceKind || '', why });
     else questions.push(question);
