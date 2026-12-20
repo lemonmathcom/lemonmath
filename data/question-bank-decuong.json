@@ -3591,6 +3591,22 @@
    "year": "2023-2024",
    "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-08/7ai3ah/de-goc.pdf",
    "sha1": "73c3d0fd95d2460751b3cf5fd3cae652adb2e8c3"
+  },
+  "vymmbc": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kì I môn Toán 6 năm học 2024–2025 – Trường THCS Thanh Am",
+   "source": "Trường THCS Thanh Am",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "72ebd03348e941cff16603a26097e9c6a69f03a3"
+  },
+  "lhzqh3": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 6 năm học 2023–2024 – Trường THCS Thanh Am",
+   "source": "Trường THCS Thanh Am",
+   "year": "2023-2024",
+   "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-06/lhzqh3/de-goc.pdf",
+   "sha1": "0203bd1cb0ecd580d55f7d58ccee9626db28c14b"
   }
  },
  "questions": [
@@ -48941,6 +48957,111 @@
    "answer": "D",
    "solution": "Tứ giác có hai cặp góc đối bằng nhau là hình bình hành.",
    "lesson": "g8/parallelograms",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vymmbc",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "variant": false,
+   "prompt": "Số La Mã XII đọc là",
+   "options": [
+    "mười hai",
+    "mười một",
+    "hai mươi",
+    "tám"
+   ],
+   "answer": "A",
+   "solution": "$XII=X+I+I=10+1+1=12$.",
+   "lesson": "g6/writing-natural-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lhzqh3",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Tập hợp các số nguyên tố nhỏ hơn 15 là:",
+   "options": [
+    "$\\{1; 2; 3; 5; 7; 11; 13\\}$",
+    "$\\{2; 3; 5; 7; 15\\}$",
+    "$\\{2; 3; 5; 7; 11; 13\\}$",
+    "$\\{2; 3; 5; 7; 9\\}$"
+   ],
+   "answer": "C",
+   "solution": "Các số nguyên tố nhỏ hơn $15$ là $2; 3; 5; 7; 11; 13$ (số $1$ không phải số nguyên tố, số $9$ và $15$ là hợp số).",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lhzqh3",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Tập hợp các số nguyên",
+   "variant": false,
+   "prompt": "Số nào là số nguyên âm lớn nhất có hai chữ số?",
+   "options": [
+    "$-99$",
+    "$-11$",
+    "$-10$",
+    "$-19$"
+   ],
+   "answer": "C",
+   "solution": "Các số nguyên âm có hai chữ số nằm từ $-99$ đến $-10$, do đó số lớn nhất là $-10$.",
+   "lesson": "g6/set-of-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lhzqh3",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc",
+   "variant": false,
+   "prompt": "Khi bỏ dấu ngoặc trong biểu thức $2023+(5-2024)$ ta được:",
+   "options": [
+    "$2023+5-2024$",
+    "$2023-5-2024$",
+    "$2023+5+2024$",
+    "$2023-5+2024$"
+   ],
+   "answer": "A",
+   "solution": "Khi bỏ dấu ngoặc có dấu $+$ đằng trước, ta giữ nguyên dấu của các số hạng trong ngoặc: $2023+(5-2024) = 2023+5-2024$.",
+   "lesson": "g6/add-subtract-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "lhzqh3",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Chu vi và diện tích của một số tứ giác đã học",
+   "variant": false,
+   "prompt": "Một mảnh vườn hình chữ nhật có chiều dài $90$ m và chiều rộng $40$ m. Chu vi mảnh vườn là",
+   "options": [
+    "$130\\text{m}$.",
+    "$150\\text{m}$.",
+    "$260\\text{m}$.",
+    "$250\\text{m}$."
+   ],
+   "answer": "C",
+   "solution": "Chu vi mảnh vườn hình chữ nhật là $(90 + 40) \\cdot 2 = 130 \\cdot 2 = 260\\text{ m}$.",
+   "lesson": "g6/quadrilateral-perimeter-area",
    "levels": [
     "TH"
    ]

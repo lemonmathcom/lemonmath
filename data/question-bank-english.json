@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51401,
+  "questionCount": 51406,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -58906,6 +58906,21 @@
     "60d0f15d63b32341054d33f5": {"source":"[[LM0]]Trong các đẳng thức dưới đây, đẳng thức nào là đẳng thức đúng?[[LM1]]\n","en":"[[LM0]]Which of the following identities is correct?[[LM1]]\n"},
     "93e80580b3f7a0a3a99fe58c": {"source":"[[LM0]]Theo hằng đẳng thức lập phương của một tổng: [[LM1]].[[LM2]]\n","en":"[[LM0]]By the identity for the cube of a sum, [[LM1]].[[LM2]]\n"},
     "e0178e93c20c0a3bce3409a5": {"source":"[[LM0]][[LM1]]. Suy ra [[LM2]] hoặc [[LM3]].[[LM4]]\n","en":"[[LM0]][[LM1]]. Hence [[LM2]] or [[LM3]].[[LM4]]\n"},
-    "ebe238d3c441f833547219e2": {"source":"[[LM0]]Tứ giác [[LM1]] là hình bình hành nếu thỏa mãn điều kiện nào dưới đây?[[LM2]]\n","en":"[[LM0]]Which condition guarantees that quadrilateral [[LM1]] is a parallelogram?[[LM2]]\n"}
+    "ebe238d3c441f833547219e2": {"source":"[[LM0]]Tứ giác [[LM1]] là hình bình hành nếu thỏa mãn điều kiện nào dưới đây?[[LM2]]\n","en":"[[LM0]]Which condition guarantees that quadrilateral [[LM1]] is a parallelogram?[[LM2]]\n"},
+    "d4133bc4176dcc04c31892ca": {"source":"Đề kiểm tra giữa học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Thanh Am","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester I, School Year [[LM1]]–[[LM2]] – Thanh Am Lower Secondary School"},
+    "76e38eb730b3bc33911d1a12": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Thanh Am","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Thanh Am Lower Secondary School"},
+    "1b57cc454f4ece217244452f": {"source":"[[LM0]]Số La Mã XII đọc là[[LM1]]\n","en":"[[LM0]]The Roman numeral XII is read as[[LM1]]\n"},
+    "16eafd8e25079053c7a6b51b": {"source":"[[LM0]]mười hai[[LM1]]\n","en":"[[LM0]]twelve[[LM1]]\n"},
+    "d0fc3628c4131dacebf65443": {"source":"[[LM0]]mười một[[LM1]]\n","en":"[[LM0]]eleven[[LM1]]\n"},
+    "962d2ded9756c0df1ea7995e": {"source":"[[LM0]]hai mươi[[LM1]]\n","en":"[[LM0]]twenty[[LM1]]\n"},
+    "66d9ec7f0d1a73f497a5db8a": {"source":"[[LM0]]tám[[LM1]]\n","en":"[[LM0]]eight[[LM1]]\n"},
+    "1acff442f44f7a117bd8b99b": {"source":"[[LM0]]Tập hợp các số nguyên tố nhỏ hơn [[LM1]] là:[[LM2]]\n","en":"[[LM0]]The set of prime numbers less than [[LM1]] is[[LM2]]\n"},
+    "8c32db6a25e751e5ba4105ab": {"source":"[[LM0]]Các số nguyên tố nhỏ hơn [[LM1]] là [[LM2]] (số [[LMONE3]] không phải số nguyên tố, số [[LM4]] và [[LM5]] là hợp số).[[LM6]]\n","en":"[[LM0]]The primes less than [[LM1]] are [[LM2]]. The number [[LMONE3]] is not prime, and [[LM4]] and [[LM5]] are composite.[[LM6]]\n"},
+    "def26f120172369ccf9c34f9": {"source":"[[LM0]]Số nào là số nguyên âm lớn nhất có hai chữ số?[[LM1]]\n","en":"[[LM0]]What is the greatest negative two-digit integer?[[LM1]]\n"},
+    "365e9d1a19171eb9a33f566f": {"source":"[[LM0]]Các số nguyên âm có hai chữ số nằm từ [[LM1]] đến [[LM2]], do đó số lớn nhất là [[LM3]].[[LM4]]\n","en":"[[LM0]]Negative two-digit integers range from [[LM1]] to [[LM2]], so the greatest is [[LM3]].[[LM4]]\n"},
+    "d3a2b8475df6ae605bfc05b6": {"source":"[[LM0]]Khi bỏ dấu ngoặc trong biểu thức [[LM1]] ta được:[[LM2]]\n","en":"[[LM0]]Removing the parentheses in [[LM1]] gives[[LM2]]\n"},
+    "432354683b5be2c3e24ab9da": {"source":"[[LM0]]Khi bỏ dấu ngoặc có dấu [[LM1]] đằng trước, ta giữ nguyên dấu của các số hạng trong ngoặc: [[LM2]].[[LM3]]\n","en":"[[LM0]]When parentheses are preceded by [[LM1]], the terms inside keep their signs: [[LM2]].[[LM3]]\n"},
+    "d7e90b7977bfe187cd3fd7a7": {"source":"[[LM0]]Một mảnh vườn hình chữ nhật có chiều dài [[LM1]] m và chiều rộng [[LM2]] m. Chu vi mảnh vườn là[[LM3]]\n","en":"[[LM0]]A rectangular garden is [[LM1]] m long and [[LM2]] m wide. Its perimeter is[[LM3]]\n"},
+    "957873aa81923f8a346a2fcd": {"source":"[[LM0]]Chu vi mảnh vườn hình chữ nhật là [[LM1]].[[LM2]]\n","en":"[[LM0]]The perimeter of the rectangular garden is [[LM1]].[[LM2]]\n"}
   }
 }
