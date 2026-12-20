@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53029,
+  "questionCount": 53033,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -63169,6 +63169,16 @@
     "84a9bdf1e6882f3b00e01107": {"source":"[[LM0]]Xe dừng hẳn khi [[LM1]] (s).\nQuãng đường xe đi được là [[LM2]] (m).[[LM3]]\n","en":"[[LM0]]The motorcycle stops when [[LM1]] (s). The distance traveled is [[LM2]] (m).[[LM3]]\n"},
     "74ea1b65d9ce597671c72c0c": {"source":"[[LM0]]Trong hệ tọa độ [[LM1]] với đơn vị mét, mặt tiền tòa nhà thuộc mặt phẳng thẳng đứng [[LM2]] đi qua [[LM3]] và [[LM4]]. Một drone bay từ [[LM5]] tới [[LM6]] rồi bay vuông góc với [[LM7]] tới điểm giao hàng [[LM8]] trên mặt phẳng đó. Tính [[LM9]] theo mét, làm tròn đến hàng phần mười.[[LM10]]\n","en":"[[LM0]]In the coordinate system [[LM1]], distances are measured in meters. A building facade lies in the vertical plane [[LM2]] through [[LM3]] and [[LM4]]. A drone flies from [[LM5]] to [[LM6]] and then perpendicular to [[LM7]] to reach the delivery point [[LM8]] on that plane. Find [[LM9]] in meters, rounded to the nearest tenth.[[LM10]]\n"},
     "c1f37bc167f7f93a6caff73b": {"source":"[[LM0]]Mặt phẳng thẳng đứng qua hai điểm đã cho có phương trình [[LM1]]. Đường thẳng qua [[LM2]] vuông góc với mặt phẳng có dạng [[LM3]]. Thay vào phương trình mặt phẳng được [[LM4]], nên [[LM5]] và [[LM6]]. Vậy [[LM7]] m.[[LM8]]\n","en":"[[LM0]]The vertical plane through the given points has equation [[LM1]]. The line through [[LM2]] perpendicular to the plane is given by [[LM3]]. Substituting into the plane equation gives [[LM4]], so [[LM5]] and [[LM6]]. Thus [[LM7]] m.[[LM8]]\n"},
-    "7e8690ac06db5c9729876b10": {"source":"Ứng dụng hình học","en":"Applications of geometry"}
+    "7e8690ac06db5c9729876b10": {"source":"Ứng dụng hình học","en":"Applications of geometry"},
+    "91a29e5dd696116c300633c0": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Huỳnh Thúc Kháng – Mã đề [[LM3]]","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Huỳnh Thúc Kháng Lower Secondary School – Version [[LM3]]"},
+    "d4011308d4ad564d1d7768d7": {"source":"[[LM0]]Giả sử một xe đạp điện được phép đi với tốc độ tối đa [[LM1]] km/h. Bất đẳng thức nào mô tả tốc độ cho phép [[LM2]] (km/h)?[[LM3]]\n","en":"[[LM0]]Suppose an electric bicycle has a speed limit of [[LM1]] km/h. Which inequality describes its permitted speed [[LM2]] in km/h?[[LM3]]\n"},
+    "3166375a9c14e8613c6c15e6": {"source":"[[LM0]]Tốc độ tối đa là [[LM1]] km/h nghĩa là [[LM2]] không vượt quá [[LM3]], tức là [[LM4]].[[LM5]]\n","en":"[[LM0]]A speed limit of [[LM1]] km/h means that [[LM2]] cannot exceed [[LM3]], so [[LM4]].[[LM5]]\n"},
+    "12e1497b1a19a80cecb4c9b2": {"source":"[[LM0]]Trong một đường tròn, số đo cung nhỏ bằng:[[LM1]]\n","en":"[[LM0]]In a circle, the measure of a minor arc equals[[LM1]]\n"},
+    "dec888ef245c6a20590657b9": {"source":"[[LM0]]Số đo của góc ở tâm chắn cung đó.[[LM1]]\n","en":"[[LM0]]the measure of the central angle that subtends the arc.[[LM1]]\n"},
+    "2a7cd24a264f69619e84042b": {"source":"[[LM0]]Số đo cung lớn.[[LM1]]\n","en":"[[LM0]]the measure of the major arc.[[LM1]]\n"},
+    "dc51970a026e4922c652f028": {"source":"[[LM0]]Số đo của góc ở tâm chắn cung lớn.[[LM1]]\n","en":"[[LM0]]the measure of the central angle that subtends the major arc.[[LM1]]\n"},
+    "74fb64e314b9cac2f1d3b522": {"source":"[[LM0]]Theo định nghĩa, số đo của cung nhỏ bằng số đo của góc ở tâm chắn cung đó.[[LM1]]\n","en":"[[LM0]]By definition, the measure of a minor arc equals the measure of the central angle that subtends it.[[LM1]]\n"},
+    "7ef558456f16513f90cdfdc5": {"source":"[[LM0]]Công thức tính độ dài của một cung tròn [[LM1]], bán kính [[LM2]] là[[LM3]]\n","en":"[[LM0]]Which formula gives the length of an arc measuring [[LM1]] in a circle of radius [[LM2]]?[[LM3]]\n"},
+    "97d2978c6724e7a3088a90d2": {"source":"[[LM0]]Độ dài cung tròn [[LM1]], bán kính [[LM2]] được tính theo công thức [[LM3]].[[LM4]]\n","en":"[[LM0]]The length of an arc measuring [[LM1]] in a circle of radius [[LM2]] is given by [[LM3]].[[LM4]]\n"}
   }
 }
