@@ -16,13 +16,13 @@ young: true
 📦 1
 :::
 
-Em xoay viên xúc xắc. Mặt nào cũng là hình vuông. So với hộp giày xem sao.
+Em thử xoay viên xúc xắc. Mặt nào cũng là hình vuông. Nếu đặt nó cạnh hộp giày, em thấy các mặt của hai vật khác nhau thế nào?
 
-Khối lập phương có $6$ mặt vuông bằng nhau. Khối hộp chữ nhật có $6$ mặt hình chữ nhật.
+Viên xúc xắc có dạng khối lập phương với $6$ mặt vuông bằng nhau. Hộp giày có dạng khối hộp chữ nhật với $6$ mặt hình chữ nhật.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Theo em, vì sao có những cạnh được vẽ bằng nét đứt?
 
 :::diagram Khối lập phương
 alt: Hình vẽ một khối lập phương nhìn nghiêng, các cạnh nhìn thấy vẽ nét liền, các cạnh bị khuất vẽ nét đứt
@@ -66,7 +66,7 @@ Các mặt là hình chữ nhật. Đó là khối hộp chữ nhật.
 Khối lập phương có mấy mặt?
 
 ::hint
-Xoay hộp và nhìn từng mặt.
+Em đếm mặt trên, mặt dưới rồi lần lượt đếm các mặt xung quanh.
 
 ::solution
 Ba cặp đối diện, tất cả $6$ mặt.
@@ -76,7 +76,7 @@ Ba cặp đối diện, tất cả $6$ mặt.
 Một mặt xúc xắc có hình gì?
 
 ::hint
-Xoay hộp và nhìn từng mặt.
+Em áp một mặt xúc xắc lên giấy rồi vẽ theo viền. Em được hình gì?
 
 ::solution
 Bốn cạnh bằng nhau, bốn góc vuông. Đó là hình vuông.
@@ -88,7 +88,7 @@ Bốn cạnh bằng nhau, bốn góc vuông. Đó là hình vuông.
 Hộp giày có mấy mặt, kể cả nắp?
 
 ::hint
-Xoay hộp và nhìn từng mặt.
+Đếm nắp và đáy hộp trước, rồi đếm các mặt xung quanh.
 
 ::solution
 Trên, dưới và bốn mặt quanh. Có $6$ mặt.
@@ -98,7 +98,7 @@ Trên, dưới và bốn mặt quanh. Có $6$ mặt.
 Ghép hai khối lập phương giống nhau, áp sát hai mặt. Được khối gì?
 
 ::hint
-Xoay hộp và nhìn từng mặt.
+Khi ghép hai khối, chiều nào dài thêm? Các chiều còn lại có đổi không?
 
 ::solution
 Khối dài ra thành khối hộp chữ nhật.
@@ -144,7 +144,7 @@ Gộp lại: $3+4=7$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Cùng tìm một hộp bánh và một con xúc xắc.
-2. Áp từng mặt lên giấy rồi vẽ quanh.
-3. So các hình vừa vẽ.
+1. Cả nhà cùng tìm một hộp bánh và một viên xúc xắc.
+2. Áp từng mặt lên giấy rồi vẽ theo viền.
+3. Trong các hình vừa vẽ, những hình nào là hình vuông?
 :::
