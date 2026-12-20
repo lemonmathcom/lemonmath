@@ -365,6 +365,26 @@
    "grade": 6,
    "title": "ĐỀ KIỂM TRA CUỐI KỲ II MÔN TOÁN 6 – Trường THCS",
    "href": ""
+  },
+  "apycpt": {
+   "grade": 6,
+   "title": "Đề kiểm tra học kỳ II môn Toán lớp 6 - Trường THCS Tôn Thất Tùng",
+   "href": ""
+  },
+  "bcmrgf": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA HỌC KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 6 – TRƯỜNG THCS BÍCH HÒA",
+   "href": ""
+  },
+  "dwmhtj": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ I – TRƯỜNG THCS",
+   "href": ""
+  },
+  "jx753r": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA GIỮA KÌ I - TOÁN 6 – TRƯỜNG THCS",
+   "href": ""
   }
  },
  "questions": [
@@ -49449,6 +49469,444 @@
    "options": [],
    "answer": "100",
    "solution": "Ta có $12 \\cdot 25 + 85 : 17 - 205 = 300 + 5 - 205 = 305 - 205 = 100$.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-10",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính (Tính hợp lí nếu có thể): $5^2 \\cdot 13 - 5^2 \\cdot 3$",
+   "options": [],
+   "answer": "250",
+   "solution": "Ta có $5^2 \\cdot 13 - 5^2 \\cdot 3 = 5^2 \\cdot (13 - 3) = 25 \\cdot 10 = 250$.",
+   "variant": false
+  },
+  {
+   "code": "2gug2q",
+   "anchor": "2gug2q-002-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Bội và ước",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây đúng?",
+   "options": [
+    "$5 \\in \\text{Ư}(7)$",
+    "$7 \\in \\text{Ư}(7)$",
+    "$4 \\in \\text{Ư}(7)$",
+    "$6 \\in \\text{Ư}(7)$"
+   ],
+   "answer": "B",
+   "solution": "Ước của 7 là {1; 7}. Vậy $7 \\in \\text{Ư}(7)$ là khẳng định đúng.",
+   "variant": false
+  },
+  {
+   "code": "2qvdzm",
+   "anchor": "2qvdzm-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau, cách viết nào không phải là phân số?",
+   "options": [
+    "$\\dfrac{-2}{3}$",
+    "$\\dfrac{-5}{-9}$",
+    "$\\dfrac{3}{\\dfrac{2}{5}}$",
+    "$\\dfrac{0}{16}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số là biểu thức có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Cách viết $\\dfrac{3}{\\dfrac{2}{5}}$ có mẫu số là một phân số nên không phải là phân số.",
+   "variant": false
+  },
+  {
+   "code": "2qvdzm",
+   "anchor": "2qvdzm-001-18",
+   "type": "tl",
+   "title": "Bài 2c",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $x + 2{,}5 = 8{,}4 - 9{,}8$",
+   "options": [],
+   "answer": "-3,9",
+   "solution": "Ta có:\n$x + 2{,}5 = 8{,}4 - 9{,}8$\n$x + 2{,}5 = -1{,}4$\n$x = -1{,}4 - 2{,}5$\n$x = -3{,}9$\nVậy $x = -3{,}9$.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-12",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm số tự nhiên $x$, biết: $x + 278 = 325$",
+   "options": [],
+   "answer": "47",
+   "solution": "Ta có $x = 325 - 278 = 47$.",
+   "variant": false
+  },
+  {
+   "code": "7ogqo3",
+   "anchor": "7ogqo3-001-14",
+   "type": "tl",
+   "title": "Bài 2c",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số tự nhiên $x$, biết: $2x = 3^2 + 7^2$",
+   "options": [],
+   "answer": "29",
+   "solution": "Ta có $2x = 9 + 49 = 58$. Suy ra $x = 58 : 2 = 29$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biết $\\mathbb{N}$ là tập hợp số tự nhiên. Cách viết đúng là:",
+   "options": [
+    "$\\mathbb{N} = \\{0; 1; 2; 3; 4; ...\\}$",
+    "$\\mathbb{N} = \\{0; 1; 2; 3; 4\\}$",
+    "$\\mathbb{N} = \\{1; 2; 3; 4\\}$",
+    "$\\mathbb{N} = \\{1; 2; 3; 4; ...\\}$"
+   ],
+   "answer": "A",
+   "solution": "Tập hợp các số tự nhiên được kí hiệu là $\\mathbb{N} = \\{0; 1; 2; 3; 4; ...\\}$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Rút gọn phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn phân số $\\dfrac{3}{15}$ được phân số tối giản là:",
+   "options": [
+    "$\\dfrac{3}{15}$",
+    "$\\dfrac{3}{5}$",
+    "$\\dfrac{1}{5}$",
+    "$\\dfrac{1}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{3}{15} = \\dfrac{3:3}{15:3} = \\dfrac{1}{5}$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số tự nhiên sau, số nào là số nguyên tố?",
+   "options": [
+    "7",
+    "14",
+    "10",
+    "9"
+   ],
+   "answer": "A",
+   "solution": "Số 7 chỉ có hai ước là 1 và 7 nên 7 là số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-013-03",
+   "type": "tl",
+   "title": "2a",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $3 \\cdot 2 + 8 - 4$.",
+   "options": [],
+   "answer": "10",
+   "solution": "Ta có: $3 \\cdot 2 + 8 - 4 = 6 + 8 - 4 = 14 - 4 = 10$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-013-04",
+   "type": "tl",
+   "title": "2b",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $143 \\cdot 126 - 143 \\cdot 26$.",
+   "options": [],
+   "answer": "14300",
+   "solution": "Ta có: $143 \\cdot 126 - 143 \\cdot 26 = 143 \\cdot (126 - 26) = 143 \\cdot 100 = 14300$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-013-05",
+   "type": "tl",
+   "title": "2c",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $3^2 \\cdot 85 + 3^2 \\cdot 37 - 3^2 \\cdot 22$.",
+   "options": [],
+   "answer": "900",
+   "solution": "Ta có: $3^2 \\cdot 85 + 3^2 \\cdot 37 - 3^2 \\cdot 22 = 9 \\cdot 85 + 9 \\cdot 37 - 9 \\cdot 22 = 9 \\cdot (85 + 37 - 22) = 9 \\cdot 100 = 900$.",
+   "variant": false
+  },
+  {
+   "code": "apycpt",
+   "anchor": "apycpt-007-10",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Thực hiện phép tính hợp lý",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính hợp lý (nếu có): \n\n$12{,}55 - 3{,}5 - 14{,}5 + 2{,}45 - 5{,}4$",
+   "options": [],
+   "answer": "$-8{,}4$",
+   "solution": "$12{,}55 - 3{,}5 - 14{,}5 + 2{,}45 - 5{,}4 = (12{,}55 + 2{,}45) - (3{,}5 + 14{,}5) - 5{,}4$\n\n$= 15 - 18 - 5{,}4 = -3 - 5{,}4 = -8{,}4$.",
+   "variant": false
+  },
+  {
+   "code": "apycpt",
+   "anchor": "apycpt-007-12",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: \n\n$0{,}75 + x = -1{,}25$",
+   "options": [],
+   "answer": "-2",
+   "solution": "$x = -1{,}25 - 0{,}75$\n\n$x = -2$.",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/set-of-integers",
+   "skill": "Nhận biết tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp các số nguyên kí hiệu là",
+   "options": [
+    "$\\mathbb{N}$",
+    "$\\mathbb{N}^*$",
+    "$\\mathbb{Z}^*$",
+    "$\\mathbb{Z}$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp các số nguyên được kí hiệu là $\\mathbb{Z}$.",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Cộng số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính: $(-52)+(-70)$ kết quả là:",
+   "options": [
+    "$(-18)$",
+    "$18$",
+    "$(-122)$",
+    "$122$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $(-52)+(-70) = -(52+70) = -122$.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Phép tính lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Thực hiện phép tính $5^{15} : 5^5$ ta được kết quả là:",
+   "options": [
+    "$1^3$",
+    "$5^{10}$",
+    "$5^{20}$",
+    "$10^{20}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $5^{15} : 5^5 = 5^{15-5} = 5^{10}$.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/prime-numbers",
+   "skill": "Nhận biết số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho các số: 6; 13; 26; 35. Trong đó, số nguyên tố là:",
+   "options": [
+    "6",
+    "13",
+    "26",
+    "35"
+   ],
+   "answer": "B",
+   "solution": "Số 13 chỉ có hai ước là 1 và 13 nên 13 là số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Ước và bội",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là bội của 7?",
+   "options": [
+    "15",
+    "20",
+    "25",
+    "35"
+   ],
+   "answer": "D",
+   "solution": "Số 35 chia hết cho 7 nên 35 là bội của 7.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-30",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Ước và bội",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là bội của 5?",
+   "options": [
+    "32",
+    "33",
+    "34",
+    "35"
+   ],
+   "answer": "D",
+   "solution": "Số 35 chia hết cho 5 nên 35 là bội của 5.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Các hình phẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình nào sau đây luôn có bốn cạnh bằng nhau?",
+   "options": [
+    "Hình bình hành.",
+    "Hình thang cân.",
+    "Hình chữ nhật.",
+    "Hình vuông."
+   ],
+   "answer": "D",
+   "solution": "Hình vuông là hình có bốn góc vuông và bốn cạnh bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Phép cộng số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Thực hiện các phép tính sau: $(-99) + (-11)$",
+   "options": [
+    "-88",
+    "-100",
+    "-110",
+    "-99"
+   ],
+   "answer": "C",
+   "solution": "Ta có $(-99) + (-11) = -(99 + 11) = -110$.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Phép trừ số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nguyên nào dưới đây là kết quả của phép tính $52 - 122$?",
+   "options": [
+    "-70",
+    "70",
+    "60",
+    "-60"
+   ],
+   "answer": "A",
+   "solution": "Ta có $52 - 122 = -(122 - 52) = -70$.",
    "variant": false
   }
  ]
