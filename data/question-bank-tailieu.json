@@ -520,6 +520,51 @@
    "grade": 9,
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2025-2026 MÔN: TOÁN 9",
    "href": ""
+  },
+  "wkfbll": {
+   "grade": 6,
+   "title": "KIỂM TRA GIỮA HỌC KỲ I, NĂM HỌC 2025-2026 Môn: TOÁN HỌC – LỚP 6 – TRƯỜNG THCS HUỲNH THÚC KHÁNG",
+   "href": ""
+  },
+  "bsa2yp": {
+   "grade": 7,
+   "title": "ĐỀ KIỂM TRA CHẤT LƯỢNG CUỐI HỌC KÌ II NĂM HỌC 2025 – 2026 MÔN TOÁN 7 – THCS PHẠM HUY THÔNG",
+   "href": ""
+  },
+  "cthfri": {
+   "grade": 7,
+   "title": "KIỂM TRA CUỐI KÌ II NĂM HỌC 2023 - 2024 Môn: TOÁN Lớp: 7 – TRƯỜNG TIỂU HỌC, TRUNG HỌC CƠ SỞ VÀ TRUNG HỌC PHỔ THÔNG FPT",
+   "href": ""
+  },
+  "xqyc7p": {
+   "grade": 7,
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ I MÔN TOÁN LỚP 7 – TRƯỜNG THCS QUANG TRUNG",
+   "href": ""
+  },
+  "tichai": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I MÔN TOÁN LỚP 8 – TRƯỜNG THCS",
+   "href": ""
+  },
+  "x6zx7z": {
+   "grade": 8,
+   "title": "KIỂM TRA GIỮA HỌC KỲ I MÔN TOÁN 8 NĂM HỌC 2025-2026 – THCS Bích Hòa",
+   "href": ""
+  },
+  "xvfate": {
+   "grade": 8,
+   "title": "KIỂM TRA GIỮA HỌC KỲ II - TOÁN 8 - TRƯỜNG THCS NGUYỄN DU",
+   "href": ""
+  },
+  "yvz7le": {
+   "grade": 8,
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ II NĂM HỌC 2025-2026 MÔN: TOÁN 8 – PHÒNG VH-XH PHÚC YÊN",
+   "href": ""
+  },
+  "wqkeuf": {
+   "grade": 9,
+   "title": "KIỂM TRA GIỮA HỌC KÌ I TOÁN 9 NĂM HỌC 2025 – 2026 – TRƯỜNG THCS PHẠM HUY THÔNG – ÂN THI – HƯNG YÊN",
+   "href": ""
   }
  },
  "questions": [
@@ -53085,6 +53130,4287 @@
    "options": [],
    "answer": "10",
    "solution": "Chiều rộng hình chữ nhật là: 120 : 12 = 10 (cm).",
+   "variant": false
+  },
+  {
+   "code": "2gug2q",
+   "anchor": "2gug2q-002-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình thoi",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hình thoi $ABCD$, hai đường chéo $AC$ và $BD$ của hình thoi:",
+   "options": [
+    "Bằng nhau.",
+    "Không vuông góc.",
+    "Vuông góc với nhau.",
+    "Cả A và B đều đúng."
+   ],
+   "answer": "C",
+   "solution": "Hai đường chéo của hình thoi vuông góc với nhau.",
+   "variant": false
+  },
+  {
+   "code": "2gug2q",
+   "anchor": "2gug2q-002-21",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết tập hợp $A$ các số tự nhiên nhỏ hơn 8. Liệt kê các số nguyên tố trong tập hợp $A$.",
+   "options": [],
+   "answer": "A={0;1;2;3;4;5;6;7}; {2;3;5;7}",
+   "solution": "Tập hợp $A = \\{0; 1; 2; 3; 4; 5; 6; 7\\}$. Các số nguyên tố trong tập hợp $A$ là $\\{2; 3; 5; 7\\}$.",
+   "variant": false
+  },
+  {
+   "code": "2qvdzm",
+   "anchor": "2qvdzm-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/points-and-lines",
+   "skill": "Nhận biết các hình hình học cơ bản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây không đúng?",
+   "options": [
+    "Có 1 và chỉ 1 đường thẳng đi qua hai điểm phân biệt A và B",
+    "Hai đường thẳng song song là hai đường thẳng không có điểm chung",
+    "Hai đường thẳng cắt nhau có đúng một điểm chung",
+    "Đoạn thẳng AB là hình gồm các điểm nằm giữa hai điểm A và B"
+   ],
+   "answer": "D",
+   "solution": "Đoạn thẳng AB là hình gồm điểm A, điểm B và tất cả các điểm nằm giữa A và B. Khẳng định ở phương án D thiếu điểm A và điểm B nên không đúng.",
+   "variant": false
+  },
+  {
+   "code": "2qvdzm",
+   "anchor": "2qvdzm-001-19",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán thực tế về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn Mai đọc một quyển sách dày $60$ trang trong ba ngày. Ngày thứ nhất Mai đọc $\\dfrac{1}{3}$ tổng số trang. Ngày thứ hai Mai đọc $\\dfrac{3}{5}$ số trang còn lại sau ngày thứ nhất. Ngày thứ ba Mai đọc các trang sách cuối cùng. Hỏi mỗi ngày Mai đọc bao nhiêu trang sách?",
+   "options": [],
+   "answer": "Ngày 1: 20 trang; Ngày 2: 24 trang; Ngày 3: 16 trang",
+   "solution": "Số trang sách Mai đọc trong ngày thứ nhất là:\n$60 \\cdot \\dfrac{1}{3} = 20$ (trang)\nSố trang còn lại sau ngày thứ nhất là:\n$60 - 20 = 40$ (trang)\nSố trang Mai đã đọc trong ngày thứ hai là:\n$40 \\cdot \\dfrac{3}{5} = 24$ (trang)\nSố trang Mai đọc trong ngày thứ ba là:\n$60 - 20 - 24 = 16$ (trang)\nVậy ngày thứ nhất đọc $20$ trang, ngày thứ hai đọc $24$ trang, ngày thứ ba đọc $16$ trang.",
+   "variant": false
+  },
+  {
+   "code": "2qvdzm",
+   "anchor": "2qvdzm-001-23",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Tính giá trị biểu thức phân số",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tính giá trị của biểu thức: $P = \\dfrac{1}{1 \\cdot 2} + \\dfrac{1}{2 \\cdot 3} + \\dfrac{1}{3 \\cdot 4} + \\dots + \\dfrac{1}{99 \\cdot 100}$",
+   "options": [],
+   "answer": "\\dfrac{99}{100}",
+   "solution": "Ta có:\n$P = \\dfrac{1}{1 \\cdot 2} + \\dfrac{1}{2 \\cdot 3} + \\dfrac{1}{3 \\cdot 4} + \\dots + \\dfrac{1}{99 \\cdot 100}$\n$P = 1 - \\dfrac{1}{2} + \\dfrac{1}{2} - \\dfrac{1}{3} + \\dfrac{1}{3} - \\dfrac{1}{4} + \\dots + \\dfrac{1}{99} - \\dfrac{1}{100}$\n$P = 1 - \\dfrac{1}{100}$\n$P = \\dfrac{99}{100}$\nVậy $P = \\dfrac{99}{100}$.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp P các số tự nhiên lớn hơn 6 có thể viết là:",
+   "options": [
+    "P = {x ∈ N | x < 7}",
+    "P = {x ∈ N | x ≤ 7}",
+    "P = {x ∈ N | x > 7}",
+    "P = {x ∈ N | x ≥ 7}"
+   ],
+   "answer": "D",
+   "solution": "Số tự nhiên lớn hơn 6 là các số 7, 8, 9,... hay x ≥ 7. Vậy P = {x ∈ N | x ≥ 7}.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tổng 15 + 30 chia hết cho số nào sau đây:",
+   "options": [
+    "2 và 3",
+    "2 và 5",
+    "3 và 5",
+    "2; 3 và 5"
+   ],
+   "answer": "C",
+   "solution": "Ta có 15 + 30 = 45. Số 45 chia hết cho 3 và 5.",
+   "variant": false
+  },
+  {
+   "code": "4cv55f",
+   "anchor": "4cv55f-004-29",
+   "type": "tl",
+   "title": "Câu 29",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Quan hệ chia hết",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tìm số tự nhiên n sao cho (5n + 14) chia hết cho (n + 2).",
+   "options": [],
+   "answer": "n ∈ {0; 2}",
+   "solution": "Ta có 5n + 14 = 5(n + 2) + 4. Để (5n + 14) chia hết cho (n + 2) thì 4 phải chia hết cho (n + 2). Suy ra n + 2 ∈ Ư(4) = {1; 2; 4}. Với n + 2 = 1 (loại vì n là số tự nhiên), n + 2 = 2 => n = 0, n + 2 = 4 => n = 2. Vậy n ∈ {0; 2}.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-006-02",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/line-segments",
+   "skill": "Định nghĩa đoạn thẳng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đoạn thẳng AB là:",
+   "options": [
+    "Hình gồm hai điểm A, B.",
+    "Hình gồm tất cả những điểm nằm giữa hai điểm A và B.",
+    "Hình gồm hai điểm A, B và tất cả những điểm nằm giữa hai điểm A và B.",
+    "Hình gồm hai điểm A, B và một điểm cách đều A và B."
+   ],
+   "answer": "C",
+   "solution": "Theo định nghĩa, đoạn thẳng AB là hình gồm điểm A, điểm B và tất cả các điểm nằm giữa A và B.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số lớn hơn phân số $\\dfrac{-3}{15}$ là",
+   "options": [
+    "$\\dfrac{-14}{15}$",
+    "$\\dfrac{3}{-15}$",
+    "$\\dfrac{-2}{15}$",
+    "$\\dfrac{-6}{30}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{-3}{15} = -0,2$. Các phương án còn lại: A. $\\dfrac{-14}{15} \\approx -0,93$; B. $\\dfrac{3}{-15} = -0,2$; C. $\\dfrac{-2}{15} \\approx -0,13$; D. $\\dfrac{-6}{30} = -0,2$. Vì $-0,13 > -0,2$ nên phân số $\\dfrac{-2}{15}$ lớn hơn $\\dfrac{-3}{15}$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số $\\dfrac{5}{-3}$ là:",
+   "options": [
+    "$\\dfrac{5}{3}$",
+    "$\\dfrac{-5}{3}$",
+    "$\\dfrac{3}{-5}$",
+    "$\\dfrac{3}{5}$"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $\\dfrac{5}{-3}$ là $-\\left(\\dfrac{5}{-3}\\right) = \\dfrac{5}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-13",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh và sắp xếp số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "a) So sánh các số sau: $\\dfrac{5}{6}$ và $\\dfrac{4}{5}$.\nb) Sắp xếp các số sau theo thứ tự giảm dần: 0; 20,12; -2025; -10; -20,12.",
+   "options": [],
+   "answer": "a) 5/6 > 4/5; b) 20,12; 0; -10; -20,12; -2025",
+   "solution": "a) Ta có $\\dfrac{5}{6} = \\dfrac{25}{30}$ và $\\dfrac{4}{5} = \\dfrac{24}{30}$. Vì $25 > 24$ nên $\\dfrac{25}{30} > \\dfrac{24}{30}$, suy ra $\\dfrac{5}{6} > \\dfrac{4}{5}$.\nb) Các số theo thứ tự giảm dần là: 20,12; 0; -10; -20,12; -2025.",
+   "variant": false
+  },
+  {
+   "code": "5kz5kl",
+   "anchor": "5kz5kl-007-16",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm x biết:\na) $25,02 - x = 27,02$\nb) $-\\dfrac{11}{12}x + \\dfrac{3}{4} = -\\dfrac{1}{3} : 2$",
+   "options": [],
+   "answer": "a) x = -2; b) x = 1",
+   "solution": "a) $25,02 - x = 27,02 \\Rightarrow x = 25,02 - 27,02 \\Rightarrow x = -2$.\nb) $-\\dfrac{11}{12}x + \\dfrac{3}{4} = -\\dfrac{1}{3} : 2 \\Rightarrow -\\dfrac{11}{12}x + \\dfrac{3}{4} = -\\dfrac{1}{6} \\Rightarrow -\\dfrac{11}{12}x = -\\dfrac{1}{6} - \\dfrac{3}{4} \\Rightarrow -\\dfrac{11}{12}x = -\\dfrac{2}{12} - \\dfrac{9}{12} \\Rightarrow -\\dfrac{11}{12}x = -\\dfrac{11}{12} \\Rightarrow x = 1$.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-013-01",
+   "type": "tl",
+   "title": "1a",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Viết số tự nhiên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết số lớn nhất có bốn chữ số bằng cách dùng cả bốn chữ số 0; 4; 9; 2 (mỗi chữ số chỉ được viết một lần).",
+   "options": [],
+   "answer": "9420",
+   "solution": "Để được số lớn nhất, ta xếp các chữ số theo thứ tự từ lớn đến bé. Các chữ số đã cho là 0; 4; 9; 2. Sắp xếp theo thứ tự từ lớn đến bé ta được 9; 4; 2; 0. Vậy số lớn nhất là 9420.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-013-02",
+   "type": "tl",
+   "title": "1b",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Số La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết các số sau bằng số La Mã: 19; 28.",
+   "options": [],
+   "answer": "19 là XIX; 28 là XXVIII",
+   "solution": "Số 19 viết bằng số La Mã là XIX. Số 28 viết bằng số La Mã là XXVIII.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-013-09",
+   "type": "tl",
+   "title": "4b",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn Minh muốn chia đều 36 cây bút, 30 quyển vở thành các phần quà sao cho số bút và số vở ở các phần quà đều bằng nhau. Hỏi bạn Minh có thể chia thành nhiều nhất bao nhiêu phần quà?",
+   "options": [],
+   "answer": "6 phần quà",
+   "solution": "Gọi số phần quà là $x$. Theo đề bài, $x$ là ước chung lớn nhất của 36 và 30. Ta có: $36 = 2^2 \\cdot 3^2$; $30 = 2 \\cdot 3 \\cdot 5$. Suy ra $\\text{ƯCLN}(36, 30) = 2 \\cdot 3 = 6$. Vậy bạn Minh có thể chia thành nhiều nhất 6 phần quà.",
+   "variant": false
+  },
+  {
+   "code": "7zxs2g",
+   "anchor": "7zxs2g-013-11",
+   "type": "tl",
+   "title": "5b",
+   "lesson": "g6/lowest-common-multiple",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Số học sinh khối 6 của một trường trong khoảng từ 300 đến 400. Biết rằng nếu xếp hàng 5, hàng 8 và hàng 12 thì đều thiếu 1 em. Tính số học sinh khối 6 của trường đó.",
+   "options": [],
+   "answer": "359",
+   "solution": "Gọi số học sinh là $x$ ($x \\in \\mathbb{N}^*, 300 < x < 400$). Vì xếp hàng 5, 8, 12 đều thiếu 1 em nên $(x + 1)$ chia hết cho 5, 8 và 12. Do đó $(x + 1)$ là bội chung của 5, 8, 12. $\\text{BCNN}(5, 8, 12) = 120$. Các bội của 120 là: 0, 120, 240, 360, 480... Vì $300 < x < 400$ nên $301 < x + 1 < 401$. Vậy $x + 1 = 360$, suy ra $x = 359$. Vậy số học sinh khối 6 là 359 em.",
+   "variant": false
+  },
+  {
+   "code": "apycpt",
+   "anchor": "apycpt-007-17",
+   "type": "tl",
+   "title": "Bài 4b",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trên tia Ox, lấy hai điểm A và B sao cho OA = 7cm và OB = 3cm.\n\nb) Lấy điểm M là trung điểm của AB và điểm N là trung điểm của đoạn thẳng OB. Tính độ dài đoạn thẳng MN?",
+   "options": [],
+   "answer": "3{,}5 cm",
+   "solution": "Vì M là trung điểm của AB nên $BM = \\dfrac{AB}{2} = \\dfrac{4}{2} = 2$ (cm).\n\nVì N là trung điểm của OB nên $ON = NB = \\dfrac{OB}{2} = \\dfrac{3}{2} = 1{,}5$ (cm).\n\nVì điểm B nằm giữa hai điểm N và M nên $MN = NB + BM = 1{,}5 + 2 = 3{,}5$ (cm).\n\nVậy MN = 3{,}5 cm.",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các chữ cái sau, chữ nào không có trục đối xứng?",
+   "options": [
+    "H",
+    "V",
+    "S",
+    "O"
+   ],
+   "answer": "C",
+   "solution": "Chữ S không có trục đối xứng (chỉ có tâm đối xứng).",
+   "variant": false
+  },
+  {
+   "code": "bcmrgf",
+   "anchor": "bcmrgf-004-10",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x biết:\na) $x-12=-18$\nb) $2(x+3)-5=-13$\nc) $(x+5)^2-3^2=(-4)^2$",
+   "options": [],
+   "answer": "a) x = -6; b) x = -7; c) x = 0 hoặc x = -10",
+   "solution": "a) $x-12=-18 \\Rightarrow x=-18+12 \\Rightarrow x=-6$.\nb) $2(x+3)-5=-13 \\Rightarrow 2(x+3)=-8 \\Rightarrow x+3=-4 \\Rightarrow x=-7$.\nc) $(x+5)^2-9=16 \\Rightarrow (x+5)^2=25 \\Rightarrow x+5=5$ hoặc $x+5=-5 \\Rightarrow x=0$ hoặc $x=-10$.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Liệt kê phần tử tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp $M = \\{x \\in \\mathbb{Z} \\mid -1 \\le x < 4\\}$ được viết dưới dạng liệt kê các phần tử là:",
+   "options": [
+    "M = {-1;0;1;2;3}",
+    "M = {-1;0;1;2;3;4}",
+    "M = {0;1;2;3}",
+    "M = {-1;1;2;3}"
+   ],
+   "answer": "A",
+   "solution": "Tập hợp $M$ gồm các số nguyên $x$ thỏa mãn $-1 \\le x < 4$. Các số đó là $-1; 0; 1; 2; 3$. Vậy $M = \\{-1; 0; 1; 2; 3\\}$.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Bài toán thực tế số nguyên",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cửa hàng A kinh doanh các mặt hàng thời trang. Trong hai tháng đầu, mỗi tháng cửa hàng lãi 25 triệu đồng. Đến tháng thứ ba, cửa hàng bị lỗ 12 triệu đồng. Sau ba tháng kinh doanh, cửa hàng A:",
+   "options": [
+    "Lãi 50 triệu đồng",
+    "Lỗ 38 triệu đồng",
+    "Lãi 38 triệu đồng",
+    "Lỗ 13 triệu đồng"
+   ],
+   "answer": "C",
+   "solution": "Số tiền lãi/lỗ sau 3 tháng là: 25 + 25 - 12 = 38 (triệu đồng). Vì kết quả dương nên cửa hàng lãi 38 triệu đồng.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Tính chất tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tam giác đều ABC có:",
+   "options": [
+    "AB = BC = CA",
+    "AB > BC = CA",
+    "AB < BC = CA",
+    "AB < BC < CA"
+   ],
+   "answer": "A",
+   "solution": "Tam giác đều là tam giác có ba cạnh bằng nhau, nên AB = BC = CA.",
+   "variant": false
+  },
+  {
+   "code": "dwmhtj",
+   "anchor": "dwmhtj-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chữ nhật ABCD có độ dài cạnh AB = 10 cm, BC = 16 cm. Chu vi hình chữ nhật ABCD là:",
+   "options": [
+    "26 cm",
+    "52 cm²",
+    "52 cm",
+    "160 cm"
+   ],
+   "answer": "C",
+   "solution": "Chu vi hình chữ nhật là: (10 + 16) . 2 = 52 (cm).",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Biểu diễn tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biểu diễn tập hợp $H=\\{1;2;3;4;5\\}$ bằng cách chỉ ra tính chất đặc trưng của nó là",
+   "options": [
+    "$H=\\{x\\in\\mathbb{N} | x \\le 5\\}$",
+    "$H=\\{x\\in\\mathbb{N} | x < 5\\}$",
+    "$H=\\{x\\in\\mathbb{N}^* | x \\le 5\\}$",
+    "$H=\\{x\\in\\mathbb{N}^* | x < 5\\}$"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp $H=\\{1;2;3;4;5\\}$ gồm các số tự nhiên khác 0 và nhỏ hơn hoặc bằng 5. Vậy $H=\\{x\\in\\mathbb{N}^* | x \\le 5\\}$.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Nhận biết tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp nào sau đây chỉ gồm các phần tử là số tự nhiên?",
+   "options": [
+    "$\\{\\dfrac{1}{2}; 2\\}$",
+    "$\\{0,5; 2\\}$",
+    "$\\{1\\dfrac{1}{2}; 4\\}$",
+    "$\\{0; 1; 2; 3; 4\\}$"
+   ],
+   "answer": "D",
+   "solution": "Các phần tử của tập hợp $\\{0; 1; 2; 3; 4\\}$ đều là số tự nhiên.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với a, m, n là các số tự nhiên, khẳng định nào sau đây đúng?",
+   "options": [
+    "$a^m : a^n = a^{m-n} (a \\ne 0, m \\ge n)$",
+    "$a^m : a^n = a^{m+n} (a \\ne 0)$",
+    "$a^m : a^n = a^{m.n} (a \\ne 0)$",
+    "$a^m : a^n = m - n (a \\ne 0)$"
+   ],
+   "answer": "A",
+   "solution": "Theo quy tắc chia hai lũy thừa cùng cơ số, ta có $a^m : a^n = a^{m-n}$ với $a \\ne 0, m \\ge n$.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình phẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là sai?",
+   "options": [
+    "Hình chữ nhật và hình thoi có các cặp cạnh đối song song với nhau.",
+    "Hình lục giác đều có ba đường chéo chính bằng nhau.",
+    "Hình bình hành có hai cạnh đối bằng nhau.",
+    "Hình thoi có hai đường chéo bằng nhau."
+   ],
+   "answer": "D",
+   "solution": "Hình thoi có hai đường chéo vuông góc với nhau, không nhất thiết bằng nhau. Vậy khẳng định D là sai.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu số tự nhiên m sao cho 5 < m < 15 và chia hết cho 3?",
+   "options": [],
+   "answer": "3",
+   "solution": "Các số tự nhiên m thỏa mãn 5 < m < 15 là: 6, 7, 8, 9, 10, 11, 12, 13, 14. Trong đó các số chia hết cho 3 là: 6, 9, 12. Vậy có 3 số.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-21",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn An muốn chia đều 120 cây bút, 108 quyển vở và 84 cây thước thành các phần quà sao cho số bút, số vở và số thước ở các phần quà đều bằng nhau. Hỏi bạn An có thể chia thành nhiều nhất bao nhiêu phần quà? Khi đó tính số cây bút, số quyển vở và số cây thước của mỗi phần quà.",
+   "options": [],
+   "answer": "12 phần quà; 10 bút, 9 vở, 7 thước",
+   "solution": "Số phần quà là UCLN(120, 108, 84) = 12. Mỗi phần quà có: 120 : 12 = 10 (bút), 108 : 12 = 9 (vở), 84 : 12 = 7 (thước).",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-22",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/prime-numbers",
+   "skill": "Chứng minh hợp số",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho biểu thức A = 2 + 21²³ + 25¹²⁵. Chứng minh rằng A là hợp số.",
+   "options": [],
+   "answer": "A chia hết cho 2 và A > 2",
+   "solution": "21²³ có tận cùng là 1. 25¹²⁵ có tận cùng là 5. A = 2 + (...1) + (...5) = ...8. A chia hết cho 2. Vì A > 2 nên A là hợp số.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-23",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Nhận biết tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp nào sau đây chỉ gồm các phần tử là số tự nhiên?",
+   "options": [
+    "$\\{\\dfrac{1}{2}; 4\\}$",
+    "$\\{0,6; 3\\}$",
+    "$\\{1\\dfrac{1}{2}; 4\\}$",
+    "$\\{1; 2; 3\\}$"
+   ],
+   "answer": "D",
+   "solution": "Các phần tử của tập hợp {1; 2; 3} đều là số tự nhiên.",
+   "variant": false
+  },
+  {
+   "code": "jueidm",
+   "anchor": "jueidm-005-43",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn Nam muốn chia đều 80 cây bút, 90 quyển vở và 70 cây thước thành các phần quà sao cho số bút, số vở và số thước ở các phần quà đều bằng nhau. Hỏi bạn Nam có thể chia thành nhiều nhất bao nhiêu phần quà? Khi đó tính số cây bút, số quyển vở và số cây thước của mỗi phần quà.",
+   "options": [],
+   "answer": "10 phần quà; 8 bút, 9 vở, 7 thước",
+   "solution": "Số phần quà là UCLN(80, 90, 70) = 10. Mỗi phần quà có: 80 : 10 = 8 (bút), 90 : 10 = 9 (vở), 70 : 10 = 7 (thước).",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp số tự nhiên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tập hợp $Q$ là tập hợp các số tự nhiên không vượt quá 4, khi đó",
+   "options": [
+    "$Q = \\{0; 1; 2; 3\\}$",
+    "$Q = \\{1; 2; 3\\}$",
+    "$Q = \\{1; 2; 3; 4\\}$",
+    "$Q = \\{0; 1; 2; 3; 4\\}$"
+   ],
+   "answer": "D",
+   "solution": "Các số tự nhiên không vượt quá 4 là các số tự nhiên nhỏ hơn hoặc bằng 4, bao gồm: 0; 1; 2; 3; 4. Do đó $Q = \\{0; 1; 2; 3; 4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khi biểu thức có các phép tính cộng, trừ, nhân, chia, ta thực hiện theo thứ tự nào?",
+   "options": [
+    "Cộng và trừ, rồi đến nhân và chia.",
+    "Theo thứ tự từ trái sang phải.",
+    "Nhân và chia, rồi đến cộng và trừ.",
+    "Theo thứ tự từ phải sang trái."
+   ],
+   "answer": "C",
+   "solution": "Khi biểu thức chỉ có các phép tính cộng và trừ hoặc nhân và chia, ta thực hiện phép tính theo thứ tự từ trái sang phải. Khi biểu thức có cả các phép tính cộng, trừ, nhân, chia, ta thực hiện phép nhân và chia trước, rồi đến cộng và trừ.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Quan hệ chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu $28 \\vdots 7$ thì",
+   "options": [
+    "28 là bội của 7.",
+    "28 là ước của 7.",
+    "7 là bội của 28.",
+    "7 là ước của 15."
+   ],
+   "answer": "A",
+   "solution": "Nếu số tự nhiên $a$ chia hết cho số tự nhiên $b$ thì $a$ là bội của $b$, còn $b$ là ước của $a$. Do $28 \\vdots 7$ nên 28 là bội của 7.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp nào sau đây chỉ gồm các số nguyên tố là",
+   "options": [
+    "$H = \\{1; 2; 3; 4; 5\\}$",
+    "$D = \\{2; 4; 6; 8; 10\\}$",
+    "$L = \\{2; 3; 5; 7; 11\\}$",
+    "$K = \\{2; 3; 9; 7; 13\\}$"
+   ],
+   "answer": "C",
+   "solution": "Số nguyên tố là số tự nhiên lớn hơn 1, chỉ có hai ước là 1 và chính nó.\n- Tập $H$ có số 1 và 4 không phải số nguyên tố.\n- Tập $D$ có 4, 6, 8, 10 là hợp số.\n- Tập $L$ gồm các số 2, 3, 5, 7, 11 đều là các số nguyên tố.\n- Tập $K$ có số 9 là hợp số.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số tối giản",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào sau đây là phân số tối giản?",
+   "options": [
+    "$\\dfrac{4}{6}$",
+    "$\\dfrac{5}{15}$",
+    "$\\dfrac{3}{51}$",
+    "$\\dfrac{8}{21}$"
+   ],
+   "answer": "D",
+   "solution": "Phân số tối giản là phân số mà tử và mẫu chỉ có ước chung là 1 và -1.\n- $\\dfrac{4}{6} = \\dfrac{2}{3}$ chưa tối giản.\n- $\\dfrac{5}{15} = \\dfrac{1}{3}$ chưa tối giản.\n- $\\dfrac{3}{51} = \\dfrac{1}{17}$ chưa tối giản.\n- $\\dfrac{8}{21}$ có ước chung lớn nhất của 8 và 21 là 1 nên là phân số tối giản.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Tính chất các hình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là Sai?",
+   "options": [
+    "Hai đường chéo của hình chữ nhật vuông góc với nhau.",
+    "Hai đường chéo của hình vuông bằng nhau.",
+    "Hai góc kề một đáy của hình thang cân bằng nhau.",
+    "Trong hình thoi các cạnh đối song song với nhau."
+   ],
+   "answer": "A",
+   "solution": "Hai đường chéo của hình chữ nhật bằng nhau chứ không vuông góc với nhau (hai đường chéo vuông góc là tính chất của hình thoi và hình vuông). Do đó khẳng định A là sai.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-19",
+   "type": "tl",
+   "title": "Bài 5b",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Tính chu vi hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính chu vi của hình vuông có độ dài cạnh là $3\\text{cm}$.",
+   "options": [],
+   "answer": "12 cm",
+   "solution": "Chu vi của hình vuông là:\n$3 \\cdot 4 = 12\\text{ (cm)}$.\nVậy chu vi hình vuông là $12\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-20",
+   "type": "tl",
+   "title": "Bài 5c",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính diện tích hình bình hành có chiều cao $20\\text{cm}$ và độ dài cạnh tương ứng là $30\\text{cm}$.",
+   "options": [],
+   "answer": "600 cm^2",
+   "solution": "Diện tích hình bình hành là:\n$20 \\cdot 30 = 600\\text{ (cm}^2\\text{)}$.\nVậy diện tích hình bình hành là $600\\text{ cm}^2$.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp M các số tự nhiên lớn hơn 10 và nhỏ hơn 15 là:",
+   "options": [
+    "M = 11;12;13;14",
+    "M = {11;12;13;14}",
+    "M = {10;11;12;13;14}",
+    "M = {11;12;13;14;15}"
+   ],
+   "answer": "B",
+   "solution": "Tập hợp các số tự nhiên lớn hơn 10 và nhỏ hơn 15 là các số 11, 12, 13, 14. Vậy $M = \\{11; 12; 13; 14\\}$.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Kí hiệu tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Lựa chọn cách đọc đúng cho kí hiệu $a \\notin A$ là:",
+   "options": [
+    "a thuộc A",
+    "a không thuộc A",
+    "A thuộc a",
+    "A không thuộc a"
+   ],
+   "answer": "B",
+   "solution": "Kí hiệu $a \\notin A$ được đọc là \"a không thuộc A\".",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số tự nhiên x, biết: $x^2 = 16$",
+   "options": [
+    "x = 4",
+    "x = 2",
+    "x = 8",
+    "x = 16"
+   ],
+   "answer": "A",
+   "solution": "Ta có $x^2 = 16 = 4^2$. Vì x là số tự nhiên nên $x = 4$.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp số nguyên được kí hiệu là:",
+   "options": [
+    "N",
+    "N*",
+    "Z",
+    "Q"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp số nguyên được kí hiệu là Z.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tính nhanh",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tính giá trị của biểu thức sau: $B = 1 - 2 - 3 + 4 + 5 - 6 - 7 + \\dots + 97 - 98 - 99 + 100$",
+   "options": [
+    "1",
+    "-1",
+    "0",
+    "-2"
+   ],
+   "answer": "C",
+   "solution": "Nhóm 4 số hạng liên tiếp: $(1 - 2 - 3 + 4) + (5 - 6 - 7 + 8) + \\dots + (97 - 98 - 99 + 100) = 0 + 0 + \\dots + 0 = 0$.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-19",
+   "type": "mc",
+   "title": "Câu 19",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy chọn câu sai. Hình chữ nhật có:",
+   "options": [
+    "Bốn góc bằng nhau và bằng 90 độ",
+    "Hai đường chéo vuông góc",
+    "Hai đường chéo bằng nhau",
+    "Các cạnh đối song song"
+   ],
+   "answer": "B",
+   "solution": "Hình chữ nhật có hai đường chéo bằng nhau, không nhất thiết vuông góc (chỉ hình vuông hoặc hình thoi mới có đường chéo vuông góc).",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-20",
+   "type": "mc",
+   "title": "Câu 20",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các chữ cái sau, chữ nào có trục đối xứng:",
+   "options": [
+    "Chữ F",
+    "Chữ L",
+    "Chữ V",
+    "Chữ R"
+   ],
+   "answer": "C",
+   "solution": "Chữ V có trục đối xứng dọc.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-21",
+   "type": "mc",
+   "title": "Câu 21",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình nào dưới đây có vô số trục đối xứng?",
+   "options": [
+    "Hình lục giác đều",
+    "Hình vuông",
+    "Hình chữ nhật",
+    "Hình tròn"
+   ],
+   "answer": "D",
+   "solution": "Hình tròn có vô số trục đối xứng (mọi đường thẳng đi qua tâm).",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-23",
+   "type": "mc",
+   "title": "Câu 23",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình vuông có bao nhiêu trục đối xứng:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "0"
+   ],
+   "answer": "C",
+   "solution": "Hình vuông có 4 trục đối xứng (2 đường chéo và 2 đường trung trực của các cạnh).",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-24",
+   "type": "mc",
+   "title": "Câu 24",
+   "lesson": "g6/line-symmetry",
+   "skill": "Tâm đối xứng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho các hình: hình vuông, tam giác đều, hình lục giác đều, hình thoi. Hình nào không có tâm đối xứng?",
+   "options": [
+    "hình vuông",
+    "tam giác đều",
+    "lục giác đều",
+    "hình thoi"
+   ],
+   "answer": "B",
+   "solution": "Tam giác đều không có tâm đối xứng.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Làm tròn số $23,4932$ đến hàng phần trăm được kết quả là:",
+   "options": [
+    "$23,5$",
+    "$23,49$",
+    "$23,493$",
+    "$23,4$"
+   ],
+   "answer": "B",
+   "solution": "Chữ số hàng phần nghìn là 3 (nhỏ hơn 5) nên ta giữ nguyên chữ số hàng phần trăm. Kết quả là $23,49$.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tỉ số phần trăm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tỉ số phần trăm của 6 và 10 là:",
+   "options": [
+    "$6\\%$",
+    "$0,6\\%$",
+    "$60\\%$",
+    "$66\\%$"
+   ],
+   "answer": "C",
+   "solution": "Tỉ số phần trăm của 6 và 10 là $\\dfrac{6}{10} \\cdot 100\\% = 60\\%$.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Tìm giá trị của số khi biết giá trị phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\dfrac{2}{7}$ của một số là 14. Số đó là:",
+   "options": [
+    "4",
+    "28",
+    "21",
+    "49"
+   ],
+   "answer": "D",
+   "solution": "Số đó là $14 : \\dfrac{2}{7} = 14 \\cdot \\dfrac{7}{2} = 49$.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/data-collection",
+   "skill": "Nhận biết dữ liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Dữ liệu nào sau đây là số liệu?",
+   "options": [
+    "Danh sách động vật ăn thịt.",
+    "Tên các học sinh đi học muộn.",
+    "Khối lượng giấy ủng hộ của mỗi lớp.",
+    "Các loại cây có trong trường."
+   ],
+   "answer": "C",
+   "solution": "Khối lượng là dữ liệu dạng số (số liệu), các phương án còn lại là dữ liệu dạng chữ.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/intro-to-angles",
+   "skill": "So sánh góc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các góc sau, góc nào có số đo nhỏ nhất?",
+   "options": [
+    "Góc nhọn.",
+    "Góc bẹt.",
+    "Góc vuông.",
+    "Góc tù."
+   ],
+   "answer": "A",
+   "solution": "Góc nhọn có số đo từ $0^\\circ$ đến $90^\\circ$, góc vuông là $90^\\circ$, góc tù từ $90^\\circ$ đến $180^\\circ$, góc bẹt là $180^\\circ$. Vậy góc nhọn nhỏ nhất.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đoạn thẳng AB có M là trung điểm. Biết AM = 6cm. Khi đó AB dài:",
+   "options": [
+    "4cm.",
+    "6cm",
+    "3cm",
+    "12cm"
+   ],
+   "answer": "D",
+   "solution": "Vì M là trung điểm của AB nên $AB = 2 \\cdot AM = 2 \\cdot 6 = 12$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Góc bẹt",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc được tạo bởi hai tia đối nhau là góc:",
+   "options": [
+    "Góc nhọn.",
+    "Góc bẹt.",
+    "Góc tù.",
+    "Góc vuông."
+   ],
+   "answer": "B",
+   "solution": "Góc được tạo bởi hai tia đối nhau là góc bẹt.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-13",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm x biết: $\\dfrac{5}{6} - \\dfrac{2}{3} \\cdot x = 1$",
+   "options": [],
+   "answer": "-1/4",
+   "solution": "Ta có: $\\dfrac{2}{3} \\cdot x = \\dfrac{5}{6} - 1 = -\\dfrac{1}{6}$. Suy ra $x = -\\dfrac{1}{6} : \\dfrac{2}{3} = -\\dfrac{1}{6} \\cdot \\dfrac{3}{2} = -\\dfrac{3}{12} = -\\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $A = \\{1; 2; a; b\\}$. Khẳng định nào dưới đây sai?",
+   "options": [
+    "$1 \\in A$",
+    "$a \\in A$",
+    "$5 \\notin A$",
+    "$b \\notin A$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp $A = \\{1; 2; a; b\\}$. Các phần tử của $A$ là 1, 2, a, b. Khẳng định $b \\notin A$ là sai vì $b$ là một phần tử của $A$.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số chia hết cho 5 nhưng không chia hết cho 3 là:",
+   "options": [
+    "325",
+    "240",
+    "225",
+    "600"
+   ],
+   "answer": "A",
+   "solution": "Số chia hết cho 5 có tận cùng là 0 hoặc 5. Số chia hết cho 3 có tổng các chữ số chia hết cho 3. \n- 325: tận cùng là 5 (chia hết cho 5), tổng các chữ số $3+2+5=10$ (không chia hết cho 3). Vậy 325 thỏa mãn.\n- 240: chia hết cho 5 và chia hết cho 3 ($2+4+0=6$).\n- 225: chia hết cho 5 và chia hết cho 3 ($2+2+5=9$).\n- 600: chia hết cho 5 và chia hết cho 3 ($6+0+0=6$).",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/prime-numbers",
+   "skill": "Ước nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Các ước nguyên tố của 12 là:",
+   "options": [
+    "1; 2; 3",
+    "2; 3",
+    "2; 3; 4; 6",
+    "1; 2; 3; 4; 6; 12"
+   ],
+   "answer": "B",
+   "solution": "Các ước của 12 là {1; 2; 3; 4; 6; 12}. Trong đó, các số nguyên tố là 2 và 3.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác đều MNP có MP = 6cm. Độ dài MN và NP lần lượt là:",
+   "options": [
+    "2cm; 4cm",
+    "3cm; 3cm",
+    "1cm; 5cm",
+    "6cm; 6cm"
+   ],
+   "answer": "D",
+   "solution": "Tam giác đều có ba cạnh bằng nhau. Vì MP = 6cm nên MN = NP = MP = 6cm.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình học",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình có bốn góc bằng nhau và bốn cạnh bằng nhau là hình gì?",
+   "options": [
+    "Hình chữ nhật",
+    "Hình vuông",
+    "Hình bình hành",
+    "Hình thoi"
+   ],
+   "answer": "B",
+   "solution": "Hình vuông là hình có bốn góc bằng nhau (đều bằng 90 độ) và bốn cạnh bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-17",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số tự nhiên x, biết:\na) $x - 15 = 2025$\nb) $39 + (x - 47) = 160$",
+   "options": [],
+   "answer": "a) x = 2040; b) x = 168",
+   "solution": "a) $x - 15 = 2025 \\Rightarrow x = 2025 + 15 \\Rightarrow x = 2040$.\nb) $39 + (x - 47) = 160 \\Rightarrow x - 47 = 160 - 39 \\Rightarrow x - 47 = 121 \\Rightarrow x = 121 + 47 \\Rightarrow x = 168$.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-18",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bác Minh muốn lát nền cho một căn phòng hình chữ nhật có chiều dài 16 m, chiều rộng 5 m. Loại gạch lát nền được sử dụng là gạch hình vuông có cạnh dài 40 cm. Hỏi bác Minh phải sử dụng bao nhiêu viên gạch (coi mạch vữa không đáng kể)?",
+   "options": [],
+   "answer": "500 viên",
+   "solution": "Diện tích nền căn phòng là: $16 . 5 = 80$ (m2).\nDiện tích một viên gạch là: $40 cm = 0,4 m$. Diện tích viên gạch là: $0,4 . 0,4 = 0,16$ (m2).\nSố viên gạch cần dùng là: $80 : 0,16 = 500$ (viên).",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-19",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Chứng minh chia hết",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $B = 5 + 5^2 + 5^3 + ... + 5^8$. Chứng minh B chia hết cho 30.",
+   "options": [],
+   "answer": "B chia hết cho 30",
+   "solution": "Ta có: $B = (5 + 5^2) + (5^3 + 5^4) + (5^5 + 5^6) + (5^7 + 5^8)$\n$B = (5 + 5^2) + 5^2(5 + 5^2) + 5^4(5 + 5^2) + 5^6(5 + 5^2)$\n$B = 30 + 5^2.30 + 5^4.30 + 5^6.30$\n$B = 30.(1 + 5^2 + 5^4 + 5^6)$.\nVì 30 chia hết cho 30 nên $30.(1 + 5^2 + 5^4 + 5^6)$ chia hết cho 30. Vậy B chia hết cho 30.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $A = \\{1;2;3;4;a\\}$. Cách viết nào sau đây không đúng?",
+   "options": [
+    "$4 \\in A$",
+    "$0 \\notin A$",
+    "$1 \\in A$",
+    "$5 \\in A$"
+   ],
+   "answer": "D",
+   "solution": "Ta thấy $5 \\notin A$, do đó cách viết $5 \\in A$ là không đúng.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp tất cả các số nguyên $x$ thoả mãn $-2 \\le x < 2$ là",
+   "options": [
+    "$\\{ -1; 0; 1 \\}$",
+    "$\\{ -1; 0; 1; 2 \\}$",
+    "$\\{ -2; -1; 0; 1 \\}$",
+    "$\\{ -2; 0; 2 \\}$"
+   ],
+   "answer": "C",
+   "solution": "Các số nguyên $x$ thỏa mãn $-2 \\le x < 2$ là $-2; -1; 0; 1$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số đối",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau khẳng định nào sai?",
+   "options": [
+    "Số đối của số -4 là 4.",
+    "Số đối của 7 là -7.",
+    "Số đối của 11 là -(-11).",
+    "Số đối của 0 là số 0."
+   ],
+   "answer": "C",
+   "solution": "Số đối của 11 là -11, còn $-(-11) = 11$. Vậy khẳng định C sai.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là sai?",
+   "options": [
+    "Số -3 là số nguyên âm.",
+    "Số đối của 4 là số nguyên âm.",
+    "Số 0 là số nguyên dương.",
+    "Số 3 là số nguyên dương."
+   ],
+   "answer": "C",
+   "solution": "Số 0 không phải là số nguyên dương cũng không phải là số nguyên âm.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Ước và bội",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là sai?",
+   "options": [
+    "9 là bội của -3.",
+    "9 là ước của 3.",
+    "-9 là bội của 3.",
+    "-3 là ước của -9."
+   ],
+   "answer": "B",
+   "solution": "9 không phải là ước của 3.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Chu vi hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình vuông có cạnh là 10cm thì chu vi của nó là",
+   "options": [
+    "$100 \\text{ cm}^2$",
+    "$40\\text{cm}$",
+    "$40\\text{cm}^2$",
+    "$80\\text{cm}$"
+   ],
+   "answer": "B",
+   "solution": "Chu vi hình vuông là $4 \\times 10 = 40 \\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình thoi",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình thoi không có",
+   "options": [
+    "hai đường chéo bằng nhau.",
+    "bốn cạnh bằng nhau.",
+    "các cạnh đối song song.",
+    "hai đường chéo vuông góc."
+   ],
+   "answer": "A",
+   "solution": "Hình thoi không nhất thiết có hai đường chéo bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-14",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Ước của số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết tập hợp các ước của 10.",
+   "options": [],
+   "answer": "{1; 2; 5; 10}",
+   "solution": "Tập hợp các ước của 10 là $A = \\{1; 2; 5; 10\\}$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-15",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g6/set-of-integers",
+   "skill": "Thứ tự số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số sau theo thứ tự tăng dần: -3; 7; -7; 0; 15; -18; 25.",
+   "options": [],
+   "answer": "-18 < -7 < -3 < 0 < 7 < 15 < 25",
+   "solution": "Sắp xếp theo thứ tự tăng dần: -18 < -7 < -3 < 0 < 7 < 15 < 25.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-18",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết: $3x - 2 = -38$.",
+   "options": [],
+   "answer": "x = -12",
+   "solution": "$3x = -38 + 2 \\Rightarrow 3x = -36 \\Rightarrow x = -36 : 3 \\Rightarrow x = -12$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-19",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Lớp 6A có 20 bạn nam và 25 bạn nữ. Trong một buổi lao động, thầy chủ nhiệm dự kiến chia các bạn thành từng nhóm sao cho số bạn nam trong mỗi nhóm đều bằng nhau và số bạn nữ cũng vậy. Hỏi thầy có thể chia được nhiều nhất bao nhiêu nhóm? Khi đó mỗi nhóm có bao nhiêu bạn nam, bao nhiêu bạn nữ?",
+   "options": [],
+   "answer": "5 nhóm; 4 nam, 5 nữ",
+   "solution": "Gọi số nhóm là $a$. Ta có $20 \\vdots a$, $25 \\vdots a$ và $a$ lớn nhất. Suy ra $a = \\text{ƯCLN}(20; 25) = 5$. Vậy chia được nhiều nhất 5 nhóm. Mỗi nhóm có $20 : 5 = 4$ nam và $25 : 5 = 5$ nữ.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-23",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $A = \\{1;3;5;a\\}$. Cách viết nào sau đây không đúng?",
+   "options": [
+    "$4 \\in A$",
+    "$0 \\notin A$",
+    "$1 \\in A$",
+    "$5 \\in A$"
+   ],
+   "answer": "A",
+   "solution": "Ta thấy $4 \\notin A$, do đó cách viết $4 \\in A$ là không đúng.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-25",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Tập hợp số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp tất cả các số nguyên $x$ thoả mãn $-2 < x \\le 2$ là",
+   "options": [
+    "$\\{ -1; 0; 1 \\}$",
+    "$\\{ -2; 0; 2 \\}$",
+    "$\\{ -2; -1; 0; 1 \\}$",
+    "$\\{ -1; 0; 1; 2 \\}$"
+   ],
+   "answer": "D",
+   "solution": "Các số nguyên $x$ thỏa mãn $-2 < x \\le 2$ là $-1; 0; 1; 2$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-28",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số đối",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau khẳng định nào sai?",
+   "options": [
+    "Số đối của số -3 là 3.",
+    "Số đối của 10 là -(-10).",
+    "Số đối của 5 là -5.",
+    "Số đối của 0 là số 0."
+   ],
+   "answer": "B",
+   "solution": "Số đối của 10 là -10, còn $-(-10) = 10$. Vậy khẳng định B sai.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-30",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Ước và bội",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là sai?",
+   "options": [
+    "-3 là ước của 9.",
+    "-3 là ước của -9.",
+    "3 là bội của 9.",
+    "-9 là bội của 3."
+   ],
+   "answer": "C",
+   "solution": "3 không phải là bội của 9.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-33",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình bình hành không có",
+   "options": [
+    "các cạnh đối bằng nhau.",
+    "hai đường chéo vuông góc.",
+    "các cạnh đối song song.",
+    "hai đường chéo cắt nhau tại trung điểm mỗi đường."
+   ],
+   "answer": "B",
+   "solution": "Hình bình hành không nhất thiết có hai đường chéo vuông góc.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-36",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Ước của số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết tập hợp các ước của 12.",
+   "options": [],
+   "answer": "{1; 2; 3; 4; 6; 12}",
+   "solution": "Tập hợp các ước của 12 là $A = \\{1; 2; 3; 4; 6; 12\\}$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-37",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g6/set-of-integers",
+   "skill": "Thứ tự số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số sau theo thứ tự giảm dần: -4; 8; -19; 0; 15; -8; 35.",
+   "options": [],
+   "answer": "35 > 15 > 8 > 0 > -4 > -8 > -19",
+   "solution": "Sắp xếp theo thứ tự giảm dần: 35 > 15 > 8 > 0 > -4 > -8 > -19.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-40",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết: $2x - 8 = -48$.",
+   "options": [],
+   "answer": "x = -20",
+   "solution": "$2x = -48 + 8 \\Rightarrow 2x = -40 \\Rightarrow x = -40 : 2 \\Rightarrow x = -20$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-41",
+   "type": "tl",
+   "title": "Bài 4",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Lớp 6A có 20 bạn nam và 24 bạn nữ. Trong một buổi lao động, thầy chủ nhiệm dự kiến chia các bạn thành từng nhóm sao cho số bạn nam trong mỗi nhóm đều bằng nhau và số bạn nữ cũng vậy. Hỏi thầy có thể chia được nhiều nhất bao nhiêu nhóm? Khi đó mỗi nhóm có bao nhiêu bạn nam, bao nhiêu bạn nữ?",
+   "options": [],
+   "answer": "4 nhóm; 5 nam, 6 nữ",
+   "solution": "Gọi số nhóm là $a$. Ta có $20 \\vdots a$, $24 \\vdots a$ và $a$ lớn nhất. Suy ra $a = \\text{ƯCLN}(20; 24) = 4$. Vậy chia được nhiều nhất 4 nhóm. Mỗi nhóm có $20 : 4 = 5$ nam và $24 : 4 = 6$ nữ.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết nào cho ta phân số trong các cách viết sau?",
+   "options": [
+    "-3/2,5",
+    "0/2,4",
+    "2/0",
+    "7/-3"
+   ],
+   "answer": "D",
+   "solution": "Phân số có dạng a/b với a, b là các số nguyên và b khác 0. Trong các cách viết trên, chỉ có 7/-3 là phân số.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm phân số nghịch đảo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nghịch đảo của phân số 3/-5 là",
+   "options": [
+    "5/3",
+    "-3/5",
+    "-5/3",
+    "3/5"
+   ],
+   "answer": "C",
+   "solution": "Phân số nghịch đảo của 3/-5 là -5/3.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào sau đây bằng phân số -5/7?",
+   "options": [
+    "10/14",
+    "-10/21",
+    "-10/14",
+    "-7/5"
+   ],
+   "answer": "C",
+   "solution": "Ta có -5/7 = (-5 * 2) / (7 * 2) = -10/14.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Sắp xếp số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số thập phân 7,32; -15,7; -0,9; 6,29 theo thứ tự giảm dần.",
+   "options": [
+    "7,32; 6,29; -0,9; -15,7",
+    "7,32; 6,29; -15,7; -0,9",
+    "-15,7; 7,32; 6,29; -0,9",
+    "-0,9; -15,7; 6,29; 7,32"
+   ],
+   "answer": "A",
+   "solution": "So sánh các số, ta có 7,32 > 6,29 > -0,9 > -15,7.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Phân số sang số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số -31/10 được viết dưới dạng số thập phân là",
+   "options": [
+    "31,0",
+    "-31,0",
+    "3,1",
+    "-3,1"
+   ],
+   "answer": "D",
+   "solution": "Ta có -31/10 = -3,1.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy chọn cách so sánh đúng.",
+   "options": [
+    "-5/6 < -7/6",
+    "5/-4 > 1/-4",
+    "4/5 < -7/5",
+    "-3/7 > -4/7"
+   ],
+   "answer": "D",
+   "solution": "Ta có -3/7 > -4/7 là so sánh đúng vì -3 > -4.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "Tìm số nguyên thỏa mãn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nguyên a nào dưới đây thỏa mãn -2/7 < a/7?",
+   "options": [
+    "-3",
+    "0",
+    "-2",
+    "-4"
+   ],
+   "answer": "B",
+   "solution": "Ta có -2/7 < a/7 suy ra -2 < a. Trong các số đã cho, chỉ có 0 > -2.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết nào cho ta phân số trong các cách viết sau?",
+   "options": [
+    "$\\dfrac{-3}{4,2}$",
+    "$\\dfrac{0}{1,2}$",
+    "$\\dfrac{3}{0}$",
+    "$\\dfrac{2}{-5}$"
+   ],
+   "answer": "D",
+   "solution": "Phân số là biểu thức có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Trong các phương án trên, chỉ có $\\dfrac{2}{-5}$ thoả mãn điều kiện này.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Số đối của phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số $\\dfrac{-5}{2}$ là",
+   "options": [
+    "$\\dfrac{2}{5}$",
+    "$\\dfrac{-2}{5}$",
+    "$\\dfrac{-5}{2}$",
+    "$\\dfrac{5}{2}$"
+   ],
+   "answer": "D",
+   "solution": "Số đối của phân số $\\dfrac{a}{b}$ là $-\\dfrac{a}{b}$. Số đối của $\\dfrac{-5}{2}$ là $-\\left(\\dfrac{-5}{2}\\right) = \\dfrac{5}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Phân số nghịch đảo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nghịch đảo của phân số $\\dfrac{4}{-5}$ là",
+   "options": [
+    "$\\dfrac{5}{4}$",
+    "$\\dfrac{-4}{5}$",
+    "$\\dfrac{-5}{4}$",
+    "$\\dfrac{4}{5}$"
+   ],
+   "answer": "C",
+   "solution": "Phân số nghịch đảo của $\\dfrac{a}{b}$ là $\\dfrac{b}{a}$. Phân số nghịch đảo của $\\dfrac{4}{-5}$ là $\\dfrac{-5}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào sau đây bằng phân số $\\dfrac{-3}{5}$?",
+   "options": [
+    "$\\dfrac{15}{-6}$",
+    "$\\dfrac{-9}{15}$",
+    "$\\dfrac{15}{-9}$",
+    "$\\dfrac{9}{15}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{-3}{5} = \\dfrac{-3 \\cdot 3}{5 \\cdot 3} = \\dfrac{-9}{15}$.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/decimal-numbers",
+   "skill": "So sánh số thập phân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số thập phân 2,34; -1,32; -0,4; 1,23 theo thứ tự giảm dần.",
+   "options": [
+    "2,34; 1,23; -0,4; -1,32",
+    "2,34; 1,23; -1,32; -0,4",
+    "1,23; 2,34; -1,32; -0,4",
+    "-0,4; -1,32; 1,23; 2,34"
+   ],
+   "answer": "A",
+   "solution": "So sánh các số dương: 2,34 > 1,23. So sánh các số âm: -0,4 > -1,32. Vì số dương luôn lớn hơn số âm nên thứ tự giảm dần là 2,34; 1,23; -0,4; -1,32.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hãy chọn cách so sánh đúng.",
+   "options": [
+    "$\\dfrac{-5}{6} > \\dfrac{-7}{6}$",
+    "$\\dfrac{5}{-4} > \\dfrac{1}{-4}$",
+    "$\\dfrac{4}{5} < \\dfrac{-7}{5}$",
+    "$\\dfrac{-3}{7} < \\dfrac{-4}{7}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: A. $\\dfrac{-5}{6} > \\dfrac{-7}{6}$ (đúng vì $-5 > -7$); B. $\\dfrac{5}{-4} = \\dfrac{-5}{4} < \\dfrac{-1}{4} = \\dfrac{1}{-4}$ (sai); C. $\\dfrac{4}{5} > \\dfrac{-7}{5}$ (sai); D. $\\dfrac{-3}{7} > \\dfrac{-4}{7}$ (sai).",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Chuyển phân số sang số thập phân",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số $\\dfrac{-31}{100}$ được viết dưới dạng số thập phân là",
+   "options": [
+    "31,0",
+    "-31,0",
+    "-0,31",
+    "-3,1"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{-31}{100} = -0,31$.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-007-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số nguyên $a$ nào dưới đây thoả mãn $\\dfrac{-2}{3} < \\dfrac{a}{3}$?",
+   "options": [
+    "-3",
+    "0",
+    "-2",
+    "-4"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac{-2}{3} < \\dfrac{a}{3} \\iff -2 < a$. Trong các số đã cho, chỉ có $0 > -2$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tập hợp $A = \\{x \\mid x \\text{ là số tự nhiên lẻ, } x < 12\\}$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$17 \\in A$",
+    "$12 \\in A$",
+    "$11 \\in A$",
+    "$13 \\in A$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $A = \\{1; 3; 5; 7; 9; 11\\}$. Vậy $11 \\in A$ là khẳng định đúng.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn đáp án đúng?",
+   "options": [
+    "-10 > -9",
+    "-25 > 0",
+    "-15 > -20",
+    "5 > 7"
+   ],
+   "answer": "C",
+   "solution": "Trên trục số, số -15 nằm bên phải số -20 nên -15 > -20.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Ước và bội",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tập hợp $\\mathbb{Z}$, các ước của -12 là:",
+   "options": [
+    "$\\{1; 3; 4; 6; 12\\}$",
+    "$\\{-1; -2; -3; -4; -6; -12; 1; 2; 3; 4; 6; 12\\}$",
+    "$\\{-1; -2; -3; -4; -6\\}$",
+    "$\\{-2; -3; -4; -6; -12\\}$"
+   ],
+   "answer": "B",
+   "solution": "Các ước của -12 là các ước của 12, bao gồm cả số dương và số âm: $\\{\\pm 1; \\pm 2; \\pm 3; \\pm 4; \\pm 6; \\pm 12\\}$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Quy tắc dấu ngoặc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khi bỏ dấu ngoặc trong biểu thức: $2009 - (5 - 9 + 2008)$ ta được:",
+   "options": [
+    "2009 + 5 - 9 - 2008",
+    "2009 - 5 - 9 + 2008",
+    "2009 - 5 + 9 - 2008",
+    "2009 - 5 - 9 - 2008"
+   ],
+   "answer": "C",
+   "solution": "Khi bỏ dấu ngoặc có dấu trừ đằng trước, ta đổi dấu các số hạng bên trong: $2009 - 5 + 9 - 2008$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Nhiệt độ ban đầu của một tủ đông chưa cắm điện là 28 °C. Sau khi cắm điện nhiệt độ thay đổi đều, mỗi giờ sẽ hạ 3 °C. Hỏi sau 12 giờ thì nhiệt độ của tủ đông là bao nhiêu?",
+   "options": [],
+   "answer": "-8",
+   "solution": "Nhiệt độ sau 12 giờ là $28 - 3 \\cdot 12 = 28 - 36 = -8$ (°C).",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình bình hành",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Một hình bình hành có độ dài một cạnh là 11 cm và chiều cao tương ứng với cạnh đó là 7 cm. Diện tích hình bình hành đó bằng:",
+   "options": [],
+   "answer": "77",
+   "solution": "Diện tích hình bình hành là $11 \\cdot 7 = 77$ (cm$^2$).",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-20",
+   "type": "tl",
+   "title": "Câu 19.2",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số nguyên $x$, biết: $2(x - 3) - 18 = -10$",
+   "options": [],
+   "answer": "x = 7",
+   "solution": "$2(x - 3) = -10 + 18 \\Rightarrow 2(x - 3) = 8 \\Rightarrow x - 3 = 4 \\Rightarrow x = 7$.",
+   "variant": false
+  },
+  {
+   "code": "qd7hvf",
+   "anchor": "qd7hvf-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nhỏ nhất trong các phân số $\\dfrac{21}{20}; \\dfrac{-20}{-19}; \\dfrac{-17}{16}; \\dfrac{15}{14}$ là",
+   "options": [
+    "$\\dfrac{21}{20}$",
+    "$\\dfrac{-20}{-19}$",
+    "$\\dfrac{-17}{16}$",
+    "$\\dfrac{15}{14}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $\\dfrac{21}{20} = 1,05$; $\\dfrac{-20}{-19} = \\dfrac{20}{19} \\approx 1,0526$; $\\dfrac{-17}{16} = -1,0625$; $\\dfrac{15}{14} \\approx 1,07$. Vì $-1,0625 < 1,05 < 1,0526 < 1,07$ nên phân số nhỏ nhất là $\\dfrac{-17}{16}$.",
+   "variant": false
+  },
+  {
+   "code": "qd7hvf",
+   "anchor": "qd7hvf-005-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/line-segments",
+   "skill": "Tính độ dài đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho I là trung điểm của đoạn thẳng AB. Biết AB = 8 cm, độ dài đoạn thẳng IB là",
+   "options": [
+    "4cm",
+    "6cm",
+    "8cm",
+    "16cm"
+   ],
+   "answer": "A",
+   "solution": "Vì I là trung điểm của AB nên $IB = \\dfrac{AB}{2} = \\dfrac{8}{2} = 4$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "qd7hvf",
+   "anchor": "qd7hvf-005-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Phân loại góc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho số đo các góc sau: $135^\\circ; 50^\\circ; 10^\\circ; 90^\\circ; 165^\\circ; 131^\\circ; 95^\\circ; 180^\\circ$. Trong đó có bao nhiêu góc tù?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "2"
+   ],
+   "answer": "C",
+   "solution": "Góc tù là góc có số đo lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$. Các góc thỏa mãn là: $135^\\circ; 165^\\circ; 131^\\circ; 95^\\circ$. Vậy có 4 góc tù.",
+   "variant": false
+  },
+  {
+   "code": "sj56ld",
+   "anchor": "sj56ld-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào sau đây bằng phân số $\\dfrac{3}{4}$?",
+   "options": [
+    "13/20",
+    "3/9",
+    "6/8",
+    "10/75"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{6}{8} = \\dfrac{6:2}{8:2} = \\dfrac{3}{4}$. Vậy phân số $\\dfrac{6}{8}$ bằng phân số $\\dfrac{3}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "sj56ld",
+   "anchor": "sj56ld-004-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số $3,148$ được làm tròn đến hàng phần chục là?",
+   "options": [
+    "3,3",
+    "3,1",
+    "3,2",
+    "3,5"
+   ],
+   "answer": "B",
+   "solution": "Chữ số hàng phần trăm là $4 < 5$ nên ta giữ nguyên chữ số hàng phần chục. Vậy $3,148 \\approx 3,1$.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp số tự nhiên lớn hơn 3 và không vượt quá 6 là:",
+   "options": [
+    "{3;4;5}",
+    "{3;4;5;6}",
+    "{4;5;6}",
+    "{4;5}"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp các số tự nhiên lớn hơn 3 và không vượt quá 6 là các số tự nhiên $x$ thỏa mãn $3 < x \\le 6$. Đó là các số $4, 5, 6$. Vậy tập hợp cần tìm là $\\{4; 5; 6\\}$.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình thang",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình thang cân có độ dài hai cạnh đáy và chiều cao lần lượt là $40m; 30m; 20m$ thì có diện tích là bao nhiêu?",
+   "options": [
+    "$700m$",
+    "$700m^2$",
+    "$1400m^2$",
+    "$90m^2$"
+   ],
+   "answer": "B",
+   "solution": "Diện tích hình thang cân là: $S = \\dfrac{(40+30) \\cdot 20}{2} = \\dfrac{70 \\cdot 20}{2} = 700 \\, (m^2)$.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Tính chất hình bình hành",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phát biểu nào sau đây Sai? Trong một hình bình hành:",
+   "options": [
+    "Hai đường chéo cắt nhau tại trung điểm mỗi đường.",
+    "Các cạnh đối song song với nhau.",
+    "Bốn góc bằng nhau.",
+    "Các cạnh đối bằng nhau."
+   ],
+   "answer": "C",
+   "solution": "Trong hình bình hành, các cạnh đối song song và bằng nhau, hai đường chéo cắt nhau tại trung điểm mỗi đường. Các góc đối bằng nhau, không phải bốn góc bằng nhau. Vậy phát biểu C là sai.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho dãy số sau: $1; 11; 22; 23; 25; 7; 9; 13$. Có bao nhiêu số là số nguyên tố?",
+   "options": [
+    "5",
+    "6",
+    "3",
+    "4"
+   ],
+   "answer": "D",
+   "solution": "Trong dãy số đã cho, các số nguyên tố là: $11, 23, 7, 13$. Có tất cả 4 số nguyên tố.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định sai là?",
+   "options": [
+    "$2^3 \\cdot 2^4 = 2^7$",
+    "$201^0 = 0$",
+    "$5^7 : 5^5 = 25$",
+    "$2^4 = 16$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $201^0 = 1$ (mọi số khác 0 mũ 0 đều bằng 1), nên khẳng định $201^0 = 0$ là sai.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước chung lớn nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "UCLN(60;72) là?",
+   "options": [
+    "12",
+    "4",
+    "30",
+    "20"
+   ],
+   "answer": "A",
+   "solution": "Ta có $60 = 2^2 \\cdot 3 \\cdot 5$ và $72 = 2^3 \\cdot 3^2$. UCLN(60;72) = $2^2 \\cdot 3 = 12$.",
+   "variant": false
+  },
+  {
+   "code": "vcppa7",
+   "anchor": "vcppa7-005-11",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Bài toán thực tế UCLN",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một trường học chuẩn bị 54 cái bút bi, 108 quyển vở, 81 thước kẻ để thưởng cho các em học sinh khối 6 đạt điểm cao nhân ngày Nhà giáo Việt Nam 20/11. Biết rằng số bút bi, quyển vở, thước kẻ ở mỗi phần quà là như nhau. Hỏi có thể chia nhiều nhất được bao nhiêu phần quà cho các học sinh. Khi đó, mỗi phần quà có bao nhiêu bút bi, bao nhiêu quyển vở, bao nhiêu thước kẻ?",
+   "options": [],
+   "answer": "27 phần quà; 2 bút bi, 4 quyển vở, 3 thước kẻ",
+   "solution": "Gọi $x$ là số phần quà chia được nhiều nhất ($x \\in \\mathbb{N}^*$).\nTheo đề bài, $54 \\vdots x, 108 \\vdots x, 81 \\vdots x$ và $x$ lớn nhất nên $x = UCLN(54; 108; 81)$.\nTa có $54 = 2 \\cdot 3^3$, $108 = 2^2 \\cdot 3^3$, $81 = 3^4$.\nSuy ra $x = UCLN(54; 108; 81) = 3^3 = 27$.\nVậy có thể chia nhiều nhất 27 phần quà.\nSố bút bi mỗi phần là: $54 : 27 = 2$ (cái).\nSố quyển vở mỗi phần là: $108 : 27 = 4$ (quyển).\nSố thước kẻ mỗi phần là: $81 : 27 = 3$ (cái).",
+   "variant": false
+  },
+  {
+   "code": "wkfbll",
+   "anchor": "wkfbll-008-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tập hợp $A = \\{6; 7; 8; 9\\}$. Viết tập hợp $A$ bằng cách chỉ ra tính chất đặc trưng cho các phần tử của nó, khẳng định đúng là",
+   "options": [
+    "$A = \\{x \\in \\mathbb{N}|6 \\le x \\le 9\\}$",
+    "$A = \\{x \\in \\mathbb{N}|6 < x \\le 9\\}$",
+    "$A = \\{x \\in \\mathbb{N}|6 \\le x < 9\\}$",
+    "$A = \\{x \\in \\mathbb{N}|6 \\ge x \\ge 9\\}$"
+   ],
+   "answer": "A",
+   "solution": "Tập hợp $A = \\{6; 7; 8; 9\\}$ gồm các số tự nhiên từ 6 đến 9, nên $A = \\{x \\in \\mathbb{N}|6 \\le x \\le 9\\}$.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Ước của số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trên tập hợp số nguyên các ước của (-5) là:",
+   "options": [
+    "{−1; 1}",
+    "{5; −5}",
+    "{1; 5}",
+    "{−1; 1; −5; 5}"
+   ],
+   "answer": "D",
+   "solution": "Các ước của -5 là các số nguyên mà -5 chia hết cho chúng. Ta có: -5 chia hết cho -1, 1, -5, 5. Vậy tập hợp các ước của -5 là {−1; 1; −5; 5}.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/set-of-integers",
+   "skill": "Khẳng định về số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định nào Sai?",
+   "options": [
+    "Số nguyên dương nhỏ nhất là số 0.",
+    "Tập hợp số nguyên gồm các số nguyên âm, số 0 và các số nguyên dương.",
+    "Tích của hai số nguyên âm là một số nguyên dương..",
+    "Số nguyên tố nhỏ nhất là 2."
+   ],
+   "answer": "A",
+   "solution": "Số nguyên dương nhỏ nhất là 1, không phải 0. Do đó khẳng định A sai.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/set-of-integers",
+   "skill": "Khẳng định về số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các khẳng định sau, khẳng định Sai là:",
+   "options": [
+    "Số đối của 0 là 0.",
+    "Số nguyên âm nhỏ nhất có hai chữ số là -10.",
+    "Số nguyên âm lớn nhất là -1.",
+    "Số lớn nhất chia hết cho 5 có hai chữ số là 95"
+   ],
+   "answer": "B",
+   "solution": "Số nguyên âm nhỏ nhất có hai chữ số là -99, không phải -10. Do đó khẳng định B sai.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tổng các số nguyên",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tổng các số nguyên $x$ thỏa mãn $-9 \\le x \\le 10$ là:",
+   "options": [
+    "0",
+    "-1",
+    "-9",
+    "10"
+   ],
+   "answer": "D",
+   "solution": "Các số nguyên $x$ thỏa mãn là: $-9, -8, ..., 0, ..., 8, 9, 10$. Tổng là: $(-9 + 9) + (-8 + 8) + ... + (-1 + 1) + 0 + 10 = 10$.",
+   "variant": false
+  },
+  {
+   "code": "xunhdm",
+   "anchor": "xunhdm-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình thang",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình thang cân ABCD có đáy AB = 6cm, đáy CD dài hơn đáy AB là 5cm, chiều cao AH = 4cm. Diện tích hình thang cân ABCD là:",
+   "options": [
+    "34 cm$^2$",
+    "68 cm$^2$",
+    "22 cm$^2$",
+    "44 cm$^2$"
+   ],
+   "answer": "A",
+   "solution": "Đáy CD = AB + 5 = 6 + 5 = 11 (cm). Diện tích hình thang là: $S = \\dfrac{(AB + CD) \\cdot AH}{2} = \\dfrac{(6 + 11) \\cdot 4}{2} = 17 \\cdot 2 = 34$ (cm$^2$).",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Tìm số khi biết giá trị phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$\\dfrac{3}{5}$ của một số $x$ có giá trị là $30$. Vậy số $x$ bằng:",
+   "options": [
+    "$50$",
+    "$-12$",
+    "$18$",
+    "$45$"
+   ],
+   "answer": "A",
+   "solution": "Ta có: $\\dfrac{3}{5} \\cdot x = 30 \\Rightarrow x = 30 : \\dfrac{3}{5} = 30 \\cdot \\dfrac{5}{3} = 50$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Đổi số thập phân ra phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết số thập phân $-0,25$ dưới dạng phân số, ta được:",
+   "options": [
+    "$\\dfrac{-5}{25}$",
+    "$\\dfrac{2}{5}$",
+    "$\\dfrac{25}{100}$",
+    "$\\dfrac{-1}{4}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $-0,25 = \\dfrac{-25}{100} = \\dfrac{-1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Nhận biết góc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Ta có thể xem kim phút và kim giờ của đồng hồ là hai tia chung gốc. Khi đồng hồ chỉ 7h, cho ta thấy hình ảnh của góc:",
+   "options": [
+    "Góc vuông",
+    "Góc tù",
+    "Góc bẹt",
+    "Góc nhọn"
+   ],
+   "answer": "B",
+   "solution": "Khi đồng hồ chỉ 7 giờ, kim giờ chỉ số 7, kim phút chỉ số 12. Góc tạo bởi hai kim lớn hơn 90 độ và nhỏ hơn 180 độ nên là góc tù.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bác Tâm mang trứng ra chợ bán. Bác đã bán được $\\dfrac{3}{5}$ số trứng và còn lại 12 quả. Hỏi bác Tâm đã mang bao nhiêu quả trứng đi bán?",
+   "options": [
+    "24",
+    "30",
+    "20",
+    "36"
+   ],
+   "answer": "B",
+   "solution": "Số trứng còn lại chiếm: $1 - \\dfrac{3}{5} = \\dfrac{2}{5}$ (tổng số trứng). Tổng số trứng bác Tâm mang đi là: $12 : \\dfrac{2}{5} = 12 \\cdot \\dfrac{5}{2} = 30$ (quả).",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Nhận biết góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc có hai cạnh MP và MQ là góc nào?",
+   "options": [
+    "góc PQM",
+    "góc MPQ",
+    "góc MQP",
+    "góc PMQ"
+   ],
+   "answer": "D",
+   "solution": "Góc có hai cạnh MP và MQ là góc có đỉnh M, đó là góc PMQ.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Phân số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai phân số nào bằng nhau?",
+   "options": [
+    "$\\dfrac{4}{5}$ và $\\dfrac{-12}{-25}$",
+    "$\\dfrac{2}{3}$ và $\\dfrac{-2}{3}$",
+    "$\\dfrac{4}{-7}$ và $\\dfrac{-7}{4}$",
+    "$\\dfrac{2}{9}$ và $\\dfrac{-18}{-81}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $\\dfrac{2}{9} = \\dfrac{2 \\cdot (-9)}{9 \\cdot (-9)} = \\dfrac{-18}{-81}$. Vậy hai phân số này bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g6/rounding-and-estimating",
+   "skill": "Làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số $x = 232,288623$ đến chữ số thập phân thứ hai, ta được số nào sau đây?",
+   "options": [
+    "$x \\approx 232,29$",
+    "$x \\approx 232,289$",
+    "$x \\approx 232,288$",
+    "$x \\approx 232,28$"
+   ],
+   "answer": "A",
+   "solution": "Chữ số thập phân thứ ba là 8 (lớn hơn 5) nên ta làm tròn lên: $232,288... \\approx 232,29$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-17",
+   "type": "mc",
+   "title": "Câu 17",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Phân số nghịch đảo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phân số nghịch đảo của $\\dfrac{-7}{-12}$ là phân số nào?",
+   "options": [
+    "$\\dfrac{12}{7}$",
+    "$\\dfrac{-12}{7}$",
+    "$\\dfrac{-7}{12}$",
+    "$\\dfrac{7}{12}$"
+   ],
+   "answer": "A",
+   "solution": "Phân số $\\dfrac{-7}{-12} = \\dfrac{7}{12}$. Phân số nghịch đảo của $\\dfrac{7}{12}$ là $\\dfrac{12}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "ytwopv",
+   "anchor": "ytwopv-001-21",
+   "type": "mc",
+   "title": "Câu 21",
+   "lesson": "g6/data-collection",
+   "skill": "Dữ liệu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các phát biểu sau dữ liệu nào không phải là số liệu?",
+   "options": [
+    "Tên các loại gia cầm thường được nuôi trong gia đình.",
+    "Số học sinh thích ăn món gà rán.",
+    "Số học sinh thích ăn món vịt quay.",
+    "Số học sinh thích ăn xúc xích."
+   ],
+   "answer": "A",
+   "solution": "Tên các loại gia cầm là dữ liệu định tính (không phải số liệu), các phương án còn lại là số học sinh (dữ liệu định lượng).",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Nhận biết phân số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các cách viết sau, cách viết nào không khẳng định được một phân số?",
+   "options": [
+    "$\\dfrac{3}{-5}$",
+    "$\\dfrac{1,7}{3}$",
+    "$\\dfrac{0}{2}$",
+    "$\\dfrac{-13}{-4}$"
+   ],
+   "answer": "B",
+   "solution": "Phân số có dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Cách viết $\\dfrac{1,7}{3}$ có tử số là $1,7$ không phải là số nguyên nên không phải là phân số.",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Tìm số nghịch đảo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nghịch đảo của $\\dfrac{-6}{11}$ là:",
+   "options": [
+    "$\\dfrac{11}{-6}$",
+    "$\\dfrac{6}{11}$",
+    "$\\dfrac{-6}{-11}$",
+    "$\\dfrac{-11}{6}$"
+   ],
+   "answer": "A",
+   "solution": "Số nghịch đảo của $\\dfrac{a}{b}$ là $\\dfrac{b}{a}$. Số nghịch đảo của $\\dfrac{-6}{11}$ là $\\dfrac{11}{-6}$.",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Rút gọn phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khi rút gọn phân số $\\dfrac{27}{63}$ ta được phân số tối giản là:",
+   "options": [
+    "$\\dfrac{-3}{7}$",
+    "$\\dfrac{9}{21}$",
+    "$\\dfrac{3}{7}$",
+    "$\\dfrac{-9}{21}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{27}{63} = \\dfrac{27 : 9}{63 : 9} = \\dfrac{3}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Tìm giá trị phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$\\dfrac{3}{4}$ của một số là 60 thì số đó là:",
+   "options": [
+    "45",
+    "50",
+    "60",
+    "80"
+   ],
+   "answer": "D",
+   "solution": "Số đó là $60 : \\dfrac{3}{4} = 60 \\cdot \\dfrac{4}{3} = 80$.",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-13",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, biết: $\\dfrac{x}{12} = \\dfrac{3}{x}$",
+   "options": [],
+   "answer": "x = 6; x = -6",
+   "solution": "Ta có: $\\dfrac{x}{12} = \\dfrac{3}{x} \\Rightarrow x^2 = 12 \\cdot 3 = 36 \\Rightarrow x = 6$ hoặc $x = -6.$",
+   "variant": false
+  },
+  {
+   "code": "zykryr",
+   "anchor": "zykryr-002-14",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, biết: $\\dfrac{1}{4} + \\dfrac{3}{4} : x = \\dfrac{5}{2}$",
+   "options": [],
+   "answer": "x = \\dfrac{1}{3}",
+   "solution": "Ta có: $\\dfrac{3}{4} : x = \\dfrac{5}{2} - \\dfrac{1}{4} = \\dfrac{10}{4} - \\dfrac{1}{4} = \\dfrac{9}{4} \\Rightarrow x = \\dfrac{3}{4} : \\dfrac{9}{4} = \\dfrac{3}{4} \\cdot \\dfrac{4}{9} = \\dfrac{1}{3}.$",
+   "variant": false
+  },
+  {
+   "code": "3vsflt",
+   "anchor": "3vsflt-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Số hữu tỉ âm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là số hữu tỉ âm?",
+   "options": [
+    "$\\frac{0}{-2}$",
+    "$\\frac{-2}{-1}$",
+    "$-\\frac{1}{2}$",
+    "$\\frac{-(-2)}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Số $-\\frac{1}{2}$ là số hữu tỉ âm.",
+   "variant": false
+  },
+  {
+   "code": "3vsflt",
+   "anchor": "3vsflt-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "So sánh số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khi biểu diễn số hữu tỉ $a$ và $b$ trên trục số nằm ngang ta thấy điểm $a$ nằm bên phải điểm $b$ thì",
+   "options": [
+    "$a < b$",
+    "$a > b$",
+    "$a = b$",
+    "$a = -b$"
+   ],
+   "answer": "B",
+   "solution": "Trên trục số, điểm nằm bên phải biểu diễn số lớn hơn, nên $a > b$.",
+   "variant": false
+  },
+  {
+   "code": "3vsflt",
+   "anchor": "3vsflt-004-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Bỏ dấu ngoặc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Với $x, y, z$ là ba số hữu tỉ bất kì, sau khi bỏ ngoặc ta được $x - (y + z)$ bằng",
+   "options": [
+    "$x - y + z$",
+    "$x - y - z$",
+    "$x + y - z$",
+    "$x + y + z$"
+   ],
+   "answer": "B",
+   "solution": "Theo quy tắc bỏ dấu ngoặc có dấu trừ đằng trước, ta đổi dấu các số hạng trong ngoặc: $x - (y + z) = x - y - z$.",
+   "variant": false
+  },
+  {
+   "code": "3vsflt",
+   "anchor": "3vsflt-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Tiên đề Euclid",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Qua một điểm nằm ngoài một đường thẳng, có bao nhiêu đường thẳng song song với đường thẳng đó?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "Vô số"
+   ],
+   "answer": "B",
+   "solution": "Theo tiên đề Euclid, qua một điểm nằm ngoài một đường thẳng, chỉ có duy nhất một đường thẳng song song với đường thẳng đó.",
+   "variant": false
+  },
+  {
+   "code": "3vsflt",
+   "anchor": "3vsflt-004-14",
+   "type": "tl",
+   "title": "Câu 14",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết:\na) $x - 4 = \\frac{1}{2}$\nb) $\\frac{x - 1}{4} = \\frac{-1}{2}$\nc) $2 \\cdot (x - 1) = 3^3 - 1$",
+   "options": [],
+   "answer": "a) 4,5; b) -1; c) 14",
+   "solution": "a) $x - 4 = \\frac{1}{2} \\Rightarrow x = \\frac{1}{2} + 4 = 4,5$.\nb) $\\frac{x - 1}{4} = \\frac{-1}{2} \\Rightarrow 2(x - 1) = -4 \\Rightarrow x - 1 = -2 \\Rightarrow x = -1$.\nc) $2 \\cdot (x - 1) = 27 - 1 \\Rightarrow 2(x - 1) = 26 \\Rightarrow x - 1 = 13 \\Rightarrow x = 14$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Nhận biết số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cách viết nào dưới đây không cho ta số hữu tỉ?",
+   "options": [
+    "$\\dfrac{1}{0}$",
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{-3}{2}$",
+    "$\\dfrac{-7}{3}$"
+   ],
+   "answer": "A",
+   "solution": "Số hữu tỉ là số viết được dưới dạng $\\dfrac{a}{b}$ với $a, b \\in \\mathbb{Z}, b \\neq 0$. Phân số $\\dfrac{1}{0}$ có mẫu bằng 0 nên không phải là số hữu tỉ.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Giá trị tuyệt đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các khẳng định dưới đây, khẳng định nào đúng?",
+   "options": [
+    "|1,2| = -1,2",
+    "|-1,2| = -1,2",
+    "|-2,3| = -2,3",
+    "|-2,3| = 2,3"
+   ],
+   "answer": "D",
+   "solution": "Giá trị tuyệt đối của một số luôn không âm. Ta có $|-2,3| = 2,3$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai số học",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các khẳng định dưới đây, khẳng định nào đúng?",
+   "options": [
+    "$\\sqrt{4} = 16$",
+    "$\\sqrt{3^2} = -3$",
+    "$\\sqrt{25} = -5$",
+    "$\\sqrt{64} = 8$"
+   ],
+   "answer": "D",
+   "solution": "Căn bậc hai số học của một số không âm là số không âm. Ta có $\\sqrt{64} = 8$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Nhận biết số vô tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào dưới đây là số vô tỉ?",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$\\sqrt{7}$",
+    "-3",
+    "$\\dfrac{-7}{2}$"
+   ],
+   "answer": "B",
+   "solution": "Số vô tỉ là số viết được dưới dạng số thập phân vô hạn không tuần hoàn. $\\sqrt{7}$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số $79,793$ đến chữ số thập phân thứ hai ta được:",
+   "options": [
+    "79,79",
+    "79,80",
+    "79,77",
+    "79,78"
+   ],
+   "answer": "A",
+   "solution": "Chữ số hàng phần nghìn là 3 < 5 nên ta giữ nguyên chữ số hàng phần trăm. Kết quả là 79,79.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Góc đối đỉnh, góc kề bù",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai đường thẳng $xx'$ và $yy'$ giao nhau tại $O$ sao cho $\\widehat{xOy} = 45^\\circ$. Chọn câu SAI trong những câu sau?",
+   "options": [
+    "$\\widehat{x'Oy} = 135^\\circ$",
+    "$\\widehat{x'Oy'} = 45^\\circ$",
+    "$\\widehat{xOy'} = 135^\\circ$",
+    "$\\widehat{x'Oy'} = 135^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\widehat{x'Oy'} = \\widehat{xOy} = 45^\\circ$ (đối đỉnh). Do đó khẳng định D sai.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Góc đối đỉnh",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\widehat{xOy} = 70^\\circ$. Góc đối đỉnh của $\\widehat{xOy}$ có số đo là",
+   "options": [
+    "$100^\\circ$",
+    "$20^\\circ$",
+    "$70^\\circ$",
+    "$110^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Hai góc đối đỉnh thì bằng nhau, nên góc đối đỉnh của $\\widehat{xOy}$ cũng bằng $70^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-13",
+   "type": "mc",
+   "title": "Câu 13",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Số hữu tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào biểu diễn số hữu tỉ $\\dfrac{1}{-2}$ là",
+   "options": [
+    "$\\dfrac{-3}{6}$",
+    "$\\dfrac{-3}{-6}$",
+    "$\\dfrac{-6}{3}$",
+    "$\\dfrac{6}{-3}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{1}{-2} = \\dfrac{-1}{2} = \\dfrac{-1 \\cdot 3}{2 \\cdot 3} = \\dfrac{-3}{6}$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-17",
+   "type": "mc",
+   "title": "Câu 17",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của $x$, biết $\\left(\\dfrac{-5}{12}\\right) : x = \\dfrac{4}{3}$ là",
+   "options": [
+    "$x = \\dfrac{-5}{9}$",
+    "$x = \\dfrac{-16}{5}$",
+    "$x = \\dfrac{7}{4}$",
+    "$x = \\dfrac{-5}{16}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $x = \\left(\\dfrac{-5}{12}\\right) : \\dfrac{4}{3} = \\dfrac{-5}{12} \\cdot \\dfrac{3}{4} = \\dfrac{-15}{48} = \\dfrac{-5}{16}$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-19",
+   "type": "mc",
+   "title": "Câu 19",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của $\\dfrac{1}{4}$ là",
+   "options": [
+    "$\\dfrac{3}{4}$",
+    "$-1\\dfrac{1}{4}$",
+    "$-\\dfrac{1}{4}$",
+    "$\\dfrac{2}{4}$"
+   ],
+   "answer": "C",
+   "solution": "Số đối của $\\dfrac{1}{4}$ là $-\\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-20",
+   "type": "mc",
+   "title": "Câu 20",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị của $x$ trong phép tính $\\dfrac{2}{5} - x = \\dfrac{1}{3}$ bằng",
+   "options": [
+    "$\\dfrac{7}{30}$",
+    "$\\dfrac{-1}{15}$",
+    "$\\dfrac{11}{15}$",
+    "$\\dfrac{1}{15}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $x = \\dfrac{2}{5} - \\dfrac{1}{3} = \\dfrac{6}{15} - \\dfrac{5}{15} = \\dfrac{1}{15}$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-23",
+   "type": "mc",
+   "title": "Câu 23",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Tia phân giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $\\widehat{xOy} = 40^\\circ$, $Oy$ là tia phân giác của góc $\\widehat{xOz}$. Khi đó số đo $\\widehat{yOz}$ bằng",
+   "options": [
+    "$20^\\circ$",
+    "$160^\\circ$",
+    "$80^\\circ$",
+    "$40^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Vì $Oy$ là tia phân giác của $\\widehat{xOz}$ nên $\\widehat{xOy} = \\widehat{yOz} = 40^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-24",
+   "type": "mc",
+   "title": "Câu 24",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Quan hệ vuông góc và song song",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho ba đường thẳng phân biệt $a, b, c$. Biết $a \\perp c$ và $b \\perp c$, ta suy ra:",
+   "options": [
+    "a và b cắt nhau",
+    "a và b song song với nhau",
+    "a và b trùng nhau",
+    "a và b vuông góc với nhau"
+   ],
+   "answer": "B",
+   "solution": "Hai đường thẳng cùng vuông góc với đường thẳng thứ ba thì chúng song song với nhau.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-25",
+   "type": "mc",
+   "title": "Câu 25",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai số học",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Căn bậc hai số học của 81 là",
+   "options": [
+    "9 và (-9)",
+    "$\\dfrac{1}{81}$",
+    "3",
+    "9"
+   ],
+   "answer": "D",
+   "solution": "Căn bậc hai số học của 81 là $\\sqrt{81} = 9$.",
+   "variant": false
+  },
+  {
+   "code": "4vlwl3",
+   "anchor": "4vlwl3-001-27",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, biết:\na) $5|x| - \\dfrac{1}{9} = \\dfrac{8}{9}$\nb) $\\left(1,5 - \\dfrac{5}{2}\\right) \\cdot x - \\dfrac{5}{7} = \\dfrac{2}{7}$",
+   "options": [],
+   "answer": "a) x = 1/5 hoặc x = -1/5; b) x = -1",
+   "solution": "a) $5|x| = \\dfrac{8}{9} + \\dfrac{1}{9} = 1 \\Rightarrow |x| = \\dfrac{1}{5} \\Rightarrow x = \\dfrac{1}{5}$ hoặc $x = \\dfrac{-1}{5}$.\nb) $\\left(\\dfrac{3}{2} - \\dfrac{5}{2}\\right) \\cdot x = \\dfrac{2}{7} + \\dfrac{5}{7} \\Rightarrow -1 \\cdot x = 1 \\Rightarrow x = -1$.",
+   "variant": false
+  },
+  {
+   "code": "4zozud",
+   "anchor": "4zozud-009-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Nhận biết số vô tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào là số vô tỉ?",
+   "options": [
+    "-7",
+    "4,2",
+    "$\\sqrt{11}$",
+    "$\\dfrac{5}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Số $\\sqrt{11}$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "4zozud",
+   "anchor": "4zozud-009-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/identifying-parallel-lines",
+   "skill": "Tiên đề Euclid",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điền cụm từ thích hợp vào chỗ trống để được khẳng định đúng: “Qua một điểm ở ngoài một đường thẳng, …. đường thẳng song song với đường thẳng đó”.",
+   "options": [
+    "chỉ có một",
+    "có vô số",
+    "có hai",
+    "không có"
+   ],
+   "answer": "A",
+   "solution": "Theo tiên đề Euclid, qua một điểm ở ngoài một đường thẳng, chỉ có một đường thẳng song song với đường thẳng đó.",
+   "variant": false
+  },
+  {
+   "code": "4zozud",
+   "anchor": "4zozud-009-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/theorems-and-proofs",
+   "skill": "Giả thiết định lí",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong định lí: \"Nếu một đường thẳng vuông góc với một trong hai đường thẳng song song thì nó cũng vuông góc với đường thẳng kia.\" Ta có giả thiết là:",
+   "options": [
+    "Nếu một đường thẳng vuông góc",
+    "Nó cũng vuông góc với đường thẳng kia",
+    "Nếu một đường thẳng vuông góc với một trong hai đường thẳng song song thì nó cũng vuông góc với đường thẳng kia",
+    "Một đường thẳng vuông góc với một trong hai đường thẳng song song"
+   ],
+   "answer": "D",
+   "solution": "Giả thiết của định lí là phần \"Nếu...\" (trước từ \"thì\"), cụ thể là \"Một đường thẳng vuông góc với một trong hai đường thẳng song song\".",
+   "variant": false
+  },
+  {
+   "code": "4zozud",
+   "anchor": "4zozud-009-11",
+   "type": "sa",
+   "title": "Câu 11",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Tia phân giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\widehat{xOy} = 70^\\circ$, Ot là tia phân giác của $\\widehat{xOy}$. Số đo $\\widehat{xOt}$ bằng:",
+   "options": [],
+   "answer": "35",
+   "solution": "Vì Ot là tia phân giác của $\\widehat{xOy}$ nên $\\widehat{xOt} = \\dfrac{1}{2} \\widehat{xOy} = \\dfrac{1}{2} \\cdot 70^\\circ = 35^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "4zozud",
+   "anchor": "4zozud-009-15",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số hữu tỉ x, biết: i) $x - \\dfrac{2}{3} = \\dfrac{5}{6}$; ii) $\\dfrac{3}{4} + \\dfrac{2}{3}x = \\dfrac{1}{2}$.",
+   "options": [],
+   "answer": "i) x = 3/2; ii) x = -3/8",
+   "solution": "i) $x - \\dfrac{2}{3} = \\dfrac{5}{6} \\Rightarrow x = \\dfrac{5}{6} + \\dfrac{2}{3} = \\dfrac{5}{6} + \\dfrac{4}{6} = \\dfrac{9}{6} = \\dfrac{3}{2}$.\nii) $\\dfrac{3}{4} + \\dfrac{2}{3}x = \\dfrac{1}{2} \\Rightarrow \\dfrac{2}{3}x = \\dfrac{1}{2} - \\dfrac{3}{4} = \\dfrac{2}{4} - \\dfrac{3}{4} = -\\dfrac{1}{4} \\Rightarrow x = -\\dfrac{1}{4} : \\dfrac{2}{3} = -\\dfrac{1}{4} \\cdot \\dfrac{3}{2} = -\\dfrac{3}{8}$.",
+   "variant": false
+  },
+  {
+   "code": "4zozud",
+   "anchor": "4zozud-009-17",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính độ dài cạnh hình vuông có diện tích bằng $36 \\text{ dm}^2$.",
+   "options": [],
+   "answer": "6 dm",
+   "solution": "Gọi độ dài cạnh hình vuông là x (dm, x > 0). Ta có $x^2 = 36$. Suy ra $x = \\sqrt{36} = 6$ (dm).",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/direct-proportion",
+   "skill": "Tìm hệ số tỉ lệ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho biết y tỉ lệ nghịch với x theo hệ số tỉ lệ a và khi x = –2 thì y = 4. Khi đó, hệ số a bằng bao nhiêu?",
+   "options": [
+    "–2",
+    "–6",
+    "–8",
+    "–4"
+   ],
+   "answer": "C",
+   "solution": "Ta có y tỉ lệ nghịch với x theo hệ số tỉ lệ a nên $y = \\dfrac{a}{x} \\Rightarrow a = x \\cdot y$. Thay $x = -2$ và $y = 4$ vào, ta được $a = (-2) \\cdot 4 = -8$. Vậy hệ số $a = -8$.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Tính chất tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Chọn câu đúng. Nếu $\\dfrac{a}{b} = \\dfrac{c}{d}$ thì",
+   "options": [
+    "a = c",
+    "ac = bd",
+    "ad = bc",
+    "b = d"
+   ],
+   "answer": "C",
+   "solution": "Theo tính chất cơ bản của tỉ lệ thức, nếu $\\dfrac{a}{b} = \\dfrac{c}{d}$ thì $ad = bc$.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/proportions",
+   "skill": "Tính chất tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chỉ ra đáp án sai. Từ tỉ lệ thức $\\dfrac{4}{7} = \\dfrac{36}{63}$ ta có tỉ lệ thức sau:",
+   "options": [
+    "$\\dfrac{4}{36} = \\dfrac{7}{63}$",
+    "$\\dfrac{63}{7} = \\dfrac{36}{4}$",
+    "$\\dfrac{36}{7} = \\dfrac{63}{4}$",
+    "$\\dfrac{63}{36} = \\dfrac{7}{4}$"
+   ],
+   "answer": "C",
+   "solution": "Ta kiểm tra các tỉ lệ thức: A) $4 \\cdot 63 = 252$ và $36 \\cdot 7 = 252$ (đúng); B) $63 \\cdot 4 = 252$ và $7 \\cdot 36 = 252$ (đúng); C) $36 \\cdot 4 = 144$ và $7 \\cdot 63 = 441$ (sai); D) $63 \\cdot 4 = 252$ và $36 \\cdot 7 = 252$ (đúng). Vậy đáp án sai là C.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bậc của đa thức $2022x^3 + 21x^2 + 13x - 5$ là bậc mấy?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   "answer": "D",
+   "solution": "Bậc của đa thức là bậc của hạng tử có bậc cao nhất. Trong đa thức $2022x^3 + 21x^2 + 13x - 5$, hạng tử có bậc cao nhất là $2022x^3$ (bậc 3). Vậy đa thức có bậc 3.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/angles-and-opposite-sides",
+   "skill": "Quan hệ góc và cạnh",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác DEF có $\\widehat{D} < \\widehat{F}$ ta có",
+   "options": [
+    "$EF < DF$",
+    "$EF < DE$",
+    "$DE > DF$",
+    "$EF > DE$"
+   ],
+   "answer": "B",
+   "solution": "Trong một tam giác, đối diện với góc nhỏ hơn là cạnh nhỏ hơn. Vì $\\widehat{D} < \\widehat{F}$ nên cạnh đối diện với góc D là $EF$ sẽ nhỏ hơn cạnh đối diện với góc F là $DE$. Vậy $EF < DE$.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/angles-and-opposite-sides",
+   "skill": "Quan hệ góc và cạnh",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ có $\\widehat{A} = 45^\\circ; \\widehat{B} = 65^\\circ$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$BC > AC > AB$",
+    "$BC > AB > AC$",
+    "$AB > AC > BC$",
+    "$AB > BC > AC$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\widehat{C} = 180^\\circ - 45^\\circ - 65^\\circ = 70^\\circ$. Vì $45^\\circ < 65^\\circ < 70^\\circ$ nên $\\widehat{A} < \\widehat{B} < \\widehat{C}$. Suy ra các cạnh đối diện tương ứng là $BC < AC < AB$, hay $AB > AC > BC$.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bộ ba số nào là độ dài ba cạnh của một tam giác?",
+   "options": [
+    "4cm, 5cm, 10cm",
+    "5cm, 5cm, 12cm",
+    "11cm, 12cm, 20cm",
+    "9cm, 20cm, 11cm"
+   ],
+   "answer": "C",
+   "solution": "Kiểm tra bất đẳng thức tam giác: A) $4+5=9 < 10$ (loại); B) $5+5=10 < 12$ (loại); C) $11+12=23 > 20$ (thỏa mãn); D) $9+11=20$ (loại). Vậy bộ ba số 11cm, 12cm, 20cm là độ dài ba cạnh của một tam giác.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Giá trị của đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của đa thức $P(x) = x^2 - 4x + 4$ tại $x = 2$ là",
+   "options": [
+    "16",
+    "4",
+    "0",
+    "–2"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 2$ vào đa thức $P(x)$, ta được $P(2) = 2^2 - 4 \\cdot 2 + 4 = 4 - 8 + 4 = 0$.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Giá trị của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai đa thức $f(x) = x + 3$ và $g(x) = 3x^3 - 2x + 4$. So sánh $f(0)$ và $g(1)$.",
+   "options": [
+    "$f(0) = g(1)$",
+    "$f(0) > g(1)$",
+    "$f(0) \\ge g(1)$",
+    "$f(0) < g(1)$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $f(0) = 0 + 3 = 3$. Ta có $g(1) = 3(1)^3 - 2(1) + 4 = 3 - 2 + 4 = 5$. Vì $3 < 5$ nên $f(0) < g(1)$.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-13",
+   "type": "tl",
+   "title": "Câu 13",
+   "lesson": "g7/proportions",
+   "skill": "Tìm x, y",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, y biết: a) $\\dfrac{x}{8} = \\dfrac{7}{4}$; b) $\\dfrac{x}{3} = \\dfrac{y}{5}$ và $x + y = 16$.",
+   "options": [],
+   "answer": "a) x = 14; b) x = 6, y = 10",
+   "solution": "a) Ta có $\\dfrac{x}{8} = \\dfrac{7}{4} \\Rightarrow x = \\dfrac{7 \\cdot 8}{4} = 14$. Vậy $x = 14$.\nb) Áp dụng tính chất dãy tỉ số bằng nhau, ta có $\\dfrac{x}{3} = \\dfrac{y}{5} = \\dfrac{x+y}{3+5} = \\dfrac{16}{8} = 2$. Suy ra $x = 2 \\cdot 3 = 6$ và $y = 2 \\cdot 5 = 10$. Vậy $x = 6, y = 10$.",
+   "variant": false
+  },
+  {
+   "code": "a3hqw5",
+   "anchor": "a3hqw5-004-14",
+   "type": "tl",
+   "title": "Câu 14",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Cộng, trừ đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hai đa thức $A = 2x^3 - 2x^2 + 6x - 2$ và $B = x^3 - 2x + 1$. a) Tính A + B; b) Tính A - B.",
+   "options": [],
+   "answer": "a) 3x^3 - 2x^2 + 4x - 1; b) x^3 - 2x^2 + 8x - 3",
+   "solution": "a) $A + B = (2x^3 - 2x^2 + 6x - 2) + (x^3 - 2x + 1) = 3x^3 - 2x^2 + 4x - 1$.\nb) $A - B = (2x^3 - 2x^2 + 6x - 2) - (x^3 - 2x + 1) = 2x^3 - 2x^2 + 6x - 2 - x^3 + 2x - 1 = x^3 - 2x^2 + 8x - 3$.",
+   "variant": false
+  },
+  {
+   "code": "bsa2yp",
+   "anchor": "bsa2yp-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Tìm đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đa thức $A = 3x^2 + 2x - 5$. Tìm đa thức $B$ sao cho: $A + B = 3x^2 - 2x + 2$.",
+   "options": [
+    "$B = -4x - 3$",
+    "$B = 4x + 7$",
+    "$B = -3$",
+    "$B = -4x + 7$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $A + B = 3x^2 - 2x + 2$. Suy ra $B = (3x^2 - 2x + 2) - A = (3x^2 - 2x + 2) - (3x^2 + 2x - 5) = 3x^2 - 2x + 2 - 3x^2 - 2x + 5 = -4x + 7$. Vậy $B = -4x + 7$.",
+   "variant": false
+  },
+  {
+   "code": "bsa2yp",
+   "anchor": "bsa2yp-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $y$ là tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $(-5)$. Công thức biểu diễn $y$ theo $x$ là",
+   "options": [
+    "$y = \\dfrac{x}{-5}$",
+    "$y = -\\dfrac{5}{x}$",
+    "$y = \\dfrac{1}{-5}x$",
+    "$y = -5x$"
+   ],
+   "answer": "B",
+   "solution": "Vì $y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a = -5$ nên công thức là $y = \\dfrac{a}{x} = \\dfrac{-5}{x} = -\\dfrac{5}{x}$.",
+   "variant": false
+  },
+  {
+   "code": "bsa2yp",
+   "anchor": "bsa2yp-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/medians-angle-bisectors",
+   "skill": "Trọng tâm tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ có đường trung tuyến $AD = 15\\text{ cm}$ ($D \\in BC$). Gọi $G$ là trọng tâm của tam giác, khi đó độ dài đoạn thẳng $AG$ bằng",
+   "options": [
+    "$6\\text{ cm}$",
+    "$10\\text{ cm}$",
+    "$5\\text{ cm}$",
+    "$4\\text{ cm}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $G$ là trọng tâm tam giác nên $AG = \\dfrac{2}{3}AD = \\dfrac{2}{3} \\cdot 15 = 10\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "bsa2yp",
+   "anchor": "bsa2yp-001-05",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Tam giác cân",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tam giác cân có độ dài hai cạnh là $2\\text{ cm}$ và $7\\text{ cm}$. Chu vi của tam giác cân đó là",
+   "options": [
+    "$11\\text{ cm}$",
+    "$5,5\\text{ cm}$",
+    "$16\\text{ cm}$",
+    "$17\\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Tam giác cân có hai cạnh là $2\\text{ cm}$ và $7\\text{ cm}$. Nếu cạnh bên là $2$ thì cạnh đáy là $7$, không thỏa mãn bất đẳng thức tam giác ($2+2 < 7$). Nếu cạnh bên là $7$ thì cạnh đáy là $2$, thỏa mãn ($7+7 > 2$). Chu vi là $7 + 7 + 2 = 16\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "bsa2yp",
+   "anchor": "bsa2yp-001-07",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm hai số $x, y$ biết $\\dfrac{x}{2} = \\dfrac{y}{3}$ và $y - x = 5$.",
+   "options": [],
+   "answer": "$x = 10; y = 15$",
+   "solution": "Áp dụng tính chất dãy tỉ số bằng nhau, ta có: $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{y - x}{3 - 2} = \\dfrac{5}{1} = 5$. Suy ra $x = 5 \\cdot 2 = 10$ và $y = 5 \\cdot 3 = 15$. Vậy $x = 10; y = 15$.",
+   "variant": false
+  },
+  {
+   "code": "bsa2yp",
+   "anchor": "bsa2yp-001-08",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm ba số $x, y, z$ biết $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{4}$ và $2x + y - z = -9$.",
+   "options": [],
+   "answer": "$x = -6; y = -9; z = -12$",
+   "solution": "Áp dụng tính chất dãy tỉ số bằng nhau, ta có: $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{4} = \\dfrac{2x + y - z}{2 \\cdot 2 + 3 - 4} = \\dfrac{-9}{3} = -3$. Suy ra $x = -3 \\cdot 2 = -6; y = -3 \\cdot 3 = -9; z = -3 \\cdot 4 = -12$. Vậy $x = -6; y = -9; z = -12$.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Từ tỉ lệ thức $\\dfrac{a}{b} = \\dfrac{c}{d}$ ($a, b, c, d \\neq 0$) ta suy ra",
+   "options": [
+    "$a = \\dfrac{bd}{c}$",
+    "$a = \\dfrac{bc}{d}$",
+    "$a = \\dfrac{b}{c}$",
+    "$a = \\dfrac{d}{c}$"
+   ],
+   "answer": "B",
+   "solution": "Từ tỉ lệ thức $\\dfrac{a}{b} = \\dfrac{c}{d}$, theo tính chất cơ bản của tỉ lệ thức ta có $a \\cdot d = b \\cdot c$. Suy ra $a = \\dfrac{b \\cdot c}{d}$.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/proportions",
+   "skill": "Tính chất dãy tỉ số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $u,v,u+v,u-v$ khác $0$ và $\\dfrac{m}{v}=\\dfrac{n}{u}$. Đẳng thức nào sau đây luôn đúng?",
+   "options": [
+    "$\\dfrac{m}{v} = \\dfrac{n}{u} = \\dfrac{m+n}{v+u}$",
+    "$\\dfrac{m}{v} = \\dfrac{n}{u} = \\dfrac{m+n}{v-u}$",
+    "$\\dfrac{m}{v} = \\dfrac{n}{u} = \\dfrac{m-n}{v+u}$",
+    "$\\dfrac{m}{v}=\\dfrac{n}{u}=\\dfrac{m+n}{2(v+u)}$"
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất của dãy tỉ số bằng nhau, nếu $\\dfrac{m}{v} = \\dfrac{n}{u}$ thì $\\dfrac{m}{v} = \\dfrac{n}{u} = \\dfrac{m+n}{v+u} = \\dfrac{m-n}{v-u}$. Vậy phương án A đúng.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tỉ lệ thức $\\dfrac{x}{2} = \\dfrac{y}{3}$ còn được viết dưới dạng",
+   "options": [
+    "$x \\cdot 2 = y : 3$",
+    "$x : 3 = y : 2$",
+    "$x : 2 = y : 3$",
+    "$x : 2 = y \\cdot 3$"
+   ],
+   "answer": "C",
+   "solution": "Tỉ lệ thức $\\dfrac{a}{b} = \\dfrac{c}{d}$ có thể viết dưới dạng $a : b = c : d$. Do đó $\\dfrac{x}{2} = \\dfrac{y}{3}$ viết là $x : 2 = y : 3$.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các biểu thức sau, biểu thức số là",
+   "options": [
+    "$28 : 4^3 - 1$",
+    "$2 + x - y$",
+    "$-38 + t^3$",
+    "$-2 + z - y^2$"
+   ],
+   "answer": "A",
+   "solution": "Biểu thức số là biểu thức chỉ chứa các số và các phép tính. Biểu thức $28 : 4^3 - 1$ chỉ chứa số và phép tính, nên là biểu thức số.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu $1 \\cdot 16 = 2 \\cdot 8$ thì ta có tỉ lệ thức",
+   "options": [
+    "$\\dfrac{1}{16} = \\dfrac{2}{8}$",
+    "$\\dfrac{1}{16} = \\dfrac{8}{2}$",
+    "$\\dfrac{1}{2} = \\dfrac{16}{8}$",
+    "$\\dfrac{1}{8} = \\dfrac{2}{16}$"
+   ],
+   "answer": "D",
+   "solution": "Từ đẳng thức $1 \\cdot 16 = 2 \\cdot 8$, ta có thể lập được tỉ lệ thức $\\dfrac{1}{8} = \\dfrac{2}{16}$ (vì $1 \\cdot 16 = 8 \\cdot 2$).",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Biểu thức đại số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Các biến của biểu thức đại số $3ab$ là",
+   "options": [
+    "$a, c$",
+    "$a, b$",
+    "$a, f$",
+    "$a, t$"
+   ],
+   "answer": "B",
+   "solution": "Biểu thức đại số $3ab$ có các biến là $a$ và $b$.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các đa thức sau, đa thức một biến là",
+   "options": [
+    "$-10 + y - z$",
+    "$12 + y^2$",
+    "$-3 + z^2 - y^2$",
+    "$-2 + t + z^5$"
+   ],
+   "answer": "B",
+   "solution": "Đa thức một biến là đa thức chỉ chứa một loại biến. Biểu thức $12 + y^2$ chỉ chứa biến $y$ nên là đa thức một biến.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đơn thức $-0,5x$ có hệ số là",
+   "options": [
+    "$5$",
+    "$x$",
+    "$-0,5$",
+    "$-x$"
+   ],
+   "answer": "C",
+   "solution": "Đơn thức $-0,5x$ có hệ số là $-0,5$ và phần biến là $x$.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "$x = -2$ là nghiệm của đa thức $A(x)$ nếu",
+   "options": [
+    "$A(-2) = 3$",
+    "$A(-2) = -3$",
+    "$A(-2) = 0$",
+    "$A(-2) = 4$"
+   ],
+   "answer": "C",
+   "solution": "Giá trị $x = a$ là nghiệm của đa thức $A(x)$ nếu $A(a) = 0$. Vậy $x = -2$ là nghiệm của $A(x)$ nếu $A(-2) = 0$.",
+   "variant": false
+  },
+  {
+   "code": "cthfri",
+   "anchor": "cthfri-002-02",
+   "type": "mc",
+   "title": "12",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điền vào chỗ trống (…) để được một khẳng định đúng: “Trong một tam giác, độ dài một cạnh bất kì luôn nhỏ hơn ….. độ dài hai cạnh còn lại.”",
+   "options": [
+    "hiệu.",
+    "tích.",
+    "thương.",
+    "tổng."
+   ],
+   "answer": "D",
+   "solution": "Theo bất đẳng thức tam giác, trong một tam giác, độ dài một cạnh bất kì luôn nhỏ hơn tổng độ dài hai cạnh còn lại.",
+   "variant": false
+  },
+  {
+   "code": "imcusa",
+   "anchor": "imcusa-005-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Nhận biết số vô tỉ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số sau, số nào là số vô tỉ?",
+   "options": [
+    "$\\sqrt{2}$",
+    "$\\sqrt{1}$",
+    "$(\\sqrt{3})^2$",
+    "$2,(09)$"
+   ],
+   "answer": "A",
+   "solution": "Số $\\sqrt{2}$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "jn3day",
+   "anchor": "jn3day-004-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Tìm số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số $-\\dfrac{6}{7}$ là",
+   "options": [
+    "$\\dfrac{7}{-6}$",
+    "$-\\dfrac{7}{6}$",
+    "$\\dfrac{6}{7}$",
+    "$\\dfrac{7}{6}$"
+   ],
+   "answer": "C",
+   "solution": "Số đối của số $-\\dfrac{6}{7}$ là $\\dfrac{6}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "lgqata",
+   "anchor": "lgqata-001-16",
+   "type": "tl",
+   "title": "Bài 1e",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Tính toán lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính: $\\dfrac{3^2 \\cdot 3^9}{3^{10}}$",
+   "options": [],
+   "answer": "3",
+   "solution": "Ta có $\\dfrac{3^2 \\cdot 3^9}{3^{10}} = \\dfrac{3^{11}}{3^{10}} = 3^{11-10} = 3^1 = 3$.",
+   "variant": false
+  },
+  {
+   "code": "lgqata",
+   "anchor": "lgqata-001-17",
+   "type": "tl",
+   "title": "Bài 1g",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Tính toán căn bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính: $-\\sqrt{49} + 5\\sqrt{9}$",
+   "options": [],
+   "answer": "8",
+   "solution": "Ta có $-\\sqrt{49} + 5\\sqrt{9} = -7 + 5 \\cdot 3 = -7 + 15 = 8$.",
+   "variant": false
+  },
+  {
+   "code": "svmtcn",
+   "anchor": "svmtcn-002-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả của phép tính $\\dfrac{-1}{3} + \\dfrac{4}{3} : 2$ bằng:",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{-1}{2}$",
+    "$\\dfrac{-5}{6}$",
+    "$\\dfrac{1}{3}$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $\\dfrac{-1}{3} + \\dfrac{4}{3} : 2 = \\dfrac{-1}{3} + \\dfrac{4}{3} \\cdot \\dfrac{1}{2} = \\dfrac{-1}{3} + \\dfrac{2}{3} = \\dfrac{1}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "ug3b63",
+   "anchor": "ug3b63-019-02",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Lũy thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của $\\left(\\dfrac{3}{5}\\right)^3$ bằng",
+   "options": [
+    "$\\dfrac{9}{15}$",
+    "$\\dfrac{27}{125}$",
+    "$\\dfrac{-9}{15}$",
+    "$\\dfrac{-27}{125}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\left(\\dfrac{3}{5}\\right)^3 = \\dfrac{3^3}{5^3} = \\dfrac{27}{125}$.",
+   "variant": false
+  },
+  {
+   "code": "vkplpu",
+   "anchor": "vkplpu-003-13",
+   "type": "tl",
+   "title": "Câu 1a",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x biết: $\\frac{x}{8} = \\frac{25}{4}$",
+   "options": [],
+   "answer": "x = 50",
+   "solution": "Ta có $\\frac{x}{8} = \\frac{25}{4} \\implies x = \\frac{25 \\cdot 8}{4} = 50$. Vậy $x = 50$.",
+   "variant": false
+  },
+  {
+   "code": "xqyc7p",
+   "anchor": "xqyc7p-006-03",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Căn bậc hai số học của 196 bằng:",
+   "options": [
+    "14",
+    "16",
+    "98",
+    "-98"
+   ],
+   "answer": "A",
+   "solution": "Căn bậc hai số học của 196 là $\\sqrt{196} = 14$.",
+   "variant": false
+  },
+  {
+   "code": "3aejjn",
+   "anchor": "3aejjn-006-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Nhận biết đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các biểu thức sau, biểu thức nào là đơn thức?",
+   "options": [
+    "$2+x^2y$",
+    "$-\\dfrac{1}{5}x^4y^5$",
+    "$\\dfrac{x+y^3}{3y}$",
+    "$-\\dfrac{3}{4}x^3y+7x$"
+   ],
+   "answer": "B",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến. Biểu thức $-\\dfrac{1}{5}x^4y^5$ là đơn thức.",
+   "variant": false
+  },
+  {
+   "code": "3aejjn",
+   "anchor": "3aejjn-006-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g8/squares-identities",
+   "skill": "Hằng đẳng thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây đúng?",
+   "options": [
+    "$(A+B)^2 = A^2+2AB+B^2$",
+    "$(A+B)^2 = A^2+AB+B^2$",
+    "$(A+B)^2 = A^2+B^2$",
+    "$(A+B)^2 = A^2+2B^2$"
+   ],
+   "answer": "A",
+   "solution": "Theo hằng đẳng thức bình phương của một tổng, ta có $(A+B)^2 = A^2+2AB+B^2$.",
+   "variant": false
+  },
+  {
+   "code": "ijiu4g",
+   "anchor": "ijiu4g-007-26",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điều kiện xác định của phân thức $\\dfrac{2x+1}{x-3}$ là",
+   "options": [
+    "$x \\neq 3$",
+    "$x \\neq -3$",
+    "$x = -3$",
+    "$x = 3$"
+   ],
+   "answer": "A",
+   "solution": "Phân thức xác định khi $x-3 \\neq 0 \\Leftrightarrow x \\neq 3$.",
+   "variant": false
+  },
+  {
+   "code": "jdr7ck",
+   "anchor": "jdr7ck-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân thức $\\dfrac{4}{x+3}$ có giá trị bằng 1 khi $x$ bằng:",
+   "options": [
+    "5",
+    "-1",
+    "-5",
+    "1"
+   ],
+   "answer": "D",
+   "solution": "$\\dfrac{4}{x+3} = 1 \\Leftrightarrow 4 = x+3 \\Leftrightarrow x = 1$.",
+   "variant": false
+  },
+  {
+   "code": "tichai",
+   "anchor": "tichai-001-06",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $4x^2 - x(4x+3) = 6$.",
+   "options": [],
+   "answer": "x = -2",
+   "solution": "Ta có: $4x^2 - 4x^2 - 3x = 6 \\Rightarrow -3x = 6 \\Rightarrow x = -2$.",
+   "variant": false
+  },
+  {
+   "code": "wodobj",
+   "anchor": "wodobj-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả rút gọn phân thức $\\dfrac{(x-4)(x+4)}{x-4}$ là",
+   "options": [
+    "$x-4$",
+    "$x+4$",
+    "$\\dfrac{x+4}{x-4}$",
+    "$x^2-4$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\dfrac{(x-4)(x+4)}{x-4} = x+4$ (với $x \\neq 4$).",
+   "variant": false
+  },
+  {
+   "code": "wodobj",
+   "anchor": "wodobj-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Rút gọn phân thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả rút gọn phân thức $\\dfrac{(x-1)^2}{x-1}$ là",
+   "options": [
+    "$\\dfrac{x-1}{2}$",
+    "$x-1$",
+    "$\\dfrac{x-1}{x-1}$",
+    "$\\dfrac{2}{x-1}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có: $\\dfrac{(x-1)^2}{x-1} = x-1$ (với $x \\neq 1$).",
+   "variant": false
+  },
+  {
+   "code": "wodobj",
+   "anchor": "wodobj-001-25",
+   "type": "mc",
+   "title": "Câu 25",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điều kiện xác định của phân thức $\\dfrac{3x+6}{x^2-9}$ là",
+   "options": [
+    "$x \\neq 3$ và $x \\neq -3$",
+    "$x \\neq 3$",
+    "$x \\neq -9$ và $x \\neq 9$",
+    "$x \\neq 9$"
+   ],
+   "answer": "A",
+   "solution": "Điều kiện là mẫu thức khác 0: $x^2-9 \\neq 0 \\Rightarrow x^2 \\neq 9 \\Rightarrow x \\neq \\pm 3$.",
+   "variant": false
+  },
+  {
+   "code": "x6zx7z",
+   "anchor": "x6zx7z-007-16",
+   "type": "tl",
+   "title": "Bài 3c",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $8x-9=5+2x$",
+   "options": [],
+   "answer": "7/3",
+   "solution": "Ta có: $8x-9=5+2x \\Leftrightarrow 8x-2x=5+9 \\Leftrightarrow 6x=14 \\Leftrightarrow x=\\dfrac{14}{6} \\Leftrightarrow x=\\dfrac{7}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "x6zx7z",
+   "anchor": "x6zx7z-007-17",
+   "type": "tl",
+   "title": "Bài 3d",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $x$, biết: $(x+5)^2-(x-5)^2=40$",
+   "options": [],
+   "answer": "2",
+   "solution": "Ta có: $(x+5)^2-(x-5)^2=40 \\Leftrightarrow (x^2+10x+25) - (x^2-10x+25) = 40 \\Leftrightarrow x^2+10x+25-x^2+10x-25=40 \\Leftrightarrow 20x=40 \\Leftrightarrow x=2$.",
+   "variant": false
+  },
+  {
+   "code": "xvfate",
+   "anchor": "xvfate-004-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điều kiện xác định của phân thức $\\dfrac{3-x}{x-2}$ là",
+   "options": [
+    "$x=2$",
+    "$x=3$",
+    "$x \\neq 2$",
+    "$x \\neq 3$"
+   ],
+   "answer": "C",
+   "solution": "Phân thức xác định khi mẫu thức khác 0, tức là $x-2 \\neq 0 \\Leftrightarrow x \\neq 2$.",
+   "variant": false
+  },
+  {
+   "code": "yvz7le",
+   "anchor": "yvz7le-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình $x-5=7-2x$ có nghiệm là:",
+   "options": [
+    "x=2",
+    "x=3",
+    "x=4",
+    "x=5"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $x-5=7-2x \\Leftrightarrow x+2x=7+5 \\Leftrightarrow 3x=12 \\Leftrightarrow x=4$.",
+   "variant": false
+  },
+  {
+   "code": "wqkeuf",
+   "anchor": "wqkeuf-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Điều kiện xác định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm điều kiện để biểu thức $\\dfrac{1}{\\sqrt{3-x}}$ có nghĩa.",
+   "options": [
+    "$x < 3$",
+    "$x \\le 3$",
+    "$x \\ge 3$",
+    "$x > 3$"
+   ],
+   "answer": "A",
+   "solution": "Biểu thức $\\dfrac{1}{\\sqrt{3-x}}$ có nghĩa khi $3-x > 0 \\Leftrightarrow x < 3$.",
    "variant": false
   }
  ]
