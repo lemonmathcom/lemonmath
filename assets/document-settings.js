@@ -318,6 +318,31 @@
     return qrCache.get(url);
   }
 
+  // The QR code as SVG squares (1 unit = 1 module, 2 modules of quiet zone). The printed footer is a picture in the
+  // page margin: a PNG inside it was left out by Chrome when printing (20/12/2026), squares always print.
+  const qrPathCache = new Map();
+  function footerQrPath(url) {
+    if (!qrPathCache.has(url)) {
+      const request = import(new URL('question-bank-qr.js', source).href).then(({ default: qr }) => {
+        const { modules } = qr.create(url, { errorCorrectionLevel: 'M' });
+        const n = modules.size, d = [];
+        for (let r = 0; r < n; r++) {
+          for (let c = 0; c < n; c++) {
+            if (!modules.get(r, c)) continue;
+            let w = 1;
+            while (c + w < n && modules.get(r, c + w)) w++;
+            d.push(`M${c + 2} ${r + 2}h${w}v1h-${w}z`);
+            c += w - 1;
+          }
+        }
+        return { d: d.join(''), size: n + 4 };
+      });
+      qrPathCache.set(url, request);
+      request.catch(() => qrPathCache.delete(url));
+    }
+    return qrPathCache.get(url);
+  }
+
   function footerElement(info, index, count, code, width = 188) {
     const foot = document.createElement('div');
     foot.className = 'lm-doc-footer';
@@ -351,7 +376,7 @@
   async function nativeFooter(info, foot) {
     markSvg ||= fetch(info.logo).then((response) => response.ok ? response.text() : '').catch(() => '');
     const mark = (await markSvg).replace('<svg ', '<svg x="0" y="3.5" width="9" height="9" ');
-    const qr = foot.querySelector('.lm-doc-footer-qr img')?.src;
+    const qr = await footerQrPath(info.url).catch(() => null);
     const xml = (text) => text.replace(/[<&>"]/g, (character) => ({ '<': '&lt;', '&': '&amp;', '>': '&gt;', '"': '&quot;' })[character]);
     const { fontFamily, fontSize } = getComputedStyle(foot.querySelector('.lm-doc-footer-main strong'));
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="16mm" viewBox="0 0 188 16">
@@ -359,7 +384,7 @@
       <g fill="#555" font-family="Arial, sans-serif" font-size="2.82">
         <text x="11" y="4.8"><tspan fill="#202124" font-family="${xml(fontFamily)}" font-size="${parseFloat(fontSize) * 25.4 / 96}" font-weight="bold">lemonmath.com</tspan><tspan> · ${xml(info.prompt)}</tspan><tspan fill="#125631" font-weight="bold">${xml(info.label)}</tspan></text>
         <text x="11" y="8.3">${xml(info.note)}</text>
-      </g>${qr ? `<image x="173" y=".5" width="15" height="15" href="${qr}"/>` : ''}</svg>`;
+      </g>${qr ? `<g transform="translate(173 .5) scale(${(15 / qr.size).toFixed(5)})"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/><path d="${qr.d}"/></g>` : ''}</svg>`;
     const asset = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
     const style = document.createElement('style');
     const pageLabel = info.language === 'vi' ? 'Trang' : 'Page';

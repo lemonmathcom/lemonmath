@@ -316,12 +316,24 @@ def stamp_docx(data, url, lang='vi', source=''):
         # the footer of the document (school, author, page numbers) stays; only an older Lemonmath line is replaced,
         # and the name written on it ("Trường THCS … · Tải miễn phí tại lemonmath.com · Trang") becomes the source line
         credit = source
-        for p in list(hf._element.iter(qn('w:p'))):
-            text = ''.join(x.text or '' for x in p.iter(qn('w:t')))
-            if 'lemonmath' in text.lower() and p.getparent() is not None:
-                left = re.split(r'\s*·?\s*(?:Tải miễn phí tại\s*)?lemonmath\.com', text, flags=re.I)[0].strip(' ·')
-                credit = credit or left
-                p.getparent().remove(p)
+        paras = list(hf._element.iter(qn('w:p')))
+        texts = [''.join(x.text or '' for x in p.iter(qn('w:t'))) for p in paras]
+        ours = [i for i, t in enumerate(texts) if 'lemonmath' in t.lower()]
+        for i in ours:
+            left = re.split(r'\s*·?\s*(?:Tải miễn phí tại\s*)?lemonmath\.com', texts[i], flags=re.I)[0].strip(' ·')
+            credit = credit or left
+        rest = ' '.join(t for i, t in enumerate(texts) if i not in ours)
+        if ours and not re.sub(r'[\d\s/|·.-]|Trang|Page|PAGE|NUMPAGES', '', rest):
+            # nothing but an older Lemonmath footer (logo, page number, a small QR code): replaced as a whole
+            for child in list(hf._element):
+                hf._element.remove(child)
+        else:
+            for i in ours:
+                p = paras[i]
+                while p.getparent() is not None and p.getparent().tag == qn('w:txbxContent'):
+                    p = p.getparent()
+                if p.getparent() is not None:
+                    p.getparent().remove(p)
         table = hf.add_table(rows=1, cols=2, width=width)
         table.alignment = WD_TABLE_ALIGNMENT.CENTER
         tbl_pr = table._tbl.tblPr
