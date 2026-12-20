@@ -15,13 +15,13 @@ young: true
 📦 3
 :::
 
-Mỗi thùng có $100$ bút. Đếm từng thùng được $100,200,300$ bút.
+Mỗi thùng có $100$ chiếc bút. Em chỉ vào từng thùng và đếm thêm một trăm mỗi lần. Số bút lần lượt là $100,200,300$.
 
-Số tròn chục tận cùng là $0$. Số tròn trăm tận cùng là hai chữ số $0$.
+Em nhìn các chữ số cuối nhé. Số tròn chục tận cùng bằng $0$, còn số tròn trăm tận cùng bằng hai chữ số $0$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Từ vạch này sang vạch tiếp theo, số tăng thêm bao nhiêu? Các số trên tia số có cùng chữ số tận cùng nào?
 
 :::graph Trên tia số: các số tròn chục từ 0 đến 100
 alt: Tia số từ 0 đến 100, đánh dấu các số tròn chục 0, 10, 20, ..., 100
@@ -59,7 +59,7 @@ $3$ trăm là $300$. Đọc là ba trăm.
 $80$ bằng mấy chục?
 
 ::hint
-Đếm số chữ số không ở cuối.
+Chữ số ngay bên trái hàng đơn vị cho em biết có mấy chục.
 
 ::solution
 $8$ chục là $80$. Đọc là tám mươi.
@@ -69,7 +69,7 @@ $8$ chục là $80$. Đọc là tám mươi.
 Viết số gồm $1$ trăm.
 
 ::hint
-Đếm số chữ số không ở cuối.
+Viết một ở hàng trăm. Hai hàng còn lại em điền gì?
 
 ::solution
 $1$ trăm là $100$. Đọc là một trăm.
@@ -81,7 +81,7 @@ $1$ trăm là $100$. Đọc là một trăm.
 $60$ bằng mấy chục?
 
 ::hint
-Đếm số chữ số không ở cuối.
+Đếm thêm từng chục đến sáu mươi. Em đã đếm được mấy chục?
 
 ::solution
 $6$ chục là $60$. Đọc là sáu mươi.
@@ -91,7 +91,7 @@ $6$ chục là $60$. Đọc là sáu mươi.
 Viết số gồm $9$ trăm.
 
 ::hint
-Đếm số chữ số không ở cuối.
+Viết chín ở hàng trăm. Một số tròn trăm kết thúc bằng mấy chữ số không?
 
 ::solution
 $9$ trăm là $900$. Đọc là chín trăm.
@@ -99,8 +99,8 @@ $9$ trăm là $900$. Đọc là chín trăm.
 
 ## Tóm tắt
 
-- Số tròn chục tận cùng là $0$.
-- Số tròn trăm tận cùng là hai chữ số $0$.
+- Chữ số hàng đơn vị của số tròn chục là $0$.
+- Số tròn trăm có hai chữ số cuối đều là $0$.
 
 ## Em tự kiểm tra
 
@@ -137,7 +137,7 @@ $200+100=300$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Viết $100$ lên mỗi thẻ.
-2. Rút vài thẻ rồi đọc tổng.
-3. Chơi lại với thẻ $10$.
+1. Cùng con viết $100$ lên mỗi tấm thẻ.
+2. Con rút vài thẻ, đếm theo trăm rồi đọc tổng.
+3. Đổi sang thẻ ghi $10$ và chơi lại bằng cách đếm theo chục.
 :::

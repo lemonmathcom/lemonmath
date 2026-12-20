@@ -15,13 +15,13 @@ young: true
 ✏️ 10
 :::
 
-Gộp $10$ bút thành một bó. Gộp $10$ bó thành một hộp trăm.
+Đếm từng chiếc bút dễ nhầm lắm. Em thử bó $10$ chiếc lại, rồi xếp $10$ bó vào một hộp. Vậy là hộp có một trăm chiếc bút.
 
-Mười đơn vị thành một chục. Mười chục thành một trăm. Mười trăm thành một nghìn.
+Mười đơn vị gộp thành một chục, mười chục gộp thành một trăm. Cứ thế, mười trăm gộp thành một nghìn.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Nhìn từ trái sang phải, em cần mấy khối như khối trước để ghép thành khối kế tiếp?
 
 ![Bốn khối đếm lần lượt biểu diễn 1, 10, 100 và 1 000](/assets/img/g2/g2-ones-tens-hundreds-thousands-01.svg)
 
@@ -43,7 +43,7 @@ Mười chục là một trăm. $100$.
 Mười trăm bằng mấy nghìn?
 
 ::hint
-Gộp từng nhóm mười, rồi đếm số nhóm.
+Hãy hình dung mười hộp, mỗi hộp một trăm chiếc bút. Tất cả có mấy nghìn chiếc?
 
 ::solution
 Mười trăm là một nghìn. $1000$.
@@ -53,7 +53,7 @@ Mười trăm là một nghìn. $1000$.
 Viết số gồm $5$ chục.
 
 ::hint
-Gộp từng nhóm mười, rồi đếm số nhóm.
+Em viết số chục trước. Không có đơn vị lẻ thì em viết gì ở hàng đơn vị?
 
 ::solution
 $5$ chục là $50$. Đọc là năm mươi.
@@ -65,7 +65,7 @@ $5$ chục là $50$. Đọc là năm mươi.
 $200$ bằng mấy trăm?
 
 ::hint
-Gộp từng nhóm mười, rồi đếm số nhóm.
+Mỗi hộp có một trăm chiếc bút. Em cần mấy hộp để có đủ số bút đã cho?
 
 ::solution
 $2$ trăm là $200$. Đọc là hai trăm.
@@ -75,7 +75,7 @@ $2$ trăm là $200$. Đọc là hai trăm.
 Viết số gồm $6$ trăm.
 
 ::hint
-Gộp từng nhóm mười, rồi đếm số nhóm.
+Viết chữ số hàng trăm trước. Hàng chục và hàng đơn vị đều trống thì em điền gì?
 
 ::solution
 $6$ trăm là $600$. Đọc là sáu trăm.
@@ -83,9 +83,9 @@ $6$ trăm là $600$. Đọc là sáu trăm.
 
 ## Tóm tắt
 
-- Mười đơn vị thành một chục.
-- Mười chục thành một trăm.
-- Mười trăm thành một nghìn.
+- Gộp mười đơn vị, em được một chục.
+- Gộp mười chục, em được một trăm.
+- Gộp mười trăm, em được một nghìn.
 
 ## Em tự kiểm tra
 
@@ -122,7 +122,7 @@ $10\times 10=100$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Vẽ mười chấm rồi khoanh lại.
-2. Con vẽ đủ mười vòng như thế.
-3. Đếm chấm theo chục.
+1. Cùng con vẽ mười chấm rồi khoanh cả nhóm lại.
+2. Con vẽ thêm cho đủ mười vòng, mỗi vòng có mười chấm.
+3. Chỉ vào từng vòng và đếm số chấm theo chục.
 :::

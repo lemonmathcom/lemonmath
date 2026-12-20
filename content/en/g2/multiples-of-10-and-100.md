@@ -15,13 +15,13 @@ young: true
 📦 3
 :::
 
-Each box has $100$ pencils. Count the boxes to get $100,200,300$ pencils.
+Each box holds $100$ pencils. Point to one box at a time and count in hundreds to get $100,200,300$ pencils.
 
-Whole tens end in $0$. Whole hundreds end in two zeros.
+Look at the last digits. A multiple of ten ends in $0$. A multiple of a hundred ends in two zeros.
 
 ## Look closely 1
 
-What do you notice?
+How far apart are neighbouring marks? What is the last digit of every number shown?
 
 :::graph On the number line: the multiples of 10 from 0 to 100
 alt: A number line from 0 to 100 with the multiples of 10 marked: 0, 10, 20, ..., 100
@@ -59,7 +59,7 @@ $3$ hundreds make $300$. Read it as three hundred.
 $80$ is how many tens?
 
 ::hint
-Count zeros at the end.
+Which digit tells you the number of tens?
 
 ::solution
 $8$ tens make $80$. Read it as eighty.
@@ -69,7 +69,7 @@ $8$ tens make $80$. Read it as eighty.
 Write the number for $1$ hundred.
 
 ::hint
-Count zeros at the end.
+Start with one in the hundreds place. What goes in the other places?
 
 ::solution
 $1$ hundred makes $100$. Read it as one hundred.
@@ -81,7 +81,7 @@ $1$ hundred makes $100$. Read it as one hundred.
 $60$ is how many tens?
 
 ::hint
-Count zeros at the end.
+Count by tens up to sixty. How many tens did you count?
 
 ::solution
 $6$ tens make $60$. Read it as sixty.
@@ -91,7 +91,7 @@ $6$ tens make $60$. Read it as sixty.
 Write the number for $9$ hundreds.
 
 ::hint
-Count zeros at the end.
+Start with nine hundreds. How many zeros belong at the end?
 
 ::solution
 $9$ hundreds make $900$. Read it as nine hundred.
@@ -99,8 +99,8 @@ $9$ hundreds make $900$. Read it as nine hundred.
 
 ## Summary
 
-- Whole tens end in $0$.
-- Whole hundreds end in two zeros.
+- A multiple of ten ends in $0$.
+- A multiple of a hundred ends in two zeros.
 
 ## Check yourself
 
@@ -137,7 +137,7 @@ $200+100=300$.
 ## Play with your family
 
 :::game
-1. Label cards $100$.
-2. Draw a few and say the total.
-3. Repeat with $10$ cards.
+1. Write $100$ on each card together.
+2. Draw a few cards and count in hundreds to find the total.
+3. Play again with cards marked $10$ and count in tens.
 :::

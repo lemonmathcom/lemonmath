@@ -16,13 +16,13 @@ young: true
 📦 3
 :::
 
-Mỗi thùng có $100$ quyển. So $2$ thùng và $3$ thùng. Ta thấy $200<300$.
+Mỗi thùng sách có $100$ quyển. Muốn biết bên nào nhiều sách hơn, em chỉ cần so $2$ thùng với $3$ thùng. Vậy $200<300$.
 
-Đếm cùng đơn vị rồi so. Ví dụ $4$ chục lớn hơn $3$ chục nên $40>30$.
+Em cũng có thể đếm theo chục rồi so sánh. Chẳng hạn, $4$ chục lớn hơn $3$ chục nên $40>30$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Trên tia số, số ở bên phải lớn hơn hay bé hơn số ở bên trái?
 
 :::graph Trên tia số: 70 đứng bên phải 30 nên 70 lớn hơn 30
 alt: Tia số từ 0 đến 100, đánh dấu các điểm 0, 30, 70 và 100; điểm 70 nằm bên phải điểm 30
@@ -53,7 +53,7 @@ So hàng trăm. $300>200$.
 $200\ \square\ 60$
 
 ::hint
-Đổi về cùng đơn vị trước khi so.
+Em đổi số trăm thành chục rồi so xem bên nào có nhiều chục hơn.
 
 ::solution
 So hàng trăm. $200>60$.
@@ -63,7 +63,7 @@ So hàng trăm. $200>60$.
 $90\ \square\ 90$
 
 ::hint
-Đổi về cùng đơn vị trước khi so.
+Hai bên có cùng số chục không? Em chọn dấu nào cho phù hợp?
 
 ::solution
 Mọi hàng đều bằng nhau. $90=90$.
@@ -75,7 +75,7 @@ Mọi hàng đều bằng nhau. $90=90$.
 $300\ \square\ 600$
 
 ::hint
-Đổi về cùng đơn vị trước khi so.
+Cả hai số đều tròn trăm. Em so số trăm của mỗi bên nhé.
 
 ::solution
 So hàng trăm. $300<600$.
@@ -85,7 +85,7 @@ So hàng trăm. $300<600$.
 Xếp từ bé đến lớn. $800,70,500$
 
 ::hint
-Đổi về cùng đơn vị trước khi so.
+Tìm số có hai chữ số trước, rồi so số trăm của hai số còn lại.
 
 ::solution
 So từ hàng lớn nhất. $70<500<800$.
@@ -93,8 +93,8 @@ So từ hàng lớn nhất. $70<500<800$.
 
 ## Tóm tắt
 
-- Đếm cùng đơn vị rồi so.
-- Ví dụ $4$ chục lớn hơn $3$ chục nên $40>30$.
+- Cùng đếm theo chục hoặc cùng đếm theo trăm rồi so sánh.
+- Vì $4$ chục nhiều hơn $3$ chục nên $40>30$.
 
 ## Em tự kiểm tra
 
@@ -131,7 +131,7 @@ $300-100=200$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Dùng thẻ ghi số tròn chục và tròn trăm.
-2. Mỗi người rút một thẻ.
-3. Con giải thích thẻ nào lớn hơn.
+1. Cùng con làm thẻ ghi các số tròn chục và tròn trăm.
+2. Mỗi người rút một thẻ rồi đặt hai thẻ cạnh nhau.
+3. Con chỉ thẻ có số lớn hơn và giải thích cách so sánh.
 :::
