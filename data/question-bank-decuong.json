@@ -3655,6 +3655,14 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "412edecfe35adc546bc0b62c295d165990384d71"
+  },
+  "7jjpwc": {
+   "grade": 7,
+   "title": "Đề kiểm tra giữa học kì I môn Toán 7 năm học 2025–2026 – Trường THCS Kép",
+   "source": "Trường THCS Kép",
+   "year": "2025-2026",
+   "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-07/7jjpwc/de-goc.pdf",
+   "sha1": "d1b57a6829d0635d750c82e8688dcd5b229b1fb6"
   }
  },
  "questions": [
@@ -49698,6 +49706,153 @@
    "answer": "C",
    "solution": "Con xúc xắc có 6 mặt chấm từ 1 đến 6 nên không gian mẫu là $\\{1;2;3;4;5;6\\}$.",
    "lesson": "g9/random-experiments-sample-space",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jjpwc",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả phép tính $\\frac37+\\frac47$ là:",
+   "options": [
+    "$\\frac7{14}$",
+    "$\\frac7{49}$",
+    "$1$",
+    "$\\frac{11}{35}$"
+   ],
+   "answer": "C",
+   "solution": "$\\frac37+\\frac47=\\frac{3+4}{7}=\\frac77=1$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jjpwc",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac95:\\left(-\\frac34\\right)$ là:",
+   "options": [
+    "$\\frac{-12}{5}$",
+    "$\\frac34$",
+    "$\\frac{12}{5}$",
+    "$\\frac{2}{15}$"
+   ],
+   "answer": "A",
+   "solution": "$\\frac95:\\left(-\\frac34\\right)=\\frac95\\cdot\\left(-\\frac43\\right)=\\frac{-36}{15}=-\\frac{12}{5}$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jjpwc",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Cho số hữu tỉ $x$. Chọn khẳng định đúng?",
+   "options": [
+    "$x^m\\cdot x^n=x^{m\\cdot n}$.",
+    "$x^n=x+x+x+\\ldots+x\\quad(n\\in\\mathbb N,n>1)$.",
+    "$x^m:x^n=x^{m-n}\\quad(x\\ne0;m\\ge n)$.",
+    "$(x^m)^n=x^{m+n}$."
+   ],
+   "answer": "C",
+   "solution": "Quy tắc chia hai lũy thừa cùng cơ số: $x^m:x^n=x^{m-n}$, với $x\\ne0$ và $m\\ge n$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jjpwc",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Khẳng định đúng trong các khẳng định sau là",
+   "options": [
+    "Mọi số hữu tỉ đều lớn hơn $0$.",
+    "Mọi số hữu tỉ đều nhỏ hơn $0$.",
+    "Chỉ có số hữu tỉ dương là lớn hơn $0$.",
+    "Số $0$ không phải là số hữu tỉ."
+   ],
+   "answer": "C",
+   "solution": "Số hữu tỉ dương là số hữu tỉ lớn hơn $0$. Số hữu tỉ âm nhỏ hơn $0$ và $0$ cũng là số hữu tỉ.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jjpwc",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\left(-\\frac34\\right)^8\\cdot\\left(-\\frac34\\right)^2$ là",
+   "options": [
+    "$\\left(-\\frac34\\right)^6$",
+    "$\\left(-\\frac34\\right)^{10}$",
+    "$\\left(-\\frac34\\right)^4$",
+    "$\\left(-\\frac34\\right)^{16}$"
+   ],
+   "answer": "B",
+   "solution": "Áp dụng quy tắc nhân hai lũy thừa cùng cơ số: $\\left(-\\frac34\\right)^8\\cdot\\left(-\\frac34\\right)^2=\\left(-\\frac34\\right)^{8+2}=\\left(-\\frac34\\right)^{10}$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jjpwc",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+   "variant": false,
+   "prompt": "Với $a,b,c$ là ba số hữu tỉ bất kì, nếu $a-b=c$ thì",
+   "options": [
+    "$a=b+c$.",
+    "$a=-b+c$.",
+    "$a=b-c$.",
+    "$a=-b-c$."
+   ],
+   "answer": "A",
+   "solution": "Từ $a-b=c$, cộng $b$ vào hai vế, ta được $a=b+c$.",
+   "lesson": "g7/operations-and-transposition",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "7jjpwc",
+   "type": "mc",
+   "anchor": "cau-13",
+   "title": "Câu 13",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Căn bậc 2 của số không âm $a$ là số $x$ sao cho",
+   "options": [
+    "$x=-a$",
+    "$x^2=a$",
+    "$x^2=\\sqrt a$",
+    "$x=a^2$"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa căn bậc hai, $x$ là căn bậc hai của $a$ khi $x^2=a$.",
+   "lesson": "g7/set-of-real-numbers",
    "levels": [
     "TH"
    ]

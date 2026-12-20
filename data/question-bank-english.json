@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51434,
+  "questionCount": 51441,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -59056,6 +59056,18 @@
     "0b9b184807497fbcb5f808ed": {"source":"ĐỀ KIỂM TRA CUỐI HỌC KỲ I – TRƯỜNG THCS BÍCH HOÀ","en":"END-OF-SEMESTER I TEST – BICH HOA SECONDARY SCHOOL"},
     "51e1eba2e8dd41bb8d6558ac": {"source":"ĐỀ ĐÁNH GIÁ GIỮA HỌC KÌ I NĂM HỌC [[LM0]] - [[LM1]] MÔN TOÁN LỚP [[LM2]] – TRƯỜNG THCS TÂN BÌNH, UBND TP. HẢI DƯƠNG","en":"MID-SEMESTER I ASSESSMENT TEST, SCHOOL YEAR [[LM0]] - [[LM1]], SUBJECT: MATHEMATICS, GRADE [[LM2]] – TAN BINH SECONDARY SCHOOL, HAI DUONG CITY PEOPLE'S COMMITTEE"},
     "4ba442560a90155bb1d2635f": {"source":"ĐỀ KIỂM TRA GIỮA KÌ II MÔN TOÁN [[LM0]] NĂM HỌC [[LM1]] - [[LM2]] – TRƯỜNG THCS QUANG TRUNG","en":"MID-SEMESTER II TEST, SUBJECT: MATHEMATICS [[LM0]], SCHOOL YEAR [[LM1]] - [[LM2]] – QUANG TRUNG SECONDARY SCHOOL"},
-    "00514228900cd2a4ecb6a4a7": {"source":"ĐỀ KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC [[LM0]]-[[LM1]] MÔN TOÁN LỚP [[LM2]] – TRƯỜNG THCS HUỲNH THÚC KHÁNG","en":"MID-SEMESTER I TEST, SCHOOL YEAR [[LM0]]-[[LM1]], SUBJECT: MATHEMATICS, GRADE [[LM2]] – HUYNH THUC KHANG SECONDARY SCHOOL"}
+    "00514228900cd2a4ecb6a4a7": {"source":"ĐỀ KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC [[LM0]]-[[LM1]] MÔN TOÁN LỚP [[LM2]] – TRƯỜNG THCS HUỲNH THÚC KHÁNG","en":"MID-SEMESTER I TEST, SCHOOL YEAR [[LM0]]-[[LM1]], SUBJECT: MATHEMATICS, GRADE [[LM2]] – HUYNH THUC KHANG SECONDARY SCHOOL"},
+    "c3dddd5cc4fdbde3758fc5e9": {"source":"Đề kiểm tra giữa học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Kép","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester I, School Year [[LM1]]–[[LM2]] – Kép Lower Secondary School"},
+    "ff64827e95ceefafff36face": {"source":"[[LM0]]Cho số hữu tỉ [[LM1]]. Chọn khẳng định đúng?[[LM2]]\n","en":"[[LM0]]Let [[LM1]] be a rational number. Which statement is true?[[LM2]]\n"},
+    "4bdb2494e5422906bd6a617f": {"source":"[[LM0]]Quy tắc chia hai lũy thừa cùng cơ số: [[LM1]], với [[LM2]] và [[LM3]].[[LM4]]\n","en":"[[LM0]]The quotient rule for powers with the same base gives [[LM1]], where [[LM2]] and [[LM3]].[[LM4]]\n"},
+    "a0b1232b0171440a8616b8a0": {"source":"[[LM0]]Khẳng định đúng trong các khẳng định sau là[[LM1]]\n","en":"[[LM0]]Which statement is true?[[LM1]]\n"},
+    "000102134c678d919281a45d": {"source":"[[LM0]]Mọi số hữu tỉ đều lớn hơn [[LM1]].[[LM2]]\n","en":"[[LM0]]Every rational number is greater than [[LM1]].[[LM2]]\n"},
+    "fb456e1fb3345771b85442a3": {"source":"[[LM0]]Mọi số hữu tỉ đều nhỏ hơn [[LM1]].[[LM2]]\n","en":"[[LM0]]Every rational number is less than [[LM1]].[[LM2]]\n"},
+    "b4e5bbac8428de287c72a610": {"source":"[[LM0]]Chỉ có số hữu tỉ dương là lớn hơn [[LM1]].[[LM2]]\n","en":"[[LM0]]Only positive rational numbers are greater than [[LM1]].[[LM2]]\n"},
+    "7ceecebcc422708beb17af45": {"source":"[[LM0]]Số hữu tỉ dương là số hữu tỉ lớn hơn [[LM1]]. Số hữu tỉ âm nhỏ hơn [[LM2]] và [[LM3]] cũng là số hữu tỉ.[[LM4]]\n","en":"[[LM0]]Positive rational numbers are greater than [[LM1]]. Negative rational numbers are less than [[LM2]], and [[LM3]] is also rational.[[LM4]]\n"},
+    "5d60624af30f344617fba9ba": {"source":"[[LM0]]Với [[LM1]] là ba số hữu tỉ bất kì, nếu [[LM2]] thì[[LM3]]\n","en":"[[LM0]]For any three rational numbers [[LM1]], if [[LM2]], then[[LM3]]\n"},
+    "dc61403f64a8bf2e43eef73b": {"source":"[[LM0]]Từ [[LM1]], cộng [[LM2]] vào hai vế, ta được [[LM3]].[[LM4]]\n","en":"[[LM0]]Starting with [[LM1]] and adding [[LM2]] to both sides gives [[LM3]].[[LM4]]\n"},
+    "4b80cf04a371cfb639302506": {"source":"[[LM0]]Căn bậc [[LM1]] của số không âm [[LM2]] là số [[LM3]] sao cho[[LM4]]\n","en":"[[LM0]]A root of degree [[LM1]] of a nonnegative number [[LM2]] is a number [[LM3]] such that[[LM4]]\n"},
+    "a0e1a74af67353388599ef19": {"source":"[[LM0]]Theo định nghĩa căn bậc hai, [[LM1]] là căn bậc hai của [[LM2]] khi [[LM3]].[[LM4]]\n","en":"[[LM0]]By definition, [[LM1]] is a square root of [[LM2]] if [[LM3]].[[LM4]]\n"}
   }
 }
