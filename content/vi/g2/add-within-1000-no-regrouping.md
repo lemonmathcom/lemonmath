@@ -16,13 +16,13 @@ young: true
 📦 1
 :::
 
-Mỗi thùng có $100$ bút. Hai thùng thêm một thùng là $300$ bút. Nếu còn $8+5$ bút rời thì sao?
+Mỗi thùng có $100$ chiếc bút. Hai thùng thêm một thùng là $300$ chiếc. Còn $8+5$ chiếc bút rời, em bó được mấy bó mười?
 
-Cộng từ phải sang trái. Đủ mười thì nhớ một sang hàng kế bên. Vậy $208+105=313$.
+Em cộng từ phải sang trái. Cứ đủ mười đơn vị, em bó thành một chục rồi cộng chục ấy vào hàng chục. Vậy $208+105=313$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Em chỉ vào nhóm chấm vừa đủ một chục. Còn mấy chấm nằm ngoài nhóm?
 
 ![8 chấm xanh và 7 chấm vàng được gộp thành một nhóm 10 chấm và 5 chấm lẻ.](/assets/img/lesson-figures/regroup-addition.svg)
 
@@ -44,7 +44,7 @@ Em nhận ra điều gì?
 $231+356=\square$
 
 ::hint
-Cộng từng cột từ phải sang trái. Kiểm tra số nhớ.
+Cộng từ hàng đơn vị đến hàng trăm. Có cột nào cộng lại được từ mười trở lên không?
 
 ::solution
 Đơn vị · $1+6=7$. Chục · $3+5=8$. Trăm · $2+3=5$. $231+356=587$.
@@ -54,7 +54,7 @@ Cộng từng cột từ phải sang trái. Kiểm tra số nhớ.
 $469+215=\square$
 
 ::hint
-Cộng từng cột từ phải sang trái. Kiểm tra số nhớ.
+Chín cộng năm được hơn mười. Em viết chữ số nào và nhớ gì sang hàng chục?
 
 ::solution
 Đơn vị · $9+5=14$. Viết $4$, nhớ $1$. Chục · $6+1+1=8$. Trăm · $4+2=6$. $469+215=684$.
@@ -66,7 +66,7 @@ Cộng từng cột từ phải sang trái. Kiểm tra số nhớ.
 $360+470=\square$
 
 ::hint
-Cộng từng cột từ phải sang trái. Kiểm tra số nhớ.
+Cả hai số đều có hàng đơn vị bằng không. Khi gộp sáu chục với bảy chục, em nhớ sang hàng nào?
 
 ::solution
 Đơn vị · $0+0=0$. Chục · $6+7=13$. Viết $3$, nhớ $1$. Trăm · $3+4+1=8$. $360+470=830$.
@@ -76,7 +76,7 @@ Cộng từng cột từ phải sang trái. Kiểm tra số nhớ.
 $427+286=\square$
 
 ::hint
-Cộng từng cột từ phải sang trái. Kiểm tra số nhớ.
+Cộng xong hàng đơn vị, em nhớ sang hàng chục. Cộng cả số nhớ, em có cần nhớ tiếp không?
 
 ::solution
 Đơn vị · $7+6=13$. Viết $3$, nhớ $1$. Chục · $2+8+1=11$. Viết $1$, nhớ $1$. Trăm · $4+2+1=7$. $427+286=713$.
@@ -84,9 +84,9 @@ Cộng từng cột từ phải sang trái. Kiểm tra số nhớ.
 
 ## Tóm tắt
 
-- Cộng từ phải sang trái.
-- Đủ mười thì nhớ một sang hàng kế bên.
-- Vậy $208+105=313$.
+- Khi đặt tính, em cộng lần lượt từ phải sang trái.
+- Cứ đủ mười ở một hàng thì nhớ một sang hàng bên trái.
+- Gộp cả thùng và bút rời, em được $208+105=313$.
 
 ## Em tự kiểm tra
 
@@ -123,7 +123,7 @@ $348+225=573$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Viết $208$ và $105$ thẳng cột.
-2. Con tính từng hàng.
-3. Bố mẹ đặt một que vào hàng cần nhớ.
+1. Viết $208$ và $105$ sao cho các chữ số cùng hàng thẳng cột.
+2. Con cộng từng hàng và nói cách tính của mình.
+3. Mỗi lần cần nhớ, bố mẹ đặt một que ở cột bên trái để con nhớ cộng thêm.
 :::

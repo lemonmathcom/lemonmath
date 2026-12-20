@@ -15,13 +15,13 @@ young: true
 📦 4
 :::
 
-Mỗi thùng có $100$ quyển. Lấy một thùng còn $300$ quyển. Cần thêm $5$ quyển, ta mở một thùng nữa.
+Mỗi thùng đựng $100$ quyển vở. Lấy đi một thùng, em còn $300$ quyển. Muốn lấy thêm $5$ quyển lẻ, em cần mở một thùng nữa.
 
-Trừ từ phải sang trái. Khi thiếu, đổi một trăm thành mười chục. Đổi một chục thành mười đơn vị. Vậy $400-105=295$.
+Khi đặt tính, em trừ từ phải sang trái. Vì chưa có chục nào rời, em đổi một trăm thành mười chục rồi đổi một chục thành mười đơn vị. Vậy $400-105=295$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Khi tách thanh thành các ô rời, tổng số ô có thay đổi không?
 
 ![Một thanh gồm 10 ô liền nhau được đổi thành 10 ô vuông rời.](/assets/img/lesson-figures/regroup-subtraction.svg)
 
@@ -43,7 +43,7 @@ Em nhận ra điều gì?
 $673-251=\square$
 
 ::hint
-Bắt đầu ở hàng đơn vị. Đổi chục hoặc trăm nếu cần.
+Nhìn từng cột từ phải sang trái. Chữ số trên có đủ lớn để trừ ngay chữ số dưới không?
 
 ::solution
 Đơn vị · $3-1=2$. Chục · $7-5=2$. Trăm · $6-2=4$. $673-251=422$.
@@ -53,7 +53,7 @@ Bắt đầu ở hàng đơn vị. Đổi chục hoặc trăm nếu cần.
 $740-320=\square$
 
 ::hint
-Bắt đầu ở hàng đơn vị. Đổi chục hoặc trăm nếu cần.
+Cả hai số đều tận cùng bằng không. Em trừ hai chữ số ấy rồi chuyển sang hàng chục.
 
 ::solution
 Đơn vị · $0-0=0$. Chục · $4-2=2$. Trăm · $7-3=4$. $740-320=420$.
@@ -65,7 +65,7 @@ Bắt đầu ở hàng đơn vị. Đổi chục hoặc trăm nếu cần.
 $621-358=\square$
 
 ::hint
-Bắt đầu ở hàng đơn vị. Đổi chục hoặc trăm nếu cần.
+Đổi một chục để bớt tám đơn vị. Số chục còn lại đã đủ để bớt năm chục chưa?
 
 ::solution
 Đổi một chục. Đơn vị · $11-8=3$. Đổi một trăm. Chục · $12-5-1=6$. Trăm · $6-3-1=2$. $621-358=263$.
@@ -75,7 +75,7 @@ Bắt đầu ở hàng đơn vị. Đổi chục hoặc trăm nếu cần.
 $804-237=\square$
 
 ::hint
-Bắt đầu ở hàng đơn vị. Đổi chục hoặc trăm nếu cần.
+Hàng chục không có chục nào để đổi. Em có thể đổi một trăm lấy mấy chục trước?
 
 ::solution
 Đổi một chục. Đơn vị · $14-7=7$. Đổi một trăm. Chục · $10-3-1=6$. Trăm · $8-2-1=5$. $804-237=567$.
@@ -83,10 +83,10 @@ Bắt đầu ở hàng đơn vị. Đổi chục hoặc trăm nếu cần.
 
 ## Tóm tắt
 
-- Trừ từ phải sang trái.
-- Khi thiếu, đổi một trăm thành mười chục.
-- Đổi một chục thành mười đơn vị.
-- Vậy $400-105=295$.
+- Em bắt đầu trừ ở hàng đơn vị rồi đi dần sang trái.
+- Khi thiếu chục, em đổi một trăm thành mười chục.
+- Khi thiếu đơn vị, em đổi một chục thành mười đơn vị.
+- Số vở còn lại là $400-105=295$ quyển.
 
 ## Em tự kiểm tra
 
@@ -123,7 +123,7 @@ $582-248=334$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Dùng bốn thẻ trăm.
-2. Đổi một thẻ lấy mười thẻ chục.
-3. Con kể tiếp cách lấy ra năm đơn vị.
+1. Cùng con đặt bốn thẻ trăm lên bàn.
+2. Đổi một thẻ trăm lấy mười thẻ chục.
+3. Con giải thích cần đổi tiếp thẻ nào để lấy ra năm đơn vị.
 :::

@@ -15,13 +15,13 @@ young: true
 📦 4
 :::
 
-Each box holds $100$ notebooks. Remove a box to leave $300$. Open another for $5$ more notebooks.
+Each box holds $100$ notebooks. Take away a box and $300$ notebooks remain. To take $5$ more, open another box.
 
-Subtract from right to left. Trade a hundred for ten tens when needed. Trade a ten for ten ones. So $400-105=295$.
+Subtract from right to left. There are no loose tens, so trade a hundred for ten tens. Trade one of those tens for ten ones. Now $400-105=295$.
 
 ## Look closely 1
 
-What do you notice?
+Does the number of squares change when you split the strip into separate squares?
 
 ![One rod of 10 joined squares is exchanged for 10 separate squares.](/assets/img/lesson-figures/regroup-subtraction.svg)
 
@@ -43,7 +43,7 @@ Trade one ten. Ones · $12-8=4$. Tens · $3-1-1=1$. Hundreds · $5-2=3$. $532-21
 $673-251=\square$
 
 ::hint
-Start with ones. Trade tens or hundreds if needed.
+Check each column from right to left. Can you subtract the bottom digit from the top one directly?
 
 ::solution
 Ones · $3-1=2$. Tens · $7-5=2$. Hundreds · $6-2=4$. $673-251=422$.
@@ -53,7 +53,7 @@ Ones · $3-1=2$. Tens · $7-5=2$. Hundreds · $6-2=4$. $673-251=422$.
 $740-320=\square$
 
 ::hint
-Start with ones. Trade tens or hundreds if needed.
+Both numbers end in zero. Subtract the ones first, then move to the tens.
 
 ::solution
 Ones · $0-0=0$. Tens · $4-2=2$. Hundreds · $7-3=4$. $740-320=420$.
@@ -65,7 +65,7 @@ Ones · $0-0=0$. Tens · $4-2=2$. Hundreds · $7-3=4$. $740-320=420$.
 $621-358=\square$
 
 ::hint
-Start with ones. Trade tens or hundreds if needed.
+Trade a ten to take away eight ones. Are there enough tens left to take away five tens?
 
 ::solution
 Trade one ten. Ones · $11-8=3$. Trade one hundred. Tens · $12-5-1=6$. Hundreds · $6-3-1=2$. $621-358=263$.
@@ -75,7 +75,7 @@ Trade one ten. Ones · $11-8=3$. Trade one hundred. Tens · $12-5-1=6$. Hundreds
 $804-237=\square$
 
 ::hint
-Start with ones. Trade tens or hundreds if needed.
+There are no tens to trade. How can you use a hundred to get some tens?
 
 ::solution
 Trade one ten. Ones · $14-7=7$. Trade one hundred. Tens · $10-3-1=6$. Hundreds · $8-2-1=5$. $804-237=567$.
@@ -83,10 +83,10 @@ Trade one ten. Ones · $14-7=7$. Trade one hundred. Tens · $10-3-1=6$. Hundreds
 
 ## Summary
 
-- Subtract from right to left.
-- Trade a hundred for ten tens when needed.
-- Trade a ten for ten ones.
-- So $400-105=295$.
+- Start with the ones and subtract from right to left.
+- Trade a hundred for ten tens if you need more tens.
+- Trade a ten for ten ones if you need more ones.
+- The number of notebooks left is $400-105=295$.
 
 ## Check yourself
 
@@ -123,7 +123,7 @@ $582-248=334$.
 ## Play with your family
 
 :::game
-1. Start with four hundred-cards.
-2. Exchange one for ten ten-cards.
-3. Explain how to take out five ones.
+1. Lay out four cards worth a hundred each.
+2. Exchange one for ten cards worth ten each.
+3. Ask your child which card to trade next to take away five ones.
 :::

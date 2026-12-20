@@ -16,13 +16,13 @@ young: true
 📦 1
 :::
 
-Each box holds $100$ pencils. Two boxes plus one make $300$ pencils. What about $8+5$ loose pencils?
+Each box holds $100$ pencils. Two boxes plus one more give you $300$ pencils. How many bundles of ten can you make from the $8+5$ loose pencils?
 
-Add from right to left. Trade ten for one in the next place. So $208+105=313$.
+Add from right to left. Bundle ten ones into a ten and add it to the tens column. That gives $208+105=313$.
 
 ## Look closely 1
 
-What do you notice?
+Find the group of ten dots. How many dots are outside it?
 
 ![8 blue dots and 7 yellow dots are regrouped into a set of 10 and 5 loose dots.](/assets/img/lesson-figures/regroup-addition.svg)
 
@@ -44,7 +44,7 @@ Ones · $8+4=12$. Write $2$ and carry $1$. Tens · $6+2+1=9$. Hundreds · $3+1=4
 $231+356=\square$
 
 ::hint
-Add from right to left. Check for carried digits.
+Add the ones, tens and hundreds in turn. Does any column reach ten?
 
 ::solution
 Ones · $1+6=7$. Tens · $3+5=8$. Hundreds · $2+3=5$. $231+356=587$.
@@ -54,7 +54,7 @@ Ones · $1+6=7$. Tens · $3+5=8$. Hundreds · $2+3=5$. $231+356=587$.
 $469+215=\square$
 
 ::hint
-Add from right to left. Check for carried digits.
+Nine plus five is more than ten. What do you write and what do you carry?
 
 ::solution
 Ones · $9+5=14$. Write $4$ and carry $1$. Tens · $6+1+1=8$. Hundreds · $4+2=6$. $469+215=684$.
@@ -66,7 +66,7 @@ Ones · $9+5=14$. Write $4$ and carry $1$. Tens · $6+1+1=8$. Hundreds · $4+2=6
 $360+470=\square$
 
 ::hint
-Add from right to left. Check for carried digits.
+Both ones digits are zero. Where does the new hundred from six tens plus seven tens go?
 
 ::solution
 Ones · $0+0=0$. Tens · $6+7=13$. Write $3$ and carry $1$. Hundreds · $3+4+1=8$. $360+470=830$.
@@ -76,7 +76,7 @@ Ones · $0+0=0$. Tens · $6+7=13$. Write $3$ and carry $1$. Hundreds · $3+4+1=8
 $427+286=\square$
 
 ::hint
-Add from right to left. Check for carried digits.
+Include the ten carried from the ones. Do you need to carry again?
 
 ::solution
 Ones · $7+6=13$. Write $3$ and carry $1$. Tens · $2+8+1=11$. Write $1$ and carry $1$. Hundreds · $4+2+1=7$. $427+286=713$.
@@ -84,9 +84,9 @@ Ones · $7+6=13$. Write $3$ and carry $1$. Tens · $2+8+1=11$. Write $1$ and car
 
 ## Summary
 
-- Add from right to left.
-- Trade ten for one in the next place.
-- So $208+105=313$.
+- Add the columns from right to left.
+- For every ten in a column, carry one to the left.
+- Counting all the pencils gives $208+105=313$.
 
 ## Check yourself
 
@@ -123,7 +123,7 @@ $348+225=573$.
 ## Play with your family
 
 :::game
-1. Line up $208$ and $105$.
-2. Add one column at a time.
-3. Place a stick where you carry.
+1. Write $208$ above $105$ with matching places lined up.
+2. Have your child add each column aloud.
+3. Place a stick in the next column to the left to show each carry.
 :::
