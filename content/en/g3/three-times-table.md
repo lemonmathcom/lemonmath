@@ -10,13 +10,13 @@ minutes: 15
 - Solve a word problem with one multiplication or one division.
 :::
 
-Mai puts cakes into boxes. Each box holds $3$ cakes. Mai fills $5$ boxes. How many cakes does Mai have altogether?
+Mai packs $3$ cakes in each box. Once she has filled $5$ boxes, how can you quickly find the total number of cakes?
 
-You could add $3+3+3+3+3$. That works, but it is long and easy to get wrong when there are many boxes. The 3 times table gives you the answer straight away, with no need to add again and again.
+Adding $3+3+3+3+3$ works. Imagine how long that sum would be if Mai filled lots more boxes! The 3 times table gives you a quicker way to count.
 
 ## Let's explore
 
-We count the cakes as Mai fills one more box each time, and we watch how the number changes.
+Count along as Mai fills each box. How much does the total grow each time?
 
 - $1$ box has $3$ cakes.
 - $2$ boxes have $3+3=6$ cakes.
@@ -24,9 +24,9 @@ We count the cakes as Mai fills one more box each time, and we watch how the num
 - $4$ boxes have $9+3=12$ cakes.
 - $5$ boxes have $12+3=15$ cakes.
 
-Each new box adds $3$ more cakes. So $5$ boxes hold $15$ cakes, and we write $3\times 5=15$. That is multiplication: putting several equal groups together.
+Each full box adds $3$ cakes. So $5$ boxes hold $15$ cakes. We write $3\times 5=15$ because multiplication gives us the total in equal groups.
 
-Now we go the other way. Mai has $15$ cakes and puts $3$ in each box. You count $5$ boxes, and we write $15\div 3=5$. Division answers the question: how many boxes can she fill?
+Now work backwards. Mai packs $15$ cakes with $3$ in each box. She can fill $5$ boxes because $15\div 3=5$. How many cakes does each jump on the number line represent?
 
 :::graph On the number line: 5 jumps of 3 reach 15
 alt: A number line from 0 to 16 with the points 0, 3, 6, 9, 12 and 15 marked and the stretch from 0 to 15 highlighted
@@ -48,7 +48,7 @@ point: (15, 0) "15" below
 4. In $15\div 3=5$, $15$ is the **dividend**, $3$ is the **divisor** and $5$ is the **quotient**.
 :::
 
-The table below puts multiplication and division side by side. Each row gives you one multiplication and one division that go together, so learning one row gives you two facts. Read it aloud a few times to make it familiar.
+Read each row from left to right. You’ll find a multiplication fact next to a division fact. How do the numbers change places?
 
 | 3 times table | Division facts for 3 |
 |---|---|
@@ -63,11 +63,11 @@ The table below puts multiplication and division side by side. Each row gives yo
 | $3\times 9=27$ | $27\div 3=9$ |
 | $3\times 10=30$ | $30\div 3=10$ |
 
-Look at the left column: going down one row, the product goes up by $3$. And to divide by $3$ you need to learn nothing new. Just remember the matching multiplication in the same row.
+Follow the left column down. The product grows by $3$ each time. To divide by $3$, look for the matching multiplication fact in the same row.
 
 ## Examples
 
-Suppose you do not know a multiplication yet. Do not worry: take the answer from the row just above and add $3$.
+Forgotten a fact? Take the product in the row above and add $3$.
 
 :::example Work out $3\times 7$
 **Solution.** The row just above is $3\times 6=18$. Each row adds $3$, so:
@@ -75,7 +75,7 @@ $$3\times 7=3\times 6+3=18+3=21.$$
 So $3\times 7=21$.
 :::
 
-Now we go the other way to divide. Remember: to divide, look for the matching multiplication.
+Which multiplication fact could help you work out this division?
 
 :::example Work out $24\div 3$
 **Solution.** Find the number that times $3$ gives $24$. Count on in threes: $3, 6, 9, 12, 15, 18, 21, 24$. The number $24$ is the $8$th one, so $3\times 8=24$. Therefore:
@@ -83,7 +83,7 @@ $$24\div 3=8.$$
 So $24\div 3=8$.
 :::
 
-Here is a problem from everyday life: there are several equal groups, so we multiply.
+How many items are in each group? How many equal groups are there? Multiply to find the total.
 
 :::example Making bunches of flowers
 Each bunch has $3$ flowers. Mrs Lan makes $9$ bunches. How many flowers does Mrs Lan have altogether?
@@ -93,7 +93,7 @@ $$3\times 9=3\times 8+3=24+3=27\ \text{(flowers)}.$$
 So Mrs Lan has $27$ flowers altogether.
 :::
 
-When we know the total and how many are in each group, we divide, to find how many groups there are.
+If you know the total and the size of each group, divide to find how many groups you can make.
 
 :::example Oranges on plates
 There are $21$ oranges, put on plates with $3$ oranges on each plate. How many plates are needed?
@@ -131,7 +131,7 @@ Many pupils slip up here, so do not worry. A quick check will catch it.
 - $3\times 5=15$ means $5$ groups with $3$ in each.
 - To divide by $3$, find the matching multiplication: $3\times 8=24$, so $24\div 3=8$.
 - Many equal groups: multiply. Sharing equally or making groups: divide. Remember the unit in the answer.
-Back to Mai's problem: $5$ boxes with $3$ cakes in each make $3\times 5=15$ cakes. Remember that each row down adds $3$, and that division means finding the matching multiplication. The practice below will help the $3$ times table stick.
+Mai fills $5$ boxes with $3$ cakes each, so she has $3\times 5=15$ cakes. Each extra box adds $3$ cakes. As you practise the $3$ times table, try saying the matching division fact too.
 
 ## Practice
 
@@ -144,7 +144,7 @@ Work out in your head: a) $3\times 5$; b) $3\times 8$.
 **What you need:** count on in threes, or take the answer from the row above and add $3$.
 
 **Steps:**
-1. Part a: count on in threes five times.
+1. For part a, start at zero and count on in threes five times.
 2. Part b: you know $3\times 7=21$, so add $3$.
 
 ::solution
@@ -165,7 +165,7 @@ So $3\times5=15$; $3\times8=24$.
 Fill in the missing numbers in the pattern: $3, 6, 9, \square, 15, \square, 21$.
 
 ::hint
-**What you need:** each number in the pattern is $3$ more than the one before it.
+**What you need:** look at two neighbours in the pattern. Each number is $3$ more than the one before it.
 
 **Steps:**
 1. The number after $9$ is $9+3$.
@@ -196,8 +196,8 @@ Work out: a) $18\div 3$; b) $27\div 3$.
 **What you need:** to divide by $3$, find the multiplication by $3$ that gives the dividend.
 
 **Steps:**
-1. Part a: $3\times\square=18$.
-2. Part b: $3\times\square=27$.
+1. For part a, which number makes $3\times\square=18$ true?
+2. For part b, find the missing number in $3\times\square=27$.
 
 ::solution
 To divide, we find the matching multiplication in the $3$ times table.
@@ -215,7 +215,7 @@ So $18\div3=6$; $27\div3=9$.
 Write $>$, $<$ or $=$ in the box: $3\times 7 \;\square\; 20$.
 
 ::hint
-**What you need:** work out the multiplication first, then compare the two numbers.
+**What you need:** find the value of the product before you choose a sign.
 
 **Steps:**
 1. Work out $3\times 7$.
@@ -240,8 +240,8 @@ A teacher shares $15$ pens equally between $3$ children. How many pens does each
 **What you need:** sharing equally means dividing.
 
 **Steps:**
-1. What do we know? $15$ pens shared equally between $3$ children. What is asked? How many pens each child gets.
-2. How do we solve it? Work out $15\div 3$, then check with multiplication.
+1. The teacher shares $15$ pens equally among $3$ children. How many pens does each child get?
+2. Work out $15\div 3$, then multiply to check.
 
 ::solution
 Solution
@@ -263,8 +263,8 @@ Each row in the school garden has $3$ plant pots. The garden has $10$ rows like 
 **What you need:** many equal groups means multiplication.
 
 **Steps:**
-1. What do we know? $3$ pots in each row and $10$ rows. What is asked? The number of pots altogether.
-2. How do we solve it? Work out $3\times 10$ and write the unit.
+1. Each row has $3$ pots. How many pots are there in $10$ equal rows?
+2. Work out $3\times 10$ and include the unit in your answer.
 
 ::solution
 Solution
@@ -284,7 +284,7 @@ Remember the last lesson: finding a missing number in an addition. Find the miss
 **What you need:** the missing addend is the total minus the addend you know.
 
 **Steps:**
-1. Work out $3\times 7$ to find the total.
+1. The right side gives the total. Work out $3\times 7$ first.
 2. Take away $12$ from the total.
 
 ::solution
@@ -305,12 +305,12 @@ So the missing number in the box is $9$.
 Mrs Hoa has $27$ apples and puts them into bags with $3$ apples in each bag. She gives away $4$ bags. How many apples does Mrs Hoa have left?
 
 ::hint
-**What you need:** this problem has several steps: a division, a subtraction, then a multiplication.
+**What you need:** divide to find the number of bags, subtract the bags given away, then multiply to count the apples left.
 
 **Steps:**
 1. Find how many bags there were at first: $27\div 3$.
 2. Find how many bags are left after giving away $4$.
-3. Change the bags left into apples.
+3. Multiply the number of bags left by the number of apples in each bag.
 
 ::solution
 Solution

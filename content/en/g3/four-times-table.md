@@ -10,13 +10,13 @@ minutes: 15
 - Solve a word problem with one multiplication or one division.
 :::
 
-In a kennel there are $5$ dogs, and each dog has $4$ legs. How many legs do the $5$ dogs have altogether?
+There are $5$ dogs in a kennel. Each dog has $4$ legs. How can you quickly count all the legs of the $5$ dogs?
 
-You could count every leg one by one, but that is slow and easy to get wrong. And what if the kennel had even more dogs? The $4$ times table is a shortcut: once you know it, the answer comes straight away.
+It’s easy to lose count when the dogs run about. Try counting one dog at a time. The $4$ times table will help you keep track.
 
 ## Let's explore
 
-Each dog has $4$ legs, so we have groups of $4$ legs. Let's add the dogs one at a time and watch the number of legs grow:
+Each dog has $4$ legs, so count in groups of $4$. How does the total change as each dog joins the group?
 
 - $1$ dog: $4$ legs.
 - $2$ dogs: $4+4=8$ legs.
@@ -24,7 +24,7 @@ Each dog has $4$ legs, so we have groups of $4$ legs. Let's add the dogs one at 
 - $4$ dogs: $12+4=16$ legs.
 - $5$ dogs: $16+4=20$ legs.
 
-So $5$ dogs have $20$ legs, that is $4\times5=20$. Notice this: each time we add a dog, which is one more group, the product goes up by exactly $4$.
+The $5$ dogs have $20$ legs altogether, so $4\times5=20$. Each extra dog adds $4$ legs. Read the marked numbers on the number line. Can you spot the same pattern?
 
 :::graph On the number line: every jump is 4
 alt: A number line from 0 to 24 with the points 0, 4, 8, 12, 16, 20 and 24 marked, each $4$ more than the one before
@@ -40,7 +40,7 @@ point: (20, 0) "20" above
 point: (24, 0) "24" below
 :::
 
-Here is one more trick, if you already know the $2$ times table. Why does it work? Because $4$ is double $2$, so $4\times5$ is also double $2\times5=10$. You only need to work out $10+10=20$.
+If you know the $2$ times table, try doubling. Since $4$ is double $2$, the answer to $4\times5$ is double the result of $2\times5=10$. Just work out $10+10=20$.
 
 :::theorem The 4 times table
 To work out $4\times n$, take $4\times(n-1)$ and add $4$. You can also take $2\times n$ and double it.
@@ -54,11 +54,11 @@ To work out $4\times n$, take $4\times(n-1)$ and add $4$. You can also take $2\t
 | $24$ | $28$ | $32$ | $36$ | $40$ |
 :::
 
-Once you know the $4$ times table, you know the division facts for $4$ too. Why? Because division undoes multiplication. Since $4\times5=20$, we have $20\div4=5$. In dog words: if you share $20$ legs into groups of $4$, you get $5$ groups, one for each dog.
+You can use the $4$ times table to divide by $4$ too. Since $4\times5=20$, we know that $20\div4=5$. Counting $20$ legs in groups of $4$ gives us $5$ groups, one for each dog.
 
 ## Examples
 
-Let's try the first way: take the product before and add $4$.
+Try taking the product in the row above and adding $4$.
 
 :::example Work out $4\times7$
 **Solution.** You know $4\times6=24$. Add one more group of $4$:
@@ -66,7 +66,7 @@ $$4\times7=4\times6+4=24+4=28.$$
 So $4\times7=28$.
 :::
 
-Now the doubling trick: if you know one product, doubling it gives you another.
+What happens to the product when you double the second factor and keep the first one the same?
 
 :::example Work out $4\times8$ by doubling
 **Solution.** We have $4\times4=16$. Since $8$ is double $4$, $4\times8$ is double $4\times4$:
@@ -74,7 +74,7 @@ $$4\times8=16+16=32.$$
 So $4\times8=32$.
 :::
 
-Now for division. Look in the $4$ times table for a product equal to the dividend. The number that is multiplied by $4$ to make it is your answer.
+Look for the dividend in the $4$ times table. What number do you multiply by $4$ to get that product?
 
 :::example Work out $36\div4$
 **Solution.** Ask: which number times $4$ makes $36$? In the $4$ times table, $4\times9=36$, so
@@ -84,7 +84,7 @@ $$36\div4=9.$$
 So $36\div4=9$.
 :::
 
-Now a word problem that needs multiplication. Think about what one group is and how many groups there are.
+Before you multiply, find the size of each group and the number of equal groups.
 
 :::example Seats
 Each table seats $4$ children. How many children can sit at $6$ such tables?
@@ -94,7 +94,7 @@ $$4\times6=24\ \text{(children)}.$$
 So $24$ children can sit at $6$ tables.
 :::
 
-Finally, a word problem that needs division. This time we know the total and the size of each group, and we want to find the number of groups.
+You know the total number of pieces of fruit and how many go on each plate. How can you use division to find the number of plates?
 
 :::example Oranges on plates
 There are $28$ oranges to put on plates, $4$ oranges on each plate. How many plates can we fill?
@@ -134,7 +134,7 @@ So we can fill $7$ plates.
 - From $4\times a=b$ we get $b\div4=a$ and $b\div a=4$.
 - Write the unit in the answer; check a division with a multiplication.
 
-Back to our opening question: with the table, you can find the legs of the whole kennel without counting each one. Remember that every new group adds exactly one group to the product, and practise until the table feels familiar.
+You counted the dogs’ legs in groups. If you forget a fact, think back to the dogs. How many extra legs do you count each time another dog joins them?
 
 ## Practice
 
@@ -154,7 +154,7 @@ c) $4\times9$.
 
 **Steps:**
 1. Count in fours: $4,\ 8,\ 12,\ \dots$
-2. Stop at the number you need.
+2. Stop when you have counted the number of groups you need.
 
 ::solution
 Solution
@@ -185,7 +185,7 @@ c) $4\times4$.
 **What you need:** $4\times n=4\times(n-1)+4$.
 
 **Steps:**
-1. Remember the product before.
+1. Find the product in the row just above.
 2. Add $4$.
 
 ::solution
@@ -218,7 +218,7 @@ c) $3\times8$ and $4\times6$.
 
 **Steps:**
 1. Work out each product with the $3$ or $4$ times table.
-2. Compare the results.
+2. Compare the products. Did swapping the factors change the answer?
 
 ::solution
 Solution
@@ -248,7 +248,7 @@ c) $40\div4$.
 
 **Steps:**
 1. Find the product equal to the dividend in the $4$ times table.
-2. The other number is the quotient.
+2. The other factor gives you the quotient.
 
 ::solution
 Solution
@@ -279,8 +279,8 @@ c) $4\times9 \;\square\; 3\times12$.
 **What you need:** work out each side first, then compare the two numbers.
 
 **Steps:**
-1. Work out each side with the times table and division facts.
-2. Compare the results.
+1. Use your multiplication and division facts to work out each side separately.
+2. Compare the results and choose the sign that fits.
 
 ::solution
 Solution
@@ -305,7 +305,7 @@ Binh wrote: "$36\div4=8$ because $4\times8=36$". Where did Binh go wrong? Correc
 **What you need:** check a division with a multiplication.
 
 **Steps:**
-1. Work out $4\times8$: does it equal $36$?
+1. Try multiplying $4\times8$. Do you get $36$?
 2. Find the right number in the $4$ times table.
 
 ::solution
@@ -331,7 +331,7 @@ b) $36$ cakes are put into boxes, $4$ cakes in each box. How many boxes are fill
 **What you need:** equal groups: to find the total, multiply; to find the number of groups, divide.
 
 **Steps:**
-1. What do we know? What is asked?
+1. In each part, are you finding the total number of items or the number of groups?
 2. Choose the operation, work it out and write the answer with its unit.
 
 ::solution
@@ -359,8 +359,8 @@ b) How many boxes are still to fill, and how many balls are still to be packed?
 **What you need:** the number of boxes is $40\div4$; the balls already packed are $4\times6$.
 
 **Steps:**
-1. Work out the total number of boxes.
-2. Subtract the boxes filled, then work out the balls left.
+1. How many boxes will Lan need for all the balls?
+2. Subtract the number of full boxes, then work out how many balls are left to pack.
 
 ::solution
 Solution
