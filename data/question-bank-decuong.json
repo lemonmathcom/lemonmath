@@ -3551,6 +3551,14 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "64d79e8ba055fcd4ae5ca3bd75d163f858931a9d"
+  },
+  "b2gn3c": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 9 năm học 2025–2026 – Sở Giáo dục và Đào tạo Hưng Yên (mã đề 9101)",
+   "source": "Sở Giáo dục và Đào tạo Hưng Yên",
+   "year": "2025-2026",
+   "href": "https://tai-lieu.lemonmath.com/kho-de-thi/nguon-ngan-hang/lop-09/b2gn3c/de-goc.pdf",
+   "sha1": "2771bc6c17b5476283e071f9e88a1620f843542c"
   }
  },
  "questions": [
@@ -48313,6 +48321,111 @@
    "answer": "D",
    "solution": "Hai góc tương ứng bằng nhau nên $\\widehat F=\\widehat C=90^\\circ-60^\\circ=30^\\circ$.",
    "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "b2gn3c",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Phương trình $x-2y=3$ kết hợp với phương trình nào sau đây để được hệ phương trình có nghiệm duy nhất?",
+   "options": [
+    "$-3x+6y=5$",
+    "$2x+y=1$",
+    "$-x+2y=1$",
+    "$2x-4y=6$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x=2y+3$ vào $2x+y=1$ được $5y=-5$, suy ra $y=-1$ và $x=1$. Ba phương trình còn lại có các hệ số của $x,y$ tỉ lệ với hệ số của phương trình đã cho.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "b2gn3c",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tứ giác nội tiếp",
+   "variant": false,
+   "prompt": "Cho tứ giác $ABCD$ nội tiếp đường tròn có $\\widehat A=70^\\circ$, $\\widehat B=120^\\circ$. Khi đó $\\widehat C-\\widehat D$ bằng",
+   "options": [
+    "$100^\\circ$",
+    "$50^\\circ$",
+    "$70^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Hai góc đối của tứ giác nội tiếp có tổng bằng $180^\\circ$. Do đó $\\widehat C=110^\\circ$, $\\widehat D=60^\\circ$, suy ra $\\widehat C-\\widehat D=50^\\circ$.",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "b2gn3c",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình $\\begin{cases}2x+by=12\\\\(a+1)x-4y=8\\end{cases}$ có nghiệm $(1;-1)$. Khi đó tích $a\\cdot b$ bằng",
+   "options": [
+    "$42$",
+    "$-30$",
+    "$-42$",
+    "$30$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x=1$, $y=-1$ vào hệ, ta được $2-b=12$ và $a+1+4=8$. Suy ra $b=-10$, $a=3$, nên $a\\cdot b=-30$.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "b2gn3c",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Tìm điều kiện xác định của biểu thức $\\sqrt{2x-16}$.",
+   "options": [
+    "$x\\ge 8$",
+    "$x\\le 8$",
+    "$x\\ge 4$",
+    "$x\\le 4$"
+   ],
+   "answer": "A",
+   "solution": "Biểu thức xác định khi $2x-16\\ge 0$, tương đương $x\\ge 8$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "b2gn3c",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình trụ và hình nón",
+   "variant": false,
+   "prompt": "Diện tích xung quanh của một hình trụ có bán kính đáy $R=6$ cm và chiều cao $h=15$ cm là",
+   "options": [
+    "$90\\pi$ cm²",
+    "$30\\pi$ cm²",
+    "$180\\pi$ cm²",
+    "$540\\pi$ cm²"
+   ],
+   "answer": "C",
+   "solution": "Diện tích xung quanh là $S=2\\pi Rh=2\\pi\\cdot6\\cdot15=180\\pi$ cm².",
+   "lesson": "g9/cylinders-and-cones",
    "levels": [
     "TH"
    ]

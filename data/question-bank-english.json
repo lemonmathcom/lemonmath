@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51373,
+  "questionCount": 51378,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -58857,6 +58857,16 @@
     "879b669e3022f7013d278f43": {"source":"[[LM0]]Biết rằng đồ thị hàm số [[LM1]] [[LM2]] là một đường thẳng song song với đường thẳng [[LM3]]. Giá trị của [[LM4]] bằng[[LM5]]\n","en":"[[LM0]]The graph of [[LM1]], where [[LM2]], is a line parallel to [[LM3]]. The value of [[LM4]] is[[LM5]]\n"},
     "d63b50d6f3043fc9a0eaa627": {"source":"[[LM0]]Hai đường thẳng song song nên hệ số góc bằng nhau: [[LM1]].[[LM2]]\n","en":"[[LM0]]Parallel lines have equal slopes, so [[LM1]].[[LM2]]\n"},
     "260ba6fba77f7dfa9ac92bc9": {"source":"[[LM0]]Cho tam giác [[LM1]] vuông tại [[LM2]] có [[LM3]] và tam giác [[LM4]] vuông tại [[LM5]]. Biết [[LM6]]. Khi đó số đo [[LM7]] bằng[[LM8]]\n","en":"[[LM0]]Triangle [[LM1]] is right-angled at [[LM2]] with [[LM3]], and triangle [[LM4]] is right-angled at [[LM5]]. Given [[LM6]], the measure of [[LM7]] is[[LM8]]\n"},
-    "cbb13d946ca8923fd7ddb18d": {"source":"[[LM0]]Hai góc tương ứng bằng nhau nên [[LM1]].[[LM2]]\n","en":"[[LM0]]Corresponding angles are equal, so [[LM1]].[[LM2]]\n"}
+    "cbb13d946ca8923fd7ddb18d": {"source":"[[LM0]]Hai góc tương ứng bằng nhau nên [[LM1]].[[LM2]]\n","en":"[[LM0]]Corresponding angles are equal, so [[LM1]].[[LM2]]\n"},
+    "5296a3ed77d1fc0f2af2e026": {"source":"Đề kiểm tra cuối học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Sở Giáo dục và Đào tạo Hưng Yên (mã đề [[LM3]])","en":"Grade [[LM0]] Mathematics Final Exam, Semester II, School Year [[LM1]]–[[LM2]] – Hưng Yên Department of Education and Training (Paper [[LM3]])"},
+    "779f88942da07c46741ab2ce": {"source":"[[LM0]]Phương trình [[LM1]] kết hợp với phương trình nào sau đây để được hệ phương trình có nghiệm duy nhất?[[LM2]]\n","en":"[[LM0]]Which equation forms a system with a unique solution when paired with [[LM1]]?[[LM2]]\n"},
+    "a515dad2a9e83f9289ea5221": {"source":"[[LM0]]Thay [[LM1]] vào [[LM2]] được [[LM3]], suy ra [[LM4]] và [[LM5]]. Ba phương trình còn lại có các hệ số của [[LM6]] tỉ lệ với hệ số của phương trình đã cho.[[LM7]]\n","en":"[[LM0]]Substituting [[LM1]] into [[LM2]] gives [[LM3]], so [[LM4]] and [[LM5]]. In each of the other equations, the coefficients of [[LM6]] are proportional to those in the given equation.[[LM7]]\n"},
+    "565a50b656388d749af04db4": {"source":"[[LM0]]Cho tứ giác [[LM1]] nội tiếp đường tròn có [[LM2]], [[LM3]]. Khi đó [[LM4]] bằng[[LM5]]\n","en":"[[LM0]]In cyclic quadrilateral [[LM1]], the angles satisfy [[LM2]] and [[LM3]]. The value of [[LM4]] is[[LM5]]\n"},
+    "c7b4267aec5122f79fe2dac4": {"source":"[[LM0]]Hai góc đối của tứ giác nội tiếp có tổng bằng [[LM1]]. Do đó [[LM2]], [[LM3]], suy ra [[LM4]].[[LM5]]\n","en":"[[LM0]]Opposite angles in a cyclic quadrilateral sum to [[LM1]]. Thus [[LM2]] and [[LM3]], giving [[LM4]].[[LM5]]\n"},
+    "76d59caf268138fa9fdd5bf2": {"source":"[[LM0]]Hệ phương trình [[LM1]] có nghiệm [[LM2]]. Khi đó tích [[LM3]] bằng[[LM4]]\n","en":"[[LM0]]The system [[LM1]] has solution [[LM2]]. The product [[LM3]] is[[LM4]]\n"},
+    "b82dd322e3ade5ae8224ac4d": {"source":"[[LM0]]Thay [[LM1]], [[LM2]] vào hệ, ta được [[LM3]] và [[LM4]]. Suy ra [[LM5]], [[LM6]], nên [[LM7]].[[LM8]]\n","en":"[[LM0]]Substituting [[LM1]] and [[LM2]] into the system gives [[LM3]] and [[LM4]]. Hence [[LM5]] and [[LM6]], so [[LM7]].[[LM8]]\n"},
+    "4688d6a12ccc40bbdaf4ca74": {"source":"[[LM0]]Tìm điều kiện xác định của biểu thức [[LM1]].[[LM2]]\n","en":"[[LM0]]Find the condition under which the expression [[LM1]] is defined.[[LM2]]\n"},
+    "dd25ca79dd8f8b8df5c9043f": {"source":"[[LM0]]Biểu thức xác định khi [[LM1]], tương đương [[LM2]].[[LM3]]\n","en":"[[LM0]]The expression is defined when [[LM1]], which is equivalent to [[LM2]].[[LM3]]\n"},
+    "f8292b321052308d4a97193d": {"source":"[[LM0]]Diện tích xung quanh của một hình trụ có bán kính đáy [[LM1]] cm và chiều cao [[LM2]] cm là[[LM3]]\n","en":"[[LM0]]The lateral surface area of a cylinder with base radius [[LM1]] cm and height [[LM2]] cm is[[LM3]]\n"}
   }
 }
