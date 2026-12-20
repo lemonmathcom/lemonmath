@@ -16,13 +16,13 @@ young: true
 🚗 1
 :::
 
-Có $3$ xe, thêm $1$ xe. Tổng là $4$. Bớt $1$ xe, hiệu là $3$.
+Có $3$ chiếc xe trên đường. Thêm $1$ xe chạy tới, tổng là $4$ xe. Khi $1$ xe rời đi, hiệu là $3$ xe.
 
-Trên tia số, bước tới một vạch để tìm số liền sau. Lùi một vạch để tìm số liền trước.
+Trên tia số này, em tiến một vạch sang phải để tìm số liền sau. Lùi một vạch sang trái, em gặp số liền trước.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Từ trái sang phải, các số ở hai vạch liền nhau hơn kém nhau bao nhiêu?
 
 :::graph Tia số từ 0 đến 10
 alt: Tia số nằm ngang với các vạch ghi số từ 0 đến 10, mỗi vạch cách đều nhau
@@ -60,7 +60,7 @@ Số hạng là $7$ và $2$. Tổng là $9$.
 Số liền trước $30$?
 
 ::hint
-Đọc theo thứ tự rồi thử lùi hoặc tiến một bước.
+Đặt ngón tay ở vạch ghi số đã cho rồi lùi một vạch.
 
 ::solution
 Lùi một vạch được $29$.
@@ -70,7 +70,7 @@ Lùi một vạch được $29$.
 Số liền sau $49$?
 
 ::hint
-Đọc theo thứ tự rồi thử lùi hoặc tiến một bước.
+Từ số đã cho, em đếm tiến thêm một số.
 
 ::solution
 Tiến một vạch được $50$.
@@ -82,7 +82,7 @@ Tiến một vạch được $50$.
 Nêu tên từng số trong $9-2=7$.
 
 ::hint
-Đọc theo thứ tự rồi thử lùi hoặc tiến một bước.
+Số nào có lúc đầu, số nào được lấy bớt đi và số nào còn lại?
 
 ::solution
 Bắt đầu với $9$, bớt $2$, còn $7$. Đó là số bị trừ, số trừ và hiệu.
@@ -92,7 +92,7 @@ Bắt đầu với $9$, bớt $2$, còn $7$. Đó là số bị trừ, số tr�
 An đứng thứ ba. Bạn ngay sau đứng thứ mấy?
 
 ::hint
-Đọc theo thứ tự rồi thử lùi hoặc tiến một bước.
+Em đếm thứ tự từ đầu hàng đến bạn ngay sau An nhé.
 
 ::solution
 Đếm thêm một. Bạn đứng thứ tư.
@@ -100,8 +100,8 @@ An đứng thứ ba. Bạn ngay sau đứng thứ mấy?
 
 ## Tóm tắt
 
-- Trên tia số, bước tới một vạch để tìm số liền sau.
-- Lùi một vạch để tìm số liền trước.
+- Số liền sau nằm ngay bên phải số đang xét trên tia số này.
+- Số liền trước nằm ngay bên trái.
 
 ## Em tự kiểm tra
 
@@ -138,7 +138,7 @@ $30+1=31$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Kẻ tia số trên giấy.
-2. Con lái xe đồ chơi đến số bố mẹ đọc.
-3. Nói hai số bên cạnh.
+1. Cùng con kẻ tia số trên giấy và ghi số ở từng vạch.
+2. Bố mẹ đọc một số ở giữa, con lái xe đồ chơi đến đúng vạch.
+3. Con đọc số liền trước rồi đọc số liền sau số xe đang đỗ.
 :::
