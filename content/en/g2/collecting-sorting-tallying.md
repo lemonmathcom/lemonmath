@@ -16,9 +16,9 @@ young: true
 🍐 2
 :::
 
-Each picture means one fruit. There are $3$ apples and $2$ pears. There is $1$ more apple than pear.
+Each picture stands for one fruit. Count $3$ apples and $2$ pears. Pair each pear with an apple to see why there is $1$ more apple than pear.
 
-Sort, count and draw rows. Check how many objects each picture stands for.
+Sort and count the objects, then draw a row for each group. Read the key to find out how many objects each picture represents.
 
 ## Try together 1
 
@@ -38,7 +38,7 @@ Three twos. $2\times3=6$ children.
 🔵 🔴 🔵 🔵. How many colours?
 
 ::hint
-Check how many objects each picture represents.
+Name the colours you see. Count each colour only once.
 
 ::solution
 Blue and red. There are $2$ colours.
@@ -48,7 +48,7 @@ Blue and red. There are $2$ colours.
 Draw one mark per lemon. 🍋 🍋 🍋
 
 ::hint
-Check how many objects each picture represents.
+Point to each lemon from left to right and make one tally mark for it.
 
 ::solution
 Three marks for $3$ lemons. Ⅰ Ⅰ Ⅰ.
@@ -60,7 +60,7 @@ Three marks for $3$ lemons. Ⅰ Ⅰ Ⅰ.
 One picture per animal. Draw $3$ cats.
 
 ::hint
-Check how many objects each picture represents.
+Each picture stands for one cat. Count your pictures to check.
 
 ::solution
 Cats 🐱🐱🐱. There are $3$ pictures.
@@ -70,7 +70,7 @@ Cats 🐱🐱🐱. There are $3$ pictures.
 Apples 🍎🍎🍎. Pears 🍐🍐. How many more apples?
 
 ::hint
-Check how many objects each picture represents.
+Match each pear with an apple. How many apples are left over?
 
 ::solution
 One fruit per picture. $3-2=1$ fruit.
@@ -78,8 +78,8 @@ One fruit per picture. $3-2=1$ fruit.
 
 ## Summary
 
-- Sort, count and draw rows.
-- Check how many objects each picture stands for.
+- Sort the objects, count them and draw a row for each group.
+- The key tells you how many items each picture represents.
 
 ## Check yourself
 
@@ -116,7 +116,7 @@ $16+9+14=39$ (bags): $16+9=25$, then $25+14=39$.
 ## Play with your family
 
 :::game
-1. Sort pencils by colour.
-2. Draw a matching dot for each pencil.
-3. Compare the rows.
+1. Sort coloured pencils into groups by colour.
+2. Draw a dot to match each pencil. Use a separate row for each colour.
+3. Compare the rows. Which colour has the most pencils? Which has the fewest?
 :::

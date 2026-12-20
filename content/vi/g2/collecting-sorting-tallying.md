@@ -16,9 +16,9 @@ young: true
 🍐 2
 :::
 
-Mỗi hình chỉ một quả. Hàng táo có $3$ hình. Hàng lê có $2$ hình. Táo nhiều hơn lê $1$ quả.
+Mỗi hình chỉ một quả. Em đếm được $3$ hình táo và $2$ hình lê. Ghép từng quả lê với một quả táo, em thấy táo nhiều hơn lê $1$ quả.
 
-Phân loại, đếm rồi vẽ từng hàng. Đọc chú thích để biết mỗi hình chỉ bao nhiêu vật.
+Muốn vẽ biểu đồ tranh, em phân loại, đếm rồi vẽ mỗi loại thành một hàng. Khi xem biểu đồ, em đọc chú thích để biết mỗi hình chỉ bao nhiêu vật.
 
 ## Cùng làm 1
 
@@ -38,7 +38,7 @@ Ba nhóm hai. $2\times3=6$ bạn.
 🔵 🔴 🔵 🔵. Có mấy màu?
 
 ::hint
-Xem mỗi hình ứng với bao nhiêu vật.
+Em gọi tên từng màu. Màu nào đã kể rồi thì chỉ tính một lần nhé.
 
 ::solution
 Xanh và đỏ. Có $2$ màu.
@@ -48,7 +48,7 @@ Xanh và đỏ. Có $2$ màu.
 Ghi một vạch cho mỗi quả. 🍋 🍋 🍋
 
 ::hint
-Xem mỗi hình ứng với bao nhiêu vật.
+Chỉ lần lượt vào từng quả chanh từ trái sang phải. Mỗi lần chỉ, em ghi một vạch.
 
 ::solution
 Ba vạch cho $3$ quả. Ⅰ Ⅰ Ⅰ.
@@ -60,7 +60,7 @@ Ba vạch cho $3$ quả. Ⅰ Ⅰ Ⅰ.
 Mỗi hình chỉ một con. Vẽ $3$ con mèo.
 
 ::hint
-Xem mỗi hình ứng với bao nhiêu vật.
+Mỗi hình ứng với một con mèo. Em đếm lại xem đã vẽ đủ chưa.
 
 ::solution
 Mèo 🐱🐱🐱. Có $3$ hình.
@@ -70,7 +70,7 @@ Mèo 🐱🐱🐱. Có $3$ hình.
 Táo 🍎🍎🍎. Lê 🍐🍐. Táo hơn lê mấy quả?
 
 ::hint
-Xem mỗi hình ứng với bao nhiêu vật.
+Ghép mỗi quả lê với một quả táo rồi đếm số táo chưa có đôi.
 
 ::solution
 Mỗi hình một quả. $3-2=1$ quả.
@@ -78,8 +78,8 @@ Mỗi hình một quả. $3-2=1$ quả.
 
 ## Tóm tắt
 
-- Phân loại, đếm rồi vẽ từng hàng.
-- Đọc chú thích để biết mỗi hình chỉ bao nhiêu vật.
+- Chia các vật thành từng loại, đếm rồi vẽ mỗi loại thành một hàng.
+- Chú thích cho em biết mỗi hình đại diện cho bao nhiêu vật.
 
 ## Em tự kiểm tra
 
@@ -116,7 +116,7 @@ $16+9+14=39$ (túi): $16+9=25$, rồi $25+14=39$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Chia bút theo màu.
-2. Cứ một bút thì vẽ một chấm cùng màu.
-3. So sánh các hàng chấm.
+1. Cùng con chia bút thành từng nhóm theo màu.
+2. Mỗi chiếc bút ứng với một chấm cùng màu. Con vẽ mỗi màu thành một hàng.
+3. So sánh các hàng chấm xem màu nào có nhiều bút nhất, màu nào có ít nhất.
 :::

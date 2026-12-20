@@ -16,9 +16,9 @@ young: true
 🔵 1
 :::
 
-Có $2$ bi đỏ và $1$ bi xanh trong túi. Lấy ra một viên. Em có thể lấy được bi đỏ.
+Trong túi chỉ có $2$ viên bi đỏ và $1$ viên bi xanh. Nếu lấy một viên mà không nhìn, em có thể lấy được bi đỏ.
 
-Chắc chắn lấy được bi đỏ hoặc xanh. Không thể lấy được bi vàng. Có thể lấy được bi xanh.
+Viên bi em lấy chắc chắn là bi đỏ hoặc bi xanh. Trong túi không có bi vàng nên em không thể lấy được bi vàng. Còn bi xanh thì em có thể lấy được.
 
 ## Cùng làm 1
 
@@ -38,7 +38,7 @@ Chắc chắn đỏ vì tất cả đều đỏ.
 Túi có tất trắng và đen. Có thể lấy tất đen không?
 
 ::hint
-Thử kể hết các kết quả có thể xảy ra.
+Em kể tên các màu tất trong túi. Trong đó có màu em cần tìm không?
 
 ::solution
 Có thể vì có tất đen.
@@ -48,7 +48,7 @@ Có thể vì có tất đen.
 Hộp chỉ có bi xanh. Lấy được bi đỏ không?
 
 ::hint
-Thử kể hết các kết quả có thể xảy ra.
+Em chú ý hai tiếng “chỉ có”. Ngoài bi xanh, hộp còn bi màu nào khác không?
 
 ::solution
 Không thể vì không có bi đỏ.
@@ -60,7 +60,7 @@ Không thể vì không có bi đỏ.
 Hôm nay thứ Ba. Mai là thứ Tư?
 
 ::hint
-Thử kể hết các kết quả có thể xảy ra.
+Em đọc các ngày trong tuần theo thứ tự. Ngày sau thứ Ba có thay đổi không?
 
 ::solution
 Chắc chắn. Thứ Tư ngay sau thứ Ba.
@@ -70,7 +70,7 @@ Chắc chắn. Thứ Tư ngay sau thứ Ba.
 Rút một trong hai thẻ $2,4$. Số rút được nhỏ hơn $5$?
 
 ::hint
-Thử kể hết các kết quả có thể xảy ra.
+Em thử xét từng thẻ. Điều đề bài nói có đúng với cả hai thẻ không?
 
 ::solution
 Chắc chắn vì cả hai đều nhỏ hơn $5$.
@@ -78,9 +78,9 @@ Chắc chắn vì cả hai đều nhỏ hơn $5$.
 
 ## Tóm tắt
 
-- Chắc chắn lấy được bi đỏ hoặc xanh.
-- Không thể lấy được bi vàng.
-- Có thể lấy được bi xanh.
+- Lấy một viên trong túi này, em chắc chắn được bi đỏ hoặc bi xanh.
+- Không có bi vàng trong túi nên em không thể lấy được bi vàng.
+- Trong túi có bi xanh nên em có thể lấy được bi xanh.
 
 ## Em tự kiểm tra
 
@@ -117,7 +117,7 @@ $9-4=5$ (viên).
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bỏ tất hai màu vào túi.
-2. Đoán màu trước khi rút.
-3. Bỏ hết một màu rồi thử lại.
+1. Cùng con bỏ tất hai màu vào một chiếc túi không nhìn xuyên qua được.
+2. Con đoán màu rồi rút một chiếc tất ra để kiểm tra.
+3. Bỏ chiếc tất lại, lấy hết tất của một màu ra rồi thử đoán lần nữa.
 :::
