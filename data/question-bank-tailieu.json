@@ -385,6 +385,26 @@
    "grade": 6,
    "title": "ĐỀ KIỂM TRA GIỮA KÌ I - TOÁN 6 – TRƯỜNG THCS",
    "href": ""
+  },
+  "lokddd": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA HỌC KỲ II NĂM HỌC 2025 – 2026 MÔN TOÁN 6 – TRƯỜNG THCS BÍCH HOÀ",
+   "href": ""
+  },
+  "mz4olx": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA GIỮA HK I NĂM HỌC 2025-2026 Môn: TOÁN 6 – TRƯỜNG THCS NGUYỄN VĂN TIẾT",
+   "href": ""
+  },
+  "pci7dn": {
+   "grade": 6,
+   "title": "KIỂM TRA GIỮA KỲ II NĂM HỌC 2024-2025 – TRƯỜNG THCS HUỲNH THÚC KHÁNG",
+   "href": ""
+  },
+  "pueehg": {
+   "grade": 6,
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I MÔN TOÁN 6 – TRƯỜNG THCS TẢO DƯƠNG VĂN",
+   "href": ""
   }
  },
  "questions": [
@@ -49907,6 +49927,296 @@
    ],
    "answer": "A",
    "solution": "Ta có $52 - 122 = -(122 - 52) = -70$.",
+   "variant": false
+  },
+  {
+   "code": "jx753r",
+   "anchor": "jx753r-006-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố và hợp số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số sau, số nào là hợp số?",
+   "options": [
+    "2",
+    "99",
+    "1",
+    "11"
+   ],
+   "answer": "B",
+   "solution": "Hợp số là số tự nhiên lớn hơn 1, có nhiều hơn hai ước.\n- Số 2 và 11 là số nguyên tố.\n- Số 1 không phải số nguyên tố và không phải hợp số.\n- Số 99 lớn hơn 1 và có các ước là 1; 3; 9; 11; ... nên 99 là hợp số.",
+   "variant": false
+  },
+  {
+   "code": "ka4hyj",
+   "anchor": "ka4hyj-007-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Phép chia số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm thương của phép chia sau: $64 : (-8)$",
+   "options": [
+    "8",
+    "-8",
+    "6",
+    "-6"
+   ],
+   "answer": "B",
+   "solution": "Ta có $64 : (-8) = -8$.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số $\\dfrac{2}{3}$ là:",
+   "options": [
+    "$\\dfrac{3}{2}$",
+    "$\\dfrac{-3}{2}$",
+    "$\\dfrac{-2}{3}$",
+    "$\\dfrac{4}{9}$"
+   ],
+   "answer": "C",
+   "solution": "Số đối của phân số $\\dfrac{a}{b}$ là $-\\dfrac{a}{b}$. Vậy số đối của $\\dfrac{2}{3}$ là $-\\dfrac{2}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-10",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g6/order-of-operations",
+   "skill": "Tính hợp lý",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính hợp lý: $\\dfrac{3}{2} + 14,6 + 50\\% - 8,6$",
+   "options": [],
+   "answer": "8",
+   "solution": "Ta có: $1,5 + 14,6 + 0,5 - 8,6 = (1,5 + 0,5) + (14,6 - 8,6) = 2 + 6 = 8$.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-11",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g6/order-of-operations",
+   "skill": "Tính hợp lý",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính hợp lý: $8,4 \\cdot 3,7 + 6,3 \\cdot 8,4 - 4$",
+   "options": [],
+   "answer": "80",
+   "solution": "Ta có: $8,4 \\cdot (3,7 + 6,3) - 4 = 8,4 \\cdot 10 - 4 = 84 - 4 = 80$.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-12",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x biết: $x - 5,5 = 24,7$",
+   "options": [],
+   "answer": "30,2",
+   "solution": "Ta có: $x = 24,7 + 5,5 = 30,2$.",
+   "variant": false
+  },
+  {
+   "code": "lokddd",
+   "anchor": "lokddd-001-19",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Tìm n",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tìm số tự nhiên n biết $\\dfrac{1}{2 \\cdot 4} + \\dfrac{1}{4 \\cdot 6} + \\dots + \\dfrac{1}{n(n+2)} = \\dfrac{49}{200}$",
+   "options": [],
+   "answer": "98",
+   "solution": "Ta có: $\\dfrac{1}{2} \\cdot \\left(\\dfrac{2}{2 \\cdot 4} + \\dfrac{2}{4 \\cdot 6} + \\dots + \\dfrac{2}{n(n+2)}\\right) = \\dfrac{49}{200} \\Rightarrow \\dfrac{1}{2} \\cdot \\left(\\dfrac{1}{2} - \\dfrac{1}{4} + \\dfrac{1}{4} - \\dfrac{1}{6} + \\dots + \\dfrac{1}{n} - \\dfrac{1}{n+2}\\right) = \\dfrac{49}{200} \\Rightarrow \\dfrac{1}{2} \\cdot \\left(\\dfrac{1}{2} - \\dfrac{1}{n+2}\\right) = \\dfrac{49}{200} \\Rightarrow \\dfrac{1}{2} - \\dfrac{1}{n+2} = \\dfrac{49}{100} \\Rightarrow \\dfrac{1}{n+2} = \\dfrac{1}{2} - \\dfrac{49}{100} = \\dfrac{50-49}{100} = \\dfrac{1}{100} \\Rightarrow n+2 = 100 \\Rightarrow n = 98$.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Phép tính",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của phép tính $256 - 98 + 137$ là:",
+   "options": [
+    "21",
+    "217",
+    "259",
+    "295"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $256 - 98 + 137 = 158 + 137 = 295$.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số tự nhiên dưới đây, số nào là số nguyên tố?",
+   "options": [
+    "8",
+    "19",
+    "27",
+    "35"
+   ],
+   "answer": "B",
+   "solution": "Số 19 chỉ có hai ước là 1 và 19 nên 19 là số nguyên tố. Các số 8, 27, 35 là hợp số.",
+   "variant": false
+  },
+  {
+   "code": "mz4olx",
+   "anchor": "mz4olx-005-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Lũy thừa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết gọn tích $8.8.2.4$ bằng lũy thừa cơ số 8 là:",
+   "options": [
+    "8",
+    "$8^2$",
+    "$8^3$",
+    "$8^4$"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $8.8.2.4 = 8.8.(2.4) = 8.8.8 = 8^3$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-31",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Diện tích của một hình vuông có cạnh 5cm là",
+   "options": [
+    "$20 \\text{ cm}^2$",
+    "$25 \\text{ cm}$",
+    "$25 \\text{ cm}^2$",
+    "$20 \\text{ cm}$"
+   ],
+   "answer": "C",
+   "solution": "Diện tích hình vuông là $5 \\times 5 = 25 \\text{ cm}^2$.",
+   "variant": false
+  },
+  {
+   "code": "otda4l",
+   "anchor": "otda4l-004-32",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình vuông có mấy trục đối xứng?",
+   "options": [
+    "4.",
+    "1.",
+    "3.",
+    "2."
+   ],
+   "answer": "A",
+   "solution": "Hình vuông có 4 trục đối xứng.",
+   "variant": false
+  },
+  {
+   "code": "pci7dn",
+   "anchor": "pci7dn-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/g6-equivalent-fractions",
+   "skill": "Tìm số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của phân số -7/5 là",
+   "options": [
+    "7/5",
+    "-7/5",
+    "-5/7",
+    "5/7"
+   ],
+   "answer": "A",
+   "solution": "Số đối của phân số -7/5 là 7/5.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/multiplying-integers",
+   "skill": "Phép nhân số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính: $(-8) \\cdot (-25)$ kết quả là",
+   "options": [
+    "200",
+    "-200",
+    "-33",
+    "33"
+   ],
+   "answer": "A",
+   "solution": "$(-8) \\cdot (-25) = 8 \\cdot 25 = 200$.",
+   "variant": false
+  },
+  {
+   "code": "pueehg",
+   "anchor": "pueehg-018-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Phép tính số tự nhiên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả phép tính $17 \\cdot 85 + 15 \\cdot 17$ là:",
+   "options": [],
+   "answer": "1700",
+   "solution": "$17 \\cdot 85 + 15 \\cdot 17 = 17 \\cdot (85 + 15) = 17 \\cdot 100 = 1700$.",
    "variant": false
   }
  ]

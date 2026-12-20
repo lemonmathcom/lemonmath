@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 51552,
+  "questionCount": 51567,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -59241,6 +59241,20 @@
     "927ad959cad82298f6e2131e": {"source":"[[LM0]]Biết rằng [[LM1]], câu nào sau đây không đúng?[[LM2]]\n","en":"[[LM0]]Given [[LM1]], which statement is false?[[LM2]]\n"},
     "67df3e8dc230dd172520d35b": {"source":"[[LM0]]Hai tia [[LM1]] và [[LM2]] đối nhau[[LM3]]\n","en":"[[LM0]]Rays [[LM1]] and [[LM2]] are opposite rays[[LM3]]\n"},
     "01b940ff883be6f9f363e869": {"source":"[[LM0]]Góc [[LM1]] là góc bẹt[[LM2]]\n","en":"[[LM0]]Angle [[LM1]] is a straight angle[[LM2]]\n"},
-    "2e32346af660c67d58af6af7": {"source":"[[LM0]]Vì [[LM1]] nên hai tia [[LM2]] và [[LM3]] đối nhau, không phải hai tia [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Since [[LM1]], the opposite rays are [[LM2]] and [[LM3]], not [[LM4]] and [[LM5]].[[LM6]]\n"}
+    "2e32346af660c67d58af6af7": {"source":"[[LM0]]Vì [[LM1]] nên hai tia [[LM2]] và [[LM3]] đối nhau, không phải hai tia [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Since [[LM1]], the opposite rays are [[LM2]] and [[LM3]], not [[LM4]] and [[LM5]].[[LM6]]\n"},
+    "e2c9ebd972bbb8276d7b72fa": {"source":"[[LM0]]Hợp số là số tự nhiên lớn hơn [[LMONE1]], có nhiều hơn hai ước.[[LM2]]\n[[LM3]]\n[[LM4]]Số [[LM5]] và [[LM6]] là số nguyên tố.[[LM7]]\n[[LM8]]Số [[LMONE9]] không phải số nguyên tố và không phải hợp số.[[LM10]]\n[[LM11]]Số [[LM12]] lớn hơn [[LMONE13]] và có các ước là [[LMONE14]]; [[LM15]]; [[LM16]]; [[LM17]]; ... nên [[LM18]] là hợp số.[[LM19]]\n[[LM20]]\n","en":"[[LM0]]A composite number is a natural number greater than [[LMONE1]], having more than two divisors.[[LM2]]\n[[LM3]]\n[[LM4]]The numbers [[LM5]] and [[LM6]] are prime numbers.[[LM7]]\n[[LM8]]The number [[LMONE9]] is neither a prime nor a composite number.[[LM10]]\n[[LM11]]The number [[LM12]] is greater than [[LMONE13]] and its divisors are [[LMONE14]]; [[LM15]]; [[LM16]]; [[LM17]]; ... therefore [[LM18]] is a composite number.[[LM19]][[LM20]]\n"},
+    "ab5c5abf53daec389d1648c7": {"source":"[[LM0]]Tìm thương của phép chia sau: [[LM1]][[LM2]]\n","en":"[[LM0]]Find the quotient: [[LM1]][[LM2]]\n"},
+    "553eebb8dadd4b533b73f941": {"source":"[[LM0]]Số đối của phân số [[LM1]] là [[LM2]]. Vậy số đối của [[LM3]] là [[LM4]].[[LM5]]\n","en":"[[LM0]]The additive inverse of the fraction [[LM1]] is [[LM2]]. Therefore, the additive inverse of [[LM3]] is [[LM4]].[[LM5]]\n"},
+    "05ff39a85a8355d957daedeb": {"source":"[[LM0]]Tính hợp lý: [[LM1]][[LM2]]\n","en":"[[LM0]]Evaluate efficiently: [[LM1]][[LM2]]\n"},
+    "7c9d3aacf729de97a7d809f6": {"source":"[[LM0]]Tìm x biết: [[LM1]][[LM2]]\n","en":"[[LM0]]Find x given the equation [[LM1]][[LM2]]\n"},
+    "50c844a75c241e7f93b0489e": {"source":"[[LM0]]Tìm số tự nhiên n biết [[LM1]][[LM2]]\n","en":"[[LM0]]Find the natural number n given [[LM1]][[LM2]]\n"},
+    "0222cfa7e0f18766210b53f2": {"source":"Phép tính","en":"Arithmetic"},
+    "b2d9f3b63a7108f86022514f": {"source":"[[LM0]]Trong các số tự nhiên dưới đây, số nào là số nguyên tố?[[LM1]]\n","en":"[[LM0]]Among the following natural numbers, which one is a prime number?[[LM1]]\n"},
+    "fd6562ae227537f35d215b3f": {"source":"[[LM0]]Viết gọn tích [[LM1]] bằng lũy thừa cơ số [[LM2]] là:[[LM3]]\n","en":"[[LM0]]Write the product [[LM1]] as a power with base [[LM2]]:[[LM3]]\n"},
+    "a743c46d3fb621134ea7eb2f": {"source":"[[LM0]]Diện tích của một hình vuông có cạnh [[LM1]]cm là[[LM2]]\n","en":"[[LM0]]The area of a square with side [[LM1]] cm is[[LM2]]\n"},
+    "ddc7e3adb79fa5dd8f973033": {"source":"[[LM0]]Hình vuông có [[LM1]] trục đối xứng.[[LM2]]\n","en":"[[LM0]]A square has [[LM1]] axes of symmetry.[[LM2]]\n"},
+    "075d7b816cd8671d6b38363a": {"source":"[[LM0]]Số đối của phân số -[[LM1]]/[[LM2]] là [[LM3]]/[[LM4]].[[LM5]]\n","en":"[[LM0]]The opposite of the fraction -[[LM1]]/[[LM2]] is [[LM3]]/[[LM4]].[[LM5]]\n"},
+    "d3d224e7b93c43a469cddefd": {"source":"[[LM0]]Tính: [[LM1]] kết quả là[[LM2]]\n","en":"[[LM0]]Evaluate [[LM1]].[[LM2]]\n"},
+    "129d64183860ab1992fdf050": {"source":"Phép tính số tự nhiên","en":"Operations with natural numbers"}
   }
 }
