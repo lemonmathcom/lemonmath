@@ -363,7 +363,25 @@ function renderLibrary(lang, bankUrl, bankTitle, examUrl, examTitle, folders, ti
   ${renderLibraryResults(lang, documents, T.count, undefined, titles)}`;
 }
 
+/* The newest documents for the home page's "Mới bổ sung" box (20/12/2026): date, title and where the title link of the
+ * library card goes (the same address as in libraryCard and webPaperCard). */
+function documentHref(row, lang) {
+  if (row.url) {
+    const source = row.storage?.key, revised = source && footerVersions[source];
+    const key = revised ? source.slice(0, -4) + '-qr7.pdf' : source;
+    return revised ? PDF_ORIGIN + '/' + key : key ? '/api/dropbox-preview/library/' + key : row.url;
+  }
+  if (row.pdf_in && !row.slug) return worksheetDownload(row.pdf_in);
+  if (row.wordOnly) return PDF_ORIGIN + '/' + row.tep_word + '?download=1';
+  return row.pdfOnly ? PDF_ORIGIN + '/' + row.tep_pdf : row.slug ? onlineWorksheetUrl(lang, row) : lookupUrl(row.ma);
+}
+function latestDocuments(lang, n) {
+  return documents.filter((row) => /^\d{4}-\d{2}-\d{2}$/.test(row.ngay_dang || '') && row.tieu_de)
+    .map((row, i) => ({ row, i })).sort((a, b) => b.row.ngay_dang.localeCompare(a.row.ngay_dang) || a.i - b.i).slice(0, n)
+    .map(({ row }) => ({ date: row.ngay_dang, title: row.tieu_de, titleLang: 'vi', href: documentHref(row, lang) }));
+}
+
 const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown, pastPapersText[lang].search);
 
-module.exports = { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl, onlineWorksheetCredit, worksheetDownload,
+module.exports = { latestDocuments, libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl, onlineWorksheetCredit, worksheetDownload,
   pastPaperCount: pastPapers.length, pastPapersText, renderPastPapers };

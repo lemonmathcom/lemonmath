@@ -31,7 +31,7 @@ const { lessonMeta } = require('./lesson-meta');
 const { gradeMeta, chapterMeta } = require('./curriculum-meta');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit, worksheetDownload,
-  pastPaperCount, pastPapersText, renderPastPapers } = require('./library.js');
+  pastPaperCount, pastPapersText, renderPastPapers, latestDocuments } = require('./library.js');
 const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
 const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, prepareQuestionBank, translationSource, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
@@ -130,6 +130,13 @@ function gitDate(file) {
   try {
     const out = execFileSync('git', ['log', '-1', '--format=%cI', '--', file], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
     return out || null;
+  } catch (e) { return null; }
+}
+// the day a file first came into the repository (the home page's "Mới bổ sung" box, 20/12/2026)
+function gitAdded(file) {
+  try {
+    const out = execFileSync('git', ['log', '--diff-filter=A', '--follow', '--format=%cI', '--', file], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim().split('\n');
+    return out[out.length - 1] || null;
   } catch (e) { return null; }
 }
 const isoDay = (iso) => { if (!iso) return ''; const t = new Date(iso); return isNaN(t) ? '' : t.toISOString().slice(0, 10); };
@@ -1009,6 +1016,29 @@ function questionBankPage(lang, bank) {
 
 // assets/home-me.js goes into the home page itself (see homePage); "</" cannot end the script early
 const HOME_ME_JS = fs.readFileSync(path.join(__dirname, '..', 'assets', 'home-me.js'), 'utf8').replace(/<\//g, '<\\/');
+/* "Mới bổ sung" (20/12/2026, owner: "danh sách các tài liệu mới được bổ sung ở một góc nhỏ hơn, hiển thị được nhiều nhất các
+ * tài liệu, bài viết mới bổ sung mà không làm rối trang đầu"): one small box under the grades, newest first, one line each
+ * (date + title), about six lines high; the rest scrolls inside the box. Sources: the library (ngay_dang), articles for
+ * parents (date), handbooks (the day their file came in), the Hanoi papers and news (18/12), the TP.HCM papers (19/12). */
+function newBox(lang, d) {
+  const vi = lang === 'vi', items = [];
+  const add = (date, title, href, titleLang) => { if (/^\d{4}-\d{2}-\d{2}$/.test(date || '') && title && href) items.push({ date, title, href, titleLang }); };
+  const hn = require('./hn18/render');
+  if (vi && hn.available) add('2026-12-18', 'Đề và lời giải Toán Hà Nội 18/12/2026 · Lớp 5, 9, 12', '/vi/on-hk1/ha-noi-2026/');
+  add('2026-12-18', vi ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles', '/' + pressDir(lang) + '/');
+  if (vi) add('2026-12-19', '10 đề ôn kiểm tra chung TP.HCM 22/12 · Lớp 5, 9, 12', '/' + require('./hcm22/page').ROOT + '/');
+  PARENT_ARTICLES[lang].forEach((a) => add(a.meta.date || a.modified, (vi ? 'Bố mẹ đọc: ' : 'For parents: ') + a.meta.title, '/' + articleDir(lang, a) + '/'));
+  HANDBOOKS[lang].forEach((h) => add(isoDay(gitAdded(h.rel)) || h.modified, (vi ? 'Cẩm nang: ' : 'Handbook: ') + h.meta.title, '/' + handbookDir(lang, h) + '/'));
+  latestDocuments(lang, 40).forEach((x) => add(x.date, x.title, x.href, lang === x.titleLang ? '' : x.titleLang));
+  if (!items.length) return '';
+  const seen = new Set();
+  const list = items.map((x, i) => ({ x, i })).sort((a, b) => b.x.date.localeCompare(a.x.date) || a.i - b.i).map(({ x }) => x)
+    .filter((x) => !seen.has(x.href) && seen.add(x.href)).slice(0, 40);
+  const day = (iso) => iso.slice(8, 10) + '/' + iso.slice(5, 7);
+  return '<section class="home-new" aria-labelledby="new-h"><h2 id="new-h">' + (vi ? 'Mới bổ sung' : 'Recently added') + '</h2><ul class="hn-list" tabindex="0" aria-label="' + (vi ? 'Mới bổ sung' : 'Recently added') + '">' +
+    list.map((x) => '<li><time datetime="' + x.date + '">' + day(x.date) + '</time> <a href="' + esc(x.href) + '" title="' + esc(x.title) + '"' + (x.titleLang ? ' lang="' + x.titleLang + '"' : '') + '>' + esc(x.title) + '</a></li>').join('') +
+    '</ul><p class="hn-all"><a href="' + relDir(d, libraryDir(lang)) + '">' + (vi ? 'Xem tất cả tài liệu' : 'See all resources') + ' →</a></p></section>\n';
+}
 function homePage(lang) {
   const T = UI[lang], d = homeDir(lang), alt = homeDir(other(lang));
   const g10 = grades.find((g) => g.n === 10);
@@ -1092,17 +1122,17 @@ function homePage(lang) {
   // The "Bạn là…" card (meCard, assets/home-me.js) is no longer put on the page; the grade pages keep "Hôm nay học gì?".
   const body = '<div class="home-start home-simple">' +
     '<h1 class="sr">' + esc(T.h1) + '</h1>' + mascot({ cls: 'home-lemon', mood: 'wow' }) +
+    // "Học tiếp" (20/12/2026, owner: "học sinh có thể nhanh nhất vào được chỗ đang luyện tập tiếp của họ bằng một lối nhỏ"):
+    // one small button back to the last lesson this learner opened (lm-last, written by site.js); hidden on a new device
+    '<p class="home-continue" hidden><a href="#grades"><span aria-hidden="true">▶</span> <b>' + esc(lang === 'vi' ? 'Học tiếp' : 'Continue') + '</b> <span class="hc-t"></span></a></p>' +
+    '<script>(function(){try{var l=JSON.parse(localStorage.getItem("lm-last")||"null");if(!l||typeof l.u!=="string"||l.u.charAt(0)!=="/")return;var p=document.currentScript.previousElementSibling,a=p.querySelector("a");a.setAttribute("href",l.u);p.querySelector(".hc-t").textContent=l.t?"· "+l.t:"";p.hidden=false;}catch(e){}})();</script>' +
     '<nav class="home-audiences" aria-label="' + esc(T.audiences) + '">' + audienceLink(insightDir(lang), T.studentLink) +
     audienceLink(teachersDir(lang), T.teacherLink) + audienceLink(parentsDir(lang), T.parentLink) + '</nav>' +
     '<section id="grades" tabindex="-1" class="home-grades" aria-labelledby="grades-h"><h2 id="grades-h">' + esc(T.homeGrades) + '</h2>' +
     '<a class="skip" href="#quick-links">' + esc(T.skipGrades) + '</a>' +
     ['primary', 'middle', 'high'].map(levelBlock).join('\n') + '</section></div>\n' +
     // the six numbers come after the exams (Đợt 1): a visitor first chooses where to learn, then sees what else is here
-    // "Mới" (20/12/2026, owner: "chỉnh sửa giao diện bắt đầu trang"): the exam links and the news link sit in one small box
-    // instead of two centred lines of underlined text (one written with an inline style)
-    '<section class="home-new" aria-labelledby="new-h"><h2 id="new-h">' + (lang === 'vi' ? 'Mới trên Lemonmath' : 'New on Lemonmath') + '</h2><ul>' +
-    (lang === 'vi' && require('./hn18/render').available ? '<li><span aria-hidden="true">📝</span> <span>' + require('./hn18/render').shortLink + '</span></li>' : '') +
-    '<li><span aria-hidden="true">📰</span> <span><a href="' + relDir(d, pressDir(lang)) + '">' + (lang === 'vi' ? '20 góc nhìn về đề Toán Hà Nội ngày 18/12' : 'Hanoi maths exams, 18 December: 20 articles') + '</a></span></li></ul></section>\n' +
+    newBox(lang, d) +
     quickLinks + examSection + strengths + toolsHome(lang, d) +
     '<p class="lead fc-home"><a href="' + relDir(d, whyMaths.dir(lang)) + '">' + whyMaths.title[lang] + '</a> ' +
     (lang === 'vi' ? 'Chọn tình huống của em từ lớp 1 đến lớp 12.' : 'Choose a real-life problem for your grade, from 1 to 12.') + '</p>' +

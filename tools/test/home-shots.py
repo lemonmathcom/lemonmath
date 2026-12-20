@@ -12,7 +12,8 @@ base, label, out = sys.argv[1].rstrip('/'), sys.argv[2], sys.argv[3]
 os.makedirs(out, exist_ok=True)
 DEVICES = {'dienthoai': dict(viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True),
            'maytinh': dict(viewport={'width': 1366, 'height': 900})}
-WHO = {'moi': None, 'hocsinh': {'lm-role': 'student', 'lm-grade': 'g10'}}
+WHO = {'moi': None, 'hocsinh': {'lm-role': 'student', 'lm-grade': 'g10',
+       'lm-last': '{"u": "/vi/lop-10/", "t": "Mệnh đề và tập hợp", "g": "Lớp 10", "at": 1766200000000}'}}
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path=os.environ.get('CHROME') or None)
     for lang, path in (('vi', '/vi/'), ('en', '/')):
@@ -26,6 +27,11 @@ with sync_playwright() as p:
                 page.wait_for_timeout(600)
                 f = os.path.join(out, '%s-%s-%s-%s.png' % (label, lang, dev, who))
                 page.screenshot(path=f)
+                if dev == 'dienthoai' and who == 'moi':
+                    box = page.query_selector('.home-new')
+                    if box:
+                        box.scroll_into_view_if_needed()
+                        page.screenshot(path=f.replace('.png', '-moi-bo-sung.png'))
                 print(f)
                 ctx.close()
     browser.close()

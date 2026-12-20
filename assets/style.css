@@ -2412,17 +2412,27 @@ body:has(.print-lesson) .foot-print { display: none; }
 .home-simple .home-audiences b { display: none; }
 .home-simple .home-grades h2 { text-align: center; }
 .home-simple .gbadge { display: none; }
-.home-new { max-width: 760px; margin: 22px auto 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
-.home-new h2 { margin: 0 0 6px; font-size: 1rem; color: var(--muted); }
-.home-new ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.home-new li { display: flex; gap: 8px; line-height: 1.5; }
-.home-new a { font-weight: 700; }
+/* "Học tiếp": one small pill, only on a device that has opened a lesson before */
+.home-continue { margin: -4px 0 14px; text-align: center; }
+.home-continue[hidden] { display: none; }
+.home-continue a { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-height: 44px; padding: 8px 18px; border-radius: 999px; background: var(--lemon); color: var(--lemon-ink); font-weight: 600; text-decoration: none; box-shadow: var(--sh-1, none); }
+.home-continue a:is(:hover, :focus-visible) { filter: brightness(1.04); }
+.home-continue .hc-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+/* "Mới bổ sung": a small box, one line per item, about six lines high; the rest scrolls inside the box */
+.home-new { max-width: 760px; margin: 18px auto 0; padding: 10px 14px 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.home-new h2 { margin: 0 0 4px; font-size: .9rem; color: var(--muted); letter-spacing: .02em; }
+.hn-list { list-style: none; margin: 0; padding: 0 4px 0 0; max-height: 9.6em; overflow-y: auto; font-size: .9rem; line-height: 1.6; overscroll-behavior: contain; }
+.hn-list li { display: flex; gap: 8px; min-width: 0; }
+.hn-list time { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+.hn-list a { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-decoration: none; }
+.hn-list a:hover { text-decoration: underline; }
+.hn-all { margin: 4px 0 0; font-size: .85rem; text-align: right; }
 .home-new + .home-quick { margin-top: 18px; }
 @media screen and (max-width: 520px) {
   .home-simple { padding-top: 4px; }
   .home-simple .home-lemon { width: 80px; margin-bottom: 10px; }
   .home-simple .home-audiences { gap: 8px; margin-bottom: 14px; }
   .home-simple .home-audiences a { min-height: 52px; padding: 8px 4px; font-size: 1.05rem; border-radius: 14px; }
-  .home-new { margin-top: 16px; padding: 12px 14px; }
-  .home-new li { font-size: .95rem; }
+  .home-new { margin-top: 14px; }
+  .hn-list a { white-space: nowrap; }
 }
