@@ -11,13 +11,13 @@ minutes: 15
 - Solve word problems using these operations.
 :::
 
-A roll of electric cable is $2.35$ m long, and another piece of cable is $45$ cm long. You want to change $2.35$ m into centimetres and $45$ cm into metres.
+You have a roll of electrical cable $2.35$ m long and another piece measuring $45$ cm. Try converting $2.35$ m to centimetres and $45$ cm to metres.
 
-How many centimetres is $2.35$ m, and how many metres is $45$ cm? Is there a very quick way to change them?
+How many centimetres is $2.35$ m? How many metres is $45$ cm? Watch what happens to the decimal point each time.
 
 ## Let's explore
 
-We have $1$ m $=100$ cm, so changing metres to centimetres means multiplying by $100$:
+Since $1$ m $=100$ cm, you multiply by $100$ to convert metres to centimetres:
 $$2.35\times100=\dfrac{235}{100}\times100=235.$$
 So $2.35$ m $=235$ cm. The decimal point of $2.35$ has moved two places to the right.
 
@@ -161,7 +161,7 @@ So a) $100$; b) $100$.
 - Dividing by $10$; $100$; $1000$; ...: move the decimal point **left** by one, two, three, ... places.
 - Multiplying by $0.1$; $0.01$; ... is dividing by $10$; $100$; ...
 - Dividing by $0.1$; $0.01$; ... is multiplying by $10$; $100$; ...
-- Write the digit $0$ if digits are missing; change units of measurement by multiplying or dividing by $10$; $100$; $1000$.
+- Use a $0$ to fill an empty place. To convert units, you can multiply or divide by $10$, $100$ or $1000$.
 
 ## Practice
 
@@ -294,7 +294,7 @@ Suppose each packet of biscuits has mass $0.12$ kg. What is the mass in kilogram
 **What you need:** several equal packets put together: use multiplication.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many packets are there? What does each weigh?
 2. Multiply $0.12$ by $1000$ by moving the decimal point.
 
 ::solution

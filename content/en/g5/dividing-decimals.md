@@ -11,15 +11,15 @@ minutes: 20
 - Solve word problems using the division of decimals.
 :::
 
-A ribbon $8.4$ m long is cut into $4$ equal pieces. How many metres long is each piece?
+Imagine you have a ribbon $8.4$ m long. If you cut it into $4$ equal pieces, how long is each piece?
 
-To find out, you have to divide $8.4$ by $4$. This lesson shows you how to divide decimals and where to put the decimal point in the quotient.
+To find the length of each piece, divide $8.4$ by $4$. When you reach the tenths, where should the decimal point go in the quotient?
 
 ## Let's explore
 
 Change $8.4$ m $=84$ dm. Dividing $84$ dm into $4$ equal parts gives $84\div4=21$ dm each, which is $2.1$ m. So $8.4\div4=2.1$.
 
-We can also divide straight away without changing units: divide the whole-number part $8\div4=2$, write the decimal point in the quotient, then divide the tenths digit $4\div4=1$. The quotient is $2.1$.
+Do you need to change units every time? Try dividing the whole-number part first, $8\div4=2$. Write the decimal point in the quotient, then divide the tenths, $4\div4=1$. The quotient is $2.1$.
 
 ![Dividing decimals: the quotient stays the same. Multiply both the dividend and divisor by 10.](/assets/img/lemonmath80/en/LM-025-g5-dividing-decimals.svg)
 
@@ -143,7 +143,7 @@ So $10\div3\approx3.33$.
 - Dividing a decimal by a whole number: divide the whole-number part, write the decimal point in the quotient, then carry on dividing the decimal digits.
 - If there is a remainder, write a digit $0$ to the right of the remainder and carry on; the quotient may be a decimal.
 - Dividing by a decimal: move the decimal point in both the dividend and the divisor to the right by the same number of places, then divide as by a whole number.
-- You can round the quotient when the division does not end, and check by multiplying.
+- If the division never ends, you can round the quotient and check your estimate by multiplying.
 - Dividing by a number less than $1$ gives a quotient greater than the dividend.
 
 ## Practice
@@ -195,7 +195,7 @@ Work out: a) $6.3\div0.7$; b) $9.6\div0.16$; c) $15\div0.6$.
 **What you need:** move the decimal point in both the dividend and the divisor to the right by the same number of places, then divide.
 
 **Steps:**
-1. Count the decimal places in the divisor.
+1. How many decimal places does the divisor have?
 2. Move the decimal point in the dividend (write the digit $0$ if there are not enough), then divide.
 
 ::solution
@@ -269,7 +269,7 @@ Suppose $3.5$ kg of apples costs $87\,500$ dong. How much does $1$ kg of apples 
 **What you need:** the price of $1$ kg is the total cost divided by the number of kilograms.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What are the total cost and the mass in kilograms?
 2. Divide $87\,500$ by $3.5$. Remember the unit.
 
 ::solution

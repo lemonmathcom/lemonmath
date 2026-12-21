@@ -11,13 +11,13 @@ minutes: 15
 - Giải bài toán có lời văn bằng các phép tính này.
 :::
 
-Một cuộn dây điện dài $2{,}35$ m, còn một đoạn dây khác dài $45$ cm. Em muốn đổi $2{,}35$ m ra xăng-ti-mét và $45$ cm ra mét.
+Em có một cuộn dây điện dài $2{,}35$ m và một đoạn dây khác dài $45$ cm. Hãy thử đổi $2{,}35$ m ra xăng-ti-mét rồi đổi $45$ cm ra mét.
 
-$2{,}35$ m bằng bao nhiêu xăng-ti-mét, và $45$ cm bằng bao nhiêu mét? Có cách nào đổi thật nhanh không?
+$2{,}35$ m bằng bao nhiêu xăng-ti-mét? Còn $45$ cm bằng bao nhiêu mét? Em để ý xem dấu phẩy dịch chuyển thế nào nhé.
 
 ## Cùng khám phá
 
-Ta có $1$ m $=100$ cm, nên đổi mét ra xăng-ti-mét là nhân với $100$:
+Vì $1$ m $=100$ cm nên để đổi mét ra xăng-ti-mét, em nhân với $100$:
 $$2{,}35\times100=\dfrac{235}{100}\times100=235.$$
 Vậy $2{,}35$ m $=235$ cm. Dấu phẩy của $2{,}35$ đã chuyển sang phải hai chữ số.
 
@@ -161,7 +161,7 @@ Vậy a) $100$; b) $100$.
 - Chia cho $10$; $100$; $1000$; ...: chuyển dấu phẩy sang **trái** một, hai, ba, ... chữ số.
 - Nhân với $0{,}1$; $0{,}01$; ... là chia cho $10$; $100$; ...
 - Chia cho $0{,}1$; $0{,}01$; ... là nhân với $10$; $100$; ...
-- Thiếu chữ số thì viết thêm chữ số $0$; đổi đơn vị đo bằng cách nhân hoặc chia với $10$; $100$; $1000$.
+- Nếu thiếu chữ số, em viết thêm chữ số $0$. Khi đổi đơn vị đo, em có thể nhân hoặc chia cho $10$, $100$ hoặc $1000$.
 
 ## Luyện tập
 
@@ -294,7 +294,7 @@ Giả sử mỗi gói bánh nặng $0{,}12$ kg. Hỏi $1000$ gói bánh như th�
 **Kiến thức:** nhiều gói bằng nhau gộp lại: dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Có mấy gói? Mỗi gói nặng bao nhiêu?
 2. Nhân $0{,}12$ với $1000$ bằng cách chuyển dấu phẩy.
 
 ::solution
