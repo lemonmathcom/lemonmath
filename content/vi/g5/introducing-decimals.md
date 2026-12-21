@@ -11,15 +11,15 @@ minutes: 20
 - So sánh được hai số thập phân và sắp xếp các số thập phân theo thứ tự.
 :::
 
-Trong buổi tập chạy $100$ m, Nam chạy hết $18{,}4$ giây, còn Mai chạy hết $18{,}25$ giây. Thầy giáo ghi kết quả bằng những số có dấu phẩy.
+Trong buổi tập chạy $100$ m, Nam chạy hết $18{,}4$ giây, còn Mai hết $18{,}25$ giây. Em có để ý dấu phẩy trong mỗi số đo thời gian không?
 
-Hai số này đọc như thế nào? Và ai chạy nhanh hơn? Bài này giúp em trả lời cả hai câu hỏi.
+Em đọc hai số ấy thế nào? Hãy thử so sánh hai số đo thời gian để xem ai chạy nhanh hơn nhé.
 
 ## Khái niệm số thập phân
 
 ### Cùng khám phá
 
-Bạn Mai cao $1$ m $35$ cm. Em đổi chiều cao đó thành một số duy nhất.
+Mai cao $1$ m $35$ cm. Nếu chỉ dùng đơn vị mét, em sẽ viết chiều cao của Mai thế nào?
 
 - $1$ dm là $\dfrac{1}{10}$ m, ta viết $0{,}1$ m.
 - $1$ cm là $\dfrac{1}{100}$ m, ta viết $0{,}01$ m.
@@ -179,8 +179,8 @@ Vậy thứ tự từ bé đến lớn là $5{,}99$; $6{,}09$; $6{,}1$; $6{,}9$.
 - Số thập phân gồm phần nguyên và phần thập phân, ngăn cách bởi dấu phẩy.
 - Các hàng thập phân: phần mười ($0{,}1$), phần trăm ($0{,}01$), phần nghìn ($0{,}001$); mỗi hàng bé hơn hàng trước $10$ lần.
 - Viết thêm hoặc bỏ chữ số $0$ ở **cuối** phần thập phân thì giá trị không đổi; chữ số $0$ ở giữa thì không được bỏ.
-- So sánh: phần nguyên trước, rồi các hàng thập phân từ trái sang phải.
-- Muốn dễ so sánh, viết cho hai số có cùng số chữ số ở phần thập phân.
+- Em so sánh phần nguyên trước. Nếu bằng nhau, hãy so sánh lần lượt từng hàng thập phân từ trái sang phải.
+- Để dễ so sánh, em có thể viết hai số sao cho phần thập phân có cùng số chữ số.
 
 ## Luyện tập
 
@@ -201,7 +201,7 @@ d) $\dfrac{123}{1000}$.
 **Kiến thức:** $\dfrac{1}{10}=0{,}1$, $\dfrac{1}{100}=0{,}01$, $\dfrac{1}{1000}=0{,}001$.
 
 **Gợi ý các bước:**
-1. Mẫu số cho biết có bao nhiêu chữ số ở phần thập phân.
+1. Em đếm xem mẫu số có bao nhiêu chữ số không ở cuối.
 2. Chú ý viết chữ số $0$ ở hàng không có gì.
 
 ::solution
@@ -360,7 +360,7 @@ Giả sử ba bạn chạy $60$ m với thời gian: An $10{,}5$ giây, Bình $1
 **Kiến thức:** thời gian ít hơn thì chạy nhanh hơn.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Bạn nào chạy mất ít thời gian nhất?
 2. Viết ba số có cùng hai chữ số ở phần thập phân rồi so sánh.
 
 ::solution

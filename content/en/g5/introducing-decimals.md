@@ -11,15 +11,15 @@ minutes: 20
 - Compare two decimals and put decimals in order.
 :::
 
-In a $100$ m practice run, Nam took $18.4$ seconds and Mai took $18.25$ seconds. The teacher wrote the results as numbers with a dot in them.
+In a $100$ m practice run, Nam took $18.4$ seconds and Mai took $18.25$ seconds. Notice the decimal point in each time.
 
-How do you read these numbers? And who ran faster? This lesson helps you answer both questions.
+How do you read these numbers? Try comparing the two times to see who ran faster.
 
 ## The idea of a decimal
 
 ### Let's explore
 
-Mai is $1$ m $35$ cm tall. Let us write her height as a single number.
+Mai is $1$ m $35$ cm tall. How could you write her height using just metres?
 
 - $1$ dm is $\dfrac{1}{10}$ of a metre, which we write as $0.1$ m.
 - $1$ cm is $\dfrac{1}{100}$ of a metre, which we write as $0.01$ m.
@@ -179,8 +179,8 @@ So the order from least to greatest is $5.99$; $6.09$; $6.1$; $6.9$.
 - A decimal has a whole-number part and a decimal part, separated by the decimal point.
 - The decimal places are tenths ($0.1$), hundredths ($0.01$) and thousandths ($0.001$); each place is $10$ times smaller than the one before.
 - Adding or removing the digit $0$ at the **end** of the decimal part does not change the value; a digit $0$ in the middle must not be removed.
-- To compare, look at the whole-number parts first, then the decimal places from left to right.
-- To make comparing easier, write both numbers with the same number of digits in the decimal part.
+- Compare the whole-number parts first. If they match, compare the decimal digits from left to right.
+- To make the comparison easier, you can write both numbers with the same number of decimal places.
 
 ## Practice
 
@@ -201,7 +201,7 @@ d) $\dfrac{123}{1000}$.
 **What you need:** $\dfrac{1}{10}=0.1$, $\dfrac{1}{100}=0.01$, $\dfrac{1}{1000}=0.001$.
 
 **Steps:**
-1. The denominator tells you how many digits there are in the decimal part.
+1. Count the zeros at the end of the denominator.
 2. Remember to write a $0$ in any place that is empty.
 
 ::solution
@@ -360,7 +360,7 @@ Suppose three friends run $60$ m in these times: An $10.5$ seconds, Binh $10.25$
 **What you need:** the shorter time means the faster runner.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Who took the least time to finish?
 2. Write the three numbers with two digits in the decimal part, then compare.
 
 ::solution

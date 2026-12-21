@@ -11,15 +11,15 @@ minutes: 20
 - Giải bài toán thực tế có số đo viết bằng số thập phân.
 :::
 
-Bác Tư cân một túi xoài, cân điện tử hiển thị $2{,}347$ kg. Khi bán, bác nói: "Túi này khoảng $2{,}3$ ki-lô-gam."
+Khi bác Tư cân túi xoài, màn hình cân điện tử hiện $2{,}347$ kg. Bác nói với khách: "Túi này khoảng $2{,}3$ ki-lô-gam."
 
-Số $2{,}347$ kg là bao nhiêu ki-lô-gam và bao nhiêu gam? Và vì sao bác nói "khoảng $2{,}3$ kg"? Bài này giải đáp cả hai câu hỏi.
+$2{,}347$ kg là bao nhiêu ki-lô-gam và bao nhiêu gam? Vì sao bác Tư lại nói "khoảng $2{,}3$ kg"? Em hãy thử đổi đơn vị đo rồi làm tròn nhé.
 
 ## Viết số đo đại lượng dưới dạng số thập phân
 
 ### Cùng khám phá
 
-Em viết $2$ m $35$ cm thành số đo có một đơn vị. Vì $1$ cm là $\dfrac{1}{100}$ m, nên $35$ cm là $\dfrac{35}{100}$ m, tức là $0{,}35$ m. Do đó $2$ m $35$ cm $=2{,}35$ m.
+Trước hết, ta thử viết $2$ m $35$ cm theo mét. Vì $1$ cm bằng $\dfrac{1}{100}$ m nên $35$ cm bằng $\dfrac{35}{100}$ m, tức là $0{,}35$ m. Vậy $2$ m $35$ cm $=2{,}35$ m.
 
 Làm tương tự với túi xoài của bác Tư. Vì $1$ g là $\dfrac{1}{1000}$ kg, nên $347$ g là $\dfrac{347}{1000}$ kg, tức là $0{,}347$ kg. Do đó $2{,}347$ kg là $2$ kg $347$ g.
 
@@ -192,7 +192,7 @@ Cân điện tử hiển thị $2{,}347$ kg. Bác Tư ghi khối lượng làm t
 - Số chữ số thập phân phụ thuộc hai đơn vị hơn kém nhau $10$, $100$ hay $1000$ lần.
 - Làm tròn: nhìn chữ số ngay bên phải hàng làm tròn; bé hơn $5$ thì giữ nguyên, từ $5$ trở lên thì tăng thêm $1$.
 - Làm tròn đến hàng nào thì chỉ giữ lại các chữ số đến hàng đó.
-- Muốn so sánh số đo khác đơn vị, em đưa về cùng một đơn vị dưới dạng số thập phân.
+- Khi hai số đo khác đơn vị, em hãy viết cả hai dưới dạng số thập phân cùng đơn vị rồi so sánh.
 
 ## Luyện tập
 
@@ -401,7 +401,7 @@ Giả sử một chiếc cân điện tử hiển thị $12{,}348$ kg. Hãy làm
 **Kiến thức:** làm tròn đến hàng nào thì nhìn chữ số ngay bên phải hàng đó.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Em cần làm tròn đến những hàng nào?
 2. Làm tròn lần lượt, mỗi lần bắt đầu từ số $12{,}348$ ban đầu, không làm tròn từ kết quả trước.
 
 ::solution

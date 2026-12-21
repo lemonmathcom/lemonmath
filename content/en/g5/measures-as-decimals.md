@@ -11,15 +11,15 @@ minutes: 20
 - Solve real-life problems with measurements written as decimals.
 :::
 
-Mr Tu weighs a bag of mangoes and the digital scale shows $2.347$ kg. When he sells it he says, "This bag is about $2.3$ kilograms."
+Mr Tu puts a bag of mangoes on his digital scale. It reads $2.347$ kg, but he tells his customer, "This bag weighs about $2.3$ kilograms."
 
-How many kilograms and how many grams is $2.347$ kg? And why does he say "about $2.3$ kg"? This lesson answers both questions.
+How many kilograms and grams make up $2.347$ kg? Why does Mr Tu say "about $2.3$ kg"? Try converting the measurement and rounding it.
 
 ## Writing measurements as decimals
 
 ### Let's explore
 
-Let us write $2$ m $35$ cm as a measurement in one unit. Since $1$ cm is $\dfrac{1}{100}$ of a metre, $35$ cm is $\dfrac{35}{100}$ m, which is $0.35$ m. So $2$ m $35$ cm $=2.35$ m.
+First, let’s write $2$ m $35$ cm using only metres. Since $1$ cm is $\dfrac{1}{100}$ of a metre, $35$ cm is $\dfrac{35}{100}$ of a metre, or $0.35$ m. So $2$ m $35$ cm $=2.35$ m.
 
 Do the same for Mr Tu's mangoes. Since $1$ g is $\dfrac{1}{1000}$ of a kilogram, $347$ g is $\dfrac{347}{1000}$ kg, which is $0.347$ kg. So $2.347$ kg is $2$ kg $347$ g.
 
@@ -192,7 +192,7 @@ So he writes $2.3$ kg, which is $47$ g away from the reading.
 - The number of decimal places depends on whether the two units are $10$, $100$ or $1000$ times apart.
 - Rounding: look at the digit immediately to the right of the rounding place; less than $5$ means keep, $5$ or more means add $1$.
 - When you round to a place, keep only the digits up to that place.
-- To compare measurements in different units, write them in the same unit as decimals.
+- If the units differ, write both measurements as decimals in the same unit before comparing them.
 
 ## Practice
 
@@ -401,7 +401,7 @@ Suppose a digital scale shows $12.348$ kg. Round this mass to one decimal place 
 **What you need:** to round to a place, look at the digit immediately to the right of that place.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which two places are you rounding to?
 2. Round each time starting from the original $12.348$, not from the previous result.
 
 ::solution
