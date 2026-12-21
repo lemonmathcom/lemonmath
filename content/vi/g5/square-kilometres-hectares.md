@@ -11,9 +11,9 @@ minutes: 20
 - Giải bài toán thực tế về diện tích có nhiều đơn vị.
 :::
 
-Khu rừng hình chữ nhật dài $5$ km và rộng $3$ km. Tính diện tích theo mét vuông sẽ ra một số rất lớn.
+Em hãy hình dung một khu rừng hình chữ nhật dài $5$ km, rộng $3$ km. Tính theo mét vuông, diện tích khu rừng sẽ là một số rất lớn.
 
-Diện tích khu rừng là bao nhiêu mét vuông? Và có đơn vị nào tiện hơn để nói về những mảnh đất lớn như vậy không?
+Khu rừng rộng bao nhiêu mét vuông? Em thử nghĩ xem có đơn vị nào giúp ta viết số đo diện tích ấy gọn hơn không?
 
 ## Ki-lô-mét vuông
 
@@ -30,7 +30,7 @@ label 2.5,0.5 "dài 5 km"
 label 4,1.5 "rộng 3 km"
 :::
 
-Đổi ra mét: $5$ km $=5000$ m và $3$ km $=3000$ m. Diện tích khu rừng là $5000\times3000=15\,000\,000\ \text{m}^2$.
+Trước hết, em đổi hai kích thước ra mét. Ta có $5$ km $=5000$ m và $3$ km $=3000$ m. Vậy diện tích khu rừng là $5000\times3000=15\,000\,000\ \text{m}^2$.
 
 Số này có tới tám chữ số. Để gọn hơn, người ta dùng đơn vị **ki-lô-mét vuông**, kí hiệu $\text{km}^2$. Ki-lô-mét vuông là diện tích của hình vuông có cạnh dài $1$ km.
 
@@ -39,7 +39,7 @@ $1\ \text{km}^2$ là diện tích hình vuông cạnh $1$ km. Vì $1$ km $=1000$
 $$1\ \text{km}^2=1000\times1000=1\,000\,000\ \text{m}^2.$$
 :::
 
-Vì sao đơn vị diện tích hơn kém nhau nhiều lần như vậy? Cạnh dài hơn $1000$ lần thì diện tích lớn hơn $1000\times1000$ lần. Khu rừng có diện tích $5\times3=15\ \text{km}^2$, đúng bằng $15\,000\,000\ \text{m}^2$.
+Vì sao hai đơn vị này chênh lệch nhiều đến vậy? Khi cạnh hình vuông gấp $1000$ lần, diện tích gấp $1000\times1000$ lần. Khu rừng rộng $5\times3=15\ \text{km}^2$, đúng bằng $15\,000\,000\ \text{m}^2$.
 
 **Kết nối.** Em đã biết $1\ \text{m}^2=100\ \text{dm}^2$ vì $1$ m $=10$ dm. Cách lập luận ở đây giống hệt như vậy.
 
@@ -186,7 +186,7 @@ $$35\,000-20\,000=15\,000\ \text{(m}^2\text{)}.$$
 - $1\ \text{km}^2=1\,000\,000\ \text{m}^2$.
 - $1$ ha $=1\ \text{hm}^2=10\,000\ \text{m}^2$ và $1\ \text{km}^2=100$ ha.
 - Hai đơn vị đo diện tích liền nhau hơn kém nhau $100$ lần.
-- Đổi từ đơn vị lớn sang bé thì nhân, từ bé sang lớn thì chia, mỗi bậc là $100$.
+- Từ đơn vị lớn sang đơn vị bé, mỗi bậc em nhân với $100$. Đổi theo chiều ngược lại, em chia cho cùng số đó.
 - Muốn so sánh hoặc tính với các số đo khác đơn vị, em đưa về cùng một đơn vị.
 
 ## Luyện tập
@@ -263,7 +263,7 @@ a) $3\ \text{dam}^2=?\ \text{m}^2$; b) $5\ \text{hm}^2=?\ \text{dam}^2$; c) $40\
 **Kiến thức:** hai đơn vị đo diện tích liền nhau hơn kém nhau $100$ lần.
 
 **Gợi ý các bước:**
-1. Đếm xem có bao nhiêu bậc giữa hai đơn vị.
+1. Trên bảng đơn vị đo diện tích, em cần đi qua mấy bậc?
 2. Mỗi bậc nhân hoặc chia $100$.
 
 ::solution
@@ -293,7 +293,7 @@ Giả sử một khu bảo tồn hình chữ nhật dài $8$ km và rộng $5$ k
 **Kiến thức:** hai số đo cùng đơn vị ki-lô-mét; $1\ \text{km}^2=100$ ha.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì? Tính diện tích bằng $\text{km}^2$.
+1. Em tính diện tích theo $\text{km}^2$ bằng phép tính nào?
 2. Đổi kết quả ra héc-ta.
 
 ::solution
