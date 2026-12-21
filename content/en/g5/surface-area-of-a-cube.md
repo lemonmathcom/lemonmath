@@ -10,13 +10,13 @@ minutes: 15
 - Solve real-life problems: wrapping paper, painting a box.
 :::
 
-Nam has a gift box in the shape of a cube. Its edge is $10$ cm long. Nam wants to cover the whole box with coloured paper. How many square centimetres of paper does he need?
+Nam wants to wrap a cube-shaped gift box in coloured paper. Each edge is $10$ cm long. How many square centimetres of paper will cover the whole box?
 
-You do not need to measure every face. What is special about a cube that lets a few multiplications do the job? Let us find out.
+Do you need to measure every face? Look at the faces of a cube. What do they all have in common?
 
 ## Let's explore
 
-Imagine Nam cuts the box along some edges and lays it flat. He gets $6$ equal squares, each with a side of $10$ cm.
+Imagine Nam cutting along a few edges and laying the box flat. You see $6$ equal squares, each with sides $10$ cm long.
 
 :::diagram The net of the gift box: 4 side faces and 2 bases
 alt: A net made of 6 equal squares: a row of 4 squares for the side faces, and two more squares for the bases, one above and one below the second square
@@ -124,7 +124,7 @@ So he paints $45\ \text{dm}^2$.
 **Check.** The total surface area is $9\times6=54\ (\text{dm}^2)$. Taking away the lid, $9\ \text{dm}^2$, leaves $54-9=45\ (\text{dm}^2)$. The results agree.
 :::
 
-Now we work backwards: we know the area and want the edge.
+If you know the area, how can you find the edge length?
 
 :::example Find the edge
 The total surface area of a cube is $96\ \text{cm}^2$. Find the length of its edge.
@@ -165,13 +165,13 @@ If you are given the lateral surface area instead, divide by $4$ (not $6$) to ge
 - Lateral surface area ($4$ side faces): $S_{\text{lat}}=a\times a\times4$.
 - Total surface area (all $6$ faces): $S_{\text{total}}=a\times a\times6$.
 - An object with no lid has only $5$ faces: multiply the area of one face by $5$.
-- Given an area, to find the edge: divide to get the area of one face, then find the number that multiplies by itself to give it.
+- Divide the given area by the number of faces it covers. Then find the number that gives the area of one face when multiplied by itself.
 - Always write the area with a square unit, for example $\text{cm}^2$.
 The opening question asked how much paper Nam needs to cover the box: that is the total surface area, the area of one face times the number of faces. Remember to count the faces you need, and practise a few more until it feels easy.
 
 ## Practice
 
-**A question to start with.** Which faces make up the lateral surface?
+**A question to start with.** Does the lateral surface include the top and bottom of the box?
 
 :::exercise
 Find the lateral surface area of a cube with edge $4$ cm.
