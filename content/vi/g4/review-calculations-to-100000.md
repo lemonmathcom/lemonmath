@@ -10,13 +10,13 @@ minutes: 15
 - Thử lại kết quả và giải bài toán có lời văn bằng các phép tính này.
 :::
 
-Tháng Một, một cửa hàng bán được $23\,456$ quyển vở, sang tháng Hai bán thêm $18\,749$ quyển nữa. Cả hai tháng, cửa hàng bán được bao nhiêu quyển vở?
+Tháng Một, một cửa hàng bán được $23\,456$ quyển vở. Tháng Hai, cửa hàng bán được $18\,749$ quyển. Cả hai tháng cửa hàng bán được bao nhiêu quyển vở?
 
-Em đã đặt tính từ lớp $3$ rồi. Nhưng với số lớn, chỉ sơ ý một chút là lệch cột hoặc quên số nhớ. Ta ôn lại cách làm cả bốn phép tính, từng bước một, để gặp số lớn em vẫn làm chắc tay.
+Em đã biết đặt tính từ lớp $3$. Khi số có nhiều chữ số, em làm thế nào để khỏi viết lệch cột hay quên số nhớ? Mình cùng ôn lại bốn phép tính và thử lại kết quả nhé.
 
 ## Cùng khám phá
 
-Chữ "cả hai tháng" cho em biết phải làm phép cộng. Ta đặt tính sao cho các chữ số cùng hàng thẳng cột, vì chỉ những chữ số cùng hàng mới cộng được với nhau. Rồi cộng từ phải sang trái:
+Để biết cả hai tháng bán được bao nhiêu quyển vở, em cộng số vở bán trong từng tháng. Em đặt các chữ số cùng hàng thẳng cột để cộng đơn vị với đơn vị, chục với chục, rồi tiếp tục sang trái.
 
 $$\begin{array}{r} 23\,456\\ +\ 18\,749\\ \hline 42\,205 \end{array}$$
 
@@ -41,7 +41,7 @@ Vì sao thử lại được? Vì phép cộng và phép trừ là hai phép ng�
 
 ## Ví dụ
 
-Ta bắt đầu bằng một phép cộng phải nhớ nhiều lần. Em chú ý số nhớ ở mỗi hàng.
+Ở phép cộng này, em cần nhớ nhiều lần. Trước khi cộng cột tiếp theo, em thử nhắc lại số vừa nhớ nhé.
 
 :::example Phép cộng
 Tính $35\,628+24\,975$.
@@ -55,7 +55,7 @@ Các bước: $8+5=13$ (viết $3$ nhớ $1$); $2+7+1=10$ (viết $0$ nhớ $1$)
 Vậy $35\,628+24\,975=60\,603$.
 :::
 
-Phép trừ sẽ khó hơn khi số bị trừ có nhiều chữ số $0$, vì hàng bên cạnh chẳng có gì để mượn. Ta xem cách xử lí.
+Nếu cần mượn mà ngay bên trái lại là chữ số $0$, em thử nhìn xa hơn về bên trái. Em có thể mượn từ hàng nào?
 
 :::example Phép trừ
 Tính $70\,000-25\,438$.
@@ -88,7 +88,7 @@ Các bước: $5\times6=30$ (viết $0$ nhớ $3$); $0\times6+3=3$ (viết $3$);
 Vậy $12\,405\times6=74\,430$.
 :::
 
-Phép chia thì làm ngược lại, từ trái sang phải. Vì sao? Vì ta chia hàng cao trước, phần chưa chia hết được chuyển xuống hàng thấp hơn.
+Khi chia, em bắt đầu từ hàng cao nhất rồi đi dần sang phải. Sau mỗi lượt chia, phần còn dư sẽ được gộp với hàng tiếp theo như thế nào?
 
 :::example Phép chia
 Tính $48\,372:6$.
@@ -107,7 +107,7 @@ Thương là $8\,062$ và dư $0$.
 Vậy $48\,372:6=8\,062$.
 :::
 
-Cuối cùng, ta dùng các phép tính trong một bài toán có lời văn. Bài toán nhiều bước thì ta tìm trước điều cần biết, rồi mới trả lời câu hỏi chính.
+Trước khi tính, em đọc câu hỏi cuối bài nhé. Muốn trả lời được câu hỏi ấy, em cần tìm gì trước?
 
 :::example Kho gạo
 Kho có $36\,000$ kg gạo. Mỗi ngày kho bán $4\,250$ kg, bán trong $5$ ngày. Hỏi kho còn lại bao nhiêu ki-lô-gam gạo?
@@ -148,13 +148,13 @@ Chỗ này nhiều bạn hay nhầm, nhất là ở phép chia. Em đặt tính 
 
 - Cộng, trừ: đặt tính thẳng hàng, làm từ phải sang trái, nhớ khi cần.
 - Nhân với số có một chữ số: nhân từng chữ số từ phải sang trái, nhớ khi cần.
-- Chia cho số có một chữ số: làm từ trái sang phải, mỗi bước hạ một chữ số; nhớ viết $0$ vào thương khi chưa chia được.
+- Khi chia cho số có một chữ số, em chia từ trái sang phải. Sau khi đã viết chữ số đầu của thương, nếu hạ một chữ số mà số mới vẫn bé hơn số chia, em viết $0$ vào thương.
 - Thử lại: cộng và trừ ngược nhau; nhân và chia ngược nhau.
-Vậy muốn biết cả hai tháng cửa hàng bán được bao nhiêu quyển vở, ta đặt tính cộng và làm từng hàng từ phải sang trái. Nhớ thử lại bằng phép ngược để chắc kết quả. Em làm thêm vài bài ở phần luyện tập nhé.
+Em thử lấy tổng số vở bán trong hai tháng trừ đi số vở bán trong tháng Một. Kết quả có khớp với số vở bán trong tháng Hai không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cộng ở hàng đơn vị xong, em cần nhớ gì sang hàng chục?
+**Gợi ý cho bài đầu.** Cộng xong hàng đơn vị, em viết chữ số nào và nhớ mấy sang hàng chục?
 
 :::exercise
 Tính $46\,285+27\,639$.
@@ -164,7 +164,7 @@ Tính $46\,285+27\,639$.
 
 **Gợi ý các bước:**
 1. Cộng hàng đơn vị: $5+9$.
-2. Nhớ $1$ sang hàng chục và làm tiếp.
+2. Nhớ $1$ sang hàng chục. Khi cộng các hàng tiếp theo, em còn phải nhớ ở đâu?
 
 ::solution
 Đặt tính rồi cộng từ phải sang trái, mỗi hàng cộng với nhau và cộng thêm số nhớ (nếu có).
@@ -197,7 +197,7 @@ Tính $80\,000-36\,457$ rồi thử lại.
 
 **Gợi ý các bước:**
 1. Mượn từ hàng chục nghìn, các hàng ở giữa thành $9$.
-2. Cộng hiệu với số trừ để thử lại.
+2. Cộng hiệu với số trừ. Em có được số bị trừ ban đầu không?
 
 ::solution
 Đặt tính rồi trừ từ phải sang trái.
@@ -232,7 +232,7 @@ Tính $14\,308\times5$.
 
 **Gợi ý các bước:**
 1. $8\times5=40$, viết $0$ nhớ $4$.
-2. Làm tiếp các hàng còn lại.
+2. Khi nhân đến hàng chục, em còn phải cộng thêm số nhớ nào?
 
 ::solution
 Đặt tính rồi nhân lần lượt từng chữ số của $14\,308$ với $5$, từ phải sang trái.
@@ -265,7 +265,7 @@ Tính $72\,168:8$ rồi thử lại.
 
 **Gợi ý các bước:**
 1. $72:8=9$.
-2. Hạ lần lượt các chữ số còn lại.
+2. Khi hạ chữ số tiếp theo, em viết gì vào thương? Chia đến hết rồi nhân lại để kiểm tra.
 
 ::solution
 Đặt tính rồi chia từ trái sang phải.
@@ -295,7 +295,7 @@ Có $18\,000$ kg ngô, chia đều vào $6$ xe tải. Mỗi xe chở bao nhiêu 
 **Kiến thức:** "chia đều" là phép chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Tổng số ngô và số xe. Hỏi gì? Số ngô mỗi xe.
+1. Số ngô được chia đều lên các xe. Em cần tìm số ngô của một xe hay tất cả các xe?
 2. Tính $18\,000:6$ rồi ghi đáp số có đơn vị.
 
 ::solution
@@ -321,7 +321,7 @@ Nam tính $36\,054:6=609$. Nam sai ở đâu? Hãy tính lại.
 
 **Gợi ý các bước:**
 1. Tính $609\times6$ rồi so với $36\,054$.
-2. Chia lại, chú ý khi chưa chia được thì viết $0$.
+2. Chia lại, mỗi lần hạ một chữ số. Em cần viết $0$ vào thương ở những hàng nào?
 
 ::solution
 Em thử lại phép tính của Nam bằng phép nhân:
@@ -355,7 +355,7 @@ Ngày đầu một cửa hàng bán $15\,360$ kg gạo. Ngày thứ hai bán nhi
 **Kiến thức:** "nhiều hơn" là phép cộng; "cả hai ngày" là phép cộng.
 
 **Gợi ý các bước:**
-1. Tìm số gạo bán ngày thứ hai.
+1. Ngày thứ hai bán nhiều hơn ngày đầu. Em cần cộng thêm bao nhiêu ki-lô-gam gạo vào số gạo ngày đầu?
 2. Cộng số gạo hai ngày.
 
 ::solution
@@ -380,8 +380,8 @@ Một đơn hàng cần $90\,000$ viên gạch. Bốn xe đã chở, mỗi xe $1
 
 **Gợi ý các bước:**
 1. Tính $12\,500\times4$.
-2. Lấy $90\,000$ trừ kết quả.
-3. Chia cho $8$.
+2. Lấy $90\,000$ trừ số gạch đã chở để tìm số gạch còn thiếu.
+3. Chia đều số gạch còn thiếu cho $8$ ngày.
 
 ::solution
 Bài giải
