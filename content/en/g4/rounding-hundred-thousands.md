@@ -12,15 +12,15 @@ numbers: loose
 - Know that there is no largest natural number.
 :::
 
-A city (made-up numbers) has $2\,467\,891$ people. A newspaper article says: "The city has about $2\,500\,000$ people." What did the article do to the number $2\,467\,891$ to get $2\,500\,000$?
+Imagine a city with $2\,467\,891$ people. A newspaper reports that about $2\,500\,000$ people live there. How did the reporter go from $2\,467\,891$ to $2\,500\,000$?
 
-To do this yourself, you need the rule for rounding. After that you will look again at all the numbers you have met: the sequence of natural numbers.
+Find the two multiples of a hundred thousand nearest to the population. After exploring rounding, you’ll look at the sequence of natural numbers.
 
 ## Rounding to the nearest hundred thousand
 
 ### Let's explore
 
-The number $2\,467\,891$ lies between two consecutive whole numbers of hundred thousands, $2\,400\,000$ and $2\,500\,000$. See which one it is closer to:
+On the number line, $2\,467\,891$ lies between $2\,400\,000$ and $2\,500\,000$. How far is it from each of them?
 
 - From $2\,400\,000$ to $2\,467\,891$ is $2\,467\,891-2\,400\,000=67\,891$.
 - From $2\,467\,891$ to $2\,500\,000$ is $2\,500\,000-2\,467\,891=32\,109$.
@@ -48,7 +48,7 @@ To round a number to a certain place, we look at the digit in the place just to 
 2. If that digit is $5$ or more, increase the digit in the rounding place by $1$, then replace the digits to its right with $0$.
 :::
 
-Why look at only one digit? Because the digit just to the right tells you whether the number is in the lower half or the upper half between two consecutive round numbers. A digit less than $5$ means the lower half, closer to the smaller round number. A digit of $5$ or more means the upper half, closer to the larger round number.
+The digit just to the right of the rounding place tells you where the number lies in relation to the midpoint. If that digit is less than $5$, the number falls below the midpoint. If it is $5$ or more, the number is at or above the midpoint, so you round up.
 
 We start with rounding up.
 
@@ -70,7 +70,7 @@ Round $3\,241\,560$ to the nearest hundred thousand.
 So $3\,241\,560$ rounded to the nearest hundred thousand is $3\,200\,000$.
 :::
 
-What if the number is exactly halfway between two round numbers?
+What if the number is the same distance from both ends?
 
 :::example Exactly halfway
 Round $750\,000$ to the nearest hundred thousand.
@@ -80,7 +80,7 @@ Round $750\,000$ to the nearest hundred thousand.
 So $750\,000$ rounded to the nearest hundred thousand is $800\,000$. When the digit to the right is exactly $5$, we always round up.
 :::
 
-Round the same number to different places.
+Start with the original number each time.
 
 :::example Rounding to several places
 Round $468\,395$ to the nearest thousand, the nearest ten thousand and the nearest hundred thousand.
@@ -176,13 +176,13 @@ So the $5$ numbers are $99\,999$; $100\,000$; $100\,001$; $100\,002$; $100\,003$
 ## Summary
 
 - To round to a place, look at the digit just to the right of that place. Less than $5$: keep the digit the same; $5$ or more: increase it by $1$; the digits to the right become $0$.
-- A number exactly halfway between two round numbers (the digit to the right is $5$) is rounded up.
+- If the next digit is $5$, round up, even when the number is exactly halfway.
 - The sequence of natural numbers: $0$; $1$; $2$; $3$; $\ldots$ The smallest natural number is $0$, consecutive numbers differ by $1$, and there is no largest natural number.
-- When estimating a total, it is better to add exactly and then round the result.
+- To round a total, add the exact numbers first and then round the sum.
 
 ## Practice
 
-**A question to start with.** Which digit sits just to the right of the hundred thousands?
+**A question to start with.** Find the hundred-thousands place. Which digit is just to its right?
 
 :::exercise
 Round $5\,683\,200$ to the nearest hundred thousand.
@@ -191,7 +191,7 @@ Round $5\,683\,200$ to the nearest hundred thousand.
 **What you need:** look at the ten-thousands digit, just to the right of the hundred-thousands place.
 
 **Steps:**
-1. Find the hundred-thousands digit and the ten-thousands digit.
+1. Point to the hundred-thousands digit and read the next digit to the right.
 2. Compare the ten-thousands digit with $5$.
 
 ::solution
@@ -213,7 +213,7 @@ Round $417\,305$ to the nearest hundred thousand.
 **What you need:** if the ten-thousands digit is less than $5$, keep the hundred-thousands digit the same.
 
 **Steps:**
-1. Find the hundred-thousands digit and the ten-thousands digit.
+1. Read the hundred-thousands digit, then the ten-thousands digit.
 2. Round using the rule.
 
 ::solution
@@ -236,7 +236,7 @@ Round $850\,000$ to the nearest hundred thousand.
 
 **Steps:**
 1. Find the ten-thousands digit.
-2. Round using the rule.
+2. Choose the higher multiple.
 
 ::solution
 To round $850\,000$ to the nearest hundred thousand, we look at the hundred-thousands digit and the ten-thousands digit.
@@ -254,7 +254,7 @@ So $850\,000$ rounded to the nearest hundred thousand is $900\,000$.
 Round $726\,481$ to the nearest thousand, the nearest ten thousand and the nearest hundred thousand.
 
 ::hint
-**What you need:** each time, look at the digit just to the right of the rounding place.
+**What you need:** start with the original number each time you round.
 
 **Steps:**
 1. Round to the nearest thousand.
@@ -281,7 +281,7 @@ A city (made-up numbers) has $3\,856\,000$ people. About how many people does th
 **What you need:** the ten-thousands digit decides whether to round up or down.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which place are you rounding to?
 2. Find the hundred-thousands digit and the ten-thousands digit.
 3. Round using the rule.
 
@@ -307,7 +307,7 @@ Two matches (made-up numbers) have $41\,280$ spectators and $57\,340$ spectators
 **What you need:** add exactly first, then round the result.
 
 **Steps:**
-1. Work out the total number of spectators at the two matches.
+1. Add the crowds at both matches before rounding.
 2. Round the total to the nearest ten thousand.
 
 ::solution
@@ -336,7 +336,7 @@ Write the $6$ consecutive natural numbers after $999\,997$.
 
 **Steps:**
 1. Write the number after $999\,997$.
-2. Keep adding $1$ to get the next number.
+2. Add $1$ each time and write the next number.
 
 ::solution
 The next natural number after a number is that number plus $1$. We add $1$ again and again, starting from $999\,997$.
@@ -356,7 +356,7 @@ So the $6$ consecutive natural numbers after $999\,997$ are $999\,998$; $999\,99
 Remember the lesson on comparing numbers with many digits. Compare $2\,467\,891$ with its rounded value to the nearest hundred thousand. Is the rounded value greater or smaller than the original number?
 
 ::hint
-**What you need:** compare pairs of digits from left to right.
+**What you need:** scan from the left for the first pair of different digits.
 
 **Steps:**
 1. Write $2\,467\,891$ rounded to the nearest hundred thousand.
@@ -385,7 +385,7 @@ Nam rounds $3\,548\,200$ to the nearest hundred thousand and gets $3\,600\,000$.
 **What you need:** look at the digit in the ten-thousands place, just to the right of the hundred-thousands place.
 
 **Steps:**
-1. Find the hundred-thousands digit and the ten-thousands digit.
+1. Did Nam look at the ten-thousands digit?
 2. Round again correctly.
 
 ::solution
@@ -409,8 +409,8 @@ Find the smallest and the largest six-digit natural number that rounds to $500\,
 **What you need:** the numbers that round to $500\,000$ have a ten-thousands digit that fits the rule.
 
 **Steps:**
-1. Smallest number: the hundred-thousands digit is $4$ and it must round up.
-2. Largest number: the hundred-thousands digit is $5$ and it must round down.
+1. With $4$ in the hundred-thousands place, what is the smallest number that rounds up?
+2. With $5$ in the hundred-thousands place, what is the largest number that rounds down?
 
 ::solution
 We look for the six-digit natural numbers that round to $500\,000$ when rounded to the nearest hundred thousand.

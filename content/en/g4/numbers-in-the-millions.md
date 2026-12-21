@@ -11,9 +11,9 @@ minutes: 20
 - Solve word problems that need comparing large numbers.
 :::
 
-A country (made-up numbers) has $98\,765\,432$ people. Another country has $98\,756\,432$ people. How do you read these numbers? Which country has more people?
+Imagine one country has $98\,765\,432$ people and another has $98\,756\,432$. Read both numbers aloud. Which country has more people?
 
-Eight-digit numbers are hard to read and compare if you look at the digits one by one. This lesson shows you how to split a number into periods, read large numbers and compare them.
+The two numbers look almost alike. Try reading them one period at a time, starting on the left. In which period do you first hear a difference?
 
 ## Numbers in the millions
 
@@ -21,7 +21,7 @@ Eight-digit numbers are hard to read and compare if you look at the digits one b
 
 Remember: $999\,999+1=1\,000\,000$, read "one million". After the hundred-thousands place there are three more places: the millions, ten-millions and hundred-millions places. These three places make the millions period.
 
-Put the number $123\,456\,789$ into a table of places and periods:
+Place the digits of $123\,456\,789$ in the table, starting with the ones.
 
 | Millions period | | | Thousands period | | | Units period | | |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -65,7 +65,7 @@ b) "Nine hundred and two million" is $902\,000\,000$ and "four hundred thousand"
 So the number is $902\,400\,000$.
 :::
 
-Next, break a number down by places.
+Write down the value of each digit. What do you get if you add those values?
 
 :::example Breaking down the number $480\,305\,026$
 Write $480\,305\,026$ as a sum. Which place is the digit $8$ in, and what is its value?
@@ -96,7 +96,7 @@ To compare two numbers with many digits:
 
 Why compare from the left? Because a digit in a higher place is worth much more: a digit in the ten-millions place is worth $10$ million, more than all the digits to its right added together.
 
-We answer the question at the start.
+Look again at the two populations. How far across do you need to compare to tell which is larger?
 
 :::example Comparing two numbers
 Compare: a) $9\,876\,543$ and $10\,000\,000$; b) $98\,765\,432$ and $98\,756\,432$.
@@ -108,7 +108,7 @@ b) Both numbers have eight digits. Ten-millions: $9=9$. Millions: $8=8$. Hundred
 So the country with $98\,765\,432$ people has more people.
 :::
 
-When there are many numbers, compare them two at a time and then put them in order.
+Group numbers with the same number of digits together first. Then compare the numbers within each group.
 
 :::example Putting numbers in order
 Put the numbers $345\,210\,000$, $345\,120\,000$, $99\,999\,999$, $345\,210\,500$ in order from smallest to largest.
@@ -177,14 +177,14 @@ Answer: $4$ numbers.
 
 ## Summary
 
-- Each period has three places: units, thousands, millions. Read a number from left to right, one period at a time.
-- When a whole period is $0$ we do not read it, but when writing the number we must still write three $0$s.
+- Starting on the right, group the places in threes to form periods. Read the periods from left to right.
+- If every digit in a period is $0$, skip that period when you read aloud. When writing, keep all three $0$s in place.
 - Comparing two numbers: more digits means greater; with the same number of digits, compare from left to right, and the first pair of digits that differs decides.
 - Putting many numbers in order: compare them two at a time, starting with the number of digits and then the highest places.
 
 ## Practice
 
-**A question to start with.** Which period does the first group of three digits belong to?
+**A question to start with.** Which period do you hear first? Write that group of digits first.
 
 :::exercise
 Write the number: four hundred and twenty million, three hundred thousand.
@@ -194,7 +194,7 @@ Write the number: four hundred and twenty million, three hundred thousand.
 
 **Steps:**
 1. What number is "four hundred and twenty million"?
-2. What number is "three hundred thousand"? What is the units period?
+2. Write the thousands period for “three hundred thousand”. What goes in the units period if you hear no more words?
 
 ::solution
 We write each part of the number and then add.
@@ -217,7 +217,7 @@ Read the number $508\,060\,000$.
 
 **Steps:**
 1. Read the millions period: $508$.
-2. Read the thousands period: $060$.
+2. How do you read the thousands period $060$? Do you need to say anything for the units period?
 
 ::solution
 We split the number $508\,060\,000$ into periods, from right to left: the units period is $000$, the thousands period is $060$ and the millions period is $508$.
@@ -237,7 +237,7 @@ Write $26\,804\,109$ as a sum.
 
 **Steps:**
 1. Make a table of places for $26\,804\,109$.
-2. Leave out the place with digit $0$.
+2. Which places hold a $0$? Leave those terms out of the sum.
 
 ::solution
 We find the value of each digit in the number $26\,804\,109$:
@@ -267,7 +267,7 @@ In the number $372\,915\,048$, which place and which period are the digits $7$ a
 
 **Steps:**
 1. Write the name of the place of each digit from left to right.
-2. Find the period and the value of the digits $7$ and $9$.
+2. Which periods contain the digits $7$ and $9$? What is each digit worth in its place?
 
 ::solution
 We read the places of the number $372\,915\,048$ from left to right: $3$ hundred-millions, $7$ ten-millions, $2$ millions, $9$ hundred-thousands, $1$ ten-thousand, $5$ thousands, $0$ hundreds, $4$ tens and $8$ ones.
@@ -289,7 +289,7 @@ Write $>$, $<$ or $=$ in the gap: $487\,215\,000\ \ldots\ 487\,125\,000$.
 
 **Steps:**
 1. Do the numbers have the same number of digits?
-2. Find the first pair of digits that differs.
+2. Start on the left. Where do you first see different digits?
 
 ::solution
 Both numbers $487\,215\,000$ and $487\,125\,000$ have nine digits.
@@ -310,7 +310,7 @@ Put the numbers $508\,000\,000$, $58\,000\,000$, $580\,000\,000$, $85\,000\,000$
 **What you need:** the number with more digits is greater.
 
 **Steps:**
-1. Count the digits of each number.
+1. Group the numbers by how many digits they have.
 2. Compare the numbers with the same number of digits from left to right.
 
 ::solution
@@ -335,7 +335,7 @@ The prices of three motorbikes (made-up numbers) are $45\,000\,000$ dong, $52\,5
 **What you need:** all three numbers have eight digits; compare from the ten-millions.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Count the digits in each of the three prices.
 2. Compare the ten-millions digits of the three numbers.
 3. For the two numbers with equal ten-millions digits, compare the millions.
 
@@ -363,7 +363,7 @@ Remember the lesson on addition and subtraction within $100\,000$. Work out $1\,
 **What you need:** set out the subtraction and subtract from right to left, regrouping when needed.
 
 **Steps:**
-1. Set out $1\,000\,000-99\,999$.
+1. Set out $1\,000\,000-99\,999$ and check your result by adding.
 2. Count the digits of the result and find the place and period of the digit $9$.
 
 ::solution
@@ -389,7 +389,7 @@ Nam says: "$99\,999\,999$ is greater than $100\,000\,000$ because the digits $9$
 
 **Steps:**
 1. Count the digits of each number.
-2. Compare the two numbers using the rule.
+2. If the numbers have different lengths, do you need to compare individual digits as Nam did?
 
 ::solution
 When we compare two whole numbers, we first compare how many digits they have; the number with more digits is greater.
@@ -412,7 +412,7 @@ How many whole numbers of millions are there from $1\,000\,000$ to $99\,000\,000
 
 **Steps:**
 1. How many millions is $99\,000\,000$?
-2. Count from $1$ million to that number of millions.
+2. Count in millions from $1$ million to the number you found. Include both ends.
 
 ::solution
 The whole numbers of millions from $1\,000\,000$ to $99\,000\,000$ are $1$ million, $2$ million, $3$ million, ..., $99$ million.
