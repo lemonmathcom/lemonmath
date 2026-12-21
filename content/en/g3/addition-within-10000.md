@@ -11,13 +11,13 @@ minutes: 20
 - Solve word problems with addition and subtraction, in one or two steps.
 :::
 
-The library of a primary school (made-up numbers) has $2\,456$ story books and $1\,378$ science books. How many books does the library have altogether?
+Imagine a primary school library with $2\,456$ storybooks and $1\,378$ science books. Can you help the librarian count how many books there are altogether?
 
-When the library receives new books, we add. When classes borrow books, we subtract. The two operations always go together. This lesson shows you how to do both with numbers up to $10\,000$ without mistakes.
+When new books arrive, add to find the new total. When classes borrow books, subtract to find how many are left on the shelves. Let’s try both operations with numbers up to $10\,000$.
 
 ## Let's explore
 
-Split each number by place: $2\,456=2\,000+400+50+6$ and $1\,378=1\,000+300+70+8$. We add place by place:
+Split the numbers into their place values. We have $2\,456=2\,000+400+50+6$ and $1\,378=1\,000+300+70+8$. Now add the matching parts:
 
 - Ones: $6+8=14$.
 - Tens: $50+70=120$.
@@ -152,14 +152,14 @@ Answer: $5\,745$ exercise books.
 
 ## Summary
 
-- To add or subtract four-digit numbers, set them out with digits of the same place **in the same column**, then work from right to left.
-- Addition with regrouping: if a column makes $10$ or more, write the ones digit of the total and regroup $1$ into the column on the left.
+- Put digits with the same place value **in the same column**. Add or subtract from right to left, starting with the ones.
+- If a column adds up to $10$ or more, write the ones digit and carry $1$ to the next column on the left.
 - Subtraction with regrouping: if the digit on top is smaller, add $10$ to it, subtract, write the result and add $1$ to the digit below in the column on the left.
 - Check with the inverse operation: if $a+b=c$ then $c-b=a$. "Altogether" and "both" mean add; "left" means subtract; remember the unit in the answer.
 
 ## Practice
 
-**A question to start with.** Which two digits do you add in the rightmost column?
+**A question to start with.** Which two digits line up in the ones column?
 
 :::exercise
 Set out in columns and work out: $3\,425+2\,163$.
@@ -168,7 +168,7 @@ Set out in columns and work out: $3\,425+2\,163$.
 **What you need:** line up digits of the same place and add from right to left.
 
 **Steps:**
-1. Write $2\,163$ under $3\,425$, with the places lined up.
+1. Write $2\,163$ below $3\,425$ so the ones digits line up.
 2. Add column by column, starting with the ones.
 
 ::solution
@@ -196,8 +196,8 @@ Set out in columns and work out: $2\,749+3\,685$.
 **What you need:** if a column makes $10$ or more, regroup $1$ into the column on the left.
 
 **Steps:**
-1. Set out the sum with the places lined up.
-2. Add column by column, regrouping when needed.
+1. Set out the addition. Are the tens digits in the same column?
+2. Add from right to left. Which columns need a carry?
 
 ::solution
 We set out the sum in columns and add from right to left, starting with the ones.
@@ -222,7 +222,7 @@ Set out in columns and work out: $8\,596-3\,241$.
 **What you need:** the larger number goes on top; subtract from right to left.
 
 **Steps:**
-1. Write $3\,241$ under $8\,596$, with the places lined up.
+1. Write $3\,241$ below $8\,596$. Check that each pair of digits has the same place value.
 2. Subtract column by column, starting with the ones.
 
 ::solution
@@ -250,8 +250,8 @@ Set out in columns and work out: $7\,003-4\,628$.
 **What you need:** $3$ is less than $8$, so take $13$ minus $8$, then regroup $1$ into the tens column.
 
 **Steps:**
-1. Set out the subtraction with the places lined up.
-2. In each column, add the regrouped $1$ to the digit below before you subtract.
+1. Line up the numbers. In the ones column, is the top digit smaller than the bottom digit?
+2. If you regrouped in the previous column, add $1$ to the bottom digit in this column before subtracting.
 
 ::solution
 We set out the subtraction in columns and subtract from right to left, starting with the ones.
@@ -276,8 +276,8 @@ Find $x$: $x+2\,358=5\,000$.
 **What you need:** an unknown addend equals the total minus the known addend.
 
 **Steps:**
-1. Write $x=5\,000-2\,358$.
-2. Set out the subtraction and work it out, then check.
+1. To find the missing addend, write $x=5\,000-2\,358$.
+2. Add the difference to the known addend. Do you get the original total?
 
 ::solution
 In an addition, the unknown addend equals the total minus the known addend. We have
@@ -297,7 +297,7 @@ A petrol station (made-up numbers) sold $2\,865$ litres of petrol in the morning
 **What you need:** "in the whole day" means putting together: use addition.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which two amounts of petrol do you need to combine to find the day’s sales in litres?
 2. How do we solve it? Set out the sum and add.
 3. Check: the sum must be greater than each addend.
 
@@ -321,8 +321,8 @@ Mai has $8\,000$ dong. She buys a pen for $2\,500$ dong and an exercise book for
 **What you need:** the money left equals the money she had minus the money she spent.
 
 **Steps:**
-1. Find the money she spent: use addition.
-2. Find the money left: use subtraction.
+1. How much did Mai spend on the pen and the notebook together? Add their prices.
+2. Subtract what Mai spent from the amount she had at the start.
 
 ::solution
 Solution
@@ -350,7 +350,7 @@ Remember the lesson on comparing numbers. Write $>$, $<$ or $=$ in the gap: $3\,
 
 **Steps:**
 1. Work out $3\,456+1\,234$.
-2. Compare the result with $4\,700$, starting with the hundreds.
+2. Compare the sum with $4\,700$. The thousands digits match. Where should you look next?
 
 ::solution
 First we work out the left-hand side:
@@ -370,7 +370,7 @@ Nam works out $5\,400-2\,785=3\,615$. Use addition to check Nam's answer. If it 
 **What you need:** if $a-b=c$ then $c+b=a$.
 
 **Steps:**
-1. Work out $3\,615+2\,785$.
+1. To check Nam’s answer, work out $3\,615+2\,785$.
 2. If the sum is not $5\,400$, work out $5\,400-2\,785$ again.
 
 ::solution
@@ -396,7 +396,7 @@ Using the four digits $1$, $3$, $5$, $7$, write the largest and the smallest fou
 
 **Steps:**
 1. Arrange the digits from largest to smallest to get the largest number, and from smallest to largest to get the smallest number.
-2. Set out the subtraction and work it out.
+2. Put the greatest number above the smallest and subtract column by column.
 
 ::solution
 For the largest four-digit number with all digits different, we arrange the digits from largest to smallest, which gives $7\,531$.

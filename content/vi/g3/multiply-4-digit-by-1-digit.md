@@ -11,13 +11,13 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép nhân.
 :::
 
-Một thùng chứa $1\,213$ quyển vở, thế thì $3$ thùng có bao nhiêu quyển?
+Mỗi thùng có $1\,213$ quyển vở. Em thử tính xem $3$ thùng như thế có tất cả bao nhiêu quyển vở nhé.
 
-Em có thể cộng số vở của từng thùng, nhưng cộng nhiều lần thì chậm và dễ nhầm. Em đã biết bảng nhân và cách đặt tính với số có ít chữ số hơn. Giờ ta dùng lại đúng cách ấy cho số có bốn chữ số, và em sẽ tính được chỉ với một phép nhân.
+Em có thể cộng số vở của từng thùng. Nhưng vì các thùng có số vở bằng nhau, một phép nhân sẽ giúp em tính nhanh hơn. Ta vẫn bắt đầu từ hàng đơn vị như khi nhân số có ba chữ số.
 
 ## Cùng khám phá
 
-Trước khi đặt tính, ta tách số $1\,213$ thành $1$ nghìn, $2$ trăm, $1$ chục và $3$ đơn vị. Ta nhân từng hàng với $3$ rồi ghép kết quả lại.
+Trước khi đặt tính, em tách $1\,213$ thành $1$ nghìn, $2$ trăm, $1$ chục và $3$ đơn vị. Nếu nhân từng phần với $3$ rồi cộng lại, em được bao nhiêu quyển vở?
 
 | | Nghìn | Trăm | Chục | Đơn vị |
 |---|---|---|---|---|
@@ -141,15 +141,15 @@ Vậy kho có $6\,750$ cái bút.
 
 ## Tóm tắt
 
-- Đặt tính thẳng hàng, nhân từng chữ số từ phải sang trái: đơn vị, chục, trăm, nghìn.
+- Đặt các chữ số hàng đơn vị thẳng cột. Em nhân từ phải sang trái, lần lượt qua hàng đơn vị, chục, trăm rồi nghìn.
 - Tích của một hàng có hai chữ số: viết hàng đơn vị, nhớ hàng chục sang hàng bên trái.
-- Ở hàng tiếp theo, nhân xong rồi cộng thêm số nhớ, kể cả khi chữ số đó là $0$.
+- Ở mỗi hàng tiếp theo, em nhân trước rồi cộng số nhớ, kể cả khi gặp chữ số $0$.
 - Kiểm tra bằng cách làm tròn số rồi ước lượng, và nhớ ghi đơn vị trong đáp số.
 Quay lại câu hỏi đầu bài: nhân từng hàng, nhớ đúng chỗ là em tìm được số quyển vở của cả mấy thùng. Em nhớ làm vài bài luyện tập bên dưới để tay quen dần nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Ở số đầu tiên, chữ số không nằm ở hàng nào?
+**Gợi ý cho bài đầu.** Em tìm chữ số không trong số đầu tiên. Nó đứng ở hàng nào?
 
 :::exercise
 Tính:
@@ -162,7 +162,7 @@ b) $1\,321\times2$.
 **Kiến thức:** nhân từng chữ số với số có một chữ số, từ phải sang trái. Hai bài này đều không phải nhớ.
 
 **Gợi ý các bước:**
-1. Đặt tính thẳng hàng đơn vị.
+1. Em viết thừa số có một chữ số ngay dưới chữ số hàng đơn vị của thừa số kia.
 2. Nhân lần lượt hàng đơn vị, chục, trăm, nghìn.
 
 ::solution
@@ -202,7 +202,7 @@ b) $1\,507\times4$.
 **Kiến thức:** tích của một hàng có hai chữ số thì viết hàng đơn vị và nhớ hàng chục sang hàng bên trái.
 
 **Gợi ý các bước:**
-1. Nhân hàng đơn vị, ghi nhớ nếu có.
+1. Sau khi nhân ở hàng đơn vị, em viết chữ số nào và nhớ mấy chục?
 2. Ở hàng sau, nhân xong rồi cộng số nhớ.
 
 ::solution
@@ -220,7 +220,7 @@ Em hãy nhớ lại bài trước (phép trừ trong phạm vi $10\,000$). Tính
 **Kiến thức:** phép trừ có nhớ, rồi phép nhân với số có một chữ số.
 
 **Gợi ý các bước:**
-1. Đặt tính trừ $5\,000-1\,275$.
+1. Em cần tìm hiệu trước. Hãy đặt tính $5\,000-1\,275$.
 2. Lấy hiệu vừa tìm được nhân $2$.
 
 ::solution
@@ -255,7 +255,7 @@ b) $7$ và $1\,234$.
 **Kiến thức:** tích là kết quả của phép nhân; đổi chỗ hai thừa số thì tích không đổi.
 
 **Gợi ý các bước:**
-1. Viết số có bốn chữ số ở trên, số có một chữ số ở dưới.
+1. Đổi chỗ hai thừa số thì tích vẫn giữ nguyên. Em đặt số có bốn chữ số ở trên cho dễ tính.
 2. Nhân từ phải sang trái, nhớ khi cần.
 
 ::solution
@@ -279,7 +279,7 @@ c) Sáng cửa hàng bán $2\,315$ quyển sách, chiều bán $1\,280$ quyển.
 **Kiến thức:** nhiều nhóm bằng nhau thì nhân; "còn lại" thì trừ; "cả hai lần", "tất cả" thì cộng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Câu nào có các nhóm bằng nhau? Câu nào hỏi số còn lại hay tổng của cả ngày?
 2. Chọn phép tính rồi giải, ghi đơn vị.
 
 ::solution
@@ -310,8 +310,8 @@ b) Lan: "$3\,070\times2=6\,040$."
 **Kiến thức:** ở mỗi hàng, nhân xong phải cộng số nhớ từ hàng bên phải, kể cả khi chữ số là $0$.
 
 **Gợi ý các bước:**
-1. Làm lại từng hàng và ghi số nhớ.
-2. So sánh để tìm hàng bị sai.
+1. Em tính lại từng hàng và ghi số nhớ, nhất là ở bước có chữ số không.
+2. So với bài của mỗi bạn, kết quả của em bắt đầu khác ở hàng nào?
 
 ::solution
 a) Ta làm lại phép tính $1\,536\times3$ từng bước, bắt đầu từ hàng đơn vị:
@@ -350,8 +350,8 @@ b) Một đơn hàng cần $5\,000$ cái bánh. Hỏi $3$ ngày làm xong thì c
 **Kiến thức:** nhiều ngày, mỗi ngày làm số bánh bằng nhau thì dùng phép nhân; "còn thiếu" thì dùng phép trừ.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
-2. Câu a): nhân. Câu b): lấy số cần trừ đi số đã có.
+1. Mỗi ngày nhà máy làm được bao nhiêu cái bánh? Đề bài hỏi về mấy ngày?
+2. Câu a), em nhân để tìm số bánh đã làm. Câu b), lấy số bánh cần có trừ đi số đã làm.
 3. Thử lại bằng ước lượng.
 
 ::solution
@@ -381,7 +381,7 @@ b) Hai bác gộp hạt lại. Tổng số hạt là bao nhiêu? Vì sao tổng 
 **Kiến thức:** nhân với $4$ nghĩa là lấy $4$ lần số đó; $4$ lần cộng $3$ lần là $7$ lần.
 
 **Gợi ý các bước:**
-1. Tính $1\,245\times4$ và $1\,245\times3$.
+1. Em tính riêng số hạt của mỗi bác bằng hai phép nhân $1\,245\times4$ và $1\,245\times3$.
 2. Cộng hai kết quả, rồi tính $1\,245\times7$ để so sánh.
 
 ::solution
