@@ -11,13 +11,13 @@ minutes: 20
 - Solve word problems about the circumference and area of a circle.
 :::
 
-Suppose the bicycle wheel of your friend Nam has diameter $0.6$ m. When the wheel rolls once along the road, the bicycle travels exactly the length of the outline of the wheel.
+Suppose Nam’s bicycle wheel has a diameter of $0.6$ m. Each time the wheel rolls through one full turn, the bike travels the distance around the edge of the wheel.
 
-How far does the bicycle travel when the wheel rolls once? And how far does it travel when the wheel rolls $100$ times?
+How far does the bike travel in one turn? What about after $100$ turns?
 
 ## Let's explore
 
-Take a piece of thread and wrap it exactly once round three round objects, then measure the length of the thread. Suppose the results are as follows (rounded):
+Take three round objects. Wrap a thread once round each one in turn and measure the length you used. Suppose you get these rounded results:
 
 | Diameter | Circumference (length of thread) | Circumference ÷ diameter |
 |---|---|---|
@@ -25,7 +25,7 @@ Take a piece of thread and wrap it exactly once round three round objects, then 
 | $10$ cm | $31.4$ cm | $3.14$ |
 | $20$ cm | $62.8$ cm | $3.14$ |
 
-Whether the object is big or small, the circumference divided by the diameter always gives about the same number. That number is called **pi** (written $\pi$), and in this lesson we use $\pi\approx3.14$.
+What do you notice in the last column? For every object, dividing the circumference by the diameter gives nearly the same number. We call this number **pi** (written $\pi$). In this lesson we use $\pi\approx3.14$.
 
 :::diagram Circle with centre O, radius OA and diameter BC
 alt: A circle with centre O, the radius OA, and the diameter BC passing through the centre O
@@ -167,7 +167,7 @@ So the area is about $1.13\ \text{m}^2$.
 - The diameter is $d=r\times2$; the diameter is twice the radius.
 - Circumference of a circle: $C=d\times3.14=r\times2\times3.14$.
 - Area of a circle: $S=r\times r\times3.14$ (use the **radius**).
-- If you know the circumference, the diameter is the circumference divided by $3.14$.
+- To find the diameter, divide the circumference by $3.14$.
 - The number $\pi\approx3.14$ is an approximation; round your answer if the question asks you to.
 
 ## Practice
@@ -291,7 +291,7 @@ Suppose Lan's bicycle wheel has diameter $0.65$ m. How far does the bicycle trav
 **What you need:** each time the wheel rolls once, the bicycle travels a distance equal to the circumference of the wheel.
 
 **Steps:**
-1. Find the circumference of the wheel.
+1. What is the circumference of the wheel?
 2. Multiply it by $10$ by moving the decimal point.
 
 ::solution

@@ -13,13 +13,13 @@ minutes: 25
 
 Bác Hùng có một mảnh đất hình tam giác với đáy $12$ m, chiều cao $8$ m, và một thửa ruộng hình thang với đáy lớn $30$ m, đáy bé $20$ m, chiều cao $15$ m.
 
-Diện tích mảnh đất và diện tích thửa ruộng của bác Hùng là bao nhiêu mét vuông? Bài này dạy em tính diện tích cả hai hình đó.
+Hai mảnh đất có hình dạng khác nhau. Để tính diện tích từng mảnh theo mét vuông, em cần dùng những số đo nào?
 
 ## Hình tam giác
 
 ### Cùng khám phá
 
-Hình tam giác $ABC$ có ba đỉnh $A$, $B$, $C$, ba cạnh $AB$, $BC$, $CA$ và ba góc. Ta chọn một cạnh làm **đáy**, chẳng hạn cạnh $BC$. Từ đỉnh đối diện là $A$, ta kẻ đoạn $AH$ vuông góc với đáy $BC$. Đoạn $AH$ là **đường cao**, độ dài của nó là **chiều cao** ứng với đáy $BC$.
+Hình tam giác $ABC$ có ba đỉnh $A$, $B$, $C$, ba cạnh $AB$, $BC$, $CA$ và ba góc. Em thử chọn một cạnh làm **đáy**, chẳng hạn cạnh $BC$. Từ đỉnh đối diện $A$, em kẻ đoạn $AH$ vuông góc với đáy $BC$. Đoạn $AH$ là **đường cao**. Độ dài đoạn này là **chiều cao** ứng với đáy $BC$.
 
 :::diagram Tam giác ABC có đáy BC và đường cao AH
 alt: Tam giác ABC với đường cao AH kẻ từ A vuông góc xuống đáy BC tại H
@@ -244,12 +244,12 @@ Vậy chiều cao là $6$ m.
 - Chiều cao của tam giác là đoạn vuông góc kẻ từ đỉnh đến đáy; theo góc có tam giác nhọn, vuông, tù.
 - Diện tích hình tam giác: $S=a\times h:2$ (đáy nhân chiều cao rồi chia $2$).
 - Hình thang có hai đáy song song; chiều cao vuông góc với hai đáy.
-- Diện tích hình thang: $S=(a+b)\times h:2$ (cộng hai đáy trước, nhân chiều cao, rồi chia $2$).
+- Để tính diện tích hình thang, em dùng $S=(a+b)\times h:2$. Nhớ cộng hai đáy trước, nhân với chiều cao rồi chia cho $2$.
 - Muốn tìm đáy hoặc chiều cao khi biết diện tích, em nhân diện tích với $2$ rồi chia cho số còn lại.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Góc lớn nhất của mỗi tam giác so với góc vuông thế nào?
+**Gợi ý cho bài đầu.** Góc lớn nhất của mỗi tam giác bé hơn, bằng hay lớn hơn góc vuông?
 
 :::exercise
 Phân loại tam giác theo các góc: a) $50^\circ$, $60^\circ$, $70^\circ$; b) $90^\circ$, $40^\circ$, $50^\circ$; c) $25^\circ$, $35^\circ$, $120^\circ$.
@@ -337,7 +337,7 @@ Giả sử một cánh buồm hình tam giác có đáy $3{,}2$ m và chiều ca
 **Kiến thức:** $S=a\times h:2$; nhân số thập phân rồi chia $2$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Đáy dài bao nhiêu? Chiều cao tương ứng là bao nhiêu?
 2. Tính $3{,}2\times2{,}5$ rồi chia $2$. Nhớ ghi đơn vị.
 
 ::solution
@@ -382,7 +382,7 @@ Giả sử một thửa ruộng hình thang có hai đáy $25$ m và $35$ m, chi
 **Kiến thức:** hai đáy và chiều cao đã cùng đơn vị mét.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Em đã biết độ dài hai đáy và chiều cao chưa?
 2. Dùng công thức diện tích hình thang. Thử lại: kết quả nằm giữa hai hình chữ nhật $25\times20$ và $35\times20$.
 
 ::solution
