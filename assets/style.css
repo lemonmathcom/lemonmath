@@ -2393,7 +2393,7 @@ body:has(.print-lesson) .foot-print { display: none; }
 .foot-links { display: flex; flex-direction: column; align-items: flex-start; }
 .foot-slogan { flex-basis: 100%; text-align: center; color: var(--muted); font-size: .9rem; }
 /* one quiet line of thanks under the slogan (21/12/2026) */
-.foot-thanks { flex-basis: 100%; text-align: center; color: var(--muted); font-size: .85rem; margin: -4px 0 0; }
+.foot-thanks { flex-basis: 100%; text-align: center; color: var(--muted); font-size: .85rem; font-weight: 400; margin: -4px 0 0; }
 @media (min-width: 641px) { .foot-col > summary { pointer-events: none; } }
 @media (max-width: 640px) {
   .foot-cols { gap: 4px 14px; }
