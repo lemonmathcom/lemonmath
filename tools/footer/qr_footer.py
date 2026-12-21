@@ -39,6 +39,8 @@ BAND_MINI = 19     # room the small lemon logo needs on the other pages (≈ 6.5
 LOGO = 14          # lemon logo side in points (≈ 5 mm)
 QR = 25            # QR code side in points (≈ 9 mm)
 LIGHT = (0.47, 0.47, 0.47)
+# đề, tài liệu gốc trên kho (21/12/2026, chủ dự án: "nhẹ màu và đỡ thấy phiền nhất có thể"): paler text, link and QR code
+SOFT_TEXT, SOFT_LINK, SOFT_QR = (0.62, 0.62, 0.62), (0.42, 0.62, 0.5), '#6b6b6b'
 MARK = 'lemonmath.com chan-trang-qr 6'   # PDF producer of a stamped file (keywords: its link)
 
 
@@ -49,14 +51,14 @@ def first_font(paths):
     raise SystemExit('Không tìm thấy phông chữ Unicode (cài fonts-dejavu-core).')
 
 
-def qr_png(url, box=8):
+def qr_png(url, box=8, fill='black'):
     import qrcode
     from qrcode.constants import ERROR_CORRECT_M
     q = qrcode.QRCode(error_correction=ERROR_CORRECT_M, box_size=box, border=2)
     q.add_data(url)
     q.make(fit=True)
     buf = io.BytesIO()
-    q.make_image(fill_color='black', back_color='white').save(buf, format='PNG')
+    q.make_image(fill_color=fill, back_color='white').save(buf, format='PNG')
     return buf.getvalue()
 
 
@@ -168,7 +170,7 @@ def fit(font, text, size, width):
     return text
 
 
-def draw_footer(page, url, png, n, total, lang, source, fonts, full):
+def draw_footer(page, url, png, n, total, lang, source, fonts, full, soft=False):
     """Bản nhẹ (21/12/2026). full (the last page): a hairline, small grey text, the link and a QR code about 1 cm wide;
     (one short line, 21/12/2026: "đơn giản gọn nhẹ nhất có thể"); every other page: only the small yellow lemon logo in the corner (and, beside it in small grey, the source or the note
     that stood on the old footer, such as a school's name or "Đề ôn tập do Lemonmath biên soạn, không phải đề chính thức")."""
@@ -186,7 +188,8 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full):
             tw.write_text(page, color=LIGHT)
         return
     top = h - BAND + 2
-    page.draw_line((left, top), (right, top), color=(0.87, 0.87, 0.87), width=0.4)
+    if not soft:                                       # soft (library originals): no rule at all
+        page.draw_line((left, top), (right, top), color=(0.87, 0.87, 0.87), width=0.4)
     qr = pymupdf.Rect(right - QR, h - QR - 3, right, h - 3)
     page.insert_image(qr, stream=png)
     text_right = qr.x0 - 6
@@ -198,13 +201,13 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full):
     size = min(6.5, 6.5 * room / max(1, regular.text_length(label_of(url), fontsize=6.5)))
     if source and size >= 5:
         tw.append((left, top + 20), fit(regular, source, 6, text_right - left), font=regular, fontsize=6)
-    tw.write_text(page, color=LIGHT)
+    tw.write_text(page, color=SOFT_TEXT if soft else LIGHT)
     tw = pymupdf.TextWriter(page.rect)
     if size >= 5:                                     # the link on the same line, after the invitation
         tw.append((left + pw, top + 11), label_of(url), font=regular, fontsize=size)
     else:
         tw.append((left, top + 20), fit(regular, label_of(url), 6.5, text_right - left), font=regular, fontsize=6.5)
-    tw.write_text(page, color=GREEN)
+    tw.write_text(page, color=SOFT_LINK if soft else GREEN)
     page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, top + 2, right, h - 2), 'uri': url})
 
 
@@ -262,7 +265,7 @@ def stamp_pdf(data, url, lang='vi', source='', logo=True):
         shrink = work.page_count - 1
         full = {shrink}
     out = pymupdf.open()
-    png = qr_png(url)
+    png = qr_png(url, fill='black' if logo else SOFT_QR)
     fonts = (pymupdf.Font(fontfile=first_font(FONTS)), pymupdf.Font(fontfile=first_font(FONTS_BOLD)))
     total = work.page_count
     for i, page in enumerate(work):
@@ -274,7 +277,7 @@ def stamp_pdf(data, url, lang='vi', source='', logo=True):
         else:
             new.show_pdf_page(new.rect, work, i)
         if i in full:
-            draw_footer(new, url, png, i + 1, total, lang, source, fonts, True)
+            draw_footer(new, url, png, i + 1, total, lang, source, fonts, True, soft=not logo)
             report['trang có mã QR'] += 1
         elif not logo:
             report['trang khác để nguyên'] += 1
@@ -339,7 +342,9 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
     t = TEXT[lang]
     d = docx.Document(io.BytesIO(data))
     words_before = collections.Counter(' '.join(p.text for p in d.paragraphs).split())
-    png = qr_png(url, box=6)
+    png = qr_png(url, box=6, fill=SOFT_QR if end else 'black')
+    grey = (0x9e, 0x9e, 0x9e) if end else (0x77, 0x77, 0x77)     # soft colours for library originals (end)
+    green = '6B9E80' if end else '2F6B4A'
     report = collections.Counter()
 
     def run(p, text, size=8, bold=False, color=(0x55, 0x55, 0x55)):
@@ -358,7 +363,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         r = OxmlElement('w:r')
         pr = OxmlElement('w:rPr')
         for tag, attrs in (('w:rFonts', {'w:ascii': 'Arial', 'w:hAnsi': 'Arial', 'w:cs': 'Arial'}),
-                           ('w:color', {'w:val': '2F6B4A'}), ('w:sz', {'w:val': '14'})):
+                           ('w:color', {'w:val': green}), ('w:sz', {'w:val': '14'})):
             el = OxmlElement(tag)
             for k, v in attrs.items():
                 el.set(qn(k), v)
@@ -414,8 +419,8 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         borders = OxmlElement('w:tblBorders')
         for side in ('top', 'left', 'bottom', 'right', 'insideH', 'insideV'):
             b = OxmlElement(f'w:{side}')
-            b.set(qn('w:val'), 'single' if side == 'top' else 'nil')
-            if side == 'top':
+            b.set(qn('w:val'), 'single' if side == 'top' and not end else 'nil')
+            if side == 'top' and not end:
                 b.set(qn('w:sz'), '2')
                 b.set(qn('w:color'), 'DDDDDD')
             borders.append(b)
@@ -431,12 +436,12 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         p = a.paragraphs[0]
         p.paragraph_format.space_before = Pt(3)
         p.paragraph_format.space_after = Pt(0)
-        run(p, t['prompt'] + ' ', 6.5, color=(0x77, 0x77, 0x77))
+        run(p, t['prompt'] + ' ', 6.5, color=grey)
         hyperlink(p, d.part if body else hf.part, label_of(url))
         if credit:
             p = a.add_paragraph()
             p.paragraph_format.space_after = Pt(0)
-            run(p, credit, 6.5, color=(0x77, 0x77, 0x77))
+            run(p, credit, 6.5, color=grey)
         p = b.paragraphs[0]
         p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
         p.paragraph_format.space_before = Pt(2)
@@ -458,7 +463,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         width_pt = (s.page_width - s.left_margin - s.right_margin) / 12700
         doc = pymupdf.open()
         page = doc.new_page(width=width_pt + 56, height=BAND + 2)
-        draw_footer(page, url, png, 1, 1, lang, credit, (pymupdf.Font(fontfile=first_font(FONTS)),), True)
+        draw_footer(page, url, png, 1, 1, lang, credit, (pymupdf.Font(fontfile=first_font(FONTS)),), True, soft=True)
         pic = page.get_pixmap(matrix=pymupdf.Matrix(4, 4), clip=pymupdf.Rect(22, 0, width_pt + 34, BAND + 2)).tobytes('png')
         w_emu, h_emu = int((width_pt + 12) * 12700), int((BAND + 2) * 12700)
         last = d.paragraphs[-1] if d.paragraphs else d.add_paragraph()
