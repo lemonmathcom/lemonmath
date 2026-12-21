@@ -12,7 +12,7 @@ minutes: 15
 
 Mai có một chiếc hộp kín, trong hộp chỉ có $5$ viên bi đỏ. Mai nhắm mắt lấy ra một viên bi. Mai có thể lấy được viên bi xanh không? Mai có chắc chắn lấy được viên bi đỏ không?
 
-Những câu hỏi như vậy, em trả lời được chỉ bằng cách nhìn xem trong hộp có gì. Ta cùng làm quen với cách nghĩ ấy.
+Mai chưa lấy bi mà em đã biết câu trả lời chưa? Thử nghĩ xem trong hộp có những màu nào nhé.
 
 ## Cùng khám phá
 
@@ -23,11 +23,11 @@ Những câu hỏi như vậy, em trả lời được chỉ bằng cách nhìn 
 - **Hộp A:** $5$ viên bi đỏ.
 - **Hộp B:** $3$ viên bi đỏ và $2$ viên bi xanh.
 - **Hộp C:** $5$ viên bi xanh.
-Trước khi lấy, em thử đoán xem từ mỗi hộp có thể ra những màu nào.
+Trước khi lấy bi, em nhìn từng hộp và thử đoán xem mình có thể lấy được những màu nào.
 
 **Hộp A.** Trong hộp chỉ toàn bi đỏ. Nhắm mắt lấy kiểu nào ta cũng được bi đỏ. Vì thế ta nói: lấy được bi đỏ là **chắc chắn**, còn lấy được bi xanh là **không thể**.
 
-**Hộp B.** Hộp này có cả bi đỏ lẫn bi xanh. Lần này ta có thể được bi đỏ, lần sau lại có thể được bi xanh. Nên ta nói: lấy được bi đỏ là **có thể**, lấy được bi xanh cũng là **có thể**.
+**Hộp B.** Trong hộp có cả bi đỏ lẫn bi xanh. Khi nhắm mắt lấy một viên, em **có thể** lấy được bi đỏ, cũng **có thể** lấy được bi xanh. Em có biết trước mình sẽ lấy được màu nào không?
 
 **Hộp C.** Trong hộp chỉ toàn bi xanh. Lấy được bi xanh là **chắc chắn**, còn lấy được bi đỏ là **không thể**. Ba hộp cho ta ba mức khả năng khác nhau. Ta gọi tên từng mức như sau:
 
@@ -39,7 +39,7 @@ Trước khi lấy, em thử đoán xem từ mỗi hộp có thể ra những m�
 Muốn biết là mức nào, em nhìn xem trong hộp có những gì.
 :::
 
-Vì sao chỉ cần nhìn vào hộp? Vì em biết rõ mọi thứ trong hộp. Thứ cần tìm mà không có trong hộp thì không thể xảy ra. Nếu mọi thứ trong hộp đều là thứ đó thì chắc chắn xảy ra. Ở giữa hai trường hợp ấy là mức có thể.
+Muốn biết có thể lấy được bi đỏ hay không, em thử tìm bi đỏ trong hộp. Nếu không có viên nào thì sao? Nếu tất cả đều là bi đỏ thì sao? Còn khi trong hộp có cả hai màu, em có thể lấy được một trong hai màu ấy.
 
 ## Ví dụ
 
@@ -57,7 +57,7 @@ a) Quả nào lấy ra cũng là bóng vàng, nên sự kiện này **chắc ch�
 b) Trong hộp không có bóng xanh, nên sự kiện này **không thể** xảy ra.
 :::
 
-Lần này trong túi có hai loại kẹo. Ta xem điều đó thay đổi gì.
+Nếu trong túi có hai loại kẹo, em có biết chắc mình sẽ lấy được loại nào không?
 
 :::example Túi kẹo
 Một túi có $4$ chiếc kẹo cam và $2$ chiếc kẹo dâu. Nhắm mắt lấy ra một chiếc. Hãy nói khả năng của:
@@ -74,7 +74,7 @@ b) Có thể lấy được kẹo dâu, nên sự kiện này cũng **có thể*
 c) Không có kẹo chanh, nên sự kiện này **không thể** xảy ra.
 :::
 
-Cách nghĩ ấy cũng dùng được cho các số trên thẻ.
+Thay viên bi bằng thẻ ghi số, em sẽ xét những thẻ nào?
 
 :::example Thẻ số
 Một hộp có $3$ tấm thẻ ghi số $1$, $2$, $3$. Nhắm mắt lấy ra một tấm thẻ. Hãy nói khả năng của:
@@ -108,7 +108,7 @@ b) Không ai đi bộ nhanh như vậy, nên **không thể**.
 c) Có ngày mưa, có ngày không, nên **có thể**.
 :::
 
-Cuối cùng, ta thử lấy bi thật, rồi ghi kết quả vào bảng số liệu như ở bài trước.
+Bây giờ em thử lấy bi rồi ghi lại màu sau mỗi lần lấy. Em còn nhớ cách lập bảng số liệu ở bài trước không?
 
 :::example Thử lấy bi
 Hộp B có $3$ bi đỏ và $2$ bi xanh. Nam lấy một viên, ghi màu rồi bỏ lại vào hộp, làm $10$ lần. Kết quả: đỏ, xanh, đỏ, đỏ, xanh, đỏ, xanh, đỏ, đỏ, xanh. Hãy lập bảng số liệu.
@@ -147,13 +147,13 @@ Kiểm tra: $6+4=10$ lần. Cả hai màu đều xuất hiện, đúng với "c�
 
 - **Chắc chắn:** luôn xảy ra. **Không thể:** không bao giờ xảy ra. **Có thể:** có lúc xảy ra, có lúc không.
 - Nhìn xem trong hộp có gì: nếu thứ cần tìm không có thì không thể; nếu mọi thứ đều là thứ đó thì chắc chắn.
-- Trong hộp có nhiều loại thì mỗi loại đều có thể được lấy ra, dù loại đó ít.
+- Dù trong hộp chỉ có một viên bi khác màu với các viên còn lại, em vẫn có thể lấy trúng viên ấy.
 - Ghi kết quả thử nghiệm bằng vạch kiểm đếm và bảng số liệu.
-Quay lại chiếc hộp của Mai ở đầu bài: hộp chỉ có bi đỏ, nên lấy được bi xanh là không thể, còn lấy được bi đỏ là chắc chắn. Chỉ cần nhìn vào hộp là em trả lời được. Em làm thêm vài bài luyện tập cho quen nhé.
+Trong hộp của Mai chỉ có bi đỏ. Vì thế, Mai chắc chắn lấy được bi đỏ và không thể lấy được bi xanh. Em thử dùng cách suy nghĩ này với những chiếc hộp khác nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Có thể lấy được màu bi nào trong hộp?
+**Gợi ý cho bài đầu.** Em nhìn xem trong hộp có bi màu gì. Có viên nào khác màu không?
 
 :::exercise
 Một hộp có $5$ viên bi xanh. Nhắm mắt lấy ra một viên. Hãy nói khả năng của:
@@ -165,7 +165,7 @@ b) lấy được bi đỏ.
 
 **Gợi ý các bước:**
 1. Trong hộp có những màu nào?
-2. Màu cần tìm có trong hộp không?
+2. Màu em đang xét có ở tất cả các viên, ở vài viên hay không có ở viên nào?
 
 ::solution
 a) Trong hộp chỉ có bi xanh, không có viên bi nào khác. Nhắm mắt lấy ra một viên thì chắc chắn là bi xanh. Vậy lấy được bi xanh là chắc chắn.
@@ -186,7 +186,7 @@ c) lấy được kẹo chanh.
 
 **Gợi ý các bước:**
 1. Trong túi có những loại kẹo nào?
-2. Xét từng ý a), b), c).
+2. Với từng ý a), b), c), em thử tìm một chiếc kẹo đúng như mô tả.
 
 ::solution
 a) Trong túi có $3$ kẹo cam. Nhắm mắt lấy ra một chiếc có thể là kẹo cam, nhưng cũng có thể là kẹo dâu. Vậy lấy được kẹo cam là có thể.
@@ -208,7 +208,7 @@ c) Ngày mai trời nắng.
 **Kiến thức:** luôn xảy ra là chắc chắn; không bao giờ xảy ra là không thể; có khi có khi không là có thể.
 
 **Gợi ý các bước:**
-1. Nghĩ xem sự kiện có luôn xảy ra không.
+1. Chuyện đó luôn xảy ra, không bao giờ xảy ra hay có lúc xảy ra, có lúc không?
 2. Chọn một trong ba mức.
 
 ::solution
@@ -232,7 +232,7 @@ c) lấy được thẻ ghi số lớn hơn $5$.
 
 **Gợi ý các bước:**
 1. Các số trong hộp là $2$, $4$, $6$, $8$.
-2. Số nào thoả mãn từng ý?
+2. Với mỗi ý, em thử lần lượt từng số. Có mấy thẻ phù hợp?
 
 ::solution
 a) Các số $2$, $4$, $6$, $8$ đều là số chẵn. Lấy tấm thẻ nào cũng được thẻ ghi số chẵn. Vậy sự kiện này là chắc chắn.
@@ -252,7 +252,7 @@ Một hộp có $1$ viên bi đỏ và $9$ viên bi xanh. Nam nói: "Nhắm mắ
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Trong hộp có $1$ bi đỏ và $9$ bi xanh.
-2. Có lần nào lấy được bi đỏ không?
+2. Nếu lấy trúng viên bi đỏ, lời Nam nói có còn đúng không?
 
 ::solution
 Trong hộp có $1$ viên bi đỏ và $9$ viên bi xanh. Viên bi đỏ vẫn nằm trong hộp, nên khi nhắm mắt lấy một viên, ta có thể lấy được bi đỏ. Do đó không thể nói chắc chắn lấy được bi xanh.
@@ -272,7 +272,7 @@ Lan nói: "Hộp có $4$ bi xanh và $1$ bi đỏ. Không thể lấy được b
 
 **Gợi ý các bước:**
 1. Bi đỏ có trong hộp không?
-2. Chọn mức khả năng đúng.
+2. Có ít bi đỏ và không có bi đỏ khác nhau thế nào?
 
 ::solution
 Lan nói: "Không thể lấy được bi đỏ vì bi đỏ ít quá". Lan sai ở chỗ cho rằng bi đỏ ít thì không thể lấy được.
@@ -295,7 +295,7 @@ b) Trong hộp có cả hai màu không? Vì sao?
 
 **Gợi ý các bước:**
 1. Đọc dãy một lượt, kẻ vạch vào hàng đúng màu.
-2. Cộng hai số rồi so với $12$.
+2. Cộng số vạch ở hai hàng. Tổng có bằng $12$ không?
 
 ::solution
 a) Ta đếm số lần ra mỗi màu trong $12$ lần lấy: đỏ, xanh, đỏ, đỏ, xanh, đỏ, xanh, đỏ, đỏ, xanh, đỏ, xanh. Màu đỏ xuất hiện ở các lần $1$, $3$, $4$, $6$, $8$, $9$, $11$, tức là $7$ lần. Màu xanh xuất hiện ở các lần $2$, $5$, $7$, $10$, $12$, tức là $5$ lần. Ta có bảng số liệu:
@@ -322,8 +322,8 @@ b) Nếu giữ nguyên $5$ bi xanh, phải lấy ra bao nhiêu viên bi đỏ đ
 **Kiến thức:** chắc chắn là trong hộp chỉ có màu đó; không thể là trong hộp không có màu đó.
 
 **Gợi ý các bước:**
-1. Ở ý a), hộp phải chỉ còn bi gì?
-2. Ở ý b), hộp phải không còn bi gì?
+1. Ở ý a), em cần bỏ hết bi màu gì để trong hộp chỉ còn bi đỏ?
+2. Ở ý b), nếu còn một viên bi đỏ thì em vẫn có thể lấy được nó không?
 
 ::solution
 a) Trong hộp có $3$ bi đỏ và $5$ bi xanh. Để chắc chắn lấy được bi đỏ thì trong hộp chỉ được còn bi đỏ, tức là phải lấy ra hết bi xanh. Khi lấy ra hết $5$ viên bi xanh thì hộp chỉ còn $3$ bi đỏ. Vậy phải lấy ra $5$ viên bi xanh.

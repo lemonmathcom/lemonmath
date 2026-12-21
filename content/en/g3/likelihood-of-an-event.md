@@ -12,7 +12,7 @@ minutes: 15
 
 Mai has a closed box, and inside there are only $5$ red marbles. Mai shuts her eyes and takes out one marble. Can she get a blue marble? Is she certain to get a red one?
 
-You can answer questions like these just by looking at what is in the box. That is the idea we will practise here.
+Can you tell what colour Mai will get before she opens the box? Think about the colours inside.
 
 ## Let's explore
 
@@ -23,11 +23,11 @@ Here are three boxes. Each time, we shut our eyes and take out one marble.
 - **Box A:** $5$ red marbles.
 - **Box B:** $3$ red marbles and $2$ blue marbles.
 - **Box C:** $5$ blue marbles.
-Before we pick, try guessing which colours could come out of each box.
+Look at each box before you draw a marble. Which colours could you get from each one?
 
 **Box A.** There are only red marbles in this box. However we pick, we get a red marble. So we say: getting a red marble is **certain**, and getting a blue marble is **impossible**.
 
-**Box B.** This box has red and blue marbles. This time we might get red, and next time we might get blue. So we say: getting a red marble is **possible**, and getting a blue marble is also **possible**.
+**Box B.** This box holds both red and blue marbles. Drawing red is **possible**, and drawing blue is **possible** too. Can you tell in advance which colour you will get?
 
 **Box C.** There are only blue marbles here. Getting a blue marble is **certain**, and getting a red marble is **impossible**. Three boxes give us three levels of likelihood. Let us name them:
 
@@ -39,7 +39,7 @@ Before we pick, try guessing which colours could come out of each box.
 To decide which level it is, look at what is in the box.
 :::
 
-Why is looking in the box enough? Because you know everything inside it. If the thing you want is not there, it is impossible. If everything in the box is that thing, it is certain. Anything in between is possible.
+Could you draw a red marble? Think about a box with no red marbles, then one with only red marbles. How does your answer change if the box holds both colours?
 
 ## Examples
 
@@ -57,7 +57,7 @@ a) Every ball you take out is yellow, so this event is **certain**.
 b) There is no green ball in the box, so this event is **impossible**.
 :::
 
-This time the bag holds two kinds of sweets. Let us see what changes.
+If the bag holds two kinds of sweets, can you be sure which kind you will get?
 
 :::example A bag of sweets
 A bag has $4$ orange sweets and $2$ strawberry sweets. Shut your eyes and take out one. Say how likely each event is:
@@ -74,7 +74,7 @@ b) You might take a strawberry sweet, so this event is also **possible**.
 c) There are no lemon sweets, so this event is **impossible**.
 :::
 
-The same thinking works for numbers on cards.
+What would you check if you drew a number card instead of a marble?
 
 :::example Number cards
 A box has $3$ cards with the numbers $1$, $2$, $3$. Shut your eyes and take out one card. Say how likely each event is:
@@ -108,7 +108,7 @@ b) Nobody can walk that fast, so it is **impossible**.
 c) Some days it rains and some days it does not, so it is **possible**.
 :::
 
-Finally, let us try it for real and record the results in a data table, as in the last lesson.
+Now draw some marbles and record each colour as you go. Can you use a table like the one in the last lesson?
 
 :::example A trial with marbles
 Box B has $3$ red and $2$ blue marbles. Nam takes out one marble, writes down its colour, puts it back, and does this $10$ times. The results are: red, blue, red, red, blue, red, blue, red, red, blue. Make a data table.
@@ -147,13 +147,13 @@ Don't worry if these get mixed up at first. Look in the box before you answer.
 
 - **Certain:** always happens. **Impossible:** never happens. **Possible:** sometimes happens, sometimes does not.
 - Look at what is in the box: if the thing you want is not there, it is impossible; if everything is that thing, it is certain.
-- If the box holds several kinds, each kind is possible to take out, even if there are only a few of that kind.
+- Even if just one marble is a different colour from all the others, you could still draw it.
 - Record the results of a trial with tally marks and a data table.
-Back to Mai's box at the start: it holds only red marbles, so a blue marble is impossible and a red marble is certain. Looking in the box was all it took. A few practice questions will make it feel natural.
+Mai’s box holds only red marbles. She is certain to draw red, and drawing blue is impossible. Try the same reasoning with the boxes below.
 
 ## Practice
 
-**A question to start with.** Which colours could you draw from the box?
+**A question to start with.** What colour are the marbles? Do you see any of another colour?
 
 :::exercise
 A box has $5$ blue marbles. Shut your eyes and take out one. Say how likely each event is:
@@ -165,7 +165,7 @@ b) you take a red marble.
 
 **Steps:**
 1. Which colours are in the box?
-2. Is the colour you want in the box?
+2. Do all, some or none of the marbles match the colour you want?
 
 ::solution
 a) The box has only blue marbles and no other marbles. If you shut your eyes and take out one, it is certainly blue. So taking a blue marble is certain.
@@ -186,7 +186,7 @@ c) you take a lemon sweet.
 
 **Steps:**
 1. Which sweets are in the bag?
-2. Look at parts a), b), c) one by one.
+2. For each part, a), b) and c), look for a sweet that matches the description.
 
 ::solution
 a) The bag has $3$ orange sweets. The sweet you take out might be orange, but it might also be strawberry. So taking an orange sweet is possible.
@@ -208,7 +208,7 @@ c) It is sunny tomorrow.
 **What you need:** always happens means certain; never happens means impossible; sometimes happens means possible.
 
 **Steps:**
-1. Think: does the event always happen?
+1. Does this always happen, never happen or happen only sometimes?
 2. Choose one of the three levels.
 
 ::solution
@@ -232,7 +232,7 @@ c) you take a card with a number greater than $5$.
 
 **Steps:**
 1. The numbers in the box are $2$, $4$, $6$, $8$.
-2. Which numbers fit each part?
+2. Try each number in turn. How many cards fit each description?
 
 ::solution
 a) The numbers $2$, $4$, $6$ and $8$ are all even. Whichever card you take, its number is even. So this event is certain.
@@ -252,7 +252,7 @@ A box has $1$ red marble and $9$ blue marbles. Nam says: "If I shut my eyes and 
 
 **Steps:**
 1. What do we know? The box has $1$ red marble and $9$ blue marbles.
-2. Could you ever get the red marble?
+2. If you drew the red marble, would Nam’s claim still hold?
 
 ::solution
 The box has $1$ red marble and $9$ blue marbles. The red marble is still in the box, so when you shut your eyes and take one, you might get red. So we cannot say that you are certain to get blue.
@@ -272,7 +272,7 @@ Lan says: "A box has $4$ blue marbles and $1$ red marble. You cannot get red bec
 
 **Steps:**
 1. Is there a red marble in the box?
-2. Choose the right level.
+2. How is having very few red marbles different from having none?
 
 ::solution
 Lan says: "You cannot get red because there is so little red." Lan is wrong in thinking that having only a little red means you cannot get it.
@@ -295,7 +295,7 @@ b) Are there both colours in the box? Why?
 
 **Steps:**
 1. Read the list once and draw a stroke in the row of the right colour.
-2. Add the two numbers and compare with $12$.
+2. Add the two counts. Does the total come to $12$?
 
 ::solution
 a) We count how many times each colour appears in the $12$ draws: red, blue, red, red, blue, red, blue, red, red, blue, red, blue. Red appears in draws $1$, $3$, $4$, $6$, $8$, $9$, $11$, that is $7$ times. Blue appears in draws $2$, $5$, $7$, $10$, $12$, that is $5$ times. The data table is:
@@ -322,8 +322,8 @@ b) If you keep the $5$ blue marbles, how many red marbles must you take out so t
 **What you need:** certain means only that colour is in the box; impossible means that colour is not in the box.
 
 **Steps:**
-1. In part a), which marbles must be left in the box?
-2. In part b), which marbles must be gone?
+1. In part a), which colour must you remove to leave only red marbles?
+2. In part b), could you still draw red if one red marble remained?
 
 ::solution
 a) The box has $3$ red marbles and $5$ blue marbles. To be certain to get a red marble, only red marbles may be left in the box, so all the blue marbles must be taken out. When all $5$ blue marbles are taken out, only $3$ red marbles are left. So you must take out $5$ blue marbles.

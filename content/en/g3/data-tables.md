@@ -12,7 +12,7 @@ minutes: 15
 
 Your teacher asks $12$ children in your group: "Which fruit do you like best: orange, banana or apple?" They answer one by one: orange, banana, orange, apple, banana, banana, orange, apple, orange, banana, apple, orange. How many children like oranges best?
 
-You could count along the list, and with a short list like this that works. But what if we asked the whole class, or the whole school? The longer the list, the easier it is to miss one child or count one twice. There is a tidy way to record the answers so that you can count them in one go and still be sure. Let's see how it works.
+With a short list, you can count each time you hear “orange”. What if your teacher asked the whole class, or even the whole school? Can you count the votes for each fruit in a single pass through the list?
 
 ## Let's explore
 
@@ -30,7 +30,7 @@ We will go step by step, using the list of answers above. Each step does just on
 | Banana | //// | $4$ |
 | Apple | /// | $3$ |
 
-Now we can read the answer straight from the table: $5$ children like oranges best. There is one more thing to do. Add the numbers in the table: $5+4+3=12$. That is exactly the number of children we asked, so we know we have not missed anyone.
+Follow the row for oranges. It shows that $5$ children chose oranges. Now add the three counts. The total, $5+4+3=12$, matches the number of children we asked.
 
 :::theorem Three steps for working with data
 1. **Collect:** ask or look, and write down each piece of data.
@@ -40,11 +40,11 @@ Now we can read the answer straight from the table: $5$ children like oranges be
 Finally, add up the numbers in the table. The total must equal the number of times you asked or looked.
 :::
 
-This last check is small, but it is worth doing. If the total does not match, you know you missed a child or counted one twice, and you can go back and count again.
+If your total is off, match each answer to a tally mark. Did you skip an answer or count one twice?
 
 ## Examples
 
-Let's make a table from a short list first. Follow the three steps as you go.
+Try the same three steps with a short list.
 
 :::example Colours of shirts
 Mai wrote down the shirt colours of $10$ children: red, blue, red, yellow, blue, blue, red, blue, yellow, blue. Make a data table.
@@ -62,7 +62,7 @@ Mai wrote down the shirt colours of $10$ children: red, blue, red, yellow, blue,
 Check: $3+5+2=10$, the number of children Mai wrote down. So the table is right.
 :::
 
-Once we have a table, we do not need to read the whole list again. We can look at the table and answer questions straight away. Let's try some.
+Can you answer the next questions just by looking at the table? See which rows you need.
 
 :::example Favourite sports
 The table shows how many children in Class 3A chose each sport:
@@ -86,7 +86,7 @@ $$9+6+4+5=24\ \text{(children)}.$$
 So football is the most popular, $5$ more children chose football than swimming, and there are $24$ children in the class.
 :::
 
-A table is not only for counting children. It can also record data day by day, such as the exercise books a shop sells.
+Look at the shop’s sales table. How many exercise books did the shop sell each day?
 
 :::example Selling exercise books
 A shop sold these numbers of exercise books in four days:
@@ -105,7 +105,7 @@ The smallest number in the table is $12$, for Thursday.
 So the shop sold $65$ books in the four days, and sold the fewest on Thursday.
 :::
 
-Sometimes one box in the table is empty. Don't worry: if you know the total, you can find the missing number by taking away the numbers you already have.
+One box is empty. If you know the total, add the counts you can see. Subtract their sum from the total to find the missing count.
 
 :::example The missing box
 There are $30$ children in the class and each chose one colour. The number who chose yellow is missing:
@@ -142,15 +142,15 @@ Check: $12+9+9=30$. So $9$ children chose yellow.
 ## Summary
 
 - Work in three steps: **collect**, **sort**, **record in a table**.
-- Count with tally marks: one stroke for each piece of data, a new group after $5$ strokes.
+- Draw one tally mark for each answer. Group the marks in sets of $5$ to make counting easier.
 - Reading a table: the biggest number is the "most", the smallest is the "least"; "how many more" means subtract.
-- Add the numbers in the table to check: the total must equal the number of times you asked.
+- Add the counts and check that the total matches the number of children you asked.
 
-Back to our opening question: with a data table, you can see how many children like oranges without counting the whole list again. Remember one thing: after counting, add up to check, and then try the practice below.
+Back to the fruit question. Which row tells you how many children chose oranges? Remember to check the total when you make your own table below.
 
 ## Practice
 
-**A question to start with.** Will each row stand for one animal or one kind of animal?
+**A question to start with.** If several children choose cats, how many rows do you need for their votes?
 
 :::exercise
 You wrote down the animals children like: cat, dog, cat, fish, dog, cat, cat, fish. Make a data table (with a column of tally marks).
@@ -162,7 +162,7 @@ You wrote down the animals children like: cat, dog, cat, fish, dog, cat, cat, fi
 
 **Steps:**
 1. How many kinds of animal are there?
-2. Read each animal and draw a stroke in its row.
+2. As you read each name, add a tally mark in the row for that kind of animal.
 3. Add up to check.
 
 ::solution
@@ -199,7 +199,7 @@ b) How many children are in Class 3B?
 **What you need:** compare the numbers in the table; add all the numbers to get the number of children in the class.
 
 **Steps:**
-1. Find the biggest and the smallest number.
+1. Which ways of getting to school have the highest and lowest counts?
 2. Add the four numbers.
 
 ::solution
@@ -228,7 +228,7 @@ A class has $28$ children and each joins one club. The number who joined art is 
 **What you need:** the numbers in the table add up to the number of children in the class.
 
 **Steps:**
-1. Add the two numbers you know.
+1. How many children chose the other two clubs altogether?
 2. Subtract the result from $28$.
 
 ::solution
@@ -263,7 +263,7 @@ b) How many more eggs are collected on the best day than on the worst day?
 
 **Steps:**
 1. Add the four numbers.
-2. Find the biggest and smallest numbers, then subtract.
+2. Subtract the smallest daily egg count from the largest.
 
 ::solution
 a) The number of eggs collected in all four days is the total of the four numbers in the table. We add the numbers one at a time:
@@ -295,7 +295,7 @@ Binh says: "There are $30$ children in our class and each chose one ice cream." 
 
 **Steps:**
 1. What do we know? Three numbers in the table.
-2. Add the three numbers and compare with $30$.
+2. Add the three counts and compare the sum with $30$. Is Binh right?
 
 ::solution
 If the class has $30$ children and each child chooses one ice cream, the total number of children in the table must be $30$.
@@ -319,7 +319,7 @@ Lan asked $9$ children for their colour: blue, red, blue, yellow, red, blue, yel
 
 **Steps:**
 1. Add $5+3+2$ and compare with $9$.
-2. Count each colour in the list again.
+2. Count each colour again. Which count differs from the one in Lan’s table?
 
 ::solution
 Lan asked $9$ children, so the total in the table must be $9$. Lan's table has a total of:
@@ -349,7 +349,7 @@ b) A shop sells $12\,640$ exercise books in $4$ weeks, the same number each week
 
 **Steps:**
 1. Divide $12$ thousands by $4$, then divide the remaining places.
-2. Each week has the same number of books.
+2. The shop sold the same number of exercise books each week. What goes in each box?
 
 ::solution
 a) We divide $12\,640$ by $4$ step by step from left to right.
@@ -378,7 +378,7 @@ A class has $36$ children and each chooses one of three sports: football, badmin
 **What you need:** "fewer" means subtract; the three sports add up to $36$.
 
 **Steps:**
-1. Find the number who choose badminton.
+1. How many fewer children chose badminton than football? Use that difference to find the number who chose badminton.
 2. Subtract the football and badminton numbers from $36$.
 
 ::solution
