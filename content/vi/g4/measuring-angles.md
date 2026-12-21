@@ -11,15 +11,15 @@ minutes: 20
 - Tính số đo góc khi ghép hoặc tách góc, và vẽ góc có số đo cho trước.
 :::
 
-Lúc $3$ giờ, hai kim đồng hồ tạo thành một góc vuông. Lúc $2$ giờ, hai kim tạo thành một góc lớn hơn hay bé hơn góc vuông? Góc đó bằng bao nhiêu độ?
+Em hình dung hai kim đồng hồ lúc $3$ giờ nhé. Chúng tạo thành một góc vuông. Nếu lùi về lúc $2$ giờ, góc nhỏ giữa hai kim lớn hơn hay bé hơn góc vuông? Góc ấy bằng bao nhiêu độ?
 
-Muốn trả lời, em cần biết cách đo góc và gọi tên các loại góc. Bài này dạy em hai điều đó.
+Em thử đoán trước, rồi cùng dùng thước đo góc để kiểm tra và gọi tên góc ấy nhé.
 
 ## Đo góc, đơn vị đo góc
 
 ### Cùng khám phá
 
-Hai cạnh $BA$ và $BC$ cùng xuất phát từ điểm $B$ tạo thành một góc. Điểm $B$ là đỉnh của góc, $BA$ và $BC$ là hai cạnh. Ta gọi góc này là góc $\widehat{ABC}$.
+Em lần theo hai cạnh $BA$ và $BC$ trong hình. Cả hai cùng xuất phát từ điểm $B$. Ta gọi $B$ là đỉnh, còn $BA$ và $BC$ là hai cạnh của góc $\widehat{ABC}$.
 
 :::diagram Góc $\widehat{ABC}$
 alt: Góc đỉnh B có cạnh BA nằm ngang, cạnh BC lệch lên trên, số đo 50 độ
@@ -31,11 +31,11 @@ segment B A
 segment B C
 :::
 
-Để đo góc, em dùng thước đo góc:
+Em đặt thước đo góc lên hình theo các bước sau.
 
 - Đặt tâm của thước trùng với đỉnh $B$.
 - Cho vạch $0$ của thước trùng với cạnh $BA$.
-- Xem cạnh $BC$ đi qua vạch nào của thước: ở đây là vạch $50$.
+- Từ vạch vừa đặt, em dò theo cùng một dãy số đến chỗ cạnh $BC$ đi qua. Ở đây, em đọc được $50$.
 
 Ta nói số đo của góc $\widehat{ABC}$ là $50$ độ, viết là $\widehat{ABC}=50^\circ$.
 
@@ -52,7 +52,7 @@ Muốn đo một góc bằng thước đo góc:
 Góc vuông có số đo $90^\circ$.
 :::
 
-Vì sao chỉ cần đọc một số? Vì vạch $0$ nằm đúng ở cạnh thứ nhất, nên số ở cạnh thứ hai cho biết cạnh đó đã quay từ cạnh thứ nhất một góc bao nhiêu độ.
+Trên thước có hai dãy số, em đọc dãy nào? Hãy chọn dãy bắt đầu từ vạch $0$ trên cạnh thứ nhất. Số em đọc ở cạnh thứ hai cho biết góc mở bao nhiêu độ.
 
 Ta bắt đầu bằng việc đọc số đo một góc.
 
@@ -62,7 +62,7 @@ Góc $\widehat{ABC}$ ở hình trên có số đo bao nhiêu độ? Góc đó b�
 **Lời giải.** Cạnh $BC$ đi qua vạch $50$ của thước nên $\widehat{ABC}=50^\circ$. Ta có $50^\circ<90^\circ$ nên góc $\widehat{ABC}$ bé hơn góc vuông.
 :::
 
-Em cũng cần biết vẽ một góc có số đo cho trước.
+Nếu đã biết số đo, em sẽ đặt thước thế nào để vẽ được góc đó?
 
 :::example Vẽ góc $70^\circ$
 Vẽ góc $\widehat{ABC}$ có số đo $70^\circ$.
@@ -132,7 +132,7 @@ label 21,-0.8 "góc bẹt"
 
 Vì sao góc bẹt bằng $180^\circ$? Vì hai cạnh của góc bẹt nằm trên một đường thẳng, và góc đó bằng nửa vòng quay, mà một vòng quay đầy là $360^\circ$. Ta có $360^\circ:2=180^\circ$.
 
-Ta phân loại các góc theo số đo.
+Em thử dựa vào số đo để gọi tên từng góc nhé.
 
 :::example Phân loại góc
 Cho các góc có số đo $35^\circ$, $90^\circ$, $120^\circ$, $180^\circ$, $75^\circ$, $150^\circ$. Hãy cho biết mỗi góc là góc gì.
@@ -144,7 +144,7 @@ Cho các góc có số đo $35^\circ$, $90^\circ$, $120^\circ$, $180^\circ$, $75
 - $180^\circ$ là góc bẹt.
 :::
 
-Em dùng điều này để tìm góc giữa hai kim đồng hồ.
+Quay lại mặt đồng hồ, em đếm xem hai kim cách nhau mấy khoảng giữa các vạch chỉ giờ.
 
 :::example Góc giữa hai kim đồng hồ
 Lúc $2$ giờ và lúc $5$ giờ, hai kim đồng hồ tạo thành góc bao nhiêu độ? Đó là góc gì?
@@ -200,12 +200,12 @@ Vì $90^\circ<95^\circ<180^\circ$ nên đó là góc tù.
 
 - Góc có một đỉnh và hai cạnh. Đo góc bằng thước đo góc: tâm thước ở đỉnh, vạch $0$ ở một cạnh, đọc số ở cạnh kia. Đơn vị đo góc là độ ($^\circ$).
 - Góc nhọn bé hơn $90^\circ$; góc vuông bằng $90^\circ$; góc tù lớn hơn $90^\circ$ và bé hơn $180^\circ$; góc bẹt bằng $180^\circ$.
-- Một vòng quay đầy bằng $360^\circ$; mỗi giờ trên đồng hồ ứng với $30^\circ$.
-- Ghép hai góc liền nhau thì cộng số đo; tách một góc thì trừ số đo.
+- Một vòng quay trọn vẹn bằng $360^\circ$. Hai vạch chỉ giờ liền nhau trên mặt đồng hồ cách nhau $30^\circ$.
+- Khi ghép hai góc kề nhau, em cộng hai số đo. Muốn tìm phần còn thiếu, em lấy số đo cả góc trừ đi số đo phần đã biết.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Góc đã cho nhỏ hơn hay lớn hơn góc vuông?
+**Gợi ý cho bài đầu.** Em thử hình dung một góc vuông. Góc đã cho mở rộng hơn hay hẹp hơn?
 
 :::exercise
 Một góc có số đo $65^\circ$. Đó là góc gì?
@@ -215,7 +215,7 @@ Một góc có số đo $65^\circ$. Đó là góc gì?
 
 **Gợi ý các bước:**
 1. $65^\circ$ bé hơn hay lớn hơn $90^\circ$?
-2. Gọi tên góc theo bảng các loại góc.
+2. Dựa vào kết quả so sánh, em tìm tên góc trong bảng.
 
 ::solution
 Ta so sánh số đo góc với $90^\circ$. Góc có số đo bé hơn $90^\circ$ là góc nhọn.
@@ -235,7 +235,7 @@ Cho các góc có số đo $100^\circ$, $90^\circ$, $30^\circ$, $180^\circ$. Hã
 
 **Gợi ý các bước:**
 1. So sánh từng số đo với $90^\circ$.
-2. Số đo nào bằng $90^\circ$ hoặc $180^\circ$ thì có tên riêng.
+2. Em nhận ra ngay góc nào có số đo $90^\circ$ và góc nào có số đo $180^\circ$ không?
 
 ::solution
 Ta so sánh từng số đo với $90^\circ$ và $180^\circ$:
@@ -257,7 +257,7 @@ Lúc $4$ giờ, hai kim đồng hồ tạo thành góc bao nhiêu độ? Đó l�
 **Kiến thức:** mỗi giờ trên mặt đồng hồ ứng với $30^\circ$.
 
 **Gợi ý các bước:**
-1. Tính $4\times30^\circ$.
+1. Đếm các khoảng giữa hai kim rồi tính $4\times30^\circ$.
 2. So sánh kết quả với $90^\circ$ và $180^\circ$.
 
 ::solution
@@ -278,7 +278,7 @@ Vậy lúc $4$ giờ, hai kim đồng hồ tạo thành góc $120^\circ$, đó l
 **Kiến thức:** tính vế phải rồi so sánh.
 
 **Gợi ý các bước:**
-1. Tính $90^\circ+35^\circ$.
+1. Em tính tổng bên phải trước nhé. Kết quả của $90^\circ+35^\circ$ là bao nhiêu?
 2. So sánh hai số đo.
 
 ::solution
@@ -300,7 +300,7 @@ Sắp xếp các góc có số đo $150^\circ$, $60^\circ$, $100^\circ$, $25^\ci
 
 **Gợi ý các bước:**
 1. Tìm số đo bé nhất.
-2. Lần lượt tìm các số đo lớn hơn.
+2. Trong các góc còn lại, em lại chọn góc bé nhất. Cứ thế đến hết.
 
 ::solution
 Ta so sánh các số đo: $25<60<100<150$. Số bé nhất là $25$, tiếp theo là $60$, rồi $100$, số lớn nhất là $150$. Ta có
@@ -318,7 +318,7 @@ Cánh cổng (số liệu giả định) được mở một góc $35^\circ$, r�
 **Kiến thức:** ghép hai góc liền nhau thì cộng số đo.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Cổng đã mở một góc rồi mở thêm. Góc mở cuối cùng lớn hơn hay bé hơn lúc đầu?
 2. Cộng hai số đo.
 3. So sánh kết quả với $90^\circ$.
 
@@ -345,7 +345,7 @@ Một góc bẹt được chia thành hai góc. Một góc có số đo $65^\cir
 
 **Gợi ý các bước:**
 1. Viết số đo của góc bẹt.
-2. Lấy số đo đó trừ đi $65^\circ$.
+2. Trừ đi $65^\circ$, rồi so sánh số đo còn lại với số đo của góc vuông.
 
 ::solution
 Bài giải
@@ -370,7 +370,7 @@ Em hãy nhớ lại bài biểu thức chứa chữ. Lúc $n$ giờ ($n$ từ $1
 
 **Gợi ý các bước:**
 1. Thay $n=3$ vào biểu thức.
-2. Thay $n=5$ vào biểu thức.
+2. Lần này em thay $n=5$. Phần nào của phép nhân vẫn giữ nguyên?
 
 ::solution
 Biểu thức $n\times30^\circ$ có chữ $n$. Muốn tính giá trị của biểu thức, ta thay chữ $n$ bằng số đã cho rồi thực hiện phép tính.
@@ -394,7 +394,7 @@ Nam nói: "Góc $120^\circ$ là góc nhọn vì $120$ là một số lớn." Em 
 
 **Gợi ý các bước:**
 1. So sánh $120^\circ$ với $90^\circ$.
-2. Gọi tên góc đúng.
+2. Góc nhọn phải bé hơn góc vuông. Em dùng điều đó để kiểm tra lời Nam nói nhé.
 
 ::solution
 Ta kiểm tra câu nói của Nam bằng cách so sánh $120^\circ$ với $90^\circ$. Góc nhọn là góc có số đo bé hơn $90^\circ$.
@@ -416,7 +416,7 @@ Xét các giờ tròn từ $1$ giờ đến $6$ giờ. Lúc nào hai kim đồng
 
 **Gợi ý các bước:**
 1. Tính số đo góc lúc $1$, $2$, $3$, $4$, $5$, $6$ giờ.
-2. So sánh từng số đo với $90^\circ$ và $180^\circ$.
+2. So từng kết quả với $90^\circ$ và $180^\circ$. Những giờ nào cho góc nhọn, những giờ nào cho góc tù?
 
 ::solution
 Lúc $n$ giờ, hai kim đồng hồ tạo thành góc $n\times30^\circ$. Số đo góc lúc $1$, $2$, $3$, $4$, $5$, $6$ giờ lần lượt là
