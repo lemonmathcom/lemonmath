@@ -1,0 +1,70 @@
+name: Danh sách tài liệu mới toanmath
+
+# 21/12/2026: every morning at 5:30 (Saigon) lists the posts of the last 24 hours on toanmath.com and
+# thcs.toanmath.com, sorted by grade and kind, and mails the list to the owner. Reads only the list of posts
+# (title, date, link); never downloads a file (robots.txt of toanmath.com forbids /toanmath-pdf/ and
+# /toanmath-word/). Script: tools/toanmath-moi.js.
+# Needs two secrets: RESEND_API_KEY (same one the API uses) and DANH_SACH_EMAIL (the address that gets the list).
+# Without them the list only shows in the run summary. By hand: Actions → this workflow → Run workflow.
+
+on:
+  schedule:
+    - cron: '30 22 * * *'
+  workflow_dispatch:
+    inputs:
+      gio:
+        description: 'Lấy bài đăng trong bao nhiêu giờ qua'
+        default: '24'
+      gui:
+        description: 'Gửi thư (true) hay chỉ xem danh sách trong trang kết quả (false)'
+        type: boolean
+        default: false
+  push:
+    branches: [toanmath-moi]
+    paths: ['tools/toanmath-moi.js', '.github/workflows/toanmath-moi.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: toanmath-moi
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: tools/toanmath-moi.js
+          sparse-checkout-cone-mode: false
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Mail settings
+        env:
+          RESEND_RAW: ${{ secrets.RESEND_API_KEY }}
+          TO_RAW: ${{ secrets.DANH_SACH_EMAIL }}
+        run: |
+          K=$(printf %s "$RESEND_RAW" | tr -d "[:space:]\"'")
+          T=$(printf %s "$TO_RAW" | tr -d "[:space:]\"'")
+          if [ -n "$K" ]; then echo "::add-mask::$K"; echo "RESEND_API_KEY=$K" >> "$GITHUB_ENV"; fi
+          if [ -n "$T" ]; then echo "::add-mask::$T"; echo "DANH_SACH_EMAIL=$T" >> "$GITHUB_ENV"; fi
+          echo "::notice title=Thư::RESEND_API_KEY $([ -n "$K" ] && echo có || echo chưa có); DANH_SACH_EMAIL $([ -n "$T" ] && echo có || echo chưa có)"
+
+      - name: List (and mail)
+        env:
+          GIO: ${{ inputs.gio || '24' }}
+          GUI: ${{ github.event_name == 'schedule' || inputs.gui == true }}
+        run: |
+          set -o pipefail
+          FLAG=""
+          if [ "$GUI" = "true" ] && [ -n "${RESEND_API_KEY:-}" ] && [ -n "${DANH_SACH_EMAIL:-}" ]; then FLAG="--gui"; fi
+          if [ "$GUI" = "true" ] && [ -z "$FLAG" ]; then echo "::warning::Chưa có RESEND_API_KEY hoặc DANH_SACH_EMAIL: danh sách chỉ hiện ở trang kết quả, chưa gửi thư."; fi
+          node tools/toanmath-moi.js --gio "$GIO" $FLAG | tee out.txt
+          echo "::notice title=Danh sách::$(head -1 out.txt)"
+          grep -E '^- ' out.txt | head -8 | while IFS= read -r l; do echo "::notice title=Bài::$l"; done
