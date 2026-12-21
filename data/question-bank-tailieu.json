@@ -1220,6 +1220,61 @@
    "grade": 0,
    "href": "",
    "title": "MA TRẬN ĐỀ KIỂM TRA CUỐI KÌ II NĂM HỌC 2025-2026 Môn: TOÁN Lớp 11 – TRƯỜNG TRUNG HỌC PHỔ THÔNG NGŨ HÀNH SƠN"
+  },
+  "4vxqxl": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA HỌC KÌ II - NĂM HỌC 2025-2026 MÔN: TOÁN - LỚP 9 (ĐỀ 2) – TRƯỜNG THCS QUANG TRUNG"
+  },
+  "54kzjt": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ II NĂM HỌC 2025 - 2026 MÔN TOÁN LỚP 8 TRƯỜNG THCS NGÔ CHÍ QUỐC"
+  },
+  "5vijme": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra cuối kì II năm học 2025-2026 Môn Toán 7 - Trường TH&THCS Quang Hanh"
+  },
+  "6hvfhw": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KÌ 1 NĂM HỌC 2025-2026 MÔN TOÁN LỚP 7 – TRƯỜNG THCS"
+  },
+  "aaqkje": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "anubbh": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 7 – TRƯỜNG TH & THCS QUANG HANH"
+  },
+  "c6wibe": {
+   "grade": 0,
+   "href": "",
+   "title": "Kỳ kiểm tra học kỳ I lớp 11 - Trường THPT Trung An – Trường THPT Trung An - TP Cần Thơ"
+  },
+  "dgol4y": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I MÔN TOÁN 8 NĂM HỌC 2025-2026 – TRƯỜNG THCS HÀ HUY TẬP"
+  },
+  "fcr6xq": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐÁP ÁN VÀ HƯỚNG DẪN CHẤM KIỂM TRA, ĐÁNH GIÁ CUỐI KỲ II NĂM HỌC 2025-2026 Môn: Toán - Lớp 8 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "fgsofx": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA HỌC KỲ I NĂM HỌC 2025 – 2026 MÔN: TOÁN 9 – TRƯỜNG THCS NGUYỄN VĂN TIẾT"
+  },
+  "c4owur": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ II – NĂM HỌC 2025 - 2026 MÔN TOÁN - LỚP 10 – TRƯỜNG THPT NGUYỄN HIỀN – DUY XUYÊN"
   }
  },
  "questions": [
@@ -84065,6 +84120,902 @@
    ],
    "answer": "D",
    "solution": "Ta có $-1 \\leq \\cos \\left( x - \\dfrac{\\pi}{2} \\right) \\leq 1$.\n\nSuy ra $-2 \\leq 2\\cos \\left( x - \\dfrac{\\pi}{2} \\right) \\leq 2$.\n\nSuy ra $-2 - 3 \\leq y \\leq 2 - 3 \\Leftrightarrow -5 \\leq y \\leq -1$. Giá trị nhỏ nhất là $-5$.",
+   "variant": false
+  },
+  {
+   "code": "2ypoaf",
+   "anchor": "2ypoaf-001-14",
+   "type": "tl",
+   "title": "Bài 2.1",
+   "lesson": "g6/set-of-integers",
+   "skill": "Sắp xếp số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Sắp xếp các số $-305; -80; -13; 1; -8$ theo thứ tự tăng dần.",
+   "options": [],
+   "answer": "$-305; -80; -13; -8; 1$",
+   "solution": "$-305<-80<-13<-8<1$",
+   "variant": false
+  },
+  {
+   "code": "2ypoaf",
+   "anchor": "2ypoaf-001-18",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tính tổng lũy thừa",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho $A = 1 + 2^1 + 2^2 + 2^3 + \\dots + 2^{2015} + 2^{2016}$. Tính $A + 1$.",
+   "options": [],
+   "answer": "$2^{2017}$",
+   "solution": "$2A-A=2^{2017}-1\\Rightarrow A+1=2^{2017}$",
+   "variant": false
+  },
+  {
+   "code": "2yslrq",
+   "anchor": "2yslrq-001-14",
+   "type": "tl",
+   "title": "Câu 14",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết:\na) $\\dfrac{x}{-26} = \\dfrac{7}{2}$\nb) $\\left|x - \\dfrac{1}{2}\\right| - \\dfrac{1}{3} = \\dfrac{5}{6}$\nc) $\\dfrac{4}{3} - \\dfrac{1}{3}x = 1$",
+   "options": [],
+   "answer": "a) $x=-91$; b) $x\\in\\{5/3,-2/3\\}$; c) $x=1$",
+   "solution": "a) $\\dfrac{x}{-26} = \\dfrac{7}{2} \\Rightarrow x = \\dfrac{7 \\cdot (-26)}{2} = 7 \\cdot (-13) = -91$. b) $\\left|x - \\dfrac{1}{2}\\right| = \\dfrac{5}{6} + \\dfrac{1}{3} = \\dfrac{5}{6} + \\dfrac{2}{6} = \\dfrac{7}{6}$. Suy ra $x - \\dfrac{1}{2} = \\dfrac{7}{6}$ hoặc $x - \\dfrac{1}{2} = -\\dfrac{7}{6}$. Với $x - \\dfrac{1}{2} = \\dfrac{7}{6} \\Rightarrow x = \\dfrac{7}{6} + \\dfrac{3}{6} = \\dfrac{10}{6} = \\dfrac{5}{3}$. Với $x - \\dfrac{1}{2} = -\\dfrac{7}{6} \\Rightarrow x = -\\dfrac{7}{6} + \\dfrac{3}{6} = -\\dfrac{4}{6} = -\\dfrac{2}{3}$. c) $\\dfrac{4}{3} - \\dfrac{1}{3}x = 1 \\Rightarrow \\dfrac{1}{3}x = \\dfrac{4}{3} - 1 = \\dfrac{1}{3} \\Rightarrow x = 1$.",
+   "variant": false
+  },
+  {
+   "code": "2yslrq",
+   "anchor": "2yslrq-001-17",
+   "type": "tl",
+   "title": "Bài 17",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Tính tổng dãy số",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Tính $A = \\sqrt{1 + 2 + 3 + \\dots + 2023 + 2024 + 2023 + 2022 + \\dots + 3 + 2 + 1}$",
+   "options": [],
+   "answer": "$2024$",
+   "solution": "$\\sqrt{\\dfrac{2024\\cdot2025}{2}+\\dfrac{2023\\cdot2024}{2}}=\\sqrt{2024^2}=2024$",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-15",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Thực hiện phép tính rút gọn căn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $2\\sqrt{48} - \\sqrt{27} + 3\\sqrt{75}$",
+   "options": [],
+   "answer": "$20\\sqrt{3}$",
+   "solution": "Ta có:\n$2\\sqrt{48} - \\sqrt{27} + 3\\sqrt{75}$\n$= 2\\sqrt{16 \\cdot 3} - \\sqrt{9 \\cdot 3} + 3\\sqrt{25 \\cdot 3}$\n$= 2 \\cdot 4\\sqrt{3} - 3\\sqrt{3} + 3 \\cdot 5\\sqrt{3}$\n$= 8\\sqrt{3} - 3\\sqrt{3} + 15\\sqrt{3}$\n$= 20\\sqrt{3}$\nVậy giá trị biểu thức là $20\\sqrt{3}$.",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-17",
+   "type": "tl",
+   "title": "Bài 3a",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Rút gọn biểu thức $(\\sqrt{x} + 1)(x - \\sqrt{x} + 1)$ với $x \\ge 0$",
+   "options": [],
+   "answer": "$x\\sqrt{x} + 1$",
+   "solution": "Với $x \\ge 0$, ta có:\n$(\\sqrt{x} + 1)(x - \\sqrt{x} + 1)$\n$= (\\sqrt{x})^3 + 1^3$\n$= x\\sqrt{x} + 1$\nVậy biểu thức rút gọn là $x\\sqrt{x} + 1$.",
+   "variant": false
+  },
+  {
+   "code": "3d4qiv",
+   "anchor": "3d4qiv-001-15",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Thu gọn biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thu gọn biểu thức: $(x - 5)(2x + 3) - 2x(x - 3) + x + 7$",
+   "options": [],
+   "answer": "$-8$",
+   "solution": "$(x - 5)(2x + 3) - 2x(x - 3) + x + 7 = (2x^2 + 3x - 10x - 15) - (2x^2 - 6x) + x + 7 = 2x^2 - 7x - 15 - 2x^2 + 6x + x + 7 = (2x^2 - 2x^2) + (-7x + 6x + x) + (-15 + 7) = -8$",
+   "variant": false
+  },
+  {
+   "code": "3d4qiv",
+   "anchor": "3d4qiv-001-18",
+   "type": "tl",
+   "title": "Bài 2c",
+   "lesson": "g8/intro-algebraic-fractions",
+   "skill": "Tính giá trị phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho biểu thức $A = \\dfrac{4}{x + 3} - \\dfrac{x + 27}{9 - x^2}$. Tính giá trị của biểu thức A tại $x = -2$.",
+   "options": [],
+   "answer": "$-1$",
+   "solution": "$A(-2)=\\dfrac41-\\dfrac{25}5=4-5=-1$",
+   "variant": false
+  },
+  {
+   "code": "4vxqxl",
+   "anchor": "4vxqxl-001-02",
+   "type": "tl",
+   "title": "Câu 1b",
+   "lesson": "g9/solving-simultaneous-equations",
+   "skill": "Giải hệ phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải hệ phương trình sau: $\\left\\{ \\begin{aligned} 2x + y &= 5 \\\\ 3x - y &= 5 \\end{aligned} \\right.$",
+   "options": [],
+   "answer": "$x = 2; y = 1$",
+   "solution": "$5x=10\\Rightarrow x=2,\\quad y=5-2x=1$",
+   "variant": false
+  },
+  {
+   "code": "54kzjt",
+   "anchor": "54kzjt-001-08",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giải phương trình sau: $3x + 8 = 20$.",
+   "options": [],
+   "answer": "$x = 4$",
+   "solution": "Ta có:\n$$3x + 8 = 20$$\n$$3x = 20 - 8$$\n$$3x = 12$$\n$$x = 12 : 3$$\n$$x = 4$$\n\nVậy phương trình có tập nghiệm $S = \\{4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "55hzif",
+   "anchor": "55hzif-001-14",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm số nguyên x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số nguyên $x$, biết:\na) $x + 6 = 37 - 57$\nb) $77 - 2x^2 = (-3)^2 \\cdot 5$",
+   "options": [],
+   "answer": "a) $x=-26$; b) $x=\\pm4$",
+   "solution": "a) $x + 6 = 37 - 57 \\Rightarrow x + 6 = -20 \\Rightarrow x = -26$. b) $77 - 2x^2 = 9 \\cdot 5 \\Rightarrow 77 - 2x^2 = 45 \\Rightarrow 2x^2 = 32 \\Rightarrow x^2 = 16 \\Rightarrow x = \\pm 4$.",
+   "variant": false
+  },
+  {
+   "code": "5vijme",
+   "anchor": "5vijme-001-01",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Nhân đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép nhân: $3x(-2x^2 + x - 11)$",
+   "options": [],
+   "answer": "$-6x^3 + 3x^2 - 33x$",
+   "solution": "Ta có: $3x(-2x^2 + x - 11) = 3x \\cdot  (-2x^2) + 3x \\cdot  x + 3x \\cdot  (-11) = -6x^3 + 3x^2 - 33x$. Vậy kết quả là $-6x^3 + 3x^2 - 33x$.",
+   "variant": false
+  },
+  {
+   "code": "5wurtp",
+   "anchor": "5wurtp-009-13",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g7/proportions",
+   "skill": "Dãy tỉ số bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x, y, z$ biết: $\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{5}$ và $x + y + z = 50$",
+   "options": [],
+   "answer": "$x = 10; y = 15; z = 25$",
+   "solution": "Áp dụng tính chất của dãy tỉ số bằng nhau, ta có:\n\n$\\dfrac{x}{2} = \\dfrac{y}{3} = \\dfrac{z}{5} = \\dfrac{x + y + z}{2 + 3 + 5} = \\dfrac{50}{10} = 5$\n\nSuy ra:\n\n$\\dfrac{x}{2} = 5 \\implies x = 5 \\cdot 2 = 10$\n\n$\\dfrac{y}{3} = 5 \\implies y = 5 \\cdot 3 = 15$\n\n$\\dfrac{z}{5} = 5 \\implies z = 5 \\cdot 5 = 25$\n\nVậy $x = 10; y = 15; z = 25$.",
+   "variant": false
+  },
+  {
+   "code": "5wurtp",
+   "anchor": "5wurtp-009-15",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho đa thức $M(x) = 5x^2 + 4x - 2x^2 + 3x - 1$. Xác định bậc của $M(x)$.",
+   "options": [],
+   "answer": "$2$",
+   "solution": "Sau khi thu gọn, ta được $M(x) = 3x^2 + 7x - 1$.\n\nĐa thức này có số mũ lớn nhất của biến là $2$.\n\nVậy bậc của $M(x)$ là $2$.",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Giải phương trình chứa ẩn ở mẫu",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình $\\dfrac{x - 2}{x + 2} - \\dfrac{x}{x - 2} = \\dfrac{2(x - 10)}{x^2 - 4}$.",
+   "options": [],
+   "answer": "$x = 3$",
+   "solution": "ĐKXĐ: $x \\neq 2; x \\neq -2$.\n\n$\\dfrac{(x - 2)^2}{(x + 2)(x - 2)} - \\dfrac{x(x + 2)}{(x + 2)(x - 2)} = \\dfrac{2(x - 10)}{(x + 2)(x - 2)}$\n\nSuy ra: $(x - 2)^2 - x(x + 2) = 2(x - 10)$\n\n$x^2 - 4x + 4 - x^2 - 2x = 2x - 20$\n\n$-6x + 4 = 2x - 20$\n\n$-8x = -24$\n\n$x = 3$ (thoả mãn ĐKXĐ).\n\nVậy phương trình đã cho có nghiệm $x = 3$.",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-15",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính $\\sqrt{50} - 2\\sqrt{72} + \\sqrt{162}$.",
+   "options": [],
+   "answer": "$2\\sqrt{2}$",
+   "solution": "$\\sqrt{50} - 2\\sqrt{72} + \\sqrt{162}$\n\n$= 5\\sqrt{2} - 2 \\cdot 6\\sqrt{2} + 9\\sqrt{2}$\n\n$= 5\\sqrt{2} - 12\\sqrt{2} + 9\\sqrt{2}$\n\n$= 2\\sqrt{2}$.",
+   "variant": false
+  },
+  {
+   "code": "6hvfhw",
+   "anchor": "6hvfhw-008-01",
+   "type": "tl",
+   "title": "Câu 15",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính a) $(-39)^2 : 13^2$ b) $8^2 : 2^3$",
+   "options": [],
+   "answer": "a) 9; b) 8",
+   "solution": "Ta có:\na) $(-39)^2 : 13^2 = (-39 : 13)^2 = (-3)^2 = 9$.\nb) $8^2 : 2^3 = 64 : 8 = 8$.\nVậy a) 9; b) 8.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính sau (Tính nhanh nếu có thể):\n$15 + 187 + 85$",
+   "options": [],
+   "answer": "$287$",
+   "solution": "Ta có:\n$15 + 187 + 85 = (15 + 85) + 187$\n$= 100 + 187 = 287$.\nVậy $287$.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-15",
+   "type": "tl",
+   "title": "Bài 1c",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính sau (Tính nhanh nếu có thể):\n$27\\cdot 39 + 27\\cdot 63 - 2\\cdot 27$",
+   "options": [],
+   "answer": "$2700$",
+   "solution": "Ta có:\n$27\\cdot 39 + 27\\cdot 63 - 2\\cdot 27 = 27\\cdot (39 + 63 - 2)$\n$= 27\\cdot (102 - 2) = 27\\cdot 100 = 2700$.\nVậy $2700$.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-17",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tìm số tự nhiên $x$ thỏa mãn:\n$x + 12 = 45$",
+   "options": [],
+   "answer": "$33$",
+   "solution": "Ta có:\n$x + 12 = 45$\n$x = 45 - 12$\n$x = 33$.\nVậy $x = 33$.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-18",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số tự nhiên $x$ thỏa mãn:\n$333 - x = 5^6 : 5^3$",
+   "options": [],
+   "answer": "$208$",
+   "solution": "Ta có:\n$333 - x = 5^6 : 5^3$\n$333 - x = 5^3$\n$333 - x = 125$\n$x = 333 - 125$\n$x = 208$.\nVậy $x = 208$.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-19",
+   "type": "tl",
+   "title": "Bài 2c",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm số tự nhiên $x$ thỏa mãn:\n$(2x + 2)^3 = 12\\cdot 144$",
+   "options": [],
+   "answer": "$5$",
+   "solution": "Ta có:\n$(2x + 2)^3 = 12\\cdot 144$\n$(2x + 2)^3 = 1728$\nVì $1728 = 12^3$ nên:\n$2x + 2 = 12$\n$2x = 12 - 2$\n$2x = 10$\n$x = 10 : 2$\n$x = 5$.\nVậy $x = 5$.",
+   "variant": false
+  },
+  {
+   "code": "7ryvcm",
+   "anchor": "7ryvcm-001-19",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Tìm ƯCLN",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm ƯCLN của $24$ và $30$ bằng cách phân tích các số ra thừa số nguyên tố.",
+   "options": [],
+   "answer": "$6$",
+   "solution": "$24=2^3\\cdot3,\\quad 30=2\\cdot3\\cdot5$. Vậy ước chung lớn nhất là $2\\cdot3=6$.",
+   "variant": false
+  },
+  {
+   "code": "7yeoer",
+   "anchor": "7yeoer-009-15",
+   "type": "tl",
+   "title": "Câu 15",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thực hiện các phép tính sau: a) $15 \\cdot 75 + 15 \\cdot 25$; b) $8^2 \\cdot 4 + 2 \\cdot 3^2$.",
+   "options": [],
+   "answer": "a) 1500; b) 274",
+   "solution": "a) $15 \\cdot 75 + 15 \\cdot 25 = 15 \\cdot (75 + 25) = 15 \\cdot 100 = 1500$. b) $8^2 \\cdot 4 + 2 \\cdot 3^2 = 64 \\cdot 4 + 2 \\cdot 9 = 256 + 18 = 274$.",
+   "variant": false
+  },
+  {
+   "code": "a2pdzg",
+   "anchor": "a2pdzg-009-13",
+   "type": "tl",
+   "title": "Bài 1a",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $\\sqrt{64} - \\sqrt{25}$",
+   "options": [],
+   "answer": "$3$",
+   "solution": "Ta có:\n$\\sqrt{64} - \\sqrt{25} = 8 - 5 = 3$\nVậy kết quả là $3$.",
+   "variant": false
+  },
+  {
+   "code": "a2pdzg",
+   "anchor": "a2pdzg-009-17",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $|x| + 3{,}2 = 7{,}8$",
+   "options": [],
+   "answer": "$x=\\pm4{,}6$",
+   "solution": "Ta có:\n$|x| + 3{,}2 = 7{,}8$\n$|x| = 7{,}8 - 3{,}2$\n$|x| = 4{,}6$\nSuy ra $x = 4{,}6$ hoặc $x = -4{,}6$.\nVậy $x = 4{,}6$ hoặc $x = -4{,}6$.",
+   "variant": false
+  },
+  {
+   "code": "aaqkje",
+   "anchor": "aaqkje-002-04",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g8/g8-multiplying-polynomials",
+   "skill": "Thu gọn biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thu gọn biểu thức:\na) $(-15x^3y^5z^2) : (5x^3yz)$\nb) $3x(x - y) - y(y - 3x)$\nc) $(2x + 1)(2x - 1) - 3x(x + 2) + 6x + 6$",
+   "options": [],
+   "answer": "a) $-3y^4z$; b) $3x^2 - y^2$; c) $x^2 + 5$",
+   "solution": "a) $(-15x^3y^5z^2) : (5x^3yz) = -3y^4z$. b) $3x(x - y) - y(y - 3x) = 3x^2 - 3xy - y^2 + 3xy = 3x^2 - y^2$. c) $(2x + 1)(2x - 1) - 3x(x + 2) + 6x + 6 = (4x^2 - 1) - (3x^2 + 6x) + 6x + 6 = 4x^2 - 1 - 3x^2 - 6x + 6x + 6 = x^2 + 5$.",
+   "variant": false
+  },
+  {
+   "code": "aaqkje",
+   "anchor": "aaqkje-002-06",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích đa thức thành nhân tử:\na) $6y^3 + 2y$\nb) $4x^2 - 9y^2$\nc) $x^3 - 9x + 2x^2y + xy^2$",
+   "options": [],
+   "answer": "a) $2y(3y^2+1)$; b) $(2x-3y)(2x+3y)$; c) $x(x+y-3)(x+y+3)$",
+   "solution": "a) $6y^3+2y=2y(3y^2+1)$. b) $4x^2-9y^2=(2x-3y)(2x+3y)$. c) $x^3-9x+2x^2y+xy^2=x[(x+y)^2-9]=x(x+y-3)(x+y+3)$.",
+   "variant": false
+  },
+  {
+   "code": "acbnj3",
+   "anchor": "acbnj3-010-15",
+   "type": "tl",
+   "title": "Câu 15",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Tính giá trị biểu thức phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Thực hiện các phép tính:\n$$\\dfrac{-5}{9} \\cdot \\dfrac{4}{15} + \\dfrac{-5}{9} \\cdot \\dfrac{11}{15} + \\dfrac{10}{9}$$",
+   "options": [],
+   "answer": "$\\dfrac{5}{9}$",
+   "solution": "Ta có:\n$$\\dfrac{-5}{9} \\cdot \\dfrac{4}{15} + \\dfrac{-5}{9} \\cdot \\dfrac{11}{15} + \\dfrac{10}{9}$$\n$$= \\dfrac{-5}{9} \\cdot \\left(\\dfrac{4}{15} + \\dfrac{11}{15}\\right) + \\dfrac{10}{9}$$\n$$= \\dfrac{-5}{9} \\cdot \\dfrac{15}{15} + \\dfrac{10}{9}$$\n$$= \\dfrac{-5}{9} \\cdot 1 + \\dfrac{10}{9}$$\n$$= \\dfrac{-5 + 10}{9} = \\dfrac{5}{9}$$",
+   "variant": false
+  },
+  {
+   "code": "ammapu",
+   "anchor": "ammapu-001-19",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g10/equations-reducible-quadratic",
+   "skill": "Phương trình quy về phương trình bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình $\\sqrt{2x^2 - 8x + 7} = x - 2$.",
+   "options": [],
+   "answer": "$x = 3$",
+   "solution": "$x\\ge2,\\quad 2x^2-8x+7=(x-2)^2\\Leftrightarrow (x-1)(x-3)=0$. Chỉ có $x=3$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "anubbh",
+   "anchor": "anubbh-001-14",
+   "type": "tl",
+   "title": "Bài 1b",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính: $\\dfrac{5}{12} + \\dfrac{3}{38} + \\dfrac{17}{12} - \\dfrac{41}{38}$",
+   "options": [],
+   "answer": "$\\dfrac56$",
+   "solution": "$\\dfrac{5+17}{12}+\\dfrac{3-41}{38}=\\dfrac{11}6-1=\\dfrac56$",
+   "variant": false
+  },
+  {
+   "code": "anubbh",
+   "anchor": "anubbh-001-15",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x: $x - \\dfrac{3}{4} = \\dfrac{2}{7}$",
+   "options": [],
+   "answer": "$29/28$",
+   "solution": "Ta có: $x = \\dfrac{2}{7} + \\dfrac{3}{4} = \\dfrac{8}{28} + \\dfrac{21}{28} = \\dfrac{29}{28}$. Vậy $x = \\dfrac{29}{28}$.",
+   "variant": false
+  },
+  {
+   "code": "anubbh",
+   "anchor": "anubbh-001-16",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x: $\\dfrac{4}{5} + x = \\dfrac{9}{5}$",
+   "options": [],
+   "answer": "$1$",
+   "solution": "Ta có: $x = \\dfrac{9}{5} - \\dfrac{4}{5} = \\dfrac{5}{5} = 1$. Vậy $x = 1$.",
+   "variant": false
+  },
+  {
+   "code": "c3iwrl",
+   "anchor": "c3iwrl-001-17",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm $x$, biết: $3^2 \\cdot \\left(x + \\dfrac{2}{3}\\right)^3 + \\left(\\dfrac{1}{2}\\right)^3 = 72\\dfrac{1}{8}$",
+   "options": [],
+   "answer": "$\\dfrac43$",
+   "solution": "$9(x+\\dfrac23)^3=72\\Rightarrow x+\\dfrac23=2\\Rightarrow x=\\dfrac43$",
+   "variant": false
+  },
+  {
+   "code": "c3iwrl",
+   "anchor": "c3iwrl-001-18",
+   "type": "tl",
+   "title": "Bài 2c",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $\\dfrac{3}{5} + \\dfrac{2}{5}x = 1$",
+   "options": [],
+   "answer": "$1$",
+   "solution": "Ta có:\n$\\dfrac{2}{5}x = 1 - \\dfrac{3}{5}$\n$\\dfrac{2}{5}x = \\dfrac{2}{5}$\n$x = \\dfrac{2}{5} : \\dfrac{2}{5}$\n$x = 1$\nVậy $x = 1$.",
+   "variant": false
+  },
+  {
+   "code": "c3iwrl",
+   "anchor": "c3iwrl-001-21",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "So sánh lũy thừa",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "So sánh $20^{99}$ và $9999^{10}$.",
+   "options": [],
+   "answer": "$20^{99}>9999^{10}$",
+   "solution": "$20^{99}>10^{99}>10^{40}=10000^{10}>9999^{10}$",
+   "variant": false
+  },
+  {
+   "code": "c6wibe",
+   "anchor": "c6wibe-001-02",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g11/sequence-limits",
+   "skill": "Giới hạn của dãy số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giới hạn $\\lim_{n \\to +\\infty} \\dfrac{n+3}{2n^2+3n}$.",
+   "options": [],
+   "answer": "$0$",
+   "solution": "Ta có:\n$\\lim_{n \\to +\\infty} \\dfrac{n+3}{2n^2+3n} = \\lim_{n \\to +\\infty} \\dfrac{n^2\\left(\\dfrac{1}{n} + \\dfrac{3}{n^2}\\right)}{n^2\\left(2 + \\dfrac{3}{n}\\right)}$\n$= \\lim_{n \\to +\\infty} \\dfrac{\\dfrac{1}{n} + \\dfrac{3}{n^2}}{2 + \\dfrac{3}{n}} = 0$\nVậy giới hạn cần tìm bằng $0$.",
+   "variant": false
+  },
+  {
+   "code": "c6wibe",
+   "anchor": "c6wibe-001-03",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g11/function-limits",
+   "skill": "Giới hạn của hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm giới hạn $\\lim_{x \\to 2} \\dfrac{10 - 3x - x^2}{x - 2}$.",
+   "options": [],
+   "answer": "$-7$",
+   "solution": "Ta có:\n$\\lim_{x \\to 2} \\dfrac{10 - 3x - x^2}{x - 2} = \\lim_{x \\to 2} \\dfrac{-(x - 2)(x + 5)}{x - 2}$\n$= \\lim_{x \\to 2} [-(x + 5)] = -7$\nVậy giới hạn cần tìm bằng $-7$.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-15",
+   "type": "tl",
+   "title": "Câu 15",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Tính giá trị hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hàm số $y = f(x) = -x^2$. Tính $f(0)$, $f(-2)$.",
+   "options": [],
+   "answer": "$f(0) = 0$; $f(-2) = -4$",
+   "solution": "Ta có: $f(0) = -(0)^2 = 0$. $f(-2) = -(-2)^2 = -4$.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-19",
+   "type": "tl",
+   "title": "Câu 1",
+   "lesson": "g11/function-limits",
+   "skill": "Tính giới hạn hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính giới hạn sau: $\\lim_{x \\to 2} \\dfrac{x^2 - 3x + 2}{x^2 - 4}$.",
+   "options": [],
+   "answer": "$1/4$",
+   "solution": "Ta có $\\lim_{x \\to 2} \\dfrac{x^2 - 3x + 2}{x^2 - 4} = \\lim_{x \\to 2} \\dfrac{(x - 1)(x - 2)}{(x - 2)(x + 2)} = \\lim_{x \\to 2} \\dfrac{x - 1}{x + 2} = \\dfrac{2 - 1}{2 + 2} = \\dfrac{1}{4}$.\nVậy giới hạn cần tìm bằng $\\dfrac{1}{4}$.",
+   "variant": false
+  },
+  {
+   "code": "dgol4y",
+   "anchor": "dgol4y-015-01",
+   "type": "tl",
+   "title": "Câu 19",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân tích đa thức sau thành nhân tử:\na) $xy - x$\nb) $x^2 + 4xy + 4y^2 - 9$\nc) $x^2 + 16 - 8x$\nd) $x^3 + 8y^3$",
+   "options": [],
+   "answer": "a) $x(y-1)$; b) $(x+2y-3)(x+2y+3)$; c) $(x-4)^2$; d) $(x+2y)(x^2-2xy+4y^2)$",
+   "solution": "a) $xy - x = x(y-1)$;\nb) $x^2 + 4xy + 4y^2 - 9 = (x + 2y)^2 - 3^2 = (x + 2y - 3)(x + 2y + 3)$;\nc) $x^2 + 16 - 8x = x^2 - 8x + 16 = (x - 4)^2$;\nd) $x^3 + 8y^3 = x^3 + (2y)^3 = (x + 2y)(x^2 - 2xy + 4y^2)$.\nVậy kết quả phân tích là các biểu thức trên.",
+   "variant": false
+  },
+  {
+   "code": "dzetc3",
+   "anchor": "dzetc3-001-12",
+   "type": "tl",
+   "title": "Bài 2a",
+   "lesson": "g8/squares-identities",
+   "skill": "Khai triển hằng đẳng thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết biểu thức sau thành đa thức thu gọn: $(x-2)^2$",
+   "options": [],
+   "answer": "$x^2-4x+4$",
+   "solution": "Ta có:\n$(x-2)^2 = x^2 - 2 \\cdot x \\cdot 2 + 2^2 = x^2 - 4x + 4$.\nVậy đa thức thu gọn là $x^2 - 4x + 4$.",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-10",
+   "type": "tl",
+   "title": "Câu 1b",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Tìm số nguyên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm số nguyên $x$, biết rằng $24{,}50 < x < 25{,}36$.",
+   "options": [],
+   "answer": "$x = 25$",
+   "solution": "Vì $x$ là số nguyên và thỏa mãn $24{,}50 < x < 25{,}36$ nên $x = 25$.\nVậy $x = 25$.",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-11",
+   "type": "tl",
+   "title": "Câu 1c",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Bài toán về tỉ số phần trăm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một loại phân bón có chứa $12\\%$ nitơ. Tính lượng nitơ có trong $50\\text{ kg}$ phân bón đó.",
+   "options": [],
+   "answer": "$6\\text{ kg}$",
+   "solution": "Lượng nitơ có trong $50\\text{ kg}$ phân bón là:\n$50 \\cdot \\dfrac{12}{100} = 6\\text{ (kg)}$.\nVậy lượng nitơ có trong $50\\text{ kg}$ phân bón là $6\\text{ kg}$.",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-17",
+   "type": "tl",
+   "title": "Câu 4",
+   "lesson": "g6/line-segments",
+   "skill": "Trung điểm đoạn thẳng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đoạn thẳng $MN$ dài $4\\text{ cm}$. Gọi $A$ là trung điểm của đoạn thẳng $MN$. Tính độ dài đoạn thẳng $AN$.",
+   "options": [],
+   "answer": "$2\\text{ cm}$",
+   "solution": "Vì $A$ là trung điểm của đoạn thẳng $MN$ nên độ dài đoạn thẳng $AN$ là:\n$AN = \\dfrac{MN}{2} = \\dfrac{4}{2} = 2\\text{ (cm)}$.\nVậy độ dài đoạn thẳng $AN$ là $2\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "f7nwzj",
+   "anchor": "f7nwzj-005-05",
+   "type": "tl",
+   "title": "Câu 6",
+   "lesson": "g12/vectors-in-space",
+   "skill": "Tính tích vô hướng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh bằng 25. Giá trị của $\\vec{AD} \\cdot \\vec{CA}$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "$-625$",
+   "solution": "$\\vec{AD}\\cdot\\vec{CA}=\\vec{AD}\\cdot(\\vec{CD}-\\vec{AD})=0-25^2=-625$",
+   "variant": false
+  },
+  {
+   "code": "fcr6xq",
+   "anchor": "fcr6xq-001-02",
+   "type": "tl",
+   "title": "Bài 1.2a",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giải phương trình: $3x - 18 = 0$.",
+   "options": [],
+   "answer": "$x = 6$",
+   "solution": "Ta có:\n$3x - 18 = 0$\n$3x = 18$\n$x = 18 : 3$\n$x = 6$\nVậy phương trình có nghiệm $x = 6$.",
+   "variant": false
+  },
+  {
+   "code": "fcr6xq",
+   "anchor": "fcr6xq-001-03",
+   "type": "tl",
+   "title": "Bài 1.2b",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giải phương trình: $2x - (3 - 5x) = 4(x + 3)$.",
+   "options": [],
+   "answer": "$x = 5$",
+   "solution": "Ta có:\n$2x - 3 + 5x = 4x + 12$\n$2x + 5x - 4x = 12 + 3$\n$3x = 15$\n$x = 5$\nVậy phương trình có nghiệm $x = 5$.",
+   "variant": false
+  },
+  {
+   "code": "fgsofx",
+   "anchor": "fgsofx-007-01",
+   "type": "tl",
+   "title": "Câu 1a",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính: $3\\sqrt{72} - 2\\sqrt{162} + \\sqrt{128}$",
+   "options": [],
+   "answer": "$8\\sqrt{2}$",
+   "solution": "Ta có: $3\\sqrt{72} - 2\\sqrt{162} + \\sqrt{128} = 3\\sqrt{36 \\cdot 2} - 2\\sqrt{81 \\cdot 2} + \\sqrt{64 \\cdot 2} = 3 \\cdot 6\\sqrt{2} - 2 \\cdot 9\\sqrt{2} + 8\\sqrt{2} = 18\\sqrt{2} - 18\\sqrt{2} + 8\\sqrt{2} = 8\\sqrt{2}$.",
+   "variant": false
+  },
+  {
+   "code": "fgxlaw",
+   "anchor": "fgxlaw-001-13",
+   "type": "tl",
+   "title": "Bài 1.3a",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm x biết $(x-2)^2 - (x+3)(x-3) = 1$.",
+   "options": [],
+   "answer": "$x = 3$",
+   "solution": "Ta có $(x^2 - 4x + 4) - (x^2 - 9) = 1 \\Rightarrow x^2 - 4x + 4 - x^2 + 9 = 1 \\Rightarrow -4x + 13 = 1 \\Rightarrow -4x = -12 \\Rightarrow x = 3$. Vậy $x=3$.",
+   "variant": false
+  },
+  {
+   "code": "fgxlaw",
+   "anchor": "fgxlaw-001-14",
+   "type": "tl",
+   "title": "Bài 1.3b",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Giải phương trình",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm x biết $x^2(x-3) + 12 - 4x = 0$.",
+   "options": [],
+   "answer": "$x \\in \\{2; -2; 3\\}$",
+   "solution": "Ta có $x^2(x-3) - 4(x-3) = 0 \\Rightarrow (x^2-4)(x-3) = 0 \\Rightarrow (x-2)(x+2)(x-3) = 0$. Suy ra $x-2=0$ hoặc $x+2=0$ hoặc $x-3=0$. Vậy $x=2, x=-2, x=3$.",
+   "variant": false
+  },
+  {
+   "code": "47bsl2",
+   "anchor": "47bsl2-001-21",
+   "type": "sa",
+   "title": "Câu 5",
+   "lesson": "g12/vectors-in-space",
+   "skill": "Tích vô hướng",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh bằng $29$. Giá trị của $\\vec{BA} \\cdot \\vec{DB}$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "-841",
+   "solution": "$\\vec{BA}\\cdot\\vec{DB}=\\vec{BA}\\cdot(\\vec{AB}-\\vec{AD})=-29^2-0=-841$",
+   "variant": false
+  },
+  {
+   "code": "ammapu",
+   "anchor": "ammapu-001-18",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g10/quadratic-function",
+   "skill": "Hàm số bậc hai",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho parabol $(P)$ có phương trình: $y = mx^2 - 2nx - 1 (m \\neq 0)$. Biết parabol $(P)$ có đỉnh $I(1; -4)$, tính $m + n$.",
+   "options": [],
+   "answer": "6",
+   "solution": "$x_I=n/m=1\\Rightarrow n=m$. Từ $y_I=m-2n-1=-4$ suy ra $m=n=3$, nên $m+n=6$.",
+   "variant": false
+  },
+  {
+   "code": "azqyyo",
+   "anchor": "azqyyo-001-16",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng ba góc tam giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $\\Delta ABC$ có $\\widehat{B} = 40^\\circ; \\widehat{C} = 60^\\circ$. Tia phân giác góc $A$ cắt $BC$ tại $D$. Kẻ $AH \\perp BC$. Khi đó $\\widehat{ADH} = \\dots^\\circ$.",
+   "options": [],
+   "answer": "80",
+   "solution": "$\\angle BAC=80^\\circ,\\ \\angle BAD=40^\\circ,\\ \\angle BDA=100^\\circ$. Vì $\\angle BAH=50^\\circ>40^\\circ$ nên $H$ nằm giữa $D$ và $C$. Do đó $\\angle ADH=180^\\circ-100^\\circ=80^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "c4owur",
+   "anchor": "c4owur-001-16",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g10/equation-of-a-line",
+   "skill": "Phương trình đường thẳng vuông góc",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $\\Delta: 3x - 4y + 7 = 0$. Đường thẳng $\\ell$ đi qua $A(3; -1)$ và vuông góc với đường thẳng $\\Delta$ có phương trình $4x + cy + d = 0$. Tính $c^2 - d$.",
+   "options": [],
+   "answer": "18",
+   "solution": "Vectơ pháp tuyến của $\\ell$ là $(4;3)$. Do đó $4(x-3)+3(y+1)=0\\Leftrightarrow4x+3y-9=0$. Vậy $c^2-d=3^2-(-9)=18$.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g11/trig-formulas",
+   "skill": "Công thức lượng giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Áp dụng công thức hiệu hai sin cho $\\sin \\dfrac{5\\pi}{16}-\\sin \\dfrac{\\pi}{16}=2\\sin(a\\pi)\\cos(b\\pi)$, trong đó $a\\pi$ là nửa hiệu và $b\\pi$ là nửa tổng của hai góc theo thứ tự đã cho. Tính $4a+8b$.",
+   "options": [],
+   "answer": "2",
+   "solution": "$a=\\dfrac{5-1}{32}=\\dfrac18,\\quad b=\\dfrac{5+1}{32}=\\dfrac3{16},\\quad 4a+8b=2$",
    "variant": false
   }
  ]
