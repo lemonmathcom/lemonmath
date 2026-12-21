@@ -11,9 +11,9 @@ minutes: 15
 - Biết vì sao các đơn vị diện tích hơn kém nhau $100$ lần.
 :::
 
-Gia đình bác Hoa lát gạch cho một căn phòng hình chữ nhật dài $6$ m, rộng $4$ m. Mỗi viên gạch là hình vuông có cạnh $40$ cm. Hỏi bác cần mua bao nhiêu viên gạch để lát kín nền phòng?
+Bác Hoa muốn lát nền một căn phòng hình chữ nhật dài $6$ m, rộng $4$ m bằng những viên gạch vuông cạnh $40$ cm. Bác cần mua bao nhiêu viên gạch để lát kín nền phòng?
 
-Phòng đo bằng mét, còn gạch đo bằng xăng-ti-mét. Em phải đưa chúng về cùng một đơn vị thì mới tính được.
+Trước khi chia, em hãy nhìn lại đơn vị đo. Phòng đo bằng mét, còn gạch đo bằng xăng-ti-mét. Em sẽ đổi về đơn vị nào?
 
 ## Cùng khám phá
 
@@ -30,8 +30,8 @@ label 5,2 "rộng 4 m"
 
 Đổi ra xăng-ti-mét: chiều dài $6\ \text{m}=600\ \text{cm}$, chiều rộng $4\ \text{m}=400\ \text{cm}$.
 
-- Dọc theo chiều dài xếp được $600:40=15$ viên gạch.
-- Dọc theo chiều rộng xếp được $400:40=10$ viên gạch.
+- Dọc theo chiều dài căn phòng, ta xếp vừa $600:40=15$ viên gạch.
+- Dọc theo chiều rộng, ta xếp vừa $400:40=10$ viên gạch.
 - Cả nền phòng có $15\times10=150$ viên gạch.
 
 Vậy bác Hoa cần mua $150$ viên gạch.
@@ -140,7 +140,7 @@ $$240\,000:1600=150\ \text{(viên)}.$$
 ## Tóm tắt
 
 - Muốn tính hay so sánh các số đo, em đưa chúng về **cùng một đơn vị**.
-- Đơn vị độ dài hơn kém nhau $10$ lần; đơn vị diện tích liền nhau hơn kém nhau $100$ lần, nên $1\ \text{m}^2=10\,000\ \text{cm}^2$.
+- Hai đơn vị độ dài liền nhau hơn kém nhau $10$ lần, còn hai đơn vị diện tích liền nhau hơn kém nhau $100$ lần, nên $1\ \text{m}^2=10\,000\ \text{cm}^2$.
 - Hình chữ nhật: $P=(a+b)\times2$, $S=a\times b$.
 - Hình vuông: $P=a\times4$, $S=a\times a$.
 
@@ -255,7 +255,7 @@ Bác Nam rào xung quanh một khu vườn hình chữ nhật dài $30$ m, rộn
 **Kiến thức:** hàng rào chạy dọc đường viền, tức là theo chu vi.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì? Tính chu vi khu vườn.
+1. Em tính chu vi khu vườn bằng cách nào?
 2. Bớt đi phần cổng không cần rào. Thử lại: kết quả phải bé hơn chu vi.
 
 ::solution

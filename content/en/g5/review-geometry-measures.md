@@ -11,9 +11,9 @@ minutes: 15
 - Understand why units of area are $100$ times apart.
 :::
 
-Mrs Hoa's family is tiling the floor of a rectangular room that is $6$ m long and $4$ m wide. Each tile is a square with side $40$ cm. How many tiles do they need to cover the floor completely?
+Mrs Hoa’s family is tiling a rectangular floor that is $6$ m long and $4$ m wide. Each square tile has sides of $40$ cm. How many tiles will cover the floor?
 
-The room is measured in metres and the tiles in centimetres. You have to write both in the same unit before you can work it out.
+Before you divide, look at the units. The room is measured in metres and the tiles in centimetres. Which unit could you use for both?
 
 ## Let's explore
 
@@ -30,8 +30,8 @@ label 5,2 "width 4 m"
 
 Change to centimetres: the length is $6\ \text{m}=600\ \text{cm}$ and the width is $4\ \text{m}=400\ \text{cm}$.
 
-- Along the length, $600\div40=15$ tiles fit.
-- Along the width, $400\div40=10$ tiles fit.
+- Along the length of the room, we can fit $600\div40=15$ tiles.
+- Along the width, we can fit $400\div40=10$ tiles.
 - The whole floor has $15\times10=150$ tiles.
 
 So Mrs Hoa needs $150$ tiles.
@@ -140,7 +140,7 @@ So $150$ tiles are needed.
 ## Summary
 
 - To work out or compare measurements, write them in the **same unit**.
-- Units of length are $10$ times apart; neighbouring units of area are $100$ times apart, so $1\ \text{m}^2=10\,000\ \text{cm}^2$.
+- Each step down the metric scale multiplies the count by $10$ for length and $100$ for area, so $1\ \text{m}^2=10\,000\ \text{cm}^2$.
 - Rectangle: $P=(a+b)\times2$, $S=a\times b$.
 - Square: $P=a\times4$, $S=a\times a$.
 
@@ -255,7 +255,7 @@ Mr Nam fences all round a rectangular garden that is $30$ m long and $20$ m wide
 **What you need:** the fence runs along the outline, which is the perimeter.
 
 **Steps:**
-1. What do we know? What is asked? Find the perimeter of the garden.
+1. How can you find the perimeter of the garden?
 2. Take away the gate, which needs no fence. Check: the answer must be less than the perimeter.
 
 ::solution

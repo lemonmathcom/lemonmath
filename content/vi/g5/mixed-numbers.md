@@ -11,13 +11,13 @@ minutes: 15
 - Cộng, trừ hai hỗn số và giải bài toán có lời văn.
 :::
 
-Mẹ có $2$ chiếc bánh nguyên và $\dfrac{3}{4}$ chiếc bánh nữa. Mẹ cắt mỗi chiếc bánh thành $4$ phần bằng nhau. Hỏi mẹ có tổng cộng bao nhiêu phần bánh?
+Mẹ có $2$ chiếc bánh nguyên và thêm $\dfrac{3}{4}$ chiếc bánh nữa. Nếu mỗi chiếc bánh được chia thành $4$ phần bằng nhau, mẹ có tất cả bao nhiêu phần bánh?
 
-Số bánh vừa có phần nguyên vừa có phần phân số. Bài này dạy cách viết và tính với những số như vậy.
+Em có thể đếm riêng số bánh nguyên và phần bánh còn lại. Làm thế nào để viết cả hai phần ấy thành một số?
 
 ## Cùng khám phá
 
-Mỗi chiếc bánh được cắt thành $4$ phần, mỗi phần là $\dfrac{1}{4}$ chiếc bánh.
+Khi chia đều mỗi chiếc bánh thành $4$ phần, ta được các miếng bánh bằng nhau, mỗi miếng bằng $\dfrac{1}{4}$ chiếc bánh.
 
 - $2$ chiếc bánh nguyên có $2\times4=8$ phần.
 - Thêm $3$ phần nữa, ta có $8+3=11$ phần.
@@ -125,12 +125,12 @@ Vậy $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 - Hỗn số $a\dfrac{b}{c}$ gồm phần nguyên $a$ và phần phân số $\dfrac{b}{c}$ bé hơn $1$.
 - Hỗn số sang phân số: $a\dfrac{b}{c}=\dfrac{a\times c+b}{c}$.
 - Phân số lớn hơn $1$ sang hỗn số: chia tử cho mẫu; thương là phần nguyên, số dư là tử số mới.
-- So sánh hỗn số: so sánh phần nguyên trước; nếu bằng nhau thì so sánh phần phân số.
+- Khi so sánh hai hỗn số, em so sánh phần nguyên trước. Nếu chúng bằng nhau, em so sánh tiếp phần phân số.
 - Cộng, trừ hỗn số: đổi ra phân số, hoặc tính riêng phần nguyên và phần phân số.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một đơn vị gồm bao nhiêu phần bằng phần phân số đang đếm?
+**Gợi ý cho bài đầu.** Nhìn vào mẫu số, em biết một đơn vị được chia thành mấy phần bằng nhau?
 
 :::exercise
 Đổi các hỗn số sau thành phân số: a) $2\dfrac{1}{5}$; b) $6\dfrac{3}{4}$.
@@ -165,7 +165,7 @@ Vậy $2\dfrac{1}{5}=\dfrac{11}{5}$ và $6\dfrac{3}{4}=\dfrac{27}{4}$.
 **Kiến thức:** chia tử số cho mẫu số; thương là phần nguyên, số dư là tử số mới.
 
 **Gợi ý các bước:**
-1. Thực hiện phép chia có dư.
+1. Em chia tử số cho mẫu số, rồi tìm số dư.
 2. Viết hỗn số, giữ nguyên mẫu số.
 
 ::solution
