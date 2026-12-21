@@ -117,11 +117,21 @@ def key_of(url):
 
 
 def snapshot(pdf_bytes, out_png):
+    """The foot of the first page and of the last page, one above the other."""
     import pymupdf
+    from PIL import Image
     doc = pymupdf.open(stream=pdf_bytes, filetype='pdf')
-    page = doc[0]
-    clip = pymupdf.Rect(0, page.rect.height * 0.62, page.rect.width, page.rect.height)
-    page.get_pixmap(dpi=90, clip=clip).save(out_png)
+    parts = []
+    for page in {0: doc[0], doc.page_count - 1: doc[-1]}.values():
+        clip = pymupdf.Rect(0, page.rect.height * 0.62, page.rect.width, page.rect.height)
+        pix = page.get_pixmap(dpi=90, clip=clip)
+        parts.append(Image.frombytes('RGB', (pix.width, pix.height), pix.samples))
+    out = Image.new('RGB', (max(p.width for p in parts), sum(p.height + 8 for p in parts)), (150, 150, 150))
+    y = 0
+    for p in parts:
+        out.paste(p, (0, y))
+        y += p.height + 8
+    out.save(out_png)
 
 
 def to_pdf(docx_path):
@@ -187,7 +197,7 @@ def main():
                     state['xong'][f] = {'b': len(data), 't': 'có sẵn'}
                     print(f'  [{i}] đã có chân trang QR: {f}', flush=True)
                     continue
-                out, rep = stamp(data, kind, page, lang)
+                out, rep = stamp(data, kind, page, lang, last_only=True)
             except Exception as e:      # noqa: BLE001 (one bad file must not stop the run)
                 msg = str(e).strip()[:200] or type(e).__name__
                 if 'curl' in msg or 'timed out' in msg:

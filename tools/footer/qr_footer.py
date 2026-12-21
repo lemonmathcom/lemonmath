@@ -219,9 +219,10 @@ def qr_pages(rooms):
     return {len(rooms) - 1} if rooms and rooms[-1] >= BAND + 2 else None
 
 
-def stamp_pdf(data, url, lang='vi', source=''):
+def stamp_pdf(data, url, lang='vi', source='', logo=True):
     """Returns (new PDF bytes, report). Nothing is shrunk unless the last page has no room for the QR code. When the old
-    Lemonmath footer linked to the file itself (lemonmath.com/d/…), that link is kept for the QR code."""
+    Lemonmath footer linked to the file itself (lemonmath.com/d/…), that link is kept for the QR code. logo=False (original
+    papers on the library, 21/12/2026: "chỉ gắn chân trang nhẹ, gọn ở trang cuối"): the other pages get nothing at all."""
     import pymupdf
     given = url
     src = pymupdf.open(stream=data, filetype='pdf')
@@ -269,6 +270,8 @@ def stamp_pdf(data, url, lang='vi', source=''):
         if i in full:
             draw_footer(new, url, png, i + 1, total, lang, source, fonts, True)
             report['trang có mã QR'] += 1
+        elif not logo:
+            report['trang khác để nguyên'] += 1
         elif rooms[i] >= BAND_MINI + 2:
             draw_footer(new, url, png, i + 1, total, lang, source, fonts, False)
             report['trang chỉ có logo quả chanh'] += 1
@@ -317,8 +320,10 @@ def pdf_has_qr(data, url=None):
 W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
 
 
-def stamp_docx(data, url, lang='vi', source=''):
-    """Returns (new .docx bytes, report). Every section gets the footer (first-page and even-page footers too)."""
+def stamp_docx(data, url, lang='vi', source='', end=False):
+    """Returns (new .docx bytes, report). Every section gets the footer (first-page and even-page footers too).
+    end=True (original papers on the library, 21/12/2026): the light footer once, after the last line of the document,
+    and nothing in the page footers (an older Lemonmath footer line there is still taken off)."""
     import docx
     from docx.enum.table import WD_TABLE_ALIGNMENT
     from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -384,10 +389,11 @@ def stamp_docx(data, url, lang='vi', source=''):
                     p.getparent().remove(p)
         return credit
 
-    def full(hf, width, credit):
-        """Every page: the invitation, the link and a QR code about 1 cm wide (bản nhẹ, 21/12/2026)."""
+    def full(hf, width, credit, body=False):
+        """Every page: the invitation, the link and a QR code about 1 cm wide (bản nhẹ, 21/12/2026). body: once, after
+        the last line of the document."""
         credit = source or credit
-        table = hf.add_table(rows=1, cols=2, width=width)
+        table = d.add_table(rows=1, cols=2) if body else hf.add_table(rows=1, cols=2, width=width)
         table.alignment = WD_TABLE_ALIGNMENT.CENTER
         tbl_pr = table._tbl.tblPr
         borders = OxmlElement('w:tblBorders')
@@ -413,7 +419,7 @@ def stamp_docx(data, url, lang='vi', source=''):
         run(p, t['prompt'], 6.5, color=(0x77, 0x77, 0x77))
         p = a.add_paragraph()
         p.paragraph_format.space_after = Pt(0)
-        hyperlink(p, hf.part, label_of(url))
+        hyperlink(p, d.part if body else hf.part, label_of(url))
         if credit:
             p = a.add_paragraph()
             p.paragraph_format.space_after = Pt(0)
@@ -423,7 +429,11 @@ def stamp_docx(data, url, lang='vi', source=''):
         p.paragraph_format.space_before = Pt(2)
         p.paragraph_format.space_after = Pt(0)
         p.add_run().add_picture(io.BytesIO(png), width=Mm(10.5), height=Mm(10.5))
-        hf._element.append(OxmlElement('w:p'))         # Word wants a paragraph after a table
+        if body:
+            row_pr = table.rows[0]._tr.get_or_add_trPr()
+            row_pr.append(OxmlElement('w:cantSplit'))   # the footer block stays in one piece
+        else:
+            hf._element.append(OxmlElement('w:p'))     # Word wants a paragraph after a table
 
     def old_lemonmath_qr(hf):
         import zxingcpp
@@ -451,7 +461,19 @@ def stamp_docx(data, url, lang='vi', source=''):
         if links or m:
             url = links[0] if links else 'https://' + m.group(0)
             break
-    for k, s in enumerate(d.sections):
+    if end:
+        credit = ''
+        for s in d.sections:                             # older Lemonmath lines in the page footers go; nothing is added
+            for hf in (s.footer, s.first_page_footer, s.even_page_footer):
+                if not hf.is_linked_to_previous:
+                    credit = better_credit(credit, clean(hf))
+        s = d.sections[-1]
+        gap = d.add_paragraph()
+        gap.paragraph_format.space_before = Pt(8)
+        gap.paragraph_format.keep_with_next = True
+        full(None, s.page_width - s.left_margin - s.right_margin, credit, body=True)
+        report['chân trang nhẹ một lần sau dòng cuối, các trang khác để nguyên'] += 1
+    for k, s in enumerate(d.sections if not end else []):
         width = s.page_width - s.left_margin - s.right_margin
         if s.bottom_margin < Mm(17):                     # room for the footer below the text
             s.bottom_margin = Mm(17)
@@ -472,18 +494,23 @@ def stamp_docx(data, url, lang='vi', source=''):
     buf = io.BytesIO()
     d.save(buf)
     result = buf.getvalue()
-    check_docx(result, url, words_before)
+    check_docx(result, url, words_before, end)
     report = dict(report)
     if url != given:
         report['link của chính tệp (từ chân trang cũ)'] = url
     return result, report
 
 
-def check_docx(data, url, words_before):
+def check_docx(data, url, words_before, end=False):
     import docx
     d = docx.Document(io.BytesIO(data))
     assert collections.Counter(' '.join(p.text for p in d.paragraphs).split()) == words_before, 'nội dung thay đổi'
     with zipfile.ZipFile(io.BytesIO(data)) as z:
+        if end:
+            rels = z.read('word/_rels/document.xml.rels').decode('utf8').replace('&amp;', '&')
+            assert url in rels, 'thiếu link sau dòng cuối'
+            assert label_of(url) in z.read('word/document.xml').decode('utf8'), 'thiếu chân trang sau dòng cuối'
+            return
         footers = [n for n in z.namelist() if re.fullmatch(r'word/footer\d*\.xml', n)]
         assert footers, 'không có chân trang'
         rels = ''.join(z.read(n).decode('utf8') for n in z.namelist() if re.fullmatch(r'word/_rels/footer\d*\.xml\.rels', n))
@@ -491,11 +518,12 @@ def check_docx(data, url, words_before):
         assert re.search(r'media/image\d+\.png', rels), 'chân trang thiếu mã QR'
 
 
-def stamp(data, kind, url, lang='vi', source=''):
+def stamp(data, kind, url, lang='vi', source='', last_only=False):
+    """last_only (original papers on the library, 21/12/2026): the light footer on the last page only, nothing elsewhere."""
     if kind == 'pdf':
-        return stamp_pdf(data, url, lang, source)
+        return stamp_pdf(data, url, lang, source, logo=not last_only)
     if kind == 'docx':
-        return stamp_docx(data, url, lang, source)
+        return stamp_docx(data, url, lang, source, end=last_only)
     raise ValueError('chỉ làm được PDF và Word .docx')
 
 
@@ -506,10 +534,11 @@ if __name__ == '__main__':
     ap.add_argument('url')
     ap.add_argument('--nguon', default='')
     ap.add_argument('--lang', default='vi', choices=('vi', 'en'))
+    ap.add_argument('--trang-cuoi', action='store_true', help='chỉ trang cuối (đề, tài liệu gốc trên kho)')
     a = ap.parse_args()
     kind = a.src.rsplit('.', 1)[-1].lower()
     with open(a.src, 'rb') as f:
-        out, rep = stamp(f.read(), kind, a.url, a.lang, a.nguon)
+        out, rep = stamp(f.read(), kind, a.url, a.lang, a.nguon, a.trang_cuoi)
     with open(a.dst, 'wb') as f:
         f.write(out)
     print(os.path.basename(a.src), '->', a.dst, rep, file=sys.stderr)
