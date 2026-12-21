@@ -9,9 +9,9 @@ name: Chân trang mã QR cho tài liệu trên kho R2
 # "thu" = trial run of N files: before/after pictures in the artifact, nothing uploaded.
 # Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (same secrets as api.yml and lam-sach-kho.yml).
 
+# 21/12/2026: chủ dự án chọn "Đưa phần trên trang trước": đề gốc trên kho để nguyên vài tuần để xem phản hồi, nên
+# workflow này KHÔNG chạy theo lịch. Chỉ bật lại lịch (schedule: cron '41 */3 * * *') khi chủ dự án đồng ý gắn cho kho.
 on:
-  schedule:
-    - cron: '41 */3 * * *'
   workflow_dispatch:
     inputs:
       so_tep:
