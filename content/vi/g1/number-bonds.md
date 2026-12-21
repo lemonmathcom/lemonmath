@@ -44,7 +44,7 @@ Mỗi bên $2$. Vậy $4$ gồm $2$ và $2$.
 $3$ gồm $1$ và mấy?
 
 ::hint
-Dùng hai tay để tách hoặc gộp.
+Em giơ ba ngón tay rồi gập một ngón. Còn mấy ngón đang giơ?
 
 ::solution
 Tách một ra, còn $2$.
@@ -54,7 +54,7 @@ Tách một ra, còn $2$.
 Ghép $3$ và $4$ được mấy?
 
 ::hint
-Dùng hai tay để tách hoặc gộp.
+Em giơ ba ngón ở tay này, bốn ngón ở tay kia rồi đếm tất cả.
 
 ::solution
 Đếm tiếp bốn số được $7$.
@@ -66,7 +66,7 @@ Dùng hai tay để tách hoặc gộp.
 $8$ gồm $5$ và mấy?
 
 ::hint
-Dùng hai tay để tách hoặc gộp.
+Em đếm tiếp từ năm đến tám. Mỗi lần đếm thêm, em giơ một ngón tay.
 
 ::solution
 Sáu, bảy, tám. Cần thêm $3$.
@@ -76,7 +76,7 @@ Sáu, bảy, tám. Cần thêm $3$.
 Tách $10$ thành hai nhóm đều nhau.
 
 ::hint
-Dùng hai tay để tách hoặc gộp.
+Em lấy mười chiếc bút. Cứ đặt mỗi bên một chiếc cho đến khi hết bút.
 
 ::solution
 Mỗi tay có $5$ ngón. Vậy $10$ gồm $5$ và $5$.
@@ -84,8 +84,8 @@ Mỗi tay có $5$ ngón. Vậy $10$ gồm $5$ và $5$.
 
 ## Tóm tắt
 
-- Tách $5$ thành $2$ và $3$.
-- Đổi chỗ hai đĩa vẫn có $5$ quả.
+- Em có thể tách $5$ quả cam thành $2$ quả và $3$ quả.
+- Dù đổi chỗ hai đĩa, em vẫn đếm được $5$ quả cam.
 
 ## Em tự kiểm tra
 
@@ -130,7 +130,7 @@ Từ $4$ lên $9$: "năm, sáu, bảy, tám, chín", có $5$ số.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bố mẹ chia năm chiếc bút vào hai tay.
-2. Mở một tay.
-3. Con đoán tay kia có mấy bút.
+1. Bố mẹ cho con đếm năm chiếc bút rồi giấu sau lưng, mỗi tay cầm một số bút.
+2. Bố mẹ đưa một tay ra cho con đếm số bút.
+3. Con đoán tay kia có mấy chiếc bút rồi cùng bố mẹ kiểm tra.
 :::

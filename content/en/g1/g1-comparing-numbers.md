@@ -51,7 +51,7 @@ They are equal. $7=7$.
 $9\ \square\ 5$
 
 ::hint
-Which comes first when counting from zero?
+Which number is larger? Turn the wide end of the sign towards it.
 
 ::solution
 We reach $9$ later. So $9>5$.
@@ -61,7 +61,7 @@ We reach $9$ later. So $9>5$.
 Which is smallest among $4,1,8$?
 
 ::hint
-Which comes first when counting from zero?
+Count up from zero. Which of the three numbers do you say first?
 
 ::solution
 We reach $1$ first.
@@ -73,7 +73,7 @@ We reach $1$ first.
 Which is greatest among $0,7,5$?
 
 ::hint
-Which comes first when counting from zero?
+Count up from zero. Which of the three numbers do you say last?
 
 ::solution
 We reach $7$ last.
@@ -83,7 +83,7 @@ We reach $7$ last.
 Order $9,3,6$ from smallest to largest.
 
 ::hint
-Which comes first when counting from zero?
+Count up from zero. Write down each of the three numbers as you say it.
 
 ::solution
 Count in order to get $3,6,9$.
@@ -91,8 +91,8 @@ Count in order to get $3,6,9$.
 
 ## Summary
 
-- The wide end faces the larger number.
-- We have $5>3$ and $3=3$.
+- Point the wide end of the sign towards the larger number.
+- Read $5>3$ and $3=3$ aloud.
 
 ## Check yourself
 
@@ -137,7 +137,7 @@ Counting: ..., seven, ..., ten. The number $10$ comes last.
 ## Play with your family
 
 :::game
-1. Each player holds up some fingers.
-2. Make the comparison sign with two sticks.
-3. For equal numbers, lay the sticks side by side.
+1. Sit beside your child. Each of you holds up a few fingers.
+2. Ask your child to make a sign with two sticks between your hands to compare the counts.
+3. If the counts match, lay the sticks horizontally, one above the other.
 :::
