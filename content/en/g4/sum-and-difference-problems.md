@@ -11,15 +11,15 @@ minutes: 20
 - Solve word problems and rectangle perimeter problems this way, then check the answer.
 :::
 
-Mai and Lan (made-up numbers) have $70$ story books altogether. Mai has $10$ more books than Lan. How many story books does each girl have?
+Imagine Mai and Lan have $70$ storybooks between them. Mai has $10$ more than Lan. How could you work out how many each girl has?
 
-The problem gives the sum of two numbers, $70$, and the difference of the two numbers, $10$. You need to find the two numbers. This lesson teaches you one method that works for every problem of this kind.
+The girls have $70$ books in all. Suppose Mai sets her $10$ extra books aside. How do the two collections compare now?
 
 ## Finding two numbers from their sum and difference
 
 ### Let's explore
 
-Draw a bar model: Lan's number of books is one bar, and Mai's number of books is a longer bar, longer by $10$ books.
+Draw a bar for Lan’s books. Draw a longer bar for Mai’s books and mark the extra part that stands for $10$ books.
 
 :::diagram Bar model of Lan's and Mai's story books
 alt: Two bars; Lan's bar is shorter than Mai's bar; the extra part of Mai's bar is labelled 10
@@ -172,14 +172,14 @@ Answer: there is $6$ kg more sticky rice than plain rice.
 
 ## Summary
 
-- A problem that gives the sum and difference of two numbers: draw a bar model; take away the extra part and the two numbers are equal.
+- Draw a bar for each number. Cover the extra part of the longer bar. The two remaining bars are equal in length.
 - Smaller number $=(\text{sum}-\text{difference})\div2$. $\text{Larger number}=\text{smaller number}+\text{difference}$, or $(\text{sum}+\text{difference})\div2$.
 - For a rectangle: the sum of the length and the width is half the perimeter.
-- Always check: the two numbers you find must have the sum and difference given in the problem.
+- Add the numbers, then subtract the smaller from the larger. Do both results match the problem?
 
 ## Practice
 
-**A question to start with.** If you remove the difference from the larger number, how do the amounts compare?
+**A question to start with.** If you cover the extra part of the longer bar, how many equal parts remain?
 
 :::exercise
 The sum of two numbers is $84$ and the difference of the two numbers is $12$. Find the two numbers.
@@ -189,7 +189,7 @@ The sum of two numbers is $84$ and the difference of the two numbers is $12$. Fi
 
 **Steps:**
 1. Work out the smaller number.
-2. Work out the larger number, then check.
+2. Add the difference, then check both numbers.
 
 ::solution
 Solution
@@ -217,7 +217,7 @@ The sum of two numbers is $125$ and the difference of the two numbers is $35$. F
 
 **Steps:**
 1. Work out the larger number $(125+35)\div2$.
-2. Subtract the difference from the larger number to find the smaller number.
+2. Take the extra part away from the larger number to get the smaller one.
 
 ::solution
 Solution
@@ -245,7 +245,7 @@ The sum of two numbers is $1\,000$ and the difference of the two numbers is $250
 
 **Steps:**
 1. Work out the larger number $(1\,000+250)\div2$.
-2. Work out the smaller number, then check.
+2. Find the smaller number and check both the sum and the difference.
 
 ::solution
 Solution
@@ -272,7 +272,7 @@ Nam and Viet (made-up numbers) have $45$ marbles altogether. Nam has $9$ more ma
 **What you need:** say clearly which is the sum, the difference, the smaller number and the larger number.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Who has fewer marbles?
 2. Find Viet's number of marbles (the smaller number).
 3. Find Nam's number of marbles (the larger number).
 
@@ -302,7 +302,7 @@ A farm (made-up numbers) keeps $360$ chickens and ducks altogether. There are $4
 
 **Steps:**
 1. Is the number of ducks the smaller or the larger number?
-2. Find the number of ducks, then the number of chickens.
+2. How can the number of ducks help you find the number of chickens?
 
 ::solution
 Solution
@@ -329,7 +329,7 @@ A plot of land (made-up numbers) is a rectangle with perimeter $80$ m, and its l
 **What you need:** half the perimeter is the sum of the length and the width.
 
 **Steps:**
-1. Work out half the perimeter.
+1. Halve the perimeter to get the sum of the two dimensions.
 2. Find the width, then the length.
 
 ::solution
@@ -358,7 +358,7 @@ Two sisters (made-up numbers) have $100\,000$ dong altogether. The older sister 
 **What you need:** the younger sister has less money, so she has the smaller number.
 
 **Steps:**
-1. Find the younger sister's money.
+1. Which sister has less money? Find her share first.
 2. Find the older sister's money, then check.
 
 ::solution
@@ -386,7 +386,7 @@ Remember the lesson on adding numbers with many digits. The sum of two numbers i
 **What you need:** set out the subtraction, then divide by $2$.
 
 **Steps:**
-1. Work out $1\,000\,000-246\,000$.
+1. Line up the digits and subtract $1\,000\,000-246\,000$.
 2. Divide the result by $2$ to find the smaller number, then find the larger number.
 
 ::solution
@@ -413,7 +413,7 @@ Nam solves the problem: "The sum of two numbers is $70$ and the difference of th
 
 **Steps:**
 1. Is the larger number $42$ correct?
-2. Should the smaller number be more or less than the larger number?
+2. Is Nam’s smaller number actually less than the larger one?
 
 ::solution
 We check each step of Nam's working.
@@ -439,7 +439,7 @@ Are there two natural numbers whose sum is $70$ and whose difference is $15$? Wh
 **What you need:** the smaller number $(\text{sum}-\text{difference})\div2$ must be a natural number.
 
 **Steps:**
-1. Work out the sum minus the difference.
+1. Subtract the difference from the sum.
 2. Is the result divisible by $2$?
 
 ::solution
