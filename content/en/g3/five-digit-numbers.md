@@ -11,9 +11,9 @@ minutes: 20
 - Compare numbers within $100\,000$ and put them in order.
 :::
 
-A small city (made-up numbers) has $45\,327$ people, and the city next to it has $45\,273$ people. How do you read the number $45\,327$? Which city has more people?
+Imagine a city with $45\,327$ people and a neighbouring city with $45\,273$ people. Try saying $45\,327$ aloud. The numbers look similar. Where would you look to find out which city has more people?
 
-Five-digit numbers are much bigger than the numbers you are used to. To read, write and compare them with confidence, you need to know which place each digit is in.
+Try reading the thousands first and then the rest of the number. To compare the two populations, we’ll look at the place of each digit, starting on the left.
 
 ## Five-digit numbers
 
@@ -174,14 +174,14 @@ So the largest number is $97\,530$ and the smallest is $30\,579$.
 
 ## Summary
 
-- A five-digit number has the places: ones, tens, hundreds, thousands, ten-thousands. The smallest is $10\,000$ and the largest is $99\,999$.
+- From right to left, the places are ones, tens, hundreds, thousands and ten-thousands. Five-digit numbers range from $10\,000$ to $99\,999$.
 - Break a number down by places: $45\,327=40\,000+5\,000+300+20+7$.
 - The number $100\,000=99\,999+1$ is read "one hundred thousand" and has six digits.
-- To compare two numbers: more digits means greater; with the same number of digits, compare from left to right, and the first pair of digits that differs decides.
+- The number with more digits is greater. If the numbers have the same number of digits, look from left to right. The first pair that differs tells you which number is greater.
 
 ## Practice
 
-**A question to start with.** Which place is silent when you say the number?
+**A question to start with.** Say the part before “thousand” slowly. How many tens of thousands and how many extra thousands do you hear?
 
 :::exercise
 Write the number: sixty thousand, seven hundred and thirty-two.
@@ -190,8 +190,8 @@ Write the number: sixty thousand, seven hundred and thirty-two.
 **What you need:** write the thousands part first, then the rest like a three-digit number.
 
 **Steps:**
-1. What number is "sixty thousand"?
-2. What number is "seven hundred and thirty-two"? Put the two parts together.
+1. When you hear “sixty thousand”, which two digits do you write first?
+2. Write “seven hundred and thirty-two” in the last three places. Read the whole number back.
 
 ::solution
 We write each part of the number and then add.
@@ -211,8 +211,8 @@ Read the number $80\,019$.
 **What you need:** if the hundreds digit is $0$, we do not say hundreds.
 
 **Steps:**
-1. Read the thousands part: $80$ thousand.
-2. Read the rest: $019$.
+1. Start with the part on the left, $80$ thousand.
+2. Look at $019$. With a zero in the hundreds place, what do you say after “thousand”?
 
 ::solution
 We look at which places the number $80\,019$ has: it has $80$ thousands, $0$ hundreds, $1$ ten and $9$ ones.
@@ -231,8 +231,8 @@ Write $53\,092$ as a sum of ten-thousands, thousands, hundreds, tens and ones.
 **What you need:** each digit has a value that depends on its place.
 
 **Steps:**
-1. Make a table of places for $53\,092$.
-2. Leave out the place with digit $0$.
+1. Put each digit of $53\,092$ in a place-value chart. What is each digit worth?
+2. When writing the sum, leave out the place with a $0$.
 
 ::solution
 The number $53\,092$ has $5$ ten-thousands, $3$ thousands, $0$ hundreds, $9$ tens and $2$ ones.
@@ -254,8 +254,8 @@ Find the number before and the number after $20\,000$.
 **What you need:** the number before is $1$ less, the number after is $1$ more.
 
 **Steps:**
-1. Work out $20\,000-1$.
-2. Work out $20\,000+1$.
+1. Step back one by working out $20\,000-1$.
+2. To step forward one from the given number, work out $20\,000+1$.
 
 ::solution
 Two numbers next to each other differ by $1$. The number before is $1$ less than $20\,000$, and the number after is $1$ more than $20\,000$.
@@ -277,8 +277,8 @@ Write $>$, $<$ or $=$ in the gap: $74\,215\ \ldots\ 74\,251$.
 **What you need:** compare pairs of digits from left to right.
 
 **Steps:**
-1. Do the numbers have the same number of digits?
-2. Find the first pair of digits that differs.
+1. Count the digits in each number. Do the counts match?
+2. Look from left to right. Where do the digits first differ?
 
 ::solution
 The numbers $74\,215$ and $74\,251$ both have five digits. We compare the digits in the same place, from left to right.
@@ -299,9 +299,9 @@ Four districts (made-up numbers) have populations of $38\,540$, $38\,450$, $40\,
 **What you need:** put the numbers in order, then pick the largest and the smallest.
 
 **Steps:**
-1. What do we know? What is asked?
+1. You need the districts with the most and the fewest people. Which populations will you compare?
 2. Compare the numbers, starting with the ten-thousands.
-3. For the three numbers that start with $38$, compare the hundreds.
+3. Three numbers start with $38$. Compare their hundreds digits. If those match, where will you look next?
 
 ::solution
 We compare the four numbers $38\,540$, $38\,450$, $40\,125$ and $38\,504$.
@@ -326,8 +326,8 @@ Mai has saved five $10\,000$ dong notes and two $20\,000$ dong notes. How many m
 **What you need:** the money still needed is $100\,000$ minus the money she has.
 
 **Steps:**
-1. Work out how much money Mai has.
-2. Subtract that from $100\,000$.
+1. Find the value of each group of notes, then add the two amounts. How much has Mai saved?
+2. To find how much more Mai needs, subtract her savings from $100\,000$.
 
 ::solution
 Solution
@@ -351,8 +351,8 @@ Remember the lesson on addition within $10\,000$. Work out $6\,482+3\,519$, then
 **What you need:** set out the sum and add with regrouping from right to left.
 
 **Steps:**
-1. Work out the sum $6\,482+3\,519$.
-2. Compare the sum with $10\,000$: which number has more digits?
+1. Set out $6\,482+3\,519$ in columns. Remember to include each carry.
+2. Compare your sum with $10\,000$ from left to right. In which place do the digits differ?
 
 ::solution
 We have $6\,482+3\,519=10\,001$. The sum has five digits and so does $10\,000$; comparing place by place, only the ones differ: $1>0$. So $10\,001>10\,000$.
@@ -367,8 +367,8 @@ Find the largest and the smallest five-digit number whose digits add up to $5$.
 **What you need:** the largest number has the largest digit in the ten-thousands place; the smallest has the smallest digit there ($1$) and the smallest digits elsewhere.
 
 **Steps:**
-1. Largest number: put the whole total $5$ in the ten-thousands place.
-2. Smallest number: the ten-thousands digit is $1$; put the rest in the ones place.
+1. For the greatest number, try putting all $5$ in the ten-thousands place. What goes in the other places?
+2. For the smallest number, put $1$ in the ten-thousands place. Where should the rest of the digit sum go to keep the number as small as possible?
 
 ::solution
 The digits of a five-digit number are never negative and add up to $5$, so each digit is at most $5$.
