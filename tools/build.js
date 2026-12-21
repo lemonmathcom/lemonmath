@@ -710,7 +710,7 @@ function shell(o) {
     '<div class="layout">\n' + side +
     '  <main id="main" class="main" tabindex="-1">\n    <div class="page' + (o.wide ? ' wide' : '') + '">\n' + o.body + '\n    </div>\n  </main>\n</div>\n' +
     spreadHtml(lang, canonical, o.title) +
-    '<footer class="footer">\n  <div class="ns" data-nosnippet>' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p class="foot-slogan">' + esc(T.slogan) + '</p><p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
+    '<footer class="footer">\n  <div class="ns" data-nosnippet>' + footCols + '\n  <div class="foot-base">' + '<img class="foot-mark" src="' + A('assets/lemonmath-mark.svg') + '" alt="" aria-hidden="true">' + '<p class="foot-slogan">' + esc(T.slogan) + '</p>' + (T.thanks ? '<p class="foot-thanks">' + esc(T.thanks) + '</p>' : '') + '<p>© ' + YEAR + ' ' + esc(site.name) + '</p>' +
     '<button type="button" class="foot-print" onclick="window.lmPrint?lmPrint():print()">🖨 ' + esc(T.printPage) + '</button>' +
     // Gọn nút (18/12/2026): light/dark moved here from the top bar; the print button hides on pages that have their own (style.css)
     '<button id="theme-btn" class="foot-theme" type="button" aria-label="' + esc(T.theme) + '" hidden>' + THEME_ICON + '<span class="foot-theme-t">' + esc(T.themeShort) + '</span></button></div></div>\n</footer>\n' +

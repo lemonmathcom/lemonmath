@@ -9,7 +9,7 @@ Bạn thấy một đáp án đáng ngờ hay một bước giải khó hiểu? 
 
 [[contact]]
 
-Lemonmath thường trả lời trong vài ngày và phản hồi yêu cầu dữ liệu cá nhân trong 7 ngày làm việc.
+Lemonmath thường trả lời trong vài ngày và phản hồi yêu cầu dữ liệu cá nhân trong 7 ngày làm việc. Mỗi lời báo lỗi, góp ý giúp bài học tốt hơn cho nhiều bạn khác. Cảm ơn bạn đã dành thời gian viết cho Lemonmath.
 
 ## Bạn cần gì?
 

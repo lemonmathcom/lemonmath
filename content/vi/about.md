@@ -19,4 +19,4 @@ Tiến độ học được lưu trên máy bạn đang dùng. Để xem lại t
 
 Lemonmath do một giáo viên Toán xây dựng. Lemonmath tự biên soạn học liệu và hoạt động độc lập với Bộ Giáo dục và Đào tạo cũng như nhà xuất bản.
 
-Gửi góp ý hoặc báo lỗi đến [support@lemonmath.com](mailto:support@lemonmath.com) hoặc qua [GitHub](https://github.com/lemonmathcom/lemonmath/issues). Xem thêm tại [trang Liên hệ](/vi/lien-he/).
+Cảm ơn các em học sinh, thầy cô và các bậc phụ huynh đã chọn học cùng Lemonmath. Gửi góp ý hoặc báo lỗi đến [support@lemonmath.com](mailto:support@lemonmath.com) hoặc qua [GitHub](https://github.com/lemonmathcom/lemonmath/issues). Xem thêm tại [trang Liên hệ](/vi/lien-he/).

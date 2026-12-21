@@ -770,6 +770,8 @@
       [10, 'Perfect score', 'Full marks! Every single answer is right.',
         ['A 10 as round as a lemon! Lemon is dancing for you! 💃🍋', 'The whole lemon orchard is having a party today! 🎉', 'Here comes a big hug from Lemon. You earned it! 🤗💛']]
     ];
+    /* one closing line that thanks the learner for the time and effort, whatever the score (21/12/2026, owner's request) */
+    var THANKS = isVi ? 'Cảm ơn {b} đã dành thời gian tự làm bài này. Mỗi lần tự làm, {b} lại vững thêm một chút.' : 'Thank you for taking the time to work through this on your own. Every try makes you a little steadier.';
     var bandOf = function (s) { var k = 0; for (var i = 0; i < BANDS.length; i++) if (s >= BANDS[i][0] - 1e-9) k = i; return k; };
     var W = isVi ? {
       score: 'Điểm', scale: 'thang 10', level: 'Mức', causes: 'Vì sao điểm chưa cao? (nguyên nhân có thể)', fix: 'Làm gì bây giờ?', aim: 'Hướng đi tiếp theo', how: 'Cách làm',
@@ -853,6 +855,7 @@
         (!isNaN(prev) ? '<p class="fb-last">' + W.last(prev, s) + '</p>' : '') +
         (s < 5 ? (a.causes.length ? '<h4>' + W.causes + '</h4>' + ul(a.causes) : '') + '<h4>' + W.fix + '</h4>' + ul(a.steps)
           : '<h4>' + W.aim + '</h4><p>' + fill(a.aim) + '</p><h4>' + W.how + '</h4>' + ul(a.steps)) +
+        '<p class="fb-thanks">' + fill(THANKS) + '</p>' +
         (withParent ? '<p class="fb-parent"><b>' + (isVi ? 'Dành cho bố mẹ' : 'For parents') + ':</b> ' + PARENT[s < 5 ? 0 : k >= 4 ? 2 : 1] + ' <a href="' + parentsUrl + '">' + (isVi ? 'Cách đồng hành cùng con' : 'How to support your child') + ' →</a></p>' : '');
       // on the site's own tests (not homework or a live class): where the journey continues
       if (!ctx) { var jr = d.createElement('p'); jr.className = 'fb-jr'; jr.innerHTML = '<a href="' + journeyUrl + '">' + (isVi ? '📈 Hành trình học của tôi' : '📈 My learning journey') + '</a>'; box.appendChild(jr); }

@@ -3,6 +3,8 @@ title: For parents
 description: Help your child with maths for 15 minutes a day. Pick a lesson for grades 1–12, print its self-study sheet and revisit it after 1, 3 and 7 days.
 ---
 
+Thank you for trusting Lemonmath to learn maths alongside your child. Sitting with them for even 15 minutes a day shows them they are not learning alone.
+
 ## Fifteen minutes a day
 
 1. **Pick the lesson.** Open your child's grade at the top of this page and find the lesson that matches what they are doing at school.

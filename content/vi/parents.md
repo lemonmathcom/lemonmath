@@ -3,6 +3,8 @@ title: Dành cho phụ huynh
 description: Cùng con học Toán tại nhà 15 phút mỗi ngày. Xem cách hỏi khi con bí bài, chọn bài theo lớp, dùng phiếu tự học và đọc nhận xét cùng con.
 ---
 
+Cảm ơn bố mẹ đã tin tưởng để Lemonmath được cùng con học Toán. Mỗi ngày bố mẹ ngồi cạnh con, dù chỉ 15 phút, con sẽ thấy mình không học một mình.
+
 ## Kèm con 15 phút mỗi ngày
 
 1. **Chọn bài.** Mở lớp của con ở đầu trang, tìm bài trùng với bài con đang học ở trường (tên bài theo sách *Kết nối tri thức*).
