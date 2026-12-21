@@ -13,13 +13,13 @@ minutes: 25
 
 An và Bình có tổng cộng $24$ viên bi. Số bi của An bằng $\dfrac{1}{3}$ số bi của Bình. Hỏi mỗi bạn có bao nhiêu viên bi?
 
-Đề cho biết tổng và tỉ số của hai số. Bài này dạy em dùng sơ đồ đoạn thẳng để tìm từng số, rồi làm tiếp với bài toán cho biết hiệu và tỉ số.
+Em đã biết tổng số bi và tỉ số giữa số bi của hai bạn. Hãy thử vẽ sơ đồ đoạn thẳng để tìm từng số. Nếu biết hiệu thay cho tổng, em sẽ dùng sơ đồ thế nào?
 
 ## Tìm hai số khi biết tổng và tỉ số
 
 ### Cùng khám phá
 
-Số bi của An bằng $\dfrac{1}{3}$ số bi của Bình, nên nếu chia số bi của Bình thành $3$ phần bằng nhau thì số bi của An là $1$ phần như thế. Em vẽ sơ đồ:
+Số bi của An bằng $\dfrac{1}{3}$ số bi của Bình. Nếu em vẽ $3$ đoạn bằng nhau để biểu thị số bi của Bình thì số bi của An ứng với $1$ đoạn như thế. Sơ đồ của em sẽ trông như sau:
 
 :::diagram Sơ đồ: An có 1 phần, Bình có 3 phần, tổng là 24
 alt: Hai đoạn thẳng, đoạn của An dài 1 phần và đoạn của Bình dài 3 phần bằng nhau, tổng hai đoạn là 24
@@ -199,7 +199,7 @@ Giá trị một phần là $28:4=7$. Tuổi con là $7\times1=7$ (tuổi). Tu�
 - Bài toán cho biết tổng và tỉ số: tổng số phần $=$ số phần của hai số cộng lại; một phần $=$ tổng $:$ tổng số phần.
 - Bài toán cho biết hiệu và tỉ số: hiệu số phần $=$ số phần của số lớn $-$ số phần của số bé; một phần $=$ hiệu $:$ hiệu số phần.
 - Mỗi số $=$ giá trị một phần $\times$ số phần của số đó.
-- Luôn vẽ sơ đồ đoạn thẳng trước, và thử lại bằng tổng hoặc hiệu và bằng tỉ số.
+- Em vẽ sơ đồ đoạn thẳng trước. Khi tìm được hai số, hãy kiểm tra lại cả tổng hoặc hiệu lẫn tỉ số.
 - Đáp số ghi kèm đơn vị khi bài toán có đơn vị.
 
 ## Luyện tập
@@ -281,7 +281,7 @@ Giả sử hai thùng chứa tất cả $150$ lít nước. Lượng nước ở
 **Kiến thức:** thùng thứ nhất có $2$ phần, thùng thứ hai có $3$ phần.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì? Vẽ sơ đồ.
+1. Em vẽ mấy phần cho mỗi thùng?
 2. Tìm tổng số phần, giá trị một phần, rồi lượng nước mỗi thùng. Nhớ ghi đơn vị.
 
 ::solution
@@ -422,7 +422,7 @@ Giả sử một cửa hàng có số gạo nếp ít hơn số gạo tẻ $120$
 **Kiến thức:** "ít hơn $120$ kg" là hiệu của hai số; gạo nếp có $3$ phần, gạo tẻ có $8$ phần.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì? Tìm hiệu số phần.
+1. Trên sơ đồ, số lớn hơn số bé mấy phần bằng nhau?
 2. Tìm một phần, rồi khối lượng mỗi loại gạo. Nhớ ghi đơn vị.
 
 ::solution

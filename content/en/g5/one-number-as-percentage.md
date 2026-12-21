@@ -12,11 +12,11 @@ minutes: 15
 
 There are $40$ children in Class 5A, and $30$ of them can swim. The teacher asks: what percentage of the class can swim?
 
-Saying "per cent" means comparing with $100$ equal parts, so our first job is to turn the teacher's question into that form. It takes three short steps, and you will see why each one works.
+Imagine a bar divided into $100$ equal parts to represent the whole class. How many parts represent the children who can swim? Let’s work through three steps to find out why the method works.
 
 ## Let's explore
 
-First we compare the $30$ swimmers with all $40$ children in the class. The ratio of the two numbers is $30:40$, or $\dfrac{30}{40}$.
+Start by comparing the $30$ children who can swim with all $40$ children in the class. The ratio is $30:40$, or $\dfrac{30}{40}$.
 
 Remember that $1\%=\dfrac{1}{100}$, so, for example, $75\%=\dfrac{75}{100}$. That means we only need to write the ratio as a fraction with denominator $100$, and then we can read off the percentage. There are two ways.
 
@@ -108,10 +108,10 @@ So $25\%$ of the string has been cut off.
 
 - A percentage tells you how many hundredths the first number is of the second. Remember that $1\%=\dfrac{1}{100}$.
 - Method: divide, multiply by $100$, write $\%$. Example: $30\div40=0.75$, then $0.75\times100=75$, giving $75\%$.
-- The "whole" (the number you compare with) comes second and is the one you divide by. Both numbers need the same unit.
+- The number you’re comparing with comes second. That’s the number you divide by. Make sure both measurements use the same unit.
 - If the first number is smaller than the second, the result is less than $100\%$; if it is larger, the result is more than $100\%$.
 
-Back to the teacher's question: divide, multiply by $100$, write $\%$, and you can say what percentage of the class can swim. One thing to remember: the whole is always the number you divide by. A few practice exercises will make this feel natural.
+To answer the teacher’s question, divide the number of swimmers by the total number of pupils, multiply the result by $100$ and write $\%$. Can you see why you divide by the class size? Try the same steps in the exercises below.
 
 ## Practice
 
@@ -227,7 +227,7 @@ A garden has $40$ trees, and $14$ of them are orange trees. What percentage of t
 **What you need:** "what percentage of the trees in the garden" means dividing the number of orange trees by the number of trees in the whole garden.
 
 **Steps:**
-1. What do we know? $14$ orange trees and $40$ trees in all. What is asked? The percentage that are orange trees.
+1. There are $14$ orange trees and $40$ trees altogether. Which number represents the whole garden?
 2. Work out $14\div40$, multiply by $100$ and add $\%$.
 
 ::solution
@@ -252,7 +252,7 @@ Binh's home is $1.5$ km from school. This morning he has gone $600$ m. What perc
 **What you need:** both numbers must have the same unit before you divide.
 
 **Steps:**
-1. What do we know? The whole way is $1.5$ km and he has gone $600$ m. What is asked? The percentage of the way he has gone.
+1. The route is $1.5$ km long and he has travelled $600$ m. Which units will you use for both distances?
 2. Convert $1.5$ km to metres.
 3. Work out $600\div1500$, multiply by $100$ and add $\%$.
 
@@ -320,7 +320,7 @@ Yesterday a shop sold $80$ exercise books. Today it sold $100$ exercise books. T
 **What you need:** the number after "what percentage of" is the one you compare with, so you divide by it. A larger number gives a result above $100\%$.
 
 **Steps:**
-1. What do we know? $80$ books yesterday and $100$ today. What is asked? Today's number as a percentage of yesterday's.
+1. The shop sold $80$ exercise books yesterday and $100$ today. Which number do you divide by to compare today’s sales with yesterday’s?
 2. Divide today's number by yesterday's number.
 3. Multiply by $100$ and add $\%$.
 

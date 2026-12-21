@@ -13,13 +13,13 @@ minutes: 25
 
 Lớp $5$A có $40$ học sinh, trong đó có $24$ bạn nữ. Cô chủ nhiệm nói: "Số bạn nữ chiếm $60\%$ cả lớp." Cả lớp sắp đi tham quan, trên bản đồ có tỉ lệ $1:1\,000\,000$, quãng đường từ trường đến nơi tham quan dài $7$ cm.
 
-Vì sao cô nói nữ chiếm $60\%$? Và quãng đường thật dài bao nhiêu ki-lô-mét? Bài này giúp em trả lời cả hai câu hỏi.
+Cô tính thế nào để được $60\%$? Đoạn đường trên bản đồ ứng với bao nhiêu ki-lô-mét ngoài thực tế? Em hãy cùng tìm hiểu nhé.
 
 ## Tỉ số
 
 ### Cùng khám phá
 
-Lớp $5$A có $16$ bạn nam và $24$ bạn nữ. Tỉ số của số bạn nam và số bạn nữ là $16:24$. Chia cả hai số cho $8$, ta được $2:3$. Điều đó có nghĩa là cứ $2$ bạn nam thì có $3$ bạn nữ.
+Lớp $5$A có $16$ bạn nam và $24$ bạn nữ. Để so sánh hai nhóm, ta viết tỉ số của số bạn nam và số bạn nữ là $16:24$. Chia cả hai số cho $8$, ta được $2:3$. Nghĩa là cứ $2$ bạn nam thì có $3$ bạn nữ.
 
 :::definition Tỉ số
 **Tỉ số** của hai số $a$ và $b$ ($b\ne0$) là $a:b$, còn viết là $\dfrac{a}{b}$. Hai đại lượng cùng loại phải được đo bằng cùng một đơn vị. Ta rút gọn tỉ số bằng cách chia cả hai số cho một ước chung.
@@ -195,12 +195,12 @@ Vậy a) $9$ cm; b) tỉ lệ $1:500\,000$.
 - Tỉ số của $a$ và $b$ là $a:b$; hai số đo phải cùng đơn vị, và ta có thể rút gọn tỉ số.
 - Tỉ số phần trăm: chia $a$ cho $b$, nhân với $100$, viết thêm $\%$.
 - $x\%$ của $B$ là $B\times x:100$; số có $x\%$ bằng $A$ là $A:x\times100$.
-- Bản đồ tỉ lệ $1:n$: khoảng cách thực tế bằng khoảng cách trên bản đồ nhân $n$.
+- Với bản đồ tỉ lệ $1:n$, em lấy khoảng cách trên bản đồ nhân với $n$ để tìm khoảng cách thực tế.
 - Nhớ đổi đơn vị: $1$ km $=100\,000$ cm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong tỉ số đầu, em viết số nào trước?
+**Gợi ý cho bài đầu.** Đề bài nhắc đến đại lượng nào trước trong tỉ số?
 
 :::exercise
 Viết tỉ số của: a) $15$ và $20$; b) $18$ và $12$; c) $30$ cm và $1{,}5$ m.
@@ -209,7 +209,7 @@ Viết tỉ số của: a) $15$ và $20$; b) $18$ và $12$; c) $30$ cm và $1{,}
 **Kiến thức:** tỉ số của $a$ và $b$ là $a:b$; hai số đo phải cùng đơn vị.
 
 **Gợi ý các bước:**
-1. Đổi về cùng đơn vị nếu cần.
+1. Hai số đo đã cùng đơn vị chưa? Nếu chưa, em hãy đổi trước.
 2. Viết tỉ số rồi rút gọn.
 
 ::solution

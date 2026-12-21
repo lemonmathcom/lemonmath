@@ -13,13 +13,13 @@ minutes: 25
 
 Class $5$A has $40$ pupils, of whom $24$ are girls. The class teacher says, "The girls make up $60\%$ of the class." The class is about to go on a trip, and on a map with scale $1:1\,000\,000$ the road from the school to the place they will visit is $7$ cm long.
 
-Why does the teacher say the girls make up $60\%$? And how long is the real road in kilometres? This lesson helps you answer both questions.
+How did the teacher get $60\%$? How many kilometres does that short line on the map represent? Let’s work out both answers.
 
 ## Ratios
 
 ### Let's explore
 
-Class $5$A has $16$ boys and $24$ girls. The ratio of the number of boys to the number of girls is $16:24$. Dividing both numbers by $8$ gives $2:3$. This means that for every $2$ boys there are $3$ girls.
+Class $5$A has $16$ boys and $24$ girls. To compare the two groups, write the ratio of boys to girls as $16:24$. Divide both numbers by $8$ to get $2:3$. That means there are $2$ boys for every $3$ girls.
 
 :::definition Ratio
 The **ratio** of two numbers $a$ and $b$ ($b\ne0$) is $a:b$, also written $\dfrac{a}{b}$. Two quantities of the same kind must be measured in the same unit. We simplify a ratio by dividing both numbers by a common factor.
@@ -195,12 +195,12 @@ So a) $9$ cm; b) scale $1:500\,000$.
 - The ratio of $a$ to $b$ is $a:b$; the measurements must be in the same unit, and you can simplify a ratio.
 - To find a percentage: divide $a$ by $b$, multiply by $100$, write $\%$.
 - $x\%$ of $B$ is $B\times x\div100$; the number with $x\%$ equal to $A$ is $A\div x\times100$.
-- On a map with scale $1:n$, the real distance is the distance on the map times $n$.
+- On a map with scale $1:n$, multiply the distance on the map by $n$ to find the actual distance.
 - Remember to change units: $1$ km $=100\,000$ cm.
 
 ## Practice
 
-**A question to start with.** Which number comes first in the first ratio?
+**A question to start with.** In the first ratio, which quantity comes first?
 
 :::exercise
 Write the ratio of: a) $15$ to $20$; b) $18$ to $12$; c) $30$ cm to $1.5$ m.
@@ -209,7 +209,7 @@ Write the ratio of: a) $15$ to $20$; b) $18$ to $12$; c) $30$ cm to $1.5$ m.
 **What you need:** the ratio of $a$ to $b$ is $a:b$; the measurements must be in the same unit.
 
 **Steps:**
-1. Change to the same unit if needed.
+1. Do the units match? If not, convert first.
 2. Write the ratio and simplify it.
 
 ::solution
