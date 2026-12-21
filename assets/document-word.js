@@ -458,8 +458,8 @@ async function footerAssets(info, firstId) {
   return { qr: qr && { ...qr, id: firstId + 1, alt: 'QR Lemonmath' } };
 }
 
-/* The Word footer, the same on every page. Bản nhẹ (21/12/2026): small grey text, the invitation, the link, the page
- * number and a QR code about 1 cm wide. */
+/* The Word footer, the same on every page. Bản nhẹ (21/12/2026): small grey text, a short thank-you, the invitation, the
+ * link, the page number and a QR code of 9 mm. */
 function footer(info, { qr }, code) {
   const vi = info.language === 'vi';
   const small = { font: 'Arial', size: 14, color: '777777' };
@@ -470,7 +470,7 @@ function footer(info, { qr }, code) {
   const widths = [contentWidth - 1474 - 700, 1474, 700];
   const p = (content, right = false) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>${right ? '<w:jc w:val="right"/>' : ''}<w:rPr><w:sz w:val="14"/></w:rPr></w:pPr>${content}</w:p>`;
   const cell = (content, index) => `<w:tc><w:tcPr><w:tcW w:w="${widths[index]}" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>${content}</w:tc>`;
-  const cells = [p(main) + (info.note ? p(run(info.note, small)) : ''), p(numbers, true) + (examCode ? p(examCode, true) : ''),
+  const cells = [(info.thanks ? p(run(info.thanks, small)) : '') + p(main) + (info.note ? p(run(info.note, small)) : ''), p(numbers, true) + (examCode ? p(examCode, true) : ''),
     p(qr ? link(picture(qr)) : '', true)];
   return `${xml}<w:ftr xmlns:w="${word}" xmlns:r="${officeRels}" xmlns:a="${drawing}" xmlns:wp="${wp}" xmlns:pic="${pic}"><w:tbl>
     <w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/><w:tblBorders><w:top w:val="single" w:sz="2" w:color="DDDDDD"/></w:tblBorders><w:tblLayout w:type="fixed"/><w:tblCellMar><w:top w:w="44" w:type="dxa"/><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>

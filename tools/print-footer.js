@@ -32,10 +32,11 @@ function qrPath(url) {
 function footerSvg(url, lang = 'vi') {
   const label = url.replace(/^https:\/\//, '').replace(/\/$/, '');
   const prompt = lang === 'vi' ? 'Quét mã để xem lời giải và tài liệu cùng chủ đề: ' : 'Scan for solutions and more on this topic: ';
+  const thanks = lang === 'vi' ? 'Cảm ơn bạn đã dùng Lemonmath. Rất mong nhận được góp ý của bạn.' : 'Thank you for using Lemonmath. Your feedback is always welcome.';
   const qr = qrPath(url);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="10mm" viewBox="0 0 188 10">` +
     `<path d="M0 .1H188" stroke="#ddd" stroke-width=".15"/><g font-family="Arial, sans-serif" font-size="2.3" fill="#777">` +
-    `<text x="0" y="4.2">${xml(prompt)}<tspan fill="#2f6b4a">${xml(label)}</tspan></text></g>` +
+    `<text x="0" y="3.9">${xml(thanks)}</text><text x="0" y="7.3">${xml(prompt)}<tspan fill="#2f6b4a">${xml(label)}</tspan></text></g>` +
     `<g transform="translate(179 .6) scale(${(9 / qr.size).toFixed(5)})"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/>` +
     `<path d="${qr.d}" fill="#333"/></g></svg>`;
 }
