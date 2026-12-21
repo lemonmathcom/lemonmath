@@ -13,7 +13,7 @@ minutes: 15
 
 A shop makes folding iron gates. Each cell of the gate has four iron bars, every bar $25$ cm long, joined by hinges. When the gate is pulled open, the cells lean over and change shape.
 
-The shape of a cell changes, but do the lengths of the bars change? What is the total length of the four bars of one cell? This lesson helps you find out.
+Imagine two bars turning at a hinge. The angle between them changes. Does either bar get longer or shorter? How can you find the total length of all four bars in one cell?
 
 ## Let's explore
 
@@ -29,9 +29,9 @@ grid
 polygon A B C D
 :::
 
-Look at the shape: $DC$ is also horizontal and $4$ squares long, like $AB$, so $AB\parallel DC$ and $AB=DC$. The sides $AD$ and $BC$ both go "$1$ square right, $2$ squares up", so they are parallel and equal in length.
+Count the squares along $DC$. It is horizontal and spans $4$ squares, just like $AB$, so $AB\parallel DC$ and $AB=DC$. Trace $AD$ and $BC$. Both go $1$ square right and $2$ squares up, so they are parallel and equal in length.
 
-The quadrilateral $ABCD$ has two pairs of parallel opposite sides. We call it a parallelogram.
+You have found two pairs of parallel opposite sides in $ABCD$. This makes it a parallelogram.
 
 :::definition Parallelogram
 A **parallelogram** is a quadrilateral with two pairs of parallel opposite sides.
@@ -173,12 +173,12 @@ So the four bars of one cell are $100$ cm long altogether.
 
 - A **parallelogram** is a quadrilateral with two pairs of parallel opposite sides; opposite sides are equal.
 - A **rhombus** is a quadrilateral with four equal sides; its opposite sides are parallel.
-- Rhombuses and rectangles are both parallelograms.
+- Rhombuses and rectangles are parallelograms because both pairs of opposite sides are parallel.
 - Perimeter of a parallelogram: $(a+b)\times2$. Perimeter of a rhombus: $a\times4$.
 
 ## Practice
 
-**A question to start with.** Which side is opposite the first side given?
+**A question to start with.** Which side lies across from the one whose length you know?
 
 :::exercise
 In the parallelogram $EFGH$, $EF=8$ cm and $FG=3$ cm. Find $GH$ and $HE$.
@@ -187,7 +187,7 @@ In the parallelogram $EFGH$, $EF=8$ cm and $FG=3$ cm. Find $GH$ and $HE$.
 **What you need:** in a parallelogram, opposite sides are equal.
 
 **Steps:**
-1. Which side is opposite to $EF$?
+1. Which side is opposite and equal in length to $EF$?
 2. Which side is opposite to $FG$?
 
 ::solution
@@ -210,7 +210,7 @@ The rhombus $ABCD$ has side $9$ cm. Find the perimeter of the rhombus $ABCD$.
 
 **Steps:**
 1. How long is each side in centimetres?
-2. Multiply the length of one side by $4$.
+2. Why multiply one side length by $4$?
 
 ::solution
 A rhombus has four equal sides, so its perimeter is the length of one side multiplied by $4$.
@@ -230,7 +230,7 @@ Is a rectangle a parallelogram? Why?
 **What you need:** a parallelogram is a quadrilateral with two pairs of parallel opposite sides.
 
 **Steps:**
-1. What are the two pairs of opposite sides of a rectangle like?
+1. Are both pairs of opposite sides of a rectangle parallel?
 2. Compare with the definition of a parallelogram.
 
 ::solution
@@ -253,7 +253,7 @@ Remember the lesson on parallel lines. On squared paper, draw a horizontal segme
 
 **Steps:**
 1. Are $AB$ and $DC$ both horizontal?
-2. Do $AD$ and $BC$ go the same way?
+2. Do $AD$ and $BC$ follow the same steps right and up?
 
 ::solution
 $DC$ is horizontal and $5$ squares long like $AB$, so $AB\parallel DC$. The sides $AD$ and $BC$ both go "$2$ squares right, $3$ squares up", so $AD\parallel BC$.
@@ -271,7 +271,7 @@ A garden is a parallelogram with adjacent sides $18$ m and $12$ m. A fence is bu
 
 **Steps:**
 1. What do we know? Adjacent sides $18$ m and $12$ m, gate $3$ m. What is asked? The length of the fence.
-2. Work out the perimeter of the garden.
+2. Find the full perimeter first.
 3. Subtract the gap for the gate.
 
 ::solution
@@ -296,7 +296,7 @@ A rhombus-shaped tile has side $20$ cm. A strip of trim goes round the edge of e
 
 **Steps:**
 1. Work out the perimeter of one tile.
-2. Do it for $5$ tiles, then change to metres.
+2. Multiply by $5$, then convert centimetres to metres.
 
 ::solution
 Solution
@@ -321,7 +321,7 @@ The rhombus $ABCD$ has $AB=6$ cm. The parallelogram $MNPQ$ has $MN=8$ cm and the
 **What you need:** perimeter of a rhombus $=a\times4$; half the perimeter of the parallelogram $=MN+NP$.
 
 **Steps:**
-1. Work out the perimeter of the rhombus $ABCD$.
+1. Which other shape has the same perimeter as rhombus $ABCD$?
 2. Find half the perimeter of the parallelogram, then subtract $MN$.
 
 ::solution
@@ -348,7 +348,7 @@ A parallelogram has perimeter $36$ cm, and its two adjacent sides differ by $4$ 
 **What you need:** half the perimeter is the sum of the two adjacent sides; this is a "sum and difference" problem.
 
 **Steps:**
-1. Find the sum of the two adjacent sides.
+1. Halve the perimeter to get the sum of two adjacent sides.
 2. Longer side $=$ (sum $+$ difference) $\div\,2$.
 3. Check by working out the perimeter.
 

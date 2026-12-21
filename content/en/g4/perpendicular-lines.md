@@ -13,15 +13,15 @@ minutes: 20
 
 The mini football pitch at a primary school is a rectangle $ABCD$, $30$ m long and $20$ m wide. The caretaker paints a halfway line joining the midpoint $M$ of the long side $AB$ to the midpoint $N$ of the long side $CD$.
 
-How does the halfway line meet the touchlines? Will the two long touchlines ever meet? This lesson helps you answer both questions.
+What angle does the halfway line make with each touchline? Imagine extending both touchlines in both directions. Would they ever meet?
 
 ## Perpendicular lines
 
 ### Let's explore
 
-Take a sheet of paper, fold it in half and press the crease. Fold again so that the first crease lies on top of itself, then press the second crease.
+Fold a sheet of paper in half and press the crease firmly. Fold again so the two parts of the first crease line up exactly. Press the new crease.
 
-Unfold the paper: the two creases cross at a point and make four angles. Put a set square into each angle: all four fit the corner of the set square, so all four are right angles.
+Open the paper. The two creases cross to form four angles. Try fitting the right angle of a set square into each one. Does it fit all four exactly?
 
 :::definition Perpendicular lines
 Two lines that cross and make four right angles are called **perpendicular lines**.
@@ -204,14 +204,14 @@ So the halfway line is $20$ m long, and each half has perimeter $70$ m.
 ## Summary
 
 - Two lines that cross and make one right angle are **perpendicular**, written $AB\perp CD$. Then all four angles are right angles.
-- Use a set square to check and to draw perpendicular lines; do not decide by eye.
+- Use the right angle of a set square to draw or check perpendicular lines.
 - **Parallel** lines never meet, written $AB\parallel CD$.
-- Two lines that are both perpendicular to a third line are parallel.
+- Two distinct lines perpendicular to the same line in a plane are parallel.
 - A rectangle has four pairs of perpendicular sides and two pairs of parallel opposite sides.
 
 ## Practice
 
-**A question to start with.** What angle do neighbouring sides of a rectangle make?
+**A question to start with.** How does a set square fit into each corner of a rectangle?
 
 :::exercise
 Rectangle $MNPQ$ is given. Name the pairs of perpendicular sides.
@@ -221,7 +221,7 @@ Rectangle $MNPQ$ is given. Name the pairs of perpendicular sides.
 
 **Steps:**
 1. Find the right angles of the shape: at $M$, $N$, $P$ and $Q$.
-2. Each right angle gives one pair of perpendicular sides.
+2. Name the two sides that form each right angle.
 
 ::solution
 The rectangle $MNPQ$ has four right angles at the vertices $M$, $N$, $P$, $Q$.
@@ -245,7 +245,7 @@ Rectangle $EFGH$ is given. Name the pairs of parallel sides.
 
 **Steps:**
 1. Write the four sides in order: $EF$, $FG$, $GH$, $HE$.
-2. Match each side with the side opposite to it.
+2. Pair each side with the one directly across from it.
 
 ::solution
 The opposite sides of the rectangle $EFGH$ are parallel.
@@ -267,7 +267,7 @@ Draw a line $d$ and mark a point $O$ on $d$. Use a set square to draw the line $
 
 **Steps:**
 1. Place one short side along $d$, with the right-angle corner at $O$.
-2. Draw along the other short side.
+2. Draw along the other short edge of the set square.
 
 ::solution
 We draw the line $m$ through $O$ perpendicular to $d$ as follows.
@@ -290,7 +290,7 @@ Given a line $d$ and a point $E$ not on $d$, use a set square to draw the line t
 
 **Steps:**
 1. Draw through $E$ the line $EH$ perpendicular to $d$ ($H$ on $d$).
-2. Draw through $E$ the line $n$ perpendicular to $EH$.
+2. Through $E$, draw $n$ at right angles to $EH$.
 
 ::solution
 We draw the line through $E$ parallel to $d$ in two steps.
@@ -315,7 +315,7 @@ A garden is a rectangle $ABCD$ with $AB=12$ m and $AD=8$ m. The point $M$ lies o
 
 **Steps:**
 1. What do we know? $AM=5$ m, $AD=8$ m. What is asked? $MN$ and the perimeter of $AMND$.
-2. Which side is opposite to $MN$?
+2. Which side is opposite and equal in length to $MN$?
 3. Work out the perimeter and write the unit.
 
 ::solution
@@ -339,7 +339,7 @@ Suppose that on a map of a neighbourhood, Hoa Sen Street and Hoa Mai Street are 
 **What you need:** two lines that are both perpendicular to a third line are parallel.
 
 **Steps:**
-1. What do we know? Which street are both streets perpendicular to?
+1. On the map, which street is perpendicular to both roads?
 2. Use the rule for recognising parallel lines.
 
 ::solution
@@ -361,7 +361,7 @@ Remember the lesson on acute and obtuse angles. Lines $AB$ and $CD$ cross at $O$
 **What you need:** an acute angle is less than $90^\circ$; angles on a straight line add up to $180^\circ$.
 
 **Steps:**
-1. If two lines are perpendicular, which angle equals $90^\circ$?
+1. Can an acute angle measure $90^\circ$?
 2. $\angle AOC+\angle AOD=180^\circ$; compare $\angle AOD$ with $90^\circ$.
 
 ::solution
@@ -380,7 +380,7 @@ A picture frame is a rectangle $24$ cm long and $18$ cm wide. A carpenter adds a
 
 **Steps:**
 1. What do we know? Length $24$ cm, width $18$ cm. What is asked? The length of the bar and the perimeter of a smaller frame.
-2. What is the length of a smaller frame?
+2. How long is half of the original long side?
 3. Work out the perimeter and write the unit.
 
 ::solution
@@ -407,7 +407,7 @@ A rectangular piece of card $ABCD$ has $AB=9$ cm and $BC=5$ cm. It is cut along 
 **What you need:** both rectangles have the same width; if the perimeters are equal, the lengths are equal.
 
 **Steps:**
-1. Which side of both rectangles equals $5$ cm?
+1. Which side of each rectangle measures $5$ cm?
 2. What is the sum of the two lengths $AM$ and $MB$? If they are equal, how long is each?
 3. Check: the two perimeters add up to the perimeter of the card plus two times $MN$.
 
