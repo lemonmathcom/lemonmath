@@ -1,0 +1,41 @@
+name: Chụp ảnh lời cảm ơn
+
+# Builds the site from a branch whose name starts with thu-loi-cam-on/ and takes screenshots of the places that carry a
+# line of thanks (tools/test/thanks-shots.py). Never deploys. Screenshots go to the branch anh-thu-loi-cam-on.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['thu-loi-cam-on/**']
+
+permissions:
+  contents: write   # only to keep the screenshots on the branch anh-thu-loi-cam-on
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install
+        run: |
+          npm ci
+          pip install --quiet playwright
+      - name: Build the site
+        run: OUT_DIR=/tmp/lm-dist npm run build
+      - name: Screenshots
+        run: |
+          nohup python3 -m http.server 8125 --directory /tmp/lm-dist > /tmp/http.log 2>&1 &
+          sleep 2
+          CHROME=$(command -v google-chrome) python3 tools/test/thanks-shots.py http://localhost:8125 /tmp/anh
+      - name: Keep the screenshots on the branch anh-thu-loi-cam-on
+        if: always()
+        run: |
+          [ -d /tmp/anh ] || exit 0
+          cd /tmp/anh
+          git init -q -b anh-thu-loi-cam-on && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -q -m "Ảnh lời cảm ơn (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" anh-thu-loi-cam-on
