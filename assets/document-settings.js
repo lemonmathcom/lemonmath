@@ -291,9 +291,8 @@
       url: link, logo, language,
       label: link.replace(/^https:\/\//, '').replace(/\/$/, ''),
       // bản nhẹ (20/12/2026, chủ dự án: "cách gắn nào tinh tế, thoải mái mà người tải về không thấy phiền"): an invitation
-      prompt: vietnamese ? 'Quét mã để xem lời giải và tài liệu cùng chủ đề: ' : 'Scan for solutions and more on this topic: ',
-      // 21/12/2026, chủ dự án: "cần có ý cảm ơn trân thành người dùng … ở cuối tài liệu" — "gọn nhẹ, tối giản"
-      thanks: vietnamese ? 'Cảm ơn bạn đã dùng Lemonmath. Rất mong nhận được góp ý của bạn.' : 'Thank you for using Lemonmath. Your feedback is always welcome.',
+      // 21/12/2026 tối, chủ dự án: "bỏ nội dung cảm ơn, hãy đơn giản gọn nhẹ nhất có thể mục chân trang"
+      prompt: vietnamese ? 'Lời giải và tài liệu cùng chủ đề: ' : 'Solutions and more on this topic: ',
       note: credit.trim() ? fitFooterNote(`${vietnamese ? 'Nguồn' : 'Source'}: ${credit.trim()}`, 132) :
         vietnamese ? '' : 'Learn maths with curiosity and enthusiasm'
     };
@@ -353,7 +352,7 @@
     const foot = document.createElement('div');
     foot.className = 'lm-doc-footer' + (mini ? ' lm-doc-footer-mini' : '');
     foot.innerHTML = mini ? '<img class="lm-doc-footer-logo" alt=""><div class="lm-doc-footer-copy"></div><div class="lm-doc-footer-page"></div>' :
-      '<div class="lm-doc-footer-copy"><div class="lm-doc-footer-thanks"></div><div class="lm-doc-footer-main"><span></span><a></a></div><div class="lm-doc-footer-note"></div></div><div class="lm-doc-footer-page"></div><a class="lm-doc-footer-qr"><img alt="QR Lemonmath"></a>';
+      '<div class="lm-doc-footer-copy"><div class="lm-doc-footer-main"><span></span><a></a></div><div class="lm-doc-footer-note"></div></div><div class="lm-doc-footer-page"></div><a class="lm-doc-footer-qr"><img alt="QR Lemonmath"></a>';
     if (width < 150) foot.classList.add('lm-doc-footer-narrow');
     if (code) {
       const line = document.createElement('div');
@@ -364,7 +363,6 @@
       const image = foot.querySelector('img');
       return { foot, ready: footerLogo().then((png) => { image.src = png; return image.decode(); }).catch(() => {}) };
     }
-    foot.querySelector('.lm-doc-footer-thanks').textContent = info.thanks || '';
     foot.querySelector('span').textContent = info.prompt;
     const [link, qr] = foot.querySelectorAll('a');
     link.href = qr.href = info.url;

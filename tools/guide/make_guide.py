@@ -303,7 +303,7 @@ def story(lang):
 def build(lang, outfile):
     first, second, word = FOOT[lang]
     link = PAGE[lang]
-    prompt = 'Quét mã để xem lời giải và tài liệu cùng chủ đề: ' if lang == 'vi' else 'Scan for solutions and more on this topic: '
+    prompt = 'Lời giải và tài liệu cùng chủ đề: ' if lang == 'vi' else 'Solutions and more on this topic: '
 
     def footer(canvas, doc):
         canvas.saveState()

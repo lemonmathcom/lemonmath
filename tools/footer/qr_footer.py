@@ -30,10 +30,8 @@ FONTS = ['/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', '/usr/share/fonts/tr
 FONTS_BOLD = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/truetype/freefont/FreeSansBold.ttf',
               '/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf', r'C:\Windows\Fonts\arialbd.ttf']
 TEXT = {
-    'vi': {'prompt': 'Quét mã để xem lời giải và tài liệu cùng chủ đề:', 'page': 'Trang', 'source': 'Nguồn',
-           'thanks': 'Cảm ơn bạn đã dùng Lemonmath. Rất mong nhận được góp ý của bạn.'},
-    'en': {'prompt': 'Scan for solutions and more on this topic:', 'page': 'Page', 'source': 'Source',
-           'thanks': 'Thank you for using Lemonmath. Your feedback is always welcome.'},
+    'vi': {'prompt': 'Lời giải và tài liệu cùng chủ đề:', 'page': 'Trang', 'source': 'Nguồn'},
+    'en': {'prompt': 'Solutions and more on this topic:', 'page': 'Page', 'source': 'Source'},
 }
 GREEN, GREY, INK = (0.18, 0.42, 0.29), (0.33, 0.33, 0.33), (0.13, 0.13, 0.14)
 BAND = 30          # room the QR footer needs at the foot of a page (≈ 10.5 mm; 21/12/2026: as compact as it reads)
@@ -41,7 +39,7 @@ BAND_MINI = 19     # room the small lemon logo needs on the other pages (≈ 6.5
 LOGO = 14          # lemon logo side in points (≈ 5 mm)
 QR = 25            # QR code side in points (≈ 9 mm)
 LIGHT = (0.47, 0.47, 0.47)
-MARK = 'lemonmath.com chan-trang-qr 5'   # PDF producer of a stamped file (keywords: its link)
+MARK = 'lemonmath.com chan-trang-qr 6'   # PDF producer of a stamped file (keywords: its link)
 
 
 def first_font(paths):
@@ -172,7 +170,7 @@ def fit(font, text, size, width):
 
 def draw_footer(page, url, png, n, total, lang, source, fonts, full):
     """Bản nhẹ (21/12/2026). full (the last page): a hairline, small grey text, the link and a QR code about 1 cm wide;
-    (with a short thank-you on top, 21/12/2026); every other page: only the small yellow lemon logo in the corner (and, beside it in small grey, the source or the note
+    (one short line, 21/12/2026: "đơn giản gọn nhẹ nhất có thể"); every other page: only the small yellow lemon logo in the corner (and, beside it in small grey, the source or the note
     that stood on the old footer, such as a school's name or "Đề ôn tập do Lemonmath biên soạn, không phải đề chính thức")."""
     import pymupdf
     t = TEXT[lang]
@@ -193,20 +191,19 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full):
     page.insert_image(qr, stream=png)
     text_right = qr.x0 - 6
     tw = pymupdf.TextWriter(page.rect)
-    tw.append((left, top + 8), fit(regular, t['thanks'], 6.5, text_right - left), font=regular, fontsize=6.5)
     prompt = t['prompt'] + ' '
     pw = regular.text_length(prompt, fontsize=6.5)
-    tw.append((left, top + 16), fit(regular, prompt, 6.5, text_right - left), font=regular, fontsize=6.5)
+    tw.append((left, top + 11), fit(regular, prompt, 6.5, text_right - left), font=regular, fontsize=6.5)
     room = text_right - left - pw
     size = min(6.5, 6.5 * room / max(1, regular.text_length(label_of(url), fontsize=6.5)))
     if source and size >= 5:
-        tw.append((left, top + 23.5), fit(regular, source, 6, text_right - left), font=regular, fontsize=6)
+        tw.append((left, top + 20), fit(regular, source, 6, text_right - left), font=regular, fontsize=6)
     tw.write_text(page, color=LIGHT)
     tw = pymupdf.TextWriter(page.rect)
     if size >= 5:                                     # the link on the same line, after the invitation
-        tw.append((left + pw, top + 16), label_of(url), font=regular, fontsize=size)
+        tw.append((left + pw, top + 11), label_of(url), font=regular, fontsize=size)
     else:
-        tw.append((left, top + 23.5), fit(regular, label_of(url), 6.5, text_right - left), font=regular, fontsize=6.5)
+        tw.append((left, top + 20), fit(regular, label_of(url), 6.5, text_right - left), font=regular, fontsize=6.5)
     tw.write_text(page, color=GREEN)
     page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, top + 2, right, h - 2), 'uri': url})
 
@@ -433,9 +430,6 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         a.width, b.width = width - qr_w, qr_w
         p = a.paragraphs[0]
         p.paragraph_format.space_before = Pt(3)
-        p.paragraph_format.space_after = Pt(0)
-        run(p, t['thanks'], 6.5, color=(0x77, 0x77, 0x77))
-        p = a.add_paragraph()
         p.paragraph_format.space_after = Pt(0)
         run(p, t['prompt'] + ' ', 6.5, color=(0x77, 0x77, 0x77))
         hyperlink(p, d.part if body else hf.part, label_of(url))

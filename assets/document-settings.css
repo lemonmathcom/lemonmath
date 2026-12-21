@@ -33,8 +33,7 @@ html:not(.js) .lm-doc-footer-toggle { display: none; }   /* the build draws it; 
 .lm-doc-footer-narrow { grid-template-columns: minmax(0, 1fr) 19mm 9mm; }
 .lm-doc-footer-narrow.lm-doc-footer-mini { grid-template-columns: 5mm minmax(0, 1fr) 22mm; }
 .lm-doc-footer-copy { min-width: 0; }
-.lm-doc-footer-thanks, .lm-doc-footer-main, .lm-doc-footer-note { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.lm-doc-footer-thanks:empty { display: none; }
+.lm-doc-footer-main, .lm-doc-footer-note { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lm-doc-footer a { color: #2f6b4a; text-decoration: none; }
 .lm-doc-footer-note { margin-top: .2mm; }
 .lm-doc-footer-page { text-align: right; white-space: nowrap; }
