@@ -10,15 +10,15 @@ minutes: 15
 - Giải bài toán có lời văn về thể tích, và tìm một kích thước khi biết thể tích.
 :::
 
-Mai có một chiếc hộp hình hộp chữ nhật dài $4$ cm, rộng $3$ cm, cao $2$ cm. Mai muốn xếp đầy hộp bằng các khối lập phương nhỏ, mỗi khối có cạnh $1$ cm. Hỏi Mai cần bao nhiêu khối?
+Mai có một chiếc hộp hình hộp chữ nhật dài $4$ cm, rộng $3$ cm và cao $2$ cm. Để xếp vừa kín hộp, Mai cần bao nhiêu khối lập phương nhỏ cạnh $1$ cm?
 
-Em có thể xếp thử rồi đếm từng khối, và cách đó vẫn cho đáp số đúng. Nhưng nếu chiếc hộp to hơn nhiều thì sao? Đếm từng khối sẽ rất lâu. Có một cách để biết số khối mà không cần xếp: chỉ cần nhìn ba kích thước của hộp. Ta cùng tìm cách đó.
+Em có thể xếp thử rồi đếm từng khối. Nhưng nếu hộp lớn hơn nhiều, đếm như thế sẽ mất khá lâu. Em thử nghĩ xem, chỉ biết chiều dài, chiều rộng và chiều cao của hộp thì có tìm được số khối không?
 
 ## Cùng khám phá
 
-Ta cần một đơn vị để đo chỗ mà hộp chứa. Mỗi khối nhỏ cạnh $1$ cm có thể tích $1$ cm³. Hộp xếp đầy được bao nhiêu khối thì thể tích là bấy nhiêu cm³. Vậy số khối xếp đầy hộp chính là thể tích của hộp, tính bằng cm³.
+Để đo phần không gian bên trong hộp, em dùng những khối lập phương cạnh $1$ cm. Mỗi khối có thể tích $1$ cm³. Vậy nếu em xếp vừa kín hộp thì số khối đếm được cho biết thể tích của hộp tính bằng cm³.
 
-Mai xếp hộp theo từng lớp, từ dưới lên:
+Em hãy xem Mai xếp từng lớp từ đáy hộp lên nhé.
 
 - Lớp dưới cùng trải kín đáy hộp: $4$ khối theo chiều dài và $3$ hàng theo chiều rộng. Lớp này có $4\times3=12$ khối.
 - Hộp cao $2$ cm, nên xếp được $2$ lớp giống hệt lớp này.
@@ -65,7 +65,7 @@ Vì sao công thức đúng? Lớp dưới cùng có $a\times b$ khối, và đ�
 
 ## Ví dụ
 
-Ta bắt đầu với trường hợp dễ nhất: hình hộp có ba kích thước cùng đơn vị, chỉ việc nhân ba số với nhau.
+Trước tiên, em thử tính khi cả ba kích thước đều cùng đơn vị. Lúc này, em chỉ cần nhân ba số với nhau.
 
 :::example Tính thể tích hình hộp chữ nhật dài $6$ cm, rộng $4$ cm, cao $5$ cm
 **Lời giải.** Ba kích thước cùng đơn vị cm, nên em nhân ba số với nhau:
@@ -73,7 +73,7 @@ $$V=6\times4\times5=120\ (\text{cm}^3).$$
 Vậy thể tích hình hộp là $120$ cm³.
 :::
 
-Công thức không chỉ dùng cho những chiếc hộp. Căn phòng em đang học cũng là một hình hộp chữ nhật, và ta thử tính xem trong phòng có bao nhiêu không khí.
+Nếu coi phòng học là một hình hộp chữ nhật, em có thể dùng công thức vừa học để tính thể tích không khí trong phòng.
 
 :::example Thể tích lớp học
 Một phòng học hình hộp chữ nhật dài $8$ m, rộng $6$ m, cao $3$ m. Hỏi thể tích không khí trong phòng là bao nhiêu mét khối?
@@ -83,7 +83,7 @@ $$V=8\times6\times3=144\ (\text{m}^3).$$
 Vậy thể tích không khí trong phòng là $144$ m³.
 :::
 
-Có khi đề bài cho kích thước bằng hai đơn vị khác nhau, và đây là chỗ nhiều bạn hay nhầm. Nhân ngay thì sẽ sai, vì ba số phải cùng đơn vị. Em đổi về cùng một đơn vị trước, rồi mới tính.
+Trước khi nhân, em hãy nhìn lại đơn vị của từng kích thước. Nếu đề bài dùng hai đơn vị khác nhau, em cần đổi cả ba kích thước về cùng một đơn vị rồi mới tính.
 
 :::example Hộp có hai đơn vị
 Một hộp hình hộp chữ nhật dài $2$ dm, rộng $15$ cm, cao $10$ cm. Tính thể tích hộp theo cm³.
@@ -93,7 +93,7 @@ $$V=20\times15\times10=3000\ (\text{cm}^3).$$
 Vậy thể tích hộp là $3000$ cm³.
 :::
 
-Cuối cùng, ta thử đi ngược lại. Nếu biết thể tích và hai kích thước, em tìm được kích thước còn lại không? Được, nhờ cách nhớ thể tích bằng diện tích đáy nhân chiều cao.
+Giờ em thử làm ngược lại nhé. Nếu biết thể tích và hai kích thước, em tìm kích thước còn lại thế nào? Hãy nhớ rằng thể tích bằng diện tích đáy nhân với chiều cao.
 
 :::example Tìm chiều cao
 Một hình hộp chữ nhật có thể tích $90$ cm³, chiều dài $6$ cm, chiều rộng $5$ cm. Tính chiều cao.
@@ -131,14 +131,14 @@ Vậy chiều cao hình hộp là $3$ cm.
 ## Tóm tắt
 
 - Thể tích hình hộp chữ nhật: $V=a\times b\times c$ (dài × rộng × cao).
-- Ba kích thước phải cùng đơn vị. Nếu khác đơn vị, em đổi trước khi tính.
+- Trước khi nhân, em kiểm tra xem cả ba kích thước đã cùng đơn vị chưa.
 - Đơn vị thể tích là cm³, dm³, m³.
 - Thể tích bằng diện tích đáy nhân chiều cao, nên chiều cao bằng thể tích chia cho diện tích đáy.
 Quay lại câu hỏi của Mai: chỉ cần nhân ba kích thước của hộp là biết ngay số khối, không phải xếp từng khối nữa. Em nhớ một điều thôi: ba kích thước phải cùng đơn vị rồi mới nhân. Em làm vài bài luyện tập để quen tay nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Diện tích đáy cần nhân với kích thước nào để được thể tích?
+**Gợi ý cho bài đầu.** Biết diện tích đáy rồi, em cần nhân với kích thước nào nữa?
 
 :::exercise
 Tính thể tích hình hộp chữ nhật dài $7$ cm, rộng $3$ cm, cao $4$ cm.

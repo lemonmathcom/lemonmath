@@ -10,13 +10,13 @@ minutes: 15
 - Giải bài toán thực tế: dán giấy, sơn hộp.
 :::
 
-Hộp quà hình lập phương cạnh $10$ cm cần được bọc kín bằng giấy màu. Cần bao nhiêu xăng-ti-mét vuông giấy?
+Nam có một hộp quà hình lập phương cạnh $10$ cm. Để bọc kín hộp, Nam cần bao nhiêu xăng-ti-mét vuông giấy màu?
 
-Em không cần đo từng mặt một. Hình lập phương có điều gì đặc biệt mà chỉ vài phép nhân là đủ? Ta cùng tìm câu trả lời.
+Em có cần đo từng mặt hộp không? Hãy nhìn các mặt của hình lập phương và tìm xem chúng có gì giống nhau.
 
 ## Cùng khám phá
 
-Thử tưởng tượng Nam cắt hộp dọc theo một số cạnh rồi trải phẳng ra. Em sẽ được $6$ hình vuông bằng nhau, mỗi hình vuông có cạnh $10$ cm.
+Nếu Nam cắt dọc theo vài cạnh của hộp rồi trải phẳng ra, em sẽ thấy $6$ hình vuông bằng nhau, mỗi hình có cạnh $10$ cm.
 
 :::diagram Hình khai triển của hộp quà: 4 mặt bên và 2 mặt đáy
 alt: Hình khai triển gồm 6 hình vuông bằng nhau: một hàng 4 hình vuông là các mặt bên, hai hình vuông còn lại là hai mặt đáy, nằm trên và dưới hình vuông thứ hai
@@ -124,7 +124,7 @@ Vậy diện tích cần sơn là $45\ \text{dm}^2$.
 **Kiểm tra.** Diện tích toàn phần là $9\times6=54\ (\text{dm}^2)$. Bớt mặt nắp $9\ \text{dm}^2$ thì còn $54-9=45\ (\text{dm}^2)$. Kết quả khớp.
 :::
 
-Bây giờ ta làm ngược lại: biết diện tích, tìm cạnh.
+Nếu biết diện tích, em có thể tìm độ dài cạnh bằng cách nào?
 
 :::example Tìm cạnh
 Diện tích toàn phần của một hình lập phương là $96\ \text{cm}^2$. Tính độ dài cạnh.
@@ -165,13 +165,13 @@ Nếu đề cho diện tích xung quanh, em chia cho $4$ (không phải $6$) đ�
 - Diện tích xung quanh ($4$ mặt bên): $S_{\text{xq}}=a\times a\times4$.
 - Diện tích toàn phần (cả $6$ mặt): $S_{\text{tp}}=a\times a\times6$.
 - Vật không nắp chỉ có $5$ mặt: lấy diện tích một mặt nhân với $5$.
-- Biết diện tích, tìm cạnh: chia để được diện tích một mặt, rồi tìm số nhân với chính nó.
+- Muốn tìm cạnh, em chia diện tích đã biết cho số mặt tương ứng, rồi tìm số nhân với chính nó được diện tích một mặt.
 - Diện tích luôn ghi kèm đơn vị vuông, ví dụ $\text{cm}^2$.
 Câu hỏi đầu bài là Nam cần bao nhiêu giấy để bọc kín hộp: đó là diện tích toàn phần, bằng diện tích một mặt nhân với số mặt. Em nhớ đếm đúng số mặt cần tính, rồi luyện thêm vài bài cho quen tay.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Diện tích xung quanh gồm những mặt nào?
+**Gợi ý cho bài đầu.** Khi bọc quanh hộp, em có cần tính mặt trên và mặt dưới không?
 
 :::exercise
 Tính diện tích xung quanh của hình lập phương có cạnh $4$ cm.

@@ -11,13 +11,13 @@ minutes: 20
 - Giải bài toán thực tế có hình khai triển.
 :::
 
-Lan muốn làm một chiếc hộp quà hình lập phương có cạnh $6$ cm từ một tấm bìa phẳng. Lan cần cắt tấm bìa thành những hình nào, và cần ít nhất bao nhiêu xăng-ti-mét vuông bìa (chưa tính phần mép dán)?
+Lan muốn tự tay làm một chiếc hộp quà hình lập phương cạnh $6$ cm từ một tấm bìa phẳng. Em thử nghĩ xem Lan cần cắt những hình nào và cần ít nhất bao nhiêu xăng-ti-mét vuông bìa (chưa tính mép dán)?
 
-Để làm một hình khối từ bìa phẳng, em phải biết hình khai triển của nó. Bài này dạy em điều đó.
+Muốn biết nên cắt bìa thế nào, em hãy hình dung chiếc hộp khi trải phẳng ra.
 
 ## Cùng khám phá
 
-Em hãy tưởng tượng cắt dọc theo một số cạnh của chiếc hộp rồi trải phẳng ra. Hình phẳng thu được là **hình khai triển** của hình hộp. Hình lập phương có $6$ mặt, mỗi mặt là một hình vuông. Đây là một hình khai triển của hình lập phương: bốn hình vuông xếp thành hàng ngang, một hình vuông ở trên và một hình vuông ở dưới hình vuông thứ hai.
+Em hãy tưởng tượng mình cắt dọc theo một số cạnh của hộp rồi trải các mặt ra trên bàn. Hình phẳng em thấy là một **hình khai triển** của hộp. Hình lập phương có $6$ mặt vuông bằng nhau. Em hãy nhìn hình dưới đây. Có bốn hình vuông xếp thành một hàng ngang. Hình vuông thứ hai có thêm một hình vuông ở trên và một ở dưới.
 
 :::diagram Một hình khai triển của hình lập phương
 alt: Sáu hình vuông bằng nhau xếp thành hình chữ thập: bốn hình vuông thành hàng ngang, một hình vuông ở trên và một hình vuông ở dưới hình vuông thứ hai
@@ -51,7 +51,7 @@ Gập sáu hình vuông này theo các cạnh chung thì được một hình l�
 - **Hình trụ:** gồm $2$ hình tròn bằng nhau (hai đáy) và $1$ hình chữ nhật (mặt xung quanh). Chiều dài của hình chữ nhật bằng chu vi đáy, chiều rộng bằng chiều cao của hình trụ.
 :::
 
-Vì sao chiều dài hình chữ nhật bằng chu vi đáy? Khi cuốn hình chữ nhật thành một cái ống, mép dài cuộn tròn lại, hai đầu của nó gặp nhau, và nó chạy đúng một vòng quanh đáy, nên chiều dài đúng bằng chu vi hình tròn đáy. Chiều rộng trở thành chiều cao của ống.
+Vì sao chiều dài hình chữ nhật lại bằng chu vi đáy? Em thử cuộn tờ giấy hình chữ nhật thành một cái ống sao cho hai cạnh ngắn vừa khít nhau. Lúc ấy, mỗi cạnh dài chạy đúng một vòng quanh đáy, còn chiều rộng tờ giấy chính là chiều cao của ống.
 
 :::diagram Hình khai triển của hình trụ
 alt: Một hình chữ nhật dài nằm ngang, phía trên và phía dưới mỗi nơi có một hình tròn tiếp xúc với hình chữ nhật
@@ -73,7 +73,7 @@ label 4.6,-1 "đáy"
 
 ## Ví dụ
 
-Ta bắt đầu với câu hỏi ở đầu bài, và làm theo bốn bước.
+Cùng quay lại hộp quà của Lan và giải theo bốn bước nhé.
 
 :::example Hộp quà hình lập phương
 Lan muốn làm một chiếc hộp quà hình lập phương cạnh $6$ cm. Hỏi cần ít nhất bao nhiêu xăng-ti-mét vuông bìa (chưa tính phần mép dán)?
@@ -170,11 +170,11 @@ Vậy hình A là hình khai triển của hình lập phương, hình B thì kh
 - Hình lập phương: $6$ hình vuông bằng nhau; hình hộp chữ nhật: $6$ hình chữ nhật, $3$ cặp bằng nhau.
 - Hình trụ: $2$ hình tròn đáy bằng nhau và $1$ hình chữ nhật có chiều dài bằng chu vi đáy, chiều rộng bằng chiều cao.
 - Diện tích hình khai triển bằng tổng diện tích các mặt.
-- Không phải cách xếp $6$ hình vuông nào cũng gập được thành hình lập phương.
+- Có những cách xếp $6$ hình vuông mà khi gập lại, các mặt sẽ chồng lên nhau.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi trải phẳng hình lập phương, em được mấy mặt vuông?
+**Gợi ý cho bài đầu.** Khi trải phẳng chiếc hộp hình lập phương, em đếm được mấy mặt vuông?
 
 :::exercise
 Hình lập phương có cạnh $4$ cm. Hình khai triển của nó gồm mấy hình vuông? Diện tích mỗi hình vuông là bao nhiêu? Tính diện tích của cả hình khai triển.

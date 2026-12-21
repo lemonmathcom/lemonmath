@@ -10,7 +10,7 @@ minutes: 15
 - Chọn đúng những mặt cần tính trong một tình huống thực tế.
 :::
 
-Hộp quà hình hộp chữ nhật dài $8$ cm, rộng $5$ cm, cao $4$ cm. Cần bao nhiêu xăng-ti-mét vuông giấy để dán bốn mặt bên và bọc kín cả hộp?
+Minh có một hộp quà hình hộp chữ nhật dài $8$ cm, rộng $5$ cm và cao $4$ cm. Dán bốn mặt bên cần bao nhiêu xăng-ti-mét vuông giấy? Nếu bọc kín cả hộp thì sao?
 
 ## Cùng khám phá
 
@@ -44,7 +44,7 @@ label -0.45,1.5 "4 cm"
 Bốn mặt bên gồm hai hình chữ nhật $8\ \text{cm}\times4\ \text{cm}$ và hai hình chữ nhật $5\ \text{cm}\times4\ \text{cm}$. Em cộng diện tích của chúng lại:
 $$2\times(8\times4)+2\times(5\times4)=104\ \text{cm}^2.$$
 
-Còn một cách nhìn khác, nhanh hơn. Chu vi mặt đáy là $(8+5)\times2=26$ cm. Trải bốn mặt bên thành một dải rộng $4$ cm, dải ấy dài bằng chu vi đáy, nên diện tích cũng là $26\times4=104\ \text{cm}^2$.
+Em còn có thể tính nhanh hơn. Chu vi đáy là $(8+5)\times2=26$ cm. Trải bốn mặt bên ra, em được một dải rộng $4$ cm. Dải này ôm vừa một vòng quanh đáy nên dài bằng chu vi đáy. Diện tích dải là $26\times4=104\ \text{cm}^2$.
 
 Hai mặt đáy có tổng diện tích $2\times8\times5=80\ \text{cm}^2$. Cộng thêm vào bốn mặt bên, diện tích cả sáu mặt là $104+80=184\ \text{cm}^2$. Đó là câu trả lời cho việc bọc kín cả hộp.
 
@@ -59,7 +59,7 @@ Vì sao quy tắc đúng? Dải bốn mặt bên dài bằng chu vi đáy và r�
 
 ## Ví dụ
 
-Ta bắt đầu với bốn mặt bên: chỉ cần chu vi đáy và chiều cao.
+Để tính diện tích bốn mặt bên, em cần biết chu vi đáy và chiều cao.
 
 :::example Tính diện tích xung quanh
 Tính diện tích xung quanh của hình hộp dài $12$ cm, rộng $7$ cm, cao $5$ cm.
@@ -69,7 +69,7 @@ $$ (12+7)\times2\times5=190\ \text{cm}^2.$$
 Vậy kết quả là $190\ \text{cm}^2$.
 :::
 
-Bây giờ ta tính cả sáu mặt, tức là cộng thêm hai đáy.
+Muốn bọc kín cả hộp, em cộng thêm diện tích hai mặt đáy.
 
 :::example Tính diện tích toàn phần
 Tính diện tích toàn phần của hình hộp dài $9$ dm, rộng $4$ dm, cao $6$ dm.
@@ -126,12 +126,12 @@ Vậy kết quả là $8\,400\ \text{cm}^2$.
 - Diện tích xung quanh là tổng diện tích bốn mặt bên.
 - Diện tích xung quanh $=$ chu vi mặt đáy $\times$ chiều cao.
 - Diện tích toàn phần $=$ diện tích xung quanh $+$ diện tích hai mặt đáy.
-- Dùng cùng một đơn vị, ghi đơn vị vuông và chỉ tính các mặt đề bài nêu.
+- Đổi các độ dài về cùng đơn vị, chỉ tính những mặt đề bài yêu cầu và ghi kết quả bằng đơn vị vuông.
 Câu hỏi đầu bài hỏi Minh cần bao nhiêu giấy cho mỗi việc: dán bốn mặt bên thì tính diện tích xung quanh, bọc kín cả hộp thì tính diện tích toàn phần. Em nhớ xem đề cần những mặt nào, rồi luyện thêm vài bài cho quen tay.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trải các mặt bên thành một dải, chiều dài dải bằng chu vi của hình nào?
+**Gợi ý cho bài đầu.** Dải bốn mặt bên ôm vừa một vòng quanh mặt nào của hộp?
 
 :::exercise
 Hình hộp dài $11$ cm, rộng $4$ cm, cao $6$ cm. Tính diện tích xung quanh.

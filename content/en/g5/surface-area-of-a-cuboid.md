@@ -10,7 +10,7 @@ minutes: 15
 - Choose the correct faces to include in a real-life problem.
 :::
 
-A cuboid gift box is $8$ cm long, $5$ cm wide, and $4$ cm high. Minh wants to cover its four side faces and then wrap the whole closed box. How much paper does each task need?
+Minh has a cuboid gift box $8$ cm long, $5$ cm wide and $4$ cm high. How much paper would cover just the four side faces? How much would wrap the whole box?
 
 ## Let's explore
 
@@ -44,7 +44,7 @@ label -0.45,1.5 "4 cm"
 The four side faces are two rectangles measuring $8$ cm by $4$ cm and two measuring $5$ cm by $4$ cm. Add their areas:
 $$2\times(8\times4)+2\times(5\times4)=104\ \text{cm}^2.$$
 
-There is also a quicker way to see it. The base perimeter is $(8+5)\times2=26$ cm. Open the four side faces into one strip $4$ cm wide; the strip is as long as the base perimeter, so its area is also $26\times4=104\ \text{cm}^2$.
+Here’s a quicker way. The perimeter of the base is $(8+5)\times2=26$ cm. Unfold the four side faces into a strip $4$ cm wide. It wraps exactly once around the base, so its length equals the base perimeter. Its area is $26\times4=104\ \text{cm}^2$.
 
 The two bases have total area $2\times8\times5=80\ \text{cm}^2$. Add them to the four side faces, and the area of all six faces is $104+80=184\ \text{cm}^2$. That answers the job of wrapping the whole box.
 
@@ -59,7 +59,7 @@ Why does this rule work? The side strip's length equals the base perimeter, and 
 
 ## Examples
 
-To find the area of the four side faces, you only need the base perimeter and the height.
+To find the area of the four side faces, start with the perimeter of the base and the height.
 
 :::example Find the lateral surface area
 Find the lateral surface area of a cuboid $12$ cm long, $7$ cm wide and $5$ cm high.
@@ -69,7 +69,7 @@ $$ (12+7)\times2\times5=190\ \text{cm}^2.$$
 So the answer is $190\ \text{cm}^2$.
 :::
 
-Now we include all six faces, which means adding the two bases.
+To wrap the whole box, add the areas of the two bases.
 
 :::example Find the total surface area
 Find the total surface area of a cuboid $9$ dm long, $4$ dm wide and $6$ dm high.
@@ -126,12 +126,12 @@ So the answer is $8\,400\ \text{cm}^2$.
 - The lateral surface area is the total area of the four side faces.
 - Lateral surface area $=$ perimeter of the base $\times$ height.
 - Total surface area $=$ lateral surface area $+$ area of the two bases.
-- Use one unit, give a square unit and include only the faces named.
+- Use the same unit for all lengths. Count only the faces you need and give the area in square units.
 The opening question asked how much paper Minh needs for each job: covering the four side faces needs the lateral surface area, and wrapping the whole box needs the total surface area. Remember to check which faces the problem asks for, and practise a few more until it feels easy.
 
 ## Practice
 
-**A question to start with.** Which perimeter gives the length of the strip of side faces?
+**A question to start with.** Which face does the strip of four side faces wrap around?
 
 :::exercise
 A cuboid is $11$ cm long, $4$ cm wide and $6$ cm high. Find its lateral area.

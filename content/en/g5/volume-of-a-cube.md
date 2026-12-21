@@ -11,13 +11,13 @@ minutes: 15
 - Solve word problems about the volume of a cube.
 :::
 
-A cube-shaped fish tank has a $4\ \text{dm}$ edge. What is the maximum number of litres of water it can hold?
+Imagine a cube-shaped fish tank with edges $4\ \text{dm}$ long. How many litres of water can it hold when full?
 
-You already know how to find the volume of a cuboid. This lesson gives you a short way to do it just for cubes.
+You know how to find the volume of a cuboid. What does the formula look like when the length, width and height are all equal?
 
 ## Let's explore
 
-Build a big cube with an edge of $3\ \text{cm}$ from small cubes. Each small cube has an edge of $1\ \text{cm}$ and a volume of $1\ \text{cm}^3$.
+Picture building a large cube with edges $3\ \text{cm}$ long from small cubes. Each small cube has edges $1\ \text{cm}$ long and a volume of $1\ \text{cm}^3$.
 
 - The bottom layer has $3$ rows of $3$ cubes: $3\times3=9$ (cubes).
 - There are $3$ layers like this: $9\times3=27$ (cubes).
@@ -76,7 +76,7 @@ $$V=5\times5\times5=125\ (\text{cm}^3).$$
 So the volume of the cube is $125\ \text{cm}^3$.
 :::
 
-Now we answer the question at the start.
+Now try finding how many litres the fish tank at the start can hold.
 
 :::example The fish tank
 A cube-shaped fish tank has an edge of $4\ \text{dm}$. What is the greatest number of litres of water it can hold?
@@ -88,7 +88,7 @@ Since $1\ \text{dm}^3=1$ litre, the tank can hold at most $64$ litres of water.
 **Answer.** $64$ litres.
 :::
 
-The edge can also be a decimal.
+Does the rule change if the edge length is a decimal?
 
 :::example The water tank
 A cube-shaped water tank has an edge of $0.5\ \text{m}$. Find its volume in $\text{m}^3$, then change it to litres.
@@ -100,7 +100,7 @@ Since $1\ \text{m}^3=1000\ \text{dm}^3$, we have $0.125\ \text{m}^3=125\ \text{d
 **Answer.** $0.125\ \text{m}^3$; $125$ litres.
 :::
 
-When the answer must be in another unit, change the edge first.
+Check which unit the question asks for, then convert the edge length to the matching unit before you calculate.
 
 :::example Volume in $\text{dm}^3$
 Find the volume of a cube with edge $20\ \text{cm}$, giving the answer in $\text{dm}^3$.
@@ -154,11 +154,11 @@ $$216\div8=27\ (\text{cubes}).$$
 - The volume of a cube with edge $a$ is $V=a\times a\times a$.
 - The unit of volume matches the unit of the edge ($\text{cm}^3$, $\text{dm}^3$, $\text{m}^3$).
 - Change the edge to the unit you want before calculating. Remember $1\ \text{dm}^3=1$ litre and $1\ \text{m}^3=1000\ \text{dm}^3$.
-- To find how many small cubes fit, divide the volumes or count the cubes along each edge.
+- If small cubes fill the large cube exactly, divide its volume by the volume of one small cube or count along each edge.
 
 ## Practice
 
-**A question to start with.** How often does the edge length occur in the product for a cube’s volume?
+**A question to start with.** How many times do you use the edge length as a factor when finding the volume?
 
 :::exercise
 Find the volume of a cube with edge $7\ \text{cm}$.

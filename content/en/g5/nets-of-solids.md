@@ -11,13 +11,13 @@ minutes: 20
 - Solve real-life problems with nets.
 :::
 
-Lan wants to make a gift box shaped like a cube with side $6$ cm from a flat piece of card. What shapes does she need to cut out of the card, and what is the least area of card, in square centimetres, that she needs (not counting the gluing flaps)?
+Lan wants to make a cube-shaped gift box with edges $6$ cm long from a flat sheet of card. What shapes should she cut out? How many square centimetres of card will she need at least, ignoring the flaps for glue?
 
-To make a solid from flat card, you need to know its net. This lesson teaches you that.
+To see how Lan should cut the card, picture the box unfolded and laid flat.
 
 ## Let's explore
 
-Imagine cutting along some of the edges of a box and flattening it out. The flat shape you get is a **net** of the box. A cube has $6$ faces and each face is a square. Here is one net of a cube: four squares in a row, with one square above and one square below the second square.
+Imagine cutting along a few edges of a box and laying the faces flat. The pattern you see is a **net** of the box. A cube has $6$ equal square faces. Look at the net below. Four squares form a row, with one square above the second square and one below it.
 
 :::diagram One net of a cube
 alt: Six equal squares in a cross shape: four squares in a row, with one square above and one square below the second square
@@ -51,7 +51,7 @@ What happens when you fold the six squares along their shared edges? You get a c
 - **Cylinder:** $2$ equal circles (the two bases) and $1$ rectangle (the curved surface). The length of the rectangle is equal to the circumference of the base, and its width is equal to the height of the cylinder.
 :::
 
-Why is the length of the rectangle equal to the circumference of the base? When you roll the rectangle into a tube, the long edge meets itself and runs all the way round the base, so the length is exactly the circumference of the circular base. The width becomes the height of the tube.
+Why does the length of the rectangle equal the circumference of the base? Roll a rectangular sheet of paper into a tube so that the two short edges just meet. Each long edge goes exactly once around a circular base. The width of the paper becomes the height of the tube.
 
 :::diagram A net of a cylinder
 alt: A long horizontal rectangle with a circle touching it above and another circle touching it below
@@ -73,7 +73,7 @@ label 4.6,-1 "base"
 
 ## Examples
 
-We start with the question at the beginning, solved in four steps.
+Let’s go back to Lan’s gift box and work through the four steps.
 
 :::example A cube-shaped gift box
 Lan wants to make a gift box shaped like a cube with side $6$ cm. What is the least area of card she needs, in square centimetres (not counting the gluing flaps)?
@@ -170,11 +170,11 @@ So shape A is a net of a cube and shape B is not.
 - Cube: $6$ equal squares; cuboid: $6$ rectangles, $3$ pairs of equal rectangles.
 - Cylinder: $2$ equal circles for the bases and $1$ rectangle whose length is the circumference of the base and whose width is the height.
 - The area of a net is the sum of the areas of the faces.
-- Not every arrangement of $6$ squares folds into a cube.
+- Some arrangements of $6$ squares overlap when you fold them up.
 
 ## Practice
 
-**A question to start with.** How many square faces do you see in the net of a cube?
+**A question to start with.** When you unfold a cube, how many square faces can you count?
 
 :::exercise
 A cube has side $4$ cm. How many squares are in its net? What is the area of each square? Find the area of the whole net.
