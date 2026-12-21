@@ -12,7 +12,7 @@ minutes: 15
 
 Cô giáo hỏi $12$ bạn trong tổ em: "Em thích ăn quả nào nhất: cam, chuối hay táo?" Các bạn trả lời lần lượt: cam, chuối, cam, táo, chuối, chuối, cam, táo, cam, chuối, táo, cam. Có bao nhiêu bạn thích cam?
 
-Em có thể đếm thẳng trong dãy câu trả lời, và với một dãy ngắn thế này thì cũng được. Nhưng nếu hỏi cả lớp, cả trường thì sao? Dãy càng dài, ta càng dễ đếm sót hoặc đếm trùng một bạn. Có một cách ghi chép gọn gàng giúp em đếm một lượt mà vẫn chắc chắn. Ta cùng xem cách đó.
+Với dãy ngắn này, em có thể vừa đọc vừa đếm số lần nghe thấy tiếng “cam”. Nếu cô hỏi cả lớp, rồi cả trường thì sao? Làm cách nào để chỉ đọc một lượt mà vẫn đếm được số bạn thích từng loại quả?
 
 ## Cùng khám phá
 
@@ -30,7 +30,7 @@ Ta đi từng bước nhỏ, với chính dãy câu trả lời ở trên. Mỗi
 | Chuối | //// | $4$ |
 | Táo | /// | $3$ |
 
-Nhìn bảng, ta trả lời được ngay: có $5$ bạn thích cam. Còn một việc nữa. Em cộng các số trong bảng: $5+4+3=12$. Tổng này đúng bằng số bạn được hỏi, nên em yên tâm là mình không đếm sót ai.
+Em dò theo hàng cam sẽ thấy có $5$ bạn thích cam. Thử cộng số bạn ở cả ba hàng xem sao. Ta có $5+4+3=12$. Tổng này khớp với số bạn được hỏi.
 
 :::theorem Ba bước làm việc với số liệu
 1. **Thu thập:** hỏi hoặc quan sát rồi ghi lại từng số liệu.
@@ -40,11 +40,11 @@ Nhìn bảng, ta trả lời được ngay: có $5$ bạn thích cam. Còn một
 Cuối cùng, cộng các số trong bảng. Tổng phải bằng số lần em đã hỏi hoặc đã quan sát.
 :::
 
-Bước cộng lại cuối cùng tuy nhỏ nhưng rất có ích. Nếu tổng không khớp, em biết mình đã đếm sót hoặc đếm trùng ở đâu đó, và quay lại đếm lại.
+Nếu tổng chưa khớp, em thử đọc lại từng câu trả lời và đối chiếu với các vạch. Có bạn nào bị bỏ sót hay được tính hai lần không?
 
 ## Ví dụ
 
-Ta thử lập bảng từ một dãy ngắn trước. Em làm theo ba bước vừa rồi.
+Em thử làm theo ba bước vừa rồi với một dãy ngắn nhé.
 
 :::example Màu áo
 Mai ghi màu áo của $10$ bạn: đỏ, xanh, đỏ, vàng, xanh, xanh, đỏ, xanh, vàng, xanh. Hãy lập bảng số liệu.
@@ -62,7 +62,7 @@ Mai ghi màu áo của $10$ bạn: đỏ, xanh, đỏ, vàng, xanh, xanh, đỏ,
 Kiểm tra: $3+5+2=10$, bằng số bạn đã ghi. Vậy bảng đúng.
 :::
 
-Có bảng rồi, em không phải đọc lại cả dãy số liệu nữa. Chỉ cần nhìn bảng là trả lời được nhiều câu hỏi. Ta thử với một bảng khác.
+Bây giờ em thử chỉ nhìn bảng để trả lời các câu hỏi. Em có cần đọc lại cả danh sách không?
 
 :::example Môn thể thao yêu thích
 Bảng cho biết số bạn lớp 3A chọn mỗi môn thể thao:
@@ -86,7 +86,7 @@ $$9+6+4+5=24\ \text{(bạn)}.$$
 Vậy bóng đá nhiều nhất, bóng đá nhiều hơn bơi $5$ bạn, và lớp có $24$ bạn.
 :::
 
-Bảng không chỉ dùng để đếm bạn bè. Nó còn ghi được số liệu theo từng ngày, như số vở một cửa hàng bán ra.
+Em thử nhìn bảng của một cửa hàng bán vở. Mỗi ngày cửa hàng bán được bao nhiêu quyển?
 
 :::example Bán vở
 Cửa hàng bán số quyển vở trong bốn ngày như sau:
@@ -105,7 +105,7 @@ Số nhỏ nhất trong bảng là $12$, ứng với thứ Năm.
 Vậy cả bốn ngày bán được $65$ quyển vở, và thứ Năm bán ít nhất.
 :::
 
-Có khi trong bảng bị thiếu một ô. Đừng lo: nếu biết tổng, em tìm lại được số còn thiếu bằng cách lấy tổng trừ đi các số đã có.
+Nếu bảng còn trống một ô mà em đã biết tổng, hãy cộng các số đã có. Lấy tổng trừ đi kết quả ấy, em sẽ tìm được số còn thiếu.
 
 :::example Ô còn thiếu
 Lớp có $30$ bạn, mỗi bạn chọn một màu. Bảng còn thiếu số bạn chọn màu vàng:
@@ -142,15 +142,15 @@ Kiểm tra: $12+9+9=30$. Vậy có $9$ bạn chọn màu vàng.
 ## Tóm tắt
 
 - Làm ba bước: **thu thập**, **phân loại**, **ghi vào bảng**.
-- Đếm bằng vạch kiểm đếm: mỗi số liệu một vạch, đủ $5$ vạch thì gom nhóm.
+- Mỗi câu trả lời ứng với một vạch. Em gom từng nhóm $5$ vạch cho dễ đếm.
 - Đọc bảng: số lớn nhất là "nhiều nhất", số nhỏ nhất là "ít nhất"; "nhiều hơn bao nhiêu" thì làm phép trừ.
-- Cộng các số trong bảng để kiểm tra: tổng phải bằng số lần đã hỏi.
+- Cộng số bạn ở các nhóm rồi đối chiếu với số bạn được hỏi.
 
-Quay lại câu hỏi đầu bài: có bảng số liệu, em biết ngay bao nhiêu bạn thích cam mà không phải đếm lại cả dãy. Em nhớ một điều thôi: đếm xong thì cộng lại để kiểm tra, rồi sang phần Luyện tập thử sức nhé.
+Quay lại câu hỏi đầu bài, em chỉ cần nhìn vào hàng nào để biết số bạn thích cam? Khi tự lập bảng ở phần luyện tập, em nhớ kiểm tra tổng nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em sẽ dành một hàng cho mỗi con vật hay mỗi loại con vật?
+**Gợi ý cho bài đầu.** Nếu nhiều bạn cùng thích mèo, em ghi các vạch đó vào mấy hàng?
 
 :::exercise
 Em ghi lại các con vật các bạn thích: mèo, chó, mèo, cá, chó, mèo, mèo, cá. Hãy lập bảng số liệu (có cột vạch kiểm đếm).
@@ -162,7 +162,7 @@ Em ghi lại các con vật các bạn thích: mèo, chó, mèo, cá, chó, mèo
 
 **Gợi ý các bước:**
 1. Có mấy loại con vật?
-2. Đọc từng con vật và kẻ vạch vào hàng của nó.
+2. Đọc đến con vật nào, em kẻ một vạch vào hàng của loại đó.
 3. Cộng lại để kiểm tra.
 
 ::solution
@@ -199,7 +199,7 @@ b) Lớp 3B có bao nhiêu bạn?
 **Kiến thức:** so sánh các số trong bảng; cộng tất cả các số để biết số bạn cả lớp.
 
 **Gợi ý các bước:**
-1. Tìm số lớn nhất và số nhỏ nhất.
+1. Số lớn nhất và số nhỏ nhất ứng với những cách đi học nào?
 2. Cộng bốn số.
 
 ::solution
@@ -228,7 +228,7 @@ Lớp có $28$ bạn, mỗi bạn chọn một câu lạc bộ. Bảng còn thi�
 **Kiến thức:** tổng các số trong bảng bằng số bạn cả lớp.
 
 **Gợi ý các bước:**
-1. Cộng hai số đã biết.
+1. Có bao nhiêu bạn đã được tính ở hai câu lạc bộ kia?
 2. Lấy $28$ trừ đi kết quả.
 
 ::solution
@@ -263,7 +263,7 @@ b) Ngày nhiều nhất hơn ngày ít nhất bao nhiêu quả?
 
 **Gợi ý các bước:**
 1. Cộng bốn số.
-2. Tìm số lớn nhất và nhỏ nhất rồi trừ.
+2. Lấy số trứng của ngày thu được nhiều nhất trừ đi số trứng của ngày thu được ít nhất.
 
 ::solution
 a) Số quả trứng thu được trong cả bốn ngày là tổng của bốn số trong bảng. Cộng lần lượt từng số:
@@ -295,7 +295,7 @@ Bình nói: "Lớp mình có $30$ bạn, mỗi bạn chọn một loại kem". B
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Ba số trong bảng.
-2. Cộng ba số rồi so với $30$.
+2. Cộng ba số rồi so với $30$. Bình nói có đúng không?
 
 ::solution
 Nếu lớp có $30$ bạn và mỗi bạn chọn một loại kem thì tổng số bạn trong bảng phải bằng $30$.
@@ -319,7 +319,7 @@ Lan hỏi $9$ bạn chọn màu: xanh, đỏ, xanh, vàng, đỏ, xanh, vàng, x
 
 **Gợi ý các bước:**
 1. Cộng $5+3+2$ rồi so với $9$.
-2. Đếm lại từng màu trong dãy.
+2. Đếm lại từng màu rồi so với bảng của Lan. Hàng nào bị lệch?
 
 ::solution
 Lan hỏi $9$ bạn, nên tổng số trong bảng phải bằng $9$. Bảng của Lan có tổng là:
@@ -349,7 +349,7 @@ b) Một cửa hàng bán $12\,640$ quyển vở trong $4$ tuần, mỗi tuần 
 
 **Gợi ý các bước:**
 1. Chia $12$ nghìn cho $4$, rồi chia tiếp các hàng còn lại.
-2. Mỗi tuần bán cùng một số quyển.
+2. Mỗi tuần bán được số vở như nhau. Em sẽ điền gì vào từng ô?
 
 ::solution
 a) Ta chia $12\,640$ cho $4$ lần lượt từ trái sang phải.
@@ -378,7 +378,7 @@ Lớp có $36$ bạn, mỗi bạn chọn một trong ba môn: bóng đá, cầu 
 **Kiến thức:** "ít hơn" là phép trừ; tổng ba môn bằng $36$.
 
 **Gợi ý các bước:**
-1. Tìm số bạn chọn cầu lông.
+1. Số bạn chọn cầu lông ít hơn số bạn chọn bóng đá bao nhiêu? Em dùng phép tính nào để tìm số bạn chọn cầu lông?
 2. Lấy $36$ trừ số bạn chọn bóng đá và cầu lông.
 
 ::solution

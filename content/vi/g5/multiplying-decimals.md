@@ -13,14 +13,14 @@ minutes: 20
 
 Mẹ mua $3$ túi gạo, mỗi túi nặng $2{,}4$ kg. Hỏi mẹ mua tất cả bao nhiêu ki-lô-gam gạo?
 
-Muốn biết, em phải nhân $2{,}4$ với $3$. Bài này dạy em cách nhân số thập phân và đặt dấu phẩy ở tích cho đúng.
+Em cần nhân $2{,}4$ với $3$. Phép nhân có vẻ quen thuộc, nhưng em sẽ đặt dấu phẩy ở đâu trong tích?
 
 ## Cùng khám phá
 
-Em viết $2{,}4$ kg là $\dfrac{24}{10}$ kg. Ba túi gạo nặng:
+Thử viết $2{,}4$ kg thành $\dfrac{24}{10}$ kg. Cả ba túi gạo nặng:
 $$\dfrac{24}{10}\times3=\dfrac{24\times3}{10}=\dfrac{72}{10}=7{,}2\ \text{(kg)}.$$
 
-Em thấy $24\times3=72$, rồi $72$ có một chữ số ở phần thập phân vì $2{,}4$ có một chữ số ở phần thập phân. Ta đặt tính:
+Em thấy phép nhân quen thuộc $24\times3=72$ chứ? Ở đây, $72$ là số phần mười vì $2{,}4$ có một chữ số sau dấu phẩy. Ta đặt tính:
 $$\begin{array}{r} 2{,}4 \\ \times\ \ \ 3 \\ \hline 7{,}2 \end{array}$$
 
 Bây giờ nhân hai số thập phân. Một tấm bìa hình chữ nhật dài $1{,}2$ m và rộng $0{,}5$ m có diện tích:
@@ -139,7 +139,7 @@ Vậy tích ở câu b) lớn hơn $12$.
 
 - Muốn nhân số thập phân, em bỏ dấu phẩy, nhân như số tự nhiên, rồi đặt dấu phẩy ở tích.
 - Tích có số chữ số thập phân bằng **tổng** số chữ số thập phân của các thừa số; thiếu thì thêm chữ số $0$ bên trái.
-- Bỏ chữ số $0$ thừa ở cuối phần thập phân của tích.
+- Em có thể bỏ chữ số $0$ ở cuối phần thập phân của tích.
 - Tính chất giao hoán, kết hợp giúp tính nhanh: $0{,}25\times4=1$.
 - Nhân với số bé hơn $1$ thì tích bé hơn thừa số kia; nhân với số lớn hơn $1$ thì tích lớn hơn.
 
@@ -229,7 +229,7 @@ Mỗi chai nước chứa $1{,}5$ lít. Hỏi $8$ chai nước như thế chứa
 **Kiến thức:** nhiều chai như nhau gộp lại: dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Mỗi chai chứa bao nhiêu? Có mấy chai?
 2. Nhân $1{,}5$ với $8$. Thử lại: kết quả phải lớn hơn $1{,}5$.
 
 ::solution
@@ -252,7 +252,7 @@ Giả sử mỗi mét dây điện giá $12\,500$ đồng. Hỏi mua $3{,}4$ m d
 **Kiến thức:** tiền mua $=$ giá một mét nhân số mét.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Mỗi mét giá bao nhiêu? Mua mấy mét?
 2. Nhân $12\,500$ với $3{,}4$. Nhớ ghi đơn vị.
 
 ::solution

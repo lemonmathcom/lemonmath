@@ -13,14 +13,14 @@ minutes: 20
 
 Mum buys $3$ bags of rice, each with mass $2.4$ kg. How many kilograms of rice does she buy altogether?
 
-To find out, you have to multiply $2.4$ by $3$. This lesson shows you how to multiply decimals and place the decimal point in the product correctly.
+You need to multiply $2.4$ by $3$. The multiplication may look familiar, but where should the decimal point go in the product?
 
 ## Let's explore
 
-Write $2.4$ kg as $\dfrac{24}{10}$ kg. Three bags of rice have mass:
+Try writing $2.4$ kg as $\dfrac{24}{10}$ kg. The three bags together weigh:
 $$\dfrac{24}{10}\times3=\dfrac{24\times3}{10}=\dfrac{72}{10}=7.2\ \text{(kg)}.$$
 
-Notice that $24\times3=72$, and $72$ has one decimal place because $2.4$ has one decimal place. Set it out in columns:
+Notice the familiar multiplication $24\times3=72$. Here, $72$ counts tenths because $2.4$ has one decimal place. Let’s set it out in columns:
 $$\begin{array}{r} 2.4 \\ \times\ \ \ 3 \\ \hline 7.2 \end{array}$$
 
 Now let us multiply two decimals. A rectangular piece of card $1.2$ m long and $0.5$ m wide has area:
@@ -139,7 +139,7 @@ So the product in part b) is greater than $12$.
 
 - To multiply decimals, ignore the decimal points, multiply as with whole numbers, then place the decimal point in the product.
 - The product has as many decimal places as the **total** number of decimal places in the factors; if there are too few digits, write the digit $0$ on the left.
-- Remove any digits $0$ at the end of the decimal part of the product.
+- You can drop a $0$ at the end of the decimal part of the product.
 - The commutative and associative properties help you calculate quickly: $0.25\times4=1$.
 - Multiplying by a number less than $1$ gives a product smaller than the other factor; multiplying by a number greater than $1$ gives a greater product.
 
@@ -229,7 +229,7 @@ Each bottle holds $1.5$ litres of water. How many litres do $8$ bottles like thi
 **What you need:** several equal bottles put together: use multiplication.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How much is in each bottle? How many bottles are there?
 2. Multiply $1.5$ by $8$. Check: the result must be greater than $1.5$.
 
 ::solution
@@ -252,7 +252,7 @@ Suppose each metre of electric cable costs $12\,500$ dong. How much does $3.4$ m
 **What you need:** cost $=$ price per metre times the number of metres.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What is the price per metre? How many metres are needed?
 2. Multiply $12\,500$ by $3.4$. Remember the unit.
 
 ::solution

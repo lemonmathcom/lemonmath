@@ -13,11 +13,11 @@ minutes: 20
 
 A drinks shop has $1\,560$ bottles of water to pack into crates, each crate holding $24$ bottles. The shop wants every crate to hold exactly $24$ bottles.
 
-How many crates are needed to pack all the bottles? You must divide $1\,560$ by $24$. This lesson shows you how to divide by a two-digit number with confidence, by estimating and then testing.
+How many crates will hold all the bottles? As you divide $1\,560$ by $24$, estimate each digit of the quotient and multiply to check your choice.
 
 ## Let's explore
 
-Try it by "taking away step by step". Each crate holds $24$ bottles.
+Try taking the packed bottles away in groups of $24$ per crate.
 
 - Take $60$ crates: $24\times60=1\,440$ bottles. There are $1\,560-1\,440=120$ bottles left.
 - $120\div24=5$, so $5$ more crates.
@@ -25,9 +25,9 @@ Try it by "taking away step by step". Each crate holds $24$ bottles.
 
 ![Split 1,560 bottles into 1,440 bottles in 60 crates and 120 bottles in 5 crates. That makes 65 crates of 24 bottles each.](/assets/img/lesson-figures/divide-by-2-digit.svg)
 
-So $1\,560\div24=65$. When we set out the division, we work from the highest place in the steps **divide, multiply, subtract, bring down**, but with a two-digit divisor we must **estimate** the quotient first.
+So $1\,560\div24=65$. In long division, work from left to right and follow the steps **divide, multiply, subtract, bring down**. With a two-digit divisor, **estimate** each quotient digit and test it by multiplying.
 
-For $1\,560\div24$: the digit $1$ and the two digits $15$ are both less than $24$, so we take three digits, $156$.
+For $1\,560\div24$, start on the left. Both $1$ and $15$ are less than $24$, so begin with $156$.
 
 - Estimate: $15\div2$ is about $7$. Try $24\times7=168$, which is more than $156$, so it is too big. Try $24\times6=144$, which works. Write $6$.
 - $156-144=12$. Bring down $0$ to make $120$.
@@ -45,7 +45,7 @@ To divide a number by a two-digit number:
 The remainder is always **less than the divisor**. To check: $\text{quotient}\times\text{divisor}+\text{remainder}=\text{dividend}$.
 :::
 
-Why check the remainder? If the remainder is not less than the divisor, we can divide one more time, which means the quotient we chose was too small.
+If the remainder is at least as large as the divisor, you can still make another group. What does that tell you about the quotient digit you chose?
 
 **Connection.** This lesson uses multiplying by a two-digit number to test and to estimate the quotient, and the method for dividing by a one-digit number that you already know. You also use the rule for dividing by $10$ and $100$ to divide quickly by multiples of ten.
 
@@ -67,7 +67,7 @@ The quotient is $78$ and the remainder is $0$.
 So $936\div12=78$.
 :::
 
-Next, an example where we must adjust the estimated quotient.
+What can you change if your first estimate gives too large a product?
 
 :::example Estimate, then adjust
 Set out and work out $2\,592\div36$.
@@ -126,7 +126,7 @@ A shop has $1\,560$ bottles of water to pack into crates, each crate holding $24
 **Look back.** Check by multiplying: $65\times24=1\,560$. Correct. Let's also estimate: $1\,560$ is close to $1\,600$ and $24$ is close to $25$, and $1\,600\div25=64$, which is close to $65$. If the shop had $1\,570$ bottles, how many crates would be needed?
 :::
 
-Finally, a problem where the remainder matters.
+What does the remainder tell you about the rope?
 
 :::example Cutting a rope
 A rope $1\,000$ cm long is cut into pieces, each $35$ cm long. What is the greatest number of such pieces that can be cut, and how many centimetres of rope are left over?
@@ -161,13 +161,13 @@ So at most $28$ pieces can be cut, with $20$ cm of rope left over. The remainder
 ## Summary
 
 - Divide from left to right; estimate the quotient digit using the first digit, then multiply to test.
-- If the product is too big, decrease the quotient; if the remainder is not less than the divisor, increase the quotient.
+- If the product is too large, try a smaller quotient digit. If the remainder is at least as large as the divisor, try a larger digit.
 - The remainder is always less than the divisor. Check: $\text{quotient}\times\text{divisor}+\text{remainder}=\text{dividend}$.
-- When a division in a real problem has a remainder, think whether the leftover needs one more unit.
+- Think about what the remainder means. If some passengers still need seats, for example, count one more vehicle.
 
 ## Practice
 
-**A question to start with.** How many digits of the dividend do you need to start?
+**A question to start with.** Starting on the left, how many digits do you need to reach or exceed the divisor?
 
 :::exercise
 Set out and work out: $884\div13$.
@@ -177,7 +177,7 @@ Set out and work out: $884\div13$.
 
 **Steps:**
 1. What is $88\div13$? Try $13\times6$ and $13\times7$.
-2. Bring down $4$ and continue.
+2. Bring down $4$ beside the remainder and divide again.
 
 ::solution
 Set out the division and divide step by step from left to right.
@@ -200,7 +200,7 @@ Set out and work out: $1\,728\div24$.
 
 **Steps:**
 1. What is $172\div24$? Try $24\times7$.
-2. Bring down $8$ and continue.
+2. Bring down $8$. Does the divisor now fit exactly?
 
 ::solution
 Set out the division and divide step by step from left to right.
@@ -223,7 +223,7 @@ Set out and work out: $3\,570\div42$.
 
 **Steps:**
 1. $357\div42$: try $42\times8$.
-2. Bring down $0$ and continue.
+2. Bring down $0$ beside the remainder and divide again.
 
 ::solution
 Set out the division and divide step by step from left to right.
@@ -246,7 +246,7 @@ Set out and work out: $2\,345\div52$.
 
 **Steps:**
 1. What is $234\div52$? Try $52\times4$.
-2. Bring down $5$, continue, then check.
+2. Bring down $5$ and divide. Is the remainder smaller than the divisor?
 
 ::solution
 Set out the division and divide step by step from left to right.
@@ -270,7 +270,7 @@ A shop has $1\,080$ pens to pack into boxes, each box holding $12$ pens. How man
 **What you need:** the number of boxes is the total pens divided by the pens in each box.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many pens fit in each box?
 2. Set out $1\,080\div12$ and check by multiplying.
 
 ::solution
@@ -295,7 +295,7 @@ Suppose a group of $250$ visitors hires coaches, each coach carrying at most $45
 **What you need:** when a division has a remainder, the leftover still needs one more coach.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What if some passengers still need seats?
 2. Work out $250\div45$, then look at the remainder.
 
 ::solution
@@ -323,7 +323,7 @@ Remember the lesson on multiplying by a two-digit number. A division has divisor
 
 **Steps:**
 1. Work out $48\times25$.
-2. Add the remainder.
+2. Add the remainder to that product.
 
 ::solution
 In a division with a remainder, we have: dividend $=$ quotient $\times$ divisor $+$ remainder.
@@ -346,7 +346,7 @@ Set out and work out: $7\,805\div41$.
 
 **Steps:**
 1. Take $78$: what is $78\div41$?
-2. Bring down $0$, then bring down $5$.
+2. Bring down $0$ and divide. After bringing down $5$, which digit belongs in the quotient?
 
 ::solution
 Set out the division and divide step by step from left to right.
@@ -371,7 +371,7 @@ Suppose Mum pays $1\,260\,000$ dong for $18$ identical chairs. How much does eac
 **What you need:** $1\,260\,000=1\,260\times1\,000$.
 
 **Steps:**
-1. Work out $1\,260\div18$.
+1. Work out $1\,260\div18$ in thousands of dong.
 2. Multiply the result by $1\,000$.
 
 ::solution
@@ -399,7 +399,7 @@ Find the smallest three-digit natural number that leaves remainder $23$ when div
 
 **Steps:**
 1. Write some numbers of the form $24\times\text{quotient}+23$ with quotient $1$, $2$, $3$, $4$.
-2. Which is the first three-digit number?
+2. Which is the first number on your list with three digits?
 
 ::solution
 The numbers that leave remainder $23$ when divided by $24$ have the form $24\times k+23$, where $k$ is a natural number. We try the values of $k$ in turn to find the smallest three-digit number.

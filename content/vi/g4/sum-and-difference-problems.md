@@ -11,15 +11,15 @@ minutes: 20
 - Giải bài toán có lời văn và bài toán chu vi hình chữ nhật bằng cách này, rồi thử lại.
 :::
 
-Mai và Lan (số liệu giả định) có tất cả $70$ quyển truyện. Mai có nhiều hơn Lan $10$ quyển. Hỏi mỗi bạn có bao nhiêu quyển truyện?
+Giả sử Mai và Lan có tất cả $70$ quyển truyện. Mai có nhiều hơn Lan $10$ quyển. Em có cách nào tìm số truyện của mỗi bạn không?
 
-Bài toán cho biết tổng của hai số là $70$ và hiệu của hai số là $10$. Em cần tìm hai số. Bài này dạy em một cách làm chung cho mọi bài toán như vậy.
+Tổng số truyện là $70$ quyển. Nếu tạm cất riêng $10$ quyển Mai có nhiều hơn Lan, số truyện còn lại của hai bạn sẽ thế nào?
 
 ## Tìm hai số khi biết tổng và hiệu
 
 ### Cùng khám phá
 
-Em vẽ sơ đồ đoạn thẳng: số quyển truyện của Lan là một đoạn, số quyển truyện của Mai là một đoạn dài hơn $10$ quyển.
+Em vẽ một đoạn thẳng biểu thị số truyện của Lan. Đoạn của Mai dài hơn một phần ứng với $10$ quyển. Em đánh dấu phần hơn ấy nhé.
 
 :::diagram Sơ đồ số truyện của Lan và Mai
 alt: Hai đoạn thẳng; đoạn của Lan ngắn hơn đoạn của Mai; phần dài hơn của đoạn Mai ghi 10
@@ -172,14 +172,14 @@ $$52-46=6\ \text{(kg)}.$$
 
 ## Tóm tắt
 
-- Bài toán cho tổng và hiệu của hai số: vẽ sơ đồ đoạn thẳng, bớt phần hơn thì hai số bằng nhau.
+- Vẽ hai đoạn thẳng biểu thị hai số. Khi em bớt phần chênh lệch ở đoạn dài hơn, hai đoạn còn lại dài bằng nhau.
 - Số bé $=(\text{tổng}-\text{hiệu}):2$. $\text{Số lớn}=\text{số bé}+\text{hiệu}$, hoặc $(\text{tổng}+\text{hiệu}):2$.
 - Với hình chữ nhật: tổng chiều dài và chiều rộng là nửa chu vi.
-- Luôn thử lại: hai số tìm được phải có tổng và hiệu đúng như đề bài.
+- Em cộng hai số rồi lấy số lớn trừ số bé. Tổng và hiệu có khớp với đề bài không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu bớt phần chênh lệch ở số lớn, hai số còn lại thế nào?
+**Gợi ý cho bài đầu.** Nếu che phần hơn của đoạn dài, em thấy mấy đoạn bằng nhau?
 
 :::exercise
 Tổng của hai số là $84$, hiệu của hai số là $12$. Tìm hai số đó.
@@ -189,7 +189,7 @@ Tổng của hai số là $84$, hiệu của hai số là $12$. Tìm hai số đ
 
 **Gợi ý các bước:**
 1. Tính số bé.
-2. Tính số lớn rồi thử lại.
+2. Cộng thêm hiệu rồi thử lại.
 
 ::solution
 Bài giải
@@ -217,7 +217,7 @@ Tổng của hai số là $125$, hiệu của hai số là $35$. Tìm hai số �
 
 **Gợi ý các bước:**
 1. Tính số lớn $(125+35):2$.
-2. Lấy số lớn trừ hiệu để tìm số bé.
+2. Bớt phần hơn ở số lớn để được số bé.
 
 ::solution
 Bài giải
@@ -245,7 +245,7 @@ Tổng của hai số là $1\,000$, hiệu của hai số là $250$. Tìm hai s�
 
 **Gợi ý các bước:**
 1. Tính số lớn $(1\,000+250):2$.
-2. Tính số bé rồi thử lại.
+2. Tìm số bé rồi kiểm tra tổng và hiệu.
 
 ::solution
 Bài giải
@@ -272,7 +272,7 @@ Nam và Việt (số liệu giả định) có tất cả $45$ viên bi. Nam có
 **Kiến thức:** gọi rõ tổng, hiệu, số bé, số lớn.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Bạn nào có ít bi hơn?
 2. Tìm số bi của Việt (số bé).
 3. Tìm số bi của Nam (số lớn).
 
@@ -302,7 +302,7 @@ Một trại (số liệu giả định) nuôi tất cả $360$ con gà và vị
 
 **Gợi ý các bước:**
 1. Số vịt là số bé hay số lớn?
-2. Tìm số vịt rồi số gà.
+2. Từ số vịt, em tìm số gà thế nào?
 
 ::solution
 Bài giải
@@ -329,7 +329,7 @@ Một mảnh đất hình chữ nhật (số liệu giả định) có chu vi $8
 **Kiến thức:** nửa chu vi là tổng của chiều dài và chiều rộng.
 
 **Gợi ý các bước:**
-1. Tính nửa chu vi.
+1. Tìm tổng hai kích thước bằng nửa chu vi.
 2. Tìm chiều rộng rồi chiều dài.
 
 ::solution
@@ -358,7 +358,7 @@ Hai chị em (số liệu giả định) có tất cả $100\,000$ đồng. Ch�
 **Kiến thức:** em có ít tiền hơn nên là số bé.
 
 **Gợi ý các bước:**
-1. Tìm số tiền của em.
+1. Ai có ít tiền hơn? Tìm số tiền ấy trước.
 2. Tìm số tiền của chị rồi thử lại.
 
 ::solution
@@ -386,7 +386,7 @@ Em hãy nhớ lại bài cộng các số có nhiều chữ số. Tổng của h
 **Kiến thức:** đặt tính rồi trừ, rồi chia cho $2$.
 
 **Gợi ý các bước:**
-1. Tính $1\,000\,000-246\,000$.
+1. Đặt tính theo cột rồi tính $1\,000\,000-246\,000$.
 2. Chia kết quả cho $2$ để tìm số bé, rồi tìm số lớn.
 
 ::solution
@@ -413,7 +413,7 @@ Nam giải bài toán: "Tổng hai số là $70$, hiệu hai số là $14$." Nam
 
 **Gợi ý các bước:**
 1. Số lớn $42$ có đúng không?
-2. Số bé phải lớn hơn hay bé hơn số lớn?
+2. Số bé Nam tìm được có bé hơn số lớn không?
 
 ::solution
 Ta kiểm tra từng bước làm của Nam.
@@ -439,7 +439,7 @@ Có hai số tự nhiên nào mà tổng bằng $70$ và hiệu bằng $15$ khô
 **Kiến thức:** số bé $=(\text{tổng}-\text{hiệu}):2$ phải là số tự nhiên.
 
 **Gợi ý các bước:**
-1. Tính tổng trừ hiệu.
+1. Lấy tổng trừ đi phần chênh lệch.
 2. Kết quả có chia hết cho $2$ không?
 
 ::solution

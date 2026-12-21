@@ -11,13 +11,13 @@ minutes: 20
 - Giải bài toán có lời văn bằng phép cộng, phép trừ, có một hoặc hai bước tính.
 :::
 
-Thư viện của một trường tiểu học (số liệu giả định) có $2\,456$ quyển truyện và $1\,378$ quyển sách khoa học. Thư viện có tất cả bao nhiêu quyển sách?
+Giả sử thư viện trường tiểu học có $2\,456$ quyển truyện và $1\,378$ quyển sách khoa học. Em tính giúp cô thủ thư xem có tất cả bao nhiêu quyển sách nhé.
 
-Khi thư viện nhận thêm sách, ta cộng. Khi các lớp mượn sách đi, ta trừ. Hai phép tính này luôn đi cùng nhau. Bài này giúp em làm cả hai với các số đến $10\,000$ mà không bị nhầm.
+Khi thư viện nhận thêm sách, em cộng để tìm số sách mới có. Khi các lớp mượn sách, em trừ để biết còn bao nhiêu quyển trên kệ. Ta thử cả hai cách tính với các số đến $10\,000$ nhé.
 
 ## Cùng khám phá
 
-Em tách mỗi số theo hàng: $2\,456=2\,000+400+50+6$ và $1\,378=1\,000+300+70+8$. Ta cộng từng hàng:
+Em thử tách hai số theo từng hàng. Ta có $2\,456=2\,000+400+50+6$ và $1\,378=1\,000+300+70+8$. Giờ em cộng các phần cùng hàng với nhau:
 
 - Hàng đơn vị: $6+8=14$.
 - Hàng chục: $50+70=120$.
@@ -152,14 +152,14 @@ $$3\,265+2\,480=5\,745\ \text{(quyển)}.$$
 
 ## Tóm tắt
 
-- Muốn cộng hoặc trừ các số có bốn chữ số, em đặt tính cho các chữ số **cùng hàng thẳng cột** rồi tính từ phải sang trái.
-- Cộng có nhớ: hàng nào có tổng từ $10$ trở lên thì viết chữ số hàng đơn vị của tổng và nhớ $1$ sang hàng bên trái.
+- Em đặt các chữ số **cùng hàng thẳng cột** rồi cộng hoặc trừ từ phải sang trái, bắt đầu ở hàng đơn vị.
+- Khi tổng ở một cột từ $10$ trở lên, em viết chữ số hàng đơn vị của tổng và nhớ $1$ sang cột bên trái.
 - Trừ có nhớ: chữ số ở số bị trừ nhỏ hơn thì thêm $10$ rồi trừ, viết kết quả và thêm $1$ vào chữ số ở số trừ của hàng bên trái.
 - Thử lại bằng phép tính ngược: nếu $a+b=c$ thì $c-b=a$. Bài toán hỏi "tất cả", "cả hai" là cộng; "còn lại" là trừ; nhớ ghi đơn vị trong đáp số.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Ở cột ngoài cùng bên phải, em cộng hai chữ số nào?
+**Gợi ý cho bài đầu.** Em nhìn cột hàng đơn vị. Hai chữ số nào nằm thẳng nhau?
 
 :::exercise
 Đặt tính rồi tính: $3\,425+2\,163$.
@@ -168,7 +168,7 @@ $$3\,265+2\,480=5\,745\ \text{(quyển)}.$$
 **Kiến thức:** đặt tính cho các chữ số cùng hàng thẳng cột, cộng từ phải sang trái.
 
 **Gợi ý các bước:**
-1. Viết $2\,163$ dưới $3\,425$, thẳng hàng.
+1. Viết $2\,163$ dưới $3\,425$ sao cho các chữ số hàng đơn vị thẳng cột.
 2. Cộng từng hàng, bắt đầu từ hàng đơn vị.
 
 ::solution
@@ -196,8 +196,8 @@ Vậy $3\,425+2\,163=5\,588$.
 **Kiến thức:** hàng nào có tổng từ $10$ trở lên thì nhớ $1$ sang hàng bên trái.
 
 **Gợi ý các bước:**
-1. Đặt tính thẳng hàng.
-2. Cộng từng hàng, nhớ khi cần.
+1. Em đặt tính rồi kiểm tra xem các chữ số hàng chục đã thẳng cột chưa.
+2. Cộng từ phải sang trái. Ở cột nào em cần nhớ sang cột tiếp theo?
 
 ::solution
 Ta đặt tính rồi cộng lần lượt từ phải sang trái, bắt đầu từ hàng đơn vị.
@@ -222,7 +222,7 @@ Vậy $2\,749+3\,685=6\,434$.
 **Kiến thức:** số bị trừ ở trên, số trừ ở dưới; trừ từ phải sang trái.
 
 **Gợi ý các bước:**
-1. Viết $3\,241$ dưới $8\,596$, thẳng hàng.
+1. Viết $3\,241$ dưới $8\,596$. Em kiểm tra từng cặp chữ số cùng hàng nhé.
 2. Trừ từng hàng, bắt đầu từ hàng đơn vị.
 
 ::solution
@@ -250,8 +250,8 @@ Vậy $8\,596-3\,241=5\,355$.
 **Kiến thức:** $3$ không trừ được $8$ thì lấy $13$ trừ $8$, rồi nhớ $1$ sang hàng chục.
 
 **Gợi ý các bước:**
-1. Đặt tính thẳng hàng.
-2. Ở mỗi hàng, nhớ thêm $1$ vào chữ số ở số trừ rồi mới trừ.
+1. Đặt tính rồi nhìn hàng đơn vị. Chữ số ở trên có bé hơn chữ số ở dưới không?
+2. Nếu vừa nhớ sang cột bên trái, em cộng $1$ vào chữ số ở dưới của cột đó trước khi trừ.
 
 ::solution
 Ta đặt tính rồi trừ lần lượt từ phải sang trái, bắt đầu từ hàng đơn vị.
@@ -276,8 +276,8 @@ Tìm $x$: $x+2\,358=5\,000$.
 **Kiến thức:** số hạng chưa biết bằng tổng trừ đi số hạng đã biết.
 
 **Gợi ý các bước:**
-1. Viết $x=5\,000-2\,358$.
-2. Đặt tính rồi trừ, sau đó thử lại.
+1. Để tìm số hạng chưa biết, em viết $x=5\,000-2\,358$.
+2. Tính hiệu rồi cộng lại với số hạng đã biết. Em được tổng ban đầu không?
 
 ::solution
 Trong phép cộng, số hạng chưa biết bằng tổng trừ đi số hạng đã biết. Ta có
@@ -297,7 +297,7 @@ Một trạm xăng (số liệu giả định) buổi sáng bán $2\,865$ lít x
 **Kiến thức:** "cả ngày" nghĩa là gộp lại: dùng phép cộng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Muốn biết lượng xăng bán cả ngày, em cần gộp số lít xăng của những buổi nào?
 2. Làm thế nào? Đặt tính rồi cộng.
 3. Thử lại: tổng phải lớn hơn mỗi số hạng.
 
@@ -321,8 +321,8 @@ Mai có $8\,000$ đồng. Mai mua một chiếc bút giá $2\,500$ đồng và m
 **Kiến thức:** số tiền còn lại bằng số tiền có trừ đi số tiền đã tiêu.
 
 **Gợi ý các bước:**
-1. Tìm số tiền Mai đã tiêu: dùng phép cộng.
-2. Tìm số tiền còn lại: dùng phép trừ.
+1. Mai đã tiêu bao nhiêu tiền cho cả bút và vở? Em cộng hai giá tiền lại nhé.
+2. Lấy số tiền ban đầu trừ đi số tiền Mai vừa tiêu.
 
 ::solution
 Bài giải
@@ -350,7 +350,7 @@ Em hãy nhớ lại bài so sánh các số. Điền dấu $>$, $<$ hoặc $=$ v
 
 **Gợi ý các bước:**
 1. Tính $3\,456+1\,234$.
-2. So sánh kết quả với $4\,700$, bắt đầu từ hàng trăm.
+2. So sánh tổng với $4\,700$. Hai chữ số hàng nghìn giống nhau, vậy em xét tiếp hàng nào?
 
 ::solution
 Trước hết, ta tính vế trái:
@@ -370,7 +370,7 @@ Nam tính $5\,400-2\,785=3\,615$. Em hãy dùng phép cộng để thử lại k
 **Kiến thức:** nếu $a-b=c$ thì $c+b=a$.
 
 **Gợi ý các bước:**
-1. Tính $3\,615+2\,785$.
+1. Muốn kiểm tra hiệu Nam tìm được, em tính $3\,615+2\,785$.
 2. Nếu tổng khác $5\,400$ thì tính lại $5\,400-2\,785$.
 
 ::solution
@@ -396,7 +396,7 @@ Từ bốn chữ số $1$, $3$, $5$, $7$, em viết số lớn nhất và số b
 
 **Gợi ý các bước:**
 1. Xếp các chữ số từ lớn đến bé để được số lớn nhất, từ bé đến lớn để được số bé nhất.
-2. Đặt tính rồi trừ.
+2. Đặt số lớn nhất ở trên, số bé nhất ở dưới rồi trừ từng hàng.
 
 ::solution
 Số lớn nhất có bốn chữ số khác nhau: ta xếp các chữ số từ lớn đến bé, được $7\,531$.

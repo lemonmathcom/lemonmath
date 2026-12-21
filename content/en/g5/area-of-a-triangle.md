@@ -13,13 +13,13 @@ minutes: 25
 
 Mr Hung has a triangular plot of land with base $12$ m and height $8$ m, and a trapezium-shaped field whose longer parallel side is $30$ m, shorter parallel side is $20$ m and height is $15$ m.
 
-What are the areas of Mr Hung's plot and field in square metres? This lesson teaches you to find the area of both shapes.
+The two plots have different shapes. Which measurements do you need to find the area of each one in square metres?
 
 ## Triangles
 
 ### Let's explore
 
-Triangle $ABC$ has three vertices $A$, $B$, $C$, three sides $AB$, $BC$, $CA$ and three angles. We choose one side as the **base**, say side $BC$. From the opposite vertex $A$ we draw the segment $AH$ perpendicular to the base $BC$. The segment $AH$ is the **perpendicular height**, and its length is the **height** for the base $BC$.
+Triangle $ABC$ has three vertices $A$, $B$, $C$, three sides $AB$, $BC$, $CA$ and three angles. Choose a side as the **base**, say $BC$. From the opposite vertex $A$, draw the segment $AH$ perpendicular to the base $BC$. The segment $AH$ is the **perpendicular height**. Its length is the **height** corresponding to the base $BC$.
 
 :::diagram Triangle ABC with base BC and perpendicular height AH
 alt: Triangle ABC with the perpendicular height AH drawn from A down to the base BC at H
@@ -244,12 +244,12 @@ So the height is $6$ m.
 - The height of a triangle is the perpendicular segment from a vertex to the base; by angles there are acute, right-angled and obtuse triangles.
 - Area of a triangle: $S=a\times h\div2$ (base times height, then divide by $2$).
 - A trapezium has two parallel bases; the height is perpendicular to both bases.
-- Area of a trapezium: $S=(a+b)\times h\div2$ (add the bases first, multiply by the height, then divide by $2$).
+- Use $S=(a+b)\times h\div2$ for the area of a trapezium. Add the bases first, multiply by the height, then divide by $2$.
 - To find a base or a height when you know the area, multiply the area by $2$ then divide by the other known number.
 
 ## Practice
 
-**A question to start with.** How does the largest angle in each triangle compare with a right angle?
+**A question to start with.** Is the largest angle in each triangle smaller than, equal to or greater than a right angle?
 
 :::exercise
 Classify these triangles by their angles: a) $50^\circ$, $60^\circ$, $70^\circ$; b) $90^\circ$, $40^\circ$, $50^\circ$; c) $25^\circ$, $35^\circ$, $120^\circ$.
@@ -337,7 +337,7 @@ Suppose a triangular sail has base $3.2$ m and height $2.5$ m. Find the area of 
 **What you need:** $S=a\times h\div2$; multiply the decimals, then divide by $2$.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What are the base and its corresponding height?
 2. Work out $3.2\times2.5$ then divide by $2$. Remember the unit.
 
 ::solution
@@ -382,7 +382,7 @@ Suppose a trapezium-shaped field has bases $25$ m and $35$ m and height $20$ m. 
 **What you need:** the two bases and the height are already in metres.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Do you know both base lengths and the height?
 2. Use the formula for the area of a trapezium. Check: the result lies between the rectangles $25\times20$ and $35\times20$.
 
 ::solution

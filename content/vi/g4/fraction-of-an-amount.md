@@ -11,13 +11,13 @@ minutes: 20
 - Giải bài toán có lời văn liên quan đến phân số của một số.
 :::
 
-Lớp $4$A có $36$ học sinh và trong giờ ra chơi có $\dfrac{5}{9}$ tổng số học sinh của lớp đang vui chơi ở sân trường.
+Lớp $4$A có $36$ học sinh. Giờ ra chơi, $\dfrac{5}{9}$ số học sinh của lớp đang chơi ngoài sân.
 
-Có bao nhiêu em chơi ở sân trường? Bài này dạy em cách tìm "$\dfrac{5}{9}$ của $36$" và những phân số của một số khác.
+Có bao nhiêu bạn đang chơi ngoài sân? Em thử hình dung xem muốn tìm $\dfrac{5}{9}$ của $36$, ta cần chia cả lớp thành mấy nhóm bằng nhau nhé.
 
 ## Cùng khám phá
 
-Em vẽ một băng giấy đại diện cho $36$ học sinh rồi chia thành $9$ phần bằng nhau.
+Em hãy vẽ một băng giấy tượng trưng cho $36$ học sinh rồi chia băng giấy thành $9$ phần bằng nhau.
 
 :::diagram Băng giấy $36$ học sinh chia thành $9$ phần bằng nhau; tô $5$ phần
 alt: Hình chữ nhật dài chia thành 9 ô bằng nhau; 5 ô đầu bên trái được nhấn mạnh và ghi 5 phần, 4 ô còn lại ghi 4 phần
@@ -37,16 +37,16 @@ label 7,0.5 "4 phần"
 Mỗi phần có $36:9=4$ học sinh. Lấy $5$ phần thì được $5\times4=20$ học sinh. Vậy $\dfrac{5}{9}$ của $36$ là $20$:
 $$36:9\times5=4\times5=20.$$
 
-Em cũng có thể dùng phép nhân phân số: $36\times\dfrac{5}{9}=\dfrac{36\times5}{9}=\dfrac{180}{9}=20$. Hai cách cho cùng kết quả.
+Em thử kiểm tra bằng phép nhân phân số. Ta có $36\times\dfrac{5}{9}=\dfrac{36\times5}{9}=\dfrac{180}{9}=20$. Kết quả có giống cách vừa làm không?
 
 :::theorem Tìm phân số của một số
 Muốn tìm $\dfrac{a}{b}$ của số $n$, ta chia $n$ cho $b$ (mẫu số) rồi nhân với $a$ (tử số):
 $$\dfrac{a}{b}\ \text{của}\ n=n:b\times a=n\times\dfrac{a}{b}.$$
 :::
 
-Vì sao làm như vậy? Mẫu số $b$ cho biết ta chia số $n$ thành $b$ phần bằng nhau, nên mỗi phần là $n:b$. Tử số $a$ cho biết ta lấy $a$ phần như vậy, nên phải nhân với $a$.
+Vì sao em chia rồi mới nhân? Mẫu số $b$ cho biết cần chia $n$ thành $b$ phần bằng nhau. Mỗi phần có giá trị $n:b$. Tử số $a$ cho biết cần lấy $a$ phần như thế, nên em nhân giá trị mỗi phần với $a$.
 
-**Kết nối.** Bài này dùng phép chia và nhân phân số em vừa học. Em sẽ gặp lại cách làm này trong nhiều bài toán về tỉ số và phần trăm sau này.
+**Kết nối.** Em có thể chia để tìm giá trị một phần rồi nhân với số phần cần lấy, hoặc nhân ngay với phân số đã cho. Em sẽ gặp lại cách tính này khi học về tỉ số và phần trăm.
 
 ## Ví dụ
 
@@ -112,7 +112,7 @@ Số ki-lô-gam gạo còn lại là $240-90-60=90$ (kg).
 **Đáp số:** $90$ kg.
 :::
 
-Cuối cùng, tìm phân số của một phân số.
+Nếu số ban đầu cũng là một phân số thì sao?
 
 :::example Phân số của một phân số
 Tìm $\dfrac{1}{2}$ của $\dfrac{3}{4}$ m.
@@ -143,14 +143,14 @@ Vậy $\dfrac{1}{2}$ của $\dfrac{3}{4}$ m là $\dfrac{3}{8}$ m.
 ## Tóm tắt
 
 - Tìm $\dfrac{a}{b}$ của $n$: chia $n$ cho $b$ rồi nhân với $a$, hoặc tính $n\times\dfrac{a}{b}$.
-- Mẫu số cho biết số phần bằng nhau, tử số cho biết số phần được lấy.
-- Với $\dfrac{a}{b}$ bé hơn $1$, kết quả bé hơn số ban đầu.
+- Mẫu số cho em biết cần chia thành mấy phần bằng nhau. Tử số cho biết cần lấy mấy phần.
+- Nếu $\dfrac{a}{b}$ bé hơn $1$ thì khi tìm phân số ấy của một số dương, em sẽ được kết quả bé hơn số ban đầu.
 - Tìm phân số của một phân số bằng phép nhân hai phân số.
-- Nhớ viết đơn vị trong đáp số.
+- Em nhớ ghi đúng đơn vị của đại lượng đề bài hỏi.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn tìm một phần tư, em chia hai mươi thành mấy phần bằng nhau?
+**Gợi ý cho bài đầu.** Để tìm một phần tư của hai mươi, em chia hai mươi thành mấy phần bằng nhau?
 
 :::exercise
 Tìm $\dfrac{3}{4}$ của $20$.
@@ -183,7 +183,7 @@ Tìm $\dfrac{2}{5}$ của $30$.
 **Kiến thức:** $\dfrac{a}{b}$ của $n$ là $n:b\times a$.
 
 **Gợi ý các bước:**
-1. Chia $30$ cho mẫu số.
+1. Em cần chia $30$ thành mấy phần bằng nhau?
 2. Nhân với tử số.
 
 ::solution
@@ -225,7 +225,7 @@ Một giờ có $60$ phút. Hỏi $\dfrac{2}{3}$ giờ là bao nhiêu phút?
 **Kiến thức:** $1$ giờ $=60$ phút; tìm $\dfrac{2}{3}$ của $60$ phút.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Một giờ có bao nhiêu phút? Em cần tìm phần nào của một giờ?
 2. Chia $60$ cho $3$ rồi nhân với $2$.
 
 ::solution
@@ -248,7 +248,7 @@ Một bể chứa $480$ lít nước. Người ta đã dùng $\dfrac{3}{8}$ lư�
 **Kiến thức:** số lít đã dùng là $\dfrac{3}{8}$ của $480$; số lít còn lại bằng $480$ trừ số lít đã dùng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em cần tìm lượng nước nào trước khi tính số lít nước còn lại?
 2. Tìm $\dfrac{3}{8}$ của $480$, rồi trừ.
 
 ::solution
@@ -274,7 +274,7 @@ Một mảnh vải dài $18$ m. Người ta dùng $\dfrac{2}{9}$ mảnh vải đ
 **Kiến thức:** tìm từng phân số của $18$, rồi trừ đi.
 
 **Gợi ý các bước:**
-1. Tính số mét vải may áo và số mét vải may quần.
+1. Em tính riêng số mét vải may áo và may quần dựa trên độ dài ban đầu của mảnh vải.
 2. Lấy $18$ trừ cả hai số đó.
 
 ::solution
@@ -301,7 +301,7 @@ Nam có $150\,000$ đồng và tiêu $\dfrac{2}{5}$ số tiền đó để mua s
 **Kiến thức:** tìm $\dfrac{2}{5}$ của $150\,000$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Nam dùng phân số nào của số tiền ban đầu để mua sách?
 2. Chia $150\,000$ cho $5$ rồi nhân với $2$.
 
 ::solution
@@ -346,7 +346,7 @@ Em hãy nhớ lại bài so sánh và trừ phân số. Một lớp có $40$ h�
 **Kiến thức:** tìm từng phân số của $40$ rồi trừ.
 
 **Gợi ý các bước:**
-1. Tìm số em thích Toán và số em thích Văn.
+1. Có bao nhiêu bạn thích Toán? Có bao nhiêu bạn thích Văn?
 2. Lấy số lớn trừ số bé.
 
 ::solution
@@ -373,7 +373,7 @@ Khối lớp $4$ của một trường có một số học sinh. Biết $\dfrac
 **Kiến thức:** vẽ băng giấy chia thành $5$ phần bằng nhau; $3$ phần ứng với $36$ em.
 
 **Gợi ý các bước:**
-1. $3$ phần là $36$ em; $1$ phần là bao nhiêu em?
+1. Nếu $3$ phần bằng nhau ứng với $36$ em thì $1$ phần ứng với bao nhiêu em?
 2. Cả khối là $5$ phần.
 
 ::solution

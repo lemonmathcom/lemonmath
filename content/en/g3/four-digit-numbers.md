@@ -11,15 +11,15 @@ minutes: 25
 - Order numbers and solve word problems that compare numbers.
 :::
 
-A city library has $2345$ books. How is that number read? How many thousands, hundreds, tens and ones does it have? Another library has $2354$ books. Which library has more books?
+The city library has $2345$ books. Can you read that number aloud and pick out the thousands, hundreds, tens and ones? Another library has $2354$ books. Which library has more?
 
-You already know three-digit numbers. This lesson takes you to larger numbers: four digits, and then the number $10\,000$.
+You can already read three-digit numbers. Let’s add a thousands place, read some four-digit numbers and count all the way to $10\,000$.
 
 ## Four-digit numbers
 
 ### Let's explore
 
-You already know that $10$ hundreds make $1$ thousand. Putting together thousands, hundreds, tens and ones gives a four-digit number. The number $2345$ has $2$ thousands, $3$ hundreds, $4$ tens and $5$ ones:
+Group $10$ hundreds to make $1$ thousand. The thousands place goes just to the left of the hundreds. Look at $2345$. It has $2$ thousands, $3$ hundreds, $4$ tens and $5$ ones:
 
 | Thousands | Hundreds | Tens | Ones |
 |---|---|---|---|
@@ -169,14 +169,14 @@ So $3482>3428$.
 
 ## Summary
 
-- A four-digit number has thousands, hundreds, tens and ones places; its first digit is not $0$.
+- Read the thousands, hundreds, tens and ones in order. The thousands digit of a four-digit number cannot be $0$.
 - $9999+1=10\,000$, and $10\,000$ is the smallest five-digit number.
-- To compare numbers: fewer digits means smaller; with the same number of digits, compare from left to right.
-- When you write a number with a digit $0$, keep the places correct.
+- The number with fewer digits is smaller. If both have the same number of digits, compare them from left to right.
+- Write $0$ in an empty place to keep the other digits in their correct positions.
 
 ## Practice
 
-**A question to start with.** How many thousands do you hear in the first number?
+**A question to start with.** Say the first number slowly. Which digit belongs in the thousands place?
 
 :::exercise
 a) Write the number: seven thousand two hundred and thirty-four.
@@ -187,7 +187,7 @@ b) Read the number $6805$.
 **What you need:** write according to the thousands, hundreds, tens and ones places.
 
 **Steps:**
-1. How many thousands, hundreds, tens and ones are there?
+1. Write the thousands, hundreds, tens and ones in order. Read the number back to check.
 
 ::solution
 Solution
@@ -208,7 +208,7 @@ Partition the number $4096$ into thousands, hundreds, tens and ones.
 **What you need:** the hundreds digit of this number is $0$.
 
 **Steps:**
-1. Write the value of each digit.
+1. Look at the hundreds digit. Which digits have a non-zero value to include in your sum?
 
 ::solution
 Solution
@@ -234,7 +234,7 @@ Count on in $500$s from $8000$ to $10\,000$.
 **What you need:** $2$ lots of $500$ make $1000$.
 
 **Steps:**
-1. Add $500$ to $8000$, then keep going.
+1. Add $500$ to $8000$. Keep taking steps of the same size.
 
 ::solution
 Solution
@@ -262,7 +262,7 @@ c) $3000+500\ \ldots\ 3050$.
 **What you need:** compare from left to right; fewer digits means smaller.
 
 **Steps:**
-1. In part c, work out the sum first, then compare.
+1. Start at the greatest place value. In part c, work out the sum before choosing the sign.
 
 ::solution
 Solution
@@ -285,7 +285,7 @@ School $A$ has $1245$ pupils and school $B$ has $1254$ pupils. Which school has 
 **What you need:** compare two four-digit numbers from left to right.
 
 **Steps:**
-1. In which place do the two numbers first differ?
+1. Compare the school totals from left to right. Where do the digits first differ?
 
 ::solution
 Solution
@@ -310,7 +310,7 @@ Put the numbers $7108$, $7180$, $7018$, $7801$ in order from largest to smallest
 **What you need:** compare place by place from left to right.
 
 **Steps:**
-1. Find the number with the greatest hundreds digit.
+1. The thousands digits match. Which number has the greatest hundreds digit?
 
 ::solution
 Solution
@@ -340,7 +340,7 @@ b) What is the largest four-digit number? What number comes after it?
 **What you need:** adding $1$ to the largest number of one size gives the smallest number of the next size.
 
 **Steps:**
-1. How many digits $9$ does the largest three-digit number have?
+1. How many $9$s are in the greatest three-digit number? What happens when you add one?
 
 ::solution
 Solution
@@ -363,8 +363,8 @@ Using the four digits $3$, $0$, $8$, $5$, each exactly once, make the largest fo
 **What you need:** the thousands digit cannot be $0$.
 
 **Steps:**
-1. Largest number: put the digits in order from greatest to smallest.
-2. Smallest number: pick the smallest thousands digit that is not $0$.
+1. Put the greatest digit first, then arrange the rest from greatest to smallest.
+2. Start with the smallest digit other than $0$. Which digit can you put in the hundreds place now?
 
 ::solution
 Solution

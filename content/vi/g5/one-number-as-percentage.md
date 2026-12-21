@@ -12,11 +12,11 @@ minutes: 15
 
 Lớp 5A có $40$ học sinh, trong đó $30$ bạn biết bơi. Số bạn biết bơi chiếm bao nhiêu phần trăm số học sinh cả lớp?
 
-Nói "phần trăm" là so sánh với $100$ phần bằng nhau, nên việc đầu tiên là đưa câu hỏi của cô về đúng dạng đó. Việc này làm được bằng ba bước đơn giản, và em sẽ thấy vì sao mỗi bước đều đúng.
+Em thử hình dung cả lớp được biểu diễn bằng $100$ phần bằng nhau. Các bạn biết bơi sẽ chiếm bao nhiêu phần? Ta cùng tìm câu trả lời qua ba bước và xem vì sao từng bước lại cần thiết nhé.
 
 ## Cùng khám phá
 
-Việc đầu tiên là so $30$ bạn biết bơi với $40$ bạn cả lớp. Tỉ số của hai số này là $30:40$, hay $\dfrac{30}{40}$.
+Em cần so sánh $30$ bạn biết bơi với tất cả $40$ bạn trong lớp. Tỉ số cần tìm là $30:40$, hay $\dfrac{30}{40}$.
 
 Em nhớ lại: $1\%=\dfrac{1}{100}$, nên chẳng hạn $75\%=\dfrac{75}{100}$. Vì thế ta chỉ cần viết tỉ số trên dưới dạng phân số có mẫu số $100$, là đọc được ngay bao nhiêu phần trăm. Có hai cách.
 
@@ -108,10 +108,10 @@ Vậy đoạn dây đã cắt chiếm $25\%$ sợi dây.
 
 - Tỉ số phần trăm của hai số cho biết số thứ nhất bằng bao nhiêu phần trăm số thứ hai. Nhớ rằng $1\%=\dfrac{1}{100}$.
 - Cách làm: chia, nhân với $100$, viết $\%$. Ví dụ: $30:40=0{,}75$, rồi $0{,}75\times100=75$, được $75\%$.
-- Số "cả" (số em so sánh với) đứng sau và là số chia. Hai số phải cùng đơn vị đo.
+- Số dùng làm mốc so sánh đứng sau và là số chia. Trước khi chia, em nhớ đổi hai số đo về cùng đơn vị.
 - Số thứ nhất nhỏ hơn số thứ hai thì kết quả nhỏ hơn $100\%$; số thứ nhất lớn hơn thì kết quả lớn hơn $100\%$.
 
-Quay lại câu hỏi của cô giáo: chỉ cần chia, nhân với $100$, rồi viết $\%$ là em trả lời được số bạn biết bơi chiếm bao nhiêu phần trăm cả lớp. Em nhớ một điều thôi: số "cả" luôn là số chia. Em hãy làm thêm vài bài luyện tập cho quen tay.
+Quay lại câu hỏi đầu bài, em lấy số bạn biết bơi chia cho số học sinh cả lớp, nhân kết quả với $100$ rồi viết thêm $\%$. Em thấy vì sao số học sinh cả lớp lại là số chia chưa? Hãy thử cách này với các bài tập tiếp theo nhé.
 
 ## Luyện tập
 
@@ -227,7 +227,7 @@ Trong vườn có $40$ cây, trong đó $14$ cây là cây cam. Hỏi cây cam c
 **Kiến thức:** "chiếm bao nhiêu phần trăm số cây trong vườn" nghĩa là lấy số cây cam chia cho số cây cả vườn.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Có $14$ cây cam và $40$ cây cả vườn. Hỏi gì? Cây cam chiếm bao nhiêu phần trăm.
+1. Trong vườn có $14$ cây cam và $40$ cây tất cả. Em sẽ lấy số nào làm mốc để tính tỉ lệ cây cam?
 2. Tính $14:40$, nhân với $100$ rồi viết $\%$.
 
 ::solution
@@ -252,7 +252,7 @@ Quãng đường từ nhà Bình đến trường dài $1{,}5$ km. Sáng nay Bì
 **Kiến thức:** hai số phải cùng đơn vị đo trước khi chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Quãng đường $1{,}5$ km, đã đi $600$ m. Hỏi gì? Đã đi bao nhiêu phần trăm.
+1. Cả quãng đường dài $1{,}5$ km, bạn đã đi $600$ m. Trước khi tính phần trăm, em cần đổi đơn vị nào?
 2. Đổi $1{,}5$ km sang mét.
 3. Tính $600:1500$, nhân với $100$ rồi viết $\%$.
 
@@ -320,7 +320,7 @@ Hôm qua một cửa hàng bán được $80$ quyển vở. Hôm nay cửa hàng
 **Kiến thức:** số đứng sau "bằng bao nhiêu phần trăm" là số dùng để so sánh, nên là số chia. Số lớn hơn thì kết quả lớn hơn $100\%$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hôm qua $80$ quyển, hôm nay $100$ quyển. Hỏi gì? Hôm nay bằng bao nhiêu phần trăm hôm qua.
+1. Cửa hàng bán được $80$ quyển vở hôm qua và $100$ quyển hôm nay. Để so sánh hôm nay với hôm qua, em lấy số nào làm mốc?
 2. Lấy số vở hôm nay chia cho số vở hôm qua.
 3. Nhân với $100$ rồi viết $\%$.
 

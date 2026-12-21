@@ -11,15 +11,15 @@ minutes: 25
 - Tell area from perimeter and solve word problems about area.
 :::
 
-Lan wants to stick coloured paper on a rectangular piece of card $6$ cm long and $4$ cm wide. Each piece of paper is a square with sides of $1$ cm. How many pieces of paper does Lan need to cover the card completely?
+Lan has a rectangular card $6$ cm long and $4$ cm wide. She wants to cover it with coloured paper squares, each with sides of $1$ cm. How many squares will she need if she leaves no gaps or overlaps?
 
-The number of pieces tells you how much surface the card has. This lesson teaches you to measure how much surface a shape has, using area.
+Picture Lan laying out the squares in rows. Once they cover the card, the number of squares tells you its area in square centimetres.
 
 ## The area of a shape
 
 ### Let's explore
 
-Every shape covers part of a flat surface, as a piece of card covers part of a table. The part of a flat surface that a shape covers is called the **area** of the shape.
+Put a notebook on a table. How much of the tabletop does it cover? We call the amount of flat space a shape covers its **area**.
 
 You compare two shapes by counting how many equal squares each is made of. Shape $A$ has $2$ rows with $3$ squares in each row:
 
@@ -175,14 +175,14 @@ $$45-9=36\ (\text{cm}^2).$$
 
 ## Summary
 
-- Area is the part of a flat surface a shape covers; a shape made of more squares has the greater area.
-- The unit of area is the square centimetre ($\text{cm}^2$).
+- Cover each shape with squares of the same size, leaving no gaps or overlaps. The shape that needs more squares has the greater area.
+- One unit we use to measure area is the square centimetre ($\text{cm}^2$).
 - Area of a rectangle $=$ length $\times$ width; area of a square $=$ side $\times$ side.
-- Do not mix up area and perimeter; always convert to the same unit before multiplying.
+- Perimeter measures the distance round the edge. Area measures the space inside. Use the same unit for both lengths before multiplying.
 
 ## Practice
 
-**A question to start with.** How many squares are in each row?
+**A question to start with.** How many squares are in one row? Do the rows match?
 
 :::exercise
 A shape is made of two rows of $1\ \text{cm}^2$ squares with $5$ squares in each row. Find the area of the shape.
@@ -191,7 +191,7 @@ A shape is made of two rows of $1\ \text{cm}^2$ squares with $5$ squares in each
 **What you need:** the area equals the number of $1\ \text{cm}^2$ squares.
 
 **Steps:**
-1. How many squares are there altogether?
+1. Each square covers one square centimetre. How many squares are in both rows altogether?
 
 ::solution
 The shape is made of two rows of squares with $5$ squares in each row, so the number of squares is
@@ -212,7 +212,7 @@ Find the area of a rectangle $8$ cm long and $3$ cm wide.
 **What you need:** area of a rectangle $=$ length $\times$ width.
 
 **Steps:**
-1. Write the multiplication $8\times 3$.
+1. Work out $8\times 3$. Which unit of area goes after your answer?
 
 ::solution
 To find the area of a rectangle, we multiply its length by its width (in the same unit).
@@ -232,7 +232,7 @@ Find the area of a square with sides of $7$ cm.
 **What you need:** area of a square $=$ side $\times$ side.
 
 **Steps:**
-1. Write the multiplication $7\times 7$.
+1. The length and width of a square are equal. Try $7\times 7$.
 
 ::solution
 To find the area of a square, we multiply the length of a side by itself.
@@ -252,8 +252,8 @@ The lid of a biscuit tin is a rectangle $15$ cm long and $9$ cm wide. What is th
 **What you need:** multiply a two-digit number by a one-digit number.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Write the multiplication $15\times 9$.
+1. What shape is the lid? Do you know its length and width?
+2. To find the area of the lid, work out $15\times 9$.
 
 ::solution
 Solution
@@ -273,7 +273,7 @@ Shape $A$ is a rectangle $9$ cm long and $4$ cm wide. Shape $B$ is a square with
 **What you need:** find the area of each shape, then compare.
 
 **Steps:**
-1. Work out $9\times 4$ and $6\times 6$.
+1. Work out $9\times 4$ and $6\times 6$, then compare the areas. What do you notice?
 
 ::solution
 Shape $A$ is a rectangle, so its area is
@@ -296,8 +296,8 @@ A rectangular sheet of paper is $10$ cm long and $6$ cm wide. A square with side
 **What you need:** this problem has two steps: find two areas, then subtract.
 
 **Steps:**
-1. Find the area of the sheet and the area of the square cut out.
-2. Subtract the area of the square from the area of the sheet.
+1. What was the area of the whole sheet? How much area did the square cover?
+2. Subtract the area cut out from the original area.
 
 ::solution
 Solution
@@ -323,7 +323,7 @@ Remember numerical expressions. A piece of card is made of two rectangles joined
 **What you need:** multiply first, then add.
 
 **Steps:**
-1. Write the area of each rectangle, then add.
+1. Write a multiplication for each rectangle and join the two products with a plus sign. Which operations come first?
 
 ::solution
 Solution
@@ -347,8 +347,8 @@ A square has a perimeter of $24$ cm. Find the area of the square.
 **What you need:** a square has $4$ equal sides.
 
 **Steps:**
-1. Find the length of one side from the perimeter.
-2. Find the area.
+1. The sides of the square are equal. What can you divide the perimeter by to find one side length?
+2. Multiply that side length by itself.
 
 ::solution
 Solution

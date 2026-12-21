@@ -12,15 +12,15 @@ minutes: 15
 
 Giờ xếp hàng, lớp $4$A có $18$ bạn đứng thành các cặp và không ai bị lẻ. Lớp $4$B có $19$ bạn thì thừa một bạn đứng một mình. Số bạn của lớp nào xếp vừa đủ cặp?
 
-Hai số $18$ và $19$ đứng sát nhau mà lại khác nhau ở một điểm quan trọng. Điểm đó là gì? Biết rồi, chỉ cần liếc qua một số là em nói được nó chẵn hay lẻ.
+Từ $18$ bạn lên $19$ bạn, chỉ thêm một bạn mà cách xếp hàng đã khác. Làm sao biết một lớp có thể xếp vừa đủ cặp mà không cần gọi các bạn ra xếp thử?
 
 ## Cùng khám phá
 
-Muốn biết có xếp đủ cặp không, ta chia số bạn cho $2$, vì mỗi cặp có $2$ bạn:
+Mỗi cặp có $2$ bạn. Em thử chia số bạn của từng lớp cho $2$ rồi so sánh hai số dư nhé.
 
 - $18:2=9$, dư $0$. Có $9$ cặp, không thừa ai.
 - $19:2=9$, dư $1$. Có $9$ cặp và thừa $1$ bạn.
-Số dư chính là chỗ khác nhau giữa hai lớp.
+Hai lớp xếp được số cặp như nhau. Em thấy hai số dư khác nhau thế nào?
 
 Số $18$ chia hết cho $2$, ta gọi là **số chẵn**. Số $19$ chia cho $2$ dư $1$, ta gọi là **số lẻ**. Nói cách khác, số chẵn xếp đủ cặp, còn số lẻ luôn thừa một.
 
@@ -34,11 +34,11 @@ Bây giờ em nhìn các chữ số tận cùng. Các số chẵn nhỏ: $0$, $2
 - Hai số chẵn liên tiếp hơn kém nhau $2$ đơn vị. Hai số lẻ liên tiếp cũng hơn kém nhau $2$ đơn vị.
 :::
 
-Vì sao chỉ cần nhìn chữ số tận cùng? Vì mọi hàng khác (chục, trăm, nghìn, …) đều chia hết cho $2$. Phần còn lại, tức là chẵn hay lẻ, chỉ do hàng đơn vị quyết định.
+Vì sao chỉ cần nhìn chữ số tận cùng? Cứ đủ một chục là ta ghép được trọn các cặp vì một chục chia hết cho $2$. Em chỉ cần xem số bạn ở hàng đơn vị có ghép vừa đủ cặp không.
 
 ## Ví dụ
 
-Ta bắt đầu bằng việc nhận biết số chẵn, số lẻ. Em chỉ cần nhìn chữ số tận cùng.
+Em thử che các chữ số khác, chỉ để lộ hàng đơn vị. Em có nhận ra số nào chẵn, số nào lẻ không?
 
 :::example Nhận biết
 Trong các số $3\,406$; $5\,719$; $80\,000$; $99\,997$, số nào là số chẵn, số nào là số lẻ?
@@ -76,7 +76,7 @@ $$48,\quad 48+2=50,\quad 50+2=52.$$
 Vậy ba số chẵn liên tiếp là $48$, $50$, $52$.
 :::
 
-Có khi đề cho sẵn các chữ số và ta phải lập số chẵn từ chúng. Chữ số tận cùng là chỗ cần nghĩ đến đầu tiên.
+Nếu phải lập số chẵn từ những chữ số cho sẵn, em có thể chọn chữ số nào cho hàng đơn vị?
 
 :::example Lập số chẵn
 Từ ba chữ số $1$, $2$, $5$ (mỗi chữ số dùng một lần), lập tất cả các số chẵn có ba chữ số.
@@ -86,7 +86,7 @@ Từ ba chữ số $1$, $2$, $5$ (mỗi chữ số dùng một lần), lập t�
 Vậy có hai số chẵn là $152$ và $512$.
 :::
 
-Cuối cùng là một bài toán gần với đời sống: số nhà trên một con đường.
+Khi đi trên phố, em có để ý những số nhà ở cùng một bên đường không?
 
 :::example Số nhà
 Các nhà bên phải đường Hoa Lan được đánh số chẵn liên tiếp: $2$, $4$, $6$, … Nhà thứ $10$ có số mấy?
@@ -122,12 +122,12 @@ Số thứ $10$ trong dãy là $20$. Vậy nhà thứ $10$ có số $20$.
 - Số chẵn chia hết cho $2$; chữ số tận cùng là $0$, $2$, $4$, $6$, $8$.
 - Số lẻ chia cho $2$ dư $1$; chữ số tận cùng là $1$, $3$, $5$, $7$, $9$.
 - Hai số chẵn (hoặc hai số lẻ) liên tiếp hơn kém nhau $2$ đơn vị.
-- Muốn biết một số là chẵn hay lẻ, chỉ cần nhìn chữ số tận cùng.
-Vậy hai lớp ở đầu bài khác nhau ở số dư: lớp xếp đủ cặp có số bạn là số chẵn, lớp thừa một bạn có số bạn là số lẻ. Em chỉ cần nhớ một điều: nhìn chữ số tận cùng. Luyện tập vài bài, em sẽ thấy quen ngay.
+- Để biết một số chẵn hay lẻ, em chỉ cần xem chữ số hàng đơn vị.
+Xem lại hai lớp lúc xếp hàng nhé. Lớp nào có số bạn chẵn thì ai cũng có bạn đứng cùng. Lớp nào có số bạn lẻ thì còn một bạn đứng riêng. Nhìn chữ số cuối của mỗi số, em có đoán được ngay lớp nào còn dư một bạn không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chỉ nhìn một chữ số, em có thể biết số chẵn hay lẻ không?
+**Gợi ý cho bài đầu.** Nếu chỉ được nhìn một chữ số để biết số chẵn hay lẻ, em sẽ nhìn hàng nào?
 
 :::exercise
 Trong các số $7\,482$; $6\,135$; $20\,508$; $9\,999$, những số nào là số chẵn?
@@ -136,7 +136,7 @@ Trong các số $7\,482$; $6\,135$; $20\,508$; $9\,999$, những số nào là s
 **Kiến thức:** số chẵn có chữ số tận cùng là $0$, $2$, $4$, $6$, $8$.
 
 **Gợi ý các bước:**
-1. Viết chữ số tận cùng của mỗi số.
+1. Khoanh chữ số hàng đơn vị của mỗi số.
 2. Chọn những số có chữ số tận cùng chẵn.
 
 ::solution
@@ -161,7 +161,7 @@ b) Viết ba số lẻ liên tiếp bắt đầu từ $49$.
 
 **Gợi ý các bước:**
 1. Cộng thêm $2$ vào số đầu để được số thứ hai.
-2. Cộng thêm $2$ nữa để được số thứ ba.
+2. Từ số thứ hai, em cũng bước thêm $2$ đơn vị. Số mới có cùng tính chẵn lẻ với số đầu không?
 
 ::solution
 Hai số chẵn liên tiếp hơn kém nhau $2$ đơn vị, hai số lẻ liên tiếp cũng hơn kém nhau $2$ đơn vị.
@@ -184,7 +184,7 @@ b) Tìm số lẻ bé nhất có ba chữ số khác nhau.
 
 **Gợi ý các bước:**
 1. Ý a): xếp các chữ số lớn ở hàng cao, kiểm tra hàng đơn vị.
-2. Ý b): bắt đầu từ chữ số đầu bé nhất khác $0$.
+2. Ý b) Chọn chữ số đầu bé nhất khác $0$. Em cần để lại một chữ số như thế nào cho hàng đơn vị?
 
 ::solution
 a) Để số có bốn chữ số khác nhau là lớn nhất, ta chọn các chữ số lớn nhất, xếp từ lớn đến bé: $9$, $8$, $7$, $6$. Số $9\,876$ có chữ số tận cùng là $6$ nên là số chẵn.
@@ -206,7 +206,7 @@ Tổng của hai số lẻ là số chẵn hay số lẻ? Em hãy thử với ba
 
 **Gợi ý các bước:**
 1. Tính ba tổng.
-2. Nhìn chữ số tận cùng của mỗi tổng.
+2. Nhìn chữ số cuối của từng tổng. Các tổng có điểm gì chung?
 
 ::solution
 Ta tính tổng của từng cặp số:
@@ -229,7 +229,7 @@ Bình nói: "$1\,250$ là số lẻ vì nó có chữ số $5$". Bình sai ở �
 
 **Gợi ý các bước:**
 1. Chữ số tận cùng của $1\,250$ là gì?
-2. Chia thử $1\,250:2$.
+2. Em thử tính $1\,250:2$. Số dư cho em biết điều gì về lời của Bình?
 
 ::solution
 Một số là số chẵn hay số lẻ phụ thuộc vào chữ số tận cùng, không phụ thuộc vào việc số đó có chứa chữ số $5$ hay không.
@@ -254,7 +254,7 @@ b) Trường hợp nào có bạn bị thừa?
 
 **Gợi ý các bước:**
 1. Đặt tính chia cho $2$.
-2. Xem số dư.
+2. Số dư cho biết mấy bạn chưa có người đứng cùng?
 
 ::solution
 a) Ta thực hiện hai phép chia:
@@ -275,7 +275,7 @@ Một dãy nhà đánh số lẻ liên tiếp: $15$, $17$, $19$, …. Hỏi nhà
 
 **Gợi ý các bước:**
 1. Liệt kê các số lẻ liên tiếp từ $15$ đến $25$.
-2. Đếm.
+2. Tính ngôi nhà đầu tiên là nhà thứ nhất rồi đếm lần lượt đến cuối dãy vừa viết.
 
 ::solution
 Dãy các số lẻ liên tiếp, mỗi số hơn số liền trước $2$ đơn vị:
@@ -298,7 +298,7 @@ Có bao nhiêu số chẵn có hai chữ số? Có bao nhiêu số lẻ có hai 
 
 **Gợi ý các bước:**
 1. Số có hai chữ số đi từ $10$ đến $99$: có bao nhiêu chục?
-2. Nhân số chục với $5$.
+2. Mỗi nhóm có $5$ số chẵn. Có bao nhiêu số lẻ trong cùng nhóm? Em thử tính cho tất cả các nhóm.
 
 ::solution
 Các số có hai chữ số là các số từ $10$ đến $99$. Ta chia chúng thành các chục: $10$–$19$, $20$–$29$, ..., $90$–$99$. Có $9$ chục như vậy.

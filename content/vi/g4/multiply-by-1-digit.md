@@ -13,18 +13,18 @@ minutes: 25
 
 Thư viện trường tiểu học nhận về $3$ thùng sách, mỗi thùng có $1\,245$ quyển và dự định chia đều số sách đó cho $5$ lớp.
 
-Thư viện nhận tất cả bao nhiêu quyển sách? Mỗi lớp được chia bao nhiêu quyển? Hai phép tính này đều có số lớn nhân hoặc chia với một số có một chữ số, và bài này dạy em làm chúng gọn gàng, không nhầm.
+Muốn biết mỗi lớp nhận được bao nhiêu quyển sách, em cần tìm số sách trong cả ba thùng trước. Em sẽ dùng phép tính nào để gộp sách, rồi dùng phép tính nào để chia đều?
 
 ## Nhân với số có một chữ số
 
 ### Cùng khám phá
 
-Em tách $1\,245$ thành các hàng rồi nhân từng hàng với $3$:
+Em thử tách $1\,245$ theo từng hàng rồi nhân từng phần với $3$.
 
 - $5\times3=15$ (đơn vị), $40\times3=120$, $200\times3=600$, $1\,000\times3=3\,000$.
 - Cộng lại: $15+120+600+3\,000=3\,735$.
 
-Ta tính được $1\,245\times3=3\,735$. Cách tách này khá dài nên ta đặt tính dọc, nhân từ phải sang trái và nhớ sang hàng kế tiếp khi tích đạt từ $10$ trở lên.
+Cộng các tích lại, em được $1\,245\times3=3\,735$. Để viết gọn hơn, em đặt tính dọc. Nhân từ phải sang trái, nếu kết quả ở một hàng từ $10$ trở lên, em nhớ sang hàng bên trái.
 
 $$\begin{array}{r} 1245 \\ \times\ \ \ \ 3 \\ \hline 3735 \end{array}$$
 
@@ -189,14 +189,14 @@ Vậy cần ít nhất $143$ hộp.
 ## Tóm tắt
 
 - Nhân số có nhiều chữ số với số có một chữ số: nhân từng hàng từ phải sang trái, nhớ sang hàng bên trái khi tích từ $10$ trở lên.
-- Chia: chia, nhân, trừ rồi hạ chữ số, từ hàng cao nhất sang hàng thấp nhất.
+- Khi chia, em bắt đầu từ bên trái. Mỗi lượt, em chia, nhân, trừ rồi hạ chữ số tiếp theo nếu còn.
 - Số dư luôn bé hơn số chia; nếu số dư bằng $0$ thì đó là phép chia hết.
 - Thử lại phép chia: $\text{thương}\times\text{số chia}+\text{số dư}=\text{số bị chia}$.
-- Khi chia có dư trong bài toán thực tế, em xem phần dư có cần thêm một đơn vị nữa không.
+- Nếu phép chia có dư, em đọc lại câu hỏi. Phần còn dư có cần thêm một chỗ, một hộp hay một chuyến xe không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Lượt nhân ở hàng đơn vị có cần nhớ không?
+**Gợi ý cho bài đầu.** Em thử nhân ở hàng đơn vị trước. Có cần nhớ không?
 
 :::exercise
 Đặt tính rồi tính: $2\,413\times3$.
@@ -206,7 +206,7 @@ Vậy cần ít nhất $143$ hộp.
 
 **Gợi ý các bước:**
 1. Đặt $3$ dưới hàng đơn vị của $2\,413$.
-2. Nhân từng chữ số với $3$, xem có tích nào từ $10$ trở lên không.
+2. Nhân lần lượt từ phải sang trái với $3$. Có tích nào từ $10$ trở lên không?
 
 ::solution
 Đặt tính rồi nhân lần lượt từ phải sang trái, mỗi lần nhân $3$ với một chữ số của $2\,413$.
@@ -236,7 +236,7 @@ Vậy $2\,413\times3=7\,239$.
 
 **Gợi ý các bước:**
 1. Hàng đơn vị: $5\times8=40$, viết $0$ nhớ $4$.
-2. Làm tiếp với các hàng chục, trăm, nghìn, nhớ cộng vào tích mới.
+2. Sang mỗi hàng tiếp theo, em cộng số nhớ vào tích vừa tìm được.
 
 ::solution
 Đặt tính rồi nhân lần lượt từ phải sang trái, mỗi lần nhân $5$ với một chữ số của $3\,658$.
@@ -266,7 +266,7 @@ Vậy $3\,658\times5=18\,290$.
 
 **Gợi ý các bước:**
 1. $6$ bé hơn $8$, lấy $64$: $64:8=?$
-2. Hạ lần lượt $8$ và $0$.
+2. Hạ $8$ rồi hạ $0$. Thương có mấy chữ số?
 
 ::solution
 Đặt tính rồi chia lần lượt từ trái sang phải.
@@ -294,7 +294,7 @@ Vậy $6\,480:8=810$.
 
 **Gợi ý các bước:**
 1. $9:6=1$ (dư $3$), hạ $2$ được $32$.
-2. Làm tiếp, rồi thử lại.
+2. Chia đến hết rồi thử lại.
 
 ::solution
 Đặt tính rồi chia lần lượt từ trái sang phải.
@@ -323,7 +323,7 @@ Mỗi ngày Lan bỏ vào ống heo $2\,500$ đồng. Hỏi sau $7$ ngày, Lan b
 **Kiến thức:** số tiền mỗi ngày nhân số ngày.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Mỗi ngày $2\,500$ đồng, $7$ ngày. Đề hỏi gì? Tổng số tiền.
+1. Lan để dành $2\,500$ đồng mỗi ngày trong $7$ ngày. Em cần cộng mấy khoản tiền bằng nhau?
 2. Làm phép tính gì? Nhớ ghi đơn vị.
 
 ::solution
@@ -348,7 +348,7 @@ Một vườn cam thu hoạch được $4\,860$ kg cam. Người ta đóng đề
 **Kiến thức:** chia đều thì dùng phép chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Số cam được chia đều vào mấy thùng?
 2. Đặt tính chia $4\,860:9$ rồi thử lại bằng phép nhân.
 
 ::solution
@@ -375,7 +375,7 @@ Em hãy nhớ lại bài hình thoi. Một khu đất hình thoi có cạnh $125
 **Kiến thức:** chu vi hình thoi $P=a\times4$.
 
 **Gợi ý các bước:**
-1. Tính chu vi khu đất.
+1. Tìm độ dài hàng rào bao quanh hình thoi.
 2. Chia chu vi cho khoảng cách giữa hai cột.
 
 ::solution
@@ -403,7 +403,7 @@ Tìm thương và số dư của phép chia $2\,009:5$, rồi thử lại.
 **Kiến thức:** gặp chữ số $0$ thì viết $0$ ở thương; số dư bé hơn $5$.
 
 **Gợi ý các bước:**
-1. $20:5=?$ Hạ $0$, rồi hạ $9$.
+1. $20:5=?$ Khi hạ $0$, em ghi gì vào thương trước khi hạ $9$?
 2. Thử lại: $\text{thương}\times5+\text{số dư}$.
 
 ::solution
@@ -432,7 +432,7 @@ Một phép chia có số chia là $6$, thương là $125$ và số dư là $5$.
 
 **Gợi ý các bước:**
 1. Tính $125\times6$.
-2. Cộng thêm số dư.
+2. Cộng số dư vào tích vừa tìm.
 
 ::solution
 Trong phép chia có dư, ta có: số bị chia $=$ thương $\times$ số chia $+$ số dư.
@@ -457,7 +457,7 @@ Tìm số nhỏ nhất có bốn chữ số chia hết cho $7$.
 
 **Gợi ý các bước:**
 1. Chia $1\,000$ cho $7$, xem số dư là bao nhiêu.
-2. Cần thêm bao nhiêu vào $1\,000$ để số dư thành $0$?
+2. Cần thêm ít nhất bao nhiêu vào $1\,000$ để số dư bằng $0$?
 
 ::solution
 Số nhỏ nhất có bốn chữ số là $1\,000$. Ta tìm số nhỏ nhất không nhỏ hơn $1\,000$ mà chia hết cho $7$.

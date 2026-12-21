@@ -11,9 +11,9 @@ minutes: 20
 - Biết tính biểu thức có dấu ngoặc và viết biểu thức cho bài toán có lời văn.
 :::
 
-Lan có $20$ viên bi và mua thêm $3$ túi bi, mỗi túi có $4$ viên. Hỏi Lan có tổng cộng bao nhiêu viên bi?
+Lan đã có $20$ viên bi. Bạn mua thêm $3$ túi, mỗi túi có $4$ viên bi. Em tính giúp Lan xem bây giờ bạn có tất cả bao nhiêu viên bi nhé.
 
-Em viết được một biểu thức: $20+3\times 4$. Nhưng nếu em cộng $20+3$ trước rồi nhân với $4$ thì được $92$, còn nếu em nhân $3\times 4$ trước thì được số khác. Số nào đúng? Bài này dạy em thứ tự thực hiện các phép tính.
+Nhìn vào $20+3\times 4$, em sẽ tính phần nào trước? Nếu cộng $20+3$ rồi nhân với $4$, em được $92$. Nếu tính $3\times 4$ trước, em lại được kết quả khác. Cách nào giúp em đếm đúng số bi Lan vừa mua?
 
 ## Cùng khám phá
 
@@ -31,7 +31,7 @@ Một dãy các số nối với nhau bằng các dấu phép tính, như $20+3\
 - Biểu thức có dấu ngoặc $(\ )$: tính trong dấu ngoặc trước.
 :::
 
-Vì sao nhân, chia làm trước? Vì $3\times 4$ là một nhóm đứng liền nhau: nó nói "$3$ túi, mỗi túi $4$ viên". Còn dấu ngoặc là cách em ra lệnh: "Hãy làm phần này trước".
+Em thấy vì sao ta nhân trước trong bài này chưa? Phép tính $3\times 4$ cho biết số bi trong $3$ túi, mỗi túi $4$ viên. Nếu có dấu ngoặc, em tính phần trong ngoặc trước.
 
 ## Ví dụ
 
@@ -117,13 +117,13 @@ $$20+3\times 4-7=20+12-7=32-7=25.$$
 ## Tóm tắt
 
 - Biểu thức số là dãy số nối bằng các dấu phép tính; kết quả là giá trị của biểu thức.
-- Chỉ có cộng, trừ hoặc chỉ có nhân, chia: tính từ trái sang phải.
-- Có cả cộng, trừ và nhân, chia: nhân, chia trước, cộng, trừ sau.
-- Có dấu ngoặc: tính trong ngoặc trước.
+- Nếu chỉ có cộng và trừ hoặc chỉ có nhân và chia, em tính từ trái sang phải.
+- Khi có cả hai nhóm phép tính, em làm nhân và chia trước, rồi mới cộng và trừ.
+- Gặp dấu ngoặc, em tính phần trong ngoặc trước.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong biểu thức này, em thực hiện phép tính nào trước?
+**Gợi ý cho bài đầu.** Phép cộng và phép trừ cùng có mặt. Phép nào ở bên trái?
 
 :::exercise
 Tính giá trị của biểu thức: $90-25+17$.
@@ -132,7 +132,7 @@ Tính giá trị của biểu thức: $90-25+17$.
 **Kiến thức:** chỉ có cộng và trừ thì tính từ trái sang phải.
 
 **Gợi ý các bước:**
-1. Tính $90-25$ trước.
+1. Đi từ trái sang phải, em tính $90-25$ rồi cộng tiếp.
 
 ::solution
 Biểu thức $90-25+17$ chỉ có phép trừ và phép cộng, nên ta tính từ trái sang phải.
@@ -155,7 +155,7 @@ Tính giá trị của biểu thức: $63:7\times 4$.
 **Kiến thức:** chỉ có chia và nhân thì tính từ trái sang phải.
 
 **Gợi ý các bước:**
-1. Tính $63:7$ trước.
+1. Nhân và chia cùng thứ tự ưu tiên. Em tính $63:7$ trước rồi nhân tiếp.
 
 ::solution
 Biểu thức $63:7\times 4$ chỉ có phép chia và phép nhân, nên ta tính từ trái sang phải.
@@ -178,7 +178,7 @@ Tính giá trị của biểu thức: $15+4\times 6$.
 **Kiến thức:** nhân, chia trước, cộng, trừ sau.
 
 **Gợi ý các bước:**
-1. Phép nào tính trước?
+1. Giữa phép cộng và phép nhân, em làm phép nào trước?
 
 ::solution
 Biểu thức $15+4\times 6$ có cả phép cộng và phép nhân, không có dấu ngoặc, nên ta thực hiện phép nhân trước, rồi đến phép cộng.
@@ -201,7 +201,7 @@ Tính giá trị của biểu thức: $56-28:4$.
 **Kiến thức:** chia trước, trừ sau.
 
 **Gợi ý các bước:**
-1. Tính $28:4$ trước.
+1. Tính $28:4$ trước. Em sẽ trừ đi số nào?
 
 ::solution
 Biểu thức $56-28:4$ có cả phép trừ và phép chia, không có dấu ngoặc, nên ta thực hiện phép chia trước, rồi đến phép trừ.
@@ -224,8 +224,8 @@ Tính giá trị của hai biểu thức $(24+36):6$ và $24+36:6$. Hai giá tr�
 **Kiến thức:** dấu ngoặc làm thay đổi thứ tự tính.
 
 **Gợi ý các bước:**
-1. Biểu thức thứ nhất: tính trong ngoặc trước.
-2. Biểu thức thứ hai: tính phép chia trước.
+1. Ở biểu thức đầu, dấu ngoặc bao quanh phép tính nào?
+2. Bỏ dấu ngoặc đi, em cần chia trước hay cộng trước?
 
 ::solution
 Với biểu thức $(24+36):6$, ta tính phần trong ngoặc trước, rồi chia:
@@ -254,8 +254,8 @@ Một cửa hàng có $5$ thùng nước, mỗi thùng $12$ chai, và có thêm 
 **Kiến thức:** viết biểu thức theo thứ tự của câu chuyện, nhớ nhân trước.
 
 **Gợi ý các bước:**
-1. Số chai trong $5$ thùng là $5\times 12$.
-2. Cộng chai lẻ, rồi trừ số chai đã bán.
+1. Muốn đếm số chai trong $5$ thùng, em tính $5\times 12$.
+2. Cộng thêm số chai lẻ. Sau khi bán, em cần trừ đi bao nhiêu chai?
 
 ::solution
 Bài giải
@@ -281,7 +281,7 @@ Em nhớ lại bài toán hai bước. Nhà Hà nuôi $8$ con gà, số vịt g�
 **Kiến thức:** số vịt là $8\times 3$; số gà và vịt là tổng.
 
 **Gợi ý các bước:**
-1. Viết biểu thức có số gà cộng với số vịt.
+1. Em dùng phép nhân nào để tìm số vịt trước khi cộng với số gà?
 
 ::solution
 Bài giải
@@ -306,7 +306,7 @@ Thêm một cặp dấu ngoặc vào biểu thức $30-10+5$ để giá trị c�
 **Kiến thức:** không có ngoặc thì $30-10+5=25$; ngoặc làm đổi thứ tự tính.
 
 **Gợi ý các bước:**
-1. Thử đặt ngoặc quanh $10+5$.
+1. Thử đặt $10+5$ trong ngoặc. Khi đó em trừ đi bao nhiêu?
 
 ::solution
 Khi không có dấu ngoặc, ta tính từ trái sang phải:

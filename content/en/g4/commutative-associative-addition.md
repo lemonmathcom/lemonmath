@@ -11,15 +11,15 @@ minutes: 20
 - Solve word problems by grouping the addends in a convenient way.
 :::
 
-Nam collects waste paper (made-up numbers): $38$ kg in the first week, $47$ kg in the second week and $62$ kg in the third week. How many kilograms of waste paper does Nam collect in the three weeks altogether?
+Suppose Nam collects $38$ kg of paper for recycling in the first week, $47$ kg in the second and $62$ kg in the third. Which two amounts would you add first to find the total for all three weeks quickly?
 
-You could add from left to right. But if you notice that $38+62=100$, the calculation becomes much quicker. This lesson shows you why you are allowed to do this.
+Try pairing the first and last weeks. Since $38+62=100$, you only need to add the second week’s amount to a hundred. Why does changing the order leave the total unchanged?
 
 ## The commutative property
 
 ### Let's explore
 
-Work out two sums: $38+47=85$ and $47+38=85$. The two sums are equal. Try two other numbers: $125+378=503$ and $378+125=503$. Equal again.
+Compare $38+47=85$ with $47+38=85$. What changed? What stayed the same? Try again with $125+378=503$ and $378+125=503$.
 
 When you swap two addends, the sum does not change. This is the commutative property of addition.
 
@@ -66,7 +66,7 @@ Work out $(46+54)+17$ and $46+(54+17)$. What do you notice?
 
 ## Calculating quickly
 
-The commutative and associative properties let you swap and group the addends in any way you like. It is best to group numbers whose sum is a round number of tens, hundreds or thousands, to make the calculation quick.
+Use the commutative property to swap addends and the associative property to group them. Before you add, look for a pair that makes a multiple of ten, a hundred or a thousand.
 
 Add three numbers quickly.
 
@@ -151,11 +151,11 @@ Answer: $672$ kg of rice.
 - The commutative property: $a+b=b+a$. Swapping the addends does not change the sum.
 - The associative property: $(a+b)+c=a+(b+c)$. Grouping the addends in a different way does not change the sum.
 - Adding $0$: $a+0=0+a=a$.
-- To calculate quickly, group numbers whose sum is a round number of tens, hundreds or thousands. Subtraction is not commutative.
+- Look for pairs that add up to a multiple of ten, a hundred or a thousand. Remember that subtraction is not commutative.
 
 ## Practice
 
-**A question to start with.** Which addends already appear on both sides?
+**A question to start with.** Can you point to the addend that appears on both sides?
 
 :::exercise
 Write the right number in the gap: $245+138=138+\ \ldots$
@@ -165,7 +165,7 @@ Write the right number in the gap: $245+138=138+\ \ldots$
 
 **Steps:**
 1. Do both sides have the same addends?
-2. Which addend is missing on the right-hand side?
+2. Which number on the left is missing on the right?
 
 ::solution
 By the commutative property of addition, swapping the two addends does not change the sum: $a+b=b+a$.
@@ -184,7 +184,7 @@ Work out in a convenient way: $46+38+54$.
 **What you need:** group two numbers whose sum is a round number of hundreds.
 
 **Steps:**
-1. Find two numbers whose sum is a round number of hundreds.
+1. Which two numbers add up to a hundred?
 2. Group those two, then add the remaining number.
 
 ::solution
@@ -205,7 +205,7 @@ Work out in a convenient way: $173+84+27$.
 **What you need:** group numbers whose sum is a round number of hundreds.
 
 **Steps:**
-1. Which two numbers have ones digits that add to $10$?
+1. Look for two ones digits that add up to $10$.
 2. Group those two, then add the remaining number.
 
 ::solution
@@ -226,7 +226,7 @@ Work out in a convenient way: $36+17+64+83$.
 **What you need:** group into two pairs with sums that are round numbers of hundreds.
 
 **Steps:**
-1. Find the pair that makes $100$ with $36$.
+1. To make $100$, what do you add to $36$?
 2. Find the pair that makes $100$ with $17$.
 
 ::solution
@@ -247,7 +247,7 @@ Find $x$: $x+245=245+78$.
 **What you need:** use the commutative property to compare the two sides.
 
 **Steps:**
-1. Rewrite the right-hand side using the commutative property.
+1. Swap the two addends on the right.
 2. Compare the two sides to find $x$.
 
 ::solution
@@ -271,7 +271,7 @@ Three classes (made-up numbers) collect $125$ kg, $247$ kg and $175$ kg of waste
 **What you need:** "the three classes altogether" means putting together: use addition, and group the numbers in a convenient way.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many classes collected paper?
 2. Which two numbers have a sum that is a round number of hundreds?
 3. Group those two, then add the remaining number.
 
@@ -295,7 +295,7 @@ A shop (made-up numbers) sells $2\,450\,000$ dong of goods on the first day, $1\
 **What you need:** group numbers whose sum is a round number of millions.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What were the sales on each day?
 2. Which two numbers have a sum of $3\,000\,000$?
 3. Group those two, then add the remaining number.
 
@@ -319,7 +319,7 @@ Remember the lesson on adding numbers with many digits. Work out in a convenient
 **What you need:** group two numbers whose sum is a round number of thousands or millions.
 
 **Steps:**
-1. Find two numbers whose sum is a round number.
+1. Which pair adds up to a million?
 2. Group them, then add the remaining number.
 
 ::solution
@@ -341,7 +341,7 @@ Lan works out: $37+48+63=(37+63)+48=100+48=138$. Check Lan's working. If it is w
 
 **Steps:**
 1. Is the grouping $(37+63)+48$ correct?
-2. Check each calculation.
+2. Check the last addition.
 
 ::solution
 The grouping $(37+63)+48$ is correct because $37+63=100$. But $100+48=148$, not $138$. So Lan made a mistake in the last step.
@@ -359,7 +359,7 @@ Calculate quickly: $1+2+3+4+5+6+7+8+9$.
 
 **Steps:**
 1. What do you add to $1$ to make $10$? Do the same for $2$, $3$ and $4$.
-2. Which number has no partner?
+2. Which number is left over?
 
 ::solution
 We make pairs of numbers whose sum is $10$: $1+9$, $2+8$, $3+7$, $4+6$. The number $5$ is left without a partner.

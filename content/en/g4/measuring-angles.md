@@ -11,15 +11,15 @@ minutes: 20
 - Find the size of an angle when angles are joined or split, and draw an angle of a given size.
 :::
 
-At $3$ o'clock, the two hands of a clock make a right angle. At $2$ o'clock, do the two hands make an angle bigger or smaller than a right angle? How many degrees is that angle?
+Picture a clock at $3$ o’clock. Its hands form a right angle. Now imagine the clock at $2$ o’clock. Is the smaller angle between the hands wider or narrower than a right angle? How many degrees does it measure?
 
-To answer, you need to know how to measure an angle and what the different kinds of angle are called. This lesson teaches you both.
+Make a guess first. Then use a protractor to check your guess and name the angle.
 
 ## Measuring angles and the degree
 
 ### Let's explore
 
-Two arms $BA$ and $BC$ that start from the same point $B$ make an angle. The point $B$ is the vertex of the angle, and $BA$ and $BC$ are its two arms. We call this angle angle $\angle ABC$.
+Trace the arms $BA$ and $BC$ in the picture. Both start at $B$. We call $B$ the vertex, and $BA$ and $BC$ are the arms of $\angle ABC$.
 
 :::diagram Angle $\angle ABC$
 alt: An angle with vertex B, arm BA horizontal and arm BC tilted upwards, measuring 50 degrees
@@ -31,11 +31,11 @@ segment B A
 segment B C
 :::
 
-To measure an angle, you use a protractor:
+Here’s how to position and read your protractor.
 
 - Put the centre of the protractor on the vertex $B$.
 - Line up the $0$ mark of the protractor with the arm $BA$.
-- See which mark the arm $BC$ passes through: here it is the mark $50$.
+- Follow the same scale until you reach the mark where $BC$ crosses it. Here the reading is $50$.
 
 We say the size of angle $\angle ABC$ is $50$ degrees, and we write $\angle ABC=50^\circ$.
 
@@ -52,7 +52,7 @@ To measure an angle with a protractor:
 A right angle measures $90^\circ$.
 :::
 
-Why do you only need to read one number? Because the $0$ mark is exactly on the first arm, so the number at the second arm tells you how many degrees that arm has turned from the first arm.
+Which of the two scales should you read? Choose the one that starts at $0$ on the first arm. Follow that scale to the second arm to find the angle in degrees.
 
 We start by reading the size of an angle.
 
@@ -62,7 +62,7 @@ How many degrees is angle $\angle ABC$ in the picture above? Is it smaller or bi
 **Solution.** The arm $BC$ passes through the mark $50$ of the protractor, so $\angle ABC=50^\circ$. We have $50^\circ<90^\circ$, so angle $\angle ABC$ is smaller than a right angle.
 :::
 
-You also need to know how to draw an angle of a given size.
+If you know the size of an angle, how can you use your protractor to draw it?
 
 :::example Drawing an angle of $70^\circ$
 Draw an angle $\angle ABC$ of size $70^\circ$.
@@ -132,7 +132,7 @@ label 21,-0.8 "straight"
 
 Why is a straight angle $180^\circ$? Because the two arms of a straight angle lie on a straight line, and it is half a turn, while a full turn is $360^\circ$. We have $360^\circ\div2=180^\circ$.
 
-We sort angles by their size.
+Can you name each angle from its size?
 
 :::example Sorting angles
 The sizes of some angles are $35^\circ$, $90^\circ$, $120^\circ$, $180^\circ$, $75^\circ$, $150^\circ$. Say what kind each angle is.
@@ -144,7 +144,7 @@ The sizes of some angles are $35^\circ$, $90^\circ$, $120^\circ$, $180^\circ$, $
 - $180^\circ$ is a straight angle.
 :::
 
-You can use this to find the angle between the hands of a clock.
+Look back at the clock. Count the spaces between hour marks from one hand to the other.
 
 :::example The angle between the hands of a clock
 At $2$ o'clock and at $5$ o'clock, how many degrees is the angle between the two hands of a clock? What kind of angle is it?
@@ -200,12 +200,12 @@ Answer: $95^\circ$, an obtuse angle.
 
 - An angle has one vertex and two arms. To measure an angle with a protractor: centre on the vertex, $0$ mark on one arm, read the number at the other arm. Angles are measured in degrees ($^\circ$).
 - An acute angle is less than $90^\circ$; a right angle is $90^\circ$; an obtuse angle is more than $90^\circ$ and less than $180^\circ$; a straight angle is $180^\circ$.
-- One full turn is $360^\circ$; each hour on a clock is $30^\circ$.
-- Joining two angles side by side adds their sizes; splitting an angle subtracts.
+- A full turn is $360^\circ$. Neighbouring hour marks on a clock are $30^\circ$ apart.
+- Add the sizes of two adjacent angles to find their total. To find a missing part, subtract the known part from the whole angle.
 
 ## Practice
 
-**A question to start with.** Is the given angle smaller or larger than a right angle?
+**A question to start with.** Picture a right angle. Is the angle you were given wider or narrower?
 
 :::exercise
 An angle measures $65^\circ$. What kind of angle is it?
@@ -215,7 +215,7 @@ An angle measures $65^\circ$. What kind of angle is it?
 
 **Steps:**
 1. Is $65^\circ$ less than or more than $90^\circ$?
-2. Name the angle using the table of kinds of angle.
+2. Use your comparison to find the name of the angle in the table.
 
 ::solution
 We compare the size of the angle with $90^\circ$. An angle smaller than $90^\circ$ is an acute angle.
@@ -235,7 +235,7 @@ Some angles measure $100^\circ$, $90^\circ$, $30^\circ$, $180^\circ$. Say what k
 
 **Steps:**
 1. Compare each size with $90^\circ$.
-2. A size equal to $90^\circ$ or $180^\circ$ has its own name.
+2. Which angles can you name straight away because they measure $90^\circ$ or $180^\circ$?
 
 ::solution
 We compare each size with $90^\circ$ and $180^\circ$:
@@ -257,7 +257,7 @@ At $4$ o'clock, how many degrees is the angle between the two hands of a clock? 
 **What you need:** each hour on a clock face is $30^\circ$.
 
 **Steps:**
-1. Work out $4\times30^\circ$.
+1. Count the spaces between the hands, then work out $4\times30^\circ$.
 2. Compare the result with $90^\circ$ and $180^\circ$.
 
 ::solution
@@ -278,7 +278,7 @@ Write $>$, $<$ or $=$ in the gap: $125^\circ\ \ldots\ 90^\circ+35^\circ$.
 **What you need:** work out the right-hand side, then compare.
 
 **Steps:**
-1. Work out $90^\circ+35^\circ$.
+1. Start on the right. What do you get for $90^\circ+35^\circ$?
 2. Compare the two sizes.
 
 ::solution
@@ -300,7 +300,7 @@ Put the angles of size $150^\circ$, $60^\circ$, $100^\circ$, $25^\circ$ in order
 
 **Steps:**
 1. Find the smallest size.
-2. Find the larger sizes one by one.
+2. Pick the smallest angle left and repeat until you have listed them all.
 
 ::solution
 We compare the sizes: $25<60<100<150$. The smallest is $25$, then $60$, then $100$, and the largest is $150$. We have
@@ -318,7 +318,7 @@ A gate (made-up numbers) is opened through an angle of $35^\circ$, then opened a
 **What you need:** joining two angles side by side adds their sizes.
 
 **Steps:**
-1. What do we know? What is asked?
+1. The gate opens further. Is the final angle larger or smaller than the first one?
 2. Add the two sizes.
 3. Compare the result with $90^\circ$.
 
@@ -345,7 +345,7 @@ A straight angle is split into two angles. One angle measures $65^\circ$. How ma
 
 **Steps:**
 1. Write the size of the straight angle.
-2. Subtract $65^\circ$ from it.
+2. Subtract $65^\circ$, then compare the remaining angle with a right angle.
 
 ::solution
 Solution
@@ -370,7 +370,7 @@ Remember the lesson on expressions with letters. At $n$ o'clock ($n$ from $1$ to
 
 **Steps:**
 1. Substitute $n=3$ into the expression.
-2. Substitute $n=5$ into the expression.
+2. Now substitute $n=5$. Which factor stays the same?
 
 ::solution
 The expression $n\times30^\circ$ contains the letter $n$. To find the value of the expression, we replace $n$ by the given number and then calculate.
@@ -394,7 +394,7 @@ Nam says: "An angle of $120^\circ$ is an acute angle because $120$ is a big numb
 
 **Steps:**
 1. Compare $120^\circ$ with $90^\circ$.
-2. Name the angle correctly.
+2. An acute angle is smaller than a right angle. Does Nam’s claim fit that rule?
 
 ::solution
 We check Nam's statement by comparing $120^\circ$ with $90^\circ$. An acute angle is an angle smaller than $90^\circ$.
@@ -416,7 +416,7 @@ Look at the whole hours from $1$ o'clock to $6$ o'clock. At which times do the t
 
 **Steps:**
 1. Work out the size of the angle at $1$, $2$, $3$, $4$, $5$, $6$ o'clock.
-2. Compare each size with $90^\circ$ and $180^\circ$.
+2. Compare each result with $90^\circ$ and $180^\circ$. Which times give acute angles and which give obtuse angles?
 
 ::solution
 At $n$ o'clock, the two hands of a clock make an angle of $n\times30^\circ$. The sizes of the angle at $1$, $2$, $3$, $4$, $5$, $6$ o'clock are

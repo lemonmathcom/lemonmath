@@ -11,13 +11,13 @@ minutes: 20
 - Thử lại phép chia bằng phép nhân và giải bài toán có lời văn bằng phép chia.
 :::
 
-Một trường tiểu học (số liệu giả định) mua $1\,248$ quyển vở, chia đều cho $4$ lớp. Mỗi lớp nhận được bao nhiêu quyển vở?
+Giả sử một trường tiểu học mua $1\,248$ quyển vở để chia đều cho $4$ lớp. Em sẽ tính thế nào để biết mỗi lớp được mấy quyển?
 
-Số $1\,248$ có bốn chữ số, nhưng số chia chỉ có một chữ số. Em chia từng hàng, từ hàng lớn nhất sang hàng bé hơn, và phần còn lại của hàng này được đổi thành đơn vị của hàng sau. Bài này dạy em cách làm đó.
+Em nhìn chữ số hàng nghìn của $1\,248$ nhé. Nếu chưa đủ để chia cho mỗi lớp một nghìn quyển, em đổi nghìn ra trăm rồi gộp với số trăm đã có. Ta tiếp tục chia đến hàng đơn vị.
 
 ## Cùng khám phá
 
-Em tách $1\,248$ thành $12$ trăm, $4$ chục và $8$ đơn vị. Ta chia từng phần cho $4$:
+Em thử tách $1\,248$ thành $12$ trăm, $4$ chục và $8$ đơn vị. Mỗi phần này chia đều cho $4$ lớp được bao nhiêu?
 
 - $12$ trăm : $4=3$ trăm.
 - $4$ chục : $4=1$ chục.
@@ -33,7 +33,7 @@ Vì sao lại lấy $12$ trăm? Vì ở hàng nghìn chỉ có $1$ nghìn, mà $
 - Hạ $4$, ta có $4:4=1$, viết $1$. Ta có $1\times4=4$ và $4-4=0$.
 - Hạ $8$, ta có $8:4=2$, viết $2$.
 
-Mỗi quyển lớp nhận được là $312$ quyển. Em thử lại bằng phép nhân: $312\times4=1\,248$. Đúng.
+Mỗi lớp nhận được $312$ quyển vở. Em nhân để thử lại nhé. Ta có $312\times4=1\,248$, đúng bằng số vở ban đầu.
 
 ## Chia số có bốn chữ số cho số có một chữ số
 
@@ -151,13 +151,13 @@ $$444+1=445\ \text{(hộp)}.$$
 ## Tóm tắt
 
 - Chia số có bốn chữ số cho số có một chữ số: chia **từ trái sang phải**, mỗi lần một hàng. Chữ số đầu bé hơn số chia thì lấy hai chữ số đầu.
-- Mỗi lần chia: viết thương, nhân thương với số chia, trừ để tìm số dư, rồi hạ chữ số tiếp theo.
-- Hạ một chữ số $0$ thì thương ở hàng đó có thể là $0$: không được bỏ sót.
+- Sau mỗi lượt chia, em viết một chữ số của thương, nhân chữ số đó với số chia rồi trừ để tìm số dư. Tiếp đó, em hạ chữ số kế bên.
+- Khi hạ chữ số $0$, nếu lượt chia này cho kết quả là $0$ thì em vẫn phải viết chữ số ấy vào thương.
 - Số dư luôn bé hơn số chia. Thử lại: thương $\times$ số chia $+$ số dư $=$ số bị chia.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chữ số đầu tiên có đủ để chia cho bốn không?
+**Gợi ý cho bài đầu.** Chỉ nhìn hàng nghìn, em đã chia được cho bốn để mỗi phần có ít nhất một nghìn chưa?
 
 :::exercise
 Tính: $3\,628:4$.
@@ -166,8 +166,8 @@ Tính: $3\,628:4$.
 **Kiến thức:** chia từ trái sang phải, mỗi lần một hàng.
 
 **Gợi ý các bước:**
-1. Lấy $36$ chia cho $4$.
-2. Hạ từng chữ số tiếp theo, chia tiếp.
+1. Chữ số đầu bé hơn số chia. Em lấy $36$ chia cho $4$ trước nhé.
+2. Hạ lần lượt từng chữ số. Khi hạ chữ số hàng chục, em viết gì vào thương?
 
 ::solution
 Ta chia $3\,628$ cho $4$ lần lượt từ trái sang phải.
@@ -192,7 +192,7 @@ Tính: $8\,436:6$.
 **Kiến thức:** chữ số đầu bé hơn số chia thì lấy hai chữ số đầu.
 
 **Gợi ý các bước:**
-1. Lấy $8$ chia cho $6$.
+1. Chữ số đầu đủ lớn để chia. Em lấy $8$ chia cho $6$ trước.
 2. Hạ từng chữ số, nhớ viết $0$ vào thương khi cần.
 
 ::solution
@@ -220,8 +220,8 @@ Tính: $9\,125:5$.
 **Kiến thức:** thử lại bằng phép nhân.
 
 **Gợi ý các bước:**
-1. Lấy $9$ chia cho $5$.
-2. Hạ từng chữ số, chia tiếp rồi thử lại.
+1. Bắt đầu với $9$ chia cho $5$. Em còn dư mấy nghìn?
+2. Hạ từng chữ số và chia tiếp. Đến cuối, em thử lại bằng phép nhân.
 
 ::solution
 Ta chia $9\,125$ cho $5$ lần lượt từ trái sang phải.
@@ -248,8 +248,8 @@ Tính: $5\,237:7$.
 **Kiến thức:** số dư luôn bé hơn số chia.
 
 **Gợi ý các bước:**
-1. Lấy $52$ chia cho $7$.
-2. Hạ từng chữ số, ghi số dư cuối cùng.
+1. Em cần lấy hai chữ số đầu để tính $52$ chia cho $7$.
+2. Sau lượt chia cuối, em kiểm tra xem số dư có bé hơn số chia không.
 
 ::solution
 Ta chia $5\,237$ cho $7$ lần lượt từ trái sang phải.
@@ -274,7 +274,7 @@ Tìm $x$: $x\times6=4\,614$.
 **Kiến thức:** thừa số chưa biết bằng tích chia cho thừa số đã biết.
 
 **Gợi ý các bước:**
-1. Viết $x=4\,614:6$.
+1. Để tìm thừa số chưa biết, em viết $x=4\,614:6$.
 2. Chia rồi thử lại.
 
 ::solution
@@ -299,7 +299,7 @@ Một nhà máy nước (số liệu giả định) chia đều $3\,648$ lít n�
 **Kiến thức:** "chia đều" nghĩa là dùng phép chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Các bể nhận lượng nước bằng nhau. Em biết tổng số lít nước và số bể chưa?
 2. Làm thế nào? Lấy $3\,648$ chia cho $4$.
 3. Thử lại: nhân kết quả với $4$.
 
@@ -323,8 +323,8 @@ Một cửa hàng bánh (số liệu giả định) có $2\,500$ chiếc bánh. 
 **Kiến thức:** số dư cho biết còn thừa bao nhiêu chiếc bánh chưa vào hộp nào.
 
 **Gợi ý các bước:**
-1. Tính $2\,500:6$ và đọc số dư.
-2. Số bánh còn thừa cần thêm một hộp.
+1. Em tính $2\,500:6$. Thương cho biết số hộp đầy, còn số dư cho biết điều gì?
+2. Bánh chưa xếp vào hộp đầy có cần thêm hộp không?
 
 ::solution
 Bài giải
@@ -346,8 +346,8 @@ Em hãy nhớ lại bài nhân số có bốn chữ số với số có một ch
 **Kiến thức:** nếu $a\times b=c$ thì $c:b=a$ và $c:a=b$.
 
 **Gợi ý các bước:**
-1. Gọi tên các thừa số và tích trong phép nhân đã cho.
-2. Viết hai phép chia tương ứng.
+1. Em chỉ ra tích và hai thừa số trong phép nhân đã cho.
+2. Lần lượt lấy tích chia cho từng thừa số. Em được hai phép chia nào?
 
 ::solution
 Ta biết $1\,507\times3=4\,521$. Trong phép nhân, lấy tích chia cho một thừa số thì được thừa số còn lại.
@@ -368,8 +368,8 @@ Lan tính $4\,208:4=152$. Em hãy dùng phép nhân để thử lại kết qu�
 **Kiến thức:** thương $\times$ số chia phải bằng số bị chia.
 
 **Gợi ý các bước:**
-1. Tính $152\times4$.
-2. Nếu khác $4\,208$ thì chia lại.
+1. Em kiểm tra thương của Lan bằng phép nhân $152\times4$.
+2. Nếu tích khác $4\,208$, em chia lại và chú ý lượt chia ở hàng trăm.
 
 ::solution
 Ta có $152\times4=608$, khác $4\,208$, nên kết quả của Lan sai. Chia lại: $4:4=1$; hạ $2$, $2:4=0$, viết $0$; hạ $0$ được $20$, $20:4=5$; hạ $8$ được $8$, $8:4=2$. Vậy $4\,208:4=1\,052$.
@@ -386,8 +386,8 @@ Một số chia cho $6$ được thương là $724$ và dư $5$. Tìm số đó.
 **Kiến thức:** số bị chia bằng thương nhân số chia, rồi cộng số dư.
 
 **Gợi ý các bước:**
-1. Tính $724\times6$.
-2. Cộng thêm số dư $5$.
+1. Muốn tìm số bị chia, trước hết em nhân thương với số chia, tức là tính $724\times6$.
+2. Em còn phải cộng thêm số dư $5$ vào tích vừa tìm được.
 
 ::solution
 Trong phép chia có dư, số bị chia bằng thương nhân với số chia rồi cộng với số dư. Số dư $5$ bé hơn số chia $6$ nên phép chia này hợp lí.

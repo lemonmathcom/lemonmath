@@ -11,17 +11,17 @@ minutes: 25
 - Solve word problems by choosing a convenient way to calculate.
 :::
 
-A stationery shop packs pens into boxes: each box holds $25$ pens, and each carton holds $4$ boxes. The shop's store room has $7$ such cartons.
+A stationery shop packs $25$ pens in each box and $4$ boxes in each carton. There are $7$ full cartons in the storeroom.
 
-How many pens are in the store room altogether? The calculation $25\times4\times7$ has three factors. How can you work it out in your head without setting it out in columns? This lesson gives you three multiplication tricks for calculating quickly and without mistakes.
+Can you count all the pens in your head? Look at $25\times4\times7$. Which two factors would you multiply first, and how would that make the calculation easier?
 
 ## Commutative and associative properties of multiplication
 
 ### Let's explore
 
-Arrange squares in $3$ rows with $4$ squares in each row. The number of squares is $3\times4=12$. Turn the picture round: now there are $4$ rows with $3$ squares in each, and the number of squares is $4\times3=12$. The number of squares has not changed, so $3\times4=4\times3$.
+Arrange $3$ rows of $4$ squares to get $3\times4=12$ squares. Turn the picture a quarter turn. Now you have $4$ rows of $3$ squares, so $4\times3=12$. You haven’t added or removed any squares, so $3\times4=4\times3$.
 
-With three factors, try $2\times3\times4$ in two ways:
+Try putting brackets in two different places in $2\times3\times4$.
 
 - $(2\times3)\times4=6\times4=24$.
 - $2\times(3\times4)=2\times12=24$.
@@ -170,13 +170,13 @@ The cost is $5\times200\,000=1\,000\,000$ (dong).
 ## Summary
 
 - Commutative: $a\times b=b\times a$. Associative: $(a\times b)\times c=a\times(b\times c)$.
-- Use these two properties to group factors into round products: $2\times5=10$, $4\times25=100$, $8\times125=1\,000$.
+- Rearrange the factors and group them into pairs that are easy to multiply, such as $2\times5=10$, $4\times25=100$ and $8\times125=1\,000$.
 - Distributive: $a\times(b+c)=a\times b+a\times c$; it works in both directions.
 - The distributive property does not apply to a multiplication in brackets; the commutative property does not apply to division.
 
 ## Practice
 
-**A question to start with.** Does swapping the two factors change the product?
+**A question to start with.** Swap the factors. How does the product compare with the original one?
 
 :::exercise
 Fill in the missing numbers.
@@ -188,7 +188,7 @@ b) $(3\times5)\times2=3\times(\square\times2)$
 
 **Steps:**
 1. Part a: swap the two factors.
-2. Part b: which number is in the middle on the right-hand side?
+2. In part b, which factor is in the middle on the left?
 
 ::solution
 a) By the commutative property of multiplication, swapping the two factors does not change the product: $a\times b=b\times a$. So $8\times9=9\times8$, and the number for the square is $8$.
@@ -208,7 +208,7 @@ Calculate in the easy way: $2\times59\times5$.
 
 **Steps:**
 1. Find two factors whose product is a round ten.
-2. Swap and group those two factors.
+2. Move those factors together and multiply them first.
 
 ::solution
 We notice that $2\times5=10$, so we group these two factors together to multiply by $10$, which is easy.
@@ -228,7 +228,7 @@ Calculate in the easy way: $125\times9\times8$.
 **What you need:** $125\times8=1\,000$.
 
 **Steps:**
-1. Group $125$ with $8$.
+1. Try multiplying $125$ by $8$ first.
 2. Multiply the result by $9$.
 
 ::solution
@@ -250,7 +250,7 @@ Work out $7\times(5+3)$ in two ways.
 
 **Steps:**
 1. Method 1: work out the sum in brackets first.
-2. Method 2: multiply $7$ by each addend, then add.
+2. Method 2. Multiply $7$ by each addend and add the two products.
 
 ::solution
 Method 1: Work out the brackets first, then multiply.
@@ -273,7 +273,7 @@ Calculate in the easy way: $48\times7+48\times3$.
 **What you need:** take out the common factor: $a\times b+a\times c=a\times(b+c)$.
 
 **Steps:**
-1. Which factor is common to both products?
+1. Which factor appears in both products?
 2. Add the other two factors, then multiply.
 
 ::solution
@@ -292,7 +292,7 @@ A carton holds $5$ boxes of biscuits, and each box has $20$ biscuits. The store 
 **What you need:** multiply three numbers and choose a grouping that gives a round product.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many biscuits are in one carton?
 2. The calculation is $20\times5\times6$; which two numbers do we group?
 
 ::solution
@@ -319,7 +319,7 @@ Lan buys $6$ exercise books at $9\,000$ dong each and $6$ pens at $6\,000$ dong 
 
 **Steps:**
 1. What do we know? What is asked?
-2. Group in a convenient way: how much does "one book and one pen" cost?
+2. Pair each exercise book with a pen. How much does one pair cost?
 
 ::solution
 Solution
@@ -343,7 +343,7 @@ Remember the lesson on multiplying by a one-digit number. Split $2\,315=2\,000+3
 **What you need:** $(a+b+c)\times d=a\times d+b\times d+c\times d$.
 
 **Steps:**
-1. Multiply each addend by $4$.
+1. Multiply each part of the number by $4$.
 2. Add the three products.
 
 ::solution
@@ -362,7 +362,7 @@ A rectangular garden is $7$ m wide. The vegetable part is $12$ m long and the fl
 **What you need:** area of a rectangle $=$ length $\times$ width; $a\times(b+c)=a\times b+a\times c$.
 
 **Steps:**
-1. Work out the area of each part.
+1. What width do both parts of the garden share?
 2. Add them, or find the length of the whole garden and multiply by the width.
 
 ::solution
@@ -387,7 +387,7 @@ Calculate in the easy way: $25\times36$.
 **What you need:** $4\times25=100$ and $36=4\times9$.
 
 **Steps:**
-1. Write $36$ as a product of two numbers, one of them $4$.
+1. How can you split $36$ into two factors so that one of them is $4$?
 2. Use the associative property to group $25$ with $4$.
 
 ::solution

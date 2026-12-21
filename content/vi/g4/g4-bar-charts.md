@@ -10,13 +10,13 @@ minutes: 15
 - So sánh các cột bằng phép trừ, tính tổng và trung bình cộng từ biểu đồ.
 :::
 
-Thư viện lớp ghi lại số sách các bạn mượn mỗi ngày trong tuần để dựng biểu đồ cột. Nhìn lướt qua biểu đồ, em có thể nhận ra ngay ngày nào mượn nhiều sách nhất và ngày nào ít nhất không?
+Thư viện lớp ghi lại số sách các bạn mượn mỗi ngày rồi vẽ biểu đồ cột. Em thử nhìn lướt qua xem ngày nào các bạn mượn nhiều sách nhất, ngày nào ít nhất nhé.
 
-Em đã biết đọc một dãy số liệu. Nhưng trong một dãy số dài, khó thấy ngay số nào lớn, số nào bé. Biểu đồ cột biến các số liệu đó thành những cột cao thấp khác nhau, nên chỉ cần nhìn là so sánh được. Ta cùng tập đọc một biểu đồ như thế.
+Khi đọc một dãy số liệu dài, em có thể phải dò từng số để tìm số lớn nhất. Nếu mỗi số được biểu diễn bằng một cột, em chỉ cần so sánh chiều cao các cột. Em thử xem nhé.
 
 ## Cùng khám phá
 
-Ta nhìn biểu đồ dưới đây. Nó cho biết số quyển sách mượn trong từng ngày.
+Em hãy quan sát biểu đồ số sách các bạn mượn từng ngày trong tuần.
 
 :::diagram Số quyển sách mượn mỗi ngày trong tuần
 alt: Biểu đồ cột có năm cột ứng với T2 đến T6, cao lần lượt 6, 10, 8, 12 và 4; trục dọc ghi các số 2, 4, đến 12
@@ -64,9 +64,9 @@ label 0.3,10 "10"
 label 0.3,12 "12"
 :::
 
-- Các cột đứng cạnh nhau, mỗi cột là một ngày: T2 là Thứ Hai, T3 là Thứ Ba, và cứ thế.
-- Trên đỉnh mỗi cột có ghi số quyển sách. Cột Thứ Hai ghi $6$.
-- Dọc mép trái là các số $2, 4, 6, \ldots, 12$. Đó là số quyển sách.
+- Nhìn dưới mỗi cột, em sẽ thấy tên một ngày trong tuần. T2 là Thứ Hai, T3 là Thứ Ba, và cứ thế.
+- Số trên đỉnh cột cho biết số quyển sách đã mượn trong ngày. Chẳng hạn, cột Thứ Hai ghi $6$.
+- Các số $2, 4, 6, \ldots, 12$ dọc mép trái cho em biết mỗi vạch ứng với bao nhiêu quyển sách.
 
 Cột nào cao hơn thì số quyển sách nhiều hơn. Cột Thứ Năm cao nhất, ghi $12$. Cột Thứ Sáu thấp nhất, ghi $4$. Vậy Thứ Năm mượn nhiều nhất, Thứ Sáu ít nhất. Câu hỏi đầu bài đã có lời đáp, mà ta chỉ cần so độ cao các cột.
 
@@ -74,11 +74,11 @@ Cột nào cao hơn thì số quyển sách nhiều hơn. Cột Thứ Năm cao n
 **Biểu đồ cột** dùng các cột có chiều rộng bằng nhau để biểu diễn số liệu. **Trục ngang** cho biết các đối tượng (ví dụ các ngày). **Trục dọc** cho biết số liệu. Cột càng cao thì số liệu càng lớn.
 :::
 
-Khi đọc một biểu đồ cột, em làm ba việc: xem tên biểu đồ và hai trục để biết biểu đồ nói về gì; xem mỗi vạch ứng với mấy đơn vị; rồi nhìn đỉnh cột để đọc số liệu. Việc thứ hai hay bị bỏ quên, trong khi mỗi biểu đồ có thể chia vạch khác nhau. Em nhìn kĩ vạch chia trước khi đọc nhé.
+Trước khi đọc số liệu, em xem tên biểu đồ và tên hai trục để biết các cột biểu diễn điều gì. Tiếp theo, em kiểm tra xem mỗi vạch chia ứng với bao nhiêu đơn vị rồi mới nhìn lên đỉnh cột. Vì sao cần kiểm tra? Hai biểu đồ có thể dùng những thang chia khác nhau.
 
 ## Ví dụ
 
-Ta bắt đầu từ việc dễ nhất: đọc số liệu ở đỉnh từng cột.
+Em hãy chọn một ngày rồi đọc số ghi trên đỉnh cột của ngày đó.
 
 :::example Đọc biểu đồ
 Dùng biểu đồ trên. Hỏi: a) Thứ Ba các bạn mượn bao nhiêu quyển? b) Ngày nào mượn nhiều nhất, bao nhiêu quyển? c) Ngày nào mượn ít nhất?
@@ -145,11 +145,11 @@ Những lỗi này đều do làm vội. Em đọc chậm một nhịp và đế
 
 ## Tóm tắt
 
-- Biểu đồ cột dùng các cột để biểu diễn số liệu; cột cao hơn thì số liệu lớn hơn.
-- Trục ngang cho các đối tượng, trục dọc cho số liệu.
-- Đọc số liệu ở đỉnh mỗi cột.
-- Hơn kém bao nhiêu: lấy số lớn trừ số bé.
-- Tổng: cộng tất cả các cột; trung bình cộng: lấy tổng chia cho số cột.
+- Trên biểu đồ cột, cột càng cao thì giá trị mà cột ấy biểu diễn càng lớn.
+- Em đọc tên các đối tượng trên trục ngang và các giá trị trên trục dọc.
+- Nếu có số ghi trên đỉnh cột, em có thể đọc ngay giá trị đó.
+- Muốn biết hai giá trị hơn kém nhau bao nhiêu, em lấy số lớn trừ số bé.
+- Cộng các giá trị để tìm tổng. Muốn tìm số trung bình cộng, em chia tổng cho số cột.
 Vậy ngày nào cột cao nhất thì mượn nhiều nhất, ngày nào cột thấp nhất thì mượn ít nhất. Em chỉ cần nhớ: muốn đọc biểu đồ cột, hãy nhìn đỉnh cột. Làm thêm vài bài luyện tập, em sẽ thấy quen ngay.
 
 ## Luyện tập
@@ -165,7 +165,7 @@ Ngày nào các bạn mượn ít nhất, và mượn bao nhiêu quyển?
 **Kiến thức:** cột thấp nhất ứng với số liệu bé nhất.
 
 **Gợi ý các bước:**
-1. Tìm cột thấp nhất.
+1. Em thấy cột nào thấp nhất?
 2. Đọc số trên đỉnh cột.
 
 ::solution
@@ -185,7 +185,7 @@ Thứ Ba các bạn mượn nhiều hơn Thứ Sáu bao nhiêu quyển?
 **Kiến thức:** hơn bao nhiêu thì lấy số lớn trừ số bé.
 
 **Gợi ý các bước:**
-1. Đọc số quyển của hai ngày.
+1. Hai cột Thứ Ba và Thứ Sáu ghi những số nào?
 2. Lấy số lớn trừ số bé.
 
 ::solution
@@ -208,7 +208,7 @@ Em hãy nhớ lại bài trước: viết dãy số liệu của biểu đồ th
 **Kiến thức:** dãy số liệu viết theo thứ tự đề cho; sắp xếp phải viết đủ mọi số.
 
 **Gợi ý các bước:**
-1. Đọc số trên đỉnh từng cột từ trái sang phải.
+1. Em đọc từ trái sang phải, mỗi cột ghi lại một số.
 2. Sắp xếp các số từ bé đến lớn.
 
 ::solution
@@ -229,7 +229,7 @@ Ngày nào các bạn mượn số quyển đúng gấp đôi ngày Thứ Sáu?
 **Kiến thức:** gấp đôi nghĩa là nhân với $2$.
 
 **Gợi ý các bước:**
-1. Tính số quyển của Thứ Sáu nhân $2$.
+1. Lấy số sách mượn vào Thứ Sáu nhân với $2$.
 2. Tìm ngày có số quyển đó.
 
 ::solution
@@ -252,7 +252,7 @@ Biểu đồ cột cho số bạn thích môn thể thao: cột bóng đá cao $
 **Kiến thức:** mỗi cột là số bạn của một môn; mỗi bạn chỉ chọn một môn.
 
 **Gợi ý các bước:**
-1. Hỏi: tổng nghĩa là gộp lại hay so sánh?
+1. Nếu mỗi bạn chỉ chọn một môn, em cần gộp hay so sánh các nhóm?
 2. Cộng các số trên đỉnh cột.
 
 ::solution
@@ -275,7 +275,7 @@ Hà nói: "Thứ Năm mượn $12$ quyển, Thứ Sáu mượn $4$ quyển, nên
 **Kiến thức:** "nhiều hơn bao nhiêu" là hiệu của hai số.
 
 **Gợi ý các bước:**
-1. Xem Hà dùng phép tính gì.
+1. Hà đã tìm tổng hay tìm hiệu?
 2. Làm lại bằng phép tính đúng.
 
 ::solution
@@ -301,7 +301,7 @@ c) Trung bình mỗi lớp trồng bao nhiêu cây?
 **Kiến thức:** số cây bằng số vạch nhân $5$.
 
 **Gợi ý các bước:**
-1. Nhân số vạch của từng cột với $5$.
+1. Mỗi vạch ứng với $5$ cây. Mỗi lớp trồng bao nhiêu cây?
 2. Lấy số lớn nhất trừ số bé nhất.
 3. Cộng bốn số rồi chia cho $4$.
 
@@ -327,9 +327,9 @@ Biểu đồ có ba cột A, B, C. Cột C cao $5$. Cột B cao hơn cột C là
 **Kiến thức:** cao hơn bao nhiêu thì cộng thêm bấy nhiêu.
 
 **Gợi ý các bước:**
-1. Tìm cột B từ cột C.
+1. Biết chiều cao cột C, em tìm chiều cao cột B thế nào?
 2. Tìm cột A từ cột B.
-3. Cộng ba cột.
+3. Cộng chiều cao của cả ba cột.
 
 ::solution
 Cột C cao $5$.

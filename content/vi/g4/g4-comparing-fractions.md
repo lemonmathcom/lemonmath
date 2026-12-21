@@ -11,13 +11,13 @@ minutes: 20
 - Sắp xếp các phân số theo thứ tự và giải bài toán có lời văn liên quan.
 :::
 
-Trong giờ thể dục, Nam chạy được $\dfrac{3}{4}$ ki-lô-mét còn Hà chạy được $\dfrac{5}{6}$ ki-lô-mét.
+Trong giờ thể dục, Nam chạy được $\dfrac{3}{4}$ ki-lô-mét, còn Hà chạy được $\dfrac{5}{6}$ ki-lô-mét.
 
-Bạn nào chạy được quãng đường dài hơn? Hai phân số có cả tử số và mẫu số khác nhau nên khó nhìn ra ngay. Bài này giúp em so sánh các phân số một cách chắc chắn.
+Em đoán ai chạy xa hơn? Hai phân số có tử số khác nhau, mẫu số cũng khác nhau. Ta thử tìm cách đưa chúng về cùng mẫu số để kiểm tra dự đoán của em nhé.
 
 ## Cùng khám phá
 
-Em bắt đầu với hai phân số cùng mẫu số: $\dfrac{3}{8}$ và $\dfrac{5}{8}$. Chia một băng giấy thành $8$ phần bằng nhau. Lấy $3$ phần thì được $\dfrac{3}{8}$, lấy $5$ phần thì được $\dfrac{5}{8}$. Lấy nhiều phần hơn thì được nhiều hơn, nên $\dfrac{3}{8}<\dfrac{5}{8}$.
+Trước tiên, em thử so sánh $\dfrac{3}{8}$ và $\dfrac{5}{8}$. Hãy hình dung một băng giấy chia thành $8$ phần bằng nhau. Lấy $3$ phần, em được $\dfrac{3}{8}$ băng giấy. Lấy $5$ phần, em được $\dfrac{5}{8}$ băng giấy. Vì các phần bằng nhau nên lấy nhiều phần hơn sẽ được đoạn dài hơn. Vậy $\dfrac{3}{8}<\dfrac{5}{8}$.
 
 :::graph Trên tia số: 3/8 nằm bên trái 1/2, còn 5/8 nằm bên phải 1/2
 alt: Tia số từ 0 đến 1, đánh dấu các điểm 3/8, 1/2 và 5/8 theo thứ tự từ trái sang phải
@@ -42,7 +42,7 @@ Với hai phân số khác mẫu số, em quy đồng mẫu số rồi so sánh 
 - **So sánh với $1$:** tử số bé hơn mẫu số thì phân số bé hơn $1$; tử số bằng mẫu số thì phân số bằng $1$; tử số lớn hơn mẫu số thì phân số lớn hơn $1$.
 :::
 
-Vì sao quy đồng rồi so sánh tử số được? Quy đồng không làm đổi giá trị của các phân số (tính chất cơ bản của phân số). Sau khi quy đồng, hai phân số cùng mẫu số nên ta dùng quy tắc thứ nhất.
+Vì sao sau khi quy đồng, em có thể so sánh hai tử số? Giá trị mỗi phân số vẫn giữ nguyên. Lúc này, các phần đã có cùng kích thước nên em chỉ cần xem bên nào lấy nhiều phần hơn.
 
 **Kết nối.** Bài này dùng quy đồng mẫu số và rút gọn ở bài trước. Nó chuẩn bị cho việc cộng, trừ phân số khác mẫu số.
 
@@ -58,7 +58,7 @@ So sánh $\dfrac{3}{8}$ và $\dfrac{5}{8}$.
 Vậy $\dfrac{3}{8}<\dfrac{5}{8}$.
 :::
 
-Tiếp theo là hai phân số cùng tử số.
+Nếu hai tử số bằng nhau thì em so sánh thế nào?
 
 :::example So sánh hai phân số cùng tử số
 So sánh $\dfrac{2}{3}$ và $\dfrac{2}{7}$.
@@ -68,7 +68,7 @@ So sánh $\dfrac{2}{3}$ và $\dfrac{2}{7}$.
 Vậy $\dfrac{2}{3}>\dfrac{2}{7}$.
 :::
 
-Bây giờ hai phân số khác mẫu số.
+Hai mẫu số khác nhau. Em sẽ chọn mẫu số chung nào?
 
 :::example So sánh hai phân số khác mẫu số
 So sánh $\dfrac{2}{3}$ và $\dfrac{3}{5}$.
@@ -80,7 +80,7 @@ Vì $10>9$ nên $\dfrac{10}{15}>\dfrac{9}{15}$.
 Vậy $\dfrac{2}{3}>\dfrac{3}{5}$.
 :::
 
-Số $1$ giúp em so sánh nhanh mà không cần quy đồng.
+Em thử so sánh từng phân số với $1$ xem có cần quy đồng nữa không nhé.
 
 :::example So sánh với 1
 a) So sánh $\dfrac{7}{6}$, $\dfrac{5}{5}$ và $\dfrac{4}{9}$ với $1$.
@@ -158,11 +158,11 @@ Vì $9<10$ nên $\dfrac{9}{12}<\dfrac{10}{12}$, tức là $\dfrac{3}{4}<\dfrac{5
 
 ## Tóm tắt
 
-- Cùng mẫu số: tử số lớn hơn thì phân số lớn hơn.
-- Cùng tử số: mẫu số bé hơn thì phân số lớn hơn.
-- Khác mẫu số: quy đồng mẫu số rồi so sánh tử số.
+- Khi hai mẫu số bằng nhau, phân số có tử số lớn hơn sẽ lớn hơn.
+- Khi hai tử số bằng nhau và khác không, phân số có mẫu số bé hơn sẽ lớn hơn.
+- Nếu mẫu số khác nhau, em có thể quy đồng rồi so sánh hai tử số.
 - So sánh với $1$: tử số bé hơn, bằng, lớn hơn mẫu số thì phân số bé hơn, bằng, lớn hơn $1$.
-- Có thể dùng số $1$ làm "cầu nối" để so sánh hai phân số.
+- Đôi khi, em chỉ cần so sánh từng phân số với $1$ là biết phân số nào lớn hơn.
 
 ## Luyện tập
 
@@ -201,7 +201,7 @@ So sánh $\dfrac{3}{5}$ và $\dfrac{7}{10}$.
 
 **Gợi ý các bước:**
 1. Đổi $\dfrac{3}{5}$ thành phân số có mẫu số $10$.
-2. So sánh hai tử số.
+2. Khi mẫu số đã giống nhau, tử số nào lớn hơn?
 
 ::solution
 Hai phân số khác mẫu số nên ta quy đồng mẫu số. Vì $10$ chia hết cho $5$ nên chọn mẫu số chung là $10$ và chỉ cần quy đồng phân số $\dfrac{3}{5}$:
@@ -221,7 +221,7 @@ So sánh $\dfrac{5}{8}$ và $\dfrac{2}{3}$.
 **Kiến thức:** quy đồng mẫu số với mẫu số chung $8\times3$.
 
 **Gợi ý các bước:**
-1. Quy đồng mẫu số hai phân số.
+1. Em có thể chọn mẫu số chung nào?
 2. So sánh hai tử số.
 
 ::solution
@@ -269,7 +269,7 @@ Sắp xếp các phân số $\dfrac{2}{3}$, $\dfrac{5}{6}$, $\dfrac{1}{2}$ theo 
 
 **Gợi ý các bước:**
 1. $6$ chia hết cho $2$ và $3$; quy đồng về mẫu số $6$.
-2. Xếp các tử số theo thứ tự.
+2. Em xếp các tử số từ bé đến lớn thế nào?
 
 ::solution
 Ba phân số có mẫu số $3$, $6$, $2$ khác nhau. Vì $6$ chia hết cho $3$ và cho $2$ nên ta chọn mẫu số chung là $6$ và giữ nguyên phân số $\dfrac{5}{6}$:
@@ -289,7 +289,7 @@ Hai bể nước có dung tích bằng nhau. Bể thứ nhất đã đầy $\dfr
 **Kiến thức:** hai bể cùng dung tích nên so sánh hai phân số.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Vì sao em có thể so sánh trực tiếp hai phân số chỉ lượng nước trong hai bể?
 2. Quy đồng mẫu số rồi so sánh.
 
 ::solution
@@ -312,7 +312,7 @@ Giả sử một sợi dây đỏ dài $\dfrac{5}{6}$ m và một sợi dây xan
 **Kiến thức:** mẫu số chung nhỏ của $6$ và $9$ là $18$.
 
 **Gợi ý các bước:**
-1. Quy đồng mẫu số hai phân số.
+1. Em sẽ chọn mẫu số chung nào cho hai phân số chỉ độ dài?
 2. So sánh hai tử số.
 
 ::solution
@@ -359,7 +359,7 @@ Tìm các số tự nhiên $x$ sao cho $\dfrac{3}{7}<\dfrac{x}{7}<\dfrac{6}{7}$.
 **Kiến thức:** các phân số cùng mẫu số $7$ nên so sánh tử số.
 
 **Gợi ý các bước:**
-1. Viết điều kiện đối với tử số $x$.
+1. Tử số $x$ phải nằm giữa hai số nào?
 2. Liệt kê các số tự nhiên thoả mãn.
 
 ::solution
@@ -383,7 +383,7 @@ So sánh $\dfrac{99}{100}$ và $\dfrac{100}{101}$ mà không quy đồng mẫu s
 
 **Gợi ý các bước:**
 1. Mỗi phân số còn thiếu bao nhiêu để đủ $1$?
-2. Phần thiếu càng bé thì phân số càng lớn hay bé?
+2. Phần còn thiếu càng bé thì phân số ban đầu càng lớn hay càng bé?
 
 ::solution
 Ta so sánh hai phân số thông qua phần còn thiếu để bằng $1$.

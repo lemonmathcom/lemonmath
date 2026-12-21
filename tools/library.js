@@ -381,7 +381,14 @@ function latestDocuments(lang, n) {
     .map(({ row }) => ({ date: row.ngay_dang, title: row.tieu_de, titleLang: 'vi', href: documentHref(row, lang) }));
 }
 
+/* Ôn thêm (21/12/2026): a library document by its code, with the same link the library and the home page use. */
+const libraryByCode = new Map(documents.filter((row) => row.ma && row.tieu_de).map((row) => [row.ma, row]));
+function documentByCode(code, lang) {
+  const row = libraryByCode.get(code);
+  return row ? { title: row.tieu_de, href: documentHref(row, lang) } : null;
+}
+
 const renderPastPapers = (lang) => renderLibraryResults(lang, pastPapers, pastPapersText[lang].shown, pastPapersText[lang].search);
 
-module.exports = { latestDocuments, libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl, onlineWorksheetCredit, worksheetDownload,
+module.exports = { latestDocuments, documentByCode, libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetUrl, onlineWorksheetCredit, worksheetDownload,
   pastPaperCount: pastPapers.length, pastPapersText, renderPastPapers };

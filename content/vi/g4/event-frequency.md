@@ -10,19 +10,19 @@ minutes: 15
 - Kiểm tra: tổng số lần các sự kiện bằng số lần thử.
 :::
 
-Nam tung một đồng xu $10$ lần và ghi lại kết quả mỗi lần: mặt ngửa (N) hay mặt sấp (S). Kết quả là: N, S, S, N, N, S, N, N, S, N. Nhìn dãy chữ dài như vậy, em có trả lời ngay được không: mặt ngửa xuất hiện bao nhiêu lần, mặt sấp xuất hiện bao nhiêu lần?
+Nam tung đồng xu $10$ lần. Mỗi lần tung, Nam ghi N nếu được mặt ngửa và S nếu được mặt sấp. Nam ghi được dãy N, S, S, N, N, S, N, N, S, N. Em thử đếm xem mỗi mặt xuất hiện bao nhiêu lần nhé.
 
-Nhẩm một dãy dài rất dễ bỏ sót hoặc đếm lặp. Em đã quen đọc dãy số liệu và biểu đồ cột, giờ là lúc học cách đếm gọn gàng và chắc chắn cho các thí nghiệm kiểu này.
+Nếu đếm nhẩm, em có thể bỏ sót một chữ hoặc đếm một chữ hai lần. Em đã biết đọc dãy số liệu và biểu đồ cột. Bây giờ, ta thử dùng những vạch nhỏ để ghi lại từng kết quả.
 
 ## Cùng khám phá
 
-Trước hết, vài cái tên. Mỗi lần tung đồng xu gọi là một **lần thử**. Mặt ngửa hay mặt sấp xuất hiện gọi là một **sự kiện**. Để đếm không sót, ta dùng **vạch kiểm đếm**: sự kiện nào xuất hiện thì gạch thêm một vạch cho sự kiện đó. Cứ đủ $5$ vạch thì gom thành một nhóm, nhìn vào là đếm được ngay.
+Mỗi lần Nam tung đồng xu là một **lần thử**. Mặt ngửa xuất hiện là một **sự kiện**. Mặt sấp xuất hiện cũng là một sự kiện. Em dùng **vạch kiểm đếm** để ghi lại kết quả. Cứ mỗi lần một mặt xuất hiện, em thêm một vạch vào hàng của mặt đó. Đủ $5$ vạch thì em gom thành một nhóm cho dễ đếm.
 
-Ta quay lại dãy N, S, S, N, N, S, N, N, S, N của Nam và đọc từng lần tung:
+Em hãy dò từng chữ trong dãy N, S, S, N, N, S, N, N, S, N của Nam.
 
 - Lần $1$: N, lần $4$: N, lần $5$: N, lần $7$: N, lần $8$: N, lần $10$: N. Có $6$ lần ngửa.
 - Lần $2$, $3$, $6$, $9$ là S. Có $4$ lần sấp.
-Ta gom kết quả lại thành bảng kiểm đếm:
+Ta ghi các kết quả vừa đếm vào bảng kiểm đếm dưới đây.
 
 | Sự kiện | Vạch kiểm đếm | Số lần |
 |---|---|---|
@@ -113,11 +113,11 @@ $$15-9=6\ \text{(lần)}.$$
 
 ## Tóm tắt
 
-- Mỗi lần tung, lấy, gieo là một lần thử; kết quả của lần thử là một sự kiện.
-- Số lần xuất hiện của một sự kiện: đếm xem sự kiện xảy ra mấy lần.
-- Vạch kiểm đếm: mỗi lần một vạch, đủ $5$ vạch thì gom thành nhóm.
-- Tổng số lần của mọi sự kiện bằng số lần thử.
-- Biết tổng và số lần của một sự kiện thì tìm số lần còn lại bằng phép trừ.
+- Mỗi lần tung đồng xu, lấy bi hay gieo xúc xắc là một lần thử. Mặt ngửa xuất hiện là một ví dụ về sự kiện.
+- Em đếm xem sự kiện mình quan tâm xảy ra bao nhiêu lần.
+- Mỗi lần sự kiện xảy ra, em ghi một vạch. Cứ đủ $5$ vạch, em gom lại thành một nhóm.
+- Nếu mỗi lần thử được ghi đúng vào một nhóm, tổng số lần của các nhóm bằng số lần thử.
+- Khi chỉ có hai kết quả có thể xảy ra, em lấy tổng số lần thử trừ số lần xuất hiện của kết quả đã biết để tìm số lần xuất hiện của kết quả kia.
 Quay lại đồng xu của Nam: đếm kĩ, ta biết mặt ngửa xuất hiện sáu lần, mặt sấp bốn lần, và cộng lại đúng bằng số lần tung. Em nhớ luôn thử lại tổng, rồi làm các bài luyện tập cho quen tay.
 
 ## Luyện tập
@@ -131,8 +131,8 @@ Tung đồng xu $8$ lần được: N, N, S, N, S, S, N, N. Mỗi mặt xuất h
 **Kiến thức:** đếm từng mặt rồi kiểm tra tổng bằng $8$.
 
 **Gợi ý các bước:**
-1. Đếm các chữ N.
-2. Đếm các chữ S.
+1. Mỗi khi gặp chữ N, em ghi một vạch.
+2. Làm tương tự với chữ S.
 3. Cộng lại xem có bằng $8$ không.
 
 ::solution
@@ -156,7 +156,7 @@ Rút một thẻ từ ba loại thẻ A, B, C rồi trả lại, làm $10$ lần
 
 **Gợi ý các bước:**
 1. Đếm chữ A, rồi B, rồi C.
-2. Kiểm tra tổng bằng $10$.
+2. Cộng ba kết quả lại, em có được $10$ không?
 
 ::solution
 Ta đếm từng loại thẻ trong dãy A, B, A, C, A, B, A, A, C, B.
@@ -180,7 +180,7 @@ Em hãy nhớ lại bài biểu đồ cột: biểu đồ cho số lần xuất 
 
 **Gợi ý các bước:**
 1. Đọc số trên đỉnh ba cột.
-2. Cộng ba số; tìm số lớn nhất.
+2. Tổng ba số là bao nhiêu? Số nào lớn nhất?
 
 ::solution
 Chiều cao của mỗi cột cho biết số lần mặt đó xuất hiện: mặt $1$ xuất hiện $3$ lần, mặt $2$ xuất hiện $5$ lần, mặt $3$ xuất hiện $4$ lần.
@@ -202,7 +202,7 @@ Tung đồng xu $20$ lần, mặt ngửa xuất hiện $11$ lần. Mặt sấp x
 **Kiến thức:** số lần ngửa cộng số lần sấp bằng số lần tung.
 
 **Gợi ý các bước:**
-1. Viết phép trừ.
+1. Em cần trừ số lần ngửa khỏi số nào?
 2. Kiểm tra bằng phép cộng.
 
 ::solution
@@ -225,7 +225,7 @@ Vì sao tổng số lần xuất hiện của hai mặt đồng xu luôn bằng 
 **Kiến thức:** mỗi lần tung cho đúng một kết quả: ngửa hoặc sấp.
 
 **Gợi ý các bước:**
-1. Mỗi lần tung được tính vào mấy mặt?
+1. Mỗi lần tung, em ghi một vạch hay hai vạch?
 2. Cộng $6$ và $4$.
 
 ::solution
@@ -248,7 +248,7 @@ Lan đếm dãy Đ, X, Đ, Đ, X và nói: "Đ xuất hiện $4$ lần, X xuất
 
 **Gợi ý các bước:**
 1. Đếm có mấy lần thử.
-2. Đếm lại từng chữ.
+2. Em thử gạch một vạch cho mỗi chữ đã đếm.
 
 ::solution
 Dãy Đ, X, Đ, Đ, X có $5$ lần thử.
@@ -308,7 +308,7 @@ Gieo một con xúc xắc $20$ lần, các mặt chẵn xuất hiện tất cả
 **Kiến thức:** các mặt chẵn là $2$, $4$, $6$; tổng các mặt chẵn là $12$ lần.
 
 **Gợi ý các bước:**
-1. Tìm mặt $4$ bằng phép trừ.
+1. Từ số lần ra mặt chẵn, em trừ những số nào để tìm số lần ra mặt $4$?
 2. Số lần mặt lẻ bằng $20$ trừ số lần mặt chẵn.
 
 ::solution

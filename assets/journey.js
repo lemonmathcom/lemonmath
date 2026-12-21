@@ -133,7 +133,7 @@
     DATA.tracks.forEach(function (tr, ti) {
       tr.order = ti;
       tr.ch.forEach(function (ch) {
-        ch.ls.forEach(function (x, li) { IDX[x[0]] = { id: x[0], title: x[1], url: x[2], practiceCount: x[3] || 0, ch: ch, tr: tr, i: li }; });
+        ch.ls.forEach(function (x, li) { IDX[x[0]] = { id: x[0], title: x[1], url: x[2], practiceCount: x[3] || 0, on: x[4] || null, ch: ch, tr: tr, i: li }; });
       });
     });
   }

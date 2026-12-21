@@ -11,13 +11,13 @@ minutes: 20
 - Giải bài toán có lời văn về gấp mấy lần, kể cả bài hai bước.
 :::
 
-Một sợi dây xanh dài $6$ m và một sợi dây đỏ dài $24$ m. Em có thể nói sợi dây đỏ dài hơn sợi dây xanh $18$ m. Nhưng em cũng có thể nói theo cách khác: sợi dây đỏ dài gấp mấy lần sợi dây xanh?
+Em đặt một sợi dây xanh dài $6$ m cạnh một sợi dây đỏ dài $24$ m sao cho hai đầu bên trái bằng nhau. Dây đỏ dài hơn dây xanh $18$ m. Vậy dây đỏ dài gấp mấy lần dây xanh?
 
-Hai cách nói này cho hai câu trả lời khác nhau. Bài này dạy em cách trả lời câu hỏi "gấp mấy lần".
+Lần này, em thử dùng sợi dây xanh làm thước đo. Phải đặt dây xanh nối tiếp nhau mấy lượt mới vừa hết chiều dài dây đỏ?
 
 ## Cùng khám phá
 
-Em cắt sợi dây đỏ $24$ m thành các đoạn bằng sợi dây xanh, mỗi đoạn dài $6$ m. Em đếm xem được mấy đoạn:
+Tưởng tượng em cắt dây đỏ dài $24$ m thành từng đoạn dài bằng dây xanh, mỗi đoạn $6$ m. Em đếm được mấy đoạn?
 $$24:6=4.$$
 Vậy sợi dây đỏ gồm $4$ đoạn $6$ m, tức là sợi dây đỏ dài gấp $4$ lần sợi dây xanh. Em thử lại bằng phép nhân: $6\times 4=24$. Đúng.
 
@@ -25,7 +25,7 @@ Vậy sợi dây đỏ gồm $4$ đoạn $6$ m, tức là sợi dây đỏ dài 
 Muốn biết số lớn gấp mấy lần số bé, ta lấy số lớn chia cho số bé.
 :::
 
-Vì sao lại chia? Vì "gấp $4$ lần" nghĩa là số lớn gồm $4$ nhóm bằng số bé. Muốn biết số lớn gồm mấy nhóm bằng số bé, em chia số lớn thành các nhóm như vậy, và đó chính là phép chia.
+Vì sao ta chia? Dây đỏ dài gấp $4$ lần dây xanh nghĩa là dây đỏ gồm $4$ đoạn dài bằng dây xanh. Phép chia giúp em tìm số đoạn như thế.
 
 "Gấp mấy lần" và "hơn bao nhiêu" là hai câu hỏi khác nhau. Hơn bao nhiêu thì trừ: $24-6=18$ (m). Gấp mấy lần thì chia: $24:6=4$ (lần).
 
@@ -114,14 +114,14 @@ $$12:4=3\ \text{(lần)}.$$
 
 ## Tóm tắt
 
-- Số lớn gấp mấy lần số bé: lấy số lớn chia cho số bé.
+- Muốn biết số lớn gấp mấy lần số bé, em lấy số lớn chia cho số bé.
 - "Hơn bao nhiêu" thì trừ, "gấp mấy lần" thì chia.
-- Thử lại bằng phép nhân: số bé nhân với số lần phải bằng số lớn.
+- Để thử lại, em nhân số bé với số lần vừa tìm được. Kết quả có bằng số lớn không?
 - Viết "lần" trong đáp số.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Xếp mười tám đồ vật thành từng nhóm sáu, em được mấy nhóm?
+**Gợi ý cho bài đầu.** Em có mười tám que tính. Cứ sáu que bó thành một bó thì được mấy bó?
 
 :::exercise
 $18$ gấp mấy lần $6$?
@@ -130,7 +130,7 @@ $18$ gấp mấy lần $6$?
 **Kiến thức:** lấy số lớn chia cho số bé.
 
 **Gợi ý các bước:**
-1. Viết phép chia $18:6$.
+1. Phép chia $18:6$ cho em biết có mấy nhóm sáu.
 
 ::solution
 Muốn biết $18$ gấp mấy lần $6$, ta lấy $18$ chia cho $6$:
@@ -150,7 +150,7 @@ $56$ gấp mấy lần $8$?
 **Kiến thức:** dùng bảng nhân $8$ để chia.
 
 **Gợi ý các bước:**
-1. Số nào nhân $8$ bằng $56$?
+1. Nhớ lại bảng nhân. Số nào nhân với $8$ thì được $56$?
 
 ::solution
 Muốn biết $56$ gấp mấy lần $8$, ta lấy $56$ chia cho $8$:
@@ -170,7 +170,7 @@ $40$ gấp mấy lần $5$?
 **Kiến thức:** số lớn chia cho số bé.
 
 **Gợi ý các bước:**
-1. Viết phép chia $40:5$ rồi thử lại.
+1. Tính $40:5$ rồi dùng phép nhân để thử lại.
 
 ::solution
 Muốn biết $40$ gấp mấy lần $5$, ta lấy $40$ chia cho $5$:
@@ -190,8 +190,8 @@ Mẹ $36$ tuổi, Lan $9$ tuổi. Hỏi tuổi của mẹ gấp mấy lần tu�
 **Kiến thức:** "gấp mấy lần" là phép chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
-2. Lấy số lớn chia cho số bé.
+1. Em đang so sánh tuổi của mẹ với tuổi của ai?
+2. Lấy tuổi mẹ chia cho tuổi Lan.
 
 ::solution
 Bài giải
@@ -211,8 +211,8 @@ Bể nhỏ chứa $7$ l nước, bể to chứa $28$ l nước. Hỏi bể to ch
 **Kiến thức:** "nhiều hơn bao nhiêu" là phép trừ; "gấp mấy lần" là phép chia.
 
 **Gợi ý các bước:**
-1. Làm phép trừ $28-7$.
-2. Làm phép chia $28:7$.
+1. Để tìm số lít nước nhiều hơn, em tính $28-7$.
+2. Để tìm số lần, em tính $28:7$.
 
 ::solution
 Bài giải
@@ -235,7 +235,7 @@ Hà có $5$ quyển truyện. Lan có nhiều hơn Hà $15$ quyển truyện. H�
 **Kiến thức:** bài này có hai bước: tìm số truyện của Lan trước.
 
 **Gợi ý các bước:**
-1. Tìm số truyện của Lan bằng phép cộng.
+1. Lan có nhiều truyện hơn Hà. Em cộng hai số nào để tìm số truyện của Lan?
 2. Chia số truyện của Lan cho số truyện của Hà.
 
 ::solution
@@ -259,7 +259,7 @@ Em nhớ lại bài gấp một số lên một số lần. Một số gấp lê
 **Kiến thức:** gấp lên là nhân, nên đi ngược lại là chia.
 
 **Gợi ý các bước:**
-1. Chia $54$ cho $6$.
+1. Muốn tìm lại số ban đầu, em chia $54$ cho $6$.
 
 ::solution
 Bài giải
@@ -281,8 +281,8 @@ Năm nay mẹ $28$ tuổi, con $4$ tuổi. Hỏi $4$ năm nữa tuổi của m�
 **Kiến thức:** sau $4$ năm, cả hai người cùng thêm $4$ tuổi.
 
 **Gợi ý các bước:**
-1. Tìm tuổi của mẹ và của con sau $4$ năm.
-2. Chia tuổi mẹ cho tuổi con.
+1. Sau $4$ năm, cả mẹ và con đều thêm tuổi. Khi ấy mỗi người bao nhiêu tuổi?
+2. Dùng hai số tuổi vừa tìm được, lấy tuổi mẹ chia cho tuổi con.
 
 ::solution
 Bài giải

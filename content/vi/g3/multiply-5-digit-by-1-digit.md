@@ -11,9 +11,9 @@ minutes: 20
 - Thử lại phép nhân, phép chia và giải bài toán có lời văn bằng phép nhân, phép chia.
 :::
 
-Một nhà máy (số liệu giả định) mỗi ngày làm được $12\,345$ chiếc cốc. Hỏi trong $4$ ngày nhà máy làm được bao nhiêu chiếc cốc? Nếu đóng số cốc đó đều vào các thùng thì mỗi thùng chứa bao nhiêu chiếc?
+Giả sử mỗi ngày một nhà máy làm được $12\,345$ chiếc cốc. Trong $4$ ngày, nhà máy làm được bao nhiêu chiếc? Nếu chia đều số cốc ấy vào các thùng, mỗi thùng có bao nhiêu chiếc? Em còn cần biết thêm điều gì để trả lời?
 
-Các số này có năm chữ số, nhưng cách tính vẫn như với số có bốn chữ số: em làm từng hàng, từ phải sang trái khi nhân, từ trái sang phải khi chia.
+Thêm một chữ số thì cách tính có thay đổi không? Em vẫn làm từng hàng như với số có bốn chữ số. Khi nhân, em đi từ phải sang trái. Khi chia, em đi từ trái sang phải.
 
 ## Nhân số có năm chữ số với số có một chữ số
 
@@ -29,7 +29,7 @@ Em tách $12\,345=10\,000+2\,000+300+40+5$ rồi nhân từng phần với $4$:
 
 Gộp lại: $20+160+1\,200+8\,000+40\,000=49\,380$.
 
-Em đặt tính, nhân từ phải sang trái:
+Để viết gọn hơn, em đặt tính thẳng cột rồi nhân từ phải sang trái.
 
 $$\begin{array}{r} 12\,345 \\ \times\ 4 \\ \hline 49\,380 \end{array}$$
 
@@ -46,9 +46,9 @@ Muốn nhân số có năm chữ số với số có một chữ số:
 3. Viết kết quả.
 :::
 
-Vì sao phải nhớ? Vì $10$ đơn vị ở một hàng làm thành $1$ đơn vị ở hàng bên trái. Khi nhân, kết quả ở một hàng có thể là $10$ trở lên, nên ta viết chữ số hàng đơn vị và nhớ phần còn lại.
+Vì sao ta phải nhớ? Em thử hình dung cứ đủ $10$ đơn vị ở một hàng thì ta gộp thành $1$ đơn vị ở hàng liền bên trái. Nếu kết quả ở một hàng từ $10$ trở lên, em viết chữ số hàng đơn vị và nhớ phần chục sang hàng kế tiếp.
 
-Ta bắt đầu với một phép nhân có chữ số $0$.
+Khi nhân với chữ số $0$, em có cần cộng số nhớ từ hàng trước không?
 
 :::example Đặt tính rồi tính $21\,304\times3$
 **Lời giải.** Ta nhân từng hàng, từ phải sang trái:
@@ -58,7 +58,7 @@ Hàng đơn vị: $4\times3=12$, viết $2$ nhớ $1$. Hàng chục: $0\times3=0
 Vậy $21\,304\times3=63\,912$.
 :::
 
-Bây giờ gần như hàng nào cũng phải nhớ.
+Lần này, em thử xem những hàng nào cần nhớ nhé.
 
 :::example Đặt tính rồi tính $28\,465\times3$
 **Lời giải.** Ta nhân từng hàng và nhớ khi cần:
@@ -68,7 +68,7 @@ Hàng đơn vị: $5\times3=15$, viết $5$ nhớ $1$. Hàng chục: $6\times3=1
 Vậy $28\,465\times3=85\,395$.
 :::
 
-Em dùng phép nhân để giải một bài toán có lời văn.
+Mỗi ngày xưởng may được số áo như nhau. Em sẽ tính số áo của nhiều ngày thế nào?
 
 :::example Số áo may được
 Một xưởng may (số liệu giả định) mỗi ngày may được $15\,480$ chiếc áo. Hỏi trong $6$ ngày xưởng may được bao nhiêu chiếc áo?
@@ -100,7 +100,7 @@ $8:2=4$; $6:2=3$; $4:2=2$; $2:2=1$; $8:2=4$.
 Vậy $86\,428:2=43\,214$.
 :::
 
-Bây giờ ta phải lấy hai chữ số đầu và có số dư ở các bước giữa.
+Lần này, một số lượt chia có dư. Khi hạ chữ số tiếp theo, em ghép nó vào bên phải số dư nhé.
 
 :::example Tính $72\,915:5$
 **Lời giải.** Vì $7>5$ nên ta lấy $7$ để chia cho $5$:
@@ -115,7 +115,7 @@ Vậy $72\,915:5=14\,583$.
 
 :::
 
-Có khi chữ số $0$ xuất hiện ở thương, và phép chia còn dư.
+Em để ý xem chữ số $0$ xuất hiện ở hàng nào của thương và cuối cùng còn dư bao nhiêu nhé.
 
 :::example Tính $60\,745:6$
 **Lời giải.** Ta chia từng bước:
@@ -177,14 +177,14 @@ $$10\,178+1=10\,179\ \text{(thùng)}.$$
 
 ## Tóm tắt
 
-- Nhân số có năm chữ số với số có một chữ số: đặt tính, nhân **từ phải sang trái**, thêm số nhớ vào mỗi lần nhân.
+- Khi nhân số có năm chữ số với số có một chữ số, em nhân **từ phải sang trái**. Ở mỗi hàng, nhớ cộng thêm số nhớ nếu có.
 - Chia số có năm chữ số cho số có một chữ số: chia **từ trái sang phải**, mỗi lần một hàng. Chữ số đầu bé hơn số chia thì lấy hai chữ số đầu.
-- Hạ một chữ số $0$ thì thương ở hàng đó có thể là $0$: không được bỏ sót. Số dư luôn bé hơn số chia.
+- Khi hạ chữ số $0$, có lúc em cần viết $0$ vào thương để giữ đúng hàng. Số dư luôn bé hơn số chia.
 - Thử lại: nếu $a\times b=c$ thì $c:b=a$; với phép chia có dư, thương $\times$ số chia $+$ số dư $=$ số bị chia.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chữ số tận cùng của tích có thể là số nào?
+**Gợi ý cho bài đầu.** Nhìn hàng đơn vị của hai thừa số, em đoán tích tận cùng bằng chữ số nào?
 
 :::exercise
 Đặt tính rồi tính: $32\,140\times2$.
@@ -193,7 +193,7 @@ $$10\,178+1=10\,179\ \text{(thùng)}.$$
 **Kiến thức:** nhân từ phải sang trái, nhớ khi tích từ $10$ trở lên.
 
 **Gợi ý các bước:**
-1. Viết $2$ dưới hàng đơn vị của $32\,140$.
+1. Đặt $2$ thẳng dưới chữ số hàng đơn vị của $32\,140$.
 2. Nhân từng hàng, bắt đầu từ hàng đơn vị.
 
 ::solution
@@ -222,7 +222,7 @@ Vậy $32\,140\times2=64\,280$.
 
 **Gợi ý các bước:**
 1. Đặt tính rồi nhân hàng đơn vị: $5\times4$.
-2. Nhân tiếp từng hàng, nhớ khi cần.
+2. Mỗi lần chuyển sang trái, em xem có số nhớ cần cộng thêm không.
 
 ::solution
 Bài giải
@@ -250,7 +250,7 @@ Tính: $96\,840:3$.
 
 **Gợi ý các bước:**
 1. Lấy $9$ chia cho $3$.
-2. Hạ từng chữ số tiếp theo, chia tiếp.
+2. Hạ từng chữ số rồi chia tiếp. Nhớ ghi cả chữ số cuối cùng của thương nhé.
 
 ::solution
 Bài giải
@@ -279,7 +279,7 @@ Tính: $52\,387:4$.
 
 **Gợi ý các bước:**
 1. Lấy $5$ chia cho $4$.
-2. Hạ từng chữ số, ghi số dư cuối cùng rồi thử lại.
+2. Nếu số vừa hạ bé hơn số chia và lượt trước chia hết, em viết gì vào thương? Chia tiếp rồi thử lại.
 
 ::solution
 Bài giải
@@ -308,7 +308,7 @@ Tìm $x$: $x:8=11\,250$.
 
 **Gợi ý các bước:**
 1. Viết $x=11\,250\times8$.
-2. Đặt tính rồi nhân.
+2. Đặt tính rồi nhân để tìm số bị chia.
 
 ::solution
 Bài giải
@@ -333,9 +333,9 @@ Một cửa hàng xăng (số liệu giả định) mỗi ngày bán được $1
 **Kiến thức:** mỗi ngày bán như nhau: dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Mỗi ngày cửa hàng bán được bao nhiêu lít xăng?
 2. Làm thế nào? Lấy $12\,750$ nhân với $6$.
-3. Thử lại: chia kết quả cho $6$.
+3. Chia kết quả cho $6$ xem có ra số lít xăng bán trong một ngày không.
 
 ::solution
 Bài giải
@@ -357,9 +357,9 @@ Một kho gạo (số liệu giả định) chia đều $93\,600$ kg gạo vào 
 **Kiến thức:** "chia đều" nghĩa là dùng phép chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Gạo được chia đều. Em cần tìm số ki-lô-gam gạo trong mấy bao?
 2. Lấy $93\,600$ chia cho $9$.
-3. Thử lại: nhân kết quả với $9$.
+3. Nhân kết quả với $9$ xem có đủ số gạo ban đầu không.
 
 ::solution
 Bài giải
@@ -381,7 +381,7 @@ Em hãy nhớ lại bài cộng, trừ trong phạm vi $100\,000$. Một kho có
 **Kiến thức:** tìm số gạo đã xuất bằng phép nhân, rồi lấy số gạo ban đầu trừ đi.
 
 **Gợi ý các bước:**
-1. Tính số gạo xuất đi trong $3$ chuyến.
+1. Mỗi chuyến chở cùng một lượng gạo. Em tính xem cả $3$ chuyến chở đi bao nhiêu.
 2. Lấy $80\,000$ trừ đi số đó.
 
 ::solution
@@ -408,7 +408,7 @@ Lan tính $38\,540:5=778$. Em hãy dùng phép nhân để thử lại kết qu�
 
 **Gợi ý các bước:**
 1. Tính $778\times5$.
-2. Nếu khác $38\,540$ thì chia lại.
+2. Nếu tích khác $38\,540$, em chia lại và chú ý những lượt phải viết số không vào thương.
 
 ::solution
 Ta có $778\times5=3\,890$, khác $38\,540$, nên kết quả của Lan sai. Chia lại: $38:5=7$ (dư $3$); hạ $5$ được $35$, $35:5=7$ (dư $0$); hạ $4$ được $4$, $4:5=0$ (dư $4$), viết $0$; hạ $0$ được $40$, $40:5=8$. Vậy $38\,540:5=7\,708$.
@@ -426,7 +426,7 @@ Một số chia cho $8$ được thương là $12\,345$ và dư $7$. Tìm số �
 
 **Gợi ý các bước:**
 1. Tính $12\,345\times8$.
-2. Cộng thêm số dư $7$.
+2. Cộng thêm số dư $7$ vào tích vừa tìm được.
 
 ::solution
 Bài giải

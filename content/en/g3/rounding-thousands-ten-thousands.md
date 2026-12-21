@@ -11,13 +11,13 @@ minutes: 15
 - Use rounding to say "about how many".
 :::
 
-This afternoon, $4\,732$ people watched the football match at the city stadium. A reporter wants to write one short line: "About how many thousand spectators were there?" Readers only need a rough idea, not an exact head count. Help her choose a whole thousand close to $4\,732$.
+This afternoon, $4\,732$ people came to the stadium for a football match. A reporter wants to tell readers roughly how many thousand people were there. Can you help her find the nearest thousand to $4\,732$?
 
-In the last lesson you compared numbers up to $100\,000$, and you have already rounded to the nearest ten and hundred. This time we use the very same idea for thousands and ten thousands. Then you can say "about so many thousand" without reading out every digit.
+You’ve compared numbers up to $100\,000$ and rounded to the nearest ten and hundred. Now try the same idea with thousands and tens of thousands. Let’s start with the crowd at the match.
 
 ## Let's explore
 
-To see which whole thousand $4\,732$ is nearest to, we put it on a number line. The whole thousands on either side are $4\,000$ and $5\,000$. The number $4\,732$ lies between them, and the point exactly halfway is $4\,500$.
+Find $4\,732$ on the number line. The thousands on either side are $4\,000$ and $5\,000$. Does $4\,732$ lie to the left or right of the halfway point, $4\,500$?
 
 :::graph The number $4\,732$ lies between $4\,000$ and $5\,000$
 alt: A number line from 3800 to 5200 with the points 4000, 4500, 4732 and 5000 marked; 4732 is closer to 5000
@@ -119,16 +119,16 @@ Do not worry if you have made one of these slips. Meeting it once is how you lea
 
 ## Summary
 
-- To round to the nearest thousand, look at the hundreds digit. Less than $5$: keep the thousands; $5$ or more: add $1$ to the thousands.
-- To round to the nearest ten thousand, look at the thousands digit and do the same.
-- After rounding, all the digits to the right become $0$.
+- To round to the nearest thousand, check the hundreds digit. If it’s less than $5$, keep the same number of thousands. If it’s $5$ or more, add $1$ thousand.
+- For the nearest ten thousand, use the same rule but check the thousands digit.
+- Write $0$ in every place to the right of the place you’re rounding to.
 - Examples: $4\,732\approx5\,000$ (nearest thousand); $47\,328\approx50\,000$ (nearest ten thousand).
-- You can check on a number line: the rounded number must be the nearest one of that size.
+- Mark the original number on a number line. Is the rounded number you chose as close as possible?
 Back to the reporter's question: the first example already answers it, since $4\,732\approx5\,000$ gives her a whole thousand to write. The one thing to remember is to look at the digit just to the right. The practice below will make it feel natural.
 
 ## Practice
 
-**A question to start with.** Which digit decides how you round to thousands?
+**A question to start with.** Which place is just to the right of the thousands? Check the digit in that place.
 
 :::exercise
 Round each number to the nearest thousand:
@@ -141,8 +141,8 @@ b) $6\,905$.
 **What you need:** look at the hundreds digit: less than $5$ keeps the thousands, $5$ or more adds $1$ to the thousands.
 
 **Steps:**
-1. Find the hundreds digit of the number.
-2. Compare it with $5$, then change the digits on the right to $0$.
+1. Underline the hundreds digit in each number.
+2. Compare that digit with $5$ to decide whether to round up. Then put $0$ in each place to the right of the thousands.
 
 ::solution
 When rounding to the nearest thousand, we look at the digit just to the right, that is the hundreds digit. If it is less than $5$, we keep the thousands digit; if it is $5$ or more, we increase the thousands digit by $1$. All the places to the right become $0$.
@@ -169,8 +169,8 @@ c) $35\,480$ to the nearest ten thousand.
 **What you need:** to round to the nearest thousand, look at the hundreds; to round to the nearest ten thousand, look at the thousands.
 
 **Steps:**
-1. Decide which place you round to and which place you look at.
-2. Follow the method from the examples.
+1. Which place are you rounding to in parts a and b? What changes in part c?
+2. In each part, check the digit just to the right of the rounding place.
 
 ::solution
 To round to a given place, we look at the digit just to the right of that place: if it is less than $5$ we round down, and if it is $5$ or more we round up.
@@ -197,8 +197,8 @@ b) Round the greater of the two numbers in part a) to the nearest thousand.
 **What you need:** compare from the highest place down; the number with the bigger digit first is the greater number.
 
 **Steps:**
-1. Compare the places in turn until you find two different digits.
-2. Find the greater number, then look at its hundreds digit.
+1. Compare from left to right. Where do you first find two different digits?
+2. Pick the greater number, then use its hundreds digit to round to the nearest thousand.
 
 ::solution
 a) The two numbers have the same ten-thousands, thousands and hundreds digits ($4$, $5$, $8$). In the tens: $0<2$. So $45\,802<45\,820$.
@@ -215,8 +215,8 @@ Of the numbers $5\,499$, $5\,500$, $6\,499$, $6\,500$, $6\,501$, which round to 
 **What you need:** a number rounds to $6\,000$ if its thousands digit is $5$ and its hundreds digit is $5$ or more, or if its thousands digit is $6$ and its hundreds digit is less than $5$.
 
 **Steps:**
-1. Round each number to the nearest thousand.
-2. Choose the numbers that give $6\,000$.
+1. Round each number to the nearest thousand and write the result beside it.
+2. Circle the numbers that round to $6\,000$. Did any of them round up?
 
 ::solution
 To round a number to the nearest thousand, we look at the hundreds digit. We round each number:
@@ -245,8 +245,8 @@ b) To which place did the other pupil round?
 **What you need:** rounding to the nearest thousand gives a whole thousand.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Round $7\,480$ to the nearest thousand and compare with what the two pupils said.
+1. Which place did each child round to when describing the distance to the market?
+2. Round $7\,480$ to the nearest thousand yourself. Whose answer matches yours?
 
 ::solution
 a) The hundreds digit of $7\,480$ is $4$, less than $5$, so $7\,480\approx7\,000$. So Nam rounded to the nearest thousand.
@@ -267,8 +267,8 @@ b) Tu: "Rounding $27\,450$ to the nearest ten thousand: I look at the hundreds d
 **What you need:** to round to a place, look at the place just to its right; the result has only $0$s in the places to the right.
 
 **Steps:**
-1. Ha: is $7$ compared with $5$ a reason to round up or down?
-2. Tu: to round to the nearest ten thousand, which place do you look at?
+1. Ha checked the right place. Is $7$ greater or less than $5$? Should you round up or down?
+2. Tu is rounding to the nearest ten thousand. Which digit should Tu check?
 
 ::solution
 a) Ha is wrong. To round $3\,700$ to the nearest thousand we look at the hundreds digit. The hundreds digit is $7$, which is $5$ or more, so we must round up, that is increase $3$ thousands to $4$ thousands, not keep it. The correct work is
@@ -300,8 +300,8 @@ b) Using the rounded numbers, which match had the most spectators?
 **What you need:** to round to the nearest thousand, look at the hundreds digit.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Round each number in the table.
+1. What does each entry in the table tell you about a match?
+2. Use the hundreds digit to round the crowd at each match to the nearest thousand.
 3. Compare the three rounded numbers.
 
 ::solution
@@ -331,8 +331,8 @@ b) What are the least and the greatest such numbers?
 **What you need:** to go up from $4$ thousands to $5$ thousands, the hundreds digit must be $5$ or more.
 
 **Steps:**
-1. What condition must the hundreds digit meet?
-2. Least number: choose the smallest possible digits. Greatest number: choose the biggest possible digits.
+1. What is the smallest hundreds digit that will make the number round up to the next thousand?
+2. Try the smallest digits that meet the condition, then the greatest ones.
 
 ::solution
 The given number has four digits and thousands digit $4$. Rounding to the nearest thousand gives $5\,000$, which means we must round up from $4$ thousands to $5$ thousands.

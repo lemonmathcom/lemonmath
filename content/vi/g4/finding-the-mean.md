@@ -10,21 +10,21 @@ minutes: 15
 - Giải bài toán có lời văn về số trung bình cộng, kể cả tìm một số còn thiếu.
 :::
 
-Nam có $6$ viên bi, Lan có $8$ viên và Hà có $10$ viên. Ba bạn muốn gom lại rồi chia đều để ai cũng có số bi bằng nhau, em đoán xem mỗi bạn sẽ nhận được bao nhiêu viên?
+Nam có $6$ viên bi, Lan có $8$ viên, còn Hà có $10$ viên. Nếu ba bạn gom hết bi lại rồi chia đều, em đoán mỗi bạn sẽ có bao nhiêu viên?
 
-Em đã biết phép chia từ các bài trước. Nhưng ở đây chỉ chia thôi thì chưa đủ, vì ta còn phải gộp bi lại đã. Hôm nay em dùng phép cộng và phép chia cùng nhau, và cách này dùng được cho bất kì nhóm số nào, không riêng gì bi.
+Muốn chia đều, trước hết em cần biết ba bạn có tất cả bao nhiêu viên bi. Em thử nghĩ xem mình sẽ dùng phép tính nào trước, phép tính nào sau nhé.
 
 ## Cùng khám phá
 
-Trước hết, ta làm như ba bạn sẽ làm: bạn nào nhiều bi thì chuyển bớt cho bạn ít bi hơn.
+Em nhìn số bi của từng bạn. Ai có thể chuyển bớt bi cho ai để ba bạn có số bi bằng nhau?
 
 - Hà có $10$ viên, Nam có $6$ viên. Hà cho Nam $2$ viên.
 - Bây giờ Hà có $8$ viên, Nam có $8$ viên, Lan vẫn có $8$ viên.
-Chỉ cần chuyển một lần là cả ba bạn đã bằng nhau.
+Chỉ sau một lần chuyển, cả ba bạn đã có số bi bằng nhau.
 
-Vậy mỗi bạn có $8$ viên bi. Số này có một cái tên: ta nói $8$ là **số trung bình cộng** của $6$, $8$ và $10$. Nói đơn giản, đó là số mà mỗi bạn có khi bi được chia đều.
+Mỗi bạn có $8$ viên bi. Ta gọi $8$ là **số trung bình cộng** của $6$, $8$ và $10$. Trong câu chuyện này, số trung bình cộng cho biết mỗi bạn nhận được bao nhiêu viên bi khi chia đều.
 
-Nếu có thật nhiều bạn thì chuyển từng viên sẽ rất lâu. Có cách nhanh hơn, không cần chuyển viên nào. Gộp hết bi lại: $6+8+10=24$ viên. Rồi chia đều cho $3$ bạn: $24:3=8$ viên. Kết quả vẫn y như lúc nãy.
+Nếu có nhiều bạn, em có thể tính mà không cần chuyển từng viên. Cả nhóm có $6+8+10=24$ viên bi. Chia đều cho $3$ bạn, mỗi bạn nhận $24:3=8$ viên. Kết quả có giống lúc em chuyển bi không?
 
 :::graph Trên trục số: ba số 6, 8, 10 và số trung bình cộng 8 nằm ở giữa
 alt: Trục số từ 0 đến 14, đánh dấu các điểm 6, 8 và 10; đoạn từ 6 đến 10 có điểm 8 ở giữa
@@ -57,7 +57,7 @@ Vậy số trung bình cộng của $4$, $6$ và $8$ là $6$.
 
 :::
 
-Bây giờ đến bốn số. Chỗ này nhiều bạn hay nhầm: số các số hạng đã đổi, nên số để chia cũng phải đổi theo.
+Lần này có bốn số. Khi đã cộng xong, em cần chia tổng cho mấy? Vì sao?
 
 :::example Tính số trung bình cộng của $12$, $15$, $9$ và $16$
 **Lời giải.** Có $4$ số, nên ta lấy tổng chia cho $4$:
@@ -75,7 +75,7 @@ $$(7+9+5+7):4=28:4=7\ \text{(cây)}.$$
 Vậy trung bình mỗi tổ trồng được $7$ cây.
 :::
 
-Có khi ta biết số trung bình cộng mà lại thiếu một số. Đừng lo nếu lần đầu thấy lạ. Em tìm tổng trước, rồi bớt đi những số đã biết.
+Nếu đã biết số trung bình cộng mà còn thiếu một số, em hãy làm ngược lại. Tìm tổng của tất cả các số rồi trừ đi tổng các số đã biết.
 
 :::example Tìm số còn thiếu
 Trung bình cộng của ba số là $9$. Hai trong ba số là $7$ và $12$. Tìm số thứ ba.
@@ -107,8 +107,8 @@ Vậy số thứ ba là $8$.
 
 ## Tóm tắt
 
-- Số trung bình cộng là số mà nếu chia đều tổng cho mọi số thì mỗi số bằng nó.
-- Muốn tìm: lấy tổng các số chia cho số các số hạng.
+- Muốn tìm số trung bình cộng, em chia tổng thành các phần bằng nhau, mỗi số hạng ứng với một phần. Giá trị mỗi phần là số trung bình cộng.
+- Em cộng các số rồi chia tổng cho số các số hạng.
 - Ví dụ: $(4+6+8):3=18:3=6$.
 - Biết số trung bình cộng và số các số hạng thì tổng bằng số trung bình cộng nhân số các số hạng.
 - Bài toán có lời văn: nhớ ghi đơn vị.
@@ -116,7 +116,7 @@ Quay lại câu hỏi về bi của Nam, Lan và Hà: gộp lại rồi chia đ�
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tổng vừa tìm được cần chia đều thành mấy phần?
+**Gợi ý cho bài đầu.** Em đếm xem có mấy số hạng. Tổng cần chia thành mấy phần bằng nhau?
 
 :::exercise
 Tìm số trung bình cộng của $5$, $7$ và $9$.
@@ -126,7 +126,7 @@ Tìm số trung bình cộng của $5$, $7$ và $9$.
 
 **Gợi ý các bước:**
 1. Tính tổng ba số.
-2. Chia tổng cho $3$.
+2. Vì sao em chia tổng cho $3$?
 
 ::solution
 Muốn tìm số trung bình cộng của nhiều số, ta tính tổng các số đó rồi chia cho số các số hạng.
@@ -147,7 +147,7 @@ Tìm số trung bình cộng của $10$, $20$, $30$ và $40$.
 
 **Gợi ý các bước:**
 1. Tính tổng bốn số.
-2. Chia tổng cho $4$.
+2. Lần này có bốn số, em chia tổng cho $4$.
 
 ::solution
 Muốn tìm số trung bình cộng của nhiều số, ta tính tổng các số đó rồi chia cho số các số hạng.
@@ -167,7 +167,7 @@ Em hãy nhớ lại bài chia cho số có hai chữ số: tính $156:12$. Từ 
 **Kiến thức:** số trung bình cộng bằng tổng chia cho số các số hạng.
 
 **Gợi ý các bước:**
-1. Tính $156:12$ (thử $12\times13$).
+1. Tính $156:12$ rồi kiểm tra bằng phép nhân $12\times13$.
 2. $12$ số có tổng $156$ thì trung bình cộng là $156:12$.
 
 ::solution
@@ -191,7 +191,7 @@ Ba số có tổng bằng $45$. Tìm số trung bình cộng của ba số đó.
 
 **Gợi ý các bước:**
 1. Có mấy số?
-2. Chia $45$ cho số đó.
+2. Chia $45$ cho số các số hạng.
 
 ::solution
 Muốn tìm số trung bình cộng của ba số, ta lấy tổng của ba số đó chia cho $3$.
@@ -211,7 +211,7 @@ Hai bạn gộp $20$ viên bi và $36$ viên bi rồi chia đều cho nhau. Mỗ
 **Kiến thức:** chia đều cho mấy bạn thì chia tổng cho số bạn đó.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Có mấy bạn cùng chia bi?
 2. Tính tổng số bi, rồi chia cho số bạn.
 
 ::solution
@@ -237,7 +237,7 @@ Mai làm bài: "Số trung bình cộng của $4$, $8$, $6$, $10$: tổng là $2
 **Kiến thức:** chia tổng cho số các số hạng.
 
 **Gợi ý các bước:**
-1. Đếm xem có mấy số.
+1. Mai đã đếm đủ các số hạng chưa?
 2. Chia tổng cho số đó.
 
 ::solution
@@ -263,7 +263,7 @@ b) Những ngày nào có nhiệt độ cao hơn mức trung bình?
 
 **Gợi ý các bước:**
 1. Tính tổng, chia cho $5$.
-2. So sánh từng ngày với kết quả.
+2. So sánh nhiệt độ từng ngày với nhiệt độ trung bình.
 
 ::solution
 Bài giải
@@ -297,7 +297,7 @@ Trung bình cộng của bốn số là $15$. Ba trong bốn số là $12$, $18$
 
 **Gợi ý các bước:**
 1. Tính tổng bốn số: $15\times4$.
-2. Trừ đi tổng ba số đã biết.
+2. Trừ đi tổng ba số đã biết để tìm số còn thiếu.
 
 ::solution
 Bài giải

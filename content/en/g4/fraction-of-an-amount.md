@@ -11,13 +11,13 @@ minutes: 20
 - Solve word problems involving a fraction of an amount.
 :::
 
-Class $4$A has $36$ students. At break time, $\dfrac{5}{9}$ of the students in the class play in the school yard.
+Class $4$A has $36$ students. At break time, $\dfrac{5}{9}$ of the class are playing in the school yard.
 
-How many students play in the yard? This lesson shows you how to find "$\dfrac{5}{9}$ of $36$" and other fractions of an amount.
+How many students are outside? To find $\dfrac{5}{9}$ of $36$, how many equal groups would you make first?
 
 ## Let's explore
 
-Draw a strip of paper to stand for the $36$ students and divide it into $9$ equal parts.
+Draw a strip to represent all $36$ students. Divide it into $9$ equal parts.
 
 :::diagram A strip for $36$ students divided into $9$ equal parts; $5$ parts shaded
 alt: A long rectangle divided into 9 equal cells; the first 5 cells on the left are highlighted and labelled 5 parts, and the remaining 4 cells are labelled 4 parts
@@ -37,16 +37,16 @@ label 7,0.5 "4 parts"
 Each part has $36\div9=4$ students. Taking $5$ parts gives $5\times4=20$ students. So $\dfrac{5}{9}$ of $36$ is $20$:
 $$36\div9\times5=4\times5=20.$$
 
-You can also use multiplication of fractions: $36\times\dfrac{5}{9}=\dfrac{36\times5}{9}=\dfrac{180}{9}=20$. Both ways give the same result.
+Try checking by multiplying by a fraction. You get $36\times\dfrac{5}{9}=\dfrac{36\times5}{9}=\dfrac{180}{9}=20$. Does this match your first answer?
 
 :::theorem Finding a fraction of an amount
 To find $\dfrac{a}{b}$ of an amount $n$, divide $n$ by $b$ (the denominator) and then multiply by $a$ (the numerator):
 $$\dfrac{a}{b}\ \text{of}\ n=n\div b\times a=n\times\dfrac{a}{b}.$$
 :::
 
-Why does this work? The denominator $b$ tells us to split the amount $n$ into $b$ equal parts, so each part is $n\div b$. The numerator $a$ tells us to take $a$ such parts, so we multiply by $a$.
+Why divide first and then multiply? The denominator $b$ tells you to split $n$ into $b$ equal parts. Each part is worth $n\div b$. The numerator $a$ tells you to take $a$ of those parts, so multiply the value of one part by $a$.
 
-**Connection.** This lesson uses the division and multiplication of fractions you have just learned. You will meet this method again in many problems about ratios and percentages later on.
+**Connection.** You can find the value of one part and multiply by the number of parts you need, or multiply by the fraction directly. You’ll use this method again with ratios and percentages.
 
 ## Examples
 
@@ -112,7 +112,7 @@ The kilograms of rice left are $240-90-60=90$ (kg).
 **Answer:** $90$ kg.
 :::
 
-Finally, a fraction of a fraction.
+What if the starting amount is itself a fraction?
 
 :::example A fraction of a fraction
 Find $\dfrac{1}{2}$ of $\dfrac{3}{4}$ m.
@@ -143,14 +143,14 @@ So $\dfrac{1}{2}$ of $\dfrac{3}{4}$ m is $\dfrac{3}{8}$ m.
 ## Summary
 
 - To find $\dfrac{a}{b}$ of $n$: divide $n$ by $b$ and multiply by $a$, or work out $n\times\dfrac{a}{b}$.
-- The denominator tells you the number of equal parts, and the numerator tells you the number of parts taken.
-- When $\dfrac{a}{b}$ is less than $1$, the result is less than the original amount.
+- The denominator tells you how many equal parts to make. The numerator tells you how many to take.
+- If $\dfrac{a}{b}$ is less than $1$, taking that fraction of a positive amount gives you less than you started with.
 - To find a fraction of a fraction, multiply the two fractions.
-- Remember to write the unit in the answer.
+- Check that your answer includes the unit the question asks for.
 
 ## Practice
 
-**A question to start with.** How many equal shares of twenty would give you quarters?
+**A question to start with.** To find a quarter of twenty, how many equal groups would you make?
 
 :::exercise
 Find $\dfrac{3}{4}$ of $20$.
@@ -183,7 +183,7 @@ Find $\dfrac{2}{5}$ of $30$.
 **What you need:** $\dfrac{a}{b}$ of $n$ is $n\div b\times a$.
 
 **Steps:**
-1. Divide $30$ by the denominator.
+1. How many equal groups should you split $30$ into?
 2. Multiply by the numerator.
 
 ::solution
@@ -225,7 +225,7 @@ There are $60$ minutes in an hour. How many minutes is $\dfrac{2}{3}$ of an hour
 **What you need:** $1$ hour $=60$ minutes; find $\dfrac{2}{3}$ of $60$ minutes.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many minutes are in an hour? What fraction of the hour do you need?
 2. Divide $60$ by $3$ and multiply by $2$.
 
 ::solution
@@ -248,7 +248,7 @@ A tank holds $480$ litres of water. $\dfrac{3}{8}$ of the water in the tank has 
 **What you need:** the litres used are $\dfrac{3}{8}$ of $480$; the litres left are $480$ minus the litres used.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What must you find before working out how much water is left?
 2. Find $\dfrac{3}{8}$ of $480$, then subtract.
 
 ::solution
@@ -274,7 +274,7 @@ A length of cloth is $18$ m long. $\dfrac{2}{9}$ of the cloth is used to make a 
 **What you need:** find each fraction of $18$, then subtract.
 
 **Steps:**
-1. Work out the metres used for the shirt and the metres used for the trousers.
+1. Use the original length of cloth to work out the amounts for the shirt and the trousers separately.
 2. Subtract both from $18$.
 
 ::solution
@@ -301,7 +301,7 @@ Nam has $150\,000$ dong and spends $\dfrac{2}{5}$ of it on books. How much money
 **What you need:** find $\dfrac{2}{5}$ of $150\,000$.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What fraction of his money does Nam spend on books?
 2. Divide $150\,000$ by $5$ and multiply by $2$.
 
 ::solution
@@ -346,7 +346,7 @@ Remember the lessons on comparing and subtracting fractions. A class has $40$ st
 **What you need:** find each fraction of $40$, then subtract.
 
 **Steps:**
-1. Find the number who like Maths and the number who like Literature.
+1. How many pupils like Maths? How many like Literature?
 2. Subtract the smaller number from the larger.
 
 ::solution
@@ -373,7 +373,7 @@ The Year $4$ group of a school has a number of students. $\dfrac{3}{5}$ of the s
 **What you need:** draw a strip divided into $5$ equal parts; $3$ parts stand for $36$ students.
 
 **Steps:**
-1. $3$ parts is $36$ students; how many students is $1$ part?
+1. If $3$ equal parts represent $36$ students, how many students does $1$ part represent?
 2. The whole group is $5$ parts.
 
 ::solution

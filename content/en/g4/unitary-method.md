@@ -10,17 +10,17 @@ minutes: 15
 - Solve problems that ask how many units we can get for a given amount.
 :::
 
-Mum buys $4$ exercise books for $24\,000$ dong. How much do $7$ books of the same kind cost? This happens in shops all the time: we know the price of a few things and want the price of a different number.
+Mum buys $4$ exercise books for $24\,000$ dong. How much would $7$ of the same books cost? You might have wondered something similar in a shop. You know the price of a few items, but you want to buy a different number.
 
-You cannot see the price of $7$ books straight away. But if you know the price of one book, the problem becomes much easier. So the first job is to find the price of one book. We start the same way for every problem of this kind.
+It can be tricky to work out the cost of $7$ books straight away. What if you knew the price of just one book? Let’s start there.
 
 ## Let's explore
 
-We go step by step. Try each one in your head first.
+Try each step in your head before you look at the table.
 
-- Step 1: $4$ books cost $24\,000$ dong. If we share that money equally, how much is one book?
+- Step 1: $4$ books cost $24\,000$ dong. If you share the cost equally among the books, how much does each one cost?
 
-The table below records each step.
+Compare your steps with the table below.
 
 | Number of books | Cost |
 |---|---|
@@ -30,9 +30,9 @@ The table below records each step.
 
 - Step 2: one book costs $6\,000$ dong, so $7$ books cost $7$ times as much.
 
-Every book costs the same, so each extra book adds one more lot of that price.
+Each book costs the same, so each extra book adds the same amount to the bill.
 
-So $7$ books cost $42\,000$ dong. This is called the **unitary method**: we go down to the cost of one book first, then build up to what the question asks.
+So $7$ books cost $42\,000$ dong. This is the **unitary method**. First we find the price of one book, then we use it to work out the total cost.
 
 :::theorem The unitary method
 We know the value of several units and want the value of a different number of units:
@@ -40,11 +40,11 @@ We know the value of several units and want the value of a different number of u
 2. Find the value asked for: multiply the value of one unit by the number of units needed.
 :::
 
-Why does this work? Every book costs the same. So $7$ books cost $7$ times as much as one book. If the books had different prices, it would not work, so look out for words such as "of the same kind" or "identical" in the question.
+How do you know that $7$ books cost $7$ times as much as one book? Each book has the same price. Would this method still work if the prices varied? Look for clues such as "of the same kind" or "identical" in the question.
 
 ## Examples
 
-We start with a problem about amounts: sweets in packets.
+How many sweets are in just one packet?
 
 :::example Packets of sweets
 $6$ identical packets hold $48$ sweets. How many sweets are in $9$ packets like these?
@@ -57,7 +57,7 @@ So $9$ packets hold $72$ sweets.
 
 :::
 
-Problems about travelling work in exactly the same way. Here the "one unit" is one hour.
+You can use the same method for a bike ride. This time, one unit is one hour.
 
 :::example Cycling
 A child cycles at a steady speed and goes $36$ km in $4$ hours. How far does the child go in $7$ hours?
@@ -67,7 +67,7 @@ $$36\div4=9\ \text{(km)},\qquad 9\times7=63\ \text{(km)}.$$
 So in $7$ hours the child goes $63$ km.
 :::
 
-Now a problem with bigger sums of money. The steps are just the same.
+The amounts are larger when we buy rice, but the steps stay the same.
 
 :::example Buying rice
 $5$ kg of rice cost $75\,000$ dong. How much do $8$ kg of the same rice cost?
@@ -77,7 +77,7 @@ $$75\,000\div5=15\,000\ \text{(dong)},\qquad 15\,000\times8=120\,000\ \text{(don
 So $8$ kg of rice cost $120\,000$ dong.
 :::
 
-There is another kind: we know the money and ask how many we can buy. The first step is still to find the cost of one unit. The second step is now a division, because we are asking how many times that cost fits into the money we have.
+What if you know how much money you have and want to find out how many oranges you can buy? Start by finding the price of one orange. In the second step, divide the money you have by that price to find the number of oranges.
 
 :::example Buying oranges
 $12$ oranges cost $60\,000$ dong. How many oranges of the same kind can we buy with $45\,000$ dong?
@@ -111,13 +111,13 @@ Many pupils slip here, especially when hurrying. Read the question again and che
 
 ## Summary
 
-- The unitary method has two steps: find the value of one unit (divide), then find the value asked for.
-- To find the value of a different number of units, step 2 is a multiplication.
-- To find how many we can get for some money, step 2 is a division.
+- To use the unitary method, divide to find the value of one unit, then use that result to answer the question.
+- To find the value of several units, multiply in step 2.
+- To find how many units fit into a given amount, divide in step 2.
 - Example: $24\,000\div4=6\,000$, then $6\,000\times7=42\,000$.
 - Write the unit in every calculation and in the answer.
 
-Back to Mum's problem: to find the price of several books, find the price of one book first. That is the thing to remember, because you will meet it again in many other problems. Try the practice questions to get used to it.
+Think about Mum buying exercise books again. If you knew how much money she had and the price of one book, which operation would tell you how many books she could buy? Look out for both kinds of question as you practise.
 
 ## Practice
 
@@ -130,7 +130,7 @@ $3$ exercise books cost $18\,000$ dong. How much does one book cost?
 **What you need:** the cost of one unit is the total cost divided by the number of units.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many books does the total cost cover?
 2. Divide $18\,000$ by $3$.
 
 ::solution
@@ -153,7 +153,7 @@ $4$ identical cans of oil hold $28$ litres. How many litres do $6$ such cans hol
 **What you need:** go down to one can, then multiply.
 
 **Steps:**
-1. Find the litres in one can.
+1. How many litres does each can hold?
 2. Multiply by $6$.
 
 ::solution
@@ -177,7 +177,7 @@ Remember the last lesson: find the mean of $12$, $18$ and $15$. A child reads th
 **What you need:** the mean is the sum divided by how many numbers there are; then multiply by the number of days.
 
 **Steps:**
-1. Find the mean of the three numbers.
+1. How many pages does the child read each day?
 2. Multiply by $4$.
 
 ::solution
@@ -198,7 +198,7 @@ So the child reads $60$ pages in $4$ days.
 A worker makes $40$ items in $5$ days. How many items does the worker make in $9$ days at the same rate?
 
 ::hint
-**What you need:** find the number of items made in one day.
+**What you need:** the worker makes the same number of items each day.
 
 **Steps:**
 1. Divide $40$ by $5$.
@@ -225,7 +225,7 @@ $6$ kg of sugar cost $90\,000$ dong. How much do $4$ kg of sugar cost? Why do we
 **What you need:** once we know the cost of one unit, we find the cost of many units by multiplying.
 
 **Steps:**
-1. Work out the cost of $1$ kg of sugar.
+1. How much does $1$ kg of sugar cost?
 2. Multiply by $4$.
 
 ::solution
@@ -251,7 +251,7 @@ Lan worked: "$8$ pens cost $32\,000$ dong. So $5$ pens cost $32\,000\times5=160\
 **What you need:** $32\,000$ dong is the cost of $8$ pens, not of one pen.
 
 **Steps:**
-1. Find the cost of one pen.
+1. Has Lan found the cost of one pen yet?
 2. Multiply by $5$.
 
 ::solution
@@ -277,7 +277,7 @@ b) How many litres does it fill in $8$ minutes?
 c) How many minutes does it take to fill a $150$-litre tank?
 
 ::hint
-**What you need:** go down to one minute. In part c) step 2 is a division.
+**What you need:** find how many litres flow in one minute. In part c), divide in step 2.
 
 **Steps:**
 1. Divide $45$ by $3$.
@@ -310,7 +310,7 @@ $6$ identical boxes of biscuits cost $90\,000$ dong. Mai has $130\,000$ dong. Wh
 **Steps:**
 1. Work out the cost of one box.
 2. Try multiplying the cost of one box by $8$ and $9$ to see if the money is enough.
-3. Work out the money left over.
+3. How much money does Mai have left?
 
 ::solution
 Solution

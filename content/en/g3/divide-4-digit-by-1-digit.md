@@ -11,13 +11,13 @@ minutes: 20
 - Check a division by multiplying, and solve word problems with division.
 :::
 
-A primary school (made-up numbers) buys $1\,248$ exercise books and shares them equally among $4$ classes. How many exercise books does each class get?
+Imagine a primary school sharing $1\,248$ exercise books equally among $4$ classes. How would you find out how many books each class gets?
 
-The number $1\,248$ has four digits, but the divisor has only one. You divide place by place, from the largest place to the smaller ones, and what is left over in one place is exchanged for units of the next place. This lesson shows you how.
+Look at the thousands digit in $1\,248$. There aren’t enough thousands to give each class a whole thousand. Exchange the thousand for hundreds and combine them with the hundreds you already have. Keep dividing down to the ones.
 
 ## Let's explore
 
-Split $1\,248$ into $12$ hundreds, $4$ tens and $8$ ones. We divide each part by $4$:
+Split $1\,248$ into $12$ hundreds, $4$ tens and $8$ ones. How much of each part goes to each of the $4$ classes?
 
 - $12$ hundreds $\div4=3$ hundreds.
 - $4$ tens $\div4=1$ ten.
@@ -151,13 +151,13 @@ Answer: $445$ boxes.
 ## Summary
 
 - To divide a four-digit number by a one-digit number, work **from left to right**, one place at a time. If the first digit is smaller than the divisor, take the first two digits.
-- Each time: write the quotient digit, multiply it by the divisor, subtract to find the remainder, then bring down the next digit.
-- When you bring down a $0$, the quotient digit in that place may be $0$: do not leave it out.
+- Write one digit of the quotient, multiply it by the divisor and subtract to find the remainder. Then bring down the next digit.
+- When you bring down a $0$, the next quotient digit might be $0$. Be sure to write it in its place.
 - The remainder is always smaller than the divisor. Check: quotient $\times$ divisor $+$ remainder $=$ dividend.
 
 ## Practice
 
-**A question to start with.** Is the first digit big enough to divide by four?
+**A question to start with.** Are there enough thousands to give each of four groups a whole thousand?
 
 :::exercise
 Work out: $3\,628\div4$.
@@ -166,8 +166,8 @@ Work out: $3\,628\div4$.
 **What you need:** divide from left to right, one place at a time.
 
 **Steps:**
-1. Divide $36$ by $4$.
-2. Bring down each next digit and divide again.
+1. The first digit is smaller than the divisor. Start by dividing $36$ by $4$.
+2. Bring down one digit at a time. What goes in the tens place of the quotient?
 
 ::solution
 We divide $3\,628$ by $4$ step by step from left to right.
@@ -192,7 +192,7 @@ Work out: $8\,436\div6$.
 **What you need:** if the first digit is smaller than the divisor, take the first two digits.
 
 **Steps:**
-1. Divide $8$ by $6$.
+1. The first digit is large enough to start. Divide $8$ by $6$.
 2. Bring down each digit, and remember to write $0$ in the quotient when needed.
 
 ::solution
@@ -220,8 +220,8 @@ Work out: $9\,125\div5$.
 **What you need:** check by multiplying.
 
 **Steps:**
-1. Divide $9$ by $5$.
-2. Bring down each digit, divide again, then check.
+1. Start by dividing $9$ by $5$. How many thousands are left over?
+2. Bring down each digit in turn and keep dividing. Check by multiplying at the end.
 
 ::solution
 We divide $9\,125$ by $5$ step by step from left to right.
@@ -248,8 +248,8 @@ Work out: $5\,237\div7$.
 **What you need:** the remainder is always smaller than the divisor.
 
 **Steps:**
-1. Divide $52$ by $7$.
-2. Bring down each digit and write the final remainder.
+1. Take the first two digits together and divide $52$ by $7$.
+2. After the last step, is your remainder smaller than the divisor?
 
 ::solution
 We divide $5\,237$ by $7$ step by step from left to right.
@@ -274,7 +274,7 @@ Find $x$: $x\times6=4\,614$.
 **What you need:** an unknown factor equals the product divided by the known factor.
 
 **Steps:**
-1. Write $x=4\,614\div6$.
+1. To find the missing factor, write $x=4\,614\div6$.
 2. Divide, then check.
 
 ::solution
@@ -299,7 +299,7 @@ A water plant (made-up numbers) shares $3\,648$ litres of water equally among $4
 **What you need:** "shares equally" means use division.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Each tank gets the same amount. Do you know the total number of litres and the number of tanks?
 2. How do we solve it? Divide $3\,648$ by $4$.
 3. Check: multiply your answer by $4$.
 
@@ -323,8 +323,8 @@ A bakery (made-up numbers) has $2\,500$ cakes. They are packed into boxes of $6$
 **What you need:** the remainder tells you how many cakes are left without a box.
 
 **Steps:**
-1. Work out $2\,500\div6$ and read the remainder.
-2. The cakes left over need one more box.
+1. Work out $2\,500\div6$. The quotient counts full boxes. What does the remainder count?
+2. Will the leftover cakes need another box?
 
 ::solution
 Solution
@@ -346,8 +346,8 @@ Remember the lesson on multiplying a four-digit number by a one-digit number. We
 **What you need:** if $a\times b=c$ then $c\div b=a$ and $c\div a=b$.
 
 **Steps:**
-1. Name the factors and the product in the given multiplication.
-2. Write the two matching divisions.
+1. Point to the product and the two factors in the multiplication.
+2. Divide the product by each factor in turn. Which two divisions do you get?
 
 ::solution
 We know that $1\,507\times3=4\,521$. In a multiplication, dividing the product by one factor gives the other factor.
@@ -368,8 +368,8 @@ Lan works out $4\,208\div4=152$. Use multiplication to check Lan's answer. If it
 **What you need:** quotient $\times$ divisor must equal the dividend.
 
 **Steps:**
-1. Work out $152\times4$.
-2. If it is not $4\,208$, divide again.
+1. Check Lan’s quotient by working out $152\times4$.
+2. If the product differs from $4\,208$, divide again. Watch the hundreds place carefully.
 
 ::solution
 We have $152\times4=608$, which is not $4\,208$, so Lan's answer is wrong. Dividing again: $4\div4=1$; bring down $2$, $2\div4=0$, write $0$; bring down $0$ to make $20$, $20\div4=5$; bring down $8$ to make $8$, $8\div4=2$. So $4\,208\div4=1\,052$.
@@ -386,8 +386,8 @@ A number divided by $6$ gives a quotient of $724$ and a remainder of $5$. Find t
 **What you need:** dividend equals quotient times divisor, plus the remainder.
 
 **Steps:**
-1. Work out $724\times6$.
-2. Add the remainder $5$.
+1. To find the dividend, start by multiplying the quotient by the divisor. Work out $724\times6$.
+2. Add the remainder of $5$ to the product you just found.
 
 ::solution
 In a division with a remainder, the dividend equals the quotient times the divisor plus the remainder. The remainder $5$ is less than the divisor $6$, so this division makes sense.

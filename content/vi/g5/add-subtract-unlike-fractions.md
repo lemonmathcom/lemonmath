@@ -11,13 +11,13 @@ minutes: 15
 - Giải bài toán có lời văn bằng phép cộng, phép trừ phân số.
 :::
 
-Một chiếc bánh được chia cho hai bạn. Mai ăn $\dfrac{1}{3}$ cái bánh, Nam ăn $\dfrac{1}{4}$ cái bánh. Hỏi hai bạn ăn tất cả mấy phần của cái bánh?
+Mai ăn $\dfrac{1}{3}$ chiếc bánh, còn Nam ăn $\dfrac{1}{4}$ chiếc bánh ấy. Hai bạn đã ăn tất cả bao nhiêu phần chiếc bánh?
 
-Hai phần bánh này to nhỏ khác nhau, nên em chưa gộp ngay được. Bài này giúp em biến chúng thành những phần bằng nhau.
+Các miếng bánh to nhỏ khác nhau. Nếu chia bánh thành những miếng bằng nhau, em sẽ đếm được số miếng hai bạn đã ăn.
 
 ## Cùng khám phá
 
-Em chia cái bánh thành $12$ phần bằng nhau, vì $12$ chia hết cho cả $3$ và $4$.
+Thử chia bánh thành $12$ phần bằng nhau nhé. Ta chọn $12$ vì số này chia hết cho cả $3$ và $4$.
 
 - $\dfrac{1}{3}$ cái bánh là $4$ phần trong $12$ phần, tức là $\dfrac{4}{12}$.
 - $\dfrac{1}{4}$ cái bánh là $3$ phần trong $12$ phần, tức là $\dfrac{3}{12}$.
@@ -124,11 +124,11 @@ $$1-\dfrac{11}{15}=\dfrac{15}{15}-\dfrac{11}{15}=\dfrac{4}{15}\ \text{(diện t�
 - Hai phân số khác mẫu số thì phải **quy đồng mẫu số** trước khi cộng, trừ.
 - Sau khi quy đồng, ta cộng (trừ) hai tử số và **giữ nguyên mẫu số chung**.
 - Cuối cùng em rút gọn kết quả về phân số tối giản.
-- Phần còn lại của một cái gì đó bằng $1$ trừ đi phần đã dùng.
+- Muốn biết còn lại bao nhiêu phần bánh, em lấy $1$ trừ đi phần đã ăn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bội chung nhỏ nhất của hai mẫu số là bao nhiêu?
+**Gợi ý cho bài đầu.** Số tự nhiên khác không nhỏ nhất chia hết cho cả hai mẫu số là số nào?
 
 :::exercise
 Tính: $\dfrac{1}{4}+\dfrac{2}{3}$.
@@ -238,7 +238,7 @@ Buổi sáng Lan uống $\dfrac{1}{4}$ chai nước, buổi trưa Lan uống $\d
 **Kiến thức:** "đã uống cả hai buổi" là gộp lại, phần còn lại là $1$ trừ đi phần đã uống.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì? Cộng hai phần đã uống.
+1. Em cộng hai phần nước đã uống để tìm gì?
 2. Lấy $1$ trừ đi kết quả. Thử lại: phần uống cộng phần còn lại phải bằng $1$.
 
 ::solution

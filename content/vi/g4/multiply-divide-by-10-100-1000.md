@@ -13,21 +13,21 @@ minutes: 15
 
 Một kho có $7$ tấn gạo. Người ta đóng số gạo đó vào các bao, mỗi bao đựng $100$ kg. Biết $1$ tấn bằng $1\,000$ kg.
 
-Kho có bao nhiêu ki-lô-gam gạo? Đóng được bao nhiêu bao? Cả hai câu hỏi đều chỉ cần nhân hoặc chia với $10$, $100$ hay $1\,000$, và em có thể nhẩm được ngay.
+Em thử đổi số gạo trong kho ra ki-lô-gam rồi tính xem đóng được bao nhiêu bao nhé. Khi nhân hoặc chia cho $10$, $100$ hay $1\,000$, em có thể dựa vào hàng của mỗi chữ số để tính nhẩm.
 
 ## Cùng khám phá
 
-Em thử nhân $35$ lần lượt với $10$, $100$, $1\,000$:
+Em theo dõi hai chữ số của $35$ khi nhân với $10$, $100$ rồi $1\,000$.
 
 - $35\times10$: $35$ chục là $350$.
 - $35\times100$: $35$ trăm là $3\,500$.
 - $35\times1\,000$: $35$ nghìn là $35\,000$.
 
-Em thấy: nhân với $10$ thì thêm $1$ chữ số 0 vào bên phải, nhân với $100$ thì thêm $2$ chữ số 0, nhân với $1\,000$ thì thêm $3$ chữ số 0.
+Em thấy quy luật nào? Nhân với $10$, em viết thêm $1$ chữ số 0 bên phải. Nhân với $100$, em thêm $2$ chữ số 0. Nhân với $1\,000$, em thêm $3$ chữ số 0.
 
 ![Bảng hàng giá trị cho thấy 35 nhân với 10, 100 và 1 000 lần lượt thành 350, 3 500 và 35 000.](/assets/img/lesson-figures/whole-number-powers-ten.svg)
 
-Bây giờ làm ngược lại. Vì $35\times100=3\,500$ nên $3\,500:100=35$. Tương tự $350:10=35$ và $35\,000:1\,000=35$. Phép chia ở đây bỏ bớt các chữ số 0.
+Em thử đọc ngược lại. Vì $35\times100=3\,500$ nên $3\,500:100=35$. Tương tự, $350:10=35$ và $35\,000:1\,000=35$. Mỗi lần chia, em đã bỏ mấy chữ số 0 ở cuối?
 
 :::theorem Nhân, chia với 10, 100, 1 000, ...
 - **Nhân** một số với $10$, $100$, $1\,000$, ... ta viết thêm một, hai, ba, ... chữ số 0 vào bên phải số đó.
@@ -142,13 +142,13 @@ Số bao đóng được là $7\,000:100=70$ (bao).
 ## Tóm tắt
 
 - Nhân với $10$, $100$, $1\,000$: viết thêm $1$, $2$, $3$ chữ số 0 vào bên phải số đó.
-- Chia số tròn chục, tròn trăm, tròn nghìn cho $10$, $100$, $1\,000$: bỏ bớt $1$, $2$, $3$ chữ số 0 ở bên phải số bị chia.
+- Với số tròn chục, tròn trăm, tròn nghìn, khi chia tương ứng cho $10$, $100$, $1\,000$, em bỏ lần lượt $1$, $2$, $3$ chữ số 0 ở cuối.
 - Đổi đơn vị: $1$ tấn $=1\,000$ kg, $1$ tạ $=100$ kg, $1$ km $=1\,000$ m, $1$ m $=100$ cm.
 - Nhân với số tròn chục $30$: nhân với $3$ rồi nhân với $10$. Chia $7\,200:400$: bỏ hai chữ số 0 ở cả hai số rồi chia $72:4$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nhân với mười thì mỗi chữ số chuyển sang hàng nào?
+**Gợi ý cho bài đầu.** Khi nhân với mười, chữ số hàng đơn vị chuyển sang hàng nào?
 
 :::exercise
 Tính nhẩm: $36\times10$; $36\times100$; $36\times1\,000$.
@@ -157,7 +157,7 @@ Tính nhẩm: $36\times10$; $36\times100$; $36\times1\,000$.
 **Kiến thức:** nhân với $10$, $100$, $1\,000$ thì thêm $1$, $2$, $3$ chữ số 0.
 
 **Gợi ý các bước:**
-1. Viết số $36$.
+1. Bắt đầu mỗi phép nhân với $36$.
 2. Thêm lần lượt $1$, $2$, $3$ chữ số 0 vào bên phải.
 
 ::solution
@@ -181,7 +181,7 @@ Tính nhẩm: $5\,000:10$; $5\,000:100$; $5\,000:1\,000$.
 **Kiến thức:** chia cho $10$, $100$, $1\,000$ thì bỏ bớt $1$, $2$, $3$ chữ số 0.
 
 **Gợi ý các bước:**
-1. Số $5\,000$ có mấy chữ số 0 ở cuối?
+1. Nhìn vào $5\,000$, em đếm được mấy chữ số 0 ở cuối?
 2. Bỏ lần lượt $1$, $2$, $3$ chữ số 0.
 
 ::solution
@@ -207,7 +207,7 @@ b) $9\,000:\square=90$
 **Kiến thức:** nhân thêm chữ số 0, chia thì bỏ chữ số 0.
 
 **Gợi ý các bước:**
-1. Câu a: $2\,400$ hơn $24$ mấy chữ số 0?
+1. So sánh $2\,400$ với $24$. Em thấy có thêm mấy chữ số 0 ở cuối?
 2. Câu b: $9\,000$ bỏ mấy chữ số 0 thì được $90$?
 
 ::solution
@@ -229,7 +229,7 @@ b) $6\,000$ kg $=\ ?$ tấn
 **Kiến thức:** $1$ tạ $=100$ kg; $1$ tấn $=1\,000$ kg.
 
 **Gợi ý các bước:**
-1. Câu a: nhân $8$ với $100$.
+1. Đổi $8$ tạ ra ki-lô-gam, em nhân với $100$.
 2. Câu b: chia $6\,000$ cho $1\,000$.
 
 ::solution
@@ -249,7 +249,7 @@ Một tấm vải dài $25$ m được cắt thành các mảnh, mỗi mảnh d�
 **Kiến thức:** $1$ m $=100$ cm.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Hai độ dài đã cùng đơn vị chưa?
 2. Đổi $25$ m ra xăng-ti-mét rồi chia cho $10$.
 
 ::solution
@@ -273,7 +273,7 @@ Nhà trường mua $100$ hộp phấn, mỗi hộp có $48$ viên. Số phấn �
 **Kiến thức:** nhân với $100$, rồi chia cho $10$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Mỗi hộp có bao nhiêu viên phấn?
 2. Tính tổng số viên phấn, rồi chia đều cho $10$ lớp.
 
 ::solution
@@ -297,7 +297,7 @@ Tính nhẩm: $62\times40$ và $8\,400:200$.
 **Kiến thức:** $40=4\times10$; chia cho $200$ thì bỏ hai chữ số 0 ở cả hai số.
 
 **Gợi ý các bước:**
-1. $62\times40=(62\times4)\times10$.
+1. Tách thừa số tròn chục để tính $62\times40=(62\times4)\times10$.
 2. $8\,400:200=84:2$.
 
 ::solution
@@ -321,7 +321,7 @@ Em hãy nhớ lại bài tính chất của phép nhân. Tính bằng cách thu�
 **Kiến thức:** $5\times20=100$; tính chất giao hoán và kết hợp.
 
 **Gợi ý các bước:**
-1. Nhóm hai thừa số cho tích tròn trăm.
+1. Cặp thừa số nào có tích bằng một trăm?
 2. Nhân kết quả với $37$.
 
 ::solution
@@ -342,7 +342,7 @@ Một đường chạy trong sân vận động dài $400$ m một vòng. Một 
 **Kiến thức:** $1$ km $=1\,000$ m.
 
 **Gợi ý các bước:**
-1. Tính số mét: $400\times10$.
+1. Tính độ dài tất cả các vòng chạy theo mét bằng $400\times10$.
 2. Đổi sang ki-lô-mét: chia cho $1\,000$.
 
 ::solution
@@ -366,8 +366,8 @@ Một số nhân với $100$ rồi chia cho $10$ thì được $3\,500$. Tìm s�
 **Kiến thức:** làm ngược: phép chia cho $10$ ngược với phép nhân với $10$.
 
 **Gợi ý các bước:**
-1. Trước khi chia cho $10$, kết quả là bao nhiêu?
-2. Số đó nhân với $100$ được số vừa tìm; tìm số đó.
+1. Em dùng phép tính nào để đảo ngược bước chia cho $10$?
+2. Muốn tìm số đã nhân với $100$, em chia kết quả vừa tìm cho bao nhiêu?
 
 ::solution
 Gọi số cần tìm là $a$. Theo đề bài, $a$ nhân với $100$ rồi chia cho $10$ được $3\,500$.

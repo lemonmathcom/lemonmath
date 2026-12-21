@@ -11,9 +11,9 @@ minutes: 20
 - So sánh các số trong phạm vi $100\,000$ và sắp xếp chúng theo thứ tự.
 :::
 
-Một thành phố nhỏ (số liệu giả định) có $45\,327$ người, còn thành phố bên cạnh có $45\,273$ người. Em đọc số $45\,327$ như thế nào? Thành phố nào đông dân hơn?
+Giả sử một thành phố có $45\,327$ người và thành phố bên cạnh có $45\,273$ người. Em thử đọc to số $45\,327$ nhé. Hai số này trông khá giống nhau. Em nhìn vào đâu để biết thành phố nào đông dân hơn?
 
-Số có năm chữ số đã lớn hơn rất nhiều so với các số em quen dùng. Muốn đọc, viết và so sánh chúng một cách chắc chắn, em cần hiểu mỗi chữ số đứng ở hàng nào.
+Em thử tách phần nghìn ra để đọc cho dễ. Khi so sánh hai số, ta sẽ xem từng chữ số đứng ở hàng nào, bắt đầu từ bên trái.
 
 ## Các số có năm chữ số
 
@@ -174,14 +174,14 @@ Vậy số lớn nhất là $97\,530$ và số bé nhất là $30\,579$.
 
 ## Tóm tắt
 
-- Số có năm chữ số có các hàng: đơn vị, chục, trăm, nghìn, chục nghìn. Số bé nhất là $10\,000$, số lớn nhất là $99\,999$.
+- Từ phải sang trái, em có hàng đơn vị, chục, trăm, nghìn và chục nghìn. Các số có năm chữ số chạy từ $10\,000$ đến $99\,999$.
 - Phân tích số theo hàng: $45\,327=40\,000+5\,000+300+20+7$.
 - Số $100\,000=99\,999+1$, đọc là một trăm nghìn, có sáu chữ số.
-- So sánh hai số: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so sánh từ trái sang phải, cặp chữ số đầu tiên khác nhau quyết định.
+- Số có nhiều chữ số hơn thì lớn hơn. Nếu số chữ số bằng nhau, em nhìn từ trái sang phải. Ở hàng đầu tiên có hai chữ số khác nhau, số nào có chữ số lớn hơn thì lớn hơn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hàng nào không được đọc thành tiếng trong số này?
+**Gợi ý cho bài đầu.** Em đọc chậm phần trước tiếng “nghìn”. Phần đó có mấy chục nghìn và mấy nghìn lẻ?
 
 :::exercise
 Viết số: sáu mươi nghìn bảy trăm ba mươi hai.
@@ -190,8 +190,8 @@ Viết số: sáu mươi nghìn bảy trăm ba mươi hai.
 **Kiến thức:** viết phần nghìn trước, rồi viết phần còn lại như số có ba chữ số.
 
 **Gợi ý các bước:**
-1. "Sáu mươi nghìn" là số nào?
-2. "Bảy trăm ba mươi hai" là số nào? Ghép hai phần lại.
+1. Nghe “sáu mươi nghìn”, em viết hai chữ số nào ở đầu?
+2. Em viết tiếp “bảy trăm ba mươi hai” vào ba hàng còn lại rồi đọc lại cả số.
 
 ::solution
 Ta viết từng phần của số rồi cộng lại.
@@ -211,8 +211,8 @@ Vậy số cần viết là $60\,732$.
 **Kiến thức:** hàng trăm là $0$ thì ta đọc "không trăm".
 
 **Gợi ý các bước:**
-1. Đọc phần nghìn: $80$ nghìn.
-2. Đọc phần còn lại: $019$.
+1. Em đọc phần bên trái trước, tức là $80$ nghìn.
+2. Nhìn phần $019$. Chữ số hàng trăm là không, vậy em đọc phần này thế nào?
 
 ::solution
 Ta xem số $80\,019$ gồm những hàng nào: số $80\,019$ có $80$ nghìn, $0$ trăm, $1$ chục và $9$ đơn vị.
@@ -231,8 +231,8 @@ Viết số $53\,092$ thành tổng các chục nghìn, nghìn, trăm, chục, �
 **Kiến thức:** mỗi chữ số có giá trị theo hàng của nó.
 
 **Gợi ý các bước:**
-1. Lập bảng các hàng cho số $53\,092$.
-2. Bỏ qua hàng có chữ số $0$.
+1. Em đặt từng chữ số của $53\,092$ vào bảng hàng. Mỗi chữ số có giá trị bao nhiêu?
+2. Khi viết tổng, em có thể bỏ qua hàng có chữ số $0$.
 
 ::solution
 Số $53\,092$ có $5$ chục nghìn, $3$ nghìn, $0$ trăm, $9$ chục và $2$ đơn vị.
@@ -254,8 +254,8 @@ Tìm số liền trước và số liền sau của $20\,000$.
 **Kiến thức:** số liền trước kém $1$ đơn vị, số liền sau hơn $1$ đơn vị.
 
 **Gợi ý các bước:**
-1. Tính $20\,000-1$.
-2. Tính $20\,000+1$.
+1. Để lùi một đơn vị, em tính $20\,000-1$.
+2. Để tiến một đơn vị từ số đã cho, em tính $20\,000+1$.
 
 ::solution
 Hai số liền nhau hơn kém nhau $1$ đơn vị. Số liền trước bé hơn $20\,000$ một đơn vị, còn số liền sau lớn hơn $20\,000$ một đơn vị.
@@ -277,8 +277,8 @@ Vậy số liền trước của $20\,000$ là $19\,999$ và số liền sau là
 **Kiến thức:** so sánh từng cặp chữ số từ trái sang phải.
 
 **Gợi ý các bước:**
-1. Hai số có cùng số chữ số không?
-2. Tìm cặp chữ số đầu tiên khác nhau.
+1. Em đếm xem mỗi số có mấy chữ số.
+2. Dò từ trái sang phải. Cặp chữ số đầu tiên khác nhau nằm ở hàng nào?
 
 ::solution
 Hai số $74\,215$ và $74\,251$ đều có năm chữ số. Ta so sánh từng cặp chữ số cùng hàng, từ trái sang phải.
@@ -299,9 +299,9 @@ Bốn huyện (số liệu giả định) có số dân lần lượt là $38\,5
 **Kiến thức:** sắp xếp các số theo thứ tự rồi chọn số lớn nhất và số bé nhất.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em cần tìm cả huyện đông dân nhất và huyện ít dân nhất. Em sẽ so sánh những số nào?
 2. So sánh các số, bắt đầu từ hàng chục nghìn.
-3. Với ba số bắt đầu bằng $38$, so sánh hàng trăm.
+3. Ba số cùng bắt đầu bằng $38$. Em so sánh hàng trăm trước, nếu vẫn bằng nhau thì xét tiếp hàng nào?
 
 ::solution
 Ta so sánh bốn số $38\,540$, $38\,450$, $40\,125$ và $38\,504$.
@@ -326,8 +326,8 @@ Mai tiết kiệm được năm tờ $10\,000$ đồng và hai tờ $20\,000$ đ
 **Kiến thức:** số tiền còn thiếu bằng $100\,000$ trừ đi số tiền đã có.
 
 **Gợi ý các bước:**
-1. Tính số tiền Mai đã có.
-2. Lấy $100\,000$ trừ đi số tiền đó.
+1. Em tính số tiền của từng loại tờ bạc rồi cộng lại. Mai đã tiết kiệm được bao nhiêu?
+2. Để tìm số tiền còn thiếu, em lấy $100\,000$ trừ đi số tiền Mai đã có.
 
 ::solution
 Bài giải
@@ -351,8 +351,8 @@ Em hãy nhớ lại bài cộng trong phạm vi $10\,000$. Tính $6\,482+3\,519$
 **Kiến thức:** đặt tính, cộng có nhớ từ phải sang trái.
 
 **Gợi ý các bước:**
-1. Tính tổng $6\,482+3\,519$.
-2. So sánh tổng với $10\,000$: số nào có nhiều chữ số hơn?
+1. Em đặt tính $6\,482+3\,519$ và nhớ cộng số nhớ ở mỗi hàng.
+2. So sánh tổng với $10\,000$ từ trái sang phải. Hai số khác nhau ở hàng nào?
 
 ::solution
 Ta có $6\,482+3\,519=10\,001$. Tổng có năm chữ số, $10\,000$ cũng có năm chữ số; so sánh từng hàng thì chỉ có hàng đơn vị khác nhau: $1>0$. Vậy $10\,001>10\,000$.
@@ -367,8 +367,8 @@ Tìm số lớn nhất và số bé nhất có năm chữ số mà tổng các c
 **Kiến thức:** số lớn nhất có chữ số hàng chục nghìn lớn nhất; số bé nhất có chữ số hàng chục nghìn bé nhất ($1$) và các chữ số còn lại bé nhất.
 
 **Gợi ý các bước:**
-1. Số lớn nhất: dồn cả tổng $5$ vào hàng chục nghìn.
-2. Số bé nhất: chữ số hàng chục nghìn là $1$, dồn phần còn lại vào hàng đơn vị.
+1. Muốn số lớn nhất, em thử đặt cả $5$ vào hàng chục nghìn. Các hàng còn lại phải viết gì?
+2. Muốn số bé nhất, em chọn $1$ ở hàng chục nghìn. Đặt phần còn lại của tổng vào hàng nào để được số bé nhất?
 
 ::solution
 Các chữ số của số có năm chữ số đều không âm và tổng bằng $5$, nên mỗi chữ số không vượt quá $5$.

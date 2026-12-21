@@ -11,9 +11,9 @@ minutes: 20
 - Solve real-life problems about area with several units.
 :::
 
-Suppose a forest is a rectangle $5$ km long and $3$ km wide. If you work out its area in square metres, you get a very large number.
+Picture a rectangular forest that is $5$ km long and $3$ km wide. Its area in square metres will be a very large number.
 
-How many square metres is the area of the forest? And is there a more convenient unit for talking about large pieces of land like this?
+How many square metres does the forest cover? Can you think of a unit that would let you write the same area with fewer digits?
 
 ## Square kilometres
 
@@ -30,7 +30,7 @@ label 2.5,0.5 "length 5 km"
 label 4,1.5 "width 3 km"
 :::
 
-Change to metres: $5$ km $=5000$ m and $3$ km $=3000$ m. The area of the forest is $5000\times3000=15\,000\,000\ \text{m}^2$.
+First, convert both lengths to metres. We have $5$ km $=5000$ m and $3$ km $=3000$ m. The forest covers $5000\times3000=15\,000\,000\ \text{m}^2$.
 
 This number has eight digits. To make it shorter, people use the **square kilometre**, with symbol $\text{km}^2$. A square kilometre is the area of a square whose side is $1$ km long.
 
@@ -39,7 +39,7 @@ $1\ \text{km}^2$ is the area of a square with side $1$ km. Since $1$ km $=1000$ 
 $$1\ \text{km}^2=1000\times1000=1\,000\,000\ \text{m}^2.$$
 :::
 
-Why are units of area so many times apart? If the side is $1000$ times longer, the area is $1000\times1000$ times greater. The forest has area $5\times3=15\ \text{km}^2$, exactly $15\,000\,000\ \text{m}^2$.
+Why such a big difference? If each side of a square is $1000$ times as long, its area is $1000\times1000$ times as large. The forest covers $5\times3=15\ \text{km}^2$, exactly $15\,000\,000\ \text{m}^2$.
 
 **Connection.** You already know $1\ \text{m}^2=100\ \text{dm}^2$ because $1$ m $=10$ dm. The reasoning here is exactly the same.
 
@@ -186,7 +186,7 @@ So the first plot is larger, by $15\,000\ \text{m}^2$.
 - $1\ \text{km}^2=1\,000\,000\ \text{m}^2$.
 - $1$ ha $=1\ \text{hm}^2=10\,000\ \text{m}^2$ and $1\ \text{km}^2=100$ ha.
 - Two neighbouring units of area are $100$ times apart.
-- To change from a larger to a smaller unit, multiply; from a smaller to a larger unit, divide; each step is $100$.
+- For each step towards a smaller unit, multiply by $100$. For each step in the other direction, divide by the same number.
 - To compare or calculate with measurements in different units, write them in the same unit.
 
 ## Practice
@@ -263,7 +263,7 @@ a) $3\ \text{dam}^2=?\ \text{m}^2$; b) $5\ \text{hm}^2=?\ \text{dam}^2$; c) $40\
 **What you need:** two neighbouring units of area are $100$ times apart.
 
 **Steps:**
-1. Count how many steps there are between the two units.
+1. How many steps separate the two units in the table?
 2. Multiply or divide by $100$ for each step.
 
 ::solution
@@ -293,7 +293,7 @@ Suppose a nature reserve is a rectangle $8$ km long and $5$ km wide. Find the ar
 **What you need:** both measurements are in kilometres; $1\ \text{km}^2=100$ ha.
 
 **Steps:**
-1. What do we know? What is asked? Work out the area in $\text{km}^2$.
+1. Which calculation gives you the area in $\text{km}^2$?
 2. Change the result into hectares.
 
 ::solution

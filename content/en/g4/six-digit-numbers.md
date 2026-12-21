@@ -11,9 +11,9 @@ minutes: 20
 - Find the value of a digit from its place and write a number from given clues.
 :::
 
-A province (made-up numbers) has $345\,678$ people. How do you read the number $345\,678$? Which place is the digit $4$ in, and which period does it belong to?
+Imagine a province with $345\,678$ people. Try reading $345\,678$ aloud. Which place does the digit $4$ occupy, and which period is it in?
 
-Six-digit numbers are easy to misread unless you split them into groups of three digits. This lesson shows you how to split them, using places and periods.
+Cover the last three digits. How many thousands can you see? Splitting the number into groups of three helps you read it one group at a time.
 
 ## Six-digit numbers
 
@@ -21,7 +21,7 @@ Six-digit numbers are easy to misread unless you split them into groups of three
 
 Count on: $99\,999$ plus $1$ is $100\,000$. The number $100\,000$ is made of $10$ ten-thousands, which is $1$ hundred-thousand. So after the ten-thousands place there is one more place, the hundred-thousands place.
 
-Put the number $345\,678$ into a table of places and periods:
+Follow the digits of $345\,678$ across the table. Which digit is in the ten-thousands place?
 
 | Thousands period | | | Units period | | |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -62,7 +62,7 @@ b) "Three hundred and five thousand" is $305\,000$ and "two hundred and ten" is 
 So the number is $305\,210$.
 :::
 
-Next, break a number down by places.
+What sum do you get when you write out the value of each digit?
 
 :::example Breaking down the number $702\,836$
 Write $702\,836$ as a sum. Which place is the digit $7$ in, and what is its value?
@@ -78,7 +78,7 @@ The largest six-digit number is $999\,999$. Add $1$ and you get $999\,999+1=1\,0
 
 The number $1\,000\,000$ has seven digits: one digit $1$ and six digits $0$. It is the smallest seven-digit number, and it is the number after $999\,999$.
 
-Find the number before and the number after.
+How far do you step back or forward to reach the numbers just before and after this one?
 
 :::example The number before and the number after
 Find the number after $999\,999$ and the number before $500\,000$.
@@ -88,7 +88,7 @@ $$999\,999+1=1\,000\,000,\qquad 500\,000-1=499\,999.$$
 So the number after $999\,999$ is $1\,000\,000$ and the number before $500\,000$ is $499\,999$.
 :::
 
-You meet one million when you count money.
+Try counting the money. When do you reach one million dong?
 
 :::example One million dong
 Nam has one $500\,000$ dong note, two $200\,000$ dong notes and one $100\,000$ dong note. Does Nam have $1\,000\,000$ dong?
@@ -170,13 +170,13 @@ Answer: $483\,047$.
 ## Summary
 
 - A six-digit number has the places: ones, tens, hundreds, thousands, ten-thousands, hundred-thousands. The smallest is $100\,000$ and the largest is $999\,999$.
-- Each period has three places: the units period (ones, tens, hundreds) and the thousands period (thousands, ten-thousands, hundred-thousands). Read each period from left to right.
+- Starting on the right, the first three places form the units period and the next three form the thousands period. Read the thousands first, then the units.
 - Break a number down by places: $345\,678=300\,000+40\,000+5\,000+600+70+8$.
 - $999\,999+1=1\,000\,000$, read "one million", with seven digits.
 
 ## Practice
 
-**A question to start with.** Which group of digits tells you the number of thousands?
+**A question to start with.** Which words do you hear before “thousand”?
 
 :::exercise
 Write the number: eight hundred and twenty thousand, four hundred.
@@ -186,7 +186,7 @@ Write the number: eight hundred and twenty thousand, four hundred.
 
 **Steps:**
 1. What number is "eight hundred and twenty thousand"?
-2. What number is "four hundred"? Put the two periods together.
+2. Write “four hundred” as three digits to the right of the thousands period.
 
 ::solution
 We write the number period by period. "Eight hundred and twenty thousand" is the thousands period, written $820\,000$. "Four hundred" is the units period, written $400$.
@@ -207,7 +207,7 @@ Read the number $605\,090$.
 
 **Steps:**
 1. Read the thousands period: $605$.
-2. Read the units period: $090$.
+2. In the units period $090$, do you need to say anything for the hundreds?
 
 ::solution
 We split $605\,090$ into periods of three digits, from the right. The thousands period is $605$ and the units period is $090$.
@@ -229,7 +229,7 @@ Write $258\,047$ as a sum.
 
 **Steps:**
 1. Make a table of places for $258\,047$.
-2. Leave out the place with digit $0$.
+2. Which place holds a $0$? Do you need a term for that place in your sum?
 
 ::solution
 We find the value of each digit of $258\,047$ by its place. The number has $2$ hundred-thousands, $5$ ten-thousands, $8$ thousands, $0$ hundreds, $4$ tens and $7$ ones.
@@ -250,7 +250,7 @@ In the number $913\,256$, which place and which period do the digits $9$, $3$ an
 
 **Steps:**
 1. Write the name of the place of each digit.
-2. Decide which period that place belongs to.
+2. Group the digits in threes from the right. Which group is each digit in?
 
 ::solution
 The places of $913\,256$, from left to right, are: hundred-thousands, ten-thousands, thousands, hundreds, tens, ones. The first three places belong to the thousands period and the last three to the units period.
@@ -273,7 +273,7 @@ Find the number before and the number after $400\,000$.
 **What you need:** the number before is $1$ less, the number after is $1$ more.
 
 **Steps:**
-1. Work out $400\,000-1$.
+1. To move back one step, work out $400\,000-1$.
 2. Work out $400\,000+1$.
 
 ::solution
@@ -295,7 +295,7 @@ Mai has three $200\,000$ dong notes. How many more dong does Mai need to have $1
 **What you need:** the money still needed is $1\,000\,000$ minus the money she has.
 
 **Steps:**
-1. Work out how much money Mai has.
+1. All three notes have the same value. How can you find their total?
 2. Subtract that from $1\,000\,000$.
 
 ::solution
@@ -319,7 +319,7 @@ A shop (made-up numbers) has four $200\,000$ dong notes and two $100\,000$ dong 
 **What you need:** work out the money in each kind of note, then add.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many notes of each value are there? Count each kind separately.
 2. Work out the money in the $200\,000$ dong notes and in the $100\,000$ dong notes.
 3. Compare the total with $1\,000\,000$.
 
@@ -347,7 +347,7 @@ Remember the lesson on multiplying a five-digit number by a one-digit number. Wo
 **What you need:** multiply from right to left, adding the regrouped number each time.
 
 **Steps:**
-1. Work out $25\,000\times4$.
+1. Set out $25\,000\times4$ and multiply from right to left.
 2. Count the digits and find the place and period of the digit $1$.
 
 ::solution
@@ -371,7 +371,7 @@ Lan hears the number "four hundred and three thousand and five" and writes $43\,
 
 **Steps:**
 1. Write the thousands period with three digits.
-2. Write the units period with three digits, then put them together.
+2. Write all three digits of the units period. Join the two groups and compare your number with Lan’s.
 
 ::solution
 We write the number period by period. The thousands period is "four hundred and three", which is $403$. The units period is "five", which is $005$.
@@ -393,7 +393,7 @@ How many six-digit numbers are there?
 
 **Steps:**
 1. Recall the smallest and the largest six-digit numbers.
-2. The number of whole numbers in a row from $a$ to $b$ is $b-a+1$.
+2. Counting from $a$ to $b$ includes both ends. Why do we use $b-a+1$?
 
 ::solution
 The smallest six-digit number is $100\,000$ and the largest is $999\,999$. The six-digit numbers are the numbers from $100\,000$ to $999\,999$.

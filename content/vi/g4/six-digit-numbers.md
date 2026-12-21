@@ -11,9 +11,9 @@ minutes: 20
 - Tìm giá trị của một chữ số theo hàng và viết số theo các điều kiện cho trước.
 :::
 
-Một tỉnh (số liệu giả định) có $345\,678$ người. Em đọc số $345\,678$ như thế nào? Chữ số $4$ ở hàng nào và thuộc lớp nào?
+Giả sử một tỉnh có $345\,678$ người. Em thử đọc số $345\,678$ thành tiếng nhé. Chữ số $4$ đứng ở hàng nào và thuộc lớp nào?
 
-Số có sáu chữ số rất dễ đọc nhầm nếu em không chia nó thành từng nhóm ba chữ số. Bài này dạy em cách chia đó, gọi là hàng và lớp.
+Em thử dùng tay che ba chữ số cuối. Phần còn lại cho biết có bao nhiêu nghìn? Chia số thành từng nhóm ba chữ số như vậy sẽ giúp em đọc đúng cả số.
 
 ## Số có sáu chữ số
 
@@ -21,7 +21,7 @@ Số có sáu chữ số rất dễ đọc nhầm nếu em không chia nó thàn
 
 Em đếm: $99\,999$ thêm $1$ là $100\,000$. Số $100\,000$ gồm $10$ chục nghìn, tức là $1$ trăm nghìn. Vậy sau hàng chục nghìn có thêm hàng trăm nghìn.
 
-Em đặt số $345\,678$ vào bảng các hàng và lớp:
+Em dò từng chữ số của $345\,678$ trong bảng. Chữ số nào đứng ở hàng chục nghìn?
 
 | Lớp nghìn | | | Lớp đơn vị | | |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -62,7 +62,7 @@ b) "Ba trăm linh năm nghìn" là $305\,000$ và "hai trăm mười" là $210$.
 Vậy số cần viết là $305\,210$.
 :::
 
-Tiếp theo, em phân tích một số theo các hàng.
+Nếu tách riêng giá trị của từng chữ số rồi cộng lại, em được tổng nào?
 
 :::example Phân tích số $702\,836$
 Viết số $702\,836$ thành tổng. Chữ số $7$ ở hàng nào và có giá trị bằng bao nhiêu?
@@ -78,7 +78,7 @@ Số lớn nhất có sáu chữ số là $999\,999$. Thêm $1$ vào số đó, 
 
 Số $1\,000\,000$ có bảy chữ số: một chữ số $1$ và sáu chữ số $0$. Đây là số bé nhất có bảy chữ số, và là số liền sau của $999\,999$.
 
-Em tìm số liền trước và số liền sau.
+Muốn tìm hai số đứng ngay trước và ngay sau một số, em sẽ bớt hay thêm bao nhiêu?
 
 :::example Số liền trước, số liền sau
 Tìm số liền sau của $999\,999$ và số liền trước của $500\,000$.
@@ -88,7 +88,7 @@ $$999\,999+1=1\,000\,000,\qquad 500\,000-1=499\,999.$$
 Vậy số liền sau của $999\,999$ là $1\,000\,000$ và số liền trước của $500\,000$ là $499\,999$.
 :::
 
-Em gặp số một triệu khi tính tiền.
+Em thử đếm tiền xem khi nào thì đủ một triệu đồng nhé.
 
 :::example Một triệu đồng
 Nam có một tờ $500\,000$ đồng, hai tờ $200\,000$ đồng và một tờ $100\,000$ đồng. Hỏi Nam có đủ $1\,000\,000$ đồng không?
@@ -170,13 +170,13 @@ Số cần tìm là $483\,047$, đọc là bốn trăm tám mươi ba nghìn kh�
 ## Tóm tắt
 
 - Số có sáu chữ số có các hàng: đơn vị, chục, trăm, nghìn, chục nghìn, trăm nghìn. Số bé nhất là $100\,000$, số lớn nhất là $999\,999$.
-- Mỗi lớp có ba hàng: lớp đơn vị (đơn vị, chục, trăm) và lớp nghìn (nghìn, chục nghìn, trăm nghìn). Đọc từng lớp từ trái sang phải.
+- Từ phải sang trái, ba hàng đầu thuộc lớp đơn vị, ba hàng tiếp theo thuộc lớp nghìn. Khi đọc, em đọc lớp nghìn trước rồi đến lớp đơn vị.
 - Phân tích số theo hàng: $345\,678=300\,000+40\,000+5\,000+600+70+8$.
 - $999\,999+1=1\,000\,000$, đọc là một triệu, có bảy chữ số.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nhóm chữ số nào cho biết có bao nhiêu nghìn?
+**Gợi ý cho bài đầu.** Em nghe thấy những tiếng nào trước tiếng “nghìn”?
 
 :::exercise
 Viết số: tám trăm hai mươi nghìn bốn trăm.
@@ -186,7 +186,7 @@ Viết số: tám trăm hai mươi nghìn bốn trăm.
 
 **Gợi ý các bước:**
 1. "Tám trăm hai mươi nghìn" là số nào?
-2. "Bốn trăm" là số nào? Ghép hai lớp lại.
+2. Viết “bốn trăm” thành ba chữ số rồi ghép vào bên phải lớp nghìn.
 
 ::solution
 Ta viết từng lớp của số. "Tám trăm hai mươi nghìn" là lớp nghìn nên viết là $820\,000$. "Bốn trăm" là lớp đơn vị nên viết là $400$.
@@ -207,7 +207,7 @@ Vậy số cần viết là $820\,400$.
 
 **Gợi ý các bước:**
 1. Đọc lớp nghìn: $605$.
-2. Đọc lớp đơn vị: $090$.
+2. Trong lớp đơn vị $090$, em đọc hàng trăm thế nào?
 
 ::solution
 Ta tách số $605\,090$ thành từng lớp, từ phải sang trái, mỗi lớp ba chữ số. Lớp nghìn là $605$ và lớp đơn vị là $090$.
@@ -229,7 +229,7 @@ Viết số $258\,047$ thành tổng.
 
 **Gợi ý các bước:**
 1. Lập bảng các hàng cho số $258\,047$.
-2. Bỏ qua hàng có chữ số $0$.
+2. Hàng nào có chữ số $0$? Khi viết tổng, em có cần ghi số hạng ứng với hàng đó không?
 
 ::solution
 Ta xác định giá trị của từng chữ số trong số $258\,047$ theo hàng. Số này có $2$ trăm nghìn, $5$ chục nghìn, $8$ nghìn, $0$ trăm, $4$ chục và $7$ đơn vị.
@@ -250,7 +250,7 @@ Trong số $913\,256$, các chữ số $9$, $3$ và $2$ thuộc hàng nào, lớ
 
 **Gợi ý các bước:**
 1. Viết tên hàng của từng chữ số.
-2. Xác định lớp của hàng đó.
+2. Đếm từ bên phải, em xem mỗi chữ số nằm trong nhóm ba chữ số nào.
 
 ::solution
 Các hàng của số $913\,256$, đi từ trái sang phải, là: trăm nghìn, chục nghìn, nghìn, trăm, chục, đơn vị. Ba hàng đầu thuộc lớp nghìn, ba hàng sau thuộc lớp đơn vị.
@@ -273,7 +273,7 @@ Tìm số liền trước và số liền sau của $400\,000$.
 **Kiến thức:** số liền trước kém $1$ đơn vị, số liền sau hơn $1$ đơn vị.
 
 **Gợi ý các bước:**
-1. Tính $400\,000-1$.
+1. Muốn lùi lại một đơn vị, em tính $400\,000-1$.
 2. Tính $400\,000+1$.
 
 ::solution
@@ -295,7 +295,7 @@ Mai có ba tờ $200\,000$ đồng. Hỏi Mai còn thiếu bao nhiêu đồng đ
 **Kiến thức:** số tiền còn thiếu bằng $1\,000\,000$ trừ đi số tiền đã có.
 
 **Gợi ý các bước:**
-1. Tính số tiền Mai đã có.
+1. Ba tờ tiền có cùng mệnh giá. Em dùng phép tính nào để tìm số tiền Mai có?
 2. Lấy $1\,000\,000$ trừ đi số đó.
 
 ::solution
@@ -319,7 +319,7 @@ Một cửa hàng (số liệu giả định) có bốn tờ $200\,000$ đồng 
 **Kiến thức:** tính tiền từng loại tờ rồi cộng lại.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Mỗi loại tiền có mấy tờ? Em thử đếm riêng từng loại nhé.
 2. Tính tiền ở các tờ $200\,000$ đồng và các tờ $100\,000$ đồng.
 3. So sánh tổng với $1\,000\,000$.
 
@@ -347,7 +347,7 @@ Em hãy nhớ lại bài nhân số có năm chữ số với số có một ch�
 **Kiến thức:** nhân từ phải sang trái, thêm số nhớ vào mỗi lần nhân.
 
 **Gợi ý các bước:**
-1. Tính $25\,000\times4$.
+1. Đặt tính $25\,000\times4$ rồi nhân từ phải sang trái.
 2. Đếm số chữ số và xác định hàng, lớp của chữ số $1$.
 
 ::solution
@@ -371,7 +371,7 @@ Lan nghe đọc số "bốn trăm linh ba nghìn không trăm linh năm" và vi�
 
 **Gợi ý các bước:**
 1. Viết lớp nghìn thành ba chữ số.
-2. Viết lớp đơn vị thành ba chữ số rồi ghép lại.
+2. Viết đủ ba chữ số ở lớp đơn vị. Ghép hai lớp rồi đối chiếu với số Lan viết.
 
 ::solution
 Ta viết lại số theo từng lớp. Lớp nghìn là "bốn trăm linh ba", tức là $403$. Lớp đơn vị là "không trăm linh năm", tức là $005$.
@@ -393,7 +393,7 @@ Có bao nhiêu số có sáu chữ số?
 
 **Gợi ý các bước:**
 1. Nhớ lại các số bé nhất và lớn nhất có sáu chữ số.
-2. Số các số liên tiếp từ $a$ đến $b$ là $b-a+1$.
+2. Đếm từ $a$ đến $b$ có tính cả hai đầu. Vì sao ta dùng $b-a+1$?
 
 ::solution
 Số nhỏ nhất có sáu chữ số là $100\,000$ và số lớn nhất có sáu chữ số là $999\,999$. Các số có sáu chữ số là các số từ $100\,000$ đến $999\,999$.

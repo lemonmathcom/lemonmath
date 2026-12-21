@@ -11,13 +11,13 @@ minutes: 15
 - Dùng làm tròn để nói số lượng "khoảng bao nhiêu".
 :::
 
-Chiều nay, sân vận động của thành phố có $4\,732$ khán giả xem trận bóng đá. Cô phóng viên muốn viết một dòng tin thật gọn: "Có khoảng mấy nghìn khán giả?" Người đọc chỉ cần biết đại khái, không cần biết chính xác từng người. Em giúp cô chọn một số tròn nghìn gần với $4\,732$ nhé.
+Chiều nay có $4\,732$ khán giả đến sân vận động xem bóng đá. Cô phóng viên muốn viết một dòng tin ngắn cho biết có khoảng mấy nghìn người đến sân. Em giúp cô tìm số tròn nghìn gần $4\,732$ nhất nhé.
 
-Ở bài trước, em đã so sánh các số trong phạm vi $100\,000$ và đã làm tròn đến hàng chục, hàng trăm. Lần này ta dùng đúng cách nghĩ ấy cho hàng nghìn và hàng chục nghìn. Học xong, em có thể nói "khoảng bao nhiêu nghìn" cho một số dài mà không phải đọc từng chữ số.
+Em đã biết so sánh các số đến $100\,000$ và làm tròn đến hàng chục, hàng trăm. Bây giờ em thử dùng cách đó để làm tròn đến hàng nghìn và hàng chục nghìn. Ta bắt đầu với số khán giả trên sân nhé.
 
 ## Cùng khám phá
 
-Muốn biết $4\,732$ gần số tròn nghìn nào, ta đặt nó lên tia số. Hai số tròn nghìn ở hai bên là $4\,000$ và $5\,000$. Số $4\,732$ nằm giữa hai số đó, còn điểm chính giữa của chúng là $4\,500$.
+Em tìm $4\,732$ trên tia số. Hai số tròn nghìn ở hai bên là $4\,000$ và $5\,000$. Thử nhìn xem $4\,732$ nằm bên trái hay bên phải điểm chính giữa là $4\,500$.
 
 :::graph Số $4\,732$ nằm giữa $4\,000$ và $5\,000$
 alt: Tia số từ 3800 đến 5200, đánh dấu các điểm 4000, 4500, 4732 và 5000; điểm 4732 nằm gần 5000 hơn
@@ -119,16 +119,16 @@ Vậy đã bán được khoảng $23$ nghìn vé.
 
 ## Tóm tắt
 
-- Làm tròn đến hàng nghìn: nhìn chữ số hàng trăm. Bé hơn $5$ thì giữ nguyên, từ $5$ trở lên thì tăng hàng nghìn thêm $1$.
-- Làm tròn đến hàng chục nghìn: nhìn chữ số hàng nghìn, làm theo cách tương tự.
-- Sau khi làm tròn, các chữ số bên phải đều thành $0$.
+- Làm tròn đến hàng nghìn, em nhìn chữ số hàng trăm. Nếu chữ số đó bé hơn $5$, em giữ nguyên số nghìn. Nếu từ $5$ trở lên, em thêm $1$ nghìn.
+- Làm tròn đến hàng chục nghìn cũng theo cách ấy, nhưng lần này em nhìn chữ số hàng nghìn.
+- Em thay tất cả các chữ số bên phải hàng làm tròn bằng $0$.
 - Ví dụ: $4\,732\approx5\,000$ (đến hàng nghìn); $47\,328\approx50\,000$ (đến hàng chục nghìn).
-- Em có thể thử lại bằng tia số: số làm tròn phải là số tròn gần nhất.
+- Để thử lại, em đánh dấu số đã cho trên tia số. Số tròn em chọn có gần nó nhất không?
 Quay lại câu hỏi của cô phóng viên: ví dụ đầu bài đã trả lời rồi, vì $4\,732\approx5\,000$ cho cô một số tròn nghìn để viết. Em chỉ cần nhớ một việc: nhìn chữ số ở hàng ngay bên phải. Các bài luyện tập bên dưới sẽ giúp em quen tay.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi làm tròn đến hàng nghìn, em nhìn chữ số hàng nào?
+**Gợi ý cho bài đầu.** Hàng nào nằm ngay bên phải hàng nghìn? Em nhìn chữ số ở hàng đó nhé.
 
 :::exercise
 Làm tròn mỗi số sau đến hàng nghìn:
@@ -141,8 +141,8 @@ b) $6\,905$.
 **Kiến thức:** nhìn chữ số hàng trăm: bé hơn $5$ thì giữ nguyên, từ $5$ trở lên thì tăng hàng nghìn thêm $1$.
 
 **Gợi ý các bước:**
-1. Tìm chữ số hàng trăm của số đó.
-2. So sánh chữ số đó với $5$, rồi đổi các chữ số bên phải thành $0$.
+1. Em gạch dưới chữ số hàng trăm của từng số.
+2. So sánh chữ số vừa tìm với $5$ để quyết định giữ hay tăng số nghìn. Sau đó em viết $0$ ở các hàng bên phải.
 
 ::solution
 Khi làm tròn đến hàng nghìn, ta nhìn chữ số ở hàng ngay bên phải, tức là hàng trăm. Nếu chữ số đó bé hơn $5$ thì giữ nguyên chữ số hàng nghìn; nếu từ $5$ trở lên thì tăng chữ số hàng nghìn thêm $1$. Các hàng bên phải đều thay bằng $0$.
@@ -169,8 +169,8 @@ c) $35\,480$ đến hàng chục nghìn.
 **Kiến thức:** làm tròn đến hàng nghìn thì nhìn hàng trăm; làm tròn đến hàng chục nghìn thì nhìn hàng nghìn.
 
 **Gợi ý các bước:**
-1. Xác định hàng cần làm tròn và hàng cần nhìn.
-2. Làm theo cách của ví dụ.
+1. Câu a và b yêu cầu làm tròn đến hàng nào? Câu c có gì khác?
+2. Ở mỗi câu, nhìn chữ số ngay bên phải hàng cần làm tròn.
 
 ::solution
 Làm tròn đến hàng nào thì ta nhìn chữ số ở hàng ngay bên phải hàng đó: bé hơn $5$ thì làm tròn xuống, từ $5$ trở lên thì làm tròn lên.
@@ -197,8 +197,8 @@ b) Làm tròn số lớn hơn trong hai số ở câu a) đến hàng nghìn.
 **Kiến thức:** so sánh từ hàng cao xuống hàng thấp, chữ số nào lớn hơn trước thì số đó lớn hơn.
 
 **Gợi ý các bước:**
-1. So sánh lần lượt các hàng cho đến khi gặp chữ số khác nhau.
-2. Tìm số lớn hơn rồi nhìn chữ số hàng trăm của nó.
+1. Em so sánh từ trái sang phải. Hàng đầu tiên có hai chữ số khác nhau là hàng nào?
+2. Chọn số lớn hơn rồi nhìn hàng trăm để làm tròn đến hàng nghìn.
 
 ::solution
 a) Hai số có cùng chữ số ở hàng chục nghìn, hàng nghìn, hàng trăm ($4$, $5$, $8$). Ở hàng chục: $0<2$. Vậy $45\,802<45\,820$.
@@ -215,8 +215,8 @@ Trong các số $5\,499$, $5\,500$, $6\,499$, $6\,500$, $6\,501$, những số n
 **Kiến thức:** số làm tròn đến hàng nghìn được $6\,000$ khi chữ số hàng nghìn là $5$ và hàng trăm từ $5$ trở lên, hoặc chữ số hàng nghìn là $6$ và hàng trăm bé hơn $5$.
 
 **Gợi ý các bước:**
-1. Làm tròn từng số đến hàng nghìn.
-2. Chọn những số cho kết quả $6\,000$.
+1. Em làm tròn từng số đến hàng nghìn và ghi kết quả ngay bên cạnh.
+2. Khoanh các số có kết quả là $6\,000$. Có số nào được làm tròn lên không?
 
 ::solution
 Để làm tròn một số đến hàng nghìn, ta nhìn chữ số hàng trăm. Ta làm tròn từng số:
@@ -245,8 +245,8 @@ b) Bạn còn lại đã làm tròn đến hàng nào?
 **Kiến thức:** làm tròn đến hàng nghìn thì kết quả là số tròn nghìn.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
-2. Làm tròn $7\,480$ đến hàng nghìn rồi đối chiếu với lời hai bạn.
+1. Em cần tìm xem mỗi bạn đã làm tròn quãng đường từ nhà Nam đến chợ theo hàng nào.
+2. Em thử làm tròn $7\,480$ đến hàng nghìn. Kết quả khớp với lời bạn nào?
 
 ::solution
 a) Chữ số hàng trăm của $7\,480$ là $4$, bé hơn $5$, nên $7\,480\approx7\,000$. Vậy Nam đã làm tròn đến hàng nghìn.
@@ -267,8 +267,8 @@ b) Tú: "Làm tròn $27\,450$ đến hàng chục nghìn: em nhìn chữ số h�
 **Kiến thức:** làm tròn đến hàng nào thì nhìn hàng ngay bên phải; kết quả chỉ có chữ số $0$ ở các hàng bên phải.
 
 **Gợi ý các bước:**
-1. Hà: chữ số $7$ so với $5$ thì làm tròn lên hay xuống?
-2. Tú: làm tròn đến hàng chục nghìn thì nhìn hàng nào?
+1. Hà đã nhìn đúng hàng. Vậy chữ số $7$ lớn hơn hay bé hơn $5$? Em nên làm tròn lên hay xuống?
+2. Tú cần làm tròn đến hàng chục nghìn. Bạn ấy nên nhìn chữ số ở hàng nào?
 
 ::solution
 a) Bạn Hà làm sai. Làm tròn $3\,700$ đến hàng nghìn thì ta nhìn chữ số hàng trăm. Chữ số hàng trăm là $7$, từ $5$ trở lên, nên phải làm tròn lên, tức là tăng $3$ nghìn lên $4$ nghìn, chứ không được giữ nguyên. Cách làm đúng là
@@ -300,8 +300,8 @@ b) Theo số đã làm tròn, trận nào có nhiều khán giả nhất?
 **Kiến thức:** làm tròn đến hàng nghìn thì nhìn chữ số hàng trăm.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
-2. Làm tròn từng số trong bảng.
+1. Mỗi dòng trong bảng cho em biết điều gì về trận bóng đó?
+2. Dựa vào chữ số hàng trăm, em làm tròn số khán giả từng trận đến hàng nghìn.
 3. So sánh ba số đã làm tròn.
 
 ::solution
@@ -331,8 +331,8 @@ b) Số nhỏ nhất và số lớn nhất như thế là những số nào?
 **Kiến thức:** để từ $4$ nghìn tăng lên $5$ nghìn, chữ số hàng trăm phải từ $5$ trở lên.
 
 **Gợi ý các bước:**
-1. Chữ số hàng trăm phải thoả điều kiện nào?
-2. Số nhỏ nhất: chọn các chữ số nhỏ nhất có thể. Số lớn nhất: chọn các chữ số lớn nhất có thể.
+1. Muốn làm tròn lên thêm một nghìn, chữ số hàng trăm nhỏ nhất có thể là mấy?
+2. Em thử chọn các chữ số bé nhất thỏa điều kiện, rồi làm lại với các chữ số lớn nhất.
 
 ::solution
 Số đã cho có bốn chữ số, chữ số hàng nghìn là $4$. Làm tròn đến hàng nghìn được $5\,000$, nghĩa là phải làm tròn lên từ $4$ nghìn thành $5$ nghìn.

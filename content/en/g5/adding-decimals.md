@@ -13,11 +13,11 @@ minutes: 15
 
 Mum buys $2.4$ kg of oranges and $1.35$ kg of mangoes. How many kilograms of fruit does she buy altogether?
 
-Look at the two masses. One has one digit after the decimal point and the other has two, so they do not line up, and that makes them easy to get wrong. There is a way of setting out the sum that keeps every digit in its place. We will find it, and use it to answer Mum's question.
+Look closely at the two masses. One has one digit after the decimal point and the other has two. If you line up the last digits, will you be adding tenths to tenths? Let’s see how to arrange the numbers to find the total mass of fruit.
 
 ## Let's explore
 
-First, let us try changing both masses to grams, because then we only have whole numbers to add. Remember $1\ \text{kg}=1000\ \text{g}$.
+First, try converting both masses to grams so you can add whole numbers. Remember that $1\ \text{kg}=1000\ \text{g}$.
 
 - $2.4\ \text{kg}=2400\ \text{g}$, because $0.4\ \text{kg}=400\ \text{g}$.
 - $1.35\ \text{kg}=1350\ \text{g}$, because $0.35\ \text{kg}=350\ \text{g}$.
@@ -124,7 +124,7 @@ So the shop sold $84.35$ kg of rice in the two days.
 
 ## Summary
 
-- To add two decimals, set them out so that the **decimal points line up**, add as with whole numbers, then write the decimal point in the sum under the others.
+- Make sure the **decimal points line up**. Add as you would with whole numbers, then put the decimal point in the sum directly below the others.
 - If the numbers have different numbers of decimal places, add zeros at the end of the decimal part. For example $3.7=3.70$ and $27=27.00$.
 - The commutative property $a+b=b+a$ and the associative property $(a+b)+c=a+(b+c)$ let you group numbers to make round totals, for example $3.6+6.4=10$.
 - Questions with "altogether" or "both" usually need addition; remember the unit in the answer.
@@ -167,7 +167,7 @@ Set out in columns and work out: $14.68+5.75$.
 **What you need:** both numbers have two decimal places; add from the hundredths to the left.
 
 **Steps:**
-1. Set out the sum with the decimal points lined up.
+1. Write the decimal points in the same column.
 2. Add each column, regrouping when a column makes $10$ or more.
 
 ::solution
@@ -273,7 +273,7 @@ Mum needs $1.6$ m of cloth to make a shirt and $1.25$ m of cloth to make a pair 
 **What you need:** "the whole outfit" means putting together: use addition.
 
 **Steps:**
-1. What do we know? The shirt needs $1.6$ m and the trousers need $1.25$ m. What is asked? The number of metres for the whole outfit.
+1. The shirt needs $1.6$ m of fabric and the trousers need $1.25$ m. How can you find the total for the outfit?
 2. Write $1.6=1.60$, set out the sum and add.
 3. Check: the sum must be greater than each addend.
 

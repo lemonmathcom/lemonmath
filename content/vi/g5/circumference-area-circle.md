@@ -11,13 +11,13 @@ minutes: 20
 - Giải bài toán có lời văn về chu vi và diện tích hình tròn.
 :::
 
-Giả sử bánh xe đạp của bạn Nam có đường kính $0{,}6$ m. Bánh xe lăn một vòng trên đường thì xe đi được một quãng đường đúng bằng chiều dài của đường viền bánh xe.
+Giả sử bánh xe đạp của Nam có đường kính $0{,}6$ m. Mỗi khi bánh xe lăn trọn một vòng, xe tiến thêm một quãng đúng bằng chiều dài đường viền bánh xe.
 
-Bánh xe lăn một vòng thì xe đi được bao nhiêu mét? Và lăn $100$ vòng thì đi được bao nhiêu mét?
+Sau một vòng, xe đi được bao nhiêu mét? Nếu bánh xe lăn đủ $100$ vòng thì sao?
 
 ## Cùng khám phá
 
-Em lấy một sợi chỉ quấn đúng một vòng quanh ba vật tròn rồi đo chiều dài sợi chỉ. Giả sử kết quả như sau (làm tròn):
+Em hãy lần lượt quấn sợi chỉ đúng một vòng quanh từng vật trong ba vật tròn rồi đo chiều dài đoạn chỉ. Giả sử kết quả sau khi làm tròn như sau:
 
 | Đường kính | Chu vi (chiều dài sợi chỉ) | Chu vi : đường kính |
 |---|---|---|
@@ -25,7 +25,7 @@ Em lấy một sợi chỉ quấn đúng một vòng quanh ba vật tròn rồi 
 | $10$ cm | $31{,}4$ cm | $3{,}14$ |
 | $20$ cm | $62{,}8$ cm | $3{,}14$ |
 
-Dù vật to hay nhỏ, chu vi chia cho đường kính luôn ra gần cùng một số. Số đó được gọi là **số $\pi$** (đọc là "pi"), và trong bài này ta lấy $\pi\approx3{,}14$.
+Em nhận thấy gì ở cột cuối? Dù vật to hay nhỏ, lấy chu vi chia cho đường kính đều được gần cùng một số. Đó là **số $\pi$** (đọc là "pi"). Trong bài này, ta lấy $\pi\approx3{,}14$.
 
 :::diagram Đường tròn tâm O, bán kính OA, đường kính BC
 alt: Đường tròn tâm O với bán kính OA và đường kính BC đi qua tâm O
@@ -167,7 +167,7 @@ Chữ số hàng phần nghìn là $0<5$, nên làm tròn đến hàng phần tr
 - Đường kính $d=r\times2$; đường kính gấp hai lần bán kính.
 - Chu vi hình tròn: $C=d\times3{,}14=r\times2\times3{,}14$.
 - Diện tích hình tròn: $S=r\times r\times3{,}14$ (dùng **bán kính**).
-- Biết chu vi, đường kính bằng chu vi chia cho $3{,}14$.
+- Khi biết chu vi, em chia chu vi cho $3{,}14$ để tìm đường kính.
 - Số $\pi\approx3{,}14$ là giá trị gần đúng; có thể làm tròn kết quả nếu đề yêu cầu.
 
 ## Luyện tập
@@ -291,7 +291,7 @@ Giả sử bánh xe đạp của bạn Lan có đường kính $0{,}65$ m. Hỏi
 **Kiến thức:** mỗi vòng lăn, xe đi được quãng đường bằng chu vi bánh xe.
 
 **Gợi ý các bước:**
-1. Tính chu vi bánh xe.
+1. Chu vi bánh xe bằng bao nhiêu?
 2. Nhân chu vi với $10$ bằng cách chuyển dấu phẩy.
 
 ::solution

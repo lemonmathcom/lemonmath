@@ -11,9 +11,9 @@ minutes: 20
 - Giải bài toán có lời văn cần so sánh các số lớn.
 :::
 
-Một quốc gia (số liệu giả định) có $98\,765\,432$ người. Một quốc gia khác có $98\,756\,432$ người. Em đọc các số này như thế nào? Quốc gia nào đông dân hơn?
+Giả sử một nước có $98\,765\,432$ người, còn nước kia có $98\,756\,432$ người. Em thử đọc hai số này thành tiếng. Nước nào đông dân hơn?
 
-Các số có tám chữ số khó đọc và khó so sánh nếu em nhìn từng chữ số riêng lẻ. Bài này dạy em chia số thành lớp, đọc số lớn và so sánh chúng.
+Hai số này trông gần giống nhau. Em thử chia mỗi số thành từng lớp rồi đọc từ trái sang phải. Đến lớp nào thì em nghe thấy sự khác biệt?
 
 ## Các số trong phạm vi lớp triệu
 
@@ -21,7 +21,7 @@ Các số có tám chữ số khó đọc và khó so sánh nếu em nhìn từn
 
 Em nhớ lại: $999\,999+1=1\,000\,000$, đọc là một triệu. Sau hàng trăm nghìn có thêm ba hàng nữa: hàng triệu, hàng chục triệu, hàng trăm triệu. Ba hàng này làm thành lớp triệu.
 
-Em đặt số $123\,456\,789$ vào bảng các hàng và lớp:
+Em thử đặt từng chữ số của $123\,456\,789$ vào bảng, bắt đầu từ hàng đơn vị.
 
 | Lớp triệu | | | Lớp nghìn | | | Lớp đơn vị | | |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -65,7 +65,7 @@ b) "Chín trăm linh hai triệu" là $902\,000\,000$ và "bốn trăm nghìn" l
 Vậy số cần viết là $902\,400\,000$.
 :::
 
-Tiếp theo, em phân tích một số theo các hàng.
+Em thử viết riêng giá trị của từng chữ số. Khi cộng lại, em được số nào?
 
 :::example Phân tích số $480\,305\,026$
 Viết số $480\,305\,026$ thành tổng. Chữ số $8$ ở hàng nào và có giá trị bằng bao nhiêu?
@@ -96,7 +96,7 @@ Chữ số $8$ ở hàng trăm nghìn, thuộc lớp nghìn, giá trị là $800
 
 Vì sao so sánh từ trái sang phải? Vì chữ số ở hàng cao hơn có giá trị lớn hơn nhiều: một chữ số ở hàng chục triệu bằng $10$ triệu, nhiều hơn mọi chữ số ở các hàng bên phải cộng lại.
 
-Ta trả lời câu hỏi ở đầu bài.
+Trở lại hai số dân ở đầu bài, em cần so đến hàng nào để biết nước nào đông dân hơn?
 
 :::example So sánh hai số
 So sánh: a) $9\,876\,543$ và $10\,000\,000$; b) $98\,765\,432$ và $98\,756\,432$.
@@ -108,7 +108,7 @@ b) Hai số đều có tám chữ số. Hàng chục triệu: $9=9$. Hàng tri�
 Như vậy quốc gia có $98\,765\,432$ người đông dân hơn.
 :::
 
-Khi có nhiều số, em so sánh từng đôi một rồi sắp xếp.
+Nếu cần xếp nhiều số, em thử nhóm các số có cùng số chữ số trước. Sau đó, em so các số trong từng nhóm.
 
 :::example Sắp xếp các số
 Sắp xếp các số $345\,210\,000$, $345\,120\,000$, $99\,999\,999$, $345\,210\,500$ theo thứ tự từ bé đến lớn.
@@ -177,14 +177,14 @@ Có $4$ số như vậy.
 
 ## Tóm tắt
 
-- Mỗi lớp có ba hàng: lớp đơn vị, lớp nghìn, lớp triệu. Đọc số từ trái sang phải, từng lớp một.
-- Khi một lớp toàn chữ số $0$ thì không đọc lớp đó, nhưng khi viết số phải đủ ba chữ số $0$.
+- Từ phải sang trái, cứ ba hàng tạo thành một lớp. Khi đọc, em bắt đầu từ lớp ngoài cùng bên trái rồi đọc lần lượt sang phải.
+- Nếu cả một lớp đều là chữ số $0$, em bỏ qua lớp ấy khi đọc. Khi viết, nhớ ghi đủ ba chữ số $0$ để giữ đúng hàng.
 - So sánh hai số: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so sánh từ trái sang phải, cặp chữ số đầu tiên khác nhau quyết định.
 - Sắp xếp nhiều số: so sánh từng đôi một, bắt đầu từ số chữ số rồi đến các hàng cao nhất.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nhóm ba chữ số đầu tiên thuộc lớp nào?
+**Gợi ý cho bài đầu.** Em nghe thấy tên lớp nào trước? Hãy viết các chữ số của lớp ấy trước nhé.
 
 :::exercise
 Viết số: bốn trăm hai mươi triệu ba trăm nghìn.
@@ -194,7 +194,7 @@ Viết số: bốn trăm hai mươi triệu ba trăm nghìn.
 
 **Gợi ý các bước:**
 1. "Bốn trăm hai mươi triệu" là số nào?
-2. "Ba trăm nghìn" là số nào? Lớp đơn vị là bao nhiêu?
+2. Viết tiếp lớp nghìn theo lời đọc “ba trăm nghìn”. Không nghe đọc lớp đơn vị thì em viết gì vào lớp ấy?
 
 ::solution
 Ta viết từng phần của số rồi cộng lại.
@@ -217,7 +217,7 @@ Vậy số cần viết là $420\,300\,000$.
 
 **Gợi ý các bước:**
 1. Đọc lớp triệu: $508$.
-2. Đọc lớp nghìn: $060$.
+2. Em đọc lớp nghìn $060$ thế nào? Có cần đọc tiếp lớp đơn vị không?
 
 ::solution
 Ta tách số $508\,060\,000$ thành các lớp, từ phải sang trái: lớp đơn vị là $000$, lớp nghìn là $060$ và lớp triệu là $508$.
@@ -237,7 +237,7 @@ Viết số $26\,804\,109$ thành tổng.
 
 **Gợi ý các bước:**
 1. Lập bảng các hàng cho số $26\,804\,109$.
-2. Bỏ qua hàng có chữ số $0$.
+2. Khi viết tổng, em có thể bỏ qua những hàng nào có chữ số $0$?
 
 ::solution
 Ta xác định giá trị của từng chữ số trong số $26\,804\,109$:
@@ -267,7 +267,7 @@ Trong số $372\,915\,048$, chữ số $7$ và chữ số $9$ ở hàng nào, l�
 
 **Gợi ý các bước:**
 1. Viết tên hàng của từng chữ số từ trái sang phải.
-2. Xác định lớp và giá trị của chữ số $7$ và $9$.
+2. Chữ số $7$ và chữ số $9$ thuộc lớp nào? Mỗi chữ số có giá trị bao nhiêu ở hàng của nó?
 
 ::solution
 Ta đọc các hàng của số $372\,915\,048$ từ trái sang phải: $3$ trăm triệu, $7$ chục triệu, $2$ triệu, $9$ trăm nghìn, $1$ chục nghìn, $5$ nghìn, $0$ trăm, $4$ chục và $8$ đơn vị.
@@ -289,7 +289,7 @@ Vậy chữ số $7$ ở hàng chục triệu, lớp triệu, có giá trị $70
 
 **Gợi ý các bước:**
 1. Hai số có cùng số chữ số không?
-2. Tìm cặp chữ số đầu tiên khác nhau.
+2. Em dò từ trái sang phải. Đến hàng nào thì hai chữ số khác nhau?
 
 ::solution
 Hai số $487\,215\,000$ và $487\,125\,000$ đều có chín chữ số.
@@ -310,7 +310,7 @@ Sắp xếp các số $508\,000\,000$, $58\,000\,000$, $580\,000\,000$, $85\,000
 **Kiến thức:** số nào có nhiều chữ số hơn thì lớn hơn.
 
 **Gợi ý các bước:**
-1. Đếm số chữ số của từng số.
+1. Em thử xếp các số có cùng số chữ số vào một nhóm.
 2. So sánh các số cùng số chữ số, từ trái sang phải.
 
 ::solution
@@ -335,7 +335,7 @@ Giá ba chiếc xe máy (số liệu giả định) lần lượt là $45\,000\,
 **Kiến thức:** cả ba số đều có tám chữ số; so sánh từ hàng chục triệu.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em đếm xem giá của mỗi chiếc xe có mấy chữ số.
 2. So sánh hàng chục triệu của ba số.
 3. Với hai số có hàng chục triệu bằng nhau, so sánh hàng triệu.
 
@@ -363,7 +363,7 @@ Em hãy nhớ lại bài cộng, trừ trong phạm vi $100\,000$. Tính $1\,000
 **Kiến thức:** đặt tính rồi trừ từ phải sang trái, nhớ khi cần.
 
 **Gợi ý các bước:**
-1. Đặt tính $1\,000\,000-99\,999$.
+1. Đặt tính $1\,000\,000-99\,999$ rồi thử lại bằng phép cộng.
 2. Đếm số chữ số của kết quả và xác định hàng, lớp của chữ số $9$.
 
 ::solution
@@ -389,7 +389,7 @@ Nam nói: "$99\,999\,999$ lớn hơn $100\,000\,000$ vì các chữ số $9$ l�
 
 **Gợi ý các bước:**
 1. Đếm số chữ số của mỗi số.
-2. So sánh hai số theo quy tắc.
+2. Khi hai số có số chữ số khác nhau, em có cần so từng chữ số như Nam không?
 
 ::solution
 Khi so sánh hai số tự nhiên, trước hết ta so sánh số chữ số của chúng; số nào có nhiều chữ số hơn thì lớn hơn.
@@ -412,7 +412,7 @@ Từ $1\,000\,000$ đến $99\,000\,000$ có bao nhiêu số tròn triệu (kể
 
 **Gợi ý các bước:**
 1. $99\,000\,000$ là bao nhiêu triệu?
-2. Đếm từ $1$ triệu đến số triệu đó.
+2. Đếm từng triệu từ $1$ triệu đến số triệu vừa tìm được. Nhớ tính cả hai đầu nhé.
 
 ::solution
 Các số tròn triệu từ $1\,000\,000$ đến $99\,000\,000$ là $1$ triệu, $2$ triệu, $3$ triệu, ..., $99$ triệu.

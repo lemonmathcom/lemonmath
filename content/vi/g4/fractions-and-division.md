@@ -10,20 +10,20 @@ minutes: 15
 - Giải bài toán chia đều mà kết quả là một phân số.
 :::
 
-Cô giáo chia đều $3$ chiếc bánh cho $4$ bạn. Mỗi bạn được bao nhiêu phần của một chiếc bánh? Số bánh ít hơn số bạn, nên mỗi bạn sẽ không được trọn một chiếc. Vậy các bạn được bao nhiêu?
+Cô giáo có $3$ chiếc bánh giống nhau để chia đều cho $4$ bạn. Số bánh ít hơn số bạn nên mỗi bạn được chưa đầy một chiếc. Em sẽ chia thế nào để biết chính xác phần bánh của mỗi bạn?
 
-Em đã biết $12:4=3$, một phép chia chia hết. Nhưng $3:4$ thì không chia hết, và ta cần một loại số mới để viết thương. Đó chính là phân số mà em vừa học. Nhờ nó, những phép chia không chia hết cũng có thương để viết ra.
+Em đã biết $12:4=3$. Lần này, phép chia $3:4$ không cho thương là một số tự nhiên. Em thử dùng phân số vừa học để viết phần bánh mỗi bạn nhận được nhé.
 
 ## Cùng khám phá
 
-Ta chia từng bước, đúng như cô giáo sẽ làm.
+Em thử làm theo từng bước chia bánh của cô giáo nhé.
 
 - Cắt mỗi chiếc bánh thành $4$ phần bằng nhau. Mỗi phần là $\dfrac{1}{4}$ chiếc bánh.
 - Mỗi bạn lấy $1$ phần của chiếc bánh thứ nhất, $1$ phần của chiếc bánh thứ hai và $1$ phần của chiếc bánh thứ ba.
 - Vậy mỗi bạn có $3$ phần, mỗi phần là $\dfrac{1}{4}$ chiếc bánh.
-Em thấy không, cắt đều rồi chia đều thì ai cũng được số phần như nhau.
+Mỗi bạn đều nhận được một miếng từ mỗi chiếc bánh. Các miếng ấy bằng nhau.
 
-Mỗi bạn được $\dfrac{3}{4}$ chiếc bánh. Em để ý: $3:4=\dfrac{3}{4}$. Phép chia và phân số là hai cách viết của cùng một điều.
+Gộp các miếng lại, mỗi bạn được $\dfrac{3}{4}$ chiếc bánh. Ta viết $3:4=\dfrac{3}{4}$. Em thấy số bánh và số bạn nằm ở đâu trong phân số này?
 
 :::graph Trên trục số: 3 : 4 là điểm 3/4, nằm giữa 0 và 1
 alt: Trục số từ 0 đến 1 chia thành 4 phần bằng nhau, đánh dấu các điểm 0, 3/4 và 1
@@ -107,10 +107,10 @@ Vậy mỗi đoạn dài $\dfrac{9}{4}$ m, và phân số $\dfrac{9}{4}$ là th�
 
 ## Tóm tắt
 
-- $a:b=\dfrac{a}{b}$ với $b\neq0$: số bị chia là tử số, số chia là mẫu số.
+- Trong phép chia $a:b=\dfrac{a}{b}$ với $b\neq0$, em viết số bị chia ở tử số và số chia ở mẫu số.
 - Ví dụ: $3:4=\dfrac{3}{4}$.
 - Phân số có thể có tử số lớn hơn mẫu số, ví dụ $5:4=\dfrac{5}{4}$.
-- Số tự nhiên $a$ viết được thành $\dfrac{a}{1}$; số $1$ viết được thành $\dfrac{b}{b}$.
+- Em có thể viết số tự nhiên $a$ thành $\dfrac{a}{1}$ và viết $1$ thành $\dfrac{b}{b}$ với mẫu số khác không.
 - Không chia cho $0$.
 Quay lại câu hỏi về những chiếc bánh: khi chia không hết, thương không biến mất mà nằm ngay trong phân số. Em nhớ số bị chia ở trên, số chia ở dưới. Em làm thêm phần luyện tập để quen tay nhé.
 
@@ -125,8 +125,8 @@ Viết thương của phép chia $3:5$ dưới dạng phân số.
 **Kiến thức:** $a:b=\dfrac{a}{b}$.
 
 **Gợi ý các bước:**
-1. Số bị chia là tử số.
-2. Số chia là mẫu số.
+1. Số nào đứng trước dấu chia?
+2. Em viết số chia ở đâu trong phân số?
 
 ::solution
 Thương của phép chia số tự nhiên cho số tự nhiên khác $0$ có thể viết thành một phân số, trong đó tử số là số bị chia và mẫu số là số chia.
@@ -146,7 +146,7 @@ Chia đều $4$ chiếc bánh cho $6$ bạn. Mỗi bạn được bao nhiêu ph�
 **Kiến thức:** chia đều thì dùng phép chia; viết thương thành phân số.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Có mấy chiếc bánh và mấy bạn cùng chia?
 2. Viết phép chia rồi viết phân số.
 
 ::solution
@@ -169,7 +169,7 @@ Em hãy nhớ lại bài trước: một hình chia thành $9$ phần bằng nha
 **Kiến thức:** tử số là số phần tô, mẫu số là số phần bằng nhau; $\dfrac{a}{b}=a:b$.
 
 **Gợi ý các bước:**
-1. Viết phân số.
+1. Phân số nào chỉ phần đã tô màu?
 2. Viết phép chia có số bị chia là tử số.
 
 ::solution
@@ -191,7 +191,7 @@ Viết mỗi số tự nhiên sau dưới dạng phân số có mẫu số $1$: 
 
 **Gợi ý các bước:**
 1. Đặt mẫu số $1$ dưới số tự nhiên.
-2. Với số $1$, cho tử số bằng mẫu số.
+2. Để phân số bằng $1$, tử số phải bằng số nào?
 
 ::solution
 Mỗi số tự nhiên có thể viết thành phân số có mẫu số là $1$: tử số là chính số đó, vì chia một số cho $1$ vẫn được số đó.
@@ -218,7 +218,7 @@ Vì sao không thể viết $5:0$ thành một phân số?
 
 **Gợi ý các bước:**
 1. Số chia của $5:0$ là số nào?
-2. Mẫu số có thể là số đó không?
+2. Em có thể dùng số chia ấy làm mẫu số không?
 
 ::solution
 Thương của phép chia $5:0$ muốn viết thành phân số thì số chia $0$ phải làm mẫu số, tức là phân số $\dfrac{5}{0}$.
@@ -237,7 +237,7 @@ Hà viết: "$2:3=\dfrac{3}{2}$." Hà sai ở đâu? Hãy viết lại cho đún
 **Kiến thức:** $a:b=\dfrac{a}{b}$: số bị chia ở trên.
 
 **Gợi ý các bước:**
-1. Số bị chia là số nào?
+1. Trong phép chia của Hà, số nào là số bị chia?
 2. Số bị chia nằm ở tử số hay mẫu số?
 
 ::solution
@@ -264,7 +264,7 @@ c) Chia đều $6$ lít nước vào $6$ chai. Mỗi chai có bao nhiêu lít?
 
 **Gợi ý các bước:**
 1. Viết phép chia cho từng câu.
-2. Viết thương thành phân số.
+2. Em viết thương dưới dạng phân số thế nào?
 
 ::solution
 Bài giải

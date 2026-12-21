@@ -10,23 +10,23 @@ minutes: 15
 - Đếm số lần một số xuất hiện và so sánh các số liệu bằng phép trừ.
 :::
 
-Cô giáo hỏi sáu bạn trong tổ em đã đọc bao nhiêu quyển truyện trong tháng. Bạn Mai đọc $5$ quyển, Nam đọc $3$ quyển, Hà đọc $7$ quyển, Bình đọc $4$ quyển, Lan đọc $6$ quyển và Tú đọc $3$ quyển. Nhìn một loạt số như vậy, em có trả lời ngay được không: bạn nào đọc nhiều nhất? Bạn nào đọc ít nhất?
+Cô giáo hỏi sáu bạn trong tổ em xem tháng này mỗi bạn đã đọc bao nhiêu quyển truyện. Mai đọc $5$ quyển, Nam đọc $3$ quyển, Hà đọc $7$ quyển, Bình đọc $4$ quyển, Lan đọc $6$ quyển và Tú đọc $3$ quyển. Em có nhận ra ngay ai đọc nhiều nhất và những ai đọc ít nhất không?
 
-Các số $5, 3, 7, 4, 6, 3$ là thông tin cô giáo thu thập được. Để lộn xộn thì rất dễ đọc nhầm. Nhưng khi biết đọc cả dãy số theo thứ tự, em trả lời những câu hỏi như trên chỉ trong ít giây. Ta cùng tập đọc và so sánh chúng nhé.
+Cô giáo đã ghi lại các số $5, 3, 7, 4, 6, 3$. Nếu chỉ nhìn lướt qua, em có thể bỏ sót một bạn. Ta thử ghi các số vào bảng rồi đọc, so sánh và sắp xếp chúng nhé.
 
 ## Cùng khám phá
 
-Trước hết, ta ghi thông tin vào một bảng cho gọn, mỗi bạn một cột.
+Em hãy dành một cột trong bảng cho mỗi bạn.
 
 | Bạn | Mai | Nam | Hà | Bình | Lan | Tú |
 |---|---|---|---|---|---|---|
 | Số quyển truyện | $5$ | $3$ | $7$ | $4$ | $6$ | $3$ |
 
-Chỉ lấy hàng số, ta được một dãy: $5, 3, 7, 4, 6, 3$. Ta hỏi dãy số này từng câu nhỏ, em trả lời nhé:
+Đọc hàng số từ trái sang phải, em được dãy $5, 3, 7, 4, 6, 3$. Hãy thử trả lời lần lượt các câu hỏi sau.
 
 - Có bao nhiêu số? Đếm từng số: có $6$ số, ứng với $6$ bạn.
-- Số nào lớn nhất? So sánh các số: $7$ lớn nhất, đó là bạn Hà.
-- Số nào nhỏ nhất? $3$ nhỏ nhất, đó là Nam và Tú.
+- Số nào lớn nhất? Đó là $7$, số quyển truyện Hà đã đọc.
+- Số nào nhỏ nhất? Cả Nam và Tú đều đọc $3$ quyển, ít nhất trong tổ.
 - Sắp xếp từ bé đến lớn: $3, 3, 4, 5, 6, 7$. Em chú ý số $3$ xuất hiện hai lần nên viết hai lần.
 
 Trả lời từng câu nhỏ như vậy thì không bỏ sót bạn nào.
@@ -55,7 +55,7 @@ b) Số lớn nhất là $4$, nên trận nhiều nhất có $4$ bàn.
 c) Số $2$ xuất hiện ở trận đầu và trận thứ sáu, nên có $2$ trận.
 :::
 
-Bây giờ ta sắp xếp số liệu rồi so sánh. Sắp xong, số bé nhất và lớn nhất nằm ở hai đầu.
+Em thử xếp các số từ bé đến lớn. Khi đó, em sẽ tìm thấy số bé nhất và số lớn nhất ở đâu?
 
 :::example Chiều cao
 Chiều cao của $5$ bạn (cm) là: $132, 128, 135, 130, 128$. Hãy sắp xếp từ bé đến lớn, rồi tìm bạn cao nhất hơn bạn thấp nhất bao nhiêu xăng-ti-mét.
@@ -83,7 +83,7 @@ $$32+30+34+32=128\ \text{(học sinh)}.$$
 Vậy lớp $4$C đông nhất, cả khối có $128$ học sinh.
 :::
 
-Cuối cùng, ta đếm xem một số xuất hiện mấy lần. Chỗ này cần cẩn thận, vì số lặp lại vẫn phải đếm đủ.
+Nếu một số xuất hiện nhiều lần, em hãy đánh dấu mỗi lần gặp số đó để đếm cho đủ nhé.
 
 :::example Số lần xuất hiện
 Cho dãy số liệu $6, 9, 4, 9, 7$. Có mấy số liệu? Số nào xuất hiện nhiều lần nhất?
@@ -115,11 +115,11 @@ Ba chỗ này nhiều bạn hay nhầm. Em đếm chậm, từng số một, là
 
 ## Tóm tắt
 
-- Số liệu là những số thu thập được; viết thành hàng gọi là dãy số liệu thống kê.
-- Mỗi bạn hay mỗi lần đo cho một số liệu; số lặp lại vẫn đếm đủ số lần.
-- Tìm số lớn nhất, số nhỏ nhất bằng cách so sánh từng số.
-- Sắp xếp từ bé đến lớn: viết đủ mọi số, kể cả số lặp lại.
-- So sánh hai số liệu bằng phép trừ: $\text{lớn}-\text{bé}$.
+- Các số ta thu thập được là số liệu. Viết chúng thành hàng, ta có một dãy số liệu thống kê.
+- Mỗi bạn hay mỗi lần đo cho một số liệu. Nếu một số lặp lại, em vẫn đếm đủ từng lần.
+- Em so sánh lần lượt các số trong dãy để tìm số lớn nhất và số nhỏ nhất.
+- Khi xếp từ bé đến lớn, em nhớ viết đủ các số, kể cả số lặp lại.
+- Muốn biết hai số liệu hơn kém nhau bao nhiêu, em tính $\text{lớn}-\text{bé}$.
 
 Quay lại câu hỏi đầu bài: sáu bạn cho sáu số, bạn Hà đọc nhiều nhất, còn Nam và Tú đọc ít nhất. Em nhớ đếm đủ mọi số, kể cả số lặp lại, rồi làm các bài luyện tập để quen dần nhé.
 
@@ -134,7 +134,7 @@ Cho dãy số liệu $4, 8, 6, 9, 5$. Dãy có mấy số? Số lớn nhất và
 **Kiến thức:** đếm từng số; so sánh để tìm số lớn nhất và nhỏ nhất.
 
 **Gợi ý các bước:**
-1. Đếm các số.
+1. Em đếm được mấy số?
 2. So sánh các số với nhau.
 
 ::solution
@@ -155,7 +155,7 @@ Sắp xếp dãy số liệu $15, 9, 12, 20, 9$ từ bé đến lớn.
 
 **Gợi ý các bước:**
 1. Tìm số nhỏ nhất.
-2. Viết các số lớn dần.
+2. Viết lần lượt từ số bé nhất đến số lớn nhất.
 
 ::solution
 Ta tìm số nhỏ nhất trong dãy $15, 9, 12, 20, 9$. Số nhỏ nhất là $9$ và số $9$ xuất hiện hai lần nên phải viết hai lần.
@@ -174,7 +174,7 @@ Em hãy nhớ lại bài trước (rút về đơn vị): $5$ hộp bút có $30
 **Kiến thức:** rút về một hộp; số bút trong nhiều hộp bằng số bút một hộp nhân số hộp.
 
 **Gợi ý các bước:**
-1. Chia $30$ cho $5$.
+1. Chia đều $30$ cái bút vào $5$ hộp thì mỗi hộp có mấy cái?
 2. Nhân kết quả lần lượt với $1$, $2$, $3$, $4$.
 
 ::solution
@@ -200,7 +200,7 @@ c) Có mấy bạn được từ $9$ điểm trở lên?
 **Kiến thức:** đếm số lần một số xuất hiện; so sánh bằng phép trừ.
 
 **Gợi ý các bước:**
-1. Đếm số $9$ trong dãy.
+1. Có mấy bạn được điểm $9$?
 2. Tìm số lớn nhất, nhỏ nhất rồi trừ.
 3. Đếm các số $9$ và $10$.
 
@@ -226,7 +226,7 @@ Cho dãy số liệu $3, 8, 3, 5, 3, 8$. Số lớn nhất và số xuất hiệ
 **Kiến thức:** số lớn nhất là số có giá trị lớn nhất; số xuất hiện nhiều nhất là số có nhiều lần nhất.
 
 **Gợi ý các bước:**
-1. Tìm số lớn nhất.
+1. Số nào lớn nhất trong dãy?
 2. Đếm số lần xuất hiện của từng số.
 
 ::solution
@@ -248,7 +248,7 @@ Hà làm: "Dãy $5, 9, 3, 7, 9$ có $4$ số vì số $9$ chỉ tính một lầ
 **Kiến thức:** số lặp lại vẫn đếm đủ số lần; nhỏ nhất là số bé nhất trong dãy.
 
 **Gợi ý các bước:**
-1. Đếm lại các số.
+1. Em đã đếm cả những số lặp lại chưa?
 2. So sánh tất cả các số để tìm số nhỏ nhất.
 
 ::solution
@@ -274,7 +274,7 @@ c) Bạn nhảy nhiều nhất hơn bạn nhảy ít nhất bao nhiêu lần?
 
 **Gợi ý các bước:**
 1. Viết các số theo thứ tự trong đề.
-2. Sắp xếp đủ sáu số.
+2. Xếp xong, em có đủ sáu số không?
 3. Lấy số lớn nhất trừ số nhỏ nhất.
 
 ::solution
@@ -299,7 +299,7 @@ Dãy có $5$ số: $6, 9, ?, 4, 9$. Số nhỏ nhất là $4$, số lớn nhất
 **Gợi ý các bước:**
 1. Vì sao $?$ không được nhỏ hơn $4$?
 2. Vì sao $?$ không được bằng $9$?
-3. Liệt kê các số còn lại.
+3. Những số nào thỏa mãn cả hai điều kiện?
 
 ::solution
 Nếu $?<4$ thì số nhỏ nhất không còn là $4$. Nếu $?>9$ thì số lớn nhất không còn là $9$. Nếu $?=9$ thì số $9$ xuất hiện $3$ lần. Vậy $?$ là số tự nhiên từ $4$ đến $8$.

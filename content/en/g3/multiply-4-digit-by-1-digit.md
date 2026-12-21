@@ -11,13 +11,13 @@ minutes: 15
 - Solve a word problem with one multiplication.
 :::
 
-A box holds $1\,213$ exercise books. How many exercise books are there in $3$ such boxes?
+Each box holds $1\,213$ exercise books. How many books would you unpack from $3$ full boxes?
 
-You could add up the books in each box, but adding again and again is slow and easy to get wrong. You already know the times tables and how to multiply smaller numbers in columns. Now we use the same method on four-digit numbers, and one multiplication does the job.
+You could add the number of books in each box. Since every box holds the same number, multiplication gives you a shortcut. Start with the ones, just as you did with three-digit numbers.
 
 ## Let's explore
 
-To see why the column method works, we first split the number up. The number $1\,213$ is $1$ thousand, $2$ hundreds, $1$ ten and $3$ ones. We multiply each place by $3$ and put the results back together.
+Before you set out the calculation, split $1\,213$ into $1$ thousand, $2$ hundreds, $1$ ten and $3$ ones. How many books do you get if you multiply each part by $3$ and add the results?
 
 | | Thousands | Hundreds | Tens | Ones |
 |---|---|---|---|---|
@@ -141,15 +141,15 @@ So the storeroom has $6\,750$ pens.
 
 ## Summary
 
-- Line up the places and multiply each digit from right to left: ones, tens, hundreds, thousands.
+- Line up the ones digits. Multiply from right to left through the ones, tens, hundreds and thousands.
 - If the product in a place has two digits, write the ones digit and carry the tens digit to the place on the left.
-- In the next place, multiply first and then add the carried digit, even when the digit is $0$.
+- In each new column, multiply first and add the carry, even when you multiply by $0$.
 - Check by rounding and estimating, and remember to write the unit in the answer.
 Back to the opening question: multiply place by place, carry in the right spot, and you have the number of books in all the boxes. Practise a few questions below until your hand knows the steps.
 
 ## Practice
 
-**A question to start with.** Which place does the zero occupy in the first number?
+**A question to start with.** Can you spot the zero in the first number? Which place is it in?
 
 :::exercise
 Work out:
@@ -162,7 +162,7 @@ b) $1\,321\times2$.
 **What you need:** multiply each digit by the one-digit number, from right to left. Neither of these needs carrying.
 
 **Steps:**
-1. Set out the multiplication, lined up with the ones.
+1. Write the one-digit factor directly under the ones digit of the other factor.
 2. Multiply the ones, tens, hundreds and thousands in turn.
 
 ::solution
@@ -202,7 +202,7 @@ b) $1\,507\times4$.
 **What you need:** if the product in a place has two digits, write the ones digit and carry the tens digit to the place on the left.
 
 **Steps:**
-1. Multiply the ones and note any carry.
+1. After multiplying the ones, which digit do you write and how many tens do you carry?
 2. In the next place, multiply and then add the carry.
 
 ::solution
@@ -220,7 +220,7 @@ Remember the last lesson (subtraction within $10\,000$). Work out $5\,000-1\,275
 **What you need:** subtraction with regrouping, then multiplication by a one-digit number.
 
 **Steps:**
-1. Set out and work out $5\,000-1\,275$.
+1. You need the difference first. Set out $5\,000-1\,275$.
 2. Multiply the difference by $2$.
 
 ::solution
@@ -255,7 +255,7 @@ b) $7$ and $1\,234$.
 **What you need:** the product is the answer to a multiplication; swapping the two factors does not change the product.
 
 **Steps:**
-1. Write the four-digit number on top and the one-digit number underneath.
+1. Swapping the factors keeps the product the same. Put the four-digit number on top to make it easier to multiply.
 2. Multiply from right to left, carrying when needed.
 
 ::solution
@@ -279,7 +279,7 @@ c) A shop sells $2\,315$ books in the morning and $1\,280$ books in the afternoo
 **What you need:** several equal groups means multiply; "left" means subtract; "both together" or "altogether" means add.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which story has equal groups? Which asks how many are left or how many there are for the whole day?
 2. Choose the operation, solve, and write the unit.
 
 ::solution
@@ -310,8 +310,8 @@ b) Lan: "$3\,070\times2=6\,040$."
 **What you need:** in each place, after multiplying you must add the digit carried from the right, even when the digit is $0$.
 
 **Steps:**
-1. Redo each place and note the carries.
-2. Compare to find the place that went wrong.
+1. Work through each column again. Mark each carry, especially when you come to a zero.
+2. In which column does your answer first differ from each friend’s answer?
 
 ::solution
 a) We redo $1\,536\times3$ step by step, starting from the ones:
@@ -350,8 +350,8 @@ b) An order needs $5\,000$ cakes. After $3$ days, how many more cakes are still 
 **What you need:** several days with the same number of cakes each day means multiply; "still needed" means subtract.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Part a): multiply. Part b): take what has been made away from what is needed.
+1. How many cakes does the factory make each day? How many days are in the question?
+2. In part a), multiply to find how many cakes were made. In part b), subtract that number from the number needed.
 3. Check by estimating.
 
 ::solution
@@ -381,7 +381,7 @@ b) The two men put their seeds together. How many seeds are there in total? Why 
 **What you need:** multiplying by $4$ means taking the number $4$ times; $4$ times plus $3$ times is $7$ times.
 
 **Steps:**
-1. Work out $1\,245\times4$ and $1\,245\times3$.
+1. Find each person’s seed count separately using $1\,245\times4$ and $1\,245\times3$.
 2. Add the two answers, then work out $1\,245\times7$ to compare.
 
 ::solution

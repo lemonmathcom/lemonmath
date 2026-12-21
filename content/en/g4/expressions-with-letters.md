@@ -11,15 +11,15 @@ minutes: 20
 - Write an expression with letters from a word problem.
 :::
 
-A stationery stall (made-up numbers) sells pens at $5\,000$ dong each. Buying $3$ pens costs $5\,000\times3=15\,000$ dong. Buying $4$ pens costs $5\,000\times4=20\,000$ dong. If you buy $n$ pens, how many dong do you pay?
+Imagine a stationery stall sells pens for $5\,000$ dong each. For $3$ pens you pay $5\,000\times3=15\,000$ dong. For $4$ pens you pay $5\,000\times4=20\,000$ dong. How much would you pay for $n$ pens?
 
-Every different number of pens gives a different calculation. This lesson shows you how to write all these calculations of the same kind with a single expression.
+Compare the two multiplications. Which number stays the same and which one changes? A letter for the number of pens lets you write both calculations as one expression.
 
 ## Expressions with letters
 
 ### Let's explore
 
-Make a table of the money to pay for each number of pens:
+In each column, match the number of pens to the amount you pay.
 
 | Number of pens | $1$ | $2$ | $3$ | $4$ | $n$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -41,9 +41,9 @@ To find the value of an expression with letters when the value of the letter is 
 
 The expression $5\,000\times n$ has one letter. The expression $a+b$ has two letters. The expression $a+b+c$ has three letters.
 
-Why use letters? Because one expression with letters stands for many calculations of the same kind. Each time you replace the letter with a different number, you get a particular calculation.
+If you buy more pens, the price of each pen stays the same. Just put the new number of pens in place of the letter to find the new cost.
 
-When you find a value, you still follow the usual order: brackets first, then multiplication and division, then addition and subtraction.
+After substituting, work out anything in brackets first. Then multiply and divide before you add and subtract.
 
 We start with an expression with one letter.
 
@@ -55,7 +55,7 @@ Find the value of the expression $5\,000\times n$ when $n=3$ and when $n=7$.
 So the value of the expression is $15\,000$ when $n=3$ and $35\,000$ when $n=7$.
 :::
 
-Now an expression with two letters.
+This time there are two letters. Which number goes in place of each one?
 
 :::example Finding the value of an expression with two letters
 Find the value of the expression $a\times3+b$ when $a=12$ and $b=7$.
@@ -65,7 +65,7 @@ Find the value of the expression $a\times3+b$ when $a=12$ and $b=7$.
 So the value of the expression is $43$.
 :::
 
-An expression with three letters lets you write the formula for the perimeter of a triangle.
+A triangle has three sides. If you give each side length a letter, how can you write the perimeter?
 
 :::example The perimeter of a triangle
 A triangle with sides of length $a$, $b$, $c$ has perimeter $P=a+b+c$. Find the perimeter of the triangle with $a=7$ cm, $b=8$ cm, $c=9$ cm.
@@ -89,7 +89,7 @@ b) With $a=45$ and $b=30$, we work out the brackets first: $P=(45+30)\times2=75\
 So the perimeter of the square is $60$ cm and the perimeter of the rectangle is $150$ m.
 :::
 
-Let us use expressions with letters to solve a real problem.
+When you buy exercise books and a ruler, which part of the cost depends on how many books you buy?
 
 :::example Buying exercise books and a ruler
 An exercise book costs $7\,500$ dong and a ruler costs $4\,000$ dong. How many dong do you pay for $m$ exercise books and $1$ ruler? Work it out when $m=4$.
@@ -148,13 +148,13 @@ Answer: $500\,000$ dong.
 ## Summary
 
 - An expression with letters is made of numbers, letters and operation signs; a letter stands for a number. There are expressions with one, two and three letters.
-- To find the value of an expression with letters, **substitute numbers for the letters** and work it out in the usual order.
+- **Substitute numbers for the letters**. Keep the brackets and operation signs in place, then calculate in the usual order.
 - Perimeter formulas: square $P=a\times4$; rectangle $P=(a+b)\times2$; triangle $P=a+b+c$.
 - From a word problem, you can write an expression with letters, then substitute numbers to work it out.
 
 ## Practice
 
-**A question to start with.** Which number replaces the letter in the expression?
+**A question to start with.** What value does the question give you for the letter?
 
 :::exercise
 Find the value of the expression $m\times6$ when $m=9$.
@@ -164,7 +164,7 @@ Find the value of the expression $m\times6$ when $m=9$.
 
 **Steps:**
 1. Substitute $m=9$ into the expression.
-2. Do the multiplication.
+2. Which two numbers do you multiply now?
 
 ::solution
 Substitute $m=9$ into the expression $m\times6$:
@@ -183,7 +183,7 @@ Find the value of the expression $125-x$ when $x=48$.
 
 **Steps:**
 1. Substitute $x=48$ into the expression.
-2. Set out the subtraction and subtract.
+2. Line up the ones and tens before you subtract.
 
 ::solution
 Substitute $x=48$ into the expression $125-x$:
@@ -206,7 +206,7 @@ Find the value of the expression $a\times4+b$ when $a=15$ and $b=30$.
 
 **Steps:**
 1. Substitute $a=15$ and $b=30$ into the expression.
-2. Work out $15\times4$ first, then add $30$.
+2. Why do you work out $15\times4$ before adding $30$?
 
 ::solution
 The expression $a\times4+b$ has no brackets and contains both a multiplication and an addition, so we multiply first and then add.
@@ -227,7 +227,7 @@ Find the value of the expression $(a+b)\times c$ when $a=12$, $b=8$ and $c=5$.
 
 **Steps:**
 1. Substitute $a=12$, $b=8$, $c=5$ into the expression.
-2. Work out $12+8$ first, then multiply by $5$.
+2. The brackets tell you to add $12+8$ first. Multiply that sum by $5$.
 
 ::solution
 The expression $(a+b)\times c$ has brackets, so we work out the addition inside the brackets first and then multiply.
@@ -247,7 +247,7 @@ A garden (made-up numbers) is a square with side $25$ m. Find the perimeter of t
 **What you need:** the perimeter of a square with side $a$ is $P=a\times4$.
 
 **Steps:**
-1. What do we know? What is asked?
+1. You know the length of one side of the square garden. Which formula gives its perimeter?
 2. Substitute $a=25$ into the formula.
 3. Remember the unit.
 
@@ -272,7 +272,7 @@ A piece of card is a rectangle with length $38$ cm and width $22$ cm. Find the p
 
 **Steps:**
 1. Substitute $a=38$ and $b=22$ into the formula.
-2. Work out the brackets first.
+2. Add the length and width inside the brackets. What do you do with the sum?
 
 ::solution
 Solution
@@ -294,7 +294,7 @@ Mai buys $m$ exercise books at $6\,500$ dong each and a ruler for $3\,000$ dong.
 **What you need:** the cost of the books is $6\,500\times m$, then add the cost of the ruler.
 
 **Steps:**
-1. Write the expression for the money.
+1. Write an expression for the cost of the exercise books, then add the price of the ruler.
 2. Substitute $m=5$ and work it out.
 3. Remember the unit.
 
@@ -321,7 +321,7 @@ Remember the lesson on dividing a five-digit number by a one-digit number. Find 
 
 **Steps:**
 1. Substitute $n=8$ into the expression.
-2. Divide $90\,000$ by $8$, then check by multiplying.
+2. Divide $90\,000$ by $8$. Multiply the quotient by the divisor. Do you get the original number?
 
 ::solution
 Substitute $n=8$ into the expression $90\,000\div n$:
@@ -343,7 +343,7 @@ Nam finds the value of the expression $3\times a+b$ when $a=10$ and $b=5$ and ge
 **What you need:** multiply first, then add; only work out brackets when the expression has brackets.
 
 **Steps:**
-1. Does the expression $3\times a+b$ have brackets?
+1. Are there any brackets in $3\times a+b$ that tell you to add first as Nam did?
 2. Substitute $a=10$ and $b=5$ and work it out in the right order.
 
 ::solution
@@ -366,7 +366,7 @@ A rectangle has perimeter $56$ cm and length $18$ cm. Find the width of the rect
 **What you need:** $P=(a+b)\times2$, so $a+b$ equals the perimeter divided by $2$.
 
 **Steps:**
-1. Work out $a+b=56\div2$.
+1. Half the perimeter gives the length plus the width. Work out $a+b=56\div2$.
 2. Subtract the length $18$ from $a+b$.
 
 ::solution

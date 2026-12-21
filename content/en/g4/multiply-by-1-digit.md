@@ -13,18 +13,18 @@ minutes: 25
 
 The library of a primary school receives $3$ boxes of books, each box holding $1\,245$ books. The library wants to share all the books equally among $5$ classes.
 
-How many books does the library receive altogether? How many books does each class get? Both calculations use a large number and a one-digit number, and this lesson shows you how to do them neatly and without mistakes.
+Before you share the books equally, how can you find the total in all three boxes? Which operation will you use next to find each class’s share?
 
 ## Multiplying by a one-digit number
 
 ### Let's explore
 
-Split $1\,245$ into its places and multiply each place by $3$:
+Break $1\,245$ into its place values and multiply each part by $3$.
 
 - $5\times3=15$ (ones), $40\times3=120$, $200\times3=600$, $1\,000\times3=3\,000$.
 - Add them: $15+120+600+3\,000=3\,735$.
 
-So $1\,245\times3=3\,735$. Splitting works but it is long. Instead, set out the multiplication and multiply each digit from right to left, carrying to the next column when a product is $10$ or more:
+Adding the products gives $1\,245\times3=3\,735$. You can do the same calculation in columns. Work from right to left. If the result in a column is $10$ or more, carry to the left.
 
 $$\begin{array}{r} 1245 \\ \times\ \ \ \ 3 \\ \hline 3735 \end{array}$$
 
@@ -189,14 +189,14 @@ So at least $143$ boxes are needed.
 ## Summary
 
 - To multiply a number with several digits by a one-digit number, multiply each place from right to left, carrying to the next column when a product is $10$ or more.
-- To divide: divide, multiply, subtract, then bring down a digit, from the highest place to the lowest.
+- Start on the left. Divide, multiply, subtract and bring down the next digit if there is one.
 - The remainder is always less than the divisor; if it is $0$, the division is exact.
 - Check a division: $\text{quotient}\times\text{divisor}+\text{remainder}=\text{dividend}$.
-- When a division in a real problem has a remainder, think whether the leftover needs one more unit.
+- If there is a remainder, read the question again. Do you need an extra seat, box or trip for what is left?
 
 ## Practice
 
-**A question to start with.** Will you need to carry from the ones column?
+**A question to start with.** Try the ones column first. Is there anything to carry?
 
 :::exercise
 Set out in columns and work out: $2\,413\times3$.
@@ -206,7 +206,7 @@ Set out in columns and work out: $2\,413\times3$.
 
 **Steps:**
 1. Write $3$ under the ones digit of $2\,413$.
-2. Multiply each digit by $3$ and see whether any product is $10$ or more.
+2. Multiply each digit by $3$ from right to left. Does any product reach $10$?
 
 ::solution
 Set out the multiplication and work from right to left, multiplying $3$ by each digit of $2\,413$ in turn.
@@ -236,7 +236,7 @@ Set out in columns and work out: $3\,658\times5$.
 
 **Steps:**
 1. Ones: $5\times8=40$, write $0$ and carry $4$.
-2. Continue with the tens, hundreds and thousands, adding the carried number to each new product.
+2. As you move left, add the number you carried to the new product.
 
 ::solution
 Set out the multiplication and work from right to left, multiplying $5$ by each digit of $3\,658$ in turn.
@@ -266,7 +266,7 @@ Set out and work out: $6\,480\div8$.
 
 **Steps:**
 1. $6$ is less than $8$, so take $64$: what is $64\div8$?
-2. Bring down $8$ and then $0$.
+2. Bring down $8$, then $0$. How many digits are in the quotient?
 
 ::solution
 Set out the division and work from left to right.
@@ -294,7 +294,7 @@ Set out and work out: $9\,247\div6$.
 
 **Steps:**
 1. $9\div6=1$ (remainder $3$); bring down $2$ to make $32$.
-2. Continue, then check.
+2. Finish dividing and check your result.
 
 ::solution
 Set out the division and work from left to right.
@@ -323,7 +323,7 @@ Every day Lan puts $2\,500$ dong into her piggy bank. How many dong has Lan put 
 **What you need:** the money per day times the number of days.
 
 **Steps:**
-1. What do we know? $2\,500$ dong per day, $7$ days. What is asked? The total amount.
+1. Lan saves $2\,500$ dong each day. How many equal amounts has she saved after $7$ days?
 2. Which operation do we use? Remember the unit.
 
 ::solution
@@ -348,7 +348,7 @@ An orchard harvests $4\,860$ kg of oranges. The oranges are packed equally into 
 **What you need:** sharing equally means division.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many boxes will you fill with equal amounts of oranges?
 2. Set out $4\,860\div9$ and check with multiplication.
 
 ::solution
@@ -375,7 +375,7 @@ Remember the lesson on rhombuses. A plot of land is a rhombus with side $125$ m.
 **What you need:** perimeter of a rhombus $P=a\times4$.
 
 **Steps:**
-1. Work out the perimeter of the plot.
+1. Find the length of the fence around the rhombus.
 2. Divide the perimeter by the distance between posts.
 
 ::solution
@@ -403,7 +403,7 @@ Find the quotient and the remainder of $2\,009\div5$, then check.
 **What you need:** when you meet a $0$, write $0$ in the quotient; the remainder is less than $5$.
 
 **Steps:**
-1. What is $20\div5$? Bring down $0$, then $9$.
+1. What is $20\div5$? When you bring down $0$, what goes in the quotient before you bring down $9$?
 2. Check: $\text{quotient}\times5+\text{remainder}$.
 
 ::solution
@@ -432,7 +432,7 @@ A division has divisor $6$, quotient $125$ and remainder $5$. Find the dividend.
 
 **Steps:**
 1. Work out $125\times6$.
-2. Add the remainder.
+2. Add the remainder to that product.
 
 ::solution
 In a division with a remainder, we have: dividend $=$ quotient $\times$ divisor $+$ remainder.
@@ -457,7 +457,7 @@ Find the smallest four-digit number that is divisible by $7$.
 
 **Steps:**
 1. Divide $1\,000$ by $7$ and find the remainder.
-2. How much must be added to $1\,000$ to make the remainder $0$?
+2. What is the least you can add to $1\,000$ to make the remainder $0$?
 
 ::solution
 The smallest four-digit number is $1\,000$. We look for the smallest number that is at least $1\,000$ and divisible by $7$.

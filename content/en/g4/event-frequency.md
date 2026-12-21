@@ -10,19 +10,19 @@ minutes: 15
 - Check that the total number of times all events happen equals the number of trials.
 :::
 
-Nam tosses a coin $10$ times and records each result: heads (H) or tails (T). The results are: H, T, T, H, H, T, H, H, T, H. Looking at a long list like that, can you say at once how many times heads came up and how many times tails came up?
+Nam tosses a coin $10$ times. He writes H for heads and T for tails. His list reads H, T, T, H, H, T, H, H, T, H. Can you tell how many times each side came up?
 
-Counting a long list in your head is easy to get wrong: you miss one, or count one twice. You already know how to read a list of data and a bar chart. Now we learn a tidy, reliable way to count the results of trials like these.
+If you count in your head, you might skip a letter or count it twice. You already know how to read a list of data and a bar chart. Now try using a mark to keep track of each result.
 
 ## Let's explore
 
-First, a few names. Each toss of the coin is one **trial**. Heads coming up, or tails coming up, is an **event**. To count without missing any, we use **tally marks**: each time an event happens, we draw one more mark for it. Every $5$ marks make a group, so the total is quick to read.
+Each toss of the coin is a **trial**. Getting heads is an **event**. Getting tails is another event. Use **tally marks** to keep track of the results. After each toss, add a mark to the row for heads or tails. Group the marks in sets of $5$ to make counting easier.
 
-Let's go back to Nam's list H, T, T, H, H, T, H, H, T, H and read through each toss:
+Read Nam’s list one letter at a time. He recorded H, T, T, H, H, T, H, H, T, H.
 
 - Tosses $1$, $4$, $5$, $7$, $8$ and $10$ are H. Heads came up $6$ times.
 - Tosses $2$, $3$, $6$ and $9$ are T. Tails came up $4$ times.
-We collect the results in a tally chart:
+Here are the results in a tally chart.
 
 | Event | Tally marks | Number of times |
 |---|---|---|
@@ -113,11 +113,11 @@ $$15-9=6\ \text{(times)}.$$
 
 ## Summary
 
-- Each toss, pick or roll is one trial; its result is an event.
-- To find how many times an event happens, count its results.
-- Tally marks: one mark each time; every $5$ marks make a group.
-- The times for all events add up to the number of trials.
-- If you know the total and the times for one event, subtract to find the other.
+- Each toss, pick or roll is a trial. Getting heads is an example of an event.
+- Count each time the event you are interested in happens.
+- Make one tally mark each time the event happens. Group the marks in sets of $5$.
+- If each trial goes into exactly one group, the group counts add up to the number of trials.
+- With two possible outcomes, subtract the count for one from the total number of trials to find the count for the other.
 Back to Nam's coin: by counting carefully, we find that heads came up six times and tails four times, and the total matches the tosses. Always check the total, then try the practice questions.
 
 ## Practice
@@ -131,8 +131,8 @@ A coin is tossed $8$ times: H, H, T, H, T, T, H, H. How many times does each sid
 **What you need:** count each side, then check that the total is $8$.
 
 **Steps:**
-1. Count the Hs.
-2. Count the Ts.
+1. Make a mark for each H.
+2. Do the same for each T.
 3. Add them to see if you get $8$.
 
 ::solution
@@ -156,7 +156,7 @@ A card is picked from three kinds of card A, B and C and put back, $10$ times: A
 
 **Steps:**
 1. Count the As, then the Bs, then the Cs.
-2. Check the total is $10$.
+2. Do the three counts add up to $10$?
 
 ::solution
 We count each kind of card in the list A, B, A, C, A, B, A, A, C, B.
@@ -180,7 +180,7 @@ Remember the lesson on bar charts: a chart shows how many times three faces of a
 
 **Steps:**
 1. Read the numbers on top of the three bars.
-2. Add the three numbers; find the greatest.
+2. What is the total? Which count is greatest?
 
 ::solution
 The height of each bar shows how many times that face came up: face $1$ came up $3$ times, face $2$ came up $5$ times and face $3$ came up $4$ times.
@@ -202,7 +202,7 @@ A coin is tossed $20$ times and heads comes up $11$ times. How many times does t
 **What you need:** the times for heads plus the times for tails equal the number of tosses.
 
 **Steps:**
-1. Write a subtraction.
+1. Which number should you subtract the heads count from?
 2. Check with an addition.
 
 ::solution
@@ -225,7 +225,7 @@ Why do the times for the two sides of a coin always add up to the number of toss
 **What you need:** every toss gives exactly one result: heads or tails.
 
 **Steps:**
-1. How many sides is each toss counted under?
+1. Do you make one mark or two for each toss?
 2. Add $6$ and $4$.
 
 ::solution
@@ -248,7 +248,7 @@ Lan counted the list R, B, R, R, B and said: "R came up $4$ times and B came up 
 
 **Steps:**
 1. Count how many trials there were.
-2. Count each letter again.
+2. Make a mark for each letter as you count it.
 
 ::solution
 The list R, B, R, R, B has $5$ trials.
@@ -308,7 +308,7 @@ A dice is rolled $20$ times and the even faces come up $12$ times altogether. Fa
 **What you need:** the even faces are $2$, $4$, $6$; their times add up to $12$.
 
 **Steps:**
-1. Find face $4$ by subtracting.
+1. Which counts can you subtract from the even total to find how often you rolled a $4$?
 2. The odd faces are $20$ minus the even faces.
 
 ::solution

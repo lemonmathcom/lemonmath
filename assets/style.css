@@ -700,6 +700,7 @@ body.menu-open .install-bar { display: none; }
 .fb-level { margin: 0 !important; font-weight: 700; } .fb-level b { color: var(--fb); }
 .fb-cute { padding: 8px 14px; border: 2px dashed var(--edge); border-radius: 14px; background: var(--surface); font-weight: 800; }
 .fb-last { font-weight: 700; color: var(--muted); }
+.fb-thanks { color: var(--muted); }
 .fb h4 { margin: .9em 0 .25em; font-size: 1.08rem; color: var(--fb); }
 .fb ul { margin: 0 0 .3em; padding-left: 1.2em; } .fb li { margin: .25em 0; }
 .fb-hint { font-weight: 700; color: var(--muted); }
@@ -1095,7 +1096,7 @@ button.off-link { border: 0; padding: 4px 0; background: transparent; font-famil
 .cr-tlb { max-width: 520px; padding: 6px 10px 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .cr-bar2 { display: flex; flex-wrap: wrap; gap: 8px; margin: .6em 0; }
 .cr-more { margin: .2em 0 .8em; } .cr-more summary { cursor: pointer; font-weight: 700; width: max-content; } .cr-more[open] { padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; } .cr-ext-l { font-weight: 700; align-self: center; }
-.cr-qrd summary { cursor: pointer; font-weight: 700; } .cr-share .cr-code { margin: .2em 0 0; } .cr-share .cr-linkline { margin: .2em 0 .8em; word-break: break-all; }
+.cr-qrd summary { cursor: pointer; font-weight: 700; } .cr-share .cr-thanks { margin: 0 0 .3em; color: var(--muted); } .cr-share .cr-code { margin: .2em 0 0; } .cr-share .cr-linkline { margin: .2em 0 .8em; word-break: break-all; }
 /* show / hide password */
 .cr-pwbox { position: relative; display: block; } .cr-pwbox input { width: 100%; padding-right: 52px !important; }
 .cr-eye { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 44px; height: 40px; border: 0; border-radius: 10px; background: none; font-size: 1.15rem; cursor: pointer; opacity: .55; }
@@ -2127,6 +2128,17 @@ h1, h2, h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
 .qz-why-tip{margin:.5rem 0 0}
 .qz-why-tip[hidden]{display:none}
 @media print{.qz-why{display:none}}
+/* Ôn thêm (21/12/2026): where to go back to for a lesson, under "Em sai vì đâu?", at the end of a lesson,
+   in the Luyện toán review and in the mistakes notebook */
+.on-them{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .5rem;margin:.6rem 0 0;font-size:.95em;line-height:1.45}
+.on-them>b{font-weight:600;margin-right:.1rem}
+.on-them a{display:inline-block;padding:.2rem .65rem;border-radius:14px;border:1px solid var(--line);background:var(--surface);text-decoration:none;color:inherit;max-width:100%;overflow-wrap:anywhere}
+.on-them a:hover,.on-them a:focus-visible{border-color:var(--edge);background:var(--lemon);color:var(--lemon-ink)}
+.lesson>.on-them{margin:1.4rem 0 .4rem}
+.mpb-onthem{margin:1rem 0 1.2rem;padding:.7rem .9rem;border-radius:12px;background:var(--surface2)}
+.mpb-onthem h3{margin:0 0 .2rem;font-size:1.05em}
+.mpb-onthem .on-them{margin:.45rem 0 0}
+@media print{.on-them{display:none}}
 
 /* ================= Đợt 2 (16/12/2026) ================= */
 /* G7: text on lemon yellow (#FFD43B) is always the dark ink (about 10:1), and lemon text only sits on the dark ink, in both themes */

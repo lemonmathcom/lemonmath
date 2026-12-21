@@ -12,15 +12,15 @@ minutes: 15
 
 Class $4$A has $18$ pupils lining up in pairs, and they all make pairs with nobody left over. Class $4$B has $19$ pupils, and one pupil is left standing alone. Which class fills every pair?
 
-The numbers $18$ and $19$ stand right next to each other, yet they differ in an important way. What is it? Once you know, you can tell at a glance whether a number is even or odd.
+Going from $18$ pupils to $19$ changes how the class lines up. Can you tell whether everyone will have a partner before anyone gets up?
 
 ## Let's explore
 
-To see whether the pupils fill every pair, we divide by $2$, because each pair has $2$ pupils:
+Each pair has $2$ pupils. Divide each class size by $2$ and compare the remainders.
 
 - $18\div2=9$, remainder $0$. There are $9$ pairs and nobody is left over.
 - $19\div2=9$, remainder $1$. There are $9$ pairs and $1$ pupil is left over.
-The remainder is what makes the two classes different.
+Both classes make the same number of pairs. How do their remainders differ?
 
 The number $18$ divides exactly by $2$; we call it an **even number**. The number $19$ leaves a remainder of $1$ when divided by $2$; we call it an **odd number**. In other words, an even number fills every pair, and an odd number always has one left over.
 
@@ -34,11 +34,11 @@ Now look at the last digits. Small even numbers: $0$, $2$, $4$, $6$, $8$, $10$, 
 - Two consecutive even numbers differ by $2$. Two consecutive odd numbers also differ by $2$.
 :::
 
-Why only the last digit? Every other place (tens, hundreds, thousands, …) divides exactly by $2$, so what is left over depends only on the ones.
+Why does the last digit tell us so much? Every full group of ten divides exactly by $2$, so everyone in those groups has a partner. Only the ones are left to pair up.
 
 ## Examples
 
-We start by telling even and odd numbers apart. All we need is the last digit.
+Cover all but the last digit. Can you still tell which numbers are even and which are odd?
 
 :::example Spotting even and odd
 Among the numbers $3\,406$; $5\,719$; $80\,000$; $99\,997$, which are even and which are odd?
@@ -76,7 +76,7 @@ $$48,\quad 48+2=50,\quad 50+2=52.$$
 So the three consecutive even numbers are $48$, $50$, $52$.
 :::
 
-Sometimes the digits are given and we must build even numbers from them. The last digit is the first thing to think about.
+Which of the given digits could go in the ones place if your number must be even?
 
 :::example Making even numbers
 Using the digits $1$, $2$, $5$ (each digit once), make all the three-digit even numbers.
@@ -86,7 +86,7 @@ Using the digits $1$, $2$, $5$ (each digit once), make all the three-digit even 
 So there are two even numbers: $152$ and $512$.
 :::
 
-Last, a problem from everyday life: house numbers along a street.
+Have you ever noticed the house numbers along one side of a street?
 
 :::example House numbers
 The houses on the right-hand side of Hoa Lan Street have consecutive even numbers: $2$, $4$, $6$, … What is the number of the $10$th house?
@@ -122,8 +122,8 @@ Don't worry if you have made these slips before. Just remember to look at the on
 - An even number divides exactly by $2$; its last digit is $0$, $2$, $4$, $6$, $8$.
 - An odd number leaves a remainder of $1$ when divided by $2$; its last digit is $1$, $3$, $5$, $7$, $9$.
 - Two consecutive even numbers (or two consecutive odd numbers) differ by $2$.
-- To tell whether a number is even or odd, just look at its last digit.
-So the two classes at the start differ in their remainder: the class that fills every pair has an even number of pupils, and the class with one left over has an odd number. Remember one thing: look at the last digit. A few practice questions will make it feel natural.
+- Look at the ones digit to tell whether a number is even or odd.
+Think back to the two classes. With an even number of pupils, everyone has a partner. With an odd number, one pupil is left over. Can you tell which class has someone left over just by looking at the last digit?
 
 ## Practice
 
@@ -136,7 +136,7 @@ Among the numbers $7\,482$; $6\,135$; $20\,508$; $9\,999$, which are even?
 **What you need:** an even number ends in $0$, $2$, $4$, $6$, $8$.
 
 **Steps:**
-1. Write down the last digit of each number.
+1. Circle the ones digit in each number.
 2. Choose the numbers whose last digit is even.
 
 ::solution
@@ -161,7 +161,7 @@ b) Write three consecutive odd numbers starting from $49$.
 
 **Steps:**
 1. Add $2$ to the first number to get the second.
-2. Add $2$ again to get the third.
+2. Add $2$ to the second number. Are all three numbers even, or are they all odd?
 
 ::solution
 Two consecutive even numbers differ by $2$, and two consecutive odd numbers also differ by $2$.
@@ -184,7 +184,7 @@ b) Find the least three-digit odd number whose digits are all different.
 
 **Steps:**
 1. Part a): put the biggest digits in the highest places, then check the ones digit.
-2. Part b): start with the smallest non-zero first digit.
+2. In part b), start with the smallest digit other than zero. What kind of digit do you need to save for the ones place?
 
 ::solution
 a) For a four-digit number with different digits to be as large as possible, we take the largest digits in decreasing order: $9$, $8$, $7$, $6$. The number $9\,876$ ends in $6$, so it is even.
@@ -206,7 +206,7 @@ Is the sum of two odd numbers even or odd? Try three pairs: $3+5$; $7+9$; $11+15
 
 **Steps:**
 1. Work out the three sums.
-2. Look at the last digit of each sum.
+2. Look at the last digit of each sum. What do the sums have in common?
 
 ::solution
 We work out the sum of each pair:
@@ -229,7 +229,7 @@ Binh says: "$1\,250$ is odd because it has the digit $5$". Where did Binh go wro
 
 **Steps:**
 1. What is the last digit of $1\,250$?
-2. Try dividing $1\,250\div2$.
+2. Work out $1\,250\div2$. What does the remainder tell you about Binh’s claim?
 
 ::solution
 Whether a number is even or odd depends on its last digit, not on whether the number contains the digit $5$.
@@ -254,7 +254,7 @@ b) In which case is a pupil left over?
 
 **Steps:**
 1. Divide by $2$.
-2. Look at the remainder.
+2. How many pupils does the remainder leave without a partner?
 
 ::solution
 a) We do the two divisions:
@@ -275,7 +275,7 @@ A row of houses has consecutive odd numbers: $15$, $17$, $19$, …. Which house 
 
 **Steps:**
 1. List the consecutive odd numbers from $15$ to $25$.
-2. Count them.
+2. Count the first house as position one and keep counting to the end of your list.
 
 ::solution
 The row of consecutive odd numbers, each $2$ more than the one before, is:
@@ -298,7 +298,7 @@ How many two-digit even numbers are there? How many two-digit odd numbers are th
 
 **Steps:**
 1. Two-digit numbers go from $10$ to $99$: how many groups of ten is that?
-2. Multiply the number of groups by $5$.
+2. Each group has $5$ even numbers. How many odd numbers does it have? Use the number of groups to find both totals.
 
 ::solution
 The two-digit numbers are the numbers from $10$ to $99$. We split them into groups of ten: $10$–$19$, $20$–$29$, ..., $90$–$99$. There are $9$ such groups.

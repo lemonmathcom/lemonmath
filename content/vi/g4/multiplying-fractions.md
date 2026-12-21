@@ -11,15 +11,15 @@ minutes: 25
 - Giải bài toán có lời văn bằng phép nhân, phép chia phân số.
 :::
 
-Giả sử một tấm bìa hình chữ nhật có chiều dài $\dfrac{2}{3}$ m và chiều rộng $\dfrac{1}{2}$ m. Ở một chỗ khác, một chiếc can có $\dfrac{3}{4}$ lít nước, và người ta rót nước vào các chiếc cốc, mỗi cốc $\dfrac{1}{8}$ lít.
+Em có một tấm bìa hình chữ nhật dài $\dfrac{2}{3}$ m và rộng $\dfrac{1}{2}$ m. Bây giờ, hãy hình dung em còn có một can đựng $\dfrac{3}{4}$ lít nước và những chiếc cốc, mỗi cốc chứa được $\dfrac{1}{8}$ lít.
 
-Diện tích tấm bìa là bao nhiêu mét vuông? Rót được đầy bao nhiêu cốc? Hai bài toán này cần nhân và chia hai phân số. Bài này dạy em cách làm cả hai.
+Tấm bìa có diện tích bao nhiêu mét vuông? Nước trong can rót đầy được mấy cốc? Em thử đoán xem câu nào cần dùng phép nhân, câu nào cần dùng phép chia phân số nhé.
 
 ## Phép nhân phân số
 
 ### Cùng khám phá
 
-Em vẽ một hình chữ nhật chia thành $3$ cột và $2$ hàng, tức là $6$ ô bằng nhau, và coi cả hình là $1$ đơn vị diện tích. Lấy $\dfrac{2}{3}$ chiều rộng và $\dfrac{1}{2}$ chiều cao, em được phần tô gồm $2$ cột và $1$ hàng.
+Em vẽ hình chữ nhật gồm $3$ cột và $2$ hàng, tạo thành $6$ ô bằng nhau. Coi cả hình là $1$ đơn vị diện tích. Để lấy $\dfrac{2}{3}$ chiều rộng và $\dfrac{1}{2}$ chiều cao, em tô phần giao nhau của $2$ cột và $1$ hàng.
 
 :::diagram Nhân $\dfrac{2}{3}$ với $\dfrac{1}{2}$ bằng hình chữ nhật chia ô
 alt: Hình chữ nhật chia thành 3 cột và 2 hàng được 6 ô bằng nhau; phần hình chữ nhật có 2 cột và 1 hàng ở góc dưới bên trái gồm 2 ô được nhấn mạnh
@@ -38,7 +38,7 @@ polygon A E F G
 Phần tô có $2$ ô trong $6$ ô, nên diện tích phần tô là $\dfrac{2}{6}=\dfrac{1}{3}$ đơn vị. Cách làm này cho kết quả:
 $$\dfrac{2}{3}\times\dfrac{1}{2}=\dfrac{2\times1}{3\times2}=\dfrac{2}{6}=\dfrac{1}{3}.$$
 
-Em thấy: tử số $2$ lấy $2$ cột, tử số $1$ lấy $1$ hàng nên có $2\times1$ ô; mẫu số $3\times2$ là tổng số ô của cả hình.
+Em tìm các số trong phép nhân trên hình nhé. Tử số $2$ ứng với $2$ cột, tử số $1$ ứng với $1$ hàng. Vậy phần tô có $2\times1$ ô, còn cả hình có $3\times2$ ô.
 
 :::theorem Nhân hai phân số
 Muốn nhân hai phân số, ta nhân các tử số với nhau và nhân các mẫu số với nhau:
@@ -53,7 +53,7 @@ Vì sao nhân với số tự nhiên làm như vậy? Vì $n=\dfrac{n}{1}$, nên
 
 **Kết nối.** Bài này dùng nhân số tự nhiên, rút gọn phân số và diện tích hình chữ nhật. Nó chuẩn bị cho bài tìm phân số của một số.
 
-Ta bắt đầu với bài toán tấm bìa.
+Em thử dùng phép nhân vừa học để tính diện tích tấm bìa nhé.
 
 :::example Diện tích tấm bìa
 Tấm bìa hình chữ nhật có chiều dài $\dfrac{2}{3}$ m và chiều rộng $\dfrac{1}{2}$ m. Tính diện tích tấm bìa.
@@ -85,7 +85,7 @@ Cả $12$ và $8$ chia hết cho $4$ nên $\dfrac{12}{8}=\dfrac{3}{2}$.
 Vậy $\dfrac{3}{8}\times4=\dfrac{3}{2}$.
 :::
 
-Em có thể rút gọn trước khi nhân để các số nhỏ hơn.
+Sau khi nhân, em hãy xem có thể rút gọn kết quả không.
 
 :::example Rút gọn khi nhân
 Tính $\dfrac{4}{9}\times\dfrac{3}{8}$.
@@ -101,7 +101,7 @@ Vậy $\dfrac{4}{9}\times\dfrac{3}{8}=\dfrac{1}{6}$.
 
 Ta trả lời câu hỏi về chiếc can. Chiếc can có $\dfrac{3}{4}$ lít nước, mỗi cốc $\dfrac{1}{8}$ lít, nên số cốc là $\dfrac{3}{4}:\dfrac{1}{8}$. Em đổi $\dfrac{3}{4}=\dfrac{6}{8}$ lít. Trong $\dfrac{6}{8}$ lít có $6$ phần tám lít, mỗi cốc là $1$ phần tám lít, nên rót được $6$ cốc.
 
-Em thấy: $1$ lít có $8$ cốc loại $\dfrac{1}{8}$ lít. Chia cho $\dfrac{1}{8}$ nghĩa là nhân với $8$. Ta có
+Từ $1$ lít nước, em rót đầy được $8$ cốc, mỗi cốc $\dfrac{1}{8}$ lít. Vì thế, chia cho $\dfrac{1}{8}$ cũng chính là nhân với $8$.
 $$\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{3}{4}\times8=\dfrac{24}{4}=6.$$
 
 Phân số $\dfrac{8}{1}$ (tức là $8$) là phân số đảo ngược của $\dfrac{1}{8}$: ta đổi chỗ tử số và mẫu số.
@@ -180,11 +180,11 @@ $$\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{3}{4}\times\dfrac{8}{1}=\dfrac{24}{4}=6\ \tex
 
 ## Tóm tắt
 
-- Nhân hai phân số: nhân tử số với tử số, mẫu số với mẫu số; rút gọn kết quả.
+- Khi nhân hai phân số, em nhân hai tử số với nhau, hai mẫu số với nhau rồi rút gọn kết quả nếu có thể.
 - Nhân phân số với số tự nhiên: $\dfrac{a}{b}\times n=\dfrac{a\times n}{b}$.
-- Chia cho một phân số là nhân với phân số đảo ngược của nó: $\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\times\dfrac{d}{c}$.
-- Chia cho số tự nhiên $n$ là nhân với $\dfrac{1}{n}$; chia số tự nhiên cho phân số thì nhân với phân số đảo ngược.
-- Thử lại phép chia bằng phép nhân.
+- Muốn chia cho một phân số khác không, em nhân với phân số đảo ngược của số chia. Ta có $\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\times\dfrac{d}{c}$.
+- Chia cho số tự nhiên $n$ khác không cũng là nhân với $\dfrac{1}{n}$. Để chia một số tự nhiên cho một phân số khác không, em nhân với phân số đảo ngược của số chia.
+- Em có thể nhân thương với số chia để kiểm tra phép chia.
 
 ## Luyện tập
 
@@ -197,7 +197,7 @@ Tính $\dfrac{3}{4}\times\dfrac{2}{5}$.
 **Kiến thức:** nhân tử số với tử số, mẫu số với mẫu số.
 
 **Gợi ý các bước:**
-1. Nhân hai tử số, nhân hai mẫu số.
+1. Tích của hai tử số là bao nhiêu? Còn tích của hai mẫu số?
 2. Rút gọn kết quả.
 
 ::solution
@@ -221,7 +221,7 @@ Tính $\dfrac{5}{12}\times3$.
 **Kiến thức:** $\dfrac{a}{b}\times n=\dfrac{a\times n}{b}$.
 
 **Gợi ý các bước:**
-1. Nhân tử số với $3$, giữ nguyên mẫu số.
+1. Khi nhân tử số với $3$, em có cần đổi mẫu số không?
 2. Rút gọn kết quả.
 
 ::solution
@@ -295,7 +295,7 @@ b) $5:\dfrac{5}{6}$
 **Kiến thức:** số tự nhiên $5$ có thể coi là $\dfrac{5}{1}$.
 
 **Gợi ý các bước:**
-1. Viết phép nhân với phân số đảo ngược của số chia.
+1. Em cần đảo ngược phân số nào để chuyển phép chia thành phép nhân?
 2. Rút gọn kết quả.
 
 ::solution
@@ -318,7 +318,7 @@ Giả sử mỗi chiếc nơ cần $\dfrac{2}{5}$ m ruy-băng. Hỏi làm $6$ ch
 **Kiến thức:** số mét cần dùng bằng số mét cho mỗi chiếc nhân số chiếc.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em cần lấy độ dài ruy-băng làm một chiếc nơ bao nhiêu lần?
 2. Nhân $\dfrac{2}{5}$ với $6$ và ghi đơn vị mét.
 
 ::solution
@@ -339,7 +339,7 @@ Một tấm kính hình chữ nhật có chiều dài $\dfrac{3}{4}$ m và chi�
 **Kiến thức:** diện tích hình chữ nhật bằng chiều dài nhân chiều rộng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Biết chiều dài và chiều rộng, em tính diện tích tấm kính thế nào?
 2. Nhân hai phân số, rút gọn, ghi đơn vị mét vuông.
 
 ::solution
@@ -360,7 +360,7 @@ Giả sử $\dfrac{5}{6}$ kg gạo được chia đều vào $5$ túi nhỏ. H�
 **Kiến thức:** chia cho $5$ là nhân với $\dfrac{1}{5}$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em chia đều số gạo cho mấy túi?
 2. Tính $\dfrac{5}{6}:5$ rồi rút gọn.
 
 ::solution
@@ -407,7 +407,7 @@ Một hình chữ nhật có diện tích $\dfrac{3}{5}\ \text{m}^2$ và chiều
 **Kiến thức:** diện tích $=$ chiều dài $\times$ chiều rộng, nên chiều dài $=$ diện tích $:$ chiều rộng.
 
 **Gợi ý các bước:**
-1. Viết phép chia cần làm.
+1. Biết diện tích và chiều rộng, em tìm chiều dài bằng phép chia nào?
 2. Nhân với phân số đảo ngược, rồi thử lại.
 
 ::solution

@@ -11,19 +11,19 @@ minutes: 20
 - Check the result and solve problems of these types: "twice as many", finding one unit first, perimeter and sharing equally.
 :::
 
-Lan's mother (made-up numbers) buys $3$ boxes of cakes at $28\,000$ dong a box and $1$ bottle of water for $12\,000$ dong. She gives the shop assistant $150\,000$ dong. How much change does the shop assistant give her?
+Imagine Lan’s mother buys $3$ boxes of cakes at $28\,000$ dong each and $1$ bottle of water for $12\,000$ dong. She hands the shop assistant $150\,000$ dong. How much change would you give her?
 
-This problem cannot be solved with one calculation. You need to do three steps in turn, and each step gives a new number that is used in the next step.
+You know how much money she handed over. What else do you need to know to give her the right change? Work backwards from the question to plan the three steps.
 
 ## Solving three-step word problems
 
 ### Let's explore
 
-Work backwards from the question:
+Start with the change and work out which amounts you still need.
 
 - To find the change, you need to know how much she has to pay.
 - To find how much she has to pay, you need the cost of the cakes and the cost of the water. The water costs $12\,000$ dong, but the cost of the cakes is not yet known.
-- So the first step is to find the cost of the cakes.
+- So start with the cost of the cakes. Which operation will you use?
 
 Now do the three steps:
 
@@ -45,7 +45,7 @@ To solve a three-step word problem, do the following:
 4. Write the answer and check the result.
 :::
 
-Why work backwards from the question? Because the question tells you the final number you need. From there you see which numbers you need, which are given and which must be found first. The numbers to be found first are the first steps.
+Why start with the last question? It tells you what you need to find. Look for the amounts you already know, then ask yourself what else you need. Keep working backwards until you reach a calculation you can do with the numbers given.
 
 We start with a problem that has multiplication, addition and subtraction.
 
@@ -61,7 +61,7 @@ $$100\,000-95\,000=5\,000\ \text{(dong)}.$$
 **Answer.** $5\,000$ dong.
 :::
 
-The next problem is of the "find one first" type: find the price of one, then multiply.
+If you know the price of one item, you can find the cost of several. How can you find that first price?
 
 :::example Finding one unit first
 $5$ exercise books cost $40\,000$ dong. How much do $8$ of these exercise books and $1$ pen at $6\,000$ dong cost?
@@ -75,7 +75,7 @@ $$64\,000+6\,000=70\,000\ \text{(dong)}.$$
 **Answer.** $70\,000$ dong.
 :::
 
-The next problem has the words "twice as many", which means multiply by $2$.
+When you see “twice as many”, which number should you multiply by $2$?
 
 :::example Selling rice
 A shop (made-up numbers) has $600$ kg of rice. In the morning it sells $125$ kg of rice, and in the afternoon it sells twice as much as in the morning. How many kilograms of rice does the shop have left?
@@ -127,7 +127,7 @@ Answer: $2\,700\,000$ dong.
 **Look back.** Check: $36+18=54$ and $54\times2=108$. Correct. Also, $108\,\text{m}$ of fence at $25\,000$ dong a metre must cost more than $100\times25\,000=2\,500\,000$ dong. This agrees with the result $2\,700\,000$ dong.
 :::
 
-**Connection.** You have used the operations and the perimeter formula from earlier lessons. A three-step problem is just three one-step problems joined together, and the answer to one step is given information for the next.
+**Connection.** You already know the operations and the perimeter formula. Try breaking a three-step problem into smaller questions. An answer you find along the way helps you tackle the next question.
 
 :::warning Mistakes to watch out for
 - **Missing a step.** **Incorrect** in Lan's mother's problem, the change is $150\,000-84\,000=66\,000$ dong. **Why?** The cost of the bottle of water, $12\,000$ dong, was forgotten. **Correction** $150\,000-96\,000=54\,000$ dong.
@@ -151,14 +151,14 @@ Answer: $2\,700\,000$ dong.
 
 ## Summary
 
-- A three-step problem needs three calculations in a chain; the result of one step is used in the next.
-- Work backwards from the question: "To find ..., I need to know ..." to find the steps.
+- In a three-step problem, look for where you will use the result of each calculation.
+- Start with the final question. Ask yourself “What do I need to know first?” until you reach the facts you were given.
 - Each step in the solution has an explanatory sentence, a calculation and a unit; end with the answer.
 - "Twice as many" means multiply by $2$. For the "one unit first" type: find the price of one, then multiply.
 
 ## Practice
 
-**A question to start with.** Which day’s output does the question give directly?
+**A question to start with.** Which day’s shirt count do you know? Which day’s count can you find from it?
 
 :::exercise
 A workshop (made-up numbers) makes $1\,250$ shirts on the first day, twice as many on the second day as on the first day, and $300$ fewer on the third day than on the second day. How many shirts does the workshop make in the three days altogether?
@@ -168,7 +168,7 @@ A workshop (made-up numbers) makes $1\,250$ shirts on the first day, twice as ma
 
 **Steps:**
 1. What do we know? What is asked?
-2. Find the shirts made on the second day, then on the third day.
+2. The workshop made twice as many shirts on the second day as on the first. Which day is the third day compared with?
 3. Add the shirts made on all three days.
 
 ::solution
@@ -196,7 +196,7 @@ Mai has $200\,000$ dong. She buys $3$ story books at $35\,000$ dong each and $1$
 
 **Steps:**
 1. Find the cost of the $3$ story books.
-2. Find the total money she spent.
+2. What else did Mai buy besides the books? Add the two costs.
 3. Find the money left.
 
 ::solution
@@ -223,7 +223,7 @@ $6$ boxes of pencils cost $90\,000$ dong. How much do $9$ of these boxes of penc
 **What you need:** find one unit first: find the price of one box of pencils.
 
 **Steps:**
-1. Find the price of one box of pencils.
+1. What should you divide the total price by to find the cost of one box of pencils?
 2. Find the cost of $9$ boxes.
 3. Add the price of the bag.
 
@@ -253,7 +253,7 @@ A garden (made-up numbers) is a rectangle with width $25$ m, and its length is $
 **Steps:**
 1. Find the length.
 2. Find the perimeter.
-3. Find the cost of the fence.
+3. Each metre of fencing costs the same. How can you use the perimeter to find the total cost?
 
 ::solution
 Solution
@@ -279,7 +279,7 @@ A store has $1\,500$ kg of rice, shared equally into $6$ sacks. A lorry takes aw
 **What you need:** first find the rice in each sack.
 
 **Steps:**
-1. Find the rice in one sack.
+1. Each sack holds the same amount. How many kilograms of rice are in one sack?
 2. Find the rice the lorry takes away.
 3. Find the rice left.
 
@@ -309,7 +309,7 @@ A piece of cloth is $48$ m long. $5$ outfits are cut from it, using $3$ m of clo
 **Steps:**
 1. Find the cloth used for the outfits.
 2. Find the cloth left.
-3. Divide the cloth left by $2$.
+3. Divide the remaining length in metres by $2$. If there is a remainder, is it enough for another scarf?
 
 ::solution
 Solution
@@ -336,7 +336,7 @@ A family buys $2$ adult tickets at $45\,000$ dong each and $3$ children's ticket
 **Steps:**
 1. Find the cost of the $2$ adult tickets.
 2. Find the cost of the $3$ children's tickets.
-3. Add the two amounts.
+3. Which two ticket costs do you add to find the total for the family?
 
 ::solution
 Solution
@@ -362,7 +362,7 @@ Remember the lesson on expressions with letters. An exercise book costs $7\,000$
 **What you need:** the cost of the books is $7\,000\times m$; the cost of the pens is $5\,000\times2$.
 
 **Steps:**
-1. Write the expression for the money.
+1. Write the cost of the exercise books and the cost of the pens separately, then add them. Which cost changes with the number of books?
 2. Substitute $m=6$ and work it out in the right order.
 
 ::solution
@@ -389,7 +389,7 @@ A shop has $125$ kg of sugar. It sells $40$ kg in the morning and $35$ kg in the
 
 **Steps:**
 1. In the afternoon the shop sells sugar: does the amount go up or down?
-2. Do the second step again correctly.
+2. Choose the operation for the second step again. Should the answer be smaller than the amount left after the morning sale?
 
 ::solution
 We check each step of Nam's solution.
@@ -421,7 +421,7 @@ A shop receives $4$ cartons of pens, with $12$ boxes in each carton and $10$ pen
 
 **Steps:**
 1. How many boxes of pens are there in $4$ cartons?
-2. How many pens are there in that many boxes?
+2. How many pens are in each box? Multiply that by the number of boxes you just found.
 3. Subtract the pens sold.
 
 ::solution

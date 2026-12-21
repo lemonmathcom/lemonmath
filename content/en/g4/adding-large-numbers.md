@@ -11,15 +11,15 @@ minutes: 20
 - Solve word problems with addition and subtraction, in one or two steps.
 :::
 
-A company (made-up numbers) earned $348\,650\,000$ dong in the first quarter and $275\,480\,000$ dong in the second quarter. How many dong did the company earn in the two quarters altogether?
+Imagine a company earns $348\,650\,000$ dong in the first quarter and $275\,480\,000$ dong in the second. How can you find its total earnings for both quarters?
 
-These numbers have nine digits, but the method is the same as for numbers with fewer digits: set them out with the places lined up and work from right to left. This lesson helps you add and subtract large numbers.
+Each number has nine digits. How would you line up the ones, the tens and the other places? You can use the same layout for both addition and subtraction.
 
 ## Adding numbers with many digits
 
 ### Let's explore
 
-Set out the sum with digits of the same place in the same column, then add from right to left:
+Line up digits with the same place value. Start at the far right and add one column at a time.
 
 $$\begin{array}{r} 348\,650\,000 \\ +\ 275\,480\,000 \\ \hline 624\,130\,000 \end{array}$$
 
@@ -77,7 +77,7 @@ To subtract numbers with many digits:
 3. Write the answer.
 :::
 
-Why regroup $1$? When we add $10$ units to the top number in one place, we have "borrowed" $1$ unit from the place on the left. To keep the difference the same, we pay it back by adding $1$ to the digit below in that column.
+Why carry $1$? Adding $10$ units to the top number in one column adds the same amount as $1$ unit in the next column to the left. To keep the difference unchanged, add $1$ to the bottom digit in that next column too.
 
 We start with a subtraction with regrouping.
 
@@ -161,11 +161,11 @@ Answer: $175\,870\,000$ dong.
 - To add or subtract numbers with many digits, set them out with digits of the same place **in the same column**, then work from right to left.
 - Addition with regrouping: if a column makes $10$ or more, write the ones digit of the total and regroup $1$ into the column on the left.
 - Subtraction with regrouping: if the digit on top is smaller, add $10$ to it, subtract, write the result and add $1$ to the digit below in the column on the left.
-- Check with the inverse operation: if $a+b=c$ then $c-b=a$. Estimate by rounding to check the result.
+- Check by reversing the operation. If $a+b=c$, then $c-b=a$. You can also round to estimate the result.
 
 ## Practice
 
-**A question to start with.** Which column helps you check that the numbers line up?
+**A question to start with.** Are the two ones digits directly above one another?
 
 :::exercise
 Set out in columns and work out: $524\,163+365\,214$.
@@ -175,7 +175,7 @@ Set out in columns and work out: $524\,163+365\,214$.
 
 **Steps:**
 1. Write $365\,214$ under $524\,163$, with the places lined up.
-2. Add column by column, starting with the ones.
+2. Start with the ones. Do you need to regroup anywhere?
 
 ::solution
 Set the numbers out so that digits of the same place line up, then add from right to left:
@@ -200,7 +200,7 @@ Set out in columns and work out: $387\,659+549\,874$.
 
 **Steps:**
 1. Set out the sum with the places lined up.
-2. Add column by column, regrouping when needed.
+2. Which columns need you to carry to the left?
 
 ::solution
 Set the numbers out so that digits of the same place line up, then add from right to left:
@@ -233,7 +233,7 @@ Set out in columns and work out: $976\,842-413\,521$.
 
 **Steps:**
 1. Write $413\,521$ under $976\,842$, with the places lined up.
-2. Subtract column by column, starting with the ones.
+2. Start with the ones and subtract the bottom digit from the top digit.
 
 ::solution
 Set the numbers out so that digits of the same place line up, then subtract from right to left:
@@ -258,7 +258,7 @@ Set out in columns and work out: $800\,000-345\,678$.
 
 **Steps:**
 1. Set out the subtraction with the places lined up.
-2. In each column, add the regrouped $1$ to the digit below before you subtract.
+2. If you carried from the previous column, add $1$ to the bottom digit before subtracting.
 
 ::solution
 Set the numbers out so that digits of the same place line up, then subtract from right to left:
@@ -291,7 +291,7 @@ Find $x$: $x+245\,780=1\,000\,000$.
 
 **Steps:**
 1. Write $x=1\,000\,000-245\,780$.
-2. Set out the subtraction and work it out, then check.
+2. Find the difference, then check it by adding.
 
 ::solution
 In the addition $x+245\,780=1\,000\,000$, $x$ is the unknown addend. To find an unknown addend, we subtract the known addend from the sum:
@@ -311,7 +311,7 @@ Two districts (made-up numbers) have $156\,480$ people and $238\,765$ people. Ho
 **What you need:** "in the two districts altogether" means putting together: use addition.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How can you combine both populations?
 2. How do we solve it? Set out the sum and add.
 3. Check: the sum must be greater than each addend.
 
@@ -333,7 +333,7 @@ A store (made-up numbers) has $650\,000$ kg of rice. The store sends out $275\,3
 **What you need:** the rice left equals the starting rice minus the rice sent out.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How much rice left the warehouse?
 2. Set out the subtraction and subtract.
 3. Check with addition.
 
@@ -356,7 +356,7 @@ Remember the lesson on rounding numbers. Work out $468\,957+376\,849$, then roun
 
 **Steps:**
 1. Work out the sum $468\,957+376\,849$.
-2. Look at the ten-thousands digit and round.
+2. Look at the ten-thousands digit of the sum before rounding.
 
 ::solution
 First we work out the sum:
@@ -378,7 +378,7 @@ Nam works out $500\,000-237\,469=363\,531$. Use addition to check Nam's answer. 
 **What you need:** if $a-b=c$ then $c+b=a$.
 
 **Steps:**
-1. Work out $363\,531+237\,469$.
+1. Check by adding $363\,531+237\,469$.
 2. If the sum is not $500\,000$, work out $500\,000-237\,469$ again.
 
 ::solution
@@ -404,7 +404,7 @@ Find the difference between the largest and the smallest six-digit number whose 
 **What you need:** the largest number arranges the digits from largest to smallest; the smallest has the smallest digit in the hundred-thousands place that is not $0$.
 
 **Steps:**
-1. Write the largest and the smallest number.
+1. Use distinct digits. Can the first digit be zero?
 2. Set out the subtraction and work it out.
 
 ::solution

@@ -10,17 +10,17 @@ minutes: 15
 - Giải bài toán tìm số đơn vị khi biết số tiền hoặc số lượng.
 :::
 
-Mẹ mua $4$ quyển vở hết $24\,000$ đồng. Nếu mẹ mua $7$ quyển vở cùng loại thì hết bao nhiêu tiền? Khi đi mua đồ, em hay gặp chuyện này: biết giá của vài món, mà lại cần biết giá của số món khác.
+Mẹ mua $4$ quyển vở hết $24\,000$ đồng. Nếu mẹ mua $7$ quyển vở cùng loại thì phải trả bao nhiêu tiền? Khi đi mua đồ, em cũng có thể gặp tình huống này. Em biết giá của vài món và muốn mua thêm vài món cùng loại.
 
-Em chưa biết giá tiền của $7$ quyển ngay được. Nhưng nếu biết giá của một quyển thì bài toán dễ hơn nhiều. Vậy việc đầu tiên là tìm giá của một quyển. Với mọi bài toán kiểu này, ta đều bắt đầu như thế.
+Tính ngay giá của $7$ quyển có vẻ hơi khó. Nhưng nếu biết một quyển giá bao nhiêu, em sẽ làm thế nào? Ta thử tìm giá một quyển trước nhé.
 
 ## Cùng khám phá
 
-Ta làm từng bước nhỏ, em thử nghĩ trước nhé.
+Trước khi xem bảng, em thử nhẩm từng bước nhé.
 
-- Bước 1: $4$ quyển hết $24\,000$ đồng. Nếu chia đều số tiền ấy cho các quyển, một quyển có giá bao nhiêu?
+- Bước 1: $4$ quyển vở hết $24\,000$ đồng. Chia đều số tiền ấy cho từng quyển, em tính được giá một quyển là bao nhiêu?
 
-Bảng dưới đây ghi lại từng bước.
+Em đối chiếu cách nhẩm với bảng dưới đây.
 
 | Số quyển | Số tiền |
 |---|---|
@@ -28,11 +28,11 @@ Bảng dưới đây ghi lại từng bước.
 | $1$ | $24\,000:4=6\,000$ đồng |
 | $7$ | $6\,000\times7=42\,000$ đồng |
 
-- Bước 2: biết một quyển giá $6\,000$ đồng, vậy $7$ quyển giá gấp $7$ lần số đó.
+- Bước 2: Một quyển vở giá $6\,000$ đồng. Vậy $7$ quyển vở giá gấp $7$ lần một quyển.
 
-Các quyển giá bằng nhau, nên thêm một quyển là thêm một lần giá ấy.
+Vì các quyển vở đồng giá nên cứ mua thêm một quyển, mẹ lại trả thêm đúng giá một quyển.
 
-Vậy mua $7$ quyển hết $42\,000$ đồng. Cách làm này gọi là **rút về đơn vị**: ta rút về giá của một quyển trước, rồi từ đó đi đến điều đề hỏi.
+Vậy mẹ mua $7$ quyển vở hết $42\,000$ đồng. Cách làm này gọi là **rút về đơn vị**. Ta tìm giá một quyển trước, rồi dùng giá đó để tính số tiền mẹ cần trả.
 
 :::theorem Rút về đơn vị
 Biết giá trị của nhiều đơn vị, muốn tìm giá trị của số đơn vị khác:
@@ -40,11 +40,11 @@ Biết giá trị của nhiều đơn vị, muốn tìm giá trị của số đ
 2. Tìm giá trị cần hỏi: lấy giá trị của một đơn vị nhân với số đơn vị cần hỏi.
 :::
 
-Vì sao làm vậy được? Vì quyển vở nào cũng có giá bằng nhau. Nên $7$ quyển có giá gấp $7$ lần một quyển. Nếu mỗi quyển một giá thì cách này không dùng được, nên em nhớ đọc kĩ những chữ như "cùng loại" hay "như nhau" trong đề.
+Điều gì giúp em biết $7$ quyển vở có giá gấp $7$ lần một quyển? Đó là vì các quyển vở đều có cùng giá. Nếu mỗi quyển một giá, em có thể làm như trên được không? Khi đọc đề, em nhớ để ý những từ như "cùng loại" hay "như nhau" nhé.
 
 ## Ví dụ
 
-Ta bắt đầu với một bài toán về số lượng: số kẹo trong các gói.
+Với các gói kẹo như nhau, em sẽ tìm số kẹo trong mấy gói trước?
 
 :::example Gói kẹo
 Có $6$ gói kẹo như nhau chứa $48$ viên kẹo. Hỏi $9$ gói kẹo như thế chứa bao nhiêu viên kẹo?
@@ -57,7 +57,7 @@ Vậy $9$ gói kẹo chứa $72$ viên kẹo.
 
 :::
 
-Bài toán chuyển động cũng giải đúng theo cách ấy, chỉ khác là "một đơn vị" bây giờ là một giờ.
+Khi tính quãng đường đi xe đạp, em cũng làm như vậy. Lần này, một đơn vị là một giờ.
 
 :::example Đi xe đạp
 Một bạn đi xe đạp đều, $4$ giờ đi được $36$ km. Hỏi $7$ giờ bạn đó đi được bao nhiêu ki-lô-mét?
@@ -67,7 +67,7 @@ $$36:4=9\ \text{(km)},\qquad 9\times7=63\ \text{(km)}.$$
 Vậy $7$ giờ bạn đó đi được $63$ km.
 :::
 
-Bây giờ em làm bài toán với số tiền lớn hơn. Các bước vẫn y như trước.
+Giá gạo tính bằng những số lớn hơn, nhưng các bước vẫn như trước.
 
 :::example Mua gạo
 Mua $5$ kg gạo hết $75\,000$ đồng. Hỏi mua $8$ kg gạo như thế hết bao nhiêu tiền?
@@ -77,7 +77,7 @@ $$75\,000:5=15\,000\ \text{(đồng)},\qquad 15\,000\times8=120\,000\ \text{(đ�
 Vậy mua $8$ kg gạo hết $120\,000$ đồng.
 :::
 
-Có một loại bài khác: biết số tiền, hỏi mua được bao nhiêu. Bước đầu vẫn là tìm giá của một đơn vị. Còn bước 2 lúc này là phép chia, vì ta hỏi số tiền đang có chứa được mấy lần giá một quả.
+Nếu đã biết số tiền và muốn biết mua được bao nhiêu quả cam thì sao? Em vẫn tìm giá một quả trước. Ở bước 2, em chia số tiền đang có cho giá một quả để biết mình mua được bao nhiêu quả.
 
 :::example Mua cam
 Mua $12$ quả cam hết $60\,000$ đồng. Với $45\,000$ đồng thì mua được bao nhiêu quả cam như thế?
@@ -111,13 +111,13 @@ Chỗ này nhiều bạn hay nhầm, nhất là lúc vội. Em đọc lại đ�
 
 ## Tóm tắt
 
-- Rút về đơn vị gồm hai bước: tìm giá trị một đơn vị (chia), rồi tìm giá trị cần hỏi.
-- Hỏi giá trị của số đơn vị khác: bước hai là nhân.
-- Hỏi số đơn vị khi biết số tiền: bước hai là chia.
+- Khi rút về đơn vị, em chia để tìm giá trị một đơn vị, rồi dùng kết quả đó để trả lời câu hỏi.
+- Muốn tìm giá trị của nhiều đơn vị, em nhân ở bước hai.
+- Muốn biết một lượng cho trước gồm bao nhiêu đơn vị, em làm phép chia ở bước hai.
 - Ví dụ: $24\,000:4=6\,000$, rồi $6\,000\times7=42\,000$.
 - Nhớ viết đơn vị trong từng phép tính và đáp số.
 
-Quay lại bài toán của mẹ: muốn biết giá của nhiều quyển, ta tìm giá của một quyển trước. Đó là điều em cần nhớ, vì em sẽ gặp lại nó trong rất nhiều bài toán khác. Em làm các bài luyện tập để quen tay nhé.
+Quay lại chuyện mẹ mua vở, nếu chỉ biết số tiền mẹ mang theo và giá một quyển, em sẽ dùng phép tính nào để tìm số vở mẹ mua được? Em hãy thử phân biệt hai dạng câu hỏi khi làm bài nhé.
 
 ## Luyện tập
 
@@ -130,7 +130,7 @@ Mua $3$ quyển vở hết $18\,000$ đồng. Hỏi một quyển vở giá bao 
 **Kiến thức:** giá một đơn vị bằng tổng tiền chia cho số đơn vị.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Số tiền đã cho ứng với mấy quyển vở?
 2. Chia $18\,000$ cho $3$.
 
 ::solution
@@ -153,7 +153,7 @@ $4$ can dầu như nhau chứa $28$ lít. Hỏi $6$ can dầu như thế chứa 
 **Kiến thức:** rút về một can, rồi nhân.
 
 **Gợi ý các bước:**
-1. Tìm số lít dầu trong một can.
+1. Mỗi can chứa bao nhiêu lít dầu?
 2. Nhân với $6$.
 
 ::solution
@@ -177,7 +177,7 @@ Em hãy nhớ lại bài trước: tìm số trung bình cộng của $12$, $18$
 **Kiến thức:** trung bình cộng bằng tổng chia cho số các số hạng; sau đó nhân với số ngày.
 
 **Gợi ý các bước:**
-1. Tính trung bình cộng của ba số.
+1. Trung bình mỗi ngày bạn ấy đọc bao nhiêu trang?
 2. Nhân với $4$.
 
 ::solution
@@ -198,7 +198,7 @@ Vậy trong $4$ ngày bạn đó đọc được $60$ trang.
 Một công nhân làm $5$ ngày được $40$ sản phẩm. Hỏi làm $9$ ngày như thế thì được bao nhiêu sản phẩm?
 
 ::hint
-**Kiến thức:** tìm số sản phẩm làm trong một ngày.
+**Kiến thức:** mỗi ngày người công nhân làm được số sản phẩm như nhau.
 
 **Gợi ý các bước:**
 1. Chia $40$ cho $5$.
@@ -225,7 +225,7 @@ Mua $6$ kg đường hết $90\,000$ đồng. Hỏi mua $4$ kg đường hết b
 **Kiến thức:** biết giá một đơn vị thì tìm giá nhiều đơn vị bằng phép nhân.
 
 **Gợi ý các bước:**
-1. Tính giá $1$ kg đường.
+1. Mua $1$ kg đường hết bao nhiêu tiền?
 2. Nhân với $4$.
 
 ::solution
@@ -251,7 +251,7 @@ Lan giải: "$8$ cái bút giá $32\,000$ đồng. $5$ cái bút giá $32\,000\t
 **Kiến thức:** $32\,000$ đồng là giá của $8$ cái bút, không phải một cái.
 
 **Gợi ý các bước:**
-1. Tìm giá một cái bút.
+1. Lan đã tính giá một cái bút chưa?
 2. Nhân với $5$.
 
 ::solution
@@ -277,7 +277,7 @@ b) $8$ phút vòi chảy được bao nhiêu lít?
 c) Cần bao nhiêu phút để chảy đầy bể $150$ lít?
 
 ::hint
-**Kiến thức:** rút về một phút. Câu c) bước hai là chia.
+**Kiến thức:** tìm số lít nước chảy trong một phút. Ở câu c), em dùng phép chia.
 
 **Gợi ý các bước:**
 1. Chia $45$ cho $3$.
@@ -310,7 +310,7 @@ Mua $6$ hộp bánh như nhau hết $90\,000$ đồng. Mai có $130\,000$ đồn
 **Gợi ý các bước:**
 1. Tính giá một hộp bánh.
 2. Thử nhân giá một hộp với $8$, $9$ để xem đủ tiền không.
-3. Tính số tiền thừa.
+3. Trả tiền bánh xong, Mai còn bao nhiêu tiền?
 
 ::solution
 Bài giải

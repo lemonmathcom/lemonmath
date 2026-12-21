@@ -11,16 +11,16 @@ minutes: 20
 - Ước lượng để kiểm tra kết quả và giải bài toán có lời văn.
 :::
 
-Một xưởng bánh mỗi ngày làm được $235$ chiếc bánh. Xưởng làm việc liên tục $24$ ngày với số bánh mỗi ngày như vậy.
+Mỗi ngày, một xưởng bánh làm được $235$ chiếc bánh. Suốt $24$ ngày liền, ngày nào xưởng cũng làm được ngần ấy bánh.
 
-Trong $24$ ngày, xưởng làm được tất cả bao nhiêu chiếc bánh? Phép tính $235\times24$ khó nhẩm hơn nhiều so với nhân với số có một chữ số. Bài này dạy em chia nhỏ phép nhân để làm cho dễ.
+Trong $24$ ngày ấy, xưởng làm được tất cả bao nhiêu chiếc bánh? Nếu thấy $235\times24$ khó nhẩm, em thử tách thừa số thứ hai thành số chục và số đơn vị rồi nhân từng phần nhé.
 
 ## Cùng khám phá
 
-Em tách $24=20+4$ rồi dùng tính chất phân phối:
+Em tách $24=20+4$ rồi dùng tính chất phân phối đã học.
 $$\begin{aligned} 235\times24 &= 235\times(20+4) \\ &= 235\times20+235\times4 \\ &= 4\,700+940 \\ &= 5\,640. \end{aligned}$$
 
-Em để ý: $235\times4=940$ là tích với chữ số hàng đơn vị của $24$, còn $235\times20=4\,700$ là tích với chữ số hàng chục. Khi đặt tính, em viết hai tích này lần lượt thành hai dòng rồi cộng lại:
+Em nhìn lại hai tích vừa tính. Tích $235\times4=940$ ứng với hàng đơn vị của $24$, còn $235\times20=4\,700$ ứng với hàng chục. Khi đặt tính, em viết mỗi tích trên một dòng rồi cộng lại.
 
 $$\begin{array}{r} 235 \\ \times\ 24 \\ \hline 940 \\ 470\phantom{0} \\ \hline 5640 \end{array}$$
 
@@ -44,7 +44,7 @@ Vì sao viết lùi sang trái một cột? Chữ số hàng chục của $24$ l
 
 ## Ví dụ
 
-Bắt đầu với hai thừa số bé.
+Em thử nhân hai thừa số nhỏ trước nhé.
 
 :::example Nhân hai số có hai chữ số
 Đặt tính rồi tính $34\times12$.
@@ -68,7 +68,7 @@ Tích riêng thứ nhất: $56\times3=168$. Tích riêng thứ hai: $56\times2=1
 Vậy $56\times23=1\,288$.
 :::
 
-Tiếp theo là số bị nhân có ba chữ số.
+Nếu thừa số thứ nhất có ba chữ số, cách nhân có thay đổi không?
 
 :::example Nhân số có ba chữ số
 Đặt tính rồi tính $145\times36$.
@@ -96,7 +96,7 @@ Tích riêng thứ nhất: $1\,206\times5=6\,030$. Tích riêng thứ hai: $1\,2
 Vậy $214\times30=6\,420$ và $1\,206\times45=54\,270$.
 :::
 
-Bây giờ em quay lại xưởng bánh.
+Em thử áp dụng cách đặt tính này vào bài toán xưởng bánh nhé.
 
 :::example Xưởng bánh
 Một xưởng bánh mỗi ngày làm được $235$ chiếc bánh. Hỏi trong $24$ ngày xưởng làm được bao nhiêu chiếc bánh?
@@ -148,13 +148,13 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(đồng)}.$$
 ## Tóm tắt
 
 - Nhân với số có hai chữ số: nhân với chữ số hàng đơn vị được tích riêng thứ nhất, nhân với chữ số hàng chục được tích riêng thứ hai (viết lùi một cột), rồi cộng.
-- Tích riêng thứ hai lùi một cột vì nó là tích với số chục: $235\times20=4\,700$.
+- Em viết tích riêng thứ hai lùi sang trái một cột vì đang nhân với số chục, chẳng hạn $235\times20=4\,700$.
 - Nhân với số tròn chục như $30$: nhân với $3$ rồi nhân với $10$.
-- Ước lượng bằng cách làm tròn để kiểm tra kết quả có hợp lí không.
+- Em thử làm tròn các thừa số rồi nhân nhẩm. Kết quả ước lượng có gần với kết quả em tính không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chữ số hai trong thừa số thứ hai có giá trị bao nhiêu?
+**Gợi ý cho bài đầu.** Chữ số hai ở hàng nào trong thừa số thứ hai? Nó chỉ mấy chục?
 
 :::exercise
 Đặt tính rồi tính: $43\times21$.
@@ -164,7 +164,7 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(đồng)}.$$
 
 **Gợi ý các bước:**
 1. Nhân $43$ với $1$.
-2. Nhân $43$ với $2$ (chục), viết lùi một cột rồi cộng.
+2. Nhân $43$ với $2$ chục. Viết tích riêng lùi sang trái một cột rồi cộng hai dòng.
 
 ::solution
 Đặt tính rồi nhân $43$ lần lượt với chữ số hàng đơn vị và chữ số hàng chục của $21$.
@@ -191,7 +191,7 @@ Vậy $43\times21=903$.
 **Kiến thức:** nhân với chữ số $4$ trước, rồi nhân với chữ số $3$ (chục).
 
 **Gợi ý các bước:**
-1. $78\times4=?$ (có nhớ).
+1. $78\times4=?$ Em nhớ bao nhiêu sang hàng chục?
 2. $78\times3=?$, viết lùi một cột rồi cộng.
 
 ::solution
@@ -220,7 +220,7 @@ Vậy $78\times34=2\,652$.
 
 **Gợi ý các bước:**
 1. $256\times8=?$
-2. $256\times1=?$, viết lùi một cột rồi cộng.
+2. $256\times1=?$ Em viết kết quả bắt đầu từ cột chục rồi cộng hai tích riêng.
 
 ::solution
 Đặt tính rồi nhân $256$ lần lượt với chữ số hàng đơn vị và chữ số hàng chục của $18$.
@@ -248,7 +248,7 @@ Vậy $256\times18=4\,608$.
 
 **Gợi ý các bước:**
 1. $1\,305\times3=?$
-2. $1\,305\times2=?$, viết lùi một cột rồi cộng.
+2. $1\,305\times2=?$ Khi viết tích riêng này, em lùi sang trái một cột rồi cộng.
 
 ::solution
 Đặt tính rồi nhân $1\,305$ lần lượt với chữ số hàng đơn vị và chữ số hàng chục của $23$.
@@ -275,7 +275,7 @@ Mỗi ngày một cửa hàng bán được $125$ ổ bánh mì. Hỏi trong $30
 **Kiến thức:** nhân với $30$: nhân với $3$ rồi nhân với $10$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Số ngày bán bánh gồm mấy chục?
 2. Tính $125\times3$, rồi viết thêm một chữ số 0.
 
 ::solution
@@ -298,7 +298,7 @@ Giả sử một chiếc áo giá $85\,000$ đồng. Hỏi mua $12$ chiếc áo 
 **Kiến thức:** $85\,000=85\times1\,000$.
 
 **Gợi ý các bước:**
-1. Tính $85\times12$.
+1. Tính $85\times12$ theo đơn vị nghìn đồng.
 2. Nhân kết quả với $1\,000$.
 
 ::solution
@@ -323,7 +323,7 @@ Em hãy nhớ lại bài tính chất phân phối. Tính bằng cách thuận t
 **Kiến thức:** $a\times b+a\times c=a\times(b+c)$.
 
 **Gợi ý các bước:**
-1. Thừa số chung của hai tích là số nào?
+1. Thừa số nào có mặt trong cả hai tích?
 2. $25+75=?$
 
 ::solution
@@ -344,7 +344,7 @@ Một mảnh đất hình chữ nhật có chiều dài $124$ m và chiều rộ
 **Kiến thức:** diện tích hình chữ nhật $=$ chiều dài $\times$ chiều rộng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em cần biết hai kích thước nào để tính diện tích?
 2. Tính $124\times35$, nhớ ghi đơn vị mét vuông.
 
 ::solution
@@ -372,7 +372,7 @@ Vậy diện tích mảnh đất là $4\,340\ \text{m}^2$.
 
 **Gợi ý các bước:**
 1. Ước lượng: $200\times50=?$
-2. Đặt tính $198\times52$ rồi so sánh.
+2. Đặt tính $198\times52$ rồi so với kết quả ước lượng.
 
 ::solution
 Ước lượng: làm tròn $198$ thành $200$ và $52$ thành $50$, ta được
@@ -398,7 +398,7 @@ Khi đặt tính nhân một số với $23$, bạn Hoa viết tích riêng th�
 **Kiến thức:** nếu không lùi cột thì bạn Hoa đã cộng số đó nhân $3$ với số đó nhân $2$.
 
 **Gợi ý các bước:**
-1. Gọi số cần tìm là $a$. Kết quả sai bằng bao nhiêu lần $a$?
+1. Gọi số cần tìm là $a$. Khi hai tích riêng viết thẳng cột, Hoa đã cộng bao nhiêu lần $a$?
 2. Tìm $a$, rồi tính lại $a\times23$.
 
 ::solution

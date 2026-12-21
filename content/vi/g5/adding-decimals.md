@@ -13,11 +13,11 @@ minutes: 15
 
 Mẹ mua $2{,}4$ kg cam và $1{,}35$ kg xoài. Hỏi mẹ mua tất cả bao nhiêu ki-lô-gam hoa quả?
 
-Nhìn hai khối lượng của mẹ, em thấy một số có một chữ số sau dấu phẩy, số kia có hai chữ số. Hai số lệch nhau như vậy nên khó cộng nhẩm, và dễ nhầm. Có một cách đặt tính giúp em cộng đúng mà không phải đoán. Ta cùng tìm cách đó, để biết mẹ mua tất cả bao nhiêu ki-lô-gam hoa quả.
+Em nhìn kĩ hai số đo nhé. Một số có một chữ số sau dấu phẩy, số kia lại có hai. Nếu viết các chữ số cuối thẳng cột, liệu em có cộng đúng các chữ số cùng hàng không? Hãy thử tìm cách đặt tính để biết mẹ mua tất cả bao nhiêu ki-lô-gam hoa quả.
 
 ## Cùng khám phá
 
-Trước hết, em thử đổi cả hai khối lượng sang gam, vì khi đó chỉ còn số tự nhiên để cộng. Ta nhớ rằng $1\ \text{kg}=1000\ \text{g}$.
+Trước hết, em thử đổi cả hai khối lượng sang gam để cộng như với số tự nhiên. Em còn nhớ $1\ \text{kg}=1000\ \text{g}$ chứ?
 
 - $2{,}4\ \text{kg}=2400\ \text{g}$, vì $0{,}4\ \text{kg}=400\ \text{g}$.
 - $1{,}35\ \text{kg}=1350\ \text{g}$, vì $0{,}35\ \text{kg}=350\ \text{g}$.
@@ -124,7 +124,7 @@ Vậy cả hai ngày cửa hàng bán được $84{,}35$ kg gạo.
 
 ## Tóm tắt
 
-- Muốn cộng hai số thập phân, em đặt tính cho **dấu phẩy thẳng dấu phẩy**, cộng như số tự nhiên, rồi viết dấu phẩy ở tổng thẳng cột.
+- Em đặt tính sao cho **dấu phẩy thẳng dấu phẩy**, cộng như với số tự nhiên rồi viết dấu phẩy ở tổng thẳng cột với hai dấu phẩy trên.
 - Hai số có số chữ số ở phần thập phân khác nhau: viết thêm chữ số $0$ vào cuối phần thập phân. Ví dụ $3{,}7=3{,}70$ và $27=27{,}00$.
 - Tính chất giao hoán $a+b=b+a$ và tính chất kết hợp $(a+b)+c=a+(b+c)$ giúp em ghép các số cho tròn, ví dụ $3{,}6+6{,}4=10$.
 - Bài toán hỏi "tất cả", "cả hai" thường là phép cộng; nhớ ghi đơn vị trong đáp số.
@@ -167,7 +167,7 @@ Vậy $5{,}8+3{,}6=9{,}4$.
 **Kiến thức:** hai số đều có hai chữ số ở phần thập phân; cộng từ hàng phần trăm sang trái.
 
 **Gợi ý các bước:**
-1. Đặt tính thẳng dấu phẩy.
+1. Em đặt hai dấu phẩy thẳng cột.
 2. Cộng từng hàng, nhớ khi tổng từ $10$ trở lên.
 
 ::solution
@@ -273,7 +273,7 @@ Mẹ may một cái áo cần $1{,}6$ m vải và một cái quần cần $1{,}2
 **Kiến thức:** "cả bộ" nghĩa là gộp lại: dùng phép cộng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Áo cần $1{,}6$ m, quần cần $1{,}25$ m. Đề hỏi gì? Cả bộ cần bao nhiêu mét vải.
+1. May áo cần $1{,}6$ m vải, may quần cần $1{,}25$ m. Muốn biết cả bộ cần bao nhiêu mét vải, em làm phép tính gì?
 2. Viết $1{,}6=1{,}60$, đặt tính rồi cộng.
 3. Thử lại: tổng phải lớn hơn mỗi số hạng.
 

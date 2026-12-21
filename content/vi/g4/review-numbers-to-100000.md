@@ -12,18 +12,18 @@ minutes: 15
 
 Thư viện trường em có $36\,407$ quyển sách. Em sẽ đọc số này thế nào? Chữ số $6$ trong số này có giá trị bao nhiêu? Thư viện của trường bên cạnh có $36\,470$ quyển. Hai số trông gần giống nhau, vậy trường nào có nhiều sách hơn?
 
-Em đã học các số này ở lớp $3$. Ta ôn lại cho chắc, vì các số lớn hơn sau này cũng được đọc, viết và so sánh theo đúng cách ấy.
+Em đã gặp những số này ở lớp $3$. Thử nhìn số sách của hai thư viện xem chúng bắt đầu khác nhau ở hàng nào. Cách so sánh ấy còn dùng được khi em gặp những số lớn hơn.
 
 ## Cùng khám phá
 
-Mỗi chữ số trong một số đứng ở một **hàng**, và hàng quyết định giá trị của chữ số đó. Với số $36\,407$, em đọc từ trái sang phải:
+Giá trị của mỗi chữ số phụ thuộc vào **hàng** mà nó đứng. Em thử dò từng chữ số của $36\,407$ từ trái sang phải trong bảng dưới đây.
 
 | Hàng | Chục nghìn | Nghìn | Trăm | Chục | Đơn vị |
 |---|---|---|---|---|---|
 | Chữ số | $3$ | $6$ | $4$ | $0$ | $7$ |
 | Giá trị | $30\,000$ | $6\,000$ | $400$ | $0$ | $7$ |
 
-Cộng các giá trị ở dòng cuối lại, ta được đúng số ban đầu:
+Em thử cộng các giá trị ở dòng cuối. Có ra đúng số sách ban đầu không?
 $$36\,407=30\,000+6\,000+400+0+7.$$
 
 Vậy chữ số $6$ đứng ở hàng nghìn, nên giá trị của nó là $6\,000$. Số này đọc là **ba mươi sáu nghìn bốn trăm linh bảy**. Hàng chục là chữ số $0$, nên giữa "bốn trăm" và "bảy" em thêm chữ "linh".
@@ -41,7 +41,7 @@ Vì sao chỉ cần so ở hàng đầu tiên khác nhau? Vì hàng cao có giá
 
 ## Ví dụ
 
-Ta bắt đầu bằng việc đọc một số và xem chữ số nào đứng ở hàng nào.
+Khi đọc số sau, em thử chỉ vào từng chữ số và gọi tên hàng của nó.
 
 :::example Đọc số
 Đọc số $52\,019$ và nêu chữ số ở mỗi hàng.
@@ -55,7 +55,7 @@ Ta bắt đầu bằng việc đọc một số và xem chữ số nào đứng 
 Hàng trăm là $0$ nên em đọc "không trăm". Vậy $52\,019$ đọc là: **năm mươi hai nghìn không trăm mười chín**.
 :::
 
-Biết giá trị của từng hàng rồi, em viết được số thành một tổng.
+Nếu viết riêng giá trị của từng chữ số rồi cộng lại, em sẽ được tổng nào?
 
 :::example Viết thành tổng
 Viết số $84\,350$ thành tổng các hàng.
@@ -66,7 +66,7 @@ $$84\,350=80\,000+4\,000+300+50.$$
 Vậy $84\,350=80\,000+4\,000+300+50$.
 :::
 
-Bây giờ ta so sánh hai số. Chỗ cần nhớ: nhìn số chữ số trước, rồi mới so từng hàng.
+Trước khi so từng hàng, em thử đếm xem hai số có cùng số chữ số không nhé.
 
 :::example So sánh số
 So sánh: a) $45\,678$ và $45\,687$; b) $9\,999$ và $10\,000$.
@@ -86,7 +86,7 @@ Sắp xếp các số $23\,540$; $32\,450$; $23\,450$; $9\,999$ theo thứ tự 
 Vậy thứ tự từ bé đến lớn là: $9\,999$; $23\,450$; $23\,540$; $32\,450$.
 :::
 
-Cuối cùng là số liền trước và số liền sau, chỉ cần bớt hoặc thêm một đơn vị.
+Muốn tìm hai số đứng ngay trước và ngay sau một số, em sẽ bớt hay thêm bao nhiêu?
 
 :::example Số liền trước, liền sau
 Tìm số liền sau của $69\,999$ và số liền trước của $40\,000$.
@@ -121,13 +121,13 @@ Vậy số liền sau của $69\,999$ là $70\,000$, số liền trước của 
 
 - Số có $5$ chữ số gồm các hàng: chục nghìn, nghìn, trăm, chục, đơn vị.
 - Mỗi chữ số có giá trị theo hàng của nó: $36\,407=30\,000+6\,000+400+7$.
-- Đọc từ hàng cao đến hàng thấp; chữ số $0$ ở giữa thì đọc "linh" hoặc "không trăm".
-- So sánh: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so từng hàng từ hàng cao nhất.
-Quay lại câu hỏi đầu bài: nhờ biết mỗi chữ số đứng ở hàng nào, em đọc được số sách của thư viện, nêu được giá trị của từng chữ số và so sánh được hai số. Em chỉ cần nhớ rằng hàng cao hơn thì giá trị lớn hơn rất nhiều. Làm thêm bài luyện tập, em sẽ thấy quen tay.
+- Khi đọc số có nhiều chữ số, em để ý xem chữ số $0$ ở hàng nào để biết khi nào cần đọc “không trăm” hay “linh”.
+- Số có nhiều chữ số hơn thì lớn hơn. Nếu hai số có cùng số chữ số, em so từ trái sang phải đến hàng đầu tiên có chữ số khác nhau.
+Quay lại hai thư viện ở đầu bài, em thử chỉ ra hàng giúp mình biết trường nào có nhiều sách hơn. Nếu chỉ nhìn chữ số cuối cùng thì em sẽ kết luận thế nào?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tách ba chữ số cuối ra, em còn bao nhiêu nghìn?
+**Gợi ý cho bài đầu.** Em thử che ba chữ số cuối. Phần còn lại cho biết có bao nhiêu nghìn?
 
 :::exercise
 Đọc số $41\,305$.
@@ -137,7 +137,7 @@ Quay lại câu hỏi đầu bài: nhờ biết mỗi chữ số đứng ở hà
 
 **Gợi ý các bước:**
 1. Viết chữ số của từng hàng.
-2. Đọc "bốn mươi mốt nghìn", rồi đọc phần còn lại.
+2. Sau “bốn mươi mốt nghìn”, em đọc tiếp phần trăm, chục và đơn vị. Khi nào cần đọc “linh”?
 
 ::solution
 Ta xác định các chữ số của số $41\,305$ theo hàng: chục nghìn là $4$, nghìn là $1$, trăm là $3$, chục là $0$, đơn vị là $5$.
@@ -159,7 +159,7 @@ b) Hai mươi ba nghìn không trăm linh tám.
 
 **Gợi ý các bước:**
 1. Ý a): $60\,000$, $200$, $10$.
-2. Ý b): $23\,000$ và $8$, hàng trăm và hàng chục là $0$.
+2. Ý b) Số cần viết gồm $23\,000$ và $8$ đơn vị. Em cần viết chữ số $0$ ở những hàng nào?
 
 ::solution
 a) Sáu mươi nghìn hai trăm mười gồm $60$ nghìn, $2$ trăm và $1$ chục. Ta có
@@ -181,7 +181,7 @@ Viết số $70\,605$ thành tổng các hàng.
 
 **Gợi ý các bước:**
 1. Viết chữ số của từng hàng.
-2. Bỏ hàng có chữ số $0$.
+2. Khi viết tổng, em có cần thêm số hạng cho những hàng có chữ số $0$ không?
 
 ::solution
 Ta xác định các chữ số của số $70\,605$: $7$ chục nghìn, $0$ nghìn, $6$ trăm, $0$ chục, $5$ đơn vị.
@@ -203,7 +203,7 @@ Cho số $58\,142$. Hãy nêu giá trị của chữ số $5$, chữ số $8$ v�
 **Kiến thức:** giá trị của chữ số phụ thuộc hàng của nó.
 
 **Gợi ý các bước:**
-1. Chữ số $5$ ở hàng nào?
+1. Chữ số $5$ ở hàng nào? Vậy nó có giá trị bao nhiêu?
 2. Làm tương tự với chữ số $8$ và chữ số $4$.
 
 ::solution
@@ -231,7 +231,7 @@ c) $12\,345\;\square\;12\,345$.
 
 **Gợi ý các bước:**
 1. Đếm số chữ số của hai số.
-2. Tìm hàng đầu tiên mà hai chữ số khác nhau.
+2. Nếu số chữ số bằng nhau, em dò từ trái sang phải. Hai số khác nhau lần đầu ở hàng nào?
 
 ::solution
 a) Hai số cùng $5$ chữ số; hàng chục: $1<5$. Vậy $48\,215<48\,251$.
@@ -253,7 +253,7 @@ b) Hà nói $9\,999>10\,000$ vì $9>1$.
 
 **Gợi ý các bước:**
 1. Ý a): số "ba mươi nghìn năm trăm hai mươi" viết thế nào?
-2. Ý b): đếm số chữ số của hai số.
+2. Ý b) Trước khi so từng hàng, em đếm xem mỗi số có mấy chữ số.
 
 ::solution
 a) Số "ba mươi nghìn năm trăm hai mươi" là $30\,000+500+20=30\,520$. Số $30\,502$ có chữ số hàng chục là $0$ và chữ số hàng đơn vị là $2$, nên phải đọc là "ba mươi nghìn năm trăm linh hai". Hà sai vì đã đọc thành $30\,520$.
@@ -273,7 +273,7 @@ Ba thư viện có số quyển sách là $24\,300$; $8\,900$; $24\,030$. Hãy s
 
 **Gợi ý các bước:**
 1. Số nào có ít chữ số nhất?
-2. So hai số còn lại từ hàng chục nghìn.
+2. So hai số còn lại từ hàng chục nghìn. Em dừng ở hàng nào?
 
 ::solution
 Ta so sánh ba số $24\,300$; $8\,900$; $24\,030$.
@@ -299,7 +299,7 @@ Từ các chữ số $0$, $3$, $5$, $7$, $9$ (mỗi chữ số dùng đúng mộ
 
 **Gợi ý các bước:**
 1. Xếp các chữ số từ lớn đến bé để được số lớn nhất.
-2. Xếp từ bé đến lớn, nhưng chữ số đầu tiên phải khác $0$.
+2. Chọn chữ số bé nhất khác $0$ đứng đầu rồi xếp các chữ số còn lại từ bé đến lớn.
 
 ::solution
 Ta lập số từ năm chữ số $0$, $3$, $5$, $7$, $9$, mỗi chữ số dùng đúng một lần.

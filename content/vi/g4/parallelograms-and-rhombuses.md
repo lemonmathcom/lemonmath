@@ -13,7 +13,7 @@ minutes: 15
 
 Một cửa hàng làm cổng xếp bằng sắt. Mỗi ô của cổng gồm bốn thanh sắt, thanh nào cũng dài $25$ cm, nối với nhau bằng các khớp quay. Khi kéo cổng ra, các ô nghiêng đi và đổi hình dạng.
 
-Hình dạng của ô thay đổi, vậy độ dài các thanh sắt có thay đổi không? Tổng độ dài bốn thanh sắt của một ô là bao nhiêu? Bài này giúp em trả lời.
+Em hình dung hai thanh sắt quay quanh một khớp. Góc giữa chúng thay đổi, còn độ dài mỗi thanh thì sao? Em tính tổng độ dài bốn thanh của một ô thế nào?
 
 ## Cùng khám phá
 
@@ -29,9 +29,9 @@ grid
 polygon A B C D
 :::
 
-Em quan sát: $DC$ cũng nằm ngang và dài $4$ ô như $AB$, nên $AB\parallel DC$ và $AB=DC$. Hai cạnh $AD$ và $BC$ cùng "sang phải $1$ ô, lên $2$ ô", nên chúng song song và dài bằng nhau.
+Em đếm xem $DC$ dài mấy ô. Cạnh này nằm ngang và dài $4$ ô như $AB$, nên $AB\parallel DC$ và $AB=DC$. Để đến đầu mút bên kia của mỗi đoạn $AD$ và $BC$, em đều đi sang phải $1$ ô rồi lên $2$ ô. Hai cạnh ấy song song và dài bằng nhau.
 
-Tứ giác $ABCD$ có hai cặp cạnh đối diện song song. Ta gọi nó là hình bình hành.
+Em vừa tìm được hai cặp cạnh đối diện song song của tứ giác $ABCD$. Đó là một hình bình hành.
 
 :::definition Hình bình hành
 **Hình bình hành** là tứ giác có hai cặp cạnh đối diện song song.
@@ -173,12 +173,12 @@ Vậy tổng độ dài bốn thanh sắt của một ô là $100$ cm.
 
 - **Hình bình hành** là tứ giác có hai cặp cạnh đối diện song song; hai cạnh đối diện bằng nhau.
 - **Hình thoi** là tứ giác có bốn cạnh bằng nhau; hai cặp cạnh đối diện của nó song song.
-- Hình thoi và hình chữ nhật đều là hình bình hành.
+- Hình thoi và hình chữ nhật đều có hai cặp cạnh đối diện song song nên đều là hình bình hành.
 - Chu vi hình bình hành: $(a+b)\times2$. Chu vi hình thoi: $a\times4$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cạnh nào đối diện cạnh đầu tiên đề cho?
+**Gợi ý cho bài đầu.** Em tìm cạnh đối diện với cạnh đã biết độ dài nhé.
 
 :::exercise
 Hình bình hành $EFGH$ có $EF=8$ cm, $FG=3$ cm. Tính $GH$ và $HE$.
@@ -187,7 +187,7 @@ Hình bình hành $EFGH$ có $EF=8$ cm, $FG=3$ cm. Tính $GH$ và $HE$.
 **Kiến thức:** trong hình bình hành, hai cạnh đối diện bằng nhau.
 
 **Gợi ý các bước:**
-1. Cạnh đối diện của $EF$ là cạnh nào?
+1. Cạnh nào đối diện và dài bằng $EF$?
 2. Cạnh đối diện của $FG$ là cạnh nào?
 
 ::solution
@@ -210,7 +210,7 @@ Hình thoi $ABCD$ có cạnh $9$ cm. Tính chu vi hình thoi $ABCD$.
 
 **Gợi ý các bước:**
 1. Mỗi cạnh dài bao nhiêu xăng-ti-mét?
-2. Nhân độ dài một cạnh với $4$.
+2. Vì sao em nhân độ dài một cạnh với $4$?
 
 ::solution
 Hình thoi có bốn cạnh bằng nhau, nên chu vi hình thoi bằng độ dài một cạnh nhân với $4$.
@@ -230,7 +230,7 @@ Hình chữ nhật có phải là hình bình hành không? Vì sao?
 **Kiến thức:** hình bình hành là tứ giác có hai cặp cạnh đối diện song song.
 
 **Gợi ý các bước:**
-1. Hình chữ nhật có hai cặp cạnh đối diện như thế nào?
+1. Các cạnh đối diện của hình chữ nhật có song song từng đôi một không?
 2. So sánh với định nghĩa hình bình hành.
 
 ::solution
@@ -253,7 +253,7 @@ Em hãy nhớ lại bài hai đường thẳng song song. Trên giấy kẻ ô v
 
 **Gợi ý các bước:**
 1. $AB$ và $DC$ có cùng nằm ngang không?
-2. $AD$ và $BC$ có cùng cách đi không?
+2. So sánh $AD$ và $BC$. Hai đoạn có cùng hướng và cùng độ dài không?
 
 ::solution
 Đoạn $DC$ nằm ngang và dài $5$ ô như $AB$, nên $AB\parallel DC$. Hai cạnh $AD$ và $BC$ cùng "sang phải $2$ ô, lên $3$ ô", nên $AD\parallel BC$.
@@ -271,7 +271,7 @@ Một mảnh vườn hình bình hành có hai cạnh kề dài $18$ m và $12$ 
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Hai cạnh kề $18$ m và $12$ m, cổng rộng $3$ m. Đề hỏi gì? Độ dài hàng rào.
-2. Tính chu vi mảnh vườn.
+2. Tính chu vi cả vườn trước.
 3. Trừ đi chỗ làm cổng.
 
 ::solution
@@ -296,7 +296,7 @@ Người ta viền xung quanh mỗi viên gạch hình thoi cạnh $20$ cm bằn
 
 **Gợi ý các bước:**
 1. Tính chu vi một viên gạch.
-2. Tính cho $5$ viên, rồi đổi sang mét.
+2. Nhân với $5$ rồi đổi từ xăng-ti-mét sang mét.
 
 ::solution
 Bài giải
@@ -321,7 +321,7 @@ Hình thoi $ABCD$ có $AB=6$ cm. Hình bình hành $MNPQ$ có $MN=8$ cm và chu 
 **Kiến thức:** chu vi hình thoi $=a\times4$; nửa chu vi hình bình hành $=MN+NP$.
 
 **Gợi ý các bước:**
-1. Tính chu vi hình thoi $ABCD$.
+1. Từ chu vi hình thoi $ABCD$, em biết chu vi hình nào nữa?
 2. Tính nửa chu vi hình bình hành, rồi trừ đi $MN$.
 
 ::solution
@@ -348,7 +348,7 @@ Một hình bình hành có chu vi $36$ cm, hai cạnh kề hơn kém nhau $4$ c
 **Kiến thức:** nửa chu vi bằng tổng hai cạnh kề; bài toán tìm hai số khi biết tổng và hiệu.
 
 **Gợi ý các bước:**
-1. Tính tổng hai cạnh kề.
+1. Chia đôi chu vi để tìm tổng hai cạnh kề.
 2. Số lớn $=$ (tổng $+$ hiệu) $:\,2$.
 3. Thử lại bằng cách tính chu vi.
 

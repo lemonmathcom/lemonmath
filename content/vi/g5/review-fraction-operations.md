@@ -11,13 +11,13 @@ minutes: 25
 - Giải bài toán có lời văn nhiều bước bằng các phép tính với phân số.
 :::
 
-Hà có cuộn dây dài $\dfrac{3}{4}$ m. Hà cắt đi $\dfrac{1}{3}$ m, sau đó chia phần còn lại thành $5$ đoạn bằng nhau.
+Hà có một cuộn dây dài $\dfrac{3}{4}$ m. Bạn cắt đi $\dfrac{1}{3}$ m rồi chia phần dây còn lại thành $5$ đoạn bằng nhau.
 
-Phần dây còn lại sau khi cắt dài bao nhiêu mét? Mỗi đoạn trong $5$ đoạn dài bao nhiêu mét? Để trả lời, em cần dùng cả phép trừ và phép chia phân số. Bài này ôn lại cả bốn phép tính với phân số.
+Sau lần cắt đầu tiên, Hà còn bao nhiêu mét dây? Mỗi đoạn trong $5$ đoạn dài bao nhiêu mét? Em sẽ dùng phép trừ rồi phép chia để trả lời. Ta cùng ôn cả bốn phép tính với phân số nhé.
 
 ## Cùng khám phá
 
-Em nhắc lại cách làm từng phép tính. Với hai phân số khác mẫu số, em cộng hoặc trừ bằng cách quy đồng mẫu số trước:
+Để tìm độ dài phần dây còn lại, em cần trừ hai phân số khác mẫu số. Em còn nhớ cách quy đồng mẫu số không?
 $$\dfrac{3}{4}-\dfrac{1}{3}=\dfrac{9}{12}-\dfrac{4}{12}=\dfrac{5}{12}.$$
 Phần dây còn lại dài $\dfrac{5}{12}$ m. Chia đều cho $5$ đoạn tương ứng với phép chia phân số cho số tự nhiên.
 $$\dfrac{5}{12}:5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{5}{60}=\dfrac{1}{12}.$$
@@ -145,7 +145,7 @@ Mỗi đoạn dài $\dfrac{5}{12}:5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12
 - Nhân phân số: tử số nhân tử số, mẫu số nhân mẫu số.
 - Chia phân số: nhân với phân số đảo ngược của số chia.
 - Thứ tự phép tính: ngoặc, nhân và chia, rồi cộng và trừ.
-- Tìm số chưa biết bằng phép tính ngược; luôn rút gọn và thử lại kết quả.
+- Em dùng phép tính ngược để tìm số chưa biết, rồi rút gọn và thử lại kết quả.
 
 ## Luyện tập
 
@@ -158,7 +158,7 @@ Tính $\dfrac{3}{10}+\dfrac{4}{15}$.
 **Kiến thức:** khác mẫu số thì quy đồng mẫu số trước.
 
 **Gợi ý các bước:**
-1. Mẫu số chung nhỏ của $10$ và $15$ là $30$.
+1. Mẫu số chung nhỏ nhất của $10$ và $15$ là $30$.
 2. Quy đồng rồi cộng hai tử số.
 
 ::solution
@@ -184,7 +184,7 @@ Tính $\dfrac{7}{8}-\dfrac{1}{6}$.
 **Kiến thức:** quy đồng mẫu số rồi trừ.
 
 **Gợi ý các bước:**
-1. Mẫu số chung nhỏ của $8$ và $6$ là $24$.
+1. Mẫu số chung nhỏ nhất của $8$ và $6$ là $24$.
 2. Quy đồng rồi trừ hai tử số.
 
 ::solution
@@ -330,7 +330,7 @@ Một mảnh vải dài $\dfrac{5}{6}$ m. Mỗi chiếc khăn cần $\dfrac{1}{1
 **Kiến thức:** số khăn bằng số mét vải chia cho số mét vải cho mỗi chiếc.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Mỗi chiếc khăn cần bao nhiêu vải?
 2. Tính $\dfrac{5}{6}:\dfrac{1}{12}$.
 
 ::solution

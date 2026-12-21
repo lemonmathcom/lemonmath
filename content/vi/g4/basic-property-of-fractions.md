@@ -10,22 +10,22 @@ minutes: 15
 - Tìm số còn thiếu trong hai phân số bằng nhau.
 :::
 
-Lan ăn $\dfrac{1}{2}$ cái bánh còn Nam ăn $\dfrac{2}{4}$ cái bánh cùng loại. Theo em bạn nào đã ăn nhiều hơn?
+Lan ăn $\dfrac{1}{2}$ chiếc bánh. Nam ăn $\dfrac{2}{4}$ chiếc bánh khác to bằng chiếc bánh của Lan. Em đoán ai ăn nhiều hơn?
 
-Nhìn qua thì hai phân số khác nhau hẳn: tử số khác, mẫu số cũng khác. Vậy mà phần bánh hai bạn ăn có thể bằng nhau. Biết khi nào hai phân số khác mặt nhưng vẫn bằng nhau, em sẽ nhận ra ngay hai phân số nào thực ra là một.
+Hai phân số có tử số khác nhau và mẫu số cũng khác nhau. Liệu chúng có thể chỉ cùng một lượng bánh không? Hãy thử cắt phần bánh của Lan thành những miếng nhỏ hơn để kiểm tra nhé.
 
 ## Cùng khám phá
 
-Ta cùng cắt chiếc bánh, từng bước một, và xem phần bánh của Lan có thay đổi không.
+Mỗi lần cắt, em hãy để ý xem lượng bánh của Lan có thay đổi không.
 
 - Chiếc bánh cắt đôi: Lan ăn $1$ phần trong $2$ phần, tức $\dfrac{1}{2}$.
 - Cắt mỗi nửa thành $2$ phần nhỏ bằng nhau. Chiếc bánh có $4$ phần, và phần Lan ăn gồm $2$ phần nhỏ, tức $\dfrac{2}{4}$.
 - Cắt tiếp mỗi phần nhỏ thành $2$: chiếc bánh có $8$ phần, phần Lan ăn gồm $4$ phần, tức $\dfrac{4}{8}$.
-Em sẽ nhận ra qua mỗi lần cắt, số phần của tổng chiếc bánh và phần Lan ăn đều đồng loạt tăng lên.
+Sau mỗi lần cắt, số miếng của cả chiếc bánh và số miếng trong phần của Lan đều tăng gấp đôi.
 
-Chiếc bánh vẫn là chiếc bánh ấy, phần Lan ăn vẫn là phần ấy; chỉ có cách cắt là khác. Vậy $\dfrac{1}{2}=\dfrac{2}{4}=\dfrac{4}{8}$. Hai bạn ăn bằng nhau.
+Các miếng bánh nhỏ đi nhưng Lan vẫn có đúng phần bánh ban đầu. Vậy $\dfrac{1}{2}=\dfrac{2}{4}=\dfrac{4}{8}$. Lan và Nam ăn bằng nhau.
 
-Em nhìn kĩ các con số: tử số và mẫu số cùng được nhân với $2$, vì $1\times2=2$ và $2\times2=4$.
+Em thử nhìn lại lần cắt đầu tiên sau khi chia đôi bánh. Cả tử số và mẫu số đều được nhân với $2$, vì $1\times2=2$ và $2\times2=4$.
 
 :::graph Trên trục số: 1/2, 2/4 và 4/8 là cùng một điểm
 alt: Trục số từ 0 đến 1, điểm chính giữa được đánh dấu là một phần hai, hai phần bốn và bốn phần tám
@@ -113,10 +113,10 @@ Vậy $\dfrac{3}{6}=\dfrac{1}{2}$, hai bạn ăn bằng nhau.
 ## Tóm tắt
 
 - Nhân cả tử số và mẫu số với cùng một số khác $0$ thì được phân số bằng phân số đã cho.
-- Chia cả tử số và mẫu số cho cùng một số khác $0$ (chia hết cả hai) cũng vậy.
+- Em cũng có thể chia cả tử số và mẫu số cho cùng một số khác $0$ nếu cả hai đều chia hết cho số đó.
 - Ví dụ: $\dfrac{1}{2}=\dfrac{2}{4}=\dfrac{4}{8}$.
-- Tìm số còn thiếu: tìm số nhân hoặc số chia từ hai mẫu số.
-- Hai phân số bằng nhau cùng biểu diễn một điểm trên trục số.
+- Muốn tìm số còn thiếu, em xem hai mẫu số hoặc hai tử số đã cho để tìm số nhân hay số chia.
+- Trên trục số, các phân số bằng nhau được biểu diễn bởi cùng một điểm.
 Quay lại câu hỏi đầu bài: một phần hai và hai phần tư chỉ là hai cách gọi của cùng một phần bánh, nên Lan và Nam ăn bằng nhau. Em nhớ làm cùng một phép tính với cả tử số lẫn mẫu số, rồi luyện thêm vài bài cho quen tay.
 
 ## Luyện tập
@@ -131,7 +131,7 @@ Tìm số thích hợp: $\dfrac{1}{3}=\dfrac{?}{6}$.
 
 **Gợi ý các bước:**
 1. $3$ nhân mấy được $6$?
-2. Nhân tử số với số đó.
+2. Em cần nhân tử số với số nào để giữ nguyên giá trị phân số?
 
 ::solution
 Khi nhân cả tử số và mẫu số của một phân số với cùng một số tự nhiên khác $0$ thì được một phân số bằng phân số đã cho.
@@ -152,7 +152,7 @@ Tìm số thích hợp: $\dfrac{4}{5}=\dfrac{12}{?}$.
 
 **Gợi ý các bước:**
 1. Tìm số nhân: $12:4$.
-2. Nhân mẫu số với số đó.
+2. Mẫu số cũng cần nhân với số nào?
 
 ::solution
 Khi nhân cả tử số và mẫu số của một phân số với cùng một số tự nhiên khác $0$ thì được một phân số bằng phân số đã cho.
@@ -195,7 +195,7 @@ Tìm số thích hợp: $\dfrac{8}{12}=\dfrac{?}{3}$.
 
 **Gợi ý các bước:**
 1. $12$ chia mấy được $3$?
-2. Chia tử số cho số đó.
+2. Em sẽ chia tử số cho số nào?
 
 ::solution
 Khi chia cả tử số và mẫu số của một phân số cho cùng một số tự nhiên khác $0$ (là ước chung của cả hai) thì được một phân số bằng phân số đã cho.
@@ -216,7 +216,7 @@ Có thể viết $\dfrac{1}{2}=\dfrac{2}{3}$ bằng cách cùng cộng thêm $1$
 
 **Gợi ý các bước:**
 1. Cộng $1$ vào tử số và mẫu số của $\dfrac{1}{2}$.
-2. So sánh với cách nhân hoặc chia.
+2. Cách làm này có đúng với tính chất vừa học không?
 
 ::solution
 Cộng thêm $1$ vào cả tử số và mẫu số của $\dfrac{1}{2}$ thì được $\dfrac{1+1}{2+1}=\dfrac{2}{3}$.
@@ -240,7 +240,7 @@ Mai viết: "$\dfrac{2}{5}=\dfrac{6}{10}$ vì nhân tử số với $3$ và nhâ
 **Kiến thức:** nhân tử số và mẫu số với cùng một số.
 
 **Gợi ý các bước:**
-1. Mai đã nhân hai số với số giống nhau chưa?
+1. Mai đã dùng cùng một số nhân cho cả tử số và mẫu số chưa?
 2. Nhân cả hai số với $3$.
 
 ::solution
@@ -261,8 +261,8 @@ Nam ăn $\dfrac{2}{4}$ chiếc bánh, Hà ăn $\dfrac{4}{8}$, Lan ăn $\dfrac{3}
 **Kiến thức:** chia cả tử số và mẫu số cho cùng một số.
 
 **Gợi ý các bước:**
-1. Chia $\dfrac{2}{4}$ cho $2$, $\dfrac{4}{8}$ cho $4$, $\dfrac{3}{6}$ cho $3$.
-2. So sánh kết quả.
+1. Với mỗi phân số, em chia cả tử số và mẫu số cho cùng một số. Với $\dfrac{2}{4}$, chia cả hai cho $2$, với $\dfrac{4}{8}$ cho $4$, với $\dfrac{3}{6}$ cho $3$.
+2. Các phân số em vừa viết có bằng nhau không?
 
 ::solution
 Chia cả tử số và mẫu số cho cùng một số tự nhiên khác $0$ thì được phân số bằng phân số đã cho.

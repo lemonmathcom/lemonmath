@@ -11,15 +11,15 @@ minutes: 20
 - Giải bài toán có lời văn bằng cách nhóm các số hạng cho thuận tiện.
 :::
 
-Nam thu gom giấy vụn (số liệu giả định): tuần thứ nhất được $38$ kg, tuần thứ hai được $47$ kg, tuần thứ ba được $62$ kg. Hỏi cả ba tuần Nam thu gom được bao nhiêu ki-lô-gam giấy vụn?
+Giả sử Nam gom giấy vụn trong ba tuần. Tuần đầu, Nam gom được $38$ kg, tuần thứ hai $47$ kg và tuần thứ ba $62$ kg. Em sẽ cộng hai số nào trước để tính nhanh số giấy Nam gom được cả ba tuần?
 
-Em có thể cộng lần lượt từ trái sang phải. Nhưng nếu để ý $38+62=100$ thì phép tính sẽ nhanh hơn nhiều. Bài này dạy em vì sao được làm như vậy.
+Em thử ghép số giấy tuần đầu với tuần cuối. Vì $38+62=100$, em chỉ cần cộng thêm số giấy tuần thứ hai. Vì sao đổi thứ tự cộng mà tổng vẫn như cũ?
 
 ## Tính chất giao hoán
 
 ### Cùng khám phá
 
-Em tính hai tổng: $38+47=85$ và $47+38=85$. Hai tổng bằng nhau. Em thử với hai số khác: $125+378=503$ và $378+125=503$. Lại bằng nhau.
+Em so sánh $38+47=85$ với $47+38=85$. Điều gì thay đổi? Điều gì vẫn giữ nguyên? Thử lại với $125+378=503$ và $378+125=503$ nhé.
 
 Khi đổi chỗ hai số hạng, tổng không thay đổi. Đây là tính chất giao hoán của phép cộng.
 
@@ -66,7 +66,7 @@ Tính $(46+54)+17$ và $46+(54+17)$. Em có nhận xét gì?
 
 ## Tính nhanh
 
-Hai tính chất giao hoán và kết hợp cho phép em đổi chỗ và nhóm các số hạng tùy ý. Em nên ghép các số có tổng là số tròn chục, tròn trăm hoặc tròn nghìn để tính cho nhanh.
+Em dùng tính chất giao hoán để đổi chỗ các số hạng và tính chất kết hợp để nhóm chúng lại. Trước khi cộng, em thử tìm một cặp có tổng tròn chục, tròn trăm hoặc tròn nghìn nhé.
 
 Em tính nhanh một tổng ba số.
 
@@ -151,11 +151,11 @@ $$2\,000-1\,328=672\ \text{(kg)}.$$
 - Tính chất giao hoán: $a+b=b+a$. Đổi chỗ các số hạng thì tổng không đổi.
 - Tính chất kết hợp: $(a+b)+c=a+(b+c)$. Nhóm các số hạng theo cách khác thì tổng không đổi.
 - Cộng với số $0$: $a+0=0+a=a$.
-- Tính nhanh: ghép các số có tổng là số tròn chục, tròn trăm, tròn nghìn. Phép trừ không có tính chất giao hoán.
+- Muốn tính nhanh, em tìm các cặp có tổng tròn chục, tròn trăm hoặc tròn nghìn. Em nhớ phép trừ không có tính chất giao hoán.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai vế có sẵn những số hạng nào giống nhau?
+**Gợi ý cho bài đầu.** Em thử chỉ vào số hạng có mặt ở cả hai vế.
 
 :::exercise
 Điền số thích hợp vào chỗ chấm: $245+138=138+\ \ldots$
@@ -165,7 +165,7 @@ $$2\,000-1\,328=672\ \text{(kg)}.$$
 
 **Gợi ý các bước:**
 1. Hai vế có cùng các số hạng không?
-2. Số hạng còn thiếu ở vế phải là số nào?
+2. Số nào ở vế trái chưa xuất hiện ở vế phải?
 
 ::solution
 Theo tính chất giao hoán của phép cộng, khi đổi chỗ hai số hạng thì tổng không thay đổi: $a+b=b+a$.
@@ -184,7 +184,7 @@ Tính bằng cách thuận tiện: $46+38+54$.
 **Kiến thức:** ghép hai số có tổng là số tròn trăm.
 
 **Gợi ý các bước:**
-1. Tìm hai số có tổng tròn trăm.
+1. Hai số nào cộng lại được một trăm?
 2. Ghép hai số đó, rồi cộng với số còn lại.
 
 ::solution
@@ -205,7 +205,7 @@ Tính bằng cách thuận tiện: $173+84+27$.
 **Kiến thức:** ghép các số có tổng là số tròn trăm.
 
 **Gợi ý các bước:**
-1. Hai số nào có hàng đơn vị cộng lại bằng $10$?
+1. Tìm hai chữ số hàng đơn vị có tổng bằng $10$.
 2. Ghép hai số đó rồi cộng với số còn lại.
 
 ::solution
@@ -226,7 +226,7 @@ Tính bằng cách thuận tiện: $36+17+64+83$.
 **Kiến thức:** ghép thành hai cặp có tổng tròn trăm.
 
 **Gợi ý các bước:**
-1. Tìm cặp có tổng $100$ với $36$.
+1. Muốn có $100$, em cộng $36$ với số nào?
 2. Tìm cặp có tổng $100$ với $17$.
 
 ::solution
@@ -247,7 +247,7 @@ Tìm $x$: $x+245=245+78$.
 **Kiến thức:** dùng tính chất giao hoán để so sánh hai vế.
 
 **Gợi ý các bước:**
-1. Viết lại vế phải theo tính chất giao hoán.
+1. Đổi chỗ hai số hạng ở vế phải.
 2. So sánh hai vế để tìm $x$.
 
 ::solution
@@ -271,7 +271,7 @@ Ba lớp (số liệu giả định) thu gom được $125$ kg, $247$ kg và $17
 **Kiến thức:** "cả ba lớp" nghĩa là gộp lại: dùng phép cộng, nhóm các số cho thuận tiện.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em cần cộng số giấy của mấy lớp?
 2. Hai số nào có tổng tròn trăm?
 3. Ghép hai số đó rồi cộng với số còn lại.
 
@@ -295,7 +295,7 @@ Một cửa hàng (số liệu giả định) ngày thứ nhất bán được $
 **Kiến thức:** ghép các số có tổng là số tròn triệu.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Cửa hàng bán được bao nhiêu tiền mỗi ngày?
 2. Hai số nào có tổng là $3\,000\,000$?
 3. Ghép hai số đó rồi cộng với số còn lại.
 
@@ -319,7 +319,7 @@ Em hãy nhớ lại bài cộng các số có nhiều chữ số. Tính bằng c
 **Kiến thức:** ghép hai số có tổng là số tròn nghìn hoặc tròn triệu.
 
 **Gợi ý các bước:**
-1. Tìm hai số có tổng tròn.
+1. Cặp nào cộng lại được một triệu?
 2. Ghép chúng lại rồi cộng với số còn lại.
 
 ::solution
@@ -341,7 +341,7 @@ Lan tính: $37+48+63=(37+63)+48=100+48=138$. Em hãy kiểm tra cách tính củ
 
 **Gợi ý các bước:**
 1. Cách nhóm $(37+63)+48$ có đúng không?
-2. Kiểm tra từng phép tính.
+2. Em thử tính lại phép cộng cuối.
 
 ::solution
 Cách nhóm $(37+63)+48$ là đúng vì $37+63=100$. Nhưng $100+48=148$, không phải $138$. Vậy Lan đã cộng sai ở bước cuối.
@@ -359,7 +359,7 @@ Tính nhanh: $1+2+3+4+5+6+7+8+9$.
 
 **Gợi ý các bước:**
 1. Ghép $1$ với số nào để được $10$? Làm tương tự với $2$, $3$, $4$.
-2. Số nào không có cặp?
+2. Em còn số nào chưa ghép cặp?
 
 ::solution
 Ta ghép các số thành từng cặp có tổng bằng $10$: $1+9$, $2+8$, $3+7$, $4+6$. Số $5$ còn lại không có cặp.

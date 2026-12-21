@@ -12,15 +12,15 @@ numbers: loose
 - Biết không có số tự nhiên lớn nhất.
 :::
 
-Một thành phố (số liệu giả định) có $2\,467\,891$ người. Bài báo viết: "Thành phố có khoảng $2\,500\,000$ người." Bài báo đã làm gì với số $2\,467\,891$ để được số $2\,500\,000$?
+Giả sử một thành phố có $2\,467\,891$ người. Em đọc trên báo thấy thành phố có khoảng $2\,500\,000$ người. Vì sao từ $2\,467\,891$ người, nhà báo lại viết gọn thành khoảng $2\,500\,000$ người?
 
-Muốn làm như vậy, em cần biết quy tắc làm tròn số. Sau đó em sẽ nhìn lại toàn bộ các số em đã học: dãy số tự nhiên.
+Em hãy tìm hai số tròn trăm nghìn gần số dân ấy nhất. Sau khi học cách làm tròn, em sẽ khám phá dãy số tự nhiên.
 
 ## Làm tròn số đến hàng trăm nghìn
 
 ### Cùng khám phá
 
-Số $2\,467\,891$ nằm giữa hai số tròn trăm nghìn liên tiếp là $2\,400\,000$ và $2\,500\,000$. Em xem số đó gần số nào hơn:
+Trên tia số, $2\,467\,891$ nằm giữa hai số tròn trăm nghìn liên tiếp là $2\,400\,000$ và $2\,500\,000$. Em thử tính khoảng cách đến mỗi số nhé.
 
 - Từ $2\,400\,000$ đến $2\,467\,891$ là $2\,467\,891-2\,400\,000=67\,891$.
 - Từ $2\,467\,891$ đến $2\,500\,000$ là $2\,500\,000-2\,467\,891=32\,109$.
@@ -48,7 +48,7 @@ point: (25, 0) "2 500 000" above
 2. Nếu chữ số đó lớn hơn hoặc bằng $5$ thì tăng chữ số ở hàng làm tròn lên $1$ đơn vị, rồi thay các chữ số bên phải bằng chữ số $0$.
 :::
 
-Vì sao chỉ nhìn một chữ số? Vì chữ số ngay bên phải cho biết số đó nằm ở nửa dưới hay nửa trên của hai số tròn liên tiếp. Chữ số bé hơn $5$ nghĩa là số nằm ở nửa dưới, gần số tròn nhỏ hơn. Chữ số từ $5$ trở lên nghĩa là số nằm ở nửa trên, gần số tròn lớn hơn.
+Chữ số ngay bên phải hàng cần làm tròn cho em biết số đã cho nằm ở đâu so với điểm giữa. Nếu chữ số ấy bé hơn $5$, số đã cho nằm trước điểm giữa. Nếu chữ số ấy từ $5$ trở lên, số đã cho nằm đúng tại hoặc sau điểm giữa nên ta làm tròn lên.
 
 Ta bắt đầu với phép làm tròn lên.
 
@@ -70,7 +70,7 @@ Làm tròn $3\,241\,560$ đến hàng trăm nghìn.
 Vậy $3\,241\,560$ làm tròn đến hàng trăm nghìn là $3\,200\,000$.
 :::
 
-Số nằm đúng giữa hai số tròn thì sao?
+Nếu khoảng cách đến hai số tròn bằng nhau thì sao?
 
 :::example Số nằm đúng giữa
 Làm tròn $750\,000$ đến hàng trăm nghìn.
@@ -80,7 +80,7 @@ Làm tròn $750\,000$ đến hàng trăm nghìn.
 Vậy $750\,000$ làm tròn đến hàng trăm nghìn là $800\,000$. Khi chữ số bên phải đúng bằng $5$, ta luôn làm tròn lên.
 :::
 
-Em làm tròn cùng một số đến các hàng khác nhau.
+Mỗi lần làm tròn, em hãy bắt đầu từ số ban đầu.
 
 :::example Làm tròn đến nhiều hàng
 Làm tròn $468\,395$ đến hàng nghìn, đến hàng chục nghìn và đến hàng trăm nghìn.
@@ -176,13 +176,13 @@ Vậy $5$ số cần viết là $99\,999$; $100\,000$; $100\,001$; $100\,002$; $
 ## Tóm tắt
 
 - Làm tròn đến một hàng: nhìn chữ số ngay bên phải hàng đó. Bé hơn $5$ thì giữ nguyên; từ $5$ trở lên thì tăng $1$; các chữ số bên phải thành $0$.
-- Số nằm đúng giữa hai số tròn liên tiếp (chữ số bên phải bằng $5$) thì làm tròn lên.
+- Nếu chữ số ngay bên phải là $5$, em làm tròn lên, kể cả khi số đã cho nằm đúng giữa.
 - Dãy số tự nhiên: $0$; $1$; $2$; $3$; $\ldots$ Số tự nhiên bé nhất là $0$, hai số liên tiếp hơn kém $1$ đơn vị và không có số tự nhiên lớn nhất.
-- Khi tính tổng ước lượng, nên cộng chính xác rồi làm tròn kết quả.
+- Để làm tròn tổng, em tính tổng chính xác trước rồi mới làm tròn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chữ số nào đứng ngay bên phải hàng trăm nghìn?
+**Gợi ý cho bài đầu.** Em tìm hàng trăm nghìn rồi nhìn sang phải một hàng. Em thấy chữ số nào?
 
 :::exercise
 Làm tròn $5\,683\,200$ đến hàng trăm nghìn.
@@ -191,7 +191,7 @@ Làm tròn $5\,683\,200$ đến hàng trăm nghìn.
 **Kiến thức:** nhìn chữ số hàng chục nghìn, ngay bên phải hàng trăm nghìn.
 
 **Gợi ý các bước:**
-1. Tìm chữ số hàng trăm nghìn và chữ số hàng chục nghìn.
+1. Chỉ vào hàng trăm nghìn rồi đọc chữ số ngay bên phải.
 2. So sánh chữ số hàng chục nghìn với $5$.
 
 ::solution
@@ -213,7 +213,7 @@ Làm tròn $417\,305$ đến hàng trăm nghìn.
 **Kiến thức:** chữ số hàng chục nghìn bé hơn $5$ thì giữ nguyên chữ số hàng trăm nghìn.
 
 **Gợi ý các bước:**
-1. Tìm chữ số hàng trăm nghìn và hàng chục nghìn.
+1. Đọc lần lượt chữ số hàng trăm nghìn và hàng chục nghìn.
 2. Làm tròn theo quy tắc.
 
 ::solution
@@ -236,7 +236,7 @@ Làm tròn $850\,000$ đến hàng trăm nghìn.
 
 **Gợi ý các bước:**
 1. Tìm chữ số hàng chục nghìn.
-2. Làm tròn theo quy tắc.
+2. Chọn số tròn lớn hơn.
 
 ::solution
 Để làm tròn $850\,000$ đến hàng trăm nghìn, ta nhìn chữ số hàng trăm nghìn và chữ số hàng chục nghìn.
@@ -254,7 +254,7 @@ Vậy số $850\,000$ làm tròn đến hàng trăm nghìn là $900\,000$.
 Làm tròn $726\,481$ đến hàng nghìn, đến hàng chục nghìn và đến hàng trăm nghìn.
 
 ::hint
-**Kiến thức:** mỗi lần nhìn chữ số ngay bên phải hàng làm tròn.
+**Kiến thức:** mỗi lần em đều làm tròn từ số ban đầu.
 
 **Gợi ý các bước:**
 1. Làm tròn đến hàng nghìn.
@@ -281,7 +281,7 @@ Một thành phố (số liệu giả định) có $3\,856\,000$ người. Hỏi
 **Kiến thức:** chữ số hàng chục nghìn quyết định làm tròn lên hay xuống.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em cần làm tròn đến hàng nào?
 2. Tìm chữ số hàng trăm nghìn và hàng chục nghìn.
 3. Làm tròn theo quy tắc.
 
@@ -307,7 +307,7 @@ Hai trận đấu (số liệu giả định) có $41\,280$ khán giả và $57\
 **Kiến thức:** cộng chính xác trước, rồi làm tròn kết quả.
 
 **Gợi ý các bước:**
-1. Tính tổng số khán giả của hai trận.
+1. Cộng số khán giả hai trận trước khi làm tròn.
 2. Làm tròn tổng đến hàng chục nghìn.
 
 ::solution
@@ -336,7 +336,7 @@ Viết $6$ số tự nhiên liên tiếp sau số $999\,997$.
 
 **Gợi ý các bước:**
 1. Viết số liền sau của $999\,997$.
-2. Cứ thêm $1$ để được số tiếp theo.
+2. Mỗi lần thêm $1$, em viết tiếp một số.
 
 ::solution
 Số tự nhiên liền sau một số bằng số đó cộng thêm $1$. Ta lần lượt cộng thêm $1$ vào số $999\,997$.
@@ -356,7 +356,7 @@ Vậy $6$ số tự nhiên liên tiếp sau số $999\,997$ là $999\,998$; $999
 Em hãy nhớ lại bài so sánh các số có nhiều chữ số. So sánh $2\,467\,891$ với số làm tròn của nó đến hàng trăm nghìn. Số làm tròn lớn hơn hay bé hơn số ban đầu?
 
 ::hint
-**Kiến thức:** so sánh từng cặp chữ số từ trái sang phải.
+**Kiến thức:** từ trái sang phải, tìm cặp chữ số đầu tiên khác nhau.
 
 **Gợi ý các bước:**
 1. Viết số làm tròn của $2\,467\,891$ đến hàng trăm nghìn.
@@ -385,7 +385,7 @@ Nam làm tròn $3\,548\,200$ đến hàng trăm nghìn được $3\,600\,000$. E
 **Kiến thức:** nhìn chữ số ở hàng chục nghìn, ngay bên phải hàng trăm nghìn.
 
 **Gợi ý các bước:**
-1. Tìm chữ số hàng trăm nghìn và hàng chục nghìn.
+1. Nam đã nhìn đúng chữ số hàng chục nghìn chưa?
 2. Làm tròn lại cho đúng.
 
 ::solution
@@ -409,8 +409,8 @@ Tìm số tự nhiên có sáu chữ số bé nhất và lớn nhất mà khi l�
 **Kiến thức:** các số làm tròn thành $500\,000$ có chữ số hàng chục nghìn thỏa mãn quy tắc.
 
 **Gợi ý các bước:**
-1. Số bé nhất: chữ số hàng trăm nghìn là $4$ và phải làm tròn lên.
-2. Số lớn nhất: chữ số hàng trăm nghìn là $5$ và phải làm tròn xuống.
+1. Với chữ số hàng trăm nghìn là $4$, số bé nhất nào làm tròn lên?
+2. Với chữ số hàng trăm nghìn là $5$, số lớn nhất nào làm tròn xuống?
 
 ::solution
 Ta tìm các số tự nhiên có sáu chữ số mà khi làm tròn đến hàng trăm nghìn thì được $500\,000$.

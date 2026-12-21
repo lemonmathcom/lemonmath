@@ -11,15 +11,15 @@ minutes: 20
 - Nêu số ngày của các tháng và của một năm, tính số ngày của nhiều tháng liền nhau.
 :::
 
-Lớp của Nam (số liệu giả định) vào học lúc $7$ giờ $30$ phút. Sáng nay Nam đến trường lúc $7$ giờ $15$ phút. Nam đến sớm bao nhiêu phút?
+Giả sử lớp Nam vào học lúc $7$ giờ $30$ phút. Sáng nay, Nam đến trường lúc $7$ giờ $15$ phút. Nam đến sớm bao nhiêu phút?
 
-Muốn trả lời, em cần xem đồng hồ cho chắc chắn và biết tính khoảng thời gian. Sau đó em sẽ làm quen với đơn vị lớn hơn: tháng và năm.
+Em thử nghĩ xem, từ lúc Nam đến trường đến lúc vào học, kim dài đi được một đoạn dài bao nhiêu? Sau khi xem đồng hồ, ta sẽ cùng xem lịch để tìm hiểu về tháng và năm.
 
 ## Xem đồng hồ
 
 ### Cùng khám phá
 
-Trên mặt đồng hồ có $12$ số. Kim ngắn chỉ giờ, kim dài chỉ phút. Em xem đồng hồ lúc Nam đến trường.
+Trên mặt đồng hồ có $12$ số. Kim ngắn chỉ giờ, kim dài chỉ phút. Lúc Nam đến trường, mỗi kim chỉ về đâu?
 
 :::diagram Đồng hồ chỉ $7$ giờ $15$ phút
 alt: Mặt đồng hồ có kim ngắn ở gần số 7 và kim dài chỉ số 3
@@ -55,11 +55,11 @@ Vậy đồng hồ chỉ $7$ giờ $15$ phút. Lớp vào học lúc $7$ giờ $
 3. $1$ giờ $=60$ phút.
 :::
 
-Vì sao mỗi số cách nhau $5$ phút? Vì kim dài đi hết một vòng qua $12$ số thì được $1$ giờ, mà $12\times5=60$ phút.
+Vì sao kim dài đi từ số này đến số kế tiếp mất $5$ phút? Đi hết một vòng qua $12$ số mất $1$ giờ, vừa đúng $12\times5=60$ phút.
 
 Khi kim dài đã qua số $6$, em còn đọc giờ theo cách "kém": $8$ giờ $50$ phút là $9$ giờ kém $10$ phút, vì từ $8$ giờ $50$ phút đến $9$ giờ còn $60-50=10$ phút.
 
-Em xem một đồng hồ khác.
+Em thử đọc theo cả hai cách nhé.
 
 :::diagram Đồng hồ trong ví dụ
 alt: Mặt đồng hồ có kim ngắn ở giữa số 4 và số 5, kim dài chỉ số 7
@@ -91,7 +91,7 @@ label 0,4.2 "12"
 Vậy đồng hồ chỉ $4$ giờ $35$ phút. Từ $4$ giờ $35$ phút đến $5$ giờ còn $60-35=25$ phút, nên ta cũng đọc là $5$ giờ kém $25$ phút.
 :::
 
-Bây giờ em tính khoảng thời gian giữa hai thời điểm.
+Bộ phim kéo dài bao lâu? Em thử tính nhé.
 
 :::example Một bộ phim
 Một bộ phim (số liệu giả định) chiếu từ $8$ giờ $45$ phút đến $10$ giờ $20$ phút. Hỏi bộ phim dài bao lâu?
@@ -127,7 +127,7 @@ Tiết học kết thúc lúc $7$ giờ $+$ $1$ giờ $5$ phút, tức là $8$ g
 
 ## Tháng và năm
 
-Một năm có $12$ tháng. Các tháng không có số ngày bằng nhau. Em dùng bảng sau để nhớ:
+Một năm có $12$ tháng. Những tháng nào dài nhất? Em thử tìm trong bảng dưới đây nhé.
 
 | Số ngày | Các tháng |
 |:-:|:--|
@@ -139,7 +139,7 @@ Một năm có $12$ tháng. Các tháng không có số ngày bằng nhau. Em d�
 Tháng $2$ có $28$ ngày, nhưng có năm tháng $2$ có $29$ ngày. Năm đó gọi là năm nhuận. Một năm thường có $365$ ngày, còn năm nhuận có $366$ ngày.
 :::
 
-Em dùng bảng để trả lời câu hỏi về số ngày.
+Em dò theo cột ghi số ngày để tìm các tháng cần chọn.
 
 :::example Tháng có $30$ ngày
 Trong các tháng $3$, $6$, $8$, $11$, những tháng nào có $30$ ngày?
@@ -149,7 +149,7 @@ Trong các tháng $3$, $6$, $8$, $11$, những tháng nào có $30$ ngày?
 Vậy tháng $6$ và tháng $11$ có $30$ ngày.
 :::
 
-Em tính số ngày của nhiều tháng liền nhau bằng phép cộng.
+Nếu muốn tính số ngày của mấy tháng liền nhau, em cộng những số nào?
 
 :::example Kì nghỉ hè
 Kì nghỉ hè của một trường (số liệu giả định) bắt đầu từ ngày $1$ tháng $6$ và kết thúc vào hết ngày $31$ tháng $8$. Hỏi kì nghỉ hè có bao nhiêu ngày?
@@ -186,12 +186,12 @@ $$30+31+31=92\ \text{(ngày)}.$$
 
 - Kim ngắn chỉ giờ, kim dài chỉ phút. Kim dài chỉ số $n$ là $n\times5$ phút; $1$ giờ $=60$ phút.
 - Giờ kém: $8$ giờ $50$ phút là $9$ giờ kém $10$ phút, vì $60-50=10$.
-- Tính khoảng thời gian: chia thành các đoạn (đến giờ tròn, rồi số giờ, rồi số phút lẻ) và cộng lại.
-- Một năm có $12$ tháng: các tháng $31$ ngày, $30$ ngày và tháng $2$ có $28$ hoặc $29$ ngày. Một năm có $365$ ngày, năm nhuận có $366$ ngày.
+- Em có thể chia khoảng thời gian thành từng đoạn dễ tính, rồi cộng thời gian của các đoạn lại.
+- Một năm có $12$ tháng. Có tháng dài $31$ ngày, có tháng dài $30$ ngày. Riêng tháng $2$ có $28$ hoặc $29$ ngày. Năm thường có $365$ ngày, năm nhuận có $366$ ngày.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Kim ngắn vừa đi qua số mấy?
+**Gợi ý cho bài đầu.** Em nhìn kim ngắn trước nhé. Kim vừa qua số mấy?
 
 :::exercise
 Kim ngắn của một đồng hồ ở giữa số $5$ và số $6$, kim dài chỉ số $6$. Đồng hồ chỉ mấy giờ?
@@ -201,7 +201,7 @@ Kim ngắn của một đồng hồ ở giữa số $5$ và số $6$, kim dài c
 
 **Gợi ý các bước:**
 1. Kim ngắn đã qua số nào?
-2. Tính số phút từ số mà kim dài chỉ.
+2. Em đếm thêm từng năm phút đến chỗ kim dài chỉ.
 
 ::solution
 Kim ngắn nằm giữa số $5$ và số $6$, tức là kim ngắn đã qua số $5$ nhưng chưa tới số $6$, nên đồng hồ chỉ $5$ giờ.
@@ -221,7 +221,7 @@ Kim ngắn của một đồng hồ ở gần số $8$ nhưng chưa tới số $
 **Kiến thức:** kim ngắn chưa tới số $8$ nghĩa là chưa tới $8$ giờ.
 
 **Gợi ý các bước:**
-1. Đồng hồ chỉ giờ nào, mấy phút?
+1. Kim ngắn qua số nào? Kim dài chỉ mấy phút?
 2. Còn bao nhiêu phút nữa thì tới $8$ giờ?
 
 ::solution
@@ -248,7 +248,7 @@ Viết $6$ giờ $40$ phút theo cách đọc có từ "kém".
 
 **Gợi ý các bước:**
 1. Giờ tròn kế tiếp là mấy giờ?
-2. Còn bao nhiêu phút nữa tới giờ đó?
+2. Em còn phải đếm thêm mấy phút để tới giờ tròn?
 
 ::solution
 Muốn đọc giờ theo cách có từ "kém", ta lấy giờ tròn kế tiếp rồi trừ đi số phút còn thiếu.
@@ -271,7 +271,7 @@ Vậy $6$ giờ $40$ phút đọc là $7$ giờ kém $20$ phút.
 
 **Gợi ý các bước:**
 1. Đổi $1$ giờ ra phút.
-2. Cộng với $25$ phút.
+2. Em cộng thêm $25$ phút nữa nhé.
 
 ::solution
 Ta có $1$ giờ $=60$ phút.
@@ -291,7 +291,7 @@ Một bộ phim (số liệu giả định) chiếu từ $9$ giờ $10$ phút đ
 **Kiến thức:** chia khoảng thời gian thành các đoạn dễ tính.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Tìm giờ bắt đầu và giờ kết thúc.
 2. Từ $9$ giờ $10$ phút đến $10$ giờ $10$ phút là bao lâu? Còn thêm bao nhiêu phút nữa tới $10$ giờ $55$ phút?
 3. Thử lại bằng cách tính số phút.
 
@@ -319,7 +319,7 @@ Trong các tháng $4$, $7$, $9$, $12$, những tháng nào có $31$ ngày?
 **Kiến thức:** dùng bảng số ngày của các tháng.
 
 **Gợi ý các bước:**
-1. Tìm từng tháng trong bảng.
+1. Dò từng tháng trong bảng.
 2. Chọn những tháng có $31$ ngày.
 
 ::solution
@@ -339,9 +339,9 @@ Học kì một của một trường (số liệu giả định) bắt đầu t
 **Kiến thức:** cộng số ngày của các tháng $9$, $10$, $11$, $12$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em cần tính gộp những tháng nào?
 2. Tìm số ngày của từng tháng trong bảng.
-3. Cộng lại.
+3. Cộng số ngày lại.
 
 ::solution
 Bài giải
@@ -392,7 +392,7 @@ Em hãy nhớ lại bài chia cho số có một chữ số. Một năm thườn
 **Kiến thức:** chia $365$ cho $7$, thương là số tuần, số dư là số ngày lẻ.
 
 **Gợi ý các bước:**
-1. Tính $365:7$.
+1. Tính $365:7$ để tìm số tuần trọn vẹn.
 2. Thử lại: thương $\times7+$ số dư.
 
 ::solution
@@ -415,7 +415,7 @@ Ngày $1$ tháng $3$ là thứ Hai. Hỏi ngày $1$ tháng $4$ của cùng năm 
 
 **Gợi ý các bước:**
 1. Từ ngày $1$ tháng $3$ đến ngày $1$ tháng $4$ có bao nhiêu ngày?
-2. Chia số ngày đó cho $7$, xem số dư.
+2. Chia cho $7$ rồi đếm tiếp số ngày lẻ theo số dư.
 
 ::solution
 Tháng $3$ có $31$ ngày, nên từ ngày $1$ tháng $3$ đến ngày $1$ tháng $4$ có $31$ ngày.

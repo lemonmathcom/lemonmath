@@ -11,9 +11,9 @@ minutes: 20
 - Giải bài toán có lời văn bằng phép cộng, phép trừ, có một hoặc hai bước tính.
 :::
 
-Một xưởng may (số liệu giả định) tháng Một may được $24\,365$ chiếc áo, tháng Hai may được $38\,478$ chiếc áo. Cả hai tháng xưởng may được bao nhiêu chiếc áo?
+Giả sử một xưởng may làm được $24\,365$ chiếc áo trong tháng Một và $38\,478$ chiếc áo trong tháng Hai. Em tính giúp xưởng xem cả hai tháng may được bao nhiêu chiếc áo nhé.
 
-Các số này có năm chữ số, nhưng cách tính không khác gì với số có bốn chữ số em đã học: chỉ có thêm một hàng ở bên trái. Bài này giúp em cộng và trừ các số đến $100\,000$ thật chắc tay.
+Em thử so cách đặt tính này với phép cộng hai số có bốn chữ số. Có thêm hàng nào bên trái? Khi cộng và trừ trong phạm vi $100\,000$, em vẫn bắt đầu từ hàng đơn vị.
 
 ## Phép cộng trong phạm vi 100 000
 
@@ -29,7 +29,7 @@ Em tách mỗi số theo hàng: $24\,365=20\,000+4\,000+300+60+5$ và $38\,478=3
 
 Gộp lại: $13+130+700+12\,000+50\,000=62\,843$.
 
-Em đặt tính cho các chữ số cùng hàng thẳng cột, rồi cộng từ phải sang trái:
+Tách từng hàng giúp em thấy rõ mình đang cộng những gì. Để viết gọn hơn, em đặt các chữ số cùng hàng thẳng cột rồi cộng từ phải sang trái:
 
 $$\begin{array}{r} 24\,365 \\ +\ 38\,478 \\ \hline 62\,843 \end{array}$$
 
@@ -157,14 +157,14 @@ $$35\,250+18\,400=53\,650\ \text{(kg)}.$$
 
 ## Tóm tắt
 
-- Muốn cộng hoặc trừ các số trong phạm vi $100\,000$, em đặt tính cho các chữ số **cùng hàng thẳng cột** rồi tính từ phải sang trái.
-- Cộng có nhớ: hàng nào có tổng từ $10$ trở lên thì viết chữ số hàng đơn vị của tổng và nhớ $1$ sang hàng bên trái.
+- Khi cộng hoặc trừ trong phạm vi $100\,000$, em viết các chữ số **cùng hàng thẳng cột**. Tính từ cột ngoài cùng bên phải sang trái.
+- Khi tổng ở một cột từ $10$ trở lên, em viết chữ số hàng đơn vị của tổng và nhớ $1$ sang cột bên trái.
 - Trừ có nhớ: chữ số ở số bị trừ nhỏ hơn thì thêm $10$ rồi trừ, viết kết quả và thêm $1$ vào chữ số ở số trừ của hàng bên trái.
-- Thử lại bằng phép tính ngược: nếu $a+b=c$ thì $c-b=a$. Bài toán hỏi "cả hai", "tất cả" là cộng; "còn lại" là trừ; nhớ ghi đơn vị trong đáp số.
+- Em có thể dùng phép trừ để thử lại phép cộng. Nếu $a+b=c$ thì $c-b=a$. Khi gộp hai lượng, em cộng. Khi bớt đi một phần để tìm phần còn lại, em trừ. Nhớ ghi đơn vị trong đáp số nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai chữ số hàng chục nghìn đã thẳng cột chưa?
+**Gợi ý cho bài đầu.** Em kiểm tra hai đầu của phép tính nhé. Các chữ số hàng đơn vị đã thẳng cột chưa? Còn hàng chục nghìn thì sao?
 
 :::exercise
 Đặt tính rồi tính: $23\,145+61\,432$.
@@ -173,8 +173,8 @@ $$35\,250+18\,400=53\,650\ \text{(kg)}.$$
 **Kiến thức:** đặt tính cho các chữ số cùng hàng thẳng cột, cộng từ phải sang trái.
 
 **Gợi ý các bước:**
-1. Viết $61\,432$ dưới $23\,145$, thẳng hàng.
-2. Cộng từng hàng, bắt đầu từ hàng đơn vị.
+1. Viết $61\,432$ dưới $23\,145$ sao cho các chữ số cùng hàng thẳng cột.
+2. Em cộng từ hàng đơn vị sang trái. Có cột nào cần nhớ không?
 
 ::solution
 Đặt tính: viết các chữ số cùng hàng thẳng cột với nhau, rồi cộng lần lượt từ phải sang trái.
@@ -199,8 +199,8 @@ Vậy $23\,145+61\,432=84\,577$.
 **Kiến thức:** hàng nào có tổng từ $10$ trở lên thì nhớ $1$ sang hàng bên trái.
 
 **Gợi ý các bước:**
-1. Đặt tính thẳng hàng.
-2. Cộng từng hàng, nhớ khi cần.
+1. Em đặt tính rồi nhìn xem hai chữ số hàng đơn vị đã thẳng cột chưa.
+2. Khi cộng từng cột, em nhớ cộng cả số nhớ từ cột bên phải nếu có.
 
 ::solution
 Đặt tính: viết các chữ số cùng hàng thẳng cột với nhau, rồi cộng lần lượt từ phải sang trái.
@@ -231,8 +231,8 @@ Vậy $36\,758+27\,495=64\,253$.
 **Kiến thức:** số bị trừ ở trên, số trừ ở dưới; trừ từ phải sang trái.
 
 **Gợi ý các bước:**
-1. Viết $25\,317$ dưới $87\,649$, thẳng hàng.
-2. Trừ từng hàng, bắt đầu từ hàng đơn vị.
+1. Em viết $25\,317$ dưới $87\,649$ rồi kiểm tra từng cặp chữ số cùng hàng.
+2. Bắt đầu ở hàng đơn vị, em trừ chữ số dưới khỏi chữ số trên rồi chuyển sang trái.
 
 ::solution
 Đặt tính: viết các chữ số cùng hàng thẳng cột với nhau, rồi trừ lần lượt từ phải sang trái.
@@ -257,8 +257,8 @@ Vậy $87\,649-25\,317=62\,332$.
 **Kiến thức:** $5$ không trừ được $8$ thì lấy $15$ trừ $8$, rồi nhớ $1$ sang hàng chục.
 
 **Gợi ý các bước:**
-1. Đặt tính thẳng hàng.
-2. Ở mỗi hàng, thêm $1$ vào chữ số ở số trừ rồi mới trừ.
+1. Đặt tính và nhìn hàng đơn vị. Chữ số trên bé hơn chữ số dưới, em làm thế nào?
+2. Khi có nhớ từ cột bên phải, em cộng $1$ vào chữ số dưới ở cột đang tính rồi mới trừ.
 
 ::solution
 Đặt tính: viết các chữ số cùng hàng thẳng cột với nhau, rồi trừ lần lượt từ phải sang trái.
@@ -289,8 +289,8 @@ Tìm $x$: $x+25\,360=70\,000$.
 **Kiến thức:** số hạng chưa biết bằng tổng trừ đi số hạng đã biết.
 
 **Gợi ý các bước:**
-1. Viết $x=70\,000-25\,360$.
-2. Đặt tính rồi trừ, sau đó thử lại.
+1. Muốn tìm số hạng chưa biết, em lấy tổng trừ đi số hạng đã biết. Em viết $x=70\,000-25\,360$.
+2. Tính hiệu rồi cộng lại với số hạng đã biết. Em có được tổng ban đầu không?
 
 ::solution
 Trong phép cộng, $x$ là số hạng chưa biết. Muốn tìm số hạng chưa biết, ta lấy tổng trừ đi số hạng đã biết.
@@ -312,8 +312,8 @@ Hai buổi biểu diễn ở một nhà thi đấu (số liệu giả định): 
 **Kiến thức:** "cả hai buổi" nghĩa là gộp lại: dùng phép cộng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
-2. Làm thế nào? Đặt tính rồi cộng.
+1. Muốn biết cả hai buổi có bao nhiêu khán giả, em cần gộp số khán giả của những tối nào?
+2. Em đặt hai số thẳng cột rồi cộng từ phải sang trái.
 3. Thử lại: tổng phải lớn hơn mỗi số hạng.
 
 ::solution
@@ -334,8 +334,8 @@ Chị Hoa có $100\,000$ đồng. Chị mua gạo hết $45\,500$ đồng và mu
 **Kiến thức:** số tiền còn lại bằng số tiền có trừ đi số tiền đã tiêu.
 
 **Gợi ý các bước:**
-1. Tìm số tiền chị Hoa đã tiêu: dùng phép cộng.
-2. Tìm số tiền còn lại: dùng phép trừ.
+1. Em cộng tiền mua gạo và tiền mua dầu ăn để biết chị Hoa đã tiêu bao nhiêu.
+2. Lấy số tiền chị Hoa có ban đầu trừ đi số tiền vừa tính được.
 
 ::solution
 Bài giải
@@ -360,8 +360,8 @@ Em hãy nhớ lại bài so sánh các số. Điền dấu $>$, $<$ hoặc $=$ v
 **Kiến thức:** tính vế trái, rồi so sánh với vế phải.
 
 **Gợi ý các bước:**
-1. Đặt tính $58\,760+9\,240$.
-2. So sánh kết quả với $68\,000$.
+1. Khi đặt tính $58\,760+9\,240$, em chú ý viết hai chữ số hàng đơn vị thẳng cột.
+2. So sánh tổng với $68\,000$ từ trái sang phải. Có cặp chữ số nào khác nhau không?
 
 ::solution
 Ta tính vế trái trước:
@@ -381,7 +381,7 @@ Nam tính $80\,000-35\,600=54\,400$. Em hãy dùng phép cộng để thử lạ
 **Kiến thức:** nếu $a-b=c$ thì $c+b=a$.
 
 **Gợi ý các bước:**
-1. Tính $54\,400+35\,600$.
+1. Để kiểm tra hiệu Nam tìm được, em tính $54\,400+35\,600$.
 2. Nếu tổng khác $80\,000$ thì tính lại $80\,000-35\,600$.
 
 ::solution
@@ -408,8 +408,8 @@ Tìm hiệu của số lớn nhất và số bé nhất có năm chữ số mà 
 **Kiến thức:** số lớn nhất xếp các chữ số từ lớn đến bé; số bé nhất có chữ số hàng chục nghìn bé nhất và khác $0$.
 
 **Gợi ý các bước:**
-1. Viết số lớn nhất và số bé nhất.
-2. Đặt tính rồi trừ.
+1. Em xếp các chữ số lớn nhất theo thứ tự giảm dần. Với số bé nhất, chữ số nào nhỏ nhất có thể đứng đầu?
+2. Em kiểm tra xem trong mỗi số có chữ số nào lặp lại không rồi lấy số lớn trừ số bé.
 
 ::solution
 Số có năm chữ số mà các chữ số đều khác nhau.

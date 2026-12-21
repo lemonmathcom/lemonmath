@@ -13,13 +13,13 @@ minutes: 25
 
 An and Binh have $24$ marbles in total, and An has $\dfrac{1}{3}$ as many marbles as Binh. How many marbles does each friend have?
 
-The question gives the sum and the ratio of two numbers. This lesson teaches you to use a bar model to find each number, then to do the same when you know the difference and the ratio.
+You know the total number of marbles and the ratio of the two shares. Try drawing a bar model to find each share. How would the model help if you knew the difference instead of the total?
 
 ## Finding two numbers from their sum and ratio
 
 ### Let's explore
 
-An has $\dfrac{1}{3}$ as many marbles as Binh, so if Binh's marbles are divided into $3$ equal parts, An's marbles are $1$ part of the same size. Draw a model:
+An has $\dfrac{1}{3}$ as many marbles as Binh. If you draw $3$ equal parts for Binh, you need just $1$ part of the same size for An. Here’s the bar model:
 
 :::diagram Bar model: An has 1 part, Binh has 3 parts, the total is 24
 alt: Two bars, An's bar is 1 part long and Binh's bar is 3 equal parts long, and the two bars together make 24
@@ -199,7 +199,7 @@ So the child is $7$ years old and the father is $35$ years old.
 - When you know the sum and the ratio: total number of parts $=$ the parts of the two numbers added; one part $=$ sum $\div$ total number of parts.
 - When you know the difference and the ratio: difference in parts $=$ parts of the larger number $-$ parts of the smaller number; one part $=$ difference $\div$ difference in parts.
 - Each number $=$ value of one part $\times$ number of parts of that number.
-- Always draw the bar model first, and check using the sum or difference and using the ratio.
+- Draw a bar model first. Check that your numbers give the correct sum or difference and the correct ratio.
 - Write the unit in the answer when the problem has a unit.
 
 ## Practice
@@ -281,7 +281,7 @@ Suppose two tanks hold $150$ litres of water altogether. The amount of water in 
 **What you need:** the first tank has $2$ parts and the second tank has $3$ parts.
 
 **Steps:**
-1. What do we know? What is asked? Draw a bar model.
+1. How many parts will you draw for each tank?
 2. Find the total number of parts, the value of one part, then the amount of water in each tank. Remember the unit.
 
 ::solution
@@ -422,7 +422,7 @@ Suppose a shop has $120$ kg less sticky rice than ordinary rice. The mass of sti
 **What you need:** "$120$ kg less" is the difference of the two numbers; sticky rice has $3$ parts and ordinary rice has $8$ parts.
 
 **Steps:**
-1. What do we know? What is asked? Find the difference in the number of parts.
+1. How many more parts does the longer bar have than the shorter one?
 2. Find one part, then the mass of each kind of rice. Remember the unit.
 
 ::solution

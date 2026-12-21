@@ -11,15 +11,15 @@ minutes: 20
 - Giải bài toán có lời văn bằng phép chia số thập phân.
 :::
 
-Một dải ruy băng dài $8{,}4$ m được cắt thành $4$ đoạn bằng nhau. Hỏi mỗi đoạn dài bao nhiêu mét?
+Em thử hình dung mình có một dải ruy băng dài $8{,}4$ m. Nếu cắt thành $4$ đoạn bằng nhau, mỗi đoạn dài bao nhiêu mét?
 
-Muốn biết, em phải chia $8{,}4$ cho $4$. Bài này dạy em cách chia số thập phân và cách đặt dấu phẩy ở thương.
+Để tìm độ dài mỗi đoạn, em chia $8{,}4$ cho $4$. Nhưng khi chia đến phần thập phân, em sẽ viết dấu phẩy ở đâu trong thương?
 
 ## Cùng khám phá
 
 Em đổi $8{,}4$ m $=84$ dm. Chia $84$ dm thành $4$ phần bằng nhau, mỗi phần là $84:4=21$ dm, tức là $2{,}1$ m. Vậy $8{,}4:4=2{,}1$.
 
-Ta có thể chia luôn không cần đổi: chia phần nguyên $8:4=2$, viết dấu phẩy ở thương, rồi chia chữ số hàng phần mười $4:4=1$. Thương là $2{,}1$.
+Có cần đổi đơn vị mỗi lần chia không? Em thử chia phần nguyên $8:4=2$, viết dấu phẩy ở thương rồi chia phần mười $4:4=1$. Thương là $2{,}1$.
 
 ![Chia số thập phân: thương không đổi. Cùng nhân số bị chia và số chia với 10.](/assets/img/lemonmath80/vi/LM-025-g5-dividing-decimals.svg)
 
@@ -143,7 +143,7 @@ Vậy $10:3\approx3{,}33$.
 - Chia số thập phân cho số tự nhiên: chia phần nguyên, viết dấu phẩy ở thương, rồi chia tiếp các chữ số thập phân.
 - Còn dư thì thêm chữ số $0$ vào bên phải số dư và chia tiếp, thương có thể là số thập phân.
 - Chia cho số thập phân: chuyển dấu phẩy ở cả số bị chia và số chia sang phải cùng số chữ số, rồi chia như chia cho số tự nhiên.
-- Có thể làm tròn thương khi phép chia không dừng, và thử lại bằng phép nhân.
+- Nếu phép chia không dừng, em có thể làm tròn thương rồi dùng phép nhân để kiểm tra.
 - Chia cho số bé hơn $1$ thì thương lớn hơn số bị chia.
 
 ## Luyện tập
@@ -195,7 +195,7 @@ Tính: a) $6{,}3:0{,}7$; b) $9{,}6:0{,}16$; c) $15:0{,}6$.
 **Kiến thức:** chuyển dấu phẩy ở cả số bị chia và số chia sang phải cùng số chữ số, rồi chia.
 
 **Gợi ý các bước:**
-1. Đếm số chữ số thập phân của số chia.
+1. Số chia có mấy chữ số sau dấu phẩy?
 2. Chuyển dấu phẩy ở số bị chia (thêm chữ số $0$ nếu thiếu), rồi chia.
 
 ::solution
@@ -269,7 +269,7 @@ Giả sử mua $3{,}5$ kg táo hết $87\,500$ đồng. Hỏi $1$ kg táo giá b
 **Kiến thức:** giá $1$ kg bằng tổng số tiền chia cho số ki-lô-gam.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Em biết tổng số tiền và số ki-lô-gam chưa?
 2. Chia $87\,500$ cho $3{,}5$. Nhớ ghi đơn vị.
 
 ::solution

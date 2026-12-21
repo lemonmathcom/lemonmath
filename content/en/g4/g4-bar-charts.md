@@ -10,13 +10,13 @@ minutes: 15
 - Compare bars by subtracting, and work out a total and a mean from a chart.
 :::
 
-The class library records how many books children borrow each day of the week, then draws a bar chart. Could you tell at a glance which day had the most books borrowed, and which day the fewest?
+The class library keeps a record of how many books pupils borrow each day. Look at the bar chart for the week. Can you spot the days when pupils borrowed the most books and the fewest?
 
-You already know how to read a list of data. But in a long list it is hard to see which number is big and which is small. A bar chart turns the data into bars of different heights, so you can compare them just by looking. Here is how to read one.
+To find the largest number in a long list, you might need to check every number. On a bar chart, you can compare the heights of the bars instead. Try it with the library figures.
 
 ## Let's explore
 
-Look at the chart below. It shows the books borrowed on each day.
+Look at the chart showing how many books pupils borrowed each day.
 
 :::diagram Books borrowed each day of the week
 alt: A bar chart with five bars for Monday to Friday, of heights 6, 10, 8, 12 and 4; the vertical axis shows 2, 4, up to 12
@@ -64,9 +64,9 @@ label 0.3,10 "10"
 label 0.3,12 "12"
 :::
 
-- The bars stand side by side, and each bar is one day: Mon is Monday, Tue is Tuesday, and so on.
-- On top of each bar is the number of books. The Monday bar shows $6$.
-- Along the left edge are the numbers $2, 4, 6, \ldots, 12$. These count the books.
+- Look below each bar to find the day it represents. Mon stands for Monday, Tue for Tuesday, and so on.
+- The number above each bar tells you how many books pupils borrowed that day. Monday’s bar shows $6$.
+- The numbers $2, 4, 6, \ldots, 12$ on the left show how many books each mark represents.
 
 The taller the bar, the more books. The Thursday bar is the tallest and shows $12$. The Friday bar is the shortest and shows $4$. So Thursday had the most borrowed and Friday the fewest. That answers the question at the start, just by comparing heights.
 
@@ -78,7 +78,7 @@ To read a bar chart, do three things: read the title and the two axes to see wha
 
 ## Examples
 
-We start with the easiest job: reading the number on top of each bar.
+Choose a day and read the number above its bar.
 
 :::example Reading the chart
 Use the chart above. a) How many books were borrowed on Tuesday? b) Which day had the most, and how many books? c) Which day had the fewest?
@@ -145,11 +145,11 @@ Most of these slips come from rushing. Read slowly, and count the bars once more
 
 ## Summary
 
-- A bar chart uses bars to show data; a taller bar means a bigger value.
-- The horizontal axis shows the things compared; the vertical axis shows the values.
-- Read the value on top of each bar.
-- To find how many more: subtract the smaller from the larger.
-- Total: add all the bars; mean: divide the total by the number of bars.
+- A bar chart shows data using bars. The taller the bar, the greater the value.
+- Read the labels along the horizontal axis and the values on the vertical axis.
+- If a bar has a number above it, you can read its value directly.
+- To find the difference, subtract the smaller value from the larger one.
+- Add the values to find the total. For the mean, divide the total by the number of bars.
 So the tallest bar is the day with the most books, and the shortest bar is the day with the fewest. Remember to read the top of the bar. A few practice questions will make it stick.
 
 ## Practice
@@ -165,7 +165,7 @@ On which day were the fewest books borrowed, and how many?
 **What you need:** the shortest bar is the smallest value.
 
 **Steps:**
-1. Find the shortest bar.
+1. Which bar is shortest?
 2. Read the number on top of it.
 
 ::solution
@@ -185,7 +185,7 @@ How many more books were borrowed on Tuesday than on Friday?
 **What you need:** to find how many more, subtract the smaller from the larger.
 
 **Steps:**
-1. Read the number of books on the two days.
+1. Which numbers appear above the bars for Tuesday and Friday?
 2. Subtract the smaller from the larger.
 
 ::solution
@@ -208,7 +208,7 @@ Remember the last lesson: write the list of data for the chart in order from Mon
 **What you need:** write the list in the order given; when putting in order, write every number.
 
 **Steps:**
-1. Read the number on top of each bar from left to right.
+1. From left to right, write down the number above each bar.
 2. Put the numbers in order from smallest to largest.
 
 ::solution
@@ -229,7 +229,7 @@ On which day were exactly twice as many books borrowed as on Friday?
 **What you need:** twice as many means multiply by $2$.
 
 **Steps:**
-1. Work out Friday's number times $2$.
+1. Multiply the number of books borrowed on Friday by $2$.
 2. Find the day with that number.
 
 ::solution
@@ -252,7 +252,7 @@ A bar chart shows how many children like each sport: the football bar is $12$ ta
 **What you need:** each bar is the number of children for one sport; each child chooses only one sport.
 
 **Steps:**
-1. Ask: does "in all" mean putting together or comparing?
+1. If each child chooses just one sport, should you combine the groups or compare them?
 2. Add the numbers on top of the bars.
 
 ::solution
@@ -275,7 +275,7 @@ Ha said: "Thursday had $12$ books and Friday had $4$ books, so Thursday had $12+
 **What you need:** "how many more" is the difference of two numbers.
 
 **Steps:**
-1. Look at which operation Ha used.
+1. Did Ha find the sum or the difference?
 2. Redo it with the correct operation.
 
 ::solution
@@ -301,7 +301,7 @@ c) On average, how many trees did each class plant?
 **What you need:** the number of trees is the number of marks times $5$.
 
 **Steps:**
-1. Multiply each bar's marks by $5$.
+1. Each mark represents $5$ trees. How many trees did each class plant?
 2. Subtract the least from the greatest.
 3. Add the four numbers and divide by $4$.
 
@@ -327,9 +327,9 @@ A chart has three bars A, B and C. Bar C is $5$ tall. Bar B is $3$ taller than b
 **What you need:** taller by some amount means add that amount.
 
 **Steps:**
-1. Find bar B from bar C.
+1. How can the height of bar C help you find the height of bar B?
 2. Find bar A from bar B.
-3. Add the three bars.
+3. Add the heights of all three bars.
 
 ::solution
 Bar C is $5$ tall.

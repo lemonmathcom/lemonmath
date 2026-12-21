@@ -11,20 +11,20 @@ minutes: 25
 - Rút gọn kết quả và giải bài toán có lời văn bằng phép cộng, phép trừ phân số.
 :::
 
-Giả sử cuộn ruy-băng dài $1$ m, Lan cắt ra $\dfrac{1}{2}$ m để làm nơ và $\dfrac{1}{3}$ m để buộc quà.
+Lan có một cuộn ruy-băng dài $1$ m. Bạn cắt $\dfrac{1}{2}$ m để làm nơ, rồi cắt thêm $\dfrac{1}{3}$ m để buộc quà.
 
-Lan đã dùng tất cả bao nhiêu mét ruy-băng? Cuộn ruy-băng còn lại bao nhiêu mét? Hai phân số $\dfrac{1}{2}$ và $\dfrac{1}{3}$ khác mẫu số nên em chưa cộng ngay được. Bài này dạy em cách cộng và trừ phân số.
+Lan dùng tất cả bao nhiêu mét ruy-băng và còn lại bao nhiêu mét? Một nửa mét và một phần ba mét dài khác nhau. Em thử nghĩ xem có thể viết $\dfrac{1}{2}$ và $\dfrac{1}{3}$ dưới dạng hai phân số cùng mẫu số nào nhé.
 
 ## Phép cộng phân số
 
 ### Cùng khám phá
 
-Em chia một băng giấy thành $7$ phần bằng nhau, tô $2$ phần rồi tô tiếp $3$ phần nữa để có tổng số phần tô là $2+3=5$ phần, tức là $\dfrac{5}{7}$ băng giấy.
+Em hãy chia một băng giấy thành $7$ phần bằng nhau. Tô màu $2$ phần rồi tô thêm $3$ phần nữa. Đếm lại, em có $2+3=5$ phần đã tô màu, tức là $\dfrac{5}{7}$ băng giấy.
 $$\dfrac{2}{7}+\dfrac{3}{7}=\dfrac{2+3}{7}=\dfrac{5}{7}.$$
 
-Hai phân số này cùng mẫu số nên các phần có cùng độ lớn, và ta chỉ cộng số phần: cộng các tử số, giữ nguyên mẫu số.
+Các phần đều bằng nhau. Khi tô thêm, em chỉ thay đổi số phần đã tô. Vì thế, em cộng hai tử số và giữ nguyên mẫu số.
 
-Với $\dfrac{1}{2}$ và $\dfrac{1}{3}$, các phần có độ lớn khác nhau nên chưa cộng được. Em quy đồng mẫu số về $6$ rồi cộng:
+Còn $\dfrac{1}{2}$ và $\dfrac{1}{3}$ thì sao? Để đếm các phần có cùng độ dài, em quy đồng về mẫu số $6$ rồi cộng.
 $$\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}.$$
 
 :::theorem Cộng hai phân số
@@ -67,7 +67,7 @@ Vậy $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{5}{6}$.
 
 :::
 
-Tổng của hai phân số có thể lớn hơn $1$.
+Em thử đoán xem tổng của hai phân số có thể lớn hơn $1$ không.
 
 :::example Tổng lớn hơn 1
 Tính $\dfrac{3}{4}+\dfrac{5}{6}$.
@@ -85,10 +85,10 @@ Vậy $\dfrac{3}{4}+\dfrac{5}{6}=\dfrac{19}{12}$.
 
 ### Cùng khám phá
 
-Em chia băng giấy thành $7$ phần bằng nhau. Có $5$ phần được tô, em xoá bớt $2$ phần. Còn lại $5-2=3$ phần, tức là $\dfrac{3}{7}$ băng giấy:
+Trên băng giấy đã chia thành $7$ phần bằng nhau, em có $5$ phần đã tô màu. Nếu xoá màu ở $2$ phần, em còn $5-2=3$ phần đã tô, tức là $\dfrac{3}{7}$ băng giấy.
 $$\dfrac{5}{7}-\dfrac{2}{7}=\dfrac{5-2}{7}=\dfrac{3}{7}.$$
 
-Quay lại cuộn ruy-băng dài $1$ m. Em đã dùng $\dfrac{5}{6}$ m, vậy còn lại $1-\dfrac{5}{6}$ m. Em viết $1=\dfrac{6}{6}$ rồi trừ:
+Cuộn ruy-băng của Lan dài $1$ m. Lan đã dùng $\dfrac{5}{6}$ m, nên độ dài còn lại là $1-\dfrac{5}{6}$ m. Em hãy viết $1=\dfrac{6}{6}$ rồi trừ.
 $$1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}{6}.$$
 
 :::theorem Trừ hai phân số
@@ -97,7 +97,7 @@ $$1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}{6}.$$
 - **Số $1$ trừ một phân số:** viết $1=\dfrac{n}{n}$ với $n$ là mẫu số của phân số đó, rồi trừ.
 :::
 
-Vì sao viết $1=\dfrac{6}{6}$? Một cuộn ruy-băng nguyên vẹn gồm $6$ phần sáu, nên $1=\dfrac{6}{6}$, và việc trừ $\dfrac{5}{6}$ chỉ còn là trừ số phần cùng cỡ.
+Vì sao ta viết $1=\dfrac{6}{6}$? Hãy hình dung cả cuộn ruy-băng được chia thành $6$ phần bằng nhau. Khi viết $1=\dfrac{6}{6}$, em có thể trừ $\dfrac{5}{6}$ bằng cách đếm xem còn lại mấy phần.
 
 :::example Trừ hai phân số cùng mẫu số
 Tính $\dfrac{7}{9}-\dfrac{4}{9}$.
@@ -167,15 +167,15 @@ Số mét ruy-băng còn lại là $1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\df
 
 ## Tóm tắt
 
-- Cộng hoặc trừ hai phân số cùng mẫu số: cộng hoặc trừ các tử số, giữ nguyên mẫu số.
-- Khác mẫu số: quy đồng mẫu số rồi cộng hoặc trừ.
-- Số $1$ trừ một phân số: viết $1=\dfrac{n}{n}$ rồi trừ.
+- Nếu hai phân số cùng mẫu số, em cộng hoặc trừ hai tử số và giữ nguyên mẫu số.
+- Nếu hai mẫu số khác nhau, em quy đồng trước rồi mới cộng hoặc trừ.
+- Khi lấy $1$ trừ một phân số, em viết $1=\dfrac{n}{n}$ với mẫu số của phân số đó rồi trừ.
 - Rút gọn kết quả đến phân số tối giản khi có thể.
 - Thử lại phép trừ bằng phép cộng: $\dfrac{5}{6}+\dfrac{1}{6}=1$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cả hai phân số đang đếm những phần có cùng kích thước không?
+**Gợi ý cho bài đầu.** Trước khi cộng, em hãy xem các phần được đếm có bằng nhau không.
 
 :::exercise
 Tính $\dfrac{3}{10}+\dfrac{4}{10}$.
@@ -185,7 +185,7 @@ Tính $\dfrac{3}{10}+\dfrac{4}{10}$.
 
 **Gợi ý các bước:**
 1. Hai phân số có cùng mẫu số nào?
-2. Cộng hai tử số.
+2. Em cộng hai tử số và giữ nguyên số nào?
 
 ::solution
 Hai phân số có cùng mẫu số $10$ nên ta cộng hai tử số và giữ nguyên mẫu số.
@@ -207,7 +207,7 @@ Tính $\dfrac{5}{12}+\dfrac{1}{12}$ và rút gọn kết quả.
 
 **Gợi ý các bước:**
 1. Cộng hai tử số.
-2. Rút gọn phân số.
+2. Cả tử số và mẫu số cùng chia hết cho số nào lớn hơn một?
 
 ::solution
 Hai phân số có cùng mẫu số $12$ nên ta cộng hai tử số và giữ nguyên mẫu số:
@@ -228,7 +228,7 @@ Tính $\dfrac{2}{5}+\dfrac{1}{3}$.
 **Kiến thức:** khác mẫu số thì quy đồng mẫu số trước.
 
 **Gợi ý các bước:**
-1. Mẫu số chung là $5\times3$.
+1. Vì sao em có thể chọn $5\times3$ làm mẫu số chung?
 2. Quy đồng rồi cộng hai tử số.
 
 ::solution
@@ -253,7 +253,7 @@ Tính $\dfrac{7}{12}+\dfrac{5}{6}$.
 
 **Gợi ý các bước:**
 1. Đổi $\dfrac{5}{6}$ thành phân số có mẫu số $12$.
-2. Cộng hai phân số cùng mẫu số.
+2. Bây giờ hai phân số đã cùng mẫu số chưa?
 
 ::solution
 Hai phân số khác mẫu số. Vì $12$ chia hết cho $6$ nên ta chọn mẫu số chung là $12$ và chỉ cần quy đồng phân số $\dfrac{5}{6}$:
@@ -275,7 +275,7 @@ Tính $\dfrac{11}{15}-\dfrac{4}{15}$.
 
 **Gợi ý các bước:**
 1. Trừ hai tử số.
-2. Xem kết quả có rút gọn được không.
+2. Em còn rút gọn được kết quả không?
 
 ::solution
 Hai phân số có cùng mẫu số $15$ nên ta trừ hai tử số và giữ nguyên mẫu số:
@@ -296,7 +296,7 @@ Tính $\dfrac{3}{4}-\dfrac{2}{5}$.
 
 **Gợi ý các bước:**
 1. Mẫu số chung là $4\times5$.
-2. Quy đồng rồi trừ hai tử số.
+2. Sau khi quy đồng, em lấy tử số nào trừ tử số nào?
 
 ::solution
 Hai phân số khác mẫu số nên ta quy đồng mẫu số. Mẫu số chung là $20$ vì $20=4\times5$.
@@ -319,7 +319,7 @@ Bác Hai trồng rau trên $\dfrac{2}{5}$ diện tích mảnh vườn và trồn
 **Kiến thức:** cả mảnh vườn là $1$; phần còn lại bằng $1$ trừ phần đã trồng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Muốn biết diện tích đã trồng rau và hoa chiếm bao nhiêu phần vườn, em làm phép tính gì?
 2. Cộng $\dfrac{2}{5}+\dfrac{1}{4}$ rồi lấy $1$ trừ kết quả.
 
 ::solution
@@ -343,7 +343,7 @@ Giả sử một chiếc can đựng $\dfrac{3}{4}$ lít nước. Người ta r�
 **Kiến thức:** số nước còn lại bằng số nước ban đầu trừ số nước rót ra.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Rót nước ra thì lượng nước trong can tăng hay giảm?
 2. Trừ $\dfrac{3}{4}-\dfrac{1}{3}$ sau khi quy đồng mẫu số.
 
 ::solution
@@ -368,7 +368,7 @@ Em hãy nhớ lại bài so sánh phân số. Hãy tính $\dfrac{2}{3}+\dfrac{1}
 
 **Gợi ý các bước:**
 1. $6$ chia hết cho $3$; đổi $\dfrac{2}{3}$ thành phân số có mẫu số $6$.
-2. Cộng, rồi so sánh với $\dfrac{5}{6}$.
+2. Tổng em tìm được so với $\dfrac{5}{6}$ thế nào?
 
 ::solution
 Ta quy đồng phân số $\dfrac{2}{3}$ về mẫu số $6$ (vì $6=3\times2$):
@@ -392,7 +392,7 @@ Tính tổng $\dfrac{1}{2}+\dfrac{1}{4}+\dfrac{1}{8}+\dfrac{1}{16}$. Tổng này
 
 **Gợi ý các bước:**
 1. Viết mỗi phân số với mẫu số $16$.
-2. Cộng các tử số, rồi so với $\dfrac{16}{16}$.
+2. Cộng các tử số, rồi xem tổng còn thiếu bao nhiêu để bằng $\dfrac{16}{16}$.
 
 ::solution
 Mẫu số chung của các phân số là $16$ vì $16$ chia hết cho $2$, $4$, $8$. Ta quy đồng:

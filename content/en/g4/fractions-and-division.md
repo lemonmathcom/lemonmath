@@ -10,20 +10,20 @@ minutes: 15
 - Solve sharing problems whose answer is a fraction.
 :::
 
-A teacher shares $3$ cakes equally among $4$ children. What part of a cake does each child get? There are fewer cakes than children, so nobody gets a whole cake. How much do they get, then?
+A teacher shares $3$ identical cakes equally among $4$ children. There are fewer cakes than children, so each child gets less than a whole cake. How would you cut the cakes to find each child’s exact share?
 
-You know that $12\div4=3$, a division that works out exactly. But $3\div4$ does not divide exactly, and we need a new kind of number to write the answer. That number is the fraction you have just learned. With it, even a division that does not work out exactly has an answer we can write down.
+You know that $12\div4=3$. This time, the answer to $3\div4$ is less than one and is not a whole number. Try using a fraction to describe how much cake each child gets.
 
 ## Let's explore
 
-We share step by step, just as the teacher would.
+Follow the teacher as she shares the cakes step by step.
 
 - Cut each cake into $4$ equal pieces. Each piece is $\dfrac{1}{4}$ of a cake.
 - Each child takes $1$ piece from the first cake, $1$ piece from the second cake and $1$ piece from the third cake.
 - So each child has $3$ pieces, and each piece is $\dfrac{1}{4}$ of a cake.
-Cut equally and share equally, and every child gets the same amount.
+Each child gets one piece from each cake. All the pieces are the same size.
 
-Each child gets $\dfrac{3}{4}$ of a cake. Notice that $3\div4=\dfrac{3}{4}$. Division and fractions are two ways of writing the same thing.
+Together, the pieces give each child $\dfrac{3}{4}$ of a cake. We write $3\div4=\dfrac{3}{4}$. Where can you see the number of cakes and the number of children in the fraction?
 
 :::graph On the number line: 3 ÷ 4 is the point 3/4, between 0 and 1
 alt: A number line from 0 to 1 cut into 4 equal parts, with the points 0, 3/4 and 1 marked
@@ -106,10 +106,10 @@ So each piece is $\dfrac{9}{4}$ m long, and the fraction $\dfrac{9}{4}$ is the q
 
 ## Summary
 
-- $a\div b=\dfrac{a}{b}$ with $b\neq0$: the dividend is the numerator and the divisor is the denominator.
+- In $a\div b=\dfrac{a}{b}$ with $b\neq0$, write the dividend as the numerator and the divisor as the denominator.
 - Example: $3\div4=\dfrac{3}{4}$.
 - A fraction can have a numerator larger than its denominator, for example $5\div4=\dfrac{5}{4}$.
-- A whole number $a$ can be written as $\dfrac{a}{1}$; the number $1$ can be written as $\dfrac{b}{b}$.
+- Write a whole number $a$ as $\dfrac{a}{1}$. You can also write $1$ as $\dfrac{b}{b}$ whenever the denominator is non-zero.
 - We never divide by $0$.
 Back to the cakes: when a division does not come out exactly, the answer is not lost. It sits right there in the fraction. Remember the dividend goes on top and the divisor underneath. Try the practice section to make it feel natural.
 
@@ -124,8 +124,8 @@ Write the quotient of $3\div5$ as a fraction.
 **What you need:** $a\div b=\dfrac{a}{b}$.
 
 **Steps:**
-1. The dividend is the numerator.
-2. The divisor is the denominator.
+1. Which number comes before the division sign?
+2. Where does the divisor go in the fraction?
 
 ::solution
 The quotient of a whole number divided by a non-zero whole number can be written as a fraction, where the numerator is the dividend and the denominator is the divisor.
@@ -145,7 +145,7 @@ Share $4$ cakes equally among $6$ children. What part of a cake does each child 
 **What you need:** sharing equally means dividing; write the quotient as a fraction.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many cakes are there? How many children share them?
 2. Write the division, then the fraction.
 
 ::solution
@@ -168,7 +168,7 @@ Remember the last lesson: a shape is cut into $9$ equal parts and $7$ parts are 
 **What you need:** the numerator is the number of coloured parts, the denominator is the number of equal parts; $\dfrac{a}{b}=a\div b$.
 
 **Steps:**
-1. Write the fraction.
+1. Which fraction shows the coloured part?
 2. Write the division whose dividend is the numerator.
 
 ::solution
@@ -190,7 +190,7 @@ Write each whole number as a fraction with denominator $1$: a) $5$; b) $12$. Wri
 
 **Steps:**
 1. Put $1$ under the whole number.
-2. For the number $1$, make the numerator equal to the denominator.
+2. For the fraction to equal $1$, what must its numerator equal?
 
 ::solution
 Every whole number can be written as a fraction with denominator $1$: the numerator is the number itself, because dividing a number by $1$ gives the same number.
@@ -217,7 +217,7 @@ Why can we not write $5\div0$ as a fraction?
 
 **Steps:**
 1. What is the divisor of $5\div0$?
-2. Can the denominator be that number?
+2. Can you use that divisor as a denominator?
 
 ::solution
 To write the quotient of $5\div0$ as a fraction, the divisor $0$ would have to become the denominator, giving the fraction $\dfrac{5}{0}$.
@@ -236,7 +236,7 @@ Ha wrote: "$2\div3=\dfrac{3}{2}$." Where did Ha go wrong? Write it correctly.
 **What you need:** $a\div b=\dfrac{a}{b}$: the dividend goes on top.
 
 **Steps:**
-1. Which number is the dividend?
+1. Which number is the dividend in Ha’s calculation?
 2. Does the dividend go in the numerator or the denominator?
 
 ::solution
@@ -263,7 +263,7 @@ c) Share $6$ litres of water equally into $6$ bottles. How many litres in each b
 
 **Steps:**
 1. Write the division for each part.
-2. Write the quotient as a fraction.
+2. How would you write the quotient as a fraction?
 
 ::solution
 Solution

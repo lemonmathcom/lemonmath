@@ -11,15 +11,15 @@ minutes: 20
 - Giải bài toán có lời văn bằng phép cộng, phép trừ, có một hoặc hai bước tính.
 :::
 
-Một công ty (số liệu giả định) quý I thu được $348\,650\,000$ đồng, quý II thu được $275\,480\,000$ đồng. Hỏi cả hai quý công ty thu được bao nhiêu đồng?
+Giả sử một công ty thu được $348\,650\,000$ đồng trong quý I và $275\,480\,000$ đồng trong quý II. Em tính thế nào để biết cả hai quý công ty thu được bao nhiêu đồng?
 
-Các số này có chín chữ số, nhưng cách tính vẫn như với số có ít chữ số: em đặt tính thẳng hàng rồi tính từ phải sang trái. Bài này giúp em làm cả phép cộng và phép trừ với các số lớn.
+Em thấy mỗi số có tới chín chữ số. Em sẽ viết hai số thế nào để hàng đơn vị thẳng hàng đơn vị, hàng chục thẳng hàng chục? Cách đặt tính này dùng được cho cả phép cộng và phép trừ.
 
 ## Phép cộng các số có nhiều chữ số
 
 ### Cùng khám phá
 
-Em xếp các chữ số cùng hàng thẳng cột với nhau rồi tiến hành cộng từ phải qua trái.
+Em đặt các chữ số cùng hàng thẳng cột. Bắt đầu từ cột ngoài cùng bên phải, em cộng dần sang trái.
 
 $$\begin{array}{r} 348\,650\,000 \\ +\ 275\,480\,000 \\ \hline 624\,130\,000 \end{array}$$
 
@@ -77,7 +77,7 @@ Muốn trừ các số có nhiều chữ số:
 3. Viết kết quả.
 :::
 
-Vì sao lại nhớ $1$? Khi lấy thêm $10$ đơn vị ở một hàng, ta đã "mượn" $1$ đơn vị của hàng bên trái. Muốn hiệu không đổi, ta trả lại bằng cách thêm $1$ vào chữ số ở số trừ của hàng đó.
+Vì sao phải nhớ $1$? Thêm $10$ đơn vị vào số bị trừ ở một hàng tức là thêm $1$ đơn vị ở hàng bên trái. Để hiệu không đổi, em cũng thêm $1$ vào số trừ ở hàng bên trái ấy.
 
 Ta bắt đầu với phép trừ có nhớ.
 
@@ -161,11 +161,11 @@ $$800\,000\,000-624\,130\,000=175\,870\,000\ \text{(đồng)}.$$
 - Cộng, trừ các số có nhiều chữ số: đặt tính cho các chữ số **cùng hàng thẳng cột**, rồi tính từ phải sang trái.
 - Cộng có nhớ: hàng nào có tổng từ $10$ trở lên thì viết chữ số hàng đơn vị của tổng và nhớ $1$ sang hàng bên trái.
 - Trừ có nhớ: chữ số ở số bị trừ nhỏ hơn thì thêm $10$ rồi trừ, viết kết quả và thêm $1$ vào chữ số ở số trừ của hàng bên trái.
-- Thử lại bằng phép tính ngược: nếu $a+b=c$ thì $c-b=a$. Ước lượng bằng làm tròn để kiểm tra kết quả.
+- Em thử lại bằng phép tính ngược. Nếu $a+b=c$ thì $c-b=a$. Em cũng có thể làm tròn để ước lượng kết quả.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em có thể kiểm tra hai số đã thẳng hàng bằng cách nhìn cột nào?
+**Gợi ý cho bài đầu.** Em nhìn từ bên phải xem hai chữ số hàng đơn vị đã thẳng cột chưa.
 
 :::exercise
 Đặt tính rồi tính: $524\,163+365\,214$.
@@ -175,7 +175,7 @@ $$800\,000\,000-624\,130\,000=175\,870\,000\ \text{(đồng)}.$$
 
 **Gợi ý các bước:**
 1. Viết $365\,214$ dưới $524\,163$, thẳng hàng.
-2. Cộng từng hàng, bắt đầu từ hàng đơn vị.
+2. Cộng từ hàng đơn vị. Có hàng nào cần nhớ không?
 
 ::solution
 Đặt tính sao cho các chữ số cùng hàng thẳng cột với nhau, rồi cộng lần lượt từ phải sang trái:
@@ -200,7 +200,7 @@ Vậy $524\,163+365\,214=889\,377$.
 
 **Gợi ý các bước:**
 1. Đặt tính thẳng hàng.
-2. Cộng từng hàng, nhớ khi cần.
+2. Cột nào cần nhớ sang cột bên trái?
 
 ::solution
 Đặt tính sao cho các chữ số cùng hàng thẳng cột với nhau, rồi cộng lần lượt từ phải sang trái:
@@ -233,7 +233,7 @@ Vậy $387\,659+549\,874=937\,533$.
 
 **Gợi ý các bước:**
 1. Viết $413\,521$ dưới $976\,842$, thẳng hàng.
-2. Trừ từng hàng, bắt đầu từ hàng đơn vị.
+2. Bắt đầu ở hàng đơn vị, trừ số dưới khỏi số trên.
 
 ::solution
 Đặt tính sao cho các chữ số cùng hàng thẳng cột với nhau, rồi trừ lần lượt từ phải sang trái:
@@ -258,7 +258,7 @@ Vậy $976\,842-413\,521=563\,321$.
 
 **Gợi ý các bước:**
 1. Đặt tính thẳng hàng.
-2. Ở mỗi hàng, thêm $1$ vào chữ số ở số trừ rồi mới trừ.
+2. Nếu cột trước có nhớ, em cộng $1$ vào chữ số dưới rồi trừ.
 
 ::solution
 Đặt tính sao cho các chữ số cùng hàng thẳng cột với nhau, rồi trừ lần lượt từ phải sang trái:
@@ -291,7 +291,7 @@ Tìm $x$: $x+245\,780=1\,000\,000$.
 
 **Gợi ý các bước:**
 1. Viết $x=1\,000\,000-245\,780$.
-2. Đặt tính rồi trừ, sau đó thử lại.
+2. Tính hiệu rồi dùng phép cộng để thử lại.
 
 ::solution
 Trong phép cộng $x+245\,780=1\,000\,000$, $x$ là số hạng chưa biết. Muốn tìm số hạng chưa biết, ta lấy tổng trừ đi số hạng đã biết:
@@ -311,7 +311,7 @@ Hai huyện (số liệu giả định) có $156\,480$ người và $238\,765$ n
 **Kiến thức:** "cả hai huyện" nghĩa là gộp lại: dùng phép cộng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Muốn biết dân số cả hai huyện, em làm gì?
 2. Làm thế nào? Đặt tính rồi cộng.
 3. Thử lại: tổng phải lớn hơn mỗi số hạng.
 
@@ -333,7 +333,7 @@ Một kho (số liệu giả định) có $650\,000$ kg gạo. Kho xuất đi $2
 **Kiến thức:** số gạo còn lại bằng số gạo ban đầu trừ đi số gạo đã xuất.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Kho đã xuất đi bao nhiêu gạo?
 2. Đặt tính rồi trừ.
 3. Thử lại bằng phép cộng.
 
@@ -356,7 +356,7 @@ Em hãy nhớ lại bài làm tròn số. Tính $468\,957+376\,849$ rồi làm t
 
 **Gợi ý các bước:**
 1. Tính tổng $468\,957+376\,849$.
-2. Nhìn chữ số hàng chục nghìn rồi làm tròn.
+2. Để làm tròn tổng, em xét chữ số hàng chục nghìn.
 
 ::solution
 Trước hết ta tính tổng:
@@ -378,7 +378,7 @@ Nam tính $500\,000-237\,469=363\,531$. Em hãy dùng phép cộng để thử l
 **Kiến thức:** nếu $a-b=c$ thì $c+b=a$.
 
 **Gợi ý các bước:**
-1. Tính $363\,531+237\,469$.
+1. Thử lại bằng phép cộng $363\,531+237\,469$.
 2. Nếu tổng khác $500\,000$ thì tính lại $500\,000-237\,469$.
 
 ::solution
@@ -404,7 +404,7 @@ Tìm hiệu của số lớn nhất và số bé nhất có sáu chữ số mà 
 **Kiến thức:** số lớn nhất xếp các chữ số từ lớn đến bé; số bé nhất có chữ số hàng trăm nghìn bé nhất và khác $0$.
 
 **Gợi ý các bước:**
-1. Viết số lớn nhất và số bé nhất.
+1. Chọn các chữ số khác nhau. Hàng trăm nghìn có thể là chữ số nào?
 2. Đặt tính rồi trừ.
 
 ::solution

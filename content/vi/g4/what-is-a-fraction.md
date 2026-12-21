@@ -10,22 +10,22 @@ minutes: 15
 - Biểu diễn phân số bằng hình và trên trục số.
 :::
 
-Em thử nghĩ đến chuyện chia bánh pizza. Chiếc bánh này được cắt thành $4$ phần bằng nhau. Lan ăn $1$ phần, Nam ăn $3$ phần. Mỗi bạn ăn mấy phần của chiếc bánh? Có phải ta viết được phần ấy bằng một số không?
+Một chiếc pizza được cắt thành $4$ phần bằng nhau. Lan ăn $1$ phần, còn Nam ăn $3$ phần. Nếu muốn nói chính xác mỗi bạn ăn bao nhiêu phần của cả chiếc bánh, em sẽ viết thế nào?
 
-Số tự nhiên không viết được "một phần tư" hay "ba phần tư". Số tự nhiên đếm những chiếc bánh nguyên thì tốt, nhưng một phần của chiếc bánh thì chưa có số nào để viết. Em sẽ học một loại số mới để viết các phần của một cái nguyên. Nhờ nó, ta nói được chính xác mỗi bạn đã ăn bao nhiêu.
+Em có thể dùng số tự nhiên để đếm những chiếc bánh nguyên. Nhưng làm sao để viết “một phần tư” hay “ba phần tư” chiếc bánh? Hôm nay, em sẽ dùng phân số để diễn tả phần bánh mỗi bạn ăn, rồi tìm vị trí của các phân số ấy trên trục số.
 
 ## Cùng khám phá
 
-Ta đi từng bước nhỏ, từ chiếc bánh của Lan và Nam.
+Em hãy hình dung từng phần bánh của Lan và Nam nhé.
 
 - Chiếc bánh được cắt thành $4$ phần **bằng nhau**. Số $4$ cho biết chiếc bánh có bao nhiêu phần bằng nhau.
 - Lan ăn $1$ phần. Ta viết số phần Lan ăn là $\dfrac{1}{4}$, đọc là "một phần tư".
 - Nam ăn $3$ phần. Ta viết $\dfrac{3}{4}$, đọc là "ba phần tư".
 - Lan và Nam ăn cả $4$ phần, tức ăn hết cả chiếc bánh. Ta viết $\dfrac{4}{4}=1$.
 
-Bốn dòng này đều nói về cùng một chiếc bánh, chỉ khác số phần ta lấy.
+Cả hai bạn cùng ăn một chiếc bánh. Số phần mỗi bạn lấy khác nhau thế nào?
 
-Ta cũng đặt các phân số lên trục số. Đoạn từ $0$ đến $1$ được chia thành $4$ phần bằng nhau, mỗi phần là $\dfrac{1}{4}$. Đoạn thẳng này chính là một cái nguyên, giống như cả chiếc bánh.
+Bây giờ, em thử coi đoạn từ $0$ đến $1$ trên trục số là cả chiếc bánh. Chia đoạn ấy thành $4$ phần bằng nhau, em được các đoạn nhỏ có độ dài $\dfrac{1}{4}$.
 
 :::graph Trục số: đoạn từ 0 đến 1 chia thành 4 phần bằng nhau
 alt: Trục số từ 0 đến 1 chia thành 4 phần bằng nhau, đánh dấu các điểm 0, 1/4, 2/4, 3/4 và 1
@@ -112,11 +112,11 @@ Chỗ ngược tử và mẫu nhiều bạn hay nhầm. Em tự hỏi: số nào
 
 ## Tóm tắt
 
-- Phân số $\dfrac{a}{b}$: cái nguyên chia thành $b$ phần bằng nhau, lấy $a$ phần.
-- Tử số $a$ ở trên, mẫu số $b$ ở dưới; mẫu số khác $0$.
+- Phân số $\dfrac{a}{b}$ cho biết ta chia một cái nguyên thành $b$ phần bằng nhau rồi lấy $a$ phần.
+- Tử số $a$ nằm trên gạch ngang, mẫu số $b$ nằm dưới và luôn khác $0$.
 - Các phần phải bằng nhau.
 - Ví dụ: $\dfrac{3}{4}$ đọc là "ba phần tư".
-- Phân số có thể biểu diễn bằng hình hoặc bằng điểm trên trục số.
+- Em có thể biểu diễn phân số bằng hình vẽ hoặc bằng một điểm trên trục số.
 
 Quay lại chiếc pizza: Lan ăn một phần tư, Nam ăn ba phần tư, và hai bạn ăn hết cả chiếc bánh. Em nhớ: mẫu số đếm các phần của cả cái nguyên, tử số đếm các phần đã lấy. Em làm các bài luyện tập để quen cách đọc, cách viết nhé.
 
@@ -133,8 +133,8 @@ Một hình chữ nhật được chia thành $5$ phần bằng nhau, tô màu $
 **Kiến thức:** mẫu số là số phần bằng nhau, tử số là số phần được tô.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
-2. Viết tử số và mẫu số.
+1. Trong các phần bằng nhau, có mấy phần đã tô màu?
+2. Số nào là tử số? Số nào là mẫu số?
 
 ::solution
 Hình chữ nhật được chia thành $5$ phần bằng nhau, nên mẫu số là $5$ (cả hình có $5$ phần).
@@ -154,7 +154,7 @@ Viết các phân số: a) bốn phần bảy; b) hai phần năm; c) mười m�
 
 **Gợi ý các bước:**
 1. Số đọc trước là tử số.
-2. Số đọc sau chữ "phần" là mẫu số.
+2. Sau chữ “phần”, em nghe thấy số nào?
 
 ::solution
 Phân số có tử số ở trên, mẫu số ở dưới; đọc tử số trước, rồi đọc mẫu số kèm chữ "phần".
@@ -178,7 +178,7 @@ Em hãy nhớ lại bài trước (số lần xuất hiện): tung đồng xu $1
 
 **Gợi ý các bước:**
 1. Số lần tung là bao nhiêu?
-2. Số lần ngửa là bao nhiêu?
+2. Trong các lần tung đó, mặt ngửa xuất hiện mấy lần?
 
 ::solution
 Tổng số lần tung đồng xu là $10$ lần, nên mẫu số là $10$.
@@ -198,7 +198,7 @@ Vậy phân số chỉ số lần ngửa so với số lần tung là $\dfrac{6}
 
 **Gợi ý các bước:**
 1. Đọc tử số trước, rồi chữ "phần", rồi mẫu số.
-2. Chỉ từng số.
+2. Chỉ vào từng số khi em đọc.
 
 ::solution
 Trong một phân số, số ở trên gạch ngang là tử số, số ở dưới gạch ngang là mẫu số.
@@ -220,7 +220,7 @@ Một chiếc bánh được cắt thành $4$ phần to nhỏ khác nhau, Lan ă
 
 **Gợi ý các bước:**
 1. Các phần có bằng nhau không?
-2. So với định nghĩa phân số.
+2. Khi viết phân số, các phần phải thỏa mãn điều gì?
 
 ::solution
 Muốn nói một phần của chiếc bánh là $\dfrac{1}{4}$, chiếc bánh phải được chia thành $4$ phần bằng nhau.
@@ -239,7 +239,7 @@ Nam viết: "Chiếc bánh chia $4$ phần, ăn $3$ phần nên phân số là $
 **Kiến thức:** mẫu số là số phần bằng nhau của cả cái nguyên.
 
 **Gợi ý các bước:**
-1. Số phần của cả chiếc bánh là bao nhiêu?
+1. Số phần bằng nhau của cả chiếc bánh cho em biết mẫu số nào?
 2. Số phần đã ăn là bao nhiêu?
 
 ::solution
@@ -262,7 +262,7 @@ c) Viết phân số chỉ phần còn lại.
 **Kiến thức:** mẫu số là $12$; tử số là số ô.
 
 **Gợi ý các bước:**
-1. Viết a) và b).
+1. Viết riêng phân số chỉ phần mỗi bạn ăn.
 2. Tìm số ô còn lại rồi viết phân số.
 
 ::solution
@@ -292,7 +292,7 @@ Một băng giấy được chia thành $8$ phần bằng nhau. Em tô $3$ phầ
 **Kiến thức:** mẫu số luôn là $8$; tìm số phần trắng bằng phép trừ.
 
 **Gợi ý các bước:**
-1. Viết phân số cho xanh và đỏ.
+1. Em viết phân số nào cho từng màu xanh và đỏ?
 2. Tìm số phần trắng: $8-3-2$.
 3. Tìm số phần đã tô: $3+2$.
 

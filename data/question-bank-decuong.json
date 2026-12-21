@@ -3719,6 +3719,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "0e532d3bf17aeed152fc589f3e1c15e7a75410b0"
+  },
+  "4qqv7g": {
+   "grade": 8,
+   "title": "Đề kiểm tra giữa học kì I môn Toán 8 năm học 2025–2026 – Trường THCS Phước Thạnh",
+   "source": "Trường THCS Phước Thạnh",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "41113b56dee0b036555e76516ae245130c6ad13f"
+  },
+  "nxf5xl": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 9 năm học 2024–2025 – Trường THCS Thuận Thiên",
+   "source": "Trường THCS Thuận Thiên",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "5b88a01210a081eeae51f8c0f324ef5f15a50189"
   }
  },
  "questions": [
@@ -50728,6 +50744,216 @@
    "answer": "B",
    "solution": "Độ dài cung tròn $n^\\circ$, bán kính $R$ được tính theo công thức $l = \\frac{\\pi Rn}{180}$.",
    "lesson": "g9/arc-length-sector-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4qqv7g",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Biểu thức nào là đơn thức?",
+   "options": [
+    "$-5x^2y^3$",
+    "$\\sqrt{x}$",
+    "$x^2 + x + 1$",
+    "$\\frac{x}{y}$"
+   ],
+   "answer": "A",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến. Chỉ có $-5x^2y^3$ thỏa mãn.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4qqv7g",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Đơn thức",
+   "variant": false,
+   "prompt": "Biểu thức nào sau đây đồng dạng với đơn thức $7x^2y$",
+   "options": [
+    "$xy$",
+    "$-2x^2y$",
+    "$xy^2$",
+    "$7x^2y^2$"
+   ],
+   "answer": "B",
+   "solution": "Hai đơn thức đồng dạng là hai đơn thức có hệ số khác $0$ và có cùng phần biến. Đơn thức $-2x^2y$ có cùng phần biến $x^2y$ với $7x^2y$.",
+   "lesson": "g8/monomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4qqv7g",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phân tích đa thức thành nhân tử",
+   "variant": false,
+   "prompt": "Kết quả phân tích đa thức $x^2 - xy$ thành nhân tử là",
+   "options": [
+    "$x(x - y)$",
+    "$x(2 - y)$",
+    "$x^2(1 - y)$.",
+    "$xy(x - 1)$."
+   ],
+   "answer": "A",
+   "solution": "Đặt nhân tử chung $x$: $x^2 - xy = x(x - y)$.",
+   "lesson": "g8/factorising-polynomials",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4qqv7g",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+   "variant": false,
+   "prompt": "Biểu thức nào cần điền vào chỗ trống để $(x+2)^2=x^2+\\ldots+4$ là một hằng đẳng thức?",
+   "options": [
+    "$2x$",
+    "$4x$",
+    "$-2x$",
+    "$-4x$."
+   ],
+   "answer": "B",
+   "solution": "Áp dụng hằng đẳng thức bình phương của một tổng: $(x + 2)^2 = x^2 + 2 \\cdot x \\cdot 2 + 2^2 = x^2 + 4x + 4$.",
+   "lesson": "g8/squares-identities",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4qqv7g",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tứ giác",
+   "variant": false,
+   "prompt": "Tổng số đo các góc của một tứ giác là",
+   "options": [
+    "$90^\\circ$",
+    "$180^\\circ$",
+    "$360^\\circ$",
+    "$720^\\circ$."
+   ],
+   "answer": "C",
+   "solution": "Theo định lí, tổng các góc của một tứ giác bằng $360^\\circ$.",
+   "lesson": "g8/quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nxf5xl",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cặp số nào là nghiệm của hệ phương trình $\\begin{cases}-4x+2y=0\\\\4x+3y=-10\\end{cases}$?",
+   "options": [
+    "$(-1;-2)$",
+    "$(1;-2)$",
+    "$(2;1)$",
+    "$(2;-1)$"
+   ],
+   "answer": "A",
+   "solution": "Từ phương trình thứ nhất suy ra $y=2x$. Thay vào phương trình thứ hai được $10x=-10$, nên $x=-1$ và $y=-2$.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nxf5xl",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Giải hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình $\\begin{cases}2(x+2)-3(y+1)=-4\\\\3(x+2)+2(y+1)=20\\end{cases}$ có nghiệm $(x;y)$ là",
+   "options": [
+    "$(2;-3)$",
+    "$(2;3)$",
+    "$(-2;3)$",
+    "$(-2;-3)$"
+   ],
+   "answer": "B",
+   "solution": "Đặt $u=x+2$, $v=y+1$. Nhân phương trình đầu với $2$ và phương trình sau với $3$ rồi cộng lại được $13u=52$. Suy ra $u=4$, $v=4$, nên $x=2$, $y=3$.",
+   "lesson": "g9/solving-simultaneous-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nxf5xl",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Bất đẳng thức và tính chất",
+   "variant": false,
+   "prompt": "Cho $a>b$. Khẳng định nào sau đây luôn đúng?",
+   "options": [
+    "$5a+1>5b+1$",
+    "$2a>3b$",
+    "$2a>2b+1$",
+    "$-3a<-3b-3$"
+   ],
+   "answer": "A",
+   "solution": "Nhân hai vế với $5$ rồi cộng $1$ vào cả hai vế được $5a+1>5b+1$.",
+   "lesson": "g9/inequalities-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nxf5xl",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức $A=\\sqrt{36a^2}+3a$ với $a>0$.",
+   "options": [
+    "$-9a$",
+    "$-3a$",
+    "$3a$",
+    "$9a$"
+   ],
+   "answer": "D",
+   "solution": "Vì $a>0$ nên $\\sqrt{36a^2}=6|a|=6a$. Do đó $A=6a+3a=9a$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nxf5xl",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tỉ số lượng giác của góc nhọn",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $AB=5$ cm và $AC=12$ cm. Tính $\\sin C$.",
+   "options": [
+    "$\\frac{5}{12}$",
+    "$\\frac{5}{13}$",
+    "$\\frac{12}{13}$",
+    "$\\frac{13}{5}$"
+   ],
+   "answer": "B",
+   "solution": "Theo định lí Pythagore, $BC=\\sqrt{5^2+12^2}=13$ cm. Vậy $\\sin C=\\frac{AB}{BC}=\\frac{5}{13}$.",
+   "lesson": "g9/acute-angle-trig-ratios",
    "levels": [
     "TH"
    ]

@@ -11,13 +11,13 @@ minutes: 15
 - Solve word problems using the addition and subtraction of fractions.
 :::
 
-A cake is shared between two friends. Mai eats $\dfrac{1}{3}$ of the cake and Nam eats $\dfrac{1}{4}$ of the cake. What fraction of the cake do they eat altogether?
+Mai eats $\dfrac{1}{3}$ of a cake and Nam eats $\dfrac{1}{4}$ of the same cake. What fraction of the cake do they eat altogether?
 
-The two pieces are different sizes, so you cannot put them together yet. This lesson shows you how to turn them into pieces of equal size.
+The slices are different sizes. Imagine cutting the cake into equal pieces so you can count how many pieces the two friends ate.
 
 ## Let's explore
 
-Cut the cake into $12$ equal pieces, because $12$ is divisible by both $3$ and $4$.
+Try dividing the cake into $12$ equal pieces. We choose $12$ because both $3$ and $4$ divide it exactly.
 
 - $\dfrac{1}{3}$ of the cake is $4$ pieces out of $12$, which is $\dfrac{4}{12}$.
 - $\dfrac{1}{4}$ of the cake is $3$ pieces out of $12$, which is $\dfrac{3}{12}$.
@@ -124,11 +124,11 @@ So the path is $\dfrac{4}{15}$ of the garden.
 - Fractions with different denominators must be **written over a common denominator** before you add or subtract.
 - After that, add (subtract) the two numerators and **keep the common denominator**.
 - Finally, simplify the answer to its simplest form.
-- The part that is left of something equals $1$ minus the part that was used.
+- To find the fraction of cake left, subtract the fraction eaten from $1$.
 
 ## Practice
 
-**A question to start with.** What is the least common multiple of the denominators?
+**A question to start with.** What’s the smallest positive whole number divisible by both denominators?
 
 :::exercise
 Work out: $\dfrac{1}{4}+\dfrac{2}{3}$.
@@ -238,7 +238,7 @@ In the morning Lan drinks $\dfrac{1}{4}$ of a bottle of water, and at lunchtime 
 **What you need:** "drunk in both parts of the day" means putting together, and the part left is $1$ minus the part drunk.
 
 **Steps:**
-1. What do we know? What is asked? Add the two parts she drank.
+1. What does adding the two amounts she drank tell you?
 2. Subtract the result from $1$. Check: the part drunk plus the part left must make $1$.
 
 ::solution

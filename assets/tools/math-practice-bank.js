@@ -155,6 +155,12 @@
     const linkedMix = linked.get('mix') === '1';
     let mixStart = linkedMix;
     if (linkedMix) { settings.topic = 'mix'; settings.level = ''; settings.count = 10; }
+    // Ôn thêm (21/12/2026): ?grade=g7&lesson=<lesson id> starts up to 10 questions of that one lesson
+    const linkedLesson = !linkedMix && /^[a-z0-9-]+$/.test(linked.get('lesson') || '') ? linked.get('lesson') : '';
+    let lessonStart = !!linkedLesson;
+    if (linkedLesson) { settings.level = ''; settings.count = 10; }
+    const lessonOf = new Map();
+    let setLessons = [];
     const studied = new Set();
     try {
       (JSON.parse(localStorage.getItem('lm-done') || '[]') || []).forEach((id) => studied.add(String(id)));
@@ -299,6 +305,8 @@
           const chapterItems = [];
           chapter.lessons.forEach((lesson, li) => {
             const id = ci + '-' + li;
+            lesson.items.forEach((item) => lessonOf.set(item, lesson));
+            if (linkedLesson && lesson.id === linkedLesson && selected === settings.grade) preferred = id;
             block.append(option(lesson.title, id));
             topics.set(id, lesson.items);
             chapterItems.push(...lesson.items);
@@ -322,6 +330,11 @@
         updatePool();
         if (vectorMode.checked && shared !== null) { count.value = 1; updatePool(); startSet(); }
         if (mixStart && topic.value === 'mix' && !start.disabled) { mixStart = false; startSet(); }
+        if (lessonStart && /^\d+-\d+$/.test(topic.value)) {
+          lessonStart = false;
+          if (pool.length && pool.length < count.valueAsNumber) { count.value = pool.length; updatePool(); }
+          if (!start.disabled) startSet();
+        }
       } catch {
         if (version !== topicLoad) return;
         notice(text.loadError, true);
@@ -373,6 +386,7 @@
       const source = index.sources;
       const seenBefore = settings.grade === selected ? previous : new Set();
       const refs = vectorMode.checked ? [] : topic.value === 'mix' ? mixQuestions(pool, wanted, seenBefore) : selectQuestions(pool, wanted, seenBefore, sampleIndexes);
+      setLessons = refs.map((ref) => lessonOf.get(ref) || null);
       const formFields = setup.querySelector('fieldset');
       formFields.disabled = start.disabled = true;
       retry.hidden = true;
@@ -540,6 +554,7 @@
         '<p class="tl-help">' + text.correct + ' ' + right + '/' + questions.length + ' · ' +
         text.wrong + ' ' + (questions.length - right - unfinished) + ' · ' + text.incomplete + ' ' + unfinished + '</p>';
       const firstMiss = marks.findIndex((label) => label !== 'correct');
+      reviewMore(marks);
       render($('review'), questions.map((item, i) => {
         const statements = item.y === 'tf' ? '<ol type="a">' + item.o.map((html) => '<li>' + html + '</li>').join('') + '</ol>' : '';
         const source = item.source ? '<p class="tl-help">' + text.source + ' · <a href="' + esc(item.h) + '">' + esc(item.source) + '</a></p>' : '';
@@ -573,6 +588,26 @@
       }
       $('result-heading').focus({ preventScroll: true });
       result.scrollIntoView({ block: 'start' });
+    }
+
+    /* Ôn thêm (21/12/2026): above the review, up to 3 lessons with the most wrong answers, each with its links
+       (lesson, 10 more questions, handbook, document) from the "o" of each lesson in practice/<grade>.json */
+    function reviewMore(marks) {
+      let box = $('onthem');
+      if (!box) { box = document.createElement('section'); box.id = 'mpb-onthem'; box.className = 'mpb-onthem'; $('review').previousElementSibling.before(box); }
+      const tally = new Map();
+      marks.forEach((m, i) => { const ls = setLessons[i]; if (m !== 'correct' && ls && ls.o) tally.set(ls, (tally.get(ls) || 0) + 1); });
+      const top = Array.from(tally).sort((a, b) => b[1] - a[1]).slice(0, 3);
+      box.hidden = !top.length;
+      if (!top.length) { box.replaceChildren(); return; }
+      const a = (href, label) => '<a href="' + esc(href) + '">' + esc(label) + '</a>';
+      box.innerHTML = '<h3>' + (ctx.vi ? 'Ôn thêm những bài còn sai' : 'Review the lessons with wrong answers') + '</h3>' + top.map(([ls, n]) => {
+        const o = ls.o, links = [a(o.u, '📖 ' + ls.title)];
+        if (o.pr && !(linkedLesson && ls.id === linkedLesson)) links.push(a(o.pr[0], '🎯 ' + (ctx.vi ? 'Luyện thêm ' + o.pr[1] + ' câu bài này' : 'Practise ' + o.pr[1] + ' more')));
+        if (o.hb) links.push(a(o.hb[1], '📘 ' + (ctx.vi ? 'Cẩm nang: ' : 'Handbook: ') + o.hb[0]));
+        if (o.doc) links.push(a(o.doc[1], '📄 ' + o.doc[0]));
+        return '<p class="on-them"><b>' + (ctx.vi ? n + ' câu chưa đúng:' : n + ' not right yet:') + '</b> ' + links.join(' ') + '</p>';
+      }).join('');
     }
 
     function showSetup() {

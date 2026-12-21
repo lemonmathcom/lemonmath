@@ -11,19 +11,19 @@ minutes: 20
 - Kiểm tra lại kết quả và giải các dạng bài: gấp lên, rút về đơn vị, chu vi, chia đều.
 :::
 
-Mẹ Lan (số liệu giả định) mua $3$ hộp bánh, mỗi hộp giá $28\,000$ đồng, và $1$ chai nước giá $12\,000$ đồng. Mẹ đưa cô bán hàng $150\,000$ đồng. Hỏi cô bán hàng phải trả lại mẹ bao nhiêu tiền?
+Giả sử mẹ Lan mua $3$ hộp bánh, mỗi hộp giá $28\,000$ đồng, và $1$ chai nước giá $12\,000$ đồng. Mẹ đưa cô bán hàng $150\,000$ đồng. Nếu là cô bán hàng, em sẽ trả lại mẹ bao nhiêu tiền?
 
-Bài toán này không giải được bằng một phép tính. Em cần làm lần lượt ba bước, mỗi bước cho một số mới và số đó dùng ở bước sau.
+Em đã biết mẹ đưa bao nhiêu tiền. Vậy còn thiếu gì để tính tiền trả lại? Ta thử lần ngược từ câu hỏi để tìm ra ba bước tính nhé.
 
 ## Giải bài toán có ba bước tính
 
 ### Cùng khám phá
 
-Em đi ngược từ câu hỏi:
+Mình bắt đầu từ điều cần tìm rồi xem còn thiếu những gì.
 
 - Muốn biết số tiền trả lại, em cần biết số tiền mẹ phải trả.
 - Muốn biết số tiền phải trả, em cần biết tiền bánh và tiền nước. Tiền nước đã cho là $12\,000$ đồng, còn tiền bánh thì chưa biết.
-- Vậy bước đầu tiên là tìm tiền bánh.
+- Vậy ta cần tính tiền bánh trước. Em sẽ dùng phép tính nào?
 
 Em làm ba bước:
 
@@ -45,7 +45,7 @@ Vậy cô bán hàng phải trả lại mẹ $54\,000$ đồng.
 4. Viết đáp số và kiểm tra lại kết quả.
 :::
 
-Vì sao phải đi ngược từ câu hỏi? Vì câu hỏi cho em biết số cuối cùng cần tìm. Từ đó em biết cần những số nào, số nào đã cho, số nào phải tìm trước. Các số phải tìm trước chính là các bước đầu.
+Vì sao ta lại bắt đầu từ câu hỏi cuối bài? Khi biết cần tìm gì, em có thể xem dữ kiện nào đã có, dữ kiện nào còn thiếu. Mỗi lần tự hỏi “Muốn biết điều này, mình cần biết gì trước?”, em lại tìm được một bước tính.
 
 Ta bắt đầu với một bài có phép nhân, phép cộng và phép trừ.
 
@@ -61,7 +61,7 @@ $$100\,000-95\,000=5\,000\ \text{(đồng)}.$$
 **Đáp số.** $5\,000$ đồng.
 :::
 
-Bài sau thuộc dạng rút về đơn vị: tìm giá một cái, rồi nhân lên.
+Nếu biết giá của một món, em có thể tính giá của nhiều món giống nhau. Vậy làm sao tìm được giá một món?
 
 :::example Rút về đơn vị
 Mua $5$ quyển vở hết $40\,000$ đồng. Hỏi mua $8$ quyển vở như vậy và $1$ chiếc bút giá $6\,000$ đồng thì hết bao nhiêu tiền?
@@ -75,7 +75,7 @@ $$64\,000+6\,000=70\,000\ \text{(đồng)}.$$
 **Đáp số.** $70\,000$ đồng.
 :::
 
-Bài sau có từ "gấp đôi", nghĩa là nhân với $2$.
+Đọc đến “gấp đôi”, em thử tìm xem số nào cần nhân với $2$ nhé.
 
 :::example Bán gạo
 Một cửa hàng (số liệu giả định) có $600$ kg gạo. Buổi sáng cửa hàng bán $125$ kg gạo, buổi chiều bán gấp đôi buổi sáng. Hỏi cửa hàng còn lại bao nhiêu ki-lô-gam gạo?
@@ -127,7 +127,7 @@ $$108\times25\,000=2\,700\,000\ \text{(đồng)}.$$
 **Nhìn lại.** Em thử lại: $36+18=54$ và $54\times2=108$. Đúng. Em cũng kiểm tra: $108\,\text{m}$ hàng rào, mỗi mét $25\,000$ đồng, nên tiền rào lớn hơn $100\times25\,000=2\,500\,000$ đồng. Đúng với kết quả $2\,700\,000$ đồng.
 :::
 
-**Kết nối.** Em đã dùng các phép tính và công thức chu vi ở các bài trước. Bài toán có ba bước tính chỉ là ba bài toán một bước nối với nhau, và câu hỏi của bước trước là dữ kiện của bước sau.
+**Kết nối.** Em đã biết các phép tính và công thức chu vi. Với bài toán có ba bước tính, em thử tách thành những câu hỏi nhỏ. Kết quả vừa tìm được sẽ giúp em trả lời câu hỏi tiếp theo.
 
 :::warning Những lỗi em hay gặp
 - **Bỏ sót một bước.** **Dòng sai** bài của mẹ Lan, số tiền trả lại là $150\,000-84\,000=66\,000$ đồng. **Vì sao?** Em quên tiền chai nước $12\,000$ đồng. **Sửa lại** $150\,000-96\,000=54\,000$ đồng.
@@ -151,14 +151,14 @@ $$108\times25\,000=2\,700\,000\ \text{(đồng)}.$$
 
 ## Tóm tắt
 
-- Bài toán có ba bước tính cần ba phép tính nối nhau; kết quả bước trước dùng cho bước sau.
-- Đi ngược từ câu hỏi: "Muốn biết ... thì cần biết ..." để tìm các bước.
+- Muốn giải bài toán có ba bước tính, em cần biết kết quả nào sẽ dùng ở bước nào.
+- Em thử hỏi “Muốn tìm đáp số, mình cần biết gì trước?” rồi lần ngược đến dữ kiện đề đã cho.
 - Mỗi bước trong bài giải có lời giải, phép tính và đơn vị; cuối bài ghi đáp số.
 - "Gấp đôi" là nhân với $2$. Dạng rút về đơn vị: tìm giá một cái rồi nhân lên.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đề cho biết trực tiếp sản lượng của ngày nào?
+**Gợi ý cho bài đầu.** Em đã biết số áo của ngày nào? Từ đó em tìm được số áo của ngày nào tiếp theo?
 
 :::exercise
 Một xưởng (số liệu giả định) ngày thứ nhất làm được $1\,250$ chiếc áo, ngày thứ hai làm gấp đôi ngày thứ nhất, ngày thứ ba làm ít hơn ngày thứ hai $300$ chiếc. Hỏi cả ba ngày xưởng làm được bao nhiêu chiếc áo?
@@ -168,7 +168,7 @@ Một xưởng (số liệu giả định) ngày thứ nhất làm được $1\,
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Đề hỏi gì?
-2. Tìm số áo ngày thứ hai, rồi ngày thứ ba.
+2. Ngày thứ hai làm gấp đôi ngày đầu. Ngày thứ ba làm ít hơn ngày nào?
 3. Cộng số áo của cả ba ngày.
 
 ::solution
@@ -196,7 +196,7 @@ Mai có $200\,000$ đồng. Mai mua $3$ cuốn truyện, mỗi cuốn giá $35\,
 
 **Gợi ý các bước:**
 1. Tìm tiền mua $3$ cuốn truyện.
-2. Tìm tổng số tiền đã tiêu.
+2. Ngoài tiền truyện, Mai còn phải trả tiền món gì? Em cộng hai khoản ấy lại.
 3. Tìm số tiền còn lại.
 
 ::solution
@@ -223,7 +223,7 @@ Mua $6$ hộp bút chì hết $90\,000$ đồng. Hỏi mua $9$ hộp bút chì n
 **Kiến thức:** rút về đơn vị: tìm giá một hộp bút chì trước.
 
 **Gợi ý các bước:**
-1. Tìm giá một hộp bút chì.
+1. Muốn tìm giá một hộp bút chì, em lấy tổng số tiền chia cho số nào?
 2. Tìm tiền mua $9$ hộp.
 3. Cộng với giá chiếc cặp.
 
@@ -253,7 +253,7 @@ Một mảnh vườn (số liệu giả định) hình chữ nhật có chiều 
 **Gợi ý các bước:**
 1. Tìm chiều dài.
 2. Tìm chu vi.
-3. Tìm tiền rào.
+3. Mỗi mét hàng rào có cùng giá. Em dùng chu vi vừa tìm được thế nào để tính tiền rào?
 
 ::solution
 Bài giải
@@ -279,7 +279,7 @@ Một kho có $1\,500$ kg gạo, được chia đều vào $6$ bao. Xe chở đi
 **Kiến thức:** tìm số gạo ở mỗi bao trước.
 
 **Gợi ý các bước:**
-1. Tìm số gạo ở một bao.
+1. Các bao nặng như nhau. Em tính xem mỗi bao có bao nhiêu ki-lô-gam gạo.
 2. Tìm số gạo xe chở đi.
 3. Tìm số gạo còn lại.
 
@@ -309,7 +309,7 @@ Một tấm vải dài $48$ m. Người ta cắt $5$ bộ quần áo, mỗi bộ
 **Gợi ý các bước:**
 1. Tìm số vải dùng cho các bộ quần áo.
 2. Tìm số vải còn lại.
-3. Chia số vải còn lại cho $2$.
+3. Chia số mét vải còn lại cho $2$. Nếu có dư, phần vải dư có đủ để cắt thêm một chiếc khăn không?
 
 ::solution
 Bài giải
@@ -336,7 +336,7 @@ Một gia đình mua $2$ vé người lớn, mỗi vé $45\,000$ đồng, và $3
 **Gợi ý các bước:**
 1. Tìm tiền $2$ vé người lớn.
 2. Tìm tiền $3$ vé trẻ em.
-3. Cộng hai số tiền.
+3. Muốn biết cả gia đình phải trả bao nhiêu, em cộng hai khoản tiền vé nào?
 
 ::solution
 Bài giải
@@ -362,7 +362,7 @@ Em hãy nhớ lại bài biểu thức chứa chữ. Mỗi quyển vở giá $7\
 **Kiến thức:** tiền vở là $7\,000\times m$; tiền bút là $5\,000\times2$.
 
 **Gợi ý các bước:**
-1. Viết biểu thức số tiền.
+1. Viết riêng tiền vở và tiền bút rồi cộng lại. Khoản nào thay đổi theo số quyển vở?
 2. Thay $m=6$ rồi tính theo đúng thứ tự phép tính.
 
 ::solution
@@ -389,7 +389,7 @@ Một cửa hàng có $125$ kg đường, buổi sáng bán $40$ kg, buổi chi�
 
 **Gợi ý các bước:**
 1. Buổi chiều bán đi, số đường tăng hay giảm?
-2. Làm lại bước thứ hai cho đúng.
+2. Em chọn lại phép tính ở bước thứ hai. Kết quả có nhỏ hơn lượng đường còn sau buổi sáng không?
 
 ::solution
 Ta kiểm tra từng bước làm của Nam.
@@ -421,7 +421,7 @@ Một cửa hàng nhập $4$ thùng bút, mỗi thùng có $12$ hộp, mỗi h�
 
 **Gợi ý các bước:**
 1. Có bao nhiêu hộp bút trong $4$ thùng?
-2. Có bao nhiêu chiếc bút trong số hộp đó?
+2. Mỗi hộp có bao nhiêu chiếc bút? Em nhân số đó với số hộp vừa tìm được.
 3. Trừ đi số bút đã bán.
 
 ::solution

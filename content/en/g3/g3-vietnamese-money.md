@@ -11,13 +11,13 @@ minutes: 15
 - Solve word problems about money, remembering to write the unit dong.
 :::
 
-Nam has one $20\,000$ dong note. He buys a notebook that costs $12\,000$ dong and hands the note to the shopkeeper. The note is worth more than the notebook, so how much change should the shopkeeper give Nam?
+Nam hands the shopkeeper a $20\,000$ dong note for a notebook that costs $12\,000$ dong. If you were the shopkeeper, how much change would you give him?
 
-Every trip to the shop needs a little arithmetic. You have learned to add and subtract numbers up to $100\,000$. We will use the same two calculations to count money, find the total cost and work out the change.
+How can you check your change before you leave a shop? You already know how to add and subtract numbers up to $100\,000$. Let’s use those skills to count money, add up prices and check the change.
 
 ## Let's explore
 
-In Vietnam, we pay in **dong**. You often see the banknotes in the table below. The right-hand column shows how many **thousand** dong each note is worth. That column makes counting easier, because we only have to add small numbers.
+In Vietnam, we pay in **dong**. Look at the two columns below. The one on the right shows how many **thousand** dong each note is worth. Which column would you use to add up the values quickly?
 
 | Banknote (dong) | Worth in thousands of dong |
 |---|---|
@@ -75,7 +75,7 @@ So Mai has $19\,000$ dong.
 **Check.** $10\,000+5\,000+2\,000+2\,000=19\,000$. It matches.
 :::
 
-The next example has more notes. Don't worry: the method is exactly the same.
+There are more notes this time. Try grouping notes of the same value together.
 
 :::example Counting more notes
 Ha has two $20\,000$ dong notes, one $5\,000$ dong note, one $2\,000$ dong note and one $1\,000$ dong note. How much money does Ha have?
@@ -87,7 +87,7 @@ $$40+5+2+1=48\ \text{(thousand dong)}.$$
 So Ha has $48\,000$ dong.
 :::
 
-When you buy several things, you need the total cost. Let us work one out.
+If you buy several items, which prices do you need to add?
 
 :::example Total cost
 Nam buys an exercise book for $7\,000$ dong, a pen for $4\,000$ dong and a rubber for $2\,000$ dong. How much must Nam pay?
@@ -109,7 +109,7 @@ So the seller gives Ms Lan $15\,000$ dong change.
 **Check.** $35\,000+15\,000=50\,000$. It matches the money handed over.
 :::
 
-One more situation comes up often: you have some money, and you must see whether it is enough to buy what you want.
+Before you buy something, compare the money you have with the price. Do you have enough?
 
 :::example Is there enough money?
 Lan has $30\,000$ dong. She wants to buy a teddy bear for $18\,000$ dong and a pencil case for $15\,000$ dong. Does Lan have enough money? If not, how much more does she need?
@@ -147,13 +147,13 @@ Many people slip up in these places. A quick check with addition will tell you w
 
 - The unit of Vietnamese money is the **dong**. There are $1\,000$, $2\,000$, $5\,000$, $10\,000$, $20\,000$, $50\,000$ and $100\,000$ dong notes.
 - To count money, change each note into thousands of dong and add. Example: $5+5+2=12$ thousand, which is $12\,000$ dong.
-- Total cost: add the prices of the items. Change $=$ money handed over $-$ total cost.
+- Add the prices to find the total cost. Change $=$ money handed over $-$ total cost.
 - You can check with an addition: total cost $+$ change $=$ money handed over. Remember to write the unit dong.
-Now you can answer the question from the start: take the total cost away from the money handed over and you have the change. A few practice questions will make it feel natural.
+Imagine you’re the shopkeeper again. After you work out Nam’s change, which two amounts can you add to check your answer?
 
 ## Practice
 
-**A question to start with.** Which notes do you see in each group?
+**A question to start with.** How many notes are in each group? What is each one worth?
 
 :::exercise
 Count the money:
@@ -168,7 +168,7 @@ b) One $10\,000$ dong note, one $2\,000$ dong note and one $1\,000$ dong note.
 **What you need:** change each note into thousands of dong and add.
 
 **Steps:**
-1. Write how many thousand each note is.
+1. Write the value of each note in thousands of dong.
 2. Add them up, then write "thousand dong".
 
 ::solution
@@ -196,7 +196,7 @@ b) A storybook costs $15\,000$ dong and a pencil costs $3\,000$ dong. How much d
 **What you need:** to count money, change into thousands and add; for the total cost of several items, add their prices.
 
 **Steps:**
-1. Part a): $20+20+10$ thousand.
+1. In part a), include all three notes. That gives $20+20+10$ thousand dong.
 2. Part b): $15\,000+3\,000$.
 
 ::solution
@@ -226,7 +226,7 @@ b) Nam goes to buy books in month $5$ (May). How many days does May have?
 
 **Steps:**
 1. Part a): add $10$ minutes to $15$ minutes.
-2. Part b): see which group of months May belongs to.
+2. For part b), look up May in the table of months.
 
 ::solution
 Solution
@@ -251,7 +251,7 @@ b) Dad hands over $20\,000$ dong and gets $6\,000$ dong change. How much did his
 **What you need:** change $=$ money handed over $-$ total cost. So total cost $=$ money handed over $-$ change.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which two amounts do you know in each part?
 2. Part a): find the change. Part b): find the total cost.
 3. Check with an addition.
 
@@ -279,10 +279,10 @@ a) Mai has $25\,000$ dong and her aunt gives her $10\,000$ dong more. How much m
 b) Mai has $35\,000$ dong and buys a book for $28\,000$ dong. How much money does Mai have left?
 
 ::hint
-**What you need:** "gives more" and "altogether" mean add; "buys" and "left" mean subtract.
+**What you need:** Mai has more money when her aunt gives her some. She has less after she pays for the book.
 
 **Steps:**
-1. What do we know? What is asked?
+1. When does Mai receive money? When does she spend it?
 2. Choose the operation and work it out.
 
 ::solution
@@ -310,7 +310,7 @@ b) Tu: "Tu hands over $50\,000$ dong and the shopping costs $31\,000$ dong. The 
 **What you need:** count every note; change is the money handed over minus the total cost.
 
 **Steps:**
-1. Part a): count how many notes there are and how many the working adds.
+1. In part a), match each note to a number in the sum. Did Ha count every note?
 2. Part b): can the change be more than the money handed over?
 
 ::solution
@@ -346,7 +346,7 @@ b) How much change does the seller give An?
 **What you need:** the total cost is the sum of the prices; change $=$ money handed over $-$ total cost.
 
 **Steps:**
-1. What do we know? What is asked? Find the prices of the bread roll and the milk in the table.
+1. Follow the rows for the bread roll and the milk to find their prices.
 2. Part a): add the two prices. Part b): take the total cost away from $50\,000$.
 3. Check with an addition.
 
@@ -380,7 +380,7 @@ c) Mum gives Hung another $20\,000$ dong note. Does he now have enough money for
 
 **Steps:**
 1. How many thousand are three $2\,000$ dong notes?
-2. Work out how much Hung has, then take it away from $45\,000$.
+2. Add up Hung’s money. Subtract that amount from $45\,000$.
 3. Part c): add $20\,000$, then compare with $45\,000$.
 
 ::solution

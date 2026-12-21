@@ -12,18 +12,18 @@ minutes: 15
 
 Our school library has $36\,407$ books. How do you read this number? What is the value of the digit $6$? The library of the next school has $36\,470$ books. The two numbers look almost the same, so which school has more books?
 
-You learned these numbers in Grade 3. We go over them again so they feel solid, because bigger numbers are read, written and compared in exactly the same way.
+You saw numbers like these in Grade 3. Where do the two book counts first differ? The same way of comparing them will work for larger numbers too.
 
 ## Let's explore
 
-Each digit in a number sits in a **place**, and the place decides what the digit is worth. For the number $36\,407$, read from left to right:
+The **place** of a digit tells you its value. Follow the digits of $36\,407$ from left to right across the table.
 
 | Place | Ten thousands | Thousands | Hundreds | Tens | Ones |
 |---|---|---|---|---|---|
 | Digit | $3$ | $6$ | $4$ | $0$ | $7$ |
 | Value | $30\,000$ | $6\,000$ | $400$ | $0$ | $7$ |
 
-Add the values in the bottom row and you get the number back:
+Add the values in the bottom row. Do you get the original number of books?
 $$36\,407=30\,000+6\,000+400+0+7.$$
 
 So the digit $6$ is in the thousands place, which makes its value $6\,000$. We read the number as: **thirty-six thousand, four hundred and seven**. The tens digit is $0$, so we say "and seven" with no tens.
@@ -41,7 +41,7 @@ Why does the first place that differs decide? Because higher places are worth mu
 
 ## Examples
 
-We start by reading a number and seeing which digit sits in which place.
+As you read the next number, point to each digit and name its place.
 
 :::example Reading a number
 Read the number $52\,019$ and give the digit in each place.
@@ -55,7 +55,7 @@ Read the number $52\,019$ and give the digit in each place.
 The hundreds digit is $0$, so we skip hundreds. So $52\,019$ is read: **fifty-two thousand and nineteen**.
 :::
 
-Once we know the value of each place, we can write a number as a sum.
+What sum do you get if you write out the value of each digit?
 
 :::example Writing as a sum
 Write $84\,350$ as a sum of its places.
@@ -66,7 +66,7 @@ $$84\,350=80\,000+4\,000+300+50.$$
 So $84\,350=80\,000+4\,000+300+50$.
 :::
 
-Now we compare two numbers. Look at the number of digits first, then compare place by place.
+Before you compare individual digits, do the two numbers have the same number of digits?
 
 :::example Comparing numbers
 Compare: a) $45\,678$ and $45\,687$; b) $9\,999$ and $10\,000$.
@@ -86,7 +86,7 @@ Put the numbers $23\,540$; $32\,450$; $23\,450$; $9\,999$ in order from least to
 So the order from least to greatest is: $9\,999$; $23\,450$; $23\,540$; $32\,450$.
 :::
 
-Finally, the number before and the number after: each is just one step away.
+How far do you have to step back or forward to reach the number just before or just after this one?
 
 :::example The number before and after
 Find the number after $69\,999$ and the number before $40\,000$.
@@ -121,13 +121,13 @@ Don't worry if these slips look familiar. Each time you read or compare a number
 
 - A $5$-digit number has these places: ten thousands, thousands, hundreds, tens, ones.
 - Each digit has a value given by its place: $36\,407=30\,000+6\,000+400+7$.
-- Read from the highest place to the lowest; a middle $0$ is written but not read.
-- Comparing: more digits means greater; with the same number of digits, compare place by place from the highest place.
-Back to the question at the start: once you know which place each digit is in, you can read the number of books, say what a digit is worth, and compare two numbers. Remember that a higher place is worth much more. A few practice questions will make this feel natural.
+- Read from left to right. A $0$ inside the number holds a place even when you don’t say it aloud.
+- The number with more digits is greater. If the lengths match, compare from the left until you find two different digits.
+Look back at the book counts. Which place tells you which library has more books? What would happen if you compared only the last digits?
 
 ## Practice
 
-**A question to start with.** How many thousands remain when you set aside the last three digits?
+**A question to start with.** Cover the last three digits. How many thousands can you see?
 
 :::exercise
 Read the number $41\,305$.
@@ -137,7 +137,7 @@ Read the number $41\,305$.
 
 **Steps:**
 1. Write the digit in each place.
-2. Say "forty-one thousand", then read the rest.
+2. Say “forty-one thousand”. How do you read the rest when there are no tens?
 
 ::solution
 We find the digits of $41\,305$ by place: ten thousands $4$, thousands $1$, hundreds $3$, tens $0$, ones $5$.
@@ -159,7 +159,7 @@ b) Twenty-three thousand and eight.
 
 **Steps:**
 1. Part a): $60\,000$, $200$, $10$.
-2. Part b): $23\,000$ and $8$; the hundreds and tens are $0$.
+2. In part b), you have $23\,000$ and $8$ ones. Which places need a $0$?
 
 ::solution
 a) Sixty thousand, two hundred and ten is made of $60$ thousands, $2$ hundreds and $1$ ten. We have
@@ -181,7 +181,7 @@ Write $70\,605$ as a sum of its places.
 
 **Steps:**
 1. Write the digit in each place.
-2. Leave out the places with digit $0$.
+2. Do you need a term in your sum for a place that holds a $0$?
 
 ::solution
 We find the digits of $70\,605$: $7$ ten thousands, $0$ thousands, $6$ hundreds, $0$ tens, $5$ ones.
@@ -203,7 +203,7 @@ Look at the number $58\,142$. Give the value of the digit $5$, the digit $8$ and
 **What you need:** the value of a digit depends on its place.
 
 **Steps:**
-1. In which place is the digit $5$?
+1. Where does the digit $5$ sit? What is it worth there?
 2. Do the same for the digits $8$ and $4$.
 
 ::solution
@@ -231,7 +231,7 @@ c) $12\,345\;\square\;12\,345$.
 
 **Steps:**
 1. Count the digits in each number.
-2. Find the first place where the digits differ.
+2. If the lengths match, start on the left. Where do the digits first differ?
 
 ::solution
 a) Both have $5$ digits; in the tens place $1<5$. So $48\,215<48\,251$.
@@ -253,7 +253,7 @@ b) Ha said $9\,999>10\,000$ because $9>1$.
 
 **Steps:**
 1. Part a): how do you write "thirty thousand, five hundred and twenty"?
-2. Part b): count the digits in the two numbers.
+2. In part b), count the digits in each number before comparing them.
 
 ::solution
 a) "Thirty thousand, five hundred and twenty" is $30\,000+500+20=30\,520$. The number $30\,502$ has tens digit $0$ and ones digit $2$, so it is read "thirty thousand, five hundred and two". Ha was wrong because the words said $30\,520$.
@@ -273,7 +273,7 @@ Three libraries have $24\,300$; $8\,900$; and $24\,030$ books. Put them in order
 
 **Steps:**
 1. Which number has the fewest digits?
-2. Compare the other two from the ten thousands place.
+2. Start at the ten thousands place in the other two numbers. Where can you stop?
 
 ::solution
 We compare the three numbers $24\,300$; $8\,900$; $24\,030$.
@@ -299,7 +299,7 @@ Using the digits $0$, $3$, $5$, $7$, $9$ (each digit used exactly once), make th
 
 **Steps:**
 1. Arrange the digits from biggest to smallest for the greatest number.
-2. Arrange from smallest to biggest, but the first digit must not be $0$.
+2. Start with the smallest digit other than $0$, then arrange the rest from smallest to largest.
 
 ::solution
 We make numbers from the five digits $0$, $3$, $5$, $7$, $9$, using each digit exactly once.

@@ -11,15 +11,15 @@ minutes: 25
 - Solve word problems using multiplication and division of fractions.
 :::
 
-Suppose a rectangular piece of card is $\dfrac{2}{3}$ m long and $\dfrac{1}{2}$ m wide. Somewhere else, a jug holds $\dfrac{3}{4}$ of a litre of water, and the water is poured into cups, each cup holding $\dfrac{1}{8}$ of a litre.
+Imagine a rectangular piece of card measuring $\dfrac{2}{3}$ m by $\dfrac{1}{2}$ m. Now picture a jug containing $\dfrac{3}{4}$ of a litre of water and some cups that each hold $\dfrac{1}{8}$ of a litre.
 
-What is the area of the piece of card in square metres? How many cups can be filled? Both problems need multiplying or dividing two fractions. This lesson shows you how to do both.
+What is the area of the card in square metres? How many cups can you fill from the jug? Which question calls for multiplication and which calls for division?
 
 ## Multiplying fractions
 
 ### Let's explore
 
-Draw a rectangle divided into $3$ columns and $2$ rows, which makes $6$ equal cells, and treat the whole rectangle as $1$ unit of area. Taking $\dfrac{2}{3}$ of the width and $\dfrac{1}{2}$ of the height gives the shaded part, made of $2$ columns and $1$ row.
+Draw a rectangle with $3$ columns and $2$ rows to make $6$ equal cells. Let the whole rectangle represent $1$ unit of area. To show $\dfrac{2}{3}$ of the width and $\dfrac{1}{2}$ of the height, shade the overlap of $2$ columns and $1$ row.
 
 :::diagram Multiplying $\dfrac{2}{3}$ by $\dfrac{1}{2}$ with a rectangle divided into cells
 alt: A rectangle divided into 3 columns and 2 rows making 6 equal cells; the part with 2 columns and 1 row in the bottom left corner, made of 2 cells, is highlighted
@@ -38,7 +38,7 @@ polygon A E F G
 The shaded part has $2$ cells out of $6$, so its area is $\dfrac{2}{6}=\dfrac{1}{3}$ of a unit. This method gives:
 $$\dfrac{2}{3}\times\dfrac{1}{2}=\dfrac{2\times1}{3\times2}=\dfrac{2}{6}=\dfrac{1}{3}.$$
 
-Notice: the numerator $2$ takes $2$ columns and the numerator $1$ takes $1$ row, so there are $2\times1$ cells; the denominator $3\times2$ is the total number of cells in the whole rectangle.
+Match the numbers to the picture. The numerator $2$ tells you to take $2$ columns and the numerator $1$ tells you to take $1$ row. That gives $2\times1$ shaded cells out of $3\times2$ cells altogether.
 
 :::theorem Multiplying two fractions
 To multiply two fractions, multiply the numerators together and multiply the denominators together:
@@ -53,7 +53,7 @@ Why does multiplying by a natural number work this way? Because $n=\dfrac{n}{1}$
 
 **Connection.** This lesson uses multiplying natural numbers, simplifying fractions and the area of a rectangle. It prepares you for the lesson on finding a fraction of an amount.
 
-We start with the piece of card.
+Try using multiplication to find the area of the card.
 
 :::example Area of a piece of card
 A rectangular piece of card is $\dfrac{2}{3}$ m long and $\dfrac{1}{2}$ m wide. Find the area of the card.
@@ -85,7 +85,7 @@ Both $12$ and $8$ are divisible by $4$, so $\dfrac{12}{8}=\dfrac{3}{2}$.
 So $\dfrac{3}{8}\times4=\dfrac{3}{2}$.
 :::
 
-You can simplify to make the numbers smaller.
+Once you have multiplied, check whether you can simplify the result.
 
 :::example Simplifying when multiplying
 Work out $\dfrac{4}{9}\times\dfrac{3}{8}$.
@@ -101,7 +101,7 @@ So $\dfrac{4}{9}\times\dfrac{3}{8}=\dfrac{1}{6}$.
 
 Now we answer the question about the jug. The jug holds $\dfrac{3}{4}$ of a litre and each cup holds $\dfrac{1}{8}$ of a litre, so the number of cups is $\dfrac{3}{4}\div\dfrac{1}{8}$. Change $\dfrac{3}{4}=\dfrac{6}{8}$ of a litre. In $\dfrac{6}{8}$ of a litre there are $6$ eighths of a litre, and each cup is $1$ eighth of a litre, so $6$ cups can be filled.
 
-Notice: $1$ litre holds $8$ cups of $\dfrac{1}{8}$ of a litre. Dividing by $\dfrac{1}{8}$ means multiplying by $8$. We have
+With $1$ litre of water you can fill $8$ cups holding $\dfrac{1}{8}$ of a litre each. So dividing by $\dfrac{1}{8}$ gives the same result as multiplying by $8$.
 $$\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{3}{4}\times8=\dfrac{24}{4}=6.$$
 
 The fraction $\dfrac{8}{1}$ (that is, $8$) is the reciprocal of $\dfrac{1}{8}$: swap the numerator and the denominator. (In Vietnam this is called the "inverted fraction", phân số đảo ngược.)
@@ -180,11 +180,11 @@ $$\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{3}{4}\times\dfrac{8}{1}=\dfrac{24}{4}=6\ \
 
 ## Summary
 
-- Multiplying two fractions: multiply numerator by numerator and denominator by denominator; simplify the answer.
+- Multiply the numerators together and the denominators together. Simplify the result if you can.
 - Multiplying a fraction by a natural number: $\dfrac{a}{b}\times n=\dfrac{a\times n}{b}$.
-- Dividing by a fraction is multiplying by its reciprocal: $\dfrac{a}{b}\div\dfrac{c}{d}=\dfrac{a}{b}\times\dfrac{d}{c}$.
-- Dividing by a natural number $n$ is multiplying by $\dfrac{1}{n}$; to divide a natural number by a fraction, multiply by the reciprocal.
-- Check a division by multiplying.
+- To divide by a non-zero fraction, multiply by its reciprocal. This gives $\dfrac{a}{b}\div\dfrac{c}{d}=\dfrac{a}{b}\times\dfrac{d}{c}$.
+- To divide by a non-zero natural number $n$, multiply by $\dfrac{1}{n}$. To divide a natural number by a non-zero fraction, multiply by the reciprocal of that fraction.
+- Check your division by multiplying the quotient by the divisor.
 
 ## Practice
 
@@ -197,7 +197,7 @@ Work out $\dfrac{3}{4}\times\dfrac{2}{5}$.
 **What you need:** multiply numerator by numerator and denominator by denominator.
 
 **Steps:**
-1. Multiply the two numerators and the two denominators.
+1. What is the product of the numerators? What about the denominators?
 2. Simplify the answer.
 
 ::solution
@@ -221,7 +221,7 @@ Work out $\dfrac{5}{12}\times3$.
 **What you need:** $\dfrac{a}{b}\times n=\dfrac{a\times n}{b}$.
 
 **Steps:**
-1. Multiply the numerator by $3$ and keep the denominator.
+1. When you multiply the numerator by $3$, does the denominator change?
 2. Simplify the answer.
 
 ::solution
@@ -295,7 +295,7 @@ b) $5\div\dfrac{5}{6}$
 **What you need:** the natural number $5$ can be thought of as $\dfrac{5}{1}$.
 
 **Steps:**
-1. Write the multiplication by the reciprocal of the divisor.
+1. Which fraction do you turn upside down to change the division into multiplication?
 2. Simplify the answer.
 
 ::solution
@@ -318,7 +318,7 @@ Suppose each bow needs $\dfrac{2}{5}$ m of ribbon. How many metres of ribbon are
 **What you need:** the metres needed are the metres for each bow times the number of bows.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many times do you need the length of ribbon for one bow?
 2. Multiply $\dfrac{2}{5}$ by $6$ and write the unit, metres.
 
 ::solution
@@ -339,7 +339,7 @@ A rectangular pane of glass is $\dfrac{3}{4}$ m long and $\dfrac{2}{3}$ m wide. 
 **What you need:** the area of a rectangle is length times width.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How can you use the length and width to find the area of the glass?
 2. Multiply the two fractions, simplify, and write the unit, square metres.
 
 ::solution
@@ -360,7 +360,7 @@ Suppose $\dfrac{5}{6}$ kg of rice is shared equally among $5$ small bags. How ma
 **What you need:** dividing by $5$ is multiplying by $\dfrac{1}{5}$.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many bags share the rice equally?
 2. Work out $\dfrac{5}{6}\div5$ and simplify.
 
 ::solution
@@ -407,7 +407,7 @@ A rectangle has area $\dfrac{3}{5}\ \text{m}^2$ and width $\dfrac{1}{2}$ m. Find
 **What you need:** area $=$ length $\times$ width, so length $=$ area $\div$ width.
 
 **Steps:**
-1. Write the division you need.
+1. How can you use the area and width to find the length?
 2. Multiply by the reciprocal, then check.
 
 ::solution

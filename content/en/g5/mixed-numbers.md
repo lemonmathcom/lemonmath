@@ -11,13 +11,13 @@ minutes: 15
 - Add and subtract two mixed numbers and solve word problems.
 :::
 
-Mum has $2$ whole cakes and $\dfrac{3}{4}$ of another. She cuts every cake into $4$ equal pieces for the family. How many pieces does she have in total?
+Mum has $2$ whole cakes and $\dfrac{3}{4}$ of another. If each cake is cut into $4$ equal pieces for the family, how many pieces does she have altogether?
 
-Mum's cake has a whole part and a part left over. This lesson teaches you how to write and work with numbers like this.
+You can count the whole cakes and the extra pieces separately. How could you write the total as a single number?
 
 ## Let's explore
 
-Each cake is cut into $4$ pieces, and each piece is $\dfrac{1}{4}$ of a cake.
+Cut each cake into $4$ equal pieces. Each piece is then $\dfrac{1}{4}$ of a cake.
 
 - $2$ whole cakes make $2\times4=8$ pieces.
 - Add $3$ more pieces and we have $8+3=11$ pieces.
@@ -125,12 +125,12 @@ So $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 - A mixed number $a\dfrac{b}{c}$ has whole-number part $a$ and fractional part $\dfrac{b}{c}$ smaller than $1$.
 - Mixed number to fraction: $a\dfrac{b}{c}=\dfrac{a\times c+b}{c}$.
 - Fraction greater than $1$ to mixed number: divide the numerator by the denominator; the quotient is the whole-number part and the remainder is the new numerator.
-- To compare mixed numbers, compare the whole-number parts first; if they are equal, compare the fractional parts.
+- Compare the whole-number parts first. If they are equal, compare the fractional parts.
 - To add or subtract mixed numbers, change to fractions, or work out the whole-number parts and fractional parts separately.
 
 ## Practice
 
-**A question to start with.** How many parts of the given size make one whole?
+**A question to start with.** How many equal parts does the denominator tell you to make?
 
 :::exercise
 Change these mixed numbers into fractions: a) $2\dfrac{1}{5}$; b) $6\dfrac{3}{4}$.
@@ -165,7 +165,7 @@ Change these fractions into mixed numbers: a) $\dfrac{7}{2}$; b) $\dfrac{29}{8}$
 **What you need:** divide the numerator by the denominator; the quotient is the whole-number part and the remainder is the new numerator.
 
 **Steps:**
-1. Do the division with a remainder.
+1. Divide the numerator by the denominator and find the remainder.
 2. Write the mixed number and keep the denominator.
 
 ::solution

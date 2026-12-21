@@ -11,20 +11,20 @@ minutes: 25
 - Use the divisibility tests for $2$, $3$, $5$ and $9$ and solve multi-step word problems.
 :::
 
-Suppose a city has $1\,250\,400$ residents, and another city has $1\,205\,900$ residents. In a news report, someone wants to write the population of the first city in a shorter way.
+One city has $1\,250\,400$ residents and another has $1\,205\,900$. Imagine writing a news report. How could you give readers a shorter way to remember the population of the first city?
 
-How do you read the number $1\,250\,400$? Which city has more residents? When the population of the first city is rounded to the nearest hundred thousand, what number do you get? This lesson helps you review the key ideas about natural numbers so you can answer questions like these.
+Try reading $1\,250\,400$ aloud. Which city has more residents? How would you report the population of the first city to the nearest hundred thousand? Let’s review how to read, compare and round natural numbers.
 
 ## Let's explore
 
-The value of each digit of a number depends on the place it is in. Three consecutive places make a **period**. Put the number $1\,250\,400$ into a place-value table:
+A digit’s value depends on its place. Starting on the right, each group of three places forms a **period**. Try putting $1\,250\,400$ in the table below.
 
 | Millions period | | | Thousands period | | | Ones period | | |
 |---|---|---|---|---|---|---|---|---|
 | hundred millions | ten millions | millions | hundred thousands | ten thousands | thousands | hundreds | tens | ones |
 | | | 1 | 2 | 5 | 0 | 4 | 0 | 0 |
 
-Read from left to right, one period at a time: **one million two hundred and fifty thousand four hundred**. The digit $5$ is in the ten thousands place, so its value is $50\,000$.
+Read one period at a time from left to right. You get **one million two hundred and fifty thousand four hundred**. Can you spot the $5$ in the ten thousands place? Its value is $50\,000$.
 
 :::theorem Rules to remember
 - **Comparing:** the number with more digits is greater. If two numbers have the same number of digits, compare the digits in the same place, from left to right, until you reach a pair of digits that differ.
@@ -148,11 +148,11 @@ The number of boxes filled is $1\,820\div20=91$ (boxes).
 
 ## Summary
 
-- Natural numbers are read one period at a time; the value of a digit depends on its place.
-- Comparing natural numbers: more digits means greater; with the same number of digits, compare place by place from left to right.
-- Rounding to a place: look at the digit to the right; less than $5$ means keep, $5$ or more means increase by $1$.
-- Order of operations: brackets, then multiplication and division, then addition and subtraction.
-- Divisibility by $2$ and $5$ depends on the last digit; divisibility by $3$ and $9$ depends on the digit sum.
+- Read natural numbers one period at a time. A digit’s place tells you its value.
+- The number with more digits is greater. If the numbers have equally many digits, compare from left to right until two digits differ.
+- Look one place to the right of the rounding place. If that digit is less than $5$, keep the rounding digit. If it is $5$ or more, increase the rounding digit by $1$. Replace all digits to its right with zeros.
+- Work inside brackets first. Then multiply and divide from left to right. Finally, add and subtract from left to right.
+- To test for divisibility by $2$ or $5$, check the last digit. For $3$ or $9$, add the digits and check the sum.
 
 ## Practice
 
@@ -166,7 +166,7 @@ Write the number: eight million four hundred and five thousand two hundred and t
 
 **Steps:**
 1. Write the millions, the thousands and the ones.
-2. Use the digit $0$ for any empty place.
+2. Which places need a $0$?
 
 ::solution
 Solution
@@ -190,7 +190,7 @@ State the value of the digit $7$ in the number $3\,571\,092$.
 
 **Steps:**
 1. Which place is the digit $7$ in?
-2. Write its value.
+2. What is the digit worth in that place?
 
 ::solution
 Solution
@@ -212,7 +212,7 @@ Put $>$, $<$ or $=$ in the gap: $3\,571\,092\ \ldots\ 3\,517\,920$.
 **What you need:** for numbers with the same number of digits, compare from left to right.
 
 **Steps:**
-1. Compare the millions and the hundred thousands.
+1. If the millions digits match, which place should you compare next?
 2. Stop at the first pair of digits that differ.
 
 ::solution
@@ -240,7 +240,7 @@ Put the numbers $45\,720$; $45\,270$; $54\,027$; $5\,472$ in order from least to
 **What you need:** the number with fewer digits is less; with the same number of digits, compare place by place.
 
 **Steps:**
-1. Find the number with the fewest digits.
+1. Which number has the fewest digits?
 2. Compare the others from left to right.
 
 ::solution
@@ -266,7 +266,7 @@ Round $6\,481\,300$ to the nearest thousand and to the nearest hundred thousand.
 **What you need:** look at the digit immediately to the right of the place you are rounding to.
 
 **Steps:**
-1. Thousands: look at the hundreds digit.
+1. To round to the nearest thousand, which digit do you see in the hundreds place?
 2. Hundred thousands: look at the ten thousands digit.
 
 ::solution
@@ -313,7 +313,7 @@ A publisher prints $24\,500$ books in January and $31\,750$ books in February. H
 **What you need:** "in the two months altogether" means addition; to round, look at the hundreds digit.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which operation gives the total number of books printed over both months?
 2. Add the two numbers, then round to the nearest thousand.
 
 ::solution
@@ -336,7 +336,7 @@ Mum has $100\,000$ dong and buys $3$ cartons of milk at $24\,500$ dong each. How
 **What you need:** multiply the number of cartons by the price of one, then subtract.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Before finding how much money is left, work out how much Mum spent on milk.
 2. Work out the cost of the milk, then subtract it from $100\,000$.
 
 ::solution
@@ -360,7 +360,7 @@ Remember the lesson on properties of multiplication. Calculate in the easy way: 
 **What you need:** $25\times4=100$; the commutative and associative properties.
 
 **Steps:**
-1. Group $25$ with $4$.
+1. What do you get if you multiply $25$ by $4$ first?
 2. Multiply the result by $37$.
 
 ::solution
@@ -382,7 +382,7 @@ Find the digit $a$ for which the number $\overline{4a5}$ is divisible by both $5
 
 **Steps:**
 1. Write the digit sum: $4+a+5$.
-2. Find $a$ so that this sum is divisible by $9$.
+2. Which digits could replace $a$ to make the sum divisible by $9$?
 
 ::solution
 Solution

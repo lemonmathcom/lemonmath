@@ -11,15 +11,15 @@ minutes: 25
 - Biết sắp xếp các số theo thứ tự và giải bài toán có lời văn có so sánh số.
 :::
 
-Thư viện của một thành phố có $2345$ quyển sách. Số đó đọc như thế nào? Gồm mấy nghìn, mấy trăm, mấy chục, mấy đơn vị? Thư viện khác có $2354$ quyển, thư viện nào có nhiều sách hơn?
+Thư viện thành phố có $2345$ quyển sách. Em đọc số này thế nào? Thử tách số đó thành nghìn, trăm, chục và đơn vị nhé. Một thư viện khác có $2354$ quyển. Thư viện nào có nhiều sách hơn?
 
-Em đã quen với các số có ba chữ số. Bài này đưa em lên các số lớn hơn: có bốn chữ số, rồi đến số $10\,000$.
+Em đã biết đọc các số có ba chữ số. Bây giờ, ta thêm hàng nghìn để đọc số có bốn chữ số, rồi đếm tiếp đến $10\,000$.
 
 ## Các số có bốn chữ số
 
 ### Cùng khám phá
 
-Em đã biết $10$ trăm là $1$ nghìn. Nhóm các nghìn, trăm, chục, đơn vị, ta có số có bốn chữ số. Số $2345$ gồm $2$ nghìn, $3$ trăm, $4$ chục và $5$ đơn vị:
+Cứ $10$ trăm thì gộp thành $1$ nghìn. Em viết hàng nghìn bên trái hàng trăm. Thử nhìn số $2345$ nhé. Số này gồm $2$ nghìn, $3$ trăm, $4$ chục và $5$ đơn vị:
 
 | Hàng nghìn | Hàng trăm | Hàng chục | Hàng đơn vị |
 |---|---|---|---|
@@ -169,14 +169,14 @@ Vậy $3482>3428$.
 
 ## Tóm tắt
 
-- Số có bốn chữ số gồm các hàng nghìn, trăm, chục, đơn vị; chữ số đầu tiên không phải $0$.
+- Đọc lần lượt từ hàng nghìn đến hàng trăm, hàng chục rồi hàng đơn vị. Chữ số hàng nghìn của số có bốn chữ số phải khác $0$.
 - $9999+1=10\,000$, và $10\,000$ là số nhỏ nhất có năm chữ số.
-- So sánh số: ít chữ số hơn thì bé hơn; cùng số chữ số thì so sánh từ trái sang phải.
-- Khi viết số có chữ số $0$, em cần giữ đúng hàng.
+- Số nào ít chữ số hơn thì bé hơn. Nếu số chữ số bằng nhau, em so sánh từng hàng từ trái sang phải.
+- Nếu một hàng ở giữa không có đơn vị nào, em viết $0$ để giữ đúng vị trí của các chữ số.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em nghe thấy mấy nghìn trong cách đọc số đầu tiên?
+**Gợi ý cho bài đầu.** Em đọc chậm cụm từ đầu tiên. Chữ số nào đứng ở hàng nghìn?
 
 :::exercise
 a) Viết số: bảy nghìn hai trăm ba mươi tư.
@@ -187,7 +187,7 @@ b) Đọc số $6805$.
 **Kiến thức:** viết theo các hàng nghìn, trăm, chục, đơn vị.
 
 **Gợi ý các bước:**
-1. Có mấy nghìn, mấy trăm, mấy chục, mấy đơn vị?
+1. Em ghi lần lượt chữ số hàng nghìn, hàng trăm, hàng chục và hàng đơn vị rồi đọc lại để kiểm tra.
 
 ::solution
 Bài giải
@@ -208,7 +208,7 @@ Phân tích số $4096$ thành tổng các nghìn, trăm, chục, đơn vị.
 **Kiến thức:** hàng trăm của số này là $0$.
 
 **Gợi ý các bước:**
-1. Viết giá trị của từng chữ số.
+1. Hàng trăm có gì đặc biệt? Em thử viết tổng giá trị của các chữ số khác không.
 
 ::solution
 Bài giải
@@ -234,7 +234,7 @@ Vậy $4096=4000+90+6$.
 **Kiến thức:** $2$ lần $500$ là $1000$.
 
 **Gợi ý các bước:**
-1. Thêm $500$ vào $8000$, rồi tiếp tục.
+1. Thêm $500$ vào $8000$. Mỗi bước sau, em lại thêm đúng từng ấy.
 
 ::solution
 Bài giải
@@ -262,7 +262,7 @@ c) $3000+500\ \ldots\ 3050$.
 **Kiến thức:** so sánh từ trái sang phải; số ít chữ số hơn thì bé hơn.
 
 **Gợi ý các bước:**
-1. Ở câu c, tính tổng trước rồi so sánh.
+1. So sánh từ hàng lớn nhất. Riêng câu c, em tính tổng trước rồi mới điền dấu.
 
 ::solution
 Bài giải
@@ -285,7 +285,7 @@ Trường $A$ có $1245$ học sinh, trường $B$ có $1254$ học sinh. Hỏi 
 **Kiến thức:** so sánh hai số có bốn chữ số từ trái sang phải.
 
 **Gợi ý các bước:**
-1. Hai số khác nhau đầu tiên ở hàng nào?
+1. Em so sánh số học sinh từ trái sang phải. Hai số bắt đầu khác nhau ở hàng nào?
 
 ::solution
 Bài giải
@@ -310,7 +310,7 @@ Sắp xếp các số $7108$, $7180$, $7018$, $7801$ theo thứ tự từ lớn 
 **Kiến thức:** so sánh từng hàng từ trái sang phải.
 
 **Gợi ý các bước:**
-1. Tìm số có hàng trăm lớn nhất.
+1. Hàng nghìn đều giống nhau. Em nhìn sang hàng trăm xem số nào đứng đầu.
 
 ::solution
 Bài giải
@@ -340,7 +340,7 @@ b) Số lớn nhất có bốn chữ số là số nào? Số liền sau của n
 **Kiến thức:** thêm $1$ vào số lớn nhất của mỗi hàng, em được số nhỏ nhất của hàng kế tiếp.
 
 **Gợi ý các bước:**
-1. Số lớn nhất có ba chữ số có mấy chữ số $9$?
+1. Số lớn nhất có ba chữ số có mấy chữ số $9$? Thêm một đơn vị thì được số nào?
 
 ::solution
 Bài giải
@@ -363,8 +363,8 @@ Từ bốn chữ số $3$, $0$, $8$, $5$, mỗi chữ số dùng đúng một l�
 **Kiến thức:** chữ số hàng nghìn không thể là $0$.
 
 **Gợi ý các bước:**
-1. Số lớn nhất: xếp các chữ số từ lớn đến bé.
-2. Số bé nhất: chọn chữ số hàng nghìn bé nhất nhưng khác $0$.
+1. Muốn được số lớn nhất, em đặt chữ số lớn nhất ở hàng nghìn rồi xếp các chữ số còn lại từ lớn đến bé.
+2. Muốn được số bé nhất, em chọn chữ số nhỏ nhất khác $0$ cho hàng nghìn. Tiếp theo, em đặt chữ số nào ở hàng trăm?
 
 ::solution
 Bài giải

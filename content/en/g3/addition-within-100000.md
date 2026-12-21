@@ -11,9 +11,9 @@ minutes: 20
 - Solve word problems with addition and subtraction, in one or two steps.
 :::
 
-A clothing workshop (made-up numbers) made $24\,365$ shirts in January and $38\,478$ shirts in February. How many shirts did the workshop make in the two months altogether?
+Imagine a workshop that made $24\,365$ shirts in January and $38\,478$ in February. Can you work out how many shirts it made over the two months?
 
-These numbers have five digits, but the method is the same as for the four-digit numbers you already know: there is just one more place on the left. This lesson helps you add and subtract numbers up to $100\,000$ with confidence.
+Compare this addition with one using four-digit numbers. Which extra column do you see on the left? When you add and subtract numbers up to $100\,000$, you still start with the ones.
 
 ## Addition within 100,000
 
@@ -29,7 +29,7 @@ Split each number by place: $24\,365=20\,000+4\,000+300+60+5$ and $38\,478=30\,0
 
 Putting it together: $13+130+700+12\,000+50\,000=62\,843$.
 
-Set it out in columns, with digits of the same place in the same column, and add from right to left:
+Splitting the numbers shows you what you’re adding. For a shorter way to write it, line up matching places and add from right to left:
 
 $$\begin{array}{r} 24\,365 \\ +\ 38\,478 \\ \hline 62\,843 \end{array}$$
 
@@ -157,14 +157,14 @@ Answer: $53\,650$ kg of rice.
 
 ## Summary
 
-- To add or subtract numbers within $100\,000$, set them out with digits of the same place **in the same column**, then work from right to left.
-- Addition with regrouping: if a column makes $10$ or more, write the ones digit of the total and regroup $1$ into the column on the left.
+- To add or subtract within $100\,000$, put digits of equal place value **in the same column**. Work from right to left.
+- If a column total is $10$ or more, write its ones digit and carry $1$ to the next column on the left.
 - Subtraction with regrouping: if the digit on top is smaller, add $10$ to it, subtract, write the result and add $1$ to the digit below in the column on the left.
-- Check with the inverse operation: if $a+b=c$ then $c-b=a$. "Both" and "altogether" mean add; "left" means subtract; remember the unit in the answer.
+- Check addition with subtraction. If $a+b=c$, then $c-b=a$. Add to combine two amounts. Subtract to find what’s left after taking some away. Include the unit in your answer.
 
 ## Practice
 
-**A question to start with.** Have you lined up the ten thousands?
+**A question to start with.** Check both ends of your calculation. Do the ones digits line up? How about the ten-thousands digits?
 
 :::exercise
 Set out in columns and work out: $23\,145+61\,432$.
@@ -173,8 +173,8 @@ Set out in columns and work out: $23\,145+61\,432$.
 **What you need:** line up digits of the same place and add from right to left.
 
 **Steps:**
-1. Write $61\,432$ under $23\,145$, with the places lined up.
-2. Add column by column, starting with the ones.
+1. Write $61\,432$ below $23\,145$ so that digits of equal place value line up.
+2. Start at the ones and add towards the left. Do you need to carry anywhere?
 
 ::solution
 Set out the numbers in columns, with the digits of the same place lined up, and add from right to left.
@@ -199,8 +199,8 @@ Set out in columns and work out: $36\,758+27\,495$.
 **What you need:** if a column makes $10$ or more, regroup $1$ into the column on the left.
 
 **Steps:**
-1. Set out the sum with the places lined up.
-2. Add column by column, regrouping when needed.
+1. Set out the addition. Are the ones digits in the same column?
+2. As you add each column, include any carry from the column to its right.
 
 ::solution
 Set out the numbers in columns, with the digits of the same place lined up, and add from right to left.
@@ -231,8 +231,8 @@ Set out in columns and work out: $87\,649-25\,317$.
 **What you need:** the larger number goes on top; subtract from right to left.
 
 **Steps:**
-1. Write $25\,317$ under $87\,649$, with the places lined up.
-2. Subtract column by column, starting with the ones.
+1. Write $25\,317$ below $87\,649$. Check that each pair of digits lines up by place value.
+2. Start with the ones. Subtract the bottom digit from the top digit, then move left.
 
 ::solution
 Set out the numbers in columns, with the digits of the same place lined up, and subtract from right to left.
@@ -257,8 +257,8 @@ Set out in columns and work out: $70\,025-34\,168$.
 **What you need:** $5$ is less than $8$, so take $15$ minus $8$, then regroup $1$ into the tens column.
 
 **Steps:**
-1. Set out the subtraction with the places lined up.
-2. In each column, add the regrouped $1$ to the digit below before you subtract.
+1. Look at the ones column. What can you do when the top digit is smaller than the bottom digit?
+2. If you regrouped in the column to the right, add $1$ to the bottom digit in this column before subtracting.
 
 ::solution
 Set out the numbers in columns, with the digits of the same place lined up, and subtract from right to left.
@@ -289,8 +289,8 @@ Find $x$: $x+25\,360=70\,000$.
 **What you need:** an unknown addend equals the total minus the known addend.
 
 **Steps:**
-1. Write $x=70\,000-25\,360$.
-2. Set out the subtraction and work it out, then check.
+1. Subtract the known addend from the total to find the missing one. Write $x=70\,000-25\,360$.
+2. Add your difference to the known addend. Do you get the original total?
 
 ::solution
 In this addition, $x$ is the unknown addend. To find an unknown addend, we subtract the known addend from the sum.
@@ -312,8 +312,8 @@ Two concerts at an arena (made-up numbers): on Friday evening there are $15\,280
 **What you need:** "at the two concerts altogether" means putting together: use addition.
 
 **Steps:**
-1. What do we know? What is asked?
-2. How do we solve it? Set out the sum and add.
+1. Which two audience counts do you need to combine to find the total for both evenings?
+2. Line up the two numbers and add from right to left.
 3. Check: the sum must be greater than each addend.
 
 ::solution
@@ -334,8 +334,8 @@ Hoa has $100\,000$ dong. She spends $45\,500$ dong on rice and $28\,750$ dong on
 **What you need:** the money left equals the money she had minus the money she spent.
 
 **Steps:**
-1. Find the money she spent: use addition.
-2. Find the money left: use subtraction.
+1. Add the prices of the rice and the cooking oil to find how much Hoa spent.
+2. Subtract that amount from the money Hoa had at the start.
 
 ::solution
 Solution
@@ -360,8 +360,8 @@ Remember the lesson on comparing numbers. Write $>$, $<$ or $=$ in the gap: $58\
 **What you need:** work out the left-hand side, then compare it with the right-hand side.
 
 **Steps:**
-1. Set out $58\,760+9\,240$.
-2. Compare the result with $68\,000$.
+1. When you set out $58\,760+9\,240$, make sure the ones digits line up.
+2. Compare your sum with $68\,000$ from left to right. Do any digits differ?
 
 ::solution
 We work out the left-hand side first:
@@ -381,7 +381,7 @@ Nam works out $80\,000-35\,600=54\,400$. Use addition to check Nam's answer. If 
 **What you need:** if $a-b=c$ then $c+b=a$.
 
 **Steps:**
-1. Work out $54\,400+35\,600$.
+1. To check Nam’s difference, work out $54\,400+35\,600$.
 2. If the sum is not $80\,000$, work out $80\,000-35\,600$ again.
 
 ::solution
@@ -408,8 +408,8 @@ Find the difference between the largest and the smallest five-digit number whose
 **What you need:** the largest number arranges the digits from largest to smallest; the smallest has the smallest digit in the ten-thousands place that is not $0$.
 
 **Steps:**
-1. Write the largest and the smallest number.
-2. Set out the subtraction and work it out.
+1. Arrange the greatest digits in descending order. For the smallest number, what is the least digit you can put first?
+2. Check that no digit repeats within either number. Then subtract the smaller number from the greater one.
 
 ::solution
 We look for five-digit numbers whose digits are all different.

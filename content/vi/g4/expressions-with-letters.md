@@ -11,15 +11,15 @@ minutes: 20
 - Viết biểu thức chứa chữ từ một bài toán có lời văn.
 :::
 
-Một quầy văn phòng phẩm (số liệu giả định) bán bút giá $5\,000$ đồng một chiếc. Mua $3$ chiếc bút phải trả $5\,000\times3=15\,000$ đồng. Mua $4$ chiếc bút phải trả $5\,000\times4=20\,000$ đồng. Nếu mua $n$ chiếc bút thì phải trả bao nhiêu đồng?
+Giả sử ở một quầy văn phòng phẩm, mỗi chiếc bút có giá $5\,000$ đồng. Mua $3$ chiếc, em trả $5\,000\times3=15\,000$ đồng. Mua $4$ chiếc, em trả $5\,000\times4=20\,000$ đồng. Vậy nếu mua $n$ chiếc bút, em phải trả bao nhiêu tiền?
 
-Mỗi số bút khác nhau cho một phép tính khác nhau. Bài này dạy em cách viết gọn tất cả các phép tính cùng dạng đó bằng một biểu thức duy nhất.
+Em nhìn hai phép nhân trên nhé. Số nào giữ nguyên, số nào thay đổi? Nếu dùng một chữ để chỉ số bút, em có thể viết gọn cả hai phép tính bằng một biểu thức.
 
 ## Biểu thức chứa chữ
 
 ### Cùng khám phá
 
-Em lập bảng số tiền phải trả theo số bút:
+Em thử theo dõi số bút và số tiền tương ứng trong từng cột của bảng.
 
 | Số bút | $1$ | $2$ | $3$ | $4$ | $n$ |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -41,9 +41,9 @@ Muốn tính giá trị của biểu thức chứa chữ khi biết giá trị c
 
 Biểu thức có một chữ gọi là biểu thức chứa một chữ, ví dụ $5\,000\times n$. Biểu thức có hai chữ gọi là biểu thức chứa hai chữ, ví dụ $a+b$. Biểu thức có ba chữ gọi là biểu thức chứa ba chữ, ví dụ $a+b+c$.
 
-Vì sao dùng chữ? Vì một biểu thức chứa chữ thay cho rất nhiều phép tính cùng dạng. Mỗi lần thay chữ bằng một số khác, em được một phép tính cụ thể.
+Khi em mua thêm bút, giá mỗi chiếc vẫn thế. Em chỉ cần thay số bút mới vào chỗ của chữ trong biểu thức là có thể tính lại số tiền.
 
-Khi tính giá trị, em vẫn theo thứ tự quen thuộc: trong ngoặc trước, nhân và chia trước, cộng và trừ sau.
+Thay số xong, em tính trong ngoặc trước. Sau đó, em thực hiện phép nhân và phép chia trước phép cộng và phép trừ.
 
 Ta bắt đầu với biểu thức chứa một chữ.
 
@@ -55,7 +55,7 @@ Tính giá trị của biểu thức $5\,000\times n$ khi $n=3$ và khi $n=7$.
 Vậy giá trị của biểu thức là $15\,000$ khi $n=3$ và là $35\,000$ khi $n=7$.
 :::
 
-Bây giờ là biểu thức chứa hai chữ.
+Lần này có hai chữ. Em thử chỉ ra số cần thay vào mỗi chữ trước khi tính nhé.
 
 :::example Tính giá trị của biểu thức chứa hai chữ
 Tính giá trị của biểu thức $a\times3+b$ khi $a=12$ và $b=7$.
@@ -65,7 +65,7 @@ Tính giá trị của biểu thức $a\times3+b$ khi $a=12$ và $b=7$.
 Vậy giá trị của biểu thức là $43$.
 :::
 
-Biểu thức chứa ba chữ giúp em viết công thức chu vi tam giác.
+Một tam giác có ba cạnh. Nếu dùng một chữ để chỉ độ dài mỗi cạnh, em sẽ viết chu vi thế nào?
 
 :::example Chu vi tam giác
 Tam giác có ba cạnh dài $a$, $b$, $c$ thì chu vi là $P=a+b+c$. Tính chu vi tam giác có $a=7$ cm, $b=8$ cm, $c=9$ cm.
@@ -89,7 +89,7 @@ b) Với $a=45$ và $b=30$, ta tính trong ngoặc trước: $P=(45+30)\times2=7
 Vậy chu vi hình vuông là $60$ cm và chu vi hình chữ nhật là $150$ m.
 :::
 
-Em dùng biểu thức chứa chữ để giải một bài toán thực tế.
+Khi mua vở và thước, khoản tiền nào thay đổi theo số vở em mua?
 
 :::example Mua vở và thước
 Một quyển vở giá $7\,500$ đồng và một chiếc thước giá $4\,000$ đồng. Mua $m$ quyển vở và $1$ chiếc thước thì phải trả bao nhiêu đồng? Tính khi $m=4$.
@@ -148,13 +148,13 @@ $$85\,000\times2+110\,000\times3=170\,000+330\,000=500\,000\ \text{(đồng)}.$$
 ## Tóm tắt
 
 - Biểu thức chứa chữ gồm số, chữ và các dấu phép tính; chữ đại diện cho một số. Có biểu thức chứa một chữ, hai chữ, ba chữ.
-- Muốn tính giá trị của biểu thức chứa chữ, em **thay chữ bằng số** rồi tính theo thứ tự quen thuộc.
+- Em **thay chữ bằng số** đã cho, giữ nguyên các dấu phép tính và dấu ngoặc rồi tính theo đúng thứ tự.
 - Công thức chu vi: hình vuông $P=a\times4$; hình chữ nhật $P=(a+b)\times2$; tam giác $P=a+b+c$.
 - Từ một bài toán có lời văn, em có thể viết biểu thức chứa chữ, rồi thay số để tính.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em thay chữ trong biểu thức bằng số nào?
+**Gợi ý cho bài đầu.** Em nhìn xem đề bài cho chữ trong biểu thức nhận giá trị nào.
 
 :::exercise
 Tính giá trị của biểu thức $m\times6$ khi $m=9$.
@@ -164,7 +164,7 @@ Tính giá trị của biểu thức $m\times6$ khi $m=9$.
 
 **Gợi ý các bước:**
 1. Thay $m=9$ vào biểu thức.
-2. Thực hiện phép nhân.
+2. Sau khi thay số, em cần nhân hai số nào với nhau?
 
 ::solution
 Thay $m=9$ vào biểu thức $m\times6$, ta được
@@ -183,7 +183,7 @@ Tính giá trị của biểu thức $125-x$ khi $x=48$.
 
 **Gợi ý các bước:**
 1. Thay $x=48$ vào biểu thức.
-2. Đặt tính rồi trừ.
+2. Khi đặt tính trừ, em nhớ viết các chữ số cùng hàng thẳng cột.
 
 ::solution
 Thay $x=48$ vào biểu thức $125-x$, ta được
@@ -206,7 +206,7 @@ Tính giá trị của biểu thức $a\times4+b$ khi $a=15$ và $b=30$.
 
 **Gợi ý các bước:**
 1. Thay $a=15$ và $b=30$ vào biểu thức.
-2. Tính $15\times4$ trước rồi cộng với $30$.
+2. Vì sao em cần tính $15\times4$ trước khi cộng với $30$?
 
 ::solution
 Biểu thức $a\times4+b$ không có dấu ngoặc và có cả phép nhân lẫn phép cộng, nên ta thực hiện phép nhân trước, phép cộng sau.
@@ -227,7 +227,7 @@ Tính giá trị của biểu thức $(a+b)\times c$ khi $a=12$, $b=8$ và $c=5$
 
 **Gợi ý các bước:**
 1. Thay $a=12$, $b=8$, $c=5$ vào biểu thức.
-2. Tính $12+8$ trước rồi nhân với $5$.
+2. Dấu ngoặc nhắc em tính $12+8$ trước. Sau đó em nhân tổng với $5$.
 
 ::solution
 Biểu thức $(a+b)\times c$ có dấu ngoặc, nên ta tính phép cộng trong ngoặc trước, rồi mới nhân.
@@ -247,7 +247,7 @@ Một mảnh vườn (số liệu giả định) hình vuông có cạnh $25$ m.
 **Kiến thức:** chu vi hình vuông cạnh $a$ là $P=a\times4$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Em đã biết độ dài một cạnh của mảnh vườn hình vuông. Muốn tính chu vi, em dùng công thức nào?
 2. Thay $a=25$ vào công thức.
 3. Nhớ ghi đơn vị.
 
@@ -272,7 +272,7 @@ Một tấm bìa hình chữ nhật có chiều dài $38$ cm và chiều rộng 
 
 **Gợi ý các bước:**
 1. Thay $a=38$ và $b=22$ vào công thức.
-2. Tính trong ngoặc trước.
+2. Em cộng chiều dài với chiều rộng trong ngoặc trước. Tiếp theo, em làm phép tính gì?
 
 ::solution
 Bài giải
@@ -294,7 +294,7 @@ Mai mua $m$ quyển vở, mỗi quyển giá $6\,500$ đồng, và một chiếc
 **Kiến thức:** số tiền mua vở là $6\,500\times m$, rồi cộng tiền thước.
 
 **Gợi ý các bước:**
-1. Viết biểu thức số tiền.
+1. Em viết biểu thức tính tiền vở rồi cộng thêm giá chiếc thước.
 2. Thay $m=5$ rồi tính.
 3. Nhớ ghi đơn vị.
 
@@ -321,7 +321,7 @@ Em hãy nhớ lại bài chia số có năm chữ số cho số có một chữ 
 
 **Gợi ý các bước:**
 1. Thay $n=8$ vào biểu thức.
-2. Chia $90\,000$ cho $8$ rồi thử lại bằng phép nhân.
+2. Chia $90\,000$ cho $8$. Em nhân thương với số chia xem có được số ban đầu không nhé.
 
 ::solution
 Thay $n=8$ vào biểu thức $90\,000:n$, ta được
@@ -343,7 +343,7 @@ Nam tính giá trị của biểu thức $3\times a+b$ khi $a=10$ và $b=5$ đư
 **Kiến thức:** nhân trước, cộng sau; chỉ tính trong ngoặc khi biểu thức có ngoặc.
 
 **Gợi ý các bước:**
-1. Biểu thức $3\times a+b$ có ngoặc không?
+1. Trong $3\times a+b$ có dấu ngoặc nào yêu cầu cộng trước như Nam đã làm không?
 2. Thay $a=10$ và $b=5$ rồi tính đúng thứ tự.
 
 ::solution
@@ -366,7 +366,7 @@ Một hình chữ nhật có chu vi $56$ cm và chiều dài $18$ cm. Tính chi�
 **Kiến thức:** $P=(a+b)\times2$, nên $a+b$ bằng chu vi chia $2$.
 
 **Gợi ý các bước:**
-1. Tính $a+b=56:2$.
+1. Nửa chu vi cho em biết tổng chiều dài và chiều rộng. Em tính $a+b=56:2$.
 2. Lấy $a+b$ trừ chiều dài $18$.
 
 ::solution

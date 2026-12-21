@@ -31,7 +31,7 @@ const { lessonMeta } = require('./lesson-meta');
 const { gradeMeta, chapterMeta } = require('./curriculum-meta');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
 const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorksheetDir, onlineWorksheetCredit, worksheetDownload,
-  pastPaperCount, pastPapersText, renderPastPapers, latestDocuments } = require('./library.js');
+  pastPaperCount, pastPapersText, renderPastPapers, latestDocuments, documentByCode } = require('./library.js');
 const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
 const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, prepareQuestionBank, translationSource, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
@@ -1510,6 +1510,13 @@ function lessonPage(lang, ls) {
   // Gọn nút (18/12/2026): the parts bar's "Mục lục" holds the same headings as the long contents list, so with the bar
   // the list is drawn for readers without JavaScript only (toc-nojs; learn.js shows it again if the bar is not made)
   const bar = isPaper ? '' : partsBarSlot(lang, lessonHtml, young);
+  // Ôn thêm (21/12/2026): one line at the end of the lesson, and the same links (plus the lesson's first part) in a
+  // template that assets/site.js puts under "Em sai vì đâu?" when a question goes wrong
+  const on = paperText || meta.type === 'guide' ? null : onThem(lang, ls);
+  const onEnd = on ? onThemLinks(lang, d, on) : [];
+  const onQuiz = on ? onThemLinks(lang, d, on, young ? '' : r.headings[0]?.id) : [];
+  const onThemEnd = (onEnd.length ? '<p class="on-them"><b>' + esc(ON_THEM[lang].end) + '</b> ' + onEnd.join(' ') + '</p>\n' : '') +
+    (onQuiz.length && quizCount ? '<template id="on-them"><p class="on-them"><b>' + esc(ON_THEM[lang].label) + '</b> ' + onQuiz.join(' ') + '</p></template>\n' : '');
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + ' data-pagefind-body>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
     (g.exam ? '' : whyLessons.show(lang, ls, link(chapterDir(lang, ch)))) +
@@ -1521,6 +1528,7 @@ function lessonPage(lang, ls) {
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
     historyLessonLink(lang, d, ls.id) +
     (g.exam ? '' : '<a class="wl-return" href="#wl-thuc-te">' + (lang === 'vi' ? '↑ Quay lại câu hỏi đầu bài' : '↑ Revisit the opening question') + '</a>') +
+    onThemEnd +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button>' +
     // Gọn nút (18/12/2026): one row at the end of the lesson; the journey is in the bottom bar, "Tìm bước sai" moved into this row
     (g.exam ? '' : ' <a class="jr-link" href="' + spotHref(lang, d, g, ch, ls) + '">🔎 ' + (lang === 'vi' ? 'Tìm bước sai' : 'Spot the error') + '</a>') + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
@@ -2032,6 +2040,52 @@ const BANK_CONTEXT = { test: (q) => CONTEXT_WORDS.test(q) || !!missingFigure(q) 
 const PRACTICE_COUNTS = { vi: new Map(), en: new Map() }, BANK_TOTALS = {};
 /* Practice by level for one chapter (13/12/2026): links into the self-paced practice tool, opened on this chapter and level. */
 /* One link from the end of a lesson to practice on its whole chapter (14/12/2026), when the chapter has enough questions. */
+/* Ôn thêm (21/12/2026, chủ dự án chọn "Ôn thêm theo bài học"): for each lesson, the few places to go back to when a
+ * question goes wrong: the lesson itself, the chapter's handbook, 10 more questions of this lesson in Luyện toán
+ * (?lesson=) and the library document with the most questions of this lesson. Shown under "Em sai vì đâu?" and at the
+ * end of a lesson, in the review of Luyện toán / Ôn trộn and in the mistakes notebook. Data only: no new pages.
+ * LESSON_PRACTICE is filled by writeBank, LESSON_DOC by bankExtra, both before the lesson pages are written. */
+const LESSON_PRACTICE = { vi: new Map(), en: new Map() }, LESSON_DOC = new Map();
+const ON_THEM = {
+  vi: { label: 'Ôn thêm:', end: 'Ôn thêm bài này:', know: 'Đọc lại phần kiến thức', lesson: 'Xem lại bài', hb: 'Cẩm nang', more: (n) => 'Luyện thêm ' + n + ' câu bài này', doc: 'Tài liệu' },
+  en: { label: 'Review more:', end: 'Review this lesson:', know: 'Reread the key ideas', lesson: 'Back to the lesson', hb: 'Handbook', more: (n) => 'Practise ' + n + ' more from this lesson', doc: 'Document' }
+};
+function onThem(lang, ls) {
+  const g = ls.grade;
+  if (g.exam) return null;
+  const key = 'g' + g.n + '/' + ls.id;
+  const hb = HANDBOOKS[lang].find((h) => h.chapters.includes(ls.chapter));
+  const tool = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
+  const n = LESSON_PRACTICE[lang].get(key) || 0;
+  const doc = LESSON_DOC.get(key) && documentByCode(LESSON_DOC.get(key), lang);
+  return {
+    t: ls.content[lang].meta.title, dir: lessonDir(lang, ls),
+    hb: hb ? [hb.meta.title, handbookDir(lang, hb)] : null,
+    pr: tool && n >= 5 ? [toolDir(lang, tool), '?grade=g' + g.n + '&lesson=' + encodeURIComponent(ls.id), Math.min(10, n)] : null,
+    doc: doc ? [doc.title, doc.href] : null
+  };
+}
+/* the same, with site-root addresses, for the JSON files read by Luyện toán and the mistakes notebook */
+function onThemData(lang, ls) {
+  const o = onThem(lang, ls);
+  if (!o) return null;
+  const out = { u: '/' + o.dir + '/' };
+  if (o.hb) out.hb = [o.hb[0], '/' + o.hb[1] + '/'];
+  if (o.pr) out.pr = ['/' + o.pr[0] + '/' + o.pr[1], o.pr[2]];
+  if (o.doc) out.doc = o.doc;
+  return out;
+}
+/* the links as HTML for the page at d; know = the anchor of the lesson's first part, on the lesson page itself */
+function onThemLinks(lang, d, o, know) {
+  const O = ON_THEM[lang], a = (href, text) => '<a href="' + esc(href) + '">' + text + '</a>';
+  return [
+    know ? a('#' + know, '📖 ' + esc(O.know)) : '',
+    o.pr ? a(relDir(d, o.pr[0]) + o.pr[1], '🎯 ' + esc(O.more(o.pr[2]))) : '',
+    o.hb ? a(relDir(d, o.hb[1]), '📘 ' + esc(O.hb + ': ' + o.hb[0])) : '',
+    o.doc ? a(o.doc[1], '📄 <span lang="vi">' + esc(o.doc[0]) + '</span>') : ''
+  ].filter(Boolean);
+}
+
 function chapterPracticeLink(lang, d, ch) {
   const tool = TOOLS && TOOLS.live.find((t) => t.id === 'math-practice');
   const n = ch && !ch.grade.exam && PRACTICE_COUNTS[lang].get('g' + ch.grade.n + '/' + ch.id);
@@ -2097,6 +2151,12 @@ function writeBank(lang, questionBank) {
       const practiceDir = path.join(OUT, dir, 'bank', 'practice');
       fs.mkdirSync(practiceDir, { recursive: true });
       const practice = practiceBank(out, extended, BANK_CONTEXT);
+      // Ôn thêm (21/12/2026): count the questions of each lesson, then give each lesson its review links (o)
+      practice.chapters.forEach((pc) => pc.lessons.forEach((pl) => { if (pl.id) LESSON_PRACTICE[lang].set(key + '/' + pl.id, new Set(pl.items.map((it) => it.id)).size); }));
+      practice.chapters.forEach((pc) => pc.lessons.forEach((pl) => {
+        const ls = pl.id && lessons.find((x) => x.grade === g && x.id === pl.id), o = ls && onThemData(lang, ls);
+        if (o) pl.o = o;
+      }));
       fs.writeFileSync(path.join(practiceDir, key + '.json'), JSON.stringify(practice));
       practice.chapters.forEach((pc) => {
         const seen = new Map();
@@ -2131,6 +2191,12 @@ function bankExtra(g, key, name, baseOf, extra, used, lang, dir) {
       const b = baseOf.has(ls.id) ? baseOf.get(ls.id) : -1, mine = extra.byLesson.get(id) || [];
       if (b < 0 && !mine.length) return;
       used.add(id);
+      if (!LESSON_DOC.has(id)) {   // Ôn thêm: the library document with the most questions of this lesson
+        const per = new Map();
+        mine.forEach((it) => { const code = (/^\/d\/([a-z0-9]+)/.exec(it.h || '') || [])[1] || it.s; if (code && documentByCode(code, lang)) per.set(code, (per.get(code) || 0) + 1); });
+        const best = [...per].sort((a, b) => b[1] - a[1])[0];
+        if (best && best[1] >= 3) LESSON_DOC.set(id, best[0]);
+      }
       mine.forEach((it) => {
         if (!srcAt.has(it.s)) { srcAt.set(it.s, idx.src.length); idx.src.push(extra.titles[it.s] || it.s); }
         const item = key === 'g10' ? require('./practice-steps')(it, ls.id, lang) : it;
@@ -2314,7 +2380,7 @@ function journeyPage(lang) {
   const data = { tracks: tracks.filter((g) => g.chapters.some((c) => c.lessons.length)).map((g) => ({
     id: g.exam ? g.id : 'g' + g.n, name: gName(lang, g), exam: !!g.exam, url: relDir(d, gradeDir(lang, g)),
     ch: g.chapters.filter((c) => c.lessons.length).map((c) => ({ id: c.id, n: c.number, t: c[lang], url: relDir(d, chapterDir(lang, c)),
-      ls: c.lessons.map((ls) => [ls.id, ls.content[lang].meta.title, relDir(d, lessonDir(lang, ls)), ls.content[lang].practiceCount]) }))
+      ls: c.lessons.map((ls) => { const o = onThemData(lang, ls); return [ls.id, ls.content[lang].meta.title, relDir(d, lessonDir(lang, ls)), ls.content[lang].practiceCount].concat(o && (o.hb || o.pr || o.doc) ? [o] : []); }) }))
   })), diagnostic };
   fs.mkdirSync(path.join(OUT, d), { recursive: true });
   fs.writeFileSync(path.join(OUT, d, 'lessons.json'), JSON.stringify(data));
@@ -2756,7 +2822,7 @@ function slimPages() {
  * (search-index.json) stays: it is instant and works offline; site.js adds "in lesson text" results under it when
  * the network is there. Formulas, buttons and page furniture are left out of the index.
  */
-const SEARCH_SKIP = ['.katex', '.lm-m', '.crumbs', '.meta', '.ws-link', '.ws-why', '.toc', '.lesson-actions', '.off-box', '.btn', 'button', '.box-title', '.box-kind'];
+const SEARCH_SKIP = ['.katex', '.lm-m', '.crumbs', '.meta', '.ws-link', '.ws-why', '.toc', '.lesson-actions', '.off-box', '.on-them', 'template', '.btn', 'button', '.box-title', '.box-kind'];
 async function fullTextSearch() {
   try {
     const pagefind = await import('pagefind');

@@ -10,13 +10,13 @@ minutes: 15
 - Check answers and solve word problems with these operations.
 :::
 
-In January, a shop sold $23\,456$ exercise books, and in February it sold $18\,749$ more. How many exercise books did the shop sell in the two months altogether?
+A shop sold $23\,456$ exercise books in January and $18\,749$ in February. How many exercise books did it sell altogether over the two months?
 
-You have used written columns since Grade 3. But with big numbers, one small slip can push a digit into the wrong column or lose a carried number. We go over all four operations again, step by step, so you stay steady with big numbers.
+You first used columns in Grade 3. With longer numbers, how can you keep the digits lined up and remember each carry? Let’s practise all four operations and see how to check the answers.
 
 ## Let's explore
 
-The word "altogether" tells us to add. We write the numbers in columns so that digits of the same place line up, because only digits of the same place can be added together. Then we add from right to left:
+To find the total for both months, add the two sales figures. Line up the digits so that you add ones to ones, tens to tens and so on as you move left.
 
 $$\begin{array}{r} 23\,456\\ +\ 18\,749\\ \hline 42\,205 \end{array}$$
 
@@ -41,7 +41,7 @@ Why do these checks work? Addition and subtraction undo each other: add somethin
 
 ## Examples
 
-We start with an addition that regroups many times. Watch the carried digit at each place.
+You’ll need to carry several times in this sum. Before you start each column, check what you carried from the last one.
 
 :::example Addition
 Work out $35\,628+24\,975$.
@@ -55,7 +55,7 @@ The steps: $8+5=13$ (write $3$, regroup $1$); $2+7+1=10$ (write $0$, regroup $1$
 So $35\,628+24\,975=60\,603$.
 :::
 
-Subtraction gets harder when the top number has many zeros, because the place next door has nothing to lend. Here is how we handle it.
+What if you need to regroup but the next digit on the left is zero? Look further left. Which place can you regroup from?
 
 :::example Subtraction
 Work out $70\,000-25\,438$.
@@ -88,7 +88,7 @@ The steps: $5\times6=30$ (write $0$, regroup $3$); $0\times6+3=3$ (write $3$); $
 So $12\,405\times6=74\,430$.
 :::
 
-Division works the other way, from left to right. We divide the highest place first, and whatever is left over moves down to the next place.
+When you divide, start at the highest place and move right. What happens to the remainder when you bring down the next digit?
 
 :::example Division
 Work out $48\,372\div6$.
@@ -107,7 +107,7 @@ The quotient is $8\,062$ with remainder $0$.
 So $48\,372\div6=8\,062$.
 :::
 
-Finally, we use the operations in a word problem. When there are several steps, we first find what we need, then answer the main question.
+Read the last question first. What do you need to find out before you can answer it?
 
 :::example The rice store
 A store has $36\,000$ kg of rice. Each day it sells $4\,250$ kg, for $5$ days. How many kilograms of rice are left?
@@ -148,13 +148,13 @@ Many pupils slip here, especially in division. Set the work out neatly and read 
 
 - Add and subtract: write in columns, work from right to left, regroup when needed.
 - Multiply by a one-digit number: multiply each digit from right to left, regrouping when needed.
-- Divide by a one-digit number: work from left to right, bringing down one digit each step; write $0$ in the quotient when you cannot divide yet.
+- Divide by one digit from left to right. Once you have started the quotient, write $0$ if bringing down the next digit gives a number smaller than the divisor.
 - Check: addition and subtraction undo each other; multiplication and division undo each other.
-So to find how many exercise books the shop sold in the two months, we write the numbers in columns and add place by place from right to left. Check with the opposite operation to be sure. Then try a few practice questions.
+Try subtracting January’s sales from the total for both months. Does the result match the number of exercise books sold in February?
 
 ## Practice
 
-**A question to start with.** What do you carry from the ones into the tens?
+**A question to start with.** After adding the ones, which digit do you write down and what do you carry into the tens?
 
 :::exercise
 Work out $46\,285+27\,639$.
@@ -164,7 +164,7 @@ Work out $46\,285+27\,639$.
 
 **Steps:**
 1. Add the ones: $5+9$.
-2. Regroup $1$ to the tens and carry on.
+2. Carry $1$ into the tens. Which other columns need a carry?
 
 ::solution
 Set the sum out in columns and add from right to left, adding the digits in each place and any regrouped amount.
@@ -197,7 +197,7 @@ Work out $80\,000-36\,457$ and check your answer.
 
 **Steps:**
 1. Regroup from the ten thousands; the places in between become $9$.
-2. Add the difference and $36\,457$ to check.
+2. Add $36\,457$ to the difference. Do you get the number you started with?
 
 ::solution
 Set the subtraction out in columns and subtract from right to left.
@@ -232,7 +232,7 @@ Work out $14\,308\times5$.
 
 **Steps:**
 1. $8\times5=40$, write $0$ and regroup $4$.
-2. Carry on with the other places.
+2. When you multiply the tens digit, what do you need to add from the ones column?
 
 ::solution
 Set the product out in columns and multiply each digit of $14\,308$ by $5$, from right to left.
@@ -265,7 +265,7 @@ Work out $72\,168\div8$ and check your answer.
 
 **Steps:**
 1. $72\div8=9$.
-2. Bring down the other digits one by one.
+2. What goes in the quotient when you bring down the next digit? Finish dividing and check by multiplying.
 
 ::solution
 Set the division out and divide from left to right.
@@ -295,7 +295,7 @@ $18\,000$ kg of maize is shared equally between $6$ lorries. How many kilograms 
 **What you need:** "shared equally" means divide.
 
 **Steps:**
-1. What do we know? The total maize and the number of lorries. What is asked? The maize for each lorry.
+1. The maize is shared equally. Are you looking for the load on one lorry or the total on all the lorries?
 2. Work out $18\,000\div6$ and write the answer with its unit.
 
 ::solution
@@ -321,7 +321,7 @@ Nam works out $36\,054\div6=609$. Where did Nam go wrong? Work it out again.
 
 **Steps:**
 1. Work out $609\times6$ and compare with $36\,054$.
-2. Divide again, and write $0$ when you cannot divide yet.
+2. Divide again, bringing down one digit at a time. Which places in the quotient need a $0$?
 
 ::solution
 We check Nam's work by multiplying:
@@ -355,7 +355,7 @@ On the first day a shop sells $15\,360$ kg of rice. On the second day it sells $
 **What you need:** "more than" means add; "in the two days" means add.
 
 **Steps:**
-1. Find the rice sold on the second day.
+1. The shop sold more on the second day. How much should you add to the first day’s sales?
 2. Add the rice from both days.
 
 ::solution
@@ -380,8 +380,8 @@ An order needs $90\,000$ bricks. Four lorries have already carried $12\,500$ bri
 
 **Steps:**
 1. Work out $12\,500\times4$.
-2. Subtract the result from $90\,000$.
-3. Divide by $8$.
+2. Subtract the number of bricks already delivered from $90\,000$.
+3. Share the remaining bricks equally over $8$ days.
 
 ::solution
 Solution

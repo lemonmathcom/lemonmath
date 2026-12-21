@@ -13,15 +13,15 @@ minutes: 20
 
 Sân bóng mini của một trường tiểu học là hình chữ nhật $ABCD$, dài $30$ m, rộng $20$ m. Bác bảo vệ kẻ một vạch giữa sân, nối trung điểm $M$ của cạnh dài $AB$ với trung điểm $N$ của cạnh dài $CD$.
 
-Vạch giữa sân gặp đường biên như thế nào? Hai đường biên dài ở hai bên sân có bao giờ gặp nhau không? Bài này giúp em trả lời hai câu hỏi đó.
+Em thử hình dung vạch giữa sân gặp mỗi đường biên dài ở góc nào. Nếu kéo dài hai đường biên ấy mãi về cả hai phía, liệu chúng có gặp nhau không?
 
 ## Hai đường thẳng vuông góc
 
 ### Cùng khám phá
 
-Em lấy một tờ giấy, gấp đôi rồi miết nếp gấp. Em gấp tiếp sao cho nếp gấp thứ nhất chồng lên chính nó, rồi miết nếp gấp thứ hai.
+Em gấp đôi một tờ giấy rồi miết nếp gấp. Gấp lần nữa sao cho hai phần của nếp gấp đầu tiên chồng khít lên nhau. Miết nếp gấp mới.
 
-Mở tờ giấy ra, hai nếp gấp cắt nhau tại một điểm và tạo thành bốn góc. Em đặt ê ke vào từng góc: cả bốn góc đều khít với góc của ê ke, nên cả bốn đều là góc vuông.
+Mở tờ giấy ra, em thấy hai nếp gấp cắt nhau tạo thành bốn góc. Em thử áp góc vuông của ê ke vào từng góc. Cả bốn góc đều khít với góc vuông của ê ke phải không?
 
 :::definition Hai đường thẳng vuông góc
 Hai đường thẳng cắt nhau tạo thành bốn góc vuông gọi là **hai đường thẳng vuông góc** với nhau.
@@ -204,14 +204,14 @@ Vậy vạch giữa sân dài $20$ m, mỗi nửa sân có chu vi $70$ m.
 ## Tóm tắt
 
 - Hai đường thẳng cắt nhau tạo thành một góc vuông thì chúng **vuông góc**, viết $AB\perp CD$. Khi đó cả bốn góc đều vuông.
-- Dùng ê ke để kiểm tra và để vẽ đường thẳng vuông góc; không kết luận bằng mắt.
+- Khi vẽ hoặc kiểm tra hai đường thẳng vuông góc, em dùng góc vuông của ê ke.
 - Hai đường thẳng **song song** là hai đường thẳng không bao giờ gặp nhau, viết $AB\parallel CD$.
-- Hai đường thẳng cùng vuông góc với một đường thẳng thứ ba thì song song với nhau.
+- Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì song song với nhau.
 - Hình chữ nhật có bốn cặp cạnh vuông góc và hai cặp cạnh đối diện song song.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Ở mỗi đỉnh hình chữ nhật, hai cạnh gặp nhau tạo góc gì?
+**Gợi ý cho bài đầu.** Em đặt góc vuông của ê ke vào một đỉnh hình chữ nhật. Em thấy gì?
 
 :::exercise
 Cho hình chữ nhật $MNPQ$. Kể tên các cặp cạnh vuông góc với nhau.
@@ -221,7 +221,7 @@ Cho hình chữ nhật $MNPQ$. Kể tên các cặp cạnh vuông góc với nha
 
 **Gợi ý các bước:**
 1. Tìm các góc vuông của hình: tại $M$, $N$, $P$, $Q$.
-2. Mỗi góc vuông cho một cặp cạnh vuông góc.
+2. Ở mỗi đỉnh, em gọi tên hai cạnh tạo góc vuông.
 
 ::solution
 Hình chữ nhật $MNPQ$ có bốn góc vuông tại các đỉnh $M$, $N$, $P$, $Q$.
@@ -245,7 +245,7 @@ Cho hình chữ nhật $EFGH$. Kể tên các cặp cạnh song song với nhau.
 
 **Gợi ý các bước:**
 1. Viết bốn cạnh theo thứ tự: $EF$, $FG$, $GH$, $HE$.
-2. Ghép mỗi cạnh với cạnh đối diện của nó.
+2. Tìm cạnh nằm đối diện với từng cạnh vừa viết.
 
 ::solution
 Hình chữ nhật $EFGH$ có các cạnh đối diện song song với nhau.
@@ -267,7 +267,7 @@ Vẽ đường thẳng $d$ và lấy điểm $O$ trên $d$. Dùng ê ke vẽ đ�
 
 **Gợi ý các bước:**
 1. Đặt một cạnh góc vuông nằm trên $d$, đỉnh góc vuông trùng với $O$.
-2. Kẻ theo cạnh góc vuông còn lại.
+2. Kẻ sát cạnh góc vuông còn lại của ê ke.
 
 ::solution
 Ta vẽ đường thẳng $m$ đi qua $O$ và vuông góc với $d$ theo các bước sau.
@@ -290,7 +290,7 @@ Cho đường thẳng $d$ và điểm $E$ không thuộc $d$. Dùng ê ke vẽ �
 
 **Gợi ý các bước:**
 1. Vẽ qua $E$ đường thẳng $EH$ vuông góc với $d$ ($H$ thuộc $d$).
-2. Vẽ qua $E$ đường thẳng $n$ vuông góc với $EH$.
+2. Qua $E$, kẻ $n$ vuông góc với đường vừa vẽ là $EH$.
 
 ::solution
 Ta vẽ đường thẳng đi qua $E$ và song song với $d$ theo hai bước.
@@ -315,7 +315,7 @@ Mảnh vườn hình chữ nhật $ABCD$ có $AB=12$ m, $AD=8$ m. Điểm $M$ th
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? $AM=5$ m, $AD=8$ m. Đề hỏi gì? $MN$ và chu vi $AMND$.
-2. $MN$ là cạnh đối diện của cạnh nào?
+2. Cạnh nào đối diện và dài bằng $MN$?
 3. Tính chu vi rồi ghi đơn vị.
 
 ::solution
@@ -339,7 +339,7 @@ Giả sử trên bản đồ một khu phố, đường Hoa Sen và đường Ho
 **Kiến thức:** hai đường thẳng cùng vuông góc với một đường thẳng thứ ba thì song song.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hai đường cùng vuông góc với đường nào?
+1. Trên bản đồ, cả hai đường cùng vuông góc với đường nào?
 2. Áp dụng cách nhận biết hai đường thẳng song song.
 
 ::solution
@@ -361,7 +361,7 @@ Em hãy nhớ lại bài về góc nhọn, góc tù. Hai đường thẳng $AB$ 
 **Kiến thức:** góc nhọn nhỏ hơn $90^\circ$; ba điểm thẳng hàng tạo thành góc bẹt $180^\circ$.
 
 **Gợi ý các bước:**
-1. Hai đường thẳng vuông góc thì có góc nào bằng $90^\circ$?
+1. Góc nhọn có thể bằng $90^\circ$ không?
 2. $\widehat{AOC}+\widehat{AOD}=180^\circ$; so sánh $\widehat{AOD}$ với $90^\circ$.
 
 ::solution
@@ -380,7 +380,7 @@ Một khung ảnh hình chữ nhật dài $24$ cm, rộng $18$ cm. Bác thợ đ
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Dài $24$ cm, rộng $18$ cm. Đề hỏi gì? Độ dài thanh gỗ và chu vi khung nhỏ.
-2. Chiều dài của khung nhỏ là bao nhiêu?
+2. Chia đôi cạnh dài, em được đoạn dài bao nhiêu?
 3. Tính chu vi, nhớ ghi đơn vị.
 
 ::solution
@@ -407,7 +407,7 @@ Một tấm bìa hình chữ nhật $ABCD$ có $AB=9$ cm, $BC=5$ cm. Người ta
 **Kiến thức:** hai hình chữ nhật có cùng chiều rộng; chu vi bằng nhau thì chiều dài cũng bằng nhau.
 
 **Gợi ý các bước:**
-1. Cả hai hình chữ nhật có cạnh nào bằng $5$ cm?
+1. Ở mỗi hình chữ nhật, cạnh nào dài $5$ cm?
 2. Hai chiều dài $AM$ và $MB$ có tổng bằng bao nhiêu? Chúng bằng nhau thì mỗi cạnh dài bao nhiêu?
 3. Thử lại: tổng hai chu vi bằng chu vi tấm bìa cộng hai lần $MN$.
 
