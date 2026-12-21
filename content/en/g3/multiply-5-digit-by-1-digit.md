@@ -11,9 +11,9 @@ minutes: 20
 - Check a multiplication and a division, and solve word problems with multiplication and division.
 :::
 
-A factory (made-up numbers) makes $12\,345$ cups every day. How many cups does the factory make in $4$ days? If all those cups are packed equally into boxes, how many cups go in each box?
+Imagine a factory makes $12\,345$ cups a day. How many cups does it make in $4$ days? If the cups are shared equally among boxes, how many cups go in each box? What else do you need to know to answer that?
 
-These numbers have five digits, but the method is the same as for four-digit numbers: you work place by place, from right to left when multiplying and from left to right when dividing.
+Does an extra digit change the method? Just as with four-digit numbers, work one place at a time. Start on the right when you multiply and on the left when you divide.
 
 ## Multiplying a five-digit number by a one-digit number
 
@@ -29,7 +29,7 @@ Split $12\,345=10\,000+2\,000+300+40+5$ and multiply each part by $4$:
 
 Putting it together: $20+160+1\,200+8\,000+40\,000=49\,380$.
 
-Set it out in columns and multiply from right to left:
+For a shorter way, line up the digits in columns and multiply from right to left.
 
 $$\begin{array}{r} 12\,345 \\ \times\ 4 \\ \hline 49\,380 \end{array}$$
 
@@ -46,9 +46,9 @@ To multiply a five-digit number by a one-digit number:
 3. Write the answer.
 :::
 
-Why regroup? Because $10$ units in one place make $1$ unit in the place on the left. When we multiply, the result in one place can be $10$ or more, so we write the ones digit and regroup the rest.
+Why regroup? Each time you collect $10$ units in one place, you can trade them for $1$ unit in the next place to the left. If a column total is $10$ or more, write the ones digit and carry the tens to the next column.
 
-We start with a multiplication that has a $0$ digit.
+When you multiply by $0$, what happens to the number you carried?
 
 :::example Set out and work out $21\,304\times3$
 **Solution.** We multiply place by place, from right to left:
@@ -58,7 +58,7 @@ Ones: $4\times3=12$, write $2$ and regroup $1$. Tens: $0\times3=0$, add $1$ to m
 So $21\,304\times3=63\,912$.
 :::
 
-Now almost every column needs regrouping.
+See if you can spot which columns need regrouping this time.
 
 :::example Set out and work out $28\,465\times3$
 **Solution.** We multiply place by place and regroup when needed:
@@ -68,7 +68,7 @@ Ones: $5\times3=15$, write $5$ and regroup $1$. Tens: $6\times3=18$, add $1$ to 
 So $28\,465\times3=85\,395$.
 :::
 
-Let us use multiplication to solve a word problem.
+The same number of shirts is made each day. How can you find the total for several days?
 
 :::example Shirts made
 A clothing workshop (made-up numbers) makes $15\,480$ shirts every day. How many shirts does the workshop make in $6$ days?
@@ -100,7 +100,7 @@ $8\div2=4$; $6\div2=3$; $4\div2=2$; $2\div2=1$; $8\div2=4$.
 So $86\,428\div2=43\,214$.
 :::
 
-Now there are remainders in the middle steps.
+Some steps leave a remainder. Bring the next digit down to its right before you divide again.
 
 :::example Work out $72\,915\div5$
 **Solution.** Since $7>5$, we take $7$ to divide by $5$:
@@ -115,7 +115,7 @@ So $72\,915\div5=14\,583$.
 
 :::
 
-Sometimes a $0$ appears in the quotient, and the division has a remainder.
+Where does the $0$ go in the quotient? Keep track of the final remainder too.
 
 :::example Work out $60\,745\div6$
 **Solution.** We divide step by step:
@@ -177,14 +177,14 @@ Answer: $10\,179$ boxes.
 
 ## Summary
 
-- To multiply a five-digit number by a one-digit number: set it out and multiply **from right to left**, adding the regrouped number each time.
+- To multiply a five-digit number by a one-digit number, work **from right to left**. In each column, add anything you carried over.
 - To divide a five-digit number by a one-digit number: divide **from left to right**, one place at a time. If the first digit is smaller than the divisor, take the first two digits.
-- When you bring down a $0$, the quotient digit in that place may be $0$: do not leave it out. The remainder is always smaller than the divisor.
+- When you bring down a $0$, you may need to write a $0$ in the quotient to keep the digits in place. The remainder is always smaller than the divisor.
 - Check: if $a\times b=c$ then $c\div b=a$; for a division with a remainder, quotient $\times$ divisor $+$ remainder $=$ dividend.
 
 ## Practice
 
-**A question to start with.** What must the last digit of the product be?
+**A question to start with.** Look at the ones digits of both factors. Can you predict the last digit of the product?
 
 :::exercise
 Set out in columns and work out: $32\,140\times2$.
@@ -193,7 +193,7 @@ Set out in columns and work out: $32\,140\times2$.
 **What you need:** multiply from right to left, regrouping when a product makes $10$ or more.
 
 **Steps:**
-1. Write $2$ under the ones digit of $32\,140$.
+1. Line up $2$ with the ones digit of $32\,140$.
 2. Multiply place by place, starting with the ones.
 
 ::solution
@@ -222,7 +222,7 @@ Set out in columns and work out: $17\,285\times4$.
 
 **Steps:**
 1. Set out the multiplication and multiply the ones: $5\times4$.
-2. Multiply place by place, regrouping when needed.
+2. As you move left, check whether you have anything to carry over.
 
 ::solution
 Solution
@@ -250,7 +250,7 @@ Work out: $96\,840\div3$.
 
 **Steps:**
 1. Divide $9$ by $3$.
-2. Bring down each next digit and divide again.
+2. Bring down one digit at a time and divide. Remember to write the last digit of the quotient.
 
 ::solution
 Solution
@@ -279,7 +279,7 @@ Work out: $52\,387\div4$.
 
 **Steps:**
 1. Divide $5$ by $4$.
-2. Bring down each digit, write the final remainder, then check.
+2. If the last step left no remainder and the next digit is smaller than the divisor, what goes in the quotient? Finish dividing and check.
 
 ::solution
 Solution
@@ -308,7 +308,7 @@ Find $x$: $x\div8=11\,250$.
 
 **Steps:**
 1. Write $x=11\,250\times8$.
-2. Set out the multiplication and work it out.
+2. Multiply in columns to find the dividend.
 
 ::solution
 Solution
@@ -333,9 +333,9 @@ A petrol station (made-up numbers) sells $12\,750$ litres of petrol every day. H
 **What you need:** every day is the same: use multiplication.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many litres does the shop sell each day?
 2. How do we solve it? Multiply $12\,750$ by $6$.
-3. Check: divide the result by $6$.
+3. Divide the total by $6$. Do you get the amount sold in one day?
 
 ::solution
 Solution
@@ -357,9 +357,9 @@ A rice store (made-up numbers) shares $93\,600$ kg of rice equally into $9$ larg
 **What you need:** "shares equally" means use division.
 
 **Steps:**
-1. What do we know? What is asked?
+1. The bags hold equal amounts. How can you find the amount in one bag?
 2. Divide $93\,600$ by $9$.
-3. Check: multiply your answer by $9$.
+3. Multiply by $9$. Do you get the original amount of rice?
 
 ::solution
 Solution
@@ -381,7 +381,7 @@ Remember the lesson on addition and subtraction within $100\,000$. A store has $
 **What you need:** find the rice sent out by multiplying, then subtract it from the starting amount.
 
 **Steps:**
-1. Work out the rice sent out in $3$ loads.
+1. Each load weighs the same. How much rice went out in all $3$ loads?
 2. Subtract that from $80\,000$.
 
 ::solution
@@ -408,7 +408,7 @@ Lan works out $38\,540\div5=778$. Use multiplication to check Lan's answer. If i
 
 **Steps:**
 1. Work out $778\times5$.
-2. If it is not $38\,540$, divide again.
+2. If the product differs from $38\,540$, divide again. Watch for any zeros you need in the quotient.
 
 ::solution
 We have $778\times5=3\,890$, which is not $38\,540$, so Lan's answer is wrong. Dividing again: $38\div5=7$ (remainder $3$); bring down $5$ to make $35$, $35\div5=7$ (remainder $0$); bring down $4$ to make $4$, $4\div5=0$ (remainder $4$), write $0$; bring down $0$ to make $40$, $40\div5=8$. So $38\,540\div5=7\,708$.
@@ -426,7 +426,7 @@ A number divided by $8$ gives a quotient of $12\,345$ and a remainder of $7$. Fi
 
 **Steps:**
 1. Work out $12\,345\times8$.
-2. Add the remainder $7$.
+2. Add the remainder of $7$ to the product.
 
 ::solution
 Solution
