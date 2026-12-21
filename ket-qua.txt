@@ -1,0 +1,13 @@
+  ok  Trang chủ: chân trang có lời cảm ơn
+  ok  Trang chủ: phần đầu trang không thêm chữ
+  ok  Trang chủ tiếng Anh: chân trang có lời cảm ơn
+  ok  /vi/lop-10/linear-inequalities/linear-inequality-two-variables/: nhận xét sau bài kiểm tra có câu "Cảm ơn bạn đã dành thời gian"
+  ok  /vi/lop-3/g3-clocks-calendar-money/clocks-months-years/: nhận xét sau bài kiểm tra có câu "Cảm ơn em đã dành thời gian"
+  ok  /grade-10/linear-inequalities/linear-inequality-two-variables/: nhận xét sau bài kiểm tra có câu "Thank you for taking the time"
+  ok  /vi/phu-huynh/: có câu "Cảm ơn bố mẹ đã tin tưởng"
+  ok  /vi/giao-vien/: có câu "Cảm ơn thầy cô đã đưa Lemonmath"
+  ok  /vi/lien-he/: có câu "Cảm ơn bạn đã dành thời gian viết"
+  ok  /vi/gioi-thieu/: có câu "Cảm ơn các em học sinh"
+  ok  /parents/: có câu "Thank you for trusting Lemonmath"
+
+Đạt hết
