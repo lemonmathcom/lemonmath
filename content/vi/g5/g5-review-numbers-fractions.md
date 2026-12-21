@@ -13,11 +13,11 @@ minutes: 20
 
 Một mảnh vườn của trường rộng $240\ \text{m}^2$. Lớp $5$A dùng $\dfrac38$ diện tích để trồng rau và $\dfrac14$ diện tích để trồng hoa. Phần còn lại là lối đi. Lối đi rộng bao nhiêu mét vuông?
 
-Để trả lời, em cần cả số tự nhiên lẫn phân số. Bài này ôn lại những điều em đã học ở tiểu học.
+Muốn biết lối đi rộng bao nhiêu mét vuông, em cần dùng cả số tự nhiên lẫn phân số. Mình cùng ôn lại nhé.
 
 ## Số tự nhiên và các phép tính
 
-Mỗi chữ số có giá trị tuỳ theo hàng của nó: đơn vị, chục, trăm, nghìn, chục nghìn, trăm nghìn, triệu. Khi so sánh hai số tự nhiên, em so số chữ số trước. Nếu số chữ số bằng nhau, em so từng hàng từ trái sang phải.
+Giá trị của mỗi chữ số phụ thuộc vào hàng mà nó đứng, từ hàng đơn vị, chục, trăm, nghìn, chục nghìn, trăm nghìn đến hàng triệu. Khi so sánh hai số tự nhiên, em hãy đếm số chữ số trước. Nếu hai số có cùng số chữ số, em so sánh từng hàng từ trái sang phải.
 
 :::example Viết và so sánh số
 Viết số "ba trăm hai mươi nghìn bảy trăm linh tám", rồi so sánh nó với $320\,780$.
@@ -27,7 +27,7 @@ Viết số "ba trăm hai mươi nghìn bảy trăm linh tám", rồi so sánh n
 Vậy $320\,708<320\,780$.
 :::
 
-Khi tính giá trị biểu thức, em làm trong ngoặc trước, rồi nhân, chia từ trái sang phải, cuối cùng mới cộng, trừ.
+Em tính trong ngoặc trước nhé. Sau đó, em thực hiện các phép nhân và chia từ trái sang phải, rồi mới cộng và trừ từ trái sang phải.
 
 :::example Giá trị của biểu thức
 Tính $(48+36):4\times3-5$.
@@ -73,7 +73,7 @@ Tính a) $\dfrac34\times\dfrac29$; b) $\dfrac56:\dfrac{10}9$.
 b) $\dfrac56:\dfrac{10}9=\dfrac56\times\dfrac9{10}=\dfrac{45}{60}=\dfrac34$.
 :::
 
-Bây giờ em trả lời bài toán ở đầu bài, đi đủ *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
+Em hãy quay lại mảnh vườn của trường và giải bài toán theo bốn bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
 
 :::example Mảnh vườn của trường
 Mảnh vườn rộng $240\ \text{m}^2$. Lớp $5$A dùng $\dfrac38$ diện tích trồng rau và $\dfrac14$ diện tích trồng hoa, phần còn lại là lối đi. Tính diện tích lối đi.
@@ -125,7 +125,7 @@ Diện tích lối đi là $240\times\dfrac38=90\ (\text{m}^2)$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hàng nào cần viết số không vì đề không nhắc đến?
+**Gợi ý cho bài đầu.** Đề bài không nhắc đến những hàng nào? Em cần viết chữ số nào vào các hàng đó?
 
 :::exercise
 Viết số gồm $5$ triệu, $3$ trăm nghìn và $8$ chục.

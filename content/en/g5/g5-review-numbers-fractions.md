@@ -13,11 +13,11 @@ minutes: 20
 
 A school garden has an area of $240\ \text{m}^2$. Class $5$A uses $\dfrac38$ of the area for vegetables and $\dfrac14$ of the area for flowers. The rest is a path. What is the area of the path in square metres?
 
-To answer, you need both whole numbers and fractions. This lesson revises what you learnt in primary school.
+To find the area of the path, you’ll need both whole numbers and fractions. Let’s review how to work with them.
 
 ## Whole numbers and operations
 
-The value of each digit depends on its place: ones, tens, hundreds, thousands, ten thousands, hundred thousands, millions. To compare two whole numbers, first compare the number of digits. If they are equal, compare place by place from left to right.
+A digit’s value depends on its place, from ones, tens and hundreds to thousands, ten thousands, hundred thousands and millions. To compare two whole numbers, count their digits first. If they have the same number of digits, compare them one place at a time from left to right.
 
 :::example Writing and comparing numbers
 Write the number "three hundred and twenty thousand, seven hundred and eight", then compare it with $320\,780$.
@@ -27,7 +27,7 @@ Write the number "three hundred and twenty thousand, seven hundred and eight", t
 So $320\,708<320\,780$.
 :::
 
-To work out an expression, do the brackets first, then multiply and divide from left to right, and finally add and subtract.
+Work out what is inside the brackets first. Then multiply and divide from left to right. Finally, add and subtract from left to right.
 
 :::example The value of an expression
 Work out $(48+36)\div4\times3-5$.
@@ -73,7 +73,7 @@ Work out a) $\dfrac34\times\dfrac29$; b) $\dfrac56\div\dfrac{10}9$.
 b) $\dfrac56\div\dfrac{10}9=\dfrac56\times\dfrac9{10}=\dfrac{45}{60}=\dfrac34$.
 :::
 
-Now we answer the problem at the start, using *Understand, Plan, Solve, Look back*.
+Return to the school garden and work through the four steps of *Understand, Plan, Solve, Look back*.
 
 :::example The school garden
 A garden has an area of $240\ \text{m}^2$. Class $5$A uses $\dfrac38$ of the area for vegetables and $\dfrac14$ for flowers; the rest is a path. Find the area of the path.
@@ -125,7 +125,7 @@ The area of the path is $240\times\dfrac38=90\ (\text{m}^2)$.
 
 ## Practice
 
-**A question to start with.** Which places need zeros because the question leaves them out?
+**A question to start with.** Which places are missing from the description? What digit belongs in each of those places?
 
 :::exercise
 Write the number made of $5$ million, $3$ hundred thousand and $8$ tens.

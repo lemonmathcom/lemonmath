@@ -13,11 +13,11 @@ minutes: 20
 
 Mr Hung wants to tile a rectangular floor that is $6$ m long and $4.5$ m wide. Each tile is a square with sides of $30$ cm. How many tiles does he need to buy?
 
-To answer, you need area and a change of units. This lesson revises the shapes and measures from primary school.
+Did you notice that the floor is measured in metres but the tiles are measured in centimetres? To help Mr Hung, you’ll need to convert units and find areas.
 
 ## Perimeter and area of flat shapes
 
-Let's revise the formulas. Here $a$ and $b$ are sides (or parallel sides), $h$ is the height, $r$ is the radius, $d$ is the diameter, and we use $3.14$ for $\pi$.
+Look at the formulas below. Here $a$ and $b$ are lengths of sides or bases, $h$ is the height, $r$ is the radius and $d$ is the diameter. We use $3.14$ as an approximation for $\pi$.
 
 | Shape | Perimeter | Area |
 |---|---|---|
@@ -83,7 +83,7 @@ b) Since $100\ \text{cm}^2=1\ \text{dm}^2$, $2400\ \text{cm}^2=2400\div100=24\ \
 c) Since $1\ \text{m}^3=1000\ \text{dm}^3$, $5\ \text{m}^3=5000\ \text{dm}^3$.
 :::
 
-Now we answer the tiling problem, using *Understand, Plan, Solve, Look back*.
+Help Mr Hung find how many tiles to buy using the four steps of *Understand, Plan, Solve, Look back*.
 
 :::example Tiling a floor
 A rectangular floor is $6$ m long and $4.5$ m wide. Each tile is a square with sides of $30$ cm. How many tiles are needed to cover the floor completely?
@@ -134,7 +134,7 @@ $$27\div0.09=300\ (\text{tiles}).$$
 
 ## Practice
 
-**A question to start with.** Are the length and width in the same unit?
+**A question to start with.** Before you calculate, check whether the length and width are in the same unit.
 
 :::exercise
 A rectangle is $15$ m long and $8$ m wide. Find its perimeter and area.
