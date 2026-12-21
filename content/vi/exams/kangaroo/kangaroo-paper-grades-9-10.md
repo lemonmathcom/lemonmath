@@ -5,7 +5,7 @@ minutes: 75
 type: test
 ---
 
-Đến lớp 9, lớp 10, bài toán thi đấu bắt đầu đòi một kiểu suy nghĩ khác. Một phép tính dài dằng dặc thường là dấu hiệu bạn đã bỏ lỡ ý chính. Thay vào đó, hãy tìm hằng đẳng thức biến cả một tổng thành một con số, tam giác vuông ẩn trong đường tròn, hay bất đẳng thức chốt giá trị lớn nhất chỉ trong một dòng. Đề này được soạn theo kiểu cuộc thi Toán Kangaroo. Mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
+Đến lớp 9, lớp 10, bài toán thi đấu bắt đầu đòi hỏi một kiểu suy nghĩ khác hẳn. Khi bạn thấy mình sa vào một phép tính dài dằng dặc, đó thường là dấu hiệu bạn đã bỏ lỡ ý chính. Thay vào đó, hãy kiên nhẫn tìm hằng đẳng thức biến cả một tổng thành một con số, tam giác vuông lặng lẽ ẩn trong đường tròn, hay bất đẳng thức chốt giá trị lớn nhất chỉ trong một dòng. Đề này được soạn theo kiểu cuộc thi Toán Kangaroo. Mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
 
 Đề chỉ dùng kiến thức trong chương trình đến hết lớp 10: phương trình bậc hai, định lí Viète, tỉ số lượng giác, dãy số, tập hợp, đếm và bất đẳng thức đơn giản.
 
@@ -20,10 +20,10 @@ type: test
 | Phần B | câu 11–20: mỗi câu hai, ba bước |
 | Phần C | câu 21–30: bài cần một ý tưởng then chốt |
 
-1. Bấm giờ $75$ phút. Phần A nên mất khoảng $15$ phút; nếu lâu hơn nhiều, hãy đọc chậm lại chứ đừng nghĩ vội.
-2. Ở Phần C, hãy xem các phương án giống nhau và khác nhau ở đâu. Chúng thường gợi ý cách giải.
+1. Bấm giờ $75$ phút. Phần A nên mất khoảng $15$ phút; nếu lâu hơn nhiều, hãy đọc chậm lại một chút chứ đừng nghĩ vội.
+2. Ở Phần C, hãy để ý xem các phương án giống nhau và khác nhau ở đâu, vì chúng thường khẽ gợi ý cách giải.
 3. Trước khi chọn, kiểm tra đáp số có hợp với câu hỏi không: dương khi phải dương, nguyên khi phải nguyên, đúng đơn vị.
-4. Nộp bài xong, đọc lời giải của mọi câu sai hoặc câu đã đoán, và so sánh với cách làm của chính bạn.
+4. Nộp bài xong, đọc lời giải của mọi câu sai hoặc câu đã đoán, rồi đặt nó cạnh cách làm của chính bạn để thấy hai con đường khác nhau ở đâu.
 
 **Cuộc thi thật chấm điểm thế nào?** Trong cuộc thi Kangaroo thật, mỗi câu có $5$ phương án và được $3$, $4$ hoặc $5$ điểm: $3$ điểm ở một phần ba đầu của đề, $4$ điểm ở một phần ba giữa và $5$ điểm ở một phần ba cuối. Ở Hoa Kỳ, học sinh từ lớp 5 trở lên làm $30$ câu trong $75$ phút, điểm tối đa là $120$ và trả lời sai không bị trừ điểm. Ở Đức, học sinh từ lớp 7 được cho sẵn $30$ điểm lúc bắt đầu và câu sai bị trừ một phần tư số điểm của câu đó, nên điểm tối đa ở đó là $150$. Trên Lemonmath, mỗi câu đúng được một điểm và mỗi câu có $4$ phương án. Muốn quy ra điểm kiểu Kangaroo, bạn tính $3\times(\text{số câu đúng Phần A})+4\times(\text{số câu đúng Phần B})+5\times(\text{số câu đúng Phần C})$.
 
@@ -305,7 +305,7 @@ Hai bán kính đi qua tiếp điểm đều vuông góc với tiếp tuyến, n
 
 ## Sau khi làm đề
 
-Bảng dưới cho biết mỗi câu luyện điều gì, để bạn biết ý tưởng nào cần củng cố thêm.
+Bảng dưới cho biết mỗi câu giúp bạn luyện điều gì, để bạn biết ý tưởng nào cần củng cố thêm.
 
 | Câu | Luyện điều gì |
 |---|---|
@@ -318,4 +318,4 @@ Bảng dưới cho biết mỗi câu luyện điều gì, để bạn biết ý 
 | 15, 26, 28 | đếm |
 | 16, 24, 27 | dãy số và tính tổng |
 
-Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ra sao, bạn đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Hai câu dùng bất đẳng thức Cauchy (câu 21 và 22) và câu tính tổng triệt tiêu (câu 24) rất đáng làm lại sau một tuần: khi đã nhận ra những ý tưởng này, bạn sẽ gặp chúng ở khắp nơi.
+Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ra sao, bạn đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Hai câu dùng bất đẳng thức Cauchy (câu 21 và 22) và câu tính tổng triệt tiêu (câu 24) rất đáng để bạn làm lại sau một tuần: một khi đã nhận ra những ý tưởng đẹp này, bạn sẽ bất ngờ gặp lại chúng ở khắp nơi.

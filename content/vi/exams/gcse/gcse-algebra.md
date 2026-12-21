@@ -11,17 +11,17 @@ minutes: 50
 - Giải bất phương trình và biểu diễn trên trục số, viết phương trình đường thẳng $y=mx+c$ và nhận dạng các đồ thị thường gặp.
 :::
 
-Có hai gói cước điện thoại: gói thứ nhất 15 bảng Anh mỗi tháng cộng 4 xu mỗi phút gọi, gói thứ hai 9 bảng Anh mỗi tháng cộng 10 xu mỗi phút. Gói nào rẻ hơn? Còn tuỳ bạn gọi nhiều hay ít, và đúng cái điểm mà câu trả lời đổi chiều chính là nghiệm của một phương trình. Đại số là công cụ biến câu "còn tuỳ" thành một câu trả lời chính xác.
+Có hai gói cước điện thoại: gói thứ nhất 15 bảng Anh mỗi tháng cộng 4 xu mỗi phút gọi, gói thứ hai 9 bảng Anh mỗi tháng cộng 10 xu mỗi phút. Gói nào rẻ hơn? Câu trả lời còn tuỳ vào việc bạn gọi nhiều hay ít, và đúng cái điểm mà câu trả lời đổi chiều ấy chính là nghiệm của một phương trình. Đại số, nói một cách giản dị, là công cụ giúp ta biến câu "còn tuỳ" mơ hồ thành một câu trả lời chính xác.
 
-Ở cấp Higher của GCSE, đại số là mảng nội dung lớn nhất: Ofqual quy định nó chiếm $30\%$ số điểm, so với $20\%$ ở cấp Foundation (đối chiếu ngày 21/12/2026 với [quy định của Ofqual cho GCSE Toán](https://assets.publishing.service.gov.uk/media/5a80549de5274a2e8ab4f874/GCSE_Subject_Level_Conditions_for_Mathematics_Feb_17.pdf)). Phần lớn nội dung nối tiếp những gì bạn đã học ở lớp 8 và lớp 9: [phân tích đa thức thành nhân tử](lesson:factorising-polynomials), [giải hệ phương trình](lesson:solving-simultaneous-equations), [phương trình bậc hai](lesson:quadratic-equations) và [hệ số góc của đường thẳng](lesson:gradient-of-a-line). Các kĩ năng này nối vào nhau: phân tích thành nhân tử giúp giải phương trình, phương trình cho ta giao điểm của các đồ thị, và đồ thị cho thấy ngay điều mà đại số nói.
+Ở cấp Higher của GCSE, đại số là mảng nội dung lớn nhất: Ofqual quy định nó chiếm $30\%$ số điểm, so với $20\%$ ở cấp Foundation (đối chiếu ngày 21/12/2026 với [quy định của Ofqual cho GCSE Toán](https://assets.publishing.service.gov.uk/media/5a80549de5274a2e8ab4f874/GCSE_Subject_Level_Conditions_for_Mathematics_Feb_17.pdf)). Phần lớn nội dung nối tiếp những gì bạn đã học ở lớp 8 và lớp 9: [phân tích đa thức thành nhân tử](lesson:factorising-polynomials), [giải hệ phương trình](lesson:solving-simultaneous-equations), [phương trình bậc hai](lesson:quadratic-equations) và [hệ số góc của đường thẳng](lesson:gradient-of-a-line). Các kĩ năng này nối vào nhau như những mắt xích: phân tích thành nhân tử giúp giải phương trình, phương trình cho ta giao điểm của các đồ thị, và đồ thị lại cho bạn nhìn thấy tận mắt điều mà đại số đang nói.
 
 ## Khai triển và phân tích thành nhân tử
 
-Để **khai triển**, nhân từng hạng tử của ngoặc này với từng hạng tử của ngoặc kia. Với ba ngoặc, khai triển hai ngoặc trước, rồi nhân kết quả với ngoặc thứ ba.
+Để **khai triển**, bạn nhân lần lượt từng hạng tử của ngoặc này với từng hạng tử của ngoặc kia, không bỏ sót hạng tử nào. Khi gặp ba ngoặc, hãy kiên nhẫn khai triển hai ngoặc trước, rồi mới nhân kết quả với ngoặc thứ ba.
 
-Để **phân tích** $ax^2+bx+c$ khi $a\ne1$, tìm hai số có tích bằng $ac$ và tổng bằng $b$, dùng chúng tách hạng tử ở giữa, rồi nhóm từng cặp. Vì sao cách này đúng? Tách hạng tử giữa là viết biểu thức thành bốn hạng tử có nhân tử chung theo từng cặp, đúng như kết quả ta sẽ thu được khi khai triển hai ngoặc.
+Để **phân tích** $ax^2+bx+c$ khi $a\ne1$, tìm hai số có tích bằng $ac$ và tổng bằng $b$, dùng chúng tách hạng tử ở giữa, rồi nhóm từng cặp. Vì sao cách này lại đúng? Tách hạng tử giữa thực chất là viết biểu thức thành bốn hạng tử có nhân tử chung theo từng cặp, giống hệt những gì ta sẽ thấy khi khai triển ngược lại hai ngoặc.
 
-Hai dạng đặc biệt nên nhận ra ngay: **hiệu hai bình phương** $a^2-b^2=(a+b)(a-b)$, và bình phương của một hiệu như $x^2-6x+9=(x-3)^2$.
+Có hai dạng đặc biệt mà bạn nên nhận ra ngay từ cái nhìn đầu tiên: **hiệu hai bình phương** $a^2-b^2=(a+b)(a-b)$, và bình phương của một hiệu như $x^2-6x+9=(x-3)^2$.
 
 :::example Ba ngoặc, và tam thức bậc hai với a ≠ 1
 a) Khai triển và rút gọn $(x+2)(x-3)(2x+1)$. [3 điểm]
@@ -38,11 +38,11 @@ $$\begin{aligned}6x^2+9x-8x-12&=3x(2x+3)-4(2x+3)\\&=(2x+3)(3x-4).\end{aligned}$$
 Vậy a) $2x^3-x^2-13x-6$; b) $(2x+3)(3x-4)$.
 :::
 
-**Kiểm tra.** Khai triển $(2x+3)(3x-4)$ được $6x^2-8x+9x-12=6x^2+x-12$. Kiểm tra phép phân tích bằng cách khai triển chỉ mất mười giây và bắt được lỗi dấu.
+**Kiểm tra.** Khai triển $(2x+3)(3x-4)$ được $6x^2-8x+9x-12=6x^2+x-12$. Việc kiểm tra phép phân tích bằng cách khai triển lại chỉ mất mười giây, nhưng thường bắt được những lỗi dấu rất dễ lọt.
 
 ## Phương trình bậc hai
 
-Có ba cách giải, và người làm bài giỏi biết chọn:
+Có ba cách giải, và người làm bài vững vàng là người biết chọn đúng cách cho từng tình huống:
 
 | Cách giải | Dùng tốt nhất khi | Cho ta |
 |---|---|---|
@@ -50,7 +50,7 @@ Có ba cách giải, và người làm bài giỏi biết chọn:
 | công thức nghiệm $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$ | đề yêu cầu số thập phân | nghiệm với độ chính xác tuỳ ý |
 | đưa về bình phương đúng $x^2+bx+c=\left(x+\dfrac b2\right)^2-\left(\dfrac b2\right)^2+c$ | đề yêu cầu nghiệm chứa căn hoặc toạ độ đỉnh | nghiệm và đỉnh |
 
-Đưa về bình phương đúng không chỉ là một cách giải. Dạng $(x-p)^2+q$ cho ta ngay **đỉnh** $(p; q)$ của đồ thị $y=x^2+bx+c$, vì một bình phương không bao giờ âm, nên giá trị nhỏ nhất $q$ đạt được khi $x=p$.
+Đưa về bình phương đúng không chỉ đơn thuần là một cách giải. Dạng $(x-p)^2+q$ còn cho ta ngay **đỉnh** $(p; q)$ của đồ thị $y=x^2+bx+c$: vì một bình phương không bao giờ âm, nên giá trị nhỏ nhất $q$ đạt được đúng khi $x=p$.
 
 :::example Đưa về bình phương đúng
 a) Viết $x^2-6x+2$ dưới dạng $(x-p)^2-q$. [2 điểm]
@@ -81,7 +81,7 @@ point: (0.354, 0) "3 − √7" above-left
 point: (5.646, 0) "3 + √7" above-right
 :::
 
-Đồ thị cho thấy ý nghĩa của câu b) và c): đường cong cắt trục hoành tại $3\pm\sqrt7$, khoảng $0{,}35$ và $5{,}65$, còn điểm thấp nhất nằm trên trục đối xứng $x=3$.
+Nhìn vào đồ thị, bạn sẽ thấy rõ ý nghĩa của câu b) và c): đường cong cắt trục hoành tại $3\pm\sqrt7$, khoảng $0{,}35$ và $5{,}65$, còn điểm thấp nhất nằm trên trục đối xứng $x=3$.
 
 :::example Công thức nghiệm
 Giải phương trình $2x^2-5x-4=0$. Làm tròn nghiệm đến $2$ chữ số thập phân. [3 điểm]
@@ -96,7 +96,7 @@ Vậy $x=3{,}14$ hoặc $x=-0{,}64$ (làm tròn đến $2$ chữ số thập ph�
 
 ## Hệ phương trình
 
-Với hai phương trình bậc nhất, **phương pháp cộng đại số** thường nhanh nhất: làm cho hệ số của một ẩn bằng nhau rồi cộng hoặc trừ. Khi một phương trình là bậc hai, dùng **phương pháp thế**: rút một ẩn từ phương trình bậc nhất rồi thế vào phương trình bậc hai. Ta được một phương trình bậc hai một ẩn, nên có thể có hai nghiệm, và mỗi giá trị $x$ cần một giá trị $y$ riêng.
+Với hai phương trình bậc nhất, **phương pháp cộng đại số** thường đưa bạn đến đích nhanh nhất: làm cho hệ số của một ẩn bằng nhau rồi cộng hoặc trừ. Còn khi một trong hai phương trình là bậc hai, ta dùng **phương pháp thế**: rút một ẩn từ phương trình bậc nhất rồi thế vào phương trình bậc hai. Lúc ấy ta được một phương trình bậc hai một ẩn, nên có thể có hai nghiệm, và mỗi giá trị $x$ cần đi kèm một giá trị $y$ của riêng nó.
 
 :::example Hệ hai phương trình bậc nhất
 Giải hệ phương trình
@@ -127,7 +127,7 @@ $$\begin{aligned}x^2+(x+1)^2&=25\\2x^2+2x+1&=25\\x^2+x-12&=0\\(x+4)(x-3)&=0.\end
 
 Suy ra $x=3$ hoặc $x=-4$. Dùng $y=x+1$: khi $x=3$ thì $y=4$; khi $x=-4$ thì $y=-3$.
 
-*Nhìn lại.* Thử $(3; 4)$: $9+16=25$. Thử $(-4; -3)$: $16+9=25$. Cả hai điểm cũng nằm trên đường thẳng. Hình dưới xác nhận có hai giao điểm; nếu đường thẳng không cắt đường tròn thì phương trình bậc hai sẽ vô nghiệm.
+*Nhìn lại.* Thử $(3; 4)$: $9+16=25$. Thử $(-4; -3)$: $16+9=25$. Cả hai điểm cũng nằm trên đường thẳng. Hình dưới xác nhận một cách trực quan rằng có hai giao điểm; còn nếu đường thẳng không cắt đường tròn, phương trình bậc hai sẽ vô nghiệm.
 
 Vậy hệ có hai nghiệm $(x; y)=(3; 4)$ và $(x; y)=(-4; -3)$.
 :::
@@ -145,7 +145,7 @@ point: (-4, -3) "(-4; -3)" left
 
 ## Bất phương trình và đồ thị
 
-Giải bất phương trình giống như giải phương trình, thêm một quy tắc: **nhân hoặc chia hai vế cho một số âm thì phải đổi chiều**. Ví dụ, từ $-2x<6$ ta được $x>-3$. Trên trục số, chấm tròn đặc nghĩa là đầu mút được lấy ($\le$ hoặc $\ge$), chấm tròn rỗng nghĩa là không lấy ($<$ hoặc $>$).
+Giải bất phương trình cũng giống như giải phương trình, chỉ cần nhớ thêm một quy tắc nhỏ mà rất quan trọng: **nhân hoặc chia hai vế cho một số âm thì phải đổi chiều**. Ví dụ, từ $-2x<6$ ta được $x>-3$. Khi biểu diễn trên trục số, chấm tròn đặc nghĩa là đầu mút được lấy ($\le$ hoặc $\ge$), còn chấm tròn rỗng nghĩa là không lấy ($<$ hoặc $>$).
 
 Đường thẳng có phương trình $y=mx+c$, trong đó $m$ là **hệ số góc** (lượng $y$ thay đổi khi $x$ tăng $1$) và $c$ là **tung độ gốc**. Đường thẳng đi qua hai điểm $(x_1; y_1)$ và $(x_2; y_2)$ có hệ số góc $m=\dfrac{y_2-y_1}{x_2-x_1}$.
 
@@ -184,7 +184,7 @@ b) Khi $x=-2$ thì $y=-2\cdot(-2)+7=11$, đúng bằng tung độ của $C$.
 Vậy $L$ là $y=-2x+7$, và $C$ nằm trên $L$.
 :::
 
-GCSE còn yêu cầu nhận dạng hình dạng đồ thị: đường thẳng $y=mx+c$, hàm bậc hai (dạng chữ U hoặc chữ U úp ngược), hàm bậc ba như $y=x^3$ (dạng chữ S), hàm nghịch đảo $y=\dfrac kx$ (hai nhánh tách rời, không bao giờ chạm trục) và hàm mũ $y=k^x$ (đi qua $(0; 1)$ và tăng ngày càng nhanh).
+Bên cạnh tính toán, GCSE còn yêu cầu bạn nhận dạng được hình dạng quen thuộc của các đồ thị: đường thẳng $y=mx+c$, hàm bậc hai (dạng chữ U hoặc chữ U úp ngược), hàm bậc ba như $y=x^3$ (dạng chữ S), hàm nghịch đảo $y=\dfrac kx$ (hai nhánh tách rời, không bao giờ chạm trục) và hàm mũ $y=k^x$ (đi qua $(0; 1)$ và tăng ngày càng nhanh).
 
 :::graph Một đồ thị cần nhận dạng
 alt: Đường cong hình chữ S đi qua gốc toạ độ, cắt trục hoành tại -2, 0 và 2, đi lên bên trái, đi xuống trong khoảng từ khoảng -1,15 đến 1,15, rồi lại đi lên
@@ -220,10 +220,10 @@ Vậy chọn đáp án **B**. Phương án A cũng đi qua $(\pm2; 0)$, nhưng �
 :::
 
 :::tip Kiểm tra nhanh
-- Khai triển lại kết quả phân tích, hoặc thay nghiệm vào phương trình.
-- Với hệ phương trình, thử nghiệm vào phương trình **không** dùng để tìm ẩn cuối cùng.
+- Sau khi phân tích, hãy khai triển lại kết quả, hoặc thay nghiệm vào phương trình ban đầu.
+- Với hệ phương trình, hãy thử nghiệm vào phương trình mà bạn **không** dùng để tìm ẩn cuối cùng.
 - Tổng hai nghiệm của $ax^2+bx+c=0$ là $-\dfrac ba$ (định lí Viète): với $2x^2-5x-4=0$ tổng là $2{,}5$, và đúng là $3{,}137+(-0{,}637)=2{,}5$.
-- Ở bài có máy tính, nhiều máy tính giải trực tiếp được phương trình bậc hai và hệ hai phương trình bậc nhất: dùng để kiểm tra, nhưng vẫn phải trình bày cách làm.
+- Ở bài có máy tính, nhiều máy tính giải trực tiếp được phương trình bậc hai và hệ hai phương trình bậc nhất: bạn cứ dùng chúng để kiểm tra, nhưng vẫn phải trình bày đầy đủ cách làm.
 :::
 
 :::terms

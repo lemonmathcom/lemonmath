@@ -12,13 +12,13 @@ minutes: 50
 - Vận dụng các định lí về đường tròn có nêu lí do, mô tả đầy đủ phép biến hình, và dùng véc-tơ để chứng minh tính chất hình học.
 :::
 
-Hãy hình dung một chiếc bánh pizza cắt thành tám miếng bằng nhau. Phần viền bánh của một miếng dài bao nhiêu, và mặt bánh của miếng ấy rộng bao nhiêu? Chỉ cần hai dòng tính là trả lời được, miễn là bạn nhìn ra miếng bánh là một hình quạt. Hình học GCSE phần lớn là như vậy: cái khó là nhận ra hình quen thuộc nằm trong bài toán, còn sau đó công thức sẽ làm nốt phần việc.
+Hãy hình dung một chiếc bánh pizza còn nóng hổi, được cắt thành tám miếng bằng nhau. Phần viền bánh của một miếng dài bao nhiêu, và mặt bánh của miếng ấy rộng bao nhiêu? Chỉ cần hai dòng tính là trả lời được, miễn là bạn nhìn ra miếng bánh nhỏ kia chính là một hình quạt. Hình học GCSE phần lớn là như vậy: cái khó nằm ở chỗ nhận ra hình quen thuộc ẩn trong bài toán, còn sau đó công thức sẽ nhẹ nhàng làm nốt phần việc.
 
-Hình học và đo lường có mặt trong cả ba bài thi GCSE, và ở mức Higher, đề không chỉ đòi tính. Bạn thường phải **nêu lí do** ("hai góc nội tiếp cùng chắn một cung thì bằng nhau") và viết những chứng minh ngắn. Vì vậy, với mỗi quy tắc, ta nhìn từ hai phía: dùng nó thế nào, và vì sao nó đúng. Hiểu được lí do thì khi vào phòng thi bạn sẽ nêu đúng tên quy tắc.
+Hình học và đo lường có mặt trong cả ba bài thi GCSE, và ở mức Higher, đề không chỉ đòi bạn tính cho ra số. Bạn thường phải **nêu lí do** ("hai góc nội tiếp cùng chắn một cung thì bằng nhau") và viết những chứng minh ngắn. Vì vậy, với mỗi quy tắc trong bài này, ta sẽ cùng nhìn từ hai phía: dùng nó thế nào, và vì sao nó đúng. Khi đã hiểu được lí do từ bên trong, vào phòng thi bạn sẽ tự tin nêu đúng tên quy tắc mà không phải học vẹt.
 
 ## Góc, định lí Pythagore và lượng giác trong tam giác vuông
 
-Tổng các góc trong của đa giác $n$ cạnh là $(n-2)\times180^\circ$, vì từ một đỉnh ta chia được đa giác thành $n-2$ tam giác. Tổng các góc ngoài của một đa giác lồi luôn là $360^\circ$: đi một vòng quanh hình, bạn quay đúng một vòng. Với **đa giác đều**, mỗi góc ngoài bằng $\dfrac{360^\circ}{n}$, và góc trong $+$ góc ngoài $=180^\circ$.
+Tổng các góc trong của đa giác $n$ cạnh là $(n-2)\times180^\circ$, vì từ một đỉnh ta chia được đa giác thành $n-2$ tam giác. Tổng các góc ngoài của một đa giác lồi thì luôn là $360^\circ$: thử tưởng tượng bạn đi bộ một vòng quanh hình, khi về đến chỗ cũ bạn đã quay người đúng một vòng. Với **đa giác đều**, mỗi góc ngoài bằng $\dfrac{360^\circ}{n}$, và góc trong $+$ góc ngoài $=180^\circ$.
 
 :::example Một đa giác đều
 Mỗi góc trong của một đa giác đều bằng $156^\circ$. Đa giác đó có bao nhiêu cạnh?
@@ -34,7 +34,7 @@ Vậy đa giác có $15$ cạnh.
 
 Trong tam giác vuông, **định lí Pythagore** $a^2+b^2=c^2$ liên hệ ba cạnh, còn các tỉ số lượng giác liên hệ cạnh với góc (người Anh nhớ bằng chữ SOHCAHTOA):
 $$\sin\theta=\frac{\text{đối}}{\text{huyền}},\qquad \cos\theta=\frac{\text{kề}}{\text{huyền}},\qquad \tan\theta=\frac{\text{đối}}{\text{kề}}.$$
-Ở bài không máy tính, bạn cần **giá trị đúng**. Chúng đến từ hai tam giác: nửa tam giác đều cạnh $2$ (góc $30^\circ$, $60^\circ$) và nửa hình vuông cạnh $1$ (góc $45^\circ$).
+Ở bài không máy tính, bạn cần đến **giá trị đúng**. Những giá trị ấy không cần học thuộc máy móc, vì chúng đến từ hai tam giác rất quen: nửa tam giác đều cạnh $2$ (góc $30^\circ$, $60^\circ$) và nửa hình vuông cạnh $1$ (góc $45^\circ$).
 
 | $\theta$ | $0^\circ$ | $30^\circ$ | $45^\circ$ | $60^\circ$ | $90^\circ$ |
 |---|---|---|---|---|---|
@@ -58,13 +58,13 @@ Vậy $QR=4\sqrt3$ cm và $PR=8$ cm.
 
 ## Tam giác không vuông
 
-Khi không có góc vuông, ta kí hiệu các cạnh $a$, $b$, $c$ lần lượt đối diện các góc $A$, $B$, $C$.
+Khi trong tam giác không còn góc vuông nào để dựa vào, ta kí hiệu các cạnh $a$, $b$, $c$ lần lượt đối diện các góc $A$, $B$, $C$.
 
 :::theorem Định lí sin, định lí côsin và công thức diện tích
 $$\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C},\qquad a^2=b^2+c^2-2bc\cos A,\qquad S=\frac12ab\sin C.$$
 :::
 
-Chọn công thức nào? Dùng **định lí sin** khi biết một cạnh và góc đối diện nó (một "cặp tương ứng"). Dùng **định lí côsin** khi biết hai cạnh và góc xen giữa, hoặc biết cả ba cạnh. Công thức diện tích cần hai cạnh và **góc xen giữa**. Định lí côsin chính là Pythagore có thêm một số hạng hiệu chỉnh: khi $A=90^\circ$ thì $\cos A=0$ và ta được $a^2=b^2+c^2$.
+Vậy khi nào chọn công thức nào? Hãy dùng **định lí sin** khi biết một cạnh và góc đối diện nó (một "cặp tương ứng"). Dùng **định lí côsin** khi biết hai cạnh và góc xen giữa, hoặc biết cả ba cạnh. Công thức diện tích cần hai cạnh và **góc xen giữa**. Nhìn kĩ, bạn sẽ thấy định lí côsin chính là định lí Pythagore quen thuộc có thêm một số hạng hiệu chỉnh: khi $A=90^\circ$ thì $\cos A=0$ và ta được $a^2=b^2+c^2$.
 
 :::example Biết ba cạnh
 Một tam giác có ba cạnh $5$ cm, $7$ cm và $8$ cm. Tính góc đối diện cạnh $7$ cm và diện tích đúng của tam giác.
@@ -92,7 +92,7 @@ Với một phần tám chiếc pizza bán kính $16$ cm, phần viền dài $\d
 | hình chóp, hình nón | $\dfrac13\times$ diện tích đáy $\times$ chiều cao; $\dfrac13\pi r^2h$ | hình nón: diện tích xung quanh $\pi rl$ ($l$ là đường sinh) |
 | hình cầu | $\dfrac43\pi r^3$ | $4\pi r^2$ |
 
-Vì sao có $\dfrac13$? Ba hình chóp đáy vuông bằng nhau ghép lại được một hình lập phương, nên hình chóp chứa đúng một phần ba lăng trụ có cùng đáy và cùng chiều cao.
+Vì sao lại có $\dfrac13$? Có một hình ảnh rất đẹp giải thích điều này: ba hình chóp đáy vuông bằng nhau ghép lại vừa khít một hình lập phương, nên hình chóp chứa đúng một phần ba lăng trụ có cùng đáy và cùng chiều cao.
 
 :::example Một khối ghép
 Một món đồ chơi gồm một hình nón bán kính đáy $3$ cm, chiều cao $4$ cm ghép với một nửa hình cầu bán kính $3$ cm. Tính theo $\pi$:
@@ -119,7 +119,7 @@ Vậy diện tích bề mặt món đồ chơi là $15\pi+18\pi=33\pi$ cm$^2$.
 ## Đồng dạng, định lí đường tròn, phép biến hình và véc-tơ
 
 ### Các hình đồng dạng
-Nếu độ dài nhân với $k$ thì diện tích nhân với $k^2$ và thể tích nhân với $k^3$. Một chiếc hộp dài gấp đôi, rộng gấp đôi, cao gấp đôi cần lượng bìa gấp bốn và chứa được gấp tám.
+Nếu độ dài nhân với $k$ thì diện tích nhân với $k^2$ và thể tích nhân với $k^3$. Chẳng hạn, một chiếc hộp dài gấp đôi, rộng gấp đôi, cao gấp đôi sẽ cần lượng bìa gấp bốn nhưng lại chứa được gấp tám.
 
 :::example Hai chai đồng dạng
 Hai chiếc chai đồng dạng có thể tích $250$ cm$^3$ và $2000$ cm$^3$. Diện tích bề mặt chai nhỏ là $150$ cm$^2$. Tính diện tích bề mặt chai lớn.
@@ -170,10 +170,10 @@ Vậy $x=65^\circ$ và $\widehat{OAB}=25^\circ$.
 :::
 
 ### Phép biến hình
-Giám khảo chỉ cho đủ điểm khi bạn **mô tả đầy đủ**. Phép đối xứng trục cần nêu trục ("qua đường thẳng $y=x$"). Phép quay cần góc, chiều quay và tâm ("$90^\circ$ cùng chiều kim đồng hồ quanh $(1; 2)$"). Phép tịnh tiến cần một véc-tơ cột. Phép vị tự cần tỉ số và tâm. Tỉ số nằm giữa $0$ và $1$ làm hình nhỏ đi; tỉ số âm đưa ảnh sang phía bên kia tâm và lộn ngược hình. Chẳng hạn, phép vị tự tâm $(0; 0)$ tỉ số $-2$ biến điểm $(1; 3)$ thành $(-2; -6)$.
+Với câu hỏi về phép biến hình, giám khảo chỉ cho đủ điểm khi bạn **mô tả đầy đủ**, không thiếu một chi tiết nào. Phép đối xứng trục cần nêu trục ("qua đường thẳng $y=x$"). Phép quay cần góc, chiều quay và tâm ("$90^\circ$ cùng chiều kim đồng hồ quanh $(1; 2)$"). Phép tịnh tiến cần một véc-tơ cột. Phép vị tự cần tỉ số và tâm. Tỉ số nằm giữa $0$ và $1$ làm hình nhỏ đi; tỉ số âm đưa ảnh sang phía bên kia tâm và lộn ngược hình. Chẳng hạn, phép vị tự tâm $(0; 0)$ tỉ số $-2$ biến điểm $(1; 3)$ thành $(-2; -6)$.
 
 ### Véc-tơ trong chứng minh
-Véc-tơ giúp chứng minh các tính chất về đường thẳng. Hai véc-tơ **cùng phương** khi véc-tơ này bằng một số nhân véc-tơ kia; nếu chúng còn có chung một điểm thì ba điểm **thẳng hàng**.
+Véc-tơ là một công cụ gọn gàng giúp ta chứng minh các tính chất về đường thẳng. Hai véc-tơ **cùng phương** khi véc-tơ này bằng một số nhân véc-tơ kia; nếu chúng còn có chung một điểm thì ba điểm **thẳng hàng**.
 
 :::example Hai đường chéo hình bình hành
 $OACB$ là hình bình hành với $\overrightarrow{OA}=\mathbf{a}$ và $\overrightarrow{OB}=\mathbf{b}$. $M$ là trung điểm của $AB$. Chứng minh rằng $O$, $M$, $C$ thẳng hàng và $M$ là trung điểm của $OC$.
@@ -198,7 +198,7 @@ Vậy $M$ là trung điểm của $OC$: hai đường chéo của hình bình h�
 :::
 
 :::tip Kiểm tra nhanh
-Ở bài có máy tính, trước khi làm lượng giác hãy xem máy đã để chế độ **độ** chưa (chữ D nhỏ trên màn hình). Trong tam giác, cạnh dài nhất đối diện góc lớn nhất: nếu đáp số trái với điều này, hãy xem lại. Với véc-tơ, hãy đi vòng theo các cạnh đã biết và viết ra từng bước đi.
+Ở bài có máy tính, trước khi bắt tay vào lượng giác, hãy xem máy đã để chế độ **độ** chưa (chữ D nhỏ trên màn hình). Trong một tam giác, cạnh dài nhất luôn đối diện góc lớn nhất: nếu đáp số của bạn trái với điều này, hãy bình tĩnh xem lại. Với véc-tơ, hãy đi vòng theo các cạnh đã biết và viết ra từng bước đi, như đang kể lại một hành trình nhỏ.
 :::
 
 :::terms

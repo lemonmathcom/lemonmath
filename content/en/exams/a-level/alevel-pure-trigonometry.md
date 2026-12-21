@@ -1,6 +1,6 @@
 ---
 title: "Pure Mathematics: trigonometry, radians and identities"
-description: "A-level Pure Mathematics: radians, arcs and sectors, small angles, sec, cosec and cot, identities, compound and double angles, R cos(θ − α) and trig equations."
+description: "A-level Pure Mathematics: radians, arcs and sectors, small angles, sec, cosec and cot, identities, compound and double angles, R cos(θ − α), equations."
 minutes: 50
 ---
 
@@ -11,7 +11,9 @@ minutes: 50
 - Write $a\cos\theta+b\sin\theta$ as $R\cos(\theta-\alpha)$ and solve trigonometric equations in a given interval.
 :::
 
-The height of the tide in a harbour rises and falls twice a day. A car's windscreen wiper sweeps out the same curved shape again and again. Both are described by circles and by the sine and cosine functions, and both raise practical questions: how much glass does the wiper clean, and when is the water deepest? Trigonometry at A-level gives you the tools to answer them exactly. It is one of the largest topics on the Pure papers, and its identities reappear later in differentiation and integration, so time spent here pays off twice.
+In a small fishing harbour, the water creeps up the harbour wall and slips back down again, twice in every day, as patiently as a breath. On a rainy morning, a car's windscreen wiper sweeps out the same curved fan of clean glass again and again. Both pictures are made of circles and of the sine and cosine functions, and both raise quiet, practical questions: how much glass does the wiper really clean, and at what time is the water deepest? Trigonometry at A-level gives you the tools to answer them exactly, not just roughly.
+
+It is one of the largest topics on the Pure papers, and many students find it the most formula-heavy. Take heart from this: almost every formula grows out of a handful of simple ideas about the unit circle, and once you see where each one comes from, the list stops feeling like a wall to climb. The identities you meet here come back later, in differentiation and in integration, so every hour you spend on them pays off twice.
 
 :::note Which specification?
 In England (Edexcel 9MA0, AQA 7357, OCR A H240, which follow the same Department for Education subject content), the content includes radians, arcs and sectors, the **small-angle approximations** $\sin\theta\approx\theta$, $\cos\theta\approx1-\dfrac{\theta^2}{2}$, $\tan\theta\approx\theta$, the functions $\sec$, $\operatorname{cosec}$, $\cot$, the compound and double angle formulae, and $a\cos\theta+b\sin\theta$ in the forms $R\cos(\theta\pm\alpha)$ and $R\sin(\theta\pm\alpha)$. Pure Mathematics is examined in Edexcel Papers 1 and 2 (2 hours, 100 marks each).
@@ -30,7 +32,7 @@ For a sector of radius $r$ and angle $\theta$ radians:
 $$\text{arc length } s=r\theta,\qquad \text{area } A=\frac12r^2\theta.$$
 :::
 
-Why are radians worth the trouble? The formulae become simple: compare $s=r\theta$ with $s=\dfrac{\theta}{360}\times2\pi r$ in degrees. Calculus also needs radians: the result "the derivative of $\sin x$ is $\cos x$" is only true when $x$ is in radians.
+Why are radians worth the trouble, when degrees have served you well for years? Measured in radians, the angle is simply the arc divided by the radius, so the formulae lose their awkward constants: compare $s=r\theta$ with $s=\dfrac{\theta}{360}\times2\pi r$ in degrees. Calculus, which you will meet again and again, needs radians too: the result "the derivative of $\sin x$ is $\cos x$" is only true when $x$ is in radians.
 
 :::example A sector and a segment
 The diagram shows a sector $OAB$ of a circle with centre $O$ and radius $8$ cm. The angle $AOB$ is $1.2$ radians.
@@ -64,7 +66,7 @@ angle A O B "1.2"
 label 4,-0.6 "8 cm"
 :::
 
-When $\theta$ is small and in radians, the graphs of $\sin\theta$ and $\tan\theta$ are very close to the line $y=\theta$ near the origin, and $\cos\theta$ is close to the parabola $1-\dfrac{\theta^2}{2}$. Questions on the English specifications use these approximations to simplify an expression.
+If you zoom in on the graphs near the origin, with $\theta$ small and in radians, something gentle happens: the curves of $\sin\theta$ and $\tan\theta$ almost lie on the line $y=\theta$, and the curve of $\cos\theta$ almost lies on the parabola $1-\dfrac{\theta^2}{2}$. Questions on the English specifications use these approximations to turn a complicated expression into a simple one.
 
 :::example Small-angle approximations (England only)
 Given that $\theta$ is small and measured in radians, show that
@@ -89,7 +91,7 @@ $$\sec\theta=\frac{1}{\cos\theta},\qquad \operatorname{cosec}\theta=\frac{1}{\si
 $$\sin^2\theta+\cos^2\theta\equiv1,\qquad 1+\tan^2\theta\equiv\sec^2\theta,\qquad 1+\cot^2\theta\equiv\operatorname{cosec}^2\theta.$$
 :::
 
-The last two identities are not new facts to memorise blindly: divide $\sin^2\theta+\cos^2\theta\equiv1$ by $\cos^2\theta$ to get the second, and by $\sin^2\theta$ to get the third. Their main use is to turn an equation with two different functions into a quadratic in one function.
+The last two identities are not new facts to memorise blindly. Divide $\sin^2\theta+\cos^2\theta\equiv1$ by $\cos^2\theta$ and the second one appears; divide it by $\sin^2\theta$ and you get the third. So if your memory slips in the exam hall, a single line of working brings them back. Their main use is to turn an equation that mixes two different functions into a quadratic in just one of them.
 
 :::example An equation in sec and tan
 Solve the equation $2\tan^2\theta-\sec\theta-1=0$ for $0^\circ\le\theta<360^\circ$, giving your answers to 1 decimal place. [6 marks]
@@ -106,7 +108,7 @@ From $\cos\theta=-1$: $\theta=180^\circ$.
 So $\theta=48.2^\circ$, $180^\circ$ or $311.8^\circ$.
 :::
 
-To prove an identity, start from one side (usually the more complicated one) and work towards the other. Never treat the identity as an equation and "do the same to both sides".
+Proving an identity is a different kind of task from solving an equation, and it deserves a calm, patient approach. Start from one side, usually the more complicated one, and work step by step towards the other, like walking along a path whose end you already know. Never treat the identity as an equation and "do the same to both sides".
 
 :::example Proving an identity
 Prove that $\dfrac{1+\sin x}{\cos x}+\dfrac{\cos x}{1+\sin x}\equiv2\sec x$. [4 marks]
@@ -129,7 +131,7 @@ Putting $B=A$:
 $$\sin2A\equiv2\sin A\cos A,\qquad \cos2A\equiv\cos^2A-\sin^2A\equiv2\cos^2A-1\equiv1-2\sin^2A,\qquad \tan2A\equiv\frac{2\tan A}{1-\tan^2A}.$$
 :::
 
-The three forms of $\cos2A$ are your choice to make: pick the one that leaves only one trigonometric function in the equation.
+The three forms of $\cos2A$ are a gift rather than a burden, because the choice is yours to make. When you meet $\cos2A$ inside an equation, pick the form that leaves only one trigonometric function behind, and the equation usually turns into a quadratic you already know how to solve.
 
 :::example Exact values
 Given that $\sin A=\dfrac35$ and $\cos B=\dfrac{5}{13}$, where $A$ and $B$ are acute angles, find the exact values of:
@@ -167,7 +169,7 @@ For $a, b>0$:
 $$a\cos\theta+b\sin\theta\equiv R\cos(\theta-\alpha),\quad\text{where } R=\sqrt{a^2+b^2},\ \tan\alpha=\frac ba,\ 0<\alpha<\frac{\pi}{2}.$$
 :::
 
-Why does it work? Expanding, $R\cos(\theta-\alpha)=R\cos\alpha\cos\theta+R\sin\alpha\sin\theta$. Matching coefficients gives $R\cos\alpha=a$ and $R\sin\alpha=b$. Squaring and adding gives $R^2=a^2+b^2$; dividing gives $\tan\alpha=\dfrac ba$. The payoff is that a sum of two waves becomes one wave, whose greatest value $R$ and position you can read at once.
+Why does it work? Expanding, $R\cos(\theta-\alpha)=R\cos\alpha\cos\theta+R\sin\alpha\sin\theta$. Matching coefficients gives $R\cos\alpha=a$ and $R\sin\alpha=b$. Squaring and adding gives $R^2=a^2+b^2$; dividing gives $\tan\alpha=\dfrac ba$. The reward for this small piece of algebra is a beautiful one: two waves added together turn out to be a single wave, and from that single wave you can read at a glance how high it rises and where it reaches its peak.
 
 :::example Maximum value and an equation
 a) Express $3\cos\theta+4\sin\theta$ in the form $R\cos(\theta-\alpha)$, where $R>0$ and $0<\alpha<\dfrac{\pi}{2}$. Give $\alpha$ to 4 significant figures. [3 marks]
@@ -207,7 +209,7 @@ point: (6.0512, 2) "6.05" above-left
 - **Missing solutions in the interval.** After finding the principal value, use the graph or symmetry to find every solution, and adjust the interval when the angle is $2x$ or $\theta-\alpha$.
 - **Impossible values.** $\sin x=-2$ or $\operatorname{cosec}\theta=\dfrac12$ has no solution; say so.
 - **Treating an identity as an equation.** Work from one side to the other.
-Trigonometry has many formulae, and nobody holds them all at first. Keep the formula booklet in mind for the compound angles, and remember the tide from the start: one $R\cos(\theta-\alpha)$ tells you both how high the water rises and when.
+Trigonometry has many formulae, and nobody holds them all comfortably at first, so be patient with yourself while they settle in. Keep the formula booklet in mind for the compound angles, and think back to the harbour at the start of the lesson: a single expression $R\cos(\theta-\alpha)$ tells you both how high the water rises and at what time it gets there.
 :::
 
 :::tip Sketch, then count
@@ -236,6 +238,10 @@ b) Find the perimeter of the sector. [2 marks]
 ::hint
 **What you need:** $A=\dfrac12r^2\theta$ and $s=r\theta$.
 
+**Steps:**
+1. Substitute $r=6$ and $A=27$ into the area formula to find $\theta$.
+2. Find the arc length, then add the two radii.
+
 ::solution
 a) We have $\dfrac12\times36\times\theta=27$, so $18\theta=27$ and $\theta=1.5$ radians.
 
@@ -251,6 +257,10 @@ Given that $\theta$ is small and measured in radians, find the approximate value
 
 ::hint
 **What you need:** $\cos\theta\approx1-\dfrac{\theta^2}{2}$ and $\tan3\theta\approx3\theta$.
+
+**Steps:**
+1. Approximate the numerator and the denominator separately.
+2. Cancel $\theta^2$.
 
 ::solution
 Using $\cos\theta\approx1-\dfrac{\theta^2}{2}$, we have $1-\cos\theta\approx\dfrac{\theta^2}{2}$.
@@ -294,7 +304,11 @@ So $\theta=30^\circ$ or $\theta=150^\circ$.
 Solve the equation $\sin2x=\cos x$ for $0\le x\le2\pi$. Give your answers as exact multiples of $\pi$. [5 marks]
 
 ::hint
-**What you need:** $\sin2x=2\sin x\cos x$; then factorise.
+**What you need:** $\sin2x=2\sin x\cos x$.
+
+**Steps:**
+1. Move every term to one side.
+2. Take out the common factor $\cos x$ and solve each equation.
 
 ::solution
 Using $\sin2x=2\sin x\cos x$:
@@ -316,6 +330,11 @@ c) Solve $12\cos\theta+5\sin\theta=6.5$ for $0^\circ\le\theta<360^\circ$. [4 mar
 
 ::hint
 **What you need:** $R=\sqrt{12^2+5^2}$, $\tan\alpha=\dfrac{5}{12}$; the minimum of $\cos$ is $-1$ at $180^\circ$.
+
+**Steps:**
+1. Find $R$ and $\alpha$.
+2. Put $\theta-\alpha=180^\circ$ for the minimum.
+3. Solve $\cos(\theta-\alpha)=0.5$ in the new interval.
 
 ::solution
 a) We need $R\cos\alpha=12$ and $R\sin\alpha=5$, so $R=\sqrt{144+25}=13$ and $\tan\alpha=\dfrac5{12}$, giving $\alpha\approx22.62^\circ$.
@@ -339,6 +358,10 @@ A windscreen wiper is a rod of length $55$ cm that turns about one end through a
 ::hint
 **What you need:** the cleaned region is a large sector minus a small sector with the same angle.
 
+**Steps:**
+1. Write the area of each sector as $\dfrac12r^2\theta$.
+2. Subtract, taking out the common factor $\dfrac12\times2.2$.
+
 ::solution
 The cleaned region is the sector of radius $55$ cm minus the sector of radius $15$ cm, both with angle $2.2$ radians.
 
@@ -358,6 +381,11 @@ b) Find the greatest and least depths given by the model, and the time when the 
 
 ::hint
 **What you need:** $R=\sqrt{1.5^2+2^2}$; the depth is greatest when $0.5t-\alpha=0$.
+
+**Steps:**
+1. Find $R$ and $\alpha$ as in the worked example.
+2. Use $-1\le\cos\le1$ for the greatest and least depths.
+3. Solve $0.5t-\alpha=0$ and turn the decimal part of an hour into minutes.
 
 ::solution
 a) We need $R\cos\alpha=1.5$ and $R\sin\alpha=2$, so $R=\sqrt{2.25+4}=2.5$ and $\tan\alpha=\dfrac{2}{1.5}=\dfrac43$, giving $\alpha\approx0.9273$.
@@ -379,6 +407,10 @@ Prove that $\dfrac{\sin2\theta}{1+\cos2\theta}\equiv\tan\theta$. [3 marks]
 ::hint
 **What you need:** $\sin2\theta=2\sin\theta\cos\theta$ and $1+\cos2\theta=2\cos^2\theta$.
 
+**Steps:**
+1. Rewrite the numerator and the denominator of the left-hand side.
+2. Cancel $2\cos\theta$.
+
 ::solution
 Using $\sin2\theta=2\sin\theta\cos\theta$ and $\cos2\theta=2\cos^2\theta-1$, the denominator is $1+2\cos^2\theta-1=2\cos^2\theta$.
 
@@ -397,6 +429,10 @@ b) Find the exact height to 4 significant figures and the percentage error of th
 
 ::hint
 **What you need:** height $=400\tan0.05$, and $\tan\theta\approx\theta$.
+
+**Steps:**
+1. Replace $\tan0.05$ by $0.05$.
+2. Work out the exact value in radian mode and compare.
 
 ::solution
 a) The height is $400\tan0.05$. Using $\tan\theta\approx\theta$, the height is about $400\times0.05=20$ m.

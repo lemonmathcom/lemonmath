@@ -167,7 +167,7 @@ B. $16$
 C. $\log_2 45$
 D. $8$
 ::key A
-$\log_2\dfrac{48}{3}=\log_2 16=4$. Phương án A là biểu thức dưới dấu logarit, không phải logarit.
+$\log_2\dfrac{48}{3}=\log_2 16=4$. Phương án B là biểu thức dưới dấu logarit, không phải logarit.
 
 ::mc NB
 Nghiệm của phương trình $3^{2x}=81$ là
@@ -248,7 +248,7 @@ B. $\dfrac{7}{25}$
 C. $-\dfrac{24}{25}$
 D. $-\dfrac65$
 ::key C
-$\sin2\theta=2\sin\theta\cos\theta=2\cdot\dfrac35\cdot\left(-\dfrac45\right)=-\dfrac{24}{25}$. Phương án C là $\cos2\theta$.
+$\sin2\theta=2\sin\theta\cos\theta=2\cdot\dfrac35\cdot\left(-\dfrac45\right)=-\dfrac{24}{25}$. Phương án B là $\cos2\theta$.
 
 ::mc NB
 Giá trị của $\arctan(-1)$ là
@@ -360,7 +360,7 @@ B. $5{,}100$
 C. $4{,}913$
 D. $0{,}483$
 ::key A
-$x=3^{1{,}7}\approx6{,}473$. Phương án A nhân thay vì nâng lên luỹ thừa.
+$x=3^{1{,}7}\approx6{,}473$. Phương án B nhân thay vì nâng lên luỹ thừa.
 
 ::mc VD
 Trên đồ thị bán logarit (cơ số $10$), dữ liệu nằm trên một đường thẳng có hệ số góc $0{,}12$. Khi $x$ tăng $1$ thì $y$ được nhân với
@@ -405,7 +405,7 @@ B. $-1{,}500$
 C. $1{,}432$
 D. $-0{,}716$
 ::key A
-$r(0)=5$ và $r\left(\dfrac\pi3\right)=3{,}5$, nên $\dfrac{3{,}5-5}{\pi/3}\approx-1{,}432$. Phương án A quên chia cho $\dfrac\pi3$.
+$r(0)=5$ và $r\left(\dfrac\pi3\right)=3{,}5$, nên $\dfrac{3{,}5-5}{\pi/3}\approx-1{,}432$. Phương án B quên chia cho $\dfrac\pi3$.
 :::
 
 ## Section II: tự luận

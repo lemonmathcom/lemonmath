@@ -12,15 +12,15 @@ minutes: 40
 - Giải thích vì sao một mẫu có thể bị lệch, và dùng mẫu ngẫu nhiên để ước lượng cho tổng thể.
 :::
 
-Một tờ báo viết: "thời gian đi làm trung bình ở thị trấn chúng tôi là 22 phút". Điều đó có nghĩa là phần lớn mọi người đi làm mất khoảng 22 phút không? Chưa chắc. Có thể một nửa thị trấn đi mất 10 phút, nửa còn lại mất 35 phút. Muốn hiểu số liệu, bạn cần ít nhất hai con số: một cho giá trị điển hình, một cho độ phân tán, và cần biết số liệu được thu thập ra sao.
+Một tờ báo viết: "thời gian đi làm trung bình ở thị trấn chúng tôi là 22 phút". Điều đó có nghĩa là phần lớn mọi người đi làm mất khoảng 22 phút không? Chưa chắc đâu. Rất có thể một nửa thị trấn chỉ đi mất 10 phút, còn nửa kia phải mất 35 phút mỗi sáng. Muốn thật sự hiểu một bộ số liệu, bạn cần ít nhất hai con số: một cho giá trị điển hình, một cho độ phân tán, và cần biết số liệu ấy đã được thu thập ra sao.
 
-Đó chính là điều đề GCSE mức Higher kiểm tra ở phần thống kê. Đề cho một bảng hoặc một biểu đồ, yêu cầu tính, rồi yêu cầu **so sánh** hoặc **nhận xét** trong bối cảnh của bài. Phần tính toán thường ngắn. Điểm hay bị mất nằm ở lời nhận xét, nên trong bài này mỗi ví dụ đều kết thúc bằng một câu bạn có thể viết ngay vào bài thi.
+Đó chính là điều mà đề GCSE mức Higher muốn kiểm tra ở phần thống kê. Đề thường cho một bảng hoặc một biểu đồ, yêu cầu tính, rồi yêu cầu **so sánh** hoặc **nhận xét** trong bối cảnh của bài. Phần tính toán thường khá ngắn. Điểm hay bị mất lại nằm ở lời nhận xét, nên trong bài này, mỗi ví dụ đều khép lại bằng một câu mà bạn có thể viết ngay vào bài thi.
 
 ## Số đặc trưng từ bảng tần số
 
 Trong bảng tần số, mỗi giá trị $x$ xuất hiện $f$ lần, nên
 $$\text{số trung bình}=\frac{\sum fx}{\sum f}.$$
-Trung vị là giá trị ở vị trí $\dfrac{n+1}{2}$; cộng dồn tần số sẽ tìm ra nhanh. Mốt là giá trị có tần số lớn nhất.
+Trung vị là giá trị ở vị trí $\dfrac{n+1}{2}$, và bạn sẽ tìm ra nó rất nhanh nhờ cộng dồn tần số. Còn mốt là giá trị có tần số lớn nhất.
 
 :::example Số bàn thắng mỗi trận
 Bảng cho số bàn thắng của một đội bóng trong $25$ trận.
@@ -43,7 +43,7 @@ Tần số lớn nhất là $8$, nên mốt là $1$ bàn.
 Vậy số trung bình là $1{,}6$ bàn, trung vị và mốt đều bằng $1$ bàn.
 :::
 
-Khi số liệu đã được **ghép nhóm**, ta không biết giá trị chính xác. Ta dùng **giá trị đại diện** (trung điểm) của mỗi nhóm, nên số trung bình tính được chỉ là **ước lượng**.
+Khi số liệu đã được **ghép nhóm**, ta không còn biết từng giá trị chính xác nữa. Vì vậy ta dùng **giá trị đại diện** (trung điểm) của mỗi nhóm, và số trung bình tính được khi ấy chỉ là một **ước lượng**.
 
 :::example Ước lượng số trung bình
 Bảng cho thời gian $t$ (phút) đi đến trường của $40$ học sinh.
@@ -66,7 +66,7 @@ Vậy thời gian trung bình khoảng $23{,}9$ phút.
 
 ## Tần số tích luỹ và biểu đồ hộp
 
-Đồ thị **tần số tích luỹ** biểu diễn tổng cộng dồn theo **đầu mút phải** của mỗi nhóm. Gióng từ mức $\dfrac n2$ để tìm trung vị, từ $\dfrac n4$ để tìm tứ phân vị thứ nhất (LQ), từ $\dfrac{3n}{4}$ để tìm tứ phân vị thứ ba (UQ). **Khoảng tứ phân vị** IQR $=$ UQ $-$ LQ đo độ phân tán của nửa giữa mẫu số liệu, và khác với khoảng biến thiên, nó không bị một giá trị quá lớn hay quá nhỏ chi phối.
+Đồ thị **tần số tích luỹ** biểu diễn tổng cộng dồn theo **đầu mút phải** của mỗi nhóm. Gióng từ mức $\dfrac n2$ để tìm trung vị, từ $\dfrac n4$ để tìm tứ phân vị thứ nhất (LQ), từ $\dfrac{3n}{4}$ để tìm tứ phân vị thứ ba (UQ). **Khoảng tứ phân vị** IQR $=$ UQ $-$ LQ đo độ phân tán của nửa giữa mẫu số liệu, và khác với khoảng biến thiên, nó bình thản không bị một giá trị quá lớn hay quá nhỏ chi phối.
 
 :::graph Tần số tích luỹ của thời gian đi học
 alt: Đồ thị tần số tích luỹ đi qua các điểm (0; 0), (10; 4), (20; 15), (30; 30), (40; 37) và (60; 40), nối bằng các đoạn thẳng; đường ngang nét đứt ở mức 20 gặp đồ thị phía trên khoảng 23 trên trục thời gian
@@ -103,7 +103,7 @@ Do đó IQR khoảng $30-15=15$ phút.
 Vậy trung vị khoảng $23$ phút và IQR khoảng $15$ phút. Các giá trị đọc từ một đồ thị vẽ cẩn thận, lệch không quá một phút, đều được chấp nhận.
 :::
 
-**Biểu đồ hộp** thể hiện năm số: giá trị nhỏ nhất, LQ, trung vị, UQ và giá trị lớn nhất. Vẽ hai biểu đồ hộp trên cùng một thang đo giúp so sánh rất nhanh.
+**Biểu đồ hộp** thể hiện năm số: giá trị nhỏ nhất, LQ, trung vị, UQ và giá trị lớn nhất. Khi vẽ hai biểu đồ hộp trên cùng một thang đo, bạn có thể so sánh hai mẫu số liệu chỉ bằng một cái nhìn.
 
 :::graph Thời gian đi làm ở hai thị trấn
 alt: Hai biểu đồ hộp trên trục thời gian từ 0 đến 60 phút. Thị trấn A ở trên: râu từ 8 đến 52, hộp từ 15 đến 30, trung vị 22. Thị trấn B ở dưới: râu từ 12 đến 40, hộp từ 20 đến 27, trung vị 24.
@@ -144,7 +144,7 @@ Vậy ở thị trấn B, thời gian đi làm trung bình dài hơn một chút
 
 Khi các nhóm có độ rộng khác nhau, các cột của histogram được vẽ sao cho **diện tích** cột thể hiện tần số. Chiều cao cột là **mật độ tần số**:
 $$\text{mật độ tần số}=\frac{\text{tần số}}{\text{độ rộng nhóm}},\qquad\text{tần số}=\text{mật độ tần số}\times\text{độ rộng nhóm}.$$
-Vì sao không lấy luôn tần số làm chiều cao? Một nhóm rộng gấp đôi tự nhiên sẽ gom được nhiều giá trị hơn; chia cho độ rộng giúp so sánh các cột một cách công bằng.
+Vì sao không lấy luôn tần số làm chiều cao cho đơn giản? Bởi một nhóm rộng gấp đôi tự nhiên sẽ gom được nhiều giá trị hơn; chia cho độ rộng giúp ta so sánh các cột với nhau một cách công bằng.
 
 :::graph Khối lượng của 60 bưu kiện
 alt: Một histogram. Cột từ 0 đến 2 kg cao 6, từ 2 đến 5 kg cao 7, từ 5 đến 10 kg cao 4, từ 10 đến 20 kg cao 0,7; trục đứng là mật độ tần số
@@ -183,7 +183,7 @@ Vậy có khoảng $7+12=19$ bưu kiện nặng từ $4$ kg đến $8$ kg. Ta gi
 
 ## Biểu đồ phân tán, tương quan và chọn mẫu
 
-Biểu đồ phân tán cho thấy hai đại lượng có liên hệ với nhau hay không. Nếu cả hai có xu hướng cùng tăng, ta có **tương quan thuận**; nếu đại lượng này có xu hướng giảm khi đại lượng kia tăng, ta có **tương quan nghịch**. **Đường thẳng phù hợp nhất** đi theo xu hướng chung. Dùng nó bên trong khoảng số liệu (**nội suy**) là hợp lí; dùng bên ngoài khoảng đó (**ngoại suy**) có thể cho kết quả vô lí. Và tương quan không chứng minh rằng đại lượng này **gây ra** đại lượng kia.
+Biểu đồ phân tán giúp ta nhìn thấy hai đại lượng có liên hệ với nhau hay không. Nếu cả hai có xu hướng cùng tăng, ta có **tương quan thuận**; nếu đại lượng này có xu hướng giảm khi đại lượng kia tăng, ta có **tương quan nghịch**. **Đường thẳng phù hợp nhất** đi theo xu hướng chung. Dùng nó bên trong khoảng số liệu (**nội suy**) là hợp lí; còn dùng bên ngoài khoảng đó (**ngoại suy**) có thể cho kết quả vô lí. Và hãy luôn nhớ rằng tương quan không chứng minh được đại lượng này **gây ra** đại lượng kia.
 
 :::example Đường thẳng phù hợp nhất
 Với $30$ học sinh, đường thẳng phù hợp nhất giữa điểm thi thử $y$ (thang $100$) và số giờ ôn bài $x$ là $y=4x+30$. Số liệu nằm trong khoảng $2\le x\le12$ giờ.
@@ -203,7 +203,7 @@ c) $20$ giờ nằm ngoài khoảng số liệu. Đường thẳng cho $y=4\time
 Vậy tương quan là thuận, ước lượng là $58$ điểm, và không được dùng đường thẳng ở xa ngoài khoảng số liệu.
 :::
 
-**Tổng thể** là toàn bộ nhóm ta muốn tìm hiểu; **mẫu** là phần ta thực sự hỏi. Một mẫu **bị lệch** khi một số thành viên của tổng thể dễ được chọn hơn những người khác. Trong **mẫu ngẫu nhiên**, mọi thành viên có cùng cơ hội được chọn, và mẫu ngẫu nhiên lớn hơn thường cho ước lượng đáng tin hơn.
+**Tổng thể** là toàn bộ nhóm ta muốn tìm hiểu; **mẫu** là phần ta thực sự hỏi. Một mẫu **bị lệch** khi có những thành viên của tổng thể dễ được chọn hơn những người khác. Trong **mẫu ngẫu nhiên**, mọi thành viên có cùng cơ hội được chọn, và mẫu ngẫu nhiên lớn hơn thường cho ước lượng đáng tin hơn.
 
 :::example Mẫu có công bằng không?
 Chính quyền một thị trấn muốn biết $12000$ cư dân có ủng hộ việc làm một công viên mới hay không. Họ khảo sát $50$ người ở câu lạc bộ quần vợt vào một sáng thứ Bảy.
@@ -229,7 +229,7 @@ Vậy có khoảng $7800$ cư dân ủng hộ công viên, với giả thiết m
 :::
 
 :::tip Kiểm tra nhanh
-Ước lượng số trung bình phải nằm giữa giá trị nhỏ nhất và lớn nhất có thể, và thường gần nhóm có tần số lớn nhất. Với histogram, cộng diện tích tất cả các cột: bạn phải được tổng tần số. Chế độ thống kê của máy tính có thể tính $\sum fx$ giúp bạn, nhưng vẫn ghi giá trị đại diện và tổng vào bài để giữ điểm phương pháp.
+Một ước lượng số trung bình hợp lí phải nằm giữa giá trị nhỏ nhất và lớn nhất có thể, và thường ở gần nhóm có tần số lớn nhất. Với histogram, hãy thử cộng diện tích tất cả các cột: bạn phải được đúng tổng tần số. Chế độ thống kê của máy tính có thể tính $\sum fx$ giúp bạn, nhưng bạn vẫn nên ghi giá trị đại diện và tổng vào bài để giữ trọn điểm phương pháp.
 :::
 
 :::terms

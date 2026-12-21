@@ -5,9 +5,9 @@ minutes: 70
 type: test
 ---
 
-Đến đề thứ ba, kiến thức hiếm khi là thứ cản bạn lại. Điều quyết định kết quả là cách bạn dùng 35 phút: câu nào làm nhanh, câu nào tạm để lại, và đến câu 20 bạn có còn đọc kĩ đề hay không. Đề này làm theo cấu trúc phần Toán của SAT thi trên máy: hai module, mỗi module 22 câu trong 35 phút. Mọi câu hỏi do Lemonmath tự soạn, nên đây không phải câu hỏi SAT thật. Tỉ lệ các mảng giống đề chính thức: khoảng 35% Đại số (Algebra), 35% Toán nâng cao (Advanced Math), 15% Giải quyết vấn đề và phân tích dữ liệu (Problem-Solving and Data Analysis) và 15% Hình học và lượng giác (Geometry and Trigonometry). Khoảng một phần tư số câu yêu cầu bạn tự điền đáp số. Module 2 khó hơn Module 1, giống module thứ hai khó hơn mà bạn sẽ gặp khi làm tốt module đầu trong ngày thi.
+Khi đã đi đến đề thứ ba, kiến thức hiếm khi còn là thứ cản bạn lại. Điều thật sự quyết định kết quả là cách bạn dùng 35 phút quý giá ấy: câu nào làm nhanh, câu nào tạm để lại, và khi đã đến câu 20, bạn có còn đủ bình tĩnh để đọc kĩ đề hay không. Đề này làm theo cấu trúc phần Toán của SAT thi trên máy: hai module, mỗi module 22 câu trong 35 phút. Mọi câu hỏi do Lemonmath tự soạn, nên đây không phải câu hỏi SAT thật. Tỉ lệ các mảng giống đề chính thức: khoảng 35% Đại số (Algebra), 35% Toán nâng cao (Advanced Math), 15% Giải quyết vấn đề và phân tích dữ liệu (Problem-Solving and Data Analysis) và 15% Hình học và lượng giác (Geometry and Trigonometry). Khoảng một phần tư số câu yêu cầu bạn tự điền đáp số. Module 2 khó hơn Module 1, giống như module thứ hai khó hơn mà bạn sẽ gặp trong ngày thi khi đã làm tốt module đầu.
 
-Lần này, hãy tập một thói quen: trước mỗi câu, dành vài giây quyết định sẽ làm tay hay dùng máy tính vẽ đồ thị. Bài [Dùng Desmos và các mẹo làm bài SAT](lesson:sat-desmos-strategies) chỉ ra khi nào cách nào nhanh hơn.
+Lần này, mình muốn bạn tập thêm một thói quen nhỏ: trước mỗi câu, dành vài giây để quyết định sẽ làm tay hay nhờ đến máy tính vẽ đồ thị. Bài [Dùng Desmos và các mẹo làm bài SAT](lesson:sat-desmos-strategies) sẽ chỉ cho bạn thấy khi nào cách nào nhanh hơn.
 
 ## Cách làm đề
 
@@ -17,10 +17,10 @@ Lần này, hãy tập một thói quen: trước mỗi câu, dành vài giây q
 | Thời gian | 35 phút | 35 phút |
 | Máy tính | Desmos hoặc máy cá nhân được phép dùng | như Module 1 |
 
-1. Đặt đồng hồ 35 phút cho Module 1. Hết giờ thì dừng ở đó và chuyển sang module sau. Để dành việc chấm và xem lời giải đến khi làm xong cả hai module.
+1. Đặt đồng hồ 35 phút cho Module 1. Hết giờ thì dừng ở đó và chuyển sang module sau. Hãy kiên nhẫn để dành việc chấm và xem lời giải đến khi làm xong cả hai module.
 2. Làm ngay Module 2 trong 35 phút. Theo giờ thi tiêu chuẩn, hai module Toán nối tiếp nhau; khoảng nghỉ 10 phút nằm trước đó, giữa phần Đọc và Viết và phần Toán.
 3. Với câu tự điền đáp số, bạn nhập một số: số nguyên, số thập phân hoặc số âm (ở đây nhập dấu phẩy hay dấu chấm đều được). Trong đề thật, SAT dùng dấu chấm, ví dụ `2.4`, và chấp nhận cả phân số như `12/5`.
-4. Làm xong, đọc lời giải của mọi câu sai hoặc câu đúng nhờ đoán. Ghi từng câu vào [sổ lỗi sai](lesson:error-log), kèm bước đầu tiên bạn đi lạc.
+4. Làm xong, bạn đọc thật kĩ lời giải của mọi câu sai hoặc câu đúng nhờ đoán. Ghi từng câu vào [sổ lỗi sai](lesson:error-log), kèm theo bước đầu tiên mà bạn đã đi lạc.
 
 Hai module của đề luyện này cố định. Trong kì thi SAT thật, module thứ hai khó hơn hoặc dễ hơn tuỳ kết quả module đầu. Ứng dụng thi Bluebook có sẵn máy tính vẽ đồ thị Desmos, và bạn được mang máy tính cá nhân nằm trong danh sách cho phép; máy có chức năng đại số máy tính (CAS) không được dùng.
 
@@ -391,7 +391,7 @@ Vì $x+3$ là một nhân tử nên $p(-3)=0$: $-27+9a+27-18=0$, nên $a=2$. Khi
 
 ## Sau khi làm đề
 
-Đếm số câu đúng trên 22 ở từng module. Kết quả luyện tập này không quy đổi được sang điểm SAT, nhưng nó cho thấy rõ điểm của bạn đang rơi ở đâu. Hai bảng dưới ghi mảng nội dung của từng câu và bài Lemonmath cần ôn. Nếu phần lớn lỗi nằm ở một mảng, hãy bắt đầu từ mảng đó; nếu lỗi rải đều, xem chúng nằm ở đoạn nào của module. Chỉ sai ở mấy câu cuối thường là chuyện phân bổ thời gian, không phải chuyện kiến thức.
+Đếm số câu đúng trên 22 ở từng module. Kết quả luyện tập này không quy đổi được sang điểm SAT, nhưng nó cho thấy khá rõ những điểm số của bạn đang rơi rớt ở đâu. Hai bảng dưới ghi mảng nội dung của từng câu và bài Lemonmath cần ôn. Nếu phần lớn lỗi nằm ở một mảng, hãy bắt đầu từ chính mảng đó; còn nếu lỗi rải đều, hãy xem chúng nằm ở đoạn nào của module. Khi bạn chỉ sai ở mấy câu cuối, đó thường là chuyện phân bổ thời gian, chứ không phải chuyện kiến thức.
 
 ### Module 1
 
@@ -447,4 +447,4 @@ Vì $x+3$ là một nhân tử nên $p(-3)=0$: $-27+9a+27-18=0$, nên $a=2$. Khi
 | 21 | Giải quyết vấn đề và phân tích dữ liệu | [Thống kê, đọc biểu đồ và xác suất](lesson:sat-statistics-probability) |
 | 22 | Toán nâng cao | [Biểu thức tương đương và lũy thừa](lesson:sat-equivalent-expressions) |
 
-Dành một tuần cho những bài mà bảng chỉ ra, theo các cách trong bài [Ôn thi theo khoa học](lesson:evidence-based-revision). Sau đó làm [Đề luyện SAT Math số 4](lesson:sat-practice-test-4), khó hơn đề này một chút. Khi so sánh, đừng chỉ nhìn số câu đúng mà xem cả bạn mất điểm ở đoạn nào của module. Cứ kiên trì: mỗi đề được chữa kĩ sẽ làm đề sau bớt lạ đi một chút.
+Bạn hãy dành trọn một tuần cho những bài mà bảng chỉ ra, theo các cách trong bài [Ôn thi theo khoa học](lesson:evidence-based-revision). Sau đó làm [Đề luyện SAT Math số 4](lesson:sat-practice-test-4), khó hơn đề này một chút. Khi so sánh hai lần làm, đừng chỉ nhìn số câu đúng, mà hãy xem cả bạn mất điểm ở đoạn nào của module. Cứ kiên trì từng bước một: mỗi đề được chữa kĩ sẽ làm cho đề sau bớt xa lạ thêm một chút.

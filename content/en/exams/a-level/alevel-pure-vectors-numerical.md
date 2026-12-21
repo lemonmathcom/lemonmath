@@ -11,7 +11,9 @@ minutes: 45
 - Use the Newton–Raphson method and explain when it fails.
 :::
 
-A delivery drone leaves a rooftop and flies in a straight line to a balcony across the street. To programme it you need the direction and the distance in three dimensions, and that is a job for vectors. Later the drone's battery model gives an equation such as $e^{0.1t}=0.4t+1$ that no formula can solve. Then you need numerical methods: a way to trap the answer between two numbers and squeeze it until it is as accurate as you like. The two topics share a spirit. Both turn a question that looks hard into a sequence of small, reliable steps.
+Picture a small delivery drone lifting off from a rooftop and flying in a straight line to a balcony on the other side of the street. Before it can leave the ground, someone has to tell it which way to point and how far to go, in three dimensions rather than on a flat map, and that is quietly a job for vectors. Later, when the engineers model how the battery drains, they meet an equation such as $e^{0.1t}=0.4t+1$, which no formula in any textbook can solve exactly. Then they need numerical methods: a patient way to trap the answer between two numbers and squeeze it, step by step, until it is as accurate as anyone could wish.
+
+At first sight the two topics have little in common, yet they share a spirit. Both take a question that looks hard and turn it into a sequence of small, reliable steps, each of which you already know how to take.
 
 Vectors and numerical methods are part of the Pure content. In AQA 7357, vectors belong to Paper 2 (Pure and Mechanics) and numerical methods to the content of Paper 1, which can be assessed on all three papers. In Edexcel 9MA0 both topics are in the Pure content assessed on Papers 1 and 2, and OCR A H240 has Pure questions on all three of its papers. In Cambridge 9709, both topics are in Paper 3.
 
@@ -27,7 +29,7 @@ A vector has a size and a direction. In three dimensions we write it with the un
 - If $A$ and $B$ have position vectors $\mathbf{a}$ and $\mathbf{b}$, then $\overrightarrow{AB}=\mathbf{b}-\mathbf{a}$ and the distance $AB=|\mathbf{b}-\mathbf{a}|$.
 :::
 
-Why does the magnitude formula have three squares? Use Pythagoras twice: first across the floor, $\sqrt{x^2+y^2}$, then up the wall with $z$. The 2D formula is the special case $z=0$.
+Why does the magnitude formula have three squares under the root? Imagine walking across the floor of a room and then climbing straight up a corner of the wall. Pythagoras across the floor gives $\sqrt{x^2+y^2}$, and Pythagoras once more, this time with the height $z$, gives the whole length. The familiar 2D formula is simply the special case $z=0$, so nothing you learned before is thrown away.
 
 :::example Magnitude, unit vector and direction
 a) Find the magnitude of $\mathbf{a}=3\mathbf{i}+4\mathbf{j}-12\mathbf{k}$ and a unit vector in the direction of $\mathbf{a}$. [3 marks]
@@ -44,7 +46,7 @@ So $|\mathbf{a}|=13$, and $\mathbf{p}$ makes an angle of $68.2^\circ$ below the 
 
 ## Position vectors and geometric problems
 
-Vectors turn geometry into algebra. Two vectors are **parallel** when one is a scalar multiple of the other. If $\overrightarrow{PQ}$ and $\overrightarrow{QR}$ are parallel and share the point $Q$, then $P$, $Q$ and $R$ lie on one straight line: they are **collinear**.
+Vectors have a lovely way of turning geometry into algebra: instead of staring at a diagram and hoping to spot a pattern, you write down a few columns of numbers and let the arithmetic tell the story. Two vectors are **parallel** when one is a scalar multiple of the other. If $\overrightarrow{PQ}$ and $\overrightarrow{QR}$ are parallel and share the point $Q$, then $P$, $Q$ and $R$ lie on one straight line: they are **collinear**.
 
 :::example Distance and a point dividing a segment
 The points $A$ and $B$ have coordinates $(1, 2, -1)$ and $(4, -2, 11)$.
@@ -75,12 +77,12 @@ So the points are collinear and $PQ:QR=3:4$.
 :::
 
 :::note Where the specifications differ
-Edexcel and AQA ask for vectors in two and three dimensions: magnitude and direction, unit vectors, position vectors, distances and geometric problems, as in this lesson. Cambridge 9709 Paper 3 goes further, with the vector equation of a line $\mathbf{r}=\mathbf{a}+t\mathbf{b}$ and the scalar product, which this lesson does not cover.
+Edexcel and AQA ask for vectors in two and three dimensions: magnitude and direction, unit vectors, position vectors, distances and geometric problems, as in this lesson. Cambridge 9709 Paper 3 goes further, with the vector equation of a line $\mathbf{r}=\mathbf{a}+t\mathbf{b}$ and the scalar product, which this lesson does not cover. On the other hand, the Cambridge syllabus says that only the midpoint result is needed, not the general ratio theorem, so a point dividing a segment in a ratio such as $1:2$ is more typical of the English papers.
 :::
 
 ## Locating roots and iteration
 
-Many equations, such as $x^3+2x-5=0$, have no convenient formula. If $f$ is continuous on an interval and $f(a)$ and $f(b)$ have opposite signs, the graph must cross the $x$-axis between $a$ and $b$, so there is a root there. This is the **change of sign** method.
+Many equations, such as $x^3+2x-5=0$, have no convenient formula, and that is not a failure of your algebra but simply how most equations in the real world behave. The good news is that we can still find their roots as accurately as we like. If $f$ is continuous on an interval and $f(a)$ and $f(b)$ have opposite signs, the graph must cross the $x$-axis between $a$ and $b$, so there is a root there. This is the **change of sign** method.
 
 It can mislead you in two ways. If the interval is too wide, two roots can hide inside it and the signs do not change. If $f$ is not continuous, for example $f(x)=\dfrac{1}{x-2}$, the sign changes at $x=2$ but there is no root.
 
@@ -128,7 +130,7 @@ point: (1.3, 1.3) "x0" below-right
 
 ## The Newton–Raphson method
 
-Newton–Raphson replaces the curve by its tangent. From an approximation $x_n$, follow the tangent at $(x_n, f(x_n))$ down to the $x$-axis; where it crosses is the next approximation.
+Newton–Raphson rests on a simple and rather elegant idea: close to a point, a curve looks almost like its tangent, so we let the tangent stand in for the curve. From an approximation $x_n$, follow the tangent at $(x_n, f(x_n))$ down to the $x$-axis; where it crosses is the next approximation.
 
 :::theorem The Newton–Raphson formula
 $$x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}.$$
@@ -179,7 +181,7 @@ Edexcel and AQA include change of sign, iteration with cobweb and staircase diag
 - **Rounding iterates too early.** Keep full accuracy on the calculator and round only what you write down.
 - **Claiming accuracy from two equal iterates.** To show a root is correct to $4$ decimal places, check the sign of $f$ at the two ends of the rounding interval.
 - **Starting Newton–Raphson near a stationary point**, where $f'(x)$ is zero or very small.
-Each of these costs marks for students who understood the method. Writing the final sentence of a numerical answer in full is the easiest protection.
+Each of these slips costs marks for students who understood the method perfectly well, which is a real shame. Writing the final sentence of a numerical answer in full, calmly and with the reason, is the easiest protection you have. And think back to the drone at the start: a few columns of numbers told it where to fly, and a few patient iterations told the engineers when its battery would run low.
 :::
 
 :::tip Iterate quickly on your calculator

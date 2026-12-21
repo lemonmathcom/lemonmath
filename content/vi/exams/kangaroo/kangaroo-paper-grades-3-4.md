@@ -5,9 +5,9 @@ minutes: 60
 type: test
 ---
 
-Lên lớp 3, lớp 4, em đã thuộc bảng nhân, biết tìm một phần hai, một phần tư của một số và biết tính chu vi một hình. Câu đố Kangaroo mời em dùng những điều đó theo cách em chưa gặp bao giờ: một con xúc xắc, một cuộc chạy đua, một chiếc bánh được chia làm hai lượt. Đề này được soạn theo kiểu cuộc thi Toán Kangaroo. Mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
+Lên lớp 3, lớp 4, em đã thuộc bảng nhân, biết tìm một phần hai, một phần tư của một số và biết tính chu vi một hình. Câu đố Kangaroo mời em mang những điều quen thuộc ấy ra dùng theo những cách em chưa gặp bao giờ: một con xúc xắc lăn lóc, một cuộc chạy đua sôi nổi, một chiếc bánh được chia làm hai lượt. Đề này được soạn theo kiểu cuộc thi Toán Kangaroo. Mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
 
-Đề không có hình vẽ, mọi điều em cần đều nằm trong lời đề bài. Câu nào tả một hình, em hãy vẽ hình đó ra giấy nháp trước đã.
+Đề không có hình vẽ, vì mọi điều em cần đều nằm gọn trong lời đề bài. Gặp câu nào tả một hình, em hãy thong thả vẽ hình đó ra giấy nháp trước đã.
 
 ## Cách làm đề
 
@@ -20,10 +20,10 @@ Lên lớp 3, lớp 4, em đã thuộc bảng nhân, biết tìm một phần ha
 | Phần B | câu 9–16: mỗi câu hai, ba bước |
 | Phần C | câu 17–24: khó nhất, dành cho bạn nhỏ kiên nhẫn |
 
-1. Bấm giờ $60$ phút. Làm đều tay Phần A: đọc kĩ thì các câu này làm nhanh thôi.
-2. Ở Phần B và C, em hãy vẽ hình, lập danh sách hoặc thử lần lượt từng phương án.
-3. Bí câu nào thì chuyển sang câu khác, lát nữa quay lại. Chọn đáp án cho mọi câu rồi mới nộp bài.
-4. Đọc lời giải của mọi câu sai và mọi câu em đã đoán.
+1. Bấm giờ $60$ phút. Làm đều tay Phần A: chỉ cần đọc kĩ, các câu này em sẽ làm nhanh thôi.
+2. Sang Phần B và C, em hãy kiên nhẫn vẽ hình, lập danh sách hoặc thử lần lượt từng phương án.
+3. Bí câu nào thì em cứ nhẹ nhàng chuyển sang câu khác, lát nữa quay lại. Chọn đáp án cho mọi câu rồi mới nộp bài.
+4. Làm xong, em đọc thật kĩ lời giải của mọi câu sai và mọi câu em đã đoán.
 
 **Cuộc thi thật chấm điểm thế nào?** Trong cuộc thi Kangaroo thật, mỗi câu có $5$ phương án và được $3$, $4$ hoặc $5$ điểm: $3$ điểm ở một phần ba đầu của đề, $4$ điểm ở một phần ba giữa và $5$ điểm ở một phần ba cuối. Ở Hoa Kỳ, học sinh lớp 3–4 làm $24$ câu, điểm tối đa là $96$ và trả lời sai không bị trừ điểm. Ở Đức, trả lời sai bị trừ một phần tư số điểm của câu đó, và mỗi bạn được cho sẵn $24$ điểm lúc bắt đầu để tổng điểm không bao giờ âm. Trên Lemonmath, mỗi câu đúng được một điểm và mỗi câu có $4$ phương án. Muốn quy ra điểm kiểu Kangaroo, em tính $3\times(\text{số câu đúng Phần A})+4\times(\text{số câu đúng Phần B})+5\times(\text{số câu đúng Phần C})$.
 
@@ -251,7 +251,7 @@ Một hình lập phương nhỏ có đúng một mặt đỏ khi nó nằm chí
 
 ## Sau khi làm đề
 
-Bảng dưới cho biết mỗi câu luyện điều gì, để em biết loại câu đố nào cần chơi thêm.
+Bảng dưới cho biết mỗi câu giúp em luyện điều gì, để em biết loại câu đố nào nên chơi thêm trong những ngày tới.
 
 | Câu | Luyện điều gì |
 |---|---|
@@ -264,4 +264,4 @@ Bảng dưới cho biết mỗi câu luyện điều gì, để em biết loại
 | 14, 22 | bài toán hiệu số và bài toán thay thế |
 | 17, 21, 23 | liệt kê, đếm và phép chia có dư |
 
-Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ở nhà ra sao, em và bố mẹ đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Vài tuần sau, em làm lại đề này mà không xem lời giải. Câu nào lần sau em làm đúng, ý tưởng đó đã thật sự là của em.
+Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ở nhà ra sao, em và bố mẹ cùng đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Vài tuần sau, em hãy làm lại đề này mà không xem lời giải. Câu nào lần sau em tự làm đúng, ý tưởng ấy đã thật sự trở thành của em, như một món quà nhỏ em tự trao cho mình.

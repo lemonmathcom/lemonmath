@@ -11,15 +11,15 @@ minutes: 50
 - Ước lượng tích phân bằng quy tắc hình thang và giải phương trình vi phân cấp một tách biến trong tình huống thực tế.
 :::
 
-Đồng hồ nước cho biết nước chảy nhanh bao nhiêu lít mỗi phút, nhưng hoá đơn lại tính tổng lượng nước đã dùng. Đồng hồ tốc độ trên xe máy cho biết vận tốc, còn công-tơ-mét cho biết quãng đường. Trong cả hai trường hợp, ta biết một tốc độ và muốn tìm một tổng, và tích phân là bước biến cái này thành cái kia. Vì thế tích phân trong A-level Pure Mathematics không bao giờ chỉ là các công thức: nó đo diện tích, quãng đường, lượng nước, và cả cách một cốc trà nguội đi.
+Chiếc đồng hồ nước ở góc nhà cho biết nước chảy nhanh bao nhiêu lít mỗi phút, nhưng hoá đơn cuối tháng lại tính tổng lượng nước đã dùng. Đồng hồ tốc độ trên xe máy cho biết vận tốc, còn công-tơ-mét lặng lẽ ghi lại quãng đường. Trong cả hai câu chuyện ấy, ta biết một tốc độ và muốn tìm một tổng, và tích phân chính là bước nối cái này với cái kia. Vì thế, tích phân trong A-level Pure Mathematics không bao giờ chỉ là những dòng công thức khô khan: nó đo diện tích, quãng đường, lượng nước, và cả cách một cốc trà nguội đi.
 
-Tích phân có mặt ở mọi bài thi có phần Pure Mathematics. Ở Anh, Edexcel 9MA0 có hai bài Pure (Paper 1 và Paper 2, mỗi bài 2 giờ, 100 điểm), còn AQA 7357 và OCR A H240 mỗi kì thi có ba bài 2 giờ, 100 điểm, bài nào cũng có câu Pure. Với Cambridge 9709, nguyên hàm cơ bản và diện tích nằm ở Paper 1, còn đổi biến, từng phần, phân thức đơn giản và phương trình vi phân nằm ở Paper 3. Paper 1 của Cambridge còn có thể tích khối tròn xoay quanh một trục, phần này bài học không đề cập.
+Tích phân có mặt ở mọi bài thi có phần Pure Mathematics. Ở Anh, Edexcel 9MA0 có hai bài Pure (Paper 1 và Paper 2, mỗi bài 2 giờ, 100 điểm), còn AQA 7357 và OCR A H240 mỗi kì thi có ba bài 2 giờ, 100 điểm, bài nào cũng có câu Pure. Với Cambridge 9709, nguyên hàm cơ bản và diện tích nằm ở Paper 1, còn đổi biến, từng phần, phân thức đơn giản và phương trình vi phân nằm ở Paper 3. Paper 1 của Cambridge còn có thể tích khối tròn xoay quanh một trục, nhưng phần này bài học chưa đề cập đến.
 
 Đối chiếu ngày 21/12/2026 với [chương trình Pearson Edexcel 9MA0](https://qualifications.pearson.com/content/dam/pdf/A%20Level/Mathematics/2017/specification-and-sample-assesment/a-level-l3-mathematics-specification-issue4.pdf), [tổng quan AQA 7357](https://www.aqa.org.uk/subjects/mathematics/as-and-a-level/mathematics-7357/specification/specification-at-a-glance), [nội dung phương pháp số của AQA 7357](https://www.aqa.org.uk/subjects/mathematics/a-level/mathematics-7357/specification/subject-content/i-numerical-methods), [tổng quan OCR H240](https://ocr-live-prd95.cambridgeassessment.org.uk/qualifications/as-and-a-level/mathematics-a-h230-h240-from-2017/specification-at-a-glance) và [chương trình Cambridge 9709 năm 2026–2027](https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf).
 
 ## Nguyên hàm và tích phân
 
-Tích phân là phép toán ngược của đạo hàm. Nếu $F'(x)=f(x)$ thì $\displaystyle\int f(x)\,dx=F(x)+c$, trong đó $c$ là hằng số: nhiều hàm số có cùng một đạo hàm, và chúng chỉ khác nhau một hằng số.
+Nói một cách giản dị, tích phân là phép toán ngược của đạo hàm. Nếu $F'(x)=f(x)$ thì $\displaystyle\int f(x)\,dx=F(x)+c$, trong đó $c$ là hằng số: nhiều hàm số có cùng một đạo hàm, và chúng chỉ khác nhau một hằng số.
 
 :::theorem Các nguyên hàm cơ bản
 $\displaystyle\int x^n\,dx=\frac{x^{n+1}}{n+1}+c$ $(n\neq-1)$, $\displaystyle\int\frac1x\,dx=\ln|x|+c$, $\displaystyle\int e^{kx}\,dx=\frac1ke^{kx}+c$,
@@ -29,7 +29,7 @@ $\displaystyle\int\sin kx\,dx=-\frac1k\cos kx+c$, $\displaystyle\int\cos kx\,dx=
 Tích phân: $\displaystyle\int_a^b f(x)\,dx=\Big[F(x)\Big]_a^b=F(b)-F(a)$.
 :::
 
-Vì sao $\dfrac1x$ cần một công thức riêng? Công thức luỹ thừa sẽ phải chia cho $n+1=0$. Hàm lôgarit lấp đúng chỗ trống đó, vì $\dfrac{d}{dx}(\ln x)=\dfrac1x$.
+Vì sao $\dfrac1x$ lại cần một công thức riêng? Bởi nếu dùng công thức luỹ thừa, ta sẽ phải chia cho $n+1=0$. Thật may, hàm lôgarit lấp vừa khít chỗ trống đó, vì $\dfrac{d}{dx}(\ln x)=\dfrac1x$.
 
 :::example Một nguyên hàm và một tích phân
 a) Tìm $\displaystyle\int\left(6x^2+\frac4x-e^{-x}\right)dx$. [3 marks]
@@ -48,7 +48,7 @@ Vậy kết quả là $2x^3+4\ln|x|+e^{-x}+c$ và $\dfrac{25}{2}$.
 
 ## Diện tích dưới đường cong và giữa hai đường cong
 
-Tích phân $\displaystyle\int_a^b f(x)\,dx$ cho diện tích phần giữa đường cong và trục hoành khi đường cong nằm phía trên trục. Ở phía dưới trục, tích phân mang dấu âm. Giữa hai đường cong, ta lấy tích phân của (đường trên $-$ đường dưới) giữa hoành độ các giao điểm.
+Tích phân $\displaystyle\int_a^b f(x)\,dx$ cho diện tích phần giữa đường cong và trục hoành khi đường cong nằm phía trên trục. Còn ở phía dưới trục, tích phân lại mang dấu âm. Khi tìm diện tích giữa hai đường cong, ta lấy tích phân của (đường trên $-$ đường dưới) giữa hoành độ các giao điểm.
 
 :::example Diện tích giữa đường cong và đường thẳng
 Đường thẳng $y=x+2$ cắt đường cong $y=x^2-4x+6$ tại hai điểm $A$ và $B$. Tính diện tích hình phẳng giới hạn bởi đường thẳng và đường cong. [6 marks]
@@ -76,7 +76,7 @@ point: (1, 3) "A" left
 point: (4, 6) "B" above-left
 :::
 
-Ví dụ tiếp theo cho thấy vì sao cần phác hình: một tích phân có thể bằng $0$ dù hình phẳng rõ ràng có diện tích.
+Ví dụ tiếp theo cho thấy vì sao một hình phác nhỏ lại quý đến vậy: một tích phân có thể bằng $0$ dù hình phẳng rõ ràng có diện tích.
 
 :::example Hình phẳng nằm dưới trục hoành
 Tính tổng diện tích hình phẳng giới hạn bởi đường cong $y=x^2-4x+3$, trục hoành và hai đường thẳng $x=0$, $x=3$. [5 marks]
@@ -93,9 +93,9 @@ Vậy tổng diện tích là $\dfrac43+\dfrac43=\dfrac83$ đơn vị diện tí
 
 ## Phương pháp đổi biến và phương pháp từng phần
 
-Đổi biến là quy tắc hàm hợp chạy ngược. Ta đổi biến để biểu thức dưới dấu tích phân đơn giản hơn; với tích phân có cận, hãy đổi cận luôn để không phải quay về biến $x$.
+Đổi biến thực chất là quy tắc hàm hợp chạy ngược. Ta đổi biến để biểu thức dưới dấu tích phân trở nên đơn giản hơn; với tích phân có cận, hãy đổi cận luôn để khỏi phải quay về biến $x$.
 
-Tích phân từng phần là quy tắc đạo hàm của tích chạy ngược:
+Tương tự, tích phân từng phần là quy tắc đạo hàm của tích chạy ngược:
 
 :::theorem Tích phân từng phần
 $$\int u\frac{dv}{dx}\,dx=uv-\int v\frac{du}{dx}\,dx.$$
@@ -138,7 +138,7 @@ Edexcel yêu cầu những trường hợp đơn giản của đổi biến và 
 
 ## Phân thức đơn giản, quy tắc hình thang và phương trình vi phân
 
-Một phân thức như $\dfrac{5x+1}{(x-1)(x+2)}$ khó lấy nguyên hàm trực tiếp. Tách thành **các phân thức đơn giản**, nó trở thành tổng của những số hạng dạng $\dfrac{A}{x-1}$, và mỗi số hạng có nguyên hàm là một lôgarit.
+Một phân thức như $\dfrac{5x+1}{(x-1)(x+2)}$ khá khó lấy nguyên hàm trực tiếp. Nhưng khi được tách thành **các phân thức đơn giản**, nó trở thành tổng của những số hạng dạng $\dfrac{A}{x-1}$, và mỗi số hạng có nguyên hàm là một lôgarit.
 
 :::example Tích phân nhờ tách phân thức
 a) Tách $\dfrac{5x+1}{(x-1)(x+2)}$ thành tổng các phân thức đơn giản. [3 marks]
@@ -159,9 +159,9 @@ $$2\ln3+3\ln\frac64=\ln9+\ln\frac{27}{8}=\ln\frac{243}{8}.$$
 Vậy tích phân bằng $\ln\dfrac{243}{8}$.
 :::
 
-Có những tích phân không có công thức nào cả: $e^{x^2}$ không có nguyên hàm biểu diễn qua các hàm sơ cấp. **Quy tắc hình thang** ước lượng diện tích bằng $n$ dải có cùng bề rộng $h$:
+Có những tích phân mà dù cố gắng đến đâu ta cũng không tìm được công thức: $e^{x^2}$ không có nguyên hàm biểu diễn qua các hàm sơ cấp. **Quy tắc hình thang** ước lượng diện tích bằng $n$ dải có cùng bề rộng $h$:
 $$\int_a^b y\,dx\approx\frac h2\Big[y_0+2\left(y_1+y_2+\dots+y_{n-1}\right)+y_n\Big].$$
-Nếu đường cong lồi (cong lên), mỗi hình thang nằm phía trên đường cong và quy tắc cho ước lượng thừa; nếu đường cong lõm, quy tắc cho ước lượng thiếu.
+Nếu đường cong lồi (cong lên), mỗi hình thang nằm phía trên đường cong và quy tắc cho ước lượng thừa; ngược lại, nếu đường cong lõm, quy tắc cho ước lượng thiếu.
 
 :::example Quy tắc hình thang
 Dùng quy tắc hình thang với $4$ dải để ước lượng $\displaystyle\int_0^1 e^{x^2}\,dx$, làm tròn kết quả đến $3$ chữ số thập phân. Cho biết ước lượng này thừa hay thiếu, có giải thích. [5 marks]
@@ -180,7 +180,7 @@ $$\int_0^1 e^{x^2}\,dx\approx\frac{0{,}25}{2}\Big[1+2{,}7183+2(1{,}0645+1{,}2840
 Vậy ước lượng là $1,491$ và đây là ước lượng thừa.
 :::
 
-**Phương trình vi phân** liên hệ một đại lượng với tốc độ biến thiên của nó. Khi tách được biến, $\dfrac{dy}{dx}=f(x)g(y)$, ta viết lại thành $\displaystyle\int\frac{1}{g(y)}\,dy=\int f(x)\,dx$, lấy nguyên hàm hai vế với một hằng số, rồi dùng điều kiện cho trước để tìm hằng số đó.
+**Phương trình vi phân** kể câu chuyện về mối liên hệ giữa một đại lượng và tốc độ biến thiên của chính nó. Khi tách được biến, $\dfrac{dy}{dx}=f(x)g(y)$, ta viết lại thành $\displaystyle\int\frac{1}{g(y)}\,dy=\int f(x)\,dx$, lấy nguyên hàm hai vế với một hằng số, rồi dùng điều kiện cho trước để tìm hằng số đó.
 
 :::example Cốc trà nguội dần
 Một cốc trà được pha ở $90^\circ$C trong căn phòng $20^\circ$C. Nhiệt độ $\theta$ ($^\circ$C) của trà sau $t$ phút thoả mãn $\dfrac{d\theta}{dt}=-k(\theta-20)$, trong đó $k$ là hằng số dương. Sau $5$ phút, nhiệt độ là $70^\circ$C.
@@ -199,7 +199,7 @@ b) Khi $\theta=40$: $20=70e^{-kt}$, nên $e^{-kt}=\dfrac27$ và $t=\dfrac{1}{k}\
 
 Vậy $k\approx0,0673$, và trà nguội đến $40^\circ$C sau khoảng $18,6$ phút.
 
-**Nhìn lại.** Mô hình cho thấy trà không bao giờ hạ hẳn xuống $20^\circ$C, vì $70e^{-kt}>0$ với mọi $t$. Điều đó khớp với thực tế: trà càng gần nhiệt độ phòng thì nguội càng chậm.
+**Nhìn lại.** Mô hình cho thấy trà không bao giờ hạ hẳn xuống $20^\circ$C, vì $70e^{-kt}>0$ với mọi $t$. Điều đó khớp với những gì ta vẫn thấy hằng ngày: trà càng gần nhiệt độ phòng thì nguội càng chậm.
 :::
 
 :::note Chỗ các chương trình khác nhau
@@ -213,11 +213,11 @@ Edexcel và AQA có quy tắc hình thang trong A-level Mathematics. Với Cambr
 - **Chọn sai $u$ khi tính từng phần.** Với $x\ln x$, hãy chọn $u=\ln x$, vì $\ln x$ khó lấy nguyên hàm nhưng dễ lấy đạo hàm.
 - **Đếm sai số dải hoặc số tung độ.** $4$ dải cần $5$ tung độ, và chỉ các tung độ ở giữa được nhân đôi.
 - **Thiếu hằng số** trong phương trình vi phân. Thêm hằng số ngay khi lấy nguyên hàm, rồi tìm nó từ điều kiện.
-Mỗi lỗi ở đây chỉ là một sơ suất nhỏ làm mất điểm, không phải lỗ hổng kiến thức. Một hình phác và một dòng cuối viết chậm rãi sẽ bắt được phần lớn chúng.
+Mỗi lỗi ở đây chỉ là một sơ suất nhỏ làm mất điểm, chứ không phải một lỗ hổng kiến thức, nên bạn cứ yên tâm. Một hình phác nhanh và một dòng cuối viết chậm rãi sẽ bắt được phần lớn chúng.
 :::
 
 :::tip Kiểm tra bằng máy tính
-Máy tính khoa học tính được tích phân bằng phương pháp số. Sau khi tìm ra một đáp số chính xác như $\dfrac{e^2+1}{4}$, hãy so giá trị thập phân của nó ($2,097$) với kết quả của máy. Giám khảo cần lời giải chính xác, nên máy tính là để kiểm tra, không phải phương pháp.
+Máy tính khoa học tính được tích phân bằng phương pháp số. Sau khi tìm ra một đáp số chính xác như $\dfrac{e^2+1}{4}$, hãy so giá trị thập phân của nó ($2,097$) với kết quả của máy. Giám khảo cần một lời giải chính xác, nên hãy coi máy tính là người bạn giúp kiểm tra, chứ không phải phương pháp.
 :::
 
 :::terms
