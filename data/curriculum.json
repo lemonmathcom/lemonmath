@@ -4384,8 +4384,8 @@
         "en": "Check your syllabus code and exam year before planning your revision."
       },
       "summary": {
-        "vi": "Tự đánh giá, rồi ôn theo chuyên đề: hàm bậc hai và hàm số, phân bố nhị thức và chuẩn, chuyển động và định luật Newton.",
-        "en": "A self-check, then topic lessons: quadratics and functions, binomial and normal distributions, motion and Newton's laws."
+        "vi": "Tự đánh giá, 8 bài Pure Mathematics, thống kê, cơ học và một đề luyện Pure có hướng dẫn chấm.",
+        "en": "A self-check, eight Pure Mathematics lessons, statistics, mechanics and a Pure practice paper with a mark scheme."
       },
       "chapters": [
         {
@@ -4412,14 +4412,56 @@
           "vi": "Pure Mathematics",
           "en": "Pure Mathematics",
           "summary": {
-            "vi": "Đại số, hàm số và các kĩ thuật làm nền cho cả chương trình.",
-            "en": "Algebra, functions and the techniques that support the whole course."
+            "vi": "Đại số, hàm số, lượng giác, mũ và lôgarit, dãy số, đạo hàm, tích phân, vectơ và phương pháp số.",
+            "en": "Algebra, functions, trigonometry, exponentials and logarithms, sequences, differentiation, integration, vectors and numerical methods."
           },
           "lessons": [
             {
               "id": "alevel-pure-quadratics-functions",
               "vi": "Toán thuần túy: hàm bậc hai và hàm số",
               "en": "Pure Mathematics: quadratics and functions",
+              "minutes": 45
+            },
+            {
+              "id": "alevel-pure-proof-algebra",
+              "vi": "Toán thuần túy: chứng minh, căn thức, luỹ thừa và đa thức",
+              "en": "Pure Mathematics: proof, surds, indices and polynomials",
+              "minutes": 45
+            },
+            {
+              "id": "alevel-pure-exp-log",
+              "vi": "Toán thuần túy: hàm mũ và lôgarit",
+              "en": "Pure Mathematics: exponentials and logarithms",
+              "minutes": 45
+            },
+            {
+              "id": "alevel-pure-trigonometry",
+              "vi": "Toán thuần túy: lượng giác, radian và đẳng thức",
+              "en": "Pure Mathematics: trigonometry, radians and identities",
+              "minutes": 50
+            },
+            {
+              "id": "alevel-pure-sequences-binomial",
+              "vi": "Toán thuần túy: dãy số, chuỗi và khai triển nhị thức",
+              "en": "Pure Mathematics: sequences, series and the binomial expansion",
+              "minutes": 45
+            },
+            {
+              "id": "alevel-pure-differentiation",
+              "vi": "Toán thuần túy: đạo hàm",
+              "en": "Pure Mathematics: differentiation",
+              "minutes": 50
+            },
+            {
+              "id": "alevel-pure-integration",
+              "vi": "Toán thuần túy: tích phân",
+              "en": "Pure Mathematics: integration",
+              "minutes": 50
+            },
+            {
+              "id": "alevel-pure-vectors-numerical",
+              "vi": "Toán thuần túy: vectơ và phương pháp số",
+              "en": "Pure Mathematics: vectors and numerical methods",
               "minutes": 45
             }
           ]
@@ -4457,6 +4499,24 @@
               "vi": "Cơ học: chuyển động có gia tốc không đổi và các định luật Newton",
               "en": "Mechanics: constant acceleration and Newton's laws",
               "minutes": 50
+            }
+          ]
+        },
+        {
+          "id": "alevel-practice",
+          "icon": "star",
+          "vi": "Đề luyện",
+          "en": "Practice paper",
+          "summary": {
+            "vi": "Một đề Pure Mathematics đủ thời gian, có hướng dẫn chấm.",
+            "en": "A full Pure Mathematics paper with a mark scheme."
+          },
+          "lessons": [
+            {
+              "id": "alevel-practice-paper-pure",
+              "vi": "Đề luyện A-level Pure Mathematics",
+              "en": "A-level Pure Mathematics practice paper",
+              "minutes": 120
             }
           ]
         }
@@ -4624,6 +4684,18 @@
               "vi": "Đề luyện SAT Math số 2",
               "en": "SAT Math practice test 2",
               "minutes": 70
+            },
+            {
+              "id": "sat-practice-test-3",
+              "vi": "Đề luyện SAT Math số 3",
+              "en": "SAT Math practice test 3",
+              "minutes": 70
+            },
+            {
+              "id": "sat-practice-test-4",
+              "vi": "Đề luyện SAT Math số 4",
+              "en": "SAT Math practice test 4",
+              "minutes": 70
             }
           ]
         }
@@ -4719,6 +4791,12 @@
               "id": "act-practice-test-1",
               "vi": "Đề luyện ACT Math số 1",
               "en": "ACT Math practice test 1",
+              "minutes": 50
+            },
+            {
+              "id": "act-practice-test-2",
+              "vi": "Đề luyện ACT Math số 2",
+              "en": "ACT Math practice test 2",
               "minutes": 50
             }
           ]
@@ -5423,6 +5501,119 @@
       "status": "full"
     },
     {
+      "id": "gcse",
+      "group": "intl",
+      "icon": "percent",
+      "vi": "GCSE Maths (Anh)",
+      "en": "GCSE Maths (England)",
+      "facts": {
+        "vi": "AQA, Edexcel, OCR: 3 bài thi 1 giờ 30 phút, bài 1 không dùng máy tính; hai mức Foundation và Higher, điểm 9–1.",
+        "en": "AQA, Edexcel, OCR: three 1 hour 30 minute papers, Paper 1 without a calculator; Foundation and Higher tiers, grades 9–1."
+      },
+      "summary": {
+        "vi": "Hướng dẫn kì thi, 7 bài ôn theo chủ đề cho mức Higher và 2 đề luyện có lời giải.",
+        "en": "An exam guide, seven topic lessons for the Higher tier and two practice papers with worked solutions."
+      },
+      "chapters": [
+        {
+          "id": "gcse-start",
+          "icon": "star",
+          "vi": "Bắt đầu với GCSE Maths",
+          "en": "Getting started with GCSE Maths",
+          "summary": {
+            "vi": "Các bài thi, hai mức thi và kế hoạch ôn.",
+            "en": "The papers, the tiers and a revision plan."
+          },
+          "lessons": [
+            {
+              "id": "gcse-overview",
+              "vi": "GCSE Maths gồm những gì và cách ôn",
+              "en": "What GCSE Maths tests and how to revise",
+              "minutes": 25
+            }
+          ]
+        },
+        {
+          "id": "gcse-topics",
+          "icon": "function",
+          "vi": "Ôn theo chủ đề",
+          "en": "GCSE topics",
+          "summary": {
+            "vi": "Sáu mảng nội dung, viết theo kiểu đề thi.",
+            "en": "The six content areas, in exam style."
+          },
+          "lessons": [
+            {
+              "id": "gcse-number",
+              "vi": "Số: phân số, luỹ thừa, căn thức và dạng chuẩn",
+              "en": "Number: fractions, powers, surds and standard form",
+              "minutes": 45
+            },
+            {
+              "id": "gcse-algebra",
+              "vi": "Đại số: biểu thức, phương trình và đồ thị",
+              "en": "Algebra: expressions, equations and graphs",
+              "minutes": 50
+            },
+            {
+              "id": "gcse-ratio-proportion",
+              "vi": "Tỉ số, tỉ lệ và tốc độ thay đổi",
+              "en": "Ratio, proportion and rates of change",
+              "minutes": 45
+            },
+            {
+              "id": "gcse-geometry-measures",
+              "vi": "Hình học và đo lường",
+              "en": "Geometry and measures",
+              "minutes": 50
+            },
+            {
+              "id": "gcse-probability",
+              "vi": "Xác suất: sơ đồ cây và biểu đồ Venn",
+              "en": "Probability: tree diagrams and Venn diagrams",
+              "minutes": 40
+            },
+            {
+              "id": "gcse-statistics",
+              "vi": "Thống kê: số trung bình, biểu đồ và histogram",
+              "en": "Statistics: averages, charts and histograms",
+              "minutes": 40
+            },
+            {
+              "id": "gcse-higher-algebra",
+              "vi": "Mức Higher: hàm số, phép lặp và chứng minh đại số",
+              "en": "Higher tier: functions, iteration and algebraic proof",
+              "minutes": 50
+            }
+          ]
+        },
+        {
+          "id": "gcse-practice",
+          "icon": "star",
+          "vi": "Đề luyện",
+          "en": "Practice papers",
+          "summary": {
+            "vi": "Hai đề mức Higher có hướng dẫn chấm.",
+            "en": "Two Higher-tier papers with mark schemes."
+          },
+          "lessons": [
+            {
+              "id": "gcse-practice-paper-1",
+              "vi": "Đề luyện GCSE số 1 (không máy tính, Higher)",
+              "en": "GCSE Maths practice paper 1 (non-calculator, Higher)",
+              "minutes": 90
+            },
+            {
+              "id": "gcse-practice-paper-2",
+              "vi": "Đề luyện GCSE số 2 (có máy tính, Higher)",
+              "en": "GCSE Maths practice paper 2 (calculator, Higher)",
+              "minutes": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "igcse",
       "group": "intl",
       "icon": "ruler",
@@ -5541,6 +5732,83 @@
         }
       ],
       "status": "full"
+    },
+    {
+      "id": "kangaroo",
+      "group": "intl",
+      "icon": "sigma",
+      "vi": "Thi Toán kiểu Kangaroo (lớp 1–10)",
+      "en": "Kangaroo-style maths competition (grades 1–10)",
+      "facts": {
+        "vi": "Trắc nghiệm 24–30 câu, không máy tính, câu khó dần; đề do Lemonmath soạn theo kiểu cuộc thi Kangaroo.",
+        "en": "24–30 multiple-choice questions, no calculator, getting harder; papers written by Lemonmath in the Kangaroo style."
+      },
+      "summary": {
+        "vi": "Hướng dẫn cách thi và chuẩn bị, rồi 5 đề luyện cho lớp 1–2, 3–4, 5–6, 7–8 và 9–10.",
+        "en": "How the competition works and how to prepare, then five practice papers for grades 1–2, 3–4, 5–6, 7–8 and 9–10."
+      },
+      "chapters": [
+        {
+          "id": "kangaroo-start",
+          "icon": "star",
+          "vi": "Bắt đầu",
+          "en": "Getting started",
+          "summary": {
+            "vi": "Cách thi và cách chuẩn bị.",
+            "en": "How the competition works and how to prepare."
+          },
+          "lessons": [
+            {
+              "id": "kangaroo-overview",
+              "vi": "Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị",
+              "en": "Kangaroo-style competitions: how they work and how to prepare",
+              "minutes": 20
+            }
+          ]
+        },
+        {
+          "id": "kangaroo-papers",
+          "icon": "star",
+          "vi": "Đề luyện",
+          "en": "Practice papers",
+          "summary": {
+            "vi": "Mỗi mức một đề, có lời giải từng câu.",
+            "en": "One paper for each level, with a solution to every question."
+          },
+          "lessons": [
+            {
+              "id": "kangaroo-paper-grades-1-2",
+              "vi": "Đề luyện kiểu Kangaroo lớp 1–2",
+              "en": "Kangaroo-style paper for grades 1–2",
+              "minutes": 60
+            },
+            {
+              "id": "kangaroo-paper-grades-3-4",
+              "vi": "Đề luyện kiểu Kangaroo lớp 3–4",
+              "en": "Kangaroo-style paper for grades 3–4",
+              "minutes": 60
+            },
+            {
+              "id": "kangaroo-paper-grades-5-6",
+              "vi": "Đề luyện kiểu Kangaroo lớp 5–6",
+              "en": "Kangaroo-style paper for grades 5–6",
+              "minutes": 75
+            },
+            {
+              "id": "kangaroo-paper-grades-7-8",
+              "vi": "Đề luyện kiểu Kangaroo lớp 7–8",
+              "en": "Kangaroo-style paper for grades 7–8",
+              "minutes": 75
+            },
+            {
+              "id": "kangaroo-paper-grades-9-10",
+              "vi": "Đề luyện kiểu Kangaroo lớp 9–10",
+              "en": "Kangaroo-style paper for grades 9–10",
+              "minutes": 75
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "olympiad",

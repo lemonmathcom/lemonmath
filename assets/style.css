@@ -2453,3 +2453,6 @@ body:has(.print-lesson) .foot-print { display: none; }
   .home-new { margin-top: 14px; }
   .hn-list a { white-space: nowrap; }
 }
+/* grade pages: "Ages 11–12 · about US Grade 6 …" (tools/world.js, 21/12/2026) */
+.world-line { margin: .25rem 0 0; font-size: .92rem; color: var(--muted); }
+.world-line a { white-space: nowrap; }
