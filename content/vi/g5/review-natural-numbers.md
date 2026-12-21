@@ -11,20 +11,20 @@ minutes: 25
 - Dùng các dấu hiệu chia hết cho $2$, $3$, $5$, $9$ và giải bài toán có lời văn nhiều bước.
 :::
 
-Giả sử một thành phố có $1\,250\,400$ người dân, còn một thành phố khác có $1\,205\,900$ người dân. Trong bản tin, người ta muốn viết số dân của thành phố thứ nhất theo cách gọn hơn.
+Một thành phố có $1\,250\,400$ người, còn thành phố kia có $1\,205\,900$ người. Khi đưa tin, em muốn viết gọn số dân của thành phố thứ nhất để người đọc dễ nhớ.
 
-Em đọc số $1\,250\,400$ như thế nào? Thành phố nào đông dân hơn? Khi làm tròn đến hàng trăm nghìn thì số dân của thành phố thứ nhất là bao nhiêu? Bài này giúp em ôn lại các kiến thức quan trọng về số tự nhiên để trả lời những câu hỏi như vậy.
+Em hãy đọc thành tiếng số $1\,250\,400$. Trong hai thành phố, nơi nào đông dân hơn? Nếu làm tròn đến hàng trăm nghìn, em sẽ viết số dân của thành phố thứ nhất thế nào? Ta cùng ôn lại cách đọc, so sánh và làm tròn số tự nhiên nhé.
 
 ## Cùng khám phá
 
-Mỗi chữ số của một số có giá trị tuỳ theo hàng nó đứng. Ba hàng liên tiếp hợp thành một **lớp**. Em xếp số $1\,250\,400$ vào bảng hàng và lớp:
+Giá trị của mỗi chữ số phụ thuộc vào hàng của nó. Từ phải sang trái, cứ ba hàng liên tiếp tạo thành một **lớp**. Em thử xếp số $1\,250\,400$ vào bảng sau.
 
 | Lớp triệu | | | Lớp nghìn | | | Lớp đơn vị | | |
 |---|---|---|---|---|---|---|---|---|
 | trăm triệu | chục triệu | triệu | trăm nghìn | chục nghìn | nghìn | trăm | chục | đơn vị |
 | | | 1 | 2 | 5 | 0 | 4 | 0 | 0 |
 
-Em đọc từ trái sang phải, đọc lần lượt từng lớp: **một triệu hai trăm năm mươi nghìn bốn trăm**. Chữ số $5$ đứng ở hàng chục nghìn nên có giá trị $50\,000$.
+Đọc từng lớp từ trái sang phải, em được **một triệu hai trăm năm mươi nghìn bốn trăm**. Em có thấy chữ số $5$ ở hàng chục nghìn không? Vì đứng ở hàng này nên nó có giá trị $50\,000$.
 
 :::theorem Những quy tắc cần nhớ
 - **So sánh:** số nào có nhiều chữ số hơn thì lớn hơn. Hai số có cùng số chữ số thì so sánh từng cặp chữ số cùng hàng, từ trái sang phải, đến khi gặp cặp chữ số khác nhau.
@@ -148,11 +148,11 @@ Số hộp xếp được là $1\,820:20=91$ (hộp).
 
 ## Tóm tắt
 
-- Số tự nhiên được đọc theo từng lớp; giá trị của chữ số phụ thuộc vào hàng.
-- So sánh số tự nhiên: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so từng hàng từ trái sang phải.
-- Làm tròn đến một hàng: nhìn chữ số bên phải, bé hơn $5$ thì giữ, từ $5$ trở lên thì tăng thêm $1$.
-- Thứ tự phép tính: ngoặc, nhân và chia, rồi cộng và trừ.
-- Chia hết cho $2$ và $5$ nhìn chữ số tận cùng; chia hết cho $3$ và $9$ nhìn tổng các chữ số.
+- Em đọc số tự nhiên theo từng lớp. Muốn biết giá trị của một chữ số, em xem nó đứng ở hàng nào.
+- Số có nhiều chữ số hơn thì lớn hơn. Nếu hai số có cùng số chữ số, em so sánh từ trái sang phải đến khi gặp hai chữ số khác nhau.
+- Khi làm tròn, em nhìn chữ số ngay bên phải hàng cần làm tròn. Nếu chữ số đó bé hơn $5$, em giữ nguyên chữ số ở hàng cần làm tròn. Nếu từ $5$ trở lên, em tăng thêm $1$. Thay các chữ số phía sau bằng chữ số không.
+- Em tính trong ngoặc trước, rồi nhân và chia, sau cùng là cộng và trừ. Các phép tính cùng mức ưu tiên được thực hiện từ trái sang phải.
+- Để xét một số có chia hết cho $2$ hay $5$ không, em nhìn chữ số cuối. Với $3$ hay $9$, em tính tổng các chữ số.
 
 ## Luyện tập
 
@@ -166,7 +166,7 @@ Viết số: tám triệu bốn trăm linh năm nghìn hai trăm ba mươi.
 
 **Gợi ý các bước:**
 1. Viết số triệu, số nghìn và số đơn vị.
-2. Chú ý chữ số $0$ cho hàng không có.
+2. Hàng nào còn trống và cần điền chữ số $0$?
 
 ::solution
 Bài giải
@@ -190,7 +190,7 @@ Nêu giá trị của chữ số $7$ trong số $3\,571\,092$.
 
 **Gợi ý các bước:**
 1. Chữ số $7$ đứng ở hàng nào?
-2. Viết giá trị của nó.
+2. Ở hàng đó, chữ số này có giá trị bao nhiêu?
 
 ::solution
 Bài giải
@@ -212,7 +212,7 @@ Vậy giá trị của chữ số $7$ trong số $3\,571\,092$ là $70\,000$.
 **Kiến thức:** hai số cùng số chữ số thì so sánh từ trái sang phải.
 
 **Gợi ý các bước:**
-1. So sánh hàng triệu, hàng trăm nghìn.
+1. Nếu hai chữ số hàng triệu bằng nhau, em so sánh hàng nào tiếp theo?
 2. Dừng ở cặp chữ số khác nhau đầu tiên.
 
 ::solution
@@ -240,7 +240,7 @@ Sắp xếp các số $45\,720$; $45\,270$; $54\,027$; $5\,472$ theo thứ tự 
 **Kiến thức:** số nào ít chữ số hơn thì bé hơn; cùng số chữ số thì so từng hàng.
 
 **Gợi ý các bước:**
-1. Tìm số có ít chữ số nhất.
+1. Số nào có ít chữ số nhất?
 2. So sánh các số còn lại, từ trái sang phải.
 
 ::solution
@@ -266,7 +266,7 @@ Làm tròn số $6\,481\,300$ đến hàng nghìn và đến hàng trăm nghìn.
 **Kiến thức:** nhìn chữ số ngay bên phải hàng cần làm tròn.
 
 **Gợi ý các bước:**
-1. Hàng nghìn: nhìn chữ số hàng trăm.
+1. Khi làm tròn đến hàng nghìn, em thấy chữ số nào ở hàng trăm?
 2. Hàng trăm nghìn: nhìn chữ số hàng chục nghìn.
 
 ::solution
@@ -313,7 +313,7 @@ Một nhà xuất bản in $24\,500$ cuốn sách vào tháng Một và $31\,750
 **Kiến thức:** cả hai tháng nghĩa là phép cộng; làm tròn nhìn chữ số hàng trăm.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Muốn biết cả hai tháng in được bao nhiêu cuốn sách, em dùng phép tính gì?
 2. Cộng hai số rồi làm tròn đến hàng nghìn.
 
 ::solution
@@ -336,7 +336,7 @@ Mẹ có $100\,000$ đồng và mua $3$ hộp sữa, mỗi hộp giá $24\,500$ 
 **Kiến thức:** nhân số hộp với giá một hộp, rồi trừ.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Trước khi tính số tiền còn lại, em cần biết mẹ đã trả bao nhiêu tiền cho sữa.
 2. Tính số tiền mua sữa, rồi trừ khỏi $100\,000$.
 
 ::solution
@@ -360,7 +360,7 @@ Em hãy nhớ lại bài tính chất của phép nhân. Tính bằng cách thu�
 **Kiến thức:** $25\times4=100$; tính chất giao hoán và kết hợp.
 
 **Gợi ý các bước:**
-1. Nhóm $25$ với $4$.
+1. Nếu nhân $25$ với $4$ trước, em được số tròn trăm nào?
 2. Nhân kết quả với $37$.
 
 ::solution
@@ -382,7 +382,7 @@ Tìm chữ số $a$ để số $\overline{4a5}$ chia hết cho cả $5$ và $9$.
 
 **Gợi ý các bước:**
 1. Viết tổng các chữ số: $4+a+5$.
-2. Tìm $a$ để tổng đó chia hết cho $9$.
+2. Có những chữ số $a$ nào làm cho tổng chia hết cho $9$?
 
 ::solution
 Bài giải

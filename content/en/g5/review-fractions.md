@@ -11,16 +11,16 @@ minutes: 20
 - Solve word problems by comparing fractions.
 :::
 
-In the first group, $3$ cakes are shared equally among $4$ friends. In the second group, $5$ identical cakes are shared equally among $6$ friends.
+The first group shares $3$ cakes equally among $4$ friends. The second group shares $5$ cakes equally among $6$ friends. All the cakes are the same size.
 
-In which group does each friend get more cake? To find out, you need to know what fraction of a cake each friend gets, and then compare two fractions. This lesson reviews what you have learned about fractions so that you can do this.
+In which group do you think each friend gets more cake? To check your guess, write each person’s share as a fraction of a cake. Then compare the two fractions.
 
 ## Let's explore
 
-Share $3$ cakes equally among $4$ friends: each friend gets $3\div4$ of a cake. You can cut each cake into $4$ equal pieces, and each friend takes $1$ piece from each cake, so each friend has $3$ pieces, which is $\dfrac{3}{4}$ of a cake. So:
+In the first group, sharing $3$ cakes among $4$ friends gives each friend $3\div4$ of a cake. Imagine cutting each cake into $4$ equal pieces and giving each friend $1$ piece from every cake. Each friend gets $3$ pieces, or $\dfrac{3}{4}$ of a cake.
 $$3\div4=\dfrac{3}{4}.$$
 
-In the same way, in the second group each friend gets $5\div6=\dfrac{5}{6}$ of a cake.
+Try the same idea with the second group. Each friend gets $5\div6=\dfrac{5}{6}$ of a cake.
 
 ![Two equal-length bars. Three of four parts are shaded on top and five of six below. Three quarters is less than five sixths.](/assets/img/lesson-figures/review-fractions.svg)
 
@@ -136,9 +136,9 @@ Since $9<10$, $\dfrac{3}{4}<\dfrac{5}{6}$.
 ## Summary
 
 - $a\div b=\dfrac{a}{b}$ (with $b$ not $0$); a natural number $n$ can be written as $\dfrac{n}{1}$.
-- Multiplying or dividing the numerator and denominator by the same number other than $0$ gives an equivalent fraction.
-- Simplify to the simplest form; write over a common denominator to compare.
-- Comparing fractions: same denominator, same numerator, different denominators (common denominator), or with $1$.
+- Multiply the numerator and denominator by the same natural number other than $0$ to get an equivalent fraction. You can also divide both by the same non-zero natural number if both divisions are exact.
+- Reduce each fraction to its simplest form. To compare fractions, you can give them a common denominator.
+- Before finding a common denominator, check for matching denominators or numerators. Would comparing each fraction with $1$ help?
 
 ## Practice
 
@@ -151,7 +151,7 @@ Write the quotient of each division as a fraction: $5\div8$ and $9\div4$.
 **What you need:** $a\div b=\dfrac{a}{b}$.
 
 **Steps:**
-1. The dividend is the numerator.
+1. Where does the dividend go in the fraction?
 2. The divisor is the denominator.
 
 ::solution
@@ -193,7 +193,7 @@ Remember the lesson on simplifying fractions. Simplify $\dfrac{36}{60}$ to its s
 **What you need:** divide the numerator and denominator by a common divisor greater than $1$.
 
 **Steps:**
-1. Which number divides both $36$ and $60$?
+1. Which number greater than one divides both $36$ and $60$ exactly?
 2. Divide, then check whether the fraction is in its simplest form.
 
 ::solution
@@ -237,7 +237,7 @@ Write the fractions $\dfrac{3}{10}$ and $\dfrac{4}{15}$ over a common denominato
 **What you need:** find a number divisible by both $10$ and $15$.
 
 **Steps:**
-1. The smaller common denominator is $30$.
+1. Why could you use $30$ as a common denominator?
 2. Change each fraction to denominator $30$.
 
 ::solution
@@ -258,7 +258,7 @@ Compare $\dfrac{7}{12}$ and $\dfrac{5}{8}$.
 **What you need:** write over a common denominator, then compare the numerators.
 
 **Steps:**
-1. The smaller common denominator of $12$ and $8$ is $24$.
+1. Both $12$ and $8$ divide $24$ exactly. Try using that as your common denominator.
 2. Compare the two numerators.
 
 ::solution
@@ -305,7 +305,7 @@ Nam has read $\dfrac{7}{10}$ of a story book and Ha has read $\dfrac{5}{8}$ of a
 **What you need:** the two books are the same, so compare the two fractions.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which fractions of the books do you need to compare?
 2. Write over a common denominator, then compare.
 
 ::solution
@@ -328,7 +328,7 @@ A shop shares $5$ kg of rice equally into $6$ identical bags. How many kilograms
 **What you need:** dividing $5$ by $6$ gives a fraction.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What should you divide the total mass of rice by to find the mass in each bag?
 2. Write the quotient $5\div6$ as a fraction and write the unit.
 
 ::solution

@@ -11,16 +11,16 @@ minutes: 20
 - Giải bài toán có lời văn bằng cách so sánh các phân số.
 :::
 
-Nhóm thứ nhất chia đều $3$ chiếc bánh cho $4$ bạn. Nhóm thứ hai chia đều $5$ chiếc bánh cho $6$ bạn.
+Nhóm thứ nhất chia đều $3$ chiếc bánh cho $4$ bạn, còn nhóm thứ hai chia đều $5$ chiếc bánh cho $6$ bạn. Các chiếc bánh đều to bằng nhau.
 
-Mỗi bạn ở nhóm nào được nhiều bánh hơn? Để trả lời, em cần biết mỗi bạn được bao nhiêu phần chiếc bánh, rồi so sánh hai phân số. Bài này ôn lại những điều em đã học về phân số để làm việc đó.
+Em đoán mỗi bạn ở nhóm nào được nhiều bánh hơn? Muốn kiểm tra, em hãy viết phần bánh một bạn ở mỗi nhóm nhận được dưới dạng phân số. Ta cùng ôn lại cách so sánh hai phân số ấy nhé.
 
 ## Cùng khám phá
 
-Chia $3$ chiếc bánh đều cho $4$ bạn: mỗi bạn được $3:4$ chiếc bánh. Em có thể cắt mỗi chiếc bánh thành $4$ phần bằng nhau, mỗi bạn lấy $1$ phần của mỗi chiếc bánh, nên mỗi bạn có $3$ phần, tức là $\dfrac{3}{4}$ chiếc bánh. Vậy:
+Ở nhóm thứ nhất, chia đều $3$ chiếc bánh cho $4$ bạn nghĩa là mỗi bạn được $3:4$ chiếc bánh. Em thử cắt mỗi chiếc thành $4$ phần bằng nhau, rồi lấy $1$ phần từ mỗi chiếc cho từng bạn. Mỗi bạn nhận được $3$ phần, tức là $\dfrac{3}{4}$ chiếc bánh.
 $$3:4=\dfrac{3}{4}.$$
 
-Tương tự, ở nhóm thứ hai mỗi bạn được $5:6=\dfrac{5}{6}$ chiếc bánh.
+Em thử làm tương tự với nhóm thứ hai. Mỗi bạn nhận được $5:6=\dfrac{5}{6}$ chiếc bánh.
 
 ![Hai thanh dài bằng nhau. Thanh trên tô 3 trong 4 phần, thanh dưới tô 5 trong 6 phần. Ba phần tư nhỏ hơn năm phần sáu.](/assets/img/lesson-figures/review-fractions.svg)
 
@@ -136,9 +136,9 @@ Vì $9<10$ nên $\dfrac{3}{4}<\dfrac{5}{6}$.
 ## Tóm tắt
 
 - $a:b=\dfrac{a}{b}$ (với $b$ khác $0$); số tự nhiên $n$ có thể viết là $\dfrac{n}{1}$.
-- Nhân hoặc chia cả tử số và mẫu số với cùng một số khác $0$ thì được phân số bằng phân số đã cho.
-- Rút gọn đến phân số tối giản; quy đồng mẫu số để so sánh.
-- So sánh phân số: cùng mẫu, cùng tử, khác mẫu (quy đồng), hoặc so với $1$.
+- Nhân cả tử số và mẫu số với cùng một số tự nhiên khác $0$ thì giá trị phân số không đổi. Em cũng có thể chia cả hai cho cùng một số như thế nếu cả hai đều chia hết.
+- Em rút gọn đến khi được phân số tối giản. Khi cần so sánh, em có thể quy đồng mẫu số.
+- Trước khi quy đồng, em hãy xem hai phân số đã cùng mẫu số, cùng tử số hay có thể so sánh nhanh với $1$ chưa.
 
 ## Luyện tập
 
@@ -151,7 +151,7 @@ Viết thương của mỗi phép chia dưới dạng phân số: $5:8$ và $9:4
 **Kiến thức:** $a:b=\dfrac{a}{b}$.
 
 **Gợi ý các bước:**
-1. Số bị chia là tử số.
+1. Số đứng trước dấu chia sẽ nằm ở đâu trong phân số?
 2. Số chia là mẫu số.
 
 ::solution
@@ -193,7 +193,7 @@ Em hãy nhớ lại bài rút gọn phân số. Rút gọn $\dfrac{36}{60}$ đ�
 **Kiến thức:** chia cả tử số và mẫu số cho số chung lớn hơn $1$.
 
 **Gợi ý các bước:**
-1. Cả $36$ và $60$ cùng chia hết cho số nào?
+1. Em tìm được số tự nhiên nào lớn hơn một mà cả $36$ và $60$ đều chia hết?
 2. Chia rồi kiểm tra đã tối giản chưa.
 
 ::solution
@@ -237,7 +237,7 @@ Quy đồng mẫu số hai phân số $\dfrac{3}{10}$ và $\dfrac{4}{15}$.
 **Kiến thức:** tìm một số chia hết cho cả $10$ và $15$.
 
 **Gợi ý các bước:**
-1. Mẫu số chung nhỏ là $30$.
+1. Vì sao em có thể chọn $30$ làm mẫu số chung?
 2. Đổi từng phân số về mẫu số $30$.
 
 ::solution
@@ -258,7 +258,7 @@ So sánh $\dfrac{7}{12}$ và $\dfrac{5}{8}$.
 **Kiến thức:** quy đồng mẫu số rồi so sánh tử số.
 
 **Gợi ý các bước:**
-1. Mẫu số chung nhỏ của $12$ và $8$ là $24$.
+1. Với hai mẫu số $12$ và $8$, em thử chọn mẫu số chung là $24$ nhé.
 2. So sánh hai tử số.
 
 ::solution
@@ -305,7 +305,7 @@ Nam đọc được $\dfrac{7}{10}$ quyển truyện, Hà đọc được $\dfra
 **Kiến thức:** hai quyển truyện như nhau nên so sánh hai phân số.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Hai bạn đọc hai quyển truyện cùng loại. Em cần so sánh hai phân số nào?
 2. Quy đồng mẫu số rồi so sánh.
 
 ::solution
@@ -328,7 +328,7 @@ Một cửa hàng chia đều $5$ kg gạo vào $6$ túi giống nhau. Hỏi m�
 **Kiến thức:** chia $5$ cho $6$ được một phân số.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Muốn tính số gạo trong mỗi túi, em chia số ki-lô-gam gạo cho số nào?
 2. Viết thương $5:6$ dưới dạng phân số và ghi đơn vị.
 
 ::solution

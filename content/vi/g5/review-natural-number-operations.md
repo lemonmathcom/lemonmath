@@ -11,18 +11,18 @@ minutes: 15
 - Giải bài toán nhiều bước và viết gọn thành một biểu thức.
 :::
 
-Lớp 5A quyên góp sách cũ cho thư viện. Tuần đầu lớp được $235$ quyển, tuần sau được $179$ quyển. Bạn thủ thư xếp đều tất cả số sách vào $9$ thùng. Hỏi mỗi thùng có bao nhiêu quyển sách?
+Lớp 5A quyên góp sách cho thư viện. Tuần đầu, các bạn góp được $235$ quyển, tuần sau góp thêm $179$ quyển. Thủ thư xếp đều số sách này vào $9$ thùng. Mỗi thùng có bao nhiêu quyển sách?
 
-Đọc kĩ đề, em thấy có hai việc: gộp sách của hai tuần lại, rồi chia đều vào các thùng. Cần cả phép cộng lẫn phép chia, và làm phép nào trước cũng quan trọng. Ta sẽ ôn lại bốn phép tính, rồi học cách viết cả hai bước thành một biểu thức.
+Muốn biết mỗi thùng có bao nhiêu quyển, trước hết em cần biết cả hai tuần lớp góp được bao nhiêu quyển. Em sẽ cộng trước hay chia trước? Ta cùng ôn lại bốn phép tính và thử viết hai bước giải vào cùng một biểu thức nhé.
 
 ## Cùng khám phá
 
-Ta giải từng bước, như khi em làm bài vào vở:
+Em thử viết từng bước vào vở rồi đối chiếu với cách làm dưới đây.
 
 - Số sách của cả hai tuần: $235+179=414$ (quyển).
 - Số sách mỗi thùng: $414:9=46$ (quyển).
 
-Bây giờ ta gộp hai bước thành một. Vì phải cộng trước rồi mới chia, em đặt phép cộng trong **dấu ngoặc**:
+Khi viết gộp hai bước, làm thế nào để người đọc biết phải cộng trước? Em đặt phép cộng trong **dấu ngoặc**.
 $$(235+179):9=414:9=46.$$
 
 Thử bỏ ngoặc xem sao. Biểu thức $235+179:9$ sẽ tính $179:9$ trước, nên kết quả sai. Chỗ này nhiều bạn hay nhầm: cùng những con số ấy, đổi thứ tự tính là đổi cả đáp số. Vì thế ta cần một quy tắc chung về thứ tự các phép tính.
@@ -135,10 +135,10 @@ Vậy kết quả là $3\,700$ và $600$.
 
 ## Tóm tắt
 
-- Đặt tính thẳng hàng, làm từ hàng đơn vị, rồi thử lại bằng phép tính ngược.
-- Không có ngoặc: nhân, chia trước; cộng, trừ sau. Có ngoặc: làm trong ngoặc trước.
-- Tính chất giao hoán, kết hợp, phân phối giúp tính nhanh, ví dụ $25\times37\times4=(25\times4)\times37$.
-- Bài toán nhiều bước: làm từng bước, ghi đơn vị. Phép chia còn dư mà ai cũng cần một chỗ thì phải thêm một nhóm.
+- Khi cộng hoặc trừ theo cột, em đặt các chữ số cùng hàng thẳng cột và tính từ hàng đơn vị. Dùng phép tính ngược để kiểm tra.
+- Em tính trong ngoặc trước. Tiếp theo, em nhân và chia từ trái sang phải, rồi cộng và trừ từ trái sang phải.
+- Em có thể dùng tính chất giao hoán, kết hợp và phân phối để tính nhanh. Chẳng hạn, $25\times37\times4=(25\times4)\times37$.
+- Với bài toán nhiều bước, em nhớ ghi đơn vị ở mỗi bước. Nếu chia nhóm mà vẫn còn người chưa có chỗ, em cần thêm một nhóm nữa.
 Câu hỏi đầu bài là mỗi thùng có bao nhiêu quyển sách: ta cộng số sách của hai tuần, rồi chia đều vào các thùng, hoặc viết gọn bằng dấu ngoặc. Em nhớ rằng có ngoặc thì làm trong ngoặc trước, rồi luyện thêm vài bài cho quen tay.
 
 ## Luyện tập
@@ -152,7 +152,7 @@ Câu hỏi đầu bài là mỗi thùng có bao nhiêu quyển sách: ta cộng 
 **Kiến thức:** đặt tính thẳng hàng; cộng thì nhớ, trừ thì mượn.
 
 **Gợi ý các bước:**
-1. Đặt tính, làm từ hàng đơn vị.
+1. Em đã đặt các chữ số cùng hàng thẳng cột chưa? Hãy bắt đầu tính từ hàng đơn vị.
 2. Thử lại bằng phép tính ngược.
 
 ::solution
@@ -239,7 +239,7 @@ Tính nhanh: a) $4\times18\times25$; b) $75\times34+75\times66$.
 **Kiến thức:** nhóm $4\times25=100$; đặt thừa số chung ra ngoài.
 
 **Gợi ý các bước:**
-1. Câu a: đổi chỗ để $4$ và $25$ đứng cạnh nhau.
+1. Ở câu a, vì sao em nên xếp $4$ và $25$ cạnh nhau?
 2. Câu b: viết $75\times(34+66)$.
 
 ::solution
@@ -265,7 +265,7 @@ Mẹ mua $3$ hộp sữa, mỗi hộp $38\,000$ đồng, và $2$ túi bánh, m�
 **Kiến thức:** tiền trả lại bằng tiền đưa trừ tiền phải trả.
 
 **Gợi ý các bước:**
-1. Tính tiền sữa và tiền bánh.
+1. Mẹ mua hết bao nhiêu tiền sữa và bao nhiêu tiền bánh?
 2. Lấy $200\,000$ trừ tổng hai số tiền.
 
 ::solution
@@ -295,7 +295,7 @@ Có $250$ học sinh đi tham quan. Mỗi xe chở nhiều nhất $45$ học sin
 **Kiến thức:** nếu phép chia còn dư thì cần thêm một xe.
 
 **Gợi ý các bước:**
-1. Tính $250:45$, tìm thương và số dư.
+1. Khi tính $250:45$, thương và số dư cho em biết điều gì về số xe và số học sinh chưa có chỗ?
 2. Số dư khác $0$ nghĩa là còn học sinh chưa có xe.
 
 ::solution
@@ -321,7 +321,7 @@ Em hãy nhớ lại bài trước. Dùng bốn chữ số $3,\ 0,\ 8,\ 5$, mỗi
 **Kiến thức:** số lớn nhất: xếp các chữ số từ lớn đến bé. Số bé nhất: chữ số đầu phải khác $0$.
 
 **Gợi ý các bước:**
-1. Lập số lớn nhất và số bé nhất.
+1. Khi lập số bé nhất, em cần tránh đặt chữ số nào ở hàng nghìn?
 2. Lấy số lớn trừ số bé.
 
 ::solution
@@ -346,7 +346,7 @@ Tìm số tự nhiên $x$ biết $5\times(x+12)-30=120$.
 **Kiến thức:** tìm thành phần chưa biết bằng phép tính ngược.
 
 **Gợi ý các bước:**
-1. Tìm $5\times(x+12)$: đó là số bị trừ.
+1. Muốn tìm $5\times(x+12)$, em phải tìm số bị trừ bằng cách nào?
 2. Tìm $x+12$, rồi tìm $x$.
 
 ::solution

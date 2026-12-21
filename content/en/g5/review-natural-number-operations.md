@@ -11,18 +11,18 @@ minutes: 15
 - Solve multi-step word problems and write them as one expression.
 :::
 
-Class 5A collects $235$ books in the first week and $179$ in the second week for the library. The librarian shares all books equally into $9$ boxes. How many books go in each box?
+Class 5A collects $235$ books for the library in the first week and $179$ more in the second. The librarian packs them equally into $9$ boxes. How many books go in each box?
 
-Reading the question, you can see two jobs: put the books from the two weeks together, then share them equally between the boxes. That needs addition and division, and the order matters. We will review the four operations and then learn to write both steps as one expression.
+Before you can share the books equally, you need to know how many the class collected over both weeks. Should you add first or divide first? Let’s review the four operations and see how to write both steps in a single expression.
 
 ## Let's explore
 
-We solve it one step at a time, just as you would in your notebook:
+Try writing out each step in your notebook, then compare your work with the steps below.
 
 - Books in the two weeks: $235+179=414$.
 - Books in each box: $414\div9=46$.
 
-Now we join the two steps into one. The addition must come first, so we put it inside **brackets**:
+How can you show that the addition comes first when you write both steps together? Put the addition inside **brackets**.
 $$(235+179)\div9=414\div9=46.$$
 
 Try taking the brackets away. Then $235+179\div9$ would work out $179\div9$ first, and the answer would be wrong. Many people slip here: the same numbers in a different order give a different answer. So we need one rule for the order of the operations.
@@ -135,10 +135,10 @@ So the answers are $3\,700$ and $600$.
 
 ## Summary
 
-- Set out sums in columns, work from the ones, and check with the inverse operation.
-- Without brackets: multiply and divide first, then add and subtract. With brackets: brackets first.
-- The commutative, associative and distributive laws make calculating quicker, for example $25\times37\times4=(25\times4)\times37$.
-- In a multi-step problem, work one step at a time and give the unit. If a division leaves a remainder but everyone still needs a place, you need one more group.
+- When adding or subtracting in columns, line up the digits by place and start with the ones. Check with the inverse operation.
+- Work inside brackets first. Then multiply and divide from left to right, followed by addition and subtraction from left to right.
+- The commutative, associative and distributive laws can help you calculate more quickly. For instance, $25\times37\times4=(25\times4)\times37$.
+- Include the unit at each step. If you divide people into groups and some people still need a place, allow one more group.
 The opening question asked how many books are in each box: add the books from the two weeks, then share them equally, or write it all at once with brackets. Remember that brackets come first, and keep practising until it feels natural.
 
 ## Practice
@@ -152,7 +152,7 @@ Set out in columns and work out: a) $5\,274+3\,968$; b) $6\,005-2\,847$.
 **What you need:** line up the digits; carry when adding, exchange when subtracting.
 
 **Steps:**
-1. Set out the sum and work from the ones.
+1. Have you lined up the digits by place? Start with the ones.
 2. Check with the inverse operation.
 
 ::solution
@@ -239,7 +239,7 @@ Calculate quickly: a) $4\times18\times25$; b) $75\times34+75\times66$.
 **What you need:** group $4\times25=100$; take the common factor out.
 
 **Steps:**
-1. Part a: swap the numbers so that $4$ and $25$ are side by side.
+1. In part a, why might it help to put $4$ next to $25$?
 2. Part b: write $75\times(34+66)$.
 
 ::solution
@@ -265,7 +265,7 @@ Mum buys $3$ cartons of milk at $38\,000$ dong each and $2$ bags of biscuits at 
 **What you need:** change is the money given minus the total cost.
 
 **Steps:**
-1. Work out the cost of the milk and of the biscuits.
+1. How much does the milk cost? How much do the biscuits cost?
 2. Subtract the total from $200\,000$.
 
 ::solution
@@ -295,7 +295,7 @@ $250$ students go on a trip. Each coach carries at most $45$ students. What is t
 **What you need:** if the division leaves a remainder, one more coach is needed.
 
 **Steps:**
-1. Work out $250\div45$ and find the quotient and the remainder.
+1. In $250\div45$, what do the quotient and remainder tell you about full vehicles and pupils still needing seats?
 2. A remainder that is not $0$ means some students have no seat yet.
 
 ::solution
@@ -321,7 +321,7 @@ Remember the previous lesson. Use the four digits $3,\ 0,\ 8,\ 5$, each exactly 
 **What you need:** largest number: put the digits in order from biggest to smallest. Smallest number: the first digit cannot be $0$.
 
 **Steps:**
-1. Make the largest and the smallest number.
+1. Which digit must you avoid putting first when you make the smallest number?
 2. Subtract the smaller from the larger.
 
 ::solution
@@ -346,7 +346,7 @@ Find the natural number $x$ such that $5\times(x+12)-30=120$.
 **What you need:** find an unknown by using the inverse operation.
 
 **Steps:**
-1. Find $5\times(x+12)$: it is the number we subtract from.
+1. How can you undo the subtraction to find $5\times(x+12)$?
 2. Find $x+12$, then find $x$.
 
 ::solution
