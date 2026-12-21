@@ -11,9 +11,9 @@ minutes: 25
 - Giải bài toán có lời văn có số dư và hiểu số dư nói lên điều gì.
 :::
 
-Một cửa hàng có $17$ chiếc bánh, xếp vào các hộp, mỗi hộp $5$ chiếc. Xếp được mấy hộp đầy, và còn thừa mấy chiếc bánh? Phép chia này có chia hết không?
+Em giúp cửa hàng xếp $17$ chiếc bánh vào hộp nhé. Mỗi hộp đựng $5$ chiếc. Em xếp đầy được mấy hộp? Có chiếc bánh nào còn lại không?
 
-Có những phép chia chia vừa hết, có những phép chia còn thừa lại một ít. Bài này dạy em phân biệt hai loại đó và chia các số lớn hơn.
+Đôi khi bánh vừa đủ để xếp đầy các hộp. Có khi vẫn còn bánh mà chẳng đủ để xếp đầy thêm một hộp. Em thử tìm xem vì sao nhé.
 
 ## Phép chia hết, phép chia có dư
 
@@ -21,7 +21,7 @@ Có những phép chia chia vừa hết, có những phép chia còn thừa lạ
 
 Em chia $12$ chiếc bánh vào các hộp, mỗi hộp $4$ chiếc. Em xếp được đúng $3$ hộp và không thừa chiếc nào, vì $4\times 3=12$:
 $$12:4=3.$$
-Đây là **phép chia hết**.
+Không còn chiếc bánh nào. Đây là **phép chia hết**.
 
 Bây giờ em chia $17$ chiếc bánh, mỗi hộp $5$ chiếc. Em có $5\times 3=15$ nên xếp được $3$ hộp đầy, và $17-15=2$ chiếc bánh còn thừa. Em viết:
 $$17:5=3\ (\text{dư }2).$$
@@ -153,11 +153,11 @@ Có $7$ hàng đầy và còn $5$ bạn chưa có chỗ. Em phải xếp thêm $
 - Phép chia hết có số dư bằng $0$; phép chia có dư có số dư lớn hơn $0$ và luôn bé hơn số chia.
 - Thử lại: thương $\times$ số chia $+$ số dư $=$ số bị chia.
 - Chia số có hai chữ số: chia hàng chục trước, hạ hàng đơn vị xuống rồi chia tiếp.
-- Trong bài toán có lời văn, em xem số dư nói lên điều gì: còn thừa, hay phải thêm một nhóm nữa.
+- Em xem đề hỏi còn thừa bao nhiêu hay cần thêm mấy nhóm để xếp hết phần còn lại.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Làm thế nào biết phép chia có dư?
+**Gợi ý cho bài đầu.** Xếp đủ từng nhóm rồi, em còn thừa vật nào không?
 
 :::exercise
 Tính và cho biết phép chia hết hay có dư: a) $24:6$; b) $26:6$.
@@ -166,7 +166,7 @@ Tính và cho biết phép chia hết hay có dư: a) $24:6$; b) $26:6$.
 **Kiến thức:** dùng bảng nhân $6$ để tìm thương và số dư.
 
 **Gợi ý các bước:**
-1. $6\times 4$ bằng bao nhiêu?
+1. Em tính $6\times 4$ rồi so sánh với từng số bị chia.
 
 ::solution
 a) Ta tìm số $?$ sao cho $6\times?=24$. Vì $6\times4=24$ nên $24:6=4$.
@@ -187,7 +187,7 @@ Tính $31:7$ và thử lại.
 **Kiến thức:** tìm số lớn nhất mà $7$ nhân với số đó không vượt quá $31$.
 
 **Gợi ý các bước:**
-1. $7\times 4$ bằng bao nhiêu? $7\times 5$ bằng bao nhiêu?
+1. Tính $7\times 4$ và $7\times 5$. Số bị chia nằm giữa hai tích nào?
 
 ::solution
 Ta có $7\times4=28<31$ còn $7\times5=35>31$ nên thương là $4$.
@@ -208,7 +208,7 @@ Khi chia một số cho $8$, số dư lớn nhất có thể là mấy? Vì sao?
 **Kiến thức:** số dư luôn bé hơn số chia.
 
 **Gợi ý các bước:**
-1. Số dư phải bé hơn mấy?
+1. Số dư lớn nhất vẫn phải bé hơn số nào?
 
 ::solution
 Trong phép chia có dư, số dư luôn bé hơn số chia. Nếu số dư bằng hoặc lớn hơn $8$ thì ta còn chia được thêm ít nhất một lần nữa.
@@ -229,7 +229,7 @@ Em nhớ lại bài giảm một số đi một số lần. Hãy giảm $96$ đi
 **Kiến thức:** giảm một số đi $n$ lần thì chia cho $n$.
 
 **Gợi ý các bước:**
-1. Chia $9$ chục cho $3$, rồi hạ $6$ đơn vị xuống.
+1. Em chia $9$ chục cho $3$ trước, rồi hạ $6$ đơn vị xuống chia tiếp.
 
 ::solution
 $9$ chục chia $3$ được $3$ chục, dư $0$. Hạ $6$ xuống: $6$ chia $3$ được $2$. Vậy
@@ -246,7 +246,7 @@ Tính $85:5$.
 **Kiến thức:** nếu hàng chục chưa chia hết, đổi số dư thành đơn vị rồi hạ chữ số xuống.
 
 **Gợi ý các bước:**
-1. $8$ chục chia $5$ được mấy chục, dư mấy chục?
+1. Chia $8$ chục cho $5$. Em cần đổi mấy chục còn dư ra đơn vị?
 
 ::solution
 $8$ chục chia $5$ được $1$ chục, dư $3$ chục. Đổi $3$ chục thành $30$ đơn vị, hạ $5$ xuống được $35$. $35$ chia $5$ được $7$. Vậy
@@ -263,7 +263,7 @@ Tính $73:6$ và thử lại.
 **Kiến thức:** phép chia này có dư, và số dư phải bé hơn $6$.
 
 **Gợi ý các bước:**
-1. $7$ chục chia $6$ được $1$ chục, dư $1$ chục; đổi rồi hạ $3$ xuống.
+1. Lấy $7$ chục chia $6$ được $1$ chục, dư $1$ chục. Đổi chục dư ra đơn vị rồi hạ $3$ xuống.
 
 ::solution
 Hạ $3$ xuống, được $13$ đơn vị. $13$ chia $6$ được $2$, vì $6\times 2=12$, dư $1$. Vậy
@@ -280,8 +280,8 @@ Có $50$ quả cam xếp vào các túi, mỗi túi $6$ quả. a) Xếp được
 **Kiến thức:** số dư cho biết còn thừa bao nhiêu quả; quả thừa vẫn cần một túi.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
-2. Chia $50$ cho $6$, rồi nghĩ xem số dư cần thêm mấy túi.
+1. Cam còn thừa có cần đựng vào túi không?
+2. Em chia $50$ cho $6$. Số dư cho em biết còn mấy quả cam chưa có túi?
 
 ::solution
 Bài giải
@@ -307,7 +307,7 @@ Một phép chia có số chia là $7$, thương là $9$ và số dư là $5$. T
 **Kiến thức:** số bị chia $=$ thương $\times$ số chia $+$ số dư.
 
 **Gợi ý các bước:**
-1. Tính $9\times 7$, rồi cộng số dư.
+1. Tính $9\times 7$ rồi cộng thêm số dư để tìm số bị chia.
 
 ::solution
 Trong phép chia có dư, số bị chia bằng thương nhân với số chia rồi cộng với số dư. Số dư $5$ bé hơn số chia $7$ nên phép chia này hợp lí.

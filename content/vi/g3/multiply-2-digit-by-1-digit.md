@@ -12,17 +12,17 @@ minutes: 15
 
 Mai có $4$ hộp bút chì, mỗi hộp có $12$ cây. Mai có tất cả bao nhiêu cây bút chì?
 
-Em chưa có bảng nhân $12$, vậy làm sao biết Mai có bao nhiêu cây bút chì? Đừng lo, em không cần học thêm bảng nhân nào cả. Ta chỉ cần tách số ấy ra thành những phần dễ nhân. Cách này dùng được cho nhiều số có hai chữ số khác nữa.
+Em thử tưởng tượng trong mỗi hộp, Mai bó riêng một chục bút rồi để những cây còn lại bên cạnh. Nếu đếm các bó trước, đếm bút lẻ sau, em có cần thuộc bảng nhân $12$ không?
 
 ## Cùng khám phá
 
-Ta nhìn kĩ số $12$. Nó gồm $1$ chục và $2$ đơn vị, tức là $12=10+2$. Mỗi hộp có $10+2$ cây, nên $4$ hộp có:
+Mỗi hộp có $12$ cây, gồm $1$ chục và $2$ đơn vị. Ta viết $12=10+2$. Nếu mỗi hộp có $10+2$ cây thì $4$ hộp có:
 
 - $10\times4=40$ cây: đây là phần của chục;
 - $2\times4=8$ cây: đây là phần của đơn vị;
 - $40+8=48$ cây: ta cộng các phần lại.
 
-Vậy $12\times4=48$. Em thấy chưa: ta nhân từng phần rồi cộng lại là xong. Ý nghĩ này nằm sau cách nhân em sắp học.
+Vậy $12\times4=48$. Em vừa nhân riêng từng phần rồi cộng hai kết quả lại. Khi đặt tính, em cũng làm như vậy.
 
 ![Bốn hàng có 12 chấm mỗi hàng. Mỗi hàng gồm 10 chấm xanh và 2 chấm cam, tổng cộng 40 chấm xanh và 8 chấm cam.](/assets/img/lesson-figures/multiply-twelve-by-four.svg)
 
@@ -106,15 +106,15 @@ Chỗ này nhiều bạn hay nhầm. Tính xong, em đọc lại đề để ch�
 
 ## Tóm tắt
 
-- Số có hai chữ số gồm chục và đơn vị: $24=20+4$.
+- Em có thể tách một số thành chục và đơn vị, chẳng hạn $24=20+4$.
 - Nhân hàng đơn vị trước, rồi nhân hàng chục.
 - Nếu tích hàng đơn vị từ $10$ trở lên thì viết chữ số hàng đơn vị và nhớ sang hàng chục.
-- Bài toán nhiều nhóm bằng nhau dùng phép nhân; nhớ ghi đơn vị trong đáp số.
+- Muốn tìm tổng số vật trong các nhóm bằng nhau, em dùng phép nhân. Nhớ ghi đơn vị nhé!
 Câu hỏi đầu bài là Mai có tất cả bao nhiêu cây bút chì. Giờ em đã biết cách làm: tách số thành chục và đơn vị, nhân từng phần rồi cộng lại, hoặc đặt tính và nhân từng hàng. Em luyện thêm vài phép tính để tay quen nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tách hai mươi mốt thành mấy chục và mấy đơn vị?
+**Gợi ý cho bài đầu.** Trong số hai mươi mốt, chữ số nào chỉ chục, chữ số nào chỉ đơn vị?
 
 :::exercise
 Tính $21\times4$.
@@ -123,7 +123,7 @@ Tính $21\times4$.
 **Kiến thức:** nhân hàng đơn vị trước, rồi hàng chục; ở đây không có nhớ.
 
 **Gợi ý các bước:**
-1. Tính $1\times4$.
+1. Bắt đầu ở hàng đơn vị với $1\times4$.
 2. Tính $2\times4$ ở hàng chục.
 
 ::solution
@@ -150,7 +150,7 @@ Tính $13\times3$.
 
 **Gợi ý các bước:**
 1. Tính $3\times3$ và $1\times3$.
-2. Ghép kết quả lại.
+2. Viết mỗi chữ số vào đúng hàng.
 
 ::solution
 Đặt tính rồi nhân lần lượt từng hàng, bắt đầu từ hàng đơn vị.
@@ -175,7 +175,7 @@ Tính $18\times4$.
 **Kiến thức:** tích hàng đơn vị từ $10$ trở lên thì nhớ sang hàng chục.
 
 **Gợi ý các bước:**
-1. Tính $8\times4$, viết chữ số hàng đơn vị, nhớ phần chục.
+1. Tính $8\times4$. Em viết chữ số nào ở hàng đơn vị và nhớ mấy chục?
 2. Tính $1\times4$ rồi cộng số nhớ.
 
 ::solution
@@ -201,7 +201,7 @@ Tính $25\times3$.
 **Kiến thức:** nhân hàng đơn vị trước, nhớ rồi nhân hàng chục.
 
 **Gợi ý các bước:**
-1. Tính $5\times3$.
+1. Tính $5\times3$. Em cần nhớ mấy chục?
 2. Tính $2\times3$ rồi cộng nhớ.
 
 ::solution
@@ -228,7 +228,7 @@ Vậy $25\times3=75$.
 
 **Gợi ý các bước:**
 1. Tính $14\times5$.
-2. So sánh kết quả với $70$.
+2. Em chọn dấu nào khi so sánh kết quả với $70$?
 
 ::solution
 Muốn so sánh, ta tính $14\times5$ trước rồi so sánh kết quả với $70$.
@@ -253,7 +253,7 @@ Mỗi túi có $23$ viên bi. Hỏi $4$ túi như thế có bao nhiêu viên bi?
 **Kiến thức:** nhiều túi bằng nhau thì dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Mỗi túi $23$ viên, có $4$ túi. Đề hỏi gì? Tất cả bao nhiêu viên bi.
+1. Mỗi túi có $23$ viên bi. Với $4$ túi như thế, em có mấy nhóm bằng nhau?
 2. Tính $23\times4$ rồi ghi đáp số có đơn vị.
 
 ::solution
@@ -278,7 +278,7 @@ Em hãy nhớ lại bài trước: một khối hộp xếp từ các khối l�
 **Kiến thức:** $4$ lớp, mỗi lớp $12$ khối: lấy số khối mỗi lớp nhân với số lớp.
 
 **Gợi ý các bước:**
-1. Viết phép nhân.
+1. Mỗi lớp có bao nhiêu khối nhỏ?
 2. Tính $12\times4$.
 
 ::solution
@@ -304,7 +304,7 @@ Tìm số thích hợp điền vào ô trống: $\square\times4=52$.
 
 **Gợi ý các bước:**
 1. Viết phép chia $52:4$.
-2. Thử lại bằng phép nhân.
+2. Nhân số vừa tìm với thừa số đã biết để thử lại.
 
 ::solution
 Trong phép nhân $\square\times4=52$, $\square$ là thừa số chưa biết. Muốn tìm thừa số chưa biết, ta lấy tích chia cho thừa số đã biết.

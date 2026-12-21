@@ -11,9 +11,9 @@ minutes: 20
 - Giải bài toán có lời văn về gấp lên và giảm đi một số lần.
 :::
 
-Lan có $4$ viên bi, số bi của Nam gấp lên $3$ lần số bi của Lan. Hỏi Nam có bao nhiêu viên bi? Ngược lại, nếu biết Nam có $12$ viên bi, làm sao em tìm ra số bi của Lan?
+Lan có $4$ viên bi. Số bi của Nam gấp $3$ lần số bi của Lan. Nam có bao nhiêu viên bi? Bây giờ em thử nghĩ ngược lại. Nếu Nam có $12$ viên bi, em tìm số bi của Lan thế nào?
 
-Hai câu hỏi này là hai mặt của cùng một ý: gấp lên rồi giảm đi. Bài này dạy em cả hai cách làm.
+Lúc đầu, em gộp các nhóm bằng nhau lại. Khi đi ngược lại, em chia đều để tìm số bi trong một nhóm.
 
 ## Gấp một số lên một số lần
 
@@ -21,7 +21,7 @@ Hai câu hỏi này là hai mặt của cùng một ý: gấp lên rồi giảm 
 
 Lan có $4$ viên bi. "Nam có số bi gấp $3$ lần số bi của Lan" nghĩa là số bi của Nam gồm $3$ nhóm, mỗi nhóm có $4$ viên bi như của Lan.
 
-Em cộng $3$ nhóm đó: $4+4+4=12$. Cộng các số bằng nhau thì làm phép nhân:
+Em gộp $3$ nhóm bi lại, được $4+4+4=12$. Em có thể viết gọn phép cộng này bằng phép nhân:
 $$4\times 3=12.$$
 Vậy Nam có $12$ viên bi.
 
@@ -142,12 +142,12 @@ $$48+8=56\ \text{(que)}.$$
 
 - Gấp một số lên $n$ lần: lấy số đó nhân với $n$.
 - Giảm một số đi $n$ lần: lấy số đó chia cho $n$.
-- "Gấp lên" không phải là cộng, "giảm đi" không phải là trừ.
+- Em đọc kĩ xem đề hỏi gấp mấy lần hay thêm mấy đơn vị, giảm mấy lần hay bớt mấy đơn vị.
 - Thử lại: nếu giảm $12$ đi $3$ lần được $4$ thì $4\times 3$ phải bằng $12$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Gấp sáu lên ba lần nghĩa là lấy mấy nhóm sáu?
+**Gợi ý cho bài đầu.** Em thử vẽ ba nhóm, mỗi nhóm sáu chấm. Em sẽ viết phép nhân nào?
 
 :::exercise
 Gấp $6$ lên $3$ lần.
@@ -156,7 +156,7 @@ Gấp $6$ lên $3$ lần.
 **Kiến thức:** gấp một số lên $n$ lần thì nhân số đó với $n$.
 
 **Gợi ý các bước:**
-1. Viết phép nhân $6\times 3$.
+1. Tính số chấm bằng phép nhân $6\times 3$.
 
 ::solution
 Gấp một số lên một số lần là lấy số đó nhân với số lần.
@@ -176,7 +176,7 @@ Gấp $15$ lên $5$ lần.
 **Kiến thức:** nhân số có hai chữ số với số có một chữ số.
 
 **Gợi ý các bước:**
-1. Viết phép nhân $15\times 5$, nhân hàng đơn vị trước.
+1. Khi đặt tính $15\times 5$, em bắt đầu nhân ở hàng nào?
 
 ::solution
 Gấp một số lên một số lần là lấy số đó nhân với số lần.
@@ -196,7 +196,7 @@ Giảm $32$ đi $4$ lần.
 **Kiến thức:** giảm một số đi $n$ lần thì chia số đó cho $n$.
 
 **Gợi ý các bước:**
-1. Viết phép chia $32:4$.
+1. Chia đều bằng phép tính $32:4$.
 
 ::solution
 Giảm một số đi một số lần là lấy số đó chia cho số lần.
@@ -218,7 +218,7 @@ Giảm $54$ đi $6$ lần.
 **Kiến thức:** dùng bảng nhân $6$ để chia.
 
 **Gợi ý các bước:**
-1. Số nào nhân $6$ bằng $54$?
+1. Trong bảng nhân $6$, phép nhân nào có tích là $54$?
 
 ::solution
 Giảm một số đi một số lần là lấy số đó chia cho số lần.
@@ -240,8 +240,8 @@ Nhà Lan nuôi $9$ con gà. Số vịt nhà Lan nuôi gấp $4$ lần số gà. 
 **Kiến thức:** "gấp $4$ lần" nghĩa là nhân với $4$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
-2. Viết phép tính rồi trả lời.
+1. Số vịt gấp mấy lần số gà?
+2. Tính số vịt rồi ghi đơn vị là con vịt.
 
 ::solution
 Bài giải
@@ -261,8 +261,8 @@ Buổi sáng một cửa hàng bán được $72$ chiếc bút. Số bút bán �
 **Kiến thức:** giảm đi $8$ lần thì chia cho $8$; "cả ngày" là gộp lại.
 
 **Gợi ý các bước:**
-1. Tìm số bút buổi chiều bằng phép chia.
-2. Cộng số bút hai buổi.
+1. Em chia số bút bán buổi sáng để tìm số bút bán buổi chiều.
+2. Cộng số bút bán được trong cả hai buổi.
 
 ::solution
 Bài giải
@@ -285,7 +285,7 @@ Em nhớ lại bảng nhân $6$: biết $6\times 7=42$. Hãy giảm $42$ đi $6$
 **Kiến thức:** từ một phép nhân, em suy ra được hai phép chia.
 
 **Gợi ý các bước:**
-1. Viết hai phép chia $42:6$ và $42:7$.
+1. Từ phép nhân đã cho, em tìm kết quả của $42:6$ và $42:7$.
 
 ::solution
 Ta có $6\times7=42$. Từ phép nhân này, ta suy ra hai phép chia: $42:6=7$ và $42:7=6$.
@@ -308,7 +308,7 @@ Một số khi gấp lên $4$ lần rồi giảm đi $2$ lần thì được $18
 **Kiến thức:** đi ngược từng bước: giảm đi $2$ lần thì ngược lại là gấp lên $2$ lần.
 
 **Gợi ý các bước:**
-1. Trước khi giảm đi $2$ lần, số đó bằng bao nhiêu?
+1. Em đi ngược từ kết quả cuối. Trước khi giảm đi $2$ lần, số đó là bao nhiêu?
 
 ::solution
 Ta đi ngược lại các bước đã làm với số cần tìm.
