@@ -1275,6 +1275,11 @@
    "grade": 0,
    "href": "",
    "title": "KIỂM TRA GIỮA HỌC KÌ II – NĂM HỌC 2025 - 2026 MÔN TOÁN - LỚP 10 – TRƯỜNG THPT NGUYỄN HIỀN – DUY XUYÊN"
+  },
+  "bnflhy": {
+   "grade": 0,
+   "href": "",
+   "title": "KỲ KIỂM TRA GIỮA HỌC KỲ I LỚP 10 - GDTHPT NĂM HỌC: 2025-2026"
   }
  },
  "questions": [
@@ -85016,6 +85021,846 @@
    "options": [],
    "answer": "2",
    "solution": "$a=\\dfrac{5-1}{32}=\\dfrac18,\\quad b=\\dfrac{5+1}{32}=\\dfrac3{16},\\quad 4a+8b=2$",
+   "variant": false
+  },
+  {
+   "code": "2m4tio",
+   "anchor": "2m4tio-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g12/asymptotes",
+   "skill": "Tìm đường tiệm cận xiên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Đồ thị hàm số nào sau đây có đường tiệm cận xiên?",
+   "options": [
+    "$y = x^3+2x-3$",
+    "$y = \\dfrac{x^2+2x-3}{x-5}$",
+    "$y = \\dfrac{x+2}{2x-1}$",
+    "$y = x+1$"
+   ],
+   "answer": "B",
+   "solution": "$\\dfrac{x^2+2x-3}{x-5}=x+7+\\dfrac{32}{x-5}$. Vì $\\dfrac{32}{x-5}\\to0$ khi $x\\to\\pm\\infty$ nên tiệm cận xiên là $y=x+7$.",
+   "variant": false
+  },
+  {
+   "code": "2ypoaf",
+   "anchor": "2ypoaf-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Quan hệ chia hết",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu $a \\vdots b$ thì $b$ gọi là gì của $a$?",
+   "options": [
+    "Bội.",
+    "Ước.",
+    "Phần tử.",
+    "Cả ba đáp án trên đều sai."
+   ],
+   "answer": "B",
+   "solution": "Nếu số tự nhiên $a$ chia hết cho số tự nhiên $b$ thì $b$ được gọi là ước của $a$, còn $a$ được gọi là bội của $b$.",
+   "variant": false
+  },
+  {
+   "code": "2yslrq",
+   "anchor": "2yslrq-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Làm tròn số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho biết $a = \\sqrt{3} = 1{,}73205\\dots$ Hãy làm tròn $a$ đến hàng phần trăm:",
+   "options": [
+    "$1{,}7$",
+    "$1{,}74$",
+    "$1{,}732$",
+    "$1{,}73$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $a = 1{,}73205\\dots$ Chữ số hàng phần trăm là $3$, chữ số sau nó là $2 < 5$ nên ta giữ nguyên chữ số hàng phần trăm và bỏ các chữ số thập phân sau nó. Vậy $a \\approx 1{,}73$.",
+   "variant": false
+  },
+  {
+   "code": "2yslrq",
+   "anchor": "2yslrq-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Hình hộp chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Số đường chéo của hình hộp chữ nhật là:",
+   "options": [
+    "4",
+    "16",
+    "6",
+    "12"
+   ],
+   "answer": "A",
+   "solution": "Hình hộp chữ nhật có $4$ đường chéo cắt nhau tại trung điểm của mỗi đường.",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/square-roots-multiply-divide",
+   "skill": "Trắc nghiệm căn bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $a,b\\ge0$. Đẳng thức nào sau đây luôn đúng?",
+   "options": [
+    "$\\sqrt{a^2b} = -a\\sqrt{b}$",
+    "$\\sqrt{a^2b} = a\\sqrt{b}$",
+    "$\\sqrt{a^2} = -a$",
+    "$a\\sqrt{b} = -\\sqrt{a^2b}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $a \\ge 0$ và $b \\ge 0$ nên $\\sqrt{a^2b} = \\sqrt{a^2} \\cdot \\sqrt{b} = |a|\\sqrt{b} = a\\sqrt{b}$. Vậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/cube-roots",
+   "skill": "Điều kiện xác định của căn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điều kiện xác định của căn thức $\\sqrt[3]{x + 1}$ là?",
+   "options": [
+    "$x \\ge 0$",
+    "$x \\le 0$",
+    "$x \\neq 0$",
+    "$x \\in \\mathbb{R}$"
+   ],
+   "answer": "D",
+   "solution": "Căn thức bậc ba xác định với mọi số thực $x$. Do đó điều kiện của $\\sqrt[3]{x + 1}$ là $x \\in \\mathbb{R}$. Vậy chọn phương án D.",
+   "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/two-circle-positions",
+   "skill": "Vị trí tương đối của hai đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai đường tròn cắt nhau nhưng không tiếp xúc nhau có bao nhiêu điểm chung?",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$"
+   ],
+   "answer": "C",
+   "solution": "Hai đường tròn cắt nhau thì có 2 điểm chung. Vậy chọn phương án C.",
+   "variant": false
+  },
+  {
+   "code": "37yvjy",
+   "anchor": "37yvjy-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Định lý tổng ba góc trong tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tổng số đo ba góc của tam giác là:",
+   "options": [
+    "$60^\\circ$",
+    "$90^\\circ$",
+    "$180^\\circ$",
+    "$360^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Theo định lí tổng ba góc của một tam giác, tổng số đo ba góc bằng $180^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "3ii4wv",
+   "anchor": "3ii4wv-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/angle-bisector-theorem",
+   "skill": "Tính chất đường phân giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong tam giác $ABC$, tia phân giác trong của góc $A$ cắt $BC$ tại $D$. Hệ thức nào luôn đúng?",
+   "options": [
+    "$\\dfrac{DC}{DB} = \\dfrac{AB}{AC}$",
+    "$\\dfrac{DC}{AC} = \\dfrac{AB}{DB}$",
+    "$\\dfrac{AB}{BD} = \\dfrac{DC}{AC}$",
+    "$\\dfrac{DC}{BD} = \\dfrac{AC}{AB}$"
+   ],
+   "answer": "D",
+   "solution": "Theo tính chất đường phân giác trong của tam giác, ta có tỉ lệ: $\\dfrac{DB}{DC} = \\dfrac{AB}{AC}$, suy ra $\\dfrac{DC}{BD} = \\dfrac{AC}{AB}$.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Đồ thị hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đồ thị hàm số $y = -2x^2$ có trục đối xứng là:",
+   "options": [
+    "Trục hoành Ox",
+    "Trục tung Oy",
+    "Gốc toạ độ O",
+    "Tia Ox"
+   ],
+   "answer": "B",
+   "solution": "Đồ thị hàm số $y = ax^2$ ($a \\neq 0$) nhận trục tung $Oy$ làm trục đối xứng.\nVậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "55hzif",
+   "anchor": "55hzif-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/line-symmetry",
+   "skill": "Trục đối xứng của hình",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình lục giác đều có mấy trục đối xứng?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": "D",
+   "solution": "Có $3$ trục qua các cặp đỉnh đối diện và $3$ trục qua trung điểm các cặp cạnh đối diện, tổng cộng $6$ trục.",
+   "variant": false
+  },
+  {
+   "code": "5zjcmy",
+   "anchor": "5zjcmy-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/order-of-operations",
+   "skill": "Thứ tự thực hiện phép tính",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong biểu thức $7 + (6:3)$, phép tính được thực hiện đầu tiên là:",
+   "options": [
+    "Phép cộng",
+    "Phép chia",
+    "Phép nhân",
+    "Phép trừ"
+   ],
+   "answer": "B",
+   "solution": "Theo quy tắc thứ tự thực hiện phép tính, biểu thức có dấu ngoặc thì thực hiện trong ngoặc trước. Trong ngoặc có phép chia nên thực hiện phép chia trước.",
+   "variant": false
+  },
+  {
+   "code": "664czv",
+   "anchor": "664czv-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/equations-reducible-quadratic",
+   "skill": "Phương trình quy về bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nghiệm của phương trình $\\sqrt{x^2 - 7x + 10} = x - 4$ thuộc tập hợp nào sau đây?",
+   "options": [
+    "(4; 5]",
+    "[5; 6)",
+    "(5; 6)",
+    "[5; 6]"
+   ],
+   "answer": "D",
+   "solution": "$x\\ge4,\\quad x^2-7x+10=(x-4)^2\\Rightarrow x=6$. Thử lại được $\\sqrt4=2$. Vậy $6\\in[5;6]$.",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/cube-roots",
+   "skill": "Điều kiện xác định của căn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điều kiện xác định của căn thức $\\sqrt[3]{b}$ là?",
+   "options": [
+    "$b \\ge 0$",
+    "$b \\le 0$",
+    "$b \\neq 0$",
+    "$b \\in \\mathbb{R}$"
+   ],
+   "answer": "D",
+   "solution": "Căn thức bậc ba $\\sqrt[3]{b}$ xác định với mọi số thực $b$.",
+   "variant": false
+  },
+  {
+   "code": "6gbtqv",
+   "anchor": "6gbtqv-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/two-circle-positions",
+   "skill": "Vị trí tương đối của hai đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hai đường tròn $(O)$ và $(O')$ tiếp xúc nhau. Số điểm chung của hai đường tròn là:",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$"
+   ],
+   "answer": "B",
+   "solution": "Hai đường tròn tiếp xúc nhau thì có đúng $1$ điểm chung.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Tập hợp các số tự nhiên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập hợp $M$ các số tự nhiên lớn hơn hoặc bằng $3$ và nhỏ hơn $9$ được viết là:",
+   "options": [
+    "$M = \\{4; 5; 6; 7; 8; 9\\}$",
+    "$M = \\{4; 5; 6; 7; 8\\}$",
+    "$M = \\{3; 4; 5; 6; 7; 8\\}$",
+    "$M = \\{3; 4; 5; 6; 7; 8; 9\\}$"
+   ],
+   "answer": "C",
+   "solution": "$3\\le x<9,\\ x\\in\\mathbb N\\Rightarrow x\\in\\{3;4;5;6;7;8\\}$.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g6/intro-to-sets",
+   "skill": "Quan hệ thuộc - không thuộc",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $N$ là tập hợp các số tự nhiên chẵn nhỏ hơn $10$. Khẳng định nào sau đây là đúng?",
+   "options": [
+    "$10 \\in N$",
+    "$8 \\notin N$",
+    "$6 \\in N$",
+    "$5 \\in N$"
+   ],
+   "answer": "C",
+   "solution": "$N=\\{0;2;4;6;8\\}\\Rightarrow6\\in N$.",
+   "variant": false
+  },
+  {
+   "code": "7jcydf",
+   "anchor": "7jcydf-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Giải phương trình bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho phương trình $x^2 - 5x + 6 = 0$. Hai nghiệm là:",
+   "options": [
+    "$2$ và $3$",
+    "$-2$ và $-3$",
+    "$1$ và $6$",
+    "$-1$ và $-6$"
+   ],
+   "answer": "A",
+   "solution": "$x^2-5x+6=(x-2)(x-3)=0\\Rightarrow x\\in\\{2;3\\}$.",
+   "variant": false
+  },
+  {
+   "code": "7jmnk6",
+   "anchor": "7jmnk6-010-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "skill": "Hình hộp chữ nhật",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số cạnh của một hình hộp chữ nhật là",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer": "D",
+   "solution": "Một hình hộp chữ nhật có $6$ mặt, $8$ đỉnh và $12$ cạnh.",
+   "variant": false
+  },
+  {
+   "code": "baw6b6",
+   "anchor": "baw6b6-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Giá trị lượng giác của góc đặc biệt",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giá trị của $\\sin 30^\\circ$ bằng bao nhiêu?",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{\\sqrt{3}}{2}$",
+    "$1$",
+    "$\\dfrac{\\sqrt{2}}{2}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sin 30^\\circ = \\dfrac{1}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "baw6b6",
+   "anchor": "baw6b6-001-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g9/intro-to-circles",
+   "skill": "Tâm đối xứng của đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đường tròn có mấy tâm đối xứng?",
+   "options": [
+    "Không có.",
+    "Một.",
+    "Hai.",
+    "Vô số."
+   ],
+   "answer": "B",
+   "solution": "Đường tròn là hình có tâm đối xứng và tâm đối xứng duy nhất chính là tâm của đường tròn đó.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Miền nghiệm bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm $P(3;-2)$ không thuộc miền nghiệm của bất phương trình nào sau đây?",
+   "options": [
+    "$x-5y \\ge 3$",
+    "$2x+7y > 1$",
+    "$x+y < 3$",
+    "$3x+2y < 7$"
+   ],
+   "answer": "B",
+   "solution": "Tại $P(3;-2)$, ta có $2x+7y=6-14=-8<1$ nên bất phương trình $2x+7y>1$ không thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "bnflhy",
+   "anchor": "bnflhy-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g10/triangle-relations",
+   "skill": "Định lí côsin và sin",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $BC = a$, $AC = b$. Mệnh đề nào dưới đây đúng?",
+   "options": [
+    "$\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B}$",
+    "$\\dfrac{a}{\\cos A} = \\dfrac{b}{\\cos B}$",
+    "$\\dfrac{a}{\\sin A} = \\dfrac{\\sin B}{b}$",
+    "$\\dfrac{a}{\\cos A} = \\dfrac{\\cos B}{b}$"
+   ],
+   "answer": "A",
+   "solution": "Theo định lí sin trong tam giác $ABC$, ta có $\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B}$.",
+   "variant": false
+  },
+  {
+   "code": "c3iwrl",
+   "anchor": "c3iwrl-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Quy tắc chuyển vế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Mô tả quy tắc chuyển vế qua đẳng thức $-\\dfrac{5}{9} + x = \\dfrac{4}{9}$ ta được:",
+   "options": [
+    "$x = \\dfrac{4}{9} - \\dfrac{5}{9}$",
+    "$x = \\dfrac{5}{9} - \\dfrac{4}{9}$",
+    "$x = -\\dfrac{5}{9} - \\dfrac{4}{9}$",
+    "$x = \\dfrac{4}{9} + \\dfrac{5}{9}$"
+   ],
+   "answer": "D",
+   "solution": "Chuyển số $-\\dfrac{5}{9}$ từ vế trái sang vế phải và đổi dấu ta được $x = \\dfrac{4}{9} + \\dfrac{5}{9}$.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Không gian mẫu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bạn Hòa gieo một đồng xu một lần, không gian mẫu có bao nhiêu phần tử?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": "A",
+   "solution": "Hai kết quả có thể xảy ra là sấp và ngửa.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Không gian mẫu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bạn Hòa gieo một đồng xu hai lần, không gian mẫu có bao nhiêu phần tử?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "D",
+   "solution": "Mỗi lần gieo có hai kết quả, nên hai lần gieo có $2\\cdot2=4$ kết quả có thứ tự.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Không gian mẫu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "An gieo một con xúc xắc sáu mặt một lần và ghi lại số chấm. Không gian mẫu có bao nhiêu phần tử?",
+   "options": [
+    "1",
+    "3",
+    "6",
+    "12"
+   ],
+   "answer": "C",
+   "solution": "$\\Omega=\\{1;2;3;4;5;6\\},\\quad |\\Omega|=6$.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g11/trig-function-graphs",
+   "skill": "Hàm số lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hàm số sau, hàm số nào là hàm số chẵn?",
+   "options": [
+    "$y = \\sin x$",
+    "$y = \\cot x$",
+    "$y = \\tan x$",
+    "$y = \\cos x$"
+   ],
+   "answer": "D",
+   "solution": "$\\cos(-x)=\\cos x,\\ \\forall x\\in\\mathbb R$.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Phương trình lượng giác cơ bản",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình $\\sin x = 0$ có nghiệm là",
+   "options": [
+    "$x = k\\pi \\;(k \\in \\mathbb{Z})$",
+    "$x = \\dfrac{\\pi}{2} + k2\\pi \\;(k \\in \\mathbb{Z})$",
+    "$x = \\dfrac{\\pi}{2} + k\\pi \\;(k \\in \\mathbb{Z})$",
+    "$x = -\\dfrac{\\pi}{2} + k2\\pi \\;(k \\in \\mathbb{Z})$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình $\\sin x = 0$ có nghiệm là $x = k\\pi \\;(k \\in \\mathbb{Z})$.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Giải bất phương trình lôgarit",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tất cả các nghiệm của bất phương trình $\\log_{\\frac{1}{3}}(2x-5) \\geq 3$ là",
+   "options": [
+    "$x \\leq \\dfrac{68}{27}$",
+    "$\\dfrac{5}{2} < x \\leq \\dfrac{68}{27}$",
+    "$x \\geq \\dfrac{68}{27}$",
+    "$3 \\leq x \\leq \\dfrac{68}{27}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $0<\\dfrac13<1$ nên $0<2x-5\\le\\dfrac1{27}\\Leftrightarrow\\dfrac52<x\\le\\dfrac{68}{27}$.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Giải phương trình lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình $\\tan x = \\sqrt{3}$ có tập nghiệm là",
+   "options": [
+    "$\\left\\{ \\pm \\dfrac{\\pi}{6} + k\\pi, k \\in \\mathbb{Z} \\right\\}$",
+    "$\\left\\{ \\dfrac{\\pi}{3} + k\\pi, k \\in \\mathbb{Z} \\right\\}$",
+    "$\\left\\{ -\\dfrac{\\pi}{6} + k\\pi, k \\in \\mathbb{Z} \\right\\}$",
+    "$\\left\\{ \\pm \\dfrac{\\pi}{3} + k\\pi, k \\in \\mathbb{Z} \\right\\}$"
+   ],
+   "answer": "B",
+   "solution": "Phương trình $\\tan x = \\sqrt{3} \\Leftrightarrow \\tan x = \\tan\\dfrac{\\pi}{3} \\Leftrightarrow x = \\dfrac{\\pi}{3} + k\\pi, k \\in \\mathbb{Z}$.",
+   "variant": false
+  },
+  {
+   "code": "f5fmid",
+   "anchor": "f5fmid-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Giá trị lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các hệ thức sau, hệ thức nào đúng?",
+   "options": [
+    "$\\sin 150^{\\circ} = \\dfrac{1}{2}$",
+    "$\\sin(-150^{\\circ}) = \\dfrac{1}{2}$",
+    "$\\tan 150^{\\circ} = \\sqrt{3}$",
+    "$\\cos 150^{\\circ} = -\\dfrac{1}{2}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sin 150^{\\circ} = \\sin(180^{\\circ} - 30^{\\circ}) = \\sin 30^{\\circ} = \\dfrac{1}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "f5fmid",
+   "anchor": "f5fmid-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g10/vector-basics",
+   "skill": "Vectơ trong hình bình hành",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình bình hành $ABCD$. Hỏi vectơ nào sau đây bằng $\\vec{AB}$?",
+   "options": [
+    "$\\vec{CD}$",
+    "$\\vec{BA}$",
+    "$\\vec{DC}$",
+    "$\\vec{BC}$"
+   ],
+   "answer": "C",
+   "solution": "Trong hình bình hành $ABCD$, ta có $\\vec{AB} = \\vec{DC}$.",
+   "variant": false
+  },
+  {
+   "code": "f5fmid",
+   "anchor": "f5fmid-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào là bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2x + y = 3$",
+    "$x - y > 2$",
+    "$x^2 - y > 2$",
+    "$x^2 + y^2 > 1$"
+   ],
+   "answer": "B",
+   "solution": "$x-y>2$ là bất phương trình có hai ẩn và cả hai ẩn đều có bậc nhất.",
+   "variant": false
+  },
+  {
+   "code": "f5lpo5",
+   "anchor": "f5lpo5-008-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Góc kề bù",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hai góc kề bù có tổng số đo bằng",
+   "options": [
+    "30°.",
+    "45°.",
+    "90°.",
+    "180°."
+   ],
+   "answer": "D",
+   "solution": "Hai góc kề bù có tổng số đo bằng 180°.",
+   "variant": false
+  },
+  {
+   "code": "f5lpo5",
+   "anchor": "f5lpo5-008-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g7/congruent-triangles-sss",
+   "skill": "Tam giác bằng nhau",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác ABC và DEF có AB = EF; BC = FD; AC = ED. Khi đó:",
+   "options": [
+    "$\\Delta ABC = \\Delta EFD$.",
+    "$\\Delta ABC = \\Delta FED$.",
+    "$\\Delta ABC = \\Delta DEF$.",
+    "$\\Delta ABC = \\Delta FDE$."
+   ],
+   "answer": "A",
+   "solution": "Theo giả thiết AB = EF, BC = FD, AC = ED, ta có $\\Delta ABC = \\Delta EFD$ (c.c.c).",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g10/trig-ratios-0-180",
+   "skill": "Giá trị lượng giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đẳng thức sai trong các đẳng thức sau:",
+   "options": [
+    "$\\cos 120^\\circ = -\\dfrac{1}{2}$",
+    "$\\cos 135^\\circ = \\dfrac{\\sqrt{2}}{2}$",
+    "$\\sin 120^\\circ = \\dfrac{\\sqrt{3}}{2}$",
+    "$\\sin 135^\\circ = \\dfrac{\\sqrt{2}}{2}$"
+   ],
+   "answer": "B",
+   "solution": "$\\cos135^\\circ=-\\cos45^\\circ=-\\dfrac{\\sqrt2}{2}\\ne\\dfrac{\\sqrt2}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "fiau4r",
+   "anchor": "fiau4r-004-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g11/addition-rule",
+   "skill": "Công thức cộng xác suất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $A, B$ là hai biến cố xung khắc. Đẳng thức nào sau đây đúng?",
+   "options": [
+    "$P(A \\cup B) = P(A) \\cdot P(B)$",
+    "$P(A \\cup B) = P(A) + P(B)$",
+    "$P(A \\cap B) = P(A) + P(B)$",
+    "$P(A \\cup B) = P(A) - P(B)$"
+   ],
+   "answer": "B",
+   "solution": "Với hai biến cố xung khắc, ta có $P(A \\cup B) = P(A) + P(B)$.",
+   "variant": false
+  },
+  {
+   "code": "frrgdp",
+   "anchor": "frrgdp-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g10/quadratic-function",
+   "skill": "Trục đối xứng parabol",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đồ thị hàm số $y=ax^2+bx+c (a \\neq 0)$ là một đường parabol có trục đối xứng là đường thẳng",
+   "options": [
+    "$y=-\\frac{b}{2a}$",
+    "$x=\\frac{b}{2a}$",
+    "$x=-\\frac{b}{2a}$",
+    "$x=-\\frac{b}{a}$"
+   ],
+   "answer": "C",
+   "solution": "Trục đối xứng của parabol $y=ax^2+bx+c$ là đường thẳng $x=-\\frac{b}{2a}$.",
+   "variant": false
+  },
+  {
+   "code": "frrgdp",
+   "anchor": "frrgdp-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/functions",
+   "skill": "Tìm tập xác định",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tập xác định $D$ của hàm số $y=\\frac{2x}{x+1}$ là:",
+   "options": [
+    "$D=(-\\infty; -1)$",
+    "$D=\\mathbb{R} \\setminus \\{1\\}$",
+    "$D=\\mathbb{R} \\setminus \\{-1\\}$",
+    "$D=(-1; +\\infty)$"
+   ],
+   "answer": "C",
+   "solution": "Hàm số xác định khi mẫu thức khác 0, tức là $x+1 \\neq 0 \\iff x \\neq -1$. Vậy $D=\\mathbb{R} \\setminus \\{-1\\}$.",
    "variant": false
   }
  ]
