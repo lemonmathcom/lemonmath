@@ -12,17 +12,17 @@ minutes: 15
 
 Mai has $4$ boxes of pencils, with $12$ pencils in each box. How many pencils does Mai have altogether?
 
-You do not know a $12$ times table, so how can we tell how many pencils Mai has? Do not worry: you do not need a new table. We only need to split that number into parts that are easy to multiply. The same idea works for many other two-digit numbers.
+Imagine Mai tying a bundle of ten pencils in each box and leaving the rest loose. If you count the bundles first and the loose pencils next, do you need to know the $12$ times table?
 
 ## Let's explore
 
-Look closely at the number $12$. It is $1$ ten and $2$ ones, so $12=10+2$. Each box has $10+2$ pencils, so $4$ boxes have:
+Each box holds $12$ pencils. That is $1$ ten and $2$ ones, so $12=10+2$. With $10+2$ pencils in each box, the $4$ boxes give us:
 
 - $10\times4=40$ pencils: the tens part;
 - $2\times4=8$ pencils: the ones part;
 - $40+8=48$ pencils: we add the parts together.
 
-So $12\times4=48$. Notice what we did: we multiplied each part and then added. That idea sits behind the method you are about to learn.
+So $12\times4=48$. You multiplied each part separately and added the results. The same idea works when you write the multiplication in columns.
 
 ![Four rows of 12 dots each show 10 blue and 2 orange dots per row, making 40 blue and 8 orange dots in all.](/assets/img/lesson-figures/multiply-twelve-by-four.svg)
 
@@ -106,17 +106,17 @@ Many learners slip here, so when you finish, read the question again and check t
 
 ## Summary
 
-- A two-digit number is tens and ones: $24=20+4$.
+- Split a two-digit number into tens and ones, as in $24=20+4$.
 - Multiply the ones first, then the tens.
 - If the product of the ones is $10$ or more, write the ones digit and carry the tens.
-- A problem with several equal groups needs multiplication; remember the unit in the answer.
+- Multiply to find the total in equal groups. Include the unit in your answer.
 At the start we asked how many pencils Mai has altogether. Now you can answer questions like that: split into tens and ones, multiply each part and add, or set it out in columns. A few more to practise will make it feel natural.
 
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get you started. Have a go on your own first, look at the hint if you are stuck, and open the solution last. Getting something wrong is fine: putting it right is how the method sticks.
 
-**A question to start with.** How many tens and ones make twenty-one?
+**A question to start with.** In twenty-one, which digit shows the tens and which shows the ones?
 
 :::exercise
 Work out $21\times4$.
@@ -125,7 +125,7 @@ Work out $21\times4$.
 **What you need:** multiply the ones first, then the tens; nothing is carried here.
 
 **Steps:**
-1. Work out $1\times4$.
+1. Start with the ones and calculate $1\times4$.
 2. Work out $2\times4$ for the tens.
 
 ::solution
@@ -152,7 +152,7 @@ Work out $13\times3$.
 
 **Steps:**
 1. Work out $3\times3$ and $1\times3$.
-2. Put the results together.
+2. Write each digit in its column.
 
 ::solution
 Set out the multiplication in columns and multiply digit by digit, starting with the ones.
@@ -177,7 +177,7 @@ Work out $18\times4$.
 **What you need:** if the product of the ones is $10$ or more, carry the tens.
 
 **Steps:**
-1. Work out $8\times4$, write the ones digit and carry the tens.
+1. Work out $8\times4$. Which digit goes in the ones column? How many tens do you carry?
 2. Work out $1\times4$ and add the carry.
 
 ::solution
@@ -203,7 +203,7 @@ Work out $25\times3$.
 **What you need:** multiply the ones first, carry, then multiply the tens.
 
 **Steps:**
-1. Work out $5\times3$.
+1. Work out $5\times3$. How many tens do you carry?
 2. Work out $2\times3$ and add the carry.
 
 ::solution
@@ -230,7 +230,7 @@ Write $>$, $<$ or $=$ in the box: $14\times5 \;\square\; 70$.
 
 **Steps:**
 1. Work out $14\times5$.
-2. Compare the result with $70$.
+2. Which sign compares your answer with $70$?
 
 ::solution
 To compare, we work out $14\times5$ first and then compare the result with $70$.
@@ -255,7 +255,7 @@ Each bag has $23$ marbles. How many marbles are in $4$ such bags?
 **What you need:** several equal bags: use multiplication.
 
 **Steps:**
-1. What do we know? $23$ marbles in each bag, $4$ bags. What is asked? The total number of marbles.
+1. Each bag holds $23$ marbles. With $4$ bags like this, how many equal groups do you have?
 2. Work out $23\times4$ and write the answer with its unit.
 
 ::solution
@@ -280,7 +280,7 @@ Remember the last lesson: a cuboid is built from small cubes in $4$ layers with 
 **What you need:** $4$ layers of $12$ cubes: multiply the number of cubes in a layer by the number of layers.
 
 **Steps:**
-1. Write the multiplication.
+1. How many cubes are in each layer?
 2. Work out $12\times4$.
 
 ::solution
@@ -306,7 +306,7 @@ Find the missing number: $\square\times4=52$.
 
 **Steps:**
 1. Write the division $52\div4$.
-2. Check with multiplication.
+2. Multiply by the known factor to check.
 
 ::solution
 In the multiplication $\square\times4=52$, $\square$ is the missing factor. To find a missing factor, we divide the product by the known factor.

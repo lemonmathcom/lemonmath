@@ -10,13 +10,13 @@ minutes: 15
 - Tìm góc vuông và góc không vuông trong hình vẽ và đồ vật quanh em.
 :::
 
-Góc của quyển vở, góc của tờ giấy và góc của cửa sổ đều có hình dạng giống nhau. Làm sao em biết chắc một góc có phải là "góc vuông" hay không?
+Em thử áp góc một tờ giấy vào góc quyển vở. Hai góc có khớp nhau không? Làm sao em biết chắc đó là những góc vuông?
 
-Mắt nhìn thì dễ nhầm, nhưng có một dụng cụ nhỏ giúp ta chắc chắn: cái ê-ke. Ta sẽ học gọi tên các phần của góc, rồi dùng ê-ke để kiểm tra góc vuông.
+Đôi khi nhìn bằng mắt, em thấy hai góc gần như giống hệt nhau. Mình cùng tìm đỉnh và hai cạnh của mỗi góc rồi dùng ê-ke để kiểm tra nhé.
 
 ## Cùng khám phá
 
-Em hãy nhìn hai lưỡi kéo, hai kim đồng hồ hay hai que gỗ chụm lại ở một điểm. Chỗ chúng chụm lại tạo thành một **góc**. Điểm chung đó gọi là **đỉnh** của góc, còn hai tia gọi là hai **cạnh** của góc.
+Em nhìn hai kim đồng hồ lúc ba giờ. Hãy tưởng tượng hai tia cùng xuất phát từ tâm đồng hồ, mỗi tia chạy dọc theo một kim. Hai tia ấy tạo thành một **góc**. Điểm chung là **đỉnh**, còn hai tia là hai **cạnh** của góc.
 
 Hình dưới là góc đỉnh $O$, hai cạnh là $OA$ và $OB$. Em thấy ở đỉnh $O$ có một ký hiệu hình vuông nhỏ không? Ký hiệu ấy cho biết đây là **góc vuông**.
 
@@ -46,7 +46,7 @@ Nhưng chỉ nhìn bằng mắt thì dễ nhầm, nhất là với góc gần vu
 
 1. Đặt đỉnh góc vuông của ê-ke trùng với đỉnh của góc cần kiểm tra.
 2. Cho một cạnh của ê-ke trùng với một cạnh của góc.
-3. Nhìn cạnh còn lại của ê-ke: nếu trùng với cạnh còn lại của góc thì đó là góc vuông.
+3. Em nhìn cạnh kia của ê-ke. Nếu cạnh này cũng trùng với cạnh còn lại của góc thì đó là góc vuông.
 
 :::theorem Góc vuông và góc không vuông
 Góc có đỉnh và hai cạnh. Góc là **góc vuông** khi khớp đúng với góc của ê-ke: hai cạnh trùng hai cạnh của ê-ke. Nếu một cạnh của ê-ke hở ra hoặc lệch vào trong thì đó là **góc không vuông**.
@@ -144,9 +144,9 @@ Vậy chữ $L$ có góc vuông, chữ $V$ không có.
 - Góc có một đỉnh và hai cạnh; đỉnh là điểm chung của hai cạnh.
 - Dùng ê-ke để kiểm tra góc vuông: hai cạnh của góc phải trùng hai cạnh của ê-ke.
 - Góc không khớp ê-ke là góc không vuông.
-- Độ dài cạnh không làm đổi việc góc có vuông hay không.
+- Kéo dài các cạnh của một góc vuông, em vẫn có góc vuông.
 - Đừng chỉ nhìn bằng mắt; hãy dùng ê-ke.
-Quay lại câu hỏi đầu bài: muốn biết chắc một góc có phải góc vuông hay không, em đặt ê-ke vào mà kiểm tra. Lần sau gặp một góc, em cứ thử đặt ê-ke vào xem nhé.
+Bây giờ em thử kiểm tra góc tờ giấy và góc quyển vở. Đặt đỉnh góc vuông của ê-ke đúng vào từng góc. Cả hai cạnh có khớp không?
 
 ## Luyện tập
 
@@ -165,7 +165,7 @@ c) Điểm nào là điểm chung của hai cạnh?
 **Kiến thức:** đỉnh là điểm chung của hai cạnh.
 
 **Gợi ý các bước:**
-1. Hai cạnh $KA$, $KB$ cùng có điểm nào?
+1. Hai cạnh $KA$ và $KB$ cùng bắt đầu ở đâu?
 2. Điểm đó là đỉnh.
 
 ::solution
@@ -196,7 +196,7 @@ c) Cạnh còn lại của góc nằm lọt vào trong góc của ê-ke.
 
 **Gợi ý các bước:**
 1. Hai cạnh của góc có trùng hai cạnh của ê-ke không?
-2. Nếu hở hoặc lệch thì không vuông.
+2. Nếu cạnh kia lệch đi thì góc không vuông.
 
 ::solution
 Để kiểm tra một góc có phải góc vuông hay không, em đặt ê-ke sao cho đỉnh góc vuông của ê-ke trùng với đỉnh của góc, một cạnh của ê-ke trùng với một cạnh của góc. Sau đó em xem cạnh còn lại của ê-ke có trùng với cạnh còn lại của góc hay không.
@@ -219,7 +219,7 @@ Em hãy nhớ lại bài trước về hình tròn. Hình tròn tâm $O$ có bá
 **Kiến thức:** mọi bán kính của một hình tròn bằng nhau.
 
 **Gợi ý các bước:**
-1. $OA$ và $OB$ là đoạn thẳng gì?
+1. $OA$ và $OB$ nối tâm với những điểm nào?
 2. Dùng bán kính đã cho.
 
 ::solution
@@ -247,7 +247,7 @@ d) Mái nhà hình chữ A.
 **Kiến thức:** dùng ê-ke để kiểm tra góc vuông.
 
 **Gợi ý các bước:**
-1. Hình dung đặt ê-ke vào từng góc.
+1. Em thử hình dung đặt ê-ke vào từng góc.
 2. Chọn những góc khớp ê-ke.
 
 ::solution
@@ -274,7 +274,7 @@ Hai góc vuông: một góc có hai cạnh dài $3$ cm, góc kia có hai cạnh 
 
 **Gợi ý các bước:**
 1. Cả hai góc có khớp ê-ke không?
-2. Độ dài cạnh có ảnh hưởng đến việc góc vuông không?
+2. Cạnh dài hơn thì góc có còn khớp với ê-ke không?
 
 ::solution
 Cả hai góc đều là góc vuông. Mọi góc vuông đều bằng nhau, vì khi đặt chồng lên nhau thì hai cạnh của chúng trùng khít.
@@ -294,7 +294,7 @@ Nam nói: "Góc này trông giống góc vuông nên đó là góc vuông". Nam 
 
 **Gợi ý các bước:**
 1. Mắt có thể nhầm không?
-2. Dùng dụng cụ nào để chắc chắn?
+2. Em sẽ dùng gì để kiểm tra lại?
 
 ::solution
 Nam chỉ nhìn bằng mắt. Mắt có thể nhầm một góc gần vuông với góc vuông, nên chỉ nhìn "trông giống" thì chưa thể kết luận đó là góc vuông.
@@ -322,7 +322,7 @@ b) Hai kim đồng hồ lúc $3$ giờ đúng tạo thành góc gì?
 
 **Gợi ý các bước:**
 1. Hình dung đặt ê-ke vào chỗ hai nét gặp nhau.
-2. Kết luận theo ê-ke.
+2. Hai cạnh có khớp ê-ke không?
 
 ::solution
 a) Ta kiểm tra chỗ hai nét gặp nhau của từng chữ cái bằng ê-ke.
@@ -346,7 +346,7 @@ Một tờ giấy hình chữ nhật có $4$ góc vuông. Em cắt bỏ một g�
 
 **Gợi ý các bước:**
 1. Đếm $4$ góc vuông ban đầu.
-2. Một góc bị cắt đi, hai góc mới xuất hiện ở chỗ cắt nhưng không vuông.
+2. Một góc đã bị cắt đi. Em thử đặt ê-ke vào từng góc mới ở hai đầu vết cắt.
 
 ::solution
 Tờ giấy hình chữ nhật ban đầu có $4$ góc vuông.

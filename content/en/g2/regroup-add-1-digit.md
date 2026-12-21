@@ -17,9 +17,9 @@ young: true
 ✏️ 5
 :::
 
-Start with $17$ pencils. Add $5$. Regroup $7+5=12$ loose pencils into one ten and two ones.
+Start with $17$ pencils and add $5$ more. Look at the $7+5=12$ loose pencils. You can bundle ten and leave two loose.
 
-Write $2$ ones and carry $1$ ten. So $17+5=22$.
+Write $2$ in the ones place. The new bundle means you carry $1$ ten. So $17+5=22$.
 
 ## Try together 1
 
@@ -39,7 +39,7 @@ Ones · $6+8=14$. Write $4$ and carry $1$. Tens · $4+0+1=5$. $46+8=54$.
 $69+7=\square$
 
 ::hint
-Bundle ten loose sticks when you can.
+Combine nine and seven. How many are loose after bundling ten?
 
 ::solution
 Ones · $9+7=16$. Write $6$ and carry $1$. Tens · $6+0+1=7$. $69+7=76$.
@@ -49,7 +49,7 @@ Ones · $9+7=16$. Write $6$ and carry $1$. Tens · $6+0+1=7$. $69+7=76$.
 $24+8=\square$
 
 ::hint
-Bundle ten loose sticks when you can.
+Add four and eight. Where does the new bundle go?
 
 ::solution
 Ones · $4+8=12$. Write $2$ and carry $1$. Tens · $2+0+1=3$. $24+8=32$.
@@ -61,7 +61,7 @@ Ones · $4+8=12$. Write $2$ and carry $1$. Tens · $2+0+1=3$. $24+8=32$.
 $37+5=\square$
 
 ::hint
-Bundle ten loose sticks when you can.
+Seven plus five matches the pencil example. How many tens do you start with here?
 
 ::solution
 Ones · $7+5=12$. Write $2$ and carry $1$. Tens · $3+0+1=4$. $37+5=42$.
@@ -71,7 +71,7 @@ Ones · $7+5=12$. Write $2$ and carry $1$. Tens · $3+0+1=4$. $37+5=42$.
 $58+7=\square$
 
 ::hint
-Bundle ten loose sticks when you can.
+Combine eight and seven, then add the new ten to five tens.
 
 ::solution
 Ones · $8+7=15$. Write $5$ and carry $1$. Tens · $5+0+1=6$. $58+7=65$.
@@ -79,8 +79,8 @@ Ones · $8+7=15$. Write $5$ and carry $1$. Tens · $5+0+1=6$. $58+7=65$.
 
 ## Summary
 
-- Write $2$ ones and carry $1$ ten.
-- So $17+5=22$.
+- For these pencils, write $2$ ones and carry $1$ ten.
+- Counting the new bundle gives $17+5=22$.
 
 ## Check yourself
 
@@ -117,7 +117,7 @@ $38+5=43$.
 ## Play with your family
 
 :::game
-1. Tie ten sticks together.
-2. Add eight ones and then four more.
-3. Make a new bundle and count.
+1. Tie ten sticks together with string.
+2. Lay eight sticks beside the bundle, then add four more.
+3. Make another bundle. Count the bundles and loose sticks.
 :::

@@ -2412,13 +2412,13 @@ body:has(.print-lesson) .foot-print { display: none; }
 .home-simple .home-audiences b { display: none; }
 .home-simple .home-grades h2 { text-align: center; }
 .home-simple .gbadge { display: none; }
-/* "Học tiếp": a chunky Duolingo-like button under "Học sinh" (column 1, row 2), only on a device that has opened a lesson */
-.home-simple .home-audiences a.home-continue { grid-column: 1; grid-row: 2; display: flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 48px; margin-top: -2px; padding: 8px 10px; border: 0; border-radius: 14px; background: #58cc02; color: #fff; font-size: 1.05rem;
-  font-weight: 800; letter-spacing: .03em; text-transform: uppercase; text-decoration: none; box-shadow: 0 4px 0 #46a302; transition: transform .08s, box-shadow .08s; }
+/* "Học tiếp": a plain underlined text link under "Học sinh" (column 1, row 2), only on a device that has opened a lesson
+   (20/12/2026, owner: "học tiếp chỉ nên là 1 đường link, không nên là 1 nút"; before: a green Duolingo-like button) */
+.home-simple .home-audiences a.home-continue { grid-column: 1; grid-row: 2; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 36px; margin-top: -6px; padding: 2px 4px; border: 0; border-radius: 6px; background: none; color: var(--link); font-size: 1rem;
+  font-weight: 700; text-decoration: underline; text-underline-offset: 3px; box-shadow: none; }
 .home-simple .home-audiences a.home-continue[hidden] { display: none; }
-.home-simple .home-audiences a.home-continue:is(:hover, :focus-visible) { background: #61d800; color: #fff; }
-.home-simple .home-audiences a.home-continue:active { transform: translateY(4px); box-shadow: 0 0 0 #46a302; }
+.home-simple .home-audiences a.home-continue:is(:hover, :focus-visible) { background: none; color: var(--link); text-decoration-thickness: 2px; }
 .hc-arrow { display: inline-block; animation: hc-nudge 1.2s ease-in-out infinite; }
 @keyframes hc-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
 @media (prefers-reduced-motion: reduce) { .hc-arrow { animation: none; } }
@@ -2437,7 +2437,7 @@ body:has(.print-lesson) .foot-print { display: none; }
   .home-simple .home-lemon { width: 80px; margin-bottom: 10px; }
   .home-simple .home-audiences { gap: 8px; margin-bottom: 14px; }
   .home-simple .home-audiences a { min-height: 52px; padding: 8px 4px; font-size: 1.05rem; border-radius: 14px; }
-  .home-simple .home-audiences a.home-continue { min-height: 44px; font-size: .9rem; letter-spacing: 0; }
+  .home-simple .home-audiences a.home-continue { min-height: 36px; padding: 2px 4px; font-size: .95rem; }
   .home-new { margin-top: 14px; }
   .hn-list a { white-space: nowrap; }
 }

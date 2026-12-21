@@ -10,13 +10,13 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép nhân hoặc một phép chia.
 :::
 
-Mai xếp bánh vào hộp, mỗi hộp có $3$ chiếc và bạn ấy xếp được tất cả $5$ hộp. Hỏi Mai có bao nhiêu chiếc bánh?
+Mai xếp bánh vào hộp, mỗi hộp $3$ chiếc. Khi Mai xếp đầy $5$ hộp, làm thế nào để biết có tất cả bao nhiêu chiếc bánh?
 
-Em có thể cộng $3+3+3+3+3$. Cách đó đúng, nhưng dài và dễ nhầm khi có nhiều hộp. Bảng nhân $3$ cho em đáp số ngay, không phải cộng lại từng lần.
+Em có thể tính $3+3+3+3+3$. Nếu Mai xếp thêm nhiều hộp nữa, phép cộng sẽ dài lắm! Bảng nhân $3$ giúp em tìm tổng số bánh nhanh hơn.
 
 ## Cùng khám phá
 
-Ta cùng đếm số bánh khi Mai xếp thêm từng hộp, và để ý xem số bánh thay đổi thế nào.
+Em cùng Mai đếm bánh nhé. Mỗi khi Mai xếp đầy thêm một hộp, số bánh tăng thêm bao nhiêu?
 
 - $1$ hộp có $3$ chiếc bánh.
 - $2$ hộp có $3+3=6$ chiếc bánh.
@@ -24,9 +24,9 @@ Ta cùng đếm số bánh khi Mai xếp thêm từng hộp, và để ý xem s�
 - $4$ hộp có $9+3=12$ chiếc bánh.
 - $5$ hộp có $12+3=15$ chiếc bánh.
 
-Mỗi lần thêm một hộp, số bánh tăng thêm $3$. Vậy $5$ hộp có $15$ chiếc bánh, và ta viết $3\times 5=15$. Đó là phép nhân: gộp nhiều nhóm bằng nhau lại.
+Cứ thêm một hộp là có thêm $3$ chiếc bánh. Vậy $5$ hộp có $15$ chiếc bánh. Ta dùng phép nhân $3\times 5=15$ để tính tổng số bánh trong các nhóm bằng nhau.
 
-Bây giờ ta đi ngược lại. Mai có $15$ chiếc bánh, xếp mỗi hộp $3$ chiếc. Em đếm được $5$ hộp, và ta viết $15:3=5$. Phép chia trả lời câu hỏi: xếp được mấy hộp?
+Bây giờ em thử tính ngược lại nhé. Mai có $15$ chiếc bánh, xếp mỗi hộp $3$ chiếc. Mai xếp được $5$ hộp vì $15:3=5$. Trên tia số dưới đây, mỗi bước nhảy ứng với mấy chiếc bánh?
 
 :::graph Trên tia số: nhảy 5 lần, mỗi lần 3 đơn vị, đến 15
 alt: Tia số từ 0 đến 16, đánh dấu các điểm 0, 3, 6, 9, 12 và 15; đoạn từ 0 đến 15 được tô đậm
@@ -48,7 +48,7 @@ point: (15, 0) "15" below
 4. Trong $15:3=5$: $15$ là **số bị chia**, $3$ là **số chia**, $5$ là **thương**.
 :::
 
-Bảng dưới đây gom cả phép nhân lẫn phép chia. Mỗi dòng cho em một phép nhân và một phép chia đi cùng nhau, nên học một dòng là được hai kết quả. Em đọc thành tiếng vài lần cho quen nhé.
+Em đọc từng dòng của bảng từ trái sang phải nhé. Mỗi dòng có một phép nhân và một phép chia. Em thấy các số trong hai phép tính ấy đổi chỗ thế nào?
 
 | Bảng nhân 3 | Bảng chia 3 |
 |---|---|
@@ -63,11 +63,11 @@ Bảng dưới đây gom cả phép nhân lẫn phép chia. Mỗi dòng cho em m
 | $3\times 9=27$ | $27:3=9$ |
 | $3\times 10=30$ | $30:3=10$ |
 
-Em nhìn cột bên trái: đi xuống một dòng thì tích tăng thêm $3$. Còn muốn chia cho $3$, em không cần học thêm gì, chỉ cần nhớ phép nhân tương ứng ở cùng dòng.
+Nhìn xuống từng dòng ở cột bên trái, em thấy tích tăng thêm $3$ mỗi lần. Khi chia cho $3$, em thử tìm phép nhân đi cùng trên dòng đó nhé.
 
 ## Ví dụ
 
-Giả sử em chưa thuộc một phép nhân. Đừng lo: em lấy kết quả của dòng ngay trên rồi cộng thêm $3$ là xong.
+Nếu quên một tích, em thử lấy kết quả ở dòng ngay trên rồi cộng thêm $3$.
 
 :::example Tính $3\times 7$
 **Lời giải.** Dòng ngay trên là $3\times 6=18$. Mỗi dòng tăng thêm $3$, nên:
@@ -75,7 +75,7 @@ $$3\times 7=3\times 6+3=18+3=21.$$
 Vậy $3\times 7=21$.
 :::
 
-Giờ ta đi ngược lại để chia. Em nhớ: muốn chia, hãy tìm phép nhân tương ứng.
+Lần này em hãy tìm phép nhân nào giúp mình tính được phép chia nhé.
 
 :::example Tính $24:3$
 **Lời giải.** Em tìm số nhân với $3$ được $24$. Đếm thêm $3$: $3, 6, 9, 12, 15, 18, 21, 24$. Số $24$ đứng thứ $8$, nên $3\times 8=24$. Do đó:
@@ -83,7 +83,7 @@ $$24:3=8.$$
 Vậy $24:3=8$.
 :::
 
-Đây là một bài toán trong cuộc sống: có nhiều nhóm bằng nhau, nên ta dùng phép nhân.
+Mỗi nhóm có bao nhiêu vật? Có mấy nhóm như thế? Biết hai điều này, em có thể nhân để tìm tổng số vật.
 
 :::example Làm bó hoa
 Mỗi bó có $3$ bông hoa. Cô Lan làm $9$ bó. Hỏi cô Lan có tất cả bao nhiêu bông hoa?
@@ -93,7 +93,7 @@ $$3\times 9=3\times 8+3=24+3=27\ \text{(bông)}.$$
 Vậy cô Lan có tất cả $27$ bông hoa.
 :::
 
-Còn khi biết tổng số và số phần trong mỗi nhóm thì ta chia, để tìm xem có bao nhiêu nhóm.
+Nếu đã biết tổng số vật và số vật trong mỗi nhóm, em chia để tìm xem có bao nhiêu nhóm.
 
 :::example Xếp cam vào đĩa
 Có $21$ quả cam xếp vào các đĩa, mỗi đĩa $3$ quả. Hỏi xếp được bao nhiêu đĩa?
@@ -131,7 +131,7 @@ Chỗ này nhiều bạn hay nhầm, nên em cứ yên tâm: kiểm tra lại m�
 - $3\times 5=15$ nghĩa là $5$ nhóm, mỗi nhóm $3$.
 - Muốn chia cho $3$, em tìm phép nhân tương ứng: $3\times 8=24$ nên $24:3=8$.
 - Bài toán nhiều nhóm bằng nhau thì nhân; bài toán chia đều hoặc chia thành các nhóm thì chia. Nhớ ghi đơn vị trong đáp số.
-Quay lại bài toán của Mai: $5$ hộp, mỗi hộp $3$ chiếc bánh, là $3\times 5=15$ chiếc. Em nhớ: đi xuống một dòng thì thêm $3$, còn chia thì tìm phép nhân tương ứng. Các bài luyện tập bên dưới sẽ giúp em thuộc bảng nhân $3$.
+Mai xếp đầy $5$ hộp, mỗi hộp $3$ chiếc, nên có tất cả $3\times 5=15$ chiếc bánh. Mỗi hộp thêm vào làm số bánh tăng thêm $3$. Khi luyện bảng nhân $3$, em thử đọc cả phép chia đi cùng nhé.
 
 ## Luyện tập
 
@@ -144,7 +144,7 @@ Tính nhẩm: a) $3\times 5$; b) $3\times 8$.
 **Kiến thức:** đếm thêm $3$, hoặc lấy kết quả dòng ngay trên rồi cộng $3$.
 
 **Gợi ý các bước:**
-1. Câu a: đếm thêm $3$ năm lần.
+1. Ở câu a, em bắt đầu từ không rồi đếm thêm $3$ năm lần.
 2. Câu b: biết $3\times 7=21$, cộng thêm $3$.
 
 ::solution
@@ -165,7 +165,7 @@ Vậy $3\times5=15$; $3\times8=24$.
 Điền số còn thiếu vào dãy: $3, 6, 9, \square, 15, \square, 21$.
 
 ::hint
-**Kiến thức:** mỗi số trong dãy lớn hơn số đứng trước nó $3$ đơn vị.
+**Kiến thức:** em nhìn hai số liền nhau trong dãy nhé. Số sau lớn hơn số trước $3$ đơn vị.
 
 **Gợi ý các bước:**
 1. Số sau $9$ là $9+3$.
@@ -196,8 +196,8 @@ Tính: a) $18:3$; b) $27:3$.
 **Kiến thức:** muốn chia cho $3$, tìm phép nhân với $3$ có kết quả bằng số bị chia.
 
 **Gợi ý các bước:**
-1. Câu a: $3\times\square=18$.
-2. Câu b: $3\times\square=27$.
+1. Ở câu a, em cần điền số nào để được $3\times\square=18$?
+2. Ở câu b, em thử tìm số còn thiếu trong $3\times\square=27$.
 
 ::solution
 Muốn chia, em tìm phép nhân tương ứng trong bảng nhân $3$.
@@ -215,7 +215,7 @@ Vậy $18:3=6$; $27:3=9$.
 Điền dấu $>$, $<$ hoặc $=$ vào chỗ trống: $3\times 7 \;\square\; 20$.
 
 ::hint
-**Kiến thức:** tính phép nhân trước, rồi so sánh hai số.
+**Kiến thức:** trước khi chọn dấu, em cần biết giá trị của vế có phép nhân.
 
 **Gợi ý các bước:**
 1. Tính $3\times 7$.
@@ -240,8 +240,8 @@ Cô giáo chia đều $15$ cái bút cho $3$ bạn. Hỏi mỗi bạn được m
 **Kiến thức:** chia đều thì dùng phép chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Có $15$ cái bút, chia đều cho $3$ bạn. Đề hỏi gì? Mỗi bạn được mấy cái bút.
-2. Làm thế nào? Tính $15:3$, rồi thử lại bằng phép nhân.
+1. Cô chia đều $15$ cái bút cho $3$ bạn. Em cần tìm số bút của mỗi bạn.
+2. Em tính $15:3$ rồi nhân lại để kiểm tra.
 
 ::solution
 Bài giải
@@ -263,8 +263,8 @@ Mỗi hàng trong vườn trường có $3$ chậu cây. Vườn có $10$ hàng 
 **Kiến thức:** nhiều nhóm bằng nhau thì dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Mỗi hàng $3$ chậu, có $10$ hàng. Đề hỏi gì? Tất cả bao nhiêu chậu cây.
-2. Làm thế nào? Tính $3\times 10$ và ghi đơn vị.
+1. Mỗi hàng có $3$ chậu cây. Có $10$ hàng như vậy thì có tất cả bao nhiêu chậu?
+2. Em tính $3\times 10$ rồi ghi rõ đơn vị ở đáp số.
 
 ::solution
 Bài giải
@@ -284,7 +284,7 @@ Em hãy nhớ lại bài trước: tìm số hạng chưa biết. Tìm số thí
 **Kiến thức:** số hạng chưa biết bằng tổng trừ đi số hạng đã biết.
 
 **Gợi ý các bước:**
-1. Tính $3\times 7$ để biết tổng.
+1. Vế bên phải cho em biết tổng. Em tính $3\times 7$ trước nhé.
 2. Lấy tổng trừ đi $12$.
 
 ::solution
@@ -305,12 +305,12 @@ Vậy số thích hợp điền vào ô trống là $9$.
 Cô Hoa có $27$ quả táo, xếp đều vào các túi, mỗi túi $3$ quả. Cô cho bạn $4$ túi. Hỏi cô Hoa còn lại bao nhiêu quả táo?
 
 ::hint
-**Kiến thức:** bài này có ba bước: một phép chia, một phép trừ, rồi một phép nhân.
+**Kiến thức:** em chia để tìm số túi, trừ đi số túi đã cho rồi nhân để tìm số táo còn lại.
 
 **Gợi ý các bước:**
 1. Tìm số túi lúc đầu: $27:3$.
 2. Tìm số túi còn lại sau khi cho đi $4$ túi.
-3. Đổi số túi còn lại ra số quả táo.
+3. Mỗi túi có cùng số táo. Em nhân để tìm số táo trong các túi còn lại.
 
 ::solution
 Bài giải

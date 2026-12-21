@@ -15,13 +15,13 @@ young: true
 ✏️ 10
 :::
 
-Bundle $10$ pencils. Pack $10$ bundles into a box of one hundred.
+Try grouping the pencils so you can count them more easily. Tie $10$ pencils in a bundle and put $10$ bundles in a box. That makes a hundred pencils.
 
-Ten ones make a ten. Ten tens make a hundred. Ten hundreds make a thousand.
+Ten ones make one ten, and ten tens make one hundred. Keep grouping by tens and ten hundreds make one thousand.
 
 ## Look closely 1
 
-What do you notice?
+Look from left to right. How many copies of each block would you need to build the next one?
 
 ![Four place-value blocks representing 1, 10, 100, and 1,000](/assets/img/g2/g2-ones-tens-hundreds-thousands-01.svg)
 
@@ -43,7 +43,7 @@ Ten tens make one hundred. $100$.
 How many thousands in ten hundreds?
 
 ::hint
-Group in tens and count the groups.
+Picture ten boxes of a hundred pencils each. How many thousands is that?
 
 ::solution
 Ten hundreds make one thousand. $1000$.
@@ -53,7 +53,7 @@ Ten hundreds make one thousand. $1000$.
 Write the number for $5$ tens.
 
 ::hint
-Group in tens and count the groups.
+Write the tens digit. What goes in the ones place if none are loose?
 
 ::solution
 $5$ tens make $50$. Read it as fifty.
@@ -65,7 +65,7 @@ $5$ tens make $50$. Read it as fifty.
 $200$ is how many hundreds?
 
 ::hint
-Group in tens and count the groups.
+How many boxes of a hundred pencils would you need for this number?
 
 ::solution
 $2$ hundreds make $200$. Read it as two hundred.
@@ -75,7 +75,7 @@ $2$ hundreds make $200$. Read it as two hundred.
 Write the number for $6$ hundreds.
 
 ::hint
-Group in tens and count the groups.
+Write the hundreds digit first. What goes in the empty tens and ones places?
 
 ::solution
 $6$ hundreds make $600$. Read it as six hundred.
@@ -83,9 +83,9 @@ $6$ hundreds make $600$. Read it as six hundred.
 
 ## Summary
 
-- Ten ones make a ten.
-- Ten tens make a hundred.
-- Ten hundreds make a thousand.
+- Group ten ones to make one ten.
+- Group ten tens to make one hundred.
+- Group ten hundreds to make one thousand.
 
 ## Check yourself
 
@@ -122,7 +122,7 @@ $10\times 10=100$.
 ## Play with your family
 
 :::game
-1. Draw and circle ten dots.
-2. Make ten such circles.
-3. Count the dots in tens.
+1. Draw ten dots together and circle the group.
+2. Make ten circles in all, each with ten dots.
+3. Point to each circle and count the dots by tens.
 :::

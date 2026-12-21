@@ -15,13 +15,13 @@ young: true
 🍪 5 2
 :::
 
-Share $10$ biscuits between $2$ plates. Each gets $5$. Put $5$ on each plate and you need $2$ plates.
+Share $10$ biscuits equally between $2$ plates. Each plate gets $5$. Now put $5$ biscuits on each plate. You need exactly $2$ plates.
 
-Use $5\times2=10$. We get $10:2=5$ and $10:5=2$.
+The plates show $5\times2=10$. This one multiplication fact gives us $10:2=5$ and $10:5=2$.
 
 ## Look closely 1
 
-What do you notice?
+Read down each column. What happens to the answer as the first number increases by two?
 
 | From $2\div2$ to $10\div2$ | From $12\div2$ to $20\div2$ |
 |---|---|
@@ -33,7 +33,7 @@ What do you notice?
 
 ## Look closely 2
 
-What do you notice?
+Each plate holds five biscuits. How does the number of plates change when you add five more biscuits?
 
 | From $5\div5$ to $25\div5$ | From $30\div5$ to $50\div5$ |
 |---|---|
@@ -61,7 +61,7 @@ Use multiplication. $5\times 4=20$. $20:5=4$.
 $18:2=\square$
 
 ::hint
-Find a multiplication that gives the starting number.
+Think of the two times table. Two times what makes eighteen?
 
 ::solution
 Use multiplication. $2\times 9=18$. $18:2=9$.
@@ -71,7 +71,7 @@ Use multiplication. $2\times 9=18$. $18:2=9$.
 $35:5=\square$
 
 ::hint
-Find a multiplication that gives the starting number.
+Count in fives to thirty-five. How many groups did you count?
 
 ::solution
 Use multiplication. $5\times 7=35$. $35:5=7$.
@@ -83,7 +83,7 @@ Use multiplication. $5\times 7=35$. $35:5=7$.
 $14:2=\square$
 
 ::hint
-Find a multiplication that gives the starting number.
+Imagine arranging fourteen sticks in pairs. How many pairs can you make?
 
 ::solution
 Use multiplication. $2\times 7=14$. $14:2=7$.
@@ -93,7 +93,7 @@ Use multiplication. $2\times 7=14$. $14:2=7$.
 $50:5=\square$
 
 ::hint
-Find a multiplication that gives the starting number.
+Find the fact in the five times table that gives fifty.
 
 ::solution
 Use multiplication. $5\times 10=50$. $50:5=10$.
@@ -101,8 +101,8 @@ Use multiplication. $5\times 10=50$. $50:5=10$.
 
 ## Summary
 
-- Use $5\times2=10$.
-- We get $10:2=5$ and $10:5=2$.
+- The two plates of biscuits show $5\times2=10$.
+- Use that fact to work out $10:2=5$ and $10:5=2$.
 
 ## Check yourself
 
@@ -139,7 +139,7 @@ $30:5=6$.
 ## Play with your family
 
 :::game
-1. Arrange twenty sticks in pairs.
-2. Count the pairs.
-3. Regroup in fives and count.
+1. Arrange twenty sticks in pairs together.
+2. Ask your child to count the pairs and say the division fact.
+3. Gather the sticks, put them in groups of five and count the groups.
 :::

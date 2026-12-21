@@ -16,9 +16,9 @@ young: true
 🍊 2
 :::
 
-Em cần lấy $5$ quả. Mở một túi mười. Giờ có $12$ quả rời. Lấy $5$ còn $7$.
+Em cần lấy $5$ quả cam, nhưng chỉ có hai quả rời. Mở một túi mười, em có $12$ quả rời. Lấy $5$ quả thì còn $7$ quả rời.
 
-Đổi một chục thành mười đơn vị. Còn một túi và bảy quả. Vậy $22-5=17$.
+Mở một túi là đổi một chục thành mười đơn vị. Còn một túi nguyên và bảy quả rời, nên $22-5=17$.
 
 ## Cùng làm 1
 
@@ -38,7 +38,7 @@ Em cần lấy $5$ quả. Mở một túi mười. Giờ có $12$ quả rời. L
 $81-7=\square$
 
 ::hint
-Thiếu que rời thì mở một bó.
+Một quả rời chưa đủ để lấy bảy. Em mở một túi rồi đếm lại số quả rời nhé.
 
 ::solution
 Đổi một chục. Đơn vị · $11-7=4$. Chục · $8-0-1=7$. $81-7=74$.
@@ -48,7 +48,7 @@ Thiếu que rời thì mở một bó.
 $46-9=\square$
 
 ::hint
-Thiếu que rời thì mở một bó.
+Sáu quả rời chưa đủ để lấy chín. Nếu mở một túi, còn mấy túi nguyên?
 
 ::solution
 Đổi một chục. Đơn vị · $16-9=7$. Chục · $4-0-1=3$. $46-9=37$.
@@ -60,7 +60,7 @@ Thiếu que rời thì mở một bó.
 $64-5=\square$
 
 ::hint
-Thiếu que rời thì mở một bó.
+Muốn lấy năm quả khi chỉ có bốn quả rời, em đổi một chục thế nào?
 
 ::solution
 Đổi một chục. Đơn vị · $14-5=9$. Chục · $6-0-1=5$. $64-5=59$.
@@ -70,7 +70,7 @@ Thiếu que rời thì mở một bó.
 $71-6=\square$
 
 ::hint
-Thiếu que rời thì mở một bó.
+Mở một túi rồi gộp với một quả rời. Bớt sáu quả và đếm lại số túi nguyên.
 
 ::solution
 Đổi một chục. Đơn vị · $11-6=5$. Chục · $7-0-1=6$. $71-6=65$.
@@ -78,9 +78,9 @@ Thiếu que rời thì mở một bó.
 
 ## Tóm tắt
 
-- Đổi một chục thành mười đơn vị.
-- Còn một túi và bảy quả.
-- Vậy $22-5=17$.
+- Khi thiếu đơn vị để trừ, em đổi một chục thành mười đơn vị.
+- Trong ví dụ, em còn một túi và bảy quả rời.
+- Vậy số cam còn lại là $22-5=17$ quả.
 
 ## Em tự kiểm tra
 
@@ -112,7 +112,7 @@ $12-7=5$, hàng chục $9-1=8$. Vậy $92-7=85$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bố mẹ vẽ hai hộp mười và ba chiếc bánh.
-2. Con lấy đi tám chiếc bằng cách mở một hộp.
-3. Kiểm tra bằng phép cộng.
+1. Bố mẹ vẽ hai hộp, mỗi hộp mười chiếc bánh, và ba chiếc bánh rời.
+2. Con mở một hộp rồi gạch đi tám chiếc bánh tất cả.
+3. Cộng số bánh còn lại với số đã lấy để kiểm tra.
 :::

@@ -16,13 +16,13 @@ young: true
 📦 1
 :::
 
-Mèo ở trên hộp. Hộp ở dưới mèo. Nếu đổi chỗ thì sao?
+Khi mèo ngồi trên hộp, hộp ở dưới mèo. Nếu mèo và hộp đổi chỗ, em sẽ tả vị trí của chúng thế nào?
 
-Chọn một vật làm mốc. Nói bên trái, bên phải, trước, sau, trên hoặc dưới vật đó.
+Em chọn một vật làm mốc rồi nói vật kia ở bên trái, bên phải, phía trước, phía sau, bên trên hay bên dưới vật đó.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Nhìn vào hình tròn, em thấy hình nào bên trái và hình nào bên phải?
 
 :::diagram Ba hình xếp hàng ngang
 alt: Ba hình xếp hàng ngang từ trái sang phải: hình vuông, hình tròn, hình tam giác
@@ -41,7 +41,7 @@ polygon P Q R
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Hình nào ở trên hình vuông, hình nào ở dưới?
 
 :::diagram Ba hình xếp hàng dọc
 alt: Ba hình xếp hàng dọc từ trên xuống dưới: hình tam giác, hình vuông, hình tròn
@@ -76,7 +76,7 @@ Bàn ở trên mèo.
 🍎 🍋 🍐. Quả nào ở giữa?
 
 ::hint
-Chọn vật làm mốc rồi nhìn sang hai bên.
+Em tìm quả có một quả khác ở mỗi bên nhé.
 
 ::solution
 Chanh nằm giữa táo và lê.
@@ -86,7 +86,7 @@ Chanh nằm giữa táo và lê.
 🍎 🍋 🍐. Bên phải chanh là gì?
 
 ::hint
-Chọn vật làm mốc rồi nhìn sang hai bên.
+Em chỉ vào quả chanh rồi nhìn sang bên phải.
 
 ::solution
 Nhìn sang phải thấy quả lê.
@@ -98,7 +98,7 @@ Nhìn sang phải thấy quả lê.
 An đứng trước Hà. Ai ở sau?
 
 ::hint
-Chọn vật làm mốc rồi nhìn sang hai bên.
+Em hình dung hai bạn xếp hàng. Nếu An đi trước thì ai đi sau?
 
 ::solution
 Hà đứng sau An.
@@ -108,7 +108,7 @@ Hà đứng sau An.
 Đặt bút lên sách. Vật nào ở dưới?
 
 ::hint
-Chọn vật làm mốc rồi nhìn sang hai bên.
+Vật nào đang đỡ vật kia?
 
 ::solution
 Sách ở dưới bút.
@@ -116,8 +116,8 @@ Sách ở dưới bút.
 
 ## Tóm tắt
 
-- Chọn một vật làm mốc.
-- Nói bên trái, bên phải, trước, sau, trên hoặc dưới vật đó.
+- Trước hết, em chọn một vật làm mốc.
+- Sau đó, em tả vị trí của vật kia so với vật làm mốc.
 
 ## Em tự kiểm tra
 
@@ -154,7 +154,7 @@ Nam là thứ tư, nên trước Nam có ba bạn.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Ngồi cạnh nhau và đặt ba đồ chơi thành hàng.
-2. Con tả món ở giữa.
-3. Bố mẹ đổi chỗ hai món rồi hỏi lại.
+1. Cả nhà ngồi cạnh nhau, xếp ba món đồ chơi thành một hàng ngang.
+2. Em kể tên món ở giữa và hai món ở hai bên.
+3. Đổi chỗ hai món rồi đố nhau xem món nào ở giữa.
 :::

@@ -16,13 +16,13 @@ young: true
 📦 4
 :::
 
-Each box holds $100$ pencils. Three boxes and five pencils cannot fill four boxes. So $305<400$.
+Each box holds $100$ pencils. Three full boxes and five loose pencils are still short of four full boxes. So $305<400$.
 
-Compare hundreds, then tens, then ones. Stop at the first different digit.
+Start with the hundreds. If they match, compare the tens, then the ones if needed. Stop at the first difference.
 
 ## Look closely 1
 
-What do you notice?
+Which marked point is farther right? Which number is greater?
 
 :::graph On the number line: 378 is to the right of 352, so 378 is greater than 352
 alt: A number line from 340 to 390 with the points 352 and 378 marked; the point 378 is to the right of the point 352
@@ -51,7 +51,7 @@ Compare the tens. $567>541$.
 $551\ \square\ 554$
 
 ::hint
-Find the first differing place from the left.
+The hundreds and tens match. Which place comes next?
 
 ::solution
 Compare the ones. $551<554$.
@@ -61,7 +61,7 @@ Compare the ones. $551<554$.
 $708\ \square\ 780$
 
 ::hint
-Find the first differing place from the left.
+The hundreds match. Which tens digit is greater?
 
 ::solution
 Compare the tens. $708<780$.
@@ -73,7 +73,7 @@ Compare the tens. $708<780$.
 $432\ \square\ 432$
 
 ::hint
-Find the first differing place from the left.
+Check each pair of digits. Do any differ?
 
 ::solution
 All digits match. $432=432$.
@@ -83,7 +83,7 @@ All digits match. $432=432$.
 Order from least to greatest. $345,304,350$
 
 ::hint
-Find the first differing place from the left.
+All three hundreds digits match. Use the tens to put the numbers in order.
 
 ::solution
 Compare the highest places first. $304<345<350$.
@@ -91,8 +91,8 @@ Compare the highest places first. $304<345<350$.
 
 ## Summary
 
-- Compare hundreds, then tens, then ones.
-- Stop at the first different digit.
+- Compare from left to right, starting with the hundreds.
+- At the first difference, the larger digit marks the greater number.
 
 ## Check yourself
 
@@ -129,7 +129,7 @@ $230+10=240$.
 ## Play with your family
 
 :::game
-1. Write two three-digit numbers.
-2. Reveal one place at a time from the left.
-3. Clap when you know which is greater.
+1. Write two three-digit numbers and cover each digit with a card.
+2. Reveal matching places together from left to right.
+3. The first player to spot the greater number claps and explains why.
 :::

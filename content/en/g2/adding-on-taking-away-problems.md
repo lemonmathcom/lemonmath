@@ -16,9 +16,9 @@ young: true
 📗 6
 :::
 
-Lan has $4$ books. Minh has $2$ more than Lan. Minh has $4+2=6$ books.
+Lan has $4$ books. Minh has $2$ more than Lan, so Minh has $4+2=6$ books.
 
-Add the difference to find the larger amount. Subtract it to find the smaller amount.
+Should your answer be larger or smaller? Add the difference to find the larger amount. Subtract it to find the smaller one.
 
 ## Try together 1
 
@@ -38,7 +38,7 @@ Subtract to find what remains. $12-4=8$ notebooks.
 Add $5$ pencils to $9$. Find the total.
 
 ::hint
-Should your answer be more or less than the starting amount?
+When you add more pencils, will you have more or fewer than before?
 
 ::solution
 $9+5=14$ pencils.
@@ -48,7 +48,7 @@ $9+5=14$ pencils.
 Lose $7$ of $16$ balls. How many remain?
 
 ::hint
-Should your answer be more or less than the starting amount?
+After you lose some balls, should your answer be larger or smaller?
 
 ::solution
 $16-7=9$ balls.
@@ -60,7 +60,7 @@ $16-7=9$ balls.
 Lan has $6$ marbles. Hà has $4$ more. How many has Hà?
 
 ::hint
-Should your answer be more or less than the starting amount?
+Hà has more marbles than Lan. Should you add or subtract the difference?
 
 ::solution
 Find the larger amount. $6+4=10$ marbles.
@@ -70,7 +70,7 @@ Find the larger amount. $6+4=10$ marbles.
 An has $13$ stickers. Tú has $5$ fewer. How many has Tú?
 
 ::hint
-Should your answer be more or less than the starting amount?
+Tú has fewer stickers than An. Whose total should you subtract the difference from?
 
 ::solution
 Find the smaller amount. $13-5=8$ stickers.
@@ -78,8 +78,8 @@ Find the smaller amount. $13-5=8$ stickers.
 
 ## Summary
 
-- Add the difference to find the larger amount.
-- Subtract it to find the smaller amount.
+- Add when you put more in or find the larger amount.
+- Subtract when you take some away or find the smaller amount.
 
 ## Check yourself
 
@@ -116,7 +116,7 @@ $14-4=10$.
 ## Play with your family
 
 :::game
-1. Make two piles of books.
-2. Tell a story about adding and removing books.
-3. Write the matching calculations.
+1. Make two piles with different numbers of books.
+2. Tell a story about adding books to a pile and taking some away.
+3. Ask your child to write a calculation for each change.
 :::

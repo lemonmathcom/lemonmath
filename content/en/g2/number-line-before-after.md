@@ -16,13 +16,13 @@ young: true
 🚗 1
 :::
 
-Start with $3$ cars and add $1$. The sum is $4$. Take away $1$. The difference is $3$.
+There are $3$ cars on the road. When $1$ more arrives, the sum is $4$. Then $1$ car leaves. The difference is $3$.
 
-Move one mark forward for the next number. Move one back for the previous number.
+On this number line, move one mark to the right to find the next number. Move one mark to the left to find the previous number.
 
 ## Look closely 1
 
-What do you notice?
+How do the numbers change as you move from one mark to the next on the right?
 
 :::graph A number line from 0 to 10
 alt: A horizontal number line with marks labelled from 0 to 10, evenly spaced
@@ -60,7 +60,7 @@ The addends are $7$ and $2$. The sum is $9$.
 Which number comes just before $30$?
 
 ::hint
-Read in order. Try stepping back or forward.
+Start at the given number and move one mark to the left.
 
 ::solution
 Step back once to $29$.
@@ -70,7 +70,7 @@ Step back once to $29$.
 Which number comes just after $49$?
 
 ::hint
-Read in order. Try stepping back or forward.
+Count forward one step from the given number.
 
 ::solution
 Step forward once to $50$.
@@ -82,7 +82,7 @@ Step forward once to $50$.
 Name the parts of $9-2=7$.
 
 ::hint
-Read in order. Try stepping back or forward.
+Which number did you start with? Which did you take away? What was left?
 
 ::solution
 Start with $9$, take away $2$, leave $7$. These are the minuend, subtrahend and difference.
@@ -92,7 +92,7 @@ Start with $9$, take away $2$, leave $7$. These are the minuend, subtrahend and 
 An is third. Who comes next in line?
 
 ::hint
-Read in order. Try stepping back or forward.
+Count the places in line up to the person just behind An.
 
 ::solution
 Count on one. The fourth child comes next.
@@ -100,8 +100,8 @@ Count on one. The fourth child comes next.
 
 ## Summary
 
-- Move one mark forward for the next number.
-- Move one back for the previous number.
+- The next number is one mark to the right on this line.
+- The previous number is one mark to the left.
 
 ## Check yourself
 
@@ -138,7 +138,7 @@ $30+1=31$.
 ## Play with your family
 
 :::game
-1. Draw a number line.
-2. Drive a toy car to a given number.
-3. Name both neighbours.
+1. Draw a number line together and label each mark.
+2. Call out a number away from the ends. Have your child drive a toy car to it.
+3. Ask your child to name the numbers just before and after the parking spot.
 :::

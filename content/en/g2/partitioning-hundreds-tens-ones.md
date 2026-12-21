@@ -17,13 +17,13 @@ young: true
 📕 5
 :::
 
-Three boxes of a hundred give $300$. Two stacks of ten give $20$. Add $5$ single books.
+Three boxes of a hundred books give $300$ books. Two stacks of ten give $20$ more. There are also $5$ loose books.
 
-Split a number by place value. Write $325=300+20+5$.
+Write the hundreds, tens and ones as a sum. For these books, $325=300+20+5$.
 
 ## Look closely 1
 
-What do you notice?
+What number do the hundreds blocks, tens rods and single cubes make together?
 
 ![Base-ten blocks showing three hundreds, four tens, and five ones](/assets/img/g2/g2-partitioning-hundreds-tens-ones-01.svg)
 
@@ -45,7 +45,7 @@ $6$ hundreds, $0$ tens, $4$ ones. $604=600+4$.
 Split $738$.
 
 ::hint
-What is each digit worth in its place?
+Find the value of each digit and write the values as a sum.
 
 ::solution
 Read it as seven hundred thirty-eight. $738=700+30+8$.
@@ -55,7 +55,7 @@ Read it as seven hundred thirty-eight. $738=700+30+8$.
 Write as a number. $400+80$
 
 ::hint
-What is each digit worth in its place?
+The sum shows hundreds and tens. What goes in the ones place?
 
 ::solution
 $4$ hundreds, $8$ tens, $0$ ones. $480=400+80$.
@@ -67,7 +67,7 @@ $4$ hundreds, $8$ tens, $0$ ones. $480=400+80$.
 Split $905$.
 
 ::hint
-What is each digit worth in its place?
+There are no tens. Which two place values do you need to add?
 
 ::solution
 Read it as nine hundred five. $905=900+5$.
@@ -77,7 +77,7 @@ Read it as nine hundred five. $905=900+5$.
 Write as a number. $200+30+1$
 
 ::hint
-What is each digit worth in its place?
+Read each part of the sum to find the hundreds, tens and ones.
 
 ::solution
 $2$ hundreds, $3$ tens, $1$ one. $231=200+30+1$.
@@ -85,8 +85,8 @@ $2$ hundreds, $3$ tens, $1$ one. $231=200+30+1$.
 
 ## Summary
 
-- Split a number by place value.
-- Write $325=300+20+5$.
+- Split the number into the values of its digits.
+- For the books, we write $325=300+20+5$.
 
 ## Check yourself
 
@@ -123,7 +123,7 @@ $700+6=706$.
 ## Play with your family
 
 :::game
-1. Write a three-digit number.
-2. Make three place-value cards for it.
-3. Put them together and check.
+1. Write a three-digit number on paper.
+2. Write the value of each digit on a separate card.
+3. Add the three values and check against the original number.
 :::

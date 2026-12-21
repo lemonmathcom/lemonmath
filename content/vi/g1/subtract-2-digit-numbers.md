@@ -16,9 +16,9 @@ young: true
 🖍️ 5
 :::
 
-Có $25$ bút. Tặng một hộp mười và $3$ bút rời. Còn một hộp và $2$ bút.
+Em có $25$ chiếc bút màu. Em tặng bạn một hộp mười chiếc và $3$ chiếc bút rời. Em còn một hộp và $2$ chiếc bút rời.
 
-Trừ đơn vị với đơn vị, chục với chục. Ta có $25-13=12$.
+Em trừ đơn vị với đơn vị trước, rồi trừ chục với chục. Vậy $25-13=12$.
 
 ## Cùng làm 1
 
@@ -38,7 +38,7 @@ Trừ đơn vị với đơn vị, chục với chục. Ta có $25-13=12$.
 $78-30=\square$
 
 ::hint
-Trừ từng cột, bắt đầu từ phải.
+Em bớt đi mấy đơn vị? Chữ số hàng đơn vị có thay đổi không?
 
 ::solution
 Đơn vị · $8-0=8$. Chục · $7-3=4$. $78-30=48$.
@@ -48,7 +48,7 @@ Trừ từng cột, bắt đầu từ phải.
 $69-25=\square$
 
 ::hint
-Trừ từng cột, bắt đầu từ phải.
+Em lấy chín trừ năm ở hàng đơn vị trước, rồi mới trừ ở hàng chục nhé.
 
 ::solution
 Đơn vị · $9-5=4$. Chục · $6-2=4$. $69-25=44$.
@@ -60,7 +60,7 @@ Trừ từng cột, bắt đầu từ phải.
 $47-34=\square$
 
 ::hint
-Trừ từng cột, bắt đầu từ phải.
+Em bắt đầu từ cột bên phải. Trừ xong các đơn vị, em chuyển sang cột nào?
 
 ::solution
 Đơn vị · $7-4=3$. Chục · $4-3=1$. $47-34=13$.
@@ -70,7 +70,7 @@ Trừ từng cột, bắt đầu từ phải.
 $84-60=\square$
 
 ::hint
-Trừ từng cột, bắt đầu từ phải.
+Em giữ nguyên số đơn vị. Ở hàng chục, em cần bớt đi mấy chục?
 
 ::solution
 Đơn vị · $4-0=4$. Chục · $8-6=2$. $84-60=24$.
@@ -78,8 +78,8 @@ Trừ từng cột, bắt đầu từ phải.
 
 ## Tóm tắt
 
-- Trừ đơn vị với đơn vị, chục với chục.
-- Ta có $25-13=12$.
+- Trừ đơn vị với đơn vị trước, rồi trừ chục với chục.
+- Chẳng hạn, ta có $25-13=12$.
 
 ## Em tự kiểm tra
 
@@ -116,7 +116,7 @@ $38-12=26$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Vẽ ba bó que và bảy que rời.
-2. Gạch đi một bó và bốn que.
-3. Con viết phép trừ.
+1. Bố mẹ cùng con vẽ ba bó, mỗi bó mười que, và bảy que rời.
+2. Con gạch đi một bó và bốn que rời.
+3. Con đếm số que còn lại rồi viết phép trừ bên cạnh hình vẽ.
 :::

@@ -10,21 +10,21 @@ young: true
 - Use the $6$ times table to divide by $6$.
 :::
 
-Mum buys eggs at the market. Each box holds $6$ eggs. How many eggs are in $3$ boxes? Let's find a quick way to count.
+Mum buys eggs at the market. Each box holds $6$ eggs. How could you quickly count all the eggs in $3$ boxes?
 
 ## Counting in groups of 6
 
-Each box is a group of $6$ eggs.
+Look at the boxes. Each one gives you a group of $6$ eggs.
 
 :::objects 3 boxes of eggs, 6 eggs in each box
 🥚 6 3
 :::
 
-Count box by box: $6$, then $12$, then $18$.
+Point to each box in turn and count the eggs so far. You get $6$, then $12$, then $18$.
 
-There are $3$ groups of $6$. We write $6\times3=18$.
+There are $3$ groups of $6$ eggs, so we write $6\times3=18$.
 
-Each time we add a box, the number of eggs goes up by $6$.
+If Mum buys one more box, count on another $6$ eggs.
 
 ## The 6 times table
 
@@ -38,7 +38,7 @@ Each time we add a box, the number of eggs goes up by $6$.
 | $36$ | $42$ | $48$ | $54$ | $60$ |
 :::
 
-A little trick: $6$ is double $3$. Take the $3$ times table and double it.
+Since $6$ is double $3$, try doubling each answer in the $3$ times table.
 
 :::example Work out $6\times4$
 **Solution.** You know $3\times4=12$. Double it: $12+12=24$.
@@ -48,7 +48,7 @@ So $6\times4=24$.
 
 ## From multiplying to dividing
 
-There are $24$ eggs. Mum puts them in boxes of $6$. How many boxes does she need?
+Now work backwards. Mum has $24$ eggs and puts $6$ in each box. How many boxes does she need?
 
 :::objects 24 eggs packed into 4 boxes
 🥚 6 4
@@ -71,7 +71,7 @@ So $24\div6=4$. Mum needs $4$ boxes.
 Work out $6\times2$, $6\times5$ and $6\times7$.
 
 ::hint
-Add $6$ each time: $6,\ 12,\ 18,\ \dots$
+Start at zero and count on by $6$. Follow the pattern $6,\ 12,\ 18,\ \dots$.
 
 ::solution
 $6\times2=12$.
@@ -85,7 +85,7 @@ $6\times7=42$.
 Each box holds $6$ eggs. How many eggs are in $5$ boxes?
 
 ::hint
-There are $5$ groups of $6$. Multiply.
+You have $5$ boxes of $6$ eggs each. Which operation gives you the total?
 
 ::solution
 Number of eggs: $6\times5=30$ (eggs).
@@ -97,7 +97,7 @@ Answer: $30$ eggs.
 Work out $18\div6$, $36\div6$ and $54\div6$.
 
 ::hint
-Look in the $6$ times table: $6$ times what gives that number?
+Read the $6$ times table backwards. What number times $6$ gives each dividend?
 
 ::solution
 $6\times3=18$, so $18\div6=3$.
@@ -111,7 +111,7 @@ $6\times9=54$, so $54\div6=9$.
 There are $42$ cakes, with $6$ cakes on each plate. How many plates are needed?
 
 ::hint
-Each plate is a group of $6$ cakes. Divide.
+Each plate holds $6$ cakes. Divide the total by the number of cakes on each plate.
 
 ::solution
 Number of plates: $42\div6=7$ (plates).
@@ -124,9 +124,9 @@ Answer: $7$ plates.
 ## Summary
 
 - The $6$ times table: $6,\ 12,\ 18,\ 24,\ 30,\ 36,\ 42,\ 48,\ 54,\ 60$.
-- One more group adds $6$ to the answer.
-- Trick: $6\times n$ is double $3\times n$.
-- From $6\times4=24$ we get $24\div6=4$.
+- Each extra group adds $6$ to the product.
+- To find $6\times n$, double the result of $3\times n$.
+- Knowing $6\times4=24$ helps you work out $24\div6=4$.
 
 ## Check yourself
 
@@ -165,10 +165,10 @@ $6\times5=30$, so $30\div6=5$ boxes.
 :::game
 **You need:** a handful of dried beans (or buttons) and a few bowls.
 
-1. The grown-up says a number from $1$ to $10$, for example "$4$ bowls".
-2. The child sets out $4$ bowls with $6$ beans in each.
-3. The child counts in groups: $6,\ 12,\ 18,\ 24$, and says "$6$ times $4$ is $24$".
-4. Swap: the child says a number, the grown-up sets out the bowls, and the child checks the counting.
+1. Choose a number from $1$ to $10$ and call out how many bowls to use, for example “$4$ bowls”.
+2. Your child sets out $4$ bowls and drops $6$ beans into each one.
+3. Point to each bowl and count $6,\ 12,\ 18,\ 24$ together. Say “$6$ times $4$ is $24$”.
+4. Swap roles. Your child calls out a number, then checks as you fill the bowls and count.
 
 Play for just $5$ minutes and stop while it is still fun.
 :::

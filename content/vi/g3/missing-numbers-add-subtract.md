@@ -10,21 +10,21 @@ minutes: 15
 - Thử lại kết quả và giải bài toán có lời văn dạng "tìm số ban đầu".
 :::
 
-Lan có một số hình dán trong hộp. Mẹ cho Lan thêm $7$ hình nữa, bây giờ Lan có $15$ hình. Lúc đầu trong hộp có bao nhiêu hình dán?
+Lan có sẵn một số hình dán trong hộp. Mẹ cho Lan thêm $7$ hình, thế là trong hộp có tất cả $15$ hình. Vậy lúc đầu Lan có bao nhiêu hình dán?
 
-Số hình lúc đầu thì ta chưa biết, nên ta để một ô trống và viết $\square+7=15$. Em có thể đoán thử, nhưng đoán thì dễ trật. Có một cách tìm số trong ô trống chắc chắn, không cần đoán. Ta cùng tìm cách ấy.
+Ta để trống chỗ ghi số hình lúc đầu và viết $\square+7=15$. Nếu lấy riêng những hình mẹ vừa cho ra khỏi hộp, em sẽ biết điều gì?
 
 ## Cùng khám phá
 
-Em còn nhớ bài trước chứ? Trong phép cộng $8+7=15$, các số $8$ và $7$ gọi là **số hạng**, số $15$ gọi là **tổng**.
+Em còn nhớ tên các số trong phép cộng $8+7=15$ không? Hai số $8$ và $7$ là **số hạng**, còn $15$ là **tổng**.
 
-Ta quay lại câu chuyện của Lan và xem từng phần:
+Ta thử chia số hình trong hộp của Lan thành hai phần nhé.
 
-- Cả hộp có $15$ hình sau khi mẹ cho thêm.
-- Phần mẹ cho thêm là $7$ hình.
-- Phần có lúc đầu là phần còn lại, nên ta lấy $15$ bớt đi $7$.
+- Sau khi mẹ cho thêm, trong hộp có tất cả $15$ hình.
+- Trong đó có $7$ hình mẹ vừa cho.
+- Để biết lúc đầu Lan có bao nhiêu hình, ta lấy $15$ bớt đi $7$.
 
-Vậy $15-7=8$. Lúc đầu Lan có $8$ hình dán. Trên tia số dưới đây, em cũng thấy đúng như vậy.
+Ta có $15-7=8$. Vậy lúc đầu Lan có $8$ hình dán. Trên tia số, em thử đếm xem đoạn có dấu hỏi dài bao nhiêu bước nhé.
 
 :::graph Trên tia số: đi từ 7 đến 15 là đi thêm 8 bước
 alt: Tia số từ 0 đến 15 đánh dấu các điểm 0, 7 và 15; đoạn từ 7 đến 15 có dấu hỏi chấm
@@ -37,7 +37,7 @@ point: (15, 0) "15" below
 label: (11, 0.5) "?"
 :::
 
-Em để ý chỗ này: biết tổng và một số hạng, muốn tìm số hạng còn lại thì ta làm phép trừ. Ta ghi nhớ như sau:
+Trong chuyện của Lan, ta đã biết tổng và một số hạng. Em thấy ta đã dùng phép tính nào để tìm số hạng còn lại?
 
 :::theorem Tìm số hạng chưa biết
 Số hạng chưa biết bằng tổng trừ đi số hạng đã biết.
@@ -57,11 +57,11 @@ Số trừ bằng số bị trừ trừ đi hiệu.
 Nếu $\square-7=8$ thì $\square=8+7=15$. Nếu $15-\square=8$ thì $\square=15-8=7$.
 :::
 
-Vì sao cách làm này đúng? Vì phép cộng và phép trừ "ngược nhau": cộng một số rồi trừ đi chính số ấy thì ta về lại số ban đầu. Vì thế người ta gọi đây là cách dùng phép tính ngược.
+Vì sao các quy tắc này đúng? Em thử cộng thêm một số rồi trừ đi chính số ấy xem. Em lại được số ban đầu! Đó là lí do ta gọi phép cộng và phép trừ là hai phép tính ngược nhau.
 
 ## Ví dụ
 
-Trước hết là số hạng chưa biết ở vị trí đầu.
+Trước hết, em thử tìm số hạng còn thiếu ở đầu phép cộng.
 
 :::example Tìm $\square$, biết $\square+6=14$
 **Lời giải.** $\square$ là số hạng chưa biết, nên ta lấy tổng trừ đi số hạng đã biết:
@@ -71,7 +71,7 @@ $$\square=14-6=8.$$
 Vậy $\square=8$.
 :::
 
-Số hạng chưa biết cũng có thể đứng ở vị trí thứ hai. Em đừng lo, cách làm không đổi.
+Lần này ô trống đứng sau dấu cộng. Em vẫn tìm số hạng chưa biết bằng cách nào?
 
 :::example Tìm $\square$, biết $9+\square=17$
 **Lời giải.** Lấy tổng trừ đi số hạng đã biết là $9$:
@@ -81,7 +81,7 @@ $$\square=17-9=8.$$
 Vậy $\square=8$.
 :::
 
-Giờ ta tìm số bị trừ. Em nhớ: lần này ta làm phép cộng.
+Khi ô trống đứng trước dấu trừ, em cần gộp phần còn lại với phần đã lấy đi để tìm số bị trừ.
 
 :::example Tìm $\square$, biết $\square-5=12$
 **Lời giải.** $\square$ là số bị trừ, nên ta lấy hiệu cộng với số trừ:
@@ -91,7 +91,7 @@ $$\square=12+5=17.$$
 Vậy $\square=17$.
 :::
 
-Còn số trừ chưa biết thì sao? Ta xem ví dụ sau.
+Nếu ô trống đứng sau dấu trừ thì sao? Lúc này em cần tìm số trừ.
 
 :::example Tìm $\square$, biết $20-\square=13$
 **Lời giải.** $\square$ là số trừ, nên ta lấy số bị trừ trừ đi hiệu:
@@ -101,7 +101,7 @@ $$\square=20-13=7.$$
 Vậy $\square=7$.
 :::
 
-Cuối cùng, ta dùng cách này cho một bài toán có lời văn, giống chuyện của Lan ở đầu bài.
+Bây giờ em thử tìm số còn thiếu trong một câu chuyện giống chuyện hình dán của Lan nhé.
 
 :::example Số viên bi
 Bình có một số viên bi. Bạn Nam cho Bình thêm $12$ viên, bây giờ Bình có $30$ viên. Hỏi lúc đầu Bình có bao nhiêu viên bi?
@@ -139,12 +139,12 @@ Chỗ này nhiều bạn hay nhầm. Em thử lại bằng cách đặt kết qu
 - Số hạng chưa biết = tổng − số hạng đã biết.
 - Số bị trừ chưa biết = hiệu + số trừ.
 - Số trừ chưa biết = số bị trừ − hiệu.
-- Luôn thử lại bằng cách đặt kết quả vào ô trống; ghi đơn vị khi giải bài toán có lời văn.
-Với chuyện của Lan ở đầu bài, ta lấy tổng trừ đi số hình mẹ cho thêm là ra số hình lúc đầu, không cần đoán nữa. Em nhớ thử lại, rồi làm thêm bài luyện tập cho quen tay nhé.
+- Đặt số vừa tìm được vào ô trống để thử lại. Với bài toán có lời văn, em nhớ ghi đơn vị.
+Quay lại hộp hình dán của Lan, em lấy tổng số hình trừ đi số hình mẹ cho thêm là tìm được số hình lúc đầu. Em thử cộng lại xem có đúng bằng số hình trong hộp bây giờ không nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong phép cộng, ô trống là số hạng hay tổng?
+**Gợi ý cho bài đầu.** Trước khi tính, em nhìn xem ô trống chỉ số hạng hay tổng nhé.
 
 :::exercise
 Tìm $\square$, biết $\square+8=15$.
@@ -154,7 +154,7 @@ Tìm $\square$, biết $\square+8=15$.
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Tổng là $15$, một số hạng là $8$.
-2. Lấy $15$ trừ $8$.
+2. Lấy $15$ trừ $8$ rồi điền kết quả vào ô trống để thử lại.
 
 ::solution
 Trong phép cộng $\square+8=15$, $\square$ là số hạng chưa biết. Muốn tìm số hạng chưa biết, ta lấy tổng trừ đi số hạng đã biết.
@@ -173,7 +173,7 @@ Vậy $\square=7$.
 Tìm $\square$, biết $24+\square=40$.
 
 ::hint
-**Kiến thức:** số hạng chưa biết bằng tổng trừ đi số hạng đã biết.
+**Kiến thức:** dù ô trống đứng sau dấu cộng, em vẫn lấy tổng trừ đi số hạng đã biết.
 
 **Gợi ý các bước:**
 1. Tổng là $40$, số hạng đã biết là $24$.
@@ -199,7 +199,7 @@ Em hãy nhớ lại phép cộng có nhớ: tính $46+28$. Rồi tìm $\square$,
 **Kiến thức:** cộng hàng đơn vị trước, nhớ $1$ chục khi được $10$ hoặc hơn. Số hạng chưa biết bằng tổng trừ số hạng đã biết.
 
 **Gợi ý các bước:**
-1. Tính $46+28$.
+1. Tính $46+28$ từ hàng đơn vị, nhớ chuyển sang hàng chục khi cần.
 2. So sánh kết quả với $74$ rồi tìm $\square$.
 
 ::solution
@@ -228,7 +228,7 @@ Tìm số bị trừ, biết số trừ là $9$ và hiệu là $30$, tức là $
 **Kiến thức:** số bị trừ bằng hiệu cộng số trừ.
 
 **Gợi ý các bước:**
-1. Hiệu là $30$, số trừ là $9$.
+1. Ô trống đứng trước dấu trừ. Em đã biết hiệu là $30$ và số trừ là $9$.
 2. Tính $30+9$ rồi thử lại.
 
 ::solution
@@ -257,7 +257,7 @@ c) $40-\square=15$.
 **Kiến thức:** xem $\square$ là số hạng, số bị trừ hay số trừ.
 
 **Gợi ý các bước:**
-1. Gọi tên $\square$ trong từng phép tính.
+1. Trong từng phép tính, em nhìn vị trí của $\square$ rồi gọi tên thành phần còn thiếu.
 2. Áp dụng quy tắc tương ứng.
 
 ::solution
@@ -285,7 +285,7 @@ Mai giải bài $63-\square=45$ như sau: "$\square=63+45=108$". Bạn Mai làm 
 **Kiến thức:** trong $63-\square=45$, $\square$ là số trừ.
 
 **Gợi ý các bước:**
-1. Số trừ chưa biết được tìm bằng phép tính nào?
+1. Để tìm số trừ, em cần lấy số bị trừ trừ đi số nào?
 2. Thử lại kết quả của Mai: $63-108$ có làm được không?
 
 ::solution
@@ -312,8 +312,8 @@ b) Buổi sáng cửa hàng bán $27$ kg gạo. Cả ngày cửa hàng bán đư
 **Kiến thức:** đọc đề, xem số cần tìm là số hạng, số bị trừ hay số trừ.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
-2. Viết phép tính có ô trống, tìm ô trống rồi ghi đáp số có đơn vị.
+1. Với mỗi câu chuyện, em hãy kể lại điều đã biết và điều cần tìm.
+2. Viết phép tính có ô trống, tìm số còn thiếu rồi ghi đáp số kèm đơn vị.
 
 ::solution
 Bài giải
@@ -347,7 +347,7 @@ b) $90-\square=47+16$.
 
 **Gợi ý các bước:**
 1. Tính $100-35$ và $47+16$.
-2. Tìm $\square$ bằng quy tắc tương ứng và thử lại.
+2. Xem $\square$ là thành phần nào, chọn quy tắc để tìm số đó rồi thử lại.
 
 ::solution
 a) Tính vế phải trước:

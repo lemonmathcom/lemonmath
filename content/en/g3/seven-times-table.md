@@ -10,21 +10,21 @@ young: true
 - Use the $7$ times table to divide by $7$.
 :::
 
-For every school day, your teacher gives you a star. A week has $7$ days. How many stars will you have after $3$ weeks?
+Imagine your teacher gives you a star for each day you study, including weekends. A week has $7$ days. If you earn a star every day for $3$ weeks, how many stars will you have?
 
 ## Counting in groups of 7
 
-Each week is a group of $7$ stars.
+Sort the stars by week. Each week gives you a group of $7$ stars.
 
 :::objects 3 weeks, 7 stars in each week
 ⭐ 7 3
 :::
 
-Count week by week: $7$, then $14$, then $21$.
+Count the stars you have at the end of each week. You get $7$, then $14$, then $21$.
 
-There are $3$ groups of $7$. We write $7\times3=21$.
+That makes $3$ groups of $7$ stars, so we write $7\times3=21$.
 
-Each time we add a week, the number of stars goes up by $7$.
+For each extra week, add another $7$ stars.
 
 ## The 7 times table
 
@@ -38,7 +38,7 @@ Each time we add a week, the number of stars goes up by $7$.
 | $42$ | $49$ | $56$ | $63$ | $70$ |
 :::
 
-A little trick: $7$ is $5$ and $2$. Work out the $5$ part and the $2$ part, then add them.
+Split $7$ into $5$ and $2$. Multiply the same number by $5$ and by $2$, then add the two products.
 
 :::example Work out $7\times6$
 **Solution.** Split $7$ into $5$ and $2$.
@@ -50,7 +50,7 @@ So $7\times6=42$.
 
 ## From multiplying to dividing
 
-Lan has $28$ stars. She gets $7$ stars a week. How many weeks has she been at school?
+Lan has collected $28$ stars. She earns $7$ stars each week at school. How many weeks has she been at school?
 
 :::objects 28 stars arranged as 4 weeks
 ⭐ 7 4
@@ -74,7 +74,7 @@ So $28\div7=4$. Lan has been at school for $4$ weeks.
 Work out $7\times2$, $7\times5$ and $7\times8$.
 
 ::hint
-Add $7$ each time: $7,\ 14,\ 21,\ \dots$
+Start at zero and count on by $7$. Follow the pattern $7,\ 14,\ 21,\ \dots$.
 
 ::solution
 $7\times2=14$.
@@ -88,7 +88,7 @@ $7\times8=56$.
 A week has $7$ days. How many days are in $5$ weeks?
 
 ::hint
-There are $5$ groups of $7$ days. Multiply.
+You have $5$ weeks with $7$ days in each. Which operation gives the total number of days?
 
 ::solution
 Number of days: $7\times5=35$ (days).
@@ -100,7 +100,7 @@ Answer: $35$ days.
 Work out $14\div7$, $49\div7$ and $63\div7$.
 
 ::hint
-Look in the $7$ times table: $7$ times what gives that number?
+Read the $7$ times table backwards. What number times $7$ gives each dividend?
 
 ::solution
 $7\times2=14$, so $14\div7=2$.
@@ -114,7 +114,7 @@ $7\times9=63$, so $63\div7=9$.
 A trip lasts $56$ days. How many weeks is that?
 
 ::hint
-Each week is a group of $7$ days. Divide.
+Each week has $7$ days. Divide the length of the trip in days by the number of days in a week.
 
 ::solution
 Number of weeks: $56\div7=8$ (weeks).
@@ -127,9 +127,9 @@ Answer: $8$ weeks.
 ## Summary
 
 - The $7$ times table: $7,\ 14,\ 21,\ 28,\ 35,\ 42,\ 49,\ 56,\ 63,\ 70$.
-- One more group adds $7$ to the answer.
-- Trick: $7$ is $5$ and $2$, so $7\times n=5\times n+2\times n$.
-- From $7\times4=28$ we get $28\div7=4$.
+- Each extra group adds $7$ to the product.
+- Split $7$ into $5$ and $2$ to get $7\times n=5\times n+2\times n$.
+- Knowing $7\times4=28$ helps you work out $28\div7=4$.
 
 ## Check yourself
 
@@ -168,10 +168,10 @@ $7\times5=35$, so $35\div7=5$ weeks.
 :::game
 **You need:** this month's calendar and a pen.
 
-1. The grown-up points to any day on the calendar.
-2. The child jumps to the day just below it, in the next row. It is exactly $7$ days later.
-3. The child says the sum, for example "$3$ plus $7$ is $10$".
-4. Try jumping $2$ rows at once: that adds $7\times2=14$ days.
+1. Pick a date on the calendar with another date directly below it.
+2. Ask your child to move a finger straight down one row. The new date is exactly $7$ days later.
+3. Say the addition aloud, for example “$3$ plus $7$ is $10$”.
+4. Choose a date with room to jump down $2$ rows. That takes you $7\times2=14$ days ahead.
 
 Play for just $5$ minutes and stop while it is still fun.
 :::

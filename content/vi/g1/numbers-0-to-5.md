@@ -38,7 +38,7 @@ point: (5, 0) "5" below
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Em nhìn kĩ cả bể nhé. Em thấy mấy con cá?
 
 ![Bể cá có nước, rong và sỏi nhưng không có cá](/assets/img/g1/g1-numbers-0-to-5-03.svg)
 
@@ -60,7 +60,7 @@ Không có cá. Viết $0$.
 Đếm 🍋🍋🍋.
 
 ::hint
-Dùng ngón tay để đếm từng bước.
+Em chỉ vào từng quả chanh. Mỗi lần chỉ, em đếm thêm một quả.
 
 ::solution
 Một, hai, ba. Có $3$ quả.
@@ -70,7 +70,7 @@ Một, hai, ba. Có $3$ quả.
 Viết số bốn.
 
 ::hint
-Dùng ngón tay để đếm từng bước.
+Em giơ bốn ngón tay rồi tìm số chỉ từng ấy ngón trên tia số.
 
 ::solution
 Bốn viết là $4$.
@@ -82,7 +82,7 @@ Bốn viết là $4$.
 Sau $4$ là mấy?
 
 ::hint
-Dùng ngón tay để đếm từng bước.
+Em tìm số bốn trên tia số. Đi sang phải một bước, em gặp số nào?
 
 ::solution
 Đếm thêm một được $5$.
@@ -92,7 +92,7 @@ Dùng ngón tay để đếm từng bước.
 $3,2,\square,0$
 
 ::hint
-Dùng ngón tay để đếm từng bước.
+Em đọc ngược từ ba về không. Sau hai, em đọc số nào?
 
 ::solution
 Đếm lùi. $3,2,1,0$.
@@ -100,8 +100,8 @@ Dùng ngón tay để đếm từng bước.
 
 ## Tóm tắt
 
-- Mỗi viên chỉ đếm một lần.
-- Đọc xuôi rồi đọc ngược dãy $0,1,2,3,4,5$.
+- Khi đếm, em chỉ vào mỗi viên kẹo một lần.
+- Em đọc dãy $0,1,2,3,4,5$ từ trái sang phải rồi đọc ngược lại.
 
 ## Em tự kiểm tra
 
@@ -146,7 +146,7 @@ Sau $3$ là $2$, rồi đến $1$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bố mẹ giấu vài chiếc thìa dưới khăn.
-2. Mở khăn và viết số thìa.
-3. Thử cả khăn trống!
+1. Bố mẹ giấu vài chiếc thìa dưới khăn, nhiều nhất là năm chiếc.
+2. Con mở khăn, đếm từng chiếc thìa rồi viết số vừa đếm được.
+3. Nếu dưới khăn không có chiếc thìa nào, con viết số mấy?
 :::

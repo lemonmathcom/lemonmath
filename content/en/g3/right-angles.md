@@ -10,13 +10,13 @@ minutes: 15
 - Find right angles and other angles in pictures and in objects around you.
 :::
 
-The corner of a book, the corner of a sheet of paper and the corner of a window all have the same shape. How can you be sure that an angle is a "right angle"?
+Place the corner of a sheet of paper over the corner of your book. Do they match? How can you tell whether they are right angles?
 
-Judging by eye is easy to get wrong, but a small tool can make us sure: the set square. We will learn the names of the parts of an angle, and then use a set square to test for a right angle.
+Two corners can look almost the same at first glance. Find the vertex and the two sides of each angle, then check with a set square.
 
 ## Let's explore
 
-Look at the two blades of scissors, the two hands of a clock or two sticks joined at one point. Where they meet, they make an **angle**. The shared point is the **vertex** of the angle, and the two lines are its two **sides**.
+Picture the hands of a clock at three o'clock. Imagine two rays starting at the centre, one along each hand. The rays form an **angle**. Their common starting point is the **vertex**, and the rays are the two **sides** of the angle.
 
 The picture below shows the angle with vertex $O$ and sides $OA$ and $OB$. Can you see the small square mark at the vertex $O$? It tells us this is a **right angle**.
 
@@ -46,7 +46,7 @@ But judging by eye is easy to get wrong, especially for an angle that is nearly 
 
 1. Put the right-angled corner of the set square on the vertex of the angle to test.
 2. Line up one side of the set square with one side of the angle.
-3. Look at the other side of the set square: if it lines up with the other side of the angle, the angle is a right angle.
+3. Check the other edge of the set square. If it also lines up with the other side of the angle, you have a right angle.
 
 :::theorem Right angles and other angles
 An angle has a vertex and two sides. An angle is a **right angle** when it fits the corner of a set square exactly: both sides line up with both sides of the set square. If a side of the set square sticks out or falls inside, the angle is **not a right angle**.
@@ -144,9 +144,9 @@ So the letter $L$ has a right angle and the letter $V$ does not.
 - An angle has one vertex and two sides; the vertex is the point shared by both sides.
 - Use a set square to test for a right angle: both sides of the angle must line up with both sides of the set square.
 - An angle that does not fit the set square is not a right angle.
-- The length of the sides does not change whether an angle is a right angle.
+- Extend the sides of a right angle and it stays a right angle.
 - Do not judge by eye alone; use a set square.
-Back to the opening question: to be sure an angle is a right angle, fit a set square to it and check. Next time you meet an angle, try the set square on it.
+Try checking the corners of your paper and your book. Place the right-angled corner of the set square on each corner in turn. Do both edges line up?
 
 ## Practice
 
@@ -165,7 +165,7 @@ c) Which point is shared by both sides?
 **What you need:** the vertex is the point shared by the two sides.
 
 **Steps:**
-1. Which point do $KA$ and $KB$ both have?
+1. Where do $KA$ and $KB$ meet?
 2. That point is the vertex.
 
 ::solution
@@ -196,7 +196,7 @@ c) The other side of the angle falls inside the corner of the set square.
 
 **Steps:**
 1. Do both sides of the angle line up with both sides of the set square?
-2. If there is a gap or it falls inside, it is not a right angle.
+2. If the other edge is out of line, the angle is not a right angle.
 
 ::solution
 To check whether an angle is a right angle, you place the set square so that its right-angle corner is on the vertex of the angle and one side of the set square lines up with one side of the angle. Then you see whether the other side of the set square lines up with the other side of the angle.
@@ -219,7 +219,7 @@ Remember the last lesson on circles. A circle with centre $O$ has radius $4$ cm.
 **What you need:** all radii of a circle are equal.
 
 **Steps:**
-1. What kind of segments are $OA$ and $OB$?
+1. Which points do $OA$ and $OB$ join to the centre?
 2. Use the radius given.
 
 ::solution
@@ -247,7 +247,7 @@ d) A roof shaped like the letter A.
 **What you need:** use a set square to test for a right angle.
 
 **Steps:**
-1. Imagine putting a set square in each corner.
+1. Picture a set square in each corner.
 2. Choose the ones that fit the set square.
 
 ::solution
@@ -274,7 +274,7 @@ Two right angles: one has sides $3$ cm long and the other has sides $6$ cm long.
 
 **Steps:**
 1. Do both angles fit the set square?
-2. Does the length of the sides affect whether an angle is right?
+2. Do longer sides change how the angle fits the set square?
 
 ::solution
 Both angles are right angles. All right angles are equal, because when one is placed on top of the other, their sides line up exactly.
@@ -294,7 +294,7 @@ Nam says: "This angle looks like a right angle, so it is a right angle". What is
 
 **Steps:**
 1. Can the eye be fooled?
-2. Which tool makes sure?
+2. Which tool could you use to check?
 
 ::solution
 Nam only used his eyes. Eyes can mistake an angle that is nearly right for a right angle, so an angle that only "looks like" a right angle cannot yet be called one.
@@ -322,7 +322,7 @@ b) What kind of angle do the clock hands make at exactly $3$ o'clock?
 
 **Steps:**
 1. Imagine putting a set square where two strokes meet.
-2. Decide using the set square.
+2. Do both edges line up?
 
 ::solution
 a) We check, with a set square, the place where the two strokes of each letter meet.
@@ -346,7 +346,7 @@ A rectangular sheet of paper has $4$ right angles. You cut off one corner with a
 
 **Steps:**
 1. Count the $4$ right angles at the start.
-2. One corner is cut off; two new corners appear along the cut but they are not right angles.
+2. One corner is gone. Try fitting the set square into each new corner at the ends of the cut.
 
 ::solution
 The rectangular sheet of paper has $4$ right angles at the start.

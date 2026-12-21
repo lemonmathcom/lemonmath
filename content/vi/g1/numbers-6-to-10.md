@@ -54,7 +54,7 @@ Viết $1$ rồi $0$ thành $10$.
 Đếm 🍋🍋🍋 🍋🍋🍋🍋.
 
 ::hint
-Bắt đầu từ năm ngón trên một bàn tay.
+Em chỉ vào từng quả chanh và đếm từ trái sang phải.
 
 ::solution
 Hai nhóm gộp lại được $7$.
@@ -64,7 +64,7 @@ Hai nhóm gộp lại được $7$.
 Sau $7$ là mấy?
 
 ::hint
-Bắt đầu từ năm ngón trên một bàn tay.
+Em tìm số bảy trên tia số. Số nào ở ngay bên phải?
 
 ::solution
 Đếm tiếp được $8$.
@@ -76,7 +76,7 @@ Bắt đầu từ năm ngón trên một bàn tay.
 Trước $10$ là mấy?
 
 ::hint
-Bắt đầu từ năm ngón trên một bàn tay.
+Em đọc ngược từ mười. Em đọc số nào tiếp theo?
 
 ::solution
 Lùi một số được $9$.
@@ -86,7 +86,7 @@ Lùi một số được $9$.
 $10,9,\square,7,6$
 
 ::hint
-Bắt đầu từ năm ngón trên một bàn tay.
+Em đọc chậm từ mười về sáu. Số nào còn thiếu?
 
 ::solution
 Đếm lùi. $10,9,8,7,6$.
@@ -94,8 +94,8 @@ Bắt đầu từ năm ngón trên một bàn tay.
 
 ## Tóm tắt
 
-- Sau $5$ là $6,7,8,9,10$.
-- Số mười viết bằng chữ số $1$ rồi $0$.
+- Em đếm tiếp sau $5$ nhé. Đó là $6,7,8,9,10$.
+- Khi viết số mười, em viết $1$ trước rồi viết $0$ bên phải.
 
 ## Em tự kiểm tra
 
@@ -140,7 +140,7 @@ Sau $8$ là $7$, rồi đến $6$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Bố mẹ giơ một bàn tay.
-2. Con giơ thêm vài ngón.
-3. Cùng đọc rồi viết tổng số ngón.
+1. Bố mẹ giơ cả năm ngón trên một bàn tay.
+2. Con giơ thêm vài ngón tay của mình.
+3. Con đếm tiếp từ năm rồi viết số ngón tay cả hai cùng giơ.
 :::

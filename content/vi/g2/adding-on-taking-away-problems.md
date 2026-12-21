@@ -16,9 +16,9 @@ young: true
 📗 6
 :::
 
-Lan có $4$ quyển. Minh có nhiều hơn Lan $2$ quyển. Minh có $4+2=6$ quyển.
+Lan có $4$ quyển sách. Minh có nhiều hơn Lan $2$ quyển, nên Minh có $4+2=6$ quyển sách.
 
-Tìm số nhiều hơn thì cộng phần chênh lệch. Tìm số ít hơn thì trừ phần ấy.
+Em cần tìm số lớn hơn hay số bé hơn? Hãy cộng phần chênh lệch để tìm số lớn hơn, trừ phần ấy để tìm số bé hơn.
 
 ## Cùng làm 1
 
@@ -38,7 +38,7 @@ Bớt thì trừ. $12-4=8$ quyển.
 Thêm $5$ bút vào $9$ bút. Tổng là bao nhiêu?
 
 ::hint
-Số cần tìm nhiều hơn hay ít hơn lúc đầu?
+Khi thêm bút, số bút sẽ nhiều hơn hay ít hơn lúc đầu?
 
 ::solution
 $9+5=14$ bút.
@@ -48,7 +48,7 @@ $9+5=14$ bút.
 Có $16$ bóng, mất $7$ quả. Còn mấy quả?
 
 ::hint
-Số cần tìm nhiều hơn hay ít hơn lúc đầu?
+Mất bóng rồi thì số bóng còn lại sẽ thay đổi thế nào?
 
 ::solution
 $16-7=9$ quả.
@@ -60,7 +60,7 @@ $16-7=9$ quả.
 Lan có $6$ bi. Hà hơn Lan $4$ viên. Hà có mấy viên?
 
 ::hint
-Số cần tìm nhiều hơn hay ít hơn lúc đầu?
+Hà có nhiều bi hơn Lan. Em cần cộng hay trừ phần hơn?
 
 ::solution
 Tìm số lớn. $6+4=10$ viên.
@@ -70,7 +70,7 @@ Tìm số lớn. $6+4=10$ viên.
 An có $13$ nhãn. Tú ít hơn An $5$ nhãn. Tú có mấy nhãn?
 
 ::hint
-Số cần tìm nhiều hơn hay ít hơn lúc đầu?
+Tú có ít nhãn hơn An. Em bớt phần chênh lệch từ số nhãn của ai?
 
 ::solution
 Tìm số bé. $13-5=8$ nhãn.
@@ -78,8 +78,8 @@ Tìm số bé. $13-5=8$ nhãn.
 
 ## Tóm tắt
 
-- Tìm số nhiều hơn thì cộng phần chênh lệch.
-- Tìm số ít hơn thì trừ phần ấy.
+- Khi thêm vào hoặc tìm số lớn hơn, em dùng phép cộng.
+- Khi bớt đi hoặc tìm số bé hơn, em dùng phép trừ.
 
 ## Em tự kiểm tra
 
@@ -116,7 +116,7 @@ $14-4=10$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Xếp hai chồng sách.
-2. Kể chuyện thêm sách rồi bớt sách.
-3. Con đổi chuyện thành phép tính.
+1. Xếp hai chồng sách có số quyển khác nhau.
+2. Bố mẹ kể chuyện thêm sách vào một chồng rồi lấy bớt ra.
+3. Con viết phép tính cho mỗi lần thêm hoặc bớt.
 :::

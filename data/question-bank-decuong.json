@@ -3711,6 +3711,14 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "f558f83172eb24cc9ac67fe820c96505c89cd065"
+  },
+  "ht5zcu": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 9 năm học 2025–2026 – Trường THCS Huỳnh Thúc Kháng – Mã đề 2",
+   "source": "Trường THCS Huỳnh Thúc Kháng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "0e532d3bf17aeed152fc589f3e1c15e7a75410b0"
   }
  },
  "questions": [
@@ -50638,6 +50646,90 @@
    "lesson": "g6/points-and-lines",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "ht5zcu",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Bất đẳng thức và tính chất",
+   "variant": false,
+   "prompt": "Giả sử một xe đạp điện được phép đi với tốc độ tối đa $25$ km/h. Bất đẳng thức nào mô tả tốc độ cho phép $x$ (km/h)?",
+   "options": [
+    "$x < 25$.",
+    "$x \\le 25$.",
+    "$x \\ge 25$.",
+    "$x > 25$."
+   ],
+   "answer": "B",
+   "solution": "Tốc độ tối đa là $25$ km/h nghĩa là $x$ không vượt quá $25$, tức là $x \\le 25$.",
+   "lesson": "g9/inequalities-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ht5zcu",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Giá trị của $x$ để $\\sqrt{x - 2}$ có nghĩa là",
+   "options": [
+    "$x \\ge 2$.",
+    "$x < -2$.",
+    "$x > 2$.",
+    "$x \\ge -2$."
+   ],
+   "answer": "A",
+   "solution": "Biểu thức $\\sqrt{x - 2}$ có nghĩa khi và chỉ khi $x - 2 \\ge 0 \\Leftrightarrow x \\ge 2$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ht5zcu",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Cung và dây của một đường tròn",
+   "variant": false,
+   "prompt": "Trong một đường tròn, số đo cung nhỏ bằng:",
+   "options": [
+    "Số đo của góc ở tâm chắn cung đó.",
+    "Số đo cung lớn.",
+    "Số đo của góc ở tâm chắn cung lớn.",
+    "Số đo của cung nửa đường tròn."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, số đo của cung nhỏ bằng số đo của góc ở tâm chắn cung đó.",
+   "lesson": "g9/arcs-and-chords",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ht5zcu",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên",
+   "variant": false,
+   "prompt": "Công thức tính độ dài của một cung tròn $n^\\circ$, bán kính $R$ là",
+   "options": [
+    "$l = \\pi Rn$.",
+    "$l = \\frac{\\pi Rn}{180}$.",
+    "$l = \\frac{\\pi Rn^2}{180}$.",
+    "$l = \\frac{\\pi R^2n}{360}$."
+   ],
+   "answer": "B",
+   "solution": "Độ dài cung tròn $n^\\circ$, bán kính $R$ được tính theo công thức $l = \\frac{\\pi Rn}{180}$.",
+   "lesson": "g9/arc-length-sector-area",
+   "levels": [
+    "TH"
    ]
   }
  ]

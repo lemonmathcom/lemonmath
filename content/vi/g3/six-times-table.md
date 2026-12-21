@@ -10,21 +10,21 @@ young: true
 - Dùng bảng nhân $6$ để chia cho $6$.
 :::
 
-Mẹ mua trứng ở chợ. Mỗi hộp có $6$ quả trứng. Mua $3$ hộp thì được bao nhiêu quả? Hôm nay mình cùng tìm cách đếm thật nhanh nhé.
+Mẹ mua trứng ở chợ, mỗi hộp có $6$ quả. Nếu mẹ mua $3$ hộp như thế, em sẽ đếm thế nào để biết nhanh có tất cả bao nhiêu quả trứng?
 
 ## Đếm theo nhóm 6
 
-Mỗi hộp là một nhóm $6$ quả trứng.
+Em nhìn từng hộp nhé. Mỗi hộp là một nhóm $6$ quả trứng.
 
 :::objects 3 hộp trứng, mỗi hộp 6 quả
 🥚 6 3
 :::
 
-Em đếm từng hộp: $6$, rồi $12$, rồi $18$.
+Em chỉ vào từng hộp và đếm số trứng đến lúc đó. Ta được $6$, rồi $12$, rồi $18$.
 
-Có $3$ nhóm, mỗi nhóm $6$ quả. Em viết $6\times3=18$.
+Có $3$ nhóm, mỗi nhóm $6$ quả, nên em viết $6\times3=18$.
 
-Mỗi khi thêm một hộp, số trứng tăng thêm $6$.
+Nếu mẹ mua thêm một hộp, em chỉ cần đếm thêm $6$ quả nữa.
 
 ## Bảng nhân 6
 
@@ -38,7 +38,7 @@ Mỗi khi thêm một hộp, số trứng tăng thêm $6$.
 | $36$ | $42$ | $48$ | $54$ | $60$ |
 :::
 
-Mẹo nhỏ: $6$ là gấp đôi $3$. Em lấy bảng nhân $3$ rồi gấp đôi lên.
+Vì $6$ gấp đôi $3$, em hãy thử gấp đôi từng kết quả trong bảng nhân $3$ nhé.
 
 :::example Tính $6\times4$
 **Lời giải.** Em biết $3\times4=12$. Gấp đôi lên: $12+12=24$.
@@ -48,7 +48,7 @@ Vậy $6\times4=24$.
 
 ## Từ nhân sang chia
 
-Có $24$ quả trứng. Mẹ xếp vào các hộp, mỗi hộp $6$ quả. Mẹ cần mấy hộp?
+Giờ mẹ có $24$ quả trứng và xếp mỗi hộp $6$ quả. Em thử tính ngược lại xem mẹ cần mấy hộp nhé.
 
 :::objects 24 quả trứng xếp thành 4 hộp
 🥚 6 4
@@ -71,7 +71,7 @@ Vậy $24:6=4$. Mẹ cần $4$ hộp.
 Tính: $6\times2$, $6\times5$, $6\times7$.
 
 ::hint
-Em đếm thêm $6$ mỗi lần: $6,\ 12,\ 18,\ \dots$
+Em bắt đầu từ không, mỗi lần đếm thêm $6$. Em đọc theo dãy $6,\ 12,\ 18,\ \dots$.
 
 ::solution
 $6\times2=12$.
@@ -85,7 +85,7 @@ $6\times7=42$.
 Mỗi hộp có $6$ quả trứng. Hỏi $5$ hộp có bao nhiêu quả trứng?
 
 ::hint
-Có $5$ nhóm, mỗi nhóm $6$. Em làm phép nhân.
+Có $5$ hộp, mỗi hộp $6$ quả trứng. Em dùng phép tính nào để tìm tổng số trứng?
 
 ::solution
 Số quả trứng là: $6\times5=30$ (quả).
@@ -97,7 +97,7 @@ Số quả trứng là: $6\times5=30$ (quả).
 Tính: $18:6$, $36:6$, $54:6$.
 
 ::hint
-Em tìm trong bảng nhân $6$ xem $6$ nhân mấy thì được số đó.
+Em dò từng số bị chia trong bảng nhân $6$. Lấy $6$ nhân với mấy thì được số đó?
 
 ::solution
 $6\times3=18$ nên $18:6=3$.
@@ -111,7 +111,7 @@ $6\times9=54$ nên $54:6=9$.
 Có $42$ cái bánh, xếp vào các đĩa, mỗi đĩa $6$ cái. Hỏi cần mấy cái đĩa?
 
 ::hint
-Mỗi đĩa là một nhóm $6$ cái. Em làm phép chia.
+Mỗi đĩa đựng $6$ cái bánh. Em chia tổng số bánh cho số bánh trên mỗi đĩa để tìm số đĩa nhé.
 
 ::solution
 Số đĩa cần có là: $42:6=7$ (cái đĩa).
@@ -124,9 +124,9 @@ Thử lại: $6\times7=42$. Đúng.
 ## Tóm tắt
 
 - Bảng nhân $6$: $6,\ 12,\ 18,\ 24,\ 30,\ 36,\ 42,\ 48,\ 54,\ 60$.
-- Thêm một nhóm thì tích tăng thêm $6$.
-- Mẹo: $6\times n$ là gấp đôi $3\times n$.
-- Từ $6\times4=24$ ta có $24:6=4$.
+- Cứ thêm một nhóm, tích lại tăng thêm $6$.
+- Muốn tính $6\times n$, em gấp đôi kết quả của $3\times n$.
+- Từ phép nhân $6\times4=24$, em suy ra $24:6=4$.
 
 ## Em tự kiểm tra
 
@@ -165,10 +165,10 @@ $6\times5=30$ nên $30:6=5$ hộp.
 :::game
 **Cần có:** một nắm hạt đậu (hoặc cúc áo) và vài cái bát.
 
-1. Bố mẹ nói một số từ $1$ đến $10$, ví dụ "$4$ bát".
-2. Con đặt $4$ cái bát, mỗi bát $6$ hạt.
-3. Con đếm theo nhóm: $6,\ 12,\ 18,\ 24$ và nói "$6$ nhân $4$ bằng $24$".
-4. Đổi vai: con nói số, bố mẹ xếp. Con kiểm tra bố mẹ đếm đúng chưa.
+1. Bố mẹ chọn một số từ $1$ đến $10$ rồi đố con, chẳng hạn “$4$ bát”.
+2. Con xếp $4$ cái bát và bỏ vào mỗi bát $6$ hạt đậu.
+3. Con chỉ vào từng bát, đếm $6,\ 12,\ 18,\ 24$ rồi đọc to “$6$ nhân $4$ bằng $24$”.
+4. Đổi vai nhé! Con ra đề, bố mẹ xếp bát và đếm. Con kiểm tra xem bố mẹ đếm đúng chưa.
 
 Chơi $5$ phút thôi, dừng khi con còn đang vui.
 :::

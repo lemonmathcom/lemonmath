@@ -16,9 +16,9 @@ young: true
 🍊 2
 :::
 
-You need $5$ oranges. Open a bag of ten. Now there are $12$ loose oranges. Take $5$ to leave $7$.
+You need $5$ oranges but only two are loose. Open a bag of ten to get $12$ loose oranges. Take $5$ and you have $7$ loose oranges left.
 
-Trade one ten for ten ones. One bag and seven remain. So $22-5=17$.
+Opening a bag trades one ten for ten ones. One full bag and seven loose oranges remain, so $22-5=17$.
 
 ## Try together 1
 
@@ -38,7 +38,7 @@ Trade one ten. Ones · $14-8=6$. Tens · $5-0-1=4$. $54-8=46$.
 $81-7=\square$
 
 ::hint
-Open a ten if you need more ones.
+One loose orange is not enough to take seven. Open a bag and recount the loose oranges.
 
 ::solution
 Trade one ten. Ones · $11-7=4$. Tens · $8-0-1=7$. $81-7=74$.
@@ -48,7 +48,7 @@ Trade one ten. Ones · $11-7=4$. Tens · $8-0-1=7$. $81-7=74$.
 $46-9=\square$
 
 ::hint
-Open a ten if you need more ones.
+Six loose oranges are fewer than nine. Open a bag. How many full bags remain?
 
 ::solution
 Trade one ten. Ones · $16-9=7$. Tens · $4-0-1=3$. $46-9=37$.
@@ -60,7 +60,7 @@ Trade one ten. Ones · $16-9=7$. Tens · $4-0-1=3$. $46-9=37$.
 $64-5=\square$
 
 ::hint
-Open a ten if you need more ones.
+You need five but only four are loose. How can you trade a ten?
 
 ::solution
 Trade one ten. Ones · $14-5=9$. Tens · $6-0-1=5$. $64-5=59$.
@@ -70,7 +70,7 @@ Trade one ten. Ones · $14-5=9$. Tens · $6-0-1=5$. $64-5=59$.
 $71-6=\square$
 
 ::hint
-Open a ten if you need more ones.
+Open a bag to go with the loose orange. Remove six and count the full bags.
 
 ::solution
 Trade one ten. Ones · $11-6=5$. Tens · $7-0-1=6$. $71-6=65$.
@@ -78,9 +78,9 @@ Trade one ten. Ones · $11-6=5$. Tens · $7-0-1=6$. $71-6=65$.
 
 ## Summary
 
-- Trade one ten for ten ones.
-- One bag and seven remain.
-- So $22-5=17$.
+- Trade a ten for ten ones when you need more ones to subtract.
+- One full bag and seven loose oranges remain.
+- The oranges left give us $22-5=17$.
 
 ## Check yourself
 
@@ -112,7 +112,7 @@ $12-7=5$, tens $9-1=8$. So $92-7=85$.
 ## Play with your family
 
 :::game
-1. Draw two boxes of ten and three cakes.
-2. Open a box to take eight cakes.
-3. Check by adding.
+1. Draw two boxes of ten cakes each and three loose cakes.
+2. Open one box and cross out eight cakes in all.
+3. Add the cakes left to those taken away to check.
 :::

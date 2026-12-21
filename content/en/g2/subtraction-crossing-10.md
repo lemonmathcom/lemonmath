@@ -16,13 +16,13 @@ young: true
 🥚 3
 :::
 
-Use $5$ of the $13$ eggs. Take the $3$ loose eggs first. Take $2$ more from the carton.
+You need $5$ of the $13$ eggs. Take the $3$ loose eggs first, then take $2$ more from the carton.
 
-Subtract to reach $10$, then subtract the rest. We get $13-5=10-2=8$.
+Once you take the loose eggs, exactly $10$ eggs remain in the carton. Subtract the rest to get $13-5=10-2=8$.
 
 ## Look closely 1
 
-What do you notice?
+Move left from the rightmost marked point to the middle one, then to the last point. How many steps are in each jump?
 
 :::graph On the number line: from 14 jump 4 to the left to reach 10, then jump 2 more to reach 8
 alt: A number line from 7 to 15; the stretch from 8 to 14 is highlighted, with the points 14, 10 and 8 marked
@@ -36,7 +36,7 @@ point: (8, 0) "8" below
 
 ## Look closely 2
 
-What do you notice?
+How do the answers change as you read across a row? Can you find answers that are the same?
 
 | Minuend | − 2 | − 3 | − 4 | − 5 | − 6 | − 7 | − 8 | − 9 |
 |---|---|---|---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Split $7=5+2$. $15-5=10$. $10-2=8$. $15-7=8$.
 $12-5=\square$
 
 ::hint
-Subtract down to ten. How much more must you remove?
+Take away two to reach ten. How much more must you take away to make five in all?
 
 ::solution
 Split $5=2+3$. $12-2=10$. $10-3=7$. $12-5=7$.
@@ -77,7 +77,7 @@ Split $5=2+3$. $12-2=10$. $10-3=7$. $12-5=7$.
 $14-8=\square$
 
 ::hint
-Subtract down to ten. How much more must you remove?
+Split eight into four and another part. After you take away four to reach ten, what comes next?
 
 ::solution
 Split $8=4+4$. $14-4=10$. $10-4=6$. $14-8=6$.
@@ -89,7 +89,7 @@ Split $8=4+4$. $14-4=10$. $10-4=6$. $14-8=6$.
 $11-9=\square$
 
 ::hint
-Subtract down to ten. How much more must you remove?
+One step back gets you to ten. How much of the nine is left to subtract?
 
 ::solution
 Split $9=1+8$. $11-1=10$. $10-8=2$. $11-9=2$.
@@ -99,7 +99,7 @@ Split $9=1+8$. $11-1=10$. $10-8=2$. $11-9=2$.
 $17-8=\square$
 
 ::hint
-Subtract down to ten. How much more must you remove?
+Take away seven to get to ten. What do you still need to take away to make eight in all?
 
 ::solution
 Split $8=7+1$. $17-7=10$. $10-1=9$. $17-8=9$.
@@ -107,8 +107,8 @@ Split $8=7+1$. $17-7=10$. $10-1=9$. $17-8=9$.
 
 ## Summary
 
-- Subtract to reach $10$, then subtract the rest.
-- We get $13-5=10-2=8$.
+- Split the number you are subtracting. Take away the first part to reach $10$, then take away the rest.
+- With the eggs, we get $13-5=10-2=8$.
 
 ## Check yourself
 
@@ -145,7 +145,7 @@ $16-8=8$.
 ## Play with your family
 
 :::game
-1. Draw ten squares and four dots.
-2. Cross out six shapes, starting with the dots.
-3. Count what remains.
+1. Draw a frame with ten squares and four dots outside it.
+2. Ask your child to cross out six shapes, starting with the loose dots and then moving to the squares.
+3. Count the squares left and say the subtraction sentence together.
 :::

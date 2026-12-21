@@ -16,13 +16,13 @@ young: true
 📦 1
 :::
 
-The cat is above the box. The box is below the cat. What if they swap places?
+When the cat sits on the box, the box is below the cat. How would you describe them if they swapped places?
 
-Pick an object. Describe what is left, right, in front, behind, above or below it.
+Pick one object first. Is the other one to its left or right, in front of it or behind it, above it or below it?
 
 ## Look closely 1
 
-What do you notice?
+Find the circle. Which shape is on its left and which is on its right?
 
 :::diagram Three shapes in a row
 alt: Three shapes in a row from left to right: a square, a circle, a triangle
@@ -41,7 +41,7 @@ polygon P Q R
 
 ## Look closely 2
 
-What do you notice?
+Which shape is above the square? Which one is below it?
 
 :::diagram Three shapes in a column
 alt: Three shapes in a column from top to bottom: a triangle, a square, a circle
@@ -76,7 +76,7 @@ The table is above the cat.
 🍎 🍋 🍐. Which fruit is in the middle?
 
 ::hint
-Choose a starting object and look either side.
+Look for the fruit with another fruit on each side.
 
 ::solution
 The lemon lies between the apple and pear.
@@ -86,7 +86,7 @@ The lemon lies between the apple and pear.
 🍎 🍋 🍐. What is right of the lemon?
 
 ::hint
-Choose a starting object and look either side.
+Point to the lemon, then look to your right.
 
 ::solution
 Look right to find the pear.
@@ -98,7 +98,7 @@ Look right to find the pear.
 An stands in front of Hà. Who is behind?
 
 ::hint
-Choose a starting object and look either side.
+Picture the two children in a line. If An goes first, who follows?
 
 ::solution
 Hà stands behind An.
@@ -108,7 +108,7 @@ Hà stands behind An.
 Put a pencil on a book. Which is underneath?
 
 ::hint
-Choose a starting object and look either side.
+Which object holds the other one up?
 
 ::solution
 The book is under the pencil.
@@ -116,8 +116,8 @@ The book is under the pencil.
 
 ## Summary
 
-- Pick an object.
-- Describe what is left, right, in front, behind, above or below it.
+- Choose one object to start with.
+- Describe where the other object is in relation to it.
 
 ## Check yourself
 
@@ -154,7 +154,7 @@ Nam is fourth, so there are three children in front of him.
 ## Play with your family
 
 :::game
-1. Sit side by side and line up three toys.
-2. Describe the middle toy.
-3. Swap two toys and ask again.
+1. Sit side by side and line up three toys in a row.
+2. Name the toy in the middle and the toys on either side.
+3. Swap two toys and ask which one is in the middle now.
 :::

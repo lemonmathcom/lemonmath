@@ -54,7 +54,7 @@ Write $1$ then $0$ to make $10$.
 Count 🍋🍋🍋 🍋🍋🍋🍋.
 
 ::hint
-Start with the five fingers of one hand.
+Point to each lemon once as you count from left to right.
 
 ::solution
 Together they make $7$.
@@ -64,7 +64,7 @@ Together they make $7$.
 What follows $7$?
 
 ::hint
-Start with the five fingers of one hand.
+Find seven on the number line. Which number is just to its right?
 
 ::solution
 Count on to $8$.
@@ -76,7 +76,7 @@ Count on to $8$.
 What comes before $10$?
 
 ::hint
-Start with the five fingers of one hand.
+Count back from ten. Which number do you say next?
 
 ::solution
 Count back one to $9$.
@@ -86,7 +86,7 @@ Count back one to $9$.
 $10,9,\square,7,6$
 
 ::hint
-Start with the five fingers of one hand.
+Count back from ten to six. Which number fills the gap?
 
 ::solution
 Count back. $10,9,8,7,6$.
@@ -94,8 +94,8 @@ Count back. $10,9,8,7,6$.
 
 ## Summary
 
-- After $5$ come $6,7,8,9,10$.
-- Write a $1$ then a $0$ for ten.
+- Start at $5$ and count on through $6,7,8,9,10$.
+- To write ten, put a $1$ first and a $0$ to its right.
 
 ## Check yourself
 
@@ -140,7 +140,7 @@ After $8$ comes $7$, then $6$.
 ## Play with your family
 
 :::game
-1. Show one open hand.
-2. Your child adds a few fingers.
-3. Say and write the total.
+1. Hold up all five fingers on one hand.
+2. Ask your child to hold up a few fingers too.
+3. Have your child count on from five and write the total number of fingers.
 :::

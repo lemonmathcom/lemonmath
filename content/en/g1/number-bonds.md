@@ -44,7 +44,7 @@ Count from three to six. There are $4$ hidden.
 What goes with $1$ to make $3$?
 
 ::hint
-Use both hands to split or combine.
+Hold up three fingers and fold one down. How many are still up?
 
 ::solution
 Remove one to leave $2$.
@@ -54,7 +54,7 @@ Remove one to leave $2$.
 What do $3$ and $4$ make?
 
 ::hint
-Use both hands to split or combine.
+Show three fingers on one hand and four on the other. Count them all.
 
 ::solution
 Count on four to $7$.
@@ -66,7 +66,7 @@ Count on four to $7$.
 What goes with $5$ to make $8$?
 
 ::hint
-Use both hands to split or combine.
+Count on from five to eight. Raise a finger for each new number.
 
 ::solution
 Six, seven, eight. Add $3$.
@@ -76,7 +76,7 @@ Six, seven, eight. Add $3$.
 Share $10$ equally between two groups.
 
 ::hint
-Use both hands to split or combine.
+Share ten pencils between two piles. Put one in each pile in turn until you run out.
 
 ::solution
 Each hand has $5$ fingers. So $10$ is $5$ and $5$.
@@ -84,9 +84,9 @@ Each hand has $5$ fingers. So $10$ is $5$ and $5$.
 
 ## Summary
 
-- Split $5$ into $2$ and $3$.
-- Swap the plates.
-- The total stays $5$.
+- You can split $5$ oranges into groups of $2$ and $3$.
+- Swap the two plates of oranges.
+- You still have $5$ oranges altogether.
 
 ## Check yourself
 
@@ -131,7 +131,7 @@ From $4$ to $9$: "five, six, seven, eight, nine", which is $5$ numbers.
 ## Play with your family
 
 :::game
-1. Share five pencils between two hands.
-2. Open one hand.
-3. Guess how many are in the other.
+1. Let your child count five pencils. Behind your back, put some in each hand.
+2. Show one hand so your child can count the pencils in it.
+3. Ask how many are hidden in your other hand. Open it and check together.
 :::

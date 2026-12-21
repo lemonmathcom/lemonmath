@@ -16,13 +16,13 @@ young: true
 🔴 4
 :::
 
-Pair each blue marble with a red one. There are $2$ blue marbles left over.
+Pair each red marble with a blue one. Can you see the $2$ blue marbles left without a partner?
 
-Subtract the smaller number from the larger. There are $6-4=2$ more blue marbles. There are $2$ fewer red ones.
+To count the extras, subtract the smaller number from the larger one. There are $6-4=2$ more blue marbles, so there are $2$ fewer red ones.
 
 ## Look closely 1
 
-What do you notice?
+Follow the lines joining the pots of daisies and roses. Which row has pots left over? How many?
 
 :::graph Pairing each pot of daisies with a pot of roses
 alt: Two rows of round dots, the top row with 7 dots for roses and the bottom row with 4 dots for daisies; four vertical segments join the four dots of the bottom row to the first four dots of the top row
@@ -65,7 +65,7 @@ Subtract the smaller amount. $12-7=5$ pages.
 How much more is $9$ than $6$?
 
 ::hint
-Draw two rows of dots and pair them.
+Match the dots in pairs across the rows. Count the extras.
 
 ::solution
 $9-6=3$.
@@ -75,7 +75,7 @@ $9-6=3$.
 How much less is $4$ than $10$?
 
 ::hint
-Draw two rows of dots and pair them.
+Which number should you start with when you subtract to find the gap?
 
 ::solution
 $10-4=6$.
@@ -87,7 +87,7 @@ $10-4=6$.
 Compare two rows of $8$ chairs each.
 
 ::hint
-Draw two rows of dots and pair them.
+Pair each chair in one row with a chair in the other. Are any left over?
 
 ::solution
 $8-8=0$. The rows are equal.
@@ -97,7 +97,7 @@ $8-8=0$. The rows are equal.
 How many unit steps from $6$ to $15$?
 
 ::hint
-Draw two rows of dots and pair them.
+Count the jumps between the marks. Start counting when you make your first jump.
 
 ::solution
 $15-6=9$ steps.
@@ -105,9 +105,9 @@ $15-6=9$ steps.
 
 ## Summary
 
-- Subtract the smaller number from the larger.
-- There are $6-4=2$ more blue marbles.
-- There are $2$ fewer red ones.
+- To find how many more or fewer, subtract the smaller number from the larger one.
+- There are $6-4=2$ more blue marbles than red ones.
+- The same gap means there are $2$ fewer red marbles than blue ones.
 
 ## Check yourself
 
@@ -144,7 +144,7 @@ $12-8=4$.
 ## Play with your family
 
 :::game
-1. Draw a row of dots each.
-2. Connect pairs.
-3. Who has more and by how many?
+1. Each player draws a row of dots, one row below the other.
+2. Take turns joining a dot in the top row to one in the bottom row.
+3. Count the unpaired dots. Who drew more dots, and how many more?
 :::

@@ -38,7 +38,7 @@ point: (5, 0) "5" below
 
 ## Look closely 2
 
-What do you notice?
+Look all around the tank. How many fish can you see?
 
 ![An aquarium with water, plants, and stones but no fish](/assets/img/g1/g1-numbers-0-to-5-03.svg)
 
@@ -60,7 +60,7 @@ There are no fish. Write $0$.
 Count 🍋🍋🍋.
 
 ::hint
-Count one step at a time on your fingers.
+Point to each lemon once. Say the next number as you point.
 
 ::solution
 One, two, three. There are $3$.
@@ -70,7 +70,7 @@ One, two, three. There are $3$.
 Write four.
 
 ::hint
-Count one step at a time on your fingers.
+Hold up four fingers. Find the number that matches on the number line.
 
 ::solution
 Write $4$.
@@ -82,7 +82,7 @@ Write $4$.
 What follows $4$?
 
 ::hint
-Count one step at a time on your fingers.
+Find four on the number line. Which number is one step to the right?
 
 ::solution
 Count on one to $5$.
@@ -92,7 +92,7 @@ Count on one to $5$.
 $3,2,\square,0$
 
 ::hint
-Count one step at a time on your fingers.
+Count backwards from three to zero. What do you say just after two?
 
 ::solution
 Count back. $3,2,1,0$.
@@ -100,8 +100,8 @@ Count back. $3,2,1,0$.
 
 ## Summary
 
-- Count each sweet once.
-- Read $0,1,2,3,4,5$ forwards and backwards.
+- Point to each sweet just once as you count.
+- Read $0,1,2,3,4,5$ from left to right, then backwards.
 
 ## Check yourself
 
@@ -146,7 +146,7 @@ After $3$ comes $2$, then $1$.
 ## Play with your family
 
 :::game
-1. Hide a few spoons under a cloth.
-2. Lift it and write the number.
-3. Try an empty cloth too!
+1. Hide up to five spoons under a cloth.
+2. Ask your child to lift the cloth, count the spoons and write the number.
+3. Leave the cloth empty this time. What number will your child write?
 :::

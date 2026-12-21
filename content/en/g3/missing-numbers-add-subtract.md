@@ -10,21 +10,21 @@ minutes: 15
 - Check the answer and solve word problems that ask for the starting number.
 :::
 
-Lan has some stickers in a box. Her mum gives her $7$ more, and now Lan has $15$ stickers. How many stickers were in the box at the start?
+Lan has some stickers in a box. Her mum gives her $7$ more, bringing the total to $15$. How many stickers did Lan have to begin with?
 
-We do not know the starting number, so we leave a box empty and write $\square+7=15$. You could guess, but guessing is easy to get wrong. There is a way to find the number in the box for sure, without guessing. Let us find it together.
+We can use an empty box for the number we want to find and write $\square+7=15$. Imagine taking out just the stickers Mum gave Lan. What would be left?
 
 ## Let's explore
 
-Do you remember the last lesson? In the addition $8+7=15$, the numbers $8$ and $7$ are called **addends** and $15$ is called the **sum**.
+Do you remember the names of the numbers in $8+7=15$? The numbers $8$ and $7$ are the **addends**, and $15$ is the **sum**.
 
-Let us look again at Lan's story, part by part:
+Let's sort Lan’s stickers into two groups.
 
-- The box holds $15$ stickers after Mum gives the new ones.
-- Mum gave $7$ stickers.
-- The stickers Lan had at the start are the rest, so we take $7$ away from $15$.
+- There are $15$ stickers in the box altogether.
+- Mum gave Lan $7$ of them.
+- To find how many Lan had at the start, take $7$ away from $15$.
 
-So $15-7=8$. Lan had $8$ stickers at the start. The number line below shows the same thing.
+Since $15-7=8$, Lan started with $8$ stickers. How many steps long is the part marked with a question mark on the number line?
 
 :::graph On the number line: going from 7 to 15 is 8 steps
 alt: A number line from 0 to 15 with the points 0, 7 and 15 marked and a question mark on the stretch from 7 to 15
@@ -37,7 +37,7 @@ point: (15, 0) "15" below
 label: (11, 0.5) "?"
 :::
 
-Notice this: if we know the sum and one addend, we subtract to find the other addend. We can keep it as a rule:
+In Lan’s story, we knew the sum and one addend. Which operation helped us find the other addend?
 
 :::theorem Finding a missing addend
 The missing addend is the sum minus the known addend.
@@ -57,11 +57,11 @@ The subtrahend is the minuend minus the difference.
 If $\square-7=8$, then $\square=8+7=15$. If $15-\square=8$, then $\square=15-8=7$.
 :::
 
-Why do these rules work? Because addition and subtraction undo each other: add a number and then subtract it, and you are back where you started. That is why we call this the inverse operation.
+Why does this work? Try adding a number and then subtracting that same number. You end up right where you started! Addition and subtraction undo each other, so we call them inverse operations.
 
 ## Examples
 
-First, the missing addend in the first place.
+First, try finding the missing addend at the start of the addition.
 
 :::example Find $\square$ when $\square+6=14$
 **Solution.** $\square$ is an addend, so we subtract the known addend from the sum:
@@ -71,7 +71,7 @@ $$\square=14-6=8.$$
 So $\square=8$.
 :::
 
-The missing addend can also be in the second place. Don't worry: the method does not change.
+Now the box comes after the plus sign. How can you use the same rule here?
 
 :::example Find $\square$ when $9+\square=17$
 **Solution.** Subtract the known addend, $9$, from the sum:
@@ -81,7 +81,7 @@ $$\square=17-9=8.$$
 So $\square=8$.
 :::
 
-Now a missing minuend. Remember, this time we add.
+To find the missing minuend, add what was taken away to what is left.
 
 :::example Find $\square$ when $\square-5=12$
 **Solution.** $\square$ is the minuend, so we add the subtrahend to the difference:
@@ -91,7 +91,7 @@ $$\square=12+5=17.$$
 So $\square=17$.
 :::
 
-And what about a missing subtrahend? Here is an example.
+What if the box comes after the minus sign? This time we need to find the subtrahend.
 
 :::example Find $\square$ when $20-\square=13$
 **Solution.** $\square$ is the subtrahend, so we subtract the difference from the minuend:
@@ -101,7 +101,7 @@ $$\square=20-13=7.$$
 So $\square=7$.
 :::
 
-Finally, we use the method on a word problem, just like Lan's story at the start.
+Now try finding the missing number in a story like the one about Lan’s stickers.
 
 :::example Marbles
 Binh has some marbles. Nam gives him $12$ more, and now Binh has $30$ marbles. How many marbles did Binh have at the start?
@@ -139,12 +139,12 @@ Many people slip up in these places. Put your answer back in the box and you wil
 - Missing addend = sum − known addend.
 - Missing minuend = difference + subtrahend.
 - Missing subtrahend = minuend − difference.
-- Always check by putting your answer in the box; write the unit in word problems.
-For Lan's stickers at the start, we take the number Mum gave away from the sum, and there is no guessing left. Remember to check, and a few practice questions will make it feel natural.
+- Put your answer back in the box to check it. In word problems, remember to include the unit.
+Think back to Lan’s stickers. Subtract the number Mum gave her from the total to find how many she started with. Can you add them back to check the total?
 
 ## Practice
 
-**A question to start with.** Does the box stand for an addend or the sum?
+**A question to start with.** Before you calculate, does the box stand for an addend or the sum?
 
 :::exercise
 Find $\square$ when $\square+8=15$.
@@ -154,7 +154,7 @@ Find $\square$ when $\square+8=15$.
 
 **Steps:**
 1. What do we know? The sum is $15$ and one addend is $8$.
-2. Work out $15-8$.
+2. Work out $15-8$ and put your answer in the box to check.
 
 ::solution
 In the addition $\square+8=15$, $\square$ is the missing addend. To find a missing addend, we subtract the known addend from the sum.
@@ -173,7 +173,7 @@ So $\square=7$.
 Find $\square$ when $24+\square=40$.
 
 ::hint
-**What you need:** the missing addend is the sum minus the known addend.
+**What you need:** even when the box comes second, subtract the known addend from the sum.
 
 **Steps:**
 1. The sum is $40$ and the known addend is $24$.
@@ -199,7 +199,7 @@ Remember addition with regrouping: work out $46+28$. Then find $\square$ when $\
 **What you need:** add the ones first and regroup $1$ ten when you reach $10$ or more. The missing addend is the sum minus the known addend.
 
 **Steps:**
-1. Work out $46+28$.
+1. Work out $46+28$, starting with the ones. Regroup if needed.
 2. Compare the result with $74$ and find $\square$.
 
 ::solution
@@ -228,7 +228,7 @@ Find the minuend when the subtrahend is $9$ and the difference is $30$, that is 
 **What you need:** the minuend is the difference plus the subtrahend.
 
 **Steps:**
-1. The difference is $30$ and the subtrahend is $9$.
+1. The box comes before the minus sign. The difference is $30$ and the subtrahend is $9$.
 2. Work out $30+9$, then check.
 
 ::solution
@@ -257,7 +257,7 @@ c) $40-\square=15$.
 **What you need:** decide whether $\square$ is an addend, a minuend or a subtrahend.
 
 **Steps:**
-1. Name $\square$ in each sum.
+1. Look at the position of $\square$ in each calculation. Which part is missing?
 2. Use the matching rule.
 
 ::solution
@@ -285,7 +285,7 @@ Mai solved $63-\square=45$ like this: "$\square=63+45=108$". Where did Mai go wr
 **What you need:** in $63-\square=45$, $\square$ is the subtrahend.
 
 **Steps:**
-1. Which operation finds a missing subtrahend?
+1. What do you subtract from the minuend to find the missing subtrahend?
 2. Check Mai's answer: can $63-108$ be done?
 
 ::solution
@@ -312,8 +312,8 @@ b) A shop sold $27$ kg of rice in the morning. It sold $60$ kg in the whole day.
 **What you need:** read the story and decide whether the missing number is an addend, a minuend or a subtrahend.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Write a sum with a box, find the box, then write the answer with its unit.
+1. For each story, say what you know and what you need to find.
+2. Write an equation with a box, find the missing number and include the unit in your answer.
 
 ::solution
 Solution
@@ -347,7 +347,7 @@ b) $90-\square=47+16$.
 
 **Steps:**
 1. Work out $100-35$ and $47+16$.
-2. Find $\square$ with the matching rule and check.
+2. Decide what $\square$ stands for, use the matching rule and check your answer.
 
 ::solution
 a) Work out the right-hand side first:

@@ -16,9 +16,9 @@ young: true
 🔵 1
 :::
 
-A bag holds $2$ red marbles and $1$ blue marble. Pick one. It could be red.
+A bag holds only $2$ red marbles and $1$ blue marble. Pick one without looking. You might get a red marble.
 
-It must be red or blue. It cannot be yellow. It might be blue.
+You are certain to pick red or blue. Yellow is impossible because there are no yellow marbles. Picking blue is possible.
 
 ## Try together 1
 
@@ -38,7 +38,7 @@ Certainly red because all are red.
 A bag has white and black socks. Could you pick black?
 
 ::hint
-List all the outcomes you can think of.
+Name the sock colours in the bag. Is the colour you want among them?
 
 ::solution
 Yes. There are black socks.
@@ -48,7 +48,7 @@ Yes. There are black socks.
 A box has only blue marbles. Can you pick red?
 
 ::hint
-List all the outcomes you can think of.
+Focus on the word “only”. Could there be another colour in the box?
 
 ::solution
 Impossible because there are no red ones.
@@ -60,7 +60,7 @@ Impossible because there are no red ones.
 Today is Tuesday. Is tomorrow Wednesday?
 
 ::hint
-List all the outcomes you can think of.
+Say the days of the week in order. Does the day after Tuesday ever change?
 
 ::solution
 Certainly. Wednesday follows Tuesday.
@@ -70,7 +70,7 @@ Certainly. Wednesday follows Tuesday.
 Draw from $2,4$. Must the number be below $5$?
 
 ::hint
-List all the outcomes you can think of.
+Try each card in turn. Is the statement true for both cards?
 
 ::solution
 Certainly. Both are below $5$.
@@ -78,9 +78,9 @@ Certainly. Both are below $5$.
 
 ## Summary
 
-- It must be red or blue.
-- It cannot be yellow.
-- It might be blue.
+- You are certain to get red or blue from this bag.
+- Picking yellow is impossible because the bag has no yellow marbles.
+- Picking blue is possible because the bag has a blue marble.
 
 ## Check yourself
 
@@ -117,7 +117,7 @@ $9-4=5$ (marbles).
 ## Play with your family
 
 :::game
-1. Put socks of two colours in a bag.
-2. Predict the colour before drawing.
-3. Remove one colour and try again.
+1. Put socks of two colours in a bag you cannot see through.
+2. Guess the colour, then pull out a sock to check.
+3. Put it back. Remove all the socks of one colour and try again.
 :::

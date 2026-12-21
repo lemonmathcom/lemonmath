@@ -10,13 +10,13 @@ minutes: 15
 - Giải bài toán có lời văn bằng một phép nhân hoặc một phép chia.
 :::
 
-Trong chuồng có $5$ con chó, mỗi con có $4$ cái chân. Hỏi $5$ con chó có tất cả bao nhiêu cái chân?
+Trong chuồng có $5$ con chó, mỗi con có $4$ chân. Em sẽ tính thế nào để biết cả $5$ con có bao nhiêu chân?
 
-Em có thể đếm từng cái chân một, nhưng như thế chậm và dễ nhầm. Nếu chuồng có nhiều chó hơn thì còn khó hơn nữa. Bảng nhân $4$ cho em một đường tắt: thuộc bảng rồi, em có ngay đáp số.
+Đếm từng chân một dễ bị sót, nhất là khi đàn chó cứ chạy quanh. Em thử đếm theo từng con nhé. Bảng nhân $4$ sẽ giúp em tính nhanh hơn.
 
 ## Cùng khám phá
 
-Mỗi con chó có $4$ chân, tức là $4$ chân một nhóm. Ta thêm từng con chó một, và xem số chân tăng lên thế nào:
+Mỗi con chó có $4$ chân, vậy ta đếm theo từng nhóm $4$ chân. Cứ thêm một con chó thì tổng số chân thay đổi thế nào?
 
 - $1$ con: $4$ chân.
 - $2$ con: $4+4=8$ chân.
@@ -24,7 +24,7 @@ Mỗi con chó có $4$ chân, tức là $4$ chân một nhóm. Ta thêm từng c
 - $4$ con: $12+4=16$ chân.
 - $5$ con: $16+4=20$ chân.
 
-Vậy $5$ con chó có $20$ chân, tức là $4\times5=20$. Em để ý chỗ này: mỗi lần thêm một con chó, tức là thêm một nhóm, thì tích tăng thêm đúng $4$.
+Cả $5$ con chó có $20$ chân, tức là $4\times5=20$. Thêm một con chó, số chân tăng thêm $4$. Em thử đọc các số ở từng điểm trên tia số xem có đúng như vậy không nhé.
 
 :::graph Trên tia số: mỗi bước nhảy 4 đơn vị
 alt: Tia số từ 0 đến 24 đánh dấu các điểm 0, 4, 8, 12, 16, 20 và 24, mỗi điểm cách điểm trước 4 đơn vị
@@ -40,7 +40,7 @@ point: (20, 0) "20" above
 point: (24, 0) "24" below
 :::
 
-Còn một mẹo nữa, nếu em đã thuộc bảng nhân $2$. Vì sao mẹo này đúng? Vì $4$ gấp đôi $2$, nên $4\times5$ cũng gấp đôi $2\times5=10$. Em chỉ cần tính $10+10=20$.
+Nếu đã thuộc bảng nhân $2$, em thử cách này nhé. Vì $4$ gấp đôi $2$ nên $4\times5$ cũng gấp đôi kết quả của $2\times5=10$. Em chỉ cần tính $10+10=20$.
 
 :::theorem Bảng nhân 4
 Muốn tính $4\times n$, em lấy $4\times(n-1)$ rồi cộng thêm $4$. Em cũng có thể lấy $2\times n$ rồi gấp đôi.
@@ -54,11 +54,11 @@ Muốn tính $4\times n$, em lấy $4\times(n-1)$ rồi cộng thêm $4$. Em cũ
 | $24$ | $28$ | $32$ | $36$ | $40$ |
 :::
 
-Biết bảng nhân $4$ rồi, em có luôn cả bảng chia $4$. Vì sao? Vì phép chia là làm ngược lại phép nhân. Ta có $4\times5=20$ nên $20:4=5$. Nói bằng chuyện đàn chó: chia $20$ cái chân thành các nhóm $4$ cái chân thì được $5$ nhóm, mỗi nhóm là một con chó.
+Từ bảng nhân $4$, em cũng tìm được kết quả các phép chia cho $4$. Chẳng hạn, vì $4\times5=20$ nên $20:4=5$. Với đàn chó lúc nãy, em đếm $20$ chân theo từng nhóm $4$ chân thì được $5$ nhóm, mỗi nhóm ứng với một con chó.
 
 ## Ví dụ
 
-Ta thử cách thứ nhất trước: lấy tích liền trước rồi cộng thêm $4$.
+Em thử lấy tích ở dòng ngay trên rồi cộng thêm $4$ nhé.
 
 :::example Tính $4\times7$
 **Lời giải.** Em biết $4\times6=24$. Thêm một nhóm $4$ nữa:
@@ -66,7 +66,7 @@ $$4\times7=4\times6+4=24+4=28.$$
 Vậy $4\times7=28$.
 :::
 
-Giờ em thử mẹo gấp đôi: biết một tích rồi, em gấp đôi lên là ra tích kia.
+Nếu giữ nguyên thừa số thứ nhất và gấp đôi thừa số thứ hai thì tích thay đổi thế nào?
 
 :::example Tính $4\times8$ bằng cách gấp đôi
 **Lời giải.** Ta có $4\times4=16$. Mà $8$ gấp đôi $4$ nên $4\times8$ gấp đôi $4\times4$:
@@ -74,7 +74,7 @@ $$4\times8=16+16=32.$$
 Vậy $4\times8=32$.
 :::
 
-Giờ ta chuyển sang phép chia. Em tìm trong bảng nhân $4$ một tích bằng số bị chia. Số nhân với $4$ ra tích đó chính là kết quả.
+Em tìm trong bảng nhân $4$ một tích bằng số bị chia. Số nào nhân với $4$ để được tích đó?
 
 :::example Tính $36:4$
 **Lời giải.** Em tìm số nào nhân $4$ bằng $36$. Trong bảng nhân $4$ ta có $4\times9=36$, nên
@@ -84,7 +84,7 @@ $$36:4=9.$$
 Vậy $36:4=9$.
 :::
 
-Giờ em dùng phép nhân để giải một bài toán có lời văn. Em nghĩ xem mỗi nhóm là gì và có bao nhiêu nhóm.
+Trước khi nhân, em hãy xem mỗi nhóm có bao nhiêu vật và có tất cả mấy nhóm như thế.
 
 :::example Chỗ ngồi
 Mỗi bàn có $4$ bạn ngồi. Hỏi $6$ bàn như vậy có bao nhiêu bạn ngồi?
@@ -94,7 +94,7 @@ $$4\times6=24\ \text{(bạn)}.$$
 Vậy $6$ bàn có $24$ bạn ngồi.
 :::
 
-Cuối cùng là một bài toán giải bằng phép chia. Lần này ta biết tổng số quả và số quả ở mỗi đĩa, còn phải tìm số đĩa.
+Ta đã biết tổng số quả và số quả trên mỗi đĩa. Muốn tìm số đĩa, em chia số nào cho số nào?
 
 :::example Xếp cam vào đĩa
 Có $28$ quả cam, xếp vào các đĩa, mỗi đĩa $4$ quả. Hỏi xếp được bao nhiêu đĩa?
@@ -134,7 +134,7 @@ Vậy xếp được $7$ đĩa.
 - Từ $4\times a=b$ ta có $b:4=a$ và $b:a=4$.
 - Ghi đơn vị trong đáp số; thử lại phép chia bằng phép nhân.
 
-Quay lại câu hỏi đầu bài: nhờ bảng nhân, em tính được số chân của cả đàn chó mà không phải đếm từng chân. Điều đáng nhớ là mỗi lần thêm một nhóm thì tích tăng thêm đúng một nhóm, nên em cứ luyện tập cho thuộc bảng nhé.
+Em đã tìm được số chân của cả đàn chó bằng cách đếm theo từng nhóm. Nếu quên một tích trong bảng, em thử nhớ lại xem mỗi lần thêm một con chó thì số chân tăng thêm bao nhiêu nhé.
 
 ## Luyện tập
 
@@ -154,7 +154,7 @@ c) $4\times9$.
 
 **Gợi ý các bước:**
 1. Đếm cách $4$: $4,\ 8,\ 12,\ \dots$
-2. Dừng ở số thứ tự cần tìm.
+2. Em đếm đến khi đủ số nhóm mà phép nhân yêu cầu.
 
 ::solution
 Bài giải
@@ -185,7 +185,7 @@ c) $4\times4$.
 **Kiến thức:** $4\times n=4\times(n-1)+4$.
 
 **Gợi ý các bước:**
-1. Nhớ tích liền trước.
+1. Em tìm tích ở dòng ngay phía trên trong bảng nhân.
 2. Cộng thêm $4$.
 
 ::solution
@@ -218,7 +218,7 @@ c) $3\times8$ và $4\times6$.
 
 **Gợi ý các bước:**
 1. Tính từng tích bằng bảng nhân $3$ hoặc $4$.
-2. So sánh kết quả.
+2. Khi đổi chỗ hai thừa số, hai kết quả em vừa tính thế nào?
 
 ::solution
 Bài giải
@@ -248,7 +248,7 @@ c) $40:4$.
 
 **Gợi ý các bước:**
 1. Tìm trong bảng nhân $4$ tích bằng số bị chia.
-2. Số còn lại là thương.
+2. Thừa số còn lại chính là thương em cần tìm.
 
 ::solution
 Bài giải
@@ -279,8 +279,8 @@ c) $4\times9 \;\square\; 3\times12$.
 **Kiến thức:** tính từng vế trước, rồi so sánh hai số.
 
 **Gợi ý các bước:**
-1. Tính mỗi vế bằng bảng nhân, bảng chia.
-2. So sánh kết quả.
+1. Em dùng bảng nhân và bảng chia để tính riêng từng vế.
+2. So sánh hai kết quả rồi chọn dấu thích hợp.
 
 ::solution
 Bài giải
@@ -305,7 +305,7 @@ Bình làm: "$36:4=8$ vì $4\times8=36$". Bình sai ở đâu? Hãy sửa lại.
 **Kiến thức:** thử lại phép chia bằng phép nhân.
 
 **Gợi ý các bước:**
-1. Tính $4\times8$ xem có bằng $36$ không.
+1. Em thử tính $4\times8$. Kết quả có bằng $36$ không?
 2. Tìm số đúng trong bảng nhân $4$.
 
 ::solution
@@ -331,7 +331,7 @@ b) Có $36$ chiếc bánh xếp vào các hộp, mỗi hộp $4$ chiếc. Hỏi 
 **Kiến thức:** các nhóm bằng nhau: tìm số vật thì nhân, tìm số nhóm thì chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Trong mỗi câu, em cần tìm tổng số vật hay số nhóm?
 2. Chọn phép tính, tính rồi ghi đáp số có đơn vị.
 
 ::solution
@@ -359,8 +359,8 @@ b) Còn bao nhiêu hộp chưa xếp, và còn bao nhiêu quả bóng chưa xế
 **Kiến thức:** số hộp là $40:4$; số bóng đã xếp là $4\times6$.
 
 **Gợi ý các bước:**
-1. Tính tổng số hộp.
-2. Trừ số hộp đã xếp, rồi tính số bóng còn lại.
+1. Nếu xếp hết bóng, Lan cần tất cả bao nhiêu hộp?
+2. Trừ đi số hộp đã xếp rồi tính số bóng cần cho vào các hộp còn lại.
 
 ::solution
 Bài giải

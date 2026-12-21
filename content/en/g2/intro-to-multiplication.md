@@ -15,9 +15,9 @@ young: true
 🍐 3 2
 :::
 
-Each plate has $3$ pears. There are $2$ plates. Add $3+3=6$ or write $3\times2=6$.
+Each plate holds $3$ pears. Can you see the $2$ equal groups? We can add $3+3=6$ or write $3\times2=6$.
 
-Multiply to add equal groups. The numbers we multiply are factors. The result is the product.
+Multiplication is a short way to add equal groups. The numbers we multiply are called factors, and the result is the product.
 
 ## Try together 1
 
@@ -37,7 +37,7 @@ Two times five is ten. The factors are $2$ and $5$. The product is $10$.
 $3+3+3+3$
 
 ::hint
-Count groups and objects in each group.
+How many times does three appear in the sum? Write it as a multiplication.
 
 ::solution
 Four groups of three. $3\times4=12$.
@@ -47,7 +47,7 @@ Four groups of three. $3\times4=12$.
 Write $5\times3$ as a sum.
 
 ::hint
-Count groups and objects in each group.
+Write an addition sentence with three equal groups of five.
 
 ::solution
 $5+5+5=15$.
@@ -59,7 +59,7 @@ $5+5+5=15$.
 Find the factors in $6\times2=12$.
 
 ::hint
-Count groups and objects in each group.
+Which two numbers are multiplied together? Which number is the product?
 
 ::solution
 We multiply $6$ and $2$.
@@ -69,7 +69,7 @@ We multiply $6$ and $2$.
 How many shoes in $3$ pairs?
 
 ::hint
-Count groups and objects in each group.
+How many shoes make a pair? Count one pair at a time.
 
 ::solution
 Two per pair. $2\times3=6$.
@@ -77,9 +77,9 @@ Two per pair. $2\times3=6$.
 
 ## Summary
 
-- Multiply to add equal groups.
+- Use multiplication to add equal groups.
 - The numbers we multiply are factors.
-- The result is the product.
+- The result of multiplication is the product.
 
 ## Check yourself
 
@@ -116,7 +116,7 @@ $3\times 4=12$.
 ## Play with your family
 
 :::game
-1. Put two spoons on each of three plates.
-2. Say the addition and multiplication.
-3. Change the number of plates.
+1. Set out three plates and put two spoons on each.
+2. Say the addition sentence, then the matching multiplication fact.
+3. Change the number of plates but keep two spoons on each. What’s the new fact?
 :::

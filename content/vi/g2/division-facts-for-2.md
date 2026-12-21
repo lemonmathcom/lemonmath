@@ -15,13 +15,13 @@ young: true
 🍪 5 2
 :::
 
-Có $10$ chiếc bánh. Chia đều vào $2$ đĩa được $5$ chiếc mỗi đĩa. Xếp mỗi đĩa $5$ chiếc được $2$ đĩa.
+Em có $10$ chiếc bánh. Chia đều vào $2$ đĩa thì mỗi đĩa có $5$ chiếc. Nếu cứ xếp $5$ chiếc vào một đĩa, em cần vừa đủ $2$ đĩa.
 
-Dựa vào $5\times2=10$. Ta có $10:2=5$ và $10:5=2$.
+Nhìn hai đĩa bánh, em nhớ lại $5\times2=10$. Từ phép nhân ấy, em viết được $10:2=5$ và $10:5=2$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Đọc dọc từng cột. Khi số bị chia tăng thêm hai, thương thay đổi thế nào?
 
 | Từ $2:2$ đến $10:2$ | Từ $12:2$ đến $20:2$ |
 |---|---|
@@ -33,7 +33,7 @@ Em nhận ra điều gì?
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Mỗi lần thêm một nhóm năm chiếc bánh, em cần thêm mấy đĩa? Hãy đối chiếu với các thương trong từng cột.
 
 | Từ $5:5$ đến $25:5$ | Từ $30:5$ đến $50:5$ |
 |---|---|
@@ -61,7 +61,7 @@ Tìm phép nhân. $5\times 4=20$. $20:5=4$.
 $18:2=\square$
 
 ::hint
-Tìm phép nhân có tích bằng số ban đầu.
+Nhớ lại bảng nhân hai. Hai nhân với mấy thì được mười tám?
 
 ::solution
 Tìm phép nhân. $2\times 9=18$. $18:2=9$.
@@ -71,7 +71,7 @@ Tìm phép nhân. $2\times 9=18$. $18:2=9$.
 $35:5=\square$
 
 ::hint
-Tìm phép nhân có tích bằng số ban đầu.
+Em đếm thêm năm cho đến ba mươi lăm. Em đã đếm được mấy nhóm?
 
 ::solution
 Tìm phép nhân. $5\times 7=35$. $35:5=7$.
@@ -83,7 +83,7 @@ Tìm phép nhân. $5\times 7=35$. $35:5=7$.
 $14:2=\square$
 
 ::hint
-Tìm phép nhân có tích bằng số ban đầu.
+Nếu xếp mười bốn que thành từng đôi, em đếm được mấy đôi?
 
 ::solution
 Tìm phép nhân. $2\times 7=14$. $14:2=7$.
@@ -93,7 +93,7 @@ Tìm phép nhân. $2\times 7=14$. $14:2=7$.
 $50:5=\square$
 
 ::hint
-Tìm phép nhân có tích bằng số ban đầu.
+Tìm phép nhân có tích là năm mươi trong bảng nhân năm.
 
 ::solution
 Tìm phép nhân. $5\times 10=50$. $50:5=10$.
@@ -101,8 +101,8 @@ Tìm phép nhân. $5\times 10=50$. $50:5=10$.
 
 ## Tóm tắt
 
-- Dựa vào $5\times2=10$.
-- Ta có $10:2=5$ và $10:5=2$.
+- Từ hai đĩa bánh, em có phép nhân $5\times2=10$.
+- Phép nhân này giúp em nhẩm $10:2=5$ và $10:5=2$.
 
 ## Em tự kiểm tra
 
@@ -139,7 +139,7 @@ $30:5=6$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Xếp hai mươi que thành các đôi.
-2. Đếm số đôi.
-3. Xếp lại theo nhóm năm và đếm.
+1. Cùng con xếp hai mươi que thành từng đôi.
+2. Con đếm số đôi rồi đọc phép chia tương ứng.
+3. Gom các que lại, xếp thành từng nhóm năm que rồi đếm số nhóm.
 :::

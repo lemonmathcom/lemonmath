@@ -13,16 +13,16 @@ minutes: 20
 
 Mum buys $3$ bags of ordinary rice, $5$ kg in each bag, and $8$ kg of sticky rice. How many kilograms of rice does she buy altogether?
 
-The problem only gives the number of bags, the kilograms in each bag and the sticky rice. You do not yet know how much ordinary rice Mum buys, so you cannot add straight away. This lesson shows you what to do in a situation like this.
+You know how much sticky rice Mum buys. What about the ordinary rice? You know the weight of one bag. Before you add, you need the weight of all the bags of ordinary rice together.
 
 ## Let's explore
 
-To find the total, you first need the amount of ordinary rice. You work in two steps:
+Try finding the total weight of the rice in two steps:
 
-- **Step 1:** The ordinary rice Mum buys is $5\times 3=15$ (kg).
-- **Step 2:** The rice Mum buys altogether is $15+8=23$ (kg).
+- **Step 1:** The bags of ordinary rice weigh $5\times 3=15$ (kg).
+- **Step 2:** Add the sticky rice to get $15+8=23$ (kg) altogether.
 
-So Mum buys $23$ kg of rice altogether. The result of step $1$ is the number $15$, and you use it in step $2$.
+Mum buys $23$ kg of rice altogether. Can you spot the answer from step $1$? It is the $15$ you used in step $2$.
 
 :::theorem Solving a problem in two steps
 To solve a problem in two steps:
@@ -32,7 +32,7 @@ To solve a problem in two steps:
 4. Write the answer with its unit and check it.
 :::
 
-Why two steps? Because the final question needs a number that the problem does not give. You must find that number first, just as to cross two bridges you must cross the first one first.
+Why do we need two steps? If you add the weight of one bag of ordinary rice to the weight of the sticky rice, you leave out the other bags. Find the weight of all the ordinary rice first.
 
 ## Examples
 
@@ -135,14 +135,14 @@ $$8+24=32\ \text{(birds)}.$$
 
 ## Summary
 
-- A two-step problem needs a number that is not given, found first, and then used to find the answer.
+- Find the missing number in the first step. Use it in the second step to answer the question.
 - Before calculating, ask: "Which number do I need first?"
 - The second step must use the result of the first step.
-- Write the answer with its unit, and check that the result is sensible.
+- Include the unit, then read the question again. Does your answer make sense?
 
 ## Practice
 
-**A question to start with.** How does the amount of oil change after the first step?
+**A question to start with.** How much oil is in the tank after more is poured in but before any is used?
 
 :::exercise
 A tank holds $36$ litres of oil. Another $25$ litres are poured in, then $40$ litres are used. How many litres of oil are left in the tank?
@@ -151,8 +151,8 @@ A tank holds $36$ litres of oil. Another $25$ litres are poured in, then $40$ li
 **What you need:** first find the litres of oil after pouring in more.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Add first, then subtract.
+1. How much oil is in the tank after the top-up?
+2. Subtract the amount used from that total.
 
 ::solution
 Solution
@@ -175,8 +175,8 @@ A teacher buys $4$ boxes of pens with $6$ pens in each box, and $5$ more loose p
 **What you need:** the pens in the boxes are found by multiplying.
 
 **Steps:**
-1. Find the number of pens in $4$ boxes.
-2. Add the loose pens.
+1. Which multiplication gives the number of pens in $4$ boxes?
+2. Add the pens bought separately.
 
 ::solution
 Solution
@@ -199,8 +199,8 @@ $36$ oranges are shared equally onto $4$ plates, then each plate gets $2$ more o
 **What you need:** the number of oranges on each plate at first is found by dividing.
 
 **Steps:**
-1. Divide $36$ by $4$.
-2. Add $2$.
+1. Divide $36$ by $4$ to find how many oranges each plate starts with.
+2. Add $2$ more oranges per plate.
 
 ::solution
 Solution
@@ -223,8 +223,8 @@ A garden has $7$ rows of trees with $8$ trees in each row. A farmer has watered 
 **What you need:** first find the total number of trees in the garden.
 
 **Steps:**
-1. Multiply the number of rows by the trees in each row.
-2. Subtract the trees already watered.
+1. Multiply the trees in each row by the number of rows to count all the trees.
+2. Subtract the number already watered.
 
 ::solution
 Solution
@@ -247,8 +247,8 @@ Remember the lesson on making a number several times smaller. Nam has $56$ marbl
 **What you need:** making $7$ times smaller means dividing by $7$.
 
 **Steps:**
-1. Find Hoa's number of marbles.
-2. "How many fewer" is a subtraction.
+1. Which division gives you the number of marbles Hoa has?
+2. Subtract Hoa's number of marbles from Nam's.
 
 ::solution
 Solution
@@ -271,8 +271,8 @@ $38$ pupils go on a trip by coach, and each coach carries at most $7$ pupils. Wh
 **What you need:** remember division with a remainder: the leftover pupils still need one more coach.
 
 **Steps:**
-1. Divide $38$ by $7$.
-2. How many more coaches do the leftover pupils need?
+1. Divide $38$ by $7$. How many coaches can you fill?
+2. How many more coaches do you need for the pupils still waiting?
 
 ::solution
 Solution
@@ -297,8 +297,8 @@ A sack holds $50$ kg of rice. A seller has sold $3$ bags of $8$ kg each. How man
 **What you need:** first find how much rice has been sold.
 
 **Steps:**
-1. Multiply the number of bags by the kilograms in each bag.
-2. Subtract the rice sold from the rice at the start.
+1. Multiply the weight of each bag by the number of bags sold.
+2. Subtract the amount sold from the starting weight of rice in the sack.
 
 ::solution
 Solution
@@ -321,8 +321,8 @@ Lan has $5$ bags of sweets with $6$ sweets in each bag. She gives Mai $12$ sweet
 **What you need:** this problem needs three steps, but the method is still to find each number you need first.
 
 **Steps:**
-1. Find the total number of Lan's sweets.
-2. Take away the sweets given to Mai, then share among $3$ friends.
+1. Count all the sweets in Lan's bags.
+2. Subtract Mai's share, then divide the rest equally among $3$ friends.
 
 ::solution
 Solution

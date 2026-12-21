@@ -16,13 +16,13 @@ young: true
 🖐️ 2
 :::
 
-Bốn đôi tất có $2\times4=8$ chiếc. Hai bàn tay có $5\times2=10$ ngón.
+Em thử đếm những đồ vật quen thuộc nhé. Bốn đôi tất có $2\times4=8$ chiếc, còn hai bàn tay có $5\times2=10$ ngón.
 
-Đếm thêm $2$ để lập bảng nhân $2$. Đếm thêm $5$ để lập bảng nhân $5$.
+Mỗi đôi tất giúp em đếm thêm $2$ để lập bảng nhân $2$. Mỗi bàn tay giúp em đếm thêm $5$ để lập bảng nhân $5$.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Nhìn dọc mỗi cột, em thấy tích tăng thêm bao nhiêu sau mỗi dòng?
 
 | Từ $2\times1$ đến $2\times5$ | Từ $2\times6$ đến $2\times10$ |
 |---|---|
@@ -34,7 +34,7 @@ Em nhận ra điều gì?
 
 ## Em xem hình 2
 
-Em nhận ra điều gì?
+Em đọc lần lượt các tích trong từng cột nhé. Những chữ số nào thay nhau xuất hiện ở cuối?
 
 | Từ $5\times1$ đến $5\times5$ | Từ $5\times6$ đến $5\times10$ |
 |---|---|
@@ -62,7 +62,7 @@ Em nhận ra điều gì?
 $2\times 9=\square$
 
 ::hint
-Đếm thêm hai hoặc năm mỗi lần.
+Em đếm theo từng đôi cho đủ chín đôi, hoặc lấy tích ngay trước cộng thêm hai.
 
 ::solution
 Đếm theo nhóm. $2+2+2+2+2+2+2+2+2=18$. $2\times 9=18$.
@@ -72,7 +72,7 @@ $2\times 9=\square$
 $5\times 8=\square$
 
 ::hint
-Đếm thêm hai hoặc năm mỗi lần.
+Em hình dung tám bàn tay rồi đếm thêm năm cho mỗi bàn tay nhé.
 
 ::solution
 Đếm theo nhóm. $5+5+5+5+5+5+5+5=40$. $5\times 8=40$.
@@ -84,7 +84,7 @@ $5\times 8=\square$
 $2\times 7=\square$
 
 ::hint
-Đếm thêm hai hoặc năm mỗi lần.
+Có bảy nhóm, mỗi nhóm hai. Em thử đếm theo từng đôi nhé.
 
 ::solution
 Đếm theo nhóm. $2+2+2+2+2+2+2=14$. $2\times 7=14$.
@@ -94,7 +94,7 @@ $2\times 7=\square$
 $5\times 10=\square$
 
 ::hint
-Đếm thêm hai hoặc năm mỗi lần.
+Em đếm theo nhóm năm cho đủ mười nhóm rồi kiểm tra chữ số cuối của tích.
 
 ::solution
 Đếm theo nhóm. $5+5+5+5+5+5+5+5+5+5=50$. $5\times 10=50$.
@@ -102,8 +102,8 @@ $5\times 10=\square$
 
 ## Tóm tắt
 
-- Đếm thêm $2$ để lập bảng nhân $2$.
-- Đếm thêm $5$ để lập bảng nhân $5$.
+- Mỗi lần đếm thêm $2$, em được tích tiếp theo trong bảng nhân $2$.
+- Mỗi lần đếm thêm $5$, em được tích tiếp theo trong bảng nhân $5$.
 
 ## Em tự kiểm tra
 
@@ -135,6 +135,6 @@ $5\times6=30$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Giơ vài bàn tay và đếm ngón theo nhóm năm.
-2. Đổi sang đếm tất theo đôi.
+1. Cả nhà giơ tay lên. Con đếm ngón tay theo nhóm năm rồi đọc phép nhân.
+2. Xếp tất thành từng đôi rồi đếm xem có tất cả mấy chiếc.
 :::

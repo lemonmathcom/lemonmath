@@ -16,9 +16,9 @@ young: true
 📎 1
 :::
 
-Take $14$ clips from $31$. Open one pack of ten. Remove $4$ of the $11$ loose clips, then one pack.
+Take $14$ clips from $31$. One loose clip is not enough, so open a pack of ten. Take away $4$ of the $11$ loose clips, then one full pack.
 
-After trading, $2$ tens remain. Remove $1$ more ten. We get $31-14=17$.
+Count the full packs again. After opening a pack, you have $2$ tens left. Take away $1$ more ten to get $31-14=17$.
 
 ## Try together 1
 
@@ -38,7 +38,7 @@ Trade one ten. Ones · $13-8=5$. Tens · $6-2-1=3$. $63-28=35$.
 $80-34=\square$
 
 ::hint
-Open a ten if needed. Recount the bundles.
+No loose clips? Open a pack before taking away four clips.
 
 ::solution
 Trade one ten. Ones · $10-4=6$. Tens · $8-3-1=4$. $80-34=46$.
@@ -48,7 +48,7 @@ Trade one ten. Ones · $10-4=6$. Tens · $8-3-1=4$. $80-34=46$.
 $52-17=\square$
 
 ::hint
-Open a ten if needed. Recount the bundles.
+Two clips are not enough to remove seven. Trade a ten first.
 
 ::solution
 Trade one ten. Ones · $12-7=5$. Tens · $5-1-1=3$. $52-17=35$.
@@ -60,7 +60,7 @@ Trade one ten. Ones · $12-7=5$. Tens · $5-1-1=3$. $52-17=35$.
 $74-39=\square$
 
 ::hint
-Open a ten if needed. Recount the bundles.
+How can you remove nine clips with only four loose? Recount the packs before removing three.
 
 ::solution
 Trade one ten. Ones · $14-9=5$. Tens · $7-3-1=3$. $74-39=35$.
@@ -70,7 +70,7 @@ Trade one ten. Ones · $14-9=5$. Tens · $7-3-1=3$. $74-39=35$.
 $93-45=\square$
 
 ::hint
-Open a ten if needed. Recount the bundles.
+Open a pack to join its clips to the three loose ones. After removing five clips, how many packs must go?
 
 ::solution
 Trade one ten. Ones · $13-5=8$. Tens · $9-4-1=4$. $93-45=48$.
@@ -78,9 +78,9 @@ Trade one ten. Ones · $13-5=8$. Tens · $9-4-1=4$. $93-45=48$.
 
 ## Summary
 
-- After trading, $2$ tens remain.
-- Remove $1$ more ten.
-- We get $31-14=17$.
+- After trading a ten, $2$ tens remain.
+- Take away $1$ more ten.
+- Together, these steps give $31-14=17$.
 
 ## Check yourself
 
@@ -117,7 +117,7 @@ $53-17=36$.
 ## Play with your family
 
 :::game
-1. Draw three tens and two ones.
-2. Take away fifteen together.
-3. Say how many tens remain after each step.
+1. Draw three groups of ten dots and two loose dots together.
+2. Cross out fifteen dots. Break up one group of ten when you run out of loose dots.
+3. Count the full groups after each step.
 :::

@@ -17,9 +17,9 @@ young: true
 🖍️ 4
 :::
 
-Em có $18$ bút, bạn có $14$ bút. Hai bạn gộp $8+4=12$ bút rời. Đóng thêm một hộp mười.
+Em có $18$ bút màu, bạn có $14$ bút màu. Nhìn ngoài hai hộp, hai bạn có $8+4=12$ bút rời. Vậy là đủ đóng thêm một hộp mười.
 
-Cộng thêm chục mới khi tính hàng chục. Ta có $18+14=32$.
+Khi cộng hàng chục, em tính cả hộp vừa đóng nhé. Ta có $18+14=32$.
 
 ## Cùng làm 1
 
@@ -39,7 +39,7 @@ Cộng thêm chục mới khi tính hàng chục. Ta có $18+14=32$.
 $59+27=\square$
 
 ::hint
-Cộng đơn vị trước. Đừng quên chục mới.
+Cộng chín với bảy. Khi cộng năm chục với hai chục, em còn cần thêm gì?
 
 ::solution
 Đơn vị · $9+7=16$. Viết $6$, nhớ $1$. Chục · $5+2+1=8$. $59+27=86$.
@@ -49,7 +49,7 @@ Cộng đơn vị trước. Đừng quên chục mới.
 $24+18=\square$
 
 ::hint
-Cộng đơn vị trước. Đừng quên chục mới.
+Bốn cộng tám có cùng kết quả với tám cộng bốn trong ví dụ. Em nhớ gì sang hàng chục?
 
 ::solution
 Đơn vị · $4+8=12$. Viết $2$, nhớ $1$. Chục · $2+1+1=4$. $24+18=42$.
@@ -61,7 +61,7 @@ Cộng đơn vị trước. Đừng quên chục mới.
 $37+25=\square$
 
 ::hint
-Cộng đơn vị trước. Đừng quên chục mới.
+Gộp bảy với năm, viết số đơn vị còn lẻ rồi cộng các chục.
 
 ::solution
 Đơn vị · $7+5=12$. Viết $2$, nhớ $1$. Chục · $3+2+1=6$. $37+25=62$.
@@ -71,7 +71,7 @@ Cộng đơn vị trước. Đừng quên chục mới.
 $33+39=\square$
 
 ::hint
-Cộng đơn vị trước. Đừng quên chục mới.
+Mỗi số đều có ba chục. Sau khi cộng ba với chín, còn chục nào cần tính thêm?
 
 ::solution
 Đơn vị · $3+9=12$. Viết $2$, nhớ $1$. Chục · $3+3+1=7$. $33+39=72$.
@@ -79,8 +79,8 @@ Cộng đơn vị trước. Đừng quên chục mới.
 
 ## Tóm tắt
 
-- Cộng thêm chục mới khi tính hàng chục.
-- Ta có $18+14=32$.
+- Khi cộng hàng chục, em tính cả chục mới từ hàng đơn vị.
+- Với hai hộp bút ban đầu và số bút rời, ta có $18+14=32$.
 
 ## Em tự kiểm tra
 
@@ -117,7 +117,7 @@ $47+25=72$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Mỗi người vẽ một bó mười và sáu que.
-2. Khoanh thêm một bó.
-3. Đếm số bó và que rời.
+1. Mỗi người vẽ một bó mười que và sáu que rời.
+2. Gộp các que rời của cả hai người rồi khoanh mười que thành một bó.
+3. Con đếm tất cả các bó và những que còn rời.
 :::

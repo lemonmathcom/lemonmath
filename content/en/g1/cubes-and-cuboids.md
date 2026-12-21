@@ -16,13 +16,13 @@ young: true
 📦 1
 :::
 
-Turn a die. Every face is a square. Compare it with a shoe box.
+Turn a die in your hand. Each face is a square. How do the faces of a shoe box compare?
 
-A cube has $6$ equal square faces. A cuboid has $6$ rectangular faces.
+A die is shaped like a cube with $6$ equal square faces. A shoe box is shaped like a cuboid with $6$ rectangular faces.
 
 ## Look closely 1
 
-What do you notice?
+Why do you think some edges are drawn with dashed lines?
 
 :::diagram A cube
 alt: A drawing of a cube seen from an angle; visible edges are solid lines and hidden edges are dashed lines
@@ -66,7 +66,7 @@ It has rectangular faces. It is a cuboid.
 How many faces has a cube?
 
 ::hint
-Turn a box and look at each face.
+Count the top and bottom first, then the faces around the sides.
 
 ::solution
 Three opposite pairs make $6$ faces.
@@ -76,7 +76,7 @@ Three opposite pairs make $6$ faces.
 What shape is one face of a die?
 
 ::hint
-Turn a box and look at each face.
+Trace one face of a die on paper. What shape do you see?
 
 ::solution
 Four equal sides and four square corners make a square.
@@ -88,7 +88,7 @@ Four equal sides and four square corners make a square.
 How many faces has a closed shoe box?
 
 ::hint
-Turn a box and look at each face.
+Count the lid and base, then work your way around the sides.
 
 ::solution
 Top, bottom and four sides make $6$.
@@ -98,7 +98,7 @@ Top, bottom and four sides make $6$.
 Join two matching cubes face to face. What do you get?
 
 ::hint
-Turn a box and look at each face.
+Place the cubes side by side. How does the new shape compare with a single cube?
 
 ::solution
 A longer box. It is a cuboid.
@@ -144,7 +144,7 @@ Put together: $3+4=7$.
 ## Play with your family
 
 :::game
-1. Find a biscuit box and a die.
-2. Trace their faces on paper.
-3. Compare the outlines.
+1. Find a biscuit box and a die together.
+2. Lay each face flat on paper and trace around it.
+3. Which of the shapes you drew are squares?
 :::

@@ -10,13 +10,13 @@ minutes: 15
 - Tìm độ dài các cạnh của hình chữ nhật, hình vuông khi biết một vài cạnh.
 :::
 
-Lan cắt giấy màu thành nhiều hình. Có hình có $3$ cạnh, có hình có $4$ cạnh, lại có hình có $4$ góc vuông. Làm sao để gọi đúng tên từng hình? Em cùng giúp Lan nhé.
+Lan vừa cắt giấy màu thành nhiều hình. Em thấy hình có $3$ cạnh, hình có $4$ cạnh, trong đó có cả hình có $4$ góc vuông. Em giúp Lan gọi tên từng hình nhé!
 
-Cách làm khá đơn giản: đếm đỉnh, đếm cạnh, rồi dùng ê ke xem góc có phải góc vuông không. Biết nhìn như vậy, em sẽ gọi đúng tên từng hình mà không bị lẫn.
+Em thử đi một vòng quanh mép mỗi hình, đếm các đỉnh và các cạnh. Sau đó, em dùng ê-ke kiểm tra từng góc rồi so sánh độ dài các cạnh.
 
 ## Cùng khám phá
 
-Em cầm một hình lên và thử đếm xem nó có mấy đỉnh, mấy cạnh:
+Em chọn một hình, đặt ngón tay vào một đỉnh rồi đếm theo một chiều:
 
 - Hình có $3$ đỉnh và $3$ cạnh là **hình tam giác**.
 - Hình có $4$ đỉnh và $4$ cạnh là **hình tứ giác**.
@@ -141,14 +141,14 @@ Vậy hình chữ nhật được chia thành $2$ hình tam giác.
 ## Tóm tắt
 
 - Hình tam giác có $3$ đỉnh, $3$ cạnh; hình tứ giác có $4$ đỉnh, $4$ cạnh.
-- Hình chữ nhật có $4$ góc vuông; các cạnh đối diện bằng nhau.
+- Hình chữ nhật có $4$ góc vuông. Hai cạnh đối diện dài bằng nhau.
 - Hình vuông có $4$ góc vuông và $4$ cạnh bằng nhau.
 - Tổng độ dài bốn cạnh của hình vuông cạnh $a$ là $a\times4$.
 Quay lại câu hỏi của Lan: đếm đỉnh, đếm cạnh, kiểm tra góc vuông và so các cạnh là em gọi đúng tên mỗi hình. Làm thêm vài bài luyện tập, em sẽ quen mắt ngay.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đi quanh hình tam giác một vòng, em gặp mấy đỉnh?
+**Gợi ý cho bài đầu.** Em đi một vòng quanh hình tam giác. Có mấy đỉnh khác nhau?
 
 :::exercise
 Điền số vào chỗ trống: hình tam giác có $\ldots$ đỉnh và $\ldots$ cạnh; hình tứ giác có $\ldots$ đỉnh và $\ldots$ cạnh.
@@ -158,7 +158,7 @@ Quay lại câu hỏi của Lan: đếm đỉnh, đếm cạnh, kiểm tra góc 
 
 **Gợi ý các bước:**
 1. Nhớ tên hình: "tam" là ba, "tứ" là bốn.
-2. Điền số cho từng hình.
+2. Đếm cả đỉnh và cạnh rồi điền số.
 
 ::solution
 Em nhớ lại đặc điểm của từng hình.
@@ -179,8 +179,8 @@ Hình chữ nhật $ABCD$ có $AB=7$ cm, $BC=2$ cm. Tìm độ dài $CD$ và $AD
 **Kiến thức:** các cạnh đối diện của hình chữ nhật bằng nhau.
 
 **Gợi ý các bước:**
-1. $CD$ đối diện cạnh nào?
-2. $AD$ đối diện cạnh nào?
+1. Cạnh nào nằm đối diện với $CD$?
+2. Em tìm cạnh đối diện với $AD$ nhé.
 
 ::solution
 Trong hình chữ nhật, hai cạnh đối diện bằng nhau.
@@ -204,7 +204,7 @@ Hình vuông $EFGH$ có cạnh $6$ cm. Mỗi cạnh còn lại dài bao nhiêu x
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Một cạnh dài $6$ cm.
-2. Các cạnh còn lại thế nào so với cạnh đó?
+2. Trong hình vuông, các cạnh có dài bằng nhau không?
 
 ::solution
 Hình vuông có bốn cạnh bằng nhau.
@@ -226,7 +226,7 @@ c) Hình có $4$ góc vuông, hai cạnh dài $8$ cm và hai cạnh dài $3$ cm.
 **Kiến thức:** đếm đỉnh, xét góc vuông và so sánh các cạnh.
 
 **Gợi ý các bước:**
-1. Câu a: cạnh có bằng nhau không?
+1. Ở câu a, các cạnh có bằng nhau không?
 2. Câu c: hai cạnh $8$ cm và hai cạnh $3$ cm có bằng nhau cả bốn không?
 
 ::solution
@@ -248,7 +248,7 @@ Bác Hoa làm một khung hình vuông bằng $4$ thanh gỗ, mỗi thanh dài $
 **Kiến thức:** $4$ thanh bằng nhau thì lấy độ dài một thanh nhân $4$.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? $4$ thanh, mỗi thanh $5$ dm. Đề hỏi gì? Tổng độ dài.
+1. Em hình dung khung ảnh gồm $4$ thanh gỗ, mỗi thanh dài $5$ dm. Làm sao tính độ dài cả khung?
 2. Tính $5\times4$ và ghi đơn vị.
 
 ::solution
@@ -270,7 +270,7 @@ Tìm số thích hợp điền vào chỗ trống: hình vuông có cạnh $9$ c
 
 **Gợi ý các bước:**
 1. Dùng bảng nhân $9$ hoặc bảng nhân $4$.
-2. Tính $9\times4$.
+2. Tính $9\times4$ để tìm tổng độ dài.
 
 ::solution
 Hình vuông có bốn cạnh bằng nhau, mỗi cạnh dài $9$ cm nên tổng độ dài bốn cạnh là:
@@ -288,8 +288,8 @@ Em hãy nhớ lại bài trước: hình chữ nhật $ABCD$ có mấy góc vuô
 **Kiến thức:** hình chữ nhật có $4$ góc vuông; hình tam giác có $3$ góc.
 
 **Gợi ý các bước:**
-1. Hình chữ nhật có mấy góc, các góc đều là góc vuông.
-2. Tam giác có $3$ góc, trừ đi góc vuông.
+1. Em đếm các góc của hình chữ nhật. Có góc nào không vuông không?
+2. Trong $3$ góc của tam giác, em bỏ đi góc vuông.
 
 ::solution
 Hình chữ nhật $ABCD$ có $4$ góc vuông.
@@ -309,8 +309,8 @@ Ghép hai hình vuông cạnh $3$ cm, có một cạnh chung, thành một hình
 **Kiến thức:** hình chữ nhật có hai cạnh dài bằng nhau và hai cạnh ngắn bằng nhau.
 
 **Gợi ý các bước:**
-1. Vẽ hai hình vuông đặt cạnh nhau.
-2. Cạnh dài gồm mấy cạnh hình vuông? Cạnh ngắn gồm mấy cạnh?
+1. Vẽ hai hình vuông chung một cạnh.
+2. Em lần theo cạnh dài rồi cạnh ngắn. Mỗi cạnh gồm mấy cạnh hình vuông?
 
 ::solution
 Bài giải

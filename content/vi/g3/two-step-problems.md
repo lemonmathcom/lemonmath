@@ -13,16 +13,16 @@ minutes: 20
 
 Mẹ mua $3$ túi gạo tẻ, mỗi túi nặng $5$ kg, và mua thêm $8$ kg gạo nếp. Hỏi tổng cộng mẹ mua bao nhiêu ki-lô-gam gạo?
 
-Đề bài chỉ cho số túi, số ki-lô-gam mỗi túi và số gạo nếp. Em chưa biết ngay mẹ mua bao nhiêu gạo tẻ, nên chưa cộng được. Bài này dạy em cách làm khi gặp tình huống như vậy.
+Em đã biết mẹ mua bao nhiêu gạo nếp. Còn gạo tẻ thì sao? Em biết khối lượng của một túi. Trước khi cộng, em cần tìm khối lượng của tất cả các túi gạo tẻ.
 
 ## Cùng khám phá
 
-Muốn biết tổng số gạo, em cần biết số gạo tẻ trước. Em làm hai bước:
+Để tìm tổng số ki-lô-gam gạo mẹ mua, em thử làm theo hai bước sau:
 
 - **Bước 1:** Số gạo tẻ mẹ mua là $5\times 3=15$ (kg).
-- **Bước 2:** Số gạo mẹ mua tất cả là $15+8=23$ (kg).
+- **Bước 2:** Cộng thêm gạo nếp, mẹ mua tất cả $15+8=23$ (kg).
 
-Vậy mẹ mua tất cả $23$ kg gạo. Kết quả của bước $1$ là số $15$, và em dùng nó ở bước $2$.
+Vậy mẹ mua tất cả $23$ kg gạo. Em có nhận ra kết quả ở bước $1$ không? Đó là số $15$ trong phép cộng ở bước $2$.
 
 :::theorem Giải bài toán bằng hai bước tính
 Muốn giải bài toán bằng hai bước tính:
@@ -32,7 +32,7 @@ Muốn giải bài toán bằng hai bước tính:
 4. Viết đáp số kèm đơn vị và thử lại.
 :::
 
-Vì sao phải làm hai bước? Vì câu hỏi cuối cùng cần một số mà đề chưa cho. Em phải tìm số đó trước, giống như muốn đi qua hai chiếc cầu thì phải qua cầu thứ nhất trước.
+Vì sao cần hai bước? Nếu em cộng ngay khối lượng một túi gạo tẻ với khối lượng gạo nếp thì còn thiếu những túi gạo tẻ khác. Vì vậy, em cần tính khối lượng tất cả các túi gạo tẻ trước.
 
 ## Ví dụ
 
@@ -135,14 +135,14 @@ $$8+24=32\ \text{(con)}.$$
 
 ## Tóm tắt
 
-- Bài toán hai bước cần tìm một số chưa cho trước, rồi dùng số đó để tìm đáp số.
+- Ở bước đầu, em tìm số còn thiếu. Ở bước sau, em dùng số vừa tìm để trả lời câu hỏi của bài toán.
 - Trước khi tính, em hỏi: "Mình cần biết số nào trước?"
 - Bước thứ hai phải dùng kết quả của bước thứ nhất.
-- Viết đáp số kèm đơn vị, và thử lại xem kết quả có hợp lí không.
+- Em ghi đơn vị sau đáp số rồi đọc lại đề để xem kết quả có hợp lí không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Sau lần đầu, lượng dầu trong thùng thay đổi thế nào?
+**Gợi ý cho bài đầu.** Trước khi dùng dầu, người ta đã đổ thêm dầu vào thùng. Lượng dầu lúc ấy thay đổi thế nào?
 
 :::exercise
 Một thùng có $36$ lít dầu. Người ta đổ thêm $25$ lít, rồi dùng đi $40$ lít. Hỏi trong thùng còn lại bao nhiêu lít dầu?
@@ -151,8 +151,8 @@ Một thùng có $36$ lít dầu. Người ta đổ thêm $25$ lít, rồi dùng
 **Kiến thức:** tìm số lít dầu sau khi đổ thêm trước.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
-2. Làm phép cộng trước, rồi phép trừ.
+1. Sau khi đổ thêm, thùng có bao nhiêu lít dầu?
+2. Từ lượng dầu vừa tìm được, em trừ đi lượng đã dùng.
 
 ::solution
 Bài giải
@@ -175,8 +175,8 @@ Cô giáo mua $4$ hộp bút, mỗi hộp $6$ chiếc, và mua thêm $5$ chiếc
 **Kiến thức:** số bút trong các hộp tìm bằng phép nhân.
 
 **Gợi ý các bước:**
-1. Tìm số bút trong $4$ hộp.
-2. Cộng thêm số bút lẻ.
+1. Em dùng phép nhân nào để tính số bút trong $4$ hộp?
+2. Cộng thêm những chiếc bút mua lẻ.
 
 ::solution
 Bài giải
@@ -199,8 +199,8 @@ Có $36$ quả cam chia đều vào $4$ đĩa, rồi mỗi đĩa được thêm 
 **Kiến thức:** số quả mỗi đĩa lúc đầu tìm bằng phép chia.
 
 **Gợi ý các bước:**
-1. Chia $36$ cho $4$.
-2. Cộng thêm $2$.
+1. Chia $36$ cho $4$ để biết lúc đầu mỗi đĩa có mấy quả.
+2. Mỗi đĩa được thêm $2$ quả nữa.
 
 ::solution
 Bài giải
@@ -223,8 +223,8 @@ Vườn có $7$ hàng cây, mỗi hàng $8$ cây. Bác nông dân đã tưới $
 **Kiến thức:** tìm tổng số cây trong vườn trước.
 
 **Gợi ý các bước:**
-1. Nhân số hàng với số cây mỗi hàng.
-2. Trừ đi số cây đã tưới.
+1. Em tính số cây trong cả vườn bằng cách nhân số cây mỗi hàng với số hàng.
+2. Bớt đi những cây đã được tưới.
 
 ::solution
 Bài giải
@@ -247,8 +247,8 @@ Em nhớ lại bài giảm một số đi một số lần. Nam có $56$ viên b
 **Kiến thức:** giảm đi $7$ lần thì chia cho $7$.
 
 **Gợi ý các bước:**
-1. Tìm số bi của Hoa.
-2. "Ít hơn bao nhiêu" là phép trừ.
+1. Em dùng phép chia nào để tìm số bi của Hoa?
+2. Lấy số bi của Nam trừ đi số bi của Hoa.
 
 ::solution
 Bài giải
@@ -271,8 +271,8 @@ Có $38$ bạn đi tham quan bằng ô tô, mỗi xe chở nhiều nhất $7$ b�
 **Kiến thức:** nhớ lại phép chia có dư: số dư vẫn cần thêm một xe.
 
 **Gợi ý các bước:**
-1. Chia $38$ cho $7$.
-2. Số bạn còn dư cần thêm mấy xe?
+1. Chia $38$ cho $7$. Em xếp đầy được mấy xe?
+2. Các bạn chưa có chỗ cần thêm mấy xe?
 
 ::solution
 Bài giải
@@ -297,8 +297,8 @@ Một bao gạo có $50$ kg. Người bán đã bán $3$ túi, mỗi túi $8$ kg
 **Kiến thức:** tìm số gạo đã bán trước.
 
 **Gợi ý các bước:**
-1. Nhân số túi với số ki-lô-gam mỗi túi.
-2. Lấy số gạo ban đầu trừ đi số gạo đã bán.
+1. Em nhân số ki-lô-gam gạo trong mỗi túi với số túi đã bán.
+2. Lấy lượng gạo ban đầu trong bao trừ đi lượng vừa bán.
 
 ::solution
 Bài giải
@@ -321,8 +321,8 @@ Lan có $5$ túi kẹo, mỗi túi $6$ cái. Lan cho Mai $12$ cái, rồi chia �
 **Kiến thức:** bài này cần ba bước, nhưng cách làm vẫn là tìm từng số cần biết trước.
 
 **Gợi ý các bước:**
-1. Tìm tổng số kẹo của Lan.
-2. Bớt số kẹo cho Mai, rồi chia cho $3$ bạn.
+1. Tính số kẹo trong tất cả các túi của Lan.
+2. Trừ phần Mai nhận rồi chia đều số kẹo còn lại cho $3$ bạn.
 
 ::solution
 Bài giải

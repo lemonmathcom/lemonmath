@@ -16,13 +16,13 @@ young: true
 📦 3
 :::
 
-Each box has $100$ books. Compare $2$ boxes and $3$ boxes. So $200<300$.
+Each box holds $100$ books. To compare $2$ boxes with $3$ boxes, count the hundreds. You can see that $200<300$.
 
-Count in matching units before comparing. Four tens exceed three tens, so $40>30$.
+You can also count both groups in tens. Four tens are more than three tens, so $40>30$.
 
 ## Look closely 1
 
-What do you notice?
+As you move right along the number line, do the numbers get larger or smaller?
 
 :::graph On the number line: 70 is to the right of 30, so 70 is greater than 30
 alt: A number line from 0 to 100 with the points 0, 30, 70 and 100 marked; the point 70 is to the right of the point 30
@@ -53,7 +53,7 @@ Compare the hundreds. $300>200$.
 $200\ \square\ 60$
 
 ::hint
-Use matching units before comparing.
+Change the hundreds into tens. Which side has more tens?
 
 ::solution
 Compare the hundreds. $200>60$.
@@ -63,7 +63,7 @@ Compare the hundreds. $200>60$.
 $90\ \square\ 90$
 
 ::hint
-Use matching units before comparing.
+Do both sides have the same number of tens? Choose the sign that fits.
 
 ::solution
 All digits match. $90=90$.
@@ -75,7 +75,7 @@ All digits match. $90=90$.
 $300\ \square\ 600$
 
 ::hint
-Use matching units before comparing.
+Both numbers are multiples of a hundred. Compare their hundreds digits.
 
 ::solution
 Compare the hundreds. $300<600$.
@@ -85,7 +85,7 @@ Compare the hundreds. $300<600$.
 Order from least to greatest. $800,70,500$
 
 ::hint
-Use matching units before comparing.
+Find the two-digit number first. Then compare the hundreds in the other two numbers.
 
 ::solution
 Compare the highest places first. $70<500<800$.
@@ -93,8 +93,8 @@ Compare the highest places first. $70<500<800$.
 
 ## Summary
 
-- Count in matching units before comparing.
-- Four tens exceed three tens, so $40>30$.
+- Count both groups in tens or both in hundreds before comparing.
+- Four tens are more than three tens, so $40>30$.
 
 ## Check yourself
 
@@ -131,7 +131,7 @@ $300-100=200$.
 ## Play with your family
 
 :::game
-1. Make cards showing whole tens and hundreds.
-2. Draw a card each.
-3. Explain which is greater.
+1. Make cards showing multiples of ten and a hundred.
+2. Draw one card each and place the cards side by side.
+3. Ask your child which number is greater and how they know.
 :::

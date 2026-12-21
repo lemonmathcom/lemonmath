@@ -16,25 +16,25 @@ young: true
 ⚽ 1
 :::
 
-Stand a can on the table. Try the same with a ball. Which rolls more easily?
+Stand a can on the table and put a ball beside it. If you give each a gentle push, which will roll more easily?
 
-A cylinder has two equal circular bases. A sphere can roll in any direction.
+The can stands on a flat base. A cylinder has two equal circular bases. A sphere is round all over and can roll in any direction.
 
 ## Look closely 1
 
-What do you notice?
+Which part of the can rests on the table? Does the ball have a flat part like that?
 
 ![A cylindrical milk can and a spherical ball](/assets/img/g2/g2-cylinders-and-spheres-01.svg)
 
 ## Look closely 2
 
-What do you notice?
+Sort the objects into two groups. Which look like the can and which look like the ball?
 
 ![Six objects on a table: a round tin, marble, cylindrical cup, soccer ball, bamboo tube, and ping-pong ball](/assets/img/g2/g2-cylinders-and-spheres-02.svg)
 
 ## Look closely 3
 
-What do you notice?
+Which will roll more easily with a gentle push, the upright cans or the balls?
 
 ![Four milk cans standing beside three balls on the floor](/assets/img/g2/g2-cylinders-and-spheres-03.svg)
 
@@ -56,7 +56,7 @@ It is round all over. It is a sphere.
 How many bases has a cylinder?
 
 ::hint
-Stand the object up and turn it gently.
+Look at the top and bottom of a can. Count its flat circular faces.
 
 ::solution
 One on top and one below. There are $2$.
@@ -66,7 +66,7 @@ One on top and one below. There are $2$.
 Does a sphere have a flat face?
 
 ::hint
-Stand the object up and turn it gently.
+Turn a ball around. Can you find a flat spot like the base of a can?
 
 ::solution
 No. The whole surface curves.
@@ -78,7 +78,7 @@ No. The whole surface curves.
 Name a sphere-shaped object.
 
 ::hint
-Stand the object up and turn it gently.
+What playground toy is round all over and rolls in any direction?
 
 ::solution
 A marble, for example.
@@ -88,7 +88,7 @@ A marble, for example.
 How can a cylinder roll?
 
 ::hint
-Stand the object up and turn it gently.
+How can you turn the can so its curved side touches the table?
 
 ::solution
 Rest it on its curved side and push gently.
@@ -96,8 +96,8 @@ Rest it on its curved side and push gently.
 
 ## Summary
 
-- A cylinder has two equal circular bases.
-- A sphere can roll in any direction.
+- The two circular bases of a cylinder are the same size.
+- A sphere rolls in any direction.
 
 ## Check yourself
 
@@ -134,7 +134,7 @@ $15\div5=3$ (stacks), because $3\times5=15$.
 ## Play with your family
 
 :::game
-1. Lay a can on its side and roll it gently.
-2. Compare it with a ball.
-3. Find another object for each shape.
+1. Lay a can on its side and give it a gentle push.
+2. Roll a ball in different directions. Compare its motion with the can’s.
+3. Find another object at home for each shape.
 :::

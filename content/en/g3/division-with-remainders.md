@@ -11,9 +11,9 @@ minutes: 25
 - Solve word problems with a remainder and understand what the remainder tells you.
 :::
 
-A shop has $17$ biscuits to pack into boxes, $5$ biscuits in each box. How many full boxes can it pack, and how many biscuits are left over? Does this division come out exactly?
+Can you help a shop pack $17$ biscuits into boxes of $5$? How many boxes can you fill? Are there any biscuits left over?
 
-Some divisions come out exactly and some leave a little over. This lesson shows you how to tell the two apart and how to divide larger numbers.
+Sometimes the biscuits fit exactly. Other times you have a few left, but too few to fill another box. What does that tell you about the remainder?
 
 ## Exact division and division with remainders
 
@@ -21,7 +21,7 @@ Some divisions come out exactly and some leave a little over. This lesson shows 
 
 You put $12$ biscuits into boxes, $4$ in each box. You fill exactly $3$ boxes with none left over, because $4\times 3=12$:
 $$12\div4=3.$$
-This is an **exact division**.
+No biscuits are left. This is an **exact division**.
 
 Now you share $17$ biscuits, $5$ in each box. We have $5\times 3=15$, so you fill $3$ boxes, and $17-15=2$ biscuits are left over. You write:
 $$17\div5=3\ (\text{remainder }2).$$
@@ -153,11 +153,11 @@ There are $7$ full rows and $5$ pupils have no place. These $5$ pupils need $1$ 
 - An exact division has remainder $0$; a division with a remainder has a remainder greater than $0$ that is always less than the divisor.
 - Check: quotient $\times$ divisor $+$ remainder $=$ dividend.
 - To divide a two-digit number: divide the tens first, bring down the ones digit, then keep dividing.
-- In a word problem, think about what the remainder means: something left over, or one more group needed.
+- Does the question ask how many are left over or how many more groups you need to fit them all?
 
 ## Practice
 
-**A question to start with.** How can you tell whether a division leaves a remainder?
+**A question to start with.** Once you have made all the full groups you can, is anything left over?
 
 :::exercise
 Work out and say whether each division is exact or has a remainder: a) $24\div6$; b) $26\div6$.
@@ -166,7 +166,7 @@ Work out and say whether each division is exact or has a remainder: a) $24\div6$
 **What you need:** use the $6$ times table to find the quotient and the remainder.
 
 **Steps:**
-1. What is $6\times 4$?
+1. Compare $6\times 4$ with each dividend.
 
 ::solution
 a) We look for the number $?$ such that $6\times?=24$. Since $6\times4=24$, we have $24\div6=4$.
@@ -187,7 +187,7 @@ Work out $31\div7$ and check.
 **What you need:** find the largest number that $7$ can be multiplied by without going over $31$.
 
 **Steps:**
-1. What is $7\times 4$? What is $7\times 5$?
+1. Work out $7\times 4$ and $7\times 5$. Where does the dividend fall between them?
 
 ::solution
 We have $7\times4=28<31$ but $7\times5=35>31$, so the quotient is $4$.
@@ -208,7 +208,7 @@ When you divide a number by $8$, what is the largest possible remainder? Why?
 **What you need:** the remainder is always less than the divisor.
 
 **Steps:**
-1. The remainder must be less than what number?
+1. Even the largest remainder must be smaller than which number?
 
 ::solution
 In a division with a remainder, the remainder is always less than the divisor. If the remainder were $8$ or more, we could still divide at least one more time.
@@ -229,7 +229,7 @@ Remember the lesson on making a number several times smaller. Make $96$ become $
 **What you need:** to make a number $n$ times smaller, divide it by $n$.
 
 **Steps:**
-1. Divide $9$ tens by $3$, then bring down $6$ ones.
+1. Divide $9$ tens by $3$ first. Bring down the $6$ ones and divide again.
 
 ::solution
 $9$ tens divided by $3$ is $3$ tens, remainder $0$. Bring down $6$: $6$ divided by $3$ is $2$. So
@@ -246,7 +246,7 @@ Work out $85\div5$.
 **What you need:** if the tens do not divide exactly, exchange the remainder for ones and bring down the next digit.
 
 **Steps:**
-1. $8$ tens divided by $5$ is how many tens, with how many tens left over?
+1. Divide $8$ tens by $5$. How many tens are left to exchange for ones?
 
 ::solution
 $8$ tens divided by $5$ is $1$ ten, with $3$ tens left over. Exchange $3$ tens for $30$ ones and bring down $5$ to make $35$. $35$ divided by $5$ is $7$. So
@@ -263,7 +263,7 @@ Work out $73\div6$ and check.
 **What you need:** this division has a remainder, and the remainder must be less than $6$.
 
 **Steps:**
-1. $7$ tens divided by $6$ is $1$ ten, with $1$ ten left over; exchange it and bring down $3$.
+1. Dividing $7$ tens by $6$ gives $1$ ten with $1$ ten left. Exchange that ten for ones and bring down the $3$.
 
 ::solution
 Bring down $3$ to make $13$ ones. $13$ divided by $6$ is $2$, because $6\times 2=12$, with remainder $1$. So
@@ -280,8 +280,8 @@ There are $50$ oranges to pack into bags, $6$ oranges in each bag. a) How many f
 **What you need:** the remainder tells you how many oranges are left over; those oranges still need a bag.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Divide $50$ by $6$, then think about how many more bags the remainder needs.
+1. Do the leftover oranges need a bag too?
+2. Divide $50$ by $6$. How many oranges still need a bag?
 
 ::solution
 Solution
@@ -307,7 +307,7 @@ A division has divisor $7$, quotient $9$ and remainder $5$. Find the dividend.
 **What you need:** dividend $=$ quotient $\times$ divisor $+$ remainder.
 
 **Steps:**
-1. Work out $9\times 7$, then add the remainder.
+1. Multiply $9\times 7$ and add the remainder to find the dividend.
 
 ::solution
 In a division with a remainder, the dividend equals the quotient times the divisor plus the remainder. The remainder $5$ is less than the divisor $7$, so this division makes sense.

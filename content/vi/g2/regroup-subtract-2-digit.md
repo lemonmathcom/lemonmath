@@ -16,9 +16,9 @@ young: true
 📎 1
 :::
 
-Có $31$ kẹp, cần bớt $14$. Mở một gói mười. Bớt $4$ trong $11$ kẹp rời, rồi bớt một gói.
+Em có $31$ chiếc kẹp, cần bớt $14$ chiếc. Một chiếc kẹp rời chưa đủ, nên em mở một gói mười. Bớt $4$ trong $11$ chiếc kẹp rời, rồi bớt một gói nguyên.
 
-Sau khi đổi chục, còn $2$ chục. Trừ $1$ chục nữa. Ta được $31-14=17$.
+Em đếm lại các gói nhé. Sau khi mở một gói, em còn $2$ chục. Bớt $1$ chục nữa, ta được $31-14=17$.
 
 ## Cùng làm 1
 
@@ -38,7 +38,7 @@ Sau khi đổi chục, còn $2$ chục. Trừ $1$ chục nữa. Ta được $31-
 $80-34=\square$
 
 ::hint
-Mở một bó nếu cần. Đếm lại số bó.
+Không có kẹp rời. Em mở một gói mười rồi bớt bốn chiếc. Còn mấy gói nguyên trước khi bớt ba gói?
 
 ::solution
 Đổi một chục. Đơn vị · $10-4=6$. Chục · $8-3-1=4$. $80-34=46$.
@@ -48,7 +48,7 @@ Mở một bó nếu cần. Đếm lại số bó.
 $52-17=\square$
 
 ::hint
-Mở một bó nếu cần. Đếm lại số bó.
+Hai chiếc rời chưa đủ để bớt bảy chiếc. Mở một gói rồi bớt ở hàng đơn vị trước nhé.
 
 ::solution
 Đổi một chục. Đơn vị · $12-7=5$. Chục · $5-1-1=3$. $52-17=35$.
@@ -60,7 +60,7 @@ Mở một bó nếu cần. Đếm lại số bó.
 $74-39=\square$
 
 ::hint
-Mở một bó nếu cần. Đếm lại số bó.
+Muốn bớt chín chiếc khi chỉ có bốn chiếc rời, em làm gì? Nhớ đếm lại số gói trước khi bớt ba gói.
 
 ::solution
 Đổi một chục. Đơn vị · $14-9=5$. Chục · $7-3-1=3$. $74-39=35$.
@@ -70,7 +70,7 @@ Mở một bó nếu cần. Đếm lại số bó.
 $93-45=\square$
 
 ::hint
-Mở một bó nếu cần. Đếm lại số bó.
+Gộp mười chiếc trong một gói với ba chiếc rời. Sau khi bớt năm chiếc, em còn phải bớt mấy gói?
 
 ::solution
 Đổi một chục. Đơn vị · $13-5=8$. Chục · $9-4-1=4$. $93-45=48$.
@@ -78,9 +78,9 @@ Mở một bó nếu cần. Đếm lại số bó.
 
 ## Tóm tắt
 
-- Sau khi đổi chục, còn $2$ chục.
-- Trừ $1$ chục nữa.
-- Ta được $31-14=17$.
+- Đổi một chục thành mười đơn vị, em còn $2$ chục nguyên.
+- Ở hàng chục, em bớt tiếp $1$ chục.
+- Ghép kết quả ở hai hàng, ta có $31-14=17$.
 
 ## Em tự kiểm tra
 
@@ -117,7 +117,7 @@ $53-17=36$.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Vẽ ba chục và hai đơn vị.
-2. Cùng bớt mười lăm.
-3. Con nói rõ còn mấy chục sau mỗi lần bớt.
+1. Cùng con vẽ ba nhóm, mỗi nhóm mười chấm, và hai chấm rời.
+2. Gạch đi mười lăm chấm. Khi thiếu chấm rời, con tách một nhóm mười.
+3. Sau mỗi bước, con nói xem còn mấy nhóm mười nguyên vẹn.
 :::

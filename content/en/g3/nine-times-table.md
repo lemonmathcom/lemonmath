@@ -10,21 +10,21 @@ young: true
 - Use the $9$ times table to divide by $9$.
 :::
 
-Grandma is baking. Each tray holds $9$ cakes. How many cakes are on $3$ trays? Let's count.
+Grandma is baking cakes. Each tray holds $9$ cakes. How could you quickly count all the cakes on $3$ trays?
 
 ## Counting in groups of 9
 
-Each tray is a group of $9$ cakes.
+Think of each tray as a group of $9$ cakes.
 
 :::objects 3 trays, 9 cakes on each tray
 🧁 9 3
 :::
 
-Count tray by tray: $9$, then $18$, then $27$.
+Point to each tray in turn and count the cakes so far. You get $9$, then $18$, then $27$.
 
-There are $3$ groups of $9$. We write $9\times3=27$.
+That makes $3$ groups of $9$ cakes, so we write $9\times3=27$.
 
-Each time we add a tray, the number of cakes goes up by $9$.
+For each extra tray, count on another $9$ cakes.
 
 ## The 9 times table
 
@@ -38,7 +38,7 @@ Each time we add a tray, the number of cakes goes up by $9$.
 | $54$ | $63$ | $72$ | $81$ | $90$ |
 :::
 
-A little trick: $9$ is just one less than $10$. Take $10$ times, then take away one lot.
+Since $9$ is one less than $10$, try taking $10$ times the number and then subtracting the number once.
 
 :::example Work out $9\times4$
 **Solution.** Work out $10\times4=40$. Take away one lot of $4$: $40-4=36$.
@@ -46,11 +46,11 @@ A little trick: $9$ is just one less than $10$. Take $10$ times, then take away 
 So $9\times4=36$.
 :::
 
-Look at the $9$ times table once more. Add the two digits of each answer and you always get $9$: $1+8=9$, $2+7=9$, $3+6=9$.
+Look at the two-digit products in the $9$ times table. Add the digits of each one. They always add up to $9$, as in $1+8=9$, $2+7=9$ and $3+6=9$.
 
 ## From multiplying to dividing
 
-Grandma has $45$ cakes. She puts $9$ on each tray. How many trays does she need?
+Now work backwards. Grandma has $45$ cakes and puts $9$ on each tray. How many trays does she need?
 
 :::objects 45 cakes arranged on 5 trays
 🧁 9 5
@@ -73,7 +73,7 @@ So $45\div9=5$. Grandma needs $5$ trays.
 Work out $9\times2$, $9\times5$ and $9\times7$.
 
 ::hint
-Take $10$ times, then take away one lot.
+Multiply the second number by $10$, then subtract the second number once.
 
 ::solution
 $9\times2=20-2=18$.
@@ -87,7 +87,7 @@ $9\times7=70-7=63$.
 Each tray holds $9$ cakes. How many cakes are on $6$ trays?
 
 ::hint
-There are $6$ groups of $9$. Multiply.
+There are $6$ trays with $9$ cakes on each. Which operation gives you the total?
 
 ::solution
 Number of cakes: $9\times6=54$ (cakes).
@@ -99,7 +99,7 @@ Answer: $54$ cakes.
 Work out $18\div9$, $63\div9$ and $81\div9$.
 
 ::hint
-Look in the $9$ times table: $9$ times what gives that number?
+Find each dividend in the $9$ times table. What do you multiply $9$ by to get that number?
 
 ::solution
 $9\times2=18$, so $18\div9=2$.
@@ -113,7 +113,7 @@ $9\times9=81$, so $81\div9=9$.
 $72$ oranges are shared equally among $9$ baskets. How many oranges go in each basket?
 
 ::hint
-Split $72$ into $9$ equal parts. Divide.
+Share $72$ oranges equally among $9$ baskets. How can you find the number in each basket?
 
 ::solution
 Oranges in each basket: $72\div9=8$ (oranges).
@@ -126,9 +126,9 @@ Answer: $8$ oranges.
 ## Summary
 
 - The $9$ times table: $9,\ 18,\ 27,\ 36,\ 45,\ 54,\ 63,\ 72,\ 81,\ 90$.
-- One more group adds $9$ to the answer.
-- Trick: $9\times n=10\times n-n$.
-- From $9\times5=45$ we get $45\div9=5$.
+- Each extra group adds $9$ to the product.
+- Try this shortcut for mental multiplication. Use $9\times n=10\times n-n$.
+- Knowing $9\times5=45$ helps you work out $45\div9=5$.
 
 ## Check yourself
 
@@ -167,10 +167,10 @@ $9\times4=36$, so $36\div9=4$ trays.
 :::game
 **The finger trick for the 9 times table.**
 
-1. Hold up all $10$ fingers. Count them from left to right, $1$ to $10$.
+1. Spread out all $10$ fingers. Count from left to right, from $1$ to $10$.
 2. To work out $9\times3$, fold down finger number $3$.
-3. There are $2$ fingers to the left of it and $7$ to the right. So $9\times3=27$.
-4. The grown-up reads out other sums, and the child answers with their hands. Then swap.
+3. Count $2$ fingers to the left of the folded finger and $7$ to the right. Read the tens and then the ones to get $9\times3=27$.
+4. Call out other facts from the same table for your child to solve using their fingers. Then swap roles.
 
 Play for just $5$ minutes and stop while it is still fun.
 :::

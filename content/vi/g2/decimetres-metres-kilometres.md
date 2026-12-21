@@ -15,13 +15,13 @@ young: true
 📏 2
 :::
 
-Mỗi đoạn dài $1$ dm. Đặt nối tiếp được $2$ dm, tức $20$ cm.
+Mỗi đoạn thước dài $1$ dm. Khi em đặt hai đoạn nối tiếp nhau, không để hở, em được $2$ dm, tức $20$ cm.
 
-Một đề-xi-mét bằng $10$ cm. Một mét bằng $10$ dm. Một ki-lô-mét bằng $1000$ m.
+Nhìn trên thước, em thấy một đề-xi-mét bằng $10$ cm. Một mét bằng $10$ dm. Để đo quãng đường xa, ta thường dùng ki-lô-mét. Một ki-lô-mét bằng $1000$ m.
 
 ## Em xem hình 1
 
-Em nhận ra điều gì?
+Em đếm được bao nhiêu khoảng dài một xăng-ti-mét dưới dấu ngoặc trên thước?
 
 ![Thước kẻ từ 0 đến 10 cm với ngoặc chỉ 1 dm bằng 10 cm](/assets/img/g2/g2-decimetres-metres-kilometres-01.svg)
 
@@ -43,7 +43,7 @@ Mỗi mét có $10$ dm. Hai mét có $20$ dm.
 $3$ dm bằng mấy cm?
 
 ::hint
-Hình dung thước dài một mét và các đoạn nhỏ hơn.
+Mỗi đề-xi-mét dài mười xăng-ti-mét. Em đếm thêm từng chục cho đủ ba đoạn nhé.
 
 ::solution
 Ba lần mười. $3$ dm $=30$ cm.
@@ -53,7 +53,7 @@ Ba lần mười. $3$ dm $=30$ cm.
 $40$ dm bằng mấy m?
 
 ::hint
-Hình dung thước dài một mét và các đoạn nhỏ hơn.
+Cứ mười đề-xi-mét được một mét. Em có thể chia độ dài đã cho thành mấy nhóm như thế?
 
 ::solution
 Bốn chục dm bằng $4$ m.
@@ -65,7 +65,7 @@ Bốn chục dm bằng $4$ m.
 Đo chiều dài lớp học bằng đơn vị nào?
 
 ::hint
-Hình dung thước dài một mét và các đoạn nhỏ hơn.
+Lớp học dài hơn nhiều so với thước kẻ nhưng ngắn hơn quãng đường giữa hai thị trấn. Em chọn đơn vị nào?
 
 ::solution
 Dùng thước mét. Đọc số mét.
@@ -75,7 +75,7 @@ Dùng thước mét. Đọc số mét.
 $1$ km bằng mấy m?
 
 ::hint
-Hình dung thước dài một mét và các đoạn nhỏ hơn.
+Em nhớ lại cách đổi từ ki-lô-mét sang mét ở cuối phần giảng nhé.
 
 ::solution
 Một nghìn mét. $1$ km $=1000$ m.
@@ -83,9 +83,9 @@ Một nghìn mét. $1$ km $=1000$ m.
 
 ## Tóm tắt
 
-- Một đề-xi-mét bằng $10$ cm.
-- Một mét bằng $10$ dm.
-- Một ki-lô-mét bằng $1000$ m.
+- Một đề-xi-mét dài bằng $10$ cm trên thước.
+- Ghép $10$ dm nối tiếp nhau, em được một mét.
+- Một ki-lô-mét đường dài bằng $1000$ m.
 
 ## Em tự kiểm tra
 
@@ -122,7 +122,7 @@ $60$ dm có $6$ nhóm $10$ dm, tức $6$ m.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Cắt dải giấy dài một đề-xi-mét.
-2. Đặt nối tiếp mười lần trên sàn.
-3. Thử lại bằng thước mét.
+1. Cùng con đo rồi cắt một dải giấy dài một đề-xi-mét.
+2. Đặt dải giấy nối tiếp mười lần trên sàn, đánh dấu từng điểm cuối.
+3. Dùng thước mét đo từ điểm đầu đến điểm cuối để kiểm tra.
 :::

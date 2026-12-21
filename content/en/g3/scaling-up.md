@@ -11,9 +11,9 @@ minutes: 20
 - Solve word problems about making numbers several times larger or smaller.
 :::
 
-Lan has $4$ marbles. Nam has $3$ times as many marbles as Lan. How many marbles does Nam have? Then, if you know that Nam has $12$ marbles, how can you find Lan's number again?
+Lan has $4$ marbles. Nam has $3$ times as many. How many marbles does Nam have? Now work backwards. If Nam has $12$ marbles, how can you find out how many Lan has?
 
-These two questions are two sides of the same idea: making larger and then making smaller. This lesson teaches you both.
+First you put equal groups together. To work backwards, share the marbles equally and count just one group.
 
 ## Making a number several times larger
 
@@ -21,7 +21,7 @@ These two questions are two sides of the same idea: making larger and then makin
 
 Lan has $4$ marbles. "Nam has $3$ times as many marbles as Lan" means that Nam's marbles make $3$ groups, each group having $4$ marbles like Lan's.
 
-Add the $3$ groups: $4+4+4=12$. Adding equal numbers is done by multiplication:
+Put the $3$ groups together and you get $4+4+4=12$. You can write this sum as a multiplication:
 $$4\times 3=12.$$
 So Nam has $12$ marbles.
 
@@ -142,12 +142,12 @@ $$48+8=56\ \text{(counters)}.$$
 
 - To make a number $n$ times larger, multiply it by $n$.
 - To make a number $n$ times smaller, divide it by $n$.
-- "Several times larger" is not adding, and "several times smaller" is not subtracting.
+- Look for the difference between “times as many” and “more”, or between equal shares and taking some away.
 - Check: if $12$ made $3$ times smaller is $4$, then $4\times 3$ must equal $12$.
 
 ## Practice
 
-**A question to start with.** How many groups of six make three times six?
+**A question to start with.** Draw three groups of six dots. Which multiplication matches your picture?
 
 :::exercise
 Make $6$ become $3$ times larger.
@@ -156,7 +156,7 @@ Make $6$ become $3$ times larger.
 **What you need:** to make a number $n$ times larger, multiply it by $n$.
 
 **Steps:**
-1. Write the multiplication $6\times 3$.
+1. Count the dots using $6\times 3$.
 
 ::solution
 Making a number several times larger means multiplying that number by the number of times.
@@ -176,7 +176,7 @@ Make $15$ become $5$ times larger.
 **What you need:** multiply a two-digit number by a one-digit number.
 
 **Steps:**
-1. Write the multiplication $15\times 5$, multiplying the ones first.
+1. When you set out $15\times 5$, which column do you start with?
 
 ::solution
 Making a number several times larger means multiplying that number by the number of times.
@@ -196,7 +196,7 @@ Make $32$ become $4$ times smaller.
 **What you need:** to make a number $n$ times smaller, divide it by $n$.
 
 **Steps:**
-1. Write the division $32\div4$.
+1. Share equally using $32\div4$.
 
 ::solution
 Making a number several times smaller means dividing that number by the number of times.
@@ -218,7 +218,7 @@ Make $54$ become $6$ times smaller.
 **What you need:** use the $6$ times table to divide.
 
 **Steps:**
-1. Which number multiplied by $6$ gives $54$?
+1. Which fact in the $6$ times table gives $54$?
 
 ::solution
 Making a number several times smaller means dividing that number by the number of times.
@@ -240,8 +240,8 @@ Lan's family keeps $9$ hens. They keep $4$ times as many ducks as hens. How many
 **What you need:** "$4$ times as many" means multiply by $4$.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Write the calculation, then answer.
+1. What number should you multiply the number of hens by?
+2. Multiply and write “ducks” after your answer.
 
 ::solution
 Solution
@@ -261,8 +261,8 @@ In the morning a shop sold $72$ pens. In the afternoon it sold the morning's num
 **What you need:** making $8$ times smaller means dividing by $8$; "the whole day" means putting together.
 
 **Steps:**
-1. Find the afternoon's number with a division.
-2. Add the pens from the two parts of the day.
+1. Divide the morning sales to find the number of pens sold in the afternoon.
+2. Add the morning and afternoon totals.
 
 ::solution
 Solution
@@ -285,7 +285,7 @@ Remember the $6$ times table: you know that $6\times 7=42$. Make $42$ become $6$
 **What you need:** from one multiplication fact you can find two division facts.
 
 **Steps:**
-1. Write the two divisions $42\div6$ and $42\div7$.
+1. Use the multiplication fact to work out $42\div6$ and $42\div7$.
 
 ::solution
 We have $6\times7=42$. From this multiplication we get two divisions: $42\div6=7$ and $42\div7=6$.
@@ -308,7 +308,7 @@ A number is made $4$ times larger and then $2$ times smaller, and the result is 
 **What you need:** work backwards step by step: undoing "$2$ times smaller" means making $2$ times larger.
 
 **Steps:**
-1. What was the number before it was made $2$ times smaller?
+1. Work backwards. What was the number before you divided it by $2$?
 
 ::solution
 We work backwards through the steps applied to the unknown number.

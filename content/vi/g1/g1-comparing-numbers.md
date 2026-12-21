@@ -51,7 +51,7 @@ Hai số bằng nhau. $7=7$.
 $9\ \square\ 5$
 
 ::hint
-Số nào đến trước khi em đếm từ không?
+Em tìm số lớn hơn. Miệng rộng của dấu quay về bên nào?
 
 ::solution
 Đếm đến $9$ sau $5$. Vậy $9>5$.
@@ -61,7 +61,7 @@ Số nào đến trước khi em đếm từ không?
 Số bé nhất trong $4,1,8$?
 
 ::hint
-Số nào đến trước khi em đếm từ không?
+Em đếm từ không. Trong ba số, em đọc số nào đầu tiên?
 
 ::solution
 Đếm đến $1$ trước tiên.
@@ -73,7 +73,7 @@ Số nào đến trước khi em đếm từ không?
 Số lớn nhất trong $0,7,5$?
 
 ::hint
-Số nào đến trước khi em đếm từ không?
+Em đếm từ không. Trong ba số, em đọc số nào sau cùng?
 
 ::solution
 Đếm đến $7$ sau cùng.
@@ -83,7 +83,7 @@ Số nào đến trước khi em đếm từ không?
 Xếp $9,3,6$ từ bé đến lớn.
 
 ::hint
-Số nào đến trước khi em đếm từ không?
+Em đếm từ không, gặp số nào trong ba số thì viết số ấy ra.
 
 ::solution
 Theo thứ tự đếm được $3,6,9$.
@@ -91,8 +91,8 @@ Theo thứ tự đếm được $3,6,9$.
 
 ## Tóm tắt
 
-- Miệng rộng của dấu quay về số lớn hơn.
-- Ta có $5>3$ và $3=3$.
+- Em quay miệng rộng của dấu về phía số lớn hơn.
+- Em thử đọc to hai cách viết $5>3$ và $3=3$.
 
 ## Em tự kiểm tra
 
@@ -137,7 +137,7 @@ Số lớn nhất trong các số $3, 10, 7$ là số nào?
 ## Chơi cùng bố mẹ
 
 :::game
-1. Mỗi người giơ vài ngón tay.
-2. Con xếp hai que thành dấu so sánh.
-3. Bằng nhau thì đặt hai que song song.
+1. Bố mẹ và con ngồi cạnh nhau, mỗi người giơ vài ngón tay.
+2. Con đặt hai que ở giữa để so sánh số ngón tay mỗi bên.
+3. Nếu hai bên bằng nhau, con xếp hai que nằm ngang, một que trên, một que dưới.
 :::

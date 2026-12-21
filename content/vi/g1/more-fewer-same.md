@@ -44,7 +44,7 @@ Một bạn chưa có ghế. Thiếu $1$ ghế.
 Có $2$ lọ và $3$ hoa. Bên nào nhiều hơn?
 
 ::hint
-Ghép mỗi vật bên này với một vật bên kia.
+Em thử cắm vào mỗi lọ một bông hoa. Bên nào còn thừa?
 
 ::solution
 Cắm mỗi lọ một hoa. Thừa một hoa, nên hoa nhiều hơn.
@@ -54,7 +54,7 @@ Cắm mỗi lọ một hoa. Thừa một hoa, nên hoa nhiều hơn.
 Có $5$ bát và $4$ thìa. Bên nào ít hơn?
 
 ::hint
-Ghép mỗi vật bên này với một vật bên kia.
+Em đặt một chiếc thìa bên mỗi cái bát. Bên nào hết trước?
 
 ::solution
 Một bát thiếu thìa. Thìa ít hơn.
@@ -66,7 +66,7 @@ Một bát thiếu thìa. Thìa ít hơn.
 Có $2$ tất trái, $2$ tất phải. Có bằng nhau không?
 
 ::hint
-Ghép mỗi vật bên này với một vật bên kia.
+Em ghép mỗi chiếc tất trái với một chiếc tất phải. Có chiếc nào lẻ không?
 
 ::solution
 Ghép vừa đủ hai đôi. Hai bên bằng nhau.
@@ -76,7 +76,7 @@ Ghép vừa đủ hai đôi. Hai bên bằng nhau.
 Có $4$ bút cho $3$ bạn. Dư mấy bút?
 
 ::hint
-Ghép mỗi vật bên này với một vật bên kia.
+Em phát cho mỗi bạn một chiếc bút rồi đếm số bút còn lại trên tay.
 
 ::solution
 Mỗi bạn một bút. Dư $1$ bút.
@@ -84,8 +84,8 @@ Mỗi bạn một bút. Dư $1$ bút.
 
 ## Tóm tắt
 
-- Ghép từng đôi.
-- Nếu hai bên đều vừa hết thì chúng bằng nhau.
+- Em ghép mỗi vật ở nhóm này với một vật ở nhóm kia.
+- Nếu cả hai bên đều vừa hết, hai nhóm có số vật bằng nhau.
 
 ## Em tự kiểm tra
 
@@ -130,7 +130,7 @@ Ghép $6$ tổ với $6$ con chim thì còn $1$ con chim.
 ## Chơi cùng bố mẹ
 
 :::game
-1. Dọn bàn ăn cùng con.
-2. Con ghép mỗi bát với một đôi đũa.
-3. Cất một bát rồi đếm lại.
+1. Bố mẹ cùng con dọn bàn ăn.
+2. Con đặt một đôi đũa bên mỗi cái bát sao cho vừa đủ.
+3. Bố mẹ cất một cái bát, giữ nguyên đũa. Con thấy bên nào nhiều hơn?
 :::

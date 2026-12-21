@@ -10,17 +10,17 @@ minutes: 15
 - Thử lại kết quả và giải bài toán có lời văn dạng "tìm số nhóm" hoặc "tìm số ban đầu".
 :::
 
-Mỗi hộp có $6$ cây bút. Cô giáo có một số hộp như vậy, tất cả có $24$ cây bút. Cô giáo có bao nhiêu hộp bút?
+Cô giáo xếp bút vào các hộp, mỗi hộp $6$ cây. Cô có tất cả $24$ cây bút. Em tính xem cô có bao nhiêu hộp bút nhé.
 
-Em chưa biết cô giáo có bao nhiêu hộp, nên ta để một ô trống và viết $6\times\square=24$. Làm sao tìm được số trong ô trống mà không phải đoán mò? Khi đã biết cách, em sẽ tìm được nó thật chắc chắn, rồi thử lại để yên tâm.
+Ta để trống chỗ ghi số hộp và viết $6\times\square=24$. Em nhớ phép nhân nào giúp mình điền được ô trống? Điền xong, em thử nhân lại xem có đúng tổng số bút không nhé.
 
 ## Cùng khám phá
 
-Ta thử nhớ lại bảng nhân $6$ nhé: $6\times4=24$. Trong phép nhân này, $6$ và $4$ là hai số đem nhân với nhau, ta gọi chúng là **thừa số**. Kết quả $24$ gọi là **tích**.
+Em nhớ phép tính nào trong bảng nhân $6$ cho kết quả bằng số bút của cô? Đó là $6\times4=24$. Hai số $6$ và $4$ là các **thừa số**, còn kết quả $24$ là **tích**.
 
 Từ $6\times4=24$, ta cũng viết được các phép chia $24:6=4$ và $24:4=6$. Em nhìn phép chia $24:6=4$: số $24$ là **số bị chia**, số $6$ là **số chia**, còn số $4$ là **thương**. Mỗi số có một cái tên riêng. Biết tên rồi, khi đọc đề em sẽ biết mình đang đi tìm số nào.
 
-Quay lại câu chuyện của cô giáo. Tất cả có $24$ cây bút, chia đều vào các hộp, mỗi hộp $6$ cây. Muốn biết có bao nhiêu hộp, ta xem số bút của cả nhóm có bao nhiêu lần số bút của một hộp, tức là $24:6=4$. Đó cũng là câu trả lời cho câu hỏi của cô.
+Em thử hình dung cô xếp $24$ cây bút vào các hộp, mỗi hộp $6$ cây. Muốn biết xếp được mấy hộp, ta tính $24:6=4$. Vậy là em đã tìm được số hộp của cô.
 
 ![Bốn hộp, mỗi hộp có sáu cây bút. Tổng cộng 24 cây bút.](/assets/img/lesson-figures/missing-numbers-multiply-divide.svg)
 
@@ -30,11 +30,11 @@ Thừa số chưa biết bằng tích chia cho thừa số đã biết.
 Nếu $6\times\square=24$ thì $\square=24:6=4$.
 :::
 
-Phép chia $24:6=4$ cũng có thể bị che mất một số. Khi đó ta tìm số bị che thế nào? Ta xem từng trường hợp.
+Trong phép chia $24:6=4$, nếu em che số đứng trước dấu chia thì sao? Nếu che số đứng sau dấu chia thì cách tìm có gì khác?
 
 - Nếu biết số chia $6$ và thương $4$: mỗi nhóm có $6$, có $4$ nhóm như thế, gộp lại thì được số bị chia là $4\times6=24$.
 - Nếu biết số bị chia $24$ và thương $4$: ta chia $24$ thành $4$ nhóm bằng nhau, mỗi nhóm có $24:4=6$, nên số chia là $6$.
-Em để ý nhé: tìm số bị chia thì ta nhân, còn tìm số chia thì ta chia.
+Em vừa thấy hai cách tìm khác nhau. Muốn tìm số bị chia, em nhân thương với số chia. Muốn tìm số chia, em lấy số bị chia chia cho thương.
 
 :::theorem Tìm số bị chia, số chia chưa biết
 Số bị chia bằng thương nhân số chia.
@@ -44,11 +44,11 @@ Số chia bằng số bị chia chia cho thương.
 Nếu $\square:6=4$ thì $\square=4\times6=24$. Nếu $24:\square=4$ thì $\square=24:4=6$.
 :::
 
-Vì sao cách làm này đúng? Vì phép nhân và phép chia làm việc ngược chiều nhau. Nhân một số với một số khác, rồi chia kết quả cho chính số khác ấy, thì ta quay về số ban đầu. Vì thế, muốn tìm số bị che, ta dùng phép tính ngược.
+Vì sao em có thể dùng phép tính ngược? Em thử nhân một số với một số khác không, rồi chia kết quả cho số vừa nhân nhé. Em lại được số ban đầu vì phép nhân và phép chia có thể đảo ngược nhau.
 
 ## Ví dụ
 
-Ta bắt đầu với ví dụ có thừa số chưa biết đứng ở vị trí đầu. Em nhớ gọi tên từng số trước, rồi mới chọn phép tính.
+Ô trống đứng đầu phép nhân. Em gọi tên thành phần còn thiếu rồi chọn phép tính nhé.
 
 :::example Tìm $\square$, biết $\square\times7=35$
 **Lời giải.** $\square$ là thừa số chưa biết, nên ta lấy tích chia cho thừa số đã biết:
@@ -58,7 +58,7 @@ $$\square=35:7=5.$$
 Vậy $\square=5$.
 :::
 
-Thừa số chưa biết cũng có thể đứng ở vị trí sau. Cách làm vẫn y như vậy: lấy tích chia cho thừa số đã biết.
+Lần này ô trống đứng sau dấu nhân. Em vẫn lấy tích chia cho thừa số đã biết để tìm thừa số còn lại.
 
 :::example Tìm $\square$, biết $8\times\square=56$
 **Lời giải.** Lấy tích chia cho thừa số đã biết là $8$:
@@ -68,7 +68,7 @@ $$\square=56:8=7.$$
 Vậy $\square=7$.
 :::
 
-Lần này, số bị che là số bị chia. Em thử nghĩ xem ta nên nhân hay nên chia, rồi đọc lời giải.
+Khi số bị chia bị che đi, em cần nhân hay chia? Em thử chọn trước khi đọc lời giải nhé.
 
 :::example Tìm $\square$, biết $\square:4=9$
 **Lời giải.** $\square$ là số bị chia, nên ta lấy thương nhân số chia:
@@ -78,7 +78,7 @@ $$\square=9\times4=36.$$
 Vậy $\square=36$.
 :::
 
-Còn đây là trường hợp số chia bị che mất. Chỗ này nhiều bạn hay nhầm, nên ta làm chậm lại một chút.
+Bây giờ ô trống đứng sau dấu chia. Em đang tìm số chia, vậy em cần dùng hai số nào?
 
 :::example Tìm $\square$, biết $42:\square=6$
 **Lời giải.** $\square$ là số chia, nên ta lấy số bị chia chia cho thương:
@@ -88,7 +88,7 @@ $$\square=42:6=7.$$
 Vậy $\square=7$.
 :::
 
-Bây giờ em dùng cách này cho một chuyện quen thuộc ở trường: xếp hàng. Đề cho biết có bao nhiêu học sinh và mỗi hàng có bao nhiêu em, còn số hàng thì ta phải tìm.
+Khi cả lớp xếp hàng, em biết tổng số học sinh và số bạn trong mỗi hàng. Em sẽ làm thế nào để tìm số hàng?
 
 :::example Xếp hàng
 Có $45$ học sinh xếp thành các hàng đều nhau, mỗi hàng $9$ em. Hỏi xếp được bao nhiêu hàng?
@@ -126,8 +126,8 @@ Cách tự cứu mình là thử lại: đặt kết quả vào ô trống rồi
 - Thừa số chưa biết $=$ tích $:$ thừa số đã biết.
 - Số bị chia chưa biết $=$ thương $\times$ số chia.
 - Số chia chưa biết $=$ số bị chia $:$ thương.
-- Dùng bảng nhân, bảng chia để tính; luôn thử lại bằng cách đặt kết quả vào ô trống.
-Câu hỏi đầu bài là cô giáo có bao nhiêu hộp bút. Giờ em đã biết cách tìm: gọi tên từng số, dùng phép tính ngược, rồi thử lại. Lần sau gặp một ô trống, em cứ làm đúng như vậy nhé.
+- Em dùng bảng nhân, bảng chia để tính. Sau đó, điền kết quả vào ô trống để thử lại.
+Quay lại các hộp bút của cô giáo, em đã tìm số hộp rồi nhân lại để kiểm tra. Lần sau gặp ô trống, em nhớ gọi tên thành phần còn thiếu trước khi chọn phép tính nhé.
 
 ## Luyện tập
 
@@ -146,7 +146,7 @@ c) $\square\times9=81$.
 **Kiến thức:** thừa số chưa biết bằng tích chia cho thừa số đã biết.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Tích và một thừa số.
+1. Em chỉ ra tích và thừa số đã biết trong từng phép nhân.
 2. Lấy tích chia cho thừa số đã biết rồi thử lại.
 
 ::solution
@@ -181,7 +181,7 @@ c) $\square:9=7$.
 
 **Gợi ý các bước:**
 1. Thương và số chia là những số nào?
-2. Nhân chúng với nhau rồi thử lại.
+2. Nhân thương với số chia rồi điền kết quả vào ô trống để thử lại.
 
 ::solution
 Trong mỗi phép chia, $\square$ là số bị chia. Muốn tìm số bị chia, ta lấy thương nhân với số chia.
@@ -211,7 +211,7 @@ Em hãy nhớ lại bảng nhân $9$. Tính $9\times6$. Rồi tìm $\square$, bi
 
 **Gợi ý các bước:**
 1. Tính $9\times6$.
-2. So sánh với $\square\times9=54$.
+2. So sánh với $\square\times9=54$. Khi đổi chỗ hai thừa số, tích có thay đổi không?
 
 ::solution
 Tính $9\times6$: ta có $9\times6=10\times6-6=60-6=54$.
@@ -241,7 +241,7 @@ c) $90:\square=9$.
 **Kiến thức:** số chia bằng số bị chia chia cho thương.
 
 **Gợi ý các bước:**
-1. Số bị chia và thương là những số nào?
+1. Ô trống đứng ở vị trí số chia. Em đã biết số bị chia và thương là bao nhiêu?
 2. Lấy số bị chia chia cho thương rồi thử lại.
 
 ::solution
@@ -277,7 +277,7 @@ c) $48:\square=6$.
 **Kiến thức:** xem $\square$ là thừa số, số bị chia hay số chia.
 
 **Gợi ý các bước:**
-1. Gọi tên $\square$ trong từng phép tính.
+1. Em nhìn vị trí của $\square$ rồi gọi tên thành phần còn thiếu trong từng câu.
 2. Áp dụng quy tắc tương ứng.
 
 ::solution
@@ -305,7 +305,7 @@ Lan giải bài $36:\square=4$ như sau: "$\square=36\times4=144$". Bạn Lan l�
 **Kiến thức:** trong $36:\square=4$, $\square$ là số chia.
 
 **Gợi ý các bước:**
-1. Số chia chưa biết được tìm bằng phép tính nào?
+1. Lan cần tìm số chia. Em nhớ xem phải lấy số nào chia cho số nào nhé.
 2. Thử lại kết quả của Lan: $36:144$ có bằng $4$ không?
 
 ::solution
@@ -332,8 +332,8 @@ b) Một số cây bút chia đều cho $7$ bạn, mỗi bạn $6$ cây. Hỏi c
 **Kiến thức:** đọc đề, xem số cần tìm là thừa số, số bị chia hay số chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
-2. Viết phép tính có ô trống, tìm ô trống rồi ghi đáp số có đơn vị.
+1. Trong từng câu chuyện, em đã biết những gì và cần tìm số nào?
+2. Viết phép tính có ô trống, tìm số còn thiếu rồi ghi đáp số kèm đơn vị.
 
 ::solution
 Bài giải
@@ -366,7 +366,7 @@ b) $63:\square=3\times3$.
 **Kiến thức:** tính vế đã biết trước, rồi tìm số chưa biết.
 
 **Gợi ý các bước:**
-1. Tính $4\times9$ và $3\times3$.
+1. Em tính gọn vế phải của từng câu bằng cách tính $4\times9$ và $3\times3$ trước.
 2. Tìm $\square$ bằng quy tắc tương ứng và thử lại.
 
 ::solution

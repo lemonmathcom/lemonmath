@@ -16,9 +16,9 @@ young: true
 🖍️ 5
 :::
 
-There are $25$ crayons. Give away one box of ten and $3$ loose crayons. One box and $2$ crayons remain.
+You have $25$ crayons. Give a friend one box of ten and $3$ loose crayons. You have one box and $2$ loose crayons left.
 
-Subtract ones from ones and tens from tens. We get $25-13=12$.
+Subtract ones from ones first, then tens from tens. That gives you $25-13=12$.
 
 ## Try together 1
 
@@ -38,7 +38,7 @@ Ones · $6-1=5$. Tens · $8-4=4$. $86-41=45$.
 $78-30=\square$
 
 ::hint
-Subtract one column at a time from the right.
+How many ones do you take away? Does the ones digit change?
 
 ::solution
 Ones · $8-0=8$. Tens · $7-3=4$. $78-30=48$.
@@ -48,7 +48,7 @@ Ones · $8-0=8$. Tens · $7-3=4$. $78-30=48$.
 $69-25=\square$
 
 ::hint
-Subtract one column at a time from the right.
+Start by taking five ones away from nine ones. Then subtract the tens.
 
 ::solution
 Ones · $9-5=4$. Tens · $6-2=4$. $69-25=44$.
@@ -60,7 +60,7 @@ Ones · $9-5=4$. Tens · $6-2=4$. $69-25=44$.
 $47-34=\square$
 
 ::hint
-Subtract one column at a time from the right.
+Start on the right. Which column comes next after the ones?
 
 ::solution
 Ones · $7-4=3$. Tens · $4-3=1$. $47-34=13$.
@@ -70,7 +70,7 @@ Ones · $7-4=3$. Tens · $4-3=1$. $47-34=13$.
 $84-60=\square$
 
 ::hint
-Subtract one column at a time from the right.
+The ones stay the same. How many tens do you take away?
 
 ::solution
 Ones · $4-0=4$. Tens · $8-6=2$. $84-60=24$.
@@ -78,8 +78,8 @@ Ones · $4-0=4$. Tens · $8-6=2$. $84-60=24$.
 
 ## Summary
 
-- Subtract ones from ones and tens from tens.
-- We get $25-13=12$.
+- Subtract ones from ones first, then tens from tens.
+- For example, $25-13=12$.
 
 ## Check yourself
 
@@ -116,7 +116,7 @@ $38-12=26$.
 ## Play with your family
 
 :::game
-1. Draw three bundles of ten and seven sticks.
-2. Cross out one bundle and four sticks.
-3. Write the subtraction.
+1. Draw three bundles of ten sticks and seven loose sticks.
+2. Cross out one bundle and four loose sticks.
+3. Count the sticks left and write the matching subtraction beside your drawing.
 :::
