@@ -11,13 +11,13 @@ minutes: 15
 - Solve word problems about perimeter.
 :::
 
-Mai has a rectangular card, $8$ cm long and $5$ cm wide. She wants to stick glittery string along the edge of the card, exactly once round. How long must the string be, in centimetres?
+Mai wants to stick glittery string round the edge of a rectangular card. It’s $8$ cm long and $5$ cm wide. How many centimetres of string will she need to go round exactly once?
 
-It may sound as if you need a brand-new method, but you do not. You already know how to measure lengths in centimetres and how to add numbers. That is all you need for Mai's string. What is new is one name and one shorter way to add.
+Start at one corner and trace the edge with your finger until you’re back where you started. Which sides did you follow? Add their lengths to find how much string Mai needs.
 
 ## Let's explore
 
-Before we get to the card, let's try a simpler shape: a triangle. An ant walks once round the edge of triangle $ABC$, starting at $A$ and coming back to $A$.
+Before we measure the card, follow an ant round triangle $ABC$. It sets off from $A$, walks along the edges and arrives back at $A$.
 
 :::diagram An ant walks once round triangle $ABC$
 alt: Triangle ABC with side AB 4 cm long, side BC 5 cm long and side CA 3 cm long
@@ -159,15 +159,15 @@ So the fence is $46$ m long.
 
 ## Summary
 
-- The perimeter of a shape is the distance all the way round its edge.
-- Perimeter of a triangle or quadrilateral: add the lengths of all the sides.
+- The perimeter tells you how far you travel once round the edge of a shape.
+- For a triangle or a quadrilateral, add the lengths of all its sides.
 - Perimeter of a rectangle $=$ (length $+$ width) $\times\,2$. Perimeter of a square $=$ side $\times\,4$.
-- You can check by adding all the sides, and remember to write the unit in the answer.
+- Check by adding each side length once. Remember to include the unit of length in your answer.
 Back to Mai's string: going once all the way round the card is finding the perimeter. Practise a few questions below until it feels natural.
 
 ## Practice
 
-**A question to start with.** How many sides do you pass on a trip around the triangle?
+**A question to start with.** Start at a corner and trace the triangle. How many sides do you follow?
 
 :::exercise
 Find the perimeter:
@@ -180,8 +180,8 @@ b) A quadrilateral with sides $2$ cm, $3$ cm, $4$ cm and $5$ cm.
 **What you need:** the perimeter of a triangle or a quadrilateral is the total length of its sides.
 
 **Steps:**
-1. Write the addition of all the sides.
-2. Add step by step and write the unit, cm.
+1. Write down the lengths in order as you go round each shape. Put a plus sign between them.
+2. Add the lengths and write cm after your answer.
 
 ::solution
 Solution
@@ -210,8 +210,8 @@ b) A square with side $9$ cm.
 **What you need:** perimeter of a rectangle $=$ (length $+$ width) $\times\,2$; perimeter of a square $=$ side $\times\,4$.
 
 **Steps:**
-1. Part a): add the length and the width, then multiply by $2$.
-2. Part b): multiply the side by $4$.
+1. In part a), opposite sides match. Add the length and width, then multiply by $2$.
+2. In part b), all sides are equal. Multiply one side length by $4$.
 
 ::solution
 Solution
@@ -238,8 +238,8 @@ b) A square has a side of about $38$ m. Estimate its perimeter by multiplying th
 **What you need:** when rounding to the nearest ten, a ones digit of $5$ or more means you round up.
 
 **Steps:**
-1. Look at the ones digit of $38$.
-2. Multiply the round number you found by $4$.
+1. Check the ones digit of $38$. Do you round up or down?
+2. Use the rounded side length and multiply by $4$.
 
 ::solution
 Solution
@@ -266,8 +266,8 @@ b) Binh bends a piece of wire into a triangle with sides $8$ cm, $9$ cm and $10$
 **What you need:** going "once round" a shape means finding its perimeter.
 
 **Steps:**
-1. What do we know? What is asked? Which shape is it?
-2. Choose the right way to find the perimeter, then work it out.
+1. What shape does the ant walk round? Which length do you know?
+2. Choose a way to find the distance all the way round each shape.
 3. Check by adding all the sides.
 
 ::solution
@@ -299,8 +299,8 @@ c) A quadrilateral with sides $5$ cm, $6$ cm, $7$ cm and $8$ cm.
 **What you need:** square: multiply by $4$; rectangle: add the two measurements, then multiply by $2$; other shapes: add the sides.
 
 **Steps:**
-1. Are all the sides equal? Are there two pairs of equal sides?
-2. Choose the matching method.
+1. Which shape has equal sides? Which has two pairs of equal opposite sides?
+2. How could multiplication save you some adding?
 
 ::solution
 Solution
@@ -332,8 +332,8 @@ b) Cuc: "A square has side $5$ cm. The perimeter is $5\times2=10$ (cm)."
 **What you need:** a rectangle has four sides (two pairs of equal sides); a square has four equal sides.
 
 **Steps:**
-1. Count how many sides the working has used.
-2. Do it again so that you go all the way round.
+1. Point to each side that each friend counted. Which sides are missing?
+2. Rewrite the calculation so that every side counts exactly once.
 
 ::solution
 a) Binh has added only the length and the width, which are two sides next to each other, so he has gone only halfway round the shape. The rectangle has two more sides. The correct working is:
@@ -358,9 +358,9 @@ b) He leaves a gate $2$ m wide with no fence. How many metres long is the fence 
 **What you need:** a fence round the garden goes once all the way round, so we use the perimeter.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Part a): find the perimeter of the rectangle.
-3. Part b): take away the gap for the gate.
+1. Which edges of the garden will the fence follow?
+2. In part a), the fence goes all the way round. Find the perimeter of the rectangle.
+3. In part b), leave a gap by subtracting the width of the gate.
 
 ::solution
 Solution
@@ -389,8 +389,8 @@ b) Find the total perimeter of the two separate squares. Why is this total bigge
 **What you need:** when two squares are put side by side, they share one side.
 
 **Steps:**
-1. How long is the rectangle compared with one square? How wide is it?
-2. Find the perimeter of each square, add them, then compare.
+1. Where is the shared edge when you join the squares? Find the length and width of the new rectangle.
+2. Compare the new perimeter with the sum of the two square perimeters. Is the shared edge on the outside?
 
 ::solution
 Solution

@@ -11,13 +11,13 @@ minutes: 15
 - Giải bài toán có lời văn về chu vi.
 :::
 
-Mai có một tấm thiệp hình chữ nhật dài $8$ cm và rộng $5$ cm, bạn ấy muốn dán một vòng dây kim tuyến sát mép thiệp. Hỏi sợi dây cần dài bao nhiêu xăng-ti-mét?
+Mai muốn dán dây kim tuyến quanh mép một tấm thiệp hình chữ nhật dài $8$ cm, rộng $5$ cm. Em tính giúp Mai xem cần bao nhiêu xăng-ti-mét dây để dán vừa đủ một vòng nhé.
 
-Nghe thì có vẻ cần một cách tính mới, nhưng thật ra không. Em đã biết đo độ dài bằng xăng-ti-mét và biết cộng các số. Chỉ hai điều ấy là đủ để giải bài toán sợi dây. Điều mới nằm ở một cái tên và một cách cộng gọn.
+Em thử đưa ngón tay đi dọc mép thiệp, từ một góc cho đến khi trở lại đúng góc đó. Em vừa đi qua những cạnh nào? Cộng độ dài các cạnh ấy lại, em sẽ biết Mai cần bao nhiêu dây.
 
 ## Cùng khám phá
 
-Trước khi tới tấm thiệp, ta thử với hình tam giác cho dễ hình dung. Chú kiến bò một vòng sát mép tam giác $ABC$, xuất phát từ $A$ rồi về lại $A$.
+Trước khi tính cho tấm thiệp, em thử đi theo chú kiến trên hình tam giác $ABC$. Kiến bắt đầu từ $A$, bò dọc theo các cạnh rồi về đúng điểm $A$.
 
 :::diagram Chú kiến bò một vòng quanh tam giác $ABC$
 alt: Tam giác ABC có cạnh AB dài 4 cm, cạnh BC dài 5 cm và cạnh CA dài 3 cm
@@ -159,15 +159,15 @@ Vậy hàng rào dài $46$ m.
 
 ## Tóm tắt
 
-- Chu vi của một hình là độ dài đường bao quanh hình đó.
-- Chu vi hình tam giác, hình tứ giác: cộng độ dài tất cả các cạnh.
+- Chu vi cho em biết đi một vòng sát mép hình thì được độ dài bao nhiêu.
+- Với hình tam giác hay hình tứ giác, em cộng độ dài của tất cả các cạnh.
 - Chu vi hình chữ nhật $=$ (chiều dài $+$ chiều rộng) $\times\,2$. Chu vi hình vuông $=$ cạnh $\times\,4$.
-- Em có thể thử lại bằng cách cộng đủ các cạnh, và nhớ ghi đơn vị trong đáp số.
+- Để thử lại, em cộng độ dài từng cạnh một lần. Nhớ ghi đơn vị đo độ dài trong đáp số nhé.
 Quay lại sợi dây của Mai: đi hết một vòng quanh tấm thiệp chính là tính chu vi. Em làm thêm vài bài luyện tập bên dưới để quen tay nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đi một vòng quanh tam giác, em đi qua mấy cạnh?
+**Gợi ý cho bài đầu.** Em chọn một đỉnh rồi đi một vòng quanh tam giác. Em đi qua mấy cạnh?
 
 :::exercise
 Tính chu vi:
@@ -180,8 +180,8 @@ b) Hình tứ giác có các cạnh $2$ cm, $3$ cm, $4$ cm, $5$ cm.
 **Kiến thức:** chu vi hình tam giác, hình tứ giác bằng tổng độ dài các cạnh.
 
 **Gợi ý các bước:**
-1. Viết phép cộng tất cả các cạnh.
-2. Cộng từng bước và ghi đơn vị cm.
+1. Em viết phép cộng độ dài các cạnh theo thứ tự đi quanh hình.
+2. Cộng lần lượt rồi ghi đơn vị cm sau kết quả.
 
 ::solution
 Bài giải
@@ -210,8 +210,8 @@ b) Hình vuông có cạnh $9$ cm.
 **Kiến thức:** chu vi hình chữ nhật $=$ (chiều dài $+$ chiều rộng) $\times\,2$; chu vi hình vuông $=$ cạnh $\times\,4$.
 
 **Gợi ý các bước:**
-1. Câu a): cộng chiều dài với chiều rộng, rồi nhân $2$.
-2. Câu b): lấy cạnh nhân $4$.
+1. Câu a), hình chữ nhật có hai cặp cạnh đối diện bằng nhau. Em cộng chiều dài với chiều rộng rồi nhân $2$.
+2. Câu b), các cạnh hình vuông bằng nhau. Em lấy độ dài một cạnh nhân $4$.
 
 ::solution
 Bài giải
@@ -238,8 +238,8 @@ b) Một hình vuông có cạnh khoảng $38$ m. Em ước lượng chu vi bằ
 **Kiến thức:** khi làm tròn đến hàng chục, chữ số hàng đơn vị từ $5$ trở lên thì làm tròn lên.
 
 **Gợi ý các bước:**
-1. Nhìn chữ số hàng đơn vị của $38$.
-2. Lấy số tròn chục vừa tìm được nhân $4$.
+1. Nhìn chữ số hàng đơn vị của $38$. Em làm tròn lên hay xuống?
+2. Dùng số tròn chục ấy làm độ dài một cạnh rồi nhân $4$.
 
 ::solution
 Bài giải
@@ -266,8 +266,8 @@ b) Bình uốn một sợi dây thép thành hình tam giác có ba cạnh $8$ c
 **Kiến thức:** đi "một vòng" quanh hình chính là tính chu vi.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì? Hình nào?
-2. Chọn cách tính chu vi phù hợp rồi tính.
+1. Đường chú kiến bò men theo mép hình nào? Em đã biết độ dài cạnh nào?
+2. Với mỗi hình, em chọn cách tính độ dài cả một vòng.
 3. Thử lại bằng cách cộng đủ các cạnh.
 
 ::solution
@@ -299,8 +299,8 @@ c) Hình tứ giác có các cạnh $5$ cm, $6$ cm, $7$ cm, $8$ cm.
 **Kiến thức:** hình vuông nhân $4$; hình chữ nhật cộng hai kích thước rồi nhân $2$; hình khác thì cộng các cạnh.
 
 **Gợi ý các bước:**
-1. Hình đó có các cạnh bằng nhau không? Có hai cặp cạnh bằng nhau không?
-2. Chọn cách tính tương ứng.
+1. Hình nào có các cạnh bằng nhau? Hình nào có hai cặp cạnh đối diện bằng nhau?
+2. Em có thể dùng phép nhân nào để tính nhanh hơn?
 
 ::solution
 Bài giải
@@ -332,8 +332,8 @@ b) Cúc: "Hình vuông cạnh $5$ cm. Chu vi là $5\times2=10$ (cm)."
 **Kiến thức:** hình chữ nhật có bốn cạnh (hai cặp bằng nhau); hình vuông có bốn cạnh bằng nhau.
 
 **Gợi ý các bước:**
-1. Đếm xem lời giải đã tính bao nhiêu cạnh.
-2. Làm lại cho đủ cả vòng.
+1. Em thử chỉ vào từng cạnh mà mỗi bạn đã tính. Còn thiếu cạnh nào?
+2. Viết lại phép tính sao cho mỗi cạnh được tính đúng một lần.
 
 ::solution
 a) Bình mới cộng chiều dài với chiều rộng, tức là mới tính độ dài của hai cạnh kề nhau, chỉ đi được nửa vòng quanh hình. Hình chữ nhật còn hai cạnh nữa. Làm đúng:
@@ -358,9 +358,9 @@ b) Bác chừa một cái cổng rộng $2$ m không rào. Khi đó hàng rào d
 **Kiến thức:** rào quanh vườn là đi hết một vòng, nên dùng chu vi.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
-2. Câu a): tính chu vi hình chữ nhật.
-3. Câu b): bớt đi phần cổng.
+1. Em hình dung hàng rào chạy dọc theo những cạnh nào của vườn rau?
+2. Câu a), nếu rào kín cả vườn thì độ dài hàng rào chính là chu vi hình chữ nhật.
+3. Câu b), đoạn dành cho cổng có cần rào không? Em bớt đi độ dài đoạn đó.
 
 ::solution
 Bài giải
@@ -389,8 +389,8 @@ b) Tính tổng chu vi của hai hình vuông riêng lẻ. Vì sao tổng này l
 **Kiến thức:** hai hình vuông ghép sát nhau chung một cạnh.
 
 **Gợi ý các bước:**
-1. Hình chữ nhật có chiều dài bằng mấy lần cạnh hình vuông? Chiều rộng bằng bao nhiêu?
-2. Tính chu vi từng hình vuông rồi cộng lại, rồi so sánh.
+1. Khi ghép hai hình vuông, cạnh chung nằm ở đâu? Em tìm chiều dài và chiều rộng của hình chữ nhật mới.
+2. So sánh chu vi hình chữ nhật với tổng chu vi hai hình vuông. Cạnh chung có nằm trên đường bao mới không?
 
 ::solution
 Bài giải

@@ -11,15 +11,15 @@ minutes: 25
 - Phân biệt diện tích với chu vi và giải bài toán có lời văn về diện tích.
 :::
 
-Lan muốn dán giấy màu lên một tấm bìa hình chữ nhật dài $6$ cm, rộng $4$ cm. Mỗi mảnh giấy là một hình vuông cạnh $1$ cm. Lan cần bao nhiêu mảnh giấy để phủ kín tấm bìa?
+Lan có một tấm bìa hình chữ nhật dài $6$ cm, rộng $4$ cm. Bạn muốn phủ kín tấm bìa bằng những mảnh giấy màu hình vuông cạnh $1$ cm. Nếu xếp các mảnh sát nhau, không chồng lên nhau, Lan cần mấy mảnh?
 
-Số mảnh giấy đó cho biết tấm bìa rộng bao nhiêu. Bài này dạy em đo độ rộng của một hình bằng diện tích.
+Em thử hình dung Lan xếp từng hàng giấy màu. Khi tấm bìa đã được phủ kín, số ô vuông cho em biết diện tích tấm bìa.
 
 ## Diện tích của một hình
 
 ### Cùng khám phá
 
-Mỗi hình chiếm một phần của mặt phẳng, như tấm bìa chiếm một phần mặt bàn. Phần mặt phẳng mà một hình chiếm gọi là **diện tích** của hình đó.
+Em đặt một quyển vở lên bàn và nhìn phần mặt bàn bị che đi. Độ lớn của phần mặt phẳng mà một hình chiếm chính là **diện tích** của hình đó.
 
 Em so sánh hai hình bằng cách đếm số ô vuông bằng nhau mà mỗi hình gồm. Hình $A$ gồm $2$ hàng, mỗi hàng $3$ ô:
 
@@ -175,14 +175,14 @@ $$45-9=36\ (\text{cm}^2).$$
 
 ## Tóm tắt
 
-- Diện tích là phần mặt phẳng một hình chiếm; hình gồm nhiều ô vuông hơn thì có diện tích lớn hơn.
-- Đơn vị đo diện tích là xăng-ti-mét vuông ($\text{cm}^2$).
+- Khi dùng các ô vuông bằng nhau để phủ kín từng hình, không chồng lên nhau, hình cần nhiều ô hơn có diện tích lớn hơn.
+- Một đơn vị đo diện tích em vừa học là xăng-ti-mét vuông ($\text{cm}^2$).
 - Diện tích hình chữ nhật $=$ chiều dài $\times$ chiều rộng; diện tích hình vuông $=$ cạnh $\times$ cạnh.
-- Không nhầm diện tích với chu vi; luôn đổi về cùng đơn vị rồi mới nhân.
+- Chu vi đo một vòng quanh hình, còn diện tích đo phần bên trong. Em đổi các độ dài về cùng đơn vị trước khi nhân.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi hàng có bao nhiêu ô vuông?
+**Gợi ý cho bài đầu.** Em đếm thử một hàng có mấy ô vuông. Các hàng có bằng nhau không?
 
 :::exercise
 Một hình gồm hai hàng ô vuông $1\ \text{cm}^2$, mỗi hàng có $5$ ô. Tính diện tích của hình.
@@ -191,7 +191,7 @@ Một hình gồm hai hàng ô vuông $1\ \text{cm}^2$, mỗi hàng có $5$ ô. 
 **Kiến thức:** diện tích bằng số ô vuông $1\ \text{cm}^2$.
 
 **Gợi ý các bước:**
-1. Có tất cả bao nhiêu ô vuông?
+1. Mỗi ô ứng với một xăng-ti-mét vuông. Cả hai hàng có mấy ô?
 
 ::solution
 Hình gồm hai hàng ô vuông, mỗi hàng có $5$ ô, nên số ô vuông của hình là
@@ -212,7 +212,7 @@ Tính diện tích hình chữ nhật có chiều dài $8$ cm, chiều rộng $3
 **Kiến thức:** diện tích hình chữ nhật $=$ chiều dài $\times$ chiều rộng.
 
 **Gợi ý các bước:**
-1. Viết phép nhân $8\times 3$.
+1. Em tính $8\times 3$ rồi ghi đơn vị diện tích nào sau kết quả?
 
 ::solution
 Muốn tính diện tích hình chữ nhật, ta lấy chiều dài nhân với chiều rộng (cùng một đơn vị đo).
@@ -232,7 +232,7 @@ Tính diện tích hình vuông có cạnh $7$ cm.
 **Kiến thức:** diện tích hình vuông $=$ cạnh $\times$ cạnh.
 
 **Gợi ý các bước:**
-1. Viết phép nhân $7\times 7$.
+1. Hình vuông có chiều dài và chiều rộng bằng nhau. Em tính $7\times 7$ nhé.
 
 ::solution
 Muốn tính diện tích hình vuông, ta lấy độ dài cạnh nhân với chính nó.
@@ -252,8 +252,8 @@ Nắp một hộp bánh hình chữ nhật dài $15$ cm, rộng $9$ cm. Hỏi di
 **Kiến thức:** nhân số có hai chữ số với số có một chữ số.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
-2. Viết phép nhân $15\times 9$.
+1. Nắp hộp bánh có hình gì? Em biết chiều dài và chiều rộng chưa?
+2. Để tìm diện tích nắp hộp, em tính $15\times 9$.
 
 ::solution
 Bài giải
@@ -273,7 +273,7 @@ Hình $A$ là hình chữ nhật dài $9$ cm, rộng $4$ cm. Hình $B$ là hình
 **Kiến thức:** tính diện tích mỗi hình rồi so sánh.
 
 **Gợi ý các bước:**
-1. Tính $9\times 4$ và $6\times 6$.
+1. Em tính $9\times 4$ và $6\times 6$ rồi so sánh hai kết quả. Em có nhận xét gì?
 
 ::solution
 Hình $A$ là hình chữ nhật nên diện tích hình $A$ là
@@ -296,8 +296,8 @@ Một tờ giấy hình chữ nhật dài $10$ cm, rộng $6$ cm. Cắt bỏ m�
 **Kiến thức:** bài này có hai bước: tính hai diện tích rồi trừ.
 
 **Gợi ý các bước:**
-1. Tính diện tích tờ giấy và diện tích hình vuông bị cắt.
-2. Lấy diện tích tờ giấy trừ diện tích hình vuông.
+1. Trước khi cắt, tờ giấy có diện tích bao nhiêu? Phần hình vuông bị cắt đi có diện tích bao nhiêu?
+2. Lấy diện tích ban đầu trừ đi diện tích phần bị cắt.
 
 ::solution
 Bài giải
@@ -323,7 +323,7 @@ Em nhớ lại biểu thức số. Một tấm bìa gồm hai hình chữ nhật
 **Kiến thức:** nhân trước, cộng sau.
 
 **Gợi ý các bước:**
-1. Viết diện tích mỗi hình chữ nhật, rồi cộng.
+1. Viết một phép nhân cho mỗi hình chữ nhật rồi nối hai tích bằng dấu cộng. Em tính phần nào trước?
 
 ::solution
 Bài giải
@@ -347,8 +347,8 @@ Một hình vuông có chu vi $24$ cm. Tính diện tích hình vuông đó.
 **Kiến thức:** hình vuông có $4$ cạnh bằng nhau.
 
 **Gợi ý các bước:**
-1. Tìm độ dài một cạnh từ chu vi.
-2. Tính diện tích.
+1. Hình vuông có các cạnh bằng nhau. Em chia chu vi cho mấy để tìm độ dài một cạnh?
+2. Nhân độ dài cạnh vừa tìm được với chính nó.
 
 ::solution
 Bài giải
