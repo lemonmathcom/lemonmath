@@ -1120,6 +1120,46 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II NĂM HỌC 2025-2026 MÔN: TOÁN 6 – PHÒNG VH-XH PHƯỜNG PHÚC YÊN"
+  },
+  "2m4tio": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KỲ I NĂM HỌC 2025-2026 MÔN: TOÁN - LỚP 12 – TRƯỜNG THPT LÊ HỒNG PHONG TỔ TOÁN - KHTN"
+  },
+  "664czv": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ II NĂM HỌC 2025-2026 - TOÁN 10 - THPT NGŨ HÀNH SƠN – THPT Ngũ Hành Sơn, Đà Nẵng"
+  },
+  "6jh4sw": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra cuối kỳ I năm học 2025-2026 Toán 10 – Trường THPT Ngũ Hành Sơn, Thành phố Đà Nẵng"
+  },
+  "ajcnqj": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA HỌC KỲ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 7 – TRƯỜNG THCS NGUYỄN BỈNH KHIÊM"
+  },
+  "ammapu": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra giữa học kì II năm học 2025-2026 môn Toán lớp 10 trường THPT Nguyễn Hiền - Duy Xuyên – SỞ GD & ĐT TP ĐÀ NẴNG - TRƯỜNG THPT NGUYỄN HIỀN – DUY XUYÊN"
+  },
+  "bhyp5g": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì I Toán 10 - Trường THPT Nguyễn Huệ - 2025-2026"
+  },
+  "dvqva7": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì 1 môn Toán lớp 8 bộ sách Kết nối tri thức với cuộc sống - Đề số 5 – UBND Phường ... Trường THCS ..."
+  },
+  "g7kxs7": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ I – MÔN TOÁN LỚP 11 – SỞ GD&ĐT TỈNH BÀ RỊA – VŨNG TÀU, TRƯỜNG THPT NGUYỄN HUỆ"
   }
  },
  "questions": [
@@ -82077,6 +82117,550 @@
    ],
    "answer": "B",
    "solution": "Chữ số hàng phần nghìn là $2 < 5$ nên ta giữ nguyên chữ số hàng phần trăm. Kết quả là $251,68$.",
+   "variant": false
+  },
+  {
+   "code": "2m4tio",
+   "anchor": "2m4tio-001-19",
+   "type": "sa",
+   "title": "Câu 19",
+   "lesson": "g12/monotonicity-extrema",
+   "skill": "Tìm cực trị hàm phân thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giả sử hàm số $y = \\dfrac{x^2-2x+4}{x-2}$ đạt cực trị tại $x=a$ và $x=b$. Giá trị của biểu thức $M = a+b$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "4",
+   "solution": "Ta có $y=x+\\dfrac4{x-2}$ và $y^\\prime=1-\\dfrac4{(x-2)^2}$. Đạo hàm đổi dấu tại $x=0$ và $x=4$. Do đó $M=0+4=4$.",
+   "variant": false
+  },
+  {
+   "code": "3x3f5f",
+   "anchor": "3x3f5f-001-r16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu giá trị của $x$ thỏa mãn $4x^2-20x=0$?",
+   "options": [],
+   "answer": "2",
+   "solution": "$4x^2-20x=0 \\Leftrightarrow 4x(x-5)=0$. Có 2 giá trị là $x=0$ và $x=5$.",
+   "variant": false
+  },
+  {
+   "code": "47bsl2",
+   "anchor": "47bsl2-001-17",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g12/asymptotes",
+   "skill": "Tiệm cận xiên",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Khoảng cách từ gốc tọa độ $O$ đến đường tiệm cận xiên của đồ thị hàm số $y = \\dfrac{2x^2-7x-3}{x-2}$ bằng bao nhiêu (làm tròn kết quả đến hàng phần trăm)?",
+   "options": [],
+   "answer": "1,34",
+   "solution": "Ta có $y = 2x - 3 - \\dfrac{9}{x-2}$. Tiệm cận xiên là $y = 2x - 3 \\Leftrightarrow 2x - y - 3 = 0$. Khoảng cách từ $O(0;0)$ đến đường thẳng là $d = \\dfrac{|-3|}{\\sqrt{2^2+(-1)^2}} = \\dfrac{3}{\\sqrt{5}} \\approx 1,34$.",
+   "variant": false
+  },
+  {
+   "code": "664czv",
+   "anchor": "664czv-004-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g10/counting-rules",
+   "skill": "Quy tắc đếm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu cách cắm $3$ bông hoa khác nhau vào $3$ bình khác nhau, mỗi bình đúng một bông?",
+   "options": [],
+   "answer": "6",
+   "solution": "Số cách cắm là hoán vị của 3 bông hoa: $3! = 6$.",
+   "variant": false
+  },
+  {
+   "code": "664czv",
+   "anchor": "664czv-004-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g10/permutations-combinations",
+   "skill": "Hoán vị, chỉnh hợp, tổ hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Từ $5$ ứng viên, có bao nhiêu cách chọn một bí thư, một phó bí thư và hai ủy viên có vai trò như nhau? Mỗi người chỉ giữ một chức vụ.",
+   "options": [],
+   "answer": "60",
+   "solution": "Có $5$ cách chọn bí thư và $4$ cách chọn phó bí thư. Chọn hai ủy viên trong số còn lại có $\\binom32=3$ cách. Tổng số cách là $5\\cdot4\\cdot3=60$.",
+   "variant": false
+  },
+  {
+   "code": "664czv",
+   "anchor": "664czv-004-18",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g10/conic-sections",
+   "skill": "Ba đường conic",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng $Oxy$, cho hypebol $(H)$ có phương trình $\\dfrac{x^2}{6} - \\dfrac{y^2}{1} = 1$. Tìm tiêu cự của $(H)$. (làm tròn kết quả đến hàng phần mười)",
+   "options": [],
+   "answer": "5,3",
+   "solution": "Hypebol có $a^2=6, b^2=1$. Tiêu cự $2c = 2\\sqrt{a^2+b^2} = 2\\sqrt{6+1} = 2\\sqrt{7} \\approx 5,29 \\approx 5,3$.",
+   "variant": false
+  },
+  {
+   "code": "6jh4sw",
+   "anchor": "6jh4sw-004-02",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g10/systems-linear-inequalities",
+   "skill": "Giá trị lớn nhất nhỏ nhất",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tìm giá trị lớn nhất của $f(x,y)=2x+3y$ với $x\\ge1$, $y\\ge0$ và $x+y\\le8$.",
+   "options": [],
+   "answer": "23",
+   "solution": "Miền nghiệm là tam giác có các đỉnh $(1;0),(8;0),(1;7)$. Giá trị của hàm số tại các đỉnh lần lượt là $2,16,23$. Vậy giá trị lớn nhất là $23$.",
+   "variant": false
+  },
+  {
+   "code": "7jmnk6",
+   "anchor": "7jmnk6-010-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g7/direct-proportion",
+   "skill": "Đại lượng tỉ lệ nghịch",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một ô tô chạy từ A đến B với vận tốc $72\\text{ km/h}$ thì mất $5$ giờ. Hỏi chiếc ô tô đó chạy từ A đến B với vận tốc $60\\text{ km/h}$ thì mất khoảng bao nhiêu thời gian? (Đơn vị: giờ)",
+   "options": [],
+   "answer": "6",
+   "solution": "Quãng đường là $72\\cdot5=360$ km. Thời gian cần tìm là $360:60=6$ giờ.",
+   "variant": false
+  },
+  {
+   "code": "7jmnk6",
+   "anchor": "7jmnk6-010-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm nghiệm của đa thức $M(x) = 2x - 4$.",
+   "options": [],
+   "answer": "2",
+   "solution": "Cho $M(x) = 0 \\Rightarrow 2x - 4 = 0 \\Rightarrow 2x = 4 \\Rightarrow x = 2$.\nVậy nghiệm của đa thức là $x = 2$.",
+   "variant": false
+  },
+  {
+   "code": "7ryvcm",
+   "anchor": "7ryvcm-001-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Cấu tạo số tự nhiên",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Viết số nhỏ nhất bằng cách dùng cả bốn chữ số $3, 0, 2, 9$ (mỗi chữ số chỉ được viết một lần).",
+   "options": [],
+   "answer": "2039",
+   "solution": "Để được số nhỏ nhất từ các chữ số $3, 0, 2, 9$, ta sắp xếp các chữ số theo thứ tự từ nhỏ đến lớn, chữ số hàng nghìn khác $0$. Vậy số đó là $2039$.",
+   "variant": false
+  },
+  {
+   "code": "7ryvcm",
+   "anchor": "7ryvcm-001-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g6/set-of-integers",
+   "skill": "Khoảng cách trên trục số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên trục số điểm $-20$ cách điểm $20$ bao nhiêu đoạn đơn vị?",
+   "options": [],
+   "answer": "40",
+   "solution": "Khoảng cách từ điểm $-20$ đến điểm $20$ trên trục số là: $20 - (-20) = 40$ đoạn đơn vị.",
+   "variant": false
+  },
+  {
+   "code": "7ryvcm",
+   "anchor": "7ryvcm-001-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "skill": "Diện tích hình thang",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tính diện tích hình thang cân biết độ dài hai cạnh đáy là $7\\text{ m}$ và $5\\text{ m}$; chiều cao là $3\\text{ m}$. Trả lời theo mét vuông.",
+   "options": [],
+   "answer": "18",
+   "solution": "Diện tích hình thang cân là: $\\dfrac{(7 + 5) \\cdot 3}{2} = 18\\text{ (m}^2\\text{)}$.",
+   "variant": false
+  },
+  {
+   "code": "ajcnqj",
+   "anchor": "ajcnqj-001-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn số $63,547$ với độ chính xác $0,05$ là:",
+   "options": [],
+   "answer": "63,5",
+   "solution": "Làm tròn số $63,547$ với độ chính xác $0,05$ (đến hàng phần mười) ta được kết quả là $63,5$.",
+   "variant": false
+  },
+  {
+   "code": "ajcnqj",
+   "anchor": "ajcnqj-001-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g7/operations-and-transposition",
+   "skill": "Quy tắc chuyển vế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị $x$ thoả mãn $x + 1,5 = 2,5$ là:",
+   "options": [],
+   "answer": "1",
+   "solution": "Ta có $x + 1,5 = 2,5$\n$x = 2,5 - 1,5$\n$x = 1$.",
+   "variant": false
+  },
+  {
+   "code": "ammapu",
+   "anchor": "ammapu-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g10/quadratic-function",
+   "skill": "Bất phương trình bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bất phương trình $x^2 - 2x - 15 < 0$ có tập nghiệm dạng $S = (p; q)$. Tính $p + q$.",
+   "options": [],
+   "answer": "2",
+   "solution": "Ta có $x^2-2x-15=(x-5)(x+3)$. Tích âm khi $-3<x<5$. Vậy $p+q=-3+5=2$.",
+   "variant": false
+  },
+  {
+   "code": "azqyyo",
+   "anchor": "azqyyo-001-14",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Làm tròn diện tích $3359{,}82\\text{ km}^2$ đến kilômét vuông gần nhất.",
+   "options": [],
+   "answer": "3360",
+   "solution": "Làm tròn số $3359,82$ đến hàng đơn vị, ta được $3360$.",
+   "variant": false
+  },
+  {
+   "code": "azqyyo",
+   "anchor": "azqyyo-001-15",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biết $2 \\cdot x = \\sqrt{\\dfrac{9}{25}}$, khi đó $x = \\dots$ (Kết quả viết dưới dạng số thập phân).",
+   "options": [],
+   "answer": "0,3",
+   "solution": "Ta có $2 \\cdot x = \\sqrt{\\dfrac{9}{25}} = \\dfrac{3}{5} = 0,6$. Suy ra $x = 0,6 : 2 = 0,3$.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Số phần tử tập hợp",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tập hợp $A=\\{-1;3;4;5;7;9\\}, B=\\{-3;2;4;6;9;10\\}$. Xác định số phần tử của $B \\setminus A$.",
+   "options": [],
+   "answer": "4",
+   "solution": "Ta có $B\\setminus A=\\{-3;2;6;10\\}$ nên có $4$ phần tử.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-16",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g10/triangle-relations",
+   "skill": "Định lí cosin",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $BC=4, AC=3, \\widehat{ACB}=120^\\circ$. Tính $AB^2$.",
+   "options": [],
+   "answer": "37",
+   "solution": "Theo định lí cosin: $AB^2 = AC^2 + BC^2 - 2 \\cdot AC \\cdot BC \\cdot \\cos 120^\\circ = 3^2 + 4^2 - 2 \\cdot 3 \\cdot 4 \\cdot (-0.5) = 9 + 16 + 12 = 37$.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn An mang 200000 đồng đi nhà sách để mua một số quyển tập và bút. Biết rằng giá một quyển tập là 9000 đồng và giá một cây bút là 6000 đồng. Bạn An có thể mua được tối đa bao nhiêu quyển tập nếu bạn cần mua 13 cây bút.",
+   "options": [],
+   "answer": "13",
+   "solution": "Sau khi mua bút, An còn $200000-13\\cdot6000=122000$ đồng. Do $122000=13\\cdot9000+5000$ nên mua được tối đa $13$ quyển tập.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g11/geometric-progressions",
+   "skill": "Cấp số nhân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho cấp số nhân $(u_n)$ có $u_1 = 2$, công bội $q = 3$. Tính $u_5$.",
+   "options": [],
+   "answer": "162",
+   "solution": "Ta có công thức số hạng tổng quát của cấp số nhân là $u_n = u_1 \\cdot q^{n-1}$.\nDo đó $u_5 = u_1 \\cdot q^4 = 2 \\cdot 3^4 = 2 \\cdot 81 = 162$.",
+   "variant": false
+  },
+  {
+   "code": "dafbrm",
+   "anchor": "dafbrm-001-16",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g11/sequence-limits",
+   "skill": "Giới hạn của dãy số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho biết $\\lim_{n \\to +\\infty} \\dfrac{n^2 + 6n - 2025}{7n^2 + 4} = \\dfrac{1}{a}$. Giá trị $a$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "7",
+   "solution": "Ta có $\\lim_{n \\to +\\infty} \\dfrac{n^2 + 6n - 2025}{7n^2 + 4} = \\lim_{n \\to +\\infty} \\dfrac{1 + \\dfrac{6}{n} - \\dfrac{2025}{n^2}}{7 + \\dfrac{4}{n^2}} = \\dfrac{1}{7}$.\nSuy ra $\\dfrac{1}{a} = \\dfrac{1}{7}$, do đó $a = 7$.",
+   "variant": false
+  },
+  {
+   "code": "dvqva7",
+   "anchor": "dvqva7-011-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g8/cubes-of-sums-differences",
+   "skill": "Hằng đẳng thức lập phương",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Để biểu thức $x^3 + 6x^2 + 12x + m$ là lập phương của một tổng thì giá trị của $m$ là bao nhiêu?",
+   "options": [],
+   "answer": "8",
+   "solution": "Ta có $x^3 + 6x^2 + 12x + m = x^3 + 3 \\cdot x^2 \\cdot 2 + 3 \\cdot x \\cdot 2^2 + m$.\nĐể biểu thức trên là lập phương của một tổng thì $m = 2^3 = 8$.\nKhi đó, $x^3 + 6x^2 + 12x + 8 = (x + 2)^3$.",
+   "variant": false
+  },
+  {
+   "code": "dvqva7",
+   "anchor": "dvqva7-011-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g8/quadrilaterals",
+   "skill": "Tính số đo góc của tứ giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tứ giác $ABCD$ có $\\widehat{A} = 65^\\circ$, $\\widehat{B} = \\widehat{C} + 23^\\circ$, $\\widehat{D} = 58^\\circ$. Tính số đo góc $C$ (đơn vị: độ).",
+   "options": [],
+   "answer": "107",
+   "solution": "Xét tứ giác $ABCD$ có $\\widehat{A} + \\widehat{B} + \\widehat{C} + \\widehat{D} = 360^\\circ$.\nDo đó $65^\\circ + (\\widehat{C} + 23^\\circ) + \\widehat{C} + 58^\\circ = 360^\\circ$.\nSuy ra $2\\widehat{C} + 146^\\circ = 360^\\circ$, do đó $2\\widehat{C} = 214^\\circ$, suy ra $\\widehat{C} = 107^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "dvqva7",
+   "anchor": "dvqva7-011-18",
+   "type": "sa",
+   "title": "Câu 18",
+   "lesson": "g8/rhombuses-and-squares",
+   "skill": "Tính chất hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình vuông $ABCD$, hai đường chéo $AC$ cắt $BD$ tại điểm $O$. Tính số đo của góc $\\widehat{OAB}$ (đơn vị: độ).",
+   "options": [],
+   "answer": "45",
+   "solution": "Hình vuông $ABCD$ có hai đường chéo $AC$ và $BD$ vuông góc với nhau và cắt nhau tại trung điểm $O$ của mỗi đường.\nDo đó tam giác $OAB$ vuông cân tại $O$.\nSuy ra $\\widehat{OAB} = 45^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "elfhgv",
+   "anchor": "elfhgv-001-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g8/cubes-of-sums-differences",
+   "skill": "Rút gọn và tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho biểu thức $A = (3 - x)(9 + 3x + x^2) - (1 - x^3)$. Giá trị của biểu thức $A$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "26",
+   "solution": "Ta có:\n$A = (3 - x)(9 + 3x + x^2) - (1 - x^3)$\n$= 3^3 - x^3 - 1 + x^3$\n$= 27 - 1 = 26$.",
+   "variant": false
+  },
+  {
+   "code": "elfhgv",
+   "anchor": "elfhgv-001-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Có bao nhiêu giá trị của $x$ thỏa mãn $9x^2 - 16 = 0$?",
+   "options": [],
+   "answer": "2",
+   "solution": "Ta có $(3x-4)(3x+4)=0$ nên $x=\\pm\\dfrac43$. Có $2$ nghiệm.",
+   "variant": false
+  },
+  {
+   "code": "etwb4l",
+   "anchor": "etwb4l-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g12/coordinate-system-space",
+   "skill": "Toạ độ trong không gian",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho điểm $M(3;3;-2)$ và điểm $N$ đối xứng với $M$ qua trục $Oy$. Độ dài đoạn thẳng $MN$ bằng bao nhiêu? (làm tròn kết quả đến hàng phần mười).",
+   "options": [],
+   "answer": "7,2",
+   "solution": "Điểm $N$ đối xứng với $M(3;3;-2)$ qua trục $Oy$ là $N(-3;3;2)$. $\\vec{MN} = (-6; 0; 4)$. $MN = \\sqrt{(-6)^2 + 0^2 + 4^2} = \\sqrt{36+16} = \\sqrt{52} \\approx 7,2$.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g11/trig-formulas",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\alpha, \\beta$ là hai góc nhọn thỏa mãn $\\alpha + \\beta = \\dfrac{5\\pi}{6}$. Tính giá trị của biểu thức $P = \\cos \\alpha \\cos \\beta - \\sin \\alpha \\sin \\beta$. Kết quả làm tròn đến hàng phần mười.",
+   "options": [],
+   "answer": "-0,9",
+   "solution": "Ta có $P = \\cos(\\alpha + \\beta) = \\cos\\left(\\dfrac{5\\pi}{6}\\right) = -\\dfrac{\\sqrt{3}}{2} \\approx -0,866$. Làm tròn đến hàng phần mười là -0,9.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-16",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g11/basic-trig-equations",
+   "skill": "Giải phương trình lượng giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Phương trình $\\cos(3x) = \\cos\\left(\\dfrac{\\pi}{2}\\right)$ có tổng các nghiệm thuộc khoảng $\\left(0; \\dfrac{\\pi}{2}\\right)$ bằng $\\dfrac{a\\pi}{6}$. Giá trị của $a$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "1",
+   "solution": "$\\cos 3x = \\cos\\dfrac{\\pi}{2} \\Leftrightarrow 3x = \\pm \\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow x = \\pm \\dfrac{\\pi}{6} + k\\dfrac{2\\pi}{3}$. Trong khoảng $(0; \\pi/2)$, chỉ có $x = \\pi/6$. Tổng nghiệm là $\\pi/6 = 1\\pi/6$. Vậy $a=1$.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-18",
+   "type": "sa",
+   "title": "Câu 4",
+   "lesson": "g11/line-plane-parallel",
+   "skill": "Đường thẳng song song mặt phẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tứ diện $ABCD$ và điểm $P$ thuộc cạnh $AB$, biết $PB = 2PA$. Điểm $Q$ nằm trên $BD$ sao cho $PQ$ và $(ACD)$ song song với nhau. Khi đó $\\dfrac{BQ}{BD} = \\dfrac{a}{b}$ (với $\\dfrac{a}{b}$ tối giản). Giá trị của biểu thức $T = b - a$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "1",
+   "solution": "Vì $PQ$ nằm trong $(ABD)$ và song song với $(ACD)$ nên $PQ\\parallel AD$. Theo định lý Thales, $\\dfrac{BQ}{BD}=\\dfrac{BP}{BA}=\\dfrac23$. Do đó $T=3-2=1$.",
+   "variant": false
+  },
+  {
+   "code": "frrgdp",
+   "anchor": "frrgdp-001-17",
+   "type": "sa",
+   "title": "Câu 3",
+   "lesson": "g10/sign-of-quadratic",
+   "skill": "Giải bất phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bất phương trình $x^2+x-15 < 0$ có tập nghiệm dạng $S=(p; q)$. Tính $p+q$.",
+   "options": [],
+   "answer": "-1",
+   "solution": "Phương trình $x^2+x-15=0$ có nghiệm $x = \\frac{-1 \\pm \\sqrt{1-4(1)(-15)}}{2} = \\frac{-1 \\pm \\sqrt{61}}{2}$.\nVậy $S = \\left( \\frac{-1-\\sqrt{61}}{2}; \\frac{-1+\\sqrt{61}}{2} \\right)$.\n$p+q = \\frac{-1-\\sqrt{61}}{2} + \\frac{-1+\\sqrt{61}}{2} = \\frac{-2}{2} = -1$.",
+   "variant": false
+  },
+  {
+   "code": "g7kxs7",
+   "anchor": "g7kxs7-001-15",
+   "type": "sa",
+   "title": "Câu 1 (Phần III)",
+   "lesson": "g11/trig-formulas",
+   "skill": "Công thức lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\alpha, \\beta$ là hai góc nhọn thỏa mãn $\\alpha - \\beta = -\\dfrac{\\pi}{6}$. Tính giá trị của biểu thức $P = \\cos \\alpha \\cos \\beta + \\sin \\alpha \\sin \\beta$. Kết quả làm tròn đến hàng phần trăm.",
+   "options": [],
+   "answer": "0,87",
+   "solution": "$P = \\cos(\\alpha - \\beta) = \\cos(-\\pi/6) = \\cos(\\pi/6) = \\sqrt{3}/2 \\approx 0,866 \\approx 0,87$.",
+   "variant": false
+  },
+  {
+   "code": "g7kxs7",
+   "anchor": "g7kxs7-001-18",
+   "type": "sa",
+   "title": "Câu 4 (Phần III)",
+   "lesson": "g11/line-plane-parallel",
+   "skill": "Đường thẳng song song mặt phẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho tứ diện $ABCD$ và điểm $P$ thuộc cạnh $AB$, biết $PA = 2PB$. Điểm $Q$ nằm trên $AD$ sao cho $PQ$ và $(BCD)$ song song với nhau. Khi đó $\\dfrac{AQ}{AD} = \\dfrac{a}{b}$ (với $\\dfrac{a}{b}$ tối giản). Giá trị của biểu thức $T = a+b$ bằng bao nhiêu?",
+   "options": [],
+   "answer": "5",
+   "solution": "$PQ // (BCD) \\Rightarrow PQ // BD \\Rightarrow AQ/AD = AP/AB = 2/3$. $a=2, b=3, T=5$.",
    "variant": false
   }
  ]
