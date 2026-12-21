@@ -1,0 +1,46 @@
+name: Chụp ảnh thử dẫn link và nhúng công cụ
+
+# Builds the site from a branch whose name starts with thu-nhung/, then takes screenshots of the "Dẫn link hoặc nhúng"
+# box on a tool page and of a pretend school page that embeds three tools. Never deploys.
+# The screenshots are kept on the branch anh-thu-nhung (replaced on each run).
+on:
+  workflow_dispatch:
+  push:
+    branches: ['thu-nhung/**']
+
+permissions:
+  contents: write   # only to keep the screenshots on the branch anh-thu-nhung
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install
+        run: |
+          npm ci
+          pip install --quiet playwright
+      - name: Check
+        run: node tools/check.js --all
+      - name: Build the site
+        run: OUT_DIR=/tmp/lm-dist npm run build
+      - name: Screenshots
+        run: |
+          nohup python3 -m http.server 8125 --directory /tmp/lm-dist > /tmp/http.log 2>&1 &
+          sleep 2
+          CHROME=$(command -v google-chrome) python3 tools/test/embed-shots.py http://localhost:8125 /tmp/anh
+      - name: Keep the screenshots on the branch anh-thu-nhung
+        if: always()
+        run: |
+          [ -d /tmp/anh ] || exit 0
+          cd /tmp/anh
+          git init -q -b anh-thu-nhung && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -q -m "Ảnh thử nhúng (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" anh-thu-nhung
