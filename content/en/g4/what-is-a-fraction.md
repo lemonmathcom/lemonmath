@@ -10,22 +10,22 @@ minutes: 15
 - Show fractions with shapes and on a number line.
 :::
 
-Think about sharing a pizza. This one is cut into $4$ equal slices. Lan eats $1$ slice and Nam eats $3$ slices. What part of the pizza does each child eat? Can we write that part as a number?
+Imagine a pizza cut into $4$ equal slices. Lan eats $1$ slice and Nam eats $3$. What part of the whole pizza does each child eat? How could you write each share as a number?
 
-Whole numbers cannot write "one quarter" or "three quarters". They count whole pizzas well, but a part of a pizza has no number yet. This lesson gives you a new kind of number for writing parts of a whole, so we can say exactly how much each child ate.
+Whole numbers are useful for counting whole pizzas. But how do you write “one quarter” or “three quarters” of a pizza? You can use fractions to describe each child’s share and show those fractions on a number line.
 
 ## Let's explore
 
-We go step by step, with Lan and Nam's pizza.
+Let’s look at how Lan and Nam share the pizza.
 
 - The pizza is cut into $4$ **equal** slices. The number $4$ tells us how many equal parts the pizza has.
 - Lan eats $1$ slice. We write the part Lan eats as $\dfrac{1}{4}$, read "one quarter".
 - Nam eats $3$ slices. We write $\dfrac{3}{4}$, read "three quarters".
 - Together they eat all $4$ slices, which is the whole pizza. We write $\dfrac{4}{4}=1$.
 
-All four lines are about the same pizza. Only the number of slices we take changes.
+Both children eat slices of the same pizza. How do their shares differ?
 
-We can also put fractions on a number line. The stretch from $0$ to $1$ is cut into $4$ equal parts, and each part is $\dfrac{1}{4}$. This stretch is our whole, just as the pizza was.
+On a number line, imagine the stretch from $0$ to $1$ represents the whole pizza. Divide it into $4$ equal parts. Each part has length $\dfrac{1}{4}$.
 
 :::graph A number line: the stretch from 0 to 1 cut into 4 equal parts
 alt: A number line from 0 to 1 cut into 4 equal parts, with the points 0, 1/4, 2/4, 3/4 and 1 marked
@@ -112,11 +112,11 @@ Many pupils turn the numerator and denominator upside down. Ask yourself: which 
 
 ## Summary
 
-- The fraction $\dfrac{a}{b}$: a whole cut into $b$ equal parts, with $a$ parts taken.
-- The numerator $a$ is on top and the denominator $b$ underneath; the denominator is not $0$.
+- The fraction $\dfrac{a}{b}$ represents a share of a whole divided into $b$ equal parts, with $a$ parts taken.
+- The numerator $a$ goes above the line. The denominator $b$ goes below it and cannot be $0$.
 - The parts must be equal.
 - Example: $\dfrac{3}{4}$ is read "three quarters".
-- A fraction can be shown with a shape or as a point on a number line.
+- You can show a fraction in a picture or mark it as a point on a number line.
 
 Back to the pizza: Lan eats one quarter, Nam eats three quarters, and together they eat the whole pizza. Remember that the denominator counts the parts of the whole and the numerator counts the parts taken. Try the practice questions to get used to reading and writing fractions.
 
@@ -133,8 +133,8 @@ A rectangle is cut into $5$ equal parts and $2$ parts are coloured in. Write the
 **What you need:** the denominator is the number of equal parts and the numerator is the number of coloured parts.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Write the numerator and the denominator.
+1. How many of the equal parts are coloured in?
+2. Which number goes above the line? Which goes below?
 
 ::solution
 The rectangle is cut into $5$ equal parts, so the denominator is $5$ (the whole shape has $5$ parts).
@@ -150,11 +150,11 @@ So the fraction for the coloured part is $\dfrac{2}{5}$.
 Write these fractions: a) four sevenths; b) two fifths; c) eleven twelfths.
 
 ::hint
-**What you need:** when you read "a over b", write $\dfrac{a}{b}$.
+**What you need:** in $\dfrac{a}{b}$, the numerator counts the parts taken. The denominator tells you how many equal parts make a whole.
 
 **Steps:**
 1. The first number you say is the numerator.
-2. The number in the name of the part is the denominator.
+2. Which word tells you the size of each part?
 
 ::solution
 In a fraction, the numerator is on top and the denominator is at the bottom; we say the numerator first, then the denominator.
@@ -178,7 +178,7 @@ Remember the last lesson (how many times an event happens): a coin is tossed $10
 
 **Steps:**
 1. How many tosses were there?
-2. How many heads were there?
+2. How many of those tosses came up heads?
 
 ::solution
 The coin is tossed $10$ times in all, so the denominator is $10$.
@@ -198,7 +198,7 @@ Read the fractions $\dfrac{7}{10}$ and $\dfrac{3}{8}$, then name the numerator a
 
 **Steps:**
 1. Say the numerator, then the name of the part.
-2. Point to each number.
+2. Point to each number as you read it.
 
 ::solution
 In a fraction, the number above the line is the numerator and the number below the line is the denominator.
@@ -220,7 +220,7 @@ A cake is cut into $4$ pieces of different sizes and Lan eats $1$ piece. Can we 
 
 **Steps:**
 1. Are the parts equal?
-2. Compare with the meaning of a fraction.
+2. What does the definition say about the size of each part?
 
 ::solution
 To say that a piece of the cake is $\dfrac{1}{4}$, the cake must be cut into $4$ equal parts.
@@ -239,7 +239,7 @@ Nam wrote: "The cake is cut into $4$ parts and $3$ are eaten, so the fraction is
 **What you need:** the denominator is the number of equal parts in the whole.
 
 **Steps:**
-1. How many parts does the whole cake have?
+1. Which number tells you how many equal parts make up the whole cake?
 2. How many parts were eaten?
 
 ::solution
@@ -262,7 +262,7 @@ c) Write the fraction for the part left.
 **What you need:** the denominator is $12$; the numerator is the number of squares.
 
 **Steps:**
-1. Write a) and b).
+1. Write a fraction for each child’s share.
 2. Find how many squares are left, then write the fraction.
 
 ::solution
@@ -292,7 +292,7 @@ A paper strip is cut into $8$ equal parts. You colour $3$ parts blue and $2$ par
 **What you need:** the denominator is always $8$; find the white parts by subtracting.
 
 **Steps:**
-1. Write the fractions for blue and red.
+1. Write one fraction for blue and another for red.
 2. Find the white parts: $8-3-2$.
 3. Find the coloured parts: $3+2$.
 

@@ -10,22 +10,22 @@ minutes: 15
 - Find a missing number in two equal fractions.
 :::
 
-Lan eats $\dfrac{1}{2}$ of a cake. Nam eats $\dfrac{2}{4}$ of the same kind of cake. Who eats more? Have a guess.
+Lan eats $\dfrac{1}{2}$ of a cake. Nam eats $\dfrac{2}{4}$ of another cake of the same size. Who do you think eats more?
 
-At first glance the two fractions look quite different: the numerators differ and so do the denominators. Yet the two children may have eaten exactly the same amount. Once you can tell when two fractions are equal, you can spot at once which fractions are really the same.
+The fractions have different numerators and different denominators. Could they still describe the same amount of cake? Try cutting Lan’s share into smaller pieces to find out.
 
 ## Let's explore
 
-We cut the cake step by step and watch whether Lan's share changes.
+As you cut the cake, watch what happens to Lan’s share.
 
 - The cake is cut in half: Lan eats $1$ part out of $2$, which is $\dfrac{1}{2}$.
 - Cut each half into $2$ equal smaller pieces. The cake has $4$ pieces, and Lan's part is $2$ small pieces, which is $\dfrac{2}{4}$.
 - Cut each small piece into $2$ again: the cake has $8$ pieces and Lan's part is $4$ pieces, which is $\dfrac{4}{8}$.
-Notice that with every cut, the number of pieces in the whole cake and in Lan's part both grow.
+Each time you cut every piece in half, the number of pieces in the whole cake and in Lan’s share both double.
 
-The cake is the same cake and Lan's share is the same share; only the cutting is different. So $\dfrac{1}{2}=\dfrac{2}{4}=\dfrac{4}{8}$. The two children ate the same amount.
+The pieces get smaller, but Lan still has the same amount of cake. So $\dfrac{1}{2}=\dfrac{2}{4}=\dfrac{4}{8}$. Lan and Nam eat equal amounts.
 
-Look closely at the numbers: the numerator and the denominator are both multiplied by $2$, since $1\times2=2$ and $2\times2=4$.
+Look at the first change. Both the numerator and the denominator are multiplied by $2$, since $1\times2=2$ and $2\times2=4$.
 
 :::graph On the number line: 1/2, 2/4 and 4/8 are the same point
 alt: A number line from 0 to 1 with the middle point labelled one half, two quarters and four eighths
@@ -113,10 +113,10 @@ So $\dfrac{3}{6}=\dfrac{1}{2}$, and the two children eat the same amount.
 ## Summary
 
 - Multiplying both the numerator and the denominator by the same non-zero number gives an equal fraction.
-- Dividing both by the same non-zero number (exactly) also does.
+- You can also divide both by the same non-zero number if it divides each of them exactly.
 - Example: $\dfrac{1}{2}=\dfrac{2}{4}=\dfrac{4}{8}$.
-- To find a missing number, find the multiplier or divisor from the two denominators.
-- Equal fractions show the same point on a number line.
+- To find a missing number, compare the two known denominators or numerators to work out the multiplier or divisor.
+- Equivalent fractions share a point on the number line.
 Back to the cake: one half and two quarters are two names for the same share, so Lan and Nam ate the same amount. Always do the same thing to the numerator and the denominator, and practise a few questions to make it stick.
 
 ## Practice
@@ -131,7 +131,7 @@ Find the missing number: $\dfrac{1}{3}=\dfrac{?}{6}$.
 
 **Steps:**
 1. $3$ times what makes $6$?
-2. Multiply the numerator by that number.
+2. What must you multiply the numerator by to keep the fraction equivalent?
 
 ::solution
 When we multiply both the numerator and the denominator of a fraction by the same whole number other than $0$, we get a fraction equal to the original one.
@@ -152,7 +152,7 @@ Find the missing number: $\dfrac{4}{5}=\dfrac{12}{?}$.
 
 **Steps:**
 1. Find the multiplier: $12\div4$.
-2. Multiply the denominator by it.
+2. What should you multiply the denominator by?
 
 ::solution
 When we multiply both the numerator and the denominator of a fraction by the same whole number other than $0$, we get a fraction equal to the original one.
@@ -195,7 +195,7 @@ Find the missing number: $\dfrac{8}{12}=\dfrac{?}{3}$.
 
 **Steps:**
 1. $12$ divided by what gives $3$?
-2. Divide the numerator by that number.
+2. Which number should you divide the numerator by?
 
 ::solution
 When we divide both the numerator and the denominator of a fraction by the same whole number other than $0$ (a common factor of both), we get a fraction equal to the original one.
@@ -216,7 +216,7 @@ Can we write $\dfrac{1}{2}=\dfrac{2}{3}$ by adding $1$ to both the numerator and
 
 **Steps:**
 1. Add $1$ to the numerator and denominator of $\dfrac{1}{2}$.
-2. Compare with multiplying or dividing.
+2. Does this follow the rule you have just learnt?
 
 ::solution
 Adding $1$ to both the numerator and the denominator of $\dfrac{1}{2}$ gives $\dfrac{1+1}{2+1}=\dfrac{2}{3}$.
@@ -240,7 +240,7 @@ Mai wrote: "$\dfrac{2}{5}=\dfrac{6}{10}$ because I multiplied the numerator by $
 **What you need:** multiply the numerator and denominator by the same number.
 
 **Steps:**
-1. Did Mai multiply both numbers by the same number?
+1. Did Mai use the same multiplier for the numerator and denominator?
 2. Multiply both numbers by $3$.
 
 ::solution
@@ -261,8 +261,8 @@ Nam eats $\dfrac{2}{4}$ of a cake, Ha eats $\dfrac{4}{8}$ and Lan eats $\dfrac{3
 **What you need:** divide both the numerator and the denominator by the same number.
 
 **Steps:**
-1. Divide $\dfrac{2}{4}$ by $2$, $\dfrac{4}{8}$ by $4$ and $\dfrac{3}{6}$ by $3$.
-2. Compare the results.
+1. Divide both the numerator and the denominator of $\dfrac{2}{4}$ by $2$, of $\dfrac{4}{8}$ by $4$ and of $\dfrac{3}{6}$ by $3$.
+2. Are the resulting fractions equal?
 
 ::solution
 Dividing both the numerator and the denominator by the same whole number other than $0$ gives a fraction equal to the original one.
