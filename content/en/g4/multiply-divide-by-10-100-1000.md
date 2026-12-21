@@ -13,21 +13,21 @@ minutes: 15
 
 A store room has $7$ tonnes of rice. The rice is packed into sacks, each sack holding $100$ kg. Remember that $1$ tonne is $1\,000$ kg.
 
-How many kilograms of rice are in the store room? How many sacks can be filled? Both questions only need multiplying or dividing by $10$, $100$ or $1\,000$, and you can answer them in your head.
+Can you work out the mass of rice in kilograms and then the number of full sacks? Place value helps you multiply and divide by $10$, $100$ or $1\,000$ in your head.
 
 ## Let's explore
 
-Multiply $35$ by $10$, $100$ and $1\,000$ in turn:
+Watch the digits of $35$ as you multiply by $10$, $100$ and $1\,000$.
 
 - $35\times10$: $35$ tens is $350$.
 - $35\times100$: $35$ hundreds is $3\,500$.
 - $35\times1\,000$: $35$ thousands is $35\,000$.
 
-Notice: multiplying by $10$ adds $1$ zero on the right, multiplying by $100$ adds $2$ zeros, and multiplying by $1\,000$ adds $3$ zeros.
+What pattern do you see? Multiplying by $10$ puts $1$ zero on the right. Multiplying by $100$ puts $2$ zeros there, and multiplying by $1\,000$ puts $3$ zeros there.
 
 ![A place-value chart shows that multiplying 35 by 10, 100 and 1,000 gives 350, 3,500 and 35,000 respectively.](/assets/img/lesson-figures/whole-number-powers-ten.svg)
 
-Now go backwards. Since $35\times100=3\,500$, we have $3\,500\div100=35$. In the same way $350\div10=35$ and $35\,000\div1\,000=35$. Division here removes zeros.
+Try reversing the steps. Since $35\times100=3\,500$, we know $3\,500\div100=35$. Similarly, $350\div10=35$ and $35\,000\div1\,000=35$. How many zeros did you remove from the end each time?
 
 :::theorem Multiplying and dividing by 10, 100, 1,000, ...
 - To **multiply** a number by $10$, $100$, $1\,000$, ... we write one, two, three, ... zeros on the right of the number.
@@ -142,13 +142,13 @@ The number of sacks filled is $7\,000\div100=70$ (sacks).
 ## Summary
 
 - To multiply by $10$, $100$, $1\,000$: write $1$, $2$, $3$ zeros on the right of the number.
-- To divide a multiple of ten, a hundred or a thousand by $10$, $100$, $1\,000$: remove $1$, $2$, $3$ zeros from the right of the dividend.
+- If a positive whole number is divisible by $10$, $100$ or $1\,000$, remove $1$, $2$ or $3$ zeros from the right, respectively, to find the quotient.
 - Changing units: $1$ tonne $=1\,000$ kg, $1$ tạ $=100$ kg, $1$ km $=1\,000$ m, $1$ m $=100$ cm.
 - To multiply by a multiple of ten such as $30$: multiply by $3$, then by $10$. To work out $7\,200\div400$: remove two zeros from both numbers and divide $72\div4$.
 
 ## Practice
 
-**A question to start with.** Where does each digit move when you multiply by ten?
+**A question to start with.** Where does the ones digit move when you multiply by ten?
 
 :::exercise
 Work out in your head: $36\times10$; $36\times100$; $36\times1\,000$.
@@ -157,7 +157,7 @@ Work out in your head: $36\times10$; $36\times100$; $36\times1\,000$.
 **What you need:** multiplying by $10$, $100$, $1\,000$ adds $1$, $2$, $3$ zeros.
 
 **Steps:**
-1. Write the number $36$.
+1. Start each calculation with $36$.
 2. Add $1$, $2$, $3$ zeros on the right in turn.
 
 ::solution
@@ -181,7 +181,7 @@ Work out in your head: $5\,000\div10$; $5\,000\div100$; $5\,000\div1\,000$.
 **What you need:** dividing by $10$, $100$, $1\,000$ removes $1$, $2$, $3$ zeros.
 
 **Steps:**
-1. How many zeros are at the end of $5\,000$?
+1. Count the zeros at the end of $5\,000$.
 2. Remove $1$, $2$, $3$ zeros in turn.
 
 ::solution
@@ -207,7 +207,7 @@ b) $9\,000\div\square=90$
 **What you need:** multiplying adds zeros; dividing removes zeros.
 
 **Steps:**
-1. Part a: how many more zeros does $2\,400$ have than $24$?
+1. Compare $2\,400$ with $24$. How many extra zeros are there on the right?
 2. Part b: how many zeros must be removed from $9\,000$ to get $90$?
 
 ::solution
@@ -229,7 +229,7 @@ b) $6\,000$ kg $=\ ?$ tonnes
 **What you need:** $1$ tạ $=100$ kg; $1$ tonne $=1\,000$ kg.
 
 **Steps:**
-1. Part a: multiply $8$ by $100$.
+1. To convert $8$ tạ to kilograms, multiply by $100$.
 2. Part b: divide $6\,000$ by $1\,000$.
 
 ::solution
@@ -249,7 +249,7 @@ A piece of cloth $25$ m long is cut into pieces, each $10$ cm long. How many pie
 **What you need:** $1$ m $=100$ cm.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Are both lengths in the same unit?
 2. Change $25$ m to centimetres, then divide by $10$.
 
 ::solution
@@ -273,7 +273,7 @@ A school buys $100$ boxes of chalk, each box holding $48$ sticks. The chalk is s
 **What you need:** multiply by $100$, then divide by $10$.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many sticks are in each box?
 2. Work out the total number of sticks, then share it equally among $10$ classes.
 
 ::solution
@@ -297,7 +297,7 @@ Work out in your head: $62\times40$ and $8\,400\div200$.
 **What you need:** $40=4\times10$; to divide by $200$, remove two zeros from both numbers.
 
 **Steps:**
-1. $62\times40=(62\times4)\times10$.
+1. Split the second factor to get $62\times40=(62\times4)\times10$.
 2. $8\,400\div200=84\div2$.
 
 ::solution
@@ -321,7 +321,7 @@ Remember the lesson on properties of multiplication. Calculate in the easy way: 
 **What you need:** $5\times20=100$; the commutative and associative properties.
 
 **Steps:**
-1. Group two factors to make a round hundred.
+1. Which pair of factors makes a hundred?
 2. Multiply the result by $37$.
 
 ::solution
@@ -342,7 +342,7 @@ One lap of a running track at a stadium is $400$ m. An athlete runs $10$ laps. H
 **What you need:** $1$ km $=1\,000$ m.
 
 **Steps:**
-1. Work out the metres: $400\times10$.
+1. Find the distance in metres for all the laps using $400\times10$.
 2. Change to kilometres: divide by $1\,000$.
 
 ::solution
@@ -366,8 +366,8 @@ A number is multiplied by $100$ and then divided by $10$, giving $3\,500$. Find 
 **What you need:** work backwards: dividing by $10$ is the reverse of multiplying by $10$.
 
 **Steps:**
-1. What was the result before dividing by $10$?
-2. The number multiplied by $100$ gives that result; find the number.
+1. Which operation undoes division by $10$?
+2. To undo multiplication by $100$, what should you divide by?
 
 ::solution
 Let the required number be $a$. By the problem, $a$ multiplied by $100$ and then divided by $10$ gives $3\,500$.

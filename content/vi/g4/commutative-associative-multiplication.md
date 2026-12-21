@@ -11,17 +11,17 @@ minutes: 25
 - Giải bài toán có lời văn bằng cách chọn cách tính thuận tiện.
 :::
 
-Cửa hàng văn phòng phẩm đóng bút vào hộp với mỗi hộp $25$ chiếc, mỗi thùng $4$ hộp, và kho hàng có tổng cộng $7$ thùng như thế.
+Một cửa hàng xếp $25$ chiếc bút vào mỗi hộp, rồi xếp $4$ hộp vào mỗi thùng. Trong kho có $7$ thùng như thế.
 
-Kho có tất cả bao nhiêu chiếc bút? Phép tính $25\times4\times7$ có ba thừa số. Em làm thế nào để tính trong đầu mà không cần đặt tính? Bài này cho em ba "bí quyết" của phép nhân để tính nhanh và không nhầm.
+Em tính nhẩm xem trong kho có tất cả bao nhiêu chiếc bút nhé. Nhìn vào phép tính $25\times4\times7$, em muốn nhân hai thừa số nào trước? Vì sao cách đó giúp em tính nhanh?
 
 ## Tính chất giao hoán và tính chất kết hợp của phép nhân
 
 ### Cùng khám phá
 
-Em xếp các ô vuông thành $3$ hàng, mỗi hàng $4$ ô. Số ô là $3\times4=12$. Xoay hình đi: bây giờ có $4$ hàng, mỗi hàng $3$ ô, và số ô là $4\times3=12$. Số ô không đổi, nên $3\times4=4\times3$.
+Em xếp $3$ hàng ô vuông, mỗi hàng $4$ ô, được $3\times4=12$ ô. Xoay hình một phần tư vòng. Bây giờ có $4$ hàng, mỗi hàng $3$ ô, nên $4\times3=12$. Em không thêm hay bớt ô nào, vậy $3\times4=4\times3$.
 
-Với ba thừa số, em thử $2\times3\times4$ theo hai cách:
+Em thử đổi vị trí dấu ngoặc khi tính $2\times3\times4$ nhé.
 
 - $(2\times3)\times4=6\times4=24$.
 - $2\times(3\times4)=2\times12=24$.
@@ -170,13 +170,13 @@ Số tiền phải trả là $5\times200\,000=1\,000\,000$ (đồng).
 ## Tóm tắt
 
 - Giao hoán: $a\times b=b\times a$. Kết hợp: $(a\times b)\times c=a\times(b\times c)$.
-- Dùng hai tính chất này để ghép các thừa số cho tích tròn: $2\times5=10$, $4\times25=100$, $8\times125=1\,000$.
+- Đổi chỗ rồi nhóm các thừa số thành những cặp dễ tính như $2\times5=10$, $4\times25=100$, $8\times125=1\,000$.
 - Phân phối: $a\times(b+c)=a\times b+a\times c$; dùng được cả hai chiều.
 - Tính chất phân phối không dùng cho phép nhân trong ngoặc; giao hoán không dùng cho phép chia.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đổi chỗ hai thừa số thì tích có thay đổi không?
+**Gợi ý cho bài đầu.** Em đổi chỗ hai thừa số rồi so sánh tích mới với tích ban đầu nhé.
 
 :::exercise
 Số?
@@ -188,7 +188,7 @@ b) $(3\times5)\times2=3\times(\square\times2)$
 
 **Gợi ý các bước:**
 1. Câu a: đổi chỗ hai thừa số.
-2. Câu b: số nào đứng giữa ở vế phải?
+2. Ở câu b, thừa số nào đứng giữa ở vế trái?
 
 ::solution
 a) Theo tính chất giao hoán của phép nhân, khi đổi chỗ hai thừa số thì tích không thay đổi: $a\times b=b\times a$. Do đó $8\times9=9\times8$, số cần điền vào ô vuông là $8$.
@@ -208,7 +208,7 @@ Tính bằng cách thuận tiện: $2\times59\times5$.
 
 **Gợi ý các bước:**
 1. Tìm hai thừa số có tích tròn chục.
-2. Đổi chỗ, nhóm hai thừa số đó lại.
+2. Đưa hai thừa số ấy về cạnh nhau rồi nhân trước.
 
 ::solution
 Ta thấy $2\times5=10$, nên ta nhóm hai thừa số này lại với nhau để nhân với $10$ cho dễ.
@@ -228,7 +228,7 @@ Tính bằng cách thuận tiện: $125\times9\times8$.
 **Kiến thức:** $125\times8=1\,000$.
 
 **Gợi ý các bước:**
-1. Nhóm $125$ với $8$.
+1. Thử nhân $125$ với $8$ trước.
 2. Nhân kết quả với $9$.
 
 ::solution
@@ -250,7 +250,7 @@ Tính giá trị của $7\times(5+3)$ bằng hai cách.
 
 **Gợi ý các bước:**
 1. Cách 1: tính tổng trong ngoặc trước.
-2. Cách 2: nhân $7$ với từng số hạng rồi cộng.
+2. Cách 2 là nhân $7$ với từng số hạng rồi cộng hai tích.
 
 ::solution
 Cách 1: Tính trong ngoặc trước, rồi nhân.
@@ -273,7 +273,7 @@ Tính bằng cách thuận tiện: $48\times7+48\times3$.
 **Kiến thức:** đặt thừa số chung ra ngoài: $a\times b+a\times c=a\times(b+c)$.
 
 **Gợi ý các bước:**
-1. Thừa số chung của hai tích là số nào?
+1. Thừa số nào xuất hiện trong cả hai tích?
 2. Cộng hai thừa số còn lại, rồi nhân.
 
 ::solution
@@ -292,7 +292,7 @@ Một thùng có $5$ hộp bánh, mỗi hộp có $20$ cái bánh. Kho có $6$ t
 **Kiến thức:** nhân ba số và chọn cách nhóm cho tích tròn.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Một thùng có bao nhiêu cái bánh?
 2. Phép tính là $20\times5\times6$; nhóm hai số nào lại?
 
 ::solution
@@ -319,7 +319,7 @@ Lan mua $6$ quyển vở, mỗi quyển giá $9\,000$ đồng, và $6$ chiếc b
 
 **Gợi ý các bước:**
 1. Đề cho biết gì? Hỏi gì?
-2. Nhóm theo cách thuận tiện: giá một "quyển vở và một chiếc bút" là bao nhiêu?
+2. Em ghép mỗi quyển vở với một chiếc bút. Mỗi cặp như vậy giá bao nhiêu?
 
 ::solution
 Bài giải
@@ -343,7 +343,7 @@ Em hãy nhớ lại bài nhân với số có một chữ số. Tách $2\,315=2\
 **Kiến thức:** $(a+b+c)\times d=a\times d+b\times d+c\times d$.
 
 **Gợi ý các bước:**
-1. Nhân từng số hạng với $4$.
+1. Nhân từng phần vừa tách với $4$.
 2. Cộng ba tích lại.
 
 ::solution
@@ -362,7 +362,7 @@ Một mảnh vườn hình chữ nhật có chiều rộng $7$ m. Phần trồng
 **Kiến thức:** diện tích hình chữ nhật $=$ chiều dài $\times$ chiều rộng; $a\times(b+c)=a\times b+a\times c$.
 
 **Gợi ý các bước:**
-1. Tính diện tích từng phần.
+1. Chiều rộng chung của hai phần vườn là bao nhiêu?
 2. Cộng lại, hoặc tính chiều dài cả vườn rồi nhân với chiều rộng.
 
 ::solution
@@ -387,7 +387,7 @@ Tính bằng cách thuận tiện: $25\times36$.
 **Kiến thức:** $4\times25=100$ và $36=4\times9$.
 
 **Gợi ý các bước:**
-1. Viết $36$ thành tích của hai số, trong đó có một số là $4$.
+1. Em tách $36$ thành hai thừa số thế nào để có một thừa số là $4$?
 2. Dùng tính chất kết hợp để ghép $25$ với $4$.
 
 ::solution
