@@ -2518,7 +2518,7 @@ function toolShare(lang, t, d) {
     : { h: 'Link to or embed this tool', p: 'You are welcome to link to this tool or put it on your school website, blog or class page. It stays free, with no sign-in.',
         link: 'Link', embed: 'Embed code (paste into your page)', copy: 'Copy', note: 'The embed code shows just the tool in a frame, with one credit line linking back to this page.' };
   const linkHtml = '<a href="' + url + '">' + name + ' · Lemonmath</a>';
-  const frame = '<iframe src="' + url + '?embed=1" title="' + name + ' · Lemonmath" width="100%" height="640" style="border:0;max-width:960px" loading="lazy"></iframe>\n' +
+  const frame = '<iframe src="' + url + '?embed=1" title="' + name + ' · Lemonmath" width="100%" height="760" style="border:0;max-width:960px" loading="lazy"></iframe>\n' +
     '<p><a href="' + url + '">' + name + ' · Lemonmath</a></p>';
   const row = (id, label, val, rows) => '<label class="tl-share-l" for="' + id + '">' + esc(label) + '</label><div class="tl-share-row"><textarea id="' + id + '" class="tl-share-code" rows="' + rows + '" readonly spellcheck="false">' + esc(val) + '</textarea>' +
     '<button type="button" class="btn btn-outline btn-sm tl-share-copy" data-for="' + id + '">' + esc(S.copy) + '</button></div>';
