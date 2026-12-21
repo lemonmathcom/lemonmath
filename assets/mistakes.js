@@ -30,6 +30,17 @@
     parent.appendChild(el);
     return el;
   }
+  /* Ôn thêm (21/12/2026): under each lesson of the notebook, the lesson's review links (tools/build.js onThemData) */
+  function onThem(parent, o) {
+    if (!o) return;
+    var p = add(parent, 'p'), links = [];
+    p.className = 'on-them';
+    add(p, 'b', vi ? 'Ôn thêm:' : 'Review more:');
+    if (o.pr) links.push([o.pr[0], '🎯 ' + (vi ? 'Luyện thêm ' + o.pr[1] + ' câu bài này' : 'Practise ' + o.pr[1] + ' more from this lesson')]);
+    if (o.hb) links.push([o.hb[1], '📘 ' + (vi ? 'Cẩm nang: ' : 'Handbook: ') + o.hb[0]]);
+    if (o.doc) links.push([o.doc[1], '📄 ' + o.doc[0]]);
+    links.forEach(function (l) { p.appendChild(d.createTextNode(' ')); add(p, 'a', l[1]).href = l[0]; });
+  }
   function mount(app, index) {
     var book = add(app, 'details');
     book.className = 'jr-sec mistake-book';
@@ -50,6 +61,7 @@
         if (!group) {
           group = groups[x.l] = add(body, 'section');
           add(group, 'h3', lesson.title);
+          onThem(group, lesson.on);
         }
         var item = add(group, 'div');
         add(item, 'p', x.s);

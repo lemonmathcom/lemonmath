@@ -1196,6 +1196,7 @@
     ['Slip in working', 'Redo it one step at a time, slowly, then put your answer back into the question to check it.'],
     ['Read too fast', 'Underline what the question asks and the numbers it gives, read it once more, then choose.']
   ];
+  var more = d.getElementById('on-them');
   d.querySelectorAll('[data-quiz] .qz-item').forEach(function (it) {
     var expl = it.querySelector('.qz-expl'); if (!expl) return;
     var box = d.createElement('div'); box.className = 'qz-why';
@@ -1211,6 +1212,8 @@
       row.appendChild(b);
     });
     box.appendChild(h); box.appendChild(row); box.appendChild(tip);
+    // Ôn thêm (21/12/2026): where to go back to for this lesson (template written by tools/build.js lessonPage)
+    if (more) box.appendChild(more.content.cloneNode(true));
     expl.insertBefore(box, expl.firstChild);
     var qz = it.closest('[data-quiz]'), retry = qz.querySelector('.qz-retry');
     if (retry) retry.addEventListener('click', function () {
