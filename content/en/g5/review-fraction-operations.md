@@ -11,13 +11,13 @@ minutes: 25
 - Solve multi-step word problems using calculations with fractions.
 :::
 
-Ha has a roll of string $\dfrac{3}{4}$ m long, cuts off $\dfrac{1}{3}$ m for a present, and cuts the rest into $5$ equal pieces.
+Ha has a roll of string $\dfrac{3}{4}$ m long. She cuts off $\dfrac{1}{3}$ m for a present and divides the rest into $5$ equal pieces.
 
-How long is the string left after the first cut? How long is each of the $5$ pieces? To find out, you need both subtraction and division of fractions. This lesson reviews all four operations with fractions.
+How much string is left after the first cut? How long is each of the $5$ pieces? You’ll need subtraction and then division to find out. Let’s review all four operations with fractions.
 
 ## Let's explore
 
-Let's recall how to do each operation. To add or subtract two fractions with different denominators, first write them over a common denominator:
+To find how much string is left, you need to subtract fractions with different denominators. How can you give them a common denominator?
 $$\dfrac{3}{4}-\dfrac{1}{3}=\dfrac{9}{12}-\dfrac{4}{12}=\dfrac{5}{12}.$$
 The string left is $\dfrac{5}{12}$ m long. Then share it equally among $5$ pieces, which is dividing a fraction by a natural number:
 $$\dfrac{5}{12}\div5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{5}{60}=\dfrac{1}{12}.$$
@@ -145,7 +145,7 @@ Each piece is $\dfrac{5}{12}\div5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12}$
 - Multiplying fractions: numerator times numerator, denominator times denominator.
 - Dividing fractions: multiply by the reciprocal of the divisor.
 - Order of operations: brackets, then multiplication and division, then addition and subtraction.
-- Find unknown numbers with the inverse operation; always simplify and check your answer.
+- Use the inverse operation to find the unknown number, then simplify and check your answer.
 
 ## Practice
 
@@ -158,7 +158,7 @@ Work out $\dfrac{3}{10}+\dfrac{4}{15}$.
 **What you need:** with different denominators, first write over a common denominator.
 
 **Steps:**
-1. The smaller common denominator of $10$ and $15$ is $30$.
+1. The smallest common denominator of $10$ and $15$ is $30$.
 2. Rewrite, then add the numerators.
 
 ::solution
@@ -184,7 +184,7 @@ Work out $\dfrac{7}{8}-\dfrac{1}{6}$.
 **What you need:** write over a common denominator and then subtract.
 
 **Steps:**
-1. The smaller common denominator of $8$ and $6$ is $24$.
+1. The smallest common denominator of $8$ and $6$ is $24$.
 2. Rewrite, then subtract the numerators.
 
 ::solution
@@ -330,7 +330,7 @@ A length of cloth is $\dfrac{5}{6}$ m long. Each scarf needs $\dfrac{1}{12}$ m o
 **What you need:** the number of scarves is the metres of cloth divided by the metres needed for each.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How much cloth does each scarf need?
 2. Work out $\dfrac{5}{6}\div\dfrac{1}{12}$.
 
 ::solution

@@ -11,9 +11,9 @@ minutes: 20
 - Add and subtract decimal fractions and solve word problems.
 :::
 
-Nam measures a piece of cloth $35$ cm long and writes its length in metres as $\dfrac{35}{100}$ m. Lan also measures the cloth and writes $\dfrac{7}{20}$ m.
+Nam and Lan measure the same $35$ cm piece of cloth. Nam writes $\dfrac{35}{100}$ m and Lan writes $\dfrac{7}{20}$ m.
 
-Are both of them right? Why did Nam choose the denominator $100$? This lesson teaches you a special kind of fraction, called a decimal fraction, which is very handy for working with measurements.
+The fractions look different. Could both be right? To see why Nam chose $100$ as the denominator, let’s look at decimal fractions.
 
 ## Let's explore
 
@@ -29,7 +29,7 @@ A **decimal fraction** is a fraction whose denominator is $10$, $100$, $1\,000$,
 Examples: $\dfrac{3}{10}$ (three tenths), $\dfrac{35}{100}$ (thirty-five hundredths), $\dfrac{125}{1\,000}$ (one hundred and twenty-five thousandths).
 :::
 
-What about $\dfrac{7}{20}$? The denominator $20$ is not $10$, $100$, ... but $20\times5=100$. By the basic property of fractions:
+What about Lan’s $\dfrac{7}{20}$? The denominator $20$ is missing from the list $10$, $100$, ... but $20\times5=100$. Using the basic property of fractions:
 $$\dfrac{7}{20}=\dfrac{7\times5}{20\times5}=\dfrac{35}{100}.$$
 So $\dfrac{7}{20}=\dfrac{35}{100}$, which means both Nam and Lan are right.
 
@@ -147,11 +147,11 @@ $$\dfrac{30}{100}+\dfrac{27}{100}=\dfrac{57}{100}\ \text{(m)}.$$
 - To write a fraction as a decimal fraction, multiply the numerator and denominator by the same number so that the denominator becomes $10$, $100$, $1\,000$, ...
 - Decimal fractions can be simplified: $\dfrac{75}{100}=\dfrac{3}{4}$.
 - Changing measurements: $1$ dm $=\dfrac{1}{10}$ m, $1$ cm $=\dfrac{1}{100}$ m, $1$ g $=\dfrac{1}{1\,000}$ kg.
-- Add and subtract decimal fractions by writing them over the same denominator.
+- If the denominators differ, find a common denominator before adding or subtracting decimal fractions.
 
 ## Practice
 
-**A question to start with.** Which denominators are powers of ten?
+**A question to start with.** Which denominators are ten, a hundred or a thousand?
 
 :::exercise
 Which of the fractions $\dfrac{4}{10}$, $\dfrac{9}{25}$, $\dfrac{17}{100}$, $\dfrac{3}{8}$, $\dfrac{120}{1\,000}$ are decimal fractions?
@@ -206,7 +206,7 @@ Write the fraction $\dfrac{7}{8}$ as a decimal fraction with denominator $1\,000
 **What you need:** $8\times125=1\,000$.
 
 **Steps:**
-1. Find the number that multiplies $8$ to give $1\,000$.
+1. What do you multiply $8$ by to get $1\,000$?
 2. Multiply the numerator and denominator.
 
 ::solution
@@ -255,7 +255,7 @@ Write $450$ g as a fraction of a kilogram, then simplify it to its simplest form
 **What you need:** $1$ kg $=1\,000$ g.
 
 **Steps:**
-1. Write $450$ g as some thousandths of $1$ kg.
+1. $450$ g is how many thousandths of $1$ kg?
 2. Simplify the fraction.
 
 ::solution

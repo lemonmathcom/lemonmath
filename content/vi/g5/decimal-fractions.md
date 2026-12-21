@@ -11,9 +11,9 @@ minutes: 20
 - Cộng, trừ các phân số thập phân và giải bài toán có lời văn.
 :::
 
-Nam đo một mảnh vải dài $35$ cm và viết độ dài đó theo đơn vị mét là $\dfrac{35}{100}$ m. Lan cũng đo mảnh vải đó và viết là $\dfrac{7}{20}$ m.
+Cùng đo một mảnh vải dài $35$ cm, Nam ghi độ dài là $\dfrac{35}{100}$ m, còn Lan ghi $\dfrac{7}{20}$ m.
 
-Hai bạn viết có đúng không? Vì sao Nam lại chọn mẫu số $100$? Bài này dạy em một loại phân số đặc biệt, gọi là phân số thập phân, rất tiện khi làm việc với các số đo.
+Hai phân số trông khác nhau. Liệu cả hai bạn đều đúng? Để hiểu vì sao Nam chọn mẫu số $100$, em hãy cùng tìm hiểu phân số thập phân nhé.
 
 ## Cùng khám phá
 
@@ -29,7 +29,7 @@ Những phân số $\dfrac{3}{10}$, $\dfrac{35}{100}$, $\dfrac{125}{1\,000}$ có
 Ví dụ: $\dfrac{3}{10}$ (ba phần mười), $\dfrac{35}{100}$ (ba mươi lăm phần trăm), $\dfrac{125}{1\,000}$ (một trăm hai mươi lăm phần nghìn).
 :::
 
-Còn $\dfrac{7}{20}$ thì sao? Mẫu số $20$ không phải $10$, $100$, ... nhưng $20\times5=100$. Theo tính chất cơ bản của phân số:
+Còn $\dfrac{7}{20}$ của Lan thì sao? Mẫu số $20$ không thuộc dãy $10$, $100$, ... nhưng $20\times5=100$. Ta dùng tính chất cơ bản của phân số:
 $$\dfrac{7}{20}=\dfrac{7\times5}{20\times5}=\dfrac{35}{100}.$$
 Vậy $\dfrac{7}{20}=\dfrac{35}{100}$, tức là cả Nam và Lan đều viết đúng.
 
@@ -147,11 +147,11 @@ $$\dfrac{30}{100}+\dfrac{27}{100}=\dfrac{57}{100}\ \text{(m)}.$$
 - Muốn viết một phân số thành phân số thập phân, nhân cả tử số và mẫu số với cùng một số để mẫu số thành $10$, $100$, $1\,000$, ...
 - Phân số thập phân có thể rút gọn: $\dfrac{75}{100}=\dfrac{3}{4}$.
 - Đổi số đo: $1$ dm $=\dfrac{1}{10}$ m, $1$ cm $=\dfrac{1}{100}$ m, $1$ g $=\dfrac{1}{1\,000}$ kg.
-- Cộng, trừ các phân số thập phân bằng cách quy đồng về cùng mẫu số.
+- Khi cộng, trừ các phân số thập phân khác mẫu số, em nhớ quy đồng mẫu số trước.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Những mẫu số nào là lũy thừa của mười?
+**Gợi ý cho bài đầu.** Mẫu số nào là mười, một trăm hay một nghìn?
 
 :::exercise
 Trong các phân số $\dfrac{4}{10}$, $\dfrac{9}{25}$, $\dfrac{17}{100}$, $\dfrac{3}{8}$, $\dfrac{120}{1\,000}$, phân số nào là phân số thập phân?
@@ -206,7 +206,7 @@ Viết phân số $\dfrac{7}{8}$ thành phân số thập phân có mẫu số l
 **Kiến thức:** $8\times125=1\,000$.
 
 **Gợi ý các bước:**
-1. Tìm số nhân với $8$ được $1\,000$.
+1. Nhân $8$ với số nào để được $1\,000$?
 2. Nhân cả tử số và mẫu số.
 
 ::solution
@@ -255,7 +255,7 @@ Viết $450$ g dưới dạng phân số của ki-lô-gam, rồi rút gọn đ�
 **Kiến thức:** $1$ kg $=1\,000$ g.
 
 **Gợi ý các bước:**
-1. Viết $450$ g là bao nhiêu phần nghìn của $1$ kg.
+1. $450$ g bằng bao nhiêu phần nghìn của $1$ kg?
 2. Rút gọn phân số.
 
 ::solution
