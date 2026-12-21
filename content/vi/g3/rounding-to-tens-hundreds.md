@@ -11,13 +11,13 @@ minutes: 20
 - Biết dùng làm tròn để ước lượng kết quả một phép tính.
 :::
 
-Cô thủ thư đếm được $238$ quyển sách trong kho. Khi báo cáo với nhà trường, cô nói "khoảng $240$ quyển". Cô đã làm thế nào để từ $238$ ra $240$? Nếu cô nói "khoảng $200$ quyển" thì cô đã làm tròn đến hàng nào?
+Cô thủ thư đếm được $238$ quyển sách trong kho. Khi được hỏi kho có bao nhiêu sách, cô nói “khoảng $240$ quyển”. Vì sao từ $238$ cô lại nói thành $240$? Nếu nói “khoảng $200$ quyển”, cô đã làm tròn đến hàng nào?
 
-Không phải lúc nào em cũng cần số chính xác. Nhiều khi một số gần đúng, tròn chục hay tròn trăm, là đủ và dễ nhớ hơn. Bài này dạy em cách làm tròn.
+Khi chỉ cần biết khoảng bao nhiêu, em có thể dùng một số tròn chục hoặc tròn trăm cho dễ nhớ. Làm thế nào để chọn số gần nhất?
 
 ## Cùng khám phá
 
-Em xét số $34$. Số $34$ nằm giữa hai số tròn chục là $30$ và $40$. Em xem $34$ gần số nào hơn:
+Em thử tìm số tròn chục gần $34$ nhất nhé. Trên tia số, $34$ nằm giữa $30$ và $40$. Từ $34$, đi về phía nào thì ít bước hơn?
 
 - $34$ cách $30$ là $4$ đơn vị.
 - $34$ cách $40$ là $6$ đơn vị.
@@ -132,14 +132,14 @@ $$48+63=111\ \text{(viên)}.$$
 
 ## Tóm tắt
 
-- Làm tròn đến hàng chục: nhìn chữ số hàng đơn vị; $0$ đến $4$ làm tròn xuống, $5$ đến $9$ làm tròn lên.
-- Làm tròn đến hàng trăm: nhìn chữ số hàng chục, cũng theo quy tắc $0$ đến $4$ xuống, $5$ đến $9$ lên.
-- Số làm tròn có các chữ số bên phải bằng $0$; viết $34\approx 30$.
+- Muốn làm tròn đến hàng chục, em nhìn chữ số hàng đơn vị. Từ $0$ đến $4$ thì làm tròn xuống, từ $5$ đến $9$ thì làm tròn lên.
+- Muốn làm tròn đến hàng trăm, em nhìn chữ số hàng chục. Từ $0$ đến $4$ thì làm tròn xuống, từ $5$ đến $9$ thì làm tròn lên.
+- Thay các chữ số bên phải hàng làm tròn bằng $0$. Chẳng hạn, $34\approx 30$.
 - Làm tròn giúp ước lượng kết quả, ví dụ $48+63\approx 50+60=110$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai số tròn chục nào nằm ngay hai bên số đầu tiên?
+**Gợi ý cho bài đầu.** Em thử đếm lùi rồi đếm tiến từ số đầu tiên. Hai số tròn chục gần đó là những số nào?
 
 :::exercise
 Làm tròn đến hàng chục: a) $23$; b) $68$; c) $95$.
@@ -148,7 +148,7 @@ Làm tròn đến hàng chục: a) $23$; b) $68$; c) $95$.
 **Kiến thức:** nhìn chữ số hàng đơn vị: $0$ đến $4$ xuống, $5$ đến $9$ lên.
 
 **Gợi ý các bước:**
-1. Chữ số hàng đơn vị của mỗi số là mấy?
+1. Em nhìn chữ số hàng đơn vị của từng số. Số nào nằm đúng giữa hai số tròn chục?
 
 ::solution
 Khi làm tròn đến hàng chục, ta nhìn chữ số hàng đơn vị: bé hơn $5$ thì làm tròn xuống, từ $5$ trở lên thì làm tròn lên.
@@ -171,7 +171,7 @@ Làm tròn đến hàng chục: a) $154$; b) $281$; c) $399$.
 **Kiến thức:** vẫn nhìn chữ số hàng đơn vị.
 
 **Gợi ý các bước:**
-1. Với $399$, làm tròn lên thì $39$ chục thành bao nhiêu chục?
+1. Em vẫn nhìn hàng đơn vị. Với $399$, khi làm tròn lên, $39$ chục thành mấy chục?
 
 ::solution
 Ta nhìn chữ số hàng đơn vị của mỗi số: bé hơn $5$ thì làm tròn xuống, từ $5$ trở lên thì làm tròn lên.
@@ -194,7 +194,7 @@ Làm tròn đến hàng trăm: a) $326$; b) $750$; c) $899$.
 **Kiến thức:** nhìn chữ số hàng chục: $0$ đến $4$ xuống, $5$ đến $9$ lên.
 
 **Gợi ý các bước:**
-1. Chữ số hàng chục của mỗi số là mấy?
+1. Lần này em làm tròn đến hàng trăm. Hãy tìm chữ số hàng chục của từng số.
 
 ::solution
 Khi làm tròn đến hàng trăm, ta nhìn chữ số hàng chục: bé hơn $5$ thì làm tròn xuống, từ $5$ trở lên thì làm tròn lên.
@@ -217,7 +217,7 @@ Một trường tiểu học có $637$ học sinh. Hãy làm tròn số học si
 **Kiến thức:** đến hàng chục nhìn chữ số hàng đơn vị; đến hàng trăm nhìn chữ số hàng chục.
 
 **Gợi ý các bước:**
-1. Hai chữ số cần nhìn của $637$ là mấy?
+1. Với $637$, em nhìn hàng đơn vị khi làm tròn đến hàng chục. Khi làm tròn đến hàng trăm, em nhìn hàng nào?
 
 ::solution
 Bài giải
@@ -240,7 +240,7 @@ Vậy trường có khoảng $640$ học sinh nếu làm tròn đến hàng ch�
 **Kiến thức:** làm tròn từng số đến hàng chục, rồi cộng các số tròn chục.
 
 **Gợi ý các bước:**
-1. Làm tròn $38$ và $41$ đến hàng chục.
+1. Làm tròn riêng $38$ và $41$ đến hàng chục, rồi cộng hai số vừa tìm được.
 
 ::solution
 Trước hết, ta làm tròn mỗi số đến hàng chục:
@@ -268,7 +268,7 @@ Em nhớ lại các số có bốn chữ số. Làm tròn $998$ đến hàng ch�
 **Kiến thức:** khi làm tròn lên, có thể phải đổi sang hàng cao hơn.
 
 **Gợi ý các bước:**
-1. Với hàng chục: $99$ chục thêm $1$ chục thành bao nhiêu chục?
+1. Khi làm tròn đến hàng chục, $99$ chục thêm $1$ chục được mấy chục? Em đổi ra nghìn thử xem.
 
 ::solution
 Ta làm tròn $998$ lần lượt đến hàng chục và đến hàng trăm.
@@ -291,7 +291,7 @@ Tìm tất cả các số có hai chữ số mà khi làm tròn đến hàng ch�
 **Kiến thức:** số làm tròn xuống thành $60$ thì có hàng chục là $6$; số làm tròn lên thành $60$ thì có hàng chục là $5$.
 
 **Gợi ý các bước:**
-1. Liệt kê các số làm tròn xuống thành $60$, rồi các số làm tròn lên thành $60$.
+1. Bắt đầu từ $60$, em đếm lùi rồi đếm tiến. Đến đâu thì kết quả làm tròn không còn là $60$ nữa?
 
 ::solution
 Một số có hai chữ số làm tròn đến hàng chục được $60$ thì nó nằm gần $60$ nhất. Ta xét hai trường hợp:
@@ -315,8 +315,8 @@ Số lớn nhất và số bé nhất có ba chữ số mà khi làm tròn đế
 **Kiến thức:** số làm tròn xuống thành $500$ có hàng chục từ $0$ đến $4$; số làm tròn lên thành $500$ có hàng trăm $4$ và hàng chục từ $5$ đến $9$.
 
 **Gợi ý các bước:**
-1. Tìm số bé nhất làm tròn lên thành $500$.
-2. Tìm số lớn nhất làm tròn xuống thành $500$.
+1. Tìm số nằm chính giữa số tròn trăm liền trước và $500$. Số đó làm tròn lên hay xuống?
+2. Từ $500$, em đếm tiến đến ngay trước khi kết quả làm tròn chuyển sang số tròn trăm tiếp theo.
 
 ::solution
 Làm tròn đến hàng trăm được $500$, nên ta xét các số có ba chữ số có hàng trăm là $4$ làm tròn lên, hoặc hàng trăm là $5$ làm tròn xuống.

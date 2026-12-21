@@ -11,7 +11,7 @@ minutes: 20
 - Biết đọc giờ trên mặt đồng hồ có chữ số La Mã.
 :::
 
-Trên mặt đồng hồ treo tường, các số được biểu diễn bằng những ký hiệu lạ gồm I, II, III, IV cho đến XII. Kim ngắn chỉ số IX còn kim dài chỉ số XII, đồng hồ đang báo mấy giờ?
+Em nhìn lên chiếc đồng hồ treo tường. Quanh mặt đồng hồ là các kí hiệu I, II, III, IV, cứ thế đến XII. Kim ngắn chỉ IX, kim dài chỉ XII. Em đoán xem bây giờ là mấy giờ?
 
 ![Mặt đồng hồ La Mã có kim ngắn chỉ IX và kim dài chỉ XII.](/assets/img/lesson-figures/roman-clock.svg)
 
@@ -19,7 +19,7 @@ Những kí hiệu đó là chữ số La Mã, được dùng từ rất lâu v�
 
 ## Cùng khám phá
 
-Chữ số La Mã dùng chỉ vài kí hiệu. Em cần nhớ ba kí hiệu:
+Để đọc các số trên mặt đồng hồ này, em chỉ cần nhớ ba kí hiệu:
 
 - I có giá trị $1$.
 - V có giá trị $5$.
@@ -138,13 +138,13 @@ $$10-7=3\ \text{(giờ)}.$$
 ## Tóm tắt
 
 - Ba kí hiệu cần nhớ: I $=1$, V $=5$, X $=10$.
-- Kí hiệu bé bên phải thì cộng; I bên trái V hoặc X thì trừ: IV $=4$, IX $=9$.
-- Không viết một kí hiệu quá ba lần liên tiếp.
-- Muốn so sánh, cộng, trừ số La Mã, em đổi sang số thường rồi tính.
+- Kí hiệu bé hơn đứng bên phải thì em cộng. Khi I đứng ngay trước V hoặc X, em trừ đi một đơn vị. Ví dụ, IV $=4$, IX $=9$.
+- Em có thể viết I liền nhau đến ba lần. Khi viết các số trong bài này, em chỉ dùng V một lần trong mỗi số.
+- Để so sánh hoặc tính toán, em đổi số La Mã sang số thường trước.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong số La Mã đầu tiên, có mấy nét đứng sau chữ V?
+**Gợi ý cho bài đầu.** Em tìm chữ V trong số đầu tiên rồi đếm xem bên phải có mấy nét I.
 
 :::exercise
 Đọc các số La Mã: a) VIII; b) XIII; c) XVII.
@@ -153,7 +153,7 @@ $$10-7=3\ \text{(giờ)}.$$
 **Kiến thức:** bé bên phải thì cộng.
 
 **Gợi ý các bước:**
-1. Tách mỗi số thành X, V, I rồi cộng giá trị.
+1. Tìm X hoặc V trong mỗi số. Các nét I đứng sau làm giá trị tăng thêm bao nhiêu?
 
 ::solution
 Ta nhớ các chữ số La Mã: I là $1$, V là $5$, X là $10$. Số La Mã có chữ số bé đứng sau chữ số lớn thì ta cộng các giá trị lại.
@@ -176,7 +176,7 @@ Viết bằng số La Mã: a) $6$; b) $14$; c) $20$.
 **Kiến thức:** tách số thành $10$, $5$ và $1$.
 
 **Gợi ý các bước:**
-1. $14$ gồm $10$ và mấy?
+1. Em tách $14$ thành $10$ và mấy? Phần còn lại viết bằng kí hiệu nào?
 
 ::solution
 Ta tách mỗi số thành tổng của các số có chữ số La Mã quen thuộc ($1$, $5$, $10$), rồi viết từng phần.
@@ -199,7 +199,7 @@ Viết bằng số La Mã: a) $4$; b) $9$; c) $19$.
 **Kiến thức:** $4=5-1$ và $9=10-1$.
 
 **Gợi ý các bước:**
-1. Nhớ không viết một kí hiệu quá ba lần liên tiếp.
+1. Thay vì viết liền bốn nét I, em thử đặt I trước V. Khi đặt I trước X thì sao?
 
 ::solution
 Với các số $4$ và $9$, ta viết chữ số bé đứng trước chữ số lớn để chỉ phép trừ.
@@ -222,7 +222,7 @@ Vậy $4$ viết là IV, $9$ viết là IX, $19$ viết là XIX.
 **Kiến thức:** đổi sang số thường rồi so sánh.
 
 **Gợi ý các bước:**
-1. Đổi từng số La Mã sang số thường.
+1. Em đổi hai số ở mỗi bên dấu chấm sang số thường rồi chọn dấu so sánh.
 
 ::solution
 Để so sánh các số La Mã, ta đổi mỗi số về số quen thuộc rồi so sánh.
@@ -245,7 +245,7 @@ Trên mặt đồng hồ, kim dài chỉ vào XII. Hỏi đồng hồ chỉ mấ
 **Kiến thức:** kim dài chỉ vào XII thì đúng giờ, kim ngắn chỉ vào số của giờ đó.
 
 **Gợi ý các bước:**
-1. Đổi V và XI sang số thường.
+1. Kim dài chỉ XII nên đây là giờ đúng. Kim ngắn chỉ V hoặc XI thì em đọc thế nào?
 
 ::solution
 Kim dài chỉ vào XII, nên đồng hồ chỉ giờ đúng. Số giờ là số mà kim ngắn chỉ vào.
@@ -266,7 +266,7 @@ Tính, viết kết quả bằng số La Mã: a) VI $+$ IX; b) XVIII $-$ XII.
 **Kiến thức:** đổi sang số thường, tính, rồi đổi kết quả sang số La Mã.
 
 **Gợi ý các bước:**
-1. Đổi mỗi số La Mã sang số thường.
+1. Đổi các số La Mã sang số thường, tính rồi viết lại kết quả bằng số La Mã.
 
 ::solution
 Ta đổi các số La Mã về số quen thuộc, tính, rồi viết kết quả bằng số La Mã.
@@ -291,7 +291,7 @@ Em nhớ lại bài so sánh số. Sắp xếp các số La Mã IX, XV, V, XII t
 **Kiến thức:** đổi sang số thường rồi so sánh.
 
 **Gợi ý các bước:**
-1. Đổi từng số sang số thường.
+1. Ghi số thường bên dưới từng số La Mã rồi tìm số bé nhất để xếp đầu tiên.
 
 ::solution
 Ta đổi các số La Mã về số quen thuộc: IX $=9$, XV $=15$, V $=5$, XII $=12$.
@@ -312,7 +312,7 @@ Vậy các số La Mã xếp từ bé đến lớn là V, IX, XII, XV.
 **Kiến thức:** VIII là $8$ giờ, XII là $12$ giờ.
 
 **Gợi ý các bước:**
-1. Tính số giờ từ $8$ giờ đến $12$ giờ.
+1. Từ $8$ giờ đến $12$ giờ, kim ngắn đi qua mấy khoảng một giờ? Em viết số đó bằng số La Mã.
 
 ::solution
 Bài giải

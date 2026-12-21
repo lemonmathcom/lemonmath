@@ -11,13 +11,13 @@ minutes: 20
 - Use rounding to estimate the answer to a calculation.
 :::
 
-A librarian counts $238$ books in the storeroom. When she reports to the school, she says "about $240$ books". How did she get from $238$ to $240$? If she had said "about $200$ books", which place would she have rounded to?
+A librarian counts $238$ books in the storeroom. When someone asks how many there are, she says “about $240$”. How did she get from $238$ to $240$? If she said “about $200$”, which place did she round to?
 
-You do not always need an exact number. Often an approximate number, a round ten or a round hundred, is enough and easier to remember. This lesson teaches you how to round.
+When you only need a rough count, a multiple of ten or a hundred can be easier to remember. How do you choose the nearest one?
 
 ## Let's explore
 
-Look at the number $34$. The number $34$ lies between the two round tens $30$ and $40$. See which one $34$ is closer to:
+Try rounding $34$ to the nearest ten. On a number line, $34$ sits between $30$ and $40$. Starting at $34$, which way takes fewer steps?
 
 - $34$ is $4$ away from $30$.
 - $34$ is $6$ away from $40$.
@@ -132,14 +132,14 @@ $$48+63=111\ \text{(marbles)}.$$
 
 ## Summary
 
-- Rounding to the nearest ten: look at the ones digit; $0$ to $4$ round down, $5$ to $9$ round up.
-- Rounding to the nearest hundred: look at the tens digit, with the same rule: $0$ to $4$ down, $5$ to $9$ up.
-- A rounded value has $0$ in the places to the right; write $34\approx 30$.
+- To round to the nearest ten, check the ones digit. Round down for $0$ to $4$ and up for $5$ to $9$.
+- To round to the nearest hundred, check the tens digit. Round down for $0$ to $4$ and up for $5$ to $9$.
+- Put $0$ in each place to the right of the rounding place. For example, $34\approx 30$.
 - Rounding helps you estimate answers, for example $48+63\approx 50+60=110$.
 
 ## Practice
 
-**A question to start with.** Which multiples of ten are just below and above the first number?
+**A question to start with.** Count back and then forwards from the first number. Which multiples of ten do you reach first?
 
 :::exercise
 Round to the nearest ten: a) $23$; b) $68$; c) $95$.
@@ -148,7 +148,7 @@ Round to the nearest ten: a) $23$; b) $68$; c) $95$.
 **What you need:** look at the ones digit: $0$ to $4$ down, $5$ to $9$ up.
 
 **Steps:**
-1. What is the ones digit of each number?
+1. Look at each ones digit. Which number lies halfway between two multiples of ten?
 
 ::solution
 When rounding to the nearest ten, we look at the ones digit: if it is less than $5$ we round down, and if it is $5$ or more we round up.
@@ -171,7 +171,7 @@ Round to the nearest ten: a) $154$; b) $281$; c) $399$.
 **What you need:** you still look at the ones digit.
 
 **Steps:**
-1. For $399$, rounding up turns $39$ tens into how many tens?
+1. Keep checking the ones digit. For $399$, how many tens do you get when you round $39$ tens and the extra ones up?
 
 ::solution
 We look at the ones digit of each number: if it is less than $5$ we round down, and if it is $5$ or more we round up.
@@ -194,7 +194,7 @@ Round to the nearest hundred: a) $326$; b) $750$; c) $899$.
 **What you need:** look at the tens digit: $0$ to $4$ down, $5$ to $9$ up.
 
 **Steps:**
-1. What is the tens digit of each number?
+1. This time you’re rounding to the nearest hundred. Find the tens digit in each number.
 
 ::solution
 When rounding to the nearest hundred, we look at the tens digit: if it is less than $5$ we round down, and if it is $5$ or more we round up.
@@ -217,7 +217,7 @@ A primary school has $637$ pupils. Round the number of pupils to the nearest ten
 **What you need:** for the nearest ten look at the ones digit; for the nearest hundred look at the tens digit.
 
 **Steps:**
-1. Which two digits of $637$ do you need to look at?
+1. For $637$, check the ones digit to round to the nearest ten. Which digit helps you round to the nearest hundred?
 
 ::solution
 Solution
@@ -240,7 +240,7 @@ Estimate $38+41$ by rounding each number to the nearest ten, then work out the e
 **What you need:** round each number to the nearest ten, then add the round numbers.
 
 **Steps:**
-1. Round $38$ and $41$ to the nearest ten.
+1. Round $38$ and $41$ separately to the nearest ten, then add the two rounded numbers.
 
 ::solution
 First, we round each number to the nearest ten:
@@ -268,7 +268,7 @@ Remember four-digit numbers. Round $998$ to the nearest ten and to the nearest h
 **What you need:** when you round up, you may have to carry into a higher place.
 
 **Steps:**
-1. For the nearest ten: $99$ tens plus $1$ ten makes how many tens?
+1. When rounding to the nearest ten, what do $99$ tens plus $1$ ten make? How many thousands is that?
 
 ::solution
 We round $998$ first to the nearest ten and then to the nearest hundred.
@@ -291,7 +291,7 @@ Find all the two-digit numbers that round to $60$ when rounded to the nearest te
 **What you need:** a number that rounds down to $60$ has tens digit $6$; a number that rounds up to $60$ has tens digit $5$.
 
 **Steps:**
-1. List the numbers that round down to $60$, then those that round up to $60$.
+1. Count back from $60$, then count forwards. When do the numbers stop rounding to $60$ in each direction?
 
 ::solution
 A two-digit number that rounds to $60$ to the nearest ten must lie closest to $60$. We consider two cases:
@@ -315,8 +315,8 @@ What are the smallest and the largest three-digit numbers that round to $500$ wh
 **What you need:** a number that rounds down to $500$ has tens digit $0$ to $4$; a number that rounds up to $500$ has hundreds digit $4$ and tens digit $5$ to $9$.
 
 **Steps:**
-1. Find the smallest number that rounds up to $500$.
-2. Find the largest number that rounds down to $500$.
+1. Find the halfway point between the previous hundred and $500$. Does it round up or down?
+2. Count forwards from $500$. Stop just before you reach the first number that rounds to the next hundred.
 
 ::solution
 Rounding to the nearest hundred gives $500$, so we consider three-digit numbers with hundreds digit $4$ that round up, or with hundreds digit $5$ that round down.

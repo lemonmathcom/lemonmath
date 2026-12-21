@@ -11,7 +11,7 @@ minutes: 20
 - Read the time on a clock face with Roman numerals.
 :::
 
-On the face of a wall clock, the numbers are written with strange symbols: I, II, III, IV, all the way to XII. The hour hand points at IX and the minute hand points at XII. What time does the clock show?
+Look at the wall clock. Around its face you see I, II, III, IV and so on up to XII. The short hand points to IX and the long hand points to XII. Can you tell the time?
 
 ![A Roman numeral clock with its short hand pointing to IX and its long hand pointing to XII.](/assets/img/lesson-figures/roman-clock.svg)
 
@@ -19,7 +19,7 @@ These symbols are Roman numerals. They have been used for a very long time and y
 
 ## Let's explore
 
-Roman numerals use only a few symbols. You need to remember three:
+To read the numbers on this clock, start with just three symbols:
 
 - I has the value $1$.
 - V has the value $5$.
@@ -138,13 +138,13 @@ $$10-7=3\ \text{(hours)}.$$
 ## Summary
 
 - Three symbols to remember: I $=1$, V $=5$, X $=10$.
-- A smaller symbol to the right is added; I to the left of V or X is subtracted: IV $=4$, IX $=9$.
-- Never write a symbol more than three times in a row.
-- To compare, add or subtract Roman numerals, convert to ordinary numbers and calculate.
+- Add a smaller symbol on the right. When I comes just before V or X, subtract one. For example, IV $=4$ and IX $=9$.
+- You can write I up to three times in a row. Use V at most once in each numeral in this lesson.
+- To compare or calculate, first write each Roman numeral as an ordinary number.
 
 ## Practice
 
-**A question to start with.** How many vertical strokes follow the V in the first numeral?
+**A question to start with.** Find V in the first numeral. How many I strokes follow it?
 
 :::exercise
 Read the Roman numerals: a) VIII; b) XIII; c) XVII.
@@ -153,7 +153,7 @@ Read the Roman numerals: a) VIII; b) XIII; c) XVII.
 **What you need:** a smaller symbol to the right is added.
 
 **Steps:**
-1. Split each number into X, V, I and add the values.
+1. Find X or V in each numeral. How much do the I strokes on the right add?
 
 ::solution
 Recall the Roman numerals: I is $1$, V is $5$, X is $10$. When a smaller symbol comes after a larger one, we add their values.
@@ -176,7 +176,7 @@ Write in Roman numerals: a) $6$; b) $14$; c) $20$.
 **What you need:** split the number into $10$, $5$ and $1$.
 
 **Steps:**
-1. $14$ is $10$ and how many more?
+1. Split $14$ into $10$ and how many more? How would you write the remaining part?
 
 ::solution
 We split each number into a sum of numbers with familiar Roman numerals ($1$, $5$, $10$), then write each part.
@@ -199,7 +199,7 @@ Write in Roman numerals: a) $4$; b) $9$; c) $19$.
 **What you need:** $4=5-1$ and $9=10-1$.
 
 **Steps:**
-1. Remember not to write a symbol more than three times in a row.
+1. Instead of writing four I strokes, try putting I before V. What happens if you put I before X?
 
 ::solution
 For the numbers $4$ and $9$, we write the smaller symbol before the larger one to show subtraction.
@@ -222,7 +222,7 @@ Fill in $>$, $<$ or $=$: a) XIV $\ldots$ XI; b) VIII $\ldots$ IX; c) XX $\ldots$
 **What you need:** convert to ordinary numbers, then compare.
 
 **Steps:**
-1. Convert each Roman numeral to an ordinary number.
+1. Write both numerals as ordinary numbers before choosing the comparison sign.
 
 ::solution
 To compare Roman numerals, we change each one into a familiar number and then compare.
@@ -245,7 +245,7 @@ On a clock face the minute hand points at XII. What time does the clock show if 
 **What you need:** when the minute hand points at XII it is exactly o'clock, and the hour hand points at the number of that hour.
 
 **Steps:**
-1. Convert V and XI to ordinary numbers.
+1. The minute hand points to XII, so it is exactly on the hour. What hours do V and XI stand for?
 
 ::solution
 The minute hand points at XII, so the clock shows an exact hour. The hour is the number that the hour hand points at.
@@ -266,7 +266,7 @@ Work out, writing the result in Roman numerals: a) VI $+$ IX; b) XVIII $-$ XII.
 **What you need:** convert to ordinary numbers, calculate, then convert the result to Roman numerals.
 
 **Steps:**
-1. Convert each Roman numeral to an ordinary number.
+1. Change the numerals to ordinary numbers, calculate, then write your answer in Roman numerals.
 
 ::solution
 We change the Roman numerals into familiar numbers, work out the result, then write it in Roman numerals.
@@ -291,7 +291,7 @@ Remember comparing numbers. Put the Roman numerals IX, XV, V, XII in order from 
 **What you need:** convert to ordinary numbers, then compare.
 
 **Steps:**
-1. Convert each number to an ordinary number.
+1. Write an ordinary number below each numeral. Which is the smallest?
 
 ::solution
 We change the Roman numerals into familiar numbers: IX $=9$, XV $=15$, V $=5$, XII $=12$.
@@ -312,7 +312,7 @@ The clock shows VIII o'clock. In how many hours will the hour hand point at XII?
 **What you need:** VIII is $8$ o'clock and XII is $12$ o'clock.
 
 **Steps:**
-1. Work out the number of hours from $8$ o'clock to $12$ o'clock.
+1. Count the one-hour steps from $8$ o’clock to $12$ o’clock. Write that count in Roman numerals.
 
 ::solution
 Solution
