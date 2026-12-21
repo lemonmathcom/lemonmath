@@ -35,12 +35,12 @@ with sync_playwright() as p:
     for slug in ('bang-bien-thien-bang-xet-dau', 'may-tinh-phan-so', 'giay-ke-o-he-truc'):
         page.goto(base + '/vi/tien-ich/' + slug + '/', wait_until='networkidle')
         code = page.evaluate('document.getElementById("tl-share-embed").value')
-        frames += '<h3>Công cụ: ' + slug + '</h3>' + code.replace('https://lemonmath.com', base)
+        frames += '<h3>Công cụ: ' + slug + '</h3>' + code.replace('https://lemonmath.com', base).replace(' loading="lazy"', '')
     test = os.path.join(out, 'trang-truong-thu.html')
     open(test, 'w', encoding='utf8').write('<!doctype html><meta charset="utf-8"><title>Trang trường (thử)</title>'
         '<body style="font-family:sans-serif;max-width:1000px;margin:20px auto"><h1>Trường THCS (trang thử)</h1>' + frames + '</body>')
     page.goto('file://' + test)
-    page.wait_for_timeout(4000)
+    page.wait_for_timeout(8000)
     page.screenshot(path=os.path.join(out, '2-nhung-tren-trang-truong.png'), full_page=True)
     ctx.close()
     browser.close()
