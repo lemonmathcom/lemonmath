@@ -9,9 +9,10 @@ name: Chân trang mã QR cho tài liệu trên kho R2
 # "thu" = trial run of N files: before/after pictures in the artifact, nothing uploaded.
 # Needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (same secrets as api.yml and lam-sach-kho.yml).
 
-# 21/12/2026: chủ dự án chọn "Đưa phần trên trang trước": đề gốc trên kho để nguyên vài tuần để xem phản hồi, nên
-# workflow này KHÔNG chạy theo lịch. Chỉ bật lại lịch (schedule: cron '41 */3 * * *') khi chủ dự án đồng ý gắn cho kho.
+# 22/12/2026: chủ dự án đồng ý gắn cho kho ("1 nhé, không giữ bản cũ nữa"): chạy lại theo lịch, không giữ bản cũ.
 on:
+  schedule:
+    - cron: '41 */3 * * *'
   workflow_dispatch:
     inputs:
       so_tep:
@@ -55,7 +56,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           THU: ${{ github.event.inputs.thu || '0' }}
           SO: ${{ github.event.inputs.so_tep || '600' }}
-          GIU_BAN_CU: '1'   # 1 = keep the old file at _truoc-chan-trang-qr/ (more space on R2), 0 = do not
+          GIU_BAN_CU: '0'   # 22/12/2026 chủ dự án: "không giữ bản cũ nữa" (1 = keep the old file at _truoc-chan-trang-qr/)
         run: |
           if [ "$THU" != "0" ]; then
             python3 -u tools/footer/kho_qr.py /tmp/lm-dist --thu "$THU"

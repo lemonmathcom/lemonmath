@@ -40,7 +40,8 @@ LOGO = 14          # lemon logo side in points (≈ 5 mm)
 QR = 25            # QR code side in points (≈ 9 mm)
 LIGHT = (0.47, 0.47, 0.47)
 # đề, tài liệu gốc trên kho (21/12/2026, chủ dự án: "nhẹ màu và đỡ thấy phiền nhất có thể"): paler text, link and QR code
-SOFT_TEXT, SOFT_LINK, SOFT_QR = (0.62, 0.62, 0.62), (0.42, 0.62, 0.5), '#6b6b6b'
+# 22/12/2026, chủ dự án chọn "đậm thêm một chút" để in máy kém vẫn đọc được (vẫn nhạt hơn chân trang trên trang)
+SOFT_TEXT, SOFT_LINK, SOFT_QR = (0.52, 0.52, 0.52), (0.31, 0.54, 0.41), '#6b6b6b'
 MARK = 'lemonmath.com chan-trang-qr 6'   # PDF producer of a stamped file (keywords: its link)
 
 
@@ -343,8 +344,8 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
     d = docx.Document(io.BytesIO(data))
     words_before = collections.Counter(' '.join(p.text for p in d.paragraphs).split())
     png = qr_png(url, box=6, fill=SOFT_QR if end else 'black')
-    grey = (0x9e, 0x9e, 0x9e) if end else (0x77, 0x77, 0x77)     # soft colours for library originals (end)
-    green = '6B9E80' if end else '2F6B4A'
+    grey = (0x85, 0x85, 0x85) if end else (0x77, 0x77, 0x77)     # soft colours for library originals (end)
+    green = '4F8A68' if end else '2F6B4A'
     report = collections.Counter()
 
     def run(p, text, size=8, bold=False, color=(0x55, 0x55, 0x55)):
