@@ -49,7 +49,9 @@ def text_shot(page, url, text, name, **kw):
 
 def quiz(page, url, name, text):
     page.goto(SITE + url, wait_until='load')
-    qz = page.locator('.qz-submit').last
+    qz = page.locator('.qz-submit:visible').last
+    if not qz.count():
+        check(False, f'{url}: không thấy nút nộp bài'); return
     box = qz.locator('xpath=ancestor::*[contains(@class,"quiz")][1]')
     # pick option A of every multiple-choice question of the last test, then hand it in
     for inp in box.locator('input[type=radio][value="A"]').all():
@@ -58,7 +60,10 @@ def quiz(page, url, name, text):
         except Exception:
             pass
     qz.scroll_into_view_if_needed()
-    qz.click()
+    try:
+        qz.click(timeout=8000)
+    except Exception:
+        qz.evaluate('b => b.click()')
     page.wait_for_timeout(800)
     fb = page.locator('.fb').last
     ok = fb.count() > 0 and text in fb.inner_text()
