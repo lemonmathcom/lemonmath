@@ -11,20 +11,20 @@ minutes: 25
 - Simplify the answer and solve word problems by adding and subtracting fractions.
 :::
 
-Suppose a roll of ribbon is $1$ m long. Lan cuts $\dfrac{1}{2}$ m to make a bow and cuts $\dfrac{1}{3}$ m to tie a present.
+Lan has $1$ m of ribbon. She cuts off $\dfrac{1}{2}$ m to make a bow and another $\dfrac{1}{3}$ m to tie up a present.
 
-How much ribbon does Lan use altogether? How much of the roll is left? The fractions $\dfrac{1}{2}$ and $\dfrac{1}{3}$ have different denominators, so you cannot add them straight away. This lesson shows you how to add and subtract fractions.
+How much ribbon does Lan use altogether? How much is left? Half a metre and a third of a metre are different lengths. What common denominator could you use for $\dfrac{1}{2}$ and $\dfrac{1}{3}$?
 
 ## Adding fractions
 
 ### Let's explore
 
-Divide a strip of paper into $7$ equal parts. Colour $2$ parts, then colour $3$ more parts. The number of coloured parts is $2+3=5$, which is $\dfrac{5}{7}$ of the strip. So:
+Divide a strip of paper into $7$ equal parts. Colour in $2$ parts and then $3$ more. Count the coloured parts. You now have $2+3=5$ parts, or $\dfrac{5}{7}$ of the strip.
 $$\dfrac{2}{7}+\dfrac{3}{7}=\dfrac{2+3}{7}=\dfrac{5}{7}.$$
 
-These two fractions have the same denominator, so the parts are the same size and we only add the number of parts: add the numerators and keep the denominator.
+The parts are all the same size. Colouring more of them changes only the number of coloured parts. That’s why you add the numerators and keep the denominator.
 
-With $\dfrac{1}{2}$ and $\dfrac{1}{3}$ the parts are different sizes, so we cannot add yet. Write them over the common denominator $6$ and then add:
+What about $\dfrac{1}{2}$ and $\dfrac{1}{3}$? To count parts of the same size, write both fractions with a denominator of $6$ before you add.
 $$\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}.$$
 
 :::theorem Adding two fractions
@@ -67,7 +67,7 @@ So $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{5}{6}$.
 
 :::
 
-The sum of two fractions can be greater than $1$.
+Can the sum of two fractions be greater than $1$?
 
 :::example A sum greater than 1
 Work out $\dfrac{3}{4}+\dfrac{5}{6}$.
@@ -85,10 +85,10 @@ So $\dfrac{3}{4}+\dfrac{5}{6}=\dfrac{19}{12}$.
 
 ### Let's explore
 
-Divide the strip of paper into $7$ equal parts. $5$ parts are coloured, and you rub out $2$ of them. There are $5-2=3$ parts left, which is $\dfrac{3}{7}$ of the strip:
+Look again at the strip divided into $7$ equal parts. Of the $5$ coloured parts, rub out $2$. That leaves $5-2=3$ coloured parts, or $\dfrac{3}{7}$ of the strip.
 $$\dfrac{5}{7}-\dfrac{2}{7}=\dfrac{5-2}{7}=\dfrac{3}{7}.$$
 
-Back to the roll of ribbon, $1$ m long. You have used $\dfrac{5}{6}$ m, so $1-\dfrac{5}{6}$ m is left. Write $1=\dfrac{6}{6}$ and subtract:
+Lan started with $1$ m of ribbon and used $\dfrac{5}{6}$ m. That leaves $1-\dfrac{5}{6}$ m. Write $1=\dfrac{6}{6}$ and subtract.
 $$1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}{6}.$$
 
 :::theorem Subtracting two fractions
@@ -97,7 +97,7 @@ $$1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}{6}.$$
 - **$1$ minus a fraction:** write $1=\dfrac{n}{n}$, where $n$ is the denominator of that fraction, then subtract.
 :::
 
-Why write $1=\dfrac{6}{6}$? A whole roll of ribbon is made of $6$ sixths, so $1=\dfrac{6}{6}$, and taking away $\dfrac{5}{6}$ is just subtracting numbers of parts of the same size.
+Why write $1=\dfrac{6}{6}$? Imagine cutting the ribbon into $6$ equal lengths. Writing $1=\dfrac{6}{6}$ lets you subtract $\dfrac{5}{6}$ by counting how many sixths are left.
 
 :::example Subtracting fractions with the same denominator
 Work out $\dfrac{7}{9}-\dfrac{4}{9}$.
@@ -167,15 +167,15 @@ The length of ribbon left is $1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}
 
 ## Summary
 
-- To add or subtract two fractions with the same denominator: add or subtract the numerators and keep the denominator.
-- Different denominators: write over a common denominator, then add or subtract.
-- $1$ minus a fraction: write $1=\dfrac{n}{n}$, then subtract.
-- Simplify the answer to its simplest form when you can.
+- If the denominators match, add or subtract the numerators and keep the denominator.
+- If the denominators differ, find a common denominator before you add or subtract.
+- To subtract a fraction from $1$, write $1=\dfrac{n}{n}$ using the denominator of that fraction, then subtract.
+- Give your answer in its simplest form.
 - Check a subtraction by adding: $\dfrac{5}{6}+\dfrac{1}{6}=1$.
 
 ## Practice
 
-**A question to start with.** Are the two fractions counting parts of the same size?
+**A question to start with.** Before you add, check whether both fractions count parts of the same size.
 
 :::exercise
 Work out $\dfrac{3}{10}+\dfrac{4}{10}$.
@@ -185,7 +185,7 @@ Work out $\dfrac{3}{10}+\dfrac{4}{10}$.
 
 **Steps:**
 1. Which denominator do the fractions share?
-2. Add the two numerators.
+2. When you add the numerators, which number stays the same?
 
 ::solution
 The two fractions have the same denominator $10$, so we add the numerators and keep the denominator.
@@ -207,7 +207,7 @@ Work out $\dfrac{5}{12}+\dfrac{1}{12}$ and simplify the answer.
 
 **Steps:**
 1. Add the two numerators.
-2. Simplify the fraction.
+2. Which number greater than one divides both the numerator and the denominator exactly?
 
 ::solution
 The two fractions have the same denominator $12$, so we add the numerators and keep the denominator:
@@ -228,7 +228,7 @@ Work out $\dfrac{2}{5}+\dfrac{1}{3}$.
 **What you need:** with different denominators, first write over a common denominator.
 
 **Steps:**
-1. The common denominator is $5\times3$.
+1. Why can you use $5\times3$ as a common denominator?
 2. Rewrite, then add the two numerators.
 
 ::solution
@@ -253,7 +253,7 @@ Work out $\dfrac{7}{12}+\dfrac{5}{6}$.
 
 **Steps:**
 1. Change $\dfrac{5}{6}$ to a fraction with denominator $12$.
-2. Add the two fractions with the same denominator.
+2. Are the denominators the same now?
 
 ::solution
 The two fractions have different denominators. Since $12$ is divisible by $6$, we choose $12$ as the common denominator and only need to rewrite $\dfrac{5}{6}$:
@@ -275,7 +275,7 @@ Work out $\dfrac{11}{15}-\dfrac{4}{15}$.
 
 **Steps:**
 1. Subtract the two numerators.
-2. See whether the answer can be simplified.
+2. Can you simplify your answer?
 
 ::solution
 The two fractions have the same denominator $15$, so we subtract the numerators and keep the denominator:
@@ -296,7 +296,7 @@ Work out $\dfrac{3}{4}-\dfrac{2}{5}$.
 
 **Steps:**
 1. The common denominator is $4\times5$.
-2. Rewrite, then subtract the two numerators.
+2. Once the denominators match, which numerator do you subtract from which?
 
 ::solution
 The two fractions have different denominators, so we write them over a common denominator. The common denominator is $20$ because $20=4\times5$.
@@ -319,7 +319,7 @@ Uncle Hai grows vegetables on $\dfrac{2}{5}$ of his garden and flowers on $\dfra
 **What you need:** the whole garden is $1$; the part left is $1$ minus the part used.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How can you find the total share of the garden planted with vegetables and flowers?
 2. Add $\dfrac{2}{5}+\dfrac{1}{4}$, then subtract the result from $1$.
 
 ::solution
@@ -343,7 +343,7 @@ Suppose a jug holds $\dfrac{3}{4}$ of a litre of water. $\dfrac{1}{3}$ of a litr
 **What you need:** the water left is the starting amount minus the amount poured out.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Does pouring water out leave more or less in the container?
 2. Subtract $\dfrac{3}{4}-\dfrac{1}{3}$ after writing over a common denominator.
 
 ::solution
@@ -368,7 +368,7 @@ Remember the lesson on comparing fractions. Work out $\dfrac{2}{3}+\dfrac{1}{6}$
 
 **Steps:**
 1. $6$ is divisible by $3$; change $\dfrac{2}{3}$ to a fraction with denominator $6$.
-2. Add, then compare with $\dfrac{5}{6}$.
+2. How does the sum compare with $\dfrac{5}{6}$?
 
 ::solution
 We rewrite $\dfrac{2}{3}$ with denominator $6$ (since $6=3\times2$):
@@ -392,7 +392,7 @@ Work out the sum $\dfrac{1}{2}+\dfrac{1}{4}+\dfrac{1}{8}+\dfrac{1}{16}$. How muc
 
 **Steps:**
 1. Write each fraction with denominator $16$.
-2. Add the numerators, then compare with $\dfrac{16}{16}$.
+2. Add the numerators. How much more do you need to reach $\dfrac{16}{16}$?
 
 ::solution
 The common denominator of the fractions is $16$ because $16$ is divisible by $2$, $4$ and $8$. We rewrite the fractions:
