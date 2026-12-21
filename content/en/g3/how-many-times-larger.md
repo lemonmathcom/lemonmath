@@ -11,13 +11,13 @@ minutes: 20
 - Solve word problems about how many times larger, including two-step problems.
 :::
 
-A blue string is $6$ m long and a red string is $24$ m long. You can say that the red string is $18$ m longer than the blue string. But you can also say it another way: how many times as long as the blue string is the red string?
+Line up one end of a blue string measuring $6$ m with one end of a red string measuring $24$ m. The red string is $18$ m longer. How many times as long as the blue string is it?
 
-These two ways of saying it give two different answers. This lesson teaches you how to answer the question "how many times".
+Try using the blue string as a ruler. How many times can you lay it end to end along the red string?
 
 ## Let's explore
 
-Cut the $24$ m red string into pieces as long as the blue string, each piece $6$ m long. Count how many pieces you get:
+Imagine cutting the $24$ m red string into pieces the length of the blue string. Each piece measures $6$ m. How many pieces do you get?
 $$24\div6=4.$$
 So the red string is made of $4$ pieces of $6$ m, which means the red string is $4$ times as long as the blue string. Check by multiplying: $6\times 4=24$. Correct.
 
@@ -25,7 +25,7 @@ So the red string is made of $4$ pieces of $6$ m, which means the red string is 
 To find how many times larger the larger number is than the smaller number, divide the larger number by the smaller number.
 :::
 
-Why divide? Because "$4$ times as large" means the larger number is made of $4$ groups the size of the smaller number. To find how many groups the size of the smaller number make up the larger number, you split the larger number into such groups, and that is division.
+Why divide? If the red string is $4$ times as long as the blue one, you can cut it into $4$ pieces as long as the blue one. Division tells you how many such pieces fit.
 
 "How many times as large" and "how many more" are two different questions. For how many more, you subtract: $24-6=18$ (m). For how many times as large, you divide: $24\div6=4$ (times).
 
@@ -114,14 +114,14 @@ $$12\div4=3\ \text{(times)}.$$
 
 ## Summary
 
-- How many times larger the larger number is: divide the larger number by the smaller number.
+- To find how many times as large one number is as another, divide the larger number by the smaller one.
 - "How many more" means subtract, "how many times as large" means divide.
-- Check by multiplying: the smaller number times the number of times must equal the larger number.
+- Multiply the smaller number by your answer. Do you get the larger number back?
 - Write "times" in the answer.
 
 ## Practice
 
-**A question to start with.** How many groups of six can you make from eighteen objects?
+**A question to start with.** You have eighteen sticks. How many bundles of six can you make?
 
 :::exercise
 $18$ is how many times as large as $6$?
@@ -130,7 +130,7 @@ $18$ is how many times as large as $6$?
 **What you need:** divide the larger number by the smaller number.
 
 **Steps:**
-1. Write the division $18\div6$.
+1. What does $18\div6$ tell you about the number of groups of six?
 
 ::solution
 To find how many times as large as $6$ the number $18$ is, we divide $18$ by $6$:
@@ -150,7 +150,7 @@ $56$ is how many times as large as $8$?
 **What you need:** use the $8$ times table to divide.
 
 **Steps:**
-1. Which number multiplied by $8$ gives $56$?
+1. Think of your times tables. What number times $8$ gives $56$?
 
 ::solution
 To find how many times as large as $8$ the number $56$ is, we divide $56$ by $8$:
@@ -170,7 +170,7 @@ $40$ is how many times as large as $5$?
 **What you need:** the larger number divided by the smaller number.
 
 **Steps:**
-1. Write the division $40\div5$, then check.
+1. Work out $40\div5$, then check by multiplying.
 
 ::solution
 To find how many times as large as $5$ the number $40$ is, we divide $40$ by $5$:
@@ -190,8 +190,8 @@ Mum is $36$ years old and Lan is $9$. How many times as old as Lan is Mum?
 **What you need:** "how many times as" is a division.
 
 **Steps:**
-1. What do we know? What is asked?
-2. Divide the larger number by the smaller number.
+1. Whose age are you comparing with Mum’s?
+2. Divide Mum’s age by Lan’s age.
 
 ::solution
 Solution
@@ -211,8 +211,8 @@ A small tank holds $7$ l of water and a large tank holds $28$ l of water. How ma
 **What you need:** "how many more" is a subtraction; "how many times as much" is a division.
 
 **Steps:**
-1. Work out the subtraction $28-7$.
-2. Work out the division $28\div7$.
+1. To find how many more litres there are, work out $28-7$.
+2. To find how many times as much, work out $28\div7$.
 
 ::solution
 Solution
@@ -235,7 +235,7 @@ Ha has $5$ storybooks. Lan has $15$ more storybooks than Ha. How many times as m
 **What you need:** this problem has two steps: find Lan's number of books first.
 
 **Steps:**
-1. Find Lan's number of books by adding.
+1. Lan has more books than Ha. Which two numbers can you add to find Lan’s total?
 2. Divide Lan's number of books by Ha's.
 
 ::solution
@@ -259,7 +259,7 @@ Remember the lesson on making a number several times larger. A number made $6$ t
 **What you need:** making larger is multiplying, so going back is dividing.
 
 **Steps:**
-1. Divide $54$ by $6$.
+1. To undo the multiplication, divide $54$ by $6$.
 
 ::solution
 Solution
@@ -281,8 +281,8 @@ This year Mum is $28$ years old and her child is $4$. In $4$ years' time, how ma
 **What you need:** after $4$ years, both people are $4$ years older.
 
 **Steps:**
-1. Find Mum's age and her child's age after $4$ years.
-2. Divide Mum's age by her child's age.
+1. In $4$ years, both Mum and her child will be older. How old will each of them be?
+2. Use their new ages to divide Mum’s age by her child’s age.
 
 ::solution
 Solution

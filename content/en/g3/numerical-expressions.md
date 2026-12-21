@@ -11,9 +11,9 @@ minutes: 20
 - Find the value of an expression with brackets and write an expression for a word problem.
 :::
 
-Lan has $20$ marbles. She buys $3$ more bags of marbles, $4$ marbles in each bag. How many marbles does Lan have altogether?
+Lan starts with $20$ marbles and buys $3$ bags with $4$ marbles in each. Can you help her count how many marbles she has now?
 
-You can write an expression: $20+3\times 4$. But if you add $20+3$ first and then multiply by $4$, you get $92$, while if you multiply $3\times 4$ first you get a different number. Which one is right? This lesson teaches you the order in which to do the operations.
+Look at $20+3\times 4$. Where would you start? Adding $20+3$ and then multiplying by $4$ gives $92$. Starting with $3\times 4$ gives a different answer. Which first step counts the marbles Lan just bought?
 
 ## Let's explore
 
@@ -31,7 +31,7 @@ A string of numbers joined by operation signs, like $20+3\times 4$, is called a 
 - An expression with brackets $(\ )$: work out what is inside the brackets first.
 :::
 
-Why multiply and divide first? Because $3\times 4$ is a group that stays together: it says "$3$ bags, $4$ marbles in each". And brackets are your way of giving the order: "Do this part first".
+Why multiply first here? The product $3\times 4$ counts the marbles in $3$ bags of $4$ marbles each. If you see brackets, work out the part inside them first.
 
 ## Examples
 
@@ -117,13 +117,13 @@ $$20+3\times 4-7=20+12-7=32-7=25.$$
 ## Summary
 
 - A numerical expression is a string of numbers joined by operation signs; the result is its value.
-- Only addition and subtraction, or only multiplication and division: work from left to right.
-- Addition, subtraction, multiplication and division together: multiply and divide first, then add and subtract.
-- With brackets: work inside the brackets first.
+- With just addition and subtraction or just multiplication and division, work from left to right.
+- When you see both groups of operations, multiply and divide before you add and subtract.
+- Work out the part inside brackets first.
 
 ## Practice
 
-**A question to start with.** Which operation comes first in this expression?
+**A question to start with.** Look for the plus and minus signs. Which comes first from the left?
 
 :::exercise
 Find the value of the expression: $90-25+17$.
@@ -132,7 +132,7 @@ Find the value of the expression: $90-25+17$.
 **What you need:** with only addition and subtraction, work from left to right.
 
 **Steps:**
-1. Work out $90-25$ first.
+1. Start on the left with $90-25$, then add.
 
 ::solution
 The expression $90-25+17$ has only subtraction and addition, so we work from left to right.
@@ -155,7 +155,7 @@ Find the value of the expression: $63\div7\times 4$.
 **What you need:** with only division and multiplication, work from left to right.
 
 **Steps:**
-1. Work out $63\div7$ first.
+1. Work from left to right. Start with $63\div7$, then multiply.
 
 ::solution
 The expression $63\div7\times 4$ has only division and multiplication, so we work from left to right.
@@ -178,7 +178,7 @@ Find the value of the expression: $15+4\times 6$.
 **What you need:** multiply and divide first, add and subtract after.
 
 **Steps:**
-1. Which operation comes first?
+1. Which comes first here, addition or multiplication?
 
 ::solution
 The expression $15+4\times 6$ has both addition and multiplication and no brackets, so we do the multiplication first and then the addition.
@@ -201,7 +201,7 @@ Find the value of the expression: $56-28\div4$.
 **What you need:** divide first, subtract after.
 
 **Steps:**
-1. Work out $28\div4$ first.
+1. Work out $28\div4$ first. What number will you subtract?
 
 ::solution
 The expression $56-28\div4$ has both subtraction and division and no brackets, so we do the division first and then the subtraction.
@@ -224,8 +224,8 @@ Find the values of the two expressions $(24+36)\div6$ and $24+36\div6$. Are the 
 **What you need:** brackets change the order of working.
 
 **Steps:**
-1. First expression: work inside the brackets first.
-2. Second expression: do the division first.
+1. Which operation is inside the brackets in the first expression?
+2. Without the brackets, should you divide or add first?
 
 ::solution
 For the expression $(24+36)\div6$, we work out the part in brackets first and then divide:
@@ -254,8 +254,8 @@ A shop has $5$ crates of water with $12$ bottles in each crate, and $25$ more lo
 **What you need:** write the expression in the order of the story, remembering to multiply first.
 
 **Steps:**
-1. The number of bottles in $5$ crates is $5\times 12$.
-2. Add the loose bottles, then subtract the bottles sold.
+1. To count the bottles in $5$ crates, work out $5\times 12$.
+2. Add the loose bottles. How many bottles do you need to subtract for the sale?
 
 ::solution
 Solution
@@ -281,7 +281,7 @@ Remember two-step problems. Ha's family keeps $8$ hens, and they keep $3$ times 
 **What you need:** the number of ducks is $8\times 3$; the number of hens and ducks is the total.
 
 **Steps:**
-1. Write an expression with the hens added to the ducks.
+1. How can you multiply to find the number of ducks before adding the hens?
 
 ::solution
 Solution
@@ -306,7 +306,7 @@ Put one pair of brackets into the expression $30-10+5$ so that its value is $15$
 **What you need:** without brackets $30-10+5=25$; brackets change the order of working.
 
 **Steps:**
-1. Try putting the brackets around $10+5$.
+1. Put brackets around $10+5$. How much do you subtract now?
 
 ::solution
 Without brackets, we work from left to right:

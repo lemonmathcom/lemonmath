@@ -11,9 +11,9 @@ minutes: 25
 - Solve word problems using multiplication or division of three-digit numbers.
 :::
 
-Each box holds $124$ sweets. A shop has $3$ boxes like this. How many sweets does the shop have altogether? If the sweets are shared equally into $3$ bags, how many sweets are in each bag?
+Imagine a shelf in a sweet shop. Each box holds $124$ sweets and there are $3$ boxes on the shelf. How many sweets are there altogether? If you share them equally among $3$ bags, how many go in each bag?
 
-These two questions go together: the first uses multiplication, the second uses division, and the division brings you back to the number of sweets in each box. This lesson teaches you both calculations.
+Will each bag hold as many sweets as each box did? Make a guess, then multiply to find the total and divide to check your guess.
 
 ## Multiplying a three-digit number by a one-digit number
 
@@ -25,7 +25,7 @@ Add them: $300+60+12=372$. So the shop has $372$ sweets.
 
 ![Split 124 into 100, 20 and 4. Multiply each part by 3, then add 300, 60 and 12 to get 372.](/assets/img/lesson-figures/multiply-3-digit-by-1-digit.svg)
 
-Now set it out in columns, multiplying from right to left:
+Line up the digits and multiply from right to left:
 
 $$\begin{array}{r} 124 \\ \times\ \ \ 3 \\ \hline 372 \end{array}$$
 
@@ -38,7 +38,7 @@ To multiply a three-digit number by a one-digit number:
 3. If the product in a column is $10$ or more, write the ones digit and regroup into the column on the left; in the next column, add the regrouped number.
 :::
 
-Why does this work? Because each place is multiplied by $3$ separately: $12$ ones is $1$ ten and $2$ ones, so you write $2$ and regroup $1$ ten into the tens column.
+Why do we carry a ten? When you multiply each place by $3$, the first step gives you $12$ ones. Exchange them for $1$ ten and $2$ ones. Write $2$ and carry $1$ ten.
 
 ### Examples
 
@@ -160,14 +160,14 @@ $$856\div4=214\ \text{(books)}.$$
 
 ## Summary
 
-- Multiplying a three-digit number by a one-digit number: multiply from right to left, regrouping into the column on the left when a product is $10$ or more.
-- Dividing a three-digit number by a one-digit number: divide from the hundreds, bring down the next digit and keep dividing.
+- Multiply from right to left. If a column total is $10$ or more, carry to the next column on the left.
+- Start dividing at the hundreds. After each step, bring down the next digit and divide again.
 - The remainder is always less than the divisor; check: quotient $\times$ divisor $+$ remainder $=$ dividend.
-- Remember to add the regrouped number and to write the digit $0$ in the quotient when needed.
+- Add what you carry when multiplying. When dividing, keep any $0$ in the middle of the quotient.
 
 ## Practice
 
-**A question to start with.** Which digit do you multiply by three first?
+**A question to start with.** Which column do you start in when you multiply by three?
 
 :::exercise
 Set out in columns and work out: $213\times 3$.
@@ -176,7 +176,7 @@ Set out in columns and work out: $213\times 3$.
 **What you need:** multiply from right to left, place by place.
 
 **Steps:**
-1. Multiply the ones: $3\times 3$.
+1. Start on the right with the ones. What is $3\times 3$?
 
 ::solution
 Set out the multiplication in columns and multiply digit by digit, starting with the ones.
@@ -204,7 +204,7 @@ Set out in columns and work out: $152\times 4$.
 **What you need:** if the product in a column is $10$ or more, write the ones digit and regroup.
 
 **Steps:**
-1. Ones: $2\times 4$. Tens: $5\times 4$; what do you regroup?
+1. Work out $2\times 4$, then $5\times 4$. How many hundreds do you carry?
 
 ::solution
 Set out the multiplication in columns and multiply digit by digit, starting with the ones.
@@ -232,7 +232,7 @@ Set out in columns and work out: $307\times 3$.
 **What you need:** with a digit $0$ in the middle, you still add the regrouped number.
 
 **Steps:**
-1. Ones: $7\times 3$; what do you regroup?
+1. After $7\times 3$, how many tens do you carry into the next column?
 
 ::solution
 Set out the multiplication in columns and multiply digit by digit, starting with the ones.
@@ -260,7 +260,7 @@ Each crate holds $125$ books. How many books are there in $5$ crates like this?
 **What you need:** the crates are equal, so use multiplication.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Each crate holds the same number of books. How many books are in each crate? How many crates are there?
 2. Write the multiplication, set it out, then check with division.
 
 ::solution
@@ -287,7 +287,7 @@ Set out in columns and work out: $639\div3$.
 **What you need:** divide from the hundreds to the tens to the ones.
 
 **Steps:**
-1. How many hundreds is $6$ hundreds divided by $3$?
+1. Share $6$ hundreds equally among $3$ groups. How many hundreds go in each?
 
 ::solution
 Set out the division in columns and divide from the hundreds, then the tens, then the ones.
@@ -315,7 +315,7 @@ Set out in columns and work out: $408\div4$.
 **What you need:** if a place divides to give $0$, you must still write the digit $0$ in the quotient.
 
 **Steps:**
-1. Tens: what is $0$ divided by $4$?
+1. In the tens column, what is $0$ divided by $4$? Write that digit in the quotient.
 
 ::solution
 Set out the division in columns and divide from the hundreds, then the tens, then the ones.
@@ -343,7 +343,7 @@ Remember division with a remainder. Work out $725\div6$ and check.
 **What you need:** the remainder must be less than the divisor.
 
 **Steps:**
-1. $7$ hundreds divided by $6$ is $1$ hundred, with $1$ hundred left over. Exchange it and bring down the next digit.
+1. $7$ hundreds divided by $6$ gives $1$ hundred with $1$ hundred left over. Exchange it for tens and bring down the tens digit. How many tens do you have now?
 
 ::solution
 Hundreds: $7$ divided by $6$ is $1$, with $1$ hundred left over. Tens: $12$ tens divided by $6$ is $2$ tens, remainder $0$. Ones: $5$ divided by $6$ is $0$, remainder $5$. So
@@ -360,8 +360,8 @@ A teacher has $3$ boxes of pens, with $168$ pens in each box. She shares all the
 **What you need:** this problem has two steps: multiply to find the total number of pens, then share equally.
 
 **Steps:**
-1. Find the total number of pens in $3$ boxes.
-2. Divide the total by $6$ classes.
+1. Before sharing the pens, find how many are in all $3$ boxes.
+2. Share that total equally among the $6$ classes.
 
 ::solution
 Solution

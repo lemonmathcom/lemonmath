@@ -11,9 +11,9 @@ minutes: 25
 - Giải bài toán có lời văn bằng phép nhân hoặc phép chia các số có ba chữ số.
 :::
 
-Mỗi hộp có $124$ viên kẹo. Một cửa hàng có $3$ hộp như vậy. Cửa hàng có tất cả bao nhiêu viên kẹo? Nếu chia đều số kẹo đó vào $3$ túi thì mỗi túi có bao nhiêu viên?
+Em nhìn lên kệ của cửa hàng kẹo nhé. Mỗi hộp có $124$ viên kẹo, trên kệ có $3$ hộp như thế. Có tất cả bao nhiêu viên kẹo? Nếu chia đều số kẹo ấy vào $3$ túi thì mỗi túi có mấy viên?
 
-Hai câu hỏi này đi cùng nhau: câu thứ nhất dùng phép nhân, câu thứ hai dùng phép chia, và phép chia lại cho em quay về số kẹo mỗi hộp. Bài này dạy em cả hai cách tính.
+Em thử đoán xem mỗi túi có bao nhiêu viên so với mỗi hộp ban đầu. Ta nhân để tìm tổng số kẹo, rồi chia đều để kiểm tra dự đoán nhé.
 
 ## Nhân số có ba chữ số với số có một chữ số
 
@@ -25,7 +25,7 @@ Cộng lại: $300+60+12=372$. Vậy cửa hàng có $372$ viên kẹo.
 
 ![Tách 124 thành 100, 20 và 4. Nhân từng phần với 3 rồi cộng 300, 60 và 12 được 372.](/assets/img/lesson-figures/multiply-3-digit-by-1-digit.svg)
 
-Em đặt tính cho gọn, nhân từ phải sang trái:
+Em đặt tính thẳng hàng rồi nhân từ phải sang trái:
 
 $$\begin{array}{r} 124 \\ \times\ \ \ 3 \\ \hline 372 \end{array}$$
 
@@ -38,7 +38,7 @@ Muốn nhân số có ba chữ số với số có một chữ số:
 3. Nếu tích ở một hàng từ $10$ trở lên, viết chữ số hàng đơn vị và nhớ sang hàng bên trái; ở hàng tiếp theo, cộng thêm số nhớ.
 :::
 
-Vì sao làm được như vậy? Vì mỗi hàng được nhân với $3$ riêng: $12$ đơn vị là $1$ chục và $2$ đơn vị, nên em viết $2$ và nhớ $1$ chục sang hàng chục.
+Vì sao phải nhớ sang hàng chục? Khi nhân từng hàng với $3$, em được $12$ đơn vị ở bước đầu. Đổi thành $1$ chục và $2$ đơn vị, em viết $2$ và nhớ $1$ chục.
 
 ### Ví dụ
 
@@ -160,14 +160,14 @@ $$856:4=214\ \text{(quyển)}.$$
 
 ## Tóm tắt
 
-- Nhân số có ba chữ số với số có một chữ số: nhân từ phải sang trái, nhớ sang hàng bên trái khi tích từ $10$ trở lên.
-- Chia số có ba chữ số cho số có một chữ số: chia từ hàng trăm, hạ chữ số xuống và chia tiếp.
+- Khi nhân từ phải sang trái, nếu kết quả ở một hàng từ $10$ trở lên, em nhớ sang hàng bên trái.
+- Khi chia, em bắt đầu từ hàng trăm. Sau mỗi bước, hạ chữ số tiếp theo rồi chia tiếp.
 - Số dư luôn bé hơn số chia; thử lại: thương $\times$ số chia $+$ số dư $=$ số bị chia.
-- Nhớ cộng số nhớ và viết chữ số $0$ trong thương khi cần.
+- Khi nhân, em nhớ cộng số nhớ. Khi chia, nếu đã bắt đầu viết thương thì đừng bỏ qua chữ số $0$ ở giữa.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em nhân chữ số nào với ba trước?
+**Gợi ý cho bài đầu.** Em bắt đầu nhân với ba từ hàng nào?
 
 :::exercise
 Đặt tính rồi tính: $213\times 3$.
@@ -176,7 +176,7 @@ $$856:4=214\ \text{(quyển)}.$$
 **Kiến thức:** nhân từ phải sang trái, từng hàng một.
 
 **Gợi ý các bước:**
-1. Nhân hàng đơn vị: $3\times 3$.
+1. Bắt đầu từ bên phải, em tính $3\times 3$ ở hàng đơn vị.
 
 ::solution
 Đặt tính rồi nhân lần lượt từng hàng, bắt đầu từ hàng đơn vị.
@@ -204,7 +204,7 @@ Vậy $213\times3=639$.
 **Kiến thức:** nếu tích ở một hàng từ $10$ trở lên, viết chữ số hàng đơn vị và nhớ.
 
 **Gợi ý các bước:**
-1. Hàng đơn vị: $2\times 4$. Hàng chục: $5\times 4$, nhớ gì?
+1. Tính $2\times 4$ rồi đến $5\times 4$. Em nhớ mấy trăm?
 
 ::solution
 Đặt tính rồi nhân lần lượt từng hàng, bắt đầu từ hàng đơn vị.
@@ -232,7 +232,7 @@ Vậy $152\times4=608$.
 **Kiến thức:** có chữ số $0$ ở giữa, vẫn phải cộng số nhớ.
 
 **Gợi ý các bước:**
-1. Hàng đơn vị: $7\times 3$, nhớ mấy?
+1. Tính $7\times 3$ rồi xem em cần cộng thêm mấy chục ở hàng tiếp theo.
 
 ::solution
 Đặt tính rồi nhân lần lượt từng hàng, bắt đầu từ hàng đơn vị.
@@ -260,7 +260,7 @@ Mỗi thùng sách có $125$ quyển. Hỏi $5$ thùng như vậy có tất cả
 **Kiến thức:** các thùng bằng nhau, nên dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Các thùng có số sách bằng nhau. Em biết số sách mỗi thùng và số thùng chưa?
 2. Viết phép nhân, đặt tính rồi thử lại bằng phép chia.
 
 ::solution
@@ -287,7 +287,7 @@ Vậy $5$ thùng có tất cả $625$ quyển sách.
 **Kiến thức:** chia từ hàng trăm sang hàng chục rồi hàng đơn vị.
 
 **Gợi ý các bước:**
-1. $6$ trăm chia $3$ được mấy trăm?
+1. Chia đều $6$ trăm thành $3$ phần, mỗi phần có mấy trăm?
 
 ::solution
 Đặt tính rồi chia lần lượt từ hàng trăm, đến hàng chục, rồi hàng đơn vị.
@@ -315,7 +315,7 @@ Vậy $639:3=213$.
 **Kiến thức:** nếu một hàng chia được $0$, vẫn phải viết chữ số $0$ vào thương.
 
 **Gợi ý các bước:**
-1. Hàng chục: $0$ chia $4$ được mấy?
+1. Ở hàng chục, $0$ chia $4$ được mấy? Em viết chữ số nào vào thương?
 
 ::solution
 Đặt tính rồi chia lần lượt từ hàng trăm, đến hàng chục, rồi hàng đơn vị.
@@ -343,7 +343,7 @@ Em nhớ lại phép chia có dư. Tính $725:6$ và thử lại.
 **Kiến thức:** số dư phải bé hơn số chia.
 
 **Gợi ý các bước:**
-1. $7$ trăm chia $6$ được $1$ trăm, dư $1$ trăm. Đổi và hạ chữ số tiếp theo xuống.
+1. $7$ trăm chia $6$ được $1$ trăm, dư $1$ trăm. Đổi phần dư ra chục rồi hạ chữ số hàng chục. Em có mấy chục?
 
 ::solution
 Hàng trăm: $7$ chia $6$ được $1$, dư $1$ trăm. Hàng chục: $12$ chục chia $6$ được $2$ chục, dư $0$. Hàng đơn vị: $5$ chia $6$ được $0$, dư $5$. Vậy
@@ -360,8 +360,8 @@ Cô giáo có $3$ hộp bút, mỗi hộp $168$ chiếc. Cô chia đều số b�
 **Kiến thức:** bài này có hai bước: nhân để tìm tổng số bút, rồi chia đều.
 
 **Gợi ý các bước:**
-1. Tìm tổng số bút của $3$ hộp.
-2. Chia tổng số bút cho $6$ lớp.
+1. Trước khi chia, em cần biết cả $3$ hộp có bao nhiêu chiếc bút.
+2. Chia đều số bút vừa tìm được cho $6$ lớp.
 
 ::solution
 Bài giải
