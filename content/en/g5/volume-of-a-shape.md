@@ -11,25 +11,25 @@ minutes: 25
 - Solve word problems about volume.
 :::
 
-You have two boxes shaped like cuboids. You pack small cubes with side $1$ cm into each box until it is completely full: the first box takes $24$ cubes and the second box takes $30$ cubes.
+Picture two boxes shaped like cuboids. You fill each box exactly with cubes whose edges are $1$ cm long. The first box holds $24$ cubes and the second holds $30$ cubes.
 
-Which box holds more, and by how many cubes? Is there a unit you can use to measure without packing every cube?
+Which box holds more, and by how many cubes? What unit could you use to measure the volume of each box?
 
 ## Volume of a shape
 
 ### Let's explore
 
-Every shape takes up some space. That amount of space is the **volume** of the shape. To compare volumes, pack small equal cubes into the shapes: the shape that takes more cubes has the greater volume.
+Every shape takes up space. The amount of space it takes up is its **volume**. Imagine filling each shape exactly with cubes of the same size. The shape that needs more cubes has the greater volume.
 
-For the two boxes: the first box has $24$ cubes and the second box has $30$ cubes. Since $30>24$, the second box holds more, by $30-24=6$ cubes.
+Think back to the boxes. The first holds $24$ cubes and the second holds $30$. Since $30>24$, the second box holds $30-24=6$ more cubes than the first.
 
 :::definition Cubic centimetre
 A cube with side $1$ cm has volume **one cubic centimetre**, written $1\ \text{cm}^3$. If a shape is exactly filled by $24$ such cubes, then its volume is $24\ \text{cm}^3$.
 :::
 
-When the cubes are packed in layers, you do not need to count every cube: count the cubes in one row, multiply by the number of rows to get the cubes in one layer, then multiply by the number of layers.
+If all the layers are alike, do you need to count every cube? Multiply the number of cubes in one row by the number of rows in a layer. Then multiply by the number of layers.
 
-**Connection.** This lesson is like the lesson on area: there you counted squares of $1\ \text{cm}^2$, and here you count cubes of $1\ \text{cm}^3$.
+**Connection.** Remember how you counted squares of $1\ \text{cm}^2$ to measure area? To measure volume, you count cubes of $1\ \text{cm}^3$.
 
 ### Examples
 
@@ -81,7 +81,7 @@ A cube with side $1$ dm is also a cube with side $10$ cm. Pack cubes of $1\ \tex
 
 Why is $1\ \text{m}^3=1000\ \text{dm}^3$? Because $1$ m $=10$ dm, a cube with side $1$ m holds $10\times10\times10=1000$ cubes of $1\ \text{dm}^3$. In the same way, $1$ m $=100$ cm, so $1\ \text{m}^3=100\times100\times100=1\,000\,000\ \text{cm}^3$.
 
-To change from a larger unit to a smaller unit, multiply by $1000$; to change from a smaller unit to a larger unit, divide by $1000$.
+For neighbouring units, multiply by $1000$ to go from the larger unit to the smaller one. Divide by $1000$ to go the other way.
 
 ### Examples
 
@@ -156,15 +156,15 @@ So they hold $4.2\ \text{m}^3$ of water.
 
 ## Summary
 
-- The volume of a shape is the amount of space it takes up; you can compare volumes by counting small equal cubes.
+- Volume tells you how much space a shape takes up. Compare volumes by counting how many identical cubes fill each shape exactly.
 - $1\ \text{cm}^3$, $1\ \text{dm}^3$ and $1\ \text{m}^3$ are the volumes of cubes with side $1$ cm, $1$ dm and $1$ m.
 - Two neighbouring units of volume are $1000$ times apart: $1\ \text{dm}^3=1000\ \text{cm}^3$ and $1\ \text{m}^3=1000\ \text{dm}^3$.
 - $1\ \text{dm}^3=1$ litre.
-- To compare or calculate with measurements in different units, write them in the same unit.
+- Before you compare volumes or do a calculation, convert all the measurements to the same unit.
 
 ## Practice
 
-**A question to start with.** How many centimetres are along each edge of a one-decimetre cube?
+**A question to start with.** If each edge of a cube is one decimetre long, how many centimetres is that?
 
 :::exercise
 Find the missing numbers:
@@ -174,8 +174,8 @@ a) $6\ \text{dm}^3=?\ \text{cm}^3$; b) $9000\ \text{cm}^3=?\ \text{dm}^3$; c) $4
 **What you need:** two neighbouring units of volume are $1000$ times apart.
 
 **Steps:**
-1. Larger unit to smaller unit: multiply. Smaller unit to larger unit: divide.
-2. Remember that you multiply or divide by $1000$.
+1. Multiply for the next smaller unit and divide for the next larger unit.
+2. In either case, use $1000$.
 
 ::solution
 Solution
