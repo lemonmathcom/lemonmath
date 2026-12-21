@@ -19,9 +19,6 @@ on:
         description: 'Gửi thư (true) hay chỉ xem danh sách trong trang kết quả (false)'
         type: boolean
         default: false
-  push:
-    branches: [toanmath-moi]
-    paths: ['tools/toanmath-moi.js', '.github/workflows/toanmath-moi.yml']
 
 permissions:
   contents: read
