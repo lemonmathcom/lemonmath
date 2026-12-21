@@ -5,9 +5,9 @@ minutes: 40
 type: exam
 ---
 
-Đề này làm trong $40$ phút, thang điểm $10$, giống như một buổi thi thật. Em in đề ra giấy hoặc chép vào vở, rồi làm một mạch, đừng xem lời giải giữa chừng. Làm xong, em mở từng lời giải để tự chấm và đánh dấu những câu chưa đúng. Những câu đó cho em biết nên ôn lại phần nào. Đừng lo nếu còn vài câu sai: tìm ra chỗ yếu lúc này vẫn tốt hơn là gặp nó trong phòng thi.
+Em hãy dành $40$ phút để làm đề này như trong một buổi kiểm tra thật. Đề được chấm theo thang điểm $10$. Em có thể in đề hoặc chép vào vở. Hãy làm hết đề rồi mới mở từng lời giải để tự chấm. Với mỗi câu chưa đúng, em thử tìm bước đầu tiên mình làm sai. Nhờ vậy, em sẽ biết mình cần ôn lại phần nào.
 
-Em đặt một tờ giấy nháp cạnh đề. Nếu chưa làm được một câu, ghi số câu ấy vào góc giấy. Trước khi hết giờ, nhìn lại góc giấy để nhớ câu nào cần làm tiếp.
+Em để sẵn một tờ giấy nháp bên cạnh nhé. Nếu tạm bỏ qua câu nào, em ghi số câu ấy vào góc giấy. Gần hết giờ, em nhìn lại để biết mình còn câu nào cần làm.
 
 ## Phần 1. Trắc nghiệm (4 điểm)
 

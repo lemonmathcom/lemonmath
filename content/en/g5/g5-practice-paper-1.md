@@ -5,9 +5,9 @@ minutes: 40
 type: exam
 ---
 
-This paper takes $40$ minutes and is worth $10$ marks, just like a real exam. Print it or copy it into your exercise book, and work through it in one go without peeking at the solutions. Then open each solution to mark yourself, and note down the questions you got wrong. Those questions tell you which topics to revise. Do not worry if a few are wrong: it is much better to find the weak spots now than in the exam hall.
+Give yourself $40$ minutes to complete this practice paper. It is worth $10$ marks. Print it or copy it into your exercise book, then work through the whole paper before looking at the solutions. Mark your work one question at a time. For each answer you got wrong, try to find the first step where you went off track. That will tell you what to revise.
 
-Keep a sheet of paper beside you. If you skip a question, write its number in the corner. Check that corner before time runs out so you know which questions to revisit.
+Keep a sheet of scrap paper beside you. If you skip a question, jot its number in the corner. Check your list before time runs out so you can go back to those questions.
 
 ## Part 1. Multiple choice (4 marks)
 

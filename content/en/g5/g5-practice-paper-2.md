@@ -11,11 +11,11 @@ minutes: 40
 - Spot the types you still get wrong and revise them before moving up to Grade $6$.
 :::
 
-You have almost finished primary school. This paper has $10$ questions, each revisiting a type of problem from Grade $5$, worth $10$ marks in total. Spend $40$ minutes on it, then open the solutions and mark yourself. How many marks will you score?
+You’re nearly at the end of primary school. Each of the $10$ questions in this paper revisits a topic from Grade $5$. The paper is worth $10$ marks in total. Give yourself $40$ minutes to finish it before you open the solutions and mark your work.
 
 ## How to tackle a mixed paper
 
-Read the whole paper once and do the easy questions first. For every word problem, ask yourself: what is given, what is asked, which operation is needed? When you finish, check: is the answer sensible, and have you written the unit?
+Skim the whole paper and start with the questions you find easiest. For each word problem, ask yourself what you know, what you need to find and which operation will help. When you finish, check that your answers make sense and that you’ve included the units.
 
 A quick reminder of what you will need:
 - Decimals: line up the decimal points when adding or subtracting. Fractions: use a common denominator when adding or subtracting.
@@ -23,7 +23,7 @@ A quick reminder of what you will need:
 - Volume: cuboid $a\times b\times c$; cube $a\times a\times a$; $1\ \text{dm}^3=1$ litre.
 - Area of a trapezium: $(a+b)\times h\div2$. Percentages: $p\%$ of $A$ is $A\div100\times p$.
 
-The next three examples show how to set out your work.
+Look through these three examples to see how to set out your work clearly.
 
 :::example Calculating cleverly
 Calculate $2.5\times4.7\times4$.
@@ -85,13 +85,13 @@ An cycles $10$ km in $50$ minutes. Binh cycles $9$ km in $40$ minutes. Who is fa
 ## Summary
 
 - A mixed paper: read carefully, do the easy questions first, write units, check your answers.
-- Time and speed: change minutes to hours before using $v$, $s$, $t$.
+- If speed is in km/h, convert minutes to hours before finding $v$, $s$ or $t$.
 - Volume and area: remember the formulas and $1\ \text{dm}^3=1$ litre.
 - Percentages and fractions of a number: multiply the number by the fraction, or divide by $100$ and multiply by the percentage.
 
 ## Practice
 
-**A question to start with.** Which expression does the first problem ask you to evaluate?
+**A question to start with.** Which part of the expression is in brackets? Work that out before multiplying.
 
 :::exercise
 **Question 1. (0.5 marks)** Evaluate $(3.2+1.8)\times4-6\div2$.

@@ -13,7 +13,7 @@ minutes: 20
 
 Một ô tô khởi hành từ A lúc $6$ giờ $30$ phút, đi quãng đường AB dài $168$ km với vận tốc $48$ km/giờ và nghỉ dọc đường $15$ phút. Ô tô đến B lúc mấy giờ?
 
-Bài này cần chuyển động đều và cả cách đọc đề kĩ càng. Em cùng ôn lại những gì đã học ở lớp $5$.
+Em thử đọc lại đề xem ô tô có đi suốt từ A đến B không. Chi tiết ấy sẽ giúp em ôn lại cách giải bài toán chuyển động đều ở lớp $5$.
 
 ## Chuyển động đều
 
@@ -29,7 +29,7 @@ $$s=12\times\frac23=8\ (\text{km}).$$
 Vậy vận tốc là $12$ km/giờ và trong $40$ phút người đó đi được $8$ km.
 :::
 
-Khi một chuyến đi có hai đoạn, vận tốc trung bình là tổng quãng đường chia cho tổng thời gian.
+Nếu xe đi hai đoạn đường với vận tốc khác nhau, em tính vận tốc trung bình thế nào? Hãy lấy tổng quãng đường chia cho tổng thời gian.
 
 :::example Vận tốc trung bình
 Một xe đi từ A đến B dài $120$ km với vận tốc $40$ km/giờ, rồi quay về A với vận tốc $60$ km/giờ. Tính vận tốc trung bình cả đi lẫn về.
@@ -66,7 +66,7 @@ $$250\,000-50\,000=200\,000\ (\text{đồng}).$$
 **Đáp số.** $200\,000$ đồng.
 :::
 
-Bây giờ em trả lời bài toán ở đầu bài, đi đủ *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
+Giờ em hãy quay lại bài toán ô tô đi từ A đến B và làm theo bốn bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
 
 :::example Ô tô đi từ A đến B
 Một ô tô khởi hành từ A lúc $6$ giờ $30$ phút, đi quãng đường AB dài $168$ km với vận tốc $48$ km/giờ và nghỉ dọc đường $15$ phút. Ô tô đến B lúc mấy giờ?
@@ -109,14 +109,14 @@ $$6\text{ giờ }30\text{ phút}+3\text{ giờ }45\text{ phút}=9\text{ giờ }7
 
 ## Tóm tắt
 
-- $v=s:t$; $s=v\times t$; $t=s:v$. Đổi thời gian sang giờ trước khi tính.
+- $v=s:t$; $s=v\times t$; $t=s:v$. Nếu vận tốc tính bằng km/giờ, em dùng thời gian tính bằng giờ.
 - Vận tốc trung bình $=$ tổng quãng đường $:$ tổng thời gian.
 - Rút về đơn vị: tìm giá trị một đơn vị, rồi nhân. Tỉ lệ nghịch: tích hai đại lượng không đổi.
 - Giảm giá $p\%$: tiền giảm $=$ giá $:100\times p$; giá mới $=$ giá cũ $-$ tiền giảm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Để tìm quãng đường đi trong một giờ, em chia cho số nào?
+**Gợi ý cho bài đầu.** Muốn biết trong một giờ xe đi được bao xa, em lấy quãng đường chia cho số nào?
 
 :::exercise
 Một ô tô đi $175$ km hết $3{,}5$ giờ. Tính vận tốc của ô tô.
