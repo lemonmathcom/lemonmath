@@ -19,4 +19,4 @@ Your device saves your progress. Use a learning code to open it on another devic
 
 Lemonmath is built by a maths teacher. Lemonmath writes its own materials and operates independently of Vietnam’s Ministry of Education and Training and the textbook publisher.
 
-Send feedback or report an error to [support@lemonmath.com](mailto:support@lemonmath.com) or via [GitHub](https://github.com/lemonmathcom/lemonmath/issues). See the [contact page](/contact/) for more ways to get in touch.
+Thank you to every student, teacher and parent who has chosen to learn with Lemonmath. Send feedback or report an error to [support@lemonmath.com](mailto:support@lemonmath.com) or via [GitHub](https://github.com/lemonmathcom/lemonmath/issues). See the [contact page](/contact/) for more ways to get in touch.

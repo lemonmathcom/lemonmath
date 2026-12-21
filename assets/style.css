@@ -700,6 +700,7 @@ body.menu-open .install-bar { display: none; }
 .fb-level { margin: 0 !important; font-weight: 700; } .fb-level b { color: var(--fb); }
 .fb-cute { padding: 8px 14px; border: 2px dashed var(--edge); border-radius: 14px; background: var(--surface); font-weight: 800; }
 .fb-last { font-weight: 700; color: var(--muted); }
+.fb-thanks { color: var(--muted); }
 .fb h4 { margin: .9em 0 .25em; font-size: 1.08rem; color: var(--fb); }
 .fb ul { margin: 0 0 .3em; padding-left: 1.2em; } .fb li { margin: .25em 0; }
 .fb-hint { font-weight: 700; color: var(--muted); }
@@ -1095,7 +1096,7 @@ button.off-link { border: 0; padding: 4px 0; background: transparent; font-famil
 .cr-tlb { max-width: 520px; padding: 6px 10px 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .cr-bar2 { display: flex; flex-wrap: wrap; gap: 8px; margin: .6em 0; }
 .cr-more { margin: .2em 0 .8em; } .cr-more summary { cursor: pointer; font-weight: 700; width: max-content; } .cr-more[open] { padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; } .cr-ext-l { font-weight: 700; align-self: center; }
-.cr-qrd summary { cursor: pointer; font-weight: 700; } .cr-share .cr-code { margin: .2em 0 0; } .cr-share .cr-linkline { margin: .2em 0 .8em; word-break: break-all; }
+.cr-qrd summary { cursor: pointer; font-weight: 700; } .cr-share .cr-thanks { margin: 0 0 .3em; color: var(--muted); } .cr-share .cr-code { margin: .2em 0 0; } .cr-share .cr-linkline { margin: .2em 0 .8em; word-break: break-all; }
 /* show / hide password */
 .cr-pwbox { position: relative; display: block; } .cr-pwbox input { width: 100%; padding-right: 52px !important; }
 .cr-eye { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 44px; height: 40px; border: 0; border-radius: 10px; background: none; font-size: 1.15rem; cursor: pointer; opacity: .55; }
@@ -2391,6 +2392,8 @@ body:has(.print-lesson) .foot-print { display: none; }
 .foot-col > summary::-webkit-details-marker { display: none; }
 .foot-links { display: flex; flex-direction: column; align-items: flex-start; }
 .foot-slogan { flex-basis: 100%; text-align: center; color: var(--muted); font-size: .9rem; }
+/* one quiet line of thanks under the slogan (21/12/2026) */
+.foot-thanks { flex-basis: 100%; text-align: center; color: var(--muted); font-size: .85rem; margin: -4px 0 0; }
 @media (min-width: 641px) { .foot-col > summary { pointer-events: none; } }
 @media (max-width: 640px) {
   .foot-cols { gap: 4px 14px; }

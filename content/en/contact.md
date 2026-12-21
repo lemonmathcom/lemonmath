@@ -9,7 +9,7 @@ Spotted a questionable answer or a step that needs explaining? Send us the lesso
 
 [[contact]]
 
-We usually reply within a few days. Requests about personal data are answered within 7 working days.
+We usually reply within a few days. Requests about personal data are answered within 7 working days. Every correction and suggestion makes the lessons better for many other learners. Thank you for taking the time to write to us.
 
 ## What do you need?
 

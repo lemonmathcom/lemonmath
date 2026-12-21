@@ -164,6 +164,7 @@ const UI = {
     homeDesc: 'Maths for grades 1–12 in English and Vietnamese. Students can practise, teachers can create tests and assign work, and parents can help children learn at home.',
     h1: 'Teach and learn maths', homeGrades: 'Choose a grade',
     homeTag: 'Teach and learn maths, grades 1–12', slogan: 'Learn on your own. Parents beside you. Teachers guide.',
+    thanks: 'Thank you for visiting Lemonmath and giving your time to maths.',
     audiences: 'Using LemonMath', printChapters: 'Print chapter list',
     studentLink: ['Learners', 'Set a practice goal'], teacherLink: ['Teachers', 'Create tests, assign work'], parentLink: ['Parents', '15 minutes with your child'],
     gradePractice: n => 'Grade ' + n + ' practice', gradeWorksheet: n => 'Make a grade ' + n + ' worksheet',
@@ -369,6 +370,8 @@ const UI = {
     h1: 'Dạy và học Toán', homeGrades: 'Chọn lớp',
     // shown under the mascot on the home page and in the footer (17/12/2026, UX2 TC1–TC2; the slogan the owner chose 21/11 and 24/11/2026)
     homeTag: 'Dạy và học Toán lớp 1–12', slogan: 'Con tự học, bố mẹ đồng hành, thầy cô dẫn lối',
+    // one line of thanks in the footer of every page (21/12/2026, owner: show sincere thanks to everyone who uses the site)
+    thanks: 'Cảm ơn bạn đã ghé Lemonmath và dành thời gian cho môn Toán.',
     audiences: 'Cách dùng LemonMath', printChapters: 'In danh sách chương',
     studentLink: ['Học sinh', 'Luyện theo mục tiêu'], teacherLink: ['Giáo viên', 'Soạn đề, giao bài'], parentLink: ['Phụ huynh', '15 phút học cùng con'],
     gradePractice: n => 'Luyện tập lớp ' + n, gradeWorksheet: n => 'Tạo phiếu lớp ' + n,
