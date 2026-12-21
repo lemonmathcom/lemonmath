@@ -11,9 +11,9 @@ minutes: 20
 - Biết $1$ thế kỉ $=100$ năm và xác định một năm thuộc thế kỉ nào.
 :::
 
-Một cửa hàng gạo (số liệu giả định) có $3$ tấn gạo. Hôm nay cửa hàng bán $7$ tạ $5$ yến gạo. Hỏi cửa hàng còn lại bao nhiêu ki-lô-gam gạo?
+Giả sử đầu ngày cửa hàng có $3$ tấn gạo. Trong ngày, cửa hàng bán $7$ tạ $5$ yến. Cuối ngày còn lại bao nhiêu ki-lô-gam gạo?
 
-Để tính được, em cần biết "tấn", "tạ" và "yến" là bao nhiêu ki-lô-gam. Sau đó em sẽ học thêm hai đơn vị thời gian: giây và thế kỉ.
+Em có thể đổi cả hai lượng gạo ra ki-lô-gam rồi trừ. Sau khi tìm hiểu tấn, tạ và yến, em sẽ học cách đo thời gian bằng giây và thế kỉ.
 
 ## Yến, tạ, tấn
 
@@ -188,13 +188,13 @@ Xác định thế kỉ của các năm sau: năm $938$ (chiến thắng Bạch 
 ## Tóm tắt
 
 - $1$ yến $=10$ kg; $1$ tạ $=10$ yến $=100$ kg; $1$ tấn $=10$ tạ $=1\,000$ kg. Đổi sang đơn vị bé hơn thì nhân; sang đơn vị lớn hơn thì chia.
-- Khi cộng hay trừ các số đo có tên hai đơn vị, em đổi về cùng một đơn vị rồi tính.
+- Khi số đo gồm hai đơn vị, em có thể đổi về đơn vị bé hơn rồi cộng hoặc trừ.
 - $1$ phút $=60$ giây; $1$ giờ $=3\,600$ giây.
 - $1$ thế kỉ $=100$ năm. Chia năm cho $100$: chia hết thì thế kỉ là thương; có dư thì thế kỉ là thương cộng $1$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một tạ bằng bao nhiêu ki-lô-gam?
+**Gợi ý cho bài đầu.** Trong một tạ có bao nhiêu ki-lô-gam?
 
 :::exercise
 Đổi: $7$ tạ $=\ ?$ kg và $6\,000$ kg $=\ ?$ tấn.
@@ -203,7 +203,7 @@ Xác định thế kỉ của các năm sau: năm $938$ (chiến thắng Bạch 
 **Kiến thức:** $1$ tạ $=100$ kg; $1$ tấn $=1\,000$ kg.
 
 **Gợi ý các bước:**
-1. Đổi $7$ tạ ra ki-lô-gam bằng phép nhân.
+1. Với $7$ tạ, em nhân với số ki-lô-gam trong một tạ.
 2. Đổi $6\,000$ kg ra tấn bằng phép chia.
 
 ::solution
@@ -226,7 +226,7 @@ Vậy $7$ tạ $=700$ kg và $6\,000$ kg $=6$ tấn.
 
 **Gợi ý các bước:**
 1. Đổi $2$ tạ ra ki-lô-gam.
-2. Đổi $5$ yến ra ki-lô-gam rồi cộng.
+2. Đổi $5$ yến ra ki-lô-gam rồi cộng hai kết quả.
 
 ::solution
 Ta có $1$ tạ $=100$ kg nên $2$ tạ $=2\times100=200$ kg.
@@ -249,7 +249,7 @@ Tính: $3$ tấn $4$ tạ $+2$ tấn $9$ tạ.
 
 **Gợi ý các bước:**
 1. Cộng số tấn và cộng số tạ.
-2. Đổi $10$ tạ trở lên thành tấn.
+2. Cứ đủ $10$ tạ, em gộp thành một tấn.
 
 ::solution
 Cộng riêng số tấn với số tấn, số tạ với số tạ:
@@ -272,7 +272,7 @@ Tính: $5$ tấn $-2$ tấn $7$ tạ.
 **Kiến thức:** đổi $5$ tấn ra tạ để có cùng đơn vị.
 
 **Gợi ý các bước:**
-1. Đổi $5$ tấn ra tạ.
+1. Viết $5$ tấn theo đơn vị tạ.
 2. Đổi $2$ tấn $7$ tạ ra tạ rồi trừ.
 
 ::solution
@@ -296,7 +296,7 @@ Một xe tải (số liệu giả định) chở $4$ tấn hàng, đã dỡ xu�
 **Kiến thức:** đổi cả hai số đo ra ki-lô-gam rồi trừ.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Đề hỏi số hàng còn lại theo đơn vị nào?
 2. Đổi $4$ tấn và $2$ tấn $5$ tạ ra ki-lô-gam.
 3. Lấy số hàng chở trừ số hàng đã dỡ.
 
@@ -325,7 +325,7 @@ Vậy trên xe còn lại $1\,500$ kg hàng.
 
 **Gợi ý các bước:**
 1. Đổi $3$ phút ra giây rồi cộng $20$ giây.
-2. Chia $255$ cho $60$, ghi thương và số dư.
+2. Chia $255$ cho $60$. Thương chỉ số phút, số dư chỉ số giây.
 
 ::solution
 Ta có $1$ phút $=60$ giây nên
@@ -350,7 +350,7 @@ Năm $1010$ và năm $1945$ thuộc thế kỉ nào? Thế kỉ XXI gồm các n
 **Kiến thức:** chia năm cho $100$; có dư thì cộng $1$ vào thương.
 
 **Gợi ý các bước:**
-1. Tính $1010:100$ và $1945:100$.
+1. Tính $1010:100$ và $1945:100$. Có dư không?
 2. Thế kỉ $21$ bắt đầu sau khi thế kỉ $20$ kết thúc ở năm $2000$.
 
 ::solution
@@ -374,7 +374,7 @@ Em hãy nhớ lại bài giải bài toán có ba bước tính. Một kho (số
 **Kiến thức:** đổi các số đo ra ki-lô-gam rồi làm ba bước.
 
 **Gợi ý các bước:**
-1. Tính số thức ăn dùng trong $10$ ngày.
+1. Tính lượng thức ăn dùng trong $10$ ngày theo ki-lô-gam.
 2. Tính số thức ăn còn lại sau $10$ ngày.
 3. Cộng số thức ăn nhập thêm.
 
@@ -402,7 +402,7 @@ Lan đổi $2$ tạ $3$ yến $=5$ yến. Em hãy kiểm tra kết quả của L
 **Kiến thức:** $1$ tạ $=10$ yến.
 
 **Gợi ý các bước:**
-1. Đổi $2$ tạ ra yến.
+1. Lan đã đổi $2$ tạ ra yến chưa?
 2. Cộng với $3$ yến.
 
 ::solution
@@ -421,7 +421,7 @@ Một xe tải chở được nhiều nhất $5$ tấn hàng. Xe đã chở $28$
 
 **Gợi ý các bước:**
 1. Tính khối lượng của $28$ bao gạo.
-2. Tính khối lượng hàng còn chở thêm được.
+2. Lấy mức tối đa trừ khối lượng gạo.
 3. Chia cho khối lượng một bao ngô.
 
 ::solution

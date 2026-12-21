@@ -11,9 +11,9 @@ minutes: 20
 - Know that $1$ century $=100$ years and find which century a year belongs to.
 :::
 
-A rice shop (made-up numbers) has $3$ tonnes of rice. Today the shop sells $7$ tạ $5$ yến of rice. How many kilograms of rice does the shop have left?
+Imagine a shop starts the day with $3$ tonnes of rice and sells $7$ tạ $5$ yến. How many kilograms of rice are left at closing time?
 
-To work this out, you need to know how many kilograms a tonne, a tạ and a yến are. After that you will learn two more units of time: the second and the century.
+Try converting both amounts to kilograms before you subtract. After exploring tonnes, tạ and yến, you’ll learn about seconds and centuries.
 
 ## Yến, tạ and tonnes
 
@@ -188,13 +188,13 @@ Find the century of these years: the year $938$ (the victory at Bạch Đằng),
 ## Summary
 
 - $1$ yến $=10$ kg; $1$ tạ $=10$ yến $=100$ kg; $1$ tonne $=10$ tạ $=1\,000$ kg. Multiply to change to a smaller unit; divide to change to a larger unit.
-- When you add or subtract measurements in two units, change to one unit, then calculate.
+- If a measurement uses two units, you can convert it to the smaller unit before adding or subtracting.
 - $1$ minute $=60$ seconds; $1$ hour $=3\,600$ seconds.
 - $1$ century $=100$ years. Divide the year by $100$: if it divides exactly, the century is the quotient; if there is a remainder, the century is the quotient plus $1$.
 
 ## Practice
 
-**A question to start with.** How many kilograms make one tạ?
+**A question to start with.** How many kilograms are in a tạ?
 
 :::exercise
 Change: $7$ tạ $=\ ?$ kg and $6\,000$ kg $=\ ?$ tonnes.
@@ -203,7 +203,7 @@ Change: $7$ tạ $=\ ?$ kg and $6\,000$ kg $=\ ?$ tonnes.
 **What you need:** $1$ tạ $=100$ kg; $1$ tonne $=1\,000$ kg.
 
 **Steps:**
-1. Change $7$ tạ to kilograms by multiplying.
+1. Multiply $7$ by the number of kilograms in a tạ.
 2. Change $6\,000$ kg to tonnes by dividing.
 
 ::solution
@@ -226,7 +226,7 @@ Change $2$ tạ $5$ yến to kilograms.
 
 **Steps:**
 1. Change $2$ tạ to kilograms.
-2. Change $5$ yến to kilograms and add.
+2. Convert $5$ yến to kilograms and add both amounts.
 
 ::solution
 We have $1$ tạ $=100$ kg, so $2$ tạ $=2\times100=200$ kg.
@@ -249,7 +249,7 @@ Work out: $3$ tonnes $4$ tạ $+2$ tonnes $9$ tạ.
 
 **Steps:**
 1. Add the tonnes and add the tạ.
-2. Change $10$ tạ or more into tonnes.
+2. Group each $10$ tạ into a tonne.
 
 ::solution
 Add the tonnes to the tonnes and the tạ to the tạ:
@@ -272,7 +272,7 @@ Work out: $5$ tonnes $-2$ tonnes $7$ tạ.
 **What you need:** change $5$ tonnes to tạ so both have the same unit.
 
 **Steps:**
-1. Change $5$ tonnes to tạ.
+1. Write $5$ tonnes in tạ.
 2. Change $2$ tonnes $7$ tạ to tạ, then subtract.
 
 ::solution
@@ -296,7 +296,7 @@ A lorry (made-up numbers) carries $4$ tonnes of goods, and $2$ tonnes $5$ tạ h
 **What you need:** change both measurements to kilograms, then subtract.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What is left after unloading?
 2. Change $4$ tonnes and $2$ tonnes $5$ tạ to kilograms.
 3. Subtract the goods unloaded from the goods carried.
 
@@ -325,7 +325,7 @@ Change $3$ minutes $20$ seconds to seconds and $255$ seconds to minutes and seco
 
 **Steps:**
 1. Change $3$ minutes to seconds, then add $20$ seconds.
-2. Divide $255$ by $60$, and write the quotient and the remainder.
+2. Divide $255$ by $60$. The quotient gives minutes and the remainder gives seconds.
 
 ::solution
 We have $1$ minute $=60$ seconds, so
@@ -350,7 +350,7 @@ Which centuries are the years $1010$ and $1945$ in? The 21st century is the year
 **What you need:** divide the year by $100$; if there is a remainder, add $1$ to the quotient.
 
 **Steps:**
-1. Work out $1010\div100$ and $1945\div100$.
+1. Do $1010\div100$ and $1945\div100$ leave remainders?
 2. The $21$st century starts after the $20$th century ends at the year $2000$.
 
 ::solution
@@ -374,7 +374,7 @@ Remember the lesson on three-step word problems. A store (made-up numbers) has $
 **What you need:** change the measurements to kilograms and do three steps.
 
 **Steps:**
-1. Work out the feed used in $10$ days.
+1. Find the feed used in $10$ days in kilograms.
 2. Work out the feed left after $10$ days.
 3. Add the feed received.
 
@@ -402,7 +402,7 @@ Lan changes $2$ tạ $3$ yến $=5$ yến. Check Lan's result. If it is wrong, c
 **What you need:** $1$ tạ $=10$ yến.
 
 **Steps:**
-1. Change $2$ tạ to yến.
+1. Did Lan convert $2$ tạ to yến?
 2. Add $3$ yến.
 
 ::solution
@@ -421,7 +421,7 @@ A lorry can carry at most $5$ tonnes of goods. It has already loaded $28$ sacks 
 
 **Steps:**
 1. Work out the mass of the $28$ sacks of rice.
-2. Work out the mass of goods it can still carry.
+2. Subtract the rice mass from the load limit.
 3. Divide by the mass of one sack of maize.
 
 ::solution

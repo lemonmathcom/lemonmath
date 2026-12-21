@@ -10,13 +10,13 @@ minutes: 15
 - Convert units of area and solve simple problems with these units.
 :::
 
-Lan has a square piece of card. Each side is $1\ \text{dm}$ long. She wants to cover it completely with small square pieces of coloured paper, each with sides of $1\ \text{cm}$. How many pieces of paper does Lan need? Have a guess before we count.
+Can you help Lan cover a square card with sides of $1\ \text{dm}$? She has small squares of coloured paper, each with sides of $1\ \text{cm}$. Guess how many she needs if she lays them side by side with no gaps or overlaps.
 
-In Grade 3 you measured area in square centimetres ($\text{cm}^2$). That unit suits a piece of card, but it is far too small for a whole room. So you will learn three new units, for surfaces that are bigger or smaller. They will also answer Lan's question: how many square centimetres make one square decimetre?
+In Grade 3 you measured area in square centimetres ($\text{cm}^2$). Imagine covering your classroom floor with squares that small. How could you count them more quickly? Let’s try it with Lan’s card first.
 
 ## Let's explore
 
-First, remember that $1\ \text{dm}=10\ \text{cm}$. So each side of Lan's card is $10\ \text{cm}$ long. Measured in centimetres, the card looks much more familiar.
+Since $1\ \text{dm}=10\ \text{cm}$, each side of the card is $10\ \text{cm}$ long. Picture a row of paper squares along one side.
 
 - One row holds $10$ pieces with sides of $1\ \text{cm}$.
 - The card has $10$ rows like that.
@@ -136,7 +136,7 @@ Don't worry if these slip in at first. A few practice questions will settle them
 
 - $1\ \text{dm}^2$, $1\ \text{m}^2$ and $1\ \text{mm}^2$ are the areas of squares with sides of $1\ \text{dm}$, $1\ \text{m}$ and $1\ \text{mm}$.
 - $1\ \text{m}^2=100\ \text{dm}^2$, $1\ \text{dm}^2=100\ \text{cm}^2$ and $1\ \text{cm}^2=100\ \text{mm}^2$.
-- To change to a smaller unit, multiply by $100$. To change to a larger unit, divide by $100$.
+- Multiply by $100$ to go to the next smaller unit. Divide by $100$ to go to the next larger unit.
 - $1\ \text{m}^2$ is $10\,000\ \text{cm}^2$.
 - To compare or add measurements, change them into the same unit first.
 
@@ -144,7 +144,7 @@ Back to Lan's question: her card is a square with sides of $1\ \text{dm}$, and $
 
 ## Practice
 
-**A question to start with.** What factor relates the two neighbouring metric area units?
+**A question to start with.** How many squares fit in a row? How many rows are there?
 
 :::exercise
 Write the missing number:
@@ -159,8 +159,8 @@ c) $1\ \text{cm}^2=\ ?\ \text{mm}^2$.
 **What you need:** each unit of area is $100$ times the next smaller unit.
 
 **Steps:**
-1. Look at the facts in the lesson.
-2. Write $100$ in each blank.
+1. Check the conversion table.
+2. Why does $100$ fit every blank?
 
 ::solution
 A square decimetre is the area of a square with sides of $1\ \text{dm}$; a square metre is the area of a square with sides of $1\ \text{m}$; a square centimetre is the area of a square with sides of $1\ \text{cm}$.
@@ -189,7 +189,7 @@ c) $2\ \text{cm}^2=\ ?\ \text{mm}^2$.
 **What you need:** to change to a smaller unit, multiply by $100$.
 
 **Steps:**
-1. Check which unit you start with and which you want.
+1. Are you changing to a smaller or a larger unit?
 2. Multiply the number by $100$.
 
 ::solution
@@ -217,7 +217,7 @@ Remember the last lesson (yến, tạ and tonnes). A lorry carries $3$ tạ of r
 
 **Steps:**
 1. Change $3$ tạ and $5$ yến into kilograms.
-2. Add the two results.
+2. Add both masses.
 
 ::solution
 Solution
@@ -251,7 +251,7 @@ c) $4\,000\ \text{mm}^2=\ ?\ \text{cm}^2$.
 **What you need:** to change to a larger unit, divide by $100$.
 
 **Steps:**
-1. Check that the new unit is the larger one.
+1. Is the new unit larger than the one you started with?
 2. Divide the number by $100$.
 
 ::solution
@@ -281,7 +281,7 @@ b) Which unit is best for measuring the area of a school playground: $\text{mm}^
 
 **Steps:**
 1. Is $\text{cm}^2$ smaller or larger than $\text{dm}^2$?
-2. A playground is very big, so choose a unit that is big enough.
+2. Which unit would be practical for measuring a playground?
 
 ::solution
 a) $\text{cm}^2$ is smaller than $\text{dm}^2$, so the number must get bigger. An is right: $35\times100=3\,500$.
@@ -301,7 +301,7 @@ b) $2\,000\ \text{cm}^2=200\ \text{dm}^2$.
 **What you need:** $1\ \text{dm}^2=100\ \text{cm}^2$; to change to a larger unit, divide by $100$.
 
 **Steps:**
-1. In part a), first change $6\ \text{dm}^2$ into $\text{cm}^2$.
+1. In part a), convert $6\ \text{dm}^2$ to $\text{cm}^2$ before adding the rest.
 2. In part b), work out $2\,000\div100$.
 
 ::solution
@@ -331,9 +331,9 @@ c) If the floor is covered with square tiles with sides of $1\ \text{dm}$, how m
 **What you need:** the area of a rectangle is length times width; each tile with sides of $1\ \text{dm}$ covers $1\ \text{dm}^2$.
 
 **Steps:**
-1. Work out $5\times4$.
+1. Find the floor area using $5\times4$.
 2. Change $\text{m}^2$ into $\text{dm}^2$ by multiplying by $100$.
-3. The number of tiles equals the number of $\text{dm}^2$.
+3. How many $\text{dm}^2$ does each tile cover?
 
 ::solution
 Solution
@@ -359,7 +359,7 @@ A square piece of card has an area of $1\ \text{m}^2$. Ha cuts it into small squ
 **What you need:** $1\ \text{m}^2=100\ \text{dm}^2$; $1\ \text{m}=10\ \text{dm}$.
 
 **Steps:**
-1. How many small squares with sides of $1\ \text{dm}$ are there?
+1. How many squares with sides of $1\ \text{dm}$ can you cut out?
 2. Each square is $1\ \text{dm}$ wide in the line. Find the length of the line in $\text{dm}$.
 3. Change it into metres.
 

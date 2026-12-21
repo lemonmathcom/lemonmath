@@ -10,13 +10,13 @@ minutes: 15
 - Đổi đơn vị diện tích và giải bài toán đơn giản có dùng các đơn vị này.
 :::
 
-Lan có một tấm bìa hình vuông, mỗi cạnh dài $1\ \text{dm}$. Bạn ấy muốn dán kín tấm bìa bằng những mảnh giấy màu hình vuông, mỗi cạnh $1\ \text{cm}$. Em thử đoán xem: Lan cần bao nhiêu mảnh giấy?
+Em thử giúp Lan phủ kín tấm bìa hình vuông cạnh $1\ \text{dm}$ bằng các mảnh giấy màu hình vuông cạnh $1\ \text{cm}$ nhé. Nếu xếp các mảnh sát nhau, em đoán cần bao nhiêu mảnh?
 
-Ở lớp 3, em đã đo diện tích bằng xăng-ti-mét vuông ($\text{cm}^2$). Đơn vị ấy hợp với một tấm bìa nhỏ, nhưng đo cả một căn phòng thì quá bé. Vì vậy em sẽ học thêm ba đơn vị mới, để đo những mặt phẳng to hơn hoặc nhỏ hơn. Câu hỏi của Lan cũng sẽ có lời đáp ngay: một đề-xi-mét vuông bằng bao nhiêu xăng-ti-mét vuông?
+Ở lớp 3, em đã dùng xăng-ti-mét vuông ($\text{cm}^2$) để đo diện tích. Nếu đo cả nền phòng học bằng những ô vuông nhỏ như thế, em sẽ phải đếm rất nhiều ô. Có cách nào đếm nhanh hơn không? Hãy bắt đầu với tấm bìa của Lan.
 
 ## Cùng khám phá
 
-Trước hết, em nhớ lại: $1\ \text{dm}=10\ \text{cm}$. Vậy mỗi cạnh tấm bìa của Lan dài $10\ \text{cm}$. Đo bằng xăng-ti-mét thì tấm bìa trông quen hơn nhiều.
+Em nhớ $1\ \text{dm}=10\ \text{cm}$ nên mỗi cạnh tấm bìa dài $10\ \text{cm}$. Em thử xếp một hàng giấy dọc theo cạnh đó nhé.
 
 - Mỗi hàng xếp được $10$ mảnh giấy cạnh $1\ \text{cm}$.
 - Tấm bìa có $10$ hàng như vậy.
@@ -136,7 +136,7 @@ Vậy diện tích mặt bàn là $72\ \text{dm}^2$, tức $7\,200\ \text{cm}^2$
 
 - $1\ \text{dm}^2$, $1\ \text{m}^2$, $1\ \text{mm}^2$ là diện tích của hình vuông cạnh $1\ \text{dm}$, $1\ \text{m}$, $1\ \text{mm}$.
 - $1\ \text{m}^2=100\ \text{dm}^2$, $1\ \text{dm}^2=100\ \text{cm}^2$, $1\ \text{cm}^2=100\ \text{mm}^2$.
-- Đổi sang đơn vị bé hơn thì nhân với $100$; đổi sang đơn vị lớn hơn thì chia cho $100$.
+- Đổi sang đơn vị liền bé hơn, em nhân với $100$. Đổi sang đơn vị liền lớn hơn, em chia cho $100$.
 - Đổi $1\ \text{m}^2$ ra $\text{cm}^2$ thì được $10\,000\ \text{cm}^2$.
 - Muốn so sánh hoặc cộng các số đo, em đưa về cùng một đơn vị.
 
@@ -144,7 +144,7 @@ Quay lại câu hỏi của Lan: tấm bìa là hình vuông cạnh $1\ \text{dm
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai đơn vị diện tích liền nhau gấp kém nhau bao nhiêu lần?
+**Gợi ý cho bài đầu.** Một hàng có bao nhiêu ô vuông? Có mấy hàng như thế?
 
 :::exercise
 Điền số thích hợp vào chỗ trống:
@@ -159,8 +159,8 @@ c) $1\ \text{cm}^2=\ ?\ \text{mm}^2$.
 **Kiến thức:** đơn vị diện tích lớn gấp $100$ lần đơn vị bé liền sau.
 
 **Gợi ý các bước:**
-1. Nhìn bảng đổi trong bài.
-2. Viết số $100$ vào từng chỗ trống.
+1. Xem lại bảng đổi đơn vị.
+2. Vì sao mỗi ô đều điền $100$?
 
 ::solution
 Đề-xi-mét vuông là diện tích hình vuông cạnh $1\ \text{dm}$; mét vuông là diện tích hình vuông cạnh $1\ \text{m}$; xăng-ti-mét vuông là diện tích hình vuông cạnh $1\ \text{cm}$.
@@ -189,7 +189,7 @@ c) $2\ \text{cm}^2=\ ?\ \text{mm}^2$.
 **Kiến thức:** đổi sang đơn vị bé hơn thì nhân với $100$.
 
 **Gợi ý các bước:**
-1. Xem đơn vị đổi từ đâu sang đâu.
+1. Em đang đổi sang đơn vị bé hơn hay lớn hơn?
 2. Nhân số đo với $100$.
 
 ::solution
@@ -217,7 +217,7 @@ Em hãy nhớ lại bài trước (yến, tạ, tấn). Một xe chở $3$ tạ 
 
 **Gợi ý các bước:**
 1. Đổi $3$ tạ và $5$ yến ra ki-lô-gam.
-2. Cộng hai kết quả.
+2. Cộng khối lượng gạo và ngô.
 
 ::solution
 Bài giải
@@ -251,7 +251,7 @@ c) $4\,000\ \text{mm}^2=\ ?\ \text{cm}^2$.
 **Kiến thức:** đổi sang đơn vị lớn hơn thì chia cho $100$.
 
 **Gợi ý các bước:**
-1. Xác định đơn vị cần đổi sang là lớn hơn.
+1. Đơn vị mới có lớn hơn đơn vị ban đầu không?
 2. Chia số đo cho $100$.
 
 ::solution
@@ -281,7 +281,7 @@ b) Đơn vị nào hợp lí nhất để đo diện tích sân trường: $\tex
 
 **Gợi ý các bước:**
 1. $\text{cm}^2$ bé hơn hay lớn hơn $\text{dm}^2$?
-2. Sân trường rất rộng: chọn đơn vị đủ lớn.
+2. Đo sân trường bằng đơn vị nào cho tiện?
 
 ::solution
 a) $\text{cm}^2$ là đơn vị bé hơn $\text{dm}^2$, nên số đo phải lớn lên. Vậy An đúng: $35\times100=3\,500$.
@@ -301,7 +301,7 @@ b) $2\,000\ \text{cm}^2=200\ \text{dm}^2$.
 **Kiến thức:** $1\ \text{dm}^2=100\ \text{cm}^2$; đổi sang đơn vị lớn hơn thì chia cho $100$.
 
 **Gợi ý các bước:**
-1. Ở câu a), đổi $6\ \text{dm}^2$ ra $\text{cm}^2$ trước.
+1. Ở câu a), đổi $6\ \text{dm}^2$ ra $\text{cm}^2$ rồi cộng phần còn lại.
 2. Ở câu b), tính $2\,000:100$.
 
 ::solution
@@ -331,9 +331,9 @@ c) Nếu lát bằng gạch hình vuông cạnh $1\ \text{dm}$ thì cần bao nh
 **Kiến thức:** diện tích hình chữ nhật bằng chiều dài nhân chiều rộng; mỗi viên gạch cạnh $1\ \text{dm}$ phủ $1\ \text{dm}^2$.
 
 **Gợi ý các bước:**
-1. Tính $5\times4$.
+1. Tính diện tích nền bằng $5\times4$.
 2. Đổi $\text{m}^2$ ra $\text{dm}^2$ bằng cách nhân với $100$.
-3. Số viên gạch bằng số $\text{dm}^2$.
+3. Mỗi viên gạch phủ được bao nhiêu $\text{dm}^2$?
 
 ::solution
 Bài giải
@@ -359,7 +359,7 @@ Một tấm bìa hình vuông có diện tích $1\ \text{m}^2$. Bạn Hà cắt 
 **Kiến thức:** $1\ \text{m}^2=100\ \text{dm}^2$; $1\ \text{m}=10\ \text{dm}$.
 
 **Gợi ý các bước:**
-1. Có bao nhiêu mảnh cạnh $1\ \text{dm}$?
+1. Em cắt được mấy hình vuông cạnh $1\ \text{dm}$?
 2. Mỗi mảnh dài bao nhiêu $\text{dm}$ khi xếp nối nhau? Tính độ dài hàng theo $\text{dm}$.
 3. Đổi ra mét.
 
