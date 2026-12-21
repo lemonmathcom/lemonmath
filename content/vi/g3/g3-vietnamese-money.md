@@ -11,13 +11,13 @@ minutes: 15
 - Giải bài toán có lời văn về tiền, nhớ ghi đơn vị đồng.
 :::
 
-Nam có một tờ tiền $20\,000$ đồng. Nam mua một cuốn sổ giá $12\,000$ đồng và đưa cô bán hàng tờ tiền đó. Tờ tiền lớn hơn giá cuốn sổ, cô bán hàng phải trả lại Nam bao nhiêu tiền?
+Nam đưa cô bán hàng một tờ $20\,000$ đồng để mua cuốn sổ giá $12\,000$ đồng. Nếu là người bán hàng, em sẽ trả lại Nam bao nhiêu tiền?
 
-Đi mua đồ ở đâu cũng cần tính tiền. Em đã biết cộng và trừ các số trong phạm vi $100\,000$. Ta sẽ dùng chính hai phép tính ấy để đếm tiền, tính tiền hàng và biết người bán phải trả lại mình bao nhiêu.
+Khi đi mua đồ, làm sao em biết mình nhận lại đủ tiền? Em đã biết cộng và trừ các số trong phạm vi $100\,000$. Giờ mình dùng hai phép tính ấy để đếm tiền, tính tiền hàng và kiểm tra tiền trả lại nhé.
 
 ## Cùng khám phá
 
-Ở Việt Nam, ta tính tiền bằng đơn vị **đồng**. Em thường thấy những tờ tiền trong bảng dưới đây. Cột bên phải cho biết mỗi tờ bằng bao nhiêu **nghìn** đồng. Có cột ấy, việc đếm tiền nhẹ đi nhiều, vì ta chỉ cần cộng những số nhỏ.
+Ở Việt Nam, đơn vị tiền là **đồng**. Em thử nhìn hai cột trong bảng dưới đây. Với mỗi tờ tiền, cột bên phải cho biết mệnh giá của tờ ấy là bao nhiêu **nghìn** đồng. Em thấy cộng các số ở cột nào dễ hơn?
 
 | Tờ tiền (đồng) | Bằng bao nhiêu nghìn đồng |
 |---|---|
@@ -37,7 +37,7 @@ Thử một ví dụ nhỏ. Mẹ cho Nam hai tờ $5\,000$ đồng và một t�
 
 Vậy Nam có $12$ nghìn đồng, tức là $12\,000$ đồng. Em để ý nhé: ta cộng các số nhỏ trước, rồi mới thêm chữ "nghìn" vào cuối. Làm vậy đỡ phải cộng những số dài.
 
-Ta quay lại cuốn sổ của Nam ở đầu bài. Nam đưa $20$ nghìn đồng, tiền hàng là $12$ nghìn đồng. Em nhìn trên tia số: muốn đi từ $12$ lên $20$ thì cần thêm bao nhiêu nghìn?
+Quay lại cuốn sổ của Nam nhé. Nam đưa $20$ nghìn đồng để mua cuốn sổ giá $12$ nghìn đồng. Trên tia số, em đi từ $12$ đến $20$ thì phải đi thêm bao nhiêu đơn vị?
 
 :::graph Trên tia số (đơn vị: nghìn đồng): từ 12 lên 20 cần thêm 8
 alt: Tia số từ 0 đến 24 tính theo nghìn đồng, đánh dấu điểm 12 và điểm 20; đoạn từ 12 đến 20 dài 8 nghìn
@@ -75,7 +75,7 @@ Vậy Mai có $19\,000$ đồng.
 **Kiểm tra.** $10\,000+5\,000+2\,000+2\,000=19\,000$. Khớp.
 :::
 
-Ví dụ sau có nhiều tờ tiền hơn. Em đừng lo, cách làm vẫn y như vừa rồi.
+Lần này có nhiều tờ hơn. Em thử gom các tờ có cùng mệnh giá lại xem sao.
 
 :::example Đếm nhiều tờ tiền
 Hà có hai tờ $20\,000$ đồng, một tờ $5\,000$ đồng, một tờ $2\,000$ đồng và một tờ $1\,000$ đồng. Hỏi Hà có bao nhiêu tiền?
@@ -87,7 +87,7 @@ $$40+5+2+1=48\ \text{(nghìn đồng)}.$$
 Vậy Hà có $48\,000$ đồng.
 :::
 
-Ra tiệm mua nhiều món thì phải tính tiền hàng. Em thử xem.
+Nếu mua nhiều món, em sẽ cộng những khoản nào?
 
 :::example Tiền hàng
 Nam mua một quyển vở giá $7\,000$ đồng, một cái bút giá $4\,000$ đồng và một cục tẩy giá $2\,000$ đồng. Hỏi Nam phải trả bao nhiêu tiền?
@@ -109,7 +109,7 @@ Vậy người bán trả lại cô Lan $15\,000$ đồng.
 **Kiểm tra.** $35\,000+15\,000=50\,000$. Khớp với tiền đưa.
 :::
 
-Còn một tình huống nữa hay gặp: em có sẵn một số tiền, và phải xem số tiền ấy có đủ để mua hay không.
+Trước khi mua, em thử so sánh số tiền mình có với giá món đồ. Liệu em có đủ tiền không?
 
 :::example Có đủ tiền không?
 Lan có $30\,000$ đồng. Lan muốn mua một con gấu bông giá $18\,000$ đồng và một hộp bút giá $15\,000$ đồng. Lan có đủ tiền không? Nếu không đủ thì thiếu bao nhiêu?
@@ -147,13 +147,13 @@ Chỗ này nhiều bạn hay nhầm. Em cứ thử lại bằng phép cộng là
 
 - Đơn vị tiền Việt Nam là **đồng**. Có các tờ $1\,000$, $2\,000$, $5\,000$, $10\,000$, $20\,000$, $50\,000$, $100\,000$ đồng.
 - Muốn đếm tiền, đổi mỗi tờ ra nghìn đồng rồi cộng. Ví dụ: $5+5+2=12$ nghìn, tức là $12\,000$ đồng.
-- Tiền hàng: cộng giá các món. Tiền trả lại $=$ tiền đưa $-$ tiền hàng.
+- Cộng giá các món để biết tiền hàng. Tiền trả lại $=$ tiền đưa $-$ tiền hàng.
 - Em có thể thử lại bằng phép cộng: tiền hàng $+$ tiền trả lại $=$ tiền đưa. Nhớ ghi đơn vị đồng.
-Giờ em đã trả lời được câu hỏi ở đầu bài: lấy tiền đưa trừ tiền hàng là ra tiền trả lại. Em làm thêm vài bài luyện tập để tính tiền cho thật quen tay nhé.
+Em thử làm người bán hàng nhé. Sau khi tính tiền trả lại cho Nam, em có thể dùng phép cộng nào để kiểm tra?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong mỗi nhóm tiền có những loại tờ nào?
+**Gợi ý cho bài đầu.** Mỗi nhóm có mấy tờ? Mỗi tờ bao nhiêu nghìn đồng?
 
 :::exercise
 Em đếm số tiền:
@@ -168,7 +168,7 @@ b) Một tờ $10\,000$ đồng, một tờ $2\,000$ đồng và một tờ $1\,
 **Kiến thức:** đổi mỗi tờ ra nghìn đồng rồi cộng.
 
 **Gợi ý các bước:**
-1. Viết số nghìn của từng tờ.
+1. Ghi số nghìn đồng dưới từng tờ.
 2. Cộng lại rồi viết thêm "nghìn đồng".
 
 ::solution
@@ -196,7 +196,7 @@ b) Một cuốn truyện giá $15\,000$ đồng và một cây bút chì giá $3
 **Kiến thức:** đếm tiền thì đổi ra nghìn rồi cộng; tiền hàng của nhiều món thì cộng giá từng món.
 
 **Gợi ý các bước:**
-1. Câu a): $20+20+10$ nghìn.
+1. Ở câu a), em cộng đủ cả ba tờ nhé. Ta có $20+20+10$ nghìn đồng.
 2. Câu b): $15\,000+3\,000$.
 
 ::solution
@@ -226,7 +226,7 @@ b) Nam đi mua sách vào tháng $5$. Tháng $5$ có bao nhiêu ngày?
 
 **Gợi ý các bước:**
 1. Câu a): cộng thêm $10$ phút vào $15$ phút.
-2. Câu b): xem tháng $5$ thuộc nhóm tháng nào.
+2. Câu b) Hãy tìm tháng $5$ trong bảng số ngày của các tháng.
 
 ::solution
 Bài giải
@@ -251,7 +251,7 @@ b) Bố đưa $20\,000$ đồng, được trả lại $6\,000$ đồng. Bố đ�
 **Kiến thức:** tiền trả lại $=$ tiền đưa $-$ tiền hàng. Từ đó, tiền hàng $=$ tiền đưa $-$ tiền trả lại.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Ở mỗi câu, em đã biết hai khoản tiền nào?
 2. Câu a): đi tìm tiền trả lại. Câu b): đi tìm tiền hàng.
 3. Thử lại bằng phép cộng.
 
@@ -279,10 +279,10 @@ a) Mai có $25\,000$ đồng, dì cho thêm $10\,000$ đồng. Mai có tất c�
 b) Mai có $35\,000$ đồng, mua một quyển sách hết $28\,000$ đồng. Mai còn lại bao nhiêu tiền?
 
 ::hint
-**Kiến thức:** "có thêm", "tất cả" thì cộng; "mua hết", "còn lại" thì trừ.
+**Kiến thức:** khi dì cho thêm tiền, số tiền của Mai tăng lên. Khi Mai dùng tiền mua sách, số tiền còn lại giảm đi.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Ở câu nào Mai có thêm tiền? Ở câu nào Mai tiêu tiền?
 2. Chọn phép tính rồi tính.
 
 ::solution
@@ -310,7 +310,7 @@ b) Tú: "Tú đưa $50\,000$ đồng, mua hàng hết $31\,000$ đồng. Tiền 
 **Kiến thức:** đếm đủ từng tờ tiền; tiền trả lại bằng tiền đưa trừ tiền hàng.
 
 **Gợi ý các bước:**
-1. Câu a): đếm xem có mấy tờ tiền, lời giải cộng mấy tờ.
+1. Câu a) Em đối chiếu từng tờ tiền với từng số hạng. Hà đã đếm đủ chưa?
 2. Câu b): tiền trả lại có thể nhiều hơn tiền đưa không?
 
 ::solution
@@ -346,7 +346,7 @@ b) Người bán trả lại An bao nhiêu tiền?
 **Kiến thức:** tiền hàng là tổng giá các món; tiền trả lại $=$ tiền đưa $-$ tiền hàng.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì? Tìm giá bánh mì và giá sữa trong bảng.
+1. Dò theo dòng bánh mì và dòng sữa để tìm đúng giá của từng món.
 2. Câu a): cộng hai giá. Câu b): lấy $50\,000$ trừ tiền hàng.
 3. Thử lại bằng phép cộng.
 
@@ -380,7 +380,7 @@ c) Mẹ cho Hùng thêm một tờ $20\,000$ đồng. Bây giờ Hùng có đủ
 
 **Gợi ý các bước:**
 1. Ba tờ $2\,000$ đồng là bao nhiêu nghìn?
-2. Tính số tiền Hùng có, rồi lấy $45\,000$ trừ đi.
+2. Cộng tiền của Hùng rồi lấy $45\,000$ trừ đi số tiền đó.
 3. Câu c): cộng thêm $20\,000$ rồi so sánh với $45\,000$.
 
 ::solution

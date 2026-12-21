@@ -11,15 +11,15 @@ minutes: 20
 - State the number of days in each month and in a year, and find the number of days in several months in a row.
 :::
 
-Nam's class (made-up numbers) starts lessons at $30$ minutes past $7$. This morning Nam arrives at school at $15$ minutes past $7$. How many minutes early is Nam?
+Imagine Nam’s class starts at $30$ minutes past $7$. This morning he gets to school at $15$ minutes past $7$. How many minutes early is he?
 
-To answer, you need to read a clock with confidence and know how to find how long it is between two times. After that you will meet larger units of time: months and years.
+How far does the minute hand travel between the time Nam arrives and the start of class? Once you can read the clock, we’ll look at a calendar to explore months and years.
 
 ## Telling the time
 
 ### Let's explore
 
-A clock face has $12$ numbers. The short hand shows the hour and the long hand shows the minutes. Look at the clock when Nam arrives at school.
+A clock face has $12$ numbers. The short hand shows the hour and the long hand shows the minutes. Where is each hand when Nam arrives?
 
 :::diagram A clock showing $15$ minutes past $7$
 alt: A clock face with the short hand near 7 and the long hand pointing at 3
@@ -59,7 +59,7 @@ Why are the numbers $5$ minutes apart? Because the long hand makes one full turn
 
 When the long hand has passed $6$, you can also say the time with "to": $50$ minutes past $8$ is $10$ minutes to $9$, because from $50$ minutes past $8$ to $9$ o'clock there are $60-50=10$ minutes.
 
-Look at another clock.
+Try reading this clock both ways.
 
 :::diagram The clock in the example
 alt: A clock face with the short hand between 4 and 5 and the long hand pointing at 7
@@ -91,7 +91,7 @@ What time does the clock in the picture show? Read it in two ways.
 So the clock shows $35$ minutes past $4$. From $35$ minutes past $4$ to $5$ o'clock there are $60-35=25$ minutes, so we can also say $25$ minutes to $5$.
 :::
 
-Now find how long it is between two times.
+How long does the film last?
 
 :::example A film
 A film (made-up numbers) is shown from $45$ minutes past $8$ to $20$ minutes past $10$. How long is the film?
@@ -127,7 +127,7 @@ Answer: $5$ minutes past $8$.
 
 ## Months and years
 
-A year has $12$ months. The months do not all have the same number of days. Use this table to remember them:
+A year has $12$ months. Which months are the longest? See if you can spot them in the table.
 
 | Number of days | Months |
 |:-:|:--|
@@ -149,7 +149,7 @@ Which of the months $3$, $6$, $8$, $11$ have $30$ days?
 So month $6$ (June) and month $11$ (November) have $30$ days.
 :::
 
-We add to find the number of days in several months in a row.
+Which numbers would you add to find how many days are in several months in a row?
 
 :::example The summer holiday
 The summer holiday of a school (made-up numbers) starts on day $1$ of month $6$ (June) and ends at the end of day $31$ of month $8$ (August). How many days is the summer holiday?
@@ -186,12 +186,12 @@ $$30+31+31=92\ \text{(days)}.$$
 
 - The short hand shows the hours and the long hand shows the minutes. If the long hand points at $n$, it is $n\times5$ minutes; $1$ hour $=60$ minutes.
 - "Minutes to": $50$ minutes past $8$ is $10$ minutes to $9$, because $60-50=10$.
-- To find how long it is between two times, split it into parts (to the next hour, then the whole hours, then the extra minutes) and add them up.
-- A year has $12$ months: months with $31$ days, with $30$ days, and month $2$ with $28$ or $29$ days. A year has $365$ days, and a leap year has $366$ days.
+- To find how much time has passed, break it into shorter stretches that are easy to count. Then add them up.
+- A year has $12$ months. Some have $31$ days and some have $30$. February, month $2$, has $28$ or $29$ days. An ordinary year has $365$ days and a leap year has $366$.
 
 ## Practice
 
-**A question to start with.** Which number has the hour hand just passed?
+**A question to start with.** Look at the short hand. Which number has it just passed?
 
 :::exercise
 The short hand of a clock is between $5$ and $6$, and the long hand points at $6$. What time does the clock show?
@@ -201,7 +201,7 @@ The short hand of a clock is between $5$ and $6$, and the long hand points at $6
 
 **Steps:**
 1. Which number has the short hand passed?
-2. Work out the minutes from the number the long hand points at.
+2. Count in fives up to the number the long hand points to.
 
 ::solution
 The short hand is between $5$ and $6$, so it has passed $5$ but has not reached $6$; the hour is $5$.
@@ -221,7 +221,7 @@ The short hand of a clock is close to $8$ but has not reached $8$, and the long 
 **What you need:** the short hand has not reached $8$, so it is not yet $8$ o'clock.
 
 **Steps:**
-1. What hour and how many minutes does the clock show?
+1. Read the hour first. How many minutes have passed since then?
 2. How many minutes are there until $8$ o'clock?
 
 ::solution
@@ -248,7 +248,7 @@ Write $40$ minutes past $6$ using "to".
 
 **Steps:**
 1. What is the next hour?
-2. How many minutes are there until that hour?
+2. How many more minutes will take you to that hour?
 
 ::solution
 To say a time using "to", we take the next hour and subtract the minutes that are missing.
@@ -271,7 +271,7 @@ Change: $1$ hour $25$ minutes $=\ ?$ minutes.
 
 **Steps:**
 1. Change $1$ hour to minutes.
-2. Add $25$ minutes.
+2. Now add the extra $25$ minutes.
 
 ::solution
 We have $1$ hour $=60$ minutes.
@@ -291,7 +291,7 @@ A film (made-up numbers) is shown from $10$ minutes past $9$ to $55$ minutes pas
 **What you need:** split the time into parts that are easy to work out.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Find the start and finish times.
 2. How long is it from $10$ minutes past $9$ to $10$ minutes past $10$? How many more minutes to $55$ minutes past $10$?
 3. Check by working in minutes.
 
@@ -319,7 +319,7 @@ Which of the months $4$, $7$, $9$, $12$ have $31$ days?
 **What you need:** use the table of the number of days in each month.
 
 **Steps:**
-1. Find each month in the table.
+1. Look up each month in turn.
 2. Choose the months with $31$ days.
 
 ::solution
@@ -339,9 +339,9 @@ The first term of a school (made-up numbers) starts on day $1$ of month $9$ and 
 **What you need:** add the days in months $9$, $10$, $11$, $12$.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which months do you need to include?
 2. Find the days in each month from the table.
-3. Add them up.
+3. Add the days together.
 
 ::solution
 Solution
@@ -392,7 +392,7 @@ Remember the lesson on dividing by a one-digit number. A year usually has $365$ 
 **What you need:** divide $365$ by $7$; the quotient is the number of weeks and the remainder is the days left over.
 
 **Steps:**
-1. Work out $365\div7$.
+1. Work out $365\div7$ to find the number of full weeks.
 2. Check: quotient $\times7+$ remainder.
 
 ::solution
@@ -415,7 +415,7 @@ Day $1$ of month $3$ (March) is a Monday. What day of the week is day $1$ of mon
 
 **Steps:**
 1. How many days are there from day $1$ of month $3$ to day $1$ of month $4$?
-2. Divide that number of days by $7$ and look at the remainder.
+2. Divide by $7$. Count forward by the number of days left over.
 
 ::solution
 Month $3$ (March) has $31$ days, so from day $1$ of month $3$ to day $1$ of month $4$ (April) there are $31$ days.
