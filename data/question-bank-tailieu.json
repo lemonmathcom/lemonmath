@@ -1160,6 +1160,66 @@
    "grade": 0,
    "href": "",
    "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ I – MÔN TOÁN LỚP 11 – SỞ GD&ĐT TỈNH BÀ RỊA – VŨNG TÀU, TRƯỜNG THPT NGUYỄN HUỆ"
+  },
+  "2yslrq": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KÌ I TOÁN 7 NĂM HỌC 2025 - 2026 TRƯỜNG THCS HÒA HẬU – UBND XÃ NAM LÍ - TRƯỜNG THCS HÒA HẬU"
+  },
+  "37yvjy": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì II năm học 2025-2026 môn Toán 7 trường TH & THCS Quang Hanh"
+  },
+  "3ii4wv": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì II năm học 2025 - 2026 môn Toán 8 trường TH&THCS Quang Hanh"
+  },
+  "64gvzc": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ II, NĂM HỌC 2025-2026 - Môn: TOÁN. Lớp 8 – TRƯỜNG TRUNG HỌC CƠ SỞ TIÊN THỦY"
+  },
+  "6l4dav": {
+   "grade": 0,
+   "href": "",
+   "title": "Kiểm tra giữa học kì I năm học 2025-2026 môn Toán 6 – Trường TH&THCS Quang Hanh"
+  },
+  "7tf3y5": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA, ĐÁNH GIÁ CUỐI HỌC KÌ I, NĂM HỌC 2025-2026 MÔN: TOÁN - KHỐI 7"
+  },
+  "arwqe7": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KÌ I TOÁN 7 NĂM HỌC 2025 - 2026 – TRƯỜNG THCS HÒA HẬU"
+  },
+  "cscgwl": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2025 – 2026 MÔN TOÁN HỌC 9 – UBND XÃ SUỐI HIỆP - TRƯỜNG TH&THCS SUỐI TIÊN"
+  },
+  "dzetc3": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2025 - 2026 MÔN: TOÁN - LỚP 8 – UBND PHƯỜNG HIỆP BÌNH - TRƯỜNG THCS NGÔ CHÍ QUỐC"
+  },
+  "e2op2f": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "fbf4lb": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KỲ I, NĂM HỌC 2025-2026 MÔN: TOÁN – KHỐI 10 – SỞ GD&ĐT THỪA THIÊN HUẾ, TRƯỜNG THPT PHÚ LỘC"
+  },
+  "fiau4r": {
+   "grade": 0,
+   "href": "",
+   "title": "MA TRẬN ĐỀ KIỂM TRA CUỐI KÌ II NĂM HỌC 2025-2026 Môn: TOÁN Lớp 11 – TRƯỜNG TRUNG HỌC PHỔ THÔNG NGŨ HÀNH SƠN"
   }
  },
  "questions": [
@@ -82661,6 +82721,1350 @@
    "options": [],
    "answer": "5",
    "solution": "$PQ // (BCD) \\Rightarrow PQ // BD \\Rightarrow AQ/AD = AP/AB = 2/3$. $a=2, b=3, T=5$.",
+   "variant": false
+  },
+  {
+   "code": "2yslrq",
+   "anchor": "2yslrq-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/congruent-triangles-sss",
+   "skill": "Tam giác bằng nhau",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC = \\Delta DEF$. Biết $AB = 6\\text{ cm}; EF = 10\\text{ cm}; AC = 12\\text{ cm}$. Độ dài cạnh BC là",
+   "options": [
+    "$6\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$16\\text{ cm}$",
+    "$10\\text{ cm}$"
+   ],
+   "answer": "D",
+   "solution": "Vì $\\Delta ABC = \\Delta DEF$ nên ta có các cặp cạnh tương ứng bằng nhau: $BC = EF$. Mà $EF = 10\\text{ cm}$ nên $BC = 10\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "2yslrq",
+   "anchor": "2yslrq-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng các góc trong tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ có $\\widehat{ACB} = 80^\\circ, \\widehat{BAC} = 60^\\circ$. Số đo góc ABC là:",
+   "options": [
+    "$60^\\circ$",
+    "$120^\\circ$",
+    "$90^\\circ$",
+    "$40^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Áp dụng định lí tổng ba góc trong một tam giác cho $\\Delta ABC$, ta có:\n$\\widehat{ABC} + \\widehat{BAC} + \\widehat{ACB} = 180^\\circ$\n$\\widehat{ABC} + 60^\\circ + 80^\\circ = 180^\\circ$\n$\\widehat{ABC} + 140^\\circ = 180^\\circ$\n$\\widehat{ABC} = 180^\\circ - 140^\\circ = 40^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "2yslrq",
+   "anchor": "2yslrq-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bộ ba nào sau đây có thể là độ dài ba cạnh của một tam giác?",
+   "options": [
+    "$2{,}3\\text{ cm}; 2{,}4\\text{ cm}; 4{,}7\\text{ cm}$",
+    "$4\\text{ cm}; 5\\text{ cm}; 6\\text{ cm}$",
+    "$7\\text{ cm}; 4\\text{ cm}; 2\\text{ cm}$",
+    "$2\\text{ cm}; 2\\text{ cm}; 5\\text{ cm}$"
+   ],
+   "answer": "B",
+   "solution": "Xét bộ ba $4\\text{ cm}; 5\\text{ cm}; 6\\text{ cm}$, ta thấy $4 + 5 > 6$ (thỏa mãn bất đẳng thức tam giác). Các bộ ba còn lại đều vi phạm bất đẳng thức tam giác (tổng hai cạnh nhỏ không lớn hơn cạnh lớn).",
+   "variant": false
+  },
+  {
+   "code": "2yslrq",
+   "anchor": "2yslrq-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/rational-number-operations",
+   "skill": "Số nghịch đảo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nghịch đảo của $-\\dfrac{7}{9}$ là:",
+   "options": [
+    "$\\dfrac{9}{7}$",
+    "$\\dfrac{7}{9}$",
+    "$-\\dfrac{7}{9}$",
+    "$-\\dfrac{9}{7}$"
+   ],
+   "answer": "D",
+   "solution": "Số nghịch đảo của $-\\dfrac{7}{9}$ là $-\\dfrac{9}{7}$.",
+   "variant": false
+  },
+  {
+   "code": "37yvjy",
+   "anchor": "37yvjy-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/triangle-inequality",
+   "skill": "Bất đẳng thức tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bộ ba số nào trong các bộ ba số sau không thể là độ dài ba cạnh của một tam giác:",
+   "options": [
+    "$8\\text{cm}, 32\\text{cm}, 39\\text{cm}$",
+    "$8\\text{cm}, 8\\text{cm}, 2\\text{cm}$",
+    "$8\\text{cm}, 8\\text{cm}, 8\\text{cm}$",
+    "$8\\text{cm}, 4\\text{cm}, 4\\text{cm}$"
+   ],
+   "answer": "D",
+   "solution": "Xét bộ ba số $8\\text{cm}, 4\\text{cm}, 4\\text{cm}$, ta có $4 + 4 = 8$, vi phạm bất đẳng thức tam giác (tổng hai cạnh phải lớn hơn cạnh còn lại). Do đó bộ ba này không thể là độ dài ba cạnh của một tam giác.",
+   "variant": false
+  },
+  {
+   "code": "3d4qiv",
+   "anchor": "3d4qiv-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/monomials",
+   "skill": "Nhận biết đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các biểu thức sau, biểu thức nào là đơn thức?",
+   "options": [
+    "$x^2y^3$",
+    "$x^2+y^3$",
+    "$x^2-y^3$",
+    "$\\dfrac{x^2}{y^3}$"
+   ],
+   "answer": "A",
+   "solution": "Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến.\nBiểu thức $x^2y^3$ là đơn thức.\nVậy chọn A.",
+   "variant": false
+  },
+  {
+   "code": "3d4qiv",
+   "anchor": "3d4qiv-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g8/cubes-of-sums-differences",
+   "skill": "Hằng đẳng thức lập phương",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Viết biểu thức $A^3 + 3A^2B + 3AB^2 + B^3$ về dạng tích ta được:",
+   "options": [
+    "$(A + B)^3$",
+    "$(A - B)^3$",
+    "$(A - B)(A^2 + AB + B^2)$",
+    "$(A + B)(A^2 - AB + B^2)$"
+   ],
+   "answer": "A",
+   "solution": "Theo hằng đẳng thức lập phương của một tổng, ta có: $A^3 + 3A^2B + 3AB^2 + B^3 = (A + B)^3$.\nVậy chọn A.",
+   "variant": false
+  },
+  {
+   "code": "3ii4wv",
+   "anchor": "3ii4wv-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g8/experimental-theoretical-probability",
+   "skill": "Xác suất thực nghiệm",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nếu tung một đồng xu $13$ lần liên tiếp; có $9$ lần xuất hiện mặt N thì xác suất thực nghiệm xuất hiện mặt S bằng bao nhiêu?",
+   "options": [
+    "$\\dfrac{4}{13}$",
+    "$\\dfrac{13}{9}$",
+    "$\\dfrac{9}{13}$",
+    "$\\dfrac{13}{4}$"
+   ],
+   "answer": "A",
+   "solution": "Số lần xuất hiện mặt S là: $13 - 9 = 4$ lần.\nXác suất thực nghiệm xuất hiện mặt S là: $\\dfrac{4}{13}$.",
+   "variant": false
+  },
+  {
+   "code": "3jycnr",
+   "anchor": "3jycnr-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Nhận biết phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào dưới đây là phương trình bậc hai một ẩn?",
+   "options": [
+    "$3x^2 - 2x + 1 = 0$",
+    "$2x^2 - 3y - 2022 = 0$",
+    "$3x + \\dfrac{1}{x} - 5 = 0$",
+    "$4x - 1 = 0$"
+   ],
+   "answer": "A",
+   "solution": "Phương trình bậc hai một ẩn có dạng $ax^2 + bx + c = 0$ (với $a \\neq 0$). Do đó phương trình $3x^2 - 2x + 1 = 0$ là phương trình bậc hai một ẩn.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phương trình nào dưới đây là phương trình bậc hai một ẩn?",
+   "options": [
+    "$4x^4 - 4x^2 + 1 = 0$",
+    "$x^2 + \\dfrac{2}{x^2} - x - 1 = 0$",
+    "$x^2 + 4x + 3 = 0$",
+    "$2x + 1 = 0$"
+   ],
+   "answer": "C",
+   "solution": "Phương trình bậc hai một ẩn có dạng $ax^2 + bx + c = 0$ với $a \\neq 0$.\nPhương trình $x^2 + 4x + 3 = 0$ là phương trình bậc hai một ẩn.\nVậy chọn phương án C.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/g9-equation-word-problems",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một cửa hàng bán một sản phẩm với giá niêm yết là $x$ đồng. Nhân dịp khai trương, cửa hàng giảm giá $15\\%$ trên giá niêm yết. Biểu thức nào sau đây biểu thị số tiền khách hàng phải trả (đã giảm giá)?",
+   "options": [
+    "$1{,}15x$",
+    "$0{,}85x$",
+    "$x - 15$",
+    "$0{,}15x$"
+   ],
+   "answer": "B",
+   "solution": "Số tiền được giảm giá là $15\\%x = 0{,}15x$.\nSố tiền khách hàng phải trả là $x - 0{,}15x = 0{,}85x$.\nVậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/random-experiments-sample-space",
+   "skill": "Xác suất biến cố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Lớp 9A2 có $35$ bạn, trong đó có $15$ nữ. Cô giáo chọn ngẫu nhiên một bạn làm sao đỏ. Xác suất cô chọn trúng một bạn nam là:",
+   "options": [
+    "$\\dfrac{3}{7}$",
+    "$\\dfrac{4}{7}$",
+    "$\\dfrac{2}{7}$",
+    "$1$"
+   ],
+   "answer": "B",
+   "solution": "Số học sinh nam trong lớp là $35 - 15 = 20$ (bạn).\nXác suất chọn trúng một bạn nam là $\\dfrac{20}{35} = \\dfrac{4}{7}$.\nVậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/acute-angle-trig-ratios",
+   "skill": "Tỉ số lượng giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Xét tam giác $ABC$ vuông tại $B$. Khẳng định nào sau đây sai?",
+   "options": [
+    "$\\sin C = \\dfrac{AB}{AC}$",
+    "$\\sin C = \\dfrac{AB}{BC}$",
+    "$\\cos C = \\dfrac{BC}{AC}$",
+    "$\\tan C = \\dfrac{AB}{BC}$"
+   ],
+   "answer": "B",
+   "solution": "Vì $AC$ là cạnh huyền nên $\\sin C=\\dfrac{AB}{AC}$, còn $\\dfrac{AB}{BC}=\\tan C$. Do đó B sai.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/circumcircle-incircle",
+   "skill": "Đường tròn nội tiếp",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Hình vuông $ABCD$ nội tiếp đường tròn $(O; 2\\text{ cm})$. Độ dài bán kính đường tròn nội tiếp hình vuông $ABCD$ bằng",
+   "options": [
+    "$1\\text{ cm}$.",
+    "$2\\text{ cm}$.",
+    "$2\\sqrt{2}\\text{ cm}$.",
+    "$\\sqrt{2}\\text{ cm}$."
+   ],
+   "answer": "D",
+   "solution": "Đường chéo hình vuông bằng đường kính $4\\text{ cm}$. Cạnh bằng $2\\sqrt2\\text{ cm}$ nên bán kính đường tròn nội tiếp bằng $\\sqrt2\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "45zsfm",
+   "anchor": "45zsfm-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g9/two-circle-positions",
+   "skill": "Vị trí tương đối của hai đường tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hai đường tròn $(O; 5\\text{ cm})$ và $(O'; 2\\text{ cm})$. Biết $OO' = 3\\text{ cm}$. Vị trí tương đối của hai đường tròn là",
+   "options": [
+    "Tiếp xúc ngoài.",
+    "Tiếp xúc trong.",
+    "Cắt nhau.",
+    "Đựng nhau."
+   ],
+   "answer": "B",
+   "solution": "Ta có $R - r = 5 - 2 = 3\\text{ cm}$.\nVì $OO' = R - r = 3\\text{ cm}$ nên hai đường tròn tiếp xúc trong.\nVậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "47bsl2",
+   "anchor": "47bsl2-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g12/max-min-values",
+   "skill": "GTLN, GTNN trên đoạn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trên đoạn $[0; 4]$, hàm số $y = x^3 + 2x^2 - 7x$ đạt giá trị nhỏ nhất tại điểm",
+   "options": [
+    "$x = -1$",
+    "$x = 2$",
+    "$x = 1$",
+    "$x = -2$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $y^\\prime=(x-1)(3x+7)$. Trên đoạn đã cho, đạo hàm đổi dấu từ âm sang dương tại $x=1$ nên hàm đạt giá trị nhỏ nhất tại đó.",
+   "variant": false
+  },
+  {
+   "code": "47bsl2",
+   "anchor": "47bsl2-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g12/vector-coordinate-operations",
+   "skill": "Biểu diễn vectơ qua i, j, k",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho $\\vec{a} = (1; -2; 3)$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "$\\vec{a} = -3\\vec{i} + 2\\vec{j} - \\vec{k}$",
+    "$\\vec{a} = -\\vec{i} + 2\\vec{j} + 3\\vec{k}$",
+    "$\\vec{a} = \\vec{i} - 2\\vec{j} + 3\\vec{k}$",
+    "$\\vec{a} = -\\vec{i} + 2\\vec{j} - 3\\vec{k}$"
+   ],
+   "answer": "C",
+   "solution": "Vectơ $\\vec{a} = (x; y; z) = x\\vec{i} + y\\vec{j} + z\\vec{k}$. Vậy $\\vec{a} = 1\\vec{i} - 2\\vec{j} + 3\\vec{k}$.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Tọa độ điểm và đồ thị",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Điểm $A(3; 18)$ thuộc đồ thị hàm số $y = 2x^2$ thì điểm đối xứng của A qua trục đối xứng của đồ thị là:",
+   "options": [
+    "$(-3; 18)$",
+    "$(3; -18)$",
+    "$(-3; -18)$",
+    "$(18; 3)$"
+   ],
+   "answer": "A",
+   "solution": "Đồ thị hàm số $y = 2x^2$ nhận trục tung làm trục đối xứng. Điểm đối xứng của điểm $A(x_A; y_A)$ qua trục tung có tọa độ là $(-x_A; y_A)$. Do đó điểm đối xứng của $A(3; 18)$ qua trục tung là $(-3; 18)$.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Nghiệm của phương trình bậc hai",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phương trình nào sau đây nhận $x = 1$ và $x = -3$ làm nghiệm?",
+   "options": [
+    "$2x^2 + 6 = 0$",
+    "$x^2 + 2x + 3 = 0$",
+    "$x^2 + 2x - 3 = 0$",
+    "$x^2 - 2x - 3 = 0$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $(x-1)(x+3)=x^2+2x-3$. Vì vậy phương trình ở C có hai nghiệm đã cho.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Nhẩm nghiệm phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bằng cách nhẩm nghiệm, hãy tìm nghiệm của phương trình $x^2 + 10x + 9 = 0$.",
+   "options": [
+    "$x_1 = -1$ và $x_2 = -9$",
+    "$x_1 = 1$ và $x_2 = 9$",
+    "$x_1 = -1$ và $x_2 = 9$",
+    "$x_1 = 1$ và $x_2 = -9$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $x^2+10x+9=(x+1)(x+9)$ nên hai nghiệm là $-1$ và $-9$.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/quadratic-equations",
+   "skill": "Giải phương trình bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Giải phương trình $x^2 + 4x + 4 = 0$ bằng máy tính cầm tay, ta được:",
+   "options": [
+    "$x_1 = 2, x_2 = -2$",
+    "Nghiệm kép $x_1 = x_2 = 2$",
+    "Nghiệm kép $x_1 = x_2 = -2$",
+    "Vô nghiệm."
+   ],
+   "answer": "C",
+   "solution": "Phương trình $x^2 + 4x + 4 = 0$ tương đương với $(x + 2)^2 = 0$, suy ra nghiệm kép $x_1 = x_2 = -2$.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g9/regular-polygons",
+   "skill": "Đa giác đều và đường tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Hình vuông có bán kính đường tròn ngoại tiếp bằng $5\\text{ cm}$. Độ dài cạnh hình vuông là:",
+   "options": [
+    "$5\\sqrt{2}\\text{ cm}$",
+    "$\\dfrac{5\\sqrt{2}}{2}\\text{ cm}$",
+    "$10\\sqrt{2}\\text{ cm}$",
+    "$20\\sqrt{2}\\text{ cm}$"
+   ],
+   "answer": "A",
+   "solution": "Bán kính đường tròn ngoại tiếp hình vuông cạnh $a$ là $R = \\dfrac{a\\sqrt{2}}{2}$. Suy ra cạnh hình vuông là $a = R\\sqrt{2} = 5\\sqrt{2}\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "4j4353",
+   "anchor": "4j4353-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/cubes-of-sums-differences",
+   "skill": "Hằng đẳng thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khai triển biểu thức $(x + y)^3$ ta được kết quả là:",
+   "options": [
+    "$x^3 - 3x^2y + 3xy^2 + y^3$",
+    "$x^3 - 3x^2y - 3xy^2 + y^3$",
+    "$x^3 + 3x^2y + 3xy^2 + y^3$",
+    "$x^3 - 3x^2y - 3xy^2 - y^3$"
+   ],
+   "answer": "C",
+   "solution": "Áp dụng hằng đẳng thức lập phương của một tổng: $(x + y)^3 = x^3 + 3x^2y + 3xy^2 + y^3$.",
+   "variant": false
+  },
+  {
+   "code": "5wurtp",
+   "anchor": "5wurtp-013-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Đa thức một biến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đa thức nào sau đây là đa thức một biến?",
+   "options": [
+    "$x^2y + 3x - 5$",
+    "$2xy - 3x + 1$",
+    "$2x^3 - 3x + 1$",
+    "$2x^3 - 4z + 1$"
+   ],
+   "answer": "C",
+   "solution": "Đa thức một biến là đa thức chỉ chứa một biến (ở đây là biến $x$). Do đó đa thức $2x^3 - 3x + 1$ là đa thức một biến.",
+   "variant": false
+  },
+  {
+   "code": "64gvzc",
+   "anchor": "64gvzc-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/similar-triangles",
+   "skill": "Tỉ số đồng dạng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC \\sim \\Delta DEF$ theo tỉ số đồng dạng $k = \\dfrac{1}{3}$, biết $AB = 9$ cm, khi đó $DE$ bằng",
+   "options": [
+    "3 cm",
+    "6 cm",
+    "12 cm",
+    "27 cm"
+   ],
+   "answer": "D",
+   "solution": "Vì $\\Delta ABC \\sim \\Delta DEF$ theo tỉ số $k = \\dfrac{AB}{DE} = \\dfrac{1}{3}$, nên $\\dfrac{9}{DE} = \\dfrac{1}{3} \\Rightarrow DE = 9 \\cdot 3 = 27$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các số $23\\,755$; $10\\,230$; $17\\,280$; $18\\,711$. Số nào chia hết cho cả $2$; $3$; $5$; $9$?",
+   "options": [
+    "$23\\,755$",
+    "$10\\,230$",
+    "$18\\,711$",
+    "$17\\,280$"
+   ],
+   "answer": "D",
+   "solution": "Số cần tìm phải có chữ số tận cùng bằng $0$ và tổng chữ số chia hết cho $9$. Chỉ có $17\\,280$ thỏa mãn vì $1+7+2+8+0=18$.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình chữ nhật",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chữ nhật $ABCD$ có $AB = 5\\text{ cm}$, $BC = 2\\text{ cm}$ thì:",
+   "options": [
+    "$CD = 5\\text{ cm}$",
+    "$CD = 2\\text{ cm}$",
+    "$CD = 3\\text{ cm}$",
+    "$CD = 7\\text{ cm}$"
+   ],
+   "answer": "A",
+   "solution": "Trong hình chữ nhật, hai cạnh đối bằng nhau. Cạnh $CD$ đối diện với cạnh $AB$ nên $CD = AB = 5\\text{ cm}$. Vậy ta chọn phương án A.",
+   "variant": false
+  },
+  {
+   "code": "7jcydf",
+   "anchor": "7jcydf-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/cylinders-and-cones",
+   "skill": "Diện tích xung quanh hình trụ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một hình trụ có bán kính đáy $2\\text{cm}$, chiều cao $5\\text{cm}$. Diện tích xung quanh là:",
+   "options": [
+    "$10\\pi$",
+    "$50\\pi$",
+    "$40\\pi$",
+    "$20\\pi$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích xung quanh của hình trụ là:\n$S_{xq} = 2\\pi rh = 2\\pi \\cdot 2 \\cdot 5 = 20\\pi\\text{ (cm}^2\\text{)}$.\nVậy chọn phương án D.",
+   "variant": false
+  },
+  {
+   "code": "7svkde",
+   "anchor": "7svkde-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Rút gọn căn bậc hai của bình phương",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Biểu thức $\\sqrt{(\\sqrt{5} - 3)^2} + \\sqrt{(\\sqrt{5} - 2)^2}$ sau khi rút gọn là:",
+   "options": [
+    "$1$",
+    "$\\sqrt{5}$",
+    "$0$",
+    "$3$"
+   ],
+   "answer": "A",
+   "solution": "Vì $2<\\sqrt5<3$ nên biểu thức bằng $3-\\sqrt5+\\sqrt5-2=1$.",
+   "variant": false
+  },
+  {
+   "code": "7svkde",
+   "anchor": "7svkde-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g9/square-roots-radicals",
+   "skill": "Giải phương trình chứa căn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn tập hợp đầy đủ các nghiệm của $\\sqrt{x^2-6x+9}=4$.",
+   "options": [
+    "$\\{7\\}$",
+    "$\\{-1\\}$",
+    "$\\{-1;7\\}$",
+    "$\\{0\\}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $|x-3|=4$ nên $x=7$ hoặc $x=-1$.",
+   "variant": false
+  },
+  {
+   "code": "7svkde",
+   "anchor": "7svkde-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g9/cube-roots",
+   "skill": "Rút gọn biểu thức chứa căn bậc ba",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kết quả rút gọn của biểu thức $\\sqrt[3]{81} + \\sqrt[3]{27} - 3\\sqrt[3]{3}$ là:",
+   "options": [
+    "$1$",
+    "$3$",
+    "$2$",
+    "$4$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\sqrt[3]{81} + \\sqrt[3]{27} - 3\\sqrt[3]{3} = \\sqrt[3]{27 \\cdot 3} + 3 - 3\\sqrt[3]{3} = 3\\sqrt[3]{3} + 3 - 3\\sqrt[3]{3} = 3$.",
+   "variant": false
+  },
+  {
+   "code": "7tf3y5",
+   "anchor": "7tf3y5-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/angle-pairs-bisectors",
+   "skill": "Trắc nghiệm hai góc kề bù",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\widehat{xOy}$ và $\\widehat{yOz}$ là 2 góc kề bù. Biết $\\widehat{xOy} = 105^\\circ$, số đo $\\widehat{yOz}$ bằng?",
+   "options": [
+    "$65^\\circ$",
+    "$25^\\circ$",
+    "$155^\\circ$",
+    "$75^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Vì $\\widehat{xOy}$ và $\\widehat{yOz}$ là hai góc kề bù nên $\\widehat{xOy} + \\widehat{yOz} = 180^\\circ$.\nSuy ra $\\widehat{yOz} = 180^\\circ - 105^\\circ = 75^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "7tf3y5",
+   "anchor": "7tf3y5-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Trắc nghiệm làm tròn số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho số $8\\,214\\,353$ làm tròn đến hàng nghìn",
+   "options": [
+    "$8\\,214\\,400$",
+    "$8\\,214$",
+    "$8\\,214\\,000$",
+    "$8\\,214\\,350$"
+   ],
+   "answer": "C",
+   "solution": "Chữ số hàng nghìn là $4$, chữ số sau hàng nghìn là $3 < 5$ nên ta giữ nguyên chữ số hàng nghìn và thay các chữ số sau hàng nghìn bằng chữ số $0$. Ta được kết quả $8\\,214\\,000$.",
+   "variant": false
+  },
+  {
+   "code": "7yeoer",
+   "anchor": "7yeoer-009-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình chữ nhật",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho hình chữ nhật $ABCD$ có hai đường chéo $AC$ và $BD$ cắt nhau tại $O$. Biết $OC = 2\\text{cm}$ thì $AC$ bằng",
+   "options": [
+    "$2\\text{ cm}$",
+    "$4\\text{ cm}$",
+    "$0,5\\text{ cm}$",
+    "$5\\text{ cm}$"
+   ],
+   "answer": "B",
+   "solution": "Trong hình chữ nhật, hai đường chéo bằng nhau và cắt nhau tại trung điểm của mỗi đường. Do đó $AC = 2 \\times OC = 2 \\times 2 = 4\\text{ (cm)}$.",
+   "variant": false
+  },
+  {
+   "code": "acbnj3",
+   "anchor": "acbnj3-010-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào lớn hơn trong hai phân số $\\dfrac{3}{5}$ và $\\dfrac{2}{3}$?",
+   "options": [
+    "$\\dfrac{3}{5} > \\dfrac{2}{3}$",
+    "$\\dfrac{3}{5} < \\dfrac{2}{3}$",
+    "Hai phân số bằng nhau",
+    "Không so sánh được hai phân số này"
+   ],
+   "answer": "B",
+   "solution": "Ta quy đồng mẫu số hai phân số với mẫu chung là $15$:\n$\\dfrac{3}{5} = \\dfrac{9}{15}$; $\\dfrac{2}{3} = \\dfrac{10}{15}$.\nVì $\\dfrac{9}{15} < \\dfrac{10}{15}$ nên $\\dfrac{3}{5} < \\dfrac{2}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "ajcnqj",
+   "anchor": "ajcnqj-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng các góc trong tam giác",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ có $\\widehat{A} = 40^\\circ$, $\\widehat{B} = 80^\\circ$. Số đo của góc $C$ là:",
+   "options": [
+    "$120^\\circ$",
+    "$40^\\circ$",
+    "$60^\\circ$",
+    "$80^\\circ$"
+   ],
+   "answer": "C",
+   "solution": "Trong $\\Delta ABC$, ta có $\\widehat{A} + \\widehat{B} + \\widehat{C} = 180^\\circ$.\nSuy ra $\\widehat{C} = 180^\\circ - (40^\\circ + 80^\\circ) = 60^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "ajcnqj",
+   "anchor": "ajcnqj-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g7/isosceles-perpendicular-bisector",
+   "skill": "Tam giác cân",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho $\\Delta ABC$ cân tại $A$ và $\\widehat{B} = 50^\\circ$. Số đo của góc $A$ là:",
+   "options": [
+    "$70^\\circ$",
+    "$80^\\circ$",
+    "$100^\\circ$",
+    "$65^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Vì $\\Delta ABC$ cân tại $A$ nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\nSố đo góc $A$ là $\\widehat{A} = 180^\\circ - (50^\\circ + 50^\\circ) = 80^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "ammapu",
+   "anchor": "ammapu-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g10/circles",
+   "skill": "Phương trình đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $(C)$ có phương trình $(x-3)^2 + (y+1)^2 = 4$. Tọa độ tâm của đường tròn $(C)$ là:",
+   "options": [
+    "(-3;-1)",
+    "(3;1)",
+    "(-3;1)",
+    "(3;-1)"
+   ],
+   "answer": "D",
+   "solution": "Phương trình đường tròn $(x-a)^2 + (y-b)^2 = R^2$ có tâm là $I(a;b)$.\nTừ phương trình $(x-3)^2 + (y+1)^2 = 4$, ta có $a = 3$ và $b = -1$.\nVậy tâm của đường tròn là $I(3;-1)$.",
+   "variant": false
+  },
+  {
+   "code": "arwqe7",
+   "anchor": "arwqe7-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/proportions",
+   "skill": "Tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu có x, y, z lần lượt tỉ lệ với các số 9; 4 và 3 ta viết:",
+   "options": [
+    "$9x = 4y = 3z$",
+    "$x;y;z = 9;4;3$",
+    "$x+y+z = 9+4+3$",
+    "$\\dfrac{x}{9} = \\dfrac{y}{4} = \\dfrac{z}{3}$"
+   ],
+   "answer": "D",
+   "solution": "Nếu x, y, z lần lượt tỉ lệ với các số a, b, c thì ta có $\\dfrac{x}{a} = \\dfrac{y}{b} = \\dfrac{z}{c}$. Do đó ta viết $\\dfrac{x}{9} = \\dfrac{y}{4} = \\dfrac{z}{3}$.",
+   "variant": false
+  },
+  {
+   "code": "azqyyo",
+   "anchor": "azqyyo-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số thập phân hữu hạn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Phân số nào viết được dưới dạng số thập phân hữu hạn?",
+   "options": [
+    "$5/9$",
+    "$7/50$",
+    "$6/(-14)$",
+    "$7/6$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $\\dfrac7{50}=0{,}14$. Mẫu số của các phân số còn lại sau khi rút gọn đều có ước nguyên tố khác $2$ và $5$.",
+   "variant": false
+  },
+  {
+   "code": "baw6b6",
+   "anchor": "baw6b6-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g9/simplifying-root-expressions",
+   "skill": "Rút gọn biểu thức chứa căn",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Giá trị của biểu thức $\\dfrac{\\sqrt{12} - \\sqrt{4}}{\\sqrt{3} - 1} - \\dfrac{\\sqrt{21} + \\sqrt{7}}{\\sqrt{3} + 1} + \\sqrt{7}$ bằng:",
+   "options": [
+    "$2 + 2\\sqrt{7}$",
+    "$2$",
+    "$2 - 2\\sqrt{7}$",
+    "$-2$"
+   ],
+   "answer": "B",
+   "solution": "Rút gọn hai phân thức lần lượt được $2$ và $\\sqrt7$. Vậy kết quả là $2-\\sqrt7+\\sqrt7=2$.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/sets-and-set-operations",
+   "skill": "Hợp của hai tập hợp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hai tập hợp $A=\\{-5;-2;0;3;4\\}; B=\\{-6;-2;3;4\\}$. Tập $A \\cup B$ có kết quả là",
+   "options": [
+    "$\\{-2;3;4\\}$",
+    "$\\{-6;-5;0\\}$",
+    "$\\{-6;4\\}$",
+    "$\\{-6;-5;-2;0;3;4\\}$"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp hợp $A \\cup B$ gồm các phần tử thuộc $A$ hoặc thuộc $B$. Liệt kê các phần tử: $\\{-6;-5;-2;0;3;4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "cscgwl",
+   "anchor": "cscgwl-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g9/simultaneous-equations-intro",
+   "skill": "Phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Xác định hệ số $a$, $b$, $c$ của phương trình bậc nhất hai ẩn $2x - 5y = 7$ ta được:",
+   "options": [
+    "$a = 2, b = 5, c = 7$",
+    "$a = -5, b = 2, c = 7$",
+    "$a = 5, b = 2, c = 7$",
+    "$a = 2, b = -5, c = 7$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình $2x - 5y = 7$ viết thành $2x + (-5)y = 7$. Do đó các hệ số là $a = 2$, $b = -5$, $c = 7$.",
+   "variant": false
+  },
+  {
+   "code": "dfkh3c",
+   "anchor": "dfkh3c-007-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/divisibility-and-properties",
+   "skill": "Dấu hiệu chia hết",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số sau, số nào chia hết cho 2 nhưng không chia hết cho 5",
+   "options": [
+    "110",
+    "33",
+    "50",
+    "46"
+   ],
+   "answer": "D",
+   "solution": "Số cần tìm phải tận cùng bằng $2,4,6$ hoặc $8$. Chỉ có $46$ thỏa mãn.",
+   "variant": false
+  },
+  {
+   "code": "dzetc3",
+   "anchor": "dzetc3-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/polynomials-several-variables",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho đa thức $A = 5x^4 - 2x^3 - 5x^4 + 3x - 10$. Bậc của đa thức $A$ là:",
+   "options": [
+    "$4$",
+    "$3$",
+    "$0$",
+    "$1$"
+   ],
+   "answer": "B",
+   "solution": "Ta thu gọn đa thức $A$:\n$A = (5x^4 - 5x^4) - 2x^3 + 3x - 10 = -2x^3 + 3x - 10$.\nĐa thức thu gọn có số mũ cao nhất của biến là $3$, nên bậc của đa thức $A$ là $3$.\nVậy chọn B.",
+   "variant": false
+  },
+  {
+   "code": "dzetc3",
+   "anchor": "dzetc3-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g8/squares-identities",
+   "skill": "Tìm ẩn dựa vào hằng đẳng thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho biểu thức $(x+8)^2 = x^2+16x+a$. Giá trị của $a$ là:",
+   "options": [
+    "$a=16$",
+    "$a=8$",
+    "$a=-16$",
+    "$a=64$"
+   ],
+   "answer": "D",
+   "solution": "Ta có: $(x+8)^2 = x^2 + 2 \\cdot x \\cdot 8 + 8^2 = x^2 + 16x + 64$.\nĐồng thời theo đề bài: $(x+8)^2 = x^2 + 16x + a$.\nSuy ra $a = 64$.\nVậy chọn D.",
+   "variant": false
+  },
+  {
+   "code": "dzetc3",
+   "anchor": "dzetc3-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Thể tích hình chóp tứ giác đều",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình chóp tứ giác đều có chiều cao $11\\text{cm}$, độ dài cạnh đáy $0{,}9\\text{dm}$. Thể tích của hình chóp tứ giác đều là",
+   "options": [
+    "$297\\text{cm}^3$",
+    "$29{,}7\\text{cm}^3$",
+    "$891\\text{dm}^3$",
+    "$89{,}1\\text{cm}^3$"
+   ],
+   "answer": "A",
+   "solution": "Đổi đơn vị cạnh đáy sang cm: $0{,}9\\text{dm} = 9\\text{cm}$.\nDiện tích đáy của hình chóp tứ giác đều là: $S = 9^2 = 81\\text{ (cm}^2\\text{)}$.\nThể tích của hình chóp tứ giác đều là:\n$V = \\dfrac{1}{3} \\cdot S \\cdot h = \\dfrac{1}{3} \\cdot 81 \\cdot 11 = 27 \\cdot 11 = 297\\text{ (cm}^3\\text{)}$.\nVậy chọn A.",
+   "variant": false
+  },
+  {
+   "code": "e2op2f",
+   "anchor": "e2op2f-001-09",
+   "type": "mc",
+   "title": "Câu 9",
+   "lesson": "g8/triangle-midline",
+   "skill": "Trắc nghiệm hình học",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác ABC có I, K lần lượt là trung điểm của AB, AC. Biết BC = 8cm; AC = 7cm. IK = ?",
+   "options": [
+    "4 cm",
+    "4,5 cm",
+    "3,5 cm",
+    "15 cm"
+   ],
+   "answer": "A",
+   "solution": "Vì $I, K$ lần lượt là trung điểm của $AB, AC$ nên $IK$ là đường trung bình của tam giác $ABC$.\nDo đó $IK = \\dfrac{1}{2}BC = \\dfrac{1}{2} \\cdot 8 = 4$ (cm).",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "So sánh $\\dfrac{-2}{5}$ và $\\dfrac{-7}{20}$.",
+   "options": [
+    "$\\dfrac{-2}{5} > \\dfrac{-7}{20}$",
+    "$\\dfrac{-2}{5} < \\dfrac{-7}{20}$",
+    "$\\dfrac{-2}{5} \\ge \\dfrac{-7}{20}$",
+    "$\\dfrac{-2}{5} = \\dfrac{-7}{20}$"
+   ],
+   "answer": "B",
+   "solution": "Ta quy đồng mẫu số hai phân số với mẫu chung là $20$:\n$\\dfrac{-2}{5} = \\dfrac{-8}{20}$.\nVì $-8 < -7$ nên $\\dfrac{-8}{20} < \\dfrac{-7}{20}$, tức là $\\dfrac{-2}{5} < \\dfrac{-7}{20}$.\nVậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "skill": "So sánh phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Chọn số thích hợp điền vào chỗ trống sau: $\\dfrac{\\dots}{30} > \\dfrac{-11}{30}$.",
+   "options": [
+    "$-17$",
+    "$-20$",
+    "$-12$",
+    "$-4$"
+   ],
+   "answer": "D",
+   "solution": "Để $\\dfrac{\\dots}{30} > \\dfrac{-11}{30}$ thì số điền vào chỗ trống phải lớn hơn $-11$. Trong các phương án, chỉ có $-4$ lớn hơn $-11$ ($(-4 > -11)$). Vậy chọn phương án D.",
+   "variant": false
+  },
+  {
+   "code": "eaumgg",
+   "anchor": "eaumgg-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Một cửa hàng có $240\\text{ kg}$ gạo. Buổi sáng bán được $\\dfrac{3}{8}$ số gạo đó. Hỏi buổi sáng cửa hàng bán được bao nhiêu kg gạo?",
+   "options": [
+    "$80\\text{ kg}$",
+    "$90\\text{ kg}$",
+    "$100\\text{ kg}$",
+    "$70\\text{ kg}$"
+   ],
+   "answer": "B",
+   "solution": "Buổi sáng cửa hàng bán được số kg gạo là:\n$240 \\cdot \\dfrac{3}{8} = 90\\text{ (kg)}$.\nVậy chọn phương án B.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g11/real-exponents",
+   "skill": "Rút gọn biểu thức luỹ thừa",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Với $a$ là số thực dương tùy ý, biểu thức $a^{\\frac{7}{3}} \\cdot a^{\\frac{2}{3}}$ là",
+   "options": [
+    "$a^{\\frac{5}{3}}$",
+    "$a^{\\frac{14}{9}}$",
+    "$a^5$",
+    "$a^3$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $a^{\\frac{7}{3}} \\cdot a^{\\frac{2}{3}} = a^{\\frac{7}{3} + \\frac{2}{3}} = a^{\\frac{9}{3}} = a^3$.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g11/logarithms",
+   "skill": "Tính giá trị logarit",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Cho $\\log_6 9 = a$. Tính $\\log_3 2$ theo $a$.",
+   "options": [
+    "$\\dfrac{a+2}{a}$",
+    "$\\dfrac{a}{2-a}$",
+    "$\\dfrac{2-a}{a}$",
+    "$\\dfrac{a-2}{a}$"
+   ],
+   "answer": "C",
+   "solution": "Đổi cơ số ta được $a=\\dfrac{2}{1+\\log_3 2}$. Do đó $\\log_3 2=\\dfrac{2-a}{a}$.",
+   "variant": false
+  },
+  {
+   "code": "erosot",
+   "anchor": "erosot-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/exp-log-equations",
+   "skill": "Giải phương trình mũ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nghiệm của phương trình $3^{4x-3} = 7$ là",
+   "options": [
+    "$x = \\dfrac{3}{4} + \\dfrac{1}{4}\\log_3 7$",
+    "$x = 3 + \\log_3 7$",
+    "$x = \\dfrac{3}{4} + \\log_3 7$",
+    "$x = \\dfrac{3}{4} + \\dfrac{3}{4}\\log_3 7$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $3^{4x-3} = 7 \\Leftrightarrow 4x-3 = \\log_3 7 \\Leftrightarrow 4x = 3 + \\log_3 7 \\Leftrightarrow x = \\dfrac{3}{4} + \\dfrac{1}{4}\\log_3 7$.",
+   "variant": false
+  },
+  {
+   "code": "etwb4l",
+   "anchor": "etwb4l-001-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g12/vector-coordinate-operations",
+   "skill": "Toạ độ vectơ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho véc-tơ $\\vec{u} = \\vec{i} - 2\\vec{j} - \\vec{k}$. Mệnh đề nào sau đây đúng?",
+   "options": [
+    "$\\vec{u} = (1; 2; 1)$",
+    "$\\vec{u} = (-1; 2; 1)$",
+    "$\\vec{u} = (1; -2; -1)$",
+    "$\\vec{u} = (-1; -2; -1)$"
+   ],
+   "answer": "C",
+   "solution": "Vectơ $\\vec{u} = 1\\vec{i} - 2\\vec{j} - 1\\vec{k}$ có tọa độ là $(1; -2; -1)$.",
+   "variant": false
+  },
+  {
+   "code": "ew6bvx",
+   "anchor": "ew6bvx-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g11/trig-function-graphs",
+   "skill": "Tìm GTLN của hàm số",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị lớn nhất của hàm số $y = 3\\sin\\left(x - \\dfrac{\\pi}{3}\\right) - 2$ là:",
+   "options": [
+    "-5",
+    "1",
+    "-3",
+    "-1"
+   ],
+   "answer": "B",
+   "solution": "Ta có $-1 \\le \\sin\\left(x - \\dfrac{\\pi}{3}\\right) \\le 1$. Suy ra $3(-1) - 2 \\le 3\\sin\\left(x - \\dfrac{\\pi}{3}\\right) - 2 \\le 3(1) - 2$, hay $-5 \\le y \\le 1$. Vậy giá trị lớn nhất của hàm số là 1.",
+   "variant": false
+  },
+  {
+   "code": "f7nwzj",
+   "anchor": "f7nwzj-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g12/coordinate-system-space",
+   "skill": "Hình chiếu",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong không gian $Oxyz$, cho điểm $M(4; -2; 3)$. Hình chiếu của $M$ trên trục $Ox$ có tọa độ là",
+   "options": [
+    "$(0; -2; 3)$",
+    "$(4; 0; 0)$",
+    "$(0; -2; 0)$",
+    "$(0; 0; 3)$"
+   ],
+   "answer": "B",
+   "solution": "Hình chiếu của $M(x; y; z)$ trên trục $Ox$ là $(x; 0; 0)$. Vậy hình chiếu là $(4; 0; 0)$.",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g10/vectors-in-coordinates",
+   "skill": "Toạ độ vectơ",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho $A(-1; 3)$, $B(3; -2)$. Khi đó tọa độ $\\vec{AB}$ là",
+   "options": [
+    "$\\vec{AB} = (-3; -6)$",
+    "$\\vec{AB} = (2; -1)$",
+    "$\\vec{AB} = (-4; 5)$",
+    "$\\vec{AB} = (4; -5)$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $\\vec{AB} = (x_B - x_A; y_B - y_A) = (3 - (-1); -2 - 3) = (4; -5)$.",
+   "variant": false
+  },
+  {
+   "code": "fiau4r",
+   "anchor": "fiau4r-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g11/multiplication-rule",
+   "skill": "Công thức nhân xác suất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Minh gieo 1 hạt đậu và 1 hạt ngô. Xác suất nảy mầm của hạt đậu và hạt ngô lần lượt là 0,7 và 0,6. Biết rằng sự nảy mầm của hai hạt này là độc lập. Xác suất để hai hạt cùng nảy mầm là",
+   "options": [
+    "0,13",
+    "0,12",
+    "0,65",
+    "0,42"
+   ],
+   "answer": "D",
+   "solution": "Vì hai sự kiện độc lập, xác suất để cả hai cùng nảy mầm là $0,7 \\times 0,6 = 0,42$.",
+   "variant": false
+  },
+  {
+   "code": "fl35nw",
+   "anchor": "fl35nw-001-15",
+   "type": "mc",
+   "title": "Câu 15",
+   "lesson": "g8/regular-triangular-pyramids",
+   "skill": "Diện tích xung quanh hình chóp",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Một lồng đèn có dạng hình chóp tứ giác đều có cạnh đáy bằng 15cm, độ dài trung đoạn bằng 10cm. Diện tích giấy dán kín bốn mặt bên của lồng đèn (mép dán không đáng kể) là:",
+   "options": [
+    "$2250 cm^2$",
+    "$300 cm^2$",
+    "$400 cm^2$",
+    "$600 cm^2$"
+   ],
+   "answer": "B",
+   "solution": "Diện tích bốn mặt bên là $4\\cdot\\dfrac12\\cdot15\\cdot10=300\\text{ cm}^2$.",
+   "variant": false
+  },
+  {
+   "code": "fl35nw",
+   "anchor": "fl35nw-001-16",
+   "type": "mc",
+   "title": "Câu 16",
+   "lesson": "g8/possible-favourable-outcomes",
+   "skill": "Xác suất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bạn Bình tung một đồng xu cân đối và đồng chất 25 lần, có 16 lần mặt ngửa và 9 lần mặt sấp. Xác suất thực nghiệm của biến cố “Xuất hiện mặt sấp” là:",
+   "options": [
+    "$1/25$",
+    "$16/25$",
+    "$9/16$",
+    "$9/25$"
+   ],
+   "answer": "D",
+   "solution": "Mặt sấp xuất hiện $9$ lần trong $25$ lần tung nên xác suất thực nghiệm là $\\dfrac9{25}$.",
+   "variant": false
+  },
+  {
+   "code": "g7kxs7",
+   "anchor": "g7kxs7-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g11/sequences-intro",
+   "skill": "Dãy số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho dãy số $(u_n)$ biết $u_n = 1 - 2n$. Tìm số hạng $u_5$.",
+   "options": [
+    "$u_5 = 9$",
+    "$u_5 = -9$",
+    "$u_5 = 10$",
+    "$u_5 = -10$"
+   ],
+   "answer": "B",
+   "solution": "Thay $n=5$ vào công thức: $u_5 = 1 - 2(5) = 1 - 10 = -9$.",
+   "variant": false
+  },
+  {
+   "code": "g7kxs7",
+   "anchor": "g7kxs7-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g11/trig-formulas",
+   "skill": "Công thức lượng giác",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Rút gọn biểu thức $M = 2\\cos 3x \\cos x - \\cos 2x$ ta thu được kết quả nào sau đây?",
+   "options": [
+    "$M = \\cos 4x$",
+    "$M = \\cos 2x$",
+    "$M = \\sin 4x$",
+    "$M = -\\cos 4x$"
+   ],
+   "answer": "A",
+   "solution": "Sử dụng công thức biến đổi tích thành tổng: $2\\cos 3x \\cos x = \\cos(3x+x) + \\cos(3x-x) = \\cos 4x + \\cos 2x$.\n\nVậy $M = \\cos 4x + \\cos 2x - \\cos 2x = \\cos 4x$.",
+   "variant": false
+  },
+  {
+   "code": "g7kxs7",
+   "anchor": "g7kxs7-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g11/trig-function-graphs",
+   "skill": "Giá trị lớn nhất, nhỏ nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Giá trị nhỏ nhất của hàm số $y = 2\\cos \\left( x - \\dfrac{\\pi}{2} \\right) - 3$",
+   "options": [
+    "$-1$",
+    "$0$",
+    "$-3$",
+    "$-5$"
+   ],
+   "answer": "D",
+   "solution": "Ta có $-1 \\leq \\cos \\left( x - \\dfrac{\\pi}{2} \\right) \\leq 1$.\n\nSuy ra $-2 \\leq 2\\cos \\left( x - \\dfrac{\\pi}{2} \\right) \\leq 2$.\n\nSuy ra $-2 - 3 \\leq y \\leq 2 - 3 \\Leftrightarrow -5 \\leq y \\leq -1$. Giá trị nhỏ nhất là $-5$.",
    "variant": false
   }
  ]
