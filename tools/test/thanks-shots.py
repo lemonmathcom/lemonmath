@@ -27,14 +27,15 @@ def check(ok, what):
 
 def around(page, loc, name, pad_top=90, pad_bottom=90):
     loc.scroll_into_view_if_needed()
+    page.wait_for_timeout(300)
+    vp = page.viewport_size
+    b = loc.bounding_box()
+    # leave the element about two thirds down the screen, below the sticky bars at the top
+    page.evaluate('(y) => window.scrollTo(0, y)', max(0, page.evaluate('window.scrollY') + b['y'] - vp['height'] * 0.6))
     page.wait_for_timeout(400)
     b = loc.bounding_box()
-    vp = page.viewport_size
-    page.evaluate('(y) => window.scrollTo(0, y)', max(0, page.evaluate('window.scrollY') + b['y'] - pad_top))
-    page.wait_for_timeout(300)
-    b = loc.bounding_box()
-    y0 = max(0, b['y'] - pad_top)
-    h = min(vp['height'] - y0, b['height'] + pad_top + pad_bottom)
+    y0 = max(170 if b['y'] > 300 else 0, b['y'] - pad_top)
+    h = min(vp['height'] - y0, b['y'] + b['height'] + pad_bottom - y0)
     page.screenshot(path=os.path.join(OUT, name + '.png'), clip={'x': 0, 'y': y0, 'width': vp['width'], 'height': h})
 
 
