@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53048,
+  "questionCount": 53058,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -63227,6 +63227,24 @@
     "32000db527570992ae989af1": {"source":"[[LM0]]a) Số nhóm lớn nhất là ước chung lớn nhất của [[LM1]] và [[LM2]]. Vì [[LM3]] và [[LM4]] nên có [[LM5]] nhóm. b) Mỗi nhóm có [[LM6]] nam và [[LM7]] nữ.[[LM8]]\n","en":"[[LM0]]a) The maximum number of groups is the greatest common divisor of [[LM1]] and [[LM2]]. Since [[LM3]] and [[LM4]], there are [[LM5]] groups. b) Each group has [[LM6]] boys and [[LM7]] girls.[[LM8]]\n"},
     "9ef13190b4dad3f116e9d427": {"source":"Bài toán thực tế ƯCLN","en":"Word problems involving the greatest common divisor"},
     "5f6105c2e1f7b2e36ba8439e": {"source":"[[LM0]]Trong không gian [[LM1]], phương trình tham số của đường thẳng đi qua điểm [[LM2]] có vectơ chỉ phương [[LM3]] là[[LM4]]\n","en":"[[LM0]]In the coordinate system [[LM1]], which parametric equations describe the line through [[LM2]] with direction vector [[LM3]]?[[LM4]]\n"},
-    "e1eda72e67d24b1fd4f1227f": {"source":"[[LM0]]Phương trình tham số của đường thẳng đi qua điểm [[LM1]] và có vectơ chỉ phương [[LM2]] là [[LM3]].\nÁp dụng với [[LM4]] và [[LM5]], ta được: [[LM6]].[[LM7]]\n","en":"[[LM0]]The parametric equations of a line through [[LM1]] with direction vector [[LM2]] are [[LM3]]. Substituting [[LM4]] and [[LM5]] gives [[LM6]].[[LM7]]\n"}
+    "e1eda72e67d24b1fd4f1227f": {"source":"[[LM0]]Phương trình tham số của đường thẳng đi qua điểm [[LM1]] và có vectơ chỉ phương [[LM2]] là [[LM3]].\nÁp dụng với [[LM4]] và [[LM5]], ta được: [[LM6]].[[LM7]]\n","en":"[[LM0]]The parametric equations of a line through [[LM1]] with direction vector [[LM2]] are [[LM3]]. Substituting [[LM4]] and [[LM5]] gives [[LM6]].[[LM7]]\n"},
+    "1070908bb61e5c79f72af7fa": {"source":"Đề kiểm tra giữa học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Phước Thạnh","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester I, School Year [[LM1]]–[[LM2]] – Phước Thạnh Lower Secondary School"},
+    "d656993ee752ab7f989250af": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Thuận Thiên","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Thuận Thiên Lower Secondary School"},
+    "aba85010aa162f2b7eb8f9f6": {"source":"[[LM0]]Biểu thức nào là đơn thức?[[LM1]]\n","en":"[[LM0]]Which expression is a monomial?[[LM1]]\n"},
+    "68c24befe562330abb8415ee": {"source":"[[LM0]]Đơn thức là biểu thức đại số chỉ gồm một số, hoặc một biến, hoặc một tích giữa các số và các biến. Chỉ có [[LM1]] thỏa mãn.[[LM2]]\n","en":"[[LM0]]A monomial is a number, a variable, or a product of numbers and variables. Only [[LM1]] satisfies this definition.[[LM2]]\n"},
+    "5ba6ee9ff945a65dadc6a485": {"source":"[[LM0]]Biểu thức nào sau đây đồng dạng với đơn thức [[LM1]][[LM2]]\n","en":"[[LM0]]Which of the following is a like term of [[LM1]]?[[LM2]]\n"},
+    "0a9d85449c7a1738cb4a0c38": {"source":"[[LM0]]Hai đơn thức đồng dạng là hai đơn thức có hệ số khác [[LM1]] và có cùng phần biến. Đơn thức [[LM2]] có cùng phần biến [[LM3]] với [[LM4]].[[LM5]]\n","en":"[[LM0]]Like monomials have nonzero coefficients and the same variable part. A coefficient must differ from [[LM1]]. The monomial [[LM2]] has the same variable part [[LM3]] as [[LM4]].[[LM5]]\n"},
+    "c3ddb00d5b518ed808413329": {"source":"[[LM0]]Kết quả phân tích đa thức [[LM1]] thành nhân tử là[[LM2]]\n","en":"[[LM0]]Which expression is the factored form of [[LM1]]?[[LM2]]\n"},
+    "53aba6ea6787fdc9acb1d1a2": {"source":"[[LM0]]Biểu thức nào cần điền vào chỗ trống để [[LM1]] là một hằng đẳng thức?[[LM2]]\n","en":"[[LM0]]Which expression fills the blank to make [[LM1]] an identity?[[LM2]]\n"},
+    "3fa6199fdff1affbddd9f271": {"source":"[[LM0]]Tổng số đo các góc của một tứ giác là[[LM1]]\n","en":"[[LM0]]The sum of the interior angles of a quadrilateral is[[LM1]]\n"},
+    "dc8574d42037387b6fa83c5f": {"source":"[[LM0]]Theo định lí, tổng các góc của một tứ giác bằng [[LM1]].[[LM2]]\n","en":"[[LM0]]By the quadrilateral angle sum theorem, the interior angles add up to [[LM1]].[[LM2]]\n"},
+    "29a6cc614e88247660099a64": {"source":"[[LM0]]Cặp số nào là nghiệm của hệ phương trình [[LM1]]?[[LM2]]\n","en":"[[LM0]]Which ordered pair solves the system [[LM1]]?[[LM2]]\n"},
+    "ebe7a6cf046a2e1278323ad2": {"source":"[[LM0]]Từ phương trình thứ nhất suy ra [[LM1]]. Thay vào phương trình thứ hai được [[LM2]], nên [[LM3]] và [[LM4]].[[LM5]]\n","en":"[[LM0]]The first equation gives [[LM1]]. Substituting into the second equation gives [[LM2]], so [[LM3]] and [[LM4]].[[LM5]]\n"},
+    "ca4d5a1b1dc06dd6d22d2566": {"source":"[[LM0]]Hệ phương trình [[LM1]] có nghiệm [[LM2]] là[[LM3]]\n","en":"[[LM0]]For the system [[LM1]], the solution [[LM2]] is[[LM3]]\n"},
+    "c1713e2c8ad41bb6b01ab3f7": {"source":"[[LM0]]Đặt [[LM1]], [[LM2]]. Nhân phương trình đầu với [[LM3]] và phương trình sau với [[LM4]] rồi cộng lại được [[LM5]]. Suy ra [[LM6]], [[LM7]], nên [[LM8]], [[LM9]].[[LM10]]\n","en":"[[LM0]]Let [[LM1]] and [[LM2]]. Multiply the first equation by [[LM3]] and the second by [[LM4]], then add them to obtain [[LM5]]. Thus [[LM6]] and [[LM7]], so [[LM8]] and [[LM9]].[[LM10]]\n"},
+    "43fa514eac5ad6cd6e0d7221": {"source":"[[LM0]]Cho [[LM1]]. Khẳng định nào sau đây luôn đúng?[[LM2]]\n","en":"[[LM0]]Given [[LM1]], which statement is always true?[[LM2]]\n"},
+    "f49427b4fb4594a14c39b0e9": {"source":"[[LM0]]Nhân hai vế với [[LM1]] rồi cộng [[LMONE2]] vào cả hai vế được [[LM3]].[[LM4]]\n","en":"[[LM0]]Multiply both sides by [[LM1]] and add [[LMONE2]] to both sides to get [[LM3]].[[LM4]]\n"},
+    "6c04c211064a3e2d7647d7d2": {"source":"[[LM0]]Cho tam giác [[LM1]] vuông tại [[LM2]] có [[LM3]] cm và [[LM4]] cm. Tính [[LM5]].[[LM6]]\n","en":"[[LM0]]Triangle [[LM1]] is right-angled at [[LM2]] with [[LM3]] cm and [[LM4]] cm. Find [[LM5]].[[LM6]]\n"},
+    "663850389f77ac519cba8524": {"source":"[[LM0]]Theo định lí Pythagore, [[LM1]] cm. Vậy [[LM2]].[[LM3]]\n","en":"[[LM0]]By the Pythagorean theorem, [[LM1]] cm. Therefore, [[LM2]].[[LM3]]\n"}
   }
 }
