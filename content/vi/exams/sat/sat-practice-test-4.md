@@ -5,9 +5,9 @@ minutes: 70
 type: test
 ---
 
-Đây là đề khó nhất trong các đề luyện SAT của Lemonmath. Mọi câu hỏi đều mới, và mức độ cao hơn đề số 3 một chút: nhiều câu cần hai, ba bước, và Module 2 có nhiều câu thuộc loại thường nằm cuối một module khó. Cấu trúc giống phần Toán của SAT thi trên máy: hai module, mỗi module 22 câu trong 35 phút, với khoảng 35% Đại số (Algebra), 35% Toán nâng cao (Advanced Math), 15% Giải quyết vấn đề và phân tích dữ liệu (Problem-Solving and Data Analysis) và 15% Hình học và lượng giác (Geometry and Trigonometry); khoảng một phần tư số câu yêu cầu tự điền đáp số. Mọi câu hỏi do Lemonmath tự soạn, nên đây không phải câu hỏi SAT thật.
+Đây là đề khó nhất trong các đề luyện SAT của Lemonmath. Mọi câu hỏi đều mới, và mức độ được nâng lên cao hơn đề số 3 một chút: nhiều câu cần hai, ba bước, và Module 2 có nhiều câu thuộc loại thường nằm cuối một module khó. Cấu trúc giống phần Toán của SAT thi trên máy: hai module, mỗi module 22 câu trong 35 phút, với khoảng 35% Đại số (Algebra), 35% Toán nâng cao (Advanced Math), 15% Giải quyết vấn đề và phân tích dữ liệu (Problem-Solving and Data Analysis) và 15% Hình học và lượng giác (Geometry and Trigonometry); khoảng một phần tư số câu yêu cầu tự điền đáp số. Mọi câu hỏi do Lemonmath tự soạn, nên đây không phải câu hỏi SAT thật.
 
-Đừng lo nếu thấy đề này khó hơn các đề trước; nó được soạn để như vậy. Câu khó thường giấu một lối đi ngắn: một tính đối xứng, một cách phân tích thành nhân tử, hay cộng hai phương trình thay vì giải hẳn hệ. Khi gặp câu trông dài, hãy cho mình mười giây tìm lối đi đó trước khi lao vào tính.
+Nếu thấy đề này khó hơn các đề trước, bạn đừng lo; nó được soạn ra để như vậy. Một câu khó thường giấu sau mình một lối đi ngắn: một tính đối xứng, một cách phân tích thành nhân tử, hay việc cộng hai phương trình thay vì giải hẳn cả hệ. Khi gặp một câu trông dài dòng, hãy cho mình mười giây bình tĩnh tìm lối đi ấy trước khi lao vào tính.
 
 ## Cách làm đề
 
@@ -17,10 +17,10 @@ type: test
 | Thời gian | 35 phút | 35 phút |
 | Máy tính | Desmos hoặc máy cá nhân được phép dùng | như Module 1 |
 
-1. Đặt đồng hồ 35 phút cho Module 1. Hết giờ thì dừng và chuyển sang module sau. Để dành mọi việc chấm bài đến cuối.
+1. Đặt đồng hồ 35 phút cho Module 1. Hết giờ thì dừng và chuyển sang module sau. Hãy để dành mọi việc chấm bài đến tận cuối.
 2. Làm ngay Module 2 trong 35 phút. Theo giờ thi tiêu chuẩn, hai module Toán nối tiếp nhau; khoảng nghỉ 10 phút nằm trước phần Toán, sau phần Đọc và Viết.
 3. Với câu tự điền đáp số, bạn nhập một số: số nguyên, số thập phân hoặc số âm có dấu trừ (ví dụ `-6`). Ở đây nhập dấu phẩy hay dấu chấm đều được; trong đề thật, SAT dùng dấu chấm và chấp nhận cả phân số viết bằng dấu gạch chéo.
-4. Làm xong, đọc lời giải của mọi câu sai hoặc câu đúng nhờ đoán, và ghi từng câu vào [sổ lỗi sai](lesson:error-log).
+4. Làm xong, bạn đọc kĩ lời giải của mọi câu sai hoặc câu đúng nhờ đoán, và ghi từng câu vào [sổ lỗi sai](lesson:error-log).
 
 Hai module của đề luyện này cố định. Trong kì thi SAT thật, module thứ hai khó hơn hoặc dễ hơn tuỳ kết quả module đầu. Ứng dụng thi Bluebook có sẵn máy tính vẽ đồ thị Desmos, và bạn được mang máy tính cá nhân nằm trong danh sách cho phép; máy có chức năng đại số máy tính (CAS) không được dùng.
 
@@ -390,7 +390,7 @@ D. $(8, -16)$
 
 ## Sau khi làm đề
 
-Đếm số câu đúng trên 22 ở từng module. Kết quả luyện tập này không quy đổi được sang điểm SAT. Vì đề này khó hơn, hãy so với đề số 3 theo từng mảng thay vì theo tổng: nếu Đại số vẫn vững mà Toán nâng cao tụt xuống, đó là chỗ những câu khó đang giữ chân bạn. Hai bảng dưới ghi mảng nội dung của từng câu và bài Lemonmath cần ôn.
+Đếm số câu đúng trên 22 ở từng module. Kết quả luyện tập này không quy đổi được sang điểm SAT. Vì đề này khó hơn, khi so với đề số 3, bạn hãy so theo từng mảng thay vì theo tổng: nếu Đại số vẫn vững mà Toán nâng cao tụt xuống, đó chính là chỗ những câu khó đang níu chân bạn. Hai bảng dưới ghi mảng nội dung của từng câu và bài Lemonmath cần ôn.
 
 ### Module 1
 
@@ -446,4 +446,4 @@ D. $(8, -16)$
 | 21 | Giải quyết vấn đề và phân tích dữ liệu | [Thống kê, đọc biểu đồ và xác suất](lesson:sat-statistics-probability) |
 | 22 | Toán nâng cao | [Hàm bậc hai và phương trình phi tuyến](lesson:sat-quadratics-nonlinear) |
 
-Ôn lại những bài mà lỗi sai của bạn chỉ ra, theo các cách trong bài [Ôn thi theo khoa học](lesson:evidence-based-revision). Sau một, hai tuần, quay lại [Đề luyện SAT Math số 1](lesson:sat-practice-test-1) và bấm giờ làm lại: những câu từng làm chậm giờ sẽ thấy quen tay, và đó là dấu hiệu tiến bộ rõ nhất. Đề khó chính là nơi bạn lớn lên, nên hãy kiên nhẫn với chính mình.
+Hãy ôn lại thật kĩ những bài mà lỗi sai của bạn chỉ ra, theo các cách trong bài [Ôn thi theo khoa học](lesson:evidence-based-revision). Sau một, hai tuần, bạn quay lại [Đề luyện SAT Math số 1](lesson:sat-practice-test-1) và bấm giờ làm lại: những câu từng khiến bạn chậm chạp giờ sẽ thấy quen tay, và đó là dấu hiệu tiến bộ rõ ràng nhất. Đề khó chính là nơi bạn lớn lên từng chút một, nên hãy thật kiên nhẫn và dịu dàng với chính mình.

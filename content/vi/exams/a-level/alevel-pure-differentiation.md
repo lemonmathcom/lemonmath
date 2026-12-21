@@ -11,24 +11,24 @@ minutes: 50
 - Tính đạo hàm của đường cong cho dưới dạng hàm ẩn hoặc phương trình tham số.
 :::
 
-Bác sĩ cho bệnh nhân uống một viên thuốc. Lượng thuốc trong máu tăng lên, đạt đỉnh rồi giảm dần. Lúc nào lượng thuốc cao nhất? Lúc nào nó giảm nhanh nhất? Cả hai câu hỏi đều hỏi một đại lượng thay đổi nhanh hay chậm khi đại lượng kia thay đổi, và đó đúng là điều đạo hàm đo được. Trong phần Pure Mathematics của A-level, đạo hàm là công cụ bạn dùng nhiều nhất: nó tìm giá trị lớn nhất, nhỏ nhất, tiếp tuyến, pháp tuyến, và cả tốc độ một quả bóng bay phồng lên hay một vũng nước loang ra.
+Trong một buổi khám bệnh, bác sĩ cho bệnh nhân uống một viên thuốc. Lượng thuốc trong máu từ từ tăng lên, đạt đỉnh rồi giảm dần. Lúc nào lượng thuốc cao nhất? Lúc nào nó giảm nhanh nhất? Cả hai câu hỏi ấy đều hỏi một đại lượng thay đổi nhanh hay chậm khi đại lượng kia thay đổi, và đó đúng là điều mà đạo hàm đo được. Trong phần Pure Mathematics của A-level, đạo hàm là công cụ bạn sẽ dùng đến nhiều nhất: nó tìm giá trị lớn nhất, nhỏ nhất, tiếp tuyến, pháp tuyến, và cả tốc độ một quả bóng bay phồng lên hay một vũng nước loang ra.
 
-Đạo hàm có mặt ở mọi bài thi có phần Pure Mathematics. Ở Anh, Edexcel 9MA0 có hai bài Pure (Paper 1 và Paper 2, mỗi bài 2 giờ, 100 điểm), còn AQA 7357 và OCR A H240 mỗi kì thi có ba bài 2 giờ, 100 điểm, bài nào cũng có câu Pure. Với Cambridge 9709, đạo hàm cơ bản nằm ở Paper 1 (Pure Mathematics 1), còn đạo hàm của tích, của thương, hàm ẩn và phương trình tham số nằm ở Paper 3. Các chương trình khác nhau ở vài chỗ, và bài học sẽ ghi rõ những chỗ đó.
+Đạo hàm có mặt ở mọi bài thi có phần Pure Mathematics. Ở Anh, Edexcel 9MA0 có hai bài Pure (Paper 1 và Paper 2, mỗi bài 2 giờ, 100 điểm), còn AQA 7357 và OCR A H240 mỗi kì thi có ba bài 2 giờ, 100 điểm, bài nào cũng có câu Pure. Với Cambridge 9709, đạo hàm cơ bản nằm ở Paper 1 (Pure Mathematics 1), còn đạo hàm của tích, của thương, hàm ẩn và phương trình tham số nằm ở Paper 3. Các chương trình khác nhau ở vài chỗ nhỏ, và bài học sẽ cẩn thận ghi rõ những chỗ đó để bạn không bị bất ngờ.
 
 Đối chiếu ngày 21/12/2026 với [chương trình Pearson Edexcel 9MA0](https://qualifications.pearson.com/content/dam/pdf/A%20Level/Mathematics/2017/specification-and-sample-assesment/a-level-l3-mathematics-specification-issue4.pdf), [tổng quan AQA 7357](https://www.aqa.org.uk/subjects/mathematics/as-and-a-level/mathematics-7357/specification/specification-at-a-glance), [nội dung đạo hàm của AQA 7357](https://www.aqa.org.uk/subjects/mathematics/a-level/mathematics-7357/specification/subject-content/g-differentiation), [tổng quan OCR H240](https://ocr-live-prd95.cambridgeassessment.org.uk/qualifications/as-and-a-level/mathematics-a-h230-h240-from-2017/specification-at-a-glance) và [chương trình Cambridge 9709 năm 2026–2027](https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf).
 
 ## Định nghĩa đạo hàm và các đạo hàm cơ bản
 
-Hệ số góc của đường cong tại một điểm là giới hạn của hệ số góc các dây cung ngày càng ngắn lại. Lấy hai điểm trên $y=f(x)$, tại $x$ và tại $x+h$. Dây cung nối chúng có hệ số góc $\dfrac{f(x+h)-f(x)}{h}$. Khi $h$ dần tới $0$, dây cung trở thành tiếp tuyến:
+Hệ số góc của đường cong tại một điểm, nói một cách hình ảnh, là giới hạn của hệ số góc những dây cung cứ ngắn dần lại. Lấy hai điểm trên $y=f(x)$, tại $x$ và tại $x+h$. Dây cung nối chúng có hệ số góc $\dfrac{f(x+h)-f(x)}{h}$. Khi $h$ dần tới $0$, dây cung trở thành tiếp tuyến:
 
 :::theorem Đạo hàm theo định nghĩa
 $$f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}.$$
 Các kết quả cơ bản: $\dfrac{d}{dx}\left(x^n\right)=nx^{n-1}$, $\dfrac{d}{dx}\left(e^{kx}\right)=ke^{kx}$, $\dfrac{d}{dx}(\ln x)=\dfrac1x$, $\dfrac{d}{dx}(\sin kx)=k\cos kx$, $\dfrac{d}{dx}(\cos kx)=-k\sin kx$, $\dfrac{d}{dx}(\tan kx)=k\sec^2 kx$ (góc đo bằng radian).
 :::
 
-Vì sao phải dùng radian? Kết quả $\dfrac{d}{dx}(\sin x)=\cos x$ dựa trên giới hạn $\dfrac{\sin h}{h}\to1$ khi $h\to0$, và điều này chỉ đúng khi $h$ đo bằng radian. Nếu dùng độ, mọi đạo hàm lượng giác đều kéo theo một thừa số lủng củng là $\dfrac{\pi}{180}$. (Đề A-level viết $\sec x=\dfrac{1}{\cos x}$.)
+Có bao giờ bạn thắc mắc vì sao phải dùng radian không? Kết quả $\dfrac{d}{dx}(\sin x)=\cos x$ dựa trên giới hạn $\dfrac{\sin h}{h}\to1$ khi $h\to0$, và điều này chỉ đúng khi $h$ đo bằng radian. Nếu cứ dùng độ, mọi đạo hàm lượng giác đều phải kéo theo một thừa số lủng củng là $\dfrac{\pi}{180}$. (Đề A-level viết $\sec x=\dfrac{1}{\cos x}$.)
 
-Edexcel và AQA yêu cầu chứng minh bằng định nghĩa cho các luỹ thừa nguyên dương nhỏ của $x$ và cho $\sin x$, $\cos x$. Cambridge mô tả hệ số góc là giới hạn của hệ số góc các dây cung, nên ý tưởng này cũng quan trọng ở đó.
+Edexcel và AQA yêu cầu chứng minh bằng định nghĩa cho các luỹ thừa nguyên dương nhỏ của $x$ và cho $\sin x$, $\cos x$. Cambridge mô tả hệ số góc là giới hạn của hệ số góc các dây cung, nên ý tưởng đẹp này cũng quan trọng không kém ở đó.
 
 :::example Tính đạo hàm bằng định nghĩa
 Chứng minh bằng định nghĩa rằng đạo hàm của $x^3$ là $3x^2$. [4 marks]
@@ -47,7 +47,7 @@ Vậy đạo hàm của $x^3$ là $3x^2$.
 
 ## Quy tắc hàm hợp, tích và thương
 
-Phần lớn các hàm số trong đề được ghép từ những hàm đơn giản hơn: hàm này lồng trong hàm kia, hai hàm nhân với nhau, hoặc hàm này chia cho hàm kia. Mỗi cách ghép có một quy tắc riêng.
+Phần lớn các hàm số trong đề được ghép lại từ những hàm đơn giản hơn: hàm này lồng trong hàm kia, hai hàm nhân với nhau, hoặc hàm này chia cho hàm kia. Ứng với mỗi cách ghép là một quy tắc riêng, gọn gàng và dễ nhớ.
 
 :::theorem Ba quy tắc
 - Hàm hợp (chain rule): nếu $y=f(u)$ và $u=g(x)$ thì $\dfrac{dy}{dx}=\dfrac{dy}{du}\times\dfrac{du}{dx}$.
@@ -55,7 +55,7 @@ Phần lớn các hàm số trong đề được ghép từ những hàm đơn g
 - Thương (quotient rule): $\dfrac{d}{dx}\left(\dfrac{u}{v}\right)=\dfrac{v\dfrac{du}{dx}-u\dfrac{dv}{dx}}{v^2}$.
 :::
 
-Quy tắc thương giải thích đạo hàm của $\tan x$: với $u=\sin x$ và $v=\cos x$, tử số là $\cos^2x+\sin^2x=1$, nên $\dfrac{d}{dx}(\tan x)=\dfrac{1}{\cos^2x}=\sec^2x$. Các quy tắc còn kết hợp với nhau: riêng $e^{3x}$ đã cần quy tắc hàm hợp, trước khi ta nhân nó với bất cứ thứ gì.
+Quy tắc thương giải thích đạo hàm của $\tan x$: với $u=\sin x$ và $v=\cos x$, tử số là $\cos^2x+\sin^2x=1$, nên $\dfrac{d}{dx}(\tan x)=\dfrac{1}{\cos^2x}=\sec^2x$. Trong thực tế, các quy tắc còn đan vào nhau: riêng $e^{3x}$ đã cần quy tắc hàm hợp, ngay cả trước khi ta nhân nó với bất cứ thứ gì.
 
 :::example Quy tắc tích và điểm dừng
 Cho đường cong $y=x^2e^{3x}$.
@@ -72,7 +72,7 @@ Với $x=0$ thì $y=0$. Với $x=-\dfrac23$ thì $y=\dfrac49e^{-2}$.
 Vậy các điểm dừng là $(0; 0)$ và $\left(-\dfrac23; \dfrac49e^{-2}\right)$.
 :::
 
-Ví dụ tiếp theo cần quy tắc thương, và đáp số là nơi lôgarit gặp luỹ thừa.
+Ví dụ tiếp theo cần đến quy tắc thương, và đáp số của nó là nơi lôgarit gặp gỡ luỹ thừa một cách rất duyên dáng.
 
 :::example Quy tắc thương và điểm cực đại
 Cho đường cong $y=\dfrac{\ln x}{x}$, $x>0$. Tìm toạ độ điểm dừng và chứng minh đó là điểm cực đại. [6 marks]
@@ -89,9 +89,9 @@ Hệ số góc đổi dấu từ dương sang âm, nên điểm dừng $\left(e;
 
 ## Điểm dừng, tiếp tuyến, pháp tuyến và tính lồi lõm
 
-Tại điểm dừng, $\dfrac{dy}{dx}=0$. Đạo hàm cấp hai thường cho biết đó là loại điểm nào: nếu $\dfrac{d^2y}{dx^2}>0$ thì là điểm cực tiểu, nếu $\dfrac{d^2y}{dx^2}<0$ thì là điểm cực đại. Nếu $\dfrac{d^2y}{dx^2}=0$ thì phép thử này không kết luận được gì, và ta xét dấu của $\dfrac{dy}{dx}$ ở hai bên.
+Tại điểm dừng, $\dfrac{dy}{dx}=0$. Khi đã tìm được điểm dừng, đạo hàm cấp hai thường cho ta biết đó là loại điểm nào: nếu $\dfrac{d^2y}{dx^2}>0$ thì là điểm cực tiểu, nếu $\dfrac{d^2y}{dx^2}<0$ thì là điểm cực đại. Nếu $\dfrac{d^2y}{dx^2}=0$ thì phép thử này không kết luận được gì, và ta xét dấu của $\dfrac{dy}{dx}$ ở hai bên.
 
-Đạo hàm cấp hai còn mô tả hình dạng đường cong. Theo cách dùng của A-level, đường cong **lồi** (convex) ở nơi $f''(x)>0$ (cong lên như cái cốc) và **lõm** (concave) ở nơi $f''(x)<0$. **Điểm uốn** là điểm mà đường cong chuyển từ lồi sang lõm hoặc ngược lại, nên $f''(x)$ đổi dấu tại đó.
+Không chỉ vậy, đạo hàm cấp hai còn kể cho ta nghe về hình dạng của đường cong. Theo cách dùng của A-level, đường cong **lồi** (convex) ở nơi $f''(x)>0$ (cong lên như cái cốc) và **lõm** (concave) ở nơi $f''(x)<0$. **Điểm uốn** là điểm mà đường cong chuyển từ lồi sang lõm hoặc ngược lại, nên $f''(x)$ đổi dấu tại đó.
 
 **Tiếp tuyến** tại một điểm có hệ số góc bằng hệ số góc của đường cong tại điểm ấy. **Pháp tuyến** vuông góc với tiếp tuyến, nên nếu tiếp tuyến có hệ số góc $m$ thì pháp tuyến có hệ số góc $-\dfrac1m$.
 
@@ -131,7 +131,7 @@ point: (1, -6) "điểm uốn (1; -6)" right
 vline: 1 ; dashed
 :::
 
-Hình vẽ cho thấy đúng điều mà phép tính đã nói: bên trái đường nét đứt, đường cong cong xuống; bên phải, nó cong lên.
+Hình vẽ cho thấy, thật trực quan, đúng điều mà phép tính đã nói: bên trái đường nét đứt, đường cong cong xuống; còn bên phải, nó cong lên.
 
 :::example Tiếp tuyến và pháp tuyến
 Cho đường cong $C$ có phương trình $y=x\ln x$, $x>0$. Viết phương trình tiếp tuyến và pháp tuyến của $C$ tại điểm có hoành độ $x=e$. [5 marks]
@@ -149,7 +149,7 @@ Vậy tiếp tuyến là $y=2x-e$ và pháp tuyến là $y=-\dfrac12x+\dfrac{3e}
 
 ## Tốc độ biến thiên liên quan, hàm ẩn và phương trình tham số
 
-Nhiều đại lượng cùng thay đổi theo thời gian. Nếu bán kính quả bóng phụ thuộc thời gian và thể tích phụ thuộc bán kính, thì quy tắc hàm hợp nối các tốc độ lại với nhau: $\dfrac{dV}{dt}=\dfrac{dV}{dr}\times\dfrac{dr}{dt}$. Hãy viết ra điều đã biết, điều cần tìm và mối liên hệ giữa chúng.
+Trong đời sống, nhiều đại lượng cùng lúc thay đổi theo thời gian. Nếu bán kính quả bóng phụ thuộc thời gian và thể tích phụ thuộc bán kính, thì quy tắc hàm hợp nối các tốc độ lại với nhau: $\dfrac{dV}{dt}=\dfrac{dV}{dr}\times\dfrac{dr}{dt}$. Trước khi tính, bạn hãy bình tĩnh viết ra điều đã biết, điều cần tìm và mối liên hệ giữa chúng.
 
 :::example Tốc độ biến thiên liên quan
 Người ta bơm khí vào một quả bóng hình cầu với tốc độ không đổi $50$ cm³ mỗi giây. Tính tốc độ tăng của bán kính tại thời điểm bán kính bằng $10$ cm. [4 marks]
@@ -162,7 +162,7 @@ $$\frac{dr}{dt}=\frac{dV/dt}{dV/dr}=\frac{50}{4\pi\cdot10^2}=\frac{1}{8\pi}\appr
 Vậy bán kính đang tăng khoảng $0,0398$ cm mỗi giây.
 :::
 
-Không phải đường cong nào cũng viết được dưới dạng $y=f(x)$. Với $x^2+xy+y^2=7$, khó rút $y$ theo $x$, nhưng ta vẫn lấy đạo hàm từng số hạng theo $x$ được. Số hạng chứa $y$ được lấy đạo hàm theo quy tắc hàm hợp: $\dfrac{d}{dx}\left(y^2\right)=2y\dfrac{dy}{dx}$. Đó là **đạo hàm của hàm ẩn**.
+Không phải đường cong nào cũng viết được dưới dạng $y=f(x)$. Với $x^2+xy+y^2=7$, việc rút $y$ theo $x$ khá vất vả, nhưng ta vẫn có thể lấy đạo hàm từng số hạng theo $x$. Số hạng chứa $y$ được lấy đạo hàm theo quy tắc hàm hợp: $\dfrac{d}{dx}\left(y^2\right)=2y\dfrac{dy}{dx}$. Đó là **đạo hàm của hàm ẩn**.
 
 :::example Đạo hàm của hàm ẩn
 Cho đường cong có phương trình $x^2+xy+y^2=7$.
@@ -184,7 +184,7 @@ Tiếp tuyến: $y-2=-\dfrac45(x-1)$, tức là $5y-10=-4x+4$, hay $4x+5y-14=0$.
 Vậy tiếp tuyến tại $(1; 2)$ là $4x+5y-14=0$.
 :::
 
-Khi cả $x$ và $y$ cho theo một tham số $t$, quy tắc hàm hợp cho $\dfrac{dy}{dx}=\dfrac{dy/dt}{dx/dt}$. Ta không cần phương trình dạng $y$ theo $x$ mới tìm được hệ số góc.
+Khi cả $x$ và $y$ cho theo một tham số $t$, quy tắc hàm hợp cho $\dfrac{dy}{dx}=\dfrac{dy/dt}{dx/dt}$. Nhờ vậy, ta không cần đến phương trình dạng $y$ theo $x$ mà vẫn tìm được hệ số góc.
 
 :::example Đạo hàm theo tham số
 Cho đường cong $x=e^t$, $y=t^2-4t$.
@@ -202,7 +202,7 @@ c) Khi $t=0$: $x=1$, $y=0$ và $\dfrac{dy}{dx}=\dfrac{-4}{1}=-4$. Tiếp tuyến
 Vậy điểm dừng là $\left(e^2; -4\right)$ và tiếp tuyến tại $t=0$ là $y=-4x+4$.
 :::
 
-Hãy để ý: mọi kĩ thuật trong mục này đều là quy tắc hàm hợp khoác một chiếc áo khác. Nhận ra mối liên hệ đó, các chủ đề mới sẽ bớt lạ đi rất nhiều. Edexcel và AQA chỉ yêu cầu đạo hàm cấp một cho hàm ẩn và phương trình tham số, và Paper 3 của Cambridge cũng yêu cầu đạo hàm cấp một của những đường cong như vậy.
+Bạn hãy để ý điều này: mọi kĩ thuật trong mục vừa rồi đều là quy tắc hàm hợp khoác lên một chiếc áo khác. Một khi nhận ra mối liên hệ ấy, những chủ đề tưởng như mới sẽ bớt lạ lẫm đi rất nhiều. Edexcel và AQA chỉ yêu cầu đạo hàm cấp một cho hàm ẩn và phương trình tham số, và Paper 3 của Cambridge cũng yêu cầu đạo hàm cấp một của những đường cong như vậy.
 
 :::warning Những cái bẫy thường gặp
 - **Quên đạo hàm của hàm bên trong.** $\dfrac{d}{dx}\left(e^{3x}\right)$ là $3e^{3x}$, không phải $e^{3x}$; $\dfrac{d}{dx}(\sin 2x)$ là $2\cos2x$.
@@ -211,11 +211,11 @@ Hãy để ý: mọi kĩ thuật trong mục này đều là quy tắc hàm hợ
 - **Thay nhầm phương trình.** Tung độ của điểm dừng lấy từ phương trình đường cong, không lấy từ $\dfrac{dy}{dx}$.
 - **Kết luận chỉ vì $f''(x)=0$.** Đạo hàm cấp hai bằng $0$ chưa đủ để có điểm uốn; phải kiểm tra $f''(x)$ đổi dấu.
 - **Số hạng của hàm ẩn.** $\dfrac{d}{dx}(xy)=y+x\dfrac{dy}{dx}$, không chỉ là $\dfrac{dy}{dx}$.
-Những lỗi này xảy ra cả với học sinh giỏi. Thói quen soát lại từng số hạng với đúng quy tắc mình định dùng sẽ bắt được phần lớn chúng.
+Những lỗi này xảy ra cả với những bạn học rất giỏi, nên nếu gặp chúng thì bạn đừng tự trách mình. Thói quen nhỏ soát lại từng số hạng với đúng quy tắc mình định dùng sẽ bắt được phần lớn chúng.
 :::
 
 :::tip Kiểm tra hệ số góc bằng máy tính
-Nhiều máy tính khoa học tính được hệ số góc của hàm số tại một điểm bằng phương pháp số. Sau khi tìm $\dfrac{dy}{dx}$ bằng tay, hãy thay một giá trị $x$ và so với kết quả của máy. Nếu hai số khác nhau, bạn đã phát hiện ra lỗi trước giám khảo. Lời giải vẫn phải viết đầy đủ, vì điểm được chấm cho phương pháp.
+Nhiều máy tính khoa học tính được hệ số góc của hàm số tại một điểm bằng phương pháp số. Sau khi tìm $\dfrac{dy}{dx}$ bằng tay, hãy thay một giá trị $x$ và so với kết quả của máy. Nếu hai số khác nhau, thật may, bạn đã phát hiện ra lỗi trước cả giám khảo. Dù vậy, lời giải vẫn phải viết đầy đủ, vì điểm được chấm cho phương pháp.
 :::
 
 :::terms

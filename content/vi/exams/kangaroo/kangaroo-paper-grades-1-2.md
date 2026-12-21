@@ -5,9 +5,9 @@ minutes: 60
 type: test
 ---
 
-Các em nhỏ mê câu đố từ trước khi biết chữ "toán". Bạn nào đứng giữa hàng? Hình tiếp theo là hình gì? Trong vườn có tất cả bao nhiêu cái chân? Đề này toàn những câu như thế. Đề được soạn theo kiểu cuộc thi Toán Kangaroo, nhưng mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
+Các em nhỏ đã mê câu đố từ rất lâu, từ trước cả khi biết đến chữ "toán". Bạn nào đứng giữa hàng? Hình tiếp theo là hình gì? Trong khu vườn nhỏ kia có tất cả bao nhiêu cái chân? Đề này toàn những câu đố vui như thế. Đề được soạn theo kiểu cuộc thi Toán Kangaroo, nhưng mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
 
-Mọi dữ kiện đều nằm trong lời đề bài, nên em không cần nhìn hình. Bố mẹ có thể đọc to từng câu thật chậm, đọc lại bao nhiêu lần cũng được. Đọc kĩ đề đã là một nửa bài giải của một câu Kangaroo rồi.
+Mọi dữ kiện đều nằm sẵn trong lời đề bài, nên em không cần nhìn hình. Bố mẹ có thể ngồi cạnh em, đọc to từng câu thật chậm, đọc lại bao nhiêu lần cũng được. Với một câu Kangaroo, đọc kĩ đề đã là một nửa bài giải rồi đấy.
 
 ## Cách làm đề
 
@@ -20,10 +20,10 @@ Mọi dữ kiện đều nằm trong lời đề bài, nên em không cần nhì
 | Phần B | câu 9–16: cần suy nghĩ thêm một chút |
 | Phần C | câu 17–24: khó nhất, dành cho bạn nhỏ kiên nhẫn |
 
-1. Đọc mỗi câu hai lần. Vẽ nhanh ra giấy: chấm tròn cho người, gạch cho bậc thang, vòng tròn cho đồng xu.
-2. Câu nào khó quá thì em bỏ qua, lát nữa quay lại. Các câu khó dần, nên mấy câu cuối có thể làm lâu nhất.
+1. Em đọc mỗi câu hai lần cho thật chắc. Rồi vẽ nhanh ra giấy: chấm tròn cho người, gạch cho bậc thang, vòng tròn cho đồng xu.
+2. Gặp câu nào khó quá thì em cứ bỏ qua, lát nữa bình tĩnh quay lại. Các câu khó dần, nên mấy câu cuối có thể làm lâu nhất, em đừng lo.
 3. Chọn một đáp án cho mỗi câu, rồi nộp bài để xem điểm.
-4. Cùng bố mẹ đọc lời giải. Câu sai chỉ là câu đố em chưa giải xong thôi.
+4. Sau đó, em cùng bố mẹ đọc lời giải thật thong thả. Câu sai chỉ là một câu đố em chưa giải xong thôi.
 
 **Cuộc thi thật chấm điểm thế nào?** Trong cuộc thi Kangaroo thật, mỗi câu có $5$ phương án, và mỗi câu được $3$, $4$ hoặc $5$ điểm: $3$ điểm ở một phần ba đầu của đề, $4$ điểm ở một phần ba giữa và $5$ điểm ở một phần ba cuối. Ở Hoa Kỳ, học sinh lớp 1–4 làm $24$ câu, nên điểm tối đa là $96$, và trả lời sai không bị trừ điểm. Một số nước trừ một phần tư số điểm của câu khi trả lời sai, nên luật thi tuỳ nơi em dự thi. Trên Lemonmath, mỗi câu đúng được một điểm và mỗi câu có $4$ phương án. Muốn quy ra điểm kiểu Kangaroo, em tính $3\times(\text{số câu đúng Phần A})+4\times(\text{số câu đúng Phần B})+5\times(\text{số câu đúng Phần C})$.
 
@@ -251,7 +251,7 @@ D. $10$
 
 ## Sau khi làm đề
 
-Bảng dưới cho biết mỗi câu luyện điều gì, để bố mẹ và em biết loại câu đố nào cần chơi thêm ở nhà.
+Bảng dưới cho biết mỗi câu giúp em luyện điều gì, để bố mẹ và em cùng biết loại câu đố nào nên chơi thêm ở nhà vào những buổi tối rảnh rỗi.
 
 | Câu | Luyện điều gì |
 |---|---|
@@ -265,4 +265,4 @@ Bảng dưới cho biết mỗi câu luyện điều gì, để bố mẹ và em
 | 15, 21 | suy luận theo dữ kiện |
 | 19 | liệt kê đủ mọi cách, theo thứ tự |
 
-Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ở nhà ra sao, em và bố mẹ đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Vài tuần sau, em làm lại đề này. Khi em giải được câu trước đây làm sai, đó là em đã tiến bộ thật sự.
+Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ở nhà ra sao, em và bố mẹ cùng đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Vài tuần sau, em hãy làm lại đề này một lần nữa. Khi em giải được câu mà trước đây mình từng làm sai, đó là lúc em đã tiến bộ thật sự, và niềm vui nho nhỏ ấy thật đáng nhớ.

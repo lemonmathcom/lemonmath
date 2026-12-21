@@ -11,13 +11,13 @@ minutes: 45
 - Viết khoảng sai số và dùng cận trên, cận dưới trong phép tính.
 :::
 
-Có một câu hỏi nghe như đố mẹo: $0{,}2\dot7$ có phải là một phân số không? Nó kéo dài mãi, $0{,}27777\ldots$, nên có vẻ là không. Thế mà chỉ vài dòng đại số, nó trở thành đúng $\dfrac{5}{18}$. Câu hỏi về số trong đề GCSE có rất nhiều khoảnh khắc như vậy, khi một cách làm bình tĩnh thắng mọi phỏng đoán. Và ở bài thi không máy tính, những cách làm ấy là tất cả những gì bạn có.
+Có một câu hỏi nghe như đố mẹo mà mình rất thích: $0{,}2\dot7$ có phải là một phân số không? Nó kéo dài mãi, $0{,}27777\ldots$, nên thoạt nhìn thì có vẻ là không. Thế mà chỉ sau vài dòng đại số nhẹ nhàng, nó trở thành đúng $\dfrac{5}{18}$. Trong đề GCSE, những câu hỏi về số có rất nhiều khoảnh khắc như vậy, khi một cách làm bình tĩnh và có phương pháp thắng mọi phỏng đoán vội vàng. Và ở bài thi không máy tính, những cách làm ấy chính là tất cả những gì bạn mang theo.
 
-Mảng Số chiếm $15\%$ số điểm ở cấp Higher và $25\%$ ở cấp Foundation (tỉ trọng của Ofqual, đối chiếu ngày 21/12/2026 với [quy định của Ofqual cho GCSE Toán](https://assets.publishing.service.gov.uk/media/5a80549de5274a2e8ab4f874/GCSE_Subject_Level_Conditions_for_Mathematics_Feb_17.pdf)). Các kĩ năng của nó còn có mặt trong mọi chủ đề khác: căn thức trong bài Pythagore, luỹ thừa trong bài tăng trưởng, cận trong bài đo đạc. Phần lớn nội dung này bạn đã học từ lớp 6 đến lớp 9, trong các bài [phân số](lesson:g6-multiply-divide-fractions), [số thập phân vô hạn tuần hoàn](lesson:recurring-decimals) và [căn bậc hai](lesson:simplifying-root-expressions). Cái GCSE thêm vào là phong cách đề thi: đáp số chính xác, câu "chứng tỏ rằng" và cách trình bày gọn gàng.
+Mảng Số chiếm $15\%$ số điểm ở cấp Higher và $25\%$ ở cấp Foundation (tỉ trọng của Ofqual, đối chiếu ngày 21/12/2026 với [quy định của Ofqual cho GCSE Toán](https://assets.publishing.service.gov.uk/media/5a80549de5274a2e8ab4f874/GCSE_Subject_Level_Conditions_for_Mathematics_Feb_17.pdf)). Nhưng các kĩ năng của nó còn lặng lẽ có mặt trong mọi chủ đề khác: căn thức trong bài Pythagore, luỹ thừa trong bài tăng trưởng, cận trong bài đo đạc. Phần lớn nội dung này bạn đã học từ lớp 6 đến lớp 9, trong các bài [phân số](lesson:g6-multiply-divide-fractions), [số thập phân vô hạn tuần hoàn](lesson:recurring-decimals) và [căn bậc hai](lesson:simplifying-root-expressions). Điều GCSE thêm vào là phong cách đề thi riêng của nó: đáp số chính xác, những câu "chứng tỏ rằng" và một cách trình bày gọn gàng, dễ theo dõi.
 
 ## Phân số, số thập phân và số thập phân tuần hoàn
 
-Các quy tắc vẫn là những gì bạn đã biết: quy đồng mẫu để cộng trừ, tử nhân tử và mẫu nhân mẫu để nhân, nhân với số nghịch đảo để chia. Thói quen cứu được nhiều điểm nhất là **đổi hỗn số ra phân số trước**. Vì sao? Vì $2\dfrac23\cdot1\dfrac12$ không bằng $2\cdot1$ cộng $\dfrac23\cdot\dfrac12$; hỗn số là một tổng, và phép nhân không tách tổng theo kiểu đó.
+Các quy tắc vẫn là những gì bạn đã quen từ những năm cấp hai: quy đồng mẫu để cộng trừ, tử nhân tử và mẫu nhân mẫu để nhân, nhân với số nghịch đảo để chia. Trong phòng thi, thói quen nhỏ cứu được nhiều điểm nhất là **đổi hỗn số ra phân số trước**. Vì sao vậy? Vì $2\dfrac23\cdot1\dfrac12$ không bằng $2\cdot1$ cộng $\dfrac23\cdot\dfrac12$; hỗn số thực chất là một tổng, và phép nhân không tách tổng theo kiểu đó.
 
 :::example Hỗn số không dùng máy tính
 Tính $2\dfrac23:1\dfrac19-\dfrac35$. Viết kết quả dưới dạng hỗn số tối giản. [3 điểm]
@@ -33,7 +33,7 @@ $$\frac{12}{5}-\frac35=\frac95=1\frac45.$$
 Vậy kết quả là $1\dfrac45$.
 :::
 
-**Số thập phân vô hạn tuần hoàn** có một nhóm chữ số lặp lại mãi. Để đổi ra phân số, ta viết hai đẳng thức có phần đuôi lặp giống hệt nhau rồi trừ cho nhau để khử đuôi. Nếu chu kì không bắt đầu ngay sau dấu phẩy, ta nhân trước để đẩy nó về đúng chỗ.
+**Số thập phân vô hạn tuần hoàn** có một nhóm chữ số lặp lại mãi. Để đổi nó ra phân số, ta viết hai đẳng thức có phần đuôi lặp giống hệt nhau rồi trừ cho nhau, để cái đuôi dài vô tận ấy biến mất. Nếu chu kì không bắt đầu ngay sau dấu phẩy, ta khéo léo nhân trước để đẩy nó về đúng chỗ.
 
 :::example Số thập phân tuần hoàn có chu kì bắt đầu muộn
 Chứng tỏ rằng $0{,}2\dot7=\dfrac{5}{18}$. [2 điểm]
@@ -49,7 +49,7 @@ $$100x-10x=27{,}777\ldots-2{,}777\ldots,\quad\text{nên}\quad 90x=25.$$
 Suy ra $x=\dfrac{25}{90}=\dfrac{5}{18}$, đúng như yêu cầu.
 :::
 
-Nhận xét. Toàn bộ mẹo nằm ở chỗ nhân với $10$ và $100$ chứ không phải $1$ và $10$: như vậy hai phần đuôi khớp nhau hoàn toàn. Kiểm tra nhanh: bấm $5:18$ trên máy tính được $0{,}27777\ldots$
+Nhận xét. Toàn bộ mẹo nhỏ này nằm ở chỗ nhân với $10$ và $100$ chứ không phải $1$ và $10$: nhờ vậy, hai phần đuôi khớp nhau hoàn toàn. Nếu được dùng máy tính, bạn có thể kiểm tra nhanh: bấm $5:18$ sẽ được $0{,}27777\ldots$
 
 ## Luỹ thừa và dạng chuẩn
 
@@ -59,9 +59,9 @@ $$a^m\cdot a^n=a^{m+n},\quad a^m:a^n=a^{m-n},\quad \left(a^m\right)^n=a^{mn},\qu
 $$a^{-n}=\frac{1}{a^n},\qquad a^{\frac1n}=\sqrt[n]{a},\qquad a^{\frac mn}=\left(\sqrt[n]{a}\right)^m.$$
 :::
 
-Vì sao $a^{-1}$ phải bằng $\dfrac1a$? Nhìn dãy $2^3=8$, $2^2=4$, $2^1=2$, $2^0=1$: mỗi lần số mũ giảm một, giá trị chia cho $2$. Đi thêm một bước nữa thì $2^{-1}=\dfrac12$. Tương tự, $a^{\frac12}\cdot a^{\frac12}=a^1$, nên $a^{\frac12}$ buộc phải là $\sqrt a$. Các quy tắc không do ai bịa ra; chúng là cái giá phải trả để giữ nguyên quy luật.
+Có bao giờ bạn tự hỏi vì sao $a^{-1}$ phải bằng $\dfrac1a$ không? Hãy nhìn dãy $2^3=8$, $2^2=4$, $2^1=2$, $2^0=1$: mỗi lần số mũ giảm một, giá trị chia cho $2$. Đi thêm một bước nữa thì $2^{-1}=\dfrac12$. Tương tự, $a^{\frac12}\cdot a^{\frac12}=a^1$, nên $a^{\frac12}$ buộc phải là $\sqrt a$. Các quy tắc ấy không do ai bịa ra cho rắc rối; chúng là cái giá tự nhiên phải trả để giữ cho quy luật được trọn vẹn.
 
-Với số mũ phân số, hãy khai căn trước rồi mới luỹ thừa: các số sẽ nhỏ. Với cơ số là phân số và số mũ âm, hãy lật phân số trước.
+Khi gặp số mũ phân số, hãy khai căn trước rồi mới luỹ thừa, để các con số luôn nhỏ và dễ thở. Còn khi cơ số là phân số và số mũ âm, bạn cứ bình tĩnh lật phân số trước đã.
 
 :::example Số mũ phân số âm
 Giá trị của $\left(\dfrac{27}{8}\right)^{-\frac23}$ là
@@ -79,7 +79,7 @@ $$\left(\frac{8}{27}\right)^{\frac23}=\left(\sqrt[3]{\frac{8}{27}}\right)^2=\lef
 Vậy giá trị là $\dfrac49$, chọn đáp án **A**. Phương án C do quên lấy nghịch đảo, còn các phương án âm do nghĩ rằng số mũ âm làm số trở thành số âm.
 :::
 
-**Dạng chuẩn** viết một số thành $A\cdot10^n$ với $1\le A<10$ và $n$ là số nguyên. Khi nhân hay chia, xử lí riêng phần $A$ và phần luỹ thừa của $10$, rồi điều chỉnh để $A$ nằm giữa $1$ và $10$.
+**Dạng chuẩn** viết một số thành $A\cdot10^n$ với $1\le A<10$ và $n$ là số nguyên. Khi nhân hay chia, bạn xử lí riêng phần $A$ và phần luỹ thừa của $10$, rồi cuối cùng điều chỉnh lại để $A$ nằm giữa $1$ và $10$.
 
 :::example Số tệp trên máy chủ
 Một trung tâm dữ liệu lưu $3{,}6\cdot10^{15}$ byte video. Mỗi tệp video có dung lượng $4{,}5\cdot10^{6}$ byte. Không dùng máy tính, tính số tệp được lưu. Viết kết quả ở dạng chuẩn. [2 điểm]
@@ -94,7 +94,7 @@ Vậy trung tâm lưu $8\cdot10^8$ tệp.
 
 ## Căn thức
 
-**Căn thức** (surd) là căn không phải số nguyên, như $\sqrt2$ hay $\sqrt{12}$. Trong đáp số chính xác, ta giữ nguyên căn thức thay vì làm tròn. Hai quy tắc làm được gần hết mọi việc:
+**Căn thức** (surd) là căn không phải số nguyên, như $\sqrt2$ hay $\sqrt{12}$. Khi đề hỏi đáp số chính xác, ta giữ nguyên căn thức thay vì làm tròn. May mắn là chỉ hai quy tắc đơn giản đã làm được gần hết mọi việc:
 $$\sqrt{ab}=\sqrt a\sqrt b,\qquad (\sqrt a)^2=a.$$
 Để **rút gọn**, đưa thừa số chính phương lớn nhất ra ngoài: $\sqrt{75}=\sqrt{25\cdot3}=5\sqrt3$. Để **trục căn thức ở mẫu**, làm cho mẫu thành số nguyên. Với $\dfrac{k}{\sqrt a}$, nhân cả tử và mẫu với $\sqrt a$. Với $\dfrac{k}{b-\sqrt a}$, nhân với $b+\sqrt a$: hiệu hai bình phương $(b-\sqrt a)(b+\sqrt a)=b^2-a$ không còn căn.
 
@@ -116,11 +116,11 @@ Vậy a) $7\sqrt3$; b) $\dfrac{15+5\sqrt5}{2}$.
 
 ## Cận và khoảng sai số
 
-Một số đo cho với độ chính xác nào đó thực ra có thể nằm bất kì đâu trong phạm vi **nửa đơn vị** của độ chính xác ấy, về cả hai phía. Độ dài $w=7{,}5$ cm làm tròn đến $0{,}5$ cm gần nhất nằm trong **khoảng sai số**
+Một số đo được cho với độ chính xác nào đó, nếu nhìn kĩ, thực ra có thể nằm bất kì đâu trong phạm vi **nửa đơn vị** của độ chính xác ấy, về cả hai phía. Độ dài $w=7{,}5$ cm làm tròn đến $0{,}5$ cm gần nhất nằm trong **khoảng sai số**
 $$7{,}25\le w<7{,}75.$$
-Cận dưới được lấy, cận trên thì không, vì chính $7{,}75$ sẽ được làm tròn lên $8$. Nếu một số bị **cắt bớt** (truncated) chứ không làm tròn, khoảng sai số kéo dài trọn một đơn vị về phía trên: $3{,}7$ cắt bớt đến $1$ chữ số thập phân nghĩa là $3{,}7\le y<3{,}8$.
+Cận dưới được lấy, còn cận trên thì không, bởi chính $7{,}75$ sẽ được làm tròn lên $8$. Nếu một số bị **cắt bớt** (truncated) chứ không làm tròn, khoảng sai số kéo dài trọn một đơn vị về phía trên: $3{,}7$ cắt bớt đến $1$ chữ số thập phân nghĩa là $3{,}7\le y<3{,}8$.
 
-Với một phép tính, hãy hỏi: cận nào của mỗi số làm kết quả lớn nhất, hoặc nhỏ nhất?
+Khi đứng trước một phép tính với các số đã làm tròn, bạn hãy tự hỏi: cận nào của mỗi số làm kết quả lớn nhất, hoặc nhỏ nhất?
 
 | Phép tính | Cận trên | Cận dưới |
 |---|---|---|
@@ -133,7 +133,7 @@ Một viên gạch hình chữ nhật dài $12$ cm (làm tròn đến xăng-ti-m
 a) Viết khoảng sai số của chiều rộng $w$. [1 điểm]
 b) Tính cận dưới của diện tích viên gạch. [2 điểm]
 
-**Lời giải.** *Hiểu đề.* Hai số đo, mỗi số làm tròn theo một cách; ta cần diện tích nhỏ nhất mà viên gạch thực sự có thể có.
+**Lời giải.** *Hiểu đề.* Ta có hai số đo, mỗi số được làm tròn theo một cách riêng; điều cần tìm là diện tích nhỏ nhất mà viên gạch thực sự có thể có.
 
 *Tìm cách giải.* Tìm cận dưới của mỗi kích thước rồi nhân, vì tích nhỏ nhất khi cả hai thừa số nhỏ nhất.
 
@@ -142,7 +142,7 @@ b) Tính cận dưới của diện tích viên gạch. [2 điểm]
 b) Chiều dài nằm trong khoảng $11{,}5\le l<12{,}5$, nên cận dưới của nó là $11{,}5$ cm. Cận dưới của diện tích là
 $$11{,}5\cdot7{,}25=83{,}375\ \text{cm}^2.$$
 
-*Nhìn lại.* Diện tích tính từ các giá trị đã làm tròn là $12\cdot7{,}5=90$ cm$^2$, và cận vừa tìm nhỏ hơn một chút, đúng như mong đợi. Nếu cần cận trên thì sao? Ta dùng $12{,}5$ và $7{,}75$, được $96{,}875$ cm$^2$.
+*Nhìn lại.* Diện tích tính từ các giá trị đã làm tròn là $12\cdot7{,}5=90$ cm$^2$, và cận vừa tìm nhỏ hơn một chút, đúng như ta chờ đợi. Nếu cần cận trên thì sao? Ta dùng $12{,}5$ và $7{,}75$, được $96{,}875$ cm$^2$.
 
 Vậy khoảng sai số là $7{,}25\le w<7{,}75$ và cận dưới của diện tích là $83{,}375$ cm$^2$.
 :::
@@ -155,13 +155,13 @@ Vậy khoảng sai số là $7{,}25\le w<7{,}75$ và cận dưới của diện 
 - **Khoảng sai số.** Dùng $\le$ ở đầu dưới và $<$ ở đầu trên.
 - **Số thập phân tuần hoàn.** Nếu chu kì bắt đầu muộn, hãy nhân với hai luỹ thừa khác nhau của $10$, không phải $1$ và $10$.
 
-Hầu như ai cũng vấp ít nhất một lần ở những chỗ này. Hiểu vì sao mỗi quy tắc đúng là cách phòng tránh tốt nhất.
+Hầu như ai cũng từng vấp ít nhất một lần ở những chỗ này, nên nếu bạn cũng vậy thì đừng lo. Hiểu thật kĩ vì sao mỗi quy tắc đúng chính là cách phòng tránh bền vững nhất.
 :::
 
 :::tip Những phép kiểm tra chỉ tốn mười giây
-- Ở bài có máy tính, sau câu phân số hay số thập phân tuần hoàn, bấm phân số vừa tìm và so phần thập phân.
+- Ở bài có máy tính, ngay sau câu phân số hay số thập phân tuần hoàn, hãy bấm phân số vừa tìm và so phần thập phân.
 - Ở câu "chứng tỏ rằng" với căn thức, bình phương đáp số hoặc nhân ngược lại để kiểm tra.
-- Với các cận, ước lượng trước bằng giá trị đã làm tròn: cận trên phải lớn hơn và cận dưới phải nhỏ hơn giá trị đó.
+- Với các cận, hãy ước lượng trước bằng giá trị đã làm tròn: cận trên phải lớn hơn, còn cận dưới phải nhỏ hơn giá trị đó.
 - Với dạng chuẩn, đếm chữ số: $8\cdot10^8$ là $800$ triệu, một con số hợp lí cho một trung tâm dữ liệu khổng lồ.
 :::
 

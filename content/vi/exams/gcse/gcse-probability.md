@@ -12,18 +12,18 @@ minutes: 40
 - Tính xác suất có điều kiện từ bảng hai chiều và biểu đồ Ven.
 :::
 
-Một túi có $5$ viên kẹo đỏ và $3$ viên kẹo xanh. Bạn lấy một viên, ăn luôn, rồi lấy tiếp viên thứ hai. Xác suất cả hai viên đều đỏ có bằng khi bạn bỏ viên đầu trở lại túi không? Phần lớn mọi người nghĩ rằng chênh lệch chắc rất nhỏ. Thực ra đáp số đổi từ $\dfrac{25}{64}\approx0{,}39$ thành $\dfrac{20}{56}\approx0{,}36$, và đề GCSE được xây dựng đúng trên những chi tiết như thế.
+Một túi có $5$ viên kẹo đỏ và $3$ viên kẹo xanh. Bạn lấy một viên, vui miệng ăn luôn, rồi lấy tiếp viên thứ hai. Xác suất cả hai viên đều đỏ có bằng khi bạn ngoan ngoãn bỏ viên đầu trở lại túi không? Phần lớn mọi người đoán rằng chênh lệch chắc chẳng đáng kể. Thực ra đáp số đổi từ $\dfrac{25}{64}\approx0{,}39$ thành $\dfrac{20}{56}\approx0{,}36$, và đề GCSE được xây dựng đúng trên những chi tiết nhỏ mà tinh tế như thế.
 
-Câu hỏi xác suất ở đề Higher thường mở đầu nhẹ nhàng bằng một bảng hay một vòng quay, rồi kết thúc bằng sơ đồ cây, biểu đồ Ven hoặc một câu "biết rằng". Tin vui là bên dưới tất cả chỉ có vài ý: đếm cẩn thận, nhân dọc theo một nhánh, cộng các nhánh với nhau, và tự hỏi "cả nhóm là ai" trước khi chia.
+Trong đề Higher, một câu hỏi xác suất thường mở đầu nhẹ nhàng bằng một bảng hay một vòng quay, rồi khép lại bằng sơ đồ cây, biểu đồ Ven hoặc một câu "biết rằng". Tin vui là, ẩn bên dưới tất cả, chỉ có vài ý giản dị: đếm cẩn thận, nhân dọc theo một nhánh, cộng các nhánh với nhau, và luôn tự hỏi "cả nhóm là ai" trước khi chia.
 
 ## Thang xác suất, tần suất và số lần kì vọng
 
 Mọi xác suất đều nằm giữa $0$ (không thể) và $1$ (chắc chắn). Nếu các kết quả của một phép thử không thể xảy ra đồng thời và bao hết mọi khả năng, thì tổng xác suất của chúng bằng $1$. Đặc biệt
 $$P(\text{không }A)=1-P(A).$$
 
-Khi không tính được xác suất nhờ tính đối xứng (con xúc xắc lệch, chiếc đinh ghim rơi ngửa mũi), ta ước lượng bằng thực nghiệm. **Tần suất** (tần số tương đối) là
+Khi không thể tính xác suất nhờ tính đối xứng (con xúc xắc lệch, chiếc đinh ghim rơi ngửa mũi), ta ước lượng bằng thực nghiệm. **Tần suất** (tần số tương đối) là
 $$\text{tần suất}=\frac{\text{số lần biến cố xảy ra}}{\text{số lần thử}}.$$
-Thử càng nhiều lần, ước lượng càng đáng tin. **Số lần kì vọng** để biến cố xảy ra trong $n$ lần thử là $n\times P(A)$. Đó là trung bình về lâu dài, không phải một lời hứa.
+Bạn thử càng nhiều lần, ước lượng ấy càng đáng tin. **Số lần kì vọng** để biến cố xảy ra trong $n$ lần thử là $n\times P(A)$. Hãy hiểu nó như một mức trung bình về lâu dài, chứ không phải một lời hứa chắc chắn.
 
 :::example Tìm xác suất còn thiếu
 Một vòng quay có thể dừng ở màu đỏ, xanh dương, xanh lá hoặc vàng. Bảng cho một số xác suất.
@@ -62,7 +62,7 @@ Vậy ước lượng là $0{,}23$, và Mai nên kì vọng khoảng $115$ lần
 
 ## Bảng không gian mẫu và sơ đồ cây
 
-**Bảng không gian mẫu** liệt kê mọi kết quả của hai phép thử đơn giản trong một lưới ô. Cách này rất hợp khi các kết quả đồng khả năng, chẳng hạn hai con xúc xắc cân đối: có $6\times6=36$ kết quả.
+**Bảng không gian mẫu** liệt kê mọi kết quả của hai phép thử đơn giản trong một lưới ô. Cách liệt kê gọn gàng này rất hợp khi các kết quả đồng khả năng, chẳng hạn hai con xúc xắc cân đối: có $6\times6=36$ kết quả.
 
 :::example Hai con xúc xắc
 Gieo hai con xúc xắc cân đối sáu mặt rồi cộng số chấm. Tính xác suất tổng bằng $8$.
@@ -76,11 +76,11 @@ $$P(\text{tổng bằng }8)=\frac{5}{36}.$$
 Vậy xác suất tổng bằng $8$ là $\dfrac{5}{36}$. Lưu ý $(3; 5)$ và $(5; 3)$ là hai kết quả khác nhau, vì hai con xúc xắc là khác nhau.
 :::
 
-**Sơ đồ cây** thể hiện phép thử này nối tiếp phép thử kia. Hai quy tắc làm nên mọi việc:
+**Sơ đồ cây** kể lại câu chuyện phép thử này nối tiếp phép thử kia. Chỉ hai quy tắc đơn giản đã làm nên mọi việc:
 - **nhân** dọc theo các nhánh để được xác suất của một đường đi ("cái này **và** sau đó cái kia");
 - **cộng** kết quả của các đường đi khác nhau cùng cho biến cố cần tìm ("đường này **hoặc** đường kia").
 
-Khi không hoàn lại, các nhánh thứ hai thay đổi: còn ít đi một vật, và ít đi một vật cùng màu với vật vừa lấy.
+Khi không hoàn lại, các nhánh thứ hai lặng lẽ thay đổi: trong túi còn ít đi một vật, và ít đi một vật cùng màu với vật vừa lấy.
 
 :::diagram Lấy hai viên kẹo không hoàn lại
 alt: Sơ đồ cây. Từ điểm bắt đầu, một nhánh xác suất năm phần tám đến Đỏ, một nhánh ba phần tám đến Xanh. Từ Đỏ, hai nhánh xác suất bốn phần bảy và ba phần bảy đến Đỏ và Xanh. Từ Xanh, hai nhánh năm phần bảy và hai phần bảy đến Đỏ và Xanh.
@@ -123,7 +123,7 @@ Vậy xác suất là $\dfrac{13}{28}\approx0{,}46$ khi không hoàn lại và $
 
 ## Biểu đồ Ven và kí hiệu tập hợp
 
-Biểu đồ Ven xếp một nhóm vào các tập hợp giao nhau, nằm trong một hình chữ nhật là **tập vũ trụ** $\xi$.
+Biểu đồ Ven xếp các thành viên của một nhóm vào những tập hợp giao nhau, tất cả nằm gọn trong một hình chữ nhật là **tập vũ trụ** $\xi$.
 
 | Kí hiệu | Nghĩa | Nói cách khác |
 |---|---|---|
@@ -131,7 +131,7 @@ Biểu đồ Ven xếp một nhóm vào các tập hợp giao nhau, nằm trong 
 | $A\cup B$ | thuộc $A$ hoặc thuộc $B$ hoặc cả hai | mọi thứ bên trong các vòng tròn |
 | $A'$ | không thuộc $A$ | mọi thứ bên ngoài vòng tròn $A$ |
 
-Luôn điền biểu đồ Ven **từ giữa ra ngoài**: ghi phần chung trước, rồi lấy mỗi tập trừ đi phần chung.
+Khi điền biểu đồ Ven, bạn hãy luôn đi **từ giữa ra ngoài**: ghi phần chung trước, rồi mới lấy mỗi tập trừ đi phần chung ấy.
 
 :::diagram Ngoại ngữ của 40 học sinh
 alt: Một hình chữ nhật chứa hai vòng tròn giao nhau ghi F và S. Phần chỉ thuộc F ghi 16, phần chung ghi 7, phần chỉ thuộc S ghi 11, và số 6 nằm ngoài cả hai vòng tròn.
@@ -176,7 +176,7 @@ Vậy có $6$ bạn không học thứ tiếng nào, $P(F\cup S)=\dfrac{17}{20}$
 
 ## Xác suất có điều kiện và bảng hai chiều
 
-Câu c) của ví dụ trên là một **xác suất có điều kiện**: "biết rằng" bạn đó học tiếng Tây Ban Nha, cả nhóm thu hẹp lại chỉ còn những bạn học tiếng Tây Ban Nha. Tổng quát,
+Câu c) của ví dụ trên chính là một **xác suất có điều kiện**: một khi đã "biết rằng" bạn đó học tiếng Tây Ban Nha, cả nhóm mà ta quan tâm thu hẹp lại chỉ còn những bạn học tiếng Tây Ban Nha. Một cách tổng quát,
 $$P(A\mid B)=\frac{P(A\cap B)}{P(B)}=\frac{n(A\cap B)}{n(B)}.$$
 Hai biến cố **độc lập** khi biến cố này không làm thay đổi xác suất của biến cố kia; khi đó $P(A\mid B)=P(A)$ và $P(A\cap B)=P(A)\times P(B)$.
 
@@ -199,7 +199,7 @@ $$P(\text{đỗ}\mid\text{ôn}\ge10)=\frac{36}{45}=\frac45.$$
 b) Bây giờ nhóm cần xét là $50$ học sinh đã đỗ; $36$ bạn trong số đó ôn từ $10$ giờ trở lên:
 $$P(\text{ôn}\ge10\mid\text{đỗ})=\frac{36}{50}=\frac{18}{25}.$$
 
-Vậy hai đáp số là $\dfrac45=0{,}8$ và $\dfrac{18}{25}=0{,}72$. Tử số vẫn là $36$ bạn ấy; chỉ có nhóm ở mẫu số thay đổi, và vì thế hai kết quả khác nhau.
+Vậy hai đáp số là $\dfrac45=0{,}8$ và $\dfrac{18}{25}=0{,}72$. Tử số vẫn là $36$ bạn ấy; chỉ có nhóm ở mẫu số thay đổi, và chính vì thế mà hai kết quả khác nhau.
 :::
 
 :::warning Những bẫy hay gặp
@@ -211,7 +211,7 @@ Vậy hai đáp số là $\dfrac45=0{,}8$ và $\dfrac{18}{25}=0{,}72$. Tử số
 :::
 
 :::tip Kiểm tra nhanh
-Trên sơ đồ cây, các xác suất trên mỗi cặp nhánh xuất phát từ một điểm có tổng bằng $1$, và xác suất của mọi đường đi cuối cùng cũng có tổng bằng $1$. Hãy kiểm tra điều này trước khi trả lời. Ở bài không máy tính, chỉ để phân số chưa rút gọn khi đề cho phép; $\dfrac{26}{56}$ rút gọn thành $\dfrac{13}{28}$.
+Trên sơ đồ cây, các xác suất trên mỗi cặp nhánh xuất phát từ một điểm có tổng bằng $1$, và xác suất của mọi đường đi cuối cùng cũng có tổng bằng $1$. Hãy dành vài giây kiểm tra điều này trước khi trả lời. Ở bài không máy tính, chỉ để phân số chưa rút gọn khi đề cho phép; $\dfrac{26}{56}$ rút gọn thành $\dfrac{13}{28}$.
 :::
 
 :::terms

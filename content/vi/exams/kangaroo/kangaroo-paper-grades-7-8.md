@@ -5,9 +5,9 @@ minutes: 75
 type: test
 ---
 
-Lên lớp 7, lớp 8, toán học bắt đầu dùng chữ thay số, dùng lập luận và nói về khả năng xảy ra. Câu hỏi thi đấu ở mức này thường trông ngắn gọn, dễ chịu, rồi giấu bên trong một bước khéo léo: một phép phân tích làm cả tổng sụp gọn lại, một tính đối xứng trong hình, một cách đếm phần ngược lại. Đề này được soạn theo kiểu cuộc thi Toán Kangaroo. Mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
+Lên lớp 7, lớp 8, toán học bắt đầu dùng chữ thay số, dùng lập luận và nói về khả năng xảy ra. Ở mức này, một câu hỏi thi đấu thường trông ngắn gọn, dễ chịu, rồi lặng lẽ giấu bên trong một bước khéo léo: một phép phân tích làm cả tổng sụp gọn lại, một tính đối xứng trong hình, một cách đếm phần ngược lại. Đề này được soạn theo kiểu cuộc thi Toán Kangaroo. Mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
 
-Bạn không cần kiến thức nào ngoài chương trình ở trường. Điều bạn cần là sự kiên nhẫn, giấy nháp và thói quen đối chiếu đáp số với câu hỏi.
+Bạn không cần kiến thức nào ngoài chương trình ở trường. Điều bạn thật sự cần là sự kiên nhẫn, vài tờ giấy nháp và thói quen nhỏ mà quý: đối chiếu đáp số với câu hỏi trước khi chọn.
 
 ## Cách làm đề
 
@@ -21,9 +21,9 @@ Bạn không cần kiến thức nào ngoài chương trình ở trường. Đi�
 | Phần C | câu 21–30: câu đố cần có kế hoạch giải |
 
 1. Bấm giờ $75$ phút và cố gắng làm xong Phần A trong khoảng $15$ phút.
-2. Ở Phần B và C, hãy phác hình, thử trường hợp nhỏ, hoặc đi ngược từ các phương án.
-3. Câu nào làm hơn năm phút chưa ra, đánh dấu rồi chuyển câu. Cuối giờ quay lại với cái nhìn mới.
-4. Nộp bài xong, đọc lời giải của các câu sai hoặc câu đã đoán, và ghi các ý tưởng mới vào một cuốn sổ.
+2. Sang Phần B và C, hãy phác hình, thử vài trường hợp nhỏ, hoặc đi ngược từ các phương án.
+3. Câu nào làm hơn năm phút vẫn chưa ra, bạn cứ đánh dấu rồi chuyển câu. Cuối giờ quay lại, có khi bạn sẽ nhìn nó bằng một con mắt mới.
+4. Nộp bài xong, đọc lời giải của các câu sai hoặc câu đã đoán, và ghi các ý tưởng mới vào một cuốn sổ mà bạn sẽ còn mở lại nhiều lần.
 
 **Cuộc thi thật chấm điểm thế nào?** Trong cuộc thi Kangaroo thật, mỗi câu có $5$ phương án và được $3$, $4$ hoặc $5$ điểm: $3$ điểm ở một phần ba đầu của đề, $4$ điểm ở một phần ba giữa và $5$ điểm ở một phần ba cuối. Ở Hoa Kỳ, học sinh từ lớp 5 trở lên làm $30$ câu trong $75$ phút, điểm tối đa là $120$ và trả lời sai không bị trừ điểm. Ở Đức, học sinh từ lớp 7 được cho sẵn $30$ điểm lúc bắt đầu, mỗi câu đúng được cộng $3$, $4$ hoặc $5$ điểm, còn câu sai bị trừ một phần tư số điểm của câu đó, nên điểm tối đa ở đó là $150$. Trên Lemonmath, mỗi câu đúng được một điểm và mỗi câu có $4$ phương án. Muốn quy ra điểm kiểu Kangaroo, bạn tính $3\times(\text{số câu đúng Phần A})+4\times(\text{số câu đúng Phần B})+5\times(\text{số câu đúng Phần C})$.
 
@@ -305,7 +305,7 @@ Xét số dư của $n$ khi chia cho $5$. Với các số dư $0, 1, 2, 3, 4$, s
 
 ## Sau khi làm đề
 
-Bảng dưới cho biết mỗi câu luyện điều gì, để bạn biết ý tưởng nào cần củng cố thêm.
+Bảng dưới cho biết mỗi câu giúp bạn luyện điều gì, để bạn biết ý tưởng nào cần củng cố thêm.
 
 | Câu | Luyện điều gì |
 |---|---|
@@ -319,4 +319,4 @@ Bảng dưới cho biết mỗi câu luyện điều gì, để bạn biết ý 
 | 27 | suy luận với người nói thật và người nói dối |
 | 28 | quy luật dãy số |
 
-Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ra sao, bạn đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Ý tưởng ở các câu 5, 15, 20 và 30 (số dư và chu kì lặp lại) xuất hiện trong rất nhiều kì thi, nên đáng để bạn luyện thêm một giờ.
+Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ra sao, bạn đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Ý tưởng ở các câu 5, 15, 20 và 30 (số dư và chu kì lặp lại) xuất hiện trong rất nhiều kì thi lớn nhỏ, nên thật đáng để bạn dành thêm một giờ luyện tập.

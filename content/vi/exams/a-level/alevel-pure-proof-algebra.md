@@ -11,7 +11,7 @@ minutes: 45
 - Dùng định lí nhân tử, chia đa thức cho một nhân tử bậc nhất và tách một phân thức thành tổng các phân thức đơn giản.
 :::
 
-Thử tính $n^2-n+11$ với $n=1, 2, 3, \ldots$, bạn được $11, 13, 17, 23, 31, \ldots$, toàn là số nguyên tố. Thấy mười số nguyên tố liên tiếp, ta rất dễ kết luận "lúc nào cũng đúng". Nhưng không phải vậy: với $n=11$, giá trị là $121=11^2$. Đó là lí do người làm toán luôn đòi hỏi chứng minh. A-level Mathematics yêu cầu bạn viết chứng minh bằng lời và kí hiệu, đồng thời thành thạo phần đại số làm nên các chứng minh ấy: luỹ thừa, căn thức và đa thức. Những kĩ năng này xuất hiện trong các câu ngắn riêng lẻ và ẩn trong hầu hết các câu dài của đề Pure.
+Một buổi tối rảnh rỗi, bạn thử tính $n^2-n+11$ với $n=1, 2, 3, \ldots$ và được $11, 13, 17, 23, 31, \ldots$, toàn là số nguyên tố. Khi đã thấy liền mười số nguyên tố liên tiếp, ta rất dễ buột miệng kết luận "lúc nào cũng đúng". Nhưng sự thật không phải vậy: với $n=11$, giá trị là $121=11^2$. Chính vì những bất ngờ như thế mà người làm toán luôn đòi hỏi một chứng minh. A-level Mathematics yêu cầu bạn viết chứng minh bằng lời và kí hiệu, đồng thời thành thạo phần đại số làm nên các chứng minh ấy: luỹ thừa, căn thức và đa thức. Những kĩ năng này vừa xuất hiện trong các câu ngắn riêng lẻ, vừa lặng lẽ ẩn mình trong hầu hết các câu dài của đề Pure.
 
 :::note Chương trình nào học gì?
 Ở Anh, Pure Mathematics được thi trong Paper 1 và Paper 2 của Edexcel 9MA0 (mỗi bài 2 giờ, 100 điểm); AQA 7357 và OCR A H240 theo cùng một khung nội dung của Bộ Giáo dục Anh. Cả ba đều có chứng minh trực tiếp, xét hết các trường hợp, phản ví dụ và phản chứng, kèm hai chứng minh "$\sqrt2$ là số vô tỉ" và "có vô số số nguyên tố". Edexcel chỉ yêu cầu chia đa thức cho biểu thức bậc nhất $ax+b$.
@@ -29,7 +29,7 @@ Cambridge 9709 không có chủ đề chứng minh riêng, nhưng thường yêu
 - **Bác bỏ bằng phản ví dụ:** để chỉ ra "với mọi $n$, …" là sai, chỉ cần một ví dụ mà mệnh đề không đúng.
 :::
 
-Với số nguyên, công cụ quen thuộc là viết chúng ở dạng tổng quát: số chẵn là $2n$, số lẻ là $2n+1$, ba số nguyên liên tiếp là $n-1$, $n$, $n+1$. Dù thử bao nhiêu ví dụ, ta cũng không chứng minh được một mệnh đề "với mọi". Còn một phản ví dụ thì luôn đủ để bác bỏ nó.
+Khi làm việc với số nguyên, công cụ quen thuộc và đáng tin nhất là viết chúng ở dạng tổng quát: số chẵn là $2n$, số lẻ là $2n+1$, ba số nguyên liên tiếp là $n-1$, $n$, $n+1$. Dù kiên nhẫn thử bao nhiêu ví dụ, ta cũng không chứng minh được một mệnh đề "với mọi". Ngược lại, chỉ một phản ví dụ thôi là đã đủ để bác bỏ nó.
 
 :::example Chứng minh trực tiếp và phản ví dụ
 a) Chứng minh rằng hiệu bình phương của hai số lẻ liên tiếp luôn là bội của $8$. [3 marks]
@@ -49,7 +49,7 @@ b) Lấy $n=11$. Khi đó $n^2-n+11=121-11+11=121=11\times11$, không phải s�
 Vậy $n=11$ là một phản ví dụ, nên mệnh đề đã cho là sai.
 :::
 
-Khi các khả năng tự nhiên chia thành vài loại, xét hết các trường hợp là con đường gọn nhất. Số dư là ví dụ điển hình: mọi số nguyên chia cho $3$ đều dư $0$, $1$ hoặc $2$.
+Khi các khả năng tự nhiên chia thành vài loại rõ ràng, xét hết các trường hợp thường là con đường gọn gàng nhất. Số dư là một ví dụ điển hình: mọi số nguyên chia cho $3$ đều dư $0$, $1$ hoặc $2$.
 
 :::example Chứng minh bằng cách xét hết các trường hợp
 Chứng minh rằng bình phương của một số nguyên bất kì hoặc là bội của $3$, hoặc là một bội của $3$ cộng thêm $1$. [4 marks]
@@ -69,7 +69,7 @@ Ba trường hợp trên bao gồm mọi số nguyên. Vậy $n^2$ luôn là b�
 
 ## Chứng minh bằng phản chứng
 
-Có những mệnh đề rất khó đi tới một cách trực tiếp. Khi đó ta giả sử điều ngược lại, lập luận tiếp, và đi đến một điều vô lí. Vậy giả sử ban đầu phải sai, tức là mệnh đề đúng. Hai chứng minh dưới đây được nêu tên trong chương trình của Anh; bạn nên học kĩ từng dòng như những bài mẫu.
+Có những mệnh đề mà con đường trực tiếp dẫn tới chúng rất khó tìm. Khi ấy, ta thử đi đường vòng: giả sử điều ngược lại, kiên nhẫn lập luận tiếp, cho đến khi chạm vào một điều vô lí. Lúc đó, giả sử ban đầu phải sai, tức là mệnh đề đúng. Hai chứng minh dưới đây được nêu đích danh trong chương trình của Anh; bạn nên học kĩ từng dòng, như học những bài văn mẫu đẹp.
 
 :::example Căn bậc hai của 2 là số vô tỉ
 Chứng minh bằng phản chứng rằng $\sqrt2$ là số vô tỉ. [5 marks]
@@ -111,7 +111,7 @@ $$a^m\times a^n=a^{m+n},\quad a^m\div a^n=a^{m-n},\quad \left(a^m\right)^n=a^{mn
 Với $a, b\ge0$: $\sqrt{ab}=\sqrt a\sqrt b$. Để trục căn thức ở mẫu của $\dfrac{1}{\sqrt a-\sqrt b}$, nhân cả tử và mẫu với $\sqrt a+\sqrt b$, vì $\left(\sqrt a-\sqrt b\right)\left(\sqrt a+\sqrt b\right)=a-b$.
 :::
 
-Số mũ phân số là hai phép toán gộp làm một: mẫu số là phép khai căn, tử số là phép nâng lên luỹ thừa. Nên khai căn trước để các số còn nhỏ: $8^{\frac23}=\left(\sqrt[3]{8}\right)^2=4$.
+Số mũ phân số thực ra là hai phép toán gộp làm một: mẫu số là phép khai căn, tử số là phép nâng lên luỹ thừa. Vì vậy, bạn nên khai căn trước để các con số còn nhỏ và dễ thở: $8^{\frac23}=\left(\sqrt[3]{8}\right)^2=4$.
 
 :::example Luỹ thừa và trục căn thức
 a) Rút gọn $\dfrac{\left(8x^6\right)^{\frac23}}{2x^{-1}}$. [3 marks]
@@ -136,7 +136,7 @@ Với đa thức $f(x)$: $f(a)=0$ khi và chỉ khi $(x-a)$ là một nhân tử
 (Cambridge 9709 còn dùng **định lí về số dư** (định lí Bézout): số dư khi chia $f(x)$ cho $(x-a)$ bằng $f(a)$.)
 :::
 
-Vì sao định lí đúng? Chia $f(x)$ cho $(x-a)$, ta được $f(x)=(x-a)q(x)+r$, với $r$ là một số. Thay $x=a$: $f(a)=r$. Vậy $(x-a)$ chia hết $f(x)$ đúng khi $f(a)=0$.
+Vì sao định lí này đúng? Hãy thử chia $f(x)$ cho $(x-a)$, ta được $f(x)=(x-a)q(x)+r$, với $r$ là một số. Thay $x=a$: $f(a)=r$. Vậy $(x-a)$ chia hết $f(x)$ đúng khi $f(a)=0$.
 
 :::example Phân tích đa thức bậc ba
 Cho $f(x)=2x^3-3x^2-11x+6$.
@@ -155,7 +155,7 @@ Phân tích tam thức bậc hai: $2x^2+3x-2=(2x-1)(x+2)$.
 Vậy $f(x)=(x-3)(2x-1)(x+2)$.
 :::
 
-Tách phân thức là việc làm ngược với cộng phân thức. Thay vì gộp $\dfrac{3}{x-1}+\dfrac{2}{x+2}$ thành một phân thức, ta xuất phát từ một phân thức và tách nó ra. Nhờ vậy các bước sau (tích phân, khai triển thành chuỗi) dễ hơn rất nhiều.
+Tách phân thức là việc làm ngược lại với cộng phân thức. Thay vì gộp $\dfrac{3}{x-1}+\dfrac{2}{x+2}$ thành một phân thức, ta xuất phát từ một phân thức đã gộp và kiên nhẫn tách nó ra. Nhờ vậy, những bước về sau (tích phân, khai triển thành chuỗi) trở nên dễ dàng hơn rất nhiều.
 
 :::example Tách phân thức
 Tách $\dfrac{5x+4}{(x-1)(x+2)}$ thành tổng các phân thức đơn giản. [3 marks]
@@ -174,7 +174,7 @@ Vậy $\dfrac{5x+4}{(x-1)(x+2)}\equiv\dfrac{3}{x-1}+\dfrac{2}{x+2}$.
 **Kiểm tra.** Tại $x=0$: vế trái bằng $\dfrac{4}{-2}=-2$, vế phải bằng $-3+1=-2$.
 :::
 
-Nếu mẫu có nhân tử lặp như $(x+1)^2$, ta dùng ba số hạng: $\dfrac{A}{x-2}+\dfrac{B}{x+1}+\dfrac{C}{(x+1)^2}$.
+Nếu ở mẫu có một nhân tử lặp như $(x+1)^2$, ta cần dùng đủ ba số hạng: $\dfrac{A}{x-2}+\dfrac{B}{x+1}+\dfrac{C}{(x+1)^2}$.
 
 :::warning Những cái bẫy thường gặp
 - **Chứng minh bằng ví dụ.** Kiểm tra $n=1, 2, 3, 4$ không chứng minh được điều gì cho mọi $n$. Hãy dùng dạng tổng quát như $2n+1$.
@@ -182,11 +182,11 @@ Nếu mẫu có nhân tử lặp như $(x+1)^2$, ta dùng ba số hạng: $\dfra
 - **Xét thiếu trường hợp.** Liệt kê sao cho bao hết mọi khả năng: $3k$, $3k+1$, $3k+2$, chứ không chỉ "chẵn và lẻ" khi bài toán nói về số $3$.
 - **Số mũ âm và số mũ phân số.** $16^{-\frac34}=\dfrac18$, không phải $-12$ hay $8$.
 - **Dấu trong định lí nhân tử.** $f(3)=0$ cho nhân tử $(x-3)$, không phải $(x+3)$.
-Lúc đầu chứng minh có vẻ lạ vì nó đòi hỏi bạn giải thích, chứ không chỉ tính toán. Hãy nhớ lại số $121$ ở đầu bài: một phản ví dụ trung thực đã thắng mười ví dụ.
+Lúc mới làm quen, chứng minh có vẻ xa lạ, vì nó đòi hỏi bạn giải thích chứ không chỉ tính toán. Những lúc thấy nản, hãy nhớ lại con số $121$ ở đầu bài: một phản ví dụ trung thực đã lặng lẽ thắng cả mười ví dụ.
 :::
 
 :::tip Kiểm tra trước khi đi tiếp
-Sau khi phân tích đa thức bậc ba, nhẩm khai triển và so hệ số tự do: $(x-3)(2x-1)(x+2)$ có hệ số tự do $(-3)(-1)(2)=6$. Sau khi tách phân thức, thay một giá trị đơn giản như $x=0$ vào hai vế. Ở bài thi được dùng máy tính, chức năng bảng giá trị của $f(x)$ giúp tìm nhanh các nghiệm nguyên.
+Sau khi phân tích đa thức bậc ba, bạn hãy nhẩm khai triển và so hệ số tự do: $(x-3)(2x-1)(x+2)$ có hệ số tự do $(-3)(-1)(2)=6$. Sau khi tách phân thức, hãy thay một giá trị đơn giản như $x=0$ vào hai vế. Ở bài thi được dùng máy tính, chức năng bảng giá trị của $f(x)$ sẽ là người bạn nhỏ giúp bạn tìm nhanh các nghiệm nguyên.
 :::
 
 :::terms

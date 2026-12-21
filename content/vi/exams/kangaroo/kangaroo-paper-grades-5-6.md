@@ -5,9 +5,9 @@ minutes: 75
 type: test
 ---
 
-Ở lớp 5, lớp 6, hộp đồ nghề toán học của em lớn lên rất nhanh: phân số, số thập phân, tỉ số phần trăm, diện tích, góc. Đề kiểu Kangaroo đòi em chọn đúng dụng cụ trong hộp ấy, có khi phải dùng cùng lúc hai dụng cụ, và phải đọc kĩ từng chữ trước khi bắt tay vào làm. Đề này được soạn theo kiểu cuộc thi Toán Kangaroo. Mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
+Ở lớp 5, lớp 6, hộp đồ nghề toán học của em lớn lên nhanh đến bất ngờ: phân số, số thập phân, tỉ số phần trăm, diện tích, góc. Đề kiểu Kangaroo mời em chọn đúng dụng cụ trong chiếc hộp ấy, có khi phải dùng cùng lúc hai dụng cụ, và phải đọc kĩ từng chữ trước khi bắt tay vào làm. Đề này được soạn theo kiểu cuộc thi Toán Kangaroo. Mọi câu đều mới, do Lemonmath tự soạn: đây không phải câu hỏi thật của cuộc thi Kangaroo, và Lemonmath không liên quan gì đến ban tổ chức cuộc thi.
 
-Mười câu đầu là phần khởi động. Mười câu cuối là những câu đố thật sự: em cứ dành thời gian cho chúng, còn vài câu chưa giải được cũng đừng lo.
+Mười câu đầu là phần khởi động cho đôi tay quen nhịp. Mười câu cuối mới là những câu đố thật sự: em cứ thong thả dành thời gian cho chúng, và nếu còn vài câu chưa giải được thì cũng đừng lo.
 
 ## Cách làm đề
 
@@ -21,9 +21,9 @@ Mười câu đầu là phần khởi động. Mười câu cuối là những c
 | Phần C | câu 21–30: câu đố cần có kế hoạch giải |
 
 1. Bấm giờ $75$ phút. Cố gắng làm xong Phần A trong khoảng $15$ phút để dành thời gian cho các phần khó hơn.
-2. Với mỗi câu đố, hãy tự hỏi: đề cho biết gì, đề hỏi gì, có thể thử một trường hợp nhỏ hay lập danh sách không?
-3. Tận dụng các phương án: thử từng phương án, ước lượng, hoặc loại bỏ những đáp số không thể xảy ra.
-4. Nộp bài xong, đọc lời giải của mọi câu sai hoặc câu em đã đoán, và ghi lại mọi ý tưởng mới.
+2. Trước mỗi câu đố, em hãy bình tĩnh tự hỏi: đề cho biết gì, đề hỏi gì, có thể thử một trường hợp nhỏ hay lập danh sách không?
+3. Đừng quên tận dụng các phương án có sẵn: thử từng phương án, ước lượng, hoặc loại bỏ những đáp số không thể xảy ra.
+4. Nộp bài xong, em đọc lời giải của mọi câu sai hoặc câu em đã đoán, và ghi lại mọi ý tưởng mới vào một cuốn sổ nhỏ của riêng mình.
 
 **Cuộc thi thật chấm điểm thế nào?** Trong cuộc thi Kangaroo thật, mỗi câu có $5$ phương án và được $3$, $4$ hoặc $5$ điểm: $3$ điểm ở một phần ba đầu của đề, $4$ điểm ở một phần ba giữa và $5$ điểm ở một phần ba cuối. Ở Hoa Kỳ, học sinh từ lớp 5 làm $30$ câu trong $75$ phút, điểm tối đa là $120$ và trả lời sai không bị trừ điểm. Ở Đức, trả lời sai bị trừ một phần tư số điểm của câu đó, nên đoán bừa không có lợi. Trên Lemonmath, mỗi câu đúng được một điểm và mỗi câu có $4$ phương án. Muốn quy ra điểm kiểu Kangaroo, em tính $3\times(\text{số câu đúng Phần A})+4\times(\text{số câu đúng Phần B})+5\times(\text{số câu đúng Phần C})$.
 
@@ -305,7 +305,7 @@ Mỗi số hạng tách được thành một hiệu: $\dfrac1{2\times3}=\dfrac1
 
 ## Sau khi làm đề
 
-Bảng dưới cho biết mỗi câu luyện điều gì, để em biết mảng nào cần củng cố thêm.
+Bảng dưới cho biết mỗi câu giúp em luyện điều gì, để em biết mảng kiến thức nào cần củng cố thêm.
 
 | Câu | Luyện điều gì |
 |---|---|
@@ -319,4 +319,4 @@ Bảng dưới cho biết mỗi câu luyện điều gì, để em biết mảng
 | 22, 30 | tính tổng thông minh |
 | 25 | suy luận theo dữ kiện |
 
-Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ra sao, em đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Vài tuần sau, em làm lại đề mà không xem lời giải. Lần làm thứ hai sẽ cho em thấy ý tưởng nào đã thật sự ở lại với mình.
+Muốn biết cuộc thi diễn ra thế nào và chuẩn bị ra sao, em đọc bài [Thi Toán kiểu Kangaroo: cách thi và cách chuẩn bị](lesson:kangaroo-overview). Vài tuần sau, em hãy làm lại đề mà không xem lời giải. Lần làm thứ hai ấy sẽ cho em thấy, một cách rất thật, ý tưởng nào đã ở lại với mình.

@@ -11,7 +11,7 @@ minutes: 45
 - Dùng lôgarit để biến $y=ax^n$ và $y=kb^x$ thành đường thẳng, từ đó tìm các hằng số từ đồ thị.
 :::
 
-Một cốc đồ uống nóng nguội đi rất nhanh lúc đầu, rồi chậm dần. Thuốc trong máu cũng giảm đi theo cách như vậy. Một ứng dụng mới càng có nhiều người dùng thì càng thu hút thêm người dùng nhanh hơn. Trong cả ba trường hợp, tốc độ thay đổi tỉ lệ với lượng hiện có, và mô hình tự nhiên là hàm mũ. Lôgarit là công cụ "gỡ" hàm mũ: nó trả lời những câu hỏi như "khi nào đồ uống còn $50$°C?", và biến dữ liệu dạng đường cong thành đường thẳng để ta đọc ra các hằng số. Trong A-level Pure Mathematics, chủ đề này xuất hiện ở các câu giải phương trình ngắn lẫn các câu mô hình hoá dài có bối cảnh thực tế.
+Một cốc đồ uống nóng đặt trên bàn nguội đi rất nhanh lúc đầu, rồi chậm dần. Thuốc trong máu cũng âm thầm giảm đi theo cách như vậy. Còn một ứng dụng mới, càng có nhiều người dùng thì lại càng thu hút thêm người dùng nhanh hơn. Trong cả ba câu chuyện ấy, tốc độ thay đổi tỉ lệ với lượng hiện có, và mô hình tự nhiên nhất là hàm mũ. Lôgarit là công cụ giúp ta "gỡ" hàm mũ: nó trả lời những câu hỏi như "khi nào đồ uống còn $50$°C?", và biến dữ liệu dạng đường cong thành đường thẳng để ta đọc ra các hằng số. Trong A-level Pure Mathematics, chủ đề này xuất hiện ở cả những câu giải phương trình ngắn gọn lẫn những câu mô hình hoá dài, gắn với bối cảnh đời thực.
 
 :::note Chương trình nào học gì?
 Ở Anh (Edexcel 9MA0, AQA 7357, OCR A H240, cùng theo khung nội dung của Bộ Giáo dục Anh), phần hàm mũ và lôgarit gồm cả hệ số góc của $e^{kx}$, mô hình tăng trưởng và suy giảm, và việc dùng $\lg y$ theo $\lg x$ hoặc theo $x$ để ước lượng hằng số. Pure Mathematics được thi trong Paper 1 và Paper 2 của Edexcel (mỗi bài 2 giờ, 100 điểm).
@@ -29,7 +29,7 @@ Một cốc đồ uống nóng nguội đi rất nhanh lúc đầu, rồi chậm
 - Với mọi số thực $x$, $\ln\left(e^x\right)=x$; với mọi $x>0$, $e^{\ln x}=x$.
 :::
 
-Vì sao cơ số $e$ (khoảng $2{,}718$) lại đặc biệt? Hệ số góc của tiếp tuyến với $y=e^x$ tại mọi điểm đúng bằng $e^x$, tức là đường cong "lớn lên" nhanh đúng bằng độ cao của nó. Tổng quát hơn, $y=Ae^{kx}$ có đạo hàm $kAe^{kx}=ky$: tốc độ thay đổi tỉ lệ với lượng hiện có. Đó chính là tính chất đứng sau mọi mô hình tăng trưởng và suy giảm trong bài này.
+Vì sao cơ số $e$ (khoảng $2{,}718$) lại đặc biệt đến vậy? Bởi hệ số góc của tiếp tuyến với $y=e^x$ tại mọi điểm đúng bằng $e^x$, tức là đường cong "lớn lên" nhanh đúng bằng độ cao của chính nó. Tổng quát hơn, $y=Ae^{kx}$ có đạo hàm $kAe^{kx}=ky$: tốc độ thay đổi tỉ lệ với lượng hiện có. Đó chính là tính chất lặng lẽ đứng sau mọi mô hình tăng trưởng và suy giảm trong bài này.
 
 :::graph Đồ thị $y=e^x$ và $y=\ln x$ đối xứng nhau qua đường thẳng $y=x$
 alt: Đường cong hàm mũ đi qua (0; 1) và đường cong lôgarit đi qua (1; 0), đối xứng nhau qua đường thẳng y = x vẽ nét đứt
@@ -69,7 +69,7 @@ $$\log_a a=1,\quad \log_a1=0,\quad a^x=b\iff x=\log_a b.$$
 Các quy tắc này cũng đúng với $\ln$ (cơ số $e$) và với $\lg$ (cơ số $10$, phím log trên máy tính).
 :::
 
-Để giải $a^x=b$, lấy $\ln$ hai vế: $x\ln a=\ln b$, suy ra $x=\dfrac{\ln b}{\ln a}$. Cách này dùng được cho mọi chương trình. Lôgarit chỉ xác định với số dương, nên mọi nghiệm của phương trình lôgarit đều phải được kiểm tra lại trong phương trình ban đầu.
+Để giải $a^x=b$, lấy $\ln$ hai vế: $x\ln a=\ln b$, suy ra $x=\dfrac{\ln b}{\ln a}$. Cách làm giản dị này dùng được cho mọi chương trình. Vì lôgarit chỉ xác định với số dương, mọi nghiệm của phương trình lôgarit đều cần được bạn kiểm tra lại cẩn thận trong phương trình ban đầu.
 
 :::example Phương trình lôgarit cần kiểm tra điều kiện
 Giải phương trình $\log_3 x+\log_3(x-8)=2$. [4 marks]
@@ -84,7 +84,7 @@ Suy ra $x=9$ hoặc $x=-1$. Giá trị $x=-1$ không thoả mãn $x>8$, còn $x=
 Vậy phương trình có nghiệm duy nhất $x=9$.
 :::
 
-Có những phương trình mũ thực chất là phương trình bậc hai "đội lốt". Vì $3^{2x}=\left(3^x\right)^2$, phép đặt $y=3^x$ đưa chúng về dạng quen thuộc. Nhớ rằng $3^x$ luôn dương.
+Có những phương trình mũ thực chất là một phương trình bậc hai khéo "đội lốt". Vì $3^{2x}=\left(3^x\right)^2$, phép đặt $y=3^x$ sẽ đưa chúng về dạng quen thuộc. Chỉ cần bạn nhớ rằng $3^x$ luôn dương.
 
 :::example Một phương trình bậc hai ẩn mình
 Giải phương trình $3^{2x}-4\times3^x-5=0$, làm tròn nghiệm đến 3 chữ số có nghĩa. [4 marks]
@@ -101,7 +101,7 @@ Vậy phương trình có nghiệm $x\approx1{,}46$.
 
 ## Tăng trưởng và suy giảm theo hàm mũ
 
-Mô hình dạng $N=N_0e^{kt}$ mô tả sự tăng trưởng nếu $k>0$ và sự suy giảm nếu $k<0$. Hằng số $N_0$ là giá trị tại $t=0$. Để tìm thời điểm, ta tách riêng biểu thức mũ rồi lấy $\ln$ hai vế. Đề thi còn yêu cầu nhận xét về mô hình: điều gì xảy ra khi $t$ rất lớn, và điều đó có hợp lí không.
+Mô hình dạng $N=N_0e^{kt}$ mô tả sự tăng trưởng nếu $k>0$ và sự suy giảm nếu $k<0$. Hằng số $N_0$ là giá trị tại $t=0$. Để tìm thời điểm, ta tách riêng biểu thức mũ rồi lấy $\ln$ hai vế. Bên cạnh tính toán, đề thi còn mời bạn nhận xét về mô hình: điều gì xảy ra khi $t$ rất lớn, và điều đó có hợp lí với đời thực không.
 
 :::example Thuốc trong máu
 Sau khi tiêm, nồng độ một loại thuốc trong máu bệnh nhân được mô hình hoá bởi $C=20e^{-0{,}3t}$, trong đó $C$ tính bằng miligam trên lít và $t$ là thời gian tính bằng giờ.
@@ -127,7 +127,7 @@ c) Với mọi $t$, $20e^{-0{,}3t}>0$, nên mô hình cho rằng thuốc không 
 Điều này vẫn đúng khi thay $\lg$ bằng $\ln$.
 :::
 
-Vì sao điều này quan trọng? Nhìn bằng mắt, người làm thí nghiệm khó phân biệt một đường cong dạng luỹ thừa với một đường cong dạng mũ. Lấy lôgarit rồi xem đồ thị nào thẳng sẽ cho biết mô hình nào phù hợp, còn hệ số góc và tung độ gốc cho ta các hằng số.
+Vì sao điều này quan trọng? Nếu chỉ nhìn bằng mắt, người làm thí nghiệm rất khó phân biệt một đường cong dạng luỹ thừa với một đường cong dạng mũ. Khi lấy lôgarit rồi xem đồ thị nào thẳng, ta sẽ biết mô hình nào phù hợp, còn hệ số góc và tung độ gốc thì nhẹ nhàng trao cho ta các hằng số.
 
 :::example Quy luật luỹ thừa từ đồ thị
 Hai đại lượng được cho là thoả mãn $y=ax^n$. Đồ thị của $\lg y$ theo $\lg x$ là đường thẳng đi qua các điểm $(0{,}5; 1{,}6)$ và $(1{,}5; 3{,}1)$. Tìm $n$ và $a$, làm tròn $a$ đến 3 chữ số có nghĩa. [4 marks]
@@ -179,11 +179,11 @@ Vậy mô hình dự đoán có khoảng $100\,000$ người dùng sau $12$ thá
 - **Chấp nhận $3^x=-1$.** Hàm mũ luôn dương, nên giá trị âm của $y=3^x$ không cho nghiệm.
 - **Nhầm hai dạng đường thẳng.** $y=ax^n$ dùng $\lg y$ theo $\lg x$; $y=kb^x$ dùng $\lg y$ theo $x$.
 - **Làm tròn quá sớm.** Giữ $\ln4$ hoặc giá trị đầy đủ trên máy tính cho tới dòng cuối.
-Hãy nhớ lại cốc đồ uống nóng ở đầu bài: hàm mũ mô tả cách nó nguội đi, còn lôgarit cho bạn biết khi nào nó đạt nhiệt độ mong muốn. Luyện tập nhiều, bạn sẽ thấy hai thứ ấy như một công cụ duy nhất.
+Hãy nhớ lại cốc đồ uống nóng ở đầu bài: hàm mũ mô tả cách nó nguội dần, còn lôgarit cho bạn biết khi nào nó đạt nhiệt độ mong muốn. Qua những buổi luyện tập đều đặn, bạn sẽ thấy hai thứ ấy hoà lại thành một công cụ duy nhất.
 :::
 
 :::tip Kiểm tra bằng máy tính
-Sau khi giải $e^{2x-1}=5$, thay giá trị $x$ đã làm tròn vào $e^{2x-1}$: kết quả phải gần $5$. Ở bài thi được dùng máy tính, bảng giá trị hoặc đồ thị của hai vế phương trình mũ cho biết nên chờ đợi bao nhiêu nghiệm.
+Sau khi giải $e^{2x-1}=5$, hãy thay giá trị $x$ đã làm tròn vào $e^{2x-1}$: kết quả phải gần $5$. Ở bài thi được dùng máy tính, bảng giá trị hoặc đồ thị của hai vế phương trình mũ sẽ cho bạn biết trước nên chờ đợi bao nhiêu nghiệm.
 :::
 
 :::terms
