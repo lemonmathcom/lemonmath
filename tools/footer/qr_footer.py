@@ -435,6 +435,57 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         else:
             hf._element.append(OxmlElement('w:p'))     # Word wants a paragraph after a table
 
+    def float_footer(s, credit):
+        """end='float': when the block after the last line would start a page of its own, the same light footer as one
+        picture (with its link) floats in the bottom margin of the last page, anchored to the last paragraph, so the text
+        does not move."""
+        import pymupdf
+        width_pt = (s.page_width - s.left_margin - s.right_margin) / 12700
+        doc = pymupdf.open()
+        page = doc.new_page(width=width_pt + 56, height=BAND + 2)
+        draw_footer(page, url, png, 1, 1, lang, credit, (pymupdf.Font(fontfile=first_font(FONTS)),), True)
+        pic = page.get_pixmap(matrix=pymupdf.Matrix(4, 4), clip=pymupdf.Rect(22, 0, width_pt + 34, BAND + 2)).tobytes('png')
+        w_emu, h_emu = int((width_pt + 12) * 12700), int((BAND + 2) * 12700)
+        last = d.paragraphs[-1] if d.paragraphs else d.add_paragraph()
+        r = last.add_run()
+        r.add_picture(io.BytesIO(pic), width=w_emu, height=h_emu)
+        inline = r._r.find('.//' + qn('wp:inline'))
+        rid = d.part.relate_to(url, 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink',
+                               is_external=True)
+        doc_pr = inline.find(qn('wp:docPr'))
+        doc_pr.set('descr', t['prompt'] + ' ' + label_of(url))
+        click = OxmlElement('a:hlinkClick')
+        click.set(qn('r:id'), rid)
+        doc_pr.append(click)
+        anchor = OxmlElement('wp:anchor')
+        for k, v in (('distT', '0'), ('distB', '0'), ('distL', '0'), ('distR', '0'), ('simplePos', '0'),
+                     ('relativeHeight', '251659264'), ('behindDoc', '0'), ('locked', '0'), ('layoutInCell', '1'),
+                     ('allowOverlap', '1')):
+            anchor.set(k, v)
+        sp = OxmlElement('wp:simplePos')
+        sp.set('x', '0')
+        sp.set('y', '0')
+        anchor.append(sp)
+        for tag, rel, off in (('wp:positionH', 'page', int(s.left_margin) - 6 * 12700),
+                              ('wp:positionV', 'page', int(s.page_height) - h_emu - int(Mm(3)))):
+            el = OxmlElement(tag)
+            el.set('relativeFrom', rel)
+            o = OxmlElement('wp:posOffset')
+            o.text = str(off)
+            el.append(o)
+            anchor.append(el)
+        anchor.append(inline.find(qn('wp:extent')))
+        eff = OxmlElement('wp:effectExtent')
+        for k in ('l', 't', 'r', 'b'):
+            eff.set(k, '0')
+        anchor.append(eff)
+        anchor.append(OxmlElement('wp:wrapNone'))
+        for tag in ('wp:docPr', 'wp:cNvGraphicFramePr', 'a:graphic'):
+            el = inline.find(qn(tag))
+            if el is not None:
+                anchor.append(el)
+        inline.getparent().replace(inline, anchor)
+
     def old_lemonmath_qr(hf):
         import zxingcpp
         from PIL import Image
@@ -468,11 +519,15 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
                 if not hf.is_linked_to_previous:
                     credit = better_credit(credit, clean(hf))
         s = d.sections[-1]
-        gap = d.add_paragraph()
-        gap.paragraph_format.space_before = Pt(8)
-        gap.paragraph_format.keep_with_next = True
-        full(None, s.page_width - s.left_margin - s.right_margin, credit, body=True)
-        report['chân trang nhẹ một lần sau dòng cuối, các trang khác để nguyên'] += 1
+        if end == 'float':
+            float_footer(s, source or credit)
+            report['chân trang nhẹ ở lề dưới trang cuối, các trang khác để nguyên'] += 1
+        else:
+            gap = d.add_paragraph()
+            gap.paragraph_format.space_before = Pt(8)
+            gap.paragraph_format.keep_with_next = True
+            full(None, s.page_width - s.left_margin - s.right_margin, credit, body=True)
+            report['chân trang nhẹ một lần sau dòng cuối, các trang khác để nguyên'] += 1
     for k, s in enumerate(d.sections if not end else []):
         width = s.page_width - s.left_margin - s.right_margin
         if s.bottom_margin < Mm(17):                     # room for the footer below the text

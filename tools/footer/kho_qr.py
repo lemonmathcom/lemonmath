@@ -135,10 +135,22 @@ def snapshot(pdf_bytes, out_png):
 
 
 def to_pdf(docx_path):
-    """For the trial report only: a Word file as PDF (LibreOffice), to look at its footer."""
+    """A Word file as PDF (LibreOffice): to count its pages, and to look at its footer in the trial report."""
     out = tempfile.mkdtemp()
     run(['soffice', '--headless', '--convert-to', 'pdf', '--outdir', out, docx_path], timeout=300)
     return (Path(out) / (Path(docx_path).stem + '.pdf')).read_bytes()
+
+
+def pages_of_docx(data):
+    """Pages of a Word file as LibreOffice lays it out (0 when it cannot be converted)."""
+    import pymupdf
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, 'tep.docx')
+        Path(path).write_bytes(data)
+        try:
+            return pymupdf.open(stream=to_pdf(path), filetype='pdf').page_count
+        except Exception:               # noqa: BLE001
+            return 0
 
 
 def main():
@@ -198,6 +210,9 @@ def main():
                     print(f'  [{i}] đã có chân trang QR: {f}', flush=True)
                     continue
                 out, rep = stamp(data, kind, page, lang, last_only=True)
+                if kind == 'docx' and pages_of_docx(out) > pages_of_docx(data):
+                    # the footer after the last line would start a page of its own: float it in the bottom margin
+                    out, rep = stamp(data, kind, page, lang, last_only='float')
             except Exception as e:      # noqa: BLE001 (one bad file must not stop the run)
                 msg = str(e).strip()[:200] or type(e).__name__
                 if 'curl' in msg or 'timed out' in msg:
