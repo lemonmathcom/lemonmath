@@ -11,13 +11,13 @@ minutes: 20
 - Put fractions in order and solve word problems about them.
 :::
 
-Suppose that in a PE lesson, Nam runs $\dfrac{3}{4}$ of a kilometre and Ha runs $\dfrac{5}{6}$ of a kilometre.
+In a PE lesson, Nam runs $\dfrac{3}{4}$ of a kilometre and Ha runs $\dfrac{5}{6}$ of a kilometre.
 
-Who runs the longer distance? The two fractions have different numerators and different denominators, so it is hard to tell at once. This lesson helps you compare fractions with confidence.
+Who do you think runs further? Both the numerators and the denominators are different. Let’s find a common denominator to check your prediction.
 
 ## Let's explore
 
-Start with two fractions with the same denominator: $\dfrac{3}{8}$ and $\dfrac{5}{8}$. Divide a strip of paper into $8$ equal parts. Taking $3$ parts gives $\dfrac{3}{8}$, and taking $5$ parts gives $\dfrac{5}{8}$. Taking more parts gives more, so $\dfrac{3}{8}<\dfrac{5}{8}$.
+Start by comparing $\dfrac{3}{8}$ and $\dfrac{5}{8}$. Imagine a strip of paper divided into $8$ equal parts. Taking $3$ parts gives you $\dfrac{3}{8}$ of the strip, and taking $5$ gives you $\dfrac{5}{8}$. Since the parts are equal, more parts make a longer piece. So $\dfrac{3}{8}<\dfrac{5}{8}$.
 
 :::graph On the number line: 3/8 lies to the left of 1/2, and 5/8 lies to the right of 1/2
 alt: A number line from 0 to 1 with the points 3/8, 1/2 and 5/8 marked in order from left to right
@@ -42,7 +42,7 @@ For two fractions with different denominators, write them over a common denomina
 - **Comparing with $1$:** if the numerator is less than the denominator, the fraction is less than $1$; if they are equal, the fraction equals $1$; if the numerator is greater than the denominator, the fraction is greater than $1$.
 :::
 
-Why can we compare numerators after using a common denominator? Writing over a common denominator does not change the value of the fractions (the basic property of fractions). Afterwards the fractions have the same denominator, so we use the first rule.
+Why can you compare the numerators once the denominators match? Each fraction still has its original value. The parts are now the same size, so you only need to compare how many parts you have.
 
 **Connection.** This lesson uses the common denominator and simplifying from the last lesson. It prepares you for adding and subtracting fractions with different denominators.
 
@@ -58,7 +58,7 @@ Compare $\dfrac{3}{8}$ and $\dfrac{5}{8}$.
 So $\dfrac{3}{8}<\dfrac{5}{8}$.
 :::
 
-Next, two fractions with the same numerator.
+What if the numerators are the same?
 
 :::example Comparing fractions with the same numerator
 Compare $\dfrac{2}{3}$ and $\dfrac{2}{7}$.
@@ -68,7 +68,7 @@ Compare $\dfrac{2}{3}$ and $\dfrac{2}{7}$.
 So $\dfrac{2}{3}>\dfrac{2}{7}$.
 :::
 
-Now two fractions with different denominators.
+Which common denominator could you use here?
 
 :::example Comparing fractions with different denominators
 Compare $\dfrac{2}{3}$ and $\dfrac{3}{5}$.
@@ -80,7 +80,7 @@ Since $10>9$, $\dfrac{10}{15}>\dfrac{9}{15}$.
 So $\dfrac{2}{3}>\dfrac{3}{5}$.
 :::
 
-The number $1$ helps you compare quickly without a common denominator.
+Try comparing each fraction with $1$. Do you still need a common denominator?
 
 :::example Comparing with 1
 a) Compare $\dfrac{7}{6}$, $\dfrac{5}{5}$ and $\dfrac{4}{9}$ with $1$.
@@ -158,11 +158,11 @@ Since $9<10$, $\dfrac{9}{12}<\dfrac{10}{12}$, that is, $\dfrac{3}{4}<\dfrac{5}{6
 
 ## Summary
 
-- Same denominator: the greater numerator gives the greater fraction.
-- Same numerator: the smaller denominator gives the greater fraction.
-- Different denominators: write over a common denominator, then compare the numerators.
+- When the denominators match, the fraction with the greater numerator is greater.
+- When the numerators are equal and non-zero, the fraction with the smaller denominator is greater.
+- If the denominators differ, use a common denominator and then compare the numerators.
 - Comparing with $1$: numerator less than, equal to, or greater than the denominator means the fraction is less than, equal to, or greater than $1$.
-- You can use $1$ as a "bridge" to compare two fractions.
+- Sometimes you can tell which fraction is greater by comparing each with $1$.
 
 ## Practice
 
@@ -201,7 +201,7 @@ Compare $\dfrac{3}{5}$ and $\dfrac{7}{10}$.
 
 **Steps:**
 1. Change $\dfrac{3}{5}$ to a fraction with denominator $10$.
-2. Compare the two numerators.
+2. Now that the denominators match, which numerator is greater?
 
 ::solution
 The two fractions have different denominators, so we write them over a common denominator. Since $10$ is divisible by $5$, we choose $10$ as the common denominator and only need to rewrite $\dfrac{3}{5}$:
@@ -221,7 +221,7 @@ Compare $\dfrac{5}{8}$ and $\dfrac{2}{3}$.
 **What you need:** write them over the common denominator $8\times3$.
 
 **Steps:**
-1. Write the two fractions over a common denominator.
+1. Which common denominator could you choose?
 2. Compare the two numerators.
 
 ::solution
@@ -269,7 +269,7 @@ Put the fractions $\dfrac{2}{3}$, $\dfrac{5}{6}$, $\dfrac{1}{2}$ in order from l
 
 **Steps:**
 1. $6$ is divisible by $2$ and $3$; write them over the denominator $6$.
-2. Put the numerators in order.
+2. How would you order the numerators from smallest to largest?
 
 ::solution
 The three fractions have different denominators $3$, $6$ and $2$. Since $6$ is divisible by both $3$ and $2$, we choose $6$ as the common denominator and keep $\dfrac{5}{6}$ unchanged:
@@ -289,7 +289,7 @@ Two water tanks have the same capacity. The first tank is $\dfrac{3}{4}$ full an
 **What you need:** the tanks have the same capacity, so compare the two fractions.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Why can you compare the fractions of water in these two tanks directly?
 2. Write over a common denominator, then compare.
 
 ::solution
@@ -312,7 +312,7 @@ Suppose a red rope is $\dfrac{5}{6}$ m long and a blue rope is $\dfrac{7}{9}$ m 
 **What you need:** the smaller common denominator of $6$ and $9$ is $18$.
 
 **Steps:**
-1. Write the two fractions over a common denominator.
+1. What common denominator could you use for the two lengths?
 2. Compare the two numerators.
 
 ::solution
@@ -359,7 +359,7 @@ Find the natural numbers $x$ such that $\dfrac{3}{7}<\dfrac{x}{7}<\dfrac{6}{7}$.
 **What you need:** the fractions have the same denominator $7$, so compare the numerators.
 
 **Steps:**
-1. Write the condition on the numerator $x$.
+1. Which two numbers must the numerator $x$ lie between?
 2. List the natural numbers that satisfy it.
 
 ::solution
@@ -383,7 +383,7 @@ Compare $\dfrac{99}{100}$ and $\dfrac{100}{101}$ without using a common denomina
 
 **Steps:**
 1. How much is each fraction short of $1$?
-2. The smaller the shortfall, is the fraction greater or smaller?
+2. If a fraction needs less to make a whole, is it greater or smaller?
 
 ::solution
 We compare the two fractions through the amount each is short of $1$.
