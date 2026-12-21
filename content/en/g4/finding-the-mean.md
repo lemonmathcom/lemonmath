@@ -10,21 +10,21 @@ minutes: 15
 - Solve word problems about the mean, including finding a missing number.
 :::
 
-Nam has $6$ marbles, Lan has $8$ marbles and Ha has $10$ marbles. They want to share them out so that each child has the same number. Can you guess how many marbles each child will have?
+Nam has $6$ marbles, Lan has $8$ and Ha has $10$. Imagine they put all their marbles together and share them equally. How many do you think each child will get?
 
-You already know division from earlier lessons. Division alone is not quite enough here, though, because we have to put the marbles together first. Today you use addition and division as a pair, and it works for any group of numbers, not only marbles.
+Before the children can share the marbles equally, they need to know how many they have altogether. Which operation will you use to find the total? Which one comes next?
 
 ## Let's explore
 
-Let's share the marbles the way the children would: whoever has more passes some to whoever has fewer.
+Look at each child’s collection. Who could pass some marbles to whom so that all three have the same number?
 
 - Ha has $10$ and Nam has $6$. Ha gives Nam $2$ marbles.
 - Now Ha has $8$, Nam has $8$ and Lan still has $8$.
-One move, and all three children have the same.
+After just one move, all three children have the same number of marbles.
 
-So each child has $8$ marbles. This number has a name: we say $8$ is the **mean** of $6$, $8$ and $10$. In plain words, it is what each child ends up with when everything is shared equally.
+Each child now has $8$ marbles. We call $8$ the **mean** of $6$, $8$ and $10$. Here, the mean tells you how many marbles each child gets when they share equally.
 
-Moving marbles one at a time would be slow if there were a lot of children. Here is a quicker way, with no moving. Put all the marbles together: $6+8+10=24$. Then share them equally among $3$ children: $24\div3=8$. We get the same answer again.
+With a larger group, moving marbles one by one could take a long time. Try adding them first. There are $6+8+10=24$ marbles. Shared equally among $3$ children, that gives $24\div3=8$ marbles each. Does that match your first answer?
 
 :::graph On the number line: the numbers 6, 8, 10 and their mean 8 in the middle
 alt: A number line from 0 to 14 with the points 6, 8 and 10 marked; the stretch from 6 to 10 has the point 8 in the middle
@@ -57,7 +57,7 @@ So the mean of $4$, $6$ and $8$ is $6$.
 
 :::
 
-Now try four numbers. Here is where many people slip: how many numbers there are has changed, so what we divide by changes too.
+This time you have four numbers. Once you have added them, what should you divide the sum by? Why?
 
 :::example Find the mean of $12$, $15$, $9$ and $16$
 **Solution.** There are $4$ numbers, so we divide the sum by $4$:
@@ -75,7 +75,7 @@ $$(7+9+5+7)\div4=28\div4=7\ \text{(trees)}.$$
 So each group planted $7$ trees on average.
 :::
 
-Sometimes we know the mean but one number is missing. Don't worry if this feels backwards at first. We find the sum first, then take away the numbers we already know.
+If you know the mean but one number is missing, work backwards. Find the total first, then subtract the sum of the numbers you know.
 
 :::example Finding a missing number
 The mean of three numbers is $9$. Two of the numbers are $7$ and $12$. Find the third number.
@@ -107,8 +107,8 @@ So the third number is $8$.
 
 ## Summary
 
-- The mean is the number each value would be if the total were shared equally.
-- To find it, divide the sum by how many numbers there are.
+- Share the total equally, with one share for each number. The size of each share is the mean.
+- Add the numbers, then divide the sum by the number of values you added.
 - Example: $(4+6+8)\div3=18\div3=6$.
 - If you know the mean and how many numbers there are, the sum is the mean times that number.
 - In word problems, remember the unit.
@@ -116,7 +116,7 @@ Back to Nam, Lan and Ha: put the marbles together, share them out, and you know 
 
 ## Practice
 
-**A question to start with.** How many equal shares should you split the total into?
+**A question to start with.** Count the numbers you added. How many equal shares do you need?
 
 :::exercise
 Find the mean of $5$, $7$ and $9$.
@@ -126,7 +126,7 @@ Find the mean of $5$, $7$ and $9$.
 
 **Steps:**
 1. Work out the sum of the three numbers.
-2. Divide the sum by $3$.
+2. Why divide the sum by $3$?
 
 ::solution
 To find the mean of several numbers, we add the numbers and divide the sum by how many numbers there are.
@@ -147,7 +147,7 @@ Find the mean of $10$, $20$, $30$ and $40$.
 
 **Steps:**
 1. Work out the sum of the four numbers.
-2. Divide the sum by $4$.
+2. This time there are four numbers, so divide the sum by $4$.
 
 ::solution
 To find the mean of several numbers, we add the numbers and divide the sum by how many numbers there are.
@@ -167,7 +167,7 @@ Remember dividing by a two-digit number: work out $156\div12$. Then say what the
 **What you need:** the mean is the sum divided by how many numbers there are.
 
 **Steps:**
-1. Work out $156\div12$ (try $12\times13$).
+1. Work out $156\div12$ and check using $12\times13$.
 2. For $12$ numbers with sum $156$, the mean is $156\div12$.
 
 ::solution
@@ -191,7 +191,7 @@ Three numbers have a sum of $45$. Find their mean.
 
 **Steps:**
 1. How many numbers are there?
-2. Divide $45$ by that number.
+2. Divide $45$ by the number of values.
 
 ::solution
 To find the mean of three numbers, we divide their sum by $3$.
@@ -211,7 +211,7 @@ Two children put together $20$ marbles and $36$ marbles, then share them equally
 **What you need:** to share among some children, divide the total by the number of children.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many children share the marbles?
 2. Work out the total, then divide by the number of children.
 
 ::solution
@@ -237,7 +237,7 @@ Mai wrote: "The mean of $4$, $8$, $6$, $10$: the sum is $28$, and $28\div3$ does
 **What you need:** divide the sum by how many numbers there are.
 
 **Steps:**
-1. Count how many numbers there are.
+1. Did Mai count every number?
 2. Divide the sum by that number.
 
 ::solution
@@ -263,7 +263,7 @@ b) Which days were warmer than the mean?
 
 **Steps:**
 1. Add them up and divide by $5$.
-2. Compare each day with your answer.
+2. Compare each day’s temperature with the mean.
 
 ::solution
 Solution
@@ -297,7 +297,7 @@ The mean of four numbers is $15$. Three of the numbers are $12$, $18$ and $20$. 
 
 **Steps:**
 1. Work out the sum of all four numbers: $15\times4$.
-2. Subtract the sum of the three known numbers.
+2. Subtract the sum of the three known numbers to find the missing one.
 
 ::solution
 Solution

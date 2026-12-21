@@ -13,11 +13,11 @@ minutes: 20
 
 Một cửa hàng đồ uống có $1\,560$ chai nước, xếp vào các thùng, mỗi thùng $24$ chai. Cửa hàng muốn xếp sao cho mỗi thùng đều đủ $24$ chai.
 
-Cần dùng bao nhiêu thùng để xếp hết số chai nước này? Em phải thực hiện phép chia $1\,560$ cho $24$ bằng cách ước lượng rồi thử dần một cách chắc chắn.
+Em cần bao nhiêu thùng để xếp hết số chai này? Khi chia $1\,560$ cho $24$, em thử ước lượng từng chữ số của thương rồi nhân lại để kiểm tra nhé.
 
 ## Cùng khám phá
 
-Em thử làm bằng cách "bớt dần". Mỗi thùng $24$ chai.
+Em thử bớt dần số chai đã xếp, mỗi thùng $24$ chai.
 
 - Lấy $60$ thùng: $24\times60=1\,440$ chai. Còn lại $1\,560-1\,440=120$ chai.
 - $120:24=5$, tức là thêm $5$ thùng nữa.
@@ -25,9 +25,9 @@ Em thử làm bằng cách "bớt dần". Mỗi thùng $24$ chai.
 
 ![Chia 1 560 chai thành 1 440 chai trong 60 thùng và 120 chai trong 5 thùng. Cần 65 thùng, mỗi thùng 24 chai.](/assets/img/lesson-figures/divide-by-2-digit.svg)
 
-Vậy $1\,560:24=65$. Khi đặt tính, ta chia từng bước từ hàng cao nhất, theo các bước **chia, nhân, trừ, hạ**, nhưng với số chia có hai chữ số ta phải **ước lượng** thương trước.
+Vậy $1\,560:24=65$. Khi đặt tính, em vẫn làm từ trái sang phải theo các bước **chia, nhân, trừ, hạ**. Với số chia có hai chữ số, em hãy **ước lượng** từng chữ số của thương rồi nhân thử.
 
-Với $1\,560:24$: chữ số $1$ và hai chữ số $15$ đều bé hơn $24$, nên ta lấy ba chữ số $156$.
+Khi tính $1\,560:24$, em thấy cả $1$ và $15$ đều bé hơn $24$. Vì thế, em bắt đầu với $156$.
 
 - Ước lượng: $15:2$ gần $7$. Thử $24\times7=168$, lớn hơn $156$, nên không được. Thử $24\times6=144$, được. Viết $6$.
 - $156-144=12$. Hạ $0$, được $120$.
@@ -45,7 +45,7 @@ Thương là $65$, số dư là $0$. Vậy cần $65$ thùng.
 Số dư luôn **bé hơn số chia**. Thử lại: $\text{thương}\times\text{số chia}+\text{số dư}=\text{số bị chia}$.
 :::
 
-Vì sao phải kiểm tra số dư? Nếu số dư không bé hơn số chia thì còn chia thêm được một lần nữa, nghĩa là thương ta chọn còn quá bé.
+Nếu số dư còn lớn hơn hoặc bằng số chia, em có thể lấy thêm ít nhất một nhóm nữa. Vậy chữ số vừa chọn cho thương đã đủ lớn chưa?
 
 **Kết nối.** Bài này huy động phép nhân số có hai chữ số để ước lượng thương cùng với kỹ năng chia cho số có một chữ số đã học, đồng thời tận dụng quy tắc chia cho $10$, $100$ để xử lý số tròn chục.
 
@@ -67,7 +67,7 @@ Thương là $78$, số dư là $0$.
 Vậy $936:12=78$.
 :::
 
-Tiếp theo là một ví dụ phải điều chỉnh thương ước lượng.
+Nếu lần nhân thử đầu tiên cho tích quá lớn, em điều chỉnh thế nào?
 
 :::example Ước lượng rồi điều chỉnh
 Đặt tính rồi tính $2\,592:36$.
@@ -126,7 +126,7 @@ Một cửa hàng có $1\,560$ chai nước, xếp vào các thùng, mỗi thùn
 **Nhìn lại.** Thử lại bằng phép nhân: $65\times24=1\,560$. Đúng. Em cũng thử ước lượng: $1\,560$ gần $1\,600$, $24$ gần $25$, mà $1\,600:25=64$, gần với $65$. Nếu cửa hàng có $1\,570$ chai thì cần bao nhiêu thùng?
 :::
 
-Cuối cùng, một bài toán mà số dư có ý nghĩa.
+Khi cắt dây, phần dư cho em biết điều gì?
 
 :::example Cắt dây
 Một sợi dây dài $1\,000$ cm được cắt thành các đoạn, mỗi đoạn dài $35$ cm. Hỏi cắt được nhiều nhất bao nhiêu đoạn như vậy và còn thừa bao nhiêu xăng-ti-mét dây?
@@ -161,13 +161,13 @@ Vậy cắt được nhiều nhất $28$ đoạn và còn thừa $20$ cm dây. P
 ## Tóm tắt
 
 - Chia từ trái sang phải; ước lượng thương bằng chữ số đầu, rồi nhân thử với số chia.
-- Tích quá lớn thì giảm thương; số dư không bé hơn số chia thì tăng thương.
+- Nếu tích quá lớn, em giảm chữ số vừa chọn. Nếu số dư còn lớn hơn hoặc bằng số chia, em tăng chữ số ấy rồi thử lại.
 - Số dư luôn bé hơn số chia. Thử lại: $\text{thương}\times\text{số chia}+\text{số dư}=\text{số bị chia}$.
-- Khi chia có dư trong bài toán thực tế, em xem phần dư có cần thêm một đơn vị nữa không.
+- Khi chia có dư, em đọc lại câu hỏi. Chẳng hạn, nếu vẫn còn khách chưa có chỗ ngồi, em cần tính thêm một xe.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Lần chia đầu, em lấy mấy chữ số của số bị chia?
+**Gợi ý cho bài đầu.** Em đọc từ trái sang phải. Lấy mấy chữ số đầu thì được số lớn hơn hoặc bằng số chia?
 
 :::exercise
 Đặt tính rồi tính: $884:13$.
@@ -177,7 +177,7 @@ Vậy cắt được nhiều nhất $28$ đoạn và còn thừa $20$ cm dây. P
 
 **Gợi ý các bước:**
 1. $88:13$ được mấy? Thử $13\times6$ và $13\times7$.
-2. Hạ $4$ rồi chia tiếp.
+2. Hạ $4$ bên cạnh số dư rồi chia tiếp.
 
 ::solution
 Đặt tính rồi chia lần lượt từ trái sang phải.
@@ -200,7 +200,7 @@ Vậy $884:13=68$.
 
 **Gợi ý các bước:**
 1. $172:24$ được mấy? Thử $24\times7$.
-2. Hạ $8$ rồi chia tiếp.
+2. Hạ $8$. Số mới có chia hết cho số chia không?
 
 ::solution
 Đặt tính rồi chia lần lượt từ trái sang phải.
@@ -223,7 +223,7 @@ Vậy $1\,728:24=72$.
 
 **Gợi ý các bước:**
 1. $357:42$: thử $42\times8$.
-2. Hạ $0$ rồi chia tiếp.
+2. Hạ $0$ bên phải số dư rồi chia tiếp.
 
 ::solution
 Đặt tính rồi chia lần lượt từ trái sang phải.
@@ -246,7 +246,7 @@ Vậy $3\,570:42=85$.
 
 **Gợi ý các bước:**
 1. $234:52$ được mấy? Thử $52\times4$.
-2. Hạ $5$, chia tiếp, rồi thử lại.
+2. Hạ $5$ rồi chia tiếp. Kiểm tra xem số dư có bé hơn số chia không.
 
 ::solution
 Đặt tính rồi chia lần lượt từ trái sang phải.
@@ -270,7 +270,7 @@ Một cửa hàng có $1\,080$ cái bút, xếp vào các hộp, mỗi hộp $12
 **Kiến thức:** số hộp bằng tổng số bút chia số bút mỗi hộp.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Mỗi hộp đựng được bao nhiêu chiếc bút?
 2. Đặt tính $1\,080:12$ rồi thử lại bằng phép nhân.
 
 ::solution
@@ -295,7 +295,7 @@ Giả sử một đoàn khách có $250$ người thuê xe, mỗi xe chở đư�
 **Kiến thức:** khi chia có dư, phần dư vẫn cần thêm một xe.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Đề hỏi gì?
+1. Nếu còn khách chưa có chỗ, em cần làm gì?
 2. Tính $250:45$, rồi xem số dư.
 
 ::solution
@@ -323,7 +323,7 @@ Em hãy nhớ lại bài nhân với số có hai chữ số. Một phép chia c
 
 **Gợi ý các bước:**
 1. Tính $48\times25$.
-2. Cộng thêm số dư.
+2. Cộng số dư vào tích vừa tính.
 
 ::solution
 Trong phép chia có dư, ta có: số bị chia $=$ thương $\times$ số chia $+$ số dư.
@@ -346,7 +346,7 @@ Vậy số bị chia là $1\,213$.
 
 **Gợi ý các bước:**
 1. Lấy $78$: $78:41=?$
-2. Hạ $0$, rồi hạ $5$.
+2. Hạ $0$ rồi chia. Khi hạ $5$, em cần viết chữ số nào vào thương?
 
 ::solution
 Đặt tính rồi chia lần lượt từ trái sang phải.
@@ -371,7 +371,7 @@ Giả sử mẹ trả $1\,260\,000$ đồng để mua $18$ chiếc ghế giống
 **Kiến thức:** $1\,260\,000=1\,260\times1\,000$.
 
 **Gợi ý các bước:**
-1. Tính $1\,260:18$.
+1. Tính $1\,260:18$ theo đơn vị nghìn đồng.
 2. Nhân kết quả với $1\,000$.
 
 ::solution
@@ -399,7 +399,7 @@ Tìm số tự nhiên nhỏ nhất có ba chữ số mà khi chia cho $24$ thì 
 
 **Gợi ý các bước:**
 1. Viết vài số dạng $24\times\text{thương}+23$: với thương $1$, $2$, $3$, $4$.
-2. Số đầu tiên có ba chữ số là số nào?
+2. Số nào trong danh sách là số đầu tiên có ba chữ số?
 
 ::solution
 Các số chia cho $24$ dư $23$ có dạng $24\times k+23$, với $k$ là số tự nhiên. Ta thử lần lượt các giá trị của $k$ để tìm số nhỏ nhất có ba chữ số.

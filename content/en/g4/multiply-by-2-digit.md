@@ -11,16 +11,16 @@ minutes: 20
 - Estimate to check an answer and solve word problems.
 :::
 
-A bakery makes $235$ cakes every day. It works for $24$ days in a row, making the same number of cakes each day.
+A bakery makes $235$ cakes a day. For $24$ days in a row, it makes the same number each day.
 
-How many cakes does the bakery make altogether in $24$ days? The calculation $235\times24$ is much harder to do in your head than multiplying by a one-digit number. This lesson shows you how to break the multiplication into smaller steps.
+How many cakes does the bakery make in those $24$ days? If $235\times24$ looks tricky to do in your head, try splitting the second factor into tens and ones and multiplying by each part.
 
 ## Let's explore
 
-Split $24=20+4$ and use the distributive property:
+Write $24=20+4$ and use the distributive property you already know.
 $$\begin{aligned} 235\times24 &= 235\times(20+4) \\ &= 235\times20+235\times4 \\ &= 4\,700+940 \\ &= 5\,640. \end{aligned}$$
 
-Notice: $235\times4=940$ is the product with the ones digit of $24$, and $235\times20=4\,700$ is the product with the tens digit. When you set it out in columns, you write these two products on two lines and then add them:
+Look at the two products. The calculation $235\times4=940$ accounts for the ones in $24$, and $235\times20=4\,700$ accounts for the tens. In column multiplication, write each partial product on a separate line and add them.
 
 $$\begin{array}{r} 235 \\ \times\ 24 \\ \hline 940 \\ 470\phantom{0} \\ \hline 5640 \end{array}$$
 
@@ -44,7 +44,7 @@ Why do we write it one column to the left? The tens digit of $24$ is $2$ tens, s
 
 ## Examples
 
-We start with small factors.
+Try two small factors first.
 
 :::example Multiplying two two-digit numbers
 Set out and work out $34\times12$.
@@ -68,7 +68,7 @@ First partial product: $56\times3=168$. Second partial product: $56\times2=112$,
 So $56\times23=1\,288$.
 :::
 
-Next, a three-digit first factor.
+What changes if the first factor has three digits?
 
 :::example Multiplying a three-digit number
 Set out and work out $145\times36$.
@@ -96,7 +96,7 @@ First partial product: $1\,206\times5=6\,030$. Second partial product: $1\,206\t
 So $214\times30=6\,420$ and $1\,206\times45=54\,270$.
 :::
 
-Now back to the bakery.
+Try the column method on the bakery problem.
 
 :::example The bakery
 A bakery makes $235$ cakes every day. How many cakes does it make in $24$ days?
@@ -148,13 +148,13 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(dong)}.$$
 ## Summary
 
 - To multiply by a two-digit number: the ones digit gives the first partial product, the tens digit gives the second partial product (written one column to the left), then add.
-- The second partial product is shifted one column because it is a product with tens: $235\times20=4\,700$.
+- Shift the second partial product one column to the left because you are multiplying by tens, as in $235\times20=4\,700$.
 - To multiply by a multiple of ten such as $30$: multiply by $3$, then by $10$.
-- Estimate by rounding to check that the answer is sensible.
+- Round the factors and multiply mentally. How close is your estimate to your answer?
 
 ## Practice
 
-**A question to start with.** What value does the two in the second factor have?
+**A question to start with.** Which place does the two occupy in the second factor? How many tens does it represent?
 
 :::exercise
 Set out in columns and work out: $43\times21$.
@@ -164,7 +164,7 @@ Set out in columns and work out: $43\times21$.
 
 **Steps:**
 1. Multiply $43$ by $1$.
-2. Multiply $43$ by $2$ (tens), shift one column and add.
+2. Multiply $43$ by $2$ tens. Shift one column to the left and add both rows.
 
 ::solution
 Set out the multiplication and multiply $43$ by the ones digit and then by the tens digit of $21$.
@@ -191,7 +191,7 @@ Set out in columns and work out: $78\times34$.
 **What you need:** multiply by the digit $4$ first, then by the digit $3$ (tens).
 
 **Steps:**
-1. $78\times4=?$ (with carrying).
+1. $78\times4=?$ How much do you carry to the tens column?
 2. $78\times3=?$, shift one column and add.
 
 ::solution
@@ -220,7 +220,7 @@ Set out in columns and work out: $256\times18$.
 
 **Steps:**
 1. $256\times8=?$
-2. $256\times1=?$, shift one column and add.
+2. $256\times1=?$ Start writing this product in the tens column, then add both rows.
 
 ::solution
 Set out the multiplication and multiply $256$ by the ones digit and then by the tens digit of $18$.
@@ -248,7 +248,7 @@ Set out in columns and work out: $1\,305\times23$.
 
 **Steps:**
 1. $1\,305\times3=?$
-2. $1\,305\times2=?$, shift one column and add.
+2. $1\,305\times2=?$ Shift this product one place to the left before adding.
 
 ::solution
 Set out the multiplication and multiply $1\,305$ by the ones digit and then by the tens digit of $23$.
@@ -275,7 +275,7 @@ A shop sells $125$ loaves of bread every day. How many loaves does the shop sell
 **What you need:** to multiply by $30$, multiply by $3$ and then by $10$.
 
 **Steps:**
-1. What do we know? What is asked?
+1. How many groups of ten days are there?
 2. Work out $125\times3$, then write one more zero.
 
 ::solution
@@ -298,7 +298,7 @@ Suppose a shirt costs $85\,000$ dong. How much must be paid for $12$ such shirts
 **What you need:** $85\,000=85\times1\,000$.
 
 **Steps:**
-1. Work out $85\times12$.
+1. Work out $85\times12$ in thousands of dong.
 2. Multiply the result by $1\,000$.
 
 ::solution
@@ -323,7 +323,7 @@ Remember the lesson on the distributive property. Calculate in the easy way: $36
 **What you need:** $a\times b+a\times c=a\times(b+c)$.
 
 **Steps:**
-1. Which factor is common to both products?
+1. Which factor appears in both products?
 2. What is $25+75$?
 
 ::solution
@@ -344,7 +344,7 @@ A rectangular plot of land is $124$ m long and $35$ m wide. Find the area of the
 **What you need:** area of a rectangle $=$ length $\times$ width.
 
 **Steps:**
-1. What do we know? What is asked?
+1. Which two measurements give you the area?
 2. Work out $124\times35$ and remember the unit, square metres.
 
 ::solution
@@ -372,7 +372,7 @@ Estimate by rounding, then work out $198\times52$ and compare the two results.
 
 **Steps:**
 1. Estimate: $200\times50=?$
-2. Set out $198\times52$ and compare.
+2. Set out $198\times52$ and compare the product with your estimate.
 
 ::solution
 Estimate: round $198$ to $200$ and $52$ to $50$, which gives
@@ -398,7 +398,7 @@ When multiplying a number by $23$ in columns, Hoa wrote the second partial produ
 **What you need:** without the shift, Hoa added the number times $3$ and the number times $2$.
 
 **Steps:**
-1. Call the number $a$. How many times $a$ is the wrong result?
+1. Call the number $a$. Without the shift, how many copies of $a$ did Hoa add together?
 2. Find $a$, then work out $a\times23$ again.
 
 ::solution
