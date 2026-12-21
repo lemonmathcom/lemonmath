@@ -10,15 +10,15 @@ minutes: 15
 - Solve simple problems about faces and about stacking blocks.
 :::
 
-Nam has a dice and a box of chalk. Both have flat faces, but they are not the same shape. How are they different?
+Nam holds a die in one hand and a chalk box in the other. Both have flat faces. Can you tell them apart just by counting the faces?
 
-Let's find out by picking up each object. Count its faces, then look at what shape the faces are. Those two things are enough to show the difference.
+Turn each object in your hands. Count the faces, then compare their shapes and sizes. What difference do you notice?
 
 ## Let's explore
 
-Look at the dice first. It has $6$ faces, each face is a square, and all the faces are the same size. A solid like this is called a **cube**.
+Look at the die first. All $6$ faces are squares of the same size. A solid with these faces is called a **cube**.
 
-Now look at the box of chalk. It also has $6$ faces, but each face is a rectangle. This kind of solid is called a **cuboid**.
+The chalk box also has $6$ faces. Each one is a rectangle. The box is shaped like a **cuboid**.
 
 :::diagram A cube
 alt: A cube ABCD.A'B'C'D' drawn in oblique style, with the hidden edges dashed
@@ -120,14 +120,14 @@ So Nam uses $12$ cubes.
 
 - A cube and a cuboid both have $6$ faces, $8$ vertices and $12$ edges.
 - The faces of a cube are equal squares.
-- The faces of a cuboid are rectangles; opposite faces are equal.
+- Each face of a cuboid is a rectangle. Opposite faces are the same size.
 - $n$ layers with $m$ blocks in each layer make $m\times n$ blocks.
 
 Back to Nam's question: the dice and the box of chalk have the same number of faces, vertices and edges, but their faces are different shapes. Remember to look at the faces first, and then try the practice below.
 
 ## Practice
 
-**A question to start with.** How could you count each face of a die just once?
+**A question to start with.** Try counting opposite faces of a die in pairs. Does that help you count each face once?
 
 :::exercise
 Fill in the blanks: a cube has $\ldots$ faces, $\ldots$ vertices and $\ldots$ edges.
@@ -136,8 +136,8 @@ Fill in the blanks: a cube has $\ldots$ faces, $\ldots$ vertices and $\ldots$ ed
 **What you need:** a cube has $6$ faces, $8$ vertices and $12$ edges.
 
 **Steps:**
-1. Picture a dice.
-2. Fill in the numbers in the order faces, vertices, edges.
+1. Picture a die.
+2. Count the faces first, then the vertices, then the edges.
 
 ::solution
 Solution
@@ -163,7 +163,7 @@ c) a Rubik's cube?
 
 **Steps:**
 1. Look at the faces of the object.
-2. Are they equal squares?
+2. Are all the faces squares of the same size?
 
 ::solution
 Solution
@@ -186,7 +186,7 @@ A cube has an edge of $7$ cm. How long is the side of each square face, in centi
 **What you need:** the edges of a cube are all equal, and each face is a square.
 
 **Steps:**
-1. The side of a face is also an edge of the cube.
+1. Trace one side of a square face. It is also an edge of the cube.
 2. Write the answer with its unit.
 
 ::solution
@@ -209,7 +209,7 @@ A cuboid has a base that is a rectangle $8$ cm long and $5$ cm wide. How long an
 
 **Steps:**
 1. Which face is opposite the base?
-2. If two faces are equal, what about their sizes?
+2. Compare the length and width of the lid with those of the base.
 
 ::solution
 Solution
@@ -232,7 +232,7 @@ An stacks small cubes in $4$ layers, with $6$ cubes in each layer. How many cube
 **What you need:** $4$ layers of $6$ cubes: use multiplication.
 
 **Steps:**
-1. What do we know? $4$ layers, $6$ cubes in each. What is asked? The total number of cubes.
+1. Picture $4$ layers stacked up, each with $6$ cubes. Which operation will give you the total number of cubes?
 2. Work out $6\times4$ and write the unit.
 
 ::solution
@@ -253,7 +253,7 @@ Binh has $20$ small cubes and stacks them equally in $4$ layers. How many cubes 
 **What you need:** share $20$ cubes equally between $4$ layers: use division.
 
 **Steps:**
-1. What do we know? $20$ cubes, $4$ equal layers.
+1. Share $20$ cubes equally among $4$ layers. How many are in one layer?
 2. Work out $20\div4$.
 
 ::solution
@@ -276,7 +276,7 @@ Remember the last lesson: each face of a cube is a square with a side of $3$ cm.
 **What you need:** a square has $4$ equal sides; the total length of its four sides is the side times $4$.
 
 **Steps:**
-1. What shape is the face, and how many sides does it have?
+1. Look at just one face. What shape is it? How many sides can you count?
 2. Work out $3\times4$.
 
 ::solution
@@ -297,8 +297,8 @@ A dice has $6$ faces, and the dots on two opposite faces always add up to $7$. H
 **What you need:** the $6$ faces split into pairs of opposite faces.
 
 **Steps:**
-1. How many pairs of opposite faces are there?
-2. Each pair has $7$ dots.
+1. Match each face with its opposite. How many pairs do you get?
+2. Each pair adds $7$ dots to the total.
 
 ::solution
 Solution

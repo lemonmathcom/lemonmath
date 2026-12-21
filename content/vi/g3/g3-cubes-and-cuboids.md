@@ -10,15 +10,15 @@ minutes: 15
 - Giải bài toán đơn giản về các mặt và về xếp khối.
 :::
 
-Nam có một con xúc xắc và một hộp phấn. Hai vật này đều có các mặt phẳng, nhưng hình dạng không giống nhau. Chúng khác nhau ở chỗ nào?
+Nam cầm một con xúc xắc và một hộp phấn. Cả hai đều có các mặt phẳng. Nếu chỉ đếm số mặt, em có phân biệt được hai vật này không?
 
-Em thử cầm từng vật lên xem nhé. Đếm xem mỗi vật có bao nhiêu mặt, rồi nhìn xem các mặt ấy có hình gì. Chỉ cần hai việc đó là em thấy được chỗ khác nhau.
+Em thử xoay từng vật trong tay. Đếm các mặt xong, em nhìn kĩ hình dạng và kích thước của từng mặt. Em nhận ra điểm gì khác nhau?
 
 ## Cùng khám phá
 
-Em nhìn con xúc xắc trước. Nó có $6$ mặt, mỗi mặt là một hình vuông, và các mặt to bằng nhau. Những vật có dạng như thế gọi là **khối lập phương**.
+Em nhìn con xúc xắc trước nhé. Cả $6$ mặt đều là những hình vuông bằng nhau. Con xúc xắc có dạng **khối lập phương**.
 
-Giờ em nhìn hộp phấn. Hộp phấn cũng có $6$ mặt, nhưng mỗi mặt là một hình chữ nhật. Dạng này gọi là **khối hộp chữ nhật**.
+Hộp phấn cũng có $6$ mặt. Em thấy mỗi mặt là một hình chữ nhật. Hộp phấn có dạng **khối hộp chữ nhật**.
 
 :::diagram Khối lập phương
 alt: Khối lập phương ABCD.A'B'C'D' vẽ theo kiểu hình hộp, các cạnh bị che khuất vẽ bằng nét đứt
@@ -120,14 +120,14 @@ Vậy Nam đã dùng $12$ khối.
 
 - Khối lập phương và khối hộp chữ nhật đều có $6$ mặt, $8$ đỉnh, $12$ cạnh.
 - Các mặt của khối lập phương là hình vuông bằng nhau.
-- Các mặt của khối hộp chữ nhật là hình chữ nhật; hai mặt đối diện bằng nhau.
+- Mỗi mặt của khối hộp chữ nhật là một hình chữ nhật. Hai mặt đối diện bằng nhau.
 - Xếp $n$ lớp, mỗi lớp $m$ khối thì có $m\times n$ khối.
 
 Quay lại câu hỏi của Nam: xúc xắc và hộp phấn giống nhau ở số mặt, số đỉnh, số cạnh, nhưng khác nhau ở hình dạng các mặt. Em nhớ nhìn các mặt trước, rồi làm vài bài Luyện tập cho quen mắt nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đếm các mặt của một con xúc xắc, em làm thế nào để khỏi đếm hai lần?
+**Gợi ý cho bài đầu.** Em thử đếm từng cặp mặt đối diện của con xúc xắc. Có mặt nào bị đếm hai lần không?
 
 :::exercise
 Điền số vào chỗ trống: khối lập phương có $\ldots$ mặt, $\ldots$ đỉnh và $\ldots$ cạnh.
@@ -137,7 +137,7 @@ Quay lại câu hỏi của Nam: xúc xắc và hộp phấn giống nhau ở s�
 
 **Gợi ý các bước:**
 1. Hình dung con xúc xắc.
-2. Điền từng số theo thứ tự mặt, đỉnh, cạnh.
+2. Em đếm lần lượt số mặt, số đỉnh rồi số cạnh.
 
 ::solution
 Bài giải
@@ -163,7 +163,7 @@ c) khối rubik?
 
 **Gợi ý các bước:**
 1. Nhìn các mặt của vật.
-2. Các mặt có bằng nhau và là hình vuông không?
+2. Tất cả các mặt có phải là những hình vuông bằng nhau không?
 
 ::solution
 Bài giải
@@ -186,7 +186,7 @@ Khối lập phương có cạnh $7$ cm. Mỗi mặt là hình vuông có cạnh
 **Kiến thức:** các cạnh của khối lập phương bằng nhau, mỗi mặt là hình vuông.
 
 **Gợi ý các bước:**
-1. Cạnh của mặt cũng là cạnh của khối.
+1. Em chỉ vào một cạnh của mặt vuông. Đó cũng là cạnh của khối.
 2. Ghi đáp số có đơn vị.
 
 ::solution
@@ -209,7 +209,7 @@ Một khối hộp chữ nhật có mặt đáy là hình chữ nhật dài $8$ 
 
 **Gợi ý các bước:**
 1. Mặt nắp đối diện với mặt nào?
-2. Hai mặt bằng nhau thì kích thước thế nào?
+2. So sánh chiều dài và chiều rộng của nắp với đáy.
 
 ::solution
 Bài giải
@@ -232,7 +232,7 @@ An xếp các khối lập phương nhỏ thành $4$ lớp, mỗi lớp có $6$ 
 **Kiến thức:** $4$ lớp, mỗi lớp $6$ khối: dùng phép nhân.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? $4$ lớp, mỗi lớp $6$ khối. Đề hỏi gì? Tất cả bao nhiêu khối.
+1. Em hình dung $4$ lớp xếp chồng lên nhau. Mỗi lớp có $6$ khối. Em chọn phép tính nào để đếm tất cả các khối?
 2. Tính $6\times4$ và ghi đơn vị.
 
 ::solution
@@ -253,7 +253,7 @@ Bình có $20$ khối lập phương nhỏ và xếp đều thành $4$ lớp. M�
 **Kiến thức:** chia đều $20$ khối cho $4$ lớp: dùng phép chia.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? $20$ khối, $4$ lớp bằng nhau.
+1. Bình chia đều $20$ khối thành $4$ lớp. Em tìm số khối trong một lớp.
 2. Tính $20:4$.
 
 ::solution
@@ -276,7 +276,7 @@ Em hãy nhớ lại bài trước: mỗi mặt của một khối lập phương
 **Kiến thức:** hình vuông có $4$ cạnh bằng nhau; tổng độ dài bốn cạnh bằng cạnh nhân $4$.
 
 **Gợi ý các bước:**
-1. Mặt là hình gì, mấy cạnh?
+1. Em chỉ đếm các cạnh của một mặt. Mặt đó có hình gì?
 2. Tính $3\times4$.
 
 ::solution
@@ -297,8 +297,8 @@ Một con xúc xắc có $6$ mặt, tổng số chấm của hai mặt đối di
 **Kiến thức:** $6$ mặt chia thành các cặp mặt đối diện.
 
 **Gợi ý các bước:**
-1. Có mấy cặp mặt đối diện?
-2. Mỗi cặp có tổng $7$ chấm.
+1. Ghép các mặt đối diện. Em được mấy cặp?
+2. Mỗi cặp góp $7$ chấm vào tổng số chấm.
 
 ::solution
 Bài giải

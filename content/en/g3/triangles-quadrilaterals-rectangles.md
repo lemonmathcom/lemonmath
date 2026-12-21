@@ -10,13 +10,13 @@ minutes: 15
 - Find the side lengths of a rectangle or a square when you know some of them.
 :::
 
-Lan cuts coloured paper into shapes. Some have $3$ sides, some have $4$ sides, and some have $4$ right angles. How can she tell which shape is which? Let's help her name them.
+Lan has cut some shapes out of coloured paper. Some have $3$ sides and others have $4$. A few have $4$ right angles. Can you help her name each shape?
 
-The method is simple. Count the vertices, count the sides, and use a set square to check whether an angle is a right angle. With those checks you can name any of these shapes.
+Trace the outline of each shape. Count the vertices and sides as you go. Then check the angles with a set square and compare the side lengths.
 
 ## Let's explore
 
-Pick up a shape and count how many vertices and how many sides it has:
+Pick a shape. Start at one vertex and count the vertices and sides as you go round:
 
 - A shape with $3$ vertices and $3$ sides is a **triangle**.
 - A shape with $4$ vertices and $4$ sides is a **quadrilateral**.
@@ -141,14 +141,14 @@ Don't worry if you slip the first time. Count and check step by step, and it wil
 ## Summary
 
 - A triangle has $3$ vertices and $3$ sides; a quadrilateral has $4$ vertices and $4$ sides.
-- A rectangle has $4$ right angles; opposite sides are equal.
+- A rectangle has $4$ right angles. Opposite sides have the same length.
 - A square has $4$ right angles and $4$ equal sides.
 - The total length of the four sides of a square with side $a$ is $a\times4$.
 Back to Lan's question: count the vertices, count the sides, check for right angles and compare the sides, and you can name each shape. A little practice will make it feel natural.
 
 ## Practice
 
-**A question to start with.** How many vertices do you pass going once round a triangle?
+**A question to start with.** Trace a triangle once. How many different vertices do you touch?
 
 :::exercise
 Fill in the blanks: a triangle has $\ldots$ vertices and $\ldots$ sides; a quadrilateral has $\ldots$ vertices and $\ldots$ sides.
@@ -158,7 +158,7 @@ Fill in the blanks: a triangle has $\ldots$ vertices and $\ldots$ sides; a quadr
 
 **Steps:**
 1. Remember the names: "tri" means three, "quad" means four.
-2. Fill in the number for each shape.
+2. Count the vertices and sides, then fill in the gaps.
 
 ::solution
 We recall the features of each shape.
@@ -179,8 +179,8 @@ Rectangle $ABCD$ has $AB=7$ cm and $BC=2$ cm. Find $CD$ and $AD$.
 **What you need:** opposite sides of a rectangle are equal.
 
 **Steps:**
-1. Which side is $CD$ opposite?
-2. Which side is $AD$ opposite?
+1. Which side lies opposite $CD$?
+2. Now find the side opposite $AD$.
 
 ::solution
 In a rectangle, opposite sides are equal.
@@ -204,7 +204,7 @@ Square $EFGH$ has a side of $6$ cm. How long is each of the other sides, in cent
 
 **Steps:**
 1. What do we know? One side is $6$ cm.
-2. How are the other sides related to it?
+2. How do the side lengths of a square compare?
 
 ::solution
 A square has four equal sides.
@@ -226,7 +226,7 @@ c) A shape with $4$ right angles, two sides of $8$ cm and two sides of $3$ cm.
 **What you need:** count vertices, look at right angles and compare the sides.
 
 **Steps:**
-1. Part a: are the sides equal?
+1. In part a, are all the sides equal?
 2. Part c: are all four sides equal?
 
 ::solution
@@ -248,7 +248,7 @@ Mr Hoa makes a square frame from $4$ wooden strips, each $5$ dm long. How long a
 **What you need:** $4$ equal strips: multiply the length of one strip by $4$.
 
 **Steps:**
-1. What do we know? $4$ strips of $5$ dm. What is asked? The total length.
+1. Picture the frame made of $4$ strips, each $5$ dm long. How can you find their total length?
 2. Work out $5\times4$ and write the unit.
 
 ::solution
@@ -270,7 +270,7 @@ Find the missing number: a square with a side of $9$ cm has four sides with a to
 
 **Steps:**
 1. Use the $9$ times table or the $4$ times table.
-2. Work out $9\times4$.
+2. Find the total length using $9\times4$.
 
 ::solution
 A square has four equal sides, each $9$ cm long, so the total length of the four sides is:
@@ -288,8 +288,8 @@ Remember the last lesson: how many right angles does rectangle $ABCD$ have? A tr
 **What you need:** a rectangle has $4$ right angles; a triangle has $3$ angles.
 
 **Steps:**
-1. A rectangle has $4$ angles, and all of them are right angles.
-2. A triangle has $3$ angles; take away the right angle.
+1. Check each of the $4$ corners of the rectangle. Are they all right angles?
+2. Of the $3$ angles in the triangle, leave out the right angle.
 
 ::solution
 Rectangle $ABCD$ has $4$ right angles.
@@ -309,8 +309,8 @@ Put two squares with sides of $3$ cm side by side, sharing one side, to make a r
 **What you need:** a rectangle has two equal long sides and two equal short sides.
 
 **Steps:**
-1. Draw the two squares next to each other.
-2. A long side is made of how many square sides? A short side?
+1. Draw two squares that share a side.
+2. How many square sides make up each long side? What about each short side?
 
 ::solution
 Solution
