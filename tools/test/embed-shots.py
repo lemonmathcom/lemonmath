@@ -39,8 +39,23 @@ with sync_playwright() as p:
     test = os.path.join(out, 'trang-truong-thu.html')
     open(test, 'w', encoding='utf8').write('<!doctype html><meta charset="utf-8"><title>Trang trường (thử)</title>'
         '<body style="font-family:sans-serif;max-width:1000px;margin:20px auto"><h1>Trường THCS (trang thử)</h1>' + frames + '</body>')
+    page.on('console', lambda m: print('console', m.type, m.text))
+    page.on('pageerror', lambda e: print('pageerror', e))
     page.goto('file://' + test)
-    page.wait_for_timeout(8000)
+    page.wait_for_timeout(3000)
     page.screenshot(path=os.path.join(out, '2-nhung-tren-trang-truong.png'), full_page=True)
+    for i, el in enumerate(page.query_selector_all('iframe')):
+        el.scroll_into_view_if_needed()
+        page.wait_for_timeout(2500)
+        el.screenshot(path=os.path.join(out, '3-khung-%d.png' % (i + 1)))
+    ctx.close()
+    # The embed addresses opened on their own, as a phone would show them inside a narrow frame.
+    ctx = browser.new_context(locale='vi-VN', viewport={'width': 600, 'height': 760})
+    page = ctx.new_page()
+    page.on('pageerror', lambda e: print('pageerror', e))
+    for slug in ('may-tinh-phan-so', 'giay-ke-o-he-truc'):
+        page.goto(base + '/vi/tien-ich/' + slug + '/?embed=1', wait_until='networkidle')
+        page.wait_for_timeout(800)
+        page.screenshot(path=os.path.join(out, '4-rieng-%s.png' % slug))
     ctx.close()
     browser.close()
