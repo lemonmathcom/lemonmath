@@ -11,13 +11,13 @@ minutes: 15
 - Giải bài toán có lời văn liên quan đến thể tích hình lập phương.
 :::
 
-Một bể cá hình lập phương có cạnh $4\ \text{dm}$. Bể chứa được nhiều nhất bao nhiêu lít nước?
+Em có một bể cá hình lập phương cạnh $4\ \text{dm}$. Bể có thể chứa tối đa bao nhiêu lít nước?
 
-Em đã biết tính thể tích hình hộp chữ nhật. Bài này cho em một cách tính ngắn gọn dành riêng cho hình lập phương.
+Em đã biết tính thể tích hình hộp chữ nhật. Nếu chiều dài, chiều rộng và chiều cao bằng nhau thì công thức sẽ viết thế nào?
 
 ## Cùng khám phá
 
-Em xếp các khối nhỏ, mỗi khối có cạnh $1\ \text{cm}$ và thể tích $1\ \text{cm}^3$, thành một hình lập phương lớn có cạnh $3\ \text{cm}$.
+Em thử dùng các khối lập phương nhỏ cạnh $1\ \text{cm}$, mỗi khối có thể tích $1\ \text{cm}^3$, để xếp thành một hình lập phương lớn cạnh $3\ \text{cm}$.
 
 - Lớp dưới cùng có $3$ hàng, mỗi hàng $3$ khối: $3\times3=9$ (khối).
 - Có $3$ lớp như vậy: $9\times3=27$ (khối).
@@ -76,7 +76,7 @@ $$V=5\times5\times5=125\ (\text{cm}^3).$$
 Vậy thể tích hình lập phương là $125\ \text{cm}^3$.
 :::
 
-Bây giờ em trả lời câu hỏi ở đầu bài.
+Giờ em thử tính xem bể cá ở đầu bài chứa được bao nhiêu lít nước nhé.
 
 :::example Bể cá
 Một bể cá hình lập phương có cạnh $4\ \text{dm}$. Hỏi bể chứa được nhiều nhất bao nhiêu lít nước?
@@ -88,7 +88,7 @@ Vì $1\ \text{dm}^3=1$ lít nên bể chứa được nhiều nhất $64$ lít n
 **Đáp số.** $64$ lít.
 :::
 
-Cạnh cũng có thể là số thập phân.
+Nếu độ dài cạnh là số thập phân thì cách tính có thay đổi không?
 
 :::example Thùng nước
 Một thùng nước hình lập phương có cạnh $0{,}5\ \text{m}$. Tính thể tích thùng theo $\text{m}^3$, rồi đổi ra lít.
@@ -100,7 +100,7 @@ Vì $1\ \text{m}^3=1000\ \text{dm}^3$ nên $0{,}125\ \text{m}^3=125\ \text{dm}^3
 **Đáp số.** $0{,}125\ \text{m}^3$; $125$ lít.
 :::
 
-Khi đề cho cạnh và đòi thể tích ở đơn vị khác, em đổi cạnh trước.
+Em hãy xem đề bài hỏi thể tích theo đơn vị nào để đổi độ dài cạnh cho phù hợp trước khi tính.
 
 :::example Tính thể tích theo $\text{dm}^3$
 Tính thể tích hình lập phương có cạnh $20\ \text{cm}$, viết kết quả theo $\text{dm}^3$.
@@ -154,11 +154,11 @@ $$216:8=27\ (\text{khối}).$$
 - Thể tích hình lập phương cạnh $a$ là $V=a\times a\times a$.
 - Cạnh đo bằng đơn vị nào thì thể tích có đơn vị khối tương ứng ($\text{cm}^3$, $\text{dm}^3$, $\text{m}^3$).
 - Cần đổi cạnh về cùng đơn vị mong muốn trước khi tính. Em nhớ $1\ \text{dm}^3=1$ lít và $1\ \text{m}^3=1000\ \text{dm}^3$.
-- Muốn biết xếp được bao nhiêu khối nhỏ, em chia thể tích hoặc đếm số khối theo mỗi cạnh.
+- Khi các khối nhỏ xếp vừa kín khối lớn, em có thể chia thể tích khối lớn cho thể tích một khối nhỏ hoặc đếm theo từng chiều.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi tính thể tích hình lập phương, độ dài cạnh xuất hiện mấy lần trong tích?
+**Gợi ý cho bài đầu.** Trong tích tính thể tích, em dùng độ dài cạnh làm thừa số mấy lần?
 
 :::exercise
 Tính thể tích hình lập phương có cạnh $7\ \text{cm}$.

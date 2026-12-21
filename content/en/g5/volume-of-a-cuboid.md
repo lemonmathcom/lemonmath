@@ -10,15 +10,15 @@ minutes: 15
 - Solve word problems about volume, and find a missing length when you know the volume.
 :::
 
-Mai has a box in the shape of a cuboid. It is $4$ cm long, $3$ cm wide and $2$ cm high. Mai wants to fill it with small cubes, each with edges of $1$ cm. How many cubes does she need?
+Mai has a cuboid box $4$ cm long, $3$ cm wide and $2$ cm high. How many small cubes with edges $1$ cm long will fill the box exactly?
 
-You could pack the cubes and count them one by one, and that would give the right answer. But what if the box were much bigger? Counting would take ages. There is a quicker way: you only need the three measurements of the box. Let's find it.
+You could pack the cubes into the box and count them one by one. But imagine how long that would take with a much bigger box. Can you find the number of cubes using just the length, width and height?
 
 ## Let's explore
 
-First we need a way to measure how much space the box holds. Each small cube with edges of $1$ cm has a volume of $1$ cm³. If some number of these cubes fill the box, the volume is that many cm³. So the number of cubes that fill the box is the volume of the box, in cm³.
+To measure the space inside the box, use cubes with edges $1$ cm long. Each cube has a volume of $1$ cm³. When the cubes fill the box exactly, the number of cubes tells you the volume of the box in cm³.
 
-Mai builds it up one layer at a time, starting from the bottom:
+Watch how Mai fills the box one layer at a time, starting at the bottom.
 
 - The bottom layer covers the base of the box: $4$ cubes along the length and $3$ rows along the width. This layer has $4\times3=12$ cubes.
 - The box is $2$ cm high, so there are $2$ layers exactly like this.
@@ -65,7 +65,7 @@ Why does the rule work? The bottom layer has $a\times b$ cubes, which is also th
 
 ## Examples
 
-We start with the easiest case: a cuboid whose three measurements are in the same unit, so we just multiply the three numbers.
+First, try a cuboid with all three measurements in the same unit. You can multiply the three numbers straight away.
 
 :::example Find the volume of a cuboid $6$ cm long, $4$ cm wide and $5$ cm high
 **Solution.** All three measurements are in cm, so multiply the three numbers:
@@ -73,7 +73,7 @@ $$V=6\times4\times5=120\ (\text{cm}^3).$$
 So the volume of the cuboid is $120$ cm³.
 :::
 
-The rule is not only for boxes. A classroom is a cuboid too, so let's work out how much air it holds.
+Imagine the classroom as a cuboid. How much air would it hold? You can use the same formula to find out.
 
 :::example Volume of a classroom
 A classroom is a cuboid $8$ m long, $6$ m wide and $3$ m high. What is the volume of the air in the room, in cubic metres?
@@ -83,7 +83,7 @@ $$V=8\times6\times3=144\ (\text{m}^3).$$
 So the volume of air in the room is $144$ m³.
 :::
 
-Sometimes the measurements come in different units. This is where many people slip: if you multiply straight away, the answer will be wrong, because the three numbers must be in the same unit. Change them to one unit first, then calculate.
+Before you multiply, check the unit beside each measurement. If the problem uses two different units, convert all three measurements to the same unit first.
 
 :::example A box with two units
 A cuboid-shaped box is $2$ dm long, $15$ cm wide and $10$ cm high. Find its volume in cm³.
@@ -93,7 +93,7 @@ $$V=20\times15\times10=3000\ (\text{cm}^3).$$
 So the volume of the box is $3000$ cm³.
 :::
 
-Finally, let's work backwards. If you know the volume and two of the measurements, can you find the third? You can, because volume is base area times height.
+Now work backwards. If you know the volume and two measurements, how can you find the third? Remember that volume equals the area of the base times the height.
 
 :::example Find the height
 A cuboid has volume $90$ cm³, length $6$ cm and width $5$ cm. Find its height.
@@ -131,14 +131,14 @@ So the height of the cuboid is $3$ cm.
 ## Summary
 
 - Volume of a cuboid: $V=a\times b\times c$ (length × width × height).
-- The three measurements must be in the same unit. If they are not, change them before you calculate.
+- Before you multiply, check that all three measurements are in the same unit.
 - Units of volume are cm³, dm³, m³.
 - Volume is base area times height, so height is volume divided by base area.
 Back to Mai's question: multiply the three measurements of the box and you know the number of cubes without packing a single one. Remember just one thing: change everything to the same unit, then multiply. Try a few practice questions to make it stick.
 
 ## Practice
 
-**A question to start with.** Which dimension multiplies the base area to give the volume?
+**A question to start with.** What do you multiply the area of the base by to find the volume?
 
 :::exercise
 Find the volume of a cuboid $7$ cm long, $3$ cm wide and $4$ cm high.
