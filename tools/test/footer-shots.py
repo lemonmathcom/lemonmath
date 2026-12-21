@@ -127,8 +127,8 @@ with sync_playwright() as pw:
     page.fill('#tq-n-mc', '8'); page.fill('#tq-n-tf', '0'); page.fill('#tq-n-sa', '0')
     for attempt in range(4):   # a randomly picked question whose picture does not load keeps the buttons off: pick again
         page.click('#tq-make')
-        page.wait_for_selector('#tq-out .lp-page .lm-doc-footer', timeout=60000)
         try:
+            page.wait_for_selector('#tq-out .lp-page .lm-doc-footer', timeout=60000)
             page.wait_for_function("!document.querySelector('#tq-out [data-lp]').disabled", timeout=45000)
             break
         except Exception:
