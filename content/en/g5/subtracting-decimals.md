@@ -12,11 +12,11 @@ minutes: 15
 
 Nam has a $5.6$ m rope and cuts off $2.3$ m for a gift box. How many metres of rope are left?
 
-Both lengths are decimals, so you cannot simply subtract them as whole numbers. How can we set the subtraction out so that it is neat and we do not slip? We will find a way to set out decimals.
+Both lengths have a decimal point. Could you use the subtraction you already know to find how much rope is left? Let’s try changing units first.
 
 ## Let's explore
 
-First, change the metres into decimetres, which makes the subtraction easier. We have $5.6$ m $=56$ dm and $2.3$ m $=23$ dm.
+Convert metres to decimetres so you can subtract whole numbers. Now you have $5.6$ m $=56$ dm and $2.3$ m $=23$ dm.
 
 - The rope left is $56-23=33$ (dm).
 - Change back to metres: $33$ dm $=3.3$ m.
@@ -109,7 +109,7 @@ So $8.45$ m of cloth are left.
 
 - Set out the subtraction so that digits of the same place value are in the same column, with the **decimal points in a line**.
 - If the numbers have different numbers of decimal places, add zeros at the end of the decimal part of the shorter one, for example $12.4=12.40$.
-- Subtract as with whole numbers, then put the decimal point in the answer in line with the ones above.
+- Subtract as you would with whole numbers, then put the decimal point in the difference directly below the other two.
 - Check: difference $+$ subtrahend $=$ minuend.
 - Questions with "left" or "taken away" usually need subtraction; remember the unit in the answer.
 The opening question asked how many metres of rope are left: that is one subtraction, and lining up the decimal points is all it takes. Remember to keep the points in a line, and practise a few more until it feels easy.
@@ -242,7 +242,7 @@ A sack of sugar weighs $25.5$ kg. A shop sells $18.75$ kg of it. How many kilogr
 **What you need:** "left" means taking away: use subtraction.
 
 **Steps:**
-1. What do we know? The sack weighs $25.5$ kg and $18.75$ kg are sold. What is asked? The sugar that is left.
+1. The sack contains $25.5$ kg of sugar and $18.75$ kg is sold. How can you find the amount left?
 2. Work out $25.50-18.75$, write the unit in the answer, then check by addition.
 
 ::solution

@@ -12,11 +12,11 @@ minutes: 15
 
 Nam có sợi dây dài $5{,}6$ m và cắt đi $2{,}3$ m để buộc hộp quà. Sợi dây còn lại dài bao nhiêu mét?
 
-Cả hai số đo đều là số thập phân, nên em chưa thể trừ ngay như với số tự nhiên. Vậy làm sao để trừ cho gọn mà không nhầm? Ta sẽ tìm cách đặt tính cho số thập phân.
+Cả hai số đo đều có dấu phẩy. Em đã biết trừ các số tự nhiên, vậy có thể dùng cách đó để tìm độ dài sợi dây còn lại không? Ta thử đổi đơn vị trước nhé.
 
 ## Cùng khám phá
 
-Trước hết, em đổi mét sang đề-xi-mét cho dễ trừ. Ta có $5{,}6$ m $=56$ dm và $2{,}3$ m $=23$ dm.
+Đổi từ mét sang đề-xi-mét, em sẽ được hai số tự nhiên để trừ. Ta có $5{,}6$ m $=56$ dm và $2{,}3$ m $=23$ dm.
 
 - Số dây còn lại là $56-23=33$ (dm).
 - Đổi lại sang mét: $33$ dm $=3{,}3$ m.
@@ -109,7 +109,7 @@ Vậy mảnh vải còn lại dài $8{,}45$ m.
 
 - Đặt tính sao cho các chữ số cùng hàng thẳng cột, **dấu phẩy thẳng dấu phẩy**.
 - Hai số có số chữ số thập phân khác nhau: thêm chữ số $0$ vào bên phải phần thập phân của số ngắn hơn, ví dụ $12{,}4=12{,}40$.
-- Trừ như số tự nhiên, rồi viết dấu phẩy ở hiệu thẳng cột với các dấu phẩy ở trên.
+- Em trừ như với số tự nhiên rồi viết dấu phẩy ở hiệu thẳng cột với hai dấu phẩy phía trên.
 - Thử lại: hiệu $+$ số trừ $=$ số bị trừ.
 - Bài toán hỏi "còn lại", "bớt đi" thường là phép trừ; nhớ ghi đơn vị trong đáp số.
 Câu hỏi đầu bài là sợi dây còn lại dài bao nhiêu mét: đó là một phép trừ, và chỉ cần đặt tính thẳng dấu phẩy là làm được. Em nhớ giữ dấu phẩy thẳng cột, rồi làm thêm vài bài cho quen tay.
@@ -242,7 +242,7 @@ Bao đường nặng $25{,}5$ kg. Cửa hàng bán đi $18{,}75$ kg. Hỏi trong
 **Kiến thức:** "còn lại" nghĩa là bớt đi: dùng phép trừ.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Bao nặng $25{,}5$ kg, đã bán $18{,}75$ kg. Đề hỏi gì? Số đường còn lại.
+1. Bao đường nặng $25{,}5$ kg. Sau khi bán $18{,}75$ kg, em tính lượng đường còn lại thế nào?
 2. Tính $25{,}50-18{,}75$, ghi đáp số có đơn vị, rồi thử lại bằng phép cộng.
 
 ::solution
