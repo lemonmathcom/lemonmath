@@ -11,11 +11,11 @@ minutes: 50
 - Phân biệt phép chia hết và phép chia có dư, viết được $a=b\times q+r$ với $0\le r<b$.
 :::
 
-Giả sử một cửa hàng văn phòng phẩm bán được $237$ quyển vở trong tuần đầu, $163$ quyển trong tuần hai và $250$ quyển trong tuần ba. Chị chủ cửa hàng không cộng lần lượt từ trái sang phải. Chị cộng $237+163=400$ trước, rồi mới cộng thêm $250$ được $650$. Vì sao chị được phép cộng theo thứ tự đó, và còn những cách nào để tính nhanh hơn?
+Một cửa hàng văn phòng phẩm bán được $237$ quyển vở trong tuần đầu, $163$ quyển trong tuần thứ hai và $250$ quyển trong tuần thứ ba. Chị chủ cửa hàng nhận ra ngay một cặp số dễ cộng. Chị tính $237+163=400$ rồi cộng thêm $250$ được $650$. Vì sao chị có thể chọn cộng hai số ấy trước? Em còn biết cách nào khác để tính nhanh không?
 
 ## Phép cộng và phép trừ số tự nhiên
 
-**Khám phá.** Hãy thử đổi thứ tự: $250+163+237$. Ta được $250+163=413$, rồi $413+237=650$, vẫn là $650$. Cách cộng $237+163$ trước chỉ nhanh hơn vì nó cho ngay số tròn trăm $400$.
+**Khám phá.** Em thử đổi thứ tự các số hạng thành $250+163+237$ nhé. Tính lần lượt, em được $250+163=413$ rồi $413+237=650$. Tổng vẫn là $650$. Vì sao chị chủ cửa hàng tính nhanh hơn? Vì cộng $237+163$ trước cho ngay số tròn trăm $400$.
 
 :::theorem Tính chất của phép cộng
 Với mọi số tự nhiên $a$, $b$, $c$:
@@ -29,8 +29,8 @@ Phép trừ là phép ngược của phép cộng: $a-b=c$ khi $a=b+c$. Trong $\
 **Vì sao đúng?** Cộng nghĩa là gộp hai nhóm đồ vật lại. Gộp nhóm $b$ vào nhóm $a$ hay gộp nhóm $a$ vào nhóm $b$ thì tổng số đồ vật vẫn như nhau, nên $a+b=b+a$. Khi gộp ba nhóm, ta gộp hai nhóm nào trước cũng được, nên $(a+b)+c=a+(b+c)$. Còn phép trừ: $a-b=c$ nghĩa là $c$ là số phải cộng thêm vào $b$ để được $a$. Số đó chỉ là số tự nhiên khi $a$ không nhỏ hơn $b$.
 
 **Hai mẹo tính nhanh.**
-- Nhóm các số hạng cho tổng tròn chục, tròn trăm.
-- Với phép trừ, nếu cộng cùng một số vào số bị trừ và số trừ thì hiệu không đổi. Đây là vì khoảng cách giữa hai số trên tia số không đổi khi ta dịch cả hai số sang phải cùng một đoạn.
+- Em thử tìm các số hạng có thể nhóm lại để được tổng tròn chục hoặc tròn trăm.
+- Khi em cộng cùng một số vào số bị trừ và số trừ, hiệu không đổi. Trên tia số, cả hai điểm cùng dịch sang phải một đoạn như nhau nên khoảng cách giữa chúng vẫn như cũ.
 
 :::example Nhóm các số hạng
 Tính nhanh $125+38+75+62$.
@@ -141,14 +141,14 @@ Giả sử một cửa hàng xếp $38$ hộp bút, mỗi hộp $25$ chiếc. H�
 
 ## Tóm tắt
 
-- Phép cộng và phép nhân có tính chất giao hoán và kết hợp; có thể đổi chỗ, nhóm các số để tính nhanh.
+- Nhờ tính chất giao hoán và kết hợp của phép cộng và phép nhân, em có thể đổi chỗ và nhóm các số để tính nhanh.
 - $a-b$ chỉ thực hiện được trong $\mathbb{N}$ khi $a\ge b$; cộng cùng một số vào số bị trừ và số trừ thì hiệu không đổi.
 - Tính chất phân phối: $a\times(b+c)=a\times b+a\times c$ và $a\times(b-c)=a\times b-a\times c$.
 - Phép chia: $a:b$ với $b\ne0$; chia hết khi $a=b\times q$; chia có dư khi $a=b\times q+r$ với $0<r<b$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Những cặp số nào cộng lại được số tròn trăm?
+**Gợi ý cho bài đầu.** Em thử ghép các số hạng thành từng cặp. Cặp nào có tổng tròn trăm?
 
 :::exercise
 **Bài 1.** Tính nhanh $68+27+32+73$.

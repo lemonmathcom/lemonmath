@@ -11,11 +11,11 @@ minutes: 50
 - Tell exact division from division with a remainder, and write $a=b\times q+r$ with $0\le r<b$.
 :::
 
-Suppose a stationery shop sold $237$ exercise books in the first week, $163$ in the second week and $250$ in the third week. The owner did not add from left to right. She added $237+163=400$ first, then added $250$ to get $650$. Why is she allowed to add in that order, and what other ways are there to calculate even faster?
+A stationery shop sold $237$ exercise books in the first week, $163$ in the second and $250$ in the third. The owner spotted a pair of numbers that were easy to add. She worked out $237+163=400$, then added $250$ to get $650$. Why can she choose to add that pair first? What other ways could help you calculate quickly?
 
 ## Adding and subtracting natural numbers
 
-**Explore.** Let us change the order: $250+163+237$. We get $250+163=413$, then $413+237=650$, still $650$. Adding $237+163$ first is only quicker because it gives the round number $400$ straight away.
+**Explore.** Try adding in a different order, $250+163+237$. First you get $250+163=413$, then $413+237=650$. The total is still $650$. Why was the owner’s method quicker? Adding $237+163$ first gives the round number $400$ straight away.
 
 :::theorem Properties of addition
 For all natural numbers $a$, $b$, $c$:
@@ -29,8 +29,8 @@ Subtraction is the reverse of addition: $a-b=c$ when $a=b+c$. In $\mathbb{N}$, t
 **Why is this true?** Adding means putting two groups of objects together. Putting group $b$ with group $a$, or group $a$ with group $b$, gives the same total number of objects, so $a+b=b+a$. When we combine three groups, it does not matter which two we combine first, so $(a+b)+c=a+(b+c)$. As for subtraction: $a-b=c$ means $c$ is the number we must add to $b$ to get $a$. That number is a natural number only when $a$ is not smaller than $b$.
 
 **Two quick-calculation tips.**
-- Group terms so that they add up to a round ten or hundred.
-- For subtraction, if we add the same number to both the minuend and the subtrahend, the difference does not change. This is because the distance between two numbers on the number line does not change when we shift both to the right by the same amount.
+- Look for terms you can group to make a multiple of ten or a hundred.
+- Adding the same number to the minuend and the subtrahend leaves the difference unchanged. On a number line, both points move the same distance to the right, so the gap stays the same.
 
 :::example Grouping terms
 Calculate quickly $125+38+75+62$.
@@ -141,14 +141,14 @@ Suppose a shop arranges $38$ boxes of pens, with $25$ pens in each box. How many
 
 ## Summary
 
-- Addition and multiplication are commutative and associative; we can reorder and group numbers to calculate quickly.
+- Addition and multiplication are commutative and associative. You can use these properties to rearrange and group numbers to make calculations easier.
 - $a-b$ can be carried out in $\mathbb{N}$ only when $a\ge b$; adding the same number to the minuend and subtrahend leaves the difference unchanged.
 - Distributive property: $a\times(b+c)=a\times b+a\times c$ and $a\times(b-c)=a\times b-a\times c$.
 - Division: $a\div b$ with $b\ne0$; exact when $a=b\times q$; with remainder when $a=b\times q+r$ and $0<r<b$.
 
 ## Practice
 
-**A question to start with.** Which pairs add to a multiple of a hundred?
+**A question to start with.** Try pairing up the terms. Which pairs add up to a multiple of a hundred?
 
 :::exercise
 **Question 1.** Calculate quickly $68+27+32+73$.

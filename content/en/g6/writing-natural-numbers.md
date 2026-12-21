@@ -17,7 +17,7 @@ Suppose a shop sold $4075$ pens in September and $4057$ pens in October. The two
 
 ## Writing natural numbers
 
-**Explore.** In $4075$ the digit $7$ is in the tens place, but in $4057$ the digit $7$ is in the ones place. The same digit $7$ stands for "$7$ tens", that is $70$, in the first number, but only "$7$ ones", that is $7$, in the second. So the value of a digit depends on its **position**.
+**Explore.** Look at $4075$. The digit $7$ is in the tens place. In $4057$, the digit $7$ is in the ones place. The same digit $7$ represents $7$ tens, or $70$, in the first number and $7$ ones, or $7$, in the second. The value of a digit depends on its **position**.
 
 :::theorem The decimal system
 To write every natural number we use only $10$ digits: $0$, $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$. Every $10$ units in one place make $1$ unit in the next place to the left: $10$ ones make $1$ ten, $10$ tens make $1$ hundred, $10$ hundreds make $1$ thousand, ...
@@ -30,7 +30,7 @@ $$\overline{ab}=a\times10+b,\qquad \overline{abc}=a\times100+b\times10+c.$$
 
 **Why is this true?** The number $\overline{abc}$ consists of $a$ hundreds, $b$ tens and $c$ ones. Since $1$ hundred is $100$ ones and $1$ ten is $10$ ones, the number equals $a\times100+b\times10+c$. The first digit on the left must not be $0$, because then the number would really have fewer digits. For instance $037$ is just the number $37$, which has two digits.
 
-When reading and writing large numbers, we split the digits into groups of three, counting from the right, for example $12\,345$ or $1\,000\,000$.
+To make large numbers easier to read and write, start on the right and group the digits in threes, as in $12\,345$ and $1\,000\,000$.
 
 **Roman numerals.** Besides this way of writing, we sometimes meet Roman numerals, for example on clock faces or as chapter numbers. We use three symbols:
 $$\text{I}=1,\qquad \text{V}=5,\qquad \text{X}=10.$$
@@ -161,12 +161,12 @@ Write the set $X$ of natural numbers $x$ satisfying $17<x\le22$. How many elemen
 - $\overline{ab}=a\times10+b$; $\overline{abc}=a\times100+b\times10+c$; the first digit is not $0$.
 - Roman numerals: $\text{I}=1$, $\text{V}=5$, $\text{X}=10$; only $\text{IV}=4$ and $\text{IX}=9$ use subtraction.
 - $\mathbb{N}=\{0,1,2,3,\ldots\}$, $\mathbb{N}^*=\{1,2,3,\ldots\}$; $\mathbb{N}$ has smallest number $0$ and no largest number.
-- To compare: more digits means larger; with equal digit counts, compare place by place from the left.
+- The natural number with more digits is larger. If both have the same number of digits, compare them one place at a time from left to right.
 - The number after $a$ is $a+1$; the number before $a\ne0$ is $a-1$.
 
 ## Practice
 
-**A question to start with.** Which places contain a zero?
+**A question to start with.** Look at each place in turn. Where do you see a zero?
 
 :::exercise
 **Question 1.** Break down $90\,506$ by places. Which place is the digit $5$ in, and what is its value?

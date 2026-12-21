@@ -16,7 +16,7 @@ Group $1$ of Class $6$A has $6$ students: An, Binh, Chi, Dung, Ha and Khoa. On M
 
 ## Sets and elements
 
-Let us try it with numbers. Your pencil case holds $3$ pens: blue, red and yellow. "The pens in the pencil case" is a clear group, because for any pen we know whether it is in the case or not. Likewise, "the natural numbers less than $5$" are $0$, $1$, $2$, $3$, $4$: the number $3$ is in this group, but the number $7$ is not.
+Before looking at numbers, picture a pencil case with $3$ pens in it, one blue, one red and one yellow. For any pen, you can check whether it is in the case. The group of natural numbers less than $5$ is just as clear. It contains $0$, $1$, $2$, $3$, $4$. So $3$ belongs to the group and $7$ does not.
 
 :::theorem Set, element
 A group of objects that is clearly defined, so that for each object we can always tell whether it is in the group or not, is called a **set**. Each object in the group is called an **element** of the set.
@@ -32,13 +32,13 @@ For example, the group "the natural numbers less than $5$" forms a set $A$. Then
 
 **Way 1: list the elements.** We write the elements inside curly brackets $\{\ \}$, separated by commas:
 $$A=\{0,1,2,3,4\}.$$
-Each element is written **once**, and the order does not matter: $\{0,1,2,3,4\}$ and $\{4,3,2,1,0\}$ are the same set.
+Write each element **once**, in any order. For example, $\{0,1,2,3,4\}$ and $\{4,3,2,1,0\}$ describe the same set.
 
 **Way 2: state a defining property.** We give a property that every element has and that only the elements of the set have:
 $$A=\{x\mid x\text{ is a natural number less than }5\}.$$
 This is read: "$A$ is the set of elements $x$ such that $x$ is a natural number less than $5$".
 
-The number of elements of a set is the number of different elements it has. The set $A$ above has $5$ elements.
+Count only distinct elements when finding the size of a set. Try counting the elements of $A$ above. You should find $5$.
 
 **Why is each element written only once?** A set only tells us "what is in the group", not "how many times". Consider the digits of the number $2023$: the digit $2$ appears twice but it is only one element. So the set of digits of $2023$ is $\{0,2,3\}$.
 
@@ -63,7 +63,7 @@ Let $E=\{2,4,6,8,10\}$. Write $E$ by stating a defining property.
 $$E=\{x\mid x\text{ is an even natural number, }x\ne0\text{ and }x\le10\}.$$
 :::
 
-The next problem comes from the calendar, so we go step by step: *Understand, Plan, Solve, Look back*.
+Use the calendar to work through the next problem in four steps *Understand, Plan, Solve, Look back*.
 
 :::example Months with $30$ days
 Let $M$ be the set of calendar months with exactly $30$ days (each month written as its number). Write $M$ by listing and state the number of elements.
@@ -113,12 +113,12 @@ Write the set $D$ of digits of the number $1221$ and state how many elements $D$
 - A set is a clearly defined group of objects; each object is an element.
 - $a\in A$: $a$ belongs to $A$; $a\notin A$: $a$ does not belong to $A$.
 - Write a set by listing $\{a,b,c\}$ or by a defining property $\{x\mid\ldots\}$.
-- Each element is written once; the order of the elements does not matter.
+- List each element once. Changing the order of the elements leaves the set unchanged.
 - The natural numbers include $0$.
 
 ## Practice
 
-**A question to start with.** Which symbol shows that a number belongs to the set?
+**A question to start with.** Which symbol would you use to show that a number is an element of the set?
 
 :::exercise
 **Question 1.** Let $A=\{2,4,6,8\}$. Fill in $\in$ or $\notin$: a) $4\ ?\ A$; b) $5\ ?\ A$; c) $8\ ?\ A$; d) $0\ ?\ A$.
