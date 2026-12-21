@@ -378,8 +378,8 @@
     // the page margin of every printed page: the lemon logo alone (the browser cannot tell which page is the last one,
     // so the link and the QR code follow the content, after the last line: printFooter)
     markSvg ||= fetch(info.logo).then((response) => response.ok ? response.text() : '').catch(() => '');
-    const mark = (await markSvg).replace('<svg ', '<svg x="0" y="1.5" width="7" height="7" ');
-    const asset = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="10mm" viewBox="0 0 188 10">${mark}</svg>`)}")`;
+    const mark = (await markSvg).replace('<svg ', '<svg x="0" y="1" width="5" height="5" ');
+    const asset = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="7mm" viewBox="0 0 188 7">${mark}</svg>`)}")`;
     const style = document.createElement('style');
     style.textContent = `@page lm-document {
       @bottom-left { content: ${asset}; width: 145mm; overflow: visible; text-align: left; vertical-align: middle; }
@@ -433,7 +433,7 @@
     for (let index = 1; index <= count; index++) {
       pdf.setPage(index);
       const width = pdf.internal.pageSize.getWidth() - 22;
-      const top = pdf.internal.pageSize.getHeight() - 21;
+      const top = pdf.internal.pageSize.getHeight() - 13;   // a 10 mm footer, 3 mm above the edge (21/12/2026)
       const mini = index !== count;   // the link and the QR code on the last page, the lemon logo on the others
       const key = width + (mini ? '-mini' : '');
       if (!pictures.has(key)) {
@@ -441,10 +441,10 @@
         pictures.set(key, canvas.toDataURL('image/png'));
         canvas.width = canvas.height = 0;
       }
-      pdf.addImage(pictures.get(key), 'PNG', 11, top + 2, width, 12);
+      pdf.addImage(pictures.get(key), 'PNG', 11, top, width, 10);
       if (!mini) {
-        pdf.link(11, top + 3, width - 40, 7, { url: info.url });
-        pdf.link(width - 1, top + 2, 12, 12, { url: info.url });
+        pdf.link(11, top + 1, width - 36, 8, { url: info.url });
+        pdf.link(11 + width - 10, top, 10, 10, { url: info.url });
       }
     }
   }

@@ -34,12 +34,12 @@ TEXT = {
     'en': {'prompt': 'Scan for solutions and more on this topic:', 'page': 'Page', 'source': 'Source'},
 }
 GREEN, GREY, INK = (0.18, 0.42, 0.29), (0.33, 0.33, 0.33), (0.13, 0.13, 0.14)
-BAND = 38          # room the QR footer needs at the foot of a page (≈ 13 mm)
-BAND_MINI = 24     # room the small lemon logo needs on the other pages (≈ 8 mm)
-LOGO = 18          # lemon logo side in points (≈ 6 mm)
-QR = 30            # QR code side in points (≈ 1 cm)
+BAND = 30          # room the QR footer needs at the foot of a page (≈ 10.5 mm; 21/12/2026: as compact as it reads)
+BAND_MINI = 19     # room the small lemon logo needs on the other pages (≈ 6.5 mm)
+LOGO = 14          # lemon logo side in points (≈ 5 mm)
+QR = 25            # QR code side in points (≈ 9 mm)
 LIGHT = (0.47, 0.47, 0.47)
-MARK = 'lemonmath.com chan-trang-qr 3'   # PDF producer of a stamped file (keywords: its link)
+MARK = 'lemonmath.com chan-trang-qr 4'   # PDF producer of a stamped file (keywords: its link)
 
 
 def first_font(paths):
@@ -178,26 +178,26 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full):
     w, h = page.rect.width, page.rect.height
     left, right = 28, w - 28
     if not full:
-        page.show_pdf_page(pymupdf.Rect(left, h - LOGO - 5, left + LOGO, h - 5), lemon_logo(), 0)
-        page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, h - LOGO - 5, left + LOGO, h - 5), 'uri': url})
+        page.show_pdf_page(pymupdf.Rect(left, h - LOGO - 4, left + LOGO, h - 4), lemon_logo(), 0)
+        page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, h - LOGO - 4, left + LOGO, h - 4), 'uri': url})
         if source:
             tw = pymupdf.TextWriter(page.rect)
-            tw.append((left + LOGO + 6, h - 5 - LOGO / 2 + 2.3), fit(regular, source, 6.5, right - left - LOGO - 6), font=regular, fontsize=6.5)
+            tw.append((left + LOGO + 6, h - 4 - LOGO / 2 + 2.3), fit(regular, source, 6.5, right - left - LOGO - 6), font=regular, fontsize=6.5)
             tw.write_text(page, color=LIGHT)
         return
-    top = h - BAND + 3
+    top = h - BAND + 2
     page.draw_line((left, top), (right, top), color=(0.87, 0.87, 0.87), width=0.4)
-    qr = pymupdf.Rect(right - QR, h - QR - 4, right, h - 4)
+    qr = pymupdf.Rect(right - QR, h - QR - 3, right, h - 3)
     page.insert_image(qr, stream=png)
     text_right = qr.x0 - 6
     tw = pymupdf.TextWriter(page.rect)
-    tw.append((left, top + 11), fit(regular, t['prompt'], 7, text_right - left), font=regular, fontsize=7)
+    tw.append((left, top + 8.5), fit(regular, t['prompt'], 6.5, text_right - left), font=regular, fontsize=6.5)
     if source:
-        tw.append((left, top + 29), fit(regular, source, 6.5, text_right - left), font=regular, fontsize=6.5)
+        tw.append((left, top + 23.5), fit(regular, source, 6, text_right - left), font=regular, fontsize=6)
     tw.write_text(page, color=LIGHT)
     tw = pymupdf.TextWriter(page.rect)
-    size = min(7.5, 7.5 * (text_right - left) / max(1, regular.text_length(label_of(url), fontsize=7.5)))
-    tw.append((left, top + 20.5), label_of(url), font=regular, fontsize=max(5, size))
+    size = min(7, 7 * (text_right - left) / max(1, regular.text_length(label_of(url), fontsize=7)))
+    tw.append((left, top + 16.5), label_of(url), font=regular, fontsize=max(5, size))
     tw.write_text(page, color=GREEN)
     page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, top + 2, right, h - 2), 'uri': url})
 
@@ -389,6 +389,15 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
                     p.getparent().remove(p)
         return credit
 
+    def clickable(r, part):
+        """A picture in run r opens the link when clicked (Word: a:hlinkClick on its docPr)."""
+        rid = part.relate_to(url, 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink',
+                             is_external=True)
+        for doc_pr in r._r.iter(qn('wp:docPr')):
+            click = OxmlElement('a:hlinkClick')
+            click.set(qn('r:id'), rid)
+            doc_pr.append(click)
+
     def full(hf, width, credit, body=False):
         """Every page: the invitation, the link and a QR code about 1 cm wide (bản nhẹ, 21/12/2026). body: once, after
         the last line of the document."""
@@ -405,7 +414,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
                 b.set(qn('w:color'), 'DDDDDD')
             borders.append(b)
         tbl_pr.append(borders)
-        qr_w = Mm(15)
+        qr_w = Mm(13)
         layout = OxmlElement('w:tblLayout')
         layout.set(qn('w:type'), 'fixed')
         tbl_pr.append(layout)
@@ -428,7 +437,9 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
         p.paragraph_format.space_before = Pt(2)
         p.paragraph_format.space_after = Pt(0)
-        p.add_run().add_picture(io.BytesIO(png), width=Mm(10.5), height=Mm(10.5))
+        r = p.add_run()
+        r.add_picture(io.BytesIO(png), width=Mm(9), height=Mm(9))
+        clickable(r, d.part if body else hf.part)      # the QR code opens the page too
         if body:
             row_pr = table.rows[0]._tr.get_or_add_trPr()
             row_pr.append(OxmlElement('w:cantSplit'))   # the footer block stays in one piece
@@ -530,10 +541,10 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
             report['chân trang nhẹ một lần sau dòng cuối, các trang khác để nguyên'] += 1
     for k, s in enumerate(d.sections if not end else []):
         width = s.page_width - s.left_margin - s.right_margin
-        if s.bottom_margin < Mm(17):                     # room for the footer below the text
-            s.bottom_margin = Mm(17)
-        if s.footer_distance is None or s.footer_distance > Mm(8):
-            s.footer_distance = Mm(6)
+        if s.bottom_margin < Mm(14):                     # room for the footer below the text
+            s.bottom_margin = Mm(14)
+        if s.footer_distance is None or s.footer_distance > Mm(6):
+            s.footer_distance = Mm(4)
         if k > 0 and s.footer.is_linked_to_previous and (not s.different_first_page_header_footer or
                                                           s.first_page_footer.is_linked_to_previous):
             continue

@@ -25,31 +25,32 @@
 .lm-doc-credit { font-size: 9pt; font-weight: normal; }
 html:not(.js) .lm-doc-footer-toggle { display: none; }   /* the build draws it; without scripts it would do nothing */
 .lm-doc-footer-toggle { display: inline-flex; align-items: center; gap: .4em; margin: .25em .5em; font: 500 .9rem/1.35 system-ui, sans-serif; }
-.lm-doc-footer { box-sizing: border-box; height: 12mm; display: grid; grid-template-columns: minmax(0, 1fr) 24mm 11mm; align-items: center; gap: 2mm; border-top: .15mm solid #ddd; color: #777; font: 7pt/1.3 Arial, sans-serif; text-align: left; }
+/* 21/12/2026, chủ dự án: "chân trang nhẹ và lề dưới lề trên gọn, hẹp để tối đa diện tích phần in nội dung" */
+.lm-doc-footer { box-sizing: border-box; height: 10mm; display: grid; grid-template-columns: minmax(0, 1fr) 24mm 9mm; align-items: center; gap: 2mm; border-top: .15mm solid #ddd; color: #777; font: 6.5pt/1.25 Arial, sans-serif; text-align: left; }
 /* 21/12/2026: pages before the last carry only the lemon logo (and a test code) */
-.lm-doc-footer-mini { grid-template-columns: 7mm minmax(0, 1fr) 30mm; border-top: 0; }
-.lm-doc-footer .lm-doc-footer-logo { display: block; width: 7mm; height: 7mm; }
-.lm-doc-footer-narrow { grid-template-columns: minmax(0, 1fr) 19mm 11mm; }
-.lm-doc-footer-narrow.lm-doc-footer-mini { grid-template-columns: 7mm minmax(0, 1fr) 22mm; }
+.lm-doc-footer-mini { grid-template-columns: 5mm minmax(0, 1fr) 30mm; border-top: 0; }
+.lm-doc-footer .lm-doc-footer-logo { display: block; width: 5mm; height: 5mm; }
+.lm-doc-footer-narrow { grid-template-columns: minmax(0, 1fr) 19mm 9mm; }
+.lm-doc-footer-narrow.lm-doc-footer-mini { grid-template-columns: 5mm minmax(0, 1fr) 22mm; }
 .lm-doc-footer-copy { min-width: 0; }
 .lm-doc-footer-main, .lm-doc-footer-note { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lm-doc-footer a { color: #2f6b4a; text-decoration: none; }
 .lm-doc-footer-note { margin-top: .2mm; }
 .lm-doc-footer-page { text-align: right; white-space: nowrap; }
 .lm-doc-footer-qr { grid-column: 3; }
-.lm-doc-footer-qr img { display: block; width: 11mm; height: 11mm; }
+.lm-doc-footer-qr img { display: block; width: 9mm; height: 9mm; }
 .lm-doc-footer-stage { position: fixed; top: 0; left: 0; z-index: -1; background: #fff; }
 .lm-doc-frame-footer { position: absolute; left: 0; right: 0; bottom: 0; }
 .lm-doc-print-footer { display: none; }
 @media print {
   .lm-doc-options, .lm-doc-footer-toggle { display: none !important; }
   .lm-doc-print-page { page: lm-document; }
-  .lm-doc-print-fallback { display: grid; break-inside: avoid; margin-top: 6mm; }
+  .lm-doc-print-fallback { display: grid; break-inside: avoid; margin-top: 4mm; }
   html:is(.lp-printing, .cr-printing) body, body.qb-printing { page: auto; }
 }
 @page lm-document {
   size: A4;
-  margin: 10mm 11mm 21mm;
+  margin: 7mm 11mm 9mm;
   @top-left { content: ""; }
   @top-center { content: ""; }
   @top-right { content: ""; }

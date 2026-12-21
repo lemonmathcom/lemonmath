@@ -453,7 +453,8 @@ function field(name, format = { size: 20 }) {
 
 async function footerAssets(info, firstId) {
   // bản nhẹ (20/12/2026): no logo, a QR code about 1 cm wide
-  const qr = info.qr && await png(info.qr, 42, 42, true).catch(() => null);
+  // 21/12/2026: narrow top and bottom margins (7 mm and 14 mm), a QR code of 9 mm
+  const qr = info.qr && await png(info.qr, 34, 34, true).catch(() => null);
   return { qr: qr && { ...qr, id: firstId + 1, alt: 'QR Lemonmath' } };
 }
 
@@ -519,7 +520,7 @@ export async function makeDocx(sections, { language = document.documentElement.l
       type += `<Override PartName="/word/${name}.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>`;
       reference = `<w:footerReference w:type="default" r:id="rId${name}"/>`;
     }
-    const props = `<w:sectPr>${reference}<w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="454" w:right="624" w:bottom="1345" w:left="624" w:header="0" w:footer="270" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
+    const props = `<w:sectPr>${reference}<w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="397" w:right="624" w:bottom="794" w:left="624" w:header="0" w:footer="170" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>`;
     return { body: body + (n === sections.length ? props : `<w:p><w:pPr>${props}</w:pPr></w:p>`), type };
   });
   const fontType = fonts ? '<Default Extension="odttf" ContentType="application/vnd.openxmlformats-officedocument.obfuscatedFont"/>' : '';

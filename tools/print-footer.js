@@ -27,31 +27,31 @@ function qrPath(url) {
   return { d: d.join(''), size: n + 2 * quiet };
 }
 
-/* The footer picture, 188 mm × 12 mm, bản nhẹ (21/12/2026): a hairline, the invitation in small grey text, the link and a QR
+/* The footer picture, 188 mm × 10 mm, bản nhẹ (21/12/2026): a hairline, the invitation in small grey text, the link and a QR
  * code about 1 cm wide. It sits once, after the last line of the page. */
 function footerSvg(url, lang = 'vi') {
   const label = url.replace(/^https:\/\//, '').replace(/\/$/, '');
   const prompt = lang === 'vi' ? 'Quét mã để xem lời giải và tài liệu cùng chủ đề: ' : 'Scan for solutions and more on this topic: ';
   const qr = qrPath(url);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="12mm" viewBox="0 0 188 12">` +
-    `<path d="M0 .1H188" stroke="#ddd" stroke-width=".15"/><g font-family="Arial, sans-serif" font-size="2.47" fill="#777">` +
-    `<text x="0" y="4.6">${xml(prompt)}<tspan fill="#2f6b4a">${xml(label)}</tspan></text></g>` +
-    `<g transform="translate(158 .6) scale(${(11 / qr.size).toFixed(5)})"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/>` +
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="10mm" viewBox="0 0 188 10">` +
+    `<path d="M0 .1H188" stroke="#ddd" stroke-width=".15"/><g font-family="Arial, sans-serif" font-size="2.3" fill="#777">` +
+    `<text x="0" y="4.2">${xml(prompt)}<tspan fill="#2f6b4a">${xml(label)}</tspan></text></g>` +
+    `<g transform="translate(179 .6) scale(${(9 / qr.size).toFixed(5)})"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/>` +
     `<path d="${qr.d}" fill="#333"/></g></svg>`;
 }
 
-/* The small yellow lemon (the same picture as at the foot of the site), 7 mm. */
+/* The small yellow lemon (the same picture as at the foot of the site), 5 mm. */
 function lemonSvg() {
   const svg = require('fs').readFileSync(require('path').join(__dirname, 'footer', 'lemon.svg'), 'utf8');
-  return svg.replace('<svg ', '<svg width="7mm" height="7mm" ');
+  return svg.replace('<svg ', '<svg width="5mm" height="5mm" ');
 }
 
 /* CSS for a standalone page: every printed page has the lemon in the bottom corner, and the QR footer comes once after the
  * last line (browsers with @page margin boxes show the lemon; the footer after the text prints everywhere). */
 function printFooterCss(url, lang = 'vi') {
   const data = (svg) => `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
-  return `@page{margin-bottom:14mm;@bottom-left{content:${data(lemonSvg())};vertical-align:middle;text-align:left}}` +
-    `@media print{body::after{content:${data(footerSvg(url, lang))};display:block;margin-top:6mm;break-inside:avoid}}`;
+  return `@page{margin-top:7mm;margin-bottom:9mm;@bottom-left{content:${data(lemonSvg())};vertical-align:middle;text-align:left}}` +
+    `@media print{body::after{content:${data(footerSvg(url, lang))};display:block;margin-top:4mm;break-inside:avoid}}`;
 }
 
 module.exports = { footerSvg, printFooterCss, qrPath };
