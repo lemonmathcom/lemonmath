@@ -12,16 +12,16 @@ minutes: 15
 
 The school library has $200$ books. The librarian says that $35\%$ of the books are comics. How many comics does the library have?
 
-You already know that $35\%$ means $35$ parts out of $100$ equal parts. But that gives only the share, not the number of books. We need to know how many books one part stands for. Once you can do that, you can also work out what you pay in a sale.
+You know that $35\%$ means $35$ parts out of $100$ equal parts. How many books does each part represent? Once you know that, you can find the number of comics. The same idea helps you work out how much to pay in a sale.
 
 ## Let's explore
 
-Let's break it down. Treat all $200$ books as $100\%$ and split them into $100$ equal parts. How many books are in one part?
+Imagine all $200$ books represent $100\%$. If you divide them into $100$ equal groups, how many books are in each group?
 
 - Share the books out evenly and each part is $1\%$: $200\div100=2$ (books).
 - $35\%$ is made of $35$ such parts, so we multiply the books in one part by the number of parts: $2\times35=70$ (books).
 
-So $35\%$ of $200$ is $70$. The library has $70$ comics, and our opening question has its answer.
+So $35\%$ of $200$ is $70$. That answers our question. The library has $70$ comics.
 
 :::graph On the number line: $200$ books are $100\%$ and $70$ books are $35\%$
 alt: A number line from 0 to 200 with the points 0, 70 and 200 marked, matching 0%, 35% and 100%
@@ -111,7 +111,7 @@ Many people slip here, so when you finish, ask yourself: does this answer make s
 - $a\%$ of $B$ is $a$ parts out of $100$ equal parts of $B$.
 - Method 1: $B\div100\times a$. Method 2: $B\times a\div100$. Both give the same result.
 - Quick facts: $50\%$ is a half (divide by $2$) and $25\%$ is a quarter (divide by $4$).
-- Discount problems: the discount is a percentage of the original price; the amount to pay is the original price minus the discount.
+- Find the discount as a percentage of the original price, then subtract it from the original price to see how much to pay.
 - The result is a number with a unit, so do not write $\%$ in it.
 
 Back to the question at the start: to find how many comics the library has, we find one part first and then take that many parts. Keep practising and both methods will soon feel natural.
@@ -228,7 +228,7 @@ Lan reads a book with $180$ pages. On the first day she reads $40\%$ of the page
 **What you need:** the pages read on day one are $40\%$ of $180$; the pages left are the total minus the pages read.
 
 **Steps:**
-1. What do we know? What is asked? The book has $180$ pages; we need the pages read and the pages left.
+1. The book has $180$ pages. Once you know how many pages you’ve read, how can you find how many are left?
 2. Find $40\%$ of $180$, then subtract the result from $180$.
 3. Check: add the two numbers you found and see whether you get $180$.
 

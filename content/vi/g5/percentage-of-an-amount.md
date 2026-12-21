@@ -12,16 +12,16 @@ minutes: 15
 
 Thư viện trường có $200$ quyển sách. $35\%$ số sách là truyện tranh. Thư viện có bao nhiêu quyển truyện tranh?
 
-Em đã biết $35\%$ nghĩa là $35$ phần trong $100$ phần bằng nhau. Nhưng mới biết tỉ lệ thì chưa biết số quyển. Ta cần tìm xem mỗi phần ứng với mấy quyển. Biết cách này, em còn tính được tiền phải trả khi mua hàng giảm giá.
+Em còn nhớ $35\%$ nghĩa là $35$ phần trong $100$ phần bằng nhau chứ? Để biết có bao nhiêu quyển truyện tranh, ta thử tìm xem mỗi phần ứng với mấy quyển sách. Em còn có thể dùng cách này để tính số tiền phải trả khi mua hàng giảm giá.
 
 ## Cùng khám phá
 
-Ta coi $200$ quyển là $100\%$ và chia thành $100$ phần bằng nhau. Mỗi phần có bao nhiêu quyển?
+Nếu coi cả $200$ quyển sách là $100\%$ rồi chia đều thành $100$ phần, mỗi phần sẽ có bao nhiêu quyển?
 
 - Cả số sách chia đều ra, mỗi phần là $1\%$: $200:100=2$ (quyển).
 - $35\%$ gồm $35$ phần như thế, nên ta lấy số quyển của một phần nhân với số phần: $2\times35=70$ (quyển).
 
-Vậy $35\%$ của $200$ là $70$. Thư viện có $70$ quyển truyện tranh, và câu hỏi đầu bài đã có lời đáp.
+Vậy $35\%$ của $200$ là $70$. Như vậy, thư viện có $70$ quyển truyện tranh.
 
 :::graph Trên tia số: $200$ quyển là $100\%$, còn $70$ quyển là $35\%$
 alt: Tia số từ 0 đến 200, đánh dấu các điểm 0, 70 và 200 ứng với 0%, 35% và 100%
@@ -111,7 +111,7 @@ Chỗ này nhiều bạn hay nhầm, nên làm xong em hãy tự hỏi: kết qu
 - $a\%$ của $B$ là $a$ phần trong $100$ phần bằng nhau của $B$.
 - Cách 1: $B:100\times a$. Cách 2: $B\times a:100$. Hai cách cho cùng kết quả.
 - Nhẩm nhanh: $50\%$ là một nửa (chia $2$), $25\%$ là một phần tư (chia $4$).
-- Bài giảm giá: số tiền được giảm là một phần trăm của giá gốc; số tiền phải trả là giá gốc trừ đi số tiền được giảm.
+- Em tính số tiền được giảm theo tỉ lệ phần trăm của giá gốc, rồi lấy giá gốc trừ đi số tiền được giảm để biết số tiền phải trả.
 - Kết quả là một số có đơn vị, không viết dấu $\%$.
 
 Quay lại câu hỏi ở đầu bài: muốn biết thư viện có bao nhiêu quyển truyện tranh, ta tìm một phần trước rồi lấy nhiều phần như thế. Em luyện thêm vài bài, hai cách tính sẽ quen tay dần.
@@ -226,7 +226,7 @@ Lan đọc một quyển truyện dày $180$ trang. Ngày đầu Lan đọc đư
 **Kiến thức:** số trang ngày đầu là $40\%$ của $180$; số trang chưa đọc là tổng số trang trừ số trang đã đọc.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì? Quyển truyện dày $180$ trang; hỏi số trang đã đọc và số trang chưa đọc.
+1. Quyển truyện có $180$ trang. Nếu biết số trang đã đọc, em sẽ tìm số trang chưa đọc bằng cách nào?
 2. Tìm $40\%$ của $180$, rồi lấy $180$ trừ kết quả.
 3. Thử lại: cộng hai số tìm được xem có đủ $180$ không.
 

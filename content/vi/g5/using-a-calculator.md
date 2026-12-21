@@ -13,11 +13,11 @@ minutes: 15
 
 Mẹ mua $4{,}75$ kg thịt, giá $135\,000$ đồng một ki-lô-gam (số liệu giả định). Hỏi mẹ phải trả bao nhiêu tiền?
 
-Phép nhân $4{,}75\times135\,000$ có nhiều chữ số nên tính tay khá lâu. Em hãy dùng máy tính cầm tay, và nhớ kiểm tra xem kết quả có hợp lí không.
+Nếu tính tay, phép nhân $4{,}75\times135\,000$ sẽ mất khá nhiều thời gian. Máy tính cầm tay giúp em tính nhanh, nhưng làm sao để biết kết quả có hợp lí không?
 
 ## Cùng khám phá
 
-Trên máy tính cầm tay có các phím chính sau:
+Em hãy tìm các phím sau trên máy tính cầm tay của mình:
 
 - các phím số từ **[0]** đến **[9]**;
 - phím dấu thập phân **[.]** (nhiều máy hiển thị dấu chấm thay cho dấu phẩy);
@@ -26,7 +26,7 @@ Trên máy tính cầm tay có các phím chính sau:
 
 Để tính $4{,}75\times135\,000$, em bấm lần lượt: **[4] [.] [7] [5] [×] [1] [3] [5] [0] [0] [0] [=]**. Màn hình hiện $641250$.
 
-Em ước lượng để kiểm tra: $4{,}75$ gần $5$ và $135\,000$ gần $130\,000$, mà $5\times130\,000=650\,000$, gần với $641\,250$. Kết quả hợp lí.
+Để kiểm tra, em thử ước lượng. Vì $4{,}75$ gần $5$ và $135\,000$ gần $130\,000$ nên ta nhẩm $5\times130\,000=650\,000$. Số này gần với $641\,250$, vậy kết quả hợp lí.
 
 ![Các phím để nhập 4,75 nhân 135 000 cho kết quả 641 250. Phép ước tính 5 nhân 130 000 cho 650 000, gần kết quả máy tính.](/assets/img/lesson-figures/using-a-calculator.svg)
 
@@ -139,7 +139,7 @@ Vậy chu vi là $78{,}5$ cm và diện tích khoảng $490{,}63\ \text{cm}^2$.
 
 - Máy tính có phím số, phím dấu thập phân, các phím phép tính, phím **[=]** và phím xóa.
 - Nhập số và phép tính đúng thứ tự của đề bài rồi bấm **[=]**.
-- Máy chỉ làm đúng điều em bấm, nên luôn ước lượng để kiểm tra kết quả.
+- Máy tính làm theo những gì em nhập. Hãy ước lượng để kiểm tra xem em có bấm nhầm không.
 - Làm tròn kết quả hiển thị theo yêu cầu của đề bài.
 - Tỉ số phần trăm của $a$ và $b$: tính $a:b$ rồi nhân với $100$.
 
@@ -224,7 +224,7 @@ Giả sử $1$ m dây thép giá $12\,750$ đồng. Hỏi mua $6{,}4$ m dây th�
 **Kiến thức:** số tiền bằng giá một mét nhân số mét.
 
 **Gợi ý các bước:**
-1. Đề cho biết gì? Hỏi gì?
+1. Giá mỗi mét và số mét là bao nhiêu?
 2. Dùng máy tính để nhân, rồi ước lượng để kiểm tra. Nhớ ghi đơn vị.
 
 ::solution
