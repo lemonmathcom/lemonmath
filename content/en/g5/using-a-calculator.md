@@ -13,11 +13,11 @@ minutes: 15
 
 Mum buys $4.75$ kg of meat at $135\,000$ dong per kilogram (made-up figures). How much does she have to pay?
 
-The multiplication $4.75\times135\,000$ has many digits, so it takes a while by hand. Use a calculator, and remember to check whether the result is reasonable.
+Working out $4.75\times135\,000$ by hand can take a while. A calculator makes it quicker, but how can you tell whether the answer makes sense?
 
 ## Let's explore
 
-A calculator has these main keys:
+Can you find these keys on your calculator?
 
 - the digit keys from **[0]** to **[9]**;
 - the decimal point key **[.]**;
@@ -26,7 +26,7 @@ A calculator has these main keys:
 
 To work out $4.75\times135\,000$, press in order: **[4] [.] [7] [5] [×] [1] [3] [5] [0] [0] [0] [=]**. The display shows $641250$.
 
-Now estimate to check: $4.75$ is close to $5$ and $135\,000$ is close to $130\,000$, and $5\times130\,000=650\,000$, which is close to $641\,250$. The result is reasonable.
+Try estimating to check your answer. Since $4.75$ is close to $5$ and $135\,000$ is close to $130\,000$, use $5\times130\,000=650\,000$. That’s close to $641\,250$, so the result looks reasonable.
 
 ![The keys for entering 4.75 times 135,000 give 641,250. The estimate of five times 130,000 is 650,000, close to the display.](/assets/img/lesson-figures/using-a-calculator.svg)
 
@@ -139,7 +139,7 @@ So the circumference is $78.5$ cm and the area is about $490.63\ \text{cm}^2$.
 
 - A calculator has digit keys, a decimal point key, the operation keys, the **[=]** key and a clear key.
 - Enter the numbers and operations in the order given in the problem, then press **[=]**.
-- A calculator only does what you press, so always estimate to check the result.
+- A calculator uses the numbers you enter. An estimate can help you spot a wrong key press.
 - Round the result on the display as the problem requires.
 - The percentage of $a$ out of $b$: work out $a\div b$, then multiply by $100$.
 
@@ -224,7 +224,7 @@ Suppose $1$ m of wire costs $12\,750$ dong. How much does $6.4$ m of this wire c
 **What you need:** the cost is the price per metre times the number of metres.
 
 **Steps:**
-1. What do we know? What is asked?
+1. What is the price per metre? How many metres are there?
 2. Use a calculator to multiply, then estimate to check. Remember the unit.
 
 ::solution

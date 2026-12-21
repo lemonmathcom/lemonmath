@@ -11,25 +11,25 @@ minutes: 25
 - Giải bài toán có lời văn về thể tích.
 :::
 
-Em có hai chiếc hộp hình hộp chữ nhật. Em xếp các khối lập phương nhỏ cạnh $1$ cm vào cho vừa kín từng hộp: hộp thứ nhất xếp được $24$ khối, hộp thứ hai xếp được $30$ khối.
+Em hãy hình dung hai chiếc hộp hình hộp chữ nhật. Em xếp các khối lập phương cạnh $1$ cm vừa kín từng hộp. Hộp thứ nhất đựng được $24$ khối, hộp thứ hai đựng được $30$ khối.
 
-Hộp nào chứa được nhiều hơn, và nhiều hơn bao nhiêu khối? Có đơn vị nào để đo mà không cần xếp từng khối không?
+Hộp nào đựng được nhiều hơn và nhiều hơn bao nhiêu khối? Em có thể dùng đơn vị nào để đo thể tích mỗi hộp?
 
 ## Thể tích của một hình
 
 ### Cùng khám phá
 
-Mỗi hình chiếm một phần không gian. Phần không gian đó là **thể tích** của hình. Muốn so sánh thể tích, em dùng những khối lập phương nhỏ bằng nhau để xếp: hình nào xếp được nhiều khối hơn thì có thể tích lớn hơn.
+Mỗi hình đều chiếm một phần không gian. Phần không gian ấy là **thể tích** của hình. Em hãy xếp vừa kín mỗi hình bằng những khối lập phương nhỏ bằng nhau. Hình nào cần nhiều khối hơn thì có thể tích lớn hơn.
 
-Với hai chiếc hộp: hộp thứ nhất có $24$ khối, hộp thứ hai có $30$ khối. Vì $30>24$ nên hộp thứ hai chứa được nhiều hơn, nhiều hơn $30-24=6$ khối.
+Quay lại hai chiếc hộp nhé. Hộp thứ nhất đựng được $24$ khối, hộp thứ hai đựng được $30$ khối. Vì $30>24$ nên hộp thứ hai đựng nhiều hơn hộp thứ nhất $30-24=6$ khối.
 
 :::definition Xăng-ti-mét khối
 Khối lập phương có cạnh $1$ cm có thể tích là **một xăng-ti-mét khối**, viết tắt là $1\ \text{cm}^3$. Nếu một hình được xếp vừa kín bằng $24$ khối như thế thì thể tích của hình đó là $24\ \text{cm}^3$.
 :::
 
-Khi các khối được xếp thành lớp, em không cần đếm từng khối: đếm số khối ở một hàng, nhân với số hàng để được số khối ở một lớp, rồi nhân với số lớp.
+Nếu các lớp giống nhau, em có cần đếm từng khối không? Em lấy số khối trong một hàng nhân với số hàng trong một lớp, rồi nhân với số lớp.
 
-**Kết nối.** Bài này giống bài đo diện tích: ở đó em đếm các ô vuông $1\ \text{cm}^2$, còn ở đây em đếm các khối lập phương $1\ \text{cm}^3$.
+**Kết nối.** Em còn nhớ cách đo diện tích bằng cách đếm các ô vuông $1\ \text{cm}^2$ không? Để đo thể tích, em đếm các khối lập phương $1\ \text{cm}^3$.
 
 ### Ví dụ
 
@@ -81,7 +81,7 @@ Khối lập phương cạnh $1$ dm cũng là khối lập phương cạnh $10$ 
 
 Vì sao $1\ \text{m}^3=1000\ \text{dm}^3$? Vì $1$ m $=10$ dm, nên khối lập phương cạnh $1$ m xếp được $10\times10\times10=1000$ khối $1\ \text{dm}^3$. Tương tự, $1$ m $=100$ cm nên $1\ \text{m}^3=100\times100\times100=1\,000\,000\ \text{cm}^3$.
 
-Đổi từ đơn vị lớn sang đơn vị bé thì nhân với $1000$, đổi từ đơn vị bé sang đơn vị lớn thì chia cho $1000$.
+Với hai đơn vị liền nhau, em nhân với $1000$ khi đổi từ lớn sang bé và chia cho $1000$ khi đổi từ bé sang lớn.
 
 ### Ví dụ
 
@@ -156,15 +156,15 @@ Vì $1200\ \text{dm}^3=1\ \text{m}^3\ 200\ \text{dm}^3$ nên tổng là $4\ \tex
 
 ## Tóm tắt
 
-- Thể tích của một hình là phần không gian hình đó chiếm; có thể so sánh bằng cách đếm khối lập phương nhỏ bằng nhau.
+- Thể tích cho biết một hình chiếm bao nhiêu không gian. Em có thể so sánh thể tích bằng cách đếm các khối lập phương bằng nhau xếp vừa kín mỗi hình.
 - $1\ \text{cm}^3$, $1\ \text{dm}^3$, $1\ \text{m}^3$ là thể tích các khối lập phương cạnh $1$ cm, $1$ dm, $1$ m.
 - Hai đơn vị đo thể tích liền nhau hơn kém nhau $1000$ lần: $1\ \text{dm}^3=1000\ \text{cm}^3$ và $1\ \text{m}^3=1000\ \text{dm}^3$.
 - $1\ \text{dm}^3=1$ lít.
-- Muốn so sánh hoặc tính với các số đo khác đơn vị, em đưa về cùng một đơn vị.
+- Trước khi so sánh hoặc tính toán, em hãy đổi các số đo thể tích về cùng một đơn vị.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi cạnh của khối lập phương một đề-xi-mét dài bao nhiêu xăng-ti-mét?
+**Gợi ý cho bài đầu.** Nếu mỗi cạnh của khối lập phương dài một đề-xi-mét thì cạnh đó dài bao nhiêu xăng-ti-mét?
 
 :::exercise
 Số?
@@ -174,8 +174,8 @@ a) $6\ \text{dm}^3=?\ \text{cm}^3$; b) $9000\ \text{cm}^3=?\ \text{dm}^3$; c) $4
 **Kiến thức:** hai đơn vị đo thể tích liền nhau hơn kém nhau $1000$ lần.
 
 **Gợi ý các bước:**
-1. Đổi từ đơn vị lớn sang bé thì nhân, từ bé sang lớn thì chia.
-2. Chú ý số nhân hoặc chia là $1000$.
+1. Đổi sang đơn vị bé hơn liền kề thì nhân, sang đơn vị lớn hơn liền kề thì chia.
+2. Em nhân hoặc chia cho $1000$.
 
 ::solution
 Bài giải
