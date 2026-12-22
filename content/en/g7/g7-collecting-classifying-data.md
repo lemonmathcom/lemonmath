@@ -13,7 +13,7 @@ minutes: 40
 
 Class 7A has $40$ pupils. Their form teacher wants to know how everyone gets to school, so that the class can talk about bicycle parking and arrival times. She hands out a slip and each pupil writes exactly one answer: on foot, by bicycle, by bus, or on a motorbike driven by a parent. When the slips come back she counts: on foot $4$, bicycle $12$, bus $8$, motorbike $16$ (made-up data).
 
-Those four numbers answer the question, but they are not easy to take in at a glance. Suppose she wants the whole class to see at once "out of every $10$ pupils, how many are taken by a parent". How should she show it? This lesson has two halves. The first is about collecting and sorting data so that it can be trusted. The second introduces a chart that shows the share each group takes of the whole.
+Can you tell at a glance how many pupils out of every $10$ get a lift to school on a motorbike? Let’s sort the replies, check the figures and draw a pie chart to see what share of the class each group represents.
 
 ## Collecting and classifying data
 
@@ -23,7 +23,7 @@ Those four numbers answer the question, but they are not easy to take in at a gl
 
 ### Two kinds of data
 
-Look again at the teacher's slip. One column says "way of getting to school": on foot, bicycle, bus… Another column says "number of pupils": $4$, $12$, $8$, $16$. What is the difference? We can add $4+12+8+16$ to get the class size, but adding "bicycle" to "bus" means nothing. That difference is how we classify data.
+Try recording the results in two columns. Under “How pupils get to school”, write on foot, by bicycle, by bus and by motorbike. Under “Number of pupils”, write $4$, $12$, $8$ and $16$ in that order. Why does adding $4+12+8+16$ give us the class size, while adding “bicycle” and “bus” makes no sense? That distinction helps us classify the data.
 
 :::definition Qualitative and quantitative data
 - **Qualitative data** is not numerical: it describes a quality or puts each item in a category (favourite sport, colour, grade).
@@ -72,7 +72,7 @@ d) A grade is the name of a level, not a number, so this is qualitative data.
 So a) and d) are qualitative; b) and c) are quantitative.
 :::
 
-Once the data is classified, we should check whether it can be used.
+Once you have sorted the data, check whether the figures make sense and help you answer the original question.
 
 :::example Reasonable data
 Hà wants to find out the favourite sport of the $800$ pupils in her school.
@@ -154,7 +154,7 @@ The percentages of all the groups add up to $100\%$, and the angles at the centr
 
 **Why is this true?** The whole circle stands for all $N$ items, that is $360^\circ$ and $100\%$. A group that makes up $\dfrac{n}{N}$ of the data also makes up $\dfrac{n}{N}$ of the circle, so its angle is $\dfrac{n}{N}\cdot360^\circ$. Since $360\div100=3.6$, there is a quick conversion: **the angle at the centre equals the percentage times $3.6^\circ$**. For example $25\%$ gives $25\cdot3.6^\circ=90^\circ$, exactly a quarter of the circle.
 
-Here is the pie chart for Class 7A. The first radius points straight up and we go clockwise.
+Look at the pie chart for Class 7A. Start with the radius pointing straight up and draw the sectors in turn, working clockwise.
 
 :::diagram How the $40$ pupils of Class 7A get to school
 alt: A pie chart with four sectors: on foot 10 per cent, bicycle 30 per cent, bus 20 per cent, motorbike 40 per cent; the motorbike sector is the largest
@@ -319,7 +319,7 @@ So a) the percentages are $35\%$; $25\%$; $20\%$; $15\%$; $5\%$ and the angles a
 - The percentage of a group is $\dfrac{n}{N}\cdot100\%$; its angle at the centre is $\dfrac{n}{N}\cdot360^\circ$, or the percentage times $3.6^\circ$.
 - In a pie chart the percentages add up to $100\%$ and the angles at the centre add up to $360^\circ$.
 
-Back to the form teacher's question: the motorbike sector of Class 7A has an angle of $144^\circ$ and makes up $40\%$, which means that out of every $10$ pupils, $4$ are taken to school on a motorbike. A bar chart shows how many; a pie chart shows what share, and the two views complete each other. In the next lesson we follow how data changes over time with line graphs. Do a few of the exercises so that these calculations become routine.
+In the pie chart for Class 7A, the motorbike sector has a central angle of $144^\circ$ and covers $40\%$ of the circle. So out of every $10$ pupils, $4$ get a lift to school on a motorbike. A bar chart makes it easy to compare the numbers in each group. A pie chart shows each group’s share of the class. In the next lesson, we’ll use a line graph to track changes over time.
 
 ## Practice
 
@@ -340,7 +340,7 @@ d) The musical instrument each pupil would like to learn.
 **What you need:** counts and measurements are quantitative; names and qualities are qualitative.
 
 **Steps:**
-1. For each part ask: is each pupil's answer a number or a name?
+1. Imagine an answer to each question. Does it name something, give a count or report a measurement?
 2. Part b) counts books, part c) measures time.
 
 ::solution

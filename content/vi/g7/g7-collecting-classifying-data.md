@@ -13,7 +13,7 @@ minutes: 40
 
 Lớp 7A có $40$ bạn. Cô chủ nhiệm muốn biết các bạn đến trường bằng cách nào để bàn chuyện chỗ để xe và giờ vào lớp. Cô phát phiếu, mỗi bạn ghi đúng một cách: đi bộ, xe đạp, xe buýt hoặc được bố mẹ đưa bằng xe máy. Thu phiếu về, cô đếm được: đi bộ $4$ bạn, xe đạp $12$ bạn, xe buýt $8$ bạn, xe máy $16$ bạn (số liệu giả định).
 
-Bốn con số ấy đủ để trả lời, nhưng chưa dễ nhìn. Nếu cô muốn cả lớp thấy ngay "cứ $10$ bạn thì có mấy bạn được bố mẹ đưa đi", ta nên trình bày thế nào? Bài này có hai nửa. Nửa đầu bàn chuyện dữ liệu được thu thập và sắp xếp ra sao để đáng tin. Nửa sau giới thiệu một loại biểu đồ cho thấy phần của mỗi nhóm trong cả tập thể.
+Nếu chỉ nhìn vào bốn số vừa đếm được, bạn có biết ngay cứ $10$ bạn thì có mấy bạn được bố mẹ chở bằng xe máy không? Ta thử sắp xếp các câu trả lời, kiểm tra lại số liệu rồi vẽ biểu đồ hình quạt tròn để xem mỗi nhóm chiếm bao nhiêu phần của cả lớp.
 
 ## Thu thập và phân loại dữ liệu
 
@@ -23,7 +23,7 @@ Bốn con số ấy đủ để trả lời, nhưng chưa dễ nhìn. Nếu cô 
 
 ### Hai loại dữ liệu
 
-Hãy nhìn lại tấm phiếu của cô. Cột "cách đến trường" ghi chữ: đi bộ, xe đạp, xe buýt… Còn cột "số bạn" ghi số: $4$, $12$, $8$, $16$. Hai kiểu thông tin này khác nhau ở chỗ nào? Ta có thể cộng $4+12+8+16$ để ra sĩ số, nhưng cộng "xe đạp" với "xe buýt" thì chẳng có nghĩa gì. Sự khác nhau đó là cơ sở để phân loại dữ liệu.
+Bạn thử ghi kết quả kiểm đếm vào hai cột. Cột “Cách đến trường” có các tên gọi như đi bộ, xe đạp, xe buýt, xe máy. Cột “Số bạn” ghi lần lượt $4$, $12$, $8$, $16$. Vì sao ta cộng được $4+12+8+16$ để tìm sĩ số, còn cộng “xe đạp” với “xe buýt” lại chẳng có nghĩa gì? Chính sự khác biệt ấy giúp ta phân loại dữ liệu.
 
 :::definition Dữ liệu định tính và dữ liệu định lượng
 - **Dữ liệu định tính** không phải là số: nó cho biết một tính chất, thuộc về một loại (môn thể thao yêu thích, màu sắc, học lực).
@@ -72,7 +72,7 @@ d) Học lực là tên các mức (Tốt, Khá…), không phải số, nên đ
 Vậy a) và d) là dữ liệu định tính; b) và c) là dữ liệu định lượng.
 :::
 
-Phân loại xong, ta nên kiểm tra xem dữ liệu có dùng được không.
+Sau khi phân loại, bạn hãy kiểm tra xem các số liệu có hợp lí và có giúp trả lời câu hỏi ban đầu không.
 
 :::example Tính hợp lí của dữ liệu
 Hà muốn biết môn thể thao yêu thích của $800$ học sinh trong trường.
@@ -154,7 +154,7 @@ Tổng các tỉ lệ phần trăm của mọi nhóm bằng $100\%$, và tổng 
 
 **Vì sao đúng?** Cả hình tròn ứng với cả $N$ phần tử, tức là $360^\circ$ và $100\%$. Nhóm chiếm $\dfrac{n}{N}$ của cả tập thì cũng chiếm $\dfrac{n}{N}$ của hình tròn, nên góc ở tâm là $\dfrac{n}{N}\cdot360^\circ$. Vì $360:100=3{,}6$, ta còn có cách đổi nhanh: **góc ở tâm bằng tỉ lệ phần trăm nhân $3{,}6^\circ$**. Chẳng hạn $25\%$ ứng với $25\cdot3{,}6^\circ=90^\circ$, đúng bằng một phần tư hình tròn.
 
-Đây là biểu đồ hình quạt tròn của lớp 7A. Mình chọn cách vẽ bán kính đầu tiên thẳng đứng, đi theo chiều kim đồng hồ.
+Bạn hãy nhìn biểu đồ hình quạt tròn của lớp 7A. Bắt đầu từ bán kính hướng thẳng lên trên, ta lần lượt vẽ các hình quạt theo chiều kim đồng hồ.
 
 :::diagram Cách đến trường của $40$ học sinh lớp 7A
 alt: Biểu đồ hình quạt tròn gồm bốn hình quạt: đi bộ 10 phần trăm, xe đạp 30 phần trăm, xe buýt 20 phần trăm, xe máy 40 phần trăm; hình quạt xe máy lớn nhất
@@ -319,7 +319,7 @@ Vậy a) các tỉ lệ là $35\%$; $25\%$; $20\%$; $15\%$; $5\%$ và các góc 
 - Tỉ lệ phần trăm của nhóm là $\dfrac{n}{N}\cdot100\%$; góc ở tâm là $\dfrac{n}{N}\cdot360^\circ$, hay tỉ lệ phần trăm nhân $3{,}6^\circ$.
 - Trong biểu đồ hình quạt tròn, tổng các tỉ lệ phần trăm bằng $100\%$ và tổng các góc ở tâm bằng $360^\circ$.
 
-Quay lại câu hỏi của cô chủ nhiệm: hình quạt xe máy của lớp 7A có góc ở tâm $144^\circ$, chiếm $40\%$, nghĩa là cứ $10$ bạn thì có $4$ bạn được bố mẹ đưa bằng xe máy. Biểu đồ cột cho ta thấy số lượng; biểu đồ hình quạt cho ta thấy tỉ lệ, và hai cách nhìn bổ sung cho nhau. Bài sau, ta sẽ theo dõi sự thay đổi của dữ liệu theo thời gian bằng biểu đồ đoạn thẳng. Bạn hãy làm vài bài luyện tập để các phép tính này thành thói quen.
+Trên biểu đồ của lớp 7A, hình quạt biểu thị nhóm đi xe máy có góc ở tâm $144^\circ$ và chiếm $40\%$ hình tròn. Vậy cứ $10$ bạn thì có $4$ bạn được bố mẹ chở bằng xe máy. Nếu muốn so sánh số bạn ở từng nhóm, bạn có thể vẽ biểu đồ cột. Nếu muốn biết mỗi nhóm chiếm bao nhiêu phần của cả lớp, bạn hãy thử vẽ biểu đồ hình quạt tròn. Sang bài sau, ta sẽ dùng biểu đồ đoạn thẳng để theo dõi sự thay đổi theo thời gian.
 
 ## Luyện tập
 
@@ -340,7 +340,7 @@ d) Loại nhạc cụ mỗi bạn muốn học.
 **Kiến thức:** dữ liệu là số đếm hoặc số đo thì định lượng; dữ liệu là tên gọi, tính chất thì định tính.
 
 **Gợi ý các bước:**
-1. Với mỗi câu, tự hỏi: câu trả lời của mỗi bạn là một số hay một cái tên?
+1. Với từng câu hỏi, bạn thử hình dung một câu trả lời. Bạn vừa nêu một tên gọi hay một số đếm, số đo?
 2. Câu b) đếm số quyển, câu c) đo thời gian.
 
 ::solution
