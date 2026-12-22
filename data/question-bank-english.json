@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53484,
+  "questionCount": 53489,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64140,6 +64140,12 @@
     "c7788eb0ecad17b67b4ad0ab": {"source":"[[LM0]]Tam giác [[LM1]] có [[LM2]] và [[LM3]]. Số đo góc [[LM4]] là bao nhiêu?[[LM5]]\n","en":"[[LM0]]In triangle [[LM1]], [[LM2]] and [[LM3]]. What is the measure of angle [[LM4]]?[[LM5]]\n"},
     "4f7ebc8cc4e0af31fabab7ac": {"source":"[[LM0]]Tổng ba góc trong tam giác bằng [[LM1]] nên [[LM2]].[[LM3]]\n","en":"[[LM0]]The interior angles of a triangle add up to [[LM1]], so [[LM2]].[[LM3]]\n"},
     "9c16ae5225ba9f343d97ee8d": {"source":"[[LM0]]Giá trị của [[LM1]] trong đẳng thức [[LM2]] là bao nhiêu?[[LM3]]\n","en":"[[LM0]]What is the value of [[LM1]] in the equation [[LM2]]?[[LM3]]\n"},
-    "83c10dfe93256d79c58c249d": {"source":"[[LM0]]Nhân hai vế với [[LM1]] ta được [[LM2]].[[LM3]]\n","en":"[[LM0]]Multiplying both sides by [[LM1]] gives [[LM2]].[[LM3]]\n"}
+    "83c10dfe93256d79c58c249d": {"source":"[[LM0]]Nhân hai vế với [[LM1]] ta được [[LM2]].[[LM3]]\n","en":"[[LM0]]Multiplying both sides by [[LM1]] gives [[LM2]].[[LM3]]\n"},
+    "f2a3560c23d842bc1695e682": {"source":"[[LM0]]Đa thức [[LM1]] tại [[LM2]] có giá trị là[[LM3]]\n","en":"[[LM0]]What is the value of the polynomial [[LM1]] at [[LM2]]?[[LM3]]\n"},
+    "8732d80b7e7d274586e051d9": {"source":"[[LM0]]Vì [[LM1]], biểu thức có nghĩa khi [[LM2]], tức là [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]], the expression is defined when [[LM2]], that is, [[LM3]].[[LM4]]\n"},
+    "fbf28c47e44af96c9bc86186": {"source":"[[LM0]]Rút gọn biểu thức [[LM1]] (với [[LM2]]) ta được[[LM3]]\n","en":"[[LM0]]Simplify [[LM1]] given that [[LM2]].[[LM3]]\n"},
+    "ffa5e9b04bbe44abf94f5da0": {"source":"[[LM0]]Hệ phương trình [[LM1]] có nghiệm [[LM2]], khi đó [[LM3]] có giá trị bằng[[LM4]]\n","en":"[[LM0]]The system [[LM1]] has solution [[LM2]]. What is the value of [[LM3]]?[[LM4]]\n"},
+    "8d48ccdc869015bd4b3cddef": {"source":"[[LM0]]Số nguyên [[LM1]] lớn nhất thỏa mãn [[LM2]] là[[LM3]]\n","en":"[[LM0]]What is the largest integer [[LM1]] satisfying [[LM2]]?[[LM3]]\n"},
+    "2f6598e7b63c8675d8720a26": {"source":"[[LM0]][[LM1]]. Số nguyên lớn nhất là [[LM2]].[[LM3]]\n","en":"[[LM0]][[LM1]]. The largest integer satisfying this inequality is [[LM2]].[[LM3]]\n"}
   }
 }

@@ -3911,6 +3911,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "8ad99be2083aaddff7387e6637c26e11792a817b"
+  },
+  "scqeo4": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 8 năm học 2025–2026 – Trường THCS Phương Đông",
+   "source": "Trường THCS Phương Đông",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "1cda8ed87b439ffd2fd4aa17afeb7305c6ad4082"
+  },
+  "kjjosk": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 9 năm học 2024–2025 – Trường THCS Mỹ Tiến",
+   "source": "Trường THCS Mỹ Tiến",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "072020942d8abb570db8c142ffeb4eb0462ebe43"
   }
  },
  "questions": [
@@ -53335,6 +53351,111 @@
    "answer": "C",
    "solution": "Nhân hai vế với $-15$ ta được $x=(-15)\\cdot\\frac{-1}{5}=3$.",
    "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "scqeo4",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Đa thức $A = 2x - 3y$ tại $x = 1, y = -3$ có giá trị là",
+   "options": [
+    "$8$",
+    "$-8$",
+    "$11$",
+    "$-11$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 1, y = -3$ vào $A$: $A = 2(1) - 3(-3) = 2 + 9 = 11$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kjjosk",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Biểu thức $\\sqrt{\\frac{2024}{x-5}}$ có nghĩa khi",
+   "options": [
+    "$x\\ge 5$.",
+    "$x\\le 5$.",
+    "$x>-5$.",
+    "$x>5$."
+   ],
+   "answer": "D",
+   "solution": "Vì $2024>0$, biểu thức có nghĩa khi $x-5>0$, tức là $x>5$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kjjosk",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức $\\sqrt{4a^2b^2}$ (với $a\\ge 0; b<0$) ta được",
+   "options": [
+    "$2ab$.",
+    "$-2ab$.",
+    "$-16ab$.",
+    "$16ab$."
+   ],
+   "answer": "B",
+   "solution": "$\\sqrt{4a^2b^2}=2|ab|=-2ab$ vì $ab\\le 0$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kjjosk",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình $\\begin{cases}3x+2y=7\\\\2x-3y=-4\\end{cases}$ có nghiệm $(x_0;y_0)$, khi đó $2x_0-3y_0$ có giá trị bằng",
+   "options": [
+    "$3$.",
+    "$4$.",
+    "$-4$.",
+    "$0$."
+   ],
+   "answer": "C",
+   "solution": "Từ phương trình thứ hai, $2x_0-3y_0=-4$.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kjjosk",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Bất phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Số nguyên $x$ lớn nhất thỏa mãn $-2x-4\\ge 0$ là",
+   "options": [
+    "$x=-3$.",
+    "$x=-2$.",
+    "$x=-1$.",
+    "$x=2$."
+   ],
+   "answer": "B",
+   "solution": "$-2x\\ge 4\\Rightarrow x\\le -2$. Số nguyên lớn nhất là $-2$.",
+   "lesson": "g9/linear-inequalities-one-unknown",
    "levels": [
     "TH"
    ]
