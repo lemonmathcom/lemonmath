@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53500,
+  "questionCount": 53513,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64164,6 +64164,21 @@
     "805c28558e45cdbc79f9f73a": {"source":"[[LM0]]Cho biểu thức: [[LM1]]. Giá trị của biểu thức [[LM2]] tại [[LM3]] là:[[LM4]]\n","en":"[[LM0]]Given [[LM1]], what is the value of [[LM2]] when [[LM3]]?[[LM4]]\n"},
     "3d0179c196fe7e4533f1871b": {"source":"[[LM0]]Từ tỉ lệ thức: [[LM1]]. Suy ra:[[LM2]]\n","en":"[[LM0]]Which equation follows from the proportion [[LM1]]?[[LM2]]\n"},
     "5b5c36845a574a588c14c9a6": {"source":"[[LM0]]Vì [[LM1]] tỉ lệ nghịch với [[LM2]] nên [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] varies inversely with [[LM2]], we have [[LM3]].[[LM4]]\n"},
-    "d28f15acc99085c4363e506d": {"source":"[[LM0]][[LM1]] yến [[LM2]] tạ. Số tấn gạo thu được là [[LM3]] (tấn).[[LM4]]\n","en":"[[LM0]][[LM1]] ten-kilogram units [[LM2]] quintals. The amount of milled rice obtained is [[LM3]] tonnes.[[LM4]]\n"}
+    "d28f15acc99085c4363e506d": {"source":"[[LM0]][[LM1]] yến [[LM2]] tạ. Số tấn gạo thu được là [[LM3]] (tấn).[[LM4]]\n","en":"[[LM0]][[LM1]] ten-kilogram units [[LM2]] quintals. The amount of milled rice obtained is [[LM3]] tonnes.[[LM4]]\n"},
+    "c6202d20fd6fb1fd5c385502": {"source":"Đề kiểm tra cuối học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Phòng GD&ĐT thành phố Thanh Hóa","en":"Grade [[LM0]] Mathematics Final Exam, Semester II, School Year [[LM1]]–[[LM2]] – Thanh Hóa City Division of Education and Training"},
+    "4b066624c49c63a79d39285c": {"source":"Đề lẻ · Câu [[LM0]]","en":"Odd-numbered form · Question [[LM0]]"},
+    "018ac12f3d982f7b8d095200": {"source":"[[LM0]]Phân số thập phân [[LM1]] được viết dưới dạng số thập phân là số nào?[[LM2]]\n","en":"[[LM0]]What is the decimal representation of the fraction [[LM1]]?[[LM2]]\n"},
+    "2973557168bb234a037566b1": {"source":"[[LM0]]Chia cho [[LM1]] bằng cách dịch dấu phẩy sang trái hai chữ số, ta được [[LM2]].[[LM3]]\n","en":"[[LM0]]To divide by [[LM1]], move the decimal point two places to the left to obtain [[LM2]].[[LM3]]\n"},
+    "1bb25d519073f4b28ac2f6ce": {"source":"[[LM0]]Làm tròn số [[LM1]] đến hàng phần trăm, ta được số nào?[[LM2]]\n","en":"[[LM0]]What is [[LM1]] rounded to the nearest hundredth?[[LM2]]\n"},
+    "ed6676e40e808f9d5aa3de77": {"source":"[[LM0]]Chữ số hàng phần nghìn là [[LM1]] nên tăng chữ số hàng phần trăm từ [[LM2]] lên [[LM3]], được [[LM4]].[[LM5]]\n","en":"[[LM0]]The thousandths digit is [[LM1]], so increase the hundredths digit from [[LM2]] to [[LM3]] to obtain [[LM4]].[[LM5]]\n"},
+    "fcc6ecaeb7bec3523600086d": {"source":"[[LM0]]Biết [[LM1]] của số [[LM2]] bằng [[LM3]]. Giá trị của [[LM4]] là bao nhiêu?[[LM5]]\n","en":"[[LM0]]If [[LM1]] of [[LM2]] equals [[LM3]], what is the value of [[LM4]]?[[LM5]]\n"},
+    "2f9ad179e96c6f3da821a067": {"source":"[[LM0]]Điểm [[LM1]] nằm giữa hai điểm [[LM2]] và [[LM3]]. Hãy chọn đẳng thức đúng.[[LM4]]\n","en":"[[LM0]]Point [[LM1]] lies between [[LM2]] and [[LM3]]. Which equation is correct?[[LM4]]\n"},
+    "76372fbd0b02b23901c2bf04": {"source":"[[LM0]]Vì [[LM1]] nằm giữa [[LM2]] và [[LM3]] nên tổng độ dài hai đoạn [[LM4]] và [[LM5]] bằng [[LM6]].[[LM7]]\n","en":"[[LM0]]Since [[LM1]] lies between [[LM2]] and [[LM3]], the lengths of [[LM4]] and [[LM5]] add up to [[LM6]].[[LM7]]\n"},
+    "4d0b32bb3d71ed954855b4bc": {"source":"[[LM0]]Bỏ dấu ngoặc, ta được [[LM1]].[[LM2]]\n","en":"[[LM0]]Removing the parentheses gives [[LM1]].[[LM2]]\n"},
+    "b58cbbd7bf0b690e8c06982a": {"source":"Đề chẵn · Câu [[LMONE0]]","en":"Even-numbered form · Question [[LMONE0]]"},
+    "7d96822235d39ae4af81a5c6": {"source":"[[LM0]]Số nghịch đảo của [[LM1]] là số nào?[[LM2]]\n","en":"[[LM0]]What is the reciprocal of [[LM1]]?[[LM2]]\n"},
+    "4b51216a9673992ba8337837": {"source":"[[LM0]]Đổi chỗ tử và mẫu, ta được [[LM1]].[[LM2]]\n","en":"[[LM0]]Interchanging the numerator and denominator gives [[LM1]].[[LM2]]\n"},
+    "c9a68eb97ec485058dcb3bf5": {"source":"Đề chẵn · Câu [[LM0]]","en":"Even-numbered form · Question [[LM0]]"},
+    "a4f9bda055408b92ef6266b1": {"source":"[[LM0]]Cho [[LM1]] là trung điểm của đoạn thẳng [[LM2]], biết [[LM3]]. Độ dài đoạn [[LM4]] là bao nhiêu?[[LM5]]\n","en":"[[LM0]]Point [[LM1]] is the midpoint of segment [[LM2]], and [[LM3]]. What is the length of segment [[LM4]]?[[LM5]]\n"}
   }
 }

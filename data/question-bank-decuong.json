@@ -3943,6 +3943,14 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "87a547b922a525bb0379adf26b95a5d8ad5800db"
+  },
+  "xnbio5": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 6 năm học 2023–2024 – Phòng GD&ĐT thành phố Thanh Hóa",
+   "source": "Phòng GD&ĐT thành phố Thanh Hóa",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "39fa9a705c0ce08558edd3208af4d14b93529b78"
   }
  },
  "questions": [
@@ -53703,6 +53711,279 @@
    "answer": "C",
    "solution": "$B=2^3+3\\cdot(-3)^2-20=8+27-20=15$.",
    "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-le-cau-2",
+   "title": "Đề lẻ · Câu 2",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Viết hỗn số $-4\\frac{3}{5}$ dưới dạng phân số.",
+   "options": [
+    "$\\frac{-17}{7}$",
+    "$\\frac{-23}{5}$",
+    "$\\frac{23}{7}$",
+    "$\\frac{17}{7}$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $-4\\frac{3}{5}=-\\frac{4\\cdot5+3}{5}=-\\frac{23}{5}$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-le-cau-3",
+   "title": "Đề lẻ · Câu 3",
+   "skill": "Số thập phân. Tính toán với số thập phân",
+   "variant": false,
+   "prompt": "Phân số thập phân $\\frac{-409}{100}$ được viết dưới dạng số thập phân là số nào?",
+   "options": [
+    "$-409$",
+    "$-40{,}9$",
+    "$-0{,}409$",
+    "$-4{,}09$"
+   ],
+   "answer": "D",
+   "solution": "Chia cho $100$ bằng cách dịch dấu phẩy sang trái hai chữ số, ta được $-4{,}09$.",
+   "lesson": "g6/decimal-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-le-cau-4",
+   "title": "Đề lẻ · Câu 4",
+   "skill": "Làm tròn và ước lượng",
+   "variant": false,
+   "prompt": "Làm tròn số $45{,}12509$ đến hàng phần trăm, ta được số nào?",
+   "options": [
+    "$45{,}12$",
+    "$45{,}125$",
+    "$45{,}13$",
+    "$45{,}11$"
+   ],
+   "answer": "C",
+   "solution": "Chữ số hàng phần nghìn là $5$ nên tăng chữ số hàng phần trăm từ $2$ lên $3$, được $45{,}13$.",
+   "lesson": "g6/rounding-and-estimating",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-le-cau-6",
+   "title": "Đề lẻ · Câu 6",
+   "skill": "Một số bài toán về tỉ số và tỉ số phần trăm",
+   "variant": false,
+   "prompt": "Biết $40\\%$ của số $a$ bằng $900$. Giá trị của $a$ là bao nhiêu?",
+   "options": [
+    "$36$",
+    "$2250$",
+    "$22{,}5$",
+    "$360$"
+   ],
+   "answer": "B",
+   "solution": "Vì $0{,}4a=900$ nên $a=900:0{,}4=2250$.",
+   "lesson": "g6/ratio-percentage-problems",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-le-cau-8",
+   "title": "Đề lẻ · Câu 8",
+   "skill": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+   "variant": false,
+   "prompt": "Điểm $K$ nằm giữa hai điểm $A$ và $B$. Hãy chọn đẳng thức đúng.",
+   "options": [
+    "$AK+KB=AB$",
+    "$AB+BK=AK$",
+    "$KA+AB=KB$",
+    "$AK-BK=AB$"
+   ],
+   "answer": "A",
+   "solution": "Vì $K$ nằm giữa $A$ và $B$ nên tổng độ dài hai đoạn $AK$ và $KB$ bằng $AB$.",
+   "lesson": "g6/line-segments",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-le-cau-11",
+   "title": "Đề lẻ · Câu 11",
+   "skill": "Phép cộng và phép trừ phân số",
+   "variant": false,
+   "prompt": "Tính $\\frac{1}{29}-\\left(\\frac{-1}{3}+\\frac{1}{29}\\right)$.",
+   "options": [
+    "$\\frac{-1}{3}$",
+    "$\\frac{35}{87}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{-23}{87}$"
+   ],
+   "answer": "C",
+   "solution": "Bỏ dấu ngoặc, ta được $\\frac{1}{29}+\\frac{1}{3}-\\frac{1}{29}=\\frac{1}{3}$.",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-chan-cau-1",
+   "title": "Đề chẵn · Câu 1",
+   "skill": "Phép nhân và phép chia phân số",
+   "variant": false,
+   "prompt": "Số nghịch đảo của $\\frac{-9}{11}$ là số nào?",
+   "options": [
+    "$\\frac{-9}{11}$",
+    "$\\frac{11}{9}$",
+    "$\\frac{-11}{9}$",
+    "$\\frac{9}{11}$"
+   ],
+   "answer": "C",
+   "solution": "Đổi chỗ tử và mẫu, ta được $\\frac{11}{-9}=-\\frac{11}{9}$.",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-chan-cau-2",
+   "title": "Đề chẵn · Câu 2",
+   "skill": "So sánh phân số. Hỗn số dương",
+   "variant": false,
+   "prompt": "Viết hỗn số $-5\\frac{11}{13}$ dưới dạng phân số.",
+   "options": [
+    "$\\frac{-76}{13}$",
+    "$\\frac{-54}{13}$",
+    "$\\frac{76}{13}$",
+    "$\\frac{-55}{13}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $-5\\frac{11}{13}=-\\frac{5\\cdot13+11}{13}=-\\frac{76}{13}$.",
+   "lesson": "g6/comparing-fractions-mixed-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-chan-cau-3",
+   "title": "Đề chẵn · Câu 3",
+   "skill": "Số thập phân. Tính toán với số thập phân",
+   "variant": false,
+   "prompt": "Phân số thập phân $\\frac{-537}{100}$ được viết dưới dạng số thập phân là số nào?",
+   "options": [
+    "$-537$",
+    "$-53{,}7$",
+    "$-5{,}37$",
+    "$-0{,}537$"
+   ],
+   "answer": "C",
+   "solution": "Chia cho $100$ bằng cách dịch dấu phẩy sang trái hai chữ số, ta được $-5{,}37$.",
+   "lesson": "g6/decimal-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-chan-cau-4",
+   "title": "Đề chẵn · Câu 4",
+   "skill": "Làm tròn và ước lượng",
+   "variant": false,
+   "prompt": "Làm tròn số $218{,}145011$ đến hàng phần trăm, ta được số nào?",
+   "options": [
+    "$200$",
+    "$218{,}15$",
+    "$218{,}13$",
+    "$218{,}14$"
+   ],
+   "answer": "B",
+   "solution": "Chữ số hàng phần nghìn là $5$ nên tăng chữ số hàng phần trăm từ $4$ lên $5$, được $218{,}15$.",
+   "lesson": "g6/rounding-and-estimating",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-chan-cau-6",
+   "title": "Đề chẵn · Câu 6",
+   "skill": "Một số bài toán về tỉ số và tỉ số phần trăm",
+   "variant": false,
+   "prompt": "Biết $60\\%$ của số $a$ bằng $420$. Giá trị của $a$ là bao nhiêu?",
+   "options": [
+    "$480$",
+    "$252$",
+    "$70$",
+    "$700$"
+   ],
+   "answer": "D",
+   "solution": "Vì $0{,}6a=420$ nên $a=420:0{,}6=700$.",
+   "lesson": "g6/ratio-percentage-problems",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-chan-cau-11",
+   "title": "Đề chẵn · Câu 11",
+   "skill": "Phép cộng và phép trừ phân số",
+   "variant": false,
+   "prompt": "Tính $\\frac{1}{32}-\\left(\\frac{1}{32}+\\frac{5}{2}\\right)$.",
+   "options": [
+    "$\\frac{5}{2}$",
+    "$\\frac{-5}{2}$",
+    "$\\frac{41}{16}$",
+    "$\\frac{-41}{16}$"
+   ],
+   "answer": "B",
+   "solution": "Bỏ dấu ngoặc, ta được $\\frac{1}{32}-\\frac{1}{32}-\\frac{5}{2}=-\\frac{5}{2}$.",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "xnbio5",
+   "type": "mc",
+   "anchor": "de-chan-cau-12",
+   "title": "Đề chẵn · Câu 12",
+   "skill": "Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng",
+   "variant": false,
+   "prompt": "Cho $M$ là trung điểm của đoạn thẳng $AB$, biết $MB=4{,}5\\,\\mathrm{cm}$. Độ dài đoạn $AB$ là bao nhiêu?",
+   "options": [
+    "$9\\,\\mathrm{cm}$",
+    "$4{,}5\\,\\mathrm{cm}$",
+    "$13{,}5\\,\\mathrm{cm}$",
+    "$5\\,\\mathrm{cm}$"
+   ],
+   "answer": "A",
+   "solution": "Vì $M$ là trung điểm của $AB$ nên $AB=2MB=2\\cdot4{,}5=9\\,\\mathrm{cm}$.",
+   "lesson": "g6/line-segments",
    "levels": [
     "TH"
    ]
