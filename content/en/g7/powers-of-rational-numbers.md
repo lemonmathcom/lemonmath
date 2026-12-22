@@ -11,13 +11,13 @@ minutes: 35
 - Solve real-life problems about volume, area and compound interest.
 :::
 
-A water tank is a cube with edge $\dfrac32$ m. Its volume is a product of three equal factors, and the builder simply writes $\left(\dfrac32\right)^3$ m³. How many litres of water does the tank hold? If a second tank is built with an edge twice as long, how many times more does it hold? The second question sounds as if we must start again, but we will see that we do not.
+A builder makes a cube-shaped water tank with edges of length $\dfrac32$ m. The volume is the product of three equal factors, so the builder writes it as $\left(\dfrac32\right)^3$ m³. How many litres does the tank hold? If every edge doubles in length, how many times as much water will the tank hold? Make a prediction before you calculate.
 
-In Year 6 you wrote $2\cdot2\cdot2$ as $2^3$ with a natural number as the base. Now the base may be any rational number, negative numbers and fractions included. Two places cause most of the mistakes, the signs and the fractions, so we will go slowly there.
+In Year 6 you wrote $2\cdot2\cdot2$ as $2^3$. The base was a natural number. Now the base can be any rational number. If it is a fraction, what happens to the denominator? If it is negative, how can you tell the sign of the result?
 
 ## Powers of a rational number
 
-Let us try a fraction first:
+Try writing a power of a fraction as a product of equal factors before you calculate it.
 
 $$\left(\dfrac23\right)^2=\dfrac23\cdot\dfrac23=\dfrac{2\cdot2}{3\cdot3}=\dfrac{4}{9}=\dfrac{2^2}{3^2}.$$
 
@@ -47,7 +47,7 @@ Why $x^0=1$? Because, by the rule in the next section, the quotient $x^n:x^n$ mu
 
 ## Product and quotient of powers with the same base
 
-Write out the factors:
+Write each power as a product. How many identical factors can you count?
 
 $$2^3\cdot2^4=(2\cdot2\cdot2)\cdot(2\cdot2\cdot2\cdot2)=2^7,\qquad \dfrac{5^6}{5^2}=\dfrac{5\cdot5\cdot5\cdot5\cdot5\cdot5}{5\cdot5}=5^4.$$
 
@@ -96,7 +96,7 @@ So the results are $\dfrac9{16}$, $-\dfrac8{27}$ and $0.09$.
 **Answer.** a) $\dfrac9{16}$. b) $-\dfrac8{27}$. c) $0.09$.
 :::
 
-Now we use the first two rules to write an expression more briefly.
+Try using the first two rules to simplify the expression below. Which powers would you start with?
 
 :::example Writing as a single power
 Write each expression as a single power:
@@ -144,7 +144,7 @@ So the results are $1$, $16$ and $8$.
 **Answer.** a) $1$. b) $16$. c) $8$.
 :::
 
-Some powers are far too large for a calculator, yet we can still compare them if we bring them to the same exponent.
+You can compare some powers without working out their very large values. Try rewriting them with the same exponent.
 
 :::example Comparing two powers
 Compare $2^{300}$ and $3^{200}$.
@@ -162,7 +162,7 @@ So $2^{300}<3^{200}$.
 **Answer.** $2^{300}<3^{200}$.
 :::
 
-Finally, we go back to the tank from the start and answer it in four steps.
+Let’s return to the tank. Follow the four steps to see what happens when each edge doubles in length.
 
 :::example The volume of a tank
 A water tank is a cube with edge $\dfrac32$ m.
@@ -190,7 +190,7 @@ So the tank holds $3375$ litres, and the tank with twice the edge holds $8$ time
 **Answer.** $3375$ litres; $8$ times as much.
 :::
 
-Compound interest is where powers appear most often in everyday life.
+Powers also turn up in compound interest. What factor do you multiply the amount by each time interest is added?
 
 :::example Compound interest
 Suppose a bank accepts deposits for a term of $1$ year at an interest rate of $5\%$ per year, and at the end of each term the interest is added to the deposit for the next term. Mrs Hà deposits $80$ million đồng and leaves it for $3$ years. How many million đồng does she have after $3$ years?
@@ -237,11 +237,11 @@ So after $3$ years Mrs Hà has $92.61$ million đồng.
 - $x^m\cdot x^n=x^{m+n}$ and $x^m:x^n=x^{m-n}$: keep the base, add or subtract the exponents.
 - $\left(x^m\right)^n=x^{mn}$, $(xy)^n=x^ny^n$, $\left(\dfrac xy\right)^n=\dfrac{x^n}{y^n}$.
 
-So the tank with edge $\dfrac32$ m holds $3375$ litres, and doubling the edge multiplies the volume by $2^3=8$. Work through the exercises and compare with the solutions to check that signs and fractions are secure.
+The tank with edges of length $\dfrac32$ m holds $3375$ litres. Doubling every edge multiplies its volume by $2^3=8$. As you check your work against the solutions, look at the sign of each answer and how you raised the numerator and denominator to a power.
 
 ## Practice
 
-**A question to start with.** Which parts of a fraction do you square?
+**A question to start with.** Write the fraction multiplied by itself. What happens to the numerator and the denominator?
 
 :::exercise
 Calculate:

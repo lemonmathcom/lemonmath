@@ -11,13 +11,13 @@ minutes: 35
 - Giải được bài toán thực tế về thể tích, diện tích và lãi kép.
 :::
 
-Một bể nước hình lập phương có cạnh $\dfrac32$ m. Thể tích của bể là tích của ba thừa số bằng nhau, và người thợ chỉ viết gọn là $\left(\dfrac32\right)^3$ m³. Bể chứa được bao nhiêu lít nước? Nếu làm bể có cạnh gấp đôi thì bể chứa được gấp mấy lần? Câu sau nghe như phải tính lại từ đầu, nhưng ta sẽ thấy không cần.
+Một người thợ làm bể nước hình lập phương có cạnh $\dfrac32$ m. Để tính thể tích, người thợ nhân ba thừa số bằng nhau và viết gọn kết quả là $\left(\dfrac32\right)^3$ m³. Bể chứa được bao nhiêu lít nước? Nếu mỗi cạnh dài gấp đôi thì sức chứa của bể tăng gấp mấy lần? Bạn thử dự đoán trước khi tính nhé.
 
-Ở lớp 6, bạn đã viết $2\cdot2\cdot2$ thành $2^3$ với cơ số là số tự nhiên. Bài này cho phép cơ số là số hữu tỉ bất kì, kể cả số âm và phân số. Hai chỗ nhiều bạn hay nhầm là dấu và phân số, nên ta sẽ đi chậm ở hai chỗ ấy.
+Ở lớp 6, bạn đã viết $2\cdot2\cdot2$ thành $2^3$. Lúc ấy, cơ số là số tự nhiên. Bây giờ, cơ số có thể là bất kì số hữu tỉ nào. Nếu cơ số là phân số, bạn sẽ làm gì với mẫu số? Nếu cơ số âm, làm thế nào để biết dấu của kết quả?
 
 ## Lũy thừa của một số hữu tỉ
 
-Ta tính thử với phân số trước:
+Bạn thử viết lũy thừa của một phân số thành tích các thừa số bằng nhau rồi tính.
 
 $$\left(\dfrac23\right)^2=\dfrac23\cdot\dfrac23=\dfrac{2\cdot2}{3\cdot3}=\dfrac{4}{9}=\dfrac{2^2}{3^2}.$$
 
@@ -47,7 +47,7 @@ Vì sao lại quy ước $x^0=1$? Vì ở phần sau, thương $x^n:x^n$ phải 
 
 ## Tích và thương hai lũy thừa cùng cơ số
 
-Hãy viết ra các thừa số:
+Bạn hãy viết từng lũy thừa dưới dạng tích rồi đếm xem có bao nhiêu thừa số giống nhau.
 
 $$2^3\cdot2^4=(2\cdot2\cdot2)\cdot(2\cdot2\cdot2\cdot2)=2^7,\qquad \dfrac{5^6}{5^2}=\dfrac{5\cdot5\cdot5\cdot5\cdot5\cdot5}{5\cdot5}=5^4.$$
 
@@ -96,7 +96,7 @@ Vậy kết quả là $\dfrac9{16}$; $-\dfrac8{27}$; $0{,}09$.
 **Đáp số.** a) $\dfrac9{16}$. b) $-\dfrac8{27}$. c) $0{,}09$.
 :::
 
-Bây giờ ta dùng hai quy tắc đầu để viết gọn một biểu thức.
+Bạn thử dùng hai quy tắc đầu để viết gọn biểu thức sau. Nên bắt đầu từ những lũy thừa nào?
 
 :::example Viết dưới dạng một lũy thừa
 Viết mỗi biểu thức sau dưới dạng một lũy thừa:
@@ -144,7 +144,7 @@ Vậy kết quả là $1$; $16$; $8$.
 **Đáp số.** a) $1$. b) $16$. c) $8$.
 :::
 
-Có những lũy thừa lớn đến mức không thể bấm máy, nhưng vẫn so sánh được nếu ta đưa về cùng số mũ.
+Bạn có thể so sánh hai lũy thừa mà không cần tính ra những số rất lớn. Hãy thử đưa chúng về cùng số mũ.
 
 :::example So sánh hai lũy thừa
 So sánh $2^{300}$ và $3^{200}$.
@@ -162,7 +162,7 @@ Vậy $2^{300}<3^{200}$.
 **Đáp số.** $2^{300}<3^{200}$.
 :::
 
-Cuối cùng, ta quay lại bể nước ở đầu bài, đi đủ bốn bước.
+Trở lại với bể nước ở đầu bài, bạn hãy theo dõi bốn bước tính để xem điều gì xảy ra khi mỗi cạnh dài gấp đôi.
 
 :::example Thể tích bể nước
 Một bể nước hình lập phương có cạnh $\dfrac32$ m.
@@ -190,7 +190,7 @@ Vậy bể chứa được $3375$ lít, và bể có cạnh gấp đôi chứa �
 **Đáp số.** $3375$ lít; gấp $8$ lần.
 :::
 
-Lãi kép là chỗ lũy thừa xuất hiện thường xuyên nhất ở đời sống.
+Lũy thừa còn xuất hiện khi tính lãi kép. Bạn thử để ý xem sau mỗi kì, số tiền được nhân với thừa số nào.
 
 :::example Lãi kép
 Giả sử một ngân hàng nhận gửi tiền kì hạn $1$ năm với lãi suất $5\%$ một năm, hết kì hạn thì tiền lãi được cộng vào gốc để gửi tiếp. Bà Hà gửi $80$ triệu đồng và không rút trong $3$ năm. Hỏi sau $3$ năm, bà có bao nhiêu triệu đồng?
@@ -237,11 +237,11 @@ Vậy sau $3$ năm bà Hà có $92{,}61$ triệu đồng.
 - $x^m\cdot x^n=x^{m+n}$ và $x^m:x^n=x^{m-n}$: giữ cơ số, cộng hoặc trừ số mũ.
 - $\left(x^m\right)^n=x^{mn}$, $(xy)^n=x^ny^n$, $\left(\dfrac xy\right)^n=\dfrac{x^n}{y^n}$.
 
-Vậy bể nước cạnh $\dfrac32$ m chứa $3375$ lít, và cạnh gấp đôi thì thể tích gấp $2^3=8$ lần. Bạn hãy làm bài tập rồi so với lời giải để kiểm tra mình đã nắm chắc dấu và phân số chưa.
+Bể nước có cạnh $\dfrac32$ m chứa được $3375$ lít nước. Khi mỗi cạnh dài gấp đôi, thể tích tăng gấp $2^3=8$ lần. Khi đối chiếu bài làm với lời giải, bạn nhớ kiểm tra cả dấu của kết quả lẫn cách tính lũy thừa của tử và mẫu.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi bình phương phân số, bạn bình phương những phần nào?
+**Gợi ý cho bài đầu.** Bạn thử viết phân số nhân với chính nó. Khi đó tử số và mẫu số thay đổi thế nào?
 
 :::exercise
 Tính:

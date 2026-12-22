@@ -13,11 +13,11 @@ minutes: 30
 
 Imagine an early winter morning in the mountains. At 6 a.m. the thermometer reads $-\dfrac52\ ^\circ\text{C}$. As the sun comes up, the temperature rises by $\dfrac34\ ^\circ\text{C}$ every hour. What is the temperature at 9 a.m., and is it above $0\ ^\circ\text{C}$ yet?
 
-Temperature, profit and loss, and height above sea level all need negative numbers, and "awkward" values such as $\dfrac34$ turn up far more often than whole numbers. This lesson gives you one short set of rules for doing all four operations with both kinds of number at once. Once you have the rules, you no longer have to guess how a negative number behaves.
+A temperature can fall below zero, and a height can be below sea level. Signs matter when you work out a profit or a loss, too. A rise of $\dfrac34$ of a degree each hour brings fractions into the calculation. How do you keep track of the signs when you have both fractions and negative numbers?
 
 ## Exploring three small calculations
 
-Here are three calculations that you can check with a picture or with everyday life.
+Try these three calculations. Can you check each answer with a diagram or an everyday example?
 
 **Adding.** Work out $-\dfrac34+\dfrac12$. On the number line we start at $-\dfrac34$ and move $\dfrac12$ to the right. One step is "quarters" and the other is "halves", so it is hard to count. If we cut each unit into $4$ equal parts, then $\dfrac12=\dfrac24$, the move is $2$ parts, and we land on $-\dfrac14$.
 
@@ -39,7 +39,7 @@ label: (-0.5, -0.85) "+1/2"
 
 **Dividing.** Work out $\dfrac34\div\dfrac38$, which asks how many times $\dfrac38$ fits into $\dfrac34$. Since $\dfrac34=\dfrac68$ and $\dfrac68$ holds exactly two lots of $\dfrac38$, the answer is $2$. That $2$ is also $\dfrac34\cdot\dfrac83$: dividing by $\dfrac38$ gives the same result as multiplying by $\dfrac83$.
 
-These three calculations hint at the whole rulebook: adding and subtracting need a common denominator, multiplying goes straight across, and dividing turns into multiplying. What is left is to state the rules neatly and to check what happens with negative signs.
+Which rules do you recognise in these three calculations? To add or subtract fractions, use a common denominator. To multiply, multiply the numerators together and the denominators together. To divide, turn the calculation into a multiplication. Now look at how the signs affect the result.
 
 ## Adding and subtracting rational numbers
 
@@ -76,7 +76,7 @@ $$-\dfrac5{12}-\dfrac14=-\dfrac5{12}-\dfrac3{12}=\dfrac{-5-3}{12}=-\dfrac8{12}=-
 So a) $\dfrac1{12}$; b) $\dfrac{13}{24}$; c) $-\dfrac23$.
 :::
 
-Decimals and fractions with a negative denominator are rational numbers too, so we only need to convert them to fractions with a positive denominator and carry on as before.
+When you meet decimals or fractions with negative denominators like the ones below, write them as fractions with positive denominators. Then use the same method as before.
 
 :::example Decimals and negative denominators
 Calculate:
@@ -133,7 +133,7 @@ $$-\dfrac35\cdot\dfrac59=-\dfrac{3\cdot5}{5\cdot9}=-\dfrac39=-\dfrac13.$$
 So a) $-\dfrac23$; b) $\dfrac25$; c) $-\dfrac13$.
 :::
 
-Division needs one more step, finding the reciprocal, and this is where negative signs tend to cause hesitation. The reciprocal of $-\dfrac{10}9$ is $-\dfrac9{10}$: turn the fraction upside down and keep the sign.
+For division, you need the reciprocal of the divisor. What if the divisor is negative? The reciprocal of $-\dfrac{10}9$ is $-\dfrac9{10}$. Swap the numerator and denominator and keep the minus sign.
 
 :::example Division and negative signs
 Calculate:
@@ -171,7 +171,7 @@ For all rational numbers $x$, $y$, $z$:
 - Distributive: $x\cdot(y+z)=x\cdot y+x\cdot z$.
 :::
 
-These laws are very practical. When there are many terms, we may reorder and regroup them to pair up numbers that "go together": two with the same denominator, two whose sum is a whole number, two whose product is $1$. When two products share a factor, we take that factor out as a common factor.
+Before you calculate, look for pairs that make the arithmetic easier. In a sum, look for fractions with the same denominator or two numbers that add up to an integer. In a product, look for two factors whose product is $1$. If two products share a factor, try taking that factor outside the brackets.
 
 :::example Quick calculation
 Calculate in a sensible way:
@@ -249,11 +249,11 @@ So at 9 a.m. the temperature is $-\dfrac14\ ^\circ\text{C}$ (that is, $-0.25\ ^\
 - The commutative, associative and distributive laws let you pair up friendly numbers and take out common factors.
 - With several operations, do brackets first, then multiplication and division, then addition and subtraction.
 
-The opening question now has its answer: at 9 a.m. the temperature is $-\dfrac14\ ^\circ\text{C}$. Work through the exercises below, and whenever you hesitate over a sign, write the sign down before you calculate.
+Back in the mountains, the temperature at 9 a.m. is $-\dfrac14\ ^\circ\text{C}$. It has risen but is still below zero. As you practise, try writing down the sign first whenever you are unsure of it.
 
 ## Practice
 
-**A question to start with.** What is the lowest common denominator of the first two fractions?
+**A question to start with.** Look at the first two denominators. What is the smallest positive integer divisible by both?
 
 :::exercise
 Calculate:

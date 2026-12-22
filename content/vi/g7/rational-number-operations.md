@@ -13,11 +13,11 @@ minutes: 30
 
 Giả sử vào một sáng đầu đông ở vùng núi, lúc 6 giờ nhiệt kế chỉ $-\dfrac52\ ^\circ\text{C}$. Nắng lên dần, và mỗi giờ nhiệt độ tăng thêm $\dfrac34\ ^\circ\text{C}$. Lúc 9 giờ nhiệt độ là bao nhiêu, và đã lên trên $0\ ^\circ\text{C}$ chưa?
 
-Nhiệt độ, tiền lãi lỗ, độ cao so với mực nước biển đều cần số âm, mà những con số "lẻ" như $\dfrac34$ lại gặp nhiều hơn số nguyên. Bài này cho bạn một bộ quy tắc gọn để làm bốn phép tính với cả hai loại số ấy cùng lúc. Có bộ quy tắc rồi, bạn không phải đoán số âm "đi" thế nào nữa.
+Nhiệt độ có thể xuống dưới không, cũng như độ cao có thể thấp hơn mực nước biển. Khi tính tiền lãi hoặc lỗ, bạn cũng cần để ý đến dấu. Còn khi nhiệt độ tăng thêm $\dfrac34$ độ mỗi giờ, bạn phải tính cả với phân số. Vậy khi một phép tính có cả phân số và số âm, bạn sẽ xử lí dấu thế nào?
 
 ## Khám phá từ ba phép tính nhỏ
 
-Ta thử ba phép tính mà có thể tự kiểm tra bằng hình vẽ hoặc bằng đời sống.
+Bạn thử làm ba phép tính dưới đây rồi dùng hình vẽ hoặc một tình huống quen thuộc để kiểm tra kết quả.
 
 **Cộng.** Tính $-\dfrac34+\dfrac12$. Trên trục số, ta xuất phát từ $-\dfrac34$ rồi đi sang phải $\dfrac12$. Một bước là "phần tư", một bước là "nửa" nên khó đếm. Nếu chia mỗi đơn vị thành $4$ phần bằng nhau thì $\dfrac12=\dfrac24$, bước đi là $2$ phần, và ta đến $-\dfrac14$.
 
@@ -39,7 +39,7 @@ label: (-0.5, -0.85) "+1/2"
 
 **Chia.** Tính $\dfrac34:\dfrac38$, tức là hỏi $\dfrac34$ chứa mấy lần $\dfrac38$. Vì $\dfrac34=\dfrac68$ và $\dfrac68$ gồm đúng hai phần $\dfrac38$ nên kết quả là $2$. Số $2$ ấy cũng bằng $\dfrac34\cdot\dfrac83$: chia cho $\dfrac38$ cho cùng kết quả với nhân cho $\dfrac83$.
 
-Ba phép tính trên đã gợi ra cả bộ quy tắc: cộng trừ thì cần cùng mẫu, nhân thì nhân thẳng, chia thì đổi thành nhân. Phần còn lại là phát biểu cho gọn và kiểm tra dấu âm.
+Nhìn lại ba phép tính, bạn có nhận ra những quy tắc quen thuộc không? Khi cộng hoặc trừ, ta đưa các phân số về cùng mẫu. Khi nhân, ta nhân tử với tử, mẫu với mẫu. Khi chia, ta chuyển về phép nhân. Bây giờ, hãy xem dấu của các số ảnh hưởng thế nào đến kết quả.
 
 ## Cộng và trừ số hữu tỉ
 
@@ -76,7 +76,7 @@ $$-\dfrac5{12}-\dfrac14=-\dfrac5{12}-\dfrac3{12}=\dfrac{-5-3}{12}=-\dfrac8{12}=-
 Vậy a) $\dfrac1{12}$; b) $\dfrac{13}{24}$; c) $-\dfrac23$.
 :::
 
-Số thập phân và mẫu số âm cũng là số hữu tỉ, nên chỉ cần đổi chúng về phân số mẫu dương là làm được như trên.
+Nếu gặp số thập phân hoặc phân số có mẫu âm như trong ví dụ sau, bạn hãy viết lại dưới dạng phân số có mẫu dương rồi tính như trên.
 
 :::example Số thập phân và mẫu số âm
 Tính:
@@ -133,7 +133,7 @@ $$-\dfrac35\cdot\dfrac59=-\dfrac{3\cdot5}{5\cdot9}=-\dfrac39=-\dfrac13.$$
 Vậy a) $-\dfrac23$; b) $\dfrac25$; c) $-\dfrac13$.
 :::
 
-Phép chia cần thêm một bước là tìm số nghịch đảo, và đây là chỗ dấu âm dễ làm ta lúng túng. Số nghịch đảo của $-\dfrac{10}9$ là $-\dfrac9{10}$: đảo tử và mẫu, dấu giữ nguyên.
+Khi chia, bạn cần tìm số nghịch đảo của số chia. Nếu số chia âm thì sao? Số nghịch đảo của $-\dfrac{10}9$ là $-\dfrac9{10}$. Bạn đổi chỗ tử và mẫu, còn dấu âm vẫn được giữ nguyên.
 
 :::example Phép chia và dấu âm
 Tính:
@@ -171,7 +171,7 @@ Với mọi số hữu tỉ $x$, $y$, $z$:
 - Phân phối của phép nhân đối với phép cộng: $x\cdot(y+z)=x\cdot y+x\cdot z$.
 :::
 
-Công dụng của chúng rất thực tế. Khi có nhiều số hạng, ta được đổi chỗ và nhóm lại để ghép những số "hợp nhau": hai số cùng mẫu, hai số có tổng là số nguyên, hai số có tích bằng $1$. Khi hai tích có chung một thừa số, ta đặt thừa số ấy ra ngoài.
+Trước khi tính, bạn thử tìm những cặp số có thể ghép lại cho dễ nhẩm. Trong một tổng, hãy tìm hai số cùng mẫu hoặc hai số có tổng là số nguyên. Trong một tích, bạn có thể nhóm hai thừa số có tích bằng $1$. Nếu hai tích có chung một thừa số, hãy thử đặt thừa số ấy ra ngoài ngoặc.
 
 :::example Tính nhanh
 Tính một cách hợp lí:
@@ -249,11 +249,11 @@ Vậy lúc 9 giờ nhiệt độ là $-\dfrac14\ ^\circ\text{C}$ (tức $-0{,}25
 - Giao hoán, kết hợp, phân phối giúp ghép số hợp nhau và đặt thừa số chung để tính nhanh.
 - Có nhiều phép tính thì làm trong ngoặc trước, rồi nhân chia, rồi cộng trừ.
 
-Câu hỏi ở đầu bài đã có lời đáp: lúc 9 giờ nhiệt độ là $-\dfrac14\ ^\circ\text{C}$. Hãy làm các bài luyện tập dưới đây, và chỗ nào còn chần chừ về dấu thì cứ viết dấu ra trước khi tính.
+Trở lại vùng núi đầu bài, lúc 9 giờ nhiệt độ là $-\dfrac14\ ^\circ\text{C}$. Trời đã ấm lên nhưng nhiệt độ vẫn dưới mức không độ. Khi luyện tập, nếu còn phân vân về dấu, bạn hãy viết dấu ra trước khi tính.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mẫu chung nhỏ nhất của hai phân số đầu là bao nhiêu?
+**Gợi ý cho bài đầu.** Bạn hãy nhìn hai mẫu số đầu tiên. Số nguyên dương nhỏ nhất chia hết cho cả hai mẫu là số nào?
 
 :::exercise
 Tính:

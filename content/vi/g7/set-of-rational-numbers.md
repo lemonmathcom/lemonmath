@@ -11,15 +11,15 @@ minutes: 30
 - Tìm được số đối và giá trị tuyệt đối của một số hữu tỉ.
 :::
 
-Giả sử hai bạn trực nhật cùng ghi mực nước của một con kênh so với mức quy ước $0$ m. Sáng thứ Hai, bạn thứ nhất ghi $-\dfrac34$ m. Sáng thứ Ba, bạn thứ hai ghi $-0{,}7$ m. Một người ghi bằng phân số, một người ghi bằng số thập phân, và không số nào là số nguyên.
+Hai bạn trực nhật ghi lại mực nước của một con kênh so với cùng một mốc $0$ m. Sáng thứ Hai, bạn thứ nhất ghi $-\dfrac34$ m. Sáng thứ Ba, bạn thứ hai ghi $-0{,}7$ m. Nhìn vào sổ, bạn thấy một số viết dưới dạng phân số, một số viết dưới dạng số thập phân. Cả hai đều không phải là số nguyên.
 
-Ở lớp 6, bạn đã biết [tập hợp các số nguyên](lesson:set-of-integers) và so sánh được $-3$ với $-5$. Nhưng mực nước đâu chỉ nhận những giá trị nguyên. Vậy sáng nào mực nước thấp hơn, và nói chung ta so sánh $-\dfrac34$ với $-0{,}7$ bằng cách nào?
+Ở lớp 6, khi tìm hiểu [tập hợp các số nguyên](lesson:set-of-integers), bạn đã biết so sánh $-3$ với $-5$. Bây giờ, bạn thử so sánh $-\dfrac34$ với $-0{,}7$ xem. Bạn sẽ viết lại hai số ấy thế nào để biết sáng nào mực nước thấp hơn?
 
 ## Số hữu tỉ
 
 ### Khám phá: một số, nhiều cách viết
 
-Ta thử viết vài số quen thuộc dưới dạng phân số:
+Bạn thử viết từng số quen thuộc dưới đây dưới dạng phân số. Các cách viết ấy có điểm gì chung?
 
 | Số | Viết dưới dạng phân số |
 |---|---|
@@ -78,7 +78,7 @@ Vậy cả năm số đã cho đều là số hữu tỉ.
 
 ## Biểu diễn số hữu tỉ trên trục số
 
-Ở lớp 6, ta biểu diễn số nguyên bằng những điểm cách đều nhau trên trục số. Số hữu tỉ cũng có chỗ của mình, nằm xen giữa các điểm nguyên.
+Ở lớp 6, bạn đã đánh dấu các số nguyên cách đều nhau trên trục số. Bây giờ hãy nhìn vào khoảng giữa hai số nguyên liên tiếp. Làm thế nào để đánh dấu một số hữu tỉ nằm trong khoảng ấy?
 
 :::note Cách biểu diễn số hữu tỉ $\dfrac mn$ ($n>0$)
 1. Chia mỗi đoạn đơn vị thành $n$ phần bằng nhau; mỗi phần dài $\dfrac1n$ đơn vị.
@@ -136,7 +136,7 @@ point: (-1.25, 0) "-5/4" above
 
 ## So sánh hai số hữu tỉ
 
-So sánh hai số hữu tỉ cũng giống so sánh hai phân số ở lớp 6, chỉ cần để ý thêm đến dấu.
+Bạn có thể dùng cách so sánh phân số đã học ở lớp 6 để so sánh hai số hữu tỉ. Trước khi bắt đầu, hãy để ý dấu của từng số nhé.
 
 :::note Cách so sánh hai số hữu tỉ
 - Viết hai số dưới dạng phân số cùng mẫu dương rồi so sánh hai tử: $\dfrac am<\dfrac bm$ khi $a<b$ (với $m>0$).
@@ -406,7 +406,7 @@ label: (-0.3, 0.62) "3/5"
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tập hợp bên phải mỗi ô gồm những số nào?
+**Gợi ý cho bài đầu.** Bạn thử đọc tên tập hợp ở bên phải mỗi ô. Số ở bên trái có thuộc tập hợp ấy không?
 
 :::exercise
 Điền kí hiệu $\in$ hoặc $\notin$ vào chỗ trống:

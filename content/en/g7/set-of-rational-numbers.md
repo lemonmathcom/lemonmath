@@ -11,15 +11,15 @@ minutes: 30
 - Find the opposite and the absolute value of a rational number.
 :::
 
-Suppose two classmates on cleaning duty record the water level of a canal relative to a reference level of $0$ m. On Monday morning the first writes $-\dfrac34$ m. On Tuesday morning the second writes $-0.7$ m. One uses a fraction, the other a decimal, and neither number is an integer.
+Two classmates record the water level in a canal using the same $0$ m mark. On Monday morning one writes $-\dfrac34$ m. On Tuesday morning the other writes $-0.7$ m. One reading is a fraction and the other is a decimal. Neither is an integer.
 
-In Year 6 you met [the set of integers](lesson:set-of-integers) and could compare $-3$ with $-5$. But a water level does not only take whole-number values. So which morning had the lower level, and how do we compare $-\dfrac34$ with $-0.7$ in general?
+In Year 6 you learnt about [the set of integers](lesson:set-of-integers) and how to compare $-3$ with $-5$. Now try comparing $-\dfrac34$ with $-0.7$. How could you rewrite the readings to see which morning had the lower water level?
 
 ## Rational numbers
 
 ### Explore: one number, many ways to write it
 
-Let us write a few familiar numbers as fractions:
+Try writing each of the following numbers as a fraction. What do the results have in common?
 
 | Number | Written as a fraction |
 |---|---|
@@ -78,7 +78,7 @@ So all five numbers are rational numbers.
 
 ## Rational numbers on a number line
 
-In Year 6 we showed integers as equally spaced points on a number line. Rational numbers have their place too, in between the integers.
+In Year 6 you marked integers at equal intervals on a number line. Look at the space between two consecutive integers. How could you mark a rational number that lies between them?
 
 :::note How to show the rational number $\dfrac mn$ ($n>0$)
 1. Divide each unit segment into $n$ equal parts; each part has length $\dfrac1n$ of a unit.
@@ -136,7 +136,7 @@ point: (-1.25, 0) "-5/4" above
 
 ## Comparing two rational numbers
 
-Comparing rational numbers works like comparing fractions in Year 6; we only need to watch the signs.
+You can compare two rational numbers using the method you learnt for fractions in Year 6. Start by checking the sign of each number.
 
 :::note How to compare two rational numbers
 - Write both numbers as fractions with the same positive denominator, then compare the numerators: $\dfrac am<\dfrac bm$ when $a<b$ (with $m>0$).
@@ -406,7 +406,7 @@ label: (-0.3, 0.62) "3/5"
 
 ## Practice
 
-**A question to start with.** Which numbers belong to the set on the right of each box?
+**A question to start with.** Name the set to the right of each box. Does the number on the left belong to that set?
 
 :::exercise
 Fill in $\in$ or $\notin$:
