@@ -3959,6 +3959,14 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "562ee28dd1166cc8f77ed25476fcc6017907f994"
+  },
+  "7526cr": {
+   "grade": 7,
+   "title": "Đề kiểm tra giữa học kì I môn Toán 7 năm học 2024–2025 – Trường THCS Hoài Thanh, Bình Định",
+   "source": "Trường THCS Hoài Thanh, Bình Định",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "72116a3473984b8b2e9fafecd517a8d19f3bdf51"
   }
  },
  "questions": [
@@ -54078,6 +54086,27 @@
    "lesson": "g6/g6-equivalent-fractions",
    "levels": [
     "TH"
+   ]
+  },
+  {
+   "code": "7526cr",
+   "type": "mc",
+   "anchor": "de-1-cau-3",
+   "title": "Đề 1 · Câu 3",
+   "skill": "Tập hợp các số hữu tỉ",
+   "variant": false,
+   "prompt": "Điền kí hiệu thích hợp vào ô trống $-\\frac{11}{17}\\square\\mathbb{Q}$.",
+   "options": [
+    "$=$",
+    "$\\notin$",
+    "$\\in$",
+    "$<$"
+   ],
+   "answer": "C",
+   "solution": "Vì $-\\frac{11}{17}$ là thương của hai số nguyên với mẫu khác $0$ nên $-\\frac{11}{17}\\in\\mathbb{Q}$.",
+   "lesson": "g7/set-of-rational-numbers",
+   "levels": [
+    "NB"
    ]
   }
  ]

@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53517,
+  "questionCount": 53518,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64186,6 +64186,9 @@
     "07fd013c9b98dc0f36882e7f": {"source":"[[LM0]]Với [[LM1]], điều kiện nào bảo đảm [[LM2]]?[[LM3]]\n","en":"[[LM0]]Given [[LM1]], which condition guarantees that [[LM2]]?[[LM3]]\n"},
     "5e024bded782617bd5d43009": {"source":"[[LM0]]Hai phân số bằng nhau khi hai tích chéo bằng nhau, tức là [[LM1]].[[LM2]]\n","en":"[[LM0]]Two fractions are equal if their cross products are equal, that is, [[LM1]].[[LM2]]\n"},
     "94c965e7ff49ab8cb94e0a47": {"source":"[[LM0]]Trong các cách viết sau, cách viết nào là phân số?[[LM1]]\n","en":"[[LM0]]Which of the following expressions is a fraction?[[LM1]]\n"},
-    "2c165b8a8de3cb338a1d0a09": {"source":"[[LM0]]Chỉ có [[LM1]] có tử và mẫu là số nguyên với mẫu khác [[LM2]].[[LM3]]\n","en":"[[LM0]]Only [[LM1]] has an integer numerator and an integer denominator other than [[LM2]].[[LM3]]\n"}
+    "2c165b8a8de3cb338a1d0a09": {"source":"[[LM0]]Chỉ có [[LM1]] có tử và mẫu là số nguyên với mẫu khác [[LM2]].[[LM3]]\n","en":"[[LM0]]Only [[LM1]] has an integer numerator and an integer denominator other than [[LM2]].[[LM3]]\n"},
+    "d00bf69d7fe9ca3ce8a0cf98": {"source":"Đề kiểm tra giữa học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Hoài Thanh, Bình Định","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester I, School Year [[LM1]]–[[LM2]] – Hoài Thanh Lower Secondary School, Bình Định"},
+    "96abe1abafc29d655e75ef90": {"source":"[[LM0]]Điền kí hiệu thích hợp vào ô trống [[LM1]].[[LM2]]\n","en":"[[LM0]]Fill in the blank with the appropriate symbol in [[LM1]].[[LM2]]\n"},
+    "227b5dd6f2e772aaa8d5853e": {"source":"[[LM0]]Vì [[LM1]] là thương của hai số nguyên với mẫu khác [[LM2]] nên [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] is the quotient of two integers with a denominator other than [[LM2]], we have [[LM3]].[[LM4]]\n"}
   }
 }
