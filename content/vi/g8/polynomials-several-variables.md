@@ -11,9 +11,9 @@ minutes: 30
 - Dùng đa thức để mô tả và so sánh các đại lượng trong bài toán thực tế.
 :::
 
-Giả sử một quyển vở giá $12\,000$ đồng và một chiếc bút giá $5\,000$ đồng. Lớp 8A mua $x$ quyển vở và $y$ chiếc bút, nên số tiền phải trả là $12\,000x+5\,000y$ (đồng). Lớp 8B mua nhiều hơn lớp 8A $3$ quyển vở và ít hơn $2$ chiếc bút.
+Một quyển vở giá $12\,000$ đồng, một chiếc bút giá $5\,000$ đồng. Lớp 8A mua $x$ quyển vở và $y$ chiếc bút nên phải trả $12\,000x+5\,000y$ đồng. So với lớp 8A, lớp 8B mua nhiều hơn $3$ quyển vở nhưng ít hơn $2$ chiếc bút.
 
-Hai lớp cùng trả hết bao nhiêu tiền? Lớp nào trả nhiều hơn, và nhiều hơn bao nhiêu? Để trả lời, ta cần biết cộng và trừ những biểu thức như $12\,000x+5\,000y$. Đó là các **đa thức**, công cụ chính của đại số ở lớp 8 và các lớp trên.
+Cả hai lớp phải trả tất cả bao nhiêu tiền? Lớp nào trả nhiều hơn và hơn bao nhiêu? Để trả lời, bạn sẽ học cách cộng và trừ những biểu thức như $12\,000x+5\,000y$. Đó là những **đa thức** bạn sẽ thường gặp trong chương trình lớp 8.
 
 ## Đơn thức và đa thức
 
@@ -69,7 +69,7 @@ Các bước cộng hoặc trừ hai đa thức:
 
 ## Ví dụ
 
-Ta bắt đầu với việc nhận biết đơn thức.
+Bạn thử tìm các đơn thức trong ví dụ sau. Dấu hiệu nào giúp bạn nhận ra chúng?
 
 :::example Đơn thức, hệ số và bậc
 Trong các biểu thức sau, biểu thức nào là đơn thức? Với mỗi đơn thức, chỉ ra hệ số và bậc.
@@ -184,11 +184,11 @@ Vậy hai lớp trả $24\,000x+10\,000y+26\,000$ đồng, và lớp 8B trả nh
 - Cộng đa thức: bỏ ngoặc, nhóm hạng tử đồng dạng, cộng hệ số.
 - Trừ đa thức: $A-B=A+(-B)$, bỏ ngoặc có dấu $-$ thì đổi dấu mọi hạng tử.
 
-Cộng trừ đa thức nhiều biến thực chất là gom các đơn thức đồng dạng lại với nhau. Đặt các đơn thức đồng dạng thẳng hàng trước khi tính sẽ giúp bạn ít nhầm hơn rất nhiều.
+Bạn hãy viết các hạng tử đồng dạng thẳng cột với nhau. Nếu đang trừ hai đa thức, hãy kiểm tra xem bạn đã đổi dấu từng hạng tử của đa thức thứ hai chưa rồi mới cộng theo cột.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn tìm bậc của đơn thức, bạn cộng những số mũ nào?
+**Gợi ý cho bài đầu.** Sau khi thu gọn đơn thức, bạn cần cộng những số mũ nào để tìm bậc của nó?
 
 :::exercise
 Tìm hệ số và bậc của các đơn thức sau:

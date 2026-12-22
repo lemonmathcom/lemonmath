@@ -11,9 +11,9 @@ minutes: 20
 - Use monomials to write areas and volumes briefly in real-life problems.
 :::
 
-Picture a gift box with a square base of side $x$ cm. Its height is twice the side of the base, that is $2x$ cm. So the volume is $x\cdot x\cdot2x$ (cm³). That is a mouthful to write. Is there a shorter way, and what kind of expression is it?
+Imagine a gift box with a square base of side $x$ cm. The box is twice as tall as the side of its base, so its height is $2x$ cm. Its volume is $x\cdot x\cdot2x$ (cm³). Which factor appears more than once? Can you write the product more simply?
 
-In grade $7$ you learned to let a letter stand for a number, and how to multiply two powers with the same base. Those two ideas are enough to meet the simplest kind of algebraic expression, the monomial. Once you know it, you can name, compare and work with expressions like the volume of the box, without the clutter.
+In grade $7$ you learnt to use letters for numbers and to multiply powers with the same base. Try using both ideas to simplify the expression for the volume of the box. Along the way, you will meet a type of expression called a monomial.
 
 ## Monomials and monomials in simplest form
 
@@ -78,7 +78,7 @@ $$(a\,x^m y^n)\cdot(b\,x^p y^q)=ab\,x^{m+p}y^{n+q}.$$
 
 ## Examples
 
-We begin with the most basic question: is a given expression a monomial? The example below shows how to check each one.
+Look at the operations in each expression below. Which expressions are monomials? How can you tell?
 
 :::example Recognising monomials
 Of the expressions $5$, $-x^2y$, $2x+3$, $\dfrac{4}{y}$, $\dfrac{1}{3}xy^2$, which are monomials?
@@ -189,13 +189,13 @@ So the total volume is $3x^3$ cm³, which is $192$ cm³ when $x=4$.
 - Two monomials are like monomials if their coefficients are non-zero and they have the same variable part. To add or subtract them, add or subtract the coefficients and keep the variable part.
 - To multiply two monomials, multiply the coefficients together and the variable parts together (adding the exponents of the same variable).
 - To check an answer, replace the variables with a small number, for example $x=2$, and compare the two sides.
-The opening question has an answer: the volume of the gift box can be written as one short monomial, and monomials give us a tidy way to name, compare and calculate. The one thing to remember is that when you add, the variable part stays the same, and when you multiply, the exponents add.
+Think back to the gift box. You can now write its volume as a monomial in simplest form. Can you identify its coefficient, variable part and degree?
 
-A monomial is the smallest building block of a polynomial, so reading its coefficient, variables and degree correctly is a basic skill. When simplifying, multiply the coefficients and add the exponents of the same variable.
+When you add like monomials, add the coefficients and keep the variable part. When you multiply monomials, multiply the coefficients and add the exponents of each matching variable.
 
 ## Practice
 
-**A question to start with.** Which expressions contain terms joined by addition or subtraction?
+**A question to start with.** Which expressions have terms joined by addition or subtraction? Do any of the remaining expressions have a variable in the denominator?
 
 :::exercise
 Of the expressions $-3$, $x^2y$, $x-2y$, $\dfrac{5}{x}$, $\dfrac{2}{3}ab$, $y^3$, which are monomials?

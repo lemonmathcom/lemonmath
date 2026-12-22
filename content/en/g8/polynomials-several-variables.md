@@ -11,9 +11,9 @@ minutes: 30
 - Use polynomials to describe and compare quantities in real problems.
 :::
 
-Suppose a notebook costs $12\,000$ dong and a pen costs $5\,000$ dong. Class 8A buys $x$ notebooks and $y$ pens, so it pays $12\,000x+5\,000y$ (dong). Class 8B buys $3$ more notebooks and $2$ fewer pens than class 8A.
+A notebook costs $12\,000$ dong and a pen costs $5\,000$ dong. Class 8A buys $x$ notebooks and $y$ pens, so its bill comes to $12\,000x+5\,000y$ dong. Class 8B buys $3$ more notebooks and $2$ fewer pens than class 8A.
 
-How much do the two classes pay altogether? Which class pays more, and by how much? To answer, we need to add and subtract expressions such as $12\,000x+5\,000y$. These are **polynomials**, the main tool of algebra from this year onwards.
+How much do the two classes spend altogether? Which class spends more, and by how much? To answer both questions, you will learn to add and subtract expressions such as $12\,000x+5\,000y$. These expressions are called **polynomials**.
 
 ## Monomials and polynomials
 
@@ -69,7 +69,7 @@ The steps for adding or subtracting two polynomials:
 
 ## Examples
 
-We begin by recognising monomials.
+Look at each expression in the example. Which ones are monomials? What helped you decide?
 
 :::example Monomials, coefficients and degrees
 Which of the following expressions are monomials? For each monomial, state the coefficient and the degree.
@@ -184,11 +184,11 @@ So the two classes pay $24\,000x+10\,000y+26\,000$ dong, and class 8B pays $26\,
 - To add polynomials: remove the brackets, collect like terms, add the coefficients.
 - To subtract polynomials: $A-B=A+(-B)$; when removing a bracket with a $-$ sign, change the sign of every term.
 
-Adding and subtracting polynomials in several variables is really collecting like terms. Lining up like terms before you calculate makes mistakes much less likely.
+Try lining up like terms in columns before you add or subtract. If you are subtracting a polynomial, check that you have changed the sign of every term in the second polynomial before collecting like terms.
 
 ## Practice
 
-**A question to start with.** Which exponents do you add to find the degree of a monomial?
+**A question to start with.** Once you have simplified a monomial, which exponents do you need to add to find its degree?
 
 :::exercise
 Find the coefficient and the degree of each monomial:

@@ -11,9 +11,9 @@ minutes: 35
 - Use multiplication of polynomials to find areas, volumes and other quantities in real problems.
 :::
 
-Suppose a rectangular plot of land has width $x$ m and length $(x+6)$ m. The owner enlarges it: the length grows by $4$ m and the width grows by $3$ m. The new area is $(x+10)(x+3)$ (m²).
+Imagine a rectangular plot of land $x$ m wide and $(x+6)$ m long. The owner adds $4$ m to its length and $3$ m to its width. The new area is $(x+10)(x+3)$ (m²).
 
-By how many square metres has the area increased? To find out, we must **multiply two polynomials**, $(x+10)$ and $(x+3)$, and subtract the old area. This lesson teaches us how to multiply, and also how to divide, polynomials.
+How many square metres has the plot gained? First **multiply two polynomials**, $(x+10)$ and $(x+3)$, then subtract the original area. After exploring multiplication, you will learn how to divide a polynomial by a monomial.
 
 ## Multiplying a monomial by a polynomial
 
@@ -63,7 +63,7 @@ This rule holds because dividing by $B$ is multiplying by $\dfrac1B$, and then w
 
 ## Examples
 
-We begin with multiplying a monomial by a polynomial.
+Pick out each term inside the brackets. What products will you get when you multiply the monomial outside by each of those terms?
 
 :::example Multiplying a monomial by a polynomial
 Find the product $-3x^2y(x-2y+1)$.
@@ -169,11 +169,11 @@ So the increase in area is $7x+30$ (m²), which equals $100$ m² when $x=10$.
 - Polynomial divided by monomial: divide each term by the monomial and add the quotients.
 - Take care with negative signs, and do not drop terms when multiplying or dividing.
 
-Multiplying polynomials really means multiplying each term by each term and then simplifying. Arranging terms in descending powers before collecting them keeps you from missing any.
+Take each term of the first polynomial in turn and multiply it by every term of the second. Before collecting like terms, check that you have included every product.
 
 ## Practice
 
-**A question to start with.** Which terms must the monomial outside the brackets multiply?
+**A question to start with.** Draw an arrow from the monomial outside the brackets to each term inside. Which multiplication does each arrow represent?
 
 :::exercise
 Find the products:

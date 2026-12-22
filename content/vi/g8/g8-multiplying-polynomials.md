@@ -11,9 +11,9 @@ minutes: 35
 - Dùng phép nhân đa thức để tính diện tích, thể tích và các đại lượng trong bài toán thực tế.
 :::
 
-Giả sử một mảnh đất hình chữ nhật có chiều rộng $x$ m và chiều dài $(x+6)$ m. Chủ đất mở rộng mảnh đất: chiều dài tăng thêm $4$ m và chiều rộng tăng thêm $3$ m. Diện tích mới là $(x+10)(x+3)$ (m²).
+Hãy hình dung một mảnh đất hình chữ nhật rộng $x$ m và dài $(x+6)$ m. Chủ đất tăng chiều dài thêm $4$ m và chiều rộng thêm $3$ m. Khi đó, diện tích mới là $(x+10)(x+3)$ (m²).
 
-Diện tích tăng thêm là bao nhiêu mét vuông? Muốn biết, ta phải **nhân hai đa thức** $(x+10)$ và $(x+3)$ rồi trừ đi diện tích cũ. Bài này dạy ta cách nhân, và cả cách chia, các đa thức.
+Mảnh đất rộng thêm bao nhiêu mét vuông? Bạn hãy **nhân hai đa thức** $(x+10)$ và $(x+3)$ rồi trừ đi diện tích ban đầu. Sau khi tìm hiểu phép nhân, ta sẽ học cách chia đa thức cho đơn thức.
 
 ## Nhân đơn thức với đa thức
 
@@ -63,7 +63,7 @@ Quy tắc này đúng vì chia cho $B$ là nhân với $\dfrac1B$, rồi dùng t
 
 ## Ví dụ
 
-Ta bắt đầu với nhân đơn thức với đa thức.
+Bạn thử chỉ ra từng hạng tử trong ngoặc. Khi nhân đơn thức bên ngoài với đa thức trong ngoặc, bạn sẽ viết được những tích nào?
 
 :::example Nhân đơn thức với đa thức
 Thực hiện phép nhân $-3x^2y(x-2y+1)$.
@@ -169,11 +169,11 @@ Vậy diện tích tăng thêm là $7x+30$ (m²), và bằng $100$ m² khi $x=10
 - Chia đa thức cho đơn thức: chia từng hạng tử cho đơn thức đó rồi cộng các thương.
 - Cẩn thận với dấu âm và đừng bỏ sót hạng tử khi nhân hoặc chia.
 
-Nhân đa thức thực chất là nhân lần lượt từng hạng tử với nhau rồi thu gọn. Sắp xếp các hạng tử theo lũy thừa giảm dần trước khi gộp sẽ giúp bạn không bỏ sót hạng tử nào.
+Khi nhân hai đa thức, bạn hãy chọn lần lượt từng hạng tử của đa thức thứ nhất và nhân nó với mọi hạng tử của đa thức thứ hai. Trước khi thu gọn, hãy kiểm tra xem có tích nào bị bỏ sót không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đơn thức ngoài ngoặc cần nhân với những hạng tử nào?
+**Gợi ý cho bài đầu.** Bạn thử vẽ mũi tên từ đơn thức ngoài ngoặc đến từng hạng tử trong ngoặc. Mỗi mũi tên ứng với phép nhân nào?
 
 :::exercise
 Thực hiện phép nhân:

@@ -11,9 +11,9 @@ minutes: 20
 - Dùng đơn thức để viết gọn diện tích, thể tích trong bài toán thực tế.
 :::
 
-Bạn thử nhìn một hộp quà có đáy là hình vuông cạnh $x$ cm. Chiều cao hộp gấp đôi cạnh đáy, tức là $2x$ cm. Thể tích hộp là $x\cdot x\cdot2x$ (cm³). Viết như vậy vừa dài vừa khó nhìn. Có cách nào viết gọn hơn không, và biểu thức này thuộc loại biểu thức nào?
+Hãy hình dung một hộp quà có đáy là hình vuông cạnh $x$ cm. Chiều cao của hộp gấp đôi cạnh đáy, tức là $2x$ cm. Khi tính thể tích, bạn được $x\cdot x\cdot2x$ (cm³). Bạn thấy thừa số nào lặp lại? Liệu ta có thể viết tích này gọn hơn không?
 
-Ở lớp 7, bạn đã biết dùng chữ thay cho số, và biết nhân hai lũy thừa cùng cơ số. Hai điều đó là đủ để ta làm quen với loại biểu thức đơn giản nhất, gọi là đơn thức. Biết đơn thức rồi, ta có thể gọi tên, so sánh và tính toán với những biểu thức như thể tích hộp quà một cách gọn gàng.
+Ở lớp 7, bạn đã biết dùng chữ thay cho số và nhân hai lũy thừa cùng cơ số. Hãy dùng hai điều đó để viết gọn thể tích hộp quà. Qua ví dụ này, bạn sẽ làm quen với một loại biểu thức gọi là đơn thức.
 
 ## Đơn thức và đơn thức thu gọn
 
@@ -78,7 +78,7 @@ $$(a\,x^m y^n)\cdot(b\,x^p y^q)=ab\,x^{m+p}y^{n+q}.$$
 
 ## Ví dụ
 
-Ta bắt đầu với câu hỏi cơ bản nhất: một biểu thức cho trước có phải là đơn thức không? Ví dụ dưới đây cho bạn cách kiểm tra từng biểu thức.
+Bạn hãy nhìn vào các phép tính trong từng biểu thức dưới đây. Biểu thức nào là đơn thức? Bạn dựa vào dấu hiệu nào để nhận ra?
 
 :::example Nhận biết đơn thức
 Trong các biểu thức $5$, $-x^2y$, $2x+3$, $\dfrac{4}{y}$, $\dfrac{1}{3}xy^2$, biểu thức nào là đơn thức?
@@ -189,13 +189,13 @@ Vậy tổng thể tích là $3x^3$ cm³, và bằng $192$ cm³ khi $x=4$.
 - Hai đơn thức đồng dạng nếu hệ số khác $0$ và cùng phần biến. Muốn cộng hay trừ chúng, ta cộng hay trừ các hệ số và giữ nguyên phần biến.
 - Muốn nhân hai đơn thức, ta nhân các hệ số với nhau và nhân các phần biến với nhau (cộng số mũ của cùng một biến).
 - Muốn kiểm tra kết quả, ta thay biến bằng một số nhỏ, ví dụ $x=2$, rồi so sánh hai vế.
-Câu hỏi đầu bài đã có lời đáp: thể tích hộp quà viết gọn được thành một đơn thức, và đơn thức cho ta cách gọi tên, so sánh, tính toán rất gọn. Điều cần nhớ nhất là cộng thì giữ nguyên phần biến, còn nhân thì cộng số mũ.
+Trở lại với hộp quà, bạn đã viết được thể tích dưới dạng một đơn thức thu gọn. Bạn có thể chỉ ra hệ số, phần biến và bậc của đơn thức ấy không?
 
-Đơn thức là viên gạch nhỏ nhất của đa thức, nên đọc đúng hệ số, phần biến và bậc là kĩ năng nền. Khi thu gọn đơn thức, bạn nhân các hệ số với nhau và cộng số mũ của cùng một biến.
+Khi cộng hai đơn thức đồng dạng, bạn cộng các hệ số và giữ nguyên phần biến. Khi nhân hai đơn thức, bạn nhân các hệ số và cộng số mũ của cùng một biến.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Biểu thức nào có phép cộng hoặc trừ giữa các hạng tử?
+**Gợi ý cho bài đầu.** Bạn thử tìm những biểu thức có dấu cộng hoặc dấu trừ nối các hạng tử. Trong những biểu thức còn lại, có biểu thức nào chứa biến ở mẫu không?
 
 :::exercise
 Trong các biểu thức $-3$, $x^2y$, $x-2y$, $\dfrac{5}{x}$, $\dfrac{2}{3}ab$, $y^3$, biểu thức nào là đơn thức?
