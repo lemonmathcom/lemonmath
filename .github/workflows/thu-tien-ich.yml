@@ -25,8 +25,8 @@ jobs:
         run: |
           npm ci
           pip install --quiet playwright
-      - name: Unit tests
-        run: node --test tools/test/*.test.js
+      - name: Unit tests (tools)
+        run: node --test tools/test/tools-core.test.js tools/test/expr.test.js tools/test/graph-paper.test.js tools/test/fraction.test.js tools/test/probability.test.js tools/test/variation-table.test.js tools/test/whiteboard.test.js tools/test/exgen.test.js tools/test/worksheet-bank.test.js tools/test/practice-bank.test.js
       - name: Build the site
         run: OUT_DIR=/tmp/lm-dist npm run build
       - name: Screenshots
