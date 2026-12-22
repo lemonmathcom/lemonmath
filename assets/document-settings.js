@@ -357,7 +357,7 @@
     if (index && count) {
       // 22/12/2026, chủ dự án: "cuối trang mỗi tài liệu xuất ra đều có đánh số trang cạnh mã QR, gọn nhẹ"
       const line = document.createElement('div');
-      line.textContent = `${info.language === 'vi' ? 'Trang' : 'Page'} ${index}/${count}`;
+      line.textContent = `${index}/${count}`;   // 22/12/2026: "bỏ cả chữ Trang trước số thứ tự trang"
       foot.querySelector('.lm-doc-footer-page').append(line);
     }
     if (code) {
@@ -388,10 +388,9 @@
     const mark = (await markSvg).replace('<svg ', '<svg x="0" y="1" width="5" height="5" ');
     const asset = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="7mm" viewBox="0 0 188 7">${mark}</svg>`)}")`;
     const style = document.createElement('style');
-    const page = info.language === 'vi' ? 'Trang' : 'Page';   // a small page number in the corner of every printed page
     style.textContent = `@page lm-document {
       @bottom-left { content: ${asset}; width: 145mm; overflow: visible; text-align: left; vertical-align: middle; }
-      @bottom-right { content: "${page} " counter(page) "/" counter(pages); width: 40mm; padding: 0; text-align: right; vertical-align: middle; font: 6.5pt Arial, sans-serif; color: #888; }
+      @bottom-right { content: counter(page) "/" counter(pages); width: 40mm; padding: 0; text-align: right; vertical-align: middle; font: 6.5pt Arial, sans-serif; color: #888; }
     }`;
     foot.append(style);
   }

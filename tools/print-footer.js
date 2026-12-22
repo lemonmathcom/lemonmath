@@ -50,9 +50,9 @@ function lemonSvg() {
  * last line (browsers with @page margin boxes show the lemon; the footer after the text prints everywhere). */
 function printFooterCss(url, lang = 'vi') {
   const data = (svg) => `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
-  const page = lang === 'vi' ? 'Trang' : 'Page';   // 22/12/2026: a small page number in the corner of every page
+  // 22/12/2026: a small page number ("2/5") in the corner of every page
   return `@page{margin-top:7mm;margin-bottom:9mm;@bottom-left{content:${data(lemonSvg())};vertical-align:middle;text-align:left}` +
-    `@bottom-right{content:"${page} " counter(page) "/" counter(pages);vertical-align:middle;text-align:right;font:6.5pt Arial,sans-serif;color:#888}}` +
+    `@bottom-right{content:counter(page) "/" counter(pages);vertical-align:middle;text-align:right;font:6.5pt Arial,sans-serif;color:#888}}` +
     `@media print{body::after{content:${data(footerSvg(url, lang))};display:block;margin-top:4mm;break-inside:avoid}}`;
 }
 

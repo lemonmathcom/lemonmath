@@ -42,7 +42,7 @@ LIGHT = (0.47, 0.47, 0.47)
 # đề, tài liệu gốc trên kho (21/12/2026, chủ dự án: "nhẹ màu và đỡ thấy phiền nhất có thể"): paler text, link and QR code
 # 22/12/2026, chủ dự án chọn "đậm thêm một chút" để in máy kém vẫn đọc được (vẫn nhạt hơn chân trang trên trang)
 SOFT_TEXT, SOFT_LINK, SOFT_QR = (0.52, 0.52, 0.52), (0.31, 0.54, 0.41), '#6b6b6b'
-MARK = 'lemonmath.com chan-trang-qr 7'   # PDF producer of a stamped file (keywords: its link)
+MARK = 'lemonmath.com chan-trang-qr 9'   # PDF producer of a stamped file (keywords: its link)
 
 
 def first_font(paths):
@@ -80,6 +80,13 @@ def credit_of(text):
     if len(left) <= 3 or left.endswith(':') or re.fullmatch(r'[\d\s/|·.-]+', left):
         return ''
     return left
+
+
+def tidy_credit(text):
+    """22/12/2026, chủ dự án: bỏ đoạn "không phải đề chính thức...", chỉ cần "Biên soạn bởi Lemonmath"."""
+    if re.search(r'Lemonmath biên soạn|không phải đề chính thức', text or '', re.I):
+        return 'Biên soạn bởi Lemonmath'
+    return text
 
 
 def better_credit(old, new):
@@ -174,7 +181,7 @@ def fit(font, text, size, width):
 def draw_footer(page, url, png, n, total, lang, source, fonts, full, soft=False):
     """Bản nhẹ (21/12/2026). full (the last page): a hairline, small grey text, the link and a QR code about 1 cm wide;
     (one short line, 21/12/2026: "đơn giản gọn nhẹ nhất có thể"); every other page: only the small yellow lemon logo in the corner (and, beside it in small grey, the source or the note
-    that stood on the old footer, such as a school's name or "Đề ôn tập do Lemonmath biên soạn, không phải đề chính thức")."""
+    that stood on the old footer, such as a school's name or "Biên soạn bởi Lemonmath")."""
     import pymupdf
     t = TEXT[lang]
     regular = fonts[0]
@@ -182,7 +189,7 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full, soft=False)
     left, right = 28, w - 28
     # 22/12/2026, chủ dự án: "cuối trang mỗi tài liệu xuất ra đều có đánh số trang cạnh mã QR, gọn nhẹ": the site's own
     # files (not soft) get a small "Trang n/N" in the bottom right corner, beside the QR code on the last page
-    label = '' if soft or not total else f'{t["page"]} {n}/{total}'
+    label = '' if soft or not total else f'{n}/{total}'   # 22/12/2026: no word "Trang" before the number
     lw = regular.text_length(label, fontsize=6.5) if label else 0
     if not full:
         if label:
@@ -264,7 +271,7 @@ def stamp_pdf(data, url, lang='vi', source='', logo=True):
                 if not own and OWN_LINK.fullmatch(lk['uri']):
                     own = lk['uri']                       # the old footer's link to this very file (lemonmath.com/d/…)
                 page.delete_link(lk)
-    source = source or getattr(src, '_lemon_credit', '')    # school or author named on the old footer line
+    source = tidy_credit(source or getattr(src, '_lemon_credit', ''))   # school or author named on the old footer line
     url = own or getattr(src, '_lemon_link', '') or url                                        # a link to the file itself beats a link to its page
     work = pymupdf.open(stream=src.tobytes(), filetype='pdf')
     for page in work:
@@ -424,7 +431,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
     def full(hf, width, credit, body=False):
         """Every page: the invitation, the link and a QR code about 1 cm wide (bản nhẹ, 21/12/2026). body: once, after
         the last line of the document."""
-        credit = source or credit
+        credit = tidy_credit(source or credit)
         table = d.add_table(rows=1, cols=2) if body else hf.add_table(rows=1, cols=2, width=width)
         table.alignment = WD_TABLE_ALIGNMENT.CENTER
         tbl_pr = table._tbl.tblPr
@@ -552,7 +559,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
                     credit = better_credit(credit, clean(hf))
         s = d.sections[-1]
         if end == 'float':
-            float_footer(s, source or credit)
+            float_footer(s, tidy_credit(source or credit))
             report['chân trang nhẹ ở lề dưới trang cuối, các trang khác để nguyên'] += 1
         else:
             gap = d.add_paragraph()
