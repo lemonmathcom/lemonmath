@@ -3735,6 +3735,22 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "5b88a01210a081eeae51f8c0f324ef5f15a50189"
+  },
+  "sox7gd": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 9 năm học 2024–2025 – Trường THCS Nguyễn Trãi",
+   "source": "Trường THCS Nguyễn Trãi",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "2482de9e2c5d3681e63ae0493818fc39e1a22ed6"
+  },
+  "cl6qdf": {
+   "grade": 7,
+   "title": "Đề kiểm tra giữa học kì II môn Toán 7 năm học 2024–2025 – Trường THCS Nguyễn Trãi",
+   "source": "Trường THCS Nguyễn Trãi",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "c548edce84b883b30c1138719c69f5e2177f76e4"
   }
  },
  "questions": [
@@ -50954,6 +50970,342 @@
    "answer": "B",
    "solution": "Theo định lí Pythagore, $BC=\\sqrt{5^2+12^2}=13$ cm. Vậy $\\sin C=\\frac{AB}{BC}=\\frac{5}{13}$.",
    "lesson": "g9/acute-angle-trig-ratios",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sox7gd",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Cặp số $(-1;-2)$ là nghiệm của phương trình nào dưới đây?",
+   "options": [
+    "$x - 3y = -10$",
+    "$x - y = 1$",
+    "$2x + y = 2$",
+    "$2x - y = -7$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x=-1, y=-2$ vào $x-y$ được $-1-(-2)=1$.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sox7gd",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Bất đẳng thức và tính chất",
+   "variant": false,
+   "prompt": "Hãy chọn câu đúng. Nếu $a > b$ thì",
+   "options": [
+    "$2a \\le 2b$",
+    "$3b < 3a$",
+    "$4b > 4a$",
+    "$5b \\ge 5a$"
+   ],
+   "answer": "B",
+   "solution": "Nhân hai vế của $a > b$ với $3 > 0$ được $3a > 3b$, tức $3b < 3a$.",
+   "lesson": "g9/inequalities-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sox7gd",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Giá trị của $\\sqrt{228}$ làm tròn đến chữ số thập phân thứ $2$ là",
+   "options": [
+    "$15$",
+    "$15,09$",
+    "$15,10$",
+    "$15,99$"
+   ],
+   "answer": "C",
+   "solution": "$\\sqrt{228} \\approx 15,0997$, làm tròn đến hàng phần trăm là $15,10$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sox7gd",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Căn bậc ba và căn thức bậc ba",
+   "variant": false,
+   "prompt": "Căn thức bậc ba của $x^3$ bằng",
+   "options": [
+    "$-x$",
+    "$\\frac{1}{x}$",
+    "$x$",
+    "$-\\frac{1}{x}$"
+   ],
+   "answer": "C",
+   "solution": "$\\sqrt[3]{x^3} = x$ với mọi $x$.",
+   "lesson": "g9/cube-roots",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "sox7gd",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Tất cả các giá trị của $x$ để $\\sqrt{5-5x}$ xác định là",
+   "options": [
+    "$x \\ge 0$",
+    "$x \\le 1$",
+    "$x \\ge 5$",
+    "$x \\ge 1$"
+   ],
+   "answer": "B",
+   "solution": "Điều kiện: $5 - 5x \\ge 0 \\Leftrightarrow x \\le 1$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Nếu $\\frac{a}{2} = \\frac{b}{3}$ thì",
+   "options": [
+    "$2 \\cdot a = 3 \\cdot b$",
+    "$a \\cdot b = 2 \\cdot 3$",
+    "$a \\cdot 3 = b \\cdot 2$",
+    "$a:3 = b:2$"
+   ],
+   "answer": "C",
+   "solution": "Từ tỉ lệ thức $\\frac{a}{2} = \\frac{b}{3}$ suy ra tích chéo $a \\cdot 3 = b \\cdot 2$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Từ đẳng thức $2 \\cdot (-48) = (-6) \\cdot 16$, ta có thể lập được tỉ lệ thức nào?",
+   "options": [
+    "$\\frac{2}{-48} = \\frac{-6}{16}$",
+    "$\\frac{2}{-6} = \\frac{-48}{16}$",
+    "$\\frac{-6}{-48} = \\frac{16}{2}$",
+    "$\\frac{-6}{2} = \\frac{-48}{16}$"
+   ],
+   "answer": "D",
+   "solution": "Kiểm tra tích chéo: $(-6) \\cdot 16 = 2 \\cdot (-48)$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Từ dãy tỉ số $\\frac{a}{5} = \\frac{b}{3} = \\frac{c}{7}$, ta có thể viết:",
+   "options": [
+    "$a:3 = b:5 = c:7$",
+    "$a:5 = b:3 = c:7$",
+    "$a:7 = b:5 = c:3$",
+    "$a:3 = b:7 = c:5$"
+   ],
+   "answer": "B",
+   "solution": "Các số $a, b, c$ tỉ lệ với $5, 3, 7$ nên viết là $a:5 = b:3 = c:7$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Từ tỉ lệ thức $\\frac{x}{4} = \\frac{y}{5}$ suy ra:",
+   "options": [
+    "$\\frac{x}{4} = \\frac{y}{5} = \\frac{y-x}{5-4}$",
+    "$\\frac{x}{4} = \\frac{y}{5} = \\frac{x-y}{4+5}$",
+    "$\\frac{x}{4} = \\frac{y}{5} = \\frac{x+y}{4-5}$",
+    "$\\frac{x}{4} = \\frac{y}{5} = \\frac{x-y}{5-4}$"
+   ],
+   "answer": "A",
+   "solution": "Áp dụng tính chất dãy tỉ số bằng nhau: $\\frac{x}{4} = \\frac{y}{5} = \\frac{y-x}{5-4}$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Từ tỉ lệ thức $\\frac{x}{-8} = \\frac{2}{7}$, ta có",
+   "options": [
+    "$x = \\frac{7 \\cdot 2}{-8}$",
+    "$x = \\frac{-8 \\cdot 7}{2}$",
+    "$x = \\frac{-8 \\cdot 2}{7}$",
+    "$x = \\frac{2 \\cdot 8}{7}$"
+   ],
+   "answer": "C",
+   "solution": "Nhân chéo chia ngang: $x = \\frac{-8 \\cdot 2}{7}$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Trong các biểu thức sau, biểu thức nào là biểu thức số?",
+   "options": [
+    "$15 - x + y$",
+    "$2 - (3.4 + 5)$",
+    "$3x - 2$",
+    "$3x - 2y + 1$"
+   ],
+   "answer": "B",
+   "solution": "Biểu thức số chỉ chứa các số và phép toán, không chứa biến.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Biểu thức đại số biểu thị nửa tổng hai số $x$ và $y$ là",
+   "options": [
+    "$x + y$",
+    "$\\frac{x-y}{2}$",
+    "$\\frac{x+y}{2}$",
+    "$\\frac{x.y}{2}$"
+   ],
+   "answer": "C",
+   "solution": "Nửa tổng của $x$ và $y$ là tổng $(x+y)$ chia cho $2$, tức $\\frac{x+y}{2}$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Quan hệ giữa góc và cạnh đối diện trong một tam giác. Quan hệ giữa đường vuông góc và đường xiên",
+   "variant": false,
+   "prompt": "Tam giác $MNP$ có $MN < MP < NP$ thì",
+   "options": [
+    "$M < P < N$",
+    "$N < P < M$",
+    "$P < N < M$",
+    "$P < M < N$"
+   ],
+   "answer": "C",
+   "solution": "Góc đối diện cạnh lớn hơn là góc lớn hơn: đối diện $MN, MP, NP$ lần lượt là $\\widehat{P}, \\widehat{N}, \\widehat{M}$ nên $P < N < M$.",
+   "lesson": "g7/angles-and-opposite-sides",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+   "variant": false,
+   "prompt": "Cho tam giác $ABC$ có đường trung tuyến $AM$ và trọng tâm $G$. Khi đó tỉ số $\\frac{AM}{GM}$ bằng",
+   "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$",
+    "$3$",
+    "$2$"
+   ],
+   "answer": "C",
+   "solution": "Trọng tâm $G$ cách đỉnh một khoảng bằng $\\frac{2}{3}$ độ dài đường trung tuyến, nên $GM = \\frac{1}{3}AM \\Rightarrow \\frac{AM}{GM} = 3$.",
+   "lesson": "g7/medians-angle-bisectors",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+   "variant": false,
+   "prompt": "Tam giác $DEF$ có $O$ là giao điểm của ba đường trung trực. Trong các khẳng định sau đây, khẳng định nào đúng?",
+   "options": [
+    "$OE = OD$",
+    "$OE = DE$",
+    "$OF = EF$",
+    "$OD = DF$"
+   ],
+   "answer": "A",
+   "solution": "Giao điểm ba đường trung trực cách đều ba đỉnh của tam giác nên $OD = OE = OF$.",
+   "lesson": "g7/perpendicular-bisectors-altitudes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cl6qdf",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Một tam giác cân có số đo góc ở một đáy bằng $55^\\circ$ thì số đo góc ở đỉnh là",
+   "options": [
+    "$110^\\circ$",
+    "$55^\\circ$",
+    "$60^\\circ$",
+    "$70^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Góc ở đỉnh bằng $180^\\circ - 2 \\cdot 55^\\circ = 70^\\circ$.",
+   "lesson": "g7/triangle-angle-sum",
    "levels": [
     "TH"
    ]
