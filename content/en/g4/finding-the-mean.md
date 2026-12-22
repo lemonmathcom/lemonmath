@@ -87,6 +87,59 @@ So the third number is $8$.
 **Check.** $(7+12+8)\div3=27\div3=9$. Correct.
 :::
 
+:::diagram Bar model: three numbers with mean $9$
+alt: Two bars of the same length: the top bar is three equal parts each labelled 9; the bottom bar is split into parts labelled 7, 12 and a question mark
+point P1 0,1.6 ""
+point P2 9,1.6 ""
+point P3 9,2.4 ""
+point P4 0,2.4 ""
+polygon P1 P2 P3 P4
+point P5 3,1.6 ""
+point P6 3,2.4 ""
+segment P5 P6
+point P7 6,1.6 ""
+point P8 6,2.4 ""
+segment P7 P8
+label 1.5,2 "9"
+label 4.5,2 "9"
+label 7.5,2 "9"
+point P9 0,0 ""
+point P10 2.333,0 ""
+point P11 2.333,0.8 ""
+point P12 0,0.8 ""
+polygon P9 P10 P11 P12
+point P13 2.333,0 ""
+point P14 6.333,0 ""
+point P15 6.333,0.8 ""
+point P16 2.333,0.8 ""
+polygon P13 P14 P15 P16
+point P17 6.333,0 ""
+point P18 9,0 ""
+point P19 9,0.8 ""
+point P20 6.333,0.8 ""
+polygon P17 P18 P19 P20
+label 1.167,0.4 "7"
+label 4.333,0.4 "12"
+label 7.667,0.4 "?"
+label -2.1,2 "mean"
+label -2.1,0.4 "numbers"
+point P21 9,0 ""
+point P22 9,2.4 ""
+segment P21 P22 dashed
+point P23 0,-0.45 ""
+point P24 9,-0.45 ""
+segment P23 P24
+point P25 0,-0.45 ""
+point P26 0,-0.2 ""
+segment P25 P26
+point P27 9,-0.45 ""
+point P28 9,-0.2 ""
+segment P27 P28
+label 4.5,-1 "same total"
+:::
+
+The two bars are the same length, because three numbers with mean $9$ add up to the same total as three nines. Once you know the whole bar is $9\times3=27$, the missing piece is simply what is left after you take away $7$ and $12$.
+
 :::warning Mistakes to watch out for
 - **Forgetting to divide.** **Incorrect** the mean of $6$, $8$, $10$ is $24$. **Why?** $24$ is only the sum, and we still have to share it equally. **Correction** $24\div3=8$.
 - **Dividing by the wrong number.** **Incorrect** $(4+6+8)\div2=9$. **Why?** There are $3$ numbers, so we divide by $3$. **Correction** $18\div3=6$.
@@ -103,6 +156,7 @@ So the third number is $8$.
 - division | phép chia
 - number line | trục số
 - missing number | số còn thiếu
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

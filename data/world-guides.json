@@ -1,0 +1,1085 @@
+{
+ "_note": "Nguồn: SEAB (SEC 2027, G3 Mathematics K310; PSLE 0008), ACARA Australian Curriculum v9.0 (nội dung Year 7–10 qua bản tổng hợp của QCAA) và NAP/NAPLAN 2027, CBSE Class X Mathematics 2026–27; đối chiếu ngày 22/12/2026. Trang dựng bởi tools/world.js; lessons là id trong data/curriculum.json có tệp content/en.",
+ "guides": [
+  {
+   "id": "singapore",
+   "en": {
+    "title": "Learn with Lemonmath if you study in Singapore",
+    "lead": "If you are working towards the new Secondary Education Certificate in Singapore, you can use Lemonmath as a quiet, patient place to revise each topic at your own pace. Below, every part of the G3 Mathematics syllabus is matched with lessons that explain the idea step by step, with worked examples and exercises you can check straight away. Pick one topic a day, take your time with it, and let the small wins add up.",
+    "exam": "This guide follows SEAB's G3 Mathematics syllabus (K310, which replaces O-Level 4052) for the SEC examination from 2027."
+   },
+   "vi": {
+    "title": "Học cùng Lemonmath khi bạn theo chương trình Singapore",
+    "lead": "Nếu bạn đang chuẩn bị cho kì thi lấy Chứng chỉ Giáo dục Trung học (SEC) mới của Singapore, Lemonmath mong được làm một góc học yên tĩnh và kiên nhẫn, nơi bạn ôn từng chủ đề theo nhịp của riêng mình. Ở bên dưới, mỗi phần trong chương trình Toán G3 đều được nối với những bài học giải thích ý tưởng từng bước một, có ví dụ giải mẫu và bài tập để bạn tự kiểm tra ngay. Mỗi ngày chỉ cần một chủ đề nhỏ, học thong thả và chắc chắn, rồi những tiến bộ nhỏ ấy sẽ dần cộng lại thành sự tự tin.",
+    "exam": "Hướng dẫn này bám theo chương trình Toán G3 của SEAB (mã K310, thay cho mã 4052 của kì thi O-Level) dành cho kì thi SEC từ năm 2027."
+   },
+   "facts": [
+    {
+     "en": "From 2027, the Singapore-Cambridge Secondary Education Certificate (SEC) combines the former N(T)-Level, N(A)-Level and O-Level examinations into one certificate, awarded jointly by SEAB, MOE and Cambridge.",
+     "vi": "Từ năm 2027, Chứng chỉ Giáo dục Trung học Singapore–Cambridge (SEC) gộp các kì thi N(T)-Level, N(A)-Level và O-Level trước đây thành một chứng chỉ chung, do SEAB, Bộ Giáo dục Singapore (MOE) và Cambridge cùng cấp."
+    },
+    {
+     "en": "Each subject is taken at its own level: G1 (like the old N(T)), G2 (like N(A)) or G3 (like O-Level, graded A1 to 9).",
+     "vi": "Mỗi môn được thi ở một mức riêng: G1 (tương ứng N(T) cũ), G2 (tương ứng N(A)) hoặc G3 (tương ứng O-Level, xếp loại từ A1 đến 9)."
+    },
+    {
+     "en": "G3 Mathematics has two papers of 2 hours 15 minutes, each worth 90 marks and 50% of the grade; the last question of Paper 2 applies mathematics to a real-world situation.",
+     "vi": "Môn Toán G3 có hai bài thi, mỗi bài 2 giờ 15 phút, 90 điểm và chiếm 50% kết quả; câu cuối của Bài 2 là một tình huống thực tế cần vận dụng toán học."
+    },
+    {
+     "en": "An approved calculator may be used in both papers, a list of formulae is given, and non-exact answers are expected to 3 significant figures (angles in degrees to 1 decimal place) unless a question says otherwise.",
+     "vi": "Thí sinh được dùng máy tính cầm tay đã được duyệt ở cả hai bài, đề có kèm bảng công thức, và kết quả không đúng tuyệt đối thường được làm tròn đến 3 chữ số có nghĩa (góc tính bằng độ làm tròn đến 1 chữ số thập phân), trừ khi câu hỏi yêu cầu khác."
+    },
+    {
+     "en": "At primary level, PSLE Mathematics (0008) has Paper 1 without a calculator (1 hour 10 minutes) and Paper 2 with a calculator (1 hour 20 minutes), 100 marks in total.",
+     "vi": "Ở bậc tiểu học, môn Toán của kì thi PSLE (mã 0008) gồm Bài 1 không dùng máy tính (1 giờ 10 phút) và Bài 2 được dùng máy tính (1 giờ 20 phút), tổng cộng 100 điểm."
+    }
+   ],
+   "sections": [
+    {
+     "en": "Number and Algebra",
+     "vi": "Số và Đại số",
+     "items": [
+      {
+       "en": "Primes, prime factorisation, HCF and LCM, and finding squares, cubes and their roots",
+       "vi": "Số nguyên tố, phân tích ra thừa số nguyên tố, ƯCLN và BCNN, tìm bình phương, lập phương và căn của chúng",
+       "lessons": [
+        "prime-numbers",
+        "highest-common-factor",
+        "lowest-common-multiple",
+        "square-roots-radicals",
+        "cube-roots"
+       ]
+      },
+      {
+       "en": "Integers, rational and real numbers on the number line, and the inequality symbols",
+       "vi": "Số nguyên, số hữu tỉ, số thực trên trục số và các kí hiệu bất đẳng thức",
+       "lessons": [
+        "set-of-integers",
+        "set-of-rational-numbers",
+        "recurring-decimals",
+        "set-of-real-numbers"
+       ]
+      },
+      {
+       "en": "Approximation and estimation with decimal places and significant figures",
+       "vi": "Làm tròn và ước lượng theo chữ số thập phân và chữ số có nghĩa",
+       "lessons": [
+        "rounding-and-estimating",
+        "approximations-errors"
+       ]
+      },
+      {
+       "en": "Standard form and the laws of indices, including zero, negative and fractional indices",
+       "vi": "Dạng chuẩn A × 10ⁿ và các quy tắc lũy thừa, kể cả số mũ 0, số mũ âm và số mũ phân số",
+       "lessons": [
+        "powers-natural-exponents",
+        "powers-of-rational-numbers",
+        "real-exponents",
+        "gcse-number",
+        "igcse-number"
+       ]
+      },
+      {
+       "en": "Ratio, map scales, and direct and inverse proportion",
+       "vi": "Tỉ số, tỉ lệ bản đồ, đại lượng tỉ lệ thuận và tỉ lệ nghịch",
+       "lessons": [
+        "ratios-and-percentages",
+        "proportions",
+        "direct-proportion"
+       ]
+      },
+      {
+       "en": "Percentages, percentage increase and decrease, and reverse percentages",
+       "vi": "Tỉ số phần trăm, tăng giảm theo phần trăm và tìm lại giá trị ban đầu",
+       "lessons": [
+        "one-number-as-percentage",
+        "percentage-of-an-amount",
+        "ratio-percentage-problems",
+        "igcse-number"
+       ]
+      },
+      {
+       "en": "Average rate, average speed and converting units such as km/h to m/s",
+       "vi": "Tốc độ trung bình, vận tốc trung bình và đổi đơn vị như km/h sang m/s",
+       "lessons": [
+        "speed-uniform-motion",
+        "sat-ratios-percentages-units"
+       ]
+      },
+      {
+       "en": "Algebraic expressions, formulae and the nth term of a pattern",
+       "vi": "Biểu thức đại số, công thức và số hạng thứ n của một dãy hình mẫu",
+       "lessons": [
+        "algebraic-expressions",
+        "sequences-intro",
+        "arithmetic-progressions"
+       ]
+      },
+      {
+       "en": "Expanding and factorising, including the identities for (a ± b)² and a² − b²",
+       "vi": "Khai triển và phân tích đa thức thành nhân tử, kể cả các hằng đẳng thức (a ± b)² và a² − b²",
+       "lessons": [
+        "g8-multiplying-polynomials",
+        "squares-identities",
+        "factorising-polynomials",
+        "igcse-algebra-graphs"
+       ]
+      },
+      {
+       "en": "Algebraic fractions and changing the subject of a formula",
+       "vi": "Phân thức đại số và biến đổi công thức để biểu diễn một đại lượng theo các đại lượng khác",
+       "lessons": [
+        "intro-algebraic-fractions",
+        "add-subtract-algebraic-fractions",
+        "multiply-divide-algebraic-fractions"
+       ]
+      },
+      {
+       "en": "Graphs of linear and quadratic functions, gradient, turning points and symmetry",
+       "vi": "Đồ thị hàm số bậc nhất và bậc hai, hệ số góc, đỉnh và trục đối xứng",
+       "lessons": [
+        "linear-functions-graphs",
+        "gradient-of-a-line",
+        "function-y-equals-ax2",
+        "quadratic-function"
+       ]
+      },
+      {
+       "en": "Power and exponential function graphs, and estimating the gradient of a curve with a tangent",
+       "vi": "Đồ thị hàm lũy thừa, hàm mũ và ước lượng độ dốc của đường cong bằng tiếp tuyến",
+       "lessons": [
+        "exp-log-functions",
+        "derivative-definition",
+        "gcse-higher-algebra"
+       ]
+      },
+      {
+       "en": "Linear equations, simultaneous linear equations by substitution, elimination and graphs, and linear inequalities on a number line",
+       "vi": "Phương trình bậc nhất, hệ hai phương trình bậc nhất giải bằng phương pháp thế, cộng đại số, đồ thị, và bất phương trình bậc nhất biểu diễn trên trục số",
+       "lessons": [
+        "linear-equations-one-unknown",
+        "simultaneous-equations-intro",
+        "solving-simultaneous-equations",
+        "simultaneous-equation-problems",
+        "linear-inequalities-one-unknown"
+       ]
+      },
+      {
+       "en": "Quadratic equations by factorising, the formula, completing the square and graphs, plus forming equations from problems",
+       "vi": "Phương trình bậc hai giải bằng phân tích nhân tử, công thức nghiệm, phương pháp bình phương và đồ thị, cùng việc lập phương trình từ bài toán",
+       "lessons": [
+        "quadratic-equations",
+        "equations-reducible-to-linear",
+        "g9-equation-word-problems"
+       ]
+      },
+      {
+       "en": "Set language and notation, subsets and Venn diagrams",
+       "vi": "Ngôn ngữ và kí hiệu tập hợp, tập con và biểu đồ Venn",
+       "lessons": [
+        "intro-to-sets",
+        "sets-and-set-operations",
+        "gcse-probability"
+       ]
+      },
+      {
+       "en": "Matrices: showing information, multiplying by a scalar, adding and multiplying matrices",
+       "vi": "Ma trận: trình bày thông tin, nhân với một số, cộng và nhân hai ma trận",
+       "lessons": [
+        "ibai-hl-matrices-graphs"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Geometry and Measurement",
+     "vi": "Hình học và Đo lường",
+     "items": [
+      {
+       "en": "Angles, parallel lines, triangles, quadrilaterals and angle sums of polygons, with constructions",
+       "vi": "Góc, đường thẳng song song, tam giác, tứ giác, tổng các góc của đa giác và các phép dựng hình",
+       "lessons": [
+        "angle-pairs-bisectors",
+        "identifying-parallel-lines",
+        "triangle-angle-sum",
+        "quadrilaterals",
+        "regular-polygons",
+        "igcse-geometry"
+       ]
+      },
+      {
+       "en": "Congruence and similarity, scale drawings, and ratios of areas and volumes",
+       "vi": "Tam giác bằng nhau, đồng dạng, hình vẽ theo tỉ lệ và tỉ số diện tích, thể tích",
+       "lessons": [
+        "congruent-triangles-sss",
+        "congruence-sas-asa",
+        "similar-triangles",
+        "triangle-similarity-conditions",
+        "similar-shapes"
+       ]
+      },
+      {
+       "en": "Properties of circles: chords, tangents and angle properties",
+       "vi": "Tính chất đường tròn: dây cung, tiếp tuyến và các tính chất về góc",
+       "lessons": [
+        "arcs-and-chords",
+        "line-circle-positions",
+        "inscribed-angles",
+        "cyclic-quadrilaterals",
+        "igcse-geometry"
+       ]
+      },
+      {
+       "en": "Pythagoras' theorem and right-angled trigonometry, with elevation, depression and bearings",
+       "vi": "Định lí Pythagore và tỉ số lượng giác trong tam giác vuông, góc nâng, góc hạ và phương hướng",
+       "lessons": [
+        "pythagoras-theorem",
+        "acute-angle-trig-ratios",
+        "right-triangle-side-angle-relations",
+        "igcse-trigonometry"
+       ]
+      },
+      {
+       "en": "Sine and cosine of obtuse angles, the sine rule, the cosine rule and the area ½ab sin C",
+       "vi": "Sin và côsin của góc tù, định lí sin, định lí côsin và công thức diện tích ½ab sin C",
+       "lessons": [
+        "trig-ratios-0-180",
+        "triangle-relations",
+        "igcse-trigonometry"
+       ]
+      },
+      {
+       "en": "Area of plane figures, and volume and surface area of prisms, cylinders, pyramids, cones and spheres",
+       "vi": "Diện tích hình phẳng, thể tích và diện tích bề mặt của lăng trụ, hình trụ, hình chóp, hình nón và hình cầu",
+       "lessons": [
+        "quadrilateral-perimeter-area",
+        "area-of-a-triangle",
+        "regular-triangular-pyramids",
+        "cylinders-and-cones",
+        "spheres",
+        "igcse-mensuration"
+       ]
+      },
+      {
+       "en": "Arc length, sector and segment area, and radian measure",
+       "vi": "Độ dài cung, diện tích hình quạt, hình viên phân và đơn vị đo radian",
+       "lessons": [
+        "arc-length-sector-area",
+        "angle-trig-values",
+        "igcse-mensuration"
+       ]
+      },
+      {
+       "en": "Coordinate geometry: gradient, length of a segment and the line y = mx + c",
+       "vi": "Hình học tọa độ: hệ số góc, độ dài đoạn thẳng và đường thẳng y = mx + c",
+       "lessons": [
+        "gradient-of-a-line",
+        "equation-of-a-line",
+        "vectors-in-coordinates",
+        "igcse-coordinate-geometry"
+       ]
+      },
+      {
+       "en": "Vectors in two dimensions: column vectors, position vectors, magnitude and geometric problems",
+       "vi": "Vectơ trong mặt phẳng: vectơ cột, vectơ vị trí, độ dài và các bài toán hình học",
+       "lessons": [
+        "vector-basics",
+        "vector-sum-difference",
+        "scalar-multiplication",
+        "vectors-in-coordinates",
+        "igcse-transformations-vectors"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Statistics and Probability",
+     "vi": "Thống kê và Xác suất",
+     "items": [
+      {
+       "en": "Reading and drawing statistical diagrams, from pie charts to histograms, cumulative frequency and box plots",
+       "vi": "Đọc và vẽ các biểu đồ thống kê, từ biểu đồ hình quạt đến biểu đồ cột tần số ghép nhóm, tần số tích lũy và biểu đồ hộp",
+       "lessons": [
+        "g7-collecting-classifying-data",
+        "analysing-charts",
+        "grouped-frequency-tables",
+        "gcse-statistics",
+        "igcse-probability-statistics"
+       ]
+      },
+      {
+       "en": "Mean, median, mode, quartiles, percentiles, interquartile range and standard deviation",
+       "vi": "Số trung bình, trung vị, mốt, tứ phân vị, bách phân vị, khoảng tứ phân vị và độ lệch chuẩn",
+       "lessons": [
+        "central-tendency",
+        "dispersion",
+        "grouped-central-tendency",
+        "grouped-range-iqr",
+        "grouped-variance-sd"
+       ]
+      },
+      {
+       "en": "Probability of single and combined events with possibility diagrams and tree diagrams",
+       "vi": "Xác suất của biến cố đơn và biến cố kết hợp bằng bảng kết quả và sơ đồ cây",
+       "lessons": [
+        "events-classical-probability",
+        "union-intersection-events",
+        "addition-rule",
+        "multiplication-rule",
+        "igcse-probability-statistics"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Problems in real-world contexts",
+     "vi": "Bài toán trong bối cảnh thực tế",
+     "items": [
+      {
+       "en": "Personal and household finance: simple and compound interest, tax, instalments, bills and currency exchange",
+       "vi": "Tài chính cá nhân và gia đình: lãi đơn, lãi kép, thuế, trả góp, hóa đơn và đổi tiền tệ",
+       "lessons": [
+        "percentage-of-an-amount",
+        "ratio-percentage-problems",
+        "ibai-number-finance"
+       ]
+      },
+      {
+       "en": "Reading tables and graphs in everyday situations, including distance–time and speed–time graphs",
+       "vi": "Đọc bảng và đồ thị trong tình huống hằng ngày, kể cả đồ thị quãng đường – thời gian và vận tốc – thời gian",
+       "lessons": [
+        "line-graphs",
+        "speed-uniform-motion",
+        "derivative-real-problems"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "en": "Secondary 1 to 4 in Singapore lines up roughly with Lemonmath grades 7 to 10, but some topics sit in other years here: vectors are in grade 10, radians in grade 11, and matrices only in the IB lesson linked above.",
+     "vi": "Các lớp Secondary 1 đến 4 của Singapore gần tương ứng với lớp 7 đến lớp 10 trên Lemonmath, nhưng một vài chủ đề lại nằm ở năm khác: vectơ học ở lớp 10, radian ở lớp 11, còn ma trận hiện chỉ có trong bài IB được nối ở trên."
+    },
+    {
+     "en": "The SEC marks your working, so when you practise, write every step the way Lemonmath's worked solutions do, not only the final answer.",
+     "vi": "Bài thi SEC chấm cả phần trình bày, vì vậy khi luyện tập, bạn hãy viết đủ từng bước như cách lời giải mẫu trên Lemonmath vẫn làm, chứ đừng chỉ ghi mỗi đáp số."
+    },
+    {
+     "en": "Vietnamese pages write decimals with a comma (2,5) and English pages with a point (2.5); in Singapore you use the point, and you round to 3 significant figures unless told otherwise.",
+     "vi": "Trang tiếng Việt viết số thập phân bằng dấu phẩy (2,5), còn trang tiếng Anh dùng dấu chấm (2.5); ở Singapore bạn dùng dấu chấm và làm tròn đến 3 chữ số có nghĩa nếu đề không nói gì khác."
+    },
+    {
+     "en": "Get comfortable with your calculator early, but keep a few minutes for mental checks: a quick estimate tells you when a calculator answer has gone wrong.",
+     "vi": "Bạn nên quen tay với máy tính từ sớm, nhưng hãy luôn dành vài phút để nhẩm lại: một phép ước lượng nhanh sẽ giúp bạn nhận ra ngay khi kết quả trên máy tính có gì đó không ổn."
+    }
+   ],
+   "sources": [
+    {
+     "name": "SEAB – Secondary Education Certificate (SEC)",
+     "url": "https://www.seab.gov.sg/secondary-education-certificate-sec/"
+    },
+    {
+     "name": "SEAB – (2027 SEC) G3 Syllabuses for School Candidates",
+     "url": "https://www.seab.gov.sg/secondary-education-certificate-sec/g3-syllabuses-for-school-candidates-2027/"
+    },
+    {
+     "name": "SEAB – G3 Mathematics (K310) syllabus, 2027",
+     "url": "https://isomer-user-content.by.gov.sg/334/332ca9aa-990e-49a7-9394-23e6db5544d4/K310_y27_sy.pdf"
+    },
+    {
+     "name": "SEAB – PSLE Formats Examined in 2026",
+     "url": "https://www.seab.gov.sg/psle/psle-formats-examined-in-2026/"
+    },
+    {
+     "name": "SEAB – PSLE Mathematics (0008) syllabus, 2026",
+     "url": "https://isomer-user-content.by.gov.sg/334/fe51f29b-04ae-4fcb-a907-8db04c028510/0008_y26_sy.pdf"
+    }
+   ]
+  },
+  {
+   "id": "australia",
+   "en": {
+    "title": "Learn with Lemonmath if you study in Australia",
+    "lead": "If you are in Years 7 to 10 in Australia, Lemonmath can sit beside your school maths as a friendly place to slow down, revisit an idea and practise until it clicks. On this page, the Australian Curriculum's six strands are matched with lessons that explain each topic gently, with worked examples and exercises you can check on the spot. Whether you are catching up or getting ahead, a little steady practice each week will take you a long way.",
+    "exam": "This guide follows the Australian Curriculum: Mathematics Version 9.0 (Years 7–10) and also helps with NAPLAN numeracy in Years 7 and 9."
+   },
+   "vi": {
+    "title": "Học cùng Lemonmath khi bạn theo chương trình Úc",
+    "lead": "Nếu bạn đang học từ Year 7 đến Year 10 ở Úc, Lemonmath có thể đồng hành bên cạnh giờ toán ở trường như một góc học thân thiện, nơi bạn được chậm lại, xem lại một ý tưởng và luyện tập cho đến khi thật sự hiểu. Trên trang này, sáu mạch nội dung của Chương trình Toán quốc gia Úc được nối với những bài học giảng giải nhẹ nhàng từng chủ đề, có ví dụ giải mẫu và bài tập để bạn kiểm tra ngay tại chỗ. Dù bạn đang cần bù lại phần còn hổng hay muốn học trước một chút, chỉ cần đều đặn luyện tập mỗi tuần, bạn sẽ thấy mình tiến xa hơn mình nghĩ.",
+    "exam": "Hướng dẫn này bám theo Chương trình Toán quốc gia Úc, phiên bản 9.0 (Year 7–10), và cũng giúp bạn chuẩn bị phần Toán (numeracy) của kì đánh giá NAPLAN ở Year 7 và Year 9."
+   },
+   "facts": [
+    {
+     "en": "The Australian Curriculum: Mathematics runs from Foundation to Year 10 and is organised in six strands: Number, Algebra, Measurement, Space, Statistics and Probability.",
+     "vi": "Chương trình Toán quốc gia Úc trải từ lớp Foundation (mẫu giáo lớn) đến Year 10 và được chia thành sáu mạch: Số, Đại số, Đo lường, Không gian (hình học), Thống kê và Xác suất."
+    },
+    {
+     "en": "Each state and territory decides when to adopt Version 9.0; until that is complete, NAPLAN tests the skills common to Versions 8.4 and 9.0.",
+     "vi": "Mỗi bang và vùng lãnh thổ tự quyết định thời điểm áp dụng phiên bản 9.0; trong lúc chờ áp dụng toàn quốc, NAPLAN kiểm tra những kĩ năng chung của cả hai phiên bản 8.4 và 9.0."
+    },
+    {
+     "en": "NAPLAN is sat by students in Years 3, 5, 7 and 9; in 2027 the test window runs from 10 to 22 March.",
+     "vi": "Học sinh Year 3, 5, 7 và 9 tham gia NAPLAN; năm 2027, đợt đánh giá diễn ra từ ngày 10 đến ngày 22 tháng 3."
+    },
+    {
+     "en": "The NAPLAN numeracy test lasts 45 minutes in Year 3, 50 minutes in Year 5 and 65 minutes in Years 7 and 9, and it is taken online as a tailored test that adapts to your answers.",
+     "vi": "Bài Toán của NAPLAN kéo dài 45 phút ở Year 3, 50 phút ở Year 5 và 65 phút ở Year 7, Year 9; bài làm trực tuyến theo dạng thích ứng, tức là độ khó thay đổi theo câu trả lời của bạn."
+    },
+    {
+     "en": "In Years 7 and 9 the numeracy test starts with a short non-calculator section, and an on-screen calculator is available for the rest.",
+     "vi": "Ở Year 7 và Year 9, bài Toán bắt đầu bằng một phần ngắn không dùng máy tính, sau đó học sinh được dùng máy tính hiện trên màn hình cho phần còn lại."
+    },
+    {
+     "en": "Results are reported against four proficiency levels: Exceeding, Strong, Developing and Needs additional support.",
+     "vi": "Kết quả được báo theo bốn mức thành thạo: Vượt mức (Exceeding), Vững (Strong), Đang phát triển (Developing) và Cần hỗ trợ thêm (Needs additional support)."
+    }
+   ],
+   "sections": [
+    {
+     "en": "Number",
+     "vi": "Số",
+     "items": [
+      {
+       "en": "Squares and square roots, and writing numbers as products of prime powers (Year 7)",
+       "vi": "Số chính phương, căn bậc hai và viết một số dưới dạng tích các lũy thừa của số nguyên tố (Year 7)",
+       "lessons": [
+        "prime-numbers",
+        "powers-natural-exponents",
+        "square-roots-radicals"
+       ]
+      },
+      {
+       "en": "Integers, fractions, decimals and percentages: equivalent forms, the number line and the four operations (Years 7–8)",
+       "vi": "Số nguyên, phân số, số thập phân và phần trăm: các dạng bằng nhau, trục số và bốn phép tính (Year 7–8)",
+       "lessons": [
+        "add-subtract-integers",
+        "multiplying-integers",
+        "set-of-rational-numbers",
+        "rational-number-operations"
+       ]
+      },
+      {
+       "en": "Recurring decimals, irrational numbers such as √2 and π, the real number system, and how rounding affects repeated calculations (Years 7–10)",
+       "vi": "Số thập phân vô hạn tuần hoàn, số vô tỉ như √2 và π, tập hợp số thực và ảnh hưởng của việc làm tròn khi tính toán lặp lại nhiều lần (Year 7–10)",
+       "lessons": [
+        "recurring-decimals",
+        "set-of-real-numbers",
+        "rounding-and-estimating",
+        "approximations-errors"
+       ]
+      },
+      {
+       "en": "Ratios, percentages and financial problems (Years 7–8)",
+       "vi": "Tỉ số, phần trăm và các bài toán tài chính (Year 7–8)",
+       "lessons": [
+        "ratios-and-percentages",
+        "ratio-percentage-problems",
+        "percentage-of-an-amount"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Algebra",
+     "vi": "Đại số",
+     "items": [
+      {
+       "en": "Variables, formulas, substitution, tables of values and graphs from real data (Year 7)",
+       "vi": "Biến, công thức, thay số, bảng giá trị và đồ thị từ dữ liệu thực tế (Year 7)",
+       "lessons": [
+        "expressions-with-letters",
+        "algebraic-expressions",
+        "intro-functions-graphs",
+        "line-graphs"
+       ]
+      },
+      {
+       "en": "Expanding, factorising and simplifying, including binomial products and monic quadratics (Years 8–9)",
+       "vi": "Khai triển, phân tích nhân tử và rút gọn, kể cả tích hai nhị thức và tam thức bậc hai có hệ số cao nhất bằng 1 (Year 8–9)",
+       "lessons": [
+        "g7-add-subtract-polynomials",
+        "g8-multiplying-polynomials",
+        "squares-identities",
+        "factorising-polynomials"
+       ]
+      },
+      {
+       "en": "Exponent laws with positive, zero and negative integer exponents (Years 8–10)",
+       "vi": "Quy tắc lũy thừa với số mũ nguyên dương, bằng 0 và âm (Year 8–10)",
+       "lessons": [
+        "powers-natural-exponents",
+        "powers-of-rational-numbers",
+        "real-exponents"
+       ]
+      },
+      {
+       "en": "Linear equations and inequalities, and simultaneous linear equations solved algebraically and graphically (Years 7–10)",
+       "vi": "Phương trình, bất phương trình bậc nhất và hệ phương trình bậc nhất giải bằng đại số và đồ thị (Year 7–10)",
+       "lessons": [
+        "linear-equations-one-unknown",
+        "linear-inequalities-one-unknown",
+        "solving-simultaneous-equations",
+        "simultaneous-equation-problems"
+       ]
+      },
+      {
+       "en": "Linear relations on the Cartesian plane: gradient, midpoint and distance (Years 8–9)",
+       "vi": "Quan hệ tuyến tính trên mặt phẳng tọa độ: hệ số góc, trung điểm và khoảng cách (Year 8–9)",
+       "lessons": [
+        "linear-functions-graphs",
+        "gradient-of-a-line",
+        "vectors-in-coordinates",
+        "igcse-coordinate-geometry"
+       ]
+      },
+      {
+       "en": "Quadratic functions and solving quadratic equations graphically, numerically and algebraically (Year 9)",
+       "vi": "Hàm số bậc hai và giải phương trình bậc hai bằng đồ thị, bằng số và bằng đại số (Year 9)",
+       "lessons": [
+        "function-y-equals-ax2",
+        "quadratic-equations",
+        "quadratic-function"
+       ]
+      },
+      {
+       "en": "Exponential relations, growth and decay, and choosing a linear, quadratic or exponential model (Year 10)",
+       "vi": "Quan hệ hàm mũ, tăng trưởng và suy giảm, và lựa chọn mô hình bậc nhất, bậc hai hay hàm mũ (Year 10)",
+       "lessons": [
+        "exp-log-functions",
+        "exp-log-equations",
+        "sat-exponential-functions"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Measurement",
+     "vi": "Đo lường",
+     "items": [
+      {
+       "en": "Area of triangles, parallelograms and composite shapes (Years 7–8)",
+       "vi": "Diện tích tam giác, hình bình hành và hình ghép (Year 7–8)",
+       "lessons": [
+        "area-of-a-triangle",
+        "quadrilateral-perimeter-area"
+       ]
+      },
+      {
+       "en": "Circles: π, circumference and area (Years 7–8)",
+       "vi": "Đường tròn: số π, chu vi và diện tích hình tròn (Year 7–8)",
+       "lessons": [
+        "circumference-area-circle",
+        "arc-length-sector-area"
+       ]
+      },
+      {
+       "en": "Volume and surface area of right prisms, cylinders and composite objects (Years 7–10)",
+       "vi": "Thể tích và diện tích bề mặt của lăng trụ đứng, hình trụ và vật thể ghép (Year 7–10)",
+       "lessons": [
+        "volume-of-a-cuboid",
+        "g7-cuboids-and-cubes",
+        "cylinders-and-cones",
+        "spheres",
+        "igcse-mensuration"
+       ]
+      },
+      {
+       "en": "Angles on parallel lines and the angle sum of a triangle (Year 7)",
+       "vi": "Các góc tạo bởi đường thẳng song song và tổng ba góc của tam giác (Year 7)",
+       "lessons": [
+        "angle-pairs-bisectors",
+        "identifying-parallel-lines",
+        "triangle-angle-sum"
+       ]
+      },
+      {
+       "en": "Pythagoras' theorem and right-angled trigonometry, including direction, elevation and depression (Years 8–10)",
+       "vi": "Định lí Pythagore và lượng giác trong tam giác vuông, kể cả phương hướng, góc nâng và góc hạ (Year 8–10)",
+       "lessons": [
+        "pythagoras-theorem",
+        "acute-angle-trig-ratios",
+        "right-triangle-side-angle-relations"
+       ]
+      },
+      {
+       "en": "Rates, 12- and 24-hour time and time zones (Year 8)",
+       "vi": "Tỉ suất (đại lượng so sánh hai đơn vị), giờ 12 tiếng, 24 tiếng và múi giờ (Year 8)",
+       "lessons": [
+        "units-of-time",
+        "speed-uniform-motion"
+       ]
+      },
+      {
+       "en": "Scientific notation, measurement errors and logarithmic scales (Years 9–10)",
+       "vi": "Kí hiệu khoa học, sai số đo đạc và thang logarit (Year 9–10)",
+       "lessons": [
+        "approximations-errors",
+        "logarithms",
+        "gcse-number"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Space",
+     "vi": "Không gian (hình học)",
+     "items": [
+      {
+       "en": "Classifying triangles and quadrilaterals, and translations, reflections and rotations (Year 7)",
+       "vi": "Phân loại tam giác, tứ giác và các phép tịnh tiến, đối xứng, quay (Year 7)",
+       "lessons": [
+        "triangles-squares-hexagons",
+        "quadrilaterals",
+        "line-symmetry",
+        "igcse-transformations-vectors"
+       ]
+      },
+      {
+       "en": "Congruent and similar triangles, and proving properties of quadrilaterals (Year 8)",
+       "vi": "Tam giác bằng nhau, tam giác đồng dạng và chứng minh tính chất của tứ giác (Year 8)",
+       "lessons": [
+        "congruent-triangles-sss",
+        "congruence-sas-asa",
+        "parallelograms",
+        "rhombuses-and-squares",
+        "similar-triangles"
+       ]
+      },
+      {
+       "en": "Trigonometric ratios from similar triangles, and enlargements (Year 9)",
+       "vi": "Tỉ số lượng giác qua tam giác đồng dạng và phép vị tự (phóng to, thu nhỏ) (Year 9)",
+       "lessons": [
+        "acute-angle-trig-ratios",
+        "similar-shapes",
+        "igcse-transformations-vectors"
+       ]
+      },
+      {
+       "en": "Deductive proofs about plane shapes and circle theorems (Year 10)",
+       "vi": "Lập luận chứng minh về hình phẳng và các định lí về đường tròn (Year 10)",
+       "lessons": [
+        "theorems-and-proofs",
+        "inscribed-angles",
+        "cyclic-quadrilaterals"
+       ]
+      },
+      {
+       "en": "Representing 3D objects and describing positions with 3D coordinates (Years 7–8)",
+       "vi": "Biểu diễn vật thể ba chiều và mô tả vị trí bằng tọa độ không gian (Year 7–8)",
+       "lessons": [
+        "nets-of-solids",
+        "g7-cuboids-and-cubes",
+        "coordinate-system-space"
+       ]
+      },
+      {
+       "en": "Networks and connectedness in practical situations (Year 10)",
+       "vi": "Mạng lưới (đồ thị) và tính liên thông trong tình huống thực tế (Year 10)",
+       "lessons": [
+        "ibai-hl-matrices-graphs"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Statistics",
+     "vi": "Thống kê",
+     "items": [
+      {
+       "en": "Collecting data, census and samples, and finding mean, median, mode and range (Years 7–8)",
+       "vi": "Thu thập dữ liệu, điều tra toàn bộ và chọn mẫu, tìm số trung bình, trung vị, mốt và khoảng biến thiên (Year 7–8)",
+       "lessons": [
+        "data-collection",
+        "central-tendency",
+        "apstats-collecting-data"
+       ]
+      },
+      {
+       "en": "Comparing data sets with displays and boxplots, and the effect of outliers (Years 7, 9 and 10)",
+       "vi": "So sánh các tập dữ liệu bằng biểu đồ, biểu đồ hộp và ảnh hưởng của giá trị ngoại lai (Year 7, 9 và 10)",
+       "lessons": [
+        "dispersion",
+        "grouped-range-iqr",
+        "gcse-statistics"
+       ]
+      },
+      {
+       "en": "Scatterplots, two-way tables and investigating bivariate data (Year 10)",
+       "vi": "Biểu đồ phân tán, bảng hai chiều và khảo sát dữ liệu hai biến (Year 10)",
+       "lessons": [
+        "apstats-two-variable-regression",
+        "gcse-statistics",
+        "gcse-probability"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Probability",
+     "vi": "Xác suất",
+     "items": [
+      {
+       "en": "Sample spaces, complementary events and relative frequency (Years 7–8)",
+       "vi": "Không gian mẫu, biến cố đối và tần suất tương đối (Year 7–8)",
+       "lessons": [
+        "possible-favourable-outcomes",
+        "experimental-theoretical-probability",
+        "intro-to-probability"
+       ]
+      },
+      {
+       "en": "Compound events with tables, tree diagrams and Venn diagrams, with and without replacement (Years 8–9)",
+       "vi": "Biến cố kết hợp với bảng, sơ đồ cây và biểu đồ Venn, có hoàn lại và không hoàn lại (Year 8–9)",
+       "lessons": [
+        "random-experiments-sample-space",
+        "event-probability-experiments",
+        "gcse-probability",
+        "igcse-probability-statistics"
+       ]
+      },
+      {
+       "en": "Conditional probability language and simulations (Year 10)",
+       "vi": "Ngôn ngữ xác suất có điều kiện và mô phỏng (Year 10)",
+       "lessons": [
+        "conditional-probability-intro",
+        "gcse-probability"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "en": "Years 7 to 10 in Australia line up roughly with Lemonmath grades 7 to 10, but a few topics come later here: conditional probability is in grade 12, and exponential functions in grade 11.",
+     "vi": "Year 7 đến Year 10 ở Úc gần tương ứng với lớp 7 đến lớp 10 trên Lemonmath, nhưng một vài chủ đề ở đây lại học muộn hơn: xác suất có điều kiện nằm ở lớp 12, còn hàm số mũ ở lớp 11."
+    },
+    {
+     "en": "For the short non-calculator part of NAPLAN in Years 7 and 9, a few minutes a day with the grade 5 to 7 arithmetic lessons keeps mental calculation quick and calm.",
+     "vi": "Để làm tốt phần ngắn không dùng máy tính của NAPLAN ở Year 7 và Year 9, mỗi ngày bạn chỉ cần dành vài phút ôn các bài tính toán của lớp 5 đến lớp 7, là khả năng tính nhẩm sẽ nhanh và bình tĩnh hơn nhiều."
+    },
+    {
+     "en": "Some names differ: Australia says indices, scientific notation and trapezium, while Vietnamese lessons speak of lũy thừa, dạng chuẩn and hình thang; the Maths glossary on Lemonmath lists pairs like these.",
+     "vi": "Một số tên gọi có khác nhau: ở Úc người ta nói indices, scientific notation và trapezium, còn bài học tiếng Việt gọi là lũy thừa, dạng chuẩn và hình thang; trang Từ điển toán trên Lemonmath có ghi những cặp tên gọi như thế."
+    },
+    {
+     "en": "NAPLAN adapts to your answers, so steady accuracy matters more than speed: in practice, check each answer once before moving on.",
+     "vi": "Vì NAPLAN thay đổi độ khó theo câu trả lời của bạn, nên làm đúng một cách đều đặn quan trọng hơn làm nhanh: khi luyện tập, bạn hãy kiểm tra lại mỗi câu một lần trước khi chuyển sang câu tiếp theo."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Australian Curriculum – Understand this learning area: Mathematics",
+     "url": "https://www.australiancurriculum.edu.au/curriculum-information/understand-this-learning-area/mathematics/"
+    },
+    {
+     "name": "QCAA – Australian Curriculum v9.0 Mathematics Years 7–10 content description sequence",
+     "url": "https://www.qcaa.qld.edu.au/downloads/aciqv9/mathematics/curriculum/ac9_maths_yr7-10_cd_sequence.pdf"
+    },
+    {
+     "name": "NAP – NAPLAN general FAQs",
+     "url": "https://nap.edu.au/naplan/faqs/naplan--general"
+    },
+    {
+     "name": "NAP – What's in the tests: Numeracy",
+     "url": "https://nap.edu.au/naplan/numeracy"
+    },
+    {
+     "name": "NAP – NAPLAN 2027 information for parents and carers",
+     "url": "https://www.nap.edu.au/docs/default-source/default-document-library/naplan-information-brochure-for-parents-and-carers.pdf"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "en": {
+    "title": "Learn with Lemonmath if you study in India",
+    "lead": "If you are in Class 10 with CBSE, Lemonmath can be a calm companion for the months before your board exam, a place where every chapter is explained slowly and kindly. Below, each unit of the CBSE syllabus is matched with lessons that build the idea from the ground up, with worked examples and exercises you can check straight away. Work through one chapter at a time, come back to the parts that felt hard, and trust that steady effort really does show.",
+    "exam": "This guide follows the CBSE Class X Mathematics syllabus for 2026–27 (Standard, code 041, and Basic, code 241), examined in the Class X board examinations."
+   },
+   "vi": {
+    "title": "Học cùng Lemonmath khi bạn theo chương trình Ấn Độ",
+    "lead": "Nếu bạn đang học lớp 10 theo chương trình CBSE, Lemonmath mong được làm người bạn đồng hành bình tĩnh trong những tháng trước kì thi hội đồng, nơi từng chương được giảng giải chậm rãi và tận tình. Ở bên dưới, mỗi phần của chương trình CBSE được nối với những bài học xây dựng ý tưởng từ nền tảng, có ví dụ giải mẫu và bài tập để bạn kiểm tra ngay. Bạn cứ học lần lượt từng chương, quay lại những chỗ còn thấy khó, và hãy tin rằng sự cố gắng đều đặn của mình chắc chắn sẽ được đền đáp.",
+    "exam": "Hướng dẫn này bám theo chương trình Toán lớp X của CBSE năm học 2026–27 (mức Standard, mã 041, và mức Basic, mã 241), được kiểm tra trong kì thi hội đồng lớp X."
+   },
+   "facts": [
+    {
+     "en": "CBSE Class X Mathematics is offered as Standard (code 041) and Basic (code 241); each has an 80-mark, 3-hour theory paper plus 20 marks of internal assessment.",
+     "vi": "Môn Toán lớp X của CBSE có hai mức: Standard (mã 041) và Basic (mã 241); mỗi mức gồm bài thi lí thuyết 80 điểm trong 3 giờ và 20 điểm đánh giá trong quá trình học."
+    },
+    {
+     "en": "The 80 theory marks are split across seven units: Number Systems 6, Algebra 20, Coordinate Geometry 6, Geometry 15, Trigonometry 12, Mensuration 10, Statistics and Probability 11.",
+     "vi": "80 điểm lí thuyết được chia cho bảy phần: Hệ thống số 6, Đại số 20, Hình học tọa độ 6, Hình học 15, Lượng giác 12, Đo lường hình học 10, Thống kê và Xác suất 11."
+    },
+    {
+     "en": "Both papers cover the same syllabus, but the Basic paper has more questions on remembering and understanding (about 75%, against about 54% in Standard).",
+     "vi": "Hai mức dùng chung một chương trình, nhưng đề Basic có nhiều câu ở mức nhớ và hiểu hơn (khoảng 75%, so với khoảng 54% ở đề Standard)."
+    },
+    {
+     "en": "In 2026, Class X had a main board examination (17 February to 11 March) and a second board examination (15 to 21 May); for regular students, the better of the two results counts.",
+     "vi": "Năm 2026, lớp X có kì thi hội đồng chính (từ 17/2 đến 11/3) và kì thi hội đồng thứ hai (từ 15/5 đến 21/5); với học sinh chính quy, kết quả tốt hơn trong hai lần được tính."
+    },
+    {
+     "en": "CBSE has announced that the two-level Basic/Standard scheme will be discontinued, but Class X students in 2026–27 continue under the existing scheme and may still choose Basic; an optional 1-hour, 25-mark Mathematics Advanced paper is planned for Class X from 2027–28.",
+     "vi": "CBSE đã thông báo sẽ bỏ cách chia hai mức Basic/Standard, nhưng học sinh lớp X năm học 2026–27 vẫn theo cách cũ và vẫn có thể chọn Basic; từ năm học 2027–28 sẽ có thêm bài thi Toán nâng cao (Mathematics Advanced) tự chọn, dài 1 giờ, 25 điểm, dành cho lớp X."
+    }
+   ],
+   "sections": [
+    {
+     "en": "Unit I: Number Systems (6 marks)",
+     "vi": "Phần I: Hệ thống số (6 điểm)",
+     "items": [
+      {
+       "en": "Real numbers: the Fundamental Theorem of Arithmetic",
+       "vi": "Số thực: định lí cơ bản của số học (mọi số tự nhiên lớn hơn 1 phân tích được duy nhất ra thừa số nguyên tố)",
+       "lessons": [
+        "prime-numbers",
+        "highest-common-factor",
+        "lowest-common-multiple",
+        "oly-number-theory"
+       ]
+      },
+      {
+       "en": "Proving that numbers such as √2, √3 and √5 are irrational",
+       "vi": "Chứng minh các số như √2, √3 và √5 là số vô tỉ",
+       "lessons": [
+        "recurring-decimals",
+        "set-of-real-numbers",
+        "alevel-pure-proof-algebra"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Unit II: Algebra (20 marks)",
+     "vi": "Phần II: Đại số (20 điểm)",
+     "items": [
+      {
+       "en": "Polynomials: zeros found graphically and algebraically, and the link between zeros and coefficients of a quadratic",
+       "vi": "Đa thức: tìm nghiệm bằng đồ thị và bằng đại số, mối liên hệ giữa nghiệm và hệ số của đa thức bậc hai",
+       "lessons": [
+        "function-y-equals-ax2",
+        "quadratic-function",
+        "vietes-theorem"
+       ]
+      },
+      {
+       "en": "A pair of linear equations in two variables: graphical solution and consistency",
+       "vi": "Hệ hai phương trình bậc nhất hai ẩn: giải bằng đồ thị và xét số nghiệm",
+       "lessons": [
+        "simultaneous-equations-intro",
+        "solving-simultaneous-equations"
+       ]
+      },
+      {
+       "en": "Solving by substitution and elimination, and simple situational problems",
+       "vi": "Giải bằng phương pháp thế, phương pháp cộng đại số và các bài toán tình huống đơn giản",
+       "lessons": [
+        "solving-simultaneous-equations",
+        "simultaneous-equation-problems"
+       ]
+      },
+      {
+       "en": "Quadratic equations: factorisation, the quadratic formula, and the discriminant with the nature of roots",
+       "vi": "Phương trình bậc hai: phân tích nhân tử, công thức nghiệm, biệt thức và số nghiệm",
+       "lessons": [
+        "quadratic-equations",
+        "vietes-theorem"
+       ]
+      },
+      {
+       "en": "Situational problems leading to quadratic equations",
+       "vi": "Bài toán tình huống dẫn đến phương trình bậc hai",
+       "lessons": [
+        "g9-equation-word-problems",
+        "review-quadratic-vieta"
+       ]
+      },
+      {
+       "en": "Arithmetic progressions: the nth term and the sum of the first n terms",
+       "vi": "Cấp số cộng: số hạng thứ n và tổng n số hạng đầu",
+       "lessons": [
+        "sequences-intro",
+        "arithmetic-progressions"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Unit III: Coordinate Geometry (6 marks)",
+     "vi": "Phần III: Hình học tọa độ (6 điểm)",
+     "items": [
+      {
+       "en": "The distance formula",
+       "vi": "Công thức khoảng cách giữa hai điểm",
+       "lessons": [
+        "vectors-in-coordinates",
+        "igcse-coordinate-geometry"
+       ]
+      },
+      {
+       "en": "The section formula (internal division only)",
+       "vi": "Công thức tọa độ điểm chia trong một đoạn thẳng theo tỉ số cho trước",
+       "lessons": [
+        "scalar-multiplication",
+        "vectors-in-coordinates",
+        "igcse-coordinate-geometry"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Unit IV: Geometry (15 marks)",
+     "vi": "Phần IV: Hình học (15 điểm)",
+     "items": [
+      {
+       "en": "Triangles: the Basic Proportionality Theorem and its converse",
+       "vi": "Tam giác: định lí tỉ lệ cơ bản (định lí Thalès) và định lí đảo",
+       "lessons": [
+        "thales-theorem-triangle",
+        "triangle-midline"
+       ]
+      },
+      {
+       "en": "Criteria for similar triangles, and telling similar figures from congruent ones",
+       "vi": "Các trường hợp đồng dạng của tam giác và phân biệt hình đồng dạng với hình bằng nhau",
+       "lessons": [
+        "similar-triangles",
+        "triangle-similarity-conditions",
+        "right-triangle-similarity",
+        "similar-shapes"
+       ]
+      },
+      {
+       "en": "Circles: the tangent is perpendicular to the radius, and tangents from an external point are equal",
+       "vi": "Đường tròn: tiếp tuyến vuông góc với bán kính tại tiếp điểm, hai tiếp tuyến kẻ từ một điểm bên ngoài có độ dài bằng nhau",
+       "lessons": [
+        "line-circle-positions",
+        "review-circle-geometry"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Unit V: Trigonometry (12 marks)",
+     "vi": "Phần V: Lượng giác (12 điểm)",
+     "items": [
+      {
+       "en": "Trigonometric ratios of an acute angle, and their values at 30°, 45° and 60°",
+       "vi": "Tỉ số lượng giác của góc nhọn và giá trị tại 30°, 45°, 60°",
+       "lessons": [
+        "acute-angle-trig-ratios",
+        "trig-ratios-0-180"
+       ]
+      },
+      {
+       "en": "The identity sin²A + cos²A = 1 and simple identities",
+       "vi": "Hằng đẳng thức sin²A + cos²A = 1 và các đẳng thức lượng giác đơn giản",
+       "lessons": [
+        "acute-angle-trig-ratios",
+        "trig-ratios-0-180"
+       ]
+      },
+      {
+       "en": "Heights and distances with angles of elevation and depression",
+       "vi": "Chiều cao và khoảng cách với góc nâng và góc hạ",
+       "lessons": [
+        "right-triangle-side-angle-relations",
+        "review-right-triangle-real-life"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Unit VI: Mensuration (10 marks)",
+     "vi": "Phần VI: Đo lường hình học (10 điểm)",
+     "items": [
+      {
+       "en": "Areas of sectors and segments of a circle",
+       "vi": "Diện tích hình quạt và hình viên phân",
+       "lessons": [
+        "circumference-area-circle",
+        "arc-length-sector-area"
+       ]
+      },
+      {
+       "en": "Surface areas and volumes of combinations of two solids (cubes, cuboids, spheres, hemispheres, cylinders and cones)",
+       "vi": "Diện tích bề mặt và thể tích của vật thể ghép từ hai khối (hình lập phương, hình hộp chữ nhật, hình cầu, nửa hình cầu, hình trụ và hình nón)",
+       "lessons": [
+        "surface-area-of-a-cuboid",
+        "volume-of-a-cuboid",
+        "cylinders-and-cones",
+        "spheres",
+        "igcse-mensuration"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Unit VII: Statistics and Probability (11 marks)",
+     "vi": "Phần VII: Thống kê và Xác suất (11 điểm)",
+     "items": [
+      {
+       "en": "Mean of grouped data by the direct, assumed mean and step deviation methods",
+       "vi": "Số trung bình của mẫu số liệu ghép nhóm bằng cách tính trực tiếp, dùng số trung bình giả định và phương pháp đổi biến",
+       "lessons": [
+        "grouped-data",
+        "grouped-central-tendency"
+       ]
+      },
+      {
+       "en": "Median and mode of grouped data",
+       "vi": "Trung vị và mốt của mẫu số liệu ghép nhóm",
+       "lessons": [
+        "grouped-frequency-tables",
+        "grouped-central-tendency"
+       ]
+      },
+      {
+       "en": "The classical definition of probability and simple problems",
+       "vi": "Định nghĩa cổ điển của xác suất và các bài toán đơn giản",
+       "lessons": [
+        "possible-favourable-outcomes",
+        "events-classical-probability",
+        "probability-practice"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "en": "Most Class 10 topics are taught in Lemonmath grades 8 and 9 (similar triangles, quadratic equations, trigonometry, circles), while arithmetic progressions come in grade 11 and grouped data in grades 11 and 12.",
+     "vi": "Phần lớn kiến thức lớp 10 của CBSE nằm ở lớp 8 và lớp 9 trên Lemonmath (tam giác đồng dạng, phương trình bậc hai, lượng giác, đường tròn), còn cấp số cộng học ở lớp 11 và số liệu ghép nhóm ở lớp 11, lớp 12."
+    },
+    {
+     "en": "Some names differ: the Basic Proportionality Theorem is Thales' theorem in Lemonmath lessons, and the link between zeros and coefficients is called Viète's theorem.",
+     "vi": "Một số tên gọi có khác: định lí tỉ lệ cơ bản (Basic Proportionality Theorem) trong bài học Lemonmath gọi là định lí Thalès, còn mối liên hệ giữa nghiệm và hệ số được gọi là định lí Viète."
+    },
+    {
+     "en": "CBSE heights-and-distances questions use only 30°, 45° and 60°, so learning those exact values by heart saves a lot of time in the exam.",
+     "vi": "Các câu về chiều cao và khoảng cách của CBSE chỉ dùng các góc 30°, 45° và 60°, nên khi bạn thuộc lòng giá trị chính xác của những góc này, bạn sẽ tiết kiệm được rất nhiều thời gian trong phòng thi."
+    },
+    {
+     "en": "Lemonmath lessons go a little further in places, for example with angles from 0° to 180°; enjoy the extra ideas, but check the CBSE limits above before spending revision time on them.",
+     "vi": "Ở một vài chỗ, bài học trên Lemonmath đi xa hơn một chút, chẳng hạn xét góc từ 0° đến 180°; bạn cứ thoải mái khám phá thêm, nhưng hãy đối chiếu với giới hạn của CBSE ở trên trước khi dành thời gian ôn thi cho những phần ấy."
+    }
+   ],
+   "sources": [
+    {
+     "name": "CBSE Academic – Mathematics (041/241) Class X syllabus 2026–27",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf"
+    },
+    {
+     "name": "CBSE Academic – Principles of the CBSE curriculum, Secondary 2026–27",
+     "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Curriculum_SecP1_2026-27.pdf"
+    },
+    {
+     "name": "CBSE – Press release, 18 July 2026: Class X Second Board Examination results",
+     "url": "https://www.cbse.gov.in/cbsenew/documents/Press_Release_18072026.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -53,6 +53,37 @@ label: (8.5, 0) "daisies"
 Pair and count the extras. $8-5=3$ marbles.
 :::
 
+:::diagram Bar model: An's $8$ marbles and Hà's $5$ marbles
+alt: Two bars, one above the other: An's bar is 8 long and Hà's bar is 5 long, starting at the same place; the extra piece at the end of An's bar is marked with a question mark
+point P1 0,1.6 ""
+point P2 8,1.6 ""
+point P3 8,2.4 ""
+point P4 0,2.4 ""
+polygon P1 P2 P3 P4
+point P5 0,0 ""
+point P6 5,0 ""
+point P7 5,0.8 ""
+point P8 0,0.8 ""
+polygon P5 P6 P7 P8
+point P9 5,0.8 ""
+point P10 5,2.4 ""
+segment P9 P10 dashed
+label -1.3,2 "An: 8"
+label -1.3,0.4 "Hà: 5"
+point P11 5,1.25 ""
+point P12 8,1.25 ""
+segment P11 P12
+point P13 5,1.25 ""
+point P14 5,1.45 ""
+segment P13 P14
+point P15 8,1.25 ""
+point P16 8,1.45 ""
+segment P15 P16
+label 6.5,0.55 "?"
+:::
+
+In the picture, both bars start at the same place, so the dashed line shows where Hà's marbles end. The little piece of An's bar that reaches past that line is what you are looking for, and you find it by taking the smaller number from the larger one, $8-5=3$.
+
 ## Try together 2
 
 :::example Lan reads $7$ pages. Nam reads $12$. How many fewer does Lan read?

@@ -64,6 +64,57 @@ $$32+6=38\ \text{(chiếc)}.$$
 **Đáp số:** $38$ chiếc bút.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: $4$ hộp bút xanh, mỗi hộp $8$ chiếc, và $6$ chiếc bút đỏ
+alt: Một đoạn gồm bốn phần bằng nhau, mỗi phần ghi 8 là một hộp bút xanh, và một phần ngắn hơn ghi 6 là số bút đỏ; dấu ngoặc dưới cả đoạn ghi dấu hỏi
+point P1 0,0 ""
+point P2 8,0 ""
+point P3 8,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 2,0 ""
+point P6 2,0.8 ""
+segment P5 P6
+point P7 4,0 ""
+point P8 4,0.8 ""
+segment P7 P8
+point P9 6,0 ""
+point P10 6,0.8 ""
+segment P9 P10
+point P11 8,0 ""
+point P12 9.5,0 ""
+point P13 9.5,0.8 ""
+point P14 8,0.8 ""
+polygon P11 P12 P13 P14
+label 1,0.4 "8"
+label 3,0.4 "8"
+label 5,0.4 "8"
+label 7,0.4 "8"
+label 8.75,0.4 "6"
+point P15 0,1.2 ""
+point P16 8,1.2 ""
+segment P15 P16
+point P17 0,1.2 ""
+point P18 0,0.95 ""
+segment P17 P18
+point P19 8,1.2 ""
+point P20 8,0.95 ""
+segment P19 P20
+label 4,1.7 "bút xanh: 4 hộp"
+label 8.75,1.7 "đỏ"
+point P21 0,-0.45 ""
+point P22 9.5,-0.45 ""
+segment P21 P22
+point P23 0,-0.45 ""
+point P24 0,-0.2 ""
+segment P23 P24
+point P25 9.5,-0.45 ""
+point P26 9.5,-0.2 ""
+segment P25 P26
+label 4.75,-1 "? chiếc"
+:::
+
+Khi được vẽ thành sơ đồ, bài toán gần như tự chỉ cho em các bước. Bốn phần bằng nhau, mỗi phần $8$ chiếc, là số bút xanh, nên em tính $8\times 4=32$ trước, rồi sau đó mới cộng thêm phần ngắn là $6$ chiếc bút đỏ, được $32+6=38$ cho cả đoạn.
+
 Có bài toán dùng phép chia ở bước thứ nhất.
 
 :::example Chia vở
@@ -131,6 +182,7 @@ $$8+24=32\ \text{(con)}.$$
 - kết quả trung gian | intermediate result
 - đáp số | answer
 - thử lại | check
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

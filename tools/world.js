@@ -13,7 +13,8 @@ const px = path.posix;
 const DIRS = {
   level: { en: 'find-your-level', vi: 'tim-lop-phu-hop' },
   topics: { en: 'topics', vi: 'chu-de' },
-  glossary: { en: 'maths-glossary', vi: 'tu-dien-toan' }
+  glossary: { en: 'maths-glossary', vi: 'tu-dien-toan' },
+  core: { en: 'common-core', vi: 'chuan-common-core' }
 };
 const TEXT = {
   en: {
@@ -36,7 +37,16 @@ const TEXT = {
     sayH: 'How to say maths aloud in English', sayLead: 'Reading a formula aloud helps you remember it and explain your thinking in class.',
     writtenAs: 'Written', said: 'Said', ukUsH: 'British and American English', uk: 'British English', us: 'American English', vi: 'Tiếng Việt',
     gradeLine: (r) => 'Ages ' + r.age + ' · about US ' + r.us + ' · England ' + r.england.replace(/ \(.*\)$/, ''),
-    gradeLineMore: 'Other countries'
+    gradeLineMore: 'Other countries',
+    byCountryH: 'Guides for your country', byCountryLead: 'Each guide lists the topics of that country’s syllabus and the Lemonmath lessons that teach them.',
+    coreNav: 'US Common Core map (K–8)', coreDesc: 'Find lessons by standard code, such as 6.RP.A.3',
+    coreTitle: 'Common Core maths standards (K–8) and Lemonmath lessons',
+    coreLead: 'If you learn in the United States, look up a Common Core standard by its code and open the Lemonmath lessons that teach it. Lemonmath follows Vietnam’s curriculum, so a standard may be taught in a lower or higher grade than in your school; the content is what matters.',
+    coreFilter: 'Type a code or a topic, e.g. 5.NF or fractions', coreCount: (a, b) => a + ' of ' + b + ' standards have lessons', coreNone: 'Not on Lemonmath yet',
+    coreGrade: (g) => (g === 'K' ? 'Kindergarten' : 'Grade ' + g), coreCode: 'Code', coreWhat: 'What it asks (in our words)', coreLessons: 'Lemonmath lessons',
+    coreSource: 'Standard codes from the Common Core State Standards for Mathematics (Common Core State Standards © 2010 National Governors Association Center for Best Practices and Council of Chief State School Officers). Summaries are written by Lemonmath; read the full wording on the official site.',
+    guideFacts: 'About the exam', guideTopics: 'Topics and lessons', guideTips: 'Tips for using Lemonmath', guideNone: 'not on Lemonmath yet',
+    guideChecked: 'Checked on 22 December 2026 against', guideBack: '← Find your level'
   },
   vi: {
     levelNav: 'Tìm lớp phù hợp', levelDesc: 'Lớp ở các nước tương ứng lớp nào',
@@ -58,7 +68,16 @@ const TEXT = {
     sayH: 'Đọc công thức bằng tiếng Anh', sayLead: 'Đọc thành tiếng giúp bạn nhớ công thức và trình bày suy nghĩ trong giờ học bằng tiếng Anh.',
     writtenAs: 'Viết', said: 'Đọc', ukUsH: 'Tiếng Anh – Anh và Anh – Mỹ', uk: 'Anh – Anh', us: 'Anh – Mỹ', vi: 'Tiếng Việt',
     gradeLine: (r) => 'Tuổi ' + r.age + ' · tương đương Grade ' + r.n + ' (Mỹ), Year ' + (r.n + 1) + ' (Anh)',
-    gradeLineMore: 'Các nước khác'
+    gradeLineMore: 'Các nước khác',
+    byCountryH: 'Hướng dẫn theo từng nước', byCountryLead: 'Mỗi trang liệt kê các chủ đề trong chương trình của nước đó và những bài Lemonmath dạy chủ đề ấy.',
+    coreNav: 'Chuẩn Common Core của Mỹ (K–8)', coreDesc: 'Tra bài theo mã chuẩn, ví dụ 6.RP.A.3',
+    coreTitle: 'Chuẩn Toán Common Core (K–8) và các bài của Lemonmath',
+    coreLead: 'Nếu bạn học ở Mỹ hoặc theo chương trình Mỹ, hãy tra một chuẩn Common Core theo mã rồi mở những bài Lemonmath dạy chuẩn đó. Lemonmath theo chương trình Việt Nam, nên một chuẩn có thể được dạy ở lớp thấp hơn hoặc cao hơn so với trường của bạn; điều quan trọng là nội dung.',
+    coreFilter: 'Gõ mã chuẩn hoặc chủ đề, ví dụ 5.NF hay phân số', coreCount: (a, b) => a + '/' + b + ' chuẩn đã có bài học', coreNone: 'Lemonmath chưa có bài',
+    coreGrade: (g) => (g === 'K' ? 'Mẫu giáo lớn (Kindergarten)' : 'Grade ' + g), coreCode: 'Mã', coreWhat: 'Yêu cầu (Lemonmath tóm tắt)', coreLessons: 'Bài Lemonmath',
+    coreSource: 'Mã chuẩn lấy từ Common Core State Standards for Mathematics (Common Core State Standards © 2010 National Governors Association Center for Best Practices and Council of Chief State School Officers). Phần tóm tắt do Lemonmath viết; lời văn đầy đủ xem ở trang chính thức.',
+    guideFacts: 'Về kì thi', guideTopics: 'Chủ đề và bài học', guideTips: 'Mẹo dùng Lemonmath', guideNone: 'Lemonmath chưa có bài',
+    guideChecked: 'Đối chiếu ngày 22/12/2026 với', guideBack: '← Tìm lớp phù hợp'
   }
 };
 const VI_MARK = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáãèéìíòóõùúýĐ]/i;
@@ -108,6 +127,15 @@ function build(lang, x) {
   };
   const trackOf = (id) => tracks.find((t) => t.exam && t.id === id && t.status === 'full');
   const gradeOf = (n) => grades.find((g) => g.n === n);
+  const readJson = (f) => { const file = path.join(x.ROOT, 'data', f); return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null; };
+  const GD = readJson('world-guides.json'), CORE = readJson('common-core.json');
+  const guides = () => (GD && GD.guides) || [];
+  const guideDir = (g, lg) => px.join(dirOf('level', lg), g.id);
+  const lessonLinks = (d, ids, none) => {
+    const ls = (ids || []).map((id) => { const l = byId.get(id); if (!l && lang === 'en') warn('world: không có bài "' + id + '"'); return l; }).filter(Boolean);
+    return ls.length ? ls.map((l) => '<a href="' + relDir(d, lessonDir(lang, l)) + '">' + esc(l.content[lang].meta.title || l[lang]) + '</a>' +
+      (l.chapter.grade.exam ? ' <small>(' + esc(l.chapter.grade[L]) + ')</small>' : ' <small>(' + esc(U.grade(l.chapter.grade.n)) + ')</small>')).join(' · ') : '<span class="world-none">' + esc(none) + '</span>';
+  };
 
   /* 1. Find your level */
   page('level', T.levelTitle, T.levelLead, (d) => {
@@ -127,7 +155,12 @@ function build(lang, x) {
       h += '<li><b>' + esc(p[L]) + '</b><span>' + esc(p.note[L]) + '</span><small>' + (gl ? esc(T.grades) + ' ' + gl : '') + (gl && t ? ' · ' : '') +
         (t ? '<a href="' + relDir(d, gradeDir(lang, t)) + '">' + esc(T.track) + ': ' + esc(t[L]) + ' →</a>' : '') + '</small></li>\n';
     });
-    return h + '</ul>\n<p><a href="' + relDir(d, dirOf('topics', lang)) + '">🔎 ' + esc(T.topicsNav) + ' →</a> · <a href="' + relDir(d, dirOf('glossary', lang)) + '">📖 ' + esc(T.glossNav) + ' →</a></p>\n';
+    const G = guides();
+    h += '</ul>\n';
+    if (G.length || CORE) h += '<h2>' + esc(T.byCountryH) + '</h2>\n<p>' + esc(T.byCountryLead) + '</p>\n<ul class="world-paths">' +
+      G.map((g) => '<li><a href="' + relDir(d, guideDir(g, lang)) + '"><b>' + esc(g[L].title) + '</b></a><span>' + esc(g[L].exam) + '</span></li>').join('') +
+      (CORE ? '<li><a href="' + relDir(d, dirOf('core', lang)) + '"><b>' + esc(T.coreNav) + '</b></a><span>' + esc(T.coreDesc) + '</span></li>' : '') + '</ul>\n';
+    return h + '<p><a href="' + relDir(d, dirOf('topics', lang)) + '">🔎 ' + esc(T.topicsNav) + ' →</a> · <a href="' + relDir(d, dirOf('glossary', lang)) + '">📖 ' + esc(T.glossNav) + ' →</a></p>\n';
   });
 
   /* 2. Topic index A–Z */
@@ -160,6 +193,40 @@ function build(lang, x) {
         '</ul></section>\n';
     });
     return h + '<p><a href="' + relDir(d, dirOf('level', lang)) + '">🌍 ' + esc(T.levelNav) + ' →</a> · <a href="' + relDir(d, dirOf('glossary', lang)) + '">📖 ' + esc(T.glossNav) + ' →</a></p>\n';
+  });
+
+  /* 4. Country guides: /find-your-level/<id>/ (data/world-guides.json, 22/12/2026) */
+  guides().forEach((g) => {
+    const t = g[L], d = guideDir(g, lang), alt = guideDir(g, other(lang)), lvl = dirOf('level', lang);
+    const body = '<article class="lesson about world-page"><nav class="crumbs" aria-label="' + esc(U.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(U.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, lvl) + '">' + esc(T.levelNav) + '</a></nav>\n' +
+      '<h1>' + esc(t.title) + '</h1>\n<p class="lead">' + esc(t.lead) + '</p>\n<p>' + esc(t.exam) + '</p>\n' +
+      (g.facts && g.facts.length ? '<h2>' + esc(T.guideFacts) + '</h2>\n<ul>' + g.facts.map((f) => '<li>' + esc(f[L]) + '</li>').join('') + '</ul>\n' : '') +
+      '<h2>' + esc(T.guideTopics) + '</h2>\n' + filterBox(T.filter, 'world-topic') +
+      g.sections.map((sec) => '<h3>' + esc(sec[L]) + '</h3>\n' + sec.items.map((it) => '<section class="world-topic" data-k="' + esc((it.en + ' ' + it.vi).toLowerCase()) + '"><p><b>' + esc(it[L]) + '</b><br>' + lessonLinks(d, it.lessons, T.guideNone) + '</p></section>').join('\n')).join('\n') +
+      (g.tips && g.tips.length ? '<h2>' + esc(T.guideTips) + '</h2>\n<ul>' + g.tips.map((f) => '<li>' + esc(f[L]) + '</li>').join('') + '</ul>\n' : '') +
+      (g.sources && g.sources.length ? '<p class="world-note">' + esc(T.guideChecked) + ' ' + g.sources.map((s) => '<a href="' + esc(s.url) + '" rel="noopener">' + esc(s.name) + '</a>').join(', ') + '.</p>\n' : '') +
+      '<p><a href="' + relDir(d, lvl) + '">' + esc(T.guideBack) + '</a> · <a href="' + relDir(d, dirOf('topics', lang)) + '">🔎 ' + esc(T.topicsNav) + '</a></p></article>';
+    put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(t.title), description: clip(t.lead, 160), body, styles: ['assets/world.css'], scripts: ['assets/world.js'],
+      jsonld: [crumbLD([{ name: U.home, url: abs(homeDir(lang)) }, { name: T.levelNav, url: abs(lvl) }, { name: t.title, url: abs(d) }])] }), x.modified);
+  });
+
+  /* 5. Common Core K–8 map (data/common-core.json, 22/12/2026) */
+  if (CORE) page('core', T.coreTitle, T.coreLead, (d) => {
+    const order = ['K', '1', '2', '3', '4', '5', '6', '7', '8'];
+    const st = CORE.standards, done = st.filter((s) => (s.lessons || []).some((id) => byId.has(id))).length;
+    let h = filterBox(T.coreFilter, 'world-cc') + '<p class="world-count">' + esc(T.coreCount(done, st.length)) + '</p>\n<nav class="world-az" aria-label="Grades">' +
+      order.filter((g) => st.some((s) => s.grade === g)).map((g) => '<a href="#cc-' + g + '">' + g + '</a>').join('') + '</nav>\n';
+    order.forEach((g) => {
+      const rows = st.filter((s) => s.grade === g);
+      if (!rows.length) return;
+      h += '<h2 id="cc-' + g + '" class="world-letter">' + esc(T.coreGrade(g)) + '</h2>\n';
+      [...new Set(rows.map((s) => s.domain))].forEach((dm) => {
+        const D2 = (CORE.domains || {})[dm] || {};
+        h += '<h3>' + esc(D2[L] || dm) + ' <small>(' + esc(dm) + ')</small></h3>\n<div class="table-wrap"><table class="world-table"><thead><tr><th>' + esc(T.coreCode) + '</th><th>' + esc(T.coreWhat) + '</th><th>' + esc(T.coreLessons) + '</th></tr></thead><tbody>' +
+          rows.filter((s) => s.domain === dm).map((s) => '<tr class="world-cc" data-k="' + esc((s.code + ' ' + s.en + ' ' + s.vi).toLowerCase()) + '"><td><b>' + esc(s.code) + '</b></td><td>' + esc(s[L]) + '</td><td>' + lessonLinks(d, s.lessons, T.coreNone) + '</td></tr>').join('') + '</tbody></table></div>\n';
+      });
+    });
+    return h + '<p class="world-note">' + esc(T.coreSource) + ' <a href="' + esc(CORE.source.url) + '" rel="noopener">' + esc(CORE.source.name) + '</a></p>\n<p><a href="' + relDir(d, dirOf('level', lang)) + '">' + esc(T.guideBack) + '</a></p>\n';
   });
 
   /* 3. Glossary: the :::terms boxes of every school lesson (lowest grade first), then the extra notes */
