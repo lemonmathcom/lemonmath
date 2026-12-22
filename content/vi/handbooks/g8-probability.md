@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Xác suất của biến cố (lớp 8). Học q
 
 Trong $72$ lần gieo hai con xúc xắc, có $15$ lần tổng số chấm bằng $7$. Dùng kết quả này để dự đoán cho $600$ lần gieo, bạn có được cùng con số như khi tính theo lí thuyết không?
 
+Câu hỏi ấy nối hai cách nhìn xác suất: từ thực nghiệm và từ lí thuyết. Cẩm nang này giúp bạn liệt kê kết quả, tính xác suất bằng tỉ số và hiểu vì sao hai con số ấy gần nhau khi số lần thử đủ lớn.
+
 ## Kiến thức cần nhớ
 
 :::definition Phép thử và kết quả có thể
@@ -34,6 +36,8 @@ $$\frac{m}{n}=\frac{\text{số lần }E\text{ xảy ra}}{\text{tổng số lần
 
 ### Dạng 1. Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số
 
+Bạn dùng dạng này khi các kết quả đồng khả năng và cần đếm kết quả thuận lợi.
+
 :::example
 Tung một đồng xu cân đối hai lần. Tính xác suất của biến cố "hai mặt khác nhau" và biến cố "cả hai mặt đều ngửa".
 
@@ -56,6 +60,8 @@ Vậy xác suất của biến cố "hai mặt khác nhau" là $\dfrac12$ và c�
 
 ### Dạng 2. Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng
 
+Xác suất thực nghiệm đến gần xác suất lí thuyết khi số lần thử tăng lên, nên hãy để ý số lần thử trước khi kết luận.
+
 :::example
 Giả sử trong $40$ ngày hè có $14$ ngày nắng nóng. Ước lượng xác suất một ngày hè là ngày nắng nóng và dự đoán số ngày nắng nóng trong $60$ ngày hè tới.
 
@@ -74,6 +80,8 @@ Vậy xác suất khoảng $35\%$ và dự đoán khoảng $21$ ngày nắng nó
 
 ### Dạng 3. Liệt kê kết quả có thể
 
+Liệt kê đủ kết quả có thể là bước nền, và một bảng hay sơ đồ cây sẽ giúp bạn không bỏ sót.
+
 :::example
 Tung một đồng xu hai lần liên tiếp. Liệt kê các kết quả có thể.
 
@@ -87,6 +95,8 @@ Vậy các kết quả có thể là $SS$, $SN$, $NS$, $NN$.
 :::
 
 ### Dạng 4. Tính xác suất thực nghiệm
+
+Xác suất thực nghiệm chỉ là tỉ số giữa số lần xảy ra và tổng số lần thử.
 
 :::example
 Gieo một con xúc xắc cân đối $60$ lần, mặt $6$ chấm xuất hiện $12$ lần. Tính xác suất thực nghiệm của biến cố "mặt $6$ chấm" và so sánh với xác suất lí thuyết.

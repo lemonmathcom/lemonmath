@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Tam giác đồng dạng và định lí Pythago
 
 Trên bản đồ tỉ lệ $1:200\,000$, hai thị trấn chỉ cách nhau $6{,}5$ cm. Để đi hết khoảng cách ấy ngoài thực tế, bạn phải đi bao nhiêu ki-lô-mét theo đường thẳng?
 
+Tỉ lệ bản đồ là một ví dụ rất đời thường của hai hình đồng dạng. Cẩm nang này đi từ tam giác đồng dạng và các trường hợp đồng dạng đến định lí Pythagore và ứng dụng.
+
 ## Kiến thức cần nhớ
 
 :::definition Hai tam giác đồng dạng
@@ -64,6 +66,8 @@ Nếu hình $\mathcal{H}'$ đồng dạng phối cảnh với hình $\mathcal{H}
 
 ### Dạng 1. Hai tam giác đồng dạng
 
+Bạn dùng dạng này khi cần tìm độ dài từ tỉ số đồng dạng của hai tam giác.
+
 :::example
 Cho $\triangle ABC$, điểm $M\in AB$, $N\in AC$ sao cho $MN\parallel BC$. Biết $AM=6$, $MB=4$, $AN=9$ và $BC=20$. Tính $NC$, $AC$ và $MN$.
 
@@ -96,6 +100,8 @@ Vậy $NC=6$, $AC=15$ và $MN=12$.
 
 ### Dạng 2. Ba trường hợp đồng dạng của hai tam giác
 
+Mỗi trường hợp đồng dạng đòi hỏi những yếu tố riêng, nên bạn hãy viết đúng thứ tự các đỉnh tương ứng.
+
 :::example
 Tam giác $ABC$ vuông tại $A$ có $AB=3$, $AC=4$; tam giác $DEF$ vuông tại $D$ có $DE=6$, $DF=8$. Chứng minh hai tam giác đồng dạng và tính $EF$.
 
@@ -125,6 +131,8 @@ Vậy hai tam giác đồng dạng và $EF=10$.
 
 ### Dạng 3. Định lí Pythagore và ứng dụng
 
+Định lí Pythagore giúp tính một cạnh của tam giác vuông khi biết hai cạnh còn lại.
+
 :::example
 Giả sử một chiếc thang dài $6{,}5$ m dựa vào tường thẳng đứng, chân thang cách tường $2{,}5$ m. Đầu thang chạm tường ở độ cao bao nhiêu?
 
@@ -150,6 +158,8 @@ Vậy đầu thang chạm tường ở độ cao $6$ m.
 :::
 
 ### Dạng 4. Các trường hợp đồng dạng của hai tam giác vuông
+
+Tam giác vuông có những trường hợp đồng dạng gọn hơn, chỉ cần thêm một góc nhọn hay một tỉ số cạnh.
 
 :::example
 Nhớ lại bài hai tam giác đồng dạng. Tam giác $ABC$ đồng dạng với tam giác $A'B'C'$ theo tỉ số $\dfrac25$ và chu vi tam giác $ABC$ bằng $24$ cm. Tính chu vi tam giác $A'B'C'$.

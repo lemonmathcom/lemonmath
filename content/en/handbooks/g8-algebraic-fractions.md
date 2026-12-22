@@ -10,6 +10,8 @@ description: "Explore algebraic fractions with four worked examples and ten prac
 
 A taxi charges 12,000 đồng to start the journey and another 14,000 đồng per kilometre. Why does the average cost per kilometre fall as you travel further?
 
+To explain why, we write the average cost as an algebraic fraction and watch how it changes with distance. This guide moves from the idea of an algebraic fraction to the four operations, keeping track of restrictions at every step.
+
 ## Key ideas
 
 :::definition Algebraic fraction
@@ -44,6 +46,8 @@ $$\frac AB\div\frac CD=\frac AB\cdot\frac DC\qquad(C\neq0).$$
 
 ### Example 1. Finding a missing polynomial in an equivalent fraction
 
+Use this when an equivalent fraction hides a missing polynomial, found by multiplying or dividing top and bottom by the same thing.
+
 :::example
 Fill in the missing polynomial:
 
@@ -68,6 +72,8 @@ So a) $x^2-x$; b) $3y$.
 
 ### Example 2. Subtracting fractions with opposite denominators
 
+Opposite denominators look different but are only a minus sign apart, which makes subtraction much simpler.
+
 :::example
 Work out $\dfrac{3}{x-2}-\dfrac{5}{2-x}$.
 
@@ -87,6 +93,8 @@ So the result is $\dfrac{8}{x-2}$.
 
 ### Example 3. Dividing algebraic fractions and checking restrictions
 
+When dividing fractions, simplify early and write down every restriction that keeps a denominator away from zero.
+
 :::example
 Work out $\dfrac{x^2-1}{x-2}\div\dfrac{1-x}{x^2-4}$.
 
@@ -105,6 +113,8 @@ So the result is $-(x+1)(x+2)$.
 :::
 
 ### Example 4. Which expressions are algebraic fractions?
+
+Before calculating, decide which expressions really are algebraic fractions and when they are defined.
 
 :::example
 Which of these expressions are algebraic fractions?

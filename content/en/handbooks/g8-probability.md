@@ -10,6 +10,8 @@ description: "Explore probability of events (Grade 8) with four worked examples 
 
 Toss two fair coins. Are you just as likely to get one head and one tail as you are to get two heads? Try labelling the coins before you count.
 
+Labelling the coins is exactly the habit this chapter builds. This guide helps you list outcomes, calculate probability as a ratio and see why experimental and theoretical results draw closer as the number of trials grows.
+
 ## Key ideas
 
 :::definition Experiment and possible outcomes
@@ -34,6 +36,8 @@ $$\frac{m}{n}=\frac{\text{number of times }E\text{ occurs}}{\text{total number o
 
 ### Example 1. Getting two different results in two tosses
 
+Use this when outcomes are equally likely and you need to count the favourable ones.
+
 :::example
 A fair coin is tossed twice. Find the probability of the event "the two faces are different" and the event "both faces are heads".
 
@@ -56,6 +60,8 @@ So the probability that the two faces are different is $\dfrac12$ and the probab
 
 ### Example 2. Estimating the chance of a very hot day
 
+Records of past days give an experimental probability, which is the best estimate we have for the future.
+
 :::example
 Suppose that in $40$ summer days, $14$ were very hot days. Estimate the probability that a summer day is very hot and predict the number of very hot days in the next $60$ summer days.
 
@@ -74,6 +80,8 @@ So the probability is about $35\%$ and we predict about $21$ very hot days.
 
 ### Example 3. Listing the outcomes of two coin tosses
 
+Listing every outcome is the foundation, and a table or tree diagram keeps you from missing one.
+
 :::example
 A coin is tossed twice in a row. List the possible outcomes.
 
@@ -87,6 +95,8 @@ So the possible outcomes are $TT$, $TH$, $HT$, $HH$.
 :::
 
 ### Example 4. Comparing observed and expected frequencies of sixes
+
+Comparing observed and expected frequencies shows how close experiment and theory really are.
 
 :::example
 A fair die is rolled $60$ times and the face with $6$ dots appears $12$ times. Find the experimental probability of "a six" and compare it with the theoretical probability.

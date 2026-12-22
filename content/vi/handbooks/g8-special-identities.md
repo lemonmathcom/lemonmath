@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Hằng đẳng thức đáng nhớ và phân tí
 
 Chọn một số nguyên, lấy lập phương của nó rồi trừ đi chính nó. Vì sao kết quả luôn chia hết cho $6$?
 
+Lời giải gọn gàng nằm ở việc phân tích biểu thức thành tích của ba số nguyên liên tiếp. Cẩm nang này giúp bạn nắm bảy hằng đẳng thức đáng nhớ và dùng chúng để phân tích đa thức thành nhân tử.
+
 ## Kiến thức cần nhớ
 
 :::theorem Bình phương của một tổng
@@ -54,6 +56,8 @@ $$a^3-b^3=(a-b)(a^2+ab+b^2).$$
 
 ### Dạng 1. Hiệu hai bình phương. Bình phương của một tổng hay một hiệu
 
+Bạn dùng dạng này khi gặp bình phương của tổng, hiệu hay hiệu hai bình phương, cả khi tính nhẩm.
+
 :::example
 Điền vào chỗ trống để được hằng đẳng thức đúng:
 
@@ -81,6 +85,8 @@ Vậy a) $25$ và $5$; b) $12x$; c) $x^2$.
 :::
 
 ### Dạng 2. Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương
+
+Các hằng đẳng thức lập phương dài hơn, nên bạn hãy ghi nhớ dấu của từng hạng tử thật cẩn thận.
 
 :::example
 Viết các biểu thức sau thành lập phương của một tổng (hiệu) hoặc thành tích:
@@ -112,6 +118,8 @@ Vậy a) $(x+4)^3$; b) $(2x-5)(4x^2+10x+25)$; c) $(3+x)(9-3x+x^2)$.
 :::
 
 ### Dạng 3. Phân tích đa thức thành nhân tử
+
+Phân tích thành nhân tử giúp rút gọn và giải phương trình, và đặt nhân tử chung luôn là bước nên thử đầu tiên.
 
 :::example
 Phân tích thành nhân tử bằng cách nhóm hạng tử:
@@ -145,6 +153,8 @@ Vậy a) $(y+2)(x+3)$; b) $(x-2y)(x+1)$; c) $(a-b)(a-4)$.
 :::
 
 ### Dạng 4. Khai triển bình phương
+
+Khai triển bình phương đúng đủ ba hạng tử là kĩ năng nền cho mọi dạng phía trên.
 
 :::example
 Khai triển:

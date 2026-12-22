@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Phương trình bậc nhất một ẩn và gi�
 
 Bạn đạp xe trên cùng một tuyến đường với vận tốc $12$ km/h lúc đi và $10$ km/h lúc về. Nếu cả hai lượt mất $4$ giờ $24$ phút, điểm quay đầu cách nhà bao xa?
 
+Chỉ cần đặt quãng đường là ẩn, bài toán đạp xe sẽ gọn lại thành một phương trình bậc nhất. Cẩm nang này giúp bạn giải phương trình bậc nhất một ẩn và biết cách lập phương trình từ một bài toán bằng lời.
+
 ## Kiến thức cần nhớ
 
 Để lập phương trình, hãy chọn ẩn và đơn vị, ghi điều kiện, biểu diễn các đại lượng còn lại rồi viết hai biểu thức cho cùng một đại lượng. Sau khi giải, kiểm tra lại cả điều kiện lẫn tình huống ban đầu.
@@ -28,6 +30,8 @@ Giá trị của $x$ làm hai vế bằng nhau gọi là **nghiệm** của phư
 ## Bốn dạng toán và ví dụ
 
 ### Dạng 1. Phương trình bậc nhất một ẩn
+
+Bạn dùng dạng này khi cần giải một phương trình bậc nhất, nhất là lúc có mẫu số cần khử trước.
 
 :::example
 Giải phương trình $\dfrac{2x-1}{3}-\dfrac{x+2}{4}=1$.
@@ -49,6 +53,8 @@ Vậy phương trình có nghiệm $x=\dfrac{22}{5}$.
 
 ### Dạng 2. Giải bài toán bằng cách lập phương trình
 
+Lập phương trình là bước khó nhất, nên bạn hãy chọn ẩn rõ ràng và ghi kèm đơn vị cùng điều kiện.
+
 :::example
 Một món hàng giảm giá $15\%$, giá sau khi giảm là $255\,000$ đồng. Tính giá ban đầu của món hàng.
 
@@ -68,6 +74,8 @@ Vậy giá ban đầu là $300\,000$ đồng.
 :::
 
 ### Dạng 3. Nhận biết phương trình bậc nhất một ẩn
+
+Trước khi giải, bạn nên nhận ra phương trình nào thật sự là bậc nhất một ẩn.
 
 :::example
 Phương trình nào sau đây là phương trình bậc nhất một ẩn?
@@ -100,6 +108,8 @@ Vậy a) và d) là phương trình bậc nhất một ẩn.
 :::
 
 ### Dạng 4. Mảnh vườn của bác Hải
+
+Bài toán mảnh vườn là một ví dụ trọn vẹn của việc đi từ tình huống đời thường đến phương trình.
 
 :::example
 Mảnh vườn hình chữ nhật có chu vi $60$ m, chiều dài hơn chiều rộng $6$ m. Tính chiều dài và chiều rộng.

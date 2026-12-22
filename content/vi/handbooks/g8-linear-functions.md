@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Hàm số bậc nhất và đồ thị. Học qu
 
 Đường thẳng $y=-\dfrac12x+3$ cắt mỗi trục tọa độ ở đâu? Hãy thử tìm cả hai điểm trước khi cầm thước kẻ.
 
+Hai giao điểm với hai trục là đủ để vẽ cả đường thẳng, và đó cũng là ý tưởng mở đầu cho chương này. Cẩm nang đi từ khái niệm hàm số đến hàm số bậc nhất, đồ thị và hệ số góc.
+
 ## Kiến thức cần nhớ
 
 :::definition Hàm số
@@ -56,6 +58,8 @@ Cho hai đường thẳng $d: y=ax+b$ và $d': y=a'x+b'$.
 
 ### Dạng 1. Khái niệm hàm số và đồ thị của hàm số
 
+Bạn dùng dạng này khi cần hiểu hàm số là gì và kiểm tra một điểm có thuộc đồ thị hay không.
+
 :::example
 Trong các điểm $A(1; 2)$, $B(2; 2)$, $C(0; 3)$, $D(-1; 4)$, những điểm nào thuộc đồ thị của hàm số $y=-x+3$?
 
@@ -84,6 +88,8 @@ Vậy các điểm $A$, $C$, $D$ thuộc đồ thị của hàm số $y=-x+3$.
 
 ### Dạng 2. Hàm số bậc nhất và đồ thị của hàm số bậc nhất
 
+Đồ thị hàm số bậc nhất là một đường thẳng, nên chỉ cần hai điểm là bạn đã vẽ được.
+
 :::example
 Vẽ đồ thị hàm số $y=2x+6$ bằng hai giao điểm với các trục toạ độ.
 
@@ -107,6 +113,8 @@ Vậy đồ thị của hàm số $y=2x+6$ là đường thẳng $PQ$ đi qua $P
 :::
 
 ### Dạng 3. Hệ số góc của đường thẳng
+
+Hệ số góc cho biết đường thẳng dốc đến đâu và nghiêng về phía nào.
 
 :::example
 Vẽ đồ thị của hàm số $y=\dfrac{x}{2}+1$.
@@ -137,6 +145,8 @@ Vậy đồ thị của hàm số $y=\dfrac{x}{2}+1$ là đường thẳng đi q
 :::
 
 ### Dạng 4. Nhận biết hàm số cho bởi bảng
+
+Khi hàm số cho bằng bảng, bạn chỉ cần kiểm tra mỗi giá trị của biến có đúng một giá trị tương ứng.
 
 :::example
 Trong mỗi bảng dưới đây, $y$ có là hàm số của $x$ không?

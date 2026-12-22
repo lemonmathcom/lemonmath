@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Đa thức nhiều biến và các phép tính. 
 
 Ở bài luyện thứ chín, biểu thức $E$ có cả $x^2$, $xy$ và $y^2$. Thế mà thay bất kì cặp số nào vào cũng cho cùng một kết quả. Làm sao nhận ra điều đó trước khi thử số?
 
+Bí quyết nằm ở việc thu gọn đa thức trước khi thay số. Cẩm nang này giúp bạn làm việc với đơn thức, đa thức nhiều biến và các phép tính với chúng một cách gọn gàng.
+
 ## Kiến thức cần nhớ
 
 :::definition Đơn thức
@@ -67,6 +69,8 @@ Cho hai đơn thức $A$ và $B$ ($B\neq0$). Ta nói $A$ **chia hết** cho $B$ 
 
 ### Dạng 1. Đơn thức
 
+Bạn dùng dạng này khi cần đọc hệ số, phần biến và bậc của một đơn thức.
+
 :::example
 Cho đơn thức $-4x^3yz^2$. Hãy cho biết:
 
@@ -98,6 +102,8 @@ Vậy hệ số là $-4$, phần biến là $x^3yz^2$ và bậc là $6$.
 
 ### Dạng 2. Đa thức. Phép cộng và phép trừ đa thức
 
+Cộng trừ đa thức thực chất là gom các hạng tử đồng dạng, nên hãy sắp xếp chúng trước khi tính.
+
 :::example
 Cho $M=x^2+2xy-y^2$ và $N=3x^2-xy+2y^2$. Tính $M+N$ và $M-N$.
 
@@ -119,6 +125,8 @@ Vậy $M+N=4x^2+xy+y^2$ và $M-N=-2x^2+3xy-3y^2$.
 :::
 
 ### Dạng 3. Phép nhân đa thức. Phép chia đa thức cho đơn thức
+
+Khi nhân đa thức hay chia cho đơn thức, bạn đi lần lượt từng hạng tử để không bỏ sót.
 
 :::example
 Thực hiện phép chia:
@@ -152,6 +160,8 @@ Vậy a) $-3x^2y$; b) $3x^3y^2-2xy+1$; c) $4x^2-2x+3$.
 :::
 
 ### Dạng 4. Nhận biết đơn thức
+
+Trước khi tính, bạn nên nhận ra biểu thức nào là đơn thức và biểu thức nào thì không.
 
 :::example
 Trong các biểu thức $5$, $-x^2y$, $2x+3$, $\dfrac{4}{y}$, $\dfrac{1}{3}xy^2$, biểu thức nào là đơn thức?

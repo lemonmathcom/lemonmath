@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Tứ giác. Học qua 4 ví dụ và tự thử 
 
 Bốn góc của một tứ giác tỉ lệ với $2$, $3$, $3$, $4$. Chỉ biết tỉ lệ, liệu ta có tìm được số đo từng góc?
 
+Chỉ cần nhớ tổng bốn góc của một tứ giác, tỉ lệ ấy sẽ cho ngay số đo từng góc. Cẩm nang này đi qua tứ giác, hình thang cân, hình bình hành, hình chữ nhật, hình thoi và hình vuông cùng dấu hiệu nhận biết của chúng.
+
 ## Kiến thức cần nhớ
 
 :::theorem Tổng các góc của tứ giác
@@ -57,6 +59,8 @@ Tứ giác là hình vuông nếu nó có một trong các dấu hiệu sau:
 
 ### Dạng 1. Tứ giác
 
+Bạn dùng dạng này khi cần tính góc của tứ giác từ tổng bốn góc của nó.
+
 :::example
 Tứ giác $ABCD$ có $\widehat{C}=60^\circ$, $\widehat{D}=90^\circ$ và $\widehat{A}=\widehat{B}$. Tính $\widehat{A}$ và $\widehat{B}$.
 
@@ -79,6 +83,8 @@ Vậy $\widehat{A}=\widehat{B}=105^\circ$.
 :::
 
 ### Dạng 2. Hình thang cân
+
+Hình thang cân có hai góc kề một đáy bằng nhau và hai đường chéo bằng nhau, hai dấu hiệu rất hay dùng.
 
 :::example
 Hình thang cân $ABCD$ ($AB\parallel CD$) có $\widehat{A}=3\widehat{C}$. Tính các góc của hình thang.
@@ -109,6 +115,8 @@ Vậy $\widehat{C}=\widehat{D}=45^\circ$ và $\widehat{A}=\widehat{B}=135^\circ$
 
 ### Dạng 3. Hình bình hành
 
+Trong hình bình hành, các cạnh đối và góc đối bằng nhau, hai đường chéo cắt nhau tại trung điểm mỗi đường.
+
 :::example
 Hình bình hành $ABCD$ có $\widehat{A}=4x-10^\circ$ và $\widehat{C}=2x+30^\circ$. Tìm $x$ rồi tính $\widehat{A}$ và $\widehat{B}$.
 
@@ -133,6 +141,8 @@ Vậy $x=20^\circ$, $\widehat{A}=70^\circ$ và $\widehat{B}=110^\circ$.
 :::
 
 ### Dạng 4. Hình chữ nhật
+
+Một hình bình hành có hai đường chéo bằng nhau thì là hình chữ nhật, dấu hiệu giúp nhiều bài chứng minh gọn hơn.
 
 :::example
 Hình bình hành $ABCD$ có hai đường chéo bằng nhau, $AC=BD$. Chứng minh rằng $ABCD$ là hình chữ nhật.

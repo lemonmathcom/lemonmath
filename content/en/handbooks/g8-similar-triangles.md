@@ -10,6 +10,8 @@ description: "Explore similar triangles and Pythagoras' theorem with four worked
 
 A ladder 6.5 m long leans against a wall. Its foot is 2.5 m from the wall. How high up the wall does it reach?
 
+The ladder problem is a direct use of Pythagoras' theorem, one of the tools in this chapter. This guide moves from similar triangles and the conditions for similarity to Pythagoras' theorem and its uses.
+
 ## Key ideas
 
 :::definition Similar triangles
@@ -64,6 +66,8 @@ If a shape $\mathcal{H}'$ is in perspective similarity with a shape $\mathcal{H}
 
 ### Example 1. Finding lengths in a pair of similar triangles
 
+Use this when a scale factor between two similar triangles gives a missing length.
+
 :::example
 In $\triangle ABC$, $M\in AB$ and $N\in AC$ with $MN\parallel BC$. Given $AM=6$, $MB=4$, $AN=9$ and $BC=20$, find $NC$, $AC$ and $MN$.
 
@@ -96,6 +100,8 @@ So $NC=6$, $AC=15$ and $MN=12$.
 
 ### Example 2. Testing two right-angled triangles for similarity
 
+Right-angled triangles only need one more equal angle or ratio to be similar.
+
 :::example
 Triangle $ABC$ is right-angled at $A$ with $AB=3$, $AC=4$; triangle $DEF$ is right-angled at $D$ with $DE=6$, $DF=8$. Prove that the triangles are similar and find $EF$.
 
@@ -125,6 +131,8 @@ So the triangles are similar and $EF=10$.
 
 ### Example 3. How high does the ladder reach?
 
+Pythagoras' theorem gives one side of a right-angled triangle when you know the other two.
+
 :::example
 Suppose a ladder $6.5$ m long leans against a vertical wall, with its foot $2.5$ m from the wall. How high up the wall does the top of the ladder reach?
 
@@ -150,6 +158,8 @@ So the top of the ladder is $6$ m high.
 :::
 
 ### Example 4. Scaling the perimeter of a similar triangle
+
+Perimeters of similar triangles scale by the same factor as their sides.
 
 :::example
 The corresponding sides of similar triangles $ABC$ and $A'B'C'$ are in the ratio $2:5$. Triangle $ABC$ has perimeter $24$ cm. Find the perimeter of triangle $A'B'C'$.

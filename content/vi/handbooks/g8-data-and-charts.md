@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Dữ liệu và biểu đồ (lớp 8). Học qu
 
 Cửa hàng A tăng doanh thu từ $100$ lên $120$ triệu đồng, còn B từ $400$ lên $440$ triệu đồng. Cửa hàng nào tăng nhanh hơn nếu tính theo phần trăm?
 
+Câu hỏi ấy cho thấy cùng một bộ số liệu có thể kể hai câu chuyện khác nhau, tùy cách ta nhìn. Cẩm nang này giúp bạn thu thập, biểu diễn và đọc số liệu bằng bảng, biểu đồ một cách tỉnh táo.
+
 ## Kiến thức cần nhớ
 
 Biểu đồ cột giúp so sánh số lượng giữa các nhóm. Biểu đồ đoạn thẳng giúp theo dõi biến động theo thời gian. Với biểu đồ quạt tròn, các nhóm phải tạo thành một tổng thể và mỗi phần có góc ở tâm bằng tỉ phần của nó nhân với $360^\circ$. Để so sánh hai biểu đồ, hãy kiểm tra cả đơn vị và mốc bắt đầu của trục.
@@ -22,6 +24,8 @@ Biểu đồ cột giúp so sánh số lượng giữa các nhóm. Biểu đồ 
 ## Bốn dạng toán và ví dụ
 
 ### Dạng 1. Thu thập và phân loại dữ liệu. Biểu diễn dữ liệu bằng bảng, biểu đồ
+
+Bạn dùng dạng này khi cần chọn bảng hay biểu đồ phù hợp nhất để trình bày một bộ dữ liệu.
 
 :::example
 Khảo sát $40$ bạn về thể loại sách yêu thích: Truyện $16$ bạn, Khoa học $12$ bạn, Thơ $4$ bạn, Khác $8$ bạn. Tính tần số tương đối và số đo cung tương ứng của biểu đồ hình quạt tròn.
@@ -48,6 +52,8 @@ Vậy tần số tương đối của bốn thể loại là $40\%$, $30\%$, $10
 
 ### Dạng 2. Phân tích số liệu thống kê dựa vào biểu đồ
 
+Khi phân tích biểu đồ, bạn để ý thang chia và đơn vị trước khi rút ra bất kì kết luận nào.
+
 :::example
 Giả sử lượng mưa (mm) ở một địa phương các tháng $6$, $7$, $8$, $9$ lần lượt là $100$; $180$; $250$; $200$. Tính phần trăm tăng từ tháng $6$ đến tháng $8$ và phần trăm giảm từ tháng $8$ sang tháng $9$.
 
@@ -73,6 +79,8 @@ Vậy lượng mưa tăng $150\%$ từ tháng $6$ đến tháng $8$, rồi giả
 
 ### Dạng 3. Chọn cách thu thập
 
+Cách thu thập dữ liệu quyết định độ tin cậy của kết quả, nên hãy cân nhắc kĩ trước khi hỏi hay đo.
+
 :::example
 Nêu cách thu thập dữ liệu phù hợp cho từng vấn đề:
 
@@ -90,6 +98,8 @@ Vậy a) trực tiếp; b) gián tiếp.
 :::
 
 ### Dạng 4. Đọc biểu đồ hình quạt tròn
+
+Biểu đồ hình quạt tròn cho thấy tỉ lệ các phần, và tổng các phần luôn là trọn một hình tròn.
 
 :::example
 Biểu đồ hình quạt tròn cho biết bữa sáng ở căng tin của $200$ học sinh: bánh mì $45\%$, xôi $30\%$, phở $15\%$, món khác $10\%$. Tính số học sinh của mỗi nhóm. Nhóm nào đông gấp đôi nhóm ăn phở?
