@@ -37,10 +37,10 @@
 .ec-week { list-style: none; display: flex; gap: 6px; padding: 0; margin: 10px 0 0; }
 .ec-week li { width: 2.4em; height: 2.4em; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); font-size: .85em; color: var(--muted); }
 .ec-week li.is-done { background: var(--lvl-ink); border-color: var(--lvl-ink); color: #fff; font-weight: 700; }
-.ec-table-wrap { overflow-x: auto; }
-.ec-table { border-collapse: collapse; width: 100%; min-width: 30em; }
-.ec-table th, .ec-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
-.ec-table .ec-num { text-align: center; font-weight: 700; }
+.ec-topic-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.ec-topic-list li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.ec-topic-list .ec-n { display: inline-block; min-width: 3.6em; margin-right: 6px; padding: 2px 8px; border-radius: 999px; background: var(--lvl-soft); color: var(--lvl-ink); font-weight: 700; text-align: center; }
+.ec-topic-list small { display: block; color: var(--muted); margin-top: 2px; }
 .ec-hn, .ec-check, .ec-plan { padding-left: 1.2em; display: grid; gap: 6px; }
 .ec-logic { padding-left: 1.4em; display: grid; gap: 10px; }
 .ec-logic p { margin: 0 0 .3em; }

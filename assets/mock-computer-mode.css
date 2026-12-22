@@ -3,7 +3,7 @@
 .cm-switch label { display: block; cursor: pointer; }
 .cm-switch input { width: 1.1em; height: 1.1em; vertical-align: -2px; }
 .cm-switch p { margin: .4em 0 0; font-size: .9em; color: var(--muted); }
-.cm-on [data-mock-questions] > h2, .cm-on [data-mock-questions] h2 { display: none; }
+.cm-on [data-mock-questions] h2, .cm-on [data-mock-questions] > ul { display: none; }
 .cm-off { display: none !important; }
 .cm-nav { margin: 10px 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); display: grid; gap: 8px; }
 .cm-part { margin: 0 0 4px; font-size: .85em; font-weight: 700; color: var(--muted); }

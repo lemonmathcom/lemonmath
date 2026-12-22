@@ -229,15 +229,14 @@ module.exports = function examCorner(ctx) {
     ['', 'Kiến thức lớp 10: hệ bất phương trình bậc nhất hai ẩn, đếm bằng tổ hợp, hệ ba phương trình bậc nhất ba ẩn', 'I.8, III.2, III.5']
   ];
   function tnTopics(d) {
-    const rows = TN2026.map(([id, name, qs]) => {
-      const n = qs.split(', ').length;
+    const rows = TN2026.map(([id, name, qs]) => ({ id, name, qs, n: qs.split(', ').length })).sort((x, y) => y.n - x.n).map(({ id, name, qs, n }) => {
       const what = id ? Ls(d, id, name) : esc(name) + ' (' + C(d, 'linear-inequalities', 10, 'hệ bất phương trình') + ', ' + C(d, 'combinatorics', 10, 'đại số tổ hợp') + ')';
-      return '<tr><td>' + what + '</td><td class="ec-num">' + n + '</td><td>' + qs + '</td></tr>';
+      return '<li><span class="ec-n">' + n + ' câu</span> ' + what + ' <small>' + qs + '</small></li>';
     }).join('');
     return '<section class="ec-topics" aria-labelledby="ec-topics-h"><h2 id="ec-topics-h">Đề chính thức năm 2026 hỏi những gì</h2>' +
       '<p>Lemonmath xếp 22 câu của đề thi tốt nghiệp THPT môn Toán năm 2026 theo chủ đề. Chủ đề nhiều câu là chủ đề nên ôn kĩ trước, và mỗi tên chủ đề dẫn tới bài ôn tương ứng.</p>' +
-      '<div class="ec-table-wrap"><table class="ec-table"><thead><tr><th scope="col">Chủ đề</th><th scope="col">Số câu</th><th scope="col">Câu trong đề</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-      '<p class="ec-small">I.2 là câu 2 Phần I, II.3 là câu 3 Phần II. Đề năm 2027 sẽ có câu hỏi khác. Bảng này là cách Lemonmath xếp đề theo chủ đề, không phải ma trận đề của Bộ.</p></section>';
+      '<ul class="ec-topic-list">' + rows + '</ul>' +
+      '<p class="ec-small">I.2 là câu 2 Phần I, II.3 là câu 3 Phần II. Đề năm 2027 sẽ có câu hỏi khác. Danh sách này là cách Lemonmath xếp đề theo chủ đề, không phải ma trận đề của Bộ.</p></section>';
   }
   function hnTopics(d) {
     const row = (bai, what, links) => '<li><b>' + bai + ':</b> ' + what + ' ' + links + '</li>';
@@ -275,7 +274,7 @@ module.exports = function examCorner(ctx) {
       ['Tìm số tự nhiên nhỏ nhất chia cho 2 dư 1, chia cho 3 dư 2, chia cho 5 dư 4.', 'Thêm 1 vào số cần tìm thì được số chia hết cho cả 2, 3 và 5. Số nhỏ nhất như vậy là 30, nên số cần tìm là 29.']
     ];
     return '<section class="ec-ready" aria-labelledby="ec-ready-h"><h2 id="ec-ready-h">Em đã sẵn sàng lên lớp 6 chưa?</h2>' +
-      '<p>Em làm thử 10 câu trộn từ cả chương trình lớp 5. Câu nào sai, em xem lời giải rồi ôn lại bài tương ứng bên dưới.</p>' +
+      '<p>Em làm thử 10 câu trộn từ nhiều chương của Toán 5. Câu nào sai, em xem lời giải rồi ôn lại bài tương ứng bên dưới.</p>' +
       '<p><a class="btn" href="' + practice(d, 5) + '&amp;mix=1">Làm 10 câu kiểm tra</a></p>' +
       '<ul class="ec-check">' + ready.map(([id, t]) => '<li>' + esc(t) + ' ' + Ls(d, id, 'Ôn lại') + '</li>').join('') + '</ul></section>' +
       '<section aria-labelledby="ec-summer-h"><h2 id="ec-summer-h">Kế hoạch 6 tuần trong hè</h2>' +
