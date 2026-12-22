@@ -1,0 +1,29 @@
+name: Kiểm trang noindex trong sitemap
+
+# Builds the site from a branch whose name starts with thu-noindex/ and lists the sitemap pages that carry a
+# noindex robots tag (tools/test/sitemap-noindex.py). Never deploys; the list is in the job log.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['thu-noindex/**']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Build the site
+        run: OUT_DIR=/tmp/lm-dist npm run build
+      - name: Sitemap pages with noindex
+        run: python3 tools/test/sitemap-noindex.py /tmp/lm-dist https://lemonmath.com
