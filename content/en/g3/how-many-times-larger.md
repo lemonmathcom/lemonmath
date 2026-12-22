@@ -59,6 +59,46 @@ $$28\div7=4\ \text{(times)}.$$
 **Answer:** $4$ times.
 :::
 
+:::diagram Bar model: Binh's $7$ books and Ha's $28$ books
+alt: Two bars: Binh's bar is one part labelled 7; Ha's bar is 28 long and dashed lines split it into parts as long as Binh's bar; the question asks how many such parts there are
+point P1 0,1.6 ""
+point P2 2,1.6 ""
+point P3 2,2.4 ""
+point P4 0,2.4 ""
+polygon P1 P2 P3 P4
+point P5 0,0 ""
+point P6 8,0 ""
+point P7 8,0.8 ""
+point P8 0,0.8 ""
+polygon P5 P6 P7 P8
+point P9 2,0 ""
+point P10 2,0.8 ""
+segment P9 P10 dashed
+point P11 4,0 ""
+point P12 4,0.8 ""
+segment P11 P12 dashed
+point P13 6,0 ""
+point P14 6,0.8 ""
+segment P13 P14 dashed
+label 1,2 "7"
+label 1,0.4 "7"
+label -1.3,2 "Binh"
+label -1.3,0.4 "Ha"
+point P15 0,-0.45 ""
+point P16 8,-0.45 ""
+segment P15 P16
+point P17 0,-0.45 ""
+point P18 0,-0.2 ""
+segment P17 P18
+point P19 8,-0.45 ""
+point P20 8,-0.2 ""
+segment P19 P20
+label 4,-1 "28"
+label 10,0.4 "? times"
+:::
+
+In the picture, Binh's bar of $7$ is laid along Ha's bar of $28$ again and again, for as long as it still fits. Counting how many times it fits is exactly the job of division, so you work out $28\div7=4$.
+
 Tell the two questions apart using the same pair of numbers.
 
 :::example How many more and how many times
@@ -110,6 +150,7 @@ $$12\div4=3\ \text{(times)}.$$
 - multiplication | phép nhân
 - compare | so sánh
 - check | thử lại
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

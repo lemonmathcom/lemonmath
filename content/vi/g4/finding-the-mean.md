@@ -87,6 +87,59 @@ Vậy số thứ ba là $8$.
 **Kiểm tra.** $(7+12+8):3=27:3=9$. Đúng.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: ba số có trung bình cộng là $9$
+alt: Hai đoạn dài bằng nhau: đoạn trên gồm ba phần bằng nhau, mỗi phần ghi 9; đoạn dưới chia thành các phần ghi 7, 12 và dấu hỏi
+point P1 0,1.6 ""
+point P2 9,1.6 ""
+point P3 9,2.4 ""
+point P4 0,2.4 ""
+polygon P1 P2 P3 P4
+point P5 3,1.6 ""
+point P6 3,2.4 ""
+segment P5 P6
+point P7 6,1.6 ""
+point P8 6,2.4 ""
+segment P7 P8
+label 1.5,2 "9"
+label 4.5,2 "9"
+label 7.5,2 "9"
+point P9 0,0 ""
+point P10 2.333,0 ""
+point P11 2.333,0.8 ""
+point P12 0,0.8 ""
+polygon P9 P10 P11 P12
+point P13 2.333,0 ""
+point P14 6.333,0 ""
+point P15 6.333,0.8 ""
+point P16 2.333,0.8 ""
+polygon P13 P14 P15 P16
+point P17 6.333,0 ""
+point P18 9,0 ""
+point P19 9,0.8 ""
+point P20 6.333,0.8 ""
+polygon P17 P18 P19 P20
+label 1.167,0.4 "7"
+label 4.333,0.4 "12"
+label 7.667,0.4 "?"
+label -2.1,2 "trung bình"
+label -2.1,0.4 "ba số"
+point P21 9,0 ""
+point P22 9,2.4 ""
+segment P21 P22 dashed
+point P23 0,-0.45 ""
+point P24 9,-0.45 ""
+segment P23 P24
+point P25 0,-0.45 ""
+point P26 0,-0.2 ""
+segment P25 P26
+point P27 9,-0.45 ""
+point P28 9,-0.2 ""
+segment P27 P28
+label 4.5,-1 "cùng tổng"
+:::
+
+Hai đoạn dài bằng nhau, vì ba số có trung bình cộng là $9$ thì có tổng bằng tổng của ba số $9$. Khi đã biết cả đoạn là $9\times3=27$, phần còn thiếu chính là phần còn lại sau khi em bớt đi $7$ và $12$.
+
 :::warning Những lỗi em hay gặp
 - **Quên chia.** **Dòng sai** số trung bình cộng của $6$, $8$, $10$ là $24$. **Vì sao?** $24$ mới chỉ là tổng, ta còn phải chia đều. **Sửa lại** $24:3=8$.
 - **Chia sai số lần.** **Dòng sai** $(4+6+8):2=9$. **Vì sao?** Có $3$ số, nên phải chia cho $3$. **Sửa lại** $18:3=6$.
@@ -103,6 +156,7 @@ Vậy số thứ ba là $8$.
 - phép chia | division
 - trục số | number line
 - số còn thiếu | missing number
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

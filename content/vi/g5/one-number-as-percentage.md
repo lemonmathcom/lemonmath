@@ -72,6 +72,66 @@ $$36:90=0{,}4;\qquad 0{,}4\times100=40.$$
 Vậy Nam đã đọc được $40\%$ cuốn truyện.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: đã đọc $36$ trang trong $90$ trang
+alt: Một đoạn biểu thị cả cuốn truyện 90 trang, tức 100 phần trăm, được các nét đứt chia thành mười phần bằng nhau; dấu ngoặc dưới bốn phần đầu là 36 trang đã đọc, hỏi chiếm bao nhiêu phần trăm
+point P1 0,0 ""
+point P2 4,0 ""
+point P3 4,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 4,0 ""
+point P6 10,0 ""
+point P7 10,0.8 ""
+point P8 4,0.8 ""
+polygon P5 P6 P7 P8
+point P9 1,0 ""
+point P10 1,0.8 ""
+segment P9 P10 dashed
+point P11 2,0 ""
+point P12 2,0.8 ""
+segment P11 P12 dashed
+point P13 3,0 ""
+point P14 3,0.8 ""
+segment P13 P14 dashed
+point P15 5,0 ""
+point P16 5,0.8 ""
+segment P15 P16 dashed
+point P17 6,0 ""
+point P18 6,0.8 ""
+segment P17 P18 dashed
+point P19 7,0 ""
+point P20 7,0.8 ""
+segment P19 P20 dashed
+point P21 8,0 ""
+point P22 8,0.8 ""
+segment P21 P22 dashed
+point P23 9,0 ""
+point P24 9,0.8 ""
+segment P23 P24 dashed
+point P25 0,1.2 ""
+point P26 10,1.2 ""
+segment P25 P26
+point P27 0,1.2 ""
+point P28 0,0.95 ""
+segment P27 P28
+point P29 10,1.2 ""
+point P30 10,0.95 ""
+segment P29 P30
+label 5,1.7 "90 trang: 100%"
+point P31 0,-0.45 ""
+point P32 4,-0.45 ""
+segment P31 P32
+point P33 0,-0.45 ""
+point P34 0,-0.2 ""
+segment P33 P34
+point P35 4,-0.45 ""
+point P36 4,-0.2 ""
+segment P35 P36
+label 2,-1 "36 trang: ?%"
+:::
+
+Các nét đứt chia cuốn truyện thành $10$ phần bằng nhau, mỗi phần $9$ trang và bằng $10\%$ của cả cuốn. $36$ trang Nam đã đọc lấp vừa đúng $4$ phần như thế, khớp với kết quả $40\%$ mà em tìm được bằng phép chia.
+
 Khi hai số có đơn vị đo khác nhau, em phải đổi về cùng một đơn vị trước. Vì sao? Vì ta chỉ so sánh được những thứ cùng loại, như mét với mét, xăng-ti-mét với xăng-ti-mét.
 
 :::example Cắt dây
@@ -102,6 +162,7 @@ Vậy đoạn dây đã cắt chiếm $25\%$ sợi dây.
 - đơn vị đo | unit of measurement
 - đổi đơn vị | convert units
 - chiếm | make up
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

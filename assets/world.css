@@ -27,3 +27,4 @@
 .world-hide { display: none !important; }
 @media (max-width: 560px) { .world-term { grid-template-columns: 1fr; } }
 @media print { .world-filter, .world-az { display: none; } }
+.world-none { color: var(--muted); font-style: italic; }

@@ -26,6 +26,36 @@ Em cần tìm số lớn hơn hay số bé hơn? Hãy cộng phần chênh lệc
 Thêm thì cộng. $8+3=11$ quả.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: $8$ quả cam, thêm $3$ quả
+alt: Một đoạn gồm hai phần: phần dài ghi 8 là số cam lúc đầu, phần ngắn ghi 3 là số cam thêm vào; dấu ngoặc dưới cả đoạn ghi dấu hỏi
+point P1 0,0 ""
+point P2 8,0 ""
+point P3 8,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 8,0 ""
+point P6 11,0 ""
+point P7 11,0.8 ""
+point P8 8,0.8 ""
+polygon P5 P6 P7 P8
+label 4,0.4 "8"
+label 9.5,0.4 "3"
+label 4,1.25 "lúc đầu"
+label 9.5,1.25 "thêm"
+point P9 0,-0.45 ""
+point P10 11,-0.45 ""
+segment P9 P10
+point P11 0,-0.45 ""
+point P12 0,-0.2 ""
+segment P11 P12
+point P13 11,-0.45 ""
+point P14 11,-0.2 ""
+segment P13 P14
+label 5.5,-1 "? quả"
+:::
+
+Em nhìn sơ đồ nhé: phần dài là $8$ quả cam có từ lúc đầu, còn phần ngắn là $3$ quả vừa được thêm vào. Vì câu hỏi muốn biết cả đoạn là bao nhiêu, em gộp hai phần lại bằng phép cộng $8+3=11$.
+
 ## Cùng làm 2
 
 :::example Có $12$ vở, tặng $4$ quyển. Còn mấy quyển?

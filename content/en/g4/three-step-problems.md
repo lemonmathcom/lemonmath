@@ -89,6 +89,47 @@ $$600-375=225\ \text{(kg)}.$$
 **Answer.** $225$ kg of rice.
 :::
 
+:::diagram Bar model: $600$ kg of rice sold in the morning and the afternoon
+alt: A bar for 600 kg of rice split into the morning part of 125, the afternoon part made of two parts of 125, and the part left marked with a question mark
+point P1 0,0 ""
+point P2 2.5,0 ""
+point P3 2.5,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 2.5,0 ""
+point P6 7.5,0 ""
+point P7 7.5,0.8 ""
+point P8 2.5,0.8 ""
+polygon P5 P6 P7 P8
+point P9 5,0 ""
+point P10 5,0.8 ""
+segment P9 P10 dashed
+point P11 7.5,0 ""
+point P12 12,0 ""
+point P13 12,0.8 ""
+point P14 7.5,0.8 ""
+polygon P11 P12 P13 P14
+label 1.25,0.4 "125"
+label 3.75,0.4 "125"
+label 6.25,0.4 "125"
+label 9.75,0.4 "?"
+label 1.25,1.25 "morning"
+label 5,1.25 "afternoon"
+label 9.75,1.25 "left"
+point P15 0,-0.45 ""
+point P16 12,-0.45 ""
+segment P15 P16
+point P17 0,-0.45 ""
+point P18 0,-0.2 ""
+segment P17 P18
+point P19 12,-0.45 ""
+point P20 12,-0.2 ""
+segment P19 P20
+label 6,-1 "600 kg"
+:::
+
+With the whole $600$ kg drawn as one long bar, you can see the plan at a glance: the afternoon part is two pieces as long as the morning piece, and the piece marked "?" is what is left at the end of the bar. So you find the afternoon sales first, then the sales for the whole day, and only at the end the piece that is left.
+
 The next problem needs multiplication, addition and division.
 
 :::example Sharing equally among classes
@@ -147,6 +188,7 @@ Answer: $2\,700\,000$ dong.
 - finding the value of one unit first | rút về đơn vị
 - perimeter | chu vi
 - change | tiền trả lại
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

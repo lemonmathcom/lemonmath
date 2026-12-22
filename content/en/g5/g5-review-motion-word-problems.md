@@ -56,6 +56,86 @@ b) The job needs $4\times6=24$ (days of work for one person). With $8$ people it
 **Answer.** a) $120\,000$ dong; b) $3$ days.
 :::
 
+:::diagram Bar model: $6$ books cost $72\,000$ dong, how much do $10$ cost?
+alt: Two bars made of equal parts, one part for each book: the 6-book bar has a bracket labelled 72 000 dong and the 10-book bar has a bracket labelled with a question mark
+point P1 0,1.9 ""
+point P2 6,1.9 ""
+point P3 6,2.7 ""
+point P4 0,2.7 ""
+polygon P1 P2 P3 P4
+point P5 1,1.9 ""
+point P6 1,2.7 ""
+segment P5 P6
+point P7 2,1.9 ""
+point P8 2,2.7 ""
+segment P7 P8
+point P9 3,1.9 ""
+point P10 3,2.7 ""
+segment P9 P10
+point P11 4,1.9 ""
+point P12 4,2.7 ""
+segment P11 P12
+point P13 5,1.9 ""
+point P14 5,2.7 ""
+segment P13 P14
+point P15 0,0 ""
+point P16 10,0 ""
+point P17 10,0.8 ""
+point P18 0,0.8 ""
+polygon P15 P16 P17 P18
+point P19 1,0 ""
+point P20 1,0.8 ""
+segment P19 P20
+point P21 2,0 ""
+point P22 2,0.8 ""
+segment P21 P22
+point P23 3,0 ""
+point P24 3,0.8 ""
+segment P23 P24
+point P25 4,0 ""
+point P26 4,0.8 ""
+segment P25 P26
+point P27 5,0 ""
+point P28 5,0.8 ""
+segment P27 P28
+point P29 6,0 ""
+point P30 6,0.8 ""
+segment P29 P30
+point P31 7,0 ""
+point P32 7,0.8 ""
+segment P31 P32
+point P33 8,0 ""
+point P34 8,0.8 ""
+segment P33 P34
+point P35 9,0 ""
+point P36 9,0.8 ""
+segment P35 P36
+label -2,2.3 "6 books"
+label -2,0.4 "10 books"
+point P37 0,3.05 ""
+point P38 6,3.05 ""
+segment P37 P38
+point P39 0,3.05 ""
+point P40 0,2.8 ""
+segment P39 P40
+point P41 6,3.05 ""
+point P42 6,2.8 ""
+segment P41 P42
+label 3,3.55 "72 000 dong"
+point P43 0,-0.45 ""
+point P44 10,-0.45 ""
+segment P43 P44
+point P45 0,-0.45 ""
+point P46 0,-0.2 ""
+segment P45 P46
+point P47 10,-0.45 ""
+point P48 10,-0.2 ""
+segment P47 P48
+label 5,-1 "? dong"
+:::
+
+In this picture for part a), each small part is one exercise book. The $72\,000$ dong over the top bar is shared among $6$ parts, so one part costs $12\,000$ dong, and the bottom bar is simply $10$ of those parts.
+
 :::example A discount
 A school bag costs $250\,000$ dong and has a $20\%$ discount. What does the bag cost after the discount?
 
@@ -105,6 +185,7 @@ $$6\text{ h }30\text{ min}+3\text{ h }45\text{ min}=9\text{ h }75\text{ min}=10\
 - direct proportion | tỉ lệ thuận
 - inverse proportion | tỉ lệ nghịch
 - finding the value of one unit | rút về đơn vị
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

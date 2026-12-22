@@ -64,6 +64,57 @@ $$32+6=38\ \text{(pens)}.$$
 **Answer:** $38$ pens.
 :::
 
+:::diagram Bar model: $4$ boxes of $8$ blue pens and $6$ red pens
+alt: One bar made of four equal parts labelled 8 for the boxes of blue pens and a shorter part labelled 6 for the red pens; a bracket under the whole bar is labelled with a question mark
+point P1 0,0 ""
+point P2 8,0 ""
+point P3 8,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 2,0 ""
+point P6 2,0.8 ""
+segment P5 P6
+point P7 4,0 ""
+point P8 4,0.8 ""
+segment P7 P8
+point P9 6,0 ""
+point P10 6,0.8 ""
+segment P9 P10
+point P11 8,0 ""
+point P12 9.5,0 ""
+point P13 9.5,0.8 ""
+point P14 8,0.8 ""
+polygon P11 P12 P13 P14
+label 1,0.4 "8"
+label 3,0.4 "8"
+label 5,0.4 "8"
+label 7,0.4 "8"
+label 8.75,0.4 "6"
+point P15 0,1.2 ""
+point P16 8,1.2 ""
+segment P15 P16
+point P17 0,1.2 ""
+point P18 0,0.95 ""
+segment P17 P18
+point P19 8,1.2 ""
+point P20 8,0.95 ""
+segment P19 P20
+label 4,1.7 "blue pens: 4 boxes"
+label 8.75,1.7 "red"
+point P21 0,-0.45 ""
+point P22 9.5,-0.45 ""
+segment P21 P22
+point P23 0,-0.45 ""
+point P24 0,-0.2 ""
+segment P23 P24
+point P25 9.5,-0.45 ""
+point P26 9.5,-0.2 ""
+segment P25 P26
+label 4.75,-1 "? pens"
+:::
+
+Drawn as a bar, the problem almost tells you its own steps. The four equal parts of $8$ are the blue pens, so you work out $8\times 4=32$ first, and only then do you add the short part for the $6$ red pens, which gives $32+6=38$ for the whole bar.
+
 Some problems divide in the first step.
 
 :::example Sharing exercise books
@@ -131,6 +182,7 @@ $$8+24=32\ \text{(birds)}.$$
 - intermediate result | kết quả trung gian
 - answer | đáp số
 - check | thử lại
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

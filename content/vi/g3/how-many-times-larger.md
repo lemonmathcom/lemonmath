@@ -59,6 +59,46 @@ $$28:7=4\ \text{(lần)}.$$
 **Đáp số:** $4$ lần.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: Bình có $7$ quyển, Hà có $28$ quyển
+alt: Hai đoạn thẳng: đoạn của Bình là một phần ghi 7; đoạn của Hà dài 28, các nét đứt chia nó thành những phần dài bằng đoạn của Bình; câu hỏi là có mấy phần như thế
+point P1 0,1.6 ""
+point P2 2,1.6 ""
+point P3 2,2.4 ""
+point P4 0,2.4 ""
+polygon P1 P2 P3 P4
+point P5 0,0 ""
+point P6 8,0 ""
+point P7 8,0.8 ""
+point P8 0,0.8 ""
+polygon P5 P6 P7 P8
+point P9 2,0 ""
+point P10 2,0.8 ""
+segment P9 P10 dashed
+point P11 4,0 ""
+point P12 4,0.8 ""
+segment P11 P12 dashed
+point P13 6,0 ""
+point P14 6,0.8 ""
+segment P13 P14 dashed
+label 1,2 "7"
+label 1,0.4 "7"
+label -1.3,2 "Bình"
+label -1.3,0.4 "Hà"
+point P15 0,-0.45 ""
+point P16 8,-0.45 ""
+segment P15 P16
+point P17 0,-0.45 ""
+point P18 0,-0.2 ""
+segment P17 P18
+point P19 8,-0.45 ""
+point P20 8,-0.2 ""
+segment P19 P20
+label 4,-1 "28"
+label 10,0.4 "gấp ? lần"
+:::
+
+Trong hình, em đặt đoạn $7$ của Bình nối tiếp nhau dọc theo đoạn $28$ của Hà, đặt được bao nhiêu lần thì số truyện của Hà gấp số truyện của Bình bấy nhiêu lần. Việc đếm xem đặt được mấy lần chính là phép chia, nên em tính $28:7=4$.
+
 Em hãy phân biệt hai câu hỏi trên cùng một cặp số.
 
 :::example Hơn bao nhiêu và gấp mấy lần
@@ -110,6 +150,7 @@ $$12:4=3\ \text{(lần)}.$$
 - phép nhân | multiplication
 - so sánh | compare
 - thử lại | check
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

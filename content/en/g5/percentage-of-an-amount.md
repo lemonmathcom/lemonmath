@@ -84,6 +84,66 @@ $$250\,000-50\,000=200\,000\ \text{(dong)}.$$
 So you pay $200\,000$ dong.
 :::
 
+:::diagram Bar model: a $20\%$ discount on $250\,000$ dong
+alt: A bar for the price of 250 000 dong split into five equal parts of 20 percent; the first part is the discount and the other four parts, marked with a question mark, are what you pay
+point P1 0,0 ""
+point P2 2,0 ""
+point P3 2,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 2,0 ""
+point P6 10,0 ""
+point P7 10,0.8 ""
+point P8 2,0.8 ""
+polygon P5 P6 P7 P8
+point P9 4,0 ""
+point P10 4,0.8 ""
+segment P9 P10 dashed
+point P11 6,0 ""
+point P12 6,0.8 ""
+segment P11 P12 dashed
+point P13 8,0 ""
+point P14 8,0.8 ""
+segment P13 P14 dashed
+label 1,0.4 "20%"
+label 3,0.4 "20%"
+label 5,0.4 "20%"
+label 7,0.4 "20%"
+label 9,0.4 "20%"
+point P15 0,1.2 ""
+point P16 10,1.2 ""
+segment P15 P16
+point P17 0,1.2 ""
+point P18 0,0.95 ""
+segment P17 P18
+point P19 10,1.2 ""
+point P20 10,0.95 ""
+segment P19 P20
+label 5,1.7 "250 000 dong"
+point P21 0,-0.45 ""
+point P22 2,-0.45 ""
+segment P21 P22
+point P23 0,-0.45 ""
+point P24 0,-0.2 ""
+segment P23 P24
+point P25 2,-0.45 ""
+point P26 2,-0.2 ""
+segment P25 P26
+label 1,-1 "discount"
+point P27 2,-0.45 ""
+point P28 10,-0.45 ""
+segment P27 P28
+point P29 2,-0.45 ""
+point P30 2,-0.2 ""
+segment P29 P30
+point P31 10,-0.45 ""
+point P32 10,-0.2 ""
+segment P31 P32
+label 6,-1 "you pay: ?"
+:::
+
+Because $20\%$ is one fifth, the price bar splits neatly into $5$ equal parts, and the discount is just the first of them. What you pay is the other $4$ parts together, so you could also find it straight away as $80\%$ of the price.
+
 :::warning Mistakes to watch out for
 - **Forgetting to divide by $100$.** **Incorrect** $20\%$ of $150$ is $150\times20=3\,000$. **Why?** $3\,000$ is far bigger than $150$, yet a part of $150$ cannot be bigger than $150$. **Correction** $150\times20\div100=30$.
 - **Dividing by the percentage.** **Incorrect** $20\%$ of $150$ is $150\div20=7.5$. **Why?** The whole amount is $100\%$, so we divide by $100$, not by $20$. **Correction** $150\div100\times20=30$.
@@ -104,6 +164,7 @@ Many people slip here, so when you finish, ask yourself: does this answer make s
 - original price | giá gốc
 - half, quarter | một nửa, một phần tư
 - word problem | bài toán có lời văn
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

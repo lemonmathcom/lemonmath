@@ -72,6 +72,66 @@ $$36\div90=0.4;\qquad 0.4\times100=40.$$
 So Nam has read $40\%$ of the book.
 :::
 
+:::diagram Bar model: $36$ pages read out of $90$
+alt: A bar for the whole book of 90 pages, which is 100 percent, split by dashed lines into ten equal parts; a bracket under the first four parts shows the 36 pages read and asks what percentage they are
+point P1 0,0 ""
+point P2 4,0 ""
+point P3 4,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 4,0 ""
+point P6 10,0 ""
+point P7 10,0.8 ""
+point P8 4,0.8 ""
+polygon P5 P6 P7 P8
+point P9 1,0 ""
+point P10 1,0.8 ""
+segment P9 P10 dashed
+point P11 2,0 ""
+point P12 2,0.8 ""
+segment P11 P12 dashed
+point P13 3,0 ""
+point P14 3,0.8 ""
+segment P13 P14 dashed
+point P15 5,0 ""
+point P16 5,0.8 ""
+segment P15 P16 dashed
+point P17 6,0 ""
+point P18 6,0.8 ""
+segment P17 P18 dashed
+point P19 7,0 ""
+point P20 7,0.8 ""
+segment P19 P20 dashed
+point P21 8,0 ""
+point P22 8,0.8 ""
+segment P21 P22 dashed
+point P23 9,0 ""
+point P24 9,0.8 ""
+segment P23 P24 dashed
+point P25 0,1.2 ""
+point P26 10,1.2 ""
+segment P25 P26
+point P27 0,1.2 ""
+point P28 0,0.95 ""
+segment P27 P28
+point P29 10,1.2 ""
+point P30 10,0.95 ""
+segment P29 P30
+label 5,1.7 "90 pages: 100%"
+point P31 0,-0.45 ""
+point P32 4,-0.45 ""
+segment P31 P32
+point P33 0,-0.45 ""
+point P34 0,-0.2 ""
+segment P33 P34
+point P35 4,-0.45 ""
+point P36 4,-0.2 ""
+segment P35 P36
+label 2,-1 "36 pages: ?%"
+:::
+
+The dashed lines cut the book into $10$ equal parts of $9$ pages, and each part is $10\%$ of the book. The $36$ pages Nam has read fill exactly $4$ of these parts, which agrees with the $40\%$ you found by dividing.
+
 When the two numbers have different units, you must convert them to the same unit first. Why? Because we can only compare things of the same kind, such as metres with metres or centimetres with centimetres.
 
 :::example Cutting string
@@ -102,6 +162,7 @@ So $25\%$ of the string has been cut off.
 - unit of measurement | đơn vị đo
 - convert units | đổi đơn vị
 - make up | chiếm
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary
