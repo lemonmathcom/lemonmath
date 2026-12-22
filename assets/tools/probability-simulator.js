@@ -98,7 +98,7 @@ function probUI(root, P) {
       guess: '🤔 Đoán trước', guessQ: function (o) { return 'Thử nhiều lần, bạn đoán tần số tương đối của “' + o + '” sẽ gần bao nhiêu phần trăm?'; }, guessBtn: 'Ghi lại dự đoán',
       guessLine: 'Đường cam: dự đoán của bạn', guessBad: 'Hãy nhập một số từ 0 đến 100.',
       guessCmp: function (g, a, p) { return 'Bạn đoán ' + g + ', thực nghiệm được ' + a + ', xác suất lí thuyết là ' + p + '.'; },
-      note: function (k, n) { return k + (n ? ' · đã thử ' + n + ' lần' : ''); }
+      noteL: function (k, n) { return k + (n ? ' · đã thử ' + n + ' lần' : ''); }
     } : {
       kinds: ['Toss a coin', 'Roll a die', 'Roll two dice', 'Draw a ball from a box', 'Spinner'],
       what: ['Toss a fair coin: heads (H) or tails (T)?', 'Roll a fair die and read the number on top.', 'Roll two fair dice and write down the total.', 'Take a ball from the box at random, note its colour, then put it back and shake.', 'Spin the arrow and see where it stops. Bigger sections are easier to land on.'],
@@ -111,7 +111,7 @@ function probUI(root, P) {
       guess: '🤔 Guess first', guessQ: function (o) { return 'After many trials, what percentage do you think the relative frequency of “' + o + '” will be close to?'; }, guessBtn: 'Keep my guess',
       guessLine: 'Orange line: your guess', guessBad: 'Enter a number from 0 to 100.',
       guessCmp: function (g, a, p) { return 'You guessed ' + g + ', the experiment gave ' + a + ', and the theoretical probability is ' + p + '.'; },
-      note: function (k, n) { return k + (n ? ' · ' + n + ' trials' : ''); }
+      noteL: function (k, n) { return k + (n ? ' · ' + n + ' trials' : ''); }
     };
     var Q = vi ? {
       coin: ['Tung 10 lần, có phải lúc nào cũng được đúng 5 lần ngửa không? Bấm nhiều lần "10 lần" rồi so sánh.', 'Sau 10 000 lần, tần số tương đối của mặt ngửa gần số nào? Vì sao?', 'Vừa ra 5 lần sấp liền nhau. Lần tiếp theo có dễ ra ngửa hơn không? Hãy thử và giải thích.'],
@@ -258,7 +258,7 @@ function probUI(root, P) {
       $('ps-bars').innerHTML = st.outs.length ? bars() : ''; $('ps-line').innerHTML = st.outs.length ? line() : '';
       $('ps-q').innerHTML = Q[kind].map(function (q) { return '<li>' + para(q) + '</li>'; }).join('');
       drawGuess();
-      L.note('probability-simulator', S.note(S.kinds[P.KINDS.indexOf(kind)], st.n ? num(st.n) : ''));
+      L.note('probability-simulator', S.noteL(S.kinds[P.KINDS.indexOf(kind)], st.n ? num(st.n) : ''));
     }
     function setKind(k) {
       kind = k; sel = k === 'coin' ? 1 : k === 'dice2' ? 5 : 0;
