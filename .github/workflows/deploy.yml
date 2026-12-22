@@ -73,7 +73,11 @@ jobs:
       - name: Save the live sitemap
         if: steps.cf.outputs.ok == 'true'
         continue-on-error: true
-        run: curl -sS -m 60 -o /tmp/sitemap-truoc.xml https://lemonmath.com/sitemap.xml || rm -f /tmp/sitemap-truoc.xml
+        run: |
+          curl -sS -m 60 -o /tmp/sitemap-truoc.xml https://lemonmath.com/sitemap.xml || rm -f /tmp/sitemap-truoc.xml
+          # the first deploy with the IndexNow key sends every page once
+          KEY=$(node -p "require('./data/curriculum.json').site.indexnow || ''")
+          if [ -n "$KEY" ] && ! curl -sf -m 30 -o /dev/null "https://lemonmath.com/$KEY.txt"; then rm -f /tmp/sitemap-truoc.xml; echo "Lần đầu có khoá IndexNow: gửi mọi trang."; fi
 
       - name: Deploy to Cloudflare Workers
         if: steps.cf.outputs.ok == 'true'

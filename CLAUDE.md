@@ -202,3 +202,11 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Hiện ở: hộp "Em sai vì đâu?" dưới câu sai (template #on-them, assets/site.js), dòng "Ôn thêm bài này" cuối bài, ô "Ôn thêm những bài còn sai" trong kết quả Luyện toán / Ôn trộn (tối đa 3 bài sai nhiều nhất, assets/tools/math-practice-bank.js), dưới từng bài trong Sổ lỗi sai (assets/mistakes.js, dữ liệu là phần tử thứ 5 của mỗi bài trong hanh-trinh/lessons.json).
 - Không thêm tệp: dữ liệu nằm trong practice/<lớp>.json (trường `o` của mỗi bài) và lessons.json của Hành trình. Dòng .on-them không vào tìm kiếm toàn văn (SEARCH_SKIP).
 - Bước sau có thể làm: gắn dạng toán ("Dạng N" trong cẩm nang) cho từng câu để dẫn tới đúng mục; khoảng một nửa câu lớp 6–12 khớp tự động theo tên kỹ năng.
+
+## GEO/AEO (22/12/2026, chủ dự án gửi "Kế hoạch triển khai GEO/AEO cho Lemonmath" và nhắn "Triển khai đi nha")
+- robots.txt (writeRobots trong tools/build.js): gọi tên từng bot tìm kiếm và AI (Googlebot, Google-Extended, Bingbot, OAI-SearchBot, GPTBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot…), đều Allow, thêm `User-agent: *`. Muốn chặn bot nào thì sửa mảng AI_BOTS.
+- llms.txt (writeLlms): tự sinh từ tiêu đề và mô tả các trang (PAGE_INFO ghi trong put()), song ngữ, không ghi số liệu cứng.
+- IndexNow: khoá ở site.indexnow (data/curriculum.json, công khai, build ghi dist/<khoá>.txt). deploy.yml lưu sitemap đang chạy trước khi đăng, đăng xong chạy `node tools/indexnow.js dist/sitemap.xml /tmp/sitemap-truoc.xml` gửi trang mới hoặc đổi lastmod (lần đầu có khoá thì gửi mọi trang); thêm bước thử mã trả lời cho user-agent của bot AI. Không bao giờ chặn đăng trang.
+- Dữ liệu LearningResource của bài học và cẩm nang có thêm publisher (@id #organization), isAccessibleForFree, license CC BY-NC (trừ đề thật type: paper), datePublished (ngày file vào kho, ADDED), teaches (:::goals), about (DefinedTerm từ :::terms, alternateName là từ ở ngôn ngữ kia), abstract (mục Tóm tắt / Summary). Tác giả luôn là Lemonmath (chủ dự án không muốn thông tin cá nhân, không có trang tác giả).
+- Công thức: KaTeX dựng sẵn (MathML có annotation TeX) cho 25 công thức đầu, phần sau là TeX gốc trong span.lm-m: bot không chạy JS vẫn đọc được. Không cần đổi.
+- Còn là việc của chủ dự án: Bing Webmaster Tools, kênh ngoài trang (X, YouTube, diễn đàn), chạy bộ câu hỏi thử mỗi tháng.
