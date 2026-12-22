@@ -131,6 +131,7 @@ with sync_playwright() as pw:
     check(any('lemonmath.com' in q for q in qr), f'phiếu Thư viện: in ra, trang cuối có QR {qr}')
     other_pages(pdf, '2-phieu-thu-vien', 'phiếu Thư viện')
     check(clickable(pdf), 'phiếu Thư viện: link ở trang cuối bấm được')
+    check('1/' in pymupdf.open(pdf)[0].get_text(clip=pymupdf.Rect(400, 800, 600, 842)), 'phiếu Thư viện: in ra có số trang')
 
     # 3. pages of their own
     for name, path in (('3-12-ky-nang-ngoai-tuyen', '/vi/12-ky-nang/offline/'),
@@ -166,6 +167,7 @@ with sync_playwright() as pw:
     qr, n = foot(pdf, '5-tao-de-pdf-chan-trang')
     check(any('lemonmath.com' in q for q in qr), f'tạo đề: PDF tải về, trang cuối có QR {qr}')   # one page per test code
     check(clickable(pdf), 'tạo đề: link trong PDF tải về bấm được')
+    check(page.locator('#tq-out .lp-page .lm-doc-footer-page', has_text='1/').count() >= 1, 'tạo đề: chân trang có số trang')
     page.locator('#tq-out [data-doc-footer]').uncheck()
     page.wait_for_function("!document.querySelector('#tq-out [data-lp]').disabled", timeout=90000)
     page.wait_for_timeout(500)

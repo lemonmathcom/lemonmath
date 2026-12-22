@@ -42,7 +42,7 @@ LIGHT = (0.47, 0.47, 0.47)
 # đề, tài liệu gốc trên kho (21/12/2026, chủ dự án: "nhẹ màu và đỡ thấy phiền nhất có thể"): paler text, link and QR code
 # 22/12/2026, chủ dự án chọn "đậm thêm một chút" để in máy kém vẫn đọc được (vẫn nhạt hơn chân trang trên trang)
 SOFT_TEXT, SOFT_LINK, SOFT_QR = (0.52, 0.52, 0.52), (0.31, 0.54, 0.41), '#6b6b6b'
-MARK = 'lemonmath.com chan-trang-qr 6'   # PDF producer of a stamped file (keywords: its link)
+MARK = 'lemonmath.com chan-trang-qr 9'   # PDF producer of a stamped file (keywords: its link)
 # 22/12/2026, chủ dự án: "tất cả các phiếu, chuyên đề, cẩm nang… tài liệu biên soạn bởi lemonmath đều có chân trang…",
 # "áp dụng tại mọi trang của tài liệu biên soạn bởi trang": own=True puts the invitation with the link, "Biên soạn bởi
 # Lemonmath", the page number and the QR code on every page. Never for a school's or another author's paper.
@@ -84,6 +84,13 @@ def credit_of(text):
     if len(left) <= 3 or left.endswith(':') or re.fullmatch(r'[\d\s/|·.-]+', left):
         return ''
     return left
+
+
+def tidy_credit(text):
+    """22/12/2026, chủ dự án: bỏ đoạn "không phải đề chính thức...", chỉ cần "Biên soạn bởi Lemonmath"."""
+    if re.search(r'Lemonmath biên soạn|không phải đề chính thức', text or '', re.I):
+        return 'Biên soạn bởi Lemonmath'
+    return text
 
 
 def better_credit(old, new):
@@ -263,18 +270,26 @@ def draw_own_footer(page, url, png, n, total, note, lang, fonts, code=''):
 def draw_footer(page, url, png, n, total, lang, source, fonts, full, soft=False):
     """Bản nhẹ (21/12/2026). full (the last page): a hairline, small grey text, the link and a QR code about 1 cm wide;
     (one short line, 21/12/2026: "đơn giản gọn nhẹ nhất có thể"); every other page: only the small yellow lemon logo in the corner (and, beside it in small grey, the source or the note
-    that stood on the old footer, such as a school's name or "Đề ôn tập do Lemonmath biên soạn, không phải đề chính thức")."""
+    that stood on the old footer, such as a school's name or "Biên soạn bởi Lemonmath")."""
     import pymupdf
     t = TEXT[lang]
     regular = fonts[0]
     w, h = page.rect.width, page.rect.height
     left, right = 28, w - 28
+    # 22/12/2026, chủ dự án: "cuối trang mỗi tài liệu xuất ra đều có đánh số trang cạnh mã QR, gọn nhẹ": the site's own
+    # files (not soft) get a small "Trang n/N" in the bottom right corner, beside the QR code on the last page
+    label = '' if soft or not total else f'{n}/{total}'   # 22/12/2026: no word "Trang" before the number
+    lw = regular.text_length(label, fontsize=6.5) if label else 0
     if not full:
+        if label:
+            tw = pymupdf.TextWriter(page.rect)
+            tw.append((right - lw, h - 4 - LOGO / 2 + 2.3), label, font=regular, fontsize=6.5)
+            tw.write_text(page, color=LIGHT)
         page.show_pdf_page(pymupdf.Rect(left, h - LOGO - 4, left + LOGO, h - 4), lemon_logo(), 0)
         page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, h - LOGO - 4, left + LOGO, h - 4), 'uri': url})
         if source:
             tw = pymupdf.TextWriter(page.rect)
-            tw.append((left + LOGO + 6, h - 4 - LOGO / 2 + 2.3), fit(regular, source, 6.5, right - left - LOGO - 6), font=regular, fontsize=6.5)
+            tw.append((left + LOGO + 6, h - 4 - LOGO / 2 + 2.3), fit(regular, source, 6.5, right - lw - 10 - left - LOGO - 6), font=regular, fontsize=6.5)
             tw.write_text(page, color=LIGHT)
         return
     top = h - BAND + 2
@@ -284,6 +299,9 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full, soft=False)
     page.insert_image(qr, stream=png)
     text_right = qr.x0 - 6
     tw = pymupdf.TextWriter(page.rect)
+    if label:
+        tw.append((text_right - lw, h - 3 - QR / 2 + 2.3), label, font=regular, fontsize=6.5)
+        text_right -= lw + 10
     prompt = t['prompt'] + ' '
     pw = regular.text_length(prompt, fontsize=6.5)
     tw.append((left, top + 11), fit(regular, prompt, 6.5, text_right - left), font=regular, fontsize=6.5)
@@ -344,7 +362,7 @@ def stamp_pdf(data, url, lang='vi', source='', logo=True, own=False):
                 if not file_link and OWN_LINK.fullmatch(lk['uri']):
                     file_link = lk['uri']                       # the old footer's link to this very file (lemonmath.com/d/…)
                 page.delete_link(lk)
-    source = source or getattr(src, '_lemon_credit', '')    # school or author named on the old footer line
+    source = tidy_credit(source or getattr(src, '_lemon_credit', ''))   # school or author named on the old footer line
     note = own_note(lang, source) if own else ''
     url = file_link or getattr(src, '_lemon_link', '') or url                                        # a link to the file itself beats a link to its page
     work = pymupdf.open(stream=src.tobytes(), filetype='pdf')
@@ -522,9 +540,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False, own=False):
     def full(hf, width, credit, body=False):
         """Every page: the invitation, the link and a QR code about 1 cm wide (bản nhẹ, 21/12/2026). body: once, after
         the last line of the document."""
-        credit = source or credit
-        if own:
-            credit = own_note(lang, credit)
+        credit = own_note(lang, source or credit) if own else tidy_credit(source or credit)
         table = d.add_table(rows=1, cols=3 if own else 2) if body else hf.add_table(rows=1, cols=3 if own else 2, width=width)
         table.alignment = WD_TABLE_ALIGNMENT.CENTER
         tbl_pr = table._tbl.tblPr
@@ -669,7 +685,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False, own=False):
                     credit = better_credit(credit, clean(hf))
         s = d.sections[-1]
         if end == 'float':
-            float_footer(s, source or credit)
+            float_footer(s, tidy_credit(source or credit))
             report['chân trang nhẹ ở lề dưới trang cuối, các trang khác để nguyên'] += 1
         else:
             gap = d.add_paragraph()

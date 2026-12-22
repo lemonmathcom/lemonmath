@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53489,
+  "questionCount": 53492,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64146,6 +64146,14 @@
     "fbf28c47e44af96c9bc86186": {"source":"[[LM0]]Rút gọn biểu thức [[LM1]] (với [[LM2]]) ta được[[LM3]]\n","en":"[[LM0]]Simplify [[LM1]] given that [[LM2]].[[LM3]]\n"},
     "ffa5e9b04bbe44abf94f5da0": {"source":"[[LM0]]Hệ phương trình [[LM1]] có nghiệm [[LM2]], khi đó [[LM3]] có giá trị bằng[[LM4]]\n","en":"[[LM0]]The system [[LM1]] has solution [[LM2]]. What is the value of [[LM3]]?[[LM4]]\n"},
     "8d48ccdc869015bd4b3cddef": {"source":"[[LM0]]Số nguyên [[LM1]] lớn nhất thỏa mãn [[LM2]] là[[LM3]]\n","en":"[[LM0]]What is the largest integer [[LM1]] satisfying [[LM2]]?[[LM3]]\n"},
-    "2f6598e7b63c8675d8720a26": {"source":"[[LM0]][[LM1]]. Số nguyên lớn nhất là [[LM2]].[[LM3]]\n","en":"[[LM0]][[LM1]]. The largest integer satisfying this inequality is [[LM2]].[[LM3]]\n"}
+    "2f6598e7b63c8675d8720a26": {"source":"[[LM0]][[LM1]]. Số nguyên lớn nhất là [[LM2]].[[LM3]]\n","en":"[[LM0]][[LM1]]. The largest integer satisfying this inequality is [[LM2]].[[LM3]]\n"},
+    "4d0d227fa65e5e2d1970286c": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Phòng GD&ĐT Núi Thành","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Núi Thành Division of Education and Training"},
+    "c3ea5b829ad87bed930d316d": {"source":"Đề A · Câu [[LM0]]","en":"Paper A · Question [[LM0]]"},
+    "7e3a3799c8a4722e585956b8": {"source":"[[LM0]]Trong các phép chia sau, phép chia nào có dư?[[LM1]]\n","en":"[[LM0]]Which of the following divisions leaves a nonzero remainder?[[LM1]]\n"},
+    "6ea3435116df3d9073bd859a": {"source":"[[LM0]]Vì [[LM1]] nên phép chia này có dư [[LM2]]. Các phép chia còn lại đều chia hết.[[LM3]]\n","en":"[[LM0]]Since [[LM1]], the remainder is [[LM2]]. All the other divisions are exact.[[LM3]]\n"},
+    "1648b57f9849267a7112e582": {"source":"Đề B · Câu [[LM0]]","en":"Paper B · Question [[LM0]]"},
+    "7d21d72c1c2ccac5ad7d8dfc": {"source":"[[LM0]]Trong các phép chia sau, phép chia nào là phép chia hết?[[LM1]]\n","en":"[[LM0]]Which of the following divisions is exact?[[LM1]]\n"},
+    "b9a011a09bb69e10937ebf61": {"source":"[[LM0]]Vì [[LM1]] nên [[LM2]] chia hết cho [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]], the number [[LM2]] is divisible by [[LM3]].[[LM4]]\n"},
+    "9014d630b9c2ce228dd30edd": {"source":"[[LM0]]Số nào sau đây là bội của [[LM1]] trong tập số nguyên?[[LM2]]\n","en":"[[LM0]]Which of the following integers is a multiple of [[LM1]]?[[LM2]]\n"}
   }
 }

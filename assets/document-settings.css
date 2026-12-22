@@ -61,7 +61,7 @@ html:not(.js) .lm-doc-footer-toggle { display: none; }   /* the build draws it; 
   @top-right { content: ""; }
   @bottom-left { content: ""; }
   @bottom-center { content: ""; }
-  @bottom-right { content: ""; box-sizing: border-box; height: 10mm; margin-top: -10mm; width: 43mm; padding-right: 11mm; text-align: right; vertical-align: middle; font: 6.5pt Arial, sans-serif; color: #777; print-color-adjust: exact; }
+  @bottom-right { content: ""; box-sizing: border-box; width: 43mm; padding-right: 17mm; text-align: right; vertical-align: middle; font: 8pt Arial, sans-serif; color: #555; }
 }
 .lm-doc-part.lm-doc-part {
   margin: 2.2mm 0 1.2mm;

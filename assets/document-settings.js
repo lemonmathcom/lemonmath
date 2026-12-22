@@ -359,10 +359,11 @@
     foot.innerHTML = mini ? '<img class="lm-doc-footer-logo" alt=""><div class="lm-doc-footer-copy"></div><div class="lm-doc-footer-page"></div>' :
       '<div class="lm-doc-footer-copy"><div class="lm-doc-footer-main"><span></span><a></a></div><div class="lm-doc-footer-note"></div></div><div class="lm-doc-footer-page"></div><a class="lm-doc-footer-qr"><img alt="QR Lemonmath"></a>';
     if (width < 150) foot.classList.add('lm-doc-footer-narrow');
-    if (info.own && index) {
-      const number = document.createElement('div');
-      number.textContent = `${index}/${count}`;
-      foot.querySelector('.lm-doc-footer-page').append(number);
+    if (index && count) {
+      // 22/12/2026, chủ dự án: "cuối trang mỗi tài liệu xuất ra đều có đánh số trang cạnh mã QR, gọn nhẹ"
+      const line = document.createElement('div');
+      line.textContent = `${index}/${count}`;   // 22/12/2026: "bỏ cả chữ Trang trước số thứ tự trang"
+      foot.querySelector('.lm-doc-footer-page').append(line);
     }
     if (code) {
       const line = document.createElement('div');
@@ -399,6 +400,7 @@
     const style = document.createElement('style');
     style.textContent = `@page lm-document {
       @bottom-left { content: ${asset}; width: 145mm; overflow: visible; text-align: left; vertical-align: middle; }
+      @bottom-right { content: counter(page) "/" counter(pages); width: 40mm; padding: 0; text-align: right; vertical-align: middle; font: 6.5pt Arial, sans-serif; color: #888; }
     }`;
     foot.append(style);
   }
@@ -415,7 +417,9 @@
     document.body.classList.toggle('lm-doc-every-page', Boolean(fixed));
     if (fixed) {
       const style = document.createElement('style');
-      style.textContent = '@page lm-document { margin-top: 5mm; margin-bottom: 3mm; @bottom-right { content: counter(page) "/" counter(pages); } }';
+      style.textContent = '@page lm-document { margin-top: 5mm; margin-bottom: 3mm; @bottom-right { content: counter(page) "/" counter(pages); ' +
+        'height: 10mm; margin-top: -10mm; width: 43mm; padding-right: 11mm; text-align: right; vertical-align: middle; ' +
+        'font: 6.5pt Arial, sans-serif; color: #777; print-color-adjust: exact; } }';
       foot.append(style);
       return ready;
     }
@@ -459,10 +463,10 @@
       pdf.setPage(index);
       const width = pdf.internal.pageSize.getWidth() - 22;
       const top = pdf.internal.pageSize.getHeight() - 13;   // a 10 mm footer, 3 mm above the edge (21/12/2026)
-      const mini = index !== count;   // the link and the QR code on the last page, the lemon logo on the others
-      const key = width + (mini ? '-mini' : '');
+      const mini = !info.own && index !== count;   // the link and the QR code on the last page, the lemon logo on the others
+      const key = width + '-' + index;  // each page carries its own page number (22/12/2026)
       if (!pictures.has(key)) {
-        const canvas = await footerPicture(info, width, undefined, undefined, typography, mini);
+        const canvas = await footerPicture(info, width, index, count, typography, mini);
         pictures.set(key, canvas.toDataURL('image/png'));
         canvas.width = canvas.height = 0;
       }
