@@ -80,10 +80,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
           cp data/kho-chan-trang-qr.json "$RUNNER_TEMP/kq.json"
+          # new versions of Lemonmath's own PDFs (22/12/2026): only the entries this run changed
+          python3 - "$RUNNER_TEMP/phien-ban.json" <<'PY'
+          import json, subprocess, sys
+          path = 'data/library-footer-versions.json'
+          old = json.loads(subprocess.check_output(['git', 'show', 'HEAD:' + path]))
+          new = json.load(open(path))
+          json.dump({k: v for k, v in new.items() if old.get(k) != v}, open(sys.argv[1], 'w'))
+          PY
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             # merge with what main has (another run may have recorded files meanwhile)
-            python3 - "$RUNNER_TEMP/kq.json" <<'PY'
+            python3 - "$RUNNER_TEMP/kq.json" "$RUNNER_TEMP/phien-ban.json" <<'PY'
           import json, sys
           path = 'data/kho-chan-trang-qr.json'
           try: base = json.load(open(path))
@@ -94,8 +102,14 @@ jobs:
           base['loi'] = {u: v for u, v in base['loi'].items() if u not in base['xong']}
           base['xong'] = dict(sorted(base['xong'].items())); base['loi'] = dict(sorted(base['loi'].items()))
           open(path, 'w').write(json.dumps(base, ensure_ascii=False, indent=0) + '\n')
+          changed = json.load(open(sys.argv[2]))
+          if changed:
+              path = 'data/library-footer-versions.json'
+              versions = json.load(open(path))
+              versions.update(changed)
+              open(path, 'w').write(json.dumps(versions, ensure_ascii=False, indent=2) + '\n')
           PY
-            git add data/kho-chan-trang-qr.json
+            git add data/kho-chan-trang-qr.json data/library-footer-versions.json
             n=$(python3 -c "import json;print(len(json.load(open('data/kho-chan-trang-qr.json'))['xong']))")
             git diff --cached --quiet && break
             git commit -q -m "Kho tài liệu: chân trang mã QR đã có ở $n tệp"
