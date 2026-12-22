@@ -592,3 +592,18 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .gc-keep .tl-saved { margin: 0; }
 .gc-share, .ws-saved { margin: 6px 0 0; }
 .ws-saved .tl-saved { margin: 0 0 10px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+/* ---------- Dẫn link và nhúng (21/12/2026) ---------- */
+.tl-share { margin-top: 1.6em; padding: 10px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.tl-share > summary { cursor: pointer; font: 800 1.05rem var(--head); }
+.tl-share-l { display: block; margin: .8em 0 .3em; font-weight: 700; }
+.tl-share-row { display: flex; gap: 8px; align-items: flex-start; }
+.tl-page textarea.tl-share-code { flex: 1; min-width: 0; font: 500 .85rem/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+/* Embed mode: the page opened inside another site's frame with "?embed=1" (build.js, TOOL_EMBED_SWITCH) */
+html.tl-embed body { padding: 0 !important; }
+html.tl-embed .skip, html.tl-embed .topbar, html.tl-embed .sidebar, html.tl-embed .scrim, html.tl-embed .footer, html.tl-embed .tabbar,
+html.tl-embed .spread, html.tl-embed .crumbs, html.tl-embed .tl-guide, html.tl-embed .tl-related, html.tl-embed .tl-share,
+html.tl-embed .tl-privacy, html.tl-embed .tl-favbtn, html.tl-embed .tl-head .lead, html.tl-embed .to-top, html.tl-embed .install-bar,
+html.tl-embed .off-chip { display: none !important; }
+html.tl-embed .main, html.tl-embed .page { margin: 0 !important; padding: 8px 10px !important; max-width: none !important; }
+html.tl-embed .tl-head h1 { font-size: 1.25rem; margin: 0; }
+html.tl-embed .tl-embed-credit { display: block !important; margin: 0 0 6px; text-align: right; font-size: .9rem; font-weight: 700; }

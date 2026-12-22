@@ -1,0 +1,29 @@
+/* Find your level, topic index, maths glossary (tools/world.js, 21/12/2026) */
+.world-page .table-wrap { overflow-x: auto; margin: 1rem 0; }
+.world-table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.world-table th, .world-table td { border: 1px solid var(--line); padding: 6px 10px; text-align: left; vertical-align: top; }
+.world-table thead th { background: var(--surface); }
+.world-table tbody tr:nth-child(odd) { background: color-mix(in srgb, var(--surface) 55%, transparent); }
+.world-note { font-size: .9rem; color: var(--muted); }
+.world-paths { list-style: none; padding: 0; display: grid; gap: 10px; }
+.world-paths li { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; display: grid; gap: 2px; }
+.world-paths span { color: var(--muted); }
+.world-filter input { width: 100%; max-width: 420px; padding: 10px 14px; font: inherit; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: inherit; }
+.world-az { display: flex; flex-wrap: wrap; gap: 6px; margin: .5rem 0 1rem; }
+.world-az a { min-width: 2em; text-align: center; padding: 4px 8px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
+.world-letter { margin-top: 1.5rem; }
+.world-topic { border-top: 1px solid var(--line); padding: .5rem 0; }
+.world-topic h3 { margin: .25rem 0; }
+.world-topic h3 small, .world-also { color: var(--muted); font-weight: normal; font-size: .9rem; margin: 0; }
+.world-topic ul { margin: .25rem 0; padding-left: 1.1rem; }
+.world-topic li { margin: .2rem 0; }
+.world-count { color: var(--muted); }
+.world-gloss { margin: 1rem 0; }
+.world-term { display: grid; grid-template-columns: minmax(10rem, 1fr) 2fr; gap: 4px 16px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.world-term dt { font-weight: 600; }
+.world-term dd { margin: 0; }
+.world-term small { display: block; color: var(--muted); }
+.world-src { font-size: .85rem; margin-left: .4rem; white-space: nowrap; }
+.world-hide { display: none !important; }
+@media (max-width: 560px) { .world-term { grid-template-columns: 1fr; } }
+@media print { .world-filter, .world-az { display: none; } }

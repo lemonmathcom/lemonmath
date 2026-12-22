@@ -656,6 +656,16 @@
       });
     });
     start();
+    // Dẫn link và nhúng (21/12/2026): the copy buttons under each tool (build.js, toolShare)
+    $$('.tl-share-copy').forEach(function (b) {
+      var label = b.textContent;
+      b.addEventListener('click', function () {
+        var box = d.getElementById(b.getAttribute('data-for'));
+        if (!box) return;
+        api.copyText(box.value).then(function () { b.textContent = C.copied; }, function () { box.select(); b.textContent = C.copyFail; });
+        setTimeout(function () { b.textContent = label; }, 2500);
+      });
+    });
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', wire); else wire();
   return api;

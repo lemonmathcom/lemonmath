@@ -167,7 +167,7 @@ B. $16$
 C. $\log_2 45$
 D. $8$
 ::key A
-$\log_2\dfrac{48}{3}=\log_2 16=4$. Option A is the argument, not the logarithm.
+$\log_2\dfrac{48}{3}=\log_2 16=4$. Option B is the argument, not the logarithm.
 
 ::mc NB
 What is the solution of $3^{2x}=81$?
@@ -248,7 +248,7 @@ B. $\dfrac{7}{25}$
 C. $-\dfrac{24}{25}$
 D. $-\dfrac65$
 ::key C
-$\sin2\theta=2\sin\theta\cos\theta=2\cdot\dfrac35\cdot\left(-\dfrac45\right)=-\dfrac{24}{25}$. Option C is $\cos2\theta$.
+$\sin2\theta=2\sin\theta\cos\theta=2\cdot\dfrac35\cdot\left(-\dfrac45\right)=-\dfrac{24}{25}$. Option B is $\cos2\theta$.
 
 ::mc NB
 What is the value of $\arctan(-1)$?
@@ -360,7 +360,7 @@ B. $5.100$
 C. $4.913$
 D. $0.483$
 ::key A
-$x=3^{1.7}\approx6.473$. Option A multiplies instead of raising to a power.
+$x=3^{1.7}\approx6.473$. Option B multiplies instead of raising to a power.
 
 ::mc VD
 On a semi-log plot (base $10$), data lie on a line with slope $0.12$. By what factor does $y$ change when $x$ increases by $1$?
@@ -405,7 +405,7 @@ B. $-1.500$
 C. $1.432$
 D. $-0.716$
 ::key A
-$r(0)=5$ and $r\left(\dfrac\pi3\right)=3.5$, so $\dfrac{3.5-5}{\pi/3}\approx-1.432$. Option A forgets to divide by $\dfrac\pi3$.
+$r(0)=5$ and $r\left(\dfrac\pi3\right)=3.5$, so $\dfrac{3.5-5}{\pi/3}\approx-1.432$. Option B forgets to divide by $\dfrac\pi3$.
 :::
 
 ## Section II: free response
