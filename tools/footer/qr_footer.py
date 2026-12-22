@@ -42,7 +42,7 @@ LIGHT = (0.47, 0.47, 0.47)
 # đề, tài liệu gốc trên kho (21/12/2026, chủ dự án: "nhẹ màu và đỡ thấy phiền nhất có thể"): paler text, link and QR code
 # 22/12/2026, chủ dự án chọn "đậm thêm một chút" để in máy kém vẫn đọc được (vẫn nhạt hơn chân trang trên trang)
 SOFT_TEXT, SOFT_LINK, SOFT_QR = (0.52, 0.52, 0.52), (0.31, 0.54, 0.41), '#6b6b6b'
-MARK = 'lemonmath.com chan-trang-qr 6'   # PDF producer of a stamped file (keywords: its link)
+MARK = 'lemonmath.com chan-trang-qr 7'   # PDF producer of a stamped file (keywords: its link)
 
 
 def first_font(paths):
@@ -180,12 +180,20 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full, soft=False)
     regular = fonts[0]
     w, h = page.rect.width, page.rect.height
     left, right = 28, w - 28
+    # 22/12/2026, chủ dự án: "cuối trang mỗi tài liệu xuất ra đều có đánh số trang cạnh mã QR, gọn nhẹ": the site's own
+    # files (not soft) get a small "Trang n/N" in the bottom right corner, beside the QR code on the last page
+    label = '' if soft or not total else f'{t["page"]} {n}/{total}'
+    lw = regular.text_length(label, fontsize=6.5) if label else 0
     if not full:
+        if label:
+            tw = pymupdf.TextWriter(page.rect)
+            tw.append((right - lw, h - 4 - LOGO / 2 + 2.3), label, font=regular, fontsize=6.5)
+            tw.write_text(page, color=LIGHT)
         page.show_pdf_page(pymupdf.Rect(left, h - LOGO - 4, left + LOGO, h - 4), lemon_logo(), 0)
         page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, h - LOGO - 4, left + LOGO, h - 4), 'uri': url})
         if source:
             tw = pymupdf.TextWriter(page.rect)
-            tw.append((left + LOGO + 6, h - 4 - LOGO / 2 + 2.3), fit(regular, source, 6.5, right - left - LOGO - 6), font=regular, fontsize=6.5)
+            tw.append((left + LOGO + 6, h - 4 - LOGO / 2 + 2.3), fit(regular, source, 6.5, right - lw - 10 - left - LOGO - 6), font=regular, fontsize=6.5)
             tw.write_text(page, color=LIGHT)
         return
     top = h - BAND + 2
@@ -195,6 +203,9 @@ def draw_footer(page, url, png, n, total, lang, source, fonts, full, soft=False)
     page.insert_image(qr, stream=png)
     text_right = qr.x0 - 6
     tw = pymupdf.TextWriter(page.rect)
+    if label:
+        tw.append((text_right - lw, h - 3 - QR / 2 + 2.3), label, font=regular, fontsize=6.5)
+        text_right -= lw + 10
     prompt = t['prompt'] + ' '
     pw = regular.text_length(prompt, fontsize=6.5)
     tw.append((left, top + 11), fit(regular, prompt, 6.5, text_right - left), font=regular, fontsize=6.5)

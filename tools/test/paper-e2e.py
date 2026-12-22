@@ -98,6 +98,7 @@ def builder(br, lang):
     feet = page.locator('#tq-out .lp-page:not([data-key]) .lm-doc-footer-page > div').all_text_contents()
     v = {'vi': 'Mã đề thi', 'en': 'Test code'}[lang]
     check(len(codes) == len(set(codes)) == 2 and all(re.fullmatch(r'(?=.*[A-Z])(?=.*[0-9])[A-Z0-9]{4}', c) for c in codes), 'builder: two distinct four-character codes containing letters and digits')
+    feet = [f for f in feet if not re.fullmatch(r'(Trang|Page) \d+/\d+', f)]   # the page number sits in the same cell (22/12/2026)
     check({f.rsplit(' ', 1)[-1] for f in feet} == set(codes), 'builder: each test page footer has a generated code')
     key_label = {'vi': 'Đáp án mã đề', 'en': 'Answers, version'}[lang]
     key_headings = page.locator('#tq-out .lp-page[data-key] h3.tq-part').all_text_contents()
