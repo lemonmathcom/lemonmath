@@ -102,10 +102,10 @@ function make(ctx) {
     ITEMS[lang].forEach((it) => itemPage(lang, it));
   }
 
-  /* one link in the end-of-lesson row of the lesson a discovery extends */
+  /* one short link in the end-of-lesson row of the lesson a discovery extends (the row does not wrap on phones, so no title in the label) */
   function lessonLink(lang, d, lessonId) {
     return ITEMS[lang].filter((it) => it.lesson && it.lesson.id === lessonId).map((it) =>
-      ' <a class="jr-link" href="' + relDir(d, itemDir(lang, it)) + '">🔭 ' + esc(TEXT[lang].lessonLink + ': ' + it.meta.title) + '</a>').join('');
+      ' <a class="jr-link" href="' + relDir(d, itemDir(lang, it)) + '" title="' + esc(it.meta.title) + '">🔭 ' + esc(TEXT[lang].lessonLink) + '</a>').join('');
   }
   const footLink = (lang) => (ITEMS[lang].length ? [hubDir(lang), TEXT[lang].nav] : null);
 
