@@ -13,7 +13,7 @@ minutes: 35
 
 One winter morning the weather forecast says: "The temperature on the mountain top is minus $2.4$ degrees Celsius." On a thermometer, the reading is below $0$, somewhere between $-2$ and $-3$. A student swims $50$ m in $34.75$ seconds, and next time in $33.9$ seconds. How many seconds faster was the second swim?
 
-You met decimals in primary school, but then they were all positive. Now that we have negative integers and negative fractions, decimals also get the "other half" of the number line. The good news is that every sign rule you have just learnt for integers still works exactly as before.
+You met decimals in primary school. Now look to the left of zero on the number line. Like integers and fractions, decimals can be negative. When you calculate with them, the sign rules you learnt for integers still apply.
 
 ## Negative decimals
 
@@ -30,7 +30,7 @@ To change a decimal into a fraction, go the other way and simplify: $-0.125=\dfr
 
 ## Comparing two decimals
 
-On a horizontal number line, the number further to the left is smaller. The picture below places a few decimals on the number line.
+Read the numbers on the line below from left to right. The number further to the left is smaller. Does that still hold when both numbers are negative?
 
 :::graph Some decimals on the number line
 alt: A number line from -1.5 to 1 with the points -1.25, -1, -0.8, 0, 0.5 in order from left to right
@@ -57,7 +57,7 @@ For example, $3.25<3.4$ (because in the tenths place $2<4$), so $-3.25>-3.4$. On
 
 ## Adding, subtracting, multiplying and dividing decimals
 
-You already know from primary school how to set out the working for the number parts. The only new thing is the **sign**, and the sign follows exactly the rules for integers:
+You already know how to set out calculations with decimals. Now pay attention to the **sign** of the result. The same rules you used for integers apply here.
 
 - **Adding two numbers with the same sign**: add the number parts and keep the common sign. **Adding two numbers with different signs**: take the larger number part minus the smaller, and use the sign of the number with the larger number part.
 - **Subtracting** means adding the opposite: $a-b=a+(-b)$.
@@ -91,7 +91,7 @@ We have $-0.125=\dfrac{-125}{1000}$. Since HCF$(125, 1000)=125$, we get $\dfrac{
 So a) $-0.37$; b) $2.05=\dfrac{41}{20}$ and $-0.125=\dfrac{-1}{8}$.
 :::
 
-Next, comparing and ordering, with both negative and positive numbers.
+Before you put the numbers in order, picture where the negative and positive numbers lie on the number line.
 
 :::example Comparing and ordering
 a) Compare $-3.25$ and $-3.4$.
@@ -137,7 +137,7 @@ $$(-4.6)-(-1.35)=(-4.6)+1.35=-(4.6-1.35)=-3.25.$$
 So the results are $-4.25$; $-2.55$; $-3.25$.
 :::
 
-Multiplying and dividing need just one extra step: decide the sign first.
+When multiplying or dividing decimals, decide on the sign of the result before you work out its size.
 
 :::example Multiplying and dividing decimals
 Calculate:
@@ -162,7 +162,7 @@ $$0.45\cdot(-20)=-9.$$
 So the results are $-1$; $30$; $-9$.
 :::
 
-The properties help us avoid long multiplications.
+Can you pair up any of the factors to make the multiplication easier to do in your head?
 
 :::example Calculating in a sensible order
 Calculate:
@@ -182,7 +182,7 @@ $$(-3.7)\cdot2.6+(-3.7)\cdot7.4=(-3.7)\cdot(2.6+7.4)=(-3.7)\cdot10=-37.$$
 So a) $-7.3$; b) $-37$.
 :::
 
-Finally, back to the temperature on the mountain.
+Let’s return to the mountain in the weather forecast. How did the temperature change during the day?
 
 :::example Temperature through a day
 At $6$ a.m. the temperature on the mountain top is $-2.4^\circ\text{C}$. By midday it has risen by $6.5^\circ\text{C}$. By the evening it has fallen by $3.8^\circ\text{C}$ from the midday temperature. Find the temperature on the mountain top in the evening.
@@ -237,7 +237,7 @@ The swimmer from the opening was $34.75-33.9=0.85$ seconds faster. As for $-2.4^
 
 ## Practice
 
-**A question to start with.** What does the first denominator tell you about the decimal places?
+**A question to start with.** Count the zeros in the first denominator. What does that tell you about where to put the decimal point?
 
 :::exercise
 Write these numbers as decimals: $\dfrac{-7}{10}$; $\dfrac{13}{100}$; $\dfrac{-2021}{1000}$; $\dfrac{3}{4}$.

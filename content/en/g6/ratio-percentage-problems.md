@@ -13,7 +13,7 @@ minutes: 30
 
 Two shops near Lan's house both have a sale. The first shop's sign says: "Jacket $240$ thousand dong, $25\%$ off". The second shop's sign says: "Jacket $280$ thousand dong, $60$ thousand dong off".
 
-Lan works it out in her head: $25\%$ off $240$ thousand is also $60$ thousand off. So are the two shops giving the same discount? In money, yes. But if you ask "which shop is more **generous** compared with its original price", the answer is different. To compare like that, we need ratios and percentages.
+Lan works out that $25\%$ of $240$ thousand dong is $60$ thousand dong. So are the discounts the same? In cash terms, yes. But which shop is more **generous** when you compare each discount with the original price of that jacket? Ratios and percentages can help you decide.
 
 ## The ratio of two numbers
 
@@ -64,7 +64,7 @@ where $a$ is the distance on the map and $b$ is the matching real distance, **in
 
 ## Examples
 
-We start with ratios, remembering to use the same unit.
+Before you write the ratio, look at the units. What do you need to convert so that both quantities are in the same unit?
 
 :::example Finding a ratio
 Find the ratio of:
@@ -84,7 +84,7 @@ $$40:20=2.$$
 So a) $4$; b) $2$.
 :::
 
-Next, percentages.
+Now try expressing a ratio as a percentage.
 
 :::example Finding a percentage
 Work out:
@@ -106,7 +106,7 @@ So a) $37.5\%$; b) $400\%$.
 **Remark.** A percentage can be more than $100\%$, when the first number is larger than the second.
 :::
 
-The first problem: we know the whole and want a part.
+In the first problem, you know the whole. Which part of it do you need to find?
 
 :::example Finding a percentage of an amount
 Work out:
@@ -126,7 +126,7 @@ $$2.5\cdot\dfrac{40}{100}=2.5\cdot0.4=1\ (\text{kg}).$$
 So a) $36$; b) $1$ kg.
 :::
 
-The second problem: we know a part and want the whole.
+Now work backwards. You know the value of a part and need to find the whole.
 
 :::example Finding the whole from a percentage of it
 In a survey, $14$ students chose swimming, which is $35\%$ of the students asked. How many students were asked?
@@ -141,7 +141,7 @@ Check: $40\cdot\dfrac{35}{100}=14$, which is correct.
 So $40$ students were asked.
 :::
 
-Finally, we answer Lan's question.
+Think back to the two sale signs. For each shop, which price should you divide the saving by?
 
 :::example Which shop is more generous?
 The first shop sells a jacket for $240$ thousand dong with $25\%$ off. The second shop sells a jacket for $280$ thousand dong with $60$ thousand dong off.
@@ -206,11 +206,11 @@ So a) each shop takes off $60$ thousand dong, and the first shop's jacket is che
 - If $m\%$ of a number is $a$, the number is $a:\dfrac{m}{100}$ (whole unknown: divide).
 - Map scale $T=\dfrac{a}{b}$, where $a$ is the distance on the map and $b$ the real distance, in the same unit.
 
-The two sale signs from the opening take off the same amount of money, but one takes off $25\%$ and the other only about $21.4\%$. Percentages give us a common yardstick for comparing things of different sizes. Next time you go shopping, try working out which sign is really the better deal. If you need to revise the two basic problems, see [Two problems about fractions](lesson:two-fraction-problems).
+Both shops take the same amount of money off the price. As a share of the original price, though, one discount is $25\%$ and the other is only about $21.4\%$. Percentages let you compare discounts even when the starting prices differ. Next time you see a sale sign, try working out the percentage discount yourself. For a refresher, see [Two problems about fractions](lesson:two-fraction-problems).
 
 ## Practice
 
-**A question to start with.** Which common unit could you use for the two lengths?
+**A question to start with.** Are both lengths in the same unit? If you need to convert them, which unit would you choose?
 
 :::exercise
 Find the ratio of:

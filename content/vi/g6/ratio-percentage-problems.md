@@ -13,7 +13,7 @@ minutes: 30
 
 Hai cửa hàng gần nhà bạn Lan cùng khuyến mãi. Cửa hàng thứ nhất treo biển: "Áo khoác giá $240$ nghìn đồng, giảm $25\%$". Cửa hàng thứ hai treo biển: "Áo khoác giá $280$ nghìn đồng, giảm ngay $60$ nghìn đồng".
 
-Lan tính nhẩm: giảm $25\%$ của $240$ nghìn cũng là giảm $60$ nghìn. Vậy hai cửa hàng giảm như nhau? Về số tiền thì đúng là như nhau. Nhưng nếu hỏi "cửa hàng nào giảm **mạnh tay** hơn so với giá gốc" thì câu trả lời lại khác. Muốn so sánh như vậy, ta cần đến tỉ số và tỉ số phần trăm.
+Lan nhẩm ngay ra $25\%$ của $240$ nghìn đồng cũng là $60$ nghìn đồng. Vậy hai cửa hàng giảm giá như nhau ư? Nếu chỉ nhìn vào số tiền được giảm thì đúng là như vậy. Nhưng so với giá gốc của từng chiếc áo, cửa hàng nào giảm **mạnh tay** hơn? Bạn thử dùng tỉ số và tỉ số phần trăm để trả lời nhé.
 
 ## Tỉ số của hai số
 
@@ -64,7 +64,7 @@ trong đó $a$ là khoảng cách trên bản đồ, $b$ là khoảng cách th�
 
 ## Ví dụ
 
-Ta bắt đầu với tỉ số, nhớ đổi về cùng đơn vị.
+Trước khi lập tỉ số, bạn hãy nhìn đơn vị của hai đại lượng. Bạn cần đổi đơn vị nào để có thể so sánh chúng?
 
 :::example Tìm tỉ số
 Tìm tỉ số của:
@@ -84,7 +84,7 @@ $$40:20=2.$$
 Vậy a) $4$; b) $2$.
 :::
 
-Tiếp theo là tỉ số phần trăm.
+Bây giờ, bạn thử viết tỉ số dưới dạng phần trăm.
 
 :::example Tìm tỉ số phần trăm
 Tìm tỉ số phần trăm của:
@@ -106,7 +106,7 @@ Vậy a) $37{,}5\%$; b) $400\%$.
 **Nhận xét.** Tỉ số phần trăm có thể lớn hơn $100\%$, khi số thứ nhất lớn hơn số thứ hai.
 :::
 
-Bài toán thứ nhất: biết cái toàn bộ, tìm một phần.
+Ở bài toán thứ nhất, bạn đã biết toàn bộ. Bạn cần tìm phần nào của toàn bộ đó?
 
 :::example Tìm giá trị phần trăm của một số
 Tính:
@@ -126,7 +126,7 @@ $$2{,}5\cdot\dfrac{40}{100}=2{,}5\cdot0{,}4=1\ (\text{kg}).$$
 Vậy a) $36$; b) $1$ kg.
 :::
 
-Bài toán thứ hai: biết một phần, tìm cái toàn bộ.
+Thử đi theo chiều ngược lại nhé. Lần này, bạn đã biết giá trị của một phần và cần tìm toàn bộ.
 
 :::example Tìm một số khi biết giá trị phần trăm của nó
 Trong một cuộc khảo sát, có $14$ học sinh chọn môn bơi, chiếm $35\%$ số học sinh được hỏi. Hỏi có bao nhiêu học sinh được hỏi?
@@ -141,7 +141,7 @@ Thử lại: $40\cdot\dfrac{35}{100}=14$, đúng.
 Vậy có $40$ học sinh được hỏi.
 :::
 
-Cuối cùng, ta trả lời câu hỏi của bạn Lan.
+Quay lại hai tấm biển khuyến mãi, bạn sẽ lấy số tiền được giảm ở mỗi cửa hàng chia cho giá nào?
 
 :::example Cửa hàng nào giảm mạnh tay hơn?
 Cửa hàng thứ nhất bán áo khoác giá $240$ nghìn đồng, giảm $25\%$. Cửa hàng thứ hai bán áo khoác giá $280$ nghìn đồng, giảm $60$ nghìn đồng.
@@ -206,11 +206,11 @@ Vậy a) mỗi cửa hàng giảm $60$ nghìn đồng, áo ở cửa hàng thứ
 - Nếu $m\%$ của một số bằng $a$ thì số đó là $a:\dfrac{m}{100}$ (chưa biết toàn bộ: chia).
 - Tỉ lệ bản đồ $T=\dfrac{a}{b}$, với $a$ là khoảng cách trên bản đồ, $b$ là khoảng cách thực tế, cùng đơn vị.
 
-Hai tấm biển khuyến mãi ở đầu bài giảm cùng một khoản tiền, nhưng một bên giảm $25\%$, một bên chỉ khoảng $21{,}4\%$. Tỉ số phần trăm cho ta một thước đo chung để so sánh những thứ có quy mô khác nhau. Lần tới đi mua sắm, bạn hãy thử tự tính xem tấm biển nào thật sự "hời". Nếu cần ôn lại hai bài toán gốc, bạn xem bài [Hai bài toán về phân số](lesson:two-fraction-problems).
+Hai cửa hàng cùng giảm một khoản tiền. So với giá gốc của từng chiếc áo, một cửa hàng giảm $25\%$, còn cửa hàng kia chỉ giảm khoảng $21{,}4\%$. Khi giá gốc khác nhau, bạn có thể dùng tỉ số phần trăm để so sánh mức giảm. Lần tới thấy biển khuyến mãi, bạn thử nhẩm xem mỗi cửa hàng giảm bao nhiêu phần trăm nhé. Bạn có thể ôn lại [Hai bài toán về phân số](lesson:two-fraction-problems).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bạn cần đổi hai độ dài về cùng đơn vị nào?
+**Gợi ý cho bài đầu.** Hai độ dài đã cùng đơn vị chưa? Nếu cần đổi, bạn sẽ chọn đơn vị nào?
 
 :::exercise
 Tìm tỉ số của:

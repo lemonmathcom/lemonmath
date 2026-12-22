@@ -13,7 +13,7 @@ minutes: 25
 
 Mẹ bạn Minh đi siêu thị với $200$ nghìn đồng trong ví. Mẹ chọn $3$ ki-lô-gam gạo giá $18\,900$ đồng một ki-lô-gam, $2$ hộp sữa giá $31\,500$ đồng một hộp và $1$ chai dầu ăn giá $48\,200$ đồng. Trước khi ra quầy thanh toán, mẹ nhẩm vài giây rồi gật đầu: "Đủ tiền."
 
-Mẹ không đặt tính cột dọc cũng không bấm máy tính, mà chỉ làm tròn các con số cho dễ nhẩm rồi cộng lại. Đó chính là **ước lượng**, một kỹ năng người lớn dùng hàng ngày khi đi chợ, xem hóa đơn hoặc ước tính thời gian đi đường. Bài này dạy bạn làm tròn đúng quy tắc và sử dụng chúng một cách thông minh.
+Làm sao mẹ bạn Minh biết mình đủ tiền khi chưa tính chính xác tổng số tiền phải trả? Mẹ làm tròn từng giá tiền rồi cộng nhẩm. Đó là cách **ước lượng**. Bạn thử nghĩ xem nên làm tròn lên hay xuống để chắc chắn số tiền trong ví đủ trả cho cả giỏ hàng.
 
 ## Làm tròn số
 
@@ -31,7 +31,7 @@ point: (2700, 0) "2700" below
 open: (2685, 0) "2685" above
 :::
 
-Việc nhìn trục số mỗi lần thì chậm. May mắn là chỉ cần nhìn **một chữ số** là biết số nằm ở nửa nào.
+Bạn có thể biết số đó nằm ở nửa nào của đoạn vừa xét mà không cần vẽ lại trục số. Hãy nhìn **một chữ số** ngay bên phải hàng cần làm tròn.
 
 :::theorem Quy tắc làm tròn số
 Muốn làm tròn một số đến một hàng nào đó, ta xét **chữ số ngay bên phải** hàng làm tròn:
@@ -86,7 +86,7 @@ c) Chữ số hàng phần nghìn là $1$, chữ số ngay bên phải là $6\ge
 Vậy kết quả lần lượt là $3{,}1$; $3{,}14$; $3{,}142$.
 :::
 
-Làm tròn số nguyên đến các hàng khác nhau cho các kết quả khác nhau.
+Cùng một số nguyên, nếu bạn lần lượt làm tròn đến các hàng khác nhau thì kết quả thay đổi thế nào?
 
 :::example Làm tròn số nguyên
 Làm tròn số $2\,685$ đến hàng chục, hàng trăm, hàng nghìn.
@@ -102,7 +102,7 @@ Làm tròn số $2\,685$ đến hàng chục, hàng trăm, hàng nghìn.
 Vậy $2\,685\approx2\,690$ (hàng chục); $2\,685\approx2\,700$ (hàng trăm); $2\,685\approx3\,000$ (hàng nghìn).
 :::
 
-Với số âm, ta làm việc với số đối.
+Với số âm, bạn hãy thử làm tròn số đối của nó trước.
 
 :::example Làm tròn số thập phân âm
 Làm tròn số $-12{,}456$:
@@ -122,7 +122,7 @@ b) Làm tròn $12{,}456$ đến hàng đơn vị: chữ số ngay bên phải h�
 Vậy a) $-12{,}5$; b) $-12$.
 :::
 
-Ước lượng giúp ta phát hiện lỗi ngay.
+Bạn thử nhẩm xem kết quả vào khoảng bao nhiêu. Liệu con số trong ví dụ có hợp lí không?
 
 :::example Kết quả này có đúng không?
 Bạn An dùng máy tính và được $4{,}9\cdot21{,}3=10{,}437$. Không cần tính lại, hãy cho biết kết quả này có hợp lí không. Nếu không, hãy tìm kết quả đúng.
@@ -139,7 +139,7 @@ Tính lại: $49\cdot213=10\,437$; hai thừa số có tất cả hai chữ số
 Vậy kết quả của An sai; kết quả đúng là $104{,}37$, rất gần với ước lượng $100$.
 :::
 
-Cuối cùng, ta trở lại với mẹ bạn Minh ở siêu thị.
+Trở lại quầy thanh toán, bạn thử nhẩm xem mẹ bạn Minh có đủ tiền mua cả giỏ hàng không.
 
 :::example Mẹ có đủ tiền không?
 Mẹ bạn Minh mang $200$ nghìn đồng. Mẹ mua $3$ kg gạo giá $18\,900$ đồng/kg, $2$ hộp sữa giá $31\,500$ đồng/hộp và $1$ chai dầu ăn giá $48\,200$ đồng. Bằng cách ước lượng, hãy cho biết mẹ có đủ tiền không. Sau đó tính số tiền chính xác.
@@ -191,11 +191,11 @@ Vậy mẹ đủ tiền; số tiền phải trả là $167\,900$ đồng.
 - Kí hiệu "$\approx$" đọc là "xấp xỉ".
 - Ước lượng: làm tròn các số cho dễ nhẩm rồi tính; dùng để kiểm tra kết quả và quyết định nhanh. Khi sợ thiếu, làm tròn lên.
 
-Mẹ bạn Minh không cần máy tính vẫn biết mình đủ tiền, vì mẹ ước lượng có chủ đích: làm tròn lên cho an toàn. Từ nay, mỗi lần bấm máy tính xong, bạn hãy nhẩm một phép ước lượng. Chỉ mất vài giây, nhưng nó sẽ cứu bạn khỏi những lỗi đặt sai dấu phẩy. Nếu cần ôn lại phép tính với số thập phân, bạn xem bài [Số thập phân. Tính toán với số thập phân](lesson:decimal-numbers).
+Mẹ bạn Minh làm tròn giá lên. Ngay cả khi tính theo những mức giá cao hơn ấy, mẹ vẫn đủ tiền. Lần tới khi dùng máy tính, bạn thử nhẩm trước một kết quả gần đúng. Nếu hai kết quả chênh nhau nhiều, hãy kiểm tra xem bạn có đặt nhầm dấu phẩy không. Bạn có thể ôn lại ở bài [Số thập phân. Tính toán với số thập phân](lesson:decimal-numbers).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chữ số ngay sau hàng cần làm tròn là chữ số nào?
+**Gợi ý cho bài đầu.** Bạn hãy chỉ vào hàng cần làm tròn. Chữ số ngay bên phải là chữ số nào?
 
 :::exercise
 Làm tròn số $47{,}3862$:

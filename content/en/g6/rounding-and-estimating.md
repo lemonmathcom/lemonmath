@@ -13,7 +13,7 @@ minutes: 25
 
 Minh's mother goes to the supermarket with $200$ thousand dong in her purse. She picks $3$ kilograms of rice at $18\,900$ dong per kilogram, $2$ cartons of milk at $31\,500$ dong per carton and $1$ bottle of cooking oil at $48\,200$ dong. Before going to the checkout, she thinks for a few seconds and nods: "That's enough."
 
-She does not write out a sum or use a calculator. She just rounds the numbers so they are easy to add in her head. That is **estimating**, a skill grown-ups use every day: at the market, when checking a bill, when guessing how long a journey will take. This lesson teaches you to round correctly and to use rounding sensibly.
+How does Minh’s mother know she has enough money before she knows the exact total? She rounds the prices and adds them in her head. That’s **estimating**. Would you round up or down to be sure you could pay for everything in the basket?
 
 ## Rounding numbers
 
@@ -31,7 +31,7 @@ point: (2700, 0) "2700" below
 open: (2685, 0) "2685" above
 :::
 
-Looking at a number line every time would be slow. Luckily, we only need to look at **one digit** to know which half the number is in.
+You can tell which half of the interval the number lies in without drawing another number line. Look at **one digit**, the one immediately to the right of the place you are rounding to.
 
 :::theorem Rule for rounding
 To round a number to a given place, look at the **digit just to the right** of that place:
@@ -86,7 +86,7 @@ c) The thousandths digit is $1$ and the digit to its right is $6\ge5$. We change
 So the results are $3.1$; $3.14$; $3.142$.
 :::
 
-Rounding an integer to different places gives different results.
+What happens when you round the same integer to different places?
 
 :::example Rounding an integer
 Round $2\,685$ to the nearest ten, hundred and thousand.
@@ -102,7 +102,7 @@ To the nearest thousand: the thousands digit is $2$ and the digit to its right i
 So $2\,685\approx2\,690$ (nearest ten); $2\,685\approx2\,700$ (nearest hundred); $2\,685\approx3\,000$ (nearest thousand).
 :::
 
-For a negative number, we work with its opposite.
+For a negative number, try rounding its opposite first.
 
 :::example Rounding a negative decimal
 Round $-12.456$:
@@ -122,7 +122,7 @@ b) Round $12.456$ to the nearest whole number: the digit to the right of the uni
 So a) $-12.5$; b) $-12$.
 :::
 
-An estimate helps us spot a mistake straight away.
+Estimate the result in your head. Does the answer in the example look reasonable?
 
 :::example Is this answer right?
 An uses a calculator and gets $4.9\cdot21.3=10.437$. Without working it out again, decide whether this answer is reasonable. If not, find the correct answer.
@@ -139,7 +139,7 @@ Working it out again: $49\cdot213=10\,437$; the two factors have two decimal pla
 So An's answer is wrong; the correct answer is $104.37$, very close to the estimate of $100$.
 :::
 
-Finally, back to Minh's mother at the supermarket.
+Back at the checkout, can you tell whether Minh’s mother has enough money for everything in the basket?
 
 :::example Does she have enough money?
 Minh's mother has $200$ thousand dong. She buys $3$ kg of rice at $18\,900$ dong/kg, $2$ cartons of milk at $31\,500$ dong each and $1$ bottle of cooking oil at $48\,200$ dong. By estimating, decide whether she has enough money. Then work out the exact amount.
@@ -191,11 +191,11 @@ So she has enough money; she has to pay $167\,900$ dong.
 - The sign "$\approx$" means "is approximately equal to".
 - Estimating: round the numbers so they are easy to work with, then calculate; use it to check answers and to decide quickly. When worried about running short, round up.
 
-Minh's mother knew she had enough money without a calculator, because she estimated with a purpose: rounding up to be safe. From now on, every time you finish a calculator calculation, do a quick estimate in your head. It takes only a few seconds, and it will save you from many misplaced decimal points. If you need to revise calculating with decimals, see [Decimals. Calculating with decimals](lesson:decimal-numbers).
+Minh’s mother rounded the prices up. Even at those higher prices, she had enough money. Next time you use a calculator, try making a quick estimate first. If the two results are far apart, check the position of the decimal point. For a refresher, see [Decimals. Calculating with decimals](lesson:decimal-numbers).
 
 ## Practice
 
-**A question to start with.** Which digit comes immediately after the rounding place?
+**A question to start with.** Find the place you are rounding to. Which digit is immediately to its right?
 
 :::exercise
 Round $47.3862$:

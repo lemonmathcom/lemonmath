@@ -13,7 +13,7 @@ minutes: 35
 
 Bản tin thời tiết một buổi sáng mùa đông đọc: "Nhiệt độ trên đỉnh núi là âm $2{,}4$ độ C." Trên nhiệt kế, vạch chỉ nằm dưới số $0$, ở khoảng giữa $-2$ và $-3$. Một bạn học sinh bơi $50$ m hết $34{,}75$ giây, lần sau hết $33{,}9$ giây. Lần sau nhanh hơn bao nhiêu giây?
 
-Số thập phân bạn đã gặp từ tiểu học, nhưng khi đó chỉ có số dương. Giờ đã có số nguyên âm và phân số âm, số thập phân cũng có thêm "nửa bên kia" của trục số. Tin vui là: mọi quy tắc về dấu bạn vừa học với số nguyên vẫn dùng được nguyên vẹn.
+Bạn đã quen với số thập phân từ tiểu học. Bây giờ, hãy nhìn sang bên trái số không trên trục số. Cũng như số nguyên và phân số, số thập phân có thể mang dấu âm. Khi tính với chúng, bạn có thể dùng lại các quy tắc về dấu đã học với số nguyên.
 
 ## Số thập phân âm
 
@@ -30,7 +30,7 @@ Muốn đổi số thập phân thành phân số, ta làm ngược lại rồi 
 
 ## So sánh hai số thập phân
 
-Trên trục số nằm ngang, số nào ở bên trái thì nhỏ hơn. Hình dưới đây đặt một vài số thập phân lên trục số.
+Bạn thử đọc các số trên trục số dưới đây từ trái sang phải. Số nào nằm xa hơn về bên trái thì nhỏ hơn. Điều này có còn đúng khi cả hai số đều âm không?
 
 :::graph Một số số thập phân trên trục số
 alt: Trục số từ -1,5 đến 1 có các điểm -1,25; -1; -0,8; 0; 0,5 theo thứ tự từ trái sang phải
@@ -57,7 +57,7 @@ Ví dụ: $3{,}25<3{,}4$ (vì ở hàng phần mười $2<4$), nên $-3{,}25>-3{
 
 ## Cộng, trừ, nhân, chia số thập phân
 
-Cách đặt tính và cách làm với phần số thì bạn đã biết từ tiểu học. Cái mới chỉ là **dấu**, và dấu thì theo đúng quy tắc của số nguyên:
+Bạn đã biết cách đặt tính với số thập phân từ tiểu học. Bây giờ, hãy chú ý thêm đến **dấu** của kết quả. Các quy tắc về dấu mà bạn đã dùng với số nguyên vẫn áp dụng ở đây.
 
 - **Cộng hai số cùng dấu**: cộng hai phần số, giữ dấu chung. **Cộng hai số khác dấu**: lấy phần số lớn trừ phần số nhỏ, đặt dấu của số có phần số lớn hơn.
 - **Trừ** là cộng với số đối: $a-b=a+(-b)$.
@@ -91,7 +91,7 @@ Ta có $-0{,}125=\dfrac{-125}{1000}$. Vì ƯCLN$(125, 1000)=125$ nên $\dfrac{-1
 Vậy a) $-0{,}37$; b) $2{,}05=\dfrac{41}{20}$ và $-0{,}125=\dfrac{-1}{8}$.
 :::
 
-Tiếp theo là so sánh và sắp xếp, với cả số âm lẫn số dương.
+Trước khi sắp xếp, bạn thử hình dung các số âm và số dương nằm ở đâu trên trục số.
 
 :::example So sánh và sắp xếp
 a) So sánh $-3{,}25$ và $-3{,}4$.
@@ -137,7 +137,7 @@ $$(-4{,}6)-(-1{,}35)=(-4{,}6)+1{,}35=-(4{,}6-1{,}35)=-3{,}25.$$
 Vậy kết quả lần lượt là $-4{,}25$; $-2{,}55$; $-3{,}25$.
 :::
 
-Phép nhân và phép chia chỉ cần thêm một bước: xác định dấu trước.
+Khi nhân hoặc chia hai số thập phân, bạn hãy xác định dấu của kết quả trước rồi mới tính phần số.
 
 :::example Nhân, chia số thập phân
 Tính:
@@ -162,7 +162,7 @@ $$0{,}45\cdot(-20)=-9.$$
 Vậy kết quả lần lượt là $-1$; $30$; $-9$.
 :::
 
-Các tính chất giúp tránh những phép nhân dài.
+Bạn thử tìm những thừa số có thể ghép thành từng cặp để nhân nhẩm. Cách nhóm nào giúp bạn tính nhanh hơn?
 
 :::example Tính một cách hợp lí
 Tính:
@@ -182,7 +182,7 @@ $$(-3{,}7)\cdot2{,}6+(-3{,}7)\cdot7{,}4=(-3{,}7)\cdot(2{,}6+7{,}4)=(-3{,}7)\cdot
 Vậy a) $-7{,}3$; b) $-37$.
 :::
 
-Cuối cùng, ta trở lại với nhiệt độ trên núi.
+Hãy trở lại đỉnh núi trong bản tin đầu bài và xem nhiệt độ thay đổi thế nào trong ngày.
 
 :::example Nhiệt độ trong một ngày
 Lúc $6$ giờ sáng, nhiệt độ trên đỉnh núi là $-2{,}4^\circ\text{C}$. Đến trưa, nhiệt độ tăng thêm $6{,}5^\circ\text{C}$. Đến tối, nhiệt độ giảm $3{,}8^\circ\text{C}$ so với buổi trưa. Tính nhiệt độ trên đỉnh núi lúc tối.
@@ -237,7 +237,7 @@ Bạn học sinh bơi ở đầu bài đã nhanh hơn $34{,}75-33{,}9=0{,}85$ gi
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mẫu của phân số đầu tiên cho biết điều gì về số chữ số thập phân?
+**Gợi ý cho bài đầu.** Bạn thử đếm các chữ số không ở mẫu của phân số đầu tiên. Con số đó cho bạn biết nên đặt dấu phẩy ở đâu?
 
 :::exercise
 Viết các số sau dưới dạng số thập phân: $\dfrac{-7}{10}$; $\dfrac{13}{100}$; $\dfrac{-2021}{1000}$; $\dfrac{3}{4}$.
