@@ -228,6 +228,8 @@ On a tree diagram, the probabilities on each pair of branches from one point add
 - two-way table | bảng hai chiều
 :::
 
+Tree diagrams and Venn diagrams help you organise every possibility clearly. Check whether the question is with or without replacement, because that changes the later branches.
+
 ## Similar exercises
 
 :::exercise

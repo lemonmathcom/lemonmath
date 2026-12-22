@@ -136,6 +136,8 @@ So Lan buys $4$ pens and $5$ books. The next lesson shows how to find this solut
 - A solution of two simultaneous equations is a pair that satisfies **both** equations, that is, the point where the two lines meet.
 Back to Lan's question: each way of spending all the money is a solution of one equation in two unknowns, and once we add the condition on the number of items we need a solution of the pair. What to remember is that a solution of simultaneous equations must satisfy both equations. The practice exercises will make this familiar.
 
+A linear equation in two unknowns has infinitely many solutions, and they form a line on the coordinate plane. A pair of simultaneous equations simply asks where two such lines meet.
+
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.

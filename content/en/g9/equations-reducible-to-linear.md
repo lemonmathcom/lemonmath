@@ -136,6 +136,8 @@ point: (1, 0) "1" above
 - An equation may have no solution if every value found is rejected.
 Back to An and Bình: An lost a solution by dividing both sides by the unknown itself. The safe way is to move everything to one side, take out the common factor, and solve the product. And never skip the check for excluded values: it is short, and it can save a whole answer.
 
+Many equations that look complicated reduce to linear equations or products. Never divide both sides by an expression containing the unknown, because you might lose a solution.
+
 ## Practice
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.

@@ -184,6 +184,8 @@ So Lan used $7$ extra GB.
 - If you reach $0x=c$ with $c\neq0$ the equation has no solution; if you reach $0x=0$ it has infinitely many solutions.
 - Always check your solution in the original equation.
 
+A linear equation in one unknown always has exactly one solution, and moving terms across finds it neatly. Remember to change the sign of a term when it crosses over, which is where many people slip.
+
 ## Practice
 
 **A question to start with.** Which equations have only a first power of the unknown with a nonzero coefficient?

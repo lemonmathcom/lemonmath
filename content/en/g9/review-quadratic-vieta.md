@@ -175,6 +175,8 @@ Suppose a rectangular plot is $5$ m longer than it is wide and has area $84$ m²
 - If two numbers have sum $S$ and product $P$, they are the roots of $X^2-SX+P=0$ (when $S^2-4P\geq0$).
 - In real-life problems, reject roots that do not fit the conditions of the question.
 
+Viète's theorem gives the sum and product of the roots without solving the equation. Before using it, check that the equation actually has roots, a step many people skip.
+
 ## Practice
 
 **A question to start with.** Which integers multiply to the constant and add to the linear coefficient?

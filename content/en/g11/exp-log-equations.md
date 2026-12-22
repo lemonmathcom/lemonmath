@@ -211,6 +211,8 @@ Condition: $2x-1>0$, that is $x>\dfrac12$. By the definition of the logarithm, $
 - Methods: common base, taking logarithms, substitution $t=a^x>0$; check the domain condition to reject extraneous solutions.
 - Real life: solve $a^t\ge b$ by $t\ge\log_ab$, then take the suitable whole number.
 
+With exponential and logarithmic equations, stating the conditions and using a common base do most of the work. With inequalities, also watch whether the base is greater or less than one.
+
 ## Practice
 
 **A question to start with.** What power of the base on the left gives the right side?

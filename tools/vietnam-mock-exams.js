@@ -309,7 +309,9 @@ function mockPage(paper, ctx) {
   const historyUrl = root + 'de-thi-thu/?ky-thi=' + paper.id + '#lich-su';
   const generatorUrl = root + paper.id + '/de-thi-thu/?tao-de=mo';
   return {
-    id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, description: summary, online: true, generatorUrl, viOnly: paper.school,
+    id: paper.id, name, suffix: paper.id + '/de-thi-thu', title, online: true,
+    // the search result says what the page does, not only its length (22/12/2026)
+    description: title + ': ' + summary + (lang === 'vi' ? '. Làm trực tuyến có bấm giờ, nộp bài để xem điểm, đáp án và lời giải từng câu.' : '. Take it online with a timer, then see your score, the answers and a worked solution for each question.'), generatorUrl, viOnly: paper.school,
     topics: {
       maxScore: specs.reduce((total, spec) => total + (spec.steps?.at(-1) || 0), 0),
       revisions: [revision, alternateRevision],

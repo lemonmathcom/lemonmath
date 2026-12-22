@@ -152,6 +152,8 @@ So the radius of the arch is $50$ cm.
 - Rectangles, squares (centre where the diagonals meet) and isosceles trapezia are always cyclic.
 Back to the opening question: the trapezium window can have a round arch because an isosceles trapezium is always cyclic, while a parallelogram window can have one only when it is a rectangle. A few practice problems will make the two tests feel natural.
 
+In a cyclic quadrilateral opposite angles add up to a straight angle, a sign you will use often in proofs. When you need to show four points lie on a circle, look for that pair of opposite angles first.
+
 ## Practice
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.

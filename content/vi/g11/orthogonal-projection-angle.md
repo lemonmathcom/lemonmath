@@ -169,6 +169,8 @@ Vậy thang nghiêng khoảng $68{,}0^\circ$ so với mặt đất.
 - Muốn tính góc, dựng $SH\perp(P)$ rồi dùng tam giác vuông $SAH$: $\sin\widehat{SAH}=\dfrac{SH}{SA}$, $\cos\widehat{SAH}=\dfrac{AH}{SA}$.
 - Định lí ba đường vuông góc: $b\subset(P)$ thì $b\perp a\iff b\perp a'$.
 
+Góc giữa đường thẳng và mặt phẳng luôn được đo qua hình chiếu của đường thẳng ấy. Bạn tìm chân đường vuông góc trước, phần còn lại chỉ là một tam giác vuông quen thuộc.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đường nào đi qua đỉnh và vuông góc với đáy?

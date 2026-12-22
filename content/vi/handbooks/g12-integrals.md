@@ -10,6 +10,8 @@ description: "Toán lớp 12 • Nguyên hàm và tích phân. Học qua 4 ví d
 
 Một ô cửa sổ vòm parabol rộng $2$ m, cao $1{,}5$ m. Nếu kính có giá $800$ nghìn đồng mỗi mét vuông, bạn sẽ dự trù bao nhiêu tiền kính?
 
+Để tính đúng diện tích phần kính hình vòm, ta cần đến tích phân. Cẩm nang này đi từ nguyên hàm đến tích phân và những ứng dụng hình học quen thuộc như diện tích, thể tích.
+
 ## Kiến thức cần nhớ
 
 :::definition Nguyên hàm
@@ -64,6 +66,8 @@ $$V=\pi\int_a^b f^2(x)\,dx.$$
 
 ### Dạng 1. Nguyên hàm
 
+Bạn dùng dạng này khi cần tìm một hàm số biết đạo hàm của nó, và đừng quên hằng số C.
+
 :::example
 Cho hàm số $f(x)=3x^2+2\cos x$. Xét tính đúng sai của các mệnh đề sau:
 
@@ -101,6 +105,8 @@ Vậy các mệnh đề a), c) đúng; các mệnh đề b), d) sai.
 
 ### Dạng 2. Tích phân
 
+Tích phân là hiệu hai giá trị của nguyên hàm tại hai cận, nên bạn hãy tính cẩn thận từng giá trị.
+
 :::example
 Biết $\displaystyle\int_1^3 f(x)\,dx=5$ và $\displaystyle\int_1^3 g(x)\,dx=-2$. Tính $\displaystyle\int_1^3\big(3f(x)-2g(x)+x\big)\,dx$.
 
@@ -125,6 +131,8 @@ Vậy tích phân cần tính bằng $23$.
 :::
 
 ### Dạng 3. Ứng dụng hình học của tích phân
+
+Tích phân giúp tính diện tích hình phẳng và thể tích khối tròn xoay, miễn là bạn xác định đúng cận.
 
 :::example
 Gọi $H$ là hình phẳng giới hạn bởi đồ thị $y=x^2-4$ và trục hoành. Xét tính đúng sai của các mệnh đề sau:
@@ -165,6 +173,8 @@ Vậy các mệnh đề a), c), d) đúng; mệnh đề b) sai.
 :::
 
 ### Dạng 4. Nguyên hàm của một đa thức
+
+Với đa thức, bạn lấy nguyên hàm từng hạng tử một rồi cộng lại.
 
 :::example
 Tìm $\displaystyle\int(3x^2-4x+5)\,dx$.

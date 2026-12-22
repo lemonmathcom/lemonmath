@@ -10,6 +10,8 @@ description: "Explore symmetry of flat shapes with four worked examples and ten 
 
 A pattern of 17 dots looks exactly the same after a half-turn about a point $O$. Can you tell whether there’s a dot at $O$ without seeing the pattern?
 
+It sounds like a trick question, but the answer comes from one neat property of a centre of symmetry. This guide helps you spot lines and centres of symmetry in letters, shapes and even paper cut-outs.
+
 ## Key ideas
 
 :::definition Line of symmetry
@@ -23,6 +25,8 @@ If there is a point $O$ such that, when the shape is turned half a turn about $O
 ## Worked examples
 
 ### Example 1. Which capital letters have symmetry?
+
+Use this to check quickly whether a letter matches itself when folded or turned through a half-turn.
 
 :::example
 Consider the capital letters, written with plain straight strokes: A, H, N, T, Z.
@@ -50,6 +54,8 @@ So a) the letters A, T, H have a line of symmetry; b) the letters H, N, Z have a
 
 ### Example 2. A half-turn about the centre of a parallelogram
 
+A parallelogram's centre of symmetry is where its diagonals meet, a fact you will use often later on.
+
 :::example
 A parallelogram $ABCD$ has centre of symmetry $O$, with $AC=10$ cm and $BD=6$ cm.
 
@@ -74,6 +80,8 @@ So $OA=5$ cm and $OB=3$ cm.
 
 ### Example 3. Finding every line of symmetry in a regular hexagon
 
+A regular hexagon has more lines of symmetry than you might expect, so look for them in a systematic way.
+
 :::example
 A regular hexagon $ABCDEF$ has three main diagonals meeting at $O$.
 
@@ -97,6 +105,8 @@ So a regular hexagon has $6$ lines of symmetry and centre of symmetry $O$, and $
 :::
 
 ### Example 4. Predicting the shape of an unfolded paper cut-out
+
+Paper cut-outs let you feel symmetry with your hands before you have to draw it on paper.
 
 :::example
 Mai folds a sheet of paper in half and cuts a right-angled trapezium against the fold: the side on the fold is $5$ cm long and perpendicular to the two bases; the bases are $3$ cm and $7$ cm long. When Mai opens the paper, what shape does she get? Find the area of that shape.

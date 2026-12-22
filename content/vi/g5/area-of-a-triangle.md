@@ -247,6 +247,8 @@ Vậy chiều cao là $6$ m.
 - Để tính diện tích hình thang, em dùng $S=(a+b)\times h:2$. Nhớ cộng hai đáy trước, nhân với chiều cao rồi chia cho $2$.
 - Muốn tìm đáy hoặc chiều cao khi biết diện tích, em nhân diện tích với $2$ rồi chia cho số còn lại.
 
+Diện tích tam giác bằng một nửa hình chữ nhật có cùng đáy và chiều cao. Em nhớ ý này thì công thức sẽ không bao giờ quên.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Góc lớn nhất của mỗi tam giác bé hơn, bằng hay lớn hơn góc vuông?

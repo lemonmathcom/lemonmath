@@ -97,6 +97,8 @@ Phép biến đổi phải bảo đảm mọi mẫu và thừa số dùng để 
 
 ### Dạng 1. Tính giá trị căn bậc hai và căn bậc ba
 
+Bạn dùng dạng này mỗi khi cần tính hay ước lượng căn bậc hai, căn bậc ba trước những phép biến đổi dài hơn.
+
 **Dấu hiệu nhận biết:** Đề bài chứa những số chính phương, số lập phương hoặc lũy thừa nằm dưới dấu căn.
 
 **Cách làm:**
@@ -132,6 +134,8 @@ Kiểm tra: $9^2=81$, $(\dfrac12)^2=\dfrac14$ và $(-5)^3=-125$. Các giá trị
 
 ### Dạng 2. Rút gọn tổng và hiệu các căn thức
 
+Chỉ những căn thức đồng dạng mới cộng trừ được với nhau, nên bạn hãy đưa thừa số ra ngoài dấu căn trước.
+
 **Dấu hiệu nhận biết:** Các số dưới dấu căn khác nhau nhưng có thể chứa cùng một thừa số không phải số chính phương.
 
 **Cách làm:**
@@ -166,6 +170,8 @@ Việc đưa các căn thức về cùng dạng giúp phép tính trở thành p
 :::
 
 ### Dạng 3. Trục căn thức ở mẫu
+
+Trục căn thức ở mẫu giúp biểu thức gọn hơn, và hằng đẳng thức hiệu hai bình phương thường là chìa khóa.
 
 **Dấu hiệu nhận biết:** Mẫu của phân thức chứa một căn thức hoặc tổng, hiệu có căn thức.
 
@@ -203,6 +209,8 @@ Kiểm tra bằng cách quy đồng biểu thức ban đầu, ta được tử s
 :::
 
 ### Dạng 4. Rút gọn biểu thức chứa biến
+
+Khi biểu thức có chứa biến, bạn nhớ nêu điều kiện xác định trước rồi mới rút gọn.
 
 **Dấu hiệu nhận biết:** Biểu thức có biến nằm dưới dấu căn, thường kết hợp với phân thức hoặc hằng đẳng thức.
 

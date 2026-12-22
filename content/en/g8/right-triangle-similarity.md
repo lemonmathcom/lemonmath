@@ -218,6 +218,8 @@ So the tree is $6$ m tall.
 - The altitude to the hypotenuse splits a right-angled triangle into two right-angled triangles similar to it.
 - The ratio of the perimeters of similar triangles equals the similarity ratio. Always match the vertices correctly and check for a right angle.
 
+Two right-angled triangles are similar as soon as one acute angle matches, which shortens many proofs. Write the corresponding vertices in the right order so the ratios come out correctly.
+
 ## Practice
 
 **A question to start with.** What is the sum of the acute angles of a right triangle?

@@ -202,6 +202,8 @@ After factorising a cubic, expand your answer mentally and compare the constant 
 - partial fractions | phân thức đơn giản (tách phân thức)
 :::
 
+A good proof just needs a clear reason for every step. With polynomials, the factor theorem is often the key that opens the whole question.
+
 ## Similar exercises
 
 :::exercise Deduction and a counter-example

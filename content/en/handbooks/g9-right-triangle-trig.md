@@ -10,6 +10,8 @@ description: "Explore trigonometric ratios and right-triangle relations with fou
 
 Two friends stand 20 m apart on level ground, in line with a building and on the same side of it. The angles of elevation to the roof are $45^\circ$ and $30^\circ$. How could they find the height of the building if they ignore eye height?
 
+With two angles and one distance, trigonometric ratios give the height of the building. This guide covers the trigonometric ratios of acute angles and the relations between sides and angles in right-angled triangles.
+
 ## Key ideas
 
 :::definition Trigonometric ratios of an acute angle
@@ -34,6 +36,8 @@ $$b=c\tan B=c\cot C,\qquad c=b\tan C=b\cot B.$$
 
 ### Example 1. Using complementary angles without a calculator
 
+Use this to work with complementary angles, which often removes the need for a calculator.
+
 :::example
 Without a calculator, evaluate $M=\dfrac{\sin32^\circ}{\cos58^\circ}+\tan17^\circ\cdot\tan73^\circ$.
 
@@ -56,6 +60,8 @@ So $M=2$.
 :::
 
 ### Example 2. Solving a right-angled triangle from a side and an angle
+
+The relations in a right-angled triangle let you solve it from one side and one acute angle.
 
 :::example
 Solve triangle $ABC$ with a right angle at $A$, given $AC=4$ cm and $\angle B=50^\circ$ (sides to two decimal places).
@@ -85,6 +91,8 @@ So $\widehat C=40^\circ$, $AB\approx3.36$ cm, $BC\approx5.22$ cm.
 
 ### Example 3. Finding trigonometric ratios from two sides
 
+Knowing two sides of a right-angled triangle gives all the trigonometric ratios of an acute angle.
+
 :::example
 Triangle $ABC$ has a right angle at $A$, $AB=8$ cm and $AC=6$ cm. Find the trigonometric ratios of angle $B$.
 
@@ -98,6 +106,8 @@ So $\sin B=\dfrac35$, $\cos B=\dfrac45$, $\tan B=\dfrac34$, $\cot B=\dfrac43$.
 :::
 
 ### Example 4. Finding both shorter sides from the hypotenuse and an angle
+
+From the hypotenuse and one acute angle, sine and cosine give both shorter sides.
 
 :::example
 Triangle $ABC$ has a right angle at $A$, $BC=12$ cm and $\angle B=40^\circ$. Find $AC$ and $AB$ (rounded to two decimal places).

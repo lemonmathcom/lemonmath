@@ -103,6 +103,8 @@ Do not worry if you make a few of these at first. Note each mistake and its fix,
 - Euler's method, step length | phương pháp Euler, bước nhảy
 :::
 
+Maclaurin series and differential equations open up new ways of looking at functions. Check your results by comparing the first few terms with what you already know.
+
 ## Similar exercises
 
 **A question to start with.** Which powers occur in the cosine expansion about zero?

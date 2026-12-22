@@ -258,6 +258,8 @@ Hai mục đầu là chỗ nhiều bạn hay nhầm nhất, nên đừng lo nế
 - Phân biệt điểm cực trị $x_0$, giá trị cực trị $f(x_0)$ và điểm cực trị của đồ thị $(x_0; f(x_0))$.
 Quay lại chiếc flycam: chỉ cần dấu của đạo hàm, ta biết nó lên ở đâu, xuống ở đâu và đổi chiều lúc nào, mà không phải tính độ cao ở thật nhiều thời điểm. Bạn nhớ thêm rằng cực đại chỉ là "cao nhất ở gần", đừng vội coi đó là cao nhất cả chuyến bay.
 
+Dấu của đạo hàm cho biết đồ thị đang đi lên hay đi xuống, còn chỗ đạo hàm đổi dấu là nơi xuất hiện cực trị. Bảng biến thiên gom tất cả thông tin ấy lại trong một cái nhìn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đạo hàm bằng không tại những giá trị nào?

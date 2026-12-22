@@ -191,6 +191,8 @@ Vậy thuê đúng $3$ giờ thì hai cửa hàng bằng nhau ($54$ nghìn đồ
 - Bậc là số mũ lớn nhất; hệ số cao nhất là hệ số của hạng tử bậc cao nhất; hệ số tự do là hạng tử không chứa biến.
 - Số $a$ là nghiệm của $P(x)$ khi $P(a)=0$.
 
+Biểu thức đại số cho phép ta dùng chữ để nói về cả một họ con số cùng lúc. Khi đã quen gọi tên bậc, hệ số và nghiệm, bạn sẽ thấy các phép tính với đa thức phía sau dễ theo hơn nhiều.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Giá vé nào ứng với từng nhóm người xem?

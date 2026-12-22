@@ -216,6 +216,8 @@ These are the three places where people slip most often. Taking care over signs 
 - Real-life problems: check each root against the condition on the unknown.
 So the garden from the opening comes down to three jobs: form the equation, work out $\Delta$, then choose the root that fits the problem. If you remember one thing, remember that $\Delta$ tells you in advance how many roots there are. Practise a few more to make it feel natural.
 
+Quadratic equations can be solved in several ways, from factorising to the quadratic formula. Choose the neatest method for each type, and check your roots by substituting them back.
+
 ## Practice
 
 **A question to start with.** Which power is missing from the first quadratic?

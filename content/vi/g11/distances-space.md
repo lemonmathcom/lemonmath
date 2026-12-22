@@ -178,6 +178,8 @@ Vậy khoảng cách ngắn nhất giữa ống và cáp khoảng $3{,}3$ m.
 - Để tìm $d(A,(P))$, dựng $AH\perp(P)$ bằng cách chứng minh $AH$ vuông góc với hai đường cắt nhau của $(P)$, rồi tính trong tam giác vuông.
 - Công thức hay dùng trong tam giác vuông: đường cao $h=\dfrac{xy}{\sqrt{x^2+y^2}}$ với hai cạnh góc vuông $x$, $y$.
 
+Mọi khoảng cách trong không gian đều quy về một đoạn vuông góc ngắn nhất. Tìm đúng hình chiếu vuông góc là bạn đã đi được hơn nửa chặng đường của bài toán.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Chân đường vuông góc từ đỉnh xuống đáy là điểm nào?

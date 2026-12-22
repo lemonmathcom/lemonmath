@@ -176,6 +176,8 @@ Vậy tổng độ dài bốn thanh sắt của một ô là $100$ cm.
 - Hình thoi và hình chữ nhật đều có hai cặp cạnh đối diện song song nên đều là hình bình hành.
 - Chu vi hình bình hành: $(a+b)\times2$. Chu vi hình thoi: $a\times4$.
 
+Hình bình hành có các cặp cạnh đối song song, còn hình thoi có thêm bốn cạnh bằng nhau. Em thử tìm hai hình này quanh mình nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em tìm cạnh đối diện với cạnh đã biết độ dài nhé.

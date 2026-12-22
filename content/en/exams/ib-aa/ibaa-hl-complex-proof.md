@@ -119,6 +119,8 @@ Do not worry if you have made a few of these slips; many students do. The cure i
 - counterexample | phản ví dụ
 :::
 
+Complex numbers and proof by induction call for careful reasoning at every step. Write out the base case, the inductive hypothesis and the conclusion so your proof is complete.
+
 ## Similar exercises
 
 **A question to start with.** What is the complex conjugate of the denominator?

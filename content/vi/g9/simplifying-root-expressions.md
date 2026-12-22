@@ -154,6 +154,8 @@ Vậy $A=2\sqrt x-2$ với $x\ge0$, $x\neq1$.
 - Rút gọn: điều kiện xác định → phân tích nhân tử → quy đồng → thu gọn → kiểm tra bằng một giá trị.
 Quay lại hàng rào của bác Lan: nhờ đưa thừa số ra ngoài dấu căn, ba căn trở thành căn đồng dạng và độ dài hàng rào viết được thật gọn. Điều đáng nhớ là muốn cộng căn thì trước hết làm cho chúng đồng dạng. Bạn làm thêm vài bài luyện tập để quen tay nhé.
 
+Đưa thừa số ra ngoài hay vào trong dấu căn giúp bạn rút gọn và so sánh các căn thức dễ dàng hơn. Bạn nhớ để ý dấu của thừa số mỗi khi đưa nó vào trong dấu căn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Số dưới căn đầu tiên chia hết cho số chính phương nào lớn hơn một?

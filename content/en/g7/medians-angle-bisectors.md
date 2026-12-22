@@ -211,6 +211,8 @@ So $\widehat{BIC}=125^\circ$.
 - The centroid gives balance; the meeting point of the three bisectors gives equal distances to the three sides.
 Back to the two opening questions: Hoa's fingertip goes at the centroid, and Mr Nam's lamp post goes where the three angle bisectors meet. The two points are easy to mix up, so remember this: a median halves a side, an angle bisector halves an angle. A few practice questions will help it stay with you.
 
+The three medians, like the three angle bisectors, always meet at a single point, and each of those points has its own special property. A careful drawing with ruler and compasses makes this easy to see.
+
 ## Practice
 
 **A question to start with.** In what ratio does the centroid divide a median?

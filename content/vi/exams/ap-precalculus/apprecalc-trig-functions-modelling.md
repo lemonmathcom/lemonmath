@@ -132,6 +132,8 @@ Nhớ lại câu hỏi đầu bài: muốn viết sự lặp lại thành công 
 - vertical asymptote | tiệm cận đứng
 :::
 
+Mô hình dạng sin xuất hiện ở khắp nơi, từ thủy triều đến nhiệt độ trong năm. Bạn đọc biên độ, chu kì và đường trung bình từ dữ liệu là đã có gần đủ mô hình.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Trên đường tròn đơn vị, tọa độ nào ứng với cosin?

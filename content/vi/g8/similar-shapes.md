@@ -192,6 +192,8 @@ Vậy bóng của tấm bìa là hình vuông cạnh $60$ cm.
 - $k>1$ là phóng to, $0<k<1$ là thu nhỏ. Tỉ số chu vi bằng $k$.
 - Bản đồ tỉ lệ $1:n$ và mô hình thu nhỏ là các hình đồng dạng; chú ý tỉ số theo đúng chiều (từ hình nào sang hình nào).
 
+Hai hình đồng dạng có cùng hình dạng nhưng có thể khác kích thước, như một tấm ảnh được phóng to. Tỉ số đồng dạng cho biết mọi độ dài được phóng to hay thu nhỏ bao nhiêu lần.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Các độ dài tương ứng có cùng tỉ số không?

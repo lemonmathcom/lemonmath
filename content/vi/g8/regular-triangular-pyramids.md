@@ -194,6 +194,8 @@ Vậy $S_{xq}=240$ cm² và $S_{tp}=340$ cm².
 - $d^2=h^2+OM^2$ và $SA^2=h^2+OA^2$. Tam giác đều cạnh $a$: $OM=\dfrac{a\sqrt3}6$, $OA=\dfrac{a\sqrt3}3$. Hình vuông cạnh $a$: $OM=\dfrac a2$, $OB=\dfrac{a\sqrt2}2$.
 - Trung đoạn khác đường cao: trung đoạn nằm trong mặt bên, đường cao vuông góc với đáy.
 
+Hình chóp đều có đáy là đa giác đều và các mặt bên là những tam giác cân bằng nhau. Khi tính diện tích xung quanh, bạn nhớ dùng trung đoạn chứ không phải chiều cao của hình chóp.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đáy của hình chóp trong nhận định đầu có mấy cạnh?

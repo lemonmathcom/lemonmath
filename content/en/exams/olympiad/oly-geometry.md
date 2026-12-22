@@ -149,6 +149,8 @@ When you cannot see a way in, try drawing a diagonal, a height, or radii from th
 - circumference | chu vi đường tròn
 :::
 
+Competition geometry often needs just a few familiar tools used cleverly. Draw a large, clear diagram and look for hidden right-angled or isosceles triangles.
+
 ## Similar exercises
 
 :::exercise A regular polygon with 150-degree angles

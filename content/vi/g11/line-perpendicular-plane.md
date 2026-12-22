@@ -170,6 +170,8 @@ Vậy cột vuông góc với mặt sân.
 - Qua một điểm có duy nhất một mặt phẳng vuông góc với đường thẳng cho trước và duy nhất một đường thẳng vuông góc với mặt phẳng cho trước.
 - Nếu $d\perp(P)$ thì $d$ vuông góc với mọi đường thẳng trong $(P)$; dùng để tạo tam giác vuông và tính độ dài.
 
+Để chứng minh một đường thẳng vuông góc với mặt phẳng, bạn chỉ cần hai đường thẳng cắt nhau nằm trong mặt phẳng ấy. Điều kiện gọn gàng này là chìa khóa của gần như mọi bài vuông góc trong không gian.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cạnh đứng vuông góc với hai đường cắt nhau nào trong đáy?

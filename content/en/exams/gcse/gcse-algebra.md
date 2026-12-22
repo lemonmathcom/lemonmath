@@ -239,6 +239,8 @@ So the answer is **B**. Option A also passes through $(\pm2, 0)$, but it is a U-
 - cubic / reciprocal / exponential graph | đồ thị hàm bậc ba / hàm nghịch đảo / hàm mũ
 :::
 
+At Higher tier, algebra carries about three tenths of the marks, so every hour of practice here is well spent. Show every step, because examiners give method marks even when the final answer is wrong.
+
 ## Similar exercises
 
 :::exercise

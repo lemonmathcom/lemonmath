@@ -5,7 +5,7 @@ description: Mô phỏng tung đồng xu, gieo xúc xắc, rút bóng hoặc qua
 
 ## Thử một ví dụ
 
-Tung đồng xu cân đối mười lần có nhất thiết được năm lần ngửa không? Ghi dự đoán của em rồi thử vài lượt, mỗi lượt mười lần. Hai lượt liên tiếp có cho cùng số lần ngửa không?
+Tung đồng xu cân đối mười lần có nhất thiết được năm lần ngửa không? Ghi dự đoán của bạn rồi thử vài lượt, mỗi lượt mười lần. Hai lượt liên tiếp có cho cùng số lần ngửa không?
 
 ## Cách dùng
 

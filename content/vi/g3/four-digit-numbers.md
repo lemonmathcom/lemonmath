@@ -174,6 +174,8 @@ Vậy $3482>3428$.
 - Số nào ít chữ số hơn thì bé hơn. Nếu số chữ số bằng nhau, em so sánh từng hàng từ trái sang phải.
 - Nếu một hàng ở giữa không có đơn vị nào, em viết $0$ để giữ đúng vị trí của các chữ số.
 
+Mỗi chữ số đứng ở một hàng và mang một giá trị riêng. Hiểu điều này, em sẽ đọc, viết và so sánh số rất tự tin.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đọc chậm cụm từ đầu tiên. Chữ số nào đứng ở hàng nghìn?

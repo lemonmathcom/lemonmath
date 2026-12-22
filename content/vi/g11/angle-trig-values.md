@@ -260,6 +260,8 @@ Vậy cabin ở độ cao $7$ m khi $\theta=\dfrac\pi3$ và ở độ cao $22$ m
 - Hệ thức: $\sin^2\alpha+\cos^2\alpha=1$, $1+\tan^2\alpha=\dfrac1{\cos^2\alpha}$, $1+\cot^2\alpha=\dfrac1{\sin^2\alpha}$, $\tan\alpha\cot\alpha=1$.
 - Góc liên quan: $-\alpha$, $\pi-\alpha$, $\pi+\alpha$, $\dfrac\pi2-\alpha$; dấu theo góc phần tư.
 
+Đường tròn lượng giác là bức tranh giúp bạn đọc ra dấu và giá trị của sin, côsin ở mọi góc. Nếu còn phân vân, bạn cứ vẽ nhanh đường tròn ấy ra nháp, câu trả lời thường hiện ra ngay.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Một góc bẹt ứng với bao nhiêu radian?

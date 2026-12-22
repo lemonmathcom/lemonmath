@@ -1,6 +1,6 @@
 ---
 title: Giới thiệu Lemonmath
-description: Bài học Toán lớp 1–12 với bài tập, phiếu in, bài kiểm tra và đề ôn thi.
+description: Lemonmath là trang học Toán lớp 1–12 miễn phí, song ngữ Việt – Anh, theo chương trình GDPT 2018: bài học, bài tập có lời giải, phiếu in và đề ôn thi.
 ---
 
 Con đang học đến bài nào ở trường? Bạn có thể tìm bài cùng tên trên Lemonmath. Các bài Toán từ lớp 1 đến lớp 12 theo chương trình phổ thông 2018, bám sát bộ sách *Kết nối tri thức*.
@@ -20,6 +20,12 @@ Tiến độ học được lưu trên máy bạn đang dùng. Để xem lại t
 Bài học, bài tập, phiếu in và tài liệu do Lemonmath biên soạn được chia sẻ theo giấy phép [Creative Commons Ghi công – Phi thương mại 4.0 Quốc tế (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Với mong muốn các em có thêm nhiều tài liệu tốt để tự học, thầy cô và phụ huynh có thể thoải mái in, chép, chỉnh sửa và chia sẻ lại, miễn là ghi nguồn "Lemonmath" kèm đường link về trang và không dùng vào việc mua bán.
 
 Giấy phép này không áp dụng cho đề thi của các trường và sở giáo dục mà Lemonmath đăng lại kèm nguồn, cho tên và logo Lemonmath, cũng như cho phông chữ và mã nguồn của trang.
+
+## Cách Lemonmath soạn bài và sửa lỗi
+
+Mỗi bài học được soạn theo cùng một chuẩn trình bày, với ví dụ giải từng bước và bài tập có lời giải. Trước khi đăng, máy còn kiểm tra lại từng bài: số liệu ở hai bản Việt và Anh, đáp án và cách trình bày câu hỏi.
+
+Dù đã cẩn thận, đôi khi vẫn còn chỗ sai sót lọt qua. Khi thấy một chỗ chưa đúng, bạn hãy bấm **Báo lỗi nội dung** ở chân trang. Lemonmath sẽ sửa lại, và bài học đã sửa sẽ hiện ngày cập nhật mới ngay dưới tên bài.
 
 ## Người xây dựng và liên hệ
 

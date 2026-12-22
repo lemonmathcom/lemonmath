@@ -136,6 +136,8 @@ Khi tốc độ cho bằng công thức trong phần được dùng máy tính, 
 - antiderivative | nguyên hàm
 :::
 
+Định lí cơ bản của giải tích nối đạo hàm với tích phân, và đó là trái tim của cả môn học. Khi đọc một tích phân trong ngữ cảnh, bạn luôn tự hỏi nó đang tích luỹ đại lượng gì.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Mỗi hình chữ nhật lấy chiều cao ở đầu nào của khoảng?

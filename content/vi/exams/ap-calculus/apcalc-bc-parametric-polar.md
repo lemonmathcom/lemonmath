@@ -120,6 +120,8 @@ D. $2\pi$
 - cardioid | đường hình tim
 :::
 
+Hàm tham số và toạ độ cực mở rộng những gì bạn đã biết về đạo hàm và tích phân. Bạn giữ rõ biến nào phụ thuộc biến nào để tránh lẫn lộn khi tính.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hai tọa độ cùng phụ thuộc vào tham số nào?

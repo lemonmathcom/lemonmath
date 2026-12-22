@@ -95,6 +95,8 @@ So the mean is about $7.33$, the increase is about $23.1\%$ and $0.5$ marks are 
 - Track your scores over the papers in a table and compare them with the target to see how many marks are still missing.
 - Compare error logs between papers to see which mistakes have gone and which keep coming back.
 
+By the third paper, planning your time and order of work is becoming a habit. Keep that steady rhythm, along with enough sleep, and you will be well prepared for exam day.
+
 ## Practice
 
 Below is **paper 3**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and tracking progress.

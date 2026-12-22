@@ -214,6 +214,8 @@ Mấy chỗ này nhiều bạn hay nhầm ở lần đầu, nên đừng lo nế
 - Hình chiếu trên $(P)$: giao của $(P)$ với đường thẳng qua $M$ có vectơ chỉ phương $\vec{n}$. Hình chiếu trên $d$: $H\in d$, $\overrightarrow{MH}\cdot\vec{u}=0$.
 Quay lại câu hỏi về chiếc drone: một điểm và một vectơ chỉ phương đủ để viết cả đường bay, và việc còn lại chỉ là giải phương trình theo tham số. Bạn nhớ điều đó là đã nắm được ý chính của cả bài.
 
+Một đường thẳng trong không gian được xác định bởi một điểm và một hướng đi. Nắm chắc cặp thông tin ấy, bạn viết được phương trình đường thẳng trong hầu hết mọi tình huống.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi tham số bằng không, bạn muốn thu lại điểm nào?

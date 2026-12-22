@@ -234,6 +234,8 @@ Vậy $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
 - Đổi dấu: $\dfrac{A}{B}=\dfrac{-A}{-B}$; chú ý $3-x=-(x-3)$.
 - Rút gọn: phân tích tử và mẫu thành nhân tử rồi chia cho nhân tử chung, không gạch các số hạng.
 
+Phân thức đại số giống phân số, chỉ khác là tử và mẫu đều là đa thức. Điều quan trọng nhất là luôn nhớ điều kiện để mẫu khác không trước mọi phép biến đổi.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Tử và mẫu có đều là đa thức không?

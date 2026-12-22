@@ -175,6 +175,8 @@ Vậy $AD\perp BC$.
 - Tính góc: dời đường thẳng về cắt nhau, xét tam giác, dùng tam giác vuông hoặc định lí côsin; nếu góc tù thì lấy góc bù.
 - Trong hình lập phương, ba đường chéo của ba mặt chung một đỉnh tạo thành tam giác đều, nên nhiều góc giữa hai đường thẳng bằng $60^\circ$.
 
+Góc giữa hai đường thẳng trong không gian được đo bằng cách dời chúng về cùng một điểm. Nhờ vậy, hai đường thẳng chéo nhau vẫn có thể vuông góc với nhau.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Dời một đường song song với chính nó, bạn đưa hai đường về chung đỉnh nào?

@@ -223,6 +223,8 @@ Gần như ai cũng từng vấp ít nhất một lần ở những chỗ này, 
 - tốc độ thay đổi | rate of change
 :::
 
+Tỉ số và tỉ lệ có mặt trong rất nhiều câu thực tế của đề GCSE. Với bài tăng giảm phần trăm liên tiếp, bạn dùng hệ số nhân để tránh cộng trừ phần trăm sai cách.
+
 ## Bài tập tương tự
 
 :::exercise

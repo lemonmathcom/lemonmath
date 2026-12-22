@@ -136,6 +136,8 @@ Many people slip up in these places, so don't worry if you do. Check your answer
 - Write the unit of length after your answer.
 The school lies between the two houses, the same distance from each. It marks the midpoint of the stretch of road between them. Divide the full length by two to find half. Double the length of one half to find the full length.
 
+The midpoint sits in the middle of a line segment, the same distance from both ends. Measure carefully with a ruler and you will find it straight away.
+
 ## Practice
 
 **A question to start with.** In what order do the points appear from left to right?

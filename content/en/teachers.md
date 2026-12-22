@@ -1,7 +1,8 @@
 ---
 title: Maths Teaching Assistant
+seotitle: Maths Teaching Assistant: free test maker and homework
 subtitle: Tools and resources to support maths teaching
-description: Build several versions of a test from the question bank, run it live or set it as homework, and review class results.
+description: Pick questions with answers and worked solutions to build several versions of a test, print a PDF, run it live or set it as homework, and review class results. Free.
 lead: Build a test around what you are teaching, run it in class or set it as homework, and see what students are finding difficult.
 ---
 

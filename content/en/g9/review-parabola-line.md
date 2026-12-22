@@ -190,6 +190,8 @@ point: (0, 0) "O" below-right
 - After finding the $x$-coordinates, substitute into the function to find the $y$-coordinates and write the points.
 - The area of triangle $OAB$ can be found by splitting along the $y$-axis or with the coordinate formula.
 
+Problems about a parabola and a line usually come down to a quadratic equation, so the discriminant tells you how many times they meet. A quick sketch helps you check whether your answer makes sense.
+
 ## Practice
 
 **A question to start with.** Which coordinate can you substitute first to check a point on the parabola?

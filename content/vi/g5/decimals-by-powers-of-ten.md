@@ -163,6 +163,8 @@ Vậy a) $100$; b) $100$.
 - Chia cho $0{,}1$; $0{,}01$; ... là nhân với $10$; $100$; ...
 - Nếu thiếu chữ số, em viết thêm chữ số $0$. Khi đổi đơn vị đo, em có thể nhân hoặc chia cho $10$, $100$ hoặc $1000$.
 
+Nhân hay chia với 10, 100, 1 000 chỉ là dời dấu phẩy sang phải hoặc sang trái. Em đếm số chữ số 0 để biết dời mấy chữ số nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi nhân với mười, dấu phẩy dịch theo hướng nào?

@@ -154,6 +154,8 @@ Số hộp xếp được là $1\,820:20=91$ (hộp).
 - Em tính trong ngoặc trước, rồi nhân và chia, sau cùng là cộng và trừ. Các phép tính cùng mức ưu tiên được thực hiện từ trái sang phải.
 - Để xét một số có chia hết cho $2$ hay $5$ không, em nhìn chữ số cuối. Với $3$ hay $9$, em tính tổng các chữ số.
 
+Em đã đọc, viết và so sánh được những số rất lớn. Bài ôn này giúp em nhìn lại mọi điều đã học về số tự nhiên.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nhóm nào trong cách đọc cho biết số nghìn?

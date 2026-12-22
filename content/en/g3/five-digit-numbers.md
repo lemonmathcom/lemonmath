@@ -179,6 +179,8 @@ So the largest number is $97\,530$ and the smallest is $30\,579$.
 - The number $100\,000=99\,999+1$ is read "one hundred thousand" and has six digits.
 - The number with more digits is greater. If the numbers have the same number of digits, look from left to right. The first pair that differs tells you which number is greater.
 
+Reading and writing five-digit numbers gets easy when you split them by place value. To compare, look at how many digits first, then check place by place.
+
 ## Practice
 
 **A question to start with.** Say the part before “thousand” slowly. How many tens of thousands and how many extra thousands do you hear?

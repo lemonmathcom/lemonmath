@@ -216,6 +216,8 @@ Máy tính cầm tay có chế độ giải phương trình bậc hai: bạn nh�
 - Bài toán thực tế: đối chiếu nghiệm với điều kiện của ẩn.
 Vậy mảnh vườn ở đầu bài giải được bằng đúng ba việc: lập phương trình, tính $\Delta$, rồi chọn nghiệm hợp với bài toán. Điều đáng nhớ nhất là $\Delta$ cho ta biết trước phương trình có mấy nghiệm. Bạn hãy luyện thêm vài bài để quen tay.
 
+Phương trình bậc hai có nhiều cách giải, từ đặt nhân tử chung đến dùng công thức nghiệm. Bạn thử chọn cách gọn nhất cho từng dạng, và nhớ kiểm tra lại nghiệm bằng cách thay vào phương trình.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Phương trình đầu thiếu số hạng bậc nào?

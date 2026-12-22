@@ -165,6 +165,8 @@ Vậy hàng rào dài $46$ m.
 - Để thử lại, em cộng độ dài từng cạnh một lần. Nhớ ghi đơn vị đo độ dài trong đáp số nhé.
 Quay lại sợi dây của Mai: đi hết một vòng quanh tấm thiệp chính là tính chu vi. Em làm thêm vài bài luyện tập bên dưới để quen tay nhé.
 
+Chu vi là độ dài đường bao quanh một hình. Em thử đo chu vi mặt bàn học của mình xem bao nhiêu nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em chọn một đỉnh rồi đi một vòng quanh tam giác. Em đi qua mấy cạnh?

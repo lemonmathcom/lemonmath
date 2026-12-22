@@ -169,6 +169,8 @@ If you are given the lateral surface area instead, divide by $4$ (not $6$) to ge
 - Always write the area with a square unit, for example $\text{cm}^2$.
 The opening question asked how much paper Nam needs to cover the box: that is the total surface area, the area of one face times the number of faces. Remember to count the faces you need, and practise a few more until it feels easy.
 
+A cube has six faces, all equal squares. The lateral area covers four faces, and the total surface area covers all six.
+
 ## Practice
 
 **A question to start with.** Does the lateral surface include the top and bottom of the box?

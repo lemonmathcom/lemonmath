@@ -151,6 +151,8 @@ Kiểm tra: $6+4=10$ lần. Cả hai màu đều xuất hiện, đúng với "c�
 - Ghi kết quả thử nghiệm bằng vạch kiểm đếm và bảng số liệu.
 Trong hộp của Mai chỉ có bi đỏ. Vì thế, Mai chắc chắn lấy được bi đỏ và không thể lấy được bi xanh. Em thử dùng cách suy nghĩ này với những chiếc hộp khác nhé.
 
+Có việc chắc chắn xảy ra, có việc không thể xảy ra, và có việc có thể xảy ra. Em thử nhìn quanh mình và tìm ví dụ cho mỗi loại nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em nhìn xem trong hộp có bi màu gì. Có viên nào khác màu không?

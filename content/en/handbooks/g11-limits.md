@@ -10,6 +10,8 @@ description: "Explore limits and continuity with four worked examples and ten pr
 
 Drop a ball from 5 m and suppose it bounces back to 80% of its previous height every time. In this model, can infinitely many bounces add up to a finite distance?
 
+The answer is yes, and the idea of a limit explains why. This guide covers limits of sequences, limits of functions and continuity.
+
 ## Key ideas
 
 :::theorem Basic limits and rules
@@ -53,6 +55,8 @@ If the function $y=f(x)$ is continuous on the closed interval $[a, b]$ and $f(a)
 
 ### Example 1. From a geometric series to a recurring decimal
 
+Use this when an infinite geometric series has a finite sum, as a recurring decimal does.
+
 :::example
 Find a) $1+\dfrac13+\dfrac19+\dfrac1{27}+\dots$; b) write $0.\dot6=0.666\dots$ as a fraction.
 
@@ -76,6 +80,8 @@ So a) the sum is $\dfrac32$; b) $0.\dot6=\dfrac23$.
 :::
 
 ### Example 2. Finding the speed of a falling object
+
+Instantaneous speed is a limit of average speeds over shorter and shorter intervals.
 
 :::example
 For a freely falling object with $s(t)=4.9t^2$ (metres), find the instantaneous velocity at $t=2$ seconds as the limit of the average velocity over $[2, 2+h]$ as $h\to0$.
@@ -101,6 +107,8 @@ So the instantaneous velocity of the object at $t=2$ seconds is $19.6$ m/s.
 :::
 
 ### Example 3. Checking continuity where two rules meet
+
+A function is continuous where its graph has no break, which you check by comparing the limit with the value.
 
 :::example
 Test the continuity of the function
@@ -131,6 +139,8 @@ So $f$ is continuous at $x=2$.
 :::
 
 ### Example 4. Comparing the leading powers in a limit
+
+For limits of rational functions, compare the leading powers of the top and the bottom.
 
 :::example
 Find $\lim\dfrac{4n^2-3n+1}{2n^2+5}$.

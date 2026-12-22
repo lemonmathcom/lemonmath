@@ -5,7 +5,7 @@ minutes: 120
 type: exam
 ---
 
-Không gì chuẩn bị cho kì thi tốt bằng chính việc ngồi làm một đề thi. Hãy cất máy tính vào ngăn bàn, đặt đồng hồ hai tiếng, và làm đề này một mạch. Em sẽ hiểu về tốc độ, khả năng tính nhẩm và thói quen của mình nhiều hơn một buổi tối đọc lại ghi chép.
+Không gì chuẩn bị cho kì thi tốt bằng chính việc ngồi làm một đề thi. Hãy cất máy tính vào ngăn bàn, đặt đồng hồ hai tiếng, và làm đề này một mạch. Bạn sẽ hiểu về tốc độ, khả năng tính nhẩm và thói quen của mình nhiều hơn một buổi tối đọc lại ghi chép.
 
 Đề theo dạng **Paper 2** của Cambridge IGCSE Mathematics (0580) cấp Extended: 2 giờ, **không dùng máy tính**, 100 điểm, số điểm ghi sau mỗi ý. Mọi câu hỏi đều do Lemonmath soạn; đây không phải câu hỏi thật của Cambridge, nhưng bám sát chương trình Extended và phong cách đề. Các con số được chọn để làm tay được hết, đúng như bài thi không máy tính thật đòi hỏi.
 

@@ -124,6 +124,8 @@ Tại $x=5$: $\displaystyle\sum\frac1n$, chuỗi điều hoà, phân kì. Tại 
 - radius / interval of convergence | bán kính / khoảng hội tụ
 :::
 
+Chuỗi là phần nhiều bạn thấy khó nhất ở BC, nhưng mỗi tiêu chuẩn hội tụ đều có dấu hiệu nhận biết riêng. Bạn nhớ kiểm tra riêng hai đầu mút khi tìm khoảng hội tụ.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Số mũ ở mẫu của từng chuỗi là bao nhiêu?

@@ -147,6 +147,8 @@ Mỗi đoạn dài $\dfrac{5}{12}:5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12
 - Thứ tự phép tính: ngoặc, nhân và chia, rồi cộng và trừ.
 - Em dùng phép tính ngược để tìm số chưa biết, rồi rút gọn và thử lại kết quả.
 
+Bài ôn gom lại bốn phép tính với phân số. Em nhớ quy đồng khi cộng trừ và đảo ngược phân số thứ hai khi chia nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Số dương nhỏ nhất chia hết cho cả hai mẫu là số nào?

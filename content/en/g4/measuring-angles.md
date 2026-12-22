@@ -203,6 +203,8 @@ Answer: $95^\circ$, an obtuse angle.
 - A full turn is $360^\circ$. Neighbouring hour marks on a clock are $30^\circ$ apart.
 - Add the sizes of two adjacent angles to find their total. To find a missing part, subtract the known part from the whole angle.
 
+Placing the protractor correctly is the most important step. Check whether the angle is smaller or bigger than a right angle to read the right scale.
+
 ## Practice
 
 **A question to start with.** Picture a right angle. Is the angle you were given wider or narrower?

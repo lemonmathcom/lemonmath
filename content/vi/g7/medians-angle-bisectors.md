@@ -211,6 +211,8 @@ Vậy $\widehat{BIC}=125^\circ$.
 - Trọng tâm cho thăng bằng; giao của ba phân giác cho khoảng cách bằng nhau đến ba cạnh.
 Quay lại hai câu hỏi đầu bài: ngón tay của Hoa đặt ở trọng tâm, còn cột đèn của bác Nam đặt ở giao điểm của ba đường phân giác. Hai điểm này hay bị lẫn, nên bạn nhớ giúp: trung tuyến chia đôi cạnh, phân giác chia đôi góc. Bạn làm thêm vài bài luyện tập để nhớ lâu hơn nhé.
 
+Ba đường trung tuyến hay ba đường phân giác luôn gặp nhau tại một điểm, và mỗi điểm ấy có một tính chất rất riêng. Vẽ hình cẩn thận bằng thước và compa sẽ giúp bạn thấy rõ những điều này.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trọng tâm chia trung tuyến thành hai đoạn theo tỉ lệ nào?

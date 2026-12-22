@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Hình chóp tam giác đều và hình chóp t�
 
 Một chiếc phễu có miệng vuông cạnh $30$ cm, sâu $40$ cm và thu về một đỉnh. Nếu bịt kín đầu phễu, bạn có thể rót vào đó bao nhiêu lít nước?
 
+Chiếc phễu ấy chính là một hình chóp tứ giác đều lộn ngược. Cẩm nang này giúp bạn nhận ra hình chóp đều và tính diện tích xung quanh, thể tích của nó.
+
 ## Kiến thức cần nhớ
 
 :::definition Hình chóp tam giác đều
@@ -31,6 +33,8 @@ Hình chóp có đáy là hình vuông và các mặt bên là những tam giác
 
 ### Dạng 1. Tính diện tích xung quanh và thể tích
 
+Bạn dùng dạng này khi đề cho đủ kích thước để tính diện tích xung quanh và thể tích.
+
 :::example
 Cho hình chóp tam giác đều $S.ABC$ có cạnh đáy bằng $6$ cm và trung đoạn bằng $2$ cm. Tính diện tích xung quanh, chiều cao và thể tích của hình chóp (làm tròn thể tích đến hàng phần mười).
 
@@ -50,6 +54,8 @@ Vậy $S_{xq}=18$ cm², chiều cao bằng $1$ cm và $V\approx5{,}2$ cm³.
 
 ### Dạng 2. Cho cạnh bên
 
+Khi đề cho cạnh bên, bạn thường cần định lí Pythagore để tìm trung đoạn hay chiều cao.
+
 :::example
 Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy $10$ cm và cạnh bên $13$ cm. Tính diện tích xung quanh và diện tích toàn phần của hình chóp.
 
@@ -67,6 +73,8 @@ Vậy $S_{xq}=240$ cm² và $S_{tp}=340$ cm².
 
 ### Dạng 3. Đối xứng
 
+Tính đối xứng của hình chóp đều giúp bạn biết những đoạn nào bằng nhau mà không cần đo.
+
 :::example
 Một hình chóp tứ giác đều có đáy cạnh $6$ cm và chiều cao $4$ cm. Tính diện tích toàn phần.
 
@@ -78,6 +86,8 @@ Trung đoạn bằng $\sqrt{4^2+3^2}=5$ cm. Bốn mặt bên có tổng diện t
 :::
 
 ### Dạng 4. Hình chóp tam giác đều. Hình chóp tứ giác đều
+
+Bạn nên phân biệt rõ hình chóp tam giác đều với hình chóp tứ giác đều trước khi chọn công thức.
 
 :::example
 Cho hình chóp tam giác đều có cạnh đáy $8$ cm và trung đoạn $3$ cm. Tính diện tích xung quanh.

@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Số thực, căn bậc hai số học và giá 
 
 Không dùng máy tính, bạn có thể đặt $-\sqrt{30}$ vào đúng khoảng giữa hai số nguyên liên tiếp trên trục số không?
 
+Chỉ cần biết hai số chính phương đứng hai bên, bạn đã đặt được căn bậc hai lên trục số. Cẩm nang này mở rộng từ số hữu tỉ sang số vô tỉ và số thực, để mọi điểm trên trục số đều có tên gọi.
+
 ## Kiến thức cần nhớ
 
 Giá trị tuyệt đối $|x|$ là khoảng cách từ điểm $x$ tới gốc trên trục số. Khi $x\ge0$ thì $|x|=x$, còn khi $x<0$ thì $|x|=-x$.
@@ -43,6 +45,8 @@ $$\mathbb{R}=\mathbb{Q}\cup\mathbb{I},\qquad \mathbb{N}\subset\mathbb{Z}\subset\
 ## Bốn dạng toán và ví dụ
 
 ### Dạng 1. Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học
+
+Bạn dùng dạng này khi cần phân biệt số thập phân vô hạn tuần hoàn với số vô tỉ, và ước lượng căn bậc hai.
 
 :::example
 Mỗi số sau là số hữu tỉ hay số vô tỉ?
@@ -78,6 +82,8 @@ Vậy a), b), d) hữu tỉ; c) vô tỉ.
 
 ### Dạng 2. Tập hợp các số thực
 
+Tập hợp số thực lấp đầy trục số, nên mọi phép so sánh và sắp xếp đều làm được trên đó.
+
 :::example
 Tìm hai số nguyên liên tiếp sao cho mỗi số sau nằm giữa chúng:
 
@@ -108,6 +114,8 @@ Vậy a) $4$ và $5$; b) $7$ và $8$; c) $-6$ và $-5$.
 
 ### Dạng 3. Nhận biết loại số thập phân
 
+Chỉ cần nhìn mẫu số của phân số tối giản, bạn đã biết số thập phân sẽ hữu hạn hay tuần hoàn.
+
 :::example
 Không thực hiện phép chia, hãy cho biết phân số nào viết được thành số thập phân hữu hạn, phân số nào thành số thập phân vô hạn tuần hoàn:
 
@@ -137,6 +145,8 @@ Vậy hữu hạn: a), c), d); vô hạn tuần hoàn: b).
 :::
 
 ### Dạng 4. Phân loại các số
+
+Khi phân loại số, bạn đi từ tập nhỏ đến tập lớn để không xếp nhầm một số vào sai tập hợp.
 
 :::example
 Trong các số sau, số nào là số hữu tỉ, số nào là số vô tỉ?

@@ -148,6 +148,8 @@ Vậy chữ $L$ có góc vuông, chữ $V$ không có.
 - Đừng chỉ nhìn bằng mắt; hãy dùng ê-ke.
 Bây giờ em thử kiểm tra góc tờ giấy và góc quyển vở. Đặt đỉnh góc vuông của ê-ke đúng vào từng góc. Cả hai cạnh có khớp không?
 
+Góc vuông có ở khắp nơi: góc sách, góc bảng, góc cửa sổ. Em dùng ê-ke để kiểm tra một góc có vuông hay không nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai cạnh của góc cùng xuất phát từ điểm nào?

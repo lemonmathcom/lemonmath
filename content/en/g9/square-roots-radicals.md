@@ -168,6 +168,8 @@ So $P=2$ for every $x<3$.
 - $\sqrt{A}$ is defined $\iff A\ge0$.
 Back to the drying yard: when the area is a familiar perfect square, as in the first question, the side is a whole number; when it is not, we use the square root and a calculator for an approximate value. The one thing to remember is that the principal square root is never negative. The practice problems below will make it familiar.
 
+A positive number has two square roots but only one principal square root, a distinction worth keeping clear. A square root expression only makes sense when the expression under it is not negative, so state that condition first.
+
 ## Practice
 
 **A question to start with.** How do the squares of opposite numbers compare?

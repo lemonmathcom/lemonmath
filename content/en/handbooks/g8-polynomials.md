@@ -10,6 +10,8 @@ description: "Explore polynomials in several variables with four worked examples
 
 Can a long expression full of $x$ and $y$ have the same value for every pair of numbers you choose? In the ninth practice problem, look for terms that cancel as soon as you remove the brackets.
 
+The secret is to simplify before you substitute anything. This guide helps you work neatly with monomials, polynomials in several variables and the operations on them.
+
 ## Key ideas
 
 :::definition Monomial
@@ -61,6 +63,8 @@ Let $A$ and $B$ be monomials with $B\neq0$. We say that $A$ is **divisible** by 
 
 ### Example 1. Reading the coefficient and degree of a monomial
 
+Use this to read the coefficient, variables and degree of a monomial.
+
 :::example
 For the monomial $-4x^3yz^2$, give:
 
@@ -92,6 +96,8 @@ So the coefficient is $-4$, the variable part is $x^3yz^2$ and the degree is $6$
 
 ### Example 2. Adding and subtracting polynomials
 
+Adding and subtracting polynomials is really collecting like terms, so arrange them first.
+
 :::example
 Let $M=x^2+2xy-y^2$ and $N=3x^2-xy+2y^2$. Find $M+N$ and $M-N$.
 
@@ -113,6 +119,8 @@ So $M+N=4x^2+xy+y^2$ and $M-N=-2x^2+3xy-3y^2$.
 :::
 
 ### Example 3. Dividing each term by a monomial
+
+When dividing by a monomial, work through one term at a time so nothing is missed.
 
 :::example
 Carry out the divisions:
@@ -146,6 +154,8 @@ So a) $-3x^2y$; b) $3x^3y^2-2xy+1$; c) $4x^2-2x+3$.
 :::
 
 ### Example 4. Which expressions are monomials?
+
+Before calculating, decide which expressions are monomials and which are not.
 
 :::example
 Of the expressions $5$, $-x^2y$, $2x+3$, $\dfrac{4}{y}$, $\dfrac{1}{3}xy^2$, which are monomials?

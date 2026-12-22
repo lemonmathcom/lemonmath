@@ -198,6 +198,8 @@ After solving $e^{2x-1}=5$, put your rounded $x$ back into $e^{2x-1}$: you shoul
 - power law | quy luật luỹ thừa
 :::
 
+Exponentials and logarithms are two sides of one idea, so switching between them soon becomes second nature. When you see exponential data, try taking logs to turn it into a straight line.
+
 ## Similar exercises
 
 :::exercise Two equations with e and ln

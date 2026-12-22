@@ -147,6 +147,8 @@ Trước khi chốt đáp án, bạn hãy tự hỏi: mình đang tính phần t
 - complex number, imaginary unit | số phức, đơn vị ảo
 :::
 
+Phần trăm, tỉ lệ và đơn vị xuất hiện khắp đề ACT, kể cả trong câu tưởng là hình học. Bạn nhớ dùng hệ số nhân cho các bài tăng giảm phần trăm để tính nhanh và chính xác.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Thuế được tính trên giá nào?

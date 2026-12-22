@@ -118,6 +118,8 @@ So the longest day has $15.0$ hours of daylight, $6$ months after the start of t
 - domain | tập xác định
 :::
 
+Choosing the right model is the key skill in IB AI. Look at the shape of the data and the context first, then decide between linear, quadratic and exponential.
+
 ## Similar exercises
 
 **A question to start with.** How much do the plans differ in cost and data?

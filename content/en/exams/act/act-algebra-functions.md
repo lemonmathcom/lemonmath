@@ -148,6 +148,8 @@ Reading the question once more before you choose an answer catches most of these
 - logarithm | logarit
 :::
 
+Algebra and functions appear in a great many ACT Math questions, so this is a good place to gain marks. When you are stuck, try substituting the answer choices, which is both quick and reliable.
+
 ## Similar exercises
 
 **A question to start with.** What sign does the coefficient of the unknown have?

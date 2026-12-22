@@ -126,6 +126,8 @@ So the path is $\dfrac{4}{15}$ of the garden.
 - Finally, simplify the answer to its simplest form.
 - To find the fraction of cake left, subtract the fraction eaten from $1$.
 
+With different denominators, find a common one first, then add or subtract as usual. When you finish, remember to simplify.
+
 ## Practice
 
 **A question to start with.** What’s the smallest positive whole number divisible by both denominators?

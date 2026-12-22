@@ -10,6 +10,8 @@ description: "Explore linear equations and word problems with four worked exampl
 
 One bicycle hire plan costs 30,000 đồng plus 5,000 đồng an hour. Another costs 10,000 đồng plus 7,000 đồng an hour. How long would you need to ride for the bills to match?
 
+Problems like this become a single linear equation once you choose the right unknown. This guide helps you solve linear equations in one unknown and set them up from problems written in words.
+
 ## Key ideas
 
 Choose a variable and its unit, state its constraints, then express the remaining quantities in terms of it. Equate two expressions for the same quantity. Test the solution against both the constraints and the original situation.
@@ -28,6 +30,8 @@ A value of $x$ that makes both sides equal is called a **solution** of the equat
 ## Worked examples
 
 ### Example 1. Clearing fractions in a linear equation
+
+Use this when an equation contains fractions that are easiest to clear first.
 
 :::example
 Solve the equation $\dfrac{2x-1}{3}-\dfrac{x+2}{4}=1$.
@@ -49,6 +53,8 @@ So the equation has the solution $x=\dfrac{22}{5}$.
 
 ### Example 2. Working backwards from a sale price
 
+Working backwards from a sale price is a classic case of setting up an equation from words.
+
 :::example
 An item is discounted by $15\%$, and the price after the discount is $255\,000$ đồng. Find the original price of the item.
 
@@ -68,6 +74,8 @@ So the original price is $300\,000$ đồng.
 :::
 
 ### Example 3. Recognising a linear equation in one unknown
+
+Before solving, check which equations really are linear in one unknown.
 
 :::example
 Which of these equations are linear equations in one unknown?
@@ -100,6 +108,8 @@ So a) and d) are linear equations in one unknown.
 :::
 
 ### Example 4. Finding a garden’s dimensions from its perimeter
+
+The garden problem is a complete example of going from an everyday situation to an equation.
 
 :::example
 A rectangular garden has perimeter $60$ m, and its length is $6$ m more than its width. Find the length and the width.

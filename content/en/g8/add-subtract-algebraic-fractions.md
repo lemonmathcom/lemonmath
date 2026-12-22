@@ -163,6 +163,8 @@ So the two taps together fill the tank in $3.6$ hours ($3$ hours $36$ minutes).
 - Opposite denominators (like $x-1$ and $1-x$): change the signs of one fraction first.
 - After calculating, always simplify the result if possible.
 
+Adding and subtracting algebraic fractions needs a common denominator just like ordinary fractions, so factorise the denominators first. When subtracting, change the sign of every term in the second numerator, which is the easiest place to slip.
+
 ## Practice
 
 **A question to start with.** Do the first two rational expressions share a denominator?

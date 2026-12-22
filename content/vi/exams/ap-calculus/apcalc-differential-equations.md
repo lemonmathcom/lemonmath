@@ -143,6 +143,8 @@ Mục tiêu từ đầu đến cuối vẫn là một: từ tốc độ thay đ�
 - logistic growth, carrying capacity | tăng trưởng logistic, sức chứa
 :::
 
+Tách biến là kĩ thuật chính, còn trường hướng giúp bạn nhìn thấy nghiệm trước khi tính. Bạn nhớ dùng điều kiện ban đầu để tìm hằng số ngay sau khi lấy tích phân.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Muốn tách biến, bạn cần chuyển thừa số nào sang vế kia?

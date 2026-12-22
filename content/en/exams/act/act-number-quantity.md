@@ -147,6 +147,8 @@ Before you settle on an answer, ask yourself: a percentage of which quantity, an
 - complex number, imaginary unit | số phức, đơn vị ảo
 :::
 
+Percentages, ratios and units appear all over the ACT, even in questions that look like geometry. Use multipliers for percentage change to work quickly and accurately.
+
 ## Similar exercises
 
 **A question to start with.** Which price is used to calculate the tax?

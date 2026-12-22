@@ -146,6 +146,8 @@ Suppose a shop arranges $38$ boxes of pens, with $25$ pens in each box. How many
 - Distributive property: $a\times(b+c)=a\times b+a\times c$ and $a\times(b-c)=a\times b-a\times c$.
 - Division: $a\div b$ with $b\ne0$; exact when $a=b\times q$; with remainder when $a=b\times q+r$ and $0<r<b$.
 
+The familiar properties of operations are shortcuts that let you calculate quickly and still be sure. Whenever you meet a long string of calculations, pause to see whether any pair of numbers makes a round total.
+
 ## Practice
 
 **A question to start with.** Try pairing up the terms. Which pairs add up to a multiple of a hundred?

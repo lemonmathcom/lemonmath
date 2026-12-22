@@ -125,6 +125,8 @@ Vậy số liền sau của $69\,999$ là $70\,000$, số liền trước của 
 - Số có nhiều chữ số hơn thì lớn hơn. Nếu hai số có cùng số chữ số, em so từ trái sang phải đến hàng đầu tiên có chữ số khác nhau.
 Quay lại hai thư viện ở đầu bài, em thử chỉ ra hàng giúp mình biết trường nào có nhiều sách hơn. Nếu chỉ nhìn chữ số cuối cùng thì em sẽ kết luận thế nào?
 
+Em đã đọc, viết và so sánh được các số đến 100 000 rồi đấy. Bài ôn này giúp em vững vàng trước khi sang số lớn hơn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em thử che ba chữ số cuối. Phần còn lại cho biết có bao nhiêu nghìn?

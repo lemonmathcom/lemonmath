@@ -182,6 +182,8 @@ So the solutions are $x=\dfrac{\pi}{3}+k2\pi$ and $x=\dfrac{2\pi}{9}+\dfrac{k2\p
 - In degrees, replace $2\pi$ by $360^\circ$ and $\pi$ by $180^\circ$; never mix the two units.
 - To pick solutions in an interval, try values of $k$ in turn and check.
 
+A basic trigonometric equation usually has a whole family of solutions repeating with the period. Check first that a solution exists, then write out every family of solutions.
+
 ## Practice
 
 **A question to start with.** Which half of the unit circle has negative vertical coordinates?

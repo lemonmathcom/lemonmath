@@ -10,6 +10,8 @@ description: "Explore linear functions and their graphs with four worked example
 
 A car park charges 12,000 đồng on entry and another 4,000 đồng per hour. Where can you see each charge on a graph of cost against time?
 
+Every part of that price shows up somewhere on the graph, which is exactly the idea behind this chapter. The guide moves from what a function is to linear functions, their graphs and their gradients.
+
 ## Key ideas
 
 :::definition Function
@@ -50,6 +52,8 @@ Let $d: y=ax+b$ and $d': y=a'x+b'$ be two lines.
 
 ### Example 1. Testing whether a point lies on a line
 
+Use this to check whether a point lies on a graph by substituting its coordinates.
+
 :::example
 Which of the points $A(1, 2)$, $B(2, 2)$, $C(0, 3)$, $D(-1, 4)$ lie on the graph of $y=-x+3$?
 
@@ -78,6 +82,8 @@ So $A$, $C$, $D$ lie on the graph of $y=-x+3$.
 
 ### Example 2. Drawing a line through its intercepts
 
+The graph of a linear function is a straight line, so two points are all you need.
+
 :::example
 Draw the graph of $y=2x+6$ using its two intercepts.
 
@@ -101,6 +107,8 @@ So the graph of $y=2x+6$ is the straight line $PQ$ through $P(0, 6)$ and $Q(-3, 
 :::
 
 ### Example 3. Plotting a line with a fractional gradient
+
+The gradient tells you how steep a line is and which way it slopes, even when it is a fraction.
 
 :::example
 Draw the graph of $y=\dfrac{x}{2}+1$.
@@ -131,6 +139,8 @@ So the graph of $y=\dfrac{x}{2}+1$ is the line through the points $(0, 1)$ and $
 :::
 
 ### Example 4. When does a table define a function?
+
+When a function is given as a table, check that every input has exactly one output.
 
 :::example
 In each table, is $y$ a function of $x$?

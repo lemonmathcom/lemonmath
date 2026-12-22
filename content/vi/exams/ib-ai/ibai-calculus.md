@@ -126,6 +126,8 @@ Vậy diện tích ước lượng là $9{,}0\text{ m}^2$, chọn đáp án **B*
 - trapezoidal rule | quy tắc hình thang
 :::
 
+Giải tích ứng dụng tập trung vào ý nghĩa của đạo hàm và tích phân trong tình huống thực tế. Bạn luôn kèm đơn vị và diễn giải kết quả bằng lời nhé.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Số hạng nào biến mất khi lấy đạo hàm?

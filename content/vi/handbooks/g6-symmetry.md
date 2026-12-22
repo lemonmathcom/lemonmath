@@ -10,6 +10,8 @@ description: "Toán lớp 6 • Tính đối xứng của hình phẳng. Học q
 
 Một hoa văn gồm đúng $17$ chấm và có tâm đối xứng $O$. Chưa nhìn hình, bạn có biết ngay tại $O$ có chấm nào không?
 
+Câu hỏi nghe như đố mẹo, nhưng lời giải lại đến từ một tính chất rất gọn của tâm đối xứng. Cẩm nang này giúp bạn nhận ra trục đối xứng và tâm đối xứng trong chữ cái, hình học và cả những hình cắt giấy quen thuộc.
+
 ## Kiến thức cần nhớ
 
 :::definition Trục đối xứng
@@ -23,6 +25,8 @@ Nếu có một điểm $O$ sao cho khi quay hình nửa vòng quanh $O$, hình 
 ## Bốn dạng toán và ví dụ
 
 ### Dạng 1. Đối xứng của các chữ cái
+
+Bạn dùng dạng này khi cần kiểm tra nhanh xem một chữ cái gấp đôi hay quay nửa vòng có trùng khít với chính nó không.
 
 :::example
 Xét các chữ cái in hoa, nét thẳng đơn giản: A, H, N, T, Z.
@@ -50,6 +54,8 @@ Vậy a) các chữ A, T, H có trục đối xứng; b) các chữ H, N, Z có 
 
 ### Dạng 2. Tâm đối xứng của hình bình hành
 
+Hình bình hành có tâm đối xứng là giao điểm hai đường chéo, một tính chất bạn sẽ dùng rất nhiều về sau.
+
 :::example
 Cho hình bình hành $ABCD$ có tâm đối xứng $O$, biết $AC=10$ cm và $BD=6$ cm.
 
@@ -74,6 +80,8 @@ Vậy $OA=5$ cm và $OB=3$ cm.
 
 ### Dạng 3. Đối xứng của lục giác đều
 
+Lục giác đều có nhiều trục đối xứng hơn ta tưởng, nên bạn hãy tìm chúng một cách có thứ tự.
+
 :::example
 Cho lục giác đều $ABCDEF$ có ba đường chéo chính cắt nhau tại $O$.
 
@@ -97,6 +105,8 @@ Vậy lục giác đều có $6$ trục đối xứng, có tâm đối xứng $O
 :::
 
 ### Dạng 4. Gấp giấy cắt hình
+
+Bài gấp giấy cắt hình giúp bạn hình dung đối xứng bằng tay, trước khi phải vẽ ra trên giấy.
 
 :::example
 Bạn Mai gấp đôi một tờ giấy rồi cắt một hình thang vuông sát nếp gấp: cạnh nằm trên nếp gấp dài $5$ cm và vuông góc với hai đáy; hai đáy dài $3$ cm và $7$ cm. Khi mở tờ giấy ra, Mai được hình gì? Tính diện tích của hình đó.

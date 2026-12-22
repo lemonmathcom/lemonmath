@@ -122,6 +122,8 @@ A **cumulative frequency** graph plots the running total against the upper end o
 - median / quartile / interquartile range | trung vị / tứ phân vị / khoảng tứ phân vị
 :::
 
+IGCSE probability and statistics questions usually give data in tables or diagrams. Check whether it is with or without replacement, and that each set of branches adds to one.
+
 ## Similar exercises
 
 **A question to start with.** Does swapping two different die scores give a different ordered outcome?

@@ -140,6 +140,8 @@ Bạn gõ biểu thức ban đầu thành một dòng `y=`, mỗi phương án t
 - phân thức | rational expression
 :::
 
+Biểu thức tương đương kiểm tra xem bạn biến đổi đại số có chắc tay hay không. Khi không chắc, bạn thử thay một giá trị nhỏ vào cả hai biểu thức để so sánh.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Số mũ ngoài ngoặc tác động lên những thừa số nào?

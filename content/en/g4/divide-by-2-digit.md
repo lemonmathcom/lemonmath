@@ -165,6 +165,8 @@ So at most $28$ pieces can be cut, with $20$ cm of rope left over. The remainder
 - The remainder is always less than the divisor. Check: $\text{quotient}\times\text{divisor}+\text{remainder}=\text{dividend}$.
 - Think about what the remainder means. If some passengers still need seats, for example, count one more vehicle.
 
+Dividing by a two-digit number means estimating at each step. If your guess is off, that is fine: just adjust it a little.
+
 ## Practice
 
 **A question to start with.** Starting on the left, how many digits do you need to reach or exceed the divisor?

@@ -3863,6 +3863,70 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "b6495034f5f5f416287bb03d7a049c099e5277c8"
+  },
+  "2s3epf": {
+   "grade": 9,
+   "title": "Đề kiểm tra giữa học kì II môn Toán 9 năm học 2025–2026 – Trường THCS Chu Văn An",
+   "source": "Trường THCS Chu Văn An",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "9e0dfb97e0f0398d5fa4fa70494a1cb64a3bdb9b"
+  },
+  "w7xlml": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 7 năm học 2025–2026 – Trường THCS Phước Thạnh",
+   "source": "Trường THCS Phước Thạnh",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "2fe586eef4656324dc42d0f8256ae8903eb01408"
+  },
+  "ooxxlo": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 8 năm học 2025–2026 – Trường THCS Chu Văn An",
+   "source": "Trường THCS Chu Văn An",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "c055b203434cde888b264a2c83eabfa0777a2502"
+  },
+  "cxxx7r": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 8 năm học 2025–2026 – Trường THCS Nậm Mòn",
+   "source": "Trường THCS Nậm Mòn",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "8652bed7bba8378f3372bf44f7cdbcb12a68fa30"
+  },
+  "uki4je": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 7 năm học 2025–2026 – Trường THCS Hát Môn",
+   "source": "Trường THCS Hát Môn",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "7d4940e1d8ba7664185c382494843b1db59c05a8"
+  },
+  "4mofid": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 7 năm học 2024–2025 – Trường THCS Mỹ Tiến",
+   "source": "Trường THCS Mỹ Tiến",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "8ad99be2083aaddff7387e6637c26e11792a817b"
+  },
+  "scqeo4": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 8 năm học 2025–2026 – Trường THCS Phương Đông",
+   "source": "Trường THCS Phương Đông",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "1cda8ed87b439ffd2fd4aa17afeb7305c6ad4082"
+  },
+  "kjjosk": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 9 năm học 2024–2025 – Trường THCS Mỹ Tiến",
+   "source": "Trường THCS Mỹ Tiến",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "072020942d8abb570db8c142ffeb4eb0462ebe43"
   }
  },
  "questions": [
@@ -52783,6 +52847,615 @@
    "answer": "D",
    "solution": "Vì $13$ là số nguyên tố nên các ước nguyên của $-13$ gồm $-1; 1; -13; 13$.",
    "lesson": "g6/multiplying-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2s3epf",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Điểm đối xứng với điểm $(-1;3)$ qua trục $Oy$ là điểm nào?",
+   "options": [
+    "$(1;3)$",
+    "$(-1;-3)$",
+    "$(1;-3)$",
+    "$(-1;3)$"
+   ],
+   "answer": "A",
+   "solution": "Đổi dấu hoành độ và giữ nguyên tung độ ta được $(1;3)$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2s3epf",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Xác định các hệ số $a,b,c$ của phương trình $x^2-4x+3=0$.",
+   "options": [
+    "$a=1,b=4,c=3$",
+    "$a=-1,b=-4,c=3$",
+    "$a=1,b=-4,c=3$",
+    "$a=1,b=-4,c=-3$"
+   ],
+   "answer": "C",
+   "solution": "So sánh với $ax^2+bx+c=0$ ta được $a=1,b=-4,c=3$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2s3epf",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Cho phương trình $x^2-6x+9=0$. Khẳng định nào sau đây đúng?",
+   "options": [
+    "Phương trình có nghiệm kép.",
+    "Phương trình vô nghiệm.",
+    "Phương trình có hai nghiệm phân biệt.",
+    "Phương trình có vô số nghiệm."
+   ],
+   "answer": "A",
+   "solution": "Ta có $(x-3)^2=0$ nên phương trình có nghiệm kép $x=3$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "2s3epf",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Đa giác đều",
+   "variant": false,
+   "prompt": "Tổng số đo các góc trong của một lục giác đều là bao nhiêu?",
+   "options": [
+    "$180^\\circ$",
+    "$120^\\circ$",
+    "$360^\\circ$",
+    "$720^\\circ$"
+   ],
+   "answer": "D",
+   "solution": "Tổng số đo các góc trong là $(6-2)\\cdot180^\\circ=720^\\circ$.",
+   "lesson": "g9/regular-polygons",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w7xlml",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Nếu $\\frac{x}{6}=\\frac{y}{10}=\\frac{z}{8}$ thì $x,y,z$ lần lượt tỉ lệ với các số nào?",
+   "options": [
+    "$6;8;10$",
+    "$8;10;6$",
+    "$6;10;8$",
+    "$8;6;10$"
+   ],
+   "answer": "C",
+   "solution": "Các mẫu số tương ứng với $x,y,z$ lần lượt là $6,10,8$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w7xlml",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Biểu thức nào là đơn thức một biến?",
+   "options": [
+    "$2026x^2$",
+    "$7x+y$",
+    "$xy^2-\\frac{1}{3}$",
+    "$x^2y$"
+   ],
+   "answer": "A",
+   "solution": "Biểu thức $2026x^2$ là tích của một số với một lũy thừa của biến duy nhất $x$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w7xlml",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Hệ số cao nhất của đa thức $4x^3+7x^2-5x+3$ là bao nhiêu?",
+   "options": [
+    "$3$",
+    "$7$",
+    "$-5$",
+    "$4$"
+   ],
+   "answer": "D",
+   "solution": "Hạng tử có bậc cao nhất là $4x^3$ nên hệ số cao nhất là $4$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w7xlml",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Sắp xếp đa thức $Q(x)=4x^2+7-9x^3$ theo lũy thừa giảm dần của biến.",
+   "options": [
+    "$Q(x)=-9x^3+4x^2+7$",
+    "$Q(x)=9x^3+4x^2+7$",
+    "$Q(x)=7+4x^2-9x^3$",
+    "$Q(x)=7+4x^2+9x^3$"
+   ],
+   "answer": "A",
+   "solution": "Viết các hạng tử theo thứ tự bậc $3,2,0$ ta được $Q(x)=-9x^3+4x^2+7$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w7xlml",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+   "variant": false,
+   "prompt": "Cho $\\triangle ABC=\\triangle HIK$. Khẳng định nào sau đây sai?",
+   "options": [
+    "$AB=HI$",
+    "$AC=HK$",
+    "$\\widehat C=\\widehat K$",
+    "$\\widehat A=\\widehat K$"
+   ],
+   "answer": "D",
+   "solution": "Theo thứ tự các đỉnh tương ứng, $A$ ứng với $H$ và $C$ ứng với $K$, nên không thể kết luận góc $A$ bằng góc $K$.",
+   "lesson": "g7/congruent-triangles-sss",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w7xlml",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Làm quen với biến cố",
+   "variant": false,
+   "prompt": "Trong hộp có 4 viên bi đỏ và 3 viên bi xanh. Lấy ngẫu nhiên hai viên bi cùng lúc. Biến cố lấy được hai viên bi đỏ là biến cố gì?",
+   "options": [
+    "Chắc chắn",
+    "Ngẫu nhiên",
+    "Không thể",
+    "Không ngẫu nhiên"
+   ],
+   "answer": "B",
+   "solution": "Có thể lấy được hai viên đỏ, nhưng cũng có thể lấy được một viên đỏ và một viên xanh. Do đó đây là biến cố ngẫu nhiên.",
+   "lesson": "g7/intro-to-events",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "w7xlml",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Làm quen với xác suất của biến cố",
+   "variant": false,
+   "prompt": "Một đội múa có 6 bạn nữ và 3 bạn nam. Chọn ngẫu nhiên một bạn để phỏng vấn. Mỗi bạn có cùng khả năng được chọn. Xác suất chọn được bạn nữ là bao nhiêu?",
+   "options": [
+    "$1$",
+    "$\\frac{6}{9}$",
+    "$\\frac{1}{9}$",
+    "$0$"
+   ],
+   "answer": "B",
+   "solution": "Có $6$ bạn nữ trong tổng số $6+3=9$ bạn nên xác suất là $\\frac{6}{9}$.",
+   "lesson": "g7/intro-to-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{3}{x+4}\\cdot\\frac{x+4}{2}$ với $x\\ne-4$ là gì?",
+   "options": [
+    "$\\frac{3x}{2}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{7}{6}$"
+   ],
+   "answer": "B",
+   "solution": "Rút gọn nhân tử chung $x+4$ ở tử và mẫu ta được $\\frac{3}{2}$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\frac{x+3}{x-1}$ là gì?",
+   "options": [
+    "$x\\ne1$",
+    "$x\\ne-1$",
+    "$x\\ne3$",
+    "$x\\ne-3$"
+   ],
+   "answer": "A",
+   "solution": "Mẫu số phải khác $0$ nên $x-1\\ne0$, tức là $x\\ne1$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình bậc nhất một ẩn có dạng nào?",
+   "options": [
+    "$ax+b=0$ với $a\\ne0$",
+    "$ax+b=0$ với $a=0$",
+    "$ax^2+b=0$ với $a\\ne0$",
+    "$ax+by=0$ với $a\\ne0$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, phương trình bậc nhất một ẩn có dạng $ax+b=0$ với $a\\ne0$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Hàm số $y=5x-1$ là hàm số bậc nhất có các hệ số $a$ và $b$ bằng bao nhiêu?",
+   "options": [
+    "$a=5;b=1$",
+    "$a=5;b=-1$",
+    "$a=1;b=-5$",
+    "$a=x;b=-1$"
+   ],
+   "answer": "B",
+   "solution": "So sánh với $y=ax+b$ ta được $a=5$ và $b=-1$.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Chọn phát biểu đúng về định lí Pythagore trong tam giác vuông.",
+   "options": [
+    "Bình phương cạnh huyền bằng tổng các bình phương của hai cạnh góc vuông.",
+    "Cạnh huyền bằng cạnh góc vuông.",
+    "Bình phương cạnh huyền bằng bình phương cạnh góc vuông.",
+    "Bình phương cạnh huyền bằng bình phương của tổng hai cạnh góc vuông."
+   ],
+   "answer": "A",
+   "solution": "Với cạnh huyền $c$ và hai cạnh góc vuông $a,b$, định lí Pythagore cho $c^2=a^2+b^2$.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cxxx7r",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hình thoi và hình vuông",
+   "variant": false,
+   "prompt": "Hình thoi cần thêm điều kiện nào để trở thành hình vuông?",
+   "options": [
+    "Hai đường chéo vuông góc.",
+    "Hai đường chéo bằng nhau.",
+    "Hai cạnh kề bằng nhau.",
+    "Hai cạnh bằng nhau."
+   ],
+   "answer": "B",
+   "solution": "Hình thoi có hai đường chéo bằng nhau cũng là hình chữ nhật, nên là hình vuông.",
+   "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uki4je",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Số vô tỉ và số hữu tỉ được gọi chung là gì?",
+   "options": [
+    "Số tự nhiên",
+    "Số thập phân",
+    "Số nguyên",
+    "Số thực"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp số thực gồm tất cả các số hữu tỉ và các số vô tỉ.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uki4je",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Giá trị của $\\sqrt{100}$ là bao nhiêu?",
+   "options": [
+    "$-10$",
+    "$10$",
+    "$-100$",
+    "$100$"
+   ],
+   "answer": "B",
+   "solution": "Vì $10^2=100$ và $10$ không âm nên $\\sqrt{100}=10$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{-4}{3}\\cdot 1\\frac{5}{8}$ là gì?",
+   "options": [
+    "$\\frac{13}{12}$",
+    "$-\\frac{13}{12}$",
+    "$-2\\frac{1}{6}$",
+    "$2\\frac{1}{6}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $-\\frac{4}{3}\\cdot\\frac{13}{8}=-\\frac{13}{6}=-2\\frac{1}{6}$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Số nguyên $n$ thỏa mãn $\\left(\\frac{8}{27}\\right)^n=\\left(\\frac{2}{3}\\right)^{12}$ là bao nhiêu?",
+   "options": [
+    "$n=12$",
+    "$n=8$",
+    "$n=4$",
+    "$n=6$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\frac{8}{27}=\\left(\\frac{2}{3}\\right)^3$ nên $3n=12$, suy ra $n=4$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Làm tròn số $35{,}3256$ với độ chính xác $0{,}05$ ta được số nào?",
+   "options": [
+    "$35{,}3$",
+    "$35{,}33$",
+    "$35{,}32$",
+    "$35{,}325$"
+   ],
+   "answer": "A",
+   "solution": "Làm tròn đến hàng phần mười. Chữ số hàng phần trăm là $2<5$ nên kết quả là $35{,}3$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Tam giác $ABC$ có $\\widehat A=60^\\circ$ và $\\widehat B=35^\\circ$. Số đo góc $C$ là bao nhiêu?",
+   "options": [
+    "$85^\\circ$",
+    "$80^\\circ$",
+    "$95^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Tổng ba góc trong tam giác bằng $180^\\circ$ nên $\\widehat C=180^\\circ-60^\\circ-35^\\circ=85^\\circ$.",
+   "lesson": "g7/triangle-angle-sum",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Giá trị của $x$ trong đẳng thức $\\frac{-1}{5}=\\frac{x}{-15}$ là bao nhiêu?",
+   "options": [
+    "$75$",
+    "$-3$",
+    "$3$",
+    "$-75$"
+   ],
+   "answer": "C",
+   "solution": "Nhân hai vế với $-15$ ta được $x=(-15)\\cdot\\frac{-1}{5}=3$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "scqeo4",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Đa thức. Phép cộng và phép trừ đa thức",
+   "variant": false,
+   "prompt": "Đa thức $A = 2x - 3y$ tại $x = 1, y = -3$ có giá trị là",
+   "options": [
+    "$8$",
+    "$-8$",
+    "$11$",
+    "$-11$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 1, y = -3$ vào $A$: $A = 2(1) - 3(-3) = 2 + 9 = 11$.",
+   "lesson": "g8/polynomials-several-variables",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kjjosk",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Biểu thức $\\sqrt{\\frac{2024}{x-5}}$ có nghĩa khi",
+   "options": [
+    "$x\\ge 5$.",
+    "$x\\le 5$.",
+    "$x>-5$.",
+    "$x>5$."
+   ],
+   "answer": "D",
+   "solution": "Vì $2024>0$, biểu thức có nghĩa khi $x-5>0$, tức là $x>5$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kjjosk",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai",
+   "variant": false,
+   "prompt": "Rút gọn biểu thức $\\sqrt{4a^2b^2}$ (với $a\\ge 0; b<0$) ta được",
+   "options": [
+    "$2ab$.",
+    "$-2ab$.",
+    "$-16ab$.",
+    "$16ab$."
+   ],
+   "answer": "B",
+   "solution": "$\\sqrt{4a^2b^2}=2|ab|=-2ab$ vì $ab\\le 0$.",
+   "lesson": "g9/simplifying-root-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kjjosk",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+   "variant": false,
+   "prompt": "Hệ phương trình $\\begin{cases}3x+2y=7\\\\2x-3y=-4\\end{cases}$ có nghiệm $(x_0;y_0)$, khi đó $2x_0-3y_0$ có giá trị bằng",
+   "options": [
+    "$3$.",
+    "$4$.",
+    "$-4$.",
+    "$0$."
+   ],
+   "answer": "C",
+   "solution": "Từ phương trình thứ hai, $2x_0-3y_0=-4$.",
+   "lesson": "g9/simultaneous-equations-intro",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "kjjosk",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Bất phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Số nguyên $x$ lớn nhất thỏa mãn $-2x-4\\ge 0$ là",
+   "options": [
+    "$x=-3$.",
+    "$x=-2$.",
+    "$x=-1$.",
+    "$x=2$."
+   ],
+   "answer": "B",
+   "solution": "$-2x\\ge 4\\Rightarrow x\\le -2$. Số nguyên lớn nhất là $-2$.",
+   "lesson": "g9/linear-inequalities-one-unknown",
    "levels": [
     "TH"
    ]

@@ -235,6 +235,8 @@ point: (6, 230) "230" below
 - A bar chart compares groups, a pie chart shows proportions, a line graph shows a trend over time.
 - The angle of a pie chart sector is the relative frequency times $360^\circ$.
 
+How data is collected and classified decides whether the results can be trusted. Choosing the right table or chart for each kind of data is the first step to making your point clear.
+
 ## Practice
 
 **A question to start with.** Which entries measure amounts and which describe categories?

@@ -230,6 +230,8 @@ Vậy bể chứa $375\,000$ lít nước và cần $15$ giờ để bơm đầy
 - Đáy tam giác nhớ $\dfrac12$; đáy hình thang nhớ $\dfrac{(a+b)\cdot h}{2}$.
 - $1$ lít $=1\ \text{dm}^3=1000\ \text{cm}^3$ và $1\ \text{m}^3=1000$ lít.
 
+Chỉ với ba kích thước, bạn đã tính được diện tích xung quanh và thể tích của rất nhiều đồ vật quen thuộc. Một hình vẽ phác nhanh với đủ ba kích thước luôn giúp bạn tránh nhầm cạnh.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Kích thước nào của hình cho biết chiều cao?

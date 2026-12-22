@@ -107,6 +107,8 @@ On the no-calculator part, spend ten seconds differentiating your antiderivative
 - converge / diverge | hội tụ / phân kì
 :::
 
+Each integration technique suits a particular form, and recognising the form is half the solution. After a substitution, remember to change the limits or switch back to the original variable.
+
 ## Similar exercises
 
 **A question to start with.** When you differentiate to check, what factor comes from the exponent?

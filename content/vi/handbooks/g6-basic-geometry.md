@@ -10,6 +10,8 @@ description: "Toán lớp 6 • Điểm, đường thẳng, tia, đoạn thẳng
 
 Lan muốn đánh dấu trung điểm một thanh nhôm dài $1{,}6$ m. Không có thước, chỉ có sợi dây và chiếc kéo, bạn sẽ giúp Lan thế nào?
 
+Câu hỏi nhỏ ấy chạm đúng vào ý tưởng trung điểm, một trong những khái niệm bạn sẽ gặp lại suốt chương này. Từ điểm, đường thẳng, tia đến đoạn thẳng và góc, mỗi mục dưới đây đều bắt đầu từ những hình ảnh quen thuộc như sợi dây hay chiếc kéo.
+
 ## Kiến thức cần nhớ
 
 :::theorem Tính chất
@@ -54,6 +56,8 @@ $$AM+MB=AB.$$
 
 ### Dạng 1. Điểm và đường thẳng. Điểm nằm giữa hai điểm. Tia
 
+Bạn dùng những kiến thức này mỗi khi cần gọi tên đúng điểm, đường thẳng hay tia trên một hình vẽ trước khi lập luận.
+
 :::example
 Cho sáu điểm, trong đó không có ba điểm nào thẳng hàng. Kẻ các đường thẳng đi qua hai trong sáu điểm đó. Có tất cả bao nhiêu đường thẳng?
 
@@ -75,6 +79,8 @@ Vậy có tất cả $15$ đường thẳng.
 
 ### Dạng 2. Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng
 
+Dạng này xuất hiện khi đề hỏi độ dài hoặc vị trí trung điểm, nhất là lúc ba điểm cùng nằm trên một đường thẳng.
+
 :::example
 Cho $I$ là trung điểm của đoạn thẳng $PQ$ với $PQ=9$ cm. Tính $IP$ và $IQ$.
 
@@ -93,6 +99,8 @@ Vậy $IP=IQ=4{,}5$ cm.
 :::
 
 ### Dạng 3. Góc. Số đo góc
+
+Khi gặp một góc, việc đầu tiên là đọc đúng đỉnh và hai cạnh, rồi mới đến số đo của nó.
 
 :::example
 Mỗi góc có số đo sau là góc gì: $60^\circ$; $150^\circ$; $90^\circ$; $179^\circ$; $15^\circ$; $180^\circ$?
@@ -117,6 +125,8 @@ Vậy góc nhọn: $60^\circ$, $15^\circ$; góc vuông: $90^\circ$; góc tù: $1
 :::
 
 ### Dạng 4. Đếm số đường thẳng qua bốn điểm
+
+Bài đếm đường thẳng dễ sót nếu vẽ vội, nên bạn cứ đi lần lượt từng cặp điểm một cách có thứ tự.
 
 :::example
 Cho bốn điểm $A$, $B$, $C$, $D$, trong đó không có ba điểm nào thẳng hàng. Kẻ các đường thẳng đi qua hai trong bốn điểm đó. Có tất cả bao nhiêu đường thẳng? Kể tên các đường thẳng đó.

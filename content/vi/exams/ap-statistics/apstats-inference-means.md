@@ -123,6 +123,8 @@ Vậy $t\approx2{,}20$ và giá trị P xấp xỉ $0{,}032$, chọn đáp án *
 - normal/large sample condition | điều kiện chuẩn / mẫu lớn
 :::
 
+Suy luận cho trung bình đi theo đúng các bước như suy luận cho tỉ lệ, chỉ đổi sang phân phối t. Bạn kiểm tra điều kiện trước và kết luận trong ngữ cảnh của đề nhé.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Độ lệch chuẩn đã cho là của mẫu hay tổng thể?

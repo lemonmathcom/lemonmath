@@ -132,6 +132,8 @@ $$27\div0.09=300\ (\text{tiles}).$$
 - Volume: cuboid $a\times b\times c$; cube $a\times a\times a$.
 - Units of area differ by $100$ times, units of volume by $1000$ times; $1\ \text{dm}^3=1$ litre, $1$ ha $=10\,000\ \text{m}^2$.
 
+This review gathers the shapes and units you have learned. Remember to write the correct unit in every answer.
+
 ## Practice
 
 **A question to start with.** Before you calculate, check whether the length and width are in the same unit.

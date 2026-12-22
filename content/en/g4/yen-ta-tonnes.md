@@ -192,6 +192,8 @@ Find the century of these years: the year $938$ (the victory at Bạch Đằng),
 - $1$ minute $=60$ seconds; $1$ hour $=3\,600$ seconds.
 - $1$ century $=100$ years. Divide the year by $100$: if it divides exactly, the century is the quotient; if there is a remainder, the century is the quotient plus $1$.
 
+Yến, tạ and tonnes are used for heavy things like sacks of rice or lorries. Remember that each unit is 10 times the next one down.
+
 ## Practice
 
 **A question to start with.** How many kilograms are in a tạ?

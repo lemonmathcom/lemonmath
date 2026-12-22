@@ -148,6 +148,8 @@ Vậy $\dfrac{1}{2}$ của $\dfrac{3}{4}$ m là $\dfrac{3}{8}$ m.
 - Tìm phân số của một phân số bằng phép nhân hai phân số.
 - Em nhớ ghi đúng đơn vị của đại lượng đề bài hỏi.
 
+Muốn tìm phân số của một số, em lấy số đó nhân với phân số. Em thử tính một phần tư số kẹo trong hộp xem bao nhiêu nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Để tìm một phần tư của hai mươi, em chia hai mươi thành mấy phần bằng nhau?

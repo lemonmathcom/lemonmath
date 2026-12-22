@@ -116,6 +116,8 @@ So the tree is $AC$, $CD$, $AB$, $DE$ with total weight $2+3+4+6=15$, answer **A
 - travelling salesman problem | bài toán người bán hàng
 :::
 
+Matrices and graph theory solve network problems that are close to everyday life. Sketch the graph on paper to see its structure before calculating.
+
 ## Similar exercises
 
 **A question to start with.** Which row and column give the top left entry?

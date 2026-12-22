@@ -116,6 +116,8 @@ Write the set $D$ of digits of the number $1221$ and state how many elements $D$
 - List each element once. Changing the order of the elements leaves the set unchanged.
 - The natural numbers include $0$.
 
+A set is how we gather objects that share a property so we can talk about them clearly. This small piece of language will stay with you throughout your years of maths.
+
 ## Practice
 
 **A question to start with.** Which symbol would you use to show that a number is an element of the set?

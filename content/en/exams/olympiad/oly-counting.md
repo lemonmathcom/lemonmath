@@ -148,6 +148,8 @@ If a formula gives the answer for $10$ people, test it on $3$ people, where you 
 - equally likely outcomes | các kết quả đồng khả năng
 :::
 
+Counting is where double counting and missed cases happen most. Test your method on a small case before applying it to large numbers.
+
 ## Similar exercises
 
 :::exercise Books on a shelf

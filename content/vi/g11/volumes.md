@@ -168,6 +168,8 @@ $$V=\frac13\cdot0{,}9\cdot(1{,}44+0{,}96+0{,}64)=0{,}3\cdot3{,}04=0{,}912\text{ 
 - Khối chóp cụt đều: $V=\dfrac13h\left(B+\sqrt{BB'}+B'\right)$.
 - Đổi đơn vị: $1$ m$^3=1000$ lít; chiều cao là khoảng cách vuông góc, không phải cạnh bên.
 
+Chỉ với diện tích đáy và chiều cao, bạn tính được thể tích của rất nhiều khối quen thuộc. Riêng khối chóp, bạn nhớ phần một phần ba, vì đó là chỗ nhiều bạn hay quên nhất.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong hình lập phương, ba kích thước có quan hệ gì?

@@ -176,6 +176,8 @@ So the four bars of one cell are $100$ cm long altogether.
 - Rhombuses and rectangles are parallelograms because both pairs of opposite sides are parallel.
 - Perimeter of a parallelogram: $(a+b)\times2$. Perimeter of a rhombus: $a\times4$.
 
+A parallelogram has pairs of parallel opposite sides, and a rhombus also has four equal sides. Try spotting both shapes around you.
+
 ## Practice
 
 **A question to start with.** Which side lies across from the one whose length you know?

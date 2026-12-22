@@ -125,6 +125,8 @@ So Minh pays $289.99$ dollars a month and about $2399.40$ dollars of interest in
 - inflation | lạm phát
 :::
 
+Financial maths in IB AI uses the GDC a lot, so get comfortable with the TVM solver. Watch the sign convention for money in and money out so your answers are not reversed.
+
 ## Similar exercises
 
 **A question to start with.** What is the place value of the first non-zero digit?

@@ -5,11 +5,11 @@ description: Thử cắt dây theo cách của Euclid, chia bánh bằng phân s
 date: 2026-12-17
 ---
 
-Em thích chia bánh, xếp sỏi hay lăn bánh xe? Hãy đoán trước, rồi thử trên hình. Em có thể làm lại bất cứ lúc nào. Phần “Đố cả nhà” có một câu mới để em thử cùng người thân. Dưới mỗi hình là bài toán đầy đủ, gợi ý và lời giải.
+Bạn thích chia bánh, xếp sỏi hay lăn bánh xe? Hãy đoán trước, rồi thử trên hình. Bạn có thể làm lại bất cứ lúc nào. Phần “Đố cả nhà” có một câu mới để bạn thử cùng người thân. Dưới mỗi hình là bài toán đầy đủ, gợi ý và lời giải.
 
 ## Cắt dây cùng Euclid
 
-Trong [quyển VII của bộ *Cơ sở*](https://mathcs.clarku.edu/~djoyce/java/elements/bookVII/propVII2.html), Euclid tìm ước chung lớn nhất bằng cách trừ liên tiếp. Em thử đặt hai sợi dây cạnh nhau, rồi tưởng tượng cắt bớt sợi dài theo đúng chiều dài của sợi ngắn.
+Trong [quyển VII của bộ *Cơ sở*](https://mathcs.clarku.edu/~djoyce/java/elements/bookVII/propVII2.html), Euclid tìm ước chung lớn nhất bằng cách trừ liên tiếp. Bạn thử đặt hai sợi dây cạnh nhau, rồi tưởng tượng cắt bớt sợi dài theo đúng chiều dài của sợi ngắn.
 
 :::exercise Lớp 6 · Ước chung lớn nhất
 Có hai sợi dây dài 252 cm và 105 cm. Cắt cả hai thành các đoạn dài bằng nhau, mỗi đoạn dài một số nguyên xăng-ti-mét, không để thừa dây. Mỗi đoạn dài nhất được bao nhiêu? Khi ấy có tất cả mấy đoạn?
@@ -29,7 +29,7 @@ Hai sợi cho $252:21=12$ và $105:21=5$ đoạn. Tổng cộng có **17 đoạn
 
 ## Vì sao phải gạch số 49?
 
-Phép sàng mang tên [Eratosthenes](https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/) giúp tìm số nguyên tố bằng cách loại dần hợp số. Em chỉ cần một tờ giấy và một chiếc bút.
+Phép sàng mang tên [Eratosthenes](https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/) giúp tìm số nguyên tố bằng cách loại dần hợp số. Bạn chỉ cần một tờ giấy và một chiếc bút.
 
 :::exercise Lớp 6 · Số nguyên tố
 Viết các số từ 2 đến 50. Giữ lại 2, 3, 5 và với mỗi số ấy, gạch các bội lớn hơn nó. Vì sao 49 vẫn còn và vì sao phải gạch nó ở lượt tiếp theo? Có tất cả bao nhiêu số nguyên tố trong danh sách ban đầu?
@@ -50,7 +50,7 @@ Còn **15 số nguyên tố** gồm 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 
 Trong [giấy cói Rhind](https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_papyri/), người Ai Cập thường viết một phân số thành tổng các phân số có tử số 1 và mẫu số khác nhau. Cách viết đó gợi cho ta một cách chia bánh.
 
 :::exercise Lớp 6 · Phân số
-Chia đều 5 ổ bánh giống nhau cho 6 người. Mỗi miếng phải bằng $\frac1n$ ổ với $n$ nguyên dương và không nhỏ hơn $\frac13$ ổ. Các miếng của cùng một người phải khác cỡ nhau. Em sẽ cắt thế nào?
+Chia đều 5 ổ bánh giống nhau cho 6 người. Mỗi miếng phải bằng $\frac1n$ ổ với $n$ nguyên dương và không nhỏ hơn $\frac13$ ổ. Các miếng của cùng một người phải khác cỡ nhau. Bạn sẽ cắt thế nào?
 ::hint
 Mỗi người được ít hơn một ổ. Những cỡ miếng nào còn có thể dùng?
 ::solution
@@ -88,7 +88,7 @@ Năm 628, [Brahmagupta](https://mathshistory.st-andrews.ac.uk/Biographies/Brahma
 :::exercise Lớp 6 · Số nguyên
 An có 45 xu và đang nợ ba người, mỗi người 18 xu. Sau khi trừ các khoản nợ, An còn dư hay còn thiếu bao nhiêu xu? Nếu một người xóa nợ cho An thì sao?
 ::hint
-Ghi mỗi khoản nợ là $-18$. Khi gạch một khoản nợ khỏi sổ, em đang trừ đi số nào?
+Ghi mỗi khoản nợ là $-18$. Khi gạch một khoản nợ khỏi sổ, bạn đang trừ đi số nào?
 ::solution
 Ba khoản nợ cộng lại là $3\times18=54$ xu, nhiều hơn số tiền An có. Số dư ban đầu là $45-54=-9$ xu. An còn thiếu **9 xu**.
 
@@ -120,7 +120,7 @@ Vậy $\frac{15610}{71}<C<220$. Hai cận cách nhau $220-\frac{15610}{71}=\frac
 Trong sách viết năm 1261, Dương Huy giới thiệu tam giác số mà ông biết qua công trình của [Giả Hiến](https://mathshistory.st-andrews.ac.uk/Biographies/Jia_Xian/). Ta có thể đọc mỗi số trong tam giác như một số đếm đường đi.
 
 :::exercise Lớp 10 · Tổ hợp
-Bắt đầu từ số 1 ở đỉnh. Mỗi bước, em đi xuống một hàng, lệch trái hoặc lệch phải một ô.
+Bắt đầu từ số 1 ở đỉnh. Mỗi bước, bạn đi xuống một hàng, lệch trái hoặc lệch phải một ô.
 
 <pre class="number-triangle" dir="ltr">     1
     1 1
@@ -131,7 +131,7 @@ Bắt đầu từ số 1 ở đỉnh. Mỗi bước, em đi xuống một hàng,
 
 Viết hàng tiếp theo. Có bao nhiêu đường đi từ đỉnh tới ô thứ ba từ trái sang của hàng mới?
 ::hint
-Hai ô ngoài cùng chỉ có một lối đến. Với ô thứ ba, hãy chỉ ra hai ô mà em có thể đứng ngay trước bước cuối.
+Hai ô ngoài cùng chỉ có một lối đến. Với ô thứ ba, hãy chỉ ra hai ô mà bạn có thể đứng ngay trước bước cuối.
 ::solution
 Mỗi đường đến một ô bên trong đều qua một trong hai ô ngay phía trên. Hai nhóm đường đi ấy không trùng nhau, nên ta cộng hai số ở trên.
 

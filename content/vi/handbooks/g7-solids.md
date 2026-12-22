@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Hình hộp chữ nhật, hình lập phương v
 
 Nếu thay một bể nước hình lập phương bằng bể có cạnh dài gấp đôi, lượng nước tối đa bể chứa được có tăng gấp đôi không?
 
+Câu trả lời thường khiến nhiều người ngạc nhiên, vì thể tích không tăng theo cùng cách với cạnh. Cẩm nang này giúp bạn tính diện tích xung quanh và thể tích của hình hộp, hình lập phương và hình lăng trụ đứng.
+
 ## Kiến thức cần nhớ
 
 :::definition Hình hộp chữ nhật và hình lập phương
@@ -40,6 +42,8 @@ $$S_{xq}=C_{\text{đ}}\cdot h,\qquad S_{tp}=S_{xq}+2S_{\text{đ}},\qquad V=S_{\t
 
 ### Dạng 1. Hình hộp chữ nhật
 
+Bạn dùng dạng này khi gặp hình hộp chữ nhật, và việc vẽ phác ba kích thước giúp tránh nhầm cạnh.
+
 :::example
 Một hình hộp chữ nhật có chiều dài $8$ cm, chiều rộng $5$ cm và chiều cao $3$ cm. Tính thể tích và diện tích toàn phần.
 
@@ -52,6 +56,8 @@ Vậy thể tích là $120\ \text{cm}^3$ và diện tích toàn phần là $158\
 :::
 
 ### Dạng 2. Hình lập phương
+
+Hình lập phương có mọi cạnh bằng nhau, nên chỉ cần một số đo là tính được tất cả.
 
 :::example
 Một hình lập phương có diện tích toàn phần $150\ \text{cm}^2$. Tính cạnh và thể tích của nó.
@@ -67,6 +73,8 @@ Vậy cạnh dài $5$ cm và thể tích là $125\ \text{cm}^3$.
 
 ### Dạng 3. Lăng trụ đứng tam giác
 
+Với lăng trụ đứng tam giác, việc đầu tiên là nhận ra đáy rồi mới nhân với chiều cao.
+
 :::example
 Một hình lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông $3$ cm, $4$ cm và cạnh huyền $5$ cm, chiều cao $10$ cm. Tính thể tích, diện tích xung quanh và diện tích toàn phần.
 
@@ -79,6 +87,8 @@ Vậy $V=60\ \text{cm}^3$, $S_{xq}=120\ \text{cm}^2$ và $S_{tp}=132\ \text{cm}^
 :::
 
 ### Dạng 4. Lăng trụ đứng tứ giác
+
+Lăng trụ đứng tứ giác tính theo cùng một ý tưởng: diện tích đáy nhân với chiều cao.
 
 :::example
 Một hình lăng trụ đứng có đáy là hình thang vuông: hai đáy song song dài $5$ cm và $8$ cm, chiều cao $4$ cm, cạnh bên xiên dài $5$ cm. Lăng trụ cao $7$ cm. Tính thể tích và diện tích toàn phần.

@@ -163,6 +163,8 @@ Vậy hai vòi cùng chảy thì sau $3{,}6$ giờ (tức $3$ giờ $36$ phút) 
 - Mẫu đối nhau (như $x-1$ và $1-x$): đổi dấu một phân thức trước.
 - Sau khi tính, luôn rút gọn kết quả nếu có thể.
 
+Cộng, trừ phân thức cũng cần mẫu chung như phân số, nên phân tích mẫu thành nhân tử trước sẽ giúp bạn tìm mẫu chung gọn nhất. Khi trừ, bạn nhớ đổi dấu mọi hạng tử của tử thứ hai, đó là chỗ dễ trượt nhất.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai phân thức ở ý đầu đã cùng mẫu chưa?

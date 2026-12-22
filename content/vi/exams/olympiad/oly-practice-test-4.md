@@ -12,7 +12,7 @@ type: test
 1. Bấm giờ **60 phút**. Chỉ dùng bút và giấy nháp: không máy tính, không dùng thước để đo.
 2. Làm đều tay mười lăm câu đầu. Phần lớn chỉ cần một ý và một chút cẩn thận.
 3. Dành thời gian còn lại cho các câu 16 đến 25. Hãy thử trường hợp nhỏ, vẽ hình hoặc thử các phương án.
-4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu em đã đoán.
+4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu bạn đã đoán.
 
 ## Đề thi
 
@@ -132,7 +132,7 @@ B. $64$
 C. $128$
 D. $1024$
 ::key C
-$2^{x+2}=2^x\cdot2^2=32\cdot4=128$. Em không cần tìm $x$.
+$2^{x+2}=2^x\cdot2^2=32\cdot4=128$. Bạn không cần tìm $x$.
 
 ::mc TH
 Một con ốc sên ở chân một bức tường cao $10$ m. Mỗi ngày nó bò lên $3$ m, mỗi đêm lại tụt xuống $2$ m. Đến ngày thứ mấy nó lên tới đỉnh lần đầu?
@@ -180,7 +180,7 @@ D. $61$
 Trung bình cộng của chúng là $2000:20=100$, nên hai số ở giữa là $99$ và $101$. Số nhỏ nhất kém $99$ đúng $9$ bước, mỗi bước $2$: $99-18=81$. Kiểm tra: $81+83+\cdots+119=\dfrac{(81+119)\cdot20}2=2000$.
 
 ::mc VD
-Trên bàn có $5$ cái cốc úp ngược. Mỗi lượt em phải lật đúng $2$ cái cốc. Cần ít nhất bao nhiêu lượt để cả $5$ cái cốc đều ngửa lên?
+Trên bàn có $5$ cái cốc úp ngược. Mỗi lượt bạn phải lật đúng $2$ cái cốc. Cần ít nhất bao nhiêu lượt để cả $5$ cái cốc đều ngửa lên?
 A. $3$
 B. $4$
 C. $5$
@@ -222,7 +222,7 @@ B. $330$
 C. $285$
 D. $300$
 ::key B
-Dùng $k(k+1)=\dfrac{k(k+1)(k+2)-(k-1)k(k+1)}3$. Tổng tự triệt tiêu, còn $\dfrac{9\cdot10\cdot11}3=330$. Em cũng có thể cộng $1^2+\cdots+9^2=285$ với $1+\cdots+9=45$.
+Dùng $k(k+1)=\dfrac{k(k+1)(k+2)-(k-1)k(k+1)}3$. Tổng tự triệt tiêu, còn $\dfrac{9\cdot10\cdot11}3=330$. Bạn cũng có thể cộng $1^2+\cdots+9^2=285$ với $1+\cdots+9=45$.
 
 ::mc VDC
 Trong một lưới ô vuông gồm $3$ hàng và $4$ cột có tất cả bao nhiêu hình chữ nhật (mọi kích thước)?
@@ -245,7 +245,7 @@ Chia các số thành $10$ cặp $(1;20)$, $(2;19)$, $\ldots$, $(10;11)$, mỗi 
 
 ## Sau khi làm đề
 
-Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
+Dùng bảng sau để biết nên ôn bài nào cho mỗi câu bạn làm sai.
 
 | Câu | Nên ôn |
 |---|---|
@@ -275,4 +275,4 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 | 24 | [Đếm và xác suất](lesson:oly-counting) |
 | 25 | [Logic và lập luận](lesson:oly-logic) |
 
-Hãy ghi điểm đề này bên cạnh điểm các đề trước. Điểm tăng đều quan trọng hơn bất kì một kết quả riêng lẻ nào. Nếu một mảng vẫn làm em mất điểm, hãy quay lại bài học của mảng đó trước khi làm đề số 5.
+Hãy ghi điểm đề này bên cạnh điểm các đề trước. Điểm tăng đều quan trọng hơn bất kì một kết quả riêng lẻ nào. Nếu một mảng vẫn làm bạn mất điểm, hãy quay lại bài học của mảng đó trước khi làm đề số 5.

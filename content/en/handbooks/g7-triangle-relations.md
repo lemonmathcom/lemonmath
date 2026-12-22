@@ -10,6 +10,8 @@ description: "Explore relations in a triangle and concurrent lines with four wor
 
 Minh bends 24 cm of wire into a triangle. Each side must measure a whole number of centimetres. How long can the longest side be?
 
+The wire problem leads straight to the triangle inequality, one of the neatest relationships in geometry. This guide covers angles and opposite sides, the three sides of a triangle and the lines that meet at a single point inside it.
+
 ## Key ideas
 
 :::theorem Angles and opposite sides
@@ -58,6 +60,8 @@ The three altitudes of a triangle pass through one point. This point is called t
 
 ### Example 1. Comparing distances between three friends
 
+Use this when comparing sides or angles, since the larger angle always faces the longer side.
+
 :::example
 Suppose three friends Lan, Mai and Hà stand at three points $L$, $M$, $H$ on a playground, forming triangle $LMH$. A surveyor finds $\angle L=50^\circ$, $\angle M=75^\circ$, $\angle H=55^\circ$. Which two friends stand furthest apart? Which two stand closest together?
 
@@ -81,6 +85,8 @@ So Lan and Hà stand furthest apart, and Mai and Hà stand closest together.
 
 ### Example 2. How long can the longest side be?
 
+The triangle inequality tells you whether three lengths can form a triangle at all.
+
 :::example
 Minh has a piece of wire $24$ cm long and wants to bend it into a triangle whose three sides are whole numbers of centimetres. What is the greatest possible length of the longest side?
 
@@ -100,6 +106,8 @@ So the longest side can be at most $11$ cm. (Remark: the longest side is always 
 :::
 
 ### Example 3. Finding the angle between two angle bisectors
+
+Angle bisectors meet at a single point, and that point has some very useful properties.
 
 :::example
 Triangle $ABC$ has $\widehat B=64^\circ$ and $\widehat C=56^\circ$. The bisectors of angles $B$ and $C$ meet at $I$.
@@ -135,6 +143,8 @@ So $\widehat A=60^\circ$; $\widehat{IBC}=32^\circ$, $\widehat{ICB}=28^\circ$; $\
 :::
 
 ### Example 4. Locating the orthocentre of an isosceles triangle
+
+Altitudes also meet at one point, and a careful sketch helps you see where it lies.
 
 :::example
 Triangle $ABC$ is isosceles with apex $A$ and $M$ is the midpoint of $BC$. Prove that the orthocentre $H$ of triangle $ABC$ lies on the line $AM$.

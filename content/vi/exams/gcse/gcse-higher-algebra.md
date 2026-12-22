@@ -273,6 +273,8 @@ Những chỗ này làm vấp không ít bạn học giỏi, nên mỗi lần nh
 - hệ số góc của đường cong (của tiếp tuyến) | gradient of a curve
 :::
 
+Hàm hợp, phép lặp và chứng minh đại số là những câu thường nằm cuối đề Higher. Bạn bình tĩnh viết rõ từng bước, vì điểm ở những câu này được chia nhỏ theo từng ý.
+
 ## Bài tập tương tự
 
 :::exercise

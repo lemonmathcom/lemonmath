@@ -270,6 +270,8 @@ Vậy $\widehat{ADC}=110^\circ$.
 - Góc ngoài của tam giác là góc kề bù với một góc trong; nó bằng tổng hai góc trong không kề với nó.
 - Đo có sai số, còn định lí đúng chính xác $180^\circ$.
 
+Tổng ba góc của mọi tam giác luôn bằng nhau, dù tam giác to hay nhỏ, nhọn hay tù. Chỉ cần biết hai góc, bạn đã tìm được ngay góc còn lại.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai góc đã biết cộng lại được bao nhiêu độ?

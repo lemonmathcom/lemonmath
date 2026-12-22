@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Tỉ lệ thức và đại lượng tỉ lệ. 
 
 Mười hai công nhân dự tính làm xong một công việc trong $30$ ngày. Sau $10$ ngày, một nửa chuyển đi. Nếu năng suất mỗi người như nhau, nhóm ở lại cần thêm bao lâu?
 
+Bài toán công nhân là một ví dụ rất đời thường của đại lượng tỉ lệ nghịch. Cẩm nang này đi từ tỉ lệ thức, dãy tỉ số bằng nhau đến tỉ lệ thuận và tỉ lệ nghịch, để bạn biết khi nào hai đại lượng cùng tăng hay ngược chiều nhau.
+
 ## Kiến thức cần nhớ
 
 :::definition Tỉ lệ thức
@@ -56,6 +58,8 @@ $$x_1y_1=x_2y_2=a\qquad\text{và}\qquad \frac{x_1}{x_2}=\frac{y_2}{y_1}.$$
 
 ### Dạng 1. Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau
 
+Bạn dùng dạng này khi đề cho các phần tỉ lệ với những số đã biết và tổng của chúng.
+
 :::example
 Một tổ có ba thợ làm việc lần lượt $6$ ngày, $8$ ngày và $10$ ngày. Chủ công trình thưởng cho cả tổ $12$ triệu đồng, chia theo tỉ lệ với số ngày công. Hỏi mỗi thợ được thưởng bao nhiêu tiền?
 
@@ -78,6 +82,8 @@ Vậy ba thợ được thưởng lần lượt $3$ triệu đồng, $4$ triệu
 
 ### Dạng 2. Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch
 
+Trước khi lập tỉ lệ, bạn tự hỏi khi một đại lượng tăng thì đại lượng kia tăng theo hay giảm đi.
+
 :::example
 Số đo ba góc $A$, $B$, $C$ của tam giác $ABC$ tỉ lệ thuận với $2$, $3$, $4$. Tính số đo mỗi góc.
 
@@ -97,6 +103,8 @@ Vậy $\widehat A=40^\circ$, $\widehat B=60^\circ$, $\widehat C=80^\circ$.
 :::
 
 ### Dạng 3. Nhận biết tỉ lệ thức
+
+Để nhận ra tỉ lệ thức, cách gọn nhất là kiểm tra tích chéo của hai tỉ số.
 
 :::example
 Các cặp tỉ số sau có lập được tỉ lệ thức không?
@@ -121,6 +129,8 @@ Vậy các cặp ở a) và c) lập được tỉ lệ thức, cặp ở b) th�
 :::
 
 ### Dạng 4. Nhận biết qua bảng giá trị
+
+Bảng giá trị là nơi tỉ lệ thuận và tỉ lệ nghịch lộ rõ nhất, chỉ cần bạn nhìn vào thương hay tích.
 
 :::example
 Trong mỗi bảng sau, hai đại lượng $x$ và $y$ có tỉ lệ thuận, tỉ lệ nghịch hay không? Nếu có, tìm hệ số tỉ lệ.

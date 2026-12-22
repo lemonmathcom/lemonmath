@@ -173,6 +173,8 @@ The length of ribbon left is $1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\dfrac{1}
 - Give your answer in its simplest form.
 - Check a subtraction by adding: $\dfrac{5}{6}+\dfrac{1}{6}=1$.
 
+With the same denominator, add or subtract the tops and keep the bottom. When you finish, simplify the answer if you can.
+
 ## Practice
 
 **A question to start with.** Before you add, check whether both fractions count parts of the same size.

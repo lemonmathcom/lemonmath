@@ -146,6 +146,8 @@ Vậy $10:3\approx3{,}33$.
 - Nếu phép chia không dừng, em có thể làm tròn thương rồi dùng phép nhân để kiểm tra.
 - Chia cho số bé hơn $1$ thì thương lớn hơn số bị chia.
 
+Chia số thập phân cần em để ý vị trí dấu phẩy ở thương. Làm xong, em nhân ngược lại để kiểm tra nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi chia đến phần thập phân, em đặt dấu phẩy ở đâu trong thương?

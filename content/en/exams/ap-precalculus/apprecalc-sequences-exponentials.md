@@ -120,6 +120,8 @@ So the residual is $1.6$ cm and the model underestimates the height, answer **B*
 - model | mô hình
 :::
 
+Arithmetic sequences go with linear models and geometric sequences with exponential ones. Once you see this match, choosing the right model for data becomes quick.
+
 ## Similar exercises
 
 **A question to start with.** How many multiplications take you from the first term to the target?

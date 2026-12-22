@@ -112,6 +112,8 @@ Chỗ này nhiều bạn hay nhầm. Tính xong, em đọc lại đề để ch�
 - Muốn tìm tổng số vật trong các nhóm bằng nhau, em dùng phép nhân. Nhớ ghi đơn vị nhé!
 Câu hỏi đầu bài là Mai có tất cả bao nhiêu cây bút chì. Giờ em đã biết cách làm: tách số thành chục và đơn vị, nhân từng phần rồi cộng lại, hoặc đặt tính và nhân từng hàng. Em luyện thêm vài phép tính để tay quen nhé.
 
+Em nhân từ hàng đơn vị trước rồi mới tới hàng chục. Có nhớ thì em ghi nhớ ra lề cho khỏi quên nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong số hai mươi mốt, chữ số nào chỉ chục, chữ số nào chỉ đơn vị?

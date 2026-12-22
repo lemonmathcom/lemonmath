@@ -146,6 +146,8 @@ The number of sacks filled is $7\,000\div100=70$ (sacks).
 - Changing units: $1$ tonne $=1\,000$ kg, $1$ tạ $=100$ kg, $1$ km $=1\,000$ m, $1$ m $=100$ cm.
 - To multiply by a multiple of ten such as $30$: multiply by $3$, then by $10$. To work out $7\,200\div400$: remove two zeros from both numbers and divide $72\div4$.
 
+Multiplying by 10, 100 or 1,000 just adds zeros to the end. Dividing does the opposite and takes that many zeros away.
+
 ## Practice
 
 **A question to start with.** Where does the ones digit move when you multiply by ten?

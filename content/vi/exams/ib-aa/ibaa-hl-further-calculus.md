@@ -103,6 +103,8 @@ Với $\dfrac{dy}{dx}=x+y$ và $y(0)=1$, dùng phương pháp Euler với $h=0{,
 - Euler's method, step length | phương pháp Euler, bước nhảy
 :::
 
+Chuỗi Maclaurin và phương trình vi phân mở ra những cách nhìn mới về hàm số. Bạn kiểm tra kết quả bằng cách so vài số hạng đầu với những gì đã biết nhé.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Lũy thừa nào xuất hiện trong khai triển cosin quanh điểm không?

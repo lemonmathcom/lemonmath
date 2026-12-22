@@ -146,6 +146,8 @@ A quick sketch and a check of the units catch most of these.
 - volume, cylinder, cone, sphere | thể tích, hình trụ, hình nón, hình cầu
 :::
 
+ACT geometry questions are usually short and need just one or two key facts. Redraw the figure and label the measurements, and the solution often appears straight away.
+
 ## Similar exercises
 
 **A question to start with.** Where is the missing side in relation to the right angle?

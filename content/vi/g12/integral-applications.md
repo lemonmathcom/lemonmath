@@ -189,6 +189,8 @@ Cả bốn lỗi này đều tránh được nếu bạn phác nhanh đồ thị
 - Khối tròn xoay quanh $Ox$: $V=\pi\displaystyle\int_a^bf^2(x)\,dx$ (nhớ bình phương và $\pi$).
 Quay lại chiếc cổng ở đầu bài: một tích phân đủ cho ta diện tích chính xác, thay cho phép ước lượng giữa hai số. Điều cần nhớ là cắt thành lát mỏng rồi cộng lại, và sau đó bạn hãy làm bài luyện tập để quen tay.
 
+Tích phân biến bài toán diện tích, thể tích thành một phép tính gọn gàng, miễn là bạn xác định đúng cận và hàm số. Một hình vẽ phác nhanh vùng cần tính thường giúp bạn tránh được nhầm lẫn về dấu.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đồ thị nằm phía nào của trục hoành?

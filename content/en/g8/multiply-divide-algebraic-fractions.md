@@ -162,6 +162,8 @@ So car A is $\dfrac{x+2}{x}$ times as fast as car B, which is $1.5$ times when $
 - In an expression with several operations: brackets first, then multiplication and division from left to right, and finally addition and subtraction.
 - Always remember the conditions that keep every denominator and divisor non-zero.
 
+Multiplying and dividing algebraic fractions is easier than adding them because no common denominator is needed; factorise and simplify early. When dividing, add the condition that the divisor is not zero.
+
 ## Practice
 
 **A question to start with.** Which numerator and denominator factors can you cancel?

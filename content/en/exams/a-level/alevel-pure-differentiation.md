@@ -233,6 +233,8 @@ Many scientific calculators can work out the gradient of a function at a point n
 - parametric equations | phương trình tham số
 :::
 
+Differentiation runs through the whole of Pure, from stationary points to connected rates of change. Each time you write a step, ask yourself which rule you used so the examiner can follow you.
+
 ## Similar exercises
 
 :::exercise First principles

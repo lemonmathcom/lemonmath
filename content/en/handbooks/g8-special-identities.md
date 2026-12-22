@@ -10,6 +10,8 @@ description: "Explore special identities and factorising with four worked exampl
 
 Could you work out $103^2$ or $61\cdot59$ in your head? The trick is to spot a round number close to the numbers you’ve been given.
 
+Spotting a nearby round number is really using an algebraic identity. This guide helps you master the seven special identities and use them to factorise polynomials.
+
 ## Key ideas
 
 :::theorem Square of a sum
@@ -54,6 +56,8 @@ To **factorise a polynomial** is to rewrite it as a **product** of polynomials. 
 
 ### Example 1. Completing algebraic identities
 
+Use this to fill in a missing piece of an identity, which is also how quick mental calculations work.
+
 :::example
 Fill in the blanks to make a correct identity:
 
@@ -81,6 +85,8 @@ So a) $25$ and $5$; b) $12x$; c) $x^2$.
 :::
 
 ### Example 2. Recognising cubes and their factors
+
+Cube identities are longer, so keep a careful eye on the sign of each term.
 
 :::example
 Write each expression as the cube of a sum (or difference), or as a product:
@@ -112,6 +118,8 @@ So a) $(x+4)^3$; b) $(2x-5)(4x^2+10x+25)$; c) $(3+x)(9-3x+x^2)$.
 :::
 
 ### Example 3. Factorising by grouping terms
+
+Factorising simplifies expressions and solves equations, and grouping terms is often the way in.
 
 :::example
 Factorise by grouping terms:
@@ -145,6 +153,8 @@ So a) $(y+2)(x+3)$; b) $(x-2y)(x+1)$; c) $(a-b)(a-4)$.
 :::
 
 ### Example 4. Expanding the square of a binomial
+
+Expanding a binomial square with all three terms is the foundation for everything above.
 
 :::example
 Expand:

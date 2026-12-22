@@ -10,6 +10,8 @@ description: "Explore everyday flat shapes: perimeter and area with four worked 
 
 Cut a 4 cm square from each corner of a square sheet of card measuring 20 cm across. You’ve clearly lost some area. Have you lost any perimeter?
 
+The answer surprises many people, because area and perimeter do not always change together. This guide recalls the features of equilateral triangles, squares, regular hexagons and special quadrilaterals, then leads you to their perimeters and areas.
+
 ## Key ideas
 
 :::definition Square
@@ -67,6 +69,8 @@ $$S=\dfrac{(a+b)\cdot h}{2}.$$
 
 ### Example 1. Where the diagonals of a rectangle meet
 
+Use this when you need to recognise a shape from its sides, angles and diagonals before calculating.
+
 :::example
 A rectangle $MNPQ$ has $MN=12$ cm, $NP=5$ cm and diagonal $MP=13$ cm. Let $O$ be the point where the diagonals meet. Find $PQ$, $QM$, $NQ$ and $OM$.
 
@@ -92,6 +96,8 @@ So $PQ=12$ cm, $QM=5$ cm, $NQ=13$ cm and $OM=6.5$ cm.
 
 ### Example 2. Finding the area of a trapezium
 
+Each quadrilateral has its own area formula, so name the shape correctly before choosing a formula.
+
 :::example
 A trapezium has bases of $7$ m and $13$ m and a height of $5$ m. Find the area of the trapezium.
 
@@ -113,6 +119,8 @@ So the trapezium has an area of $50\ \text{m}^2$.
 
 ### Example 3. What one side tells us about an equilateral triangle
 
+Knowing just one side of an equilateral triangle already tells you a great deal about the whole shape.
+
 :::example
 An equilateral triangle $ABC$ has $AB=5$ cm.
 
@@ -131,6 +139,8 @@ So $BC=CA=5$ cm, and the angles $A$, $B$, $C$ are all $60^\circ$.
 :::
 
 ### Example 4. Fencing a garden and measuring its area
+
+The garden problem links perimeter and area, two ideas that are easy to mix up when reading quickly.
 
 :::example
 A rectangular garden is $12$ m long and $8$ m wide. Find the perimeter and the area of the garden.

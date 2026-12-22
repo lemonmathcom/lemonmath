@@ -170,6 +170,8 @@ So the area is about $1.13\ \text{m}^2$.
 - To find the diameter, divide the circumference by $3.14$.
 - The number $\pi\approx3.14$ is an approximation; round your answer if the question asks you to.
 
+The circumference goes around the circle, and the area is the space inside. Check whether you are given the radius or the diameter before you start.
+
 ## Practice
 
 **A question to start with.** How many radii make up a diameter?

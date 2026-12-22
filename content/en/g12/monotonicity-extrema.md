@@ -258,6 +258,8 @@ The first two are where most people slip, so do not worry if you do too. Before 
 - Distinguish the point $x_0$ where the extremum occurs, the extreme value $f(x_0)$, and the turning point of the graph $(x_0, f(x_0))$.
 Back to the drone: the sign of the derivative alone told us where it climbs, where it descends and when it turns round, without computing the height at many moments. Remember that a local maximum is only "highest nearby", so do not take it for the highest point of the whole flight.
 
+The sign of the derivative tells you whether the graph is rising or falling, and extrema appear where that sign changes. The variation table gathers all of this into a single view.
+
 ## Practice
 
 **A question to start with.** Where is the derivative zero?

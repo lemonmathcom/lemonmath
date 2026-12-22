@@ -174,6 +174,8 @@ Vậy xác suất chọn được số chia hết cho $10$ là $\dfrac{1}{10}$.
 - Muốn dùng công thức, các kết quả phải có khả năng như nhau. Trong bài toán chọn bi, ta coi mỗi viên bi là một kết quả.
 Quay lại câu hỏi đầu bài: khả năng lấy được bi đỏ không còn là "nhiều" hay "ít" nữa, mà là một con số cụ thể, có được nhờ đếm số kết quả có thể, đếm số kết quả thuận lợi, rồi chia. Bạn làm thêm vài bài luyện tập để quen với việc đếm nhé.
 
+Xác suất cho biết khả năng xảy ra của biến cố bằng một con số từ không đến một. Bạn nhớ so sánh theo tỉ số chứ đừng chỉ đếm số lượng, đó là chỗ nhiều người dễ nhầm.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Một lần gieo có thể cho những số chấm nào?

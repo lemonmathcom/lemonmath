@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Biểu thức đại số và đa thức một b
 
 Biết thể tích hộp là $x^3+6x^2+8x$ cm³, chiều cao $x$ cm và chiều rộng $x+2$ cm, bạn tìm chiều dài bằng cách nào?
 
+Để đi ngược từ thể tích về chiều dài, bạn cần biết cách viết, cộng, nhân và chia những biểu thức có chữ. Cẩm nang này đi lần lượt qua từng việc ấy, bắt đầu từ biểu thức đại số giản dị nhất.
+
 ## Kiến thức cần nhớ
 
 :::definition Biểu thức đại số
@@ -48,6 +50,8 @@ trong đó $R=0$ hoặc bậc của $R$ nhỏ hơn bậc của $B$. Nếu $R=0$,
 
 ### Dạng 1. Biểu thức đại số. Đa thức một biến
 
+Bạn dùng dạng này khi cần nhận ra bậc, hệ số và nghiệm của một đa thức trước khi tính toán.
+
 :::example
 Cho đa thức $P(x)=x^3-2x^2+x-2$.
 
@@ -73,6 +77,8 @@ Vậy $x=2$ là nghiệm của $P(x)$; hai số $0$ và $1$ không phải nghi�
 :::
 
 ### Dạng 2. Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến
+
+Khi cộng, trừ hay nhân đa thức, việc sắp xếp theo lũy thừa giảm dần giúp bạn ít sót hạng tử hơn hẳn.
 
 :::example
 Tính:
@@ -105,6 +111,8 @@ Vậy a) kết quả là $x^3-8$; b) kết quả là $2x^2+x-3$.
 
 ### Dạng 3. Phép chia đa thức một biến
 
+Phép chia đa thức trông giống phép chia số quen thuộc, nên bạn cứ đặt tính theo cột và đi từng bước một.
+
 :::example
 Thực hiện các phép chia sau và viết kết quả dưới dạng $A=B\cdot Q+R$:
 
@@ -128,6 +136,8 @@ b) Bước 1: $x^3:x=x^2$; $x^2(x-1)=x^3-x^2$; $(x^3+x^2)-(x^3-x^2)=2x^2$, hạ 
 :::
 
 ### Dạng 4. Viết biểu thức đại số
+
+Dạng này nối Toán với đời sống: từ một tình huống bằng lời, ta viết ra biểu thức có chữ.
 
 :::example
 Một mảnh đất hình chữ nhật có chiều dài hơn chiều rộng $4$ m. Gọi chiều rộng là $x$ (m).

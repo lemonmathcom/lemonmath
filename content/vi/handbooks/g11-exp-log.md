@@ -10,6 +10,8 @@ description: "Toán lớp 11 • Hàm số mũ và hàm số lôgarit. Học qua
 
 Giả sử một khoản tiền tăng $5\%$ mỗi năm và phần lãi được nhập vào vốn. Phải qua ít nhất bao nhiêu năm trọn vẹn thì số tiền mới tăng gấp đôi?
 
+Bài toán gửi tiết kiệm dẫn tới lũy thừa và lôgarit, hai công cụ để đo sự tăng trưởng theo tỉ lệ. Cẩm nang này đi từ lũy thừa với số mũ thực đến hàm số mũ, hàm số lôgarit và các phương trình liên quan.
+
 ## Kiến thức cần nhớ
 
 :::theorem Tính chất của luỹ thừa với số mũ thực
@@ -63,6 +65,8 @@ Với $a>0$, $a\neq1$ (ví dụ cho dấu $>$; các dấu khác làm tương t�
 
 ### Dạng 1. Luỹ thừa với số mũ thực
 
+Bạn dùng dạng này khi cần viết căn thức thành lũy thừa với số mũ hữu tỉ để tính gọn hơn.
+
 :::example
 Với $a>0$, viết mỗi biểu thức sau dưới dạng $a^{r}$ với $r$ là số hữu tỉ:
 
@@ -96,6 +100,8 @@ Vậy a) $a^{5/6}$; b) $a^{5/3}$; c) $a^{-3/2}$.
 
 ### Dạng 2. Lôgarit
 
+Lôgarit trả lời câu hỏi cần nâng cơ số lên mũ mấy, và các tính chất của nó giúp biến tích thành tổng.
+
 :::example
 Độ pH của một dung dịch được tính bằng $\mathrm{pH}=-\lg[\mathrm{H}^+]$ ($[\mathrm{H}^+]$ tính bằng mol/lít).
 
@@ -126,6 +132,8 @@ Vậy a) $\mathrm{pH}\approx3{,}70$; b) $[\mathrm{H}^+]\approx3{,}2\cdot10^{-7}$
 
 ### Dạng 3. Hàm số mũ và hàm số lôgarit
 
+Hàm số mũ và hàm số lôgarit là hai hàm ngược của nhau, nên đồ thị của chúng đối xứng qua đường phân giác.
+
 :::example
 Giả sử một khoản tiền gửi tăng $5\%$ mỗi năm, lãi kép (số liệu giả định). Sau ít nhất bao nhiêu năm nguyên thì số tiền ít nhất gấp đôi số ban đầu?
 
@@ -155,6 +163,8 @@ Vậy sau ít nhất $15$ năm thì số tiền ít nhất gấp đôi số ban 
 :::
 
 ### Dạng 4. Phương trình, bất phương trình mũ và lôgarit
+
+Khi giải phương trình mũ hay lôgarit, bạn nhớ đặt điều kiện trước rồi mới biến đổi.
 
 :::example
 Xét tính đúng sai của các mệnh đề sau:

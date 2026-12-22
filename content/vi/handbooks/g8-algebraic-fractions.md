@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Phân thức đại số. Học qua 4 ví dụ v
 
 Tiền mở cửa taxi là $12\,000$ đồng, mỗi ki-lô-mét thêm $14\,000$ đồng. Vì sao đi càng xa, giá trung bình mỗi ki-lô-mét lại càng thấp?
 
+Muốn giải thích điều ấy, ta cần viết giá trung bình thành một phân thức và nhìn nó thay đổi theo quãng đường. Cẩm nang này đi từ khái niệm phân thức đến bốn phép tính với phân thức, kèm điều kiện xác định ở mỗi bước.
+
 ## Kiến thức cần nhớ
 
 :::definition Phân thức đại số
@@ -44,6 +46,8 @@ $$\frac AB:\frac CD=\frac AB\cdot\frac DC\qquad(C\neq0).$$
 
 ### Dạng 1. Phân thức đại số. Tính chất cơ bản của phân thức đại số
 
+Bạn dùng dạng này khi cần rút gọn hay viết lại một phân thức, nhờ nhân hoặc chia cả tử và mẫu với cùng một đa thức khác không.
+
 :::example
 Điền đa thức thích hợp vào chỗ trống:
 
@@ -68,6 +72,8 @@ Vậy a) $x^2-x$; b) $3y$.
 
 ### Dạng 2. Phép cộng và phép trừ phân thức đại số
 
+Cộng trừ phân thức cũng cần mẫu chung như phân số, nên việc phân tích mẫu thành nhân tử trước sẽ giúp bạn rất nhiều.
+
 :::example
 Thực hiện phép tính $\dfrac{3}{x-2}-\dfrac{5}{2-x}$.
 
@@ -87,6 +93,8 @@ Vậy kết quả là $\dfrac{8}{x-2}$.
 
 ### Dạng 3. Phép nhân và phép chia phân thức đại số
 
+Khi nhân hay chia phân thức, bạn rút gọn sớm và nhớ ghi lại mọi điều kiện để mẫu khác không.
+
 :::example
 Thực hiện phép tính $\dfrac{x^2-1}{x-2}:\dfrac{1-x}{x^2-4}$.
 
@@ -105,6 +113,8 @@ Vậy kết quả là $-(x+1)(x+2)$.
 :::
 
 ### Dạng 4. Nhận biết phân thức
+
+Trước khi tính, bạn nên nhận ra biểu thức nào thật sự là phân thức đại số và nó xác định khi nào.
 
 :::example
 Biểu thức nào sau đây là phân thức đại số?

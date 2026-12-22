@@ -177,6 +177,8 @@ $$52-46=6\ \text{(kg)}.$$
 - Với hình chữ nhật: tổng chiều dài và chiều rộng là nửa chu vi.
 - Em cộng hai số rồi lấy số lớn trừ số bé. Tổng và hiệu có khớp với đề bài không?
 
+Biết tổng và hiệu, em tìm được số lớn và số bé bằng một công thức đơn giản. Tìm xong, em cộng lại xem có đúng tổng không nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nếu che phần hơn của đoạn dài, em thấy mấy đoạn bằng nhau?

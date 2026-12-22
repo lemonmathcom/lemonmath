@@ -120,6 +120,8 @@ For squares, try $3$, $4$ or $8$. For cubes, try $7$ or $9$. For last digits, us
 - last digit | chữ số tận cùng
 :::
 
+Congruences let you work with remainders without calculating huge numbers. Try a few small cases first to see how the remainders repeat.
+
 ## Similar exercises
 
 :::exercise Casting out nines

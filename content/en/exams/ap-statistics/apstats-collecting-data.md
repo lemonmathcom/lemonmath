@@ -144,6 +144,8 @@ So we can conclude that silence caused higher scores for students like these vol
 - randomized block / matched pairs | khối ngẫu nhiên / cặp ghép
 :::
 
+How data is collected decides how far your conclusions can go. Only a randomised experiment lets you talk about cause, and only a random sample lets you generalise to the population.
+
 ## Similar exercises
 
 **A question to start with.** After the first selection, does the gap between selections change?

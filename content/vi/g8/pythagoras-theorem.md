@@ -170,6 +170,8 @@ Vậy đầu thang cao $4$ m, và nếu kéo chân thang thêm $1$ m thì đầu
 - Đường chéo hình chữ nhật cạnh $a$, $b$ là $\sqrt{a^2+b^2}$; đường chéo hình vuông cạnh $a$ là $a\sqrt2$.
 - Các bộ ba Pythagore quen thuộc: $(3,4,5)$, $(5,12,13)$, $(8,15,17)$, $(7,24,25)$.
 
+Định lí Pythagore giúp tính một cạnh của tam giác vuông khi biết hai cạnh còn lại, và định lí đảo giúp nhận ra tam giác vuông. Đây là một trong những định lí bạn sẽ dùng nhiều nhất suốt những năm học sau.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Tổng bình phương hai cạnh góc vuông bằng bình phương cạnh nào?

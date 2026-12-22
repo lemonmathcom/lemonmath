@@ -32,7 +32,7 @@ Tìm số dư khi chia $2026\cdot2027+2028$ cho $5$.
 
 $$2026\cdot2027+2028\equiv1\cdot2+3=5\equiv0\pmod5.$$
 
-Vậy số dư là $0$. Em có thể kiểm tra: số đó bằng $4108730$, tận cùng là $0$.
+Vậy số dư là $0$. Bạn có thể kiểm tra: số đó bằng $4108730$, tận cùng là $0$.
 :::
 
 ## Số dư của lũy thừa lớn
@@ -101,7 +101,7 @@ Vậy có đúng $2$ nghiệm: $(5;13)$ và $(10;6)$.
 - **Rút gọn số mũ theo môđun $p$.** Trong định lí Fermat nhỏ, số mũ được rút gọn theo $p-1$, không phải theo $p$.
 - **Dùng Fermat khi $n$ không nguyên tố.** Ví dụ $4^8$ không $\equiv1\pmod9$, vì $9$ không phải số nguyên tố.
 - **Chia hai vế đồng dư một cách tùy tiện.** Từ $2a\equiv2b\pmod4$ không suy ra được $a\equiv b\pmod4$: thử $a=1$, $b=3$.
-- **Quên điều kiện của ẩn.** "Nguyên dương" loại $0$ và các giá trị âm; hãy kiểm tra giá trị cuối cùng em thử.
+- **Quên điều kiện của ẩn.** "Nguyên dương" loại $0$ và các giá trị âm; hãy kiểm tra giá trị cuối cùng bạn thử.
 Ai cũng từng mắc những lỗi này. Trước khi ghi đáp số, hãy kiểm tra lại một giá trị bằng cách tính trực tiếp.
 :::
 
@@ -119,6 +119,8 @@ Với số chính phương, thử $3$, $4$ hoặc $8$. Với lập phương, th�
 - perfect square | số chính phương
 - last digit | chữ số tận cùng
 :::
+
+Đồng dư giúp bạn làm việc với số dư mà không cần tính những số khổng lồ. Bạn thử với vài số nhỏ trước để thấy quy luật lặp lại của số dư nhé.
 
 ## Bài tập tương tự
 

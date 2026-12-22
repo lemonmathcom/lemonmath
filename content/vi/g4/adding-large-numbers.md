@@ -163,6 +163,8 @@ $$800\,000\,000-624\,130\,000=175\,870\,000\ \text{(đồng)}.$$
 - Trừ có nhớ: chữ số ở số bị trừ nhỏ hơn thì thêm $10$ rồi trừ, viết kết quả và thêm $1$ vào chữ số ở số trừ của hàng bên trái.
 - Em thử lại bằng phép tính ngược. Nếu $a+b=c$ thì $c-b=a$. Em cũng có thể làm tròn để ước lượng kết quả.
 
+Số nhiều chữ số đến mấy thì em vẫn cộng trừ theo từng cột như trước. Đặt thẳng cột và nhớ đúng là hai điều quan trọng nhất.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em nhìn từ bên phải xem hai chữ số hàng đơn vị đã thẳng cột chưa.

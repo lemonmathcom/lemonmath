@@ -122,6 +122,8 @@ Vậy kết luận đúng là C, chọn đáp án **C**.
 - p-value / significance level | giá trị p / mức ý nghĩa
 :::
 
+Kiểm định thống kê luôn đi theo cùng một khung: giả thuyết, tính toán, so sánh và kết luận. Bạn viết kết luận trong ngữ cảnh của đề để được trọn điểm.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Giá trị dùng để dự đoán có nằm trong khoảng dữ liệu đã quan sát không?

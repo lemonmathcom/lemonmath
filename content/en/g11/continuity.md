@@ -227,6 +227,8 @@ From the interval $(0, 1)$ we can narrow down to an approximate root: $f(0.3)=0.
 - If $f$ is continuous on $[a, b]$ and $f(a)f(b)<0$, then $f(x)=0$ has at least one root in $(a, b)$.
 - Charging by tiers makes a bill continuous; charging in steps makes a fee discontinuous.
 
+Put simply, a function is continuous when you can draw its graph without lifting your pen. Where two rules meet, compare the limits from both sides with the value at that point.
+
 ## Practice
 
 **A question to start with.** Which function value should you compare with the limit?

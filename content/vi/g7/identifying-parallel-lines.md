@@ -323,6 +323,8 @@ Trường hợp hai: $72^\circ\ne78^\circ$. Nếu $a\parallel b$ thì hai góc �
 - Tiên đề Euclid: qua một điểm ngoài đường thẳng chỉ có một đường thẳng song song với nó; suy ra hai đường thẳng cùng song song với đường thứ ba thì song song với nhau.
 - Tính chất: nếu hai đường thẳng song song thì góc so le trong bằng nhau, góc đồng vị bằng nhau, góc trong cùng phía bù nhau (tổng $180^\circ$).
 
+Khi cần chứng minh hai đường thẳng song song, bạn chỉ cần tìm một cặp góc so le trong hay đồng vị bằng nhau. Tiên đề Euclid thì nhắc ta rằng qua một điểm chỉ có đúng một đường thẳng song song như thế.
+
 ## Luyện tập
 
 Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải. Các góc $\widehat{A}_1,\dots,\widehat{B}_8$ đánh số theo hình ở phần lí thuyết.

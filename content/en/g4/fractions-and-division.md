@@ -113,6 +113,8 @@ So each piece is $\dfrac{9}{4}$ m long, and the fraction $\dfrac{9}{4}$ is the q
 - We never divide by $0$.
 Back to the cakes: when a division does not come out exactly, the answer is not lost. It sits right there in the fraction. Remember the dividend goes on top and the divisor underneath. Try the practice section to make it feel natural.
 
+Every division can be written as a fraction. The number being divided goes on top and the divisor goes on the bottom.
+
 ## Practice
 
 **A question to start with.** Which number in the division becomes the denominator?

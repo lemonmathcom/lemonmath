@@ -203,6 +203,8 @@ So the extra volume is $3x^2+3x+1$ (cm³), which equals $331$ cm³ when $x=10$.
 - $a^3-b^3=(a-b)(a^2+ab+b^2)$.
 - Note that $(2x)^3=8x^3$, and watch the sign of the middle term in the second factor.
 
+Cube identities are longer than square ones, so keep a careful eye on the sign of each term. Expanding one by multiplication yourself will make it stick far better than memorising.
+
 ## Practice
 
 **A question to start with.** How many terms appear in the binomial expansion of a cube?

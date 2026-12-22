@@ -174,6 +174,8 @@ The cost is $5\times200\,000=1\,000\,000$ (dong).
 - Distributive: $a\times(b+c)=a\times b+a\times c$; it works in both directions.
 - The distributive property does not apply to a multiplication in brackets; the commutative property does not apply to division.
 
+The properties of multiplication help you calculate quickly without writing it out. Look for pairs that multiply to 10 or 100 first.
+
 ## Practice
 
 **A question to start with.** Swap the factors. How does the product compare with the original one?

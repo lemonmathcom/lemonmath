@@ -178,6 +178,8 @@ So the shortest distance between the pipe and the cable is about $3.3$ m.
 - To find $d(A,(P))$, construct $AH\perp(P)$ by showing $AH$ is perpendicular to two intersecting lines of $(P)$, then compute in a right triangle.
 - A useful formula in a right triangle: the altitude to the hypotenuse is $h=\dfrac{xy}{\sqrt{x^2+y^2}}$ for legs $x$, $y$.
 
+Every distance in space comes down to the shortest perpendicular segment. Find the right orthogonal projection and you are more than halfway through the problem.
+
 ## Practice
 
 **A question to start with.** Where does the perpendicular from the apex meet the base?

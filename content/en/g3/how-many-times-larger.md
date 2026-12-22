@@ -160,6 +160,8 @@ $$12\div4=3\ \text{(times)}.$$
 - Multiply the smaller number by your answer. Do you get the larger number back?
 - Write "times" in the answer.
 
+To find how many times larger one number is, divide the larger by the smaller. You will meet this in lots of word problems.
+
 ## Practice
 
 **A question to start with.** You have eighteen sticks. How many bundles of six can you make?

@@ -149,6 +149,8 @@ Vậy sau $7$ năm nữa thì tuổi mẹ gấp $3$ lần tuổi con.
 - Phần trăm: giảm $p\%$ thì giá còn $(100-p)\%$ giá gốc.
 - Luôn kiểm tra nghiệm vào đề bài, không chỉ vào phương trình.
 
+Lập phương trình là bước khó nhất, nên bạn hãy chọn ẩn rõ ràng và ghi kèm đơn vị cùng điều kiện. Giải xong, đối chiếu nghiệm với điều kiện của đề sẽ giúp bạn tránh những kết luận vô lí.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nếu gọi số thứ nhất là ẩn, bạn viết số thứ hai theo tổng thế nào?

@@ -154,6 +154,8 @@ So $A=2\sqrt x-2$ for $x\ge0$, $x\neq1$.
 - Simplifying: conditions → factorise → common denominator → collect terms → check with one value.
 Back to Mrs Lan's fence: once we took the square factors outside the root sign, the three roots became like surds, and the length came out in one neat form. The thing to remember is to make surds alike before adding them. A few practice exercises are the quickest way to make this stick.
 
+Moving factors outside or inside a root makes it easier to simplify and compare radicals. Watch the sign of a factor whenever you move it inside the root.
+
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.

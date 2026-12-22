@@ -10,6 +10,8 @@ description: "Explore regular triangular and square pyramids with four worked ex
 
 A pyramid has a square base 6 cm across and a vertical height of 4 cm. If you wanted to cover it in paper, which length would you use for the height of each triangular face?
 
+Choosing the right height is the heart of every pyramid problem. This guide helps you recognise regular pyramids and work out their surface area and volume.
+
 ## Key ideas
 
 :::definition Regular triangular pyramid
@@ -31,6 +33,8 @@ A pyramid whose base is a square and whose lateral faces are equal isosceles tri
 
 ### Example 1. Finding the height and volume of a triangular pyramid
 
+Use this when a triangular pyramid's height and volume are needed from its measurements.
+
 :::example
 The regular triangular pyramid $S.ABC$ has base side $6$ cm and slant height $2$ cm. Find the lateral surface area, the height and the volume (round the volume to 1 decimal place).
 
@@ -50,6 +54,8 @@ So $S_{\text{lat}}=18$ cm², the height is $1$ cm and $V\approx5.2$ cm³.
 
 ### Example 2. From a sloping edge to the height of a face
 
+Starting from a sloping edge, Pythagoras' theorem usually leads to the height of a face.
+
 :::example
 The regular square-based pyramid $S.ABCD$ has base side $10$ cm and lateral edge $13$ cm. Find the lateral surface area and the total surface area.
 
@@ -67,6 +73,8 @@ So $S_{\text{lat}}=240$ cm² and $S_{\text{total}}=340$ cm².
 
 ### Example 3. Which height gives the surface area?
 
+Surface area needs the slant height, not the vertical height, which is a very common mix-up.
+
 :::example
 A regular square-based pyramid has base side $6$ cm and vertical height $4$ cm. Find its total surface area.
 
@@ -78,6 +86,8 @@ The slant height is $\sqrt{4^2+3^2}=5$ cm. The four lateral faces have area $4\c
 :::
 
 ### Example 4. Finding the area of the triangular faces
+
+The triangular faces are identical in a regular pyramid, so find one area and multiply.
 
 :::example
 A regular triangular pyramid has base side $8$ cm and slant height $3$ cm. Find the lateral surface area.

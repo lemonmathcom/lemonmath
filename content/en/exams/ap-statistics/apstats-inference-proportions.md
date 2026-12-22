@@ -130,6 +130,8 @@ The **power** of a test is the probability of rejecting $H_0$ when a particular 
 - pooled proportion | tỉ lệ gộp
 :::
 
+A complete inference answer always has hypotheses, conditions, calculations and a conclusion in context. Missing any part can cost marks even when the calculation is right.
+
 ## Similar exercises
 
 **A question to start with.** Which pupils belong in the denominator of the proportion?

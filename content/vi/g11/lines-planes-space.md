@@ -225,6 +225,8 @@ Giải thích vì sao ghế ba chân luôn đứng vững trên nền phẳng c�
 - Hình chóp có đáy $n$-giác có $n+1$ mặt, $2n$ cạnh, $n+1$ đỉnh; tứ diện có $4$ mặt, $6$ cạnh, $4$ đỉnh.
 - Để tìm giao điểm của đường thẳng $d$ và mặt phẳng $(P)$: chọn mặt phẳng phụ chứa $d$, tìm giao tuyến với $(P)$, rồi tìm giao điểm của $d$ với giao tuyến đó.
 
+Hình học không gian bắt đầu từ vài điều rất giản dị về điểm, đường thẳng và mặt phẳng. Khi đã quen tìm giao điểm, giao tuyến, bạn sẽ thấy những hình khối phức tạp dần trở nên dễ nhìn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mỗi cạnh đáy ứng với mấy mặt bên?

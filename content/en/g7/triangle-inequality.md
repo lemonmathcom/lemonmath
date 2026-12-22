@@ -190,6 +190,8 @@ So the fence is at least $42$ m and at most $62$ m long.
 - Equality happens when the three points are collinear; then there is no triangle.
 - The direct path between two points is shorter than a detour through a point that is not on the segment.
 
+The triangle inequality tells you whether three lengths can form a triangle at all. The handy trick is to check only whether the longest side is less than the sum of the other two.
+
 ## Practice
 
 **A question to start with.** Is the longest side shorter than the other two combined?

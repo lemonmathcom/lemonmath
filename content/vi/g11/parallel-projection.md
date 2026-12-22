@@ -148,6 +148,8 @@ Vậy hình biểu diễn là hình thang $A'B'C'D'$ có $A'B'\parallel C'D'$ v�
 - Hình biểu diễn của một hình không gian là hình chiếu song song của nó, giữ tính song song và tỉ số, nhưng không giữ độ dài và góc.
 - Bóng nắng: cùng lúc, vật thẳng đứng có chiều cao tỉ lệ với độ dài bóng.
 
+Phép chiếu song song là cách ta vẽ hình không gian lên trang giấy mà vẫn giữ được tính song song và tỉ số. Hiểu nó, bạn sẽ hiểu vì sao hình vẽ trong sách trông như thế.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Chiều cao của mỗi vật ứng với bóng nào?

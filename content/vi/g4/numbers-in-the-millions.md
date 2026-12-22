@@ -182,6 +182,8 @@ Có $4$ số như vậy.
 - So sánh hai số: nhiều chữ số hơn thì lớn hơn; cùng số chữ số thì so sánh từ trái sang phải, cặp chữ số đầu tiên khác nhau quyết định.
 - Sắp xếp nhiều số: so sánh từng đôi một, bắt đầu từ số chữ số rồi đến các hàng cao nhất.
 
+Tách số thành từng lớp ba chữ số giúp em đọc số hàng triệu dễ dàng. Em thử đọc dân số một thành phố xem nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em nghe thấy tên lớp nào trước? Hãy viết các chữ số của lớp ấy trước nhé.

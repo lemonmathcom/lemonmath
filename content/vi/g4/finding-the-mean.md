@@ -168,6 +168,8 @@ Hai đoạn dài bằng nhau, vì ba số có trung bình cộng là $9$ thì c�
 - Bài toán có lời văn: nhớ ghi đơn vị.
 Quay lại câu hỏi về bi của Nam, Lan và Hà: gộp lại rồi chia đều, ta biết ngay mỗi bạn có bao nhiêu viên. Em chỉ cần nhớ: cộng trước, chia sau. Giờ em thử sức với phần luyện tập nhé.
 
+Số trung bình cộng cho biết các số "chia đều" thì mỗi phần được bao nhiêu. Em cộng tất cả lại rồi chia cho số các số hạng nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đếm xem có mấy số hạng. Tổng cần chia thành mấy phần bằng nhau?

@@ -163,6 +163,8 @@ At the start of each motion problem, write $s=$, $u=$, $v=$, $a=$, $t=$ in a col
 - smooth pulley, connected particles | ròng rọc nhẵn, các vật nối với nhau
 :::
 
+Most mechanics questions become clear the moment you draw a full force diagram. Choose a positive direction first, then let the equations of motion do the rest.
+
 ## Similar exercises
 
 :::exercise A train slowing down

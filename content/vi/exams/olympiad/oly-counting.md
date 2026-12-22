@@ -11,7 +11,7 @@ minutes: 45
 - Tính xác suất bằng cách đếm các kết quả đồng khả năng.
 :::
 
-Có bao nhiêu mã PIN bốn chữ số mà không chữ số nào dùng hai lần? Em có thể bắt đầu viết ra từng mã, nhưng sẽ phải viết rất, rất lâu. Bài toán đếm hỏi "có bao nhiêu?" về những thứ nhiều đến mức không liệt kê nổi, và chúng thưởng cho người biết sắp xếp việc đếm một cách khéo léo. Đề thi Olympic rất thích loại bài này, và bài xác suất thường chỉ là bài đếm "đội lốt": đếm được các kết quả thì xác suất chỉ là một phân số. Trong bài này, em sẽ có một bộ công cụ nhỏ đủ dùng cho phần lớn các bài như thế.
+Có bao nhiêu mã PIN bốn chữ số mà không chữ số nào dùng hai lần? Bạn có thể bắt đầu viết ra từng mã, nhưng sẽ phải viết rất, rất lâu. Bài toán đếm hỏi "có bao nhiêu?" về những thứ nhiều đến mức không liệt kê nổi, và chúng thưởng cho người biết sắp xếp việc đếm một cách khéo léo. Đề thi Olympic rất thích loại bài này, và bài xác suất thường chỉ là bài đếm "đội lốt": đếm được các kết quả thì xác suất chỉ là một phân số. Trong bài này, bạn sẽ có một bộ công cụ nhỏ đủ dùng cho phần lớn các bài như thế.
 
 ## Quy tắc nhân
 
@@ -132,11 +132,11 @@ b) Đếm phần bù: không con nào ra mặt $6$ có $5\cdot5=25$ kết quả.
 - **Đếm một thứ hai lần.** Khi hai điều kiện chồng lên nhau, hãy trừ phần chung một lần.
 - **Chữ số $0$ đứng đầu.** "Số có ba chữ số" không bắt đầu bằng $0$; mã PIN thì có thể.
 - **Các kết quả không đồng khả năng.** Tổng số chấm của hai con xúc xắc không đồng khả năng: tổng $7$ xuất hiện nhiều gấp sáu lần tổng $2$. Hãy đếm các cặp có thứ tự.
-Ai cũng từng mắc những bẫy này, nên em cứ thong thả. Hãy nhớ lại bài mã PIN: từng công đoạn, từng lựa chọn một.
+Ai cũng từng mắc những bẫy này, nên bạn cứ thong thả. Hãy nhớ lại bài mã PIN: từng công đoạn, từng lựa chọn một.
 :::
 
 :::tip Thử với trường hợp nhỏ
-Nếu một công thức cho đáp số với $10$ người, hãy thử nó với $3$ người, khi em liệt kê được hết. Ba người có $\dbinom32=3$ cái bắt tay: AB, AC, BC. Đúng.
+Nếu một công thức cho đáp số với $10$ người, hãy thử nó với $3$ người, khi bạn liệt kê được hết. Ba người có $\dbinom32=3$ cái bắt tay: AB, AC, BC. Đúng.
 :::
 
 :::terms
@@ -149,6 +149,8 @@ Nếu một công thức cho đáp số với $10$ người, hãy thử nó vớ
 - inclusion–exclusion | nguyên lí bao hàm – loại trừ
 - equally likely outcomes | các kết quả đồng khả năng
 :::
+
+Đếm là phần dễ mắc bẫy đếm thừa hay đếm thiếu nhất. Bạn thử với trường hợp nhỏ để kiểm tra cách đếm trước khi áp dụng cho số lớn.
 
 ## Bài tập tương tự
 
@@ -289,7 +291,7 @@ b) Một đội là một nhóm, thứ tự không quan trọng: $\dbinom{12}{3}
 :::
 
 :::exercise Đi trên lưới phố
-Trên một lưới phố, em đi từ góc dưới bên trái $(0;0)$ đến điểm $(4;3)$, mỗi lần đi một ô, luôn đi sang phải hoặc đi lên. Có bao nhiêu đường đi khác nhau?
+Trên một lưới phố, bạn đi từ góc dưới bên trái $(0;0)$ đến điểm $(4;3)$, mỗi lần đi một ô, luôn đi sang phải hoặc đi lên. Có bao nhiêu đường đi khác nhau?
 
 ::hint
 **Kiến thức cần dùng:** mọi đường đi gồm $7$ bước, trong đó $3$ bước "đi lên".

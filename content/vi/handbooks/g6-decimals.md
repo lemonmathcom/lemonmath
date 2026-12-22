@@ -10,6 +10,8 @@ description: "Toán lớp 6 • Số thập phân và tỉ số phần trăm. H�
 
 Một cửa hàng tăng giá xe đạp $10\%$ rồi lại giảm $10\%$. Liệu số tiền phải trả có trở về đúng giá ban đầu?
 
+Nghe thì tưởng giá sẽ trở về như cũ, nhưng câu trả lời lại khiến nhiều người bất ngờ. Cẩm nang này giúp bạn tính toán với số thập phân, làm tròn, ước lượng và hiểu tỉ số phần trăm, để những câu hỏi đời thường như thế trở nên rõ ràng.
+
 ## Kiến thức cần nhớ
 
 :::definition Số đối của một số thập phân
@@ -44,6 +46,8 @@ $$a:\dfrac{m}{100}.$$
 
 ### Dạng 1. Số thập phân. Tính toán với số thập phân
 
+Bạn dùng dạng này mỗi khi cần so sánh hay tính toán với số thập phân, kể cả số thập phân âm.
+
 :::example
 Sắp xếp các số sau theo thứ tự giảm dần: $2{,}1$; $-3{,}05$; $-3{,}5$; $0$; $-0{,}7$; $2{,}01$.
 
@@ -65,6 +69,8 @@ Vậy các số xếp theo thứ tự giảm dần là $2{,}1$; $2{,}01$; $0$; $
 :::
 
 ### Dạng 2. Làm tròn và ước lượng
+
+Làm tròn và ước lượng giúp bạn đoán nhanh kết quả trước khi tính, để kịp nhận ra một dấu phẩy đặt lệch.
 
 :::example
 Bạn Nam tính được $0{,}48\cdot51=244{,}8$. Hãy dùng ước lượng để kiểm tra kết quả của Nam, rồi tìm kết quả đúng.
@@ -89,6 +95,8 @@ Vậy kết quả của Nam sai; kết quả đúng là $24{,}48$.
 
 ### Dạng 3. Một số bài toán về tỉ số và tỉ số phần trăm
 
+Dạng này gặp nhiều trong bài toán thực tế, khi đề hỏi một phần trăm của một số hay so sánh hai tỉ số.
+
 :::example
 Lớp 6A có $40$ học sinh, trong đó $45\%$ số học sinh thích bóng đá. Hỏi lớp có bao nhiêu học sinh thích bóng đá?
 
@@ -107,6 +115,8 @@ Vậy lớp 6A có $18$ học sinh thích bóng đá.
 :::
 
 ### Dạng 4. Phân số thập phân và số thập phân
+
+Đổi qua lại giữa phân số thập phân và số thập phân giúp bạn chọn cách viết thuận tiện nhất cho từng phép tính.
 
 :::example
 a) Viết phân số $\dfrac{-37}{100}$ dưới dạng số thập phân.

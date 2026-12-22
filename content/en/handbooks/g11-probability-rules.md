@@ -10,6 +10,8 @@ description: "Explore probability rules with four worked examples and ten practi
 
 One delivery has a 92% chance of arriving on time and another has an 85% chance. If the deliveries are independent, how likely is it that exactly one arrives late?
 
+To get this right, you need to know when to add probabilities and when to multiply them. This guide covers unions, intersections and independent events, along with the addition and multiplication rules.
+
 ## Key ideas
 
 :::definition Union, intersection and complement of events
@@ -52,6 +54,8 @@ Therefore, if $A$ and $B$ are known to be independent, the probability that **bo
 
 ### Example 1. Telling unions and intersections apart
 
+Use this to tell unions from intersections before you calculate anything.
+
 :::example
 Decide whether each statement is true or false.
 
@@ -86,6 +90,8 @@ So statements a), c) are true; statements b), d) are false.
 
 ### Example 2. At least one head in three tosses
 
+An event like at least one head is often easiest through its complement.
+
 :::example
 A fair coin is tossed three times. Find the probability of at least one head.
 
@@ -108,6 +114,8 @@ So the probability of at least one head is $\dfrac78$.
 :::
 
 ### Example 3. Scoring from two independent shots
+
+The multiplication rule only works when the events really are independent, so check that first.
 
 :::example
 A footballer takes two independent shots. The probabilities of scoring with the first and second shots are $0.75$ and $0.6$, respectively. Find the probability that the player scores exactly one goal.
@@ -134,6 +142,8 @@ So the probability that the player scores exactly one goal is $0.45$.
 :::
 
 ### Example 4. Overlapping events in a pack of cards
+
+A pack of cards is a familiar place to practise spotting events that overlap.
 
 :::example
 A card is drawn at random from a standard deck of $52$ cards. Let $A$ be "a heart is drawn" and $B$ be "a king is drawn". Find $P(A\cup B)$ and $P(A\cap B)$.

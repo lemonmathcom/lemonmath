@@ -200,6 +200,8 @@ So the bicycle travels about $219.9$ m in $100$ turns, and needs about $455$ tur
 - Arc length $l=\dfrac{\pi Rn}{180}$; sector area $S=\dfrac{\pi R^2n}{360}$.
 - When presenting geometry, give a reason for each step and a clear conclusion.
 
+This review gathers the circle tools you need most: angles at the centre, inscribed angles, cyclic quadrilaterals and tangents. Whenever you are stuck, ask which arc the angle stands on; the solution often starts there.
+
 ## Practice
 
 **A question to start with.** Which vertices lie on the circumcircle?

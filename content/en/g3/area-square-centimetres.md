@@ -180,6 +180,8 @@ $$45-9=36\ (\text{cm}^2).$$
 - Area of a rectangle $=$ length $\times$ width; area of a square $=$ side $\times$ side.
 - Perimeter measures the distance round the edge. Area measures the space inside. Use the same unit for both lengths before multiplying.
 
+Area tells you how many squares cover a shape. When you work it out, remember to write the unit as square centimetres.
+
 ## Practice
 
 **A question to start with.** How many squares are in one row? Do the rows match?

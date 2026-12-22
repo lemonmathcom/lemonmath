@@ -125,6 +125,8 @@ Vậy Minh trả $289{,}99$ đô la mỗi tháng và tổng cộng khoảng $239
 - inflation | lạm phát
 :::
 
+Toán tài chính trong IB AI dùng máy tính GDC rất nhiều, nên bạn hãy làm quen với ứng dụng TVM. Bạn chú ý quy ước dấu của tiền vào và tiền ra để kết quả không bị ngược.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Chữ số khác không đầu tiên nằm ở hàng nào?

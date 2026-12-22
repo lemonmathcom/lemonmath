@@ -156,6 +156,8 @@ $$216:8=27\ (\text{khối}).$$
 - Cần đổi cạnh về cùng đơn vị mong muốn trước khi tính. Em nhớ $1\ \text{dm}^3=1$ lít và $1\ \text{m}^3=1000\ \text{dm}^3$.
 - Khi các khối nhỏ xếp vừa kín khối lớn, em có thể chia thể tích khối lớn cho thể tích một khối nhỏ hoặc đếm theo từng chiều.
 
+Thể tích hình lập phương bằng cạnh nhân cạnh nhân cạnh. Em nhớ ghi đơn vị khối như xăng-ti-mét khối nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong tích tính thể tích, em dùng độ dài cạnh làm thừa số mấy lần?

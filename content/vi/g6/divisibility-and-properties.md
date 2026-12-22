@@ -140,6 +140,8 @@ Dùng ba chữ số $0$, $3$, $5$, mỗi chữ số dùng một lần, lập cá
 - Chia hết cho $2$: tận cùng $0$, $2$, $4$, $6$, $8$. Chia hết cho $5$: tận cùng $0$ hoặc $5$.
 - Chia hết cho $3$ (hoặc $9$): tổng các chữ số chia hết cho $3$ (hoặc $9$).
 
+Dấu hiệu chia hết giúp bạn trả lời nhanh mà không phải chia thật, nhất là với những số lớn. Nắm chắc các tính chất ở bài này, bạn sẽ thấy những bài về ước và bội phía sau nhẹ nhàng hơn hẳn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi tìm một ước, bạn tìm được luôn ước nào đi cùng nó?

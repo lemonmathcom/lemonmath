@@ -168,6 +168,8 @@ Vậy $P=2$ với mọi $x<3$.
 - $\sqrt{A}$ xác định $\iff A\ge0$.
 Quay lại sân phơi đầu bài: khi diện tích là số chính phương quen thuộc như ở câu hỏi thứ nhất, cạnh sân là một số nguyên; còn khi không, ta dùng căn bậc hai và máy tính cầm tay để tìm giá trị gần đúng. Điều cần nhớ nhất là căn bậc hai số học không bao giờ âm. Bạn làm các bài luyện tập để quen tay nhé.
 
+Số dương có hai căn bậc hai nhưng chỉ có một căn bậc hai số học, và đó là điều cần phân biệt rõ. Căn thức bậc hai chỉ có nghĩa khi biểu thức dưới dấu căn không âm, nên bạn hãy luôn nêu điều kiện ấy trước.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai số đối nhau có bình phương liên hệ thế nào?

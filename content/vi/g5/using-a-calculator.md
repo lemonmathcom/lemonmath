@@ -143,6 +143,8 @@ Vậy chu vi là $78{,}5$ cm và diện tích khoảng $490{,}63\ \text{cm}^2$.
 - Làm tròn kết quả hiển thị theo yêu cầu của đề bài.
 - Tỉ số phần trăm của $a$ và $b$: tính $a:b$ rồi nhân với $100$.
 
+Máy tính cầm tay giúp em tính nhanh, nhưng em vẫn nên ước lượng trước. Như vậy em sẽ phát hiện ngay khi bấm nhầm phím.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trước khi bấm máy, em ước lượng kết quả khoảng bao nhiêu?

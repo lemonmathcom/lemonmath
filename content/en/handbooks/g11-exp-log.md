@@ -10,6 +10,8 @@ description: "Explore exponentials and logarithms with four worked examples and 
 
 A solution’s pH depends on the logarithm of its hydrogen ion concentration. If the concentration increases tenfold, which way does the pH move, and by how much?
 
+A tenfold change that moves the pH by just one step is the magic of logarithms. This guide moves from powers with real exponents to exponential and logarithmic functions and the equations that use them.
+
 ## Key ideas
 
 :::theorem Properties of powers with real exponents
@@ -63,6 +65,8 @@ For $a>0$, $a\neq1$ (stated for the sign $>$; the other signs are similar):
 
 ### Example 1. Writing roots as fractional powers
 
+Use this to rewrite roots as fractional powers, which often makes a calculation shorter.
+
 :::example
 For $a>0$, write each expression in the form $a^{r}$ with $r$ rational:
 
@@ -96,6 +100,8 @@ So a) $a^{5/6}$; b) $a^{5/3}$; c) $a^{-3/2}$.
 
 ### Example 2. Using logarithms to calculate pH
 
+A logarithm answers the question of which power gives a number, and its rules turn products into sums.
+
 :::example
 The pH of a solution is given by $\mathrm{pH}=-\log[\mathrm{H}^+]$ ($[\mathrm{H}^+]$ in mol/litre).
 
@@ -126,6 +132,8 @@ So a) $\mathrm{pH}\approx3.70$; b) $[\mathrm{H}^+]\approx3.2\cdot10^{-7}$ mol/li
 
 ### Example 3. How long does it take a deposit to double?
 
+Exponential growth answers questions about doubling time, and logarithms let you solve for the time.
+
 :::example
 Suppose a sum of money in a deposit grows by $5\%$ each year, compounded annually (hypothetical figures). After at least how many whole years is the amount at least double the original?
 
@@ -153,6 +161,8 @@ So after at least $15$ years the amount is at least double the original.
 :::
 
 ### Example 4. Testing claims about exponential and logarithmic equations
+
+With exponential and logarithmic equations, state the conditions before you rearrange anything.
 
 :::example
 Decide whether each statement is true or false:

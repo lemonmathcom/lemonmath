@@ -129,6 +129,8 @@ So last month team I made $300$ products and team II made $500$.
 - $\overline{ab}=10a+b$; downstream $x+y$, upstream $x-y$; an increase of $p\%$ means multiplying by $1+\dfrac{p}{100}$.
 Back to the farm question: two unknowns, two conditions, so we form the equations and solve them to find the chickens and the cows. What to remember is to state the conditions on the unknowns and to check against them at the end. Have a go at the practice exercises.
 
+Using simultaneous equations lets you describe a situation more naturally with two unknowns. Building two equations from two independent facts is the key to this type of problem.
+
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.

@@ -162,6 +162,8 @@ When you finish, glance back at your answer: a variance is never negative.
 - The $s$ of grouped data is an approximate value; narrower classes usually give a better approximation.
 Back to the opening question: the machine with the smaller standard deviation fills more evenly. The one thing to keep is that the standard deviation measures how widely the values spread around the mean. Now try the practice exercises.
 
+The standard deviation tells you how far values typically sit from the mean, in the same units as the data. The smaller it is, the more tightly the data clusters and the more consistent the results.
+
 ## Practice
 
 **A question to start with.** What unit of time does the table use?

@@ -287,6 +287,8 @@ So $HB<HC$.
 - For oblique lines: a longer projection gives a longer oblique line; equal projections give equal oblique lines.
 - Compare angles and sides only within one triangle.
 
+In a triangle the larger angle always faces the longer side, a simple but very useful relationship. The perpendicular being shorter than any slanted line is also why distance is always measured along the perpendicular.
+
 ## Practice
 
 Each exercise gives what you need and hints for the steps. Try it yourself first, then open the solution.

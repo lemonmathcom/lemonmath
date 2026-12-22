@@ -116,6 +116,8 @@ A sketch is still worth the few seconds it takes. It does not need to be accurat
 - simultaneous equations | hệ phương trình
 :::
 
+Coordinate geometry needs just a few formulae for gradient, midpoint and length. Sketch the points on axes to check that your answer makes sense.
+
 ## Similar exercises
 
 **A question to start with.** From the first point to the second, does the vertical coordinate rise or fall?

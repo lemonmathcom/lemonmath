@@ -1,0 +1,37 @@
+/* Lemonmath · Góc ôn thi (tools/exam-corner.js, assets/exam-corner.js), 22/12/2026. Simple cards, one idea each. */
+.ec-count, .ec-today, .ec-tinh, .ec-calc { margin: 14px 0 18px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 6px 18px rgba(0, 0, 0, .05); }
+.ec-count { background: var(--lvl-soft); }
+.ec-days { margin: 0; font-family: var(--head); font-size: clamp(28px, 7vw, 40px); font-weight: 700; line-height: 1.15; color: var(--lvl-ink); }
+.ec-when { margin: .3em 0 0; }
+.ec-phase { margin: .5em 0 0; font-weight: 600; }
+.ec-set { margin-top: 10px; }
+.ec-set summary { cursor: pointer; color: var(--link); font-weight: 600; }
+.ec-set label { display: inline-flex; align-items: center; gap: 8px; margin: 8px 8px 0 0; }
+.ec-set input { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
+.ec-link { font: inherit; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; cursor: pointer; }
+.ec-small { font-size: .9em; color: var(--muted); margin: .6em 0 0; }
+.ec-today h2, .ec-tinh h2, .ec-calc h2 { margin-top: 0; }
+.ec-today ol { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; }
+.ec-today li a { font-weight: 700; }
+.ec-today li small { display: block; color: var(--muted); }
+.ec-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-weight: 600; }
+.ec-pick select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); min-width: 14em; }
+.ec-prov { margin-top: 12px; }
+.ec-prov h3 { margin: 0 0 .3em; }
+.ec-prov ul { margin: .4em 0 0; padding-left: 1.2em; }
+.ec-cols { columns: 2 12em; }
+.ec-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(15em, 1fr)); align-items: start; }
+.ec-grid label, .ec-grid legend { display: flex; flex-direction: column; gap: 4px; font-weight: 600; }
+.ec-grid small { font-weight: 400; color: var(--muted); }
+.ec-grid input, .ec-grid select { font: inherit; padding: 7px 9px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); max-width: 9em; }
+.ec-grid fieldset { border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px 12px; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.ec-grid fieldset label { font-weight: 400; }
+.ec-total { font-weight: 700; font-size: 1.1em; margin: 14px 0 4px; }
+.ec-gain { margin: 0; padding-left: 1.2em; }
+.ec-last { margin: 18px 0; font-weight: 700; }
+.ec-chapter-link { margin: 6px 0 14px; font-weight: 700; }
+.ec-print h2 { margin-top: 1.1em; }
+@media print {
+  .ec-print h2 { break-after: avoid; margin-top: .7em; }
+  .ec-print li { break-inside: avoid; }
+}

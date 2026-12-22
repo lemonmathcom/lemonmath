@@ -164,6 +164,8 @@ Since $9<10$, $\dfrac{9}{12}<\dfrac{10}{12}$, that is, $\dfrac{3}{4}<\dfrac{5}{6
 - Comparing with $1$: numerator less than, equal to, or greater than the denominator means the fraction is less than, equal to, or greater than $1$.
 - Sometimes you can tell which fraction is greater by comparing each with $1$.
 
+Comparing fractions is easiest when they have the same denominator. If not, find a common denominator first, then compare.
+
 ## Practice
 
 **A question to start with.** Do the fractions already have a common denominator?

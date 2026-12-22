@@ -126,6 +126,8 @@ Muốn kiểm tra nhanh một đáp số, bạn có thể nhờ Desmos. Gõ `y=2
 - khấu hao, mất giá | depreciation
 :::
 
+Hàm mũ trên SAT thường gắn với lãi suất, dân số hay chu kì bán rã. Bạn đọc hệ số nhân trong công thức là biết ngay đại lượng tăng hay giảm bao nhiêu phần trăm.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Giá trị ban đầu ứng với thời điểm nào?

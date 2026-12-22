@@ -204,6 +204,8 @@ Vậy diện tích phần sân còn lại là $(x-y)(x+y)$ (m²), và bằng $36
 - Nhóm hạng tử: ghép các hạng tử để xuất hiện nhân tử chung mới.
 - Thứ tự nên thử: nhân tử chung, rồi hằng đẳng thức, rồi nhóm hạng tử; phân tích đến khi hoàn toàn.
 
+Phân tích thành nhân tử giúp rút gọn biểu thức và giải phương trình nhanh hơn rất nhiều. Đặt nhân tử chung luôn là bước nên thử đầu tiên, rồi mới đến hằng đẳng thức hay nhóm hạng tử.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cả hai hạng tử đều chứa thừa số nào?

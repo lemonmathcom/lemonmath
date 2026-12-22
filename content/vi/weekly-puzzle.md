@@ -2,6 +2,8 @@
 title: Câu đố tuần
 description: Mỗi tuần một câu đố toán vui, ai cũng bắt đầu được, ai thích thì đi xa đến đâu cũng được. Lời giải đăng vào tuần sau.
 opens: 2026-12-23
+week: 2026-12-16
+name: Những số đứng cạnh nhau
 ---
 
 **Tuần 16–22/12/2026: Những số đứng cạnh nhau.** Câu đố này không cần công thức. Em chỉ cần biết cộng, chịu khó thử và để ý xem có gì lặp lại. Học sinh lớp 2 làm được câu đầu, anh chị lớp 9 vẫn có chỗ để nghĩ ở câu cuối.

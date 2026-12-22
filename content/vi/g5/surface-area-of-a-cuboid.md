@@ -129,6 +129,8 @@ Vậy kết quả là $8\,400\ \text{cm}^2$.
 - Đổi các độ dài về cùng đơn vị, chỉ tính những mặt đề bài yêu cầu và ghi kết quả bằng đơn vị vuông.
 Câu hỏi đầu bài hỏi Minh cần bao nhiêu giấy cho mỗi việc: dán bốn mặt bên thì tính diện tích xung quanh, bọc kín cả hộp thì tính diện tích toàn phần. Em nhớ xem đề cần những mặt nào, rồi luyện thêm vài bài cho quen tay.
 
+Diện tích xung quanh của hình hộp chữ nhật là bốn mặt bên, còn toàn phần thêm cả hai mặt đáy. Em thử tính lượng giấy cần để bọc một hộp quà nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Dải bốn mặt bên ôm vừa một vòng quanh mặt nào của hộp?

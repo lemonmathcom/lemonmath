@@ -141,6 +141,8 @@ So the answers are $3\,700$ and $600$.
 - Include the unit at each step. If you divide people into groups and some people still need a place, allow one more group.
 The opening question asked how many books are in each box: add the books from the two weeks, then share them equally, or write it all at once with brackets. Remember that brackets come first, and keep practising until it feels natural.
 
+Operations with whole numbers are the foundation for every later topic. Work steadily step by step and you will get faster and faster.
+
 ## Practice
 
 **A question to start with.** Which place do you start with in the first calculation?

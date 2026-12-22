@@ -5,14 +5,14 @@ minutes: 75
 type: test
 ---
 
-Đây là đề Olympic nâng cao đầu tiên của Lemonmath. Đề khó hơn [các đề số 1 đến 5](lesson:oly-practice-test-5) và theo phong cách UKMT Senior Mathematical Challenge và AMC 12, gồm **25 câu trong 75 phút, không dùng máy tính**. Mọi câu hỏi đều mới, do Lemonmath soạn; đây không phải câu hỏi thật của UKMT hay AMC. Mỗi câu có **4 phương án** (đề thật có 5), và mỗi câu đúng được một điểm. Hai chuyên đề nâng cao [bất đẳng thức](lesson:oly-inequalities) và [đồng dư](lesson:oly-congruences) mỗi chuyên đề có năm câu, còn đại số, hình học và đếm mỗi mảng có năm câu. Đừng lo nếu lúc đầu em thấy đề khó: đề được soạn để giúp em vươn xa hơn.
+Đây là đề Olympic nâng cao đầu tiên của Lemonmath. Đề khó hơn [các đề số 1 đến 5](lesson:oly-practice-test-5) và theo phong cách UKMT Senior Mathematical Challenge và AMC 12, gồm **25 câu trong 75 phút, không dùng máy tính**. Mọi câu hỏi đều mới, do Lemonmath soạn; đây không phải câu hỏi thật của UKMT hay AMC. Mỗi câu có **4 phương án** (đề thật có 5), và mỗi câu đúng được một điểm. Hai chuyên đề nâng cao [bất đẳng thức](lesson:oly-inequalities) và [đồng dư](lesson:oly-congruences) mỗi chuyên đề có năm câu, còn đại số, hình học và đếm mỗi mảng có năm câu. Đừng lo nếu lúc đầu bạn thấy đề khó: đề được soạn để giúp bạn vươn xa hơn.
 
 ## Cách làm đề
 
 1. Bấm giờ **75 phút**. Chỉ dùng bút và giấy nháp: không máy tính, không dùng thước để đo.
 2. Mỗi câu từ 1 đến 15 chỉ cần một ý rõ ràng. Cố gắng làm xong trong khoảng 35 phút.
 3. Các câu 16 đến 25 cần hai, ba bước. Hãy đoán điểm rơi, thử một môđun nhỏ, hoặc thử các phương án.
-4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu em đã đoán.
+4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu bạn đã đoán.
 
 ## Đề thi
 
@@ -245,7 +245,7 @@ Có $6^3=216$ kết quả. Mỗi cách chọn $3$ số khác nhau cho đúng m�
 
 ## Sau khi làm đề
 
-Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
+Dùng bảng sau để biết nên ôn bài nào cho mỗi câu bạn làm sai.
 
 | Câu | Nên ôn |
 |---|---|
@@ -275,4 +275,4 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 | 24 | [Hình học: góc, diện tích và tam giác vuông](lesson:oly-geometry) |
 | 25 | [Đếm và xác suất](lesson:oly-counting) |
 
-Đạt từ $15$ điểm trở lên ở đề này đã là kết quả rất tốt. Các câu 21 đến 25 gần với những câu khó nhất của đề thật, nên chỉ cần làm đúng hai câu trong số đó là em đã đi được một chặng dài. Hãy ghi mọi mẹo học được hôm nay vào sổ, và làm lại đề này sau vài tuần.
+Đạt từ $15$ điểm trở lên ở đề này đã là kết quả rất tốt. Các câu 21 đến 25 gần với những câu khó nhất của đề thật, nên chỉ cần làm đúng hai câu trong số đó là bạn đã đi được một chặng dài. Hãy ghi mọi mẹo học được hôm nay vào sổ, và làm lại đề này sau vài tuần.

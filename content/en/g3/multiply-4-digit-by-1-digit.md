@@ -147,6 +147,8 @@ So the storeroom has $6\,750$ pens.
 - Check by rounding and estimating, and remember to write the unit in the answer.
 Back to the opening question: multiply place by place, carry in the right spot, and you have the number of books in all the boxes. Practise a few questions below until your hand knows the steps.
 
+A four-digit number is just a little longer, and the method is the same. Remember to add the carried number to the next place.
+
 ## Practice
 
 **A question to start with.** Can you spot the zero in the first number? Which place is it in?

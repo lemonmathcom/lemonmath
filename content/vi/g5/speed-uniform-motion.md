@@ -142,6 +142,8 @@ $$6\text{ giờ }15\text{ phút}+3\text{ giờ }30\text{ phút}=9\text{ giờ }4
 - Đơn vị phải ăn khớp: km, giờ thì được km/giờ; m, giây thì được m/giây.
 - Thời gian có giờ và phút thì đổi ra giờ trước khi tính ($30$ phút $=0{,}5$ giờ).
 
+Vận tốc bằng quãng đường chia cho thời gian, và từ đó em tìm được hai đại lượng còn lại. Em nhớ để các đơn vị khớp nhau trước khi tính nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nếu xe đi đều, trong mỗi giờ xe đi được bao nhiêu ki-lô-mét?

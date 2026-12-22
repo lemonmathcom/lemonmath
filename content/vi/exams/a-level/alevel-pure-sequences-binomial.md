@@ -256,6 +256,8 @@ Nhiều máy tính có phím $\Sigma$: hãy gõ trực tiếp $\displaystyle\sum
 - khoảng giá trị để khai triển đúng | range of validity
 :::
 
+Cấp số cộng, cấp số nhân và khai triển nhị thức đều xoay quanh việc nhận ra quy luật. Với n hữu tỉ, bạn nhớ nêu khoảng giá trị của x để khai triển có nghĩa.
+
 ## Bài tập tương tự
 
 :::exercise Một tổng sigma và một mốc cần vượt

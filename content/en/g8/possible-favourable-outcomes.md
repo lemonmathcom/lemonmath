@@ -177,6 +177,8 @@ So the probability of winning a prize is $\dfrac15$, that is $20\%$.
 - $0\leq P(E)\leq1$; a certain event has probability $1$ and an impossible event has probability $0$.
 - Probability of the complementary event: $P(\overline E)=1-P(E)$.
 
+When outcomes are equally likely, probability is simply favourable outcomes divided by all possible outcomes. Listing every outcome carefully is what makes the answer accurate.
+
 ## Practice
 
 **A question to start with.** Which of the six faces satisfy the event?

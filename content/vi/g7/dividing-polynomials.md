@@ -200,6 +200,8 @@ Sau mỗi phép chia, hãy nhân thương với số chia rồi cộng số dư.
 - $A=B\cdot Q+R$ với $R=0$ hoặc bậc $R<$ bậc $B$; $R=0$ là phép chia hết.
 - Luôn kiểm tra bằng phép nhân: $B\cdot Q+R=A$.
 
+Phép chia đa thức trông giống phép chia số quen thuộc, chỉ cần bạn đặt tính ngay ngắn theo cột. Sau khi chia, nhân ngược lại để kiểm tra là cách tự tin nhất để biết mình đã làm đúng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi chia hai lũy thừa cùng cơ số, bạn làm gì với các số mũ?

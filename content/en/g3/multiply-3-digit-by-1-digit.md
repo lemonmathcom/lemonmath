@@ -165,6 +165,8 @@ $$856\div4=214\ \text{(books)}.$$
 - The remainder is always less than the divisor; check: quotient $\times$ divisor $+$ remainder $=$ dividend.
 - Add what you carry when multiplying. When dividing, keep any $0$ in the middle of the quotient.
 
+Multiplying and dividing three-digit numbers follow familiar steps. Take care with each place and you will get the right answer.
+
 ## Practice
 
 **A question to start with.** Which column do you start in when you multiply by three?

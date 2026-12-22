@@ -10,6 +10,8 @@ description: "Explore real numbers, square roots and absolute value with four wo
 
 One of the fractions $\dfrac9{15}$ and $\dfrac5{12}$ gives a terminating decimal. Can you tell which one without doing any long division?
 
+Knowing a little about denominators is enough to answer without dividing. This guide extends rational numbers to irrational and real numbers, so that every point on the number line has a name.
+
 ## Key ideas
 
 The absolute value $|x|$ measures the distance from $x$ to zero on the number line. If $x\ge0$, then $|x|=x$. If $x<0$, then $|x|=-x$.
@@ -43,6 +45,8 @@ $$\mathbb{R}=\mathbb{Q}\cup\mathbb{I},\qquad \mathbb{N}\subset\mathbb{Z}\subset\
 ## Worked examples
 
 ### Example 1. Recognising rational and irrational decimals
+
+Use this to tell recurring decimals apart from irrational ones.
 
 :::example
 Is each number rational or irrational?
@@ -78,6 +82,8 @@ So a), b), d) are rational; c) is irrational.
 
 ### Example 2. Locating square roots between consecutive integers
 
+Placing a square root between two whole numbers only needs the square numbers on either side.
+
 :::example
 Find two consecutive integers such that each number below lies between them:
 
@@ -105,6 +111,8 @@ So a) $4$ and $5$; b) $7$ and $8$; c) $-6$ and $-5$.
 :::
 
 ### Example 3. Will the decimal terminate or recur?
+
+The denominator of a simplified fraction tells you whether its decimal terminates or recurs.
 
 :::example
 Without dividing, say which fractions are terminating decimals and which are recurring decimals:
@@ -135,6 +143,8 @@ So the terminating ones are a), c), d); the recurring one is b).
 :::
 
 ### Example 4. Classifying a mixture of real numbers
+
+When classifying numbers, work from the smallest set outwards so nothing ends up in the wrong place.
 
 :::example
 Which of these numbers are rational and which are irrational?

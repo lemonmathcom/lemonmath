@@ -106,6 +106,8 @@ Suppose Lan buys $4$ boxes of biscuits at $25$ thousand dong a box and $3$ boxes
 - With brackets: round $(\ )$, then square $[\ ]$, then curly $\{\ \}$.
 - Use brackets to change the order of operations. For a word problem, write an expression before you calculate.
 
+The order of operations is like a traffic rule that lets everyone arrive at the same answer. When in doubt, underline the part to work out first and go one step at a time.
+
 ## Practice
 
 **A question to start with.** If you only have addition and subtraction, which end do you start from?

@@ -151,6 +151,8 @@ Don't worry if these get mixed up at first. Look in the box before you answer.
 - Record the results of a trial with tally marks and a data table.
 Mai’s box holds only red marbles. She is certain to draw red, and drawing blue is impossible. Try the same reasoning with the boxes below.
 
+Some things are certain, some are impossible and some might happen. Look around you and try to find an example of each.
+
 ## Practice
 
 **A question to start with.** What colour are the marbles? Do you see any of another colour?

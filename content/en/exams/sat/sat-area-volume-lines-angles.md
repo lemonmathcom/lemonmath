@@ -108,6 +108,8 @@ Besides the area and volume formulas, the reference sheet also states that a cir
 - scale factor | tỉ số đồng dạng (hệ số tỉ lệ)
 :::
 
+The Bluebook reference sheet is there for you, so you just need to choose the right formula and split the shape well. When lengths are scaled, remember area scales by the square and volume by the cube.
+
 ## Similar exercises
 
 **A question to start with.** What angle do the two adjacent supplementary angles form?

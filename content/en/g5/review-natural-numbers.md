@@ -154,6 +154,8 @@ The number of boxes filled is $1\,820\div20=91$ (boxes).
 - Work inside brackets first. Then multiply and divide from left to right. Finally, add and subtract from left to right.
 - To test for divisibility by $2$ or $5$, check the last digit. For $3$ or $9$, add the digits and check the sum.
 
+You can now read, write and compare very large numbers. This review helps you look back at everything you have learned about whole numbers.
+
 ## Practice
 
 **A question to start with.** Which words tell you how many thousands there are?

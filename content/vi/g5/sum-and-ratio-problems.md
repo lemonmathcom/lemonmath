@@ -202,6 +202,8 @@ Giá trị một phần là $28:4=7$. Tuổi con là $7\times1=7$ (tuổi). Tu�
 - Em vẽ sơ đồ đoạn thẳng trước. Khi tìm được hai số, hãy kiểm tra lại cả tổng hoặc hiệu lẫn tỉ số.
 - Đáp số ghi kèm đơn vị khi bài toán có đơn vị.
 
+Vẽ sơ đồ đoạn thẳng là cách dễ nhất để giải bài toán tổng tỉ hay hiệu tỉ. Tìm xong, em kiểm tra lại tổng hoặc hiệu nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Theo tỉ số, tổng của hai số ứng với bao nhiêu phần bằng nhau?

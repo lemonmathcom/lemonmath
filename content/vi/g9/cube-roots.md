@@ -165,6 +165,8 @@ Vậy cạnh bể dài $1{,}2$ m.
 - Hình lập phương thể tích $V$ có cạnh $\sqrt[3]{V}$.
 Quay lại câu hỏi đầu bài: cạnh của hộp quà chính là căn bậc ba của thể tích, và máy tính cho ta con số cụ thể. Chỉ cần nhớ một điều: căn bậc ba không đòi số dưới dấu căn phải dương, nên không có giá trị tuyệt đối. Làm vài bài luyện tập để chắc tay nhé.
 
+Khác với căn bậc hai, mọi số thực đều có đúng một căn bậc ba, kể cả số âm. Điều ấy làm cho việc tính và so sánh căn bậc ba nhẹ nhàng hơn bạn tưởng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Số nguyên dương nào khi lập phương cho số đầu tiên?

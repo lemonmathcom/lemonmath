@@ -155,6 +155,8 @@ These three are easy to mix up, so when you finish, ask yourself whether you che
 - The rotations about $O$ through $k\cdot\dfrac{360^\circ}{n}$ ($k=1,\dots,n-1$) map a regular $n$-sided polygon onto itself.
 Back to Archimedes: knowing only the number of sides and the circumradius, we can work out everything about a regular polygon, and that is why he chose it to trap the circle. Try the practice exercises so that each formula becomes familiar.
 
+A regular polygon has all sides and all angles equal, so knowing the number of sides gives you every angle. Such shapes appear everywhere, from honeycombs to floor tiles.
+
 ## Practice
 
 **A question to start with.** How many equal angles share the interior angle sum?

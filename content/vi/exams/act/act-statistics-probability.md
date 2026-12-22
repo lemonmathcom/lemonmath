@@ -149,6 +149,8 @@ Trước khi chọn đáp án, hãy dừng một nhịp và dò lại năm chỗ
 - expected value | giá trị kì vọng
 :::
 
+Thống kê và xác suất trên ACT thường hỏi trực tiếp, chỉ cần đọc kĩ bảng và biểu đồ. Bạn để ý đề hỏi trung bình, trung vị hay mốt trước khi tính.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Xếp theo thứ tự rồi, hai số nào đứng giữa?

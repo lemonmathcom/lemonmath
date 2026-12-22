@@ -165,6 +165,8 @@ $$856:4=214\ \text{(quyển)}.$$
 - Số dư luôn bé hơn số chia; thử lại: thương $\times$ số chia $+$ số dư $=$ số bị chia.
 - Khi nhân, em nhớ cộng số nhớ. Khi chia, nếu đã bắt đầu viết thương thì đừng bỏ qua chữ số $0$ ở giữa.
 
+Nhân và chia số có ba chữ số đều đi theo từng bước quen thuộc. Em làm cẩn thận từng hàng là sẽ ra kết quả đúng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em bắt đầu nhân với ba từ hàng nào?

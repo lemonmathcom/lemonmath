@@ -175,6 +175,8 @@ Vậy đường nóc song song với hai mép mái.
 - Hai mặt phẳng chứa hai đường thẳng song song thì giao tuyến (nếu có) song song với hai đường thẳng đó hoặc trùng với một trong hai.
 - Trong hình hộp chữ nhật, mỗi cạnh song song với $3$ cạnh, cắt $4$ cạnh và chéo nhau với $4$ cạnh.
 
+Trong không gian, hai đường thẳng không cắt nhau chưa chắc đã song song, vì chúng còn có thể chéo nhau. Ghi nhớ điều ấy, bạn sẽ đọc hình vẽ không gian tỉnh táo hơn hẳn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Những cạnh nào có cùng phương với cạnh đã cho?

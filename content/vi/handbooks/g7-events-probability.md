@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Biến cố và xác suất (lớp 7). Học qua
 
 Hộp A có ba viên bi đỏ trong mười viên, còn hộp B có hai viên đỏ trong năm viên. Nếu được chọn hộp để rút ngẫu nhiên một viên, bạn chọn hộp nào để dễ lấy được bi đỏ hơn?
 
+Để chọn hộp, bạn cần so sánh khả năng xảy ra chứ không chỉ đếm số bi đỏ. Cẩm nang này giúp bạn làm quen với biến cố và xác suất, từ những trò chơi rất gần gũi.
+
 ## Kiến thức cần nhớ
 
 :::definition Phép thử ngẫu nhiên
@@ -33,6 +35,8 @@ Luôn có $0\le P(A)\le1$. Biến cố chắc chắn có xác suất $1$, biến
 ## Bốn dạng toán và ví dụ
 
 ### Dạng 1. Làm quen với biến cố
+
+Bạn dùng dạng này khi cần liệt kê những gì có thể xảy ra trong một phép thử.
 
 :::example
 Một túi có $4$ bi đỏ, $3$ bi xanh, $2$ bi vàng và $1$ bi trắng, các viên bi giống hệt nhau về kích thước. Lấy ngẫu nhiên một viên bi.
@@ -66,6 +70,8 @@ Vậy xác suất lấy được bi đỏ là $\dfrac25$, xác suất lấy đư
 
 ### Dạng 2. Làm quen với xác suất của biến cố
 
+Xác suất cho biết khả năng xảy ra của biến cố, nên hãy luôn so sánh theo tỉ số chứ đừng chỉ nhìn số lượng.
+
 :::example
 Hộp $A$ có $3$ bi đỏ và $7$ bi xanh. Hộp $B$ có $2$ bi đỏ và $3$ bi xanh. Lấy ngẫu nhiên một viên bi từ mỗi hộp. Lấy từ hộp nào thì khả năng được bi đỏ lớn hơn? Vì sao?
 
@@ -94,6 +100,8 @@ Vậy lấy từ hộp $B$ thì khả năng được bi đỏ lớn hơn, vì $\
 
 ### Dạng 3. Phân loại biến cố
 
+Phân loại biến cố chắc chắn, không thể hay ngẫu nhiên giúp bạn hình dung kết quả trước khi tính.
+
 :::example
 Gieo một con xúc xắc cân đối có $6$ mặt. Mỗi biến cố sau là chắc chắn, không thể hay ngẫu nhiên?
 
@@ -121,6 +129,8 @@ Vậy a) chắc chắn; b) không thể; c) và d) ngẫu nhiên.
 :::
 
 ### Dạng 4. Lấy bi trong hộp
+
+Bài lấy bi là cách quen thuộc để luyện đếm kết quả thuận lợi một cách cẩn thận.
 
 :::example
 Một hộp có $12$ viên bi cùng kích thước: $5$ bi đỏ, $4$ bi xanh, $3$ bi vàng. Lấy ngẫu nhiên một viên bi. Tính xác suất của biến cố $A$: "Lấy được bi đỏ" và biến cố $B$: "Lấy được bi xanh".

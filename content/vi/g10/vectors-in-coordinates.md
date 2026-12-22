@@ -225,6 +225,8 @@ Vậy $D(2; 4)$.
 - Đỉnh thứ tư của hình bình hành $ABCD$: giải $\overrightarrow{AB}=\overrightarrow{DC}$.
 Quay lại câu hỏi đầu bài: chỉ bằng phép cộng từng toạ độ, ta tìm được nơi Minh đến mà không cần vẽ bản đồ. Điều đáng nhớ nhất là mọi việc với vectơ đều quy về tính toán trên từng toạ độ. Bạn làm thêm các bài luyện tập để quen tay nhé.
 
+Khi đã có toạ độ, mọi phép toán với vectơ chỉ còn là cộng, trừ và nhân từng thành phần. Bạn cứ nhớ cụm "điểm cuối trừ điểm đầu", phần lớn bài trong chương sẽ trở nên gọn gàng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi nhân vectơ với một số, bạn nhân những tọa độ nào?

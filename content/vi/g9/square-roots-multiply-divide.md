@@ -155,6 +155,8 @@ Vậy tốc độ của sóng khoảng $6$ m/s, tức khoảng $21{,}6$ km/h.
 - Không có quy tắc như vậy cho phép cộng và phép trừ.
 Quay lại mảnh vườn đầu bài: nhân hai căn thành một căn đã cho ta diện tích đúng mà không cần bấm máy. Chỉ cần nhớ rằng hai quy tắc dành cho nhân và chia, còn cộng và trừ thì không. Bạn luyện tập vài bài để quen tay nhé.
 
+Khai căn một tích hay một thương giúp những phép tính tưởng như phức tạp trở nên gọn gàng. Bạn nhớ kiểm tra điều kiện các biểu thức dưới dấu căn không âm trước khi áp dụng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai thừa số dưới dấu căn đầu tiên có dấu gì?

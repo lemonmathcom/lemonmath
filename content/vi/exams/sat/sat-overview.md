@@ -144,7 +144,7 @@ B. 7
 C. 6.75
 D. 6
 ::key D
-Gọi $h$ là số giờ thuê. Từ $6+4h\le 33$ suy ra $h\le 6{,}75$. Thuê 6 giờ mất 30 đô la, còn 7 giờ mất 34 đô la. Nếu chọn C, em đã quên điều kiện số nguyên. B làm tròn vượt ngân sách, A bỏ qua phí ban đầu.
+Gọi $h$ là số giờ thuê. Từ $6+4h\le 33$ suy ra $h\le 6{,}75$. Thuê 6 giờ mất 30 đô la, còn 7 giờ mất 34 đô la. Nếu chọn C, bạn đã quên điều kiện số nguyên. B làm tròn vượt ngân sách, A bỏ qua phí ban đầu.
 
 ::mc TH
 <span data-drill-skill="sat.base"></span>A club has 240 members this year, which is 20% more than last year. How many members did it have last year?
@@ -153,10 +153,10 @@ B. 200
 C. 220
 D. 288
 ::key B
-Gọi số thành viên năm trước là $x$. Năm nay có $1{,}2x=240$ nên $x=200$. Kiểm tra lại, 20% của 200 là 40. Nếu chọn A, em đã trừ 20% của 240, tức dùng sai mốc ban đầu.
+Gọi số thành viên năm trước là $x$. Năm nay có $1{,}2x=240$ nên $x=200$. Kiểm tra lại, 20% của 200 là 40. Nếu chọn A, bạn đã trừ 20% của 240, tức dùng sai mốc ban đầu.
 :::
 
-**Bước tự sửa.** Nếu bất phương trình đúng mà đáp số sai, thử cả hai số nguyên kề nhau. Nếu viết sai ngay từ đầu, hãy diễn đạt điều kiện bằng lời. Ôn [bất phương trình](lesson:sat-linear-functions-inequalities) hoặc [tỉ lệ phần trăm](lesson:sat-ratios-percentages-units) theo chỗ em vướng.
+**Bước tự sửa.** Nếu bất phương trình đúng mà đáp số sai, thử cả hai số nguyên kề nhau. Nếu viết sai ngay từ đầu, hãy diễn đạt điều kiện bằng lời. Ôn [bất phương trình](lesson:sat-linear-functions-inequalities) hoặc [tỉ lệ phần trăm](lesson:sat-ratios-percentages-units) theo chỗ bạn vướng.
 
 <details class="drill-b" id="practice-b">
 <summary>Lượt B · 4 phút · Thử lại sau 3 ngày</summary>
@@ -171,7 +171,7 @@ B. 5.5
 C. 6
 D. 9
 ::key C
-“At least” nghĩa là ít nhất. Ta cần $17+6b\ge 50$, tức $b\ge 5{,}5$. Năm xô chỉ cho 47 lít, sáu xô cho 53 lít. Cần 6 xô đầy. Ở lượt A em chọn số nguyên phía dưới, còn ở đây phải chọn số phía trên.
+“At least” nghĩa là ít nhất. Ta cần $17+6b\ge 50$, tức $b\ge 5{,}5$. Năm xô chỉ cho 47 lít, sáu xô cho 53 lít. Cần 6 xô đầy. Ở lượt A bạn chọn số nguyên phía dưới, còn ở đây phải chọn số phía trên.
 
 ::sa VD
 <span data-drill-skill="sat.base"></span>An item sells for 84 dollars after a 30% discount. What was the original price in dollars?

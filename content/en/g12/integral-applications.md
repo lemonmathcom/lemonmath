@@ -189,6 +189,8 @@ All four slips can be avoided by sketching the graphs before you calculate.
 - Solid of revolution about the $x$-axis: $V=\pi\displaystyle\int_a^bf^2(x)\,dx$ (remember the square and the $\pi$).
 Back to the gate at the start: one integral replaces a rough estimate between two numbers with the exact answer. The idea to keep is to cut into thin slices and add them up. Now try the practice exercises.
 
+Integration turns area and volume problems into tidy calculations, as long as you set the limits and the function correctly. A quick sketch of the region usually saves you from sign mistakes.
+
 ## Practice
 
 **A question to start with.** Which side of the horizontal axis contains the curve?

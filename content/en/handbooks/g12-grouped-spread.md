@@ -10,6 +10,8 @@ description: "Explore grouped data: measures of spread with four worked examples
 
 Two delivery services both take 32.5 minutes on average. If you need to know when to be at home for a parcel, what else would you want to know?
 
+Two services with the same average can still differ a lot in how reliable they are. This guide helps you measure spread in grouped data with the range, interquartile range, variance and standard deviation.
+
 ## Key ideas
 
 :::definition Range
@@ -38,6 +40,8 @@ $$s^2=\frac{1}{n}\left(n_1x_1^2+n_2x_2^2+\cdots+n_kx_k^2\right)-\bar{x}^2.$$
 ## Worked examples
 
 ### Example 1. Comparing quartiles for weekly exercise time
+
+Use this when you need one number for how widely data is spread, and the interquartile range resists outliers.
 
 :::example
 The weekly hours of exercise of $30$ students are given in the table.
@@ -85,6 +89,8 @@ So statements a), b), c) are true; statement d) is false.
 
 ### Example 2. Which delivery service is more consistent?
 
+Variance and standard deviation measure how far values stray from the mean, so a smaller value means more consistency.
+
 :::example
 Two delivery services P and Q recorded the delivery times (minutes) of $40$ orders each.
 
@@ -128,6 +134,8 @@ So each service has a mean delivery time of $32.5$ minutes; the standard deviati
 
 ### Example 3. The spread of journey times
 
+Journey times are a good place to practise computing spread from a grouped table.
+
 :::example
 | Time (minutes) | $[0,10)$ | $[10,20)$ | $[20,30)$ | $[30,40)$ | $[40,50)$ |
 |---|---|---|---|---|---|
@@ -151,6 +159,8 @@ So $R=50$ minutes, $Q_1=15$, $Q_3=32.5$ and $\Delta_Q=32.5-15=17.5$ minutes. Abo
 :::
 
 ### Example 4. How much do sleep times vary?
+
+Sleep times give a familiar setting for comparing the spread of two groups.
 
 :::example
 The nightly sleep (hours) of $40$ students is grouped as follows. Find $\bar{x}$, $s^2$ and $s$.

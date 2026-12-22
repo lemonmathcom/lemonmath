@@ -149,6 +149,8 @@ $$\dfrac{30}{100}+\dfrac{27}{100}=\dfrac{57}{100}\ \text{(m)}.$$
 - Changing measurements: $1$ dm $=\dfrac{1}{10}$ m, $1$ cm $=\dfrac{1}{100}$ m, $1$ g $=\dfrac{1}{1\,000}$ kg.
 - If the denominators differ, find a common denominator before adding or subtracting decimal fractions.
 
+Decimal fractions have denominators of 10, 100 or 1,000, and they lead straight to decimals. Understand this well and the next lesson will be much easier.
+
 ## Practice
 
 **A question to start with.** Which denominators are ten, a hundred or a thousand?

@@ -100,6 +100,8 @@ Một nghiệm đúng về đại số vẫn có thể không phù hợp với b
 
 ### Dạng 1. Giải hệ bằng phương pháp thế
 
+Phương pháp thế hợp nhất khi một phương trình đã có sẵn một ẩn với hệ số bằng một.
+
 **Dấu hiệu nhận biết:** Một phương trình đã có dạng $x=ay+b$, $y=ax+b$ hoặc có hệ số của một ẩn bằng $1$ hay $-1$.
 
 **Cách làm:**
@@ -140,6 +142,8 @@ Vậy hệ có nghiệm duy nhất $(x;y)=(3;2)$.
 :::
 
 ### Dạng 2. Giải hệ bằng phương pháp cộng đại số
+
+Phương pháp cộng đại số tiện khi hệ số của một ẩn bằng nhau hoặc đối nhau ở hai phương trình.
 
 **Dấu hiệu nhận biết:** Hai phương trình có hệ số của một ẩn bằng nhau, đối nhau hoặc dễ biến đổi thành bằng nhau hay đối nhau.
 
@@ -183,6 +187,8 @@ Vậy nghiệm duy nhất của hệ là $(2;-1)$.
 :::
 
 ### Dạng 3. Xác định số nghiệm của hệ chứa tham số
+
+Với hệ chứa tham số, bạn so sánh các hệ số để biết khi nào hệ có một nghiệm, vô nghiệm hay vô số nghiệm.
 
 **Dấu hiệu nhận biết:** Một hoặc nhiều hệ số chứa tham số và đề bài yêu cầu xác định khi nào hệ có nghiệm duy nhất, vô nghiệm hoặc vô số nghiệm.
 
@@ -230,6 +236,8 @@ Hệ vô nghiệm.
 :::
 
 ### Dạng 4. Giải toán thực tế bằng cách lập hệ
+
+Khi lập hệ từ bài toán thực tế, bạn chọn ẩn rõ ràng và nhớ đối chiếu nghiệm với điều kiện của đề.
 
 **Dấu hiệu nhận biết:** Bài toán có hai đại lượng chưa biết và cung cấp hai mối quan hệ đủ để lập hệ phương trình.
 

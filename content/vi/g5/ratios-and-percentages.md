@@ -198,6 +198,8 @@ Vậy a) $9$ cm; b) tỉ lệ $1:500\,000$.
 - Với bản đồ tỉ lệ $1:n$, em lấy khoảng cách trên bản đồ nhân với $n$ để tìm khoảng cách thực tế.
 - Nhớ đổi đơn vị: $1$ km $=100\,000$ cm.
 
+Tỉ số và tỉ số phần trăm giúp em so sánh hai đại lượng. Em sẽ gặp chúng khắp nơi, từ giá giảm trong cửa hàng đến bản đồ.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đề bài nhắc đến đại lượng nào trước trong tỉ số?

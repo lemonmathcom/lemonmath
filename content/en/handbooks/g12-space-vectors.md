@@ -10,6 +10,8 @@ description: "Explore vectors in space with four worked examples and ten practic
 
 A drone is 120 m east, 50 m south and 60 m above its control station. What is the straight-line distance from the station to the drone?
 
+The straight-line distance comes straight from the coordinates, one of the tools in this chapter. This guide moves from vectors in space to the Oxyz coordinate system and vector operations in coordinates.
+
 ## Key ideas
 
 :::definition Vectors in space
@@ -69,6 +71,8 @@ $$\cos(\vec{a}, \vec{b})=\frac{x_1x_2+y_1y_2+z_1z_2}{\sqrt{x_1^2+y_1^2+z_1^2}\cd
 
 ### Example 1. Scalar products in a regular tetrahedron
 
+Use this with scalar products in familiar solids, where equal edges and angles make the work neat.
+
 :::example
 Let $ABCD$ be a regular tetrahedron with edge $2$ (all edges equal $2$, all faces are equilateral triangles). Find $\overrightarrow{AB}\cdot\overrightarrow{AC}$ and prove that $AB\perp CD$.
 
@@ -89,6 +93,8 @@ So $AB\perp CD$.
 
 ### Example 2. Recovering an endpoint from the midpoint
 
+The midpoint formula works backwards too, so a midpoint and one endpoint give you the other end.
+
 :::example
 Let $A(1, -2, 3)$ and $M(2, 0, 1)$. Find the point $N$ such that $M$ is the midpoint of $AN$.
 
@@ -108,6 +114,8 @@ So $N(3, 2, -1)$.
 :::
 
 ### Example 3. When are two vectors parallel?
+
+Two vectors are parallel when one is a multiple of the other, which is easy to test in coordinates.
 
 :::example
 Find $x$, $y$ such that the vectors $\vec{a}=(1, x, 3)$ and $\vec{b}=(-2, 4, y)$ are collinear.
@@ -135,6 +143,8 @@ So $x=-2$ and $y=-6$.
 :::
 
 ### Example 4. Spotting equal and opposite vectors
+
+Equal and opposite vectors are easiest to spot along parallel edges of a solid.
 
 :::example
 Let $ABCD.A'B'C'D'$ be a parallelepiped. Name the vectors other than $\overrightarrow{AA'}$ that are equal to $\overrightarrow{AA'}$ and whose endpoints are vertices of the parallelepiped. Do the same for the vectors opposite to $\overrightarrow{AB}$.

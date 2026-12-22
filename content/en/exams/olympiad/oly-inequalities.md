@@ -132,6 +132,8 @@ In most olympiad inequalities, equality happens when the variables are equal, or
 - least value | giá trị nhỏ nhất
 :::
 
+Inequalities ask you to find both the minimum and when equality holds. Only when you show the equality case is your solution truly complete.
+
 ## Similar exercises
 
 :::exercise A square in disguise

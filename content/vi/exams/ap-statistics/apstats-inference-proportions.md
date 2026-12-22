@@ -130,6 +130,8 @@ Vậy kết luận đúng là D, chọn đáp án **D**.
 - pooled proportion | tỉ lệ gộp
 :::
 
+Một bài suy luận đầy đủ luôn có giả thuyết, điều kiện, tính toán và kết luận trong ngữ cảnh. Thiếu bất kì phần nào, bạn đều có thể mất điểm dù phần tính đã đúng.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Mẫu số của tỉ lệ cần tính đếm những học sinh nào?

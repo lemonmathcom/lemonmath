@@ -192,6 +192,8 @@ $$8+24=32\ \text{(birds)}.$$
 - The second step must use the result of the first step.
 - Include the unit, then read the question again. Does your answer make sense?
 
+Two-step problems ask you to find a middle answer first. Read the question carefully and ask yourself what to work out first.
+
 ## Practice
 
 **A question to start with.** How much oil is in the tank after more is poured in but before any is used?

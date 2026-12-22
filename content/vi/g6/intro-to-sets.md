@@ -116,6 +116,8 @@ Viết tập hợp $D$ các chữ số của số $1221$ và cho biết $D$ có 
 - Khi liệt kê, bạn viết mỗi phần tử một lần. Đổi thứ tự các phần tử vẫn cho cùng một tập hợp.
 - Số tự nhiên gồm cả số $0$.
 
+Tập hợp là cách ta gom những đối tượng có chung một tính chất để nói về chúng cho rõ ràng. Ngôn ngữ nhỏ bé này sẽ theo bạn suốt những năm học Toán sau này.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bạn dùng kí hiệu nào để nói rằng một số là phần tử của tập hợp đã cho?

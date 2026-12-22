@@ -10,7 +10,7 @@ minutes: 45
 - Dùng véc-tơ để biểu diễn đường đi trong một hình và chứng minh hai đường thẳng song song hoặc ba điểm thẳng hàng.
 :::
 
-"Describe fully the single transformation that maps shape $P$ onto shape $Q$" (mô tả đầy đủ phép biến hình duy nhất biến hình $P$ thành hình $Q$). Câu này xuất hiện trong đề IGCSE hết lần này đến lần khác, và đó là một câu hào phóng: hai, ba điểm cho điều thường nhìn ra trong vài giây. Vậy mà nhiều em chỉ viết "rotation" và nhận một điểm trên ba. Thứ còn thiếu không phải là sự hiểu, mà là chi tiết.
+"Describe fully the single transformation that maps shape $P$ onto shape $Q$" (mô tả đầy đủ phép biến hình duy nhất biến hình $P$ thành hình $Q$). Câu này xuất hiện trong đề IGCSE hết lần này đến lần khác, và đó là một câu hào phóng: hai, ba điểm cho điều thường nhìn ra trong vài giây. Vậy mà nhiều bạn chỉ viết "rotation" và nhận một điểm trên ba. Thứ còn thiếu không phải là sự hiểu, mà là chi tiết.
 
 Bài này nói về những chi tiết ấy. Mỗi phép biến hình cần một danh sách thông tin cố định mới được coi là mô tả đầy đủ, và khi đã thuộc danh sách thì các em sẽ không mất những điểm đó nữa. Nửa sau của bài chuyển sang véc-tơ, ngôn ngữ của phép tịnh tiến, dẫn tới vài chứng minh gọn đẹp nhất trong đề.
 
@@ -125,6 +125,8 @@ Vậy $\overrightarrow{OM}=\tfrac12(\mathbf{a}+\mathbf{b})$ và $\overrightarrow
 - magnitude | độ dài (môđun) của véc-tơ
 - collinear | thẳng hàng
 :::
+
+Mô tả một phép biến hình cần đủ mọi thông tin: loại phép, tâm hay trục, góc hay hệ số. Bạn viết đủ các yếu tố ấy là đã được trọn điểm cho câu hỏi.
 
 ## Bài tập tương tự
 

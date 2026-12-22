@@ -152,6 +152,8 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(dong)}.$$
 - To multiply by a multiple of ten such as $30$: multiply by $3$, then by $10$.
 - Round the factors and multiply mentally. How close is your estimate to your answer?
 
+Multiplying by a two-digit number gives two partial products, and the second moves one column to the left. Remember this and your columns will stay straight.
+
 ## Practice
 
 **A question to start with.** Which place does the two occupy in the second factor? How many tens does it represent?

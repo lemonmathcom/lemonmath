@@ -5,9 +5,9 @@ description: Hành trình của Toán học qua Lưỡng Hà, Ai Cập, Hy Lạp
 date: 2026-12-17
 ---
 
-**Em muốn bắt đầu từ đâu?** Nếu thích bí ẩn, hãy tìm [mẩu xương có những vạch khắc](#truoc-ca-chu-viet-nhung-vach-khac-tren-xuong). Nếu thích làm thí nghiệm, em chỉ cần một cây bút và chiếc đèn pin ở [chặng Hy Lạp](#hy-lap-tu-tinh-ra-den-chung-minh). Còn nếu thích đố cả nhà, hãy thử câu đố sau hàng rào ở [chặng Trung Hoa](#trung-hoa-que-tinh-so-am-va-con-so).
+**Bạn muốn bắt đầu từ đâu?** Nếu thích bí ẩn, hãy tìm [mẩu xương có những vạch khắc](#truoc-ca-chu-viet-nhung-vach-khac-tren-xuong). Nếu thích làm thí nghiệm, bạn chỉ cần một cây bút và chiếc đèn pin ở [chặng Hy Lạp](#hy-lap-tu-tinh-ra-den-chung-minh). Còn nếu thích đố cả nhà, hãy thử câu đố sau hàng rào ở [chặng Trung Hoa](#trung-hoa-que-tinh-so-am-va-con-so).
 
-Mỗi chặng có một chuyện ngắn để em tự thử. Mở “Tìm hiểu thêm” khi em muốn biết người xưa đã làm thế nào. Những tình huống tưởng tượng dùng để giải thích ý tưởng. Nguồn cho các sự kiện lịch sử nằm ở cuối bài.
+Mỗi chặng có một chuyện ngắn để bạn tự thử. Mở “Tìm hiểu thêm” khi bạn muốn biết người xưa đã làm thế nào. Những tình huống tưởng tượng dùng để giải thích ý tưởng. Nguồn cho các sự kiện lịch sử nằm ở cuối bài.
 
 ## Dòng thời gian trong một phút
 
@@ -35,11 +35,11 @@ Mỗi chặng có một chuyện ngắn để em tự thử. Mở “Tìm hiểu
 
 ## Trước cả chữ viết: những vạch khắc trên xương
 
-**Em có thể đếm mà không viết số không?**
+**Bạn có thể đếm mà không viết số không?**
 
-Hãy tưởng tượng em trông một đàn dê. Sáng nay, cứ một con đi qua cổng, em vạch một nét lên đất. Chiều về, mỗi con đi vào, em xóa một nét. Còn hai nét. Điều gì có thể đã xảy ra?
+Hãy tưởng tượng bạn trông một đàn dê. Sáng nay, cứ một con đi qua cổng, bạn vạch một nét lên đất. Chiều về, mỗi con đi vào, bạn xóa một nét. Còn hai nét. Điều gì có thể đã xảy ra?
 
-Có thể hai con chưa về. Cũng có thể lúc sáng em vạch thừa. Chỉ nhìn các vạch, ta chưa thể biết chắc câu chuyện phía sau. Các nhà khoa học gặp đúng câu hỏi ấy khi tìm thấy một mẩu xương lạ.
+Có thể hai con chưa về. Cũng có thể lúc sáng bạn vạch thừa. Chỉ nhìn các vạch, ta chưa thể biết chắc câu chuyện phía sau. Các nhà khoa học gặp đúng câu hỏi ấy khi tìm thấy một mẩu xương lạ.
 
 [[history-more]]
 
@@ -51,7 +51,7 @@ Các vạch ấy nghĩa là gì? Có người cho đó là que đếm, có ngư�
 
 **Sao một giờ lại có 60 phút?**
 
-Em rủ ba bạn cùng chơi trong một giờ. Chia đều cho bốn người, mỗi người được 15 phút. Nếu có thêm một bạn, mỗi người được 12 phút. Bây giờ thử chia 100 phút cho ba người. Em thấy số 60 tiện ở điểm nào rồi chứ?
+Bạn rủ ba bạn cùng chơi trong một giờ. Chia đều cho bốn người, mỗi người được 15 phút. Nếu có thêm một bạn, mỗi người được 12 phút. Bây giờ thử chia 100 phút cho ba người. Bạn thấy số 60 tiện ở điểm nào rồi chứ?
 
 Điều đó giúp ta hiểu vì sao cách đếm theo nhóm 60 rất tiện. Còn lí do chính xác người xưa chọn con số ấy thì khó biết chắc.
 
@@ -87,7 +87,7 @@ Bạn sẽ gặp lại $\sqrt2$ trong bài [Số vô tỉ, căn bậc hai số h
 
 **Từ lò bánh đến cuộn giấy cói**
 
-Em còn nhớ sáu chiếc đĩa ở đầu bài chứ? Gấp một dải giấy làm đôi. Trên dải khác dài bằng thế, đánh dấu ba phần bằng nhau. Đặt một nửa và một phần ba nối đuôi nhau. Em thấy còn thiếu đúng một phần sáu dải giấy để được trọn một ổ.
+Bạn còn nhớ sáu chiếc đĩa ở đầu bài chứ? Gấp một dải giấy làm đôi. Trên dải khác dài bằng thế, đánh dấu ba phần bằng nhau. Đặt một nửa và một phần ba nối đuôi nhau. Bạn thấy còn thiếu đúng một phần sáu dải giấy để được trọn một ổ.
 
 Câu chuyện ở lò bánh là do chúng ta tưởng tượng. Điều có thật là người Ai Cập đã để lại những cách tính với phân số trên giấy cói. Các phân số trong bài được viết bằng kí hiệu ngày nay.
 
@@ -124,7 +124,7 @@ $$13\cdot24=192+96+24=312.$$
 
 Dựng thẳng một chiếc bút trên bàn. Chiếu đèn pin từ trên xuống, rồi nghiêng đèn sang một bên. Bóng bút dài ra dù cây bút vẫn thế. Vậy cái bóng còn cho ta biết điều gì ngoài chiều cao của bút?
 
-Nó cho biết ánh sáng chiếu nghiêng đến mức nào. Bây giờ em thử nghĩ lớn hơn một chút. Nếu hai nơi cùng đo bóng vào một thời điểm, liệu ta có thể biết Trái Đất cong ra sao?
+Nó cho biết ánh sáng chiếu nghiêng đến mức nào. Bây giờ bạn thử nghĩ lớn hơn một chút. Nếu hai nơi cùng đo bóng vào một thời điểm, liệu ta có thể biết Trái Đất cong ra sao?
 
 [[history-more]]
 
@@ -155,11 +155,11 @@ Tên gọi không phải lúc nào cũng chỉ người tìm ra đầu tiên. Qu
 
 ## Trung Hoa: que tính, số âm và con số π
 
-**Chỉ nhìn chân, em có đoán được con vật?**
+**Chỉ nhìn chân, bạn có đoán được con vật?**
 
-Sau hàng rào chỉ có gà và thỏ. Em đếm được ba cái đầu và tám cái chân. Nếu cả ba đều là gà thì chỉ có sáu chân. Đổi một con gà thành một con thỏ, số đầu có đổi không? Số chân thì sao?
+Sau hàng rào chỉ có gà và thỏ. Bạn đếm được ba cái đầu và tám cái chân. Nếu cả ba đều là gà thì chỉ có sáu chân. Đổi một con gà thành một con thỏ, số đầu có đổi không? Số chân thì sao?
 
-Mỗi lần đổi, số đầu vẫn thế, số chân tăng hai. Vậy sau hàng rào có hai con gà và một con thỏ. Em vừa tìm được mẹo để giải một bài toán trong sách cổ.
+Mỗi lần đổi, số đầu vẫn thế, số chân tăng hai. Vậy sau hàng rào có hai con gà và một con thỏ. Bạn vừa tìm được mẹo để giải một bài toán trong sách cổ.
 
 [[history-more]]
 
@@ -213,7 +213,7 @@ Khoảng năm 1400, ở vùng Kerala miền nam Ấn Độ, Madhava còn tìm ra
 
 **Bí mật của chiếc túi kín**
 
-Trong túi có vài viên bi. Em bỏ thêm 5 viên, đếm được tất cả 12 viên. Muốn biết lúc đầu có mấy viên, em chỉ việc lấy 5 viên vừa bỏ vào ra. Còn 7 viên!
+Trong túi có vài viên bi. Bạn bỏ thêm 5 viên, đếm được tất cả 12 viên. Muốn biết lúc đầu có mấy viên, bạn chỉ việc lấy 5 viên vừa bỏ vào ra. Còn 7 viên!
 
 Nếu gọi số bi chưa biết là $x$, câu chuyện trở thành $x+5=12$. Tìm lại thứ đang ẩn đi chính là một việc người học đại số thường làm. Với bài khó hơn, có lúc ta cần ghép thêm cả một mảnh hình vuông.
 
@@ -274,9 +274,9 @@ Nhưng nhà báo khoa học Brian Hayes đã lần ngược hơn một trăm phi
 
 **Thử đúng ba lần đã đủ chưa?**
 
-Em thử tính $1+3$, rồi $3+5$, rồi $5+7$. Kết quả đều là số chẵn. Nhưng nếu thử đến sáng mai, ta vẫn chưa thử được mọi cặp số lẻ.
+Bạn thử tính $1+3$, rồi $3+5$, rồi $5+7$. Kết quả đều là số chẵn. Nhưng nếu thử đến sáng mai, ta vẫn chưa thử được mọi cặp số lẻ.
 
-Hãy xếp mỗi số lẻ thành từng đôi que tính. Mỗi bên còn thừa một que. Ghép hai que lẻ lại, em có thêm một đôi. Cách giải thích này dùng được cho bất cứ hai số lẻ nào. Đó là sức mạnh của một chứng minh.
+Hãy xếp mỗi số lẻ thành từng đôi que tính. Mỗi bên còn thừa một que. Ghép hai que lẻ lại, bạn có thêm một đôi. Cách giải thích này dùng được cho bất cứ hai số lẻ nào. Đó là sức mạnh của một chứng minh.
 
 [[history-more]]
 
@@ -294,7 +294,7 @@ Còn câu đố bên lề sách của Fermat? Từ năm 1986, Andrew Wiles (Anh)
 
 **Từ con thỏ đến con chó**
 
-Em còn nhớ ba cái đầu và tám cái chân sau hàng rào không? Nếu thay con thỏ bằng con chó, em có phải tính lại không?
+Bạn còn nhớ ba cái đầu và tám cái chân sau hàng rào không? Nếu thay con thỏ bằng con chó, bạn có phải tính lại không?
 
 Thỏ và chó đều có bốn chân. Câu chuyện đổi nhân vật mà phép tính vẫn y nguyên. Trong sách toán của người Việt cũng có một hành trình rất thú vị từ bài gà và thỏ đến câu đố gà và chó.
 
@@ -312,11 +312,11 @@ Thỏ và chó đều có bốn chân. Câu chuyện đổi nhân vật mà phé
 
 ## Hôm nay: toán học gặp trí tuệ nhân tạo
 
-**Em làm người kiểm tra nhé!**
+**Bạn làm người kiểm tra nhé!**
 
-Hãy tưởng tượng một trợ lí máy tính bảo rằng “Ba con gà và một con chó có tám chân”. Em tin ngay hay muốn đếm thử?
+Hãy tưởng tượng một trợ lí máy tính bảo rằng “Ba con gà và một con chó có tám chân”. Bạn tin ngay hay muốn đếm thử?
 
-Ba con gà có sáu chân, thêm bốn chân chó là mười. Một câu trả lời nghe rất tự tin vẫn có thể sai. Lần tới, thử hỏi “Bạn chỉ cho mình từng bước được không?” rồi tự kiểm tra một bước em hiểu rõ.
+Ba con gà có sáu chân, thêm bốn chân chó là mười. Một câu trả lời nghe rất tự tin vẫn có thể sai. Lần tới, thử hỏi “Bạn chỉ cho mình từng bước được không?” rồi tự kiểm tra một bước bạn hiểu rõ.
 
 [[history-more]]
 

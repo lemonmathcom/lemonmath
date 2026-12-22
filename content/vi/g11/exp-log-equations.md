@@ -211,6 +211,8 @@ Giải phương trình $\log_3(2x-1)=2$. Gõ giá trị của $x$.
 - Phương pháp: cùng cơ số, lấy lôgarit, đặt ẩn phụ $t=a^x>0$; kiểm tra điều kiện xác định để loại nghiệm ngoại lai.
 - Thực tế: giải $a^t\ge b$ bằng $t\ge\log_ab$ rồi lấy số nguyên phù hợp.
 
+Với phương trình mũ và lôgarit, bước đặt điều kiện và đưa về cùng cơ số làm nên phần lớn lời giải. Bạn cũng nhớ để ý cơ số lớn hơn hay nhỏ hơn một khi giải bất phương trình.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Vế phải viết được thành lũy thừa nào của cơ số bên trái?

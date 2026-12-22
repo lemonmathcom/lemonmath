@@ -97,6 +97,8 @@ Vậy bạn đó được $6{,}5$ điểm và nên ưu tiên ôn bài toán lậ
 - Thử lại nghiệm vào đề bài để phát hiện sai dấu.
 - Chấm theo barem và ghi sổ lỗi theo nguyên nhân; ôn trước nhóm lỗi mất nhiều điểm nhất.
 
+Làm đề thử đúng giờ giúp bạn quen nhịp phòng thi mà không cần áp lực của ngày thi thật. Điều quý nhất sau mỗi đề không phải là điểm số, mà là sổ lỗi bạn ghi lại để lần sau làm tốt hơn.
+
 ## Luyện tập
 
 Dưới đây là **đề số 1**. Hãy đặt đồng hồ $120$ phút, làm bài rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi, các bài còn lại là bài tập chấm điểm và lập kế hoạch sau khi làm đề.

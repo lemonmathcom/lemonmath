@@ -17,9 +17,9 @@ On a summer day Hà puts a thermometer in the yard and writes down the temperatu
 |---|---|---|---|---|---|---|---|
 | Temperature (°C) | 24 | 26 | 29 | 33 | 34 | 31 | 28 |
 
-From the table you can say at once that at 12 o'clock it was 33 °C. But what if someone asks how the day warmed up and cooled down, and when the temperature rose fastest? You would have to compare pair after pair of numbers, which is tiring. Is there a way to see the whole story of the day at a single glance?
+The table tells you straight away that at 12 noon the temperature was 33 °C. To find out when it rose fastest, though, you have to compare each reading with the next. Could you show at a glance how the day warmed up and cooled down?
 
-There is, and you have met it before: hospital charts, river levels in the flood season and a shop's takings are all drawn this way. In the last lesson, bar charts helped us compare separate items. This lesson helps us follow **one quantity as it changes over time**.
+You may have seen a line graph on a hospital temperature chart or in a report on river levels during a flood. We can draw one whenever we want to follow **one quantity as it changes over time**.
 
 ## Line graphs
 
@@ -31,7 +31,7 @@ First we look at how much the temperature changes every two hours:
 |---|---|---|---|---|---|---|
 | Change (°C) | +2 | +3 | +4 | +1 | −3 | −3 |
 
-In the morning the temperature rises, with bigger rises until 12 o'clock, then a smaller one; in the afternoon it falls. Now we draw that story. Each reading becomes a point: the horizontal coordinate is the time and the vertical coordinate is the temperature. Then we join consecutive points with straight line segments.
+Look at the morning readings. The rises get larger up to 12 noon. Then the temperature rises more slowly before it starts to fall. Plot a point for each reading, using the time as the horizontal coordinate and the temperature as the vertical coordinate. What shape do you see when you join consecutive points with straight line segments?
 
 :::graph Temperature in Hà's yard (°C) by time of day
 alt: Line graph of temperature by hour: it rises from 24 degrees at 6 o'clock to 34 degrees at 14 o'clock, then falls to 28 degrees at 18 o'clock
@@ -59,7 +59,7 @@ Now you can see it straight away: the line climbs in the morning, peaks at 14 o'
 A **line graph** shows how a quantity changes over time. Each data value is a **point**: its horizontal coordinate is the time and its vertical coordinate is the value of the quantity. Consecutive points are joined by **straight line segments**.
 :::
 
-**Going deeper.** A segment that goes up shows an increase, one that goes down shows a decrease, and a horizontal one shows no change. When the time intervals are equal, a steeper segment means a faster change. One thing to remember: we only measured at the times recorded. The part of a segment between two points helps the eye follow the trend, but a value read from it is an estimate, not a measurement.
+**Going deeper.** Read the graph from left to right. An upward segment shows a rise, a downward one shows a fall and a horizontal one shows no change. Over equal time intervals, a steeper segment means a faster change. What if you read the temperature halfway between two readings? Hà took measurements only at the ends of the segment, so the value you read in between is an estimate.
 
 A line graph does not replace a bar chart. A bar chart suits comparing separate items (sports, classes). A line graph suits data in time order (hour by hour, month by month, week by week).
 
@@ -261,7 +261,7 @@ Hence a) highest in month 5, lowest in month 2; b) $300$ thousand đồng; c) th
 - When drawing: use even scales, write the unit, and join only consecutive points in time order.
 - A value between two points is only an estimate; do not predict far beyond the data.
 
-The question at the start now has an answer: that day was hottest at 14 o'clock ($34$ °C), and the temperature rose fastest between 10 and 12 o'clock. The best way to remember all this is to draw a graph from your own data, such as the temperature or the number of pages you read each day.
+The highest point and the steepest upward segment on Hà’s graph tell you different things. The temperature peaked at hour 14 on the graph ($34$ °C) and rose fastest between 10 am and 12 noon. Try plotting how many pages you read each day. Which day has the highest point, and where does the graph climb most steeply?
 
 ## Practice
 
@@ -313,7 +313,7 @@ c) Between which two consecutive days was the rise the greatest?
 **Steps:**
 1. a) Find the largest number in the table.
 2. b) Work out $30-35$ and look at its sign.
-3. c) Work out the changes for the four intervals and pick the greatest rise.
+3. c) Compare each value with the one before it. Which of the four intervals shows the greatest rise?
 
 ::solution
 a) The largest number is $50$, on Thursday. So the most books were borrowed on Thursday.

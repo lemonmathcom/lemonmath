@@ -141,6 +141,8 @@ Vậy kết quả là $3\,700$ và $600$.
 - Với bài toán nhiều bước, em nhớ ghi đơn vị ở mỗi bước. Nếu chia nhóm mà vẫn còn người chưa có chỗ, em cần thêm một nhóm nữa.
 Câu hỏi đầu bài là mỗi thùng có bao nhiêu quyển sách: ta cộng số sách của hai tuần, rồi chia đều vào các thùng, hoặc viết gọn bằng dấu ngoặc. Em nhớ rằng có ngoặc thì làm trong ngoặc trước, rồi luyện thêm vài bài cho quen tay.
 
+Các phép tính với số tự nhiên là nền móng cho mọi bài toán sau này. Em làm chắc tay từng bước là sẽ ngày càng nhanh.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Ở phép tính đầu, em bắt đầu từ hàng nào?

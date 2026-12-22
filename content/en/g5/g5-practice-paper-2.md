@@ -89,6 +89,8 @@ An cycles $10$ km in $50$ minutes. Binh cycles $9$ km in $40$ minutes. Who is fa
 - Volume and area: remember the formulas and $1\ \text{dm}^3=1$ litre.
 - Percentages and fractions of a number: multiply the number by the fraction, or divide by $100$ and multiply by the percentage.
 
+Doing a practice paper helps you get used to a full test. Afterwards, look back at the questions you got wrong so you can do better next time.
+
 ## Practice
 
 **A question to start with.** Which part of the expression is in brackets? Work that out before multiplying.

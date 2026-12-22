@@ -10,6 +10,8 @@ description: "Toán lớp 9 • Tần số và tần số tương đối. Học 
 
 Cả lớp 9C và lớp 9D đều có $14$ bạn ngủ từ tám giờ trở lên mỗi đêm. Nếu một lớp có $40$ bạn, lớp kia có $35$ bạn, hai tỉ lệ có bằng nhau không?
 
+Khi hai nhóm có số người khác nhau, ta cần so tần số tương đối chứ không so số đếm. Cẩm nang này giúp bạn lập bảng tần số, tần số tương đối, kể cả với số liệu ghép nhóm, và đọc các biểu đồ đi kèm.
+
 ## Kiến thức cần nhớ
 
 :::definition Tần số và bảng tần số
@@ -35,6 +37,8 @@ $$f_i=\frac{m_i}{n}\cdot100\%.$$
 ## Bốn dạng toán và ví dụ
 
 ### Dạng 1. Bảng tần số và biểu đồ tần số
+
+Bạn dùng dạng này khi cần gom một dãy số liệu thành bảng tần số cho dễ nhìn.
 
 :::example
 Giả sử trong 60 xe máy qua cổng trường lúc 6 giờ 45 có $21$ xe chở 1 người, $34$ xe chở 2 người, $5$ xe chở 3 người.
@@ -73,6 +77,8 @@ Vậy cần ít nhất $3$ chuyến xe buýt. *Nhận xét:* chỉ $3$ chuyến 
 
 ### Dạng 2. Bảng tần số tương đối và biểu đồ tần số tương đối
 
+Tần số tương đối cho phép so sánh hai nhóm có số lượng khác nhau một cách công bằng.
+
 :::example
 Một mẫu dữ liệu có bốn giá trị với tần số tương đối $25\%$, $40\%$, $20\%$, $15\%$. Tính số đo góc ở tâm của các hình quạt tương ứng trong biểu đồ hình quạt tròn.
 
@@ -93,6 +99,8 @@ Vậy các góc ở tâm lần lượt là $90^\circ$, $144^\circ$, $72^\circ$, 
 :::
 
 ### Dạng 3. Bảng tần số, tần số tương đối ghép nhóm và biểu đồ
+
+Với số liệu nhiều giá trị, ghép nhóm giúp bảng gọn mà vẫn giữ được bức tranh chung.
 
 :::example
 Giả sử khối lượng rác sinh hoạt (kg) mỗi ngày của 50 hộ gia đình có bảng tần số ghép nhóm: $[0; 2)$: $8$ hộ, $[2; 4)$: $19$ hộ, $[4; 6)$: $15$ hộ, $[6; 8)$: $8$ hộ.
@@ -129,6 +137,8 @@ Vậy có $46\%$ số hộ thải từ $4$ kg rác trở lên mỗi ngày.
 :::
 
 ### Dạng 4. Số bàn thắng trong giải bóng đá
+
+Bài bàn thắng là ví dụ quen thuộc để luyện đọc và lập bảng tần số từ dữ liệu thật.
 
 :::example
 Giả sử số bàn thắng trong 20 trận của một giải bóng đá học sinh như sau:

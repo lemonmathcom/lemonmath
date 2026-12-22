@@ -11,9 +11,9 @@ minutes: 25
 - Solve real problems about mixing, building and sharing money in a given ratio.
 :::
 
-Suppose Mr Hùng is about to plaster a wall and mixes his mortar the way builders usually do: for every $2$ bags of cement he uses $7$ bags of sand, so cement and sand are in the ratio $2:7$. Today he has already brought $63$ bags of sand. How many bags of cement does he need for the mix to be right?
+Before plastering a wall, Mr Hùng plans to mix $2$ bags of cement with every $7$ bags of sand. That gives a cement to sand ratio of $2:7$. He already has $63$ bags of sand. How many bags of cement should he buy to keep the mix in the same ratio?
 
-You met ratios in Year 6. This lesson takes one more step. When two ratios are equal, there is a neat way to find the missing number. And when several ratios are equal at once, you can share a sum of money or a batch of mortar exactly in the ratio you are given, without trying numbers one by one.
+In Year 6 you used ratios to compare two numbers. Which ratio should stay the same when Mr Hùng mixes a larger batch of mortar? Setting two ratios equal will help you find the missing number. A chain of equal ratios can even help you share a sum of money in given proportions.
 
 ## Proportions
 
@@ -57,7 +57,7 @@ c) We have $1.2:1.8=\dfrac{1.2}{1.8}$ and $2:3=\dfrac23$. Since $1.2\cdot3=3.6$ 
 So the pairs in a) and c) form proportions, and the pair in b) does not.
 :::
 
-Once we have cross-multiplication, finding a missing number in a proportion is just solving a linear equation.
+What happens if you cross-multiply when one number in a proportion is missing? You get a linear equation that you can solve to find the number.
 
 :::example Finding a missing number
 Find $x$, given that:
@@ -83,7 +83,7 @@ $$\frac69=\frac{10}{15},\qquad \frac6{10}=\frac9{15},\qquad \frac{15}9=\frac{10}
 Check by simplifying: in the four equations the ratios are equal to $\dfrac23$, $\dfrac35$, $\dfrac53$ and $\dfrac32$ respectively (on both sides each time). So we have formed the four proportions above.
 :::
 
-Now we answer Mr Hùng's question, going through all four steps of solving a problem.
+Let’s go back to Mr Hùng’s mortar and work through the problem, from identifying the ratio to checking the answer.
 
 :::example Mixing mortar
 Suppose the mortar recipe says that cement and sand are in the ratio $2:7$. Mr Hùng already has $63$ bags of sand. How many bags of cement does he need?
@@ -179,6 +179,8 @@ So Hà receives $4$ million đồng, Hùng receives $6$ million đồng and Lan 
 - Use the sum when the sum is known, use the difference when the difference is known, and take the numerator and denominator in the same order.
 - Real problems: define the unknowns, form the chain of ratios, apply the property, then check.
 
+To check whether two ratios are equal, compare their cross-products. To share a total in given proportions, try writing a chain of equal ratios using the unknown shares.
+
 ## Practice
 
 **A question to start with.** Are the two cross products equal?
@@ -196,7 +198,7 @@ c) $1.5:2.5$ and $3:5$.
 **What you need:** two ratios form a proportion when their cross-products are equal.
 
 **Steps:**
-1. a) Work out $15\cdot35$ and $21\cdot25$.
+1. a) Work out the cross-products $15\cdot35$ and $21\cdot25$ and compare your results.
 2. b) Work out $7\cdot35$ and $12\cdot21$.
 3. c) Write $1.5:2.5=\dfrac{1.5}{2.5}$, then work out $1.5\cdot5$ and $2.5\cdot3$.
 

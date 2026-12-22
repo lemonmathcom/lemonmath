@@ -228,6 +228,8 @@ Trước khi giải $\cos(\theta-\alpha)=0{,}4$, hãy phác đường côsin tr�
 - giá trị chính | principal value
 :::
 
+Lượng giác ở A-level dùng radian là chính, nên bạn kiểm tra chế độ máy tính trước mỗi bài. Khi giải phương trình, bạn liệt kê đủ nghiệm trong khoảng đề cho để không mất nghiệm.
+
 ## Bài tập tương tự
 
 :::exercise Hình quạt biết diện tích

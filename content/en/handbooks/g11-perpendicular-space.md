@@ -10,6 +10,8 @@ description: "Explore perpendicularity, angles, distances and volumes with four 
 
 One diagonal brace runs across the top of a bookcase and another across its base. How can you measure the angle between the braces when they don’t meet?
 
+Measuring an angle between lines that never meet is one of the new ideas of solid geometry. This guide covers perpendicularity, orthogonal projection, angles and distances in space.
+
 ## Key ideas
 
 :::definition Angle between two lines in space
@@ -60,6 +62,8 @@ $$V=\frac13h\left(B+\sqrt{BB'}+B'\right).$$
 
 ### Example 1. The angle between two diagonal braces
 
+Use this to find the angle between two lines, even when they do not meet.
+
 :::example
 Suppose the frame of a bookcase is a cuboid $ABCD.A'B'C'D'$ with $AB=40$ cm, $AD=90$ cm, $AA'=30$ cm (hypothetical figures). What angle do the diagonal bars $AC$ (on the base) and $B'D'$ (on the top face) make with each other (to one decimal place of a degree)?
 
@@ -86,6 +90,8 @@ So the two diagonal bars make an angle of about $47.9^\circ$.
 :::
 
 ### Example 2. Which lines are perpendicular in a pyramid?
+
+A line is perpendicular to a plane when it is perpendicular to two intersecting lines in that plane.
 
 :::example
 Decide whether each statement is true or false. The pyramid $S.ABCD$ has a square base $ABCD$ and $SA\perp(ABCD)$.
@@ -123,6 +129,8 @@ So statements b), d) are true; statements a), c) are false.
 
 ### Example 3. Checking claims about lines and planes
 
+Checking claims carefully is the best way to sharpen your picture of lines and planes in space.
+
 :::example
 Decide whether each statement is true or false. Let $d$ be a line and $(P)$ a plane.
 
@@ -158,6 +166,8 @@ So statements a), d) are true; statements b), c) are false.
 :::
 
 ### Example 4. Finding angles between the faces of a pyramid
+
+The angle between two faces is measured along a line perpendicular to their common edge.
 
 :::example
 The pyramid $S.ABCD$ has a rectangular base with $AB=3$ and $AD=4$, $SA\perp(ABCD)$ and $SA=4$. Is each statement true or false?

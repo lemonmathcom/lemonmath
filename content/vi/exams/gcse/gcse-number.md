@@ -178,6 +178,8 @@ Hầu như ai cũng từng vấp ít nhất một lần ở những chỗ này, 
 - cắt bớt chữ số (không làm tròn) | truncate
 :::
 
+Phân số, luỹ thừa và dạng chuẩn xuất hiện trong cả đề có máy tính lẫn không máy tính. Bạn luyện tính tay thật chắc để không phụ thuộc vào máy.
+
 ## Bài tập tương tự
 
 :::exercise

@@ -164,6 +164,8 @@ Viết tập hợp $X$ các số tự nhiên $x$ thoả mãn $17<x\le22$. Tập 
 - Khi so sánh hai số tự nhiên, số có nhiều chữ số hơn thì lớn hơn. Nếu số chữ số bằng nhau, bạn so từng hàng từ trái sang phải.
 - Số liền sau của $a$ là $a+1$; số liền trước của $a\ne0$ là $a-1$.
 
+Giá trị của một chữ số phụ thuộc vào vị trí của nó trong số, đó là điều cốt lõi của hệ thập phân. Nắm vững điều này, việc đọc, viết và so sánh số lớn sẽ trở nên rất tự nhiên.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bạn hãy nhìn từng hàng. Chữ số không nằm ở những hàng nào?

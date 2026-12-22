@@ -107,6 +107,8 @@ $\displaystyle\lim_{b\to\infty}\Big[\ln x\Big]_1^b=\lim_{b\to\infty}\ln b=\infty
 - converge / diverge | hội tụ / phân kì
 :::
 
+Mỗi kĩ thuật tích phân phù hợp với một dạng riêng, và nhận ra dạng chiếm một nửa lời giải. Sau khi đổi biến, bạn nhớ đổi cả cận hoặc đổi ngược lại về biến cũ.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Khi lấy đạo hàm để thử lại, số mũ sinh thêm thừa số nào?

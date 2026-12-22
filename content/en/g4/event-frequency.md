@@ -120,6 +120,8 @@ $$15-9=6\ \text{(times)}.$$
 - With two possible outcomes, subtract the count for one from the total number of trials to find the count for the other.
 Back to Nam's coin: by counting carefully, we find that heads came up six times and tails four times, and the total matches the tosses. Always check the total, then try the practice questions.
 
+Counting how often something happens shows you how common it is. Try tossing a coin a few times and recording what you get.
+
 ## Practice
 
 **A question to start with.** How could you record each head as you read the results?

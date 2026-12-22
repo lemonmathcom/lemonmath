@@ -210,6 +210,8 @@ Vậy sau $3$ năm bác Hoa có khoảng $119{,}10$ triệu đồng và sau $2{,
 - So sánh: $a>1$ thì số mũ lớn hơn cho giá trị lớn hơn; $0<a<1$ thì ngược lại.
 - Bài toán thực tế: lãi kép, tăng trưởng, khấu hao đều có dạng (giá trị đầu) $\times$ (tỉ lệ)$^{t}$.
 
+Lũy thừa với số mũ thực mở rộng những gì bạn đã biết về lũy thừa nguyên mà vẫn giữ nguyên các tính chất quen thuộc. Bạn chỉ cần nhớ thêm điều kiện cơ số dương mỗi khi số mũ không còn là số nguyên.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đổi dấu số mũ thì phải làm gì với cơ số?

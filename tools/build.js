@@ -28,6 +28,7 @@ const recovery = require('./recovery');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const world = require('./world.js');   // pages for learners outside Vietnam (21/12/2026)
+const examCorner = require('./exam-corner.js');   // Góc ôn thi vào 10, tốt nghiệp, lên lớp 6 (22/12/2026)
 const { lessonMeta } = require('./lesson-meta');
 const { gradeMeta, chapterMeta } = require('./curriculum-meta');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
@@ -60,6 +61,8 @@ function whyMathsPage(lang) {
 const spot = require('./spot-error.js');
 const discoverMod = require('./discover.js');   // Khám phá Toán học (mẫu 22/12/2026)
 let discover = null;
+const puzzlesMod = require('./puzzles.js');   // Các tuần trước của Câu đố tuần (22/12/2026)
+let puzzles = null;
 
 function spotLink(lang, d, vi, en) {
   return '<a href="' + relDir(d, spot.dir(lang)) + '">' + (lang === 'vi' ? vi : en) + ' →</a>';
@@ -564,7 +567,9 @@ function shell(o) {
   const printMode = o.lightPrint ? ' data-print-on-demand' : exportsDocuments ? '' : ' data-print-idle';
   const ogImage = site.url + (o.sharePhoto?.src || (lang === 'vi' ? '/assets/og-image-vi.png' : '/assets/og-image.png'));
   const altLang = other(lang);
-  const alternates = o.noindex ? '' : (lang === 'en'
+  // A page with no twin in the other language keeps its language switch but has no hreflang (22/12/2026: a one-way
+  // hreflang pointing at a page that does not point back is ignored by Google and shows up as an error).
+  const alternates = o.noindex || o.noHreflang ? '' : (lang === 'en'
     ? [['en', d], ['vi', o.altDir], ['x-default', d]]
     : [['en', o.altDir], ['vi', d], ['x-default', o.altDir]]
   ).map((a) => '<link rel="alternate" hreflang="' + a[0] + '" href="' + esc(abs(a[1])) + '">').join('\n');
@@ -701,13 +706,13 @@ function shell(o) {
     (footerUrl ? ' data-doc-url="' + esc(footerUrl) + '"' : '') + '>\n' +
     '<a class="skip" href="#main"><span data-nosnippet>' + esc(T.skip) + '</span></a>\n' +
     '<header class="topbar">\n' +
-    '  <button id="menu-btn" class="icon-btn" type="button" aria-label="' + esc(o.side ? T.menu : T.openMenu) + '" aria-expanded="false" aria-controls="sidebar" hidden>☰</button>\n' +
-    '  <a class="brand" href="' + relDir(d, homeDir(lang)) + '" aria-label="Lemonmath – ' + esc(T.home) + '">' + mascot({ cls: 'brand-mark' }) + '<span>Lemon<b>math</b></span></a>\n' +
+    '  <button id="menu-btn" class="icon-btn" type="button" aria-label="' + esc(o.side ? T.menu : T.openMenu) + '" aria-expanded="false" aria-controls="sidebar" hidden><span data-nosnippet>☰</span></button>\n' +
+    '  <a class="brand" href="' + relDir(d, homeDir(lang)) + '" aria-label="Lemonmath – ' + esc(T.home) + '">' + mascot({ cls: 'brand-mark' }) + '<span data-nosnippet>Lemon<b>math</b></span></a>\n' +
     '  <nav class="topnav" aria-label="' + esc(T.mainNav) + '">' + NOSNIP(topLinks) + '</nav>\n' +
     '  <div class="spacer"></div>\n' +
     '  <button id="search-btn" class="icon-btn" type="button" aria-label="' + esc(T.search) + '" aria-expanded="false" hidden>' + icon('search', 20) + '</button>\n' +
     '  <div class="searchbox" hidden><label class="sr" for="q"><span data-nosnippet>' + esc(T.search) + '</span></label>' + icon('search', 18) + '<input id="q" type="search" placeholder="' + esc(T.searchPh) + '" autocomplete="off" aria-controls="results"><ul id="results" class="results" hidden></ul></div>\n' +
-    '  <button id="search-close" class="icon-btn" type="button" aria-label="' + esc(T.closeSearch) + '" hidden>✕</button>\n' +
+    '  <button id="search-close" class="icon-btn" type="button" aria-label="' + esc(T.closeSearch) + '" hidden><span data-nosnippet>✕</span></button>\n' +
     '  ' + switchLink + '\n' +
     '</header>\n' +
     '<div class="layout">\n' + side +
@@ -858,6 +863,7 @@ function examsPage(lang, intro) {
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), collectionId)) + '">' + esc(collectionTitle[lang]) + '</a></p>' +
+    (lang === 'vi' ? examCorner.hubCards(d, relDir, esc, examsDir) : '') +
     examDrillLinks(lang, d) + ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
@@ -979,8 +985,8 @@ function writeExamBank(lang, questionBank) {
   const schoolMocks = lang === 'vi' ? schoolGeneratedPools(questionBank) : [];
   for (const page of examBankPages(lang, '/' + dir + '/', '/' + examsDir(lang) + '/', journeyUrl, schoolMocks)) {
     const d = px.join(dir, page.suffix), alt = px.join(alternate, page.viOnly ? 'de-thi-thu' : page.suffix);
-    put(lang, d, alt, shell({
-      lang, dir: d, altDir: alt, title: seoTitle(page.title), description: page.description,
+    put(lang, d, page.viOnly ? null : alt, shell({
+      lang, dir: d, altDir: alt, noHreflang: !!page.viOnly, title: seoTitle(page.seo || page.title), description: page.description,
       body: page.body, level: 'exam', math: true, wide: true,
       scripts: page.online ? ['assets/katex/katex.min.js', 'assets/vendor/dompurify/purify.min.js', roadmapScript, historyScript, generatorScript, mockScript] :
         page.history ? [roadmapScript, weeklyScript, historyScript] : [],
@@ -1334,6 +1340,7 @@ function chapterPage(lang, ch) {
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(intro) + '</p></div></header>\n' + pageActions(lang, d) +
+    (lang === 'vi' ? examCorner.chapterLink(ch.id, d, relDir, esc, examsDir) : '') +
     (g.exam ? '' : '<a class="wc-jump" href="#thuc-te">' + (lang === 'vi' ? 'Toán này dùng ở đâu? ↓' : 'Where can I use this maths? ↓') + '</a>') +
     formulas + extra +
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
@@ -1661,6 +1668,17 @@ function familyStart(lang, d, dashboard) {
     '<a href="#' + (vi ? 'kem-con-15-phut-moi-ngay' : 'fifteen-minutes-a-day') + '">' + (vi ? 'Cách kèm con' : 'How to help') + '</a></div></div></section>';
 }
 
+// FAQPage data from a "## Câu hỏi thường gặp" / "## Questions parents ask" section written as
+// "**Question?** Answer" paragraphs (22/12/2026). Only text that is shown on the page goes into it.
+function faqLD(html) {
+  const m = /<h2 id="(?:cau-hoi-thuong-gap|questions-parents-ask|frequently-asked-questions|faq)">[\s\S]*?(?=<h2|<\/div>|$)/.exec(html || '');
+  if (!m) return null;
+  const plain = (t) => t.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+  const qa = [...m[0].matchAll(/<p><strong>([\s\S]*?)<\/strong>([\s\S]*?)<\/p>/g)].map((x) => [plain(x[1]), plain(x[2])]).filter(([q, a]) => /\?$/.test(q) && a);
+  if (!qa.length) return null;
+  return { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
+}
+
 function aboutPage(lang, page, dirFn) {
   dirFn = dirFn || aboutDir;
   const T = UI[lang], d = dirFn(lang), alt = dirFn(other(lang));
@@ -1671,10 +1689,10 @@ function aboutPage(lang, page, dirFn) {
   const body = '<article class="lesson about' + (dirFn === puzzleDir ? ' puzzle' : '') + '"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + (dirFn === parentsDir ? familyStart(lang, d, dashboard) : '') +
     (dirFn === parentsDir || dirFn === aiDir ? '<p class="core-invite">' +
       (dirFn === parentsDir ? spotLink(lang,d,'Cùng con tìm bước sai trong lời giải','Spot the error with your child') :
-        spotLink(lang,d,'Thử kiểm tra một lời giải · Tìm bước sai','Check a worked solution · Spot the error')) + '</p>' : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + gate(resolveLinks(page.rendered.html, d, lang, 'about')).replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
+        spotLink(lang,d,'Thử kiểm tra một lời giải · Tìm bước sai','Check a worked solution · Spot the error')) + '</p>' : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + gate(resolveLinks(page.rendered.html, d, lang, 'about')).replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + (dirFn === puzzleDir && puzzles ? puzzles.link(lang, d) : '') + '</article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family || (dirFn === puzzleDir && page.rendered.math > 0),
     styles: dirFn === parentsDir ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : dirFn === puzzleDir ? ['assets/learn.js'] : [],
-    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }]), faqLD(page.rendered.html)].filter(Boolean) }), page.modified);
 }
 
 /*
@@ -2018,7 +2036,7 @@ function handbookPage(lang, h) {
   const learning = { '@context': 'https://schema.org', '@type': 'LearningResource', name: h.meta.title, description: h.meta.description, url: abs(d), inLanguage: LANG[lang].htmlLang,
     learningResourceType: lang === 'vi' ? 'cẩm nang chuyên đề' : 'topic handbook', educationalLevel: gName(lang, g), author: { '@type': 'Organization', name: site.name, url: site.url + '/' } };
   if (h.modified) learning.dateModified = h.modified;
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(h.meta.seotitle || h.meta.title + ' | ' + (lang === 'vi' ? 'Toán lớp ' + g.n : 'Grade ' + g.n + ' Maths')), description: h.meta.description, ogType: 'article', body,
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(h.meta.seotitle || (lang === 'vi' ? 'Cẩm nang Toán lớp ' + g.n + ': ' + h.meta.title : 'Grade ' + g.n + ' maths handbook: ' + h.meta.title)), description: h.meta.description, ogType: 'article', body,  // "Cẩm nang" keeps the title apart from the chapter page of the same name (22/12/2026)
     math: r.math > 0, level: g.level, styles: ['assets/handbooks.css'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: H.title, url: abs(hub) }, { name: h.meta.title, url: abs(d) }]), learning] }), h.modified);
 }
@@ -2316,7 +2334,7 @@ function teachersPage(lang, page, questionBank) {
     (API_URL ? '<p>' + esc(T.teachClassLead) + ' <a href="' + relDir(d, classroomDir(lang)) + '#/dang-ki">' + esc(T.teachClassSignup) + '</a></p>\n' : '') +
     (API_URL ? '<p class="sg-teach">📬 <a href="' + relDir(d, newsDir(lang)) + '">' + esc(T.sub.h) + '</a></p>\n' : '') +
     '<div class="prose">\n' + resolveLinks(page.rendered.html, d, lang, 'teachers') + '\n</div></article>\n<div id="tq-out" hidden></div>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/teacher.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || page.meta.title + ' | ' + site.name, description: page.meta.description, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/paper.js', 'assets/teacher.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }])] }), page.modified);
 }
 
@@ -2422,7 +2440,7 @@ function arenaPage(lang) {
   const body = '<article class="lesson about arena"><h1>' + esc(T.arTitle) + '</h1>\n<p class="lead">' + esc(T.arLead) + '</p>\n<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<div id="ar-app" data-db="' + esc(LIVE_DB) + '" data-api="' + esc(API_URL) + '" data-bank="' + relDir(d, teachersDir(lang)) + 'bank/" data-groups="' + (API_URL ? relDir(d, groupsDir(lang)) : '') + '" data-join="' + (LIVE_DB ? relDir(d, joinDir(lang)) : '') + '" hidden></div>\n' +
     '<template id="ar-qr">' + qrSvg(abs(d)) + '</template></article>';
-  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.arTitle + ' | ' + site.name, description: T.arDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/arena.js'],
+  put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: T.arSeo || T.arTitle + ' | ' + site.name, description: T.arDesc, body, math: true, scripts: ['assets/katex/katex.min.js', 'assets/arena.js'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.arTitle, url: abs(d) }])] }), null);
 }
 
@@ -3015,6 +3033,9 @@ async function main() {
   discover = discoverMod.make({ ROOT, LANGS, LANG, px, grades, lessons, parseFront, render, marked, katex, esc, relDir, homeDir, lessonDir, other,
     UI, pageActions, resolveLinks, put, shell, abs, crumbLD, seoTitle, clip, isoDay, gitDate, maxDay, loadPage, fail, warn });
   discover.load();
+  puzzles = puzzlesMod.make({ ROOT, LANGS, LANG, px, puzzleDir, parseFront, render, marked, katex, esc, relDir, homeDir, other, UI, pageActions, resolveLinks,
+    put, shell, abs, crumbLD, seoTitle, isoDay, gitDate, maxDay, fail, warn });
+  puzzles.load(puzzle);
   const examsIntro = {};
   LANGS.forEach((l) => { examsIntro[l] = loadPage(l, 'exams'); });
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
@@ -3042,12 +3063,13 @@ async function main() {
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
     questionBankPage(lang, localizedBank);
     examsPage(lang, examsIntro[lang]);
+    if (lang === 'vi') examCorner({ shell, put, relDir, esc, abs, crumbLD, homeDir, examsDir, journeyDir, toolsDir, lessons, lessonDir, chapterDir, seoTitle, pageActions, modified: isoDay(gitDate('tools/exam-corner.js')), ROOT });
     diagnosticPage(lang);
     writeExamBank(lang, questionBank);
     if (lang === 'vi') {
       const dir = skillPractice.directory, alt = px.join(toolsDir('en'), 'math-practice');
-      put(lang, dir, alt, shell({
-        lang, dir, altDir: alt, title: seoTitle('Luyện Toán theo kỹ năng'),
+      put(lang, dir, null, shell({
+        lang, dir, altDir: alt, noHreflang: true, title: seoTitle('Luyện Toán theo kỹ năng'),
         description: 'Bài luyện Toán theo từng bước, công cụ thao tác và đề tự luận vào lớp 10.',
         body: skillPractice.practiceBody(), wide: true, styles: ['assets/skill-practice.css'], scripts: ['assets/skill-practice.js']
       }), isoDay(gitDate('data/skill-practice.json')));
@@ -3072,6 +3094,7 @@ async function main() {
     if (parents[lang]) { aboutPage(lang, parents[lang], parentsDir); PARENT_ARTICLES[lang].forEach((a) => parentArticlePage(lang, a)); }
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
     if (puzzle[lang]) aboutPage(lang, puzzle[lang], puzzleDir);
+    if (puzzles) puzzles.build(lang);
     if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
     if (discover) discover.build(lang);
     if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);

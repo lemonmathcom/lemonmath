@@ -160,6 +160,8 @@ $$12:4=3\ \text{(lần)}.$$
 - Để thử lại, em nhân số bé với số lần vừa tìm được. Kết quả có bằng số lớn không?
 - Viết "lần" trong đáp số.
 
+Muốn biết số lớn gấp mấy lần số bé, em lấy số lớn chia cho số bé. Đây là phép tính em sẽ gặp rất nhiều trong bài toán có lời văn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em có mười tám que tính. Cứ sáu que bó thành một bó thì được mấy bó?

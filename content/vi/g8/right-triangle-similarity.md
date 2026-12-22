@@ -218,6 +218,8 @@ Vậy cây cao $6$ m.
 - Đường cao ứng với cạnh huyền chia tam giác vuông thành hai tam giác vuông đồng dạng với nó.
 - Tỉ số chu vi của hai tam giác đồng dạng bằng tỉ số đồng dạng. Luôn ghép đúng các đỉnh tương ứng và kiểm tra có góc vuông.
 
+Hai tam giác vuông chỉ cần thêm một góc nhọn bằng nhau là đã đồng dạng, điều giúp nhiều bài chứng minh ngắn lại. Bạn nhớ viết đúng thứ tự các đỉnh tương ứng để lập tỉ số không bị nhầm.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai góc nhọn của tam giác vuông có tổng bằng bao nhiêu?

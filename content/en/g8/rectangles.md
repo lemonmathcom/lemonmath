@@ -212,6 +212,8 @@ So both diagonals must be $150$ cm, and a frame measuring $152$ cm and $146$ cm 
 - In a right triangle, the median to the hypotenuse equals half of the hypotenuse.
 - The diagonal of a rectangle is found with Pythagoras' theorem: $d^2=a^2+b^2$.
 
+A rectangle is a parallelogram with four right angles, so its diagonals are equal. Equal diagonals are a neat way to prove that a parallelogram is a rectangle.
+
 ## Practice
 
 **A question to start with.** What kind of triangles does a diagonal form in a rectangle?

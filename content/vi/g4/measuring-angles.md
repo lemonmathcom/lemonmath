@@ -203,6 +203,8 @@ Vì $90^\circ<95^\circ<180^\circ$ nên đó là góc tù.
 - Một vòng quay trọn vẹn bằng $360^\circ$. Hai vạch chỉ giờ liền nhau trên mặt đồng hồ cách nhau $30^\circ$.
 - Khi ghép hai góc kề nhau, em cộng hai số đo. Muốn tìm phần còn thiếu, em lấy số đo cả góc trừ đi số đo phần đã biết.
 
+Đặt thước đo góc đúng chỗ là bước quan trọng nhất. Em nhìn xem góc nhỏ hơn hay lớn hơn góc vuông để chọn đúng vạch nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em thử hình dung một góc vuông. Góc đã cho mở rộng hơn hay hẹp hơn?

@@ -149,6 +149,8 @@ So in $7$ years the mother will be $3$ times as old as the child.
 - Percentages: after a $p\%$ discount the price is $(100-p)\%$ of the original.
 - Always check the solution against the problem, not only against the equation.
 
+Setting up the equation is the hardest step, so choose a clear unknown and note its units and conditions. After solving, check the answer against the conditions so you avoid conclusions that make no sense.
+
 ## Practice
 
 **A question to start with.** How could you use the sum to express the second number in terms of the first?

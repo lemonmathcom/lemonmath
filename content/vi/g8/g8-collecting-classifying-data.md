@@ -235,6 +235,8 @@ point: (6, 230) "230" below
 - Biểu đồ cột so sánh các nhóm, hình quạt tròn cho thấy tỉ lệ, đoạn thẳng cho thấy xu hướng theo thời gian.
 - Số đo cung của biểu đồ quạt tròn bằng tần số tương đối nhân $360^\circ$.
 
+Cách thu thập và phân loại dữ liệu quyết định kết quả có đáng tin hay không. Chọn đúng bảng hay biểu đồ cho từng loại dữ liệu là bước đầu để người đọc hiểu ngay điều bạn muốn nói.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Dữ liệu nào cho biết số lượng và dữ liệu nào dùng để phân loại?

@@ -162,6 +162,8 @@ Vậy xe A nhanh gấp $\dfrac{x+2}{x}$ lần xe B, bằng $1{,}5$ lần khi $x=
 - Trong biểu thức nhiều phép tính: làm phép trong ngoặc trước, rồi nhân, chia từ trái sang phải, cuối cùng cộng, trừ.
 - Luôn nhớ điều kiện để mọi mẫu và số chia khác $0$.
 
+Nhân và chia phân thức dễ hơn cộng trừ vì không cần quy đồng, chỉ cần phân tích thành nhân tử để rút gọn sớm. Khi chia, bạn nhớ ghi thêm điều kiện để phân thức chia khác không.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Những thừa số nào ở tử và mẫu có thể rút gọn?

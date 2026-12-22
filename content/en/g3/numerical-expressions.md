@@ -121,6 +121,8 @@ $$20+3\times 4-7=20+12-7=32-7=25.$$
 - When you see both groups of operations, multiply and divide before you add and subtract.
 - Work out the part inside brackets first.
 
+In an expression, do multiplication and division before addition and subtraction. If there are brackets, work out the brackets first.
+
 ## Practice
 
 **A question to start with.** Look for the plus and minus signs. Which comes first from the left?

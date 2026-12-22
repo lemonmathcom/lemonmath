@@ -133,6 +133,8 @@ A 3D question is a 2D question in disguise. Find a right-angled triangle that co
 - line and plane | đường thẳng và mặt phẳng
 :::
 
+IGCSE trigonometry centres on SOHCAHTOA and the sine and cosine rules. Identify the opposite, adjacent and hypotenuse before choosing a ratio.
+
 ## Similar exercises
 
 **A question to start with.** Is the required leg opposite or adjacent to the given angle?

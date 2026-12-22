@@ -10,6 +10,8 @@ description: "Explore thales' theorem, midlines and angle bisectors with four wo
 
 How do you measure the distance between two points on opposite sides of a marsh? With a third point on dry land, you may only need to measure half that distance.
 
+The marsh problem is solved with the intercept theorem, a lovely tool for measuring indirectly. This guide covers the intercept theorem, the midline of a triangle and the angle bisector theorem.
+
 ## Key ideas
 
 :::definition Ratio of two segments
@@ -53,6 +55,8 @@ $$\frac{DB}{DC}=\frac{AB}{AC}.$$
 
 ### Example 1. Proving two lines are parallel using ratios
 
+Use this when equal ratios on two sides of a triangle show that a line is parallel to the third side.
+
 :::example
 Triangle $ABC$ has $AB=15$ cm and $AC=20$ cm. On $AB$ take $D$ with $AD=6$ cm, and on $AC$ take $E$ with $AE=8$ cm. Prove that $DE\parallel BC$.
 
@@ -80,6 +84,8 @@ So $DE\parallel BC$.
 
 ### Example 2. Drawing a parallel through a midpoint
 
+A line through a midpoint parallel to one side meets the third side at its midpoint too.
+
 :::example
 Let $ABC$ be a triangle and $D$ the midpoint of $AB$. The line through $D$ parallel to $BC$ meets $AC$ at $E$. Prove that $E$ is the midpoint of $AC$.
 
@@ -100,6 +106,8 @@ So $E$ is the midpoint of $AC$.
 
 ### Example 3. Dividing a piece of cloth along an angle bisector
 
+The angle bisector splits the opposite side in the ratio of the two adjacent sides.
+
 :::example
 A triangular piece of cloth $ABC$ has $AB=90$ cm, $AC=120$ cm and $BC=105$ cm. A tailor folds the cloth so that side $AB$ lies along side $AC$; the crease $AD$ meets $BC$ at $D$. Find $DB$ and $DC$.
 
@@ -118,6 +126,8 @@ So $DB=45$ cm and $DC=60$ cm.
 :::
 
 ### Example 4. Comparing lengths in different units
+
+Before comparing lengths as a ratio, make sure they are in the same unit.
 
 :::example
 Let $AB=6$ cm and $CD=45$ mm. Find the ratio $\dfrac{AB}{CD}$.

@@ -136,6 +136,8 @@ Nếu chỉ nhớ một điều từ hộp này, hãy nhớ: trước khi kết 
 - định lí giá trị trung gian | intermediate value theorem
 :::
 
+Giới hạn là nền móng cho mọi khái niệm phía sau của giải tích. Khi chứng minh tính liên tục, bạn kiểm tra đủ ba điều kiện và viết rõ ràng từng điều.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Tử và mẫu có nhân tử chung nào?

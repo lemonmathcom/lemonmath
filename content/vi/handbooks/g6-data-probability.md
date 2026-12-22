@@ -10,6 +10,8 @@ description: "Toán lớp 6 • Thống kê và xác suất thực nghiệm (l�
 
 Mai hỏi năm bạn ngồi gần mình, ba bạn thích cam. Từ đó, Mai có thể kết luận cam là loại quả được yêu thích nhất trong lớp có $40$ học sinh không?
 
+Câu hỏi về Mai cho thấy một điều rất thật: kết luận chỉ đáng tin khi dữ liệu được thu thập đủ và đúng cách. Cẩm nang này đi từ cách ghi chép, đọc bảng và biểu đồ đến xác suất thực nghiệm, để bạn biết nên tin một con số đến đâu.
+
 ## Kiến thức cần nhớ
 
 :::definition Hai loại dữ liệu
@@ -35,6 +37,8 @@ $$\dfrac{k}{n}=\dfrac{\text{số lần sự kiện } A \text{ xảy ra}}{\text{t
 ## Bốn dạng toán và ví dụ
 
 ### Dạng 1. Dữ liệu và thu thập dữ liệu. Bảng thống kê và biểu đồ tranh
+
+Bạn dùng dạng này khi cần sắp xếp một danh sách rời rạc thành bảng hay biểu đồ tranh cho dễ đọc.
 
 :::example
 Cỡ giày của $15$ bạn trong một nhóm được ghi lại như sau:
@@ -72,6 +76,8 @@ Vậy cỡ giày $36$ có nhiều bạn đi nhất ($7$ bạn).
 
 ### Dạng 2. Biểu đồ cột. Biểu đồ cột kép
 
+Biểu đồ cột kép giúp so sánh hai nhóm ngay trên một hình, miễn là bạn đọc kĩ chú thích và thang chia.
+
 :::example
 | Môn thể thao | Bóng đá | Cầu lông | Bơi | Bóng rổ |
 |---|---|---|---|---|
@@ -105,6 +111,8 @@ Vậy bóng đá $27$, cầu lông $24$, bơi $13$, bóng rổ $16$; bóng đá 
 
 ### Dạng 3. Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm
 
+Xác suất thực nghiệm đến từ những lần thử thật, nên càng nhiều lần thử thì con số càng đáng tin hơn.
+
 :::example
 Bạn Hùng tung một đồng xu $50$ lần, thấy có $23$ lần xuất hiện mặt ngửa. Tính xác suất thực nghiệm của sự kiện "xuất hiện mặt ngửa" và sự kiện "xuất hiện mặt sấp" (viết dưới dạng số thập phân).
 
@@ -126,6 +134,8 @@ Vậy lần lượt là $0{,}46$ và $0{,}54$.
 :::
 
 ### Dạng 4. Dữ liệu là số và dữ liệu không phải là số
+
+Trước khi tính toán, bạn nên phân biệt dữ liệu nào là số và dữ liệu nào chỉ là tên gọi hay đặc điểm.
 
 :::example
 Khi làm hồ sơ học sinh, cô giáo ghi các thông tin sau của mỗi bạn: họ và tên; chiều cao (cm); môn học yêu thích; số anh chị em; cân nặng (kg). Thông tin nào là số liệu, thông tin nào không phải là số?

@@ -404,6 +404,8 @@ label: (-0.3, 0.62) "3/5"
 - The opposite of $x$ is $-x$; $|x|$ is the distance from $x$ to $O$ and is never negative.
 - The opening question: $-\dfrac34<-0.7$, so Monday's water level was lower.
 
+Rational numbers extend the numbers you already know to include negative fractions, and each one has its place on the number line. When comparing negative rational numbers, look at the number line so the minus sign does not trick you.
+
 ## Practice
 
 **A question to start with.** Name the set to the right of each box. Does the number on the left belong to that set?

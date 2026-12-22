@@ -5,14 +5,14 @@ minutes: 60
 type: test
 ---
 
-Đề này giúp em cảm nhận nhịp làm bài của một kì thi toán thật: nhanh và cẩn thận ở đầu, kiên nhẫn suy nghĩ ở cuối. Đề được soạn theo phong cách UKMT Intermediate Mathematical Challenge và AMC 10, gồm **25 câu trong 60 phút, không dùng máy tính**. Mọi câu hỏi đều mới, do Lemonmath soạn; đây không phải câu hỏi thật của UKMT hay AMC. Để hợp với trang, mỗi câu có **4 phương án** (đề thật có 5), và mỗi câu đúng được một điểm. Các câu khó dần, và năm câu cuối được soạn để em phải suy nghĩ một lúc, nên đừng lo nếu chúng chiếm phần lớn thời gian.
+Đề này giúp bạn cảm nhận nhịp làm bài của một kì thi toán thật: nhanh và cẩn thận ở đầu, kiên nhẫn suy nghĩ ở cuối. Đề được soạn theo phong cách UKMT Intermediate Mathematical Challenge và AMC 10, gồm **25 câu trong 60 phút, không dùng máy tính**. Mọi câu hỏi đều mới, do Lemonmath soạn; đây không phải câu hỏi thật của UKMT hay AMC. Để hợp với trang, mỗi câu có **4 phương án** (đề thật có 5), và mỗi câu đúng được một điểm. Các câu khó dần, và năm câu cuối được soạn để bạn phải suy nghĩ một lúc, nên đừng lo nếu chúng chiếm phần lớn thời gian.
 
 ## Cách làm đề
 
 1. Bấm giờ **60 phút**. Chỉ dùng bút và giấy nháp: không máy tính, không dùng thước để đo.
 2. Làm đều tay mười lăm câu đầu. Phần lớn chỉ cần một ý và một chút cẩn thận.
 3. Dành thời gian còn lại cho các câu 16 đến 25. Hãy thử trường hợp nhỏ, vẽ hình hoặc thử các phương án.
-4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu em đã đoán.
+4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu bạn đã đoán.
 
 ## Đề thi
 
@@ -225,7 +225,7 @@ D. $61$
 Mỗi số dư kém số chia $1$ đơn vị, nên số đó cộng $1$ chia hết cho $3$, $4$ và $5$, tức là chia hết cho $60$. Số nhỏ nhất là $60-1=59$.
 
 ::mc VDC
-Trên một lưới ô vuông, em đi từ $(0;0)$ đến $(4;4)$, mỗi lần một bước, luôn sang phải hoặc đi lên. Có bao nhiêu đường đi qua điểm $(2;2)$?
+Trên một lưới ô vuông, bạn đi từ $(0;0)$ đến $(4;4)$, mỗi lần một bước, luôn sang phải hoặc đi lên. Có bao nhiêu đường đi qua điểm $(2;2)$?
 A. $70$
 B. $12$
 C. $36$
@@ -245,7 +245,7 @@ Nhân hai vế với $4ab$: $4b+4a=ab$, nên $ab-4a-4b+16=16$, tức là $(a-4)(
 
 ## Sau khi làm đề
 
-Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
+Dùng bảng sau để biết nên ôn bài nào cho mỗi câu bạn làm sai.
 
 | Câu | Nên ôn |
 |---|---|
@@ -275,4 +275,4 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 | 24 | [Đếm và xác suất](lesson:oly-counting) |
 | 25 | [Đại số: hằng đẳng thức, phương trình và dãy số](lesson:oly-algebra) |
 
-Sau đó, một tuần sau hãy làm lại đề mà không xem lời giải. Nếu điểm tăng, các ý tưởng đang "ngấm" dần. Hãy ghi mọi mẹo mới vào một cuốn sổ: đến khi đi thi thật, cuốn sổ ấy sẽ đầy những ý tưởng em dùng được.
+Sau đó, một tuần sau hãy làm lại đề mà không xem lời giải. Nếu điểm tăng, các ý tưởng đang "ngấm" dần. Hãy ghi mọi mẹo mới vào một cuốn sổ: đến khi đi thi thật, cuốn sổ ấy sẽ đầy những ý tưởng bạn dùng được.

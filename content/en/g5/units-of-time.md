@@ -165,6 +165,8 @@ $$7\text{ h }40\text{ min}+4\text{ h }45\text{ min}=11\text{ h }85\text{ min}=12
 - To add, add the same units; every $60$ minutes becomes $1$ hour.
 - To subtract, if there are not enough minutes, change $1$ hour to $60$ minutes.
 
+Units of time do not go up in tens like other units. Remember that 60 minutes make an hour and 24 hours make a day.
+
 ## Practice
 
 **A question to start with.** How many minutes make an hour?

@@ -159,6 +159,8 @@ So the pond is $48$ m wide.
 - Right-angled triangles: one pair of equal acute angles, or two pairs of proportional legs $\Rightarrow$ similar.
 - Always write the corresponding vertices in the right order; from similarity we get equal angles and ratios of sides.
 
+The three similarity conditions let you show two triangles are similar without checking every part. In the side-angle-side case, the angle must lie between the two pairs of proportional sides.
+
 ## Practice
 
 **A question to start with.** How long is the longest side of the triangle?

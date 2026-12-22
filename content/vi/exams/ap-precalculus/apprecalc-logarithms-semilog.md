@@ -147,6 +147,8 @@ Nếu một bài không ra đáp số, bạn hãy rà lại năm chỗ này trư
 - extraneous solution | nghiệm ngoại lai
 :::
 
+Logarit giúp biến những mối quan hệ mũ thành đường thẳng dễ phân tích. Khi đọc đồ thị bán logarit, bạn để ý trục nào được lấy logarit.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Muốn quay về đầu vào, bạn phải đảo ngược phép tính nào trước?

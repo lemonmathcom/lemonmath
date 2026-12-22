@@ -10,6 +10,8 @@ description: "Explore data and experimental probability (Grade 6) with four work
 
 Mai asks the five classmates sitting nearest her which fruit they like best. Three choose oranges. What can she really say about the whole class of 40?
 
+Mai's question shows something very real: a conclusion is only as trustworthy as the data behind it. This guide moves from recording data and reading tables and charts to experimental probability, so you can judge how far to trust a number.
+
 ## Key ideas
 
 :::definition Two types of data
@@ -35,6 +37,8 @@ $$\dfrac{k}{n}=\dfrac{\text{number of times } A \text{ happens}}{\text{total num
 ## Worked examples
 
 ### Example 1. Making sense of a list of shoe sizes
+
+Use this whenever a jumble of values needs turning into a table or pictogram that is easy to read.
 
 :::example
 The shoe sizes of $15$ students in a group were recorded as follows:
@@ -72,6 +76,8 @@ So size $36$ is worn by the most students ($7$ students).
 
 ### Example 2. Comparing sports preferences across two classes
 
+A dual bar chart lets you compare two groups at a glance, as long as you read the key and the scale carefully.
+
 :::example
 | Sport | Football | Badminton | Swimming | Basketball |
 |---|---|---|---|---|
@@ -105,6 +111,8 @@ So football $27$, badminton $24$, swimming $13$, basketball $16$; football is th
 
 ### Example 3. Estimating probability from 50 coin tosses
 
+Experimental probability comes from real trials, so the more trials you run, the more you can trust the result.
+
 :::example
 Hùng tosses a coin $50$ times and gets heads $23$ times. Find the experimental probability of the event "heads" and of the event "tails" (as decimals).
 
@@ -126,6 +134,8 @@ So they are $0.46$ and $0.54$.
 :::
 
 ### Example 4. Which entries in a pupil record are numerical?
+
+Before calculating anything, sort out which entries are numbers and which are names or descriptions.
 
 :::example
 For each student's record, the teacher writes down: full name; height (cm); favourite subject; number of brothers and sisters; mass (kg). Which pieces of information are numerical data, and which are not?

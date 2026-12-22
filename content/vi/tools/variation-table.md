@@ -5,7 +5,7 @@ description: Lập bảng biến thiên và bảng xét dấu theo kiểu sách 
 
 ## Thử một ví dụ
 
-Với hàm số $y=x^2$, thử phác bảng ra giấy trước. Đặt mốc $0$ trên dòng $x$. Khi đi từ trái sang phải qua mốc đó, mũi tên đổi chiều ở đâu? Dùng bản xem trước để so với bảng em vừa phác.
+Với hàm số $y=x^2$, thử phác bảng ra giấy trước. Đặt mốc $0$ trên dòng $x$. Khi đi từ trái sang phải qua mốc đó, mũi tên đổi chiều ở đâu? Dùng bản xem trước để so với bảng bạn vừa phác.
 
 ## Cách dùng
 

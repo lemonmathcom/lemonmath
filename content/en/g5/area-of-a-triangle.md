@@ -247,6 +247,8 @@ So the height is $6$ m.
 - Use $S=(a+b)\times h\div2$ for the area of a trapezium. Add the bases first, multiply by the height, then divide by $2$.
 - To find a base or a height when you know the area, multiply the area by $2$ then divide by the other known number.
 
+A triangle's area is half of a rectangle with the same base and height. Remember this idea and you will never forget the formula.
+
 ## Practice
 
 **A question to start with.** Is the largest angle in each triangle smaller than, equal to or greater than a right angle?

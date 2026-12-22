@@ -154,6 +154,8 @@ Mặt $4$ chấm có tỉ số lớn nhất ($24\%$).
 - Tỉ số của số lần một sự kiện xảy ra so với tổng số lần thực hiện là số lần sự kiện : tổng số lần.
 - Em kiểm tra bằng cách cộng: tất cả các phần trăm phải bằng $100\%$.
 
+Biểu đồ hình quạt cho em thấy mỗi phần chiếm bao nhiêu trong cả tổng thể. Em nhớ tất cả các phần cộng lại luôn bằng 100%.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cả hình tròn đại diện cho bao nhiêu bạn?

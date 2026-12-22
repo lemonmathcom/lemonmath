@@ -10,6 +10,8 @@ description: "Explore integration with four worked examples and ten practice que
 
 A window has a parabolic arch, so multiplying the width by the height would overestimate the glass needed. How could you use the equation of the arch to work out the exact area?
 
+Working out the exact area under the arch is a job for integration. This guide moves from antiderivatives to definite integrals and their geometric uses, such as area and volume.
+
 ## Key ideas
 
 :::definition Antiderivative
@@ -64,6 +66,8 @@ $$V=\pi\int_a^b f^2(x)\,dx.$$
 
 ### Example 1. Testing a family of antiderivatives
 
+Use this to check a family of antiderivatives, remembering the constant C.
+
 :::example
 Consider the function $f(x)=3x^2+2\cos x$. Decide whether each statement is true or false.
 
@@ -101,6 +105,8 @@ So claims a), c) are true; claims b), d) are false.
 
 ### Example 2. Combining two definite integrals
 
+Definite integrals over neighbouring intervals can be combined, which often saves a calculation.
+
 :::example
 Given $\displaystyle\int_1^3 f(x)\,dx=5$ and $\displaystyle\int_1^3 g(x)\,dx=-2$, find $\displaystyle\int_1^3\big(3f(x)-2g(x)+x\big)\,dx$.
 
@@ -125,6 +131,8 @@ So the required integral equals $23$.
 :::
 
 ### Example 3. From a plane region to a solid of revolution
+
+Integration gives areas of plane regions and volumes of solids of revolution, as long as the limits are right.
 
 :::example
 Let $H$ be the region bounded by the graph of $y=x^2-4$ and the $x$-axis. Decide whether each statement is true or false.
@@ -165,6 +173,8 @@ So statements a), c), d) are true; statement b) is false.
 :::
 
 ### Example 4. Integrating a polynomial term by term
+
+With a polynomial, integrate one term at a time and then add the results.
 
 :::example
 Find $\displaystyle\int(3x^2-4x+5)\,dx$.

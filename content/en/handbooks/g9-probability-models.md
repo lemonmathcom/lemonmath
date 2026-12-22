@@ -10,6 +10,8 @@ description: "Explore probability in simple probability models with four worked 
 
 Roll two fair dice and multiply the scores. Can you get a perfect square even when the two dice show different numbers?
 
+To answer with certainty, you need to list every possible outcome. This guide helps you describe sample spaces and calculate the probability of events in a systematic way.
+
 ## Key ideas
 
 :::definition Random experiment and sample space
@@ -32,6 +34,8 @@ where $n$ is the number of elements of the sample space and $k$ is the number of
 
 ### Example 1. Listing possible lunches
 
+Use this to describe an experiment and list its sample space.
+
 :::example
 Suppose the school canteen offers three main dishes: chicken rice (C), noodles (B) and sticky rice (X), and two drinks: milk (S) and orange juice (O). Minh chooses a main dish and a drink at random. Use a table to describe the sample space.
 
@@ -51,6 +55,8 @@ So the sample space has $3\cdot2=6$ elements.
 :::
 
 ### Example 2. Rolling a total of at least ten
+
+When outcomes are equally likely, probability is favourable outcomes divided by all outcomes.
 
 :::example
 Roll two fair dice. Find the probability of the event "The total score is at least $10$".
@@ -79,6 +85,8 @@ So the probability that the total score is not less than $10$ is $\dfrac16$.
 
 ### Example 3. Describing and counting possible outcomes
 
+A two-way table or tree diagram describes the sample space without missing anything.
+
 :::example
 Describe the sample space of each experiment and state how many elements it has.
 
@@ -98,6 +106,8 @@ c) We have $\Omega=\{H, T\}$, with $2$ elements.
 :::
 
 ### Example 4. Comparing events in a two-coin experiment
+
+Comparing events carefully starts with listing the favourable outcomes for each.
 
 :::example
 Toss two coins. Consider the events $A$: "The two coins land the same way up" and $B$: "At least one coin shows heads". List the outcomes favourable to $A$ and to $B$.

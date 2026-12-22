@@ -132,6 +132,8 @@ $$1\text{ h }30\text{ min}\times12=12\text{ h }360\text{ min}=18\text{ h}.$$
 - Always check with the inverse operation: multiply to check a division.
 - Problems with "each... altogether" usually need multiplication; "share equally" usually needs division.
 
+Multiplying and dividing times means remembering that 60 minutes make an hour. When the minutes go past 60, change them into hours.
+
 ## Practice
 
 **A question to start with.** After multiplying the minutes, can you exchange any for whole hours?

@@ -202,6 +202,8 @@ So the child is $7$ years old and the father is $35$ years old.
 - Draw a bar model first. Check that your numbers give the correct sum or difference and the correct ratio.
 - Write the unit in the answer when the problem has a unit.
 
+Drawing a bar model is the easiest way to solve sum and ratio or difference and ratio problems. When you finish, check the sum or difference.
+
 ## Practice
 
 **A question to start with.** How many equal parts in the ratio represent the total?

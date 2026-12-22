@@ -140,6 +140,8 @@ Since $9<10$, $\dfrac{3}{4}<\dfrac{5}{6}$.
 - Reduce each fraction to its simplest form. To compare fractions, you can give them a common denominator.
 - Before finding a common denominator, check for matching denominators or numerators. Would comparing each fraction with $1$ help?
 
+Reviewing fractions helps you feel steady before secondary school. Notice where you still make mistakes so you can practise more.
+
 ## Practice
 
 **A question to start with.** Where does the divisor go in the fraction?

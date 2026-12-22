@@ -120,6 +120,8 @@ Vậy giá trị ước lượng là giá trị tại $B$, $18$ mm, chọn đáp
 - largest empty circle | đường tròn rỗng lớn nhất
 :::
 
+Sơ đồ Voronoi là phần riêng của IB AI và thường gắn với bài toán thực tế thú vị. Bạn vẽ cẩn thận các đường trung trực, phần còn lại sẽ rất rõ ràng.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Cạnh đã biết đối diện với góc nào?

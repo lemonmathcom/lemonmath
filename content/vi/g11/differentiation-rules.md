@@ -215,6 +215,8 @@ $$y'=\frac{1\cdot(x-1)-(x+2)\cdot1}{(x-1)^2}=\frac{x-1-x-2}{(x-1)^2}=\frac{-3}{(
 - Hàm hợp: $y'_x=f'(u)\,g'(x)$; $\left(u^n\right)'=nu^{n-1}u'$, $\left(e^u\right)'=u'e^u$, $(\ln u)'=\dfrac{u'}{u}$.
 - Tiếp tuyến: $y=f'(x_0)(x-x_0)+f(x_0)$; tiếp tuyến nằm ngang khi $f'(x_0)=0$.
 
+Các quy tắc đạo hàm giống như bộ dụng cụ: thuộc từng món và biết lúc nào dùng món nào. Khi gặp hàm phức tạp, bạn tách nó thành tổng, tích, thương hay hàm hợp trước rồi mới tính.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi lấy đạo hàm một lũy thừa, số mũ thay đổi thế nào?

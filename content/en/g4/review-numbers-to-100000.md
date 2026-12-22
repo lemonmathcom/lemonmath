@@ -125,6 +125,8 @@ Don't worry if these slips look familiar. Each time you read or compare a number
 - The number with more digits is greater. If the lengths match, compare from the left until you find two different digits.
 Look back at the book counts. Which place tells you which library has more books? What would happen if you compared only the last digits?
 
+You can now read, write and compare numbers up to 100,000. This review helps you feel steady before moving on to bigger numbers.
+
 ## Practice
 
 **A question to start with.** Cover the last three digits. How many thousands can you see?

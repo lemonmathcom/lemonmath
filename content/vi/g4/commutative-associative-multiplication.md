@@ -174,6 +174,8 @@ Số tiền phải trả là $5\times200\,000=1\,000\,000$ (đồng).
 - Phân phối: $a\times(b+c)=a\times b+a\times c$; dùng được cả hai chiều.
 - Tính chất phân phối không dùng cho phép nhân trong ngoặc; giao hoán không dùng cho phép chia.
 
+Các tính chất của phép nhân giúp em tính nhanh mà không cần đặt tính. Em thử tìm những cặp số nhân ra 10 hay 100 trước nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đổi chỗ hai thừa số rồi so sánh tích mới với tích ban đầu nhé.

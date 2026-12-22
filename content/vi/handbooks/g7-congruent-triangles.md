@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Tam giác bằng nhau. Học qua 4 ví dụ và 
 
 Khung diều có hai cặp cạnh kề bằng nhau từng đôi một. Vì sao thanh nan chạy dọc lại chia góc ở đỉnh diều thành hai góc bằng nhau?
 
+Lời giải nằm ở hai tam giác bằng nhau ẩn ngay trong khung diều. Cẩm nang này đi từ tổng ba góc của tam giác đến các trường hợp bằng nhau, để bạn tự tin dựng một lập luận hình học trọn vẹn.
+
 ## Kiến thức cần nhớ
 
 :::theorem Tổng ba góc của một tam giác
@@ -62,6 +64,8 @@ Nếu tam giác $ABC$ cân tại $A$ thì hai góc ở đáy bằng nhau: $\wide
 
 ### Dạng 1. Tổng các góc trong một tam giác
 
+Bạn dùng dạng này mỗi khi biết hai góc của tam giác và cần tìm góc còn lại.
+
 :::example
 Tam giác $ABC$ có $\widehat A=x^\circ$, $\widehat B=(2x-10)^\circ$, $\widehat C=(3x+10)^\circ$. Tìm $x$ và số đo ba góc.
 
@@ -86,6 +90,8 @@ Vậy $x=30$ và ba góc là $\widehat A=30^\circ$, $\widehat B=50^\circ$, $\wid
 :::
 
 ### Dạng 2. Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác
+
+Trường hợp cạnh – cạnh – cạnh là cách đầu tiên để khẳng định hai tam giác bằng nhau mà không cần đo góc.
 
 :::example
 Khung một chiếc diều có dạng tứ giác lồi $ABCD$ có $AB=AD=40$ cm và $CB=CD=65$ cm. Chứng minh rằng $\widehat{ABC}=\widehat{ADC}$ và tia $AC$ đi dọc theo thanh nan là tia phân giác của góc $BAD$.
@@ -114,6 +120,8 @@ Vậy $\widehat{ABC}=\widehat{ADC}$ và $AC$ là tia phân giác của góc $BAD
 :::
 
 ### Dạng 3. Trường hợp bằng nhau thứ hai và thứ ba của tam giác
+
+Với trường hợp cạnh – góc – cạnh, bạn nhớ kiểm tra góc phải nằm xen giữa đúng hai cạnh đang xét.
 
 :::example
 Cho tam giác $ABC$ có $M$ là trung điểm của $BC$. Trên tia đối của tia $MA$ lấy điểm $D$ sao cho $MD=MA$.
@@ -146,6 +154,8 @@ Vậy $\triangle MAB=\triangle MDC$ và $AB\parallel CD$.
 :::
 
 ### Dạng 4. Các trường hợp bằng nhau của tam giác vuông
+
+Tam giác vuông có thêm những trường hợp bằng nhau riêng, nên nhiều bài chứng minh trở nên ngắn gọn hơn.
 
 :::example
 Cho điểm $M$ nằm trong góc $xOy$. Kẻ $MA\perp Ox$ tại $A$ và $MB\perp Oy$ tại $B$ sao cho $MA=MB$. Chứng minh $OA=OB$.

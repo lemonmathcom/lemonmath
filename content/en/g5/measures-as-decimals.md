@@ -194,6 +194,8 @@ So he writes $2.3$ kg, which is $47$ g away from the reading.
 - When you round to a place, keep only the digits up to that place.
 - If the units differ, write both measurements as decimals in the same unit before comparing them.
 
+Writing measurements as decimals lets you use one unit instead of two. Remember how many times bigger each unit is than the next.
+
 ## Practice
 
 **A question to start with.** Which part of the measurement needs converting to the requested unit?

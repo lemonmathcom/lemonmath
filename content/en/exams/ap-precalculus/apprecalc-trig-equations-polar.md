@@ -208,6 +208,8 @@ Whenever you solve an equation like these, ask yourself one thing: have I found 
 - distance from the origin | khoảng cách đến gốc toạ độ
 :::
 
+Inverse trigonometric functions return only one value, so you need to find the other solutions yourself. With polar coordinates, plot a few points to see the shape before drawing conclusions.
+
 ## Similar exercises
 
 **A question to start with.** What range of angles can each inverse function return?

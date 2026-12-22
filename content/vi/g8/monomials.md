@@ -191,6 +191,8 @@ Vậy tổng thể tích là $3x^3$ cm³, và bằng $192$ cm³ khi $x=4$.
 - Muốn kiểm tra kết quả, ta thay biến bằng một số nhỏ, ví dụ $x=2$, rồi so sánh hai vế.
 Câu hỏi đầu bài đã có lời đáp: thể tích hộp quà viết gọn được thành một đơn thức, và đơn thức cho ta cách gọi tên, so sánh, tính toán rất gọn. Điều cần nhớ nhất là cộng thì giữ nguyên phần biến, còn nhân thì cộng số mũ.
 
+Đơn thức là viên gạch nhỏ nhất của đa thức, nên đọc đúng hệ số, phần biến và bậc là kĩ năng nền. Khi thu gọn đơn thức, bạn nhân các hệ số với nhau và cộng số mũ của cùng một biến.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Biểu thức nào có phép cộng hoặc trừ giữa các hạng tử?

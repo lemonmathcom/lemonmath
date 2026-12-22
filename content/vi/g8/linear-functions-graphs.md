@@ -208,6 +208,8 @@ Công thức có dạng bậc nhất. Vì $0\le t\le15$, đồ thị thực tế
 - Trong tình huống thực tế, luôn xét điều kiện của biến trước khi chọn phần đồ thị phù hợp.
 Quay lại chuyện thuê xe đạp: tiền thuê theo giờ là một hàm số bậc nhất, nên các điểm biểu diễn nó nằm trên một đường thẳng, và chỉ cần hai điểm là vẽ được. Bạn nhớ một điều: hai điểm phân biệt là đủ. Bạn làm thêm vài bài luyện tập để quen tay nhé.
 
+Đồ thị hàm số bậc nhất là một đường thẳng, nên chỉ cần hai điểm là bạn đã vẽ được. Hai giao điểm với hai trục toạ độ thường là hai điểm dễ tìm nhất.
+
 ## Luyện tập
 
 Bạn hãy tự làm từng bài trước, rồi mới xem lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai giúp bạn nhớ lâu hơn.

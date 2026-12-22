@@ -419,7 +419,7 @@ d) Một giáo viên đề xuất đăng phiếu khảo sát lên trang web củ
 **Kiến thức:** câu hỏi khảo sát nói về một nhóm và được trả lời bằng dữ liệu có biến động; mẫu phân tầng lấy một mẫu ngẫu nhiên đơn giản từ mỗi tầng.
 
 ::solution
-a) Một câu hỏi phù hợp: "Học sinh trường ta thường dành bao nhiêu phút làm bài tập về nhà vào một buổi tối trước ngày đi học?" Câu hỏi nói về toàn bộ học sinh, và câu trả lời thay đổi từ em này sang em khác.
+a) Một câu hỏi phù hợp: "Học sinh trường ta thường dành bao nhiêu phút làm bài tập về nhà vào một buổi tối trước ngày đi học?" Câu hỏi nói về toàn bộ học sinh, và câu trả lời thay đổi từ bạn này sang bạn khác.
 
 b) Lấy $30$ học sinh ở mỗi khối, vì $\dfrac{90}{3}=30$ và các khối có sĩ số bằng nhau. Đánh số $400$ học sinh khối 10 từ $1$ đến $400$, dùng máy sinh số ngẫu nhiên chọn $30$ số khác nhau từ $1$ đến $400$ (bỏ qua số lặp), và khảo sát các em đó. Làm tương tự, riêng rẽ, cho khối 11 và khối 12.
 

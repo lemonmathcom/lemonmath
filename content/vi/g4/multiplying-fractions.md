@@ -186,6 +186,8 @@ $$\dfrac{3}{4}:\dfrac{1}{8}=\dfrac{3}{4}\times\dfrac{8}{1}=\dfrac{24}{4}=6\ \tex
 - Chia cho số tự nhiên $n$ khác không cũng là nhân với $\dfrac{1}{n}$. Để chia một số tự nhiên cho một phân số khác không, em nhân với phân số đảo ngược của số chia.
 - Em có thể nhân thương với số chia để kiểm tra phép chia.
 
+Nhân phân số thì nhân tử với tử, mẫu với mẫu. Chia phân số thì em nhân với phân số đảo ngược nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi nhân hai phân số, em nhân tử số thứ nhất với số nào?

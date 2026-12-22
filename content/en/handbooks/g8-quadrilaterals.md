@@ -10,6 +10,8 @@ description: "Explore quadrilaterals with four worked examples and ten practice 
 
 In a parallelogram with adjacent sides of lengths 10 and 6, the bisectors of two neighbouring angles meet the opposite side. Where do they land, and how far apart are they?
 
+Angle bisectors in a parallelogram create isosceles triangles, and that is the key to the puzzle. This guide covers quadrilaterals, isosceles trapeziums, parallelograms, rectangles, rhombuses and squares, with the tests for recognising each.
+
 ## Key ideas
 
 :::theorem Angle sum of a quadrilateral
@@ -57,6 +59,8 @@ A quadrilateral is a square if it satisfies one of the following:
 
 ### Example 1. Using the angle sum of a quadrilateral
 
+Use this when the angle sum of a quadrilateral leads to each angle.
+
 :::example
 The quadrilateral $ABCD$ has $\angle C=60^\circ$, $\angle D=90^\circ$ and $\angle A=\angle B$. Find $\angle A$ and $\angle B$.
 
@@ -79,6 +83,8 @@ So $\angle A=\angle B=105^\circ$.
 :::
 
 ### Example 2. Finding angles in an isosceles trapezium
+
+An isosceles trapezium has equal base angles and equal diagonals, two facts you will use often.
 
 :::example
 The isosceles trapezium $ABCD$ ($AB\parallel CD$) has $\angle A=3\angle C$. Find the angles of the trapezium.
@@ -109,6 +115,8 @@ So $\angle C=\angle D=45^\circ$ and $\angle A=\angle B=135^\circ$.
 
 ### Example 3. Using opposite angles in a parallelogram
 
+In a parallelogram, opposite angles are equal and neighbouring angles add up to a straight angle.
+
 :::example
 The parallelogram $ABCD$ has $\angle A=4x-10^\circ$ and $\angle C=2x+30^\circ$. Find $x$, then find $\angle A$ and $\angle B$.
 
@@ -133,6 +141,8 @@ So $x=20^\circ$, $\angle A=70^\circ$ and $\angle B=110^\circ$.
 :::
 
 ### Example 4. When equal diagonals prove a parallelogram is a rectangle
+
+A parallelogram with equal diagonals is a rectangle, a test that shortens many proofs.
 
 :::example
 The parallelogram $ABCD$ has equal diagonals, $AC=BD$. Prove that $ABCD$ is a rectangle.

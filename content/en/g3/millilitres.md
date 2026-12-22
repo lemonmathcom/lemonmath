@@ -160,6 +160,8 @@ $$33-6=27\ (^\circ\text{C}).$$
 - The higher the temperature, the warmer it is; water freezes at $0\ ^\circ\text{C}$ and boils at $100\ ^\circ\text{C}$.
 - Always write the unit in the answer.
 
+Millilitres measure small amounts of liquid, like a spoonful of medicine. Look at a milk carton or water bottle to see how many millilitres it holds.
+
 ## Practice
 
 **A question to start with.** How many millilitres make a litre?

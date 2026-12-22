@@ -168,6 +168,8 @@ The two bars are the same length, because three numbers with mean $9$ add up to 
 - In word problems, remember the unit.
 Back to Nam, Lan and Ha: put the marbles together, share them out, and you know what each child has. Remember it as add first, divide second. Now try the practice section.
 
+The mean tells you what each share would be if everything were shared equally. Add them all up, then divide by how many there are.
+
 ## Practice
 
 **A question to start with.** Count the numbers you added. How many equal shares do you need?

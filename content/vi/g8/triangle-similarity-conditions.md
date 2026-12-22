@@ -159,6 +159,8 @@ Vậy ao rộng $48$ m.
 - Tam giác vuông: một cặp góc nhọn bằng nhau, hoặc hai cặp cạnh góc vuông tỉ lệ $\Rightarrow$ đồng dạng.
 - Luôn viết đúng thứ tự đỉnh tương ứng; từ đồng dạng suy ra các cặp góc bằng nhau và các tỉ số cạnh.
 
+Ba trường hợp đồng dạng cạnh – cạnh – cạnh, cạnh – góc – cạnh và góc – góc giúp bạn khẳng định hai tam giác đồng dạng mà không cần kiểm tra hết mọi yếu tố. Với trường hợp cạnh – góc – cạnh, góc phải nằm xen giữa hai cặp cạnh tỉ lệ.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cạnh dài nhất của tam giác có độ dài bao nhiêu?

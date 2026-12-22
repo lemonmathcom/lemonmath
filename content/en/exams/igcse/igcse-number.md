@@ -134,6 +134,8 @@ So the upper bound of the speed is $8.25$ m/s, to three significant figures.
 - upper / lower bound | cận trên / cận dưới
 :::
 
+Number questions often open IGCSE papers, so getting them right helps you start with confidence. Round to three significant figures unless the question says otherwise.
+
 ## Similar exercises
 
 **A question to start with.** What common denominator could you use for the fractional parts?

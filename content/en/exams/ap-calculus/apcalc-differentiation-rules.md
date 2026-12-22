@@ -122,6 +122,8 @@ In the calculator parts, your graphing calculator can compute $f'(a)$ numericall
 - corner / cusp | điểm góc / điểm lùi
 :::
 
+The differentiation rules will stay with you for the whole AP Calculus course. Practise until they are automatic, especially the minus sign in the derivative of cosine.
+
 ## Similar exercises
 
 **A question to start with.** Which derivative definition matches this limit?

@@ -10,6 +10,8 @@ description: "Explore frequency and relative frequency with four worked examples
 
 At one school gate, 12 of 160 riders arrive without helmets. At another, the figure is 9 out of 90. Which gate has the higher proportion of riders without helmets?
 
+When two groups are different sizes, you compare relative frequencies rather than raw counts. This guide helps you build frequency and relative frequency tables, including for grouped data, and read the charts that go with them.
+
 ## Key ideas
 
 :::definition Frequency and frequency table
@@ -35,6 +37,8 @@ $$f_i=\frac{m_i}{n}\cdot100\%.$$
 ## Worked examples
 
 ### Example 1. Counting riders and passengers at the school gate
+
+Use this when a list of observations needs turning into a frequency table.
 
 :::example
 Suppose that of the 60 motorbikes passing the school gate at 6:45 a.m., $21$ carry 1 person, $34$ carry 2 people and $5$ carry 3 people.
@@ -73,6 +77,8 @@ So at least $3$ bus journeys are needed. *Comment:* just $3$ bus journeys could 
 
 ### Example 2. Converting relative frequencies to sector angles
 
+Relative frequencies become sector angles once you multiply by a full turn.
+
 :::example
 A data set has four values with relative frequencies $25\%$, $40\%$, $20\%$, $15\%$. Find the angles at the centre of the corresponding sectors in a pie chart.
 
@@ -93,6 +99,8 @@ So the angles at the centre are $90^\circ$, $144^\circ$, $72^\circ$, $54^\circ$ 
 :::
 
 ### Example 3. Grouping daily household waste by mass
+
+With many different values, grouping keeps the table tidy while keeping the overall picture.
 
 :::example
 Suppose the daily household waste (in kg) of 50 households has the grouped frequency table: $[0, 2)$: $8$ households, $[2, 4)$: $19$, $[4, 6)$: $15$, $[6, 8)$: $8$.
@@ -129,6 +137,8 @@ So $46\%$ of the households throw away 4 kg of waste or more per day.
 :::
 
 ### Example 4. Counting goals per match
+
+Counting goals per match is a familiar way to practise building a table from real data.
 
 :::example
 Suppose the numbers of goals in the 20 matches of a school football tournament are:

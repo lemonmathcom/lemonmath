@@ -131,6 +131,8 @@ Vậy bánh nhỏ có bán kính $5$ cm, bánh lớn có bán kính $10$ cm.
 - Tính dây chung: đặt $OH=x$, viết $AH^2$ theo hai cách.
 Quay lại hai trạm phát sóng: chỉ cần so khoảng cách giữa hai tâm với tổng và hiệu hai bán kính là biết hai vùng phủ sóng chồng lên nhau, chạm nhau hay rời nhau. Hãy nhớ so với cả hai mốc ấy. Bạn làm thêm vài bài luyện tập để quen với từng trường hợp nhé.
 
+Vị trí tương đối của hai đường tròn được quyết định bởi khoảng cách giữa hai tâm so với tổng và hiệu hai bán kính. Đường nối tâm là trục đối xứng của hình, một chi tiết giúp nhiều bài chứng minh gọn hẳn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khoảng cách hai tâm so với tổng và hiệu tuyệt đối hai bán kính thế nào?

@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Thu thập và biểu diễn dữ liệu (lớp 
 
 Muốn biết cả khối 7 thích nghe thể loại nhạc nào, Mai chỉ hỏi các thành viên câu lạc bộ âm nhạc. Kết quả ấy có đại diện cho cả khối không?
 
+Câu hỏi ấy nhắc ta rằng cách thu thập dữ liệu quyết định kết luận có đáng tin hay không. Cẩm nang này đi từ thu thập, phân loại dữ liệu đến đọc biểu đồ hình quạt tròn và biểu đồ đoạn thẳng.
+
 ## Kiến thức cần nhớ
 
 :::definition Dữ liệu định tính và dữ liệu định lượng
@@ -37,6 +39,8 @@ Tổng các tỉ lệ phần trăm của mọi nhóm bằng $100\%$, và tổng 
 
 ### Dạng 1. Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn
 
+Bạn dùng dạng này khi cần biểu diễn các phần của một tổng thể, và biểu đồ hình quạt tròn làm điều ấy rất trực quan.
+
 :::example
 Biểu đồ quạt tròn về cách đến trường của $40$ học sinh lớp 7A gồm bốn phần. Đi bộ chiếm $10\%$, xe đạp $30\%$, xe buýt $20\%$ và xe máy $40\%$.
 
@@ -62,6 +66,8 @@ Vậy a) $50\%$; b) $20$ bạn.
 :::
 
 ### Dạng 2. Biểu đồ đoạn thẳng
+
+Biểu đồ đoạn thẳng cho thấy một đại lượng thay đổi thế nào theo thời gian, nên bạn hãy đọc kĩ cả hai trục.
 
 :::example
 Lượng nước tiêu thụ của một hộ gia đình trong sáu tháng đầu năm như sau (số liệu giả định):
@@ -96,6 +102,8 @@ c) Tổng lượng nước là $12+14+13+18+20+19=96$ (m³). Lượng nước tr
 
 ### Dạng 3. Phân loại dữ liệu
 
+Trước khi vẽ biểu đồ, bạn nên tách dữ liệu là số khỏi dữ liệu chỉ là tên gọi hay đặc điểm.
+
 :::example
 Dữ liệu sau là dữ liệu định tính hay định lượng?
 
@@ -123,6 +131,8 @@ Vậy a) và d) là dữ liệu định tính; b) và c) là dữ liệu định
 :::
 
 ### Dạng 4. Đọc số liệu trên biểu đồ
+
+Đọc số liệu trên biểu đồ đòi hỏi bạn để ý thang chia, vì chỉ một vạch lệch là kết quả đã khác.
 
 :::example
 Hà ghi nhiệt độ ngoài sân theo bảng sau. Nối các điểm theo thứ tự thời gian bằng các đoạn thẳng rồi đọc biểu đồ.

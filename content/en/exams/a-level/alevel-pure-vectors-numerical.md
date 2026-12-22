@@ -201,6 +201,8 @@ Type the starting value and press "=". Then type the formula using the "Ans" key
 - starting value | giá trị ban đầu
 :::
 
+Vectors give you a neat way to describe position and direction. With numerical methods, write out each iteration so you can see how the answer converges.
+
 ## Similar exercises
 
 :::exercise A unit vector and a scaled vector

@@ -148,6 +148,8 @@ Vậy sau $12$ giờ có $8000$ vi khuẩn, chọn đáp án **C**. Phương án
 - logarithm | logarit
 :::
 
+Đại số và hàm số xuất hiện trong rất nhiều câu của đề Toán ACT, nên đây là nơi bạn dễ cộng điểm. Khi kẹt, bạn thử thay các phương án vào đề, một cách vừa nhanh vừa chắc.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hệ số của ẩn có dấu gì?

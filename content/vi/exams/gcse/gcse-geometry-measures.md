@@ -216,6 +216,8 @@ Vậy $M$ là trung điểm của $OC$: hai đường chéo của hình bình h�
 - thẳng hàng | collinear
 :::
 
+Hình học GCSE thường yêu cầu bạn nêu lí do cho mỗi góc tìm được. Bạn tập viết lí do bằng tiếng Anh chuẩn, chẳng hạn "angles on a straight line add to 180°".
+
 ## Bài tập tương tự
 
 :::exercise

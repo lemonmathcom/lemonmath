@@ -143,6 +143,8 @@ So the circumference is $78.5$ cm and the area is about $490.63\ \text{cm}^2$.
 - Round the result on the display as the problem requires.
 - The percentage of $a$ out of $b$: work out $a\div b$, then multiply by $100$.
 
+A calculator helps you work quickly, but it is still good to estimate first. That way you will notice straight away if you press the wrong key.
+
 ## Practice
 
 **A question to start with.** Roughly what answer do you expect before using the calculator?

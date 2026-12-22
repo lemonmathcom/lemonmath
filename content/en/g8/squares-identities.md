@@ -204,6 +204,8 @@ So the area decreases by $25$ m², for every value $x>5$. When $x=40$, the old y
 - The identities hold for numbers, monomials and polynomials; note that $(2x)^2=4x^2$.
 - They can be used for mental calculation and for simplifying expressions, and read backwards to write an expression as a square or as a product.
 
+The three square identities let you expand quickly and even do mental calculations that look hard. Do not forget the middle term when squaring a sum or difference, a very common slip.
+
 ## Practice
 
 **A question to start with.** Which factors make up the middle term in the square of a sum?

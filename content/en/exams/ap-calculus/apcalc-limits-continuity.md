@@ -136,6 +136,8 @@ In the calculator part, a table of values is a quick check: let $x$ approach $a$
 - intermediate value theorem | định lí giá trị trung gian
 :::
 
+Limits are the foundation for everything that follows in calculus. When showing continuity, check all three conditions and write each one clearly.
+
 ## Similar exercises
 
 **A question to start with.** Which factor appears in both numerator and denominator?

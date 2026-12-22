@@ -182,6 +182,8 @@ $$10\,178+1=10\,179\ \text{(thùng)}.$$
 - Khi hạ chữ số $0$, có lúc em cần viết $0$ vào thương để giữ đúng hàng. Số dư luôn bé hơn số chia.
 - Thử lại: nếu $a\times b=c$ thì $c:b=a$; với phép chia có dư, thương $\times$ số chia $+$ số dư $=$ số bị chia.
 
+Em đã nhân chia được cả số có năm chữ số rồi đấy. Mỗi lần làm xong, em ước lượng nhanh xem kết quả có hợp lí không nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nhìn hàng đơn vị của hai thừa số, em đoán tích tận cùng bằng chữ số nào?

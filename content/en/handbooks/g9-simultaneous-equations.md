@@ -96,6 +96,8 @@ A solution that is algebraically correct may still be unsuitable for the problem
 
 ### Type 1. Solving systems by substitution
 
+Substitution works best when one equation already has an unknown with a coefficient of one.
+
 **What to look for.** One equation already has the form $x=ay+b$ or $y=ax+b$, or one variable has a coefficient of $1$ or $-1$.
 
 **Work it through**
@@ -136,6 +138,8 @@ Hence, the system has the unique solution $(x,y)=(3,2)$.
 :::
 
 ### Type 2. Solving systems by elimination
+
+Elimination is handy when one unknown has equal or opposite coefficients in the two equations.
 
 **What to look for.** The coefficients of one variable are equal, opposite or easily transformed into equal or opposite coefficients.
 
@@ -179,6 +183,8 @@ Hence, the unique solution is $(2,-1)$.
 :::
 
 ### Type 3. Determining the number of solutions of systems with parameters
+
+With a parameter, compare the coefficients to see when the system has one, none or infinitely many solutions.
 
 **What to look for.** One or more coefficients contain parameters, and the problem asks when the system has a unique solution, no solution or infinitely many solutions.
 
@@ -226,6 +232,8 @@ The important point is to consider the case $m=-2$ before dividing by $m+2$.
 :::
 
 ### Type 4. Solving real-world problems by forming systems
+
+When forming a system from a real problem, choose clear unknowns and check the solution against the conditions.
 
 **What to look for.** The problem contains two unknown quantities and provides two relationships that allow you to form a system of equations.
 

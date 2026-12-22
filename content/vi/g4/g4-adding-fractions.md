@@ -173,6 +173,8 @@ Số mét ruy-băng còn lại là $1-\dfrac{5}{6}=\dfrac{6}{6}-\dfrac{5}{6}=\df
 - Rút gọn kết quả đến phân số tối giản khi có thể.
 - Thử lại phép trừ bằng phép cộng: $\dfrac{5}{6}+\dfrac{1}{6}=1$.
 
+Cùng mẫu số thì em chỉ cộng trừ tử số và giữ nguyên mẫu. Làm xong, em nhớ rút gọn kết quả nếu được nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trước khi cộng, em hãy xem các phần được đếm có bằng nhau không.

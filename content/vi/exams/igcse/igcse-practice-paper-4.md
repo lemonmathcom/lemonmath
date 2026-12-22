@@ -9,7 +9,7 @@ Paper 4 đòi hỏi một điều khác với Paper 2. Máy tính gánh gần h�
 
 Đề theo dạng **Paper 4** của Cambridge IGCSE Mathematics (0580) cấp Extended: 2 giờ, **dùng máy tính khoa học**, 100 điểm, số điểm ghi sau mỗi ý. Mọi câu hỏi đều do Lemonmath soạn; đây không phải câu hỏi thật của Cambridge, nhưng bám sát chương trình Extended và phong cách đề.
 
-**Hướng dẫn.** Làm tất cả các câu. Trình bày cách làm, kể cả những gì em bấm vào máy tính: đáp số đúng mà không có cách làm có thể không được trọn điểm. Trừ khi đề yêu cầu khác, kết quả không chính xác ghi $3$ chữ số có nghĩa, góc ghi $1$ chữ số thập phân, tiền ghi đến xu. Dùng phím $\pi$ trên máy tính. Mỗi câu có một gợi ý ngắn: hãy che đi trừ khi bị bí, và chỉ mở lời giải khi đã làm xong.
+**Hướng dẫn.** Làm tất cả các câu. Trình bày cách làm, kể cả những gì bạn bấm vào máy tính: đáp số đúng mà không có cách làm có thể không được trọn điểm. Trừ khi đề yêu cầu khác, kết quả không chính xác ghi $3$ chữ số có nghĩa, góc ghi $1$ chữ số thập phân, tiền ghi đến xu. Dùng phím $\pi$ trên máy tính. Mỗi câu có một gợi ý ngắn: hãy che đi trừ khi bị bí, và chỉ mở lời giải khi đã làm xong.
 
 Giữ kết quả trung gian trên máy khi còn phải tính tiếp. Trước khi ghi đáp số, đọc lại yêu cầu làm tròn và đơn vị ngay trong câu hỏi.
 
@@ -92,7 +92,7 @@ Chiều cao $h$ (cm) của $50$ học sinh được ghép nhóm như sau.
 
 (b) Các tần số tích luỹ là $6$, $20$, $42$, $50$.
 
-(c) Học sinh thứ $25$ là em thứ $5$ trong nhóm $160<h\le170$, nhóm này có $22$ em. Do đó trung vị khoảng $160+\dfrac{5}{22}\times10\approx162$ cm.
+(c) Học sinh thứ $25$ là bạn thứ $5$ trong nhóm $160<h\le170$, nhóm này có $22$ em. Do đó trung vị khoảng $160+\dfrac{5}{22}\times10\approx162$ cm.
 
 (d) $\dfrac{8}{50}\times\dfrac{7}{49}=\dfrac{56}{2450}=\dfrac{4}{175}\approx0{,}0229$.
 

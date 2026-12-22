@@ -10,6 +10,8 @@ description: "Toán lớp 6 • Số nguyên và các phép tính. Học qua 4 v
 
 Trên trục số, bạn đứng ở điểm $-2$. Nếu đi đúng $5$ đơn vị, bạn có thể dừng ở những vị trí nào?
 
+Chỉ một câu hỏi trên trục số mà đã có hơn một đáp án, vì số âm mở ra cả một nửa trục số mới. Cẩm nang này giúp bạn quen với số nguyên, các phép tính, quy tắc dấu ngoặc và ước, bội của số nguyên, để những dấu trừ không còn làm bạn rối.
+
 ## Kiến thức cần nhớ
 
 :::definition Số nguyên âm, tập hợp số nguyên
@@ -65,6 +67,8 @@ Cho hai số nguyên $a$, $b$ với $b\ne0$. Nếu có số nguyên $q$ sao cho 
 
 ### Dạng 1. Tập hợp các số nguyên
 
+Bạn dùng dạng này khi cần so sánh hay sắp xếp các số nguyên, và trục số luôn là người bạn đồng hành tốt nhất.
+
 :::example
 Điền dấu $>$ hoặc $<$ vào chỗ trống:
 
@@ -98,6 +102,8 @@ Vậy a) $<$; b) $<$; c) $>$; d) $>$.
 :::
 
 ### Dạng 2. Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc
+
+Quy tắc dấu ngoặc là chỗ dễ trượt nhất của chương, nên bạn cứ chậm lại một nhịp ở mỗi dấu trừ đứng trước ngoặc.
 
 :::example
 Bỏ dấu ngoặc rồi tính:
@@ -134,6 +140,8 @@ Vậy kết quả lần lượt là $125$; $-130$; $-100$.
 
 ### Dạng 3. Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên
 
+Dạng này mở rộng ước và bội sang cả số âm, nên mỗi số có thêm những ước, bội mang dấu trừ.
+
 :::example
 a) Tìm tất cả các ước của $-12$.
 
@@ -163,6 +171,8 @@ Vậy các bội cần tìm là $-18$; $-12$; $-6$; $0$; $6$; $12$.
 :::
 
 ### Dạng 4. Thuộc hay không thuộc $\mathbb{Z}$, $\mathbb{N}$
+
+Khi đề hỏi một số thuộc tập hợp nào, bạn chỉ cần nhớ rõ mỗi tập hợp chứa những loại số nào.
 
 :::example
 Điền kí hiệu $\in$ hoặc $\notin$ vào chỗ trống: $-4\ \square\ \mathbb{N}$; $\ -4\ \square\ \mathbb{Z}$; $\ 0\ \square\ \mathbb{Z}$; $\ 9\ \square\ \mathbb{Z}$.

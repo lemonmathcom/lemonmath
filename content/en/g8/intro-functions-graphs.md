@@ -181,6 +181,8 @@ point: (4, 48) "(4, 48)" below-right
 - The graph of $y=f(x)$ is the set of points $(x, f(x))$; a point $(a, b)$ lies on the graph when $b=f(a)$.
 - Coordinates are written in the order ($x$-coordinate, $y$-coordinate).
 
+A function is a rule that gives each input exactly one output. A graph lets us see that rule, so checking whether a point lies on it is just a matter of substituting its coordinates.
+
 ## Practice
 
 **A question to start with.** Does any input in the table have two different outputs?

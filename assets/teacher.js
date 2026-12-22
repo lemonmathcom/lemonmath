@@ -57,7 +57,7 @@
   /* words of the question picker and of the bank of the Ngân hàng câu hỏi page (added 01/12/2026) */
   var T2 = vi ? {
     tqLead: function (n, nh) {
-      return 'Ngân hàng đề có <strong>' + fmtN(n + nh) + ' câu hỏi</strong> kèm đáp án và lời giải. Chọn bài học, lấy câu theo số lượng hoặc ma trận rồi in đề.';
+      return 'Ngân hàng đề có <strong>' + fmtN(n + nh) + ' câu hỏi</strong> kèm đáp án và lời giải' + (nh ? ' (' + fmtN(n) + ' câu trong các bài học và ' + fmtN(nh) + ' câu trong Ngân hàng câu hỏi)' : '') + '. Chọn bài học, lấy câu theo số lượng hoặc ma trận rồi in đề.';
     },
     tl: 'Phần IV. Tự luận', partNames: ['Câu trắc nghiệm nhiều phương án lựa chọn', 'Câu trắc nghiệm đúng sai', 'Câu trắc nghiệm trả lời ngắn', 'Tự luận'], partWord: 'PHẦN',
     partNote: ['Mỗi câu hỏi chỉ chọn một phương án.', 'Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.', 'Viết đáp số vào chỗ trống.', 'Trình bày lời giải vào giấy làm bài.'],
@@ -79,7 +79,7 @@
     verH: 'Mã đề, xáo trộn và in'
   } : {
     tqLead: function (n, nh) {
-      return 'The question bank has <strong>' + fmtN(n + nh) + ' questions</strong> with answers and explanations. Choose lessons, pick questions by count or matrix, then print the test.';
+      return 'The question bank has <strong>' + fmtN(n + nh) + ' questions</strong> with answers and explanations' + (nh ? ' (' + fmtN(n) + ' from the lessons and ' + fmtN(nh) + ' from the Question bank)' : '') + '. Choose lessons, pick questions by count or matrix, then print the test.';
     },
     tl: 'Part IV. Written answers', partNames: ['Multiple choice', 'True or false', 'Short answer', 'Written answers'], partWord: 'PART',
     partNote: ['Choose one option for each question.', 'For each statement a), b), c), d), decide whether it is true or false.', 'Write your answer in the space.', 'Show your working on your answer paper.'],

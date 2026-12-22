@@ -212,6 +212,8 @@ Vậy giếng cách mỗi làng khoảng $7{,}0$ km.
 - Tam giác nhọn: $H$ ở trong; tam giác vuông: $H$ là đỉnh góc vuông; tam giác tù: $H$ ở ngoài.
 - Tam giác cân tại $A$: đường trung trực của $BC$ đi qua $A$ và là đường cao kẻ từ $A$.
 
+Điểm nằm trên đường trung trực luôn cách đều hai đầu đoạn thẳng, nên giao điểm ba đường trung trực là tâm đường tròn đi qua ba đỉnh. Ba đường cao cũng đồng quy, dù với tam giác tù điểm ấy lại nằm ngoài tam giác.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Một điểm trên đường trung trực cách đều hai điểm nào?

@@ -191,6 +191,8 @@ So for exactly $3$ hours the two shops cost the same ($54$ thousand đồng), an
 - The degree is the highest exponent; the leading coefficient belongs to the term of highest degree; the constant term is the term with no variable.
 - A number $a$ is a root of $P(x)$ when $P(a)=0$.
 
+Algebraic expressions let us use letters to talk about a whole family of numbers at once. Once you can name the degree, coefficients and roots, the work with polynomials ahead becomes much easier to follow.
+
 ## Practice
 
 **A question to start with.** Which ticket price applies to each group?

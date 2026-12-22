@@ -142,6 +142,8 @@ Many people slip up in these places. Put your answer back in the box and you wil
 - Put your answer back in the box to check it. In word problems, remember to include the unit.
 Think back to Lan’s stickers. Subtract the number Mum gave her from the total to find how many she started with. Can you add them back to check the total?
 
+Finding a missing number means using the inverse operation. When you have found it, put it back in to check.
+
 ## Practice
 
 **A question to start with.** Before you calculate, does the box stand for an addend or the sum?

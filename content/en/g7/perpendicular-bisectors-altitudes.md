@@ -212,6 +212,8 @@ So the well is about $7.0$ km from each village.
 - Acute triangle: $H$ inside; right-angled triangle: $H$ is the vertex of the right angle; obtuse triangle: $H$ outside.
 - Isosceles triangle at $A$: the perpendicular bisector of $BC$ passes through $A$ and is the altitude from $A$.
 
+A point on a perpendicular bisector is always equally far from both ends of the segment, so the three bisectors meet at the centre of the circle through the vertices. The altitudes also meet at one point, which lies outside an obtuse triangle.
+
 ## Practice
 
 **A question to start with.** Which two points are equally far from a point on the perpendicular bisector?

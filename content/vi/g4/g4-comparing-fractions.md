@@ -164,6 +164,8 @@ Vì $9<10$ nên $\dfrac{9}{12}<\dfrac{10}{12}$, tức là $\dfrac{3}{4}<\dfrac{5
 - So sánh với $1$: tử số bé hơn, bằng, lớn hơn mẫu số thì phân số bé hơn, bằng, lớn hơn $1$.
 - Đôi khi, em chỉ cần so sánh từng phân số với $1$ là biết phân số nào lớn hơn.
 
+So sánh phân số dễ nhất khi hai phân số có cùng mẫu số. Nếu khác mẫu, em quy đồng trước rồi mới so sánh nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai phân số đã có cùng mẫu số chưa?

@@ -146,6 +146,8 @@ The triangular plot $ABC$ has $AB=12$ m, $AC=18$ m and $BC=20$ m. The path $AD$ 
 - The point $D$ lies closer to the vertex with the shorter adjacent side; $D$ is the midpoint of $BC$ if and only if $AB=AC$.
 - The theorem combines well with the intercept theorem and Pythagoras' theorem in multi-step problems.
 
+The angle bisector divides the opposite side in the same ratio as the two adjacent sides, a property you will use often. Keep the matching segments in the right order, because flipping the ratio is a very common mistake.
+
 ## Practice
 
 **A question to start with.** Which adjacent sides correspond to the two parts of the opposite side?

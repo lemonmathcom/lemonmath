@@ -17,9 +17,9 @@ Một ngày hè, bạn Hà đặt chiếc nhiệt kế ngoài sân và ghi nhi�
 |---|---|---|---|---|---|---|---|
 | Nhiệt độ (°C) | 24 | 26 | 29 | 33 | 34 | 31 | 28 |
 
-Nhìn bảng, bạn trả lời được ngay lúc 12 giờ là 33 °C. Nhưng nếu hỏi "cả ngày hôm đó nóng lên rồi dịu đi như thế nào, lúc nào nhiệt độ tăng nhanh nhất?", bạn phải so sánh từng cặp số một, khá mệt. Có cách nào để chỉ cần nhìn một lần là thấy được "câu chuyện" của cả ngày không?
+Bạn có thể đọc ngay trong bảng rằng lúc 12 giờ, nhiệt độ là 33 °C. Nhưng để biết lúc nào trời nóng lên nhanh nhất, bạn phải so sánh từng cặp số liên tiếp. Có cách nào nhìn một lượt mà thấy cả lúc trời nóng lên lẫn lúc trời dịu đi không?
 
-Có, và cách đó rất quen thuộc: bảng theo dõi sức khoẻ ở bệnh viện, mực nước sông trong mùa lũ hay doanh thu của một cửa hàng đều thường được vẽ theo kiểu này. Ở bài trước, biểu đồ cột giúp ta so sánh các đối tượng với nhau. Bài này giúp ta theo dõi **một đại lượng thay đổi theo thời gian**.
+Bạn có thể đã thấy những đường gấp khúc trên biểu đồ theo dõi thân nhiệt ở bệnh viện hoặc mực nước sông vào mùa lũ. Khi muốn biết **một đại lượng thay đổi theo thời gian** ra sao, ta cũng có thể vẽ một đường như thế.
 
 ## Biểu đồ đoạn thẳng
 
@@ -31,7 +31,7 @@ Trước hết ta xem nhiệt độ thay đổi bao nhiêu sau mỗi hai giờ:
 |---|---|---|---|---|---|---|
 | Thay đổi (°C) | +2 | +3 | +4 | +1 | −3 | −3 |
 
-Buổi sáng nhiệt độ tăng, mức tăng lớn dần đến lúc 12 giờ, rồi chậm lại; sang chiều thì giảm. Bây giờ ta "vẽ" câu chuyện đó. Mỗi lần đo là một điểm: hoành độ là giờ, tung độ là nhiệt độ. Sau đó ta nối các điểm liên tiếp bằng đoạn thẳng.
+Bạn để ý các mức tăng buổi sáng nhé. Đến 12 giờ, mỗi lần đo đều cho thấy nhiệt độ tăng nhiều hơn lần trước. Sau đó, nhiệt độ vẫn tăng nhưng chậm lại rồi mới giảm. Ta thử biểu diễn mỗi lần đo bằng một điểm có hoành độ là giờ đo và tung độ là nhiệt độ. Nối các điểm liên tiếp bằng đoạn thẳng, bạn thấy đường vừa vẽ có hình dáng thế nào?
 
 :::graph Nhiệt độ ngoài sân của bạn Hà (°C) theo giờ
 alt: Biểu đồ đoạn thẳng nhiệt độ theo giờ: tăng từ 24 độ lúc 6 giờ lên 34 độ lúc 14 giờ, rồi giảm xuống 28 độ lúc 18 giờ
@@ -59,7 +59,7 @@ Bây giờ bạn thấy ngay: đường đi lên ở buổi sáng, đạt đỉn
 **Biểu đồ đoạn thẳng** biểu diễn sự thay đổi của một đại lượng theo thời gian. Mỗi số liệu là một **điểm**: hoành độ là thời điểm, tung độ là giá trị của đại lượng. Các điểm liên tiếp được nối với nhau bằng các **đoạn thẳng**.
 :::
 
-**Hiểu sâu hơn.** Đoạn thẳng đi lên cho biết đại lượng tăng, đi xuống cho biết giảm, nằm ngang cho biết không đổi. Với các khoảng thời gian bằng nhau, đoạn nào dốc hơn thì thay đổi nhanh hơn. Có một điều cần nhớ: ta chỉ đo ở các thời điểm đã ghi. Phần đoạn thẳng nằm giữa hai điểm giúp mắt ta theo dõi xu hướng, nhưng giá trị trên đó chỉ là ước lượng chứ không phải số đo thật.
+**Hiểu sâu hơn.** Bạn hãy đọc biểu đồ từ trái sang phải. Đoạn đi lên cho thấy đại lượng tăng, đoạn đi xuống cho thấy đại lượng giảm, còn đoạn nằm ngang cho thấy đại lượng không đổi. Với các khoảng thời gian bằng nhau, đoạn càng dốc thì đại lượng thay đổi càng nhanh. Nếu bạn đọc nhiệt độ ở giữa hai lần đo thì sao? Hà chỉ ghi số đo ở hai đầu đoạn thẳng, nên giá trị bạn đọc ở giữa là một ước lượng.
 
 Biểu đồ đoạn thẳng không thay thế biểu đồ cột. Biểu đồ cột hợp với việc so sánh các đối tượng riêng rẽ (các môn thể thao, các lớp). Biểu đồ đoạn thẳng hợp với dữ liệu có thứ tự thời gian (từng giờ, từng tháng, từng tuần).
 
@@ -261,7 +261,7 @@ Vậy a) cao nhất tháng 5, thấp nhất tháng 2; b) $300$ nghìn đồng; c
 - Khi vẽ: trục chia đều, ghi đơn vị, chỉ nối các điểm liên tiếp theo thứ tự thời gian.
 - Giá trị giữa hai điểm chỉ là ước lượng; không nên đoán quá xa ngoài phạm vi số liệu.
 
-Câu hỏi ở đầu bài giờ đã có lời đáp: ngày hôm đó nóng nhất lúc 14 giờ ($34$ °C) và nhiệt độ tăng nhanh nhất trong khoảng 10 giờ đến 12 giờ. Cách nhanh nhất để nhớ bài là tự vẽ một biểu đồ từ số liệu của chính bạn, chẳng hạn nhiệt độ hoặc số trang sách bạn đọc mỗi ngày.
+Trên biểu đồ của Hà, điểm cao nhất và đoạn đi lên dốc nhất cho ta biết hai điều khác nhau. Nhiệt độ cao nhất lúc 14 giờ ($34$ °C), còn khoảng thời gian nóng lên nhanh nhất là từ 10 giờ đến 12 giờ. Bạn thử ghi số trang sách mình đọc mỗi ngày rồi vẽ biểu đồ xem ngày nào bạn đọc nhiều nhất và khi nào số trang tăng nhanh nhất nhé.
 
 ## Luyện tập
 
@@ -313,7 +313,7 @@ c) Số lượt mượn tăng nhiều nhất ở khoảng nào giữa hai ngày 
 **Gợi ý các bước:**
 1. a) Tìm số lớn nhất trong bảng.
 2. b) Lấy $30-35$ và xét dấu.
-3. c) Tính mức thay đổi của bốn khoảng rồi chọn mức tăng lớn nhất.
+3. c) So sánh mỗi giá trị với giá trị ngay trước nó. Trong bốn khoảng, khoảng nào có mức tăng lớn nhất?
 
 ::solution
 a) Số lớn nhất là $50$, ở thứ Năm. Vậy thứ Năm có nhiều lượt mượn nhất.

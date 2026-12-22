@@ -129,6 +129,8 @@ Vậy tháng trước tổ I làm $300$ sản phẩm, tổ II làm $500$ sản p
 - Số $\overline{ab}=10a+b$; xuôi dòng $x+y$, ngược dòng $x-y$; tăng $p\%$ thì nhân với $1+\dfrac{p}{100}$.
 Quay lại câu hỏi về trang trại: hai ẩn, hai điều kiện, lập hệ rồi giải là ra số gà và số bò. Điều cần nhớ là luôn đặt điều kiện cho ẩn và kiểm tra lại ở cuối. Bạn thử sức với phần luyện tập nhé.
 
+Giải bài toán bằng hệ phương trình cho phép bạn dùng hai ẩn để mô tả tình huống tự nhiên hơn. Lập đủ hai phương trình từ hai dữ kiện độc lập là chìa khóa của dạng toán này.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nếu thay một con gà bằng một con thỏ, tổng số chân thay đổi thế nào?

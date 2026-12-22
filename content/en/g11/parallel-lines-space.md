@@ -175,6 +175,8 @@ So the ridge is parallel to the two eaves.
 - If two planes contain two parallel lines, their line of intersection (if any) is parallel to those lines or coincides with one of them.
 - In a cuboid, each edge is parallel to $3$ edges, meets $4$ edges and is skew to $4$ edges.
 
+In space, two lines that never meet are not necessarily parallel, because they can also be skew. Keeping that in mind makes you read three-dimensional diagrams much more carefully.
+
 ## Practice
 
 **A question to start with.** Which edges run in the same direction as the given edge?

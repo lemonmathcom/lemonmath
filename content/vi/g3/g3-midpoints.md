@@ -136,6 +136,8 @@ Chỗ này nhiều bạn hay nhầm, em đừng lo. Làm xong, em thử lại b�
 - Em nhớ ghi đơn vị đo độ dài sau kết quả.
 Trường nằm giữa hai nhà và cách đều hai nhà. Vậy trường là trung điểm của đoạn đường nối hai nhà. Biết độ dài cả đoạn, em chia đôi để tìm một nửa. Biết độ dài một nửa, em nhân đôi để tìm cả đoạn.
 
+Trung điểm nằm giữa đoạn thẳng và cách đều hai đầu. Em dùng thước đo cẩn thận là tìm được ngay.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đi từ trái sang phải, em gặp các điểm theo thứ tự nào?

@@ -13,7 +13,7 @@ minutes: 28
 
 Suppose a motorbike travels steadily at $40$ km/h. After $1$ hour it has gone $40$ km, after $2$ hours $80$ km, after $3$ hours $120$ km. When the time doubles, the distance doubles too. Now change the story: we must cover a journey of $120$ km. At $30$ km/h it takes $4$ hours, and at $60$ km/h it takes only $2$ hours. This time, when the speed doubles, the time is halved.
 
-In both situations two quantities change together, but they change in opposite ways. When one quantity is multiplied by $2$, the other is sometimes multiplied by $2$ and sometimes divided by $2$. How can you tell which case you are in, and once you know, how do you find the unknown number? That is what this lesson is about.
+What stays fixed in each journey? When you multiply one quantity by $2$, why do you sometimes multiply the other by $2$ and sometimes divide it by $2$? Spotting the relationship will help you find the missing value.
 
 ## Direct proportion
 
@@ -42,7 +42,7 @@ $$\frac{y_1}{x_1}=\frac{y_2}{x_2}=k\qquad\text{and}\qquad \frac{x_1}{x_2}=\frac{
 
 **Why?** From $y_1=kx_1$ and $y_2=kx_2$ we have $\dfrac{y_1}{x_1}=k$ and $\dfrac{y_2}{x_2}=k$. Dividing $y_1=kx_1$ by $y_2=kx_2$ side by side, the constant $k$ cancels and we get $\dfrac{y_1}{y_2}=\dfrac{x_1}{x_2}$.
 
-We can see this property on a graph. For each pair $(t, s)$ in the table we mark a point, with time on the horizontal axis and distance on the vertical axis.
+Plot each pair $(t, s)$ from the table, reading time along the horizontal axis and distance up the vertical axis. What do you notice about the positions of the points?
 
 :::graph Distance $s=40t$ against time $t$
 alt: The points (1, 40), (2, 80), (3, 120), (4, 160) lie on a straight line through the origin O
@@ -172,7 +172,7 @@ Hence $x=\dfrac{6\cdot20}{8}=15$. So $8$ workers build the wall in $15$ days.
 *Look back.* Check with the product: $6\cdot20=120$ and $8\cdot15=120$, so the two products are equal. The number $120$ can be read as the total amount of work, measured in "worker-days" (one worker-day is the work one person does in one day). Is the result reasonable? Yes: with more workers the number of days must be less than $20$. Still, the answer is valid only if everyone works at the same rate and for the whole time.
 :::
 
-A common type of problem is to share a number into parts in direct proportion, and the next example reuses the property of a chain of equal ratios from the previous lesson.
+To split a number into parts in direct proportion to given numbers, you can use the chain of equal ratios from the last lesson. Which numbers belong in the denominators in the next example?
 
 :::example Sharing in direct proportion
 Classes $7A$, $7B$, $7C$ have $32$, $36$ and $40$ students. The school asks them to plant $216$ trees altogether, with the number of trees planted by each class in direct proportion to the number of students in that class. How many trees must each class plant?
@@ -230,6 +230,8 @@ So the three parts are $390$, $260$ and $130$. The part for the smallest number 
 - To recognise which one it is, make a table and check whether the quotient $\dfrac yx$ or the product $xy$ is constant.
 - Sharing in direct proportion uses a chain of equal ratios; sharing in inverse proportion to some numbers means sharing in direct proportion to their reciprocals.
 - Real problems: decide the kind of relationship first, then calculate, and state the assumption that the rate or price stays the same.
+
+Before setting up a proportion, ask yourself what stays constant. For two positive quantities in direct proportion, the ratio of corresponding values stays constant. For quantities in inverse proportion, their product stays constant.
 
 ## Practice
 

@@ -192,6 +192,8 @@ So the shadow of the card is a square of side $60$ cm.
 - $k>1$ is an enlargement, $0<k<1$ a reduction. The ratio of the perimeters is $k$.
 - A map with scale $1:n$ and a scale model are similar shapes; take care to use the ratio in the right direction (from which shape to which).
 
+Similar shapes have the same form but can differ in size, like a photo that has been enlarged. The scale factor tells you how many times every length has been enlarged or reduced.
+
 ## Practice
 
 **A question to start with.** Do the corresponding lengths have the same ratio?

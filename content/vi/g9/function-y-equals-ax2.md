@@ -191,6 +191,8 @@ Vậy viên bi chạm đất sau $3$ giây; sau $2$ giây nó còn cách mặt �
 - Vẽ đồ thị: lập bảng giá trị với các cặp $x$ đối nhau, nối bằng đường cong trơn.
 Quay lại viên bi thả từ sân thượng: quãng đường rơi tỉ lệ với bình phương của thời gian, nên chỉ cần giải một phương trình đơn giản là biết lúc nó chạm đất. Điều cần nhớ là đồ thị luôn là một parabol nhận trục tung làm trục đối xứng. Hãy vẽ thêm vài đồ thị cho quen tay.
 
+Đồ thị hàm số y = ax² là một parabol đối xứng qua trục tung, mở lên hay úp xuống tùy dấu của a. Khi thay một số âm vào, bạn nhớ đặt nó trong ngoặc trước khi bình phương.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi thay một số âm, bạn cần đặt ngoặc quanh phần nào trước khi bình phương?

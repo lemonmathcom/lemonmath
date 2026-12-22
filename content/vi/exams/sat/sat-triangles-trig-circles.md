@@ -130,6 +130,8 @@ Chỗ này nhiều bạn hay quên: Desmos mặc định dùng radian. Hãy bấ
 - tâm / bán kính | center / radius
 :::
 
+Tam giác, lượng giác và đường tròn trên SAT dựa vào một số ít kiến thức cốt lõi. Bạn nhớ sin của một góc bằng côsin của góc phụ với nó, đề rất hay hỏi ý này.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Trong hình vẽ, cạnh nào đối diện góc vuông?

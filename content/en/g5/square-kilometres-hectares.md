@@ -189,6 +189,8 @@ So the first plot is larger, by $15\,000\ \text{m}^2$.
 - For each step towards a smaller unit, multiply by $100$. For each step in the other direction, divide by the same number.
 - To compare or calculate with measurements in different units, write them in the same unit.
 
+Square kilometres and hectares measure large areas of land. Remember that each unit of area is 100 times the next one down.
+
 ## Practice
 
 **A question to start with.** How many metres long is each side of a square kilometre?

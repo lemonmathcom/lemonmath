@@ -223,6 +223,8 @@ So the fence is $60$ m long and $20$ posts are needed.
 - A square is a quadrilateral with four right angles and four equal sides; it is both a rectangle and a rhombus.
 - In a square the diagonals are equal, perpendicular and bisect each other, and they make angles of $45^\circ$ with the sides.
 
+A rhombus has four equal sides and perpendicular diagonals, while a square is both a rectangle and a rhombus. Seeing how these shapes relate helps you pick the quickest test to recognise each one.
+
 ## Practice
 
 **A question to start with.** What do you divide the perimeter of a rhombus by to find one side?

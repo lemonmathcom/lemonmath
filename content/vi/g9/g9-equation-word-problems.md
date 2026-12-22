@@ -160,6 +160,8 @@ Vậy tỉ lệ tăng dân số hằng năm là $2\%$.
 - Tăng trưởng: sau hai năm đại lượng được nhân với $(1+r)^2$.
 Quay lại đội trồng cây: chỉ cần viết đúng mối ràng buộc giữa số cây, số ngày và tổng số cây, phương trình sẽ trả lời giúp ta. Điều cần nhớ là đừng bỏ bước đối chiếu điều kiện.
 
+Giải bài toán bằng cách lập phương trình luôn đi qua ba bước: lập, giải và đối chiếu. Bước đối chiếu với điều kiện của đề tuy ngắn, nhưng lại giúp bạn loại những nghiệm không phù hợp với thực tế.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai số chẵn liên tiếp hơn kém nhau bao nhiêu?

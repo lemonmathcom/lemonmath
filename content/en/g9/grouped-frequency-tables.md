@@ -158,6 +158,8 @@ So the company's claim is true ($65\%$), but the number of passengers waiting le
 - Grouping loses the information inside each class.
 Back to the opening question: a grouped table tells the teacher at once how many students are in each height range, enough to choose shirt sizes, and the price is the detail lost inside each class. One thing to remember: classes are written as half-open intervals, and the bars must touch.
 
+Grouping makes a table with many values tidy while keeping the overall picture. The representative value of each class is its midpoint, which you will use a great deal in later calculations.
+
 ## Practice
 
 **A question to start with.** Which group includes a value on a shared boundary?

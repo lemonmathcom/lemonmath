@@ -270,6 +270,8 @@ So $\angle ADC=110^\circ$.
 - An exterior angle of a triangle is adjacent supplementary to an interior angle; it equals the sum of the two interior angles not next to it.
 - Measuring has error, while the theorem is exactly $180^\circ$.
 
+The three angles of any triangle always add up to the same total, whatever its size or shape. Knowing two angles gives you the third straight away.
+
 ## Practice
 
 **A question to start with.** How many degrees do the known angles add up to?

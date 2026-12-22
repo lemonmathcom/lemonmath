@@ -193,6 +193,8 @@ Vậy âm nghe to nhỏ lặp lại $4$ lần mỗi giây, bằng hiệu hai t�
 - Tổng thành tích: $\cos u+\cos v=2\cos\dfrac{u+v}{2}\cos\dfrac{u-v}{2}$, $\sin u+\sin v=2\sin\dfrac{u+v}{2}\cos\dfrac{u-v}{2}$, và hai công thức hiệu có thêm dấu: $\cos u-\cos v=-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$, $\sin u-\sin v=2\cos\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$.
 - Chỉ cần nhớ công thức cộng; các công thức còn lại suy ra từ đó.
 
+Công thức lượng giác nhiều thật, nhưng phần lớn chúng đều sinh ra từ công thức cộng. Khi quên một công thức, bạn thử tự dựng lại từ công thức cộng, cách nhớ ấy bền hơn mọi lần học thuộc.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Góc cần tính là hiệu của hai góc quen thuộc nào?

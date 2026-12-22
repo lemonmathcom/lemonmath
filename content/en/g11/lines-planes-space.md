@@ -225,6 +225,8 @@ Explain why a three-legged stool always stands firmly on a flat floor while a fo
 - A pyramid whose base has $n$ sides has $n+1$ faces, $2n$ edges and $n+1$ vertices; a tetrahedron has $4$ faces, $6$ edges and $4$ vertices.
 - To find where a line $d$ meets a plane $(P)$: choose an auxiliary plane containing $d$, find its line of intersection with $(P)$, then find where $d$ meets that line.
 
+Solid geometry starts from a few simple facts about points, lines and planes. Once finding intersections becomes familiar, complicated solids gradually become much easier to see.
+
 ## Practice
 
 **A question to start with.** How many side faces correspond to each base edge?

@@ -177,6 +177,8 @@ Vậy xác suất bạn trúng quà là $\dfrac15$, tức $20\%$.
 - $0\leq P(E)\leq1$; biến cố chắc chắn có xác suất $1$, biến cố không thể có xác suất $0$.
 - Xác suất biến cố đối: $P(\overline E)=1-P(E)$.
 
+Khi các kết quả đồng khả năng, xác suất chỉ là tỉ số giữa số kết quả thuận lợi và số kết quả có thể. Liệt kê đủ mọi kết quả là bước quyết định độ chính xác của đáp số.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong sáu mặt, những mặt nào thỏa điều kiện của biến cố?

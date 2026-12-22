@@ -234,6 +234,8 @@ So $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
 - Changing signs: $\dfrac{A}{B}=\dfrac{-A}{-B}$; remember $3-x=-(x-3)$.
 - To simplify: factorise the numerator and denominator, then divide by the common factor; never cancel terms.
 
+An algebraic fraction is like an ordinary fraction, except that the top and bottom are polynomials. The most important habit is to state the condition that keeps the denominator away from zero before any manipulation.
+
 ## Practice
 
 **A question to start with.** Are the numerator and denominator both polynomials?

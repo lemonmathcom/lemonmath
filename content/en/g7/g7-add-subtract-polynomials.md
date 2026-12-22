@@ -184,6 +184,8 @@ So the expression equals $3x-6$, and equals $9$ when $x=5$.
 - $A(B+C)=AB+AC$; to multiply two polynomials, multiply each term by each term, then combine.
 - You can check a result by substituting a particular value of the variable, such as $x=1$ or $x=10$.
 
+Adding, subtracting and multiplying polynomials all come down to collecting like terms neatly. Arranging terms in descending powers before you start makes it much harder to lose one.
+
 ## Practice
 
 **A question to start with.** Which terms have the same variable part?

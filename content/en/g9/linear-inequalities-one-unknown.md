@@ -161,6 +161,8 @@ These are the three places where people slip most often. Once you have an answer
 - Real problems: check the conditions (whole numbers…) before choosing the answer.
 So Minh's question has its answer: the inequality tells us every number of books he can afford, and the greatest of them is the answer. If you remember one thing, remember to reverse the sign when you multiply or divide by a negative number. Do a few more exercises to make it feel natural.
 
+Solving a linear inequality is just like solving an equation, with one important difference. When you multiply or divide both sides by a negative number, remember to reverse the inequality sign.
+
 ## Practice
 
 **A question to start with.** Which two values should you compare after each substitution?

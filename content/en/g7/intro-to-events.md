@@ -192,6 +192,8 @@ So the game is not fair; changing Bình's rule to "the number of dots is greater
 - $0\le P(A)\le1$; certain means $P=1$, impossible means $P=0$.
 - An event with more favourable outcomes is more likely.
 
+An event is how we name something that might happen in an experiment. Telling certain, impossible and random events apart is the first step towards talking about probability.
+
 ## Practice
 
 **A question to start with.** Is there an outcome in which the event does not happen?

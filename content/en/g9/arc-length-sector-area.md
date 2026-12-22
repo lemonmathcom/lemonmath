@@ -145,6 +145,8 @@ So one sweep cleans about $2513$ cm² of glass.
 - An annulus has area $S=\pi\left(R^2-r^2\right)$.
 The wiper question has its answer: the cleaned glass is the difference of two sectors, and we can find its area. The thing to remember is to decide whether you are finding a length or an area before you choose a formula.
 
+Arc length and sector area both scale with the angle, so one shared idea covers them both. When calculating, watch the units of the angle and the radius so your answer stays consistent.
+
 ## Practice
 
 **A question to start with.** What fraction of a full turn is the given central angle?

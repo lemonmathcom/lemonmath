@@ -189,6 +189,8 @@ $$30+31+31=92\ \text{(days)}.$$
 - To find how much time has passed, break it into shorter stretches that are easy to count. Then add them up.
 - A year has $12$ months. Some have $31$ days and some have $30$. February, month $2$, has $28$ or $29$ days. An ordinary year has $365$ days and a leap year has $366$.
 
+Reading clocks and knowing the days in each month are skills you use every day. Try reading the time when you leave for school and when you go to bed.
+
 ## Practice
 
 **A question to start with.** Look at the short hand. Which number has it just passed?

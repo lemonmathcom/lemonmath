@@ -164,6 +164,8 @@ Write the set $X$ of natural numbers $x$ satisfying $17<x\le22$. How many elemen
 - The natural number with more digits is larger. If both have the same number of digits, compare them one place at a time from left to right.
 - The number after $a$ is $a+1$; the number before $a\ne0$ is $a-1$.
 
+The value of a digit depends on where it sits in a number, which is the heart of the decimal system. Once that is clear, reading, writing and comparing large numbers becomes natural.
+
 ## Practice
 
 **A question to start with.** Look at each place in turn. Where do you see a zero?

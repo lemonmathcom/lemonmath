@@ -12,7 +12,7 @@ type: test
 1. Bấm giờ **60 phút**. Chỉ dùng bút và giấy nháp: không máy tính, không dùng thước để đo.
 2. Làm đều tay mười lăm câu đầu. Phần lớn chỉ cần một ý và một chút cẩn thận.
 3. Dành thời gian còn lại cho các câu 16 đến 25. Hãy thử trường hợp nhỏ, vẽ hình hoặc thử các phương án.
-4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu em đã đoán.
+4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu bạn đã đoán.
 
 ## Đề thi
 
@@ -245,7 +245,7 @@ Mỗi lần, tổng các số trên bảng giảm đúng $1$, dù chọn hai s�
 
 ## Sau khi làm đề
 
-Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
+Dùng bảng sau để biết nên ôn bài nào cho mỗi câu bạn làm sai.
 
 | Câu | Nên ôn |
 |---|---|
@@ -275,4 +275,4 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 | 24 | [Đếm và xác suất](lesson:oly-counting) |
 | 25 | [Logic và lập luận](lesson:oly-logic) |
 
-Hãy so điểm của đề này với hai đề trước. Nếu một mảng cứ làm em mất điểm, hãy dành một tuần cho bài học của mảng đó trước khi làm đề tiếp theo. Và tiếp tục ghi mọi mẹo mới vào cuốn sổ của em.
+Hãy so điểm của đề này với hai đề trước. Nếu một mảng cứ làm bạn mất điểm, hãy dành một tuần cho bài học của mảng đó trước khi làm đề tiếp theo. Và tiếp tục ghi mọi mẹo mới vào cuốn sổ của bạn.

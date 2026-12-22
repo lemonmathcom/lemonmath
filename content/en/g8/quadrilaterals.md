@@ -207,6 +207,8 @@ So $\angle D=75^\circ$.
 - The angles of a quadrilateral add up to $360^\circ$ (it splits into two triangles along a diagonal).
 - When the angles are in the ratio $a:b:c:d$, divide $360^\circ$ by the sum $a+b+c+d$.
 
+A quadrilateral has four vertices, sides and angles and two diagonals, and its angles always have the same total. Naming adjacent sides, opposite sides and diagonals correctly is the foundation for the special quadrilaterals ahead.
+
 ## Practice
 
 **A question to start with.** Which vertices can you reach from one vertex along a single side?

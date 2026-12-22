@@ -1280,6 +1280,16 @@
    "grade": 0,
    "href": "",
    "title": "KỲ KIỂM TRA GIỮA HỌC KỲ I LỚP 10 - GDTHPT NĂM HỌC: 2025-2026"
+  },
+  "joedh4": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra giữa học kì II năm học 2025-2026 môn Toán 6 – Trường TH&THCS Quang Hanh"
+  },
+  "rcg3tu": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA HỌC KÌ II MÔN TOÁN LỚP 8"
   }
  },
  "questions": [
@@ -85987,6 +85997,75 @@
    ],
    "answer": "A",
    "solution": "Các cạnh tương ứng thỏa mãn $PR=DF$, $PQ=DE$ và $QR=EF$. Không có giả thiết nào buộc $PR=EF$.",
+   "variant": false
+  },
+  {
+   "code": "joedh4",
+   "anchor": "joedh4-001-08",
+   "type": "tl",
+   "title": "Bài 2",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x:\na) $\\dfrac{7}{6} + x = \\dfrac{1}{3}$\nb) $4{,}3 - x = 2{,}3$",
+   "options": [],
+   "answer": "a) $x = -5/6$; b) $x = 2$",
+   "solution": "a) $\\dfrac{7}{6} + x = \\dfrac{1}{3} \\Rightarrow x = \\dfrac{1}{3} - \\dfrac{7}{6} = \\dfrac{2}{6} - \\dfrac{7}{6} = -\\dfrac{5}{6}$.\nb) $4{,}3 - x = 2{,}3 \\Rightarrow x = 4{,}3 - 2{,}3 = 2$.",
+   "variant": false
+  },
+  {
+   "code": "joedh4",
+   "anchor": "joedh4-001-09",
+   "type": "tl",
+   "title": "Bài 3",
+   "lesson": "g6/two-fraction-problems",
+   "skill": "Bài toán về phân số",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Bạn Nam đọc một cuốn truyện dày 180 trang trong 3 ngày. Ngày thứ nhất, Nam đọc được $\\dfrac{1}{2}$ tổng số trang. Tính số trang Nam đọc trong ngày thứ nhất.",
+   "options": [],
+   "answer": "90",
+   "solution": "Số trang Nam đọc trong ngày thứ nhất là: $180 \\cdot \\dfrac{1}{2} = 90$ (trang). Vậy ngày thứ nhất Nam đọc được 90 trang.",
+   "variant": false
+  },
+  {
+   "code": "rcg3tu",
+   "anchor": "rcg3tu-013-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/linear-functions-graphs",
+   "skill": "Nhận biết hàm số bậc nhất",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các hàm số sau đây hàm số nào là hàm số bậc nhất?",
+   "options": [
+    "$y = \\dfrac{2}{x} + 3$",
+    "$y = 2x^2$",
+    "$y = 0x + 2$",
+    "$y = (m - 1)x + 2$ ($m \\neq 1$)"
+   ],
+   "answer": "D",
+   "solution": "Hàm số bậc nhất là hàm số được cho bởi công thức $y = ax + b$, trong đó $a$ và $b$ là các số cho trước và $a \\neq 0$. Xét các đáp án, ta thấy hàm số $y = (m - 1)x + 2$ với điều kiện $m \\neq 1$ là hàm số bậc nhất.",
+   "variant": false
+  },
+  {
+   "code": "joedh4",
+   "anchor": "joedh4-001-07",
+   "type": "tl",
+   "title": "Bài 1",
+   "lesson": "g6/g6-multiply-divide-fractions",
+   "skill": "Thực hiện phép tính",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Thực hiện phép tính (Tính hợp lí nếu có thể):\na) $\\dfrac{6}{14} : \\left( \\dfrac{-11}{7} \\right)$\nb) $4{,}3 - 3{,}1 + 8{,}8$",
+   "options": [],
+   "answer": "a) -3/11; b) 10",
+   "solution": "a) Ta có $\\dfrac{6}{14} : \\left( \\dfrac{-11}{7} \\right) = \\dfrac{3}{7} \\cdot \\left( \\dfrac{-7}{11} \\right) = \\dfrac{3 \\cdot (-7)}{7 \\cdot 11} = \\dfrac{-3}{11}$. b) $4{,}3 - 3{,}1 + 8{,}8 = 1{,}2 + 8{,}8 = 10$.",
    "variant": false
   }
  ]

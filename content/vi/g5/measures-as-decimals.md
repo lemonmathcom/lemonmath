@@ -194,6 +194,8 @@ Cân điện tử hiển thị $2{,}347$ kg. Bác Tư ghi khối lượng làm t
 - Làm tròn đến hàng nào thì chỉ giữ lại các chữ số đến hàng đó.
 - Khi hai số đo khác đơn vị, em hãy viết cả hai dưới dạng số thập phân cùng đơn vị rồi so sánh.
 
+Viết số đo dưới dạng số thập phân giúp em làm việc với một đơn vị thay vì hai. Em nhớ đơn vị nào gấp đơn vị nào bao nhiêu lần nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em cần đổi phần nào của số đo sang đơn vị đề yêu cầu?

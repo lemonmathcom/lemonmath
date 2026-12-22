@@ -207,6 +207,8 @@ Vậy $\widehat{D}=75^\circ$.
 - Tổng các góc của tứ giác bằng $360^\circ$ (chia thành hai tam giác bằng một đường chéo).
 - Khi các góc tỉ lệ với $a:b:c:d$, chia $360^\circ$ cho tổng $a+b+c+d$.
 
+Tứ giác có bốn đỉnh, bốn cạnh, bốn góc và hai đường chéo, cùng tổng bốn góc luôn không đổi. Gọi đúng tên cạnh kề, cạnh đối và đường chéo là bước nền cho các bài về tứ giác đặc biệt phía sau.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Từ một đỉnh, bạn đi theo cạnh đến được hai đỉnh nào?

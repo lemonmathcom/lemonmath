@@ -137,6 +137,8 @@ Vậy giá niêm yết là $200$ nghìn đồng và $700$ nghìn đồng. Kiểm
 - Phần trăm: tăng $p\%$ nhân $\left(1+\dfrac p{100}\right)$; giảm $p\%$ nhân $\left(1-\dfrac p{100}\right)$.
 - Luôn đổi đơn vị cho thống nhất, kiểm tra nghiệm và kết luận có đơn vị.
 
+Mọi bài toán lập phương trình hay hệ phương trình đều xoay quanh việc chọn ẩn cho khéo và đặt điều kiện đúng. Giải xong, bạn đối chiếu nghiệm với thực tế, vì một chiếc xe không thể chạy với vận tốc âm.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nửa chu vi cho biết tổng của hai kích thước nào?

@@ -118,6 +118,8 @@ Vậy ngày dài nhất có $15{,}0$ giờ ánh sáng, $6$ tháng sau đầu nă
 - domain | tập xác định
 :::
 
+Chọn đúng mô hình là kĩ năng quan trọng nhất của IB AI. Bạn nhìn dáng dữ liệu và bối cảnh trước, rồi mới quyết định mô hình tuyến tính, bậc hai hay hàm mũ.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hai gói chênh nhau bao nhiêu tiền và bao nhiêu dữ liệu?

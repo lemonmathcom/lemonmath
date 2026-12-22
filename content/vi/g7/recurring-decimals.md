@@ -11,17 +11,17 @@ minutes: 45
 - Hiểu và tính căn bậc hai số học, ước lượng và làm tròn căn bậc hai bằng máy tính.
 :::
 
-Bạn chia $1$ m dây thành $3$ đoạn bằng nhau, mỗi đoạn dài $\dfrac13$ m. Bấm máy tính, màn hình hiện $0{,}3333333\ldots$ và dừng ở đó chỉ vì hết chỗ. Những chữ số $3$ ấy có kết thúc không? Số $\dfrac14$ thì lại dừng ngay ở $0{,}25$. Vì sao hai phân số lại cư xử khác nhau đến vậy?
+Bạn cắt một sợi dây dài $1$ m thành $3$ đoạn bằng nhau. Mỗi đoạn dài $\dfrac13$ m. Khi bạn dùng máy tính để tìm độ dài ấy dưới dạng số thập phân, màn hình hiện $0{,}3333333\ldots$. Nếu màn hình dài hơn, liệu có lúc nào dãy chữ số $3$ dừng lại không? Còn khi bạn tính $\dfrac14$, kết quả lại dừng ngay ở $0{,}25$. Vì sao có sự khác biệt ấy?
 
-Còn một câu hỏi nữa. Một tấm gỗ hình vuông có diện tích $2$ m². Cạnh của nó dài bao nhiêu? Bạn sẽ thấy không có phân số nào cho đáp án chính xác, và đó là lúc ta cần đến một loại số mới.
+Bây giờ, bạn thử tìm độ dài cạnh của một tấm gỗ hình vuông có diện tích $2$ m². Liệu có thể viết chính xác độ dài ấy bằng một phân số không? Câu hỏi này sẽ dẫn bạn đến một loại số mới.
 
 ## Số thập phân hữu hạn và vô hạn tuần hoàn
 
-Ta thực hiện phép chia để đổi vài phân số thành số thập phân:
+Bạn hãy chia tử cho mẫu ở từng phân số dưới đây. Khi đọc kết quả, hãy để ý xem các chữ số sau dấu phẩy có gì đặc biệt.
 
 $$\dfrac34=0{,}75,\qquad \dfrac7{25}=0{,}28,\qquad \dfrac13=0{,}333\ldots,\qquad \dfrac56=0{,}8333\ldots,\qquad \dfrac17=0{,}142857142857\ldots$$
 
-Hai phân số đầu cho số thập phân dừng lại. Ba phân số sau cho số thập phân kéo dài mãi, nhưng có một nhóm chữ số lặp đi lặp lại.
+Bạn thấy hai kết quả đầu dừng lại sau một số chữ số thập phân. Ba kết quả sau thì cứ kéo dài mãi. Ở mỗi kết quả ấy, bạn có nhận ra nhóm chữ số nào cứ lặp đi lặp lại không?
 
 :::definition Số thập phân hữu hạn, vô hạn tuần hoàn
 - Số thập phân có hữu hạn chữ số sau dấu phẩy gọi là **số thập phân hữu hạn**, như $0{,}75$.
@@ -30,7 +30,7 @@ Hai phân số đầu cho số thập phân dừng lại. Ba phân số sau cho 
 Ta viết chu kì trong dấu ngoặc: $\dfrac13=0{,}(3)$, $\dfrac56=0{,}8(3)$, $\dfrac17=0{,}(142857)$.
 :::
 
-Làm sao biết trước một phân số cho số thập phân loại nào mà không cần chia? Câu trả lời nằm ở mẫu số.
+Nếu chưa thực hiện phép chia, bạn có đoán được kết quả sẽ dừng hay lặp lại mãi không? Hãy thử rút gọn phân số rồi nhìn vào mẫu số.
 
 :::theorem Dấu hiệu nhận biết
 Cho phân số tối giản $\dfrac ab$ với $b>0$.
@@ -112,7 +112,7 @@ Vậy mỗi hộ nhận $\dfrac{25}6=4{,}1(6)\approx4{,}17$ kg.
 
 ## Số vô tỉ
 
-Nếu một số thập phân kéo dài vô hạn mà không có nhóm chữ số nào lặp lại mãi thì sao? Chẳng hạn số $0{,}1010010001\ldots$, trong đó sau mỗi chữ số $1$ ta viết thêm một chữ số $0$ so với lần trước. Số này không dừng lại và cũng không tuần hoàn.
+Liệu có số thập phân nào kéo dài mãi mà không lặp lại theo chu kì không? Bạn thử nhìn số $0{,}1010010001\ldots$. Sau mỗi chữ số $1$, ta viết thêm một chữ số $0$ so với lần trước. Khoảng cách giữa các chữ số một cứ tăng dần, nên không có nhóm chữ số cố định nào lặp lại mãi.
 
 :::definition Số vô tỉ
 **Số vô tỉ** là số viết được dưới dạng số thập phân vô hạn không tuần hoàn. Tập hợp các số vô tỉ được kí hiệu là $\mathbb{I}$.
@@ -209,7 +209,7 @@ point: (1.7321, 0) "√3" above
 point: (2.2361, 0) "√5" above
 :::
 
-Bây giờ ta trở lại tấm gỗ ở đầu bài, và đi đủ bốn bước.
+Trở lại tấm gỗ hình vuông, bạn hãy theo dõi bốn bước dưới đây để tìm độ dài cạnh từ diện tích đã biết.
 
 :::example Cạnh của tấm gỗ hình vuông
 Giả sử một tấm gỗ hình vuông có diện tích $2$ m². Tính độ dài cạnh, làm tròn đến cm.
@@ -257,11 +257,11 @@ Vậy cạnh tấm gỗ dài khoảng $1{,}41$ m.
 - Số vô tỉ là số thập phân vô hạn không tuần hoàn, như $\sqrt2$ và $\pi$.
 - $\sqrt a$ ($a\geq0$) là số không âm có bình phương bằng $a$; nếu $0\leq a<b$ thì $\sqrt a<\sqrt b$.
 
-Ta đã trả lời hai câu hỏi ở đầu bài: $\dfrac13=0{,}(3)$ kéo dài mãi vì mẫu $3$ có ước nguyên tố khác $2$ và $5$, còn cạnh tấm gỗ là $\sqrt2\approx1{,}41$ m.
+Với sợi dây, bạn đã thấy $\dfrac13=0{,}(3)$ kéo dài mãi vì mẫu $3$ có ước nguyên tố khác $2$ và $5$. Còn với tấm gỗ hình vuông, độ dài cạnh là $\sqrt2\approx1{,}41$ m.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Sau khi rút gọn, mẫu số còn những thừa số nguyên tố nào?
+**Gợi ý cho bài đầu.** Bạn hãy rút gọn từng phân số rồi phân tích mẫu số ra thừa số nguyên tố. Những thừa số nào xuất hiện?
 
 :::exercise
 Không thực hiện phép chia, hãy cho biết phân số nào viết được thành số thập phân hữu hạn: $\dfrac38$; $\dfrac7{15}$; $\dfrac9{12}$; $\dfrac{13}{40}$; $\dfrac5{18}$.

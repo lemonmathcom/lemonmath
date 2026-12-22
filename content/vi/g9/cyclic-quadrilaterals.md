@@ -152,6 +152,8 @@ Vậy bán kính khung vòm là $50$ cm.
 - Hình chữ nhật, hình vuông (tâm là giao hai đường chéo) và hình thang cân luôn nội tiếp được.
 Quay lại câu hỏi đầu bài. Ô cửa hình thang cân làm được khung vòm tròn vì hình thang cân luôn nội tiếp, còn ô cửa hình bình hành chỉ làm được khi nó là hình chữ nhật. Bạn hãy làm vài bài luyện tập để quen với hai dấu hiệu nhận biết này.
 
+Tứ giác nội tiếp có tổng hai góc đối bằng một góc bẹt, một dấu hiệu rất hay dùng khi chứng minh. Gặp bốn điểm cần chứng minh cùng nằm trên một đường tròn, bạn thử tìm cặp góc đối ấy trước.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong tứ giác nội tiếp, góc nào đối diện góc đã biết?

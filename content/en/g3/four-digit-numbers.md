@@ -174,6 +174,8 @@ So $3482>3428$.
 - The number with fewer digits is smaller. If both have the same number of digits, compare them from left to right.
 - Write $0$ in an empty place to keep the other digits in their correct positions.
 
+Each digit sits in a place and has its own value. Once you understand this, you can read, write and compare numbers with confidence.
+
 ## Practice
 
 **A question to start with.** Say the first number slowly. Which digit belongs in the thousands place?

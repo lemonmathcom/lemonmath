@@ -204,6 +204,8 @@ Vậy diện tích sân giảm đi $25$ m², với mọi giá trị $x>5$. Khi $
 - Các hằng đẳng thức đúng cho cả số, đơn thức và đa thức; chú ý $(2x)^2=4x^2$.
 - Có thể dùng chúng để tính nhẩm, rút gọn biểu thức, và đọc theo chiều ngược lại để viết thành bình phương hoặc thành tích.
 
+Ba hằng đẳng thức về bình phương giúp bạn khai triển nhanh và cả tính nhẩm những phép tính tưởng như khó. Đừng quên hạng tử ở giữa khi bình phương một tổng hay một hiệu, đó là lỗi rất hay gặp.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong bình phương của một tổng, số hạng giữa là tích của những thừa số nào?

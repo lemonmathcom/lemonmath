@@ -239,6 +239,8 @@ Vậy chọn đáp án **B**. Phương án A cũng đi qua $(\pm2; 0)$, nhưng �
 - đồ thị hàm bậc ba / hàm nghịch đảo / hàm mũ | cubic / reciprocal / exponential graph
 :::
 
+Ở mức Higher, đại số chiếm khoảng ba phần mười số điểm, nên mỗi giờ luyện ở đây đều rất đáng. Bạn viết đủ từng bước, vì giám khảo cho điểm phương pháp ngay cả khi đáp số sai.
+
 ## Bài tập tương tự
 
 :::exercise

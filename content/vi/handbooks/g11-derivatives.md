@@ -10,6 +10,8 @@ description: "Toán lớp 11 • Đạo hàm. Học qua 4 ví dụ và tự th�
 
 Nhiệt độ của cốc nước sau $t$ phút được mô tả bởi $T(t)=20+60e^{-0{,}1t}$. Đúng vào phút thứ mười, nước đang nguội nhanh đến mức nào?
 
+Câu hỏi về tốc độ nguội ngay tại một thời điểm chính là câu hỏi về đạo hàm. Cẩm nang này đi từ ý nghĩa của đạo hàm đến các quy tắc tính và đạo hàm cấp hai, để bạn đọc được sự thay đổi ẩn sau mỗi công thức.
+
 ## Kiến thức cần nhớ
 
 :::definition Đạo hàm tại một điểm
@@ -64,6 +66,8 @@ $$a(t)=v'(t)=s''(t).$$
 
 ### Dạng 1. Đạo hàm
 
+Bạn dùng dạng này khi cần hiểu đạo hàm như tốc độ thay đổi tức thời của một đại lượng.
+
 :::example
 Xét tính đúng sai của các mệnh đề sau:
 
@@ -100,6 +104,8 @@ Vậy các mệnh đề b), c) đúng; các mệnh đề a), d) sai.
 
 ### Dạng 2. Các quy tắc tính đạo hàm
 
+Các quy tắc tính đạo hàm giúp bạn đi nhanh, miễn là nhận ra đúng hàm hợp và tích, thương.
+
 :::example
 Xét tính đúng sai của các mệnh đề sau:
 
@@ -134,6 +140,8 @@ Vậy các mệnh đề b), c) đúng; các mệnh đề a), d) sai.
 
 ### Dạng 3. Đạo hàm cấp hai
 
+Đạo hàm cấp hai cho biết tốc độ thay đổi của chính tốc độ, như gia tốc trong chuyển động.
+
 :::example
 Giả sử một quả bóng được ném thẳng đứng, sau $t$ giây ở độ cao $s(t)=20t-5t^2$ mét (số liệu giả định).
 
@@ -163,6 +171,8 @@ Vậy a) $v(1)=10$ m/s và gia tốc là $-10$ m/s$^2$; b) sau $2$ giây bóng l
 :::
 
 ### Dạng 4. Tính đạo hàm bằng định nghĩa
+
+Tính đạo hàm bằng định nghĩa chậm hơn, nhưng giúp bạn thấy rõ vì sao các quy tắc lại đúng.
 
 :::example
 Tính đạo hàm bằng định nghĩa:

@@ -130,6 +130,8 @@ Many students forget this: Desmos works in radians by default. Switch to degrees
 - center / radius | tâm / bán kính
 :::
 
+SAT triangles, trigonometry and circles rely on a small set of key facts. Remember that the sine of an angle equals the cosine of its complement, which comes up often.
+
 ## Similar exercises
 
 **A question to start with.** Which side in your sketch lies opposite the right angle?

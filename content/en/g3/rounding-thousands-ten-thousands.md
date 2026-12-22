@@ -126,6 +126,8 @@ Do not worry if you have made one of these slips. Meeting it once is how you lea
 - Mark the original number on a number line. Is the rounded number you chose as close as possible?
 Back to the reporter's question: the first example already answers it, since $4\,732\approx5\,000$ gives her a whole thousand to write. The one thing to remember is to look at the digit just to the right. The practice below will make it feel natural.
 
+Rounding helps you talk about big numbers simply. Look at the digit just to the right of the place you are rounding to decide.
+
 ## Practice
 
 **A question to start with.** Which place is just to the right of the thousands? Check the digit in that place.

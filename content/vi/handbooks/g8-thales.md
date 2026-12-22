@@ -10,6 +10,8 @@ description: "Toán lớp 8 • Định lí Thalès, đường trung bình và �
 
 Hai điểm ở hai bờ đầm lầy cách nhau bao xa? Bạn chỉ có thước dây và phải đứng trên phần đất khô.
 
+Bài toán đầm lầy được giải nhờ định lí Thalès, một công cụ đo gián tiếp rất đẹp. Cẩm nang này đi qua định lí Thalès, đường trung bình và tính chất đường phân giác của tam giác.
+
 ## Kiến thức cần nhớ
 
 :::definition Tỉ số của hai đoạn thẳng
@@ -53,6 +55,8 @@ $$\frac{DB}{DC}=\frac{AB}{AC}.$$
 
 ### Dạng 1. Định lí Thalès trong tam giác
 
+Bạn dùng dạng này khi một đường thẳng song song với một cạnh cắt hai cạnh còn lại của tam giác.
+
 :::example
 Cho tam giác $ABC$ có $AB=15$ cm, $AC=20$ cm. Trên $AB$ lấy $D$ với $AD=6$ cm, trên $AC$ lấy $E$ với $AE=8$ cm. Chứng minh rằng $DE\parallel BC$.
 
@@ -80,6 +84,8 @@ Vậy $DE\parallel BC$.
 
 ### Dạng 2. Đường trung bình của tam giác
 
+Đường trung bình song song với cạnh thứ ba và bằng nửa cạnh ấy, hai tính chất bạn sẽ dùng rất nhiều.
+
 :::example
 Cho tam giác $ABC$ và $D$ là trung điểm của $AB$. Đường thẳng qua $D$ song song với $BC$ cắt $AC$ tại $E$. Chứng minh rằng $E$ là trung điểm của $AC$.
 
@@ -100,6 +106,8 @@ Vậy $E$ là trung điểm của $AC$.
 
 ### Dạng 3. Tính chất đường phân giác của tam giác
 
+Đường phân giác chia cạnh đối diện thành hai đoạn tỉ lệ với hai cạnh kề, một tính chất rất hay dùng trong đo đạc.
+
 :::example
 Một tấm vải hình tam giác $ABC$ có $AB=90$ cm, $AC=120$ cm, $BC=105$ cm. Người thợ gấp tấm vải sao cho cạnh $AB$ chồng lên cạnh $AC$; nếp gấp $AD$ cắt $BC$ tại $D$. Tính $DB$ và $DC$.
 
@@ -118,6 +126,8 @@ Vậy $DB=45$ cm và $DC=60$ cm.
 :::
 
 ### Dạng 4. Tính tỉ số hai đoạn thẳng
+
+Khi tính tỉ số hai đoạn thẳng, bạn nhớ đưa về cùng một đơn vị trước.
 
 :::example
 Cho $AB=6$ cm và $CD=45$ mm. Tính tỉ số $\dfrac{AB}{CD}$.

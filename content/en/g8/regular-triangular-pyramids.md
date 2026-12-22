@@ -194,6 +194,8 @@ So $S_{\text{lat}}=240$ cm² and $S_{\text{total}}=340$ cm².
 - $d^2=h^2+OM^2$ and $SA^2=h^2+OA^2$. Equilateral triangle of side $a$: $OM=\dfrac{a\sqrt3}6$, $OA=\dfrac{a\sqrt3}3$. Square of side $a$: $OM=\dfrac a2$, $OB=\dfrac{a\sqrt2}2$.
 - The slant height is not the height: the slant height lies in a lateral face, the height is perpendicular to the base.
 
+A regular pyramid has a regular polygon as its base and identical isosceles triangles as its sides. When finding the lateral area, use the slant height rather than the height of the pyramid.
+
 ## Practice
 
 **A question to start with.** How many sides does the pyramid’s base have in the first statement?

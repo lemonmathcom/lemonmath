@@ -114,6 +114,8 @@ Vậy mảnh vải còn lại dài $8{,}45$ m.
 - Bài toán hỏi "còn lại", "bớt đi" thường là phép trừ; nhớ ghi đơn vị trong đáp số.
 Câu hỏi đầu bài là sợi dây còn lại dài bao nhiêu mét: đó là một phép trừ, và chỉ cần đặt tính thẳng dấu phẩy là làm được. Em nhớ giữ dấu phẩy thẳng cột, rồi làm thêm vài bài cho quen tay.
 
+Trừ số thập phân, em đặt các dấu phẩy thẳng cột với nhau. Thiếu chữ số thì em có thể thêm chữ số 0 vào cuối cho dễ trừ.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai chữ số hàng phần trăm đã thẳng cột chưa?

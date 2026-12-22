@@ -247,6 +247,8 @@ An estimate of the mean must lie between the smallest and largest possible value
 - biased / random sample | mẫu bị lệch / mẫu ngẫu nhiên
 :::
 
+Histograms use frequency density, not frequency, which catches many students out. Read the axis labels carefully before calculating so you are sure what you are reading.
+
 ## Similar exercises
 
 :::exercise

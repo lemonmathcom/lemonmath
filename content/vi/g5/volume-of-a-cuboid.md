@@ -136,6 +136,8 @@ Vậy chiều cao hình hộp là $3$ cm.
 - Thể tích bằng diện tích đáy nhân chiều cao, nên chiều cao bằng thể tích chia cho diện tích đáy.
 Quay lại câu hỏi của Mai: chỉ cần nhân ba kích thước của hộp là biết ngay số khối, không phải xếp từng khối nữa. Em nhớ một điều thôi: ba kích thước phải cùng đơn vị rồi mới nhân. Em làm vài bài luyện tập để quen tay nhé.
 
+Thể tích hình hộp chữ nhật bằng chiều dài nhân chiều rộng nhân chiều cao. Em nhớ đổi ba kích thước về cùng một đơn vị trước khi nhân nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Biết diện tích đáy rồi, em cần nhân với kích thước nào nữa?

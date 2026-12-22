@@ -165,6 +165,8 @@ $$7\text{ giờ }40\text{ phút}+4\text{ giờ }45\text{ phút}=11\text{ giờ }
 - Khi cộng, cộng các số cùng đơn vị; đủ $60$ phút thì đổi thành $1$ giờ.
 - Khi trừ, nếu thiếu phút thì đổi $1$ giờ thành $60$ phút.
 
+Đơn vị thời gian không đổi theo 10 như các đơn vị khác. Em nhớ 60 phút là một giờ và 24 giờ là một ngày nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mỗi giờ có bao nhiêu phút?

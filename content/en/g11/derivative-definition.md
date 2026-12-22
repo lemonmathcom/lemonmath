@@ -163,6 +163,8 @@ As $t\to2$ this tends to $20$. So the instantaneous velocity at $t=2$ is $20$ m/
 - Differentiable at $x_0$ implies continuous at $x_0$; the converse is false.
 - A function is differentiable at $x_0$ when the two one-sided limits of the difference quotient exist and are equal.
 
+A derivative measures the rate of change at a single instant, which is also the slope of the tangent. That picture stays with you through the rest of calculus, so it is worth thinking about slowly.
+
 ## Practice
 
 **A question to start with.** Which two function values form the numerator of the difference quotient?

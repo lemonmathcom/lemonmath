@@ -177,6 +177,8 @@ So $R=2\sqrt3$ cm and $r=\sqrt3$ cm.
 - Equilateral triangle with side $a$: $R=\dfrac{a\sqrt3}{3}$, $r=\dfrac{a\sqrt3}{6}$, and the two centres coincide.
 Back to our two problems: the mast goes at the circumcentre, and the largest round tabletop is the disc inside the incircle. Remember: perpendicular bisectors give the circumcircle, angle bisectors give the incircle.
 
+The circumcentre is where the perpendicular bisectors meet, and the incentre is where the angle bisectors meet. Keep that pairing straight and you will never mix up the two circles again.
+
 ## Practice
 
 **A question to start with.** How do the distances from the midpoint of the hypotenuse to the three vertices compare?

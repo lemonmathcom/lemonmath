@@ -179,6 +179,8 @@ Vậy số lớn nhất là $97\,530$ và số bé nhất là $30\,579$.
 - Số $100\,000=99\,999+1$, đọc là một trăm nghìn, có sáu chữ số.
 - Số có nhiều chữ số hơn thì lớn hơn. Nếu số chữ số bằng nhau, em nhìn từ trái sang phải. Ở hàng đầu tiên có hai chữ số khác nhau, số nào có chữ số lớn hơn thì lớn hơn.
 
+Đọc và viết số có năm chữ số trở nên dễ khi em tách theo hàng. So sánh hai số, em nhìn số chữ số trước rồi mới xét từng hàng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đọc chậm phần trước tiếng “nghìn”. Phần đó có mấy chục nghìn và mấy nghìn lẻ?

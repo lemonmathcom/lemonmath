@@ -200,6 +200,8 @@ After each division, multiply the quotient by the divisor and add the remainder.
 - $A=B\cdot Q+R$ with $R=0$ or degree of $R<$ degree of $B$; $R=0$ is an exact division.
 - Always check by multiplication: $B\cdot Q+R=A$.
 
+Polynomial division looks a lot like the long division you already know, as long as you set it out neatly in columns. Multiplying back afterwards is the surest way to know you got it right.
+
 ## Practice
 
 **A question to start with.** How do you combine the exponents when dividing powers with the same base?

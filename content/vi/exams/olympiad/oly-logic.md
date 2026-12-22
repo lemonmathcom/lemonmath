@@ -11,7 +11,7 @@ minutes: 45
 - Dùng nguyên lí Dirichlet để tìm số lượng nhỏ nhất "chắc chắn" đạt được một điều gì đó.
 :::
 
-Trong mỗi đề UKMT hay AMC luôn có vài câu không cần công thức nào cả: một câu đố về người nói thật và người nói dối, một trò chơi xóa số trên bảng, hay câu hỏi "cần lấy ít nhất bao nhiêu chiếc tất". Những câu này thường làm học sinh lúng túng vì không biết bắt đầu từ đâu. Tin vui là chúng chỉ dùng một vài cách nghĩ lặp đi lặp lại. Khi đã quen, em sẽ thấy đây là những câu vui nhất trong đề.
+Trong mỗi đề UKMT hay AMC luôn có vài câu không cần công thức nào cả: một câu đố về người nói thật và người nói dối, một trò chơi xóa số trên bảng, hay câu hỏi "cần lấy ít nhất bao nhiêu chiếc tất". Những câu này thường làm học sinh lúng túng vì không biết bắt đầu từ đâu. Tin vui là chúng chỉ dùng một vài cách nghĩ lặp đi lặp lại. Khi đã quen, bạn sẽ thấy đây là những câu vui nhất trong đề.
 
 ## Ai nói thật, ai nói dối
 
@@ -75,14 +75,14 @@ Tô màu cũng là một cách tạo bất biến: trên bàn cờ, mỗi quân 
 Nếu xếp $n+1$ đồ vật vào $n$ ngăn kéo, thì có ít nhất một ngăn chứa từ $2$ đồ vật trở lên. Tổng quát hơn, nếu xếp $kn+1$ đồ vật vào $n$ ngăn, thì có một ngăn chứa ít nhất $k+1$ đồ vật.
 :::
 
-Câu hỏi kiểu "cần lấy **ít nhất** bao nhiêu để **chắc chắn** có ..." luôn giải bằng cách nghĩ đến **trường hợp xấu nhất**: em lấy càng lâu càng tốt mà vẫn chưa đạt, rồi cộng thêm một.
+Câu hỏi kiểu "cần lấy **ít nhất** bao nhiêu để **chắc chắn** có ..." luôn giải bằng cách nghĩ đến **trường hợp xấu nhất**: bạn lấy càng lâu càng tốt mà vẫn chưa đạt, rồi cộng thêm một.
 
 :::example Lấy tất trong bóng tối
-Trong ngăn kéo có $10$ chiếc tất đỏ và $10$ chiếc tất xanh. Trời tối, em không nhìn thấy màu. Cần lấy ít nhất bao nhiêu chiếc để chắc chắn có $2$ chiếc cùng màu? Và bao nhiêu chiếc để chắc chắn có $2$ chiếc màu đỏ?
+Trong ngăn kéo có $10$ chiếc tất đỏ và $10$ chiếc tất xanh. Trời tối, bạn không nhìn thấy màu. Cần lấy ít nhất bao nhiêu chiếc để chắc chắn có $2$ chiếc cùng màu? Và bao nhiêu chiếc để chắc chắn có $2$ chiếc màu đỏ?
 
 **Lời giải.** Có $2$ màu, giống như $2$ ngăn kéo. Lấy $2$ chiếc thì có thể một đỏ một xanh, nhưng lấy $3$ chiếc thì chắc chắn có hai chiếc cùng màu.
 
-Với câu thứ hai, trường hợp xấu nhất là em lấy hết $10$ chiếc xanh trước. Sau đó cần thêm $2$ chiếc nữa, đều là màu đỏ.
+Với câu thứ hai, trường hợp xấu nhất là bạn lấy hết $10$ chiếc xanh trước. Sau đó cần thêm $2$ chiếc nữa, đều là màu đỏ.
 
 Vậy cần $3$ chiếc cho câu thứ nhất và $10+2=12$ chiếc cho câu thứ hai.
 :::
@@ -91,7 +91,7 @@ Vậy cần $3$ chiếc cho câu thứ nhất và $10+2=12$ chiếc cho câu th�
 - **Chỉ thử một trường hợp.** Trong câu đố nói thật, tìm được một trường hợp hợp lí chưa đủ: hãy kiểm tra rằng các trường hợp kia đều mâu thuẫn.
 - **Quên rằng "nói sai" là phủ định.** Phủ định của "cả hai đều nói dối" là "ít nhất một người nói thật", không phải "cả hai đều nói thật".
 - **Suy ngược nhưng giữ nguyên thứ tự phép tính.** Khi đi ngược, phải đảo cả phép tính lẫn thứ tự các bước.
-- **Dùng trường hợp may mắn thay vì xấu nhất.** "Chắc chắn" nghĩa là đúng cả khi em gặp xui nhất.
+- **Dùng trường hợp may mắn thay vì xấu nhất.** "Chắc chắn" nghĩa là đúng cả khi bạn gặp xui nhất.
 Ai cũng từng vấp những lỗi này. Hãy nhớ lại ví dụ bình hoa: tìm chỗ mâu thuẫn trước, rồi mọi thứ tự sáng ra.
 :::
 
@@ -109,6 +109,8 @@ Với câu đố có nhiều người và nhiều câu nói, hãy kẻ một b�
 - pigeonhole principle | nguyên lí Dirichlet (nguyên lí ngăn kéo)
 - worst case | trường hợp xấu nhất
 :::
+
+Bài logic không cần công thức, chỉ cần lập luận cẩn thận từng bước. Bạn thử giả sử một điều rồi xem nó dẫn tới đâu, mâu thuẫn chính là manh mối quý.
 
 ## Bài tập tương tự
 
@@ -131,7 +133,7 @@ Vậy An là kẻ nói dối, nên Bình là kẻ nói dối. Câu của Bình p
 :::
 
 :::exercise Đoán số
-Em nghĩ một số, cộng thêm $5$, nhân với $4$, rồi trừ đi $6$, được $50$. Em đã nghĩ số nào?
+Em nghĩ một số, cộng thêm $5$, nhân với $4$, rồi trừ đi $6$, được $50$. Bạn đã nghĩ số nào?
 
 ::hint
 **Kiến thức cần dùng:** suy ngược.
@@ -195,7 +197,7 @@ Trong ngăn kéo có $5$ chiếc tất trắng, $7$ chiếc tất đen và $4$ c
 2. Sau đó cần thêm bao nhiêu chiếc đen?
 
 ::solution
-Trường hợp xấu nhất: em lấy hết $5$ chiếc trắng và $4$ chiếc xám, tức là $9$ chiếc mà chưa có chiếc đen nào.
+Trường hợp xấu nhất: bạn lấy hết $5$ chiếc trắng và $4$ chiếc xám, tức là $9$ chiếc mà chưa có chiếc đen nào.
 
 Sau đó lấy thêm $2$ chiếc, đều là màu đen.
 
@@ -205,21 +207,21 @@ Sau đó lấy thêm $2$ chiếc, đều là màu đen.
 ## Bài tập vận dụng
 
 :::exercise Ba hộp ghi nhãn sai
-Có ba hộp ghi nhãn "Táo", "Cam" và "Táo và cam". Biết cả ba nhãn đều ghi sai. Em chỉ được lấy ra một quả từ một hộp, không nhìn vào trong. Nên lấy từ hộp nào để biết chính xác cả ba hộp?
+Có ba hộp ghi nhãn "Táo", "Cam" và "Táo và cam". Biết cả ba nhãn đều ghi sai. Bạn chỉ được lấy ra một quả từ một hộp, không nhìn vào trong. Nên lấy từ hộp nào để biết chính xác cả ba hộp?
 
 ::hint
 **Kiến thức cần dùng:** chọn hộp mà một quả là đủ để biết hộp đó chứa gì.
 
 **Các bước:**
 1. Hộp ghi "Táo và cam" thật ra chỉ chứa một loại quả.
-2. Biết hộp đó rồi, hai nhãn sai còn lại cho em biết hai hộp kia.
+2. Biết hộp đó rồi, hai nhãn sai còn lại cho bạn biết hai hộp kia.
 
 ::solution
-Lấy từ hộp ghi "Táo và cam". Nhãn sai, nên hộp này chỉ chứa một loại. Giả sử em lấy được táo: hộp này là hộp Táo.
+Lấy từ hộp ghi "Táo và cam". Nhãn sai, nên hộp này chỉ chứa một loại. Giả sử bạn lấy được táo: hộp này là hộp Táo.
 
 Hộp ghi "Cam" không chứa cam (nhãn sai) và không phải hộp Táo, nên là hộp Táo và cam. Hộp còn lại, ghi "Táo", là hộp Cam.
 
-Nếu em lấy được cam, lập luận tương tự.
+Nếu bạn lấy được cam, lập luận tương tự.
 
 **Đáp số.** Lấy từ hộp ghi "Táo và cam".
 :::
@@ -308,7 +310,7 @@ D. "Hôm nay trời mưa hoặc không mưa."
 Nếu hiệp sĩ nói "Tôi là kẻ nói dối" thì câu đó sai, mà hiệp sĩ không bao giờ nói sai.
 
 ::mc TH
-Em nghĩ một số, nhân với $2$, cộng $6$, rồi chia cho $4$ được $5$. Số em nghĩ là
+Bạn nghĩ một số, nhân với $2$, cộng $6$, rồi chia cho $4$ được $5$. Số em nghĩ là
 A. $7$
 B. $13$
 C. $4$

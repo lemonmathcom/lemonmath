@@ -151,6 +151,8 @@ Vậy $\text{sđ}\,\overset{\frown}{CA}=120^\circ$ và $\text{sđ}\,\overset{\fr
 - Nếu $C$ nằm trên cung $AB$ thì $\text{sđ}\,\overset{\frown}{AB}=\text{sđ}\,\overset{\frown}{AC}+\text{sđ}\,\overset{\frown}{CB}$.
 Câu hỏi về chiếc đồng hồ đã có lời đáp. Kim quay bao nhiêu độ thì cung có bấy nhiêu độ, và độ dài dây tính được nhờ định lí Pythagore hoặc tỉ số lượng giác. Điều cần nhớ là khi tính dây, ta tìm nửa dây trước rồi nhân đôi.
 
+Dây càng gần tâm thì càng dài, và đường kính là dây dài nhất của đường tròn. Đường kính vuông góc với một dây thì đi qua trung điểm của dây ấy, một tính chất giúp nhiều bài tính độ dài gọn hẳn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai cạnh của góc ở tâm cắt đường tròn tại những điểm nào?

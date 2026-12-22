@@ -150,6 +150,8 @@ Vậy lăng trụ ngũ giác có $10$ đỉnh, $15$ cạnh, $7$ mặt; hình h�
 - Thalès trong không gian: ba mặt phẳng song song chắn trên hai cát tuyến những đoạn tỉ lệ: $\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}$.
 - Lăng trụ đáy $n$-giác có $2n$ đỉnh, $3n$ cạnh, $n+2$ mặt; hình hộp có $8$ đỉnh, $12$ cạnh, $6$ mặt.
 
+Hai mặt phẳng song song khi một mặt chứa hai đường thẳng cắt nhau cùng song song với mặt kia. Điều kiện này cũng giúp bạn dựng thiết diện song song một cách có hệ thống.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Có thể chọn hai đường cắt nhau nào trên mặt thứ nhất?

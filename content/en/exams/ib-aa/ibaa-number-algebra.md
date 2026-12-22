@@ -130,6 +130,8 @@ Do not worry if you fall into a few of these at first. Spend a few seconds check
 - deductive proof | chứng minh suy diễn
 :::
 
+Sequences, logarithms and the binomial expansion underpin many other parts of IB AA. Practise until the formulae in the booklet feel familiar and quick to find.
+
 ## Similar exercises
 
 **A question to start with.** How much do you add to get from one term to the next?

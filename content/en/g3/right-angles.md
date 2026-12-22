@@ -148,6 +148,8 @@ So the letter $L$ has a right angle and the letter $V$ does not.
 - Do not judge by eye alone; use a set square.
 Try checking the corners of your paper and your book. Place the right-angled corner of the set square on each corner in turn. Do both edges line up?
 
+Right angles are everywhere: corners of books, boards and windows. Use a set square to check whether an angle is a right angle.
+
 ## Practice
 
 **A question to start with.** Where do the two arms of the angle start?

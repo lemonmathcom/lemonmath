@@ -10,6 +10,8 @@ description: "Toán lớp 9 • Phương trình quy về bậc nhất và bất 
 
 Để mua đủ số vở cho năm học, Linh có hai lựa chọn. Mua loại I thì hết $120$ nghìn đồng, chọn loại II thì hết $90$ nghìn đồng. Biết mỗi quyển loại I đắt hơn $2$ nghìn đồng, bạn tìm giá mỗi loại thế nào?
 
+Bài toán mua vở dẫn tới một phương trình chứa ẩn ở mẫu, dạng đầu tiên của cẩm nang này. Từ đó, bạn sẽ đi tiếp tới bất đẳng thức và bất phương trình bậc nhất một ẩn.
+
 ## Kiến thức cần nhớ
 
 :::theorem Cách giải phương trình tích
@@ -52,6 +54,8 @@ Số $x_0$ là một **nghiệm** nếu thay $x=x_0$ ta được một khẳng �
 
 ### Dạng 1. Phương trình quy về phương trình bậc nhất một ẩn
 
+Bạn dùng dạng này khi phương trình có ẩn ở mẫu hay viết dưới dạng tích, và đừng quên điều kiện xác định.
+
 :::example
 Giải phương trình $\dfrac{x+1}{x-3}=2+\dfrac{4}{x-3}$.
 
@@ -82,6 +86,8 @@ Vậy phương trình đã cho vô nghiệm.
 
 ### Dạng 2. Bất đẳng thức và tính chất
 
+Tính chất của bất đẳng thức giúp bạn so sánh hai biểu thức mà không cần tính giá trị cụ thể.
+
 :::example
 Chứng minh: nếu $a>2$ thì $3a-1>5$.
 
@@ -103,6 +109,8 @@ Vậy nếu $a>2$ thì $3a-1>5$ (điều phải chứng minh).
 :::
 
 ### Dạng 3. Bất phương trình bậc nhất một ẩn
+
+Khi nhân hay chia hai vế của bất phương trình cho một số âm, bạn nhớ đổi chiều dấu bất đẳng thức.
 
 :::example
 Giải bất phương trình $\dfrac{2x-1}{3}\ge\dfrac{x+2}{4}$.
@@ -130,6 +138,8 @@ Vậy nghiệm của bất phương trình là $x\ge2$.
 :::
 
 ### Dạng 4. Phương trình tích
+
+Phương trình tích bằng không khi một trong các thừa số bằng không, nên bạn giải từng thừa số một.
 
 :::example
 Giải phương trình $(2x-6)(x+4)=0$.

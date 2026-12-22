@@ -182,6 +182,8 @@ Answer: $4$ numbers.
 - Comparing two numbers: more digits means greater; with the same number of digits, compare from left to right, and the first pair of digits that differs decides.
 - Putting many numbers in order: compare them two at a time, starting with the number of digits and then the highest places.
 
+Splitting a number into groups of three digits makes millions easy to read. Try reading the population of a city.
+
 ## Practice
 
 **A question to start with.** Which period do you hear first? Write that group of digits first.

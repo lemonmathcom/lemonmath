@@ -228,6 +228,8 @@ Before solving $\cos(\theta-\alpha)=0.4$, sketch the cosine curve over the new i
 - principal value | giá trị chính
 :::
 
+A-level trigonometry mostly works in radians, so check your calculator mode before each question. When solving equations, list every solution in the given interval so none go missing.
+
 ## Similar exercises
 
 :::exercise A sector with a given area

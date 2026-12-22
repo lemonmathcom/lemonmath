@@ -11,15 +11,15 @@ minutes: 20
 - So sánh được hai số thực, và vận dụng vào bài toán thực tế.
 :::
 
-Bác thợ mộc cắt một tấm ván hình vuông có diện tích đúng $2$ m². Cạnh tấm ván dài bao nhiêu mét? Gọi cạnh là $x$ (m), ta cần $x^2=2$. Bác thử bằng thước dây có vạch đến milimét: với $1{,}414$ m thì diện tích còn thiếu một chút, với $1{,}415$ m thì lại thừa. Bác chỉ nói được cạnh nằm giữa hai vạch ấy.
+Bác thợ mộc cần cắt một tấm ván hình vuông có diện tích đúng $2$ m². Nếu cạnh tấm ván dài $x$ mét thì $x^2=2$. Bác lấy thước dây có vạch chia đến milimét ra đo. Cạnh dài $1{,}414$ m thì diện tích hơi thiếu, còn $1{,}415$ m thì diện tích lại hơi thừa. Độ dài cần tìm nằm giữa hai vạch ấy.
 
-Số $x$ ấy có thật, vì tấm ván có thật. Nhưng nó là loại số nào, và nằm ở đâu trên trục số bạn đã quen? Bài này gom mọi loại số bạn đã gặp vào một tập hợp chung, để mọi độ dài và mọi điểm trên trục số đều có một con số làm "tên".
+Vậy $x$ là loại số nào? Nếu không thể đọc chính xác độ dài ấy trên thước dây, ta có thể xác định đúng vị trí của nó trên trục số không? Để trả lời, ta sẽ xem các số đã học cùng nằm trong một tập hợp như thế nào.
 
 ## Từ số hữu tỉ đến số thực
 
 ### Khám phá: bình phương gần $2$
 
-Ta thử vài số thập phân và bình phương chúng:
+Bạn thử bình phương từng số thập phân trong bảng rồi so sánh kết quả với diện tích tấm ván.
 
 | $x$ | $1{,}4$ | $1{,}41$ | $1{,}414$ | $1{,}415$ |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Vậy số hữu tỉ là $-5$, $\dfrac23$, $0{,}25$, $\sqrt{16}$, $0{,}(6)$; s�
 
 ## Biểu diễn số thực trên trục số
 
-Mỗi số hữu tỉ ứng với một điểm trên trục số. Nhưng các điểm ấy không lấp kín trục số: còn những chỗ trống, và số vô tỉ lấp vào đó. Vì thế, mỗi số thực được biểu diễn bởi một điểm trên trục số, và mỗi điểm trên trục số biểu diễn một số thực. Trục số vì vậy còn gọi là **trục số thực**.
+Mỗi số hữu tỉ ứng với một điểm trên trục số. Nhưng nếu chỉ đánh dấu các số hữu tỉ, ta vẫn còn bỏ sót những điểm biểu diễn số vô tỉ. Khi xét cả hai loại số, mỗi số thực ứng với một điểm trên trục số và mỗi điểm trên trục số biểu diễn một số thực. Vì vậy, ta còn gọi trục số là **trục số thực**.
 
 Vậy $\sqrt2$ nằm ở đâu? Ta dùng chính câu chuyện tấm ván. Vẽ hình vuông $ABCD$ cạnh $2$ (đơn vị dài), diện tích $4$. Lấy trung điểm $M$, $N$, $P$, $Q$ của bốn cạnh rồi nối lại, ta được hình vuông $MNPQ$. Bốn tam giác vuông ở góc bằng nhau, mỗi tam giác có diện tích $\dfrac12\cdot1\cdot1=\dfrac12$, nên diện tích $MNPQ$ là $4-4\cdot\dfrac12=2$. Cạnh $MQ$ của nó thoả mãn $MQ^2=2$, tức $MQ=\sqrt2$.
 
@@ -167,7 +167,7 @@ Ta có $1{,}7^2=2{,}89<3$ nên $1{,}7<\sqrt3$.
 Vậy $-\sqrt5<-2<0<1{,}7<\sqrt3$.
 :::
 
-Ví dụ sau cho thấy số vô tỉ xuất hiện ngay trong việc đóng một khung gỗ. Ta đi đủ bốn bước.
+Khi đóng một khung gỗ, ta có thể gặp số vô tỉ ở bước nào? Bạn hãy theo dõi bốn bước trong ví dụ sau.
 
 :::example Khung gỗ cho tấm kính
 Giả sử bác Hùng làm khung gỗ hình vuông ôm sát một tấm kính có diện tích $2$ m² (bỏ qua phần hao hụt ở mối ghép). Bác có một thanh gỗ dài $5{,}6$ m. Thanh gỗ có đủ để làm khung không? Nếu không, thanh dài $5{,}7$ m thì sao?
@@ -218,9 +218,11 @@ Vậy thanh $5{,}6$ m không đủ, thanh $5{,}7$ m đủ.
 - Số đối của $x$ là $-x$; hai số đối nhau cách đều $O$.
 - So sánh: theo chữ số thập phân, theo vị trí trên trục số, hoặc bình phương khi có căn ($0\le a<b\Rightarrow\sqrt a<\sqrt b$).
 
+Số thực lấp đầy cả trục số, gồm cả số hữu tỉ lẫn những số vô tỉ như căn bậc hai của hai. Nhờ vậy, mọi phép so sánh và sắp xếp đều làm được trên cùng một đường thẳng.
+
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bên trái mỗi ô là một phần tử hay một tập hợp?
+**Gợi ý cho bài đầu.** Bạn hãy nhìn kí hiệu bên trái mỗi ô. Nó biểu thị một phần tử hay cả một tập hợp?
 
 :::exercise
 Điền kí hiệu $\in$, $\notin$ hoặc $\subset$ thích hợp vào chỗ trống:

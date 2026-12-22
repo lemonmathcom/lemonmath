@@ -117,6 +117,8 @@ Một hạt chuyển động với vận tốc $v(t)=6t-3t^2$ m s⁻¹, $0\le t\
 - distance traveled | quãng đường đi được
 :::
 
+Giải tích là mảng lớn nhất của IB AA, và các quy tắc đạo hàm là công cụ hằng ngày. Bạn luyện nhận ra khi nào dùng quy tắc tích, thương hay hàm hợp để làm bài trôi chảy.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Trong quy tắc thương, hàm nào đóng vai trò mẫu số?

@@ -189,6 +189,8 @@ $$30+31+31=92\ \text{(ngày)}.$$
 - Em có thể chia khoảng thời gian thành từng đoạn dễ tính, rồi cộng thời gian của các đoạn lại.
 - Một năm có $12$ tháng. Có tháng dài $31$ ngày, có tháng dài $30$ ngày. Riêng tháng $2$ có $28$ hoặc $29$ ngày. Năm thường có $365$ ngày, năm nhuận có $366$ ngày.
 
+Xem đồng hồ và nhớ số ngày mỗi tháng là kĩ năng em dùng hằng ngày. Em thử tự xem giờ đi học và giờ đi ngủ của mình xem sao.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em nhìn kim ngắn trước nhé. Kim vừa qua số mấy?

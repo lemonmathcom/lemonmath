@@ -136,6 +136,8 @@ Vậy Lan mua $4$ bút và $5$ vở. Bài sau sẽ chỉ cách tìm nghiệm nà
 - Nghiệm của hệ hai phương trình là cặp số thoả mãn **cả hai** phương trình, tức là giao điểm của hai đường thẳng.
 Quay lại câu hỏi của Lan: mỗi cách mua vừa hết tiền là một nghiệm của một phương trình hai ẩn, còn khi thêm điều kiện về số món đồ thì ta cần nghiệm của cả hệ. Điều đáng nhớ là nghiệm của hệ phải thoả mãn cả hai phương trình. Bạn làm phần luyện tập để quen tay nhé.
 
+Phương trình bậc nhất hai ẩn có vô số nghiệm, và tập nghiệm của nó là một đường thẳng trên mặt phẳng toạ độ. Hệ hai phương trình chính là câu hỏi hai đường thẳng ấy gặp nhau ở đâu.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mỗi phương trình có mấy ẩn và các ẩn xuất hiện với số mũ nào?

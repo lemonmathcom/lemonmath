@@ -156,6 +156,8 @@ $$216\div8=27\ (\text{cubes}).$$
 - Change the edge to the unit you want before calculating. Remember $1\ \text{dm}^3=1$ litre and $1\ \text{m}^3=1000\ \text{dm}^3$.
 - If small cubes fill the large cube exactly, divide its volume by the volume of one small cube or count along each edge.
 
+The volume of a cube is edge times edge times edge. Remember to write a cubic unit, such as cubic centimetres.
+
 ## Practice
 
 **A question to start with.** How many times do you use the edge length as a factor when finding the volume?

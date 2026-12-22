@@ -215,6 +215,8 @@ $$y'=\frac{1\cdot(x-1)-(x+2)\cdot1}{(x-1)^2}=\frac{x-1-x-2}{(x-1)^2}=\frac{-3}{(
 - Chain rule: $y'_x=f'(u)\,g'(x)$; $\left(u^n\right)'=nu^{n-1}u'$, $\left(e^u\right)'=u'e^u$, $(\ln u)'=\dfrac{u'}{u}$.
 - Tangent: $y=f'(x_0)(x-x_0)+f(x_0)$; the tangent is horizontal when $f'(x_0)=0$.
 
+The rules of differentiation are like a toolkit: know each tool and when to reach for it. With a complicated function, break it into sums, products, quotients or composites before you start.
+
 ## Practice
 
 **A question to start with.** How does the exponent change when you differentiate a power?

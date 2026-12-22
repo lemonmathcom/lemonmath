@@ -180,6 +180,8 @@ Chỗ này nhiều bạn hay nhầm, nên trước khi chia hãy hỏi lại: c�
 - So sánh hai mẫu có cỡ khác nhau: dùng tần số tương đối, không dùng tần số.
 Quay lại hai trường ở đầu bài: số bạn nhiều hơn chưa nói lên điều gì, còn tỉ lệ thì có. Bạn hãy làm các bài luyện tập để việc chia cho cỡ mẫu thành thói quen.
 
+Tần số tương đối cho phép so sánh công bằng hai nhóm có số lượng khác nhau. Bạn nhớ kiểm tra tổng các tần số tương đối có bằng một, hay một trăm phần trăm, trước khi vẽ biểu đồ.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Muốn đổi tần số thành tần số tương đối, bạn chia cho tổng nào?

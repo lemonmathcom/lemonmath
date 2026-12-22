@@ -145,6 +145,8 @@ Vậy mỗi lần gạt lau được khoảng $2513$ cm² kính.
 - Hình vành khuyên có diện tích $S=\pi\left(R^2-r^2\right)$.
 Câu hỏi về cần gạt nước đã có lời đáp. Phần kính được lau là hiệu của hai hình quạt, và ta tính được diện tích của nó. Điều cần nhớ là trước khi chọn công thức, hãy biết mình đang tính độ dài hay diện tích.
 
+Độ dài cung và diện tích hình quạt đều tỉ lệ với số đo cung, nên bạn chỉ cần nhớ một ý tưởng chung. Khi tính, bạn để ý đơn vị của góc và của bán kính để kết quả không bị lệch.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Góc ở tâm đã cho chiếm bao nhiêu phần của một vòng tròn?

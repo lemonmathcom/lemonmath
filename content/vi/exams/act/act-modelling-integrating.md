@@ -142,6 +142,8 @@ Chỗ nào chưa chắc, hãy hỏi lại: đề đang hỏi đại lượng nà
 - interpret | giải thích ý nghĩa
 :::
 
+Bài tổng hợp ACT kiểm tra xem bạn có kết nối được nhiều kĩ năng trong một tình huống thực tế hay không. Bạn đọc kĩ câu hỏi cuối cùng trước, rồi chỉ tìm những dữ kiện thực sự cần.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Nếu tháng này không gọi cuộc nào, bạn vẫn trả bao nhiêu?

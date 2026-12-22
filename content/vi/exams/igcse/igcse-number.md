@@ -134,6 +134,8 @@ Vậy cận trên của vận tốc là $8{,}25$ m/s, làm tròn đến ba chữ
 - upper / lower bound | cận trên / cận dưới
 :::
 
+Phần Số thường là những câu mở đầu đề IGCSE, nên làm chắc ở đây giúp bạn vào bài tự tin. Bạn chú ý làm tròn đến ba chữ số có nghĩa khi đề không yêu cầu khác.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hai phần phân số có thể cùng viết với mẫu số nào?

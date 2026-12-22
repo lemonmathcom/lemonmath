@@ -152,6 +152,8 @@ Desmos cho bạn một cách kiểm tra bằng mắt. Gõ cả hai phương trì
 - câu tự điền đáp số | student-produced response
 :::
 
+Phương trình và hệ bậc nhất thuộc mảng Algebra, mảng có nhiều câu nhất trong đề SAT. Bạn luyện đến khi giải nhanh và chắc, phần thời gian dư sẽ dành cho câu khó hơn.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Khi bỏ ngoặc, bạn nhân hệ số bên ngoài với mấy số hạng?

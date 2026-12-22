@@ -214,6 +214,8 @@ So the electricity use fell by about $20.7\%$.
 - A vertical axis that does not start at $0$ makes differences look bigger than they are.
 - Conclusions should rest only on what the data show.
 
+A chart can tell quite different stories depending on how you read its scale and where the axis starts. Before drawing a conclusion, read the title, units and axes, and only then compare the numbers.
+
 ## Practice
 
 **A question to start with.** How many pupils does the whole circle represent?

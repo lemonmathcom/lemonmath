@@ -43,7 +43,7 @@ const UI = {
       ['Look back', 'Read the feedback: your level, likely causes of lost marks and what to do next. Then tick the lesson off.']
     ],
     loopTeach: 'Build a test around what you are teaching and see which questions your class found hardest.',
-    arNav: 'Arena', arTitle: 'Lemon Arena', arLead: 'Quick maths games for every grade: practise on your own (even offline), take today’s challenge, or open a room and race your friends on the same questions. Right first, then fast.', arDesc: 'Mental maths and grade-by-grade quiz games: speed and calm modes, a daily challenge and private rooms to play with friends or the whole class.',
+    arNav: 'Arena', arTitle: 'Lemon Arena', arSeo: 'Lemon Arena: quick maths games with friends | Lemonmath', arLead: 'Quick maths games for every grade: practise on your own (even offline), take today’s challenge, or open a room and race your friends on the same questions. Right first, then fast.', arDesc: 'Mental maths and grade-by-grade quiz games: speed and calm modes, a daily challenge and private rooms to play with friends or the whole class.',
     grNav: 'Study groups', grTitle: 'Study groups', grLead: 'Join with a group code to work towards a shared weekly goal, see who has practised, cheer each other on and compare scores on today’s challenge.', grDesc: 'Make a study group with friends or family: a shared weekly goal, cheers, today’s challenge scores and an arena room for the group.',
     tlNav: 'Maths tools', tlTop: 'Tools', tlTitle: 'Maths tools for learning and teaching', tlLead: 'Create practice sheets, explore graphs and run classroom activities from your browser.',
     tlDesc: 'Online maths tools for students and teachers, including a classroom timer, a random name picker and a group maker. Use them on a phone or classroom projector.',
@@ -65,7 +65,7 @@ const UI = {
     navPractice: 'Practice', navResources: 'Resources', navFor: 'For grown-ups', navGradesAll: 'All grades on one page', navExamBank: 'Past papers to download',
     footCols: ['Learn', 'Practise', 'Parents and teachers', 'About Lemonmath'],
     strengthsH: 'What you get on Lemonmath',
-    strengths: (n) => [[n.lessons + ' lessons', 'grades 1–12, Vietnam’s 2018 curriculum'], [n.questions + ' practice questions', 'in four levels, each with a worked solution'], [n.papers + ' past papers', 'to download and practise'], [n.packs + ' print packs', 'one per chapter, ready for A4'], [n.tools + ' maths tools', 'graphs, fractions, probability…'], ['Vietnamese and English', 'no sign-up, works offline too']],
+    strengths: (n) => [[n.lessons + ' lessons', 'grades 1–12, Vietnam’s 2018 curriculum'], [n.questions + ' practice questions in the lessons', 'in four levels, each with a worked solution'], [n.papers + ' past papers', 'to download and practise'], [n.packs + ' print packs', 'one per chapter, ready for A4'], [n.tools + ' maths tools', 'graphs, fractions, probability…'], ['Vietnamese and English', 'no sign-up, works offline too']],
     navDesc: { journey: 'What to do today, reviews and your progress', practice: 'Choose a topic, practise and review solutions', worksheet: 'Make a worksheet to do or share', arena: 'Quick maths games, alone or with friends', groups: 'A weekly goal with friends or family', bank: 'Questions by grade and topic', library: 'Worksheets, tests and notes to download', formulas: 'Bilingual formula cards', paper: 'Print a lesson or workbook', offline: 'Study without an internet connection' },
     togetherH: 'Learn together', togetherAr: 'Play quick maths games with friends or your class.', togetherGr: 'Set a weekly goal and cheer each other on.',
     sub: {
@@ -160,8 +160,8 @@ const UI = {
       middle: ['Lower secondary', 'Grades 6–9 · THCS'],
       high: ['Upper secondary', 'Grades 10–12 · THPT']
     },
-    homeTitle: 'Teaching and learning maths for grades 1–12 | Lemonmath',
-    homeDesc: 'Maths for grades 1–12 in English and Vietnamese. Students can practise, teachers can create tests and assign work, and parents can help children learn at home.',
+    homeTitle: 'Free maths lessons for grades 1–12, in English and Vietnamese',
+    homeDesc: 'Free maths for grades 1–12 in English and Vietnamese, no sign-up. Students practise with worked solutions, teachers build tests, parents help at home.',
     h1: 'Teach and learn maths', homeGrades: 'Choose a grade',
     homeTag: 'Teach and learn maths, grades 1–12', slogan: 'Learn on your own. Parents beside you. Teachers guide.',
     audiences: 'Using LemonMath', printChapters: 'Print chapter list',
@@ -247,7 +247,7 @@ const UI = {
       ['Nhìn lại', 'Đọc nhận xét: mức điểm, nguyên nhân mất điểm và việc cần làm tiếp. Rồi đánh dấu bài đã học xong.']
     ],
     loopTeach: 'Soạn đề theo bài đang dạy và xem những câu cả lớp còn vướng.',
-    arNav: 'Đấu trường', arTitle: 'Đấu trường Lemon', arLead: 'Trò chơi toán nhanh cho mọi lớp: tự luyện (cả khi tắt mạng), làm thử thách hôm nay, hoặc mở phòng đấu với bạn bè trên cùng một bộ câu. Đúng trước, nhanh sau.', arDesc: 'Tính nhẩm và câu hỏi kiến thức từng lớp: chế độ Tốc độ và Thong thả, thử thách mỗi ngày, phòng đấu riêng để chơi với bạn bè hoặc cả lớp.',
+    arNav: 'Đấu trường', arTitle: 'Đấu trường Lemon', arSeo: 'Đấu trường Lemon: trò chơi Toán nhanh cùng bạn bè | Lemonmath', arLead: 'Trò chơi toán nhanh cho mọi lớp: tự luyện (cả khi tắt mạng), làm thử thách hôm nay, hoặc mở phòng đấu với bạn bè trên cùng một bộ câu. Đúng trước, nhanh sau.', arDesc: 'Tính nhẩm và câu hỏi kiến thức từng lớp: chế độ Tốc độ và Thong thả, thử thách mỗi ngày, phòng đấu riêng để chơi với bạn bè hoặc cả lớp.',
     grNav: 'Nhóm học tập', grTitle: 'Nhóm học tập', grLead: 'Tham gia bằng mã nhóm để cùng đặt mục tiêu mỗi tuần, xem ai đã luyện, cổ vũ nhau và so điểm thử thách hôm nay.', grDesc: 'Lập nhóm học tập với bạn bè hoặc gia đình: mục tiêu chung mỗi tuần, cổ vũ nhau, điểm thử thách hôm nay và phòng đấu riêng của nhóm.',
     tlNav: 'Tiện ích toán', tlTop: 'Tiện ích', tlTitle: 'Tiện ích học và dạy Toán', tlLead: 'Tạo phiếu luyện tập, khám phá đồ thị và tổ chức hoạt động trên lớp ngay trong trình duyệt.',
     tlDesc: 'Công cụ học và dạy Toán dùng trên điện thoại hoặc màn chiếu, từ đồng hồ bấm giờ đến gọi tên và chia nhóm ngẫu nhiên.',
@@ -269,7 +269,7 @@ const UI = {
     navPractice: 'Luyện tập', navResources: 'Tài liệu', navFor: 'Dành cho bố mẹ, thầy cô', navGradesAll: 'Xem tất cả các lớp', navExamBank: 'Đề thi các trường để tải về',
     footCols: ['Học', 'Luyện tập', 'Phụ huynh và thầy cô', 'Về Lemonmath'],
     strengthsH: 'Lemonmath có gì cho bạn',
-    strengths: (n) => [[n.lessons + ' bài học', 'lớp 1–12, theo chương trình GDPT 2018'], [n.questions + ' câu luyện tập', 'chia bốn mức độ, câu nào cũng có lời giải'], [n.papers + ' đề thi', 'để tải về và luyện'], [n.packs + ' gói in theo chương', 'in sẵn khổ A4 cho cả lớp'], [n.tools + ' tiện ích toán', 'đồ thị, phân số, xác suất…'], ['Song ngữ Việt – Anh', 'không cần đăng ký, học được cả khi không có mạng']],
+    strengths: (n) => [[n.lessons + ' bài học', 'lớp 1–12, theo chương trình GDPT 2018'], [n.questions + ' câu luyện tập trong bài học', 'chia bốn mức độ, câu nào cũng có lời giải'], [n.papers + ' đề thi', 'để tải về và luyện'], [n.packs + ' gói in theo chương', 'in sẵn khổ A4 cho cả lớp'], [n.tools + ' tiện ích toán', 'đồ thị, phân số, xác suất…'], ['Song ngữ Việt – Anh', 'không cần đăng ký, học được cả khi không có mạng']],
     navDesc: { journey: 'Hôm nay học gì, lịch ôn bài và tiến độ học tập', practice: 'Tự luyện theo chủ đề, xem điểm và lời giải', worksheet: 'Tạo phiếu để tự làm hoặc gửi bạn bè', arena: 'Trò chơi toán nhanh, một mình hay cùng bạn', groups: 'Cùng bạn bè, gia đình theo mục tiêu tuần', bank: 'Câu hỏi theo lớp và chủ đề', library: 'Phiếu, đề, tài liệu để tải về', formulas: 'Thẻ công thức song ngữ', paper: 'In bài học, phiếu tự học', offline: 'Học không cần kết nối internet' },
     togetherH: 'Học cùng nhau', togetherAr: 'Thi giải Toán nhanh với bạn bè hoặc cả lớp.', togetherGr: 'Đặt mục tiêu mỗi tuần và cổ vũ nhau.',
     sub: {
@@ -364,8 +364,8 @@ const UI = {
       middle: ['Trung học cơ sở', 'Lớp 6–9 · Lower secondary'],
       high: ['Trung học phổ thông', 'Lớp 10–12 · Upper secondary']
     },
-    homeTitle: 'Dạy và học Toán lớp 1–12 | Lemonmath',
-    homeDesc: 'Toán lớp 1–12 theo chương trình GDPT 2018. Học sinh luyện tập, giáo viên soạn đề và giao bài, phụ huynh cùng con học ở nhà. Song ngữ Việt – Anh.',
+    homeTitle: 'Học Toán lớp 1–12 miễn phí, song ngữ Việt – Anh | Lemonmath',
+    homeDesc: 'Toán lớp 1–12 theo GDPT 2018, học miễn phí, không cần đăng ký. Học sinh luyện tập có lời giải, giáo viên soạn đề và giao bài, phụ huynh cùng con học ở nhà.',
     h1: 'Dạy và học Toán', homeGrades: 'Chọn lớp',
     // shown under the mascot on the home page and in the footer (17/12/2026, UX2 TC1–TC2; the slogan the owner chose 21/11 and 24/11/2026)
     homeTag: 'Dạy và học Toán lớp 1–12', slogan: 'Con tự học, bố mẹ đồng hành, thầy cô dẫn lối',

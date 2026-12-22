@@ -208,6 +208,8 @@ Gặp phương trình lượng giác, bạn hãy tự hỏi: mình đã tìm đ�
 - distance from the origin | khoảng cách đến gốc toạ độ
 :::
 
+Hàm lượng giác ngược chỉ trả về một giá trị, nên bạn cần tự tìm các nghiệm còn lại. Với toạ độ cực, bạn thử vẽ vài điểm để thấy hình dạng trước khi kết luận.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Mỗi hàm ngược trả về góc trong khoảng hay đoạn nào?

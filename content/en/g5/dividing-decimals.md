@@ -146,6 +146,8 @@ So $10\div3\approx3.33$.
 - If the division never ends, you can round the quotient and check your estimate by multiplying.
 - Dividing by a number less than $1$ gives a quotient greater than the dividend.
 
+Dividing decimals means watching where the decimal point goes in the answer. When you finish, multiply back to check.
+
 ## Practice
 
 **A question to start with.** Where do you put the decimal point in the quotient?

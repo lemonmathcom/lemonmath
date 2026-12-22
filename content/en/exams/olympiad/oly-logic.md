@@ -110,6 +110,8 @@ For a puzzle with several people and several statements, draw a small table: one
 - worst case | trường hợp xấu nhất
 :::
 
+Logic puzzles need no formulae, just careful step-by-step reasoning. Try assuming something and see where it leads; a contradiction is a valuable clue.
+
 ## Similar exercises
 
 :::exercise Two islanders

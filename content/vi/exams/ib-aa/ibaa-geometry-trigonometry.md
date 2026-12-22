@@ -119,6 +119,8 @@ Những chỗ này nhiều bạn hay nhầm, nên đừng ngại dừng lại ki
 - angle of elevation, bearing | góc nâng, phương vị
 :::
 
+Hình học và lượng giác IB thường kết hợp với bài toán thực tế. Bạn vẽ hình rõ ràng và ghi đủ các góc, cạnh đã biết trước khi chọn định lí sin hay côsin.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Công thức thể tích chứa lũy thừa bậc mấy của bán kính?

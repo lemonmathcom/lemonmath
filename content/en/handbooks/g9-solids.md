@@ -10,6 +10,8 @@ description: "Explore cylinders, cones and spheres with four worked examples and
 
 Three table tennis balls, each 4 cm across, fit snugly into a cylindrical tube. If the balls touch one another and the end caps, how much of the tube is still empty?
 
+That little question connects two familiar shapes, the cylinder and the sphere. This guide helps you work out the surface area and volume of cylinders, cones and spheres.
+
 ## Key ideas
 
 :::theorem Cylinder with base radius $r$ and height $h$
@@ -28,6 +30,8 @@ $$S=4\pi R^2,\qquad V=\frac43\pi R^3.$$
 
 ### Example 1. Measuring the curved surfaces of columns
 
+Use this with curved surfaces, where identifying the base radius and the height comes first.
+
 :::example
 Suppose the hall of a community centre has $8$ cylindrical columns, each with diameter $0.4$ m and height $3.5$ m. The curved surfaces of the columns are to be painted; each litre of paint covers $10$ m². What is the least number of litres to buy (paint is sold by the litre)?
 
@@ -45,6 +49,8 @@ So at least $4$ litres of paint must be bought.
 :::
 
 ### Example 2. Finding a sphere’s radius from its surface area
+
+Every sphere formula needs only the radius, so find the radius first.
 
 :::example
 The surface of a sphere has area $64\pi$ cm². Find the radius and the volume of the sphere.
@@ -74,6 +80,8 @@ So the radius of the sphere is $4$ cm and its volume is $\dfrac{256\pi}{3}$ cm³
 
 ### Example 3. Comparing surface area and volume in a cylinder
 
+With a cylinder, check whether the question wants the curved surface area or the total.
+
 :::example
 A cylinder has base radius $5$ cm and height $12$ cm. Find its curved surface area, total surface area and volume (give your answers to 2 decimal places).
 
@@ -89,6 +97,8 @@ So $S_{\text{curved}}\approx376.99$ cm², $S_{\text{total}}\approx534.07$ cm² a
 :::
 
 ### Example 4. A circular slice through a ball
+
+A slice through a ball is always a circle, and Pythagoras' theorem gives its radius.
 
 :::example
 A ball has radius $13$ cm. It is cut by a plane at distance $5$ cm from the centre. Find the radius and the area of the cross-section.

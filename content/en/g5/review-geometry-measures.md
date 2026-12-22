@@ -144,6 +144,8 @@ So $150$ tiles are needed.
 - Rectangle: $P=(a+b)\times2$, $S=a\times b$.
 - Square: $P=a\times4$, $S=a\times a$.
 
+All the shapes and units appear in this review. Draw a sketch whenever you work on a problem so it is easier to picture.
+
 ## Practice
 
 **A question to start with.** How many decimetres are in a metre?

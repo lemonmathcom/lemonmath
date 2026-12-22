@@ -165,6 +165,8 @@ Vậy cả hai giới hạn đều bằng $+\infty$.
 - Cấp số nhân lùi vô hạn ($|q|<1$) có tổng $S=\dfrac{u_1}{1-q}$.
 - $\lim n^k=+\infty$ ($k>0$); $\lim q^n=+\infty$ ($q>1$); $\lim\dfrac1{u_n}=0$ nếu $u_n\to\pm\infty$.
 
+Giới hạn của dãy số cho biết các số hạng dồn về đâu khi ta đi thật xa trong dãy. Vài giới hạn cơ bản cùng các quy tắc tính là đủ để bạn xử lí phần lớn bài trong chương.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Tách tử thành hai phần, bạn được những phân số nào?

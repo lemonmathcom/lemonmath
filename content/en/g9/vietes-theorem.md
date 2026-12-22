@@ -203,6 +203,8 @@ Many people slip up here. Each time you use the theorem, pause to check that the
 - $P<0$: opposite signs; $P>0$, $S>0$: both positive; $P>0$, $S<0$: both negative (when $\Delta\geq0$).
 Back to Minh's question: it was not luck. There is a real rule, and it lets us find sums, products, roots and signs without solving the equation first. The practice exercises are the best way to make it feel natural.
 
+Viète's theorem links the roots of an equation to its coefficients in a beautiful way. You can use it to spot roots mentally, check answers or find two numbers from their sum and product.
+
 ## Practice
 
 **A question to start with.** What must you check before applying Vieta’s formulas to real roots?

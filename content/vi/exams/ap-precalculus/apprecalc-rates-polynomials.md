@@ -146,6 +146,8 @@ Vậy mô hình bậc hai khớp hoàn toàn với dữ liệu, chọn đáp án
 - polynomial model | mô hình đa thức
 :::
 
+Tốc độ thay đổi trung bình là cầu nối tự nhiên sang giải tích sau này. Với đa thức, bạn nhìn bậc và hệ số dẫn đầu để đoán ngay dáng đồ thị ở hai đầu.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hai đầu đoạn cách nhau bao xa?

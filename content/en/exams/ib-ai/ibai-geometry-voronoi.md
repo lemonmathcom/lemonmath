@@ -120,6 +120,8 @@ So the estimate is the value at $B$, $18$ mm, answer **D**. Option C averages th
 - largest empty circle | đường tròn rỗng lớn nhất
 :::
 
+Voronoi diagrams are special to IB AI and often come with interesting real-life problems. Draw the perpendicular bisectors carefully and the rest becomes clear.
+
 ## Similar exercises
 
 **A question to start with.** Which angle lies opposite the known side?

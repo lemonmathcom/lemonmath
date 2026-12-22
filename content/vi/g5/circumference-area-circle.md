@@ -170,6 +170,8 @@ Chữ số hàng phần nghìn là $0<5$, nên làm tròn đến hàng phần tr
 - Khi biết chu vi, em chia chu vi cho $3{,}14$ để tìm đường kính.
 - Số $\pi\approx3{,}14$ là giá trị gần đúng; có thể làm tròn kết quả nếu đề yêu cầu.
 
+Chu vi là đường bao quanh hình tròn, còn diện tích là phần bên trong. Em để ý đề cho bán kính hay đường kính trước khi tính nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đường kính dài gấp mấy lần bán kính?

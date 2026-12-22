@@ -151,6 +151,8 @@ Chỗ này nhiều bạn hay nhầm. Em cứ thử lại bằng phép cộng là
 - Em có thể thử lại bằng phép cộng: tiền hàng $+$ tiền trả lại $=$ tiền đưa. Nhớ ghi đơn vị đồng.
 Em thử làm người bán hàng nhé. Sau khi tính tiền trả lại cho Nam, em có thể dùng phép cộng nào để kiểm tra?
 
+Làm quen với tiền giúp em tự tin hơn khi mua đồ. Lần tới đi chợ cùng bố mẹ, em thử tính xem cần trả bao nhiêu nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mỗi nhóm có mấy tờ? Mỗi tờ bao nhiêu nghìn đồng?

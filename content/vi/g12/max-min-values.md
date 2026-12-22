@@ -203,6 +203,8 @@ Mục đầu tiên là chỗ nhiều bạn hay nhầm nhất. Chỉ cần tập 
 - Đặt ẩn phụ thì phải tìm đúng miền giá trị của ẩn phụ.
 Quay lại câu hỏi nhiệt độ ở đầu bài: đáp số không phải là cực đại, vì ta còn phải so sánh cả đầu mút. Bạn nhớ một điều thôi: cực đại là điểm cao nhất ở gần, còn giá trị lớn nhất là điểm cao nhất ở mọi nơi.
 
+Giá trị lớn nhất phải vừa không bị vượt qua, vừa thật sự đạt được tại một điểm nào đó. Với hàm liên tục trên một đoạn, bạn chỉ cần so các giá trị tại hai đầu mút và tại các điểm tới hạn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Ngoài các điểm tới hạn bên trong đoạn, còn phải xét những điểm nào?

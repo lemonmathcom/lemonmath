@@ -141,6 +141,8 @@ So there is no convincing reason to say that Nam's die is unfair.
 - Prediction: $E$ occurs about $n\cdot p$ times in $n$ trials.
 - Estimation: use experimental probability (from many trials) to estimate a probability or an unknown quantity.
 
+Experimental probability gets closer to theoretical probability as the number of trials grows. So before using an experimental figure to make a prediction, check how many trials it is based on.
+
 ## Practice
 
 **A question to start with.** Which tosses count towards the denominator of the relative frequency?

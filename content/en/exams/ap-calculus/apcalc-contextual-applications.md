@@ -119,6 +119,8 @@ When you meet an "interpret" question, you do not need to invent the wording fro
 - L'Hôpital's rule | quy tắc L'Hôpital
 :::
 
+Derivatives in context always need an answer with units and a time. Write both, and your correct mathematics will earn full credit.
+
 ## Similar exercises
 
 **A question to start with.** What does the sign of velocity tell you about direction?

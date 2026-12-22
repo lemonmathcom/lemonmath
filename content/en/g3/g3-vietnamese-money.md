@@ -151,6 +151,8 @@ Many people slip up in these places. A quick check with addition will tell you w
 - You can check with an addition: total cost $+$ change $=$ money handed over. Remember to write the unit dong.
 Imagine you’re the shopkeeper again. After you work out Nam’s change, which two amounts can you add to check your answer?
 
+Getting to know money helps you feel confident when you buy things. Next time you go shopping with your parents, try working out how much to pay.
+
 ## Practice
 
 **A question to start with.** How many notes are in each group? What is each one worth?

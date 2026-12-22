@@ -115,6 +115,8 @@ Viết $64$ dưới dạng luỹ thừa của $2$, của $4$ và của $8$.
 - $a^m\times a^n=a^{m+n}$; $a^m:a^n=a^{m-n}$ ($a\ne0$, $m\ge n$); $a^0=1$ ($a\ne0$).
 - $10^n$ là số $1$ theo sau bởi $n$ chữ số $0$. Ta có thể viết mỗi số tự nhiên thành tổng các tích của từng chữ số với luỹ thừa tương ứng của $10$.
 
+Lũy thừa là cách viết gọn một phép nhân lặp lại nhiều lần. Bạn nhớ phân biệt cơ số với số mũ, vì đó là chỗ nhiều bạn hay nhầm nhất khi mới học.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bạn thấy thừa số nào lặp lại? Hãy đếm xem nó xuất hiện mấy lần.

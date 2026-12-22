@@ -10,6 +10,8 @@ description: "Explore data and charts (Grade 8) with four worked examples and te
 
 In one class, 15 of the 50 pupils earned top marks. In another, 12 out of 40 did. Would you reach the same conclusion from a chart of the counts as from a chart of the percentages?
 
+The question shows that the same data can tell two different stories depending on how you look at it. This guide helps you collect, present and read data in tables and charts with a clear head.
+
 ## Key ideas
 
 Use a bar chart to compare groups and a line graph to follow change over time. In a pie chart, categories must partition the whole. Multiply each fraction of the whole by $360^\circ$ to obtain the sector angle. When comparing charts, check the units and the baseline of each axis.
@@ -22,6 +24,8 @@ Use a bar chart to compare groups and a line graph to follow change over time. I
 ## Worked examples
 
 ### Example 1. Summarising a survey of reading preferences
+
+Use this when you need to choose the table or chart that suits a set of data best.
 
 :::example
 A survey of $40$ students about their favourite type of book gives: Stories $16$, Science $12$, Poetry $4$, Other $8$. Find the relative frequencies and the matching sector angles of a pie chart.
@@ -48,6 +52,8 @@ So the relative frequencies of the four types are $40\%$, $30\%$, $10\%$, $20\%$
 
 ### Example 2. Comparing monthly rainfall
 
+When comparing a chart, check the scale and units before drawing any conclusion.
+
 :::example
 Suppose the rainfall (mm) in a region in months $6$, $7$, $8$, $9$ is $100$; $180$; $250$; $200$. Find the percentage increase from month $6$ to month $8$ and the percentage decrease from month $8$ to month $9$.
 
@@ -73,6 +79,8 @@ So the rainfall rose by $150\%$ from month $6$ to month $8$, then fell by $20\%$
 
 ### Example 3. Choosing how to collect data
 
+How data is collected decides how far you can trust it, so think carefully before you ask or measure.
+
 :::example
 Suggest a suitable way to collect data for each question:
 
@@ -90,6 +98,8 @@ So a) direct; b) indirect.
 :::
 
 ### Example 4. Reading breakfast choices from a pie chart
+
+A pie chart shows proportions, and its sectors always make up the whole circle.
 
 :::example
 A pie chart shows the breakfast choices of $200$ students at the canteen: bread rolls $45\%$, sticky rice $30\%$, noodle soup $15\%$, other $10\%$. Find the number of students in each group. Which group is twice as large as the noodle soup group?

@@ -100,7 +100,7 @@ B. 15,38
 C. 22
 D. 25
 ::key A
-Tại lớp có $30/40=75\%$ đạt mục tiêu. Trực tuyến có $52/80=65\%$. Lấy $75-65=10$ điểm phần trăm. Nếu chọn B, em đã chia chênh lệch cho tỉ lệ ban đầu để tính mức tăng tương đối. Số 22 là chênh lệch số người đạt, còn 25 là phần trăm chưa đạt tại lớp.
+Tại lớp có $30/40=75\%$ đạt mục tiêu. Trực tuyến có $52/80=65\%$. Lấy $75-65=10$ điểm phần trăm. Nếu chọn B, bạn đã chia chênh lệch cho tỉ lệ ban đầu để tính mức tăng tương đối. Số 22 là chênh lệch số người đạt, còn 25 là phần trăm chưa đạt tại lớp.
 
 ::mc VD
 <span data-drill-skill="vact.evidence"></span>Kết luận nào được bảng số liệu hỗ trợ?
@@ -112,7 +112,7 @@ D. Vì 52 lớn hơn 30 nên tỉ lệ đạt trực tuyến cao hơn.
 So số người, $52>30$. So tỉ lệ, $65\%<75\%$. Học sinh tự chọn nhóm, số buổi cũng khác nhau. Ta chưa biết liệu chính hình thức học hay số buổi đã tạo ra chênh lệch.
 :::
 
-**Bước tự sửa.** Viết bên cạnh mỗi phân số tên nhóm làm mẫu số. Nếu em chọn một kết luận có chữ “chắc chắn”, hãy tìm một cách giải thích khác cũng phù hợp với bảng.
+**Bước tự sửa.** Viết bên cạnh mỗi phân số tên nhóm làm mẫu số. Nếu bạn chọn một kết luận có chữ “chắc chắn”, hãy tìm một cách giải thích khác cũng phù hợp với bảng.
 
 <details class="drill-b" id="practice-b">
 <summary>Lượt B · 5 phút · Thử lại sau 3 ngày</summary>
@@ -132,7 +132,7 @@ B. 7
 C. 15
 D. 22
 ::key B
-Tỉ lệ đúng giờ là $100\%-8\%=92\%$ trên Y và $100\%-15\%=85\%$ trên X. Khoảng cách là 7 điểm phần trăm. Nếu được 22, em đang so số người trễ, $30-8$, chứ chưa so tỉ lệ.
+Tỉ lệ đúng giờ là $100\%-8\%=92\%$ trên Y và $100\%-15\%=85\%$ trên X. Khoảng cách là 7 điểm phần trăm. Nếu được 22, bạn đang so số người trễ, $30-8$, chứ chưa so tỉ lệ.
 
 ::mc VD
 <span data-drill-skill="vact.evidence"></span>Nhận xét nào có đủ căn cứ?
