@@ -40,6 +40,9 @@ jobs:
 
       - name: Build the website
         run: npm run build
+        env:
+          # the build holds about 4 GB at its peak; the runner has 16 GB (22/12/2026, one run stopped at Node's default limit)
+          NODE_OPTIONS: --max-old-space-size=6144
 
       # GitHub Pages: only a warm backup since 26/11/2026 (lemonmath.com is served by Cloudflare). Never blocks.
       - name: Setup Pages

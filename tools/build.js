@@ -758,9 +758,10 @@ function put(lang, dir, altDir, html, lastmod, noindex) {
   fs.writeFileSync(file, html);
   if (!noindex) urls.push({ lang, dir, altDir, lastmod: lastmod || '' });
   if (!noindex) {
-    const head = html.slice(0, html.indexOf('</head>') > 0 ? html.indexOf('</head>') : 4000);
-    const t = head.match(/<title>([^<]*)<\/title>/), m = head.match(/<meta name="description" content="([^"]*)"/);
-    PAGE_INFO[dir || ''] = { title: t ? unHtml(t[1]) : '', desc: m ? unHtml(m[1]) : '' };
+    // match on the page itself and keep fresh copies: a slice or match of a big string keeps the whole page in memory
+    const t = html.match(/<title>([^<]*)<\/title>/), m = html.match(/<meta name="description" content="([^"]*)"/);
+    const copy = (x) => JSON.parse(JSON.stringify(unHtml(x)));
+    PAGE_INFO[dir || ''] = { title: t ? copy(t[1]) : '', desc: m ? copy(m[1]) : '' };
   }
 }
 
