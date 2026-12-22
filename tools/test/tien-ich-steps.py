@@ -53,7 +53,7 @@ STEPS = {
         ('phieu-da-luu-xem', show('#ws-saved'), 300),
     ],
     'luyen-toan': [
-        ('gia-lap-lan-truoc', "(async () => { const app = document.querySelector('#tl-app'); const base = new URL(app.dataset.bank, location.href); const data = await (await fetch(new URL('g6.json', base))).json(); const list = []; data.items.forEach((it, i) => { if (list.length < 3 && it.e && it.id) list.push({ id: it.id, f: 'base', a: i, g: 'g6', b: 0, due: 0 }); }); localStorage.setItem('lm-tl-math-practice:again', JSON.stringify(list)); const k = (x) => x.getFullYear() + '-' + (x.getMonth() + 1) + '-' + x.getDate(); const days = []; for (let j = 3; j >= 1; j--) { const t = new Date(); t.setDate(t.getDate() - j); days.push(k(t)); } localStorage.setItem('lm-tl-math-practice:days', JSON.stringify(days)); })()", 300),
+        ('gia-lap-lan-truoc', "(async () => { const app = document.querySelector('#tl-app'); const base = new URL(app.dataset.bank, location.href); const idx = await (await fetch(new URL('practice/g6.json', base))).json(); const list = []; idx.chapters[0].lessons[0].items.slice(0, 3).forEach((x) => list.push({ id: 'g6:' + x.key, k: x.key, f: x.file, a: x.at, g: 'g6', b: 0, due: 0 })); localStorage.setItem('lm-tl-math-practice:again', JSON.stringify(list)); const k = (x) => x.getFullYear() + '-' + (x.getMonth() + 1) + '-' + x.getDate(); const days = []; for (let j = 3; j >= 1; j--) { const t = new Date(); t.setDate(t.getDate() - j); days.push(k(t)); } localStorage.setItem('lm-tl-math-practice:days', JSON.stringify(days)); })()", 300),
         ('quay-lai', 'RELOAD', 2000),
         ('quay-lai-xem', show('#mpb-habit'), 300),
         ('on-lai', "(() => { const b = document.querySelector('#mpb-again'); if (b) b.click(); })()", 2000),
