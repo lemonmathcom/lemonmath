@@ -46,7 +46,12 @@ html:not(.js) .lm-doc-footer-toggle { display: none; }   /* the build draws it; 
   .lm-doc-options, .lm-doc-footer-toggle { display: none !important; }
   .lm-doc-print-page { page: lm-document; }
   .lm-doc-print-fallback { display: grid; break-inside: avoid; margin-top: 4mm; }
-  html:is(.lp-printing, .cr-printing) body, body.qb-printing { page: auto; }
+  /* 22/12/2026: documents Lemonmath wrote carry the whole footer on every page: fixed at the foot of each printed page, the body
+     keeps the room for it at every page break (document-settings.js, printFooter). No background: the page number is painted underneath */
+  body.lm-doc-every-page { background: none !important; padding-top: 2mm !important; padding-bottom: 12mm !important; box-decoration-break: clone; }   /* 2 mm: an accent on a first line (Ầ) no longer shows at the foot of the page before */
+  body.lm-doc-every-page .lm-doc-print-fallback { position: fixed; left: 0; right: 0; bottom: 0; margin: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }   /* no background: the page number is painted underneath */
+  html:is(.lp-printing, .cr-printing) body, body.qb-printing { page: auto; padding-block: 0 !important; }
+  html:is(.lp-printing, .cr-printing) body > .lm-doc-print-fallback, body.qb-printing > .lm-doc-print-fallback { display: none; }
 }
 @page lm-document {
   size: A4;
@@ -56,7 +61,7 @@ html:not(.js) .lm-doc-footer-toggle { display: none; }   /* the build draws it; 
   @top-right { content: ""; }
   @bottom-left { content: ""; }
   @bottom-center { content: ""; }
-  @bottom-right { content: ""; box-sizing: border-box; width: 43mm; padding-right: 17mm; text-align: right; vertical-align: middle; font: 8pt Arial, sans-serif; color: #555; }
+  @bottom-right { content: ""; box-sizing: border-box; height: 10mm; margin-top: -10mm; width: 43mm; padding-right: 11mm; text-align: right; vertical-align: middle; font: 6.5pt Arial, sans-serif; color: #777; print-color-adjust: exact; }
 }
 .lm-doc-part.lm-doc-part {
   margin: 2.2mm 0 1.2mm;

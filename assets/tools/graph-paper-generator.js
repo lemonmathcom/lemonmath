@@ -370,7 +370,7 @@ function paperUI(root, GP) {
       return Uint8Array.from(bin, function (character) { return character.charCodeAt(0); });
     }
     $('gp-pdf').onclick = async function () {
-      var info = documentTools.settings().footer && documentTools.footerInfo();
+      var info = documentTools.settings().footer && documentTools.footerInfo({ teacher: true });
       var paper = GP.layout(o, { footer: true });
       var footer;
       if (info) {
@@ -399,7 +399,7 @@ function paperUI(root, GP) {
       img.src = u;
     };
     $('gp-print').onclick = async function () {   // print only the paper, at its real size, from a hidden frame
-      var info = documentTools.settings().footer && documentTools.footerInfo();
+      var info = documentTools.settings().footer && documentTools.footerInfo({ teacher: true });
       var paper = GP.layout(o, { footer: true });
       var f = d.createElement('iframe');
       f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';

@@ -283,17 +283,21 @@
     })().catch(() => logo);
     return logoPng;
   }
-  function footerInfo({ credit = '', url, language = document.documentElement.lang } = {}) {
+  /* own: a document Lemonmath wrote (22/12/2026, chủ dự án: "tất cả các phiếu, chuyên đề, cẩm nang… tài liệu biên soạn bởi
+   * lemonmath đều có chân trang… 'Biên soạn bởi Lemonmath' kèm mã QR", "áp dụng tại mọi trang"): the whole footer on every
+   * page, with the page number. A paper a teacher puts together, a tool's output and a document with a source (a school's
+   * exam) are not ours to sign: they keep the lighter footer on the last page. */
+  function footerInfo({ credit = '', url, language = document.documentElement.lang, teacher = false, own = !teacher && !credit.trim() } = {}) {
     const vietnamese = language === 'vi';
     const target = new URL(url || document.body.dataset.docUrl || document.querySelector('link[rel="canonical"]')?.href || location.pathname, 'https://lemonmath.com');
     const link = target.origin === 'https://lemonmath.com' ? target.origin + target.pathname : 'https://lemonmath.com/';
     return {
-      url: link, logo, language,
+      url: link, logo, language, own,
       label: link.replace(/^https:\/\//, '').replace(/\/$/, ''),
       // bản nhẹ (20/12/2026, chủ dự án: "cách gắn nào tinh tế, thoải mái mà người tải về không thấy phiền"): an invitation
       // 21/12/2026 tối, chủ dự án: "bỏ nội dung cảm ơn, hãy đơn giản gọn nhẹ nhất có thể mục chân trang"
       prompt: vietnamese ? 'Lời giải và tài liệu cùng chủ đề: ' : 'Solutions and more on this topic: ',
-      note: credit.trim() ? fitFooterNote(`${vietnamese ? 'Nguồn' : 'Source'}: ${credit.trim()}`, 132) :
+      note: own ? (vietnamese ? 'Biên soạn bởi Lemonmath' : 'Prepared by Lemonmath') : credit.trim() ? fitFooterNote(`${vietnamese ? 'Nguồn' : 'Source'}: ${credit.trim()}`, 132) :
         vietnamese ? '' : 'Learn maths with curiosity and enthusiasm'
     };
   }
@@ -347,13 +351,19 @@
 
   /* The footer of a page (21/12/2026, chủ dự án: "chỉ có trang cuối có link và mã QR như bản nhẹ…, các trang còn lại chỉ
    * có logo quả chanh vàng"). The last page (full): small grey invitation, the link and a QR code about 1 cm wide; every
-   * other page (mini): the lemon logo alone (and the test code of a test with several versions). */
-  function footerElement(info, index, count, code, width = 188, mini = Boolean(index) && index !== count) {
+   * other page (mini): the lemon logo alone (and the test code of a test with several versions). A document of our own
+   * (info.own, 22/12/2026) has the full footer and "2/5" on every page. */
+  function footerElement(info, index, count, code, width = 188, mini = !info.own && Boolean(index) && index !== count) {
     const foot = document.createElement('div');
     foot.className = 'lm-doc-footer' + (mini ? ' lm-doc-footer-mini' : '');
     foot.innerHTML = mini ? '<img class="lm-doc-footer-logo" alt=""><div class="lm-doc-footer-copy"></div><div class="lm-doc-footer-page"></div>' :
       '<div class="lm-doc-footer-copy"><div class="lm-doc-footer-main"><span></span><a></a></div><div class="lm-doc-footer-note"></div></div><div class="lm-doc-footer-page"></div><a class="lm-doc-footer-qr"><img alt="QR Lemonmath"></a>';
     if (width < 150) foot.classList.add('lm-doc-footer-narrow');
+    if (info.own && index) {
+      const number = document.createElement('div');
+      number.textContent = `${index}/${count}`;
+      foot.querySelector('.lm-doc-footer-page').append(number);
+    }
     if (code) {
       const line = document.createElement('div');
       line.textContent = (info.language === 'vi' ? 'Mã đề thi ' : 'Test code ') + code;
@@ -373,6 +383,11 @@
     const ready = footerQr(info.url).then((png) => { qrImage.src = png; return qrImage.decode(); }).catch(() => qr.remove());
     return { foot, ready };
   }
+
+  /* The browser's own print of a document of ours: the footer is a real element, fixed at the foot of every printed page (so
+   * its link can be clicked in a saved PDF), the body keeps 12 mm free at the end of each page, and the page number comes from
+   * the page margin. Browsers that cannot keep that room (Safari) print the footer once, after the last line, as before. */
+  const everyPage = window.CSS?.supports?.('box-decoration-break', 'clone');
 
   let markSvg;
   async function nativeFooter(info, foot) {
@@ -396,6 +411,14 @@
     const { foot, ready } = footerElement(info);
     foot.classList.add('lm-doc-print-footer', 'lm-doc-print-fallback');
     target.append(foot);
+    const fixed = info.own && everyPage && target.matches('body, .ws-sheet');
+    document.body.classList.toggle('lm-doc-every-page', Boolean(fixed));
+    if (fixed) {
+      const style = document.createElement('style');
+      style.textContent = '@page lm-document { margin-top: 5mm; margin-bottom: 3mm; @bottom-right { content: counter(page) "/" counter(pages); } }';
+      foot.append(style);
+      return ready;
+    }
     if (!('CSSMarginRule' in window)) return ready;
     return ready.then(() => nativeFooter(info, foot));
   }
@@ -404,7 +427,8 @@
   function preparePageFooter() {
     const target = document.querySelector('.ws-sheet') || document.body;
     const credit = document.body.dataset.docCredit || '';
-    pageFooterReady = printFooter(target, footerInfo({ credit }));
+    // a tool's page prints what its user made (groups, a drawing): not a document Lemonmath wrote
+    pageFooterReady = printFooter(target, footerInfo({ credit, teacher: Boolean(document.querySelector('.tl-page')) }));
     return pageFooterReady;
   }
 

@@ -3,9 +3,8 @@
 Printable guide for parents, "Đồng hành cùng con học Toán" / "Maths at home with your child" (13/12/2026).
 
 Writes assets/guides/cam-nang-dong-hanh-cung-con-hoc-toan.pdf (vi) and assets/guides/parents-guide-to-maths-at-home.pdf (en):
-4 A4 pages each (2 sheets printed on both sides), footer on odd pages "Step by step", on even pages
-"Học với lòng hăng say và niềm phấn khởi" / "Study with passion and excitement", with a QR code and the link of the page
-the guide is downloaded from (20/12/2026).
+4 A4 pages each (2 sheets printed on both sides). Every page has the footer of Lemonmath's own documents (22/12/2026): the
+link of the page the guide is downloaded from, "Biên soạn bởi Lemonmath", the page number and a QR code.
 
 Needs reportlab and the Be Vietnam Pro TTF files (OFL, github.com/google/fonts, ofl/bevietnampro):
     python3 tools/guide/make_guide.py <folder with BeVietnamPro-Regular/-Bold/-SemiBold/-Italic/-ExtraBold.ttf>
@@ -37,9 +36,10 @@ LINE = colors.HexColor('#E6D98F')
 
 GREEN = colors.HexColor('#2F6B4A')
 PAGE = {'vi': 'https://lemonmath.com/vi/phu-huynh/', 'en': 'https://lemonmath.com/parents/'}   # where the guide is downloaded
+GREY = colors.HexColor('#777777')
 FOOT = {
-    'vi': ('Step by step', 'Học với lòng hăng say và niềm phấn khởi', 'Trang'),
-    'en': ('Step by step', 'Study with passion and excitement', 'Page'),
+    'vi': ('Lời giải và tài liệu cùng chủ đề: ', 'Biên soạn bởi Lemonmath'),
+    'en': ('Solutions and more on this topic: ', 'Prepared by Lemonmath'),
 }
 
 
@@ -301,34 +301,24 @@ def story(lang):
 
 
 def build(lang, outfile):
-    first, second, word = FOOT[lang]
     link = PAGE[lang]
-    prompt = 'Lời giải và tài liệu cùng chủ đề: ' if lang == 'vi' else 'Solutions and more on this topic: '
+    prompt, own = FOOT[lang]
 
+    # Chân trang của tài liệu Lemonmath biên soạn, mọi trang (22/12/2026): lời mời kèm link, "Biên soạn bởi Lemonmath", số trang, mã QR 9 mm
     def footer(canvas, doc):
         canvas.saveState()
-        n = canvas.getPageNumber()
-        canvas.setStrokeColor(LEMON)
-        canvas.setLineWidth(1.6)
-        canvas.line(18 * mm, 14 * mm, 192 * mm, 14 * mm)
-        canvas.setFont('BVP-SB', 8.2)
-        canvas.setFillColor(INK)
-        canvas.drawString(18 * mm, 9.5 * mm, 'lemonmath.com')
-        canvas.setFont('BVP-I', 8.2)
-        canvas.setFillColor(AMBER)
-        canvas.drawCentredString(98 * mm, 9.5 * mm, first if n % 2 == 1 else second)
-        canvas.setFont('BVP', 8.2)
-        canvas.setFillColor(MUTED)
-        canvas.drawRightString((179 if n == 4 else 192) * mm, 9.5 * mm, '%s %d/4' % (word, n))
-        # Chân trang mã QR, bản nhẹ (21/12/2026): lời mời, link và mã QR khoảng 1 cm chỉ ở trang cuối
-        if n == 4:
-            canvas.setFont('BVP', 6.8)
-            canvas.drawString(18 * mm, 5 * mm, prompt)
-            x = 18 * mm + pdfmetrics.stringWidth(prompt, 'BVP', 6.8)
-            canvas.setFillColor(GREEN)
-            canvas.drawString(x, 5 * mm, link.replace('https://', '').rstrip('/'))
-            renderPDF.draw(qr_code(link, 10 * mm), canvas, 182 * mm, 3 * mm)
-            canvas.linkURL(link, (18 * mm, 2 * mm, 192 * mm, 14 * mm), relative=0)
+        canvas.setStrokeColor(colors.HexColor('#DDDDDD'))
+        canvas.setLineWidth(0.4)
+        canvas.line(18 * mm, 13 * mm, 192 * mm, 13 * mm)
+        canvas.setFont('BVP', 6.8)
+        canvas.setFillColor(GREY)
+        canvas.drawString(18 * mm, 8.8 * mm, prompt)
+        canvas.drawString(18 * mm, 5.4 * mm, own)
+        canvas.drawRightString(180.5 * mm, 7 * mm, '%d/4' % canvas.getPageNumber())
+        canvas.setFillColor(GREEN)
+        canvas.drawString(18 * mm + pdfmetrics.stringWidth(prompt, 'BVP', 6.8), 8.8 * mm, link.replace('https://', '').rstrip('/'))
+        renderPDF.draw(qr_code(link, 9 * mm), canvas, 183 * mm, 3.4 * mm)
+        canvas.linkURL(link, (18 * mm, 3 * mm, 192 * mm, 13 * mm), relative=0)
         canvas.restoreState()
 
     doc = BaseDocTemplate(outfile, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=14 * mm, bottomMargin=18 * mm,

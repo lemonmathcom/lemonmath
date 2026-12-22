@@ -154,8 +154,8 @@ function offline(lang) {
   const {title,body}=render(lang);
   const asset = ext => fs.readFileSync(path.join(__dirname,'../assets/core-skills.'+ext),'utf8');
   // printed sheets carry the QR footer of the online page (works offline: the footer is inside this file)
-  const footer = require('./print-footer').printFooterCss('https://lemonmath.com/' + dir(lang) + '/', lang);
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} · Lemonmath</title><style>body{margin:0;padding:16px;background:#f8faf8;color:#183531;font:17px/1.55 system-ui}${asset('css')}${footer}</style></head><body>${body}<script>${asset('js')}</script></body></html>`;
+  const footer = require('./print-footer').printFooter('https://lemonmath.com/' + dir(lang) + '/', lang);
+  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} · Lemonmath</title><style>body{margin:0;padding:16px;background:#f8faf8;color:#183531;font:17px/1.55 system-ui}${asset('css')}${footer.css}</style></head><body>${body}${footer.html}<script>${asset('js')}</script></body></html>`;
 }
 function write({lang,lessons,lessonDir,relDir,other,put,shell}) {
   const d=dir(lang), alt=dir(other(lang));

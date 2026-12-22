@@ -4,7 +4,7 @@
   python3 -m http.server 8125 --directory /tmp/lm-dist &
   CHROME=$(command -v google-chrome) python3 tools/test/footer-shots.py http://localhost:8125 /tmp/anh
 
-Kiểm: bài học, phiếu của Thư viện, bản ngoại tuyến 12 kĩ năng, trang Ý nghĩa các bước tiến in ra có chân trang QR đọc
+Kiểm: bài học, cẩm nang, phiếu Lemonmath soạn có chân trang đầy đủ ở MỌI trang (22/12/2026); phiếu có nguồn của Thư viện, bản ngoại tuyến 12 kĩ năng, trang Ý nghĩa các bước tiến in ra có chân trang QR đọc
 được và không còn ô bỏ chân trang; công cụ Tạo đề của giáo viên có ô bỏ chân trang, tiêu đề tự đặt hiện trên đề, PDF tải
 về có QR, bỏ ô thì đề không còn chân trang. Ảnh và ket-qua.txt ghi vào thư mục thứ hai.
 Cần Playwright, Chrome, pymupdf, zxing-cpp, Pillow.
@@ -74,6 +74,25 @@ def other_pages(pdf, name, what):
         check(not qr1 and lemon(pdf, 0), f'{what}: trang 1/{n} chỉ có logo quả chanh, không có QR {qr1}')
 
 
+def every_page(pdf, what):
+    """A document Lemonmath wrote (22/12/2026): the whole footer on every page: the note, "2/5", a QR code and its link."""
+    doc = pymupdf.open(pdf)
+    lacking = []
+    for i, p in enumerate(doc):
+        big = p.get_pixmap(dpi=300)
+        qr = [r.text for r in zxingcpp.read_barcodes(Image.frombytes('RGB', (big.width, big.height), big.samples)) if 'lemonmath.com' in r.text]
+        note = p.search_for('Biên soạn bởi Lemonmath') or p.search_for('Prepared by Lemonmath')
+        number = [w for w in p.get_text('words') if w[4] == f'{i + 1}/{doc.page_count}' and w[1] > p.rect.height - 40]
+        seen = False
+        if number:
+            pix = p.get_pixmap(dpi=200, clip=pymupdf.Rect(number[-1][:4]), colorspace=pymupdf.csGRAY)
+            seen = min(pix.samples) < 170          # really painted, not hidden under a background
+        link = any('lemonmath.com' in (l.get('uri') or '') and l['from'].y0 > p.rect.height - 45 for l in p.get_links())
+        if not (qr and note and seen and link):
+            lacking.append(i + 1)
+    check(not lacking, f'{what}: chân trang đầy đủ ở cả {doc.page_count} trang' + (f', thiếu ở trang {lacking}' if lacking else ''))
+
+
 def printed(page, name, wait=0):
     page.evaluate('window.print = function () {}')
     if wait:
@@ -99,7 +118,11 @@ with sync_playwright() as pw:
     pdf = printed(page, '1-bai-hoc', 800)
     qr, n = foot(pdf, '1-bai-hoc-chan-trang')
     check(any(q.startswith('https://lemonmath.com/vi/lop-10/') for q in qr), f'bài học {url}: in ra, trang cuối có QR {qr}')
-    other_pages(pdf, '1-bai-hoc', 'bài học')
+    every_page(pdf, 'bài học')
+    for i, path in enumerate(('/vi/cam-nang/duong-tron-lop-9/', '/vi/tai-lieu/phieu-on-tong-hop-toan-lop-3/',
+                              '/vi/lop-2/g2-flat-shapes/points-lines-curves/phieu-tu-hoc/')):
+        page.goto(SITE + path)
+        every_page(printed(page, f'1-cua-lemonmath-{i + 1}', 800), path)
 
     # 2. a paper of the library
     page.goto(SITE + '/vi/tai-lieu/de-hsg-toan-10-trieu-son-4/')
@@ -116,7 +139,7 @@ with sync_playwright() as pw:
         pdf = printed(page, name)
         qr, n = foot(pdf, name + '-chan-trang')
         check(any('lemonmath.com' in q for q in qr), f'{path}: in ra, trang cuối có QR {qr}')
-        other_pages(pdf, name, path)
+        every_page(pdf, path)
 
     # 4. the teachers' test builder: own title, footer on by default, can be switched off
     page.goto(SITE + '/vi/giao-vien/#tq-app')

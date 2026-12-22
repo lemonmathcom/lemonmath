@@ -3,8 +3,7 @@
  * Chân trang khi in cho các trang dựng riêng, không qua shell() của build.js (20/12/2026, chủ dự án: "mọi tài liệu tải về,
  * xuất ra từ trang web đều có chân trang là mã QR và link tải tài liệu từ lemonmath.com").
  * Trang qua shell() đã có chân trang do assets/document-settings.js vẽ khi in. Các trang dựng riêng (bản ngoại tuyến 12 kĩ
- * năng, trang "Ý nghĩa các bước tiến" của Lịch sử Toán học) không nạp tệp đó, nên chân trang ở đây là CSS @page có sẵn
- * trong trang: quả chanh nhỏ ở góc dưới mỗi trang, và một lần sau dòng cuối: lời mời, đường link, mã QR (21/12/2026).
+ * năng, trang "Ý nghĩa các bước tiến" của Lịch sử Toán học) không nạp tệp đó, nên chân trang có sẵn trong trang.
  * Không cần mạng, không thêm tệp nào cho trang web.
  */
 const QRCode = require('qrcode');
@@ -27,31 +26,28 @@ function qrPath(url) {
   return { d: d.join(''), size: n + 2 * quiet };
 }
 
-/* The footer picture, 188 mm × 10 mm, bản nhẹ (21/12/2026): a hairline, the invitation in small grey text, the link and a QR
- * code about 1 cm wide. It sits once, after the last line of the page. */
-function footerSvg(url, lang = 'vi') {
+/* The footer of a page Lemonmath wrote (22/12/2026, chủ dự án: "áp dụng tại mọi trang của tài liệu biên soạn bởi trang"), on
+ * every printed page: a hairline, "Lời giải và tài liệu cùng chủ đề: <link>", "Biên soạn bởi Lemonmath", the page number
+ * (from the page margin) and a QR code of 9 mm. A real element fixed at the foot of the page, so the link can be clicked in
+ * a saved PDF; the body keeps the room for it at every page break. Browsers that cannot (Safari) print it once, after the
+ * last line. Returns the CSS for <head> and the HTML to put before </body>. */
+function printFooter(url, lang = 'vi') {
   const label = url.replace(/^https:\/\//, '').replace(/\/$/, '');
-  const prompt = lang === 'vi' ? 'Lời giải và tài liệu cùng chủ đề: ' : 'Solutions and more on this topic: ';
+  const [prompt, note] = lang === 'vi' ? ['Lời giải và tài liệu cùng chủ đề: ', 'Biên soạn bởi Lemonmath']
+    : ['Solutions and more on this topic: ', 'Prepared by Lemonmath'];
   const qr = qrPath(url);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="188mm" height="10mm" viewBox="0 0 188 10">` +
-    `<path d="M0 .1H188" stroke="#ddd" stroke-width=".15"/><g font-family="Arial, sans-serif" font-size="2.3" fill="#777">` +
-    `<text x="0" y="5.6">${xml(prompt)}<tspan fill="#2f6b4a">${xml(label)}</tspan></text></g>` +
-    `<g transform="translate(179 .6) scale(${(9 / qr.size).toFixed(5)})"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/>` +
-    `<path d="${qr.d}" fill="#333"/></g></svg>`;
+  const css = '.lm-pf{display:none}@page{size:A4;margin-top:7mm;margin-bottom:9mm}@media print{' +
+    '.lm-pf{display:grid;grid-template-columns:minmax(0,1fr) 9mm;align-items:center;gap:15mm;box-sizing:border-box;height:10mm;margin:4mm 0 0;' +
+    'border-top:.15mm solid #ddd;color:#777;print-color-adjust:exact;-webkit-print-color-adjust:exact;font:6.5pt/1.25 Arial,sans-serif;text-align:left;break-inside:avoid}' +
+    '.lm-pf a{color:#2f6b4a;text-decoration:none}.lm-pf svg{display:block;width:9mm;height:9mm}' +
+    '@supports (box-decoration-break:clone){body{background:none!important;padding-top:2mm!important;padding-bottom:12mm!important;box-decoration-break:clone}' +
+    '.lm-pf{position:fixed;left:0;right:0;bottom:0;margin:0;z-index:9}}}' +
+    '@supports (box-decoration-break:clone){@page{margin-top:5mm;margin-bottom:3mm;@bottom-right{content:counter(page) "/" counter(pages);box-sizing:border-box;' +
+    'height:10mm;margin-top:-10mm;padding-right:11mm;text-align:right;vertical-align:middle;font:6.5pt Arial,sans-serif;color:#777;print-color-adjust:exact}}}';
+  const html = `<div class="lm-pf"><div>${prompt}<a href="${xml(url)}">${xml(label)}</a><br>${note}</div>` +
+    `<a href="${xml(url)}"><svg viewBox="0 0 ${qr.size} ${qr.size}" role="img" aria-label="QR Lemonmath"><rect width="${qr.size}" height="${qr.size}" fill="#fff"/>` +
+    `<path d="${qr.d}" fill="#333"/></svg></a></div>`;
+  return { css, html };
 }
 
-/* The small yellow lemon (the same picture as at the foot of the site), 5 mm. */
-function lemonSvg() {
-  const svg = require('fs').readFileSync(require('path').join(__dirname, 'footer', 'lemon.svg'), 'utf8');
-  return svg.replace('<svg ', '<svg width="5mm" height="5mm" ');
-}
-
-/* CSS for a standalone page: every printed page has the lemon in the bottom corner, and the QR footer comes once after the
- * last line (browsers with @page margin boxes show the lemon; the footer after the text prints everywhere). */
-function printFooterCss(url, lang = 'vi') {
-  const data = (svg) => `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
-  return `@page{margin-top:7mm;margin-bottom:9mm;@bottom-left{content:${data(lemonSvg())};vertical-align:middle;text-align:left}}` +
-    `@media print{body::after{content:${data(footerSvg(url, lang))};display:block;margin-top:4mm;break-inside:avoid}}`;
-}
-
-module.exports = { footerSvg, printFooterCss, qrPath };
+module.exports = { printFooter, qrPath };

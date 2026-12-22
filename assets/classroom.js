@@ -1027,7 +1027,7 @@
     }).join('');
     d.body.appendChild(box); d.documentElement.classList.add('cr-printing');
     var tools = window.lmDocument;
-    await tools.printFooter(box, tools.footerInfo({ url: HW }));
+    await tools.printFooter(box, tools.footerInfo({ url: HW, teacher: true }));
     var done = function () { d.documentElement.classList.remove('cr-printing'); box.remove(); window.removeEventListener('afterprint', done); };
     window.addEventListener('afterprint', done);
     setTimeout(function () { window.print(); setTimeout(function () { if (d.documentElement.classList.contains('cr-printing') && !window.matchMedia('print').matches) done(); }, 1500); }, 50);

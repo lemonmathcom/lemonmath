@@ -2051,7 +2051,7 @@
     const { questions, draft } = worksheet;
     const hash = previewQrHash(worksheet, mode);
     const documentTools = window.lmDocument;
-    const footer = documentTools.footerOn(true) ? documentTools.footerInfo() : null;
+    const footer = documentTools.footerOn(true) ? documentTools.footerInfo({ teacher: true }) : null;
     const run = new AbortController();
     pendingPdf = run;
     for (const button of pdfExportButtons) button.disabled = true;
@@ -2128,7 +2128,7 @@
     document.body.classList.add('qb-printing');
     drawMath(sheet);
     const tools = window.lmDocument;
-    await tools.printFooter(sheet, tools.footerOn(true) ? tools.footerInfo() : null);
+    await tools.printFooter(sheet, tools.footerOn(true) ? tools.footerInfo({ teacher: true }) : null);
     window.addEventListener('beforeprint', () => layoutWorksheet(sheet), { once: true });
     window.addEventListener('afterprint', () => {
       sheet.remove();

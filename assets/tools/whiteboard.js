@@ -2381,7 +2381,7 @@ function wbUI(root, WB) {
           }).catch(function () { status(S.pdfFail); });
         } else if (a === 'pdf') {
           status(S.making, true);
-          var footer = documentTools.settings().footer && documentTools.footerInfo();
+          var footer = documentTools.settings().footer && documentTools.footerInfo({ teacher: true });
           Promise.all([loadPdf(), allPages()]).then(async function (res) {
             var PDF = res[0], pages = res[1], doc = null;
             pages.forEach(function (c, i) {
@@ -2394,7 +2394,7 @@ function wbUI(root, WB) {
           }).catch(function (e) { if (root.console) console.error(e); status(S.pdfFail); });
         } else if (a === 'print') {
           status(S.making, true);
-          var printFooter = documentTools.settings().footer && documentTools.footerInfo();
+          var printFooter = documentTools.settings().footer && documentTools.footerInfo({ teacher: true });
           allPages().then(async function (pages) {
             var land = pages.filter(function (c) { return c.width > c.height; }).length * 2 >= pages.length;
             var f = d.createElement('iframe');

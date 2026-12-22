@@ -199,7 +199,7 @@
     var kind = options.kind || 'test';
     var host = el('div', 'lp-host'); host.setAttribute('aria-hidden', 'true'); d.body.appendChild(host);
     var documentTools = window.lmDocument;
-    var info = (options.teacher ? settings.teacherFooter : true) && documentTools.footerInfo({ credit: options.credit, url: options.url, language: language });
+    var info = (options.teacher ? settings.teacherFooter : true) && documentTools.footerInfo({ credit: options.credit, url: options.url, language: language, teacher: options.teacher });
     var col = newPage(host, kind), stage = col.firstChild;
     col.style.height = 'auto'; stage.style.height = 'auto';             // a staging column as wide as a page: draw the maths, load the fonts
     var nodes = docs.map(function (doc) {

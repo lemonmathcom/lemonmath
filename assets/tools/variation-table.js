@@ -355,7 +355,7 @@ function vtUI(root, V) {
       root.navigator.clipboard.write([new root.ClipboardItem({ 'image/png': png() })]).then(function () { say(S.copied); }, function () { png().then(function (b) { save(b, S.file + '.png'); say(S.noCopy); }); });
     });
     $('vt-pdf').onclick = whenReady(async function () {
-      var info = documentTools.settings().footer && documentTools.footerInfo();
+      var info = documentTools.settings().footer && documentTools.footerInfo({ teacher: true });
       try {
         var width = Math.min((doc.w + 4) * 25.4 / 96, 181.68);
         var [c, libraries] = await Promise.all([canvas(4), documentTools.pdfLibraries()]);
@@ -370,7 +370,7 @@ function vtUI(root, V) {
       }
     });
     $('vt-print').onclick = whenReady(async function () {
-      var info = documentTools.settings().footer && documentTools.footerInfo();
+      var info = documentTools.settings().footer && documentTools.footerInfo({ teacher: true });
       var f = d.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
       d.body.appendChild(f);
       var w = f.contentWindow; w.document.open();

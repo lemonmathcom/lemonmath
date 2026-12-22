@@ -13,6 +13,12 @@ Kết quả ghi ở data/kho-chan-trang-qr.json: { "<địa chỉ tệp>": { "b"
 và "loi": { "<địa chỉ>": lí do } cho tệp không gắn được (Word .doc cũ, tệp có mật khẩu, tệp hỏng…). Tệp mới đưa lên kho
 sau này có link trên trang thì được gắn ở lượt chạy sau.
 
+22/12/2026, chủ dự án: "tất cả các phiếu, chuyên đề, cẩm nang… tài liệu biên soạn bởi lemonmath", "áp dụng tại mọi trang":
+tài liệu Lemonmath biên soạn (data/library.json, trừ loại "de-thi" là đề của trường) có chân trang đầy đủ ở mọi trang với dòng
+"Biên soạn bởi Lemonmath"; mã QR mở lemonmath.com/d/<mã>, nơi tải tài liệu kèm đáp án. Các tệp này được làm trước, ghi "bs": 1
+ở data/kho-chan-trang-qr.json; phiên bản mới của PDF ghi ở data/library-footer-versions.json để bản xem nhanh không dùng bản cũ.
+Bản Word cùng tên (đề cương) cũng được gắn. Đề, tài liệu gốc của trường và người khác giữ bản nhẹ ở trang cuối.
+
     python3 tools/footer/kho_qr.py dist --so 300            # gắn chân trang cho 300 tệp tiếp theo, tải lên R2
     python3 tools/footer/kho_qr.py dist --thu 12            # chạy thử 12 tệp: ảnh trước/sau ở bao-cao/, không tải lên
     python3 tools/footer/kho_qr.py dist --dem               # chỉ đếm còn bao nhiêu tệp
@@ -20,6 +26,7 @@ Cần CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID và wrangler (npm ci --prefix 
 """
 import argparse
 import collections
+import hashlib
 import json
 import os
 import re
@@ -35,6 +42,7 @@ from qr_footer import pdf_has_qr, stamp  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 STATE = ROOT / 'data' / 'kho-chan-trang-qr.json'
+VERSIONS = ROOT / 'data' / 'library-footer-versions.json'
 BUCKETS = {'tai-lieu.lemonmath.com': 'lemonmath-assets', 'kho-goc.lemonmath.com': 'lemonmath-tailieu'}
 LINK = re.compile(r'https://(?:tai-lieu|kho-goc)\.lemonmath\.com/[^\s"\'<>?#\\]+?\.(?:pdf|docx|doc)(?=[?#"\'<>\s\\]|$)', re.I)
 MIME = {'pdf': 'application/pdf', 'docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}
@@ -75,6 +83,21 @@ def catalogue(dist):
         # a list that shifts as documents are added), then the page with the fewest documents (the most specific)
         cands = sorted(pages.get(f, ()), key=lambda u: ('/vi/' not in u, bool(re.search(r'/trang-\d+/$', u)), count[u], len(u), u))
         out[f] = cands[0] if cands else SITE + 'vi/tai-lieu/'
+    return out
+
+
+def own_documents():
+    """{file url: lemonmath.com/d/<code>} of the documents Lemonmath wrote, with the Word copies of the revision guides."""
+    out = {}
+    for row in json.loads((ROOT / 'data' / 'library.json').read_text('utf8')):
+        if row['loai'] == 'de-thi' or 'Trường ' in row['tieu_de']:   # a school's exam or revision guide
+            continue
+        for key in ('tep_pdf', 'tep_loi_giai'):
+            if row.get(key):
+                url = 'https://tai-lieu.lemonmath.com/' + row[key]
+                out[url] = SITE + 'd/' + row['ma']
+                if row['loai'] == 'de-cuong':
+                    out[url[:-4] + '.docx'] = SITE + 'd/' + row['ma']
     return out
 
 
@@ -176,9 +199,15 @@ def main():
     ap.add_argument('--phut', type=float, default=100, help='dừng sau ngần này phút')
     ap.add_argument('--khong-giu', action='store_true', help='không giữ bản cũ ở _truoc-chan-trang-qr/')
     a = ap.parse_args()
-    files = catalogue(a.dist)
+    own = own_documents()
+    files = {**catalogue(a.dist), **own}
     state = load_state()
-    todo = [f for f in sorted(files) if f not in state['xong'] and f not in state['loi']]
+
+    def left_to_do():
+        ours = [f for f in sorted(own) if not state['xong'].get(f, {}).get('bs') and f not in state['loi']]
+        return ours + [f for f in sorted(files) if f not in own and f not in state['xong'] and f not in state['loi']]
+
+    todo = left_to_do()
     print(f'{len(files)} tài liệu trên kho R2 có link trên trang; đã gắn {len(state["xong"])}, '
           f'không gắn được {len(state["loi"])}, còn {len(todo)}', flush=True)
     if a.dem:
@@ -215,16 +244,19 @@ def main():
             src = os.path.join(tmp, 'goc.' + kind)
             try:
                 code, size = fetch(f, src)
+                if code == 404 and f in own and kind == 'docx':
+                    state['xong'][f] = {'b': 0, 't': 'không có bản Word', 'bs': 1}
+                    continue
                 if code != 200:
                     print(f'  [{i}] bỏ qua lần này ({code}): {f}', flush=True)
                     continue
                 data = Path(src).read_bytes()
-                if kind == 'pdf' and pdf_has_qr(data):
-                    state['xong'][f] = {'b': len(data), 't': 'có sẵn'}
+                if kind == 'pdf' and pdf_has_qr(data, own=f in own):
+                    state['xong'][f] = {'b': len(data), 't': 'có sẵn', **({'bs': 1} if f in own else {})}
                     print(f'  [{i}] đã có chân trang QR: {f}', flush=True)
                     continue
-                out, rep = stamp(data, kind, page, lang, last_only=True)
-                if kind == 'docx' and pages_of_docx(out) > pages_of_docx(data):
+                out, rep = stamp(data, kind, page, lang, last_only=True, own=f in own)
+                if kind == 'docx' and f not in own and pages_of_docx(out) > pages_of_docx(data):
                     # the footer after the last line would start a page of its own: float it in the bottom margin
                     out, rep = stamp(data, kind, page, lang, last_only='float')
             except Exception as e:      # noqa: BLE001 (one bad file must not stop the run)
@@ -252,18 +284,23 @@ def main():
             try:
                 if not a.khong_giu:
                     wrangler('put', f'{bucket}/{BACKUP}{key}', '--file', src, '--content-type', MIME[kind])
-                wrangler('put', f'{bucket}/{key}', '--file', dst, '--content-type', MIME[kind])
+                wrangler('put', f'{bucket}/{key}', '--file', dst, '--content-type', MIME[kind],
+                         *(('--cache-control', 'no-store') if f in own else ()))
             except Exception as e:      # noqa: BLE001
                 print(f'  [{i}] tải lên lỗi, để lượt sau: {f}: {str(e)[:200]}', flush=True)
                 continue
-            state['xong'][f] = {'b': len(out), 't': page}
+            state['xong'][f] = {'b': len(out), 't': page, **({'bs': 1} if f in own else {})}
+            if f in own and kind == 'pdf':
+                versions = json.loads(VERSIONS.read_text('utf8'))
+                versions[key] = hashlib.sha256(out).hexdigest()[:8]
+                VERSIONS.write_text(json.dumps(versions, ensure_ascii=False, indent=2) + '\n', 'utf8')
             done += 1
             print(f'  [{i}] xong: {f} -> {page} {rep}', flush=True)
             if done % 25 == 0:
                 save_state(state)
     if not a.thu:
         save_state(state)
-    left = sum(1 for f in files if f not in state['xong'] and f not in state['loi'])
+    left = len(left_to_do())
     print(f'lượt này gắn {done} tệp; còn {left}', flush=True)
 
 

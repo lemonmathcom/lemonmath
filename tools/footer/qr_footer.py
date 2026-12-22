@@ -30,8 +30,8 @@ FONTS = ['/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', '/usr/share/fonts/tr
 FONTS_BOLD = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/truetype/freefont/FreeSansBold.ttf',
               '/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf', r'C:\Windows\Fonts\arialbd.ttf']
 TEXT = {
-    'vi': {'prompt': 'Lời giải và tài liệu cùng chủ đề:', 'page': 'Trang', 'source': 'Nguồn'},
-    'en': {'prompt': 'Solutions and more on this topic:', 'page': 'Page', 'source': 'Source'},
+    'vi': {'prompt': 'Lời giải và tài liệu cùng chủ đề:', 'page': 'Trang', 'source': 'Nguồn', 'own': 'Biên soạn bởi Lemonmath'},
+    'en': {'prompt': 'Solutions and more on this topic:', 'page': 'Page', 'source': 'Source', 'own': 'Prepared by Lemonmath'},
 }
 GREEN, GREY, INK = (0.18, 0.42, 0.29), (0.33, 0.33, 0.33), (0.13, 0.13, 0.14)
 BAND = 30          # room the QR footer needs at the foot of a page (≈ 10.5 mm; 21/12/2026: as compact as it reads)
@@ -43,6 +43,10 @@ LIGHT = (0.47, 0.47, 0.47)
 # 22/12/2026, chủ dự án chọn "đậm thêm một chút" để in máy kém vẫn đọc được (vẫn nhạt hơn chân trang trên trang)
 SOFT_TEXT, SOFT_LINK, SOFT_QR = (0.52, 0.52, 0.52), (0.31, 0.54, 0.41), '#6b6b6b'
 MARK = 'lemonmath.com chan-trang-qr 6'   # PDF producer of a stamped file (keywords: its link)
+# 22/12/2026, chủ dự án: "tất cả các phiếu, chuyên đề, cẩm nang… tài liệu biên soạn bởi lemonmath đều có chân trang…",
+# "áp dụng tại mọi trang của tài liệu biên soạn bởi trang": own=True puts the invitation with the link, "Biên soạn bởi
+# Lemonmath", the page number and the QR code on every page. Never for a school's or another author's paper.
+MARK_OWN = 'lemonmath.com chan-trang-qr 7 bien soan'
 
 
 def first_font(paths):
@@ -108,7 +112,46 @@ def content_bottom(page):
     return low
 
 
-def remove_old_footer(page):
+OLD_NUMBER = r'[\d\s/|·.-]+|(Trang|Page)\s*\d+\s*/\s*\d+'
+# lines of the footers Lemonmath printed on its own documents before 22/12/2026 (own=True only)
+OLD_OWN = OLD_NUMBER + (r'|(Trang|Page)\s*\d+(\s*\|\s*\d*)?|(Trang|Page)\s*\d+\s*/\s*\d+\s*[–-]\s*(Mã đề|Test code)\s*\w+|Step by step'
+                        r'|Học với lòng hăng say và niềm phấn khởi|Study with passion and excitement|ĐÁP ÁN VÀ LỜI GIẢI|\w')
+
+
+def grey_rows(page, clip, zoom=2):
+    """The rows of a strip of the page as grey values (one bytes object per pixel row)."""
+    import pymupdf
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), clip=clip, colorspace=pymupdf.csGRAY)
+    return [pix.samples[i * pix.stride:i * pix.stride + pix.width] for i in range(pix.height)]
+
+
+def drawn_rule_above(page, top):
+    """On a page that is one picture, the rule of the old footer is part of the picture: a thin line across the page with
+    nothing between it and the footer text. Returns the height from which the strip can be cleared."""
+    import pymupdf
+    rows = grey_rows(page, pymupdf.Rect(0, top - 40, page.rect.width, top - 1))
+    dark = [sum(v < 240 for v in row) / max(1, len(row)) for row in rows]
+    for i in range(len(rows) - 1, -1, -1):
+        if dark[i] > 0.6:
+            first = i
+            while first and dark[first - 1] > 0.6:
+                first -= 1
+            return top - 40 + first / 2 - 2 if i - first < 5 else top
+        if dark[i] > 0:
+            return top                                       # text or a figure first: leave everything above the footer
+    return top
+
+
+def drawn_bottom(page):
+    """Lowest painted row of a page that is one picture."""
+    rows = grey_rows(page, page.rect)
+    for i in range(len(rows) - 1, -1, -1):
+        if any(v < 235 for v in rows[i]):
+            return (i + 1) / 2
+    return 0
+
+
+def remove_old_footer(page, own=False):
     """An older Lemonmath footer at the foot of the page ("Tải miễn phí tại lemonmath.com · Trang i/n" of the cleaning tool,
     "lemonmath.com / Luyện tập … 02 / 42", a bare link line): its text, the page number beside it and the rule above it
     are taken out, so the new footer is not doubled. Text of the document itself is never touched."""
@@ -123,14 +166,19 @@ def remove_old_footer(page):
     marks = [r for r, t in lines if 'lemonmath' in t.lower()]
     if not marks:
         return 0
+    number = OLD_OWN if own else OLD_NUMBER
+    if own:                                                 # the test code printed beside the old page number stays
+        code = [m.group(1) for _, t in lines for m in [re.search(r'((?:Mã đề|Test code)\s*\w+)\s*$', t)] if m]
+        if code:
+            page.parent._lemon_code = code[0]
     for _, t in lines:                                      # "Trường THCS … · Tải miễn phí tại lemonmath.com · Trang 1/3"
         m = re.search(r'lemonmath\.com/d/[A-Za-z0-9]{4,12}\b', t)
         if m and not getattr(page.parent, '_lemon_link', ''):
             page.parent._lemon_link = 'https://' + m.group(0)
         if 'lemonmath' in t.lower():
             page.parent._lemon_credit = better_credit(getattr(page.parent, '_lemon_credit', ''), credit_of(t))
-    kill = [r for r, t in lines if any(abs(r.y0 - m.y0) < 9 for m in marks) and
-            ('lemonmath' in t.lower() or re.fullmatch(r'[\d\s/|·.-]+|(Trang|Page)\s*\d+\s*/\s*\d+', t))]
+    kill = [r for r, t in lines if any(abs(r.y0 - m.y0) < (24 if own else 9) for m in marks) and
+            ('lemonmath' in t.lower() or re.fullmatch(number, t))]
     top = min(r.y0 for r in kill)
     # small pictures of the old footer (logo, an older QR code) sitting in the same strip
     for info in page.get_image_info():
@@ -139,13 +187,16 @@ def remove_old_footer(page):
             top = min(top, r.y0)
         elif r.y0 > h - 80 and r.height < 50 and r.width > 0.6 * w:
             top = min(top, r.y0)                             # an older footer drawn as one picture across the page
-    for d in page.get_drawings():
-        r = d['rect']
-        if r.y0 > h - 70 and r.height < 60 and r.width < 80 and r.y1 > top - 4 and d.get('fill') is not None:
-            top = min(top, r.y0)                             # an older QR code drawn as squares
+    squares = [d['rect'] for d in page.get_drawings() if d.get('fill') is not None and d['rect'].y0 > h - 70 and
+               d['rect'].height < 60 and d['rect'].width < 80]
+    for r in sorted(squares, key=lambda r: -r.y0):           # an older QR code drawn as squares, from its lowest row up
+        if r.y1 > top - 4:                                   # (22/12/2026: its top row used to stay on the page)
+            top = min(top, r.y0)
+    if own:
+        top = drawn_rule_above(page, top)
     strip = pymupdf.Rect(0, top - 1, w, h)
     others = [t for r, t in lines if r.intersects(strip) and not any(r == k for k in kill)]
-    if all(re.fullmatch(r'[\d\s/|·.-]+|(Trang|Page)\s*\d+\s*/\s*\d+', t) for t in others):   # nothing but the old footer down there: clear the strip
+    if all(re.fullmatch(number, t) for t in others):   # nothing but the old footer down there: clear the strip
         page.add_redact_annot(strip, fill=False)
         for d in page.get_drawings():                        # and the rule just above it
             r = d['rect']
@@ -169,6 +220,44 @@ def fit(font, text, size, width):
     while text and font.text_length(text, fontsize=size) > width:
         text = text[:-2].rstrip() + '…' if len(text) > 2 else ''
     return text
+
+
+def own_note(lang, credit=''):
+    """"Biên soạn bởi Lemonmath". A sheet Lemonmath put together from questions of several schools, each named beside its
+    question, keeps saying so. A document of one school or author raises: it is not ours to sign."""
+    note = TEXT[lang]['own']
+    if re.search(r'ghi cạnh từng câu', credit):
+        return note + ' · Nguồn câu hỏi ghi cạnh từng câu'
+    if re.match(r'(Nguồn|Source)\s*:', credit):
+        raise ValueError('chân trang cũ ghi "' + credit[:80] + '": không phải tài liệu Lemonmath biên soạn')
+    return note
+
+
+def draw_own_footer(page, url, png, n, total, note, lang, fonts, code=''):
+    """The footer of a document Lemonmath wrote, on every page (22/12/2026, the owner's picture): a hairline; "Lời giải và
+    tài liệu cùng chủ đề: <link>" over "Biên soạn bởi Lemonmath"; the page number and the QR code on the right."""
+    import pymupdf
+    t, font = TEXT[lang], fonts[0]
+    w, h = page.rect.width, page.rect.height
+    left, right = 28, w - 28
+    top = h - BAND + 2
+    page.draw_line((left, top), (right, top), color=(0.87, 0.87, 0.87), width=0.4)
+    qr = pymupdf.Rect(right - QR, h - QR - 2, right, h - 2)
+    page.insert_image(qr, stream=png)
+    number = f'{n}/{total}' + (f' · {code}' if code else '')
+    text_right = qr.x0 - 6 - font.text_length(number, fontsize=6.5)
+    prompt = t['prompt'] + ' '
+    pw = font.text_length(prompt, fontsize=6.5)
+    size = min(6.5, 6.5 * (text_right - 8 - left - pw) / max(1, font.text_length(label_of(url), fontsize=6.5)))
+    tw = pymupdf.TextWriter(page.rect)
+    tw.append((left, top + 11.5), prompt, font=font, fontsize=6.5)
+    tw.append((left, top + 20), note, font=font, fontsize=6.5)
+    tw.append((text_right, top + 16), number, font=font, fontsize=6.5)
+    tw.write_text(page, color=LIGHT)
+    tw = pymupdf.TextWriter(page.rect)
+    tw.append((left + pw, top + 11.5), label_of(url), font=font, fontsize=size)
+    tw.write_text(page, color=GREEN)
+    page.insert_link({'kind': pymupdf.LINK_URI, 'from': pymupdf.Rect(left, top + 2, right, h - 1), 'uri': url})
 
 
 def draw_footer(page, url, png, n, total, lang, source, fonts, full, soft=False):
@@ -229,10 +318,12 @@ def qr_pages(rooms):
     return {len(rooms) - 1} if rooms and rooms[-1] >= BAND + 2 else None
 
 
-def stamp_pdf(data, url, lang='vi', source='', logo=True):
+def stamp_pdf(data, url, lang='vi', source='', logo=True, own=False):
     """Returns (new PDF bytes, report). Nothing is shrunk unless the last page has no room for the QR code. When the old
     Lemonmath footer linked to the file itself (lemonmath.com/d/…), that link is kept for the QR code. logo=False (original
-    papers on the library, 21/12/2026: "chỉ gắn chân trang nhẹ, gọn ở trang cuối"): the other pages get nothing at all."""
+    papers on the library, 21/12/2026: "chỉ gắn chân trang nhẹ, gọn ở trang cuối"): the other pages get nothing at all.
+    own=True (documents Lemonmath wrote, 22/12/2026): the whole footer on every page; a file whose old footer names a source
+    ("Nguồn: Trường …") is refused, it is not ours to sign."""
     import pymupdf
     given = url
     src = pymupdf.open(stream=data, filetype='pdf')
@@ -243,41 +334,50 @@ def stamp_pdf(data, url, lang='vi', source='', logo=True):
     before = [collections.Counter(p.get_text().split()) for p in src]
     report = collections.Counter()
     removed = []
-    own = ''
+    file_link = ''
     for page in src:
         old = collections.Counter(page.get_text().split())
-        report['dòng chân trang cũ thay bằng chân trang mới'] += remove_old_footer(page)
+        report['dòng chân trang cũ thay bằng chân trang mới'] += remove_old_footer(page, own)
         removed.append(set(old - collections.Counter(page.get_text().split())))
         for lk in page.get_links():                       # an older Lemonmath link at the foot is replaced too
             if 'lemonmath.com' in (lk.get('uri') or '') and lk['from'].y0 > page.rect.height - 60:
-                if not own and OWN_LINK.fullmatch(lk['uri']):
-                    own = lk['uri']                       # the old footer's link to this very file (lemonmath.com/d/…)
+                if not file_link and OWN_LINK.fullmatch(lk['uri']):
+                    file_link = lk['uri']                       # the old footer's link to this very file (lemonmath.com/d/…)
                 page.delete_link(lk)
     source = source or getattr(src, '_lemon_credit', '')    # school or author named on the old footer line
-    url = own or getattr(src, '_lemon_link', '') or url                                        # a link to the file itself beats a link to its page
+    note = own_note(lang, source) if own else ''
+    url = file_link or getattr(src, '_lemon_link', '') or url                                        # a link to the file itself beats a link to its page
     work = pymupdf.open(stream=src.tobytes(), filetype='pdf')
     for page in work:
         if page.rotation:
             page.remove_rotation()
     rooms = [page.rect.height - content_bottom(page) for page in work]
+    if own:                                                 # a page that is one picture: look where the picture ends
+        rooms = [room if room > 0 else page.rect.height - drawn_bottom(page) for room, page in zip(rooms, work)]
     full = qr_pages(rooms)
     shrink = None
     if full is None:
         shrink = work.page_count - 1
         full = {shrink}
+    if own:
+        full = set(range(work.page_count))
+        shrink = {i for i in full if rooms[i] < BAND + 2}
     out = pymupdf.open()
-    png = qr_png(url, fill='black' if logo else SOFT_QR)
+    png = qr_png(url, fill='black' if logo or own else SOFT_QR)
     fonts = (pymupdf.Font(fontfile=first_font(FONTS)), pymupdf.Font(fontfile=first_font(FONTS_BOLD)))
     total = work.page_count
     for i, page in enumerate(work):
         w, h = page.rect.width, page.rect.height
         new = out.new_page(width=w, height=h)
-        if i == shrink:
+        if i == shrink or own and i in shrink:
             new.show_pdf_page(pymupdf.Rect(0, 0, w, h - BAND), work, i)
-            report['trang cuối thu nhỏ một chút để có chỗ cho mã QR'] += 1
+            report['trang thu nhỏ một chút để có chỗ cho chân trang' if own else 'trang cuối thu nhỏ một chút để có chỗ cho mã QR'] += 1
         else:
             new.show_pdf_page(new.rect, work, i)
-        if i in full:
+        if own:
+            draw_own_footer(new, url, png, i + 1, total, note, lang, fonts, getattr(src, '_lemon_code', ''))
+            report['trang có chân trang "Biên soạn bởi Lemonmath"'] += 1
+        elif i in full:
             draw_footer(new, url, png, i + 1, total, lang, source, fonts, True, soft=not logo)
             report['trang có mã QR'] += 1
         elif not logo:
@@ -288,7 +388,7 @@ def stamp_pdf(data, url, lang='vi', source='', logo=True):
         else:
             report['trang không còn chỗ, để nguyên'] += 1
     meta = {k: v for k, v in (src.metadata or {}).items() if v and k in ('title', 'author', 'subject')}
-    meta.update({'creator': 'lemonmath.com', 'producer': MARK, 'keywords': url})
+    meta.update({'creator': 'lemonmath.com', 'producer': MARK_OWN if own else MARK, 'keywords': url})
     out.set_metadata(meta)
     out.subset_fonts()
     result = out.tobytes(garbage=4, deflate=True)
@@ -318,22 +418,23 @@ def check_pdf(data, url, before, total, removed, full):
         assert sum(lost.values()) - old <= max(2, 0.01 * sum(before[i].values())), f'trang {i + 1}: mất chữ'
 
 
-def pdf_has_qr(data, url=None):
+def pdf_has_qr(data, url=None, own=False):
     """True when the file already carries this tool's current footer (for that url). Older Lemonmath footers (a QR code
     on every page, made before 21/12/2026) are not: they are taken off and the light footer is put in their place."""
     import pymupdf
     meta = pymupdf.open(stream=data, filetype='pdf').metadata or {}
-    return meta.get('producer') == MARK and (url is None or meta.get('keywords') == url)
+    return meta.get('producer') == (MARK_OWN if own else MARK) and (url is None or meta.get('keywords') == url)
 
 
 # ================================================================ Word
 W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
 
 
-def stamp_docx(data, url, lang='vi', source='', end=False):
+def stamp_docx(data, url, lang='vi', source='', end=False, own=False):
     """Returns (new .docx bytes, report). Every section gets the footer (first-page and even-page footers too).
     end=True (original papers on the library, 21/12/2026): the light footer once, after the last line of the document,
-    and nothing in the page footers (an older Lemonmath footer line there is still taken off)."""
+    and nothing in the page footers (an older Lemonmath footer line there is still taken off).
+    own=True (documents Lemonmath wrote, 22/12/2026): "Biên soạn bởi Lemonmath" and the page number on every page."""
     import docx
     from docx.enum.table import WD_TABLE_ALIGNMENT
     from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -347,6 +448,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
     grey = (0x85, 0x85, 0x85) if end else (0x77, 0x77, 0x77)     # soft colours for library originals (end)
     green = '4F8A68' if end else '2F6B4A'
     report = collections.Counter()
+    exam_code = ''
 
     def run(p, text, size=8, bold=False, color=(0x55, 0x55, 0x55)):
         r = p.add_run(text)
@@ -379,12 +481,19 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
     def clean(hf):
         # the footer of the document (school, author, page numbers) stays; only an older Lemonmath line is replaced,
         # and the name written on it ("Trường THCS … · Tải miễn phí tại lemonmath.com · Trang") becomes the source line
+        nonlocal exam_code
         credit = ''
         paras = list(hf._element.iter(qn('w:p')))
         texts = [''.join(x.text or '' for x in p.iter(qn('w:t'))) for p in paras]
         ours = [i for i, t in enumerate(texts) if 'lemonmath' in t.lower()]
         for i in [i for i in ours if i >= 0]:
             credit = better_credit(credit, credit_of(texts[i]))
+        if own and not credit:                           # a footer of ours: replaced as a whole, its test code kept
+            code = re.search(r'(?:Mã đề(?: thi)?|Test code)\s*\w+', ' '.join(texts))
+            exam_code = code.group(0) if code else exam_code
+            for child in list(hf._element):
+                hf._element.remove(child)
+            return ''
         rest = ' '.join(t for i, t in enumerate(texts) if i not in ours)
         if not ours and old_lemonmath_qr(hf):
             ours = [-1]                                  # a footer made of pictures: the Lemonmath QR code is one of them
@@ -414,7 +523,9 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         """Every page: the invitation, the link and a QR code about 1 cm wide (bản nhẹ, 21/12/2026). body: once, after
         the last line of the document."""
         credit = source or credit
-        table = d.add_table(rows=1, cols=2) if body else hf.add_table(rows=1, cols=2, width=width)
+        if own:
+            credit = own_note(lang, credit)
+        table = d.add_table(rows=1, cols=3 if own else 2) if body else hf.add_table(rows=1, cols=3 if own else 2, width=width)
         table.alignment = WD_TABLE_ALIGNMENT.CENTER
         tbl_pr = table._tbl.tblPr
         borders = OxmlElement('w:tblBorders')
@@ -430,10 +541,27 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         layout = OxmlElement('w:tblLayout')
         layout.set(qn('w:type'), 'fixed')
         tbl_pr.append(layout)
-        table.columns[0].width = width - qr_w
-        table.columns[1].width = qr_w
-        a, b = table.rows[0].cells
-        a.width, b.width = width - qr_w, qr_w
+        widths = [width - qr_w - Mm(24), Mm(24), qr_w] if own else [width - qr_w, qr_w]
+        for column, cell, size in zip(table.columns, table.rows[0].cells, widths):
+            column.width = cell.width = size
+        a, b = table.rows[0].cells[0], table.rows[0].cells[-1]
+        if own:                                          # "2/5" beside the QR code
+            p = table.rows[0].cells[1].paragraphs[0]
+            p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+            p.paragraph_format.space_before = Pt(4 if exam_code else 8)
+            p.paragraph_format.space_after = Pt(0)
+            for name in ('PAGE', '/', 'NUMPAGES'):
+                r = run(p, name if name == '/' else '1', 6.5, color=grey)
+                if name != '/':
+                    fld = OxmlElement('w:fldSimple')
+                    fld.set(qn('w:instr'), name)
+                    r._r.addprevious(fld)
+                    fld.append(r._r)
+            if exam_code:
+                p = table.rows[0].cells[1].add_paragraph()
+                p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+                p.paragraph_format.space_after = Pt(0)
+                run(p, exam_code, 6.5, color=grey)
         p = a.paragraphs[0]
         p.paragraph_format.space_before = Pt(3)
         p.paragraph_format.space_after = Pt(0)
@@ -562,7 +690,7 @@ def stamp_docx(data, url, lang='vi', source='', end=False):
         credit = clean(s.footer)
         # bản nhẹ (21/12/2026): the same light footer (invitation, link, QR code about 1 cm) on every page
         full(s.footer, width, credit)
-        report['mọi trang có chân trang mã QR bản nhẹ'] += 1
+        report['mọi trang có chân trang ' + ('"Biên soạn bởi Lemonmath"' if own else 'mã QR bản nhẹ')] += 1
         if s.different_first_page_header_footer and not s.first_page_footer.is_linked_to_previous:
             full(s.first_page_footer, width, clean(s.first_page_footer) or credit)
         if even and not s.even_page_footer.is_linked_to_previous:
@@ -594,12 +722,12 @@ def check_docx(data, url, words_before, end=False):
         assert re.search(r'media/image\d+\.png', rels), 'chân trang thiếu mã QR'
 
 
-def stamp(data, kind, url, lang='vi', source='', last_only=False):
+def stamp(data, kind, url, lang='vi', source='', last_only=False, own=False):
     """last_only (original papers on the library, 21/12/2026): the light footer on the last page only, nothing elsewhere."""
     if kind == 'pdf':
-        return stamp_pdf(data, url, lang, source, logo=not last_only)
+        return stamp_pdf(data, url, lang, source, logo=not last_only, own=own)
     if kind == 'docx':
-        return stamp_docx(data, url, lang, source, end=last_only)
+        return stamp_docx(data, url, lang, source, end=False if own else last_only, own=own)
     raise ValueError('chỉ làm được PDF và Word .docx')
 
 
@@ -611,10 +739,11 @@ if __name__ == '__main__':
     ap.add_argument('--nguon', default='')
     ap.add_argument('--lang', default='vi', choices=('vi', 'en'))
     ap.add_argument('--trang-cuoi', action='store_true', help='chỉ trang cuối (đề, tài liệu gốc trên kho)')
+    ap.add_argument('--bien-soan', action='store_true', help='tài liệu Lemonmath biên soạn: chân trang đầy đủ ở mọi trang')
     a = ap.parse_args()
     kind = a.src.rsplit('.', 1)[-1].lower()
     with open(a.src, 'rb') as f:
-        out, rep = stamp(f.read(), kind, a.url, a.lang, a.nguon, a.trang_cuoi)
+        out, rep = stamp(f.read(), kind, a.url, a.lang, a.nguon, a.trang_cuoi, own=a.bien_soan)
     with open(a.dst, 'wb') as f:
         f.write(out)
     print(os.path.basename(a.src), '->', a.dst, rep, file=sys.stderr)

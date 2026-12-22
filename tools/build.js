@@ -313,6 +313,12 @@ function writeDocumentLinks() {
     table[alias.slice('mo/'.length)] = target;
   }
   fs.mkdirSync(path.join(OUT, 'mo'), { recursive: true });
+  // sheets that only exist as a PDF have no page of their own: their QR code opens the Library on the sheet's card,
+  // where the PDF and its solutions are (22/12/2026)
+  for (const row of require('../data/library-print.json')) {
+    if (table[row.ma]) throw new Error('Duplicate document link: mo/' + row.ma);
+    table[row.ma] = '/' + libraryDir('vi') + '/?kho=all&q=' + encodeURIComponent(row.tieu_de);
+  }
   fs.writeFileSync(path.join(OUT, 'mo', 'links.json'), JSON.stringify(table));
 }
 const other = (lang) => (lang === 'en' ? 'vi' : 'en');
@@ -1805,8 +1811,9 @@ function historyPage(lang, page, practice = false) {
     const source = path.join(ROOT, 'content', 'vi');
     const pdf = 'toan-hoc-qua-cac-thoi-ky.pdf';
     // a page of its own (no shell): the QR footer for its printed pages is added here (tools/print-footer.js, 20/12/2026)
-    const meaningFooter = '<style>' + require('./print-footer').printFooterCss(abs(meaningDir()), 'vi') + '</style>';
-    put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8').replace('</head>', meaningFooter + '</head>'), '2026-12-18');
+    const meaningFooter = require('./print-footer').printFooter(abs(meaningDir()), 'vi');
+    put(lang, meaningDir(), null, fs.readFileSync(path.join(source, 'history-meaning.html'), 'utf8')
+      .replace('</head>', () => '<style>' + meaningFooter.css + '</style></head>').replace(/<\/body>(?![\s\S]*<\/body>)/, () => meaningFooter.html + '</body>'), '2026-12-18');
     fs.copyFileSync(path.join(source, pdf), path.join(OUT, meaningDir(), pdf));
     const stories = 'bom-ke-chuyen-v4';
     fs.cpSync(path.join(source, stories), path.join(OUT, meaningDir(), stories), { recursive: true });
