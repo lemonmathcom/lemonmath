@@ -144,6 +144,8 @@ So the limit is $2$.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Thinking that the limit is a term of the sequence.**
 
@@ -185,6 +187,8 @@ So the limit is $2$.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Trace the first few bounces. The initial drop counts once, but each rebound takes the ball both up and down.
 
@@ -412,4 +416,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Limits of functions](lesson:function-limits)
 - [Continuous functions](lesson:continuity)
 
-Ready to try the [chapter review test](review:limits)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:limits) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

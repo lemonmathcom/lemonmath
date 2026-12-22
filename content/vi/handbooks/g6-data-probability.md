@@ -141,6 +141,8 @@ Vậy số liệu gồm: chiều cao, số anh chị em, cân nặng; dữ liệ
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Quên chú thích của biểu đồ tranh.**
 
@@ -182,6 +184,8 @@ Vậy số liệu gồm: chiều cao, số anh chị em, cân nặng; dữ liệ
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Khi đọc bảng, dùng ngón tay dò cả hàng lẫn cột. Với một tỉ lệ, hãy nói rõ bạn đang đếm bao nhiêu trường hợp trong tổng số bao nhiêu.
 
@@ -427,4 +431,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Biểu đồ cột. Biểu đồ cột kép](lesson:g6-bar-charts)
 - [Kết quả có thể và sự kiện trong trò chơi, thí nghiệm. Xác suất thực nghiệm](lesson:outcomes-and-events)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-data-probability). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g6-data-probability) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

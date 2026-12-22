@@ -171,6 +171,8 @@ Vậy có ba đơn thức: $5$, $-x^2y$ và $\dfrac{1}{3}xy^2$.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Cho rằng $x+y$ là đơn thức.** Nhiều bạn viết: $x+y$ là đơn thức. Chỗ này sai vì đơn thức chỉ có phép nhân giữa số và biến, không có phép cộng. Đúng là $x+y$ không phải đơn thức.
 :::
@@ -200,6 +202,8 @@ Vậy có ba đơn thức: $5$, $-x^2y$ và $\dfrac{1}{3}xy^2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Khi thu gọn, hãy che các hệ số và nhìn phần biến trước. Chỉ những hạng tử có phần biến giống hệt nhau mới gộp được.
 
@@ -448,4 +452,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Đa thức. Phép cộng và phép trừ đa thức](lesson:polynomials-several-variables)
 - [Phép nhân đa thức. Phép chia đa thức cho đơn thức](lesson:g8-multiplying-polynomials)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-polynomials). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g8-polynomials). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

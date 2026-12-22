@@ -158,6 +158,8 @@ Vậy số hữu tỉ là $-5$, $\dfrac23$, $0{,}25$, $\sqrt{16}$, $0{,}(6)$; s�
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Xét mẫu khi chưa rút gọn.**
 
@@ -199,6 +201,8 @@ Vậy số hữu tỉ là $-5$, $\dfrac23$, $0{,}25$, $\sqrt{16}$, $0{,}(6)$; s�
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Hãy đặt số cần xét lên trục số. Vị trí cho biết dấu của số ấy, còn khoảng cách đến gốc cho biết giá trị tuyệt đối.
 
@@ -460,4 +464,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Làm quen với số thập phân vô hạn tuần hoàn. Số vô tỉ. Căn bậc hai số học](lesson:recurring-decimals)
 - [Tập hợp các số thực](lesson:set-of-real-numbers)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-real-numbers). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g7-real-numbers). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

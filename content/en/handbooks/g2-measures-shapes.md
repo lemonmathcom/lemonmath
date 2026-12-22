@@ -198,6 +198,8 @@ So a) it is half past eight; b) there are $7$ days until Mai's birthday.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Adding measures in different units.**
 

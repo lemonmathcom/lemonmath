@@ -175,6 +175,8 @@ Vậy mặt cầu có phương trình $(x-1)^2+(y-1)^2+(z-1)^2=9$.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Sai dấu khi thay điểm.**
 
@@ -216,6 +218,8 @@ Vậy mặt cầu có phương trình $(x-1)^2+(y-1)^2+(z-1)^2=9$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Thế tọa độ một điểm đã biết vào phương trình vừa lập. Sau đó kiểm tra riêng hướng của đường thẳng hoặc vectơ pháp tuyến của mặt phẳng.
 
@@ -478,4 +482,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Công thức tính góc trong không gian](lesson:angle-formulas-space)
 - [Phương trình mặt cầu](lesson:sphere-equation)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:coordinates-space). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:coordinates-space). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

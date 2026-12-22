@@ -217,6 +217,8 @@ So a) $\dfrac{8}{15}$; b) $2$; c) Mai uses $21$ m of rope.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Adding the denominators as well.**
 
@@ -553,4 +555,4 @@ If a step feels shaky, that is completely normal with fractions: open the lesson
 - [Multiplying and dividing fractions](lesson:multiplying-fractions)
 - [Finding a fraction of an amount](lesson:fraction-of-an-amount)
 
-When the worked examples feel easy, try the [chapter review test](review:g4-fractions). You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g4-fractions) a go. If anything still feels shaky, a practice level below will help it settle.

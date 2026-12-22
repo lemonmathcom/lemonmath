@@ -178,6 +178,8 @@ So $-4\notin\mathbb{N}$; $-4\in\mathbb{Z}$; $0\in\mathbb{Z}$; $9\in\mathbb{Z}$.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Comparing negative numbers like natural numbers.**
 
@@ -219,6 +221,8 @@ So $-4\notin\mathbb{N}$; $-4\in\mathbb{Z}$; $0\in\mathbb{Z}$; $9\in\mathbb{Z}$.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Sketch a thermometer. If the temperature falls, your answer should sit lower on the scale, even when both readings are negative.
 
@@ -480,4 +484,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Adding and subtracting integers. Rules for removing brackets](lesson:add-subtract-integers)
 - [Multiplying integers. Exact division. Factors and multiples of an integer](lesson:multiplying-integers)
 
-Ready to try the [chapter review test](review:g6-integers)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g6-integers) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

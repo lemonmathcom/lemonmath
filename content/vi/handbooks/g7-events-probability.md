@@ -138,6 +138,8 @@ $$P(A)=\dfrac{5}{12},\qquad P(B)=\dfrac{4}{12}=\dfrac13.$$
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Thấy hai khả năng thì cho xác suất là $\dfrac12$.**
 
@@ -169,6 +171,8 @@ $$P(A)=\dfrac{5}{12},\qquad P(B)=\dfrac{4}{12}=\dfrac13.$$
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Trước khi tính xác suất, thử liệt kê các kết quả và giải thích vì sao chúng có hoặc không có cùng khả năng xảy ra.
 
@@ -479,4 +483,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Làm quen với biến cố](lesson:intro-to-events)
 - [Làm quen với xác suất của biến cố](lesson:intro-to-probability)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-events-probability). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g7-events-probability). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

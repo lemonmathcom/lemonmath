@@ -134,6 +134,8 @@ So a), b), c) are algebraic fractions.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Adding numerators and denominators.**
 
@@ -175,6 +177,8 @@ So a), b), c) are algebraic fractions.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** List the values that make an original denominator zero. Keep them out of the answer even if the troublesome factor cancels.
 
@@ -413,4 +417,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Adding and subtracting algebraic fractions](lesson:add-subtract-algebraic-fractions)
 - [Multiplying and dividing algebraic fractions](lesson:multiply-divide-algebraic-fractions)
 
-Ready to try the [chapter review test](review:g8-algebraic-fractions)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g8-algebraic-fractions) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

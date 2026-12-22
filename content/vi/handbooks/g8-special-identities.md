@@ -166,6 +166,8 @@ Vậy a) $x^2+8x+16$; b) $9x^2-12xy+4y^2$.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Quên hạng tử $2ab$.**
 
@@ -207,6 +209,8 @@ Vậy a) $x^2+8x+16$; b) $9x^2-12xy+4y^2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Sau khi phân tích thành nhân tử, hãy nhân trở lại. Hạng tử ở giữa thường giúp bạn phát hiện ngay một dấu bị viết nhầm.
 
@@ -486,4 +490,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Lập phương của một tổng. Lập phương của một hiệu. Tổng và hiệu hai lập phương](lesson:cubes-of-sums-differences)
 - [Phân tích đa thức thành nhân tử](lesson:factorising-polynomials)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-special-identities). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g8-special-identities) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

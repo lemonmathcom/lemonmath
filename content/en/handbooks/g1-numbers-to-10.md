@@ -183,6 +183,8 @@ So a) $4$; b) $2$.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Counting the same thing twice.**
 
@@ -490,4 +492,4 @@ If one step still feels wobbly, there is no hurry at all: open the lesson for th
 - [Comparing numbers](lesson:g1-comparing-numbers)
 - [Number bonds](lesson:number-bonds)
 
-When the examples feel easy, try the [chapter review test](review:g1-numbers-0-to-10). You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g1-numbers-0-to-10) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

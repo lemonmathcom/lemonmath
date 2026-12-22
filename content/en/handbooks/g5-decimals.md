@@ -215,6 +215,8 @@ So the carpenter gets $8$ pieces, and each piece takes $0.15$ litres of paint.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Lining up the last digits instead of the decimal points.**
 

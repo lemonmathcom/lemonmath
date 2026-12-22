@@ -156,6 +156,8 @@ b) The value $x=2$ has two values $y=4$ and $y=5$. So $y$ is not a function of $
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Confusing a function with a one-to-one relation.**
 
@@ -191,6 +193,8 @@ b) The value $x=2$ has two values $y=4$ and $y=5$. So $y$ is not a function of $
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Pick two points on the line and divide the change in height by the change in horizontal position. Repeat with another pair. Does the gradient stay the same?
 
@@ -459,4 +463,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Linear functions and their graphs](lesson:linear-functions-graphs)
 - [The gradient of a straight line](lesson:gradient-of-a-line)
 
-Ready to try the [chapter review test](review:g8-linear-equations-functions)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g8-linear-equations-functions) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

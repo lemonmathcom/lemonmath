@@ -135,6 +135,8 @@ So $\angle yOz=115^\circ$.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Mixing up vertically opposite and adjacent supplementary angles.**
 
@@ -176,6 +178,8 @@ So $\angle yOz=115^\circ$.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Mark the two lines and the line that cuts across them. Before using an angle rule, check whether you know the lines are parallel or still need to prove it.
 
@@ -391,4 +395,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Parallel lines and how to identify them. Euclid's axiom. Properties of parallel lines](lesson:identifying-parallel-lines)
 - [Theorems and proofs](lesson:theorems-and-proofs)
 
-Ready to try the [chapter review test](review:g7-angles-parallel-lines)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g7-angles-parallel-lines) a go. If anything still feels shaky, a practice level below will help it settle.

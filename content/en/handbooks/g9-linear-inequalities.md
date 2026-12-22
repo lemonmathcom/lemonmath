@@ -145,6 +145,8 @@ So the equation has two solutions, $x=3$ and $x=-4$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Dividing both sides by an expression containing the unknown.**
 
@@ -174,6 +176,8 @@ So the equation has two solutions, $x=3$ and $x=-4$.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Check a proposed solution in the original equation. If it makes a denominator zero, discard it even if it works in the equation you obtained later.
 
@@ -447,4 +451,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Inequalities and their properties](lesson:inequalities-and-properties)
 - [Linear inequalities in one unknown](lesson:linear-inequalities-one-unknown)
 
-Ready to try the [chapter review test](review:g9-linear-inequalities)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g9-linear-inequalities), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

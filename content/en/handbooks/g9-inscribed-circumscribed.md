@@ -138,6 +138,8 @@ So the regular polygon has $9$ sides.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Taking the inscribed angle equal to the angle at the centre.**
 
@@ -167,6 +169,8 @@ So the regular polygon has $9$ sides.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** A point equidistant from the vertices is the circumcentre. If it’s equidistant from the sides and inside the triangle, it’s the incentre. Which one do you need?
 
@@ -392,4 +396,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Cyclic quadrilaterals](lesson:cyclic-quadrilaterals)
 - [Regular polygons](lesson:regular-polygons)
 
-Ready to try the [chapter review test](review:g9-inscribed-circumscribed)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g9-inscribed-circumscribed), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

@@ -162,6 +162,8 @@ b) Giá trị $x=2$ ứng với hai giá trị $y=4$ và $y=5$. Vậy $y$ không
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Nhầm hàm số với quan hệ một–một.**
 
@@ -197,6 +199,8 @@ b) Giá trị $x=2$ ứng với hai giá trị $y=4$ và $y=5$. Vậy $y$ không
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Chọn hai điểm trên đồ thị. Khi hoành độ tăng một đơn vị, tung độ thay đổi bao nhiêu? Đối chiếu với hệ số của $x$.
 
@@ -468,4 +472,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Hàm số bậc nhất và đồ thị của hàm số bậc nhất](lesson:linear-functions-graphs)
 - [Hệ số góc của đường thẳng](lesson:gradient-of-a-line)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-linear-equations-functions). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g8-linear-equations-functions) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

@@ -181,6 +181,8 @@ b) The number of sweets Lan has left is: $24-8=16$ (sweets).
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Adding instead of multiplying.**
 
@@ -496,4 +498,4 @@ Whenever a step feels wobbly, open the lesson it comes from, try one or two of i
 Times tables settle best through short, happy practice rather than long sessions. Five minutes a day is plenty: count in sixes while climbing the stairs, share a bowl of beans into equal piles, or ask one table fact at the dinner table and let your child ask you one back. When your child gets stuck, show the shortcut (doubling, or ten lots take one lot) instead of the answer, so the method stays with them.
 :::
 
-When you can do the examples on your own, try the [chapter review test](review:g3-times-tables). You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g3-times-tables) a go. If anything still feels shaky, a practice level below will help it settle.

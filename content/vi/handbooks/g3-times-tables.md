@@ -181,6 +181,8 @@ b) Số kẹo Lan còn lại là: $24-8=16$ (cái).
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Cộng thay cho nhân.**
 
@@ -222,6 +224,8 @@ b) Số kẹo Lan còn lại là: $24-8=16$ (cái).
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Trước khi bắt đầu, em hãy nhớ lại những hàng ghế trong hội trường: bảng nhân nào trả lời câu hỏi thứ nhất, và phép chia nào trả lời câu hỏi thứ hai?
 
@@ -496,4 +500,4 @@ Khi thấy một bước nào đó còn chưa vững, em hãy mở bài học c�
 Bảng nhân vào đầu con nhẹ nhàng nhất qua những lần luyện ngắn và vui, chứ không phải những buổi ngồi học thật lâu. Mỗi ngày năm phút là đủ: bố mẹ cùng con đếm cách sáu khi leo cầu thang, chia một bát hạt đậu thành những phần bằng nhau, hay hỏi con một phép nhân trong bữa cơm rồi để con đố lại bố mẹ một phép. Khi con bí, bố mẹ gợi cho con mẹo (gấp đôi, hay mười lần bớt một lần) thay vì nói ngay đáp số, để cách làm ở lại với con lâu hơn.
 :::
 
-Khi đã tự giải được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g3-times-tables). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi em tự làm được các ví dụ, mình cùng thử [bài kiểm tra ôn chương](review:g3-times-tables) nhé. Chưa chắc chỗ nào, em cứ chọn một mức luyện tập bên dưới.

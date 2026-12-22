@@ -134,6 +134,8 @@ Vậy a), b), c) là phân thức đại số.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Cộng tử với tử, mẫu với mẫu.**
 
@@ -175,6 +177,8 @@ Vậy a), b), c) là phân thức đại số.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Ghi điều kiện xác định ở lề bài trước khi rút gọn. Cuối cùng, kiểm tra xem mẫu ban đầu có bằng không tại giá trị nào vừa tìm được không.
 
@@ -416,4 +420,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Phép cộng và phép trừ phân thức đại số](lesson:add-subtract-algebraic-fractions)
 - [Phép nhân và phép chia phân thức đại số](lesson:multiply-divide-algebraic-fractions)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-algebraic-fractions). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g8-algebraic-fractions) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

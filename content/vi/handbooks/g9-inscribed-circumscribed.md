@@ -138,6 +138,8 @@ Vậy đa giác đều đó có $9$ cạnh.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Lấy góc nội tiếp bằng góc ở tâm.**
 
@@ -161,6 +163,8 @@ Vậy đa giác đều đó có $9$ cạnh.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Khi tìm tâm đường tròn, hãy hỏi điểm cần tìm cách đều các đỉnh hay cách đều các cạnh. Câu trả lời quyết định bạn cần dựng đường trung trực hay đường phân giác.
 
@@ -389,4 +393,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Tứ giác nội tiếp](lesson:cyclic-quadrilaterals)
 - [Đa giác đều](lesson:regular-polygons)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-inscribed-circumscribed). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g9-inscribed-circumscribed) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

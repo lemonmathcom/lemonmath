@@ -107,6 +107,8 @@ So the lateral surface area of the pyramid is $36$ cm².
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Using the height instead of the slant height.**
 
@@ -148,6 +150,8 @@ So the lateral surface area of the pyramid is $36$ cm².
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Sketch a cross-section through the apex, the centre of the base and the midpoint of a base edge. Label the vertical and slant heights separately.
 

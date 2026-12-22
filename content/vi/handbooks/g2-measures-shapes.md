@@ -198,6 +198,8 @@ Vậy a) đồng hồ chỉ $8$ giờ rưỡi; b) còn $7$ ngày nữa là đế
 
 ## Những lỗi dễ mắc
 
+Ai mới học cũng dễ vấp vài chỗ dưới đây. Em xem vì sao bị nhầm rồi đọc cách sửa nhé.
+
 :::warning
 **Cộng hai số đo khác đơn vị.**
 
@@ -239,6 +241,8 @@ Vậy a) đồng hồ chỉ $8$ giờ rưỡi; b) còn $7$ ngày nữa là đế
 :::
 
 ## Tự luyện theo bốn mức
+
+Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chiếu với lời giải bên dưới.
 
 **Tự kiểm tra.** Trước khi trả lời câu hỏi của bà, em cộng số gạo và số khoai trước. Trong giỏ còn có thể đựng thêm mấy ki-lô-gam nữa?
 

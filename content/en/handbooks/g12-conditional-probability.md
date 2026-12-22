@@ -120,6 +120,8 @@ So the probability that the item is defective is $0.032$, that is $3.2\%$.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Mixing up $P(A\mid B)$ and $P(B\mid A)$.** In a hypothetical example, $45$ of $50$ people with the condition test positive, and $140$ people in total test positive.
 
@@ -149,6 +151,8 @@ So the probability that the item is defective is $0.032$, that is $3.2\%$.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Read the event after the vertical bar first. Once you know that event has happened, which outcomes still belong in your denominator?
 
@@ -425,4 +429,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Conditional probability](lesson:conditional-probability-intro)
 - [The law of total probability and Bayes' theorem](lesson:total-probability-bayes)
 
-Ready to try the [chapter review test](review:conditional-probability)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:conditional-probability) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

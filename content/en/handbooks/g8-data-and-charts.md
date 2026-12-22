@@ -105,6 +105,8 @@ So bread rolls $90$ students, sticky rice $60$, noodle soup $30$, other $20$; th
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Treating every number as quantitative data.**
 
@@ -146,6 +148,8 @@ So bread rolls $90$ students, sticky rice $60$, noodle soup $30$, other $20$; th
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Check where the vertical axis starts and how much each interval represents. Do the values support the impression you got at first glance?
 
@@ -368,4 +372,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Collecting and classifying data. Representing data in tables and charts](lesson:g8-collecting-classifying-data)
 - [Analysing statistical data from charts](lesson:analysing-charts)
 
-Ready to try the [chapter review test](review:g8-data-and-charts)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g8-data-and-charts) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

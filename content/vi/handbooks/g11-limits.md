@@ -144,6 +144,8 @@ Vậy giới hạn bằng $2$.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Cho rằng giới hạn là một số hạng của dãy.**
 
@@ -185,6 +187,8 @@ Vậy giới hạn bằng $2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Thử tiến đến cùng một điểm từ hai phía. Ngay cả khi hai giới hạn một bên bằng nhau, bạn còn phải kiểm tra gì để kết luận hàm số liên tục?
 
@@ -415,4 +419,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Giới hạn của hàm số](lesson:function-limits)
 - [Hàm số liên tục](lesson:continuity)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:limits). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:limits) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

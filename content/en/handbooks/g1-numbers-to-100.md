@@ -176,6 +176,8 @@ So the answers are $59$; $58$; $45$; $74$.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Writing the number the way it sounds.**
 

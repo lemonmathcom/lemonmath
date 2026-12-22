@@ -178,6 +178,8 @@ So $335$ ducks are left on the farm.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Leaving out the zero that holds a place.**
 

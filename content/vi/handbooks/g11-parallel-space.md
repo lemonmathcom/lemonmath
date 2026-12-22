@@ -139,6 +139,8 @@ Vậy hình lăng trụ có đáy là đa giác $12$ cạnh có $24$ đỉnh, $3
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Cho rằng ba điểm bất kì xác định một mặt phẳng.**
 
@@ -180,6 +182,8 @@ Vậy hình lăng trụ có đáy là đa giác $12$ cạnh có $24$ đỉnh, $3
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Khi hai đường thẳng trên hình vẽ có vẻ cắt nhau, hãy tìm một mặt phẳng chứa cả hai. Nếu không có mặt phẳng ấy, bạn đang nhìn hai đường chéo nhau.
 
@@ -414,4 +418,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Hai mặt phẳng song song](lesson:parallel-planes)
 - [Phép chiếu song song](lesson:parallel-projection)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:parallel-space). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:parallel-space) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

@@ -147,6 +147,8 @@ Vậy a) chu vi $4x+8$, diện tích $x(x+4)$; b) khi $x=6$ thì chu vi là $32$
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Tìm bậc khi chưa thu gọn.**
 
@@ -188,6 +190,8 @@ Vậy a) chu vi $4x+8$, diện tích $x(x+4)$; b) khi $x=6$ thì chu vi là $32$
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Thay $x=0$ rồi $x=1$ vào biểu thức ban đầu và kết quả thu gọn. Nếu có lần cho hai giá trị khác nhau, hãy kiểm tra lại các hệ số.
 
@@ -418,4 +422,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Phép cộng và phép trừ đa thức một biến. Phép nhân đa thức một biến](lesson:g7-add-subtract-polynomials)
 - [Phép chia đa thức một biến](lesson:dividing-polynomials)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-algebraic-expressions). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g7-algebraic-expressions) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

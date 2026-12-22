@@ -206,6 +206,8 @@ Vậy trong lớp còn lại $34$ vỏ chai.
 
 ## Những lỗi dễ mắc
 
+Ai mới học cũng dễ vấp vài chỗ dưới đây. Em xem vì sao bị nhầm rồi đọc cách sửa nhé.
+
 :::warning
 **Đặt tính sai cột.**
 
@@ -247,6 +249,8 @@ Vậy trong lớp còn lại $34$ vỏ chai.
 :::
 
 ## Tự luyện theo bốn mức
+
+Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chiếu với lời giải bên dưới.
 
 **Tự kiểm tra.** Trước khi viết đáp số cho câu hỏi của Mai, em thử đoán trước xem: $28+15$ nhiều hơn hay ít hơn $40$? Một lần ước lượng nhanh như thế thường giúp em phát hiện ngay khi phép tính bị sai.
 

@@ -188,6 +188,8 @@ So statements a), d) are true; statements b), c) are false.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Multiplying the exponents when multiplying powers of the same base.**
 
@@ -229,6 +231,8 @@ So statements a), d) are true; statements b), c) are false.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Before taking logarithms, check that the arguments are positive. When solving an inequality, ask whether the base is above or below one.
 
@@ -509,4 +513,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Exponential and logarithmic functions](lesson:exp-log-functions)
 - [Exponential and logarithmic equations and inequalities](lesson:exp-log-equations)
 
-Ready to try the [chapter review test](review:exp-log)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:exp-log) a go. If anything still feels shaky, a practice level below will help it settle.

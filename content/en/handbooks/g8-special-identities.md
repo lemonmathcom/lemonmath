@@ -166,6 +166,8 @@ So a) $x^2+8x+16$; b) $9x^2-12xy+4y^2$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Forgetting the term $2ab$.**
 
@@ -207,6 +209,8 @@ So a) $x^2+8x+16$; b) $9x^2-12xy+4y^2$.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Expand your factors again. Compare each term with the original expression, paying particular attention to the middle term and its sign.
 
@@ -485,4 +489,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Cube of a sum. Cube of a difference. Sum and difference of two cubes](lesson:cubes-of-sums-differences)
 - [Factorising polynomials](lesson:factorising-polynomials)
 
-Ready to try the [chapter review test](review:g8-special-identities)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g8-special-identities), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

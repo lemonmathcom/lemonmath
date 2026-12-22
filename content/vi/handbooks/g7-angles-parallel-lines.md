@@ -135,6 +135,8 @@ Vậy $\widehat{yOz}=115^\circ$.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Lẫn đối đỉnh với kề bù.**
 
@@ -176,6 +178,8 @@ Vậy $\widehat{yOz}=115^\circ$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Tô màu một cặp góc trên hình rồi chỉ ra hai đường thẳng và đường cắt tạo nên chúng. Bạn cần thêm giả thiết nào để kết luận hai góc bằng nhau?
 
@@ -392,4 +396,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song](lesson:identifying-parallel-lines)
 - [Định lí và chứng minh định lí](lesson:theorems-and-proofs)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-angles-parallel-lines). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g7-angles-parallel-lines). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

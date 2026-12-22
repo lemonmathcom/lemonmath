@@ -180,6 +180,8 @@ Vậy người đó đến nơi lúc $10$ giờ $5$ phút.
 
 ## Những lỗi dễ mắc
 
+Nhiều bạn nhỏ cũng hay nhầm ở những chỗ dưới đây. Em đọc chậm từng lỗi nhé, lần sau em sẽ tự nhận ra.
+
 :::warning
 **Viết số phút như thể là phần mười của giờ.**
 
@@ -221,6 +223,8 @@ Vậy người đó đến nơi lúc $10$ giờ $5$ phút.
 :::
 
 ## Tự luyện theo bốn mức
+
+Em bắt đầu từ mức dễ nhất nhé. Làm xong một bài, em mở lời giải so lại từng bước.
 
 **Tự kiểm tra.** Em quay lại chiếc xe khách ở đầu cẩm nang nhé. Đi $120$ km với vận tốc $48$ km/giờ thì mất bao lâu? Em viết thời gian ấy thành giờ và phút thế nào, và cộng vào $6$ giờ $45$ phút thì được mấy giờ?
 

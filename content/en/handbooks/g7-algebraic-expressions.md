@@ -147,6 +147,8 @@ So a) the perimeter is $4x+8$ and the area is $x(x+4)$; b) when $x=6$ the perime
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Finding the degree before simplifying.**
 
@@ -188,6 +190,8 @@ So a) the perimeter is $4x+8$ and the area is $x(x+4)$; b) when $x=6$ the perime
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Multiply the quotient by the divisor, then add the remainder. You should get the polynomial you started with, including every sign.
 
@@ -417,4 +421,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Adding and subtracting polynomials in one variable. Multiplying polynomials in one variable](lesson:g7-add-subtract-polynomials)
 - [Dividing polynomials in one variable](lesson:dividing-polynomials)
 
-Ready to try the [chapter review test](review:g7-algebraic-expressions)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g7-algebraic-expressions) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

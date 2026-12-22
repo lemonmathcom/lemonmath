@@ -182,6 +182,8 @@ Khi $x\to2$ giá trị này tiến về $-\dfrac14$. Vậy $f'(2)=-\dfrac14$.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Thay thẳng $x=x_0$ vào tỉ số.**
 
@@ -223,6 +225,8 @@ Khi $x\to2$ giá trị này tiến về $-\dfrac14$. Vậy $f'(2)=-\dfrac14$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** So sánh dấu của đạo hàm với hướng đi của tiếp tuyến. Một tiếp tuyến dốc xuống khi nhìn từ trái sang phải có hệ số góc mang dấu gì?
 
@@ -534,4 +538,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Các quy tắc tính đạo hàm](lesson:differentiation-rules)
 - [Đạo hàm cấp hai](lesson:second-derivative)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:derivatives). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:derivatives). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

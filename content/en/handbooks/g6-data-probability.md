@@ -141,6 +141,8 @@ So the numerical data are height, number of brothers and sisters, and mass; the 
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Forgetting the key of a pictogram.**
 
@@ -182,6 +184,8 @@ So the numerical data are height, number of brothers and sisters, and mass; the 
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Add the frequencies to check that you’ve counted everyone once. Then check who had a chance to take part in the first place.
 
@@ -424,4 +428,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Bar charts. Dual bar charts](lesson:g6-bar-charts)
 - [Possible outcomes and events in games and experiments. Experimental probability](lesson:outcomes-and-events)
 
-Ready to try the [chapter review test](review:g6-data-probability)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g6-data-probability) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

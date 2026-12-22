@@ -170,6 +170,8 @@ Em cũng có thể viết cả bài thành một biểu thức, nhớ làm phép
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Quên cộng số nhớ.**
 
@@ -211,6 +213,8 @@ Em cũng có thể viết cả bài thành một biểu thức, nhớ làm phép
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Em nhớ lại $3$ thùng truyện, mỗi thùng $125$ quyển của thư viện: em làm phép tính nào trước, và vì sao phép chia phải đợi đến khi biết tổng số truyện?
 
@@ -491,4 +495,4 @@ Nếu có cách làm nào em còn thấy lạ, em hãy mở bài học đã gi�
 Phép nhân, phép chia đặt tính trở nên vững vàng khi con nói to từng bước: "năm nhân tám bằng bốn mươi, viết không, nhớ bốn". Bố mẹ chỉ cần ngồi cạnh con vài bài và lắng nghe con tự kể như thế là thường nhận ra ngay chỗ con quên số nhớ hay bỏ sót chữ số $0$. Những lúc đời thường cũng giúp con rất nhiều: tính tiền mua mấy món cùng giá ở chợ, hay chia đều bánh kẹo rồi cùng con nói xem còn thừa mấy cái.
 :::
 
-Khi đã tự giải được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g3-multiply-divide-within-100). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi em tự làm được các ví dụ, mình cùng thử [bài kiểm tra ôn chương](review:g3-multiply-divide-within-100) nhé. Chưa chắc chỗ nào, em cứ chọn một mức luyện tập bên dưới.

@@ -113,6 +113,8 @@ So $AC\approx7.71$ cm and $AB\approx9.19$ cm.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Mixing up opposite and adjacent.** Many people write, in a triangle with a right angle at $A$, $\sin C=\dfrac{AC}{BC}$. That is wrong, because the side opposite $C$ is $AB$. Right: $\sin C=\dfrac{AB}{BC}$.
 :::
@@ -142,6 +144,8 @@ So $AC\approx7.71$ cm and $AB\approx9.19$ cm.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Point to the angle you’re using. Now switch to the other acute angle. Which two sides have swapped roles?
 
@@ -396,4 +400,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Trigonometric ratios of acute angles](lesson:acute-angle-trig-ratios)
 - [Relations between sides and angles in a right-angled triangle, with applications](lesson:right-triangle-side-angle-relations)
 
-Ready to try the [chapter review test](review:g9-right-triangle-trig)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g9-right-triangle-trig), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

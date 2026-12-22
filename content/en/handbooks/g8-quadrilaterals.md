@@ -169,6 +169,8 @@ So $ABCD$ is a rectangle.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Confusing the angle sum of a quadrilateral with that of a triangle.**
 
@@ -210,6 +212,8 @@ So $ABCD$ is a rectangle.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Try to draw a counterexample to a claim. If you can draw a quadrilateral with the stated properties that breaks the rule, which extra condition would make it true?
 
@@ -425,4 +429,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Rectangles](lesson:rectangles)
 - [Rhombuses and squares](lesson:rhombuses-and-squares)
 
-Ready to try the [chapter review test](review:g8-quadrilaterals)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g8-quadrilaterals) a go. If anything still feels shaky, a practice level below will help it settle.

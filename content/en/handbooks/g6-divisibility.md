@@ -146,6 +146,8 @@ So $\text{LCM}(10,12,15)=60$, and the common multiples less than $200$ are $0$; 
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Thinking $0$ is not a multiple.**
 
@@ -187,6 +189,8 @@ So $\text{LCM}(10,12,15)=60$, and the common multiples less than $200$ are $0$; 
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Multiply the factors back together to check that you recover the original number. If you’re looking for a prime factorisation, is every factor on your list prime?
 
@@ -405,4 +409,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Common factors. Highest common factor](lesson:highest-common-factor)
 - [Common multiples. Lowest common multiple](lesson:lowest-common-multiple)
 
-Ready to try the [chapter review test](review:g6-divisibility)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g6-divisibility) a go. If anything still feels shaky, a practice level below will help it settle.

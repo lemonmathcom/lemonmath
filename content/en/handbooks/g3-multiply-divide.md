@@ -170,6 +170,8 @@ We can also write the whole working as one expression, doing the multiplication 
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Forgetting the carry.**
 
@@ -491,4 +493,4 @@ If one of the methods still feels new, open the lesson where it was first explai
 Column multiplication and division become steady when children say each step out loud: "eight fives are forty, write nought, carry four". Sitting beside your child for a few questions and simply listening to that little commentary often shows exactly where a carry or a zero went missing. Everyday moments help too: working out the cost of several items of the same price at the market, or sharing snacks equally and talking about what is left over.
 :::
 
-When you can do the examples on your own, try the [chapter review test](review:g3-multiply-divide-within-100). You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g3-multiply-divide-within-100) a go. If anything still feels shaky, a practice level below will help it settle.

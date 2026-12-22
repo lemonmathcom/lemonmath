@@ -150,6 +150,8 @@ Vậy mảnh vườn có chu vi $40$ m và diện tích $96\ \text{m}^2$.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Cho rằng hình thoi nào cũng có góc vuông.**
 
@@ -191,6 +193,8 @@ Vậy mảnh vườn có chu vi $40$ m và diện tích $96\ \text{m}^2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Hãy thử vẽ hai hình chữ nhật có cùng chu vi nhưng khác diện tích. Bạn sẽ thấy vì sao biết độ dài hàng rào vẫn chưa đủ để tính lượng cỏ cần trồng.
 
@@ -446,4 +450,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân](lesson:triangles-squares-hexagons)
 - [Chu vi và diện tích của một số tứ giác đã học](lesson:quadrilateral-perimeter-area)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-everyday-shapes). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g6-everyday-shapes) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

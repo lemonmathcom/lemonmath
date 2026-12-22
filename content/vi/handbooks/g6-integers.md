@@ -178,6 +178,8 @@ Vậy $-4\notin\mathbb{N}$; $-4\in\mathbb{Z}$; $0\in\mathbb{Z}$; $9\in\mathbb{Z}
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **So sánh số âm như số tự nhiên.**
 
@@ -219,6 +221,8 @@ Vậy $-4\notin\mathbb{N}$; $-4\in\mathbb{Z}$; $0\in\mathbb{Z}$; $9\in\mathbb{Z}
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Nếu còn phân vân về dấu, hãy đánh dấu số ban đầu trên trục số rồi vẽ mũi tên cho từng phép cộng hoặc trừ.
 
@@ -481,4 +485,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Phép cộng và phép trừ số nguyên. Quy tắc dấu ngoặc](lesson:add-subtract-integers)
 - [Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên](lesson:multiplying-integers)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-integers). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g6-integers) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

@@ -202,6 +202,8 @@ So team A collected $750$ bottles and team B collected $590$ bottles.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Leaving out the zeros inside a period.**
 
@@ -524,4 +526,4 @@ If one step still feels wobbly, there is no rush at all: open the lesson for tha
 - [Expressions with letters](lesson:expressions-with-letters)
 - [Solving three-step word problems](lesson:three-step-problems)
 
-When the worked examples feel easy, try the [chapter review test](review:g4-large-numbers). You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g4-large-numbers), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

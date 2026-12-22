@@ -106,6 +106,8 @@ Vậy mặt cắt là hình tròn bán kính $12$ cm, diện tích khoảng $452
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Dùng chiều cao thay cho đường sinh.** Sai: $S_{xq}=\pi rh$. Chỗ này nhiều bạn hay nhầm, vì mặt xung quanh của hình nón "nghiêng" theo đường sinh. Đúng: $S_{xq}=\pi rl$ với $l=\sqrt{r^2+h^2}$.
 :::
@@ -123,6 +125,8 @@ Vậy mặt cắt là hình tròn bán kính $12$ cm, diện tích khoảng $452
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Nếu mọi kích thước cùng tăng gấp đôi, diện tích và thể tích sẽ thay đổi theo hai hệ số khác nhau. Hãy thử dự đoán trước khi dùng công thức.
 
@@ -374,4 +378,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Hình trụ và hình nón](lesson:cylinders-and-cones)
 - [Hình cầu](lesson:spheres)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-solids). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g9-solids) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

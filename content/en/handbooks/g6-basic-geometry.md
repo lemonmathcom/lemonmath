@@ -136,6 +136,8 @@ So there are $3+2+1=6$ lines in all: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Adding lengths before knowing which point is between.**
 
@@ -177,6 +179,8 @@ So there are $3+2+1=6$ lines in all: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Draw a second sketch with the points in a different order. Which lengths still fit the question, and which ones have changed?
 
@@ -404,4 +408,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Line segments. Length of a line segment. Midpoint of a line segment](lesson:line-segments)
 - [Angles. Measuring angles in degrees](lesson:intro-to-angles)
 
-Ready to try the [chapter review test](review:g6-basic-geometry)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g6-basic-geometry) a go. If anything still feels shaky, a practice level below will help it settle.

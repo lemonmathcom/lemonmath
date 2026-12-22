@@ -93,6 +93,8 @@ So $V=182\ \text{cm}^3$ and $S_{tot}=206\ \text{cm}^2$.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Forgetting to convert units.**
 
@@ -134,6 +136,8 @@ So $V=182\ \text{cm}^3$ and $S_{tot}=206\ \text{cm}^2$.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Sketch a net and tick off each face as you count it. If the container is open at the top, which rectangle should you leave out?
 

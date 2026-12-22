@@ -186,6 +186,8 @@ So the plan required $50$ products per day.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Squaring the coefficient as well.**
 
@@ -209,6 +211,8 @@ So the plan required $50$ products per day.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** If you have two roots, check their sum and product against the coefficients. Then ask whether both roots make sense in the original problem.
 
@@ -465,4 +469,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Viète's theorem and its applications](lesson:vietes-theorem)
 - [Solving word problems by forming equations](lesson:g9-equation-word-problems)
 
-Ready to try the [chapter review test](review:g9-quadratics)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g9-quadratics) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

@@ -152,6 +152,8 @@ Vậy $P(A\cap B)=\dfrac1{52}$ và $P(A\cup B)=\dfrac4{13}$.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Thấy từ “và” là nhân.** Công thức $P(A\cap B)=P(A)P(B)$ chỉ dùng khi $A$, $B$ độc lập. Hãy kiểm tra điều kiện của phép thử hoặc đẳng thức xác suất.
 :::
@@ -171,6 +173,8 @@ Hai lỗi đầu là chỗ nhiều bạn hay vấp nhất. Trước khi nhân, b
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Thử vẽ hai biến cố bằng hai miền trên giấy. Khi cộng xác suất, phần nào có thể bị đếm hai lần?
 
@@ -425,4 +429,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Công thức cộng xác suất](lesson:addition-rule)
 - [Công thức nhân xác suất cho hai biến cố độc lập](lesson:multiplication-rule)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:probability-rules). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:probability-rules) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

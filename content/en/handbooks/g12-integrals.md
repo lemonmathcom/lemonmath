@@ -182,6 +182,8 @@ So $\displaystyle\int(3x^2-4x+5)\,dx=x^3-2x^2+5x+C$.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Using the power rule for $\dfrac1x$.**
 
@@ -223,6 +225,8 @@ So $\displaystyle\int(3x^2-4x+5)\,dx=x^3-2x^2+5x+C$.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Differentiate an antiderivative to check it. For an area, first mark any points where the curve crosses the horizontal axis.
 
@@ -452,4 +456,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Definite integrals](lesson:definite-integrals)
 - [Applications of integrals: area and volume](lesson:integral-applications)
 
-Ready to try the [chapter review test](review:integrals)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:integrals) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

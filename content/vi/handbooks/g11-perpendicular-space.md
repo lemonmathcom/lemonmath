@@ -198,6 +198,8 @@ Vậy các mệnh đề a), b), d) đúng; mệnh đề c) sai.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Hai đường thẳng cùng vuông góc với đường thứ ba thì song song.**
 
@@ -239,6 +241,8 @@ Vậy các mệnh đề a), b), d) đúng; mệnh đề c) sai.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Trước khi tính khoảng cách, hãy chỉ ra chân đường vuông góc và giải thích vì sao nó nằm trên đường thẳng hoặc mặt phẳng cần xét.
 
@@ -486,4 +490,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Khoảng cách trong không gian](lesson:distances-space)
 - [Thể tích](lesson:volumes)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:perpendicular-space). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:perpendicular-space). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

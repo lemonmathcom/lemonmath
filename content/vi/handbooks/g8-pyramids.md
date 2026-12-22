@@ -107,6 +107,8 @@ Vậy diện tích xung quanh của hình chóp là $36$ cm².
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Dùng chiều cao thay cho trung đoạn.**
 
@@ -148,6 +150,8 @@ Vậy diện tích xung quanh của hình chóp là $36$ cm².
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Hãy vẽ riêng một mặt bên và một thiết diện qua đỉnh, tâm đáy, trung điểm cạnh đáy. Bạn cần chiều cao nào để tính diện tích, chiều cao nào để tính thể tích?
 

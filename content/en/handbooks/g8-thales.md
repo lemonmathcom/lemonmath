@@ -132,6 +132,8 @@ So $\dfrac{AB}{CD}=\dfrac43$.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Mixing up the ratios.**
 
@@ -173,6 +175,8 @@ So $\dfrac{AB}{CD}=\dfrac43$.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Trace the sides of the two triangles in the same order. Check that the numerator of each ratio belongs to the same triangle.
 
@@ -389,4 +393,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [The midline of a triangle](lesson:triangle-midline)
 - [The angle bisector theorem](lesson:angle-bisector-theorem)
 
-Ready to try the [chapter review test](review:g8-thales)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g8-thales) a go. If anything still feels shaky, a practice level below will help it settle.

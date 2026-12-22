@@ -178,6 +178,8 @@ Vậy trang trại còn lại $335$ con vịt.
 
 ## Những lỗi dễ mắc
 
+Ai mới học cũng dễ vấp vài chỗ dưới đây. Em xem vì sao bị nhầm rồi đọc cách sửa nhé.
+
 :::warning
 **Bỏ quên chữ số 0 giữ chỗ.**
 
@@ -219,6 +221,8 @@ Vậy trang trại còn lại $335$ con vịt.
 :::
 
 ## Tự luyện theo bốn mức
+
+Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chiếu với lời giải bên dưới.
 
 **Tự kiểm tra.** Trong câu chuyện về thư viện, phần nào của số $346$ đến từ các thùng sách, phần nào từ các chồng sách và phần nào từ những quyển rời?
 

@@ -216,6 +216,8 @@ Vậy a) trung bình mỗi bạn đọc được $7$ cuốn sách; b) $9$ hộp 
 
 ## Những lỗi dễ mắc
 
+Nhiều bạn nhỏ cũng hay nhầm ở những chỗ dưới đây. Em đọc chậm từng lỗi nhé, lần sau em sẽ tự nhận ra.
+
 :::warning
 **Không viết lùi tích riêng thứ hai.**
 
@@ -257,6 +259,8 @@ Vậy a) trung bình mỗi bạn đọc được $7$ cuốn sách; b) $9$ hộp 
 :::
 
 ## Tự luyện theo bốn mức
+
+Em bắt đầu từ mức dễ nhất nhé. Làm xong một bài, em mở lời giải so lại từng bước.
 
 **Tự kiểm tra.** Sau mỗi phép chia, em hãy nhân ngược lại để thử. Việc ấy chỉ mất một chút thời gian, mà bắt được gần như mọi chỗ nhầm trước khi ai khác kịp nhìn thấy.
 
@@ -553,4 +557,4 @@ Nếu em vướng ở một bước nào đó, quay lại xem bài cũ không c�
 - [Bài toán liên quan đến rút về đơn vị](lesson:unitary-method)
 - [Dãy số liệu thống kê](lesson:statistical-data-lists)
 
-Khi đã tự giải được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g4-multiplication-division). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, em thử làm [bài kiểm tra ôn chương](review:g4-multiplication-division) nhé. Em cũng có thể chọn một mức luyện tập bên dưới.

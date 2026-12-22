@@ -222,6 +222,8 @@ So a) $500$; $725$; $30$; b) $40$ tiles.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Reading the wrong scale on the protractor.**
 
@@ -549,4 +551,4 @@ If something here still feels unclear, go back to the lesson for that step and l
 - [Yến, tạ and tonnes. Seconds and centuries](lesson:yen-ta-tonnes)
 - [Square decimetres, square metres and square millimetres](lesson:square-dm-m-mm)
 
-When the worked examples feel easy, try the [chapter review test](review:g4-perpendicular-parallel). You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g4-perpendicular-parallel) a go. If anything still feels shaky, a practice level below will help it settle.

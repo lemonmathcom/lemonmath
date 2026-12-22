@@ -133,6 +133,8 @@ Vậy năm số hạng đầu là $\dfrac12, 1, \dfrac54, \dfrac75, \dfrac32$.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Nhầm $n-1$ thành $n$ trong công thức số hạng tổng quát.**
 
@@ -174,6 +176,8 @@ Vậy năm số hạng đầu là $\dfrac12, 1, \dfrac54, \dfrac75, \dfrac32$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Viết ba số hạng đầu từ công thức tổng quát. Kiểm tra chỉ số bắt đầu và đếm số lần bạn đã cộng công sai hoặc nhân công bội.
 
@@ -455,4 +459,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Cấp số cộng](lesson:arithmetic-progressions)
 - [Cấp số nhân](lesson:geometric-progressions)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:sequences). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:sequences) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

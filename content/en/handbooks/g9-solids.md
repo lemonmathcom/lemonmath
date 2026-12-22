@@ -106,6 +106,8 @@ So the cross-section is a disc of radius $12$ cm with area about $452.39$ cm².
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Using the height instead of the slant height.** Wrong: $S_{\text{curved}}=\pi rh$. Many students slip here, because the curved surface of a cone leans along the slant height. Right: $S_{\text{curved}}=\pi rl$ with $l=\sqrt{r^2+h^2}$.
 :::
@@ -123,6 +125,8 @@ So the cross-section is a disc of radius $12$ cm with area about $452.39$ cm².
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Check whether the question asks for the curved surface alone, the whole surface or the space inside. Should your answer be in square or cubic units?
 
@@ -373,4 +377,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Cylinders and cones](lesson:cylinders-and-cones)
 - [Spheres](lesson:spheres)
 
-Ready to try the [chapter review test](review:g9-solids)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g9-solids), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

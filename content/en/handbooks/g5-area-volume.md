@@ -208,6 +208,8 @@ So the cube needs more paper ($1350\ \text{cm}^2$ against $1300\ \text{cm}^2$) a
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Forgetting to divide by $2$ in the area of a triangle.**
 

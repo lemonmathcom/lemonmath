@@ -182,6 +182,8 @@ So a) each plate holds $6$ cupcakes; b) Grandma needs $6$ boxes.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Adding the factors instead of multiplying them.**
 

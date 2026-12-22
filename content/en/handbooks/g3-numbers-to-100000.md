@@ -187,6 +187,8 @@ Check: $3264+9486=12\,750$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Leaving out a $0$.**
 
@@ -489,4 +491,4 @@ These lessons hold the full story behind each idea in this handbook, with more p
 Big numbers are all around your child, and reading them aloud together makes the place values feel real: the distance on a road sign, the number of pages in a thick book, the prices on a market receipt. You can also play "nearest thousand" in the car or at the shop, asking roughly how much something costs before checking the real price. A clock with Roman numerals at home or at school is a friendly place to practise I, V and X.
 :::
 
-When you can do the examples on your own, try the [chapter review test](review:g3-numbers-to-100000). You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g3-numbers-to-100000), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

@@ -183,6 +183,8 @@ Vậy a) $4$; b) $2$.
 
 ## Những lỗi dễ mắc
 
+Ai mới học cũng dễ vấp vài chỗ dưới đây. Em xem vì sao bị nhầm rồi đọc cách sửa nhé.
+
 :::warning
 **Đếm một vật hai lần.**
 
@@ -224,6 +226,8 @@ Vậy a) $4$; b) $2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chiếu với lời giải bên dưới.
 
 **Tự kiểm tra.** Em quay lại bàn ăn ở phần Mở đầu nhé. Em đưa cho mỗi bạn một quả chuối, lần lượt từng bạn một. Còn một bạn chưa có chuối, nên số chuối ít hơn số bạn: $5<6$. Em cũng có thể đếm để kiểm tra lại. Các bài dưới đây đều giải được theo cách bình tĩnh như thế, bằng cách ghép hoặc bằng cách đếm.
 
@@ -490,4 +494,4 @@ Nếu còn bước nào em thấy chưa chắc, em cứ thong thả mở lại b
 - [So sánh số](lesson:g1-comparing-numbers)
 - [Mấy và mấy](lesson:number-bonds)
 
-Khi đã tự làm được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g1-numbers-0-to-10). Em cũng có thể chọn mức luyện tập bên dưới.
+Làm xong các ví dụ rồi, em thử sức với [bài kiểm tra ôn chương](review:g1-numbers-0-to-10) nhé. Nếu muốn đi chậm hơn, em chọn một mức luyện tập bên dưới.

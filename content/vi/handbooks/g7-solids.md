@@ -93,6 +93,8 @@ Vậy $V=182\ \text{cm}^3$ và $S_{tp}=206\ \text{cm}^2$.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Quên đổi đơn vị.**
 
@@ -134,6 +136,8 @@ Vậy $V=182\ \text{cm}^3$ và $S_{tp}=206\ \text{cm}^2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Nếu khó hình dung diện tích xung quanh, hãy tưởng tượng cắt dọc một cạnh bên rồi trải phẳng các mặt bên. Mỗi chiều trên hình trải ứng với độ dài nào?
 

@@ -182,6 +182,8 @@ As $x\to2$ this tends to $-\dfrac14$. So $f'(2)=-\dfrac14$.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Substituting $x=x_0$ straight into the quotient.**
 
@@ -223,6 +225,8 @@ As $x\to2$ this tends to $-\dfrac14$. So $f'(2)=-\dfrac14$.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Check the units as you differentiate. If position is in metres and time is in seconds, what units should velocity and acceleration have?
 
@@ -533,4 +537,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Rules of differentiation](lesson:differentiation-rules)
 - [The second derivative](lesson:second-derivative)
 
-Ready to try the [chapter review test](review:derivatives)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:derivatives) a go. If anything still feels shaky, a practice level below will help it settle.

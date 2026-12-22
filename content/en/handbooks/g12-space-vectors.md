@@ -154,6 +154,8 @@ So there are $3$ other vectors equal to $\overrightarrow{AA'}$ and $4$ vectors o
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Wrong coordinates in a projection.**
 
@@ -183,6 +185,8 @@ So there are $3$ other vectors equal to $\overrightarrow{AA'}$ and $4$ vectors o
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Add the components of a displacement vector to the coordinates of its starting point. Do you end up at the intended destination?
 
@@ -435,4 +439,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Coordinate system in space](lesson:coordinate-system-space)
 - [Operations on vectors in coordinates](lesson:vector-coordinate-operations)
 
-Ready to try the [chapter review test](review:vectors-space)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:vectors-space) a go. If anything still feels shaky, a practice level below will help it settle.

@@ -190,6 +190,8 @@ Vậy các mệnh đề a), d) đúng; các mệnh đề b), c) sai.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Nhân số mũ khi nhân hai luỹ thừa cùng cơ số.**
 
@@ -231,6 +233,8 @@ Vậy các mệnh đề a), d) đúng; các mệnh đề b), c) sai.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Khoanh cơ số và biểu thức bên trong mỗi lôgarit. Khi giải bất phương trình, cơ số nằm ở phía nào của $1$?
 
@@ -511,4 +515,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Hàm số mũ và hàm số lôgarit](lesson:exp-log-functions)
 - [Phương trình, bất phương trình mũ và lôgarit](lesson:exp-log-equations)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:exp-log). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:exp-log). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

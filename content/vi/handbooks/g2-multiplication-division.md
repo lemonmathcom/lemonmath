@@ -182,6 +182,8 @@ Vậy a) mỗi đĩa có $6$ chiếc bánh; b) bà cần $6$ cái hộp.
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Cộng hai thừa số thay vì nhân.**
 
@@ -223,6 +225,8 @@ Vậy a) mỗi đĩa có $6$ chiếc bánh; b) bà cần $6$ cái hộp.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Em nghĩ lại về những chiếc đũa của Mai nhé. Nếu đã biết $2\times5=10$, em có trả lời ngay được câu hỏi thứ hai về số đôi đũa mà không cần đếm lại không?
 

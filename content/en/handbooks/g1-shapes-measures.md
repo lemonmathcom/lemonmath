@@ -164,6 +164,8 @@ So a) it is $9$ o'clock; b) yesterday was Wednesday and tomorrow is Friday.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Thinking a turned square is no longer a square.**
 

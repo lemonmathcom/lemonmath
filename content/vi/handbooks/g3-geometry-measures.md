@@ -177,6 +177,8 @@ $$1000-750=250\ \text{(ml)}.$$
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Nhầm chu vi với diện tích.**
 
@@ -218,6 +220,8 @@ $$1000-750=250\ \text{(ml)}.$$
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Em nhớ lại tấm thiệp của Minh: câu hỏi nào nói về đường viền quanh mép, câu hỏi nào nói về phủ kín mặt trước? Mỗi câu đi với đơn vị nào?
 
@@ -493,4 +497,4 @@ Mỗi điều trong cẩm nang đều có một bài học riêng, với hình v
 Đây là chủ đề dễ luyện ở nhà nhất, vì mọi thứ trong đó đều cầm nắm và đo đạc được. Bố mẹ hãy để con dùng thước đo một cuốn sách theo xăng-ti-mét và mi-li-mét, cân gạo bằng cân nhà bếp, đọc số mi-li-lít trên hộp sữa, và xem đồng hồ kim để báo giờ trước khi cả nhà ra ngoài. Cho con tự trả tiền một món đồ nhỏ ở cửa hàng rồi cùng con kiểm tra tiền thừa sẽ biến một phép trừ thành điều con thật sự quan tâm.
 :::
 
-Khi đã tự giải được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g3-perimeter-and-area). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi em tự làm được các ví dụ, mình cùng thử [bài kiểm tra ôn chương](review:g3-perimeter-and-area) nhé. Chưa chắc chỗ nào, em cứ chọn một mức luyện tập bên dưới.

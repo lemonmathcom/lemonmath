@@ -158,6 +158,8 @@ Vậy cả giải có $37$ bàn thắng.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Tổng tần số khác cỡ mẫu** (đếm sót, đếm trùng). Hãy luôn cộng hàng tần số rồi so với $n$.
 :::
@@ -175,6 +177,8 @@ Vậy cả giải có $37$ bàn thắng.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Cộng các tần số rồi đối chiếu với cỡ mẫu. Nếu tổng các tỉ lệ hơi lệch $100\%$, hãy xem bạn đã làm tròn ở bước nào.
 
@@ -394,4 +398,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Bảng tần số tương đối và biểu đồ tần số tương đối](lesson:relative-frequency-tables)
 - [Bảng tần số, tần số tương đối ghép nhóm và biểu đồ](lesson:grouped-frequency-tables)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-frequency). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g9-frequency) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

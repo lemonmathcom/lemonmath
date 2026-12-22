@@ -215,6 +215,8 @@ Vậy bác cưa được $8$ đoạn gỗ, mỗi đoạn được sơn $0{,}15$ 
 
 ## Những lỗi dễ mắc
 
+Nhiều bạn nhỏ cũng hay nhầm ở những chỗ dưới đây. Em đọc chậm từng lỗi nhé, lần sau em sẽ tự nhận ra.
+
 :::warning
 **Đặt thẳng chữ số cuối thay vì thẳng dấu phẩy.**
 
@@ -256,6 +258,8 @@ Vậy bác cưa được $8$ đoạn gỗ, mỗi đoạn được sơn $0{,}15$ 
 :::
 
 ## Tự luyện theo bốn mức
+
+Em bắt đầu từ mức dễ nhất nhé. Làm xong một bài, em mở lời giải so lại từng bước.
 
 **Tự kiểm tra.** Em quay lại túi trái cây của Mai nhé. Viết $1{,}25$ và $0{,}8$ thẳng cột theo dấu phẩy: em được kết quả nào, và bạn kia đã nhầm ở đâu?
 

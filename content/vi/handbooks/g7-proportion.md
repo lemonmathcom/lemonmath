@@ -158,6 +158,8 @@ Vậy a) tỉ lệ thuận, $k=3$; b) tỉ lệ nghịch, $a=12$; c) không tỉ
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Nhân chéo nhầm vị trí.**
 
@@ -199,6 +201,8 @@ Vậy a) tỉ lệ thuận, $k=3$; b) tỉ lệ nghịch, $a=12$; c) không tỉ
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Nếu một đại lượng tăng gấp đôi thì đại lượng kia thay đổi thế nào? Dùng dự đoán ấy để kiểm tra xem bạn đã chọn đúng kiểu tỉ lệ chưa.
 
@@ -428,4 +432,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau](lesson:proportions)
 - [Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch](lesson:direct-proportion)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-proportion). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g7-proportion) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

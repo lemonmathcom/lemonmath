@@ -165,6 +165,8 @@ So $M_e=20$, $Q_1\approx12.86$, $Q_3\approx28.33$ minutes.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Overlapping classes or classes with gaps.**
 
@@ -196,6 +198,8 @@ So $M_e=20$, $Q_1\approx12.86$, $Q_3\approx28.33$ minutes.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Start with the cumulative frequencies. Your estimate of the median should fall within the boundaries of the class you identified.
 
@@ -481,4 +485,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Grouped data](lesson:grouped-data)
 - [Mean, median, quartiles and mode of grouped data](lesson:grouped-central-tendency)
 
-Ready to try the [chapter review test](review:grouped-central)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:grouped-central) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

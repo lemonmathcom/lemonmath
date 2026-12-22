@@ -169,6 +169,8 @@ Vậy $ABCD$ là hình chữ nhật.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Nhầm tổng góc của tứ giác với của tam giác.**
 
@@ -210,6 +212,8 @@ Vậy $ABCD$ là hình chữ nhật.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Thử tìm một tứ giác thỏa mãn gần hết giả thiết. Điều kiện còn thiếu giúp bạn phân biệt hai loại hình nào?
 
@@ -426,4 +430,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Hình chữ nhật](lesson:rectangles)
 - [Hình thoi và hình vuông](lesson:rhombuses-and-squares)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-quadrilaterals). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g8-quadrilaterals). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

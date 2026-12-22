@@ -153,6 +153,8 @@ Vậy từ đỉnh tháp có thể nhìn xa khoảng $32$ km.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Quên nhân đôi khi tính dây.** Có bạn tính dây cách tâm $6$ cm của $(O; 10\text{ cm})$ dài $\sqrt{100-36}=8$ cm. Nhưng $8$ cm chỉ là nửa dây $HA$. Đúng là $AB=16$ cm.
 :::
@@ -176,6 +178,8 @@ Vậy từ đỉnh tháp có thể nhìn xa khoảng $32$ km.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Nối tâm với tiếp điểm hoặc trung điểm của một dây không đi qua tâm. Góc vuông vừa xuất hiện giúp bạn tìm độ dài nào?
 
@@ -397,4 +401,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Vị trí tương đối của đường thẳng và đường tròn](lesson:line-circle-positions)
 - [Vị trí tương đối của hai đường tròn](lesson:two-circle-positions)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-circles). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g9-circles) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

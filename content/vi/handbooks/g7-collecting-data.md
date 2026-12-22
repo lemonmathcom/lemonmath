@@ -150,6 +150,8 @@ Vậy a) $29$ °C; b) $34$ °C lúc 14 giờ; c) tăng từ 6 giờ đến 14 gi
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Chia trục không đều.**
 
@@ -175,6 +177,8 @@ Vậy a) $29$ °C; b) $34$ °C lúc 14 giờ; c) tăng từ 6 giờ đến 14 gi
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Thử kể lại biểu đồ bằng một câu có đủ đại lượng, đơn vị và khoảng thời gian. Một người không nhìn biểu đồ có hiểu ý bạn không?
 
@@ -491,4 +495,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Thu thập và phân loại dữ liệu. Biểu đồ hình quạt tròn](lesson:g7-collecting-classifying-data)
 - [Biểu đồ đoạn thẳng](lesson:line-graphs)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-collecting-data). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g7-collecting-data) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

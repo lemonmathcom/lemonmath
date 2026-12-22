@@ -164,6 +164,8 @@ Vậy a) đồng hồ chỉ $9$ giờ; b) hôm qua là thứ Tư, ngày mai là 
 
 ## Những lỗi dễ mắc
 
+Ai mới học cũng dễ vấp vài chỗ dưới đây. Em xem vì sao bị nhầm rồi đọc cách sửa nhé.
+
 :::warning
 **Nghĩ rằng hình vuông bị xoay thì không còn là hình vuông.**
 
@@ -205,6 +207,8 @@ Vậy a) đồng hồ chỉ $9$ giờ; b) hôm qua là thứ Tư, ngày mai là 
 :::
 
 ## Tự luyện theo bốn mức
+
+Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chiếu với lời giải bên dưới.
 
 **Tự kiểm tra.** Em quay lại bàn ăn ở phần Mở đầu nhé. Chiếc bánh quy là vật có viền tròn và không có góc: đó là hình tròn. Viên xúc xắc và hộp cơm đều có $6$ mặt; xúc xắc có dạng khối lập phương, hộp cơm có dạng khối hộp chữ nhật. Cây thước giúp em biết hộp bút dài bao nhiêu xăng-ti-mét, còn đồng hồ 🕖 đang chỉ $7$ giờ. Các bài dưới đây cũng cần em quan sát cẩn thận như thế.
 

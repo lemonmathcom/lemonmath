@@ -206,6 +206,8 @@ So there are $34$ bottles still waiting in the classroom.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **Writing the numbers in the wrong columns.**
 

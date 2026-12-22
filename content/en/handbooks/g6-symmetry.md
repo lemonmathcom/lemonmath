@@ -122,6 +122,8 @@ So Mai gets an isosceles trapezium with an area of $50\ \text{cm}^2$.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Taking a diagonal of a rectangle as a line of symmetry.**
 
@@ -163,6 +165,8 @@ So Mai gets an isosceles trapezium with an area of $50\ \text{cm}^2$.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** A fold tests for a line of symmetry. To test for a centre of symmetry, trace the shape and turn the tracing through $180^\circ$ about the proposed centre.
 

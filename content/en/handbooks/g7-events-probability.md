@@ -136,6 +136,8 @@ For $B$ we simplify by dividing the numerator and the denominator by $4$. So the
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Seeing two possibilities and saying the probability is $\dfrac12$.**
 
@@ -161,6 +163,8 @@ For $B$ we simplify by dividing the numerator and the denominator by $4$. So the
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** List the possible outcomes without counting any twice. If your list covers every possibility, the probabilities should add up to one.
 
@@ -473,4 +477,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Introducing events](lesson:intro-to-events)
 - [Introducing the probability of an event](lesson:intro-to-probability)
 
-Ready to try the [chapter review test](review:g7-events-probability)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g7-events-probability) a go. If anything still feels shaky, a practice level below will help it settle.

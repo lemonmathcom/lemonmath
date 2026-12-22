@@ -113,6 +113,8 @@ Vậy $AC\approx7{,}71$ cm và $AB\approx9{,}19$ cm.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Nhầm cạnh đối và cạnh kề.** Nhiều bạn viết, trong tam giác vuông tại $A$, $\sin C=\dfrac{AC}{BC}$. Chỗ này sai vì cạnh đối diện góc $C$ là $AB$. Đúng là $\sin C=\dfrac{AB}{BC}$.
 :::
@@ -142,6 +144,8 @@ Vậy $AC\approx7{,}71$ cm và $AB\approx9{,}19$ cm.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Đổi góc nhọn đang xét rồi gọi lại tên cạnh đối và cạnh kề. Cạnh nào vẫn giữ nguyên tên?
 
@@ -397,4 +401,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Tỉ số lượng giác của góc nhọn](lesson:acute-angle-trig-ratios)
 - [Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng](lesson:right-triangle-side-angle-relations)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-right-triangle-trig). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g9-right-triangle-trig) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

@@ -176,6 +176,8 @@ Vậy kết quả lần lượt là $59$; $58$; $45$; $74$.
 
 ## Những lỗi dễ mắc
 
+Ai mới học cũng dễ vấp vài chỗ dưới đây. Em xem vì sao bị nhầm rồi đọc cách sửa nhé.
+
 :::warning
 **Viết số theo đúng như tiếng đọc.**
 
@@ -217,6 +219,8 @@ Vậy kết quả lần lượt là $59$; $58$; $45$; $74$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chiếu với lời giải bên dưới.
 
 **Tự kiểm tra.** Em quay lại giá bút ở phần Mở đầu nhé. $3$ bó và $4$ chiếc bút rời là $34$ chiếc. Bạn mang thêm $2$ bó và $5$ chiếc rời, tức là $25$ chiếc. Hàng đơn vị: $4+5=9$; hàng chục: $3+2=5$; vậy tất cả có $34+25=59$ chiếc bút. Bài nào dưới đây cũng trở nên dễ hơn ngay khi em tách các số thành chục và đơn vị.
 

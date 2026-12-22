@@ -158,6 +158,8 @@ So the orthocentre $H$ lies on $AM$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Pairing a side with the wrong angle.**
 
@@ -193,6 +195,8 @@ So the orthocentre $H$ lies on $AM$.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Add the two shorter lengths. If they only just equal the longest, lay the pieces end to end and picture why the triangle won’t close.
 
@@ -442,4 +446,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Concurrency of the medians and of the angle bisectors](lesson:medians-angle-bisectors)
 - [Concurrency of the perpendicular bisectors and of the altitudes](lesson:perpendicular-bisectors-altitudes)
 
-Ready to try the [chapter review test](review:g7-triangle-relations)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g7-triangle-relations), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

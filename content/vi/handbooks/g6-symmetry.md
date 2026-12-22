@@ -122,6 +122,8 @@ Vậy Mai được một hình thang cân có diện tích $50\ \text{cm}^2$.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Coi đường chéo của mọi hình chữ nhật là trục đối xứng.**
 
@@ -163,6 +165,8 @@ Vậy Mai được một hình thang cân có diện tích $50\ \text{cm}^2$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Bạn có thể thử bằng giấy. Gấp để kiểm tra trục đối xứng, rồi mở ra và xoay nửa vòng để tìm tâm đối xứng.
 

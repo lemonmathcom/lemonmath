@@ -148,6 +148,8 @@ So $P(A\cap B)=\dfrac1{52}$ and $P(A\cup B)=\dfrac4{13}$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Multiplying whenever the word “and” appears.** Wrong: always write $P(A\cap B)=P(A)P(B)$. This rule requires $A$ and $B$ to be independent. First check the design of the experiment or verify $P(A\cap B)=P(A)P(B)$.
 :::
@@ -167,6 +169,8 @@ The first two are where most people slip. Before you multiply, ask yourself: are
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Write down which events can happen together. If you add their probabilities, have you counted an overlap twice?
 
@@ -418,4 +422,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [The addition rule](lesson:addition-rule)
 - [The multiplication rule for independent events](lesson:multiplication-rule)
 
-Ready to try the [chapter review test](review:probability-rules)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:probability-rules), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

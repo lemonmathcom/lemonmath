@@ -170,6 +170,8 @@ Vậy $OA=OB$.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Quên trừ cả hai góc.**
 
@@ -211,6 +213,8 @@ Vậy $OA=OB$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Khi viết hai tam giác bằng nhau, hãy đọc lần lượt tên các đỉnh tương ứng. Kiểm tra xem hai cạnh bạn định suy ra có thật sự nằm cùng vị trí không.
 
@@ -463,4 +467,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Các trường hợp bằng nhau của tam giác vuông](lesson:right-triangle-congruence)
 - [Tam giác cân. Đường trung trực của đoạn thẳng](lesson:isosceles-perpendicular-bisector)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-congruent-triangles). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g7-congruent-triangles) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

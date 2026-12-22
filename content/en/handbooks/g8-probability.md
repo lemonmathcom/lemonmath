@@ -102,6 +102,8 @@ So the experimental probability is $\dfrac15$, slightly larger than the theoreti
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Treating outcomes that are not equally likely as equally likely.**
 
@@ -143,6 +145,8 @@ So the experimental probability is $\dfrac15$, slightly larger than the theoreti
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Separate what the model predicts from what your experiment recorded. The relative frequency can change from one set of trials to the next.
 
@@ -365,4 +369,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Possible outcomes and favourable outcomes. Calculating probability as a ratio](lesson:possible-favourable-outcomes)
 - [Experimental and theoretical probability, with applications](lesson:experimental-theoretical-probability)
 
-Ready to try the [chapter review test](review:g8-probability)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g8-probability), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

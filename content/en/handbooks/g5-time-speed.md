@@ -180,6 +180,8 @@ So the motorcyclist arrives at $10{:}05$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Writing minutes as if they were tenths of an hour.**
 

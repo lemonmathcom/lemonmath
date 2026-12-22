@@ -120,6 +120,8 @@ Vậy xác suất sản phẩm bị lỗi là $0{,}032$, tức $3{,}2\%$.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Nhầm $P(A\mid B)$ với $P(B\mid A)$.** Trong một ví dụ giả định, có $45$ trong số $50$ người bệnh nhận kết quả dương tính và tổng cộng có $140$ người dương tính.
 
@@ -149,6 +151,8 @@ Vậy xác suất sản phẩm bị lỗi là $0{,}032$, tức $3{,}2\%$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Đọc điều kiện sau dấu gạch đứng trước. Khi đã biết điều kiện ấy xảy ra, những trường hợp nào còn được tính trong mẫu số?
 
@@ -426,4 +430,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Xác suất có điều kiện](lesson:conditional-probability-intro)
 - [Công thức xác suất toàn phần và công thức Bayes](lesson:total-probability-bayes)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:conditional-probability). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:conditional-probability) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

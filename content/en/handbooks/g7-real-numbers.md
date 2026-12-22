@@ -156,6 +156,8 @@ So the rational numbers are $-5$, $\dfrac23$, $0.25$, $\sqrt{16}$, $0.\dot6$; th
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Looking at the denominator before simplifying.**
 
@@ -197,6 +199,8 @@ So the rational numbers are $-5$, $\dfrac23$, $0.25$, $\sqrt{16}$, $0.\dot6$; th
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Cancel common factors first. A prime factor in the original denominator might disappear when you simplify the fraction.
 
@@ -458,4 +462,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Introducing recurring decimals. Irrational numbers. Principal square roots](lesson:recurring-decimals)
 - [The set of real numbers](lesson:set-of-real-numbers)
 
-Ready to try the [chapter review test](review:g7-real-numbers)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g7-real-numbers) a go. If anything still feels shaky, a practice level below will help it settle.

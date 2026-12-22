@@ -183,6 +183,8 @@ Vậy a) $x=-\dfrac32$; b) $x=\dfrac12$; c) $x=\dfrac23$.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **So sánh số âm như số dương.**
 
@@ -224,6 +226,8 @@ Vậy a) $x=-\dfrac32$; b) $x=\dfrac12$; c) $x=\dfrac23$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Thử giải cùng một phép tính bằng phân số và bằng số thập phân nếu phân số viết được dưới dạng số thập phân hữu hạn. Đối chiếu hai kết quả để tìm chỗ nhầm dấu.
 
@@ -489,4 +493,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Lũy thừa với số mũ tự nhiên của một số hữu tỉ](lesson:powers-of-rational-numbers)
 - [Thứ tự thực hiện các phép tính. Quy tắc chuyển vế](lesson:operations-and-transposition)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g7-rational-numbers). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g7-rational-numbers). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

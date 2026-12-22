@@ -177,6 +177,8 @@ $$1000-750=250\ \text{(ml)}.$$
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Mixing up perimeter and area.**
 
@@ -493,4 +495,4 @@ Each idea here has its own lesson, with pictures to look at and things to try wi
 This topic is the easiest one to practise at home, because everything in it can be touched and measured. Let your child measure a book with a ruler in centimetres and millimetres, weigh rice on the kitchen scale, read the millilitres on a milk carton, and tell you the time on a clock with hands before going out. Paying for a small item at a shop and checking the change together turns a subtraction into something your child really cares about.
 :::
 
-When you can do the examples on your own, try the [chapter review test](review:g3-perimeter-and-area). You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g3-perimeter-and-area) a go. If anything still feels shaky, a practice level below will help it settle.

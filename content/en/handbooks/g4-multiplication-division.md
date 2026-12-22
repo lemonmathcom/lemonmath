@@ -216,6 +216,8 @@ So a) on average each friend read $7$ books; b) $9$ boxes hold $108$ pencils.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Not moving the second partial product to the left.**
 
@@ -553,4 +555,4 @@ If you get stuck on a step, there is no shame in going back: follow the link for
 - [Problems using the unitary method](lesson:unitary-method)
 - [Lists of statistical data](lesson:statistical-data-lists)
 
-When the worked examples feel easy, try the [chapter review test](review:g4-multiplication-division). You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g4-multiplication-division), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

@@ -158,6 +158,8 @@ So a) direct proportion, $k=3$; b) inverse proportion, $a=12$; c) neither.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Cross-multiplying the wrong terms.**
 
@@ -199,6 +201,8 @@ So a) direct proportion, $k=3$; b) inverse proportion, $a=12$; c) neither.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Imagine doubling one quantity. Would the other double, halve or do neither? Check your prediction against the ratios or products in the data.
 
@@ -425,4 +429,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Proportions. Properties of a chain of equal ratios](lesson:proportions)
 - [Direct proportion. Inverse proportion](lesson:direct-proportion)
 
-Ready to try the [chapter review test](review:g7-proportion)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g7-proportion), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

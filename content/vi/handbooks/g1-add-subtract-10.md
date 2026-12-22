@@ -178,6 +178,8 @@ $6-3=3$ (con chim)
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Đếm lại cả số bắt đầu.**
 
@@ -219,6 +221,8 @@ $6-3=3$ (con chim)
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Em quay lại sân nhà có đàn gà con nhé. Đầu tiên có $2$ chú chạy đến, nên $3+2=5$. Sau đó $1$ chú đi về chuồng, nên $5-1=4$. Trên sân còn $4$ chú gà con. Các bài dưới đây em cũng làm như vậy: tưởng tượng chuyện gì xảy ra, chọn phép cộng hay phép trừ, rồi đếm thêm hoặc đếm lùi.
 
@@ -484,4 +488,4 @@ Nếu còn loại phép tính nào em thấy chưa vững, em mở bài học t�
 - [Phép trừ trong phạm vi 10](lesson:subtraction-within-10)
 - [Bảng cộng, bảng trừ trong phạm vi 10](lesson:addition-subtraction-facts-to-10)
 
-Khi đã tự làm được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g1-add-subtract-within-10). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi em tự làm được các ví dụ, mình cùng thử [bài kiểm tra ôn chương](review:g1-add-subtract-within-10) nhé. Chưa chắc chỗ nào, em cứ chọn một mức luyện tập bên dưới.

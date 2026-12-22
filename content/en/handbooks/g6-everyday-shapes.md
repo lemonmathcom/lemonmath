@@ -150,6 +150,8 @@ So the garden has a perimeter of $40$ m and an area of $96\ \text{m}^2$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Thinking every rhombus has right angles.**
 
@@ -191,6 +193,8 @@ So the garden has a perimeter of $40$ m and an area of $96\ \text{m}^2$.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Trace the new edge with your finger. Count every turn, then check your units. A length in centimetres and an area in square centimetres tell you different things.
 
@@ -443,4 +447,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Equilateral triangles. Squares. Regular hexagons. Rectangles. Rhombuses. Parallelograms. Isosceles trapeziums](lesson:triangles-squares-hexagons)
 - [Perimeter and area of familiar quadrilaterals](lesson:quadrilateral-perimeter-area)
 
-Ready to try the [chapter review test](review:g6-everyday-shapes)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g6-everyday-shapes), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

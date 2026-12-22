@@ -136,6 +136,8 @@ Vậy có tất cả $3+2+1=6$ đường thẳng: $AB$, $AC$, $AD$, $BC$, $BD$, 
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Cộng độ dài khi chưa biết điểm nào nằm giữa.**
 
@@ -177,6 +179,8 @@ Vậy có tất cả $3+2+1=6$ đường thẳng: $AB$, $AC$, $AD$, $BC$, $BD$, 
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Vẽ lại hình sau khi đổi vị trí các điểm. Miễn là các giả thiết vẫn được giữ nguyên, kết luận nào không thay đổi?
 
@@ -407,4 +411,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Đoạn thẳng. Độ dài đoạn thẳng. Trung điểm của đoạn thẳng](lesson:line-segments)
 - [Góc. Số đo góc](lesson:intro-to-angles)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-basic-geometry). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g6-basic-geometry). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

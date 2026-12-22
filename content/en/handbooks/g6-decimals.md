@@ -126,6 +126,8 @@ So a) $-0.37$; b) $2.05=\dfrac{41}{20}$ and $-0.125=\dfrac{-1}{8}$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Comparing negative decimals like positive ones.**
 
@@ -167,6 +169,8 @@ So a) $-0.37$; b) $2.05=\dfrac{41}{20}$ and $-0.125=\dfrac{-1}{8}$.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Circle the amount that represents 100% at each stage. After the first price change, the next percentage applies to a different amount.
 
@@ -404,4 +408,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Rounding and estimating](lesson:rounding-and-estimating)
 - [Problems involving ratios and percentages](lesson:ratio-percentage-problems)
 
-Ready to try the [chapter review test](review:g6-decimals)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g6-decimals), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

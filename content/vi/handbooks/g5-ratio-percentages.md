@@ -185,6 +185,8 @@ Vậy a) chiếc áo giá $153\,000$ đồng; b) cuốn sách có $150$ trang.
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Viết tỉ số của hai số đo khác đơn vị.**
 
@@ -226,6 +228,8 @@ Vậy a) chiếc áo giá $153\,000$ đồng; b) cuốn sách có $150$ trang.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Em vẽ sơ đồ đoạn thẳng cho con lợn đất của Mai và Hà nhé. Có tất cả mấy phần, mỗi phần là bao nhiêu tiền, và làm thế nào để tìm phần của Mai theo tỉ số phần trăm?
 

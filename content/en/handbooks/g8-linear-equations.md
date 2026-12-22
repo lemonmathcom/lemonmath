@@ -121,6 +121,8 @@ So the width is $12$ m and the length is $18$ m.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Moving a term without changing its sign.**
 
@@ -162,6 +164,8 @@ So the width is $12$ m and the length is $18$ m.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Put your answer back into the original problem. Do the two totals agree, and have you used the same units on both sides?
 
@@ -382,4 +386,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Linear equations in one unknown](lesson:linear-equations-one-unknown)
 - [Solving word problems by forming equations](lesson:g8-equation-word-problems)
 
-Ready to try the [chapter review test](review:g8-linear-equations-functions)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g8-linear-equations-functions) a go. If anything still feels shaky, a practice level below will help it settle.

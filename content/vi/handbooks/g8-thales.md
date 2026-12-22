@@ -132,6 +132,8 @@ Vậy $\dfrac{AB}{CD}=\dfrac43$.
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Lập tỉ số lẫn lộn.**
 
@@ -173,6 +175,8 @@ Vậy $\dfrac{AB}{CD}=\dfrac43$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Đọc từng tỉ số thành lời và chỉ vào hai đoạn thẳng trên hình. Nếu đảo một tỉ số, bạn phải thay đổi tỉ số nào ở vế kia?
 
@@ -392,4 +396,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Đường trung bình của tam giác](lesson:triangle-midline)
 - [Tính chất đường phân giác của tam giác](lesson:angle-bisector-theorem)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-thales). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g8-thales). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

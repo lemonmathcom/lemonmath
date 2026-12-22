@@ -126,6 +126,8 @@ Vậy a) $-0{,}37$; b) $2{,}05=\dfrac{41}{20}$ và $-0{,}125=\dfrac{-1}{8}$.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **So sánh số thập phân âm như số dương.**
 
@@ -167,6 +169,8 @@ Vậy a) $-0{,}37$; b) $2{,}05=\dfrac{41}{20}$ và $-0{,}125=\dfrac{-1}{8}$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Gặp một bài tăng hoặc giảm giá, hãy khoanh số tiền được coi là $100\%$ ở mỗi lần thay đổi. Hai lần giảm giá có thể dùng hai mốc khác nhau.
 
@@ -407,4 +411,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Làm tròn và ước lượng](lesson:rounding-and-estimating)
 - [Một số bài toán về tỉ số và tỉ số phần trăm](lesson:ratio-percentage-problems)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-decimals). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g6-decimals) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

@@ -146,6 +146,8 @@ Vậy $\text{BCNN}(10,12,15)=60$ và các bội chung nhỏ hơn $200$ là $0$; 
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Cho rằng $0$ không là bội.**
 
@@ -187,6 +189,8 @@ Vậy $\text{BCNN}(10,12,15)=60$ và các bội chung nhỏ hơn $200$ là $0$; 
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Khi đề nói “chia đều”, hãy hỏi mình đang tìm số nhóm hay số phần trong mỗi nhóm. Thử chia ngược lại để xem có dư không.
 
@@ -406,4 +410,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Ước chung. Ước chung lớn nhất](lesson:highest-common-factor)
 - [Bội chung. Bội chung nhỏ nhất](lesson:lowest-common-multiple)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-divisibility). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:g6-divisibility). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

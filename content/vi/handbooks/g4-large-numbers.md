@@ -202,6 +202,8 @@ Vậy đội A thu gom được $750$ vỏ chai, đội B thu gom được $590$
 
 ## Những lỗi dễ mắc
 
+Nhiều bạn nhỏ cũng hay nhầm ở những chỗ dưới đây. Em đọc chậm từng lỗi nhé, lần sau em sẽ tự nhận ra.
+
 :::warning
 **Bỏ quên chữ số $0$ bên trong một lớp.**
 
@@ -243,6 +245,8 @@ Vậy đội A thu gom được $750$ vỏ chai, đội B thu gom được $590$
 :::
 
 ## Tự luyện theo bốn mức
+
+Em bắt đầu từ mức dễ nhất nhé. Làm xong một bài, em mở lời giải so lại từng bước.
 
 **Tự kiểm tra.** Trước khi tính, em hãy ước lượng bằng cách làm tròn. Nếu kết quả tính được khác xa con số ước lượng, chắc hẳn có chỗ nào đó bị nhầm, và rất đáng để em xem lại.
 
@@ -524,4 +528,4 @@ Nếu còn bước nào em thấy chưa vững, em cứ thong thả thôi: mở 
 - [Biểu thức chứa chữ](lesson:expressions-with-letters)
 - [Giải bài toán có ba bước tính](lesson:three-step-problems)
 
-Khi đã tự giải được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g4-large-numbers). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, em thử làm [bài kiểm tra ôn chương](review:g4-large-numbers) nhé. Em cũng có thể chọn một mức luyện tập bên dưới.

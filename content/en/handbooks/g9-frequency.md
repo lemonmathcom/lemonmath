@@ -158,6 +158,8 @@ So $37$ goals were scored in the whole tournament.
 
 ## Common mistakes
 
+If you have tripped over any of these, you are in good company. Each one comes with the reason and a fix, so you understand it rather than just memorise it.
+
 :::warning
 **The frequencies do not add up to the sample size** (missed or double-counted values). Always add the frequency row and compare it with $n$.
 :::
@@ -175,6 +177,8 @@ So $37$ goals were scored in the whole tournament.
 :::
 
 ## Practice at four levels
+
+Take your time and work upwards from recall. Getting stuck for a minute on scratch paper is part of how an idea settles in.
 
 **Pause and check.** Add the frequencies and compare the result with the sample size. If the percentages don’t quite add up to 100%, check for rounding.
 
@@ -393,4 +397,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Relative frequency tables and charts](lesson:relative-frequency-tables)
 - [Grouped frequency and relative frequency tables and charts](lesson:grouped-frequency-tables)
 
-Ready to try the [chapter review test](review:g9-frequency)? You can also choose a level below for more practice.
+When you can work through the examples on your own, the [chapter review test](review:g9-frequency) is a good place to check yourself. If you would rather take it more slowly, pick a level below.

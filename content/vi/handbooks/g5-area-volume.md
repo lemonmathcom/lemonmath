@@ -208,6 +208,8 @@ Vậy hộp hình lập phương cần nhiều giấy hơn ($1350\ \text{cm}^2$ 
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Quên chia cho $2$ khi tính diện tích hình tam giác.**
 
@@ -249,6 +251,8 @@ Vậy hộp hình lập phương cần nhiều giấy hơn ($1350\ \text{cm}^2$ 
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Em quay lại bể cá không nắp của nhà Nam nhé. Những mặt nào cần kính, vậy công thức nào cho số kính, và công thức nào cho lượng nước? Em nhớ rằng $1\ \text{dm}^3$ chứa vừa $1$ lít.
 

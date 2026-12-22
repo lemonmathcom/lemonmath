@@ -167,6 +167,8 @@ Vậy $M_e=20$, $Q_1\approx12{,}86$, $Q_3\approx28{,}33$ phút.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Chia nhóm chồng lấn hoặc bỏ trống.**
 
@@ -198,6 +200,8 @@ Vậy $M_e=20$, $Q_1\approx12{,}86$, $Q_3\approx28{,}33$ phút.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Hãy xác định nhóm chứa trung vị bằng tần số tích lũy trước khi nội suy. Giá trị ước lượng phải nằm trong khoảng giới hạn bởi hai đầu mút của nhóm.
 
@@ -481,4 +485,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Mẫu số liệu ghép nhóm](lesson:grouped-data)
 - [Các số đặc trưng đo xu thế trung tâm](lesson:grouped-central-tendency)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:grouped-central). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:grouped-central) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

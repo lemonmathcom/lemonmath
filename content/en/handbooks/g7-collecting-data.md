@@ -150,6 +150,8 @@ Hence a) $29$ °C; b) $34$ °C at 14:00; c) rising from 06:00 to 14:00, falling 
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Uneven scale on an axis.**
 
@@ -175,6 +177,8 @@ Hence a) $29$ °C; b) $34$ °C at 14:00; c) rising from 06:00 to 14:00, falling 
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Look at the units and the scale before reading off a value. For a pie chart, check that the sector angles add up to $360^\circ$.
 
@@ -490,4 +494,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Collecting and classifying data. Pie charts](lesson:g7-collecting-classifying-data)
 - [Line graphs](lesson:line-graphs)
 
-Ready to try the [chapter review test](review:g7-collecting-data)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g7-collecting-data), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

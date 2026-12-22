@@ -165,6 +165,8 @@ So there are three monomials: $5$, $-x^2y$ and $\dfrac{1}{3}xy^2$.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Thinking that $x+y$ is a monomial.** Some people write: $x+y$ is a monomial. The slip is that a monomial only has multiplication between numbers and variables, never addition. Right: $x+y$ is not a monomial.
 :::
@@ -194,6 +196,8 @@ So there are three monomials: $5$, $-x^2y$ and $\dfrac{1}{3}xy^2$.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Try $x=2$ and $y=1$ in both expressions. A mismatch reveals an error. A match is a useful check, but you still need the algebra to prove the identity.
 
@@ -441,4 +445,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Polynomials. Adding and subtracting polynomials](lesson:polynomials-several-variables)
 - [Multiplying polynomials. Dividing a polynomial by a monomial](lesson:g8-multiplying-polynomials)
 
-Ready to try the [chapter review test](review:g8-polynomials)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g8-polynomials) a go. If anything still feels shaky, a practice level below will help it settle.

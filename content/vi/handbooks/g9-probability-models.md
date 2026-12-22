@@ -115,6 +115,8 @@ Vậy $A$ có $2$, $B$ có $3$ kết quả thuận lợi.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Gộp các kết quả khác nhau.** Sai: tung hai đồng xu có ba kết quả. Đúng: có bốn kết quả, vì $(S; N)$ và $(N; S)$ là hai kết quả khác nhau.
 :::
@@ -138,6 +140,8 @@ Vậy $A$ có $2$, $B$ có $3$ kết quả thuận lợi.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Thử đổi thứ tự hai kết quả. Nếu phép thử phân biệt thứ tự, hãy giữ cả hai khi liệt kê không gian mẫu.
 
@@ -387,4 +391,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Phép thử ngẫu nhiên và không gian mẫu](lesson:random-experiments-sample-space)
 - [Xác suất của biến cố liên quan tới phép thử](lesson:event-probability-experiments)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-probability-models). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g9-probability-models) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

@@ -217,6 +217,8 @@ Vậy a) $\dfrac{8}{15}$; b) $2$; c) Mai đã dùng $21$ m dây.
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Cộng cả các mẫu số với nhau.**
 
@@ -258,6 +260,8 @@ Vậy a) $\dfrac{8}{15}$; b) $2$; c) Mai đã dùng $21$ m dây.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Trước khi tính, em hãy hình dung các phân số như những miếng bánh. Kết quả lớn hơn hay bé hơn $1$? Lớn hơn hay bé hơn $\dfrac12$? Một hình dung nhanh như thế thường báo cho em biết khi có chỗ nào đó chưa ổn.
 
@@ -553,4 +557,4 @@ Nếu một bước nào đó em thấy còn chông chênh, điều ấy hoàn t
 - [Phép nhân phân số. Phép chia phân số](lesson:multiplying-fractions)
 - [Tìm phân số của một số](lesson:fraction-of-an-amount)
 
-Khi đã tự giải được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g4-fractions). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi em tự làm được các ví dụ, mình cùng thử [bài kiểm tra ôn chương](review:g4-fractions) nhé. Chưa chắc chỗ nào, em cứ chọn một mức luyện tập bên dưới.

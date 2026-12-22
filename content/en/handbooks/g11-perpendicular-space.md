@@ -198,6 +198,8 @@ So statements a), b), d) are true; statement c) is false.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Assuming two lines perpendicular to a third must be parallel.**
 
@@ -239,6 +241,8 @@ So statements a), b), d) are true; statement c) is false.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** For a distance to a plane, mark the foot of the perpendicular. Can you explain why your segment is perpendicular to the entire plane?
 
@@ -483,4 +487,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Distances in space](lesson:distances-space)
 - [Volumes of solids](lesson:volumes)
 
-Ready to try the [chapter review test](review:perpendicular-space)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:perpendicular-space) a go. If anything still feels shaky, a practice level below will help it settle.

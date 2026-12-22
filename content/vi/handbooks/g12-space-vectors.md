@@ -154,6 +154,8 @@ Vậy có $3$ vectơ khác bằng $\overrightarrow{AA'}$ và $4$ vectơ đối c
 
 ## Những lỗi dễ mắc
 
+Đây là những bước dễ bị làm vội nhất trong chương. Bạn đọc chậm phần "Vì sao?" của từng lỗi, vì chính lí do ấy mới giúp mình nhớ lâu.
+
 :::warning
 **Hình chiếu sai toạ độ.**
 
@@ -183,6 +185,8 @@ Vậy có $3$ vectơ khác bằng $\overrightarrow{AA'}$ và $4$ vectơ đối c
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
 
 **Tự kiểm tra.** Tính xong tọa độ một vectơ, hãy cộng từng thành phần vào tọa độ điểm đầu. Bạn có tìm lại đúng điểm cuối không?
 
@@ -436,4 +440,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Hệ trục toạ độ trong không gian](lesson:coordinate-system-space)
 - [Biểu thức toạ độ của các phép toán vectơ](lesson:vector-coordinate-operations)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:vectors-space). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Lúc tự giải được các ví dụ mà không cần nhìn lời giải, bạn hãy thử [bài kiểm tra ôn chương](review:vectors-space). Còn nếu thấy chưa chắc, một mức luyện tập vừa sức bên dưới sẽ giúp bạn vững dần.

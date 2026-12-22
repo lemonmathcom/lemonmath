@@ -182,6 +182,8 @@ Vậy $\displaystyle\int(3x^2-4x+5)\,dx=x^3-2x^2+5x+C$.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Dùng công thức luỹ thừa cho $\dfrac1x$.**
 
@@ -223,6 +225,8 @@ Vậy $\displaystyle\int(3x^2-4x+5)\,dx=x^3-2x^2+5x+C$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Tìm nguyên hàm xong, hãy lấy đạo hàm để thử lại. Khi tính diện tích, nhớ kiểm tra nơi hàm số đổi dấu trong đoạn đang xét.
 
@@ -453,4 +457,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Tích phân](lesson:definite-integrals)
 - [Ứng dụng hình học của tích phân](lesson:integral-applications)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:integrals). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:integrals) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

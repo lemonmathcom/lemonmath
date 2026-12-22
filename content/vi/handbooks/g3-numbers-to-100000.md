@@ -187,6 +187,8 @@ Thử lại: $3264+9486=12\,750$.
 
 ## Những lỗi dễ mắc
 
+Nhiều bạn nhỏ cũng hay nhầm ở những chỗ dưới đây. Em đọc chậm từng lỗi nhé, lần sau em sẽ tự nhận ra.
+
 :::warning
 **Bỏ sót chữ số 0.**
 
@@ -228,6 +230,8 @@ Thử lại: $3264+9486=12\,750$.
 :::
 
 ## Tự luyện theo bốn mức
+
+Em bắt đầu từ mức dễ nhất nhé. Làm xong một bài, em mở lời giải so lại từng bước.
 
 **Tự kiểm tra.** Em nhớ lại lễ hội hoa: ngày nào đông khách hơn, và chữ số ở hàng nào của tổng số khách quyết định cách tờ báo làm tròn đến hàng nghìn?
 
@@ -489,4 +493,4 @@ Các bài học dưới đây kể đầy đủ câu chuyện đằng sau mỗi 
 Số lớn có ở khắp quanh con, và việc cùng con đọc to những con số ấy giúp giá trị của từng hàng trở nên thật gần gũi: quãng đường ghi trên biển chỉ dẫn, số trang của một cuốn sách dày, giá tiền trên hoá đơn đi chợ. Bố mẹ cũng có thể cùng con chơi trò "làm tròn đến nghìn" khi đi mua sắm, đoán xem món đồ giá khoảng bao nhiêu rồi mới xem giá thật. Một chiếc đồng hồ có chữ số La Mã ở nhà hay ở trường là chỗ rất thân thiện để con tập đọc I, V, X.
 :::
 
-Khi đã tự giải được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g3-numbers-to-100000). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, em thử làm [bài kiểm tra ôn chương](review:g3-numbers-to-100000) nhé. Em cũng có thể chọn một mức luyện tập bên dưới.

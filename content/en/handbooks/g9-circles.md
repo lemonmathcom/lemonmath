@@ -151,6 +151,8 @@ So from the top of the tower we can see about $32$ km.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Forgetting to double for a chord.** Some people say a chord $6$ cm from the centre of $(O, 10\text{ cm})$ has length $\sqrt{100-36}=8$ cm. But $8$ cm is only half the chord, $HA$. Right: $AB=16$ cm.
 :::
@@ -174,6 +176,8 @@ So from the top of the tower we can see about $32$ km.
 :::
 
 ## Practice at four levels
+
+The four levels get harder as you go, so start wherever feels comfortable. Even a rough attempt of your own makes the worked solution click much faster.
 
 **Pause and check.** Draw the radius to the point of contact. If the line really is a tangent, the angle there must be a right angle.
 
@@ -397,4 +401,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Relative positions of a line and a circle](lesson:line-circle-positions)
 - [Relative positions of two circles](lesson:two-circle-positions)
 
-Ready to try the [chapter review test](review:g9-circles)? You can also choose a level below for more practice.
+Once the examples feel comfortable, try the [chapter review test](review:g9-circles), or choose a level below for more practice. Whatever the result, each question you revisit deepens your grip on this chapter a little more.

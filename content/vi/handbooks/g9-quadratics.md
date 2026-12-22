@@ -186,6 +186,8 @@ Vậy theo kế hoạch, mỗi ngày tổ phải làm $50$ sản phẩm.
 
 ## Những lỗi dễ mắc
 
+Nếu từng vấp ở một trong những chỗ dưới đây, bạn không hề đơn độc đâu. Mỗi lỗi đều kèm lí do và cách sửa, để bạn hiểu chứ không chỉ nhớ.
+
 :::warning
 **Bình phương cả hệ số.**
 
@@ -209,6 +211,8 @@ Vậy theo kế hoạch, mỗi ngày tổ phải làm $50$ sản phẩm.
 :::
 
 ## Tự luyện theo bốn mức
+
+Bạn cứ thong thả đi từ mức nhận biết lên dần. Một lần loay hoay thật sự trên giấy nháp sẽ làm lời giải sau đó sáng ra hơn hẳn.
 
 **Tự kiểm tra.** Nếu đã có hai nghiệm, thử tính tổng và tích của chúng trước khi thay từng nghiệm vào phương trình. Hai kết quả có khớp với hệ số không?
 
@@ -466,4 +470,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Định lí Viète và ứng dụng](lesson:vietes-theorem)
 - [Giải bài toán bằng cách lập phương trình](lesson:g9-equation-word-problems)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g9-quadratics). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi các ví dụ đã trở nên quen tay, [bài kiểm tra ôn chương](review:g9-quadratics) là chỗ tốt để bạn tự soi lại mình. Nếu muốn đi chậm hơn, bạn cứ chọn một mức luyện tập bên dưới.

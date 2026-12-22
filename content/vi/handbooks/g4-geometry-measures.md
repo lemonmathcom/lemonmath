@@ -222,6 +222,8 @@ Vậy a) $500$; $725$; $30$; b) $40$ viên gạch.
 
 ## Những lỗi dễ mắc
 
+Những chỗ dưới đây rất dễ nhầm nếu em làm vội. Em đọc từng lỗi và thử tự sửa trước nhé.
+
 :::warning
 **Đọc nhầm vòng số trên thước đo góc.**
 
@@ -263,6 +265,8 @@ Vậy a) $500$; $725$; $30$; b) $40$ viên gạch.
 :::
 
 ## Tự luyện theo bốn mức
+
+Các bài dưới đây khó dần. Em thử tự làm trên giấy nháp trước, rồi mới mở lời giải ra so nhé.
 
 **Tự kiểm tra.** Với mỗi góc, em hãy tự hỏi trước: góc này hẹp hơn hay rộng hơn góc của trang giấy? Với mỗi lần đổi đơn vị, em hỏi: số của mình phải lớn lên (đổi sang đơn vị bé hơn) hay nhỏ đi (đổi sang đơn vị lớn hơn)?
 
@@ -549,4 +553,4 @@ Nếu còn điều gì em thấy chưa rõ, hãy quay lại bài học của bư
 - [Yến, tạ, tấn. Giây, thế kỉ](lesson:yen-ta-tonnes)
 - [Đề-xi-mét vuông, mét vuông, mi-li-mét vuông](lesson:square-dm-m-mm)
 
-Khi đã tự giải được các ví dụ, em hãy thử [bài kiểm tra ôn chương](review:g4-perpendicular-parallel). Em cũng có thể chọn mức luyện tập bên dưới.
+Khi em tự làm được các ví dụ, mình cùng thử [bài kiểm tra ôn chương](review:g4-perpendicular-parallel) nhé. Chưa chắc chỗ nào, em cứ chọn một mức luyện tập bên dưới.

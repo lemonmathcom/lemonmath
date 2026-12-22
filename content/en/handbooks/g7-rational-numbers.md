@@ -181,6 +181,8 @@ So a) $x=-\dfrac32$; b) $x=\dfrac12$; c) $x=\dfrac23$.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Comparing negative numbers like positive ones.**
 
@@ -222,6 +224,8 @@ So a) $x=-\dfrac32$; b) $x=\dfrac12$; c) $x=\dfrac23$.
 :::
 
 ## Practice at four levels
+
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
 
 **Pause and check.** Look closely at the brackets before you raise a negative number to a power. Which part of the expression are you actually squaring?
 
@@ -489,4 +493,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Natural-number powers of a rational number](lesson:powers-of-rational-numbers)
 - [Order of operations. Moving terms across the equals sign](lesson:operations-and-transposition)
 
-Ready to try the [chapter review test](review:g7-rational-numbers)? You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g7-rational-numbers) a go. If anything still feels shaky, a practice level below will help it settle.

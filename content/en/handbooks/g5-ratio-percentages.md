@@ -185,6 +185,8 @@ So a) the shirt costs $153\,000$ đồng; b) the book has $150$ pages.
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Writing a ratio of two measurements in different units.**
 

@@ -102,6 +102,8 @@ Vậy xác suất thực nghiệm là $\dfrac15$, hơi lớn hơn xác suất l�
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Coi các kết quả không đồng khả năng là đồng khả năng.**
 
@@ -143,6 +145,8 @@ Vậy xác suất thực nghiệm là $\dfrac15$, hơi lớn hơn xác suất l�
 :::
 
 ## Tự luyện theo bốn mức
+
+Bốn mức dưới đây khó dần, nên bạn cứ bắt đầu ở mức thấy vừa sức. Dù chưa chắc hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dễ nhớ hơn nhiều.
 
 **Tự kiểm tra.** Đổi số lần thử nhưng giữ nguyên mô hình. Theo bạn, đại lượng nào có thể thay đổi và xác suất lí thuyết nào vẫn giữ nguyên?
 
@@ -368,4 +372,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Kết quả có thể và kết quả thuận lợi. Cách tính xác suất của biến cố bằng tỉ số](lesson:possible-favourable-outcomes)
 - [Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng](lesson:experimental-theoretical-probability)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g8-probability). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g8-probability) hoặc chọn một mức luyện tập bên dưới. Dù kết quả thế nào, mỗi câu làm lại đều giúp bạn hiểu chương này sâu thêm một chút.

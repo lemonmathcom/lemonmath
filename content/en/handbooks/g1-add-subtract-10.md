@@ -178,6 +178,8 @@ $6-3=3$ (birds)
 
 ## Common mistakes
 
+These are the steps in this chapter that are easiest to rush. Read the "Why?" line of each slowly, because the reason is what makes the fix stick.
+
 :::warning
 **Counting the starting number again.**
 
@@ -484,4 +486,4 @@ If one kind of sum still feels slippery, open the lesson below that matches it a
 - [Subtraction within 10](lesson:subtraction-within-10)
 - [Addition and subtraction facts to 10](lesson:addition-subtraction-facts-to-10)
 
-When the examples feel easy, try the [chapter review test](review:g1-add-subtract-within-10). You can also choose a level below for more practice.
+When you can solve the examples without peeking at the solutions, give the [chapter review test](review:g1-add-subtract-within-10) a go. If anything still feels shaky, a practice level below will help it settle.
