@@ -120,6 +120,44 @@ Vậy lúc đầu kho có $800$ kg gạo.
 **Kiểm tra.** $800\times45:100=360$. Đúng.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: $360$ kg là $45\%$ số gạo lúc đầu
+alt: Một đoạn biểu thị toàn bộ số gạo lúc đầu, tức 100 phần trăm, ghi dấu hỏi; phần đầu ghi 360 kg và 45 phần trăm là số gạo đã bán
+point P1 0,0 ""
+point P2 4.5,0 ""
+point P3 4.5,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 4.5,0 ""
+point P6 10,0 ""
+point P7 10,0.8 ""
+point P8 4.5,0.8 ""
+polygon P5 P6 P7 P8
+label 2.25,0.4 "360 kg"
+point P9 0,1.2 ""
+point P10 10,1.2 ""
+segment P9 P10
+point P11 0,1.2 ""
+point P12 0,0.95 ""
+segment P11 P12
+point P13 10,1.2 ""
+point P14 10,0.95 ""
+segment P13 P14
+label 5,1.7 "? kg: 100%"
+point P15 0,-0.45 ""
+point P16 4.5,-0.45 ""
+segment P15 P16
+point P17 0,-0.45 ""
+point P18 0,-0.2 ""
+segment P17 P18
+point P19 4.5,-0.45 ""
+point P20 4.5,-0.2 ""
+segment P19 P20
+label 2.25,-1 "45%"
+label 7.25,0.4 "chưa bán"
+:::
+
+Ở bài này, cả đoạn là điều ta chưa biết, chỉ có một phần của nó là đã biết: $45\%$ số gạo đã bán nặng $360$ kg. Chia phần ấy thành $45$ phần nhỏ bằng nhau, mỗi phần là $1\%$, em sẽ biết một phần nhỏ nặng bao nhiêu, và cả đoạn gồm $100$ phần nhỏ như thế.
+
 :::warning Những lỗi em hay gặp
 - **So sánh số thập phân như số tự nhiên.** **Dòng sai** $2{,}35>2{,}4$ vì $35>4$. **Vì sao?** Hàng phần mười của $2{,}35$ là $3$, bé hơn $4$. **Sửa lại** $2{,}35<2{,}4$.
 - **Quên chia cho $100$.** **Dòng sai** $15\%$ của $80\,000$ là $80\,000\times15=1\,200\,000$. **Vì sao?** $15\%$ chỉ là $\dfrac{15}{100}$. **Sửa lại** $80\,000\times15:100=12\,000$.
@@ -138,6 +176,7 @@ Vậy lúc đầu kho có $800$ kg gạo.
 - giảm giá | discount
 - giá ban đầu | original price
 - tăng giá | price increase
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

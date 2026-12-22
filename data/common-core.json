@@ -1,0 +1,2528 @@
+{
+ "_note": "Đối chiếu Chuẩn Common Core (Mĩ) môn Toán, lớp K–8, chỉ phần nội dung (không gồm Standards for Mathematical Practice), với bài học Lemonmath; tóm tắt là lời của Lemonmath, không phải nguyên văn chuẩn; ghép theo nội dung chứ không theo số lớp; đối chiếu ngày 22/12/2026",
+ "source": {
+  "name": "Common Core State Standards for Mathematics",
+  "url": "https://www.thecorestandards.org/Math/"
+ },
+ "domains": {
+  "CC": {
+   "en": "Counting and Cardinality",
+   "vi": "Đếm và số lượng"
+  },
+  "OA": {
+   "en": "Operations and Algebraic Thinking",
+   "vi": "Phép tính và tư duy đại số"
+  },
+  "NBT": {
+   "en": "Number and Operations in Base Ten",
+   "vi": "Số và phép tính trong hệ thập phân"
+  },
+  "NF": {
+   "en": "Number and Operations—Fractions",
+   "vi": "Số và phép tính với phân số"
+  },
+  "MD": {
+   "en": "Measurement and Data",
+   "vi": "Đo lường và dữ liệu"
+  },
+  "G": {
+   "en": "Geometry",
+   "vi": "Hình học"
+  },
+  "RP": {
+   "en": "Ratios and Proportional Relationships",
+   "vi": "Tỉ số và quan hệ tỉ lệ"
+  },
+  "NS": {
+   "en": "The Number System",
+   "vi": "Hệ thống số"
+  },
+  "EE": {
+   "en": "Expressions and Equations",
+   "vi": "Biểu thức và phương trình"
+  },
+  "F": {
+   "en": "Functions",
+   "vi": "Hàm số"
+  },
+  "SP": {
+   "en": "Statistics and Probability",
+   "vi": "Thống kê và xác suất"
+  }
+ },
+ "standards": [
+  {
+   "code": "K.CC.A.1",
+   "grade": "K",
+   "domain": "CC",
+   "en": "Count aloud to 100, by ones and by tens.",
+   "vi": "Đếm to đến 100, đếm từng số một và đếm theo chục.",
+   "lessons": [
+    "hundred-square",
+    "two-digit-numbers"
+   ]
+  },
+  {
+   "code": "K.CC.A.2",
+   "grade": "K",
+   "domain": "CC",
+   "en": "Keep counting forward from any given number, not only from 1.",
+   "vi": "Đếm tiếp từ một số bất kì, không nhất thiết bắt đầu từ 1.",
+   "lessons": [
+    "hundred-square",
+    "number-line-before-after"
+   ]
+  },
+  {
+   "code": "K.CC.A.3",
+   "grade": "K",
+   "domain": "CC",
+   "en": "Write the numbers 0 to 20 and match a numeral to a group of objects.",
+   "vi": "Viết các số từ 0 đến 20 và ghép số với nhóm đồ vật.",
+   "lessons": [
+    "numbers-0-to-5",
+    "numbers-6-to-10",
+    "two-digit-numbers"
+   ]
+  },
+  {
+   "code": "K.CC.B.4",
+   "grade": "K",
+   "domain": "CC",
+   "en": "See that the last number said when counting tells how many objects there are.",
+   "vi": "Hiểu rằng số cuối cùng khi đếm cho biết có bao nhiêu đồ vật.",
+   "lessons": [
+    "numbers-0-to-5",
+    "numbers-6-to-10"
+   ]
+  },
+  {
+   "code": "K.CC.B.5",
+   "grade": "K",
+   "domain": "CC",
+   "en": "Count up to 20 objects in a line or group, and count out a given number.",
+   "vi": "Đếm tới 20 đồ vật xếp hàng hay để lộn xộn, và lấy ra đúng số lượng yêu cầu.",
+   "lessons": [
+    "numbers-0-to-5",
+    "numbers-6-to-10"
+   ]
+  },
+  {
+   "code": "K.CC.C.6",
+   "grade": "K",
+   "domain": "CC",
+   "en": "Say whether one group has more, fewer or the same number of objects as another.",
+   "vi": "So sánh hai nhóm đồ vật: nhóm nào nhiều hơn, ít hơn hay bằng nhau.",
+   "lessons": [
+    "more-fewer-same"
+   ]
+  },
+  {
+   "code": "K.CC.C.7",
+   "grade": "K",
+   "domain": "CC",
+   "en": "Compare two written numbers from 1 to 10.",
+   "vi": "So sánh hai số đã viết trong phạm vi từ 1 đến 10.",
+   "lessons": [
+    "g1-comparing-numbers"
+   ]
+  },
+  {
+   "code": "K.OA.A.1",
+   "grade": "K",
+   "domain": "OA",
+   "en": "Show adding and taking away with objects, fingers, drawings, actions or number sentences.",
+   "vi": "Biểu diễn phép cộng, phép trừ bằng đồ vật, ngón tay, hình vẽ hay phép tính.",
+   "lessons": [
+    "addition-within-10",
+    "subtraction-within-10"
+   ]
+  },
+  {
+   "code": "K.OA.A.2",
+   "grade": "K",
+   "domain": "OA",
+   "en": "Solve simple adding and taking-away stories within 10.",
+   "vi": "Giải các bài toán có lời văn đơn giản về thêm vào, bớt đi trong phạm vi 10.",
+   "lessons": [
+    "addition-within-10",
+    "subtraction-within-10"
+   ]
+  },
+  {
+   "code": "K.OA.A.3",
+   "grade": "K",
+   "domain": "OA",
+   "en": "Split a number up to 10 into two parts in different ways.",
+   "vi": "Tách một số không quá 10 thành hai phần theo nhiều cách khác nhau.",
+   "lessons": [
+    "number-bonds"
+   ]
+  },
+  {
+   "code": "K.OA.A.4",
+   "grade": "K",
+   "domain": "OA",
+   "en": "Find the number that joins with a given number to make 10.",
+   "vi": "Tìm số cần thêm vào một số cho trước để được 10.",
+   "lessons": [
+    "number-bonds",
+    "addition-subtraction-facts-to-10"
+   ]
+  },
+  {
+   "code": "K.OA.A.5",
+   "grade": "K",
+   "domain": "OA",
+   "en": "Add and subtract within 5 quickly and confidently.",
+   "vi": "Cộng, trừ nhanh và chắc chắn trong phạm vi 5.",
+   "lessons": [
+    "addition-within-10",
+    "subtraction-within-10"
+   ]
+  },
+  {
+   "code": "K.NBT.A.1",
+   "grade": "K",
+   "domain": "NBT",
+   "en": "Break numbers 11 to 19 into one ten and some ones.",
+   "vi": "Tách các số từ 11 đến 19 thành một chục và một số đơn vị.",
+   "lessons": [
+    "two-digit-numbers"
+   ]
+  },
+  {
+   "code": "K.MD.A.1",
+   "grade": "K",
+   "domain": "MD",
+   "en": "Name measurable features of an object, such as length or weight.",
+   "vi": "Gọi tên những đặc điểm đo được của đồ vật như độ dài, cân nặng.",
+   "lessons": [
+    "longer-and-shorter",
+    "kilograms"
+   ]
+  },
+  {
+   "code": "K.MD.A.2",
+   "grade": "K",
+   "domain": "MD",
+   "en": "Compare two objects directly to see which is longer, heavier and so on.",
+   "vi": "Đặt hai đồ vật cạnh nhau để xem vật nào dài hơn, nặng hơn.",
+   "lessons": [
+    "longer-and-shorter",
+    "kilograms"
+   ]
+  },
+  {
+   "code": "K.MD.B.3",
+   "grade": "K",
+   "domain": "MD",
+   "en": "Sort objects into groups, count each group and order the groups by size.",
+   "vi": "Phân loại đồ vật thành nhóm, đếm từng nhóm và sắp xếp theo số lượng.",
+   "lessons": [
+    "collecting-sorting-tallying"
+   ]
+  },
+  {
+   "code": "K.G.A.1",
+   "grade": "K",
+   "domain": "G",
+   "en": "Describe where objects are using words like above, below, beside and behind.",
+   "vi": "Mô tả vị trí đồ vật bằng các từ như trên, dưới, bên cạnh, phía sau.",
+   "lessons": [
+    "position-and-direction"
+   ]
+  },
+  {
+   "code": "K.G.A.2",
+   "grade": "K",
+   "domain": "G",
+   "en": "Name flat and solid shapes whatever their size or which way they face.",
+   "vi": "Gọi đúng tên hình phẳng và hình khối dù to nhỏ hay xoay hướng nào.",
+   "lessons": [
+    "squares-circles-triangles-rectangles",
+    "cubes-and-cuboids"
+   ]
+  },
+  {
+   "code": "K.G.A.3",
+   "grade": "K",
+   "domain": "G",
+   "en": "Tell flat shapes apart from solid shapes.",
+   "vi": "Phân biệt hình phẳng với hình khối.",
+   "lessons": [
+    "squares-circles-triangles-rectangles",
+    "cubes-and-cuboids"
+   ]
+  },
+  {
+   "code": "K.G.B.4",
+   "grade": "K",
+   "domain": "G",
+   "en": "Compare shapes by their sides, corners and other features.",
+   "vi": "So sánh các hình qua số cạnh, số đỉnh và những đặc điểm khác.",
+   "lessons": [
+    "squares-circles-triangles-rectangles",
+    "cubes-and-cuboids"
+   ]
+  },
+  {
+   "code": "K.G.B.5",
+   "grade": "K",
+   "domain": "G",
+   "en": "Build shapes from materials such as sticks and clay, and draw them.",
+   "vi": "Tạo hình từ que, đất nặn và vẽ lại các hình đó.",
+   "lessons": [
+    "squares-circles-triangles-rectangles"
+   ]
+  },
+  {
+   "code": "K.G.B.6",
+   "grade": "K",
+   "domain": "G",
+   "en": "Put small shapes together to make bigger shapes.",
+   "vi": "Ghép các hình nhỏ thành một hình lớn hơn.",
+   "lessons": []
+  },
+  {
+   "code": "1.OA.A.1",
+   "grade": "1",
+   "domain": "OA",
+   "en": "Solve adding and subtracting word problems within 20, including unknowns in any position.",
+   "vi": "Giải bài toán có lời văn về cộng, trừ trong phạm vi 20, ẩn ở bất kì vị trí nào.",
+   "lessons": [
+    "addition-within-10",
+    "subtraction-within-10",
+    "adding-on-taking-away-problems",
+    "how-many-more-or-fewer"
+   ]
+  },
+  {
+   "code": "1.OA.A.2",
+   "grade": "1",
+   "domain": "OA",
+   "en": "Solve word problems that add three whole numbers with a total up to 20.",
+   "vi": "Giải bài toán có lời văn cộng ba số, tổng không quá 20.",
+   "lessons": []
+  },
+  {
+   "code": "1.OA.B.3",
+   "grade": "1",
+   "domain": "OA",
+   "en": "Use the order and grouping of addition as strategies to add and subtract.",
+   "vi": "Dùng tính chất đổi chỗ và kết hợp của phép cộng để tính nhanh.",
+   "lessons": [
+    "addition-subtraction-facts-to-10",
+    "commutative-associative-addition"
+   ]
+  },
+  {
+   "code": "1.OA.B.4",
+   "grade": "1",
+   "domain": "OA",
+   "en": "Think of subtraction as finding the missing part in an addition.",
+   "vi": "Hiểu phép trừ là đi tìm phần còn thiếu trong một phép cộng.",
+   "lessons": [
+    "addition-subtraction-facts-to-10",
+    "missing-numbers-add-subtract"
+   ]
+  },
+  {
+   "code": "1.OA.C.5",
+   "grade": "1",
+   "domain": "OA",
+   "en": "Link counting on and counting back to adding and subtracting.",
+   "vi": "Gắn việc đếm thêm, đếm bớt với phép cộng và phép trừ.",
+   "lessons": [
+    "addition-within-10",
+    "subtraction-within-10"
+   ]
+  },
+  {
+   "code": "1.OA.C.6",
+   "grade": "1",
+   "domain": "OA",
+   "en": "Add and subtract within 20 using strategies such as making ten; know facts within 10 well.",
+   "vi": "Cộng, trừ trong phạm vi 20 bằng cách tạo chục; thuộc các phép tính trong phạm vi 10.",
+   "lessons": [
+    "addition-crossing-10",
+    "addition-facts-crossing-10",
+    "subtraction-crossing-10",
+    "addition-subtraction-facts-to-10"
+   ]
+  },
+  {
+   "code": "1.OA.D.7",
+   "grade": "1",
+   "domain": "OA",
+   "en": "Understand the equal sign and decide whether number sentences are true or false.",
+   "vi": "Hiểu dấu bằng và xét xem một phép tính đúng hay sai.",
+   "lessons": [
+    "g1-comparing-numbers"
+   ]
+  },
+  {
+   "code": "1.OA.D.8",
+   "grade": "1",
+   "domain": "OA",
+   "en": "Find the missing whole number in an addition or subtraction sentence.",
+   "vi": "Tìm số còn thiếu trong một phép cộng hoặc phép trừ.",
+   "lessons": [
+    "missing-numbers-add-subtract",
+    "addition-subtraction-facts-to-10"
+   ]
+  },
+  {
+   "code": "1.NBT.A.1",
+   "grade": "1",
+   "domain": "NBT",
+   "en": "Count, read and write numbers up to 120, starting anywhere.",
+   "vi": "Đếm, đọc và viết các số đến 120, bắt đầu từ bất kì số nào.",
+   "lessons": [
+    "hundred-square",
+    "three-digit-numbers"
+   ]
+  },
+  {
+   "code": "1.NBT.B.2",
+   "grade": "1",
+   "domain": "NBT",
+   "en": "Understand that the two digits of a two-digit number mean tens and ones.",
+   "vi": "Hiểu hai chữ số của số có hai chữ số chỉ số chục và số đơn vị.",
+   "lessons": [
+    "two-digit-numbers"
+   ]
+  },
+  {
+   "code": "1.NBT.B.3",
+   "grade": "1",
+   "domain": "NBT",
+   "en": "Compare two two-digit numbers using place value and the symbols >, = and <.",
+   "vi": "So sánh hai số có hai chữ số dựa vào hàng, dùng dấu >, =, <.",
+   "lessons": [
+    "comparing-two-digit-numbers"
+   ]
+  },
+  {
+   "code": "1.NBT.C.4",
+   "grade": "1",
+   "domain": "NBT",
+   "en": "Add within 100 using models and place value, sometimes making a new ten.",
+   "vi": "Cộng trong phạm vi 100 dựa vào hàng chục, hàng đơn vị, có khi phải gộp thành chục mới.",
+   "lessons": [
+    "add-1-digit-to-2-digit",
+    "add-2-digit-numbers",
+    "regroup-add-1-digit",
+    "regroup-add-2-digit"
+   ]
+  },
+  {
+   "code": "1.NBT.C.5",
+   "grade": "1",
+   "domain": "NBT",
+   "en": "Find 10 more or 10 less than a two-digit number in your head.",
+   "vi": "Tính nhẩm số hơn hoặc kém một số có hai chữ số 10 đơn vị.",
+   "lessons": [
+    "hundred-square"
+   ]
+  },
+  {
+   "code": "1.NBT.C.6",
+   "grade": "1",
+   "domain": "NBT",
+   "en": "Subtract a multiple of 10 from another multiple of 10 under 100.",
+   "vi": "Trừ hai số tròn chục trong phạm vi 100.",
+   "lessons": [
+    "subtract-2-digit-numbers"
+   ]
+  },
+  {
+   "code": "1.MD.A.1",
+   "grade": "1",
+   "domain": "MD",
+   "en": "Order three objects by length and compare two lengths using a third object.",
+   "vi": "Xếp ba vật theo độ dài và so sánh hai độ dài nhờ một vật thứ ba.",
+   "lessons": [
+    "longer-and-shorter"
+   ]
+  },
+  {
+   "code": "1.MD.A.2",
+   "grade": "1",
+   "domain": "MD",
+   "en": "Measure a length by laying identical units end to end with no gaps.",
+   "vi": "Đo độ dài bằng cách đặt nối tiếp các đơn vị giống nhau, không chừa khe hở.",
+   "lessons": [
+    "longer-and-shorter"
+   ]
+  },
+  {
+   "code": "1.MD.B.3",
+   "grade": "1",
+   "domain": "MD",
+   "en": "Tell and write time to the hour and half hour on clocks.",
+   "vi": "Đọc và viết giờ đúng, giờ rưỡi trên đồng hồ.",
+   "lessons": [
+    "time-to-the-hour",
+    "days-hours-minutes"
+   ]
+  },
+  {
+   "code": "1.MD.C.4",
+   "grade": "1",
+   "domain": "MD",
+   "en": "Sort data into up to three groups and answer questions about the counts.",
+   "vi": "Phân loại dữ liệu thành tối đa ba nhóm và trả lời câu hỏi về số lượng.",
+   "lessons": [
+    "collecting-sorting-tallying"
+   ]
+  },
+  {
+   "code": "1.G.A.1",
+   "grade": "1",
+   "domain": "G",
+   "en": "Tell defining features of shapes, like number of sides, from features such as colour.",
+   "vi": "Phân biệt đặc điểm quyết định của hình, như số cạnh, với đặc điểm phụ như màu sắc.",
+   "lessons": [
+    "squares-circles-triangles-rectangles",
+    "triangles-quadrilaterals-rectangles"
+   ]
+  },
+  {
+   "code": "1.G.A.2",
+   "grade": "1",
+   "domain": "G",
+   "en": "Combine flat or solid shapes to make new composite shapes.",
+   "vi": "Ghép các hình phẳng hay hình khối để tạo thành hình mới.",
+   "lessons": []
+  },
+  {
+   "code": "1.G.A.3",
+   "grade": "1",
+   "domain": "G",
+   "en": "Split circles and rectangles into two or four equal shares: halves and quarters.",
+   "vi": "Chia hình tròn, hình chữ nhật thành hai hoặc bốn phần bằng nhau: một phần hai, một phần tư.",
+   "lessons": [
+    "unit-fractions"
+   ]
+  },
+  {
+   "code": "2.OA.A.1",
+   "grade": "2",
+   "domain": "OA",
+   "en": "Solve one- and two-step adding and subtracting word problems within 100.",
+   "vi": "Giải bài toán một hoặc hai bước về cộng, trừ trong phạm vi 100.",
+   "lessons": [
+    "adding-on-taking-away-problems",
+    "how-many-more-or-fewer",
+    "two-step-problems"
+   ]
+  },
+  {
+   "code": "2.OA.B.2",
+   "grade": "2",
+   "domain": "OA",
+   "en": "Add and subtract within 20 fluently, knowing single-digit sums by heart.",
+   "vi": "Cộng, trừ thành thạo trong phạm vi 20, thuộc lòng các phép cộng hai số có một chữ số.",
+   "lessons": [
+    "addition-facts-crossing-10",
+    "subtraction-crossing-10"
+   ]
+  },
+  {
+   "code": "2.OA.C.3",
+   "grade": "2",
+   "domain": "OA",
+   "en": "Decide whether a group up to 20 is odd or even, for example by pairing.",
+   "vi": "Xét một nhóm tới 20 đồ vật là chẵn hay lẻ, chẳng hạn bằng cách ghép đôi.",
+   "lessons": [
+    "odd-and-even-numbers"
+   ]
+  },
+  {
+   "code": "2.OA.C.4",
+   "grade": "2",
+   "domain": "OA",
+   "en": "Use repeated addition to count objects arranged in rows and columns.",
+   "vi": "Dùng phép cộng lặp lại để đếm đồ vật xếp thành hàng và cột.",
+   "lessons": [
+    "intro-to-multiplication"
+   ]
+  },
+  {
+   "code": "2.NBT.A.1",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Understand that a three-digit number is made of hundreds, tens and ones.",
+   "vi": "Hiểu số có ba chữ số gồm các trăm, các chục và các đơn vị.",
+   "lessons": [
+    "three-digit-numbers",
+    "partitioning-hundreds-tens-ones",
+    "ones-tens-hundreds-thousands"
+   ]
+  },
+  {
+   "code": "2.NBT.A.2",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Count within 1,000 and skip-count by fives, tens and hundreds.",
+   "vi": "Đếm trong phạm vi 1 000, đếm cách 5, cách 10, cách 100.",
+   "lessons": [
+    "multiples-of-10-and-100",
+    "three-digit-numbers",
+    "two-times-table"
+   ]
+  },
+  {
+   "code": "2.NBT.A.3",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Read and write numbers to 1,000 as numerals, in words and in expanded form.",
+   "vi": "Đọc, viết số đến 1 000 bằng chữ số, bằng lời và dưới dạng tổng các hàng.",
+   "lessons": [
+    "three-digit-numbers",
+    "partitioning-hundreds-tens-ones"
+   ]
+  },
+  {
+   "code": "2.NBT.A.4",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Compare two three-digit numbers by place value using >, = and <.",
+   "vi": "So sánh hai số có ba chữ số dựa vào các hàng, dùng dấu >, =, <.",
+   "lessons": [
+    "comparing-three-digit-numbers",
+    "comparing-multiples-of-10-100"
+   ]
+  },
+  {
+   "code": "2.NBT.B.5",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Add and subtract within 100 fluently using place value strategies.",
+   "vi": "Cộng, trừ thành thạo trong phạm vi 100 dựa vào giá trị theo hàng.",
+   "lessons": [
+    "regroup-add-1-digit",
+    "regroup-add-2-digit",
+    "regroup-subtract-1-digit",
+    "regroup-subtract-2-digit"
+   ]
+  },
+  {
+   "code": "2.NBT.B.6",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Add up to four two-digit numbers using place value and properties.",
+   "vi": "Cộng tới bốn số có hai chữ số dựa vào các hàng và tính chất phép cộng.",
+   "lessons": [
+    "regroup-add-2-digit"
+   ]
+  },
+  {
+   "code": "2.NBT.B.7",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Add and subtract within 1,000, making or breaking tens and hundreds when needed.",
+   "vi": "Cộng, trừ trong phạm vi 1 000, có nhớ hoặc đổi chục, đổi trăm khi cần.",
+   "lessons": [
+    "add-within-1000-no-regrouping",
+    "subtract-within-1000-no-regrouping"
+   ]
+  },
+  {
+   "code": "2.NBT.B.8",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Add or subtract 10 or 100 from a number between 100 and 900 mentally.",
+   "vi": "Nhẩm cộng hoặc trừ 10, 100 với một số từ 100 đến 900.",
+   "lessons": []
+  },
+  {
+   "code": "2.NBT.B.9",
+   "grade": "2",
+   "domain": "NBT",
+   "en": "Explain why adding and subtracting strategies work, using place value.",
+   "vi": "Giải thích vì sao các cách cộng, trừ đúng, dựa vào giá trị theo hàng.",
+   "lessons": [
+    "regroup-add-2-digit",
+    "add-within-1000-no-regrouping"
+   ]
+  },
+  {
+   "code": "2.MD.A.1",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Measure lengths with suitable tools such as rulers and metre sticks.",
+   "vi": "Đo độ dài bằng dụng cụ phù hợp như thước kẻ, thước mét.",
+   "lessons": [
+    "decimetres-metres-kilometres",
+    "longer-and-shorter"
+   ]
+  },
+  {
+   "code": "2.MD.A.2",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Measure an object in two different units and relate the results to unit size.",
+   "vi": "Đo một vật bằng hai đơn vị khác nhau và giải thích kết quả theo độ lớn đơn vị.",
+   "lessons": [
+    "decimetres-metres-kilometres"
+   ]
+  },
+  {
+   "code": "2.MD.A.3",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Estimate lengths in units such as centimetres and metres.",
+   "vi": "Ước lượng độ dài theo xăng-ti-mét, mét.",
+   "lessons": [
+    "decimetres-metres-kilometres"
+   ]
+  },
+  {
+   "code": "2.MD.A.4",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Measure to find how much longer one object is than another.",
+   "vi": "Đo để biết vật này dài hơn vật kia bao nhiêu.",
+   "lessons": [
+    "decimetres-metres-kilometres"
+   ]
+  },
+  {
+   "code": "2.MD.B.5",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Solve length word problems within 100 by adding or subtracting.",
+   "vi": "Giải bài toán về độ dài trong phạm vi 100 bằng phép cộng, phép trừ.",
+   "lessons": [
+    "decimetres-metres-kilometres"
+   ]
+  },
+  {
+   "code": "2.MD.B.6",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Show whole numbers, sums and differences within 100 on a number line.",
+   "vi": "Biểu diễn số, tổng và hiệu trong phạm vi 100 trên tia số.",
+   "lessons": [
+    "number-line-before-after"
+   ]
+  },
+  {
+   "code": "2.MD.C.7",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Read clocks to the nearest five minutes and use a.m. and p.m.",
+   "vi": "Đọc giờ chính xác đến năm phút và phân biệt buổi sáng, buổi chiều.",
+   "lessons": [
+    "days-hours-minutes",
+    "clocks-months-years"
+   ]
+  },
+  {
+   "code": "2.MD.C.8",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Solve word problems about money, coins and notes.",
+   "vi": "Giải bài toán có lời văn về tiền.",
+   "lessons": [
+    "vietnamese-money",
+    "g3-vietnamese-money"
+   ]
+  },
+  {
+   "code": "2.MD.D.9",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Collect length measurements and show them on a line plot.",
+   "vi": "Thu thập số đo độ dài và biểu diễn trên biểu đồ chấm.",
+   "lessons": [
+    "statistical-data-lists"
+   ]
+  },
+  {
+   "code": "2.MD.D.10",
+   "grade": "2",
+   "domain": "MD",
+   "en": "Draw picture graphs and bar graphs for data in up to four groups.",
+   "vi": "Vẽ biểu đồ tranh và biểu đồ cột cho dữ liệu có tối đa bốn nhóm.",
+   "lessons": [
+    "collecting-sorting-tallying",
+    "g4-bar-charts"
+   ]
+  },
+  {
+   "code": "2.G.A.1",
+   "grade": "2",
+   "domain": "G",
+   "en": "Recognise and draw triangles, quadrilaterals, pentagons, hexagons and cubes by their features.",
+   "vi": "Nhận biết, vẽ tam giác, tứ giác, ngũ giác, lục giác và khối lập phương theo đặc điểm.",
+   "lessons": [
+    "broken-lines-quadrilaterals",
+    "triangles-quadrilaterals-rectangles",
+    "triangles-squares-hexagons"
+   ]
+  },
+  {
+   "code": "2.G.A.2",
+   "grade": "2",
+   "domain": "G",
+   "en": "Split a rectangle into rows and columns of equal squares and count them.",
+   "vi": "Chia hình chữ nhật thành các hàng, cột ô vuông bằng nhau rồi đếm số ô.",
+   "lessons": [
+    "area-square-centimetres"
+   ]
+  },
+  {
+   "code": "2.G.A.3",
+   "grade": "2",
+   "domain": "G",
+   "en": "Split shapes into two, three or four equal shares and name them.",
+   "vi": "Chia hình thành hai, ba hoặc bốn phần bằng nhau và gọi tên các phần.",
+   "lessons": [
+    "unit-fractions"
+   ]
+  },
+  {
+   "code": "3.OA.A.1",
+   "grade": "3",
+   "domain": "OA",
+   "en": "See a product as the total of a number of equal groups.",
+   "vi": "Hiểu tích là tổng số đồ vật trong nhiều nhóm bằng nhau.",
+   "lessons": [
+    "intro-to-multiplication"
+   ]
+  },
+  {
+   "code": "3.OA.A.2",
+   "grade": "3",
+   "domain": "OA",
+   "en": "See a quotient as sharing into equal groups or counting groups of a size.",
+   "vi": "Hiểu thương là chia đều thành các nhóm hoặc đếm số nhóm có cùng số lượng.",
+   "lessons": [
+    "intro-to-division"
+   ]
+  },
+  {
+   "code": "3.OA.A.3",
+   "grade": "3",
+   "domain": "OA",
+   "en": "Solve multiplying and dividing word problems within 100.",
+   "vi": "Giải bài toán có lời văn về nhân, chia trong phạm vi 100.",
+   "lessons": [
+    "intro-to-multiplication",
+    "intro-to-division",
+    "scaling-up"
+   ]
+  },
+  {
+   "code": "3.OA.A.4",
+   "grade": "3",
+   "domain": "OA",
+   "en": "Find the unknown number in a multiplication or division sentence.",
+   "vi": "Tìm số chưa biết trong một phép nhân hoặc phép chia.",
+   "lessons": [
+    "missing-numbers-multiply-divide"
+   ]
+  },
+  {
+   "code": "3.OA.B.5",
+   "grade": "3",
+   "domain": "OA",
+   "en": "Use the order, grouping and distributive properties to multiply.",
+   "vi": "Dùng tính chất giao hoán, kết hợp và phân phối để tính nhân.",
+   "lessons": [
+    "commutative-associative-multiplication"
+   ]
+  },
+  {
+   "code": "3.OA.B.6",
+   "grade": "3",
+   "domain": "OA",
+   "en": "Think of division as finding a missing factor.",
+   "vi": "Hiểu phép chia là đi tìm thừa số còn thiếu.",
+   "lessons": [
+    "intro-to-division",
+    "missing-numbers-multiply-divide"
+   ]
+  },
+  {
+   "code": "3.OA.C.7",
+   "grade": "3",
+   "domain": "OA",
+   "en": "Multiply and divide within 100 fluently and know single-digit products by heart.",
+   "vi": "Nhân, chia thành thạo trong phạm vi 100, thuộc bảng nhân các số có một chữ số.",
+   "lessons": [
+    "two-times-table",
+    "three-times-table",
+    "four-times-table",
+    "six-times-table",
+    "seven-times-table",
+    "eight-times-table",
+    "nine-times-table"
+   ]
+  },
+  {
+   "code": "3.OA.D.8",
+   "grade": "3",
+   "domain": "OA",
+   "en": "Solve two-step word problems with the four operations and check answers are sensible.",
+   "vi": "Giải bài toán hai bước với bốn phép tính và kiểm tra kết quả có hợp lí không.",
+   "lessons": [
+    "two-step-problems",
+    "numerical-expressions"
+   ]
+  },
+  {
+   "code": "3.OA.D.9",
+   "grade": "3",
+   "domain": "OA",
+   "en": "Spot number patterns, for example in tables, and explain them using operations.",
+   "vi": "Tìm quy luật của dãy số, chẳng hạn trong bảng nhân, và giải thích bằng phép tính.",
+   "lessons": [
+    "odd-and-even-numbers"
+   ]
+  },
+  {
+   "code": "3.NBT.A.1",
+   "grade": "3",
+   "domain": "NBT",
+   "en": "Round whole numbers to the nearest 10 or 100.",
+   "vi": "Làm tròn số tự nhiên đến hàng chục hoặc hàng trăm.",
+   "lessons": [
+    "rounding-to-tens-hundreds"
+   ]
+  },
+  {
+   "code": "3.NBT.A.2",
+   "grade": "3",
+   "domain": "NBT",
+   "en": "Add and subtract within 1,000 fluently.",
+   "vi": "Cộng, trừ thành thạo trong phạm vi 1 000.",
+   "lessons": [
+    "add-within-1000-no-regrouping",
+    "subtract-within-1000-no-regrouping"
+   ]
+  },
+  {
+   "code": "3.NBT.A.3",
+   "grade": "3",
+   "domain": "NBT",
+   "en": "Multiply a one-digit number by a multiple of 10, such as 4 times 60.",
+   "vi": "Nhân số có một chữ số với số tròn chục, ví dụ 4 nhân 60.",
+   "lessons": [
+    "multiply-divide-by-10-100-1000"
+   ]
+  },
+  {
+   "code": "3.NF.A.1",
+   "grade": "3",
+   "domain": "NF",
+   "en": "Understand a unit fraction as one of several equal parts of a whole.",
+   "vi": "Hiểu phân số có tử số 1 là một trong các phần bằng nhau của cái toàn thể.",
+   "lessons": [
+    "unit-fractions",
+    "what-is-a-fraction"
+   ]
+  },
+  {
+   "code": "3.NF.A.2",
+   "grade": "3",
+   "domain": "NF",
+   "en": "Place fractions as points on a number line.",
+   "vi": "Biểu diễn phân số là một điểm trên tia số.",
+   "lessons": [
+    "what-is-a-fraction",
+    "g4-comparing-fractions"
+   ]
+  },
+  {
+   "code": "3.NF.A.3",
+   "grade": "3",
+   "domain": "NF",
+   "en": "Recognise equal fractions and compare fractions with the same top or bottom number.",
+   "vi": "Nhận ra phân số bằng nhau và so sánh phân số cùng tử số hoặc cùng mẫu số.",
+   "lessons": [
+    "basic-property-of-fractions",
+    "g4-comparing-fractions",
+    "fractions-and-division"
+   ]
+  },
+  {
+   "code": "3.MD.A.1",
+   "grade": "3",
+   "domain": "MD",
+   "en": "Tell time to the minute and solve problems about how long things take.",
+   "vi": "Đọc giờ chính xác đến phút và giải bài toán về khoảng thời gian.",
+   "lessons": [
+    "clocks-months-years",
+    "units-of-time"
+   ]
+  },
+  {
+   "code": "3.MD.A.2",
+   "grade": "3",
+   "domain": "MD",
+   "en": "Measure and estimate masses and liquid volumes in grams, kilograms and litres.",
+   "vi": "Đo, ước lượng khối lượng và dung tích theo gam, ki-lô-gam, lít.",
+   "lessons": [
+    "kilograms",
+    "millimetres",
+    "millilitres"
+   ]
+  },
+  {
+   "code": "3.MD.B.3",
+   "grade": "3",
+   "domain": "MD",
+   "en": "Draw scaled picture and bar graphs and answer questions from them.",
+   "vi": "Vẽ biểu đồ tranh, biểu đồ cột có tỉ lệ và trả lời câu hỏi từ biểu đồ.",
+   "lessons": [
+    "collecting-sorting-tallying",
+    "g4-bar-charts",
+    "data-collection"
+   ]
+  },
+  {
+   "code": "3.MD.B.4",
+   "grade": "3",
+   "domain": "MD",
+   "en": "Measure lengths to halves and quarters of a unit and show them on a line plot.",
+   "vi": "Đo độ dài đến nửa, một phần tư đơn vị và biểu diễn trên biểu đồ chấm.",
+   "lessons": []
+  },
+  {
+   "code": "3.MD.C.5",
+   "grade": "3",
+   "domain": "MD",
+   "en": "Understand area as the amount of flat space a shape covers, in unit squares.",
+   "vi": "Hiểu diện tích là phần mặt phẳng hình chiếm, đo bằng các ô vuông đơn vị.",
+   "lessons": [
+    "area-square-centimetres"
+   ]
+  },
+  {
+   "code": "3.MD.C.6",
+   "grade": "3",
+   "domain": "MD",
+   "en": "Measure area by counting unit squares.",
+   "vi": "Đo diện tích bằng cách đếm các ô vuông đơn vị.",
+   "lessons": [
+    "area-square-centimetres"
+   ]
+  },
+  {
+   "code": "3.MD.C.7",
+   "grade": "3",
+   "domain": "MD",
+   "en": "Link area to multiplication and addition, including rectangles and L-shapes.",
+   "vi": "Gắn diện tích với phép nhân, phép cộng, kể cả hình chữ nhật và hình ghép.",
+   "lessons": [
+    "area-square-centimetres",
+    "quadrilateral-perimeter-area"
+   ]
+  },
+  {
+   "code": "3.MD.D.8",
+   "grade": "3",
+   "domain": "MD",
+   "en": "Solve problems about the perimeter of polygons, including unknown sides.",
+   "vi": "Giải bài toán về chu vi đa giác, kể cả tìm cạnh chưa biết.",
+   "lessons": [
+    "perimeter-of-shapes",
+    "quadrilateral-perimeter-area"
+   ]
+  },
+  {
+   "code": "3.G.A.1",
+   "grade": "3",
+   "domain": "G",
+   "en": "See that shapes in different groups can share features, such as quadrilaterals.",
+   "vi": "Hiểu các hình thuộc nhóm khác nhau có thể có chung đặc điểm, như các tứ giác.",
+   "lessons": [
+    "triangles-quadrilaterals-rectangles",
+    "parallelograms-and-rhombuses",
+    "triangles-squares-hexagons"
+   ]
+  },
+  {
+   "code": "3.G.A.2",
+   "grade": "3",
+   "domain": "G",
+   "en": "Split shapes into equal-area parts and name each part as a unit fraction.",
+   "vi": "Chia hình thành các phần có diện tích bằng nhau và gọi mỗi phần bằng phân số.",
+   "lessons": [
+    "unit-fractions"
+   ]
+  },
+  {
+   "code": "4.OA.A.1",
+   "grade": "4",
+   "domain": "OA",
+   "en": "Read a multiplication as a comparison, such as 35 being 5 times 7.",
+   "vi": "Hiểu phép nhân như một phép so sánh, ví dụ 35 gấp 5 lần 7.",
+   "lessons": [
+    "scaling-up",
+    "how-many-times-larger"
+   ]
+  },
+  {
+   "code": "4.OA.A.2",
+   "grade": "4",
+   "domain": "OA",
+   "en": "Solve word problems that compare by multiplying, not only by adding.",
+   "vi": "Giải bài toán so sánh theo số lần chứ không chỉ theo số đơn vị.",
+   "lessons": [
+    "how-many-times-larger",
+    "scaling-up"
+   ]
+  },
+  {
+   "code": "4.OA.A.3",
+   "grade": "4",
+   "domain": "OA",
+   "en": "Solve multistep word problems, interpret remainders and check with estimation.",
+   "vi": "Giải bài toán nhiều bước, hiểu ý nghĩa số dư và kiểm tra bằng ước lượng.",
+   "lessons": [
+    "three-step-problems",
+    "two-step-problems",
+    "division-with-remainders"
+   ]
+  },
+  {
+   "code": "4.OA.B.4",
+   "grade": "4",
+   "domain": "OA",
+   "en": "Find factor pairs up to 100, multiples, and tell primes from composites.",
+   "vi": "Tìm các cặp ước đến 100, các bội, và phân biệt số nguyên tố với hợp số.",
+   "lessons": [
+    "divisibility-and-properties",
+    "prime-numbers"
+   ]
+  },
+  {
+   "code": "4.OA.C.5",
+   "grade": "4",
+   "domain": "OA",
+   "en": "Make number or shape patterns from a rule and notice their features.",
+   "vi": "Tạo dãy số hay dãy hình theo quy tắc và nhận ra đặc điểm của dãy.",
+   "lessons": []
+  },
+  {
+   "code": "4.NBT.A.1",
+   "grade": "4",
+   "domain": "NBT",
+   "en": "See that each place is worth ten times the place to its right.",
+   "vi": "Hiểu mỗi hàng có giá trị gấp mười lần hàng liền bên phải.",
+   "lessons": [
+    "six-digit-numbers",
+    "multiply-divide-by-10-100-1000"
+   ]
+  },
+  {
+   "code": "4.NBT.A.2",
+   "grade": "4",
+   "domain": "NBT",
+   "en": "Read, write and compare large whole numbers, including expanded form.",
+   "vi": "Đọc, viết, so sánh số tự nhiên lớn, kể cả viết thành tổng các hàng.",
+   "lessons": [
+    "five-digit-numbers",
+    "six-digit-numbers",
+    "numbers-in-the-millions"
+   ]
+  },
+  {
+   "code": "4.NBT.A.3",
+   "grade": "4",
+   "domain": "NBT",
+   "en": "Round large whole numbers to any place.",
+   "vi": "Làm tròn số tự nhiên lớn đến hàng bất kì.",
+   "lessons": [
+    "rounding-to-tens-hundreds",
+    "rounding-thousands-ten-thousands",
+    "rounding-hundred-thousands"
+   ]
+  },
+  {
+   "code": "4.NBT.B.4",
+   "grade": "4",
+   "domain": "NBT",
+   "en": "Add and subtract large whole numbers fluently with the written method.",
+   "vi": "Cộng, trừ thành thạo số tự nhiên nhiều chữ số theo cách đặt tính.",
+   "lessons": [
+    "addition-within-100000",
+    "adding-large-numbers"
+   ]
+  },
+  {
+   "code": "4.NBT.B.5",
+   "grade": "4",
+   "domain": "NBT",
+   "en": "Multiply up to four digits by one digit, and two digits by two digits.",
+   "vi": "Nhân số có đến bốn chữ số với số có một chữ số, và hai chữ số với hai chữ số.",
+   "lessons": [
+    "multiply-4-digit-by-1-digit",
+    "multiply-by-1-digit",
+    "multiply-by-2-digit"
+   ]
+  },
+  {
+   "code": "4.NBT.B.6",
+   "grade": "4",
+   "domain": "NBT",
+   "en": "Divide up to four digits by one digit, with or without remainder.",
+   "vi": "Chia số có đến bốn chữ số cho số có một chữ số, có dư hoặc không dư.",
+   "lessons": [
+    "division-with-remainders",
+    "divide-4-digit-by-1-digit",
+    "multiply-by-1-digit"
+   ]
+  },
+  {
+   "code": "4.NF.A.1",
+   "grade": "4",
+   "domain": "NF",
+   "en": "Explain why multiplying top and bottom by the same number gives an equal fraction.",
+   "vi": "Giải thích vì sao nhân cả tử và mẫu với cùng một số được phân số bằng nó.",
+   "lessons": [
+    "basic-property-of-fractions",
+    "g6-equivalent-fractions"
+   ]
+  },
+  {
+   "code": "4.NF.A.2",
+   "grade": "4",
+   "domain": "NF",
+   "en": "Compare fractions with different tops and bottoms, using common denominators or benchmarks.",
+   "vi": "So sánh phân số khác tử, khác mẫu bằng cách quy đồng hoặc so với một mốc.",
+   "lessons": [
+    "simplifying-fractions",
+    "g4-comparing-fractions",
+    "comparing-fractions-mixed-numbers"
+   ]
+  },
+  {
+   "code": "4.NF.B.3",
+   "grade": "4",
+   "domain": "NF",
+   "en": "Add and subtract fractions and mixed numbers with like denominators.",
+   "vi": "Cộng, trừ phân số và hỗn số có cùng mẫu số.",
+   "lessons": [
+    "g4-adding-fractions",
+    "mixed-numbers"
+   ]
+  },
+  {
+   "code": "4.NF.B.4",
+   "grade": "4",
+   "domain": "NF",
+   "en": "Multiply a fraction by a whole number and solve related problems.",
+   "vi": "Nhân phân số với số tự nhiên và giải bài toán liên quan.",
+   "lessons": [
+    "multiplying-fractions",
+    "fraction-of-an-amount"
+   ]
+  },
+  {
+   "code": "4.NF.C.5",
+   "grade": "4",
+   "domain": "NF",
+   "en": "Write tenths as hundredths and add fractions with denominators 10 and 100.",
+   "vi": "Viết phần mười thành phần trăm và cộng phân số có mẫu 10 và 100.",
+   "lessons": [
+    "decimal-fractions"
+   ]
+  },
+  {
+   "code": "4.NF.C.6",
+   "grade": "4",
+   "domain": "NF",
+   "en": "Write fractions with denominator 10 or 100 as decimals.",
+   "vi": "Viết phân số có mẫu 10 hoặc 100 dưới dạng số thập phân.",
+   "lessons": [
+    "decimal-fractions",
+    "introducing-decimals"
+   ]
+  },
+  {
+   "code": "4.NF.C.7",
+   "grade": "4",
+   "domain": "NF",
+   "en": "Compare decimals to hundredths by thinking about their size.",
+   "vi": "So sánh số thập phân đến hàng phần trăm dựa vào độ lớn.",
+   "lessons": [
+    "introducing-decimals"
+   ]
+  },
+  {
+   "code": "4.MD.A.1",
+   "grade": "4",
+   "domain": "MD",
+   "en": "Convert larger units to smaller ones within one measurement system.",
+   "vi": "Đổi đơn vị lớn ra đơn vị nhỏ trong cùng một hệ đo.",
+   "lessons": [
+    "decimetres-metres-kilometres",
+    "yen-ta-tonnes",
+    "square-dm-m-mm",
+    "units-of-time"
+   ]
+  },
+  {
+   "code": "4.MD.A.2",
+   "grade": "4",
+   "domain": "MD",
+   "en": "Solve word problems about distance, time, volume, mass and money.",
+   "vi": "Giải bài toán có lời văn về quãng đường, thời gian, dung tích, khối lượng và tiền.",
+   "lessons": [
+    "yen-ta-tonnes",
+    "units-of-time",
+    "g3-vietnamese-money"
+   ]
+  },
+  {
+   "code": "4.MD.A.3",
+   "grade": "4",
+   "domain": "MD",
+   "en": "Use the area and perimeter formulas for rectangles in real problems.",
+   "vi": "Dùng công thức tính diện tích, chu vi hình chữ nhật trong bài toán thực tế.",
+   "lessons": [
+    "perimeter-of-shapes",
+    "area-square-centimetres",
+    "quadrilateral-perimeter-area"
+   ]
+  },
+  {
+   "code": "4.MD.B.4",
+   "grade": "4",
+   "domain": "MD",
+   "en": "Show fractional measurements on a line plot and solve problems from it.",
+   "vi": "Biểu diễn số đo dạng phân số trên biểu đồ chấm và giải bài toán từ đó.",
+   "lessons": []
+  },
+  {
+   "code": "4.MD.C.5",
+   "grade": "4",
+   "domain": "MD",
+   "en": "Understand angles as turns between two rays, measured in degrees.",
+   "vi": "Hiểu góc tạo bởi hai tia, đo bằng độ.",
+   "lessons": [
+    "measuring-angles",
+    "intro-to-angles"
+   ]
+  },
+  {
+   "code": "4.MD.C.6",
+   "grade": "4",
+   "domain": "MD",
+   "en": "Measure angles with a protractor and draw angles of a given size.",
+   "vi": "Đo góc bằng thước đo góc và vẽ góc có số đo cho trước.",
+   "lessons": [
+    "measuring-angles",
+    "intro-to-angles"
+   ]
+  },
+  {
+   "code": "4.MD.C.7",
+   "grade": "4",
+   "domain": "MD",
+   "en": "Add angle measures and find unknown angles in diagrams.",
+   "vi": "Cộng số đo góc và tìm góc chưa biết trên hình.",
+   "lessons": [
+    "angle-pairs-bisectors"
+   ]
+  },
+  {
+   "code": "4.G.A.1",
+   "grade": "4",
+   "domain": "G",
+   "en": "Draw and name points, lines, segments, rays, angles, perpendicular and parallel lines.",
+   "vi": "Vẽ, gọi tên điểm, đường thẳng, đoạn thẳng, tia, góc, đường vuông góc và song song.",
+   "lessons": [
+    "points-and-lines",
+    "line-segments",
+    "measuring-angles",
+    "perpendicular-lines"
+   ]
+  },
+  {
+   "code": "4.G.A.2",
+   "grade": "4",
+   "domain": "G",
+   "en": "Sort flat shapes by parallel or perpendicular sides and by angle types.",
+   "vi": "Phân loại hình phẳng theo cạnh song song, vuông góc và theo loại góc.",
+   "lessons": [
+    "perpendicular-lines",
+    "parallelograms-and-rhombuses",
+    "triangles-squares-hexagons"
+   ]
+  },
+  {
+   "code": "4.G.A.3",
+   "grade": "4",
+   "domain": "G",
+   "en": "Find and draw lines of symmetry of flat shapes.",
+   "vi": "Tìm và vẽ trục đối xứng của hình phẳng.",
+   "lessons": [
+    "line-symmetry"
+   ]
+  },
+  {
+   "code": "5.OA.A.1",
+   "grade": "5",
+   "domain": "OA",
+   "en": "Use brackets in numerical expressions and evaluate them.",
+   "vi": "Dùng dấu ngoặc trong biểu thức số và tính giá trị.",
+   "lessons": [
+    "order-of-operations",
+    "numerical-expressions"
+   ]
+  },
+  {
+   "code": "5.OA.A.2",
+   "grade": "5",
+   "domain": "OA",
+   "en": "Write simple expressions from words and read meaning from them without calculating.",
+   "vi": "Viết biểu thức đơn giản từ lời và hiểu ý nghĩa của nó mà không cần tính.",
+   "lessons": [
+    "numerical-expressions"
+   ]
+  },
+  {
+   "code": "5.OA.B.3",
+   "grade": "5",
+   "domain": "OA",
+   "en": "Make two number patterns from rules, pair them up and graph the pairs.",
+   "vi": "Lập hai dãy số theo quy tắc, ghép thành cặp và biểu diễn trên mặt phẳng tọa độ.",
+   "lessons": []
+  },
+  {
+   "code": "5.NBT.A.1",
+   "grade": "5",
+   "domain": "NBT",
+   "en": "See that a digit is worth ten times as much as one place to its right.",
+   "vi": "Hiểu một chữ số có giá trị gấp mười lần khi dời sang trái một hàng.",
+   "lessons": [
+    "introducing-decimals",
+    "decimals-by-powers-of-ten"
+   ]
+  },
+  {
+   "code": "5.NBT.A.2",
+   "grade": "5",
+   "domain": "NBT",
+   "en": "Explain zero and decimal-point patterns when multiplying or dividing by powers of 10.",
+   "vi": "Giải thích quy luật số chữ số 0 và dấu phẩy khi nhân, chia cho lũy thừa của 10.",
+   "lessons": [
+    "decimals-by-powers-of-ten",
+    "multiply-divide-by-10-100-1000",
+    "powers-natural-exponents"
+   ]
+  },
+  {
+   "code": "5.NBT.A.3",
+   "grade": "5",
+   "domain": "NBT",
+   "en": "Read, write and compare decimals to thousandths.",
+   "vi": "Đọc, viết, so sánh số thập phân đến hàng phần nghìn.",
+   "lessons": [
+    "introducing-decimals",
+    "decimal-numbers"
+   ]
+  },
+  {
+   "code": "5.NBT.A.4",
+   "grade": "5",
+   "domain": "NBT",
+   "en": "Round decimals to any place.",
+   "vi": "Làm tròn số thập phân đến hàng bất kì.",
+   "lessons": [
+    "measures-as-decimals",
+    "rounding-and-estimating"
+   ]
+  },
+  {
+   "code": "5.NBT.B.5",
+   "grade": "5",
+   "domain": "NBT",
+   "en": "Multiply multi-digit whole numbers fluently with the written method.",
+   "vi": "Nhân thành thạo các số tự nhiên nhiều chữ số theo cách đặt tính.",
+   "lessons": [
+    "multiply-by-2-digit",
+    "review-natural-number-operations"
+   ]
+  },
+  {
+   "code": "5.NBT.B.6",
+   "grade": "5",
+   "domain": "NBT",
+   "en": "Divide whole numbers by two-digit divisors and explain the steps.",
+   "vi": "Chia số tự nhiên cho số có hai chữ số và giải thích các bước.",
+   "lessons": [
+    "divide-by-2-digit"
+   ]
+  },
+  {
+   "code": "5.NBT.B.7",
+   "grade": "5",
+   "domain": "NBT",
+   "en": "Add, subtract, multiply and divide decimals to hundredths.",
+   "vi": "Cộng, trừ, nhân, chia số thập phân đến hàng phần trăm.",
+   "lessons": [
+    "adding-decimals",
+    "subtracting-decimals",
+    "multiplying-decimals",
+    "dividing-decimals"
+   ]
+  },
+  {
+   "code": "5.NF.A.1",
+   "grade": "5",
+   "domain": "NF",
+   "en": "Add and subtract fractions and mixed numbers with different denominators.",
+   "vi": "Cộng, trừ phân số và hỗn số khác mẫu số.",
+   "lessons": [
+    "add-subtract-unlike-fractions",
+    "g6-add-subtract-fractions"
+   ]
+  },
+  {
+   "code": "5.NF.A.2",
+   "grade": "5",
+   "domain": "NF",
+   "en": "Solve fraction word problems and judge if answers are reasonable.",
+   "vi": "Giải bài toán có lời văn về phân số và đánh giá kết quả có hợp lí không.",
+   "lessons": [
+    "add-subtract-unlike-fractions",
+    "g6-add-subtract-fractions",
+    "two-fraction-problems"
+   ]
+  },
+  {
+   "code": "5.NF.B.3",
+   "grade": "5",
+   "domain": "NF",
+   "en": "See a fraction as one whole number divided by another.",
+   "vi": "Hiểu phân số là thương của phép chia số tự nhiên cho số tự nhiên.",
+   "lessons": [
+    "fractions-and-division"
+   ]
+  },
+  {
+   "code": "5.NF.B.4",
+   "grade": "5",
+   "domain": "NF",
+   "en": "Multiply fractions, including finding areas of rectangles with fractional sides.",
+   "vi": "Nhân phân số, kể cả tính diện tích hình chữ nhật có cạnh là phân số.",
+   "lessons": [
+    "multiplying-fractions",
+    "g6-multiply-divide-fractions"
+   ]
+  },
+  {
+   "code": "5.NF.B.5",
+   "grade": "5",
+   "domain": "NF",
+   "en": "See multiplication as resizing and predict whether a product grows or shrinks.",
+   "vi": "Hiểu phép nhân là phóng to, thu nhỏ và đoán tích lớn hơn hay nhỏ hơn.",
+   "lessons": []
+  },
+  {
+   "code": "5.NF.B.6",
+   "grade": "5",
+   "domain": "NF",
+   "en": "Solve real problems that multiply fractions and mixed numbers.",
+   "vi": "Giải bài toán thực tế có nhân phân số và hỗn số.",
+   "lessons": [
+    "multiplying-fractions",
+    "fraction-of-an-amount",
+    "two-fraction-problems"
+   ]
+  },
+  {
+   "code": "5.NF.B.7",
+   "grade": "5",
+   "domain": "NF",
+   "en": "Divide unit fractions by whole numbers and whole numbers by unit fractions.",
+   "vi": "Chia phân số có tử 1 cho số tự nhiên và số tự nhiên cho phân số đó.",
+   "lessons": [
+    "multiplying-fractions",
+    "g6-multiply-divide-fractions"
+   ]
+  },
+  {
+   "code": "5.MD.A.1",
+   "grade": "5",
+   "domain": "MD",
+   "en": "Convert between units in one system and use this in multistep problems.",
+   "vi": "Đổi đơn vị trong cùng một hệ đo và dùng trong bài toán nhiều bước.",
+   "lessons": [
+    "measures-as-decimals",
+    "yen-ta-tonnes",
+    "square-kilometres-hectares"
+   ]
+  },
+  {
+   "code": "5.MD.B.2",
+   "grade": "5",
+   "domain": "MD",
+   "en": "Make line plots of fractional data and solve problems with them.",
+   "vi": "Lập biểu đồ chấm với dữ liệu dạng phân số và giải bài toán từ đó.",
+   "lessons": []
+  },
+  {
+   "code": "5.MD.C.3",
+   "grade": "5",
+   "domain": "MD",
+   "en": "Understand volume as the space a solid fills, measured in unit cubes.",
+   "vi": "Hiểu thể tích là phần không gian vật chiếm, đo bằng các hình lập phương đơn vị.",
+   "lessons": [
+    "volume-of-a-shape"
+   ]
+  },
+  {
+   "code": "5.MD.C.4",
+   "grade": "5",
+   "domain": "MD",
+   "en": "Measure volume by counting unit cubes.",
+   "vi": "Đo thể tích bằng cách đếm các hình lập phương đơn vị.",
+   "lessons": [
+    "volume-of-a-shape"
+   ]
+  },
+  {
+   "code": "5.MD.C.5",
+   "grade": "5",
+   "domain": "MD",
+   "en": "Find volumes of cuboids with formulas and add volumes of joined cuboids.",
+   "vi": "Tính thể tích hình hộp chữ nhật bằng công thức và cộng thể tích các khối ghép.",
+   "lessons": [
+    "volume-of-a-cuboid",
+    "volume-of-a-cube",
+    "g7-cuboids-and-cubes"
+   ]
+  },
+  {
+   "code": "5.G.A.1",
+   "grade": "5",
+   "domain": "G",
+   "en": "Understand the coordinate grid, axes and ordered pairs.",
+   "vi": "Hiểu hệ trục tọa độ, các trục và cặp số chỉ vị trí của điểm.",
+   "lessons": [
+    "intro-functions-graphs"
+   ]
+  },
+  {
+   "code": "5.G.A.2",
+   "grade": "5",
+   "domain": "G",
+   "en": "Plot points in the first quadrant to solve real problems.",
+   "vi": "Biểu diễn điểm ở góc phần tư thứ nhất để giải bài toán thực tế.",
+   "lessons": [
+    "intro-functions-graphs"
+   ]
+  },
+  {
+   "code": "5.G.B.3",
+   "grade": "5",
+   "domain": "G",
+   "en": "See that every square is a rectangle, so shares rectangle features.",
+   "vi": "Hiểu hình vuông cũng là hình chữ nhật nên có mọi tính chất của hình chữ nhật.",
+   "lessons": [
+    "parallelograms",
+    "rectangles",
+    "rhombuses-and-squares"
+   ]
+  },
+  {
+   "code": "5.G.B.4",
+   "grade": "5",
+   "domain": "G",
+   "en": "Classify flat shapes in a hierarchy by their properties.",
+   "vi": "Phân loại hình phẳng theo thứ bậc dựa vào tính chất.",
+   "lessons": [
+    "quadrilaterals",
+    "rectangles",
+    "rhombuses-and-squares"
+   ]
+  },
+  {
+   "code": "6.RP.A.1",
+   "grade": "6",
+   "domain": "RP",
+   "en": "Use ratio language to describe how two quantities relate.",
+   "vi": "Dùng ngôn ngữ tỉ số để mô tả quan hệ giữa hai đại lượng.",
+   "lessons": [
+    "ratios-and-percentages",
+    "ratio-percentage-problems",
+    "proportions"
+   ]
+  },
+  {
+   "code": "6.RP.A.2",
+   "grade": "6",
+   "domain": "RP",
+   "en": "Understand a unit rate, such as price per item or distance per hour.",
+   "vi": "Hiểu tỉ lệ trên một đơn vị, như giá mỗi món hay quãng đường mỗi giờ.",
+   "lessons": [
+    "unitary-method",
+    "speed-uniform-motion"
+   ]
+  },
+  {
+   "code": "6.RP.A.3",
+   "grade": "6",
+   "domain": "RP",
+   "en": "Use ratio and rate reasoning, tables and percentages to solve real problems.",
+   "vi": "Dùng tỉ số, bảng giá trị và tỉ số phần trăm để giải bài toán thực tế.",
+   "lessons": [
+    "ratios-and-percentages",
+    "one-number-as-percentage",
+    "percentage-of-an-amount",
+    "speed-uniform-motion"
+   ]
+  },
+  {
+   "code": "6.NS.A.1",
+   "grade": "6",
+   "domain": "NS",
+   "en": "Divide fractions by fractions and solve word problems about it.",
+   "vi": "Chia phân số cho phân số và giải bài toán có lời văn liên quan.",
+   "lessons": [
+    "multiplying-fractions",
+    "g6-multiply-divide-fractions"
+   ]
+  },
+  {
+   "code": "6.NS.B.2",
+   "grade": "6",
+   "domain": "NS",
+   "en": "Divide multi-digit whole numbers fluently with the written method.",
+   "vi": "Chia thành thạo số tự nhiên nhiều chữ số theo cách đặt tính.",
+   "lessons": [
+    "divide-by-2-digit",
+    "add-subtract-natural-numbers"
+   ]
+  },
+  {
+   "code": "6.NS.B.3",
+   "grade": "6",
+   "domain": "NS",
+   "en": "Add, subtract, multiply and divide multi-digit decimals fluently.",
+   "vi": "Cộng, trừ, nhân, chia thành thạo số thập phân nhiều chữ số.",
+   "lessons": [
+    "adding-decimals",
+    "multiplying-decimals",
+    "dividing-decimals",
+    "decimal-numbers"
+   ]
+  },
+  {
+   "code": "6.NS.B.4",
+   "grade": "6",
+   "domain": "NS",
+   "en": "Find highest common factors and lowest common multiples; use the distributive property.",
+   "vi": "Tìm ước chung lớn nhất, bội chung nhỏ nhất; dùng tính chất phân phối.",
+   "lessons": [
+    "highest-common-factor",
+    "lowest-common-multiple",
+    "commutative-associative-multiplication"
+   ]
+  },
+  {
+   "code": "6.NS.C.5",
+   "grade": "6",
+   "domain": "NS",
+   "en": "Use positive and negative numbers for opposite quantities like temperature or height.",
+   "vi": "Dùng số dương, số âm cho các đại lượng ngược nhau như nhiệt độ, độ cao.",
+   "lessons": [
+    "set-of-integers"
+   ]
+  },
+  {
+   "code": "6.NS.C.6",
+   "grade": "6",
+   "domain": "NS",
+   "en": "Place rational numbers on number lines and points on the coordinate plane.",
+   "vi": "Biểu diễn số hữu tỉ trên trục số và điểm trên mặt phẳng tọa độ.",
+   "lessons": [
+    "set-of-integers",
+    "set-of-rational-numbers",
+    "intro-functions-graphs"
+   ]
+  },
+  {
+   "code": "6.NS.C.7",
+   "grade": "6",
+   "domain": "NS",
+   "en": "Order rational numbers and understand absolute value as distance from zero.",
+   "vi": "Sắp thứ tự số hữu tỉ và hiểu giá trị tuyệt đối là khoảng cách đến 0.",
+   "lessons": [
+    "set-of-integers",
+    "set-of-rational-numbers"
+   ]
+  },
+  {
+   "code": "6.NS.C.8",
+   "grade": "6",
+   "domain": "NS",
+   "en": "Graph points in all four quadrants and find distances along grid lines.",
+   "vi": "Biểu diễn điểm ở cả bốn góc phần tư và tính khoảng cách theo đường lưới.",
+   "lessons": [
+    "intro-functions-graphs"
+   ]
+  },
+  {
+   "code": "6.EE.A.1",
+   "grade": "6",
+   "domain": "EE",
+   "en": "Write and evaluate expressions with whole-number exponents.",
+   "vi": "Viết và tính giá trị biểu thức có lũy thừa với số mũ tự nhiên.",
+   "lessons": [
+    "powers-natural-exponents",
+    "order-of-operations"
+   ]
+  },
+  {
+   "code": "6.EE.A.2",
+   "grade": "6",
+   "domain": "EE",
+   "en": "Write, read and evaluate expressions with letters standing for numbers.",
+   "vi": "Viết, đọc và tính giá trị biểu thức có chữ thay cho số.",
+   "lessons": [
+    "expressions-with-letters",
+    "algebraic-expressions"
+   ]
+  },
+  {
+   "code": "6.EE.A.3",
+   "grade": "6",
+   "domain": "EE",
+   "en": "Use properties of operations to write equivalent expressions.",
+   "vi": "Dùng tính chất các phép tính để viết biểu thức tương đương.",
+   "lessons": [
+    "algebraic-expressions",
+    "g7-add-subtract-polynomials"
+   ]
+  },
+  {
+   "code": "6.EE.A.4",
+   "grade": "6",
+   "domain": "EE",
+   "en": "Tell when two expressions are equal for every value of the letter.",
+   "vi": "Nhận ra khi nào hai biểu thức luôn bằng nhau với mọi giá trị của chữ.",
+   "lessons": [
+    "algebraic-expressions"
+   ]
+  },
+  {
+   "code": "6.EE.B.5",
+   "grade": "6",
+   "domain": "EE",
+   "en": "See solving as finding values that make an equation or inequality true.",
+   "vi": "Hiểu giải phương trình, bất phương trình là tìm giá trị làm nó đúng.",
+   "lessons": [
+    "linear-equations-one-unknown",
+    "linear-inequalities-one-unknown"
+   ]
+  },
+  {
+   "code": "6.EE.B.6",
+   "grade": "6",
+   "domain": "EE",
+   "en": "Use a letter for an unknown number when writing expressions for real problems.",
+   "vi": "Dùng chữ cho số chưa biết khi viết biểu thức cho bài toán thực tế.",
+   "lessons": [
+    "expressions-with-letters",
+    "algebraic-expressions"
+   ]
+  },
+  {
+   "code": "6.EE.B.7",
+   "grade": "6",
+   "domain": "EE",
+   "en": "Solve simple equations of the form x + p = q and px = q.",
+   "vi": "Giải phương trình đơn giản dạng x + p = q và px = q.",
+   "lessons": [
+    "missing-numbers-multiply-divide",
+    "operations-and-transposition",
+    "linear-equations-one-unknown"
+   ]
+  },
+  {
+   "code": "6.EE.B.8",
+   "grade": "6",
+   "domain": "EE",
+   "en": "Write inequalities like x > c for real limits and show them on a number line.",
+   "vi": "Viết bất đẳng thức dạng x > c cho điều kiện thực tế và biểu diễn trên trục số.",
+   "lessons": [
+    "inequalities-and-properties",
+    "linear-inequalities-one-unknown"
+   ]
+  },
+  {
+   "code": "6.EE.C.9",
+   "grade": "6",
+   "domain": "EE",
+   "en": "Relate two changing quantities with an equation, a table and a graph.",
+   "vi": "Mô tả hai đại lượng thay đổi cùng nhau bằng công thức, bảng và đồ thị.",
+   "lessons": [
+    "direct-proportion",
+    "intro-functions-graphs"
+   ]
+  },
+  {
+   "code": "6.G.A.1",
+   "grade": "6",
+   "domain": "G",
+   "en": "Find areas of triangles, special quadrilaterals and polygons by splitting or rearranging.",
+   "vi": "Tính diện tích tam giác, tứ giác đặc biệt và đa giác bằng cách chia hoặc ghép hình.",
+   "lessons": [
+    "area-of-a-triangle",
+    "quadrilateral-perimeter-area"
+   ]
+  },
+  {
+   "code": "6.G.A.2",
+   "grade": "6",
+   "domain": "G",
+   "en": "Find the volume of cuboids with fractional edge lengths.",
+   "vi": "Tính thể tích hình hộp chữ nhật có cạnh là phân số.",
+   "lessons": [
+    "volume-of-a-cuboid",
+    "g7-cuboids-and-cubes"
+   ]
+  },
+  {
+   "code": "6.G.A.3",
+   "grade": "6",
+   "domain": "G",
+   "en": "Draw polygons on the coordinate plane and find side lengths from coordinates.",
+   "vi": "Vẽ đa giác trên mặt phẳng tọa độ và tính độ dài cạnh từ tọa độ.",
+   "lessons": []
+  },
+  {
+   "code": "6.G.A.4",
+   "grade": "6",
+   "domain": "G",
+   "en": "Use nets of solids to find surface area.",
+   "vi": "Dùng hình khai triển của hình khối để tính diện tích bề mặt.",
+   "lessons": [
+    "nets-of-solids",
+    "surface-area-of-a-cuboid",
+    "surface-area-of-a-cube",
+    "g7-cuboids-and-cubes"
+   ]
+  },
+  {
+   "code": "6.SP.A.1",
+   "grade": "6",
+   "domain": "SP",
+   "en": "Recognise questions whose answers vary, so data are needed to answer them.",
+   "vi": "Nhận ra câu hỏi có câu trả lời thay đổi, cần thu thập dữ liệu để trả lời.",
+   "lessons": [
+    "data-collection"
+   ]
+  },
+  {
+   "code": "6.SP.A.2",
+   "grade": "6",
+   "domain": "SP",
+   "en": "Describe a data set by its centre, spread and overall shape.",
+   "vi": "Mô tả một tập dữ liệu qua số đặc trưng trung tâm, độ phân tán và hình dạng.",
+   "lessons": [
+    "central-tendency",
+    "dispersion"
+   ]
+  },
+  {
+   "code": "6.SP.A.3",
+   "grade": "6",
+   "domain": "SP",
+   "en": "Know that a centre summarises data with one number, while spread shows variation.",
+   "vi": "Biết số đặc trưng trung tâm tóm tắt bằng một số, còn độ phân tán cho thấy sự biến động.",
+   "lessons": [
+    "central-tendency",
+    "dispersion"
+   ]
+  },
+  {
+   "code": "6.SP.B.4",
+   "grade": "6",
+   "domain": "SP",
+   "en": "Show numerical data on dot plots, histograms and box plots.",
+   "vi": "Biểu diễn dữ liệu số bằng biểu đồ chấm, biểu đồ tần số ghép nhóm và biểu đồ hộp.",
+   "lessons": [
+    "statistical-data-lists",
+    "grouped-frequency-tables",
+    "dispersion"
+   ]
+  },
+  {
+   "code": "6.SP.B.5",
+   "grade": "6",
+   "domain": "SP",
+   "en": "Summarise data in context using mean, median, spread and unusual values.",
+   "vi": "Tóm tắt dữ liệu trong bối cảnh bằng số trung bình, trung vị, độ phân tán và giá trị bất thường.",
+   "lessons": [
+    "finding-the-mean",
+    "central-tendency",
+    "dispersion"
+   ]
+  },
+  {
+   "code": "7.RP.A.1",
+   "grade": "7",
+   "domain": "RP",
+   "en": "Work out unit rates from ratios of fractions, including different units.",
+   "vi": "Tính tỉ lệ trên một đơn vị từ tỉ số của các phân số, kể cả khác đơn vị.",
+   "lessons": [
+    "proportions",
+    "speed-uniform-motion"
+   ]
+  },
+  {
+   "code": "7.RP.A.2",
+   "grade": "7",
+   "domain": "RP",
+   "en": "Recognise proportional relationships in tables, graphs and equations like y = kx.",
+   "vi": "Nhận ra quan hệ tỉ lệ thuận qua bảng, đồ thị và công thức y = kx.",
+   "lessons": [
+    "direct-proportion",
+    "proportions",
+    "linear-functions-graphs"
+   ]
+  },
+  {
+   "code": "7.RP.A.3",
+   "grade": "7",
+   "domain": "RP",
+   "en": "Solve multistep ratio and percentage problems, such as discounts, tax and interest.",
+   "vi": "Giải bài toán nhiều bước về tỉ số, phần trăm như giảm giá, thuế, tiền lãi.",
+   "lessons": [
+    "ratio-percentage-problems",
+    "one-number-as-percentage",
+    "percentage-of-an-amount"
+   ]
+  },
+  {
+   "code": "7.NS.A.1",
+   "grade": "7",
+   "domain": "NS",
+   "en": "Add and subtract rational numbers, picturing them on a number line.",
+   "vi": "Cộng, trừ số hữu tỉ, hình dung trên trục số.",
+   "lessons": [
+    "add-subtract-integers",
+    "rational-number-operations"
+   ]
+  },
+  {
+   "code": "7.NS.A.2",
+   "grade": "7",
+   "domain": "NS",
+   "en": "Multiply and divide rational numbers and change fractions into decimals.",
+   "vi": "Nhân, chia số hữu tỉ và đổi phân số ra số thập phân.",
+   "lessons": [
+    "multiplying-integers",
+    "rational-number-operations",
+    "recurring-decimals"
+   ]
+  },
+  {
+   "code": "7.NS.A.3",
+   "grade": "7",
+   "domain": "NS",
+   "en": "Solve real problems using all four operations with rational numbers.",
+   "vi": "Giải bài toán thực tế với bốn phép tính trên số hữu tỉ.",
+   "lessons": [
+    "rational-number-operations",
+    "operations-and-transposition"
+   ]
+  },
+  {
+   "code": "7.EE.A.1",
+   "grade": "7",
+   "domain": "EE",
+   "en": "Add, subtract, factor and expand linear expressions with rational coefficients.",
+   "vi": "Cộng, trừ, phân tích và khai triển biểu thức bậc nhất có hệ số hữu tỉ.",
+   "lessons": [
+    "algebraic-expressions",
+    "g7-add-subtract-polynomials",
+    "factorising-polynomials"
+   ]
+  },
+  {
+   "code": "7.EE.A.2",
+   "grade": "7",
+   "domain": "EE",
+   "en": "Rewrite an expression in another form to see the problem more clearly.",
+   "vi": "Viết lại biểu thức dưới dạng khác để hiểu bài toán rõ hơn.",
+   "lessons": [
+    "algebraic-expressions"
+   ]
+  },
+  {
+   "code": "7.EE.B.3",
+   "grade": "7",
+   "domain": "EE",
+   "en": "Solve multistep real problems with positive and negative rational numbers; estimate.",
+   "vi": "Giải bài toán thực tế nhiều bước với số hữu tỉ âm, dương; biết ước lượng.",
+   "lessons": [
+    "rational-number-operations",
+    "ratio-percentage-problems",
+    "rounding-and-estimating"
+   ]
+  },
+  {
+   "code": "7.EE.B.4",
+   "grade": "7",
+   "domain": "EE",
+   "en": "Build and solve simple equations and inequalities from word problems.",
+   "vi": "Lập và giải phương trình, bất phương trình đơn giản từ bài toán có lời văn.",
+   "lessons": [
+    "linear-equations-one-unknown",
+    "g8-equation-word-problems",
+    "linear-inequalities-one-unknown"
+   ]
+  },
+  {
+   "code": "7.G.A.1",
+   "grade": "7",
+   "domain": "G",
+   "en": "Work with scale drawings: real lengths, areas and redrawing at a new scale.",
+   "vi": "Làm việc với bản vẽ tỉ lệ: tính độ dài, diện tích thật và vẽ lại theo tỉ lệ mới.",
+   "lessons": [
+    "ratios-and-percentages",
+    "similar-shapes"
+   ]
+  },
+  {
+   "code": "7.G.A.2",
+   "grade": "7",
+   "domain": "G",
+   "en": "Draw shapes from given conditions, especially triangles from sides or angles.",
+   "vi": "Vẽ hình theo điều kiện cho trước, nhất là tam giác biết cạnh hoặc góc.",
+   "lessons": [
+    "congruent-triangles-sss",
+    "congruence-sas-asa",
+    "triangle-inequality"
+   ]
+  },
+  {
+   "code": "7.G.A.3",
+   "grade": "7",
+   "domain": "G",
+   "en": "Describe the flat shapes made by slicing prisms and pyramids.",
+   "vi": "Mô tả hình phẳng tạo ra khi cắt hình lăng trụ, hình chóp.",
+   "lessons": []
+  },
+  {
+   "code": "7.G.B.4",
+   "grade": "7",
+   "domain": "G",
+   "en": "Know and use the circumference and area formulas for circles.",
+   "vi": "Biết và dùng công thức tính chu vi, diện tích hình tròn.",
+   "lessons": [
+    "circumference-area-circle"
+   ]
+  },
+  {
+   "code": "7.G.B.5",
+   "grade": "7",
+   "domain": "G",
+   "en": "Use facts about adjacent, vertical and supplementary angles to find unknown angles.",
+   "vi": "Dùng tính chất góc kề bù, góc đối đỉnh để tìm góc chưa biết.",
+   "lessons": [
+    "angle-pairs-bisectors",
+    "identifying-parallel-lines",
+    "triangle-angle-sum"
+   ]
+  },
+  {
+   "code": "7.G.B.6",
+   "grade": "7",
+   "domain": "G",
+   "en": "Solve real problems about area, volume and surface area of flat and solid shapes.",
+   "vi": "Giải bài toán thực tế về diện tích, thể tích, diện tích xung quanh của các hình.",
+   "lessons": [
+    "area-of-a-triangle",
+    "quadrilateral-perimeter-area",
+    "surface-area-of-a-cuboid",
+    "g7-cuboids-and-cubes"
+   ]
+  },
+  {
+   "code": "7.SP.A.1",
+   "grade": "7",
+   "domain": "SP",
+   "en": "Understand that a fair, representative sample lets us draw conclusions about a population.",
+   "vi": "Hiểu mẫu khảo sát đại diện giúp rút ra kết luận về cả tổng thể.",
+   "lessons": [
+    "g7-collecting-classifying-data"
+   ]
+  },
+  {
+   "code": "7.SP.A.2",
+   "grade": "7",
+   "domain": "SP",
+   "en": "Use random samples to estimate features of a population and judge the error.",
+   "vi": "Dùng mẫu ngẫu nhiên để ước lượng đặc điểm tổng thể và đánh giá sai lệch.",
+   "lessons": []
+  },
+  {
+   "code": "7.SP.B.3",
+   "grade": "7",
+   "domain": "SP",
+   "en": "Compare how two data sets overlap, using centre and spread.",
+   "vi": "So sánh mức chồng lên nhau của hai tập dữ liệu qua trung tâm và độ phân tán.",
+   "lessons": [
+    "dispersion"
+   ]
+  },
+  {
+   "code": "7.SP.B.4",
+   "grade": "7",
+   "domain": "SP",
+   "en": "Compare two groups using measures of centre and spread from samples.",
+   "vi": "So sánh hai nhóm bằng số đặc trưng trung tâm và độ phân tán của mẫu.",
+   "lessons": [
+    "central-tendency",
+    "dispersion"
+   ]
+  },
+  {
+   "code": "7.SP.C.5",
+   "grade": "7",
+   "domain": "SP",
+   "en": "See probability as a number from 0 to 1 showing how likely an event is.",
+   "vi": "Hiểu xác suất là số từ 0 đến 1 cho biết biến cố dễ xảy ra đến đâu.",
+   "lessons": [
+    "certain-possible-impossible",
+    "likelihood-of-an-event",
+    "intro-to-probability"
+   ]
+  },
+  {
+   "code": "7.SP.C.6",
+   "grade": "7",
+   "domain": "SP",
+   "en": "Estimate probability from repeated trials and predict results.",
+   "vi": "Ước lượng xác suất từ nhiều lần thử và dự đoán kết quả.",
+   "lessons": [
+    "outcomes-and-events",
+    "experimental-theoretical-probability"
+   ]
+  },
+  {
+   "code": "7.SP.C.7",
+   "grade": "7",
+   "domain": "SP",
+   "en": "Build probability models and compare them with what experiments show.",
+   "vi": "Xây dựng mô hình xác suất và so sánh với kết quả thực nghiệm.",
+   "lessons": [
+    "intro-to-probability",
+    "possible-favourable-outcomes",
+    "experimental-theoretical-probability"
+   ]
+  },
+  {
+   "code": "7.SP.C.8",
+   "grade": "7",
+   "domain": "SP",
+   "en": "Find probabilities of compound events with lists, tables, tree diagrams and simulations.",
+   "vi": "Tính xác suất biến cố phức hợp bằng liệt kê, bảng, sơ đồ cây và mô phỏng.",
+   "lessons": [
+    "random-experiments-sample-space",
+    "event-probability-experiments",
+    "counting-rules"
+   ]
+  },
+  {
+   "code": "8.NS.A.1",
+   "grade": "8",
+   "domain": "NS",
+   "en": "Know irrational numbers and that rational numbers have repeating decimal forms.",
+   "vi": "Biết số vô tỉ và biết số hữu tỉ viết được thành số thập phân tuần hoàn.",
+   "lessons": [
+    "recurring-decimals",
+    "set-of-real-numbers"
+   ]
+  },
+  {
+   "code": "8.NS.A.2",
+   "grade": "8",
+   "domain": "NS",
+   "en": "Approximate irrational numbers by rationals and place them on a number line.",
+   "vi": "Xấp xỉ số vô tỉ bằng số hữu tỉ và biểu diễn trên trục số.",
+   "lessons": [
+    "recurring-decimals",
+    "set-of-real-numbers",
+    "square-roots-radicals"
+   ]
+  },
+  {
+   "code": "8.EE.A.1",
+   "grade": "8",
+   "domain": "EE",
+   "en": "Use the laws of integer exponents to simplify expressions.",
+   "vi": "Dùng quy tắc lũy thừa với số mũ nguyên để rút gọn biểu thức.",
+   "lessons": [
+    "powers-natural-exponents",
+    "powers-of-rational-numbers"
+   ]
+  },
+  {
+   "code": "8.EE.A.2",
+   "grade": "8",
+   "domain": "EE",
+   "en": "Use square and cube roots to solve x² = p and x³ = p.",
+   "vi": "Dùng căn bậc hai, căn bậc ba để giải x² = p và x³ = p.",
+   "lessons": [
+    "recurring-decimals",
+    "square-roots-radicals",
+    "cube-roots"
+   ]
+  },
+  {
+   "code": "8.EE.A.3",
+   "grade": "8",
+   "domain": "EE",
+   "en": "Estimate very large or very small numbers as a digit times a power of 10.",
+   "vi": "Ước lượng số rất lớn hay rất nhỏ dưới dạng một chữ số nhân lũy thừa của 10.",
+   "lessons": []
+  },
+  {
+   "code": "8.EE.A.4",
+   "grade": "8",
+   "domain": "EE",
+   "en": "Calculate with numbers in scientific notation and choose sensible units.",
+   "vi": "Tính toán với số viết dạng kí hiệu khoa học và chọn đơn vị hợp lí.",
+   "lessons": []
+  },
+  {
+   "code": "8.EE.B.5",
+   "grade": "8",
+   "domain": "EE",
+   "en": "Graph proportional relationships and read the unit rate as the slope.",
+   "vi": "Vẽ đồ thị quan hệ tỉ lệ thuận và hiểu tỉ lệ đơn vị là hệ số góc.",
+   "lessons": [
+    "direct-proportion",
+    "linear-functions-graphs",
+    "gradient-of-a-line"
+   ]
+  },
+  {
+   "code": "8.EE.B.6",
+   "grade": "8",
+   "domain": "EE",
+   "en": "Use similar triangles to explain constant slope and derive y = mx + b.",
+   "vi": "Dùng tam giác đồng dạng giải thích hệ số góc không đổi và suy ra y = mx + b.",
+   "lessons": [
+    "gradient-of-a-line",
+    "linear-functions-graphs"
+   ]
+  },
+  {
+   "code": "8.EE.C.7",
+   "grade": "8",
+   "domain": "EE",
+   "en": "Solve linear equations in one variable, including those with brackets and fractions.",
+   "vi": "Giải phương trình bậc nhất một ẩn, kể cả có ngoặc và phân số.",
+   "lessons": [
+    "linear-equations-one-unknown",
+    "equations-reducible-to-linear"
+   ]
+  },
+  {
+   "code": "8.EE.C.8",
+   "grade": "8",
+   "domain": "EE",
+   "en": "Solve pairs of linear equations by graphing and algebra, and in word problems.",
+   "vi": "Giải hệ hai phương trình bậc nhất bằng đồ thị, đại số và trong bài toán thực tế.",
+   "lessons": [
+    "simultaneous-equations-intro",
+    "solving-simultaneous-equations",
+    "simultaneous-equation-problems"
+   ]
+  },
+  {
+   "code": "8.F.A.1",
+   "grade": "8",
+   "domain": "F",
+   "en": "Understand a function as a rule giving exactly one output for each input.",
+   "vi": "Hiểu hàm số là quy tắc cho mỗi giá trị đầu vào đúng một giá trị đầu ra.",
+   "lessons": [
+    "intro-functions-graphs",
+    "functions"
+   ]
+  },
+  {
+   "code": "8.F.A.2",
+   "grade": "8",
+   "domain": "F",
+   "en": "Compare functions given as equations, tables, graphs or words.",
+   "vi": "So sánh các hàm số cho bằng công thức, bảng, đồ thị hay lời.",
+   "lessons": [
+    "linear-functions-graphs",
+    "functions"
+   ]
+  },
+  {
+   "code": "8.F.A.3",
+   "grade": "8",
+   "domain": "F",
+   "en": "Know y = mx + b gives a straight-line graph and spot non-linear functions.",
+   "vi": "Biết y = mx + b có đồ thị là đường thẳng và nhận ra hàm số không bậc nhất.",
+   "lessons": [
+    "linear-functions-graphs",
+    "function-y-equals-ax2"
+   ]
+  },
+  {
+   "code": "8.F.B.4",
+   "grade": "8",
+   "domain": "F",
+   "en": "Build a linear function from data and interpret its slope and intercept.",
+   "vi": "Lập hàm số bậc nhất từ dữ liệu và hiểu ý nghĩa hệ số góc, tung độ gốc.",
+   "lessons": [
+    "linear-functions-graphs",
+    "gradient-of-a-line"
+   ]
+  },
+  {
+   "code": "8.F.B.5",
+   "grade": "8",
+   "domain": "F",
+   "en": "Describe how two quantities change by reading a graph, and sketch graphs from words.",
+   "vi": "Mô tả sự thay đổi của hai đại lượng qua đồ thị và phác họa đồ thị từ lời mô tả.",
+   "lessons": [
+    "intro-functions-graphs",
+    "functions"
+   ]
+  },
+  {
+   "code": "8.G.A.1",
+   "grade": "8",
+   "domain": "G",
+   "en": "Check that rotations, reflections and translations keep lengths and angles.",
+   "vi": "Kiểm tra phép quay, đối xứng, tịnh tiến giữ nguyên độ dài và góc.",
+   "lessons": []
+  },
+  {
+   "code": "8.G.A.2",
+   "grade": "8",
+   "domain": "G",
+   "en": "See congruent figures as ones linked by a sequence of rigid moves.",
+   "vi": "Hiểu hai hình bằng nhau khi có thể chồng khít qua các phép dời hình.",
+   "lessons": [
+    "congruent-triangles-sss"
+   ]
+  },
+  {
+   "code": "8.G.A.3",
+   "grade": "8",
+   "domain": "G",
+   "en": "Describe how dilations, translations, rotations and reflections change coordinates.",
+   "vi": "Mô tả tọa độ thay đổi thế nào qua phép vị tự, tịnh tiến, quay, đối xứng.",
+   "lessons": []
+  },
+  {
+   "code": "8.G.A.4",
+   "grade": "8",
+   "domain": "G",
+   "en": "See similar figures as ones linked by rigid moves and dilations.",
+   "vi": "Hiểu hai hình đồng dạng khi liên hệ qua phép dời hình và phép vị tự.",
+   "lessons": [
+    "similar-shapes",
+    "similar-triangles"
+   ]
+  },
+  {
+   "code": "8.G.A.5",
+   "grade": "8",
+   "domain": "G",
+   "en": "Give reasons about triangle angle sums, parallel-line angles and similar triangles.",
+   "vi": "Lập luận về tổng góc tam giác, góc tạo bởi đường song song và tam giác đồng dạng.",
+   "lessons": [
+    "triangle-angle-sum",
+    "identifying-parallel-lines",
+    "triangle-similarity-conditions"
+   ]
+  },
+  {
+   "code": "8.G.B.6",
+   "grade": "8",
+   "domain": "G",
+   "en": "Explain why Pythagoras' theorem and its converse are true.",
+   "vi": "Giải thích vì sao định lí Pythagore và định lí đảo của nó đúng.",
+   "lessons": [
+    "pythagoras-theorem"
+   ]
+  },
+  {
+   "code": "8.G.B.7",
+   "grade": "8",
+   "domain": "G",
+   "en": "Use Pythagoras' theorem to find missing sides in 2D and 3D problems.",
+   "vi": "Dùng định lí Pythagore tìm cạnh chưa biết trong bài toán phẳng và không gian.",
+   "lessons": [
+    "pythagoras-theorem",
+    "right-triangle-side-angle-relations"
+   ]
+  },
+  {
+   "code": "8.G.B.8",
+   "grade": "8",
+   "domain": "G",
+   "en": "Use Pythagoras' theorem to find the distance between two points on a grid.",
+   "vi": "Dùng định lí Pythagore tính khoảng cách giữa hai điểm trên mặt phẳng tọa độ.",
+   "lessons": [
+    "pythagoras-theorem",
+    "vectors-in-coordinates"
+   ]
+  },
+  {
+   "code": "8.G.C.9",
+   "grade": "8",
+   "domain": "G",
+   "en": "Know and use volume formulas for cones, cylinders and spheres.",
+   "vi": "Biết và dùng công thức thể tích hình nón, hình trụ, hình cầu.",
+   "lessons": [
+    "cylinders-and-cones",
+    "spheres"
+   ]
+  },
+  {
+   "code": "8.SP.A.1",
+   "grade": "8",
+   "domain": "SP",
+   "en": "Make scatter plots and describe patterns such as clusters, outliers and trends.",
+   "vi": "Vẽ biểu đồ phân tán và mô tả cụm điểm, giá trị ngoại lai, xu hướng.",
+   "lessons": []
+  },
+  {
+   "code": "8.SP.A.2",
+   "grade": "8",
+   "domain": "SP",
+   "en": "Fit a straight line to scatter-plot data and judge how well it fits.",
+   "vi": "Vẽ đường thẳng phù hợp với dữ liệu phân tán và đánh giá độ khớp.",
+   "lessons": []
+  },
+  {
+   "code": "8.SP.A.3",
+   "grade": "8",
+   "domain": "SP",
+   "en": "Use a linear model's equation to answer questions and interpret slope.",
+   "vi": "Dùng phương trình mô hình tuyến tính để trả lời câu hỏi và hiểu hệ số góc.",
+   "lessons": []
+  },
+  {
+   "code": "8.SP.A.4",
+   "grade": "8",
+   "domain": "SP",
+   "en": "Use two-way tables of counts and relative frequencies to look for associations.",
+   "vi": "Dùng bảng hai chiều về tần số, tần số tương đối để tìm mối liên hệ.",
+   "lessons": []
+  }
+ ]
+}

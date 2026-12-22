@@ -63,6 +63,48 @@ $$6\times 4=24\ \text{(cây)}.$$
 **Đáp số:** $24$ cây bưởi.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: cây cam $1$ phần, cây bưởi $4$ phần
+alt: Hai đoạn thẳng: đoạn cây cam là một phần ghi 6; đoạn cây bưởi gồm bốn phần như thế, mỗi phần ghi 6, dấu ngoặc bên dưới ghi dấu hỏi
+point P1 0,1.6 ""
+point P2 2,1.6 ""
+point P3 2,2.4 ""
+point P4 0,2.4 ""
+polygon P1 P2 P3 P4
+point P5 0,0 ""
+point P6 8,0 ""
+point P7 8,0.8 ""
+point P8 0,0.8 ""
+polygon P5 P6 P7 P8
+point P9 2,0 ""
+point P10 2,0.8 ""
+segment P9 P10
+point P11 4,0 ""
+point P12 4,0.8 ""
+segment P11 P12
+point P13 6,0 ""
+point P14 6,0.8 ""
+segment P13 P14
+label 1,2 "6"
+label 1,0.4 "6"
+label 3,0.4 "6"
+label 5,0.4 "6"
+label 7,0.4 "6"
+label -2.2,2 "cam"
+label -2.2,0.4 "bưởi"
+point P15 0,-0.45 ""
+point P16 8,-0.45 ""
+segment P15 P16
+point P17 0,-0.45 ""
+point P18 0,-0.2 ""
+segment P17 P18
+point P19 8,-0.45 ""
+point P20 8,-0.2 ""
+segment P19 P20
+label 4,-1 "? cây"
+:::
+
+Sơ đồ đoạn thẳng giúp em thấy thật rõ "gấp $4$ lần" nghĩa là gì: đoạn cây bưởi gồm $4$ phần, mỗi phần dài đúng bằng đoạn cây cam. Vì thế, để tìm cả đoạn cây bưởi, em lấy $6$ nhân với $4$, được $6\times 4=24$.
+
 ## Giảm một số đi một số lần
 
 ### Cùng khám phá
@@ -136,6 +178,7 @@ $$48+8=56\ \text{(que)}.$$
 - số chia | divisor
 - thương | quotient
 - bài toán có lời văn | word problem
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

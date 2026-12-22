@@ -120,6 +120,44 @@ So the warehouse had $800$ kg of rice at first.
 **Check.** $800\times45\div100=360$. Correct.
 :::
 
+:::diagram Bar model: $360$ kg is $45\%$ of the rice at first
+alt: A bar for all the rice at first, which is 100 percent and marked with a question mark; the first part, labelled 360 kg and 45 percent, is the rice sold
+point P1 0,0 ""
+point P2 4.5,0 ""
+point P3 4.5,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 4.5,0 ""
+point P6 10,0 ""
+point P7 10,0.8 ""
+point P8 4.5,0.8 ""
+polygon P5 P6 P7 P8
+label 2.25,0.4 "360 kg"
+point P9 0,1.2 ""
+point P10 10,1.2 ""
+segment P9 P10
+point P11 0,1.2 ""
+point P12 0,0.95 ""
+segment P11 P12
+point P13 10,1.2 ""
+point P14 10,0.95 ""
+segment P13 P14
+label 5,1.7 "? kg: 100%"
+point P15 0,-0.45 ""
+point P16 4.5,-0.45 ""
+segment P15 P16
+point P17 0,-0.45 ""
+point P18 0,-0.2 ""
+segment P17 P18
+point P19 4.5,-0.45 ""
+point P20 4.5,-0.2 ""
+segment P19 P20
+label 2.25,-1 "45%"
+label 7.25,0.4 "not sold"
+:::
+
+Here the whole bar is the unknown, and only one piece of it is known: the $45\%$ that was sold weighs $360$ kg. Splitting that piece into $45$ equal slices of $1\%$ tells you how heavy one slice is, and the whole bar is made of $100$ such slices.
+
 :::warning Mistakes to watch out for
 - **Comparing decimals like whole numbers.** Many pupils slip here. Wrong: $2.35>2.4$ because $35>4$. Why it is wrong: the tenths digit of $2.35$ is $3$, which is less than $4$. Right: $2.35<2.4$.
 - **Forgetting to divide by $100$.** **Incorrect** $15\%$ of $80\,000$ is $80\,000\times15=1\,200\,000$. **Why?** $15\%$ is only $\dfrac{15}{100}$. **Correction** $80\,000\times15\div100=12\,000$.
@@ -138,6 +176,7 @@ So the warehouse had $800$ kg of rice at first.
 - discount | giảm giá
 - original price | giá ban đầu
 - price increase | tăng giá
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

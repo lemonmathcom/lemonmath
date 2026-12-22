@@ -53,6 +53,37 @@ label: (8.5, 0) "cúc"
 Ghép đôi rồi đếm phần thừa. $8-5=3$ viên.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: An có $8$ bi, Hà có $5$ bi
+alt: Hai đoạn thẳng xếp trên dưới, cùng bắt đầu ở một chỗ: đoạn của An dài 8, đoạn của Hà dài 5; phần dài hơn ở cuối đoạn của An ghi dấu hỏi
+point P1 0,1.6 ""
+point P2 8,1.6 ""
+point P3 8,2.4 ""
+point P4 0,2.4 ""
+polygon P1 P2 P3 P4
+point P5 0,0 ""
+point P6 5,0 ""
+point P7 5,0.8 ""
+point P8 0,0.8 ""
+polygon P5 P6 P7 P8
+point P9 5,0.8 ""
+point P10 5,2.4 ""
+segment P9 P10 dashed
+label -1.3,2 "An: 8"
+label -1.3,0.4 "Hà: 5"
+point P11 5,1.25 ""
+point P12 8,1.25 ""
+segment P11 P12
+point P13 5,1.25 ""
+point P14 5,1.45 ""
+segment P13 P14
+point P15 8,1.25 ""
+point P16 8,1.45 ""
+segment P15 P16
+label 6.5,0.55 "?"
+:::
+
+Trong hình, hai đoạn bắt đầu từ cùng một chỗ, nên nét đứt cho em thấy số bi của Hà dừng lại ở đâu. Phần nhỏ ở cuối đoạn của An, vượt ra ngoài nét đứt ấy, chính là điều em cần tìm, và em tìm nó bằng cách lấy số lớn trừ số bé: $8-5=3$.
+
 ## Cùng làm 2
 
 :::example Lan đọc $7$ trang, Nam đọc $12$ trang. Lan kém mấy trang?
