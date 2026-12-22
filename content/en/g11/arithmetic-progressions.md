@@ -172,6 +172,8 @@ So after $12$ months you have $570\,000$ dong, and after at least $17$ months th
 - The number of terms from $u_1$ to $u_n$ is $\dfrac{u_n-u_1}{d}+1$.
 - Special case: $1+2+\dots+n=\dfrac{n(n+1)}{2}$.
 
+An arithmetic progression has one small secret: every step adds the same amount. Once that clicks, you can find any term without writing out the whole sequence.
+
 ## Practice
 
 **A question to start with.** Does the difference between successive terms depend on position?

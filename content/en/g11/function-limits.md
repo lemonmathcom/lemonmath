@@ -164,6 +164,8 @@ So a) $2$; b) the right-hand limit is $+\infty$ and the left-hand limit is $-\in
 - The limit exists if and only if the left-hand limit equals the right-hand limit.
 - $\lim\limits_{x\to\pm\infty}\dfrac1{x^k}=0$; for a fraction as $x\to\pm\infty$, divide by the highest power; $\lim\limits_{x\to x_0^\pm}\dfrac{1}{x-x_0}=\pm\infty$.
 
+A limit tells you where a function is heading, even where the function itself is not defined. When you meet an indeterminate form, try simplifying or multiplying by a conjugate before concluding.
+
 ## Practice
 
 **A question to start with.** In the first part, can you substitute straight into the polynomial?

@@ -165,6 +165,8 @@ So both limits are $+\infty$.
 - An infinite geometric series ($|q|<1$) has the sum $S=\dfrac{u_1}{1-q}$.
 - $\lim n^k=+\infty$ ($k>0$); $\lim q^n=+\infty$ ($q>1$); $\lim\dfrac1{u_n}=0$ if $u_n\to\pm\infty$.
 
+The limit of a sequence tells you where the terms settle as you go further and further along. A few basic limits and the rules for combining them handle most problems in this chapter.
+
 ## Practice
 
 **A question to start with.** What fractions do you get by splitting the first numerator?

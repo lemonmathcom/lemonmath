@@ -150,6 +150,8 @@ Vậy $P(A\cup B)=\dfrac78$ và hai biến cố không độc lập.
 - Nếu $A$, $B$ độc lập thì $A$ và $\overline B$ cũng độc lập; xung khắc và độc lập là hai khái niệm khác nhau.
 - Số kết quả của hợp: $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 
+Biến cố hợp, biến cố giao và biến cố độc lập là ngôn ngữ giúp bạn nói chính xác về khả năng xảy ra. Trước khi tính, bạn cứ viết rõ biến cố bằng lời, phần lớn nhầm lẫn sẽ tự biến mất.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mặt nào của xúc xắc có số chấm chia hết cho ba?

@@ -169,6 +169,8 @@ So the ladder leans at about $68.0^\circ$ to the ground.
 - To find the angle, drop $SH\perp(P)$ and use the right triangle $SAH$: $\sin\angle SAH=\dfrac{SH}{SA}$, $\cos\angle SAH=\dfrac{AH}{SA}$.
 - The three perpendiculars theorem: for $b\subset(P)$, $b\perp a\iff b\perp a'$.
 
+The angle between a line and a plane is always measured through the line's projection. Find the foot of the perpendicular first, and the rest is a familiar right-angled triangle.
+
 ## Practice
 
 **A question to start with.** Which line through the apex is perpendicular to the base?

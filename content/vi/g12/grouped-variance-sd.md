@@ -162,6 +162,8 @@ Làm xong, bạn nên liếc lại kết quả: phương sai không bao giờ â
 - $s$ của mẫu ghép nhóm là giá trị xấp xỉ; nhóm hẹp hơn thường cho xấp xỉ tốt hơn.
 Quay lại câu hỏi đầu bài: máy nào có độ lệch chuẩn nhỏ hơn thì đóng gói đều hơn. Chỉ cần nhớ rằng độ lệch chuẩn đo mức các giá trị tản ra quanh trung bình. Giờ bạn thử sức ở phần luyện tập nhé.
 
+Độ lệch chuẩn cho biết các giá trị thường cách số trung bình bao xa, cùng đơn vị với dữ liệu. Độ lệch chuẩn càng nhỏ, dữ liệu càng chụm lại và kết quả càng ổn định.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bảng ghi thời gian theo đơn vị nào?

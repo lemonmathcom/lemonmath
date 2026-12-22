@@ -234,6 +234,8 @@ So the period is $0.02$ seconds and the peak voltage is about $311$ V.
 - The greatest and least values of a function of the form $a\sin(\cdot)+b$ follow from $-1\le\sin\le1$: they are $b+|a|$ and $b-|a|$.
 - The solutions of $\sin x=m$ or $\cos x=m$ are the $x$-coordinates of the intersections of the graph with the line $y=m$.
 
+The graphs of trigonometric functions repeat regularly, like ocean waves or a heartbeat. From a single period you can read off the range, the symmetry and where the function rises or falls.
+
 ## Practice
 
 **A question to start with.** Which value of cosine makes the tangent undefined?

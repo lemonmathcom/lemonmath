@@ -228,6 +228,8 @@ So the proportion of students who study $2$ hours or more is the same in both cl
 - The representative value of the class $[a_i, a_{i+1})$ is $\dfrac{a_i+a_{i+1}}{2}$.
 - Grouping loses information: we only know which class each value lies in, so many quantities can only be estimated.
 
+Grouping turns a table of hundreds of values into something tidy while keeping the overall picture. What matters is that the classes follow one another, do not overlap and cover every value.
+
 ## Practice
 
 **A question to start with.** Which measurement is the smallest?

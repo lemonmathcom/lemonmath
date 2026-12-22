@@ -172,6 +172,8 @@ Vậy sau $12$ tháng có $570\,000$ đồng, và sau ít nhất $17$ tháng th�
 - Số số hạng từ $u_1$ đến $u_n$ là $\dfrac{u_n-u_1}{d}+1$.
 - Trường hợp riêng: $1+2+\dots+n=\dfrac{n(n+1)}{2}$.
 
+Cấp số cộng chỉ có một bí mật nhỏ: mỗi bước luôn thêm đúng một lượng như nhau. Nắm được điều ấy, bạn tìm được số hạng bất kì mà không cần viết hết cả dãy.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hiệu hai số hạng liên tiếp có còn phụ thuộc vào vị trí không?

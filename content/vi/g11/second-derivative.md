@@ -168,6 +168,8 @@ Vậy vận tốc nhỏ nhất bằng $-1{,}5$ m/s tại $t=1{,}5$ giây, lúc g
 - $f''>0$ trên một khoảng thì $f'$ tăng trên khoảng đó; $f''<0$ thì $f'$ giảm.
 - Các quy tắc đạo hàm dùng được lần thứ hai; tránh nhầm $y''$ với $(y')^2$.
 
+Đạo hàm cấp hai cho biết tốc độ thay đổi của chính tốc độ, như gia tốc trong một chuyển động. So dấu vận tốc và gia tốc, bạn biết ngay vật đang nhanh dần hay chậm dần.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Sau lần lấy đạo hàm đầu tiên, còn những số hạng nào?

@@ -165,6 +165,8 @@ So one very large value raises the mean by about $1.7$ minutes but the median by
 - These values are only estimates of the numbers computed from raw data, because we assume the data in each class are spread evenly.
 - The mean is strongly affected by outliers; the median and quartiles are affected less.
 
+With grouped data every measure is an estimate, yet it is still good enough to compare and decide. Identify the class containing the median or quartile before you substitute into the formula.
+
 ## Practice
 
 **A question to start with.** What is the midpoint of each height interval?

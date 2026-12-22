@@ -174,6 +174,8 @@ Vậy từ bảng ghép nhóm ta được $R=50$ (thật là $42$) và $\Delta_Q
 - Đây là các giá trị xấp xỉ; $\Delta_Q$ ít bị ảnh hưởng bởi hai nhóm ở hai đầu hơn $R$.
 Quay lại câu hỏi đầu bài: hai lớp có cùng khoảng biến thiên, nhưng khoảng tứ phân vị mới cho biết lớp nào đồng đều hơn. Khi so sánh độ phân tán, bạn hãy nhìn cả hai số đo, và nhớ rằng với số liệu ghép nhóm chúng chỉ là xấp xỉ.
 
+Khoảng tứ phân vị cho biết phần giữa của dữ liệu trải rộng đến đâu, và ít bị ảnh hưởng bởi những giá trị bất thường. Đó là lí do nó thường đáng tin hơn khoảng biến thiên khi so sánh hai nhóm.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai nhóm nào cho biết hai đầu của khoảng biến thiên?

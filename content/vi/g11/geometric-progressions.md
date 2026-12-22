@@ -174,6 +174,8 @@ Vậy sau $6$ vòng có $364$ người đã chia sẻ, và sau $7$ vòng tổng 
 - Lãi kép: số tiền sau $n$ kì với lãi suất $r$ mỗi kì là $A(1+r)^n$, một cấp số nhân có công bội $1+r$.
 - Cấp số cộng cộng thêm một lượng không đổi mỗi bước; cấp số nhân nhân với một số không đổi mỗi bước.
 
+Cấp số nhân lớn lên hay nhỏ đi theo cùng một tỉ lệ sau mỗi bước, như tiền lãi kép hay một quả bóng nảy thấp dần. Nhìn ra tỉ lệ ấy, bạn đã có trong tay số hạng tổng quát và cả công thức tổng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi chia hai số hạng liên tiếp, thừa số nào triệt tiêu?

@@ -168,6 +168,8 @@ So the smallest velocity is $-1.5$ m/s at $t=1.5$ seconds, when the acceleration
 - $f''>0$ on an interval means $f'$ is increasing there; $f''<0$ means $f'$ is decreasing.
 - The rules of differentiation work a second time; avoid confusing $y''$ with $(y')^2$.
 
+The second derivative measures how fast the rate of change itself is changing, like acceleration in motion. Compare the signs of velocity and acceleration to see whether an object is speeding up or slowing down.
+
 ## Practice
 
 **A question to start with.** Which terms remain after the first derivative?

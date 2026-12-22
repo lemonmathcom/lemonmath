@@ -221,6 +221,8 @@ Since the function is decreasing, $C(t)<10$ when $t>8.53$. The smallest whole nu
 - The two functions are inverses; their graphs are symmetric about the line $y=x$.
 - Compare numbers with the same base by monotonicity, reversing the inequality when the base is less than $1$; for different bases, compare with an intermediate number.
 
+Exponential and logarithmic functions are two sides of one idea, so their graphs mirror each other across the line y equals x. Remember those two shapes and many properties follow without memorising.
+
 ## Practice
 
 **A question to start with.** Which expression must be positive for the logarithm to exist?

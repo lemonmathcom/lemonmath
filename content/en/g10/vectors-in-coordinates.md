@@ -225,6 +225,8 @@ These are all places where many people slip. After each problem, check these fou
 - Fourth vertex of parallelogram $ABCD$: solve $\overrightarrow{AB}=\overrightarrow{DC}$.
 Back to the opening question: with nothing but addition, one coordinate at a time, we find where Minh ends up without drawing the map. The thing to remember is that every job with vectors comes down to calculating on each coordinate. A few practice exercises will make it feel natural.
 
+Once vectors have coordinates, every operation becomes simple work on each component. Keep "end point minus start point" in mind and most problems in this chapter fall neatly into place.
+
 ## Practice
 
 **A question to start with.** Which components change when you scale a vector?

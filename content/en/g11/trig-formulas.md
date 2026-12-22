@@ -193,6 +193,8 @@ So the sound gets louder and softer $4$ times per second, which is the differenc
 - Sum to product: $\cos u+\cos v=2\cos\dfrac{u+v}{2}\cos\dfrac{u-v}{2}$, $\sin u+\sin v=2\sin\dfrac{u+v}{2}\cos\dfrac{u-v}{2}$, and the two difference formulas carry a sign: $\cos u-\cos v=-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$, $\sin u-\sin v=2\cos\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$.
 - You only need to remember the addition formulas; all the others follow from them.
 
+There are a lot of trigonometric formulas, but most of them grow out of the addition formulas. When one slips your mind, try rebuilding it from the addition formula; that memory lasts far longer.
+
 ## Practice
 
 **A question to start with.** Which two familiar angles differ by the angle you need?

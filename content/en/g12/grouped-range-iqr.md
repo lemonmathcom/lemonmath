@@ -174,6 +174,8 @@ So the grouped table gives $R=50$ (really $42$) and $\Delta_Q=15$ (really $13.5$
 - These are approximate values; $\Delta_Q$ is less affected by the two end classes than $R$.
 Back to the opening question: the two classes have the same range, but it is the interquartile range that shows which class is more even. When you compare spread, look at both measures, and remember that for grouped data they are only approximate.
 
+The interquartile range shows how widely the middle of the data is spread, and outliers barely affect it. That is why it is often more trustworthy than the range when comparing two groups.
+
 ## Practice
 
 Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. Many students slip when choosing the class that holds a quartile, so build the cumulative frequency row before you calculate.

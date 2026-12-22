@@ -214,6 +214,8 @@ Many people slip on these at first, so do not worry if you do too. Substituting 
 - Projection on $(P)$: where $(P)$ meets the line through $M$ with direction $\vec{n}$. Projection on $d$: $H\in d$ with $\overrightarrow{MH}\cdot\vec{u}=0$.
 Back to the drone: one point and one direction vector were enough to write its whole flight path, and what remained was solving an equation in the parameter. Keep that in mind and you have the heart of the lesson.
 
+A line in space is fixed by one point and one direction. Hold on to that pair and you can write the equation of a line in almost any situation.
+
 ## Practice
 
 **A question to start with.** Which point do you want at parameter zero?

@@ -227,6 +227,8 @@ Từ khoảng $(0; 1)$, ta thu hẹp dần để có nghiệm gần đúng: $f(0
 - Nếu $f$ liên tục trên $[a; b]$ và $f(a)f(b)<0$ thì $f(x)=0$ có ít nhất một nghiệm trong $(a; b)$.
 - Cách tính theo bậc thang làm cho hóa đơn liên tục; cách tính theo nấc làm cho cước phí gián đoạn.
 
+Nói giản dị, hàm số liên tục khi bạn vẽ được đồ thị của nó mà không phải nhấc bút. Ở những chỗ nối giữa hai công thức, bạn chỉ cần so giới hạn hai phía với giá trị tại điểm ấy.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bạn cần so sánh giới hạn với giá trị nào của hàm số?

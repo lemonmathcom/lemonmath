@@ -150,6 +150,8 @@ So a pentagonal prism has $10$ vertices, $15$ edges, $7$ faces; a parallelepiped
 - Intercept theorem in space: three parallel planes cut off proportional segments on two transversals: $\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}$.
 - A prism whose base has $n$ sides has $2n$ vertices, $3n$ edges, $n+2$ faces; a parallelepiped has $8$ vertices, $12$ edges, $6$ faces.
 
+Two planes are parallel when one contains two intersecting lines both parallel to the other. The same condition helps you construct parallel cross-sections in a systematic way.
+
 ## Practice
 
 **A question to start with.** Which two intersecting lines could you choose on the first face?

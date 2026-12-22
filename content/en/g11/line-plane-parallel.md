@@ -150,6 +150,8 @@ By the condition, $d\parallel(ABCD)$.
 - If two planes that meet are both parallel to $d$, their line of intersection is parallel to $d$.
 - To prove $d\parallel(P)$: find $a\subset(P)$ parallel to $d$ (often a midsegment or a side of a parallelogram) and check $d\not\subset(P)$.
 
+To decide whether a line is parallel to a plane, look for a parallel line lying inside that plane. This habit of finding a go-between line will help you a great deal in later lessons.
+
 ## Practice
 
 **A question to start with.** Which edge in the plane is parallel to the given line?

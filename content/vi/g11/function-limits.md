@@ -164,6 +164,8 @@ Vậy a) $2$; b) giới hạn phải là $+\infty$, giới hạn trái là $-\in
 - Giới hạn tồn tại khi và chỉ khi giới hạn trái bằng giới hạn phải.
 - $\lim\limits_{x\to\pm\infty}\dfrac1{x^k}=0$; phân thức khi $x\to\pm\infty$: chia cho luỹ thừa cao nhất; $\lim\limits_{x\to x_0^\pm}\dfrac{1}{x-x_0}=\pm\infty$.
 
+Giới hạn của hàm số cho biết giá trị hàm tiến về đâu, kể cả khi tại điểm ấy hàm chưa xác định. Gặp dạng chưa xác định, bạn thử rút gọn hay nhân liên hợp trước khi kết luận.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Ở ý đầu, thay trực tiếp giá trị vào đa thức được không?

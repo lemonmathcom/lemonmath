@@ -168,6 +168,8 @@ Converting to litres: $0.912\cdot1000=912$ litres. So the container holds $912$ 
 - Frustum of a regular pyramid: $V=\dfrac13h\left(B+\sqrt{BB'}+B'\right)$.
 - Units: $1$ m$^3=1000$ litres; the height is a perpendicular distance, not a lateral edge.
 
+With just the base area and the height, you can find the volume of many familiar solids. For a pyramid, remember the one third, because that is the step people forget most often.
+
 ## Practice
 
 **A question to start with.** How are the three dimensions of a cube related?

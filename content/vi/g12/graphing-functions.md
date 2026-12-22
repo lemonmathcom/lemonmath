@@ -245,6 +245,8 @@ Vậy tiếp tuyến là $y=-2x+7$.
 - Số nghiệm của $f(x)=k$ bằng số giao điểm của đồ thị với đường thẳng $y=k$. Tiếp tuyến tại $x_0$: $y=f'(x_0)(x-x_0)+f(x_0)$.
 Quay lại bạn Lan: thay vì chấm thật nhiều điểm rồi đoán, chỉ cần xét dấu đạo hàm là biết đồ thị đi lên, đi xuống ở đâu, và đếm được số nghiệm. Bạn hãy thử với vài hàm số trong phần luyện tập.
 
+Khảo sát hàm số là ghép nhiều mảnh thông tin thành một bức tranh trọn vẹn về đồ thị. Khi đã quen sơ đồ các bước, bạn sẽ đọc được hình dáng đồ thị ngay từ bảng biến thiên.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đồ thị có đi qua gốc tọa độ không?

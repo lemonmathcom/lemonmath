@@ -210,6 +210,8 @@ So after $3$ years Mrs Hoa has about $119.10$ million dong, and after $2.5$ year
 - Comparison: if $a>1$, a larger exponent gives a larger value; if $0<a<1$, it is the other way round.
 - Real-life problems: compound interest, growth and depreciation all have the form (starting value) $\times$ (ratio)$^{t}$.
 
+Powers with real exponents extend what you know about whole-number powers while keeping the familiar rules. Just remember that the base must be positive whenever the exponent is not an integer.
+
 ## Practice
 
 **A question to start with.** How must the base change when you reverse the exponent’s sign?

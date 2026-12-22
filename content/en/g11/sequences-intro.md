@@ -177,6 +177,8 @@ So $(u_n)$ is increasing and bounded.
 - Bounded above: $u_n\le M$; bounded below: $u_n\ge m$; bounded: both.
 - Increasing does not mean unbounded; not increasing does not mean decreasing.
 
+A sequence is a function whose input is a counting number, so you can describe it by a formula or a recurrence. Spotting the rule from the first few terms is a skill you will use throughout this chapter.
+
 ## Practice
 
 **A question to start with.** What index gives the first term?

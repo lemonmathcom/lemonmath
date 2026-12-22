@@ -228,6 +228,8 @@ Vậy tỉ lệ học sinh tự học từ $2$ giờ trở lên ở hai lớp b�
 - Giá trị đại diện của nhóm $[a_i; a_{i+1})$ là $\dfrac{a_i+a_{i+1}}{2}$.
 - Ghép nhóm làm mất thông tin: ta chỉ biết số liệu thuộc nhóm nào, nên nhiều đại lượng chỉ ước lượng được.
 
+Ghép nhóm giúp một bảng dài hàng trăm số trở nên gọn gàng mà vẫn giữ được bức tranh chung. Điều quan trọng là các nhóm nối tiếp nhau, không chồng lấn và bao phủ hết mọi số liệu.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Số đo nào nhỏ nhất trong danh sách?

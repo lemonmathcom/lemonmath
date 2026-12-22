@@ -165,6 +165,8 @@ Vậy một giá trị rất lớn làm số trung bình tăng khoảng $1{,}7$ 
 - Các giá trị này chỉ là ước lượng của các số tính từ số liệu gốc, vì ta giả sử số liệu trong nhóm phân bố đều.
 - Số trung bình chịu ảnh hưởng nhiều của giá trị ngoại lai; trung vị và tứ phân vị ít hơn.
 
+Với số liệu ghép nhóm, các số đặc trưng chỉ là ước lượng, nhưng vẫn đủ để so sánh và ra quyết định. Bạn nhớ ghi rõ nhóm chứa trung vị hay tứ phân vị trước khi thay vào công thức.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mỗi nhóm chiều cao có trung điểm là bao nhiêu?

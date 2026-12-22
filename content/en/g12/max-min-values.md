@@ -203,6 +203,8 @@ The first one is where most people slip. Get into the habit of computing both en
 - After a substitution, find the correct range of the new variable.
 Back to the temperature question: the answer is not the local maximum, because the endpoints had to be compared too. Remember that a local maximum is the highest point nearby, while the maximum value is the highest point anywhere.
 
+A maximum must never be exceeded and must actually be reached somewhere. For a continuous function on a closed interval, compare the values at the endpoints and at the critical points.
+
 ## Practice
 
 **A question to start with.** Which points besides the interior critical points need checking?

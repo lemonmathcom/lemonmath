@@ -185,6 +185,8 @@ So $M$ should be $2.25$ km from $H$ (that is, $5.75$ km from $A$); the least cos
 - Always check the result: does it satisfy the constraint, and does it make sense in real life?
 Back to the opening question: which tank uses the least metal? We no longer guess from a table. We set up a function, find where its derivative vanishes, and check. Remember that the last step is looking back at the result.
 
+Real-world problems with derivatives always follow four steps: choose a variable, build the function, find the maximum or minimum and conclude with units. Choosing the variable and its conditions usually decides whether the solution is neat.
+
 ## Practice
 
 **A question to start with.** Which quantity comes from differentiating with respect to time?

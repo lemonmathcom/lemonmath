@@ -221,6 +221,8 @@ Vì hàm nghịch biến nên $C(t)<10$ khi $t>8{,}53$. Số giờ nguyên nhỏ
 - Hai hàm ngược nhau, đồ thị đối xứng qua đường thẳng $y=x$.
 - So sánh số cùng cơ số bằng tính đơn điệu, nhớ đảo chiều khi cơ số nhỏ hơn $1$; khác cơ số thì so với số trung gian.
 
+Hàm số mũ và hàm số lôgarit là hai mặt của cùng một ý tưởng, nên đồ thị của chúng soi bóng nhau qua đường phân giác. Ghi nhớ hình dạng hai đồ thị ấy, bạn sẽ đoán được rất nhiều tính chất mà không cần học thuộc.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Biểu thức nào phải dương để lôgarit có nghĩa?

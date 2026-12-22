@@ -163,6 +163,8 @@ Khi $t\to2$, giá trị này tiến về $20$. Vậy vận tốc tức thời t�
 - Có đạo hàm tại $x_0$ thì liên tục tại $x_0$; ngược lại không đúng.
 - Hàm có đạo hàm tại $x_0$ khi hai giới hạn một bên của tỉ số số gia tồn tại và bằng nhau.
 
+Đạo hàm là cách ta đo tốc độ thay đổi ngay tại một thời điểm, cũng là độ dốc của tiếp tuyến. Hình ảnh ấy sẽ theo bạn suốt phần còn lại của giải tích, nên đáng để bạn nghĩ chậm một chút.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Tử của tỉ số trong định nghĩa là hiệu của hai giá trị nào?

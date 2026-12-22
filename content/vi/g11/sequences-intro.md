@@ -177,6 +177,8 @@ Vậy $(u_n)$ là dãy số tăng và bị chặn.
 - Bị chặn trên: $u_n\le M$; bị chặn dưới: $u_n\ge m$; bị chặn: cả hai.
 - Tăng không có nghĩa là không bị chặn; không tăng không có nghĩa là giảm.
 
+Dãy số là một hàm số mà biến chỉ nhận các số tự nhiên, nên bạn có thể mô tả nó bằng công thức hay bằng quy luật truy hồi. Tập nhìn ra quy luật từ vài số hạng đầu là kĩ năng sẽ theo bạn suốt chương này.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Chỉ số của số hạng đầu tiên là bao nhiêu?

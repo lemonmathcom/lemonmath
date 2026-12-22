@@ -260,6 +260,8 @@ So the cabin is at height $7$ m when $\theta=\dfrac\pi3$ and at height $22$ m (t
 - Identities: $\sin^2\alpha+\cos^2\alpha=1$, $1+\tan^2\alpha=\dfrac1{\cos^2\alpha}$, $1+\cot^2\alpha=\dfrac1{\sin^2\alpha}$, $\tan\alpha\cot\alpha=1$.
 - Related angles: $-\alpha$, $\pi-\alpha$, $\pi+\alpha$, $\dfrac\pi2-\alpha$; signs by quadrant.
 
+The unit circle is the picture that lets you read off the signs and values of sine and cosine for any angle. Whenever you hesitate, sketch it quickly on scrap paper and the answer usually appears.
+
 ## Practice
 
 **A question to start with.** How many radians make a straight angle?

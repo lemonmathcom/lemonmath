@@ -185,6 +185,8 @@ Vậy chọn $M$ cách $H$ là $2{,}25$ km (cách $A$ là $5{,}75$ km); chi phí
 - Luôn kiểm tra kết quả: có thoả điều kiện không, có hợp lí với thực tế không.
 Quay lại câu hỏi đầu bài: chiếc thùng nào tốn ít tôn nhất? Ta không đoán qua bảng nữa, mà lập hàm số, tìm chỗ đạo hàm triệt tiêu rồi kiểm tra. Nhớ rằng bước cuối là nhìn lại kết quả.
 
+Bài toán thực tế với đạo hàm luôn đi qua bốn bước: chọn ẩn, lập hàm, tìm giá trị lớn nhất hay nhỏ nhất và kết luận có đơn vị. Bước chọn ẩn cùng điều kiện của nó thường quyết định cả lời giải có gọn hay không.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đại lượng nào thu được khi lấy đạo hàm theo thời gian?

@@ -182,6 +182,8 @@ Vậy phương trình có nghiệm $x=\dfrac{\pi}{3}+k2\pi$ và $x=\dfrac{2\pi}{
 - Dùng độ thì thay $2\pi$ bằng $360^\circ$ và $\pi$ bằng $180^\circ$; không trộn lẫn hai đơn vị.
 - Để chọn nghiệm trong một khoảng, thay lần lượt các giá trị của $k$ rồi kiểm tra.
 
+Mỗi phương trình lượng giác cơ bản thường có cả một họ nghiệm lặp lại theo chu kì. Bạn nhớ kiểm tra điều kiện có nghiệm trước, rồi mới viết đủ các họ nghiệm.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trên đường tròn lượng giác, nửa nào có tung độ âm?

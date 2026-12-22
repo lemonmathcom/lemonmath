@@ -150,6 +150,8 @@ Theo điều kiện, $d\parallel(ABCD)$.
 - Nếu hai mặt phẳng cắt nhau cùng song song với $d$ thì giao tuyến của chúng song song với $d$.
 - Cách chứng minh $d\parallel(P)$: tìm $a\subset(P)$ song song với $d$ (thường là một đường trung bình hoặc một cạnh của hình bình hành) và kiểm tra $d\not\subset(P)$.
 
+Muốn biết một đường thẳng có song song với mặt phẳng hay không, bạn tìm một đường thẳng song song với nó nằm trong mặt phẳng ấy. Thói quen tìm "đường thẳng trung gian" này sẽ giúp bạn rất nhiều ở các bài sau.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong mặt phẳng đã cho, cạnh nào song song với đường cần xét?

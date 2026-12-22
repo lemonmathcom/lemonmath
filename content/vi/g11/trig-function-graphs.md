@@ -234,6 +234,8 @@ Vậy chu kì là $0{,}02$ giây và điện áp cực đại xấp xỉ $311$ V
 - Giá trị lớn nhất, nhỏ nhất của hàm số dạng $a\sin(\cdot)+b$ suy ra từ $-1\le\sin\le1$: nằm giữa $b-|a|$ và $b+|a|$.
 - Nghiệm của $\sin x=m$ hay $\cos x=m$ là hoành độ giao điểm của đồ thị với đường thẳng $y=m$.
 
+Đồ thị hàm số lượng giác lặp lại đều đặn theo chu kì, như sóng biển hay nhịp tim. Nhìn vào một chu kì, bạn đã đọc được tập giá trị, tính chẵn lẻ và cả những khoảng đồng biến, nghịch biến.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hàm tang không xác định khi cosin nhận giá trị nào?

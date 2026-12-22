@@ -245,6 +245,8 @@ So the tangent is $y=-2x+7$.
 - The number of solutions of $f(x)=k$ is the number of intersections of the graph with the line $y=k$. Tangent at $x_0$: $y=f'(x_0)(x-x_0)+f(x_0)$.
 Back to Lan: instead of plotting many more points and guessing, she only needs the sign of the derivative to know where the graph rises and falls, and to count the solutions. Try a few functions in the practice section.
 
+Studying a function means fitting many pieces of information into one complete picture of its graph. Once the sequence of steps is familiar, you can see the shape of the graph straight from the variation table.
+
 ## Practice
 
 **A question to start with.** Does the curve pass through the origin?

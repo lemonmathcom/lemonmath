@@ -141,6 +141,8 @@ The probability of no defect is $1-0.17=0.83$. So $17\%$ of products have at lea
 - If $A$, $B$ are independent then $P(A\cup B)=P(A)+P(B)-P(A)P(B)$.
 - Always check that $\max\{P(A),P(B)\}\le P(A\cup B)\le P(A)+P(B)$ and $\le1$.
 
+The key idea to keep is that the overlap of two events is counted only once. When a question says "at least one", try the complement first; it often makes the solution much shorter.
+
 ## Practice
 
 **A question to start with.** Which faces of the die satisfy both conditions?

@@ -175,6 +175,8 @@ So $AD\perp BC$.
 - Calculating the angle: shift lines until they meet, look at a triangle, use a right-angled triangle or the cosine rule; if the angle is obtuse, take the supplement.
 - In a cube, the three face diagonals from one vertex form an equilateral triangle, so many angles between lines equal $60^\circ$.
 
+The angle between two lines in space is measured by moving them to a common point. That is why two skew lines can still be perpendicular.
+
 ## Practice
 
 **A question to start with.** Where could a parallel copy of one line meet the other?

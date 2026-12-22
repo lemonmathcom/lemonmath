@@ -174,6 +174,8 @@ So after $6$ rounds $364$ people have shared, and after $7$ rounds the total fir
 - Compound interest: the amount after $n$ periods at interest rate $r$ per period is $A(1+r)^n$, a geometric progression with common ratio $1+r$.
 - An arithmetic progression adds a fixed amount at each step; a geometric progression multiplies by a fixed number at each step.
 
+A geometric progression grows or shrinks by the same ratio at every step, like compound interest or a bouncing ball. Spot that ratio and you have both the general term and the sum formula.
+
 ## Practice
 
 **A question to start with.** Which factors cancel in the ratio of consecutive terms?

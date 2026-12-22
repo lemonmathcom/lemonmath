@@ -148,6 +148,8 @@ So the drawing is a trapezium $A'B'C'D'$ with $A'B'\parallel C'D'$ and $A'B'=2C'
 - The drawing of a solid is its parallel projection; it keeps parallelism and ratios, but not lengths and angles.
 - Shadows: at the same moment, the heights of vertical objects are proportional to the lengths of their shadows.
 
+Parallel projection is how we draw solids on flat paper while keeping parallel lines and ratios. Understanding it explains why the diagrams in your book look the way they do.
+
 ## Practice
 
 **A question to start with.** Which shadow belongs to each height?

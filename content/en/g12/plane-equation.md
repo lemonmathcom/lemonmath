@@ -249,6 +249,8 @@ The first one is where most people slip, so do not worry if you do too. When you
 - $d(M_0, (P))=\dfrac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}$.
 Back to the sail and the drone: a normal vector and one point gave us the equation of the sail, and the distance formula gave us the answer. If you remember one thing, remember that everything in this lesson revolves around the normal vector.
 
+A plane is fixed by one point and a normal vector perpendicular to it. When the normal is not given, the cross product of two direction vectors will find it for you.
+
 ## Practice
 
 **A question to start with.** Which vector gives the direction perpendicular to the plane?

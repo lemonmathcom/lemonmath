@@ -247,6 +247,8 @@ because $6^2=36$.
 - $\log_ab=\dfrac{\log_cb}{\log_ca}$; $\log$ means base $10$, $\ln$ means base $e$.
 - Real-life problems: solve $a^t=b$ by $t=\dfrac{\ln b}{\ln a}$; $\mathrm{pH}=-\log[\mathrm{H}^+]$.
 
+A logarithm answers a natural question: what power of the base gives a certain number? Turning products into sums is exactly why logarithms once made calculation so much faster.
+
 ## Practice
 
 **A question to start with.** What power of the base gives the number inside the logarithm?

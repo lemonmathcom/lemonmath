@@ -170,6 +170,8 @@ So the pole is perpendicular to the yard.
 - Through a point there is exactly one plane perpendicular to a given line and exactly one line perpendicular to a given plane.
 - If $d\perp(P)$ then $d$ is perpendicular to every line in $(P)$; this creates right triangles for computing lengths.
 
+To show a line is perpendicular to a plane, you only need two intersecting lines inside that plane. This neat condition is the key to almost every perpendicularity problem in space.
+
 ## Practice
 
 **A question to start with.** Which two intersecting lines in the base are perpendicular to the upright edge?

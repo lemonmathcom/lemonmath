@@ -249,6 +249,8 @@ Mục đầu tiên là chỗ nhiều bạn hay nhầm nhất, nên đừng lo n�
 - $d(M_0, (P))=\dfrac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}$.
 Quay lại tấm bạt và chiếc drone: một vectơ pháp tuyến cùng một điểm cho ta phương trình của tấm bạt, rồi công thức khoảng cách cho ta đáp số. Nếu chỉ nhớ một điều, bạn hãy nhớ rằng mọi bài trong phần này đều xoay quanh vectơ pháp tuyến.
 
+Một mặt phẳng được xác định bởi một điểm và một vectơ pháp tuyến vuông góc với nó. Khi đề chưa cho sẵn pháp tuyến, tích có hướng của hai vectơ chỉ phương sẽ giúp bạn tìm ra nó.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Vectơ nào cho biết hướng vuông góc với mặt phẳng?

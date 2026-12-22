@@ -247,6 +247,8 @@ vì $6^2=36$.
 - $\log_ab=\dfrac{\log_cb}{\log_ca}$; $\lg$ là cơ số $10$, $\ln$ là cơ số $e$.
 - Bài toán thực tế: giải $a^t=b$ bằng $t=\dfrac{\ln b}{\ln a}$; độ pH $=-\lg[\mathrm{H}^+]$.
 
+Lôgarit trả lời một câu hỏi rất tự nhiên: cần nâng cơ số lên mũ mấy để được một số cho trước. Các tính chất biến tích thành tổng chính là lí do lôgarit từng giúp người xưa tính toán nhanh hơn nhiều.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cơ số phải nâng lên lũy thừa nào để được số trong dấu lôgarit?

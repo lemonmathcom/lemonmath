@@ -150,6 +150,8 @@ So $P(A\cup B)=\dfrac78$ and the events are not independent.
 - If $A$, $B$ are independent, so are $A$ and $\overline B$; mutually exclusive and independent are different ideas.
 - Counting a union: $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 
+Unions, intersections and independent events give you a precise language for chance. Before calculating, describe each event in words; most confusion disappears straight away.
+
 ## Practice
 
 **A question to start with.** Which die scores are multiples of three?

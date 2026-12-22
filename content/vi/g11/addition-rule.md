@@ -141,6 +141,8 @@ Xác suất không có lỗi nào là $1-0{,}17=0{,}83$. Vậy $17\%$ sản ph�
 - Nếu $A$, $B$ độc lập thì $P(A\cup B)=P(A)+P(B)-P(A)P(B)$.
 - Luôn kiểm tra $\max\{P(A),P(B)\}\le P(A\cup B)\le P(A)+P(B)$ và $\le1$.
 
+Điều đáng giữ lại của bài này là phần chung của hai biến cố chỉ được đếm một lần. Gặp câu hỏi "ít nhất một", bạn thử nghĩ tới biến cố đối trước, nhiều khi lời giải ngắn đi hẳn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mặt nào của xúc xắc thỏa cả hai điều kiện?
