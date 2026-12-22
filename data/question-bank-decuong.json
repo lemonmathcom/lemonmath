@@ -3879,6 +3879,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "2fe586eef4656324dc42d0f8256ae8903eb01408"
+  },
+  "ooxxlo": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 8 năm học 2025–2026 – Trường THCS Chu Văn An",
+   "source": "Trường THCS Chu Văn An",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "c055b203434cde888b264a2c83eabfa0777a2502"
+  },
+  "cxxx7r": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 8 năm học 2025–2026 – Trường THCS Nậm Mòn",
+   "source": "Trường THCS Nậm Mòn",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "8652bed7bba8378f3372bf44f7cdbcb12a68fa30"
   }
  },
  "questions": [
@@ -53030,6 +53046,132 @@
    "answer": "B",
    "solution": "Có $6$ bạn nữ trong tổng số $6+3=9$ bạn nên xác suất là $\\frac{6}{9}$.",
    "lesson": "g7/intro-to-probability",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Phép nhân và phép chia phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{3}{x+4}\\cdot\\frac{x+4}{2}$ với $x\\ne-4$ là gì?",
+   "options": [
+    "$\\frac{3x}{2}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{7}{6}$"
+   ],
+   "answer": "B",
+   "solution": "Rút gọn nhân tử chung $x+4$ ở tử và mẫu ta được $\\frac{3}{2}$.",
+   "lesson": "g8/multiply-divide-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện xác định của phân thức $\\frac{x+3}{x-1}$ là gì?",
+   "options": [
+    "$x\\ne1$",
+    "$x\\ne-1$",
+    "$x\\ne3$",
+    "$x\\ne-3$"
+   ],
+   "answer": "A",
+   "solution": "Mẫu số phải khác $0$ nên $x-1\\ne0$, tức là $x\\ne1$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình bậc nhất một ẩn có dạng nào?",
+   "options": [
+    "$ax+b=0$ với $a\\ne0$",
+    "$ax+b=0$ với $a=0$",
+    "$ax^2+b=0$ với $a\\ne0$",
+    "$ax+by=0$ với $a\\ne0$"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, phương trình bậc nhất một ẩn có dạng $ax+b=0$ với $a\\ne0$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Hàm số $y=5x-1$ là hàm số bậc nhất có các hệ số $a$ và $b$ bằng bao nhiêu?",
+   "options": [
+    "$a=5;b=1$",
+    "$a=5;b=-1$",
+    "$a=1;b=-5$",
+    "$a=x;b=-1$"
+   ],
+   "answer": "B",
+   "solution": "So sánh với $y=ax+b$ ta được $a=5$ và $b=-1$.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "ooxxlo",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Chọn phát biểu đúng về định lí Pythagore trong tam giác vuông.",
+   "options": [
+    "Bình phương cạnh huyền bằng tổng các bình phương của hai cạnh góc vuông.",
+    "Cạnh huyền bằng cạnh góc vuông.",
+    "Bình phương cạnh huyền bằng bình phương cạnh góc vuông.",
+    "Bình phương cạnh huyền bằng bình phương của tổng hai cạnh góc vuông."
+   ],
+   "answer": "A",
+   "solution": "Với cạnh huyền $c$ và hai cạnh góc vuông $a,b$, định lí Pythagore cho $c^2=a^2+b^2$.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "cxxx7r",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hình thoi và hình vuông",
+   "variant": false,
+   "prompt": "Hình thoi cần thêm điều kiện nào để trở thành hình vuông?",
+   "options": [
+    "Hai đường chéo vuông góc.",
+    "Hai đường chéo bằng nhau.",
+    "Hai cạnh kề bằng nhau.",
+    "Hai cạnh bằng nhau."
+   ],
+   "answer": "B",
+   "solution": "Hình thoi có hai đường chéo bằng nhau cũng là hình chữ nhật, nên là hình vuông.",
+   "lesson": "g8/rhombuses-and-squares",
    "levels": [
     "TH"
    ]

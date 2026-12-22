@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53471,
+  "questionCount": 53477,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64107,6 +64107,24 @@
     "12d4eeb2af3f95b90570c7be": {"source":"[[LM0]]Phương trình có vô số nghiệm.[[LM1]]\n","en":"[[LM0]]The equation has infinitely many solutions.[[LM1]]\n"},
     "c83b5643e4a995e62c9751c8": {"source":"[[LM0]]Ta có [[LM1]] nên phương trình có nghiệm kép [[LM2]].[[LM3]]\n","en":"[[LM0]]We have [[LM1]], so the equation has a double root at [[LM2]].[[LM3]]\n"},
     "767c29b69255dd7eb55d08c1": {"source":"[[LM0]]Tổng số đo các góc trong của một lục giác đều là bao nhiêu?[[LM1]]\n","en":"[[LM0]]What is the sum of the interior angles of a regular hexagon?[[LM1]]\n"},
-    "27395bcaa17fbb2167a2b816": {"source":"[[LM0]]Tổng số đo các góc trong là [[LM1]].[[LM2]]\n","en":"[[LM0]]The sum of the interior angles is [[LM1]].[[LM2]]\n"}
+    "27395bcaa17fbb2167a2b816": {"source":"[[LM0]]Tổng số đo các góc trong là [[LM1]].[[LM2]]\n","en":"[[LM0]]The sum of the interior angles is [[LM1]].[[LM2]]\n"},
+    "4d3548db2114b16c527834b3": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Nậm Mòn","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Nậm Mòn Lower Secondary School"},
+    "5a764a7c13dd9ddad7717171": {"source":"[[LM0]]Kết quả của phép tính [[LM1]] với [[LM2]] là gì?[[LM3]]\n","en":"[[LM0]]What is the result of [[LM1]] when [[LM2]]?[[LM3]]\n"},
+    "b1fa1caea00bc60c93cc439f": {"source":"[[LM0]]Rút gọn nhân tử chung [[LM1]] ở tử và mẫu ta được [[LM2]].[[LM3]]\n","en":"[[LM0]]Canceling the common factor [[LM1]] in the numerator and denominator gives [[LM2]].[[LM3]]\n"},
+    "20169008faa354c1f18ef0c5": {"source":"[[LM0]]Điều kiện xác định của phân thức [[LM1]] là gì?[[LM2]]\n","en":"[[LM0]]Under what condition is the rational expression [[LM1]] defined?[[LM2]]\n"},
+    "c1c9233a617be3fa3c4f6eec": {"source":"[[LM0]]Mẫu số phải khác [[LM1]] nên [[LM2]], tức là [[LM3]].[[LM4]]\n","en":"[[LM0]]The denominator must differ from [[LM1]], so [[LM2]], which means [[LM3]].[[LM4]]\n"},
+    "39e8f67816f4f51980f9ded2": {"source":"[[LM0]]Phương trình bậc nhất một ẩn có dạng nào?[[LM1]]\n","en":"[[LM0]]Which is the general form of a linear equation in one variable?[[LM1]]\n"},
+    "4ce362a46a05faa2de1a30a6": {"source":"[[LM0]]Theo định nghĩa, phương trình bậc nhất một ẩn có dạng [[LM1]] với [[LM2]].[[LM3]]\n","en":"[[LM0]]By definition, a linear equation in one variable has the form [[LM1]] with [[LM2]].[[LM3]]\n"},
+    "c8fc94427c16c18f16b9f310": {"source":"[[LM0]]Hàm số [[LM1]] là hàm số bậc nhất có các hệ số [[LM2]] và [[LM3]] bằng bao nhiêu?[[LM4]]\n","en":"[[LM0]]For the linear function [[LM1]], what are the values of [[LM2]] and [[LM3]]?[[LM4]]\n"},
+    "761c27c0de352704e50c7a14": {"source":"[[LM0]]So sánh với [[LM1]] ta được [[LM2]] và [[LM3]].[[LM4]]\n","en":"[[LM0]]Comparing with [[LM1]] gives [[LM2]] and [[LM3]].[[LM4]]\n"},
+    "698b92df218eccf4f1d96f03": {"source":"[[LM0]]Chọn phát biểu đúng về định lí Pythagore trong tam giác vuông.[[LM1]]\n","en":"[[LM0]]Choose the correct statement of the Pythagorean theorem for a right triangle.[[LM1]]\n"},
+    "b7c64acea3aebb3dd8d6dc63": {"source":"[[LM0]]Bình phương cạnh huyền bằng tổng các bình phương của hai cạnh góc vuông.[[LM1]]\n","en":"[[LM0]]The square of the hypotenuse equals the sum of the squares of the two legs.[[LM1]]\n"},
+    "39e4afac3de0d1f71ca1adc6": {"source":"[[LM0]]Cạnh huyền bằng cạnh góc vuông.[[LM1]]\n","en":"[[LM0]]The hypotenuse equals one of the legs.[[LM1]]\n"},
+    "8936a7084f217bb93180e688": {"source":"[[LM0]]Bình phương cạnh huyền bằng bình phương cạnh góc vuông.[[LM1]]\n","en":"[[LM0]]The square of the hypotenuse equals the square of one leg.[[LM1]]\n"},
+    "e1fa7fc59fc01786a19150c9": {"source":"[[LM0]]Bình phương cạnh huyền bằng bình phương của tổng hai cạnh góc vuông.[[LM1]]\n","en":"[[LM0]]The square of the hypotenuse equals the square of the sum of the two legs.[[LM1]]\n"},
+    "8d973837f200faddd7d17532": {"source":"[[LM0]]Với cạnh huyền [[LM1]] và hai cạnh góc vuông [[LM2]], định lí Pythagore cho [[LM3]].[[LM4]]\n","en":"[[LM0]]For a right triangle with hypotenuse [[LM1]] and legs [[LM2]], the Pythagorean theorem gives [[LM3]].[[LM4]]\n"},
+    "d58004aa04c50c73ac5b2483": {"source":"[[LM0]]Hình thoi cần thêm điều kiện nào để trở thành hình vuông?[[LM1]]\n","en":"[[LM0]]Which additional condition makes a rhombus a square?[[LM1]]\n"},
+    "3b9daa36b10aa02fe1a9eb4b": {"source":"[[LM0]]Hai cạnh bằng nhau.[[LM1]]\n","en":"[[LM0]]Two sides have equal lengths.[[LM1]]\n"},
+    "bcf1eef02514a233c3c56b25": {"source":"[[LM0]]Hình thoi có hai đường chéo bằng nhau cũng là hình chữ nhật, nên là hình vuông.[[LM1]]\n","en":"[[LM0]]A rhombus with equal diagonals is also a rectangle, so it is a square.[[LM1]]\n"}
   }
 }
