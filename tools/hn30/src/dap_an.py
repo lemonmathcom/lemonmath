@@ -16,7 +16,7 @@ import pymupdf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'hcm22', 'src'))
-from render import COUNT_NOTE, Printer, body, figs, group, key_page, mark, stamp_pdf, two   # noqa: E402
+from render import COUNT_NOTE, Printer, body, figs, group, heading, key_page, mark, stamp_pdf   # noqa: E402
 
 DATA = os.path.join(HERE, 'dap-an.json')
 SITE = 'https://lemonmath.com/vi/on-hk1/luyen-2026/'
@@ -157,9 +157,8 @@ def main(out, grades, numbers):
     for g in grades:
         os.makedirs(f'{out}/{g}', exist_ok=True)
         for n in numbers:
-            code = f' · MÃ ĐỀ 12{two(n)}' if g == 12 else ''
-            html = key_page(f'ĐỀ LUYỆN TẬP {two(n)}{code}', f'TOÁN – LỚP {g}', 'Theo mẫu Hà Nội · 18/12/2026', {5: grade5, 9: grade9, 12: grade12}[g](data[f'{g}-{n:02d}'], n))
-            pdf, _ = stamp_pdf(printer.key(f'Toán {g} · Đề luyện tập {two(n)} · Đáp án, thang điểm · Lemonmath', html), SITE + f'{g}/', own=True)
+            html = key_page(n, g, 'Theo mẫu đề Hà Nội', {5: grade5, 9: grade9, 12: grade12}[g](data[f'{g}-{n:02d}'], n))
+            pdf, _ = stamp_pdf(printer.key(f'{heading(n)} · Toán {g} · Đáp án, thang điểm · Lemonmath', html), SITE + f'{g}/', own=True)
             with open(f'{out}/{g}/giai-{n:02d}.pdf', 'wb') as fh:
                 fh.write(pdf)
             print(g, n, pymupdf.open(stream=pdf, filetype='pdf').page_count, flush=True)

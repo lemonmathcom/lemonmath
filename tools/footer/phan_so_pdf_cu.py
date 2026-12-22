@@ -40,6 +40,22 @@ FILES = [
 ]
 
 
+def plain_top(doc):
+    """ "LEMONMATH / TOÁN 9" at the top left becomes "TOÁN 9" (chủ dự án, 23/12/2026: "bỏ chữ lemonmath ở trên đầu trang bên trái")."""
+    for page in doc:
+        for b in page.get_text('dict', clip=pymupdf.Rect(0, 0, page.rect.x1, 60))['blocks']:
+            for l in b.get('lines', []):
+                s = l['spans'][0]
+                m = re.match(r'LEMONMATH\s*/\s*(.+)', s['text'])
+                if not m:
+                    continue
+                r = pymupdf.Rect(l['bbox'])
+                page.add_redact_annot(pymupdf.Rect(r.x0, r.y0 + r.height * .4, r.x1, r.y0 + r.height * .7), fill=False)
+                page.apply_redactions(images=0, graphics=0, text=0)
+                page.insert_text(s['origin'], m.group(1), fontsize=s['size'], fontname='carlito', fontfile='/usr/share/fonts/truetype/crosextra/Carlito-Bold.ttf',
+                                 color=pymupdf.sRGB_to_pdf(s['color']))
+
+
 def main(folder, out, only=''):
     printer, css = Printer(), stix()
     for name, url, style, keep in FILES:
@@ -54,6 +70,7 @@ def main(folder, out, only=''):
             page.clean_contents()
             dst.update_stream(page.get_contents()[0], b' ')
             page.show_pdf_page(page.rect, new, k)
+        plain_top(dst)
         data, _ = stamp_pdf(dst.tobytes(garbage=4, deflate=True, use_objstms=1), url, own=True)
         os.makedirs(os.path.dirname(f'{out}/{name}'), exist_ok=True)
         with open(f'{out}/{name}', 'wb') as fh:

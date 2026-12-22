@@ -1,8 +1,11 @@
 """Dựng đề và đáp án – thang điểm (PDF khổ A4) bằng HTML + Chrome.
 
 23/12/2026, chủ dự án: "Đáp án hãy trình bày theo hình thức, dàn trang đúng form đáp án, thang điểm chấm thi vào 10 năm 2026
-của Sở Hà Nội": đầu trang hai cột, tên "ĐÁP ÁN – THANG ĐIỂM …", một bảng bốn cột Câu (kèm điểm) · Ý · Đáp án · Điểm, kẻ liền
+của Sở Hà Nội": một bảng bốn cột Câu (kèm điểm) · Ý · Đáp án · Điểm, kẻ liền
 giữa các câu, kẻ đứt giữa các ý, hình nằm bên trái lời giải, cuối bài là HẾT. Không dùng con dấu hay tên Sở: đơn vị là Lemonmath.
+23/12/2026, 3 giờ 16: "Bỏ chữ lemonmath ở trên đầu trang bên trái, không để Kiểm tra định kì… có thể gây hiểu lầm là đề chính thức, tiêu đề
+đầu trang nên là Đề ôn tập số 4 - Kiểm tra học kì 1": đầu trang chỉ còn tiêu đề ở giữa (paper_head, key_page), không số phách, chữ kí
+người chấm, giám thị, mã đề.
 Cùng ngày: "đừng bao giờ viết kiểu phân số 16/20": mọi công thức đi qua toan_mathml.to_html (phân số có tử trên, mẫu dưới).
 
 Chân trang ("Biên soạn bởi Lemonmath", link, số trang, mã QR) do tools/footer/qr_footer.py gắn, ngay sau khi in ra PDF.
@@ -52,10 +55,9 @@ math { font-family: "Toan", serif; font-size: 1em; }
 p { margin: 0; }
 p:has(mfrac) { padding-top: .9mm !important; padding-bottom: .9mm !important; }
 .c { text-align: center; } .s { font-size: 10.5pt; } .j { text-align: justify; } .i1 { padding-left: 5mm; }
-.head { display: grid; grid-template-columns: 5fr 7fr; text-align: center; line-height: 1.3; }
-.head u, .rule::after { text-decoration: none; }
-.rule::after { content: ""; display: block; width: 26mm; margin: .6mm auto 0; border-top: .7pt solid #000; }
-.box { display: inline-block; border: .8pt solid #000; padding: .6mm 7mm 1mm; margin: 1.2mm 0; font-weight: bold; }
+.top { text-align: center; line-height: 1.36; } .top .name { font-size: 15pt; font-weight: bold; }
+.who { display: flex; gap: 5mm; margin: 2.5mm 0 4mm; } .who span { flex: 1; display: flex; align-items: baseline; gap: 1.5mm; } .who .wide { flex: 3; }
+.who i { flex: 1; border-bottom: .8pt dotted #000; }
 .title { text-align: center; margin: 2.5mm 0 3mm; line-height: 1.36; }
 .part { break-after: avoid; }
 .nb { white-space: nowrap; }
@@ -65,7 +67,6 @@ p:has(mfrac) { padding-top: .9mm !important; padding-bottom: .9mm !important; }
 .dots { color: #888; border-bottom: .8pt dotted #888; height: 7mm; }
 table { border-collapse: collapse; width: 100%%; }
 .num { width: auto; margin: 1mm auto; } .num td { border: .6pt solid #000; padding: .4mm 3mm; text-align: center; }
-.score td { border: .7pt solid #000; text-align: center; font-size: 10.5pt; line-height: 1.2; padding: .6mm 1mm; }
 /* đáp án – thang điểm */
 .key { border: .8pt solid #000; }
 .key th { border: .8pt solid #000; padding: .5mm 1mm; font-weight: bold; }
@@ -142,22 +143,19 @@ def options(opts):
 
 
 # ---- đề ----
-def header(p, pages):
-    g = p['grade']
-    left = ('<p class="rule"><b>LEMONMATH</b></p><p class="s">Theo cấu trúc đề chung TP.HCM</p>'
-            f'<span class="box">ĐỀ ÔN TẬP {two(p["no"])}</span><p class="s"><i>(Đề kiểm tra có {two(pages)} trang)</i></p>')
-    right = (f'<p><b>KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ I</b></p><p><b>NĂM HỌC 2026 – 2027</b></p><p><b>Môn: TOÁN – LỚP {g}</b></p>'
-             f'<p>Ngày làm bài: …… / …… / …………</p><p><b>Thời gian làm bài: {INFO[g]} phút</b></p><p class="s"><i>(Không kể thời gian phát đề)</i></p>')
-    if g == 12:
-        right += f'<span class="box">Mã đề: {p["code"]}</span>'
-    out = f'<div class="head"><div>{left}</div><div>{right}</div></div>'
-    if g == 5:
-        out += ('<table class="score" style="margin:3mm 0 1.5mm"><tr><td colspan="2"><b>Điểm</b></td><td rowspan="2"><b>Chữ ký và họ tên người chấm 1</b></td>'
-                '<td rowspan="2"><b>Chữ ký và họ tên người chấm 2</b></td><td rowspan="2"><b>SỐ PHÁCH</b><br><i>(Ban phách ghi)</i></td></tr>'
-                '<tr><td style="width:15%"><i>Bằng số</i></td><td style="width:19%"><i>Bằng chữ</i></td></tr>'
-                '<tr style="height:17mm"><td></td><td></td><td></td><td></td><td></td></tr></table>'
-                f'<p class="c"><i>Bài kiểm tra gồm {pages} trang. Học sinh làm bài vào đề.</i></p>')
-    return out + '<div style="height:3mm"></div>'
+BASIS = 'Theo cấu trúc đề TP.HCM'
+
+
+def heading(no):
+    return f'Đề ôn tập số {no} – Kiểm tra học kì 1'
+
+
+def paper_head(no, grade, minutes, pages, basis):
+    """The top of a practice paper: its name in the middle, nothing that looks like an official paper."""
+    score = '<span>Điểm:<i></i></span>' if grade == 5 else ''
+    return (f'<div class="top"><p class="name">{heading(no)}</p><p><b>Môn Toán, lớp {grade}</b></p>'
+            f'<p class="s">{basis} · Thời gian làm bài: {minutes} phút · {pages} trang</p></div>'
+            f'<p class="who"><span class="wide">Họ và tên:<i></i></span><span>Lớp:<i></i></span>{score}</p>')
 
 
 def question(q, i=None, extra=''):
@@ -166,7 +164,7 @@ def question(q, i=None, extra=''):
 
 
 def paper_html(p, pages):
-    g, out = p['grade'], [header(p, pages)]
+    g, out = p['grade'], [paper_head(p['no'], p['grade'], INFO[p['grade']], pages, BASIS)]
     if g == 12:
         p1, p2, p3 = p['parts']
         out.append('<p class="j part"><b>PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.</b> Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.</p>')
@@ -179,7 +177,7 @@ def paper_html(p, pages):
         out += [question(q, extra=''.join(P(x['q'], 'i1') for x in q['parts'] if x['q'])) for q in p['parts'][0]]
     else:
         mcq, ess = p['parts']
-        out.append('<p><b>I. TRẮC NGHIỆM (3,0 điểm)</b></p><p class="c"><i>Khoanh vào chữ cái đặt trước câu trả lời đúng.</i></p>')
+        out.append('<p><b>I. TRẮC NGHIỆM (3,0 điểm)</b></p><p class="c"><i>Em làm bài ngay trên đề. Khoanh vào chữ cái đặt trước câu trả lời đúng.</i></p>')
         out += [question(q, i, options(q['options'])) for i, q in enumerate(mcq, 1)]
         out.append('<p class="part"><b>II. TỰ LUẬN (7,0 điểm)</b></p>')
         lines = {'Câu 7': 5, 'Câu 8': 4, 'Câu 9': 7, 'Câu 10': 7, 'Câu 11': 7, 'Câu 12': 3}
@@ -247,18 +245,15 @@ def missing_answer(prt):
 COUNT_NOTE = '<p class="s" style="margin-top:1.5mm;line-height:1.2">Số ý đúng<br>1 ý: 0,1<br>2 ý: 0,25<br>3 ý: 0,5<br>4 ý: 1,0</p>'     # câu đúng sai, lớp 12
 
 
-def key_page(name, subject, note, groups):
-    """The whole marking guide: two-column head, name, one table, HẾT."""
-    return ('<div class="head"><div><p class="rule"><b>LEMONMATH</b></p></div><div><p><b>KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ I</b></p>'
-            '<p class="rule"><b>NĂM HỌC 2026 – 2027</b></p></div></div>'
-            f'<div class="title"><p><b>ĐÁP ÁN – THANG ĐIỂM {name}</b></p><p>Môn: <b>{subject}</b></p><p>{note}</p></div>'
+def key_page(no, grade, basis, groups):
+    """The whole marking guide: name, one table, HẾT."""
+    return (f'<div class="top title"><p class="name">ĐÁP ÁN – THANG ĐIỂM</p><p><b>{heading(no)}</b></p><p>Môn Toán, lớp {grade} · {basis}</p></div>'
             '<table class="key"><thead><tr><th>Câu</th><th>Ý</th><th>Đáp án</th><th>Điểm</th></tr></thead>'
             + ''.join(groups) + '</table><p class="end"><b>--------- HẾT ---------</b></p>')
 
 
 def key_html(p):
     g = p['grade']
-    code = f' · MÃ ĐỀ {p["code"]}' if p['code'] else ''
     t = []
     if g == 12:
         p1, p2, p3 = p['parts']
@@ -277,7 +272,7 @@ def key_html(p):
                 more = missing_answer(prt)
                 rows.append((y, body(prt['sol'] + (f'<br/>Đáp số: {more}.' if more else ''), drawing), mark(prt['points'])))
             t.append(group(q['label'], mark(q['points']), rows))
-    return key_page(f'ĐỀ ÔN TẬP {two(p["no"])}{code}', f'TOÁN – LỚP {g}', 'Theo cấu trúc đề chung TP.HCM', t)
+    return key_page(p['no'], g, BASIS, t)
 
 
 # ---- in ----
@@ -311,7 +306,7 @@ class Printer:
 
 def build(printer, p, path, kind):
     g = p['grade']
-    title = f'Toán {g} · Đề ôn tập TP.HCM {two(p["no"])}' + (' · Đáp án, thang điểm' if kind == 'giai' else '') + ' · Lemonmath'
+    title = f'{heading(p["no"])} · Toán {g}' + (' · Đáp án, thang điểm' if kind == 'giai' else '') + ' · Lemonmath'
     if kind == 'giai':
         data = printer.key(title, key_html(p))
     else:

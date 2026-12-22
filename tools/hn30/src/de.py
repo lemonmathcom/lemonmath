@@ -11,8 +11,13 @@ import pymupdf
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'footer'))
 from dat_lai_cong_thuc import Printer, Style, remake, stamp_pdf   # noqa: E402
+from render import heading, paper_head   # noqa: E402
 
 SITE = 'https://lemonmath.com/vi/on-hk1/luyen-2026/'
+MINUTES = {5: 40, 9: 90, 12: 90}
+HEAD_END = {5: 266, 9: 140, 12: 162}                  # phần đầu trang cũ kết thúc ở đây (pt)
+# "có thể gây hiểu lầm là đề chính thức" (chủ dự án, 23/12/2026): bỏ các dòng của đề thi thật
+DROP = r'Trang \d/\d|Giám thị không|Họ và tên học sinh|Họ tên, chữ ký|Bài kiểm tra gồm'
 
 
 def main(folder, out, grades, numbers):
@@ -21,8 +26,8 @@ def main(folder, out, grades, numbers):
         os.makedirs(f'{out}/{g}', exist_ok=True)
         for n in numbers:
             src = pymupdf.open(f'{folder}/{g}/de-{n:02d}.pdf')
-            dst, count = remake(printer, src, range(len(src)), Style())
-            dst.set_metadata({'title': f'Toán {g} · Đề luyện tập {n:02d} · Lemonmath', 'author': 'Lemonmath'})
+            dst, count = remake(printer, src, range(len(src)), Style(drop=DROP, head=paper_head(n, g, MINUTES[g], len(src), 'Theo mẫu đề Hà Nội'), head_end=HEAD_END[g]))
+            dst.set_metadata({'title': f'{heading(n)} · Toán {g} · Lemonmath', 'author': 'Lemonmath'})
             data, _ = stamp_pdf(dst.tobytes(garbage=4, deflate=True, use_objstms=1), SITE + f'{g}/', own=True)
             with open(f'{out}/{g}/de-{n:02d}.pdf', 'wb') as fh:
                 fh.write(data)

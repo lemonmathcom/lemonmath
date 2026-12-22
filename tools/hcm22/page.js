@@ -32,7 +32,7 @@ module.exports = function hcm(out, analytics = '', siteUrl = 'https://lemonmath.
     const [mins, parts, topics] = INFO[g];
     const rows = Array.from({length: 10}, (_, i) => {
       const id = String(i + 1).padStart(2, '0');
-      return `<li><a href="de-${id}.pdf">Đề ${id}${g === '12' ? ' · Mã 12' + id : ''}</a><a href="giai-${id}.pdf" aria-label="Đáp án, thang điểm đề ${id}">Đáp án – thang điểm</a></li>`;
+      return `<li><a href="de-${id}.pdf">Đề ${id}</a><a href="giai-${id}.pdf" aria-label="Đáp án, thang điểm đề ${id}">Đáp án – thang điểm</a></li>`;
     }).join('');
     write(g + '/', page(siteUrl, g + '/', `10 đề ôn kiểm tra cuối học kì I Toán ${g} TP.HCM có lời giải`,
       `10 đề ôn Toán lớp ${g} theo cấu trúc đề chung TP.HCM ngày 22/12/2026: ${mins}, ${parts}. Tải PDF đề và hướng dẫn giải.`,

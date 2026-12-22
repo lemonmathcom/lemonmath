@@ -32,6 +32,9 @@ class Style:
     every: bool = False                               # set every such line again, not only those with formulas (when the font differs)
     css: str = ''
     display: bool = True
+    drop: str = ''                                    # lines to leave out (regular expression)
+    head: str = ''                                    # HTML that takes the place of the first page's top …
+    head_end: float = 0                               # … down to here
 
 
 def lines(page, st):
@@ -140,7 +143,7 @@ def set_lines(printer, jobs, st):
 
 def arrange(jobs, size, keep, st, squeeze):
     """Where every strip and every new line goes; None when the page runs over."""
-    strips, put, shift, top, last, spots = [], [], 0.0, 0.0, 0.0, []
+    strips, put, shift, top, placed, spots = [], [], 0.0, 0.0, [], []
     for k, ((items, _), (b, t, u)) in enumerate(zip(jobs, size)):
         box = pymupdf.Rect(items[0]['box'])
         for i in items:
@@ -154,10 +157,11 @@ def arrange(jobs, size, keep, st, squeeze):
         below = min([r.y0 for r in near if r.y0 >= box.y1 - 4 and wide(r)], default=st.foot)
         beside = [r for r in near if r.y0 < box.y1 and r.y1 > box.y0]                                  # a figure next to the line: leave it be
         up, down = b - t, u - b
+        last = max([y for x0, x1, y in placed if x0 < box.x1 + 4 and x1 > box.x0 - 4], default=0)       # the new line above, if any
         need = max(0.0, max(above + shift, last) + GAP - (base + shift - up))
         if beside:
             put.append((k, base + shift + need, b))
-            last = base + shift + need + down
+            placed.append((box.x0, box.x1, base + shift + need + down))
             spots.append(box.y1)
             continue
         done = [r.y1 for r in near if r.y1 <= box.y0 + 3] + [y for y in spots if y <= box.y0 + 3]
@@ -171,7 +175,7 @@ def arrange(jobs, size, keep, st, squeeze):
             shift -= max(0.0, min(spare, shift))
         shift += need
         put.append((k, base + shift, b))
-        last = base + shift + down
+        placed.append((box.x0, box.x1, base + shift + down))
         spots.append(box.y1)
         after = min([r.y0 for r in near if r.y0 >= box.y1 - 4], default=st.foot)
         after = max(cut, min(box.y1 + 1, after - .2))
@@ -186,10 +190,19 @@ def arrange(jobs, size, keep, st, squeeze):
             break
         end = max(end, y1)
     else:
-        if max(end + shift, last) > st.foot - 6:
+        if max([end + shift] + [y for _, _, y in placed]) > st.foot - 6:
             return None
         strips.append((top, st.foot, shift))
     return strips, put
+
+
+def new_head(printer, st, width):
+    """The new top of the first page, as one PDF page, and where its ink ends."""
+    page = printer.page
+    page.set_content(f'<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><style>{printer.css}{st.css}@page{{size:{width}pt 300pt;margin:28pt {width - st.right - 4}pt 0 64pt}}</style></head><body>{st.head}</body></html>')
+    page.evaluate('() => document.fonts.ready')
+    doc = pymupdf.open(stream=page.pdf(prefer_css_page_size=True, print_background=True), filetype='pdf')
+    return doc, max([b[3] for b in doc[0].get_text('blocks')] + [d['rect'].y1 for d in doc[0].get_drawings()])
 
 
 def remake(printer, src, numbers, st):
@@ -199,8 +212,12 @@ def remake(printer, src, numbers, st):
         page = src[number]
         L = lines(page, st)
         shapes = [d['rect'] for d in page.get_drawings() if d['rect'].y0 < st.foot and d['rect'].height < 700]
+        out_of = [l['box'] for l in L if st.drop and re.match(st.drop, l['text'].strip())]
+        top = st.head_end if st.head and number == 0 else 0
+        L = [l for l in L if l['box'] not in out_of and l['box'].y0 >= top]
+        shapes = [r for r in shapes if r.y0 >= top]
         jobs = wanted(L, st, shapes)
-        gone = [pymupdf.Rect(x['box']) for items, _ in jobs for x in items]
+        gone = [pymupdf.Rect(x['box']) for items, _ in jobs for x in items] + out_of
         ink = [l['box'] for l in L] + shapes
         plans.append((number, jobs, gone, [r for r in ink if not any(abs(r.y0 - g.y0) < .01 and abs(r.x0 - g.x0) < .01 for g in gone)]))
     every = [j for _, jobs, _, _ in plans for j in jobs]
@@ -223,6 +240,14 @@ def remake(printer, src, numbers, st):
                 print('   trang', number + 1, 'phân số nhỏ')
             assert plan, ('tràn trang', number + 1)
             strips, put = plan
+        if st.head and number == 0:                                                  # everything under the old top moves up (or down) with it
+            head, end = new_head(printer, st, rect.width)
+            first_ink = min(r.y0 for r in keep + gone if r.y0 >= st.head_end)
+            move = end + 12 - first_ink
+            assert max(r.y1 for r in keep) + move < st.foot, 'đầu trang mới quá cao'
+            strips = [(max(a, st.head_end), b, s + move) for a, b, s in strips if b > st.head_end]
+            put = [(k, base + move, b) for k, base, b in put]
+            new.show_pdf_page(pymupdf.Rect(0, 0, rect.width, 300), head, 0)
         joined = []                                                                  # neighbours that move alike are one strip
         for a, b, s in strips:
             if joined and abs(joined[-1][2] - s) < .01:
