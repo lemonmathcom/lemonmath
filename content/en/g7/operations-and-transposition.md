@@ -11,9 +11,9 @@ minutes: 30
 - Solve real-life problems by forming a calculation or finding an unknown.
 :::
 
-Hà and Hùng both work out $\dfrac12+\dfrac13\cdot\dfrac32$. Hà adds first: $\dfrac56\cdot\dfrac32=\dfrac54$. Hùng multiplies first: $\dfrac12+\dfrac12=1$. The two answers differ, yet one expression can have only one value.
+Hà and Hùng both work out $\dfrac12+\dfrac13\cdot\dfrac32$. Hà adds first and gets $\dfrac56\cdot\dfrac32=\dfrac54$. Hùng multiplies first and gets $\dfrac12+\dfrac12=1$. How can they get different answers from the same expression?
 
-Who is right, and why? So that everyone reads an expression the same way, mathematics has an agreed order for the operations. After that we add a very handy tool for finding unknowns: moving terms across the equals sign.
+Would you start with addition or multiplication? The agreed order of operations tells us which step comes first. Then you will see how moving terms across the equals sign can help you find an unknown number.
 
 ## Order of operations
 
@@ -24,7 +24,7 @@ To find the value of an expression, we work in this order:
 - With brackets: work inside the round brackets $(\ )$ first, then the square brackets $[\ ]$, then the braces $\{\ \}$.
 :::
 
-By this agreement Hùng is right: multiplication comes before addition, so $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac12+\dfrac12=1$. Hà would be right only if the expression had brackets, $\left(\dfrac12+\dfrac13\right)\cdot\dfrac32$.
+Look back at the opening expression. Multiplication comes before addition, so Hùng is right. We get $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac12+\dfrac12=1$. To add first as Hà did, we would need brackets around the sum, giving $\left(\dfrac12+\dfrac13\right)\cdot\dfrac32$.
 
 :::example Expressions without brackets
 Calculate:
@@ -78,7 +78,7 @@ When removing brackets:
 - With a $-$ in front, change the sign of every term inside, $a-(b-c)=a-b+c$.
 :::
 
-**Why?** Subtracting a number is adding its opposite, and the opposite of the sum $(b-c)$ is $-b+c$. For instance, $5-(3-1)=5-2=3$ and $5-3+1=3$: both ways agree. This is where mistakes are most common, so change the signs carefully.
+**Why?** Subtracting a number means adding its opposite. The opposite of the expression $(b-c)$ is $-b+c$. Compare $5-(3-1)=5-2=3$ with $5-3+1=3$. Both give the same answer. When a minus sign comes before the brackets, check that you have changed the sign of every term inside them.
 
 :::example Removing brackets to calculate smartly
 Calculate in a smart way:
@@ -100,9 +100,9 @@ So $A=1$ and $B=0$.
 
 ## Moving terms across the equals sign
 
-Recall a property of equalities: if $a=b$, then $a+c=b+c$ and $a-c=b-c$. The two sides of an equality stay equal when we add the same number to both or subtract the same number from both.
+Do you remember this property of equality? If $a=b$, then $a+c=b+c$ and $a-c=b-c$. Both sides stay equal when you add the same number to each side or subtract the same number from each side.
 
-Suppose $x+\dfrac34=\dfrac16$. Subtracting $\dfrac34$ from both sides gives $x=\dfrac16-\dfrac34$. The term $\dfrac34$ has "moved" to the right-hand side and changed from $+$ to $-$.
+Suppose $x+\dfrac34=\dfrac16$. How can you leave the unknown on its own on the left? Subtract $\dfrac34$ from both sides to get $x=\dfrac16-\dfrac34$. Notice how the term $\dfrac34$ has moved to the right and its sign has changed from $+$ to $-$.
 
 :::theorem Moving terms across the equals sign
 When a term moves from one side of an equality to the other, it changes sign:
@@ -184,7 +184,7 @@ So the distance AB is $40$ km.
 - **Moving a term without changing its sign.** **Incorrect** $x+\dfrac34=\dfrac16\Rightarrow x=\dfrac16+\dfrac34$. **Why?** We must subtract $\dfrac34$ from both sides. **Correction** $x=\dfrac16-\dfrac34$.
 :::
 
-**Connections.** This lesson uses all four operations and the powers from the two previous lessons. Moving terms across the equals sign will become your main tool when you start solving equations in later lessons.
+**Connections.** You have just used the four operations and powers from the previous two lessons. When you come to solve equations, you will often move terms across the equals sign to find an unknown.
 
 ## Key terms
 
@@ -206,11 +206,11 @@ So the distance AB is $40$ km.
 - Moving a term to the other side changes its sign: $a+b=c\Rightarrow a=c-b$.
 - A product with an unknown factor: divide both sides by the known factor.
 
-The opening question has its answer: Hùng is right, and the expression equals $1$. Whenever you work out a long expression, underline the operation to do first before writing the next line.
+Hùng was right. The expression at the start of the lesson has the value $1$. Next time you see a long expression, try underlining the operation you need to do first before you write the next line.
 
 ## Practice
 
-**A question to start with.** In the first part, do you multiply or subtract first?
+**A question to start with.** Underline the operation you would do first in the opening part. Did you choose multiplication or subtraction?
 
 :::exercise
 Calculate:

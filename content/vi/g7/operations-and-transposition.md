@@ -11,9 +11,9 @@ minutes: 30
 - Giải bài toán thực tế bằng cách lập phép tính hoặc tìm số chưa biết.
 :::
 
-Hà và Hùng cùng tính biểu thức $\dfrac12+\dfrac13\cdot\dfrac32$. Hà cộng trước: $\dfrac56\cdot\dfrac32=\dfrac54$. Hùng nhân trước: $\dfrac12+\dfrac12=1$. Hai kết quả khác nhau, nhưng một biểu thức thì chỉ có một giá trị.
+Hà và Hùng cùng tính $\dfrac12+\dfrac13\cdot\dfrac32$. Hà cộng trước nên được $\dfrac56\cdot\dfrac32=\dfrac54$. Hùng lại nhân trước và được $\dfrac12+\dfrac12=1$. Cùng một biểu thức, vì sao hai bạn lại ra hai kết quả khác nhau?
 
-Ai đúng, và vì sao? Muốn mọi người cùng đọc một biểu thức ra cùng một kết quả, toán học có quy ước về thứ tự các phép tính. Sau đó ta học thêm một công cụ rất tiện để tìm số chưa biết: quy tắc chuyển vế.
+Bạn sẽ làm như Hà hay như Hùng? Để biết cách nào đúng, ta cần xem quy ước về thứ tự thực hiện các phép tính. Sau đó, bạn sẽ học cách dùng quy tắc chuyển vế để tìm một số chưa biết.
 
 ## Thứ tự thực hiện các phép tính
 
@@ -24,7 +24,7 @@ Khi tính giá trị biểu thức, ta làm theo thứ tự sau:
 - Biểu thức có dấu ngoặc: thực hiện trong ngoặc tròn $(\ )$ trước, rồi đến ngoặc vuông $[\ ]$, rồi đến ngoặc nhọn $\{\ \}$.
 :::
 
-Theo quy ước ấy, Hùng đúng: phép nhân phải làm trước phép cộng, nên $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac12+\dfrac12=1$. Hà chỉ đúng nếu biểu thức có ngoặc $\left(\dfrac12+\dfrac13\right)\cdot\dfrac32$.
+Nhìn lại biểu thức đầu bài, bạn thấy phép nhân phải thực hiện trước phép cộng. Vậy Hùng đúng vì $\dfrac12+\dfrac13\cdot\dfrac32=\dfrac12+\dfrac12=1$. Muốn cộng trước như Hà, ta phải thêm dấu ngoặc để được $\left(\dfrac12+\dfrac13\right)\cdot\dfrac32$.
 
 :::example Biểu thức không có dấu ngoặc
 Tính:
@@ -78,7 +78,7 @@ Khi bỏ dấu ngoặc:
 - Có dấu $-$ đằng trước: đổi dấu tất cả các số hạng trong ngoặc, $a-(b-c)=a-b+c$.
 :::
 
-**Vì sao?** Trừ đi một số là cộng với số đối của nó, mà số đối của tổng $(b-c)$ là $-b+c$. Chẳng hạn $5-(3-1)=5-2=3$ và $5-3+1=3$: hai cách cho cùng kết quả. Đây là chỗ hay sai nhất, nên bạn hãy đổi dấu thật cẩn thận.
+**Vì sao?** Trừ đi một số chính là cộng với số đối của nó. Số đối của biểu thức $(b-c)$ là $-b+c$. Bạn thử so sánh hai cách tính $5-(3-1)=5-2=3$ và $5-3+1=3$. Kết quả giống nhau. Khi bỏ ngoặc có dấu trừ ở trước, bạn nhớ kiểm tra xem mình đã đổi dấu từng số hạng trong ngoặc chưa nhé.
 
 :::example Bỏ dấu ngoặc để tính hợp lí
 Tính một cách hợp lí:
@@ -100,9 +100,9 @@ Vậy $A=1$ và $B=0$.
 
 ## Quy tắc chuyển vế
 
-Ta nhắc lại tính chất của đẳng thức: nếu $a=b$ thì $a+c=b+c$ và $a-c=b-c$. Hai vế của một đẳng thức còn bằng nhau khi cùng cộng hoặc cùng trừ một số.
+Bạn nhớ tính chất này của đẳng thức chứ? Nếu $a=b$ thì $a+c=b+c$ và $a-c=b-c$. Hai vế vẫn bằng nhau khi ta cộng cùng một số vào cả hai vế hoặc trừ cùng một số ở cả hai vế.
 
-Giả sử $x+\dfrac34=\dfrac16$. Cùng trừ $\dfrac34$ vào hai vế, ta được $x=\dfrac16-\dfrac34$. Số hạng $\dfrac34$ đã "chuyển" sang vế phải và đổi dấu từ $+$ thành $-$.
+Chẳng hạn, với $x+\dfrac34=\dfrac16$, bạn làm thế nào để vế trái chỉ còn số chưa biết? Trừ $\dfrac34$ ở cả hai vế, ta được $x=\dfrac16-\dfrac34$. Bạn có thấy số hạng $\dfrac34$ đã chuyển sang vế phải và đổi dấu từ $+$ thành $-$ không?
 
 :::theorem Quy tắc chuyển vế
 Khi chuyển một số hạng từ vế này sang vế kia của một đẳng thức, ta phải đổi dấu số hạng đó:
@@ -184,7 +184,7 @@ Vậy quãng đường AB dài $40$ km.
 - **Chuyển vế mà không đổi dấu.** **Dòng sai** $x+\dfrac34=\dfrac16\Rightarrow x=\dfrac16+\dfrac34$. **Vì sao?** Phải trừ $\dfrac34$ ở cả hai vế. **Sửa lại** $x=\dfrac16-\dfrac34$.
 :::
 
-**Kết nối.** Bài này dùng cả bốn phép tính và luỹ thừa của hai bài trước. Quy tắc chuyển vế sẽ trở thành công cụ chính khi bạn học giải phương trình ở các bài sau.
+**Kết nối.** Bạn vừa dùng cả bốn phép tính và luỹ thừa đã học ở hai bài trước. Khi giải phương trình sau này, bạn sẽ thường xuyên dùng quy tắc chuyển vế để tìm số chưa biết.
 
 ## Thuật ngữ
 
@@ -206,11 +206,11 @@ Vậy quãng đường AB dài $40$ km.
 - Chuyển một số hạng sang vế kia thì đổi dấu: $a+b=c\Rightarrow a=c-b$.
 - Tích có thừa số chưa biết: chia hai vế cho thừa số đã biết.
 
-Câu hỏi ở đầu bài đã có lời đáp: Hùng đúng, biểu thức có giá trị $1$. Mỗi khi tính một biểu thức dài, bạn hãy gạch chân phép tính nào làm trước, rồi mới viết dòng tiếp theo.
+Trở lại câu hỏi đầu bài, Hùng đã tính đúng và giá trị của biểu thức là $1$. Lần tới khi gặp một biểu thức dài, bạn thử gạch chân phép tính cần làm trước rồi mới viết dòng tiếp theo.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong ý đầu, bạn nhân trước hay trừ trước?
+**Gợi ý cho bài đầu.** Bạn thử gạch chân phép tính cần làm trước ở ý đầu. Bạn chọn phép nhân hay phép trừ?
 
 :::exercise
 Tính:
