@@ -221,8 +221,8 @@ module.exports = function examCorner(ctx) {
     const body = '<nav class="crumbs" aria-label="Đường dẫn"><a href="' + relDir(d, homeDir(lang)) + '">Trang chủ</a><span aria-hidden="true">›</span><a href="' + relDir(d, hub) + '">Ôn thi</a></nav>\n' +
       '<header class="gradehead"><div><p class="eyebrow">Góc ôn thi · ' + esc(x.card) + '</p><h1>' + esc(x.name) + '</h1><p class="lead">' + esc(x.lead) + '</p></div></header>\n' +
       main + clientData(x, d);
-    put(lang, d, px.join(examsDir('en')), shell({
-      lang, dir: d, altDir: examsDir('en'), title: seoTitle(x.name + ': đếm ngược, việc mỗi ngày'), description: x.description, body, level: 'exam',
+    put(lang, d, null, shell({
+      lang, dir: d, altDir: examsDir('en'), noHreflang: true, title: seoTitle(x.name + ': đếm ngược, việc mỗi ngày'), description: x.description, body, level: 'exam',
       styles: ['assets/exam-corner.css'], scripts: ['assets/exam-corner.js'],
       jsonld: [crumbLD([{ name: 'Trang chủ', url: abs(homeDir(lang)) }, { name: 'Ôn thi', url: abs(hub) }, { name: x.name, url: abs(d) }])]
     }), modified);
@@ -281,8 +281,8 @@ module.exports = function examCorner(ctx) {
       ]) +
       '<h2>Đọc kĩ hơn</h2>' + list(pack.more) +
       '<p class="ec-small">Thông tin kiểm tra ngày ' + CHECKED + '. Quy chế và hướng dẫn có thể thay đổi theo năm, hãy đọc thông báo chính thức gần ngày thi.</p></div>';
-    put(lang, d, examsDir('en'), shell({
-      lang, dir: d, altDir: examsDir('en'), title: seoTitle(pack.title), description: clipText(pack.lead), body, level: 'exam',
+    put(lang, d, null, shell({
+      lang, dir: d, altDir: examsDir('en'), noHreflang: true, title: seoTitle(pack.title), description: clipText(pack.lead), body, level: 'exam',
       styles: ['assets/exam-corner.css'],
       jsonld: [crumbLD([{ name: 'Trang chủ', url: abs(homeDir(lang)) }, { name: 'Ôn thi', url: abs(hub) }, { name: x.name, url: abs(dirOf(x)) }, { name: pack.title, url: abs(d) }])]
     }), modified);
