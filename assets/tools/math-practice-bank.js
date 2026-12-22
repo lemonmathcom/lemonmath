@@ -412,7 +412,8 @@
           if (!item?.e) throw new Error('Question unavailable');
           return { ...item, source: file !== 'base' && !item.m ? source[item.s] : '' };
         }));
-        setRefs = vectorMode.checked ? [] : refs.map((r) => ({ id: r.id, f: r.file, a: r.at }));
+        // a question is known by its grade and its content key (the same key after the bank grows), not by its position
+        setRefs = vectorMode.checked ? [] : refs.map((r) => ({ id: selected + ':' + (r.key || r.file + '@' + r.at), k: r.key || '', f: r.file, a: r.at }));
         setGrade = selected; reviewing = false;
         answers = questions.map((item) => item.y === 'tf' ? ['-', '-', '-', '-'] : '');
         hints = questions.map(hintSteps);
@@ -662,15 +663,20 @@
       notice(text.loadingSet);
       const got = await Promise.all(due.map(async (r) => {
         try {
-          const data = await getJSON(r.f === 'base' ? r.g + '.json' : 'nh/' + r.g + '-' + r.f + '.json');
-          const item = data.items[r.a];
-          return item && item.e && item.id === r.id ? { r, item: { ...item, source: r.f !== 'base' && !item.m && data.sources ? data.sources[item.s] || '' : '' } } : null;
+          // where the question sits now: look its key up in the grade's practice index (positions move as the bank grows)
+          const idx = await getJSON('practice/' + r.g + '.json');
+          let ref = null;
+          if (r.k) idx.chapters.some((c) => c.lessons.some((l) => l.items.some((x) => { if (x.key === r.k) { ref = x; return true; } return false; })));
+          if (!ref) return null;
+          const data = await getJSON(ref.file === 'base' ? r.g + '.json' : 'nh/' + r.g + '-' + ref.file + '.json');
+          const item = data.items[ref.at];
+          return item && item.e ? { r: Object.assign({}, r, { f: ref.file, a: ref.at }), item: { ...item, source: ref.file !== 'base' && !item.m && idx.sources ? idx.sources[item.s] || '' : '' } } : null;
         } catch { return null; }
       }));
       const ok = got.filter(Boolean), gone = due.filter((r, i) => !got[i]).map((r) => r.id);
       if (gone.length) ctx.store.set('again', againList().filter((x) => gone.indexOf(x.id) < 0));   // a question that changed or left the bank
       if (!ok.length) { notice(text.loadError, true); drawHabit(); return; }
-      questions = ok.map((x) => x.item); setRefs = ok.map((x) => ({ id: x.r.id, f: x.r.f, a: x.r.a })); setGrade = ok[0].r.g; reviewing = true;
+      questions = ok.map((x) => x.item); setRefs = ok.map((x) => ({ id: x.r.id, k: x.r.k, f: x.r.f, a: x.r.a })); setGrade = ok[0].r.g; reviewing = true;
       setLessons = questions.map(() => null);
       answers = questions.map((item) => item.y === 'tf' ? ['-', '-', '-', '-'] : '');
       hints = questions.map(hintSteps);

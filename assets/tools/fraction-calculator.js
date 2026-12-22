@@ -335,7 +335,7 @@ function fracUI(root, F) {
       copy: '📋 Chép kết quả', copied: 'Đã chép.', picNote: 'Hình chỉ vẽ cho phân số dương không quá 5 và mẫu số không quá 60.',
       tryOn: '✍️ Tự tính trước, rồi mới xem kết quả', mine: 'Kết quả của bạn', check: 'Kiểm tra', reveal: 'Xem lời giải',
       tryHelp: 'Bạn tính ra giấy, gõ kết quả vào đây rồi bấm Kiểm tra. Sai cũng không sao, lời giải luôn chờ bạn ở dưới.',
-      right: '🎉 Chính xác! Bạn xem lại lời giải để chắc từng bước nhé.', unsimp: 'Đúng giá trị rồi, nhưng kết quả còn rút gọn được. Bạn thử rút gọn thêm nhé.', dec: 'Đúng giá trị rồi. Bài này bạn thử viết kết quả dưới dạng phân số nhé.',
+      right: '🎉 Chính xác! Bạn xem lại lời giải để chắc từng bước nhé.', unsimp: 'Đúng giá trị rồi, nhưng kết quả còn rút gọn được. Bạn thử rút gọn thêm nhé.', decV: 'Đúng giá trị rồi. Bài này bạn thử viết kết quả dưới dạng phân số nhé.',
       wrong: 'Chưa đúng. Bạn soát lại từng bước, hoặc bấm “Xem lời giải”.', bad: 'Chưa đọc được. Bạn gõ kiểu 5/6, -2/3 hoặc 1 1/2 nhé.',
       today: function (n) { return 'Hôm nay bạn đã tự tính đúng ' + n + ' phép.'; }
     } : {
@@ -347,7 +347,7 @@ function fracUI(root, F) {
       copy: '📋 Copy the answer', copied: 'Copied.', picNote: 'Pictures are drawn for positive fractions up to 5 with denominators up to 60.',
       tryOn: '✍️ Work it out first, then see the answer', mine: 'Your answer', check: 'Check', reveal: 'Show the solution',
       tryHelp: 'Work it out on paper, type your answer here and press Check. Getting it wrong is fine: the solution is waiting below.',
-      right: '🎉 Exactly right! Read the solution to be sure of every step.', unsimp: 'Same value, but it can still be simplified. Try simplifying it further.', dec: 'Same value. For this one, try writing the answer as a fraction.',
+      right: '🎉 Exactly right! Read the solution to be sure of every step.', unsimp: 'Same value, but it can still be simplified. Try simplifying it further.', decV: 'Same value. For this one, try writing the answer as a fraction.',
       wrong: 'Not yet. Check each step again, or press “Show the solution”.', bad: 'That cannot be read yet. Type it like 5/6, -2/3 or 1 1/2.',
       today: function (n) { return 'Today you have worked out ' + n + (n === 1 ? ' answer' : ' answers') + ' yourself.'; }
     };
@@ -483,7 +483,7 @@ function fracUI(root, F) {
       e.preventDefault();
       if (!trying()) return;
       var v = F.check($('fc-mine').value, last.result), out = $('fc-verdict');
-      out.textContent = v === 'right' ? S.right : v === 'unsimplified' ? S.unsimp : v === 'decimal' ? S.dec : v === 'bad' ? S.bad : S.wrong;
+      out.textContent = v === 'right' ? S.right : v === 'unsimplified' ? S.unsimp : v === 'decimal' ? S.decV : v === 'bad' ? S.bad : S.wrong;
       out.className = 'fc-verdict fc-v-' + v;
       if (v === 'right') {
         var tally = store.get('tally', {}) || {}, day = new Date().toDateString();
