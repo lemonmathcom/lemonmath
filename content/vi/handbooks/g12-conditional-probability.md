@@ -10,6 +10,8 @@ description: "Toán lớp 12 • Xác suất có điều kiện. Học qua 4 ví
 
 Trong một bài toán giả định, $2\%$ dân số mắc bệnh. Xét nghiệm cho kết quả dương tính ở $90\%$ người mắc bệnh và $4\%$ người không mắc bệnh. Trong số những người dương tính, bao nhiêu phần trăm thực sự mắc bệnh?
 
+Câu trả lời thường thấp hơn nhiều so với cảm giác ban đầu, và công thức Bayes sẽ cho thấy vì sao. Cẩm nang này đi từ xác suất có điều kiện đến công thức xác suất toàn phần và công thức Bayes.
+
 ## Kiến thức cần nhớ
 
 :::definition Xác suất có điều kiện
@@ -40,6 +42,8 @@ Với hệ biến cố đầy đủ $B_1, \dots, B_n$: $P(B_i\mid A)=\dfrac{P(B_
 
 ### Dạng 1. Xác suất có điều kiện
 
+Bạn dùng dạng này khi một thông tin mới làm thay đổi khả năng xảy ra của biến cố đang xét.
+
 :::example
 Một hộp có $4$ viên bi trắng và $6$ viên bi đen. Lấy lần lượt hai viên không hoàn lại. Tính xác suất cả hai viên đều đen, và xác suất viên thứ hai trắng biết viên thứ nhất đen.
 
@@ -63,6 +67,8 @@ Vậy xác suất cả hai viên đều đen bằng $\dfrac13$, và xác suất 
 :::
 
 ### Dạng 2. Công thức xác suất toàn phần và công thức Bayes
+
+Khi kết quả có thể đến từ nhiều nguồn, công thức toàn phần gom chúng lại và công thức Bayes giúp lần ngược về nguồn.
 
 :::example
 Hộp I có $4$ bi đỏ, $6$ bi xanh; hộp II có $7$ bi đỏ, $3$ bi xanh. Gieo một con xúc xắc: nếu được mặt $1$ hoặc $2$ chấm thì chọn hộp I, ngược lại chọn hộp II; rồi lấy ngẫu nhiên một viên bi từ hộp đã chọn. Tính xác suất lấy được bi đỏ và xác suất bi đỏ đó từ hộp I.
@@ -92,6 +98,8 @@ Vậy xác suất lấy được bi đỏ là $\dfrac35$, và xác suất bi đ�
 
 ### Dạng 3. Lấy bi không hoàn lại
 
+Lấy bi không hoàn lại là ví dụ quen thuộc, vì lần rút đầu làm thay đổi hộp bi cho lần sau.
+
 :::example
 Một hộp có $5$ viên bi đỏ và $3$ viên bi xanh. Lấy lần lượt hai viên, không hoàn lại. Tính xác suất cả hai viên đều đỏ, và xác suất viên thứ hai đỏ biết viên thứ nhất xanh.
 
@@ -105,6 +113,8 @@ Nếu lần đầu lấy viên xanh thì hộp còn $5$ đỏ, $2$ xanh, nên $P
 :::
 
 ### Dạng 4. Hai máy cùng sản xuất
+
+Bài hai máy sản xuất cho thấy cách lần ngược từ một sản phẩm lỗi về nơi nó được làm ra.
 
 :::example
 Một xưởng có hai máy cùng làm một loại sản phẩm. Máy I làm $60\%$ số sản phẩm, với tỉ lệ lỗi $2\%$; máy II làm $40\%$, với tỉ lệ lỗi $5\%$. Lấy ngẫu nhiên một sản phẩm của xưởng. Tính xác suất sản phẩm đó bị lỗi.

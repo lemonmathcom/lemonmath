@@ -10,6 +10,8 @@ description: "Toán lớp 11 • Quan hệ vuông góc: góc, khoảng cách, th
 
 Một mái nhà hình chóp tứ giác đều có đáy vuông cạnh $6$ m và cạnh bên dài $5$ m. Khoảng không dưới mái có thể tích bao nhiêu?
 
+Để tính thể tích, ta cần chiều cao của hình chóp, và chiều cao ấy đến từ quan hệ vuông góc. Cẩm nang này đi qua các quan hệ vuông góc, phép chiếu vuông góc, góc và khoảng cách trong không gian.
+
 ## Kiến thức cần nhớ
 
 :::definition Góc giữa hai đường thẳng trong không gian
@@ -60,6 +62,8 @@ $$V=\frac13h\left(B+\sqrt{BB'}+B'\right).$$
 
 ### Dạng 1. Hai đường thẳng vuông góc
 
+Bạn dùng dạng này khi cần xác định góc giữa hai đường thẳng, kể cả khi chúng không cắt nhau.
+
 :::example
 Giả sử khung một giá sách có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với $AB=40$ cm, $AD=90$ cm, $AA'=30$ cm (số liệu giả định). Hai thanh chéo $AC$ (ở đáy) và $B'D'$ (ở mặt trên) hợp với nhau góc bao nhiêu (làm tròn đến hàng phần mười của độ)?
 
@@ -86,6 +90,8 @@ Vậy hai thanh chéo hợp với nhau góc khoảng $47{,}9^\circ$.
 :::
 
 ### Dạng 2. Đường thẳng vuông góc với mặt phẳng
+
+Đường thẳng vuông góc với mặt phẳng khi nó vuông góc với hai đường thẳng cắt nhau nằm trong mặt phẳng ấy.
 
 :::example
 Xét tính đúng sai của các mệnh đề sau. Cho hình chóp $S.ABCD$, đáy $ABCD$ là hình vuông, $SA\perp(ABCD)$.
@@ -123,6 +129,8 @@ Vậy các mệnh đề b), d) đúng; các mệnh đề a), c) sai.
 
 ### Dạng 3. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng
 
+Góc giữa đường thẳng và mặt phẳng được đo qua hình chiếu, nên bạn tìm hình chiếu trước tiên.
+
 :::example
 Xét tính đúng sai của các mệnh đề sau. Cho đường thẳng $d$ và mặt phẳng $(P)$.
 
@@ -158,6 +166,8 @@ Vậy các mệnh đề a), d) đúng; các mệnh đề b), c) sai.
 :::
 
 ### Dạng 4. Hai mặt phẳng vuông góc
+
+Hai mặt phẳng vuông góc khi mặt này chứa một đường thẳng vuông góc với mặt kia.
 
 :::example
 Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB=3$, $AD=4$, $SA\perp(ABCD)$ và $SA=4$. Mỗi khẳng định sau đúng hay sai?

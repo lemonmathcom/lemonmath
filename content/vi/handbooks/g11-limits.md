@@ -10,6 +10,8 @@ description: "Toán lớp 11 • Giới hạn và hàm số liên tục. Học q
 
 Thả quả bóng từ độ cao $5$ m. Sau mỗi lần chạm đất, bóng nảy lên bằng $80\%$ độ cao trước đó. Trong mô hình này, vô số lần nảy có thể tạo nên một quãng đường hữu hạn không?
 
+Câu trả lời là có, và ý tưởng giới hạn sẽ giải thích vì sao. Cẩm nang này đi qua giới hạn của dãy số, giới hạn của hàm số và tính liên tục.
+
 ## Kiến thức cần nhớ
 
 :::theorem Các giới hạn cơ bản và quy tắc tính
@@ -53,6 +55,8 @@ Nếu hàm số $y=f(x)$ liên tục trên đoạn $[a; b]$ và $f(a)\cdot f(b)<
 
 ### Dạng 1. Giới hạn của dãy số
 
+Bạn dùng dạng này khi một dãy số tiến dần về một giá trị, như tổng của cấp số nhân lùi vô hạn.
+
 :::example
 Tính a) $1+\dfrac13+\dfrac19+\dfrac1{27}+\dots$; b) viết $0{,}(6)=0{,}666\dots$ dưới dạng phân số.
 
@@ -76,6 +80,8 @@ Vậy a) tổng bằng $\dfrac32$; b) $0{,}(6)=\dfrac23$.
 :::
 
 ### Dạng 2. Giới hạn của hàm số
+
+Giới hạn của hàm số cho biết giá trị hàm tiến về đâu khi biến tiến gần một điểm, dù hàm có thể không xác định tại đó.
 
 :::example
 Với vật rơi tự do $s(t)=4{,}9t^2$ (mét), tính vận tốc tức thời tại $t=2$ giây bằng cách tính giới hạn của vận tốc trung bình trên đoạn $[2; 2+h]$ khi $h\to0$.
@@ -101,6 +107,8 @@ Vậy vận tốc tức thời của vật tại $t=2$ giây là $19{,}6$ m/s.
 :::
 
 ### Dạng 3. Hàm số liên tục
+
+Hàm số liên tục khi đồ thị liền một nét, và bạn kiểm tra điều ấy bằng cách so giới hạn với giá trị tại điểm.
 
 :::example
 Xét tính liên tục của hàm số
@@ -131,6 +139,8 @@ Vậy $f$ liên tục tại $x=2$.
 :::
 
 ### Dạng 4. Giới hạn của phân thức
+
+Với giới hạn của phân thức, bạn so sánh bậc cao nhất của tử và mẫu để đoán kết quả.
 
 :::example
 Tính $\lim\dfrac{4n^2-3n+1}{2n^2+5}$.

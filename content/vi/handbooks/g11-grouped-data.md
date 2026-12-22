@@ -10,6 +10,8 @@ description: "Toán lớp 11 • Mẫu số liệu ghép nhóm: số đo xu th�
 
 Một cửa hàng ghi doanh thu trong $30$ ngày nhưng chỉ giữ lại số ngày trong từng khoảng tiền. Bạn còn có thể ước lượng trung vị và mốt bằng cách nào?
 
+Dù không còn số liệu gốc, bảng ghép nhóm vẫn đủ để ước lượng những con số đặc trưng. Cẩm nang này giúp bạn lập bảng ghép nhóm và tính số trung bình, trung vị, tứ phân vị và mốt từ đó.
+
 ## Kiến thức cần nhớ
 
 :::definition Mẫu số liệu ghép nhóm
@@ -46,6 +48,8 @@ $$M_o=u_j+\dfrac{m_j-m_{j-1}}{(m_j-m_{j-1})+(m_j-m_{j+1})}\cdot h.$$
 
 ### Dạng 1. Mẫu số liệu ghép nhóm
 
+Bạn dùng dạng này khi cần đọc và hiểu một bảng số liệu đã được chia thành các nhóm.
+
 :::example
 Chiều cao của $40$ bạn được ghép nhóm: $[150; 155)$ có $4$, $[155; 160)$ có $10$, $[160; 165)$ có $14$, $[165; 170)$ có $9$, $[170; 175)$ có $3$ bạn.
 
@@ -76,6 +80,8 @@ Vậy các giá trị đại diện là $152{,}5; 157{,}5; 162{,}5; 167{,}5; 172
 :::
 
 ### Dạng 2. Các số đặc trưng đo xu thế trung tâm
+
+Với số liệu ghép nhóm, các số đặc trưng chỉ là giá trị ước lượng, nên bạn đừng quên điều ấy khi kết luận.
 
 :::example
 Doanh thu mỗi ngày (triệu đồng) của một cửa hàng trong $30$ ngày được ghép nhóm: $[10; 15)$ có $4$ ngày, $[15; 20)$ có $9$ ngày, $[20; 25)$ có $10$ ngày, $[25; 30)$ có $5$ ngày, $[30; 35)$ có $2$ ngày. Xét tính đúng sai của các mệnh đề sau:
@@ -120,6 +126,8 @@ Vậy các mệnh đề a), b), c) đúng; mệnh đề d) sai.
 
 ### Dạng 3. Lập bảng tần số ghép nhóm từ số liệu gốc
 
+Lập bảng ghép nhóm từ số liệu gốc đòi hỏi chọn độ dài nhóm hợp lí và đếm thật cẩn thận.
+
 :::example
 Điểm bài kiểm tra của $20$ học sinh (thang điểm $10$, chưa ai đạt điểm $10$):
 $$5{,}5;\ 6;\ 7{,}5;\ 8;\ 6{,}5;\ 7;\ 9;\ 5;\ 6;\ 7{,}5;\ 8{,}5;\ 6{,}5;\ 7;\ 8;\ 9{,}5;\ 7{,}5;\ 6;\ 8;\ 5{,}5;\ 7.$$
@@ -138,6 +146,8 @@ Vậy các tần số là $3, 5, 6, 4, 2$ và các tần số tương đối là
 :::
 
 ### Dạng 4. Trung vị và tứ phân vị của thời gian đi học
+
+Trung vị và tứ phân vị cho biết dữ liệu chia đôi, chia tư ở đâu, kể cả khi có giá trị bất thường.
 
 :::example
 | Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |

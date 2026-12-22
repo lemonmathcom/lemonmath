@@ -10,6 +10,8 @@ description: "Toán lớp 12 • Phương pháp toạ độ trong không gian. H
 
 Máy bay bay thẳng, mỗi giây dịch chuyển theo vectơ $(80;60;10)$ tính bằng mét. Khi máy bay đạt độ cao $1\,500$ m, hình chiếu của nó trên mặt đất cách điểm cất cánh bao xa?
 
+Bài toán máy bay cho thấy toạ độ không gian giúp ta mô tả chuyển động thật gọn. Cẩm nang này đi qua phương trình mặt phẳng, đường thẳng, mặt cầu và cách tính góc trong không gian Oxyz.
+
 ## Kiến thức cần nhớ
 
 :::definition Vectơ pháp tuyến, cặp vectơ chỉ phương
@@ -65,6 +67,8 @@ $$(x-a)^2+(y-b)^2+(z-c)^2=R^2.$$
 
 ### Dạng 1. Phương trình mặt phẳng
 
+Bạn dùng dạng này khi cần viết phương trình mặt phẳng từ một điểm và một vectơ pháp tuyến.
+
 :::example
 Một mặt phẳng cắt các trục $Ox$, $Oy$, $Oz$ lần lượt tại $(2; 0; 0)$, $(0; -3; 0)$, $(0; 0; 6)$. Viết phương trình tổng quát của nó.
 
@@ -91,6 +95,8 @@ Vậy phương trình tổng quát của mặt phẳng là $3x-2y+z-6=0$.
 :::
 
 ### Dạng 2. Phương trình đường thẳng trong không gian
+
+Phương trình đường thẳng trong không gian cần một điểm và một vectơ chỉ phương, giống như lời chỉ đường.
 
 :::example
 Một máy bay cất cánh từ điểm $O(0; 0; 0)$ và bay thẳng, mỗi giây dịch chuyển theo vectơ $\vec{v}=(80; 60; 10)$ (đơn vị: mét). Khi máy bay đạt độ cao $1500$ m, hình chiếu của nó trên mặt đất cách $O$ bao nhiêu kilômét?
@@ -122,6 +128,8 @@ Vậy khi máy bay đạt độ cao $1500$ m, hình chiếu của nó trên mặ
 
 ### Dạng 3. Công thức tính góc trong không gian
 
+Góc trong không gian được tính qua các vectơ, nên bạn hãy chọn đúng vectơ pháp tuyến hay chỉ phương.
+
 :::example
 Tính góc giữa hai mặt phẳng $(P): 2x-y+z-1=0$ và $(Q): x+y+2z+3=0$.
 
@@ -149,6 +157,8 @@ Vậy góc giữa hai mặt phẳng $(P)$ và $(Q)$ bằng $60^\circ$.
 :::
 
 ### Dạng 4. Phương trình mặt cầu
+
+Mặt cầu được xác định bởi tâm và bán kính, và hai đầu một đường kính cho bạn cả hai.
 
 :::example
 Viết phương trình mặt cầu đường kính $AB$ với $A(2; -1; 3)$, $B(0; 3; -1)$.

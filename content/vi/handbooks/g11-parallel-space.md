@@ -10,6 +10,8 @@ description: "Toán lớp 11 • Quan hệ song song trong không gian. Học qu
 
 Một người cao $1{,}7$ m có bóng dài $1{,}2$ m. Cùng lúc ấy, trên cùng mặt đất nằm ngang, bóng của tòa nhà bên cạnh dài $24$ m. Bạn có thể đo chiều cao tòa nhà mà không cần lên mái không?
 
+Bài toán bóng nắng cho thấy quan hệ song song giúp ta đo đạc mà không cần chạm tới vật. Cẩm nang này đưa bạn vào hình học không gian với điểm, đường thẳng, mặt phẳng và các quan hệ song song.
+
 ## Kiến thức cần nhớ
 
 :::theorem Ba cách xác định mặt phẳng
@@ -47,6 +49,8 @@ Cho mặt phẳng $(P)$ và đường thẳng $l$ cắt $(P)$. Với mỗi đi�
 
 ### Dạng 1. Đường thẳng và mặt phẳng trong không gian
 
+Bạn dùng dạng này khi cần xác định giao điểm hay giao tuyến, và một hình vẽ rõ ràng giúp rất nhiều.
+
 :::example
 Cho hình chóp $S.ABCD$ có đáy là tứ giác lồi $ABCD$. Hai đường thẳng $AB$ và $CD$ cắt nhau tại $E$. Lấy $M$ nằm giữa $S$ và $D$. Tìm giao điểm của đường thẳng $SC$ và mặt phẳng $(MAB)$.
 
@@ -70,6 +74,8 @@ Vậy giao điểm của $SC$ và $(MAB)$ là $N=SC\cap ME$.
 :::
 
 ### Dạng 2. Hai đường thẳng song song
+
+Hai đường thẳng song song trong không gian phải cùng nằm trong một mặt phẳng, điều dễ quên khi nhìn hình phẳng.
 
 :::example
 Cho hình chóp $S.ABCD$ có đáy là hình bình hành $ABCD$. Tìm giao tuyến của $(SAD)$ và $(SBC)$.
@@ -97,6 +103,8 @@ Vậy giao tuyến của $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ v
 
 ### Dạng 3. Đường thẳng và mặt phẳng song song
 
+Để chứng minh đường thẳng song song với mặt phẳng, bạn tìm một đường thẳng trong mặt phẳng song song với nó.
+
 :::example
 Cho hình chóp $S.ABCD$ có đáy là hình bình hành $ABCD$. Gọi $M$ là trung điểm của $SC$ và $N$ là giao điểm của $SB$ với $(ADM)$. Chứng minh $MN\parallel BC$ và $N$ là trung điểm của $SB$.
 
@@ -120,6 +128,8 @@ Vậy $MN\parallel BC$ và $N$ là trung điểm của $SB$.
 :::
 
 ### Dạng 4. Hai mặt phẳng song song
+
+Hai mặt phẳng song song khi một mặt chứa hai đường thẳng cắt nhau cùng song song với mặt kia.
 
 :::example
 Hình lăng trụ có đáy là đa giác $12$ cạnh có bao nhiêu đỉnh, cạnh và mặt?

@@ -10,6 +10,8 @@ description: "Explore grouped data: measures of centre with four worked examples
 
 A shopkeeper has grouped a month’s daily takings into intervals. Can you still estimate a typical day’s takings without knowing the exact amount taken each day?
 
+Even without the raw figures, a grouped table is enough to estimate the key measures. This guide helps you build grouped tables and estimate the mean, median, quartiles and mode from them.
+
 ## Key ideas
 
 :::definition Grouped data
@@ -46,6 +48,8 @@ $$M_o=u_j+\dfrac{m_j-m_{j-1}}{(m_j-m_{j-1})+(m_j-m_{j+1})}\cdot h.$$
 
 ### Example 1. Grouping pupils’ heights
 
+Use this when you need to read a table where the data has already been grouped into intervals.
+
 :::example
 The heights of $40$ students are grouped: $[150, 155)$ has $4$, $[155, 160)$ has $10$, $[160, 165)$ has $14$, $[165, 170)$ has $9$, $[170, 175)$ has $3$ students.
 
@@ -76,6 +80,8 @@ So the representative values are $152.5; 157.5; 162.5; 167.5; 172.5$ and about $
 :::
 
 ### Example 2. What a month of shop takings tells us
+
+With grouped data, every measure is an estimate, so keep that in mind when drawing conclusions.
 
 :::example
 The daily takings (in millions of đồng) of a shop over $30$ days are grouped: $[10, 15)$ has $4$ days, $[15, 20)$ has $9$ days, $[20, 25)$ has $10$ days, $[25, 30)$ has $5$ days, $[30, 35)$ has $2$ days. Decide whether each statement is true or false.
@@ -118,6 +124,8 @@ So statements a), b), c) are true; statement d) is false.
 
 ### Example 3. Building a frequency table from test scores
 
+Building a grouped table means choosing sensible class widths and counting carefully.
+
 :::example
 Test marks of $20$ students (out of $10$; nobody scored $10$):
 $$5.5;\ 6;\ 7.5;\ 8;\ 6.5;\ 7;\ 9;\ 5;\ 6;\ 7.5;\ 8.5;\ 6.5;\ 7;\ 8;\ 9.5;\ 7.5;\ 6;\ 8;\ 5.5;\ 7.$$
@@ -136,6 +144,8 @@ So the frequencies are $3, 5, 6, 4, 2$ and the relative frequencies are $15\%, 2
 :::
 
 ### Example 4. Comparing grouped estimates with actual journey times
+
+Comparing estimates with the actual values shows how good grouped estimates really are.
 
 :::example
 | Time (minutes) | $[0,10)$ | $[10,20)$ | $[20,30)$ | $[30,40)$ | $[40,50)$ |

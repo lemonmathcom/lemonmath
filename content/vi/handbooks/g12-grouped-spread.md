@@ -10,6 +10,8 @@ description: "Toán lớp 12 • Mẫu số liệu ghép nhóm: số đo độ p
 
 Hai mẫu điện thoại cùng có thời lượng pin trải từ nhóm 8–10 giờ đến nhóm 16–18 giờ. Nếu muốn pin dùng được ổn định giữa các máy, bạn chọn mẫu nào?
 
+Hai mẫu có cùng khoảng giá trị vẫn có thể khác nhau rất nhiều về độ ổn định. Cẩm nang này giúp bạn đo độ phân tán của số liệu ghép nhóm bằng khoảng biến thiên, khoảng tứ phân vị, phương sai và độ lệch chuẩn.
+
 ## Kiến thức cần nhớ
 
 :::definition Khoảng biến thiên
@@ -38,6 +40,8 @@ $$s^2=\frac{1}{n}\left(n_1x_1^2+n_2x_2^2+\cdots+n_kx_k^2\right)-\bar{x}^2.$$
 ## Bốn dạng toán và ví dụ
 
 ### Dạng 1. Khoảng biến thiên và khoảng tứ phân vị
+
+Bạn dùng dạng này khi cần một con số cho biết dữ liệu trải rộng đến đâu, và khoảng tứ phân vị ít bị giá trị bất thường làm lệch.
 
 :::example
 Số giờ tập thể dục mỗi tuần của $30$ học sinh được cho trong bảng.
@@ -85,6 +89,8 @@ Vậy các mệnh đề a), b), c) đúng; mệnh đề d) sai.
 
 ### Dạng 2. Phương sai và độ lệch chuẩn
 
+Phương sai và độ lệch chuẩn đo mức các giá trị lệch khỏi số trung bình, nên độ lệch chuẩn càng nhỏ thì dữ liệu càng ổn định.
+
 :::example
 Hai đơn vị giao hàng P và Q ghi lại thời gian giao (phút) của $40$ đơn hàng mỗi bên.
 
@@ -128,6 +134,8 @@ Vậy thời gian giao trung bình của mỗi đơn vị là $32{,}5$ phút; đ
 
 ### Dạng 3. Lớp 12A
 
+Bài lớp học là dịp luyện đọc bảng ghép nhóm và tính các số đo độ phân tán từ đầu đến cuối.
+
 :::example
 | Thời gian (phút) | $[0;10)$ | $[10;20)$ | $[20;30)$ | $[30;40)$ | $[40;50)$ |
 |---|---|---|---|---|---|
@@ -151,6 +159,8 @@ Vậy $R=50$ phút, $Q_1=15$, $Q_3=32{,}5$ và $\Delta_Q=32{,}5-15=17{,}5$ phút
 :::
 
 ### Dạng 4. Thời gian ngủ của học sinh
+
+Thời gian ngủ của học sinh là ví dụ gần gũi để so sánh độ phân tán của hai nhóm.
 
 :::example
 Thời gian ngủ mỗi đêm (giờ) của $40$ học sinh được ghép nhóm như sau. Tính $\bar{x}$, $s^2$ và $s$.

@@ -10,6 +10,8 @@ description: "Explore coordinate geometry in space with four worked examples and
 
 An aircraft climbs 10 m every second while travelling 80 m east and 60 m north. When it reaches 1,500 m above the runway, how far has it travelled horizontally in a straight line?
 
+The aircraft problem shows how neatly coordinates describe motion in space. This guide covers equations of planes, lines and spheres, and how to find angles in Oxyz.
+
 ## Key ideas
 
 :::definition Normal vector, pair of direction vectors
@@ -65,6 +67,8 @@ $$(x-a)^2+(y-b)^2+(z-c)^2=R^2.$$
 
 ### Example 1. Finding a plane from its intercepts
 
+Use this to find a plane from where it crosses the three axes.
+
 :::example
 A plane meets the axes $Ox$, $Oy$, $Oz$ at $(2, 0, 0)$, $(0, -3, 0)$, $(0, 0, 6)$ respectively. Write its Cartesian equation.
 
@@ -91,6 +95,8 @@ So the Cartesian equation of the plane is $3x-2y+z-6=0$.
 :::
 
 ### Example 2. Tracking an aircraft’s position above the ground
+
+A line in space needs a point and a direction vector, much like a set of directions.
 
 :::example
 An aeroplane takes off from the point $O(0, 0, 0)$ and flies in a straight line, moving by the vector $\vec{v}=(80, 60, 10)$ every second (unit: metre). When it reaches a height of $1500$ m, how many kilometres from $O$ is the point on the ground directly below it?
@@ -120,6 +126,8 @@ So when the aeroplane reaches a height of $1500$ m, the point on the ground dire
 
 ### Example 3. Finding the angle between two planes
 
+Angles in space come from vectors, so choose the right normal or direction vectors first.
+
 :::example
 Find the angle between the planes $(P): 2x-y+z-1=0$ and $(Q): x+y+2z+3=0$.
 
@@ -147,6 +155,8 @@ So the angle between the planes $(P)$ and $(Q)$ is $60^\circ$.
 :::
 
 ### Example 4. Finding a sphere from the endpoints of a diameter
+
+A sphere is fixed by its centre and radius, and the ends of a diameter give you both.
 
 :::example
 Write the equation of the sphere with diameter $AB$, where $A(2, -1, 3)$ and $B(0, 3, -1)$.

@@ -10,6 +10,8 @@ description: "Explore conditional probability with four worked examples and ten 
 
 In a hypothetical population, 2% of people have a condition. A test is positive for 90% of those with the condition and 4% of those without it. Among people who test positive, what proportion have the condition?
 
+The answer is usually much lower than people expect, and Bayes' theorem shows why. This guide moves from conditional probability to the law of total probability and Bayes' theorem.
+
 ## Key ideas
 
 :::definition Conditional probability
@@ -40,6 +42,8 @@ For a partition $B_1, \dots, B_n$: $P(B_i\mid A)=\dfrac{P(B_i)\cdot P(A\mid B_i)
 
 ### Example 1. How the first draw affects the second
 
+Use this when one draw changes what is left for the next, so the second probability depends on the first.
+
 :::example
 A box holds $4$ white balls and $6$ black balls. Two balls are drawn one after the other without replacement. Find the probability that both are black, and the probability that the second is white given that the first is black.
 
@@ -63,6 +67,8 @@ So the probability that both balls are black is $\dfrac13$, and the probability 
 :::
 
 ### Example 2. Which box did the ball come from?
+
+When a result could come from several sources, Bayes' theorem traces it back to the most likely one.
 
 :::example
 Box I holds $4$ red and $6$ blue balls; box II holds $7$ red and $3$ blue balls. A die is rolled: a $1$ or a $2$ chooses box I, anything else chooses box II; then one ball is drawn at random from the chosen box. Find the probability of a red ball and the probability that a red ball came from box I.
@@ -92,6 +98,8 @@ So the probability of a red ball is $\dfrac35$, and the probability that this re
 
 ### Example 3. Drawing twice without replacement
 
+Drawing without replacement is the classic example, because each draw changes the box.
+
 :::example
 A box holds $5$ red balls and $3$ blue balls. Two balls are drawn one after the other, without replacement. Find the probability that both are red, and the probability that the second is red given that the first is blue.
 
@@ -105,6 +113,8 @@ If the first ball is blue, the box has $5$ red and $2$ blue left, so $P(D_2\mid 
 :::
 
 ### Example 4. Tracing faulty products back to two machines
+
+Tracing faulty items back to two machines is Bayes' theorem in an everyday setting.
 
 :::example
 A workshop has two machines making the same item. Machine I makes $60\%$ of the items, with a defect rate of $2\%$; machine II makes $40\%$, with a defect rate of $5\%$. One item from the workshop is picked at random. Find the probability that it is defective.

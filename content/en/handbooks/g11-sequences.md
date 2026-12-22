@@ -10,6 +10,8 @@ description: "Explore sequences and progressions with four worked examples and t
 
 A cinema has 20 seats in the front row and two more seats in each successive row. Can you find the number of seats in the back row without counting every row in between?
 
+Spotting the pattern means you never have to count every row. This guide covers sequences, arithmetic and geometric progressions and their everyday uses.
+
 ## Key ideas
 
 :::definition Sequence
@@ -42,6 +44,8 @@ $$S_n=\dfrac{u_1\left(1-q^n\right)}{1-q}\quad(q\ne1),\qquad S_n=nu_1\quad(q=1).$
 
 ### Example 1. Counting seats in a cinema
 
+Use this to describe a sequence by a formula and count terms without listing them.
+
 :::example
 A cinema has $20$ seats in the first row, and each row after that has $2$ more seats than the row before. Let $a_n$ be the number of seats in row $n$. Find a formula for $a_n$. How many seats are in row $15$? Which row has $40$ seats?
 
@@ -70,6 +74,8 @@ So $a_n=18+2n$; row $15$ has $48$ seats; row $11$ has $40$ seats.
 
 ### Example 2. Adding an arithmetic sequence
 
+An arithmetic sequence adds the same amount at each step, and its sum pairs terms from both ends.
+
 :::example
 Find the sum $2+5+8+\dots+98$.
 
@@ -94,6 +100,8 @@ So $2+5+8+\dots+98=1650$.
 :::
 
 ### Example 3. Summing a geometric progression
+
+A geometric progression multiplies by the same amount each time, and its sum has a neat formula.
 
 :::example
 Find a) $5+10+20+\dots$ ($8$ terms); b) the sum of the first $5$ terms of the geometric progression with $u_1=9$ and $q=\dfrac13$.
@@ -120,6 +128,8 @@ So the sum of the first $5$ terms is $\dfrac{121}{9}$.
 :::
 
 ### Example 4. Generating terms from a formula
+
+Generating terms from a formula is the foundation, especially when the formula involves powers.
 
 :::example
 Let $(u_n)$ be the sequence with $u_n=\dfrac{2n-1}{n+1}$. Write down the first five terms.

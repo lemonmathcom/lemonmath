@@ -10,6 +10,8 @@ description: "Toán lớp 11 • Dãy số, cấp số cộng và cấp số nh�
 
 Với $u_n=\sin\dfrac{n\pi}{2}$, bạn sẽ tìm số hạng thứ $2027$ thế nào nếu chỉ được viết ra vài số hạng đầu?
 
+Chỉ cần nhận ra quy luật lặp lại, bạn sẽ không phải viết hết mọi số hạng. Cẩm nang này đi qua dãy số, cấp số cộng và cấp số nhân cùng những ứng dụng gần gũi của chúng.
+
 ## Kiến thức cần nhớ
 
 :::definition Dãy số
@@ -42,6 +44,8 @@ $$S_n=\dfrac{u_1\left(1-q^n\right)}{1-q}\quad(q\ne1),\qquad S_n=nu_1\quad(q=1).$
 
 ### Dạng 1. Dãy số
 
+Bạn dùng dạng này khi cần mô tả một dãy số bằng công thức và xét xem nó tăng hay giảm.
+
 :::example
 Một rạp chiếu phim có hàng ghế thứ nhất gồm $20$ ghế, mỗi hàng sau nhiều hơn hàng trước $2$ ghế. Gọi $a_n$ là số ghế ở hàng thứ $n$. Tìm công thức của $a_n$. Hàng thứ $15$ có bao nhiêu ghế? Hàng nào có $40$ ghế?
 
@@ -70,6 +74,8 @@ Vậy $a_n=18+2n$; hàng thứ $15$ có $48$ ghế; hàng thứ $11$ có $40$ gh
 
 ### Dạng 2. Cấp số cộng
 
+Cấp số cộng thêm cùng một số sau mỗi bước, nên số hạng thứ n chỉ cách số hạng đầu n trừ một bước.
+
 :::example
 Tính tổng $2+5+8+\dots+98$.
 
@@ -94,6 +100,8 @@ Vậy $2+5+8+\dots+98=1650$.
 :::
 
 ### Dạng 3. Cấp số nhân
+
+Cấp số nhân nhân cùng một số sau mỗi bước, và tổng của nó có công thức riêng rất gọn.
 
 :::example
 Tính a) $5+10+20+\dots$ ($8$ số hạng); b) tổng $5$ số hạng đầu của cấp số nhân có $u_1=9$ và $q=\dfrac13$.
@@ -120,6 +128,8 @@ Vậy tổng $5$ số hạng đầu là $\dfrac{121}{9}$.
 :::
 
 ### Dạng 4. Tính các số hạng từ công thức
+
+Tính số hạng từ công thức là bước nền, nhất là khi công thức có lũy thừa hay lượng giác.
 
 :::example
 Cho dãy số $(u_n)$ với $u_n=\dfrac{2n-1}{n+1}$. Viết năm số hạng đầu.

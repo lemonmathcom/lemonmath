@@ -10,6 +10,8 @@ description: "Toán lớp 11 • Quy tắc tính xác suất. Học qua 4 ví d�
 
 Hai chuyến giao hàng độc lập có xác suất đến đúng giờ lần lượt là $92\%$ và $85\%$. Khả năng có đúng một chuyến đến muộn là bao nhiêu?
 
+Để tính đúng, bạn cần biết khi nào cộng xác suất và khi nào nhân chúng. Cẩm nang này đi qua biến cố hợp, biến cố giao, biến cố độc lập cùng các công thức cộng và nhân xác suất.
+
 ## Kiến thức cần nhớ
 
 :::definition Biến cố hợp, biến cố giao, biến cố đối
@@ -56,6 +58,8 @@ Vì thế, nếu đã biết $A$ và $B$ độc lập, xác suất để **cả 
 
 ### Dạng 1. Biến cố hợp, biến cố giao, biến cố độc lập
 
+Bạn dùng dạng này khi cần phân biệt biến cố hợp, biến cố giao và nhận ra hai biến cố độc lập.
+
 :::example
 Xét tính đúng sai của các mệnh đề sau.
 
@@ -90,6 +94,8 @@ Vậy các mệnh đề a), c) đúng; các mệnh đề b), d) sai.
 
 ### Dạng 2. Công thức cộng xác suất
 
+Công thức cộng xác suất cần trừ đi phần chung, nếu không phần ấy sẽ bị đếm hai lần.
+
 :::example
 Tung một đồng xu cân đối ba lần. Tính xác suất có ít nhất một lần ra mặt ngửa.
 
@@ -112,6 +118,8 @@ Vậy xác suất để có ít nhất một lần ra mặt ngửa là $\dfrac78
 :::
 
 ### Dạng 3. Công thức nhân xác suất cho hai biến cố độc lập
+
+Công thức nhân chỉ dùng được khi hai biến cố thật sự độc lập, nên hãy kiểm tra điều ấy trước.
 
 :::example
 Một cầu thủ thực hiện hai cú sút độc lập. Xác suất ghi bàn ở cú thứ nhất là $0{,}75$, ở cú thứ hai là $0{,}6$. Tính xác suất cầu thủ ghi đúng một bàn.
@@ -138,6 +146,8 @@ Vậy xác suất cầu thủ ghi đúng một bàn là $0{,}45$.
 :::
 
 ### Dạng 4. Rút một lá bài
+
+Bộ bài là ví dụ quen thuộc để luyện nhận ra những biến cố chồng lên nhau.
 
 :::example
 Rút ngẫu nhiên một lá từ bộ bài tây $52$ lá. Gọi $A$: "rút được lá cơ" và $B$: "rút được lá K". Tính $P(A\cup B)$ và $P(A\cap B)$.

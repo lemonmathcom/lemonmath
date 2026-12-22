@@ -10,6 +10,8 @@ description: "Explore derivatives with four worked examples and ten practice que
 
 A ball thrown straight up reaches a height of $s(t)=20t-5t^2$ metres after $t$ seconds. Can you tell from this formula when the ball stops rising and starts to fall?
 
+Asking when the ball stops rising is really asking about a derivative. This guide moves from what a derivative means to the rules for finding one and the second derivative, so you can read the change hidden in each formula.
+
 ## Key ideas
 
 :::definition Derivative at a point
@@ -64,6 +66,8 @@ The unit of acceleration is m/s$^2$.
 
 ### Example 1. When does a derivative exist?
 
+Use this to decide where a derivative exists, which is about whether the graph has a sharp corner or a break.
+
 :::example
 Decide whether each statement is true or false:
 
@@ -100,6 +104,8 @@ So statements b), c) are true; statements a), d) are false.
 
 ### Example 2. Checking differentiation rules
 
+The rules let you differentiate quickly, as long as you spot products, quotients and composite functions correctly.
+
 :::example
 Decide whether each statement is true or false:
 
@@ -134,6 +140,8 @@ So statements b), c) are true; statements a), d) are false.
 
 ### Example 3. From height to velocity and acceleration
 
+Velocity is the derivative of height, and acceleration is the derivative of velocity.
+
 :::example
 Suppose a ball is thrown vertically and after $t$ seconds is at height $s(t)=20t-5t^2$ metres (hypothetical figures).
 
@@ -163,6 +171,8 @@ So a) $v(1)=10$ m/s and the acceleration is $-10$ m/s$^2$; b) after $2$ seconds 
 :::
 
 ### Example 4. Finding a derivative from first principles
+
+Working from first principles is slower, but it shows why the rules are true.
 
 :::example
 Calculate from the definition:

@@ -10,6 +10,8 @@ description: "Explore parallel lines and planes in space with four worked exampl
 
 Imagine slicing through a pyramid with a flat sheet of card. If you know one point on the cut and a direction the cut must follow, can you draw the line where the sheet meets a face?
 
+Drawing that line is the first real step into solid geometry. This guide introduces points, lines and planes in space and the ways they can be parallel.
+
 ## Key ideas
 
 :::theorem Three ways to determine a plane
@@ -47,6 +49,8 @@ Take a plane $(P)$ and a line $l$ that meets $(P)$. For every point $M$ in space
 
 ### Example 1. Where a line meets a plane
 
+Use this to find where a line meets a plane, and a clear diagram helps enormously.
+
 :::example
 The base of pyramid $S.ABCD$ is a convex quadrilateral. The lines $AB$ and $CD$ meet at $E$. Let $M$ lie strictly between $S$ and $D$. Find the point where the line $SC$ meets the plane $(MAB)$.
 
@@ -71,6 +75,8 @@ So the point where $SC$ meets $(MAB)$ is $N=SC\cap ME$.
 
 ### Example 2. Finding the line where two planes meet
 
+The line where two planes meet is found from two points they share.
+
 :::example
 Take a pyramid $S.ABCD$ whose base is a parallelogram $ABCD$. Find the line of intersection of $(SAD)$ and $(SBC)$.
 
@@ -88,6 +94,8 @@ Now look at the other plane. The same line $d$ is parallel to $BC$ and passes th
 :::
 
 ### Example 3. Proving a line is parallel to a plane
+
+To show a line is parallel to a plane, find a line inside the plane that is parallel to it.
 
 :::example
 Take a pyramid $S.ABCD$ whose base is a parallelogram $ABCD$. Let $M$ be the midpoint of $SC$ and $N$ the point where $SB$ meets $(ADM)$. Prove that $MN\parallel BC$ and that $N$ is the midpoint of $SB$.
@@ -108,6 +116,8 @@ Now focus on triangle $SBC$. The line through the midpoint $M$ of $SC$ parallel 
 :::
 
 ### Example 4. Counting the vertices, edges and faces of a prism
+
+Counting vertices, edges and faces of a prism is good practice in seeing a solid from all sides.
 
 :::example
 How many vertices, edges and faces does a prism whose base has $12$ sides have?

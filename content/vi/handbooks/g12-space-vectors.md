@@ -10,6 +10,8 @@ description: "Toán lớp 12 • Vectơ và hệ trục toạ độ trong không
 
 Một người kéo xe trượt bằng lực $\vec{F}=(10;5;-2)$ N. Xe dịch chuyển theo vectơ $\vec{d}=(3;4;0)$ m. Làm thế nào để tính góc giữa hướng kéo và hướng xe đi?
 
+Tích vô hướng của hai vectơ sẽ cho bạn góc ấy chỉ sau vài phép tính. Cẩm nang này đi từ vectơ trong không gian đến hệ trục toạ độ Oxyz và các phép toán vectơ theo toạ độ.
+
 ## Kiến thức cần nhớ
 
 :::definition Vectơ trong không gian
@@ -69,6 +71,8 @@ $$\cos(\vec{a}, \vec{b})=\frac{x_1x_2+y_1y_2+z_1z_2}{\sqrt{x_1^2+y_1^2+z_1^2}\cd
 
 ### Dạng 1. Vectơ và các phép toán trong không gian
 
+Bạn dùng dạng này khi các phép toán vectơ quen thuộc trong mặt phẳng được mở rộng sang không gian.
+
 :::example
 Cho tứ diện đều $ABCD$ cạnh $2$ (mọi cạnh bằng $2$, mọi mặt là tam giác đều). Tính $\overrightarrow{AB}\cdot\overrightarrow{AC}$ và chứng minh rằng $AB\perp CD$.
 
@@ -89,6 +93,8 @@ Vậy $AB\perp CD$.
 
 ### Dạng 2. Hệ trục toạ độ trong không gian
 
+Hệ trục Oxyz gán cho mỗi điểm ba toạ độ, và việc vẽ phác ba trục giúp bạn hình dung rõ hơn.
+
 :::example
 Cho $A(1; -2; 3)$ và $M(2; 0; 1)$. Tìm điểm $N$ sao cho $M$ là trung điểm của $AN$.
 
@@ -108,6 +114,8 @@ Vậy $N(3; 2; -1)$.
 :::
 
 ### Dạng 3. Biểu thức toạ độ của các phép toán vectơ
+
+Khi đã có toạ độ, mọi phép cộng, trừ, nhân với số và tích vô hướng đều tính theo từng thành phần.
 
 :::example
 Tìm $x$, $y$ để hai vectơ $\vec{a}=(1; x; 3)$ và $\vec{b}=(-2; 4; y)$ cùng phương.
@@ -135,6 +143,8 @@ Vậy $x=-2$ và $y=-6$.
 :::
 
 ### Dạng 4. Nhận ra vectơ bằng nhau trong hình hộp
+
+Trong hình hộp, các cạnh song song và bằng nhau cho bạn ngay những vectơ bằng nhau.
 
 :::example
 Cho hình hộp $ABCD.A'B'C'D'$. Kể tên các vectơ khác $\overrightarrow{AA'}$, bằng $\overrightarrow{AA'}$ và có điểm đầu, điểm cuối là đỉnh của hình hộp. Làm tương tự với các vectơ đối của $\overrightarrow{AB}$.
