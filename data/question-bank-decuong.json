@@ -3951,6 +3951,14 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "39fa9a705c0ce08558edd3208af4d14b93529b78"
+  },
+  "m7njkj": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kì II môn Toán 6 năm học 2023–2024 – Trường THCS Thị Trấn, Thường Tín, Hà Nội",
+   "source": "Trường THCS Thị Trấn, Thường Tín, Hà Nội",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "562ee28dd1166cc8f77ed25476fcc6017907f994"
   }
  },
  "questions": [
@@ -53984,6 +53992,90 @@
    "answer": "A",
    "solution": "Vì $M$ là trung điểm của $AB$ nên $AB=2MB=2\\cdot4{,}5=9\\,\\mathrm{cm}$.",
    "lesson": "g6/line-segments",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m7njkj",
+   "type": "mc",
+   "anchor": "de-01-cau-2",
+   "title": "Đề 01 · Câu 2",
+   "skill": "Phép cộng và phép trừ phân số",
+   "variant": false,
+   "prompt": "Số đối của phân số $\\frac{-2}{3}$ là số nào?",
+   "options": [
+    "$\\frac{3}{-2}$",
+    "$\\frac{-3}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{2}{-3}$"
+   ],
+   "answer": "C",
+   "solution": "Hai số đối nhau có tổng bằng $0$. Ta có $-\\frac{2}{3}+\\frac{2}{3}=0$.",
+   "lesson": "g6/g6-add-subtract-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m7njkj",
+   "type": "mc",
+   "anchor": "de-01-cau-4",
+   "title": "Đề 01 · Câu 4",
+   "skill": "Số thập phân. Tính toán với số thập phân",
+   "variant": false,
+   "prompt": "Số đối của $1{,}2$ là số nào?",
+   "options": [
+    "$-12$",
+    "$-1{,}2$",
+    "$-0{,}12$",
+    "$2{,}1$"
+   ],
+   "answer": "B",
+   "solution": "Ta có $1{,}2+(-1{,}2)=0$ nên số đối cần tìm là $-1{,}2$.",
+   "lesson": "g6/decimal-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m7njkj",
+   "type": "mc",
+   "anchor": "de-01-cau-6",
+   "title": "Đề 01 · Câu 6",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Với $b,d\\ne 0$, điều kiện nào bảo đảm $\\frac{a}{b}=\\frac{c}{d}$?",
+   "options": [
+    "$ac=bd$",
+    "$ad=bc$",
+    "$a+d=b+c$",
+    "$ab=cd$"
+   ],
+   "answer": "B",
+   "solution": "Hai phân số bằng nhau khi hai tích chéo bằng nhau, tức là $ad=bc$.",
+   "lesson": "g6/g6-equivalent-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "m7njkj",
+   "type": "mc",
+   "anchor": "de-02-cau-2",
+   "title": "Đề 02 · Câu 2",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Trong các cách viết sau, cách viết nào là phân số?",
+   "options": [
+    "$\\frac{21{,}7}{-20{,}7}$",
+    "$\\frac{7}{0}$",
+    "$\\frac{20}{7}$",
+    "$\\frac{-8{,}1}{15}$"
+   ],
+   "answer": "C",
+   "solution": "Chỉ có $\\frac{20}{7}$ có tử và mẫu là số nguyên với mẫu khác $0$.",
+   "lesson": "g6/g6-equivalent-fractions",
    "levels": [
     "TH"
    ]

@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53513,
+  "questionCount": 53517,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64179,6 +64179,13 @@
     "7d96822235d39ae4af81a5c6": {"source":"[[LM0]]Số nghịch đảo của [[LM1]] là số nào?[[LM2]]\n","en":"[[LM0]]What is the reciprocal of [[LM1]]?[[LM2]]\n"},
     "4b51216a9673992ba8337837": {"source":"[[LM0]]Đổi chỗ tử và mẫu, ta được [[LM1]].[[LM2]]\n","en":"[[LM0]]Interchanging the numerator and denominator gives [[LM1]].[[LM2]]\n"},
     "c9a68eb97ec485058dcb3bf5": {"source":"Đề chẵn · Câu [[LM0]]","en":"Even-numbered form · Question [[LM0]]"},
-    "a4f9bda055408b92ef6266b1": {"source":"[[LM0]]Cho [[LM1]] là trung điểm của đoạn thẳng [[LM2]], biết [[LM3]]. Độ dài đoạn [[LM4]] là bao nhiêu?[[LM5]]\n","en":"[[LM0]]Point [[LM1]] is the midpoint of segment [[LM2]], and [[LM3]]. What is the length of segment [[LM4]]?[[LM5]]\n"}
+    "a4f9bda055408b92ef6266b1": {"source":"[[LM0]]Cho [[LM1]] là trung điểm của đoạn thẳng [[LM2]], biết [[LM3]]. Độ dài đoạn [[LM4]] là bao nhiêu?[[LM5]]\n","en":"[[LM0]]Point [[LM1]] is the midpoint of segment [[LM2]], and [[LM3]]. What is the length of segment [[LM4]]?[[LM5]]\n"},
+    "dc2ddee7d66afea014fec7f5": {"source":"Đề kiểm tra giữa học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Thị Trấn, Thường Tín, Hà Nội","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester II, School Year [[LM1]]–[[LM2]] – Thị Trấn Lower Secondary School, Thường Tín, Hanoi"},
+    "9fc54303e42d99d8eccd4b99": {"source":"[[LM0]]Hai số đối nhau có tổng bằng [[LM1]]. Ta có [[LM2]].[[LM3]]\n","en":"[[LM0]]Opposite numbers add up to [[LM1]]. Here, [[LM2]].[[LM3]]\n"},
+    "e6689ef323a57dc42d242c90": {"source":"[[LM0]]Ta có [[LM1]] nên số đối cần tìm là [[LM2]].[[LM3]]\n","en":"[[LM0]]Since [[LM1]], the required opposite is [[LM2]].[[LM3]]\n"},
+    "07fd013c9b98dc0f36882e7f": {"source":"[[LM0]]Với [[LM1]], điều kiện nào bảo đảm [[LM2]]?[[LM3]]\n","en":"[[LM0]]Given [[LM1]], which condition guarantees that [[LM2]]?[[LM3]]\n"},
+    "5e024bded782617bd5d43009": {"source":"[[LM0]]Hai phân số bằng nhau khi hai tích chéo bằng nhau, tức là [[LM1]].[[LM2]]\n","en":"[[LM0]]Two fractions are equal if their cross products are equal, that is, [[LM1]].[[LM2]]\n"},
+    "94c965e7ff49ab8cb94e0a47": {"source":"[[LM0]]Trong các cách viết sau, cách viết nào là phân số?[[LM1]]\n","en":"[[LM0]]Which of the following expressions is a fraction?[[LM1]]\n"},
+    "2c165b8a8de3cb338a1d0a09": {"source":"[[LM0]]Chỉ có [[LM1]] có tử và mẫu là số nguyên với mẫu khác [[LM2]].[[LM3]]\n","en":"[[LM0]]Only [[LM1]] has an integer numerator and an integer denominator other than [[LM2]].[[LM3]]\n"}
   }
 }
