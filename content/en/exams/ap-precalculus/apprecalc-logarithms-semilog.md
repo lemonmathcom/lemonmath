@@ -147,6 +147,8 @@ If an answer looks wrong, check these five places first; most slips hide there.
 - extraneous solution | nghiệm ngoại lai
 :::
 
+Logarithms turn exponential relationships into straight lines that are easy to analyse. When reading a semi-log graph, notice which axis is logarithmic.
+
 ## Similar exercises
 
 **A question to start with.** Which operation would you undo first to recover the input?

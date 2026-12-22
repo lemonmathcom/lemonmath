@@ -143,6 +143,8 @@ After completing the square, expand your answer back in your head: it should giv
 - domain, range | tập xác định, tập giá trị
 :::
 
+Completing the square gives you the vertex, the line of symmetry and the maximum or minimum in a few lines. With composite and inverse functions, watch the domain so you do not miss a condition.
+
 ## Similar exercises
 
 :::exercise Minimum value from the completed square

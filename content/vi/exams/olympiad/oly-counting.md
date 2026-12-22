@@ -150,6 +150,8 @@ Nếu một công thức cho đáp số với $10$ người, hãy thử nó vớ
 - equally likely outcomes | các kết quả đồng khả năng
 :::
 
+Đếm là phần dễ mắc bẫy đếm thừa hay đếm thiếu nhất. Bạn thử với trường hợp nhỏ để kiểm tra cách đếm trước khi áp dụng cho số lớn.
+
 ## Bài tập tương tự
 
 :::exercise Sách trên giá

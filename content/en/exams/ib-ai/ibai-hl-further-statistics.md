@@ -135,6 +135,8 @@ So the estimate is $y\approx1.362$, answer **C**. Option D stops after two steps
 - step size | bước nhảy
 :::
 
+HL further statistics relies heavily on knowing when variables are independent. Write out your assumptions and conditions before using a formula.
+
 ## Similar exercises
 
 **A question to start with.** Which assumption about the variables helps you find the variance of their sum?

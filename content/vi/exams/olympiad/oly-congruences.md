@@ -120,6 +120,8 @@ Với số chính phương, thử $3$, $4$ hoặc $8$. Với lập phương, th�
 - last digit | chữ số tận cùng
 :::
 
+Đồng dư giúp bạn làm việc với số dư mà không cần tính những số khổng lồ. Bạn thử với vài số nhỏ trước để thấy quy luật lặp lại của số dư nhé.
+
 ## Bài tập tương tự
 
 :::exercise Bỏ đi các số 9

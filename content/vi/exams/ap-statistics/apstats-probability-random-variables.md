@@ -132,6 +132,8 @@ Số quả ném trúng trung bình là $np=7$, với độ lệch chuẩn $\sqrt
 - binomial distribution | phân phối nhị thức
 :::
 
+Xác suất trở nên dễ hơn nhiều khi bạn viết rõ từng biến cố bằng kí hiệu. Với biến ngẫu nhiên, bạn kiểm tra tổng các xác suất bằng một trước khi tính kì vọng.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Biến cố đối của “ít nhất một lần” là gì?

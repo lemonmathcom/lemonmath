@@ -136,6 +136,8 @@ When a rate is given by a formula on a calculator part, write the integral with 
 - antiderivative | nguyên hàm
 :::
 
+The Fundamental Theorem of Calculus links derivatives and integrals, and it is the heart of the course. When you read an integral in context, always ask what quantity it is accumulating.
+
 ## Similar exercises
 
 **A question to start with.** Which end of each interval sets the rectangle’s height?

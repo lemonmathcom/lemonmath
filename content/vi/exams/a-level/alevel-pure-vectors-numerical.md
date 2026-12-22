@@ -201,6 +201,8 @@ Gõ giá trị ban đầu rồi bấm "=". Sau đó gõ công thức bằng phí
 - giá trị ban đầu | starting value
 :::
 
+Vectơ cho bạn một cách gọn gàng để mô tả vị trí và hướng. Với phương pháp số, bạn ghi rõ từng lần lặp để thấy kết quả hội tụ ra sao.
+
 ## Bài tập tương tự
 
 :::exercise Vectơ đơn vị và vectơ có độ dài cho trước

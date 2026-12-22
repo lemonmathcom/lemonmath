@@ -126,6 +126,8 @@ Chiều cao học sinh trong một trường có phân phối chuẩn với trun
 - normal distribution, inverse normal | phân phối chuẩn, tra ngược phân phối chuẩn
 :::
 
+Thống kê và xác suất IB thường cho điểm phương pháp, nên bạn viết rõ phân bố và tham số. Máy tính GDC giúp tính nhanh, nhưng kí hiệu đúng mới giúp bạn được trọn điểm.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Từ trung bình cộng, làm sao tìm lại tổng của nhóm ban đầu?

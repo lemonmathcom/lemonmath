@@ -126,6 +126,8 @@ So $\overrightarrow{OM}=\tfrac12(\mathbf{a}+\mathbf{b})$ and $\overrightarrow{OP
 - collinear | thẳng hàng
 :::
 
+Describing a transformation needs every detail: the type, the centre or line, and the angle or factor. Include all of them and you will earn full marks.
+
 ## Similar exercises
 
 **A question to start with.** Which component of the vector changes the horizontal coordinate?

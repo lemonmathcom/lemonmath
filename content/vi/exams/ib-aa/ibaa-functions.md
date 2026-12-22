@@ -138,6 +138,8 @@ Giải $e^x=4-x^2$. [3 marks]
 - vertical / horizontal asymptote | tiệm cận đứng / ngang
 :::
 
+Hàm số là ngôn ngữ chung của cả chương trình IB AA. Khi biến đổi đồ thị, bạn làm từng phép một và kiểm tra lại bằng một điểm cụ thể.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Biểu thức trong dấu lôgarit phải có dấu gì?

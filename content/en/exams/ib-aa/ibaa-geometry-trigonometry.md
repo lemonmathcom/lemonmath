@@ -119,6 +119,8 @@ Many students slip on these, so it is worth pausing to check before you hand in 
 - angle of elevation, bearing | góc nâng, phương vị
 :::
 
+IB geometry and trigonometry often come with a real-life setting. Draw a clear diagram and label every known side and angle before choosing the sine or cosine rule.
+
 ## Similar exercises
 
 **A question to start with.** What power of the radius appears in the volume formula?

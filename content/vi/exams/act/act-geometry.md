@@ -146,6 +146,8 @@ Một hình phác nhanh và một lần kiểm tra lại đại lượng đề c
 - volume, cylinder, cone, sphere | thể tích, hình trụ, hình nón, hình cầu
 :::
 
+Câu hình học ACT thường ngắn và chỉ cần một hai kiến thức cốt lõi. Bạn vẽ lại hình và ghi số đo lên đó, lời giải thường hiện ra ngay.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Cạnh cần tìm nằm ở đâu so với góc vuông?

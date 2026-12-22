@@ -122,6 +122,8 @@ segment: (50, 0) (50, 0.2)
 - median / quartile / interquartile range | trung vị / tứ phân vị / khoảng tứ phân vị
 :::
 
+Xác suất và thống kê IGCSE thường cho bạn dữ liệu trong bảng hay sơ đồ. Bạn đọc kĩ đề có hoàn lại hay không, và kiểm tra tổng xác suất ở mỗi nhánh bằng một.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Đổi chỗ hai số chấm khác nhau có tạo ra một kết quả khác không?

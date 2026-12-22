@@ -110,6 +110,8 @@ Với câu đố có nhiều người và nhiều câu nói, hãy kẻ một b�
 - worst case | trường hợp xấu nhất
 :::
 
+Bài logic không cần công thức, chỉ cần lập luận cẩn thận từng bước. Bạn thử giả sử một điều rồi xem nó dẫn tới đâu, mâu thuẫn chính là manh mối quý.
+
 ## Bài tập tương tự
 
 :::exercise Hai người trên đảo

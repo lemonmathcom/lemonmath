@@ -132,6 +132,8 @@ Back to the opening question: to turn a repeating pattern into a formula, you ne
 - vertical asymptote | tiệm cận đứng
 :::
 
+Sinusoidal models appear everywhere, from tides to yearly temperatures. Read the amplitude, period and midline from the data and you nearly have the model.
+
 ## Similar exercises
 
 **A question to start with.** Which coordinate on the unit circle represents cosine?

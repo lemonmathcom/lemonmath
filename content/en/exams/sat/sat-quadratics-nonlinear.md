@@ -134,6 +134,8 @@ Let Desmos do the heavy lifting, and use it to check your answers. Type `y=-16x^
 - maximum / minimum value | giá trị lớn nhất / nhỏ nhất
 :::
 
+Quadratics come in three forms, and each gives you different information about the graph. With radical equations, check your solutions to remove extraneous ones.
+
 ## Similar exercises
 
 **A question to start with.** When does the squared expression vanish?

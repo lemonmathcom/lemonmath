@@ -126,6 +126,8 @@ The estimate is $9.0\text{ m}^2$, answer **B**. Option A forgets to double the i
 - trapezoidal rule | quy tắc hình thang
 :::
 
+Applied calculus focuses on what derivatives and integrals mean in real situations. Always include units and interpret your result in words.
+
 ## Similar exercises
 
 **A question to start with.** Which term disappears when you differentiate?

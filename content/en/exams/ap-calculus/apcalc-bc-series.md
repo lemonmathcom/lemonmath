@@ -124,6 +124,8 @@ At $x=5$: $\displaystyle\sum\frac1n$, the harmonic series, diverges. At $x=-1$: 
 - radius / interval of convergence | bán kính / khoảng hội tụ
 :::
 
+Series is the part of BC many students find hardest, but each convergence test has its own signs. Remember to test the endpoints separately when finding the interval of convergence.
+
 ## Similar exercises
 
 **A question to start with.** What exponent appears in each denominator?

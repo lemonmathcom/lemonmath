@@ -139,6 +139,8 @@ Một bác nông dân có $600$ mét lưới để rào một mảnh đất hìn
 - bài toán tối ưu | optimization
 :::
 
+Đạo hàm bậc nhất và bậc hai cho bạn biết gần như mọi điều về hình dạng đồ thị. Trong bài tự luận, bạn nhớ nêu lí do bằng lời, chẳng hạn f' đổi dấu từ dương sang âm.
+
 ## Bài tập tương tự
 
 :::exercise Trắc nghiệm

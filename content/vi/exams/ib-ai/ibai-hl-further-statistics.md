@@ -135,6 +135,8 @@ Vậy ước lượng là $y\approx1{,}362$, chọn đáp án **C**. Phương á
 - step size | bước nhảy
 :::
 
+Thống kê nâng cao HL dựa nhiều vào việc hiểu khi nào các biến độc lập với nhau. Bạn viết rõ giả thiết và điều kiện trước khi dùng công thức nhé.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Để tính phương sai của tổng, bạn cần dùng giả thiết nào về hai biến?

@@ -132,6 +132,8 @@ Her mean number of successful shots is $np=7$, with standard deviation $\sqrt{10
 - binomial distribution | phân phối nhị thức
 :::
 
+Probability gets much easier when you write each event clearly in notation. With random variables, check that the probabilities add up to one before finding the expected value.
+
 ## Similar exercises
 
 **A question to start with.** What is the complement of “at least once”?

@@ -133,6 +133,8 @@ point: (3.732, 0) "3,73" above-right
 - $n$th term | số hạng thứ $n$
 :::
 
+Đại số và đồ thị chiếm nhiều điểm trong đề IGCSE Extended. Bạn trình bày đủ các bước biến đổi, vì giám khảo chấm điểm phương pháp ở từng dòng.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hai số nào có tổng bằng hệ số giữa và tích bằng hệ số đầu nhân hệ số cuối?

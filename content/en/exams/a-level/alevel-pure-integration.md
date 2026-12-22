@@ -233,6 +233,8 @@ A scientific calculator can evaluate definite integrals numerically. After findi
 - separating the variables | tách biến
 :::
 
+Integration asks you to recognise the form before you start calculating. Do not forget the constant of integration or the limits, because they are the easiest things to miss.
+
 ## Similar exercises
 
 :::exercise A definite integral with powers

@@ -112,6 +112,8 @@ Có một cách kiểm tra nhanh để biết đáp số có hợp lí không. $
 - tỉ lệ bản đồ | scale
 :::
 
+Tỉ số, phần trăm và đổi đơn vị là những kĩ năng bạn dùng cả trong đời sống lẫn đề thi. Bạn viết đơn vị bên cạnh mỗi con số để phép đổi luôn đúng hướng.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Cả khoản tiền ứng với bao nhiêu phần bằng nhau?

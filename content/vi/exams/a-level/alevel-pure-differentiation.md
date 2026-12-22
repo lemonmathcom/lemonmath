@@ -233,6 +233,8 @@ Nhiều máy tính khoa học tính được hệ số góc của hàm số tạ
 - phương trình tham số | parametric equations
 :::
 
+Đạo hàm là công cụ bạn sẽ dùng xuyên suốt phần Pure, từ tìm cực trị đến tốc độ biến thiên liên quan. Mỗi khi viết một bước, bạn tự hỏi đã dùng quy tắc nào để giám khảo dễ theo dõi.
+
 ## Bài tập tương tự
 
 :::exercise Đạo hàm bằng định nghĩa

@@ -134,6 +134,8 @@ Desmos làm giúp bạn phần việc nặng nhất, nên hãy dùng nó để k
 - giá trị lớn nhất / nhỏ nhất | maximum / minimum value
 :::
 
+Hàm bậc hai có ba dạng, mỗi dạng cho bạn một thông tin riêng về đồ thị. Với phương trình chứa căn, bạn nhớ thử lại nghiệm để loại nghiệm ngoại lai.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Bình phương trong ngoặc bằng không khi nào?

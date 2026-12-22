@@ -149,6 +149,8 @@ Khi chưa thấy hướng đi, hãy thử kẻ một đường chéo, một đư
 - circumference | chu vi đường tròn
 :::
 
+Hình học thi đấu thường chỉ cần vài công cụ quen thuộc dùng thật khéo. Bạn vẽ hình lớn, rõ ràng và tìm những tam giác vuông hay tam giác cân ẩn trong đó.
+
 ## Bài tập tương tự
 
 :::exercise Đa giác đều có góc 150 độ

@@ -147,6 +147,8 @@ Before you choose an answer, pause for a moment and check these five points.
 - expected value | giá trị kì vọng
 :::
 
+ACT statistics and probability questions are usually direct and just need careful reading of tables and charts. Check whether the question wants the mean, median or mode before calculating.
+
 ## Similar exercises
 
 **A question to start with.** Once sorted, which two values are in the middle?

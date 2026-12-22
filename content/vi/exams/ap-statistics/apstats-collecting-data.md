@@ -144,6 +144,8 @@ Vậy ta kết luận được rằng học trong yên lặng làm điểm cao h
 - randomized block / matched pairs | khối ngẫu nhiên / cặp ghép
 :::
 
+Cách thu thập dữ liệu quyết định bạn được phép kết luận đến đâu. Chỉ thí nghiệm ngẫu nhiên mới cho phép nói về nguyên nhân, còn mẫu ngẫu nhiên mới cho phép khái quát lên tổng thể.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Sau lượt chọn đầu tiên, khoảng cách giữa các lượt chọn có đổi không?

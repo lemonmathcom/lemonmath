@@ -120,6 +120,8 @@ When you meet a long sum, work out a few small cases: $1$, $1+3$, $1+3+5$ give $
 - completing the square | thêm bớt để được bình phương
 :::
 
+Competition algebra often rewards spotting an identity or a hidden pattern. When a calculation looks too heavy, pause and look for another way to see it.
+
 ## Similar exercises
 
 :::exercise A difference of two squares

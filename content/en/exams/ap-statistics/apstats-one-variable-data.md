@@ -127,6 +127,8 @@ If you remember one thing, remember this: every number needs its units and its c
 - five-number summary | bộ năm số tóm tắt
 :::
 
+When you describe a distribution, mention shape, centre, spread and unusual values. Writing in the context of the data makes your answer complete.
+
 ## Similar exercises
 
 **A question to start with.** After setting aside the median, which values remain in each half?

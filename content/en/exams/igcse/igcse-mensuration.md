@@ -138,6 +138,8 @@ Now back to the tank. Its volume is $\pi\times0.5^2\times1.2=0.3\pi\approx0.942\
 - capacity | dung tích
 :::
 
+Mensuration questions are not hard in concept, but units and rounding cause mistakes. Keep full values in your calculator until the last step and write the units in full.
+
 ## Similar exercises
 
 **A question to start with.** What quantity results from dividing the area by pi?

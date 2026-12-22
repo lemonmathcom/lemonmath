@@ -120,6 +120,8 @@ D. $2\pi$
 - cardioid | đường hình tim
 :::
 
+Parametric and polar functions extend what you already know about derivatives and integrals. Keep clear which variable depends on which to avoid mix-ups.
+
 ## Similar exercises
 
 **A question to start with.** Which parameter do both coordinates depend on?

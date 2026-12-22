@@ -123,6 +123,8 @@ So $t\approx2.20$ and the P-value is about $0.032$, answer **C**. Option B gives
 - normal/large sample condition | điều kiện chuẩn / mẫu lớn
 :::
 
+Inference for means follows the same steps as for proportions, just with the t distribution. Check the conditions first and state your conclusion in context.
+
 ## Similar exercises
 
 **A question to start with.** Is the given standard deviation for the sample or the population?

@@ -126,6 +126,8 @@ Vậy $\overrightarrow{OM}=\tfrac12(\mathbf{a}+\mathbf{b})$ và $\overrightarrow
 - collinear | thẳng hàng
 :::
 
+Mô tả một phép biến hình cần đủ mọi thông tin: loại phép, tâm hay trục, góc hay hệ số. Bạn viết đủ các yếu tố ấy là đã được trọn điểm cho câu hỏi.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Thành phần nào của vectơ làm thay đổi hoành độ?

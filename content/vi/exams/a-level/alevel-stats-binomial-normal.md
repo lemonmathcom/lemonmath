@@ -120,6 +120,8 @@ Phần lớn máy tính dùng ở A-level có sẵn chức năng tính xác su�
 - mô hình, giả thiết | model, assumption
 :::
 
+Chọn đúng phân bố là bước quyết định trong mỗi bài thống kê. Bạn viết rõ phân bố và các tham số trước khi bấm máy, như vậy giám khảo thấy được cách nghĩ của bạn.
+
 ## Bài tập tương tự
 
 :::exercise Một xác suất nhị thức

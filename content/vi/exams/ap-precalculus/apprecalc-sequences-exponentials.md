@@ -120,6 +120,8 @@ Vậy phần dư là $1{,}6$ cm và mô hình ước lượng thấp hơn thực
 - model | mô hình
 :::
 
+Cấp số cộng đi với mô hình tuyến tính, còn cấp số nhân đi với mô hình mũ. Nhận ra sự tương ứng này, bạn sẽ chọn mô hình phù hợp cho dữ liệu rất nhanh.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Từ số hạng đầu đến số hạng cần tìm có mấy lần nhân?

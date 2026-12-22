@@ -126,6 +126,8 @@ Desmos is a quick way to check an answer. Type `y=24000(0.85)^x` and click the c
 - depreciation | khấu hao, mất giá
 :::
 
+SAT exponential questions often involve interest, population or half-life. Read the multiplier in the formula to see at once how many percent the quantity grows or shrinks.
+
 ## Similar exercises
 
 **A question to start with.** Which time represents the starting value?

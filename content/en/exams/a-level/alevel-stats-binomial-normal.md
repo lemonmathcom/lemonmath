@@ -120,6 +120,8 @@ Most A-level calculators have binomial and normal functions. Use them, but write
 - model, assumption | mô hình, giả thiết
 :::
 
+Choosing the right distribution is the deciding step in every statistics question. Write the distribution and its parameters before using your calculator so the examiner can see your reasoning.
+
 ## Similar exercises
 
 :::exercise A binomial probability

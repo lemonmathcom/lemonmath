@@ -116,6 +116,8 @@ Vậy cây gồm $AC$, $CD$, $AB$, $DE$ với tổng trọng số $2+3+4+6=15$, 
 - travelling salesman problem | bài toán người bán hàng
 :::
 
+Ma trận và lí thuyết đồ thị giúp giải những bài toán mạng lưới rất gần với đời sống. Bạn vẽ đồ thị ra giấy để nhìn rõ cấu trúc trước khi tính toán.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Muốn tìm phần tử trên cùng bên trái, bạn ghép hàng nào với cột nào?

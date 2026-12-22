@@ -122,6 +122,8 @@ Nếu bạn từng mắc những lỗi này thì cũng đừng lo: rất nhiều
 - điểm góc / điểm lùi | corner / cusp
 :::
 
+Các quy tắc tính đạo hàm sẽ theo bạn suốt cả khoá AP Calculus. Bạn luyện đến mức thành phản xạ, đặc biệt là dấu trừ trong đạo hàm của cos.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Giới hạn này khớp với định nghĩa đạo hàm của hàm số nào?

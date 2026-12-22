@@ -142,6 +142,8 @@ Khi tìm được một quy tắc, hãy thử nó với một số đủ nhỏ �
 - last digit | chữ số tận cùng
 :::
 
+Số học thi đấu thường bắt đầu từ việc phân tích ra thừa số nguyên tố hay xét chữ số tận cùng. Bạn thử vài trường hợp nhỏ để thấy quy luật trước khi chứng minh tổng quát.
+
 ## Bài tập tương tự
 
 :::exercise Số ước của 2025

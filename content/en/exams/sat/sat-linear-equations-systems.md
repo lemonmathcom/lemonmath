@@ -152,6 +152,8 @@ Desmos gives you a way to check by eye. Type both equations of a system exactly 
 - student-produced response | câu tự điền đáp số
 :::
 
+Linear equations and systems belong to the Algebra domain, which has more SAT questions than any other. Practise until you solve them quickly and reliably, and you will save time for harder questions.
+
 ## Similar exercises
 
 **A question to start with.** How many terms does the outside factor multiply?

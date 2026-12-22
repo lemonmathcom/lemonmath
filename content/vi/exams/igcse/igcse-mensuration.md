@@ -138,6 +138,8 @@ Giờ quay lại chiếc bồn nước. Thể tích của nó là $\pi\times0{,}
 - capacity | dung tích
 :::
 
+Bài đo lường không khó về ý tưởng, nhưng dễ sai ở đơn vị và làm tròn. Bạn giữ nguyên số trong máy đến bước cuối và ghi đơn vị đầy đủ nhé.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Chia diện tích cho số pi thì thu được đại lượng nào?

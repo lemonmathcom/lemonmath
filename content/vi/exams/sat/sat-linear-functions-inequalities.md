@@ -159,6 +159,8 @@ Desmos vẽ giúp bạn miền nghiệm. Gõ một bất phương trình như `4
 - ít nhất / nhiều nhất | at least / at most
 :::
 
+Hệ số góc và tung độ gốc thường có ý nghĩa thực tế trong đề SAT. Bạn diễn giải chúng bằng lời để chắc mình hiểu đúng câu hỏi.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Đi từ điểm này đến điểm kia, hoành độ thay đổi bao nhiêu?

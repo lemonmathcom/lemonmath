@@ -112,6 +112,8 @@ Here is a quick way to check whether an answer is sensible. $10\%$ of a number i
 - scale | tỉ lệ bản đồ
 :::
 
+Ratios, percentages and unit conversions are skills you use in life as well as in the exam. Write units next to each number so your conversions always go the right way.
+
 ## Similar exercises
 
 **A question to start with.** How many equal parts represent the whole sum?

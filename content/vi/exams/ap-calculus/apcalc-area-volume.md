@@ -111,6 +111,8 @@ Tính độ dài của $y=\dfrac23x^{3/2}$ với $0\le x\le3$.
 - arc length | độ dài cung
 :::
 
+Diện tích và thể tích bằng tích phân bắt đầu từ một lát cắt mỏng. Bạn vẽ hình và chọn đúng biến tích phân trước, phần tính toán sẽ nhẹ nhàng hơn nhiều.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Tích phân cần chia cho độ dài nào để được giá trị trung bình?

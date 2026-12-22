@@ -140,6 +140,8 @@ Type the original expression as a `y=` line and each option as another `y=` line
 - rational expression | phân thức
 :::
 
+Equivalent expressions check how confidently you handle algebra. When unsure, substitute a small value into both expressions and compare.
+
 ## Similar exercises
 
 **A question to start with.** Which factors does the outer power apply to?

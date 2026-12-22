@@ -119,6 +119,8 @@ Chứng tỏ mệnh đề "$n^2+n+41$ là số nguyên tố với mọi số ngu
 - counterexample | phản ví dụ
 :::
 
+Số phức và chứng minh quy nạp đòi hỏi lập luận chặt chẽ ở từng bước. Bạn viết rõ bước cơ sở, giả thiết quy nạp và kết luận để bài chứng minh trọn vẹn.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Số phức nào liên hợp với mẫu số?

@@ -144,6 +144,8 @@ Câu hỏi đầu bài là liệu số giờ ôn có giúp ta đoán được xu
 - lurking variable | biến ẩn
 :::
 
+Đường hồi quy giúp dự đoán, nhưng tương quan không có nghĩa là nhân quả. Bạn luôn diễn giải hệ số góc và tung độ gốc bằng lời trong ngữ cảnh của dữ liệu.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Tuổi xe tăng một năm thì giá dự đoán thay đổi theo chiều nào?

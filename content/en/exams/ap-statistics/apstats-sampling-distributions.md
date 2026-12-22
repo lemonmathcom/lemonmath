@@ -116,6 +116,8 @@ So $z=\dfrac{53-50}{2}=1.5$ and $P(\bar x>53)=P(Z>1.5)\approx0.0668$.
 - central limit theorem | định lí giới hạn trung tâm
 :::
 
+A sampling distribution shows how a statistic varies from sample to sample, and it is the foundation of all inference. Keep the distribution of the data separate from the distribution of the sample statistic.
+
 ## Similar exercises
 
 **A question to start with.** How many standard deviations from the mean are the endpoints?

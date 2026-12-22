@@ -90,6 +90,8 @@ Before you move on, try substituting one point back into your equation. A sign s
 - perpendicular distance | khoảng cách (theo đường vuông góc)
 :::
 
+Vectors give you one consistent way to work with lines and planes in space. Label direction vectors and normal vectors clearly to avoid mixing them up.
+
 ## Similar exercises
 
 **A question to start with.** What is the dot product of perpendicular vectors?

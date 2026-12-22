@@ -126,6 +126,8 @@ The heights of students in a school are normally distributed with mean $170$ cm 
 - normal distribution, inverse normal | phân phối chuẩn, tra ngược phân phối chuẩn
 :::
 
+IB statistics and probability often award method marks, so write the distribution and its parameters clearly. Your GDC speeds up the calculation, but correct notation earns the full marks.
+
 ## Similar exercises
 
 **A question to start with.** How can you recover the original total from the mean?

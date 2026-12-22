@@ -138,6 +138,8 @@ When a list is long, let Desmos do the arithmetic. Type a list such as `L=[3,9,4
 - margin of error | biên sai số
 :::
 
+SAT statistics questions often just need careful reading of a table or chart. Notice how an outlier affects the mean and the median.
+
 ## Similar exercises
 
 **A question to start with.** How can you use the mean to recover the total?

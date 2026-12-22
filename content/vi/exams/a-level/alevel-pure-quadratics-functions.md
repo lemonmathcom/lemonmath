@@ -143,6 +143,8 @@ Sau khi đưa về bình phương đúng, hãy nhẩm khai triển ngược lạ
 - tập xác định, tập giá trị | domain, range
 :::
 
+Đưa về bình phương đúng cho bạn đỉnh, trục đối xứng và giá trị lớn nhất hay nhỏ nhất chỉ trong vài dòng. Với hàm hợp và hàm ngược, bạn để ý tập xác định để không bỏ sót điều kiện.
+
 ## Bài tập tương tự
 
 :::exercise Giá trị nhỏ nhất từ dạng bình phương đúng

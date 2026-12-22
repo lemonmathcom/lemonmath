@@ -133,6 +133,8 @@ point: (3.732, 0) "3.73" above-right
 - $n$th term | số hạng thứ $n$
 :::
 
+Algebra and graphs carry many marks in IGCSE Extended papers. Show every step of your working, because examiners award method marks line by line.
+
 ## Similar exercises
 
 **A question to start with.** Which pair adds to the middle coefficient and multiplies to the product of the outer coefficients?

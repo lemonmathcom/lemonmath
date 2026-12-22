@@ -202,6 +202,8 @@ Sau khi phân tích đa thức bậc ba, bạn hãy nhẩm khai triển và so h
 - tách thành phân thức đơn giản | partial fractions
 :::
 
+Một chứng minh tốt chỉ cần mỗi bước đều có lí do rõ ràng. Khi làm việc với đa thức, định lí nhân tử thường là chìa khóa mở ra cả bài.
+
 ## Bài tập tương tự
 
 :::exercise Chứng minh trực tiếp và phản ví dụ

@@ -139,6 +139,8 @@ Do not worry if you have fallen into some of these traps; many students do. Befo
 - optimization | bài toán tối ưu
 :::
 
+The first and second derivatives tell you almost everything about the shape of a graph. In free-response answers, give your reason in words, such as f' changing from positive to negative.
+
 ## Similar exercises
 
 :::exercise Multiple choice

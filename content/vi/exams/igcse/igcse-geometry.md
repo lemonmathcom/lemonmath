@@ -128,6 +128,8 @@ Vậy $PT=12$ cm (tangent $\perp$ radius).
 - alternate segment theorem | định lí góc tạo bởi tiếp tuyến và dây cung
 :::
 
+Định lí đường tròn là phần hay gặp trong đề IGCSE, và mỗi bước đều cần một lí do. Bạn tập viết lí do ngắn gọn bằng tiếng Anh chuẩn để quen với cách chấm.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Từ một đỉnh, bạn chia được lục giác lồi thành mấy tam giác?

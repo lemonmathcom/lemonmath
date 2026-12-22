@@ -132,6 +132,8 @@ Trong phần lớn bất đẳng thức Olympic, dấu bằng xảy ra khi các 
 - least value | giá trị nhỏ nhất
 :::
 
+Bất đẳng thức đòi hỏi bạn tìm cả giá trị nhỏ nhất lẫn lúc dấu bằng xảy ra. Chỉ khi chỉ ra được dấu bằng, lời giải của bạn mới thật sự trọn vẹn.
+
 ## Bài tập tương tự
 
 :::exercise Một bình phương trá hình

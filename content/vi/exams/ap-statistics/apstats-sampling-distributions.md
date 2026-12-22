@@ -118,6 +118,8 @@ Vậy xác suất cần tìm xấp xỉ $0{,}0668$.
 - central limit theorem | định lí giới hạn trung tâm
 :::
 
+Phân phối mẫu cho biết một thống kê dao động thế nào giữa các mẫu, và đó là nền móng của mọi suy luận. Bạn phân biệt rõ phân phối của dữ liệu với phân phối của thống kê mẫu nhé.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hai đầu khoảng cách trung bình bao nhiêu độ lệch chuẩn?

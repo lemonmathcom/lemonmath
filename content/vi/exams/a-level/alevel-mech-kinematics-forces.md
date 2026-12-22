@@ -163,6 +163,8 @@ Mở đầu mỗi bài chuyển động, hãy viết $s=$, $u=$, $v=$, $a=$, $t=
 - ròng rọc nhẵn, các vật nối với nhau | smooth pulley, connected particles
 :::
 
+Phần lớn bài cơ học trở nên rõ ràng ngay khi bạn vẽ một sơ đồ lực đầy đủ. Bạn chọn chiều dương trước, rồi để các phương trình chuyển động làm phần việc còn lại.
+
 ## Bài tập tương tự
 
 :::exercise Đoàn tàu hãm phanh

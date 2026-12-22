@@ -254,6 +254,8 @@ Many calculators have a $\Sigma$ key: type $\displaystyle\sum_{r=1}^{40}(3r+2)$ 
 - range of validity | khoảng giá trị để khai triển đúng
 :::
 
+Arithmetic and geometric sequences and the binomial expansion are all about spotting the pattern. For rational n, remember to state the range of x for which the expansion is valid.
+
 ## Similar exercises
 
 :::exercise A sigma sum and a target

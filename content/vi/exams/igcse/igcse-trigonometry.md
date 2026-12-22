@@ -133,6 +133,8 @@ Một câu hỏi không gian thực ra là câu hỏi phẳng được ngụy tr
 - line and plane | đường thẳng và mặt phẳng
 :::
 
+Lượng giác IGCSE xoay quanh SOHCAHTOA và hai định lí sin, côsin. Bạn xác định cạnh đối, cạnh kề và cạnh huyền trước khi chọn tỉ số nhé.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Cạnh cần tính nằm đối diện hay kề với góc đã biết?

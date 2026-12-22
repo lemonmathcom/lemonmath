@@ -117,6 +117,8 @@ Don't worry if you trip over a few of these the first time. Keep hold of the que
 - distance traveled | quãng đường đi được
 :::
 
+Calculus is the largest topic in IB AA, and the differentiation rules are everyday tools. Practise spotting when to use the product, quotient or chain rule so your work flows.
+
 ## Similar exercises
 
 **A question to start with.** Which function acts as the denominator in the quotient rule?

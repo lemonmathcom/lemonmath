@@ -216,6 +216,8 @@ On the calculator papers, check that your calculator is in **degrees** (a small 
 - collinear | thẳng hàng
 :::
 
+GCSE geometry often asks you to give a reason for each angle you find. Practise writing reasons in standard wording, such as "angles on a straight line add to 180°".
+
 ## Similar exercises
 
 :::exercise

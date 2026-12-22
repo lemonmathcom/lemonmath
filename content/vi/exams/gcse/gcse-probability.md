@@ -228,6 +228,8 @@ Trên sơ đồ cây, các xác suất trên mỗi cặp nhánh xuất phát t�
 - bảng hai chiều | two-way table
 :::
 
+Sơ đồ cây và biểu đồ Venn giúp bạn sắp xếp mọi khả năng một cách rõ ràng. Bạn để ý đề là có hoàn lại hay không hoàn lại, vì điều đó thay đổi các xác suất ở nhánh sau.
+
 ## Bài tập tương tự
 
 :::exercise

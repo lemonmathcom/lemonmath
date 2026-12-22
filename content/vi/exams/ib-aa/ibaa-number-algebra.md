@@ -130,6 +130,8 @@ Hãy để ý ba phần: gọi tên đối tượng bằng đại số, rút g�
 - deductive proof | chứng minh suy diễn
 :::
 
+Cấp số, logarit và khai triển nhị thức là nền móng cho nhiều phần khác của IB AA. Bạn luyện đến khi các công thức trong booklet trở nên quen thuộc và dễ tra.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Từ số hạng đầu đến số hạng kế tiếp, bạn cộng thêm bao nhiêu?

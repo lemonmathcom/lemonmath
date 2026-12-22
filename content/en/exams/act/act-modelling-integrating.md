@@ -142,6 +142,8 @@ When in doubt, ask: which quantity is the question after, and have I reached it?
 - interpret | giải thích ý nghĩa
 :::
 
+ACT integrating questions check whether you can link several skills in a real situation. Read the final question first, then look only for the information you actually need.
+
 ## Similar exercises
 
 **A question to start with.** What would a month with no calls cost?

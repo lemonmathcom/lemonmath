@@ -142,6 +142,8 @@ When you find a rule, test it on a number small enough to check by hand. For exa
 - last digit | chữ số tận cùng
 :::
 
+Competition number theory often starts with prime factorisation or the last digit. Try a few small cases to see the pattern before proving it in general.
+
 ## Similar exercises
 
 :::exercise Divisors of 2025

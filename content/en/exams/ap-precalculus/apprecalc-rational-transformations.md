@@ -141,6 +141,8 @@ So the intensity at $4$ m is $50$ units, answer **C**. Doubling the distance div
 - model | mô hình
 :::
 
+Rational functions have special features such as asymptotes and holes, each with its own cause. Factorise the numerator and denominator first, and everything becomes clearer.
+
 ## Similar exercises
 
 **A question to start with.** Which denominator factors survive cancellation?

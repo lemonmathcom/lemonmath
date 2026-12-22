@@ -120,6 +120,8 @@ Khi gặp một tổng dài, hãy tính vài trường hợp nhỏ: $1$, $1+3$, 
 - completing the square | thêm bớt để được bình phương
 :::
 
+Đại số thi đấu thường thưởng cho người nhận ra một hằng đẳng thức hay một quy luật ẩn. Khi gặp phép tính quá cồng kềnh, bạn thử dừng lại và tìm một cách nhìn khác.
+
 ## Bài tập tương tự
 
 :::exercise Hiệu hai bình phương

@@ -116,6 +116,8 @@ Một hình vẽ phác vẫn đáng vài giây bỏ ra. Nó không cần chính 
 - simultaneous equations | hệ phương trình
 :::
 
+Hình học toạ độ chỉ cần vài công thức về hệ số góc, trung điểm và độ dài. Bạn vẽ phác các điểm lên trục toạ độ để kiểm tra kết quả có hợp lí không.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Đi từ điểm thứ nhất sang điểm thứ hai, tung độ tăng hay giảm?

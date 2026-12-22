@@ -116,6 +116,8 @@ Trước khi lấy đạo hàm, hãy dừng một nhịp và gọi tên các l�
 - đạo hàm cấp hai | second derivative
 :::
 
+Quy tắc chuỗi là chìa khóa cho cả đạo hàm hàm ẩn lẫn hàm ngược. Khi lấy đạo hàm theo x, bạn nhớ nhân thêm dy/dx mỗi khi gặp y.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Phép toán cuối cùng tác động lên biểu thức dưới căn là gì?

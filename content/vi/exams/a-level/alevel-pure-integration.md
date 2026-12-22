@@ -233,6 +233,8 @@ Máy tính khoa học tính được tích phân bằng phương pháp số. Sau
 - tách biến | separating the variables
 :::
 
+Tích phân đòi hỏi bạn nhận ra dạng trước khi bắt tay tính toán. Bạn đừng quên hằng số C và cận tích phân, vì đó là những chỗ dễ sót nhất.
+
 ## Bài tập tương tự
 
 :::exercise Tích phân của các luỹ thừa

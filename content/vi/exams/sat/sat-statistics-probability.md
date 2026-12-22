@@ -138,6 +138,8 @@ Khi danh sách dài, hãy để Desmos tính giúp. Gõ một danh sách như `L
 - biên sai số | margin of error
 :::
 
+Câu thống kê SAT thường chỉ cần đọc kĩ bảng hay biểu đồ. Bạn để ý xem giá trị ngoại lai ảnh hưởng thế nào tới trung bình và trung vị nhé.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Biết trung bình cộng, bạn tìm tổng của cả nhóm bằng cách nào?

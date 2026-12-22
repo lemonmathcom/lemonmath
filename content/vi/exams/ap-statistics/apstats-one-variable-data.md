@@ -127,6 +127,8 @@ Nếu chỉ nhớ một điều, hãy nhớ điều này: mỗi con số cần c
 - five-number summary | bộ năm số tóm tắt
 :::
 
+Khi mô tả một phân phối, bạn nhớ nói đủ hình dạng, tâm, độ phân tán và giá trị bất thường. Viết trong ngữ cảnh của dữ liệu sẽ giúp câu trả lời trọn vẹn hơn.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Sau khi tìm trung vị, mỗi nửa còn những số nào?

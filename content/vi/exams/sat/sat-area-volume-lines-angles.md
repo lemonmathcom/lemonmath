@@ -108,6 +108,8 @@ Ngoài công thức diện tích và thể tích, bảng công thức còn ghi r
 - tỉ số đồng dạng (hệ số tỉ lệ) | scale factor
 :::
 
+Bảng công thức của Bluebook đã có sẵn, nên bạn chỉ cần chọn đúng công thức và tách hình cho khéo. Khi một độ dài được nhân lên, bạn nhớ diện tích nhân theo bình phương và thể tích theo lập phương.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hai góc kề bù ghép thành góc gì?

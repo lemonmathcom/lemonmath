@@ -143,6 +143,8 @@ From start to finish the aim is the same: from a rate of change, find the quanti
 - logistic growth, carrying capacity | tăng trưởng logistic, sức chứa
 :::
 
+Separation of variables is the main technique, and slope fields help you see solutions before you calculate. Use the initial condition to find the constant right after integrating.
+
 ## Similar exercises
 
 **A question to start with.** Which factor could you move to separate the variables?

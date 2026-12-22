@@ -111,6 +111,8 @@ Find the length of $y=\dfrac23x^{3/2}$ for $0\le x\le3$.
 - arc length | độ dài cung
 :::
 
+Area and volume by integration start from a thin slice. Sketch the region and choose the right variable first, and the calculation becomes much easier.
+
 ## Similar exercises
 
 **A question to start with.** What length should you divide the integral by to get the mean?

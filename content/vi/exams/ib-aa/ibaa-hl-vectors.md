@@ -90,6 +90,8 @@ Trước khi nộp bài, hãy thử thay ngược một điểm vào phương tr
 - perpendicular distance | khoảng cách (theo đường vuông góc)
 :::
 
+Véc-tơ cho bạn một cách thống nhất để làm việc với đường thẳng và mặt phẳng trong không gian. Bạn ghi rõ véc-tơ chỉ phương và véc-tơ pháp tuyến để tránh lẫn lộn.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Hai vectơ vuông góc thì tích vô hướng bằng bao nhiêu?

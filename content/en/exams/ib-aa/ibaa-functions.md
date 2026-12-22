@@ -138,6 +138,8 @@ At the start we said that a function is where every long question begins. Correc
 - vertical / horizontal asymptote | tiệm cận đứng / ngang
 :::
 
+Functions are the common language of the whole IB AA course. When transforming graphs, apply one change at a time and check with a specific point.
+
 ## Similar exercises
 
 **A question to start with.** What sign must the expression inside the logarithm have?

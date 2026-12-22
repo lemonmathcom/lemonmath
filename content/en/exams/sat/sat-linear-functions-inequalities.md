@@ -159,6 +159,8 @@ Desmos can draw the solution region for you. Type an inequality such as `4x+2y<=
 - at least / at most | ít nhất / nhiều nhất
 :::
 
+On the SAT, slope and intercept usually have a real-world meaning. Put them into words to make sure you understand the question.
+
 ## Similar exercises
 
 **A question to start with.** How much does the horizontal coordinate change between the points?

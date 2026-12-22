@@ -146,6 +146,8 @@ So a quadratic model fits the data exactly, answer **D**.
 - polynomial model | mô hình đa thức
 :::
 
+Average rate of change is a natural bridge to calculus later on. With polynomials, look at the degree and leading coefficient to predict the end behaviour at once.
+
 ## Similar exercises
 
 **A question to start with.** How far apart are the endpoints?

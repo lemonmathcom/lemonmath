@@ -198,6 +198,8 @@ Sau khi giải $e^{2x-1}=5$, hãy thay giá trị $x$ đã làm tròn vào $e^{2
 - quy luật luỹ thừa | power law
 :::
 
+Hàm mũ và lôgarit là hai mặt của cùng một ý tưởng, nên đổi qua lại giữa chúng sẽ dần thành phản xạ. Khi thấy dữ liệu mũ, bạn thử lấy lôgarit để biến nó thành một đường thẳng dễ đọc.
+
 ## Bài tập tương tự
 
 :::exercise Hai phương trình chứa e và ln

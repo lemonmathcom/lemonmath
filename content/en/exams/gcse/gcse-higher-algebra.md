@@ -273,6 +273,8 @@ These slips catch many strong students, so each time you spot one of them in you
 - gradient of a curve | hệ số góc của đường cong (của tiếp tuyến)
 :::
 
+Composite functions, iteration and algebraic proof usually appear near the end of Higher papers. Stay calm and set out each step clearly, because marks are split across each stage.
+
 ## Similar exercises
 
 :::exercise

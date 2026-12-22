@@ -122,6 +122,8 @@ So the conclusion is C, answer **C**.
 - p-value / significance level | giá trị p / mức ý nghĩa
 :::
 
+Statistical tests always follow the same frame: hypotheses, calculation, comparison and conclusion. Write your conclusion in the context of the question to earn full marks.
+
 ## Similar exercises
 
 **A question to start with.** Is the prediction within the observed range of inputs?

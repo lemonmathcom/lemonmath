@@ -178,6 +178,8 @@ These slips catch almost everyone at least once. Knowing why each rule holds is 
 - truncate | cắt bớt chữ số (không làm tròn)
 :::
 
+Fractions, indices and standard form appear on both calculator and non-calculator papers. Practise working by hand until you are confident, so you do not depend on a calculator.
+
 ## Similar exercises
 
 :::exercise

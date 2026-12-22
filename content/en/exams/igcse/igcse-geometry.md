@@ -128,6 +128,8 @@ So $PT=12$ cm (tangent $\perp$ radius).
 - alternate segment theorem | định lí góc tạo bởi tiếp tuyến và dây cung
 :::
 
+Circle theorems come up often in IGCSE papers, and every step needs a reason. Practise writing short reasons in standard wording so you are used to how marks are given.
+
 ## Similar exercises
 
 **A question to start with.** How many triangles can you form from one vertex of a convex hexagon?

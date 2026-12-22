@@ -116,6 +116,8 @@ Before differentiating, pause and name the layers, for example: "outside $\ln u$
 - second derivative | đạo hàm cấp hai
 :::
 
+The chain rule is the key to both implicit and inverse differentiation. When differentiating with respect to x, remember to multiply by dy/dx whenever you meet y.
+
 ## Similar exercises
 
 **A question to start with.** Which operation acts on the inner expression last?

@@ -247,6 +247,8 @@ Một ước lượng số trung bình hợp lí phải nằm giữa giá trị 
 - mẫu bị lệch / mẫu ngẫu nhiên | biased / random sample
 :::
 
+Histogram dùng mật độ tần số chứ không dùng tần số, và đây là điểm nhiều bạn dễ nhầm. Bạn đọc kĩ nhãn trục trước khi tính để chắc chắn mình đang đọc đúng đại lượng.
+
 ## Bài tập tương tự
 
 :::exercise

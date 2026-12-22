@@ -223,6 +223,8 @@ Almost everyone trips over at least one of these at some point, so do not worry 
 - rate of change | tốc độ thay đổi
 :::
 
+Ratio and proportion appear in many real-life GCSE questions. For repeated percentage change, use multipliers to avoid adding or subtracting percentages incorrectly.
+
 ## Similar exercises
 
 :::exercise

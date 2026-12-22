@@ -144,6 +144,8 @@ The opening question asked whether hours of revision can help us guess a score. 
 - lurking variable | biến ẩn
 :::
 
+A regression line helps you predict, but correlation does not mean causation. Always interpret the slope and intercept in words, in the context of the data.
+
 ## Similar exercises
 
 **A question to start with.** As a car ages by a year, which way does its predicted price move?

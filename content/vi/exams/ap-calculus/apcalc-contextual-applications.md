@@ -119,6 +119,8 @@ Gặp câu "giải thích ý nghĩa", bạn không cần nghĩ cách diễn đ�
 - quy tắc L'Hôpital | L'Hôpital's rule
 :::
 
+Đạo hàm trong ngữ cảnh luôn cần một câu trả lời có đơn vị và thời điểm. Bạn viết đủ cả hai, và phần toán đúng của bạn sẽ được chấm trọn điểm.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Dấu của vận tốc cho biết gì về chiều chuyển động?

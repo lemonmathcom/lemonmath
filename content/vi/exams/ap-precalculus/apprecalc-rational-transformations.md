@@ -141,6 +141,8 @@ Vậy cường độ ở khoảng cách $4$ m là $50$ đơn vị, chọn đáp 
 - model | mô hình
 :::
 
+Hàm phân thức có những điểm đặc biệt như tiệm cận và điểm khuyết, và mỗi điểm đều có lí do riêng. Bạn phân tích tử và mẫu thành nhân tử trước, mọi thứ sẽ rõ ràng hơn.
+
 ## Bài tập tương tự
 
 **Gợi ý cho bài đầu.** Nhân tử nào của mẫu còn lại sau khi rút gọn?
