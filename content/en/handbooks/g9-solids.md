@@ -124,7 +124,7 @@ So the cross-section is a disc of radius $12$ cm with area about $452.39$ cm².
 
 ## Practice at four levels
 
-**Check your thinking.** Check whether the question asks for the curved surface alone, the whole surface or the space inside. Should your answer be in square or cubic units?
+**Pause and check.** Check whether the question asks for the curved surface alone, the whole surface or the space inside. Should your answer be in square or cubic units?
 
 ### Recall
 

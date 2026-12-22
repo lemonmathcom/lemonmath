@@ -143,7 +143,7 @@ So $AC\approx7.71$ cm and $AB\approx9.19$ cm.
 
 ## Practice at four levels
 
-**Check your thinking.** Point to the angle you’re using. Now switch to the other acute angle. Which two sides have swapped roles?
+**Pause and check.** Point to the angle you’re using. Now switch to the other acute angle. Which two sides have swapped roles?
 
 ### Recall
 

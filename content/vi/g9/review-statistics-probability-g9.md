@@ -198,7 +198,7 @@ Vậy xác suất thực nghiệm là $0{,}48$, gần với xác suất lí thuy
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cộng các tần số lại, em cần thu được tổng nào?
+**Gợi ý cho bài đầu.** Cộng các tần số lại, bạn cần thu được tổng nào?
 
 :::exercise
 Điểm kiểm tra của $20$ học sinh được cho bởi bảng tần số sau:

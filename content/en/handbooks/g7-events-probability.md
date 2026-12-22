@@ -162,7 +162,7 @@ For $B$ we simplify by dividing the numerator and the denominator by $4$. So the
 
 ## Practice at four levels
 
-**Check your thinking.** List the possible outcomes without counting any twice. If your list covers every possibility, the probabilities should add up to one.
+**Pause and check.** List the possible outcomes without counting any twice. If your list covers every possibility, the probabilities should add up to one.
 
 ### Recall
 

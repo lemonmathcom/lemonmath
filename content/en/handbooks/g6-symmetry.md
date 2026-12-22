@@ -164,7 +164,7 @@ So Mai gets an isosceles trapezium with an area of $50\ \text{cm}^2$.
 
 ## Practice at four levels
 
-**Check your thinking.** A fold tests for a line of symmetry. To test for a centre of symmetry, trace the shape and turn the tracing through $180^\circ$ about the proposed centre.
+**Pause and check.** A fold tests for a line of symmetry. To test for a centre of symmetry, trace the shape and turn the tracing through $180^\circ$ about the proposed centre.
 
 ### Recall
 

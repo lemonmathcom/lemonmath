@@ -177,7 +177,7 @@ Vậy $AE=9{,}6$ m và $EC=14{,}4$ m.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em chọn đơn vị nào để so sánh hai độ dài?
+**Gợi ý cho bài đầu.** Bạn chọn đơn vị nào để so sánh hai độ dài?
 
 :::exercise
 Cho $AB=15$ cm và $CD=1{,}2$ dm. Tính tỉ số $\dfrac{AB}{CD}$.

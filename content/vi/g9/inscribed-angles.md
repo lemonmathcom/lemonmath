@@ -100,7 +100,7 @@ angle A M2 B "30°"
 
 ## Các hệ quả của định lí
 
-Từ định lí, ta suy ra ba hệ quả. Em sẽ dùng chúng rất thường xuyên khi giải bài về đường tròn.
+Từ định lí, ta suy ra ba hệ quả. Bạn sẽ dùng chúng rất thường xuyên khi giải bài về đường tròn.
 
 :::theorem Hệ quả
 Trong một đường tròn:

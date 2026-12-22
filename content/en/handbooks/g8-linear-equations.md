@@ -163,7 +163,7 @@ So the width is $12$ m and the length is $18$ m.
 
 ## Practice at four levels
 
-**Check your thinking.** Put your answer back into the original problem. Do the two totals agree, and have you used the same units on both sides?
+**Pause and check.** Put your answer back into the original problem. Do the two totals agree, and have you used the same units on both sides?
 
 ### Recall
 

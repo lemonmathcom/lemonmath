@@ -209,7 +209,7 @@ So the sphere has equation $(x-1)^2+(y-1)^2+(z-1)^2=9$.
 
 ## Practice at four levels
 
-**Check your thinking.** Substitute a known point into your equation. Then check that the direction vector of the line or the normal to the plane points the right way.
+**Pause and check.** Substitute a known point into your equation. Then check that the direction vector of the line or the normal to the plane points the right way.
 
 ### Recall
 

@@ -175,7 +175,7 @@ So the equation has two solutions, $x=3$ and $x=-4$.
 
 ## Practice at four levels
 
-**Check your thinking.** Check a proposed solution in the original equation. If it makes a denominator zero, discard it even if it works in the equation you obtained later.
+**Pause and check.** Check a proposed solution in the original equation. If it makes a denominator zero, discard it even if it works in the equation you obtained later.
 
 ### Recall
 

@@ -83,7 +83,7 @@ function lab(item, k, lang) {
     <summary><b aria-hidden="true">${k+1}</b> ${esc(item.title)}</summary>
     <div class="lm-desk">
       <p class="lm-problem">${esc(item.question)}</p>
-      <noscript><p>${vi ? 'Mỗi hình dưới đây ứng với một lựa chọn. Em mở phần dưới hình để xem cách làm.' : 'Each picture shows one choice. Open the steps below it to see how to solve the problem.'}</p></noscript>
+      <noscript><p>${vi ? 'Mỗi hình dưới đây ứng với một lựa chọn; mở phần dưới hình để xem cách làm.' : 'Each picture shows one choice. Open the steps below it to see how to solve the problem.'}</p></noscript>
       <fieldset hidden><legend>${esc(item.control)}</legend>${controls.join('')}</fieldset>
       <div class="lm-scenes">${drawings.join('')}</div>
       <p class="lm-notice sr" role="status"></p>
@@ -93,11 +93,13 @@ function lab(item, k, lang) {
 
 function render(id, lang = 'vi') {
   const vi = lang === 'vi';
+  // Lớp 1–5 gọi "em", lớp 6–12 gọi "bạn" (bộ chỉ dẫn văn phong, mục 6.2).
+  const young = (byLesson.get(id) || [0])[0] <= 5;
   return `<section id="${vi ? 'mo-phong' : 'simulations'}" class="lm-explore" aria-labelledby="lm-explore-title" tabindex="-1">
-    <h2 id="lm-explore-title">${vi ? 'Em thử thay đổi xem!' : 'What happens if you change it?'}</h2>
-    <p>${vi ? 'Chọn một câu chuyện. Đoán kết quả rồi đổi số liệu để xem hình thay đổi ra sao.' : 'Pick a story. Guess the answer, then choose a different number. What changes in the picture?'}</p>
+    <h2 id="lm-explore-title">${vi ? (young ? 'Em thử thay đổi xem!' : 'Bạn thử thay đổi xem') : 'What happens if you change it?'}</h2>
+    <p>${vi ? (young ? 'Em chọn một câu chuyện, đoán thử kết quả, rồi đổi số liệu để xem hình thay đổi ra sao nhé.' : 'Bạn chọn một tình huống, đoán trước kết quả, rồi đổi số liệu để xem hình thay đổi ra sao.') : 'Pick a story and guess the answer first, then change a number and watch what happens to the picture.'}</p>
     ${cases(id, lang).map((item, k) => lab(item, k, lang)).join('')}
-    <small>${vi ? 'Hình minh họa có thể được thu nhỏ hoặc phóng to. Em dùng số liệu trong bài để tính nhé.' : 'Pictures may be larger or smaller than real life. Use the numbers in the story for your calculations.'}</small>
+    <small>${vi ? (young ? 'Hình có thể to hơn hoặc nhỏ hơn thật. Em dùng số liệu trong bài để tính nhé.' : 'Hình có thể được thu nhỏ hoặc phóng to so với thật, nên bạn cứ dựa vào số liệu trong bài để tính.') : 'Pictures may be larger or smaller than real life, so work from the numbers in the story.'}</small>
   </section>`;
 }
 

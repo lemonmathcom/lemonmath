@@ -210,7 +210,7 @@ Câu hỏi ở đầu bài đã có lời đáp: Hùng đúng, biểu thức có
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong ý đầu, em nhân trước hay trừ trước?
+**Gợi ý cho bài đầu.** Trong ý đầu, bạn nhân trước hay trừ trước?
 
 :::exercise
 Tính:

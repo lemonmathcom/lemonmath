@@ -230,7 +230,7 @@ So statements a), d) are true; statements b), c) are false.
 
 ## Practice at four levels
 
-**Check your thinking.** Before taking logarithms, check that the arguments are positive. When solving an inequality, ask whether the base is above or below one.
+**Pause and check.** Before taking logarithms, check that the arguments are positive. When solving an inequality, ask whether the base is above or below one.
 
 ### Recall
 

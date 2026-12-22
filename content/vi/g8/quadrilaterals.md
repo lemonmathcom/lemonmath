@@ -209,7 +209,7 @@ Vậy $\widehat{D}=75^\circ$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Từ một đỉnh, em đi theo cạnh đến được hai đỉnh nào?
+**Gợi ý cho bài đầu.** Từ một đỉnh, bạn đi theo cạnh đến được hai đỉnh nào?
 
 :::exercise
 Cho tứ giác $MNPQ$. Hãy chỉ ra:

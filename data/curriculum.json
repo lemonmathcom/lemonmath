@@ -3235,8 +3235,8 @@
           "vi": "Mệnh đề và tập hợp",
           "en": "Statements and sets",
           "summary": {
-            "vi": "Logic cơ bản của toán học và ngôn ngữ tập hợp.",
-            "en": "The basic logic of mathematics and the language of sets."
+            "vi": "Ngôn ngữ của mệnh đề và tập hợp giúp bạn nói về Toán thật chặt chẽ, và nó sẽ theo bạn suốt những năm học tới.",
+            "en": "The language of statements and sets lets you say exactly what you mean in maths, and it stays with you for years to come."
           },
           "lessons": [
             {
@@ -3259,8 +3259,8 @@
           "vi": "Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
           "en": "Linear inequalities and systems in two variables",
           "summary": {
-            "vi": "Biểu diễn miền nghiệm trên mặt phẳng toạ độ.",
-            "en": "Shading solution regions on the coordinate plane."
+            "vi": "Một bất phương trình có thể hiện thành cả một vùng tô màu trên mặt phẳng toạ độ, rất tiện để chọn phương án tốt nhất.",
+            "en": "A linear inequality can become a whole shaded region on the coordinate plane, which is handy for choosing the best option."
           },
           "lessons": [
             {
@@ -3283,8 +3283,8 @@
           "vi": "Hệ thức lượng trong tam giác",
           "en": "Trigonometry in triangles",
           "summary": {
-            "vi": "Giá trị lượng giác, định lí côsin, định lí sin và diện tích tam giác.",
-            "en": "Trigonometric values, the cosine rule, the sine rule and the area of a triangle."
+            "vi": "Từ giá trị lượng giác của một góc, bạn có định lí côsin, định lí sin và công thức diện tích để giải trọn một tam giác.",
+            "en": "Starting from the trigonometric values of an angle, you build the cosine rule, the sine rule and area formulas to solve a triangle."
           },
           "lessons": [
             {
@@ -3307,8 +3307,8 @@
           "vi": "Vectơ",
           "en": "Vectors",
           "summary": {
-            "vi": "Từ khái niệm vectơ đến tích vô hướng và toạ độ.",
-            "en": "From the idea of a vector to coordinates and the scalar product."
+            "vi": "Đi từ một mũi tên có độ dài và hướng đến tích vô hướng và toạ độ, để nhiều bài hình học bỗng trở nên gọn gàng.",
+            "en": "From a simple arrow with a length and a direction to coordinates and the scalar product, so that tangled geometry turns tidy."
           },
           "lessons": [
             {
@@ -3349,8 +3349,8 @@
           "vi": "Các số đặc trưng của mẫu số liệu không ghép nhóm",
           "en": "Summary statistics for ungrouped data",
           "summary": {
-            "vi": "Số gần đúng, sai số, số trung bình, trung vị, độ lệch chuẩn.",
-            "en": "Approximations, error, mean, median and standard deviation."
+            "vi": "Đọc một bảng số liệu cho có ý nghĩa: số gần đúng và sai số, số trung bình, trung vị, độ lệch chuẩn.",
+            "en": "Making sense of a table of data: approximations and error, the mean, the median and the standard deviation."
           },
           "lessons": [
             {
@@ -3379,8 +3379,8 @@
           "vi": "Hàm số, đồ thị và ứng dụng",
           "en": "Functions, graphs and applications",
           "summary": {
-            "vi": "Hàm số, hàm bậc hai, dấu tam thức và phương trình quy về bậc hai.",
-            "en": "Functions, the quadratic function, sign of quadratics and related equations."
+            "vi": "Từ khái niệm hàm số, bạn làm quen với parabol, cách xét dấu tam thức bậc hai và phương trình quy về bậc hai.",
+            "en": "Starting from the idea of a function, you meet the parabola, the sign of a quadratic and equations that reduce to quadratics."
           },
           "lessons": [
             {
@@ -3415,8 +3415,8 @@
           "vi": "Phương pháp toạ độ trong mặt phẳng",
           "en": "Coordinate geometry in the plane",
           "summary": {
-            "vi": "Đường thẳng, đường tròn và ba đường conic.",
-            "en": "Lines, circles and the three conic sections."
+            "vi": "Chỉ với hai trục toạ độ, đường thẳng, đường tròn và ba đường conic đều viết được thành những phương trình gọn gàng.",
+            "en": "With just two axes, lines, circles and the three conic sections can all be written as neat equations."
           },
           "lessons": [
             {
@@ -3451,8 +3451,8 @@
           "vi": "Đại số tổ hợp",
           "en": "Combinatorics",
           "summary": {
-            "vi": "Quy tắc đếm, hoán vị, chỉnh hợp, tổ hợp và nhị thức Newton.",
-            "en": "Counting rules, permutations, combinations and the binomial theorem."
+            "vi": "Học cách đếm nhanh mà không sót, qua quy tắc đếm, hoán vị, chỉnh hợp, tổ hợp và nhị thức Newton.",
+            "en": "Counting quickly without missing anything, using counting rules, permutations, combinations and the binomial theorem."
           },
           "lessons": [
             {
@@ -3481,8 +3481,8 @@
           "vi": "Tính xác suất theo định nghĩa cổ điển",
           "en": "Classical probability",
           "summary": {
-            "vi": "Biến cố và cách tính xác suất khi các kết quả đồng khả năng.",
-            "en": "Events and probability when outcomes are equally likely."
+            "vi": "Dùng chính những cách đếm vừa học để đo khả năng xảy ra của một biến cố khi các kết quả đồng khả năng.",
+            "en": "Using the counting methods you have just learned to measure how likely an event is when outcomes are equally likely."
           },
           "lessons": [
             {

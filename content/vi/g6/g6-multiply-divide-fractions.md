@@ -230,7 +230,7 @@ Vậy ô tô đã đi được $98$ km.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trước khi nhân, em rút gọn chéo được những thừa số nào?
+**Gợi ý cho bài đầu.** Trước khi nhân, bạn rút gọn chéo được những thừa số nào?
 
 :::exercise
 Tính:

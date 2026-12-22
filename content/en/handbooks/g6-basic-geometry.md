@@ -178,7 +178,7 @@ So there are $3+2+1=6$ lines in all: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
 
 ## Practice at four levels
 
-**Check your thinking.** Draw a second sketch with the points in a different order. Which lengths still fit the question, and which ones have changed?
+**Pause and check.** Draw a second sketch with the points in a different order. Which lengths still fit the question, and which ones have changed?
 
 ### Recall
 

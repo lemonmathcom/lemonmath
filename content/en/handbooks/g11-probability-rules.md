@@ -168,7 +168,7 @@ The first two are where most people slip. Before you multiply, ask yourself: are
 
 ## Practice at four levels
 
-**Check your thinking.** Write down which events can happen together. If you add their probabilities, have you counted an overlap twice?
+**Pause and check.** Write down which events can happen together. If you add their probabilities, have you counted an overlap twice?
 
 ### Recall
 

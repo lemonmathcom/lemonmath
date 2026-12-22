@@ -151,7 +151,7 @@ Vậy sau $7$ năm nữa thì tuổi mẹ gấp $3$ lần tuổi con.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu gọi số thứ nhất là ẩn, em viết số thứ hai theo tổng thế nào?
+**Gợi ý cho bài đầu.** Nếu gọi số thứ nhất là ẩn, bạn viết số thứ hai theo tổng thế nào?
 
 :::exercise
 Tìm hai số biết tổng của chúng bằng $65$ và hiệu của chúng bằng $11$.

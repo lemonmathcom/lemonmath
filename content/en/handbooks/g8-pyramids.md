@@ -149,7 +149,7 @@ So the lateral surface area of the pyramid is $36$ cm².
 
 ## Practice at four levels
 
-**Check your thinking.** Sketch a cross-section through the apex, the centre of the base and the midpoint of a base edge. Label the vertical and slant heights separately.
+**Pause and check.** Sketch a cross-section through the apex, the centre of the base and the midpoint of a base edge. Label the vertical and slant heights separately.
 
 ### Recall
 

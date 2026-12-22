@@ -188,7 +188,7 @@ So $\text{LCM}(10,12,15)=60$, and the common multiples less than $200$ are $0$; 
 
 ## Practice at four levels
 
-**Check your thinking.** Multiply the factors back together to check that you recover the original number. If you’re looking for a prime factorisation, is every factor on your list prime?
+**Pause and check.** Multiply the factors back together to check that you recover the original number. If you’re looking for a prime factorisation, is every factor on your list prime?
 
 ### Recall
 

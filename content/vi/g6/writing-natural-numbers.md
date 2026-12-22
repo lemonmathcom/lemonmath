@@ -17,7 +17,7 @@ Giả sử một cửa hàng bán được $4075$ chiếc bút trong tháng $9$ 
 
 ## Cách ghi số tự nhiên
 
-**Khám phá.** Em hãy nhìn số $4075$. Chữ số $7$ nằm ở hàng chục. Còn trong số $4057$, chữ số $7$ nằm ở hàng đơn vị. Vẫn là chữ số $7$, nhưng ở số đầu, nó chỉ $7$ chục, tức là $70$. Ở số sau, nó chỉ $7$ đơn vị, tức là $7$. Vậy giá trị của một chữ số phụ thuộc vào **vị trí** của nó.
+**Khám phá.** Bạn hãy nhìn số $4075$. Chữ số $7$ nằm ở hàng chục. Còn trong số $4057$, chữ số $7$ nằm ở hàng đơn vị. Vẫn là chữ số $7$, nhưng ở số đầu, nó chỉ $7$ chục, tức là $70$. Ở số sau, nó chỉ $7$ đơn vị, tức là $7$. Vậy giá trị của một chữ số phụ thuộc vào **vị trí** của nó.
 
 :::theorem Hệ thập phân
 Để ghi mọi số tự nhiên, ta chỉ dùng $10$ chữ số: $0$, $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$. Cứ $10$ đơn vị ở một hàng thì bằng $1$ đơn vị ở hàng liền trước nó (bên trái): $10$ đơn vị là $1$ chục, $10$ chục là $1$ trăm, $10$ trăm là $1$ nghìn, ...
@@ -30,7 +30,7 @@ $$\overline{ab}=a\times10+b,\qquad \overline{abc}=a\times100+b\times10+c.$$
 
 **Vì sao đúng?** Số $\overline{abc}$ gồm $a$ trăm, $b$ chục và $c$ đơn vị. Mà $1$ trăm là $100$ đơn vị và $1$ chục là $10$ đơn vị, nên số đó bằng $a\times100+b\times10+c$. Chữ số đầu tiên bên trái phải khác $0$, vì nếu bằng $0$ thì số đó thực ra có ít chữ số hơn. Chẳng hạn $037$ chỉ là số $37$, có hai chữ số.
 
-Để dễ đọc và viết số lớn, em hãy nhóm các chữ số từ phải sang trái, cứ ba chữ số thành một nhóm, như trong $12\,345$ hay $1\,000\,000$.
+Để dễ đọc và viết số lớn, bạn hãy nhóm các chữ số từ phải sang trái, cứ ba chữ số thành một nhóm, như trong $12\,345$ hay $1\,000\,000$.
 
 **Số La Mã.** Ngoài cách ghi trên, đôi khi ta gặp số La Mã, chẳng hạn trên mặt đồng hồ hay số thứ tự chương sách. Ta dùng ba kí hiệu:
 $$\text{I}=1,\qquad \text{V}=5,\qquad \text{X}=10.$$
@@ -161,12 +161,12 @@ Viết tập hợp $X$ các số tự nhiên $x$ thoả mãn $17<x\le22$. Tập 
 - $\overline{ab}=a\times10+b$; $\overline{abc}=a\times100+b\times10+c$; chữ số đầu khác $0$.
 - Số La Mã: $\text{I}=1$, $\text{V}=5$, $\text{X}=10$; chỉ có $\text{IV}=4$ và $\text{IX}=9$ ghi bằng phép trừ.
 - $\mathbb{N}=\{0;1;2;3;\ldots\}$, $\mathbb{N}^*=\{1;2;3;\ldots\}$; $\mathbb{N}$ có số nhỏ nhất là $0$ và không có số lớn nhất.
-- Khi so sánh hai số tự nhiên, số có nhiều chữ số hơn thì lớn hơn. Nếu số chữ số bằng nhau, em so từng hàng từ trái sang phải.
+- Khi so sánh hai số tự nhiên, số có nhiều chữ số hơn thì lớn hơn. Nếu số chữ số bằng nhau, bạn so từng hàng từ trái sang phải.
 - Số liền sau của $a$ là $a+1$; số liền trước của $a\ne0$ là $a-1$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em hãy nhìn từng hàng. Chữ số không nằm ở những hàng nào?
+**Gợi ý cho bài đầu.** Bạn hãy nhìn từng hàng. Chữ số không nằm ở những hàng nào?
 
 :::exercise
 **Bài 1.** Phân tích số $90\,506$ theo các hàng. Chữ số $5$ ở hàng nào và có giá trị bao nhiêu?

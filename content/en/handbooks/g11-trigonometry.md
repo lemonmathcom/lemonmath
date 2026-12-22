@@ -213,7 +213,7 @@ So $\cos\alpha=-\dfrac{\sqrt5}5$, $\sin\alpha=\dfrac{2\sqrt5}5$, $\cot\alpha=-\d
 :::
 
 :::warning Forgetting to choose the sign
-The identity $\sin^2\alpha+\cos^2\alpha=1$ only gives you a square. Write one clear sentence choosing the sign from the quadrant; many students lose marks by leaving $\cos\alpha=\dfrac{\sqrt5}5$ when $\alpha$ is obtuse.
+The identity $\sin^2\alpha+\cos^2\alpha=1$ only gives you a square. So write one clear sentence choosing the sign from the quadrant; skipping it is how $\cos\alpha=\dfrac{\sqrt5}5$ slips through even when $\alpha$ is obtuse.
 :::
 
 ### Type 3. Using the addition, double-angle and transformation formulas

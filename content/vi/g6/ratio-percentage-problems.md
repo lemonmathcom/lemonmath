@@ -210,7 +210,7 @@ Hai tấm biển khuyến mãi ở đầu bài giảm cùng một khoản tiền
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em cần đổi hai độ dài về cùng đơn vị nào?
+**Gợi ý cho bài đầu.** Bạn cần đổi hai độ dài về cùng đơn vị nào?
 
 :::exercise
 Tìm tỉ số của:

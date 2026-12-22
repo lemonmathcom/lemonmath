@@ -215,7 +215,7 @@ Chị Mai được giảm $60$ nghìn đồng, còn đôi giày của anh Tuấn
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn tìm hai phần ba, trước hết em chia đều thành mấy phần?
+**Gợi ý cho bài đầu.** Muốn tìm hai phần ba, trước hết bạn chia đều thành mấy phần?
 
 :::exercise
 Tính:

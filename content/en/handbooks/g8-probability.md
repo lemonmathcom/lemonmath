@@ -144,7 +144,7 @@ So the experimental probability is $\dfrac15$, slightly larger than the theoreti
 
 ## Practice at four levels
 
-**Check your thinking.** Separate what the model predicts from what your experiment recorded. The relative frequency can change from one set of trials to the next.
+**Pause and check.** Separate what the model predicts from what your experiment recorded. The relative frequency can change from one set of trials to the next.
 
 ### Recall
 

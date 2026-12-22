@@ -195,7 +195,7 @@ So there are three monomials: $5$, $-x^2y$ and $\dfrac{1}{3}xy^2$.
 
 ## Practice at four levels
 
-**Check your thinking.** Try $x=2$ and $y=1$ in both expressions. A mismatch reveals an error. A match is a useful check, but you still need the algebra to prove the identity.
+**Pause and check.** Try $x=2$ and $y=1$ in both expressions. A mismatch reveals an error. A match is a useful check, but you still need the algebra to prove the identity.
 
 ### Recall
 

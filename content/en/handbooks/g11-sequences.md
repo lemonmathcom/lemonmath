@@ -175,7 +175,7 @@ So the first five terms are $\dfrac12, 1, \dfrac54, \dfrac75, \dfrac32$.
 
 ## Practice at four levels
 
-**Check your thinking.** Write out the first three terms. To get from the first term to the tenth, how many times do you actually add the difference or multiply by the ratio?
+**Pause and check.** Write out the first three terms. To get from the first term to the tenth, how many times do you actually add the difference or multiply by the ratio?
 
 ### Recall
 

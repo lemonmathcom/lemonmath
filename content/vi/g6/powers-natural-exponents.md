@@ -17,7 +17,7 @@ Giả sử bạn nhắn một tin cho $3$ người. Mỗi người nhận đư�
 
 ## Luỹ thừa và cách tính
 
-**Khám phá.** Em hãy nhìn ba tích $3\times3$, $3\times3\times3$, $3\times3\times3\times3$. Thừa số nào cũng giống nhau, vậy điều gì thay đổi từ tích này sang tích tiếp theo? Ta có thể viết gọn bằng cách chỉ ra thừa số và số lần nó xuất hiện. Chẳng hạn, $3\times3\times3\times3=3^4$.
+**Khám phá.** Bạn hãy nhìn ba tích $3\times3$, $3\times3\times3$, $3\times3\times3\times3$. Thừa số nào cũng giống nhau, vậy điều gì thay đổi từ tích này sang tích tiếp theo? Ta có thể viết gọn bằng cách chỉ ra thừa số và số lần nó xuất hiện. Chẳng hạn, $3\times3\times3\times3=3^4$.
 
 :::theorem Luỹ thừa
 Luỹ thừa bậc $n$ của $a$ ($n$ là số tự nhiên khác $0$) là tích của $n$ thừa số bằng $a$:
@@ -27,7 +27,7 @@ Ta gọi $a$ là **cơ số**, $n$ là **số mũ**. Quy ước $a^1=a$.
 Đọc là "$a$ mũ $n$" hoặc "$a$ luỹ thừa $n$". Riêng $a^2$ còn gọi là "$a$ bình phương" và $a^3$ gọi là "$a$ lập phương".
 :::
 
-Trong phép tính $2^5=2\times2\times2\times2\times2=32$, cơ số là $2$ và số mũ là $5$. Em thử so sánh $2^5$ với $2\times5$ xem hai kết quả khác nhau thế nào.
+Trong phép tính $2^5=2\times2\times2\times2\times2=32$, cơ số là $2$ và số mũ là $5$. Bạn thử so sánh $2^5$ với $2\times5$ xem hai kết quả khác nhau thế nào.
 
 ## Nhân và chia hai luỹ thừa cùng cơ số
 
@@ -117,7 +117,7 @@ Viết $64$ dưới dạng luỹ thừa của $2$, của $4$ và của $8$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em thấy thừa số nào lặp lại? Hãy đếm xem nó xuất hiện mấy lần.
+**Gợi ý cho bài đầu.** Bạn thấy thừa số nào lặp lại? Hãy đếm xem nó xuất hiện mấy lần.
 
 :::exercise
 **Bài 1.** Viết gọn dưới dạng luỹ thừa: a) $7\times7\times7\times7\times7$; b) $10\times10\times10$; c) $4\times4$.

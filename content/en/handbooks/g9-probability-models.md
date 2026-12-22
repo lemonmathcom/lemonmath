@@ -139,7 +139,7 @@ So $A$ has $2$ and $B$ has $3$ favourable outcomes.
 
 ## Practice at four levels
 
-**Check your thinking.** Imagine one die is red and the other blue. Would swapping the scores change the result you record? Use your answer to decide how to count.
+**Pause and check.** Imagine one die is red and the other blue. Would swapping the scores change the result you record? Use your answer to decide how to count.
 
 ### Recall
 

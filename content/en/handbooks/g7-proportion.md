@@ -200,7 +200,7 @@ So a) direct proportion, $k=3$; b) inverse proportion, $a=12$; c) neither.
 
 ## Practice at four levels
 
-**Check your thinking.** Imagine doubling one quantity. Would the other double, halve or do neither? Check your prediction against the ratios or products in the data.
+**Pause and check.** Imagine doubling one quantity. Would the other double, halve or do neither? Check your prediction against the ratios or products in the data.
 
 ### Recall
 

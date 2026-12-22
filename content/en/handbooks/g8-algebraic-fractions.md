@@ -176,7 +176,7 @@ So a), b), c) are algebraic fractions.
 
 ## Practice at four levels
 
-**Check your thinking.** List the values that make an original denominator zero. Keep them out of the answer even if the troublesome factor cancels.
+**Pause and check.** List the values that make an original denominator zero. Keep them out of the answer even if the troublesome factor cancels.
 
 ### Recall
 

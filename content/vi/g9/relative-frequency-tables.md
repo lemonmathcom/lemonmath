@@ -182,7 +182,7 @@ Quay lại hai trường ở đầu bài: số bạn nhiều hơn chưa nói lê
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn đổi tần số thành tần số tương đối, em chia cho tổng nào?
+**Gợi ý cho bài đầu.** Muốn đổi tần số thành tần số tương đối, bạn chia cho tổng nào?
 
 :::exercise
 Giả sử số con trong 25 gia đình có bảng tần số: giá trị $1, 2, 3, 4$ với tần số lần lượt $7, 12, 5, 1$. Lập bảng tần số tương đối.

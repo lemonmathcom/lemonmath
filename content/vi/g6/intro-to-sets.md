@@ -16,7 +16,7 @@ Tổ $1$ lớp $6$A có $6$ bạn: An, Bình, Chi, Dũng, Hà và Khoa. Thứ Ha
 
 ## Tập hợp và phần tử
 
-Trước khi xét các con số, em hãy nhìn vào hộp bút có $3$ chiếc bút màu xanh, đỏ và vàng. Với bất kì chiếc bút nào, em đều có thể kiểm tra xem nó có nằm trong hộp hay không. Nhóm “các số tự nhiên nhỏ hơn $5$” cũng rõ ràng như vậy. Nhóm này gồm $0$, $1$, $2$, $3$, $4$. Số $3$ thuộc nhóm, còn số $7$ thì không.
+Trước khi xét các con số, bạn hãy nhìn vào hộp bút có $3$ chiếc bút màu xanh, đỏ và vàng. Với bất kì chiếc bút nào, bạn đều có thể kiểm tra xem nó có nằm trong hộp hay không. Nhóm “các số tự nhiên nhỏ hơn $5$” cũng rõ ràng như vậy. Nhóm này gồm $0$, $1$, $2$, $3$, $4$. Số $3$ thuộc nhóm, còn số $7$ thì không.
 
 :::theorem Tập hợp, phần tử
 Một nhóm đối tượng được xác định rõ ràng, để với mỗi đối tượng ta luôn biết nó thuộc nhóm hay không, gọi là một **tập hợp**. Mỗi đối tượng trong nhóm gọi là một **phần tử** của tập hợp.
@@ -38,7 +38,7 @@ Em chỉ viết mỗi phần tử **một lần** và có thể đổi thứ t�
 $$A=\{x\mid x\text{ là số tự nhiên nhỏ hơn }5\}.$$
 Đọc là: "$A$ là tập hợp các phần tử $x$ sao cho $x$ là số tự nhiên nhỏ hơn $5$".
 
-Khi đếm số phần tử của một tập hợp, em chỉ đếm các phần tử khác nhau. Thử đếm lại xem, tập hợp $A$ ở trên có $5$ phần tử.
+Khi đếm số phần tử của một tập hợp, bạn chỉ đếm các phần tử khác nhau. Thử đếm lại xem, tập hợp $A$ ở trên có $5$ phần tử.
 
 **Vì sao mỗi phần tử chỉ viết một lần?** Tập hợp chỉ cho biết "có gì trong nhóm", không cho biết "có bao nhiêu lần". Ví dụ nhóm các chữ số của số $2023$: chữ số $2$ xuất hiện hai lần nhưng chỉ là một phần tử. Vì thế tập hợp các chữ số của số $2023$ là $\{0;2;3\}$.
 
@@ -63,7 +63,7 @@ Cho $E=\{2;4;6;8;10\}$. Viết $E$ bằng cách nêu tính chất đặc trưng.
 $$E=\{x\mid x\text{ là số tự nhiên chẵn, }x\ne0\text{ và }x\le10\}.$$
 :::
 
-Với bài toán về các tháng trong năm, em hãy lần lượt làm theo bốn bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
+Với bài toán về các tháng trong năm, bạn hãy lần lượt làm theo bốn bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
 
 :::example Các tháng có $30$ ngày
 Gọi $M$ là tập hợp các tháng dương lịch có đúng $30$ ngày (mỗi tháng ghi bằng số thứ tự của nó). Viết $M$ bằng cách liệt kê và cho biết số phần tử.
@@ -113,12 +113,12 @@ Viết tập hợp $D$ các chữ số của số $1221$ và cho biết $D$ có 
 - Tập hợp là một nhóm đối tượng xác định rõ; mỗi đối tượng là một phần tử.
 - $a\in A$: $a$ thuộc $A$; $a\notin A$: $a$ không thuộc $A$.
 - Viết tập hợp bằng cách liệt kê $\{a;b;c\}$ hoặc nêu tính chất đặc trưng $\{x\mid\ldots\}$.
-- Khi liệt kê, em viết mỗi phần tử một lần. Đổi thứ tự các phần tử vẫn cho cùng một tập hợp.
+- Khi liệt kê, bạn viết mỗi phần tử một lần. Đổi thứ tự các phần tử vẫn cho cùng một tập hợp.
 - Số tự nhiên gồm cả số $0$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Em dùng kí hiệu nào để nói rằng một số là phần tử của tập hợp đã cho?
+**Gợi ý cho bài đầu.** Bạn dùng kí hiệu nào để nói rằng một số là phần tử của tập hợp đã cho?
 
 :::exercise
 **Bài 1.** Cho $A=\{2;4;6;8\}$. Điền kí hiệu $\in$ hoặc $\notin$: a) $4\ ?\ A$; b) $5\ ?\ A$; c) $8\ ?\ A$; d) $0\ ?\ A$.

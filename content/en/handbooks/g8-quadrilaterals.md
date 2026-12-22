@@ -211,7 +211,7 @@ So $ABCD$ is a rectangle.
 
 ## Practice at four levels
 
-**Check your thinking.** Try to draw a counterexample to a claim. If you can draw a quadrilateral with the stated properties that breaks the rule, which extra condition would make it true?
+**Pause and check.** Try to draw a counterexample to a claim. If you can draw a quadrilateral with the stated properties that breaks the rule, which extra condition would make it true?
 
 ### Recall
 

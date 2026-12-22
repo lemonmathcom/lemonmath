@@ -176,7 +176,7 @@ So $37$ goals were scored in the whole tournament.
 
 ## Practice at four levels
 
-**Check your thinking.** Add the frequencies and compare the result with the sample size. If the percentages don’t quite add up to 100%, check for rounding.
+**Pause and check.** Add the frequencies and compare the result with the sample size. If the percentages don’t quite add up to 100%, check for rounding.
 
 ### Recall
 

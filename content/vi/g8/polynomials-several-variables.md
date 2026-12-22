@@ -186,7 +186,7 @@ Vậy hai lớp trả $24\,000x+10\,000y+26\,000$ đồng, và lớp 8B trả nh
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn tìm bậc của đơn thức, em cộng những số mũ nào?
+**Gợi ý cho bài đầu.** Muốn tìm bậc của đơn thức, bạn cộng những số mũ nào?
 
 :::exercise
 Tìm hệ số và bậc của các đơn thức sau:

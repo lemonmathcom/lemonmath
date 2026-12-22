@@ -82,7 +82,7 @@ Mỗi câu cho một tình huống chung (một hàm số, một hình, một b�
 :::tip Xét từng ý độc lập
 - Đọc kĩ phần dẫn chung, và tính trước những thứ sẽ dùng nhiều lần (đạo hàm, nghiệm, giá trị tại các điểm).
 - Mỗi ý là một khẳng định riêng: ý này sai không có nghĩa ý kia sai. Không có quy luật nào bảo rằng "phải có ít nhất một ý sai".
-- Chú ý những chữ nhỏ quyết định đúng sai: "phân biệt", "trên khoảng", "chỉ", "lớn nhất", đơn vị đo. Chỗ này nhiều bạn mất điểm vì đọc lướt.
+- Chú ý những chữ nhỏ quyết định đúng sai: "phân biệt", "trên khoảng", "chỉ", "lớn nhất", đơn vị đo. Đây đúng là chỗ nhiều bạn hay trượt khi đọc lướt.
 :::
 
 :::example Một câu đúng/sai về hàm số

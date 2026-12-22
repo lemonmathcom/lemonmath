@@ -189,7 +189,7 @@ So a) the perimeter is $4x+8$ and the area is $x(x+4)$; b) when $x=6$ the perime
 
 ## Practice at four levels
 
-**Check your thinking.** Multiply the quotient by the divisor, then add the remainder. You should get the polynomial you started with, including every sign.
+**Pause and check.** Multiply the quotient by the divisor, then add the remainder. You should get the polynomial you started with, including every sign.
 
 ### Recall
 

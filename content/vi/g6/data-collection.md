@@ -419,7 +419,7 @@ Vậy ta được biểu đồ tranh như trên.
 :::
 
 :::exercise
-Để biết các bạn trong lớp ($40$ học sinh) thích loại hoa quả nào nhất, bạn Mai hỏi $5$ bạn ngồi gần mình. Có $3$ bạn trả lời thích cam, nên Mai kết luận: "Cả lớp thích cam nhất." Cách làm và kết luận của Mai có hợp lí không? Em sẽ làm thế nào?
+Để biết các bạn trong lớp ($40$ học sinh) thích loại hoa quả nào nhất, bạn Mai hỏi $5$ bạn ngồi gần mình. Có $3$ bạn trả lời thích cam, nên Mai kết luận: "Cả lớp thích cam nhất." Cách làm và kết luận của Mai có hợp lí không? Bạn sẽ làm thế nào?
 
 ::hint
 **Kiến thức:** dữ liệu phải đủ nhiều và đại diện cho cả nhóm cần tìm hiểu.

@@ -54,7 +54,17 @@ function objectsBox(title, body, esc) {
   });
   return '<figure class="objects" role="img" aria-label="' + esc(title) + '">' + rows.join('') + (title ? '<figcaption>' + esc(title) + '</figcaption>' : '') + '</figure>';
 }
-const APPENDIX = { en: 'Solutions and answers', vi: 'Lời giải và đáp án', note: { en: 'Try each exercise on your own first, then check here.', vi: 'Hãy tự làm từng bài trước, rồi mới đối chiếu ở đây.' }, quiz: { en: 'Mini test: answers', vi: 'Kiểm tra mini: đáp án' } };
+const APPENDIX = { en: 'Solutions and answers', vi: 'Lời giải và đáp án', note: {
+  // Lời nhắc tự làm trước: đổi câu theo từng bài để không lặp một khuôn (bộ chỉ dẫn văn phong, cặp 3 và 8).
+  en: ['Work through each problem on your own scratch paper first; even a rough attempt makes the solution below click much faster.',
+    'Give each one an honest try before peeking at the solution; getting stuck for a minute is part of how the idea settles in.',
+    'Before you read a solution, jot down the first few lines of your own attempt and see how far your idea carries you.'],
+  vi: ['Trước khi mở lời giải, bạn thử tự viết ra vài dòng nháp đầu tiên xem ý tưởng của mình đi được tới đâu nhé.',
+    'Dù chưa chắc chắn hết các bước, việc tự nghĩ qua bài một lần vẫn giúp lời giải dưới đây dễ nhớ hơn nhiều.',
+    'Bạn cứ thong thả giải trên giấy nháp trước; một lần loay hoay thật sự sẽ làm lời giải sau đó sáng ra hơn hẳn.'],
+  young: ['Em thử tự giải trên giấy nháp trước một chút, rồi mình cùng mở ra so xem có giống nhau không nhé.',
+    'Em làm thử từng bài trên giấy nháp trước nhé. Làm xong, em mở lời giải ra so lại từng bước.',
+    'Chưa cần đúng ngay đâu em. Em cứ tự làm trước, rồi đối chiếu với lời giải ở đây.'] }, quiz: { en: 'Mini test: answers', vi: 'Kiểm tra mini: đáp án' } };
 const EXERCISE = { en: 'Exercise', vi: 'Bài' };
 const HINTS = { en: 'What you need and how to start', vi: 'Kiến thức và gợi ý cách làm' };
 // :::answer — a question the reader answers by typing an expression; the page checks it (assets/answer.js, MathLive optional)
@@ -372,7 +382,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
   }
   out += parse(text.slice(last));
   // printed lessons: all solutions and answer keys gathered at the end (hidden on screen)
-  if (apx) out += '<section class="print-answers" aria-hidden="true"><h2 class="pa-title">' + APPENDIX[lang] + '</h2><p class="pa-note">' + APPENDIX.note[lang] + '</p>' + apx + '</section>';
+  if (apx) out += '<section class="print-answers" aria-hidden="true"><h2 class="pa-title">' + APPENDIX[lang] + '</h2><p class="pa-note">' + (function () { const v = APPENDIX.note[lang === 'vi' && opts && opts.young ? 'young' : lang] || APPENDIX.note.en; return v[text.length % v.length]; })() + '</p>' + apx + '</section>';
   return out;
 }
 

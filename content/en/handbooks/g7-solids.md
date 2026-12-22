@@ -135,7 +135,7 @@ So $V=182\ \text{cm}^3$ and $S_{tot}=206\ \text{cm}^2$.
 
 ## Practice at four levels
 
-**Check your thinking.** Sketch a net and tick off each face as you count it. If the container is open at the top, which rectangle should you leave out?
+**Pause and check.** Sketch a net and tick off each face as you count it. If the container is open at the top, which rectangle should you leave out?
 
 ### Recall
 

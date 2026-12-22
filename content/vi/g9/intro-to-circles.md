@@ -12,7 +12,7 @@ minutes: 20
 
 Thầy thể dục buộc sợi dây dài $5$ m vào gốc cây giữa sân, đầu kia buộc viên phấn, kéo căng dây và đi một vòng để vẽ vạch. Từ gốc cây, An đi $3$ m về phía đông rồi $4$ m về phía bắc; Bình đi $4$ m đông, $4$ m bắc; Chi đi $2$ m tây, $4$ m nam.
 
-Bạn nào đứng đúng trên vạch, bạn nào ở trong vòng, bạn nào ở ngoài vòng? Em thử đoán trước, rồi ta cùng tính để kiểm tra.
+Bạn nào đứng đúng trên vạch, bạn nào ở trong vòng, bạn nào ở ngoài vòng? Bạn thử đoán trước, rồi ta cùng tính để kiểm tra.
 
 ## Đường tròn
 
@@ -129,7 +129,7 @@ Quay lại sân trường: An đứng trên vạch, Bình ở ngoài vòng, Chi 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn biết vị trí của điểm, em so khoảng cách đến tâm với độ dài nào?
+**Gợi ý cho bài đầu.** Muốn biết vị trí của điểm, bạn so khoảng cách đến tâm với độ dài nào?
 
 :::exercise
 Cho đường tròn $(O; 4\text{ cm})$ và ba điểm $A$, $B$, $C$ với $OA=3$ cm, $OB=4$ cm, $OC=4{,}5$ cm. Mỗi điểm nằm trong, nằm trên hay nằm ngoài đường tròn?

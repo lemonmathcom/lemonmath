@@ -210,7 +210,7 @@ Vậy $\cos\alpha=-\dfrac{\sqrt5}5$, $\sin\alpha=\dfrac{2\sqrt5}5$, $\cot\alpha=
 :::
 
 :::warning Quên chọn dấu
-Hệ thức $\sin^2\alpha+\cos^2\alpha=1$ chỉ cho bình phương. Hãy viết rõ một câu chọn dấu theo góc phần tư; nhiều bạn mất điểm vì để $\cos\alpha=\dfrac{\sqrt5}5$ khi $\alpha$ là góc tù.
+Hệ thức $\sin^2\alpha+\cos^2\alpha=1$ chỉ cho bình phương. Vì thế, bạn nên viết rõ một câu chọn dấu theo góc phần tư. Chỉ cần bỏ qua câu ấy là rất dễ để sót $\cos\alpha=\dfrac{\sqrt5}5$ trong khi $\alpha$ là góc tù.
 :::
 
 ### Dạng 3. Áp dụng công thức cộng, nhân đôi và công thức biến đổi
