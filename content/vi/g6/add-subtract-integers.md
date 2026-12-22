@@ -13,11 +13,11 @@ minutes: 35
 
 Một tàu ngầm đang ở độ cao $-20$ m, tức là $20$ m dưới mặt nước biển. Nó lặn sâu thêm $15$ m nữa. Lúc này tàu ở độ cao nào? Rồi tàu nổi lên $50$ m thì sao, nó đã lên khỏi mặt nước chưa?
 
-Bạn có thể đếm từng mét trên một cột số dựng đứng, và sẽ ra đáp án. Nhưng với những số lớn, đếm như thế rất lâu. Điều ta cần là vài quy tắc gọn để cộng, trừ số nguyên mà không phải vẽ gì cả. Các quy tắc đó đều đọc ra được từ trục số.
+Bạn thử hình dung một trục số dựng đứng, với mặt nước biển làm mốc. Đếm từng mét cũng tìm được đáp án, nhưng nếu tàu lặn sâu hơn nhiều thì sao? Hãy để ý hướng di chuyển và quãng đường mỗi lần tàu đi. Từ đó, bạn sẽ rút ra quy tắc cộng, trừ số nguyên.
 
 ## Cộng hai số nguyên cùng dấu
 
-Hai số nguyên dương thì cộng như hai số tự nhiên, bạn đã quen rồi. Ta xem hai số nguyên âm.
+Bạn đã biết cộng hai số nguyên dương như cộng hai số tự nhiên. Nếu cả hai số đều âm thì sao?
 
 Tàu ngầm ở $-20$ m lặn thêm $15$ m: nó đi tiếp về phía âm. Đã xuống $20$, xuống thêm $15$, tất cả là xuống $20+15=35$ m. Vậy $(-20)+(-15)=-35$.
 
@@ -58,14 +58,14 @@ Trong $50$ m đi lên, $35$ m đầu tiên chỉ vừa đủ đưa tàu về m�
 
 Nếu tàu chỉ nổi lên $10$ m thì sao? $10$ m không đủ để bù $35$ m. Tàu vẫn còn ở dưới nước $35-10=25$ m. Vậy $(-35)+10=-25$.
 
-Hai phép tính có chung một cách làm: lấy phần số lớn trừ phần số nhỏ, và kết quả mang dấu của số "mạnh hơn".
+Trong cả hai phép tính, bạn hãy so sánh khoảng cách từ mỗi số đến gốc trục số. Lấy khoảng cách lớn trừ khoảng cách nhỏ, rồi giữ dấu của số nằm xa gốc hơn.
 
 :::theorem Cộng hai số nguyên khác dấu
 - Hai số đối nhau có tổng bằng $0$: $a+(-a)=0$.
 - Muốn cộng hai số nguyên khác dấu không đối nhau, ta lấy phần số tự nhiên **lớn hơn trừ đi** phần số tự nhiên **nhỏ hơn**, rồi đặt trước hiệu tìm được **dấu của số có phần số tự nhiên lớn hơn**.
 :::
 
-Vì sao lại trừ? Vì hai số kéo về hai phía ngược nhau, phần này bù cho phần kia. Giống như có $50$ nghìn đồng mà đang nợ $35$ nghìn đồng: trả nợ xong bạn còn $15$ nghìn đồng.
+Đang cộng hai số khác dấu, vì sao lại trừ? Bạn thử hình dung mình có $50$ nghìn đồng và đang nợ $35$ nghìn đồng. Sau khi trả nợ, bạn còn $15$ nghìn đồng. Hai khoản ấy bù trừ cho nhau, giống như hai lần di chuyển ngược chiều trên trục số.
 
 ## Tính chất của phép cộng số nguyên
 
@@ -111,7 +111,7 @@ $$a+(b-c+d)=a+b-c+d.$$
 $$a-(b-c+d)=a-b+c-d.$$
 :::
 
-Vì sao phải đổi dấu tất cả? Vì trừ đi một tổng là cộng với số đối của tổng đó, mà muốn lấy số đối của một tổng thì phải lấy số đối của từng số hạng.
+Vì sao phải đổi dấu từng số hạng trong ngoặc? Khi trừ một tổng, bạn đang cộng với số đối của cả tổng ấy. Vì vậy, bạn cần lấy số đối của từng số hạng bên trong.
 
 Quy tắc dùng được theo cả hai chiều. Khi cần, ta đưa các số hạng **vào** trong ngoặc: đặt dấu "$-$" trước ngoặc thì các số hạng đưa vào cũng phải đổi dấu. Ví dụ $57-18-82=57-(18+82)=57-100=-43$.
 
@@ -291,7 +291,7 @@ Trở lại câu hỏi đầu bài: tàu ngầm ở $-20$ m lặn thêm $15$ m t
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai số hạng đầu tiên cùng dấu hay khác dấu?
+**Gợi ý cho bài đầu.** Trước khi tính, bạn hãy nhìn dấu của hai số hạng đầu tiên. Chúng cùng dấu hay khác dấu? Quy tắc nào phù hợp?
 
 :::exercise
 Tính:

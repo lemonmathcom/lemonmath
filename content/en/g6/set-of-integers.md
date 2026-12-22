@@ -13,7 +13,7 @@ minutes: 25
 
 One winter morning the weather forecast says: "The temperature on the mountain top is minus $2$ degrees Celsius, while in the town at the foot of the mountain it is $12$ degrees." In a lift, the buttons read $3$, $2$, $1$, $\text{G}$, then $\text{B1}$, $\text{B2}$ for the basement floors. A diver is $15$ m below the surface of the sea.
 
-Each situation has a reference point in the middle (zero degrees, the ground floor, sea level) and two opposite sides. The natural numbers can only count one side. To talk about the other side, we need new numbers: the negative integers.
+What do the weather forecast, the lift buttons and the diver have in common? In each case we choose a reference point, whether it is zero degrees, the ground floor or sea level. To record values below that point, we need negative integers. You will learn to place them on a number line and compare them.
 
 ## Negative integers and the set of integers
 
@@ -55,7 +55,7 @@ point: (4, 0) "4" below
 point: (5, 0) "5" below
 :::
 
-The point that shows the integer $a$ on the number line is called **the point $a$**. A number line can also stand upright, like the scale on a thermometer: then the positive direction is upwards.
+We call the point representing the integer $a$ on the number line **the point $a$**. Picture the scale on a thermometer. It works like a vertical number line, with the positive direction pointing upwards.
 
 ## Opposite numbers
 
@@ -207,11 +207,11 @@ So place B is the coldest ($-4^\circ\text{C}$) and place A is the warmest ($3^\c
 - The opposite of $a$ is $-a$; $-(-a)=a$; the opposite of $0$ is $0$.
 - The number further left is smaller: negative $<0<$ positive; for two negative numbers, the one that is "bigger without the sign" is smaller.
 
-Next time you hear "minus $2$ degrees" on the forecast, you will know at once where it sits on the number line, and how much colder it is than "minus $1$ degree". In the next lesson we learn how to add and subtract these numbers.
+Suppose the forecast gives minus $2$ degrees on the mountain and minus $1$ degree somewhere else. Mark both temperatures on a number line. Which place is colder, and by how much? Next you will learn to add and subtract integers.
 
 ## Practice
 
-**A question to start with.** Is the basement above or below the reference level?
+**A question to start with.** From the ground floor, do you go up or down to reach the basement? Which sign would you use?
 
 :::exercise
 Use integers to describe:

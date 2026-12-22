@@ -13,7 +13,7 @@ minutes: 25
 
 Một sáng mùa đông, bản tin thời tiết đọc: "Nhiệt độ ở đỉnh núi là âm $2$ độ C, còn ở thành phố dưới chân núi là $12$ độ C." Ở một thang máy, nút bấm ghi $3$, $2$, $1$, $\text{G}$, rồi $\text{B1}$, $\text{B2}$ cho các tầng hầm. Một người thợ lặn ở độ sâu $15$ m dưới mặt nước biển.
 
-Mỗi tình huống đều có một mốc ở giữa (độ $0$, tầng trệt, mặt nước biển) và hai phía ngược nhau. Các số tự nhiên chỉ đếm được một phía. Để nói về phía còn lại, ta cần thêm những số mới: các số nguyên âm.
+Bạn thử tìm một điểm chung giữa bản tin thời tiết, bảng nút bấm và vị trí của người thợ lặn. Trong mỗi trường hợp, ta đều chọn một mốc để biết mình đang ở phía nào của mốc ấy. Đó là $0$ độ, tầng trệt hay mặt nước biển. Để ghi cả những giá trị dưới mốc, ta cần thêm các số nguyên âm. Bạn sẽ học cách biểu diễn và so sánh chúng trên trục số.
 
 ## Số nguyên âm và tập hợp số nguyên
 
@@ -55,7 +55,7 @@ point: (4, 0) "4" below
 point: (5, 0) "5" below
 :::
 
-Điểm biểu diễn số nguyên $a$ trên trục số gọi là **điểm $a$**. Trục số dựng đứng cũng được, như cột nhiệt kế: khi đó chiều dương hướng lên trên.
+Ta gọi điểm biểu diễn số nguyên $a$ trên trục số là **điểm $a$**. Bạn thử hình dung trục số dựng đứng như thang chia độ trên nhiệt kế. Khi ấy, chiều dương hướng lên trên.
 
 ## Số đối
 
@@ -207,11 +207,11 @@ Vậy địa điểm B lạnh nhất ($-4^\circ\text{C}$), địa điểm A ấm
 - Số đối của $a$ là $-a$; $-(-a)=a$; số đối của $0$ là $0$.
 - Số nằm bên trái thì nhỏ hơn: số âm $<0<$ số dương; với hai số âm, số nào "lớn hơn khi bỏ dấu" thì nhỏ hơn.
 
-Lần sau nghe bản tin "âm $2$ độ", bạn sẽ biết ngay nó nằm ở đâu trên trục số, và lạnh hơn "âm $1$ độ" bao nhiêu. Bài tiếp theo, ta sẽ học cách cộng, trừ những số này.
+Nếu bản tin báo trên núi là âm $2$ độ, còn ở một nơi khác là âm $1$ độ, bạn thử chỉ hai vị trí ấy trên trục số. Nơi nào lạnh hơn và lạnh hơn bao nhiêu độ? Bài sau sẽ giúp bạn cộng, trừ các số nguyên.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tầng hầm nằm phía nào so với tầng làm mốc?
+**Gợi ý cho bài đầu.** Nếu chọn tầng trệt làm mốc, bạn đi lên hay đi xuống để đến tầng hầm? Vậy nên dùng dấu nào?
 
 :::exercise
 Dùng số nguyên để biểu thị:

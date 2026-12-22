@@ -13,13 +13,13 @@ minutes: 35
 
 On a winter night in the mountains, the temperature drops by $3^\circ\text{C}$ every hour. Right now it is $0^\circ\text{C}$. What will the temperature be $4$ hours from now? You can do this in your head: four drops of $3$ degrees each, so $-12^\circ\text{C}$.
 
-What about $4$ hours **ago**? It was $12$ degrees warmer than now, that is, $12^\circ\text{C}$. If we write "$4$ hours ago" as $-4$ and "dropping $3$ degrees each hour" as $-3$, then we have just worked out $(-4)\cdot(-3)=12$. Two negative numbers multiplied together give a positive number. That sounds strange, but it is quite natural, and the sections below show you why.
+What was the temperature $4$ hours **ago**? It was $12$ degrees warmer than it is now, so the temperature was $12^\circ\text{C}$. We represent a shift of $4$ hours into the past by $-4$ and a drop of $3$ degrees per hour by $-3$. That gives us $(-4)\cdot(-3)=12$. Why does multiplying two negative numbers give a positive result? Look for a pattern in the products below.
 
 ![A temperature graph shows 12 °C four hours ago, 0 °C now, and −12 °C four hours later.](/assets/img/lesson-figures/integer-temperature.svg)
 
 ## Multiplying two integers with different signs
 
-Multiplying by a natural number is repeated addition. That is still true when the number being repeated is negative:
+Remember how you can write a sum of equal terms as a multiplication? Try it with a negative number as the repeated term:
 
 $$4\cdot(-3)=(-3)+(-3)+(-3)+(-3)=-12.$$
 
@@ -58,7 +58,7 @@ $$(-m)\cdot(-n)=m\cdot n\quad\text{where } m,\ n \text{ are non-zero natural num
 - The product of any integer and $0$ is always $0$.
 :::
 
-When you multiply several numbers, you only need to count the negative factors. Every two negative factors pair up into a positive product. So if the number of negative factors is even, the product is positive, and if it is odd, the product is negative (provided no factor is $0$).
+First check whether any factor is $0$. If none is, group the negative factors into pairs. Each pair has a positive product. An even number of negative factors gives a positive product. With an odd number, one negative factor is left over, so the product is negative.
 
 ## Properties of multiplication
 
@@ -270,11 +270,11 @@ So after the sale the shop has made a profit of $100$ thousand dong.
 - $a$ is divisible by $b$ ($b\ne0$) if $a=b\cdot q$ with $q$ an integer; the sign of the quotient follows the sign rule for products.
 - If $a\ \vdots\ b$, then $a$ is a multiple of $b$ and $b$ is a factor of $a$. Factors and multiples come in opposite pairs; $0$ is a multiple of every non-zero integer but a factor of none.
 
-Now the winter night from the opening holds no mystery: $4$ hours later it is $4\cdot(-3)=-12$ degrees, and $4$ hours earlier it was $(-4)\cdot(-3)=12$ degrees. The rule "negative times negative is positive" is just a short way of saying what happens when you go back in time while the temperature is falling. If you need to revise addition and subtraction, see [Adding and subtracting integers](lesson:add-subtract-integers).
+Back on that winter night, the temperature $4$ hours later is $4\cdot(-3)=-12$ degrees, while $4$ hours earlier it was $(-4)\cdot(-3)=12$ degrees. Can you explain why the signs differ even though the temperature falls at the same rate? For a refresher, see [Adding and subtracting integers](lesson:add-subtract-integers).
 
 ## Practice
 
-**A question to start with.** Do the factors in the first product have matching signs?
+**A question to start with.** Do the factors in the first product have the same sign or different signs? Can you predict the sign of the product before multiplying?
 
 :::exercise
 Calculate:

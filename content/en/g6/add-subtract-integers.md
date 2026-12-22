@@ -13,11 +13,11 @@ minutes: 35
 
 A submarine is at a height of $-20$ m, which means $20$ m below sea level. It dives another $15$ m. What is its height now? Then it rises $50$ m: is it above the water yet?
 
-You could count metre by metre on an upright number line, and you would get the answer. But with big numbers that takes far too long. What we need is a few short rules for adding and subtracting integers without drawing anything. All of those rules can be read off the number line.
+Picture a vertical number line with sea level as your starting reference. You could count metre by metre, but what if the submarine went much deeper? Notice which way it moves and how far it goes each time. Those two observations will help you work out the rules for adding and subtracting integers.
 
 ## Adding two integers with the same sign
 
-Two positive integers are added just like natural numbers, which you already know. So we look at two negative integers.
+You already know how to add two positive integers just as you would add natural numbers. What if both integers are negative?
 
 The submarine at $-20$ m dives another $15$ m: it keeps moving in the negative direction. It was $20$ down, it goes $15$ further down, so altogether it is $20+15=35$ m down. So $(-20)+(-15)=-35$.
 
@@ -58,14 +58,14 @@ Of those $50$ m, the first $35$ m only bring the submarine back to the surface, 
 
 What if it rises only $10$ m? Then $10$ m is not enough to make up for $35$ m. The submarine is still $35-10=25$ m under water. So $(-35)+10=-25$.
 
-Both calculations work the same way: take the larger number part minus the smaller one, and the result takes the sign of the "stronger" number.
+In both calculations, compare the distances of the two numbers from the origin. Subtract the shorter distance from the longer one and keep the sign of the number farther from the origin.
 
 :::theorem Adding two integers with different signs
 - Two opposite numbers add up to $0$: $a+(-a)=0$.
 - To add two integers with different signs that are not opposites, take the **larger** number part **minus** the **smaller** number part, then put in front of the result **the sign of the number with the larger number part**.
 :::
 
-Why do we subtract when signs differ? The numbers pull in opposite directions, so one partly cancels the other. It's like having $50$ thousand dong while owing $35$ thousand dong, leaving you with $15$ thousand dong after paying your debt.
+Why subtract when you are adding numbers with different signs? Imagine you have $50$ thousand dong and owe $35$ thousand dong. After paying the debt, you have $15$ thousand dong left. The two amounts partly cancel each other out, just like two moves in opposite directions on a number line.
 
 ## Properties of adding integers
 
@@ -111,7 +111,7 @@ $$a+(b-c+d)=a+b-c+d.$$
 $$a-(b-c+d)=a-b+c-d.$$
 :::
 
-Why must every sign change? Because subtracting a sum means adding the opposite of that sum, and to get the opposite of a sum we must take the opposite of each term.
+Why change every sign inside the brackets? Subtracting a sum means adding the opposite of the whole sum. To get that opposite, take the opposite of each term inside the brackets.
 
 The rule works in both directions. When it helps, we can put terms **into** brackets: if we put a "$-$" sign in front of the brackets, the terms going in must also change sign. For example, $57-18-82=57-(18+82)=57-100=-43$.
 
@@ -291,7 +291,7 @@ Back to the opening question: the submarine at $-20$ m dives $15$ m and reaches 
 
 ## Practice
 
-**A question to start with.** Do the two addends in the first sum have the same sign?
+**A question to start with.** Do the two addends in the first sum have the same sign or different signs? Which rule fits?
 
 :::exercise
 Calculate:

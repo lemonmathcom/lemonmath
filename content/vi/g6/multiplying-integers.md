@@ -13,13 +13,13 @@ minutes: 35
 
 Một đêm mùa đông ở vùng núi, cứ mỗi giờ nhiệt độ lại giảm $3^\circ\text{C}$. Lúc này nhiệt độ đang là $0^\circ\text{C}$. Sau $4$ giờ nữa, nhiệt độ sẽ là bao nhiêu? Câu này bạn nhẩm được: giảm bốn lần, mỗi lần $3$ độ, vậy là $-12^\circ\text{C}$.
 
-Thế còn $4$ giờ **trước** thì sao? Lúc ấy trời ấm hơn bây giờ $12$ độ, tức là $12^\circ\text{C}$. Nếu coi "$4$ giờ trước" là $-4$ và "mỗi giờ giảm $3$ độ" là $-3$, thì ta vừa tính $(-4)\cdot(-3)=12$. Hai số âm nhân với nhau lại ra số dương. Điều nghe có vẻ lạ này thật ra rất tự nhiên, và phần dưới đây sẽ cho bạn thấy vì sao.
+Giờ bạn thử tính ngược lại. Cách đây $4$ giờ, tức là **trước** thời điểm hiện tại, trời ấm hơn bây giờ $12$ độ, nên nhiệt độ khi ấy là $12^\circ\text{C}$. Ta ghi thời điểm cách đây $4$ giờ là $-4$ và mức thay đổi mỗi giờ khi nhiệt độ giảm $3$ độ là $-3$. Vậy ta vừa tính $(-4)\cdot(-3)=12$. Vì sao nhân hai số âm lại được một số dương? Bạn hãy theo dõi quy luật của các tích dưới đây.
 
 ![Đồ thị nhiệt độ qua ba mốc. Bốn giờ trước là 12 °C, hiện tại là 0 °C, bốn giờ sau là −12 °C.](/assets/img/lesson-figures/integer-temperature.svg)
 
 ## Nhân hai số nguyên khác dấu
 
-Phép nhân với số tự nhiên là phép cộng lặp lại. Điều đó vẫn đúng khi số được lặp lại là số âm:
+Bạn còn nhớ cách viết một tổng gồm nhiều số hạng bằng nhau thành phép nhân không? Hãy thử làm như vậy khi số hạng được lặp lại là một số âm:
 
 $$4\cdot(-3)=(-3)+(-3)+(-3)+(-3)=-12.$$
 
@@ -58,7 +58,7 @@ $$(-m)\cdot(-n)=m\cdot n\quad\text{với } m,\ n \text{ là số tự nhiên kh�
 - Tích của một số nguyên với $0$ luôn bằng $0$.
 :::
 
-Khi nhân nhiều số, bạn chỉ cần đếm các thừa số âm. Cứ hai thừa số âm ghép lại cho một tích dương. Vì thế nếu số thừa số âm là số chẵn thì tích dương, là số lẻ thì tích âm (với điều kiện không có thừa số nào bằng $0$).
+Trước khi xét dấu của một tích, bạn hãy kiểm tra xem có thừa số nào bằng $0$ không. Nếu không, hãy ghép các thừa số âm thành từng cặp. Mỗi cặp cho tích dương. Nếu số thừa số âm là số chẵn thì tích dương, còn nếu là số lẻ thì dư một thừa số âm nên tích âm.
 
 ## Tính chất của phép nhân
 
@@ -270,11 +270,11 @@ Vậy sau đợt bán hàng, cửa hàng lãi $100$ nghìn đồng.
 - $a$ chia hết cho $b$ ($b\ne0$) nếu $a=b\cdot q$ với $q$ nguyên; dấu của thương giống quy tắc dấu của tích.
 - Nếu $a\ \vdots\ b$ thì $a$ là bội của $b$, $b$ là ước của $a$. Ước và bội đi thành cặp đối nhau; $0$ là bội của mọi số nguyên khác $0$ nhưng không là ước của số nào.
 
-Giờ thì đêm mùa đông ở đầu bài không còn gì bí ẩn: $4$ giờ sau là $4\cdot(-3)=-12$ độ, $4$ giờ trước là $(-4)\cdot(-3)=12$ độ. Quy tắc "âm nhân âm ra dương" chỉ là cách nói gọn của việc đi ngược thời gian trong lúc nhiệt độ đang giảm. Nếu cần ôn lại phép cộng và trừ, bạn xem bài [Phép cộng và phép trừ số nguyên](lesson:add-subtract-integers).
+Trở lại đêm mùa đông, sau $4$ giờ nhiệt độ là $4\cdot(-3)=-12$ độ, còn $4$ giờ trước là $(-4)\cdot(-3)=12$ độ. Bạn thử giải thích vì sao cùng một mức giảm mỗi giờ mà hai kết quả lại trái dấu. Nếu cần, bạn có thể ôn lại bài [Phép cộng và phép trừ số nguyên](lesson:add-subtract-integers).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai thừa số đầu tiên cùng dấu hay trái dấu?
+**Gợi ý cho bài đầu.** Hai thừa số đầu tiên cùng dấu hay trái dấu? Bạn hãy dự đoán dấu của tích trước khi nhân.
 
 :::exercise
 Tính:
