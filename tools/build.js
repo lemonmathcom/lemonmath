@@ -58,6 +58,8 @@ function whyMathsPage(lang) {
 }
 
 const spot = require('./spot-error.js');
+const discoverMod = require('./discover.js');   // Khám phá Toán học (mẫu 22/12/2026)
+let discover = null;
 
 function spotLink(lang, d, vi, en) {
   return '<a href="' + relDir(d, spot.dir(lang)) + '">' + (lang === 'vi' ? vi : en) + ' →</a>';
@@ -676,7 +678,7 @@ function shell(o) {
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
     fcol(T.footCols[0], [FL(pressDir(lang), 'News'), FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle)].concat(world.navItems(lang).map((w) => FL(w[0], w[1]))).concat([FL(offlineDir(lang), T.offlineNav)])) +
-    fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
+    fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), discover && discover.footLink(lang) ? FL(discover.footLink(lang)[0], discover.footLink(lang)[1]) : '', API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
   // the drawer (phones, tablets held upright): the main menu first, then the lessons of this grade
@@ -1532,7 +1534,7 @@ function lessonPage(lang, ls) {
     onThemEnd +
     '<div class="lesson-actions"><button id="done-btn" class="btn btn-outline" type="button" aria-pressed="false" data-lesson="' + ls.id + '" data-on="' + esc(T.markedDone) + '" data-off="' + esc(T.markDone) + '" hidden><span class="chk" aria-hidden="true"></span><span class="done-text">' + esc(T.markDone) + '</span></button>' +
     // Gọn nút (18/12/2026): one row at the end of the lesson; the journey is in the bottom bar, "Tìm bước sai" moved into this row
-    (g.exam ? '' : ' <a class="jr-link" href="' + spotHref(lang, d, g, ch, ls) + '">🔎 ' + (lang === 'vi' ? 'Tìm bước sai' : 'Spot the error') + '</a>') + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
+    (g.exam ? '' : ' <a class="jr-link" href="' + spotHref(lang, d, g, ch, ls) + '">🔎 ' + (lang === 'vi' ? 'Tìm bước sai' : 'Spot the error') + '</a>') + (discover && !g.exam ? discover.lessonLink(lang, d, ls.id) : '') + (ch && hasReview(ch) ? ' <a class="jr-link" href="' + relDir(d, reviewDir(lang, ch)) + '">📝 ' + esc(T.review.short) + '</a>' : '') + chapterPracticeLink(lang, d, ch) + '</div>\n' + offBox(lang, d, g, ch) +
     '</article>\n' + pager;
   const search = lessonMeta(lang, ls);
   const learning = {
@@ -2952,6 +2954,9 @@ async function main() {
   LANGS.forEach((l) => { about[l] = loadPage(l, 'about'); privacy[l] = loadPage(l, 'privacy'); terms[l] = loadPage(l, 'teacher-terms'); contact[l] = loadPage(l, 'contact'); aiGuide[l] = loadPage(l, 'learning-with-ai'); history[l] = loadPage(l, 'history-of-maths'); paper[l] = loadPage(l, 'learn-on-paper'); parents[l] = loadPage(l, 'parents'); week[l] = loadPage(l, 'this-week'); puzzle[l] = loadPage(l, 'weekly-puzzle'); teach[l] = loadPage(l, 'teachers'); offline[l] = loadPage(l, 'offline'); });
   loadParentArticles();
   loadHandbooks();
+  discover = discoverMod.make({ ROOT, LANGS, LANG, px, grades, lessons, parseFront, render, marked, katex, esc, relDir, homeDir, lessonDir, other,
+    UI, pageActions, resolveLinks, put, shell, abs, crumbLD, seoTitle, clip, isoDay, gitDate, maxDay, loadPage, fail, warn });
+  discover.load();
   const examsIntro = {};
   LANGS.forEach((l) => { examsIntro[l] = loadPage(l, 'exams'); });
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
@@ -3010,6 +3015,7 @@ async function main() {
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
     if (puzzle[lang]) aboutPage(lang, puzzle[lang], puzzleDir);
     if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
+    if (discover) discover.build(lang);
     if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);
     if (teach[lang] && LIVE_DB) joinPage(lang);
     if (API_URL) studentResultsPage(lang);
