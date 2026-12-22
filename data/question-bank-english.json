@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53413,
+  "questionCount": 53423,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -63976,6 +63976,24 @@
     "737991e78e24b7aaf569f972": {"source":"[[LM0]]Kết quả rút gọn biểu thức [[LM1]] bằng[[LM2]]\n","en":"[[LM0]]Which expression is equal to [[LM1]] in simplest form?[[LM2]]\n"},
     "03c874b75ef14046f2c7e1b3": {"source":"[[LM0]]Hai lập phương cộng lại bằng [[LM1]], nên [[LM2]].[[LM3]]\n","en":"[[LM0]]The sum of the two cubes is [[LM1]], so [[LM2]].[[LM3]]\n"},
     "92a520f3f411256af3d664d5": {"source":"[[LM0]]Cho [[LM1]], phân giác [[LM2]] ([[LM3]]), biết: [[LM4]], [[LM5]], [[LM6]]. Độ dài đoạn thẳng [[LM7]] bằng:[[LM8]]\n","en":"[[LM0]]In [[LM1]], the angle bisector is [[LM2]] ([[LM3]]). Given [[LM4]], [[LM5]] and [[LM6]], find the length of [[LM7]].[[LM8]]\n"},
-    "1df35f0c751e8de8f783f839": {"source":"[[LM0]]Theo tính chất đường phân giác, [[LM1]] nên [[LM2]].[[LM3]]\n","en":"[[LM0]]By the angle bisector theorem, [[LM1]], so [[LM2]].[[LM3]]\n"}
+    "1df35f0c751e8de8f783f839": {"source":"[[LM0]]Theo tính chất đường phân giác, [[LM1]] nên [[LM2]].[[LM3]]\n","en":"[[LM0]]By the angle bisector theorem, [[LM1]], so [[LM2]].[[LM3]]\n"},
+    "32456f9421aae56d46cfcbb0": {"source":"Đề kiểm tra cuối học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Phước Thạnh","en":"Grade [[LM0]] Mathematics Final Exam, Semester II, School Year [[LM1]]–[[LM2]] – Phước Thạnh Lower Secondary School"},
+    "ecba01103da176fafab968d1": {"source":"[[LM0]]Hàm số bậc nhất là:[[LM1]]\n","en":"[[LM0]]Which function is linear?[[LM1]]\n"},
+    "4e073cbe05d3903d123349f2": {"source":"[[LM0]][[LM1]] có dạng [[LM2]] với [[LM3]].[[LM4]]\n","en":"[[LM0]][[LM1]] has the form [[LM2]] with [[LM3]].[[LM4]]\n"},
+    "9dde1b1fcf357bfbee5f6698": {"source":"[[LM0]]Trong các hàm số sau đây hàm số nào không là hàm số bậc nhất?[[LM1]]\n","en":"[[LM0]]Which of the following functions is not linear?[[LM1]]\n"},
+    "a2859e950f3feec427d4f639": {"source":"[[LM0]][[LM1]] không có dạng [[LM2]] với [[LM3]].[[LM4]]\n","en":"[[LM0]][[LM1]] does not have the form [[LM2]] with [[LM3]].[[LM4]]\n"},
+    "68a9a531c1c45221e8d4fb99": {"source":"[[LM0]]Hình chóp tứ giác đều có:[[LM1]]\n","en":"[[LM0]]Which statement describes a regular square pyramid?[[LM1]]\n"},
+    "4cabd4099914b8b4fa4d2842": {"source":"[[LM0]]Đáy và các mặt bên đều là các tam giác đều[[LM1]]\n","en":"[[LM0]]The base and lateral faces are all equilateral triangles.[[LM1]]\n"},
+    "3c3f9af128f91c058f93250a": {"source":"[[LM0]]Đáy và các mặt bên đều là tứ giác đều.[[LM1]]\n","en":"[[LM0]]The base and lateral faces are all squares.[[LM1]]\n"},
+    "9abd3f3060fc5e237112b73a": {"source":"[[LM0]]Đáy là hình chữ nhật và các mặt bên là các tam giác cân bằng nhau chung đỉnh.[[LM1]]\n","en":"[[LM0]]The base is a rectangle and the lateral faces are congruent isosceles triangles sharing an apex.[[LM1]]\n"},
+    "a4dcaee4a44840c451f93610": {"source":"[[LM0]]Đáy là hình vuông, các mặt bên là các tam giác cân bằng nhau chung đỉnh.[[LM1]]\n","en":"[[LM0]]The base is a square and the lateral faces are congruent isosceles triangles sharing an apex.[[LM1]]\n"},
+    "2e4db296b6a7469e03558889": {"source":"[[LM0]]Đáy là hình vuông; các cạnh bên bằng nhau nên các mặt bên là những tam giác cân bằng nhau, chung đỉnh.[[LM1]]\n","en":"[[LM0]]The base is a square. The lateral edges have equal lengths, so the lateral faces are congruent isosceles triangles sharing an apex.[[LM1]]\n"},
+    "d44bcebd87a20e2e94a6a662": {"source":"[[LM0]]Trong các điểm sau, điểm nào thuộc đồ thị hàm số [[LM1]]?[[LM2]]\n","en":"[[LM0]]Which of the following points lies on the graph of [[LM1]]?[[LM2]]\n"},
+    "3af066ddf266efb8905409de": {"source":"[[LM0]]Thay [[LM1]] vào [[LM2]] ta được [[LM3]], nên điểm [[LM4]] thuộc đồ thị hàm số.[[LM5]]\n","en":"[[LM0]]Substituting [[LM1]] into [[LM2]] gives [[LM3]], so the point [[LM4]] lies on the graph.[[LM5]]\n"},
+    "2cdf6dbd547de6c4bbf4bce2": {"source":"[[LM0]]Cho hàm số [[LM1]]. Giá trị của [[LM2]] là?[[LM3]]\n","en":"[[LM0]]Given the function [[LM1]], what is the value of [[LM2]]?[[LM3]]\n"},
+    "ef0a3f2d5395b72283db4c56": {"source":"[[LM0]]Thay [[LM1]] vào [[LM2]]: [[LM3]].[[LM4]]\n","en":"[[LM0]]Substituting [[LM1]] into [[LM2]] gives [[LM3]].[[LM4]]\n"},
+    "6df2ef6b50b3db9999017d7b": {"source":"[[LM0]]Trong các đường thẳng sau, đường thẳng nào tạo với [[LM1]] một góc tù?[[LM2]]\n","en":"[[LM0]]Which of the following lines makes an obtuse angle with the positive direction of [[LM1]]?[[LM2]]\n"},
+    "1dd63fd02756d370918ffbff": {"source":"[[LM0]]Đường thẳng [[LM1]] tạo với trục [[LM2]] một góc tù khi hệ số góc [[LM3]]. Ở đây [[LM4]].[[LM5]]\n","en":"[[LM0]]The line [[LM1]] makes an obtuse angle with the positive direction of the [[LM2]] axis when its slope satisfies [[LM3]]. Here, [[LM4]].[[LM5]]\n"},
+    "825a5930d1fec45dfe1c2068": {"source":"[[LM0]]Phương trình [[LM1]] có nghiệm là?[[LM2]]\n","en":"[[LM0]]What is the solution of the equation [[LM1]]?[[LM2]]\n"}
   }
 }

@@ -3783,6 +3783,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "66007dc3b9250c856ab0d7dab37998134ce426bd"
+  },
+  "yy2nvq": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 8 năm học 2025–2026 – Trường THCS Hát Môn",
+   "source": "Trường THCS Hát Môn",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "8c67317197c446508fca96d8bd767daab80f3edc"
+  },
+  "pycrmx": {
+   "grade": 8,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 8 năm học 2025–2026 – Trường THCS Phước Thạnh",
+   "source": "Trường THCS Phước Thạnh",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "b36aba4f9436b780c686b369821d1c7ade31c88d"
   }
  },
  "questions": [
@@ -51800,6 +51816,216 @@
    "answer": "C",
    "solution": "Vì $\\widehat{B} = 100^\\circ > 90^\\circ$ là góc tù nên $\\widehat{B}$ là góc lớn nhất, do đó cạnh đối diện $AC$ là cạnh lớn nhất.",
    "lesson": "g7/angles-and-opposite-sides",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yy2nvq",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình $3x-6=0$ có nghiệm là",
+   "options": [
+    "$x=0$",
+    "$x=-2$",
+    "$x=2$",
+    "$x=-4$"
+   ],
+   "answer": "C",
+   "solution": "$3x-6=0\\Rightarrow 3x=6\\Rightarrow x=2$.",
+   "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yy2nvq",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Điều kiện của biến $x$ để phân thức $\\frac{3x}{x^2-9}$ được xác định là",
+   "options": [
+    "$x\\ne\\pm3$",
+    "$x\\ne3$",
+    "$x\\ne-3$",
+    "$x\\ne0$ và $x\\ne\\pm3$"
+   ],
+   "answer": "A",
+   "solution": "Mẫu khác $0$: $x^2-9=(x-3)(x+3)\\ne0\\Rightarrow x\\ne\\pm3$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yy2nvq",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Hàm số bậc nhất là:",
+   "options": [
+    "$y=\\frac{1}{x}$",
+    "$y=2x^2+5$",
+    "$y=2x+1$",
+    "$y=2025$"
+   ],
+   "answer": "C",
+   "solution": "$y=2x+1$ có dạng $y=ax+b$ với $a=2\\ne0$.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yy2nvq",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+   "variant": false,
+   "prompt": "Trong các hàm số sau đây hàm số nào không là hàm số bậc nhất?",
+   "options": [
+    "$y=\\frac{2}{x}-7$",
+    "$y=2x+3$",
+    "$y=2025x$",
+    "$y=mx+2\\ (m\\ne0)$"
+   ],
+   "answer": "A",
+   "solution": "$y=\\frac{2}{x}-7$ không có dạng $y=ax+b$ với $a\\ne0$.",
+   "lesson": "g8/linear-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yy2nvq",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{x-4}{2}-\\frac{x}{2}$ là",
+   "options": [
+    "$-2$",
+    "$\\frac{4x}{2}$",
+    "$\\frac{2x-4}{2}$",
+    "$\\frac{1}{2}$"
+   ],
+   "answer": "A",
+   "solution": "$\\frac{x-4}{2}-\\frac{x}{2}=\\frac{x-4-x}{2}=\\frac{-4}{2}=-2$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yy2nvq",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình chóp tam giác đều. Hình chóp tứ giác đều",
+   "variant": false,
+   "prompt": "Hình chóp tứ giác đều có:",
+   "options": [
+    "Đáy và các mặt bên đều là các tam giác đều",
+    "Đáy và các mặt bên đều là tứ giác đều.",
+    "Đáy là hình chữ nhật và các mặt bên là các tam giác cân bằng nhau chung đỉnh.",
+    "Đáy là hình vuông, các mặt bên là các tam giác cân bằng nhau chung đỉnh."
+   ],
+   "answer": "D",
+   "solution": "Đáy là hình vuông; các cạnh bên bằng nhau nên các mặt bên là những tam giác cân bằng nhau, chung đỉnh.",
+   "lesson": "g8/regular-triangular-pyramids",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "pycrmx",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Trong các điểm sau, điểm nào thuộc đồ thị hàm số $y = x + 5$?",
+   "options": [
+    "$(1;1)$",
+    "$(2;2)$",
+    "$(3;3)$",
+    "$(2;7)$"
+   ],
+   "answer": "D",
+   "solution": "Thay $x = 2$ vào $y = x + 5$ ta được $y = 2 + 5 = 7$, nên điểm $(2;7)$ thuộc đồ thị hàm số.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "pycrmx",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Khái niệm hàm số và đồ thị của hàm số",
+   "variant": false,
+   "prompt": "Cho hàm số $y = f(x) = x + 2026$. Giá trị của $f(2)$ là?",
+   "options": [
+    "$10$",
+    "$2028$",
+    "$2026$",
+    "$2$"
+   ],
+   "answer": "B",
+   "solution": "Thay $x = 2$ vào $f(x)$: $f(2) = 2 + 2026 = 2028$.",
+   "lesson": "g8/intro-functions-graphs",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "pycrmx",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hệ số góc của đường thẳng",
+   "variant": false,
+   "prompt": "Trong các đường thẳng sau, đường thẳng nào tạo với $Ox$ một góc tù?",
+   "options": [
+    "$y = 5x + 2$",
+    "$y = 4x^2 + 1$",
+    "$y = 7x + 5$",
+    "$y = -3x + 2$"
+   ],
+   "answer": "D",
+   "solution": "Đường thẳng $y = ax + b$ tạo với trục $Ox$ một góc tù khi hệ số góc $a < 0$. Ở đây $a = -3 < 0$.",
+   "lesson": "g8/gradient-of-a-line",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "pycrmx",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phương trình bậc nhất một ẩn",
+   "variant": false,
+   "prompt": "Phương trình $2 + 3x = 2x + 3$ có nghiệm là?",
+   "options": [
+    "$x = 4$",
+    "$x = 1$",
+    "$x = 3$",
+    "$x = 2$"
+   ],
+   "answer": "B",
+   "solution": "$2 + 3x = 2x + 3 \\Leftrightarrow 3x - 2x = 3 - 2 \\Leftrightarrow x = 1$.",
+   "lesson": "g8/linear-equations-one-unknown",
    "levels": [
     "TH"
    ]
