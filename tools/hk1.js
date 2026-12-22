@@ -132,7 +132,8 @@ module.exports = async function buildReview(out, analytics, siteUrl = 'https://l
       return `<li><a href="de-${id}.pdf">Đề ${id}${grade==='12'?' · 12'+id:''}</a><a href="giai-${id}.pdf" aria-label="Lời giải đề ${id}">Lời giải</a></li>`;
     }).join('');
     write(dir, `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${title} theo mẫu Hà Nội | Lemonmath</title><link rel="canonical" href="${siteUrl}/${root}${dir}">
+<title>${title} theo mẫu Hà Nội | Lemonmath</title>
+<meta name="description" content="${title} theo mẫu đề Hà Nội 18/12/2026: ${info}. Mỗi đề có file PDF in A4 và lời giải riêng để em tự chấm."><link rel="canonical" href="${siteUrl}/${root}${dir}">
 <style>body{font:17px/1.55 system-ui;color:#173832;max-width:660px;padding:20px;margin:auto}h1{font-size:clamp(26px,5vw,36px);line-height:1.2}a{color:#005a4d;font-weight:600}ul{padding:0}li,nav{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #c9ded7;padding:10px 0}li a{padding:10px}li a:first-child{background:#005a4d;color:white;border-radius:9px;padding:10px 18px;text-decoration:none}small{color:#47625b}</style>${analytics}</head>
 <body><nav><a href="/vi/">Lemonmath</a><a href="../../">Ôn học kì I</a></nav><main><h1>${title}</h1><b>${info}</b>
 <p>Lemonmath biên soạn theo <a href="../../ha-noi-2026/">mẫu đề Hà Nội ngày 18/12/2026</a>. Đây là các đề luyện tập cùng dạng, có thay đổi dữ kiện.</p>

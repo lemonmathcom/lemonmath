@@ -1,7 +1,8 @@
 ---
 title: Trợ lý Giảng dạy Toán
+seotitle: Trợ lý Giảng dạy Toán: tạo đề và giao bài miễn phí | Lemonmath
 subtitle: Hệ thống công cụ và học liệu hỗ trợ giảng dạy toán
-description: Chọn câu từ ngân hàng để tạo nhiều mã đề, tổ chức làm bài trực tiếp hoặc giao bài về nhà và theo dõi kết quả của lớp.
+description: Thầy cô chọn câu từ ngân hàng có đáp án và lời giải để tạo nhiều mã đề, in PDF, cho cả lớp làm trực tiếp hoặc giao bài về nhà và xem kết quả. Miễn phí.
 lead: Thầy cô có thể soạn đề theo bài đang dạy, cho cả lớp làm ngay trong tiết học hoặc giao về nhà để xem các em còn vướng ở đâu.
 ---
 

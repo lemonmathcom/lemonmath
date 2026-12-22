@@ -190,7 +190,7 @@ function examBankPages(lang, root, examRoot, journeyUrl, schoolMocks) {
       ? '<h2>' + esc(labels.sources) + '</h2>' + linkList(exam.sources.map((source) => link(source.url, source.title[lang])))
       : '';
     pages.push({
-      suffix: exam.id, title: exam.title[lang], description: (lang === 'vi'
+      suffix: exam.id, title: exam.title[lang], seo: lang === 'vi' ? 'Ngân hàng câu hỏi ' + exam.title.vi : exam.title.en + ' question bank', description: (lang === 'vi'
         ? exam.title[lang] + ': ' + labels.count(questionCount(exam)) + ' luyện theo chủ đề, mỗi câu có đáp án và lời giải chi tiết.'
         : exam.title[lang] + ': ' + labels.count(questionCount(exam)) + ' to practise by topic, each with an answer and a worked solution.'),
       body: crumb(link(root, labels.title)) + '<header class="gradehead"><div><h1>' + esc(exam.title[lang]) +

@@ -255,8 +255,11 @@ function libraryArchive(lang) {
 }
 
 function dropboxPageDescription(lang, page) {
-  if (lang === 'en') return page.name + '. Browse Vietnamese maths downloads.';
-  return page.name + '. Tìm và tải tệp trên Lemonmath.';
+  // Says how many files the folder holds, so the search result tells a parent or teacher what they will find (22/12/2026).
+  const n = page.total || (page.children ? page.children.reduce((a, c) => a + c.files.length, 0) : 0);
+  const count = n ? new Intl.NumberFormat(lang === 'vi' ? 'vi-VN' : 'en-US').format(n) : '';
+  if (lang === 'en') return page.name + (count ? ': ' + count + ' Vietnamese maths files' : ': Vietnamese maths files') + ' to view and download for free, for self-study and class revision.';
+  return page.name + (count ? ': ' + count + ' tài liệu Toán' : ': tài liệu Toán') + ' để xem và tải về miễn phí, dùng cho tự học và ôn tập trên lớp.';
 }
 
 const groupPage = (dir, page) => page === 1 ? dir : dir + '/trang-' + page;
