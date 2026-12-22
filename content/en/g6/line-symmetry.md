@@ -11,23 +11,23 @@ minutes: 35
 - Use symmetry to find lengths and areas and to explain things in everyday life.
 :::
 
-Have you ever cut a heart out of paper? People do not draw a whole heart and then cut it out. They fold the paper in half, cut only **half** a heart against the fold, and open it up. The two halves match like a mirror image, and the heart is far more even than one drawn by hand.
+Fold a sheet of paper in two. Draw **half** a heart with both ends of the curve on the fold. Cut along the curve and open the paper. Each half of the heart is a mirror image of the other.
 
-A playing card has a different odd feature: whether you hold it the right way up or upside down, the picture looks exactly the same. There is no fold here at all. The card is "balanced" in another way: turn it half a turn and it lands on itself.
+Now look at a playing card with a king at each end. Give the card a half-turn. Can you tell which king was at the top? The picture looks exactly as it did before.
 
-These two kinds of balance have their own names in mathematics: line symmetry and point symmetry. Once you understand them, you will see why so many things around us, from a butterfly to a pinwheel, are beautiful in such a regular way.
+Folding the paper heart shows you line symmetry. Giving the card a half-turn shows you point symmetry. Let’s explore how these two tests work.
 
 ## Shapes with a line of symmetry
 
-Back to the paper heart. The fold is a straight line that splits the shape into two parts. When we fold along that line, the two parts **coincide exactly**.
+Fold the paper heart along the original crease. Do the curved edges **coincide exactly**? The straight line along the crease divides the heart into two parts that match when folded together.
 
 :::definition Line of symmetry
 A line $d$ splits a shape into two parts so that, if we fold the shape along $d$, the two parts coincide exactly. Then we say the shape is a **shape with a line of symmetry**, and $d$ is a **line of symmetry** of the shape.
 :::
 
-A shape can have one line of symmetry, several, or none. The simplest test: cut the shape out of paper and find how many ways it can be folded in half so that the two halves match.
+A shape may have one line of symmetry, several or none at all. Cut the shape out of paper and try folding it in different directions. How many folds make the two halves match exactly?
 
-Try it with a rectangle. Fold along the line joining the midpoints of the two long sides: the halves match. Fold along the line joining the midpoints of the two short sides: they match again. So a rectangle has two lines of symmetry.
+Cut out a rectangle with two long sides and two short sides. Bring the short sides together, crease the paper and unfold it. Repeat with the long sides. Each crease joins the midpoints of a pair of opposite sides. These are the two lines of symmetry of this rectangle.
 
 :::diagram The two lines of symmetry $m$ and $n$ of a rectangle
 alt: Rectangle ABCD with two dashed lines through the midpoints of opposite sides: a vertical line m and a horizontal line n
@@ -83,7 +83,7 @@ The table shows something interesting. A square is both a rectangle and a rhombu
 
 ## Shapes with a centre of symmetry
 
-A parallelogram has no line of symmetry. Yet when we look at it, it still seems balanced. Why?
+Look at the parallelogram below. You cannot fold it so that the two halves match exactly. Why does it still look balanced?
 
 Put the tip of a pencil on the point $O$ where the diagonals meet and turn the parallelogram **half a turn** about $O$. The vertex $A$ moves to where $C$ was, the vertex $B$ moves to where $D$ was, and the whole shape lands exactly on its old position.
 
@@ -118,17 +118,17 @@ There is another way to recognise this, without turning. Take any point $M$ of t
 
 ## Two kinds of symmetry: do not mix them up
 
-A line of symmetry goes with **folding**. A centre of symmetry goes with **turning half a turn**. The two properties are independent:
+Think of **folding** when you look for a line of symmetry. For a centre of symmetry, try **a half-turn** about a point. A shape can have both kinds of symmetry or just one of them:
 
 - An equilateral triangle has three lines of symmetry but no centre of symmetry. After half a turn, the top vertex points downwards.
-- A parallelogram has a centre of symmetry but no line of symmetry.
+- The parallelogram shown above has a centre of symmetry but no line of symmetry.
 - A rectangle, a rhombus, a square, a regular hexagon and a circle have both.
 
 Symmetry is not just for looking at. A builder making a gate with a line of symmetry only needs to measure one half. An engineer designs a fan with a centre of symmetry so that it does not wobble as it spins. And in mathematics, symmetry tells us a lot without measuring: two parts that are symmetric to each other are equal.
 
 ## Examples
 
-We start by counting lines of symmetry, with reasons.
+Count the lines of symmetry and explain why each line passes the folding test.
 
 :::example Counting lines of symmetry
 How many lines of symmetry does each shape have? Point them out.
@@ -150,7 +150,7 @@ c) Fold a parallelogram along a diagonal or along a line joining the midpoints o
 So a square has $4$ lines of symmetry, an isosceles trapezium has $1$ and a parallelogram has $0$.
 :::
 
-Capital letters are a very good place to train your eye.
+Look at each capital letter. Where could you fold it so that the two halves match exactly?
 
 :::example Symmetry of letters
 Consider the capital letters, written with plain straight strokes: A, H, N, T, Z.
@@ -176,7 +176,7 @@ So a) the letters A, T, H have a line of symmetry; b) the letters H, N, Z have a
 **Remark.** H has both kinds of symmetry; N and Z have only a centre; A and T have only a line.
 :::
 
-A centre of symmetry is the midpoint of every segment joining two symmetric points. That gives us lengths.
+The centre of symmetry is the midpoint of the segment joining a point to its image after a half-turn. How can you use this fact to find the missing length?
 
 :::example The centre of symmetry of a parallelogram
 A parallelogram $ABCD$ has centre of symmetry $O$, with $AC=10$ cm and $BD=6$ cm.
@@ -224,7 +224,7 @@ The vertex opposite $B$ is $E$ (because $BE$ is a main diagonal), so the point s
 So a regular hexagon has $6$ lines of symmetry and centre of symmetry $O$, and $E$ is symmetric to $B$ about $O$.
 :::
 
-Finally, we go back to the paper-folding trick from the opening.
+Remember how you cut out the paper heart? This time, try to predict what you will see when you unfold the paper.
 
 :::example Folding and cutting paper
 Mai folds a sheet of paper in half and cuts a right-angled trapezium against the fold: the side on the fold is $5$ cm long and perpendicular to the two bases; the bases are $3$ cm and $7$ cm long. When Mai opens the paper, what shape does she get? Find the area of that shape.
@@ -275,13 +275,13 @@ So Mai gets an isosceles trapezium with an area of $50\ \text{cm}^2$.
 - Centre of symmetry: turn the shape half a turn about the point and it lands on itself; the centre is the midpoint of the segment joining two symmetric points.
 - Number of lines of symmetry: equilateral triangle $3$; square $4$; regular hexagon $6$; rectangle $2$; rhombus $2$; isosceles trapezium $1$; parallelogram $0$; circle infinitely many.
 - With a centre of symmetry: parallelogram, rectangle, rhombus, square (where the diagonals meet), regular hexagon, circle. Without: equilateral triangle, isosceles trapezium.
-- Two parts that are symmetric to each other are equal: this gives lengths and areas without measuring.
+- Matching parts have equal areas, and corresponding segments have equal lengths. You can use this to find lengths and areas without measuring.
 
 The paper heart is even because the fold is its line of symmetry. The playing card looks the same upside down because it has a centre of symmetry. From now on, when you see a shape that is beautiful in a regular way, try asking: is it beautiful because it folds, or because it turns? To revise the sides, angles and diagonals of the shapes in this lesson, see [familiar flat shapes](lesson:triangles-squares-hexagons).
 
 ## Practice
 
-**A question to start with.** Which fold would make the two parts match exactly?
+**A question to start with.** Imagine folding each paper shape. Do all the edges of the two halves line up exactly?
 
 :::exercise
 State the number of lines of symmetry of each shape: equilateral triangle, rhombus, parallelogram, regular hexagon, circle.
@@ -291,7 +291,7 @@ State the number of lines of symmetry of each shape: equilateral triangle, rhomb
 
 **Steps:**
 1. For each shape, think how many ways it can be folded in half so that the halves coincide.
-2. Write down the number of ways.
+2. Count the distinct creases you found.
 
 ::solution
 An equilateral triangle has $3$ lines of symmetry, each through a vertex and the midpoint of the opposite side.
@@ -345,7 +345,7 @@ b) Which letters have a centre of symmetry?
 
 **Steps:**
 1. For each letter, try folding vertically and horizontally.
-2. Try turning the letter half a turn (turn the paper upside down).
+2. Keep the paper flat on the table and give it a half-turn. Does the letter match its original outline?
 
 ::solution
 a) The letter M has one vertical line of symmetry.

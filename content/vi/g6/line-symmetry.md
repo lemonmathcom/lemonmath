@@ -11,23 +11,23 @@ minutes: 35
 - Dùng tính đối xứng để tìm độ dài, diện tích và giải thích các hiện tượng trong đời sống.
 :::
 
-Bạn đã từng cắt hình trái tim bằng giấy chưa? Người ta không vẽ cả trái tim rồi cắt, mà gấp đôi tờ giấy lại, chỉ cắt **một nửa** trái tim sát nếp gấp rồi mở ra. Hai nửa giống hệt nhau như soi gương và trái tim cân đối hơn hẳn so với vẽ tay.
+Bạn thử gấp đôi một tờ giấy, vẽ **một nửa** trái tim sao cho hai đầu nét vẽ nằm trên nếp gấp, rồi cắt theo nét vẽ. Khi mở tờ giấy ra, bạn thấy hai nửa trái tim giống nhau như hình với bóng trong gương.
 
-Còn lá bài tây thì có một điều lạ khác: bạn cầm xuôi hay cầm ngược, hình trên lá bài vẫn y như cũ. Không có nếp gấp nào ở đây cả. Lá bài "cân đối" theo một kiểu khác: xoay nửa vòng thì trùng với chính nó.
+Bây giờ, hãy nhìn một lá bài có hình vua hai đầu. Nếu xoay lá bài nửa vòng, bạn có nhận ra đầu nào vừa ở phía trên không? Hình trên lá bài lại trùng với chính nó.
 
-Hai kiểu cân đối ấy có tên riêng trong toán học là đối xứng trục và đối xứng tâm. Hiểu được chúng, bạn sẽ thấy vì sao nhiều thứ quanh ta, từ con bướm đến chiếc chong chóng, lại đẹp một cách đều đặn như vậy.
+Với trái tim giấy, bạn thử gấp. Với lá bài, bạn thử xoay nửa vòng. Hai cách thử ấy giúp bạn nhận ra hai kiểu đối xứng trong toán học là đối xứng trục và đối xứng tâm.
 
 ## Hình có trục đối xứng
 
-Trở lại trái tim giấy. Nếp gấp là một đường thẳng chia hình thành hai phần. Khi gấp theo đường ấy, hai phần **chồng khít** lên nhau.
+Hãy gấp trái tim giấy theo nếp cũ. Bạn có thấy hai đường cong ở hai bên **chồng khít** lên nhau không? Đường thẳng dọc theo nếp gấp chia trái tim thành hai phần trùng khít khi gấp lại.
 
 :::definition Trục đối xứng
 Đường thẳng $d$ chia một hình thành hai phần mà nếu gấp hình theo đường thẳng $d$ thì hai phần đó chồng khít lên nhau. Khi đó ta nói hình đó là **hình có trục đối xứng** và $d$ là **trục đối xứng** của nó.
 :::
 
-Một hình có thể có một trục đối xứng, nhiều trục đối xứng hoặc không có trục nào. Cách thử đơn giản nhất là bạn cắt hình bằng giấy rồi tìm xem có bao nhiêu cách gấp đôi để hai nửa trùng khít nhau.
+Một hình có thể có một trục đối xứng, nhiều trục đối xứng hoặc không có trục nào. Bạn hãy cắt hình đó bằng giấy rồi thử gấp theo các hướng khác nhau. Có bao nhiêu nếp gấp khiến hai nửa chồng khít lên nhau?
 
-Hãy thử với hình chữ nhật. Gấp theo đường nối trung điểm hai chiều dài: trùng khít. Gấp theo đường nối trung điểm hai chiều rộng: cũng trùng khít. Vậy hình chữ nhật có hai trục đối xứng.
+Bạn thử cắt một hình chữ nhật có chiều dài lớn hơn chiều rộng. Gấp sao cho hai cạnh ngắn trùng nhau rồi mở ra. Làm tương tự với hai cạnh dài. Mỗi nếp gấp nối trung điểm của một cặp cạnh đối diện. Đó là hai trục đối xứng của hình chữ nhật này.
 
 :::diagram Hai trục đối xứng $m$ và $n$ của hình chữ nhật
 alt: Hình chữ nhật ABCD với hai đường nét đứt đi qua trung điểm các cặp cạnh đối: đường thẳng đứng m và đường nằm ngang n
@@ -83,7 +83,7 @@ Bảng này cho thấy một điều thú vị. Hình vuông vừa là hình ch�
 
 ## Hình có tâm đối xứng
 
-Hình bình hành không có trục đối xứng nào. Thế nhưng nhìn nó, ta vẫn thấy cân đối. Vì sao?
+Bạn nhìn hình bình hành dưới đây xem. Dù không tìm được nếp gấp nào để hai nửa chồng khít, bạn vẫn thấy hình cân đối. Vì sao vậy?
 
 Hãy đặt đầu bút chì vào giao điểm $O$ của hai đường chéo rồi xoay hình bình hành **nửa vòng** quanh $O$. Đỉnh $A$ đi tới chỗ của đỉnh $C$, đỉnh $B$ đi tới chỗ của đỉnh $D$, và cả hình nằm trùng khít lên vị trí cũ.
 
@@ -118,17 +118,17 @@ Có một cách nhận biết khác, không cần xoay. Lấy một điểm $M$ 
 
 ## Hai kiểu đối xứng, đừng lẫn với nhau
 
-Trục đối xứng gắn với động tác **gấp**. Tâm đối xứng gắn với động tác **xoay nửa vòng**. Hai tính chất này độc lập với nhau:
+Để phân biệt hai kiểu đối xứng, bạn hãy nhớ hai động tác. Tìm trục đối xứng bằng cách **gấp** hình. Tìm tâm đối xứng bằng cách **xoay nửa vòng** quanh điểm bạn chọn. Một hình có thể có cả hai tính chất hoặc chỉ có một trong hai:
 
 - Tam giác đều có ba trục đối xứng nhưng không có tâm đối xứng. Xoay nửa vòng, đỉnh ở trên sẽ chúi xuống dưới.
-- Hình bình hành có tâm đối xứng nhưng không có trục đối xứng.
+- Hình bình hành như hình trên có tâm đối xứng nhưng không có trục đối xứng.
 - Hình chữ nhật, hình thoi, hình vuông, lục giác đều, hình tròn có cả hai.
 
 Tính đối xứng không chỉ để ngắm. Người thợ xây một chiếc cổng có trục đối xứng chỉ cần đo một nửa. Kĩ sư thiết kế cánh quạt có tâm đối xứng để khi quay nó không bị lệch. Còn trong toán học, đối xứng giúp ta biết nhiều điều mà không cần đo: hai phần đối xứng với nhau thì bằng nhau.
 
 ## Ví dụ
 
-Ta bắt đầu bằng việc đếm trục đối xứng, kèm theo lí do.
+Bạn hãy đếm các trục đối xứng và giải thích vì sao mỗi đường bạn chọn là một trục đối xứng.
 
 :::example Đếm số trục đối xứng
 Mỗi hình sau có bao nhiêu trục đối xứng? Hãy chỉ ra các trục đó.
@@ -150,7 +150,7 @@ c) Gấp hình bình hành theo đường chéo hay theo đường nối trung �
 Vậy hình vuông có $4$ trục, hình thang cân có $1$ trục, hình bình hành có $0$ trục đối xứng.
 :::
 
-Chữ cái in hoa là nơi luyện mắt rất tốt.
+Nhìn từng chữ cái in hoa, bạn thử hình dung xem có thể gấp chữ theo đường nào để hai nửa chồng khít.
 
 :::example Đối xứng của các chữ cái
 Xét các chữ cái in hoa, nét thẳng đơn giản: A, H, N, T, Z.
@@ -176,7 +176,7 @@ Vậy a) các chữ A, T, H có trục đối xứng; b) các chữ H, N, Z có 
 **Nhận xét.** Chữ H có cả hai kiểu đối xứng; chữ N và Z chỉ có tâm; chữ A và T chỉ có trục.
 :::
 
-Tâm đối xứng là trung điểm của mọi đoạn nối hai điểm đối xứng. Điều đó cho ta độ dài.
+Tâm đối xứng là trung điểm của đoạn thẳng nối hai điểm đối xứng qua tâm đó. Bạn thử dùng tính chất này để tìm độ dài cần tính.
 
 :::example Tâm đối xứng của hình bình hành
 Cho hình bình hành $ABCD$ có tâm đối xứng $O$, biết $AC=10$ cm và $BD=6$ cm.
@@ -224,7 +224,7 @@ b) Quay lục giác đều nửa vòng quanh $O$, mỗi đỉnh tới vị trí 
 Vậy lục giác đều có $6$ trục đối xứng, có tâm đối xứng $O$, và $E$ đối xứng với $B$ qua $O$.
 :::
 
-Cuối cùng, ta trở lại với trò gấp giấy ở đầu bài.
+Bạn còn nhớ cách cắt trái tim giấy không? Lần này, hãy dự đoán hình bạn sẽ thấy khi mở giấy ra.
 
 :::example Gấp giấy cắt hình
 Bạn Mai gấp đôi một tờ giấy rồi cắt một hình thang vuông sát nếp gấp: cạnh nằm trên nếp gấp dài $5$ cm và vuông góc với hai đáy; hai đáy dài $3$ cm và $7$ cm. Khi mở tờ giấy ra, Mai được hình gì? Tính diện tích của hình đó.
@@ -275,13 +275,13 @@ Vậy Mai được một hình thang cân có diện tích $50\ \text{cm}^2$.
 - Tâm đối xứng: quay hình nửa vòng quanh điểm đó thì hình trùng với chính nó; tâm là trung điểm của đoạn nối hai điểm đối xứng.
 - Số trục đối xứng: tam giác đều $3$; hình vuông $4$; lục giác đều $6$; hình chữ nhật $2$; hình thoi $2$; hình thang cân $1$; hình bình hành $0$; hình tròn vô số.
 - Có tâm đối xứng: hình bình hành, hình chữ nhật, hình thoi, hình vuông (giao điểm hai đường chéo), lục giác đều, hình tròn. Không có: tam giác đều, hình thang cân.
-- Hai phần đối xứng với nhau thì bằng nhau: nhờ đó ta suy ra độ dài, diện tích mà không cần đo.
+- Hai phần đối xứng có diện tích bằng nhau và các đoạn thẳng tương ứng dài bằng nhau. Bạn có thể dùng tính chất này để tìm độ dài hoặc diện tích mà không cần đo.
 
 Trái tim giấy cân đối vì nếp gấp là trục đối xứng của nó. Lá bài cầm ngược vẫn như cũ vì nó có tâm đối xứng. Từ giờ, khi thấy một hình đẹp một cách đều đặn, bạn thử tự hỏi: nó đẹp nhờ gấp được, hay nhờ xoay được? Để ôn lại cạnh, góc, đường chéo của các hình trong bài, bạn xem bài [các hình phẳng quen thuộc](lesson:triangles-squares-hexagons).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Gấp theo đường nào thì hai phần hình chồng khít lên nhau?
+**Gợi ý cho bài đầu.** Bạn thử hình dung mình gấp từng hình bằng giấy. Với mỗi nếp gấp, các cạnh của hai nửa có chồng khít lên nhau không?
 
 :::exercise
 Cho biết số trục đối xứng của mỗi hình sau: tam giác đều, hình thoi, hình bình hành, lục giác đều, hình tròn.
@@ -291,7 +291,7 @@ Cho biết số trục đối xứng của mỗi hình sau: tam giác đều, h�
 
 **Gợi ý các bước:**
 1. Với mỗi hình, nghĩ xem có bao nhiêu cách gấp đôi cho hai nửa chồng khít.
-2. Ghi lại số cách gấp.
+2. Đếm các nếp gấp khác nhau vừa tìm được.
 
 ::solution
 Tam giác đều có $3$ trục đối xứng, mỗi trục đi qua một đỉnh và trung điểm cạnh đối diện.
@@ -345,7 +345,7 @@ b) Chữ nào có tâm đối xứng?
 
 **Gợi ý các bước:**
 1. Với mỗi chữ, thử gấp dọc, gấp ngang.
-2. Thử xoay chữ nửa vòng (lộn ngược tờ giấy).
+2. Giữ tờ giấy nằm trên bàn và xoay nửa vòng. Chữ có trùng với hình ban đầu không?
 
 ::solution
 a) Chữ M có một trục đối xứng thẳng đứng.
