@@ -25,7 +25,7 @@ The licence doesn't cover exam papers from schools and education departments tha
 
 Every lesson follows the same writing standard, with step-by-step examples and exercises that come with worked solutions. Before a lesson goes live, it also passes an automatic check of the numbers in the English and Vietnamese versions, the answers and the way each question is laid out.
 
-Even with that care, a mistake can still slip through. If you spot one, press **Report a mistake** at the foot of the page. Lemonmath will fix it, and the corrected lesson shows its new date under the title.
+Even with that care, a mistake can still slip through. If you spot one, press **Report a mistake** at the foot of the page. We will fix it, and the corrected lesson will show its new date under the title.
 
 ## Who runs Lemonmath
 

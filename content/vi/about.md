@@ -23,9 +23,9 @@ Giấy phép này không áp dụng cho đề thi của các trường và sở 
 
 ## Cách Lemonmath soạn bài và sửa lỗi
 
-Mỗi bài học được soạn theo cùng một chuẩn trình bày, với ví dụ giải từng bước và bài tập có lời giải. Trước khi đăng, từng bài còn đi qua một lượt kiểm tra tự động: số liệu giữa bản tiếng Việt và bản tiếng Anh, đáp án và cách trình bày các câu hỏi.
+Mỗi bài học được soạn theo cùng một chuẩn trình bày, với ví dụ giải từng bước và bài tập có lời giải. Trước khi đăng, máy còn kiểm tra lại từng bài: số liệu ở hai bản Việt và Anh, đáp án và cách trình bày câu hỏi.
 
-Dù đã cẩn thận, đôi khi vẫn còn chỗ sai sót lọt qua. Khi bạn thấy một chỗ chưa đúng, hãy bấm **Báo lỗi nội dung** ở chân trang, Lemonmath sẽ sửa lại, và bài đã sửa hiện ngày cập nhật mới ngay dưới tên bài.
+Dù đã cẩn thận, đôi khi vẫn còn chỗ sai sót lọt qua. Khi thấy một chỗ chưa đúng, bạn hãy bấm **Báo lỗi nội dung** ở chân trang. Lemonmath sẽ sửa lại, và bài học đã sửa sẽ hiện ngày cập nhật mới ngay dưới tên bài.
 
 ## Người xây dựng và liên hệ
 
