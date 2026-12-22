@@ -3815,6 +3815,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "6f392ab4ac5d13c58d3369b4bdd06ada3ec35af0"
+  },
+  "fiaxmw": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 6 năm học 2024–2025 – Trường THCS Thuận Thiên",
+   "source": "Trường THCS Thuận Thiên",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "1da96657b02cd2ee3a5e09c726be476308ffdb16"
+  },
+  "43j5b5": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 7 năm học 2025–2026 – Trường THCS Hát Môn",
+   "source": "Trường THCS Hát Môn",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "82b0a82ad2bc12851065ec666ae92163c0b745a8"
   }
  },
  "questions": [
@@ -52252,6 +52268,153 @@
    "answer": "D",
    "solution": "$7$ và $20$ có ước chung lớn nhất là $1$, nên $\\frac{7}{20}$ tối giản. Ba phân số còn lại đều rút gọn được.",
    "lesson": "g6/g6-equivalent-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fiaxmw",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "variant": false,
+   "prompt": "Một số viết dưới dạng tổng theo giá trị từng hàng là: $8 \\cdot 10\\,000 + 9 \\cdot 100 + 2 \\cdot 10$. Số đó là số nào?",
+   "options": [
+    "$89\\,020$",
+    "$89\\,200$",
+    "$80\\,902$",
+    "$80\\,920$"
+   ],
+   "answer": "D",
+   "solution": "$8 \\cdot 10\\,000 + 9 \\cdot 100 + 2 \\cdot 10 = 80\\,000 + 900 + 20 = 80\\,920$.",
+   "lesson": "g6/writing-natural-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fiaxmw",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Số nào trong các số sau là hợp số:",
+   "options": [
+    "$25$",
+    "$3$",
+    "$2$",
+    "$19$"
+   ],
+   "answer": "A",
+   "solution": "$25$ có nhiều hơn $2$ ước (các ước là $1; 5; 25$) nên là hợp số.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fiaxmw",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tập hợp các số nguyên",
+   "variant": false,
+   "prompt": "Tìm các số nguyên $x$ thỏa mãn $-5 < x < 7$. Có bao nhiêu số nguyên như vậy?",
+   "options": [
+    "$6$",
+    "$7$",
+    "$11$",
+    "$13$"
+   ],
+   "answer": "C",
+   "solution": "Các số nguyên $x$ từ $-4$ đến $6$, số lượng là $6 - (-4) + 1 = 11$ số.",
+   "lesson": "g6/set-of-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fiaxmw",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tập hợp các số nguyên",
+   "variant": false,
+   "prompt": "Trong các số nguyên $-375; -400; -12; -199$ số lớn nhất là:",
+   "options": [
+    "$-375$",
+    "$-400$",
+    "$-12$",
+    "$-199$"
+   ],
+   "answer": "C",
+   "solution": "Trong các số nguyên âm, số có giá trị tuyệt đối nhỏ nhất là số lớn nhất: $-12$.",
+   "lesson": "g6/set-of-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fiaxmw",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Chu vi và diện tích của một số tứ giác đã học",
+   "variant": false,
+   "prompt": "Hình thoi $ABCD$ có độ dài hai đường chéo lần lượt là $5\\text{ cm}$ và $4\\text{ cm}$. Diện tích hình thoi $ABCD$ là:",
+   "options": [
+    "$20\\text{ cm}^2$",
+    "$18\\text{ cm}^2$",
+    "$10\\text{ cm}$",
+    "$10\\text{ cm}^2$"
+   ],
+   "answer": "D",
+   "solution": "Diện tích hình thoi bằng nửa tích hai đường chéo: $\\frac{5 \\cdot 4}{2} = 10\\text{ cm}^2$.",
+   "lesson": "g6/quadrilateral-perimeter-area",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "43j5b5",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Cho hình lăng trụ đứng tứ giác biết chiều cao $7$ cm và thể tích $84$ cm$^3$. Diện tích mặt đáy của lăng trụ bằng bao nhiêu?",
+   "options": [
+    "$588$ cm",
+    "$12$ cm$^2$",
+    "$588$ cm$^2$",
+    "$12$ cm"
+   ],
+   "answer": "B",
+   "solution": "Diện tích đáy là $S=\\frac{84}{7}=12$ cm$^2$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "43j5b5",
+   "type": "mc",
+   "anchor": "cau-12",
+   "title": "Câu 12",
+   "skill": "Hình hộp chữ nhật và hình lập phương. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+   "variant": false,
+   "prompt": "Bạn Ngọc muốn làm một hộp quà hình lập phương có kích thước cạnh là $30cm$ bằng tấm bìa. Em hãy tính diện tích phần tấm bìa cần dùng.",
+   "options": [
+    "$3600\\,cm^2$",
+    "$900\\,cm^2$",
+    "$5400\\,cm^2$",
+    "$1800\\,cm^2$"
+   ],
+   "answer": "C",
+   "solution": "Diện tích toàn phần là $6\\cdot 30^2=5400\\,cm^2$.",
+   "lesson": "g7/g7-cuboids-and-cubes",
    "levels": [
     "TH"
    ]

@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53433,
+  "questionCount": 53440,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64021,6 +64021,18 @@
     "32d75ce43a5e6505f0d0573b": {"source":"[[LM0]]Phương trình nào dưới đây không phải là phương trình bậc hai một ẩn?[[LM1]]\n","en":"[[LM0]]Which of the following is not a quadratic equation in one variable?[[LM1]]\n"},
     "4ae64293056cb353c287741e": {"source":"[[LM0]]Phương trình [[LM1]] có bậc cao nhất của ẩn [[LM2]] là [[LMONE3]] (hệ số [[LM4]]) nên là phương trình bậc nhất một ẩn.[[LM5]]\n","en":"[[LM0]]In the equation [[LM1]], the highest power of [[LM2]] is [[LMONE3]] (the coefficient satisfies [[LM4]]), so the equation is linear in one variable.[[LM5]]\n"},
     "6ec01b0a74871d605a252dd5": {"source":"[[LM0]]Khi quay hình chữ nhật [[LM1]] một vòng quanh cạnh [[LM2]] ta được một hình trụ có bán kính bằng độ dài đoạn thẳng[[LM3]]\n","en":"[[LM0]]When rectangle [[LM1]] makes one full rotation about side [[LM2]], the radius of the resulting cylinder equals the length of which segment?[[LM3]]\n"},
-    "012200f001bc876741de8c95": {"source":"[[LM0]]Khi quay hình chữ nhật [[LM1]] quanh cạnh cố định [[LM2]], chiều cao hình trụ là [[LM3]] và bán kính đáy là [[LM4]] (hoặc [[LM5]]).[[LM6]]\n","en":"[[LM0]]Rotating rectangle [[LM1]] about the fixed side [[LM2]] produces a cylinder of height [[LM3]] and base radius [[LM4]] (or [[LM5]]).[[LM6]]\n"}
+    "012200f001bc876741de8c95": {"source":"[[LM0]]Khi quay hình chữ nhật [[LM1]] quanh cạnh cố định [[LM2]], chiều cao hình trụ là [[LM3]] và bán kính đáy là [[LM4]] (hoặc [[LM5]]).[[LM6]]\n","en":"[[LM0]]Rotating rectangle [[LM1]] about the fixed side [[LM2]] produces a cylinder of height [[LM3]] and base radius [[LM4]] (or [[LM5]]).[[LM6]]\n"},
+    "a179aeb60165c2911ab4434a": {"source":"[[LM0]]Một số viết dưới dạng tổng theo giá trị từng hàng là: [[LM1]]. Số đó là số nào?[[LM2]]\n","en":"[[LM0]]A number is written in expanded form as [[LM1]]. What is the number?[[LM2]]\n"},
+    "54fa5124db949075aac77daf": {"source":"[[LM0]]Số nào trong các số sau là hợp số:[[LM1]]\n","en":"[[LM0]]Which of the following numbers is composite?[[LM1]]\n"},
+    "447e3f00f5918af0473fb6a8": {"source":"[[LM0]][[LM1]] có nhiều hơn [[LM2]] ước (các ước là [[LM3]]) nên là hợp số.[[LM4]]\n","en":"[[LM0]][[LM1]] has more than [[LM2]] positive divisors (its divisors are [[LM3]]), so it is composite.[[LM4]]\n"},
+    "3ed72af3127d6081efa92926": {"source":"[[LM0]]Tìm các số nguyên [[LM1]] thỏa mãn [[LM2]]. Có bao nhiêu số nguyên như vậy?[[LM3]]\n","en":"[[LM0]]Find the integers [[LM1]] satisfying [[LM2]]. How many such integers are there?[[LM3]]\n"},
+    "0e9124dd3376955938e9b9fb": {"source":"[[LM0]]Các số nguyên [[LM1]] từ [[LM2]] đến [[LM3]], số lượng là [[LM4]] số.[[LM5]]\n","en":"[[LM0]]The integers [[LM1]] range from [[LM2]] to [[LM3]], giving a total of [[LM4]] integers.[[LM5]]\n"},
+    "9e94b8123534c694490fb289": {"source":"[[LM0]]Trong các số nguyên [[LM1]] số lớn nhất là:[[LM2]]\n","en":"[[LM0]]Which of the integers [[LM1]] is the greatest?[[LM2]]\n"},
+    "abbfd363b4046f35e214196f": {"source":"[[LM0]]Trong các số nguyên âm, số có giá trị tuyệt đối nhỏ nhất là số lớn nhất: [[LM1]].[[LM2]]\n","en":"[[LM0]]Among negative integers, the one with the smallest absolute value is the greatest. Here it is [[LM1]].[[LM2]]\n"},
+    "6290065081af6025c7018830": {"source":"[[LM0]]Hình thoi [[LM1]] có độ dài hai đường chéo lần lượt là [[LM2]] và [[LM3]]. Diện tích hình thoi [[LM4]] là:[[LM5]]\n","en":"[[LM0]]The diagonals of rhombus [[LM1]] have lengths [[LM2]] and [[LM3]]. What is the area of rhombus [[LM4]]?[[LM5]]\n"},
+    "2b2d0411d60575aa33a66290": {"source":"[[LM0]]Diện tích hình thoi bằng nửa tích hai đường chéo: [[LM1]].[[LM2]]\n","en":"[[LM0]]The area of a rhombus is half the product of its diagonal lengths, giving [[LM1]].[[LM2]]\n"},
+    "1c9e8a2ecf2194847554ee10": {"source":"[[LM0]]Cho hình lăng trụ đứng tứ giác biết chiều cao [[LM1]] cm và thể tích [[LM2]] cm[[LM3]]. Diện tích mặt đáy của lăng trụ bằng bao nhiêu?[[LM4]]\n","en":"[[LM0]]A right prism with a quadrilateral base has height [[LM1]] cm and volume [[LM2]] cm[[LM3]]. What is the area of its base?[[LM4]]\n"},
+    "acd5bfef860b65f64890cc10": {"source":"[[LM0]]Diện tích đáy là [[LM1]] cm[[LM2]].[[LM3]]\n","en":"[[LM0]]The base area is [[LM1]] cm[[LM2]].[[LM3]]\n"},
+    "66130e2a1968688ed89add0c": {"source":"[[LM0]]Bạn Ngọc muốn làm một hộp quà hình lập phương có kích thước cạnh là [[LM1]] bằng tấm bìa. Em hãy tính diện tích phần tấm bìa cần dùng.[[LM2]]\n","en":"[[LM0]]Ngọc wants to make a cube-shaped gift box with edge length [[LM1]] out of cardboard. Find the area of cardboard needed.[[LM2]]\n"}
   }
 }
