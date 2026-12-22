@@ -1,6 +1,6 @@
 ---
 title: Variation Table & Sign Chart Maker – Copy into Word
-description: Build and preview variation tables and sign charts with arrows, infinity, undefined points and LaTeX. Copy into Word or download PNG, SVG or PDF.
+description: Build and preview variation tables and sign charts with arrows, infinity, undefined points and LaTeX. Copy into Word or download PNG, SVG or PDF. Free, no sign-up.
 ---
 
 ## Try an example

@@ -1,6 +1,6 @@
 ---
-title: Tạo phiếu bài tập toán in được, có đáp án
-description: Tạo phiếu Toán từ ngân hàng đề. Làm trực tuyến, in hoặc tải PDF kèm đáp án và lời giải.
+title: Tạo phiếu bài tập toán lớp 1–12 in được, có đáp án
+description: Tạo phiếu Toán từ ngân hàng đề. Làm trực tuyến, in hoặc tải PDF kèm đáp án và lời giải. Miễn phí, không cần đăng ký.
 ---
 
 ## Chọn câu cho phiếu

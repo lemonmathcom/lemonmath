@@ -607,3 +607,9 @@ html.tl-embed .off-chip { display: none !important; }
 html.tl-embed .main, html.tl-embed .page { margin: 0 !important; padding: 8px 10px !important; max-width: none !important; }
 html.tl-embed .tl-head h1 { font-size: 1.25rem; margin: 0; }
 html.tl-embed .tl-embed-credit { display: block !important; margin: 0 0 6px; text-align: right; font-size: .9rem; font-weight: 700; }
+
+/* Dùng cho phần nào của chương trình? (22/12/2026) */
+.tl-learn .tl-align { margin: .4rem 0 .6rem; padding-left: 1.1rem; }
+.tl-learn .tl-align li { margin: .25rem 0; }
+.tl-learn p { margin: .4rem 0; }
+html.tl-embed .tl-learn { display: none; }

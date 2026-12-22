@@ -1,6 +1,6 @@
 ---
 title: Classroom Timer, a big countdown for the projector
-description: A classroom countdown and stopwatch with projector-friendly digits, a progress bar, a gentle alarm and buttons to adjust the time while it runs.
+description: A classroom countdown and stopwatch with projector-friendly digits, a progress bar, a gentle alarm and buttons to adjust the time while it runs. Free, no sign-up.
 ---
 
 ## Try an example

@@ -106,6 +106,18 @@ function gradeLine(lang, ROOT, g, d, relDir, esc) {
   return '<p class="world-line">🌍 ' + esc(TEXT[lang].gradeLine(r)) + ' · <a href="' + relDir(d, dirOf('level', lang)) + '">' + esc(TEXT[lang].gradeLineMore) + ' →</a></p>\n';
 }
 
+/* a topic's anchor on the topic index (22/12/2026): tool pages link straight to it */
+const topicId = (en) => 'topic-' + String(en).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/* a topic for a tool page: its names, anchor and the Vietnamese school grades its lessons sit in */
+function topicInfo(ROOT, en, lessons) {
+  const D = data(ROOT);
+  const t = D && D.topics.find((x) => x.en === en);
+  if (!t) return null;
+  const set = new Set(t.lessons);
+  const ns = lessons.filter((l) => set.has(l.id) && !l.chapter.grade.exam).map((l) => l.chapter.grade.n);
+  return { en: t.en, vi: t.vi, id: topicId(t.en), from: ns.length ? Math.min(...ns) : 0, to: ns.length ? Math.max(...ns) : 0 };
+}
+
 function build(lang, x) {
   const D = data(x.ROOT);
   if (!D) return;
@@ -185,7 +197,7 @@ function build(lang, x) {
       const hbs = (HANDBOOKS[lang] || []).filter((hb) => hb.chapters.some((c) => chs.has(c)));
       const link = (l) => '<a href="' + relDir(d, lessonDir(lang, l)) + '">' + esc(l.content[lang].meta.title || l[lang]) + '</a>';
       const keys = [t.en, t.vi].concat(t.also || []).join(' ').toLowerCase();
-      h += '<section class="world-topic" data-k="' + esc(keys) + '"><h3>' + esc(t[L]) + (lang === 'vi' ? ' <small lang="en">' + esc(t.en) + '</small>' : '') + '</h3>' +
+      h += '<section class="world-topic" id="' + topicId(t.en) + '" data-k="' + esc(keys) + '"><h3>' + esc(t[L]) + (lang === 'vi' ? ' <small lang="en">' + esc(t.en) + '</small>' : '') + '</h3>' +
         (t.also && t.also.length ? '<p class="world-also">' + esc(T.alsoCalled) + ': <span lang="en">' + esc(t.also.join(', ')) + '</span></p>' : '') + '<ul>' +
         byGrade.map((r) => '<li><b>' + esc(U.grade(r.n)) + '</b> ' + r.ls.map(link).join(' · ') + '</li>').join('') +
         (hbs.length ? '<li><b>📘 ' + esc(T.handbook) + '</b> ' + hbs.map((hb) => '<a href="' + relDir(d, handbookDir(lang, hb)) + '">' + esc(hb.meta.title) + ' (' + esc(U.grade(hb.grade.n)) + ')</a>').join(' · ') + '</li>' : '') +
@@ -273,4 +285,4 @@ function build(lang, x) {
   }, { math: true });
 }
 
-module.exports = { build, navItems, gradeLine, dirOf };
+module.exports = { build, navItems, gradeLine, dirOf, topicId, topicInfo };
