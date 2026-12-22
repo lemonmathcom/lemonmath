@@ -11,9 +11,9 @@ minutes: 25
 - So sánh các đường xiên theo hình chiếu và vận dụng vào bài toán thực tế.
 :::
 
-Giả sử một mảnh đất hình tam giác $ABC$ được dùng làm sân chơi và ba bạn đứng ở ba đỉnh. Người đo cho biết góc ở $A$ là $100^\circ$, góc ở $B$ là $50^\circ$ và góc ở $C$ là $30^\circ$. Hai bạn nào đứng cách xa nhau nhất?
+Trên sân chơi hình tam giác $ABC$, ba bạn đứng ở ba đỉnh. Người đo đạc cho biết góc ở $A$ là $100^\circ$, góc ở $B$ là $50^\circ$ và góc ở $C$ là $30^\circ$. Chỉ dựa vào các góc ấy, bạn có thể biết hai bạn nào đứng xa nhau nhất mà không cần dùng thước dây không?
 
-Cũng ở sân ấy, bạn ở $A$ muốn chạy ra một hàng rào thẳng $d$ ở bên ngoài sân càng nhanh càng tốt. Bạn ấy nên chạy theo hướng nào? Bài này trả lời cả hai câu hỏi, và hai câu trả lời có liên quan với nhau hơn bạn nghĩ.
+Bây giờ, bạn đứng ở $A$ muốn chạy đến hàng rào thẳng $d$ bên ngoài sân. Bạn ấy nên chạy theo hướng nào để quãng đường ngắn nhất? Hãy thử phác hình cho cả hai tình huống và xem các góc giúp ta so sánh độ dài ra sao.
 
 ## Góc và cạnh đối diện trong tam giác
 
@@ -303,7 +303,7 @@ angle B A C "65°"
 angle A B C "55°"
 :::
 
-**Gợi ý cho bài đầu.** Biết hai góc, bạn dùng tổng nào để tìm góc còn lại?
+**Gợi ý cho bài đầu.** Bạn đã biết hai góc. Hãy nhớ lại tổng ba góc trong một tam giác để tìm góc còn lại.
 
 :::exercise
 Cho tam giác $ABC$ có $\widehat{A}=65^\circ$, $\widehat{B}=55^\circ$ (hình trên). Tính $\widehat{C}$ và sắp xếp ba cạnh của tam giác theo thứ tự tăng dần.

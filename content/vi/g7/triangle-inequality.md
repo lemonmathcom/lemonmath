@@ -11,9 +11,9 @@ minutes: 20
 - Vận dụng vào bài toán về tam giác cân và bài toán thực tế về quãng đường, chu vi.
 :::
 
-Giả sử bạn có ba thanh gỗ dài $30$ cm, $40$ cm và $80$ cm, và muốn ghép chúng thành một khung hình tam giác. Bạn thử xếp thế nào thì hai thanh ngắn cũng không "chạm" được nhau ở đầu thanh dài.
+Bạn có ba thanh gỗ dài $30$ cm, $40$ cm và $80$ cm. Hãy thử ghép chúng thành một khung hình tam giác. Nếu đặt một đầu của mỗi thanh ngắn vào một đầu khác nhau của thanh dài, bạn sẽ thấy hai đầu tự do vẫn cách nhau một khoảng, dù bạn xoay các thanh thế nào.
 
-Một câu hỏi quen thuộc hơn: đi từ nhà đến trường, vì sao đi thẳng luôn ngắn hơn đi vòng qua tiệm sách? Cả hai câu hỏi cùng có một câu trả lời, và nó nằm ngay trong hình tam giác.
+Bây giờ, hãy hình dung đường từ nhà đến trường là một đoạn thẳng. Vì sao đi vòng qua một hiệu sách nằm ngoài đường thẳng ấy lại xa hơn? Thử nối ba địa điểm trên hình vẽ. Bạn có thấy mối liên hệ với ba thanh gỗ không?
 
 ## Ba độ dài nào làm thành tam giác?
 
@@ -190,11 +190,11 @@ Vậy hàng rào dài ít nhất $42$ m và nhiều nhất $62$ m.
 - Dấu "$=$" xảy ra khi ba điểm thẳng hàng, khi đó không có tam giác.
 - Đường đi thẳng giữa hai điểm ngắn hơn đường đi vòng qua một điểm không nằm trên đoạn thẳng đó.
 
-Bất đẳng thức tam giác cho biết ba độ dài có ghép được thành một tam giác hay không. Mẹo nhỏ là chỉ cần kiểm tra cạnh lớn nhất có nhỏ hơn tổng hai cạnh kia hay không.
+Để biết ba độ dài có thể tạo thành một tam giác hay không, bạn chỉ cần tìm độ dài lớn nhất rồi so sánh với tổng hai độ dài còn lại. Nếu độ dài lớn nhất nhỏ hơn tổng ấy thì bạn ghép được một tam giác.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cạnh dài nhất có ngắn hơn tổng hai cạnh kia không?
+**Gợi ý cho bài đầu.** Hãy chọn cạnh dài nhất trước. Tổng độ dài hai cạnh kia có lớn hơn độ dài cạnh này không?
 
 :::exercise
 Trong các bộ ba độ dài (cm) sau, bộ nào là ba cạnh của một tam giác?
