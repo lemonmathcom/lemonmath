@@ -3847,6 +3847,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "7aab890f6065aa1994f26e17fe48de78d2f86479"
+  },
+  "d4tsuy": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 6 năm học 2025–2026 – Trường THCS Giang Biên",
+   "source": "Trường THCS Giang Biên",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "a2e950cc5f55e90b217482956360bc23b2c7cc2f"
+  },
+  "fep3z4": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 6 năm học 2025–2026 – Trường THCS Phương Đông",
+   "source": "Trường THCS Phương Đông",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "b6495034f5f5f416287bb03d7a049c099e5277c8"
   }
  },
  "questions": [
@@ -52599,6 +52615,174 @@
    "answer": "B",
    "solution": "Góc quay đưa mỗi đỉnh đến đỉnh kế tiếp là $\\frac{360^\\circ}{5}=72^\\circ$.",
    "lesson": "g9/regular-polygons",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "d4tsuy",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp các số nguyên",
+   "variant": false,
+   "prompt": "Số đối của $-89$ là:",
+   "options": [
+    "$89$.",
+    "$-89$.",
+    "$90$.",
+    "$\\frac{1}{89}$."
+   ],
+   "answer": "A",
+   "solution": "$-89+89=0$ nên số đối của $-89$ là $89$.",
+   "lesson": "g6/set-of-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "d4tsuy",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Kết quả phân tích số $12$ ra thừa số nguyên tố là:",
+   "options": [
+    "$2\\cdot 3$",
+    "$2^2\\cdot 3$",
+    "$2\\cdot 3^2$",
+    "$2^2\\cdot 3^2$"
+   ],
+   "answer": "B",
+   "solution": "$12=2\\cdot 2\\cdot 3=2^2\\cdot 3$.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "d4tsuy",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Quan hệ chia hết và tính chất. Dấu hiệu chia hết",
+   "variant": false,
+   "prompt": "Trong các số sau: $20; 38; 45; 50$ những số nào chia hết cho cả $2$ và $5$?",
+   "options": [
+    "$20; 38$.",
+    "$20; 50$.",
+    "$38; 45$.",
+    "$45; 50$."
+   ],
+   "answer": "B",
+   "solution": "Số chia hết cho cả $2$ và $5$ phải có chữ số tận cùng là $0$. Đó là $20$ và $50$.",
+   "lesson": "g6/divisibility-and-properties",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "d4tsuy",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Tập hợp các số nguyên",
+   "variant": false,
+   "prompt": "Sắp xếp các số sau theo thứ tự tăng dần: $-15; -26; 3; 0; 2025$ là:",
+   "options": [
+    "$-15; -26; 3; 0; 2025$.",
+    "$-15; -26; 0; 3; 2025$.",
+    "$2025; 3; 0; -15; -26$.",
+    "$-26; -15; 0; 3; 2025$."
+   ],
+   "answer": "D",
+   "solution": "Ta có $-26<-15<0<3<2025$.",
+   "lesson": "g6/set-of-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "d4tsuy",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+   "variant": false,
+   "prompt": "Chọn câu trả lời sai trong các câu sau :",
+   "options": [
+    "Hình vuông có hai đường chéo bằng nhau.",
+    "Hình tam giác đều có ba cạnh bằng nhau.",
+    "Hình bình hành có hai đường chéo bằng nhau.",
+    "Hình thoi có bốn cạnh bằng nhau."
+   ],
+   "answer": "C",
+   "solution": "Hai đường chéo của hình bình hành không nhất thiết bằng nhau.",
+   "lesson": "g6/triangles-squares-hexagons",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fep3z4",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "variant": false,
+   "prompt": "Số $24$ bằng số La Mã là",
+   "options": [
+    "XXIIII",
+    "XXIX",
+    "XXIV",
+    "XIV"
+   ],
+   "answer": "C",
+   "solution": "$24 = 20 + 4 = \\text{XX} + \\text{IV} = \\text{XXIV}$.",
+   "lesson": "g6/writing-natural-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fep3z4",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Tập hợp các số nguyên",
+   "variant": false,
+   "prompt": "Tập hợp nào dưới đây gồm các số nguyên âm?",
+   "options": [
+    "$\\{-3; -2; 0\\}$",
+    "$\\{-9; 5; -2; -1\\}$",
+    "$\\{-1; -3; -9\\}$",
+    "$\\{1; 4; 8\\}$"
+   ],
+   "answer": "C",
+   "solution": "Các số $-1, -3, -9$ đều nhỏ hơn $0$ nên đều là số nguyên âm.",
+   "lesson": "g6/set-of-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "fep3z4",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên",
+   "variant": false,
+   "prompt": "Trong tập số nguyên $\\mathbb{Z}$ tập hợp các ước của $-13$ là",
+   "options": [
+    "$-1; 1$",
+    "$13; 1$",
+    "$-13; 13$",
+    "$-1; 1; -13; 13$"
+   ],
+   "answer": "D",
+   "solution": "Vì $13$ là số nguyên tố nên các ước nguyên của $-13$ gồm $-1; 1; -13; 13$.",
+   "lesson": "g6/multiplying-integers",
    "levels": [
     "TH"
    ]

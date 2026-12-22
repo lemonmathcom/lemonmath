@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53448,
+  "questionCount": 53456,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64057,6 +64057,22 @@
     "e503ad8af5a9137d750a7de7": {"source":"[[LM0]]biểu đồ đoạn thẳng với trục đứng biểu diễn tần số.[[LM1]]\n","en":"[[LM0]]a line graph with frequency on the vertical axis.[[LM1]]\n"},
     "7df8b38aef7449270ca33592": {"source":"[[LM0]]Trục ngang biểu diễn giá trị của dấu hiệu, trục đứng biểu diễn tần số.[[LM1]]\n","en":"[[LM0]]The horizontal axis shows the observed values and the vertical axis shows their frequencies.[[LM1]]\n"},
     "04ea572d27315f72a1853d6b": {"source":"[[LM0]]Cho ngũ giác đều [[LM1]] có tâm [[LM2]]. Phép quay nào với tâm [[LM3]] biến ngũ giác đều [[LM4]] thành chính nó?[[LM5]]\n","en":"[[LM0]]Regular pentagon [[LM1]] has center [[LM2]]. Which rotation about [[LM3]] maps pentagon [[LM4]] onto itself?[[LM5]]\n"},
-    "c388dcaa2d54f6924f3ae77c": {"source":"[[LM0]]Góc quay đưa mỗi đỉnh đến đỉnh kế tiếp là [[LM1]].[[LM2]]\n","en":"[[LM0]]The angle of rotation that takes each vertex to the next is [[LM1]].[[LM2]]\n"}
+    "c388dcaa2d54f6924f3ae77c": {"source":"[[LM0]]Góc quay đưa mỗi đỉnh đến đỉnh kế tiếp là [[LM1]].[[LM2]]\n","en":"[[LM0]]The angle of rotation that takes each vertex to the next is [[LM1]].[[LM2]]\n"},
+    "3b73f7fddc71e47965d58de5": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Giang Biên","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Giang Biên Lower Secondary School"},
+    "b8f117b1e21074a18f1d1b79": {"source":"Đề kiểm tra cuối học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Phương Đông","en":"Grade [[LM0]] Mathematics Final Exam, Semester I, School Year [[LM1]]–[[LM2]] – Phương Đông Lower Secondary School"},
+    "c5a8d96f28aeda5b2e7ec4e0": {"source":"[[LM0]][[LM1]] nên số đối của [[LM2]] là [[LM3]].[[LM4]]\n","en":"[[LM0]][[LM1]], so the additive inverse of [[LM2]] is [[LM3]].[[LM4]]\n"},
+    "78fc6d4d06beb4e721304d0d": {"source":"[[LM0]]Trong các số sau: [[LM1]] những số nào chia hết cho cả [[LM2]] và [[LM3]]?[[LM4]]\n","en":"[[LM0]]Among the numbers [[LM1]], which are divisible by both [[LM2]] and [[LM3]]?[[LM4]]\n"},
+    "2de932cd47d02cc3f14cde12": {"source":"[[LM0]]Số chia hết cho cả [[LM1]] và [[LM2]] phải có chữ số tận cùng là [[LM3]]. Đó là [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]A number divisible by both [[LM1]] and [[LM2]] must end in [[LM3]]. The two numbers are [[LM4]] and [[LM5]].[[LM6]]\n"},
+    "8024a1d75903c82b8d641db0": {"source":"[[LM0]]Sắp xếp các số sau theo thứ tự tăng dần: [[LM1]] là:[[LM2]]\n","en":"[[LM0]]Which list shows the numbers [[LM1]] in increasing order?[[LM2]]\n"},
+    "0585fe47ffd45563c2787918": {"source":"[[LM0]]Chọn câu trả lời sai trong các câu sau :[[LM1]]\n","en":"[[LM0]]Which of the following statements is false?[[LM1]]\n"},
+    "9820433cbc9f0db2c34696ef": {"source":"[[LM0]]Hình vuông có hai đường chéo bằng nhau.[[LM1]]\n","en":"[[LM0]]The diagonals of a square have equal lengths.[[LM1]]\n"},
+    "395c796bbb2182121c9a7ace": {"source":"[[LM0]]Hình tam giác đều có ba cạnh bằng nhau.[[LM1]]\n","en":"[[LM0]]An equilateral triangle has three equal sides.[[LM1]]\n"},
+    "d12ca17b66e77c02cd62b4ed": {"source":"[[LM0]]Hai đường chéo của hình bình hành không nhất thiết bằng nhau.[[LM1]]\n","en":"[[LM0]]The diagonals of a parallelogram need not have equal lengths.[[LM1]]\n"},
+    "4483866f01dc39c0684847e6": {"source":"[[LM0]]Số [[LM1]] bằng số La Mã là[[LM2]]\n","en":"[[LM0]]How is [[LM1]] written in Roman numerals?[[LM2]]\n"},
+    "a3679aaa678d23cb38305293": {"source":"[[LM0]]XXIIII[[LM1]]\n","en":"[[LM0]]XXIIII[[LM1]]\n"},
+    "162803881f880c252da0089e": {"source":"[[LM0]]Tập hợp nào dưới đây gồm các số nguyên âm?[[LM1]]\n","en":"[[LM0]]Which of the following sets consists entirely of negative integers?[[LM1]]\n"},
+    "d325335d913107d7093f51f1": {"source":"[[LM0]]Các số [[LM1]] đều nhỏ hơn [[LM2]] nên đều là số nguyên âm.[[LM3]]\n","en":"[[LM0]]The numbers [[LM1]] are all less than [[LM2]], so they are negative integers.[[LM3]]\n"},
+    "c3dfc0584fab457e8888a159": {"source":"[[LM0]]Trong tập số nguyên [[LM1]] tập hợp các ước của [[LM2]] là[[LM3]]\n","en":"[[LM0]]In the set of integers [[LM1]], what is the set of divisors of [[LM2]]?[[LM3]]\n"},
+    "31a1664e93765e41da7373fe": {"source":"[[LM0]]Vì [[LM1]] là số nguyên tố nên các ước nguyên của [[LM2]] gồm [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] is prime, the integer divisors of [[LM2]] are [[LM3]].[[LM4]]\n"}
   }
 }
