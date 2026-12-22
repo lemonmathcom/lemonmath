@@ -94,7 +94,7 @@ table { border-collapse: collapse; width: 100%%; }
 
 def H(t):
     t = re.sub(r'(\d,\d{1,3}?)0+(?=[^\d]|$)', lambda m: m.group(1) if len(m.group(0).split(',')[1]) == 4 else m.group(0), t)   # ≈ 3,1780
-    left = [x for x in slashes(t) if not re.search(r'm/s|\d+/\d+/\d{4}', x)]
+    left = [x for x in slashes(t) if not re.search(r'm/s|đồng/|\d+/\d+/\d{4}', x)]
     if left:
         raise ValueError('còn phân số gạch chéo: %r trong %r' % (left, t[:120]))
     return to_html(t)

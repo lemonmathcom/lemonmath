@@ -366,6 +366,8 @@ def stamp_pdf(data, url, lang='vi', source='', logo=True, own=False):
     note = own_note(lang, source) if own else ''
     url = file_link or getattr(src, '_lemon_link', '') or url                                        # a link to the file itself beats a link to its page
     work = pymupdf.open(stream=src.tobytes(), filetype='pdf')
+    if any(page.first_annot or page.first_widget for page in work):
+        work.bake()                                         # comments, stamps and form fields become part of the page (23/12/2026)
     for page in work:
         if page.rotation:
             page.remove_rotation()
@@ -408,13 +410,45 @@ def stamp_pdf(data, url, lang='vi', source='', logo=True, own=False):
     meta = {k: v for k, v in (src.metadata or {}).items() if v and k in ('title', 'author', 'subject')}
     meta.update({'creator': 'lemonmath.com', 'producer': MARK_OWN if own else MARK, 'keywords': url})
     out.set_metadata(meta)
+    kept = keep_links(work, out, {i for i in range(total) if i == shrink or own and i in shrink})
+    if src.get_toc():
+        copy_toc(src, out)
     out.subset_fonts()
     result = out.tobytes(garbage=4, deflate=True)
     check_pdf(result, url, before, total, removed, full)
+    done = pymupdf.open(stream=result, filetype='pdf')
+    assert len(done.get_toc()) == len(src.get_toc()), 'mất dấu trang (bookmark)'
+    assert sum(len(p.get_links()) for p in done) >= kept, 'mất link trong tệp'
     report = {k: v for k, v in report.items() if v}
     if url != given:
         report['link của chính tệp (từ chân trang cũ)'] = url
     return result, report
+
+
+def keep_links(work, out, smaller):
+    """The links of the document itself (contents page, web addresses): show_pdf_page copies only what is drawn (23/12/2026)."""
+    import pymupdf
+    n = 0
+    for i, page in enumerate(work):
+        w, h = page.rect.width, page.rect.height
+        scale = (h - BAND) / h if i in smaller else 1
+        for lk in page.get_links():
+            if lk['kind'] not in (pymupdf.LINK_GOTO, pymupdf.LINK_URI) or lk['kind'] == pymupdf.LINK_GOTO and not 0 <= lk['page'] < len(out):
+                continue
+            r = lk['from'] * pymupdf.Matrix(scale, 0, 0, scale, w * (1 - scale) / 2, 0)
+            new = {'kind': lk['kind'], 'from': r}
+            new.update({'page': lk['page'], 'to': lk.get('to') or pymupdf.Point(0, 0), 'zoom': 0} if lk['kind'] == pymupdf.LINK_GOTO else {'uri': lk['uri']})
+            out[i].insert_link(new)
+            n += 1
+    return n
+
+
+def copy_toc(src, out):
+    toc, level = [], 0
+    for lv, title, page in src.get_toc():
+        level = min(max(lv, 1), level + 1)                  # a broken outline (a level skipped) is mended, not dropped
+        toc.append([level, title, page if 1 <= page <= len(out) else -1])
+    out.set_toc(toc)
 
 
 def check_pdf(data, url, before, total, removed, full):

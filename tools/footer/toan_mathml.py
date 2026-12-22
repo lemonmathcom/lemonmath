@@ -19,11 +19,13 @@ SEPS = set(RELS) | set('+−±×:;,⊥')
 OPS = set(RELS) | set('+−±×·/⊥')
 FUNCS = {'sin', 'cos', 'tan', 'cot', 'lim', 'max', 'min', 'ln', 'log'}
 UNITS = {'m', 'cm', 'dm', 'km', 'mm', 'kg', 'g', 'l', 's', 'h', 'ha', 'ml', 'ms'}
-NOT_MATH = {'TP', 'HCM', 'THPT', 'THCS', 'TNR', 'VN'}
+NOT_MATH = {'SAI', 'TP', 'HCM', 'THPT', 'THCS', 'TNR', 'VN'}
 TOKEN = re.compile(
-    r'(?P<sub><sub>.*?</sub>)|(?P<sup><sup>.*?</sup>)|(?P<tag></?(?:b|i)>|<br/>)'
+    r'(?P<chem>\ue000.*?\ue001)|(?P<sub><sub>.*?</sub>)|(?P<sup><sup>.*?</sup>)|(?P<tag></?(?:b|i)>|<br/>)'
     r'|(?P<num>\d+(?:' + NBSP + r'\d{3})*(?:,\d+)?)'
     r'|(?P<word>[πΔℓα-ω]|[^\W\d_²³⁴₀-₄πΔℓα-ω]+(?:\u0304)?)|(?P<sp>[ ' + NBSP + r']+)|(?P<ch>.)', re.S)
+# chemistry in a problem about balancing an equation: "xFe + yO₂ → Fe₃O₄" keeps its symbols upright
+CHEM = re.compile(r'(?<![A-Za-zÀ-ỹ])([a-z]?\d*)((?:(?:Fe|Al|Cl|Na|Ca|Mg|[HCNOPKS])[₂-₈]?){1,5})(?![A-Za-zÀ-ỹ])')
 VIET = re.compile(r'[^A-Za-zα-ωΔπℓℝ\u0304]')
 
 
@@ -36,10 +38,12 @@ class Tok:
 
 def tokens(text):
     out = []
+    if re.search('[HO]₂', text) and re.search('→|hóa học|nguyên tử', text):
+        text = CHEM.sub('\\1\ue000\\2\ue001', text)
     for m in TOKEN.finditer(text):
         k = m.lastgroup
         s = m.group(0)
-        if k == 'word' and (s in ('ax', 'bx', 'cx', 'xy', 'kx', 'mx', 'Lx') or
+        if k == 'word' and (s in ('ax', 'bx', 'by', 'cx', 'xy', 'kx', 'mx', 'Lx') or
                             out and out[-1].s == 'π' and re.fullmatch('[A-Za-z]{2}', s)):   # ax², πRn
             out += [Tok('word', c) for c in s]
             continue
@@ -86,6 +90,9 @@ def mark(ts):
             if i + 1 < n and ts[i + 1].s in SUPS and p and p.s in '.…':      # "8 km² = ... m²"
                 t.unit = True
                 continue
+            if p and p.s == '/' and i > 1 and ts[i - 2].s == 'đồng':              # 280 000 đồng/m
+                t.unit = ts[i - 1].unit = True
+                continue
             if p and p.s == '…' and ts[i - 1].k == 'sp':                       # "…………… m"
                 t.unit = True
                 continue
@@ -100,8 +107,11 @@ def mark(ts):
     for i, t in enumerate(ts):                    # m², cm³: the exponent belongs to the unit
         if t.k == 'ch' and t.s in SUPS and i and ts[i - 1].unit:
             t.math, t.unit = False, True
-        if t.s == '/' and i and ts[i - 1].unit:
+        if t.s == '/' and i and (ts[i - 1].unit or t.unit):
             t.math = False
+    for i, t in enumerate(ts):                    # "6 cm" stays on one line
+        if t.unit and i > 1 and ts[i - 1].s == ' ' and ts[i - 2].k == 'num':
+            ts[i - 1].s = NBSP
     colons(ts)
     changed = True
     while changed:                                # a bracket whose whole inside is maths is maths
@@ -343,7 +353,7 @@ def to_html(text):
     for is_math, seg in runs(ts):
         src = ''.join(t.s for t in seg)
         if not is_math:
-            parts.append(''.join(t.s if t.k == 'tag' else esc(t.s) for t in seg))
+            parts.append(''.join(t.s if t.k == 'tag' else '<span class="hh">' + re.sub('([₂-₈])', lambda m: f'<sub>{ord(m.group(1)) - 0x2080}</sub>', t.s[1:-1]) + '</span>' if t.k == 'chem' else esc(t.s) for t in seg))
         elif all(t.k in ('num', 'sp') for t in seg):
             parts.append(esc(src))
         else:
@@ -360,7 +370,7 @@ def to_html(text):
                 cur.append(x)
             pieces.append(cur)
             # an operator at the edge of a formula, next to words: the blank between the words is enough
-            if len(pieces) == 1 and ns[0][0] == 'op' and ns[0][1] in OPS and ns[0][1] not in RELS and ns[0][1] not in '+−±' or \
+            if len(pieces) == 1 and ns[0][0] == 'op' and ns[0][1] in OPS and ns[0][1] not in RELS and (ns[0][1] not in '+−±' or ns[1:2] == [('sp',)]) or \
                     ns[-1][0] == 'op' and ns[-1][1] in OPS:
                 edge = f'<math displaystyle="true">{row(ns)}</math>'
                 if ns[0][0] == 'op':
@@ -379,8 +389,8 @@ def to_html(text):
     out = ''.join(parts)
     out = re.sub(r'(</math>|\d) \(((?:m|cm|dm|km|kg|g|s|đồng)[²³]?)\)', '\\1\u00a0(\\2)', out)      # "= 16 (cm)" stays on one line
     # a full stop or a bracket never leaves the formula it belongs to
-    return re.sub(r'(\(?)(<math(?:(?!</math>).)*</math>)((?:\u00a0\((?:m|cm|dm|km|kg|g|s|đồng)[²³]?\))?[.,;:!?)]*)', lambda m: f'<span style="white-space:nowrap">{m.group(0)}</span>'
-                  if m.group(1) or m.group(3) else m.group(0), out, flags=re.S)
+    return re.sub(r'(\(?)(<math(?:(?!</math>).)*</math>(?:<span class="hh">.*?</span>)?)((?:\u00a0\((?:m|cm|dm|km|kg|g|s|đồng)[²³]?\))?[.,;:!?)]*)', lambda m: f'<span style="white-space:nowrap">{m.group(0)}</span>'
+                  if m.group(1) or m.group(3) or m.group(2).endswith('</span>') else m.group(0), out, flags=re.S)
 
 
 def slashes(text):
