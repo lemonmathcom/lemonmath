@@ -2,6 +2,8 @@
 title: Weekly puzzle
 description: One fun maths puzzle a week. Anyone can make a start, and keen solvers can go as far as they like. The solution goes up the following week.
 opens: 2026-12-23
+week: 2026-12-16
+name: Numbers side by side
 ---
 
 **16–22 December 2026: Numbers side by side.** This puzzle needs no formulas. You only need to add, keep trying and look out for patterns. A grade 2 pupil can do the first question, and a grade 9 student will still find something to think about in the last one.

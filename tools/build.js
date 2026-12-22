@@ -61,6 +61,8 @@ function whyMathsPage(lang) {
 const spot = require('./spot-error.js');
 const discoverMod = require('./discover.js');   // Khám phá Toán học (mẫu 22/12/2026)
 let discover = null;
+const puzzlesMod = require('./puzzles.js');   // Các tuần trước của Câu đố tuần (22/12/2026)
+let puzzles = null;
 
 function spotLink(lang, d, vi, en) {
   return '<a href="' + relDir(d, spot.dir(lang)) + '">' + (lang === 'vi' ? vi : en) + ' →</a>';
@@ -1687,7 +1689,7 @@ function aboutPage(lang, page, dirFn) {
   const body = '<article class="lesson about' + (dirFn === puzzleDir ? ' puzzle' : '') + '"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n<h1>' + esc(page.meta.title) + '</h1>\n' + (dirFn === parentsDir ? familyStart(lang, d, dashboard) : '') +
     (dirFn === parentsDir || dirFn === aiDir ? '<p class="core-invite">' +
       (dirFn === parentsDir ? spotLink(lang,d,'Cùng con tìm bước sai trong lời giải','Spot the error with your child') :
-        spotLink(lang,d,'Thử kiểm tra một lời giải · Tìm bước sai','Check a worked solution · Spot the error')) + '</p>' : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + gate(resolveLinks(page.rendered.html, d, lang, 'about')).replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + '</article>';
+        spotLink(lang,d,'Thử kiểm tra một lời giải · Tìm bước sai','Check a worked solution · Spot the error')) + '</p>' : '') + dashboard + pageActions(lang, d) + '<div class="prose">\n' + gate(resolveLinks(page.rendered.html, d, lang, 'about')).replace('<p>[[contact]]</p>', () => contactBlock(lang)).replace('<p>[[parent-articles]]</p>', () => parentArticlesBlock(lang, d)) + '\n</div>' + (family ? signupBox(lang, d) : '') + (dirFn === puzzleDir && puzzles ? puzzles.link(lang, d) : '') + '</article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: page.meta.seotitle || (page.meta.title + ' | ' + site.name), description: page.meta.description, body, math: !!family || (dirFn === puzzleDir && page.rendered.math > 0),
     styles: dirFn === parentsDir ? ['assets/family.css'] : [], scripts: family ? ['assets/katex/katex.min.js', 'assets/family-paper.js', 'assets/family-topics.js', 'assets/family-plan.js', 'assets/family-recap.js', 'assets/parents.js', 'assets/signup.js'] : dirFn === puzzleDir ? ['assets/learn.js'] : [],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: page.meta.title, url: abs(d) }]), faqLD(page.rendered.html)].filter(Boolean) }), page.modified);
@@ -3031,6 +3033,9 @@ async function main() {
   discover = discoverMod.make({ ROOT, LANGS, LANG, px, grades, lessons, parseFront, render, marked, katex, esc, relDir, homeDir, lessonDir, other,
     UI, pageActions, resolveLinks, put, shell, abs, crumbLD, seoTitle, clip, isoDay, gitDate, maxDay, loadPage, fail, warn });
   discover.load();
+  puzzles = puzzlesMod.make({ ROOT, LANGS, LANG, px, puzzleDir, parseFront, render, marked, katex, esc, relDir, homeDir, other, UI, pageActions, resolveLinks,
+    put, shell, abs, crumbLD, seoTitle, isoDay, gitDate, maxDay, fail, warn });
+  puzzles.load(puzzle);
   const examsIntro = {};
   LANGS.forEach((l) => { examsIntro[l] = loadPage(l, 'exams'); });
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
@@ -3089,6 +3094,7 @@ async function main() {
     if (parents[lang]) { aboutPage(lang, parents[lang], parentsDir); PARENT_ARTICLES[lang].forEach((a) => parentArticlePage(lang, a)); }
     if (week[lang]) aboutPage(lang, week[lang], weekDir);
     if (puzzle[lang]) aboutPage(lang, puzzle[lang], puzzleDir);
+    if (puzzles) puzzles.build(lang);
     if (HB_PLAN.length || HANDBOOKS[lang].length) { handbooksHub(lang); HANDBOOKS[lang].forEach((h) => handbookPage(lang, h)); }
     if (discover) discover.build(lang);
     if (teach[lang]) teachersPage(lang, teach[lang], localizedBank);
