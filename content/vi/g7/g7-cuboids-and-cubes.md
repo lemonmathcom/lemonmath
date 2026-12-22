@@ -11,9 +11,9 @@ minutes: 30
 - Giải bài toán thực tế về bể nước, phòng học, bể bơi bằng các công thức đó.
 :::
 
-Một bể cá bằng kính dài $60$ cm, rộng $30$ cm, cao $40$ cm. Bể chứa được bao nhiêu lít nước khi đầy? Cần bao nhiêu xăng-ti-mét vuông kính để làm bể (không có nắp)? Những câu hỏi như vậy xuất hiện khi ta mua bể cá, xây bể nước hay sơn một căn phòng.
+Bạn định mua một bể cá bằng kính dài $60$ cm, rộng $30$ cm và cao $40$ cm. Khi đầy, bể chứa được bao nhiêu lít nước? Nếu bể không có nắp, người thợ cần bao nhiêu xăng-ti-mét vuông kính để làm bể?
 
-Bài này gồm hai phần. Phần đầu nói về hình hộp chữ nhật và hình lập phương. Phần sau mở rộng sang hình lăng trụ đứng, những hình có hai đáy bằng nhau, như thanh kẹo hình tam giác hay mái nhà.
+Để tính lượng nước, bạn cần biết thể tích của bể. Để tính lượng kính, bạn cần cộng diện tích những mặt nào? Ta sẽ tìm hiểu hình hộp chữ nhật và hình lập phương trước, rồi xem cách tính nào vẫn dùng được khi đáy của hình lăng trụ đứng là tam giác hoặc tứ giác khác.
 
 ## Hình hộp chữ nhật và hình lập phương
 
@@ -21,7 +21,7 @@ Bài này gồm hai phần. Phần đầu nói về hình hộp chữ nhật và
 
 Xếp các khối lập phương cạnh $1$ cm vào một hộp có đáy $4$ cm $\times$ $3$ cm và cao $2$ cm. Mỗi lớp xếp được $4\cdot3=12$ khối, và hộp có $2$ lớp, nên chứa $12\cdot2=24$ khối. Thể tích hộp là $24\ \text{cm}^3$.
 
-Số khối trong mỗi lớp bằng diện tích đáy, và số lớp bằng chiều cao. Từ đó ta có công thức cho mọi hộp.
+Bạn thử nhìn vào một lớp các khối lập phương. Số khối trong lớp ấy cho biết diện tích đáy tính bằng xăng-ti-mét vuông. Số lớp cho biết chiều cao tính bằng xăng-ti-mét. Vậy muốn tính thể tích của hộp, bạn sẽ nhân hai số nào?
 
 :::definition Hình hộp chữ nhật và hình lập phương
 **Hình hộp chữ nhật** có $6$ mặt là các hình chữ nhật, $8$ đỉnh và $12$ cạnh. Hai mặt đối diện bằng nhau, và các cạnh song song bằng nhau. Ba kích thước của nó là chiều dài $a$, chiều rộng $b$, chiều cao $c$.
@@ -112,7 +112,7 @@ $$S_{xq}=C_{\text{đ}}\cdot h,\qquad S_{tp}=S_{xq}+2S_{\text{đ}},\qquad V=S_{\t
 
 ## Ví dụ
 
-Ta bắt đầu với hình hộp chữ nhật.
+Với hình hộp chữ nhật, bạn hãy chỉ ra chiều dài, chiều rộng và chiều cao trên hình trước khi tính.
 
 :::example Hình hộp chữ nhật
 Một hình hộp chữ nhật có chiều dài $8$ cm, chiều rộng $5$ cm và chiều cao $3$ cm. Tính thể tích và diện tích toàn phần.
@@ -123,7 +123,7 @@ $$S_{tp}=2(8\cdot5+5\cdot3+3\cdot8)=2(40+15+24)=158\ (\text{cm}^2).$$
 Vậy thể tích là $120\ \text{cm}^3$ và diện tích toàn phần là $158\ \text{cm}^2$.
 :::
 
-Với hình lập phương, ta thường đi từ diện tích tìm cạnh.
+Nếu biết diện tích một mặt của hình lập phương, bạn tìm độ dài cạnh bằng cách nào?
 
 :::example Hình lập phương
 Một hình lập phương có diện tích toàn phần $150\ \text{cm}^2$. Tính cạnh và thể tích của nó.
@@ -135,7 +135,7 @@ Thể tích là $V=5^3=125\ (\text{cm}^3)$.
 Vậy cạnh dài $5$ cm và thể tích là $125\ \text{cm}^3$.
 :::
 
-Bây giờ ta trả lời câu hỏi về bể cá ở đầu bài.
+Trở lại với bể cá, bạn hãy hình dung từng tấm kính mà người thợ cần ghép. Mặt nào của hình hộp được để hở?
 
 :::example Bể cá (Vận dụng)
 Một bể cá bằng kính hình hộp chữ nhật không nắp, dài $60$ cm, rộng $30$ cm, cao $40$ cm. Người ta đổ nước vào bể đến độ cao $30$ cm.
@@ -152,7 +152,7 @@ $$30\cdot60+2(60+30)\cdot40=1800+7200=9000\ (\text{cm}^2).$$
 Vậy trong bể có $54$ lít, cần đổ thêm $18$ lít và cần $9000\ \text{cm}^2$ kính.
 :::
 
-Sang hình lăng trụ đứng tam giác.
+Nếu đổi đáy hình chữ nhật thành đáy tam giác, bước tính nào sẽ thay đổi?
 
 :::example Lăng trụ đứng tam giác
 Một hình lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông $3$ cm, $4$ cm và cạnh huyền $5$ cm, chiều cao $10$ cm. Tính thể tích, diện tích xung quanh và diện tích toàn phần.
@@ -230,11 +230,11 @@ Vậy bể chứa $375\,000$ lít nước và cần $15$ giờ để bơm đầy
 - Đáy tam giác nhớ $\dfrac12$; đáy hình thang nhớ $\dfrac{(a+b)\cdot h}{2}$.
 - $1$ lít $=1\ \text{dm}^3=1000\ \text{cm}^3$ và $1\ \text{m}^3=1000$ lít.
 
-Chỉ với ba kích thước, bạn đã tính được diện tích xung quanh và thể tích của rất nhiều đồ vật quen thuộc. Một hình vẽ phác nhanh với đủ ba kích thước luôn giúp bạn tránh nhầm cạnh.
+Khi gặp một đồ vật hình hộp, bạn hãy vẽ phác và ghi ba kích thước lên hình. Nếu cần tính diện tích, hãy đánh dấu những mặt cần tính. Nếu cần tính thể tích, hãy xác định diện tích đáy và chiều cao tương ứng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Kích thước nào của hình cho biết chiều cao?
+**Gợi ý cho bài đầu.** Bạn thử chọn một mặt làm đáy. Cạnh nào vuông góc với mặt đáy ấy và cho bạn biết chiều cao của hình hộp?
 
 :::exercise
 Tính thể tích và diện tích toàn phần của hình hộp chữ nhật có chiều dài $9$ cm, chiều rộng $6$ cm, chiều cao $4$ cm.

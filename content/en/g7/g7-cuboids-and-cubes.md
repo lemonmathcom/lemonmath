@@ -11,9 +11,9 @@ minutes: 30
 - Solve real-life problems about tanks, rooms and swimming pools with these formulas.
 :::
 
-A glass fish tank is $60$ cm long, $30$ cm wide and $40$ cm high. How many litres of water does it hold when full? How many square centimetres of glass are needed to make it (with no lid)? Questions like these come up when we buy a tank, build a water store or paint a room.
+Imagine buying a glass fish tank that is $60$ cm long, $30$ cm wide and $40$ cm high. How many litres of water will it hold when full? How many square centimetres of glass will the maker need if the tank has no lid?
 
-This lesson has two parts. The first is about cuboids and cubes. The second extends to right prisms, solids with two equal bases, like a triangular chocolate bar or the roof of a house.
+To find how much water the tank holds, you need its volume. To find how much glass it takes to build the tank, which faces should you include? We will start with cuboids and cubes, then see which methods still work when a right prism has a triangular base or a different quadrilateral base.
 
 ## Cuboids and cubes
 
@@ -21,7 +21,7 @@ This lesson has two parts. The first is about cuboids and cubes. The second exte
 
 Pack cubes of edge $1$ cm into a box whose base is $4$ cm by $3$ cm and whose height is $2$ cm. Each layer holds $4\cdot3=12$ cubes, and there are $2$ layers, so the box holds $12\cdot2=24$ cubes. The volume of the box is $24\ \text{cm}^3$.
 
-The number of cubes in a layer equals the area of the base, and the number of layers equals the height. This gives a formula for every box.
+Look at one layer of cubes. The number of cubes in that layer gives the area of the base in square centimetres. The number of layers gives the height in centimetres. Which two numbers would you multiply to find the volume of the box?
 
 :::definition Cuboid and cube
 A **cuboid** has $6$ faces that are rectangles, $8$ vertices and $12$ edges. Opposite faces are equal, and parallel edges are equal. Its three dimensions are the length $a$, the width $b$ and the height $c$.
@@ -112,7 +112,7 @@ $$S_{lat}=P\cdot h,\qquad S_{tot}=S_{lat}+2B,\qquad V=B\cdot h.$$
 
 ## Examples
 
-We start with a cuboid.
+Before you calculate anything, point to the length, width and height of the cuboid in your sketch.
 
 :::example A cuboid
 A cuboid has length $8$ cm, width $5$ cm and height $3$ cm. Find its volume and total surface area.
@@ -123,7 +123,7 @@ $$S_{tot}=2(8\cdot5+5\cdot3+3\cdot8)=2(40+15+24)=158\ (\text{cm}^2).$$
 So the volume is $120\ \text{cm}^3$ and the total surface area is $158\ \text{cm}^2$.
 :::
 
-With a cube, we often go from the area back to the edge.
+If you know the area of one face of a cube, how can you find the length of an edge?
 
 :::example A cube
 A cube has total surface area $150\ \text{cm}^2$. Find its edge and its volume.
@@ -135,7 +135,7 @@ The volume is $V=5^3=125\ (\text{cm}^3)$.
 So the edge is $5$ cm long and the volume is $125\ \text{cm}^3$.
 :::
 
-Now we answer the fish tank question from the start.
+Think back to the fish tank. Picture the panes of glass the maker will join together. Which face of the cuboid will be left open?
 
 :::example The fish tank (Application)
 A glass fish tank is a cuboid with no lid, $60$ cm long, $30$ cm wide and $40$ cm high. Water is poured in up to a height of $30$ cm.
@@ -152,7 +152,7 @@ $$30\cdot60+2(60+30)\cdot40=1800+7200=9000\ (\text{cm}^2).$$
 So the tank holds $54$ litres, $18$ more litres are needed, and $9000\ \text{cm}^2$ of glass is required.
 :::
 
-Now a right triangular prism.
+If the base changes from a rectangle to a triangle, which step in your calculation changes?
 
 :::example A right triangular prism
 A right prism has a right-angled triangle as base, with legs $3$ cm and $4$ cm and hypotenuse $5$ cm, and its height is $10$ cm. Find its volume, lateral surface area and total surface area.
@@ -230,11 +230,11 @@ So the pool holds $375\,000$ litres and takes $15$ hours to fill.
 - For a triangular base remember $\dfrac12$; for a trapezium base remember $\dfrac{(a+b)\cdot h}{2}$.
 - $1$ litre $=1\ \text{dm}^3=1000\ \text{cm}^3$ and $1\ \text{m}^3=1000$ litres.
 
-With just three measurements you can work out the surface area and volume of many everyday objects. A quick sketch showing all three dimensions always helps you avoid mixing up edges.
+When you see a box-shaped object, sketch it and label its three dimensions. For an area calculation, mark the faces you need to include. For volume, identify the area of the base and the corresponding height.
 
 ## Practice
 
-**A question to start with.** Which measurement gives the height of the solid?
+**A question to start with.** Choose one face as the base. Which edge is perpendicular to that face and gives you the height of the cuboid?
 
 :::exercise
 Find the volume and total surface area of a cuboid with length $9$ cm, width $6$ cm and height $4$ cm.
