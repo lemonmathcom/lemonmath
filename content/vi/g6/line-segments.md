@@ -11,9 +11,9 @@ minutes: 30
 - Nhận biết trung điểm của đoạn thẳng và tính được độ dài các đoạn liên quan.
 :::
 
-Minh có một thanh gỗ và muốn cưa đúng chính giữa để làm hai chân kệ bằng nhau. Trong tay Minh không có thước mà chỉ có một sợi dây. Minh đặt sợi dây dọc theo thanh gỗ, cắt cho bằng chiều dài thanh, rồi gập đôi sợi dây lại. Đặt sợi dây đã gập lên thanh gỗ từ một đầu, Minh đánh dấu chỗ nếp gập và đó chính là điểm giữa của thanh gỗ.
+Minh muốn cưa một thanh gỗ thành hai chân kệ dài bằng nhau. Nếu chỉ có một sợi dây mà không có thước, bạn sẽ tìm chỗ cần cưa thế nào? Minh căng dây dọc theo thanh gỗ, cắt một đoạn dây dài bằng thanh gỗ rồi gập đôi. Minh đặt hai đầu dây chụm lại ở một đầu thanh gỗ, kéo căng dây dọc theo thanh và đánh dấu chỗ nếp gập.
 
-Cách làm khéo léo này dựa trên hai ý tưởng của bài học hôm nay: độ dài của đoạn thẳng và trung điểm của đoạn thẳng.
+Vì sao vết đánh dấu lại nằm đúng giữa thanh gỗ? Để giải thích cách làm của Minh, ta sẽ tìm hiểu độ dài và trung điểm của đoạn thẳng.
 
 ## Đoạn thẳng
 
@@ -75,7 +75,7 @@ Cần nhớ cả hai điều kiện. Một điểm cách đều $A$ và $B$ như
 
 ## Ví dụ
 
-Ta bắt đầu bằng việc gọi tên đoạn thẳng.
+Bạn hãy tìm hai đầu mút của từng đoạn thẳng rồi dùng tên của chúng để gọi tên đoạn thẳng ấy.
 
 :::example Đếm đoạn thẳng
 Cho ba điểm $A$, $B$, $C$ thẳng hàng, trong đó $B$ nằm giữa $A$ và $C$. Có bao nhiêu đoạn thẳng có hai mút là hai trong ba điểm đó? Kể tên các đoạn thẳng đó.
@@ -89,7 +89,7 @@ Vậy có $3$ đoạn thẳng: $AB$, $BC$, $AC$.
 **Nhận xét.** Khác với đường thẳng (ba điểm thẳng hàng chỉ cho một đường thẳng), ba đoạn thẳng $AB$, $BC$, $AC$ là ba hình khác nhau, có độ dài khác nhau.
 :::
 
-Từ đẳng thức cộng độ dài, ta tìm đoạn còn thiếu.
+Bạn đã biết độ dài cả đoạn và một phần của đoạn ấy. Làm thế nào để tìm độ dài phần còn lại?
 
 :::example Tính độ dài đoạn thẳng
 Điểm $C$ nằm giữa hai điểm $A$ và $B$. Biết $AC=3$ cm và $AB=8$ cm. Tính độ dài đoạn thẳng $CB$.
@@ -105,7 +105,7 @@ $$CB=8-3=5\ (\text{cm}).$$
 Vậy $CB=5$ cm.
 :::
 
-So sánh đoạn thẳng thì phải đưa về cùng đơn vị.
+Trước khi so sánh độ dài hai đoạn thẳng, bạn hãy kiểm tra xem chúng đã được đo bằng cùng một đơn vị chưa.
 
 :::example So sánh các đoạn thẳng
 Cho $AB=4$ cm, $CD=4{,}5$ cm, $EF=40$ mm. Hãy so sánh các đoạn thẳng đó.
@@ -120,7 +120,7 @@ $$AB=EF<CD.$$
 Vậy đoạn $AB$ bằng đoạn $EF$, và cả hai đều ngắn hơn đoạn $CD$.
 :::
 
-Với trung điểm, ta tính theo hai chiều.
+Biết độ dài cả đoạn, bạn tìm được độ dài mỗi nửa. Nếu chỉ biết độ dài một nửa thì sao?
 
 :::example Trung điểm của đoạn thẳng
 a) Cho $M$ là trung điểm của đoạn thẳng $AB$ với $AB=7$ cm. Tính $MA$ và $MB$.
@@ -187,11 +187,11 @@ Vậy trạm y tế cách làng $B$ là $0{,}3$ km, tức là $300$ m.
 - Nếu $M$ nằm giữa $A$ và $B$ thì $AM+MB=AB$. Trên tia $Ox$, nếu $OA<OB$ thì $AB=OB-OA$.
 - $M$ là trung điểm của $AB$ khi $M$ nằm giữa $A$, $B$ và $MA=MB$; khi đó $MA=MB=\dfrac{AB}{2}$.
 
-Sợi dây gập đôi của bạn Minh tìm ra trung điểm vì nếp gập chia sợi dây thành hai phần bằng nhau, đúng như định nghĩa. Bạn có thể thử ngay với một mẩu giấy hay một sợi chỉ. Bài sau, ta chuyển sang một hình mới tạo bởi hai tia: [góc và số đo góc](lesson:intro-to-angles). Nếu cần ôn lại tia và điểm nằm giữa, bạn xem bài [Điểm và đường thẳng](lesson:points-and-lines).
+Khi Minh gập đôi sợi dây, hai nửa dây trùng khít. Vì sợi dây dài bằng thanh gỗ nên vết đánh dấu ở nếp gập nằm đúng giữa thanh gỗ. Bạn thử làm lại với một dải giấy nhé. Bài sau, ta sẽ tìm hiểu [góc và số đo góc](lesson:intro-to-angles). Bạn có thể ôn lại tia và điểm nằm giữa ở bài [Điểm và đường thẳng](lesson:points-and-lines).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trên đường thẳng, những điểm nào nằm giữa hai điểm ngoài cùng?
+**Gợi ý cho bài đầu.** Trước khi đếm, bạn hãy tìm hai điểm ngoài cùng trên đường thẳng. Những điểm nào nằm giữa chúng?
 
 :::exercise
 Cho bốn điểm $A$, $B$, $C$, $D$ thẳng hàng theo thứ tự đó. Có bao nhiêu đoạn thẳng có hai mút là hai trong bốn điểm đã cho? Kể tên các đoạn thẳng đó.

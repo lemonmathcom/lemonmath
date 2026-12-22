@@ -11,9 +11,9 @@ minutes: 30
 - Phân biệt góc nhọn, góc vuông, góc tù, góc bẹt; tính được góc giữa hai kim đồng hồ ở những giờ đơn giản.
 :::
 
-Nhìn lên mặt đồng hồ lúc $3$ giờ, hai kim tạo thành một hình quen thuộc như góc của trang vở. Lúc $6$ giờ, hai kim duỗi thẳng thành một đường thẳng. Lúc $1$ giờ, hai kim khép lại hẹp như mũi kéo. Ba hình ấy đều là **góc**, chỉ khác nhau ở độ "mở".
+Bạn thử hình dung mặt đồng hồ lúc $3$ giờ. Hai kim tạo thành một góc như góc trang vở. Lúc $6$ giờ, hai kim nằm trên cùng một đường thẳng và chỉ về hai phía ngược nhau. Còn lúc $1$ giờ, hai kim lại ở gần nhau. Cả ba hình đều là **góc**, nhưng độ mở của chúng khác nhau.
 
-Câu hỏi đặt ra là làm sao đo được độ mở ấy bằng một con số, để nói chính xác góc này lớn hơn góc kia bao nhiêu? Câu trả lời chính là số đo góc, tính bằng độ.
+Nhìn bằng mắt, bạn có thể đoán góc nào mở rộng hơn. Muốn biết chính xác hai góc chênh nhau bao nhiêu, ta cần đo góc. Đơn vị bạn sẽ dùng là độ.
 
 ## Góc
 
@@ -48,7 +48,7 @@ Khi hai cạnh $Ox$, $Oy$ không đối nhau, điểm $M$ như trong hình gọi
 3. Cạnh $Oy$ đi qua vạch nào trên **cùng thang chia** với vạch $0$ đó, thì số ghi ở vạch ấy là số đo của góc.
 :::
 
-Thước đo góc thường có hai thang số (thang trong và thang ngoài, chạy ngược chiều nhau). Phải đọc trên thang có vạch $0$ nằm ở cạnh thứ nhất. Một mẹo kiểm tra: góc trông hẹp thì số đo phải nhỏ hơn $90^\circ$; nếu bạn đọc ra $115^\circ$ cho một góc hẹp, chắc chắn bạn đã đọc nhầm thang.
+Trên thước đo góc, bạn thường thấy hai thang số chạy ngược chiều nhau. Hãy tìm vạch $0$ nằm trên cạnh thứ nhất rồi đọc theo thang số bắt đầu từ vạch ấy. Nếu góc trông nhỏ hơn góc vuông, số đo phải nhỏ hơn $90^\circ$. Bạn đọc được $115^\circ$ ư? Hãy kiểm tra lại xem mình đã chọn đúng thang chưa.
 
 Số đo của góc $xOy$ viết là $\widehat{xOy}=60^\circ$, chẳng hạn. Mỗi góc có một số đo, và số đo của góc không vượt quá $180^\circ$. Hai góc **bằng nhau** nếu số đo của chúng bằng nhau; góc nào có số đo lớn hơn thì lớn hơn.
 
@@ -102,7 +102,7 @@ Góc vuông là "cột mốc" để so sánh: góc nhọn nhỏ hơn góc vuông
 
 ## Ví dụ
 
-Ta bắt đầu với việc gọi tên.
+Khi gọi tên góc, bạn hãy tìm đỉnh trước rồi nhìn xem hai cạnh của góc là những tia nào.
 
 :::example Gọi tên góc
 Cho góc $mOn$.
@@ -156,7 +156,7 @@ Vậy các góc $35^\circ$, $89^\circ$ là góc nhọn; $90^\circ$ là góc vuô
 **Nhận xét.** Góc $89^\circ$ trông rất giống góc vuông, nhưng vẫn là góc nhọn. Trong hình học, "gần bằng" chưa phải là "bằng".
 :::
 
-Đọc số đo trên thước đo góc cần chú ý chọn thang.
+Trước khi đọc số đo, bạn thử xác định xem cần dùng thang trong hay thang ngoài của thước.
 
 :::example Đọc thước đo góc
 Bạn An đo góc $xOy$: tâm thước trùng với $O$, cạnh $Ox$ đi qua vạch $0$ của thang trong. Cạnh $Oy$ đi qua vạch ghi số $65$ ở thang trong và số $115$ ở thang ngoài. Góc $xOy$ có số đo bao nhiêu? Đó là góc gì?
@@ -173,7 +173,7 @@ Vậy $\widehat{xOy}=65^\circ$ và đó là góc nhọn.
 **Nhận xét.** Nếu đọc nhầm sang thang ngoài, ta được $115^\circ$, một góc tù. Nhìn hình để biết góc nhọn hay tù sẽ giúp phát hiện ngay lỗi này.
 :::
 
-Cuối cùng là góc trên mặt đồng hồ.
+Bây giờ, bạn thử tính góc giữa hai kim đồng hồ mà không dùng thước đo góc.
 
 :::example Góc giữa hai kim đồng hồ
 Tính góc tạo bởi kim giờ và kim phút lúc $2$ giờ đúng, lúc $3$ giờ đúng và lúc $4$ giờ đúng. Mỗi góc đó là góc gì?
@@ -225,11 +225,11 @@ Vậy lúc $2$ giờ, $3$ giờ, $4$ giờ, góc giữa hai kim lần lượt l�
 - Góc nhọn: nhỏ hơn $90^\circ$; góc vuông: bằng $90^\circ$; góc tù: lớn hơn $90^\circ$ và nhỏ hơn $180^\circ$; góc bẹt: bằng $180^\circ$.
 - Trên mặt đồng hồ, khoảng giữa hai số liền nhau ứng với $30^\circ$.
 
-Hai kim đồng hồ ở đầu bài giờ đã có số đo: $90^\circ$ lúc $3$ giờ, $180^\circ$ lúc $6$ giờ, $30^\circ$ lúc $1$ giờ. Từ nay, mỗi lần xem giờ, bạn thử nhẩm xem hai kim đang tạo thành góc gì. Bài sau, ta chuyển sang một chủ đề mới: [thu thập và biểu diễn dữ liệu](lesson:data-collection). Nếu cần ôn lại tia, bạn xem bài [Điểm và đường thẳng](lesson:points-and-lines).
+Góc giữa hai kim đồng hồ ở đầu bài bằng $90^\circ$ lúc $3$ giờ, $180^\circ$ lúc $6$ giờ và $30^\circ$ lúc $1$ giờ. Lần tới khi xem giờ, bạn thử đoán hai kim tạo thành loại góc nào nhé. Bài sau, ta sẽ tìm hiểu cách [thu thập và biểu diễn dữ liệu](lesson:data-collection). Bạn có thể ôn lại tia ở bài [Điểm và đường thẳng](lesson:points-and-lines).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chữ cái nào ở giữa tên góc?
+**Gợi ý cho bài đầu.** Trong tên góc, chữ cái nào đứng ở giữa? Chữ ấy cho bạn biết điều gì về đỉnh của góc?
 
 :::exercise
 Cho góc $\widehat{ABC}$. Cho biết đỉnh và các cạnh của góc.

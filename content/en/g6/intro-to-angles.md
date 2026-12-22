@@ -11,9 +11,9 @@ minutes: 30
 - Tell acute, right, obtuse and straight angles apart; work out the angle between the hands of a clock at simple times.
 :::
 
-Look at a clock at $3$ o'clock: the two hands make a familiar shape, like the corner of a page. At $6$ o'clock the hands stretch out into a straight line. At $1$ o'clock the hands are close together, like a narrow pair of scissors. All three shapes are **angles**; they differ only in how wide they "open".
+Picture a clock at $3$ o’clock. The hands form a corner like the one on a page. At $6$ o’clock they lie on a straight line and point in opposite directions. At $1$ o’clock they are close together. All three shapes are **angles**, each with a different opening.
 
-The question of this lesson: how can we measure that opening with a number, so we can say exactly how much bigger one angle is than another? The answer is the size of an angle, measured in degrees.
+You can often tell at a glance which angle is wider. But how much wider is it? To find out, you can measure both angles in degrees.
 
 ## Angles
 
@@ -48,7 +48,7 @@ To measure an angle, we use a **protractor** (usually a half circle divided into
 3. Read the number where arm $Oy$ crosses the **same scale** as that $0$ mark: that number is the size of the angle.
 :::
 
-A protractor usually has two scales (an inner and an outer scale, running in opposite directions). You must read the scale whose $0$ is on the first arm. A useful check: a narrow angle must measure less than $90^\circ$; if you read $115^\circ$ for a narrow angle, you have certainly read the wrong scale.
+A protractor usually has two scales that run in opposite directions. Find the $0$ mark on the first arm and follow the scale that starts there. An angle that looks smaller than a right angle should measure less than $90^\circ$. If you read $115^\circ$, check which scale you used.
 
 The size of angle $xOy$ is written, for example, $\widehat{xOy}=60^\circ$. Every angle has a size, and the size of an angle is at most $180^\circ$. Two angles are **equal** if they have the same size; the angle with the larger size is the larger angle.
 
@@ -102,7 +102,7 @@ The right angle is the "landmark" for comparing: an acute angle is smaller than 
 
 ## Examples
 
-We start with naming.
+To name an angle, find its vertex first. Which two rays form its arms?
 
 :::example Naming an angle
 Angle $mOn$ is given.
@@ -156,7 +156,7 @@ So the angles of $35^\circ$ and $89^\circ$ are acute; $90^\circ$ is a right angl
 **Remark.** An angle of $89^\circ$ looks very like a right angle, but it is still acute. In geometry, "almost equal" is not "equal".
 :::
 
-Reading a protractor needs care in choosing the scale.
+Before you read the angle, decide whether to use the inner or outer scale on the protractor.
 
 :::example Reading a protractor
 An measures angle $xOy$: the centre of the protractor is on $O$, and arm $Ox$ passes through the $0$ mark of the inner scale. Arm $Oy$ crosses the mark labelled $65$ on the inner scale and $115$ on the outer scale. What is the size of angle $xOy$? What kind of angle is it?
@@ -173,7 +173,7 @@ So $\widehat{xOy}=65^\circ$, and it is an acute angle.
 **Remark.** If we read the outer scale by mistake, we get $115^\circ$, an obtuse angle. Looking at the picture to see whether the angle is acute or obtuse catches this mistake at once.
 :::
 
-Finally, angles on a clock face.
+Can you work out the angle between the hands of a clock without using a protractor?
 
 :::example The angle between the hands of a clock
 Find the angle between the hour hand and the minute hand at exactly $2$ o'clock, $3$ o'clock and $4$ o'clock. What kind of angle is each one?
@@ -225,11 +225,11 @@ So at $2$, $3$ and $4$ o'clock the angle between the hands is $60^\circ$ (acute)
 - Acute: less than $90^\circ$; right: exactly $90^\circ$; obtuse: more than $90^\circ$ and less than $180^\circ$; straight: exactly $180^\circ$.
 - On a clock face, the gap between two neighbouring numbers is $30^\circ$.
 
-The clock hands from the opening now have sizes: $90^\circ$ at $3$ o'clock, $180^\circ$ at $6$ o'clock, $30^\circ$ at $1$ o'clock. From now on, each time you check the time, try working out what angle the hands make. In the next lesson we move to a new topic: [collecting and showing data](lesson:data-collection). If you need to revise rays, see [Points and lines](lesson:points-and-lines).
+The angle between the hands measures $90^\circ$ at $3$ o’clock, $180^\circ$ at $6$ o’clock and $30^\circ$ at $1$ o’clock. Next time you look at a clock, try naming the type of angle the hands form. The next lesson is about [collecting and showing data](lesson:data-collection). To revise rays, see [Points and lines](lesson:points-and-lines).
 
 ## Practice
 
-**A question to start with.** Which letter sits in the middle of the angle name?
+**A question to start with.** Which letter is in the middle of the angle’s name? What does that tell you about the vertex?
 
 :::exercise
 Angle $\widehat{ABC}$ is given. State its vertex and its arms.

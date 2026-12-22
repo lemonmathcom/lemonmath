@@ -11,9 +11,9 @@ minutes: 30
 - Recognise the midpoint of a segment and work out the lengths of the related segments.
 :::
 
-Minh has a wooden stick and wants to saw it exactly in the middle to make two equal shelf legs. He has no ruler, only a piece of string. Minh lays the string along the stick, cuts it to the same length as the stick, and folds the string in half. Laying the folded string on the stick from one end, he marks where the fold is. That is the middle of the stick.
+Minh wants to cut a piece of wood into two equal legs for a shelf. How could you find the middle with just a piece of string and no ruler? Minh cuts the string to the length of the wood and folds it in half. He holds both ends together at one end of the wood, stretches the folded string along it and marks the position of the fold.
 
-This clever trick rests on the two ideas of today's lesson: the length of a line segment and the midpoint of a line segment.
+Why is that mark exactly halfway along the wood? To explain Minh’s method, we will look at the length of a line segment and its midpoint.
 
 ## Line segments
 
@@ -75,7 +75,7 @@ Remember both conditions. A point at the same distance from $A$ and from $B$ but
 
 ## Examples
 
-We start by naming segments.
+Find the two endpoints of each segment. How can you use them to name the segment?
 
 :::example Counting segments
 Three points $A$, $B$, $C$ are collinear, and $B$ lies between $A$ and $C$. How many segments have two of these points as endpoints? Name them.
@@ -89,7 +89,7 @@ So there are $3$ segments: $AB$, $BC$, $AC$.
 **Remark.** Unlike lines (three collinear points give only one line), the three segments $AB$, $BC$, $AC$ are three different figures with different lengths.
 :::
 
-Using the adding-lengths equality, we find a missing length.
+You know the length of the whole segment and the length of one part. How can you find the missing length?
 
 :::example Finding a length
 Point $C$ lies between points $A$ and $B$, with $AC=3$ cm and $AB=8$ cm. Find the length of segment $CB$.
@@ -105,7 +105,7 @@ $$CB=8-3=5\ (\text{cm}).$$
 So $CB=5$ cm.
 :::
 
-To compare segments, use the same unit.
+Before comparing the lengths of two segments, check that both measurements use the same unit.
 
 :::example Comparing segments
 $AB=4$ cm, $CD=4.5$ cm, $EF=40$ mm. Compare these segments.
@@ -120,7 +120,7 @@ $$AB=EF<CD.$$
 So segment $AB$ is equal to segment $EF$, and both are shorter than segment $CD$.
 :::
 
-With midpoints, we work in both directions.
+If you know the whole length, you can find the length of each half. What if you only know the length of one half?
 
 :::example Midpoint of a segment
 a) $M$ is the midpoint of segment $AB$, with $AB=7$ cm. Find $MA$ and $MB$.
@@ -187,11 +187,11 @@ So the health centre is $0.3$ km, that is, $300$ m, from village $B$.
 - If $M$ lies between $A$ and $B$, then $AM+MB=AB$. On ray $Ox$, if $OA<OB$, then $AB=OB-OA$.
 - $M$ is the midpoint of $AB$ when $M$ lies between $A$, $B$ and $MA=MB$; then $MA=MB=\dfrac{AB}{2}$.
 
-Minh's folded string finds the midpoint because the fold splits the string into two equal parts, exactly as the definition says. You can try it right now with a strip of paper or a piece of thread. In the next lesson we move on to a new figure made by two rays: [angles and how to measure them](lesson:intro-to-angles). If you need to revise rays and points between points, see [Points and lines](lesson:points-and-lines).
+When Minh folds the string, the two halves match exactly. The string is as long as the wood, so the fold marks the midpoint of the wood. Try it with a strip of paper. Next, we will explore [angles and how to measure them](lesson:intro-to-angles). To revise rays and points between points, see [Points and lines](lesson:points-and-lines).
 
 ## Practice
 
-**A question to start with.** Which points lie between the two outermost points on the line?
+**A question to start with.** Before counting, find the two outermost points on the line. Which points lie between them?
 
 :::exercise
 Four points $A$, $B$, $C$, $D$ are collinear, in that order. How many segments have two of these points as endpoints? Name them.

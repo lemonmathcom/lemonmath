@@ -11,15 +11,15 @@ minutes: 35
 - Nhận biết tia, hai tia đối nhau, hai tia trùng nhau; đếm được số đường thẳng, số tia trong những tình huống đơn giản.
 :::
 
-Muốn trồng một hàng cây thật thẳng trong sân trường, bác bảo vệ chỉ cắm hai cọc tre ở hai đầu, căng một sợi dây giữa hai cọc, rồi trồng cây dọc theo sợi dây. Vì sao chỉ cần hai cọc là đủ, không cần ba hay bốn?
+Để trồng một hàng cây thật thẳng trong sân trường, bác bảo vệ cắm hai cọc tre, mỗi đầu hàng một cọc. Bác căng dây giữa hai cọc rồi trồng cây dọc theo dây. Bạn thử nghĩ xem, vì sao chỉ hai cọc đã đủ để xác định cả hàng cây?
 
-Câu trả lời nằm ở một tính chất rất đơn giản của điểm và đường thẳng, hai "viên gạch" đầu tiên của hình học. Bài này giới thiệu chúng, cùng với tia, thứ mà bạn vẫn thấy mỗi ngày trong luồng sáng của chiếc đèn pin.
+Hãy hình dung vị trí mỗi cọc là một điểm. Có bao nhiêu đường thẳng đi qua cả hai điểm ấy? Khi tìm được câu trả lời, bạn thử nghĩ tiếp xem luồng sáng của chiếc đèn pin gợi cho ta hình ảnh gì trong hình học.
 
 ## Điểm và đường thẳng
 
 Một dấu chấm nhỏ trên trang giấy, một vì sao nhìn từ xa, là hình ảnh của **điểm**. Ta dùng chữ cái in hoa để đặt tên điểm: điểm $A$, điểm $B$, …
 
-Một sợi chỉ căng thẳng, một mép thước kẻ là hình ảnh của **đường thẳng**. Đường thẳng không bị giới hạn về hai phía. Ta dùng chữ cái in thường để đặt tên đường thẳng: đường thẳng $d$, đường thẳng $a$, …
+Một sợi chỉ được kéo căng hay mép thước kẻ giúp bạn hình dung một phần của **đường thẳng**. Hãy tưởng tượng đường ấy kéo dài mãi về cả hai phía. Ta thường dùng chữ cái in thường để đặt tên cho đường thẳng, chẳng hạn đường thẳng $d$, đường thẳng $a$, …
 
 :::diagram Điểm $A$, $B$ thuộc đường thẳng $d$; điểm $C$ không thuộc $d$
 alt: Một đường thẳng nằm ngang tên d, hai điểm A và B nằm trên đường thẳng, điểm C nằm phía trên, ngoài đường thẳng
@@ -38,7 +38,7 @@ Trong hình trên, điểm $A$ **thuộc** đường thẳng $d$ (hay đường 
 Có một và chỉ một đường thẳng đi qua hai điểm phân biệt $A$ và $B$. Đường thẳng đó được gọi là đường thẳng $AB$ (hay $BA$).
 :::
 
-Đây chính là câu trả lời cho bác bảo vệ: hai cọc đã xác định một đường thẳng duy nhất, nên cọc thứ ba là không cần thiết.
+Bây giờ bạn đã biết vì sao bác bảo vệ chỉ cần hai cọc. Qua hai vị trí cắm cọc chỉ có một đường thẳng, nên bác đã xác định được hướng của cả hàng cây.
 
 ## Ba điểm thẳng hàng
 
@@ -65,7 +65,7 @@ Trong ba điểm thẳng hàng $A$, $B$, $C$ ở hình trên, điểm $B$ **nằ
 Trong ba điểm thẳng hàng, có một và chỉ một điểm nằm giữa hai điểm còn lại.
 :::
 
-Để kiểm tra ba điểm có thẳng hàng hay không, bạn đặt mép thước đi qua hai điểm rồi xem điểm thứ ba có nằm trên mép thước đó không.
+Bạn thử đặt mép thước đi qua hai trong ba điểm. Nếu điểm còn lại cũng nằm trên mép thước ấy thì ba điểm thẳng hàng.
 
 ## Hai đường thẳng cắt nhau, song song
 
@@ -129,7 +129,7 @@ Nhớ rằng mỗi điểm trên một đường thẳng là gốc chung của �
 
 ## Ví dụ
 
-Ta bắt đầu bằng việc đọc hình và viết kí hiệu.
+Bạn hãy nhìn hình, đọc tên từng điểm rồi dùng kí hiệu để ghi lại những gì bạn quan sát được.
 
 :::example Đọc hình bằng kí hiệu
 Quan sát hình "Điểm $A$, $B$ thuộc đường thẳng $d$; điểm $C$ không thuộc $d$" ở trên.
@@ -147,7 +147,7 @@ b) Theo tính chất, chỉ có một đường thẳng đi qua hai điểm $A$ 
 Vậy ba điểm $A$, $B$, $C$ không thẳng hàng.
 :::
 
-Tiếp theo, ta đếm đường thẳng.
+Khi đếm các đường thẳng, bạn thử để ý xem mình có đếm cùng một đường hai lần không.
 
 :::example Đếm số đường thẳng qua bốn điểm
 Cho bốn điểm $A$, $B$, $C$, $D$, trong đó không có ba điểm nào thẳng hàng. Kẻ các đường thẳng đi qua hai trong bốn điểm đó. Có tất cả bao nhiêu đường thẳng? Kể tên các đường thẳng đó.
@@ -165,7 +165,7 @@ Qua $C$ (trừ những đường đã kể): $CD$.
 Vậy có tất cả $3+2+1=6$ đường thẳng: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
 :::
 
-Với ba điểm thẳng hàng, ta luyện nhận biết tia.
+Với ba điểm thẳng hàng, bạn hãy xác định gốc và hướng của từng tia.
 
 :::example Tia đối nhau, tia trùng nhau
 Cho ba điểm $A$, $B$, $C$ thẳng hàng, trong đó $B$ nằm giữa $A$ và $C$.
@@ -255,11 +255,11 @@ Vậy có tất cả $10$ đường thẳng.
 - Hai đường thẳng phân biệt: có một điểm chung thì cắt nhau, không có điểm chung thì song song.
 - Điểm $O$ trên đường thẳng $xy$ chia nó thành hai tia đối nhau $Ox$, $Oy$; tên tia viết gốc trước.
 
-Bác bảo vệ ở đầu bài chỉ cần hai cọc, vì hai điểm đã xác định một và chỉ một đường thẳng. Những điều tưởng như hiển nhiên này là nền móng cho mọi hình phức tạp sau này, nên bạn hãy tập dùng kí hiệu và gọi tên cho chính xác ngay từ bây giờ. Bài sau, ta học về [đoạn thẳng và độ dài đoạn thẳng](lesson:line-segments).
+Nhớ lại hàng cây trong sân trường, bạn có thể giải thích vì sao hai cọc lại đủ để căng dây thẳng hàng. Qua hai điểm phân biệt chỉ có một đường thẳng. Bạn hãy thử gọi tên các điểm, đường thẳng và tia trên hình rồi viết lại bằng kí hiệu. Bài sau, ta sẽ tìm hiểu [đoạn thẳng và độ dài đoạn thẳng](lesson:line-segments).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đặt thước thế nào để kiểm tra một điểm có nằm trên đường thẳng?
+**Gợi ý cho bài đầu.** Khi đặt mép thước trùng với đường thẳng, bạn sẽ nhìn vào đâu để biết một điểm có nằm trên đường đó không?
 
 :::exercise
 Vẽ đường thẳng $a$. Lấy hai điểm $M$, $N$ thuộc đường thẳng $a$ và hai điểm $P$, $Q$ không thuộc đường thẳng $a$. Viết các quan hệ đó bằng kí hiệu.

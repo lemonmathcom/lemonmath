@@ -11,15 +11,15 @@ minutes: 35
 - Recognise rays, opposite rays and coinciding rays; count lines and rays in simple situations.
 :::
 
-To plant a perfectly straight row of trees in the school yard, the caretaker only pushes two bamboo stakes into the ground at the two ends, stretches a string between them, and plants the trees along the string. Why are two stakes enough, rather than three or four?
+To plant a straight row of trees in the school grounds, the caretaker puts a bamboo stake at each end of the row. He stretches a string between the stakes and plants along it. Why are two stakes enough to mark out the whole row?
 
-The answer lies in a very simple property of points and lines, the first two "bricks" of geometry. This lesson introduces them, together with rays, which you see every day in the beam of a torch.
+Picture each stake as a point. How many straight lines can you draw through both points? Once you have worked that out, think about the beam of a torch. What might it tell you about a ray?
 
 ## Points and lines
 
 A small dot on a page, a star seen from far away, are pictures of a **point**. We name points with capital letters: point $A$, point $B$, …
 
-A tightly stretched thread, the edge of a ruler, are pictures of a **line**. A line goes on without end in both directions. We name lines with small letters: line $d$, line $a$, …
+A taut thread or the edge of a ruler can help you picture part of a **line**. Imagine it extending endlessly in both directions. We use lower-case letters to name lines, such as line $d$ and line $a$.
 
 :::diagram Points $A$, $B$ lie on line $d$; point $C$ does not
 alt: A horizontal line named d, with two points A and B on it and a point C above it, off the line
@@ -38,7 +38,7 @@ In the picture, point $A$ **lies on** line $d$ (or line $d$ passes through point
 There is one and only one line through two distinct points $A$ and $B$. It is called line $AB$ (or $BA$).
 :::
 
-This is the answer for the caretaker: two stakes already fix one single line, so a third stake is not needed.
+Now you can see why the caretaker needs only two stakes. Just one straight line passes through both positions, so the direction of the row is fixed.
 
 ## Three collinear points
 
@@ -65,7 +65,7 @@ Of the three collinear points $A$, $B$, $C$ in the picture, point $B$ **lies bet
 Of three collinear points, one and only one lies between the other two.
 :::
 
-To check whether three points are collinear, lay the edge of a ruler through two of them and see whether the third point is on the edge.
+Place the edge of a ruler through two of the three points. If the third point lies on that same edge, the points are collinear.
 
 ## Intersecting lines and parallel lines
 
@@ -129,7 +129,7 @@ Remember that every point on a line is the common endpoint of exactly two opposi
 
 ## Examples
 
-We start by reading a picture and writing symbols.
+Look at the diagram and name each point. How can you use symbols to record what you see?
 
 :::example Reading a picture with symbols
 Look at the picture "Points $A$, $B$ lie on line $d$; point $C$ does not" above.
@@ -147,7 +147,7 @@ b) By the property, there is only one line through $A$ and $B$, namely line $d$.
 So the points $A$, $B$, $C$ are not collinear.
 :::
 
-Next, we count lines.
+As you count the lines, check that you have not counted the same line twice.
 
 :::example Counting lines through four points
 Four points $A$, $B$, $C$, $D$ are given, no three of which are collinear. Draw the lines through any two of the four points. How many lines are there? Name them.
@@ -165,7 +165,7 @@ Through $C$ (leaving out the ones already listed): $CD$.
 So there are $3+2+1=6$ lines in all: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$.
 :::
 
-With three collinear points, we practise recognising rays.
+With three points on a line, try to identify the endpoint and direction of each ray.
 
 :::example Opposite rays, coinciding rays
 Three points $A$, $B$, $C$ are collinear, and $B$ lies between $A$ and $C$.
@@ -255,11 +255,11 @@ So there are $10$ lines in all.
 - Two different lines: with one point in common they intersect; with no point in common they are parallel.
 - A point $O$ on line $xy$ splits it into two opposite rays $Ox$, $Oy$; a ray's name starts with its endpoint.
 
-The caretaker in the opening needs only two stakes, because two points fix one and only one line. These facts that seem obvious are the foundation for every more complicated figure later, so practise using the symbols and the names precisely right from the start. In the next lesson we study [line segments and their lengths](lesson:line-segments).
+Think back to the row of trees. Two stakes are enough because exactly one line passes through two distinct points. Practise naming the points, lines and rays in the diagram and writing their names in symbols. Next, we will explore [line segments and their lengths](lesson:line-segments).
 
 ## Practice
 
-**A question to start with.** How could a ruler help check whether a point lies on the line?
+**A question to start with.** Line up the edge of your ruler with the line. Where should you look to check whether a point lies on it?
 
 :::exercise
 Draw a line $a$. Mark two points $M$, $N$ on line $a$ and two points $P$, $Q$ not on line $a$. Write these facts using symbols.
