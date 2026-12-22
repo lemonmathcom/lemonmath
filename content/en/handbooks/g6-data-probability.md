@@ -183,7 +183,7 @@ So the numerical data are height, number of brothers and sisters, and mass; the 
 
 ## Practice at four levels
 
-**Check your thinking.** Add the frequencies to check that you’ve counted everyone once. Then check who had a chance to take part in the first place.
+**Pause and check.** Add the frequencies to check that you’ve counted everyone once. Then check who had a chance to take part in the first place.
 
 ### Recall
 

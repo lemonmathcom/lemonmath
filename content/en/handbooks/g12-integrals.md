@@ -224,7 +224,7 @@ So $\displaystyle\int(3x^2-4x+5)\,dx=x^3-2x^2+5x+C$.
 
 ## Practice at four levels
 
-**Check your thinking.** Differentiate an antiderivative to check it. For an area, first mark any points where the curve crosses the horizontal axis.
+**Pause and check.** Differentiate an antiderivative to check it. For an area, first mark any points where the curve crosses the horizontal axis.
 
 ### Recall
 

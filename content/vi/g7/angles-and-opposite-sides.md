@@ -301,7 +301,7 @@ angle B A C "65°"
 angle A B C "55°"
 :::
 
-**Gợi ý cho bài đầu.** Biết hai góc, em dùng tổng nào để tìm góc còn lại?
+**Gợi ý cho bài đầu.** Biết hai góc, bạn dùng tổng nào để tìm góc còn lại?
 
 :::exercise
 Cho tam giác $ABC$ có $\widehat{A}=65^\circ$, $\widehat{B}=55^\circ$ (hình trên). Tính $\widehat{C}$ và sắp xếp ba cạnh của tam giác theo thứ tự tăng dần.

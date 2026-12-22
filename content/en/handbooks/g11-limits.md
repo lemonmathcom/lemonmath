@@ -186,7 +186,7 @@ So the limit is $2$.
 
 ## Practice at four levels
 
-**Check your thinking.** Trace the first few bounces. The initial drop counts once, but each rebound takes the ball both up and down.
+**Pause and check.** Trace the first few bounces. The initial drop counts once, but each rebound takes the ball both up and down.
 
 ### Recall
 

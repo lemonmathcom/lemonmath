@@ -13,7 +13,7 @@ minutes: 20
 
 Phương trình bậc hai là một trong những bài toán lâu đời nhất của loài người. Trên các tấm đất sét của người Babylon, có tấm đã khoảng $4000$ năm tuổi, đã có những bài toán kiểu "tìm cạnh của hình chữ nhật khi biết diện tích và hiệu hai cạnh". Khoảng năm $830$, nhà toán học al-Khwarizmi ở Baghdad giải những phương trình như vậy bằng cách ghép hình để "đưa về hình vuông". Tên cuốn sách của ông (*Hisab al-jabr w'al-muqabala*) còn để lại cho ta chữ "algebra", tức đại số (theo MacTutor, Đại học St Andrews).
 
-Bài toán của người xưa vẫn rất gần với ta. Giả sử nhà em có một mảnh vườn hình chữ nhật, chiều dài hơn chiều rộng $3$ m và diện tích là $40$ m². Chiều rộng của mảnh vườn là bao nhiêu? Gọi chiều rộng là $x$ (m), ta có $x(x+3)=40$, tức là $x^2+3x-40=0$. Thử từng số thì mất công, mà nghiệm cũng không phải lúc nào cũng là số nguyên. Vậy có cách nào giải được mọi phương trình như thế không? Đến cuối bài, em sẽ có một công thức làm được việc đó.
+Bài toán của người xưa vẫn rất gần với ta. Giả sử nhà bạn có một mảnh vườn hình chữ nhật, chiều dài hơn chiều rộng $3$ m và diện tích là $40$ m². Chiều rộng của mảnh vườn là bao nhiêu? Gọi chiều rộng là $x$ (m), ta có $x(x+3)=40$, tức là $x^2+3x-40=0$. Thử từng số thì mất công, mà nghiệm cũng không phải lúc nào cũng là số nguyên. Vậy có cách nào giải được mọi phương trình như thế không? Đến cuối bài, bạn sẽ có một công thức làm được việc đó.
 
 ## Phương trình bậc hai một ẩn
 
@@ -23,7 +23,7 @@ $$ax^2+bx+c=0,$$
 trong đó $x$ là ẩn; $a$, $b$, $c$ là những số cho trước gọi là các **hệ số** và $a\neq0$.
 :::
 
-**Hiểu sâu hơn.** Điều kiện $a\neq0$ là điều cốt lõi. Nếu $a=0$ thì phương trình chỉ còn $bx+c=0$, tức là phương trình bậc nhất mà em đã biết giải. Còn $b$ và $c$ thì được phép bằng $0$. Hai phương trình $x^3-2x=0$ (bậc ba) và $\dfrac1x+x=2$ (ẩn ở mẫu) không phải phương trình bậc hai, dù ta có thể biến đổi chúng về những dạng quen thuộc.
+**Hiểu sâu hơn.** Điều kiện $a\neq0$ là điều cốt lõi. Nếu $a=0$ thì phương trình chỉ còn $bx+c=0$, tức là phương trình bậc nhất mà bạn đã biết giải. Còn $b$ và $c$ thì được phép bằng $0$. Hai phương trình $x^3-2x=0$ (bậc ba) và $\dfrac1x+x=2$ (ẩn ở mẫu) không phải phương trình bậc hai, dù ta có thể biến đổi chúng về những dạng quen thuộc.
 
 :::example Nhận biết phương trình bậc hai
 Phương trình nào sau đây là phương trình bậc hai một ẩn? Chỉ rõ các hệ số $a$, $b$, $c$ của nó.

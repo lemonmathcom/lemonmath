@@ -192,7 +192,7 @@ So the garden has a perimeter of $40$ m and an area of $96\ \text{m}^2$.
 
 ## Practice at four levels
 
-**Check your thinking.** Trace the new edge with your finger. Count every turn, then check your units. A length in centimetres and an area in square centimetres tell you different things.
+**Pause and check.** Trace the new edge with your finger. Count every turn, then check your units. A length in centimetres and an area in square centimetres tell you different things.
 
 ### Recall
 

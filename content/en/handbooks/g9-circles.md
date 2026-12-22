@@ -175,7 +175,7 @@ So from the top of the tower we can see about $32$ km.
 
 ## Practice at four levels
 
-**Check your thinking.** Draw the radius to the point of contact. If the line really is a tangent, the angle there must be a right angle.
+**Pause and check.** Draw the radius to the point of contact. If the line really is a tangent, the angle there must be a right angle.
 
 ### Recall
 

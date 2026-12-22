@@ -212,7 +212,7 @@ The perimeter of triangle $A'B'C'$ is $60$ cm. As a quick check, $24:60$ simplif
 
 ## Practice at four levels
 
-**Check your thinking.** Mark corresponding angles before matching sides. In a right-angled triangle, check that the hypotenuse is longer than either of the other sides.
+**Pause and check.** Mark corresponding angles before matching sides. In a right-angled triangle, check that the hypotenuse is longer than either of the other sides.
 
 ### Recall
 

@@ -192,7 +192,7 @@ point: (0, 0) "O" below-right
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn kiểm tra một điểm thuộc parabol, em thay tọa độ nào vào công thức trước?
+**Gợi ý cho bài đầu.** Muốn kiểm tra một điểm thuộc parabol, bạn thay tọa độ nào vào công thức trước?
 
 :::exercise
 Cho parabol $(P)\colon y=-\dfrac12x^2$. Điểm nào trong các điểm $A(2;-2)$, $B(-4;-8)$, $C(2;2)$, $D(6;-18)$ thuộc $(P)$?

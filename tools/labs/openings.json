@@ -25,7 +25,7 @@
       "en": "Mai is drawing a leafy border for a page in her book."
     },
     {
-      "vi": "Trong hang đá của trò chơi, tiếng gọi của em cứ nhỏ dần sau mỗi nhịp vang.",
+      "vi": "Trong hang đá của trò chơi, tiếng gọi của bạn cứ nhỏ dần sau mỗi nhịp vang.",
       "en": "Your call fades with each echo in a cave in the game."
     }
   ],
@@ -45,7 +45,7 @@
       "en": "Ha pauses a film of a toy car speeding up on a track. She wants to know its speed at that instant."
     },
     {
-      "vi": "Cuộn chỉ lớn dần trên trục máy. Thợ dệt muốn biết tốc độ cuốn ở đúng khoảnh khắc em chọn.",
+      "vi": "Cuộn chỉ lớn dần trên trục máy. Thợ dệt muốn biết tốc độ cuốn ở đúng khoảnh khắc bạn chọn.",
       "en": "As the reel grows, a weaver wants to know the winding speed at a particular instant."
     }
   ],
@@ -65,7 +65,7 @@
       "en": "A game designer animating a train leaving a station wants to know how quickly its speed increases."
     },
     {
-      "vi": "Trong phòng thực hành, em xem lại chuyển động của một con trượt trên thanh ray thẳng.",
+      "vi": "Trong phòng thực hành, bạn xem lại chuyển động của một con trượt trên thanh ray thẳng.",
       "en": "In the school lab you replay the motion of a slider on a straight rail."
     }
   ],
@@ -95,7 +95,7 @@
       "en": "A stage light needs to shine straight onto the mark where the actor will stand."
     },
     {
-      "vi": "Trong trò chơi, em vạch một đường bay thẳng từ khinh khí cầu xuống bến đỗ.",
+      "vi": "Trong trò chơi, bạn vạch một đường bay thẳng từ khinh khí cầu xuống bến đỗ.",
       "en": "You are plotting a straight descent from a balloon to its landing spot in a game."
     }
   ],
@@ -105,7 +105,7 @@
       "en": "Vy opens a laptop to show the group some photos. Why does opening it wider sometimes lower the top edge?"
     },
     {
-      "vi": "Tấm thiệp sinh nhật có một trang bật lên khi mở. Em muốn biết lúc nào trang ấy dựng cao nhất.",
+      "vi": "Tấm thiệp sinh nhật có một trang bật lên khi mở. Bạn muốn biết lúc nào trang ấy dựng cao nhất.",
       "en": "One panel of a birthday card pops up as the card opens. You want to find when it stands tallest."
     }
   ],
@@ -131,11 +131,11 @@
   ],
   "union-intersection-events": [
     {
-      "vi": "Trước cuộc chạy tiếp sức, em rút một thẻ úp. Bạn chỉ bật mí rằng số trên thẻ không vượt quá k. Thông tin ấy có làm đổi cơ hội rút được số chẵn không?",
+      "vi": "Trước cuộc chạy tiếp sức, bạn rút một thẻ úp. Bạn chỉ bật mí rằng số trên thẻ không vượt quá k. Thông tin ấy có làm đổi cơ hội rút được số chẵn không?",
       "en": "Before a relay you draw a face-down card. A friend says its number is at most k. Does that clue change the chance of an even number?"
     },
     {
-      "vi": "Ở hội chợ, phần thưởng dành cho người quay được số chẵn. Em nghe người dẫn trò báo số vừa quay không lớn hơn k.",
+      "vi": "Ở hội chợ, phần thưởng dành cho người quay được số chẵn. Bạn nghe người dẫn trò báo số vừa quay không lớn hơn k.",
       "en": "At the fair, an even number wins a prize. The host tells you the number the pointer landed on is at most k."
     }
   ],
@@ -151,11 +151,11 @@
   ],
   "multiplication-rule": [
     {
-      "vi": "Em cần quay trúng hình bông hoa trên cả hai vòng quay khác nhau để ghép đủ một cặp.",
+      "vi": "Bạn cần quay trúng hình bông hoa trên cả hai vòng quay khác nhau để ghép đủ một cặp.",
       "en": "You need a flower on each of two different spinners to complete a matching pair."
     },
     {
-      "vi": "Trò ném vòng có hai cọc ở hai khoảng cách khác nhau. Muốn nhận quà, em phải ném trúng cả hai.",
+      "vi": "Trò ném vòng có hai cọc ở hai khoảng cách khác nhau. Muốn nhận quà, bạn phải ném trúng cả hai.",
       "en": "A ring-toss game has two pegs at different distances. To win a prize you need a ring on each peg."
     }
   ],
@@ -165,7 +165,7 @@
       "en": "Mango slices are drying. Lan tracks the temperature y after x minutes to see when the dryer starts to cool."
     },
     {
-      "vi": "Nhóm em làm sa bàn công viên. Trên bản vẽ, x đo vị trí dọc tuyến và y là độ cao của xe.",
+      "vi": "Nhóm bạn làm sa bàn công viên. Trên bản vẽ, x đo vị trí dọc tuyến và y là độ cao của xe.",
       "en": "Your team is building a model park. On the plan, x marks the position along the ride and y gives the height of the car."
     }
   ],
@@ -175,23 +175,23 @@
       "en": "The school bookstall needs a helper at its busiest time. Let x be the hours since opening and y the expected number of visits per hour."
     },
     {
-      "vi": "Khi em đẩy máy thu dọc thanh ray, điểm tín hiệu y thay đổi theo khoảng cách x tính từ đầu ray.",
+      "vi": "Khi bạn đẩy máy thu dọc thanh ray, điểm tín hiệu y thay đổi theo khoảng cách x tính từ đầu ray.",
       "en": "As you slide a receiver along a rail, its signal score y changes with the distance x from the start."
     }
   ],
   "asymptotes": [
     {
-      "vi": "Mai bấm giờ từ lúc bật máy đến khi xong cả lô. Em thử tính thời gian trung bình cho một nhãn nhé.",
+      "vi": "Mai bấm giờ từ lúc bật máy đến khi xong cả lô. Bạn thử tính thời gian trung bình cho một nhãn nhé.",
       "en": "Mai times a whole batch from the moment she switches on the machine. How much time does each label take on average?"
     },
     {
-      "vi": "Lớp em đặt may áo đồng phục. Tiền chuẩn bị mẫu được chia đều cho tất cả các áo.",
+      "vi": "Lớp bạn đặt may áo đồng phục. Tiền chuẩn bị mẫu được chia đều cho tất cả các áo.",
       "en": "Your class orders matching shirts. Everyone shares the cost of setting up the pattern equally."
     }
   ],
   "graphing-functions": [
     {
-      "vi": "Em cho xe chạy từ trái sang phải. Hãy tìm nơi xe vừa leo hết dốc và nơi xe vừa xuống tới đáy.",
+      "vi": "Bạn cho xe chạy từ trái sang phải. Hãy tìm nơi xe vừa leo hết dốc và nơi xe vừa xuống tới đáy.",
       "en": "Roll a toy car from left to right. Look for the crest of the hill and the bottom of the dip."
     },
     {
@@ -211,11 +211,11 @@
   ],
   "vectors-in-space": [
     {
-      "vi": "Em điều khiển cần cẩu trên mô hình bến cảng. Hãy tưởng tượng căng một sợi chỉ nối điểm đầu và điểm cuối.",
+      "vi": "Bạn điều khiển cần cẩu trên mô hình bến cảng. Hãy tưởng tượng căng một sợi chỉ nối điểm đầu và điểm cuối.",
       "en": "You operate a crane in a model harbour. Imagine stretching a thread between the start and finish."
     },
     {
-      "vi": "Đến lúc hạ màn, em muốn đưa con rối về đúng dấu phấn trên sân khấu bằng một chuyển động.",
+      "vi": "Đến lúc hạ màn, bạn muốn đưa con rối về đúng dấu phấn trên sân khấu bằng một chuyển động.",
       "en": "As the curtain falls, bring the puppet back to its chalk mark in one move."
     }
   ],
@@ -225,27 +225,27 @@
       "en": "The director wants a floor mark directly beneath the light after it moves."
     },
     {
-      "vi": "Em dừng trò chơi giữa chừng và nhìn quả bóng từ trên cao. Bóng đang ở ngay trên điểm nào của sàn nhà bóng?",
+      "vi": "Bạn dừng trò chơi giữa chừng và nhìn quả bóng từ trên cao. Bóng đang ở ngay trên điểm nào của sàn nhà bóng?",
       "en": "Pause the game and look down from above. Which point on the floor of the ball pit is directly below the ball?"
     }
   ],
   "vector-coordinate-operations": [
     {
-      "vi": "Trong trò thám hiểm, em cần lập lệnh đưa tàu về trạm xuất phát bằng đường ngắn nhất.",
+      "vi": "Trong trò thám hiểm, bạn cần lập lệnh đưa tàu về trạm xuất phát bằng đường ngắn nhất.",
       "en": "In an exploration game, you need one command to take the craft straight back to base."
     },
     {
-      "vi": "Trên bản vẽ nhà kính, em muốn nối nguồn nước với đầu phun bằng một đoạn ống thẳng.",
+      "vi": "Trên bản vẽ nhà kính, bạn muốn nối nguồn nước với đầu phun bằng một đoạn ống thẳng.",
       "en": "On a greenhouse plan, you want a straight pipe from the water supply to the sprinkler."
     }
   ],
   "grouped-range-iqr": [
     {
-      "vi": "Thư viện chỉ lưu bảng thống kê của 40 lượt đọc. Em muốn so độ trải rộng của cả bảng với phần chứa 50% lượt ở giữa.",
+      "vi": "Thư viện chỉ lưu bảng thống kê của 40 lượt đọc. Bạn muốn so độ trải rộng của cả bảng với phần chứa 50% lượt ở giữa.",
       "en": "The library kept a grouped record of 40 reading times. Compare the full spread with the spread of the middle half."
     },
     {
-      "vi": "Sau 40 lần thử bộ sạc, nhóm em chỉ còn bảng tần số. Hãy ước lượng mức chênh lệch giữa các lần sạc.",
+      "vi": "Sau 40 lần thử bộ sạc, nhóm bạn chỉ còn bảng tần số. Hãy ước lượng mức chênh lệch giữa các lần sạc.",
       "en": "After 40 charger trials, your team has only a frequency table. Estimate how widely the charging times vary."
     }
   ],
@@ -261,17 +261,17 @@
   ],
   "antiderivatives": [
     {
-      "vi": "Khi em bắt đầu bấm giờ, trong bồn đã có nước. Hãy nhớ cộng cả phần nước ấy.",
+      "vi": "Khi bạn bắt đầu bấm giờ, trong bồn đã có nước. Hãy nhớ cộng cả phần nước ấy.",
       "en": "There is already water in the tank when you start the timer. Remember to include it."
     },
     {
-      "vi": "Máy quấn dây chạy nhanh dần. Em cần biết cả cuộn dài bao nhiêu khi máy dừng.",
+      "vi": "Máy quấn dây chạy nhanh dần. Bạn cần biết cả cuộn dài bao nhiêu khi máy dừng.",
       "en": "A winding machine speeds up. Find the full length of wire on the reel when it stops."
     }
   ],
   "definite-integrals": [
     {
-      "vi": "Em mở vòi rồi nhìn dòng nước mạnh dần. Hãy tính riêng lượng nước đã chảy qua vòi.",
+      "vi": "Bạn mở vòi rồi nhìn dòng nước mạnh dần. Hãy tính riêng lượng nước đã chảy qua vòi.",
       "en": "You turn on a tap and watch the flow grow stronger. Find how much water has passed through the tap."
     },
     {
@@ -291,57 +291,57 @@
   ],
   "plane-equation": [
     {
-      "vi": "Em dựng bảng nghiêng cho triển lãm. Thanh đỡ ở chính giữa cần cao tới đâu?",
+      "vi": "Bạn dựng bảng nghiêng cho triển lãm. Thanh đỡ ở chính giữa cần cao tới đâu?",
       "en": "You are setting up a sloping display. How tall should the support in the middle be?"
     },
     {
-      "vi": "Trên mô hình nhà, em cần cắt một trụ đỡ chạm vừa mặt mái ở chính giữa nhịp.",
+      "vi": "Trên mô hình nhà, bạn cần cắt một trụ đỡ chạm vừa mặt mái ở chính giữa nhịp.",
       "en": "For a model house, cut a support that just reaches the roof halfway across the span."
     }
   ],
   "line-equation-space": [
     {
-      "vi": "Trong bản đồ cáp treo, em muốn đánh dấu nơi cabin đã đi được đúng một nửa quãng đường.",
+      "vi": "Trong bản đồ cáp treo, bạn muốn đánh dấu nơi cabin đã đi được đúng một nửa quãng đường.",
       "en": "Mark the spot on a cable car map where the cabin has covered half the distance."
     },
     {
-      "vi": "Em lập trình để đèn đổi màu khi đi được nửa đường. Hãy tìm vị trí đổi màu.",
+      "vi": "Bạn lập trình để đèn đổi màu khi đi được nửa đường. Hãy tìm vị trí đổi màu.",
       "en": "You program a light to change colour halfway along its path. Find the point where it changes."
     }
   ],
   "angle-formulas-space": [
     {
-      "vi": "Em đặt thước đo góc ở chân dốc trên bản vẽ. Một cạnh thước nằm ngang.",
+      "vi": "Bạn đặt thước đo góc ở chân dốc trên bản vẽ. Một cạnh thước nằm ngang.",
       "en": "Place a protractor at the foot of the ramp on your drawing. Keep its base horizontal."
     },
     {
-      "vi": "Khi vẽ dây treo cờ, em đã biết hai đầu dây cách nhau bao xa theo chiều ngang và chiều cao.",
+      "vi": "Khi vẽ dây treo cờ, bạn đã biết hai đầu dây cách nhau bao xa theo chiều ngang và chiều cao.",
       "en": "To draw a flag line, you know how far apart its ends are horizontally and vertically."
     }
   ],
   "sphere-equation": [
     {
-      "vi": "Nhân vật của em đứng tại M. Cảm biến sáng ngay khi nhân vật chạm ranh giới vùng nhận biết.",
+      "vi": "Nhân vật của bạn đứng tại M. Cảm biến sáng ngay khi nhân vật chạm ranh giới vùng nhận biết.",
       "en": "Your character stands at M. The sensor lights up as soon as the character touches the edge of its range."
     },
     {
-      "vi": "Em điều khiển nhân vật tới M và chờ ngôi sao hiện lên. Hãy so khoảng cách tới tâm với bán kính.",
+      "vi": "Bạn điều khiển nhân vật tới M và chờ ngôi sao hiện lên. Hãy so khoảng cách tới tâm với bán kính.",
       "en": "Move to M and wait for a star. Compare your distance from the centre with the radius."
     }
   ],
   "conditional-probability-intro": [
     {
-      "vi": "Cô đã bật mí người được chọn có học nhạc. Em thử xem còn bao nhiêu bạn có thể là người ấy.",
+      "vi": "Cô đã bật mí người được chọn có học nhạc. Bạn thử xem còn bao nhiêu bạn có thể là người ấy.",
       "en": "Your teacher reveals that the chosen pupil studies music. How many pupils could still be the one?"
     },
     {
-      "vi": "Một lá thăm đã được rút. Em biết người có tên trên đó thuộc nhóm học bơi.",
+      "vi": "Một lá thăm đã được rút. Bạn biết người có tên trên đó thuộc nhóm học bơi.",
       "en": "A name has been drawn. Your clue is that the pupil takes swimming lessons."
     }
   ],
   "total-probability-bayes": [
     {
-      "vi": "Hội chợ có hai tổ gói quà. Em thấy một hộp thắt nơ và muốn đoán tổ nào đã gói hộp ấy.",
+      "vi": "Hội chợ có hai tổ gói quà. Bạn thấy một hộp thắt nơ và muốn đoán tổ nào đã gói hộp ấy.",
       "en": "Two teams wrap gifts at the fair. A bow on a box gives you a clue about which team wrapped it."
     },
     {
@@ -351,21 +351,21 @@
   ],
   "exam-format-strategy": [
     {
-      "vi": "Minh muốn kịp đọc lại lời giải trước khi hết giờ. Em hãy giúp Minh lập kế hoạch.",
+      "vi": "Minh muốn kịp đọc lại lời giải trước khi hết giờ. Bạn hãy giúp Minh lập kế hoạch.",
       "en": "Minh wants time to check each answer before the bell. Help him plan his work."
     },
     {
-      "vi": "Nhóm em cùng làm thử một đề rồi đối chiếu đáp án. Cả nhóm thống nhất chừa vài phút kiểm tra cuối giờ.",
+      "vi": "Nhóm bạn cùng làm thử một đề rồi đối chiếu đáp án. Cả nhóm thống nhất chừa vài phút kiểm tra cuối giờ.",
       "en": "Your study group is trying a practice paper together. Everyone agrees to save a few minutes at the end to check answers."
     }
   ],
   "review-functions-derivatives": [
     {
-      "vi": "Em chụp lại một gợn sóng. Hãy lần theo đường mặt nước từ trái sang phải để tìm đỉnh và đáy sóng.",
+      "vi": "Bạn chụp lại một gợn sóng. Hãy lần theo đường mặt nước từ trái sang phải để tìm đỉnh và đáy sóng.",
       "en": "You photograph a ripple. Trace the water from left to right to find the crest and trough."
     },
     {
-      "vi": "Em muốn đặt bức tượng nhỏ ở chỗ sáng nhất trên kệ. Gọi x là khoảng cách từ đầu kệ và y là độ sáng.",
+      "vi": "Bạn muốn đặt bức tượng nhỏ ở chỗ sáng nhất trên kệ. Gọi x là khoảng cách từ đầu kệ và y là độ sáng.",
       "en": "Find the brightest spot for a small statue. Let x be the distance from one end of the shelf and y the brightness."
     }
   ],
@@ -381,21 +381,21 @@
   ],
   "review-integrals": [
     {
-      "vi": "Lúc mưa bắt đầu, ống đo còn trống. Em muốn biết lớp nước trong ống đã cao bao nhiêu.",
+      "vi": "Lúc mưa bắt đầu, ống đo còn trống. Bạn muốn biết lớp nước trong ống đã cao bao nhiêu.",
       "en": "The rain gauge is empty when the shower begins. Find the depth of rain collected."
     },
     {
-      "vi": "Tàu rời ga và tăng tốc. Hãy tính quãng đường từ sân ga tới vị trí em chọn.",
+      "vi": "Tàu rời ga và tăng tốc. Hãy tính quãng đường từ sân ga tới vị trí bạn chọn.",
       "en": "A tram pulls away and speeds up. Find the distance it travels from the platform."
     }
   ],
   "review-space-geometry": [
     {
-      "vi": "Em đặt máy ảnh dưới sân và hướng ống kính lên lá cờ. Hãy đo xem hướng nhìn chếch lên bao nhiêu so với phương ngang.",
+      "vi": "Bạn đặt máy ảnh dưới sân và hướng ống kính lên lá cờ. Hãy đo xem hướng nhìn chếch lên bao nhiêu so với phương ngang.",
       "en": "From the yard, aim your camera up at a flag. How far above the horizontal is your line of sight?"
     },
     {
-      "vi": "Em nối hai điểm trong mô hình khối kính bằng dây. Độ dài ngắn nhất chính là khoảng cách thẳng giữa hai điểm.",
+      "vi": "Bạn nối hai điểm trong mô hình khối kính bằng dây. Độ dài ngắn nhất chính là khoảng cách thẳng giữa hai điểm.",
       "en": "Join two points in a model glass block with wire. The shortest possible length is the straight distance between them."
     }
   ],
@@ -415,23 +415,23 @@
       "en": "Imagine folding a sheet of paper in half each time, with no gaps between the layers."
     },
     {
-      "vi": "Em thu nhỏ một hình trên màn hình. Sau mỗi lần bấm, chiều dài còn một nửa.",
+      "vi": "Bạn thu nhỏ một hình trên màn hình. Sau mỗi lần bấm, chiều dài còn một nửa.",
       "en": "You shrink a picture on screen. Each click halves its length."
     }
   ],
   "review-statistics-probability": [
     {
-      "vi": "Trong trò đoán hình, chỉ cần đúng một lần là em được qua vòng. Hãy thử tính khả năng trượt cả hai lần trước.",
+      "vi": "Trong trò đoán hình, chỉ cần đúng một lần là bạn được qua vòng. Hãy thử tính khả năng trượt cả hai lần trước.",
       "en": "One correct guess gets you through a picture quiz. Try finding the chance of missing both guesses first."
     },
     {
-      "vi": "Hai loại pin có thể dùng được cùng số giờ trung bình. Em muốn biết từng viên có bền gần như nhau không.",
+      "vi": "Hai loại pin có thể dùng được cùng số giờ trung bình. Bạn muốn biết từng viên có bền gần như nhau không.",
       "en": "Two types of battery can have the same average life. How closely do the individual lifetimes match?"
     }
   ],
   "practice-paper-thpt-1": [
     {
-      "vi": "Từ đài quan sát, em nhìn về một khinh khí cầu trên cao. Hãy vẽ tam giác vuông nối hai vị trí.",
+      "vi": "Từ đài quan sát, bạn nhìn về một khinh khí cầu trên cao. Hãy vẽ tam giác vuông nối hai vị trí.",
       "en": "From a lookout, you spot a hot-air balloon above you. Sketch a right triangle linking the two positions."
     },
     {
@@ -445,27 +445,27 @@
       "en": "When the team scores, the crowd can hear the signal if either bell rings."
     },
     {
-      "vi": "Nước ấm nguội dần. Em đang theo dõi phần nhiệt độ cao hơn nhiệt độ phòng.",
+      "vi": "Nước ấm nguội dần. Bạn đang theo dõi phần nhiệt độ cao hơn nhiệt độ phòng.",
       "en": "Warm water cools down. Track how many degrees warmer it is than the room."
     }
   ],
   "practice-paper-thpt-3": [
     {
-      "vi": "Trong trò làm vườn, mỗi lần lên cấp em nhận thêm 20% diện tích đang có.",
+      "vi": "Trong trò làm vườn, mỗi lần lên cấp bạn nhận thêm 20% diện tích đang có.",
       "en": "In a gardening game, each level adds 20% of the area you already have."
     },
     {
-      "vi": "Em cắt một miếng phim mờ để trang trí cửa sổ. Một mép thẳng và một mép cong tạo nên hình cần cắt.",
+      "vi": "Bạn cắt một miếng phim mờ để trang trí cửa sổ. Một mép thẳng và một mép cong tạo nên hình cần cắt.",
       "en": "Cut a piece of frosted film for a window. One straight edge and one curved edge outline the shape."
     }
   ],
   "practice-paper-thpt-4": [
     {
-      "vi": "Hai nhóm làm thiệp cho ngày hội. Dấu sao trên thiệp giúp em đoán xem nhóm nào đã làm.",
+      "vi": "Hai nhóm làm thiệp cho ngày hội. Dấu sao trên thiệp giúp bạn đoán xem nhóm nào đã làm.",
       "en": "Two teams make cards for a festival. A star on a card gives you a clue about which team made it."
     },
     {
-      "vi": "Em gửi một đoạn phim cho lớp. Đồng hồ báo tốc độ tải lên từng giây, còn em muốn biết đã gửi được bao nhiêu MB.",
+      "vi": "Bạn gửi một đoạn phim cho lớp. Đồng hồ báo tốc độ tải lên từng giây, còn bạn muốn biết đã gửi được bao nhiêu MB.",
       "en": "You share a video with your class. The screen shows the upload speed, and you want to know how many MB have already been sent."
     }
   ]

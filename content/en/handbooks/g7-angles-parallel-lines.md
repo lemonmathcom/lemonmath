@@ -177,7 +177,7 @@ So $\angle yOz=115^\circ$.
 
 ## Practice at four levels
 
-**Check your thinking.** Mark the two lines and the line that cuts across them. Before using an angle rule, check whether you know the lines are parallel or still need to prove it.
+**Pause and check.** Mark the two lines and the line that cuts across them. Before using an angle rule, check whether you know the lines are parallel or still need to prove it.
 
 ### Recall
 

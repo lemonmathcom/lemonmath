@@ -198,7 +198,7 @@ So the rational numbers are $-5$, $\dfrac23$, $0.25$, $\sqrt{16}$, $0.\dot6$; th
 
 ## Practice at four levels
 
-**Check your thinking.** Cancel common factors first. A prime factor in the original denominator might disappear when you simplify the fraction.
+**Pause and check.** Cancel common factors first. A prime factor in the original denominator might disappear when you simplify the fraction.
 
 ### Recall
 

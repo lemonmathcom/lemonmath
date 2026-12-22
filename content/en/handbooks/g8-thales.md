@@ -174,7 +174,7 @@ So $\dfrac{AB}{CD}=\dfrac43$.
 
 ## Practice at four levels
 
-**Check your thinking.** Trace the sides of the two triangles in the same order. Check that the numerator of each ratio belongs to the same triangle.
+**Pause and check.** Trace the sides of the two triangles in the same order. Check that the numerator of each ratio belongs to the same triangle.
 
 ### Recall
 

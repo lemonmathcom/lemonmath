@@ -210,7 +210,7 @@ So $OA=OB$.
 
 ## Practice at four levels
 
-**Check your thinking.** Read the vertices of the two triangles in matching order. If you’re using SAS, check that the angle lies between the two sides you’ve matched.
+**Pause and check.** Read the vertices of the two triangles in matching order. If you’re using SAS, check that the angle lies between the two sides you’ve matched.
 
 ### Recall
 

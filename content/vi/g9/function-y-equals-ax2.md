@@ -13,7 +13,7 @@ minutes: 20
 
 Khoảng những năm 1602–1604, ở Padova (Ý), Galileo Galilei cho các viên bi lăn trên máng nghiêng. Rơi tự do quá nhanh để đo, nên ông làm chậm chuyển động lại. Từ đó ông tìm ra một quy luật bất ngờ: quãng đường đi được không tỉ lệ với thời gian, mà tỉ lệ với **bình phương** của thời gian (theo MacTutor, Đại học St Andrews). Ở môn Vật lí lớp 10, quy luật rơi tự do được viết là $s=\dfrac12gt^2$ với $g\approx9{,}8$ m/s²; lấy tròn $g\approx10$ ta được $s\approx5t^2$ (mét).
 
-Hãy tưởng tượng em đứng trên sân thượng của một toà nhà cao $45$ m (khoảng $15$ tầng), thả một viên bi và bỏ qua sức cản của không khí. Sau bao lâu thì viên bi chạm đất? Vì sao giây thứ ba viên bi rơi được nhiều hơn hẳn giây thứ nhất?
+Hãy tưởng tượng bạn đứng trên sân thượng của một toà nhà cao $45$ m (khoảng $15$ tầng), thả một viên bi và bỏ qua sức cản của không khí. Sau bao lâu thì viên bi chạm đất? Vì sao giây thứ ba viên bi rơi được nhiều hơn hẳn giây thứ nhất?
 
 ## Hàm số $y=ax^2$ ($a\neq0$)
 
@@ -193,7 +193,7 @@ Quay lại viên bi thả từ sân thượng: quãng đường rơi tỉ lệ v
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi thay một số âm, em cần đặt ngoặc quanh phần nào trước khi bình phương?
+**Gợi ý cho bài đầu.** Khi thay một số âm, bạn cần đặt ngoặc quanh phần nào trước khi bình phương?
 
 :::exercise
 Cho hàm số $y=3x^2$. Tính giá trị của $y$ khi $x=-2$; $x=0$; $x=\dfrac13$; $x=\sqrt3$.

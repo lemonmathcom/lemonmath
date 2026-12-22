@@ -240,7 +240,7 @@ So statements a), b), d) are true; statement c) is false.
 
 ## Practice at four levels
 
-**Check your thinking.** For a distance to a plane, mark the foot of the perpendicular. Can you explain why your segment is perpendicular to the entire plane?
+**Pause and check.** For a distance to a plane, mark the foot of the perpendicular. Can you explain why your segment is perpendicular to the entire plane?
 
 ### Recall
 

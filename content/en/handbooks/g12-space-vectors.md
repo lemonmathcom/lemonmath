@@ -184,7 +184,7 @@ So there are $3$ other vectors equal to $\overrightarrow{AA'}$ and $4$ vectors o
 
 ## Practice at four levels
 
-**Check your thinking.** Add the components of a displacement vector to the coordinates of its starting point. Do you end up at the intended destination?
+**Pause and check.** Add the components of a displacement vector to the coordinates of its starting point. Do you end up at the intended destination?
 
 ### Recall
 

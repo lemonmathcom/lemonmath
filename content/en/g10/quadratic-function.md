@@ -208,7 +208,7 @@ The value $x=10$ lies in $(0, 20)$, so it can be used. The run should be $10$ m 
 :::
 
 :::warning Common mistakes
-None of these is hard, but many students lose marks on them. Read them carefully once and you will avoid them.
+None of these is hard, yet they are exactly where people slip when rushing. Read them slowly once now, and they will be much easier to spot next time.
 - **Dropping the minus sign in the vertex.** Wrong: for $y=x^2-4x+3$, $x_I=\frac{b}{2a}=-2$. Right: $x_I=-\frac{b}{2a}=2$.
 - **Saying "minimum" when $a<0$.** For $y=-x^2+2x+3$ the vertex gives the **maximum** $4$; the function has no minimum. Check the sign of $a$ first.
 - **Forgetting the condition on the variable in a real-life problem.** For the chicken run we need $0<x<20$; if the vertex were outside that interval, it could not be used.

@@ -208,7 +208,7 @@ So a) $x^2+8x+16$; b) $9x^2-12xy+4y^2$.
 
 ## Practice at four levels
 
-**Check your thinking.** Expand your factors again. Compare each term with the original expression, paying particular attention to the middle term and its sign.
+**Pause and check.** Expand your factors again. Compare each term with the original expression, paying particular attention to the middle term and its sign.
 
 ### Recall
 

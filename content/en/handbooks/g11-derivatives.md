@@ -224,7 +224,7 @@ As $x\to2$ this tends to $-\dfrac14$. So $f'(2)=-\dfrac14$.
 
 ## Practice at four levels
 
-**Check your thinking.** Check the units as you differentiate. If position is in metres and time is in seconds, what units should velocity and acceleration have?
+**Pause and check.** Check the units as you differentiate. If position is in metres and time is in seconds, what units should velocity and acceleration have?
 
 ### Recall
 

@@ -10,7 +10,11 @@ description: "Explore fractions with four worked examples and ten practice quest
 
 An and Bình live the same distance from school. An takes $\dfrac25$ of an hour to walk there and Bình takes $\dfrac5{12}$. Who gets there first if they set off together?
 
+At first glance the two fractions look so alike that it is hard to tell which is bigger. This guide gathers everything you need to settle it: what a fraction is, when two fractions are equal, common denominators and the four operations. By the end of the Application questions you will meet An and Bình again, this time with a full solution.
+
 ## Key ideas
+
+This section keeps the chapter's definitions and rules in their shortest form, so you can look one up quickly whenever a step feels uncertain.
 
 :::definition Fraction
 For integers $a$, $b$ with $b\ne0$, we call $\dfrac{a}{b}$ a **fraction**; $a$ is the **numerator** and $b$ is the **denominator** of the fraction. The fraction $\dfrac{a}{b}$ is read "$a$ over $b$".
@@ -20,6 +24,8 @@ For integers $a$, $b$ with $b\ne0$, we call $\dfrac{a}{b}$ a **fraction**; $a$ i
 Two fractions $\dfrac{a}{b}$ and $\dfrac{c}{d}$ are called **equal**, written $\dfrac{a}{b}=\dfrac{c}{d}$, if
 $$a\cdot d=b\cdot c.$$
 :::
+
+Before you can compare, add or subtract fractions with different denominators, you need to rewrite them over the same positive denominator. Three small steps make that much easier.
 
 :::theorem Rule for finding a common denominator
 To rewrite two or more fractions with **positive denominators** over a common denominator:
@@ -36,10 +42,14 @@ To compare two fractions with different denominators, write them as two fraction
 To add two fractions with different denominators, write them as two fractions with the same positive denominator, then add the numerators and keep the common denominator.
 :::
 
+Subtraction does not need a new rule at all: taking a fraction away is the same as adding its opposite.
+
 :::theorem Rule for subtracting fractions
 To subtract one fraction from another, add to the first fraction the **opposite** of the fraction being subtracted:
 $$\dfrac{a}{b}-\dfrac{c}{d}=\dfrac{a}{b}+\left(-\dfrac{c}{d}\right).$$
 :::
+
+For multiplication and division you can forget about common denominators, which makes the steps noticeably shorter.
 
 :::theorem Rule for multiplying fractions
 To multiply two fractions, multiply the numerators together and multiply the denominators together:
@@ -50,6 +60,8 @@ $$\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}.$$
 To divide a fraction by a non-zero fraction, multiply the first fraction by the **reciprocal** of the divisor:
 $$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}\qquad\left(\dfrac{c}{d}\ne0\right).$$
 :::
+
+The last two rules come up in word problems, when you know the whole and want a part, or know a part and want the whole.
 
 :::theorem Finding a fraction of a number
 To find $\dfrac{m}{n}$ of a given number $b$, work out
@@ -63,7 +75,11 @@ $$a:\dfrac{m}{n}\qquad(m,\ n\in\mathbb{N}^*).$$
 
 ## Worked examples
 
+Each type below has one fully worked example, with a few hints first so you can try your own idea before reading the solution.
+
 ### Example 1. Simplifying fractions with negative signs
+
+Reach for this whenever a fraction has a minus sign or is not yet in its simplest form, before you do any other calculation.
 
 :::example
 Write each fraction in its simplest form:
@@ -97,6 +113,8 @@ So the results are $\dfrac{-2}{3}$; $\dfrac{-5}{7}$; $\dfrac{5}{7}$; $\dfrac{-11
 
 ### Example 2. Converting between fractions and mixed numbers
 
+Mixed numbers show the size of a quantity at a glance, while fractions are easier to calculate with, so it pays to switch between them quickly.
+
 :::example
 a) Write the fractions $\dfrac{23}{6}$ and $\dfrac{41}{8}$ as mixed numbers.
 
@@ -122,6 +140,8 @@ So a) $3\dfrac56$ and $5\dfrac18$; b) $\dfrac{38}{9}$ and $\dfrac{17}{10}$.
 :::
 
 ### Example 3. Subtracting fractions with different denominators
+
+This comes up whenever a question involves subtraction, especially subtracting a negative number, where signs are easy to mix up.
 
 :::example
 Calculate:
@@ -154,6 +174,8 @@ So the results are $\dfrac{-1}{12}$; $\dfrac{-7}{18}$; $\dfrac{7}{6}$.
 
 ### Example 4. Finding a missing factor or divisor
 
+When the unknown sits inside a multiplication or a division of fractions, all you need is the link between the parts of the calculation.
+
 :::example
 Find $x$, given that:
 
@@ -182,14 +204,16 @@ So a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
 ## Common mistakes
 
+These slips catch a lot of people, even after they have learned the rules. Reading them once makes it much easier to notice when you are about to make one.
+
 :::warning
 **Treating $\dfrac{a}{0}$ as a fraction.**
 
 **Common slip.** "$\dfrac{3}{0}$ is a fraction with numerator $3$ and denominator $0$."
 
-**Why?** There is no division by $0$.
+**Why?** A fraction is also a division, and there is no way to split something into $0$ parts.
 
-**Try this instead.** The denominator of a fraction must not be $0$; the numerator may be $0$, for example $\dfrac{0}{3}=0$.
+**Try this instead.** Keep the denominator away from $0$. The numerator, on the other hand, can be $0$, because taking none of the parts still makes sense, for example $\dfrac{0}{3}=0$.
 :::
 
 :::warning
@@ -197,7 +221,7 @@ So a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
 **Common slip.** $\dfrac{7}{10}>\dfrac{3}{4}$ "because $7>3$ and $10>4$".
 
-**Why?** With different denominators the parts have different sizes, so the numerators cannot be compared directly.
+**Why?** The denominator decides how big each part is, so two fractions with different denominators are like two cakes cut into unequal slices. Counting slices alone does not tell you which plate holds more.
 
 **Try this instead.** With a common denominator, $\dfrac{14}{20}<\dfrac{15}{20}$, so $\dfrac{7}{10}<\dfrac{3}{4}$.
 :::
@@ -207,7 +231,7 @@ So a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
 **Common slip.** $\dfrac13+\dfrac14=\dfrac27$.
 
-**Why?** The result is even smaller than $\dfrac13$, which makes no sense; parts of different sizes cannot be combined directly.
+**Why?** A quick sanity check gives it away: the result is even smaller than $\dfrac13$, although you have just added more. Parts of different sizes cannot be combined directly.
 
 **Try this instead.** $\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
 :::
@@ -217,14 +241,16 @@ So a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
 **Common slip.** $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$.
 
-**Why?** a common denominator is only needed for adding and subtracting; to multiply, multiply numerator by numerator and denominator by denominator.
+**Why?** A common denominator makes the parts the same size before you combine them, so it is only needed for adding and subtracting. To multiply, simply multiply numerator by numerator and denominator by denominator.
 
 **Try this instead.** $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
 :::
 
 ## Practice at four levels
 
-**Check your thinking.** Convert both times to minutes. Can you see why choosing 60 as a common denominator makes this comparison so handy?
+The questions below build from recall to challenge. Before opening a solution, jot down the first few lines of your own attempt and see how far your idea carries you.
+
+**Pause and check.** Convert both times to minutes. Can you see why choosing 60 as a common denominator makes this comparison so handy?
 
 ### Recall
 
@@ -470,6 +496,8 @@ What fraction of the original water is left after the first loss? Apply the seco
 
 ::solution
 After the first loss, $\frac23$ of the water remains. The tank then keeps $\frac34$ of that amount, so the final fraction is $\frac23\cdot\frac34=\frac12$. If half the water is 45 litres, the tank started with 90 litres.
+
+The easy slip here is taking the second quarter from the full tank instead of from what was left.
 :::
 
 ## Keep learning
@@ -482,4 +510,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Multiplying and dividing fractions](lesson:g6-multiply-divide-fractions)
 - [Two key problems with fractions](lesson:two-fraction-problems)
 
-Ready to try the [chapter review test](review:g6-fractions)? You can also choose a level below for more practice.
+Once you can work through the examples on your own, try the [chapter review test](review:g6-fractions), or choose a level below for more practice. Before a test, one sentence is enough to carry with you: to add, subtract or compare, use a common denominator; to multiply or divide, you do not need one.

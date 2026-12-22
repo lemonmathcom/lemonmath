@@ -68,7 +68,7 @@ Bảng tần số cho con số chính xác, còn biểu đồ cho ta thấy *hì
 |---|---|---|---|---|---|
 | Số học sinh | $24$ | $46$ | $68$ | $44$ | $18$ |
 
-Cách vẽ **biểu đồ tần số dạng cột** như sau. Trục ngang ghi các giá trị $x$, trục đứng ghi tần số $m$. Tại mỗi giá trị $x_i$, ta vẽ một cột cao $m_i$. Các cột phải rộng bằng nhau và cách đều nhau. Cuối cùng, em nhớ ghi tên biểu đồ.
+Cách vẽ **biểu đồ tần số dạng cột** như sau. Trục ngang ghi các giá trị $x$, trục đứng ghi tần số $m$. Tại mỗi giá trị $x_i$, ta vẽ một cột cao $m_i$. Các cột phải rộng bằng nhau và cách đều nhau. Cuối cùng, bạn nhớ ghi tên biểu đồ.
 
 :::graph Số giờ ngủ của 200 học sinh khối 9
 alt: Biểu đồ cột: trục ngang là số giờ ngủ 5, 6, 7, 8, 9; các cột cao lần lượt 24, 46, 68, 44, 18
@@ -159,7 +159,7 @@ Quay lại câu hỏi của cô chủ nhiệm: chỉ cần đếm và lập bả
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi lần xuất hiện một giá trị, em đánh dấu ở hàng nào?
+**Gợi ý cho bài đầu.** Mỗi lần xuất hiện một giá trị, bạn đánh dấu ở hàng nào?
 
 :::exercise
 Giả sử số con trong gia đình của 20 học sinh là:

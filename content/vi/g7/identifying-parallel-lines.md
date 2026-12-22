@@ -448,7 +448,7 @@ Vậy $x=50$.
 :::
 
 :::exercise
-Cho điểm $M$ không nằm trên đường thẳng $d$. Bạn Hà vẽ hai đường thẳng khác nhau cùng đi qua $M$ và cùng song song với $d$. Em có nhận xét gì về cách vẽ của bạn Hà?
+Cho điểm $M$ không nằm trên đường thẳng $d$. Bạn Hà vẽ hai đường thẳng khác nhau cùng đi qua $M$ và cùng song song với $d$. Bạn có nhận xét gì về cách vẽ của bạn Hà?
 
 ::hint
 **Kiến thức:** tiên đề Euclid nói về số đường thẳng đi qua một điểm ngoài đường thẳng và song song với nó.

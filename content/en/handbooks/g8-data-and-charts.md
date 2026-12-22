@@ -147,7 +147,7 @@ So bread rolls $90$ students, sticky rice $60$, noodle soup $30$, other $20$; th
 
 ## Practice at four levels
 
-**Check your thinking.** Check where the vertical axis starts and how much each interval represents. Do the values support the impression you got at first glance?
+**Pause and check.** Check where the vertical axis starts and how much each interval represents. Do the values support the impression you got at first glance?
 
 ### Recall
 

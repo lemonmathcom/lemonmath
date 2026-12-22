@@ -241,7 +241,7 @@ Vậy bể nước cạnh $\dfrac32$ m chứa $3375$ lít, và cạnh gấp đô
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi bình phương phân số, em bình phương những phần nào?
+**Gợi ý cho bài đầu.** Khi bình phương phân số, bạn bình phương những phần nào?
 
 :::exercise
 Tính:

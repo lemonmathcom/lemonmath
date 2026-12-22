@@ -391,7 +391,7 @@ Vậy vì sao một hình là hình thoi mà không phải hình vuông? Giờ b
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Từ độ dài một cạnh, em biết thêm độ dài những cạnh nào?
+**Gợi ý cho bài đầu.** Từ độ dài một cạnh, bạn biết thêm độ dài những cạnh nào?
 
 :::exercise
 Cho tam giác đều $MNP$ có $MN=7$ cm.

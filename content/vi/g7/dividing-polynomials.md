@@ -202,7 +202,7 @@ Sau mỗi phép chia, hãy nhân thương với số chia rồi cộng số dư.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi chia hai lũy thừa cùng cơ số, em làm gì với các số mũ?
+**Gợi ý cho bài đầu.** Khi chia hai lũy thừa cùng cơ số, bạn làm gì với các số mũ?
 
 :::exercise
 Thực hiện các phép chia sau:

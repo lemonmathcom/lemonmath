@@ -211,7 +211,7 @@ So on average a student sleeps $6.85$ hours, with a standard deviation of about 
 
 ## Practice at four levels
 
-**Check your thinking.** Look at the distances from the mean. A few observations far from the centre can have a large effect on the standard deviation.
+**Pause and check.** Look at the distances from the mean. A few observations far from the centre can have a large effect on the standard deviation.
 
 ### Recall
 

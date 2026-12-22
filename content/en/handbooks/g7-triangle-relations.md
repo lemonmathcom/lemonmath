@@ -194,7 +194,7 @@ So the orthocentre $H$ lies on $AM$.
 
 ## Practice at four levels
 
-**Check your thinking.** Add the two shorter lengths. If they only just equal the longest, lay the pieces end to end and picture why the triangle won’t close.
+**Pause and check.** Add the two shorter lengths. If they only just equal the longest, lay the pieces end to end and picture why the triangle won’t close.
 
 ### Recall
 

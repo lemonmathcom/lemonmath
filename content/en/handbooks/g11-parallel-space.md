@@ -169,7 +169,7 @@ So a prism whose base has $12$ sides has $24$ vertices, $36$ edges and $14$ face
 
 ## Practice at four levels
 
-**Check your thinking.** Two lines can appear to cross in a sketch even when they never meet in space. Can you find a plane that contains them both?
+**Pause and check.** Two lines can appear to cross in a sketch even when they never meet in space. Can you find a plane that contains them both?
 
 ### Recall
 

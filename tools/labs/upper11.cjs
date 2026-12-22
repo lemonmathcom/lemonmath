@@ -59,7 +59,7 @@ const later11=[
    `Lấy lôgarit rồi chia cho ln(${N(r)}). ${r<1?'Vì số chia âm nên đảo chiều bất đẳng thức.':'Số chia dương nên giữ chiều.'} Ta được n ≥ ln(${x}/${a}) / ln(${N(r)}) ≈ ${N(Math.log(x/a)/Math.log(r))}.`,
    `Chọn ${n} lần. Sau ${n-1} lần chỉ đạt ${a*r**(n-1)} ${u}, sau ${n} lần đạt ${a*r**n} ${u}, vừa thỏa yêu cầu.`]},' '+u))],
 ()=>[
- lift('Tốc độ xe đồ chơi','Trên đường thẳng, xe đi được f(t) = 2t² + 3t mét sau t giây. Đồng hồ vận tốc chỉ bao nhiêu ở mốc em chọn?',2,3,'quãng đường','m/s',seq),
+ lift('Tốc độ xe đồ chơi','Trên đường thẳng, xe đi được f(t) = 2t² + 3t mét sau t giây. Đồng hồ vận tốc chỉ bao nhiêu ở mốc bạn chọn?',2,3,'quãng đường','m/s',seq),
  lift('Máy cuộn chỉ','Sau t phút, máy đã cuộn f(t) = t² + 5t mét chỉ. Ngay tại mốc t, máy đang cuộn nhanh thế nào?',1,5,'chiều dài','m/phút',even)],
 ()=>[
  ...[['In thiệp','in thiệp',120,3],['Đóng huy hiệu','đóng huy hiệu',60,5]].map(([t,job,a,b])=>L(t,`Chi phí ${job} gồm ${a} nghìn đồng tiền chuẩn bị và ${b} nghìn đồng mỗi chiếc. Chi phí trung bình mỗi chiếc biến đổi nhanh thế nào ở quy mô x?`,'Số chiếc x',[10,20,30],x=>[
@@ -68,7 +68,7 @@ const later11=[
   `Đạo hàm của 1/x là −1/x², của hằng số là 0. Vậy C′(${x}) = −${a}/${x}² ≈ −${N(a/x**2)}.`,
   `Ở quy mô này, thêm một chiếc làm giá trung bình giảm khoảng ${N(a/x**2)} nghìn đồng theo đạo hàm. Tính trực tiếp rồi làm tròn, ta được mức giảm khoảng ${N(a/x-a/(x+1))} nghìn đồng.`]))],
 ()=>[
- ...[['Tàu trên màn hình','tàu',2,1],['Con trượt trên ray','con trượt',1,4]].map(([t,obj,a,b])=>L(t,`Trong mô phỏng, vị trí ${obj} là s(t) = ${a===1?"":a}t³ + ${b===1?"":b}t mét, t tính bằng giây. Gia tốc ở mốc em chọn bằng bao nhiêu?`,'Thời điểm',seq,x=>[
+ ...[['Tàu trên màn hình','tàu',2,1],['Con trượt trên ray','con trượt',1,4]].map(([t,obj,a,b])=>L(t,`Trong mô phỏng, vị trí ${obj} là s(t) = ${a===1?"":a}t³ + ${b===1?"":b}t mét, t tính bằng giây. Gia tốc ở mốc bạn chọn bằng bao nhiêu?`,'Thời điểm',seq,x=>[
   plot(z=>3*a*z*z+b,4,x),`Hình vẽ vận tốc theo thời gian. Độ dốc tại điểm cam cho biết gia tốc.`,
   `Lấy đạo hàm vị trí lần thứ nhất, ta có v(t) = ${3*a}t² + ${b} mét mỗi giây.`,
   `Đạo hàm lần nữa cho gia tốc a(t) = ${6*a}t. Thế t = ${x}, được ${6*a*x} m/s².`,
@@ -112,7 +112,7 @@ const later11=[
   `Vì 1 lít bằng 1 000 cm³, cần ${N(w*d*h/1000)} lít. Đo chiều cao bên trong để tránh tính cả đáy hộp.`],' cm'))],
 ()=>[
  ...[['Chọn thẻ chạy tiếp sức','thẻ số',6],['Quay số chọn quà','ô trên vòng quay',8]].map(([t,obj,n])=>L(t,`Có ${n} ${obj} từ 1 đến ${n}, mỗi số có cơ hội như nhau. Biến cố A là số chẵn, B là số không quá k. A và B có độc lập không?`,'Giới hạn k',range,k=>[
-  ['strip',k,n],`Đánh số từ trái sang phải. Trong ${k} ô được tô, em đếm số vị trí chẵn.`,
+  ['strip',k,n],`Đánh số từ trái sang phải. Trong ${k} ô được tô, bạn đếm số vị trí chẵn.`,
   `Một nửa số là chẵn, nên P(A) = 1/2. Có ${k} số không quá ${k}, nên P(B) = ${k}/${n}.`,
   `Phần giao có ${Math.floor(k/2)} số chẵn. So P(A ∩ B) = ${Math.floor(k/2)}/${n} với P(A) × P(B) = ${k}/${2*n}.`,
   `Hai xác suất ${k%2?'khác nhau nên A và B không độc lập':'bằng nhau nên A và B độc lập'}. Biết số ở vùng tô ${k%2?'làm thay đổi':'không làm thay đổi'} cơ hội nhận số chẵn.`]))],

@@ -210,7 +210,7 @@ So the plan required $50$ products per day.
 
 ## Practice at four levels
 
-**Check your thinking.** If you have two roots, check their sum and product against the coefficients. Then ask whether both roots make sense in the original problem.
+**Pause and check.** If you have two roots, check their sum and product against the coefficients. Then ask whether both roots make sense in the original problem.
 
 ### Recall
 

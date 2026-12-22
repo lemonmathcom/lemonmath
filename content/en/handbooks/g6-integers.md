@@ -220,7 +220,7 @@ So $-4\notin\mathbb{N}$; $-4\in\mathbb{Z}$; $0\in\mathbb{Z}$; $9\in\mathbb{Z}$.
 
 ## Practice at four levels
 
-**Check your thinking.** Sketch a thermometer. If the temperature falls, your answer should sit lower on the scale, even when both readings are negative.
+**Pause and check.** Sketch a thermometer. If the temperature falls, your answer should sit lower on the scale, even when both readings are negative.
 
 ### Recall
 

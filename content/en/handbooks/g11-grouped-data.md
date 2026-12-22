@@ -197,7 +197,7 @@ So $M_e=20$, $Q_1\approx12.86$, $Q_3\approx28.33$ minutes.
 
 ## Practice at four levels
 
-**Check your thinking.** Start with the cumulative frequencies. Your estimate of the median should fall within the boundaries of the class you identified.
+**Pause and check.** Start with the cumulative frequencies. Your estimate of the median should fall within the boundaries of the class you identified.
 
 ### Recall
 

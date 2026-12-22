@@ -72,7 +72,7 @@ Cho tam giác $ABC$ vuông tại $A$. Chứng minh rằng $AC$ là tiếp tuyế
 Vậy $AC$ là tiếp tuyến của $(B; BA)$ tại $A$ (dấu hiệu nhận biết tiếp tuyến).
 :::
 
-Nhờ có góc vuông ở tiếp điểm, độ dài tiếp tuyến tính được bằng định lí Pythagore. Việc của em là nhìn ra tam giác vuông.
+Nhờ có góc vuông ở tiếp điểm, độ dài tiếp tuyến tính được bằng định lí Pythagore. Việc của bạn là nhìn ra tam giác vuông.
 
 :::example Độ dài tiếp tuyến
 Từ điểm $M$ cách tâm $O$ của đường tròn $(O; 6\text{ cm})$ là $10$ cm, kẻ tiếp tuyến $MA$ ($A$ là tiếp điểm). Tính $MA$.

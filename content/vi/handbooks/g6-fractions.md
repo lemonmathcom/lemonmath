@@ -10,7 +10,11 @@ description: "Toán lớp 6 • Phân số. Học qua 4 ví dụ và tự thử 
 
 Nhà An và nhà Bình cách trường như nhau. An đi hết $\dfrac25$ giờ, Bình đi hết $\dfrac5{12}$ giờ. Ai đến trường nhanh hơn nếu cả hai cùng xuất phát một lúc?
 
+Thoạt nhìn, hai phân số này khá giống nhau, nên khó nói ngay cái nào lớn hơn. Cẩm nang này gom lại những gì bạn cần cho câu hỏi ấy. Đó là phân số, hai phân số bằng nhau, cách quy đồng và bốn phép tính. Đến cuối phần Vận dụng, bạn sẽ gặp lại An và Bình cùng một lời giải trọn vẹn.
+
 ## Kiến thức cần nhớ
+
+Phần này giữ lại những định nghĩa và quy tắc gọn nhất của chương, để mỗi khi làm bài thấy chưa chắc, bạn tra lại được ngay.
 
 :::definition Phân số
 Với $a$, $b$ là các số nguyên và $b\ne0$, ta gọi $\dfrac{a}{b}$ là một **phân số**; $a$ là **tử số** (tử) và $b$ là **mẫu số** (mẫu) của phân số. Phân số $\dfrac{a}{b}$ đọc là "$a$ phần $b$".
@@ -20,6 +24,8 @@ Với $a$, $b$ là các số nguyên và $b\ne0$, ta gọi $\dfrac{a}{b}$ là m�
 Hai phân số $\dfrac{a}{b}$ và $\dfrac{c}{d}$ được gọi là **bằng nhau**, viết $\dfrac{a}{b}=\dfrac{c}{d}$, nếu
 $$a\cdot d=b\cdot c.$$
 :::
+
+Để so sánh hay cộng trừ những phân số đang có mẫu khác nhau, trước tiên ta đưa chúng về cùng một mẫu dương. Việc ấy gọn nhẹ hơn nhiều khi bạn đi theo ba bước nhỏ dưới đây.
 
 :::theorem Quy tắc quy đồng mẫu
 Muốn quy đồng mẫu hai hay nhiều phân số có **mẫu dương**, ta làm như sau:
@@ -36,10 +42,14 @@ Muốn so sánh hai phân số không cùng mẫu, ta viết chúng dưới dạ
 Muốn cộng hai phân số không cùng mẫu, ta viết chúng dưới dạng hai phân số có cùng một mẫu dương rồi cộng các tử và giữ nguyên mẫu chung.
 :::
 
+Phép trừ không cần thêm một quy tắc mới. Bớt đi một phân số thực ra cũng chính là cộng thêm số đối của nó.
+
 :::theorem Quy tắc trừ hai phân số
 Muốn trừ một phân số cho một phân số, ta cộng số bị trừ với **số đối** của số trừ:
 $$\dfrac{a}{b}-\dfrac{c}{d}=\dfrac{a}{b}+\left(-\dfrac{c}{d}\right).$$
 :::
+
+Sang phép nhân và phép chia, bạn không cần quy đồng nữa, nên các bước lại ngắn hơn hẳn.
 
 :::theorem Quy tắc nhân hai phân số
 Muốn nhân hai phân số, ta nhân các tử với nhau và nhân các mẫu với nhau:
@@ -50,6 +60,8 @@ $$\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}.$$
 Muốn chia một phân số cho một phân số khác $0$, ta nhân số bị chia với **số nghịch đảo** của số chia:
 $$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}\qquad\left(\dfrac{c}{d}\ne0\right).$$
 :::
+
+Hai quy tắc cuối hay dùng trong bài toán có lời văn, khi đề cho một phần của tổng thể hoặc cho biết một phần rồi hỏi tổng thể.
 
 :::theorem Tìm giá trị phân số của một số
 Muốn tìm $\dfrac{m}{n}$ của số $b$ cho trước, ta tính
@@ -63,7 +75,11 @@ $$a:\dfrac{m}{n}\qquad(m,\ n\in\mathbb{N}^*).$$
 
 ## Bốn dạng toán và ví dụ
 
+Mỗi dạng dưới đây có một ví dụ giải trọn, kèm vài dòng gợi ý để bạn thử nghĩ trước khi đọc lời giải.
+
 ### Dạng 1. Mở rộng phân số. Phân số bằng nhau
+
+Bạn dùng cách này khi gặp phân số có dấu trừ hoặc chưa tối giản, trước khi bắt tay vào bất kì phép tính nào.
 
 :::example
 Rút gọn các phân số sau về dạng tối giản:
@@ -97,6 +113,8 @@ Vậy kết quả lần lượt là $\dfrac{-2}{3}$; $\dfrac{-5}{7}$; $\dfrac{5}
 
 ### Dạng 2. So sánh phân số. Hỗn số dương
 
+Hỗn số giúp ta hình dung độ lớn, còn phân số lại tiện khi tính toán, vì thế bạn nên đổi qua lại cho thật nhanh tay.
+
 :::example
 a) Viết các phân số $\dfrac{23}{6}$ và $\dfrac{41}{8}$ dưới dạng hỗn số.
 
@@ -122,6 +140,8 @@ Vậy a) $3\dfrac56$ và $5\dfrac18$; b) $\dfrac{38}{9}$ và $\dfrac{17}{10}$.
 :::
 
 ### Dạng 3. Phép cộng và phép trừ phân số
+
+Dạng này xuất hiện mỗi khi đề có phép trừ, nhất là phép trừ cho một số âm vốn rất dễ làm ta rối dấu.
 
 :::example
 Tính:
@@ -154,6 +174,8 @@ Vậy kết quả lần lượt là $\dfrac{-1}{12}$; $\dfrac{-7}{18}$; $\dfrac{
 
 ### Dạng 4. Phép nhân và phép chia phân số
 
+Khi ẩn nằm trong một phép nhân hay phép chia phân số, bạn chỉ cần nhớ lại mối quan hệ giữa các thành phần của phép tính.
+
 :::example
 Tìm $x$, biết:
 
@@ -182,14 +204,16 @@ Vậy a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
 ## Những lỗi dễ mắc
 
+Những chỗ vướng dưới đây gặp ở rất nhiều bạn, kể cả khi đã thuộc quy tắc. Đọc qua một lần, lần sau bạn sẽ tự nhận ra khi mình sắp trượt.
+
 :::warning
 **Coi $\dfrac{a}{0}$ là phân số.**
 
 **Dễ nhầm.** "$\dfrac{3}{0}$ là phân số có tử $3$, mẫu $0$."
 
-**Vì sao?** Không có phép chia cho $0$.
+**Vì sao?** Phân số cũng là một phép chia, mà ta không thể chia một vật thành $0$ phần.
 
-**Sửa lại.** Mẫu của phân số phải khác $0$; còn tử thì được phép bằng $0$, ví dụ $\dfrac{0}{3}=0$.
+**Sửa lại.** Bạn nhớ giữ cho mẫu luôn khác $0$. Tử thì hoàn toàn có thể bằng $0$ vì không lấy phần nào vẫn có nghĩa, chẳng hạn $\dfrac{0}{3}=0$.
 :::
 
 :::warning
@@ -197,7 +221,7 @@ Vậy a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
 **Dễ nhầm.** $\dfrac{7}{10}>\dfrac{3}{4}$ "vì $7>3$ và $10>4$".
 
-**Vì sao?** Mẫu khác nhau thì các phần to nhỏ khác nhau, không so tử trực tiếp được.
+**Vì sao?** Vì mẫu số quyết định mỗi phần to hay nhỏ, hai phân số khác mẫu giống như hai chiếc bánh cắt thành những miếng không đều nhau. Chỉ đếm số miếng thì chưa biết bên nào nhiều hơn.
 
 **Sửa lại.** Quy đồng thành $\dfrac{14}{20}<\dfrac{15}{20}$, nên $\dfrac{7}{10}<\dfrac{3}{4}$.
 :::
@@ -207,7 +231,7 @@ Vậy a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
 **Dễ nhầm.** $\dfrac13+\dfrac14=\dfrac27$.
 
-**Vì sao?** Kết quả còn nhỏ hơn $\dfrac13$ dù vừa rót thêm nước. Một phần ba lít và một phần tư lít có kích thước khác nhau.
+**Vì sao?** Bạn thử kiểm tra nhanh: kết quả còn nhỏ hơn $\dfrac13$ dù vừa rót thêm nước. Một phần ba lít và một phần tư lít có kích thước khác nhau.
 
 **Sửa lại.** $\dfrac13+\dfrac14=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$.
 :::
@@ -217,14 +241,16 @@ Vậy a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
 **Dễ nhầm.** $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$.
 
-**Vì sao?** Quy đồng chỉ cần cho phép cộng và trừ; khi nhân, ta nhân tử với tử, mẫu với mẫu.
+**Vì sao?** Quy đồng là để các phần có cùng kích thước trước khi gộp lại, nên chỉ cần cho phép cộng và trừ. Khi nhân, ta cứ nhân tử với tử, mẫu với mẫu.
 
 **Sửa lại.** $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
 :::
 
 ## Tự luyện theo bốn mức
 
-**Tự kiểm tra.** Trước khi quy đồng, thử đoán mỗi phân số nằm ở phía nào của $\dfrac12$. Đôi khi chỉ một mốc so sánh đã đủ.
+Các bài dưới đây đi dần từ nhận biết đến vận dụng cao. Trước khi mở lời giải, bạn thử tự viết vài dòng nháp xem ý tưởng của mình đi được tới đâu nhé.
+
+**Tự kiểm tra.** Trước khi quy đồng, bạn thử đoán xem mỗi phân số nằm ở phía nào của $\dfrac12$. Đôi khi chỉ một mốc so sánh như vậy đã đủ để trả lời.
 
 ### Nhận biết
 
@@ -470,7 +496,7 @@ Một bể chứa nước. Lần đầu lấy $1/3$ lượng nước, lần sau 
 ::hint
 Tính phân số biểu thị lượng nước còn lại sau hai lần.
 ::solution
-Lần đầu lấy đi một phần ba nên còn hai phần ba. Lần sau chỉ giữ lại ba phần tư của lượng này.
+Lần đầu lấy đi một phần ba nên còn hai phần ba. Lần sau lấy một phần tư của lượng còn lại, tức là giữ lại ba phần tư của lượng này. Chỗ dễ nhầm là tưởng lần sau lấy một phần tư của cả bể ban đầu.
 
 Sau hai lần còn $\frac23\cdot\frac34=\frac12$ lượng ban đầu. Vậy có $45:\frac12=90$ lít. Kiểm tra: lấy 30 lít rồi 15 lít, còn 45 lít.
 :::
@@ -485,4 +511,4 @@ Nếu còn vướng ở một bước, bạn có thể xem lại đúng phần �
 - [Phép nhân và phép chia phân số](lesson:g6-multiply-divide-fractions)
 - [Hai bài toán về phân số](lesson:two-fraction-problems)
 
-Khi đã tự giải được các ví dụ, hãy thử [bài kiểm tra ôn chương](review:g6-fractions). Bạn cũng có thể chọn mức luyện tập bên dưới.
+Khi đã tự giải được các ví dụ, bạn có thể thử sức với [bài kiểm tra ôn chương](review:g6-fractions) hoặc chọn một mức luyện tập bên dưới. Trước giờ làm bài, bạn chỉ cần mang theo một câu: muốn cộng, trừ hay so sánh thì đưa về cùng mẫu, còn nhân và chia thì không cần.

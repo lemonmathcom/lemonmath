@@ -142,7 +142,7 @@ Dùng ba chữ số $0$, $3$, $5$, mỗi chữ số dùng một lần, lập cá
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi tìm một ước, em tìm được luôn ước nào đi cùng nó?
+**Gợi ý cho bài đầu.** Khi tìm một ước, bạn tìm được luôn ước nào đi cùng nó?
 
 :::exercise
 **Bài 1.** Viết tập hợp $\text{Ư}(20)$ và tập hợp các bội của $5$ nhỏ hơn $30$.

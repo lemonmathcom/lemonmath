@@ -163,7 +163,7 @@ Vậy câu hỏi của Minh có lời đáp: bất phương trình cho ta biết
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Thay từng số vào, em cần so sánh hai giá trị nào?
+**Gợi ý cho bài đầu.** Thay từng số vào, bạn cần so sánh hai giá trị nào?
 
 :::exercise
 Trong các số $-1$, $0$, $3$, số nào là nghiệm của bất phương trình $2x+1>0$?

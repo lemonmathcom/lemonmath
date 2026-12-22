@@ -205,7 +205,7 @@ Quay lại câu hỏi đầu bài: Minh không đoán may. Có một quy luật 
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trước khi dùng hệ thức Viète cho nghiệm thực, em cần kiểm tra điều gì?
+**Gợi ý cho bài đầu.** Trước khi dùng hệ thức Viète cho nghiệm thực, bạn cần kiểm tra điều gì?
 
 :::exercise
 Không giải phương trình, tính tổng và tích các nghiệm (nếu có) của mỗi phương trình sau:

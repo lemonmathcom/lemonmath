@@ -421,7 +421,7 @@ Một hộp có các quả bóng màu đỏ, xanh và vàng. Bạn Mai lấy ng�
 
 a) Tính xác suất thực nghiệm của sự kiện lấy được bóng mỗi màu.
 
-b) Em đoán trong hộp, bóng màu nào nhiều nhất?
+b) Bạn đoán trong hộp, bóng màu nào nhiều nhất?
 
 ::hint
 **Kiến thức:** xác suất thực nghiệm $\dfrac{k}{n}$; màu nào xuất hiện thường xuyên hơn thì có thể nhiều hơn trong hộp.
@@ -449,7 +449,7 @@ Trong $30$ ngày của tháng 9 năm ngoái, ở một thành phố có $12$ ng�
 
 a) Tính xác suất thực nghiệm của sự kiện "một ngày tháng 9 có mưa".
 
-b) Dựa vào kết quả đó, em hãy ước tính trong $10$ ngày đầu tháng 9 năm nay có khoảng bao nhiêu ngày mưa.
+b) Dựa vào kết quả đó, bạn hãy ước tính trong $10$ ngày đầu tháng 9 năm nay có khoảng bao nhiêu ngày mưa.
 
 ::hint
 **Kiến thức:** xác suất thực nghiệm $\dfrac{k}{n}$; số lần ước tính bằng số lần thực hiện nhân với xác suất thực nghiệm.

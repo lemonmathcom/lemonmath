@@ -572,7 +572,7 @@ Vậy a) tháng 6 và tháng 8; b) $A$: $860$ mm, $B$: $830$ mm, thành phố $A
 :::
 
 :::exercise
-Một cửa hàng vẽ biểu đồ cột so sánh doanh thu hai tháng: tháng trước $110$ triệu đồng, tháng này $120$ triệu đồng. Họ cho trục đứng bắt đầu từ $100$ triệu đồng. Trên biểu đồ, cột tháng này trông cao gấp mấy lần cột tháng trước? Thực tế doanh thu tháng này tăng bao nhiêu phần trăm so với tháng trước? (Làm tròn đến hàng đơn vị.) Em có nhận xét gì?
+Một cửa hàng vẽ biểu đồ cột so sánh doanh thu hai tháng: tháng trước $110$ triệu đồng, tháng này $120$ triệu đồng. Họ cho trục đứng bắt đầu từ $100$ triệu đồng. Trên biểu đồ, cột tháng này trông cao gấp mấy lần cột tháng trước? Thực tế doanh thu tháng này tăng bao nhiêu phần trăm so với tháng trước? (Làm tròn đến hàng đơn vị.) Bạn có nhận xét gì?
 
 ::hint
 **Kiến thức:** khi trục bắt đầu từ $100$, chiều cao cột chỉ thể hiện phần vượt quá $100$.

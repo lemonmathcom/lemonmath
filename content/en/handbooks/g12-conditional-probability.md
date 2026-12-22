@@ -150,7 +150,7 @@ So the probability that the item is defective is $0.032$, that is $3.2\%$.
 
 ## Practice at four levels
 
-**Check your thinking.** Read the event after the vertical bar first. Once you know that event has happened, which outcomes still belong in your denominator?
+**Pause and check.** Read the event after the vertical bar first. Once you know that event has happened, which outcomes still belong in your denominator?
 
 ### Recall
 

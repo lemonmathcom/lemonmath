@@ -176,7 +176,7 @@ Hence a) $29$ °C; b) $34$ °C at 14:00; c) rising from 06:00 to 14:00, falling 
 
 ## Practice at four levels
 
-**Check your thinking.** Look at the units and the scale before reading off a value. For a pie chart, check that the sector angles add up to $360^\circ$.
+**Pause and check.** Look at the units and the scale before reading off a value. For a pie chart, check that the sector angles add up to $360^\circ$.
 
 ### Recall
 

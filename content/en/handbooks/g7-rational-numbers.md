@@ -223,7 +223,7 @@ So a) $x=-\dfrac32$; b) $x=\dfrac12$; c) $x=\dfrac23$.
 
 ## Practice at four levels
 
-**Check your thinking.** Look closely at the brackets before you raise a negative number to a power. Which part of the expression are you actually squaring?
+**Pause and check.** Look closely at the brackets before you raise a negative number to a power. Which part of the expression are you actually squaring?
 
 ### Recall
 

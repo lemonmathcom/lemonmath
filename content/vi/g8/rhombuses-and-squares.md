@@ -225,7 +225,7 @@ Vậy hàng rào dài $60$ m và cần $20$ cọc.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Biết chu vi hình thoi, em chia cho mấy để tìm độ dài một cạnh?
+**Gợi ý cho bài đầu.** Biết chu vi hình thoi, bạn chia cho mấy để tìm độ dài một cạnh?
 
 :::exercise
 Hình thoi $ABCD$ có chu vi $36$ cm và $\widehat{A}=110^\circ$. Tính cạnh $AB$ và các góc còn lại.

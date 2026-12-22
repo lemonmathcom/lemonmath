@@ -168,7 +168,7 @@ So the regular polygon has $9$ sides.
 
 ## Practice at four levels
 
-**Check your thinking.** A point equidistant from the vertices is the circumcentre. If it’s equidistant from the sides and inside the triangle, it’s the incentre. Which one do you need?
+**Pause and check.** A point equidistant from the vertices is the circumcentre. If it’s equidistant from the sides and inside the triangle, it’s the incentre. Which one do you need?
 
 ### Recall
 

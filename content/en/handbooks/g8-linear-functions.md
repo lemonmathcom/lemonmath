@@ -192,7 +192,7 @@ b) The value $x=2$ has two values $y=4$ and $y=5$. So $y$ is not a function of $
 
 ## Practice at four levels
 
-**Check your thinking.** Pick two points on the line and divide the change in height by the change in horizontal position. Repeat with another pair. Does the gradient stay the same?
+**Pause and check.** Pick two points on the line and divide the change in height by the change in horizontal position. Repeat with another pair. Does the gradient stay the same?
 
 ### Recall
 

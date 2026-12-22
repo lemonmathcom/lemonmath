@@ -11,7 +11,7 @@ minutes: 30
 - Giải được bài toán thực tế có cộng, trừ phân số và hỗn số.
 :::
 
-Trong bình có $\dfrac{1}{3}$ lít nước cam. Em rót thêm $\dfrac{1}{4}$ lít. Có thể nào lúc này trong bình có $\dfrac{2}{7}$ lít không?
+Trong bình có $\dfrac{1}{3}$ lít nước cam. Bạn rót thêm $\dfrac{1}{4}$ lít. Có thể nào lúc này trong bình có $\dfrac{2}{7}$ lít không?
 
 **Khoan tính tổng.** Rót thêm thì lượng nước cam phải lớn hơn $\dfrac{1}{3}$ lít. Thử so sánh hai số bằng cách cùng viết chúng theo phần hai mươi mốt.
 
@@ -25,9 +25,9 @@ $\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{4}{12}+\dfrac{3}{12}=\dfrac{7}{12}$ lít.
 
 Thử rót ra đúng $\dfrac{1}{4}$ lít vừa thêm. Ta còn $\dfrac{7}{12}-\dfrac{3}{12}=\dfrac{4}{12}$ lít, đúng bằng $\dfrac{1}{3}$ lít ban đầu.
 
-**Đến lượt em.** Bình có $\dfrac{1}{2}$ lít nước, em rót thêm $\dfrac{1}{3}$ lít. Chưa tính tổng, em có thể loại ngay đáp số $\dfrac{2}{5}$ lít bằng cách nào?
+**Đến lượt bạn.** Bình có $\dfrac{1}{2}$ lít nước, bạn rót thêm $\dfrac{1}{3}$ lít. Chưa tính tổng, bạn có thể loại ngay đáp số $\dfrac{2}{5}$ lít bằng cách nào?
 
-**Đối chiếu sau khi thử.** $\dfrac{2}{5}<\dfrac{1}{2}$ nên không thể đúng. Tính theo từng $\dfrac{1}{6}$ lít, em được $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$ lít.
+**Đối chiếu sau khi thử.** $\dfrac{2}{5}<\dfrac{1}{2}$ nên không thể đúng. Tính theo từng $\dfrac{1}{6}$ lít, bạn được $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$ lít.
 
 ## Cộng hai phân số cùng mẫu
 

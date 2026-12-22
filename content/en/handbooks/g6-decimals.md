@@ -168,7 +168,7 @@ So a) $-0.37$; b) $2.05=\dfrac{41}{20}$ and $-0.125=\dfrac{-1}{8}$.
 
 ## Practice at four levels
 
-**Check your thinking.** Circle the amount that represents 100% at each stage. After the first price change, the next percentage applies to a different amount.
+**Pause and check.** Circle the amount that represents 100% at each stage. After the first price change, the next percentage applies to a different amount.
 
 ### Recall
 

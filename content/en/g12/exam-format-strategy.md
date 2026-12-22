@@ -82,7 +82,7 @@ Each question gives a common setting (a function, a figure, a data table) follow
 :::tip Judge each statement on its own
 - Read the common stem carefully, and work out first whatever you will use several times (derivative, roots, values at key points).
 - Each statement is a separate claim: one being false says nothing about another. There is no rule that "at least one must be false".
-- Watch the small words that decide the answer: "distinct", "on the interval", "only", "greatest", units. Many students lose marks here by reading too fast.
+- Watch the small words that decide the answer: "distinct", "on the interval", "only", "greatest", units. This is exactly where many careful solvers slip when reading too fast.
 :::
 
 :::example A true/false question on a function

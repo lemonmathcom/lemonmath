@@ -11,7 +11,7 @@ minutes: 30
 - Ôn lại các chuyên đề: căn bậc hai, bất phương trình, xác suất và thống kê, bài toán chuyển động, parabol và đường thẳng, tứ giác nội tiếp, bất đẳng thức.
 :::
 
-Đây là đề thử thứ ba. Sau hai đề, em đã có sổ lỗi và biết nhóm lỗi nào hay lặp lại. Việc cần làm bây giờ không chỉ là làm thêm đề, mà là **kiểm tra xem điểm có đang tiến bộ không** và cách làm bài đã chắc tay hơn chưa.
+Đây là đề thử thứ ba. Sau hai đề, bạn đã có sổ lỗi và biết nhóm lỗi nào hay lặp lại. Việc cần làm bây giờ không chỉ là làm thêm đề, mà là **kiểm tra xem điểm có đang tiến bộ không** và cách làm bài đã chắc tay hơn chưa.
 
 Đề do mình tự biên soạn theo cấu trúc phổ biến của đề thi vào lớp 10, không phải đề của một tỉnh cụ thể. Hãy đặt đồng hồ $120$ phút, làm hết đề rồi mới mở lời giải để chấm.
 

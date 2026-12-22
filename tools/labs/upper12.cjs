@@ -64,7 +64,7 @@ const integral=(t,obj,unit,clock,k,base,vals)=>L(t,`${obj} thay đổi theo r(t)
  return [plot(z=>base+k*z,Math.max(...vals),x),`Trục ngang là ${clock}. Từ 0 tới chấm cam, phần dưới đồ thị tốc độ cho biết tổng lượng.`,
  `Chia thời gian thành những khoảng rất ngắn. Cộng tốc độ nhân độ dài từng khoảng dẫn đến tích phân của r từ 0 đến ${x}.`,
  `Một nguyên hàm là F(t) = ${base?base+"t + ":""}${k===2?"":N(k/2)}t². Hiệu F(${x}) − F(0) = ${N(base*x)} + ${N(k*x*x/2)} = ${N(y)} ${unit}.`,
- `Kiểm tra bằng tốc độ trung bình vì tốc độ tăng đều. Lấy (${base} + ${N(base+k*x)})/2 nhân ${x}, em cũng được ${N(y)} ${unit}.`];},' '+clock);
+ `Kiểm tra bằng tốc độ trung bình vì tốc độ tăng đều. Lấy (${base} + ${N(base+k*x)})/2 nhân ${x}, bạn cũng được ${N(y)} ${unit}.`];},' '+clock);
 const area=(t,obj,u,vals)=>L(t,`${obj} nằm giữa y = ax và y = x² trên đoạn từ 0 tới a. Hai trục tính bằng ${u}. Diện tích cần phủ là bao nhiêu?`,'Chọn a',vals,a=>{
  const ratio=a/Math.max(...vals), w=240*ratio, h=127*ratio**2;
  const pts=Array.from({length:25},(_,i)=>[35+w*i/24,152-h*(i/24)**2]);
@@ -104,7 +104,7 @@ const bayes=(t,a,b,item,p,q)=>L(t,`Trong 100 sản phẩm, ${a} chiếm x%, còn
  `Trong 100 sản phẩm, ${a} có ${x} sản phẩm, ${b} có ${100-x}.`,
  `Lấy ${p}% của ${x} được ${u}, lấy ${q}% của ${100-x} được ${v}. Tổng số thỏa mãn là ${u+v}.`,
  `Trong nhóm đã biết, ${u} sản phẩm từ ${a}. Theo Bayes, xác suất cần tìm là ${u}/${u+v} ≈ ${N(100*u/(u+v))}%. Tỉ lệ nguồn đầu trước khi biết đặc điểm chỉ là ${x}%.`];},'%');
-const exam=(title,minutes,task,n)=>L(title,`Đề tự luyện có ${minutes} phút. Em dùng ${task} phút cho phần đầu và chia đều phần còn lại cho ${n} bài dài sau khi dành thời gian soát bài. Mỗi bài dài có bao nhiêu phút?`,'Phút để kiểm tra',five,x=>{
+const exam=(title,minutes,task,n)=>L(title,`Đề tự luyện có ${minutes} phút. Bạn dùng ${task} phút cho phần đầu và chia đều phần còn lại cho ${n} bài dài sau khi dành thời gian soát bài. Mỗi bài dài có bao nhiêu phút?`,'Phút để kiểm tra',five,x=>{
  const r=minutes-task-x;return [B([task,r,x],'Đầu','Bài dài','Soát lại'),'Chiều cao mỗi cột cho biết số phút trong kế hoạch.',
  `Phải dừng làm bài ở phút ${minutes} − ${x} = ${minutes-x} để kịp kiểm tra.`,
  `Phần bài dài còn ${minutes-x} − ${task} = ${r} phút. Chia đều được ${r} : ${n} = ${N(r/n)} phút mỗi bài.`,
