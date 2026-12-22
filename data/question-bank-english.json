@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53369,
+  "questionCount": 53375,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -63893,6 +63893,18 @@
     "bd815377473b7c9e86fc85c3": {"source":"Trục đối xứng parabol","en":"Axis of symmetry of a parabola"},
     "5c0aefcc73a621b8ded2539c": {"source":"[[LM0]]Tập xác định [[LM1]] của hàm số [[LM2]] là:[[LM3]]\n","en":"[[LM0]]What is the domain [[LM1]] of [[LM2]]?[[LM3]]\n"},
     "534989fb7060001baf5e83c2": {"source":"[[LM0]]Hàm số xác định khi mẫu thức khác [[LM1]], tức là [[LM2]]. Vậy [[LM3]].[[LM4]]\n","en":"[[LM0]]The denominator must differ from [[LM1]], so [[LM2]]. Thus [[LM3]].[[LM4]]\n"},
-    "874ff7988ca65c81616944e9": {"source":"Tìm tập xác định","en":"Finding the domain"}
+    "874ff7988ca65c81616944e9": {"source":"Tìm tập xác định","en":"Finding the domain"},
+    "dc78bc1e5c18387ad9689c7c": {"source":"[[LM0]]Tập hợp các số thực kí hiệu là:[[LM1]]\n","en":"[[LM0]]Which symbol denotes the set of real numbers?[[LM1]]\n"},
+    "aacf66ef886d4692f2e4f19a": {"source":"[[LM0]]Phân số biểu diễn số hữu tỉ [[LM1]] là:[[LM2]]\n","en":"[[LM0]]Which fraction represents the rational number [[LM1]]?[[LM2]]\n"},
+    "90113bb8ffc5889304083dcc": {"source":"[[LM0]]Trong các dãy dữ liệu sau, dữ liệu nào không phải số liệu?[[LM1]]\n","en":"[[LM0]]Which of the following data sets is not numerical?[[LM1]]\n"},
+    "156dfdf7437ebe3a40f15bf6": {"source":"[[LM0]]Cân nặng (kg) của các bạn học sinh lớp [[LM1]]A[[LM2]]\n","en":"[[LM0]]Weights (kg) of students in class [[LM1]]A[[LM2]]\n"},
+    "f6379567aeb817c4e3145163": {"source":"[[LM0]]Nhiệt độ ([[LM1]]C) tại Nha Trang trong tháng [[LM2]][[LM3]]\n","en":"[[LM0]]Temperatures ([[LM1]]C) in Nha Trang in month [[LM2]][[LM3]]\n"},
+    "b58abca2c17ada6502603bfe": {"source":"[[LM0]]Các môn thể thao yêu thích của học sinh lớp [[LM1]]A[[LM2]]\n","en":"[[LM0]]Favorite sports of students in class [[LM1]]A[[LM2]]\n"},
+    "e1168cde8563db04c062d266": {"source":"[[LM0]]Số học sinh đeo kính trong lớp [[LM1]]A (đơn vị: học sinh)[[LM2]]\n","en":"[[LM0]]Number of students who wear glasses in class [[LM1]]A (measured in students)[[LM2]]\n"},
+    "8ad385302f122418d886196b": {"source":"[[LM0]]Các môn thể thao yêu thích là dữ liệu không phải là số liệu (dữ liệu định tính).[[LM1]]\n","en":"[[LM0]]Favorite sports are categories, so these data are qualitative, not numerical.[[LM1]]\n"},
+    "b71542672ddf230df06cbd7c": {"source":"[[LM0]]Phân số nào sau đây viết được dưới dạng số thập phân vô hạn tuần hoàn?[[LM1]]\n","en":"[[LM0]]Which fraction has a nonterminating repeating decimal expansion?[[LM1]]\n"},
+    "77fb76781f4b03cb6fc01dd0": {"source":"[[LM0]]Ta có [[LM1]]. Phân số [[LM2]] có mẫu số [[LM3]] chứa thừa số nguyên tố [[LM4]] khác [[LM5]] và [[LM6]] nên viết được dưới dạng số thập phân vô hạn tuần hoàn.[[LM7]]\n","en":"[[LM0]]We have [[LM1]]. The reduced fraction [[LM2]] has denominator [[LM3]], which has a prime factor [[LM4]] other than [[LM5]] or [[LM6]]. Its decimal expansion therefore repeats without terminating.[[LM7]]\n"},
+    "8af327d38f0063a7dd43c4e8": {"source":"[[LM0]]Cho [[LM1]]. Đẳng thức nào không nhất thiết đúng?[[LM2]]\n","en":"[[LM0]]Given [[LM1]], which equality does not necessarily hold?[[LM2]]\n"},
+    "9ce806ed37a7caa8a216ef4b": {"source":"[[LM0]]Các cạnh tương ứng thỏa mãn [[LM1]], [[LM2]] và [[LM3]]. Không có giả thiết nào buộc [[LM4]].[[LM5]]\n","en":"[[LM0]]The corresponding sides satisfy [[LM1]], [[LM2]] and [[LM3]]. Nothing in the given information requires [[LM4]].[[LM5]]\n"}
   }
 }
