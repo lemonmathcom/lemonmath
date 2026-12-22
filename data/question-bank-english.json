@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53492,
+  "questionCount": 53500,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64154,6 +64154,16 @@
     "1648b57f9849267a7112e582": {"source":"Đề B · Câu [[LM0]]","en":"Paper B · Question [[LM0]]"},
     "7d21d72c1c2ccac5ad7d8dfc": {"source":"[[LM0]]Trong các phép chia sau, phép chia nào là phép chia hết?[[LM1]]\n","en":"[[LM0]]Which of the following divisions is exact?[[LM1]]\n"},
     "b9a011a09bb69e10937ebf61": {"source":"[[LM0]]Vì [[LM1]] nên [[LM2]] chia hết cho [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]], the number [[LM2]] is divisible by [[LM3]].[[LM4]]\n"},
-    "9014d630b9c2ce228dd30edd": {"source":"[[LM0]]Số nào sau đây là bội của [[LM1]] trong tập số nguyên?[[LM2]]\n","en":"[[LM0]]Which of the following integers is a multiple of [[LM1]]?[[LM2]]\n"}
+    "9014d630b9c2ce228dd30edd": {"source":"[[LM0]]Số nào sau đây là bội của [[LM1]] trong tập số nguyên?[[LM2]]\n","en":"[[LM0]]Which of the following integers is a multiple of [[LM1]]?[[LM2]]\n"},
+    "c101b9d463a2d8b613b4cd0c": {"source":"Đề kiểm tra cuối học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Đông Cương, Thanh Hóa","en":"Grade [[LM0]] Mathematics Final Exam, Semester II, School Year [[LM1]]–[[LM2]] – Đông Cương Lower Secondary School, Thanh Hóa"},
+    "e69db1b8c5d6fe03e5291a64": {"source":"[[LM0]]Cho tỉ lệ thức: [[LM1]]. Suy ra:[[LM2]]\n","en":"[[LM0]]Which equation follows from the proportion [[LM1]]?[[LM2]]\n"},
+    "2494345d18572d580a74afe6": {"source":"[[LM0]]Cho đại lượng [[LM1]] tỉ lệ nghịch với đại lượng [[LM2]] theo hệ số tỉ lệ [[LM3]], biết khi [[LM4]] thì [[LM5]], hệ số tỉ lệ [[LM6]] của [[LM7]] đối với [[LM8]] là:[[LM9]]\n","en":"[[LM0]]Suppose [[LM1]] varies inversely with [[LM2]] with constant of proportionality [[LM3]]. When [[LM4]], we have [[LM5]]. What is the constant [[LM6]] relating [[LM7]] to [[LM8]]?[[LM9]]\n"},
+    "53f50325edf4bc00296a5537": {"source":"[[LM0]]Vì [[LM1]] tỉ lệ nghịch với [[LM2]] theo hệ số [[LM3]] nên [[LM4]].[[LM5]]\n","en":"[[LM0]]Since [[LM1]] varies inversely with [[LM2]] with constant [[LM3]], we have [[LM4]].[[LM5]]\n"},
+    "69ac7faf3b630108bfee130b": {"source":"[[LM0]]Bình quân [[LMONE1]] tạ thóc sau khi qua máy xát sẽ thu được [[LM2]] yến gạo. Vào vụ thu hoạch, bác nông dân xát [[LM3]] tấn thóc sẽ thu được bao nhiêu tấn gạo?[[LM4]]\n","en":"[[LM0]]On average, milling [[LMONE1]] quintal of paddy rice yields [[LM2]] ten-kilogram units of milled rice. How many tonnes of milled rice will a farmer obtain from [[LM3]] tonnes of paddy rice?[[LM4]]\n"},
+    "2e3545956016a2a2d8a25dd5": {"source":"[[LM0]]Vì [[LMONE1]] tạ [[LM2]] yến nên tỉ lệ thu được gạo là [[LM3]]. Vậy [[LM4]] tấn thóc thu được [[LM5]] tấn gạo.[[LM6]]\n","en":"[[LM0]]Since [[LMONE1]] quintal [[LM2]] ten-kilogram units, the yield ratio is [[LM3]]. Thus, [[LM4]] tonnes of paddy rice yield [[LM5]] tonnes of milled rice.[[LM6]]\n"},
+    "805c28558e45cdbc79f9f73a": {"source":"[[LM0]]Cho biểu thức: [[LM1]]. Giá trị của biểu thức [[LM2]] tại [[LM3]] là:[[LM4]]\n","en":"[[LM0]]Given [[LM1]], what is the value of [[LM2]] when [[LM3]]?[[LM4]]\n"},
+    "3d0179c196fe7e4533f1871b": {"source":"[[LM0]]Từ tỉ lệ thức: [[LM1]]. Suy ra:[[LM2]]\n","en":"[[LM0]]Which equation follows from the proportion [[LM1]]?[[LM2]]\n"},
+    "5b5c36845a574a588c14c9a6": {"source":"[[LM0]]Vì [[LM1]] tỉ lệ nghịch với [[LM2]] nên [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] varies inversely with [[LM2]], we have [[LM3]].[[LM4]]\n"},
+    "d28f15acc99085c4363e506d": {"source":"[[LM0]][[LM1]] yến [[LM2]] tạ. Số tấn gạo thu được là [[LM3]] (tấn).[[LM4]]\n","en":"[[LM0]][[LM1]] ten-kilogram units [[LM2]] quintals. The amount of milled rice obtained is [[LM3]] tonnes.[[LM4]]\n"}
   }
 }

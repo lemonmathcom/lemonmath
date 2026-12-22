@@ -3935,6 +3935,14 @@
    "year": "2023-2024",
    "href": "",
    "sha1": "b48c01f0ecd03a3f559b58efdcd4a39f956474c5"
+  },
+  "wp53kj": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 7 năm học 2025–2026 – Trường THCS Đông Cương, Thanh Hóa",
+   "source": "Trường THCS Đông Cương, Thanh Hóa",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "87a547b922a525bb0379adf26b95a5d8ad5800db"
   }
  },
  "questions": [
@@ -53527,6 +53535,174 @@
    "answer": "D",
    "solution": "Vì $-11=11\\cdot(-1)$ nên $-11$ là bội của $11$.",
    "lesson": "g6/multiplying-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wp53kj",
+   "type": "mc",
+   "anchor": "de-a-cau-3",
+   "title": "Đề A · Câu 3",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Cho tỉ lệ thức: $x : 9 = 2 : (-3)$. Suy ra:",
+   "options": [
+    "$x = -2$",
+    "$x = -6$",
+    "$x = -4$",
+    "$x = 6$"
+   ],
+   "answer": "B",
+   "solution": "$x = \\frac{9 \\cdot 2}{-3} = -6$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wp53kj",
+   "type": "mc",
+   "anchor": "de-a-cau-4",
+   "title": "Đề A · Câu 4",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Cho đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ $a$, biết khi $x = -6$ thì $y = 12$, hệ số tỉ lệ $a$ của $y$ đối với $x$ là:",
+   "options": [
+    "$a = 12$",
+    "$a = -6$",
+    "$a = -2$",
+    "$a = -72$"
+   ],
+   "answer": "D",
+   "solution": "Vì $y$ tỉ lệ nghịch với $x$ theo hệ số $a$ nên $a = x \\cdot y = (-6) \\cdot 12 = -72$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wp53kj",
+   "type": "mc",
+   "anchor": "de-a-cau-5",
+   "title": "Đề A · Câu 5",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Bình quân $1$ tạ thóc sau khi qua máy xát sẽ thu được $8$ yến gạo. Vào vụ thu hoạch, bác nông dân xát $24$ tấn thóc sẽ thu được bao nhiêu tấn gạo?",
+   "options": [
+    "$192$ tấn",
+    "$30$ tấn",
+    "$19\\,200$ tấn",
+    "$19,2$ tấn"
+   ],
+   "answer": "D",
+   "solution": "Vì $1$ tạ $= 10$ yến nên tỉ lệ thu được gạo là $\\frac{8}{10} = 0,8$. Vậy $24$ tấn thóc thu được $24 \\cdot 0,8 = 19,2$ tấn gạo.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wp53kj",
+   "type": "mc",
+   "anchor": "de-a-cau-6",
+   "title": "Đề A · Câu 6",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Cho biểu thức: $A = x^3 + 6y^2 - 21$. Giá trị của biểu thức $A$ tại $x = 2; y = -3$ là:",
+   "options": [
+    "$67$",
+    "$51$",
+    "$41$",
+    "$-67$"
+   ],
+   "answer": "C",
+   "solution": "Thay $x = 2, y = -3$ vào $A$: $A = 2^3 + 6(-3)^2 - 21 = 8 + 54 - 21 = 41$.",
+   "lesson": "g7/algebraic-expressions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wp53kj",
+   "type": "mc",
+   "anchor": "de-b-cau-3",
+   "title": "Đề B · Câu 3",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Từ tỉ lệ thức: $x:6=2:(-3)$. Suy ra:",
+   "options": [
+    "$x=-6$",
+    "$x=4$",
+    "$x=-4$",
+    "$x=-2$"
+   ],
+   "answer": "C",
+   "solution": "$\\frac{x}{6}=\\frac{2}{-3}$ nên $x=-4$.",
+   "lesson": "g7/proportions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wp53kj",
+   "type": "mc",
+   "anchor": "de-b-cau-4",
+   "title": "Đề B · Câu 4",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Cho đại lượng $y$ tỉ lệ nghịch với đại lượng $x$ theo hệ số tỉ lệ $a$, biết khi $x=5$ thì $y=-15$, hệ số tỉ lệ $a$ của $y$ đối với $x$ là:",
+   "options": [
+    "$a=-15$",
+    "$a=5$",
+    "$a=-75$",
+    "$a=-3$"
+   ],
+   "answer": "C",
+   "solution": "Vì $y$ tỉ lệ nghịch với $x$ nên $a=xy=5\\cdot(-15)=-75$.",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wp53kj",
+   "type": "mc",
+   "anchor": "de-b-cau-5",
+   "title": "Đề B · Câu 5",
+   "skill": "Đại lượng tỉ lệ thuận. Đại lượng tỉ lệ nghịch",
+   "variant": false,
+   "prompt": "Bình quân 1 tạ thóc sau khi qua máy xát sẽ thu được 8 yến gạo. Vào vụ thu hoạch, bác nông dân xát 18 tấn thóc sẽ thu được bao nhiêu tấn gạo?",
+   "options": [
+    "14,4 tấn",
+    "24 tấn",
+    "14400 tấn",
+    "144 tấn"
+   ],
+   "answer": "A",
+   "solution": "$8$ yến $=0{,}8$ tạ. Số tấn gạo thu được là $18\\cdot0{,}8=14{,}4$ (tấn).",
+   "lesson": "g7/direct-proportion",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "wp53kj",
+   "type": "mc",
+   "anchor": "de-b-cau-6",
+   "title": "Đề B · Câu 6",
+   "skill": "Biểu thức đại số. Đa thức một biến",
+   "variant": false,
+   "prompt": "Cho biểu thức: $B=x^3+3y^2-20$. Giá trị của biểu thức $B$ tại $x=2; y=-3$ là:",
+   "options": [
+    "$-39$",
+    "20",
+    "15",
+    "$-25$"
+   ],
+   "answer": "C",
+   "solution": "$B=2^3+3\\cdot(-3)^2-20=8+27-20=15$.",
+   "lesson": "g7/algebraic-expressions",
    "levels": [
     "TH"
    ]
