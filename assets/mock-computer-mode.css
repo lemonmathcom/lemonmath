@@ -1,0 +1,20 @@
+/* Lemonmath · Làm như thi trên máy tính (assets/mock-computer-mode.js), 22/12/2026 */
+.cm-switch { margin: 14px 0; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 14px; }
+.cm-switch label { display: block; cursor: pointer; }
+.cm-switch input { width: 1.1em; height: 1.1em; vertical-align: -2px; }
+.cm-switch p { margin: .4em 0 0; font-size: .9em; color: var(--muted); }
+.cm-on [data-mock-questions] > h2, .cm-on [data-mock-questions] h2 { display: none; }
+.cm-off { display: none !important; }
+.cm-nav { margin: 10px 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); display: grid; gap: 8px; }
+.cm-part { margin: 0 0 4px; font-size: .85em; font-weight: 700; color: var(--muted); }
+.cm-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.cm-row button { font: inherit; min-width: 2.5em; height: 2.5em; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; position: relative; }
+.cm-row button.is-done { background: var(--lvl-soft, #eef6e8); border-color: var(--lvl-ink, #2f6b1f); font-weight: 700; }
+.cm-row button.is-flag::after { content: ''; position: absolute; top: 3px; right: 3px; width: 8px; height: 8px; border-radius: 50%; background: #d9480f; }
+.cm-row button.is-here { outline: 3px solid var(--link); outline-offset: 1px; }
+.cm-pager { margin: 14px 0; }
+.cm-where { font-weight: 600; margin: 0 0 8px; }
+.cm-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.cm-buttons [data-cm-flag][aria-pressed="true"] { border-color: #d9480f; color: #d9480f; }
+.cm-all { margin: 10px 0 0; }
+.cm-link { font: inherit; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; cursor: pointer; }

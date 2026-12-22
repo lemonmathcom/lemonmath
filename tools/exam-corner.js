@@ -119,7 +119,7 @@ module.exports = function examCorner(ctx) {
     const data = {
       exam: x.id, you: x.you, g: x.grade, date: x.date || '', lessons: list, grade: all,
       mistakes: relDir(d, journeyDir(lang)) + '#mistakes', practice: practice(d, x.grade), chapter: relDir(d, chapterDir(lang, ch)),
-      last: relDir(d, px.join(dirOf(x), 'tuan-cuoi'))
+      last: relDir(d, px.join(dirOf(x), 'tuan-cuoi')), daily: practice(d, x.grade) + '&daily=1'
     };
     if (x.id === 'vao-10') data.mock = { 'ha-noi': essay(d, 'ha-noi'), 'tp-hcm': essay(d, 'tp-hcm'), 'hai-phong': mock(d, 'vao-10-hai-phong') };
     if (x.id === 'tot-nghiep') data.mock = { all: mock(d, 'tot-nghiep-thpt') };
@@ -160,6 +160,7 @@ module.exports = function examCorner(ctx) {
     const own = {
       'Hà Nội': '<p>Năm 2026, Hà Nội thi Toán ngày 31/5, làm bài 120 phút với <b>5 bài tự luận</b> (' + ext(SRC.hnDate) + '). ' +
         'Đề có nhiều bài gắn với thực tế, một bài hình học phẳng kết hợp hình khối và một bài tối ưu ở cuối (' + ext(SRC.hnFormat) + ').</p>' +
+        hnTopics(d) +
         '<ul><li><a href="' + essay(d, 'ha-noi') + '">Đề tự luận theo mẫu Hà Nội, tự chấm theo barem</a></li>',
       'TP.HCM': '<p>Năm 2026, TP.HCM thi ngày 1–2/6, môn Toán làm bài 120 phút theo cấu trúc tự luận Sở công bố (' + ext(SRC.hcmDate) + ', ' + ext(SRC.hcmFormat) + '). ' +
         'Thành phố dự kiến xét tuyển ở một số khu vực đủ điều kiện từ năm học 2027–2028 (' + ext(SRC.hcmAdmit) + ').</p>' +
@@ -198,25 +199,131 @@ module.exports = function examCorner(ctx) {
       'Cấu trúc đề thi và cách làm bài.</p></section>';
   }
 
+
+  const chapterAt = (id, g) => {
+    const ls = lessons.find((l) => l.chapter && l.chapter.id === id && l.chapter.grade && l.chapter.grade.n === g);
+    if (!ls) throw new Error('Góc ôn thi: không thấy chương ' + id + ' lớp ' + g);
+    return ls.chapter;
+  };
+  const C = (d, id, g, text) => a(d, chapterDir(lang, chapterAt(id, g)), text);
+  const Ls = (d, id, text) => a(d, lessonDir(lang, lessonAt(id)), text);
+
+  /* ---------- 5 câu mỗi ngày (Đợt 2, item 6) ---------- */
+  function dailyBox(x, d) {
+    const sprint = x.id === 'lop-6' ? '' : ' Khi còn 100 ngày đến kì thi, ô này đếm cùng ' + x.you + ' từng ngày của chặng nước rút.';
+    return '<section class="ec-daily" aria-labelledby="ec-daily-h"><h2 id="ec-daily-h">5 câu mỗi ngày</h2>' +
+      '<p>Mỗi ngày Lemonmath chọn 5 câu Toán lớp ' + x.grade + ' từ 5 chương khác nhau. Ai mở trong cùng một ngày cũng gặp đúng 5 câu ấy, nên ' + x.you + ' có thể rủ bạn cùng làm rồi cùng chữa.' + sprint + '</p>' +
+      '<p class="ec-daily-go"><a class="btn" href="' + practice(d, x.grade) + '&amp;daily=1">Làm 5 câu hôm nay</a> <span data-ec-daily-state></span></p>' +
+      '<p class="ec-sprint" data-ec-sprint hidden></p><ol class="ec-week" data-ec-week aria-label="Bảy ngày gần nhất" hidden></ol></section>';
+  }
+
+  /* ---------- Đề chính thức 2026 hỏi những gì (Đợt 2, item 7) ---------- */
+  const TN2026 = [
+    ['review-functions-derivatives', 'Đạo hàm, khảo sát hàm số, tiệm cận', 'I.2, I.10, II.2'],
+    ['review-integrals', 'Nguyên hàm, tích phân và ứng dụng (cả thể tích khối tròn xoay)', 'I.3, I.9, II.3, III.3'],
+    ['review-statistics-probability', 'Thống kê mẫu ghép nhóm, xác suất có điều kiện, xác suất cổ điển', 'I.6, I.12, II.1, III.4'],
+    ['review-trig-exp-log-sequences', 'Cấp số cộng, cấp số nhân, phương trình lôgarit', 'I.1, I.4, I.11'],
+    ['review-coordinates-space', 'Toạ độ trong không gian, đường thẳng Oxyz', 'I.5, II.4'],
+    ['review-space-geometry', 'Hình học không gian: vectơ, khoảng cách trong hình lập phương', 'I.7, III.1'],
+    ['review-optimisation-real-life', 'Bài toán tối ưu lợi nhuận', 'III.6'],
+    ['', 'Kiến thức lớp 10: hệ bất phương trình bậc nhất hai ẩn, đếm bằng tổ hợp, hệ ba phương trình bậc nhất ba ẩn', 'I.8, III.2, III.5']
+  ];
+  function tnTopics(d) {
+    const rows = TN2026.map(([id, name, qs]) => {
+      const n = qs.split(', ').length;
+      const what = id ? Ls(d, id, name) : esc(name) + ' (' + C(d, 'linear-inequalities', 10, 'hệ bất phương trình') + ', ' + C(d, 'combinatorics', 10, 'đại số tổ hợp') + ')';
+      return '<tr><td>' + what + '</td><td class="ec-num">' + n + '</td><td>' + qs + '</td></tr>';
+    }).join('');
+    return '<section class="ec-topics" aria-labelledby="ec-topics-h"><h2 id="ec-topics-h">Đề chính thức năm 2026 hỏi những gì</h2>' +
+      '<p>Lemonmath xếp 22 câu của đề thi tốt nghiệp THPT môn Toán năm 2026 theo chủ đề. Chủ đề nhiều câu là chủ đề nên ôn kĩ trước, và mỗi tên chủ đề dẫn tới bài ôn tương ứng.</p>' +
+      '<div class="ec-table-wrap"><table class="ec-table"><thead><tr><th scope="col">Chủ đề</th><th scope="col">Số câu</th><th scope="col">Câu trong đề</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<p class="ec-small">I.2 là câu 2 Phần I, II.3 là câu 3 Phần II. Đề năm 2027 sẽ có câu hỏi khác. Bảng này là cách Lemonmath xếp đề theo chủ đề, không phải ma trận đề của Bộ.</p></section>';
+  }
+  function hnTopics(d) {
+    const row = (bai, what, links) => '<li><b>' + bai + ':</b> ' + what + ' ' + links + '</li>';
+    return '<p>Năm bài của đề Hà Nội 2026 và chuyên đề nên ôn cho từng bài:</p><ul class="ec-hn">' +
+      row('Bài I', 'thống kê và xác suất.', Ls(d, 'review-statistics-probability-g9', 'Ôn chuyên đề')) +
+      row('Bài II', 'rút gọn biểu thức chứa căn.', Ls(d, 'review-radical-expressions', 'Ôn chuyên đề')) +
+      row('Bài III', 'hai bài thực tế giải bằng phương trình, hệ phương trình, và một ý dùng định lí Viète.', Ls(d, 'review-word-problems-equations', 'Lập phương trình') + ', ' + Ls(d, 'review-quadratic-vieta', 'Viète')) +
+      row('Bài IV', 'hình học đường tròn, kèm một ý về hình khối.', Ls(d, 'review-circle-geometry', 'Đường tròn') + ', ' + Ls(d, 'cylinders-and-cones', 'hình trụ, hình nón') + ', ' + Ls(d, 'spheres', 'hình cầu')) +
+      row('Bài V', 'bài tối ưu, tìm giá trị lớn nhất hoặc nhỏ nhất trong một tình huống thực tế.', Ls(d, 'inequalities-and-properties', 'Bất đẳng thức') + ', ' + Ls(d, 'practice-paper-grade10-2', 'Bài 5 của Đề luyện số 2')) +
+      '</ul>';
+  }
+
+  /* ---------- Sẵn sàng lên lớp 6 (Đợt 2, item 9) ---------- */
+  function grade6Pack(d) {
+    const ready = [
+      ['g5-review-numbers-fractions', 'Em cộng, trừ, nhân, chia được phân số, kể cả khi phải quy đồng mẫu số.'],
+      ['g5-review-decimals-percent', 'Em tính được với số thập phân và tìm được tỉ số phần trăm của hai số.'],
+      ['g5-review-geometry-measures', 'Em đổi được đơn vị đo và tính được chu vi, diện tích, thể tích các hình đã học.'],
+      ['g5-review-motion-word-problems', 'Em giải được bài chuyển động đều và bài toán có lời văn nhiều bước.']
+    ];
+    const plan = [
+      ['Tuần 1', Ls(d, 'g5-review-numbers-fractions', 'Ôn số tự nhiên và phân số')],
+      ['Tuần 2', Ls(d, 'g5-review-decimals-percent', 'Ôn số thập phân và tỉ số phần trăm')],
+      ['Tuần 3', Ls(d, 'g5-review-geometry-measures', 'Ôn hình học và đo lường')],
+      ['Tuần 4', Ls(d, 'g5-review-motion-word-problems', 'Ôn chuyển động đều và toán có lời văn')],
+      ['Tuần 5', Ls(d, 'g5-practice-paper-1', 'Làm đề ôn số 1') + ', rồi đọc trước ' + C(d, 'g6-natural-numbers', 6, 'chương đầu của Toán 6')],
+      ['Tuần 6', Ls(d, 'g5-practice-paper-2', 'Làm đề ôn số 2') + ', làm lại các câu trong ' + a(d, journeyDir(lang), 'Sổ lỗi sai', '#mistakes')]
+    ];
+    const puzzles = [
+      ['Điền số tiếp theo của dãy: 2, 5, 10, 17, 26, …', 'Hiệu hai số liền nhau lần lượt là 3, 5, 7, 9, nên hiệu tiếp theo là 11. Số tiếp theo là 26 + 11 = 37.'],
+      ['An, Bình, Chi mỗi bạn thích một loại quả khác nhau: cam, táo hoặc chanh. An không thích cam, cũng không thích chanh. Chi không thích cam. Mỗi bạn thích quả gì?', 'An không thích cam, không thích chanh, nên An thích táo. Chi không thích cam, táo đã là của An, nên Chi thích chanh. Còn lại Bình thích cam.'],
+      ['Năm nay mẹ 36 tuổi, con 8 tuổi. Sau mấy năm nữa thì tuổi mẹ gấp 3 lần tuổi con?', 'Mẹ luôn hơn con 28 tuổi. Khi tuổi mẹ gấp 3 lần tuổi con, hiệu 28 tuổi bằng 2 lần tuổi con, nên con 14 tuổi. Vậy sau 14 − 8 = 6 năm nữa.'],
+      ['Vừa gà vừa chó có 20 con, đếm được 56 chân. Có bao nhiêu con chó?', 'Nếu cả 20 con đều là gà thì có 40 chân, còn thiếu 16 chân. Mỗi con chó hơn con gà 2 chân, nên có 16 : 2 = 8 con chó (và 12 con gà).'],
+      ['Ngày 1 tháng 6 của một năm là thứ Hai. Ngày 1 tháng 7 năm đó là thứ mấy?', 'Tháng 6 có 30 ngày, mà 30 = 4 × 7 + 2. Sau 30 ngày, thứ trong tuần tiến thêm 2 ngày, nên ngày 1/7 là thứ Tư.'],
+      ['Tìm số tự nhiên nhỏ nhất chia cho 2 dư 1, chia cho 3 dư 2, chia cho 5 dư 4.', 'Thêm 1 vào số cần tìm thì được số chia hết cho cả 2, 3 và 5. Số nhỏ nhất như vậy là 30, nên số cần tìm là 29.']
+    ];
+    return '<section class="ec-ready" aria-labelledby="ec-ready-h"><h2 id="ec-ready-h">Em đã sẵn sàng lên lớp 6 chưa?</h2>' +
+      '<p>Em làm thử 10 câu trộn từ cả chương trình lớp 5. Câu nào sai, em xem lời giải rồi ôn lại bài tương ứng bên dưới.</p>' +
+      '<p><a class="btn" href="' + practice(d, 5) + '&amp;mix=1">Làm 10 câu kiểm tra</a></p>' +
+      '<ul class="ec-check">' + ready.map(([id, t]) => '<li>' + esc(t) + ' ' + Ls(d, id, 'Ôn lại') + '</li>').join('') + '</ul></section>' +
+      '<section aria-labelledby="ec-summer-h"><h2 id="ec-summer-h">Kế hoạch 6 tuần trong hè</h2>' +
+      '<p>Mỗi ngày em dành khoảng 20 phút, mỗi tuần nghỉ một hai ngày. Hè là để chơi nữa, nên ôn đều đặn một chút là đủ.</p>' +
+      '<ol class="ec-plan">' + plan.map(([w, t]) => '<li><b>' + w + ':</b> ' + t + '</li>').join('') + '</ol></section>' +
+      '<section aria-labelledby="ec-logic-h"><h2 id="ec-logic-h">Làm quen với câu hỏi tư duy</h2>' +
+      '<p>Bài khảo sát của một số trường có phần tư duy logic. Đây là sáu câu Lemonmath soạn để em làm quen. Em thử tự làm trước, rồi mới mở gợi ý nhé.</p>' +
+      '<ol class="ec-logic">' + puzzles.map(([q, ans]) => '<li><p>' + esc(q) + '</p><details><summary>Xem cách nghĩ và đáp số</summary><p>' + esc(ans) + '</p></details></li>').join('') + '</ol></section>';
+  }
+
+  /* ---------- Mùa hè nối cấp (Đợt 3, item 12) ---------- */
+  function bridge(x, d) {
+    if (x.id === 'vao-10') {
+      return '<section class="ec-bridge" aria-labelledby="ec-bridge-h"><h2 id="ec-bridge-h">Thi xong rồi: mùa hè nối sang lớp 10</h2>' +
+        '<p>Lớp 10 bắt đầu bằng những thứ khá mới: mệnh đề, tập hợp, rồi bất phương trình hai ẩn. Đọc trước một chút trong hè giúp bạn vào năm học nhẹ nhàng hơn.</p><ul>' +
+        '<li>' + C(d, 'statements-sets', 10, 'Mệnh đề và tập hợp') + ': chương đầu tiên của Toán 10.</li>' +
+        '<li>' + C(d, 'linear-inequalities', 10, 'Bất phương trình và hệ bất phương trình bậc nhất hai ẩn') + ': nối tiếp phần phương trình, hệ phương trình lớp 9.</li>' +
+        '<li>' + C(d, 'functions-quadratics', 10, 'Hàm số, đồ thị và ứng dụng') + ': mở rộng từ parabol y = ax² đã học.</li></ul></section>';
+    }
+    if (x.id === 'tot-nghiep') {
+      return '<section class="ec-bridge" aria-labelledby="ec-bridge-h"><h2 id="ec-bridge-h">Thi xong rồi: mùa hè trước năm nhất đại học</h2>' +
+        '<p>Nhiều ngành học Giải tích và Đại số tuyến tính ngay học kì đầu. Ôn lại vài phần nền trong hè giúp bạn bắt nhịp nhanh hơn.</p><ul>' +
+        '<li>' + C(d, 'limits', 11, 'Giới hạn và hàm số liên tục') + ': nền móng của Giải tích ở đại học.</li>' +
+        '<li>' + Ls(d, 'review-functions-derivatives', 'Đạo hàm và khảo sát hàm số') + ', ' + Ls(d, 'review-integrals', 'nguyên hàm và tích phân') + ': học lại cho thật chắc, vì năm nhất dùng hằng ngày.</li>' +
+        '<li>' + a(d, 'vi/tu-dien-toan', 'Từ điển Toán Việt – Anh') + ' và ' + a(d, px.join(hub, 'ap-calculus'), 'AP Calculus') + ': nếu bạn học chương trình dạy bằng tiếng Anh, đây là cách làm quen thuật ngữ.</li></ul></section>';
+    }
+    return '';
+  }
+
   function corner(x) {
     const d = dirOf(x), ch = chapterOf(x);
-    let main = countBox(x) + todayBox(x, d);
+    let main = countBox(x) + todayBox(x, d) + dailyBox(x, d);
     if (x.id === 'vao-10') main += provinceCards(d);
     if (x.id === 'tot-nghiep') {
-      main += calculator() +
+      main += calculator() + tnTopics(d) +
         '<section aria-labelledby="ec-tn-h"><h2 id="ec-tn-h">Đề và cách làm bài</h2><ul>' +
         '<li>' + a(d, lessonDir(lang, lessonAt('exam-format-strategy')), 'Cấu trúc đề thi và cách làm bài') + ': ba phần, cách tính điểm, cách ghi đáp số vào 4 ô.</li>' +
         '<li><a href="' + mock(d, 'tot-nghiep-thpt') + '">Đề thi thử tốt nghiệp THPT</a>: 22 câu, 90 phút, bấm giờ, chấm ngay, mỗi lần làm là một đề mới.</li>' +
         '<li><a href="' + kho(d, '').replace('dot=vao-10', 'dot=tn') + '">Đề tốt nghiệp và đề thi thử của các trường, các Sở</a> trong Kho đề thi.</li>' +
         '<li>' + a(d, px.join(hub, 'danh-gia-nang-luc'), 'Các kì thi đánh giá năng lực và tư duy') + ', nếu bạn xét tuyển đại học bằng các kì thi này.</li></ul>' +
-        '<p class="ec-small">Từ năm 2027, nơi nào đủ điều kiện sẽ tổ chức thi trên máy tính, song song với thi trên giấy; đề thi trên máy tính rút từ ngân hàng câu hỏi lớn và có cùng nội dung với đề giấy (' + ext(SRC.computer) + '). Cách làm bài và cách tính điểm không đổi, nên các đề luyện ở đây vẫn dùng được.</p></section>';
+        '<p class="ec-small">Từ năm 2027, nơi nào đủ điều kiện sẽ tổ chức thi trên máy tính, song song với thi trên giấy; đề thi trên máy tính rút từ ngân hàng câu hỏi lớn và có cùng nội dung với đề giấy (' + ext(SRC.computer) + '). Cách làm bài và cách tính điểm không đổi, nên các đề luyện ở đây vẫn dùng được. Ở đề thi thử, bạn bật ô <b>Làm như thi trên máy tính</b> để tập đọc và trả lời từng câu trên màn hình.</p></section>';
     }
     if (x.id === 'lop-6') {
       main += '<section aria-labelledby="ec-g6-h"><h2 id="ec-g6-h">Dành cho bố mẹ: khảo sát vào lớp 6</h2>' +
         '<p>Phần lớn các con vào lớp 6 theo tuyến, không phải thi. Một số trường THCS tổ chức khảo sát riêng. Năm 2026, năm trường ở TP.HCM khảo sát cùng ngày 1/7: bài 90 phút có trắc nghiệm và tự luận, gồm Toán, tư duy logic, đọc hiểu và tiếng Anh (' + ext(SRC.grade6) + ').</p>' +
-        '<p>Các bài ôn trên trang này giúp con vững phần Toán. Bố mẹ có thể cùng con làm một đề luyện vào cuối tuần, rồi cùng đọc lời giải những câu con còn vướng.</p></section>';
+        '<p>Các bài ôn trên trang này giúp con vững phần Toán. Bố mẹ có thể cùng con làm một đề luyện vào cuối tuần, rồi cùng đọc lời giải những câu con còn vướng.</p></section>' + grade6Pack(d);
     }
-    main += chapterList(x, d) +
+    main += bridge(x, d) + chapterList(x, d) +
       '<p class="ec-last">' + a(d, px.join(d, 'tuan-cuoi'), (x.id === 'lop-6' ? 'Tuần cuối trước khi lên lớp 6' : 'Tuần cuối và ngày thi') + ': những việc cần nhớ →') + '</p>';
     const body = '<nav class="crumbs" aria-label="Đường dẫn"><a href="' + relDir(d, homeDir(lang)) + '">Trang chủ</a><span aria-hidden="true">›</span><a href="' + relDir(d, hub) + '">Ôn thi</a></nav>\n' +
       '<header class="gradehead"><div><p class="eyebrow">Góc ôn thi · ' + esc(x.card) + '</p><h1>' + esc(x.name) + '</h1><p class="lead">' + esc(x.lead) + '</p></div></header>\n' +

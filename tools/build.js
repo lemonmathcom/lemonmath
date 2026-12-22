@@ -1024,6 +1024,8 @@ function dropboxLibraryPages(lang) {
   }
 }
 
+// "Làm như thi trên máy tính" (Góc ôn thi, 22/12/2026): only the Vietnamese graduation mock, the exam that moves to computers in 2027
+const computerMode = (lang, page) => lang === 'vi' && page.online && page.id === 'tot-nghiep-thpt';
 function writeExamBank(lang, questionBank) {
   const dir = examBankDir(lang), alternate = examBankDir(other(lang));
   const bankFiles = ['data/question-bank-exams.json', 'data/question-bank-vietnam.json', 'tools/exam-question-bank.js',
@@ -1045,9 +1047,10 @@ function writeExamBank(lang, questionBank) {
     put(lang, d, page.viOnly ? null : alt, shell({
       lang, dir: d, altDir: alt, noHreflang: !!page.viOnly, title: seoTitle(page.seo || page.title), description: page.description,
       body: page.body, level: 'exam', math: true, wide: true,
-      scripts: page.online ? ['assets/katex/katex.min.js', 'assets/vendor/dompurify/purify.min.js', roadmapScript, historyScript, generatorScript, mockScript] :
+      scripts: page.online ? ['assets/katex/katex.min.js', 'assets/vendor/dompurify/purify.min.js', roadmapScript, historyScript, generatorScript, mockScript]
+        .concat(computerMode(lang, page) ? ['assets/mock-computer-mode.js'] : []) :
         page.history ? [roadmapScript, weeklyScript, historyScript] : [],
-      styles: page.online || page.history ? [mockStyle] : []
+      styles: page.online || page.history ? [mockStyle].concat(computerMode(lang, page) ? ['assets/mock-computer-mode.css'] : []) : []
     }), page.suffix.includes('de-thi-thu') ? mockLastmod : bankLastmod);
   }
   const topicDir = path.join(OUT, dir, 'luyen-theo-dang');
