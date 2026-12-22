@@ -2502,13 +2502,36 @@ function toolsHubPage(lang) {
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(d) }])] }), isoDay(gitDate('data/tools.json')));
 }
 
+/* Dẫn link và nhúng (21/12/2026): every tool page offers a ready link to copy and an <iframe> code, so teachers can
+   put the tool on a school site, a blog or a class page. The embed address is the tool's own address + "?embed=1":
+   TOOL_EMBED_SWITCH (an inline script that runs before the page paints) then hides the site's menus, footer and guide
+   and shows only the tool and one plain credit link back to its page. The credit link is the tool's name and
+   "Lemonmath", never keywords: Google treats keyword links spread through widgets as link spam. The canonical tag
+   still points at the page without "?embed=1", so search engines see one page. */
+const TOOL_EMBED_SWITCH = '<script>if(/[?&]embed=1(&|$)/.test(location.search)){document.documentElement.classList.add("tl-embed");' +
+  'var b=document.createElement("base");b.target="_blank";document.head.appendChild(b)}</script>';
+function toolShare(lang, t, d) {
+  const url = abs(d), name = t.name[lang];
+  const S = lang === 'vi'
+    ? { h: 'Dẫn link hoặc nhúng công cụ này', p: 'Thầy cô cứ thoải mái dẫn link hoặc đặt công cụ này lên trang web của trường, blog hay trang lớp học. Công cụ vẫn miễn phí và không cần đăng nhập.',
+        link: 'Link để dẫn', embed: 'Mã nhúng (dán vào trang web)', copy: 'Chép', note: 'Mã nhúng hiện công cụ gọn trong khung, kèm một dòng ghi nguồn về trang này.' }
+    : { h: 'Link to or embed this tool', p: 'You are welcome to link to this tool or put it on your school website, blog or class page. It stays free, with no sign-in.',
+        link: 'Link', embed: 'Embed code (paste into your page)', copy: 'Copy', note: 'The embed code shows just the tool in a frame, with one credit line linking back to this page.' };
+  const linkHtml = '<a href="' + url + '">' + name + ' · Lemonmath</a>';
+  const frame = '<iframe src="' + url + '?embed=1" title="' + name + ' · Lemonmath" width="100%" height="760" style="border:0;max-width:960px" loading="lazy"></iframe>\n' +
+    '<p><a href="' + url + '">' + name + ' · Lemonmath</a></p>';
+  const row = (id, label, val, rows) => '<label class="tl-share-l" for="' + id + '">' + esc(label) + '</label><div class="tl-share-row"><textarea id="' + id + '" class="tl-share-code" rows="' + rows + '" readonly spellcheck="false">' + esc(val) + '</textarea>' +
+    '<button type="button" class="btn btn-outline btn-sm tl-share-copy" data-for="' + id + '">' + esc(S.copy) + '</button></div>';
+  return '<details class="tl-sec tl-share" data-nosnippet><summary>🔗 ' + esc(S.h) + '</summary><p class="tl-help">' + esc(S.p) + '</p>' +
+    row('tl-share-link', S.link, linkHtml, 2) + row('tl-share-embed', S.embed, frame, 4) + '<p class="tl-help">' + esc(S.note) + '</p></details>\n';
+}
 function toolPage(lang, t) {
   const T = UI[lang], d = toolDir(lang, t), alt = toolDir(other(lang), t);
   const guideRel = 'content/' + lang + '/tools/' + t.id + '.md';
   const guide = fs.existsSync(path.join(ROOT, guideRel)) ? loadPage(lang, 'tools/' + t.id) : null;
   const related = (t.related || []).map((id) => TOOLS.live.find((x) => x.id === id)).filter(Boolean);
   const bank = ['worksheet-generator', 'math-practice'].includes(t.id) ? ' data-bank="' + relDir(d, teachersDir(lang)) + 'bank/"' : '';
-  const body = '<article class="lesson about tl-page"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a></nav>\n' +
+  const body = TOOL_EMBED_SWITCH + '<article class="lesson about tl-page"><p class="tl-embed-credit" hidden><a href="' + esc(abs(d)) + '" target="_blank" rel="noopener">' + esc(t.name[lang]) + ' · Lemonmath ↗</a></p><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a></nav>\n' +
     '<header class="tl-head"><span class="tl-ico" aria-hidden="true">' + esc(t.icon) + '</span><div><h1>' + esc(t.name[lang]) + '</h1><p class="lead">' + esc(t.short[lang]) + '</p></div>' +
     '<button type="button" id="tl-fav" class="btn btn-outline tl-favbtn" aria-pressed="false" data-on="' + esc(T.tlFavOn) + '" data-off="' + esc(T.tlFavAdd) + '" hidden>☆ ' + esc(T.tlFavAdd) + '</button></header>\n' +
     (lang === 'vi' && t.id === 'math-practice' ? '<p><a class="btn btn-outline" href="' +
@@ -2518,6 +2541,7 @@ function toolPage(lang, t) {
     (guide ? '<div class="prose tl-guide">\n' + resolveLinks(guide.rendered.html, d, lang, guideRel) + '\n</div>\n' : '') +
     (related.length ? '<section class="tl-sec tl-related"><h2>' + esc(T.tlRelated) + '</h2><div class="tl-grid">' + related.map((x) => toolCard(lang, d, x)).join('') + '</div>' +
       '<p><a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlAllLink) + ' →</a></p></section>\n' : '') +
+    toolShare(lang, t, d) +
     '<p class="tl-privacy">🔒 ' + esc(T.tlPrivacy) + ' <button type="button" class="tl-clear" data-scope="' + t.id + '" hidden>' + esc(T.tlClear) + '</button></p>\n</article>';
   const title = (guide && guide.meta.title) || t.name[lang];
   const description = (guide && guide.meta.description) || t.short[lang];
