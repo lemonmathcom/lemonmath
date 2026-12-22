@@ -3927,6 +3927,14 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "072020942d8abb570db8c142ffeb4eb0462ebe43"
+  },
+  "vjhkmu": {
+   "grade": 6,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 6 năm học 2023–2024 – Phòng GD&ĐT Núi Thành",
+   "source": "Phòng GD&ĐT Núi Thành",
+   "year": "2023-2024",
+   "href": "",
+   "sha1": "b48c01f0ecd03a3f559b58efdcd4a39f956474c5"
   }
  },
  "questions": [
@@ -53456,6 +53464,69 @@
    "answer": "B",
    "solution": "$-2x\\ge 4\\Rightarrow x\\le -2$. Số nguyên lớn nhất là $-2$.",
    "lesson": "g9/linear-inequalities-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vjhkmu",
+   "type": "mc",
+   "anchor": "de-a-cau-5",
+   "title": "Đề A · Câu 5",
+   "skill": "Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên",
+   "variant": false,
+   "prompt": "Trong các phép chia sau, phép chia nào có dư?",
+   "options": [
+    "$-21:7$",
+    "$12:(-7)$",
+    "$15:(-5)$",
+    "$5:1$"
+   ],
+   "answer": "B",
+   "solution": "Vì $12=(-7)\\cdot(-1)+5$ nên phép chia này có dư $5$. Các phép chia còn lại đều chia hết.",
+   "lesson": "g6/multiplying-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vjhkmu",
+   "type": "mc",
+   "anchor": "de-b-cau-5",
+   "title": "Đề B · Câu 5",
+   "skill": "Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên",
+   "variant": false,
+   "prompt": "Trong các phép chia sau, phép chia nào là phép chia hết?",
+   "options": [
+    "$-22:4$",
+    "$14:(-6)$",
+    "$15:(-5)$",
+    "$5:2$"
+   ],
+   "answer": "C",
+   "solution": "Vì $15=(-5)\\cdot(-3)$ nên $15$ chia hết cho $-5$.",
+   "lesson": "g6/multiplying-integers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "vjhkmu",
+   "type": "mc",
+   "anchor": "de-b-cau-6",
+   "title": "Đề B · Câu 6",
+   "skill": "Phép nhân số nguyên. Phép chia hết. Ước và bội của một số nguyên",
+   "variant": false,
+   "prompt": "Số nào sau đây là bội của $11$ trong tập số nguyên?",
+   "options": [
+    "$1$",
+    "$-1$",
+    "$21$",
+    "$-11$"
+   ],
+   "answer": "D",
+   "solution": "Vì $-11=11\\cdot(-1)$ nên $-11$ là bội của $11$.",
+   "lesson": "g6/multiplying-integers",
    "levels": [
     "TH"
    ]
