@@ -167,3 +167,44 @@ test('name picker: no repeats until the whole class has been picked', () => {
   while (P.pool(names, picked).length) { const h = P.pool(names, picked); picked = picked.concat(h[L.randInt(h.length)]); }
   assert.deepEqual(picked.slice().sort(), names.slice().sort());
 });
+
+/* ---------- coming back (22/12/2026) ---------- */
+test('missed questions come back after 1, 3 and 7 days, and leave after three right answers', () => {
+  const D = L.DAY, t0 = Date.UTC(2026, 11, 22, 3);
+  let a = L.againMiss([], { id: 'q1', g: 'g7' }, t0);
+  assert.equal(L.againDue(a, t0).length, 0, 'not due on the same day');
+  assert.equal(L.againDue(a, t0 + D).length, 1);
+  a = L.againRight(a, 'q1', t0 + 5);                 // right again before it was due: no step forward
+  assert.equal(a[0].b, 0);
+  a = L.againRight(a, 'q1', t0 + D);
+  assert.deepEqual([a[0].b, (a[0].due - t0) / D], [1, 4]);
+  a = L.againMiss(a, { id: 'q1', g: 'g7' }, t0 + 4 * D);   // wrong again: back to 1 day
+  assert.deepEqual([a.length, a[0].b, (a[0].due - t0) / D], [1, 0, 5]);
+  a = L.againRight(a, 'q1', t0 + 5 * D); a = L.againRight(a, 'q1', t0 + 8 * D); a = L.againRight(a, 'q1', t0 + 15 * D);
+  assert.equal(a.length, 0, 'learnt');
+  assert.ok(L.againMiss(Array.from({ length: 250 }, (_, i) => ({ id: 'x' + i, b: 0, due: 0 })), { id: 'new' }, t0).length <= 200);
+});
+
+test('streak counts days in a row up to today, or up to yesterday before today’s practice', () => {
+  const now = new Date(2026, 11, 22, 9).getTime();
+  assert.equal(L.streak(['2026-12-20', '2026-12-21', '2026-12-22'], now), 3);
+  assert.equal(L.streak(['2026-12-20', '2026-12-21'], now), 2);
+  assert.equal(L.streak(['2026-12-19', '2026-12-21'], now), 1);
+  assert.equal(L.streak(['2026-12-19'], now), 0);
+  assert.equal(L.streak([], now), 0);
+});
+
+test('group maker keeps apart students who were together in the last splits', () => {
+  const names = 'ABCDEFGHIJKLMNOPQRSTUVWX'.split('');
+  let past = [], withHistory = 0, plain = 0;
+  for (let r = 0; r < 3; r++) {
+    const w = G.pairWeights(past);
+    const p = G.freshest(() => L.makeGroups(names, { groups: 6 }), past, 300);
+    withHistory += G.repeats(p, w);
+    plain += G.repeats(L.makeGroups(names, { groups: 6 }), w);
+    assert.ok(G.intact(p.map((m) => ({ members: m })), names), 'every student in exactly one group');
+    past = [p].concat(past).slice(0, 3);
+  }
+  assert.ok(withHistory <= plain, 'never more repeats than a plain shuffle (' + withHistory + ' vs ' + plain + ')');
+  assert.equal(G.repeats([['A', 'B'], ['C', 'D']], G.pairWeights([[['A', 'B'], ['C', 'D']]])), 2);
+});

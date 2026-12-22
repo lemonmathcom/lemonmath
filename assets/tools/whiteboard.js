@@ -930,6 +930,9 @@ function wbUI(root, WB) {
       gRemoved: function (n) { return 'Đã xoá ' + n + ' đối tượng hình học (gồm cả những gì dựng từ nó). Bấm Hoàn tác nếu muốn lấy lại.'; },
       renameH: 'Đặt tên điểm', renameL: 'Tên mới (tối đa 6 kí tự)', save: 'Lưu',
       loading: 'Đang tải bảng viết…', fail: 'Chưa tải được bảng viết. Kiểm tra mạng rồi tải lại trang.', empty: 'Chọn bút rồi viết lên bảng. Bảng tự lưu trên máy này.',
+      kbTitle: 'Bảng đã lưu', kbName: 'Tên bảng, ví dụ: 10A1 – Hàm số bậc hai', kbSave: '💾 Lưu bảng này', kbDel: 'Xoá', kbSaved: 'Đã lưu bảng vào danh sách ✓',
+      kbEmpty: 'Bạn có thể chuẩn bị sẵn bảng cho từng lớp, từng bài: đặt tên rồi bấm Lưu. Lần sau chỉ cần bấm tên để mở lại.',
+      kbNote: function (n) { return n + ' bảng đã lưu'; }, kbPages: function (n) { return 'bảng đang mở có ' + n + ' trang'; },
       saved: 'Đã lưu trên máy ✓', tooBig: 'Bảng lớn quá nên không tự lưu trên máy được. Hãy bấm "Lưu, xuất" → "Lưu bảng thành file".', opened: 'Đã mở bảng.', restore: 'Lấy lại bảng cũ', restored: 'Đã lấy lại bảng cũ.',
       badFile: 'File này không phải bảng viết của Lemonmath.', bigFile: 'File lớn quá (tối đa 60 MB).', badImg: 'Không đọc được ảnh này (dùng ảnh PNG, JPG, WEBP hoặc GIF).', bigImg: 'Ảnh lớn quá (tối đa 25 MB).',
       making: 'Đang tạo file…', pdfFail: 'Chưa tạo được PDF. Kiểm tra mạng rồi thử lại.', done: 'Xong ✓', cleared: 'Đã xoá hết trang. Bấm Hoàn tác nếu muốn lấy lại.',
@@ -993,6 +996,9 @@ function wbUI(root, WB) {
       gRemoved: function (n) { return n + ' geometry object(s) deleted, with what was built on them. Press Undo to bring them back.'; },
       renameH: 'Name the point', renameL: 'New name (up to 6 characters)', save: 'Save',
       loading: 'Loading the whiteboard…', fail: 'The whiteboard could not load. Check the connection and reload the page.', empty: 'Pick the pen and write on the board. The board saves itself on this device.',
+      kbTitle: 'Saved boards', kbName: 'Board name, e.g. 10A1 – Quadratics', kbSave: '💾 Save this board', kbDel: 'Delete', kbSaved: 'Board saved to the list ✓',
+      kbEmpty: 'Prepare a board for each class or lesson: give it a name and press Save. Next time, press its name to open it again.',
+      kbNote: function (n) { return n + ' saved ' + (n === 1 ? 'board' : 'boards'); }, kbPages: function (n) { return 'open board: ' + n + (n === 1 ? ' page' : ' pages'); },
       saved: 'Saved on this device ✓', tooBig: 'The board is too big to save on this device. Use "Save, export" → "Save the board as a file".', opened: 'Board opened.', restore: 'Bring back the previous board', restored: 'The previous board is back.',
       badFile: 'This file is not a Lemonmath whiteboard.', bigFile: 'The file is too big (60 MB at most).', badImg: 'Could not read this picture (use PNG, JPG, WEBP or GIF).', bigImg: 'The picture is too big (25 MB at most).',
       making: 'Making the file…', pdfFail: 'Could not make the PDF. Check the connection and try again.', done: 'Done ✓', cleared: 'Page cleared. Press Undo to bring it back.',
@@ -1045,7 +1051,7 @@ function wbUI(root, WB) {
       '</div>' +
       '<div class="wb-foot"><p class="wb-hint"></p><p class="wb-status" aria-live="polite"></p></div>' +
       '<input type="file" class="wb-imgf" accept="image/png,image/jpeg,image/webp,image/gif" hidden><input type="file" class="wb-boardf" accept=".json,application/json" hidden>' +
-      '</div>';
+      '</div><div class="wb-keep"></div>';
     var $ = function (s) { return app.querySelector(s); }, $$ = function (s) { return Array.prototype.slice.call(app.querySelectorAll(s)); };
     var wrap = $('.wb'), stage = $('.wb-stage'), bgc = $('.wb-bgc'), statusEl = $('.wb-status');
     var statusTimer = 0;
@@ -2429,6 +2435,64 @@ function wbUI(root, WB) {
         fr.onerror = function () { status(S.badFile); };
         fr.readAsText(f, 'utf-8');
       });
+      /* "My boards" (22/12/2026): whole boards kept with a name on this device (IndexedDB, which holds far more than the
+         one board that saves itself), e.g. one prepared board for each class or each lesson. Opening one keeps the
+         board on screen for one "bring back". Deleted with the tool's other data. */
+      var KB = {
+        db: null,
+        open: function () {
+          if (KB.db) return KB.db;
+          KB.db = new Promise(function (ok, no) {
+            if (!root.indexedDB) { no(new Error('idb')); return; }
+            var r = root.indexedDB.open('lm-tl-whiteboard', 1);
+            r.onupgradeneeded = function () { r.result.createObjectStore('boards', { keyPath: 'n' }); };
+            r.onsuccess = function () { ok(r.result); }; r.onerror = function () { no(r.error); };
+          });
+          return KB.db;
+        },
+        run: function (mode, fn) { return KB.open().then(function (db) { return new Promise(function (ok, no) { var tx = db.transaction('boards', mode), q = fn(tx.objectStore('boards')); tx.oncomplete = function () { ok(q && q.result); }; tx.onerror = function () { no(tx.error); }; }); }); },
+        all: function () { return KB.run('readonly', function (st) { return st.getAll(); }).then(function (a) { return (a || []).sort(function (x, y) { return y.t - x.t; }); }); },
+        put: function (n, v) { return KB.run('readwrite', function (st) { return st.put({ n: n, t: Date.now(), v: v }); }); },
+        del: function (n) { return KB.run('readwrite', function (st) { return st.delete(n); }); }
+      };
+      var keep = $('.wb-keep');
+      keep.innerHTML = '<details class="tl-panel tl-saved wb-saved"><summary></summary><form class="tl-row tl-saved-form" novalidate><label class="grow"><span class="sr">' + esc(S.kbName) + '</span><input type="text" class="tl-saved-name" maxlength="60" placeholder="' + esc(S.kbName) + '"></label>' +
+        '<button type="submit" class="btn btn-sm">' + esc(S.kbSave) + '</button></form><p class="tl-help tl-saved-empty">' + esc(S.kbEmpty) + '</p><ul class="tl-saved-list"></ul></details>';
+      function kbDraw() {
+        KB.all().then(function (a) {
+          keep.querySelector('summary').textContent = '📁 ' + S.kbTitle + (a.length ? ' (' + a.length + ')' : '');
+          keep.querySelector('.tl-saved-empty').hidden = a.length > 0;
+          keep.querySelector('.tl-saved-list').innerHTML = a.map(function (x) {
+            return '<li><button type="button" class="tl-saved-open" data-n="' + esc(x.n) + '"><b>' + esc(x.n) + '</b> <span>' + esc(new Date(x.t).toLocaleDateString(vi ? 'vi-VN' : 'en-GB', { day: 'numeric', month: 'numeric' })) + '</span></button>' +
+              '<button type="button" class="tl-saved-del" data-n="' + esc(x.n) + '" aria-label="' + esc(S.kbDel + ': ' + x.n) + '">✕</button></li>';
+          }).join('');
+          L.note('whiteboard', (a.length ? S.kbNote(a.length) + ' · ' : '') + S.kbPages(board.pages.length));
+        }, function () { keep.hidden = true; });
+      }
+      keep.querySelector('form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var inp = keep.querySelector('.tl-saved-name'), n = (inp.value.trim() || (vi ? 'Bảng ' : 'Board ') + new Date().toLocaleString(vi ? 'vi-VN' : 'en-GB', { day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit' })).slice(0, 60);
+        KB.put(n, boardData(true)).then(function () { inp.value = ''; status(S.kbSaved); kbDraw(); }, function () { status(S.tooBig, true); });
+      });
+      keep.querySelector('.tl-saved-list').addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b) return;
+        var n = b.getAttribute('data-n');
+        if (b.classList.contains('tl-saved-del')) {
+          if (b.getAttribute('data-sure') !== '1') { b.setAttribute('data-sure', '1'); b.textContent = S.kbDel + '?'; setTimeout(function () { if (b.isConnected) { b.removeAttribute('data-sure'); b.textContent = '✕'; } }, 3000); return; }
+          KB.del(n).then(kbDraw);
+          return;
+        }
+        KB.all().then(function (a) {
+          var x = a.filter(function (y) { return y.n === n; })[0], nb = x && WB.cleanBoard(x.v);
+          if (!nb) { status(S.badFile); return; }
+          var prev = boardData(false);
+          openBoard(nb).then(function () {
+            status(S.opened, true, { text: S.restore, fn: function () { var b2 = WB.cleanBoard(prev); if (b2) openBoard(b2).then(function () { status(S.restored); }); } });
+            wrap.scrollIntoView({ block: 'nearest' });
+          });
+        });
+      });
+      kbDraw();
       function openBoard(nb) {
         board = nb;
         themeSel.value = board.theme; gridSel.value = board.grid; wrap.setAttribute('data-board', board.theme);

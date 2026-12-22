@@ -164,6 +164,7 @@ function wsUI(root, B) {
       '<div class="ws-f ws-wide"><span>' + esc(S.seed) + '</span><span class="ws-seed"><input type="number" id="ws-seed" min="1" max="999999999" value="' + o.seed + '"><button type="button" class="btn btn-outline btn-sm" id="ws-again">' + esc(S.again) + '</button></span><small class="tl-help">' + esc(S.seedHelp) + '</small></div>' +
       '</div><p class="tl-msg" id="ws-msg" role="status"></p></form>' +
       '<section class="ws-view" aria-label="' + esc(S.preview) + '">' +
+      '<div id="ws-saved" class="ws-saved"></div>' +
       '<div class="ws-actions"><button type="button" class="btn" id="ws-study-button" hidden>' + esc(S.study) + '</button>' +
       '<button type="button" class="btn btn-outline" id="ws-print-button" hidden>' + esc(S.print) + '</button>' +
       '<button type="button" class="btn btn-outline" id="ws-share" hidden>' + esc(S.share) + '</button>' +
@@ -174,6 +175,12 @@ function wsUI(root, B) {
       '<section class="tl-panel ws-study" id="ws-study" aria-labelledby="ws-study-title" hidden></section><div id="ws-paper"></div></section></div>';
     var $ = function (id) { return d.getElementById(id); };
     $('ws-title').value = o.title || '';
+    /* "My worksheets" (22/12/2026): a worksheet kept with its settings and its number, so the same sheet (the same
+       questions in the same order) can be printed again next year, or a fresh one made from it with "New questions". */
+    function sheetName(x) { var g = x.src === 'bank' ? $('ws-bg') && $('ws-bg').selectedOptions[0] : null; return (x.title || S.defTitle) + (g && g.value ? ' · ' + g.textContent : '') + ' · ' + x.seed; }
+    L.savedList($('ws-saved'), { store: store, key: 'saved', name: sheetName,
+      get: function () { return shared ? null : JSON.parse(JSON.stringify(o)); },
+      open: function (v) { store.set('opts', v); root.location.href = root.location.pathname; } });
 
     /* ---------- generated practice (assets/tools/exgen.js) ---------- */
     function topics() { return E.TOPICS.filter(function (t) { return !o.grade || (o.grade >= t.grades[0] && o.grade <= t.grades[1]); }); }
@@ -435,7 +442,7 @@ function wsUI(root, B) {
       timer = 0;
       if (!shared) {
         read(); fillTopic();
-        if (!freshGrade) store.set('opts', o);
+        if (!freshGrade) { store.set('opts', o); L.note('worksheet-generator', sheetName(o)); }
         if (o.src === 'bank') syncHave(cache[o.bg]);
       }
       var r = o.src === 'bank' ? bankDocs() : genDocs();

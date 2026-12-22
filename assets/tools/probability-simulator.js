@@ -94,7 +94,11 @@ function probUI(root, P) {
       th: ['Kết quả', 'Tần số', 'Tần số tương đối', 'Xác suất lí thuyết', 'Chênh lệch'], total: 'Tổng', note: 'Tần số tương đối = tần số : số lần thử (còn gọi là xác suất thực nghiệm). Thử càng nhiều lần, tần số tương đối thường càng gần xác suất lí thuyết.',
       bars: 'Biểu đồ: tần số tương đối (cột) và xác suất lí thuyết (vạch đen)', line: 'Tần số tương đối của kết quả', lineNote: 'Trục ngang chia theo luỹ thừa của 10 để thấy cả những lần thử đầu tiên.',
       explore: 'Câu hỏi khám phá', full: 'Đã đủ 100 000 lần thử. Bấm Làm lại để bắt đầu thí nghiệm mới.', empty: 'Hãy cho ít nhất một ô có số lớn hơn 0.', reset2: 'Đã đổi hộp, thí nghiệm bắt đầu lại.',
-      names: ['Đỏ', 'Xanh dương', 'Vàng', 'Xanh lá', 'Tím', 'Cam'], drew: 'Lần cuối:', sum: 'tổng'
+      names: ['Đỏ', 'Xanh dương', 'Vàng', 'Xanh lá', 'Tím', 'Cam'], drew: 'Lần cuối:', sum: 'tổng',
+      guess: '🤔 Đoán trước', guessQ: function (o) { return 'Thử nhiều lần, bạn đoán tần số tương đối của “' + o + '” sẽ gần bao nhiêu phần trăm?'; }, guessBtn: 'Ghi lại dự đoán',
+      guessLine: 'Đường cam: dự đoán của bạn', guessBad: 'Hãy nhập một số từ 0 đến 100.',
+      guessCmp: function (g, a, p) { return 'Bạn đoán ' + g + ', thực nghiệm được ' + a + ', xác suất lí thuyết là ' + p + '.'; },
+      note: function (k, n) { return k + (n ? ' · đã thử ' + n + ' lần' : ''); }
     } : {
       kinds: ['Toss a coin', 'Roll a die', 'Roll two dice', 'Draw a ball from a box', 'Spinner'],
       what: ['Toss a fair coin: heads (H) or tails (T)?', 'Roll a fair die and read the number on top.', 'Roll two fair dice and write down the total.', 'Take a ball from the box at random, note its colour, then put it back and shake.', 'Spin the arrow and see where it stops. Bigger sections are easier to land on.'],
@@ -103,7 +107,11 @@ function probUI(root, P) {
       th: ['Outcome', 'Frequency', 'Relative frequency', 'Theoretical probability', 'Difference'], total: 'Total', note: 'Relative frequency = frequency ÷ number of trials (also called experimental probability). The more trials, the closer it usually gets to the theoretical probability.',
       bars: 'Chart: relative frequency (bars) and theoretical probability (black marks)', line: 'Relative frequency of', lineNote: 'The horizontal axis goes up in powers of 10, so the first few trials still show.',
       explore: 'Questions to explore', full: '100,000 trials reached. Press Start again for a new experiment.', empty: 'Give at least one section a number above 0.', reset2: 'The box changed, so the experiment starts again.',
-      names: ['Red', 'Blue', 'Yellow', 'Green', 'Purple', 'Orange'], drew: 'Last:', sum: 'total'
+      names: ['Red', 'Blue', 'Yellow', 'Green', 'Purple', 'Orange'], drew: 'Last:', sum: 'total',
+      guess: '🤔 Guess first', guessQ: function (o) { return 'After many trials, what percentage do you think the relative frequency of “' + o + '” will be close to?'; }, guessBtn: 'Keep my guess',
+      guessLine: 'Orange line: your guess', guessBad: 'Enter a number from 0 to 100.',
+      guessCmp: function (g, a, p) { return 'You guessed ' + g + ', the experiment gave ' + a + ', and the theoretical probability is ' + p + '.'; },
+      note: function (k, n) { return k + (n ? ' · ' + n + ' trials' : ''); }
     };
     var Q = vi ? {
       coin: ['Tung 10 lần, có phải lúc nào cũng được đúng 5 lần ngửa không? Bấm nhiều lần "10 lần" rồi so sánh.', 'Sau 10 000 lần, tần số tương đối của mặt ngửa gần số nào? Vì sao?', 'Vừa ra 5 lần sấp liền nhau. Lần tiếp theo có dễ ra ngửa hơn không? Hãy thử và giải thích.'],
@@ -137,7 +145,9 @@ function probUI(root, P) {
       '<div class="tl-panel ps-ed" id="ps-ed"></div></div>' +
       '<div class="tl-panel"><div class="ps-tw"><table class="ps-t"><thead><tr>' + S.th.map(function (h) { return '<th scope="col">' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody id="ps-tb"></tbody><tfoot id="ps-tf"></tfoot></table></div><p class="tl-help">' + esc(S.note) + '</p></div>' +
       '<div class="ps-charts"><div class="tl-panel"><h2>' + esc(S.bars) + '</h2><div id="ps-bars"></div></div>' +
-      '<div class="tl-panel"><h2><label for="ps-sel">' + esc(S.line) + '</label> <select id="ps-sel"></select></h2><div id="ps-line"></div><p class="tl-help">' + esc(S.lineNote) + '</p></div></div>' +
+      '<div class="tl-panel"><h2><label for="ps-sel">' + esc(S.line) + '</label> <select id="ps-sel"></select></h2><div id="ps-line"></div><p class="tl-help">' + esc(S.lineNote) + '</p>' +
+      '<form class="ps-guess" id="ps-guess" novalidate><h3>' + esc(S.guess) + '</h3><p class="tl-help" id="ps-gq"></p><div class="tl-row"><label><span class="sr">%</span><input type="number" id="ps-gv" min="0" max="100" step="0.1" inputmode="decimal"> %</label>' +
+      '<button type="submit" class="btn btn-outline btn-sm">' + esc(S.guessBtn) + '</button></div><p class="ps-gcmp" id="ps-gcmp" role="status"></p></form></div></div>' +
       '<details class="tl-panel ps-q" open><summary>' + esc(S.explore) + '</summary><ol id="ps-q"></ol></details>';
     var $ = function (id) { return d.getElementById(id); };
     // ---------- pictures ----------
@@ -190,6 +200,19 @@ function probUI(root, P) {
       });
       return s + '<line x1="' + l + '" x2="' + w + '" y1="' + (h - b) + '" y2="' + (h - b) + '" stroke="#9CA3AF"/></svg>';
     }
+    /* Guess first (22/12/2026, the "predict, then test" of PhET's probability lab): one guess per outcome, kept for this visit;
+       the line chart shows it beside the real curve and the theory, and a sentence compares the three */
+    var guesses = {};
+    function guessOf() { var g = guesses[kind + ':' + sel]; return typeof g === 'number' ? g : null; }
+    function drawGuess() {
+      var o = st.outs[sel], g = guessOf();
+      $('ps-guess').hidden = !o;
+      if (!o) return;
+      $('ps-gq').textContent = S.guessQ(o.label);
+      if (document.activeElement !== $('ps-gv')) $('ps-gv').value = g == null ? '' : String(Math.round(g * 1000) / 10);
+      var r = P.table(st)[sel];
+      $('ps-gcmp').textContent = g != null && st.n ? S.guessCmp(pct(g), pct(r.rf), pct(r.p)) : '';
+    }
     function line() {
       var w = 640, h = 230, l = 46, b = 28, t = 10, o = st.outs[sel], p = o ? o.num / o.den : 0, pts = P.history(st, sel, 320);
       var top = Math.min(1, Math.max(p * 2, 0.2)), maxN = Math.max(10, Math.pow(10, Math.ceil(Math.log10(Math.max(st.n, 10)))));
@@ -198,6 +221,8 @@ function probUI(root, P) {
       for (var g = 0; g <= 4; g++) s += '<line x1="' + l + '" x2="' + w + '" y1="' + Y(top * g / 4) + '" y2="' + Y(top * g / 4) + '" stroke="#E5E7EB"/><text x="' + (l - 6) + '" y="' + (Y(top * g / 4) + 4) + '" text-anchor="end" font-size="11" fill="#6B7280">' + pct(top * g / 4).replace(/[,.]0%$/, '%') + '</text>';
       for (var e = 1; e <= maxN; e *= 10) s += '<line x1="' + X(e) + '" x2="' + X(e) + '" y1="' + t + '" y2="' + (h - b) + '" stroke="#F3F4F6"/><text x="' + X(e) + '" y="' + (h - 8) + '" text-anchor="middle" font-size="11" fill="#6B7280">' + num(e) + '</text>';
       s += '<line x1="' + l + '" x2="' + w + '" y1="' + Y(p) + '" y2="' + Y(p) + '" stroke="#111827" stroke-width="1.5" stroke-dasharray="6 4"/>';
+      var gv = guessOf();
+      if (gv != null) s += '<line x1="' + l + '" x2="' + w + '" y1="' + Y(gv) + '" y2="' + Y(gv) + '" stroke="#F97316" stroke-width="2" stroke-dasharray="2 4"/><text x="' + (w - 4) + '" y="' + (Y(gv) - 5) + '" text-anchor="end" font-size="11" fill="#C2410C">' + esc(S.guessLine) + '</text>';
       if (pts.length) s += '<polyline fill="none" stroke="' + ((o && o.color) || '#2563EB') + '" stroke-width="2.2" points="' + pts.map(function (q) { return X(q[0]).toFixed(1) + ',' + Y(q[1]).toFixed(1); }).join(' ') + '"/>';
       return s + '</svg>';
     }
@@ -232,6 +257,8 @@ function probUI(root, P) {
       if ($('ps-sel').innerHTML !== opts) $('ps-sel').innerHTML = opts;
       $('ps-bars').innerHTML = st.outs.length ? bars() : ''; $('ps-line').innerHTML = st.outs.length ? line() : '';
       $('ps-q').innerHTML = Q[kind].map(function (q) { return '<li>' + para(q) + '</li>'; }).join('');
+      drawGuess();
+      L.note('probability-simulator', S.note(S.kinds[P.KINDS.indexOf(kind)], st.n ? num(st.n) : ''));
     }
     function setKind(k) {
       kind = k; sel = k === 'coin' ? 1 : k === 'dice2' ? 5 : 0;
@@ -255,7 +282,23 @@ function probUI(root, P) {
     };
     $('ps-reset').onclick = function () { st = P.fresh(kind, items(kind), lang); spin = 0; $('ps-msg').textContent = ''; draw(null, false); };
     $('ps-csv').onclick = function () { L.csvDownload((vi ? 'mo-phong-xac-suat-' : 'probability-') + kind + '.csv', P.csv(st, lang)); };
-    $('ps-sel').onchange = function () { sel = Number(this.value) || 0; $('ps-line').innerHTML = line(); };
+    $('ps-sel').onchange = function () { sel = Number(this.value) || 0; $('ps-line').innerHTML = line(); drawGuess(); };
+    $('ps-guess').onsubmit = function (e) {
+      e.preventDefault();
+      var v = Number(String($('ps-gv').value).replace(',', '.'));
+      if (!(v >= 0 && v <= 100)) { $('ps-gcmp').textContent = S.guessBad; return; }
+      guesses[kind + ':' + sel] = v / 100; $('ps-line').innerHTML = line(); drawGuess();
+    };
+    /* a link that opens this experiment, with the same box or spinner (22/12/2026) */
+    var lmsg = d.createElement('span'); lmsg.className = 'tl-msg'; lmsg.setAttribute('aria-live', 'polite');
+    app.querySelector('.ps-acts').appendChild(L.linkButton(function () { return { k: kind, c: kind === 'balls' || kind === 'spinner' ? counts[kind] : undefined }; }, lmsg));
+    app.querySelector('.ps-acts').appendChild(lmsg);
+    var lk = L.linked();
+    if (lk && P.KINDS.indexOf(lk.k) >= 0) {
+      if (Array.isArray(lk.c) && (lk.k === 'balls' || lk.k === 'spinner')) counts[lk.k] = lk.c.slice(0, 6).map(function (n) { return Math.max(0, Math.min(50, Math.floor(Number(n) || 0))); });
+      kind = lk.k;
+      try { root.history.replaceState(null, '', root.location.pathname + root.location.search); } catch (e) {}
+    }
     $('ps-ed').addEventListener('input', function (e) {
       var inp = e.target.closest('input[data-i]'); if (!inp) return;
       counts[kind][Number(inp.getAttribute('data-i'))] = Math.max(0, Math.min(Number(inp.max), Math.floor(Number(inp.value) || 0)));

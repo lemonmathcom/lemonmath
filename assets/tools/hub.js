@@ -17,7 +17,17 @@
   function fillCopies(sec, ids) {
     var grid = $('.tl-grid', sec), list = ids.map(byId).filter(Boolean);
     grid.innerHTML = '';
-    list.forEach(function (c) { grid.appendChild(c.cloneNode(true)); });
+    var notes = L.notes();
+    list.forEach(function (c) {
+      var copy = c.cloneNode(true), id = c.getAttribute('data-id'), n = notes[id];
+      if (n && n.x) {   // what the tool holds on this device (22/12/2026): "Last time: y = x² − 2x"
+        var p = document.createElement('p');
+        p.className = 'tl-note';
+        p.textContent = (L.vi ? 'Lần trước: ' : 'Last time: ') + n.x;
+        $('.tl-body', copy).appendChild(p);
+      }
+      grid.appendChild(copy);
+    });
     sec.hidden = !list.length || searching();
   }
   function copies() {

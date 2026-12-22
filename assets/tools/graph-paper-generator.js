@@ -288,8 +288,10 @@ function paperUI(root, GP) {
       fail: 'This browser could not make the picture. Try the SVG or PDF instead.', presets: 'Suggested colours', file: 'graph-paper'
     };
     var COLORS = [['#9CA3AF', vi ? 'Xám' : 'Grey'], ['#7FB2E5', vi ? 'Xanh dương' : 'Blue'], ['#7CC49A', vi ? 'Xanh lá' : 'Green'], ['#E8A0A0', vi ? 'Đỏ nhạt' : 'Light red'], ['#111827', vi ? 'Đen' : 'Black']];
+    L.useLinked(app, store, 'opts', function (x) { return x && typeof x === 'object' && GP.KINDS.indexOf(x.kind) >= 0; });   // a "#s=…" link (22/12/2026)
     var o = GP.clean(Object.assign({ lang: vi ? 'vi' : 'en' }, store.get('opts', {}) || {}));
     var cells = Object.assign({}, GP.CELL, store.get('cells', {}) || {});
+    if (o.cell > 0 && store.get('opts', {}).cell) { cells[o.kind] = o.cell; store.set('cells', cells); }   // a link carries the size of its kind
     o.cell = cells[o.kind]; o.lang = vi ? 'vi' : 'en';
     function opt(v, t, sel) { return '<option value="' + v + '"' + (sel ? ' selected' : '') + '>' + esc(t) + '</option>'; }
     function chk(id, t, on) { return '<label class="tl-check"><input type="checkbox" id="' + id + '"' + (on ? ' checked' : '') + '> ' + esc(t) + '</label>'; }
@@ -319,7 +321,7 @@ function paperUI(root, GP) {
       '</div>' +
       '<div class="gp-acts"><button type="button" class="btn btn-sm" id="gp-print">' + esc(S.print) + '</button><button type="button" class="btn btn-outline btn-sm" id="gp-pdf">' + esc(S.pdf) + '</button>' +
       '<button type="button" class="btn btn-outline btn-sm" id="gp-svg">' + esc(S.svg) + '</button><button type="button" class="btn btn-outline btn-sm" id="gp-png">' + esc(S.png) + '</button></div>' +
-      '<p class="tl-msg" id="gp-msg" role="status"></p></div>' +
+      '<p class="tl-msg" id="gp-msg" role="status"></p><div id="gp-saved"></div></div>' +
       '<div class="gp-view"><div class="gp-paper" id="gp-out" role="img" aria-label="' + esc(S.preview) + '"></div><p class="tl-help" id="gp-size"></p></div>' +
       '</div>';
     var $ = function (id) { return d.getElementById(id); }, doc = null;
@@ -346,7 +348,14 @@ function paperUI(root, GP) {
       $('gp-size').textContent = S.size(Math.round(doc.w * 10) / 10, Math.round(doc.h * 10) / 10);
       var keep = {}; Object.keys(o).forEach(function (k) { if (k !== 'cell' && k !== 'lang') keep[k] = o[k]; });
       store.set('opts', keep); store.set('cells', cells);
+      L.note('graph-paper-generator', label(keep));
     }
+    function label(x) { return S.kinds[GP.KINDS.indexOf(x.kind)] + ' · ' + String(x.paper || '').toUpperCase() + (x.title ? ' · ' + x.title : ''); }
+    function keepNow() { var keep = {}; Object.keys(o).forEach(function (k) { if (k !== 'cell' && k !== 'lang') keep[k] = o[k]; }); keep.cell = cells[o.kind]; return keep; }
+    /* "My papers": the kinds of paper this teacher uses, kept with a name; and a link to the same paper (22/12/2026) */
+    L.savedList($('gp-saved'), { store: store, key: 'saved', get: keepNow, name: label,
+      open: function (v) { var x = Object.assign({}, v); if (x.cell) { cells[x.kind] = x.cell; store.set('cells', cells); } delete x.cell; store.set('opts', x); root.location.reload(); } });
+    app.querySelector('.gp-acts').append(L.linkButton(keepNow, $('gp-msg')));
     app.addEventListener('input', function (e) { if (e.target.closest('.gp-set')) draw(true); });
     app.addEventListener('change', function (e) { if (e.target.closest('.gp-set')) draw(true); });
     $('gp-up').onclick = $('gp-side').onclick = function () { o.land = this.id === 'gp-side'; $('gp-up').setAttribute('aria-pressed', !o.land); $('gp-side').setAttribute('aria-pressed', o.land); draw(true); };

@@ -41,7 +41,7 @@ function pickerUI(root, P) {
       empty: 'Thêm tên học sinh vào danh sách ở trên để bắt đầu.', doneAll: 'Cả lớp đã được gọi. Bấm “Bắt đầu vòng mới” để gọi lại từ đầu.',
       tooMany: function (n) { return 'Vòng quay hiện tối đa ' + n + ' tên. Lớp đông hơn sẽ dùng cách Gọi nhanh.'; },
       hist: 'Lịch sử gọi tên', noHist: 'Chưa gọi em nào.', clearHist: 'Xoá lịch sử', clearSure: 'Bấm lần nữa để xoá', classH: 'Danh sách lớp',
-      keys: 'Phím tắt: <kbd>Space</kbd> hoặc <kbd>Enter</kbd> gọi tên · <kbd>F</kbd> toàn màn hình', hint: 'Bấm “Gọi tên” nhé!', picked: 'Đã gọi'
+      keys: 'Phím tắt: <kbd>Space</kbd> hoặc <kbd>Enter</kbd> gọi tên · <kbd>F</kbd> toàn màn hình', hint: 'Bấm “Gọi tên” nhé!', picked: 'Đã gọi', away: function (n) { return n + ' em vắng hôm nay'; }, note: function (c, n, l) { return c + ': còn ' + l + '/' + n + ' em chưa được gọi'; }
     } : {
       wheel: '🎡 Wheel', simple: '⚡ Quick pick', mode: 'How to pick', count: 'Students each time', noRep: 'Do not pick the same student twice', sound: 'Sound',
       pick: '🎯 Pick a name', pickN: function (k) { return '🎯 Pick ' + k + ' students'; }, spinning: 'Spinning…', restore: '↺ Start a new round',
@@ -49,7 +49,7 @@ function pickerUI(root, P) {
       empty: 'Add your students’ names to the list above to start.', doneAll: 'Everyone has been picked. Press “Start a new round” to begin again.',
       tooMany: function (n) { return 'The wheel shows up to ' + n + ' names. Bigger classes use Quick pick.'; },
       hist: 'Picked so far', noHist: 'Nobody picked yet.', clearHist: 'Clear the history', clearSure: 'Press again to clear', classH: 'Class list',
-      keys: 'Shortcuts: <kbd>Space</kbd> or <kbd>Enter</kbd> to pick · <kbd>F</kbd> full screen', hint: 'Press “Pick a name”!', picked: 'Picked'
+      keys: 'Shortcuts: <kbd>Space</kbd> or <kbd>Enter</kbd> to pick · <kbd>F</kbd> full screen', hint: 'Press “Pick a name”!', picked: 'Picked', away: function (n) { return n + ' away today'; }, note: function (c, n, l) { return c + ': ' + l + ' of ' + n + ' not picked yet'; }
     };
     var COLORS = ['#FFD43B', '#FDBA74', '#86EFAC', '#A5B4FC', '#F9A8D4', '#67E8F9', '#FCA5A5', '#C4B5FD', '#BEF264', '#FDE68A'];
     var esc = L.esc, $ = function (s) { return L.$(s, app); }, store = ctx.store;
@@ -87,7 +87,8 @@ function pickerUI(root, P) {
     noRep.checked = opt.noRep; sound.checked = opt.sound; kIn.value = opt.k;
 
     function names() { return cls ? cls.names : []; }
-    function hat() { return opt.noRep ? P.pool(names(), picked) : names().slice(); }
+    function here() { return cls ? L.classes.present(cls) : []; }   // minus the students ticked as away today
+    function hat() { return opt.noRep ? P.pool(here(), picked) : here().slice(); }
     function mode() { return opt.mode === 'wheel' && hat().length <= P.WHEEL_MAX ? 'wheel' : 'simple'; }
     function k() { return mode() === 'wheel' ? 1 : Math.max(1, Math.min(50, Math.floor(+kIn.value || 1), hat().length || 1)); }
     function loadClass(c) {
@@ -96,9 +97,10 @@ function pickerUI(root, P) {
       hist = store.get('hist:' + c.id, []);
       if (!Array.isArray(hist)) hist = [];
       result.textContent = ''; result.classList.remove('many');
+      L.note('random-name-picker', c.names.length ? S.note(c.name, c.names.length, P.pool(c.names, picked).length) : '');
       drawWheel(); draw();
     }
-    function saveClass() { if (!cls) return; store.set('picked:' + cls.id, picked); store.set('hist:' + cls.id, hist.slice(0, 200)); }
+    function saveClass() { if (!cls) return; store.set('picked:' + cls.id, picked); store.set('hist:' + cls.id, hist.slice(0, 200)); L.note('random-name-picker', cls.names.length ? S.note(cls.name, cls.names.length, P.pool(cls.names, picked).length) : ''); }
 
     /* the wheel: one slice per name still in the hat, first slice at the top, clockwise */
     function drawWheel() {
@@ -124,12 +126,12 @@ function pickerUI(root, P) {
     }
 
     function draw() {
-      var all = names().length, left = hat().length, m = mode();
+      var all = here().length, left = hat().length, m = mode(), away = names().length - all;
       wheel.hidden = m !== 'wheel'; simple.hidden = m !== 'simple' || (!busy && !!result.textContent.trim());   // quick pick: the box holds the hint and the shuffle, then the names take its place
       L.$$('[data-mode]', app).forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-mode') === opt.mode ? 'true' : 'false'); });
       $('.np-k').hidden = opt.mode === 'wheel' && m === 'wheel';
       note.hidden = !(opt.mode === 'wheel' && m === 'simple'); note.textContent = S.tooMany(P.WHEEL_MAX);
-      sub.textContent = !all ? S.empty : opt.noRep ? (left ? S.left(left, all) : S.doneAll) : S.all(all);
+      sub.textContent = (!all ? S.empty : opt.noRep ? (left ? S.left(left, all) : S.doneAll) : S.all(all)) + (away > 0 ? ' · ' + S.away(away) : '');
       pickBtn.textContent = busy ? S.spinning : k() > 1 ? S.pickN(k()) : S.pick;
       pickBtn.disabled = busy || !left;
       restoreBtn.hidden = !(opt.noRep && picked.length);

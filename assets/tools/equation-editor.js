@@ -43,6 +43,7 @@
       field: 'Công thức', kb: '⌨ Bàn phím toán', code: 'Mã LaTeX (sửa trực tiếp được)', tpl: 'Mẫu nhanh', copyTex: '📋 Chép LaTeX', copyMml: '📋 Chép MathML',
       svg: '📐 Tải SVG', png: '🖼 Tải PNG', copyPng: '📋 Chép ảnh', size: 'Cỡ chữ', color: 'Màu chữ', bg: 'Nền', transparent: 'Trong suốt', prev: 'Ảnh sẽ lưu',
       hist: 'Công thức gần đây', noHist: 'Chưa có công thức nào. Mỗi lần bạn chép hoặc lưu ảnh, công thức được giữ lại ở đây.', clear: 'Xoá danh sách', sure: 'Bấm lần nữa để xoá',
+      pins: 'Công thức ghim', pin: 'Ghim công thức này', unpin: 'Bỏ ghim', pinHelp: 'Bấm ☆ cạnh một công thức gần đây để ghim lại. Công thức ghim không mất khi xoá danh sách.',
       loading: 'Đang tải bộ gõ công thức…', fail: 'Chưa tải được bộ gõ công thức. Kiểm tra mạng rồi tải lại trang.', making: 'Đang tạo ảnh…', noPic: 'Chưa tạo được ảnh cho công thức này.',
       done: 'Đã lưu ảnh.', copiedPng: 'Đã chép ảnh, dán (Ctrl+V) vào Word, PowerPoint hay Zalo.', noClip: 'Trình duyệt này chưa cho chép ảnh; hãy dùng Tải PNG.',
       word: 'Dán vào Word: chép MathML rồi dán (Ctrl+V) là được công thức sửa được; hoặc chèn ảnh SVG để in sắc nét.', empty: 'Hãy gõ một công thức trước.'
@@ -50,6 +51,7 @@
       field: 'Formula', kb: '⌨ Maths keyboard', code: 'LaTeX code (you can edit it here)', tpl: 'Quick templates', copyTex: '📋 Copy LaTeX', copyMml: '📋 Copy MathML',
       svg: '📐 Download SVG', png: '🖼 Download PNG', copyPng: '📋 Copy picture', size: 'Text size', color: 'Text colour', bg: 'Background', transparent: 'Transparent', prev: 'Picture to save',
       hist: 'Recent formulas', noHist: 'No formulas yet. Each time you copy or save a picture, the formula is kept here.', clear: 'Clear the list', sure: 'Press again to clear',
+      pins: 'Pinned formulas', pin: 'Pin this formula', unpin: 'Unpin', pinHelp: 'Press ☆ next to a recent formula to pin it. Pinned formulas stay when you clear the list.',
       loading: 'Loading the formula editor…', fail: 'The formula editor could not load. Check the connection and reload the page.', making: 'Making the picture…', noPic: 'Could not make a picture of this formula.',
       done: 'Picture saved.', copiedPng: 'Picture copied: paste it (Ctrl+V) into Word, PowerPoint or a chat.', noClip: 'This browser cannot copy pictures yet; use Download PNG.',
       word: 'Into Word: copy MathML and paste (Ctrl+V) to get an editable equation, or insert the SVG picture for sharp printing.', empty: 'Type a formula first.'
@@ -80,11 +82,13 @@
       '    <div class="ee-prev" aria-live="polite"></div>' +
       '    <div class="tl-row" style="margin-top:10px"><button type="button" class="btn btn-sm ee-png">' + esc(S.png) + '</button><button type="button" class="btn btn-outline btn-sm ee-svg">' + esc(S.svg) + '</button><button type="button" class="btn btn-outline btn-sm ee-cpng">' + esc(S.copyPng) + '</button><span class="tl-msg ee-pmsg" aria-live="polite"></span></div>' +
       '  </div>' +
+      '  <div class="tl-panel ee-pins"><h2>⭐ ' + esc(S.pins) + '</h2><p class="tl-help ee-nopins">' + esc(S.pinHelp) + '</p><ol></ol></div>' +
       '  <div class="tl-panel ee-hist"><h2>🕘 ' + esc(S.hist) + '</h2><p class="tl-help ee-nohist">' + esc(S.noHist) + '</p><ol></ol><p><button type="button" class="btn btn-outline btn-sm ee-clear">' + esc(S.clear) + '</button></p></div>' +
       '</div>';
 
     var $ = function (s) { return L.$(s, app); };
     var code = $('#ee-code'), prev = $('.ee-prev'), msg = $('.ee-msg'), pmsg = $('.ee-pmsg'), mf = null;
+    msg.before(L.linkButton(function () { var t = latex(); return t ? { t: t } : null; }, msg));
     var opt = { size: store.get('size', '32'), color: store.get('color', '#1f2937'), bg: store.get('bg', '#ffffff'), tr: store.get('tr', true) !== false };
     $('.ee-size').value = opt.size; $('.ee-color').value = opt.color; $('.ee-bgc').value = opt.bg; $('.ee-tr').checked = opt.tr;
     var hist = store.get('hist', []);
@@ -97,8 +101,14 @@
       hist = [t].concat(hist.filter(function (h) { return h !== t; })).slice(0, 30);
       store.set('hist', hist); drawHist();
     }
+    /* pinned formulas (22/12/2026): the few a teacher types again and again, kept apart from the recent list */
+    var pins = store.get('pins', []); if (!Array.isArray(pins)) pins = [];
+    function short(h) { return esc(h.length > 90 ? h.slice(0, 88) + '…' : h); }
     function drawHist() {
-      $('.ee-hist ol').innerHTML = hist.map(function (h, i) { return '<li><button type="button" data-h="' + i + '" title="' + esc(h) + '">' + esc(h.length > 90 ? h.slice(0, 88) + '…' : h) + '</button></li>'; }).join('');
+      $('.ee-pins ol').innerHTML = pins.map(function (h, i) { return '<li><button type="button" data-p="' + i + '" title="' + esc(h) + '">' + short(h) + '</button><button type="button" class="ee-unpin" data-u="' + i + '" aria-label="' + esc(S.unpin) + '">✕</button></li>'; }).join('');
+      $('.ee-nopins').hidden = pins.length > 0;
+      $('.ee-hist ol').innerHTML = hist.map(function (h, i) { var on = pins.indexOf(h) >= 0; return '<li><button type="button" data-h="' + i + '" title="' + esc(h) + '">' + short(h) + '</button><button type="button" class="ee-pin" data-pin="' + i + '" aria-pressed="' + on + '" aria-label="' + esc(on ? S.unpin : S.pin) + '">' + (on ? '★' : '☆') + '</button></li>'; }).join('');
+      L.note('equation-editor', pins[0] || hist[0] || '');
       $('.ee-nohist').hidden = hist.length > 0; $('.ee-clear').hidden = !hist.length;
     }
 
@@ -171,10 +181,22 @@
     $('.ee-color').addEventListener('input', function (e) { opt.color = e.target.value; store.set('color', opt.color); picture(); });
     $('.ee-bgc').addEventListener('input', function (e) { opt.bg = e.target.value; store.set('bg', opt.bg); if (!opt.tr) picture(); });
     $('.ee-tr').addEventListener('change', function (e) { opt.tr = e.target.checked; store.set('tr', opt.tr); picture(); });
-    $('.ee-hist ol').addEventListener('click', function (e) { var b = e.target.closest('[data-h]'); if (!b) return; var t = hist[+b.getAttribute('data-h')]; if (mf) mf.setValue(t); code.value = t; picture(); });
+    function use(t) { if (mf) mf.setValue(t); code.value = t; picture(); store.set('last', t); }
+    $('.ee-hist ol').addEventListener('click', function (e) {
+      var p = e.target.closest('[data-pin]');
+      if (p) { var h = hist[+p.getAttribute('data-pin')]; pins = pins.indexOf(h) >= 0 ? pins.filter(function (x) { return x !== h; }) : [h].concat(pins).slice(0, 20); store.set('pins', pins); drawHist(); return; }
+      var b = e.target.closest('[data-h]'); if (!b) return; use(hist[+b.getAttribute('data-h')]);
+    });
+    $('.ee-pins ol').addEventListener('click', function (e) {
+      var u = e.target.closest('[data-u]');
+      if (u) { pins.splice(+u.getAttribute('data-u'), 1); store.set('pins', pins); drawHist(); return; }
+      var b = e.target.closest('[data-p]'); if (b) use(pins[+b.getAttribute('data-p')]);
+    });
     L.confirmButton($('.ee-clear'), S.sure, function () { hist = []; store.set('hist', hist); drawHist(); });
     drawHist();
 
+    var lk = L.linked();   // a "#s=…" link opens this formula (22/12/2026)
+    if (lk && typeof lk.t === 'string' && lk.t.length <= 2000) { store.set('last', lk.t); try { root.history.replaceState(null, '', root.location.pathname + root.location.search); } catch (e) {} }
     var first = store.get('last', '') || START;
     code.value = first;
     picture();
