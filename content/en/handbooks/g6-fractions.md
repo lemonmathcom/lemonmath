@@ -213,7 +213,7 @@ These slips catch a lot of people, even after they have learned the rules. Readi
 
 **Why?** A fraction is also a division, and there is no way to split something into $0$ parts.
 
-**Try this instead.** Keep the denominator away from $0$. The numerator, on the other hand, can be $0$, because taking none of the parts still makes sense, for example $\dfrac{0}{3}=0$.
+**Try this instead.** Keep the denominator away from $0$. The numerator can be $0$, though, because taking none of the parts still makes sense: $\dfrac{0}{3}=0$.
 :::
 
 :::warning
@@ -510,4 +510,4 @@ If you get stuck, follow the link for the step you want to revisit. These lesson
 - [Multiplying and dividing fractions](lesson:g6-multiply-divide-fractions)
 - [Two key problems with fractions](lesson:two-fraction-problems)
 
-Once you can work through the examples on your own, try the [chapter review test](review:g6-fractions), or choose a level below for more practice. Before a test, one sentence is enough to carry with you: to add, subtract or compare, use a common denominator; to multiply or divide, you do not need one.
+Once you can work through the examples on your own, try the [chapter review test](review:g6-fractions), or choose a level below for more practice. Before a test, carry just one sentence with you: fractions need a common denominator for adding, subtracting and comparing, but not for multiplying or dividing.
