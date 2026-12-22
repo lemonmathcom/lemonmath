@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53402,
+  "questionCount": 53413,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -63961,6 +63961,21 @@
     "127ae62f6728c42367f7815e": {"source":"[[LM0]]Tập hợp nào sau đây chỉ gồm số nguyên tố?[[LM1]]\n","en":"[[LM0]]Which set contains only prime numbers?[[LM1]]\n"},
     "fc7d43e2e1c3f85c9ccbc6ad": {"source":"[[LM0]]Các số [[LM1]] đều là số nguyên tố (chỉ có [[LM2]] ước là [[LMONE3]] và chính nó).[[LM4]]\n","en":"[[LM0]]The numbers [[LM1]] are all prime. Each has exactly [[LM2]] positive divisors, namely [[LMONE3]] and itself.[[LM4]]\n"},
     "214575e8e863330376ea58c0": {"source":"[[LM0]]Trên tập hợp số nguyên [[LM1]], các ước của [[LM2]] là[[LM3]]\n","en":"[[LM0]]In the set of integers [[LM1]], the divisors of [[LM2]] are[[LM3]]\n"},
-    "b7155a6110098b0101092197": {"source":"[[LM0]]Ước của [[LM1]] trong [[LM2]] gồm các ước nguyên dương và ước nguyên âm: [[LM3]].[[LM4]]\n","en":"[[LM0]]The divisors of [[LM1]] in [[LM2]] include both positive and negative integers. They are [[LM3]].[[LM4]]\n"}
+    "b7155a6110098b0101092197": {"source":"[[LM0]]Ước của [[LM1]] trong [[LM2]] gồm các ước nguyên dương và ước nguyên âm: [[LM3]].[[LM4]]\n","en":"[[LM0]]The divisors of [[LM1]] in [[LM2]] include both positive and negative integers. They are [[LM3]].[[LM4]]\n"},
+    "e5792978684365017cb1d81a": {"source":"Đề kiểm tra cuối học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Phương Đông","en":"Grade [[LM0]] Mathematics Final Exam, Semester II, School Year [[LM1]]–[[LM2]] – Phương Đông Lower Secondary School"},
+    "297055ac4425c9f5e8c6be19": {"source":"[[LM0]]Các số [[LM1]] tỉ lệ với [[LM2]] nên ta có dãy tỉ số bằng nhau [[LM3]].[[LM4]]\n","en":"[[LM0]]The numbers [[LM1]] are proportional to [[LM2]], so the ratios are equal and we have [[LM3]].[[LM4]]\n"},
+    "227c4da8985891cff0ab5421": {"source":"[[LM0]]Hệ số tự do là hạng tử không chứa biến, ở đây là [[LM1]].[[LM2]]\n","en":"[[LM0]]The constant term is the term without a variable. Here it is [[LM1]].[[LM2]]\n"},
+    "55286164a5797b250f5d05b8": {"source":"[[LM0]]Biểu thức nào sau đây là biểu thức số?[[LM1]]\n","en":"[[LM0]]Which of the following is a numerical expression?[[LM1]]\n"},
+    "270da82d45e635a87f84cb49": {"source":"[[LM0]]Tam giác [[LM1]] có [[LM2]]. Cạnh lớn nhất của tam giác [[LM3]] là[[LM4]]\n","en":"[[LM0]]In triangle [[LM1]], we have [[LM2]]. Which side of triangle [[LM3]] is the longest?[[LM4]]\n"},
+    "b0988b632278bdea81688b59": {"source":"[[LM0]]Cả a, b, c đều sai[[LM1]]\n","en":"[[LM0]]None of the above.[[LM1]]\n"},
+    "2965d66e7791eaefe1fd0053": {"source":"[[LM0]]Vì [[LM1]] là góc tù nên [[LM2]] là góc lớn nhất, do đó cạnh đối diện [[LM3]] là cạnh lớn nhất.[[LM4]]\n","en":"[[LM0]]Since [[LM1]] is obtuse, [[LM2]] is the largest angle. The opposite side [[LM3]] is therefore the longest.[[LM4]]\n"},
+    "432ca336a900ebafc01c94a8": {"source":"[[LM0]]Phân tích đa thức [[LM1]] thành nhân tử ta được kết quả là[[LM2]]\n","en":"[[LM0]]Which expression is the factored form of [[LM1]]?[[LM2]]\n"},
+    "ec4759b65382c319d43daddc": {"source":"[[LM0]]Kết quả sau khi thu gọn của đơn thức: [[LM1]] là[[LM2]]\n","en":"[[LM0]]Which monomial is equivalent to [[LM1]]?[[LM2]]\n"},
+    "5e42734fc6bfba0f9c481729": {"source":"[[LM0]]Cho hình thang cân [[LM1]] có [[LM2]] và [[LM3]]. Khi đó [[LM4]] bằng[[LM5]]\n","en":"[[LM0]]In isosceles trapezoid [[LM1]], we have [[LM2]] and [[LM3]]. What is the measure of [[LM4]]?[[LM5]]\n"},
+    "12145ff2aa65c3b3529b836d": {"source":"[[LM0]]Hai góc kề đáy [[LM1]] bằng nhau nên [[LM2]].[[LM3]]\n","en":"[[LM0]]The angles adjacent to base [[LM1]] are equal, so [[LM2]].[[LM3]]\n"},
+    "737991e78e24b7aaf569f972": {"source":"[[LM0]]Kết quả rút gọn biểu thức [[LM1]] bằng[[LM2]]\n","en":"[[LM0]]Which expression is equal to [[LM1]] in simplest form?[[LM2]]\n"},
+    "03c874b75ef14046f2c7e1b3": {"source":"[[LM0]]Hai lập phương cộng lại bằng [[LM1]], nên [[LM2]].[[LM3]]\n","en":"[[LM0]]The sum of the two cubes is [[LM1]], so [[LM2]].[[LM3]]\n"},
+    "92a520f3f411256af3d664d5": {"source":"[[LM0]]Cho [[LM1]], phân giác [[LM2]] ([[LM3]]), biết: [[LM4]], [[LM5]], [[LM6]]. Độ dài đoạn thẳng [[LM7]] bằng:[[LM8]]\n","en":"[[LM0]]In [[LM1]], the angle bisector is [[LM2]] ([[LM3]]). Given [[LM4]], [[LM5]] and [[LM6]], find the length of [[LM7]].[[LM8]]\n"},
+    "1df35f0c751e8de8f783f839": {"source":"[[LM0]]Theo tính chất đường phân giác, [[LM1]] nên [[LM2]].[[LM3]]\n","en":"[[LM0]]By the angle bisector theorem, [[LM1]], so [[LM2]].[[LM3]]\n"}
   }
 }
