@@ -231,6 +231,8 @@ So the three parts are $390$, $260$ and $130$. The part for the smallest number 
 - Sharing in direct proportion uses a chain of equal ratios; sharing in inverse proportion to some numbers means sharing in direct proportion to their reciprocals.
 - Real problems: decide the kind of relationship first, then calculate, and state the assumption that the rate or price stays the same.
 
+Before setting up a proportion, simply ask whether one quantity rises or falls when the other rises. That small question tells you whether the relationship is direct or inverse.
+
 ## Practice
 
 **A question to start with.** When one quantity doubles, what happens to the other?

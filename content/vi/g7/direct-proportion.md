@@ -231,6 +231,8 @@ Vậy ba phần là $390$, $260$ và $130$. Phần ứng với số nhỏ nhất
 - Chia theo tỉ lệ thuận thì dùng dãy tỉ số bằng nhau; chia theo tỉ lệ nghịch với các số thì chia theo tỉ lệ thuận với các số nghịch đảo.
 - Bài toán thực tế: xác định kiểu liên hệ trước, rồi mới tính, và nhớ nêu điều kiện năng suất hoặc giá không đổi.
 
+Trước khi lập tỉ lệ, bạn chỉ cần tự hỏi khi một đại lượng tăng thì đại lượng kia tăng theo hay giảm đi. Câu hỏi nhỏ ấy giúp bạn chọn đúng giữa tỉ lệ thuận và tỉ lệ nghịch.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi một đại lượng tăng gấp đôi, đại lượng kia thay đổi thế nào?

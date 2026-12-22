@@ -208,6 +208,8 @@ The formula has linear form. However, only $0\le t\le15$ makes sense here, so th
 - In a real situation, check the restrictions on the variable before choosing the relevant part of the graph.
 Back to the bicycle: the hire cost by the hour is a linear function, so its points lie on a straight line, and two points are enough to draw it. Remember just that: two distinct points are enough. A few practice questions will help it stay with you.
 
+The graph of a linear function is a straight line, so two points are all you need to draw it. The points where it crosses the axes are usually the easiest to find.
+
 ## Practice
 
 Try each exercise before opening the solution. A mistake made here teaches you more than a solution read too soon.

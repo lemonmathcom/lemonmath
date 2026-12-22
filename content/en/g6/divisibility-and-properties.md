@@ -140,6 +140,8 @@ Using the three digits $0$, $3$, $5$, each once, form the three-digit numbers th
 - Divisible by $2$: last digit $0$, $2$, $4$, $6$, $8$. Divisible by $5$: last digit $0$ or $5$.
 - Divisible by $3$ (or $9$): the sum of the digits is divisible by $3$ (or $9$).
 
+Divisibility tests let you answer quickly without actually dividing, which really helps with large numbers. With these properties in hand, the lessons on factors and multiples ahead will feel much lighter.
+
 ## Practice
 
 **A question to start with.** Once you find a divisor, what other divisor comes with it?

@@ -160,6 +160,8 @@ So the population grows by $2\%$ per year.
 - Growth: after two years a quantity is multiplied by $(1+r)^2$.
 Back to the tree-planting team: once we write the link between trees, days and the total correctly, the equation answers for us. One thing to remember: never skip the check against the condition.
 
+Solving a problem with an equation always takes three steps: set up, solve and check. The checking step is short, but it removes solutions that do not fit the real situation.
+
 ## Practice
 
 **A question to start with.** How far apart are consecutive even numbers?

@@ -256,6 +256,8 @@ Vậy $\widehat{mOn}=90^\circ$.
 - Tia $Oz$ là phân giác của $\widehat{xOy}$ khi $Oz$ nằm giữa $Ox$, $Oy$ và $\widehat{xOz}=\widehat{zOy}=\dfrac12\widehat{xOy}$.
 - Hai tia phân giác của hai góc kề bù vuông góc với nhau.
 
+Những cặp góc đặc biệt như kề bù hay đối đỉnh là viên gạch đầu tiên của mọi lập luận hình học. Mỗi khi nhìn một hình vẽ, bạn thử tìm xem có cặp góc nào như vậy không nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Những tia nào là hai tia đối nhau?

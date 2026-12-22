@@ -220,6 +220,8 @@ So the angles of the frame are $65^\circ$, $115^\circ$, $65^\circ$, $115^\circ$ 
 - Tests: opposite sides parallel; opposite sides equal; two opposite sides parallel and equal; opposite angles equal; diagonals that bisect each other.
 - The perimeter of a parallelogram is $2$ times the sum of two adjacent sides.
 
+A parallelogram has equal and parallel opposite sides, equal opposite angles and diagonals that bisect each other. Any one of these signs is enough to show that a quadrilateral is a parallelogram.
+
 ## Practice
 
 **A question to start with.** How do opposite side lengths compare in a parallelogram?

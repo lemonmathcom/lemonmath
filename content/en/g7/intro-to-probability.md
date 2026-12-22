@@ -174,6 +174,8 @@ So the probability of choosing a number divisible by $10$ is $\dfrac{1}{10}$.
 - To use the formula, the outcomes must be equally likely. When choosing marbles, treat each marble as one outcome.
 Back to the opening question: the chance of a red marble is no longer just "likely" or "unlikely". It is a definite number, found by counting the possible outcomes, counting the favourable ones, and dividing. Try a few practice questions to get used to the counting.
 
+Probability measures how likely an event is with a number between zero and one. Compare ratios rather than raw counts, because that is where many people go wrong.
+
 ## Practice
 
 **A question to start with.** Which scores are possible on one roll?

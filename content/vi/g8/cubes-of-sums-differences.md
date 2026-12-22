@@ -203,6 +203,8 @@ Vậy thể tích tăng thêm là $3x^2+3x+1$ (cm³), và bằng $331$ cm³ khi 
 - $a^3-b^3=(a-b)(a^2+ab+b^2)$.
 - Chú ý $(2x)^3=8x^3$ và dấu của hạng tử giữa trong nhân tử thứ hai.
 
+Các hằng đẳng thức lập phương dài hơn bình phương, nên bạn hãy để ý dấu của từng hạng tử. Thử khai triển lại một lần bằng phép nhân sẽ giúp bạn nhớ chúng bền hơn học thuộc.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong lập phương của một tổng, có mấy số hạng trước khi thu gọn?

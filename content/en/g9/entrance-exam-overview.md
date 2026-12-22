@@ -180,6 +180,8 @@ So a) the equation has the roots $x=2$ and $x=\dfrac12$; b) the system has the s
 - Revision plan: set aside hours for mock papers, then share the topic hours in proportion to the marks. After each mock paper, record and fix each type of mistake.
 - Present all the steps, state the conditions, compare the roots with them and write a conclusion.
 
+Knowing the structure of the exam and where you stand helps you revise with direction rather than at random. A little steady work each week, plus a mistakes notebook, will take you further than late nights.
+
 ## Practice
 
 **A question to start with.** Which words in the question identify the type of problem?

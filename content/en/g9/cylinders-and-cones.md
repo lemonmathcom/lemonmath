@@ -235,6 +235,8 @@ So about $1571$ cm² of leaf is needed for one layer, and the flat sector has an
 - A cone and a cylinder with the same base and height: $V_{\text{cone}}=\dfrac13V_{\text{cylinder}}$.
 Back to the opening questions: the tank, the hat and the sand pile can all be worked out with these formulae, as long as we remember what the radius, the height and the slant height are. A few practice problems will make them familiar.
 
+Cylinders and cones are both made by rotating a flat shape about an axis. Identifying the base radius and the height comes first; the rest is choosing the right formula.
+
 ## Practice
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.

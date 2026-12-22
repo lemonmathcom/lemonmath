@@ -188,6 +188,8 @@ So the car is about $85.8$ m from the foot of the building.
 - Angles of elevation and depression are measured from the horizontal; remember to add the height of the eyes when measuring the height of an object.
 - Keep many digits during the calculation and round only the final result.
 
+The relations in a right-angled triangle let us measure the height of a building or the width of a river without touching it. A sketch showing every known angle and side is always the first step.
+
 ## Practice
 
 **A question to start with.** Which side lies opposite the right angle?

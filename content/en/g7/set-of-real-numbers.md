@@ -218,6 +218,8 @@ So the $5.6$ m strip is too short and the $5.7$ m strip is enough.
 - The opposite of $x$ is $-x$; opposites are the same distance from $O$.
 - To compare: use decimal digits, position on the number line, or squaring when there are roots ($0\le a<b\Rightarrow\sqrt a<\sqrt b$).
 
+Real numbers fill the whole number line, including rationals and irrationals such as the square root of two. That means every comparison and ordering can be done on one single line.
+
 ## Practice
 
 **A question to start with.** Look at the symbol to the left of each box. Does it represent an element or a whole set?

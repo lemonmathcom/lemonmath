@@ -141,6 +141,8 @@ Vậy không có lí do thuyết phục để cho rằng xúc xắc của Nam kh
 - Dự đoán: số lần $E$ xảy ra khoảng $n\cdot p$ trong $n$ lần thử.
 - Ước lượng: dùng xác suất thực nghiệm (với nhiều lần thử) để ước lượng xác suất hoặc một số lượng chưa biết.
 
+Xác suất thực nghiệm đến gần xác suất lí thuyết khi số lần thử càng lớn. Vì vậy, trước khi dùng một con số từ thực nghiệm để dự đoán, bạn hãy để ý xem nó dựa trên bao nhiêu lần thử.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mẫu số của tần suất thực nghiệm đếm những lượt nào?

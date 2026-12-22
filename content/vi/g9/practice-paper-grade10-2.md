@@ -94,6 +94,8 @@ Vậy bạn đó được $6{,}0$ điểm và nên ưu tiên ôn hình học (b�
 - Một lỗi tính nhầm ở giữa bài có thể làm mất cả các điểm của các bước sau; chấm theo barem sẽ thấy rõ điều này.
 - Ghi sổ lỗi theo bài và theo nguyên nhân, ôn trước nhóm lỗi mất nhiều điểm nhất.
 
+Sau đề thứ hai, bạn đã bắt đầu thấy những lỗi nào hay lặp lại. Dành thời gian sửa đúng những lỗi ấy thường giúp ích nhiều hơn làm thêm một đề mới.
+
 ## Luyện tập
 
 Dưới đây là **đề số 2**. Đặt đồng hồ $120$ phút, làm đề rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi; các bài còn lại nói về chấm điểm và lập kế hoạch sau khi làm đề.

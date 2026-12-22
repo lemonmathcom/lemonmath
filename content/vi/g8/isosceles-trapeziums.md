@@ -206,6 +206,8 @@ Vậy mỗi bờ dài khoảng $3{,}61$ m (hai bờ bằng nhau) và cần lát 
 - Hình thang có hai đường chéo bằng nhau là hình thang cân.
 - Muốn tính chiều cao, kẻ hai đường cao rồi dùng định lí Pythagore.
 
+Hình thang cân có hai góc kề một đáy bằng nhau và hai đường chéo bằng nhau, hai dấu hiệu rất hay dùng. Khi chứng minh, bạn chỉ cần chọn dấu hiệu nào dễ thấy nhất trên hình vẽ.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai góc nào nằm cùng phía của một cạnh bên giữa hai đáy song song?

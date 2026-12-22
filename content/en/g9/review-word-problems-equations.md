@@ -137,6 +137,8 @@ So the listed prices are $200$ thousand dong and $700$ thousand dong. Check: $0.
 - Percentages: an increase of $p\%$ multiplies by $\left(1+\dfrac p{100}\right)$; a decrease of $p\%$ multiplies by $\left(1-\dfrac p{100}\right)$.
 - Always use consistent units, check the roots and write the conclusion with its unit.
 
+Every problem solved with equations or simultaneous equations depends on choosing the unknowns well and stating the right conditions. After solving, check the answer against reality, because a car cannot travel at a negative speed.
+
 ## Practice
 
 **A question to start with.** Which two dimensions add up to half the perimeter?

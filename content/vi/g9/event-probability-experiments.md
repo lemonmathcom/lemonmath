@@ -143,6 +143,8 @@ Vậy xác suất khách trúng ít nhất một phần thưởng là $\dfrac{7}
 - Với "ít nhất một", có thể đếm các kết quả không thuận lợi rồi lấy $n$ trừ đi.
 Quay lại câu hỏi đầu bài: Nam sai vì đã đếm hai lần cùng một kết quả. Liệt kê rồi đếm cẩn thận là cách để không rơi vào bẫy ấy. Bạn hãy thử tự lập bảng các kết quả khi làm bài luyện tập.
 
+Khi các kết quả đồng khả năng, xác suất bằng số kết quả thuận lợi chia cho số phần tử của không gian mẫu. Liệt kê cẩn thận bằng bảng hay sơ đồ cây là bước quyết định để đếm không sót.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Có bao nhiêu kết quả đồng khả năng khi gieo một lần?

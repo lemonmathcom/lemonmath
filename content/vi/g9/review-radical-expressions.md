@@ -182,6 +182,8 @@ Vậy cạnh $6\sqrt2\approx8{,}5$ dm, đường chéo $12$ dm, chu vi $24\sqrt2
 - Trong đề thi: rút gọn trước, rồi thay giá trị hoặc giải phương trình, và nhớ đối chiếu điều kiện.
 - Đường chéo của hình vuông cạnh $a$ là $a\sqrt2$.
 
+Rút gọn biểu thức chứa căn thường bắt đầu bằng việc đưa thừa số ra ngoài dấu căn để các căn trở nên đồng dạng. Với biểu thức có chứa biến, bạn nhớ nêu điều kiện xác định trước khi biến đổi.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mỗi số dưới căn có thừa số chính phương nào lớn nhất?

@@ -290,6 +290,8 @@ So the two crossbars are parallel.
 - A proof must work for every case; measuring a few figures is not enough.
 - One counterexample is enough to refute a false statement.
 
+Proving a theorem means moving from what is known to what you want to show, with a reason for every step. Writing the hypothesis and conclusion clearly before you start is a habit that helps enormously.
+
 ## Practice
 
 **A question to start with.** Which part of the theorem follows the word “if”?

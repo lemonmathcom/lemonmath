@@ -170,6 +170,8 @@ So the top of the ladder is $4$ m high, and if the foot is pulled out another $1
 - The diagonal of a rectangle with sides $a$, $b$ is $\sqrt{a^2+b^2}$; the diagonal of a square of side $a$ is $a\sqrt2$.
 - Familiar Pythagorean triples: $(3,4,5)$, $(5,12,13)$, $(8,15,17)$, $(7,24,25)$.
 
+Pythagoras' theorem gives one side of a right-angled triangle from the other two, and its converse lets you recognise a right angle. It is one of the theorems you will use most in the years ahead.
+
 ## Practice
 
 **A question to start with.** The sum of the squares of the legs gives the square of which side?

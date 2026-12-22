@@ -158,6 +158,8 @@ Many people slip here, so once you have listed the outcomes, check them again ag
 - Number of elements $=$ (branches at step 1) $\times$ (branches at step 2).
 Back to An and Binh's game: once we list the outcomes correctly and completely, Binh turns out to have been mistaken. Whenever you meet a new experiment, draw the tree or the table before you count, and then try the practice exercises to make it familiar.
 
+The sample space lists every possible outcome of an experiment, and it is the foundation of every probability calculation. For a two-stage experiment, a two-way table helps you list them all without missing any.
+
 ## Practice
 
 **A question to start with.** What describes one outcome of the first experiment?

@@ -235,6 +235,8 @@ Vậy cần khoảng $1571$ cm² lá cho một lớp, và hình quạt trải ph
 - Nón và trụ cùng đáy, cùng chiều cao: $V_{\text{nón}}=\dfrac13V_{\text{trụ}}$.
 Quay lại các câu hỏi đầu bài: bồn nước, nón lá và đống cát đều tính được bằng những công thức này, miễn là ta nhớ bán kính, chiều cao và đường sinh là gì. Bạn hãy luyện tập vài bài để quen tay.
 
+Hình trụ và hình nón đều được tạo ra khi quay một hình phẳng quanh một trục. Nhận đúng bán kính đáy và chiều cao là bước đầu tiên, phần còn lại chỉ là chọn đúng công thức.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nếu trải mặt xung quanh hình trụ, chiều nào của hình chữ nhật bằng chu vi đáy?

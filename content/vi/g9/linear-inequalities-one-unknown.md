@@ -161,6 +161,8 @@ Số vở là số tự nhiên không vượt quá $12{,}5$, nên lớn nhất l
 - Bài thực tế: đối chiếu điều kiện (số tự nhiên…) rồi chọn đáp số.
 Vậy câu hỏi của Minh có lời đáp: bất phương trình cho ta biết mọi số vở có thể mua, và số lớn nhất trong đó chính là đáp số. Điều đáng nhớ nhất là đổi chiều khi nhân hoặc chia với số âm. Bạn hãy làm thêm vài bài để quen tay.
 
+Giải bất phương trình bậc nhất giống giải phương trình, chỉ khác ở một chỗ quan trọng. Khi nhân hay chia hai vế cho một số âm, bạn nhớ đổi chiều dấu bất đẳng thức.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Thay từng số vào, bạn cần so sánh hai giá trị nào?

@@ -169,6 +169,8 @@ Vậy diện tích tăng thêm là $7x+30$ (m²), và bằng $100$ m² khi $x=10
 - Chia đa thức cho đơn thức: chia từng hạng tử cho đơn thức đó rồi cộng các thương.
 - Cẩn thận với dấu âm và đừng bỏ sót hạng tử khi nhân hoặc chia.
 
+Nhân đa thức thực chất là nhân lần lượt từng hạng tử với nhau rồi thu gọn. Sắp xếp các hạng tử theo lũy thừa giảm dần trước khi gộp sẽ giúp bạn không bỏ sót hạng tử nào.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đơn thức ngoài ngoặc cần nhân với những hạng tử nào?

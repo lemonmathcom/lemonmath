@@ -143,6 +143,8 @@ So the probability that a customer wins at least one prize is $\dfrac{7}{10}$.
 - For "at least one", count the unfavourable outcomes and subtract from $n$.
 Back to the opening question: Nam went wrong by counting one outcome twice. Listing the outcomes and counting them with care is how we avoid that trap. Try making a table of outcomes as you work through the practice problems.
 
+When outcomes are equally likely, probability is favourable outcomes divided by the size of the sample space. Listing carefully with a table or tree diagram is what keeps the count complete.
+
 ## Practice
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.

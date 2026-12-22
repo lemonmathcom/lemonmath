@@ -146,6 +146,8 @@ Mảnh đất hình tam giác $ABC$ có $AB=12$ m, $AC=18$ m, $BC=20$ m. Lối �
 - Điểm $D$ nằm gần đỉnh có cạnh kề ngắn hơn; $D$ là trung điểm của $BC$ khi và chỉ khi $AB=AC$.
 - Có thể phối hợp với định lí Thalès và định lí Pythagore để giải bài toán nhiều bước.
 
+Đường phân giác chia cạnh đối diện thành hai đoạn tỉ lệ với hai cạnh kề, một tính chất rất hay dùng. Bạn nhớ viết đúng thứ tự các đoạn tương ứng, vì đảo ngược tỉ số là lỗi rất dễ gặp.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai đoạn trên cạnh đối diện tương ứng với hai cạnh nào kề góc được chia?

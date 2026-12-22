@@ -131,6 +131,8 @@ So the small wheel has radius $5$ cm and the large wheel has radius $10$ cm.
 - For a common chord: let $OH=x$ and write $AH^2$ in two ways.
 Back to the two masts: comparing the distance between the centres with the sum and the difference of the radii tells us whether the zones overlap, touch or stay apart. Remember to compare with both. Work through the practice problems to get used to each case.
 
+How two circles sit relative to each other depends on the distance between their centres compared with the sum and difference of their radii. The line joining the centres is an axis of symmetry, which shortens many proofs.
+
 ## Practice
 
 **A question to start with.** How does the distance between centres compare with the sum and absolute difference of the radii?

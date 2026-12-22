@@ -230,6 +230,8 @@ So the pool holds $375\,000$ litres and takes $15$ hours to fill.
 - For a triangular base remember $\dfrac12$; for a trapezium base remember $\dfrac{(a+b)\cdot h}{2}$.
 - $1$ litre $=1\ \text{dm}^3=1000\ \text{cm}^3$ and $1\ \text{m}^3=1000$ litres.
 
+With just three measurements you can work out the surface area and volume of many everyday objects. A quick sketch showing all three dimensions always helps you avoid mixing up edges.
+
 ## Practice
 
 **A question to start with.** Which measurement gives the height of the solid?

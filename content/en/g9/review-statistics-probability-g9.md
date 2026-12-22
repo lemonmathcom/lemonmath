@@ -196,6 +196,8 @@ So the experimental probability is $0.48$, close to the theoretical probability 
 - $P(\overline A)=1-P(A)$; for two trials, make a table of the pairs to count.
 - Experimental probability $=\dfrac{\text{number of times }A\text{ happens}}{\text{total number of trials}}$, close to the theoretical probability when the number of trials is large.
 
+This review brings statistics and probability together, two views of data that complement each other. Read each question carefully to see whether it asks for a frequency, a relative frequency or a probability.
+
 ## Practice
 
 **A question to start with.** What should all the frequencies add up to?

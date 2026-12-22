@@ -206,6 +206,8 @@ So each bank is about $3.61$ m long (the two banks are equal) and about $361$ mÂ
 - A trapezium with equal diagonals is an isosceles trapezium.
 - To find a height, draw the two heights and use Pythagoras' theorem.
 
+An isosceles trapezium has equal base angles and equal diagonals, two features you will use often. When proving, simply pick whichever feature is easiest to see in the diagram.
+
 ## Practice
 
 **A question to start with.** Which angles lie along the same leg between the parallel bases?

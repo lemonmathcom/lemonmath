@@ -214,6 +214,8 @@ Vậy lượng điện giảm khoảng $20{,}7\%$.
 - Trục đứng không bắt đầu từ $0$ làm sự chênh lệch trông lớn hơn thực tế.
 - Kết luận chỉ nên dựa vào những gì số liệu cho thấy.
 
+Một biểu đồ có thể kể những câu chuyện khác nhau tùy cách ta đọc thang chia và gốc trục. Trước khi kết luận, bạn hãy đọc tiêu đề, đơn vị và trục, rồi mới so sánh các con số.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cả hình tròn đại diện cho bao nhiêu học sinh?

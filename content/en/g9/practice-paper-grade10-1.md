@@ -97,6 +97,8 @@ So the student scores $6.5$ marks and should give priority to revising word prob
 - Check the solution back in the question to catch sign slips.
 - Mark with the marking guide and keep an error log by cause; revise first the group of mistakes that loses the most marks.
 
+Doing a practice paper to time gets you used to the rhythm of the exam room without the pressure of the real day. The most valuable thing after each paper is not the score but the mistakes you note down for next time.
+
 ## Practice
 
 Below is **paper 1**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and planning after the paper.

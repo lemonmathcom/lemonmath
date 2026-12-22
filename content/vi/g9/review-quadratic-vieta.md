@@ -175,6 +175,8 @@ Giả sử một mảnh đất hình chữ nhật có chiều dài hơn chiều 
 - Biết tổng $S$ và tích $P$ của hai số thì hai số là nghiệm của $X^2-SX+P=0$ (khi $S^2-4P\geq0$).
 - Trong bài toán thực tế, loại các nghiệm không phù hợp với điều kiện của đề.
 
+Định lí Viète cho phép tính tổng và tích các nghiệm mà không cần giải phương trình. Trước khi dùng, bạn nhớ kiểm tra phương trình có nghiệm, đó là bước nhiều bạn hay bỏ qua.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Có hai số nguyên nào có tích bằng số hạng tự do và tổng bằng hệ số bậc nhất không?

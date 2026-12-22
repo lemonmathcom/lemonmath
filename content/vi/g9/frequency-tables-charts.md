@@ -157,6 +157,8 @@ Vậy kế hoạch chia đều không hợp lí: nên nhập nhiều cỡ 39, 40
 - Tổng các dữ liệu: $x_1m_1+x_2m_2+\ldots+x_km_k$.
 Quay lại câu hỏi của cô chủ nhiệm: chỉ cần đếm và lập bảng, ba mươi con số lộn xộn đã cho ta biết bao nhiêu bạn ngủ đủ giấc. Điều cần nhớ là luôn cộng các tần số và so với cỡ mẫu.
 
+Bảng tần số gom một dãy số liệu dài thành vài dòng dễ nhìn, còn biểu đồ giúp ta thấy ngay giá trị nào xuất hiện nhiều nhất. Trước khi vẽ, bạn nhớ kiểm tra tổng các tần số có bằng cỡ mẫu không.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mỗi lần xuất hiện một giá trị, bạn đánh dấu ở hàng nào?

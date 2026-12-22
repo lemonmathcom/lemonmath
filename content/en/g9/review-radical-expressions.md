@@ -182,6 +182,8 @@ So the side is $6\sqrt2\approx8.5$ dm, the diagonal is $12$ dm and the perimeter
 - In exams: simplify first, then substitute a value or solve an equation, and remember to compare the answer with the condition.
 - The diagonal of a square of side $a$ is $a\sqrt2$.
 
+Simplifying radical expressions usually starts by taking factors outside the root so the radicals match. With variables involved, state the conditions before you begin.
+
 ## Practice
 
 **A question to start with.** What is the largest square factor of each radicand?

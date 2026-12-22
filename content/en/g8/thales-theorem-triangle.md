@@ -175,6 +175,8 @@ So $AE=9.6$ m and $EC=14.4$ m.
 - When forming ratios, use corresponding segments in the same unit.
 - To find a length, use the intercept theorem; to prove lines parallel, use its converse.
 
+The intercept theorem lets you measure hard-to-reach distances using ratios alone. When setting up a ratio, make sure the lengths are in the same unit first.
+
 ## Practice
 
 **A question to start with.** Which unit will you use for both lengths?

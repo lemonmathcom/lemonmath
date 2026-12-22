@@ -163,6 +163,8 @@ Vậy đường xích đạo dài khoảng $40\,030$ km và diện tích bề m�
 - Hình cầu bằng $\dfrac23$ hình trụ ngoại tiếp (cả thể tích lẫn diện tích toàn phần).
 Quay lại câu hỏi đầu bài: biết bán kính, ta tính được vỏ một quả bóng và lượng kim loại trong một viên bi. Điều đáng nhớ là hình cầu luôn nằm gọn trong hình trụ ngoại tiếp theo một tỉ lệ cố định. Bạn làm thêm vài bài luyện tập để quen tay nhé.
 
+Mọi công thức của hình cầu chỉ cần đến bán kính, nên bạn hãy tìm bán kính trước tiên. Mặt cắt của hình cầu luôn là hình tròn, và định lí Pythagore giúp tìm bán kính của nó.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đề cho bán kính hay đường kính của hình cầu?

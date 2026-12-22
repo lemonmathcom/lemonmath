@@ -179,6 +179,8 @@ Vậy Hà nhận $4$ triệu đồng, Hùng nhận $6$ triệu đồng, Lan nh�
 - Biết tổng thì dùng tổng, biết hiệu thì dùng hiệu, và tử với mẫu phải lấy cùng thứ tự.
 - Bài toán thực tế: đặt ẩn, lập dãy tỉ số, áp dụng tính chất rồi thử lại.
 
+Tỉ lệ thức và dãy tỉ số bằng nhau là công cụ để chia một tổng theo những phần tỉ lệ cho trước. Tính chất tích chéo là cách nhanh nhất để kiểm tra hai tỉ số có bằng nhau hay không.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai tích chéo có bằng nhau không?

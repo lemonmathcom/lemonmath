@@ -175,6 +175,8 @@ Vậy $AE=9{,}6$ m và $EC=14{,}4$ m.
 - Khi lập tỉ số phải lấy các đoạn thẳng tương ứng và cùng đơn vị đo.
 - Để tìm độ dài, dùng định lí Thalès; để chứng minh song song, dùng định lí Thalès đảo.
 
+Định lí Thalès cho phép đo những khoảng cách khó với tới chỉ bằng các tỉ số. Khi lập tỉ số, bạn nhớ đưa các đoạn thẳng về cùng một đơn vị đo trước.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bạn chọn đơn vị nào để so sánh hai độ dài?

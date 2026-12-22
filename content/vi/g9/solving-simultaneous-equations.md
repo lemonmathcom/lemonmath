@@ -140,6 +140,8 @@ Nhiều máy tính cầm tay có chương trình giải hệ hai phương trình
 - Gặp $0x=c$ với $c\neq0$: hệ vô nghiệm. Gặp $0x=0$: hệ có vô số nghiệm.
 Quay lại căng tin: chỉ cần làm một ẩn biến mất là ta tìm được giá của từng món. Điều đáng nhớ là mọi cách giải đều dẫn về một phương trình một ẩn. Bạn luyện tập thêm để chọn nhanh được cách thế hay cách cộng nhé.
 
+Phương pháp thế và phương pháp cộng đều nhằm đưa hệ về một phương trình một ẩn. Bạn chọn cách nào gọn hơn cho từng hệ, và nhớ thay nghiệm vào cả hai phương trình để kiểm tra.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Phương trình đầu đã biểu diễn ẩn nào theo ẩn còn lại?

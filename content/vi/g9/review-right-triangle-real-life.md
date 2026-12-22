@@ -188,6 +188,8 @@ Vậy xe cách chân toà nhà khoảng $85{,}8$ m.
 - Góc nâng và góc hạ được đo so với phương ngang; nhớ cộng chiều cao của mắt khi đo chiều cao vật.
 - Giữ nhiều chữ số khi tính, chỉ làm tròn ở kết quả cuối.
 
+Hệ thức lượng trong tam giác vuông giúp ta đo chiều cao tòa nhà hay bề rộng con sông mà không cần chạm tới. Một hình vẽ có ghi đủ góc và cạnh đã biết luôn là bước đầu tiên của lời giải.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cạnh nào đối diện đỉnh góc vuông?

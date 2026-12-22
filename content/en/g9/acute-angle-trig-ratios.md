@@ -165,6 +165,8 @@ So the angle between the ladder and the ground is only about $53^\circ$, much le
 - Calculator: use degree mode; `SHIFT` + `sin`/`cos`/`tan` to find an angle.
 The ladder question has its answer: from two sides of a right-angled triangle we can find an angle, and Mr Tư's ladder is too shallow. The thing to remember is to name the opposite side, the adjacent side and the hypotenuse correctly before you write any ratio.
 
+Trigonometric ratios depend only on the angle, not on the size of the triangle, which is exactly why they are so useful. For complementary angles, the sine of one equals the cosine of the other, which saves a lot of work.
+
 ## Practice
 
 **A question to start with.** Which side is opposite the acute angle under consideration?

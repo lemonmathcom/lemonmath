@@ -179,6 +179,8 @@ So Hà receives $4$ million đồng, Hùng receives $6$ million đồng and Lan 
 - Use the sum when the sum is known, use the difference when the difference is known, and take the numerator and denominator in the same order.
 - Real problems: define the unknowns, form the chain of ratios, apply the property, then check.
 
+Proportions and chains of equal ratios are the tools for sharing a total in given proportions. Comparing cross products is the quickest way to check whether two ratios are equal.
+
 ## Practice
 
 **A question to start with.** Are the two cross products equal?

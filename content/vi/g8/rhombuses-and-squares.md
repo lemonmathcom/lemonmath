@@ -223,6 +223,8 @@ Vậy hàng rào dài $60$ m và cần $20$ cọc.
 - Hình vuông là tứ giác có bốn góc vuông và bốn cạnh bằng nhau; nó vừa là hình chữ nhật vừa là hình thoi.
 - Trong hình vuông, hai đường chéo bằng nhau, vuông góc, cắt nhau tại trung điểm và tạo với các cạnh góc $45^\circ$.
 
+Hình thoi có bốn cạnh bằng nhau và hai đường chéo vuông góc, còn hình vuông vừa là hình chữ nhật vừa là hình thoi. Nhìn ra mối quan hệ giữa các hình này, bạn sẽ chọn được dấu hiệu nhận biết gọn nhất.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Biết chu vi hình thoi, bạn chia cho mấy để tìm độ dài một cạnh?

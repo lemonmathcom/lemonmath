@@ -200,6 +200,8 @@ So the steepness is $0.075$ ($7.5\%$), and after $100$ m horizontally the road h
 - Parallel: $a=a'$, $b\neq b'$; coincident: $a=a'$, $b=b'$; intersecting: $a\neq a'$.
 - To draw a line you only need two points.
 
+The gradient tells you how steep a line is and which way it tilts, just from its sign and size. Lines with the same gradient are parallel, a fact you will use again and again.
+
 ## Practice
 
 **A question to start with.** After rearranging, which coefficient multiplies the variable?

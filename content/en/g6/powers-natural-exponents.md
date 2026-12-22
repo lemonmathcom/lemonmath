@@ -115,6 +115,8 @@ Write $64$ as a power of $2$, of $4$ and of $8$.
 - $a^m\times a^n=a^{m+n}$; $a^m\div a^n=a^{m-n}$ ($a\ne0$, $m\ge n$); $a^0=1$ ($a\ne0$).
 - $10^n$ is $1$ followed by $n$ zeros. We can write any natural number as a sum by multiplying each digit by the corresponding power of $10$ and adding the products.
 
+A power is a short way of writing repeated multiplication. Keep the base and the exponent clearly apart, because that is where people most often slip at first.
+
 ## Practice
 
 **A question to start with.** Which factor repeats? Count how many times it appears.

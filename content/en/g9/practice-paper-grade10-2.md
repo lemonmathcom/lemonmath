@@ -94,6 +94,8 @@ So the student scores $6.0$ marks and should give priority to revising geometry 
 - One arithmetic slip in the middle of a question can lose the marks of all later steps; marking against the guide makes this clear.
 - Keep an error log by question and by cause, and revise first the group of mistakes that loses the most marks.
 
+After the second paper, you start to see which mistakes keep coming back. Spending time on exactly those mistakes usually helps more than doing another new paper.
+
 ## Practice
 
 Below is **paper 2**. Set a $120$-minute timer, do the paper and only then open the solutions. Questions $1$ to $5$ are the exam; the remaining exercises are about marking and planning after the paper.

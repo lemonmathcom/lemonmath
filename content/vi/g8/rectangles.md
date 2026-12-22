@@ -212,6 +212,8 @@ Vậy hai đường chéo cần cùng bằng $150$ cm, và khung đo được $1
 - Trong tam giác vuông, trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền.
 - Đường chéo hình chữ nhật tính bằng định lí Pythagore: $d^2=a^2+b^2$.
 
+Hình chữ nhật là hình bình hành có thêm bốn góc vuông, nên hai đường chéo của nó bằng nhau. Dấu hiệu đường chéo bằng nhau là cách gọn để chứng minh một hình bình hành là hình chữ nhật.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đường chéo chia hình chữ nhật thành hai tam giác gì?

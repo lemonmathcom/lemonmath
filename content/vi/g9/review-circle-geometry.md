@@ -201,6 +201,8 @@ Vậy xe đi được khoảng $219{,}9$ m sau $100$ vòng, và cần khoảng $
 - Độ dài cung $l=\dfrac{\pi Rn}{180}$; diện tích hình quạt $S=\dfrac{\pi R^2n}{360}$.
 - Trình bày hình học: nêu lí do ở mỗi bước, kết luận rõ ràng.
 
+Chuyên đề đường tròn gom lại những công cụ bạn cần nhất: góc ở tâm, góc nội tiếp, tứ giác nội tiếp và tiếp tuyến. Mỗi khi bí, bạn thử tìm xem góc đang xét chắn cung nào, lời giải thường bắt đầu từ đó.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đường tròn ngoại tiếp đi qua những đỉnh nào?

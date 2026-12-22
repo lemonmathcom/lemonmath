@@ -165,6 +165,8 @@ So the edge of the tank is $1.2$ m.
 - A cube of volume $V$ has edge $\sqrt[3]{V}$.
 Back to the opening question: the edge of the gift box is the cube root of its volume, and a calculator gives the number. Remember one thing: a cube root does not need the number under the sign to be positive, so there is no absolute value. Do a few practice exercises to make it stick.
 
+Unlike square roots, every real number has exactly one cube root, including negative numbers. That makes working with and comparing cube roots gentler than you might expect.
+
 ## Practice
 
 **A question to start with.** Which positive integer has the first number as its cube?

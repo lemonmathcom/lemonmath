@@ -184,6 +184,8 @@ Vậy Lan đã dùng thêm $7$ GB.
 - Nếu thu gọn được $0x=c$ với $c\neq0$ thì phương trình vô nghiệm; nếu được $0x=0$ thì có vô số nghiệm.
 - Luôn thử lại nghiệm vào phương trình ban đầu.
 
+Phương trình bậc nhất một ẩn luôn có đúng một nghiệm, và quy tắc chuyển vế giúp bạn tìm ra nó thật gọn. Bạn nhớ đổi dấu hạng tử khi chuyển sang vế kia, đó là chỗ nhiều bạn hay quên.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Sau khi thu gọn, phương trình nào còn ẩn với số mũ bằng một và hệ số khác không?

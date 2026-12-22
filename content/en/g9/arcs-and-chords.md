@@ -151,6 +151,8 @@ So the arc $CA$ measures $120^\circ$ and the arc $ACB$ measures $260^\circ$.
 - If $C$ lies on the arc $AB$, then $\overset{\frown}{AB}=\overset{\frown}{AC}+\overset{\frown}{CB}$.
 The clock question has its answer: the tip turns through as many degrees as the arc measures, and the chord comes from Pythagoras' theorem or a trigonometric ratio. The thing to remember is to find half the chord first, then double it.
 
+The closer a chord is to the centre, the longer it is, and the diameter is the longest chord of all. A diameter perpendicular to a chord passes through its midpoint, which makes many length problems much shorter.
+
 ## Practice
 
 **A question to start with.** Where do the arms of the central angle meet the circle?

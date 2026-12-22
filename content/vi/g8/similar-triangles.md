@@ -176,6 +176,8 @@ Vậy khoảng cách thực là $2$ km, $3$ km, $4$ km và chu vi là $9$ km.
 - Nếu $MN\parallel BC$ ($M\in AB$, $N\in AC$) thì $\triangle AMN\sim\triangle ABC$ và $\dfrac{AM}{AB}=\dfrac{AN}{AC}=\dfrac{MN}{BC}$.
 - Ứng dụng: đo chiều cao bằng bóng, đọc bản đồ, phóng to thu nhỏ hình.
 
+Hai tam giác đồng dạng có các góc tương ứng bằng nhau và các cạnh tương ứng tỉ lệ. Thứ tự đỉnh trong cách viết cho biết cặp nào tương ứng, nên bạn hãy viết thật cẩn thận.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Thứ tự viết hai tam giác cho biết những đỉnh nào tương ứng?

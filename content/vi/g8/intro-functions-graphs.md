@@ -181,6 +181,8 @@ point: (4, 48) "(4; 48)" below-right
 - Đồ thị của $y=f(x)$ là tập các điểm $(x; f(x))$; điểm $(a; b)$ thuộc đồ thị khi $b=f(a)$.
 - Toạ độ viết theo thứ tự (hoành độ; tung độ).
 
+Hàm số là một quy tắc cho mỗi giá trị của biến đúng một giá trị tương ứng. Đồ thị giúp ta nhìn thấy quy tắc ấy, nên kiểm tra một điểm có thuộc đồ thị chỉ là thay toạ độ vào công thức.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Có đầu vào nào trong bảng ứng với hai đầu ra khác nhau không?

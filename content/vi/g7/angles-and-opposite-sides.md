@@ -287,6 +287,8 @@ Vậy $HB<HC$.
 - Các đường xiên: hình chiếu lớn hơn thì đường xiên lớn hơn; hình chiếu bằng nhau thì đường xiên bằng nhau.
 - Chỉ so sánh góc và cạnh trong cùng một tam giác.
 
+Trong một tam giác, góc lớn hơn luôn đối diện cạnh lớn hơn, một quan hệ giản dị mà rất hữu ích. Đường vuông góc ngắn hơn mọi đường xiên cũng là lí do khoảng cách luôn được đo theo đường vuông góc.
+
 ## Luyện tập
 
 Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải.

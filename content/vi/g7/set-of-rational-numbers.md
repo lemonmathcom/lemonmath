@@ -404,6 +404,8 @@ label: (-0.3, 0.62) "3/5"
 - Số đối của $x$ là $-x$; $|x|$ là khoảng cách từ $x$ đến $O$, luôn không âm.
 - Tình huống đầu bài: $-\dfrac34<-0{,}7$ nên mực nước sáng thứ Hai thấp hơn.
 
+Số hữu tỉ mở rộng những số bạn đã biết sang cả phân số âm, và mỗi số đều có một chỗ trên trục số. Khi so sánh số hữu tỉ âm, bạn cứ nhìn lên trục số để khỏi bị dấu trừ đánh lừa.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bạn thử đọc tên tập hợp ở bên phải mỗi ô. Số ở bên trái có thuộc tập hợp ấy không?

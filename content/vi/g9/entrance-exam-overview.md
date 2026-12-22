@@ -180,6 +180,8 @@ Vậy a) phương trình có nghiệm $x=2$ và $x=\dfrac12$; b) hệ phương t
 - Kế hoạch ôn: chia quỹ giờ cho đề thi thử, rồi chia giờ ôn chuyên đề theo tỉ lệ điểm. Sau mỗi đề thi thử, ghi lại và sửa từng loại lỗi.
 - Trình bày đủ bước, ghi điều kiện, đối chiếu nghiệm và kết luận.
 
+Hiểu cấu trúc đề và biết mình đang ở đâu giúp bạn ôn tập có định hướng, thay vì làm đề tràn lan. Mỗi tuần đều đặn một chút, cộng với sổ ghi lỗi, sẽ đưa bạn đi xa hơn những đêm thức khuya.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Từ nào trong yêu cầu cho biết dạng toán cần giải?

@@ -155,6 +155,8 @@ So the speed of the wave is about $6$ m/s, which is about $21.6$ km/h.
 - There is no rule like this for addition or subtraction.
 Back to the garden: multiplying the two roots into one gave the exact area with no calculator. Remember that these rules are for multiplication and division, never for addition or subtraction. A few practice problems will make them second nature.
 
+Taking the square root of a product or quotient turns complicated-looking calculations into tidy ones. Check that the expressions under the roots are not negative before you apply the rules.
+
 ## Practice
 
 **A question to start with.** What are the signs of the two factors under the first root?

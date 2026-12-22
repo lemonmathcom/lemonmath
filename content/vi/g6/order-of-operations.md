@@ -106,6 +106,8 @@ Giả sử cô Lan mua $4$ hộp bánh giá $25$ nghìn đồng một hộp và 
 - Có ngoặc: ngoặc tròn $(\ )$, rồi ngoặc vuông $[\ ]$, rồi ngoặc nhọn $\{\ \}$.
 - Bạn dùng dấu ngoặc để thay đổi thứ tự tính. Với bài toán có lời văn, bạn hãy viết biểu thức trước rồi mới tính.
 
+Thứ tự thực hiện phép tính giống như luật giao thông, giúp mọi người cùng đi đến một kết quả. Khi còn phân vân, bạn cứ gạch chân phần cần tính trước rồi đi từng bước một.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nếu biểu thức chỉ có phép cộng và phép trừ, bạn bắt đầu từ bên nào?

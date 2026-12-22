@@ -136,6 +136,8 @@ point: (1, 0) "1" above
 - Một phương trình có thể vô nghiệm nếu mọi giá trị tìm được đều bị loại.
 Quay lại câu hỏi đầu bài: An mất nghiệm vì chia hai vế cho chính ẩn. Cách an toàn là chuyển vế, đặt nhân tử chung, rồi giải phương trình tích. Đừng ngại làm chậm ở bước điều kiện xác định: bước ấy ngắn mà cứu được cả bài.
 
+Nhiều phương trình trông phức tạp nhưng lại quy được về phương trình bậc nhất hay phương trình tích. Bạn nhớ không chia hai vế cho một biểu thức chứa ẩn, vì làm vậy có thể đánh rơi nghiệm.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Tích bằng không khi ít nhất một thừa số nhận giá trị nào?

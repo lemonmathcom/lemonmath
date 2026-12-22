@@ -155,6 +155,8 @@ Ba chỗ này nhiều bạn hay nhầm, nên làm xong hãy tự hỏi mình đ�
 - Các phép quay tâm $O$ góc $k\cdot\dfrac{360^\circ}{n}$ ($k=1,\dots,n-1$) giữ nguyên đa giác đều $n$ cạnh.
 Quay lại câu chuyện của Archimedes: chỉ cần biết số cạnh và bán kính ngoại tiếp, ta tính được mọi thứ của đa giác đều, và đó là lí do ông chọn nó để "kẹp" đường tròn. Bạn hãy làm các bài luyện tập để quen với từng công thức.
 
+Đa giác đều có mọi cạnh và mọi góc bằng nhau, nên chỉ cần biết số cạnh là tính được từng góc. Những hình đều như vậy xuất hiện khắp nơi, từ tổ ong đến những viên gạch lát nền.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Tổng số đo các góc trong của đa giác này được chia đều cho mấy góc?

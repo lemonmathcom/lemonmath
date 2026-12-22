@@ -203,6 +203,8 @@ Chỗ này nhiều bạn hay nhầm. Mỗi lần dùng định lí, bạn hãy d
 - $P<0$: trái dấu; $P>0$, $S>0$: cùng dương; $P>0$, $S<0$: cùng âm (khi $\Delta\geq0$).
 Quay lại câu hỏi đầu bài: Minh không đoán may. Có một quy luật thật sự, và nhờ nó ta tính được tổng, tích, nhẩm nghiệm và xét dấu mà không phải giải phương trình. Bạn làm thêm các bài luyện tập để quen tay nhé.
 
+Định lí Viète nối nghiệm của phương trình với các hệ số một cách rất đẹp. Bạn có thể dùng nó để nhẩm nghiệm, kiểm tra kết quả hay tìm hai số khi biết tổng và tích của chúng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trước khi dùng hệ thức Viète cho nghiệm thực, bạn cần kiểm tra điều gì?

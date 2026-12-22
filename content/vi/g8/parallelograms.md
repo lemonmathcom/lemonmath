@@ -220,6 +220,8 @@ Vậy các góc của khung là $65^\circ$, $115^\circ$, $65^\circ$, $115^\circ$
 - Dấu hiệu nhận biết: các cạnh đối song song; các cạnh đối bằng nhau; hai cạnh đối song song và bằng nhau; các góc đối bằng nhau; hai đường chéo cắt nhau tại trung điểm của mỗi đường.
 - Chu vi hình bình hành bằng $2$ lần tổng hai cạnh kề.
 
+Hình bình hành có cạnh đối song song và bằng nhau, góc đối bằng nhau, hai đường chéo cắt nhau tại trung điểm. Chỉ cần một trong những dấu hiệu ấy là bạn đã có thể khẳng định một tứ giác là hình bình hành.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai cạnh đối của hình bình hành có độ dài liên hệ thế nào?

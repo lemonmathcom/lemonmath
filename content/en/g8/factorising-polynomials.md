@@ -204,6 +204,8 @@ So the area of the rest of the yard is $(x-y)(x+y)$ (mÂ²), which equals $364$ mÂ
 - Grouping terms: put terms together so that a new common factor appears.
 - Order to try: common factor, then identities, then grouping; factorise until it is complete.
 
+Factorising makes simplifying expressions and solving equations much quicker. Taking out a common factor is always the first thing to try, before identities or grouping terms.
+
 ## Practice
 
 **A question to start with.** Which factor appears in both terms?

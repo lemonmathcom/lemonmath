@@ -184,6 +184,8 @@ So the two classes pay $24\,000x+10\,000y+26\,000$ dong, and class 8B pays $26\,
 - To add polynomials: remove the brackets, collect like terms, add the coefficients.
 - To subtract polynomials: $A-B=A+(-B)$; when removing a bracket with a $-$ sign, change the sign of every term.
 
+Adding and subtracting polynomials in several variables is really collecting like terms. Lining up like terms before you calculate makes mistakes much less likely.
+
 ## Practice
 
 **A question to start with.** Which exponents do you add to find the degree of a monomial?

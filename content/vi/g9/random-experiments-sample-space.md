@@ -158,6 +158,8 @@ Chỗ này nhiều bạn hay nhầm, nên liệt kê xong hãy đối chiếu l�
 - Số phần tử $=$ (số nhánh bước 1) $\times$ (số nhánh bước 2).
 Quay lại trò chơi của An và Bình: chỉ cần liệt kê đúng và đủ là ta thấy ngay Bình đã nhầm. Mỗi khi gặp một phép thử mới, bạn hãy vẽ sơ đồ cây hoặc kẻ bảng trước khi đếm, rồi làm các bài luyện tập để quen tay.
 
+Không gian mẫu là danh sách mọi kết quả có thể của phép thử, và nó là nền móng cho mọi phép tính xác suất. Với phép thử hai bước, một bảng hai chiều giúp bạn liệt kê đủ mà không bỏ sót.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Một kết quả của phép thử đầu tiên được mô tả bằng gì?

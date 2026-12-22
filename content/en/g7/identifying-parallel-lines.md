@@ -323,6 +323,8 @@ Case two: $72^\circ\ne78^\circ$. If $a\parallel b$ then the corresponding angles
 - Euclid's axiom: through a point not on a line there is exactly one parallel to it; so two lines parallel to a third line are parallel to each other.
 - Property: if two lines are parallel then alternate angles are equal, corresponding angles are equal and co-interior angles add up to $180^\circ$.
 
+To show two lines are parallel, all you need is one pair of equal alternate or corresponding angles. Euclid's axiom reminds us that through a given point there is exactly one such parallel line.
+
 ## Practice
 
 Each exercise comes with what you need and hints; open the solution after trying. The angles $\angle A_1,\dots,\angle B_8$ are numbered as in the figure in the lesson.

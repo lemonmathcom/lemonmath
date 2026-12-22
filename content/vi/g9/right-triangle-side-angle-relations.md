@@ -148,6 +148,8 @@ Ba lỗi này ai mới học cũng dễ mắc, nên trước khi tính hãy dừ
 - Bài thực tế: vẽ hình, tìm tam giác vuông, chọn tỉ số, làm tròn ở bước cuối.
 Quay lại cột cờ của bạn Minh: một cạnh, một góc nhọn và một tam giác vuông là đủ để tính chiều cao. Bạn hãy làm các bài luyện tập, và nhớ vẽ hình trước khi chọn tỉ số.
 
+Chỉ cần biết một cạnh và một góc nhọn, bạn đã giải được trọn một tam giác vuông. Những hệ thức này là cầu nối giữa hình học trên giấy và những phép đo ngoài đời thực.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Độ dài đề đã cho là cạnh huyền hay cạnh góc vuông?

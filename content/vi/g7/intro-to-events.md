@@ -192,6 +192,8 @@ Vậy trò chơi không công bằng; sửa luật của Bình thành "số ch�
 - $0\le P(A)\le1$; chắc chắn thì $P=1$, không thể thì $P=0$.
 - Biến cố có nhiều kết quả thuận lợi hơn thì dễ xảy ra hơn.
 
+Biến cố là cách ta gọi tên những điều có thể xảy ra trong một phép thử. Phân biệt được biến cố chắc chắn, không thể và ngẫu nhiên là bước đầu tiên để nói về xác suất.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Có kết quả nào khiến biến cố không xảy ra không?

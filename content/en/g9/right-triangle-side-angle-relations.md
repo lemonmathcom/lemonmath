@@ -148,6 +148,8 @@ Anyone new to this can slip on these three, so before you calculate, pause and a
 - Real-life problems: draw a picture, find the right-angled triangle, choose the ratio, round at the last step.
 Back to Minh's flagpole: one side, one acute angle and a right-angled triangle are enough to find the height. Try the practice exercises, and remember to draw the picture before you choose the ratio.
 
+With one side and one acute angle, you can solve a whole right-angled triangle. These relations bridge geometry on paper and real measurements in the world.
+
 ## Practice
 
 **A question to start with.** Is the given length the hypotenuse or a leg?

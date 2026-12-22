@@ -146,6 +146,8 @@ Giả sử một cửa hàng xếp $38$ hộp bút, mỗi hộp $25$ chiếc. H�
 - Tính chất phân phối: $a\times(b+c)=a\times b+a\times c$ và $a\times(b-c)=a\times b-a\times c$.
 - Phép chia: $a:b$ với $b\ne0$; chia hết khi $a=b\times q$; chia có dư khi $a=b\times q+r$ với $0<r<b$.
 
+Những tính chất quen thuộc của phép tính chính là lối tắt giúp bạn tính nhanh mà vẫn chắc chắn. Mỗi lần gặp một dãy phép tính dài, bạn thử dừng lại một nhịp xem có cặp số nào ghép được cho tròn không.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bạn thử ghép các số hạng thành từng cặp. Cặp nào có tổng tròn trăm?

@@ -164,6 +164,8 @@ So the distance $AB$ is $37$ m.
 - The triangle formed by the midpoints of the three sides has half the perimeter of the original triangle.
 - A midsegment is not a median: a median joins a vertex to the midpoint of the opposite side.
 
+The midline is parallel to the third side and half as long, two facts you will use a great deal. Whenever a geometry problem mentions midpoints, look for a hidden midline.
+
 ## Practice
 
 **A question to start with.** Which side is parallel to the segment joining the two midpoints?

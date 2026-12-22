@@ -180,6 +180,8 @@ Many people slip here, so before you divide, ask yourself again: what is my samp
 - To compare two data sets of different sizes, use relative frequencies, not frequencies.
 Back to the two schools at the start: having more students says nothing by itself, but a proportion does. Try the practice exercises so that dividing by the sample size becomes a habit.
 
+Relative frequency lets you compare two groups of different sizes fairly. Check that the relative frequencies add up to one, or one hundred percent, before you draw a chart.
+
 ## Practice
 
 **A question to start with.** What total converts each frequency to a relative frequency?

@@ -158,6 +158,8 @@ Vậy lời nói của công ty là đúng ($65\%$); còn số hành khách ch�
 - Ghép nhóm làm mất thông tin bên trong mỗi nhóm.
 Quay lại câu hỏi đầu bài: bảng ghép nhóm cho thầy biết ngay có bao nhiêu bạn ở mỗi khoảng chiều cao, đủ để chọn cỡ áo, và cái giá phải trả là mất chi tiết trong từng nhóm. Điều cần nhớ là nhóm viết dưới dạng nửa khoảng, và các cột phải liền nhau.
 
+Ghép nhóm giúp một bảng nhiều giá trị trở nên gọn mà vẫn giữ được bức tranh chung. Giá trị đại diện của mỗi nhóm là trung điểm của nhóm, và nó sẽ dùng rất nhiều khi tính toán về sau.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Một số đúng bằng đầu mút chung của hai nhóm thuộc nhóm nào?

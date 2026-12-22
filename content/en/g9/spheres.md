@@ -163,6 +163,8 @@ So the equator is about $40\,030$ km long and the surface area of the Earth is a
 - A sphere is $\dfrac23$ of its circumscribed cylinder (both volume and total surface area).
 Back to the opening question: from the radius alone, we can find the material covering a ball and the metal inside a ball bearing. What to remember is that a sphere always sits snugly inside its circumscribed cylinder in a fixed proportion. A few practice problems will make it your own.
 
+Every formula for a sphere needs only the radius, so find the radius first. A slice through a sphere is always a circle, and Pythagoras' theorem gives its radius.
+
 ## Practice
 
 **A question to start with.** Does the question give the radius or the diameter of the sphere?

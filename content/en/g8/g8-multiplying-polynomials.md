@@ -169,6 +169,8 @@ So the increase in area is $7x+30$ (m²), which equals $100$ m² when $x=10$.
 - Polynomial divided by monomial: divide each term by the monomial and add the quotients.
 - Take care with negative signs, and do not drop terms when multiplying or dividing.
 
+Multiplying polynomials really means multiplying each term by each term and then simplifying. Arranging terms in descending powers before collecting them keeps you from missing any.
+
 ## Practice
 
 **A question to start with.** Which terms must the monomial outside the brackets multiply?

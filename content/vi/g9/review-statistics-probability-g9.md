@@ -196,6 +196,8 @@ Vậy xác suất thực nghiệm là $0{,}48$, gần với xác suất lí thuy
 - $P(\overline A)=1-P(A)$; với hai lần thực hiện, hãy lập bảng các cặp để đếm.
 - Xác suất thực nghiệm $=\dfrac{\text{số lần }A\text{ xảy ra}}{\text{tổng số lần thử}}$, gần với xác suất lí thuyết khi số lần thử lớn.
 
+Chuyên đề này nối lại thống kê và xác suất, hai cách nhìn dữ liệu bổ sung cho nhau. Đọc kĩ câu hỏi xem đề hỏi tần số, tần số tương đối hay xác suất sẽ giúp bạn tránh những nhầm lẫn đáng tiếc.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cộng các tần số lại, bạn cần thu được tổng nào?

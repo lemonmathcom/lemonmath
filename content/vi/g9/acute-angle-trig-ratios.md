@@ -165,6 +165,8 @@ Vậy góc giữa thang và mặt đất chỉ khoảng $53^\circ$, nhỏ hơn n
 - Máy tính: để chế độ độ; dùng `SHIFT` + `sin`/`cos`/`tan` để tìm góc.
 Câu hỏi về chiếc thang đã có lời đáp: biết hai cạnh của tam giác vuông, ta tìm được góc, và thang của bác Tư quá thoải. Điều cần nhớ là xác định đúng cạnh đối, cạnh kề, cạnh huyền trước khi lập tỉ số.
 
+Tỉ số lượng giác chỉ phụ thuộc vào góc chứ không phụ thuộc vào kích thước tam giác, và đó là lí do chúng hữu ích đến vậy. Với hai góc phụ nhau, sin góc này bằng côsin góc kia, một điều giúp bạn tính nhẩm khá nhiều.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** So với góc nhọn đang xét, cạnh nào là cạnh đối?

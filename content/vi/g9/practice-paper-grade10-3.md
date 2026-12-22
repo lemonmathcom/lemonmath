@@ -95,6 +95,8 @@ Vậy điểm trung bình là khoảng $7{,}33$, điểm tăng khoảng $23{,}1\
 - Theo dõi điểm qua các đề bằng một bảng, so với mục tiêu để biết còn thiếu bao nhiêu.
 - So sánh sổ lỗi giữa các đề để biết lỗi nào đã hết và lỗi nào còn lặp lại.
 
+Đến đề thứ ba, việc sắp xếp thời gian và thứ tự làm bài đã dần thành thói quen. Bạn cứ giữ nhịp ôn đều đặn ấy, cùng với giấc ngủ đủ, sẽ là hành trang tốt nhất cho ngày thi.
+
 ## Luyện tập
 
 Dưới đây là **đề số 3**. Đặt đồng hồ $120$ phút, làm đề rồi mới mở lời giải. Các bài $1$ đến $5$ là đề thi; các bài còn lại nói về chấm điểm và theo dõi tiến bộ.

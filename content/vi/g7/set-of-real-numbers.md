@@ -218,6 +218,8 @@ Vậy thanh $5{,}6$ m không đủ, thanh $5{,}7$ m đủ.
 - Số đối của $x$ là $-x$; hai số đối nhau cách đều $O$.
 - So sánh: theo chữ số thập phân, theo vị trí trên trục số, hoặc bình phương khi có căn ($0\le a<b\Rightarrow\sqrt a<\sqrt b$).
 
+Số thực lấp đầy cả trục số, gồm cả số hữu tỉ lẫn những số vô tỉ như căn bậc hai của hai. Nhờ vậy, mọi phép so sánh và sắp xếp đều làm được trên cùng một đường thẳng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Bạn hãy nhìn kí hiệu bên trái mỗi ô. Nó biểu thị một phần tử hay cả một tập hợp?

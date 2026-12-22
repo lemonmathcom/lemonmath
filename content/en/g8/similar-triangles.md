@@ -176,6 +176,8 @@ So the real distances are $2$ km, $3$ km, $4$ km and the perimeter is $9$ km.
 - If $MN\parallel BC$ ($M\in AB$, $N\in AC$) then $\triangle AMN\sim\triangle ABC$ and $\dfrac{AM}{AB}=\dfrac{AN}{AC}=\dfrac{MN}{BC}$.
 - Applications: measuring height with shadows, reading maps, enlarging and reducing figures.
 
+Similar triangles have equal corresponding angles and proportional corresponding sides. The order of the vertices tells you which parts match, so write it carefully.
+
 ## Practice
 
 **A question to start with.** Which vertices correspond in the stated order of the triangles?

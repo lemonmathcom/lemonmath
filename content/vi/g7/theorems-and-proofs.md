@@ -290,6 +290,8 @@ Vậy hai thanh ngang song song.
 - Chứng minh phải đúng cho mọi trường hợp; đo vài hình chưa đủ.
 - Một phản ví dụ đủ để bác bỏ một mệnh đề sai.
 
+Chứng minh một định lí là đi từ những điều đã biết đến điều cần khẳng định, mỗi bước kèm một lí do. Viết rõ giả thiết và kết luận trước khi bắt tay vào là thói quen giúp bạn rất nhiều.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Phần nào của định lí nằm sau chữ “nếu”?

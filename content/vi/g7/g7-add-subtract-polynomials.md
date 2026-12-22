@@ -184,6 +184,8 @@ Vậy biểu thức bằng $3x-6$, và bằng $9$ khi $x=5$.
 - $A(B+C)=AB+AC$; nhân hai đa thức thì nhân từng hạng tử với từng hạng tử rồi gộp.
 - Có thể kiểm tra kết quả bằng cách thay một giá trị cụ thể của biến, chẳng hạn $x=1$ hoặc $x=10$.
 
+Cộng, trừ hay nhân đa thức đều xoay quanh việc gom các hạng tử đồng dạng cho gọn. Sắp xếp theo lũy thừa giảm dần trước khi tính sẽ giúp bạn ít sót hạng tử hơn hẳn.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Những hạng tử nào có cùng phần biến?

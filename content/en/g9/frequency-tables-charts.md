@@ -157,6 +157,8 @@ So the equal split is not sensible: the shop should order more of sizes 39 and 4
 - Total of the data: $x_1m_1+x_2m_2+\ldots+x_km_k$.
 Back to the form tutor's question: by counting and building a table, thirty jumbled numbers told us how many students sleep enough. One thing to remember: always add the frequencies and compare the total with the sample size.
 
+A frequency table turns a long list of data into a few easy rows, and a chart shows at a glance which value appears most. Before drawing, check that the frequencies add up to the sample size.
+
 ## Practice
 
 **A question to start with.** Where do you tally each occurrence of a value?

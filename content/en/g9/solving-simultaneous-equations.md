@@ -140,6 +140,8 @@ Many scientific calculators have a mode for solving two simultaneous linear equa
 - If you reach $0x=c$ with $c\neq0$: no solution. If you reach $0x=0$: infinitely many solutions.
 Back to the canteen: once one unknown disappears, the price of each item follows. What to remember is that every method leads to an equation in one unknown. Keep practising, and you will soon pick the quicker method at a glance.
 
+Substitution and elimination both aim to turn the system into an equation in one unknown. Choose whichever is neater for each system, and check the solution in both equations.
+
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.

@@ -164,6 +164,8 @@ Vậy khoảng cách $AB$ là $37$ m.
 - Chu vi tam giác tạo bởi ba trung điểm các cạnh bằng một nửa chu vi tam giác ban đầu.
 - Đường trung bình khác đường trung tuyến: đường trung tuyến nối một đỉnh với trung điểm cạnh đối diện.
 
+Đường trung bình song song với cạnh thứ ba và bằng nửa cạnh ấy, hai tính chất bạn sẽ dùng rất nhiều. Gặp trung điểm trong một bài hình, bạn thử nghĩ xem có đường trung bình nào ẩn trong hình không nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đoạn nối hai trung điểm song song với cạnh nào?

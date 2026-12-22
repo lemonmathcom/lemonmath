@@ -200,6 +200,8 @@ Vậy độ dốc là $0{,}075$ ($7{,}5\%$) và đi ngang $100$ m thì đường
 - Song song: $a=a'$, $b\neq b'$; trùng nhau: $a=a'$, $b=b'$; cắt nhau: $a\neq a'$.
 - Để vẽ đường thẳng chỉ cần hai điểm.
 
+Hệ số góc cho biết đường thẳng dốc đến đâu và nghiêng về phía nào, chỉ cần nhìn dấu và độ lớn của nó. Hai đường thẳng có cùng hệ số góc thì song song, một điều bạn sẽ dùng rất nhiều.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Sau khi sắp xếp lại, hệ số nào đứng ngay trước biến?

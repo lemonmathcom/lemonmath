@@ -191,6 +191,8 @@ So the total volume is $3x^3$ cm³, which is $192$ cm³ when $x=4$.
 - To check an answer, replace the variables with a small number, for example $x=2$, and compare the two sides.
 The opening question has an answer: the volume of the gift box can be written as one short monomial, and monomials give us a tidy way to name, compare and calculate. The one thing to remember is that when you add, the variable part stays the same, and when you multiply, the exponents add.
 
+A monomial is the smallest building block of a polynomial, so reading its coefficient, variables and degree correctly is a basic skill. When simplifying, multiply the coefficients and add the exponents of the same variable.
+
 ## Practice
 
 **A question to start with.** Which expressions contain terms joined by addition or subtraction?

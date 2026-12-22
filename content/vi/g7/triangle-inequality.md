@@ -190,6 +190,8 @@ Vậy hàng rào dài ít nhất $42$ m và nhiều nhất $62$ m.
 - Dấu "$=$" xảy ra khi ba điểm thẳng hàng, khi đó không có tam giác.
 - Đường đi thẳng giữa hai điểm ngắn hơn đường đi vòng qua một điểm không nằm trên đoạn thẳng đó.
 
+Bất đẳng thức tam giác cho biết ba độ dài có ghép được thành một tam giác hay không. Mẹo nhỏ là chỉ cần kiểm tra cạnh lớn nhất có nhỏ hơn tổng hai cạnh kia hay không.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cạnh dài nhất có ngắn hơn tổng hai cạnh kia không?

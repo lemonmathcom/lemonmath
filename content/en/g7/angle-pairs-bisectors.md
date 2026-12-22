@@ -256,6 +256,8 @@ So $\angle mOn=90^\circ$.
 - The ray $Oz$ bisects $\angle xOy$ when $Oz$ lies between $Ox$ and $Oy$ and $\angle xOz=\angle zOy=\dfrac12\angle xOy$.
 - The bisectors of two adjacent supplementary angles are perpendicular.
 
+Special pairs of angles, such as angles on a straight line or vertically opposite angles, are the first bricks of every geometric argument. Whenever you look at a diagram, try to spot pairs like these.
+
 ## Practice
 
 **A question to start with.** Which rays point in opposite directions along the same line?

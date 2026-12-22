@@ -191,6 +191,8 @@ So the marble reaches the ground after $3$ seconds; after $2$ seconds it is $25$
 - To draw the graph: make a table of values with opposite pairs of $x$ and join with a smooth curve.
 Back to the marble dropped from the roof: the distance fallen is proportional to the square of the time, so one simple equation tells us when it lands. One thing to remember: the graph is always a parabola with the vertical axis as its axis of symmetry. Draw a few more graphs to get used to it.
 
+The graph of y = ax² is a parabola symmetric about the vertical axis, opening up or down depending on the sign of a. When substituting a negative number, put it in brackets before squaring.
+
 ## Practice
 
 **A question to start with.** When substituting a negative number, what must go in brackets before squaring?

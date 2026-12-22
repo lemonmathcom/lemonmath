@@ -190,6 +190,8 @@ point: (0, 0) "O" below-right
 - Sau khi có hoành độ, thay vào hàm số để tìm tung độ rồi viết toạ độ điểm.
 - Diện tích tam giác $OAB$ có thể tính bằng cách chia theo trục tung hoặc bằng công thức toạ độ.
 
+Bài toán về parabol và đường thẳng thường quy về một phương trình bậc hai, nên biệt thức cho biết chúng cắt nhau ở mấy điểm. Một hình vẽ phác nhanh sẽ giúp bạn kiểm tra kết quả có hợp lí không.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Muốn kiểm tra một điểm thuộc parabol, bạn thay tọa độ nào vào công thức trước?

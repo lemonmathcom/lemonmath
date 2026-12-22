@@ -177,6 +177,8 @@ Vậy $R=2\sqrt3$ cm và $r=\sqrt3$ cm.
 - Tam giác đều cạnh $a$: $R=\dfrac{a\sqrt3}{3}$, $r=\dfrac{a\sqrt3}{6}$, hai tâm trùng nhau.
 Quay lại hai bài toán đầu bài: trạm phát sóng đặt ở tâm đường tròn ngoại tiếp, còn mặt bàn tròn lớn nhất là hình tròn nội tiếp tam giác. Chỉ cần nhớ: trung trực cho đường tròn ngoại tiếp, phân giác cho đường tròn nội tiếp.
 
+Tâm đường tròn ngoại tiếp là giao điểm ba đường trung trực, còn tâm đường tròn nội tiếp là giao điểm ba đường phân giác. Nhớ đúng cặp này, bạn sẽ không còn lẫn hai đường tròn ấy với nhau.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trung điểm cạnh huyền cách ba đỉnh của tam giác vuông thế nào?
