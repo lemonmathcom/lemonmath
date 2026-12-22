@@ -90,6 +90,7 @@ function groupsUI(root, G) {
       '  <div class="tl-row"><span class="tl-help">' + esc(S.how) + '</span><span class="tl-seg" role="group" aria-label="' + esc(S.how) + '"><button type="button" data-by="groups">' + esc(S.byG) + '</button><button type="button" data-by="size">' + esc(S.byS) + '</button></span></div>' +
       '  <form class="tl-row gm-form" novalidate><label><span class="gm-nlab"></span> <input type="number" class="gm-n" min="1" step="1" inputmode="numeric" required></label>' +
       '    <button type="submit" class="btn gm-make">' + esc(S.make) + '</button><span class="tl-help gm-plan" aria-live="polite"></span></form>' +
+      '    <label class="tl-check"><input type="checkbox" class="gm-fresh"> 🔄 ' + esc(S.fresh) + '</label>' +
       '  <p class="tl-kbd">' + S.keys + '</p>' +
       '</div>' +
       '<div class="tl-stage gm-out"><div class="tl-stage-bar"><button type="button" class="btn btn-outline btn-sm gm-full"></button></div>' +
