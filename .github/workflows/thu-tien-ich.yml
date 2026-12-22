@@ -1,0 +1,45 @@
+name: Chụp ảnh thử tiện ích
+
+# Builds the site from a branch whose name starts with thu-tien-ich/, then takes screenshots of the 12 maths tools on a
+# computer and a phone (tools/test/tien-ich-shots.py, with tools/test/tien-ich-steps.py when it exists). Never deploys.
+# The screenshots go to the branch anh-thu-tien-ich, in a folder named after the test branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['thu-tien-ich/**']
+
+permissions:
+  contents: write   # only to keep the screenshots on the branch anh-thu-tien-ich
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install
+        run: |
+          npm ci
+          pip install --quiet playwright
+      - name: Unit tests
+        run: node --test tools/test/*.test.js
+      - name: Build the site
+        run: OUT_DIR=/tmp/lm-dist npm run build
+      - name: Screenshots
+        run: |
+          nohup python3 -m http.server 8126 --directory /tmp/lm-dist > /tmp/http.log 2>&1 &
+          sleep 2
+          STEPS=""; [ -f tools/test/tien-ich-steps.py ] && STEPS=tools/test/tien-ich-steps.py
+          CHROME=$(command -v google-chrome) python3 tools/test/tien-ich-shots.py http://localhost:8126 "/tmp/anh/${GITHUB_REF_NAME#thu-tien-ich/}" $STEPS
+      - name: Keep the screenshots on the branch anh-thu-tien-ich
+        if: always()
+        run: |
+          [ -d /tmp/anh ] || exit 0
+          cd /tmp/anh
+          git init -q -b anh-thu-tien-ich && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -q -m "Ảnh thử tiện ích (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" anh-thu-tien-ich
