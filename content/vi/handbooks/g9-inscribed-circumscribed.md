@@ -10,6 +10,8 @@ description: "Toán lớp 9 • Đường tròn ngoại tiếp, nội tiếp và
 
 Lan có một tấm bìa hình tam giác vuông với hai cạnh góc vuông dài $9$ cm và $12$ cm. Hình tròn lớn nhất Lan có thể cắt ra có bán kính bao nhiêu?
 
+Hình tròn ấy chính là đường tròn nội tiếp tam giác, và cẩm nang này sẽ giúp bạn tính được bán kính của nó. Từ góc nội tiếp đến tứ giác nội tiếp và đa giác đều, mỗi mục đều gắn với một hình vẽ rõ ràng.
+
 ## Kiến thức cần nhớ
 
 :::theorem Định lí góc nội tiếp
@@ -51,6 +53,8 @@ $$\alpha=\frac{(n-2)\cdot180^\circ}{n}.$$
 
 ### Dạng 1. Góc nội tiếp
 
+Bạn dùng dạng này khi cần liên hệ số đo góc nội tiếp với số đo cung bị chắn.
+
 :::example
 Ba điểm $A$, $B$, $C$ thuộc đường tròn $(O)$ với $\widehat{BAC}=40^\circ$ và $\widehat{ABC}=75^\circ$. Tính số đo các cung nhỏ $BC$, $AC$, $AB$.
 
@@ -70,6 +74,8 @@ Vậy các cung $BC$, $AC$, $AB$ có số đo lần lượt $80^\circ$, $150^\ci
 :::
 
 ### Dạng 2. Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác
+
+Tâm đường tròn ngoại tiếp là giao điểm ba đường trung trực, còn tâm đường tròn nội tiếp là giao điểm ba đường phân giác.
 
 :::example
 Một tam giác đều nội tiếp đường tròn bán kính $4$ cm. Tính cạnh của tam giác.
@@ -93,6 +99,8 @@ Vậy cạnh của tam giác đều bằng $4\sqrt3$ cm.
 
 ### Dạng 3. Tứ giác nội tiếp
 
+Để chứng minh tứ giác nội tiếp, bạn thường tìm hai góc đối có tổng bằng một góc bẹt.
+
 :::example
 Cho tam giác $ABC$ vuông tại $A$. Lấy điểm $M$ trên cạnh $AC$ ($M$ khác $A$, $C$), kẻ $MD\perp BC$ tại $D$. Chứng minh rằng tứ giác $ABDM$ nội tiếp và $\widehat{MBD}=\widehat{MAD}$.
 
@@ -114,6 +122,8 @@ Vậy $ABDM$ nội tiếp và $\widehat{MBD}=\widehat{MAD}$.
 :::
 
 ### Dạng 4. Đa giác đều
+
+Đa giác đều có mọi cạnh và mọi góc bằng nhau, nên chỉ cần một góc là biết được số cạnh.
 
 :::example
 Một đa giác đều có mỗi góc bằng $140^\circ$. Đa giác đó có bao nhiêu cạnh?

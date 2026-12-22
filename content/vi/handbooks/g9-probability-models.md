@@ -10,6 +10,8 @@ description: "Toán lớp 9 • Xác suất của biến cố trong mô hình x�
 
 Gieo hai con xúc xắc cân đối rồi nhân số chấm lại. Bạn có thể được một số chính phương ngay cả khi hai mặt hiện ra khác nhau không?
 
+Để trả lời chắc chắn, bạn cần liệt kê đủ mọi kết quả có thể của phép thử. Cẩm nang này giúp bạn mô tả không gian mẫu và tính xác suất của biến cố một cách có hệ thống.
+
 ## Kiến thức cần nhớ
 
 :::definition Phép thử ngẫu nhiên và không gian mẫu
@@ -32,6 +34,8 @@ trong đó $n$ là số phần tử của không gian mẫu, $k$ là số kết 
 
 ### Dạng 1. Phép thử ngẫu nhiên và không gian mẫu
 
+Bạn dùng dạng này khi cần mô tả phép thử và liệt kê không gian mẫu của nó.
+
 :::example
 Giả sử căng tin trường có ba món chính: cơm gà (C), bún (B), xôi (X), và hai loại đồ uống: sữa (S), nước cam (O). Bạn Minh chọn ngẫu nhiên một món chính và một đồ uống. Lập bảng mô tả không gian mẫu.
 
@@ -51,6 +55,8 @@ Vậy không gian mẫu có $3\cdot2=6$ phần tử.
 :::
 
 ### Dạng 2. Xác suất của biến cố liên quan tới phép thử
+
+Khi các kết quả đồng khả năng, xác suất bằng số kết quả thuận lợi chia cho số phần tử của không gian mẫu.
 
 :::example
 Gieo hai con xúc xắc cân đối. Tính xác suất của biến cố "Tổng số chấm không nhỏ hơn $10$".
@@ -79,6 +85,8 @@ Vậy xác suất để tổng số chấm không nhỏ hơn $10$ là $\dfrac16$
 
 ### Dạng 3. Mô tả không gian mẫu
 
+Một bảng hai chiều hay sơ đồ cây giúp bạn mô tả không gian mẫu mà không bỏ sót.
+
 :::example
 Mô tả không gian mẫu của mỗi phép thử sau và cho biết không gian mẫu có bao nhiêu phần tử.
 
@@ -98,6 +106,8 @@ c) Ta có $\Omega=\{S; N\}$, gồm $2$ phần tử.
 :::
 
 ### Dạng 4. Liệt kê kết quả thuận lợi
+
+Liệt kê kết quả thuận lợi cẩn thận là bước quyết định độ chính xác của xác suất.
 
 :::example
 Tung hai đồng xu. Xét các biến cố $A$: "Hai đồng xu xuất hiện cùng mặt" và $B$: "Có ít nhất một đồng xu xuất hiện mặt ngửa". Liệt kê các kết quả thuận lợi cho $A$ và cho $B$.

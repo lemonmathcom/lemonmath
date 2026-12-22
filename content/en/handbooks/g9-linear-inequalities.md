@@ -10,6 +10,8 @@ description: "Explore equations reducible to linear and linear inequalities with
 
 Linh can buy the same number of exercise books for 120,000 đồng at one price or 90,000 đồng at another. The difference is 2,000 đồng per book. What does each type cost?
 
+The exercise book problem leads to an equation with the unknown in a denominator, the first type in this guide. From there you move on to inequalities and linear inequalities in one unknown.
+
 ## Key ideas
 
 :::theorem Solving an equation in factorised form
@@ -52,6 +54,8 @@ A number $x_0$ is a **solution** if putting $x=x_0$ gives a true statement.
 
 ### Example 1. When clearing a denominator gives an invalid solution
 
+Use this when an equation has the unknown in a denominator, and always check the restrictions at the end.
+
 :::example
 Solve the equation $\dfrac{x+1}{x-3}=2+\dfrac{4}{x-3}$.
 
@@ -82,6 +86,8 @@ So the equation has no solution.
 
 ### Example 2. Proving an inequality one step at a time
 
+Properties of inequalities let you compare two expressions without working out their values.
+
 :::example
 Prove that if $a>2$, then $3a-1>5$.
 
@@ -103,6 +109,8 @@ So if $a>2$ then $3a-1>5$, as required.
 :::
 
 ### Example 3. Removing fractions from an inequality
+
+When you multiply or divide an inequality by a negative number, remember to reverse the sign.
 
 :::example
 Solve the inequality $\dfrac{2x-1}{3}\ge\dfrac{x+2}{4}$.
@@ -130,6 +138,8 @@ So the solution of the inequality is $x\ge2$.
 :::
 
 ### Example 4. Solving an equation written as a product
+
+A product equals zero when one of its factors does, so solve each factor in turn.
 
 :::example
 Solve the equation $(2x-6)(x+4)=0$.

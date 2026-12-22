@@ -10,6 +10,8 @@ description: "Toán lớp 9 • Hàm số y = ax², phương trình bậc hai v�
 
 Một chiếc điện thoại giá $5$ triệu đồng, sau hai lần giảm cùng một tỉ lệ chỉ còn $4{,}05$ triệu đồng. Mỗi lần cửa hàng đã giảm bao nhiêu phần trăm?
 
+Bài toán giảm giá dẫn tới một phương trình bậc hai, chủ đề trung tâm của chương này. Cẩm nang đi từ đồ thị hàm số y = ax² đến cách giải phương trình bậc hai và định lí Viète.
+
 ## Kiến thức cần nhớ
 
 :::definition Hàm số $y=ax^2$
@@ -67,6 +69,8 @@ $$x^2-Sx+P=0.$$
 
 ### Dạng 1. Hàm số y = ax² (a ≠ 0)
 
+Bạn dùng dạng này khi cần vẽ hay đọc đồ thị parabol và kiểm tra một điểm có thuộc đồ thị không.
+
 :::example
 Trong các điểm $A(1; 2)$, $B(-2; 8)$, $C(3; 18)$, $D(-1; -2)$, điểm nào thuộc đồ thị của hàm số $y=2x^2$?
 
@@ -89,6 +93,8 @@ Vậy các điểm $A$, $B$, $C$ thuộc đồ thị của hàm số $y=2x^2$; �
 :::
 
 ### Dạng 2. Phương trình bậc hai một ẩn
+
+Biệt thức cho biết phương trình có mấy nghiệm trước khi bạn bắt tay vào tính.
 
 :::example
 Giải các phương trình sau:
@@ -130,6 +136,8 @@ Vậy phương trình có hai nghiệm $x=4$ và $x=-3$.
 
 ### Dạng 3. Định lí Viète và ứng dụng
 
+Định lí Viète giúp tính tổng và tích các nghiệm mà không cần giải phương trình.
+
 :::example
 Gọi $x_1$, $x_2$ là hai nghiệm của phương trình $x^2-3x-5=0$. Không giải phương trình, tính:
 
@@ -163,6 +171,8 @@ Vậy a) $x_1^2+x_2^2=19$; b) $\dfrac1{x_1}+\dfrac1{x_2}=-\dfrac35$; c) $x_1^2x_
 :::
 
 ### Dạng 4. Giải bài toán bằng cách lập phương trình
+
+Khi lập phương trình bậc hai từ bài toán thực tế, bạn nhớ đối chiếu nghiệm với điều kiện của đề.
 
 :::example
 Theo kế hoạch, một tổ sản xuất phải làm $600$ sản phẩm, mỗi ngày làm một số sản phẩm như nhau. Nhờ cải tiến kĩ thuật, mỗi ngày tổ làm thêm được $10$ sản phẩm nên hoàn thành sớm hơn kế hoạch $2$ ngày. Theo kế hoạch, mỗi ngày tổ phải làm bao nhiêu sản phẩm?

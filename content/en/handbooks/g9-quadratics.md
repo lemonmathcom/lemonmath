@@ -10,6 +10,8 @@ description: "Explore the function y = ax², quadratic equations and Vieta's the
 
 A phone drops from 5 million đồng to 4.05 million đồng after two successive discounts at the same percentage rate. What percentage did the shop take off each time?
 
+The discount problem leads to a quadratic equation, the heart of this chapter. This guide moves from the graph of y = ax² to solving quadratic equations and Viète's theorem.
+
 ## Key ideas
 
 :::definition The function $y=ax^2$
@@ -67,6 +69,8 @@ Such numbers exist when $S^2-4P\geq0$.
 
 ### Example 1. Testing points on a parabola
 
+Use this to check whether a point lies on a parabola by substituting its coordinates.
+
 :::example
 Which of the points $A(1, 2)$, $B(-2, 8)$, $C(3, 18)$, $D(-1, -2)$ lie on the graph of $y=2x^2$?
 
@@ -89,6 +93,8 @@ So the points $A$, $B$, $C$ lie on the graph of $y=2x^2$; the point $D$ does not
 :::
 
 ### Example 2. Rearranging equations into quadratic form
+
+Many equations only reveal themselves as quadratics after rearranging, so tidy them up first.
 
 :::example
 Solve the following equations:
@@ -130,6 +136,8 @@ So the equation has two solutions, $x=4$ and $x=-3$.
 
 ### Example 3. Using the sum and product of the roots
 
+Viète's theorem gives the sum and product of the roots without solving the equation.
+
 :::example
 Let $x_1$, $x_2$ be the roots of the equation $x^2-3x-5=0$. Without solving the equation, find:
 
@@ -163,6 +171,8 @@ So a) $x_1^2+x_2^2=19$; b) $\dfrac1{x_1}+\dfrac1{x_2}=-\dfrac35$; c) $x_1^2x_2+x
 :::
 
 ### Example 4. Planning a daily production target
+
+When a real problem leads to a quadratic, check each root against the conditions of the question.
 
 :::example
 According to plan, a production team must make $600$ products, the same number each day. Thanks to a technical improvement, the team makes $10$ more products each day and finishes $2$ days ahead of plan. How many products per day did the plan require?

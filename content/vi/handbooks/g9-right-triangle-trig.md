@@ -10,6 +10,8 @@ description: "Toán lớp 9 • Tỉ số lượng giác và hệ thức lượn
 
 Hai bạn đứng cùng phía với một tòa nhà, thẳng hàng với chân tòa nhà và cách nhau $20$ m. Bỏ qua chiều cao của mắt, chỉ với hai góc nâng $45^\circ$ và $30^\circ$, họ có thể tìm chiều cao tòa nhà bằng cách nào?
 
+Chỉ với hai góc nâng và một khoảng cách, tỉ số lượng giác sẽ cho bạn chiều cao tòa nhà. Cẩm nang này đi qua tỉ số lượng giác của góc nhọn và các hệ thức giữa cạnh, góc trong tam giác vuông.
+
 ## Kiến thức cần nhớ
 
 :::definition Tỉ số lượng giác của góc nhọn
@@ -34,6 +36,8 @@ $$b=c\tan B=c\cot C,\qquad c=b\tan C=b\cot B.$$
 
 ### Dạng 1. Tỉ số lượng giác của góc nhọn
 
+Bạn dùng dạng này khi cần nhớ và dùng tỉ số lượng giác, kể cả quan hệ giữa hai góc phụ nhau.
+
 :::example
 Không dùng máy tính, tính $M=\dfrac{\sin32^\circ}{\cos58^\circ}+\tan17^\circ\cdot\tan73^\circ$.
 
@@ -56,6 +60,8 @@ Vậy $M=2$.
 :::
 
 ### Dạng 2. Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng
+
+Các hệ thức trong tam giác vuông giúp giải tam giác khi biết một cạnh và một góc nhọn.
 
 :::example
 Giải tam giác $ABC$ vuông tại $A$, biết $AC=4$ cm, $\widehat{B}=50^\circ$ (cạnh làm tròn đến hàng phần trăm).
@@ -85,6 +91,8 @@ Vậy $\widehat C=40^\circ$, $AB\approx3{,}36$ cm, $BC\approx5{,}22$ cm.
 
 ### Dạng 3. Tính bốn tỉ số
 
+Khi biết hai cạnh của tam giác vuông, bạn tính được cả bốn tỉ số lượng giác của một góc nhọn.
+
 :::example
 Cho tam giác $ABC$ vuông tại $A$ có $AB=8$ cm, $AC=6$ cm. Tính các tỉ số lượng giác của góc $B$.
 
@@ -98,6 +106,8 @@ Vậy $\sin B=\dfrac35$, $\cos B=\dfrac45$, $\tan B=\dfrac34$, $\cot B=\dfrac43$
 :::
 
 ### Dạng 4. Biết cạnh huyền và một góc nhọn
+
+Biết cạnh huyền và một góc nhọn, bạn dùng sin và côsin để tìm hai cạnh góc vuông.
 
 :::example
 Cho tam giác $ABC$ vuông tại $A$ có $BC=12$ cm, $\widehat{B}=40^\circ$. Tính $AC$ và $AB$ (làm tròn đến hàng phần trăm).

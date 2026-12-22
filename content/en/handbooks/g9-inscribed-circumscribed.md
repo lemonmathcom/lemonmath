@@ -10,6 +10,8 @@ description: "Explore circumcircles, incircles and cyclic quadrilaterals with fo
 
 You have a piece of card shaped like a right-angled triangle with shorter sides of 9 cm and 12 cm. Could you cut out a circular disc of radius 3 cm without going over an edge?
 
+That disc is the incircle of the triangle, and this guide shows you how to find its radius. From angles at the circumference to cyclic quadrilaterals and regular polygons, each section is tied to a clear diagram.
+
 ## Key ideas
 
 :::theorem The inscribed angle theorem
@@ -51,6 +53,8 @@ $$\alpha=\frac{(n-2)\cdot180^\circ}{n}.$$
 
 ### Example 1. Finding arc measures from angles at the circumference
 
+Use this to link an angle at the circumference to the arc it stands on.
+
 :::example
 The points $A$, $B$, $C$ lie on the circle $(O)$ with $\angle BAC=40^\circ$ and $\angle ABC=75^\circ$. Find the measures of the minor arcs $BC$, $AC$ and $AB$.
 
@@ -70,6 +74,8 @@ So the arcs $BC$, $AC$, $AB$ measure $80^\circ$, $150^\circ$ and $130^\circ$ res
 :::
 
 ### Example 2. An equilateral triangle inside a circle
+
+An equilateral triangle shares one centre for its circumcircle and incircle, which makes calculations neat.
 
 :::example
 An equilateral triangle is inscribed in a circle of radius $4$ cm. Find the side of the triangle.
@@ -93,6 +99,8 @@ So the side of the equilateral triangle is $4\sqrt3$ cm.
 
 ### Example 3. Proving four points lie on a circle
 
+To show four points lie on a circle, look for opposite angles that add up to a straight angle.
+
 :::example
 The triangle $ABC$ is right-angled at $A$. Take a point $M$ on the side $AC$ ($M$ different from $A$ and $C$) and draw $MD\perp BC$ at $D$. Prove that the quadrilateral $ABDM$ is cyclic and that $\angle MBD=\angle MAD$.
 
@@ -114,6 +122,8 @@ So $ABDM$ is cyclic and $\angle MBD=\angle MAD$.
 :::
 
 ### Example 4. Counting sides from an interior angle
+
+All sides and angles of a regular polygon are equal, so one interior angle tells you how many sides it has.
 
 :::example
 Each angle of a regular polygon is $140^\circ$. How many sides does it have?

@@ -10,6 +10,8 @@ description: "Toán lớp 9 • Đường tròn. Học qua 4 ví dụ và tự t
 
 Từ đỉnh tháp cao $80$ m nhìn ra biển, bạn thấy đường chân trời. Làm sao ước tính khoảng cách từ mắt bạn đến đó?
 
+Câu hỏi ấy dẫn ta tới tiếp tuyến của đường tròn, một trong những ý tưởng đẹp nhất của chương. Cẩm nang này đi từ đường tròn, cung và dây đến độ dài cung, diện tích hình quạt và vị trí tương đối của đường thẳng với đường tròn.
+
 ## Kiến thức cần nhớ
 
 :::theorem Vị trí của điểm $M$ đối với đường tròn $(O; R)$
@@ -72,6 +74,8 @@ Nếu hai tiếp tuyến của $(O)$ tại $A$ và $B$ cắt nhau tại $M$ thì
 
 ### Dạng 1. Mở đầu về đường tròn
 
+Bạn dùng dạng này khi cần xác định một điểm nằm trong, trên hay ngoài đường tròn bằng cách so khoảng cách với bán kính.
+
 :::example
 Một chiếc loa đặt tại $O$ nghe rõ trong bán kính $30$ m. Từ $O$, nhà $H_1$ ở $18$ m về phía đông rồi $24$ m về phía bắc; nhà $H_2$: $20$ m đông, $25$ m bắc; nhà $H_3$: $10$ m đông, $27$ m bắc. Nhà nào nghe rõ, nhà nào ở đúng biên, nhà nào ở ngoài vùng nghe rõ?
 
@@ -90,6 +94,8 @@ Vậy $H_3$ nghe rõ, $H_1$ ở đúng biên, $H_2$ ở ngoài vùng nghe rõ.
 
 ### Dạng 2. Cung và dây của một đường tròn
 
+Dây càng gần tâm thì càng dài, và đường kính là dây dài nhất của đường tròn.
+
 :::example
 Cho đường tròn $(O; 13\text{ cm})$ và dây $AB=24$ cm. Tính khoảng cách từ $O$ đến $AB$.
 
@@ -107,6 +113,8 @@ Vậy khoảng cách từ $O$ đến $AB$ là $5$ cm.
 :::
 
 ### Dạng 3. Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên
+
+Độ dài cung và diện tích hình quạt đều tỉ lệ với số đo cung, nên bạn chỉ cần nhớ một ý tưởng chung.
 
 :::example
 Một cung $90^\circ$ có độ dài $4\pi$ cm. Tính bán kính của đường tròn.
@@ -130,6 +138,8 @@ Vậy bán kính của đường tròn là $8$ cm.
 :::
 
 ### Dạng 4. Vị trí tương đối của đường thẳng và đường tròn
+
+Vị trí tương đối của đường thẳng và đường tròn được quyết định bởi khoảng cách từ tâm đến đường thẳng.
 
 :::example
 Từ đỉnh $M$ của một tháp cao $80$ m, ta nhìn ra biển đến đường chân trời tại $A$, với $MA$ tiếp xúc với Trái Đất. Coi mặt cắt Trái Đất là đường tròn tâm $O$ bán kính $6400$ km. Tính $MA$ (làm tròn kết quả đến hàng đơn vị của ki-lô-mét).

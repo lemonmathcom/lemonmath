@@ -10,6 +10,8 @@ description: "Toán lớp 9 • Hình trụ, hình nón và hình cầu. Học q
 
 Ba quả bóng bàn đường kính $4$ cm xếp chồng vừa khít trong một hộp hình trụ. Giữa các quả bóng và thành hộp vẫn còn bao nhiêu phần trăm thể tích trống?
 
+Câu hỏi nhỏ ấy nối hai hình quen thuộc là hình trụ và hình cầu. Cẩm nang này giúp bạn tính diện tích và thể tích của hình trụ, hình nón và hình cầu.
+
 ## Kiến thức cần nhớ
 
 :::theorem Hình trụ bán kính đáy $r$, chiều cao $h$
@@ -28,6 +30,8 @@ $$S=4\pi R^2,\qquad V=\frac43\pi R^3.$$
 
 ### Dạng 1. Hình trụ và hình nón
 
+Bạn dùng dạng này khi gặp hình trụ hay hình nón, và việc nhận đúng bán kính đáy, chiều cao là bước đầu tiên.
+
 :::example
 Giả sử sảnh một nhà văn hoá có $8$ cột hình trụ, mỗi cột đường kính $0{,}4$ m, cao $3{,}5$ m. Người ta sơn mặt xung quanh các cột; mỗi lít sơn phủ được $10$ m². Cần mua ít nhất bao nhiêu lít sơn (sơn bán theo từng lít)?
 
@@ -45,6 +49,8 @@ Vậy cần mua ít nhất $4$ lít sơn.
 :::
 
 ### Dạng 2. Hình cầu
+
+Mọi công thức của hình cầu chỉ cần bán kính, nên bạn hãy tìm bán kính trước tiên.
 
 :::example
 Một mặt cầu có diện tích $64\pi$ cm². Tính bán kính và thể tích của hình cầu.
@@ -74,6 +80,8 @@ Vậy bán kính hình cầu là $4$ cm và thể tích là $\dfrac{256\pi}{3}$ 
 
 ### Dạng 3. Tính diện tích và thể tích hình trụ
 
+Khi tính diện tích và thể tích hình trụ, bạn để ý đề hỏi diện tích xung quanh hay toàn phần.
+
 :::example
 Một hình trụ có bán kính đáy $5$ cm và chiều cao $12$ cm. Tính diện tích xung quanh, diện tích toàn phần và thể tích (làm tròn kết quả đến hàng phần trăm).
 
@@ -89,6 +97,8 @@ Vậy $S_{xq}\approx376{,}99$ cm², $S_{tp}\approx534{,}07$ cm² và $V\approx94
 :::
 
 ### Dạng 4. Mặt cắt của quả cầu
+
+Mặt cắt của quả cầu luôn là hình tròn, và định lí Pythagore giúp tìm bán kính của nó.
 
 :::example
 Một quả cầu có bán kính $13$ cm. Cắt quả cầu bằng một mặt phẳng cách tâm $5$ cm. Tính bán kính và diện tích của mặt cắt.

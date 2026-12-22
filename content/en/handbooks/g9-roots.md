@@ -93,6 +93,8 @@ Make sure that every denominator, as well as any factor used to multiply both th
 
 ### Type 1. Evaluating square roots and cube roots
 
+Use this whenever you need to work out or estimate square and cube roots before longer manipulations.
+
 **What to look for.** The problem contains perfect squares, perfect cubes or powers inside radical signs.
 
 **Work it through**
@@ -125,6 +127,8 @@ Check: $9^2=81$, $(\dfrac12)^2=\dfrac14$ and $(-5)^3=-125$. The root values used
 :::
 
 ### Type 2. Simplifying sums and differences of radicals
+
+Only like radicals can be added or subtracted, so take factors outside the root first.
 
 **What to look for.** The numbers inside the radicals are different but may contain the same non-square factor.
 
@@ -159,6 +163,8 @@ Once all the surds have the same square root, you can collect like terms.
 
 ### Type 3. Rationalising denominators
 
+Rationalising a denominator tidies an expression, and the difference of two squares is often the key.
+
 **What to look for.** The denominator of a fraction contains a radical or a sum or difference involving radicals.
 
 **Work it through**
@@ -191,6 +197,8 @@ As a check, combining the original fractions over a common denominator gives a n
 :::
 
 ### Type 4. Simplifying radical expressions containing variables
+
+When an expression contains a variable, state the conditions first and then simplify.
 
 **What to look for.** A variable appears inside a radical, often together with fractions or algebraic identities.
 

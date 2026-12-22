@@ -10,6 +10,8 @@ description: "Explore circles with four worked examples and ten practice questio
 
 You’re looking out to sea from the top of an 80 m tower. How far would a straight line from your eye to the horizon stretch if the Earth were a perfect sphere?
 
+The question leads to the tangent to a circle, one of the most elegant ideas in this chapter. This guide moves from circles, arcs and chords to arc length, sector area and how a line can sit relative to a circle.
+
 ## Key ideas
 
 :::theorem Position of a point $M$ relative to the circle $(O, R)$
@@ -72,6 +74,8 @@ If the tangents to $(O)$ at $A$ and $B$ meet at $M$, then:
 
 ### Example 1. Which houses are within earshot?
 
+Use this to decide whether a point lies inside, on or outside a circle by comparing its distance with the radius.
+
 :::example
 A loudspeaker at $O$ can be heard clearly within a radius of $30$ m. From $O$, house $H_1$ is $18$ m east and then $24$ m north; house $H_2$: $20$ m east, $25$ m north; house $H_3$: $10$ m east, $27$ m north. Which house hears it clearly, which is exactly on the edge, and which is outside the range?
 
@@ -90,6 +94,8 @@ So $H_3$ hears it clearly, $H_1$ is exactly on the edge and $H_2$ is outside the
 
 ### Example 2. Finding the distance from a chord to the centre
 
+The closer a chord is to the centre, the longer it is, and a right-angled triangle links the two.
+
 :::example
 Consider the circle $(O, 13\text{ cm})$ and a chord $AB=24$ cm. Find the distance from $O$ to $AB$.
 
@@ -107,6 +113,8 @@ So the distance from $O$ to $AB$ is $5$ cm.
 :::
 
 ### Example 3. Working backwards from an arc length
+
+Arc length and sector area both scale with the angle, so one shared idea covers both.
 
 :::example
 An arc of $90^\circ$ has length $4\pi$ cm. Find the radius of the circle.
@@ -130,6 +138,8 @@ So the radius of the circle is $8$ cm.
 :::
 
 ### Example 4. How far away is the horizon?
+
+Whether a line misses, touches or cuts a circle depends on its distance from the centre.
 
 :::example
 From the top $M$ of a tower $80$ m high, we look out to sea to the horizon at $A$, where $MA$ touches the Earth. Take a cross-section of the Earth to be a circle with centre $O$ and radius $6400$ km. Find $MA$ (give your answer to the nearest kilometre).
