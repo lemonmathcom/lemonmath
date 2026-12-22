@@ -5,7 +5,7 @@ description: Tạo phiếu Toán từ ngân hàng đề. Làm trực tuyến, in
 
 ## Chọn câu cho phiếu
 
-Trong **Ngân hàng đề**, chọn **Theo bài học** nếu em đã biết lớp và bài cần ôn. Chọn **Theo dạng bài** nếu em muốn luyện riêng một dạng. Chọn số câu rồi xem trước phiếu.
+Trong **Ngân hàng đề**, chọn **Theo bài học** nếu bạn đã biết lớp và bài cần ôn. Chọn **Theo dạng bài** nếu bạn muốn luyện riêng một dạng. Chọn số câu rồi xem trước phiếu.
 
 Với **Theo bài học**:
 1. Chọn **lớp** (hoặc lộ trình ôn thi). Cây **chương, bài** hiện ra: tích cả chương hay từng bài, số trong ngoặc là số câu đang có.
@@ -17,21 +17,21 @@ Với **Theo dạng bài**, chọn lớp, chủ đề, dạng bài, mức độ,
 
 ## Gửi phiếu, in ra giấy hoặc làm ngay
 
-**Gửi cho bạn.** Bấm **Sao chép liên kết phiếu** rồi dán vào tin nhắn. Bạn của em mở được cùng bộ câu hỏi. Những gì em đã điền chỉ hiện trong lần mở này và không đi theo liên kết.
+**Gửi cho bạn.** Bấm **Sao chép liên kết phiếu** rồi dán vào tin nhắn. Người nhận mở được cùng bộ câu hỏi. Những gì bạn đã điền chỉ hiện trong lần mở này và không đi theo liên kết.
 
 **In ra giấy.** Xem trước từng trang A4 rồi bấm **Tải PDF** hoặc **In**.
 
-**Làm ngay.** Bấm **Làm phiếu trực tuyến**. Nếu phiếu có câu trắc nghiệm, làm xong em bấm **Nộp bài** để xem điểm.
+**Làm ngay.** Bấm **Làm phiếu trực tuyến**. Nếu phiếu có câu trắc nghiệm, làm xong bạn bấm **Nộp bài** để xem điểm.
 
 ## Đọc điểm và sửa bài
 
-- Điểm trên 10 chỉ tính phần trắc nghiệm. Các câu có số điểm như nhau. Với câu đúng sai, em cần trả lời đúng tất cả các ý mới được tính điểm cho câu đó.
-- Dưới mỗi câu sai, em sẽ thấy đáp án đúng và lời giải nếu có. Bấm **Xem đáp án** để kiểm tra các câu khác và tự đối chiếu phần trả lời ngắn, tự luận.
+- Điểm trên 10 chỉ tính phần trắc nghiệm. Các câu có số điểm như nhau. Với câu đúng sai, bạn cần trả lời đúng tất cả các ý mới được tính điểm cho câu đó.
+- Dưới mỗi câu sai, bạn sẽ thấy đáp án đúng và lời giải nếu có. Bấm **Xem đáp án** để kiểm tra các câu khác và tự đối chiếu phần trả lời ngắn, tự luận.
 
-Chọn một câu sai, tìm dòng cần sửa rồi bấm **Làm lại các câu sai** dưới điểm số. Nộp lần nữa để xem em đã sửa đúng bao nhiêu câu, còn sai bao nhiêu và câu nào chưa làm xong.
+Chọn một câu sai, tìm dòng cần sửa rồi bấm **Làm lại các câu sai** dưới điểm số. Nộp lần nữa để xem bạn đã sửa đúng bao nhiêu câu, còn sai bao nhiêu và câu nào chưa làm xong.
 
 ## Tạo thêm mã đề
 
 Bấm **Bộ câu khác** để đổi đề. Dùng lại cùng mã để mở đúng phiếu đã tạo. Có thể tạo từ 2 đến 4 mã đề.
 
-Cài đặt lần trước được giữ lại trên máy của em.
+Cài đặt lần trước được giữ lại trên máy của bạn.

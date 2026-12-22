@@ -11,7 +11,7 @@ minutes: 45
 - Dùng tỉ số đồng dạng: độ dài nhân với $k$ thì diện tích nhân với $k^2$.
 :::
 
-Trong một đề UKMT hay AMC, gần một phần tư số câu có hình vẽ. Điều thú vị là hầu như không câu nào cần đến công thức phức tạp: chỉ vài sự kiện về góc, định lí Pythagore, vài cách tính diện tích, và một con mắt biết nhìn ra hình quen thuộc ẩn trong hình lạ. Bí quyết thường nằm ở một đường kẻ thêm, hoặc ở việc tính phần "thừa ra" thay vì tính thẳng phần cần tìm. Bài này gom lại những công cụ đó để em dùng được ngay.
+Trong một đề UKMT hay AMC, gần một phần tư số câu có hình vẽ. Điều thú vị là hầu như không câu nào cần đến công thức phức tạp: chỉ vài sự kiện về góc, định lí Pythagore, vài cách tính diện tích, và một con mắt biết nhìn ra hình quen thuộc ẩn trong hình lạ. Bí quyết thường nằm ở một đường kẻ thêm, hoặc ở việc tính phần "thừa ra" thay vì tính thẳng phần cần tìm. Bài này gom lại những công cụ đó để bạn dùng được ngay.
 
 ## Góc: những sự kiện cần thuộc
 
@@ -64,7 +64,7 @@ $$a^2+b^2=c^2.$$
 Ngược lại, nếu ba cạnh của một tam giác thỏa mãn $a^2+b^2=c^2$ thì tam giác đó vuông.
 :::
 
-Các đề thi rất thích những tam giác vuông có ba cạnh đều là số nguyên, gọi là **bộ ba Pythagore**. Nên thuộc lòng mấy bộ sau: $(3, 4, 5)$, $(5, 12, 13)$, $(8, 15, 17)$, $(7, 24, 25)$. Nhân cả ba số với cùng một số cũng được bộ ba mới, chẳng hạn $(6, 8, 10)$ hay $(9, 12, 15)$. Nhận ra chúng giúp em khỏi phải khai căn.
+Các đề thi rất thích những tam giác vuông có ba cạnh đều là số nguyên, gọi là **bộ ba Pythagore**. Nên thuộc lòng mấy bộ sau: $(3, 4, 5)$, $(5, 12, 13)$, $(8, 15, 17)$, $(7, 24, 25)$. Nhân cả ba số với cùng một số cũng được bộ ba mới, chẳng hạn $(6, 8, 10)$ hay $(9, 12, 15)$. Nhận ra chúng giúp bạn khỏi phải khai căn.
 
 :::example Chiếc thang trượt
 Một chiếc thang dài $13$ m dựa vào tường, chân thang cách chân tường $5$ m. Đầu thang trượt xuống sao cho nó chỉ còn cao $5$ m so với mặt đất. Chân thang đã trượt ra xa thêm bao nhiêu mét?
@@ -134,7 +134,7 @@ Ai cũng từng vấp những lỗi này. Khi bí, hãy quay lại hình vuông 
 :::
 
 :::tip Kẻ thêm một đường
-Khi chưa thấy hướng đi, hãy thử kẻ một đường chéo, một đường cao, hoặc nối tâm đường tròn với các điểm trên đường tròn. Đường kẻ thêm thường tạo ra một tam giác vuông hoặc một tam giác cân mà em đã biết cách xử lí.
+Khi chưa thấy hướng đi, hãy thử kẻ một đường chéo, một đường cao, hoặc nối tâm đường tròn với các điểm trên đường tròn. Đường kẻ thêm thường tạo ra một tam giác vuông hoặc một tam giác cân mà bạn đã biết cách xử lí.
 :::
 
 :::terms

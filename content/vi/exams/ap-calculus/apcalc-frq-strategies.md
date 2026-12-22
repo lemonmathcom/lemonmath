@@ -145,7 +145,7 @@ Một chất điểm xuất phát từ $x(0)=12$ mét. Đồ thị vận tốc t
 3. <span data-drill-skill="calc.extrema"></span>Xác định thời điểm vị trí nhỏ nhất là $t=2$ giây.
 4. <span data-drill-skill="calc.extrema"></span>Giải thích rằng vận tốc chuyển từ âm sang dương nên vị trí giảm rồi tăng. Hoặc so sánh $x(0)=12$, $x(2)=8$ và $x(5)=12{,}5$.
 
-Nếu ra $8{,}5$ mét, em đã tính quãng đường. Nếu ra $0{,}5$ mét, em mới tính độ dịch chuyển. Câu hỏi yêu cầu vị trí cuối.
+Nếu ra $8{,}5$ mét, bạn đã tính quãng đường. Nếu ra $0{,}5$ mét, bạn mới tính độ dịch chuyển. Câu hỏi yêu cầu vị trí cuối.
 :::
 
 </div>

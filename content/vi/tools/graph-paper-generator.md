@@ -5,7 +5,7 @@ description: Tạo giấy ô vuông, giấy ô li, giấy chấm, lưới tam gi
 
 ## Thử một ví dụ
 
-Em định vẽ đồ thị có cả giá trị âm? Chọn giấy có trục tọa độ. Nhìn vào bản xem trước, đếm số ô bên trái và bên dưới gốc tọa độ để xem có đủ chỗ cho các điểm cần vẽ không.
+Bạn định vẽ đồ thị có cả giá trị âm? Chọn giấy có trục tọa độ. Nhìn vào bản xem trước, đếm số ô bên trái và bên dưới gốc tọa độ để xem có đủ chỗ cho các điểm cần vẽ không.
 
 ## Cách dùng
 

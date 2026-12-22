@@ -10,7 +10,7 @@ minutes: 50
 - Đổi đơn vị diện tích, thể tích, dung tích mà không lạc mất một thừa số $10$.
 :::
 
-Một bồn nước hình trụ cao $1{,}2$ m, bán kính $0{,}5$ m, được bơm đầy với tốc độ $12$ lít mỗi phút. Bao lâu thì đầy? Câu hỏi này không có gì khó, vậy mà nhiều em vẫn làm sai. Các em tính thể tích đúng, rồi trượt chân ở đúng bước cuối: đổi mét khối sang lít.
+Một bồn nước hình trụ cao $1{,}2$ m, bán kính $0{,}5$ m, được bơm đầy với tốc độ $12$ lít mỗi phút. Bao lâu thì đầy? Câu hỏi này không có gì khó, vậy mà nhiều bạn vẫn làm sai. Các em tính thể tích đúng, rồi trượt chân ở đúng bước cuối: đổi mét khối sang lít.
 
 "Mensuration" chỉ có nghĩa là đo: đo độ dài, diện tích, thể tích. Phần này mang lại điểm đều đặn trong mọi đề IGCSE, và cách làm gần như lúc nào cũng vậy. Chọn đúng công thức, thay số cẩn thận, và để mắt tới đơn vị. Bài này đi lần lượt từng loại hình, rồi quay lại với chiếc bồn nước.
 

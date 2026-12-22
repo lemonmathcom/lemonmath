@@ -5,9 +5,9 @@ description: Cộng, trừ, nhân, chia, rút gọn, quy đồng mẫu số, so 
 
 ## Thử một ví dụ
 
-Số nào lớn hơn, 2 1/3 hay 3/4? Em thử đoán trước khi nhập. Một số đã lớn hơn 2, số kia còn chưa tới 1.
+Số nào lớn hơn, 2 1/3 hay 3/4? Bạn thử đoán trước khi nhập. Một số đã lớn hơn 2, số kia còn chưa tới 1.
 
-Chọn **So sánh**. Gõ `2 1/3` vào ô thứ nhất, nhớ để một dấu cách sau số 2. Gõ `3/4` vào ô thứ hai. Kết quả hiện ngay khi em gõ. Nếu thấy khác dự đoán, xem lại dấu cách trước khi đọc lời giải.
+Chọn **So sánh**. Gõ `2 1/3` vào ô thứ nhất, nhớ để một dấu cách sau số 2. Gõ `3/4` vào ô thứ hai. Kết quả hiện ngay khi bạn gõ. Nếu thấy khác dự đoán, xem lại dấu cách trước khi đọc lời giải.
 
 ## Cách dùng
 

@@ -12,7 +12,7 @@ type: test
 1. Bấm giờ **60 phút**. Chỉ dùng bút và giấy nháp: không máy tính, không dùng thước để đo.
 2. Làm đều tay mười lăm câu đầu. Phần lớn chỉ cần một ý và một chút cẩn thận.
 3. Dành thời gian còn lại cho các câu 16 đến 25. Hãy thử trường hợp nhỏ, vẽ hình hoặc thử các phương án.
-4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu em đã đoán.
+4. Nộp bài để xem điểm, rồi đọc lời giải của mọi câu sai và mọi câu bạn đã đoán.
 
 ## Đề thi
 
@@ -216,7 +216,7 @@ D. $219$
 Thử trường hợp nhỏ: $10^4-25=9975$ và $10^5-25=99975$. Tổng quát, $10^{n}-25$ gồm $n-2$ chữ số $9$ rồi đến $75$. Với $n=25$: $23\cdot9+7+5=207+12=219$.
 
 ::mc VDC
-Em leo một cầu thang $8$ bậc, mỗi lần bước $1$ hoặc $2$ bậc. Có bao nhiêu cách lên đến đỉnh?
+Bạn leo một cầu thang $8$ bậc, mỗi lần bước $1$ hoặc $2$ bậc. Có bao nhiêu cách lên đến đỉnh?
 A. $21$
 B. $34$
 C. $55$
@@ -245,7 +245,7 @@ $10=10$ hoặc $10=5\cdot2$, nên số đó có dạng $p^9$ hoặc $p^4q$. Nh�
 
 ## Sau khi làm đề
 
-Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
+Dùng bảng sau để biết nên ôn bài nào cho mỗi câu bạn làm sai.
 
 | Câu | Nên ôn |
 |---|---|
@@ -275,4 +275,4 @@ Dùng bảng sau để biết nên ôn bài nào cho mỗi câu em làm sai.
 | 24 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 | 25 | [Số học: chia hết, số dư và chữ số tận cùng](lesson:oly-number-theory) |
 
-Hãy so điểm của đề này với đề số 1. Nếu một mảng cứ làm em mất điểm, hãy dành một tuần cho bài học của mảng đó trước khi làm đề tiếp theo. Và tiếp tục ghi mọi mẹo mới vào cuốn sổ của em.
+Hãy so điểm của đề này với đề số 1. Nếu một mảng cứ làm bạn mất điểm, hãy dành một tuần cho bài học của mảng đó trước khi làm đề tiếp theo. Và tiếp tục ghi mọi mẹo mới vào cuốn sổ của bạn.

@@ -272,7 +272,7 @@ Vậy qua nhiều lượt chơi, trung bình người chơi lỗ $0{,}50$ đô l
 :::
 
 :::exercise Thử thách
-Một học sinh đoán ngẫu nhiên $10$ câu trắc nghiệm, mỗi câu $4$ phương án. Tính xác suất để em đúng ít nhất $5$ câu.
+Một học sinh đoán ngẫu nhiên $10$ câu trắc nghiệm, mỗi câu $4$ phương án. Tính xác suất để bạn đúng ít nhất $5$ câu.
 
 ::hint
 **Kiến thức:** nhị thức với $n=10$, $p=0{,}25$; $P(X\ge5)=1-P(X\le4)$.

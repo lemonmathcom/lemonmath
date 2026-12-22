@@ -11,7 +11,7 @@ minutes: 45
 - Tính số hạng và tổng của dãy số cách đều, và rút gọn những tổng "tự triệt tiêu".
 :::
 
-Hãy thử tính $2027^2-2023^2$ mà không dùng máy tính. Nếu bình phương từng số rồi trừ, em sẽ mất vài phút và rất dễ sai. Nhưng với một hằng đẳng thức quen thuộc, phép tính chỉ còn một dòng. Các câu đại số trong đề UKMT và AMC gần như luôn như vậy: chúng không đòi hỏi biến đổi dài dòng, mà thưởng cho người nhìn ra cấu trúc. Bài này giới thiệu những cấu trúc gặp nhiều nhất: hằng đẳng thức, tổng và tích, hệ phương trình đối xứng, và dãy số.
+Hãy thử tính $2027^2-2023^2$ mà không dùng máy tính. Nếu bình phương từng số rồi trừ, bạn sẽ mất vài phút và rất dễ sai. Nhưng với một hằng đẳng thức quen thuộc, phép tính chỉ còn một dòng. Các câu đại số trong đề UKMT và AMC gần như luôn như vậy: chúng không đòi hỏi biến đổi dài dòng, mà thưởng cho người nhìn ra cấu trúc. Bài này giới thiệu những cấu trúc gặp nhiều nhất: hằng đẳng thức, tổng và tích, hệ phương trình đối xứng, và dãy số.
 
 ## Hằng đẳng thức để tính nhanh
 
@@ -106,7 +106,7 @@ Ai cũng từng vấp những lỗi này. Hãy nhớ lại $2027^2-2023^2$: nhì
 :::
 
 :::tip Thử với số nhỏ
-Khi gặp một tổng dài, hãy tính vài trường hợp nhỏ: $1$, $1+3$, $1+3+5$ cho $1, 4, 9$. Quy luật hiện ra ngay, và em có một cách để kiểm tra lại đáp số.
+Khi gặp một tổng dài, hãy tính vài trường hợp nhỏ: $1$, $1+3$, $1+3+5$ cho $1, 4, 9$. Quy luật hiện ra ngay, và bạn có một cách để kiểm tra lại đáp số.
 :::
 
 :::terms

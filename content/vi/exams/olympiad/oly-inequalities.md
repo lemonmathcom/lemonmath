@@ -8,7 +8,7 @@ minutes: 50
 - Chứng minh bất đẳng thức bằng cách viết hiệu hai vế thành tổng các bình phương.
 - Dùng bất đẳng thức Cô-si (AM-GM) để tìm giá trị nhỏ nhất của một tổng hoặc giá trị lớn nhất của một tích.
 - Dùng bất đẳng thức Bunhiacốpxki (Cauchy-Schwarz), kể cả dạng phân thức, khi đề cho một điều kiện ràng buộc các biến.
-- Luôn kiểm tra khi nào xảy ra dấu bằng, để "giá trị nhỏ nhất" em tìm được thực sự đạt được.
+- Luôn kiểm tra khi nào xảy ra dấu bằng, để "giá trị nhỏ nhất" bạn tìm được thực sự đạt được.
 :::
 
 Ở mức UKMT Senior hay AMC 12, câu hỏi kiểu "tìm giá trị nhỏ nhất của ..." hay "chứng minh ... với mọi $x$ dương" xuất hiện gần như trong mọi đề. Nhiều bạn thử dùng đạo hàm, hoặc thử vài số rồi đoán. Có một con đường ngắn hơn nhiều: ba công cụ nhỏ, cùng dựa trên một sự thật đơn giản là bình phương thì không bao giờ âm. Khi đã quen, những câu này thường chỉ cần hai, ba dòng.
@@ -111,14 +111,14 @@ Vậy giá trị nhỏ nhất là $9$.
 
 :::warning Những chỗ hay nhầm
 - **Quên điều kiện về dấu.** Cô-si cần các số không âm. Với $x$ âm, tổng $x+\dfrac1x$ là số âm, nên "$x+\dfrac1x\ge2$" sai.
-- **Chặn dưới nhưng không bao giờ đạt được.** Chỉ ra một biểu thức $\ge5$ chưa chứng tỏ $5$ là giá trị nhỏ nhất. Em phải tìm được giá trị của các biến cho đúng $5$.
+- **Chặn dưới nhưng không bao giờ đạt được.** Chỉ ra một biểu thức $\ge5$ chưa chứng tỏ $5$ là giá trị nhỏ nhất. Bạn phải tìm được giá trị của các biến cho đúng $5$.
 - **Dùng Cô-si khi tích không cố định.** Với $x^2+\dfrac{16}{x}$, chặn $2\sqrt{16x}$ vẫn còn phụ thuộc $x$, nên không cho biết gì. Hãy tách các số hạng để tích trở thành hằng số.
 - **Nhầm vế lớn, vế nhỏ.** Trong Bunhiacốpxki, bình phương của tổng các tích là vế **nhỏ hơn**.
 Ai cũng từng mắc những lỗi này. Sau mỗi đáp án, hãy tự hỏi: "Dấu bằng xảy ra tại giá trị nào, và giá trị đó có thỏa mãn điều kiện không?"
 :::
 
 :::tip Đoán điểm rơi trước
-Trong phần lớn bất đẳng thức Olympic, dấu bằng xảy ra khi các biến bằng nhau hoặc theo một tỉ lệ đơn giản. Hãy đoán trường hợp đó trước (ví dụ $x=3$ ở trên). Nó chỉ cho em cách tách các số hạng để Cô-si hay Bunhiacốpxki trở thành đẳng thức đúng tại đó. Người ta gọi đây là kĩ thuật "điểm rơi".
+Trong phần lớn bất đẳng thức Olympic, dấu bằng xảy ra khi các biến bằng nhau hoặc theo một tỉ lệ đơn giản. Hãy đoán trường hợp đó trước (ví dụ $x=3$ ở trên). Nó chỉ cho bạn cách tách các số hạng để Cô-si hay Bunhiacốpxki trở thành đẳng thức đúng tại đó. Người ta gọi đây là kĩ thuật "điểm rơi".
 :::
 
 :::terms

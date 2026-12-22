@@ -10,9 +10,9 @@ minutes: 50
 - Vẽ và đọc biểu đồ tần số (histogram) có độ rộng nhóm khác nhau bằng mật độ tần số, và đọc đồ thị tần số tích luỹ.
 :::
 
-Một túi có $5$ viên kẹo đỏ và $3$ viên kẹo xanh. Em lấy một viên, ăn luôn, rồi lấy viên nữa. Khả năng hai viên cùng màu là bao nhiêu? Nhiều em nhân $\tfrac58\times\tfrac58$ cho màu đỏ rồi dừng, và mắc hai lỗi trong một dòng. Viên thứ hai được lấy từ túi đã bớt một viên, và "cùng màu" còn gồm cả trường hợp hai viên xanh.
+Một túi có $5$ viên kẹo đỏ và $3$ viên kẹo xanh. Bạn lấy một viên, ăn luôn, rồi lấy viên nữa. Khả năng hai viên cùng màu là bao nhiêu? Nhiều bạn nhân $\tfrac58\times\tfrac58$ cho màu đỏ rồi dừng, và mắc hai lỗi trong một dòng. Viên thứ hai được lấy từ túi đã bớt một viên, và "cùng màu" còn gồm cả trường hợp hai viên xanh.
 
-Câu hỏi xác suất trong đề IGCSE hiếm khi khó về tính toán. Chúng kiểm tra xem em có đọc đúng tình huống không. Thống kê cũng vậy: phép tính ngắn, nhưng mỗi phép tính giấu một ý, như giá trị đại diện hay mật độ tần số, phải nắm chắc. Bài này đi qua từng ý một.
+Câu hỏi xác suất trong đề IGCSE hiếm khi khó về tính toán. Chúng kiểm tra xem bạn có đọc đúng tình huống không. Thống kê cũng vậy: phép tính ngắn, nhưng mỗi phép tính giấu một ý, như giá trị đại diện hay mật độ tần số, phải nắm chắc. Bài này đi qua từng ý một.
 
 ## Biến cố kết hợp và sơ đồ cây
 
@@ -43,7 +43,7 @@ Vậy xác suất là $\dfrac{13}{28}$, chọn **A**. Phương án B là kết q
 **Xác suất có điều kiện** hỏi xác suất *khi đã biết* một điều gì đó. Điều đã biết thu hẹp nhóm ta chọn: $P(B\mid A)$ bằng số phần tử thuộc cả $A$ và $B$ chia cho số phần tử thuộc $A$.
 
 :::example Bóng đá và bóng rổ
-Một lớp có $30$ học sinh, $18$ em chơi bóng đá, $12$ em chơi bóng rổ và $5$ em chơi cả hai. Chọn ngẫu nhiên một học sinh trong số các em chơi bóng đá. Tính xác suất em đó cũng chơi bóng rổ.
+Một lớp có $30$ học sinh, $18$ em chơi bóng đá, $12$ em chơi bóng rổ và $5$ em chơi cả hai. Chọn ngẫu nhiên một học sinh trong số các em chơi bóng đá. Tính xác suất bạn đó cũng chơi bóng rổ.
 
 **Lời giải.** Trong biểu đồ Ven, phần chung là $5$, chỉ bóng đá là $18-5=13$, chỉ bóng rổ là $12-5=7$, không chơi môn nào là $30-13-5-7=5$.
 
@@ -143,7 +143,7 @@ Vậy xác suất là $\dfrac{5}{36}$.
 :::
 
 :::exercise
-Một vòng quay không cân đối dừng ở ô đỏ với xác suất $0{,}15$. Quay $200$ lần. Em dự đoán vòng quay dừng ở ô đỏ bao nhiêu lần?
+Một vòng quay không cân đối dừng ở ô đỏ với xác suất $0{,}15$. Quay $200$ lần. Bạn dự đoán vòng quay dừng ở ô đỏ bao nhiêu lần?
 
 ::hint
 **Kiến thức:** tần số kì vọng $=$ xác suất $\times$ số lần thử.
