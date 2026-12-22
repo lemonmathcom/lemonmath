@@ -3895,6 +3895,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "8652bed7bba8378f3372bf44f7cdbcb12a68fa30"
+  },
+  "uki4je": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 7 năm học 2025–2026 – Trường THCS Hát Môn",
+   "source": "Trường THCS Hát Môn",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "7d4940e1d8ba7664185c382494843b1db59c05a8"
+  },
+  "4mofid": {
+   "grade": 7,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 7 năm học 2024–2025 – Trường THCS Mỹ Tiến",
+   "source": "Trường THCS Mỹ Tiến",
+   "year": "2024-2025",
+   "href": "",
+   "sha1": "8ad99be2083aaddff7387e6637c26e11792a817b"
   }
  },
  "questions": [
@@ -53172,6 +53188,153 @@
    "answer": "B",
    "solution": "Hình thoi có hai đường chéo bằng nhau cũng là hình chữ nhật, nên là hình vuông.",
    "lesson": "g8/rhombuses-and-squares",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uki4je",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Số vô tỉ và số hữu tỉ được gọi chung là gì?",
+   "options": [
+    "Số tự nhiên",
+    "Số thập phân",
+    "Số nguyên",
+    "Số thực"
+   ],
+   "answer": "D",
+   "solution": "Tập hợp số thực gồm tất cả các số hữu tỉ và các số vô tỉ.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "uki4je",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Giá trị của $\\sqrt{100}$ là bao nhiêu?",
+   "options": [
+    "$-10$",
+    "$10$",
+    "$-100$",
+    "$100$"
+   ],
+   "answer": "B",
+   "solution": "Vì $10^2=100$ và $10$ không âm nên $\\sqrt{100}=10$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Cộng, trừ, nhân, chia số hữu tỉ",
+   "variant": false,
+   "prompt": "Kết quả của phép tính $\\frac{-4}{3}\\cdot 1\\frac{5}{8}$ là gì?",
+   "options": [
+    "$\\frac{13}{12}$",
+    "$-\\frac{13}{12}$",
+    "$-2\\frac{1}{6}$",
+    "$2\\frac{1}{6}$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $-\\frac{4}{3}\\cdot\\frac{13}{8}=-\\frac{13}{6}=-2\\frac{1}{6}$.",
+   "lesson": "g7/rational-number-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+   "variant": false,
+   "prompt": "Số nguyên $n$ thỏa mãn $\\left(\\frac{8}{27}\\right)^n=\\left(\\frac{2}{3}\\right)^{12}$ là bao nhiêu?",
+   "options": [
+    "$n=12$",
+    "$n=8$",
+    "$n=4$",
+    "$n=6$"
+   ],
+   "answer": "C",
+   "solution": "Vì $\\frac{8}{27}=\\left(\\frac{2}{3}\\right)^3$ nên $3n=12$, suy ra $n=4$.",
+   "lesson": "g7/powers-of-rational-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Tập hợp các số thực",
+   "variant": false,
+   "prompt": "Làm tròn số $35{,}3256$ với độ chính xác $0{,}05$ ta được số nào?",
+   "options": [
+    "$35{,}3$",
+    "$35{,}33$",
+    "$35{,}32$",
+    "$35{,}325$"
+   ],
+   "answer": "A",
+   "solution": "Làm tròn đến hàng phần mười. Chữ số hàng phần trăm là $2<5$ nên kết quả là $35{,}3$.",
+   "lesson": "g7/set-of-real-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Tổng các góc trong một tam giác",
+   "variant": false,
+   "prompt": "Tam giác $ABC$ có $\\widehat A=60^\\circ$ và $\\widehat B=35^\\circ$. Số đo góc $C$ là bao nhiêu?",
+   "options": [
+    "$85^\\circ$",
+    "$80^\\circ$",
+    "$95^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "A",
+   "solution": "Tổng ba góc trong tam giác bằng $180^\\circ$ nên $\\widehat C=180^\\circ-60^\\circ-35^\\circ=85^\\circ$.",
+   "lesson": "g7/triangle-angle-sum",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "4mofid",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Tỉ lệ thức. Tính chất của dãy tỉ số bằng nhau",
+   "variant": false,
+   "prompt": "Giá trị của $x$ trong đẳng thức $\\frac{-1}{5}=\\frac{x}{-15}$ là bao nhiêu?",
+   "options": [
+    "$75$",
+    "$-3$",
+    "$3$",
+    "$-75$"
+   ],
+   "answer": "C",
+   "solution": "Nhân hai vế với $-15$ ta được $x=(-15)\\cdot\\frac{-1}{5}=3$.",
+   "lesson": "g7/proportions",
    "levels": [
     "TH"
    ]
