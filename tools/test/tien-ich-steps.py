@@ -2,7 +2,7 @@
 Each step: (name, JavaScript run on the page, or 'RELOAD', ms to wait before the picture)."""
 
 def show(sel):   # scroll so the element sits near the top of the screen
-    return "(() => { const e = document.querySelector('%s'); if (e) { e.scrollIntoView(); window.scrollBy(0, -80); } })()" % sel
+    return "(() => { const e = document.querySelector('%s'); if (e) { e.scrollIntoView({ behavior: 'instant', block: 'start' }); window.scrollBy({ top: -80, behavior: 'instant' }); } })()" % sel
 
 NAMES = 'Nguyễn An\\nTrần Bình\\nLê Chi\\nPhạm Dũng\\nHoàng Giang\\nVũ Hà\\nĐặng Khoa\\nBùi Lan\\nĐỗ Minh\\nHồ Nga\\nNgô Phúc\\nDương Quân'
 STEPS = {
@@ -12,7 +12,7 @@ STEPS = {
     ],
     'goi-ten-ngau-nhien': [
         ('nhap-lop', "(() => { const t = document.querySelector('#tl-names'); t.value = '" + NAMES + "'; t.dispatchEvent(new Event('input', { bubbles: true })); })()", 900),
-        ('vang-hom-nay', "(() => { const a = document.querySelector('.tl-away'); a.open = true; const b = a.querySelectorAll('.tl-away-n'); b[1].click(); b[4].click(); a.scrollIntoView(); window.scrollBy(0, -80); })()", 400),
+        ('vang-hom-nay', "(() => { const a = document.querySelector('.tl-away'); a.open = true; const b = a.querySelectorAll('.tl-away-n'); b[1].click(); b[4].click(); a.scrollIntoView({ behavior: 'instant' }); window.scrollBy({ top: -80, behavior: 'instant' }); })()", 400),
         ('goi-ten', "(() => { document.querySelector('.np-pick').click(); })()", 4500),
     ],
     'chia-nhom-ngau-nhien': [
