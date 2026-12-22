@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53456,
+  "questionCount": 53460,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64073,6 +64073,15 @@
     "162803881f880c252da0089e": {"source":"[[LM0]]Tập hợp nào dưới đây gồm các số nguyên âm?[[LM1]]\n","en":"[[LM0]]Which of the following sets consists entirely of negative integers?[[LM1]]\n"},
     "d325335d913107d7093f51f1": {"source":"[[LM0]]Các số [[LM1]] đều nhỏ hơn [[LM2]] nên đều là số nguyên âm.[[LM3]]\n","en":"[[LM0]]The numbers [[LM1]] are all less than [[LM2]], so they are negative integers.[[LM3]]\n"},
     "c3dfc0584fab457e8888a159": {"source":"[[LM0]]Trong tập số nguyên [[LM1]] tập hợp các ước của [[LM2]] là[[LM3]]\n","en":"[[LM0]]In the set of integers [[LM1]], what is the set of divisors of [[LM2]]?[[LM3]]\n"},
-    "31a1664e93765e41da7373fe": {"source":"[[LM0]]Vì [[LM1]] là số nguyên tố nên các ước nguyên của [[LM2]] gồm [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] is prime, the integer divisors of [[LM2]] are [[LM3]].[[LM4]]\n"}
+    "31a1664e93765e41da7373fe": {"source":"[[LM0]]Vì [[LM1]] là số nguyên tố nên các ước nguyên của [[LM2]] gồm [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] is prime, the integer divisors of [[LM2]] are [[LM3]].[[LM4]]\n"},
+    "a206dc7763f18bf07a52bb9b": {"source":"KIỂM TRA HỌC KÌ II MÔN TOÁN LỚP [[LM0]]","en":"Semester II Mathematics Exam, Grade [[LM0]]"},
+    "b370c8f681615c90241c5214": {"source":"[[LM0]]Tìm x:[[LM1]]\n[[LM2]]a) [[LM3]][[LM4]]\n[[LM5]]b) [[LM6]][[LM7]]\n","en":"[[LM0]]Solve for x.[[LM1]] [[LM2]]a) [[LM3]][[LM4]] [[LM5]]b) [[LM6]][[LM7]]\n"},
+    "b9f6c4ee6cbe5330abad3708": {"source":"[[LM0]]Bạn Nam đọc một cuốn truyện dày [[LM1]] trang trong [[LM2]] ngày. Ngày thứ nhất, Nam đọc được [[LM3]] tổng số trang. Tính số trang Nam đọc trong ngày thứ nhất.[[LM4]]\n","en":"[[LM0]]Nam read a book of [[LM1]] pages in [[LM2]] days. On the first day, he read [[LM3]] of the book. How many pages did he read on the first day?[[LM4]]\n"},
+    "84d852962f98dc7a017b831d": {"source":"[[LM0]]Số trang Nam đọc trong ngày thứ nhất là: [[LM1]] (trang). Vậy ngày thứ nhất Nam đọc được [[LM2]] trang.[[LM3]]\n","en":"[[LM0]]Multiplying the total number of pages by the fraction read gives [[LM1]] pages. Thus Nam read [[LM2]] pages on the first day.[[LM3]]\n"},
+    "6dcda0ae1266da5ff0774f5d": {"source":"[[LM0]]Hàm số bậc nhất là hàm số được cho bởi công thức [[LM1]], trong đó [[LM2]] và [[LM3]] là các số cho trước và [[LM4]]. Xét các đáp án, ta thấy hàm số [[LM5]] với điều kiện [[LM6]] là hàm số bậc nhất.[[LM7]]\n","en":"[[LM0]]A linear function has the form [[LM1]], where [[LM2]] and [[LM3]] are constants and [[LM4]]. The function [[LM5]] is linear because [[LM6]].[[LM7]]\n"},
+    "0856fa160d47ac0023411123": {"source":"[[LM0]]Thực hiện phép tính (Tính hợp lí nếu có thể):[[LM1]]\n[[LM2]]a) [[LM3]][[LM4]]\n[[LM5]]b) [[LM6]][[LM7]]\n","en":"[[LM0]]Evaluate the following expressions using shortcuts where possible.[[LM1]] [[LM2]]a) [[LM3]][[LM4]] [[LM5]]b) [[LM6]][[LM7]]\n"},
+    "63c01d839468977023d6ceec": {"source":"a) -[[LM0]]/[[LM1]]; b) [[LM2]]","en":"a) -[[LM0]]/[[LM1]]; b) [[LM2]]"},
+    "f03d9778d3374c7bc005ef9c": {"source":"[[LM0]]a) -[[LM1]]/[[LM2]]; b) [[LM3]][[LM4]]\n","en":"[[LM0]]a) -[[LM1]]/[[LM2]]; b) [[LM3]][[LM4]]\n"},
+    "038f515755a41cc389dbb4d9": {"source":"[[LM0]]a) Ta có [[LM1]]. b) [[LM2]].[[LM3]]\n","en":"[[LM0]]a) We have [[LM1]]. b) [[LM2]].[[LM3]]\n"}
   }
 }
