@@ -17,7 +17,7 @@ Suppose you send a message to $3$ people. Each person who receives it sends it o
 
 ## Powers and how to calculate them
 
-**Explore.** Look at these products made of equal factors: $3\times3$, $3\times3\times3$, $3\times3\times3\times3$. All we need to say is what the factor is and how many factors there are. We write $3\times3\times3\times3=3^4$.
+**Explore.** Look at the products $3\times3$, $3\times3\times3$, $3\times3\times3\times3$. The factor stays the same. What changes from one product to the next? A shorter way to write each product shows the factor and how often it appears. For instance, $3\times3\times3\times3=3^4$.
 
 :::theorem Power
 The power of $a$ with exponent $n$ ($n$ a natural number other than $0$) is the product of $n$ factors equal to $a$:
@@ -27,7 +27,7 @@ We call $a$ the **base** and $n$ the **exponent**. By convention $a^1=a$.
 It is read "$a$ to the power $n$". In particular $a^2$ is also read "$a$ squared" and $a^3$ is read "$a$ cubed".
 :::
 
-For example $2^5=2\times2\times2\times2\times2=32$ has base $2$ and exponent $5$. Note that $2^5$ is not $2\times5$.
+In $2^5=2\times2\times2\times2\times2=32$, the base is $2$ and the exponent is $5$. Compare $2^5$ with $2\times5$. How do the answers differ?
 
 ## Multiplying and dividing powers with the same base
 
@@ -66,7 +66,7 @@ Write $4507$ as a sum of powers of $10$.
 $$4507=4\times10^3+5\times10^2+0\times10+7.$$
 :::
 
-The next problem is the opening question, so we go step by step: *Understand, Plan, Solve, Look back*.
+Go back to the message at the start and find how many people receive it using the four steps *Understand, Plan, Solve, Look back*.
 
 :::example A message spreads
 A message is sent to $3$ people. Each recipient sends it on to $3$ other people, with nobody receiving it twice. How many people receive it in round $5$? How many people have received it in total after $5$ rounds?
@@ -113,11 +113,11 @@ Write $64$ as a power of $2$, of $4$ and of $8$.
 
 - $a^n$ is the product of $n$ factors $a$; $a$ is the base, $n$ is the exponent; $a^1=a$.
 - $a^m\times a^n=a^{m+n}$; $a^m\div a^n=a^{m-n}$ ($a\ne0$, $m\ge n$); $a^0=1$ ($a\ne0$).
-- $10^n$ is $1$ followed by $n$ zeros; every natural number is a sum of powers of $10$ times digits.
+- $10^n$ is $1$ followed by $n$ zeros. We can write any natural number as a sum by multiplying each digit by the corresponding power of $10$ and adding the products.
 
 ## Practice
 
-**A question to start with.** Which factor repeats and how many times?
+**A question to start with.** Which factor repeats? Count how many times it appears.
 
 :::exercise
 **Question 1.** Write as a power: a) $7\times7\times7\times7\times7$; b) $10\times10\times10$; c) $4\times4$.

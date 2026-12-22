@@ -13,7 +13,7 @@ minutes: 20
 
 A car leaves A at $6{:}30$ and travels the $168$ km to B at $48$ km/h, stopping for a $15$-minute rest on the way. At what time does the car arrive at B?
 
-This problem needs uniform motion and careful reading. Let's revise what you learnt in Year $5$.
+Read the question again. Did the car travel the whole way without stopping? Keep that detail in mind as you revisit the speed problems you met in Year $5$.
 
 ## Uniform motion
 
@@ -29,7 +29,7 @@ $$s=12\times\frac23=8\ (\text{km}).$$
 So the speed is $12$ km/h and in $40$ minutes the cyclist rides $8$ km.
 :::
 
-When a journey has two parts, the average speed is the total distance divided by the total time.
+What if the car travels at different speeds on two parts of the journey? To find its average speed, divide the total distance by the total time.
 
 :::example Average speed
 A vehicle goes from A to B, $120$ km, at $40$ km/h, then returns to A at $60$ km/h. Find the average speed for the whole round trip.
@@ -66,7 +66,7 @@ $$250\,000-50\,000=200\,000\ (\text{dong}).$$
 **Answer.** $200\,000$ dong.
 :::
 
-Now we answer the problem at the start, using *Understand, Plan, Solve, Look back*.
+Go back to the car travelling from A to B and work through the four steps of *Understand, Plan, Solve, Look back*.
 
 :::example The car from A to B
 A car leaves A at $6{:}30$ and travels the $168$ km to B at $48$ km/h, stopping for a $15$-minute rest on the way. At what time does it arrive at B?
@@ -109,14 +109,14 @@ $$6\text{ h }30\text{ min}+3\text{ h }45\text{ min}=9\text{ h }75\text{ min}=10\
 
 ## Summary
 
-- $v=s\div t$; $s=v\times t$; $t=s\div v$. Change the time to hours before calculating.
+- $v=s\div t$; $s=v\times t$; $t=s\div v$. If speed is in km/h, use hours for time.
 - Average speed $=$ total distance $\div$ total time.
 - Value of one unit: find the value of one, then multiply. Inverse proportion: the product of the two quantities stays the same.
 - Discount of $p\%$: discount $=$ price $\div100\times p$; new price $=$ old price $-$ discount.
 
 ## Practice
 
-**A question to start with.** What do you divide by to find the distance travelled in one hour?
+**A question to start with.** What should you divide the distance by to find how far the vehicle travels in one hour?
 
 :::exercise
 A car travels $175$ km in $3.5$ hours. Find the speed of the car.

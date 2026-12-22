@@ -15,9 +15,9 @@ Suppose you buy $1$ exercise book for $12$ thousand dong and $3$ pens at $7$ tho
 
 ## Expressions and the order of operations
 
-**Explore.** Let us check with real life: $3$ pens at $7$ thousand dong each cost $3\times7=21$ thousand dong, and adding the exercise book at $12$ thousand dong gives $33$ thousand dong. So Binh is right. In the expression $12+3\times7$, the product $3\times7$ is a separate amount of money, so it must be worked out before the addition.
+**Explore.** Start with the pens. Buying $3$ pens at $7$ thousand dong each costs $3\times7=21$ thousand dong. Add $12$ thousand dong for the exercise book and the total is $33$ thousand dong. So Binh is right. In $12+3\times7$, the product $3\times7$ gives the cost of the pens. Work it out before adding the cost of the exercise book.
 
-A string of numbers joined by operations (possibly with brackets) is called an **expression**. The result after carrying out the operations is called the **value** of the expression. So that everyone gets the same result, we agree on an order for the operations.
+Numbers joined by operations, sometimes with brackets, form an **expression**. The result of the calculation is the **value** of the expression. We use an agreed order of operations so that everyone gets the same result.
 
 :::theorem Expressions without brackets
 - If an expression has only addition and subtraction, or only multiplication and division, we calculate from left to right.
@@ -62,7 +62,7 @@ Calculate $100-\{5\times[4+(12-8)]\}$.
 
 :::
 
-The next problem is a word problem, so we go step by step: *Understand, Plan, Solve, Look back*.
+For the next word problem, work through the four steps *Understand, Plan, Solve, Look back*.
 
 :::example Change
 Suppose Lan buys $4$ boxes of biscuits at $25$ thousand dong a box and $3$ boxes of sweets at $18$ thousand dong a box. She gives the seller $200$ thousand dong. How much change does she get?
@@ -102,13 +102,13 @@ Suppose Lan buys $4$ boxes of biscuits at $25$ thousand dong a box and $3$ boxes
 
 ## Summary
 
-- Without brackets: powers first, then multiplication and division, then addition and subtraction; operations at the same level go from left to right.
+- Without brackets, work out powers first, then multiply and divide, and finally add and subtract. Work from left to right for operations at the same level.
 - With brackets: round $(\ )$, then square $[\ ]$, then curly $\{\ \}$.
-- To change the order, add brackets; for a word problem, write an expression first and then calculate.
+- Use brackets to change the order of operations. For a word problem, write an expression before you calculate.
 
 ## Practice
 
-**A question to start with.** With just addition and subtraction, which end do you start from?
+**A question to start with.** If you only have addition and subtraction, which end do you start from?
 
 :::exercise
 **Question 1.** Calculate: a) $60-25+15$; b) $72\div8\times3$.

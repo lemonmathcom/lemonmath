@@ -12,11 +12,11 @@ minutes: 25
 
 A bookshop gives a $15\%$ discount on a storybook that costs $80\,000$ dong. Lan has $70\,000$ dong. Does she have enough money to buy the book?
 
-To decide, we need to find out how much the book costs after the discount. That uses percentages, and decimals turn up along the way. They are really two ways of writing the same idea. We will review both, then come back and help Lan.
+To see whether Lan has enough money, you need the price after the discount. How much will she save? Let’s review how decimals and percentages can express the same value, then come back to Lan’s book.
 
 ## Let's explore
 
-Let us start with a small example. Lan's class has $40$ pupils, and $6$ of them wear glasses. We can write the part of the class that wears glasses in three ways:
+Of the $40$ pupils in Lan’s class, $6$ wear glasses. Here are three ways to write the fraction of the class that wears glasses.
 
 - as a fraction: $\dfrac{6}{40}=\dfrac{3}{20}=\dfrac{15}{100}$;
 - as a decimal: $\dfrac{15}{100}=0.15$;
@@ -148,11 +148,11 @@ So the warehouse had $800$ kg of rice at first.
 - Type 1: $(a\div b)\times100\%$. Type 2: $a\%$ of $b$ is $b\times a\div100$. Type 3: the whole with $a\%$ equal to $c$ is $c\div a\times100$.
 - After an $a\%$ discount the price is $(100-a)\%$ of the old price; after an $a\%$ increase it is $(100+a)\%$ of the old price. Each change is a percentage of the price just before it.
 
-Back to the opening question: to see whether Lan has enough money, we find the discount with type 2, subtract it, and compare with what she has. One thing to remember: a percentage is always a percentage of a particular number, so when you finish, check that you used the right whole.
+Back to Lan’s book. Use the method for type 2 to find the discount. Subtract it from the original price, then compare the new price with the money Lan has. Whenever you work with percentages, ask yourself which amount represents the whole.
 
 ## Practice
 
-**A question to start with.** Which number do you divide by which to get a decimal?
+**A question to start with.** To write a fraction as a decimal, which number do you divide by the denominator?
 
 :::exercise
 Write each fraction as a decimal and as a percentage: a) $\dfrac{3}{4}$; b) $\dfrac{7}{20}$.

@@ -15,9 +15,9 @@ Giả sử bạn mua $1$ quyển vở giá $12$ nghìn đồng và $3$ cây bút
 
 ## Biểu thức và thứ tự thực hiện phép tính
 
-**Khám phá.** Hãy kiểm tra bằng đời sống: $3$ cây bút giá $7$ nghìn đồng mỗi cây tốn $3\times7=21$ nghìn đồng, cộng thêm quyển vở $12$ nghìn đồng được $33$ nghìn đồng. Vậy Bình đúng. Trong biểu thức $12+3\times7$, phép nhân $3\times7$ là một khoản tiền riêng, nên phải tính trước khi cộng.
+**Khám phá.** Em thử tính riêng tiền bút nhé. Mua $3$ cây bút, mỗi cây $7$ nghìn đồng, hết $3\times7=21$ nghìn đồng. Thêm quyển vở giá $12$ nghìn đồng, tổng cộng là $33$ nghìn đồng. Vậy Bình đúng. Trong biểu thức $12+3\times7$, tích $3\times7$ là tiền bút nên ta tính khoản này trước khi cộng tiền vở.
 
-Một dãy các số nối với nhau bằng các phép tính (có thể có dấu ngoặc) gọi là **biểu thức**. Kết quả sau khi thực hiện các phép tính gọi là **giá trị** của biểu thức. Để mọi người cùng tính ra một kết quả, ta thống nhất thứ tự thực hiện các phép tính.
+Khi nối các số bằng các phép tính, có thể kèm theo dấu ngoặc, ta được một **biểu thức**. Kết quả tính được gọi là **giá trị** của biểu thức. Để cùng một biểu thức cho cùng một kết quả, ta cần thống nhất thứ tự thực hiện các phép tính.
 
 :::theorem Biểu thức không có dấu ngoặc
 - Nếu biểu thức chỉ có phép cộng và phép trừ, hoặc chỉ có phép nhân và phép chia, ta tính từ trái sang phải.
@@ -62,7 +62,7 @@ Tính $100-\{5\times[4+(12-8)]\}$.
 
 :::
 
-Bài sau có lời văn, nên ta đi từng bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
+Với bài toán có lời văn dưới đây, em hãy lần lượt thực hiện bốn bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
 
 :::example Tiền thối
 Giả sử cô Lan mua $4$ hộp bánh giá $25$ nghìn đồng một hộp và $3$ hộp kẹo giá $18$ nghìn đồng một hộp. Cô đưa cho người bán $200$ nghìn đồng. Cô được thối lại bao nhiêu tiền?
@@ -102,13 +102,13 @@ Giả sử cô Lan mua $4$ hộp bánh giá $25$ nghìn đồng một hộp và 
 
 ## Tóm tắt
 
-- Không có ngoặc: luỹ thừa trước, rồi nhân và chia, rồi cộng và trừ; các phép cùng cấp tính từ trái sang phải.
+- Nếu không có ngoặc, em tính luỹ thừa trước, tiếp đến là nhân và chia, cuối cùng là cộng và trừ. Các phép tính cùng cấp được thực hiện từ trái sang phải.
 - Có ngoặc: ngoặc tròn $(\ )$, rồi ngoặc vuông $[\ ]$, rồi ngoặc nhọn $\{\ \}$.
-- Muốn đổi thứ tự tính, ta thêm dấu ngoặc; muốn bài toán có lời văn, hãy viết biểu thức rồi mới tính.
+- Em dùng dấu ngoặc để thay đổi thứ tự tính. Với bài toán có lời văn, em hãy viết biểu thức trước rồi mới tính.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi chỉ có cộng và trừ, em tính từ phía nào?
+**Gợi ý cho bài đầu.** Nếu biểu thức chỉ có phép cộng và phép trừ, em bắt đầu từ bên nào?
 
 :::exercise
 **Bài 1.** Tính: a) $60-25+15$; b) $72:8\times3$.

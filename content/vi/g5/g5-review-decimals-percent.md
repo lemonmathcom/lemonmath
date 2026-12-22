@@ -12,11 +12,11 @@ minutes: 25
 
 Cửa hàng sách giảm giá $15\%$ cho một quyển truyện giá $80\,000$ đồng. Lan có $70\,000$ đồng. Hỏi Lan có đủ tiền mua quyển truyện đó không?
 
-Muốn biết Lan có đủ tiền hay không, em cần tìm xem quyển truyện còn bao nhiêu tiền sau khi giảm. Việc đó dùng đến phần trăm, và khi tính toán thì số thập phân cũng xuất hiện. Hai thứ này thực ra là hai cách viết của cùng một ý. Ta ôn lại cả hai, rồi quay lại giúp Lan.
+Muốn biết Lan có đủ tiền mua truyện không, em cần tìm giá bán sau khi giảm. Nhưng số tiền được giảm là bao nhiêu? Ta cùng ôn lại cách viết cùng một giá trị dưới dạng số thập phân và tỉ số phần trăm rồi quay lại giúp Lan nhé.
 
 ## Cùng khám phá
 
-Ta xem một ví dụ nhỏ. Lớp của Lan có $40$ bạn, trong đó $6$ bạn đeo kính. Phần của lớp đeo kính viết được bằng ba cách:
+Lớp Lan có $40$ bạn, trong đó $6$ bạn đeo kính. Em thử xem có thể viết tỉ số giữa số bạn đeo kính và sĩ số lớp theo ba cách nào nhé.
 
 - phân số: $\dfrac{6}{40}=\dfrac{3}{20}=\dfrac{15}{100}$;
 - số thập phân: $\dfrac{15}{100}=0{,}15$;
@@ -148,11 +148,11 @@ Vậy lúc đầu kho có $800$ kg gạo.
 - Loại 1: $(a:b)\times100\%$. Loại 2: $a\%$ của $b$ là $b\times a:100$. Loại 3: số có $a\%$ bằng $c$ là $c:a\times100$.
 - Giá sau khi giảm $a\%$ là $(100-a)\%$ giá cũ; giá sau khi tăng $a\%$ là $(100+a)\%$ giá cũ. Mỗi lần đổi giá, phần trăm tính trên giá ngay trước đó.
 
-Quay lại câu hỏi đầu bài: để biết Lan có đủ tiền không, ta tìm số tiền được giảm bằng loại 2, trừ đi, rồi so với số tiền Lan có. Em nhớ giúp một điều: phần trăm luôn là phần trăm của một số cụ thể, nên tính xong hãy kiểm tra lại xem mình đã lấy đúng số "cả" chưa.
+Quay lại chuyện mua truyện của Lan nhé. Em dùng cách giải dạng 2 để tìm số tiền được giảm, lấy giá ban đầu trừ đi số tiền ấy rồi so sánh giá mới với số tiền Lan có. Khi tính phần trăm, em nhớ tự hỏi mình đang lấy phần trăm của số nào.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn chuyển phân số thành số thập phân, em chia số nào cho số nào?
+**Gợi ý cho bài đầu.** Trong phép chia để viết phân số dưới dạng số thập phân, tử số và mẫu số đóng vai trò gì?
 
 :::exercise
 Viết mỗi phân số sau dưới dạng số thập phân và dạng tỉ số phần trăm: a) $\dfrac{3}{4}$; b) $\dfrac{7}{20}$.

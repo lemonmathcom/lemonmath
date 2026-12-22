@@ -13,11 +13,11 @@ minutes: 20
 
 Bác Hùng muốn lát gạch cho nền nhà hình chữ nhật dài $6$ m, rộng $4{,}5$ m. Mỗi viên gạch là hình vuông cạnh $30$ cm. Bác cần mua bao nhiêu viên gạch?
 
-Để trả lời, em cần diện tích và đổi đơn vị. Bài này ôn lại các kiến thức hình học và đo lường của tiểu học.
+Em có để ý nền nhà được đo bằng mét, còn cạnh viên gạch lại đo bằng xăng-ti-mét không? Để giúp bác Hùng, em cần đổi đơn vị và tính diện tích.
 
 ## Chu vi, diện tích các hình phẳng
 
-Em ôn lại các công thức. Trong đó $a$, $b$ là các cạnh (đáy), $h$ là chiều cao, $r$ là bán kính, $d$ là đường kính, và ta lấy $3{,}14$ thay cho số $\pi$.
+Em hãy nhìn bảng công thức dưới đây. Các chữ $a$, $b$ chỉ độ dài cạnh hoặc đáy, $h$ là chiều cao, $r$ là bán kính và $d$ là đường kính. Ta dùng $3{,}14$ làm giá trị gần đúng của $\pi$.
 
 | Hình | Chu vi | Diện tích |
 |---|---|---|
@@ -83,7 +83,7 @@ b) Vì $100\ \text{cm}^2=1\ \text{dm}^2$ nên $2400\ \text{cm}^2=2400:100=24\ \t
 c) Vì $1\ \text{m}^3=1000\ \text{dm}^3$ nên $5\ \text{m}^3=5000\ \text{dm}^3$.
 :::
 
-Bây giờ em trả lời bài toán lát gạch, đi đủ *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
+Giờ em hãy giúp bác Hùng tính số gạch cần mua theo bốn bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
 
 :::example Lát gạch nền nhà
 Nền nhà hình chữ nhật dài $6$ m, rộng $4{,}5$ m. Mỗi viên gạch là hình vuông cạnh $30$ cm. Hỏi cần bao nhiêu viên gạch để lát kín nền nhà?
@@ -134,7 +134,7 @@ $$27:0{,}09=300\ (\text{viên}).$$
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chiều dài và chiều rộng đã cùng đơn vị chưa?
+**Gợi ý cho bài đầu.** Trước khi tính, em kiểm tra xem chiều dài và chiều rộng đã cùng đơn vị chưa nhé.
 
 :::exercise
 Một hình chữ nhật dài $15$ m, rộng $8$ m. Tính chu vi và diện tích.

@@ -11,11 +11,11 @@ minutes: 40
 - Phát hiện những dạng bài mình còn hay sai để ôn tiếp trước khi lên lớp $6$.
 :::
 
-Em đã đi gần hết chặng đường tiểu học. Đề này có $10$ bài, mỗi bài nhắc lại một dạng toán em đã học ở lớp $5$, tổng cộng $10$ điểm. Em làm trong $40$ phút, rồi mở lời giải để tự chấm. Em sẽ được bao nhiêu điểm?
+Em sắp hoàn thành chương trình tiểu học rồi. Đề này có $10$ bài, mỗi bài giúp em ôn lại một dạng toán lớp $5$. Cả đề có $10$ điểm. Em hãy dành $40$ phút làm bài rồi mở lời giải để tự chấm nhé.
 
 ## Cách làm một đề tổng hợp
 
-Em đọc cả đề một lượt rồi làm bài dễ trước. Với mỗi bài có lời văn, em tự hỏi: đề cho biết gì, hỏi gì, dùng phép tính nào. Làm xong em thử lại: kết quả có hợp lí không, đã ghi đơn vị chưa.
+Em đọc lướt cả đề một lượt rồi chọn những bài dễ làm trước. Khi gặp bài toán có lời văn, em tự hỏi đề cho biết gì, cần tìm gì và nên dùng phép tính nào. Làm xong, em nhớ kiểm tra xem kết quả có hợp lí và đã ghi đủ đơn vị chưa.
 
 Em nhớ nhanh các điều cần dùng:
 - Số thập phân: đặt dấu phẩy thẳng cột khi cộng, trừ. Phân số: quy đồng mẫu số khi cộng, trừ.
@@ -23,7 +23,7 @@ Em nhớ nhanh các điều cần dùng:
 - Thể tích: hình hộp chữ nhật $a\times b\times c$; hình lập phương $a\times a\times a$; $1\ \text{dm}^3=1$ lít.
 - Diện tích hình thang: $(a+b)\times h:2$. Phần trăm: $p\%$ của $A$ là $A:100\times p$.
 
-Ba ví dụ sau cho em thấy cách trình bày.
+Em xem ba ví dụ sau để nhớ cách trình bày bài giải cho rõ ràng.
 
 :::example Tính bằng cách thuận tiện
 Tính $2{,}5\times4{,}7\times4$.
@@ -85,13 +85,13 @@ An đạp xe được $10$ km hết $50$ phút. Bình đạp xe được $9$ km 
 ## Tóm tắt
 
 - Đề tổng hợp: đọc kĩ, làm bài dễ trước, ghi đơn vị, thử lại.
-- Thời gian, vận tốc: đổi phút ra giờ trước khi dùng $v$, $s$, $t$.
+- Khi vận tốc tính bằng km/giờ, em đổi phút ra giờ trước khi tính $v$, $s$ hoặc $t$.
 - Thể tích, diện tích: nhớ công thức và $1\ \text{dm}^3=1$ lít.
 - Phần trăm, phân số của một số: lấy số đó nhân với phân số hoặc chia $100$ rồi nhân với số phần trăm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bài đầu yêu cầu tính giá trị của biểu thức nào?
+**Gợi ý cho bài đầu.** Em cần tính phần nào trong ngoặc trước khi nhân?
 
 :::exercise
 **Bài 1. (0,5 điểm)** Tính giá trị biểu thức $(3{,}2+1{,}8)\times4-6:2$.

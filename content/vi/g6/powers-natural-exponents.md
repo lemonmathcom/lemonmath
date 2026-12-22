@@ -17,7 +17,7 @@ Giả sử bạn nhắn một tin cho $3$ người. Mỗi người nhận đư�
 
 ## Luỹ thừa và cách tính
 
-**Khám phá.** Hãy nhìn các tích toàn thừa số bằng nhau: $3\times3$, $3\times3\times3$, $3\times3\times3\times3$. Ta chỉ cần cho biết thừa số là gì và có bao nhiêu thừa số. Ta viết $3\times3\times3\times3=3^4$.
+**Khám phá.** Em hãy nhìn ba tích $3\times3$, $3\times3\times3$, $3\times3\times3\times3$. Thừa số nào cũng giống nhau, vậy điều gì thay đổi từ tích này sang tích tiếp theo? Ta có thể viết gọn bằng cách chỉ ra thừa số và số lần nó xuất hiện. Chẳng hạn, $3\times3\times3\times3=3^4$.
 
 :::theorem Luỹ thừa
 Luỹ thừa bậc $n$ của $a$ ($n$ là số tự nhiên khác $0$) là tích của $n$ thừa số bằng $a$:
@@ -27,7 +27,7 @@ Ta gọi $a$ là **cơ số**, $n$ là **số mũ**. Quy ước $a^1=a$.
 Đọc là "$a$ mũ $n$" hoặc "$a$ luỹ thừa $n$". Riêng $a^2$ còn gọi là "$a$ bình phương" và $a^3$ gọi là "$a$ lập phương".
 :::
 
-Ví dụ $2^5=2\times2\times2\times2\times2=32$ có cơ số $2$ và số mũ $5$. Chú ý: $2^5$ không phải $2\times5$.
+Trong phép tính $2^5=2\times2\times2\times2\times2=32$, cơ số là $2$ và số mũ là $5$. Em thử so sánh $2^5$ với $2\times5$ xem hai kết quả khác nhau thế nào.
 
 ## Nhân và chia hai luỹ thừa cùng cơ số
 
@@ -66,7 +66,7 @@ Viết số $4507$ dưới dạng tổng các luỹ thừa của $10$.
 $$4507=4\times10^3+5\times10^2+0\times10+7.$$
 :::
 
-Bài sau là câu hỏi mở đầu, nên ta đi từng bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
+Cùng quay lại tin nhắn ở đầu bài và tìm số người nhận tin theo bốn bước *Hiểu đề, Tìm cách giải, Giải, Nhìn lại*.
 
 :::example Tin nhắn lan truyền
 Một tin nhắn được gửi cho $3$ người. Mỗi người nhận lại gửi cho $3$ người khác, không ai nhận trùng. Hỏi vòng $5$ có bao nhiêu người nhận tin? Tổng cộng sau $5$ vòng có bao nhiêu người nhận?
@@ -113,11 +113,11 @@ Viết $64$ dưới dạng luỹ thừa của $2$, của $4$ và của $8$.
 
 - $a^n$ là tích của $n$ thừa số $a$; $a$ là cơ số, $n$ là số mũ; $a^1=a$.
 - $a^m\times a^n=a^{m+n}$; $a^m:a^n=a^{m-n}$ ($a\ne0$, $m\ge n$); $a^0=1$ ($a\ne0$).
-- $10^n$ là số $1$ theo sau $n$ chữ số $0$; mọi số tự nhiên là tổng các luỹ thừa của $10$ nhân với chữ số.
+- $10^n$ là số $1$ theo sau bởi $n$ chữ số $0$. Ta có thể viết mỗi số tự nhiên thành tổng các tích của từng chữ số với luỹ thừa tương ứng của $10$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Thừa số nào lặp lại và lặp lại mấy lần?
+**Gợi ý cho bài đầu.** Em thấy thừa số nào lặp lại? Hãy đếm xem nó xuất hiện mấy lần.
 
 :::exercise
 **Bài 1.** Viết gọn dưới dạng luỹ thừa: a) $7\times7\times7\times7\times7$; b) $10\times10\times10$; c) $4\times4$.
