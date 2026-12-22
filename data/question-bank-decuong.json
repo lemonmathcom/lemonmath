@@ -3799,6 +3799,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "b36aba4f9436b780c686b369821d1c7ade31c88d"
+  },
+  "jexxok": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 9 năm học 2025–2026 – Trường THCS Nguyễn Huệ",
+   "source": "Trường THCS Nguyễn Huệ",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "ac4d09e5c629e46f9213f122be9602b8dbbb56cc"
+  },
+  "nlwwgx": {
+   "grade": 6,
+   "title": "Đề kiểm tra giữa học kì I môn Toán 6 năm học 2025–2026 – Trường THCS Phước Thạnh",
+   "source": "Trường THCS Phước Thạnh",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "6f392ab4ac5d13c58d3369b4bdd06ada3ec35af0"
   }
  },
  "questions": [
@@ -52026,6 +52042,216 @@
    "answer": "B",
    "solution": "$2 + 3x = 2x + 3 \\Leftrightarrow 3x - 2x = 3 - 2 \\Leftrightarrow x = 1$.",
    "lesson": "g8/linear-equations-one-unknown",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jexxok",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Phương trình bậc hai $4x^2 + 3x - 2 = 0$ có hệ số $a, b, c$ lần lượt là",
+   "options": [
+    "$4; 3; 2$",
+    "$4; -3; -2$",
+    "$4; 3; -2$",
+    "$4; -3; 2$"
+   ],
+   "answer": "C",
+   "solution": "So sánh với dạng chuẩn $ax^2 + bx + c = 0$, ta có $a = 4, b = 3, c = -2$.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jexxok",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Tứ giác nội tiếp",
+   "variant": false,
+   "prompt": "Tứ giác nội tiếp là tứ giác có",
+   "options": [
+    "bốn cạnh bằng nhau",
+    "bốn đỉnh nằm trên một đường tròn",
+    "hai cạnh song song",
+    "bốn góc vuông"
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa, tứ giác nội tiếp đường tròn là tứ giác có cả bốn đỉnh cùng nằm trên một đường tròn.",
+   "lesson": "g9/cyclic-quadrilaterals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jexxok",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Trên đồ thị của hàm số $y = 2x^2$. Điểm đối xứng với điểm $(2; 8)$ qua trục tung $Oy$ là",
+   "options": [
+    "$(2; 8)$",
+    "$(2; -8)$",
+    "$(-2; -8)$",
+    "$(-2; 8)$"
+   ],
+   "answer": "D",
+   "solution": "Điểm đối xứng với $(x; y)$ qua trục tung $Oy$ có tọa độ $(-x; y)$, nên điểm đối xứng với $(2; 8)$ là $(-2; 8)$.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jexxok",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Phương trình bậc hai một ẩn",
+   "variant": false,
+   "prompt": "Phương trình nào dưới đây không phải là phương trình bậc hai một ẩn?",
+   "options": [
+    "$2x^2 - 3 = 0$",
+    "$x^2 + 3x + 1 = 0$",
+    "$5x^2 - 4 = 0$",
+    "$2x + 3^2 = 0$"
+   ],
+   "answer": "D",
+   "solution": "Phương trình $2x + 3^2 = 0$ có bậc cao nhất của ẩn $x$ là $1$ (hệ số $a = 0$) nên là phương trình bậc nhất một ẩn.",
+   "lesson": "g9/quadratic-equations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "jexxok",
+   "type": "mc",
+   "anchor": "cau-8",
+   "title": "Câu 8",
+   "skill": "Hình trụ và hình nón",
+   "variant": false,
+   "prompt": "Khi quay hình chữ nhật $ABCD$ một vòng quanh cạnh $AB$ ta được một hình trụ có bán kính bằng độ dài đoạn thẳng",
+   "options": [
+    "$AB$",
+    "$CD$",
+    "$AC$",
+    "$AD$"
+   ],
+   "answer": "D",
+   "solution": "Khi quay hình chữ nhật $ABCD$ quanh cạnh cố định $AB$, chiều cao hình trụ là $AB$ và bán kính đáy là $AD$ (hoặc $BC$).",
+   "lesson": "g9/cylinders-and-cones",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nlwwgx",
+   "type": "mc",
+   "anchor": "cau-2",
+   "title": "Câu 2",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "variant": false,
+   "prompt": "Trong các số sau, số nào là số tự nhiên?",
+   "options": [
+    "$3{,}5$",
+    "$\\frac{6}{5}$",
+    "$0$",
+    "$-5$"
+   ],
+   "answer": "C",
+   "solution": "$0$ là số tự nhiên; $3{,}5$ và $\\frac{6}{5}$ không nguyên, còn $-5$ là số nguyên âm.",
+   "lesson": "g6/writing-natural-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nlwwgx",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Cách ghi số tự nhiên. Thứ tự trong tập hợp các số tự nhiên",
+   "variant": false,
+   "prompt": "Số lớn nhất có 3 chữ số khác nhau là",
+   "options": [
+    "$987$",
+    "$999$",
+    "$998$",
+    "$876$"
+   ],
+   "answer": "A",
+   "solution": "Chọn lần lượt các chữ số lớn nhất chưa dùng: $9$, $8$, $7$. Số cần tìm là $987$.",
+   "lesson": "g6/writing-natural-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nlwwgx",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Thứ tự thực hiện các phép tính",
+   "variant": false,
+   "prompt": "Thứ tự thực hiện phép tính: $200-3\\cdot 4^2+5$ là",
+   "options": [
+    "Lũy thừa → nhân → trừ → cộng",
+    "Lũy thừa → trừ → nhân → cộng",
+    "Trừ → lũy thừa → nhân → cộng",
+    "Trừ → cộng → lũy thừa → nhân"
+   ],
+   "answer": "A",
+   "solution": "Tính lũy thừa trước, rồi nhân; cuối cùng thực hiện phép trừ và phép cộng từ trái sang phải.",
+   "lesson": "g6/order-of-operations",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nlwwgx",
+   "type": "mc",
+   "anchor": "cau-7",
+   "title": "Câu 7",
+   "skill": "Số nguyên tố",
+   "variant": false,
+   "prompt": "Số nguyên tố trong các số sau là",
+   "options": [
+    "$21$",
+    "$29$",
+    "$35$",
+    "$49$"
+   ],
+   "answer": "B",
+   "solution": "$29$ chỉ có hai ước dương là $1$ và $29$. Các số còn lại lần lượt chia hết cho $3$, $5$, $7$.",
+   "lesson": "g6/prime-numbers",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "nlwwgx",
+   "type": "mc",
+   "anchor": "cau-11",
+   "title": "Câu 11",
+   "skill": "Mở rộng phân số. Phân số bằng nhau",
+   "variant": false,
+   "prompt": "Phân số nào là phân số tối giản, trong các phân số sau?",
+   "options": [
+    "$\\frac{5}{10}$",
+    "$\\frac{8}{14}$",
+    "$\\frac{12}{120}$",
+    "$\\frac{7}{20}$"
+   ],
+   "answer": "D",
+   "solution": "$7$ và $20$ có ước chung lớn nhất là $1$, nên $\\frac{7}{20}$ tối giản. Ba phân số còn lại đều rút gọn được.",
+   "lesson": "g6/g6-equivalent-fractions",
    "levels": [
     "TH"
    ]
