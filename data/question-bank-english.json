@@ -2,7 +2,7 @@
   "version": 1,
   "sourceLanguage": "vi",
   "targetLanguage": "en",
-  "questionCount": 53518,
+  "questionCount": 53528,
   "worksheetOnlyQuestionCount": 111,
   "entries": {
     "1ab3da6ec072fe4a263761e1": {"source":"[[LM0]]Cộng hai khai triển [[LM1]] và [[LM2]] thì các số hạng có chỉ số lẻ triệt tiêu. Do đó [[LM3]], suy ra [[LM4]] và [[LM5]].[[LM6]]\n","en":"[[LM0]]Adding the expansions of [[LM1]] and [[LM2]] cancels the terms with odd indices. Thus [[LM3]], so [[LM4]] and [[LM5]].[[LM6]]\n"},
@@ -64189,6 +64189,25 @@
     "2c165b8a8de3cb338a1d0a09": {"source":"[[LM0]]Chỉ có [[LM1]] có tử và mẫu là số nguyên với mẫu khác [[LM2]].[[LM3]]\n","en":"[[LM0]]Only [[LM1]] has an integer numerator and an integer denominator other than [[LM2]].[[LM3]]\n"},
     "d00bf69d7fe9ca3ce8a0cf98": {"source":"Đề kiểm tra giữa học kì I môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Hoài Thanh, Bình Định","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester I, School Year [[LM1]]–[[LM2]] – Hoài Thanh Lower Secondary School, Bình Định"},
     "96abe1abafc29d655e75ef90": {"source":"[[LM0]]Điền kí hiệu thích hợp vào ô trống [[LM1]].[[LM2]]\n","en":"[[LM0]]Fill in the blank with the appropriate symbol in [[LM1]].[[LM2]]\n"},
-    "227b5dd6f2e772aaa8d5853e": {"source":"[[LM0]]Vì [[LM1]] là thương của hai số nguyên với mẫu khác [[LM2]] nên [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] is the quotient of two integers with a denominator other than [[LM2]], we have [[LM3]].[[LM4]]\n"}
+    "227b5dd6f2e772aaa8d5853e": {"source":"[[LM0]]Vì [[LM1]] là thương của hai số nguyên với mẫu khác [[LM2]] nên [[LM3]].[[LM4]]\n","en":"[[LM0]]Since [[LM1]] is the quotient of two integers with a denominator other than [[LM2]], we have [[LM3]].[[LM4]]\n"},
+    "2ec9f9fe686404cb93270e47": {"source":"Đề kiểm tra giữa học kì II môn Toán [[LM0]] năm học [[LM1]]–[[LM2]] – Trường THCS Quế Thuận, Đà Nẵng","en":"Grade [[LM0]] Mathematics Midterm Exam, Semester II, School Year [[LM1]]–[[LM2]] – Quế Thuận Lower Secondary School, Da Nang"},
+    "b3f8766704f6f8645d294371": {"source":"[[LM0]]Rút gọn phân thức [[LM1]] ta được kết quả nào?[[LM2]]\n","en":"[[LM0]]Which expression is the simplified form of [[LM1]]?[[LM2]]\n"},
+    "f678d870a01c4b5ffa032651": {"source":"[[LM0]]Với [[LM1]], chia cả tử và mẫu cho [[LM2]] ta được [[LM3]].[[LM4]]\n","en":"[[LM0]]For [[LM1]], dividing both the numerator and denominator by [[LM2]] gives [[LM3]].[[LM4]]\n"},
+    "12b84037fc319b0b5e5c8d05": {"source":"[[LM0]]Mẫu thức chung của hai phân thức [[LM1]] và [[LM2]] là gì?[[LM3]]\n","en":"[[LM0]]What is a common denominator of [[LM1]] and [[LM2]]?[[LM3]]\n"},
+    "763fb5075faeb0114467f6e9": {"source":"[[LM0]]Bội chung nhỏ nhất của [[LM1]] và [[LM2]] là [[LM3]]. Lấy số mũ lớn nhất của mỗi biến, ta được [[LM4]].[[LM5]]\n","en":"[[LM0]]The least common multiple of [[LM1]] and [[LM2]] is [[LM3]]. Taking the highest power of each variable gives [[LM4]].[[LM5]]\n"},
+    "3f5f7945d95bcfaff4f2ad12": {"source":"[[LM0]]Nếu [[LM1]] thì cặp góc nào bằng nhau?[[LM2]]\n","en":"[[LM0]]If [[LM1]], which pair of angles are equal?[[LM2]]\n"},
+    "ac11506096fb6d9388c43227": {"source":"[[LM0]]Hai góc tương ứng tại [[LM1]] và [[LM2]] bằng nhau theo thứ tự các đỉnh trong kí hiệu đồng dạng.[[LM3]]\n","en":"[[LM0]]The order of the vertices in the similarity statement shows that the angles at [[LM1]] and [[LM2]] correspond and are equal.[[LM3]]\n"},
+    "a3a50e4383fbb1396833e58b": {"source":"[[LM0]]Cho [[LM1]] với [[LM2]] và [[LM3]]. Tỉ số đồng dạng của tam giác thứ nhất với tam giác thứ hai là bao nhiêu?[[LM4]]\n","en":"[[LM0]]Given [[LM1]] with [[LM2]] and [[LM3]], what is the ratio of the corresponding side lengths of the first triangle to those of the second?[[LM4]]\n"},
+    "9cf2b4699baf8165afb5dd0a": {"source":"[[LM0]]Tỉ số đồng dạng bằng tỉ số hai cạnh tương ứng [[LM1]].[[LM2]]\n","en":"[[LM0]]The similarity ratio is the ratio of corresponding side lengths, [[LM1]].[[LM2]]\n"},
+    "7bcf6c0e4e09744637e49ad5": {"source":"[[LM0]]Cho [[LM1]]. Giá trị của [[LM2]] tại [[LM3]] là bao nhiêu?[[LM4]]\n","en":"[[LM0]]Given [[LM1]], what is the value of [[LM2]] when [[LM3]]?[[LM4]]\n"},
+    "75fec0965203541a39e04c20": {"source":"[[LM0]]Thay [[LM1]], ta có [[LM2]].[[LM3]]\n","en":"[[LM0]]Substituting [[LM1]] gives [[LM2]].[[LM3]]\n"},
+    "0cf79f04a8bad3d3c5ccb73f": {"source":"[[LM0]]Hai hình nào sau đây luôn đồng dạng với nhau?[[LM1]]\n","en":"[[LM0]]Which pair of figures are always similar?[[LM1]]\n"},
+    "5e8c057eedb737d22c60cfd8": {"source":"[[LM0]]Hai hình thoi[[LM1]]\n","en":"[[LM0]]Two rhombuses[[LM1]]\n"},
+    "1bc6569eb0626404d6a86497": {"source":"[[LM0]]Hai hình vuông[[LM1]]\n","en":"[[LM0]]Two squares[[LM1]]\n"},
+    "47c71a9f231cf355eb33267c": {"source":"[[LM0]]Hai hình thang[[LM1]]\n","en":"[[LM0]]Two trapezoids[[LM1]]\n"},
+    "dff9237be938fe33244c1bf8": {"source":"[[LM0]]Hai hình tam giác[[LM1]]\n","en":"[[LM0]]Two triangles[[LM1]]\n"},
+    "47661f792bea87cec1a76e22": {"source":"[[LM0]]Hai hình vuông có các góc tương ứng bằng nhau và các cạnh tương ứng tỉ lệ.[[LM1]]\n","en":"[[LM0]]Any two squares have equal corresponding angles and proportional corresponding sides.[[LM1]]\n"},
+    "4b96ce9dbec708a3bd178d04": {"source":"[[LM0]]Bộ số đo nào dưới đây là độ dài ba cạnh của một tam giác vuông?[[LM1]]\n","en":"[[LM0]]Which set of measurements gives the side lengths of a right triangle?[[LM1]]\n"},
+    "58862e3bc98553380b109209": {"source":"[[LM0]]Vì [[LM1]] nên theo định lí Pythagore đảo, ba cạnh dài [[LM2]], [[LM3]], [[LM4]] cm tạo thành tam giác vuông.[[LM5]]\n","en":"[[LM0]]Since [[LM1]], the converse of the Pythagorean theorem shows that sides of lengths [[LM2]], [[LM3]], and [[LM4]] cm form a right triangle.[[LM5]]\n"}
   }
 }

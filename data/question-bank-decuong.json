@@ -3967,6 +3967,14 @@
    "year": "2024-2025",
    "href": "",
    "sha1": "72116a3473984b8b2e9fafecd517a8d19f3bdf51"
+  },
+  "hh4jn2": {
+   "grade": 8,
+   "title": "Đề kiểm tra giữa học kì II môn Toán 8 năm học 2025–2026 – Trường THCS Quế Thuận, Đà Nẵng",
+   "source": "Trường THCS Quế Thuận, Đà Nẵng",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "bcf6f897d4b071d1880e22f2774bef735914f78c"
   }
  },
  "questions": [
@@ -54107,6 +54115,216 @@
    "lesson": "g7/set-of-rational-numbers",
    "levels": [
     "NB"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-a-cau-5",
+   "title": "Đề A · Câu 5",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Rút gọn phân thức $\\frac{8x^3y^3}{6xy^2}$ ta được kết quả nào?",
+   "options": [
+    "$\\frac{4x}{3y}$",
+    "$\\frac{4x^2y}{3}$",
+    "$\\frac{2xy}{3}$",
+    "$\\frac{xy}{2}$"
+   ],
+   "answer": "B",
+   "solution": "Với $xy\\ne0$, chia cả tử và mẫu cho $2xy^2$ ta được $\\frac{4x^2y}{3}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-a-cau-6",
+   "title": "Đề A · Câu 6",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Mẫu thức chung của hai phân thức $\\frac{5}{9x^2}$ và $\\frac{1}{6xy}$ là gì?",
+   "options": [
+    "$18xy$",
+    "$9xy$",
+    "$18x^2y$",
+    "$15x^2y$"
+   ],
+   "answer": "C",
+   "solution": "Bội chung nhỏ nhất của $9$ và $6$ là $18$. Lấy số mũ lớn nhất của mỗi biến, ta được $18x^2y$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-a-cau-7",
+   "title": "Đề A · Câu 7",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Nếu $\\triangle ABC\\sim\\triangle HIK$ thì cặp góc nào bằng nhau?",
+   "options": [
+    "$\\widehat A=\\widehat H$",
+    "$\\widehat B=\\widehat H$",
+    "$\\widehat C=\\widehat H$",
+    "$\\widehat B=\\widehat K$"
+   ],
+   "answer": "A",
+   "solution": "Hai góc tương ứng tại $A$ và $H$ bằng nhau theo thứ tự các đỉnh trong kí hiệu đồng dạng.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-a-cau-8",
+   "title": "Đề A · Câu 8",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Cho $\\triangle A'B'C'\\sim\\triangle ABC$ với $A'B'=8\\,\\mathrm{cm}$ và $AB=6\\,\\mathrm{cm}$. Tỉ số đồng dạng của tam giác thứ nhất với tam giác thứ hai là bao nhiêu?",
+   "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{4}{3}$",
+    "$2$"
+   ],
+   "answer": "C",
+   "solution": "Tỉ số đồng dạng bằng tỉ số hai cạnh tương ứng $\\frac{A'B'}{AB}=\\frac{8}{6}=\\frac{4}{3}$.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-b-cau-4",
+   "title": "Đề B · Câu 4",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Cho $M=\\frac{x-3}{2x}$. Giá trị của $M$ tại $x=2$ là bao nhiêu?",
+   "options": [
+    "$M=\\frac{3}{4}$",
+    "$M=\\frac{1}{4}$",
+    "$M=\\frac{1}{2}$",
+    "$M=-\\frac{1}{4}$"
+   ],
+   "answer": "D",
+   "solution": "Thay $x=2$, ta có $M=\\frac{2-3}{2\\cdot2}=-\\frac{1}{4}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-b-cau-5",
+   "title": "Đề B · Câu 5",
+   "skill": "Phân thức đại số. Tính chất cơ bản của phân thức đại số",
+   "variant": false,
+   "prompt": "Rút gọn phân thức $\\frac{4x^2y^3}{6xy^2}$ ta được kết quả nào?",
+   "options": [
+    "$\\frac{2x}{3y}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{2xy}{3}$",
+    "$\\frac{xy}{2}$"
+   ],
+   "answer": "C",
+   "solution": "Với $xy\\ne0$, chia cả tử và mẫu cho $2xy^2$ ta được $\\frac{2xy}{3}$.",
+   "lesson": "g8/intro-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-b-cau-6",
+   "title": "Đề B · Câu 6",
+   "skill": "Phép cộng và phép trừ phân thức đại số",
+   "variant": false,
+   "prompt": "Mẫu thức chung của hai phân thức $\\frac{5}{4x^2}$ và $\\frac{1}{6xy}$ là gì?",
+   "options": [
+    "$12xy$",
+    "$6xy$",
+    "$10x^2y$",
+    "$12x^2y$"
+   ],
+   "answer": "D",
+   "solution": "Bội chung nhỏ nhất của $4$ và $6$ là $12$. Lấy số mũ lớn nhất của mỗi biến, ta được $12x^2y$.",
+   "lesson": "g8/add-subtract-algebraic-fractions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-b-cau-7",
+   "title": "Đề B · Câu 7",
+   "skill": "Hai tam giác đồng dạng",
+   "variant": false,
+   "prompt": "Nếu $\\triangle DEF\\sim\\triangle HIK$ thì cặp góc nào bằng nhau?",
+   "options": [
+    "$\\widehat D=\\widehat F$",
+    "$\\widehat D=\\widehat H$",
+    "$\\widehat E=\\widehat H$",
+    "$\\widehat E=\\widehat K$"
+   ],
+   "answer": "B",
+   "solution": "Hai góc tương ứng tại $D$ và $H$ bằng nhau theo thứ tự các đỉnh trong kí hiệu đồng dạng.",
+   "lesson": "g8/similar-triangles",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-b-cau-11",
+   "title": "Đề B · Câu 11",
+   "skill": "Hình đồng dạng",
+   "variant": false,
+   "prompt": "Hai hình nào sau đây luôn đồng dạng với nhau?",
+   "options": [
+    "Hai hình thoi",
+    "Hai hình vuông",
+    "Hai hình thang",
+    "Hai hình tam giác"
+   ],
+   "answer": "B",
+   "solution": "Hai hình vuông có các góc tương ứng bằng nhau và các cạnh tương ứng tỉ lệ.",
+   "lesson": "g8/similar-shapes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "hh4jn2",
+   "type": "mc",
+   "anchor": "de-b-cau-12",
+   "title": "Đề B · Câu 12",
+   "skill": "Định lí Pythagore và ứng dụng",
+   "variant": false,
+   "prompt": "Bộ số đo nào dưới đây là độ dài ba cạnh của một tam giác vuông?",
+   "options": [
+    "$2$ cm, $3$ cm, $4$ cm",
+    "$4$ cm, $5$ cm, $3$ cm",
+    "$6$ cm, $10$ cm, $7$ cm",
+    "$10$ cm, $11$ cm, $12$ cm"
+   ],
+   "answer": "B",
+   "solution": "Vì $3^2+4^2=5^2$ nên theo định lí Pythagore đảo, ba cạnh dài $3$, $4$, $5$ cm tạo thành tam giác vuông.",
+   "lesson": "g8/pythagoras-theorem",
+   "levels": [
+    "TH"
    ]
   }
  ]
