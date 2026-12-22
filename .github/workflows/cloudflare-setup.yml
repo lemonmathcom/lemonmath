@@ -79,7 +79,15 @@ jobs:
           if [ -n "$ZID" ]; then
             echo "== Bản ghi DNS"
             cf GET "/zones/$ZID/dns_records?per_page=100" | jq -r '.result[] | "\(.type)\t\(.name)\t\(.content[0:60])\t\(if .proxied then "proxied" else "DNS only" end)"' || echo "(token chưa có quyền DNS Read)"
+            # GEO/AEO (22/12/2026): search and AI crawlers must not be blocked
+            echo "== Cài đặt bot (Security → Bots)"
+            B=$(cf GET "/zones/$ZID/bot_management") && echo "$B" | jq -c '.result | {fight_mode, ai_bots_protection, crawler_protection, is_robots_txt_managed, enable_js}' || { echo -n "(không đọc được: "; echo "$B" | errors; echo ")"; }
           fi
+          echo "== Bot tìm kiếm và AI vào trang (gợi ý: chỉ kiểm theo user-agent)"
+          for ua in "Googlebot/2.1" "bingbot/2.0" "GPTBot/1.2" "OAI-SearchBot/1.0" "ChatGPT-User/1.0" "ClaudeBot/1.0" "Claude-User/1.0" "PerplexityBot/1.0"; do
+            echo "  $(curl -s -o /dev/null -m 30 -w '%{http_code}' -A "Mozilla/5.0 (compatible; $ua)" "https://$ZONE/vi/lop-10/")  $ua"
+          done
+          curl -s "https://$ZONE/robots.txt" | head -5
           echo "== workers.dev"; SUB=$(cf GET "/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | jq -r '.result.subdomain') || SUB=""
           if [ -n "$SUB" ]; then
             B="https://$SITE_WORKER.$SUB.workers.dev"; echo "$B"

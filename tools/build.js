@@ -145,6 +145,29 @@ function gitAdded(file) {
     return out[out.length - 1] || null;
   } catch (e) { return null; }
 }
+// the day each content file first came into the repository, in one git call (datePublished in the lesson data, 22/12/2026)
+const ADDED = (() => {
+  const map = {};
+  try {
+    const out = execFileSync('git', ['log', '--diff-filter=A', '--format=@%cI', '--name-only', '--', 'content'], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 256 * 1024 * 1024 }).toString();
+    let day = '';
+    out.split('\n').forEach((l) => { if (l[0] === '@') day = l.slice(1, 11); else if (l) map[l] = day; });   // newest first: the last one seen is the oldest
+  } catch (e) { /* shallow clone or no git: no datePublished */ }
+  return map;
+})();
+/*
+ * What a lesson teaches, for its LearningResource data (GEO/AEO, 22/12/2026): the :::goals list, the :::terms box as
+ * DefinedTerms (with the other language's word) and the summary list. Plain text with the TeX kept as $...$.
+ */
+function lessonFacts(body) {
+  const block = (name) => { const m = body.match(new RegExp('^:::' + name + '[^\\n]*\\n([\\s\\S]*?)^:::\\s*$', 'm')); return m ? m[1] : ''; };
+  const items = (txt) => txt.split('\n').filter((l) => /^- /.test(l)).map((l) => l.slice(2).replace(/\*\*/g, '').trim()).filter(Boolean);
+  const goals = items(block('goals'));
+  const terms = items(block('terms')).map((l) => l.split('|').map((x) => x.trim())).filter((x) => x[0]);
+  const sm = body.match(/^## (?:Tóm tắt|Summary|Ghi nhớ|Em ghi nhớ|Remember)[^\n]*\n([\s\S]*?)(?=^## |^:::|(?![\s\S]))/m);
+  const summary = sm ? items(sm[1]) : [];
+  return { goals, terms, summary };
+}
 const isoDay = (iso) => { if (!iso) return ''; const t = new Date(iso); return isNaN(t) ? '' : t.toISOString().slice(0, 10); };
 const maxDay = (days) => days.filter(Boolean).sort().pop() || '';
 const ldTag = (obj) => '<script type="application/ld+json">' + JSON.stringify(obj).replace(/</g, '\\u003c') + '</script>';
@@ -726,11 +749,19 @@ function shell(o) {
     '<script src="' + A('assets/site.js') + '" defer></script>\n' + (o.scripts || []).concat(calcOn(o) ? ['assets/calc-btn.js'] : []).map((f) => '<script src="' + A(f) + '" defer></script>\n').join('') + ANALYTICS + '</body>\n</html>\n';
 }
 
+// title and description of every page written, for llms.txt (GEO/AEO, 22/12/2026)
+const PAGE_INFO = {};
+const unHtml = (s) => String(s || '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 function put(lang, dir, altDir, html, lastmod, noindex) {
   const file = path.join(OUT, dir ? dir + '/index.html' : 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
   if (!noindex) urls.push({ lang, dir, altDir, lastmod: lastmod || '' });
+  if (!noindex) {
+    const head = html.slice(0, html.indexOf('</head>') > 0 ? html.indexOf('</head>') : 4000);
+    const t = head.match(/<title>([^<]*)<\/title>/), m = head.match(/<meta name="description" content="([^"]*)"/);
+    PAGE_INFO[dir || ''] = { title: t ? unHtml(t[1]) : '', desc: m ? unHtml(m[1]) : '' };
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -1552,6 +1583,17 @@ function lessonPage(lang, ls) {
   };
   if (meta.minutes) learning.timeRequired = 'PT' + meta.minutes + 'M';
   if (C.modified) learning.dateModified = C.modified;
+  // GEO/AEO (22/12/2026): who publishes it, that it is free, the licence, when it first appeared, what it teaches
+  learning.publisher = { '@type': 'Organization', '@id': site.url + '/#organization', name: site.name, url: site.url + '/' };
+  learning.isAccessibleForFree = true;
+  if (!isPaper) learning.license = 'https://creativecommons.org/licenses/by-nc/4.0/';
+  if (ADDED[C.rel] && (!C.modified || ADDED[C.rel] <= C.modified)) learning.datePublished = ADDED[C.rel];
+  if (!isPaper) {
+    const F = lessonFacts(C.body || '');
+    if (F.goals.length) learning.teaches = F.goals.slice(0, 8);
+    if (F.terms.length) learning.about = F.terms.slice(0, 12).map((t) => Object.assign({ '@type': 'DefinedTerm', name: t[0] }, t[1] ? { alternateName: t[1] } : {}));
+    if (F.summary.length) learning.abstract = clip(F.summary.join(' '), 600);
+  }
   put(lang, d, alt, shell({
     lang, dir: d, altDir: alt, title: seoTitle(search.title), description: search.description, ogType: 'article', body,
     math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
@@ -2036,6 +2078,9 @@ function handbookPage(lang, h) {
   const learning = { '@context': 'https://schema.org', '@type': 'LearningResource', name: h.meta.title, description: h.meta.description, url: abs(d), inLanguage: LANG[lang].htmlLang,
     learningResourceType: lang === 'vi' ? 'cẩm nang chuyên đề' : 'topic handbook', educationalLevel: gName(lang, g), author: { '@type': 'Organization', name: site.name, url: site.url + '/' } };
   if (h.modified) learning.dateModified = h.modified;
+  Object.assign(learning, { publisher: { '@type': 'Organization', '@id': site.url + '/#organization', name: site.name, url: site.url + '/' },
+    isAccessibleForFree: true, license: 'https://creativecommons.org/licenses/by-nc/4.0/' });   // GEO/AEO, 22/12/2026
+  if (ADDED[h.rel] && (!h.modified || ADDED[h.rel] <= h.modified)) learning.datePublished = ADDED[h.rel];
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(h.meta.seotitle || (lang === 'vi' ? 'Cẩm nang Toán lớp ' + g.n + ': ' + h.meta.title : 'Grade ' + g.n + ' maths handbook: ' + h.meta.title)), description: h.meta.description, ogType: 'article', body,  // "Cẩm nang" keeps the title apart from the chapter page of the same name (22/12/2026)
     math: r.math > 0, level: g.level, styles: ['assets/handbooks.css'],
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: H.title, url: abs(hub) }, { name: h.meta.title, url: abs(d) }]), learning] }), h.modified);
@@ -2986,7 +3031,69 @@ function writeSitemap() {
   }).join('\n');
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + rows + '\n</urlset>\n');
-  fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: ' + site.url + '/sitemap.xml\n');
+  writeRobots();
+}
+
+/*
+ * GEO/AEO (22/12/2026, owner sent "Kế hoạch triển khai GEO/AEO cho Lemonmath" and said "Triển khai đi nha"):
+ * robots.txt names the search and AI-answer crawlers one by one (all allowed, same as "*"), llms.txt lists the main
+ * sections for AI assistants, and the IndexNow key file lets Bing (Microsoft Copilot) and other IndexNow engines take
+ * the URLs that .github/workflows/deploy.yml sends after each deploy (tools/indexnow.js). The key is public by design.
+ */
+const AI_BOTS = [
+  ['Google Search, AI Overviews, Gemini', ['Googlebot', 'Google-Extended']],
+  ['Bing, Microsoft Copilot', ['Bingbot']],
+  ['OpenAI, ChatGPT', ['OAI-SearchBot', 'GPTBot', 'ChatGPT-User']],
+  ['Anthropic, Claude', ['ClaudeBot', 'Claude-SearchBot', 'Claude-User']],
+  ['Perplexity', ['PerplexityBot', 'Perplexity-User']],
+  ['Apple', ['Applebot', 'Applebot-Extended']],
+  ['DuckDuckGo', ['DuckAssistBot']]
+];
+function writeRobots() {
+  const rows = ['# Lemonmath: lessons, practice and tools are open to search engines and AI assistants.', ''];
+  AI_BOTS.forEach(([who, bots]) => { rows.push('# ' + who); bots.forEach((b) => rows.push('User-agent: ' + b, 'Allow: /', '')); });
+  rows.push('User-agent: *', 'Allow: /', '', 'Sitemap: ' + site.url + '/sitemap.xml', '');
+  fs.writeFileSync(path.join(OUT, 'robots.txt'), rows.join('\n'));
+  if (site.indexnow) {
+    if (!/^[a-zA-Z0-9-]{8,128}$/.test(site.indexnow)) fail('data/curriculum.json: site.indexnow phải là 8–128 chữ, số hoặc dấu gạch ngang.');
+    else fs.writeFileSync(path.join(OUT, site.indexnow + '.txt'), site.indexnow);
+  }
+}
+
+function writeLlms() {
+  const info = (dir) => PAGE_INFO[dir || ''];
+  const line = (dir, label) => {
+    const p = info(dir);
+    if (!p) return null;
+    const name = label || p.title.replace(/ \| Lemonmath$/, '');
+    return '- [' + name.replace(/[\[\]]/g, '') + '](' + abs(dir) + ')' + (p.desc ? ': ' + p.desc : '');
+  };
+  const sec = (title, lines) => { lines = lines.filter(Boolean); return lines.length ? ['## ' + title, ''].concat(lines, ['']) : []; };
+  const worldDir = (lang, en, vi) => (lang === 'vi' ? 'vi/' + vi : en);
+  const forLang = (lang) => {
+    const vi = lang === 'vi';
+    const H = vi ? { start: 'Bắt đầu', grades: 'Bài học theo lớp (chương trình GDPT 2018)', ref: 'Công thức, cẩm nang chuyên đề, từ điển', exams: 'Ôn thi', more: 'Tiện ích và hướng dẫn' }
+      : { start: 'Start here', grades: 'Lessons by grade (Vietnam 2018 curriculum)', ref: 'Formula sheets, topic handbooks, glossary', exams: 'Exam preparation', more: 'Tools and guides' };
+    return [].concat(
+      sec(H.start, [line(homeDir(lang)), line(aboutDir(lang)), line(worldDir(lang, 'find-your-level', 'tim-lop-phu-hop')), line(worldDir(lang, 'topics', 'chu-de'))]),
+      sec(H.grades, grades.filter((g) => g.status === 'full').map((g) => line(gradeDir(lang, g)))),
+      sec(H.ref, [line(formulasDir(lang)), line(handbooksDir(lang)), line(worldDir(lang, 'maths-glossary', 'tu-dien-toan')), line(worldDir(lang, 'common-core', 'chuan-common-core'))]
+        .concat(HANDBOOKS[lang].map((h) => line(handbookDir(lang, h))))),
+      sec(H.exams, [line(examsDir(lang))].concat(tracks.filter((g) => g.exam).map((g) => line(gradeDir(lang, g))))),
+      sec(H.more, [line(toolsDir(lang)), line(parentsDir(lang)), line(teachersDir(lang)), line(px.join(LANG[lang].prefix, vi ? 'kham-pha' : 'discover')), line(aiDir(lang))])
+    );
+  };
+  const text = [
+    '# Lemonmath',
+    '',
+    '> Lemonmath (' + site.url + ') is a free, bilingual (English and Vietnamese) maths learning site for grades 1–12. Lessons have worked examples with full solutions, common mistakes to avoid, a bilingual glossary, a summary and practice questions that mark themselves. The lessons follow the Vietnamese 2018 curriculum; there are also exam tracks for SAT, ACT, AP, IB, IGCSE, GCSE and A-level, a Common Core guide and a find-your-level guide for other countries.',
+    '',
+    'Lemonmath là trang học Toán miễn phí, song ngữ Việt – Anh, cho học sinh lớp 1–12: bài học có ví dụ giải chi tiết, những sai lầm thường gặp, thuật ngữ hai thứ tiếng, tóm tắt và bài luyện tự chấm; kèm đề ôn thi, cẩm nang chuyên đề và tiện ích cho thầy cô, phụ huynh.',
+    '',
+    'Lessons, exercises and print packs written by Lemonmath are shared under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/); exam papers from schools and education departments keep their own source and rights. When you quote a lesson, please name Lemonmath and link the lesson page. Every English page has a Vietnamese version under /vi/.',
+    ''
+  ].concat(['# English', ''], forLang('en'), ['# Tiếng Việt', ''], forLang('vi'), ['## Optional', '', '- [Sitemap](' + site.url + '/sitemap.xml): every page with its English and Vietnamese address', '']);
+  fs.writeFileSync(path.join(OUT, 'llms.txt'), text.join('\n'));
 }
 
 /* ------------------------------------------------------------------ */
@@ -3127,6 +3234,7 @@ async function main() {
   require('./hn18/render')(OUT, ANALYTICS);
   urls.push(...require('./hn18/render').sitemap(OUT));
   writeSitemap();
+  writeLlms();
   const size = sizeFuse();
   report();
   console.log('Dựng xong: ' + lessons.length + ' bài × 2 ngôn ngữ, ' + grades.length + ' lớp, ' + exams.length + ' kì thi -> ' + path.relative(process.cwd(), OUT) + '/ (' + size.mb.toFixed(0) + ' MB, ' + size.files + ' file)');

@@ -69,11 +69,37 @@ jobs:
           echo "CLOUDFLARE_ACCOUNT_ID=$A" >> "$GITHUB_ENV"
           echo "ok=true" >> "$GITHUB_OUTPUT"
 
+      # IndexNow (22/12/2026): keep the live sitemap from before this deploy, to send only new or changed pages afterwards
+      - name: Save the live sitemap
+        if: steps.cf.outputs.ok == 'true'
+        continue-on-error: true
+        run: curl -sS -m 60 -o /tmp/sitemap-truoc.xml https://lemonmath.com/sitemap.xml || rm -f /tmp/sitemap-truoc.xml
+
       - name: Deploy to Cloudflare Workers
         if: steps.cf.outputs.ok == 'true'
         run: |
           cd api && npm ci --silent
           npx wrangler deploy --config ../site/wrangler.jsonc || { echo "::error::Chưa đăng được bản web lên Cloudflare Workers: lemonmath.com vẫn là bản trước."; exit 1; }
+
+      # GEO/AEO (22/12/2026): Bing / Copilot and other IndexNow engines learn about new and changed pages. Never blocks.
+      - name: Send new and changed pages to IndexNow
+        if: steps.cf.outputs.ok == 'true'
+        continue-on-error: true
+        run: |
+          sleep 20
+          node tools/indexnow.js dist/sitemap.xml /tmp/sitemap-truoc.xml
+
+      # GEO/AEO (22/12/2026): search and AI crawlers must not get 403/429 (Cloudflare bot settings). A hint only: real
+      # crawlers come from their own addresses, this checks the user-agent rules. Never blocks.
+      - name: Check that search and AI crawlers are let in
+        if: steps.cf.outputs.ok == 'true'
+        continue-on-error: true
+        run: |
+          for ua in "Googlebot/2.1" "bingbot/2.0" "GPTBot/1.2" "OAI-SearchBot/1.0" "ChatGPT-User/1.0" "ClaudeBot/1.0" "Claude-User/1.0" "PerplexityBot/1.0"; do
+            code=$(curl -s -o /dev/null -m 30 -w '%{http_code}' -A "Mozilla/5.0 (compatible; $ua)" https://lemonmath.com/vi/lop-10/ || echo 000)
+            echo "$ua -> $code"
+            case "$code" in 403|429|503) echo "::warning::$ua nhận mã $code từ lemonmath.com: xem cài đặt bot trong Cloudflare (Security → Bots).";; esac
+          done
 
       - name: No Cloudflare secrets
         if: steps.cf.outputs.ok != 'true'
