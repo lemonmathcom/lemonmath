@@ -11,15 +11,15 @@ minutes: 20
 - Compare two real numbers, and apply this to real-life problems.
 :::
 
-A carpenter cuts a square board whose area is exactly $2$ m². How long is its side? Call the side $x$ (m); we need $x^2=2$. He tries a tape measure marked in millimetres: with $1.414$ m the area is a little short, and with $1.415$ m it is a little too big. All he can say is that the side lies between those two marks.
+A carpenter needs a square board with an area of exactly $2$ m². If each side measures $x$ metres, then $x^2=2$. He checks a tape measure marked in millimetres. A side of $1.414$ m gives an area that is slightly too small, while $1.415$ m gives one that is slightly too large. The length he needs lies between those marks.
 
-That number $x$ is real, because the board is real. But what kind of number is it, and where does it sit on the number line you know? This lesson gathers every kind of number you have met into one set, so that every length and every point on the line has a number as its "name".
+What kind of number is $x$? Even if you cannot read its exact value on a tape measure, can you locate it precisely on the number line? To find out, let’s see how the numbers you already know fit into a single set.
 
 ## From rational numbers to real numbers
 
 ### Exploration: squares close to $2$
 
-Let us square a few decimals:
+Square each decimal in the table. How close is each result to the area of the board?
 
 | $x$ | $1.4$ | $1.41$ | $1.414$ | $1.415$ |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ So the rational numbers are $-5$, $\dfrac23$, $0.25$, $\sqrt{16}$, $0.\dot6$; th
 
 ## Real numbers on the number line
 
-Every rational number matches a point on the number line. But these points do not fill the line: gaps remain, and irrational numbers fill them. So every real number is represented by a point on the line, and every point on the line represents a real number. This is why it is called the **real number line**.
+Each rational number corresponds to a point on the number line. If you marked only the rational numbers, you would miss all the points that represent irrational numbers. With both kinds included, every real number has a point on the line and every point represents a real number. That is why we call it the **real number line**.
 
 So where does $\sqrt2$ sit? We use the carpenter's board again. Draw a square $ABCD$ of side $2$ (length units), area $4$. Take the midpoints $M$, $N$, $P$, $Q$ of the four sides and join them to get the square $MNPQ$. The four right-angled corner triangles are equal, each with area $\dfrac12\cdot1\cdot1=\dfrac12$, so the area of $MNPQ$ is $4-4\cdot\dfrac12=2$. Its side $MQ$ satisfies $MQ^2=2$, that is $MQ=\sqrt2$.
 
@@ -167,7 +167,7 @@ We have $1.7^2=2.89<3$, so $1.7<\sqrt3$.
 So $-\sqrt5<-2<0<1.7<\sqrt3$.
 :::
 
-The next example shows an irrational number turning up in making a wooden frame. We go through all four steps.
+Where might an irrational number appear when you make a wooden frame? Follow the four steps in the next example to find out.
 
 :::example A frame for a pane of glass
 Suppose Mr Hùng makes a square wooden frame that fits a pane of glass of area $2$ m² exactly (ignore any waste at the joints). He has one strip of wood $5.6$ m long. Is it long enough for the frame? If not, what about a strip $5.7$ m long?
@@ -220,7 +220,7 @@ So the $5.6$ m strip is too short and the $5.7$ m strip is enough.
 
 ## Practice
 
-**A question to start with.** Is the object to the left an element or a set?
+**A question to start with.** Look at the symbol to the left of each box. Does it represent an element or a whole set?
 
 :::exercise
 Fill in the blank with $\in$, $\notin$ or $\subset$:

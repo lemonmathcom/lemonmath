@@ -11,17 +11,17 @@ minutes: 45
 - Understand and calculate principal square roots, and estimate and round them with a calculator.
 :::
 
-You cut a $1$ m piece of string into $3$ equal parts, each $\dfrac13$ m long. On a calculator the display shows $0.3333333\ldots$ and stops only because it runs out of room. Do those $3$s ever end? Yet $\dfrac14$ stops straight away at $0.25$. Why do the two fractions behave so differently?
+Imagine cutting a $1$ m piece of string into $3$ equal lengths. Each piece measures $\dfrac13$ m. Your calculator shows $0.3333333\ldots$. If the display were longer, would you ever reach the last $3$? Try $\dfrac14$ and the digits stop at $0.25$. Why do these fractions give such different results?
 
-There is a second question. A square wooden board has area $2$ m². How long is its side? You will see that no fraction gives the exact answer, and that is when we need a new kind of number.
+Now picture a square wooden board with an area of $2$ m². How long is each side? Can you write that length exactly as a fraction? This question will lead you to a new kind of number.
 
 ## Terminating and recurring decimals
 
-Let us do some divisions to change fractions into decimals:
+Divide the numerator of each fraction below by its denominator. What do you notice about the digits after the decimal point?
 
 $$\dfrac34=0.75,\qquad \dfrac7{25}=0.28,\qquad \dfrac13=0.333\ldots,\qquad \dfrac56=0.8333\ldots,\qquad \dfrac17=0.142857142857\ldots$$
 
-The first two stop. The last three go on forever, but a group of digits repeats again and again.
+The first two decimals come to an end. The other three go on for ever. Can you spot the repeating block of digits in each of them?
 
 :::definition Terminating and recurring decimals
 - A decimal with a finite number of digits after the decimal point is a **terminating decimal**, such as $0.75$.
@@ -30,7 +30,7 @@ The first two stop. The last three go on forever, but a group of digits repeats 
 We write a bar over the repeating block: $\dfrac13=0.\overline{3}$, $\dfrac56=0.8\overline{3}$, $\dfrac17=0.\overline{142857}$. (Vietnamese books put the block in brackets instead, as in $0,(3)$.)
 :::
 
-Can we tell in advance which kind of decimal a fraction gives, without dividing? The answer lies in the denominator.
+Can you tell whether a decimal will terminate or recur before you divide? Try simplifying the fraction first, then look at its denominator.
 
 :::theorem How to recognise the type
 Let $\dfrac ab$ be a fraction in its simplest form with $b>0$.
@@ -112,7 +112,7 @@ So each household gets $\dfrac{25}6=4.1\overline{6}\approx4.17$ kg.
 
 ## Irrational numbers
 
-What if a decimal goes on for ever but no group of digits repeats for ever? Take the number $0.1010010001\ldots$, where after each digit $1$ we write one more $0$ than last time. This number neither stops nor recurs.
+Can a decimal go on for ever without a repeating pattern? Look at $0.1010010001\ldots$. After each $1$, we write one more $0$ than we did last time. The gaps between the ones keep growing, so no fixed block of digits repeats for ever.
 
 :::definition Irrational numbers
 An **irrational number** is a number that can be written as a non-terminating, non-recurring decimal. The set of irrational numbers is written $\mathbb{I}$.
@@ -209,7 +209,7 @@ point: (1.7321, 0) "√3" above
 point: (2.2361, 0) "√5" above
 :::
 
-Now we return to the wooden board from the start, in four steps.
+Let’s return to the square board. Follow these four steps to find its side length from its area.
 
 :::example The side of a square board
 Suppose a square wooden board has area $2$ m². Find the length of its side, rounded to the nearest centimetre.
@@ -257,11 +257,11 @@ So the side of the board is about $1.41$ m.
 - An irrational number is a non-terminating, non-recurring decimal, such as $\sqrt2$ and $\pi$.
 - $\sqrt a$ ($a\geq0$) is the non-negative number whose square is $a$; if $0\leq a<b$ then $\sqrt a<\sqrt b$.
 
-We have answered both opening questions: $\dfrac13=0.\overline{3}$ goes on for ever because the denominator $3$ has a prime factor other than $2$ and $5$, and the side of the board is $\sqrt2\approx1.41$ m.
+For the string, the decimal $\dfrac13=0.\overline{3}$ goes on for ever because the denominator $3$ has a prime factor other than $2$ and $5$. For the square board, each side measures $\sqrt2\approx1.41$ m.
 
 ## Practice
 
-**A question to start with.** Which prime factors remain in the denominator after simplification?
+**A question to start with.** Simplify each fraction, then factorise its denominator. Which prime factors do you find?
 
 :::exercise
 Without dividing, say which fractions are terminating decimals: $\dfrac38$; $\dfrac7{15}$; $\dfrac9{12}$; $\dfrac{13}{40}$; $\dfrac5{18}$.
