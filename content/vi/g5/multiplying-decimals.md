@@ -143,6 +143,8 @@ Vậy tích ở câu b) lớn hơn $12$.
 - Tính chất giao hoán, kết hợp giúp tính nhanh: $0{,}25\times4=1$.
 - Nhân với số bé hơn $1$ thì tích bé hơn thừa số kia; nhân với số lớn hơn $1$ thì tích lớn hơn.
 
+Nhân số thập phân như nhân số tự nhiên, rồi đếm chữ số sau dấu phẩy để đặt dấu phẩy vào tích. Em ước lượng nhanh để kiểm tra kết quả nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hai thừa số có tất cả bao nhiêu chữ số ở phần thập phân?

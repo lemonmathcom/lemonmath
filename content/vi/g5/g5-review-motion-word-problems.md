@@ -195,6 +195,8 @@ $$6\text{ giờ }30\text{ phút}+3\text{ giờ }45\text{ phút}=9\text{ giờ }7
 - Rút về đơn vị: tìm giá trị một đơn vị, rồi nhân. Tỉ lệ nghịch: tích hai đại lượng không đổi.
 - Giảm giá $p\%$: tiền giảm $=$ giá $:100\times p$; giá mới $=$ giá cũ $-$ tiền giảm.
 
+Toán chuyển động chỉ xoay quanh ba đại lượng: quãng đường, vận tốc và thời gian. Biết hai đại lượng, em tìm được đại lượng còn lại.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Muốn biết trong một giờ xe đi được bao xa, em lấy quãng đường chia cho số nào?

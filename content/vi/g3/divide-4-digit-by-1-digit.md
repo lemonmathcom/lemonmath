@@ -155,6 +155,8 @@ $$444+1=445\ \text{(hộp)}.$$
 - Khi hạ chữ số $0$, nếu lượt chia này cho kết quả là $0$ thì em vẫn phải viết chữ số ấy vào thương.
 - Số dư luôn bé hơn số chia. Thử lại: thương $\times$ số chia $+$ số dư $=$ số bị chia.
 
+Chia số lớn chỉ là lặp lại từng bước nhỏ: chia, nhân, trừ rồi hạ. Em làm chậm và cẩn thận là sẽ ra đúng kết quả.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Chỉ nhìn hàng nghìn, em đã chia được cho bốn để mỗi phần có ít nhất một nghìn chưa?

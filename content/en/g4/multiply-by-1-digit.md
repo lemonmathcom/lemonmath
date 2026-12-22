@@ -194,6 +194,8 @@ So at least $143$ boxes are needed.
 - Check a division: $\text{quotient}\times\text{divisor}+\text{remainder}=\text{dividend}$.
 - If there is a remainder, read the question again. Do you need an extra seat, box or trip for what is left?
 
+Multiplying and dividing by a one-digit number is the foundation for bigger calculations. Work slowly and carefully through each place.
+
 ## Practice
 
 **A question to start with.** Try the ones column first. Is there anything to carry?

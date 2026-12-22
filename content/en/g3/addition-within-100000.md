@@ -162,6 +162,8 @@ Answer: $53\,650$ kg of rice.
 - Subtraction with regrouping: if the digit on top is smaller, add $10$ to it, subtract, write the result and add $1$ to the digit below in the column on the left.
 - Check addition with subtraction. If $a+b=c$, then $c-b=a$. Add to combine two amounts. Subtract to find what’s left after taking some away. Include the unit in your answer.
 
+Five-digit numbers sound big, but adding and subtracting them works just like smaller numbers. Go column by column from right to left and you will get there.
+
 ## Practice
 
 **A question to start with.** Check both ends of your calculation. Do the ones digits line up? How about the ten-thousands digits?

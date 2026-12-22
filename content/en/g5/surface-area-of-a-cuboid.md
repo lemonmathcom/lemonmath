@@ -129,6 +129,8 @@ So the answer is $8\,400\ \text{cm}^2$.
 - Use the same unit for all lengths. Count only the faces you need and give the area in square units.
 The opening question asked how much paper Minh needs for each job: covering the four side faces needs the lateral surface area, and wrapping the whole box needs the total surface area. Remember to check which faces the problem asks for, and practise a few more until it feels easy.
 
+The lateral area of a cuboid covers the four sides, and the total surface area adds the top and bottom. Try working out how much paper you need to wrap a gift box.
+
 ## Practice
 
 **A question to start with.** Which face does the strip of four side faces wrap around?

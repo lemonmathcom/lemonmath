@@ -144,6 +144,8 @@ $$240\,000:1600=150\ \text{(viên)}.$$
 - Hình chữ nhật: $P=(a+b)\times2$, $S=a\times b$.
 - Hình vuông: $P=a\times4$, $S=a\times a$.
 
+Các hình và đơn vị đo đều có mặt trong bài ôn này. Em vẽ hình ra giấy mỗi khi làm bài để dễ hình dung hơn nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Một mét bằng bao nhiêu đề-xi-mét?

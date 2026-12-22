@@ -182,6 +182,8 @@ So the order from least to greatest is $5.99$; $6.09$; $6.1$; $6.9$.
 - Compare the whole-number parts first. If they match, compare the decimal digits from left to right.
 - To make the comparison easier, you can write both numbers with the same number of decimal places.
 
+A decimal has a whole part and a decimal part, separated by the decimal point. To compare two decimals, look at the whole part first, then each place after the point.
+
 ## Practice
 
 **A question to start with.** How many decimal places does the denominator suggest?

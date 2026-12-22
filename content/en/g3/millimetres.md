@@ -149,6 +149,8 @@ $$1000-650=350\ \text{(g)}.$$
 - To add or subtract measurements, convert them to the same unit.
 - Always write the unit in the answer.
 
+A millimetre is tiny, just one small mark on your ruler. Grams are small too, used for weighing light things.
+
 ## Practice
 
 **A question to start with.** How many millimetre intervals make a centimetre?

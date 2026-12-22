@@ -112,6 +112,8 @@ Many learners slip here, so when you finish, read the question again and check t
 - Multiply to find the total in equal groups. Include the unit in your answer.
 At the start we asked how many pencils Mai has altogether. Now you can answer questions like that: split into tens and ones, multiply each part and add, or set it out in columns. A few more to practise will make it feel natural.
 
+Multiply the ones first, then the tens. If you carry, write the small number at the side so you do not forget it.
+
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get you started. Have a go on your own first, look at the hint if you are stuck, and open the solution last. Getting something wrong is fine: putting it right is how the method sticks.

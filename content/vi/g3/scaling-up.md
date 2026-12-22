@@ -188,6 +188,8 @@ $$48+8=56\ \text{(que)}.$$
 - Em đọc kĩ xem đề hỏi gấp mấy lần hay thêm mấy đơn vị, giảm mấy lần hay bớt mấy đơn vị.
 - Thử lại: nếu giảm $12$ đi $3$ lần được $4$ thì $4\times 3$ phải bằng $12$.
 
+Gấp lên một số lần là nhân, giảm đi một số lần là chia. Em đọc kĩ đề xem đang gấp hay giảm nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em thử vẽ ba nhóm, mỗi nhóm sáu chấm. Em sẽ viết phép nhân nào?

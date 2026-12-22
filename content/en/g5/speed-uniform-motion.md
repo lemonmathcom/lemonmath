@@ -142,6 +142,8 @@ $$6\text{ h }15\text{ min}+3\text{ h }30\text{ min}=9\text{ h }45\text{ min}.$$
 - Units must match: km and hours give km/h; m and seconds give m/s.
 - If the time is in hours and minutes, change it to hours before calculating ($30$ minutes $=0.5$ hour).
 
+Speed is distance divided by time, and from that you can find the other two. Make sure the units match before you calculate.
+
 ## Practice
 
 **A question to start with.** At a constant speed, how many kilometres does the motorbike cover each hour?

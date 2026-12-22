@@ -155,6 +155,8 @@ There are $7$ full rows and $5$ pupils have no place. These $5$ pupils need $1$ 
 - To divide a two-digit number: divide the tens first, bring down the ones digit, then keep dividing.
 - Does the question ask how many are left over or how many more groups you need to fit them all?
 
+The remainder must always be smaller than the divisor, and that is how you can check your work. Try thinking about sharing sweets with friends and what is left over.
+
 ## Practice
 
 **A question to start with.** Once you have made all the full groups you can, is anything left over?

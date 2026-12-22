@@ -149,6 +149,8 @@ $$\dfrac{30}{100}+\dfrac{27}{100}=\dfrac{57}{100}\ \text{(m)}.$$
 - Đổi số đo: $1$ dm $=\dfrac{1}{10}$ m, $1$ cm $=\dfrac{1}{100}$ m, $1$ g $=\dfrac{1}{1\,000}$ kg.
 - Khi cộng, trừ các phân số thập phân khác mẫu số, em nhớ quy đồng mẫu số trước.
 
+Phân số thập phân có mẫu là 10, 100, 1 000 và là cầu nối sang số thập phân. Em hiểu chắc bài này thì bài sau sẽ nhẹ nhàng hơn nhiều.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mẫu số nào là mười, một trăm hay một nghìn?

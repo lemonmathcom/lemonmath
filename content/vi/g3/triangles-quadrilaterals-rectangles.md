@@ -146,6 +146,8 @@ Vậy hình chữ nhật được chia thành $2$ hình tam giác.
 - Tổng độ dài bốn cạnh của hình vuông cạnh $a$ là $a\times4$.
 Quay lại câu hỏi của Lan: đếm đỉnh, đếm cạnh, kiểm tra góc vuông và so các cạnh là em gọi đúng tên mỗi hình. Làm thêm vài bài luyện tập, em sẽ quen mắt ngay.
 
+Em đã biết đếm cạnh để gọi tên hình rồi. Lần tới nhìn quanh lớp, em thử tìm xem có bao nhiêu hình chữ nhật nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đi một vòng quanh hình tam giác. Có mấy đỉnh khác nhau?

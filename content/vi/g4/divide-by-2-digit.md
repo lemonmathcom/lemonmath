@@ -165,6 +165,8 @@ Vậy cắt được nhiều nhất $28$ đoạn và còn thừa $20$ cm dây. P
 - Số dư luôn bé hơn số chia. Thử lại: $\text{thương}\times\text{số chia}+\text{số dư}=\text{số bị chia}$.
 - Khi chia có dư, em đọc lại câu hỏi. Chẳng hạn, nếu vẫn còn khách chưa có chỗ ngồi, em cần tính thêm một xe.
 
+Chia cho số có hai chữ số cần em ước lượng thương ở mỗi bước. Ước sai cũng không sao, em chỉ cần sửa lại một chút là được.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đọc từ trái sang phải. Lấy mấy chữ số đầu thì được số lớn hơn hoặc bằng số chia?

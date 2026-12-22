@@ -153,6 +153,8 @@ Answer: $672$ kg of rice.
 - Adding $0$: $a+0=0+a=a$.
 - Look for pairs that add up to a multiple of ten, a hundred or a thousand. Remember that subtraction is not commutative.
 
+Swapping or grouping the numbers you add does not change the total. Group numbers that make tens to add faster in your head.
+
 ## Practice
 
 **A question to start with.** Can you point to the addend that appears on both sides?

@@ -162,6 +162,8 @@ Vì $1200\ \text{dm}^3=1\ \text{m}^3\ 200\ \text{dm}^3$ nên tổng là $4\ \tex
 - $1\ \text{dm}^3=1$ lít.
 - Trước khi so sánh hoặc tính toán, em hãy đổi các số đo thể tích về cùng một đơn vị.
 
+Thể tích cho biết một hình chiếm bao nhiêu chỗ trong không gian. Em thử đếm xem một hình xếp được bao nhiêu khối lập phương nhỏ nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nếu mỗi cạnh của khối lập phương dài một đề-xi-mét thì cạnh đó dài bao nhiêu xăng-ti-mét?

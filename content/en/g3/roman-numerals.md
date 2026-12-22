@@ -142,6 +142,8 @@ $$10-7=3\ \text{(hours)}.$$
 - You can write I up to three times in a row. Use V at most once in each numeral in this lesson.
 - To compare or calculate, first write each Roman numeral as an ordinary number.
 
+Roman numerals still appear on clock faces and in books. See if you can find any Roman numerals around your home.
+
 ## Practice
 
 **A question to start with.** Find V in the first numeral. How many I strokes follow it?

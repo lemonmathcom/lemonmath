@@ -177,6 +177,8 @@ Answer: there is $6$ kg more sticky rice than plain rice.
 - For a rectangle: the sum of the length and the width is half the perimeter.
 - Add the numbers, then subtract the smaller from the larger. Do both results match the problem?
 
+Knowing the sum and the difference, you can find the larger and smaller numbers with a simple rule. When you finish, add them to check the sum.
+
 ## Practice
 
 **A question to start with.** If you cover the extra part of the longer bar, how many equal parts remain?

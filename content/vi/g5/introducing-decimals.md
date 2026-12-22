@@ -182,6 +182,8 @@ Vậy thứ tự từ bé đến lớn là $5{,}99$; $6{,}09$; $6{,}1$; $6{,}9$.
 - Em so sánh phần nguyên trước. Nếu bằng nhau, hãy so sánh lần lượt từng hàng thập phân từ trái sang phải.
 - Để dễ so sánh, em có thể viết hai số sao cho phần thập phân có cùng số chữ số.
 
+Số thập phân có phần nguyên và phần thập phân, ngăn cách bởi dấu phẩy. So sánh hai số, em xét phần nguyên trước rồi mới tới từng hàng sau dấu phẩy.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Mẫu số cho biết cần mấy chữ số sau dấu phẩy?

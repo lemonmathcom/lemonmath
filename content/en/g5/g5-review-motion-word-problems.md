@@ -195,6 +195,8 @@ $$6\text{ h }30\text{ min}+3\text{ h }45\text{ min}=9\text{ h }75\text{ min}=10\
 - Value of one unit: find the value of one, then multiply. Inverse proportion: the product of the two quantities stays the same.
 - Discount of $p\%$: discount $=$ price $\div100\times p$; new price $=$ old price $-$ discount.
 
+Motion problems are about just three things: distance, speed and time. Knowing two of them, you can find the third.
+
 ## Practice
 
 **A question to start with.** What should you divide the distance by to find how far the vehicle travels in one hour?

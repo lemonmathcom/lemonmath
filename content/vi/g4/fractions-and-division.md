@@ -114,6 +114,8 @@ Vậy mỗi đoạn dài $\dfrac{9}{4}$ m, và phân số $\dfrac{9}{4}$ là th�
 - Không chia cho $0$.
 Quay lại câu hỏi về những chiếc bánh: khi chia không hết, thương không biến mất mà nằm ngay trong phân số. Em nhớ số bị chia ở trên, số chia ở dưới. Em làm thêm phần luyện tập để quen tay nhé.
 
+Mỗi phép chia đều có thể viết thành một phân số. Số bị chia là tử số và số chia là mẫu số.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Số nào trong phép chia sẽ là mẫu số?

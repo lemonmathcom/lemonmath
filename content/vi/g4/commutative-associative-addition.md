@@ -153,6 +153,8 @@ $$2\,000-1\,328=672\ \text{(kg)}.$$
 - Cộng với số $0$: $a+0=0+a=a$.
 - Muốn tính nhanh, em tìm các cặp có tổng tròn chục, tròn trăm hoặc tròn nghìn. Em nhớ phép trừ không có tính chất giao hoán.
 
+Đổi chỗ hay nhóm các số hạng, tổng vẫn không đổi. Em nhóm những số tròn chục với nhau để tính nhẩm nhanh hơn nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em thử chỉ vào số hạng có mặt ở cả hai vế.

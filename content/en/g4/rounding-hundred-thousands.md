@@ -180,6 +180,8 @@ So the $5$ numbers are $99\,999$; $100\,000$; $100\,001$; $100\,002$; $100\,003$
 - The sequence of natural numbers: $0$; $1$; $2$; $3$; $\ldots$ The smallest natural number is $0$, consecutive numbers differ by $1$, and there is no largest natural number.
 - To round a total, add the exact numbers first and then round the sum.
 
+Rounding to the nearest hundred thousand lets you talk about very big numbers simply. Look at the ten-thousands digit to decide whether to round up or down.
+
 ## Practice
 
 **A question to start with.** Find the hundred-thousands place. Which digit is just to its right?

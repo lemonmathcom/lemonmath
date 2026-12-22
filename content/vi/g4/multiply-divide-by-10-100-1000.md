@@ -146,6 +146,8 @@ Số bao đóng được là $7\,000:100=70$ (bao).
 - Đổi đơn vị: $1$ tấn $=1\,000$ kg, $1$ tạ $=100$ kg, $1$ km $=1\,000$ m, $1$ m $=100$ cm.
 - Nhân với số tròn chục $30$: nhân với $3$ rồi nhân với $10$. Chia $7\,200:400$: bỏ hai chữ số 0 ở cả hai số rồi chia $72:4$.
 
+Nhân với 10, 100, 1 000 chỉ cần thêm chữ số 0 vào cuối. Chia thì ngược lại, em bớt đi bấy nhiêu chữ số 0.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi nhân với mười, chữ số hàng đơn vị chuyển sang hàng nào?

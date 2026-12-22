@@ -174,6 +174,8 @@ Answer: $483\,047$.
 - Break a number down by places: $345\,678=300\,000+40\,000+5\,000+600+70+8$.
 - $999\,999+1=1\,000\,000$, read "one million", with seven digits.
 
+Places and groups help you read six-digit numbers clearly. Try writing a number and asking a friend to read it.
+
 ## Practice
 
 **A question to start with.** Which words do you hear before “thousand”?

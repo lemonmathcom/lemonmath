@@ -133,6 +133,8 @@ Chỗ này nhiều bạn hay nhầm, nên em cứ yên tâm: kiểm tra lại m�
 - Bài toán nhiều nhóm bằng nhau thì nhân; bài toán chia đều hoặc chia thành các nhóm thì chia. Nhớ ghi đơn vị trong đáp số.
 Mai xếp đầy $5$ hộp, mỗi hộp $3$ chiếc, nên có tất cả $3\times 5=15$ chiếc bánh. Mỗi hộp thêm vào làm số bánh tăng thêm $3$. Khi luyện bảng nhân $3$, em thử đọc cả phép chia đi cùng nhé.
 
+Bảng nhân 3 và bảng chia 3 đi đôi với nhau. Em đọc thuộc vài lần mỗi ngày là sẽ nhớ rất nhanh.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đếm cách ba từ số không, em dừng ở đâu sau năm bước?

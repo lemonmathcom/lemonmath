@@ -133,6 +133,8 @@ Many pupils slip up here, so do not worry. A quick check will catch it.
 - Many equal groups: multiply. Sharing equally or making groups: divide. Remember the unit in the answer.
 Mai fills $5$ boxes with $3$ cakes each, so she has $3\times 5=15$ cakes. Each extra box adds $3$ cakes. As you practise the $3$ times table, try saying the matching division fact too.
 
+The 3 times table and dividing by 3 go together. Say them a few times each day and you will remember them quickly.
+
 ## Practice
 
 **A question to start with.** Starting at zero, where do five jumps of three take you?

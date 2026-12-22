@@ -165,6 +165,8 @@ So the fence is $46$ m long.
 - Check by adding each side length once. Remember to include the unit of length in your answer.
 Back to Mai's string: going once all the way round the card is finding the perimeter. Practise a few questions below until it feels natural.
 
+Perimeter is the distance all the way around a shape. Try measuring the perimeter of your desk.
+
 ## Practice
 
 **A question to start with.** Start at a corner and trace the triangle. How many sides do you follow?

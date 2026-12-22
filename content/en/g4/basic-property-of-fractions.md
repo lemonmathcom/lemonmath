@@ -119,6 +119,8 @@ So $\dfrac{3}{6}=\dfrac{1}{2}$, and the two children eat the same amount.
 - Equivalent fractions share a point on the number line.
 Back to the cake: one half and two quarters are two names for the same share, so Lan and Nam ate the same amount. Always do the same thing to the numerator and the denominator, and practise a few questions to make it stick.
 
+Multiply or divide the top and bottom by the same number, and the fraction keeps its value. This property helps you simplify fractions and find common denominators.
+
 ## Practice
 
 **A question to start with.** How must you change both parts to keep the fraction equivalent?

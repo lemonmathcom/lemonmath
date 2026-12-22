@@ -132,6 +132,8 @@ $$1\text{ giờ }30\text{ phút}\times12=12\text{ giờ }360\text{ phút}=18\tex
 - Em luôn thử lại bằng phép tính ngược: nhân để kiểm tra phép chia.
 - Bài toán "mỗi... tất cả" thường dùng phép nhân; "chia đều" thường dùng phép chia.
 
+Nhân chia số đo thời gian cần em nhớ 60 phút là một giờ. Khi số phút vượt quá 60, em đổi ra giờ cho gọn nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Sau khi nhân số phút, có thể đổi được thêm giờ nào không?

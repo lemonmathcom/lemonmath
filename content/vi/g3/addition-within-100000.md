@@ -162,6 +162,8 @@ $$35\,250+18\,400=53\,650\ \text{(kg)}.$$
 - Trừ có nhớ: chữ số ở số bị trừ nhỏ hơn thì thêm $10$ rồi trừ, viết kết quả và thêm $1$ vào chữ số ở số trừ của hàng bên trái.
 - Em có thể dùng phép trừ để thử lại phép cộng. Nếu $a+b=c$ thì $c-b=a$. Khi gộp hai lượng, em cộng. Khi bớt đi một phần để tìm phần còn lại, em trừ. Nhớ ghi đơn vị trong đáp số nhé.
 
+Số có năm chữ số nghe thì lớn, nhưng cách cộng trừ vẫn giống hệt số nhỏ. Em cứ đi từng cột từ phải sang trái là sẽ làm được.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em kiểm tra hai đầu của phép tính nhé. Các chữ số hàng đơn vị đã thẳng cột chưa? Còn hàng chục nghìn thì sao?

@@ -194,6 +194,8 @@ Vậy cần ít nhất $143$ hộp.
 - Thử lại phép chia: $\text{thương}\times\text{số chia}+\text{số dư}=\text{số bị chia}$.
 - Nếu phép chia có dư, em đọc lại câu hỏi. Phần còn dư có cần thêm một chỗ, một hộp hay một chuyến xe không?
 
+Nhân và chia với số có một chữ số là nền móng cho những phép tính lớn hơn. Em làm chậm, cẩn thận từng hàng là sẽ đúng.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em thử nhân ở hàng đơn vị trước. Có cần nhớ không?

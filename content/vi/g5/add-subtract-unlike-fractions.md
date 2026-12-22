@@ -126,6 +126,8 @@ $$1-\dfrac{11}{15}=\dfrac{15}{15}-\dfrac{11}{15}=\dfrac{4}{15}\ \text{(diện t�
 - Cuối cùng em rút gọn kết quả về phân số tối giản.
 - Muốn biết còn lại bao nhiêu phần bánh, em lấy $1$ trừ đi phần đã ăn.
 
+Khác mẫu số thì em quy đồng trước, rồi cộng trừ như phân số cùng mẫu. Làm xong, em nhớ rút gọn kết quả nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Số tự nhiên khác không nhỏ nhất chia hết cho cả hai mẫu số là số nào?

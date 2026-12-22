@@ -160,6 +160,8 @@ $$33-6=27\ (^\circ\text{C}).$$
 - Nhiệt độ càng cao thì càng nóng; nước đóng băng ở $0\ ^\circ\text{C}$ và sôi ở $100\ ^\circ\text{C}$.
 - Luôn viết đơn vị trong đáp số.
 
+Mi-li-lít giúp đo những lượng nước nhỏ như một thìa thuốc. Em thử xem trên hộp sữa hay chai nước ghi bao nhiêu mi-li-lít nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Một lít bằng bao nhiêu mi-li-lít?

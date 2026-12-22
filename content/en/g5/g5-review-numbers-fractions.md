@@ -123,6 +123,8 @@ The area of the path is $240\times\dfrac38=90\ (\text{m}^2)$.
 - Adding and subtracting fractions needs a common denominator; to multiply, multiply numerators and denominators; to divide, multiply by the reciprocal.
 - To find a fraction of an amount, multiply the amount by the fraction.
 
+You have come a long way with whole numbers and fractions. This review helps you look back and feel confident about what you know.
+
 ## Practice
 
 **A question to start with.** Which places are missing from the description? What digit belongs in each of those places?

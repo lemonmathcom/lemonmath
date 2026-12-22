@@ -163,6 +163,8 @@ Answer: $175\,870\,000$ dong.
 - Subtraction with regrouping: if the digit on top is smaller, add $10$ to it, subtract, write the result and add $1$ to the digit below in the column on the left.
 - Check by reversing the operation. If $a+b=c$, then $c-b=a$. You can also round to estimate the result.
 
+However many digits a number has, you still add and subtract column by column. Lining up the columns and carrying correctly matter most.
+
 ## Practice
 
 **A question to start with.** Are the two ones digits directly above one another?

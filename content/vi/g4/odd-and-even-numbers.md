@@ -125,6 +125,8 @@ Số thứ $10$ trong dãy là $20$. Vậy nhà thứ $10$ có số $20$.
 - Để biết một số chẵn hay lẻ, em chỉ cần xem chữ số hàng đơn vị.
 Xem lại hai lớp lúc xếp hàng nhé. Lớp nào có số bạn chẵn thì ai cũng có bạn đứng cùng. Lớp nào có số bạn lẻ thì còn một bạn đứng riêng. Nhìn chữ số cuối của mỗi số, em có đoán được ngay lớp nào còn dư một bạn không?
 
+Chỉ cần nhìn chữ số hàng đơn vị là em biết số đó chẵn hay lẻ. Em thử nhìn số nhà mình xem là số chẵn hay số lẻ nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nếu chỉ được nhìn một chữ số để biết số chẵn hay lẻ, em sẽ nhìn hàng nào?

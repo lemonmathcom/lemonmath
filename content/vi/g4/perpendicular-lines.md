@@ -209,6 +209,8 @@ Vậy vạch giữa sân dài $20$ m, mỗi nửa sân có chu vi $70$ m.
 - Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì song song với nhau.
 - Hình chữ nhật có bốn cặp cạnh vuông góc và hai cặp cạnh đối diện song song.
 
+Hai đường thẳng vuông góc tạo thành góc vuông, còn hai đường song song thì không bao giờ gặp nhau. Em nhìn đường ray tàu hay các cạnh vở là thấy ngay.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đặt góc vuông của ê ke vào một đỉnh hình chữ nhật. Em thấy gì?

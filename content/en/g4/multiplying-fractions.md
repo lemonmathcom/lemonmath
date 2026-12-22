@@ -186,6 +186,8 @@ $$\dfrac{3}{4}\div\dfrac{1}{8}=\dfrac{3}{4}\times\dfrac{8}{1}=\dfrac{24}{4}=6\ \
 - To divide by a non-zero natural number $n$, multiply by $\dfrac{1}{n}$. To divide a natural number by a non-zero fraction, multiply by the reciprocal of that fraction.
 - Check your division by multiplying the quotient by the divisor.
 
+To multiply fractions, multiply top by top and bottom by bottom. To divide, multiply by the fraction turned upside down.
+
 ## Practice
 
 **A question to start with.** What do you multiply the first numerator by?

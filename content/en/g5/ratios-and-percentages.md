@@ -198,6 +198,8 @@ So a) $9$ cm; b) scale $1:500\,000$.
 - On a map with scale $1:n$, multiply the distance on the map by $n$ to find the actual distance.
 - Remember to change units: $1$ km $=100\,000$ cm.
 
+Ratios and percentages help you compare two amounts. You will see them everywhere, from shop discounts to maps.
+
 ## Practice
 
 **A question to start with.** In the first ratio, which quantity comes first?

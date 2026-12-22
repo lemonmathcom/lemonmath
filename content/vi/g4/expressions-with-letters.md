@@ -152,6 +152,8 @@ $$85\,000\times2+110\,000\times3=170\,000+330\,000=500\,000\ \text{(đồng)}.$$
 - Công thức chu vi: hình vuông $P=a\times4$; hình chữ nhật $P=(a+b)\times2$; tam giác $P=a+b+c$.
 - Từ một bài toán có lời văn, em có thể viết biểu thức chứa chữ, rồi thay số để tính.
 
+Chữ trong biểu thức thay cho một số mà ta chưa biết hoặc có thể thay đổi. Em thay số vào chữ rồi tính như biểu thức bình thường nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em nhìn xem đề bài cho chữ trong biểu thức nhận giá trị nào.

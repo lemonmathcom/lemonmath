@@ -177,6 +177,8 @@ Cả hai cách đều cho $\dfrac{3}{12}=\dfrac{1}{4}$.
 - Nếu mẫu số này chia hết cho mẫu số kia, chỉ cần đổi một phân số.
 - Hai phân số bằng nhau khi rút gọn hoặc quy đồng chúng cho kết quả giống nhau.
 
+Rút gọn làm phân số gọn hơn, còn quy đồng giúp các phân số có chung mẫu. Hai kĩ năng này em sẽ dùng mãi về sau.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Tử và mẫu cùng chia hết cho số nào lớn hơn một?

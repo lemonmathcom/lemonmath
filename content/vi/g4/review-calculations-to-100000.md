@@ -152,6 +152,8 @@ Chỗ này nhiều bạn hay nhầm, nhất là ở phép chia. Em đặt tính 
 - Thử lại: cộng và trừ ngược nhau; nhân và chia ngược nhau.
 Em thử lấy tổng số vở bán trong hai tháng trừ đi số vở bán trong tháng Một. Kết quả có khớp với số vở bán trong tháng Hai không?
 
+Ôn lại các phép tính giúp em nhớ chắc hơn và làm nhanh hơn. Em để ý những lỗi mình hay mắc để lần sau tránh nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Cộng xong hàng đơn vị, em viết chữ số nào và nhớ mấy sang hàng chục?

@@ -152,6 +152,8 @@ Most of these slips come from rushing. Read slowly, and count the bars once more
 - Add the values to find the total. For the mean, divide the total by the number of bars.
 So the tallest bar is the day with the most books, and the shortest bar is the day with the fewest. Remember to read the top of the bar. A few practice questions will make it stick.
 
+A bar chart shows you at once which bar is tallest and shortest. Read the axis labels and units before you answer.
+
 ## Practice
 
 The exercises below use the chart in the lesson (books borrowed: Mon $6$, Tue $10$, Wed $8$, Thu $12$, Fri $4$) or describe a chart in words. Take your time: try each one yourself first, then open the solution to check.

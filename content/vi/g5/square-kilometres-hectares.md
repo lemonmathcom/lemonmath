@@ -189,6 +189,8 @@ $$35\,000-20\,000=15\,000\ \text{(m}^2\text{)}.$$
 - Từ đơn vị lớn sang đơn vị bé, mỗi bậc em nhân với $100$. Đổi theo chiều ngược lại, em chia cho cùng số đó.
 - Muốn so sánh hoặc tính với các số đo khác đơn vị, em đưa về cùng một đơn vị.
 
+Ki-lô-mét vuông và héc-ta dùng để đo những vùng đất rộng. Em nhớ mỗi đơn vị diện tích gấp 100 lần đơn vị liền sau nó nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Một ki-lô-mét vuông là diện tích hình vuông có cạnh bao nhiêu mét?

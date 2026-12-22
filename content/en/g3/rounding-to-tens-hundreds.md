@@ -137,6 +137,8 @@ $$48+63=111\ \text{(marbles)}.$$
 - Put $0$ in each place to the right of the rounding place. For example, $34\approx 30$.
 - Rounding helps you estimate answers, for example $48+63\approx 50+60=110$.
 
+Rounding helps you estimate quickly in your head. A digit of 5 or more rounds up, and less than 5 rounds down.
+
 ## Practice
 
 **A question to start with.** Count back and then forwards from the first number. Which multiples of ten do you reach first?

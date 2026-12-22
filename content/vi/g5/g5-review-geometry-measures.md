@@ -132,6 +132,8 @@ $$27:0{,}09=300\ (\text{viên}).$$
 - Thể tích: hình hộp chữ nhật $a\times b\times c$; hình lập phương $a\times a\times a$.
 - Đơn vị diện tích hơn kém $100$ lần, đơn vị thể tích hơn kém $1000$ lần; $1\ \text{dm}^3=1$ lít, $1$ ha $=10\,000\ \text{m}^2$.
 
+Bài ôn này gom lại các hình và đơn vị đo em đã học. Em nhớ ghi đúng đơn vị trong mỗi đáp số nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trước khi tính, em kiểm tra xem chiều dài và chiều rộng đã cùng đơn vị chưa nhé.

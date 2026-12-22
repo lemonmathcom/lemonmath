@@ -152,6 +152,8 @@ Những lỗi này đều do làm vội. Em đọc chậm một nhịp và đế
 - Cộng các giá trị để tìm tổng. Muốn tìm số trung bình cộng, em chia tổng cho số cột.
 Vậy ngày nào cột cao nhất thì mượn nhiều nhất, ngày nào cột thấp nhất thì mượn ít nhất. Em chỉ cần nhớ: muốn đọc biểu đồ cột, hãy nhìn đỉnh cột. Làm thêm vài bài luyện tập, em sẽ thấy quen ngay.
 
+Biểu đồ cột cho em thấy ngay cột nào cao nhất và thấp nhất. Em nhớ đọc tên trục và đơn vị trước khi trả lời nhé.
+
 ## Luyện tập
 
 Các bài dưới đây dùng biểu đồ trong bài học (số quyển sách mượn: T2 $6$, T3 $10$, T4 $8$, T5 $12$, T6 $4$) hoặc mô tả biểu đồ bằng lời. Em cứ thong thả, tự làm trước, rồi mới bấm xem lời giải để đối chiếu.

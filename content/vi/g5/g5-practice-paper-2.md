@@ -89,6 +89,8 @@ An đạp xe được $10$ km hết $50$ phút. Bình đạp xe được $9$ km 
 - Thể tích, diện tích: nhớ công thức và $1\ \text{dm}^3=1$ lít.
 - Phần trăm, phân số của một số: lấy số đó nhân với phân số hoặc chia $100$ rồi nhân với số phần trăm.
 
+Làm đề ôn tập giúp em quen dần với một bài kiểm tra đầy đủ. Sau khi làm, em xem lại những câu sai để lần sau làm tốt hơn nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em cần tính phần nào trong ngoặc trước khi nhân?

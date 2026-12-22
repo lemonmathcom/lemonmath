@@ -142,6 +142,8 @@ Chỗ này nhiều bạn hay nhầm. Em thử lại bằng cách đặt kết qu
 - Đặt số vừa tìm được vào ô trống để thử lại. Với bài toán có lời văn, em nhớ ghi đơn vị.
 Quay lại hộp hình dán của Lan, em lấy tổng số hình trừ đi số hình mẹ cho thêm là tìm được số hình lúc đầu. Em thử cộng lại xem có đúng bằng số hình trong hộp bây giờ không nhé.
 
+Tìm số còn thiếu là dùng phép tính ngược. Tìm xong, em thay số vào để kiểm tra lại nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trước khi tính, em nhìn xem ô trống chỉ số hạng hay tổng nhé.

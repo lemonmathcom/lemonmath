@@ -188,6 +188,8 @@ $$48+8=56\ \text{(counters)}.$$
 - Look for the difference between “times as many” and “more”, or between equal shares and taking some away.
 - Check: if $12$ made $3$ times smaller is $4$, then $4\times 3$ must equal $12$.
 
+Making something several times bigger means multiplying, and several times smaller means dividing. Read the question carefully to see which one it is.
+
 ## Practice
 
 **A question to start with.** Draw three groups of six dots. Which multiplication matches your picture?

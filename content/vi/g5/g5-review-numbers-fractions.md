@@ -123,6 +123,8 @@ Diện tích lối đi là $240\times\dfrac38=90\ (\text{m}^2)$.
 - Cộng, trừ phân số cần cùng mẫu số; nhân thì nhân tử với tử, mẫu với mẫu; chia thì nhân với phân số đảo ngược.
 - Tìm phân số của một số: lấy số đó nhân với phân số.
 
+Em đã đi một chặng đường dài với số tự nhiên và phân số. Bài ôn này giúp em nhìn lại và tự tin hơn với những gì mình đã biết.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Đề bài không nhắc đến những hàng nào? Em cần viết chữ số nào vào các hàng đó?

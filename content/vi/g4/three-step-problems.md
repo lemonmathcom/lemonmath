@@ -198,6 +198,8 @@ $$108\times25\,000=2\,700\,000\ \text{(đồng)}.$$
 - Mỗi bước trong bài giải có lời giải, phép tính và đơn vị; cuối bài ghi đáp số.
 - "Gấp đôi" là nhân với $2$. Dạng rút về đơn vị: tìm giá một cái rồi nhân lên.
 
+Bài toán ba bước giống như đi ba bậc cầu thang, mỗi bậc một phép tính. Em viết rõ từng bước là sẽ không bị lạc.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đã biết số áo của ngày nào? Từ đó em tìm được số áo của ngày nào tiếp theo?

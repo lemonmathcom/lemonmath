@@ -180,6 +180,8 @@ $$45-9=36\ (\text{cm}^2).$$
 - Diện tích hình chữ nhật $=$ chiều dài $\times$ chiều rộng; diện tích hình vuông $=$ cạnh $\times$ cạnh.
 - Chu vi đo một vòng quanh hình, còn diện tích đo phần bên trong. Em đổi các độ dài về cùng đơn vị trước khi nhân.
 
+Diện tích cho biết một hình rộng bao nhiêu ô vuông. Khi tính, em nhớ ghi đơn vị là xăng-ti-mét vuông nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em đếm thử một hàng có mấy ô vuông. Các hàng có bằng nhau không?

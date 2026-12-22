@@ -120,6 +120,8 @@ $$15-9=6\ \text{(lần)}.$$
 - Khi chỉ có hai kết quả có thể xảy ra, em lấy tổng số lần thử trừ số lần xuất hiện của kết quả đã biết để tìm số lần xuất hiện của kết quả kia.
 Quay lại đồng xu của Nam: đếm kĩ, ta biết mặt ngửa xuất hiện sáu lần, mặt sấp bốn lần, và cộng lại đúng bằng số lần tung. Em nhớ luôn thử lại tổng, rồi làm các bài luyện tập cho quen tay.
 
+Đếm số lần một sự kiện xảy ra giúp em hiểu nó thường gặp đến đâu. Em thử tung đồng xu vài lần và ghi lại kết quả xem sao.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em ghi lại mỗi lần xuất hiện mặt ngửa bằng cách nào?

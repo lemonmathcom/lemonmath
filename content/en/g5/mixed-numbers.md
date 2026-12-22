@@ -128,6 +128,8 @@ So $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 - Compare the whole-number parts first. If they are equal, compare the fractional parts.
 - To add or subtract mixed numbers, change to fractions, or work out the whole-number parts and fractional parts separately.
 
+A mixed number has a whole part and a fraction smaller than 1. You can switch between mixed numbers and fractions as each problem needs.
+
 ## Practice
 
 **A question to start with.** How many equal parts does the denominator tell you to make?

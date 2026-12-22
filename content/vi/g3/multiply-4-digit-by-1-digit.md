@@ -147,6 +147,8 @@ Vậy kho có $6\,750$ cái bút.
 - Kiểm tra bằng cách làm tròn số rồi ước lượng, và nhớ ghi đơn vị trong đáp số.
 Quay lại câu hỏi đầu bài: nhân từng hàng, nhớ đúng chỗ là em tìm được số quyển vở của cả mấy thùng. Em nhớ làm vài bài luyện tập bên dưới để tay quen dần nhé.
 
+Số có bốn chữ số chỉ dài hơn một chút thôi, cách nhân vẫn y như cũ. Em nhớ cộng phần nhớ vào hàng bên trái nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em tìm chữ số không trong số đầu tiên. Nó đứng ở hàng nào?

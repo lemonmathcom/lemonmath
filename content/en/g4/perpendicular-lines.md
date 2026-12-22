@@ -209,6 +209,8 @@ So the halfway line is $20$ m long, and each half has perimeter $70$ m.
 - Two distinct lines perpendicular to the same line in a plane are parallel.
 - A rectangle has four pairs of perpendicular sides and two pairs of parallel opposite sides.
 
+Perpendicular lines meet at a right angle, and parallel lines never meet. Look at train tracks or the edges of your notebook to see them.
+
 ## Practice
 
 **A question to start with.** How does a set square fit into each corner of a rectangle?

@@ -149,6 +149,8 @@ $$1000-650=350\ \text{(g)}.$$
 - Muốn cộng, trừ các số đo, em đổi về cùng một đơn vị.
 - Luôn viết đơn vị trong đáp số.
 
+Mi-li-mét rất nhỏ, chỉ bằng một vạch nhỏ trên thước của em. Gam cũng vậy, nó dùng để cân những vật nhẹ.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trên thước, mỗi xăng-ti-mét có mấy khoảng một mi-li-mét?

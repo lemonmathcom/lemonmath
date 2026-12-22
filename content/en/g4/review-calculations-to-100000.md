@@ -152,6 +152,8 @@ Many pupils slip here, especially in division. Set the work out neatly and read 
 - Check: addition and subtraction undo each other; multiplication and division undo each other.
 Try subtracting January’s sales from the total for both months. Does the result match the number of exercise books sold in February?
 
+Reviewing calculations helps you remember them and work faster. Notice the mistakes you often make so you can avoid them next time.
+
 ## Practice
 
 **A question to start with.** After adding the ones, which digit do you write down and what do you carry into the tens?

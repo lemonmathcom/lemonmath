@@ -192,6 +192,8 @@ $$8+24=32\ \text{(con)}.$$
 - Bước thứ hai phải dùng kết quả của bước thứ nhất.
 - Em ghi đơn vị sau đáp số rồi đọc lại đề để xem kết quả có hợp lí không.
 
+Bài toán hai bước cần em tìm một kết quả trung gian trước. Em đọc kĩ đề và tự hỏi bước đầu tiên cần tính gì nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trước khi dùng dầu, người ta đã đổ thêm dầu vào thùng. Lượng dầu lúc ấy thay đổi thế nào?

@@ -182,6 +182,8 @@ Answer: $10\,179$ boxes.
 - When you bring down a $0$, you may need to write a $0$ in the quotient to keep the digits in place. The remainder is always smaller than the divisor.
 - Check: if $a\times b=c$ then $c\div b=a$; for a division with a remainder, quotient $\times$ divisor $+$ remainder $=$ dividend.
 
+You can now multiply and divide five-digit numbers. Each time you finish, estimate quickly to see if your answer makes sense.
+
 ## Practice
 
 **A question to start with.** Look at the ones digits of both factors. Can you predict the last digit of the product?

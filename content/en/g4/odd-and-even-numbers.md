@@ -125,6 +125,8 @@ Don't worry if you have made these slips before. Just remember to look at the on
 - Look at the ones digit to tell whether a number is even or odd.
 Think back to the two classes. With an even number of pupils, everyone has a partner. With an odd number, one pupil is left over. Can you tell which class has someone left over just by looking at the last digit?
 
+Just look at the ones digit to tell whether a number is odd or even. Try checking whether your house number is odd or even.
+
 ## Practice
 
 **A question to start with.** Which single digit tells you whether a number is even or odd?

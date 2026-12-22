@@ -198,6 +198,8 @@ Answer: $2\,700\,000$ dong.
 - Each step in the solution has an explanatory sentence, a calculation and a unit; end with the answer.
 - "Twice as many" means multiply by $2$. For the "one unit first" type: find the price of one, then multiply.
 
+A three-step problem is like climbing three stairs, one calculation at each step. Write each step clearly and you will not get lost.
+
 ## Practice
 
 **A question to start with.** Which day’s shirt count do you know? Which day’s count can you find from it?

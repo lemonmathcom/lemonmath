@@ -152,6 +152,8 @@ Answer: $500\,000$ dong.
 - Perimeter formulas: square $P=a\times4$; rectangle $P=(a+b)\times2$; triangle $P=a+b+c$.
 - From a word problem, you can write an expression with letters, then substitute numbers to work it out.
 
+A letter in an expression stands for a number that is unknown or can change. Put a number in place of the letter and work it out as usual.
+
 ## Practice
 
 **A question to start with.** What value does the question give you for the letter?

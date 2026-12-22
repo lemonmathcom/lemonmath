@@ -169,6 +169,8 @@ Nếu đề cho diện tích xung quanh, em chia cho $4$ (không phải $6$) đ�
 - Diện tích luôn ghi kèm đơn vị vuông, ví dụ $\text{cm}^2$.
 Câu hỏi đầu bài là Nam cần bao nhiêu giấy để bọc kín hộp: đó là diện tích toàn phần, bằng diện tích một mặt nhân với số mặt. Em nhớ đếm đúng số mặt cần tính, rồi luyện thêm vài bài cho quen tay.
 
+Hình lập phương có sáu mặt đều là hình vuông bằng nhau. Diện tích xung quanh là bốn mặt, còn toàn phần là cả sáu mặt.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi bọc quanh hộp, em có cần tính mặt trên và mặt dưới không?

@@ -152,6 +152,8 @@ $$26\times35\,000=910\times1\,000=910\,000\ \text{(đồng)}.$$
 - Nhân với số tròn chục như $30$: nhân với $3$ rồi nhân với $10$.
 - Em thử làm tròn các thừa số rồi nhân nhẩm. Kết quả ước lượng có gần với kết quả em tính không?
 
+Nhân với số có hai chữ số tạo ra hai tích riêng, và tích riêng thứ hai lùi sang trái một cột. Em nhớ điều này là sẽ không bị lệch nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Chữ số hai ở hàng nào trong thừa số thứ hai? Nó chỉ mấy chục?

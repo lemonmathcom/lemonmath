@@ -114,6 +114,8 @@ So $8.45$ m of cloth are left.
 - Questions with "left" or "taken away" usually need subtraction; remember the unit in the answer.
 The opening question asked how many metres of rope are left: that is one subtraction, and lining up the decimal points is all it takes. Remember to keep the points in a line, and practise a few more until it feels easy.
 
+When subtracting decimals, line up the decimal points. If digits are missing, you can add zeros at the end to make it easier.
+
 ## Practice
 
 **A question to start with.** Are the hundredths digits lined up?

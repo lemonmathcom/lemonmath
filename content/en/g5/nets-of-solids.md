@@ -172,6 +172,8 @@ So shape A is a net of a cube and shape B is not.
 - The area of a net is the sum of the areas of the faces.
 - Some arrangements of $6$ squares overlap when you fold them up.
 
+A net is like opening a box out flat. Try cutting out and folding a paper net yourself.
+
 ## Practice
 
 **A question to start with.** When you unfold a cube, how many square faces can you count?

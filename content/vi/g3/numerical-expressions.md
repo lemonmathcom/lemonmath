@@ -121,6 +121,8 @@ $$20+3\times 4-7=20+12-7=32-7=25.$$
 - Khi có cả hai nhóm phép tính, em làm nhân và chia trước, rồi mới cộng và trừ.
 - Gặp dấu ngoặc, em tính phần trong ngoặc trước.
 
+Trong biểu thức, em làm nhân chia trước rồi cộng trừ sau. Có ngoặc thì em tính trong ngoặc trước nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Phép cộng và phép trừ cùng có mặt. Phép nào ở bên trái?

@@ -192,6 +192,8 @@ Xác định thế kỉ của các năm sau: năm $938$ (chiến thắng Bạch 
 - $1$ phút $=60$ giây; $1$ giờ $=3\,600$ giây.
 - $1$ thế kỉ $=100$ năm. Chia năm cho $100$: chia hết thì thế kỉ là thương; có dư thì thế kỉ là thương cộng $1$.
 
+Yến, tạ, tấn dùng để cân những vật nặng như bao gạo hay xe tải. Em nhớ mỗi đơn vị gấp 10 lần đơn vị liền sau nó nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong một tạ có bao nhiêu ki-lô-gam?

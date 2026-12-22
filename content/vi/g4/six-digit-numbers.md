@@ -174,6 +174,8 @@ Số cần tìm là $483\,047$, đọc là bốn trăm tám mươi ba nghìn kh�
 - Phân tích số theo hàng: $345\,678=300\,000+40\,000+5\,000+600+70+8$.
 - $999\,999+1=1\,000\,000$, đọc là một triệu, có bảy chữ số.
 
+Hàng và lớp giúp em đọc số có sáu chữ số thật rõ ràng. Em thử viết một số rồi đố bạn đọc xem nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em nghe thấy những tiếng nào trước tiếng “nghìn”?

@@ -128,6 +128,8 @@ Vậy $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 - Khi so sánh hai hỗn số, em so sánh phần nguyên trước. Nếu chúng bằng nhau, em so sánh tiếp phần phân số.
 - Cộng, trừ hỗn số: đổi ra phân số, hoặc tính riêng phần nguyên và phần phân số.
 
+Hỗn số gồm một phần nguyên và một phân số nhỏ hơn 1. Em có thể đổi qua lại giữa hỗn số và phân số tùy bài cần.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Nhìn vào mẫu số, em biết một đơn vị được chia thành mấy phần bằng nhau?

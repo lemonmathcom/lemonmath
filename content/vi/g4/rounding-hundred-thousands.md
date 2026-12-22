@@ -180,6 +180,8 @@ Vậy $5$ số cần viết là $99\,999$; $100\,000$; $100\,001$; $100\,002$; $
 - Dãy số tự nhiên: $0$; $1$; $2$; $3$; $\ldots$ Số tự nhiên bé nhất là $0$, hai số liên tiếp hơn kém $1$ đơn vị và không có số tự nhiên lớn nhất.
 - Để làm tròn tổng, em tính tổng chính xác trước rồi mới làm tròn.
 
+Làm tròn đến hàng trăm nghìn giúp em nói về số rất lớn một cách gọn. Em nhìn chữ số hàng chục nghìn để quyết định làm tròn lên hay xuống.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em tìm hàng trăm nghìn rồi nhìn sang phải một hàng. Em thấy chữ số nào?

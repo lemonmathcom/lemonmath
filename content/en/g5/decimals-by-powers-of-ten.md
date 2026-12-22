@@ -163,6 +163,8 @@ So a) $100$; b) $100$.
 - Dividing by $0.1$; $0.01$; ... is multiplying by $10$; $100$; ...
 - Use a $0$ to fill an empty place. To convert units, you can multiply or divide by $10$, $100$ or $1000$.
 
+Multiplying or dividing by 10, 100 or 1,000 just moves the decimal point right or left. Count the zeros to know how many places to move.
+
 ## Practice
 
 **A question to start with.** Which way does the decimal point move when you multiply by ten?

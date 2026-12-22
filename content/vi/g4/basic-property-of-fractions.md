@@ -119,6 +119,8 @@ Vậy $\dfrac{3}{6}=\dfrac{1}{2}$, hai bạn ăn bằng nhau.
 - Trên trục số, các phân số bằng nhau được biểu diễn bởi cùng một điểm.
 Quay lại câu hỏi đầu bài: một phần hai và hai phần tư chỉ là hai cách gọi của cùng một phần bánh, nên Lan và Nam ăn bằng nhau. Em nhớ làm cùng một phép tính với cả tử số lẫn mẫu số, rồi luyện thêm vài bài cho quen tay.
 
+Nhân hay chia cả tử và mẫu cho cùng một số, phân số vẫn giữ nguyên giá trị. Tính chất này sẽ giúp em rút gọn và quy đồng phân số.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Muốn giữ nguyên giá trị phân số, em phải làm gì với cả tử và mẫu?

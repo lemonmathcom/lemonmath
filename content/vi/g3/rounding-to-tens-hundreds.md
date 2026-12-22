@@ -137,6 +137,8 @@ $$48+63=111\ \text{(viên)}.$$
 - Thay các chữ số bên phải hàng làm tròn bằng $0$. Chẳng hạn, $34\approx 30$.
 - Làm tròn giúp ước lượng kết quả, ví dụ $48+63\approx 50+60=110$.
 
+Làm tròn số giúp em ước lượng nhanh khi tính nhẩm. Chữ số từ 5 trở lên thì làm tròn lên, nhỏ hơn 5 thì làm tròn xuống nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em thử đếm lùi rồi đếm tiến từ số đầu tiên. Hai số tròn chục gần đó là những số nào?

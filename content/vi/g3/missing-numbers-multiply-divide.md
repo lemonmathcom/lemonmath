@@ -129,6 +129,8 @@ Cách tự cứu mình là thử lại: đặt kết quả vào ô trống rồi
 - Em dùng bảng nhân, bảng chia để tính. Sau đó, điền kết quả vào ô trống để thử lại.
 Quay lại các hộp bút của cô giáo, em đã tìm số hộp rồi nhân lại để kiểm tra. Lần sau gặp ô trống, em nhớ gọi tên thành phần còn thiếu trước khi chọn phép tính nhé.
 
+Nhân và chia là hai phép tính ngược nhau, nên em dùng cái này để tìm cái kia. Em nhớ thay số tìm được vào để thử lại nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Trong phép nhân đầu tiên, ô trống đứng ở vị trí nào?

@@ -136,6 +136,8 @@ So the height of the cuboid is $3$ cm.
 - Volume is base area times height, so height is volume divided by base area.
 Back to Mai's question: multiply the three measurements of the box and you know the number of cubes without packing a single one. Remember just one thing: change everything to the same unit, then multiply. Try a few practice questions to make it stick.
 
+The volume of a cuboid is length times width times height. Change all three measurements to the same unit before you multiply.
+
 ## Practice
 
 **A question to start with.** What do you multiply the area of the base by to find the volume?

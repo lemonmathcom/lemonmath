@@ -177,6 +177,8 @@ Both methods give $\dfrac{3}{12}=\dfrac{1}{4}$.
 - If one denominator is divisible by the other, only one fraction needs changing.
 - Two fractions are equal when simplifying or using a common denominator gives the same result.
 
+Simplifying makes a fraction neater, and finding a common denominator lets fractions share the same bottom. You will use both skills for years to come.
+
 ## Practice
 
 **A question to start with.** Which number greater than one divides both numerator and denominator?

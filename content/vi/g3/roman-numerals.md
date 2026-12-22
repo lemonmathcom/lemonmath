@@ -142,6 +142,8 @@ $$10-7=3\ \text{(giờ)}.$$
 - Em có thể viết I liền nhau đến ba lần. Khi viết các số trong bài này, em chỉ dùng V một lần trong mỗi số.
 - Để so sánh hoặc tính toán, em đổi số La Mã sang số thường trước.
 
+Chữ số La Mã vẫn còn trên mặt đồng hồ và trong sách. Em thử tìm xem quanh nhà có chỗ nào dùng chữ số La Mã không nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em tìm chữ V trong số đầu tiên rồi đếm xem bên phải có mấy nét I.

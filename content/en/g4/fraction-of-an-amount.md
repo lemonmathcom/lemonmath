@@ -148,6 +148,8 @@ So $\dfrac{1}{2}$ of $\dfrac{3}{4}$ m is $\dfrac{3}{8}$ m.
 - To find a fraction of a fraction, multiply the two fractions.
 - Check that your answer includes the unit the question asks for.
 
+To find a fraction of an amount, multiply the amount by the fraction. Try working out a quarter of the sweets in a box.
+
 ## Practice
 
 **A question to start with.** To find a quarter of twenty, how many equal groups would you make?

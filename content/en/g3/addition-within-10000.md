@@ -157,6 +157,8 @@ Answer: $5\,745$ exercise books.
 - Subtraction with regrouping: if the digit on top is smaller, add $10$ to it, subtract, write the result and add $1$ to the digit below in the column on the left.
 - Check with the inverse operation: if $a+b=c$ then $c-b=a$. "Altogether" and "both" mean add; "left" means subtract; remember the unit in the answer.
 
+Lining up the columns is a small step that prevents lots of mistakes. When you finish, check with the inverse operation so you can be sure.
+
 ## Practice
 
 **A question to start with.** Which two digits line up in the ones column?

@@ -155,6 +155,8 @@ Answer: $445$ boxes.
 - When you bring down a $0$, the next quotient digit might be $0$. Be sure to write it in its place.
 - The remainder is always smaller than the divisor. Check: quotient $\times$ divisor $+$ remainder $=$ dividend.
 
+Dividing a big number is just repeating small steps: divide, multiply, subtract, bring down. Work slowly and carefully and you will reach the right answer.
+
 ## Practice
 
 **A question to start with.** Are there enough thousands to give each of four groups a whole thousand?

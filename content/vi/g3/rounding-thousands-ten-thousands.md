@@ -126,6 +126,8 @@ Vậy đã bán được khoảng $23$ nghìn vé.
 - Để thử lại, em đánh dấu số đã cho trên tia số. Số tròn em chọn có gần nó nhất không?
 Quay lại câu hỏi của cô phóng viên: ví dụ đầu bài đã trả lời rồi, vì $4\,732\approx5\,000$ cho cô một số tròn nghìn để viết. Em chỉ cần nhớ một việc: nhìn chữ số ở hàng ngay bên phải. Các bài luyện tập bên dưới sẽ giúp em quen tay.
 
+Làm tròn giúp em nói về số lớn một cách gọn gàng. Em nhìn chữ số ngay bên phải hàng cần làm tròn để quyết định nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Hàng nào nằm ngay bên phải hàng nghìn? Em nhìn chữ số ở hàng đó nhé.

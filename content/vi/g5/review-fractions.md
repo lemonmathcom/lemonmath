@@ -140,6 +140,8 @@ Vì $9<10$ nên $\dfrac{3}{4}<\dfrac{5}{6}$.
 - Em rút gọn đến khi được phân số tối giản. Khi cần so sánh, em có thể quy đồng mẫu số.
 - Trước khi quy đồng, em hãy xem hai phân số đã cùng mẫu số, cùng tử số hay có thể so sánh nhanh với $1$ chưa.
 
+Ôn lại phân số giúp em vững vàng trước khi bước lên lớp 6. Em để ý những chỗ mình còn hay nhầm để luyện thêm nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Số chia sẽ nằm ở đâu trong phân số?

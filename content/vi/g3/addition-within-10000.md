@@ -157,6 +157,8 @@ $$3\,265+2\,480=5\,745\ \text{(quyển)}.$$
 - Trừ có nhớ: chữ số ở số bị trừ nhỏ hơn thì thêm $10$ rồi trừ, viết kết quả và thêm $1$ vào chữ số ở số trừ của hàng bên trái.
 - Thử lại bằng phép tính ngược: nếu $a+b=c$ thì $c-b=a$. Bài toán hỏi "tất cả", "cả hai" là cộng; "còn lại" là trừ; nhớ ghi đơn vị trong đáp số.
 
+Đặt thẳng cột là bước nhỏ nhưng giúp em tránh được rất nhiều lỗi. Làm xong, em thử lại bằng phép tính ngược để thật yên tâm nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Em nhìn cột hàng đơn vị. Hai chữ số nào nằm thẳng nhau?

@@ -172,6 +172,8 @@ Vậy hình A là hình khai triển của hình lập phương, hình B thì kh
 - Diện tích hình khai triển bằng tổng diện tích các mặt.
 - Có những cách xếp $6$ hình vuông mà khi gập lại, các mặt sẽ chồng lên nhau.
 
+Hình khai triển giống như mở một chiếc hộp ra thành tấm phẳng. Em thử cắt và gấp một hình khai triển bằng giấy xem nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Khi trải phẳng chiếc hộp hình lập phương, em đếm được mấy mặt vuông?

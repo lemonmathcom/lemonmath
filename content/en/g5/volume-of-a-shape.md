@@ -162,6 +162,8 @@ So they hold $4.2\ \text{m}^3$ of water.
 - $1\ \text{dm}^3=1$ litre.
 - Before you compare volumes or do a calculation, convert all the measurements to the same unit.
 
+Volume tells you how much space a shape takes up. Try counting how many small cubes fit inside a shape.
+
 ## Practice
 
 **A question to start with.** If each edge of a cube is one decimetre long, how many centimetres is that?

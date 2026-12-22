@@ -146,6 +146,8 @@ Don't worry if you slip the first time. Count and check step by step, and it wil
 - The total length of the four sides of a square with side $a$ is $a\times4$.
 Back to Lan's question: count the vertices, count the sides, check for right angles and compare the sides, and you can name each shape. A little practice will make it feel natural.
 
+You can now count sides to name a shape. Next time you look around the classroom, see how many rectangles you can find.
+
 ## Practice
 
 **A question to start with.** Trace a triangle once. How many different vertices do you touch?

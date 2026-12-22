@@ -154,6 +154,8 @@ The face $4$ has the greatest ratio ($24\%$).
 - The relative frequency of an event is the number of times it happens : the total number of trials.
 - Check by adding: all the percentages must make $100\%$.
 
+A pie chart shows how big each part is compared with the whole. Remember that all the parts always add up to 100%.
+
 ## Practice
 
 **A question to start with.** How many pupils does the entire circle represent?

@@ -147,6 +147,8 @@ Each piece is $\dfrac{5}{12}\div5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12}$
 - Order of operations: brackets, then multiplication and division, then addition and subtraction.
 - Use the inverse operation to find the unknown number, then simplify and check your answer.
 
+This review brings together the four operations with fractions. Remember to find a common denominator when adding or subtracting and to flip the second fraction when dividing.
+
 ## Practice
 
 **A question to start with.** What is the smallest positive number divisible by both denominators?

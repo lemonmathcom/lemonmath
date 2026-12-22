@@ -155,6 +155,8 @@ Có $7$ hàng đầy và còn $5$ bạn chưa có chỗ. Em phải xếp thêm $
 - Chia số có hai chữ số: chia hàng chục trước, hạ hàng đơn vị xuống rồi chia tiếp.
 - Em xem đề hỏi còn thừa bao nhiêu hay cần thêm mấy nhóm để xếp hết phần còn lại.
 
+Số dư bao giờ cũng phải bé hơn số chia, đó là cách em tự kiểm tra bài. Em thử nghĩ xem chia kẹo cho các bạn thì phần dư là bao nhiêu nhé.
+
 ## Luyện tập
 
 **Gợi ý cho bài đầu.** Xếp đủ từng nhóm rồi, em còn thừa vật nào không?

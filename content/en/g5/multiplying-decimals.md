@@ -143,6 +143,8 @@ So the product in part b) is greater than $12$.
 - The commutative and associative properties help you calculate quickly: $0.25\times4=1$.
 - Multiplying by a number less than $1$ gives a product smaller than the other factor; multiplying by a number greater than $1$ gives a greater product.
 
+Multiply decimals like whole numbers, then count the digits after the point to place it in the answer. Estimate quickly to check your result.
+
 ## Practice
 
 **A question to start with.** How many decimal places are there across both factors?

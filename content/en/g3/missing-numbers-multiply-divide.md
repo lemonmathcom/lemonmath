@@ -129,6 +129,8 @@ A good habit is to check: put your answer in the gap and see whether the calcula
 - Use the times tables and division facts to calculate. Put the answer back in the box to check.
 Think back to the boxes of pens. You found the number of boxes and multiplied to check the total. Next time you see a gap, name the missing part before choosing an operation.
 
+Multiplication and division undo each other, so you use one to find the other. Remember to put your answer back in to check.
+
 ## Practice
 
 Each exercise gives you what you need to remember and a hint to get you started. Have a go on your own first, look at the hint if you are stuck, and open the solution last. Getting something wrong is fine: putting it right is how the method sticks.
