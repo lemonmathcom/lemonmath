@@ -11,9 +11,9 @@ minutes: 20
 - Apply these ideas to isosceles triangles and to real-life problems about a point equidistant from three places.
 :::
 
-Suppose three villages $A$, $B$, $C$ do not lie on one line and want to dig a shared well. To be fair, the well must be the same distance from all three villages. Is there such a point, and if so, how do we find it?
+Three villages $A$, $B$ and $C$ do not lie on a straight line. The villagers want to dig a shared well at the same straight-line distance from each village. Can you be sure such a spot exists? What would you draw first on a map?
 
-This lesson answers that question. It also shows something neat: when we draw three special lines in a triangle, they do not wander off; they always meet at exactly one point.
+Start by finding the points that are equally far from two villages, then bring the third village into the picture. You’ll see why the three perpendicular bisectors of a triangle meet at one point. We’ll also investigate where the three altitudes meet.
 
 ## Perpendicular bisectors and the point equidistant from the vertices
 
@@ -26,7 +26,7 @@ Let $AB=10$ cm with midpoint $I$. The perpendicular bisector of $AB$ is the line
 | $0$ | $5$ | $5$ |
 | $12$ | $13$ | $13$ |
 
-For $h=12$, the right-angled triangle $MIA$ has $MA=\sqrt{12^2+5^2}=13$, and in the same way $MB=13$. For any position of $M$, the right-angled triangles $MIA$ and $MIB$ are congruent (the shorter side $MI$ is common and $IA=IB$), so $MA=MB$.
+Take $h=12$. In the right-angled triangle $MIA$, we get $MA=\sqrt{12^2+5^2}=13$. The same calculation gives $MB=13$. Do the distances stay equal as you move $M$ along the perpendicular bisector? The right-angled triangles $MIA$ and $MIB$ share the leg $MI$ and have $IA=IB$, so they are congruent. It follows that $MA=MB$.
 
 :::theorem Property of the perpendicular bisector
 - Every point on the perpendicular bisector of a segment is equidistant from the two endpoints of the segment.
@@ -212,11 +212,11 @@ So the well is about $7.0$ km from each village.
 - Acute triangle: $H$ inside; right-angled triangle: $H$ is the vertex of the right angle; obtuse triangle: $H$ outside.
 - Isosceles triangle at $A$: the perpendicular bisector of $BC$ passes through $A$ and is the altitude from $A$.
 
-A point on a perpendicular bisector is always equally far from both ends of the segment, so the three bisectors meet at the centre of the circle through the vertices. The altitudes also meet at one point, which lies outside an obtuse triangle.
+A point on the perpendicular bisector of a segment is equally far from its endpoints. So the three perpendicular bisectors meet at the centre of the circle through all three vertices. The three altitudes also meet at one point. Try extending the altitudes of an obtuse triangle to find their meeting point outside it.
 
 ## Practice
 
-**A question to start with.** Which two points are equally far from a point on the perpendicular bisector?
+**A question to start with.** Pick a point on the perpendicular bisector of a line segment. Which two endpoints are equally far from it?
 
 :::exercise
 Let $AB$ be a segment.
