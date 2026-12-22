@@ -80,7 +80,7 @@ B. $2$
 C. $5$
 D. $-2$
 ::key D
-Solve for $y$: $y=-2x+5$, so the slope is $-2$. Option D is the $y$-intercept.
+Solve for $y$: $y=-2x+5$, so the slope is $-2$. Option C is the $y$-intercept.
 
 ::mc TH
 Which expression is equivalent to $(x+5)(x-2)$?
@@ -143,7 +143,7 @@ B. $65$ km/h
 C. $60$ km/h
 D. $50$ km/h
 ::key C
-$2$ hours $30$ minutes is $2.5$ hours, and $\dfrac{150}{2.5}=60$. Option C treats $2$ hours $30$ minutes as $2.3$ hours.
+$2$ hours $30$ minutes is $2.5$ hours, and $\dfrac{150}{2.5}=60$. Option B treats $2$ hours $30$ minutes as $2.3$ hours.
 
 ::mc NB
 What is the area of a circle with radius $7$?
@@ -215,7 +215,7 @@ B. $6.33$
 C. $6.5$
 D. $5$
 ::key C
-Sorted: $2, 3, 5, 8, 9, 11$; the median is $\dfrac{5+8}{2}=6.5$. Option C is the mean.
+Sorted: $2, 3, 5, 8, 9, 11$; the median is $\dfrac{5+8}{2}=6.5$. Option B is the mean.
 
 ::mc TH
 What is the midpoint of the segment with endpoints $(-4,7)$ and $(6,-1)$?
@@ -233,7 +233,7 @@ B. $13$
 C. $4-9i$
 D. $13-12i$
 ::key B
-$4-9i^2=4+9=13$. Option B uses $i^2=1$.
+$4-9i^2=4+9=13$. Option A uses $i^2=1$.
 
 ::mc TH
 A pizza shop offers $7$ toppings. In how many ways can a customer choose $3$ different toppings?
@@ -269,7 +269,7 @@ B. $9200$
 C. $8400$
 D. $9600$
 ::key A
-$8000\times1.05^3=9261$. Option A adds $5\%$ of $8000$ three times (simple growth).
+$8000\times1.05^3=9261$. Option B adds $5\%$ of $8000$ three times (simple growth).
 
 ::mc TH
 For an acute angle $\theta$, $\sin\theta=0.6$. What is $\tan\theta$?
@@ -287,7 +287,7 @@ B. $4$
 C. $-2$
 D. $36$
 ::key B
-$f(-6)=-2$ and $g(-2)=4$. Option B is $f\big(g(-6)\big)$.
+$f(-6)=-2$ and $g(-2)=4$. Option A is $f\big(g(-6)\big)$.
 
 ::mc TH
 What is the $20$th term of the arithmetic sequence $7, 11, 15, \dots$?

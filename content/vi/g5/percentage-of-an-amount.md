@@ -84,6 +84,66 @@ $$250\,000-50\,000=200\,000\ \text{(đồng)}.$$
 Vậy em phải trả $200\,000$ đồng.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: giảm giá $20\%$ của $250\,000$ đồng
+alt: Một đoạn biểu thị giá 250 000 đồng chia thành năm phần bằng nhau, mỗi phần 20 phần trăm; phần đầu là số tiền giảm, bốn phần còn lại ghi dấu hỏi là số tiền phải trả
+point P1 0,0 ""
+point P2 2,0 ""
+point P3 2,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 2,0 ""
+point P6 10,0 ""
+point P7 10,0.8 ""
+point P8 2,0.8 ""
+polygon P5 P6 P7 P8
+point P9 4,0 ""
+point P10 4,0.8 ""
+segment P9 P10 dashed
+point P11 6,0 ""
+point P12 6,0.8 ""
+segment P11 P12 dashed
+point P13 8,0 ""
+point P14 8,0.8 ""
+segment P13 P14 dashed
+label 1,0.4 "20%"
+label 3,0.4 "20%"
+label 5,0.4 "20%"
+label 7,0.4 "20%"
+label 9,0.4 "20%"
+point P15 0,1.2 ""
+point P16 10,1.2 ""
+segment P15 P16
+point P17 0,1.2 ""
+point P18 0,0.95 ""
+segment P17 P18
+point P19 10,1.2 ""
+point P20 10,0.95 ""
+segment P19 P20
+label 5,1.7 "250 000 đồng"
+point P21 0,-0.45 ""
+point P22 2,-0.45 ""
+segment P21 P22
+point P23 0,-0.45 ""
+point P24 0,-0.2 ""
+segment P23 P24
+point P25 2,-0.45 ""
+point P26 2,-0.2 ""
+segment P25 P26
+label 1,-1 "giảm giá"
+point P27 2,-0.45 ""
+point P28 10,-0.45 ""
+segment P27 P28
+point P29 2,-0.45 ""
+point P30 2,-0.2 ""
+segment P29 P30
+point P31 10,-0.45 ""
+point P32 10,-0.2 ""
+segment P31 P32
+label 6,-1 "phải trả: ?"
+:::
+
+Vì $20\%$ là một phần năm, đoạn biểu thị giá chiếc cặp được chia thật gọn thành $5$ phần bằng nhau, và tiền được giảm chỉ là phần đầu tiên. Số tiền phải trả là $4$ phần còn lại gộp lại, nên em cũng có thể tìm nó ngay bằng cách tính $80\%$ của giá gốc.
+
 :::warning Những lỗi em hay gặp
 - **Quên chia cho $100$.** **Dòng sai** $20\%$ của $150$ là $150\times20=3\,000$. **Vì sao?** $3\,000$ lớn hơn $150$ rất nhiều, trong khi một phần của $150$ không thể lớn hơn $150$. **Sửa lại** $150\times20:100=30$.
 - **Chia cho số phần trăm.** **Dòng sai** $20\%$ của $150$ là $150:20=7{,}5$. **Vì sao?** Cả số ứng với $100\%$, nên ta chia cho $100$ chứ không chia cho $20$. **Sửa lại** $150:100\times20=30$.
@@ -104,6 +164,7 @@ Chỗ này nhiều bạn hay nhầm, nên làm xong em hãy tự hỏi: kết qu
 - giá gốc | original price
 - một nửa, một phần tư | half, quarter
 - bài toán có lời văn | word problem
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

@@ -1,6 +1,6 @@
 ---
-title: Printable Maths Worksheet Generator with Answers
-description: Build a maths worksheet from the question bank. Work online, print or download a PDF with answers and explanations.
+title: Free Printable Math Worksheet Generator with Answers
+description: Build a maths worksheet from the question bank. Work online, print or download a PDF with answers and explanations. Free, no sign-up.
 ---
 
 ## Choose your questions

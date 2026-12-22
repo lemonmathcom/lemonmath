@@ -67,6 +67,71 @@ $$36\div4=9\ \text{(km)},\qquad 9\times7=63\ \text{(km)}.$$
 So in $7$ hours the child goes $63$ km.
 :::
 
+:::diagram Bar model: $36$ km in $4$ hours, how far in $7$ hours?
+alt: Two bars made of equal parts, one part for each hour: the 4-hour bar has a bracket labelled 36 km and the 7-hour bar has a bracket labelled with a question mark
+point P1 0,1.9 ""
+point P2 4.8,1.9 ""
+point P3 4.8,2.7 ""
+point P4 0,2.7 ""
+polygon P1 P2 P3 P4
+point P5 1.2,1.9 ""
+point P6 1.2,2.7 ""
+segment P5 P6
+point P7 2.4,1.9 ""
+point P8 2.4,2.7 ""
+segment P7 P8
+point P9 3.6,1.9 ""
+point P10 3.6,2.7 ""
+segment P9 P10
+point P11 0,0 ""
+point P12 8.4,0 ""
+point P13 8.4,0.8 ""
+point P14 0,0.8 ""
+polygon P11 P12 P13 P14
+point P15 1.2,0 ""
+point P16 1.2,0.8 ""
+segment P15 P16
+point P17 2.4,0 ""
+point P18 2.4,0.8 ""
+segment P17 P18
+point P19 3.6,0 ""
+point P20 3.6,0.8 ""
+segment P19 P20
+point P21 4.8,0 ""
+point P22 4.8,0.8 ""
+segment P21 P22
+point P23 6,0 ""
+point P24 6,0.8 ""
+segment P23 P24
+point P25 7.2,0 ""
+point P26 7.2,0.8 ""
+segment P25 P26
+label -1.9,2.3 "4 hours"
+label -1.9,0.4 "7 hours"
+point P27 0,3.05 ""
+point P28 4.8,3.05 ""
+segment P27 P28
+point P29 0,3.05 ""
+point P30 0,2.8 ""
+segment P29 P30
+point P31 4.8,3.05 ""
+point P32 4.8,2.8 ""
+segment P31 P32
+label 2.4,3.55 "36 km"
+point P33 0,-0.45 ""
+point P34 8.4,-0.45 ""
+segment P33 P34
+point P35 0,-0.45 ""
+point P36 0,-0.2 ""
+segment P35 P36
+point P37 8.4,-0.45 ""
+point P38 8.4,-0.2 ""
+segment P37 P38
+label 4.2,-1 "? km"
+:::
+
+Each small part of the bars stands for one hour of cycling, and in every hour the child covers the same distance. The $36$ km over the top bar is shared among $4$ parts, so one part is $36\div4=9$ km, and the bottom bar is simply $7$ of those parts.
+
 The amounts are larger when we buy rice, but the steps stay the same.
 
 :::example Buying rice
@@ -107,6 +172,7 @@ Many pupils slip here, especially when hurrying. Read the question again and che
 - multiplication | phép nhân
 - word problem | bài toán có lời văn
 - distance | quãng đường
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

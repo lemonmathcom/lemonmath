@@ -56,6 +56,86 @@ b) Công việc cần $4\times6=24$ (ngày công của một người). Nếu $8
 **Đáp số.** a) $120\,000$ đồng; b) $3$ ngày.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: $6$ quyển giá $72\,000$ đồng, $10$ quyển giá bao nhiêu?
+alt: Hai đoạn gồm các phần bằng nhau, mỗi phần là một quyển vở: đoạn 6 quyển có dấu ngoặc ghi 72 000 đồng, đoạn 10 quyển có dấu ngoặc ghi dấu hỏi
+point P1 0,1.9 ""
+point P2 6,1.9 ""
+point P3 6,2.7 ""
+point P4 0,2.7 ""
+polygon P1 P2 P3 P4
+point P5 1,1.9 ""
+point P6 1,2.7 ""
+segment P5 P6
+point P7 2,1.9 ""
+point P8 2,2.7 ""
+segment P7 P8
+point P9 3,1.9 ""
+point P10 3,2.7 ""
+segment P9 P10
+point P11 4,1.9 ""
+point P12 4,2.7 ""
+segment P11 P12
+point P13 5,1.9 ""
+point P14 5,2.7 ""
+segment P13 P14
+point P15 0,0 ""
+point P16 10,0 ""
+point P17 10,0.8 ""
+point P18 0,0.8 ""
+polygon P15 P16 P17 P18
+point P19 1,0 ""
+point P20 1,0.8 ""
+segment P19 P20
+point P21 2,0 ""
+point P22 2,0.8 ""
+segment P21 P22
+point P23 3,0 ""
+point P24 3,0.8 ""
+segment P23 P24
+point P25 4,0 ""
+point P26 4,0.8 ""
+segment P25 P26
+point P27 5,0 ""
+point P28 5,0.8 ""
+segment P27 P28
+point P29 6,0 ""
+point P30 6,0.8 ""
+segment P29 P30
+point P31 7,0 ""
+point P32 7,0.8 ""
+segment P31 P32
+point P33 8,0 ""
+point P34 8,0.8 ""
+segment P33 P34
+point P35 9,0 ""
+point P36 9,0.8 ""
+segment P35 P36
+label -2,2.3 "6 quyển"
+label -2,0.4 "10 quyển"
+point P37 0,3.05 ""
+point P38 6,3.05 ""
+segment P37 P38
+point P39 0,3.05 ""
+point P40 0,2.8 ""
+segment P39 P40
+point P41 6,3.05 ""
+point P42 6,2.8 ""
+segment P41 P42
+label 3,3.55 "72 000 đồng"
+point P43 0,-0.45 ""
+point P44 10,-0.45 ""
+segment P43 P44
+point P45 0,-0.45 ""
+point P46 0,-0.2 ""
+segment P45 P46
+point P47 10,-0.45 ""
+point P48 10,-0.2 ""
+segment P47 P48
+label 5,-1 "? đồng"
+:::
+
+Trong hình vẽ cho câu a), mỗi ô nhỏ là một quyển vở. $72\,000$ đồng ở phía trên được chia đều cho $6$ ô, nên mỗi ô là $12\,000$ đồng, còn đoạn bên dưới đơn giản là $10$ ô như thế.
+
 :::example Giảm giá
 Một chiếc cặp giá $250\,000$ đồng được giảm giá $20\%$. Hỏi sau khi giảm, chiếc cặp có giá bao nhiêu?
 
@@ -105,6 +185,7 @@ $$6\text{ giờ }30\text{ phút}+3\text{ giờ }45\text{ phút}=9\text{ giờ }7
 - tỉ lệ thuận | direct proportion
 - tỉ lệ nghịch | inverse proportion
 - rút về đơn vị | finding the value of one unit
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

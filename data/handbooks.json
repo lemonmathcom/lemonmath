@@ -2,6 +2,146 @@
  "_note": "Danh sách cẩm nang chuyên đề (đã có và đang soạn), hiện trên /vi/cam-nang/ và /handbooks/. Thêm mục mới vào đúng vị trí theo lớp; id trùng tên tệp content/<lang>/handbooks/<id>.md.",
  "handbooks": [
   {
+   "id": "g1-numbers-to-10",
+   "grade": 1,
+   "chapter": "g1-numbers-0-to-10",
+   "vi": "Các số từ 0 đến 10",
+   "en": "Numbers 0 to 10"
+  },
+  {
+   "id": "g1-add-subtract-10",
+   "grade": 1,
+   "chapter": "g1-add-subtract-within-10",
+   "vi": "Cộng, trừ trong phạm vi 10",
+   "en": "Adding and subtracting within 10"
+  },
+  {
+   "id": "g1-numbers-to-100",
+   "grade": 1,
+   "chapter": "g1-numbers-to-100",
+   "vi": "Các số đến 100, cộng trừ không nhớ",
+   "en": "Numbers to 100, adding and subtracting without regrouping"
+  },
+  {
+   "id": "g1-shapes-measures",
+   "grade": 1,
+   "chapter": "g1-flat-shapes",
+   "vi": "Hình phẳng, khối hình, độ dài và xem giờ",
+   "en": "Shapes, solids, length and telling the time"
+  },
+  {
+   "id": "g2-add-subtract-20-100",
+   "grade": 2,
+   "chapter": "g2-add-subtract-within-20",
+   "vi": "Cộng, trừ qua 10 và có nhớ trong phạm vi 100",
+   "en": "Adding and subtracting across 10 and with regrouping"
+  },
+  {
+   "id": "g2-multiplication-division",
+   "grade": 2,
+   "chapter": "g2-multiplication-division",
+   "vi": "Làm quen phép nhân và phép chia",
+   "en": "Getting started with multiplication and division"
+  },
+  {
+   "id": "g2-numbers-to-1000",
+   "grade": 2,
+   "chapter": "g2-numbers-to-1000",
+   "vi": "Các số trong phạm vi 1 000",
+   "en": "Numbers within 1,000"
+  },
+  {
+   "id": "g2-measures-shapes",
+   "grade": 2,
+   "chapter": "g2-mass-and-capacity",
+   "vi": "Đo lường, tiền Việt Nam và hình học",
+   "en": "Measures, Vietnamese money and shapes"
+  },
+  {
+   "id": "g3-times-tables",
+   "grade": 3,
+   "chapter": "g3-times-tables",
+   "vi": "Bảng nhân, bảng chia",
+   "en": "Times tables and division facts"
+  },
+  {
+   "id": "g3-multiply-divide",
+   "grade": 3,
+   "chapter": "g3-multiply-divide-within-100",
+   "vi": "Nhân, chia với số có một chữ số",
+   "en": "Multiplying and dividing by a one-digit number"
+  },
+  {
+   "id": "g3-numbers-to-100000",
+   "grade": 3,
+   "chapter": "g3-numbers-to-100000",
+   "vi": "Các số đến 100 000",
+   "en": "Numbers to 100,000"
+  },
+  {
+   "id": "g3-geometry-measures",
+   "grade": 3,
+   "chapter": "g3-perimeter-and-area",
+   "vi": "Hình học, chu vi, diện tích và đo lường",
+   "en": "Shapes, perimeter, area and measures"
+  },
+  {
+   "id": "g4-large-numbers",
+   "grade": 4,
+   "chapter": "g4-large-numbers",
+   "vi": "Số có nhiều chữ số, cộng và trừ",
+   "en": "Large numbers, addition and subtraction"
+  },
+  {
+   "id": "g4-multiplication-division",
+   "grade": 4,
+   "chapter": "g4-multiplication-division",
+   "vi": "Phép nhân và phép chia",
+   "en": "Multiplication and division"
+  },
+  {
+   "id": "g4-fractions",
+   "grade": 4,
+   "chapter": "g4-fractions",
+   "vi": "Phân số và các phép tính với phân số",
+   "en": "Fractions and calculating with fractions"
+  },
+  {
+   "id": "g4-geometry-measures",
+   "grade": 4,
+   "chapter": "g4-angles",
+   "vi": "Góc, đường thẳng vuông góc, song song và đơn vị đo",
+   "en": "Angles, perpendicular and parallel lines, units of measure"
+  },
+  {
+   "id": "g5-decimals",
+   "grade": 5,
+   "chapter": "g5-decimals",
+   "vi": "Số thập phân và các phép tính",
+   "en": "Decimals and calculating with decimals"
+  },
+  {
+   "id": "g5-ratio-percentages",
+   "grade": 5,
+   "chapter": "g5-ratio-problems",
+   "vi": "Tỉ số và tỉ số phần trăm",
+   "en": "Ratios and percentages"
+  },
+  {
+   "id": "g5-area-volume",
+   "grade": 5,
+   "chapter": "g5-surface-area-volume",
+   "vi": "Chu vi, diện tích và thể tích",
+   "en": "Perimeter, area and volume"
+  },
+  {
+   "id": "g5-time-speed",
+   "grade": 5,
+   "chapter": "g5-time-and-speed",
+   "vi": "Thời gian, vận tốc và chuyển động đều",
+   "en": "Time, speed and uniform motion"
+  },
+  {
    "id": "g6-natural-numbers",
    "grade": 6,
    "chapter": "g6-natural-numbers",

@@ -27,6 +27,7 @@ const { renderMiniTests } = require('./lesson-mini-tests.js');
 const recovery = require('./recovery');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
+const world = require('./world.js');   // pages for learners outside Vietnam (21/12/2026)
 const { lessonMeta } = require('./lesson-meta');
 const { gradeMeta, chapterMeta } = require('./curriculum-meta');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
@@ -628,7 +629,7 @@ function shell(o) {
   const here = (() => {
     const owners = [['grades', levelDir(lang, 'primary')], ['grades', levelDir(lang, 'middle')], ['grades', levelDir(lang, 'high')], ['exams', examsDir(lang)], ['tools', toolsDir(lang)],
       ['parents', parentsDir(lang)], ['teach', teachersDir(lang)], ['teach', questionBankDir(lang)], ['practice', insightDir(lang)], ['practice', journeyDir(lang)], ['practice', arenaDir(lang)],
-      ['resources', libraryDir(lang)], ['resources', formulasDir(lang)], ['resources', paperDir(lang)], ['resources', offlineDir(lang)], ['resources', handbooksDir(lang)]]
+      ['resources', libraryDir(lang)], ['resources', formulasDir(lang)], ['resources', paperDir(lang)], ['resources', offlineDir(lang)], ['resources', handbooksDir(lang)]].concat(world.navItems(lang).map((w) => ['resources', w[0]]))
       .concat(grades.map((g) => ['grades', gradeDir(lang, g)]))
       .concat(API_URL ? [['practice', studentResultsDir(lang)], ['practice', groupsDir(lang)], ['teach', classroomDir(lang)], ['parents', newsDir(lang)]] : [])
       .concat(practiceTool ? [['practice', toolDir(lang, practiceTool)]] : []).concat(worksheetTool ? [['resources', toolDir(lang, worksheetTool)]] : []);
@@ -651,7 +652,7 @@ function shell(o) {
     item(insightDir(lang), INSIGHT[lang].name, INSIGHT[lang].menu), item(arenaDir(lang), T.arNav, D.arena), API_URL ? item(groupsDir(lang), T.grNav, D.groups) : ''].filter(Boolean);
   const examBank = pastPaperTrack ? examTarget(lang, pastPaperTrack) : null;
   const resourceItems = [item(pressDir(lang), 'News', lang === 'vi' ? 'Phân tích đề và tư vấn ôn tập' : 'Exam reviews and study advice'), item(handbooksDir(lang), HB_TEXT[lang].nav, HB_TEXT[lang].navDesc), item(libraryDir(lang), libraryText[lang].nav, D.library), examBank ? item(examBank, pastPaperTrack[lang], T.navExamBank) : '',
-    item(questionBankDir(lang), questionBankText[lang].title, D.bank), item(formulasDir(lang), T.fcTitle, D.formulas),
+    item(questionBankDir(lang), questionBankText[lang].title, D.bank), item(formulasDir(lang), T.fcTitle, D.formulas), item(...world.navItems(lang)[0]),
     worksheetTool ? item(toolDir(lang, worksheetTool), worksheetTool.name[lang], D.worksheet) : '', item(paperDir(lang), T.paper, D.paper), item(offlineDir(lang), T.offlineNav, D.offline)].filter(Boolean);
   const group = (key, label, items, right) => '<details class="nav-more' + (here === key ? ' here' : '') + '"><summary>' + esc(label) + '</summary><div class="nav-pop' + (right ? ' nav-pop-r' : '') + '">' + items.join('') + '</div></details>';
   const teach = teachParts(lang);
@@ -666,7 +667,7 @@ function shell(o) {
     sideHead(T.navPractice) + NL(insightDir(lang), INSIGHT[lang].name) + (practiceTool ? NL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '') +
     NL(journeyDir(lang), T.jrNav) + NL(arenaDir(lang), T.arNav) + (API_URL ? NL(groupsDir(lang), T.grNav) + NL(studentResultsDir(lang), T.studentResults) : '') +
     sideHead(T.navResources) + NL(pressDir(lang), 'News') + NL(handbooksDir(lang), HB_TEXT[lang].nav) + NL(libraryDir(lang), libraryText[lang].nav) + (examBank ? NL(examBank, pastPaperTrack[lang]) : '') + NL(questionBankDir(lang), questionBankText[lang].title) +
-    NL(formulasDir(lang), T.fcTitle) + (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
+    NL(formulasDir(lang), T.fcTitle) + NL(world.navItems(lang)[0][0], world.navItems(lang)[0][1]) + (worksheetTool ? NL(toolDir(lang, worksheetTool), worksheetTool.name[lang]) : '') + NL(paperDir(lang), T.paper) + NL(offlineDir(lang), T.offlineNav) +
     sideHead(T.navFor) + NL(parentsDir(lang), T.parents) + teachItems.map((x) => x.k === 'home' ? NL(x.dir, x.name) : '<a class="side-sub" href="' + relDir(d, x.dir) + x.hash + '">' + esc(x.name) + '</a>').join('');
   // Footer in four labelled columns (14/12/2026, grouped links read faster than one long row); the report link and print button stay.
   // UX2 TC5 (17/12/2026): each group is a <details>, open by default (no script, computers); assets/site.js closes them on
@@ -674,7 +675,7 @@ function shell(o) {
   const fcol = (title, links) => '<details class="foot-col" open><summary class="foot-h">' + esc(title) + '</summary><div class="foot-links">' + links.filter(Boolean).join('') + '</div></details>';
   const FL = (dir, text, extra) => '<a href="' + relDir(d, dir) + (extra || '') + '">' + esc(text) + '</a>';
   const footCols = '<nav class="foot-cols" aria-label="' + esc(T.aboutNav) + '">' +
-    fcol(T.footCols[0], [FL(pressDir(lang), 'News'), FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle), FL(offlineDir(lang), T.offlineNav)]) +
+    fcol(T.footCols[0], [FL(pressDir(lang), 'News'), FL(homeDir(lang), T.allGrades, '#grades'), FL(handbooksDir(lang), HB_TEXT[lang].nav), FL(historyDir(lang), HIST_TEXT[lang].nav), FL(examsDir(lang), T.examsNav), examBank ? FL(examBank, pastPaperTrack[lang]) : '', FL(libraryDir(lang), libraryText[lang].nav), FL(formulasDir(lang), T.fcTitle)].concat(world.navItems(lang).map((w) => FL(w[0], w[1]))).concat([FL(offlineDir(lang), T.offlineNav)])) +
     fcol(T.footCols[1], [practiceTool ? FL(toolDir(lang, practiceTool), practiceTool.name[lang]) : '', FL(insightDir(lang), INSIGHT[lang].name), FL(journeyDir(lang), T.jrNav), FL(arenaDir(lang), T.arNav), FL(puzzleDir(lang), PUZZLE_NAV[lang]), API_URL ? FL(studentResultsDir(lang), T.studentResults) : '', TOOLS ? FL(toolsDir(lang), T.tlNav) : '']) +
     fcol(T.footCols[2], [FL(parentsDir(lang), T.parents), FL(teachersDir(lang), T.teachMenuH), FL(packItem.dir, packItem.name, packItem.hash), API_URL ? FL(newsDir(lang), '📬 ' + T.sub.nav) : '']) +
     fcol(T.footCols[3], [FL(aboutDir(lang), T.about), FL(aiDir(lang), T.aiNav), FL(contactDir(lang), T.contact), FL(privacyDir(lang), T.privacy), '<a class="report-link" href="' + esc(reportHref(lang, canonical, o.title)) + '">' + esc(T.report) + '</a>']) + '</nav>';
@@ -1274,7 +1275,7 @@ function gradePage(lang, g) {
   const upCrumb = g.exam ? '<span aria-hidden="true">›</span><a href="' + relDir(d, examsDir(lang)) + '">' + esc(T.examsNav) + '</a>' : '';
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a>' + upCrumb + '</nav>\n' +
     '<header class="gradehead' + (actions ? ' grade-with-tools' : '') + '"><div><p class="eyebrow">' + esc(T.levels[g.level][0]) + '</p><h1>' + esc(heading) + '</h1>' +
-    '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p></div>' + '<img class="grade-mascot" src="' + relDir(d, 'assets') + 'lemonmath-mark.svg" alt="" aria-hidden="true">' + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
+    '<p class="lead">' + esc(g.exam ? g.facts[lang] + ' ' + g.summary[lang] : full ? T.gradeFullLead(total, g.chapters.length, lc(g.chapters[0][lang]), lc(g.chapters.filter((c) => c.lessons.length).slice(-1)[0][lang])) : T.gradeRoadmapLead(g.chapters.length)) + '</p>' + world.gradeLine(lang, ROOT, g, d, relDir, esc) + '</div>' + '<img class="grade-mascot" src="' + relDir(d, 'assets') + 'lemonmath-mark.svg" alt="" aria-hidden="true">' + '</header>\n' + actions + (full ? offBox(lang, d, g) : '') +
     (full ? '' : g.exam ? '<p class="soon-note">' + esc(T.examSoonNote) + '</p>\n' : '<p class="soon-note">' + esc(T.soonNote) + ' <a href="' + relDir(d, gradeDir(lang, grades.find((x) => x.status === 'full'))) + '">' + esc(T.tryG10) + '</a></p>\n') +
     (lang === 'vi' && !g.exam ? require('./hn18/render').gradeLink(g.n) : '') +
     jump + (starter ? starter.html : '') + todayBox(lang, d, g, full) +
@@ -2499,16 +2500,96 @@ function toolsHubPage(lang) {
       '<p>' + esc(T.tlIdea) + ' <a href="' + relDir(d, contactDir(lang)) + '">' + esc(T.tlIdeaLink) + '</a></p></section>\n' : '') +
     '<p class="tl-privacy">🔒 ' + esc(T.tlPrivacy) + ' <button type="button" class="tl-clear" data-scope="" hidden>' + esc(T.tlClearAll) + '</button></p>\n</article>';
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(T.tlTitle), description: T.tlDesc, body, wide: true, styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js', 'assets/tools/hub.js'],
-    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(d) }])] }), isoDay(gitDate('data/tools.json')));
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(d) }]),
+      { '@context': 'https://schema.org', '@type': 'ItemList', name: T.tlTitle, itemListElement: live.map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(toolDir(lang, t)), name: t.name[lang] })) }] }), isoDay(gitDate('data/tools.json')));
 }
 
+/* Dẫn link và nhúng (21/12/2026): every tool page offers a ready link to copy and an <iframe> code, so teachers can
+   put the tool on a school site, a blog or a class page. The embed address is the tool's own address + "?embed=1":
+   TOOL_EMBED_SWITCH (an inline script that runs before the page paints) then hides the site's menus, footer and guide
+   and shows only the tool and one plain credit link back to its page. The credit link is the tool's name and
+   "Lemonmath", never keywords: Google treats keyword links spread through widgets as link spam. The canonical tag
+   still points at the page without "?embed=1", so search engines see one page. */
+const TOOL_EMBED_SWITCH = '<script>if(/[?&]embed=1(&|$)/.test(location.search)){document.documentElement.classList.add("tl-embed");' +
+  'var b=document.createElement("base");b.target="_blank";document.head.appendChild(b)}</script>';
+function toolShare(lang, t, d) {
+  const url = abs(d), name = t.name[lang];
+  const S = lang === 'vi'
+    ? { h: 'Dẫn link hoặc nhúng công cụ này', p: 'Thầy cô cứ thoải mái dẫn link hoặc đặt công cụ này lên trang web của trường, blog hay trang lớp học. Công cụ vẫn miễn phí và không cần đăng nhập.',
+        link: 'Link để dẫn', embed: 'Mã nhúng (dán vào trang web)', copy: 'Chép', note: 'Mã nhúng hiện công cụ gọn trong khung, kèm một dòng ghi nguồn về trang này.' }
+    : { h: 'Link to or embed this tool', p: 'You are welcome to link to this tool or put it on your school website, blog or class page. It stays free, with no sign-in.',
+        link: 'Link', embed: 'Embed code (paste into your page)', copy: 'Copy', note: 'The embed code shows just the tool in a frame, with one credit line linking back to this page.' };
+  const linkHtml = '<a href="' + url + '">' + name + ' · Lemonmath</a>';
+  const frame = '<iframe src="' + url + '?embed=1" title="' + name + ' · Lemonmath" width="100%" height="760" style="border:0;max-width:960px" loading="lazy"></iframe>\n' +
+    '<p><a href="' + url + '">' + name + ' · Lemonmath</a></p>';
+  const row = (id, label, val, rows) => '<label class="tl-share-l" for="' + id + '">' + esc(label) + '</label><div class="tl-share-row"><textarea id="' + id + '" class="tl-share-code" rows="' + rows + '" readonly spellcheck="false">' + esc(val) + '</textarea>' +
+    '<button type="button" class="btn btn-outline btn-sm tl-share-copy" data-for="' + id + '">' + esc(S.copy) + '</button></div>';
+  return '<details class="tl-sec tl-share" data-nosnippet><summary>🔗 ' + esc(S.h) + '</summary><p class="tl-help">' + esc(S.p) + '</p>' +
+    row('tl-share-link', S.link, linkHtml, 2) + row('tl-share-embed', S.embed, frame, 4) + '<p class="tl-help">' + esc(S.note) + '</p></details>\n';
+}
+/* Dùng cho chương trình nào? (22/12/2026): a short, honest list of the parts of the Vietnamese and other curricula a tool
+   serves (data/tools.json "learn"), with links to the topic index, the Common Core page and "find your level". The same
+   lines go into the page's structured data as schema.org educationalAlignment, so search engines can tell which
+   curricula and grades the tool is for. Tools for running a lesson (audience: teacher) make no curriculum claims.
+   No star ratings are written: the site has no real reviews to show. */
+const LEARN_SYS = {
+  vn: { vi: 'Việt Nam (Chương trình GDPT 2018)', en: 'Vietnam (2018 national curriculum)', fw: 'Chương trình giáo dục phổ thông 2018 – môn Toán (Việt Nam)' },
+  us: { vi: 'Mỹ (Common Core)', en: 'United States (Common Core)', fw: 'Common Core State Standards for Mathematics' },
+  ap: { vi: 'Mỹ (AP, College Board)', en: 'United States (AP, College Board)', fw: 'AP Calculus AB/BC (College Board)' },
+  uk: { vi: 'Anh (National Curriculum, GCSE, A-level)', en: 'England (National Curriculum, GCSE, A-level)', fw: 'National Curriculum in England, GCSE and A-level Mathematics' },
+  igcse: { vi: 'Cambridge IGCSE', en: 'Cambridge IGCSE', fw: 'Cambridge IGCSE Mathematics (0580)' },
+  ib: { vi: 'Tú tài quốc tế IB', en: 'International Baccalaureate (IB)', fw: 'International Baccalaureate (IB) Mathematics' },
+};
+function toolLearn(lang, t) {
+  const L = t.learn;
+  if (!L) return null;
+  const topics = (L.topics || []).map((en) => world.topicInfo(ROOT, en, lessons)).filter(Boolean);
+  let from = L.grades ? L.grades[0] : 0, to = L.grades ? L.grades[1] : 0;
+  topics.forEach((x) => { if (x.from && (!from || x.from < from)) from = x.from; if (x.to > to) to = x.to; });
+  return { topics, from, to, core: L.core, align: L.align || [] };
+}
+function toolLearnHtml(lang, t, d) {
+  const x = toolLearn(lang, t);
+  if (!x) return '';
+  const vi = lang === 'vi', U = UI[lang];
+  const S = vi ? { h: '📚 Dùng cho phần nào của chương trình?', grades: (a, b) => (a === b ? 'Phù hợp lớp ' + a : 'Phù hợp từ lớp ' + a + ' đến lớp ' + b) + ' theo chương trình Việt Nam.',
+      topics: 'Bài học cùng chủ đề:', core: 'Đối chiếu chuẩn Common Core', level: 'Học ở nước khác? Tìm lớp phù hợp' }
+    : { h: '📚 Which part of the curriculum is it for?', grades: (a, b) => (a === b ? 'Fits Grade ' + a : 'Fits Grades ' + a + ' to ' + b) + ' of the Vietnamese curriculum that Lemonmath follows.',
+      topics: 'Lessons on the same topic:', core: 'Compare with the Common Core standards', level: 'Studying in another country? Find your level' };
+  const topicsDir = world.dirOf('topics', lang);
+  const links = [];
+  if (x.core) links.push('<a href="' + relDir(d, world.dirOf('core', lang)) + (x.core === 'K' ? '' : '#cc-' + x.core) + '">' + esc(S.core) + ' →</a>');
+  links.push('<a href="' + relDir(d, world.dirOf('level', lang)) + '">🌍 ' + esc(S.level) + ' →</a>');
+  return '<section class="tl-sec tl-learn"><h2>' + esc(S.h) + '</h2>' +
+    (x.from ? '<p>' + esc(S.grades(x.from, x.to)) + '</p>' : '') +
+    '<ul class="tl-align">' + x.align.map((a) => '<li><b>' + esc(LEARN_SYS[a[0]][lang]) + ':</b> ' + esc(vi ? a[1] : a[2]) + '</li>').join('') + '</ul>' +
+    (x.topics.length ? '<p>' + esc(S.topics) + ' ' + x.topics.map((tp) => '<a href="' + relDir(d, topicsDir) + '#' + tp.id + '">' + esc(vi ? tp.vi : tp.en) + '</a>').join(' · ') + '</p>' : '') +
+    '<p class="tl-help">' + links.join(' · ') + '</p></section>\n';
+}
+function toolLD(lang, t, d, title, description) {
+  const x = toolLearn(lang, t), vi = lang === 'vi';
+  const ld = { '@context': 'https://schema.org', '@type': ['WebApplication', 'LearningResource'], name: t.name[lang], alternateName: title !== t.name[lang] ? title : undefined,
+    url: abs(d), description, inLanguage: vi ? 'vi' : 'en', applicationCategory: 'EducationalApplication', operatingSystem: 'Any (web browser)',
+    browserRequirements: 'Requires JavaScript', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    learningResourceType: t.audience === 'teacher' ? (vi ? 'Công cụ dạy học' : 'Teaching tool') : (vi ? 'Công cụ học toán' : 'Math learning tool'),
+    educationalUse: t.audience === 'teacher' ? 'classroom' : 'practice',
+    audience: t.audience === 'teacher' ? { '@type': 'EducationalAudience', educationalRole: 'teacher' } : [{ '@type': 'EducationalAudience', educationalRole: 'student' }, { '@type': 'EducationalAudience', educationalRole: 'teacher' }],
+    about: { '@type': 'Thing', name: vi ? 'Toán học' : 'Mathematics' },
+    publisher: { '@type': 'Organization', name: site.name, url: abs(homeDir(lang)) } };
+  if (x) {
+    if (x.from) ld.educationalLevel = x.from === x.to ? 'Grade ' + x.from : 'Grades ' + x.from + '–' + x.to;
+    if (x.topics.length) ld.teaches = x.topics.map((tp) => (vi ? tp.vi : tp.en));
+    ld.educationalAlignment = x.align.map((a) => ({ '@type': 'AlignmentObject', alignmentType: 'educationalSubject', educationalFramework: LEARN_SYS[a[0]].fw, targetName: vi ? a[1] : a[2] }));
+  }
+  return JSON.parse(JSON.stringify(ld));
+}
 function toolPage(lang, t) {
   const T = UI[lang], d = toolDir(lang, t), alt = toolDir(other(lang), t);
   const guideRel = 'content/' + lang + '/tools/' + t.id + '.md';
   const guide = fs.existsSync(path.join(ROOT, guideRel)) ? loadPage(lang, 'tools/' + t.id) : null;
   const related = (t.related || []).map((id) => TOOLS.live.find((x) => x.id === id)).filter(Boolean);
   const bank = ['worksheet-generator', 'math-practice'].includes(t.id) ? ' data-bank="' + relDir(d, teachersDir(lang)) + 'bank/"' : '';
-  const body = '<article class="lesson about tl-page"><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a></nav>\n' +
+  const body = TOOL_EMBED_SWITCH + '<article class="lesson about tl-page"><p class="tl-embed-credit" hidden><a href="' + esc(abs(d)) + '" target="_blank" rel="noopener">' + esc(t.name[lang]) + ' · Lemonmath ↗</a></p><nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a> › <a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlNav) + '</a></nav>\n' +
     '<header class="tl-head"><span class="tl-ico" aria-hidden="true">' + esc(t.icon) + '</span><div><h1>' + esc(t.name[lang]) + '</h1><p class="lead">' + esc(t.short[lang]) + '</p></div>' +
     '<button type="button" id="tl-fav" class="btn btn-outline tl-favbtn" aria-pressed="false" data-on="' + esc(T.tlFavOn) + '" data-off="' + esc(T.tlFavAdd) + '" hidden>☆ ' + esc(T.tlFavAdd) + '</button></header>\n' +
     (lang === 'vi' && t.id === 'math-practice' ? '<p><a class="btn btn-outline" href="' +
@@ -2516,13 +2597,15 @@ function toolPage(lang, t) {
     '<noscript><p class="soon-note">' + esc(T.noJs) + '</p></noscript>\n' +
     '<section id="tl-app" class="tl-app" data-tool="' + t.id + '"' + bank + ' aria-label="' + esc(t.name[lang]) + '" hidden></section>\n' +
     (guide ? '<div class="prose tl-guide">\n' + resolveLinks(guide.rendered.html, d, lang, guideRel) + '\n</div>\n' : '') +
+    toolLearnHtml(lang, t, d) +
     (related.length ? '<section class="tl-sec tl-related"><h2>' + esc(T.tlRelated) + '</h2><div class="tl-grid">' + related.map((x) => toolCard(lang, d, x)).join('') + '</div>' +
       '<p><a href="' + relDir(d, toolsDir(lang)) + '">' + esc(T.tlAllLink) + ' →</a></p></section>\n' : '') +
+    toolShare(lang, t, d) +
     '<p class="tl-privacy">🔒 ' + esc(T.tlPrivacy) + ' <button type="button" class="tl-clear" data-scope="' + t.id + '" hidden>' + esc(T.tlClear) + '</button></p>\n</article>';
   const title = (guide && guide.meta.title) || t.name[lang];
   const description = (guide && guide.meta.description) || t.short[lang];
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(title), description, body, wide: true, math: !!((guide && guide.rendered.html.indexOf('class="katex') >= 0) || (t.deps || []).indexOf('assets/katex/katex.min.js') >= 0), styles: ['assets/tools/tools.css'], scripts: ['assets/tools/core.js'].concat(t.deps || [], ['assets/tools/' + t.id + '.js']),   // deps: shared scripts a tool needs first (e.g. assets/graph.js)
-    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(toolsDir(lang)) }, { name: t.name[lang], url: abs(d) }])] }),
+    jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: T.tlTitle, url: abs(toolsDir(lang)) }, { name: t.name[lang], url: abs(d) }]), toolLD(lang, t, d, title, description)] }),
   maxDay([isoDay(gitDate('assets/tools/' + t.id + '.js')), guide && guide.modified]));
 }
 
@@ -2995,6 +3078,7 @@ async function main() {
     calcPage(lang);
     if (API_URL) { groupsPage(lang); newsPage(lang); }
     formulasPage(lang);
+    world.build(lang, { ROOT, UI, shell, put, relDir, esc, abs, crumbLD, homeDir, other, gradeDir, lessonDir, handbookDir, HANDBOOKS, grades, tracks, lessons, warn, katex, seoTitle, clip, modified: isoDay(gitDate('data/world.json')) });
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });

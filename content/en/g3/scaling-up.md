@@ -63,6 +63,48 @@ $$6\times 4=24\ \text{(trees)}.$$
 **Answer:** $24$ grapefruit trees.
 :::
 
+:::diagram Bar model: orange trees $1$ part, grapefruit trees $4$ parts
+alt: Two bars: the orange-tree bar is one part labelled 6; the grapefruit-tree bar is four parts of the same size, each labelled 6, with a bracket underneath marked with a question mark
+point P1 0,1.6 ""
+point P2 2,1.6 ""
+point P3 2,2.4 ""
+point P4 0,2.4 ""
+polygon P1 P2 P3 P4
+point P5 0,0 ""
+point P6 8,0 ""
+point P7 8,0.8 ""
+point P8 0,0.8 ""
+polygon P5 P6 P7 P8
+point P9 2,0 ""
+point P10 2,0.8 ""
+segment P9 P10
+point P11 4,0 ""
+point P12 4,0.8 ""
+segment P11 P12
+point P13 6,0 ""
+point P14 6,0.8 ""
+segment P13 P14
+label 1,2 "6"
+label 1,0.4 "6"
+label 3,0.4 "6"
+label 5,0.4 "6"
+label 7,0.4 "6"
+label -2.2,2 "orange"
+label -2.2,0.4 "grapefruit"
+point P15 0,-0.45 ""
+point P16 8,-0.45 ""
+segment P15 P16
+point P17 0,-0.45 ""
+point P18 0,-0.2 ""
+segment P17 P18
+point P19 8,-0.45 ""
+point P20 8,-0.2 ""
+segment P19 P20
+label 4,-1 "? trees"
+:::
+
+The bar model shows what "$4$ times as many" really means: the grapefruit bar is made of $4$ parts, each exactly as long as the orange bar. So, to find the whole grapefruit bar, you take $6$ four times, which is $6\times 4=24$.
+
 ## Making a number several times smaller
 
 ### Let's explore
@@ -136,6 +178,7 @@ $$48+8=56\ \text{(counters)}.$$
 - divisor | số chia
 - quotient | thương
 - word problem | bài toán có lời văn
+- bar model | sơ đồ đoạn thẳng
 :::
 
 ## Summary

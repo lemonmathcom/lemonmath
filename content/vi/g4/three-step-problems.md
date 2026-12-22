@@ -89,6 +89,47 @@ $$600-375=225\ \text{(kg)}.$$
 **Đáp số.** $225$ kg gạo.
 :::
 
+:::diagram Sơ đồ đoạn thẳng: $600$ kg gạo bán buổi sáng và buổi chiều
+alt: Một đoạn biểu thị 600 kg gạo gồm phần buổi sáng 125, phần buổi chiều là hai phần 125 và phần còn lại ghi dấu hỏi
+point P1 0,0 ""
+point P2 2.5,0 ""
+point P3 2.5,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 2.5,0 ""
+point P6 7.5,0 ""
+point P7 7.5,0.8 ""
+point P8 2.5,0.8 ""
+polygon P5 P6 P7 P8
+point P9 5,0 ""
+point P10 5,0.8 ""
+segment P9 P10 dashed
+point P11 7.5,0 ""
+point P12 12,0 ""
+point P13 12,0.8 ""
+point P14 7.5,0.8 ""
+polygon P11 P12 P13 P14
+label 1.25,0.4 "125"
+label 3.75,0.4 "125"
+label 6.25,0.4 "125"
+label 9.75,0.4 "?"
+label 1.25,1.25 "sáng"
+label 5,1.25 "chiều"
+label 9.75,1.25 "còn lại"
+point P15 0,-0.45 ""
+point P16 12,-0.45 ""
+segment P15 P16
+point P17 0,-0.45 ""
+point P18 0,-0.2 ""
+segment P17 P18
+point P19 12,-0.45 ""
+point P20 12,-0.2 ""
+segment P19 P20
+label 6,-1 "600 kg"
+:::
+
+Khi cả $600$ kg gạo được vẽ thành một đoạn dài, em nhìn qua là thấy ngay cách làm: phần buổi chiều dài bằng hai phần buổi sáng, còn phần ghi dấu hỏi là phần còn lại ở cuối đoạn. Vì vậy, em tìm số gạo bán buổi chiều trước, rồi số gạo bán cả ngày, sau cùng mới tìm phần còn lại.
+
 Bài sau cần cả phép nhân, phép cộng và phép chia.
 
 :::example Chia đều vào các lớp
@@ -147,6 +188,7 @@ $$108\times25\,000=2\,700\,000\ \text{(đồng)}.$$
 - rút về đơn vị | finding the value of one unit first
 - chu vi | perimeter
 - tiền trả lại | change
+- sơ đồ đoạn thẳng | bar model
 :::
 
 ## Tóm tắt

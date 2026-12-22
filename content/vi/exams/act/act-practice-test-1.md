@@ -80,7 +80,7 @@ B. $2$
 C. $5$
 D. $-2$
 ::key D
-Rút $y$: $y=-2x+5$, nên hệ số góc là $-2$. Phương án D là tung độ gốc.
+Rút $y$: $y=-2x+5$, nên hệ số góc là $-2$. Phương án C là tung độ gốc.
 
 ::mc TH
 Biểu thức nào tương đương với $(x+5)(x-2)$?
@@ -143,7 +143,7 @@ B. $65$ km/h
 C. $60$ km/h
 D. $50$ km/h
 ::key C
-$2$ giờ $30$ phút là $2{,}5$ giờ, và $\dfrac{150}{2{,}5}=60$. Phương án C coi $2$ giờ $30$ phút là $2{,}3$ giờ.
+$2$ giờ $30$ phút là $2{,}5$ giờ, và $\dfrac{150}{2{,}5}=60$. Phương án B coi $2$ giờ $30$ phút là $2{,}3$ giờ.
 
 ::mc NB
 Diện tích hình tròn bán kính $7$ là
@@ -215,7 +215,7 @@ B. $6{,}33$
 C. $6{,}5$
 D. $5$
 ::key C
-Sắp xếp: $2, 3, 5, 8, 9, 11$; trung vị là $\dfrac{5+8}{2}=6{,}5$. Phương án C là số trung bình.
+Sắp xếp: $2, 3, 5, 8, 9, 11$; trung vị là $\dfrac{5+8}{2}=6{,}5$. Phương án B là số trung bình.
 
 ::mc TH
 Trung điểm của đoạn thẳng có hai đầu mút $(-4,7)$ và $(6,-1)$ là
@@ -233,7 +233,7 @@ B. $13$
 C. $4-9i$
 D. $13-12i$
 ::key B
-$4-9i^2=4+9=13$. Phương án B dùng $i^2=1$.
+$4-9i^2=4+9=13$. Phương án A dùng $i^2=1$.
 
 ::mc TH
 Một tiệm pizza có $7$ loại nhân phủ. Khách hàng có bao nhiêu cách chọn $3$ loại khác nhau?
@@ -269,7 +269,7 @@ B. $9200$
 C. $8400$
 D. $9600$
 ::key A
-$8000\times1{,}05^3=9261$. Phương án A cộng $5\%$ của $8000$ ba lần (tăng đơn).
+$8000\times1{,}05^3=9261$. Phương án B cộng $5\%$ của $8000$ ba lần (tăng đơn).
 
 ::mc TH
 Với góc nhọn $\theta$, $\sin\theta=0{,}6$. Giá trị $\tan\theta$ là
@@ -287,7 +287,7 @@ B. $4$
 C. $-2$
 D. $36$
 ::key B
-$f(-6)=-2$ và $g(-2)=4$. Phương án B là $f\big(g(-6)\big)$.
+$f(-6)=-2$ và $g(-2)=4$. Phương án A là $f\big(g(-6)\big)$.
 
 ::mc TH
 Số hạng thứ $20$ của cấp số cộng $7, 11, 15, \dots$ là

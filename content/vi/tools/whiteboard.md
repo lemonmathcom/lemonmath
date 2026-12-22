@@ -1,6 +1,6 @@
 ---
 title: Bảng viết trực tuyến cho giờ Toán: bút cảm ứng, công thức, đồ thị
-description: Bảng viết cho giáo viên Toán với bút có lực nhấn, hình học động, công thức, đồ thị và nhiều trang. Lưu bảng, xuất PDF hoặc in.
+description: Bảng viết cho giáo viên Toán với bút có lực nhấn, hình học động, công thức, đồ thị và nhiều trang. Lưu bảng, xuất PDF hoặc in. Miễn phí, không cần đăng ký.
 ---
 
 ## Thử một ví dụ

@@ -1,6 +1,6 @@
 ---
 title: Random Name Picker, a fair wheel for your class
-description: Pick students at random with a spinning wheel or several at once, with no repeats. Save class lists and the pick history on your device.
+description: Pick students at random with a spinning wheel or several at once, with no repeats. Save class lists and the pick history on your device. Free, no sign-up.
 ---
 
 ## Try an example

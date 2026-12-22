@@ -26,6 +26,36 @@ Should your answer be larger or smaller? Add the difference to find the larger a
 Add to find the total. $8+3=11$ oranges.
 :::
 
+:::diagram Bar model: $8$ oranges and $3$ more
+alt: One bar made of two parts: a long part labelled 8 for the oranges at first and a short part labelled 3 for the oranges added; a bracket under the whole bar is labelled with a question mark
+point P1 0,0 ""
+point P2 8,0 ""
+point P3 8,0.8 ""
+point P4 0,0.8 ""
+polygon P1 P2 P3 P4
+point P5 8,0 ""
+point P6 11,0 ""
+point P7 11,0.8 ""
+point P8 8,0.8 ""
+polygon P5 P6 P7 P8
+label 4,0.4 "8"
+label 9.5,0.4 "3"
+label 4,1.25 "at first"
+label 9.5,1.25 "added"
+point P9 0,-0.45 ""
+point P10 11,-0.45 ""
+segment P9 P10
+point P11 0,-0.45 ""
+point P12 0,-0.2 ""
+segment P11 P12
+point P13 11,-0.45 ""
+point P14 11,-0.2 ""
+segment P13 P14
+label 5.5,-1 "? oranges"
+:::
+
+Look at the bar: the long part shows the $8$ oranges you had at first, and the short part shows the $3$ oranges that were added. Because the question asks about the whole bar, you put the two parts together by adding, $8+3=11$.
+
 ## Try together 2
 
 :::example Give away $4$ of $12$ notebooks. How many remain?

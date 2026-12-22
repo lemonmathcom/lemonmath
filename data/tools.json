@@ -114,7 +114,8 @@
       "related": [
         "random-name-picker",
         "random-group-maker"
-      ]
+      ],
+      "audience": "teacher"
     },
     {
       "id": "random-name-picker",
@@ -155,7 +156,8 @@
       "related": [
         "random-group-maker",
         "classroom-timer"
-      ]
+      ],
+      "audience": "teacher"
     },
     {
       "id": "random-group-maker",
@@ -193,7 +195,8 @@
       "related": [
         "random-name-picker",
         "classroom-timer"
-      ]
+      ],
+      "audience": "teacher"
     },
     {
       "id": "graph-paper-generator",
@@ -247,7 +250,8 @@
       "related": [
         "graphing-calculator",
         "equation-editor"
-      ]
+      ],
+      "audience": "teacher"
     },
     {
       "id": "graphing-calculator",
@@ -305,7 +309,41 @@
       "related": [
         "equation-editor",
         "classroom-timer"
-      ]
+      ],
+      "learn": {
+        "topics": [
+          "Functions and their graphs",
+          "Quadratic equations"
+        ],
+        "core": "8",
+        "align": [
+          [
+            "vn",
+            "Số và Đại số: hàm số và đồ thị",
+            "Numbers and Algebra: functions and their graphs"
+          ],
+          [
+            "us",
+            "Hàm số lớp 8 (8.F); THPT: Interpreting Functions (F-IF)",
+            "Grade 8 Functions (8.F); High School Interpreting Functions (F-IF)"
+          ],
+          [
+            "uk",
+            "GCSE Algebra: graphs; A-level Pure Mathematics: functions and graphs",
+            "GCSE Algebra: graphs; A-level Pure Mathematics: functions and graphs"
+          ],
+          [
+            "igcse",
+            "Cambridge IGCSE Mathematics (0580): Algebra and graphs",
+            "Cambridge IGCSE Mathematics (0580): Algebra and graphs"
+          ],
+          [
+            "ib",
+            "IB Diploma Mathematics: Functions",
+            "IB Diploma Mathematics: Functions"
+          ]
+        ]
+      }
     },
     {
       "id": "equation-editor",
@@ -359,7 +397,8 @@
       "related": [
         "graphing-calculator",
         "classroom-timer"
-      ]
+      ],
+      "audience": "teacher"
     },
     {
       "id": "fraction-calculator",
@@ -418,7 +457,42 @@
       ],
       "deps": [
         "assets/katex/katex.min.js"
-      ]
+      ],
+      "learn": {
+        "topics": [
+          "Fractions",
+          "Decimals"
+        ],
+        "core": "4",
+        "solver": "Arithmetic",
+        "align": [
+          [
+            "vn",
+            "Số và Đại số: phân số, hỗn số, số thập phân",
+            "Numbers and Algebra: fractions, mixed numbers, decimals"
+          ],
+          [
+            "us",
+            "Số và phép tính với phân số (4.NF, 5.NF); Hệ thống số (6.NS, 7.NS)",
+            "Number and Operations—Fractions (4.NF, 5.NF); The Number System (6.NS, 7.NS)"
+          ],
+          [
+            "uk",
+            "Number: fractions (Key Stage 2–3); GCSE Number",
+            "Number: fractions (Key Stage 2–3); GCSE Number"
+          ],
+          [
+            "igcse",
+            "Cambridge IGCSE Mathematics (0580): Number",
+            "Cambridge IGCSE Mathematics (0580): Number"
+          ],
+          [
+            "ib",
+            "IB MYP Mathematics: Number",
+            "IB MYP Mathematics: Number"
+          ]
+        ]
+      }
     },
     {
       "id": "probability-simulator",
@@ -473,7 +547,40 @@
       ],
       "deps": [
         "assets/katex/katex.min.js"
-      ]
+      ],
+      "learn": {
+        "topics": [
+          "Probability"
+        ],
+        "core": "7",
+        "align": [
+          [
+            "vn",
+            "Thống kê và Xác suất: xác suất thực nghiệm, xác suất của biến cố",
+            "Statistics and Probability: experimental and theoretical probability"
+          ],
+          [
+            "us",
+            "Thống kê và xác suất: tìm hiểu quá trình ngẫu nhiên (7.SP.C)",
+            "Statistics and Probability: investigate chance processes (7.SP.C)"
+          ],
+          [
+            "uk",
+            "Probability: relative frequency (Key Stage 3, GCSE)",
+            "Probability: relative frequency (Key Stage 3, GCSE)"
+          ],
+          [
+            "igcse",
+            "Cambridge IGCSE Mathematics (0580): Probability",
+            "Cambridge IGCSE Mathematics (0580): Probability"
+          ],
+          [
+            "ib",
+            "IB Diploma Mathematics: Statistics and probability",
+            "IB Diploma Mathematics: Statistics and probability"
+          ]
+        ]
+      }
     },
     {
       "id": "variation-table",
@@ -532,6 +639,37 @@
       "nameShort": {
         "en": "Variation tables",
         "vi": "Bảng biến thiên, xét dấu"
+      },
+      "learn": {
+        "topics": [
+          "Differentiation"
+        ],
+        "grades": [
+          10,
+          12
+        ],
+        "align": [
+          [
+            "vn",
+            "Đạo hàm: tính đơn điệu và cực trị của hàm số; dấu của tam thức bậc hai",
+            "Derivatives: increasing, decreasing and turning points; the sign of a quadratic"
+          ],
+          [
+            "ap",
+            "AP Calculus: Analytical Applications of Differentiation (Unit 5)",
+            "AP Calculus: Analytical Applications of Differentiation (Unit 5)"
+          ],
+          [
+            "uk",
+            "A-level Pure Mathematics: differentiation, stationary points",
+            "A-level Pure Mathematics: differentiation, stationary points"
+          ],
+          [
+            "ib",
+            "IB Diploma Mathematics: Calculus",
+            "IB Diploma Mathematics: Calculus"
+          ]
+        ]
       }
     },
     {
@@ -619,7 +757,21 @@
         "assets/paper.js",
         "assets/tools/exgen.js",
         "assets/tools/worksheet-use.js"
-      ]
+      ],
+      "learn": {
+        "grades": [
+          1,
+          12
+        ],
+        "core": "K",
+        "align": [
+          [
+            "vn",
+            "Toàn bộ chương trình Toán lớp 1–12",
+            "The whole maths programme, grades 1–12"
+          ]
+        ]
+      }
     },
     {
       "id": "math-practice",
@@ -688,7 +840,21 @@
         "assets/plan.js",
         "assets/tools/vector-questions.js",
         "assets/tools/math-practice-bank.js"
-      ]
+      ],
+      "learn": {
+        "grades": [
+          1,
+          12
+        ],
+        "core": "K",
+        "align": [
+          [
+            "vn",
+            "Toàn bộ chương trình Toán lớp 1–12",
+            "The whole maths programme, grades 1–12"
+          ]
+        ]
+      }
     },
     {
       "id": "whiteboard",
@@ -781,7 +947,9 @@
       ],
       "deps": [
         "assets/tools/expr.js"
-      ]
+      ],
+      "audience": "teacher"
     }
-  ]
+  ],
+  "_learn": "learn (22/12/2026): what the tool is for in the curricula. topics = names in data/world.json \"topics\" (links to /topics/ and the Vietnamese grades are worked out from their lessons), grades = [from, to] when there is no topic, core = the Common Core page section (#cc-<grade>), align = [system, vi, en] lines shown on the page and written as schema.org educationalAlignment; systems: vn, us, uk, igcse, ib, ap. solver = a Google MathSolver problem type (the tool reads ?q=). audience teacher = a tool for running a lesson, no curriculum lines."
 }
