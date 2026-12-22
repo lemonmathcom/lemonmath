@@ -26,6 +26,7 @@ with sync_playwright() as p:
         ctx = browser.new_context(locale='vi-VN', **opts)
         page = ctx.new_page()
         page.on('pageerror', lambda e: errors.append('%s %s %s' % (dev, page.url, e)))
+        page.on('console', lambda m: errors.append('%s %s console: %s' % (dev, page.url, m.text)) if m.type == 'error' else None)
         page.goto(base + '/vi/tien-ich/', wait_until='networkidle')
         page.screenshot(path=os.path.join(out, '00-trang-tien-ich-%s.png' % dev))
         for i, slug in enumerate(SLUGS, 1):
@@ -33,6 +34,8 @@ with sync_playwright() as p:
             page.wait_for_timeout(1500)
             page.evaluate('(() => { const a = document.querySelector("#tl-app") || document.querySelector(".tl-head"); if (a) a.scrollIntoView(); window.scrollBy(0, -70); })()')
             page.wait_for_timeout(300)
+            if page.evaluate('!!(document.querySelector("#tl-app") && document.querySelector("#tl-app").hidden)'):
+                errors.append('%s %s: tiện ích không hiện' % (dev, slug))
             page.screenshot(path=os.path.join(out, '%02d-%s-%s.png' % (i, slug, dev)))
             wide = page.evaluate('document.documentElement.scrollWidth - document.documentElement.clientWidth')
             if wide > 2:
