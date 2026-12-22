@@ -11,13 +11,13 @@ minutes: 25
 - Use the LCM as a common denominator to add and subtract fractions, and solve "when do they meet again" problems.
 :::
 
-At the bus station near school, route $8$ leaves every $12$ minutes and route $15$ leaves every $18$ minutes. At exactly $6$ a.m., both buses leave together. At what time do the two routes next leave together?
+At the bus station near school, buses on route $8$ leave every $12$ minutes and those on route $15$ leave every $18$ minutes. At $6$ a.m. two buses leave together. When will buses on the two routes next leave together?
 
-The time we want must be a moment when bus $8$ has made a whole number of trips, and so has bus $15$. So the number of minutes that have passed is a multiple of $12$ and also a multiple of $18$. In the last lesson we looked for the largest "shared" factor; in this lesson we look for the smallest "shared" multiple.
+Think about the gaps between departures. A whole number of gaps must have passed on route $8$ and also on route $15$. So the number of minutes you wait must be a multiple of both $12$ and $18$. To find the next joint departure, look for the smallest positive multiple they share.
 
 ## Common multiples
 
-We write the multiples of each number (other than $0$) in increasing order:
+To spot the pattern, list the multiples of each number in increasing order, leaving out $0$:
 
 - Multiples of $12$: $12$; $24$; $36$; $48$; $60$; $72$; $84$; $96$; $108$; …
 - Multiples of $18$: $18$; $36$; $54$; $72$; $90$; $108$; …
@@ -54,7 +54,7 @@ label: (6, -0.7) "Route 15"
 - The **lowest common multiple** of two or more numbers is the smallest **non-zero** number among their common multiples, written $\text{LCM}(a,b)$.
 :::
 
-Why "non-zero"? Because $0$ is a multiple of every number, so if we counted $0$, the LCM would always be $0$ and would tell us nothing.
+Why does the definition say “non-zero”? At the bus station, $0$ minutes means the buses have just left together. If we included $0$, the answer would always be $0$, and we would still have no idea how long to wait.
 
 In the bus example, $\text{CM}(12,18)=\{0;36;72;108;\dots\}$ and $\text{LCM}(12,18)=36$. You can see that the common multiples $36$, $72$, $108$, … are all multiples of $36$.
 
@@ -64,7 +64,7 @@ The common multiples of some numbers are exactly the multiples of their LCM.
 
 ## Finding the LCM with prime factorisation
 
-A common multiple must be divisible by each number, so it must contain **every** prime that appears in any of the numbers, each with at least the power it has in each number. To get the lowest common multiple, we take just enough: each prime with its largest power.
+Pick a prime and compare its exponents in the factorisations. If you choose an exponent below the one in any of the numbers, your product will not be divisible by that number. So include **every** prime that appears and take the largest exponent you see for each one.
 
 :::theorem Rule for the LCM
 To find the LCM of two or more numbers greater than $1$:
@@ -82,7 +82,7 @@ Compare with the rule for the HCF; there are two differences. The HCF takes the 
 
 ## Using the LCM: common denominators
 
-To add or subtract two fractions with different denominators, we write them over the same denominator. Any common denominator must be a common multiple of the denominators. Choosing the **LCM of the denominators** keeps the numbers smallest, so there is less simplifying afterwards.
+When you add or subtract fractions with different denominators, you need a common denominator. The **LCM of the denominators** is the smallest one you can reach by multiplying the numerator and denominator of each fraction by the same positive integer. Afterwards, check whether you can simplify your answer.
 
 ## Examples
 
@@ -102,7 +102,7 @@ The smallest non-zero common multiple is $24$.
 So the common multiples of $6$ and $8$ less than $100$ are $0$; $24$; $48$; $72$; $96$, and $\text{LCM}(6,8)=24$.
 :::
 
-A small trick from this example: list the multiples of the **larger** number, then keep those divisible by the smaller one. That saves writing two long lists.
+You can save some writing here. List the multiples of the **larger** number first, then keep just the ones divisible by the smaller number.
 
 :::example Using prime factors
 Find $\text{LCM}(36,60)$.
@@ -121,7 +121,7 @@ So $\text{LCM}(36,60)=2^2\cdot3^2\cdot5=180$.
 Therefore $\text{LCM}(36,60)=180$.
 :::
 
-With three numbers, the method is the same.
+The method works for three numbers too. Check all three factorisations before choosing the exponent of each prime.
 
 :::example Three numbers
 Find $\text{LCM}(8,12,30)$, then write the common multiples of the three numbers that are less than $400$.
@@ -139,7 +139,7 @@ The common multiples are the multiples of $120$, so those less than $400$ are $0
 So $\text{LCM}(8,12,30)=120$, and the common multiples less than $400$ are $0$; $120$; $240$; $360$.
 :::
 
-Now we use the LCM to calculate with fractions.
+Now try using the LCM to choose a common denominator before you calculate.
 
 :::example Common denominator from the LCM
 Work out $\dfrac{5}{12}+\dfrac{7}{18}$.
@@ -154,7 +154,7 @@ $$\dfrac{5}{12}+\dfrac{7}{18}=\dfrac{5\cdot3}{36}+\dfrac{7\cdot2}{36}=\dfrac{15}
 So $\dfrac{5}{12}+\dfrac{7}{18}=\dfrac{29}{36}$.
 :::
 
-Finally, a familiar real problem: things that repeat in cycles.
+In this next problem, look for two repeating events. When will they happen together again?
 
 :::example Three strings of lights
 A Christmas tree has three strings of lights. The red string flashes every $6$ seconds, the green every $8$ seconds and the yellow every $10$ seconds. When the power is switched on, all three flash together. After how many seconds, at least, do all three flash together again?
@@ -199,13 +199,13 @@ So after at least $120$ seconds (that is, $2$ minutes), all three strings flash 
 - To find the LCM: write each number as a product of primes, pick all the primes, take each with its largest power and multiply.
 - The common multiples are exactly the multiples of the LCM.
 - If $a$ is divisible by $b$, the LCM is $a$; if $a$ and $b$ are coprime, the LCM is $a\cdot b$.
-- Problems about "happening together again", "at least how long", and common denominators of fractions all use the LCM.
+- If two events start together and each repeats at regular intervals, the LCM tells you how long to wait until they next coincide. It also helps you find a common denominator for fractions.
 
-Back to the bus station: $\text{LCM}(12,18)=36$, so the two routes leave together again at $6$:$36$ a.m. Whenever "at least" goes together with things that repeat, think of the LCM.
+Back at the bus station, $\text{LCM}(12,18)=36$, so the next joint departure is at $6$:$36$ a.m. Can you check both lists to see why it cannot be any earlier?
 
 ## Practice
 
-**A question to start with.** What is the first positive number shared by both lists of multiples?
+**A question to start with.** Which numbers appear in both lists of multiples? Which of those is the smallest positive number?
 
 :::exercise
 Write the common multiples of $4$ and $6$ that are less than $60$, then give $\text{LCM}(4,6)$.
@@ -241,7 +241,7 @@ b) $28$ and $42$.
 
 **Steps:**
 1. Write each number as a product of primes.
-2. Multiply the chosen primes.
+2. Choose the largest exponent for each prime, then multiply the resulting prime powers.
 
 ::solution
 a) We have $15=3\cdot5$ and $20=2^2\cdot5$.
@@ -321,7 +321,7 @@ b) $\dfrac{7}{10}-\dfrac{4}{15}$.
 
 **Steps:**
 1. Find the LCM of the two denominators.
-2. Find the multiplier for each denominator, rewrite the fractions, then add or subtract the numerators.
+2. Divide the common denominator by each original denominator to find the multiplier. Rewrite the fractions, then add or subtract the numerators and keep the common denominator.
 
 ::solution
 a) We have $8=2^3$ and $12=2^2\cdot3$, so $\text{LCM}(8,12)=2^3\cdot3=24$.

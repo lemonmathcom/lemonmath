@@ -11,13 +11,13 @@ minutes: 25
 - Dùng BCNN làm mẫu chung để cộng, trừ phân số và giải bài toán "gặp lại nhau".
 :::
 
-Ở bến xe gần trường, tuyến xe buýt số $8$ cứ $12$ phút có một chuyến, tuyến số $15$ cứ $18$ phút có một chuyến. Đúng $6$ giờ sáng, hai xe cùng xuất phát. Hỏi lúc mấy giờ hai tuyến lại cùng rời bến một lần nữa?
+Ở bến xe gần trường, tuyến số $8$ cứ $12$ phút có một chuyến, còn tuyến số $15$ cứ $18$ phút có một chuyến. Đúng $6$ giờ sáng, hai xe cùng rời bến. Theo bạn, lần tiếp theo hai tuyến cùng xuất phát là lúc mấy giờ?
 
-Thời điểm cần tìm phải là một mốc mà xe số $8$ đi đúng một số chuyến trọn vẹn, xe số $15$ cũng vậy. Nghĩa là số phút đã trôi qua vừa là bội của $12$, vừa là bội của $18$. Ở bài trước ta tìm cái "chung" lớn nhất trong các ước; bài này ta tìm cái "chung" nhỏ nhất trong các bội.
+Bạn hãy nghĩ đến khoảng cách giữa hai chuyến liên tiếp. Dù xét tuyến số $8$ hay tuyến số $15$, thời gian chờ phải bằng một số nguyên lần khoảng cách ấy. Vì thế, số phút chờ vừa là bội của $12$, vừa là bội của $18$. Lần tiếp theo hai tuyến cùng có chuyến ứng với bội chung dương nhỏ nhất.
 
 ## Bội chung
 
-Ta viết các bội của từng số (khác $0$), theo thứ tự tăng dần:
+Để dễ so sánh, bạn hãy viết các bội khác $0$ của từng số theo thứ tự tăng dần:
 
 - Bội của $12$: $12$; $24$; $36$; $48$; $60$; $72$; $84$; $96$; $108$; …
 - Bội của $18$: $18$; $36$; $54$; $72$; $90$; $108$; …
@@ -54,7 +54,7 @@ label: (6, -0.7) "Tuyến 15"
 - **Bội chung nhỏ nhất** của hai hay nhiều số là số nhỏ nhất **khác $0$** trong tập hợp các bội chung của các số đó, kí hiệu là $\text{BCNN}(a,b)$.
 :::
 
-Vì sao phải nói "khác $0$"? Vì $0$ là bội của mọi số, nên nếu tính cả $0$ thì BCNN lúc nào cũng bằng $0$ và chẳng còn ý nghĩa gì.
+Vì sao khi tìm BCNN ta phải loại $0$? Ở bến xe, $0$ phút chính là lúc hai xe vừa cùng xuất phát. Nếu tính cả $0$, ta luôn nhận được $0$ mà vẫn chưa biết phải chờ bao lâu.
 
 Trong ví dụ xe buýt, $\text{BC}(12,18)=\{0;36;72;108;\dots\}$ và $\text{BCNN}(12,18)=36$. Bạn thấy các bội chung $36$, $72$, $108$, … đều là bội của $36$.
 
@@ -64,7 +64,7 @@ Tập hợp các bội chung của các số bằng tập hợp các bội của
 
 ## Tìm BCNN bằng cách phân tích ra thừa số nguyên tố
 
-Một bội chung phải chia hết cho từng số, nên phải chứa **mọi** thừa số nguyên tố có mặt ở bất kì số nào, mỗi thừa số với số mũ ít nhất bằng số mũ của nó trong từng số. Muốn được bội chung nhỏ nhất, ta lấy vừa đủ: mỗi thừa số với số mũ lớn nhất của nó.
+Bạn thử chọn một thừa số nguyên tố rồi so sánh số mũ của nó trong các số đã cho. Nếu bạn chọn số mũ nhỏ hơn số mũ của thừa số đó trong một số đã cho, tích tìm được sẽ không chia hết cho số đó. Vì thế, ta cần **mọi** thừa số nguyên tố xuất hiện trong các số đã cho và chỉ cần lấy số mũ lớn nhất của mỗi thừa số.
 
 :::theorem Quy tắc tìm BCNN
 Muốn tìm BCNN của hai hay nhiều số lớn hơn $1$, ta làm như sau:
@@ -82,7 +82,7 @@ So với quy tắc tìm ƯCLN, có hai chỗ khác: ƯCLN lấy thừa số **ch
 
 ## Ứng dụng: quy đồng mẫu các phân số
 
-Muốn cộng hay trừ hai phân số khác mẫu, ta đưa chúng về cùng một mẫu. Mẫu chung nào cũng phải là bội chung của các mẫu. Chọn **BCNN của các mẫu** làm mẫu chung thì các số gọn nhất, ít phải rút gọn về sau.
+Khi cộng hoặc trừ hai phân số khác mẫu, bạn cần tìm một mẫu chung. Chọn **BCNN của các mẫu** giúp bạn tính với mẫu chung nhỏ nhất có thể khi nhân cả tử và mẫu của mỗi phân số với cùng một số tự nhiên dương. Sau khi tính, bạn vẫn cần xem kết quả có rút gọn được không.
 
 ## Ví dụ
 
@@ -102,7 +102,7 @@ Số nhỏ nhất khác $0$ trong các bội chung là $24$.
 Vậy các bội chung nhỏ hơn $100$ của $6$ và $8$ là $0$; $24$; $48$; $72$; $96$, và $\text{BCNN}(6,8)=24$.
 :::
 
-Mẹo nhỏ ở ví dụ trên: ta liệt kê bội của số **lớn hơn** rồi lọc ra những số chia hết cho số nhỏ hơn, đỡ phải viết hai dãy dài.
+Bạn có thể viết ít hơn bằng cách liệt kê các bội của số **lớn hơn** trước. Trong dãy ấy, chỉ cần giữ lại những số chia hết cho số nhỏ hơn.
 
 :::example Dùng thừa số nguyên tố
 Tìm $\text{BCNN}(36,60)$.
@@ -121,7 +121,7 @@ Do đó $\text{BCNN}(36,60)=2^2\cdot3^2\cdot5=180$.
 Vậy $\text{BCNN}(36,60)=180$.
 :::
 
-Với ba số, cách làm không đổi.
+Với ba số, bạn vẫn làm như trên. Khi chọn số mũ của mỗi thừa số, nhớ nhìn cả ba dòng phân tích.
 
 :::example Ba số
 Tìm $\text{BCNN}(8,12,30)$ rồi viết các bội chung của ba số đó nhỏ hơn $400$.
@@ -139,7 +139,7 @@ Các bội chung là các bội của $120$, nên các bội chung nhỏ hơn $4
 Vậy $\text{BCNN}(8,12,30)=120$ và các bội chung nhỏ hơn $400$ là $0$; $120$; $240$; $360$.
 :::
 
-Bây giờ ta dùng BCNN để làm phép tính với phân số.
+Bây giờ, bạn thử dùng BCNN để chọn mẫu chung trước khi tính.
 
 :::example Quy đồng mẫu bằng BCNN
 Tính $\dfrac{5}{12}+\dfrac{7}{18}$.
@@ -154,7 +154,7 @@ $$\dfrac{5}{12}+\dfrac{7}{18}=\dfrac{5\cdot3}{36}+\dfrac{7\cdot2}{36}=\dfrac{15}
 Vậy $\dfrac{5}{12}+\dfrac{7}{18}=\dfrac{29}{36}$.
 :::
 
-Cuối cùng là bài toán thực tế quen thuộc: những sự việc lặp lại theo chu kì.
+Trong bài toán sau, bạn hãy tìm xem hai sự việc nào lặp lại và khi nào chúng lại cùng xảy ra.
 
 :::example Ba ngọn đèn nhấp nháy
 Trên một cây thông Noel có ba dây đèn. Dây đỏ cứ $6$ giây sáng một lần, dây xanh cứ $8$ giây, dây vàng cứ $10$ giây. Lúc bật điện, cả ba dây cùng sáng. Sau ít nhất bao nhiêu giây thì cả ba dây lại cùng sáng?
@@ -199,13 +199,13 @@ Vậy sau ít nhất $120$ giây (tức $2$ phút), cả ba dây đèn lại cù
 - Tìm BCNN: phân tích ra thừa số nguyên tố, chọn thừa số chung và riêng, lấy mỗi thừa số với số mũ lớn nhất rồi nhân lại.
 - Các bội chung chính là các bội của BCNN.
 - Nếu $a$ chia hết cho $b$ thì BCNN là $a$; nếu $a$, $b$ nguyên tố cùng nhau thì BCNN là $a\cdot b$.
-- Bài toán "lại cùng xảy ra", "ít nhất bao lâu nữa", và việc quy đồng mẫu phân số đều dùng BCNN.
+- Khi hai sự việc bắt đầu cùng lúc và lặp lại đều đặn, BCNN cho biết phải chờ bao lâu để chúng lại cùng xảy ra lần đầu. Ta cũng dùng BCNN để quy đồng mẫu phân số.
 
-Trở lại bến xe: $\text{BCNN}(12,18)=36$, nên lúc $6$ giờ $36$ phút hai tuyến lại cùng xuất bến. Gặp chữ "ít nhất" đi cùng những việc lặp đi lặp lại, bạn hãy nghĩ ngay đến BCNN.
+Trở lại bến xe, $\text{BCNN}(12,18)=36$ nên hai tuyến lại cùng có chuyến lúc $6$ giờ $36$ phút. Bạn thử dò lại hai dãy bội xem có mốc dương nào sớm hơn không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai danh sách bội gặp nhau lần đầu ở số dương nào?
+**Gợi ý cho bài đầu.** Khi đối chiếu hai dãy bội, bạn thấy những số nào xuất hiện ở cả hai dãy? Trong số đó, số dương nào nhỏ nhất?
 
 :::exercise
 Viết các bội chung nhỏ hơn $60$ của $4$ và $6$, rồi cho biết $\text{BCNN}(4,6)$.
@@ -241,7 +241,7 @@ b) $28$ và $42$.
 
 **Gợi ý các bước:**
 1. Phân tích mỗi số ra thừa số nguyên tố.
-2. Nhân các thừa số đã chọn.
+2. Chọn số mũ lớn nhất của mỗi thừa số rồi nhân các luỹ thừa vừa chọn.
 
 ::solution
 a) Ta có $15=3\cdot5$ và $20=2^2\cdot5$.
@@ -321,7 +321,7 @@ b) $\dfrac{7}{10}-\dfrac{4}{15}$.
 
 **Gợi ý các bước:**
 1. Tìm BCNN của hai mẫu.
-2. Tìm thừa số phụ của mỗi mẫu, quy đồng rồi cộng hoặc trừ các tử.
+2. Chia mẫu chung cho từng mẫu để tìm thừa số phụ. Sau khi quy đồng, bạn cộng hoặc trừ các tử và giữ nguyên mẫu chung.
 
 ::solution
 a) Ta có $8=2^3$ và $12=2^2\cdot3$, nên $\text{BCNN}(8,12)=2^3\cdot3=24$.
