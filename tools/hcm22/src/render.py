@@ -1,297 +1,328 @@
-"""Render papers to A4 PDFs (đề + hướng dẫn giải)."""
-import re, io
-from fractions import Fraction as F
+"""Dựng đề và đáp án – thang điểm (PDF khổ A4) bằng HTML + Chrome.
+
+23/12/2026, chủ dự án: "Đáp án hãy trình bày theo hình thức, dàn trang đúng form đáp án, thang điểm chấm thi vào 10 năm 2026
+của Sở Hà Nội": đầu trang hai cột, tên "ĐÁP ÁN – THANG ĐIỂM …", một bảng bốn cột Câu (kèm điểm) · Ý · Đáp án · Điểm, kẻ liền
+giữa các câu, kẻ đứt giữa các ý, hình nằm bên trái lời giải, cuối bài là HẾT. Không dùng con dấu hay tên Sở: đơn vị là Lemonmath.
+Cùng ngày: "đừng bao giờ viết kiểu phân số 16/20": mọi công thức đi qua toan_mathml.to_html (phân số có tử trên, mẫu dưới).
+
+Chân trang ("Biên soạn bởi Lemonmath", link, số trang, mã QR) do tools/footer/qr_footer.py gắn, ngay sau khi in ra PDF.
+Cần: Chrome (biến CHROME), playwright, reportlab (hình), pymupdf, qrcode, zxing-cpp; phông STIX Two Math ở tools/footer/fonts.
+"""
+import base64
+import os
+import re
+import sys
+
+import pymupdf
 from reportlab import rl_config
 rl_config.invariant = 1
-from reportlab.lib.pagesizes import A4
-from reportlab.lib.units import mm
-from reportlab.lib import colors
-from reportlab.lib.styles import ParagraphStyle
-from reportlab.lib.enums import TA_CENTER, TA_LEFT, TA_JUSTIFY
-from reportlab.platypus import (BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, Table, TableStyle,
-                                KeepTogether, Flowable)
+from reportlab.graphics import renderPDF
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.graphics.barcode.qr import QrCodeWidget
-from reportlab.graphics.shapes import Drawing
-from reportlab.graphics import renderPDF
-import figs
-from common import vn
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FOOTER = os.path.join(HERE, '..', '..', 'footer')
+sys.path.insert(0, FOOTER)
+from toan_mathml import CSS as TOAN_CSS, SCRIPT, slashes, to_html   # noqa: E402
+from qr_footer import stamp_pdf                     # noqa: E402
 
 LIB = '/usr/share/fonts/truetype/liberation/LiberationSerif-'
-pdfmetrics.registerFont(TTFont('TNR', LIB + 'Regular.ttf'))
-pdfmetrics.registerFont(TTFont('TNR-B', LIB + 'Bold.ttf'))
-pdfmetrics.registerFont(TTFont('TNR-I', LIB + 'Italic.ttf'))
-pdfmetrics.registerFont(TTFont('TNR-BI', LIB + 'BoldItalic.ttf'))
+for name, face in (('TNR', 'Regular'), ('TNR-B', 'Bold'), ('TNR-I', 'Italic'), ('TNR-BI', 'BoldItalic')):
+    pdfmetrics.registerFont(TTFont(name, LIB + face + '.ttf'))
 pdfmetrics.registerFont(TTFont('DV', '/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf'))
-from reportlab.lib.fonts import addMapping
-addMapping('TNR', 0, 0, 'TNR'); addMapping('TNR', 1, 0, 'TNR-B'); addMapping('TNR', 0, 1, 'TNR-I'); addMapping('TNR', 1, 1, 'TNR-BI')
-
-GREEN = colors.Color(0, .39, .33)
-BASE = ParagraphStyle('b', fontName='TNR', fontSize=12, leading=16.5, alignment=TA_LEFT)
-JUST = ParagraphStyle('j', parent=BASE, alignment=TA_JUSTIFY)
-IND = ParagraphStyle('i', parent=BASE, leftIndent=14)
-IND2 = ParagraphStyle('i2', parent=BASE, leftIndent=28)
-SMALL = ParagraphStyle('s', parent=BASE, fontSize=10.5, leading=13)
-CEN = ParagraphStyle('c', parent=BASE, alignment=TA_CENTER)
-HEAD = ParagraphStyle('h', parent=BASE, fontName='TNR-B', fontSize=12.5, leading=17, spaceBefore=6, spaceAfter=3)
-SOL = ParagraphStyle('so', parent=BASE, fontSize=11.5, leading=15.5, alignment=TA_JUSTIFY)
+import figs                                         # noqa: E402
+from common import vn                               # noqa: E402
 
 SITE = 'https://lemonmath.com/vi/on-hk1/tphcm-2026/'
+INFO = {5: 35, 9: 90, 12: 90}
 
 
-def mk(t):
-    t = t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
-    t = t.replace('&lt;br/&gt;', '<br/>')
-    for tag in ('sub', 'sup', 'b', 'i'):
-        t = t.replace(f'&lt;{tag}&gt;', f'<{tag}>').replace(f'&lt;/{tag}&gt;', f'</{tag}>')
-    t = re.sub('([∈⊥ℝ∠⇔⇒])', r'<font name="DV" size="10.5">\1</font>', t)
-    return t
+def font_url():
+    with open(os.path.join(FOOTER, 'fonts', 'stix-two-math.woff2'), 'rb') as f:
+        return 'data:font/woff2;base64,' + base64.b64encode(f.read()).decode()
 
 
-def P(t, st=BASE):
-    return Paragraph(mk(t), st)
+CSS = '''
+@font-face { font-family: "Toan"; src: url("%s") format("woff2"); }
+@page { size: A4; margin: 11mm 15mm 13mm; }
+* { box-sizing: border-box; }
+html { font: 12pt/1.36 "Liberation Serif", "Times New Roman", serif; color: #000; }
+body { margin: 0; }
+math { font-family: "Toan", serif; font-size: 1em; }
+p { margin: 0; }
+p:has(mfrac) { padding-top: .9mm !important; padding-bottom: .9mm !important; }
+.c { text-align: center; } .s { font-size: 10.5pt; } .j { text-align: justify; } .i1 { padding-left: 5mm; }
+.head { display: grid; grid-template-columns: 5fr 7fr; text-align: center; line-height: 1.3; }
+.head u, .rule::after { text-decoration: none; }
+.rule::after { content: ""; display: block; width: 26mm; margin: .6mm auto 0; border-top: .7pt solid #000; }
+.box { display: inline-block; border: .8pt solid #000; padding: .6mm 7mm 1mm; margin: 1.2mm 0; font-weight: bold; }
+.title { text-align: center; margin: 2.5mm 0 3mm; line-height: 1.36; }
+.part { break-after: avoid; }
+.nb { white-space: nowrap; }
+.q { break-inside: avoid; margin: 0 0 2.2mm; }
+.opts { display: grid; column-gap: 4mm; padding-left: 5mm; }
+.fig { text-align: center; margin: 1mm 0; } .fig svg { display: inline-block; vertical-align: top; }
+.dots { color: #888; border-bottom: .8pt dotted #888; height: 7mm; }
+table { border-collapse: collapse; width: 100%%; }
+.num { width: auto; margin: 1mm auto; } .num td { border: .6pt solid #000; padding: .4mm 3mm; text-align: center; }
+.score td { border: .7pt solid #000; text-align: center; font-size: 10.5pt; line-height: 1.2; padding: .6mm 1mm; }
+/* đáp án – thang điểm */
+.key { border: .8pt solid #000; }
+.key th { border: .8pt solid #000; padding: .5mm 1mm; font-weight: bold; }
+.key thead { display: table-header-group; }
+.key tbody { break-inside: avoid; }
+.key tbody.long, .key tbody.long tr { break-inside: auto; }
+.key tbody.long td > div { break-inside: avoid; }
+.key tbody.long td.cau { vertical-align: top; padding-top: 3mm; }
+.key tr { break-inside: avoid; }
+.tight { font-size: 11.5pt; line-height: 1.27; }
+.tight .key td { padding-top: .6mm; padding-bottom: .6mm; } .tight .step { padding: 0; } .tight .title { margin: 1.5mm 0 2mm; }
+.key td { border-left: .8pt solid #000; border-right: .8pt solid #000; border-top: .7pt dashed #000; padding: 1mm 1.6mm; vertical-align: middle; }
+.key tbody > tr:first-child > td { border-top: .8pt solid #000; }
+.key td.cau { width: 21mm; text-align: center; border-top: .8pt solid #000; border-bottom: .8pt solid #000; padding: 1mm .6mm; }
+.key td.y { width: 10mm; text-align: center; padding: 1mm .4mm; }
+.key td.d { width: 14mm; text-align: center; font-style: italic; padding: 1mm .4mm; }
+.key td.cau i { display: block; }
+.key .step { padding: .25mm 0; }
+.key .with { display: grid; grid-template-columns: auto 1fr; column-gap: 4mm; align-items: center; }
+.key .with > svg { max-width: 62mm; max-height: 46mm; }
+.grid td { border: .7pt solid #000; text-align: center; padding: .4mm .5mm; }
+.grid { margin: 0 0 1.5mm; }
+.end { text-align: center; margin-top: 2.5mm; }
+'''
 
 
-class Fig(Flowable):
-    def __init__(self, d, align='center'):
-        super().__init__(); self.d = d; self.align = align
-        self.width, self.height = d.width, d.height
-
-    def wrap(self, aw, ah):
-        self.aw = aw
-        return aw, self.d.height + 4
-
-    def draw(self):
-        x = (self.aw - self.d.width) / 2 if self.align == 'center' else 14
-        renderPDF.draw(self.d, self.canv, x, 2)
+def H(t):
+    t = re.sub(r'(\d,\d{1,3}?)0+(?=[^\d]|$)', lambda m: m.group(1) if len(m.group(0).split(',')[1]) == 4 else m.group(0), t)   # ≈ 3,1780
+    left = [x for x in slashes(t) if not re.search(r'm/s|\d+/\d+/\d{4}', x)]
+    if left:
+        raise ValueError('còn phân số gạch chéo: %r trong %r' % (left, t[:120]))
+    return to_html(t)
 
 
-def qr_drawing(url, size=46):
-    w = QrCodeWidget(url); w.barLevel = 'M'
-    b = w.getBounds(); bw, bh = b[2] - b[0], b[3] - b[1]
-    d = Drawing(size, size, transform=[size / bw, 0, 0, size / bh, 0, 0]); d.add(w)
-    return d
+def P(t, cls=''):
+    return f'<p class="{cls}">{H(t)}</p>' if cls else f'<p>{H(t)}</p>'
+
+
+def svg_of(drawing):
+    """A ReportLab figure as inline SVG (letters as outlines, so no font is needed)."""
+    d = pymupdf.open(stream=renderPDF.drawToString(drawing), filetype='pdf')
+    ink = pymupdf.Rect()                              # only the drawn part: the drawings leave wide margins
+    for r in [x['rect'] for x in d[0].get_drawings()] + [pymupdf.Rect(b[:4]) for b in d[0].get_text('blocks')]:
+        ink |= pymupdf.Rect(r) + (-2, -2, 2, 2)
+    d[0].set_cropbox(ink & d[0].rect)
+    s = d[0].get_svg_image(text_as_path=True)
+    s = re.sub(r'<\?xml.*?\?>|<!DOCTYPE.*?>', '', s, flags=re.S).strip()
+    svg_of.n = getattr(svg_of, 'n', 0) + 1            # ids must differ between the figures of one page
+    s = re.sub(r'\b(id="|href="#|url\(#)', lambda m: m.group(1) + f'h{svg_of.n}_', s)
+    r = d[0].rect
+    return re.sub(r'<svg([^>]*?) width="[^"]*" height="[^"]*"', rf'<svg\1 width="{r.width:.1f}pt" height="{r.height:.1f}pt"', s, count=1)
+
+
+def fig(spec):
+    if spec[0] == 'table':
+        rows = [spec[1]['head'], spec[1]['row']]
+        return '<table class="num">' + ''.join('<tr>' + ''.join(f'<td>{H(c)}</td>' for c in r) + '</tr>' for r in rows) + '</table>'
+    return f'<div class="fig">{svg_of(figs.make(spec))}</div>'
 
 
 def two(n):
     return '%02d' % n
 
 
-def stat_table(spec):
-    data = [spec['head'], spec['row']]
-    cw = [88] + [ (440 - 88) / (len(spec['head']) - 1)] * (len(spec['head']) - 1)
-    t = Table([[P(c, ParagraphStyle('t', parent=BASE, fontSize=11, alignment=TA_CENTER)) for c in r] for r in data], colWidths=cw)
-    t.setStyle(TableStyle([('GRID', (0, 0), (-1, -1), .6, colors.black), ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
-                           ('TOPPADDING', (0, 0), (-1, -1), 2), ('BOTTOMPADDING', (0, 0), (-1, -1), 3)]))
-    return t
+def plain(t):
+    return re.sub(r'<[^>]+>', '', t)
 
 
-def fig_flow(spec):
-    if spec[0] == 'table':
-        return stat_table(spec[1])
-    return Fig(figs.make(spec))
+def options(opts):
+    L = max(len(plain(o)) for o in opts)
+    cols = 4 if L <= 17 else 2 if L <= 40 else 1
+    return f'<div class="opts" style="grid-template-columns:repeat({cols},1fr)">' + ''.join(
+        f'<p><b>{l}.</b> {H(o)}</p>' for l, o in zip('ABCD', opts)) + '</div>'
 
 
-def options(opts, letters='ABCD'):
-    L = max(len(o) for o in opts)
-    cells = [P(f'<b>{l}.</b> {o}') for l, o in zip(letters, opts)]
-    if L <= 17:
-        rows, cw = [cells], [118] * 4
-    elif L <= 40:
-        rows, cw = [cells[:2], cells[2:]], [236, 236]
-    else:
-        rows, cw = [[c] for c in cells], [472]
-    t = Table(rows, colWidths=cw, hAlign='LEFT')
-    t.setStyle(TableStyle([('LEFTPADDING', (0, 0), (-1, -1), 12), ('TOPPADDING', (0, 0), (-1, -1), 0), ('BOTTOMPADDING', (0, 0), (-1, -1), 1)]))
-    return t
-
-
-INFO = {5: (35, 'LỚP 5'), 9: (90, 'LỚP 9'), 12: (90, 'LỚP 12')}
-
-
+# ---- đề ----
 def header(p, pages):
-    g = p['grade']; minutes, cls = INFO[g]
-    left = [P('<b>LEMONMATH</b>', CEN), P('Theo cấu trúc đề chung TP.HCM', ParagraphStyle('x', parent=CEN, fontSize=10.5)), Spacer(1, 4)]
-    box = Table([[P(f'<b>ĐỀ ÔN TẬP {two(p["no"])}</b>', CEN)]], colWidths=[150])
-    box.setStyle(TableStyle([('BOX', (0, 0), (-1, -1), .9, colors.black), ('TOPPADDING', (0, 0), (-1, -1), 2), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
-    left += [box, Spacer(1, 3), P(f'<i>(Đề kiểm tra có {two(pages)} trang)</i>', ParagraphStyle('x', parent=CEN, fontSize=10.5))]
-    right = [P('<b>KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ I</b>', CEN), P('<b>NĂM HỌC 2026 – 2027</b>', CEN), P(f'<b>Môn: TOÁN – {cls}</b>', CEN),
-             P('Ngày làm bài: …… / …… / …………', CEN), P(f'<b>Thời gian làm bài: {minutes} phút</b>', CEN),
-             P('<i>(Không kể thời gian phát đề)</i>', ParagraphStyle('x', parent=CEN, fontSize=10.5))]
+    g = p['grade']
+    left = ('<p class="rule"><b>LEMONMATH</b></p><p class="s">Theo cấu trúc đề chung TP.HCM</p>'
+            f'<span class="box">ĐỀ ÔN TẬP {two(p["no"])}</span><p class="s"><i>(Đề kiểm tra có {two(pages)} trang)</i></p>')
+    right = (f'<p><b>KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ I</b></p><p><b>NĂM HỌC 2026 – 2027</b></p><p><b>Môn: TOÁN – LỚP {g}</b></p>'
+             f'<p>Ngày làm bài: …… / …… / …………</p><p><b>Thời gian làm bài: {INFO[g]} phút</b></p><p class="s"><i>(Không kể thời gian phát đề)</i></p>')
     if g == 12:
-        code = Table([[P(f'<b>Mã đề: {p["code"]}</b>', CEN)]], colWidths=[110], hAlign='CENTER')
-        code.setStyle(TableStyle([('BOX', (0, 0), (-1, -1), .9, colors.black), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
-        right += [Spacer(1, 3), code]
-    t = Table([[left, right]], colWidths=[200, 280])
-    t.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LEFTPADDING', (0, 0), (-1, -1), 0)]))
-    out = [t, Spacer(1, 8)]
+        right += f'<span class="box">Mã đề: {p["code"]}</span>'
+    out = f'<div class="head"><div>{left}</div><div>{right}</div></div>'
     if g == 5:
-        hs = ParagraphStyle('hs', parent=CEN, fontSize=10.5, leading=12)
-        sc = Table([[P('<b>Điểm</b>', hs), '', P('<b>Chữ ký và họ tên người chấm 1</b>', hs), P('<b>Chữ ký và họ tên người chấm 2</b>', hs), P('<b>SỐ PHÁCH</b><br/><i>(Ban phách ghi)</i>', hs)],
-                    [P('<i>Bằng số</i>', hs), P('<i>Bằng chữ</i>', hs), '', '', ''], ['', '', '', '', '']],
-                   colWidths=[66, 90, 104, 104, 106], rowHeights=[None, None, 52])
-        sc.setStyle(TableStyle([('GRID', (0, 0), (-1, -1), .7, colors.black), ('SPAN', (0, 0), (1, 0)), ('SPAN', (2, 0), (2, 1)), ('SPAN', (3, 0), (3, 1)), ('SPAN', (4, 0), (4, 1)),
-                                ('VALIGN', (0, 0), (-1, -1), 'MIDDLE')]))
-        out += [sc, Spacer(1, 4), P(f'<i>Bài kiểm tra gồm {pages} trang. Học sinh làm bài vào đề.</i>', CEN), Spacer(1, 4)]
-    return out
+        out += ('<table class="score" style="margin:3mm 0 1.5mm"><tr><td colspan="2"><b>Điểm</b></td><td rowspan="2"><b>Chữ ký và họ tên người chấm 1</b></td>'
+                '<td rowspan="2"><b>Chữ ký và họ tên người chấm 2</b></td><td rowspan="2"><b>SỐ PHÁCH</b><br><i>(Ban phách ghi)</i></td></tr>'
+                '<tr><td style="width:15%"><i>Bằng số</i></td><td style="width:19%"><i>Bằng chữ</i></td></tr>'
+                '<tr style="height:17mm"><td></td><td></td><td></td><td></td><td></td></tr></table>'
+                f'<p class="c"><i>Bài kiểm tra gồm {pages} trang. Học sinh làm bài vào đề.</i></p>')
+    return out + '<div style="height:3mm"></div>'
 
 
-def dots(n):
-    return [P('.' * 150, ParagraphStyle('d', parent=BASE, fontSize=11, leading=19, textColor=colors.Color(.45, .45, .45))) for _ in range(n)]
+def question(q, i=None, extra=''):
+    lab = f'<b>Câu {i}.</b> ' if i else f"<b>{q['label']} ({mark(q['points'])} điểm).</b> "
+    return f'<div class="q"><p class="j">{lab}{H(q["text"])}</p>' + (fig(q['fig']) if q.get('fig') else '') + extra + '</div>'
 
 
-def paper_story(p, pages):
-    g = p['grade']; st = header(p, pages)
+def paper_html(p, pages):
+    g, out = p['grade'], [header(p, pages)]
     if g == 12:
         p1, p2, p3 = p['parts']
-        st.append(P('<b>PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.</b> Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.', JUST))
-        for i, q in enumerate(p1, 1):
-            blk = [P(f'<b>Câu {i}.</b> ' + q['text'], JUST)]
-            if q.get('fig'): blk.append(fig_flow(q['fig']))
-            blk.append(options(q['options']))
-            st.append(KeepTogether(blk + [Spacer(1, 3)]))
-        st.append(P('<b>PHẦN II. Câu trắc nghiệm đúng sai.</b> Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.', JUST))
-        for i, q in enumerate(p2, 1):
-            blk = [P(f'<b>Câu {i}.</b> ' + q['text'], JUST)]
-            if q.get('fig'): blk.append(fig_flow(q['fig']))
-            blk += [P(x, IND) for x in q['statements']]
-            st.append(KeepTogether(blk + [Spacer(1, 3)]))
-        st.append(P('<b>PHẦN III. Câu trắc nghiệm trả lời ngắn.</b> Thí sinh trả lời từ câu 1 đến câu 6.', JUST))
-        for i, q in enumerate(p3, 1):
-            blk = [P(f'<b>Câu {i}.</b> ' + q['text'], JUST)]
-            if q.get('fig'): blk.append(fig_flow(q['fig']))
-            st.append(KeepTogether(blk + [Spacer(1, 3)]))
+        out.append('<p class="j part"><b>PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.</b> Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.</p>')
+        out += [question(q, i, options(q['options'])) for i, q in enumerate(p1, 1)]
+        out.append('<p class="j part"><b>PHẦN II. Câu trắc nghiệm đúng sai.</b> Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.</p>')
+        out += [question(q, i, ''.join(P(x, 'i1') for x in q['statements'])) for i, q in enumerate(p2, 1)]
+        out.append('<p class="j part"><b>PHẦN III. Câu trắc nghiệm trả lời ngắn.</b> Thí sinh trả lời từ câu 1 đến câu 6.</p>')
+        out += [question(q, i) for i, q in enumerate(p3, 1)]
     elif g == 9:
-        for q in p['parts'][0]:
-            lab = f"<b>{q['label']} ({vn(q['points'], 1)} điểm).</b> "
-            blk = [P(lab + q['text'], JUST)]
-            if q.get('fig'): blk.append(fig_flow(q['fig']))
-            first = []
-            for prt in q['parts']:
-                if prt['q']: first.append(P(prt['q'], IND))
-            st.append(KeepTogether(blk + first + [Spacer(1, 5)]))
+        out += [question(q, extra=''.join(P(x['q'], 'i1') for x in q['parts'] if x['q'])) for q in p['parts'][0]]
     else:
         mcq, ess = p['parts']
-        st.append(P('<b>I. TRẮC NGHIỆM (3,0 điểm)</b>', BASE))
-        st.append(P('<i>Khoanh vào chữ cái đặt trước câu trả lời đúng.</i>', CEN))
-        for i, q in enumerate(mcq, 1):
-            blk = [P(f'<b>Câu {i}.</b> ' + q['text'], JUST)]
-            if q.get('fig'): blk.append(fig_flow(q['fig']))
-            blk.append(options(q['options']))
-            st.append(KeepTogether(blk + [Spacer(1, 4)]))
-        st.append(P('<b>II. TỰ LUẬN (7,0 điểm)</b>', BASE))
+        out.append('<p><b>I. TRẮC NGHIỆM (3,0 điểm)</b></p><p class="c"><i>Khoanh vào chữ cái đặt trước câu trả lời đúng.</i></p>')
+        out += [question(q, i, options(q['options'])) for i, q in enumerate(mcq, 1)]
+        out.append('<p class="part"><b>II. TỰ LUẬN (7,0 điểm)</b></p>')
         lines = {'Câu 7': 5, 'Câu 8': 4, 'Câu 9': 7, 'Câu 10': 7, 'Câu 11': 7, 'Câu 12': 3}
-        for q in ess:
-            lab = f"<b>{q['label']} ({vn(q['points'], 1)} điểm).</b> "
-            blk = [P(lab + q['text'], JUST)]
-            if q.get('fig'): blk.append(fig_flow(q['fig']))
-            for prt in q['parts']:
-                if prt['q']: blk.append(P(prt['q'], IND))
-            st.append(KeepTogether(blk + dots(lines[q['label']]) + [Spacer(1, 4)]))
-    st += [Spacer(1, 8), P('<b>------ HẾT ------</b>', CEN),
-           P('<i>Đề ôn tập do Lemonmath biên soạn theo cấu trúc đề chung của Sở GD&amp;ĐT TP.HCM (công bố tháng 12/2026). Đây không phải đề chính thức.</i>'.replace('&amp;', '&'),
-             ParagraphStyle('n', parent=CEN, fontSize=10, leading=12))]
-    return st
+        out += [question(q, extra=''.join(P(x['q'], 'i1') for x in q['parts'] if x['q']) + '<div class="dots"></div>' * lines[q['label']]) for q in ess]
+    out.append('<p class="end"><b>------ HẾT ------</b></p>')
+    return ''.join(out)
 
 
-def solution_story(p):
-    g = p['grade']; st = []
-    code = f' · MÃ {p["code"]}' if p['code'] else ''
-    st.append(P(f'<b>TOÁN {g} · HƯỚNG DẪN GIẢI · ĐỀ ÔN TẬP {two(p["no"])}{code}</b>', ParagraphStyle('t', parent=CEN, fontSize=13.5, leading=18, textColor=GREEN)))
-    st.append(P('<i>Đề ôn theo cấu trúc đề chung TP.HCM ngày 22/12/2026 · Lemonmath biên soạn, không phải đề chính thức của Sở. '
-                'Mọi đáp số đã được máy tính lại độc lập; nếu em thấy chỗ nào chưa ổn, hãy báo cho Lemonmath theo số đề và số câu nhé.</i>',
-                ParagraphStyle('n', parent=CEN, fontSize=10, leading=12.5)))
-    st.append(Spacer(1, 6))
+# ---- đáp án – thang điểm ----
+def steps(text):
+    """The solution as short lines, one step each, the way the marking guide sets them."""
+    text = text.replace('<b>Bài giải.</b><br/>', '')
+    lines = []
+    for block in text.split('<br/>'):
+        for s in re.split(r'(?<=[.;])(?<!c\.c\.c)\s+(?=[A-ZĐÂĂÊÔƠƯÁÀẢÃẠÉÍÓÚÝ(√∠]|[xyfPSVRnℓ][′₁-₃²]?\s?[=(≈′])', block.strip()):
+            s = s.strip()
+            if not s:
+                continue
+            if s.count('⇔') >= 3:                       # a chain of equivalences: one per line
+                first, *rest = re.split(r'\s*(?=⇔)', s)
+                cur = first
+                for piece in rest:
+                    if len(plain(cur)) + len(plain(piece)) > 58 or cur is not first:
+                        lines.append(cur)
+                        cur = piece
+                    else:
+                        cur += ' ' + piece
+                lines.append(cur)
+            elif lines and len(plain(lines[-1])) + len(plain(s)) < 52 and not s.startswith(('Vậy', 'Đáp số')):
+                lines[-1] += ' ' + s
+            else:
+                lines.append(s)
+    return lines
+
+
+def mark(x):
+    """0,25 · 0,5 · 1,0"""
+    s = ('%.2f' % float(x)).replace('.', ',')
+    return s[:-1] if s.endswith('0') else s
+
+
+def body(sol, drawing=None, lead=''):
+    lead = f'<b>{lead}.</b> ' if lead else ''
+    text = '<div>' + ''.join(f'<p class="step">{lead if not i else ""}{H(s)}</p>' for i, s in enumerate(steps(sol))) + '</div>'
+    return f'<div class="with">{svg_of(drawing)}<div>{text}</div></div>' if drawing else text
+
+
+def group(name, points, rows, long=False, note=''):
+    """One Câu: rows = [(ý, html, điểm)]."""
+    n = len(rows)
+    out = []
+    for i, (y, h, d) in enumerate(rows):
+        first = f'<td class="cau" rowspan="{n}"><div><b>{name}</b><i>{points} điểm</i>{note}</div></td>' if not i else ''
+        tall = ' style="height:37mm"' if note and not i else ''          # the note must fit beside the first ý if the page ends there
+        out.append(f'<tr{tall}>{first}<td class="y">{y}</td><td>{h}</td><td class="d">{d}</td></tr>')
+    return f'<tbody{" class=long" if long else ""}>' + ''.join(out) + '</tbody>'
+
+
+def missing_answer(prt):
+    """The answer, when the solution text does not already end on it."""
+    numbers = lambda t: re.findall(r'\d+(?:,\d+)?', plain(t).replace('\u00a0', ''))
+    return '' if set(numbers(prt['a'])) <= set(numbers(prt['sol'])) else prt['a']
+
+
+COUNT_NOTE = '<p class="s" style="margin-top:1.5mm;line-height:1.2">Số ý đúng<br>1 ý: 0,1<br>2 ý: 0,25<br>3 ý: 0,5<br>4 ý: 1,0</p>'     # câu đúng sai, lớp 12
+
+
+def key_page(name, subject, note, groups):
+    """The whole marking guide: two-column head, name, one table, HẾT."""
+    return ('<div class="head"><div><p class="rule"><b>LEMONMATH</b></p></div><div><p><b>KIỂM TRA ĐỊNH KỲ CUỐI HỌC KỲ I</b></p>'
+            '<p class="rule"><b>NĂM HỌC 2026 – 2027</b></p></div></div>'
+            f'<div class="title"><p><b>ĐÁP ÁN – THANG ĐIỂM {name}</b></p><p>Môn: <b>{subject}</b></p><p>{note}</p></div>'
+            '<table class="key"><thead><tr><th>Câu</th><th>Ý</th><th>Đáp án</th><th>Điểm</th></tr></thead>'
+            + ''.join(groups) + '</table><p class="end"><b>--------- HẾT ---------</b></p>')
+
+
+def key_html(p):
+    g = p['grade']
+    code = f' · MÃ ĐỀ {p["code"]}' if p['code'] else ''
+    t = []
     if g == 12:
         p1, p2, p3 = p['parts']
-        st.append(P('<b>BẢNG ĐÁP ÁN</b>', HEAD))
-        r1 = [['Câu'] + [str(i) for i in range(1, 13)], ['Đáp án'] + [q['answer'] for q in p1]]
-        r2 = [['Phần II'] + [f'Câu {i}' for i in range(1, 5)], ['Đáp án'] + [' – '.join(q['answer']) for q in p2]]
-        r3 = [['Phần III'] + [f'Câu {i}' for i in range(1, 7)], ['Đáp số'] + [q['answer'] for q in p3]]
-        for rows, cw in [(r1, [56] + [34.5] * 12), (r2, [56] + [104] * 4), (r3, [56] + [69.3] * 6)]:
-            t = Table([[P(c, ParagraphStyle('t', parent=BASE, fontSize=11, alignment=TA_CENTER)) for c in r] for r in rows], colWidths=cw)
-            t.setStyle(TableStyle([('GRID', (0, 0), (-1, -1), .6, colors.black), ('BACKGROUND', (0, 0), (-1, 0), colors.Color(.92, .96, .93))]))
-            st += [t, Spacer(1, 5)]
-        st.append(P('<i>Cách tính điểm: Phần I mỗi câu đúng 0,25 điểm. Phần II mỗi câu: đúng 1 ý được 0,1 điểm; 2 ý 0,25 điểm; 3 ý 0,5 điểm; cả 4 ý 1 điểm. Phần III mỗi câu đúng 0,5 điểm.</i>', SMALL))
-        st.append(P('<b>PHẦN I</b>', HEAD))
-        for i, q in enumerate(p1, 1):
-            st.append(P(f'<b>Câu {i}. {q["answer"]}.</b> ' + q['solution'], SOL))
-        st.append(P('<b>PHẦN II</b>', HEAD))
-        for i, q in enumerate(p2, 1):
-            st.append(P(f'<b>Câu {i}. {" – ".join(q["answer"])}.</b> ' + q['solution'], SOL))
-        st.append(P('<b>PHẦN III</b>', HEAD))
-        for i, q in enumerate(p3, 1):
-            st.append(P(f'<b>Câu {i}. Đáp số: {q["answer"]}.</b> ' + q['solution'], SOL))
-    elif g == 9:
-        for q in p['parts'][0]:
-            st.append(P(f"<b>{q['label']} ({vn(q['points'], 1)} điểm)</b>", HEAD))
-            if q.get('solfig'):
-                st.append(Fig(figs.make(q['solfig'])))
-            for prt in q['parts']:
-                head = (prt['q'].split(')')[0] + ') ') if prt['q'][:2] in ('a)', 'b)', 'c)') else ''
-                if q['label'] == 'Câu 1':
-                    head = 'a) ' if prt is q['parts'][0] else 'b) '
-                st.append(P(f'<b>{head}</b>' + prt['sol'] + f' <i>({vn(prt["points"], 2)} điểm)</i>'.replace(',00 ', ' ').replace(',50 ', ',5 '), SOL))
-                st.append(P(f'<b>Đáp số:</b> {prt["a"]}', ParagraphStyle('a', parent=SOL, leftIndent=14)))
+        t.append(group('Phần I', '3,0', [(str(i), body(q['solution'], lead=q['answer']), '0,25') for i, q in enumerate(p1, 1)], True))
+        t.append(group('Phần II', '4,0', [(str(i), body('<br/>'.join(re.split(r'(?<=[.;])\s+(?=[a-d]\) )', q['solution'])), lead=' – '.join(q['answer'])), '1,0') for i, q in enumerate(p2, 1)], True, COUNT_NOTE))
+        t.append(group('Phần III', '3,0', [(str(i), body(q['solution'], lead=q['answer']), '0,5') for i, q in enumerate(p3, 1)], True))
     else:
-        mcq, ess = p['parts']
-        st.append(P('<b>I. TRẮC NGHIỆM</b> (mỗi câu đúng 0,5 điểm)', HEAD))
-        t = Table([[P(c, ParagraphStyle('t', parent=BASE, alignment=TA_CENTER)) for c in r] for r in
-                   [['Câu'] + [str(i) for i in range(1, 7)], ['Đáp án'] + [q['answer'] for q in mcq]]], colWidths=[70] + [60] * 6)
-        t.setStyle(TableStyle([('GRID', (0, 0), (-1, -1), .6, colors.black), ('BACKGROUND', (0, 0), (-1, 0), colors.Color(.92, .96, .93))]))
-        st += [t, Spacer(1, 4)]
-        for i, q in enumerate(mcq, 1):
-            st.append(P(f'<b>Câu {i}. {q["answer"]}.</b> ' + q['solution'], SOL))
-        st.append(P('<b>II. TỰ LUẬN</b>', HEAD))
+        ess = p['parts'][-1]
+        if g == 5:
+            t.append(group('Trắc nghiệm', '3,0', [(str(i), body(q['solution'], lead=q['answer']), '0,5') for i, q in enumerate(p['parts'][0], 1)]))
         for q in ess:
-            st.append(P(f"<b>{q['label']} ({vn(q['points'], 1)} điểm)</b>", ParagraphStyle('h2', parent=SOL, fontName='TNR-B', spaceBefore=4)))
-            for prt in q['parts']:
-                head = (prt['q'].split(')')[0] + ') ') if prt['q'][:2] in ('a)', 'b)') else ''
-                st.append(P(f'<b>{head}</b>' + prt['sol'] + f' <i>({vn(prt["points"], 2)} điểm)</i>'.replace(',00 ', ' ').replace(',50 ', ',5 '), SOL))
-    st += [Spacer(1, 8), P('<i>Chúc em làm bài thật tự tin. Làm sai một câu không sao cả: đọc lại lời giải, tự làm lại câu đó vào hôm sau, em sẽ nhớ lâu hơn.</i>',
-                            ParagraphStyle('e', parent=CEN, fontSize=10.5, textColor=GREEN))]
-    return st
+            rows = []
+            for k, prt in enumerate(q['parts']):
+                y = prt['q'][:2] if re.match(r'[a-d]\)', prt['q']) else 'ab'[k] + ')' if len(q['parts']) > 1 else ''
+                drawing = figs.make(q['solfig']) if q.get('solfig') and not k else None
+                more = missing_answer(prt)
+                rows.append((y, body(prt['sol'] + (f'<br/>Đáp số: {more}.' if more else ''), drawing), mark(prt['points'])))
+            t.append(group(q['label'], mark(q['points']), rows))
+    return key_page(f'ĐỀ ÔN TẬP {two(p["no"])}{code}', f'TOÁN – LỚP {g}', 'Theo cấu trúc đề chung TP.HCM', t)
 
 
-def build(story_fn, p, path, kind):
-    g = p['grade']; url = SITE + f'{g}/'
-    title = f'Toán {g} · Đề ôn tập TP.HCM {two(p["no"])}' + (' · Hướng dẫn giải' if kind == 'giai' else '') + ' · Lemonmath'
-    qr = qr_drawing(url)
-    counter = {}
+# ---- in ----
+class Printer:
+    def __init__(self):
+        from playwright.sync_api import sync_playwright
+        self.pw = sync_playwright().start()
+        self.browser = self.pw.chromium.launch(executable_path=os.environ.get('CHROME', '/usr/bin/google-chrome'))
+        self.page = self.browser.new_page()
+        self.css = CSS % font_url() + TOAN_CSS
 
-    def footer(canv, doc):
-        canv.saveState()
-        n = doc.page
-        canv.setStrokeColor(colors.Color(.6, .7, .65)); canv.setLineWidth(.5)
-        canv.line(18 * mm, 21 * mm, 192 * mm, 21 * mm)
-        renderPDF.draw(qr, canv, 18 * mm, 4.5 * mm)
-        canv.setFont('TNR-B', 10); canv.setFillColor(GREEN)
-        canv.drawString(36 * mm, 14 * mm, f'Lemonmath.com   |   Toán {g} · Đề ôn tập TP.HCM {two(p["no"])}' + (' · Lời giải' if kind == 'giai' else ''))
-        canv.setFont('TNR', 9); canv.setFillColor(colors.Color(.25, .35, .32))
-        canv.drawString(36 * mm, 9.5 * mm, url)
-        canv.setFont('TNR-I', 8.5)
-        canv.drawString(36 * mm, 5.5 * mm, 'Đề ôn tập do Lemonmath biên soạn, không phải đề chính thức của Sở GD&ĐT.')
-        canv.setFillColor(colors.black); canv.setFont('TNR', 10)
-        tot = counter.get('total', '?')
-        canv.drawRightString(192 * mm, 9.5 * mm, f'Trang {n}/{tot}' + (f' – Mã đề {p["code"]}' if p['code'] and kind == 'de' else ''))
-        canv.restoreState()
+    def pdf(self, title, html, cls=''):
+        self.page.set_content(f'<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>{title}</title><style>{self.css}</style></head><body class="{cls}">{html}</body></html>')
+        self.page.evaluate('() => document.fonts.ready')
+        self.page.evaluate(SCRIPT)
+        return self.page.pdf(prefer_css_page_size=True, print_background=True)
 
-    def make(pages):
-        buf = io.BytesIO()
-        doc = BaseDocTemplate(buf, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=14 * mm, bottomMargin=25 * mm,
-                              title=title, author='Lemonmath', subject='Đề ôn tập kiểm tra cuối học kì I', creator='Lemonmath')
-        frame = Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='f')
-        doc.addPageTemplates([PageTemplate(id='p', frames=[frame], onPage=footer)])
-        story = story_fn(p, pages) if kind == 'de' else story_fn(p)
-        doc.build(story)
-        return buf, doc.page
+    def key(self, title, html):
+        """A marking guide; slightly tighter when that saves a sheet."""
+        count = lambda d: pymupdf.open(stream=d, filetype='pdf').page_count
+        data = self.pdf(title, html)
+        if count(data) > 1:
+            tight = self.pdf(title, html, 'tight')
+            data = tight if count(tight) < count(data) else data
+        return data
 
-    buf, n = make(4)
-    counter['total'] = n
-    buf, n2 = make(n)
-    if n2 != n:
-        counter['total'] = n2; buf, n2 = make(n2)
+    def close(self):
+        self.browser.close()
+        self.pw.stop()
+
+
+def build(printer, p, path, kind):
+    g = p['grade']
+    title = f'Toán {g} · Đề ôn tập TP.HCM {two(p["no"])}' + (' · Đáp án, thang điểm' if kind == 'giai' else '') + ' · Lemonmath'
+    if kind == 'giai':
+        data = printer.key(title, key_html(p))
+    else:
+        pages = 2
+        for _ in range(4):
+            data = printer.pdf(title, paper_html(p, pages))
+            n = pymupdf.open(stream=data, filetype='pdf').page_count
+            if n == pages:
+                break
+            pages = n
+    out, _ = stamp_pdf(data, SITE + f'{g}/', own=True)
     with open(path, 'wb') as fh:
-        fh.write(buf.getvalue())
-    return n2
+        fh.write(out)
+    return pymupdf.open(stream=out, filetype='pdf').page_count

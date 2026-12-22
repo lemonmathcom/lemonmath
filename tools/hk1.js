@@ -129,7 +129,7 @@ module.exports = async function buildReview(out, analytics, siteUrl = 'https://l
     const title = '10 đề luyện học kì I môn Toán lớp ' + grade;
     const rows = Array.from({length:10}, (_, i) => {
       const id = String(i+1).padStart(2,'0');
-      return `<li><a href="de-${id}.pdf">Đề ${id}${grade==='12'?' · 12'+id:''}</a><a href="giai-${id}.pdf" aria-label="Lời giải đề ${id}">Lời giải</a></li>`;
+      return `<li><a href="de-${id}.pdf">Đề ${id}${grade==='12'?' · 12'+id:''}</a><a href="giai-${id}.pdf" aria-label="Đáp án, thang điểm đề ${id}">Đáp án – thang điểm</a></li>`;
     }).join('');
     write(dir, `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} theo mẫu Hà Nội | Lemonmath</title>

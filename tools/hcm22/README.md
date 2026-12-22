@@ -9,7 +9,8 @@ Cấu trúc đề Sở công bố (dùng cho bộ đề ôn):
 
 ## 1. Bộ 10 đề ôn mỗi lớp (đã làm)
 
-- Mã nguồn: `src/` (Python 3 + ReportLab; kiểm đáp số cần SymPy). Đề sinh từ hạt giống cố định nên chạy lại ra đúng các file cũ.
+- Mã nguồn: `src/` (Python 3; in bằng Chrome qua playwright, hình vẽ bằng ReportLab, chân trang bằng PyMuPDF + qrcode + zxing-cpp; kiểm đáp số cần SymPy). Đề sinh từ hạt giống cố định nên chạy lại ra đúng nội dung cũ.
+- `render.py` (viết lại 23/12/2026): lời giải là **Đáp án – thang điểm** theo mẫu của Sở Hà Nội, kì thi vào 10 năm 2026 (bảng Câu · Ý · Đáp án · Điểm); công thức qua `tools/footer/toan_mathml.py`, phân số luôn có tử trên, mẫu dưới; gặp phân số gạch chéo thì dừng, báo lỗi. Điểm lấy từ chính đề (`points`).
 - Dựng lại PDF: `cd tools/hcm22/src && python3 build.py .. 12,9,5`
 - Kiểm đáp số: `python3 verify.py` (phải in "Không phát hiện lỗi."). Bộ kiểm đọc lại chính chữ in trong đề (phương trình, bất phương trình, căn thức, biểu thức, tọa độ…), chuyển sang SymPy và giải lại; câu khoảng đơn điệu thì xét dấu đạo hàm trên từng phương án; câu đúng sai tính lại từng ý.
 - Trang web: `page.js` (gọi từ `tools/hk1.js`) → /vi/on-hk1/tphcm-2026/ và /vi/on-hk1/tphcm-2026/<lớp>/.
