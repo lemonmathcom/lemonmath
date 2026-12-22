@@ -32,7 +32,7 @@ with sync_playwright() as p:
         for i, slug in enumerate(SLUGS, 1):
             page.goto(base + '/vi/tien-ich/' + slug + '/', wait_until='networkidle')
             page.wait_for_timeout(1500)
-            page.evaluate('(() => { const a = document.querySelector("#tl-app") || document.querySelector(".tl-head"); if (a) a.scrollIntoView({ behavior: 'instant' }); window.scrollBy({ top: -70, behavior: 'instant' }); })()')
+            page.evaluate('(() => { const a = document.querySelector("#tl-app") || document.querySelector(".tl-head"); if (a) a.scrollIntoView({ behavior: "instant" }); window.scrollBy({ top: -70, behavior: "instant" }); })()')
             page.wait_for_timeout(300)
             if page.evaluate('!!(document.querySelector("#tl-app") && document.querySelector("#tl-app").hidden)'):
                 errors.append('%s %s: tiện ích không hiện' % (dev, slug))
