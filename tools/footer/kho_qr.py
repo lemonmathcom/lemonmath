@@ -134,10 +134,24 @@ def snapshot(pdf_bytes, out_png):
     out.save(out_png)
 
 
-def to_pdf(docx_path):
-    """A Word file as PDF (LibreOffice): to count its pages, and to look at its footer in the trial report."""
-    out = tempfile.mkdtemp()
-    run(['soffice', '--headless', '--convert-to', 'pdf', '--outdir', out, docx_path], timeout=300)
+def to_pdf(docx_path, timeout=120):
+    """A Word file as PDF (LibreOffice): to count its pages, and to look at its footer in the trial report. Each call
+    has its own LibreOffice profile and is killed whole (soffice.bin too) when it runs too long: on 22/12/2026 one Word
+    file hung LibreOffice and the orphan soffice.bin held the shared profile, so every later call waited 5 minutes."""
+    import shutil
+    import signal
+    out, profile = tempfile.mkdtemp(), tempfile.mkdtemp()
+    p = subprocess.Popen(['soffice', '-env:UserInstallation=file://' + profile, '--headless', '--convert-to', 'pdf',
+                          '--outdir', out, docx_path], stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                         start_new_session=True)
+    try:
+        p.communicate(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        os.killpg(p.pid, signal.SIGKILL)
+        p.communicate()
+        raise RuntimeError('LibreOffice quá lâu')
+    finally:
+        shutil.rmtree(profile, ignore_errors=True)
     return (Path(out) / (Path(docx_path).stem + '.pdf')).read_bytes()
 
 
