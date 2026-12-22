@@ -10,6 +10,8 @@ description: "Explore events and probability (Grade 7) with four worked examples
 
 Box A has three red marbles and seven blue ones. Box B has two red marbles and three blue ones. If you want to draw a red marble, which box would you choose?
 
+To choose a box, you need to compare chances rather than just count red marbles. This guide introduces events and probability through simple, familiar games.
+
 ## Key ideas
 
 :::definition Random experiment
@@ -33,6 +35,8 @@ Always $0\le P(A)\le1$. A certain event has probability $1$ and an impossible ev
 ## Worked examples
 
 ### Example 1. Which colours could you draw?
+
+Use this to list everything that could happen in an experiment.
 
 :::example
 A bag has $4$ red balls, $3$ blue balls, $2$ yellow balls and $1$ white ball, all the same size. One ball is taken at random.
@@ -66,6 +70,8 @@ So the probability of a red ball is $\dfrac25$, the probability of a ball that i
 
 ### Example 2. Which box gives better odds of drawing red?
 
+Probability is about proportions, so compare ratios rather than raw counts.
+
 :::example
 Box $A$ has $3$ red and $7$ blue marbles. Box $B$ has $2$ red and $3$ blue marbles. One marble is taken at random from each box. From which box are you more likely to get a red marble? Why?
 
@@ -91,6 +97,8 @@ So you are more likely to get a red marble from box $B$, because $\dfrac25>\dfra
 :::
 
 ### Example 3. What can happen on a single roll?
+
+Deciding whether an event is certain, impossible or random helps you picture the result before calculating.
 
 :::example
 A fair six-sided die is rolled. Is each event below certain, impossible or random?
@@ -119,6 +127,8 @@ So a) certain; b) impossible; c) and d) random.
 :::
 
 ### Example 4. Counting favourable outcomes in a box of marbles
+
+Drawing marbles is a classic way to practise counting favourable outcomes carefully.
 
 :::example
 A box holds $12$ marbles of the same size: $5$ red, $4$ blue and $3$ yellow. One marble is taken at random. Find the probability of the event $A$: "A red marble is taken" and of the event $B$: "A blue marble is taken".

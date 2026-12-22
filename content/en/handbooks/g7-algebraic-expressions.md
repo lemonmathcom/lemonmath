@@ -10,6 +10,8 @@ description: "Explore algebraic expressions and polynomials in one variable with
 
 A box has a volume of $(x^3+6x^2+8x)$ cm³. It’s $x$ cm high and $(x+2)$ cm wide. How can you work backwards to find its length?
 
+Working backwards from a volume means knowing how to write, add, multiply and divide expressions with letters. This guide takes those steps one at a time, starting from the simplest algebraic expressions.
+
 ## Key ideas
 
 :::definition Algebraic expression
@@ -48,6 +50,8 @@ where $R=0$ or the degree of $R$ is less than the degree of $B$. If $R=0$ we say
 
 ### Example 1. Testing possible roots by substitution
 
+Use this when you want to check whether a number is a root, simply by substituting it.
+
 :::example
 Let $P(x)=x^3-2x^2+x-2$.
 
@@ -73,6 +77,8 @@ So $x=2$ is a root of $P(x)$; the numbers $0$ and $1$ are not roots.
 :::
 
 ### Example 2. Expanding products of polynomials
+
+When expanding products, writing terms in descending powers makes it much harder to lose one.
 
 :::example
 Work out:
@@ -105,6 +111,8 @@ So a) the result is $x^3-8$; b) the result is $2x^2+x-3$.
 
 ### Example 3. Dividing polynomials and checking the remainder
 
+Polynomial division looks a lot like the long division you already know, so set it out in columns and go step by step.
+
 :::example
 Work out the following divisions and write each result in the form $A=B\cdot Q+R$:
 
@@ -128,6 +136,8 @@ b) Step 1: $x^3\div x=x^2$; $x^2(x-1)=x^3-x^2$; $(x^3+x^2)-(x^3-x^2)=2x^2$; brin
 :::
 
 ### Example 4. Modelling a rectangular plot with one variable
+
+This type connects algebra with real life: from a description in words, you build an expression with a variable.
 
 :::example
 A rectangular plot of land is $4$ m longer than it is wide. Let the width be $x$ (m).

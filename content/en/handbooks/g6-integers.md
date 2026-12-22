@@ -10,6 +10,8 @@ description: "Explore integers and their operations with four worked examples an
 
 A freezer starts at 6 °C and cools by 4 °C every minute. When does the temperature first drop below zero, and where will it be after five minutes?
 
+Below zero, a thermometer needs negative numbers to tell the story, and that is where this chapter begins. This guide helps you get comfortable with integers, their operations, the rules for brackets and factors and multiples, so minus signs stop being confusing.
+
 ## Key ideas
 
 :::definition Negative integers, the set of integers
@@ -65,6 +67,8 @@ Let $a$, $b$ be integers with $b\ne0$. If there is an integer $q$ such that $a=b
 
 ### Example 1. Comparing signed numbers
 
+Use this when comparing or ordering integers, and keep a number line close at hand.
+
 :::example
 Write $>$ or $<$ in each box:
 
@@ -98,6 +102,8 @@ So a) $<$; b) $<$; c) $>$; d) $>$.
 :::
 
 ### Example 2. Removing brackets without losing a sign
+
+The rules for brackets are the easiest place to slip in this chapter, so slow down at each minus sign before a bracket.
 
 :::example
 Remove the brackets, then calculate:
@@ -134,6 +140,8 @@ So the results are $125$; $-130$; $-100$.
 
 ### Example 3. Finding factors and multiples on both sides of zero
 
+This type extends factors and multiples to negative numbers, so every number gains negative factors and multiples too.
+
 :::example
 a) Find all the factors of $-12$.
 
@@ -163,6 +171,8 @@ So the required multiples are $-18$; $-12$; $-6$; $0$; $6$; $12$.
 :::
 
 ### Example 4. Which number sets contain each integer?
+
+When a question asks which set a number belongs to, all you need is a clear picture of what each set contains.
 
 :::example
 Write $\in$ or $\notin$ in each box: $-4\ \square\ \mathbb{N}$; $\ -4\ \square\ \mathbb{Z}$; $\ 0\ \square\ \mathbb{Z}$; $\ 9\ \square\ \mathbb{Z}$.

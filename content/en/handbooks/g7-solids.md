@@ -10,6 +10,8 @@ description: "Explore cuboids, cubes and right prisms with four worked examples 
 
 You have 36 cubes, each with edges 1 cm long. How would you build a solid cuboid 3 cm high that uses all the cubes but needs as little wrapping paper as possible, with no overlap?
 
+Problems like this show that the same volume can be wrapped in very different amounts of paper. This guide helps you work out the surface area and volume of cuboids, cubes and right prisms.
+
 ## Key ideas
 
 :::definition Cuboid and cube
@@ -40,6 +42,8 @@ $$S_{lat}=P\cdot h,\qquad S_{tot}=S_{lat}+2B,\qquad V=B\cdot h.$$
 
 ### Example 1. Surface area and volume of a cuboid
 
+Use this with cuboids, and a quick sketch of the three dimensions stops you mixing up edges.
+
 :::example
 A cuboid has length $8$ cm, width $5$ cm and height $3$ cm. Find its volume and total surface area.
 
@@ -52,6 +56,8 @@ So the volume is $120\ \text{cm}^3$ and the total surface area is $158\ \text{cm
 :::
 
 ### Example 2. Finding a cube’s edge from its surface area
+
+Every edge of a cube is the same, so one measurement unlocks everything else.
 
 :::example
 A cube has total surface area $150\ \text{cm}^2$. Find its edge and its volume.
@@ -67,6 +73,8 @@ So the edge is $5$ cm long and the volume is $125\ \text{cm}^3$.
 
 ### Example 3. A prism with a right-angled triangle as its base
 
+With a triangular prism, first identify the base, then multiply by the height.
+
 :::example
 A right prism has a right-angled triangle as base, with legs $3$ cm and $4$ cm and hypotenuse $5$ cm, and its height is $10$ cm. Find its volume, lateral surface area and total surface area.
 
@@ -79,6 +87,8 @@ So $V=60\ \text{cm}^3$, $S_{lat}=120\ \text{cm}^2$ and $S_{tot}=132\ \text{cm}^2
 :::
 
 ### Example 4. A prism with a trapezium as its base
+
+A prism with a trapezium base follows the same idea: base area times height.
 
 :::example
 A right prism has a right-angled trapezium as base: the two parallel sides are $5$ cm and $8$ cm, the height of the trapezium is $4$ cm and the slanting side is $5$ cm. The prism is $7$ cm high. Find its volume and total surface area.

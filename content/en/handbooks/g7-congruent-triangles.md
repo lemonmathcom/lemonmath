@@ -10,6 +10,8 @@ description: "Explore congruent triangles with four worked examples and ten prac
 
 A kite has two pairs of equal adjacent sides. Why does the spar along its centre split the angle at the top into two equal angles?
 
+The answer lies in two congruent triangles hidden inside the kite. This guide moves from the angle sum of a triangle to the conditions for congruence, so you can build a complete geometric argument with confidence.
+
 ## Key ideas
 
 :::theorem Angle sum of a triangle
@@ -62,6 +64,8 @@ A point on the perpendicular bisector of a segment is equidistant from the two e
 
 ### Example 1. Using the angle sum to find an unknown
 
+Use this whenever you know two angles of a triangle and need the third.
+
 :::example
 Triangle $ABC$ has $\angle A=x^\circ$, $\angle B=(2x-10)^\circ$, $\angle C=(3x+10)^\circ$. Find $x$ and the three angles.
 
@@ -86,6 +90,8 @@ So $x=30$ and the three angles are $\angle A=30^\circ$, $\angle B=50^\circ$, $\a
 :::
 
 ### Example 2. Why the spar of a kite bisects an angle
+
+Here two triangles with three pairs of equal sides explain why the spar splits the angle evenly.
 
 :::example
 The frame of a kite is a convex quadrilateral $ABCD$ with $AB=AD=40$ cm and $CB=CD=65$ cm. Prove that $\angle ABC=\angle ADC$ and that the spar $AC$ bisects $\angle BAD$.
@@ -112,6 +118,8 @@ So $\angle ABC=\angle ADC$ and $AC$ bisects the angle $BAD$.
 :::
 
 ### Example 3. Building congruent triangles around a midpoint
+
+A midpoint gives you a pair of equal sides for free, which is often the start of a congruence proof.
 
 :::example
 In triangle $ABC$, $M$ is the midpoint of $BC$. On the extension of $MA$ beyond $M$, take a point $D$ with $MD=MA$.
@@ -144,6 +152,8 @@ So $\triangle MAB\equiv\triangle MDC$ and $AB\parallel CD$.
 :::
 
 ### Example 4. Comparing perpendicular distances to the arms of an angle
+
+Right-angled triangles have their own congruence conditions, which make many proofs shorter.
 
 :::example
 The point $M$ lies inside the angle $xOy$. Draw $MA\perp Ox$ at $A$ and $MB\perp Oy$ at $B$ so that $MA=MB$. Prove that $OA=OB$.

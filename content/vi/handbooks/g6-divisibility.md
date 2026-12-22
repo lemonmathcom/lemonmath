@@ -10,6 +10,8 @@ description: "Toán lớp 6 • Tính chia hết, số nguyên tố, ƯCLN và B
 
 Hai số nguyên tố có tổng bằng $31$. Bạn có thể tìm cả hai mà không cần thử lần lượt từng cặp không?
 
+Bài toán nhỏ này có một lối tắt rất đẹp, và lối tắt ấy nằm ngay trong tính chẵn lẻ của các số nguyên tố. Cẩm nang này đi qua dấu hiệu chia hết, số nguyên tố, ước chung và bội chung, những công cụ giúp bạn nghĩ gọn thay vì thử từng trường hợp.
+
 ## Kiến thức cần nhớ
 
 :::theorem Chia hết, ước và bội
@@ -56,6 +58,8 @@ Muốn tìm BCNN của hai hay nhiều số lớn hơn $1$, ta làm như sau:
 
 ### Dạng 1. Quan hệ chia hết và tính chất. Dấu hiệu chia hết
 
+Dấu hiệu chia hết giúp bạn trả lời nhanh mà không cần thực hiện phép chia, nhất là với những số lớn.
+
 :::example
 Trong các số $1827$; $5142$; $7305$; $2468$, số nào chia hết cho $3$? Số nào chia hết cho $9$?
 
@@ -73,6 +77,8 @@ $1827$: $1+8+2+7=18$, chia hết cho $3$ và $9$. $5142$: tổng $12$, chia hế
 :::
 
 ### Dạng 2. Số nguyên tố
+
+Bạn dùng dạng này khi cần nhận ra số nguyên tố hay phân tích một số ra thừa số nguyên tố.
 
 :::example
 Biết $100=2^2\cdot5^2$. Hãy viết tất cả các ước của $100$.
@@ -93,6 +99,8 @@ Vậy $100$ có $9$ ước là $1$; $2$; $4$; $5$; $10$; $20$; $25$; $50$; $100$
 :::
 
 ### Dạng 3. Ước chung. Ước chung lớn nhất
+
+Khi đề hỏi chia đều nhiều nhóm đồ vật thành phần bằng nhau, ước chung lớn nhất thường là chìa khóa.
 
 :::example
 Tìm $\text{ƯCLN}(36,60,84)$ rồi suy ra tập hợp các ước chung của ba số đó.
@@ -119,6 +127,8 @@ Vậy $\text{ƯC}(36,60,84)=\{1;2;3;4;6;12\}$.
 :::
 
 ### Dạng 4. Bội chung. Bội chung nhỏ nhất
+
+Bội chung nhỏ nhất xuất hiện khi hai việc lặp lại theo chu kì khác nhau và ta muốn biết lúc nào chúng trùng nhau.
 
 :::example
 Tìm $\text{BCNN}(10,12,15)$ rồi viết các bội chung của ba số đó nhỏ hơn $200$.

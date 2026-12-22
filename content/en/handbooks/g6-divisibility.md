@@ -10,6 +10,8 @@ description: "Explore divisibility, primes, HCF and LCM with four worked example
 
 How many ways can 36 pupils line up in equal rows? You need at least two rows, with at least two pupils in each. Try listing the possibilities in pairs.
 
+Listing the possibilities in pairs is really a hunt for factors, and that is exactly what this chapter is about. This guide covers divisibility rules, primes, common factors and common multiples, the tools that let you reason quickly instead of testing every case.
+
 ## Key ideas
 
 :::theorem Divisible, divisor and multiple
@@ -56,6 +58,8 @@ To find the LCM of two or more numbers greater than $1$:
 
 ### Example 1. Testing divisibility by 3 and 9
 
+Divisibility tests let you answer quickly without dividing, which really helps with large numbers.
+
 :::example
 Among $1827$; $5142$; $7305$; $2468$, which are divisible by $3$? Which are divisible by $9$?
 
@@ -73,6 +77,8 @@ $1827$: $1+8+2+7=18$, divisible by $3$ and $9$. $5142$: sum $12$, divisible by $
 :::
 
 ### Example 2. Finding every factor of 100
+
+Use this when you need to list every factor of a number without missing any.
 
 :::example
 Given $100=2^2\cdot5^2$, list all the factors of $100$.
@@ -93,6 +99,8 @@ So $100$ has $9$ factors: $1$; $2$; $4$; $5$; $10$; $20$; $25$; $50$; $100$.
 :::
 
 ### Example 3. Using the HCF to list common factors
+
+When a question asks you to split several groups into equal parts, the HCF is often the key.
 
 :::example
 Find $\text{HCF}(36,60,84)$, then the set of common factors of the three numbers.
@@ -119,6 +127,8 @@ So $\text{CF}(36,60,84)=\{1;2;3;4;6;12\}$.
 :::
 
 ### Example 4. Generating common multiples from the LCM
+
+The LCM comes up when two things repeat on different cycles and you want to know when they line up.
 
 :::example
 Find $\text{LCM}(10,12,15)$, then write the common multiples of the three numbers that are less than $200$.

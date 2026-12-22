@@ -10,6 +10,8 @@ description: "Explore decimals and percentages with four worked examples and ten
 
 A shop puts the price of a bicycle up by 10% and then takes 10% off. Would you pay the original price at the till?
 
+It sounds as though the price should return to where it started, yet the answer surprises many people. This guide covers calculating with decimals, rounding, estimating and percentages, so everyday questions like this one become clear.
+
 ## Key ideas
 
 :::definition The opposite of a decimal
@@ -44,6 +46,8 @@ $$a:\dfrac{m}{100}.$$
 
 ### Example 1. Ordering positive and negative decimals
 
+Use this whenever you compare or calculate with decimals, including negative ones.
+
 :::example
 Put these numbers in decreasing order: $2.1$; $-3.05$; $-3.5$; $0$; $-0.7$; $2.01$.
 
@@ -65,6 +69,8 @@ So in decreasing order the numbers are $2.1$; $2.01$; $0$; $-0.7$; $-3.05$; $-3.
 :::
 
 ### Example 2. Spotting a misplaced decimal point
+
+Rounding and estimating first lets you predict the answer, so a misplaced decimal point stands out straight away.
 
 :::example
 Nam works out $0.48\cdot51=244.8$. Use an estimate to check Nam's answer, then find the correct answer.
@@ -89,6 +95,8 @@ So Nam's answer is wrong; the correct answer is $24.48$.
 
 ### Example 3. Finding a percentage of a class
 
+This type appears in many everyday problems, when a question asks for a percentage of an amount.
+
 :::example
 Class 6A has $40$ students, and $45\%$ of them like football. How many students in the class like football?
 
@@ -107,6 +115,8 @@ So $18$ students in class 6A like football.
 :::
 
 ### Example 4. Converting between fractions and decimals
+
+Switching between fractions and decimals lets you choose whichever form makes the calculation easiest.
 
 :::example
 a) Write the fraction $\dfrac{-37}{100}$ as a decimal.

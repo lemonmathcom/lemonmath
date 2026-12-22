@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Số hữu tỉ. Học qua 4 ví dụ và tự t
 
 Trong ba ngày, một quầy nước lần lượt lãi $\dfrac34$ triệu, lỗ $\dfrac56$ triệu rồi lãi $\dfrac13$ triệu đồng. Cuối cùng chủ quầy lãi hay lỗ?
 
+Để trả lời, bạn chỉ cần cộng ba số hữu tỉ có dấu khác nhau. Cẩm nang này giúp bạn tính toán với số hữu tỉ thật chắc tay, từ phép cộng trừ đến lũy thừa và quy tắc chuyển vế.
+
 ## Kiến thức cần nhớ
 
 :::definition Số hữu tỉ
@@ -69,6 +71,8 @@ $$a+b=c\ \Rightarrow\ a=c-b,\qquad a-b=c\ \Rightarrow\ a=c+b.$$
 
 ### Dạng 1. Tập hợp các số hữu tỉ
 
+Bạn dùng dạng này khi cần nhận ra và so sánh số hữu tỉ, kể cả khi chúng mang dấu âm.
+
 :::example
 So sánh các cặp số hữu tỉ sau:
 
@@ -102,6 +106,8 @@ Vậy $-\dfrac58<-\dfrac35$; $-\dfrac37<-0{,}4$; $-\dfrac7{10}<\dfrac1{1000}$.
 
 ### Dạng 2. Cộng, trừ, nhân, chia số hữu tỉ
 
+Bốn phép tính với số hữu tỉ giống với phân số, chỉ cần thêm một chút cẩn thận với dấu.
+
 :::example
 Một quầy nước giải khát ghi sổ ba ngày liên tiếp (số liệu giả định): ngày thứ nhất lãi $\dfrac34$ triệu đồng, ngày thứ hai lỗ $\dfrac56$ triệu đồng, ngày thứ ba lãi $\dfrac13$ triệu đồng. Hỏi sau ba ngày quầy lãi hay lỗ bao nhiêu nghìn đồng?
 
@@ -125,6 +131,8 @@ Vậy sau ba ngày quầy lãi $250$ nghìn đồng.
 :::
 
 ### Dạng 3. Lũy thừa với số mũ tự nhiên của một số hữu tỉ
+
+Lũy thừa của số hữu tỉ có những quy tắc riêng, và dấu của cơ số quyết định dấu của kết quả.
 
 :::example
 Tìm số hữu tỉ $x$ (hoặc số tự nhiên $n$) biết:
@@ -154,6 +162,8 @@ c) Ta có $\left(-\dfrac23\right)^1=-\dfrac23$, $\left(-\dfrac23\right)^2=\dfrac
 :::
 
 ### Dạng 4. Thứ tự thực hiện các phép tính. Quy tắc chuyển vế
+
+Quy tắc chuyển vế giúp bạn tìm ẩn gọn hơn, miễn là nhớ đổi dấu số hạng khi chuyển sang vế kia.
 
 :::example
 Tìm $x$, biết:

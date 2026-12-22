@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Quan hệ giữa các yếu tố trong tam giác
 
 Minh muốn uốn hết $24$ cm dây thép thành một tam giác sao cho độ dài mỗi cạnh là một số nguyên tính theo xăng-ti-mét. Cạnh dài nhất có thể dài đến đâu?
 
+Bài toán sợi dây dẫn thẳng tới bất đẳng thức tam giác, một trong những quan hệ đẹp nhất của hình học. Cẩm nang này đi qua quan hệ giữa góc và cạnh, giữa ba cạnh và những đường đồng quy trong tam giác.
+
 ## Kiến thức cần nhớ
 
 :::theorem Quan hệ giữa góc và cạnh đối diện
@@ -58,6 +60,8 @@ Ba đường cao của một tam giác cùng đi qua một điểm. Điểm đó
 
 ### Dạng 1. Quan hệ giữa góc và cạnh đối diện trong một tam giác. Quan hệ giữa đường vuông góc và đường xiên
 
+Bạn dùng dạng này khi cần so sánh các cạnh hay các góc, vì góc lớn hơn luôn đối diện cạnh lớn hơn.
+
 :::example
 Giả sử ba bạn Lan, Mai, Hà đứng ở ba điểm $L$, $M$, $H$ trên sân, tạo thành tam giác $LMH$. Người đo thấy $\widehat{L}=50^\circ$, $\widehat{M}=75^\circ$, $\widehat{H}=55^\circ$. Hai bạn nào đứng xa nhau nhất? Hai bạn nào đứng gần nhau nhất?
 
@@ -81,6 +85,8 @@ Vậy Lan và Hà đứng xa nhau nhất, còn Mai và Hà đứng gần nhau nh
 
 ### Dạng 2. Quan hệ giữa ba cạnh của một tam giác
 
+Bất đẳng thức tam giác cho biết ba độ dài có ghép được thành tam giác hay không.
+
 :::example
 Bạn Minh có một sợi dây thép dài $24$ cm và muốn uốn thành một tam giác có độ dài ba cạnh đều là số nguyên cm. Cạnh dài nhất của tam giác đó có thể dài nhiều nhất bao nhiêu xăng-ti-mét?
 
@@ -102,6 +108,8 @@ Vậy cạnh dài nhất dài nhiều nhất là $11$ cm. (Nhận xét: cạnh l
 :::
 
 ### Dạng 3. Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác
+
+Ba đường trung tuyến hay ba đường phân giác luôn gặp nhau tại một điểm, và điểm ấy có những tính chất rất riêng.
 
 :::example
 Cho tam giác $ABC$ có $\widehat B=64^\circ$ và $\widehat C=56^\circ$. Các đường phân giác của góc $B$ và góc $C$ cắt nhau tại $I$.
@@ -137,6 +145,8 @@ Vậy $\widehat A=60^\circ$; $\widehat{IBC}=32^\circ$, $\widehat{ICB}=28^\circ$;
 :::
 
 ### Dạng 4. Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác
+
+Đường trung trực và đường cao cũng đồng quy, nên hình vẽ cẩn thận sẽ giúp bạn thấy điểm chung ấy.
 
 :::example
 Cho tam giác $ABC$ cân tại $A$, $M$ là trung điểm của $BC$. Chứng minh rằng trực tâm $H$ của tam giác $ABC$ nằm trên đường thẳng $AM$.

@@ -10,6 +10,8 @@ description: "Explore collecting and presenting data (Grade 7) with four worked 
 
 Six pupils report sleeping for 8, 9, 7.5, 30, 8 and 8.5 hours last night. Which entry would you question, and how would you check it before drawing a graph?
 
+Spotting the odd entry before you draw anything is one of the most useful habits in statistics. This guide moves from collecting and classifying data to reading pie charts and line graphs.
+
 ## Key ideas
 
 :::definition Qualitative and quantitative data
@@ -37,6 +39,8 @@ A **line graph** shows how a quantity changes over time. Each data value is a **
 
 ### Example 1. How pupils travel to school
 
+Use this when you want to show the parts of a whole, and a pie chart does that very clearly.
+
 :::example
 A pie chart shows how the $40$ pupils of Class 7A get to school. The four sectors are walking $10\%$, bicycle $30\%$, bus $20\%$ and motorbike $40\%$.
 
@@ -62,6 +66,8 @@ So a) $50\%$; b) $20$ pupils.
 :::
 
 ### Example 2. Tracking six months of water use
+
+A line graph shows how a quantity changes over time, so read both axes carefully.
 
 :::example
 The water used by a household in the first six months of the year is as follows:
@@ -96,6 +102,8 @@ c) The total amount of water is $12+14+13+18+20+19=96$ (m³). The mean per month
 
 ### Example 3. Distinguishing categories from measurements
 
+Before drawing any chart, separate categories from measurements.
+
 :::example
 Is each of the following qualitative or quantitative data?
 
@@ -123,6 +131,8 @@ So a) and d) are qualitative; b) and c) are quantitative.
 :::
 
 ### Example 4. Plotting temperatures throughout the day
+
+Reading a value off a graph means watching the scale closely, because one misread mark changes the answer.
 
 :::example
 Hà recorded the temperatures in her yard. Plot the points, join them in time order with straight lines, then read your graph.

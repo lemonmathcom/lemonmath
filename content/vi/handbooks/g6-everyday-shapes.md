@@ -10,6 +10,8 @@ description: "Toán lớp 6 • Hình phẳng trong thực tiễn: chu vi và di
 
 Ghép hai mặt bàn hình thang cân theo đáy lớn, bạn sẽ được hình gì? Thử hình dung đường viền mới khi đáy lớn dài $120$ cm và ba cạnh còn lại cùng dài $60$ cm.
 
+Chỉ cần hình dung một chút, bạn đã đi một bước vào thế giới của những hình quen thuộc quanh mình. Cẩm nang này nhắc lại đặc điểm của tam giác đều, hình vuông, lục giác đều và các tứ giác đặc biệt, rồi dẫn bạn tới cách tính chu vi và diện tích của chúng.
+
 ## Kiến thức cần nhớ
 
 :::definition Hình vuông
@@ -67,6 +69,8 @@ $$S=\dfrac{(a+b)\cdot h}{2}.$$
 
 ### Dạng 1. Hình tam giác đều. Hình vuông. Hình lục giác đều. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân
 
+Bạn dùng dạng này khi cần nhận ra một hình qua cạnh, góc và đường chéo của nó trước khi tính toán.
+
 :::example
 Cho hình chữ nhật $MNPQ$ có $MN=12$ cm, $NP=5$ cm và đường chéo $MP=13$ cm. Gọi $O$ là giao điểm của hai đường chéo. Tính $PQ$, $QM$, $NQ$ và $OM$.
 
@@ -92,6 +96,8 @@ Vậy $PQ=12$ cm, $QM=5$ cm, $NQ=13$ cm và $OM=6{,}5$ cm.
 
 ### Dạng 2. Chu vi và diện tích của một số tứ giác đã học
 
+Mỗi tứ giác có một công thức diện tích riêng, nên bạn nhớ xác định đúng tên hình rồi mới chọn công thức.
+
 :::example
 Một hình thang có hai đáy dài $7$ m và $13$ m, chiều cao $5$ m. Tính diện tích của hình thang.
 
@@ -113,6 +119,8 @@ Vậy hình thang có diện tích $50\ \text{m}^2$.
 
 ### Dạng 3. Cạnh và góc của tam giác đều
 
+Chỉ cần biết một cạnh của tam giác đều, bạn đã biết thêm khá nhiều điều về cả hình.
+
 :::example
 Cho tam giác đều $ABC$ có $AB=5$ cm.
 
@@ -131,6 +139,8 @@ Vậy $BC=CA=5$ cm; ba góc $A$, $B$, $C$ cùng bằng $60^\circ$.
 :::
 
 ### Dạng 4. Mảnh vườn hình chữ nhật
+
+Bài toán mảnh vườn nối hai đại lượng chu vi và diện tích, vốn rất dễ lẫn vào nhau nếu đọc đề vội.
 
 :::example
 Một mảnh vườn hình chữ nhật có chiều dài $12$ m, chiều rộng $8$ m. Tính chu vi và diện tích của mảnh vườn.

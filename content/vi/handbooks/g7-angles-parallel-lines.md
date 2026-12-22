@@ -10,6 +10,8 @@ description: "Toán lớp 7 • Góc và đường thẳng song song. Học qua 
 
 Một người thợ mộc đo được hai góc trong cùng phía bằng $110^\circ$ và $70^\circ$. Chừng ấy dữ kiện có đủ để kết luận hai mép bàn song song không?
 
+Câu trả lời nằm ở một dấu hiệu nhận biết hai đường thẳng song song mà bạn sẽ gặp trong cẩm nang này. Từ những cặp góc đặc biệt đến tiên đề Euclid và cách chứng minh một định lí, mỗi mục đều giúp bạn lập luận chặt hơn.
+
 ## Kiến thức cần nhớ
 
 :::definition Hai góc kề nhau, hai góc bù nhau, hai góc kề bù
@@ -53,6 +55,8 @@ Nếu một đường thẳng cắt hai đường thẳng song song thì:
 
 ### Dạng 1. Góc ở vị trí đặc biệt. Tia phân giác của một góc
 
+Bạn dùng dạng này khi gặp góc kề bù, góc đối đỉnh hay tia phân giác, những cặp góc có quan hệ rất rõ ràng.
+
 :::example
 Hai góc kề bù hơn kém nhau $40^\circ$. Tính số đo mỗi góc.
 
@@ -74,6 +78,8 @@ Vậy hai góc là $70^\circ$ và $110^\circ$.
 
 ### Dạng 2. Hai đường thẳng song song và dấu hiệu nhận biết. Tiên đề Euclid. Tính chất của hai đường thẳng song song
 
+Khi cần chứng minh hai đường thẳng song song, bạn tìm một cặp góc so le trong hoặc đồng vị bằng nhau.
+
 :::example
 Cho $a\parallel c$ và $b\parallel c$, với $a$, $b$, $c$ phân biệt. Giải thích vì sao $a\parallel b$.
 
@@ -93,6 +99,8 @@ Vậy $a$ và $b$ không cắt nhau, tức $a\parallel b$.
 :::
 
 ### Dạng 3. Định lí và chứng minh định lí
+
+Chứng minh định lí là lúc ta đi từ giả thiết đến kết luận bằng những lí lẽ đã biết, mỗi bước một lí do.
 
 :::example
 Hai đường thẳng $AB$ và $CD$ cắt nhau tại $O$. Chứng minh $\widehat{AOD}=\widehat{BOC}$.
@@ -121,6 +129,8 @@ Vậy $\widehat{AOD}=\widehat{BOC}$ (điều phải chứng minh).
 :::
 
 ### Dạng 4. Tính số đo góc kề bù
+
+Hai góc kề bù luôn có tổng bằng một góc bẹt, nên chỉ cần biết một góc là tìm ngay được góc còn lại.
 
 :::example
 Cho $\widehat{xOy}$ và $\widehat{yOz}$ là hai góc kề bù, $\widehat{xOy}=65^\circ$. Tính $\widehat{yOz}$.

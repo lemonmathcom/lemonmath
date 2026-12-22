@@ -10,6 +10,8 @@ description: "Explore proportions and proportional quantities with four worked e
 
 Twelve people expect to finish a job in 30 days. After ten days, half the team moves to another job. If everyone works at the same rate, how much longer will the rest need?
 
+The workers problem is an everyday example of inverse proportion. This guide moves from equal ratios to direct and inverse proportion, so you can tell when two quantities rise together or move in opposite directions.
+
 ## Key ideas
 
 :::definition Proportion
@@ -56,6 +58,8 @@ $$x_1y_1=x_2y_2=a\qquad\text{and}\qquad \frac{x_1}{x_2}=\frac{y_2}{y_1}.$$
 
 ### Example 1. Sharing a bonus according to days worked
 
+Use this when amounts are shared in proportion to known numbers.
+
 :::example
 A team has three workers who work for $6$ days, $8$ days and $10$ days respectively. The client gives the whole team a bonus of $12$ million đồng, shared in proportion to the number of days worked. How much bonus does each worker receive?
 
@@ -78,6 +82,8 @@ So the three workers receive $3$ million đồng, $4$ million đồng and $5$ mi
 
 ### Example 2. Finding three angles from their ratio
 
+Sharing angles by a ratio works just like sharing money, as long as you know the total.
+
 :::example
 The sizes of the three angles $A$, $B$, $C$ of triangle $ABC$ are in direct proportion to $2$, $3$, $4$. Find the size of each angle.
 
@@ -97,6 +103,8 @@ So $\angle A=40^\circ$, $\angle B=60^\circ$, $\angle C=80^\circ$.
 :::
 
 ### Example 3. Testing whether two ratios are equal
+
+The quickest test of whether two ratios are equal is to compare their cross products.
 
 :::example
 Can each of the following pairs of ratios form a proportion?
@@ -121,6 +129,8 @@ So the pairs in a) and c) form proportions, and the pair in b) does not.
 :::
 
 ### Example 4. Spotting direct and inverse proportion in tables
+
+A table of values shows direct and inverse proportion most clearly: look at the quotient or the product.
 
 :::example
 In each table below, are $x$ and $y$ in direct proportion, in inverse proportion, or neither? If so, find the constant of proportionality.

@@ -10,6 +10,8 @@ description: "Explore rational numbers with four worked examples and ten practic
 
 Adding nineteen fractions sounds like a lot of work. What changes when you write $\dfrac{1}{2\cdot3}$ as $\dfrac12-\dfrac13$ and do the same for the next few terms?
 
+That neat trick turns a long sum into a short one, and it is just one of the ways rational numbers can surprise you. This guide helps you calculate with them confidently, from addition and subtraction to powers and rearranging equations.
+
 ## Key ideas
 
 :::definition Rational number
@@ -69,6 +71,8 @@ $$a+b=c\ \Rightarrow\ a=c-b,\qquad a-b=c\ \Rightarrow\ a=c+b.$$
 
 ### Example 1. Comparing negative rational numbers
 
+Use this when comparing rational numbers, including negative ones.
+
 :::example
 Compare each pair of rational numbers:
 
@@ -102,6 +106,8 @@ So $-\dfrac58<-\dfrac35$; $-\dfrac37<-0.4$; $-\dfrac7{10}<\dfrac1{1000}$.
 
 ### Example 2. Balancing three days of profit and loss
 
+Profit and loss over several days is simply a sum of signed fractions.
+
 :::example
 A drinks stall keeps a record over three days in a row: on the first day it makes a profit of $\dfrac34$ million đồng, on the second day a loss of $\dfrac56$ million đồng, and on the third day a profit of $\dfrac13$ million đồng. After the three days, does the stall have a profit or a loss, and how many thousand đồng is it?
 
@@ -123,6 +129,8 @@ So after three days the stall has a profit of $250$ thousand đồng.
 :::
 
 ### Example 3. Finding a missing base or exponent
+
+Powers of rational numbers have their own rules, and the sign of the base decides the sign of the result.
 
 :::example
 Find the rational number $x$ (or the natural number $n$) such that:
@@ -152,6 +160,8 @@ c) We have $\left(-\dfrac23\right)^1=-\dfrac23$, $\left(-\dfrac23\right)^2=\dfra
 :::
 
 ### Example 4. Solving equations with fractions
+
+Rearranging an equation makes finding the unknown quicker, as long as each term changes sign when it moves across.
 
 :::example
 Find $x$ such that:

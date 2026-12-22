@@ -10,6 +10,8 @@ description: "Explore points, lines, rays, segments and angles with four worked 
 
 Three points lie on a straight line. If $AB=5$ cm and $BC=3$ cm, is there only one possible length for $AC$?
 
+That small puzzle depends on where the three points sit, an idea you will meet again and again in this chapter. From points, lines and rays to segments, midpoints and angles, each section below starts from pictures you can draw in a few seconds.
+
 ## Key ideas
 
 :::theorem Property
@@ -54,6 +56,8 @@ An **angle** is a figure made of two rays with the same endpoint. The common end
 
 ### Example 1. Counting lines through six points
 
+Reach for this whenever you need to count lines carefully, pair by pair, before reasoning about a diagram.
+
 :::example
 Six points are given, no three of which are collinear. Draw the lines through any two of the six points. How many lines are there in all?
 
@@ -75,6 +79,8 @@ So there are $15$ lines in all.
 
 ### Example 2. Splitting a segment at its midpoint
 
+This comes up when a question asks for a length or a midpoint, especially when three points lie on one line.
+
 :::example
 $I$ is the midpoint of segment $PQ$, with $PQ=9$ cm. Find $IP$ and $IQ$.
 
@@ -93,6 +99,8 @@ So $IP=IQ=4.5$ cm.
 :::
 
 ### Example 3. Classifying angles by size
+
+With any angle, start by reading its vertex and arms correctly; its size comes after that.
 
 :::example
 What kind of angle has each of these sizes: $60^\circ$; $150^\circ$; $90^\circ$; $179^\circ$; $15^\circ$; $180^\circ$?
@@ -117,6 +125,8 @@ So acute: $60^\circ$, $15^\circ$; right: $90^\circ$; obtuse: $150^\circ$, $179^\
 :::
 
 ### Example 4. Drawing all the lines through four points
+
+Counting lines is easy to get wrong in a hurry, so work through the pairs of points in a fixed order.
 
 :::example
 Four points $A$, $B$, $C$, $D$ are given, no three of which are collinear. Draw the lines through any two of the four points. How many lines are there? Name them.

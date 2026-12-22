@@ -10,6 +10,8 @@ description: "Explore angles and parallel lines with four worked examples and te
 
 A carpenter measures two interior angles on the same side of a line crossing opposite edges of a tabletop. They measure $110^\circ$ and $70^\circ$. Are the edges parallel?
 
+The answer rests on a test for parallel lines that you will meet in this guide. From special pairs of angles to Euclid's axiom and how to prove a theorem, each section helps you reason more carefully.
+
 ## Key ideas
 
 :::definition Adjacent, supplementary and adjacent supplementary angles
@@ -53,6 +55,8 @@ A **theorem** is a true statement that is deduced from facts already known to be
 
 ### Example 1. Finding two angles from their sum and difference
 
+Use this when two angles are linked by both their sum and their difference.
+
 :::example
 Two adjacent supplementary angles differ by $40^\circ$. Find each angle.
 
@@ -74,6 +78,8 @@ So the angles are $70^\circ$ and $110^\circ$.
 
 ### Example 2. Three lines and a parallelism test
 
+When you need to show two lines are parallel, look for a pair of equal alternate or corresponding angles.
+
 :::example
 $a\parallel c$ and $b\parallel c$, where $a$, $b$, $c$ are different lines. Explain why $a\parallel b$.
 
@@ -93,6 +99,8 @@ So $a$ and $b$ do not meet, that is $a\parallel b$.
 :::
 
 ### Example 3. Proving that vertically opposite angles are equal
+
+Proving a theorem means moving from what is given to what you want, with a reason for every step.
 
 :::example
 The lines $AB$ and $CD$ meet at $O$. Prove that $\angle AOD=\angle BOC$.
@@ -121,6 +129,8 @@ So $\angle AOD=\angle BOC$ (as required).
 :::
 
 ### Example 4. Finding the missing angle on a straight line
+
+Angles on a straight line always add up to a straight angle, so knowing one gives you the other straight away.
 
 :::example
 $\angle xOy$ and $\angle yOz$ are adjacent supplementary angles and $\angle xOy=65^\circ$. Find $\angle yOz$.
