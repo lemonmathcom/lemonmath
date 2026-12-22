@@ -11,9 +11,9 @@ minutes: 30
 - Apply polynomial division to problems about area and volume.
 :::
 
-A playground is a rectangle with area $(x^2+7x+10)$ m² and width $(x+2)$ m. How long is the playground? For one particular value this is easy: when $x=8$ the area is $130$ m², the width is $10$ m, so the length is $130\div10=13$ m. But what if $x$ is any number? We want an expression for the length that works for every $x$.
+A rectangular playground has an area of $(x^2+7x+10)$ m² and a width of $(x+2)$ m. How would you find its length? Try $x=8$. The area is then $130$ m² and the width is $10$ m, so the length is $130\div10=13$ m. If you don’t yet know the value of $x$, can you write an expression for the length that works for every suitable value of $x$?
 
-To get it, we have to divide one polynomial by the other, just as we divide $130$ by $10$ to find the length. In the last lesson you learnt to multiply polynomials, and division is the inverse of multiplication. The nice thing is that the layout for dividing polynomials is very like the way you learnt to divide whole numbers in primary school.
+You still divide the area by the width, just as you divided $130$ by $10$. This time both expressions are polynomials. In the last lesson you learnt to multiply polynomials. Now you’ll work backwards, following steps you may recognise from long division in primary school.
 
 ## Dividing a monomial by a monomial
 
@@ -200,11 +200,11 @@ After each division, multiply the quotient by the divisor and add the remainder.
 - $A=B\cdot Q+R$ with $R=0$ or degree of $R<$ degree of $B$; $R=0$ is an exact division.
 - Always check by multiplication: $B\cdot Q+R=A$.
 
-Polynomial division looks a lot like the long division you already know, as long as you set it out neatly in columns. Multiplying back afterwards is the surest way to know you got it right.
+When setting out polynomial division, line up terms of the same degree to make each subtraction easier. To check your answer, multiply the quotient by the divisor and add the remainder. Do you get back the polynomial you started with?
 
 ## Practice
 
-**A question to start with.** How do you combine the exponents when dividing powers with the same base?
+**A question to start with.** Can you recall what you do with the exponents when dividing powers with the same base?
 
 :::exercise
 Work out the following divisions:

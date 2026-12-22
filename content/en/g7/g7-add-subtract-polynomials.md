@@ -11,9 +11,9 @@ minutes: 30
 - Apply polynomial operations to problems about area, volume and cost.
 :::
 
-Mr Hùng's garden is a rectangle $10$ m wide and $15$ m long, so its area is $150$ m². He wants to enlarge it: $2$ m more on the width and $2$ m more on the length. By how many square metres does the area increase? What about a garden of different size: is there one way of working it out for every garden?
+Mr Hùng’s rectangular garden is $10$ m wide and $15$ m long, with an area of $150$ m². He plans to add $2$ m to the width and $2$ m to the length. How many extra square metres will he gain? Would the same method work for a garden with different starting dimensions?
 
-For these particular measurements the answer is easy: $12\cdot17-150=54$ (m²). But if we want a formula that works for every width, we need to write the area with a letter, then add, subtract and multiply expressions containing that letter. That is what this lesson is about, and it is the first step in "doing arithmetic with letters" just as you do with numbers.
+For Mr Hùng’s garden, subtract the original area from the new one to get $12\cdot17-150=54$ (m²). Now try using a letter for the original width. As you work out a formula for the extra area, you’ll see how to add, subtract and multiply expressions containing that letter.
 
 ## Adding and subtracting polynomials
 
@@ -26,7 +26,7 @@ Let $A=2x+3$ and $B=x+4$. To add them we combine terms of the same kind: $2x+x=3
 - To **subtract** a polynomial $B$ from a polynomial $A$, write $A-(B)$, remove the brackets by **changing the sign of every term of $B$**, then combine the like terms.
 :::
 
-**Why?** Subtraction is adding the opposite: $A-B=A+(-B)$, and the opposite of a polynomial $B$ is the polynomial with every term's sign changed. For example $-(x^2-3x)=-x^2+3x$. As for combining $2x+x=3x$, that is the distributive property: $2x+x=(2+1)x$.
+**Why?** Think back to subtracting a number by adding its opposite. Since $A-B=A+(-B)$, you subtract the polynomial $B$ by changing the sign of each of its terms and then adding. For example, $-(x^2-3x)=-x^2+3x$. And why can we write $2x+x=3x$? The distributive property gives us $2x+x=(2+1)x$.
 
 :::example Adding and subtracting two polynomials
 Let $A=3x^3-2x^2+x-5$ and $B=x^3+4x^2-3x+2$. Find $A+B$ and $A-B$.
@@ -184,11 +184,11 @@ So the expression equals $3x-6$, and equals $9$ when $x=5$.
 - $A(B+C)=AB+AC$; to multiply two polynomials, multiply each term by each term, then combine.
 - You can check a result by substituting a particular value of the variable, such as $x=1$ or $x=10$.
 
-Adding, subtracting and multiplying polynomials all come down to collecting like terms neatly. Arranging terms in descending powers before you start makes it much harder to lose one.
+Arrange the terms in descending powers of the variable so you can spot like terms more easily. After adding, subtracting or multiplying polynomials, collect those like terms to simplify your result.
 
 ## Practice
 
-**A question to start with.** Which terms have the same variable part?
+**A question to start with.** Before adding or subtracting, can you spot the terms with the same variable part?
 
 :::exercise
 Let $A=4x^2-3x+7$ and $B=x^2+5x-2$. Find $A+B$ and $A-B$.

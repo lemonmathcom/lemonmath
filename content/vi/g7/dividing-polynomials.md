@@ -11,9 +11,9 @@ minutes: 30
 - Vận dụng phép chia đa thức vào bài toán diện tích và thể tích.
 :::
 
-Một sân chơi hình chữ nhật có diện tích $(x^2+7x+10)$ m² và chiều rộng $(x+2)$ m. Chiều dài của sân là bao nhiêu? Với một giá trị cụ thể, việc này dễ: khi $x=8$ thì diện tích là $130$ m², chiều rộng là $10$ m, nên chiều dài là $130:10=13$ m. Nhưng nếu $x$ là một số bất kì thì sao? Ta muốn một biểu thức chiều dài dùng được cho mọi $x$.
+Một sân chơi hình chữ nhật có diện tích $(x^2+7x+10)$ m² và chiều rộng $(x+2)$ m. Bạn sẽ tìm chiều dài của sân bằng cách nào? Thử lấy $x=8$. Khi đó, diện tích là $130$ m² và chiều rộng là $10$ m, nên chiều dài là $130:10=13$ m. Nếu chưa biết giá trị của $x$, bạn có thể viết một biểu thức cho chiều dài ứng với mỗi giá trị thích hợp của $x$ không?
 
-Muốn thế, ta phải chia đa thức này cho đa thức kia, giống như ta chia $130$ cho $10$ để tìm chiều dài. Ở bài trước bạn đã học nhân đa thức, và phép chia chính là phép tính ngược lại của phép nhân. Điều thú vị là cách đặt tính chia đa thức rất giống cách chia số tự nhiên mà bạn đã học từ tiểu học.
+Ta vẫn lấy diện tích chia cho chiều rộng, hệt như khi chia $130$ cho $10$. Lần này, cả hai đều là đa thức. Bạn đã biết nhân đa thức ở bài trước, giờ ta thử làm ngược lại. Khi đặt tính, bạn sẽ nhận ra nhiều bước quen thuộc từ phép chia số tự nhiên ở tiểu học.
 
 ## Chia đơn thức cho đơn thức
 
@@ -200,11 +200,11 @@ Sau mỗi phép chia, hãy nhân thương với số chia rồi cộng số dư.
 - $A=B\cdot Q+R$ với $R=0$ hoặc bậc $R<$ bậc $B$; $R=0$ là phép chia hết.
 - Luôn kiểm tra bằng phép nhân: $B\cdot Q+R=A$.
 
-Phép chia đa thức trông giống phép chia số quen thuộc, chỉ cần bạn đặt tính ngay ngắn theo cột. Sau khi chia, nhân ngược lại để kiểm tra là cách tự tin nhất để biết mình đã làm đúng.
+Khi đặt tính chia đa thức, bạn hãy viết các hạng tử cùng bậc thẳng cột để dễ trừ ở từng bước. Cuối cùng, lấy thương nhân với số chia rồi cộng số dư. Bạn có thu lại đúng đa thức ban đầu không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi chia hai lũy thừa cùng cơ số, bạn làm gì với các số mũ?
+**Gợi ý cho bài đầu.** Bạn thử nhớ lại xem khi chia hai luỹ thừa cùng cơ số, ta làm gì với hai số mũ?
 
 :::exercise
 Thực hiện các phép chia sau:
