@@ -11,13 +11,13 @@ minutes: 25
 - Solve multi-step problems with fractions, such as discounts, savings and water use.
 :::
 
-A shop puts up a sign: "$\dfrac15$ off every item". Two customers ask two questions.
+A shop puts up a sign saying “$\dfrac15$ off every item”. Ms Mai and Mr Tuấn read the same sign, but each has a different question.
 
 Ms Mai asks: "This shirt costs $300$ thousand dong. How much do I save?"
 
 Mr Tuấn asks: "I have just paid $240$ thousand dong for these shoes after the discount. What did they cost before?"
 
-The two questions sound very alike, but they are two problems going in opposite directions. The first one knows the "whole" and asks for a part of it. The second one knows a part and asks for the "whole". Recognising which problem you are in is the most important thing in this lesson.
+Who already knows the original price? Ms Mai knows the price of the shirt and wants to find her saving. Mr Tuấn knows only what he paid after the discount and wants to work out the original price. In each case, are you looking for a part or the whole?
 
 ## Problem 1: finding a fraction of a given number
 
@@ -66,7 +66,7 @@ For Ms Mai: the saving is $\dfrac15$ of $300$ thousand dong, that is, $300\cdot\
 
 ## Problem 2: finding a number when a fraction of it is known
 
-Now the other way round. We know that $\dfrac35$ of a number is $24$; find the number.
+Now work backwards. If $\dfrac35$ of a number is $24$, how can you find the original number?
 
 Look at the strip again: $3$ parts make $24$, so $1$ part is $24:3=8$, and all $5$ parts make $5\cdot8=40$. The two steps "divide by $3$, then multiply by $5$" together are just multiplying by $\dfrac53$, that is, dividing by $\dfrac35$: $24:\dfrac35=24\cdot\dfrac53=40$.
 
@@ -87,7 +87,7 @@ A quick check: a part is always smaller than the whole (when the fraction is les
 
 ## Examples
 
-We start with problem 1, as pure calculation.
+Start with problem 1. You know the whole and want to find a part of it.
 
 :::example Finding a fraction of a number
 Work out:
@@ -107,7 +107,7 @@ $$\dfrac{3}{8}\cdot\dfrac{2}{3}=\dfrac{3\cdot2}{8\cdot3}=\dfrac{1}{4}.$$
 So a) $45$; b) $\dfrac{1}{4}$.
 :::
 
-Now applied to a class.
+In this classroom example, which number tells you how many pupils are in the whole class?
 
 :::example Boys and girls
 Class 6A has $40$ students, and boys make up $\dfrac38$ of the class. Find the number of boys and the number of girls in the class.
@@ -123,7 +123,7 @@ $$40-15=25\ (\text{students}).$$
 So class 6A has $15$ boys and $25$ girls.
 :::
 
-On to problem 2: knowing a part, find the whole.
+In problem 2, you know the value of a part. How can you work back to the whole?
 
 :::example Finding a number from a fraction of it
 Find the number, given that:
@@ -147,7 +147,7 @@ So a) $27$; b) $28$.
 **Remark.** In part b), the fraction $\dfrac54$ is greater than $1$, so the number ($28$) is smaller than $35$. The rule still works; only the feeling "the part is smaller than the whole" is reversed.
 :::
 
-Applied to reading a book.
+As you read the problem about the book, look for the fraction of the book that the given number of pages represents.
 
 :::example How many pages does the book have?
 An has read $\dfrac25$ of a book, which is $48$ pages. How many pages does the book have, and how many pages does An still have to read?
@@ -163,7 +163,7 @@ $$120-48=72\ (\text{pages}).$$
 So the book has $120$ pages and An still has $72$ pages to read.
 :::
 
-Finally, we go back to Mr Tuấn's question, this time set out in full.
+Let’s return to Mr Tuấn’s shoes. First find the fraction of the price he paid, then work out the original price.
 
 :::example The original price of the shoes
 A shop takes $\dfrac15$ off the marked price of every item. Mr Tuấn buys a pair of shoes and pays $240$ thousand dong. What is the marked price of the shoes?
@@ -208,14 +208,14 @@ So the marked price of the shoes is $300$ thousand dong.
 
 - $\dfrac{m}{n}$ of the number $b$ is $b\cdot\dfrac{m}{n}$ (know the whole, want a part: multiply).
 - If $\dfrac{m}{n}$ of a number is $a$, then the number is $a:\dfrac{m}{n}$ (know a part, want the whole: divide).
-- In multi-step problems, find which fraction of the whole the given number matches, often the "remaining part" $1-\dfrac{m}{n}$.
-- Check by taking the fraction of your answer and seeing whether you get the given number.
+- In a problem with several steps, ask which fraction of the whole the given number represents. It is often the fraction left over, $1-\dfrac{m}{n}$.
+- Once you have found the whole, take the given fraction of your answer. Do you get the number you started with?
 
 Ms Mai saves $60$ thousand dong, and Mr Tuấn's shoes originally cost $300$ thousand dong. Both questions use the fraction $\dfrac15$, but one multiplies and the other divides. Before each problem, pause for a second and ask: "Do I already know the whole?" If you need to revise multiplying and dividing fractions, see [Multiplying and dividing fractions](lesson:g6-multiply-divide-fractions).
 
 ## Practice
 
-**A question to start with.** To find two thirds, how many equal parts would you make?
+**A question to start with.** To find two thirds, how many equal parts should you divide the whole into first?
 
 :::exercise
 Work out:
@@ -230,7 +230,7 @@ c) $\dfrac{3}{4}$ of $\dfrac{2}{9}$.
 **What you need:** $\dfrac{m}{n}$ of $b$ is $b\cdot\dfrac{m}{n}$.
 
 **Steps:**
-1. Write the multiplication.
+1. Write the known amount multiplied by the fraction you want to find.
 2. Simplify, then calculate.
 
 ::solution

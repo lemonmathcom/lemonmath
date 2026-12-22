@@ -13,7 +13,7 @@ minutes: 30
 
 Bố của Lan muốn lắp một ô kính nhỏ trên cánh cửa. Ô kính hình chữ nhật dài $\dfrac34$ m, rộng $\dfrac23$ m. Hỏi diện tích ô kính là bao nhiêu mét vuông?
 
-Bạn biết diện tích hình chữ nhật bằng chiều dài nhân chiều rộng, nên phép tính cần tìm là $\dfrac34\cdot\dfrac23$. Nhưng nhân hai phân số thế nào? Lần này, một hình vẽ sẽ tự hiện ra quy tắc cho bạn.
+Bạn đã biết cách tính diện tích hình chữ nhật. Với ô kính này, lấy chiều dài nhân với chiều rộng, bạn được $\dfrac34\cdot\dfrac23$. Hai thừa số đều là phân số. Ta thử đếm ô trên hình vẽ để xem nên nhân thế nào nhé.
 
 ## Nhân hai phân số
 
@@ -69,7 +69,7 @@ $$\dfrac{-3}{5}\cdot\dfrac{10}{9}=\dfrac{(-3)\cdot10}{5\cdot9}=\dfrac{(-1)\cdot2
 Phép nhân phân số có đủ các tính chất quen thuộc: **giao hoán**, **kết hợp**, **nhân với số $1$** không đổi, và **phân phối đối với phép cộng**:
 $$\dfrac{a}{b}\cdot\left(\dfrac{c}{d}+\dfrac{p}{q}\right)=\dfrac{a}{b}\cdot\dfrac{c}{d}+\dfrac{a}{b}\cdot\dfrac{p}{q}.$$
 
-Giống như với số nguyên, tính chất phân phối đọc ngược lại cho phép đặt thừa số chung ra ngoài, và đó thường là con đường ngắn nhất.
+Bạn thử đọc công thức trên từ phải sang trái. Hai số hạng có chung thừa số nào? Đặt thừa số ấy ra ngoài ngoặc thường giúp bạn tính nhanh hơn, giống như khi làm việc với số nguyên.
 
 ## Phân số nghịch đảo
 
@@ -122,7 +122,7 @@ $$\dfrac{-5}{12}\cdot8=\dfrac{(-5)\cdot8}{12}=\dfrac{-40}{12}=\dfrac{-10}{3}.$$
 Vậy kết quả lần lượt là $\dfrac{-2}{3}$; $\dfrac{3}{2}$; $\dfrac{-10}{3}$.
 :::
 
-Tính chất của phép nhân giúp ta tránh những phép tính cồng kềnh.
+Trước khi nhân, bạn thử đổi chỗ hoặc nhóm các thừa số. Có cặp nào nhân với nhau sẽ giúp phép tính đơn giản hơn không?
 
 :::example Tính một cách hợp lí
 Tính:
@@ -162,7 +162,7 @@ $$-6:\dfrac{3}{5}=-6\cdot\dfrac{5}{3}=\dfrac{(-6)\cdot5}{3}=-10.$$
 Vậy a) $\dfrac{-7}{3}$ và $\dfrac{-1}{6}$; b) $\dfrac{-3}{2}$ và $-10$.
 :::
 
-Phép chia phân số trả lời những câu hỏi kiểu "chứa được bao nhiêu lần".
+Đôi khi, câu hỏi cần trả lời là “Trong lượng này có bao nhiêu phần như thế?”. Bạn thử tìm xem trong ví dụ sau, mỗi phần lớn bao nhiêu.
 
 :::example Cắt dây
 Một cuộn dây dài $7\dfrac12$ m. Người ta cắt cuộn dây thành các đoạn dài $\dfrac34$ m. Hỏi cắt được bao nhiêu đoạn?
@@ -230,7 +230,7 @@ Vậy ô tô đã đi được $98$ km.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trước khi nhân, bạn rút gọn chéo được những thừa số nào?
+**Gợi ý cho bài đầu.** Nhìn vào tử của phân số này và mẫu của phân số kia, bạn thấy có thể rút gọn cùng một thừa số nào?
 
 :::exercise
 Tính:
@@ -246,7 +246,7 @@ c) $\dfrac{-3}{8}\cdot16$.
 
 **Gợi ý các bước:**
 1. Xác định dấu của tích.
-2. Rút gọn chéo rồi nhân.
+2. Rút gọn chéo những thừa số chung, rồi nhân các tử với nhau và các mẫu với nhau.
 
 ::solution
 a) Hai thừa số khác dấu nên tích âm. Rút gọn $7$ với $14$:

@@ -13,7 +13,7 @@ minutes: 30
 
 Lan's father wants to fit a small pane of glass into a door. The pane is a rectangle $\dfrac34$ m long and $\dfrac23$ m wide. What is the area of the pane in square metres?
 
-We know that the area of a rectangle is length times width, so the answer is $\dfrac34\cdot\dfrac23$. But how do we multiply two fractions? This time, a picture will give us the rule by itself.
+You already know how to find the area of a rectangle. Multiplying the length of the pane by its width gives $\dfrac34\cdot\dfrac23$. How do you multiply when both numbers are fractions? Let’s count cells in a diagram to find out.
 
 ## Multiplying two fractions
 
@@ -69,7 +69,7 @@ $$\dfrac{-3}{5}\cdot\dfrac{10}{9}=\dfrac{(-3)\cdot10}{5\cdot9}=\dfrac{(-1)\cdot2
 Multiplying fractions has all the familiar properties: it is **commutative**, **associative**, **multiplying by $1$** changes nothing, and it is **distributive over addition**:
 $$\dfrac{a}{b}\cdot\left(\dfrac{c}{d}+\dfrac{p}{q}\right)=\dfrac{a}{b}\cdot\dfrac{c}{d}+\dfrac{a}{b}\cdot\dfrac{p}{q}.$$
 
-As with integers, the distributive property read backwards lets us take out a common factor, and that is often the shortest route.
+Read the equation from right to left. Which factor appears in both terms? Taking it outside the brackets often makes the calculation easier, just as it does with integers.
 
 ## Reciprocals
 
@@ -122,7 +122,7 @@ $$\dfrac{-5}{12}\cdot8=\dfrac{(-5)\cdot8}{12}=\dfrac{-40}{12}=\dfrac{-10}{3}.$$
 So the results are $\dfrac{-2}{3}$; $\dfrac{3}{2}$; $\dfrac{-10}{3}$.
 :::
 
-The properties of multiplication help us avoid heavy calculations.
+Before you multiply, try changing the order or grouping of the factors. Can you spot a pair that would be easy to multiply first?
 
 :::example Calculating in a sensible order
 Calculate:
@@ -162,7 +162,7 @@ $$-6:\dfrac{3}{5}=-6\cdot\dfrac{5}{3}=\dfrac{(-6)\cdot5}{3}=-10.$$
 So a) $\dfrac{-7}{3}$ and $\dfrac{-1}{6}$; b) $\dfrac{-3}{2}$ and $-10$.
 :::
 
-Dividing fractions answers questions of the kind "how many times does it fit".
+Division can tell you how many times one quantity fits into another. As you read the next example, look for the size of each share.
 
 :::example Cutting a wire
 A coil of wire is $7\dfrac12$ m long. It is cut into pieces $\dfrac34$ m long. How many pieces are there?
@@ -230,7 +230,7 @@ The pane from the opening has area $\dfrac34\cdot\dfrac23=\dfrac12\ \text{m}^2$,
 
 ## Practice
 
-**A question to start with.** Which factors can you cancel before multiplying?
+**A question to start with.** Look at the numerator of one fraction and the denominator of the other. Which common factors can you cancel?
 
 :::exercise
 Calculate:
@@ -246,7 +246,7 @@ c) $\dfrac{-3}{8}\cdot16$.
 
 **Steps:**
 1. Decide the sign of the product.
-2. Simplify across, then multiply.
+2. Cancel common factors first, then multiply the numerators together and the denominators together.
 
 ::solution
 a) The factors have different signs, so the product is negative. Simplify $7$ with $14$:

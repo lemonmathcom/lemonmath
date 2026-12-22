@@ -11,13 +11,13 @@ minutes: 25
 - Giải được bài toán nhiều bước có phân số, như giảm giá, tiết kiệm, dùng nước.
 :::
 
-Một cửa hàng treo biển: "Giảm $\dfrac15$ giá tất cả các mặt hàng". Hai khách hàng đặt hai câu hỏi.
+Một cửa hàng treo biển “Giảm $\dfrac15$ giá tất cả các mặt hàng”. Cùng đọc tấm biển ấy, chị Mai và anh Tuấn lại muốn biết hai điều khác nhau.
 
 Chị Mai hỏi: "Chiếc áo này giá $300$ nghìn đồng, tôi được giảm bao nhiêu tiền?"
 
 Anh Tuấn hỏi: "Tôi vừa trả $240$ nghìn đồng cho đôi giày sau khi đã giảm giá. Lúc đầu nó giá bao nhiêu?"
 
-Hai câu hỏi nghe rất giống nhau, nhưng là hai bài toán ngược chiều. Câu thứ nhất biết cái "toàn bộ", hỏi một phần của nó. Câu thứ hai biết một phần, hỏi cái "toàn bộ". Nhận ra mình đang ở bài toán nào là việc quan trọng nhất của bài học này.
+Bạn thử tìm xem ai đã biết giá ban đầu. Chị Mai biết giá chiếc áo và muốn tính phần tiền được giảm. Anh Tuấn chỉ biết số tiền còn phải trả sau khi giảm và muốn tìm lại giá ban đầu. Vậy trong mỗi câu hỏi, bạn cần tìm một phần hay tìm toàn bộ?
 
 ## Bài toán 1: Tìm giá trị phân số của một số cho trước
 
@@ -66,7 +66,7 @@ Với chị Mai: số tiền được giảm là $\dfrac15$ của $300$ nghìn �
 
 ## Bài toán 2: Tìm một số khi biết giá trị phân số của nó
 
-Bây giờ làm ngược lại. Biết $\dfrac35$ của một số là $24$, tìm số đó.
+Bây giờ bạn thử đi ngược lại. Nếu $\dfrac35$ của một số là $24$, làm thế nào để tìm số ban đầu?
 
 Nhìn lại băng giấy: $3$ phần là $24$, vậy $1$ phần là $24:3=8$, và cả $5$ phần là $5\cdot8=40$. Hai bước "chia cho $3$ rồi nhân với $5$" gộp lại chính là nhân với $\dfrac53$, tức là chia cho $\dfrac35$: $24:\dfrac35=24\cdot\dfrac53=40$.
 
@@ -87,7 +87,7 @@ Kiểm tra nhanh: phần bao giờ cũng nhỏ hơn toàn bộ (khi phân số n
 
 ## Ví dụ
 
-Ta bắt đầu với bài toán thứ nhất, ở dạng thuần tính toán.
+Trước hết, bạn thử tìm một phần của một số đã biết.
 
 :::example Tìm giá trị phân số của một số
 Tính:
@@ -107,7 +107,7 @@ $$\dfrac{3}{8}\cdot\dfrac{2}{3}=\dfrac{3\cdot2}{8\cdot3}=\dfrac{1}{4}.$$
 Vậy a) $45$; b) $\dfrac{1}{4}$.
 :::
 
-Áp dụng vào một lớp học.
+Trong ví dụ về lớp học dưới đây, số nào cho bạn biết sĩ số cả lớp?
 
 :::example Số học sinh nam, nữ
 Lớp 6A có $40$ học sinh, trong đó số học sinh nam chiếm $\dfrac38$ số học sinh cả lớp. Tính số học sinh nam và số học sinh nữ của lớp.
@@ -123,7 +123,7 @@ $$40-15=25\ (\text{học sinh}).$$
 Vậy lớp 6A có $15$ học sinh nam và $25$ học sinh nữ.
 :::
 
-Sang bài toán thứ hai: biết một phần, tìm toàn bộ.
+Giờ bạn đã biết giá trị của một phần. Bạn sẽ làm thế nào để tìm lại toàn bộ?
 
 :::example Tìm một số khi biết giá trị phân số của nó
 Tìm một số, biết:
@@ -147,7 +147,7 @@ Vậy a) $27$; b) $28$.
 **Nhận xét.** Ở câu b), phân số $\dfrac54$ lớn hơn $1$ nên số cần tìm ($28$) nhỏ hơn $35$. Quy tắc vẫn dùng được, chỉ có cảm giác "phần nhỏ hơn toàn bộ" là đảo lại.
 :::
 
-Áp dụng vào việc đọc sách.
+Khi đọc bài toán về cuốn sách, bạn hãy để ý xem số trang đã cho ứng với phần nào của cuốn sách.
 
 :::example Cuốn sách dày bao nhiêu trang?
 Bạn An đọc được $\dfrac25$ cuốn sách thì được $48$ trang. Hỏi cuốn sách có bao nhiêu trang và An còn phải đọc bao nhiêu trang nữa?
@@ -163,7 +163,7 @@ $$120-48=72\ (\text{trang}).$$
 Vậy cuốn sách có $120$ trang và An còn phải đọc $72$ trang.
 :::
 
-Cuối cùng, ta trở lại với câu hỏi của anh Tuấn, lần này trình bày đầy đủ.
+Bạn thử quay lại câu hỏi của anh Tuấn. Ta sẽ lần lượt tìm phần giá anh đã trả và giá ban đầu của đôi giày.
 
 :::example Giá ban đầu của đôi giày
 Một cửa hàng giảm $\dfrac15$ giá niêm yết của tất cả các mặt hàng. Anh Tuấn mua một đôi giày và trả $240$ nghìn đồng. Hỏi giá niêm yết của đôi giày là bao nhiêu?
@@ -208,14 +208,14 @@ Vậy giá niêm yết của đôi giày là $300$ nghìn đồng.
 
 - $\dfrac{m}{n}$ của số $b$ là $b\cdot\dfrac{m}{n}$ (biết toàn bộ, tìm phần: nhân).
 - Nếu $\dfrac{m}{n}$ của một số bằng $a$ thì số đó là $a:\dfrac{m}{n}$ (biết phần, tìm toàn bộ: chia).
-- Trong bài toán nhiều bước, hãy tìm xem số đã cho ứng với phân số nào của cái toàn bộ, thường là "phần còn lại" $1-\dfrac{m}{n}$.
-- Thử lại bằng cách lấy phân số của đáp số xem có ra số đã cho không.
+- Nếu bài toán có nhiều bước, bạn hãy xác định số đã cho ứng với phân số nào của toàn bộ. Đó thường là phần còn lại $1-\dfrac{m}{n}$.
+- Để thử lại khi vừa tìm được toàn bộ, bạn lấy phân số đã cho của kết quả. Bạn có thu được số ban đầu không?
 
 Chị Mai được giảm $60$ nghìn đồng, còn đôi giày của anh Tuấn lúc đầu giá $300$ nghìn đồng. Hai câu hỏi cùng dùng phân số $\dfrac15$, nhưng một câu nhân, một câu chia. Trước mỗi bài toán, bạn hãy dừng lại một giây và hỏi: "Cái toàn bộ đã biết chưa?" Nếu cần ôn lại phép nhân, phép chia phân số, bạn xem bài [Phép nhân và phép chia phân số](lesson:g6-multiply-divide-fractions).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn tìm hai phần ba, trước hết bạn chia đều thành mấy phần?
+**Gợi ý cho bài đầu.** Để lấy hai phần ba, trước tiên bạn cần chia toàn bộ thành mấy phần bằng nhau?
 
 :::exercise
 Tính:
@@ -230,7 +230,7 @@ c) $\dfrac{3}{4}$ của $\dfrac{2}{9}$.
 **Kiến thức:** $\dfrac{m}{n}$ của $b$ là $b\cdot\dfrac{m}{n}$.
 
 **Gợi ý các bước:**
-1. Viết phép nhân.
+1. Viết phép nhân giữa số đã biết và phân số chỉ phần cần tìm.
 2. Rút gọn rồi tính.
 
 ::solution
