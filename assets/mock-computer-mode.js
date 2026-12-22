@@ -33,8 +33,9 @@
     '<button type="button" class="btn btn-outline" data-cm-flag aria-pressed="false">Đánh dấu xem lại</button>' +
     '<button type="button" class="btn" data-cm-next>Câu sau →</button></div>' +
     '<p class="cm-all"><button type="button" class="cm-link" data-cm-all>Hiện tất cả các câu trên một trang</button></p>';
-  box.parentNode.insertBefore(nav, box);
   box.parentNode.insertBefore(pager, box.nextSibling);
+  box.parentNode.insertBefore(nav, pager.nextSibling);
+  var toolbar = exam.querySelector('[data-mock-toolbar]');
 
   var cards = [], parts = [], at = 0, flags = {};
   function vis(x, show) { if (x.hidden === show) x.hidden = !show; }
@@ -99,12 +100,16 @@
       var head = card.querySelector('.box-title, h3') || card;
       if (!head.hasAttribute('tabindex')) head.setAttribute('tabindex', '-1');
       head.focus({ preventScroll: true });
-      nav.scrollIntoView({ block: 'start', behavior: 'instant' });
+      /* the timer bar sticks under the site's header: land the question just below both */
+      var top = toolbar ? (parseFloat(getComputedStyle(toolbar).top) || 0) + toolbar.offsetHeight : 0;
+      var y = card.getBoundingClientRect().top + window.pageYOffset - top - 12;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'instant' });
     }
   }
   function on() {
     collect();
     if (!cards.length) return off();
+    if (window.lmMathAll) window.lmMathAll(); // formulas of questions that were hidden until now
     form.classList.add('cm-on'); vis(nav, true); vis(pager, true);
     drawNav(); show(at, false);
   }
