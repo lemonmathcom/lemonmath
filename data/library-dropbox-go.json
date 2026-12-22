@@ -1,5 +1,5 @@
 {
- "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6). Thêm 10/12/2026 (chủ dự án đồng ý): văn bản nội bộ của trường (kế hoạch dạy học nội bộ/nộp Sở, phân phối chương trình, ma trận đề kiểm tra, quy định tỉ lệ mức độ) và Thông tư 13/2022 – không phải tài liệu học, theo quy tắc 1/12/2026 không đăng văn bản nội bộ. Chủ dự án yêu cầu xoá 10/12/2026: không làm sạch được (PDF mất chữ khi làm sạch, PowerPoint) Chủ dự án yêu cầu 17/12/2026 (UX2 TV2): gỡ và xoá giáo án, kế hoạch dạy học, sách, ma trận và bản đặc tả đề kiểm tra",
+ "_ghi_chu": "10/12/2026: sách in (SGK, SGV, SBT, sách tham khảo thương mại, sách tiếng Anh cho trẻ) gỡ khỏi Thư viện theo quy tắc dự án; file trên R2 (tai-lieu/kho-dropbox/ và bản sạch ở tai-lieu/kho-dropbox-sach/) được xoá bằng workflow lam-sach-kho.yml. Thêm 10/12/2026 (chủ dự án đồng ý): 7 tệp sách bài tập tiếng Anh thương mại và phiếu tiếng Anh cho trẻ, sách in hoặc bản đánh máy lại của sách in (Toán 9 Bài tập trắc nghiệm, Củng cố kiến thức Toán 8, Nâng cao và phát triển Toán 6). Thêm 10/12/2026 (chủ dự án đồng ý): văn bản nội bộ của trường (kế hoạch dạy học nội bộ/nộp Sở, phân phối chương trình, ma trận đề kiểm tra, quy định tỉ lệ mức độ) và Thông tư 13/2022 – không phải tài liệu học, theo quy tắc 1/12/2026 không đăng văn bản nội bộ. Chủ dự án yêu cầu xoá 10/12/2026: không làm sạch được (PDF mất chữ khi làm sạch, PowerPoint) Chủ dự án yêu cầu 17/12/2026 (UX2 TV2): gỡ và xoá giáo án, kế hoạch dạy học, sách, ma trận và bản đặc tả đề kiểm tra Chủ dự án yêu cầu 22/12/2026 (\"Bạn xóa luôn 26 tệp .doc nhé\"): gỡ và xoá 26 tệp Word .doc cũ không gắn được chân trang mã QR.",
  "go": [
   {
    "path": "Dùng chung/Giới Thiệu Đề Thi Tuyển Sinh Vào Đại Học Năm Học 1997-1998 Đến 2004-2005 Môn Toán Tập 1 - Doãn Minh Cường.pdf",
@@ -2146,6 +2146,162 @@
    "path": "Dùng chung/SÁCH CẢI CÁCH DẠY HỌC MÔN TOÁN TRÊN THẾ GIỚI.pdf",
    "sach": "kho-tai-lieu/dung-chung/sach-cai-cach-day-hoc-mon-toan-tren-the-gioi.pdf",
    "da_xoa": "2026-12-17"
+  },
+  {
+   "path": "Dùng chung/30 DE TOAN 5 CUOI KY 2.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-05/bo-de-kiem-tra-cuoi-hoc-ky-2-toan-5-co-dap-an.doc",
+   "goc_bytes": 2233856,
+   "sach_bytes": 2232832
+  },
+  {
+   "path": "Lớp 10/12.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-on-tap-cuoi-hoc-ky-2-toan-10-2023-2024-co-dap-an-a630524ad3.doc",
+   "goc_bytes": 777216,
+   "sach_bytes": 776704
+  },
+  {
+   "path": "Lớp 10/CK2_TOAN 10_123.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-cuoi-hoc-ky-2-toan-10-truong-thpt-pham-thanh-trung-2024-2025.doc",
+   "goc_bytes": 359424,
+   "sach_bytes": 359424
+  },
+  {
+   "path": "Lớp 10/Chuyen de on thi vao 10 giai bai toan bang cach lap HPT hoac PT.doc",
+   "sach": "kho-de/de-luyen/lop-09/de-luyen-toan-9-giai-bai-toan-bang-cach-lap-phuong-trinh-co-loi-giai.doc",
+   "goc_bytes": 535040,
+   "sach_bytes": 535040
+  },
+  {
+   "path": "Lớp 10/GHKI Toán khối 10, sách KNTT - Trường ĐHT.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-giua-hoc-ky-1-toan-10-2024-2025-574d2f8550.doc",
+   "goc_bytes": 595968,
+   "sach_bytes": 595968
+  },
+  {
+   "path": "Lớp 10/NGUYEN THAI HOC KET NOI TOAN 10.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-giua-hoc-ky-1-toan-10-truong-thpt-nguyen-thai-hoc-2024-2025-ma-de-111-co-loi-giai.doc",
+   "goc_bytes": 620544,
+   "sach_bytes": 620544
+  },
+  {
+   "path": "Lớp 10/Toán10.GKI 2024.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-giua-hoc-ky-1-toan-10-truong-thpt-bui-thi-xuan-2024-2025-co-dap-an.doc",
+   "goc_bytes": 2771968,
+   "sach_bytes": 2771968
+  },
+  {
+   "path": "Lớp 10/de 007.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-giua-hoc-ky-1-toan-10-2024-2025-4b816c9994.doc",
+   "goc_bytes": 672768,
+   "sach_bytes": 672768
+  },
+  {
+   "path": "Lớp 10/de 008.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-giua-hoc-ky-1-toan-10-2024-2025-e67294a70b.doc",
+   "goc_bytes": 670208,
+   "sach_bytes": 669184
+  },
+  {
+   "path": "Lớp 10/de 009.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-giua-hoc-ky-1-toan-10-2024-2025-8901b8292f.doc",
+   "goc_bytes": 678912,
+   "sach_bytes": 678912
+  },
+  {
+   "path": "Lớp 10/de 010.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-giua-hoc-ky-1-toan-10-2024-2025-9c53a0d73d.doc",
+   "goc_bytes": 675840,
+   "sach_bytes": 675840
+  },
+  {
+   "path": "Lớp 10/de 011.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-10/de-kiem-tra-giua-hoc-ky-1-toan-10-2024-2025-23f103fc8f.doc",
+   "goc_bytes": 678400,
+   "sach_bytes": 678400
+  },
+  {
+   "path": "Lớp 11/11.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-11/de-on-tap-cuoi-hoc-ky-2-toan-11-2023-2024-co-loi-giai-d6a47a450b.doc",
+   "goc_bytes": 1084928,
+   "sach_bytes": 1084928
+  },
+  {
+   "path": "Lớp 11/30 ĐỀ HSG TỈNH TOÁN 11 GIẢI.doc",
+   "sach": "kho-de/lop-11/de-hoc-sinh-gioi-toan-11-co-dap-an.doc",
+   "goc_bytes": 5505024,
+   "sach_bytes": 5505024
+  },
+  {
+   "path": "Lớp 11/GHKI Lớp 11 - Thanh Bình 1 - Đồng Tháp.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-11/de-kiem-tra-cuoi-hoc-ky-2-toan-11-truong-thpt-thanh-binh-1-kiem-tra-cuoi-ky-ii-2023-2024-co-dap-an.doc",
+   "goc_bytes": 1317376,
+   "sach_bytes": 1316352
+  },
+  {
+   "path": "Lớp 11/GK1- TOÁN 11 - KNTT.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-11/de-kiem-tra-giua-hoc-ky-1-toan-11-truong-thpt-hung-vuong-2024-2025-ma-de-111-co-dap-an.doc",
+   "goc_bytes": 1180160,
+   "sach_bytes": 1178624
+  },
+  {
+   "path": "Lớp 11/TOAN 11 GK1.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-11/de-kiem-tra-giua-hoc-ky-1-toan-11-truong-thpt-chu-van-an-2024-2025.doc",
+   "goc_bytes": 1410048,
+   "sach_bytes": 1410048
+  },
+  {
+   "path": "Lớp 11/Toán11.GK1 2024.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-11/de-kiem-tra-giua-hoc-ky-1-toan-11-truong-thpt-bui-thi-xuan-2024-2025-co-dap-an.doc",
+   "goc_bytes": 1559040,
+   "sach_bytes": 1559040
+  },
+  {
+   "path": "Lớp 11/ĐỀ GIỮA KÌ 1 TOÁN 11-2024-241.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-11/de-kiem-tra-giua-hoc-ky-1-toan-11-truong-thpt-tran-phu-2024-2025-ma-de-241.doc",
+   "goc_bytes": 89600,
+   "sach_bytes": 89600
+  },
+  {
+   "path": "Lớp 12/De thi thu TN THPT 2025 - CTM - De 1.doc",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-de-so-1-co-loi-giai.doc",
+   "goc_bytes": 1547776,
+   "sach_bytes": 1547776
+  },
+  {
+   "path": "Lớp 12/De thi thu TN THPT 2025 - CTM - De 2.doc",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-de-so-2-co-loi-giai.doc",
+   "goc_bytes": 1970176,
+   "sach_bytes": 1970176
+  },
+  {
+   "path": "Lớp 12/MA_121.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-12/bo-de-kiem-tra-cuoi-hoc-ky-1-toan-12-8847e4d5af.doc",
+   "goc_bytes": 533504,
+   "sach_bytes": 532992
+  },
+  {
+   "path": "Lớp 12/MA_122.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-12/bo-de-kiem-tra-cuoi-hoc-ky-1-toan-12-577d7bcf68.doc",
+   "goc_bytes": 532480,
+   "sach_bytes": 531456
+  },
+  {
+   "path": "Lớp 12/MÃ 121-TOÁN 12.doc",
+   "sach": "kho-de/de-luyen/lop-12/de-luyen-toan-12-ma-de-121.doc",
+   "goc_bytes": 994816,
+   "sach_bytes": 993792
+  },
+  {
+   "path": "Lớp 12/MÃ 122-TOÁN 12.doc",
+   "sach": "kho-de/kiem-tra-hoc-ki/lop-12/bo-de-kiem-tra-giua-hoc-ky-1-toan-12.doc",
+   "goc_bytes": 722432,
+   "sach_bytes": 721408
+  },
+  {
+   "path": "Lớp 12/ĐỀ TOÁN 12 NĂM 2025.doc",
+   "sach": "kho-de/de-luyen/lop-12/de-khao-sat-toan-12-2025-2026.doc",
+   "goc_bytes": 1013760,
+   "sach_bytes": 1013248
   }
  ]
 }

@@ -1,11 +1,4 @@
 {
-  "Dùng chung/30 DE TOAN 5 CUOI KY 2.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi. Tệp có mục đáp án.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 5,
-    "title": "Bộ đề kiểm tra cuối học kỳ 2 Toán 5 có đáp án"
-  },
   "Dùng chung/BÀI TOÁN THỰC TẾ.pdf": {
     "category": "kho-phieu",
     "description": "Tóm tắt công thức thể tích và diện tích, kèm bài toán thực tế về các khối tròn xoay.",
@@ -2433,13 +2426,6 @@
     "grade": 10,
     "title": "Đề kiểm tra cuối học kỳ 2 Toán 10 Trường THPT Chuyên Thoại Ngọc Hầu 2024–2025 – Đề số 579"
   },
-  "Lớp 10/CK2_TOAN 10_123.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, Trường THPT Phạm Thành Trung, 2024–2025.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 10,
-    "title": "Đề kiểm tra cuối học kỳ 2 Toán 10 Trường THPT Phạm Thành Trung 2024–2025"
-  },
   "Lớp 10/Cac-dang-bai-tap-bai-Ham-so-bac-hai-Toan-10-giai-chi-tiet.hs.1.docx": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề xác định và vẽ đồ thị hàm số bậc hai. Có phần lời giải.",
@@ -2463,13 +2449,6 @@
     "description": "Bài tập Toán 10 chủ đề bài toán thực tế. Có mục đáp án.",
     "grade": 10,
     "title": "Bài toán thực tế – Bài tập Toán 10 có đáp án"
-  },
-  "Lớp 10/Chuyen de on thi vao 10 giai bai toan bang cach lap HPT hoac PT.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề luyện. Tệp có phần lời giải.",
-    "examCollection": "de-luyen",
-    "grade": 9,
-    "title": "Đề luyện Toán 9 – Giải bài toán bằng cách lập phương trình có lời giải"
   },
   "Lớp 10/Chuyên đề 4.  Giải bài toán bằng cách lập pt.docx": {
     "category": "kho-tai-lieu",
@@ -2573,13 +2552,6 @@
     "examCollection": "kiem-tra-hoc-ki",
     "grade": 10,
     "title": "Bộ đề kiểm tra giữa học kỳ 1 Toán 10 có lời giải"
-  },
-  "Lớp 10/GHKI Toán khối 10, sách KNTT - Trường ĐHT.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, 2024–2025.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 10,
-    "title": "Đề kiểm tra giữa học kỳ 1 Toán 10 2024–2025"
   },
   "Lớp 10/GK1-Lớp 10-THPT Nguyễn Văn Linh-TPHCM-2425.docx": {
     "category": "kho-de",
@@ -2727,13 +2699,6 @@
     "grade": 10,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 10 Trường THPT Nguyễn Huệ 2025–2026 – Mã đề 103"
   },
-  "Lớp 10/NGUYEN THAI HOC KET NOI TOAN 10.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, Trường THPT Nguyễn Thái Học, 2024–2025. Tệp có phần lời giải.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 10,
-    "title": "Đề kiểm tra giữa học kỳ 1 Toán 10 Trường THPT Nguyễn Thái Học 2024–2025 – Mã đề 111 có lời giải"
-  },
   "Lớp 10/Phiếu số 2. Tập hợp và các phép toán trên tập hợp.1.pdf": {
     "category": "kho-phieu",
     "description": "Bài tập Toán 10 chủ đề phần tử của tập hợp, các xác định tập hợp.",
@@ -2794,13 +2759,6 @@
     "examCollection": "kiem-tra-hoc-ki",
     "grade": 10,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 10 Trường THPT Hồ Thị Bi 2024–2025 có đáp án"
-  },
-  "Lớp 10/Toán10.GKI 2024.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, Trường THPT Bùi Thị Xuân, 2024–2025. Tệp có mục đáp án.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 10,
-    "title": "Đề kiểm tra giữa học kỳ 1 Toán 10 Trường THPT Bùi Thị Xuân 2024–2025 có đáp án"
   },
   "Lớp 10/Trac-nghiem-Bai-1-Menh-De-Toan-10-Co-Loi-Giai-Chi-Tiet.docx": {
     "category": "kho-phieu",
@@ -4582,13 +4540,6 @@
     "grade": 11,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 2024–2025"
   },
-  "Lớp 11/GHKI Lớp 11 - Thanh Bình 1 - Đồng Tháp.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, Trường THPT Thanh Bình 1 Kiểm Tra Cuối Kỳ Ii, 2023–2024. Tệp có mục đáp án.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 11,
-    "title": "Đề kiểm tra cuối học kỳ 2 Toán 11 Trường THPT Thanh Bình 1 Kiểm Tra Cuối Kỳ Ii 2023–2024 có đáp án"
-  },
   "Lớp 11/GHKI Toán khối 11, Sách KNTT (1).docx": {
     "category": "kho-de",
     "description": "Tài liệu đề thi, Trường THPT Phan Chu Trinh, 2024–2025. Tệp có phần lời giải.",
@@ -4609,13 +4560,6 @@
     "examCollection": "kiem-tra-hoc-ki",
     "grade": 11,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 Trường THPT Trần Quý Cáp 2024–2025 – Mã đề 101 có đáp án"
-  },
-  "Lớp 11/GK1- TOÁN 11 - KNTT.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, Trường THPT Hùng Vương, 2024–2025. Tệp có mục đáp án.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 11,
-    "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 Trường THPT Hùng Vương 2024–2025 – Mã đề 111 có đáp án"
   },
   "Lớp 11/GK1-Lớp 11-THPT Nguyễn Văn Linh-TPHCM-2425.docx": {
     "category": "kho-de",
@@ -4852,13 +4796,6 @@
     "grade": 11,
     "title": "Đề luyện Toán 11 TRƯỜNG THPT NGUYỄN HUỆ (Đề thi có ___ trang) 2025–2026 – Mã đề 111"
   },
-  "Lớp 11/TOAN 11 GK1.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, Trường THPT Chu Văn An, 2024–2025.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 11,
-    "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 Trường THPT Chu Văn An 2024–2025"
-  },
   "Lớp 11/TOAN 11_thpt NGT DAK LAK-DE 101.docx": {
     "category": "kho-de",
     "description": "Tài liệu đề thi, Trường THPT Ngô Gia Tựtổ Toán -Tin, 2024–2025. Tệp có mục đáp án.",
@@ -4890,13 +4827,6 @@
     "examCollection": "kiem-tra-hoc-ki",
     "grade": 11,
     "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 Trường THPT Hồ Thị Bi 2024–2025 có đáp án"
-  },
-  "Lớp 11/Toán11.GK1 2024.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, Trường THPT Bùi Thị Xuân, 2024–2025. Tệp có mục đáp án.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 11,
-    "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 Trường THPT Bùi Thị Xuân 2024–2025 có đáp án"
   },
   "Lớp 11/TỔ-3-ĐỢT-6-DE-KIEM-TRA-GK2-LOP-11.docx": {
     "category": "kho-de",
@@ -5094,13 +5024,6 @@
     "examCollection": "kiem-tra-hoc-ki",
     "grade": 11,
     "title": "Đáp án đề kiểm tra giữa học kỳ 1 Toán 11 2025–2026 – Đề số 1"
-  },
-  "Lớp 11/ĐỀ GIỮA KÌ 1 TOÁN 11-2024-241.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi, Trường THPT Trần Phú, 2024–2025.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 11,
-    "title": "Đề kiểm tra giữa học kỳ 1 Toán 11 Trường THPT Trần Phú 2024–2025 – Mã đề 241"
   },
   "Lớp 11/đề gốc 1 Tự luận.docx": {
     "category": "kho-de",
@@ -8269,13 +8192,6 @@
     "grade": 12,
     "title": "Lôgarit – Bài tập Toán 12"
   },
-  "Lớp 12/MA_121.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề thi.",
-    "examCollection": "kiem-tra-hoc-ki",
-    "grade": 12,
-    "title": "Bộ đề kiểm tra cuối học kỳ 1 Toán 12"
-  },
   "Lớp 12/Ma_de_111 (c6ddae7298-1).docx": {
     "category": "kho-de",
     "description": "Tài liệu đề luyện, TRƯỜNG THPT NGUYỄN HUỆ (Đề thi có ___ trang), 2025–2026.",
@@ -8401,13 +8317,6 @@
     "examCollection": "tot-nghiep-thpt",
     "grade": 12,
     "title": "Đề tốt nghiệp THPT môn Toán 2023–2024 có lời giải"
-  },
-  "Lớp 12/MÃ 121-TOÁN 12.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề luyện.",
-    "examCollection": "de-luyen",
-    "grade": 12,
-    "title": "Đề luyện Toán 12 – Mã đề 121"
   },
   "Lớp 12/Mã 1211.doc": {
     "category": "kho-de",
@@ -9453,13 +9362,6 @@
     "description": "Bài tập Toán 12 chủ đề nguyên hàm.",
     "grade": 12,
     "title": "Nguyên hàm – Bài tập Toán 12"
-  },
-  "Lớp 12/ĐỀ TOÁN 12 NĂM 2025.doc": {
-    "category": "kho-de",
-    "description": "Tài liệu đề luyện, 2025–2026.",
-    "examCollection": "de-luyen",
-    "grade": 12,
-    "title": "Đề khảo sát Toán 12 2025–2026"
   },
   "Lớp 12/Đề 01_Bài 01_Khoảng biến thiên và tứ phân vị của mẫu số liệu ghép nhóm_GV.docx": {
     "category": "kho-de",
