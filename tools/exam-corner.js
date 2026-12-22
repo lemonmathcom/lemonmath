@@ -169,7 +169,7 @@ module.exports = function examCorner(ctx) {
         '<ul><li><a href="' + mock(d, 'vao-10-hai-phong') + '">Đề thi thử vào 10 Hải Phòng, bấm giờ và chấm điểm</a></li>'
     };
     const cards = PROV.map((p) => {
-      const papers = '<li><a href="' + kho(d, p.query) + '">Đề năm 2026–2027 của Sở ' + esc(p.name) + ' trong Kho đề thi</a> <small>(' + p.papers + ' đề' + (p.special ? ', có đề chuyên' : '') + ')</small></li>';
+      const papers = '<li><a href="' + kho(d, p.query) + '">Đề thi vào 10 của ' + esc(p.name) + ' trong Kho đề thi</a>, có đề năm 2026–2027 của Sở' + (p.special ? ', cả đề chuyên' : '') + '</li>';
       const body = own[p.name] ? own[p.name] + papers + '</ul>' :
         '<p>Mỗi Sở công bố cấu trúc đề của năm học. Trong lúc chờ, bạn làm thử đề năm vừa rồi của Sở để quen dạng bài và thời gian.</p><ul>' + papers +
         '<li>' + a(d, lessonDir(lang, lessonAt('practice-paper-grade10-1')), 'Ba đề luyện vào 10 của Lemonmath, có lời giải') + '</li></ul>';
