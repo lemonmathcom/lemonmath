@@ -15,6 +15,12 @@ Con đang học đến bài nào ở trường? Bạn có thể tìm bài cùng 
 
 Tiến độ học được lưu trên máy bạn đang dùng. Để xem lại trên thiết bị khác hoặc chia sẻ với bố mẹ, hãy dùng mã học tập. Xem [chính sách bảo mật](/vi/bao-mat/).
 
+## Dùng lại tài liệu
+
+Bài học, bài tập, phiếu in và tài liệu do Lemonmath biên soạn được chia sẻ theo giấy phép [Creative Commons Ghi công – Phi thương mại 4.0 Quốc tế (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Với mong muốn các em có thêm nhiều tài liệu tốt để tự học, thầy cô và phụ huynh có thể thoải mái in, chép, chỉnh sửa và chia sẻ lại, miễn là ghi nguồn "Lemonmath" kèm đường link về trang và không dùng vào việc mua bán.
+
+Giấy phép này không áp dụng cho đề thi của các trường và sở giáo dục mà Lemonmath đăng lại kèm nguồn, cho tên và logo Lemonmath, cũng như cho phông chữ và mã nguồn của trang.
+
 ## Người xây dựng và liên hệ
 
 Lemonmath do một giáo viên Toán xây dựng. Lemonmath tự biên soạn học liệu và hoạt động độc lập với Bộ Giáo dục và Đào tạo cũng như nhà xuất bản.

@@ -15,6 +15,12 @@ Look up the lesson your child is studying at school. Lemonmath covers Grades 1 t
 
 Your device saves your progress. Use a learning code to open it on another device or share it with a parent. See the [privacy policy](/privacy/).
 
+## Reusing our materials
+
+Lessons, exercises, worksheets and documents written by Lemonmath are shared under the [Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Teachers and parents are welcome to print, copy, adapt and share them, as long as they credit "Lemonmath" with a link back to the site and don't use them commercially.
+
+The licence doesn't cover exam papers from schools and education departments that Lemonmath republishes with their source, the Lemonmath name and logo, or the site's fonts and code.
+
 ## Who runs Lemonmath
 
 Lemonmath is built by a maths teacher. Lemonmath writes its own materials and operates independently of Vietnam’s Ministry of Education and Training and the textbook publisher.
