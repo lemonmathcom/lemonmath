@@ -36,6 +36,8 @@ jobs:
           nohup python3 -m http.server 8125 --directory /tmp/lm-dist > /tmp/http.log 2>&1 &
           sleep 2
           CHROME=$(command -v google-chrome) python3 tools/test/home-shots.py http://localhost:8125 sau /tmp/anh
+          # pages a branch adds can bring their own screenshot script (Góc ôn thi, 22/12/2026)
+          if [ -f tools/test/exam-corner-shots.py ]; then CHROME=$(command -v google-chrome) python3 tools/test/exam-corner-shots.py http://localhost:8125 /tmp/anh; fi
       - name: Keep the screenshots on the branch anh-thu-giao-dien
         if: always()
         run: |

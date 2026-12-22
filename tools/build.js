@@ -28,6 +28,7 @@ const recovery = require('./recovery');
 const { mascot, icon } = require('./art.js');
 const { UI } = require('./ui.js');
 const world = require('./world.js');   // pages for learners outside Vietnam (21/12/2026)
+const examCorner = require('./exam-corner.js');   // Góc ôn thi vào 10, tốt nghiệp, lên lớp 6 (22/12/2026)
 const { lessonMeta } = require('./lesson-meta');
 const { gradeMeta, chapterMeta } = require('./curriculum-meta');
 const { worksheet, chapterPack, PACK_DIR, qrSvg, WS_DIR, WS_LABEL } = require('./worksheet.js');
@@ -860,6 +861,7 @@ function examsPage(lang, intro) {
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), 'de-thi-thu')) + '">' + esc(mockTitle(lang)) + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, px.join(examBankDir(lang), collectionId)) + '">' + esc(collectionTitle[lang]) + '</a></p>' +
+    (lang === 'vi' ? examCorner.hubCards(d, relDir, esc, examsDir) : '') +
     examDrillLinks(lang, d) + ['bank', 'vn', 'intl', 'skills'].map(block).join('\n') +
     '\n<div class="prose">\n' + resolveLinks(intro.rendered.html, d, lang, 'exams') + '\n</div>';
   put(lang, d, alt, shell({
@@ -1336,6 +1338,7 @@ function chapterPage(lang, ch) {
     '<span class="sr" data-done-label hidden> ' + T.completed + '</span></a></li>').join('\n');
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + relDir(d, gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a></nav>\n' +
     '<header class="chaphead"><span class="cicon big">' + icon(ch.icon, 40) + '</span><div><p class="eyebrow">' + esc(T.chapterN(ch.number)) + '</p><h1>' + esc(ch[lang]) + '</h1><p class="lead">' + esc(intro) + '</p></div></header>\n' + pageActions(lang, d) +
+    (lang === 'vi' ? examCorner.chapterLink(ch.id, d, relDir, esc, examsDir) : '') +
     (g.exam ? '' : '<a class="wc-jump" href="#thuc-te">' + (lang === 'vi' ? 'Toán này dùng ở đâu? ↓' : 'Where can I use this maths? ↓') + '</a>') +
     formulas + extra +
     // the lessons come first, then review and practice for the whole chapter, then printing and offline (14/12/2026)
@@ -3055,6 +3058,7 @@ async function main() {
     onlineWorksheets.forEach((sheet) => onlineWorksheetPage(lang, sheet, lang === 'en' ? englishSource : questionBank));
     questionBankPage(lang, localizedBank);
     examsPage(lang, examsIntro[lang]);
+    if (lang === 'vi') examCorner({ shell, put, relDir, esc, abs, crumbLD, homeDir, examsDir, journeyDir, toolsDir, lessons, lessonDir, chapterDir, seoTitle, pageActions, modified: isoDay(gitDate('tools/exam-corner.js')), ROOT });
     diagnosticPage(lang);
     writeExamBank(lang, questionBank);
     if (lang === 'vi') {
