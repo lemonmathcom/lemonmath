@@ -11,9 +11,9 @@ minutes: 20
 - Giải bài toán tính độ dài và số đo góc có dùng các tính chất trên.
 :::
 
-Hoa cắt một tấm bìa hình tam giác và muốn đặt ngón tay đỡ đúng một điểm để tấm bìa nằm ngang, không bị nghiêng. Điểm đó nằm ở đâu trong tam giác?
+Hoa cắt một tấm bìa hình tam giác rồi thử giữ cho nó nằm ngang trên đầu một ngón tay. Hoa nên đặt đầu ngón tay ở đâu dưới tấm bìa để nó không nghiêng về bên nào?
 
-Còn một câu hỏi nữa: bác Nam muốn đặt một cột đèn trong khu đất hình tam giác sao cho cột đèn cách đều ba cạnh của khu đất. Cột đèn nên đặt ở đâu? Thoạt nhìn hai câu hỏi giống nhau, nhưng câu trả lời lại khác nhau. Trong bài này, ta sẽ tìm cả hai điểm đó.
+Bác Nam cũng cần tìm một điểm trong một tam giác. Bác muốn dựng cột đèn trên một khu đất hình tam giác sao cho cột đèn cách đều ba cạnh của khu đất. Liệu tìm điểm đặt cột đèn có giống tìm điểm đỡ tấm bìa của Hoa không? Ta cùng thử vẽ hình cho từng trường hợp.
 
 ## Đường trung tuyến và trọng tâm
 
@@ -211,11 +211,11 @@ Vậy $\widehat{BIC}=125^\circ$.
 - Trọng tâm cho thăng bằng; giao của ba phân giác cho khoảng cách bằng nhau đến ba cạnh.
 Quay lại hai câu hỏi đầu bài: ngón tay của Hoa đặt ở trọng tâm, còn cột đèn của bác Nam đặt ở giao điểm của ba đường phân giác. Hai điểm này hay bị lẫn, nên bạn nhớ giúp: trung tuyến chia đôi cạnh, phân giác chia đôi góc. Bạn làm thêm vài bài luyện tập để nhớ lâu hơn nhé.
 
-Ba đường trung tuyến hay ba đường phân giác luôn gặp nhau tại một điểm, và mỗi điểm ấy có một tính chất rất riêng. Vẽ hình cẩn thận bằng thước và compa sẽ giúp bạn thấy rõ những điều này.
+Ba đường trung tuyến của tam giác gặp nhau tại trọng tâm, còn ba đường phân giác trong gặp nhau tại tâm đường tròn nội tiếp. Bạn thử dùng thước và compa để dựng cả hai điểm trên cùng một hình rồi xem điểm nào giúp Hoa giữ thăng bằng tấm bìa và điểm nào giúp bác Nam đặt cột đèn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trọng tâm chia trung tuyến thành hai đoạn theo tỉ lệ nào?
+**Gợi ý cho bài đầu.** Bạn thử vẽ một đường trung tuyến và đánh dấu trọng tâm. Tính từ đỉnh, trọng tâm chia đường trung tuyến theo tỉ lệ nào?
 
 :::exercise
 Cho tam giác $ABC$ có trọng tâm $G$, trung tuyến $AM=15$ cm.

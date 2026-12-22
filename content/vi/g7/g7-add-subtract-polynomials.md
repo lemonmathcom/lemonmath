@@ -11,9 +11,9 @@ minutes: 30
 - Vận dụng các phép tính đa thức vào bài toán diện tích, thể tích và chi phí.
 :::
 
-Vườn nhà bác Hùng hình chữ nhật, rộng $10$ m và dài $15$ m, nên diện tích là $150$ m². Bác muốn mở rộng vườn: thêm $2$ m vào chiều rộng và thêm $2$ m vào chiều dài. Diện tích tăng thêm bao nhiêu mét vuông? Vườn nhà bạn có kích thước khác thì sao, có cách tính chung cho mọi vườn không?
+Mảnh vườn hình chữ nhật của bác Hùng rộng $10$ m, dài $15$ m, diện tích là $150$ m². Bác định tăng chiều rộng thêm $2$ m và chiều dài thêm $2$ m. Theo bạn, diện tích vườn sẽ tăng thêm bao nhiêu mét vuông? Nếu kích thước ban đầu thay đổi, ta có thể dùng cùng một cách tính không?
 
-Câu trả lời cho kích thước cụ thể thì dễ: $12\cdot17-150=54$ (m²). Nhưng nếu muốn một công thức dùng được cho mọi chiều rộng, ta cần viết diện tích bằng một chữ, rồi cộng, trừ, nhân những biểu thức có chữ. Đó là nội dung của bài này, và nó cũng là bước đầu tiên của việc "làm toán với chữ" như làm với số.
+Với mảnh vườn của bác Hùng, ta lấy diện tích mới trừ diện tích cũ và được $12\cdot17-150=54$ (m²). Bây giờ, bạn thử dùng một chữ để chỉ chiều rộng ban đầu. Khi viết công thức tính diện tích tăng thêm, bạn sẽ thấy ta cần cộng, trừ và nhân các biểu thức có chữ như thế nào.
 
 ## Phép cộng và phép trừ đa thức
 
@@ -26,7 +26,7 @@ Cho hai đa thức $A=2x+3$ và $B=x+4$. Cộng chúng lại, ta gộp các số
 - Muốn **trừ** đa thức $A$ cho đa thức $B$, ta viết $A-(B)$, bỏ ngoặc bằng cách **đổi dấu mọi hạng tử của $B$**, rồi gộp các hạng tử đồng dạng.
 :::
 
-**Vì sao?** Phép trừ là cộng với số đối: $A-B=A+(-B)$, và số đối của đa thức $B$ là đa thức có mọi hạng tử đổi dấu. Chẳng hạn $-(x^2-3x)=-x^2+3x$. Còn việc gộp $2x+x=3x$ chính là tính chất phân phối: $2x+x=(2+1)x$.
+**Vì sao?** Bạn hãy nhớ lại cách trừ hai số bằng cách cộng với số đối. Ta có $A-B=A+(-B)$, nên khi trừ đa thức $B$, bạn cần đổi dấu từng hạng tử của nó trước khi cộng. Chẳng hạn, $-(x^2-3x)=-x^2+3x$. Còn vì sao ta gộp được $2x+x=3x$? Tính chất phân phối cho ta $2x+x=(2+1)x$.
 
 :::example Cộng và trừ hai đa thức
 Cho $A=3x^3-2x^2+x-5$ và $B=x^3+4x^2-3x+2$. Tính $A+B$ và $A-B$.
@@ -184,11 +184,11 @@ Vậy biểu thức bằng $3x-6$, và bằng $9$ khi $x=5$.
 - $A(B+C)=AB+AC$; nhân hai đa thức thì nhân từng hạng tử với từng hạng tử rồi gộp.
 - Có thể kiểm tra kết quả bằng cách thay một giá trị cụ thể của biến, chẳng hạn $x=1$ hoặc $x=10$.
 
-Cộng, trừ hay nhân đa thức đều xoay quanh việc gom các hạng tử đồng dạng cho gọn. Sắp xếp theo lũy thừa giảm dần trước khi tính sẽ giúp bạn ít sót hạng tử hơn hẳn.
+Trước khi tính, bạn hãy sắp xếp các hạng tử theo luỹ thừa giảm dần của biến để dễ nhận ra các hạng tử đồng dạng. Khi cộng, trừ hoặc nhân đa thức, nhớ thu gọn kết quả bằng cách gộp các hạng tử ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Những hạng tử nào có cùng phần biến?
+**Gợi ý cho bài đầu.** Trước khi cộng hoặc trừ, bạn thử đánh dấu những hạng tử có cùng phần biến.
 
 :::exercise
 Cho $A=4x^2-3x+7$ và $B=x^2+5x-2$. Tính $A+B$ và $A-B$.

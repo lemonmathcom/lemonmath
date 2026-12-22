@@ -11,9 +11,9 @@ minutes: 20
 - Solve problems about lengths and angle sizes using these properties.
 :::
 
-Hoa cuts out a triangle of card and wants to hold it up on one fingertip so that it stays level without tipping. Where in the triangle is that point?
+Hoa cuts a triangle out of card and tries to balance it on one fingertip. Where should she place her fingertip underneath the card to keep it level?
 
-There is a second question. Mr Nam wants to put a lamp post on a triangular plot of land so that the post is the same distance from all three sides of the plot. Where should the post go? At first the two questions look alike, but their answers differ. We will find both points in this lesson.
+Mr Nam also needs to find a point inside a triangle. He wants to put a lamp post on a triangular plot of land at equal distances from all three sides. Would you use the same construction to locate the lamp post as you would to find Hoa’s balancing point? Try drawing each case.
 
 ## Medians and the centroid
 
@@ -211,11 +211,11 @@ So $\widehat{BIC}=125^\circ$.
 - The centroid gives balance; the meeting point of the three bisectors gives equal distances to the three sides.
 Back to the two opening questions: Hoa's fingertip goes at the centroid, and Mr Nam's lamp post goes where the three angle bisectors meet. The two points are easy to mix up, so remember this: a median halves a side, an angle bisector halves an angle. A few practice questions will help it stay with you.
 
-The three medians, like the three angle bisectors, always meet at a single point, and each of those points has its own special property. A careful drawing with ruler and compasses makes this easy to see.
+The three medians of a triangle meet at the centroid, and the three internal angle bisectors meet at the incentre. Use a ruler and compasses to construct both points on the same diagram. Which point helps Hoa balance her card, and which helps Mr Nam position the lamp post?
 
 ## Practice
 
-**A question to start with.** In what ratio does the centroid divide a median?
+**A question to start with.** Draw a median and mark the centroid. Starting from the vertex, in what ratio does the centroid divide the median?
 
 :::exercise
 Triangle $ABC$ has centroid $G$ and median $AM=15$ cm.

@@ -11,9 +11,9 @@ minutes: 20
 - Vận dụng vào bài toán tam giác cân và bài toán thực tế về điểm cách đều ba vị trí.
 :::
 
-Giả sử ba làng $A$, $B$, $C$ không nằm trên một đường thẳng và muốn đào chung một giếng nước. Để công bằng, giếng phải cách đều cả ba làng. Liệu có điểm nào như vậy không, và nếu có thì tìm nó bằng cách nào?
+Ba làng $A$, $B$, $C$ không nằm trên cùng một đường thẳng. Người dân muốn đào chung một giếng nước sao cho từ làng nào đến giếng cũng xa như nhau nếu đo theo đường thẳng. Bạn có chắc tìm được vị trí ấy không? Nếu có một tấm bản đồ, bạn sẽ vẽ gì trước?
 
-Bài này trả lời câu hỏi đó. Nó cũng cho thấy một điều đẹp: khi vẽ ba đường đặc biệt trong tam giác, chúng không đi lung tung mà luôn gặp nhau ở đúng một điểm.
+Ta thử tìm những điểm cách đều hai làng trước, rồi xét thêm làng thứ ba. Cách làm này sẽ giúp bạn thấy vì sao ba đường trung trực của một tam giác cùng đi qua một điểm. Ta cũng sẽ tìm hiểu ba đường cao gặp nhau ở đâu.
 
 ## Đường trung trực và điểm cách đều ba đỉnh
 
@@ -26,7 +26,7 @@ Cho đoạn thẳng $AB=10$ cm, trung điểm $I$. Đường trung trực của 
 | $0$ | $5$ | $5$ |
 | $12$ | $13$ | $13$ |
 
-Với $h=12$, tam giác $MIA$ vuông tại $I$ có $MA=\sqrt{12^2+5^2}=13$, và tương tự $MB=13$. Với mọi vị trí của $M$, hai tam giác vuông $MIA$ và $MIB$ bằng nhau (cạnh góc vuông $MI$ chung, $IA=IB$), nên $MA=MB$.
+Khi $h=12$, xét tam giác $MIA$ vuông tại $I$, ta tính được $MA=\sqrt{12^2+5^2}=13$. Tính tương tự, ta có $MB=13$. Nếu di chuyển $M$ dọc theo đường trung trực, hai khoảng cách ấy có còn bằng nhau không? Hai tam giác vuông $MIA$ và $MIB$ có cạnh góc vuông $MI$ chung và $IA=IB$, nên chúng bằng nhau. Do đó, $MA=MB$.
 
 :::theorem Tính chất của đường trung trực
 - Mọi điểm nằm trên đường trung trực của một đoạn thẳng thì cách đều hai mút của đoạn thẳng đó.
@@ -212,11 +212,11 @@ Vậy giếng cách mỗi làng khoảng $7{,}0$ km.
 - Tam giác nhọn: $H$ ở trong; tam giác vuông: $H$ là đỉnh góc vuông; tam giác tù: $H$ ở ngoài.
 - Tam giác cân tại $A$: đường trung trực của $BC$ đi qua $A$ và là đường cao kẻ từ $A$.
 
-Điểm nằm trên đường trung trực luôn cách đều hai đầu đoạn thẳng, nên giao điểm ba đường trung trực là tâm đường tròn đi qua ba đỉnh. Ba đường cao cũng đồng quy, dù với tam giác tù điểm ấy lại nằm ngoài tam giác.
+Một điểm trên đường trung trực của đoạn thẳng cách đều hai đầu mút. Vì thế, giao điểm ba đường trung trực cách đều ba đỉnh và là tâm đường tròn đi qua cả ba đỉnh. Ba đường cao cũng gặp nhau tại một điểm. Nếu bạn vẽ một tam giác tù, hãy thử kéo dài các đường cao để tìm giao điểm ở ngoài tam giác.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một điểm trên đường trung trực cách đều hai điểm nào?
+**Gợi ý cho bài đầu.** Bạn thử chọn một điểm trên đường trung trực của đoạn thẳng. Điểm đó cách đều hai đầu mút nào?
 
 :::exercise
 Cho đoạn thẳng $AB$.

@@ -11,9 +11,9 @@ minutes: 28
 - Tính giá trị của đa thức và kiểm tra một số có là nghiệm của đa thức hay không.
 :::
 
-Hai cửa hàng gần trường bạn cho thuê xe đạp. Cửa hàng A thu phí giữ xe $12$ nghìn đồng và thêm $14$ nghìn đồng cho mỗi giờ thuê. Cửa hàng B thu phí giữ xe $30$ nghìn đồng và thêm $8$ nghìn đồng cho mỗi giờ. Thuê $2$ giờ thì cửa hàng A rẻ hơn, nhưng thuê $10$ giờ thì cửa hàng B lại rẻ hơn. Vậy từ lúc nào thì việc chọn cửa hàng đổi chiều?
+Gần trường bạn có hai cửa hàng cho thuê xe đạp. Cửa hàng A thu phí giữ xe $12$ nghìn đồng, mỗi giờ thuê tính thêm $14$ nghìn đồng. Ở cửa hàng B, phí giữ xe là $30$ nghìn đồng nhưng mỗi giờ thuê chỉ thêm $8$ nghìn đồng. Nếu thuê $2$ giờ, bạn sẽ trả ít hơn ở cửa hàng A. Nếu thuê $10$ giờ, cửa hàng B lại rẻ hơn. Vậy thuê bao lâu thì hai cửa hàng tính tiền bằng nhau?
 
-Muốn trả lời, ta không thể tính lại từng lần thuê. Ta cần một cách viết chung cho mọi số giờ, dùng một chữ thay cho "số giờ bất kì". Đó là việc của biểu thức đại số. Khi biểu thức có dạng đặc biệt, gồm các luỹ thừa của một chữ nhân với số rồi cộng lại, ta gọi nó là đa thức một biến. Đa thức xuất hiện khắp nơi: trong diện tích, thể tích, tiền công, chi phí, và là nền cho phần đại số các lớp sau.
+Thay vì tính lại tiền thuê cho từng số giờ, bạn thử dùng một chữ để chỉ số giờ thuê. Như vậy, chỉ cần một biểu thức đại số cho mỗi cửa hàng là bạn có thể tính tiền cho mọi lần thuê. Khi ta nhân các luỹ thừa của cùng một biến với các hệ số rồi cộng lại, ta được một đa thức một biến. Bạn còn gặp đa thức khi tính diện tích, thể tích, tiền công và nhiều khoản chi phí khác.
 
 ## Biểu thức đại số
 
@@ -34,7 +34,7 @@ Mỗi ô tính theo cùng một cách: lấy số giờ nhân với giá mỗi g
 Biểu thức đại số là biểu thức gồm các số, các chữ (đại diện cho các số, gọi là **biến**) và các dấu phép tính cộng, trừ, nhân, chia, luỹ thừa, có thể có dấu ngoặc. Khi thay các chữ bằng số, ta tính được **giá trị của biểu thức**.
 :::
 
-**Hiểu sâu hơn.** Chữ trong biểu thức đại số không phải là một số bí ẩn cần tìm. Nó là một "chỗ trống" để ta điền số vào. Biểu thức $12+14x$ là một cỗ máy: bỏ vào số giờ, lấy ra số tiền. Mỗi lần thay $x$ bằng một số khác, ta nhận được một giá trị khác của cùng một biểu thức.
+**Hiểu sâu hơn.** Chữ trong biểu thức đại số có thể đại diện cho nhiều giá trị. Chẳng hạn, với $12+14x$, bạn chỉ cần thay $x$ bằng số giờ định thuê là biết số tiền phải trả ở cửa hàng A, tính bằng nghìn đồng.
 
 :::example Viết biểu thức đại số
 Một mảnh đất hình chữ nhật có chiều dài hơn chiều rộng $4$ m. Gọi chiều rộng là $x$ (m).
@@ -191,11 +191,11 @@ Vậy thuê đúng $3$ giờ thì hai cửa hàng bằng nhau ($54$ nghìn đồ
 - Bậc là số mũ lớn nhất; hệ số cao nhất là hệ số của hạng tử bậc cao nhất; hệ số tự do là hạng tử không chứa biến.
 - Số $a$ là nghiệm của $P(x)$ khi $P(a)=0$.
 
-Biểu thức đại số cho phép ta dùng chữ để nói về cả một họ con số cùng lúc. Khi đã quen gọi tên bậc, hệ số và nghiệm, bạn sẽ thấy các phép tính với đa thức phía sau dễ theo hơn nhiều.
+Chỉ cần thay số giờ thuê vào cùng một biểu thức, bạn đã tính được chi phí cho nhiều chuyến đi khác nhau. Khi làm việc với đa thức, bạn hãy tập nhận ra bậc, các hệ số và tìm những giá trị của biến làm cho đa thức bằng không. Đó chính là các nghiệm của đa thức.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Giá vé nào ứng với từng nhóm người xem?
+**Gợi ý cho bài đầu.** Trước khi viết biểu thức, bạn hãy xem mỗi nhóm người xem phải mua vé với giá nào.
 
 :::exercise
 Một rạp chiếu phim bán vé người lớn giá $40$ nghìn đồng và vé trẻ em giá $25$ nghìn đồng. Một nhóm có $a$ người lớn và $b$ trẻ em.

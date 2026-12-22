@@ -11,9 +11,9 @@ minutes: 20
 - Apply the inequality to isosceles triangles and to real-life problems about distance and perimeter.
 :::
 
-Suppose you have three wooden sticks of length $30$ cm, $40$ cm and $80$ cm, and you want to join them into a triangular frame. However you place them, the two shorter sticks never quite reach each other across the longest one.
+You have three wooden sticks measuring $30$ cm, $40$ cm and $80$ cm. Try making a triangular frame. Place the shorter sticks at opposite ends of the longest one. However you turn them, there’s still a gap between their free ends.
 
-Here is a more familiar question: why is the walk from home to school always shorter by the direct road than through the bookshop? Both questions have the same answer, and it lives inside the triangle.
+Now imagine a straight path from home to school. Why is it further to go via a bookshop off that line? Join the three places on a sketch. Can you see the link with the wooden sticks?
 
 ## Which three lengths make a triangle?
 
@@ -190,11 +190,11 @@ So the fence is at least $42$ m and at most $62$ m long.
 - Equality happens when the three points are collinear; then there is no triangle.
 - The direct path between two points is shorter than a detour through a point that is not on the segment.
 
-The triangle inequality tells you whether three lengths can form a triangle at all. The handy trick is to check only whether the longest side is less than the sum of the other two.
+To decide whether three lengths can form a triangle, pick out the greatest length and compare it with the sum of the other two. If it is less than that sum, you can form a triangle.
 
 ## Practice
 
-**A question to start with.** Is the longest side shorter than the other two combined?
+**A question to start with.** Pick out the longest side first. Do the other two lengths add up to more than its length?
 
 :::exercise
 Which of the following sets of lengths (in cm) are the sides of a triangle?

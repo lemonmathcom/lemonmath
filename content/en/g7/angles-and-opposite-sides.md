@@ -11,9 +11,9 @@ minutes: 25
 - Compare oblique lines by their projections and use this in real problems.
 :::
 
-Suppose a triangular plot $ABC$ is used as a playground and three friends stand at the three corners. A surveyor measures the angle at $A$ as $100^\circ$, the angle at $B$ as $50^\circ$ and the angle at $C$ as $30^\circ$. Which two friends are the furthest apart?
+Three friends stand at the corners of a triangular playground $ABC$. A surveyor measures the angle at $A$ as $100^\circ$, at $B$ as $50^\circ$ and at $C$ as $30^\circ$. Can you tell which two friends are furthest apart using just those angles, without a tape measure?
 
-On the same playground, the friend at $A$ wants to run to a straight fence $d$ outside the plot as quickly as possible. Which way should they run? This lesson answers both questions, and the two answers are more closely connected than you might think.
+Now the friend at $A$ wants to run to a straight fence $d$ outside the playground. Which direction gives the shortest route? Try sketching both situations and see how the angles help you compare lengths.
 
 ## Angles and opposite sides in a triangle
 
@@ -303,7 +303,7 @@ angle B A C "65°"
 angle A B C "55°"
 :::
 
-**A question to start with.** What total helps you find the remaining angle from the other two?
+**A question to start with.** You know two angles. How can you use the angle sum of a triangle to find the third?
 
 :::exercise
 Triangle $ABC$ has $\angle A=65^\circ$, $\angle B=55^\circ$ (figure above). Find $\angle C$ and arrange the three sides of the triangle in increasing order.

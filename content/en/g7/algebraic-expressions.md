@@ -11,9 +11,9 @@ minutes: 28
 - Find the value of a polynomial and check whether a number is a root of it.
 :::
 
-Two shops near your school hire out bicycles. Shop A charges a deposit fee of $12$ thousand đồng plus $14$ thousand đồng for each hour. Shop B charges a deposit fee of $30$ thousand đồng plus $8$ thousand đồng for each hour. For $2$ hours Shop A is cheaper, but for $10$ hours Shop B is cheaper. So at what point does the better choice change?
+Two shops near your school hire out bicycles. Shop A charges a fixed fee of $12$ thousand đồng plus $14$ thousand đồng per hour. Shop B charges a higher fixed fee of $30$ thousand đồng but only $8$ thousand đồng per hour. For $2$ hours you pay less at Shop A, yet for $10$ hours Shop B works out cheaper. How long would you have to hire a bicycle for the two prices to match?
 
-To answer, we cannot recalculate for each length of hire. We need one way of writing the cost that works for every number of hours, using a letter for "any number of hours". That is the job of an algebraic expression. When the expression is built only from powers of one letter, each multiplied by a number and then added up, we call it a polynomial in one variable. Polynomials turn up everywhere: in areas, volumes, wages and costs, and they are the base for the algebra of later years.
+Try using a letter for the number of hours. You can then write one algebraic expression for each shop and use it to work out the cost for any hire period. Multiply powers of the same variable by numerical coefficients and add the terms together, and you have a polynomial in one variable. You’ll also meet polynomials when working out areas, volumes, wages and other costs.
 
 ## Algebraic expressions
 
@@ -34,7 +34,7 @@ Each cell is worked out in the same way: multiply the hours by the price per hou
 An algebraic expression is an expression made of numbers, letters (standing for numbers, called **variables**) and the signs of operations: addition, subtraction, multiplication, division and powers, possibly with brackets. When we replace the letters by numbers, we get the **value of the expression**.
 :::
 
-**Going deeper.** A letter in an algebraic expression is not a mystery number we must find. It is a "blank space" to fill in with numbers. The expression $12+14x$ is like a machine: put in the number of hours and out comes the cost. Each time we replace $x$ by a different number, we get a different value of the same expression.
+**Going deeper.** A letter in an algebraic expression can stand for different values. In $12+14x$, try replacing $x$ with the number of hours you plan to hire a bicycle. The result tells you how much you’ll pay at Shop A in thousands of đồng.
 
 :::example Writing an algebraic expression
 A rectangular plot of land is $4$ m longer than it is wide. Let the width be $x$ (m).
@@ -191,11 +191,11 @@ So for exactly $3$ hours the two shops cost the same ($54$ thousand đồng), an
 - The degree is the highest exponent; the leading coefficient belongs to the term of highest degree; the constant term is the term with no variable.
 - A number $a$ is a root of $P(x)$ when $P(a)=0$.
 
-Algebraic expressions let us use letters to talk about a whole family of numbers at once. Once you can name the degree, coefficients and roots, the work with polynomials ahead becomes much easier to follow.
+The same expression gives you the cost of each trip when you put in the number of hours. As you work with polynomials, practise identifying the degree and the coefficients. Can you find any values of the variable that make the polynomial zero? Those values are its roots.
 
 ## Practice
 
-**A question to start with.** Which ticket price applies to each group?
+**A question to start with.** Before writing your expression, check which ticket price applies to each group.
 
 :::exercise
 A cinema sells adult tickets at $40$ thousand đồng and child tickets at $25$ thousand đồng. A group has $a$ adults and $b$ children.

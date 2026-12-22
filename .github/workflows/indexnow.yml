@@ -1,0 +1,28 @@
+name: Gửi mọi trang cho IndexNow
+
+# Run by hand (Actions → "Gửi mọi trang cho IndexNow" → Run workflow). Sends every page of the live sitemap to IndexNow
+# (Bing, Microsoft Copilot and other engines). deploy.yml already sends new and changed pages after each deploy; this is
+# for a full resend, e.g. when the first send came before the engines had checked the key file (22/12/2026).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Send every page
+        run: |
+          curl -sS -m 60 -o /tmp/sitemap.xml https://lemonmath.com/sitemap.xml
+          node tools/indexnow.js /tmp/sitemap.xml
+      - name: Check the live files (robots.txt, llms.txt, lesson data)
+        run: |
+          curl -s https://lemonmath.com/robots.txt | head -8
+          curl -s https://lemonmath.com/llms.txt | head -3
+          curl -s https://lemonmath.com/vi/lop-10/combinatorics/binomial-theorem/ | grep -o '"license":"[^"]*"\|"datePublished":"[^"]*"\|"@type":"DefinedTerm"' | sort | uniq -c
