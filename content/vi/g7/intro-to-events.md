@@ -11,13 +11,13 @@ minutes: 20
 - Tính xác suất của biến cố trong các trò chơi rút thẻ, gieo xúc xắc, quay số.
 :::
 
-Giả sử lớp bạn có một trò chơi rút thẻ. Hộp có $10$ tấm thẻ giống hệt nhau, đánh số từ $1$ đến $10$. Bạn rút một thẻ mà không nhìn. Có hai luật để chọn: thắng $1$ điểm nếu rút được thẻ số chẵn, hoặc thắng $1$ điểm nếu rút được thẻ số chia hết cho $5$. Bạn chỉ được chọn một luật.
+Giờ ra chơi, lớp bạn bày một trò rút thẻ. Trong hộp có $10$ tấm thẻ cùng kích thước và hình dạng, đánh số từ $1$ đến $10$. Bạn sẽ rút một thẻ mà không nhìn vào hộp. Trước khi rút, bạn chỉ được chọn một trong hai luật chơi. Bạn có thể chọn nhận $1$ điểm nếu rút được số chẵn hoặc nhận $1$ điểm nếu rút được số chia hết cho $5$.
 
-Bạn sẽ chọn luật nào, và vì sao? Trong trò chơi này, có điều gì chắc chắn xảy ra và có điều gì không bao giờ xảy ra không?
+Bạn chọn luật nào để có nhiều cơ hội ghi điểm hơn? Thử kể tên những thẻ giúp bạn thắng theo từng luật. Có điều gì chắc chắn xảy ra khi bạn rút thẻ? Có điều gì không thể xảy ra?
 
 ## Phép thử và các kết quả có thể
 
-Rút một thẻ là một hoạt động mà ta không đoán trước được kết quả, nhưng biết chắc mọi thẻ có thể rút được là thẻ nào. Những hoạt động như vậy rất quen thuộc: tung đồng xu, gieo xúc xắc, quay vòng số ở hội chợ.
+Trước khi thò tay vào hộp, bạn chưa biết mình sẽ rút được thẻ nào, nhưng bạn có thể kể tên tất cả các thẻ có trong hộp. Khi tung đồng xu, gieo xúc xắc hay quay vòng số ở hội chợ, bạn có nhận thấy điều tương tự không?
 
 :::definition Phép thử ngẫu nhiên
 Phép thử ngẫu nhiên là một hoạt động mà ta không thể đoán trước kết quả, nhưng biết được tất cả các kết quả có thể xảy ra. Mỗi khả năng riêng lẻ gọi là một **kết quả**.
@@ -192,11 +192,11 @@ Vậy trò chơi không công bằng; sửa luật của Bình thành "số ch�
 - $0\le P(A)\le1$; chắc chắn thì $P=1$, không thể thì $P=0$.
 - Biến cố có nhiều kết quả thuận lợi hơn thì dễ xảy ra hơn.
 
-Biến cố là cách ta gọi tên những điều có thể xảy ra trong một phép thử. Phân biệt được biến cố chắc chắn, không thể và ngẫu nhiên là bước đầu tiên để nói về xác suất.
+Ta có thể mô tả một biến cố bằng cách chỉ ra những kết quả làm cho nó xảy ra. Bạn thử nhìn lại danh sách kết quả của phép thử. Biến cố xảy ra với tất cả các kết quả, không có kết quả nào hay chỉ một số kết quả? Câu trả lời giúp bạn phân biệt biến cố chắc chắn, không thể và ngẫu nhiên.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Có kết quả nào khiến biến cố không xảy ra không?
+**Gợi ý cho bài đầu.** Bạn thử tìm một kết quả khiến biến cố không xảy ra. Có kết quả nào như thế không?
 
 :::exercise
 Mỗi biến cố sau là chắc chắn, không thể hay ngẫu nhiên?

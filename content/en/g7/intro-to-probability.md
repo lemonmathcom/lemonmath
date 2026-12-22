@@ -11,13 +11,13 @@ minutes: 20
 - Solve simple real-life problems about probability.
 :::
 
-A box holds $12$ marbles of the same size: $5$ red, $4$ blue and $3$ yellow. Minh closes his eyes and takes out one marble. Is he likely or unlikely to get a red marble?
+Picture a box containing $12$ marbles of the same size, with $5$ red, $4$ blue and $3$ yellow. Minh closes his eyes and picks one marble. How likely is he to pick a red one?
 
-Saying "quite likely" or "not very likely" means different things to different people. A number would mean the same to everyone, and it would let us compare the chances of two different things. That number is called the probability. We begin with some very simple experiments.
+You might say “quite likely” because there are more red marbles than either blue or yellow ones. A friend might say “unlikely” because fewer than half the marbles are red. A number gives you both a common way to describe and compare chances. We call that number a probability.
 
 ## Let's explore
 
-Let's start with the simplest experiment: tossing a fair coin. When it lands, there are only two possible outcomes: heads (H) or tails (T). The coin is fair, so neither side is favoured. We say the two outcomes are equally likely.
+Try tossing a fair coin. It can land heads (H) or tails (T). Because the coin is fair, neither side is more likely to come up than the other. We say the two outcomes are equally likely.
 
 Take the event $A$: "The coin lands heads". Out of $2$ outcomes in total, only $1$ makes $A$ happen. So the chance of $A$ is $1$ out of $2$, that is $\dfrac12$.
 
@@ -121,7 +121,7 @@ So the probability of stopping on red is $\dfrac38$ and the probability of not s
 **Check.** The two probabilities add up to $\dfrac38+\dfrac58=1$, because the arrow either stops on red or it does not.
 :::
 
-Now we return to the two special cases: probability $0$ and probability $1$. When do they happen in a real problem?
+Think of an event with probability $0$ and another with probability $1$. How can you recognise these two cases in the next problem?
 
 :::example An impossible event and a certain event
 A box holds $4$ blue marbles and $3$ red marbles. One marble is taken at random. Find the probability of the event $H$: "A yellow marble is taken" and of the event $K$: "A blue or a red marble is taken".
@@ -172,13 +172,13 @@ So the probability of choosing a number divisible by $10$ is $\dfrac{1}{10}$.
 - Method: count $n$, count $k$, then form the ratio and simplify.
 - Always $0\le P(A)\le1$. An impossible event has $P=0$; a certain event has $P=1$.
 - To use the formula, the outcomes must be equally likely. When choosing marbles, treat each marble as one outcome.
-Back to the opening question: the chance of a red marble is no longer just "likely" or "unlikely". It is a definite number, found by counting the possible outcomes, counting the favourable ones, and dividing. Try a few practice questions to get used to the counting.
+Back at Minh’s box, count the red marbles and divide by the total number of marbles. Each marble is equally likely to be picked, so this ratio gives the probability of picking a red one.
 
-Probability measures how likely an event is with a number between zero and one. Compare ratios rather than raw counts, because that is where many people go wrong.
+A probability is a number between zero and one, inclusive. When comparing the chances of picking a red marble from two boxes, pay attention to both the number of red marbles and the total in each box.
 
 ## Practice
 
-**A question to start with.** Which scores are possible on one roll?
+**A question to start with.** Can you list every score you could get from a single roll of the die?
 
 :::exercise
 Roll a fair die.

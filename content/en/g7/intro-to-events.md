@@ -11,13 +11,13 @@ minutes: 20
 - Find the probability of an event in card, dice and spinner games.
 :::
 
-Suppose your class has a card game. A box holds $10$ identical cards numbered $1$ to $10$. You draw one card without looking. You may pick one of two rules: win $1$ point if you draw an even number, or win $1$ point if you draw a multiple of $5$. You may only choose one rule.
+Imagine playing a card game with your class at break time. A box holds $10$ cards of the same shape and size, numbered from $1$ to $10$. You draw a card without looking. Before you draw, you must choose one rule. You can win $1$ point for drawing an even number or $1$ point for drawing a multiple of $5$.
 
-Which rule would you choose, and why? And in this game, is there anything that is certain to happen, or something that can never happen?
+Which rule gives you a better chance of scoring? Try listing the cards that win under each rule. What is certain to happen when you draw a card? What could never happen?
 
 ## Experiments and possible outcomes
 
-Drawing a card is an activity whose result we cannot predict, although we know exactly which cards could come out. Activities like this are familiar: tossing a coin, rolling a dice, spinning a wheel at a fair.
+Before you reach into the box, you can list every card you might draw, even though you cannot predict which one you’ll get. Can you see how the same idea applies to tossing a coin, rolling a die or spinning a wheel at a fair?
 
 :::definition Random experiment
 A random experiment is an activity whose result we cannot predict, but whose possible results we all know. Each separate possible result is called an **outcome**.
@@ -192,11 +192,11 @@ So the game is not fair; changing Bình's rule to "the number of dots is greater
 - $0\le P(A)\le1$; certain means $P=1$, impossible means $P=0$.
 - An event with more favourable outcomes is more likely.
 
-An event is how we name something that might happen in an experiment. Telling certain, impossible and random events apart is the first step towards talking about probability.
+You can describe an event by listing the outcomes that make it happen. Look back at all the possible outcomes. Does the event happen for all of them, none of them or just some of them? That tells you whether the event is certain, impossible or random.
 
 ## Practice
 
-**A question to start with.** Is there an outcome in which the event does not happen?
+**A question to start with.** Can you find even one outcome for which the event does not happen?
 
 :::exercise
 Is each of the following events certain, impossible or random?

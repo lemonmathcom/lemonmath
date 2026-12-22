@@ -11,13 +11,13 @@ minutes: 20
 - Giải các bài toán thực tế đơn giản về xác suất.
 :::
 
-Một hộp có $12$ viên bi cùng kích thước: $5$ viên đỏ, $4$ viên xanh và $3$ viên vàng. Minh nhắm mắt lấy ra một viên bi. Khả năng lấy được viên bi đỏ nhiều hay ít?
+Trong hộp có $12$ viên bi cùng kích thước, gồm $5$ viên đỏ, $4$ viên xanh và $3$ viên vàng. Minh nhắm mắt lấy ra một viên bi. Theo bạn, khả năng Minh lấy được bi đỏ là nhiều hay ít?
 
-Nói "nhiều" hay "ít" thì mỗi người hiểu một kiểu. Nếu có một con số đo khả năng ấy, ai cũng hiểu như nhau, và ta so sánh được khả năng của hai việc khác nhau. Con số ấy gọi là xác suất. Ta bắt đầu từ những phép thử thật đơn giản.
+Bạn có thể cho là “nhiều” vì bi đỏ nhiều hơn từng màu còn lại. Một bạn khác lại bảo “ít” vì số bi đỏ chưa bằng một nửa số bi trong hộp. Ta cần một con số để cả hai cùng hiểu và so sánh được khả năng xảy ra của các biến cố. Con số ấy gọi là xác suất.
 
 ## Cùng khám phá
 
-Hãy bắt đầu với phép thử đơn giản nhất: tung một đồng xu cân đối. Đồng xu rơi xuống thì chỉ có hai kết quả có thể: mặt sấp (S) hoặc mặt ngửa (N). Đồng xu cân đối, nên không mặt nào dễ ra hơn mặt nào. Ta nói hai kết quả này có khả năng như nhau.
+Bạn thử tung một đồng xu cân đối. Khi đồng xu rơi xuống, ta có thể thấy mặt sấp (S) hoặc mặt ngửa (N). Vì đồng xu cân đối nên không mặt nào dễ xuất hiện hơn mặt kia. Ta nói hai kết quả này có khả năng như nhau.
 
 Ta xét biến cố $A$: "Mặt sấp xuất hiện". Trong tổng số $2$ kết quả, chỉ có $1$ kết quả làm cho $A$ xảy ra. Vậy khả năng của $A$ là $1$ trên $2$, tức là $\dfrac12$.
 
@@ -121,7 +121,7 @@ Vậy xác suất dừng ở phần đỏ là $\dfrac38$, xác suất không d�
 **Kiểm tra.** Hai xác suất cộng lại bằng $\dfrac38+\dfrac58=1$, vì mũi tên hoặc dừng ở phần đỏ, hoặc không.
 :::
 
-Giờ ta quay lại hai trường hợp đặc biệt vừa nói: xác suất bằng $0$ và xác suất bằng $1$. Chúng xảy ra khi nào trong một bài toán cụ thể?
+Hãy thử nghĩ đến một biến cố có xác suất bằng $0$ và một biến cố có xác suất bằng $1$. Bạn nhận ra hai trường hợp ấy trong bài toán sau bằng cách nào?
 
 :::example Biến cố không thể và biến cố chắc chắn
 Một hộp có $4$ bi xanh và $3$ bi đỏ. Lấy ngẫu nhiên một viên bi. Tính xác suất của biến cố $H$: "Lấy được bi vàng" và biến cố $K$: "Lấy được bi xanh hoặc bi đỏ".
@@ -172,13 +172,13 @@ Vậy xác suất chọn được số chia hết cho $10$ là $\dfrac{1}{10}$.
 - Cách làm: đếm $n$, đếm $k$, rồi lập tỉ số và rút gọn.
 - Luôn có $0\le P(A)\le1$. Biến cố không thể có $P=0$, biến cố chắc chắn có $P=1$.
 - Muốn dùng công thức, các kết quả phải có khả năng như nhau. Trong bài toán chọn bi, ta coi mỗi viên bi là một kết quả.
-Quay lại câu hỏi đầu bài: khả năng lấy được bi đỏ không còn là "nhiều" hay "ít" nữa, mà là một con số cụ thể, có được nhờ đếm số kết quả có thể, đếm số kết quả thuận lợi, rồi chia. Bạn làm thêm vài bài luyện tập để quen với việc đếm nhé.
+Quay lại hộp bi của Minh, bạn hãy đếm số viên bi đỏ rồi chia cho tổng số viên bi trong hộp. Vì mỗi viên đều có cơ hội được chọn như nhau, tỉ số đó cho ta xác suất lấy được bi đỏ.
 
-Xác suất cho biết khả năng xảy ra của biến cố bằng một con số từ không đến một. Bạn nhớ so sánh theo tỉ số chứ đừng chỉ đếm số lượng, đó là chỗ nhiều người dễ nhầm.
+Xác suất là một số từ không đến một. Khi so sánh cơ hội lấy được bi đỏ từ hai hộp, bạn nhớ xét cả số bi đỏ lẫn tổng số bi trong từng hộp.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một lần gieo có thể cho những số chấm nào?
+**Gợi ý cho bài đầu.** Bạn thử liệt kê tất cả các số chấm có thể xuất hiện trong một lần gieo xúc xắc.
 
 :::exercise
 Gieo một con xúc xắc cân đối.
