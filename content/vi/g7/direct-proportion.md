@@ -13,7 +13,7 @@ minutes: 28
 
 Giả sử một chiếc xe máy đi đều với vận tốc $40$ km/h. Sau $1$ giờ xe đi được $40$ km, sau $2$ giờ được $80$ km, sau $3$ giờ được $120$ km. Thời gian tăng gấp đôi thì quãng đường cũng tăng gấp đôi. Bây giờ đổi câu chuyện: ta cần đi một chặng dài $120$ km. Đi với vận tốc $30$ km/h mất $4$ giờ, đi với $60$ km/h chỉ mất $2$ giờ. Lần này vận tốc tăng gấp đôi thì thời gian lại giảm đi một nửa.
 
-Cả hai tình huống đều có hai đại lượng cùng thay đổi, nhưng chúng thay đổi theo hai cách ngược nhau. Khi một đại lượng gấp lên $2$ lần, đại lượng kia lúc thì gấp lên $2$ lần, lúc lại giảm đi $2$ lần. Làm sao biết đang ở trường hợp nào, và biết rồi thì tính ra số chưa biết thế nào? Đó là nội dung của bài này.
+Trong mỗi chuyến đi, bạn thử chỉ ra đại lượng nào được giữ cố định. Vì sao khi một đại lượng tăng gấp $2$ lần, đại lượng kia có lúc tăng gấp $2$ lần, có lúc lại giảm đi $2$ lần? Nhận ra mối quan hệ ấy sẽ giúp bạn tìm giá trị còn thiếu.
 
 ## Đại lượng tỉ lệ thuận
 
@@ -42,7 +42,7 @@ $$\frac{y_1}{x_1}=\frac{y_2}{x_2}=k\qquad\text{và}\qquad \frac{x_1}{x_2}=\frac{
 
 **Vì sao?** Từ $y_1=kx_1$ và $y_2=kx_2$ ta có $\dfrac{y_1}{x_1}=k$ và $\dfrac{y_2}{x_2}=k$. Chia $y_1=kx_1$ cho $y_2=kx_2$ vế theo vế, hệ số $k$ được rút gọn, ta có $\dfrac{y_1}{y_2}=\dfrac{x_1}{x_2}$.
 
-Ta có thể nhìn tính chất này trên đồ thị. Với mỗi cặp $(t; s)$ trong bảng, ta đánh dấu một điểm, trục ngang là thời gian, trục dọc là quãng đường.
+Bạn thử biểu diễn từng cặp $(t; s)$ trong bảng bằng một điểm trên đồ thị. Đọc thời gian trên trục ngang và quãng đường trên trục dọc. Bạn nhận thấy gì về vị trí của các điểm vừa đánh dấu?
 
 :::graph Quãng đường $s=40t$ theo thời gian $t$
 alt: Các điểm (1, 40), (2, 80), (3, 120), (4, 160) nằm trên một đường thẳng đi qua gốc toạ độ O
@@ -172,7 +172,7 @@ Suy ra $x=\dfrac{6\cdot20}{8}=15$. Vậy $8$ công nhân xây xong bức tườn
 *Nhìn lại.* Thử lại bằng tích: $6\cdot20=120$ và $8\cdot15=120$, hai tích bằng nhau. Con số $120$ có thể hiểu là tổng khối lượng công việc, tính bằng "công" (một công là công việc một người làm trong một ngày). Kết quả có hợp lí không? Có, vì nhiều người hơn thì số ngày phải ít hơn $20$. Tuy nhiên, kết quả chỉ đúng khi năng suất mọi người như nhau và họ cùng làm việc suốt thời gian đó.
 :::
 
-Một dạng bài thường gặp là chia một số thành các phần theo tỉ lệ thuận, và bài sau đây dùng lại tính chất của dãy tỉ số bằng nhau mà bạn đã học.
+Khi cần chia một số thành các phần tỉ lệ thuận với những số cho trước, bạn có thể dùng lại dãy tỉ số bằng nhau ở bài trước. Thử xem trong ví dụ sau, ta cần đặt những số nào ở mẫu.
 
 :::example Chia theo tỉ lệ thuận
 Ba lớp $7A$, $7B$, $7C$ có $32$, $36$, $40$ học sinh. Nhà trường giao trồng $216$ cây xanh, số cây mỗi lớp trồng tỉ lệ thuận với số học sinh của lớp. Hỏi mỗi lớp phải trồng bao nhiêu cây?
@@ -231,7 +231,7 @@ Vậy ba phần là $390$, $260$ và $130$. Phần ứng với số nhỏ nhất
 - Chia theo tỉ lệ thuận thì dùng dãy tỉ số bằng nhau; chia theo tỉ lệ nghịch với các số thì chia theo tỉ lệ thuận với các số nghịch đảo.
 - Bài toán thực tế: xác định kiểu liên hệ trước, rồi mới tính, và nhớ nêu điều kiện năng suất hoặc giá không đổi.
 
-Trước khi lập tỉ lệ, bạn chỉ cần tự hỏi khi một đại lượng tăng thì đại lượng kia tăng theo hay giảm đi. Câu hỏi nhỏ ấy giúp bạn chọn đúng giữa tỉ lệ thuận và tỉ lệ nghịch.
+Trước khi lập tỉ lệ, bạn hãy tự hỏi điều gì được giữ nguyên. Với hai đại lượng dương tỉ lệ thuận, thương của hai giá trị tương ứng không đổi. Với hai đại lượng tỉ lệ nghịch, tích của chúng không đổi.
 
 ## Luyện tập
 

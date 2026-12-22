@@ -11,9 +11,9 @@ minutes: 25
 - Giải bài toán thực tế về pha trộn, xây dựng và chia tiền theo tỉ lệ.
 :::
 
-Giả sử bác Hùng sắp trát tường và trộn vữa theo công thức quen của thợ xây: cứ $2$ bao xi măng thì trộn với $7$ bao cát, tức xi măng và cát theo tỉ lệ $2:7$. Hôm nay bác đã chở về $63$ bao cát. Bác cần mua thêm bao nhiêu bao xi măng để vữa đúng tỉ lệ?
+Để trát tường, bác Hùng định trộn vữa theo công thức cứ $2$ bao xi măng thì dùng $7$ bao cát. Như vậy, tỉ lệ xi măng và cát là $2:7$. Hôm nay bác đã chở về $63$ bao cát. Bác cần mua thêm bao nhiêu bao xi măng để giữ đúng tỉ lệ ấy?
 
-Bạn đã quen với tỉ số ở lớp 6. Bài này đi thêm một bước: khi hai tỉ số bằng nhau, ta có một công cụ rất gọn để tìm số còn thiếu, và khi có nhiều tỉ số bằng nhau cùng lúc, ta có thể chia một khoản tiền hay một mẻ vữa đúng theo tỉ lệ cho trước mà không phải thử từng số.
+Ở lớp 6, bạn đã dùng tỉ số để so sánh hai số. Bây giờ, bạn thử nghĩ xem tỉ số nào phải giữ nguyên khi bác Hùng trộn một mẻ vữa lớn hơn. Viết hai tỉ số bằng nhau sẽ giúp bạn tìm số còn thiếu. Nếu có cả một dãy tỉ số bằng nhau, bạn còn có thể chia một khoản tiền theo tỉ lệ cho trước.
 
 ## Tỉ lệ thức
 
@@ -57,7 +57,7 @@ c) Ta có $1{,}2:1{,}8=\dfrac{1{,}2}{1{,}8}$ và $2:3=\dfrac23$. Vì $1{,}2\cdot
 Vậy các cặp ở a) và c) lập được tỉ lệ thức, cặp ở b) thì không.
 :::
 
-Khi đã có tính chất nhân chéo, tìm một số chưa biết trong tỉ lệ thức chỉ còn là giải một phương trình bậc nhất.
+Nếu một trong các số của tỉ lệ thức còn thiếu, bạn thử nhân chéo xem. Ta sẽ được một phương trình bậc nhất để tìm số đó.
 
 :::example Tìm số chưa biết
 Tìm $x$, biết:
@@ -83,7 +83,7 @@ $$\frac69=\frac{10}{15},\qquad \frac6{10}=\frac9{15},\qquad \frac{15}9=\frac{10}
 Kiểm tra bằng cách rút gọn: các tỉ số ở bốn đẳng thức lần lượt bằng $\dfrac23$, $\dfrac35$, $\dfrac53$, $\dfrac32$ (cả hai vế mỗi lần). Vậy ta lập được bốn tỉ lệ thức như trên.
 :::
 
-Bây giờ ta trả lời câu hỏi của bác Hùng, đi đủ bốn bước của việc giải một bài toán.
+Quay lại mẻ vữa của bác Hùng, ta cùng đi từng bước, từ lúc xác định tỉ lệ cần giữ đến khi kiểm tra kết quả.
 
 :::example Trộn vữa
 Giả sử công thức trộn vữa là: xi măng và cát theo tỉ lệ $2:7$. Bác Hùng đã có $63$ bao cát. Hỏi bác cần bao nhiêu bao xi măng?
@@ -179,7 +179,7 @@ Vậy Hà nhận $4$ triệu đồng, Hùng nhận $6$ triệu đồng, Lan nh�
 - Biết tổng thì dùng tổng, biết hiệu thì dùng hiệu, và tử với mẫu phải lấy cùng thứ tự.
 - Bài toán thực tế: đặt ẩn, lập dãy tỉ số, áp dụng tính chất rồi thử lại.
 
-Tỉ lệ thức và dãy tỉ số bằng nhau là công cụ để chia một tổng theo những phần tỉ lệ cho trước. Tính chất tích chéo là cách nhanh nhất để kiểm tra hai tỉ số có bằng nhau hay không.
+Muốn kiểm tra hai tỉ số có bằng nhau không, bạn hãy so sánh hai tích chéo. Còn khi cần chia một tổng theo tỉ lệ cho trước, bạn thử viết các phần cần tìm thành một dãy tỉ số bằng nhau.
 
 ## Luyện tập
 
@@ -198,7 +198,7 @@ c) $1{,}5:2{,}5$ và $3:5$.
 **Kiến thức:** hai tỉ số lập được tỉ lệ thức khi tích chéo bằng nhau.
 
 **Gợi ý các bước:**
-1. a) Tính $15\cdot35$ và $21\cdot25$.
+1. a) Tính hai tích chéo $15\cdot35$ và $21\cdot25$ rồi so sánh kết quả.
 2. b) Tính $7\cdot35$ và $12\cdot21$.
 3. c) Viết $1{,}5:2{,}5=\dfrac{1{,}5}{2{,}5}$, rồi tính $1{,}5\cdot5$ và $2{,}5\cdot3$.
 
