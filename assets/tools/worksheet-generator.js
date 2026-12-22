@@ -177,7 +177,7 @@ function wsUI(root, B) {
     $('ws-title').value = o.title || '';
     /* "My worksheets" (22/12/2026): a worksheet kept with its settings and its number, so the same sheet (the same
        questions in the same order) can be printed again next year, or a fresh one made from it with "New questions". */
-    function sheetName(x) { var g = x.src === 'bank' ? $('ws-bg') && $('ws-bg').selectedOptions[0] : null; return (x.title || S.defTitle) + (g && g.value ? ' · ' + g.textContent : '') + ' · ' + x.seed; }
+    function sheetName(x) { var g = x.src === 'bank' ? $('ws-bg') && $('ws-bg').selectedOptions[0] : null; return (x.title || S.defTitle) + (g && g.value ? ' · ' + g.textContent : ''); }
     L.savedList($('ws-saved'), { store: store, key: 'saved', name: sheetName,
       get: function () { return shared ? null : JSON.parse(JSON.stringify(o)); },
       open: function (v) { store.set('opts', v); root.location.href = root.location.pathname; } });
