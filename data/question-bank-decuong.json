@@ -3831,6 +3831,22 @@
    "year": "2025-2026",
    "href": "",
    "sha1": "82b0a82ad2bc12851065ec666ae92163c0b745a8"
+  },
+  "swvbt2": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì I môn Toán 9 năm học 2025–2026 – Trường THCS Nguyễn Văn Trỗi",
+   "source": "Trường THCS Nguyễn Văn Trỗi",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "65dc6046a7f3070de237b91e1b3d074be6d8eafa"
+  },
+  "yvxm7f": {
+   "grade": 9,
+   "title": "Đề kiểm tra cuối học kì II môn Toán 9 năm học 2025–2026 – Trường THCS Phương Đông",
+   "source": "Trường THCS Phương Đông",
+   "year": "2025-2026",
+   "href": "",
+   "sha1": "7aab890f6065aa1994f26e17fe48de78d2f86479"
   }
  },
  "questions": [
@@ -52415,6 +52431,174 @@
    "answer": "C",
    "solution": "Diện tích toàn phần là $6\\cdot 30^2=5400\\,cm^2$.",
    "lesson": "g7/g7-cuboids-and-cubes",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "swvbt2",
+   "type": "mc",
+   "anchor": "cau-4",
+   "title": "Câu 4",
+   "skill": "Căn bậc ba và căn thức bậc ba",
+   "variant": false,
+   "prompt": "Ta có: $\\sqrt[3]{27} = ?$",
+   "options": [
+    "$54$",
+    "$3$",
+    "$-3$",
+    "$3$ và $-3$"
+   ],
+   "answer": "B",
+   "solution": "Vì $3^3 = 27$ nên $\\sqrt[3]{27} = 3$.",
+   "lesson": "g9/cube-roots",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "swvbt2",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Căn bậc hai và căn thức bậc hai",
+   "variant": false,
+   "prompt": "Với $A$ là một biểu thức đại số bất kì, điều kiện để căn thức bậc hai $\\sqrt{A}$ xác định là:",
+   "options": [
+    "$A > 0$",
+    "$A < 0$",
+    "$A \\ge 0$",
+    "$A \\le 0$"
+   ],
+   "answer": "C",
+   "solution": "Căn thức bậc hai $\\sqrt{A}$ xác định (có nghĩa) khi biểu thức dưới dấu căn không âm, tức $A \\ge 0$.",
+   "lesson": "g9/square-roots-radicals",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "swvbt2",
+   "type": "mc",
+   "anchor": "cau-6",
+   "title": "Câu 6",
+   "skill": "Căn bậc ba và căn thức bậc ba",
+   "variant": false,
+   "prompt": "Khẳng định nào sau đây là đúng khi nói về căn thức bậc ba của biểu thức $A$?",
+   "options": [
+    "Không xác định",
+    "Luôn xác định",
+    "$A \\ge 0$",
+    "$A \\le 0$"
+   ],
+   "answer": "B",
+   "solution": "Căn thức bậc ba $\\sqrt[3]{A}$ luôn xác định với mọi giá trị của biểu thức $A$.",
+   "lesson": "g9/cube-roots",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "swvbt2",
+   "type": "mc",
+   "anchor": "cau-10",
+   "title": "Câu 10",
+   "skill": "Vị trí tương đối của hai đường tròn",
+   "variant": false,
+   "prompt": "Cho hai đường tròn $(O; 5\\text{ cm})$; $(O'; 4\\text{ cm})$ với $OO' = 9\\text{ cm}$. Kết luận nào sau đây đúng về vị trí tương đối của hai đường tròn?",
+   "options": [
+    "Hai đường tròn cắt nhau",
+    "Hai đường tròn ở ngoài nhau",
+    "Hai đường tròn tiếp xúc ngoài",
+    "Hai đường tròn tiếp xúc trong"
+   ],
+   "answer": "C",
+   "solution": "Vì $OO' = R + r$ ($9 = 5 + 4$) nên hai đường tròn tiếp xúc ngoài.",
+   "lesson": "g9/two-circle-positions",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yvxm7f",
+   "type": "mc",
+   "anchor": "cau-1",
+   "title": "Câu 1",
+   "skill": "Hàm số y = ax² (a ≠ 0)",
+   "variant": false,
+   "prompt": "Điểm đối xứng với điểm $(x;y)$ qua trục $Oy$ là",
+   "options": [
+    "$(0;0)$",
+    "$(-x;y)$",
+    "$(x;y)$",
+    "$(x;-y)$"
+   ],
+   "answer": "B",
+   "solution": "Đối xứng qua trục $Oy$ đổi dấu hoành độ, giữ nguyên tung độ.",
+   "lesson": "g9/function-y-equals-ax2",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yvxm7f",
+   "type": "mc",
+   "anchor": "cau-3",
+   "title": "Câu 3",
+   "skill": "Định lí Viète và ứng dụng",
+   "variant": false,
+   "prompt": "Gọi $x_1,x_2$ là hai nghiệm của phương trình $2x^2+11x+7=0$, khi đó ta có",
+   "options": [
+    "$x_1+x_2=\\frac{11}{2};\\ x_1x_2=\\frac{7}{2}$",
+    "$x_1+x_2=-\\frac{11}{2};\\ x_1x_2=\\frac{7}{2}$",
+    "$x_1+x_2=\\frac{7}{2};\\ x_1x_2=\\frac{11}{2}$",
+    "$x_1+x_2=\\frac{7}{2};\\ x_1x_2=-\\frac{11}{2}$"
+   ],
+   "answer": "B",
+   "solution": "Theo hệ thức Viète, $x_1+x_2=-\\frac{11}{2}$ và $x_1x_2=\\frac{7}{2}$.",
+   "lesson": "g9/vietes-theorem",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yvxm7f",
+   "type": "mc",
+   "anchor": "cau-5",
+   "title": "Câu 5",
+   "skill": "Bảng tần số và biểu đồ tần số",
+   "variant": false,
+   "prompt": "Biểu đồ tần số dạng cột là",
+   "options": [
+    "biểu đồ đoạn thẳng với trục ngang biểu diễn tần số.",
+    "biểu đồ cột với trục ngang biểu diễn tần số.",
+    "biểu đồ cột với trục đứng biểu diễn tần số.",
+    "biểu đồ đoạn thẳng với trục đứng biểu diễn tần số."
+   ],
+   "answer": "C",
+   "solution": "Trục ngang biểu diễn giá trị của dấu hiệu, trục đứng biểu diễn tần số.",
+   "lesson": "g9/frequency-tables-charts",
+   "levels": [
+    "TH"
+   ]
+  },
+  {
+   "code": "yvxm7f",
+   "type": "mc",
+   "anchor": "cau-9",
+   "title": "Câu 9",
+   "skill": "Đa giác đều",
+   "variant": false,
+   "prompt": "Cho ngũ giác đều $MNPQR$ có tâm $O$. Phép quay nào với tâm $O$ biến ngũ giác đều $MNPQR$ thành chính nó?",
+   "options": [
+    "$60^\\circ$",
+    "$72^\\circ$",
+    "$90^\\circ$",
+    "$120^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Góc quay đưa mỗi đỉnh đến đỉnh kế tiếp là $\\frac{360^\\circ}{5}=72^\\circ$.",
+   "lesson": "g9/regular-polygons",
    "levels": [
     "TH"
    ]
