@@ -65,6 +65,8 @@ Nếu thấy con căng thẳng khi bấm giờ, bỏ đồng hồ đi. Nhanh ch�
 
 Song song, cho con học các bài [bảng nhân 3](lesson:three-times-table), [bảng nhân 4](lesson:four-times-table), [bảng nhân 6](lesson:six-times-table), [bảng nhân 7](lesson:seven-times-table), [bảng nhân 8](lesson:eight-times-table), [bảng nhân 9](lesson:nine-times-table) và làm bài kiểm tra cuối bài để xem đã chắc chưa.
 
+Thuộc bảng nhân là chuyện của nhiều tuần ngắn đều đặn, không phải của một buổi tối dồn ép. Khi con nhớ được một bảng, bố mẹ đừng quên nói với con rằng mình đã nhìn thấy sự kiên trì ấy.
+
 ## Nguồn tham khảo
 
 - Dunlosky, J. và cộng sự (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest*, 14(1), 4–58. [Tóm tắt của APS](https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html)

@@ -7,7 +7,7 @@ order: 8
 date: 2026-12-13
 ---
 
-Bạn và con thử tìm một đề Toán vào lớp 10 đã công bố ở tỉnh, thành phố mình. Xem tên địa phương và năm thi ở đầu đề. Rồi để con chọn một câu đã học và một câu chưa biết bắt đầu từ đâu.
+Bố mẹ và con thử tìm một đề Toán vào lớp 10 đã công bố ở tỉnh, thành phố mình. Xem tên địa phương và năm thi ở đầu đề. Rồi để con chọn một câu đã học và một câu chưa biết bắt đầu từ đâu.
 
 Với câu thứ hai, thử hỏi “Phần này lớp con học đến chưa?” Nếu chưa học, cứ để lại. Nếu đã học, con có thể chọn một ví dụ trong vở để xem lại trước khi thử lần nữa.
 
@@ -55,6 +55,8 @@ Không học thêm dạng mới. Đọc lại sổ lỗi, làm lại những câ
 - Tránh so sánh con với bạn bè hoặc anh chị trong nhà.
 - Dồn quá nhiều lớp học thêm đến mức con không còn thời gian tự làm bài và chữa bài.
 - Tránh nhắc chuyện thi cử trong mọi bữa ăn và đọc [Con sợ môn Toán](/vi/phu-huynh/con-so-mon-toan/) khi con lo âu kéo dài.
+
+Kì thi vào lớp 10 là chặng đường dài với cả nhà, chứ không riêng gì con. Khi bố mẹ giữ được nhịp sinh hoạt bình thường và chỉ hỏi han vừa đủ, con sẽ có thêm sức để ôn bền bỉ đến ngày thi.
 
 ## Nguồn tham khảo
 

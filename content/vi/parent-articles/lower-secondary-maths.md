@@ -14,7 +14,7 @@ Chương trình Toán trung học cơ sở chuyển dần từ tính toán cụ 
 
 ## Dấu hiệu nhận biết con đang hổng kiến thức
 
-Con thường lúng túng rõ rệt khi gặp bài toán dùng chữ thay cho số, hay nhầm dấu trừ trước dấu ngoặc hoặc rút gọn sai phân thức. Trong hình học, dấu hiệu dễ thấy là con vẽ hình quá nhỏ, không ghi giả thiết lên hình nên nhìn vào đề bài thấy rối. Ngoài ra, nếu con học thuộc lòng từng dạng bài mẫu nhưng chỉ cần đề đổi cách hỏi là dừng bút, con đang thiếu khả năng phân tích cấu trúc bài toán.
+Khi bài toán bắt đầu dùng chữ thay cho số, rất nhiều học sinh THCS thấy lúng túng thật sự, nên bố mẹ đừng lo nếu con cũng vậy. Bố mẹ có thể để ý xem con có hay nhầm dấu trừ trước dấu ngoặc hay rút gọn sai phân thức không. Trong hình học, dấu hiệu dễ thấy là con vẽ hình quá nhỏ và chưa ghi giả thiết lên hình, nên nhìn vào đề thấy rối. Còn nếu con thuộc từng dạng bài mẫu mà đề chỉ đổi cách hỏi là dừng bút, con đang cần thêm thời gian để hiểu vì sao mỗi bước lại làm như vậy.
 
 ## Việc bố mẹ làm được trong 10 phút mỗi tuần
 
@@ -28,6 +28,8 @@ Nếu con viết $5-(x+2)=5-x+2$, hãy hỏi “Khi $x=2$, hai vế cùng bằng
 
 ## Cách tận dụng Lemonmath và mốc chuyển cấp
 
-Trên Lemonmath, bố mẹ có thể hướng dẫn con mở đúng bài học theo từng khối lớp để đọc tóm tắt song ngữ, sau đó luyện theo mức từ cơ bản đến vận dụng rồi làm bài ôn chương để rà soát lỗ hổng. Cẩm nang học tập trên trang cũng giúp con hình thành thói quen tự kiểm tra điều kiện xác định và đối chiếu đáp số. Kết thúc lớp 9 là cột mốc chuyển cấp quan trọng, khi con cần nắm chắc kỹ năng biến đổi đại số, giải phương trình và trình bày lập luận hình học mạch lạc để sẵn sàng bước vào bậc học cao hơn.
+Trên Lemonmath, con có thể mở đúng bài học của lớp mình để đọc phần tóm tắt song ngữ. Sau đó, con luyện theo mức từ cơ bản đến vận dụng, rồi làm bài ôn chương để tự soi ra chỗ còn hổng. Các cẩm nang trên trang cũng giúp con quen dần với việc kiểm tra điều kiện xác định và đối chiếu đáp số.
+
+Cuối lớp 9 là một mốc chuyển cấp quan trọng với cả nhà. Nếu đến lúc ấy con biến đổi đại số chắc tay và trình bày lập luận hình học mạch lạc, con sẽ bước lên bậc học mới với nhiều tự tin hơn.
 
 [Cẩm nang hệ phương trình](/vi/cam-nang/he-hai-phuong-trinh-bac-nhat-hai-an/) và [ôn chương](review:g9-simultaneous-equations).

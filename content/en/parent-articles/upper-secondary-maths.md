@@ -14,11 +14,11 @@ Upper secondary mathematics expands significantly toward functional thinking, mo
 
 ## Signs Your Child Is Overwhelmed
 
-Students often struggle when they memorize dozens of trigonometric or derivative formulas in isolation without understanding graphs and rates of change. Another common sign is solving short routine questions easily while losing direction on multi-step problems or longer real-world modeling tasks. If your child stays up late studying without seeing steady progress, they may be reviewing too broadly instead of targeting recurring mistakes.
+Maths starts to feel heavy when a teenager memorises dozens of trigonometry or derivative formulas in isolation, without picturing whether the graph is rising or falling. Another sign is handling short routine questions easily but losing direction on multi-step or wordy real-world problems. If your child keeps staying up late without seeing progress, they may be revising too broadly. What helps then is pausing on the few mistakes that keep coming back.
 
 ## What Parents Can Do in 10 Minutes a Week
 
-Once a week, parents can spend about 10 minutes in a relaxed conversation checking in on their child's study plan and asking which topic is taking the most energy. You do not need to explain advanced math; simply helping your child pick the three most common mistake types from the week to review first keeps self-study focused and manageable.
+Once a week, spend about 10 minutes in a relaxed chat about your child's study plan, and ask which topic is taking the most energy. You do not need to explain any advanced maths. Simply help your child pick the three kinds of question that tripped them up most that week, so they review those before starting a new paper.
 
 ## Helpful Prompts to Support Your Child
 
@@ -28,6 +28,8 @@ When revisiting an optimisation problem, ask, “Is your result a length or an a
 
 ## Using Lemonmath and the Grade 12 Milestone
 
-On Lemonmath, students can read bilingual lessons to clarify definitions, practice by difficulty level to strengthen individual skills, complete chapter reviews, and consult self-study guides to maintain a balanced schedule. Reaching the end of Grade 12 marks the completion of secondary education and preparation for graduation and university entrance, where steady conceptual understanding, clear reasoning, and healthy rest habits help students perform with confidence.
+On Lemonmath, your child can read bilingual lessons to pin down definitions, then practise level by level to strengthen each skill. Chapter reviews and the self-study handbooks help them keep a revision plan that is steady rather than crammed.
+
+The end of Grade 12 closes the school years and opens the door to graduation exams and university entrance. At that stage, solid understanding, clear thinking and enough sleep carry a teenager further than any late night.
 
 [Handbook on applications of derivatives](/handbooks/derivative-applications-function-analysis/) and [chapter review](review:derivative-applications).

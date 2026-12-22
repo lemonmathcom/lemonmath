@@ -7,7 +7,7 @@ order: 5
 date: 2026-12-13
 ---
 
-“Con ghét Toán.” Nghe vậy, bạn có thể hỏi “Hôm nay giờ Toán của con thế nào?” Nếu con kể đến một bài cụ thể, hãy để con kể hết. Có khi điều con muốn nói nằm ở lúc bị gọi lên bảng, có khi ở một dòng con đọc mãi chưa hiểu.
+“Con ghét Toán.” Nghe vậy, bố mẹ có thể nhẹ nhàng hỏi “Hôm nay giờ Toán của con thế nào?” Nếu con kể đến một bài cụ thể, hãy để con kể hết. Có khi điều con muốn nói nằm ở lúc bị gọi lên bảng, có khi ở một dòng con đọc mãi chưa hiểu.
 
 ## Lo âu về Toán có thể xuất hiện từ lúc nào?
 
@@ -29,15 +29,15 @@ Con có thể ngại bị chê trước lớp hoặc chưa hiểu một bước 
 
 ## 7 cách giúp con bớt sợ Toán
 
-**1. Để con kể.** Nếu con bảo “Con lo mai lại bị gọi lên bảng”, bạn có thể hỏi “Lúc lên bảng, con thấy khó nhất việc gì?” Rồi chờ con trả lời.
+**1. Để con kể.** Nếu con bảo “Con lo mai lại bị gọi lên bảng”, bố mẹ có thể hỏi “Lúc lên bảng, con thấy khó nhất việc gì?” Rồi chờ con trả lời.
 
-**2. Nói về chỗ mình từng vướng.** “Hồi trước mẹ cũng hay quên số nhớ. Mẹ viết nó nhỏ ở phía trên cho dễ nhìn.” Chỉ kể nếu đó là trải nghiệm của bạn.
+**2. Nói về chỗ mình từng vướng.** “Hồi trước mẹ cũng hay quên số nhớ. Mẹ viết nó nhỏ ở phía trên cho dễ nhìn.” Chỉ kể nếu đó thật là trải nghiệm của bố mẹ.
 
 **3. Tìm dòng đầu tiên cần sửa.** Cùng con so bài làm với ví dụ mẫu. “Đến dòng này mình vẫn giống nhau. Sang dòng sau có gì khác?”
 
 **4. Chọn câu quen thuộc.** Mở [Luyện toán](/vi/tien-ich/luyen-toan/), chọn mức Nhận biết và để con chọn một câu muốn thử.
 
-**5. Thử chơi cùng nhau.** Berkowitz và cộng sự (2015) nghiên cứu việc bố mẹ đọc truyện có câu đố Toán với con lớp 1 qua một ứng dụng. Ở nhà, bạn có thể thử một [trò chơi Toán](/vi/phu-huynh/tro-choi-toan-tai-nha/) rồi để con đổi luật hoặc đổi vai.
+**5. Thử chơi cùng nhau.** Berkowitz và cộng sự (2015) nghiên cứu việc bố mẹ đọc truyện có câu đố Toán với con lớp 1 qua một ứng dụng. Ở nhà, bố mẹ có thể thử một [trò chơi Toán](/vi/phu-huynh/tro-choi-toan-tai-nha/) rồi để con đổi luật hoặc đổi vai.
 
 **6. Cất đồng hồ đi một lúc.** Khi con đang học cách làm, thử để con giải một câu mà không bấm giờ. Sau đó nhờ con chỉ lại bước mất nhiều thời gian nhất.
 
@@ -45,7 +45,9 @@ Con có thể ngại bị chê trước lớp hoặc chưa hiểu một bước 
 
 ## Khi nào cần thêm trợ giúp?
 
-Nếu con thường xuyên đau bụng, mất ngủ, khóc nhiều hoặc ngại đến trường, hãy trao đổi với giáo viên chủ nhiệm và chuyên viên tư vấn tâm lí học đường. Kể lại những gì bạn quan sát được và hỏi thầy cô xem ở lớp con gặp khó khăn vào lúc nào.
+Nếu con thường xuyên đau bụng, mất ngủ, khóc nhiều hoặc ngại đến trường, hãy trao đổi với giáo viên chủ nhiệm và chuyên viên tư vấn tâm lí học đường. Kể lại những gì bố mẹ quan sát được và hỏi thầy cô xem ở lớp con gặp khó khăn vào lúc nào.
+
+Nỗi sợ môn Toán thường lùi dần khi con thấy mình được lắng nghe và được phép sai. Bố mẹ không cần giỏi Toán mới giúp được con, chỉ cần ngồi cạnh con bình tĩnh và kiên nhẫn.
 
 ## Nguồn tham khảo
 

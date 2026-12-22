@@ -50,6 +50,8 @@ Siegler and Ramani (2008) studied a number track with preschool children from lo
 - **Praise the thinking, not just the result:** "You guessed the middle. Clever!"
 - **If a move goes wrong**, replay that one turn and count the steps together.
 
+A fifteen-minute game after dinner can stay with a child longer than a whole evening of worksheets. Pick the game your child enjoys most and let the fun lead the way.
+
 ## Sources
 
 - Siegler, R. S. & Ramani, G. B. (2008). Playing linear numerical board games promotes low-income children's numerical development. *Developmental Science*, 11(5), 655–661. [PubMed 18801120](https://pubmed.ncbi.nlm.nih.gov/18801120/)

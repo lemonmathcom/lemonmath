@@ -7,7 +7,7 @@ order: 2
 date: 2026-12-13
 ---
 
-Trước khi quyết định có nên cho con học thêm, bạn thử cùng con xem lại một câu bị trừ điểm. “Con làm lại câu này cho mẹ xem nhé. Đến đâu con chưa chắc thì mình dừng ở đó.”
+Trước khi quyết định có nên cho con học thêm, bố mẹ thử cùng con xem lại một câu bị trừ điểm. “Con làm lại câu này cho mẹ xem nhé. Đến đâu con chưa chắc thì mình dừng ở đó.”
 
 Nếu con chọn đúng phép trừ nhưng chép 52 thành 25, hãy để con so từng số với đề. Nếu con đọc đúng cả hai số mà chưa biết cần tìm gì, cả hai thử kể lại bài toán bằng lời. Xem thêm một câu tương tự rồi hẵng quyết định cần ôn phần nào.
 
@@ -52,6 +52,8 @@ Thầy cô thấy con làm bài trên lớp mỗi ngày nên thường biết co
 ## Khi nào nên tìm thêm hỗ trợ?
 
 Nếu sau 4–6 tuần làm đều đặn mà con vẫn rất chật vật với những việc cơ bản như đếm, so sánh số, nhớ các phép tính đơn giản, hãy trao đổi với nhà trường. Một số trẻ có khó khăn học Toán đặc thù và cần được thầy cô, chuyên gia hỗ trợ riêng. Phát hiện sớm luôn tốt hơn.
+
+Một điểm kém chỉ cho biết con đang vướng ở đâu, chứ không nói con là người thế nào. Khi bố mẹ cùng con tìm đúng chỗ hổng rồi lấp dần từng chút, con thường đi nhanh hơn cả mình tưởng.
 
 ## Nguồn tham khảo
 

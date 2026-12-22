@@ -65,6 +65,8 @@ If the clock causes anxiety, put it away. Speed helps only when facts are secure
 
 Alongside, work through the lessons on the [3](lesson:three-times-table), [4](lesson:four-times-table), [6](lesson:six-times-table), [7](lesson:seven-times-table), [8](lesson:eight-times-table) and [9](lesson:nine-times-table) times tables and take the test at the end of each to check.
 
+Learning the times tables takes many short, regular weeks rather than one pressured evening. Each time a table finally sticks, tell your child that you noticed the patience behind it.
+
 ## Sources
 
 - Dunlosky, J. et al. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest*, 14(1), 4–58. [APS summary](https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html)

@@ -11,7 +11,7 @@ date: 2026-12-18
 
 Câu hỏi ấy đáng được trả lời đàng hoàng. Nói thật, phần lớn người lớn không giải phương trình bậc hai trong công việc hằng ngày. Nếu mình đáp “Vì phải thi” hay “Lớn lên con sẽ biết”, con sẽ hiểu rằng chính bố mẹ cũng chưa có câu trả lời.
 
-Bài này gom lại những gì các nghiên cứu và báo cáo uy tín cho thấy, nói rõ bằng chứng nào mạnh, bằng chứng nào còn yếu, kèm vài ví dụ bạn có thể tính cùng con ngay trong bữa tối.
+Bài này gom lại những gì các nghiên cứu và báo cáo uy tín cho thấy, nói rõ bằng chứng nào mạnh, bằng chứng nào còn yếu, kèm vài ví dụ bố mẹ có thể tính cùng con ngay trong bữa tối.
 
 **Tóm tắt nhanh cho bố mẹ bận rộn:**
 

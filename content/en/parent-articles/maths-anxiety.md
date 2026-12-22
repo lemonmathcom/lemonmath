@@ -47,6 +47,8 @@ Your child might be worried about criticism in class or still puzzling over yest
 
 If your child often has stomach aches, loses sleep, cries frequently or is reluctant to go to school, speak to their teacher and school counsellor. Describe what you’ve noticed and ask when difficulties arise in class.
 
+Fear of maths usually eases when a child feels listened to and allowed to make mistakes. You do not need to be good at maths to help; staying calm and patient beside your child already does a great deal.
+
 ## Sources
 
 - Ramirez, G., Gunderson, E. A., Levine, S. C. & Beilock, S. L. (2013). Math anxiety, working memory, and math achievement in early elementary school. *Journal of Cognition and Development*, 14(2), 187–202. [University of Chicago news](https://news.uchicago.edu/story/math-anxiety-causes-trouble-students-early-first-grade)

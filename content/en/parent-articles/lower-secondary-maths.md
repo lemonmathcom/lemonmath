@@ -14,7 +14,7 @@ Lower secondary mathematics gradually shifts from concrete arithmetic to algebra
 
 ## Signs Your Child Has Knowledge Gaps
 
-Students often struggle noticeably when letters replace numbers, frequently mismanaging minus signs in front of parentheses or simplifying algebraic fractions incorrectly. In geometry, a common sign is drawing tiny diagrams without marking given conditions, leaving them overwhelmed by the problem statement. Furthermore, if your child memorizes sample templates but freezes whenever a question is phrased differently, they likely need stronger problem-analysis habits rather than more rote drills.
+Plenty of students wobble when letters start replacing numbers, so don't worry if your child does too. Watch for slips with a minus sign in front of brackets, or algebraic fractions simplified the wrong way. In geometry, a telling sign is a tiny diagram with none of the given facts marked on it, which makes the question feel overwhelming. And if your child knows each worked template by heart but stops as soon as a question is phrased differently, what they need is time to understand why each step works, not more drills.
 
 ## What Parents Can Do in 10 Minutes a Week
 
@@ -28,6 +28,8 @@ If your child writes $5-(x+2)=5-x+2$, ask, “What does each side give when $x=2
 
 ## Using Lemonmath and the Upper Secondary Transition
 
-On Lemonmath, parents can guide their child to open the matching grade-level lesson for concise bilingual summaries, practice progressively across difficulty tiers, and complete chapter reviews to uncover weak spots. The study guides on the platform also encourage checking domain restrictions and verifying final answers. Finishing Grade 9 marks a major transition, where solid algebraic manipulation, equation-solving fluency, and clear geometric reasoning prepare students confidently for high school.
+On Lemonmath, your child can open the lesson for their grade and read its short bilingual summary. From there, they can practise level by level and then take the chapter review to find any gaps for themselves. The handbooks also build the habit of checking conditions and verifying final answers.
+
+The end of Grade 9 is a big step for the whole family. A child who handles algebra steadily and writes geometric reasoning clearly walks into high school with far more confidence.
 
 [Handbook on simultaneous equations](/handbooks/systems-of-two-linear-equations-in-two-variables/) and [chapter review](review:g9-simultaneous-equations).

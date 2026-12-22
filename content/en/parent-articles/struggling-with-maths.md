@@ -53,6 +53,8 @@ Teachers see your child work every day and usually know where the gaps are. A sh
 
 When do learning difficulties require professional evaluation? If, after 4 to 6 weeks of steady work, your child still finds basics like counting, comparing numbers or remembering simple facts very hard, speak to the school. Some children have specific maths learning difficulties and benefit from specialist support. Finding out early always helps.
 
+A low mark only shows where your child is stuck; it says nothing about who they are. When you find the gap together and fill it a little at a time, children often move faster than anyone expected.
+
 ## Sources
 
 - Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest*, 14(1), 4–58. [Summary by the Association for Psychological Science](https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html)

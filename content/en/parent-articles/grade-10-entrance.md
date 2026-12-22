@@ -56,6 +56,8 @@ No new problem types. Reread the mistakes notebook, redo old errors, go over the
 - So many extra classes that there's no time left to work alone and learn from mistakes.
 - Talking about the exam at every meal. If anxiety lasts, read [When your child is afraid of maths](/parents/when-your-child-fears-maths/).
 
+The grade 10 entrance exam is a long road for the whole family, not just for your child. When home keeps its ordinary rhythm and questions stay gentle, your child has more energy to keep revising steadily until exam day.
+
 ## Sources
 
 - Ministry of Education and Training of Vietnam (2024). Circular 30/2024/TT-BGDĐT on lower and upper secondary admissions. Summary (in Vietnamese): [VnEconomy, 8 January 2025](https://vneconomy.vn/chot-thi-tuyen-vao-lop-10-gom-3-mon-thi.htm)

@@ -61,6 +61,8 @@ Each time your child can do something alone, hand that job over completely.
 - Download lessons for offline study ([Learn offline](/offline/)) if social media keeps calling.
 - Use a timer: 20 minutes of work, 5 minutes of rest.
 
+Learning alone does not arrive in a week; it grows from each small job your child manages without help. Every time you take one step back, your child gains a little more confidence to take the next one.
+
 ## Sources
 
 - Dunlosky, J. et al. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest*, 14(1), 4–58. [APS summary](https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html)

@@ -68,6 +68,8 @@ Here’s one way to spend 15 minutes. Leave a few extra minutes to check answers
 - **Don't compare.** Children move at their own pace in the first year of school.
 - **Don't let maths time become tense time.** When either of you is getting cross, stop and carry on tomorrow. Children pick up very quickly on how their parents feel about maths (see [When your child is afraid of maths](/parents/when-your-child-fears-maths/)).
 
+In the first year of school, the most valuable thing your child takes away is the feeling that maths is friendly and within reach. Those minutes spent counting chopsticks and sharing sweets with you lay the ground for the years ahead.
+
 ## Sources
 
 - Levine, S. C. et al. (2010). What counts in the development of young children's number knowledge? *Developmental Psychology*, 46(5), 1309–1319. [PMC2998540](https://pmc.ncbi.nlm.nih.gov/articles/PMC2998540/)

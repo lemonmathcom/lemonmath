@@ -12,7 +12,7 @@ Cảm ơn bố mẹ đã tin tưởng để Lemonmath được cùng con học T
 3. **In phiếu tự học, cho con tự làm 10 phút.** Nút **In phiếu tự học** nằm ngay đầu mỗi bài. Con làm không nhìn lời giải; xong mới lật đáp án ở cuối phiếu để tự chấm.
 4. **Làm lại sau 1, 3 và 7 ngày.** Cuối phiếu có ô để con làm lại. Làm lại cách quãng giúp con nhớ lâu hơn đọc lại nhiều lần ([vì sao nên học trên giấy](../hoc-tren-giay/)).
 
-Khi con làm sai, bạn đừng vội chỉ đáp án. Sai là một phần rất bình thường của việc học. Mỗi bài có mục **Những lỗi hay gặp**: bạn cùng con đọc và hỏi con xem mình có mắc lỗi nào trong đó không. Lỗi con tự tìm ra, con sẽ nhớ lâu hơn nhiều so với lỗi được người khác sửa giúp.
+Khi con làm sai, bố mẹ khoan chỉ ngay đáp án. Sai là một phần rất bình thường của việc học. Mỗi bài có mục **Những lỗi hay gặp**: bố mẹ cùng con đọc và nhẹ nhàng hỏi con xem mình có mắc lỗi nào trong đó không. Lỗi con tự tìm ra, con sẽ nhớ lâu hơn nhiều so với lỗi được người khác sửa giúp.
 
 [[parent-articles]]
 
@@ -58,11 +58,11 @@ Nhóm không có ô chat và không có bảng xếp hạng công khai; chỉ ng
 
 ## Mỗi tuần một chủ đề
 
-Trang [Bài của tuần](../bai-cua-tuan/) luôn chỉ tới chủ đề Lemonmath đang chia sẻ trong tuần, kèm phiếu in và gợi ý kèm con. Nếu bạn chỉ có thời gian cho một bài mỗi tuần, hãy bắt đầu từ đó.
+Trang [Bài của tuần](../bai-cua-tuan/) luôn chỉ tới chủ đề Lemonmath đang chia sẻ trong tuần, kèm phiếu in và gợi ý kèm con. Nếu bố mẹ chỉ có thời gian cho một bài mỗi tuần, hãy bắt đầu từ đó.
 
 ## Cộng đồng phụ huynh
 
-Các nhóm phụ huynh Lemonmath trên Facebook và Zalo đang được chuẩn bị. Mỗi tuần nhóm sẽ chia sẻ một phiếu học, gợi ý kèm con và giải đáp thắc mắc. Trong lúc chờ, bạn có thể theo dõi [trang Facebook của Lemonmath](https://www.facebook.com/lemonmathcom); đường dẫn vào nhóm sẽ được cập nhật tại trang này.
+Các nhóm phụ huynh Lemonmath trên Facebook và Zalo đang được chuẩn bị. Mỗi tuần nhóm sẽ chia sẻ một phiếu học, gợi ý kèm con và giải đáp thắc mắc. Trong lúc chờ, bố mẹ có thể theo dõi [trang Facebook của Lemonmath](https://www.facebook.com/lemonmathcom); đường dẫn vào nhóm sẽ được cập nhật tại trang này.
 
 ## Khi con dùng AI để học Toán
 
@@ -70,6 +70,6 @@ ChatGPT, Gemini có thể giải hộ con mọi bài tập về nhà trong vài 
 
 ## Câu hỏi thường gặp
 
-**Con học trường dùng sách khác thì sao?** Nội dung toán của các bộ sách đều theo chương trình phổ thông 2018, nên các bài vẫn dùng được; bạn chỉ cần tìm bài cùng nội dung.
+**Con học trường dùng sách khác thì sao?** Nội dung toán của các bộ sách đều theo chương trình phổ thông 2018, nên các bài vẫn dùng được; bố mẹ chỉ cần tìm bài cùng nội dung.
 
 **Có nên cho con dùng bản tiếng Anh?** Có, nếu con đã hiểu bài bằng tiếng Việt. Mỗi bài có bảng **Thuật ngữ** Việt–Anh để con làm quen dần với toán bằng tiếng Anh.

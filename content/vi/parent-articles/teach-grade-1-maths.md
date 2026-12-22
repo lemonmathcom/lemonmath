@@ -7,7 +7,7 @@ order: 1
 date: 2026-12-13
 ---
 
-Lúc dọn cơm, bạn nhờ con lấy đũa. “Hôm nay nhà mình có bốn người. Con lấy giúp mẹ mấy đôi nhỉ?”
+Lúc dọn cơm, bố mẹ nhờ con lấy đũa. “Hôm nay nhà mình có bốn người. Con lấy giúp mẹ mấy đôi nhỉ?”
 
 Để con đặt một đôi cạnh mỗi bát. Còn bát nào chưa có đũa không? Có đôi nào thừa ra không? Con có thể quay lại lấy thêm hoặc cất bớt. Xong việc, thử hỏi “Thế bốn đôi là mấy chiếc?”
 
@@ -15,7 +15,7 @@ Lúc dọn cơm, bạn nhờ con lấy đũa. “Hôm nay nhà mình có bốn n
 
 Nhóm nghiên cứu của Đại học Chicago (Levine và cộng sự, 2010) ghi hình cảnh sinh hoạt ở nhà của 44 gia đình khi con từ 14 đến 30 tháng tuổi. Có nhà cả buổi gần như không nói đến con số, có nhà nói hơn 250 lần. Lúc gần 4 tuổi, trẻ được nghe bố mẹ nói về số nhiều hơn thì hiểu “ba”, “năm” là bao nhiêu tốt hơn, kể cả khi đã tính đến hoàn cảnh gia đình.
 
-Với con lớp 1, bạn cứ đưa con số vào câu chuyện hằng ngày.
+Với con lớp 1, bố mẹ cứ đưa con số vào câu chuyện hằng ngày.
 
 - “Nếu bà ăn cơm cùng mình thì con lấy thêm mấy đôi đũa?”
 - “Con có 7 viên bi, cho em 2 viên thì còn mấy viên?”
@@ -37,7 +37,7 @@ Bố mẹ có thể kẻ một bàn cờ từ 1 đến 30 trên giấy, dùng m�
 
 ## 4. Dùng đồ vật trước, hình vẽ sau, con số cuối cùng
 
-Trẻ 6 tuổi hiểu “3 + 4” tốt nhất khi được cầm 3 cái kẹo rồi thêm 4 cái. Sau đó mới vẽ chấm tròn, rồi mới viết phép tính. Nếu con lúng túng với một bài trong vở, bạn lùi lại một bước: “Mình lấy que tính ra xếp thử nhé.” Đó không phải là học chậm, mà là học chắc.
+Trẻ 6 tuổi hiểu “3 + 4” tốt nhất khi được cầm 3 cái kẹo rồi thêm 4 cái. Sau đó mới vẽ chấm tròn, rồi mới viết phép tính. Nếu con lúng túng với một bài trong vở, bố mẹ lùi lại một bước: “Mình lấy que tính ra xếp thử nhé.” Đó không phải là học chậm, mà là học chắc.
 
 ## 5. Hỏi thay vì giảng
 
@@ -55,7 +55,7 @@ Mueller và Dweck (1998) cho trẻ làm bài, rồi khen một nhóm “con thô
 
 ## 7. Học và luyện trong 15 phút
 
-Nếu tối nay có 15 phút, bạn có thể chia thời gian như sau. Phần tự chấm để thêm vài phút hoặc chuyển sang buổi sau.
+Nếu tối nay có 15 phút, bố mẹ có thể chia thời gian như sau. Phần tự chấm để thêm vài phút hoặc chuyển sang buổi sau.
 
 1. Mở bài cùng tên với bài con học ở trường trong [Toán lớp 1](grade:1).
 2. Đọc ví dụ cùng con 5 phút.
@@ -67,6 +67,8 @@ Nếu tối nay có 15 phút, bạn có thể chia thời gian như sau. Phần 
 - **Đừng dạy trước quá nhiều.** Con đã biết hết thì dễ chán trên lớp, và nhiều khi cách bố mẹ dạy khác cách cô dạy làm con rối.
 - **Đừng so sánh con với bạn.** Mỗi con có tốc độ riêng ở năm đầu tiểu học.
 - **Đừng để giờ học thành giờ căng thẳng.** Khi cả hai bắt đầu bực, dừng lại, hôm sau học tiếp. Trẻ rất nhạy với cảm xúc của bố mẹ về môn Toán (xem bài [Con sợ môn Toán](/vi/phu-huynh/con-so-mon-toan/)).
+
+Ở năm học đầu tiên, điều quý nhất con mang theo là cảm giác Toán gần gũi và mình làm được. Những phút đếm đũa, chia kẹo cùng bố mẹ chính là nền móng cho các năm học sau.
 
 ## Nguồn tham khảo
 

@@ -14,11 +14,11 @@ Toán trung học phổ thông mở rộng mạnh mẽ theo hướng tư duy hà
 
 ## Dấu hiệu nhận biết con đang quá tải
 
-Con dễ gặp khó khi học thuộc rời rạc hàng chục công thức lượng giác hoặc đạo hàm mà không hiểu bản chất đồ thị và sự biến thiên. Một dấu hiệu khác là con làm được từng câu ngắn nhưng mất phương hướng ở bài toán tổng hợp nhiều bước hoặc bài toán thực tế có lời văn dài. Khi con thức khuya liên tục nhưng điểm kiểm tra không cải thiện, rất có thể con đang ôn dàn trải thay vì tập trung vào các lỗi sai lặp lại.
+Con dễ thấy nặng nề khi phải nhớ rời rạc hàng chục công thức lượng giác hay đạo hàm mà chưa hình dung được đồ thị đang lên hay xuống. Một dấu hiệu khác là con làm tốt từng câu ngắn nhưng mất phương hướng ở bài nhiều bước hoặc bài thực tế có lời văn dài. Nếu con thức khuya liên tục mà kết quả chưa khá lên, có lẽ con đang ôn dàn trải. Lúc ấy, điều con cần là dừng lại ở vài lỗi sai cứ lặp đi lặp lại.
 
 ## Việc bố mẹ làm được trong 10 phút mỗi tuần
 
-Mỗi tuần, bố mẹ có thể dành khoảng 10 phút trò chuyện nhẹ nhàng để cùng con rà lại kế hoạch tự học và hỏi xem chuyên đề nào đang chiếm nhiều thời gian nhất. Bố mẹ không cần giải thích kiến thức chuyên sâu mà chỉ cần giúp con chọn ra ba dạng bài hay mất điểm nhất trong tuần để ưu tiên ôn gọn trước khi làm đề mới.
+Mỗi tuần, bố mẹ có thể dành khoảng 10 phút trò chuyện nhẹ nhàng cùng con về kế hoạch tự học, và hỏi xem chuyên đề nào đang chiếm nhiều sức nhất. Bố mẹ không cần giảng lại kiến thức. Chỉ cần giúp con chọn ra ba dạng bài con hay vướng nhất trong tuần, để con ôn gọn những dạng ấy trước khi làm đề mới.
 
 ## Câu gợi mở đồng hành cùng con
 
@@ -28,6 +28,8 @@ Khi con sửa một bài tối ưu, thử hỏi “Kết quả ấy là chiều 
 
 ## Cách tận dụng Lemonmath và cột mốc cuối lớp 12
 
-Trên Lemonmath, con có thể đọc bài học song ngữ để nắm chắc định nghĩa, luyện theo mức để củng cố từng kỹ năng, làm bài ôn chương và tham khảo cẩm nang tự học nhằm xây dựng lịch ôn tập cân bằng. Chặng cuối lớp 12 là cột mốc hoàn thành bậc phổ thông và chuẩn bị cho kỳ thi tốt nghiệp cũng như xét tuyển đại học, nơi nền tảng kiến thức vững vàng, tư duy mạch lạc và nhịp sinh hoạt điều độ giúp con giữ được sự tự tin bền bỉ.
+Trên Lemonmath, con có thể đọc bài học song ngữ để nắm chắc định nghĩa, rồi luyện theo mức để củng cố từng kỹ năng. Bài ôn chương và cẩm nang tự học giúp con sắp một lịch ôn vừa sức, không dồn ép.
+
+Chặng cuối lớp 12 khép lại những năm phổ thông và mở ra kì thi tốt nghiệp, xét tuyển đại học. Ở chặng ấy, kiến thức chắc, cách nghĩ mạch lạc và giấc ngủ đủ sẽ giữ cho con sự tự tin bền bỉ hơn mọi đêm thức khuya.
 
 [Cẩm nang ứng dụng đạo hàm](/vi/cam-nang/ung-dung-dao-ham-khao-sat-ham-so/) và [ôn chương](review:derivative-applications).

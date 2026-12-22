@@ -30,7 +30,7 @@ Thử che lời giải và viết lại bước đầu tiên. Nếu chưa nhớ,
 
 ## Lịch ôn 1 – 3 – 7
 
-Bạn có thể thử lịch dưới đây và điều chỉnh theo những câu con còn vướng.
+Bố mẹ có thể thử lịch dưới đây và điều chỉnh theo những câu con còn vướng.
 
 - Học bài hôm nay.
 - **1 ngày sau:** làm lại các câu sai.
@@ -45,7 +45,7 @@ Lấy một trang vở ghi phép tính, khoanh đúng chỗ nhầm và viết c�
 
 ## Bố mẹ lùi dần từng bước
 
-Hill và Tyson (2009) ghi nhận mối liên hệ giữa kết quả học ở bậc THCS với việc bố mẹ trò chuyện cùng con về giá trị và cách học. Bạn có thể thử nhường dần việc lập kế hoạch cho con theo gợi ý dưới đây.
+Hill và Tyson (2009) ghi nhận mối liên hệ giữa kết quả học ở bậc THCS với việc bố mẹ trò chuyện cùng con về giá trị và cách học. Bố mẹ có thể nhường dần việc lập kế hoạch cho con theo gợi ý dưới đây.
 
 | Giai đoạn | Bố mẹ làm gì | Con làm gì |
 |---|---|---|
@@ -60,6 +60,8 @@ Mỗi khi con tự làm được một việc, bố mẹ nhường hẳn việc 
 - Đặt điện thoại ở phòng khác trong giờ học.
 - Tải bài về máy để học không cần mạng ([Học offline](/vi/hoc-offline/)) nếu con hay “tiện tay” mở mạng xã hội.
 - Dùng đồng hồ hẹn giờ theo nhịp học 20 phút và nghỉ 5 phút.
+
+Tự học không đến trong một tuần, mà lớn dần qua từng việc nhỏ con tự làm được. Mỗi lần bố mẹ lùi lại một bước, con lại có thêm một chút tự tin để bước tiếp.
 
 ## Nguồn tham khảo
 

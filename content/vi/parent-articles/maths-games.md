@@ -9,7 +9,7 @@ date: 2026-12-13
 
 Đồng xu của con đang ở ô 7. Con gieo được 4 chấm. Thử hỏi “Con nghĩ mình sẽ dừng ở ô nào?” Rồi để con đi từng ô và đọc to “Tám, chín, mười, mười một”. Nếu con đếm cả ô 7, hãy thử đi lại một bước thôi. Từ ô 7, đi một bước thì tới đâu?
 
-Dưới đây là 12 trò để bạn chọn theo tuổi và sở thích của con. Nếu con thích đoán số hơn đi quân, cứ thử trò úp đậu trước.
+Dưới đây là 12 trò để bố mẹ chọn theo tuổi và sở thích của con. Nếu con thích đoán số hơn đi quân, cứ thử trò úp đậu trước.
 
 ## Cho bé 5–7 tuổi
 
@@ -49,6 +49,8 @@ Siegler và Ramani (2008) nghiên cứu một bàn cờ số theo hàng ở tr�
 - **Đổi vai.** Để con đặt câu hỏi hoặc nghĩ ra luật mới cho ván sau.
 - **Khen cách nghĩ, không chỉ kết quả:** “Con đoán số ở giữa, hay đấy!”
 - **Khi con đi nhầm ô**, thử để con đi lại nước vừa rồi và đếm cùng nhau.
+
+Một ván chơi mười lăm phút sau bữa tối có khi đọng lại lâu hơn cả buổi làm bài tập. Bố mẹ cứ chọn một trò con thích nhất, rồi để niềm vui dẫn đường.
 
 ## Nguồn tham khảo
 
