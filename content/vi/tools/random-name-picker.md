@@ -1,6 +1,6 @@
 ---
-title: Gọi tên học sinh ngẫu nhiên, vòng quay công bằng
-description: Dùng vòng quay hoặc gọi nhanh để chọn ngẫu nhiên học sinh mà không trùng tên. Lưu danh sách các lớp và lịch sử gọi ngay trên thiết bị.
+title: Gọi tên học sinh ngẫu nhiên bằng vòng quay may mắn
+description: Dùng vòng quay hoặc gọi nhanh để chọn ngẫu nhiên học sinh mà không trùng tên. Lưu danh sách các lớp và lịch sử gọi ngay trên thiết bị. Miễn phí, không cần đăng ký.
 ---
 
 ## Thử một ví dụ

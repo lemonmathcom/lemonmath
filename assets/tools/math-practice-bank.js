@@ -117,10 +117,18 @@
       yours: 'Bạn trả lời', key: 'Đáp án đúng', solution: 'Lời giải', more: 'Luyện tiếp', source: 'Nguồn',
       hints: 'Gợi ý', hintNo: (n) => 'Gợi ý ' + n, hint: (n, total) => (n ? 'Gợi ý tiếp' : '💡 Xem gợi ý') + ' (' + (n + 1) + '/' + total + ')',
       hintsDone: 'Bạn đã xem hết gợi ý. Thử tự làm tiếp nhé, lời giải đầy đủ có ở phần kết quả.',
-      hintsUsed: (n, total) => '💡 Bạn đã xem ' + n + '/' + total + ' gợi ý ở câu này.'
+      hintsUsed: (n, total) => '💡 Bạn đã xem ' + n + '/' + total + ' gợi ý ở câu này.',
+      streak: (n) => '🔥 ' + n + ' ngày luyện liên tiếp', today: (n) => 'hôm nay đã làm ' + n + ' câu', todayNone: 'hôm nay chưa luyện câu nào',
+      again: (n) => '🔁 Có ' + n + ' câu từng làm sai đến lúc ôn lại.', againBtn: (n) => 'Ôn lại ' + n + ' câu', againLater: (n) => '🔁 ' + n + ' câu sai đang chờ ôn lại vào những ngày tới.',
+      againHelp: 'Câu làm sai sẽ quay lại sau 1 ngày, đúng thì 3 ngày, rồi 7 ngày. Đúng ba lần là thuộc.', againTitle: 'Ôn lại câu từng sai',
+      againNote: (n) => n + ' câu sai chờ ôn lại', againDone: '🌟 Hôm nay bạn đã ôn hết các câu từng sai. Giỏi lắm!'
     } : {
       grade: 'Grade', pickGrade: 'Choose a grade', topic: 'Topic', allTopics: 'All topics', mix: '🔀 Mixed review: chapters you have studied',
       level: 'Difficulty', allLevels: 'All levels', levels: ['Recall', 'Understanding', 'Application', 'Advanced application'],
+      streak: (n) => '🔥 ' + n + (n === 1 ? ' day' : ' days') + ' of practice in a row', today: (n) => n + (n === 1 ? ' question' : ' questions') + ' today', todayNone: 'no questions yet today',
+      again: (n) => '🔁 ' + n + (n === 1 ? ' question you missed is' : ' questions you missed are') + ' ready to try again.', againBtn: (n) => 'Try ' + n + ' again', againLater: (n) => '🔁 ' + n + ' missed ' + (n === 1 ? 'question waits' : 'questions wait') + ' for the coming days.',
+      againHelp: 'A question you miss comes back after 1 day; right, then after 3 days, then 7. Right three times and you have it.', againTitle: 'Missed questions, again',
+      againNote: (n) => n + ' missed ' + (n === 1 ? 'question' : 'questions') + ' to review', againDone: '🌟 You have reviewed every missed question for today. Well done!',
       count: 'Questions', start: 'Start practice', retry: 'Try loading again', selectFirst: 'Choose a grade to see available topics.',
       loading: 'Loading the question bank…', loadingSet: 'Picking your questions…',
       loadError: 'The question bank could not load. Check your connection and try again.',
@@ -170,8 +178,14 @@
     const cache = new Map();
     const fmt = new Intl.NumberFormat(ctx.vi ? 'vi' : 'en', { maximumFractionDigits: 2 });
     let topics = new Map(), index, pool = [], questions = [], answers = [], hints = [], hintsUsed = [], previous = new Set(), current = 0, topicLoad = 0;
+    /* Coming back (22/12/2026): days practised (a streak, today's count) and the questions missed, which come back for
+       review after 1, 3 and 7 days (LMT.againMiss / againRight). Kept on this device only. */
+    let setRefs = [], setGrade = '', reviewing = false;
+    const L = root.LMT, dayKey = (t) => { const x = new Date(t); return x.getFullYear() + '-' + (x.getMonth() + 1) + '-' + x.getDate(); };
+    const againList = () => { const a = ctx.store.get('again', []); return Array.isArray(a) ? a : []; };
 
     panel.innerHTML = `
+      <div class="tl-panel mpb-habit" id="mpb-habit" hidden></div>
       <form class="tl-panel" id="mpb-setup" novalidate>
         <fieldset class="mpb-fields"><div class="mp-grid">
           <label class="mp-f mpb-grade-field">${text.grade}<select id="mpb-grade" disabled><option value="">${text.pickGrade}</option></select></label>
@@ -398,6 +412,9 @@
           if (!item?.e) throw new Error('Question unavailable');
           return { ...item, source: file !== 'base' && !item.m ? source[item.s] : '' };
         }));
+        // a question is known by its grade and its content key (the same key after the bank grows), not by its position
+        setRefs = vectorMode.checked ? [] : refs.map((r) => ({ id: selected + ':' + (r.key || r.file + '@' + r.at), k: r.key || '', f: r.file, a: r.at }));
+        setGrade = selected; reviewing = false;
         answers = questions.map((item) => item.y === 'tf' ? ['-', '-', '-', '-'] : '');
         hints = questions.map(hintSteps);
         hintsUsed = questions.map(() => 0);
@@ -412,7 +429,7 @@
         showQuestion(0);
         previous = new Set(refs.map((item) => item.id));
         ctx.store.set('bank-settings', Object.assign(settings, config));
-        setup.hidden = result.hidden = true;
+        $('habit').hidden = setup.hidden = result.hidden = true;
         work.hidden = false;
         focusQuestion();
       } catch {
@@ -548,6 +565,7 @@
           root.localStorage.setItem('lm-effort', JSON.stringify({ w: week.w, hint: week.hint + earned }));
         } catch (_) { /* Private browsing can disable storage. */ }
       }
+      record(marks);
       work.hidden = true;
       result.hidden = false;
       $('score').innerHTML = '<p class="mpb-score">' + text.score + ' <strong>' + fmt.format(10 * right / questions.length) + ' / 10</strong></p>' +
@@ -610,7 +628,72 @@
       }).join('');
     }
 
+    function record(marks) {
+      const now = Date.now(), done = marks.filter((m) => m !== 'incomplete').length;
+      if (done) {
+        let days = ctx.store.get('days', []); if (!Array.isArray(days)) days = [];
+        const k = dayKey(now); if (days[days.length - 1] !== k) days.push(k);
+        ctx.store.set('days', days.slice(-120));
+        const t = ctx.store.get('today', {}) || {};
+        ctx.store.set('today', { d: k, n: (t.d === k ? t.n || 0 : 0) + done });
+      }
+      let list = againList();
+      marks.forEach((m, i) => {
+        const ref = setRefs[i]; if (!ref || m === 'incomplete') return;
+        list = m === 'correct' ? L.againRight(list, ref.id, now) : L.againMiss(list, Object.assign({ g: setGrade }, ref), now);
+      });
+      ctx.store.set('again', list);
+      drawHabit();
+    }
+    function drawHabit() {
+      const box = $('habit'), now = Date.now(), days = ctx.store.get('days', []), n = L.streak(days, now), t = ctx.store.get('today', {}) || {};
+      const k = dayKey(now), todayN = t.d === k ? t.n || 0 : 0, list = againList(), due = L.againDue(list, now);
+      let html = '';
+      if (n || todayN) html += '<p class="mpb-streak">' + esc(n ? text.streak(n) : '') + (n ? ' · ' : '') + esc(todayN ? text.today(todayN) : text.todayNone) + '</p>';
+      if (due.length) html += '<p>' + esc(text.again(due.length)) + ' <button type="button" class="btn btn-sm" id="mpb-again">' + esc(text.againBtn(Math.min(10, due.length))) + '</button></p><p class="tl-help">' + esc(text.againHelp) + '</p>';
+      else if (list.length) html += '<p class="tl-help">' + esc(reviewing ? text.againDone + ' ' : '') + esc(text.againLater(list.length)) + '</p>';
+      box.innerHTML = html; box.hidden = !html;
+      const b = $('again'); if (b) b.onclick = startReview;
+      L.note('math-practice', [n ? text.streak(n).replace(/^🔥 /, '') : '', list.length ? text.againNote(list.length) : ''].filter(Boolean).join(' · '));
+    }
+    /* "Try again": up to 10 missed questions that are due, from the grade files they came from */
+    async function startReview() {
+      const now = Date.now(), due = L.againDue(againList(), now).slice(0, 10);
+      if (!due.length) return;
+      notice(text.loadingSet);
+      const got = await Promise.all(due.map(async (r) => {
+        try {
+          // where the question sits now: look its key up in the grade's practice index (positions move as the bank grows)
+          const idx = await getJSON('practice/' + r.g + '.json');
+          let ref = null;
+          if (r.k) idx.chapters.some((c) => c.lessons.some((l) => l.items.some((x) => { if (x.key === r.k) { ref = x; return true; } return false; })));
+          if (!ref) return null;
+          const data = await getJSON(ref.file === 'base' ? r.g + '.json' : 'nh/' + r.g + '-' + ref.file + '.json');
+          const item = data.items[ref.at];
+          return item && item.e ? { r: Object.assign({}, r, { f: ref.file, a: ref.at }), item: { ...item, source: ref.file !== 'base' && !item.m && idx.sources ? idx.sources[item.s] || '' : '' } } : null;
+        } catch { return null; }
+      }));
+      const ok = got.filter(Boolean), gone = due.filter((r, i) => !got[i]).map((r) => r.id);
+      if (gone.length) ctx.store.set('again', againList().filter((x) => gone.indexOf(x.id) < 0));   // a question that changed or left the bank
+      if (!ok.length) { notice(text.loadError, true); drawHabit(); return; }
+      questions = ok.map((x) => x.item); setRefs = ok.map((x) => ({ id: x.r.id, k: x.r.k, f: x.r.f, a: x.r.a })); setGrade = ok[0].r.g; reviewing = true;
+      setLessons = questions.map(() => null);
+      answers = questions.map((item) => item.y === 'tf' ? ['-', '-', '-', '-'] : '');
+      hints = questions.map(hintSteps);
+      hintsUsed = questions.map(() => 0);
+      jump.replaceChildren(...questions.map((_, i) => {
+        const button = document.createElement('button');
+        button.type = 'button'; button.className = 'mpb-jump-button'; button.textContent = i + 1;
+        button.onclick = () => showQuestion(i);
+        return button;
+      }));
+      showQuestion(0);
+      $('habit').hidden = setup.hidden = result.hidden = true;
+      work.hidden = false;
+      focusQuestion();
+    }
     function showSetup() {
+      drawHabit();
       work.hidden = result.hidden = true;
       setup.hidden = false;
       updatePool();
@@ -639,6 +722,7 @@
     $('change').onclick = () => { if (root.confirm(text.abandon)) showSetup(); };
     $('settings').onclick = showSetup;
     $('more').onclick = () => { showSetup(); startSet(); };
+    drawHabit();
     loadGrades();
   };
 })(typeof window !== 'undefined' ? window : null);

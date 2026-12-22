@@ -57,3 +57,16 @@ test('decimals: terminating, recurring, and back again', () => {
   assert.equal(fr(F.decimal('0,375', 'vi').result), '3/8'); assert.equal(fr(F.decimal('0,8(3)', 'vi').result), '5/6'); assert.equal(fr(F.decimal('-1,(6)', 'vi').result), '-5/3');
   assert.ok(JSON.stringify(F.decimal('0,8(3)', 'vi').steps).includes('\\\\dfrac{83 - 8}{90}'));
 });
+
+test('try it first: a typed answer is right, unsimplified, a decimal, wrong or unreadable', () => {
+  const r = { n: 5n, d: 6n };
+  assert.equal(F.check('5/6', r), 'right');
+  assert.equal(F.check('10/12', r), 'unsimplified');
+  assert.equal(F.check('-5/-6', r), 'unsimplified');
+  assert.equal(F.check('0,8(3)', r), 'decimal');
+  assert.equal(F.check('1/6', r), 'wrong');
+  assert.equal(F.check('năm phần sáu', r), 'bad');
+  assert.equal(F.check('1 2/3', { n: 5n, d: 3n }), 'right');
+  assert.equal(F.check('1 4/6', { n: 5n, d: 3n }), 'unsimplified');
+  assert.equal(F.check('2', { n: 2n, d: 1n }), 'right');
+});

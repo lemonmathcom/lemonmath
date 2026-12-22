@@ -54,14 +54,18 @@ function run(root, M) {
       ready: 'Sẵn sàng', running: 'Đang chạy', paused: 'Đang tạm dừng', over: function (t) { return 'quá ' + t; }, timeUp: 'Hết giờ!',
       left: function (t) { return 'Còn ' + t; }, plus: function (s) { return '+' + s; }, minus: function (s) { return '−' + s; }, s30: '30 giây', m1: '1 phút',
       keys: 'Phím tắt: <kbd>Space</kbd> bắt đầu / tạm dừng · <kbd>R</kbd> đặt lại · <kbd>F</kbd> toàn màn hình · <kbd>+</kbd> <kbd>−</kbd> thêm, bớt 1 phút',
-      bad: 'Hãy nhập từ 1 giây đến 12 giờ.', label: 'Thời gian', adj: 'Thêm hoặc bớt thời gian', presets: ['30 giây', '1 phút', '3 phút', '5 phút', '10 phút', '15 phút']
+      bad: 'Hãy nhập từ 1 giây đến 12 giờ.', label: 'Thời gian', adj: 'Thêm hoặc bớt thời gian', presets: ['30 giây', '1 phút', '3 phút', '5 phút', '10 phút', '15 phút'],
+      mine: 'Giờ bạn hay dùng', fmtMin: function (sec) { var m = Math.floor(sec / 60), x = sec % 60; return (m ? m + ' phút' : '') + (m && x ? ' ' : '') + (x ? x + ' giây' : ''); },
+      noteDown: function (t) { return 'Đếm ngược ' + t; }, noteUp: 'Bấm giờ'
     } : {
       down: 'Countdown', up: 'Stopwatch', start: '▶ Start', pause: '⏸ Pause', resume: '▶ Resume', reset: '↺ Reset', again: '↺ Again',
       quick: 'Quick times', custom: 'Your own', min: 'min', sec: 'sec', set: 'Set time', sound: 'Ring when time is up', mode: 'Kind of clock',
       ready: 'Ready', running: 'Running', paused: 'Paused', over: function (t) { return 'over by ' + t; }, timeUp: 'Time’s up!',
       left: function (t) { return t + ' left'; }, plus: function (s) { return '+' + s; }, minus: function (s) { return '−' + s; }, s30: '30 s', m1: '1 min',
       keys: 'Shortcuts: <kbd>Space</kbd> start / pause · <kbd>R</kbd> reset · <kbd>F</kbd> full screen · <kbd>+</kbd> <kbd>−</kbd> add or take away 1 minute',
-      bad: 'Enter between 1 second and 12 hours.', label: 'Time', adj: 'Add or take away time', presets: ['30 s', '1 min', '3 min', '5 min', '10 min', '15 min']
+      bad: 'Enter between 1 second and 12 hours.', label: 'Time', adj: 'Add or take away time', presets: ['30 s', '1 min', '3 min', '5 min', '10 min', '15 min'],
+      mine: 'Your usual times', fmtMin: function (sec) { var m = Math.floor(sec / 60), x = sec % 60; return (m ? m + ' min' : '') + (m && x ? ' ' : '') + (x ? x + ' s' : ''); },
+      noteDown: function (t) { return 'Countdown ' + t; }, noteUp: 'Stopwatch'
     };
     var PRESETS = [30, 60, 180, 300, 600, 900];
     var esc = L.esc, $ = function (s) { return L.$(s, app); }, store = ctx.store;
@@ -82,16 +86,21 @@ function run(root, M) {
       '    <div class="tl-row"><span class="tl-seg" role="group" aria-label="' + esc(S.mode) + '"><button type="button" data-mode="down">⏳ ' + esc(S.down) + '</button><button type="button" data-mode="up">⏱️ ' + esc(S.up) + '</button></span>' +
       '      <label class="tl-check"><input type="checkbox" class="tm-sound"> 🔔 ' + esc(S.sound) + '</label></div>' +
       '    <div class="tm-down-only"><p class="tl-help">' + esc(S.quick) + '</p><div class="tm-presets">' +
-      PRESETS.map(function (s, i) { return '<button type="button" data-sec="' + s + '" aria-pressed="false">' + esc(S.presets[i]) + '</button>'; }).join('') + '</div></div>' +
+      PRESETS.map(function (s, i) { return '<button type="button" data-sec="' + s + '" aria-pressed="false">' + esc(S.presets[i]) + '</button>'; }).join('') + '</div>' +
+      '      <div class="tm-mine" hidden><p class="tl-help">⭐ ' + esc(S.mine) + '</p><div class="tm-presets tm-mine-list"></div></div></div>' +
       '    <form class="tl-row tm-custom tm-down-only" novalidate><span class="tl-help">' + esc(S.custom) + ':</span>' +
       '      <label><input type="number" class="tm-m" min="0" max="720" step="1" inputmode="numeric" aria-label="' + esc(S.min) + '"> ' + esc(S.min) + '</label>' +
       '      <label><input type="number" class="tm-s" min="0" max="59" step="1" inputmode="numeric" aria-label="' + esc(S.sec) + '"> ' + esc(S.sec) + '</label>' +
       '      <button type="submit" class="btn btn-outline btn-sm">' + esc(S.set) + '</button><span class="tl-err tm-bad" aria-live="polite"></span></form>' +
+      '    <p class="tl-row tm-share"><span class="tl-msg tm-lmsg" aria-live="polite"></span></p>' +
       '    <p class="tl-kbd">' + S.keys + '</p>' +
       '  </div>' +
       '</div>';
 
     var stage = $('.tm-stage'), digits = $('.tm-digits'), stateEl = $('.tm-st'), overEl = $('.tm-over'), bar = $('.tm-bar i'), goBtn = $('.tm-go'), soundBox = $('.tm-sound');
+    /* a link "#s={m,t}" opens the clock set to that time (22/12/2026), e.g. a teacher's "7 minutes" bookmark */
+    var lk = L.linked();
+    if (lk && (lk.m === 'down' || lk.m === 'up') && lk.t >= 1 && lk.t <= M.MAX) { store.set('state', M.make(lk.m, lk.t)); store.set('last', Math.round(lk.t)); try { root.history.replaceState(null, '', root.location.pathname + root.location.search); } catch (e) {} }
     var saved = store.get('state', null);
     var st = M.valid(saved) ? saved : M.make('down', store.get('last', 300));
     var rang = st.mode === 'down' && M.done(st, Date.now());   // already over when the page opened: do not ring again
@@ -99,7 +108,13 @@ function run(root, M) {
     soundBox.checked = store.get('sound', true) !== false;
     var baseTitle = document.title, tick = 0, ring = 0, wake = null;
 
-    function save() { store.set('state', st); }
+    function save() { store.set('state', st); L.note('classroom-timer', st.mode === 'down' ? S.noteDown(clock(st.total)) : S.noteUp); }
+    /* times the teacher set by hand, kept as one-tap buttons (22/12/2026) */
+    function drawMine() {
+      var a = (store.get('mine', []) || []).filter(function (x) { return x >= 1 && x <= M.MAX && PRESETS.indexOf(x) < 0; });
+      $('.tm-mine').hidden = !a.length;
+      $('.tm-mine-list').innerHTML = a.map(function (x) { return '<button type="button" data-sec="' + x + '" aria-pressed="' + (!M.started(st) && st.total === x ? 'true' : 'false') + '">' + esc(S.fmtMin(x)) + '</button>'; }).join('');
+    }
     function clock(sec) { return L.fmtClock(sec); }
     function draw() {
       var now = Date.now(), isDone = M.done(st, now), sec = M.shown(st, now);
@@ -164,7 +179,8 @@ function run(root, M) {
     goBtn.addEventListener('click', toggle);
     $('.tm-reset').addEventListener('click', doReset);
     L.$$('[data-add]', app).forEach(function (b) { b.addEventListener('click', function () { addTime(+b.getAttribute('data-add')); }); });
-    L.$$('[data-sec]', app).forEach(function (b) { b.addEventListener('click', function () { setTotal(+b.getAttribute('data-sec')); }); });
+    $('.tm-set').addEventListener('click', function (e) { var b = e.target.closest('[data-sec]'); if (b) { setTotal(+b.getAttribute('data-sec')); drawMine(); } });
+    $('.tm-share').prepend(L.linkButton(function () { return { m: st.mode, t: st.total }; }, $('.tm-lmsg')));
     L.$$('[data-mode]', app).forEach(function (b) {
       b.addEventListener('click', function () {
         var m = b.getAttribute('data-mode');
@@ -180,7 +196,8 @@ function run(root, M) {
       var m = Math.floor(+mIn.value || 0), s = Math.floor(+sIn.value || 0), tot = m * 60 + s;
       if (!(m >= 0 && s >= 0 && s < 60 && tot >= 1 && tot <= M.MAX)) { bad.textContent = S.bad; return; }
       bad.textContent = '';
-      setTotal(tot);
+      if (PRESETS.indexOf(tot) < 0) L.remember(store, 'mine', tot, 4);
+      setTotal(tot); drawMine();
     });
     L.fullButton($('.tm-full'), stage);
     L.keys({
@@ -189,6 +206,7 @@ function run(root, M) {
     });
     document.addEventListener('visibilitychange', function () { if (!document.hidden) { draw(); if (st.running) lock(true); } });
     if (st.running) lock(true);
+    drawMine(); save();
     loop();
   });
 }

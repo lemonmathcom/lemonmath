@@ -1,5 +1,5 @@
 ---
-title: Tạo bảng biến thiên, bảng xét dấu trực tuyến, chép vào Word
+title: Tạo bảng biến thiên, bảng xét dấu online, chép vào Word
 description: Lập bảng biến thiên và bảng xét dấu theo kiểu sách giáo khoa, với mũi tên tăng giảm, vô cực, điểm không xác định và công thức LaTeX. Chép vào Word hoặc tải PNG, SVG, PDF.
 ---
 

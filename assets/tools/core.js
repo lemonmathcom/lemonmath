@@ -144,7 +144,37 @@
     return h ? h + ':' + p(m) + ':' + p(s) : p(m) + ':' + p(s);
   }
 
-  var api = { vi: vi, randInt: randInt, shuffle: shuffle, sampleIndexes: sampleIndexes, groupSizes: groupSizes, makeGroups: makeGroups,
+  /* ---------------- coming back to what was missed: spaced review (22/12/2026) ----------------
+     A question answered wrong comes back after 1 day; right again, after 3 days, then 7; right a third time and it
+     leaves the list. Wrong again sends it back to 1 day. (Spaced practice: Rohrer & Hartwig; Leitner boxes.)
+     list = [{ id, ref…, b: box 0–2, due: ms }] */
+  var DAY = 864e5, GAPS = [1, 3, 7];
+  function againMiss(list, item, now) {
+    var out = (list || []).filter(function (x) { return x && x.id !== item.id; });
+    out.unshift(Object.assign({}, item, { b: 0, due: now + GAPS[0] * DAY }));
+    return out.slice(0, 200);
+  }
+  function againRight(list, id, now) {
+    var out = [];
+    (list || []).forEach(function (x) {
+      if (!x) return;
+      if (x.id !== id) { out.push(x); return; }
+      if (x.due > now) { out.push(x); return; }   // practised again before it was due: no step forward yet
+      if (x.b + 1 < GAPS.length) out.push(Object.assign({}, x, { b: x.b + 1, due: now + GAPS[x.b + 1] * DAY }));
+    });
+    return out;
+  }
+  function againDue(list, now) { return (list || []).filter(function (x) { return x && x.due <= now; }); }
+  /** days in a row with practice, counting back from today (or from yesterday when today has none yet). days = ['2026-12-22', …] */
+  function streak(days, now) {
+    var set = {}; (days || []).forEach(function (x) { set[x] = 1; });
+    var t = new Date(now), key = function (dt) { return dt.getFullYear() + '-' + (dt.getMonth() + 1) + '-' + dt.getDate(); }, n = 0;
+    if (!set[key(t)]) t.setDate(t.getDate() - 1);
+    while (set[key(t)]) { n++; t.setDate(t.getDate() - 1); }
+    return n;
+  }
+
+  var api = { vi: vi, randInt: randInt, againMiss: againMiss, againRight: againRight, againDue: againDue, streak: streak, DAY: DAY, shuffle: shuffle, sampleIndexes: sampleIndexes, groupSizes: groupSizes, makeGroups: makeGroups,
     parseNames: parseNames, parseCSV: parseCSV, namesFromCSV: namesFromCSV, toCSV: toCSV, fmtClock: fmtClock, norm: norm, MAX_NAMES: MAX_NAMES };
   if (!d) return api;   // Node (unit tests): pure helpers only
 
@@ -155,14 +185,24 @@
     listH: function (n) { return 'Danh sách học sinh (' + n + ' em)'; }, listHelp: 'Mỗi dòng một tên. Có thể chép cả cột họ tên trong Excel, Word hay Zalo rồi dán vào đây.',
     importCsv: '📥 Nhập từ file CSV', exportCsv: '📤 Xuất CSV', saved: 'Đã lưu trên máy ✓', imported: function (n) { return 'Đã nhập ' + n + ' tên ✓'; }, noNames: 'Không tìm thấy tên nào trong file này.',
     tooMany: 'Mỗi lớp tối đa ' + MAX_NAMES + ' tên.', badFile: 'Không đọc được file. Hãy lưu từ Excel dạng CSV UTF-8.', csvHead: 'Họ và tên', fullOn: 'Toàn màn hình', fullOff: 'Thoát toàn màn hình',
-    copied: 'Đã chép ✓', copyFail: 'Không chép được, bạn hãy bôi đen rồi chép tay.'
+    copied: 'Đã chép ✓', copyFail: 'Không chép được, bạn hãy bôi đen rồi chép tay.',
+    absent: 'Vắng hôm nay', absentN: function (n) { return n ? 'Vắng hôm nay: ' + n + ' em' : 'Vắng hôm nay'; }, absentHelp: 'Chạm vào tên em vắng. Ngày mai danh sách tự trở lại đủ.', absentNone: 'Lớp đủ, không em nào vắng.',
+    link: '🔗 Chép link', linkCopied: 'Đã chép link. Ai mở link sẽ thấy đúng nội dung này.', linkBig: 'Nội dung này quá dài để gửi bằng link. Bạn hãy lưu file hoặc ảnh nhé.',
+    linkedNote: '📎 Bạn đang xem nội dung mở từ một link.', linkedBack: '↩ Mở lại bản của tôi', linkedKept: 'Bản trước của bạn vẫn được giữ.',
+    saved2: '📁 Đã lưu', savedN: function (n) { return '📁 Đã lưu (' + n + ')'; }, saveAs: 'Đặt tên', save: '💾 Lưu', open: 'Mở', del: 'Xoá', savedOk: 'Đã lưu ✓', savedFull: 'Máy đã hết chỗ lưu. Bạn xoá bớt mục cũ nhé.',
+    savedEmpty: 'Chưa lưu mục nào. Đặt tên rồi bấm Lưu để giữ lại và mở lại lúc khác.', opened: 'Đã mở ✓', recentH: 'Dùng gần đây'
   } : {
     sure: 'Press again to delete', sureCls: 'Press again to delete (class lists included)', cleared: 'Deleted. Reloading…', favOn: 'Remove from favourites', favOff: 'Add to favourites',
     cls: 'Class', clsName: 'Class name', newCls: '+ New class', delCls: 'Delete this class', delSure: 'Press again to delete the class', myClass: 'My class', classN: function (n) { return 'Class ' + n; },
     listH: function (n) { return 'Students (' + n + ')'; }, listHelp: 'One name per line. You can copy a whole column of names from Excel, Word or a chat and paste it here.',
     importCsv: '📥 Import a CSV file', exportCsv: '📤 Export CSV', saved: 'Saved on this device ✓', imported: function (n) { return n + ' names imported ✓'; }, noNames: 'No names found in this file.',
     tooMany: 'At most ' + MAX_NAMES + ' names per class.', badFile: 'Could not read the file. Save it from Excel as CSV UTF-8.', csvHead: 'Name', fullOn: 'Full screen', fullOff: 'Exit full screen',
-    copied: 'Copied ✓', copyFail: 'Could not copy. Select the text and copy it by hand.'
+    copied: 'Copied ✓', copyFail: 'Could not copy. Select the text and copy it by hand.',
+    absent: 'Away today', absentN: function (n) { return n ? 'Away today: ' + n : 'Away today'; }, absentHelp: 'Tap the names of students who are away. Tomorrow the whole list comes back.', absentNone: 'Everyone is here.',
+    link: '🔗 Copy link', linkCopied: 'Link copied. Anyone who opens it sees exactly this.', linkBig: 'This is too long to send as a link. Save a file or a picture instead.',
+    linkedNote: '📎 You are looking at something opened from a link.', linkedBack: '↩ Back to my own', linkedKept: 'What you had before is still kept.',
+    saved2: '📁 Saved', savedN: function (n) { return '📁 Saved (' + n + ')'; }, saveAs: 'Name', save: '💾 Save', open: 'Open', del: 'Delete', savedOk: 'Saved ✓', savedFull: 'This browser has no room left. Delete some old ones first.',
+    savedEmpty: 'Nothing saved yet. Give it a name and press Save to keep it and open it again later.', opened: 'Opened ✓', recentH: 'Recently used'
   };
   api.C = C;
   var $ = function (s, r) { return (r || d).querySelector(s); };
@@ -192,6 +232,8 @@
       if (!k || k.indexOf(PREFIX) !== 0) return;
       if (!scope || k.indexOf(PREFIX + scope + ':') === 0 || (SHARED[scope] && /^lm-tl-class/.test(k))) lsDel(k);
     });
+    if (scope) { var o = read(K_NOTE, {}); if (o && o[scope]) { delete o[scope]; write(K_NOTE, o); } }
+    if ((!scope || scope === 'whiteboard') && root.indexedDB) { try { root.indexedDB.deleteDatabase('lm-tl-whiteboard'); } catch (e) {} }   // boards kept with a name
   };
 
   /* ---------------- shared class lists ---------------- */
@@ -211,6 +253,24 @@
     },
     select: function (id) { write(K_CUR, id); }
   };
+  /* Away today (22/12/2026): names ticked as away are kept with today's date, per class, and skipped by the name picker
+     and the group maker. The next day the whole list is back by itself. Key "lm-tl-class-away" (shared, like the lists). */
+  var K_AWAY = PREFIX + 'class-away';
+  function today() { var t = new Date(); return t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate(); }
+  classes.away = function (cls) {
+    var o = read(K_AWAY, {}), x = cls && o && o[cls.id];
+    return x && x.d === today() && Array.isArray(x.n) ? keepIn(cls.names, x.n) : [];
+  };
+  classes.setAway = function (cls, names) {
+    var o = read(K_AWAY, {}); if (!o || typeof o !== 'object') o = {};
+    if (names.length) o[cls.id] = { d: today(), n: names }; else delete o[cls.id];
+    write(K_AWAY, o);
+  };
+  /** the names of the class minus one copy of each name ticked as away */
+  classes.present = function (cls) { return cls ? withoutOnce(cls.names, classes.away(cls)) : []; };
+  function keepIn(names, picked) { var have = {}, out = []; names.forEach(function (n) { have[n] = (have[n] || 0) + 1; }); picked.forEach(function (p) { if (have[p]) { have[p]--; out.push(p); } }); return out; }
+  function withoutOnce(names, gone) { var left = {}, out = []; gone.forEach(function (p) { left[p] = (left[p] || 0) + 1; }); names.forEach(function (n) { if (left[n]) left[n]--; else out.push(n); }); return out; }
+  api.withoutOnce = withoutOnce;
   function newId() { return Date.now().toString(36) + randInt(1679616).toString(36); }
   api.newId = newId;
 
@@ -228,6 +288,135 @@
     return on;
   };
   function markRecent(id) { write(K_REC, [id].concat(api.recent().filter(function (x) { return x !== id; })).slice(0, 6)); }
+
+  /* ---------------- notes for the hub: "where you left off" (22/12/2026) ----------------
+     A tool leaves one short line about what it holds (L.note('graphing-calculator', 'y = x² − 2x')); the hub shows it
+     under the tool in "Pick up where you left off", so the work saved on this device is easy to come back to. */
+  var K_NOTE = PREFIX + 'notes';
+  api.notes = function () { var o = read(K_NOTE, {}); return o && typeof o === 'object' ? o : {}; };
+  api.note = function (id, text) {
+    var o = api.notes();
+    text = String(text == null ? '' : text).replace(/\s+/g, ' ').trim();
+    if (text) o[id] = { x: text.length > 90 ? text.slice(0, 89) + '…' : text, t: Date.now() }; else delete o[id];
+    write(K_NOTE, o);
+  };
+
+  /* ---------------- a link that opens the tool on exactly this content (22/12/2026) ----------------
+     The content rides in the address after "#s=" (base64url of the JSON), so it never reaches any server, not even
+     Lemonmath's. Class lists and names never go into a link. Opening such a link keeps what the visitor had before
+     (key "<key>~prev"), with a button to bring it back. */
+  function b64u(str) {
+    var bytes = new TextEncoder().encode(str), bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return root.btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function unb64u(s) {
+    s = String(s).replace(/-/g, '+').replace(/_/g, '/');
+    while (s.length % 4) s += '=';
+    var bin = root.atob(s), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+  var LINK_MAX = 6000;
+  api.pack = function (obj) { return b64u(JSON.stringify(obj)); };
+  api.unpack = function (s) { try { return JSON.parse(unb64u(s)); } catch (e) { return null; } };
+  api.linkTo = function (obj) {
+    var code = api.pack(obj);
+    if (code.length > LINK_MAX) return '';
+    return root.location.origin + root.location.pathname + '#s=' + code;
+  };
+  var linkedOnce;
+  /** the content of a "#s=…" link this page was opened with, or null */
+  api.linked = function () {
+    if (linkedOnce !== undefined) return linkedOnce;
+    var m = /(?:^#|&)s=([A-Za-z0-9_-]+)/.exec(root.location.hash || '');
+    linkedOnce = m ? api.unpack(m[1]) : null;
+    return linkedOnce;
+  };
+  /** A "Copy link" button: get() returns the content to send (or null when there is nothing yet). msg shows the result. */
+  api.linkButton = function (get, msg) {
+    var b = d.createElement('button');
+    b.type = 'button'; b.className = 'btn btn-outline btn-sm tl-linkbtn'; b.textContent = C.link;
+    b.addEventListener('click', function () {
+      var state = get(), url = state == null ? '' : api.linkTo(state), say = function (t) { if (msg) { msg.textContent = t; clearTimeout(b._t); b._t = setTimeout(function () { msg.textContent = ''; }, 3500); } api.say(t); };
+      if (!url) { say(C.linkBig); return; }
+      api.copyText(url).then(function () { say(C.linkCopied); }, function () { root.prompt(C.copyFail, url); });
+    });
+    return b;
+  };
+  /** Use the content of a link instead of what was saved under key: keeps the old value, shows a note with a way
+   *  back, and takes "#s=…" out of the address so a reload keeps the visitor's own work. Returns the linked content
+   *  (or null when the page was not opened from a link, or valid(content) said no). */
+  api.useLinked = function (app, store, key, valid) {
+    var x = api.linked();
+    if (x == null || (valid && !valid(x))) return null;
+    var prev = store.get(key, null);
+    if (prev != null && JSON.stringify(prev) !== JSON.stringify(x)) store.set(key + '~prev', prev);
+    store.set(key, x);
+    try { root.history.replaceState(root.history.state, '', root.location.pathname + root.location.search); } catch (e) {}
+    var note = d.createElement('p');
+    note.className = 'tl-linked';
+    note.innerHTML = esc(C.linkedNote) + (store.get(key + '~prev', null) != null ? ' ' + esc(C.linkedKept) + ' <button type="button" class="btn btn-outline btn-sm">' + esc(C.linkedBack) + '</button>' : '');
+    var back = $('button', note);
+    if (back) back.addEventListener('click', function () { store.set(key, store.get(key + '~prev', null)); store.del(key + '~prev'); root.location.reload(); });
+    app.parentNode.insertBefore(note, app);
+    return x;
+  };
+
+  /* ---------------- "Saved": named copies kept on this device (22/12/2026) ----------------
+     Graphs, tables, boards: give the current one a name and keep it, open it again another day. o = { store, key,
+     get(): content now, open(content), name(content): suggested name, max }. Returns { refresh, count }. */
+  api.savedList = function (box, o) {
+    var key = o.key || 'saved', max = o.max || 30;
+    box.innerHTML = '<details class="tl-saved"><summary></summary><form class="tl-row tl-saved-form" novalidate>' +
+      '<label class="grow"><span class="sr">' + esc(C.saveAs) + '</span><input type="text" class="tl-saved-name" maxlength="60" placeholder="' + esc(C.saveAs) + '"></label>' +
+      '<button type="submit" class="btn btn-sm">' + esc(C.save) + '</button><span class="tl-msg" aria-live="polite"></span></form>' +
+      '<p class="tl-help tl-saved-empty">' + esc(C.savedEmpty) + '</p><ul class="tl-saved-list"></ul></details>';
+    var sum = $('summary', box), list = $('.tl-saved-list', box), nameIn = $('.tl-saved-name', box), msg = $('.tl-msg', box), det = $('details', box);
+    function all() { var a = o.store.get(key, []); return Array.isArray(a) ? a.filter(function (x) { return x && x.n && x.v != null; }) : []; }
+    function flash(t) { msg.textContent = t; clearTimeout(flash.t); flash.t = setTimeout(function () { msg.textContent = ''; }, 2500); }
+    function day(t) { var x = new Date(t); return x.toLocaleDateString(vi ? 'vi-VN' : 'en-GB', { day: 'numeric', month: 'numeric' }); }
+    function draw() {
+      var a = all();
+      sum.textContent = a.length ? C.savedN(a.length) : C.saved2;
+      $('.tl-saved-empty', box).hidden = a.length > 0;
+      list.innerHTML = a.map(function (x, i) {
+        return '<li><button type="button" class="tl-saved-open" data-i="' + i + '"><b>' + esc(x.n) + '</b> <span>' + esc(day(x.t)) + '</span></button>' +
+          '<button type="button" class="tl-saved-del" data-i="' + i + '" aria-label="' + esc(C.del + ': ' + x.n) + '">✕</button></li>';
+      }).join('');
+      if (!nameIn.value && o.name) nameIn.placeholder = o.name(o.get()) || C.saveAs;
+    }
+    $('form', box).addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = o.get();
+      if (v == null) return;
+      var n = (nameIn.value.trim() || (o.name && o.name(v)) || C.saveAs).slice(0, 60);
+      var a = all().filter(function (x) { return x.n !== n; });
+      a.unshift({ n: n, t: Date.now(), v: v });
+      if (!o.store.set(key, a.slice(0, max))) { flash(C.savedFull); return; }
+      nameIn.value = ''; draw(); flash(C.savedOk);
+    });
+    list.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      var a = all(), i = +b.getAttribute('data-i');
+      if (!a[i]) return;
+      if (b.classList.contains('tl-saved-open')) { o.open(a[i].v); flash(C.opened); api.say(C.opened); }
+      else if (b.getAttribute('data-sure') === '1') { a.splice(i, 1); o.store.set(key, a); draw(); }
+      else { b.setAttribute('data-sure', '1'); b.textContent = C.del + '?'; setTimeout(function () { if (b.isConnected) { b.removeAttribute('data-sure'); b.textContent = '✕'; } }, 3000); }
+    });
+    det.addEventListener('toggle', draw);
+    draw();
+    return { refresh: draw, count: function () { return all().length; } };
+  };
+
+  /* ---------------- "Recently used" chips: the last few settings, one tap to use again (22/12/2026) ---------------- */
+  api.remember = function (store, key, item, max) {
+    var s = JSON.stringify(item), a = store.get(key, []);
+    a = (Array.isArray(a) ? a : []).filter(function (x) { return JSON.stringify(x) !== s; });
+    a.unshift(item);
+    store.set(key, a.slice(0, max || 4));
+    return a.slice(0, max || 4);
+  };
 
   /* ---------------- screen, sound, files ---------------- */
   var fsEl = function () { return d.fullscreenElement || d.webkitFullscreenElement || null; };
@@ -350,9 +539,31 @@
       '<details class="tl-cls-edit"><summary class="tl-cls-sum"></summary><p class="tl-help">' + esc(C.listHelp) + '</p>' +
       '<label class="sr" for="tl-names">' + esc(C.listHelp) + '</label><textarea id="tl-names" class="tl-names" rows="9" spellcheck="false"></textarea>' +
       '<p class="tl-row tl-clsio"><label class="btn btn-outline btn-sm tl-file">' + esc(C.importCsv) + '<input type="file" accept=".csv,.txt,text/csv,text/plain" hidden></label> ' +
-      '<button type="button" class="btn btn-outline btn-sm tl-cls-csv">' + esc(C.exportCsv) + '</button> <span class="tl-msg" aria-live="polite"></span></p></details>';
+      '<button type="button" class="btn btn-outline btn-sm tl-cls-csv">' + esc(C.exportCsv) + '</button> <span class="tl-msg" aria-live="polite"></span></p></details>' +
+      '<details class="tl-away"><summary class="tl-away-sum"></summary><p class="tl-help">' + esc(C.absentHelp) + '</p><div class="tl-away-list"></div></details>';
     var sel = $('.tl-cls-sel', box), nameIn = $('.tl-cls-name', box), ta = $('.tl-names', box), sum = $('.tl-cls-sum', box), msg = $('.tl-msg', box), det = $('.tl-cls-edit', box);
     var cur = classes.current(), saveT = 0;
+    var awayBox = $('.tl-away', box), awayList = $('.tl-away-list', box), awaySum = $('.tl-away-sum', box);
+    function fillAway() {
+      var away = classes.away(cur), left = {};
+      away.forEach(function (n) { left[n] = (left[n] || 0) + 1; });
+      awayBox.hidden = !cur.names.length;
+      awaySum.textContent = '🙋 ' + C.absentN(away.length) + (away.length ? ' (' + away.join(', ') + ')' : '');
+      awayList.innerHTML = cur.names.map(function (n, i) {
+        var on = !!left[n]; if (on) left[n]--;
+        return '<button type="button" class="tl-away-n" data-i="' + i + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(n) + '</button>';
+      }).join('');
+    }
+    awayList.addEventListener('click', function (e) {
+      var b = e.target.closest('.tl-away-n'); if (!b) return;
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var names = api.$$('.tl-away-n', awayList).filter(function (x) { return x.getAttribute('aria-pressed') === 'true'; }).map(function (x) { return cur.names[+x.getAttribute('data-i')]; });
+      classes.setAway(cur, names);
+      var away = classes.away(cur);
+      awaySum.textContent = '🙋 ' + C.absentN(away.length) + (away.length ? ' (' + away.join(', ') + ')' : '');
+      onChange(cur);
+    });
     function fill() {
       var all = classes.all();
       sel.innerHTML = all.map(function (c) { return '<option value="' + esc(c.id) + '"' + (c.id === cur.id ? ' selected' : '') + '>' + esc(c.name) + ' (' + c.names.length + ')</option>'; }).join('');
@@ -360,8 +571,9 @@
       ta.value = cur.names.join('\n');
       sum.textContent = C.listH(cur.names.length);
       if (!cur.names.length) det.open = true;
+      fillAway();
     }
-    function changed() { sum.textContent = C.listH(cur.names.length); var o = sel.options[sel.selectedIndex]; if (o) o.textContent = cur.name + ' (' + cur.names.length + ')'; onChange(cur); }
+    function changed() { sum.textContent = C.listH(cur.names.length); var o = sel.options[sel.selectedIndex]; if (o) o.textContent = cur.name + ' (' + cur.names.length + ')'; fillAway(); onChange(cur); }
     function flash(t) { msg.textContent = t; clearTimeout(flash.t); flash.t = setTimeout(function () { msg.textContent = ''; }, 2500); }
     sel.addEventListener('change', function () { cur = classes.get(sel.value) || classes.current(); classes.select(cur.id); fill(); onChange(cur); });
     nameIn.addEventListener('input', function () { cur.name = nameIn.value.trim().slice(0, 40) || C.myClass; classes.put(cur); var o = sel.options[sel.selectedIndex]; if (o) o.textContent = cur.name + ' (' + cur.names.length + ')'; });

@@ -182,15 +182,18 @@ function vtUI(root, V) {
       preview: 'Preview', png: 'Download PNG', svg: 'Download SVG', pdf: 'Download PDF', copy: '📋 Copy picture (paste into Word)', print: '🖨 Print', copied: 'Picture copied. Open Word and press Ctrl+V to paste.', made: function (n) { return n + ' is ready.'; },
       noCopy: 'This browser cannot copy pictures yet, so here is a PNG file instead.', loading: 'Loading the formula renderer…', file: 'variation-table', undo: 'Undo', xrow: 'x row'
     };
+    L.useLinked(app, store, 'model', function (x) { return x && Array.isArray(x.xs) && Array.isArray(x.rows); });   // a "#s=…" link (22/12/2026)
     var model = V.clean(store.get('model', null) || V.templates.cubic), focus = null;
+    function label(m) { return (m.rows[0] && V.plain(m.rows[0].label) ? V.plain(m.rows[0].label) + ' · ' : '') + m.xs.map(function (x) { return V.plain(x); }).join(', '); }
     var SYM = [['-\\infty', '−∞'], ['+\\infty', '+∞'], ['\\dfrac{}{}', 'a/b'], ['\\sqrt{}', '√'], ["'", "'"], ['\\pi', 'π']];
     app.innerHTML =
       '<div class="tl-panel vt-tools"><label class="vt-tpl">' + esc(S.tpl) + ' <select id="vt-tpl"><option value="">' + esc(S.choose) + '</option>' + Object.keys(V.templates).map(function (k) { return '<option value="' + k + '">' + esc(S.tpls[k]) + '</option>'; }).join('') + '</select></label> <button type="button" class="btn btn-outline btn-sm" id="vt-undo" hidden>↶ ' + esc(S.undo) + '</button>' +
+      '<div class="vt-saved" id="vt-saved"></div>' +
       '<div class="vt-btns"><button type="button" class="btn btn-outline btn-sm" id="vt-addc">' + esc(S.addCol) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-adds">' + esc(S.addSign) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-addv">' + esc(S.addVar) + '</button></div>' +
       '<p class="vt-sym"><span>' + esc(S.ins) + '</span> ' + SYM.map(function (x, i) { return '<button type="button" class="vt-symb" data-i="' + i + '">' + esc(x[1]) + '</button>'; }).join(' ') + '</p><p class="tl-help">' + esc(S.help) + '</p></div>' +
       '<div class="tl-panel vt-edw"><div class="vt-ed" id="vt-ed"></div></div>' +
       '<div class="tl-panel"><h2>' + esc(S.preview) + '</h2><div class="vt-out" id="vt-out" role="img"></div><p class="tl-help" id="vt-note"></p>' +
-      '<div class="vt-acts"><button type="button" class="btn btn-sm" id="vt-copy">' + esc(S.copy) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-png">' + esc(S.png) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-svg">' + esc(S.svg) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-pdf">' + esc(S.pdf) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-print">' + esc(S.print) + '</button></div><p class="tl-msg" id="vt-msg" role="status"></p></div>';
+      '<div class="vt-acts"><button type="button" class="btn btn-sm" id="vt-copy">' + esc(S.copy) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-png">' + esc(S.png) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-svg">' + esc(S.svg) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-pdf">' + esc(S.pdf) + '</button><button type="button" class="btn btn-outline btn-sm" id="vt-print">' + esc(S.print) + '</button><span id="vt-link"></span></div><p class="tl-msg" id="vt-msg" role="status"></p></div>';
     var $ = function (id) { return d.getElementById(id); };
 
     // ---------- formulas: MathJax, measured once each ----------
@@ -239,6 +242,7 @@ function vtUI(root, V) {
       $('vt-out').setAttribute('aria-label', S.preview);
       $('vt-note').textContent = ready() ? '' : S.loading;
       store.set('model', model);
+      L.note('variation-table', label(model));
     }
 
     // ---------- the editor grid ----------
@@ -322,6 +326,9 @@ function vtUI(root, V) {
       $('vt-undo').hidden = false;
     };
     $('vt-undo').onclick = function () { if (before) { model = V.clean(JSON.parse(before)); before = null; changed(true); } this.hidden = true; };
+    /* named tables kept on this device, and a link that opens exactly this table (22/12/2026) */
+    L.savedList($('vt-saved'), { store: store, key: 'saved', get: function () { return V.clean(model); }, open: function (v) { before = JSON.stringify(model); model = V.clean(v); $('vt-undo').hidden = false; changed(true); }, name: label });
+    $('vt-link').appendChild(L.linkButton(function () { return V.clean(model); }, $('vt-msg')));
     $('vt-addc').onclick = function () { model = V.addCol(model, model.xs.length - 2); changed(true); };
     $('vt-adds').onclick = function () { var n = model.xs.length, sn = [], sc = []; for (var i = 0; i < n; i++) { sn.push(''); if (i < n - 1) sc.push('+'); } model.rows.push({ t: 'sign', label: "f'(x)", nodes: sn, cells: sc }); changed(true); };
     $('vt-addv').onclick = function () { var nodes = model.xs.map(function (x, i) { return { v: '', p: i % 2 ? 't' : 'b' }; }); model.rows.push({ t: 'var', label: 'f(x)', nodes: nodes }); changed(true); };

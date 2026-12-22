@@ -1,5 +1,5 @@
 ---
-title: Online Probability Simulator – Coins, Dice, Balls and Spinners
+title: Free Probability Simulator: Coins, Dice, Balls and Spinners
 description: Toss a coin, roll dice, draw balls from a box or spin a spinner up to 10,000 times. Compare the results with theoretical probability using frequency tables and charts.
 ---
 

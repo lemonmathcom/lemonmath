@@ -48,6 +48,7 @@
       '      <div class="tl-row"><button type="button" class="btn btn-outline btn-sm gc-add">' + esc(S.add) + '</button><label class="tl-row"><span class="tl-help">' + esc(S.examples) + '</span><select class="gc-ex"><option value="">…</option>' +
       EXAMPLES.map(function (e, i) { return '<option value="' + i + '">' + esc(e.join(' ; ')) + '</option>'; }).join('') + '</select></label></div>' +
       '      <p class="tl-err gc-msg" aria-live="polite"></p></div>' +
+      '    <div class="tl-panel gc-keep"><div class="gc-saved"></div><p class="tl-row gc-share"><span class="tl-msg gc-lmsg" aria-live="polite"></span></p></div>' +
       '    <div class="tl-panel gc-params" hidden><h2>' + esc(S.params) + '</h2><p class="tl-help">' + esc(S.paramsHelp) + '</p><div class="gc-sl"></div></div>' +
       '    <div class="tl-panel"><label class="tl-row"><span>' + esc(S.trace) + '</span><select class="gc-trace"></select></label></div>' +
       '    <details class="tl-panel gc-roots"><summary><h2>' + esc(S.roots) + '</h2></summary><p class="tl-help">' + esc(S.rootsHelp) + '</p><button type="button" class="btn btn-outline btn-sm gc-find">' + esc(S.find) + '</button><ul class="gc-rlist"></ul></details>' +
@@ -60,15 +61,23 @@
 
     var $ = function (s) { return L.$(s, app); };
     var fnBox = $('.gc-fns'), msg = $('.gc-msg'), slBox = $('.gc-sl');
+    // opened from a "#s=…" link (22/12/2026): show exactly the graphs that were sent, keep the visitor's own for later
+    L.useLinked(app, store, 'state', function (x) { return x && Array.isArray(x.rows) && x.rows.length && x.rows.length <= 8 && x.rows.every(function (r) { return r && typeof r.f === 'string' && r.f.length < 200; }); });
     var saved = store.get('state', null) || {};
-    var rows = Array.isArray(saved.rows) && saved.rows.length ? saved.rows.slice(0, 8) : [{ f: 'x^2 - 2x - 3' }, { f: 'x + 1' }];
+    // a saved or linked row keeps only what this page makes itself: a formula, a #rrggbb colour, a thickness 0–2, hidden or not
+    function safeRow(r) { return { f: String((r && r.f) || '').slice(0, 200), c: /^#[0-9a-f]{6}$/i.test(r && r.c) ? r.c : undefined, w: [0, 1, 2].indexOf(r && r.w) >= 0 ? r.w : undefined, off: !!(r && r.off) }; }
+    var rows = Array.isArray(saved.rows) && saved.rows.length ? saved.rows.slice(0, 8).map(safeRow) : [{ f: 'x^2 - 2x - 3' }, { f: 'x + 1' }];
     var params = saved.params && typeof saved.params === 'object' ? saved.params : {};
     var api = null;
+    L.note('graphing-calculator', label(now()));
 
     function name(i) { return ['f', 'g', 'h', 'p', 'q', 'r', 's', 't'][i] || 'f' + (i + 1); }
     function clean(src) { return String(src || '').replace(/^\s*(y|[a-z]\s*\(\s*x\s*\))\s*=\s*/i, '').trim(); }
     function isVline(src) { var m = /^\s*x\s*=\s*(-?[\d.,]+)\s*$/i.exec(src || ''); return m ? parseFloat(m[1].replace(',', '.')) : null; }
-    function save() { store.set('state', { rows: rows.map(function (r) { return { f: r.f, c: r.c, w: r.w, off: r.off }; }), params: params }); }
+    function now() { return { rows: rows.map(function (r) { return { f: r.f, c: r.c, w: r.w, off: r.off }; }), params: params }; }
+    function label(st) { return st.rows.map(function (r) { return clean(r.f); }).filter(Boolean).slice(0, 3).join(' ; '); }
+    function save() { var st = now(); store.set('state', st); L.note('graphing-calculator', label(st)); }
+    function openState(v) { rows = v.rows.slice(0, 8).map(safeRow); params = v.params && typeof v.params === 'object' ? v.params : {}; drawRows(); save(); redraw(); if (api) api.home(); }
     function lettersOf(r) { var f = X.tryCompile(clean(r.f), { decimalComma: vi }); return f ? f.vars.filter(function (v) { return v !== 'x'; }) : []; }
 
     function drawRows() {
@@ -201,6 +210,9 @@
       if (e.target.closest('.gc-del')) { rows.splice(i, 1); if (!rows.length) rows.push({ f: '' }); drawRows(); save(); redraw(); }
       if (e.target.closest('.gc-eye')) { rows[i].off = !rows[i].off; drawRows(); save(); redraw(); }
     });
+    /* named graphs kept on this device, and a link that opens exactly this graph (22/12/2026) */
+    L.savedList($('.gc-saved'), { store: store, key: 'saved', get: now, open: openState, name: label });
+    $('.gc-share').prepend(L.linkButton(now, $('.gc-lmsg')));
     $('.gc-add').addEventListener('click', function () {
       if (rows.length >= 8) { msg.textContent = S.tooMany; return; }
       msg.textContent = '';

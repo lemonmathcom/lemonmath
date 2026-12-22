@@ -306,7 +306,19 @@
     }
     return { steps: out, result: f, tex: dt, dec: e };
   }
-  return { parse: parse, gcd: gcd, lcm: lcm, factor: factor, expand: expand, calc: calc, simplify: simplify, common: common, compare: compare, mixed: mixed, decimal: decimal };
+  /** "Try it first" (22/12/2026): how a learner's typed answer compares with the result { n, d } (lowest terms).
+   *  'right' = same value, written as a fraction in lowest terms, a whole number or a mixed number; 'unsimplified' =
+   *  same value but the fraction can still be simplified; 'decimal' = same value written as a decimal; 'wrong'; 'bad' = could not be read. */
+  function check(text, result) {
+    var a;
+    try { a = parse(text, 'mine'); } catch (e) { return 'bad'; }
+    if (!result || a.n * result.d !== result.n * a.d) return 'wrong';
+    if (a.kind !== 'frac' && a.kind !== 'int' && a.kind !== 'mixed') return 'decimal';
+    if (a.kind === 'frac') { var on = a.on < 0n ? -a.on : a.on, od = a.od < 0n ? -a.od : a.od; if (gcd(on, od) !== 1n || a.od < 0n) return 'unsimplified'; }
+    if (a.kind === 'mixed' && gcd(a.wn < 0n ? -a.wn : a.wn, a.d) !== 1n) return 'unsimplified';
+    return 'right';
+  }
+  return { parse: parse, gcd: gcd, lcm: lcm, factor: factor, expand: expand, calc: calc, simplify: simplify, common: common, compare: compare, mixed: mixed, decimal: decimal, check: check };
 });
 
 function fracUI(root, F) {
@@ -320,14 +332,24 @@ function fracUI(root, F) {
       ops: [['+', '+'], ['-', '−'], ['*', '×'], ['/', ':']], result: 'Kết quả', steps: 'Lời giải từng bước', pic: 'Hình minh hoạ', circle: 'Hình tròn', bar: 'Thanh',
       examples: 'Thử ví dụ:', help: 'Cách gõ: 3/4 (ba phần tư), -3/4, 2 1/3 (hỗn số: hai và một phần ba), 5, 0,75 hoặc 0,(3) (số thập phân vô hạn tuần hoàn).',
       errs: { empty: 'Hãy gõ một phân số, ví dụ 3/4.', zero: 'Mẫu số phải khác 0.', syntax: 'Chưa đọc được. Ví dụ cách gõ: 3/4, -2/5, 1 1/2, 0,75.', long: 'Số quá dài.', two: 'Cần ít nhất hai phân số.' },
-      copy: '📋 Chép kết quả', copied: 'Đã chép.', picNote: 'Hình chỉ vẽ cho phân số dương không quá 5 và mẫu số không quá 60.'
+      copy: '📋 Chép kết quả', copied: 'Đã chép.', picNote: 'Hình chỉ vẽ cho phân số dương không quá 5 và mẫu số không quá 60.',
+      tryOn: '✍️ Tự tính trước, rồi mới xem kết quả', mine: 'Kết quả của bạn', check: 'Kiểm tra', reveal: 'Xem lời giải',
+      tryHelp: 'Bạn tính ra giấy, gõ kết quả vào đây rồi bấm Kiểm tra. Sai cũng không sao, lời giải luôn chờ bạn ở dưới.',
+      right: '🎉 Chính xác! Bạn xem lại lời giải để chắc từng bước nhé.', unsimp: 'Đúng giá trị rồi, nhưng kết quả còn rút gọn được. Bạn thử rút gọn thêm nhé.', decV: 'Đúng giá trị rồi. Bài này bạn thử viết kết quả dưới dạng phân số nhé.',
+      wrong: 'Chưa đúng. Bạn soát lại từng bước, hoặc bấm “Xem lời giải”.', bad: 'Chưa đọc được. Bạn gõ kiểu 5/6, -2/3 hoặc 1 1/2 nhé.',
+      today: function (n) { return 'Hôm nay bạn đã tự tính đúng ' + n + ' phép.'; }
     } : {
       modes: ['Calculate', 'Simplify', 'Common denominator', 'Compare', 'Mixed numbers', 'Decimals'],
       a: 'First fraction', b: 'Second fraction', c: 'Third fraction (optional)', one: 'Fraction', dec: 'Fraction or decimal', op: 'Operation',
       ops: [['+', '+'], ['-', '−'], ['*', '×'], ['/', '÷']], result: 'Answer', steps: 'Step-by-step solution', pic: 'Picture', circle: 'Circles', bar: 'Bars',
       examples: 'Try an example:', help: 'How to type: 3/4 (three quarters), -3/4, 2 1/3 (a mixed number: two and a third), 5, 0.75 or 0.(3) (a recurring decimal).',
       errs: { empty: 'Type a fraction, for example 3/4.', zero: 'The denominator cannot be 0.', syntax: 'That cannot be read yet. Examples: 3/4, -2/5, 1 1/2, 0.75.', long: 'That number is too long.', two: 'At least two fractions are needed.' },
-      copy: '📋 Copy the answer', copied: 'Copied.', picNote: 'Pictures are drawn for positive fractions up to 5 with denominators up to 60.'
+      copy: '📋 Copy the answer', copied: 'Copied.', picNote: 'Pictures are drawn for positive fractions up to 5 with denominators up to 60.',
+      tryOn: '✍️ Work it out first, then see the answer', mine: 'Your answer', check: 'Check', reveal: 'Show the solution',
+      tryHelp: 'Work it out on paper, type your answer here and press Check. Getting it wrong is fine: the solution is waiting below.',
+      right: '🎉 Exactly right! Read the solution to be sure of every step.', unsimp: 'Same value, but it can still be simplified. Try simplifying it further.', decV: 'Same value. For this one, try writing the answer as a fraction.',
+      wrong: 'Not yet. Check each step again, or press “Show the solution”.', bad: 'That cannot be read yet. Type it like 5/6, -2/3 or 1 1/2.',
+      today: function (n) { return 'Today you have worked out ' + n + (n === 1 ? ' answer' : ' answers') + ' yourself.'; }
     };
     var MODES = ['calc', 'simplify', 'common', 'compare', 'mixed', 'decimal'];
     var EX = vi ? {
@@ -348,7 +370,12 @@ function fracUI(root, F) {
       '<form class="fc-form" novalidate>' + field('a', S.a) +
       '<label class="fc-f fc-opf">' + esc(S.op) + '<select id="fc-op">' + S.ops.map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join('') + '</select></label>' +
       field('b', S.b) + field('c', S.c) + '</form>' +
-      '<p class="tl-help">' + esc(S.help) + '</p><p class="fc-ex"><span>' + esc(S.examples) + '</span> <span id="fc-exl"></span></p></div>' +
+      '<p class="tl-help">' + esc(S.help) + '</p><p class="fc-ex"><span>' + esc(S.examples) + '</span> <span id="fc-exl"></span></p>' +
+      '<p class="tl-row fc-tools"><label class="tl-check"><input type="checkbox" id="fc-try"> ' + esc(S.tryOn) + '</label><span id="fc-link"></span><span class="tl-msg" id="fc-lmsg" aria-live="polite"></span></p></div>' +
+      '<form class="tl-panel fc-tryp" id="fc-tryp" novalidate hidden><h2>' + esc(S.mine) + '</h2><p class="tl-help">' + esc(S.tryHelp) + '</p>' +
+      '<div class="tl-row"><label class="sr" for="fc-mine">' + esc(S.mine) + '</label><input type="text" id="fc-mine" autocomplete="off" spellcheck="false" placeholder="5/6">' +
+      '<button type="submit" class="btn btn-sm">' + esc(S.check) + '</button><button type="button" class="btn btn-outline btn-sm" id="fc-reveal">' + esc(S.reveal) + '</button></div>' +
+      '<p class="fc-verdict" id="fc-verdict" role="status"></p><p class="tl-help" id="fc-today"></p></form>' +
       '<div class="fc-out" aria-live="polite">' +
       '<div class="tl-panel fc-res"><h2>' + esc(S.result) + '</h2><div id="fc-ans" class="fc-ans"></div><p class="tl-err" id="fc-err" role="alert"></p><button type="button" class="btn btn-outline btn-sm" id="fc-copy" hidden>' + esc(S.copy) + '</button></div>' +
       '<div class="tl-panel" id="fc-stp"><h2>' + esc(S.steps) + '</h2><ol class="fc-steps" id="fc-steps"></ol></div>' +
@@ -417,7 +444,23 @@ function fracUI(root, F) {
       else if (r.result) list = [[r.result.n, r.result.d, C[2]]];
       var html = pics(list);
       $('fc-pics').innerHTML = html; $('fc-picp').hidden = !html;
+      shown = false; $('fc-verdict').textContent = ''; $('fc-mine').value = '';
+      hideIfTrying();
+      L.note('fraction-calculator', m === 'calc' ? st.v[m][0] + ' ' + S.ops.filter(function (o) { return o[0] === st.v[m][1]; })[0][1] + ' ' + st.v[m][2] : S.modes[MODES.indexOf(m)] + ': ' + st.v[m].filter(Boolean).join(m === 'compare' ? ' ? ' : vi ? ' ; ' : ', '));
     }
+    /* Try it first (22/12/2026, the "practice" idea of step-by-step solvers): with the box ticked, the answer, the steps and
+       the picture wait until the learner has typed an answer and pressed Check, or asked for the solution. */
+    var shown = false;
+    function trying() { return !!st.try && (st.mode === 'calc' || st.mode === 'simplify') && last && !last.error && last.result; }
+    function hideIfTrying() {
+      var t = trying();
+      $('fc-tryp').hidden = !t;
+      var hide = t && !shown;
+      app.querySelector('.fc-res').hidden = hide; $('fc-stp').hidden = hide; if (hide) $('fc-picp').hidden = true; else if ($('fc-pics').innerHTML) $('fc-picp').hidden = false;
+      var tally = store.get('tally', {}) || {}, day = new Date().toDateString();
+      $('fc-today').textContent = tally.d === day && tally.n ? S.today(tally.n) : '';
+    }
+    function reveal() { shown = true; hideIfTrying(); }
     var timer = 0;
     app.querySelector('.fc-form').addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 180); });
     app.querySelector('.fc-form').addEventListener('change', run);
@@ -433,6 +476,28 @@ function fracUI(root, F) {
       var txt = $('fc-ans').querySelector('annotation');
       L.copyText(txt ? txt.textContent : '').then(function () { L.say(S.copied); $('fc-copy').textContent = '✓ ' + S.copied; setTimeout(function () { $('fc-copy').textContent = S.copy; }, 1500); });
     };
+    $('fc-try').checked = !!st.try;
+    $('fc-try').onchange = function () { st.try = this.checked; store.set('state', st); shown = false; hideIfTrying(); };
+    $('fc-reveal').onclick = reveal;
+    $('fc-tryp').onsubmit = function (e) {
+      e.preventDefault();
+      if (!trying()) return;
+      var v = F.check($('fc-mine').value, last.result), out = $('fc-verdict');
+      out.textContent = v === 'right' ? S.right : v === 'unsimplified' ? S.unsimp : v === 'decimal' ? S.decV : v === 'bad' ? S.bad : S.wrong;
+      out.className = 'fc-verdict fc-v-' + v;
+      if (v === 'right') {
+        var tally = store.get('tally', {}) || {}, day = new Date().toDateString();
+        store.set('tally', { d: day, n: (tally.d === day ? tally.n || 0 : 0) + 1 });
+        reveal();
+      }
+    };
+    /* a link that opens exactly this calculation (22/12/2026): only the mode and the numbers typed */
+    $('fc-link').appendChild(L.linkButton(function () { return { m: st.mode, v: st.v[st.mode] }; }, $('fc-lmsg')));
+    var lk = L.linked();
+    if (lk && MODES.indexOf(lk.m) >= 0 && Array.isArray(lk.v) && lk.v.length <= 3 && lk.v.every(function (x) { return typeof x === 'string' && x.length <= 60; })) {
+      st.mode = lk.m; st.v[lk.m] = lk.v;
+      try { root.history.replaceState(null, '', root.location.pathname + root.location.search); } catch (e) {}
+    }
     layoutFields(); run();
   });
 }

@@ -1,5 +1,5 @@
 ---
-title: Máy tính phân số có lời giải từng bước
+title: Máy tính phân số miễn phí, có lời giải từng bước
 description: Cộng, trừ, nhân, chia, rút gọn, quy đồng mẫu số, so sánh phân số, đổi hỗn số và số thập phân, kèm lời giải từng bước như sách giáo khoa và hình minh hoạ.
 ---
 
