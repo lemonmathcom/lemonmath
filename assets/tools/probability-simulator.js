@@ -222,7 +222,7 @@ function probUI(root, P) {
       for (var e = 1; e <= maxN; e *= 10) s += '<line x1="' + X(e) + '" x2="' + X(e) + '" y1="' + t + '" y2="' + (h - b) + '" stroke="#F3F4F6"/><text x="' + X(e) + '" y="' + (h - 8) + '" text-anchor="middle" font-size="11" fill="#6B7280">' + num(e) + '</text>';
       s += '<line x1="' + l + '" x2="' + w + '" y1="' + Y(p) + '" y2="' + Y(p) + '" stroke="#111827" stroke-width="1.5" stroke-dasharray="6 4"/>';
       var gv = guessOf();
-      if (gv != null) s += '<line x1="' + l + '" x2="' + w + '" y1="' + Y(gv) + '" y2="' + Y(gv) + '" stroke="#F97316" stroke-width="2" stroke-dasharray="2 4"/><text x="' + (w - 4) + '" y="' + (Y(gv) - 5) + '" text-anchor="end" font-size="11" fill="#C2410C">' + esc(S.guessLine) + '</text>';
+      if (gv != null) s += '<line x1="' + l + '" x2="' + w + '" y1="' + Y(gv) + '" y2="' + Y(gv) + '" stroke="#F97316" stroke-width="2" stroke-dasharray="2 4"/><text x="' + (l + 6) + '" y="' + (Y(gv) + (gv >= p ? -6 : 14)) + '" text-anchor="start" font-size="11" fill="#C2410C">' + esc(S.guessLine) + '</text>';
       if (pts.length) s += '<polyline fill="none" stroke="' + ((o && o.color) || '#2563EB') + '" stroke-width="2.2" points="' + pts.map(function (q) { return X(q[0]).toFixed(1) + ',' + Y(q[1]).toFixed(1); }).join(' ') + '"/>';
       return s + '</svg>';
     }
