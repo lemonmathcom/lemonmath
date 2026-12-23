@@ -11,9 +11,9 @@ minutes: 25
 - Find lengths in real problems such as measuring height with shadows and reading maps.
 :::
 
-Suppose you want to know the height of a tall tree that you cannot climb to measure. You stand upright, $1.6$ m tall, and your shadow on the ground is $2$ m long. At the same moment, the tree's shadow is $7.5$ m long. How tall is the tree?
+How could you measure the height of a tree without climbing it? You are $1.6$ m tall and stand upright on level ground. Your shadow is $2$ m long. At the same moment, the tree casts a shadow $7.5$ m long. How could the two shadows help you find the height of the tree?
 
-The two triangles (the tree with its shadow, and you with your shadow) have the same "shape" but different sizes, like a photograph and its enlargement. Mathematics calls such triangles similar. This lesson teaches the definition, and how to use it to solve the problem above.
+Imagine drawing a line from the top of the tree to the tip of its shadow. Do the same from the top of your head to the tip of your shadow. The two triangles have the same shape but different sizes, like a photograph and an enlargement. We call them similar triangles.
 
 ## Let's explore
 
@@ -176,11 +176,11 @@ So the real distances are $2$ km, $3$ km, $4$ km and the perimeter is $9$ km.
 - If $MN\parallel BC$ ($M\in AB$, $N\in AC$) then $\triangle AMN\sim\triangle ABC$ and $\dfrac{AM}{AB}=\dfrac{AN}{AC}=\dfrac{MN}{BC}$.
 - Applications: measuring height with shadows, reading maps, enlarging and reducing figures.
 
-Similar triangles have equal corresponding angles and proportional corresponding sides. The order of the vertices tells you which parts match, so write it carefully.
+Similar triangles have equal corresponding angles and proportional corresponding sides. When you name the triangles, put matching vertices in the same positions. You can then use that order to pair up the sides when writing ratios.
 
 ## Practice
 
-**A question to start with.** Which vertices correspond in the stated order of the triangles?
+**A question to start with.** Write the names of the triangles one above the other, lining up the letters. Which pairs of vertices correspond?
 
 :::exercise
 Let $\triangle DEF\sim\triangle ABC$ with scale factor $k=3$ and $AB=2$, $BC=4$, $CA=5$. Find $DE$, $EF$, $FD$.

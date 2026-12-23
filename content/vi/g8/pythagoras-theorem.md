@@ -11,9 +11,9 @@ minutes: 25
 - Vận dụng để tính đường chéo, đường cao và giải các bài toán thực tế.
 :::
 
-Giả sử một chiếc thang dài $5$ m được dựa vào bức tường thẳng đứng, chân thang đặt trên nền ngang cách tường $3$ m. Thang chạm tường ở độ cao bao nhiêu mét so với nền?
+Một chiếc thang dài $5$ m tựa vào bức tường thẳng đứng. Chân thang đặt trên nền ngang, cách tường $3$ m. Không cần trèo lên thang, bạn có thể tính xem đầu thang chạm tường ở độ cao bao nhiêu không?
 
-Thang, tường và nền tạo thành một tam giác vuông, trong đó ta biết hai cạnh và cần tìm cạnh thứ ba. Mối liên hệ giữa ba cạnh của tam giác vuông là một trong những kết quả nổi tiếng và có ích nhất của hình học: định lí Pythagore.
+Hãy phác một hình gồm chiếc thang, bức tường và mặt nền. Bạn thấy góc vuông ở đâu? Cạnh nào là cạnh huyền? Khi đã biết độ dài hai cạnh của tam giác vuông, bạn có thể dùng định lí Pythagore để tìm cạnh còn lại.
 
 ## Cùng khám phá
 
@@ -170,11 +170,11 @@ Vậy đầu thang cao $4$ m, và nếu kéo chân thang thêm $1$ m thì đầu
 - Đường chéo hình chữ nhật cạnh $a$, $b$ là $\sqrt{a^2+b^2}$; đường chéo hình vuông cạnh $a$ là $a\sqrt2$.
 - Các bộ ba Pythagore quen thuộc: $(3,4,5)$, $(5,12,13)$, $(8,15,17)$, $(7,24,25)$.
 
-Định lí Pythagore giúp tính một cạnh của tam giác vuông khi biết hai cạnh còn lại, và định lí đảo giúp nhận ra tam giác vuông. Đây là một trong những định lí bạn sẽ dùng nhiều nhất suốt những năm học sau.
+Nếu đã biết tam giác vuông và độ dài hai cạnh, bạn dùng định lí Pythagore để tìm cạnh còn lại. Nếu biết cả ba độ dài và muốn kiểm tra tam giác có vuông không, hãy so sánh bình phương cạnh dài nhất với tổng bình phương hai cạnh kia rồi dùng định lí đảo.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tổng bình phương hai cạnh góc vuông bằng bình phương cạnh nào?
+**Gợi ý cho bài đầu.** Bạn thử đánh dấu góc vuông trên hình. Cạnh nào đối diện góc ấy? Bình phương độ dài cạnh đó liên hệ thế nào với hai cạnh còn lại?
 
 :::exercise
 Tính cạnh huyền của tam giác vuông có hai cạnh góc vuông:

@@ -11,9 +11,9 @@ minutes: 25
 - Tính độ dài trong các bài toán thực tế như đo chiều cao bằng bóng và đọc bản đồ.
 :::
 
-Giả sử một bạn muốn biết chiều cao của một cây cao mà không thể trèo lên đo. Bạn đứng thẳng, cao $1{,}6$ m, thì bóng của bạn trên mặt đất dài $2$ m. Cùng lúc đó, bóng của cây dài $7{,}5$ m. Chiều cao của cây là bao nhiêu?
+Bạn muốn biết một cây cao bao nhiêu mà không cần trèo lên đo. Bạn cao $1{,}6$ m và đứng thẳng trên mặt đất bằng phẳng. Bóng của bạn dài $2$ m. Cùng lúc ấy, bóng của cây dài $7{,}5$ m. Bạn có thể dùng hai cái bóng để tìm chiều cao của cây không?
 
-Hai hình tam giác (cây với bóng của nó, và bạn với bóng của bạn) có cùng "hình dạng" nhưng khác kích thước, như một bức ảnh và bản phóng to của nó. Toán học gọi hai tam giác như vậy là đồng dạng. Bài này dạy bạn định nghĩa, và cách dùng nó để giải bài toán trên.
+Hãy tưởng tượng bạn nối ngọn cây với đầu mút bóng cây, rồi làm tương tự với đỉnh đầu và bóng của mình. Hai tam giác tạo thành có cùng hình dạng nhưng khác kích thước, giống như một bức ảnh và bản phóng to của nó. Ta gọi chúng là hai tam giác đồng dạng.
 
 ## Cùng khám phá
 
@@ -176,11 +176,11 @@ Vậy khoảng cách thực là $2$ km, $3$ km, $4$ km và chu vi là $9$ km.
 - Nếu $MN\parallel BC$ ($M\in AB$, $N\in AC$) thì $\triangle AMN\sim\triangle ABC$ và $\dfrac{AM}{AB}=\dfrac{AN}{AC}=\dfrac{MN}{BC}$.
 - Ứng dụng: đo chiều cao bằng bóng, đọc bản đồ, phóng to thu nhỏ hình.
 
-Hai tam giác đồng dạng có các góc tương ứng bằng nhau và các cạnh tương ứng tỉ lệ. Thứ tự đỉnh trong cách viết cho biết cặp nào tương ứng, nên bạn hãy viết thật cẩn thận.
+Hai tam giác đồng dạng có các góc tương ứng bằng nhau và các cạnh tương ứng tỉ lệ. Khi viết tên hai tam giác, hãy đặt các đỉnh tương ứng ở cùng vị trí. Bạn có thể dựa vào thứ tự ấy để ghép đúng các cạnh khi lập tỉ số.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Thứ tự viết hai tam giác cho biết những đỉnh nào tương ứng?
+**Gợi ý cho bài đầu.** Hãy viết tên hai tam giác thành hai dòng, sao cho các chữ cái cùng vị trí thẳng cột với nhau. Bạn tìm được những cặp đỉnh tương ứng nào?
 
 :::exercise
 Cho $\triangle DEF\sim\triangle ABC$ theo tỉ số $k=3$ với $AB=2$, $BC=4$, $CA=5$. Tính $DE$, $EF$, $FD$.

@@ -11,9 +11,9 @@ minutes: 25
 - Apply the theorem to find diagonals and heights and to solve real-life problems.
 :::
 
-Suppose a ladder $5$ m long leans against a vertical wall, with its foot on level ground $3$ m from the wall. How high up the wall does the ladder reach?
+A ladder $5$ m long leans against a vertical wall. Its foot rests on level ground $3$ m from the wall. Can you work out how high the ladder reaches without climbing it?
 
-The ladder, the wall and the ground form a right-angled triangle in which we know two sides and need the third. The relationship between the three sides of a right-angled triangle is one of the most famous and useful results in geometry: Pythagoras' theorem.
+Sketch the ladder, the wall and the ground. Where is the right angle? Which side is the hypotenuse? Once you know the lengths of two sides of a right-angled triangle, you can use Pythagoras' theorem to find the third.
 
 ## Let's explore
 
@@ -170,11 +170,11 @@ So the top of the ladder is $4$ m high, and if the foot is pulled out another $1
 - The diagonal of a rectangle with sides $a$, $b$ is $\sqrt{a^2+b^2}$; the diagonal of a square of side $a$ is $a\sqrt2$.
 - Familiar Pythagorean triples: $(3,4,5)$, $(5,12,13)$, $(8,15,17)$, $(7,24,25)$.
 
-Pythagoras' theorem gives one side of a right-angled triangle from the other two, and its converse lets you recognise a right angle. It is one of the theorems you will use most in the years ahead.
+If you know a triangle is right-angled and you have two side lengths, use Pythagoras' theorem to find the third. If you know all three lengths and want to test for a right angle, compare the square of the longest side with the sum of the squares of the other two and use the converse.
 
 ## Practice
 
-**A question to start with.** The sum of the squares of the legs gives the square of which side?
+**A question to start with.** Mark the right angle on your sketch. Which side is opposite it? How does the square of its length relate to the lengths of the other two sides?
 
 :::exercise
 Find the hypotenuse of a right-angled triangle whose legs are:
