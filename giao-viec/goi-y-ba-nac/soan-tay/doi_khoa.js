@@ -6,7 +6,7 @@ const giong=(a,b)=>{const m=new Map();for(const x of a)m.set(x,(m.get(x)||0)+1);
 const P=R+'giao-viec/goi-y-ba-nac/gemini/du-lieu.json';const raw=fs.readFileSync(P,'utf8');const du=JSON.parse(raw);const old=JSON.parse(fs.readFileSync('/home/claude/work/tay/cau.json','utf8'));
 const used=new Set(Object.values(du.cau).map(c=>c.key));const map={};
 for(const[m,c]of Object.entries(du.cau)){if(cur[c.key])continue;const a=norm(old[m].q),o=norm(old[m].o.join(' '));
- const d=Object.entries(cur).filter(([k,x])=>!used.has(k)&&x.ch===old[m].ch).map(([k,x])=>[giong(a,norm(x.it.q))+giong(o,norm(x.it.o.join(' '))),k,x]).sort((p,q)=>q[0]-p[0]);
+ const d=Object.entries(cur).filter(([k,x])=>!used.has(k)&&x.ch===old[m].ch).map(([k,x])=>[(a.join(' ')===norm(x.it.q).join(' ')?1:0)+giong(a,norm(x.it.q))+giong(o,norm(x.it.o.join(' '))),k,x]).sort((p,q)=>q[0]-p[0]);
  const t=d[0];console.log(m,c.key,'->',t?t[0].toFixed(2)+' '+t[1]+' | nhì '+(d[1]?d[1][0].toFixed(2):'-')+' | '+norm(t[2].it.q).join(' ').slice(0,110):'không có');if(t&&t[0]>1.5){map[c.key]=t[1];used.add(t[1])}}
 let out=raw;for(const[a,b]of Object.entries(map)){out=out.split(a).join(b);for(const f of fs.readdirSync(R+'data/hints/vi')){const p=R+'data/hints/vi/'+f;const s=fs.readFileSync(p,'utf8');if(s.includes(a))fs.writeFileSync(p,s.split(a).join(b))}}
 if(Object.keys(map).length)fs.writeFileSync(P,out);console.log('đổi',Object.keys(map).length);

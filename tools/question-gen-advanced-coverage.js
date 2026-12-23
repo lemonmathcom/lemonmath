@@ -44,7 +44,7 @@ module.exports = function ({ int, pick, f, numeric }) {
 
   function missingQuartile(r) {
     const a = int(r, 8, 30), k = int(r, 2, 9), p = int(r, 1, 8);
-    const mean = a + 3 * k + p, unknown = a + 7 * k + 7 * p;
+    const mean = a + 3 * k + p, unknown = a + 6 * k + 7 * p;
     const ordered = [0, 1, 2, 3, 4, 5].map((i) => a + i * k);
     return numeric('Kết hợp số trung bình và tứ phân vị khi thiếu một số liệu',
       `Mẫu số liệu gồm bảy giá trị, trong đó sáu giá trị là $${ordered.join(', ')}$ và giá trị còn thiếu lớn hơn cả sáu giá trị này. Số trung bình của mẫu là $${mean}$. Tìm hiệu giữa số liệu lớn nhất và tứ phân vị thứ nhất $Q_1$.`,

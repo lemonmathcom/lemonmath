@@ -1,0 +1,444 @@
+#001
+1 Biến cố đối xảy ra khi biến cố đã cho không xảy ra. "Không có ít nhất một lần sấp" nghĩa là gì?
+2 Không gian mẫu là $\{SS;SN;NS;NN\}$. Biến cố đã cho gồm những kết quả có chữ $S$.
+3 Gạch bỏ mọi kết quả có chữ $S$. Phần còn lại là biến cố đối.
+B Kết quả $SS$ có mặt sấp nên thuộc biến cố đã cho.
+C Cả $SN$ và $NS$ đều có một lần sấp nên thuộc biến cố đã cho.
+D Đây là biến cố "có ít nhất một lần ngửa". Nó còn chứa $SN$ và $NS$, là những kết quả có mặt sấp.
+#002
+1 Liệt kê các ước dương của $6$. Số nào trong đó có trên xúc xắc?
+2 $P(A)=\d{n(A)}{n(\Omega)}$ với $n(\Omega)=6$.
+3 Các mặt thuận lợi là $1;2;3;6$. Lập tỉ số rồi rút gọn.
+A Số này ứng với ba mặt thuận lợi. Có thể còn sót một ước, chẳng hạn số $1$.
+C Đây là xác suất của biến cố đối, gồm các mặt $4$ và $5$.
+D Số này ứng với một mặt thuận lợi. Số $6$ có nhiều ước hơn.
+#003
+1 Hai con xúc xắc là phân biệt. Không gian mẫu gồm các cặp có thứ tự hay các giá trị của tổng?
+2 $n(\Omega)=6\cdot6$. Đếm các cặp $(a;b)$ có $a+b=9$.
+3 Các cặp là $(3;6);(4;5);(5;4);(6;3)$. Lập tỉ số rồi rút gọn.
+A Tổng có $11$ giá trị nhưng chúng không đồng khả năng. Phải đếm trên $36$ cặp.
+B Số này chỉ tính hai cặp $(3;6)$ và $(4;5)$. Đổi thứ tự hai con xúc xắc thì được kết quả khác.
+D Số này dùng $21$ cặp không thứ tự làm không gian mẫu. Những cặp đó không đồng khả năng.
+#004
+1 Lấy đồng thời $3$ viên nên không có thứ tự. Đếm bằng tổ hợp hay chỉnh hợp?
+2 $n(\Omega)=C_{10}^{3}$, số cách lấy ba viên đỏ là $C_{6}^{3}$.
+3 Tính $\d{C_{6}^{3}}{C_{10}^{3}}=\d{20}{120}$ rồi rút gọn.
+A Đây là $\left(\d{6}{10}\right)^3$, ứng với việc lấy từng viên rồi bỏ lại. Đề lấy đồng thời.
+B Tử số đếm bằng tổ hợp nhưng mẫu số lại đếm bằng chỉnh hợp. Phải đếm cùng một cách.
+C Đây là xác suất lấy một viên được viên đỏ. Đề lấy ba viên.
+#005
+1 Đối chiếu từng bước với hai tập hợp đã cho. Đếm lại số phần tử của mỗi tập.
+2 $n(\Omega)$ là số phần tử của $\Omega$, $n(A)$ là số phần tử của $A$.
+3 Đếm các số trong $\{2;4\}$ rồi so với bước 2.
+A Tập $\{1;2;3;4\}$ có bốn phần tử. Bước này đúng.
+C Số $1$ không nằm trong $\{2;4\}$. Bước này đúng.
+D Số $4$ nằm trong $\{2;4\}$. Bước này đúng.
+#006
+1 Liệt kê các kết quả của hai lần tung, có kể thứ tự.
+2 Không gian mẫu là $\{SS;SN;NS;NN\}$, bốn kết quả đồng khả năng.
+3 Đếm những kết quả có hai chữ khác nhau rồi chia cho $4$.
+A Số này ứng với ba kết quả thuận lợi. Chỉ $SN$ và $NS$ có hai mặt khác nhau.
+B Bốn kết quả đồng khả năng nên mẫu số là $4$. $SN$ và $NS$ là hai kết quả khác nhau.
+C Số này chỉ tính một trong hai kết quả $SN$ và $NS$.
+#007
+1 Mặt ngửa có thể ở lần thứ nhất hoặc lần thứ hai.
+2 Viết các kết quả dưới dạng cặp có thứ tự (lần một; lần hai).
+3 Trong $SS;SN;NS;NN$, đếm những kết quả có đúng một chữ $N$.
+B Kết quả $NN$ có hai lần ngửa nên không được tính.
+C $SN$ và $NS$ là hai kết quả khác nhau.
+D Đây là số phần tử của không gian mẫu. ;; 2*2
+#008
+1 Mỗi lần gieo có mấy kết quả? Ba lần gieo có thứ tự.
+2 Dùng quy tắc nhân cho ba lần gieo liên tiếp.
+3 Tính $2\cdot2\cdot2$.
+A Đây là số kết quả của hai lần gieo. ;; 2*2
+B Bạn đã nhân $2$ với $3$. Ba lần gieo thì phải nhân ba thừa số $2$. ;; 2*3
+D Đây là số kết quả của bốn lần gieo. ;; 2^4
+#009
+1 Tổng hai số chẵn khi hai số có tính chẵn lẻ thế nào?
+2 Hai số cùng chẵn hoặc cùng lẻ. Từ $1$ đến $11$ có $6$ số lẻ và $5$ số chẵn.
+3 Tính $C_{6}^{2}+C_{5}^{2}$ rồi chia cho $C_{11}^{2}$.
+A Số này ứng với $C_{6}^{2}=15$ cặp cùng lẻ. Còn các cặp cùng chẵn.
+B Mẫu số là $55$. Số này ứng với $20$ cặp, còn cách chọn đúng nhiều hơn.
+D Mẫu số là $55$. Số này ứng với $5$ cặp, ít hơn nhiều so với thực tế.
+#010
+1 Đủ ba màu nghĩa là mỗi màu có mấy bông? Không gian mẫu gồm bao nhiêu nhóm ba bông?
+2 Số nhóm đủ màu là $7\cdot8\cdot10$. Không gian mẫu có $C_{25}^{3}$ nhóm.
+3 Tính $\d{560}{2300}$ rồi rút gọn.
+A Mẫu số $2300$ thì số này ứng với $640$ nhóm. Tích $7\cdot8\cdot10$ nhỏ hơn.
+B Mẫu số $2300$ thì số này ứng với $490$ nhóm. Tích $7\cdot8\cdot10$ lớn hơn.
+C Số này gấp đôi xác suất cần tìm. Ba bông lấy cùng lúc nên không nhân thêm.
+#011
+1 Không có nữ nghĩa là cả ba học sinh đều là nam.
+2 Số cách chọn ba nam là $C_{5}^{3}$, không gian mẫu có $C_{12}^{3}$ cách.
+3 Tính $\d{10}{220}$ rồi rút gọn.
+A Đây là $\d{35}{220}$, ứng với cả ba học sinh đều là nữ.
+C Đây là xác suất chọn một học sinh được nam. Đề chọn ba học sinh.
+D Mẫu số phải là ước của $220$ sau khi rút gọn. $24$ không là ước của $220$.
+#012
+1 Lấy đồng thời hai quả nên không có thứ tự. Đếm bằng tổ hợp.
+2 Không gian mẫu có $C_{5}^{2}$ cặp, số cặp cùng trắng là $C_{3}^{2}$.
+3 Tính $C_{3}^{2}$ và $C_{5}^{2}$ rồi lập tỉ số.
+A Tử số phải là số cặp quả trắng. Từ ba quả trắng lập được nhiều hơn hai cặp.
+B Từ ba quả trắng chỉ lập được ba cặp. Tử số này lớn quá.
+C Từ ba quả trắng chỉ lập được ba cặp. Tử số này lớn quá.
+#013
+1 Số nào từ $1$ đến $6$ là số nguyên tố? Số $1$ có phải là số nguyên tố không?
+2 Số nguyên tố có đúng hai ước dương. $P(A)=\d{n(A)}{6}$.
+3 Các mặt thuận lợi là $2;3;5$. Lập tỉ số rồi rút gọn.
+A Số này tính cả số $1$. Số $1$ chỉ có một ước nên không phải số nguyên tố.
+B Số này ứng với hai mặt thuận lợi. Bạn kiểm tra lại số $2$, là số nguyên tố chẵn.
+D Số này ứng với năm mặt thuận lợi. $4$ và $6$ không phải số nguyên tố.
+#014
+1 Lấy đồng thời hai quả nên đếm bằng tổ hợp.
+2 Không gian mẫu có $C_{10}^{2}$ cặp, số cặp cùng xanh là $C_{6}^{2}$.
+3 Tính $\d{15}{45}$ rồi rút gọn.
+A Đây là xác suất lấy một quả được quả xanh. Đề lấy hai quả.
+C Đây là $\left(\d{6}{10}\right)^2$, ứng với việc lấy một quả rồi bỏ lại. Đề lấy đồng thời.
+D Đây là xác suất của biến cố đối, có ít nhất một quả đỏ.
+#015
+1 Không gian mẫu gồm $36$ cặp có thứ tự. Tìm những cặp có tổng bằng $4$.
+2 Các cặp $(1;3)$ và $(3;1)$ là hai kết quả khác nhau.
+3 Đếm $(1;3);(2;2);(3;1)$ rồi chia cho $36$.
+B Số này gộp $(1;3)$ với $(3;1)$ thành một. Đó là hai kết quả khác nhau.
+C Số này dùng $21$ cặp không thứ tự làm không gian mẫu. Những cặp đó không đồng khả năng.
+D Số này ứng với $4$ cặp. Cặp $(2;2)$ chỉ tính một lần.
+#016
+1 "Có ít nhất một nữ" gồm nhiều trường hợp. Biến cố đối đơn giản hơn là gì?
+2 Biến cố đối là cả ba người đều nam. $P(A)=1-P(\overline A)$.
+3 $P(\overline A)=\d{C_{5}^{3}}{C_{8}^{3}}=\d{10}{56}$. Lấy $1$ trừ số này rồi rút gọn.
+A Đây là xác suất cả ba người đều nam. Còn phải lấy $1$ trừ số này.
+B Đây là xác suất chọn một người được nữ. Đề chọn ba người.
+C Đây là $\d{30}{56}$, ứng với đúng một nữ. Còn các trường hợp hai nữ và ba nữ.
+#017
+1 Biến cố và biến cố đối có quan hệ thế nào về xác suất?
+2 $P(A)+P(\overline A)=1$. Xác suất luôn nằm từ $0$ đến $1$.
+3 So sánh $P(\overline A)$ ở bước 1 với số $1$. Xác suất có thể lớn hơn $1$ không?
+B Xác suất không bao giờ âm. Bước này đúng.
+C Xác suất không bao giờ lớn hơn $1$. Bước này đúng.
+D Biến cố chắc chắn có xác suất bằng $1$. Bước này đúng.
+#018
+1 Cùng màu nghĩa là cùng xanh hoặc cùng đỏ. Hai trường hợp này không trùng nhau.
+2 Số cặp cùng màu là $C_{5}^{2}+C_{6}^{2}$, không gian mẫu có $C_{11}^{2}$ cặp.
+3 Tính $\d{10+15}{55}$ rồi rút gọn.
+A Mẫu số $55$ thì số này ứng với $12{,}5$ cặp, không thể xảy ra.
+B Đây là $\d{30}{55}$, xác suất hai quả khác màu.
+D Mẫu số $55$ thì số này ứng với $40$ cặp. Số cặp cùng màu ít hơn.
+#019
+1 Trong sáu mặt, những mặt nào có số chấm chẵn?
+2 $P(A)=\d{n(A)}{n(\Omega)}$ với $n(\Omega)=6$.
+3 Các mặt chẵn là $2;4;6$. Lập tỉ số rồi viết dưới dạng số thập phân.
+A Số mặt chẵn và số mặt lẻ bằng nhau. Xác suất phải lớn hơn số này.
+B Số này là $\d{3}{10}$. Có ba mặt thuận lợi nhưng xúc xắc chỉ có $6$ mặt.
+C Số mặt chẵn và số mặt lẻ bằng nhau. Xác suất phải lớn hơn số này.
+#020
+1 Bộ bài có mấy chất? Mỗi chất có bao nhiêu lá?
+2 $52$ lá chia đều cho bốn chất.
+3 Có $13$ lá bích. Lập tỉ số $\d{13}{52}$ rồi rút gọn.
+A Đây là $\d{4}{52}$, xác suất rút được một bậc cụ thể, chẳng hạn quân át.
+C Đây là xác suất không rút được một bậc cụ thể. Đề hỏi chất bích.
+D Đây là xác suất của biến cố đối, rút được lá không phải bích.
+#021
+1 Ít nhất $2$ lần ngửa gồm những trường hợp nào?
+2 Không gian mẫu có $2^3=8$ kết quả. Tính riêng trường hợp đúng $2$ lần ngửa và đúng $3$ lần ngửa.
+3 Có ba kết quả với đúng hai chữ $N$ và một kết quả $NNN$. Cộng lại rồi chia cho $8$.
+A Số này chỉ tính trường hợp đúng $2$ lần ngửa. Còn kết quả $NNN$.
+C Số này ứng với $5$ kết quả thuận lợi. Kết quả chỉ có một lần ngửa không được tính.
+D Không gian mẫu có $8$ kết quả nên mẫu số phải là ước của $8$.
+#022,042
+1 Không gian mẫu gồm $36$ cặp có thứ tự. Tổng nhỏ nhất là bao nhiêu?
+#022
+2 Tổng nhỏ hơn $5$ nghĩa là tổng bằng $2$, $3$ hoặc $4$.
+3 Số cặp có tổng $2$, $3$, $4$ lần lượt là $1;2;3$. Cộng lại rồi chia cho $36$.
+B Đây là $\d{12}{36}$. Số cặp có tổng nhỏ hơn $5$ chỉ bằng một nửa số này.
+C Đây là $\d{10}{36}$, tính cả các cặp có tổng bằng $5$. Đề yêu cầu nhỏ hơn $5$.
+D Đây là $\d{5}{36}$, thiếu một cặp. Bạn liệt kê lại, chú ý cả $(1;3)$ và $(3;1)$.
+#042
+2 Không vượt quá $4$ nghĩa là tổng bằng $2$, $3$ hoặc $4$.
+3 Số cặp có tổng $2$, $3$, $4$ lần lượt là $1;2;3$. Cộng lại rồi chia cho $36$.
+A Đây là $\d{10}{36}$, tính cả các cặp có tổng bằng $5$.
+B Đây là $\d{8}{36}$. Bạn liệt kê lại các cặp, mỗi cặp chỉ tính một lần.
+C Phần lớn các cặp có tổng lớn hơn $4$. Xác suất phải nhỏ hơn một nửa.
+#023
+1 Lấy hai cái bút cùng lúc nên đếm bằng tổ hợp. Hộp có tất cả bao nhiêu cái bút?
+2 Không gian mẫu có $C_{9}^{2}$ cách, số cách lấy hai bút bi là $C_{4}^{2}$.
+3 Tính $\d{6}{36}$ rồi rút gọn.
+A Đây là $\d{12}{36}$. Tử số đếm bằng $A_{4}^{2}$, có kể thứ tự, nên lớn gấp đôi.
+B Đây là xác suất lấy một cái bút được bút bi. Đề lấy hai cái.
+C Đây là xác suất của biến cố đối, có ít nhất một bút chì.
+#024
+1 Ba quyển thuộc ba môn khác nhau nghĩa là mỗi môn có mấy quyển?
+2 Số cách chọn mỗi môn một quyển là $5\cdot4\cdot3$. Không gian mẫu có $C_{12}^{3}$ cách.
+3 Tính $\d{60}{220}$ rồi rút gọn.
+A Đây là xác suất của biến cố đối, có hai quyển cùng môn.
+C Đây là $\d{2}{220}$. Số cách chọn mỗi môn một quyển lớn hơn nhiều.
+D Đây là $\d{218}{220}$. Phần lớn cách chọn có hai quyển cùng môn nên xác suất không thể gần $1$.
+#025
+1 Xen kẽ có hai kiểu: nam ngồi ghế đầu hoặc nữ ngồi ghế đầu.
+2 Không gian mẫu có $4!$ cách. Mỗi kiểu xen kẽ có $2!\cdot2!$ cách.
+3 Tính $\d{2\cdot2!\cdot2!}{4!}$ rồi rút gọn.
+A Đây là $\d{12}{24}$. Hai kiểu xen kẽ chỉ có tổng cộng $8$ cách.
+B Đây là xác suất của biến cố đối, nam và nữ không xen kẽ.
+D Đây là $\d{6}{24}$. Mỗi kiểu xen kẽ có $4$ cách, hai kiểu có $8$ cách.
+#026
+1 Đề chỉ yêu cầu lần gieo thứ hai. Lần thứ nhất và lần thứ ba có bị ràng buộc không?
+2 Không gian mẫu có $6^3$ kết quả. Lần một và lần ba tùy ý, lần hai chỉ có một khả năng.
+3 Tính $\d{6\cdot1\cdot6}{216}$ rồi rút gọn.
+B Đây là $\d{5\cdot1\cdot6}{216}$, đòi một lần khác không được ra mặt năm chấm. Đề không yêu cầu điều đó.
+C Không gian mẫu có $216$ kết quả nên mẫu số phải là ước của $216$.
+D Đây là xác suất của biến cố đối, lần hai không ra mặt năm chấm.
+#027
+1 Mặt $S$ xuất hiện đúng $2$ lần. Vậy mặt $N$ xuất hiện ở lần nào?
+2 Không gian mẫu có $2^3=8$ kết quả đồng khả năng.
+3 Đếm các kết quả $SSN;SNS;NSS$ rồi chia cho $8$.
+A Đây là $\d{6}{8}$. Chỉ có ba vị trí cho lần ra mặt $N$.
+C Đây là $\d{4}{8}$, tính cả kết quả $SSS$. Đề yêu cầu đúng $2$ lần.
+D Đây là $\d{2}{8}$, thiếu một kết quả. Mặt $N$ có thể ở lần một, lần hai hoặc lần ba.
+#028
+1 Sáu mặt có ba màu, hai mặt đối nhau cùng màu. Có mấy mặt màu xanh?
+2 Hộp có dạng lập phương nên sáu mặt đồng khả năng.
+3 Lấy số mặt xanh chia cho $6$ rồi rút gọn.
+B Đây là xác suất mặt ngửa không phải màu xanh.
+C Số này ứng với ba mặt xanh. Mỗi màu chỉ có hai mặt đối nhau.
+D Số này ứng với một mặt xanh. Mỗi màu có hai mặt đối nhau.
+#029
+1 Mỗi lần gieo, có bao nhiêu mặt khác mặt sáu chấm?
+2 Không gian mẫu có $6\cdot6$ kết quả. Hai lần gieo độc lập nên dùng quy tắc nhân.
+3 Tính $\d{5\cdot5}{36}$.
+A Số kết quả không có mặt sáu là một tích, không phải $12$. Mỗi lần có $5$ khả năng.
+C Đây là xác suất một lần gieo nhất định ra mặt sáu. Đề hỏi không lần nào ra mặt sáu.
+D Mỗi lần có $5$ mặt khác mặt sáu. Tích của hai lần lớn hơn $8$ nhiều.
+#030,053
+1 Hiệu số chấm bằng $2$ xảy ra khi xúc xắc thứ nhất lớn hơn hoặc xúc xắc thứ hai lớn hơn.
+2 Không gian mẫu có $36$ cặp có thứ tự. Liệt kê các cặp số hơn kém nhau $2$.
+3 Số nhỏ hơn có thể là $1;2;3;4$, số lớn hơn nó $2$ đơn vị. Mỗi cặp số cho hai kết quả.
+#030
+A Đây là $\d{10}{36}$, ứng với hiệu bằng $1$. Đề yêu cầu hiệu bằng $2$.
+B Đây là $\d{4}{36}$. Mỗi cặp số còn đổi được thứ tự hai con xúc xắc.
+D Đây là $\d{30}{36}$, xác suất hai xúc xắc khác số chấm. Đề yêu cầu hiệu bằng $2$.
+#053
+A Đây là $\d{12}{36}$. Chỉ có bốn cặp số hơn kém nhau $2$, mỗi cặp cho hai kết quả.
+B Không gian mẫu có $36$ kết quả nên mẫu số phải là ước của $36$.
+D Không gian mẫu có $36$ kết quả nên mẫu số phải là ước của $36$.
+#031
+1 Lấy hai quả cùng lúc nên đếm bằng tổ hợp. Hộp có tất cả bao nhiêu quả?
+2 Không gian mẫu có $C_{8}^{2}$ cách, số cách lấy hai quả trắng là $C_{5}^{2}$.
+3 Tính $\d{10}{28}$ rồi rút gọn.
+B Tử số phải là số cặp quả trắng $C_{5}^{2}$, không phải số quả trắng.
+C Đây là xác suất lấy được hai quả đen. Tử số là $C_{3}^{2}$.
+D Tử số đếm bằng $A_{5}^{2}$, có kể thứ tự. Mẫu số lại không kể thứ tự.
+#032
+1 Hai lần tung có bao nhiêu kết quả, kể cả thứ tự?
+2 Không gian mẫu là $\{SS;SN;NS;NN\}$, bốn kết quả đồng khả năng.
+3 Trong bốn kết quả đó, đếm kết quả có hai lần ngửa rồi chia cho $4$.
+A Đây là xác suất ngửa của một lần tung. Đề yêu cầu cả hai lần.
+B $SN$ và $NS$ là hai kết quả khác nhau. Không gian mẫu có $4$ kết quả.
+D Đây là xác suất của biến cố đối, có ít nhất một lần sấp.
+#033
+1 Mỗi lần gieo phải ra đúng mặt hai chấm. Cả ba lần đều như vậy.
+2 Không gian mẫu có $6\cdot6\cdot6$ kết quả.
+3 Chỉ có một kết quả thuận lợi là $(2;2;2)$. Lập tỉ số.
+B Đây là $\d{3}{216}$. Thứ tự ba lần đều là mặt hai chấm nên chỉ có một kết quả.
+C Đây là $\d{1}{6\cdot3}$. Số kết quả của ba lần gieo là $6^3$.
+D Không gian mẫu có $216$ kết quả nên mẫu số phải là ước của $216$.
+#034
+1 Bộ bài có mấy quân át? Lấy hai quân cùng lúc nên đếm bằng tổ hợp.
+2 Không gian mẫu có $C_{52}^{2}=1326$ cách, số cách lấy hai quân át là $C_{4}^{2}$.
+3 Tính $\d{6}{1326}$ rồi rút gọn.
+B Đây là $\d{4}{1326}$. Tử số phải là số cặp quân át, không phải số quân át.
+C Số này chỉ có một cách lấy thuận lợi. Từ bốn quân át lập được nhiều cặp.
+D Đây là $\d{2}{52}$. Không gian mẫu phải gồm các cặp quân bài.
+#035
+1 "Có ít nhất một lần sấp" gồm nhiều trường hợp. Biến cố đối là gì?
+2 Biến cố đối là cả ba lần đều ngửa. $P(A)=1-P(\overline A)$ với $n(\Omega)=2^3$.
+3 Chỉ kết quả $NNN$ không có mặt sấp. Tính $1-\d{1}{8}$.
+A Đây là xác suất cả ba lần đều ngửa. Còn phải lấy $1$ trừ số này.
+C Đây là $\d{2}{8}$. Hầu hết các kết quả đều có ít nhất một chữ $S$.
+D Đây là $\d{6}{8}$, thiếu một kết quả. Kết quả $SSS$ cũng được tính.
+#036,043
+1 Tổng hai số lẻ khi hai số có tính chẵn lẻ thế nào?
+2 Một lần chẵn và một lần lẻ. Không gian mẫu có $36$ cặp có thứ tự.
+3 Lần đầu chẵn, lần sau lẻ có $3\cdot3$ cách. Trường hợp ngược lại cũng vậy. Cộng lại rồi chia cho $36$.
+#036
+A Tử số phải là số chẵn vì hai trường hợp có số cách bằng nhau.
+C Đây là $\d{12}{36}$. Mỗi trường hợp có $9$ cách và có hai trường hợp.
+D Đây là $\d{9}{36}$, mới tính một trường hợp. Còn trường hợp đổi vai trò chẵn lẻ.
+#043
+A Mỗi trường hợp có $9$ cách và có hai trường hợp. Tổng lớn hơn $12$.
+C Mỗi trường hợp có $9$ cách. Tử số không thể chỉ là $6$.
+D Mỗi trường hợp có $9$ cách. Tử số không thể chỉ là $8$.
+#037
+1 Mỗi bậc $2$, $4$, K có bốn quân. Cần lấy mỗi bậc một quân.
+2 Không gian mẫu có $C_{52}^{3}=22100$ cách. Số cách thuận lợi là $4\cdot4\cdot4$.
+3 Tính $\d{64}{22100}$ rồi rút gọn.
+A Đây là $\d{12}{22100}$, tử số cộng $4+4+4$. Ba lựa chọn độc lập thì phải nhân.
+C Đây là $\d{14}{22100}$. Số cách thuận lợi là tích $4\cdot4\cdot4$.
+D Đây là $\d{32}{22100}$, chỉ bằng một nửa số cách đúng.
+#038
+1 Sáu cách kết thúc trò chơi có đồng khả năng không? Hãy nghĩ đến biến cố đối.
+2 Biến cố đối là phải tung đến lần thứ năm. Khi đó cả bốn lần đầu đều ngửa.
+3 Bốn lần tung đầu có $2^4=16$ kết quả, trong đó chỉ một kết quả toàn ngửa. Lấy $1$ trừ xác suất ấy.
+A Đây là $\d{4}{6}$, coi sáu cách kết thúc là đồng khả năng. Tung một lần đã ra sấp thì dễ hơn nhiều.
+B Đây là xác suất số lần tung không vượt quá ba. Đề hỏi không vượt quá bốn.
+D Đây là xác suất phải tung đến lần thứ năm. Còn phải lấy $1$ trừ số này.
+#039
+1 Tổng chia hết cho $3$ có thể bằng những số nào từ $2$ đến $12$?
+2 Tổng bằng $3$, $6$, $9$ hoặc $12$. Không gian mẫu có $36$ cặp có thứ tự.
+3 Số cặp ứng với các tổng đó lần lượt là $2;5;4;1$. Cộng lại rồi chia cho $36$.
+A Bạn đếm lại số cặp, thiếu một cặp so với thực tế. Chú ý $(3;3)$ và $(6;6)$.
+B Bạn đếm lại số cặp, thừa một cặp so với thực tế. $(3;3)$ và $(6;6)$ chỉ tính một lần.
+D Đây là $\d{9}{36}$. Số cặp có tổng chia hết cho $3$ nhiều hơn.
+#040
+1 Ít nhất $2$ quân $4$ gồm hai trường hợp: đúng $2$ quân hoặc cả $3$ quân.
+2 Đúng $2$ quân $4$ có $C_{4}^{2}\cdot48$ cách. Cả $3$ quân $4$ có $C_{4}^{3}$ cách.
+3 Tính $\d{6\cdot48+4}{22100}$ rồi rút gọn.
+A Đây là $\d{288}{5525}$. Tử số $288$ phải đi với mẫu số $22100$, và còn thiếu trường hợp ba quân $4$.
+B Đây là $\d{304}{22100}$. Bạn cộng lại $6\cdot48$ và $4$.
+D Đây là $\d{1200}{22100}$. Quân thứ ba phải khác bậc $4$ nên chỉ có $48$ cách chọn.
+#041
+1 Tổng là số lẻ khi số thẻ mang số lẻ là chẵn hay lẻ?
+2 Từ $1$ đến $11$ có $6$ số lẻ và $5$ số chẵn. Cần chọn $1$, $3$ hoặc $5$ thẻ lẻ.
+3 Tính $C_{6}^{1}C_{5}^{5}+C_{6}^{3}C_{5}^{3}+C_{6}^{5}C_{5}^{1}$ rồi chia cho $C_{11}^{6}=462$.
+A Đây là $\d{200}{462}$, chỉ tính trường hợp $3$ thẻ lẻ. Còn hai trường hợp nữa.
+B Đây là $\d{230}{462}$. Bạn còn thiếu trường hợp $1$ thẻ lẻ và $5$ thẻ chẵn.
+C Số thẻ lẻ và số thẻ chẵn không bằng nhau nên hai khả năng chẵn, lẻ của tổng không đều nhau.
+#044
+1 Mỗi đoạn thẳng ứng với việc chọn mấy điểm? Có kể thứ tự không?
+2 Số đoạn thẳng là $C_{10}^{2}$. Trong đó có mấy đoạn là $AB$?
+3 Tính $C_{10}^{2}=\d{10\cdot9}{2}$ rồi lập tỉ số.
+A Mẫu số phải là số đoạn thẳng, không phải số điểm.
+B Mẫu số $90$ kể cả thứ tự hai đầu mút. Đoạn $AB$ và đoạn $BA$ là một.
+C Đây là $\d{2}{10}$. Mẫu số phải là số đoạn thẳng vẽ được.
+#045
+1 Năm viên cùng màu có thể là xanh, đỏ hoặc vàng. Xét ba trường hợp.
+2 Số cách lần lượt là $C_{5}^{5}$, $C_{6}^{5}$, $C_{7}^{5}$. Không gian mẫu có $C_{18}^{5}=8568$ cách.
+3 Tính $\d{1+6+21}{8568}$ rồi rút gọn.
+B Đây là $\d{6}{8568}$, chỉ tính năm viên đỏ. Còn màu xanh và màu vàng.
+C Đây là $\d{21}{8568}$, chỉ tính năm viên vàng. Còn màu xanh và màu đỏ.
+D Đây là trường hợp năm viên xanh. Còn màu đỏ và màu vàng.
+#046
+1 Năm bạn có cả nam lẫn nữ và nam nhiều hơn nữ. Có mấy cách chia số nam, số nữ?
+2 Chỉ có hai khả năng: $4$ nam và $1$ nữ, hoặc $3$ nam và $2$ nữ.
+3 Tính $C_{8}^{4}\cdot7+C_{8}^{3}\cdot C_{7}^{2}$ rồi chia cho $C_{15}^{5}=3003$.
+A Đây là $\d{1260}{3003}$. Bạn tính lại hai tích $C_{8}^{4}\cdot7$ và $C_{8}^{3}\cdot C_{7}^{2}$ rồi cộng.
+C Đây là $\d{1470}{3003}$. Bạn tính lại hai tích $C_{8}^{4}\cdot7$ và $C_{8}^{3}\cdot C_{7}^{2}$ rồi cộng.
+D Đây là $\d{1722}{3003}$, tính cả $5$ bạn nam. Đề yêu cầu có cả nam lẫn nữ.
+#047
+1 Tám ghế tạo thành bốn cặp ghế đối diện. Bốn bạn nữ phải ngồi kín mấy cặp ghế?
+2 Chỉ xét chỗ của bốn bạn nữ: không gian mẫu có $C_{8}^{4}$ cách chọn bốn ghế.
+3 Số cách chọn hai cặp ghế trong bốn cặp là $C_{4}^{2}$. Lập tỉ số $\d{C_{4}^{2}}{C_{8}^{4}}$ rồi rút gọn.
+A Nữ chỉ được ngồi kín hai cặp ghế đối diện, điều này rất khó xảy ra. Xác suất không thể lớn như vậy.
+B Nữ chỉ được ngồi kín hai cặp ghế đối diện, điều này rất khó xảy ra. Xác suất không thể lớn như vậy.
+C Nữ chỉ được ngồi kín hai cặp ghế đối diện, điều này rất khó xảy ra. Xác suất không thể lớn như vậy.
+#048
+1 Tìm các bộ ba chữ số khác nhau có tổng bằng $9$ trước.
+2 Các bộ đó là $\{1;2;6\}$, $\{1;3;5\}$, $\{2;3;4\}$. Mỗi bộ lập được $3!$ số.
+3 Không gian mẫu có $6\cdot5\cdot4=120$ số. Tính $\d{3\cdot6}{120}$ rồi rút gọn.
+A Đây là $\d{6}{120}$, chỉ tính một bộ chữ số. Có ba bộ có tổng bằng $9$.
+C Đây là $\d{54}{120}$. Chỉ có ba bộ chữ số, mỗi bộ cho $6$ số.
+D Đây là $\d{42}{120}$. Chỉ có ba bộ chữ số, mỗi bộ cho $6$ số.
+#049
+1 Trong bộ bài có mấy quân mang số $9$?
+2 Mỗi bậc có bốn quân, ứng với bốn chất. Không gian mẫu có $52$ quân.
+3 Tính $\d{4}{52}$ rồi rút gọn.
+B Số này ứng với bộ bài có $48$ quân. Bộ bài có $52$ quân, chia thành $13$ bậc.
+C Số này ứng với bộ bài có $44$ quân. Bộ bài có $52$ quân, chia thành $13$ bậc.
+D Số này ứng với bộ bài có $40$ quân. Bộ bài có $52$ quân, chia thành $13$ bậc.
+#050
+1 Nhóm $4$ người không phân biệt thứ tự. Dùng tổ hợp hay chỉnh hợp?
+2 Không gian mẫu là số cách chọn $4$ người trong $5+8$ người. Bốn người nam được chọn từ $5$ nam.
+3 Viết tử số là số cách chọn $4$ nam, mẫu số là số cách chọn $4$ người bất kì.
+A Tử số này là số cách chọn $4$ nữ trong $8$ nữ. Đề yêu cầu đều là nam.
+B Tử số có kể thứ tự, còn mẫu số chỉ chọn trong $8$ nữ. Phải chọn $4$ người trong cả đội.
+D Tử số chọn nữ, còn mẫu số lại kể thứ tự. Nhóm hát không phân biệt thứ tự.
+#051
+1 Ba thẻ chữ T giống nhau. Coi chúng là ba thẻ khác nhau thì các cách xếp có đồng khả năng không?
+2 Coi sáu thẻ đều khác nhau: không gian mẫu có $6!$ cách xếp.
+3 Ba thẻ T đổi chỗ cho nhau vẫn được dãy TNTHPT, nên có $3!$ cách thuận lợi. Tính $\d{3!}{6!}$.
+B Đây là $\d{1}{6!}$. Ba thẻ T đổi chỗ cho nhau vẫn ra cùng một dãy chữ.
+C Đây là $\d{1}{3!}$. Số $3!$ phải ở tử số, còn mẫu số là $6!$.
+D Đây là $\d{1}{C_{6}^{3}}$, mới xét vị trí của ba chữ T. Còn vị trí của N, H, P.
+#052
+1 Ba con xúc xắc cùng số chấm. Có bao nhiêu kết quả như vậy?
+2 Không gian mẫu có $6\cdot6\cdot6=216$ kết quả.
+3 Các kết quả thuận lợi là $(1;1;1)$ đến $(6;6;6)$. Đếm số kết quả, chia cho $216$ rồi rút gọn.
+A Không gian mẫu có $216$ kết quả nên mẫu số phải là ước của $216$.
+B Không gian mẫu có $216$ kết quả nên mẫu số phải là ước của $216$. Số $720$ là $6!$.
+D Không gian mẫu có $216$ kết quả nên mẫu số phải là ước của $216$.
+#054
+1 Phương trình bậc hai có nghiệm khi nào? Tìm điều kiện của $b$ trước.
+2 $\Delta'=b^2-4$. Phương trình có nghiệm khi $\Delta'\ge0$.
+3 Trong các số $1;2;3;4;5;6$, đếm những số thỏa mãn $b^2\ge4$ rồi chia cho $6$.
+B Không gian mẫu có $6$ kết quả nên mẫu số phải là ước của $6$.
+C Không gian mẫu có $6$ kết quả nên mẫu số phải là ước của $6$.
+D Không gian mẫu có $6$ kết quả nên mẫu số phải là ước của $6$.
+#055
+1 Ba đôi có ba bậc liên tiếp, không tính bậc $2$. Có bao nhiêu bộ ba bậc như vậy?
+2 Bộ bậc thấp nhất là 3-4-5, cao nhất là Q-K-A, tất cả có $10$ bộ. Mỗi đôi có $C_{4}^{2}$ cách chọn.
+3 Tính $\d{10\cdot6^3}{C_{52}^{6}}$ với $C_{52}^{6}=20358520$ rồi rút gọn.
+B Đây là $\d{10\cdot6^2}{C_{52}^{6}}$. Có ba đôi nên phải nhân ba lần với $C_{4}^{2}$.
+C Đây là $\d{10}{C_{52}^{6}}$. Mỗi đôi còn có $C_{4}^{2}$ cách chọn hai trong bốn quân cùng bậc.
+D Đây là $\d{11\cdot6^3}{C_{52}^{6}}$. Bộ 2-3-4 không được tính vì đề loại đôi $2$.
+#056
+1 Vừa khác màu vừa khác số. Chia trường hợp theo cặp màu.
+2 Với mỗi cặp màu, chọn viên ở màu ít bi hơn trước. Viên kia có số bi trừ đi một viên trùng số.
+3 Đỏ và trắng có $5\cdot5$ cách, vàng và đỏ có $4\cdot4$ cách, vàng và trắng có $4\cdot5$ cách. Cộng lại rồi chia cho $C_{15}^{2}$.
+A Bạn tính lại từng cặp màu. Tổng số cách lớn hơn $57$.
+B Mẫu số phải là $C_{15}^{2}=105$.
+C Mẫu số phải là ước của $C_{15}^{2}=105$. Số $26$ thì không.
+#057
+1 Cả ba quyển đều là sách Toán. Trên giá có bao nhiêu quyển sách Toán, bao nhiêu quyển tất cả?
+2 Không gian mẫu có $C_{9}^{3}=84$ cách, số cách lấy ba sách Toán là $C_{4}^{3}$.
+3 Tính $\d{4}{84}$ rồi rút gọn.
+A Đây là $\d{24}{84}$, ứng với mỗi môn một quyển ($4\cdot3\cdot2$).
+C Đây là $\d{74}{84}$, ứng với có ít nhất một quyển Toán.
+D Đây là $\d{10}{84}$, ứng với không có quyển Toán nào.
+#058
+1 Đội có $5$ nam và $3$ nữ. Có cả nam lẫn nữ, nam nhiều hơn nữ thì chia thế nào?
+2 Có hai khả năng: $4$ nam và $1$ nữ, hoặc $3$ nam và $2$ nữ. Không gian mẫu có $C_{8}^{5}$ cách.
+3 Tính $\d{C_{5}^{4}C_{3}^{1}+C_{5}^{3}C_{3}^{2}}{56}$.
+A Đây là xác suất của biến cố đối.
+C Số này tính cả trường hợp $5$ nam. Đề yêu cầu có cả nam và nữ.
+D Đây là xác suất có ít nhất một nữ. Còn phải bỏ trường hợp $2$ nam và $3$ nữ.
+#059
+1 Ít nhất $3$ nữ gồm hai trường hợp: đúng $3$ nữ hoặc cả $4$ nữ.
+2 Đúng $3$ nữ có $C_{8}^{3}\cdot5$ cách, cả $4$ nữ có $C_{8}^{4}$ cách. Không gian mẫu có $C_{13}^{4}=715$ cách.
+3 Tính $\d{280+70}{715}$ rồi rút gọn.
+B Đây là $\d{365}{715}$, chính là xác suất của biến cố đối.
+C Đây là $\d{280}{715}$, chỉ tính trường hợp đúng $3$ nữ. Còn trường hợp cả $4$ nữ.
+D Đây là $\d{435}{715}$. Bạn tính lại $C_{8}^{3}\cdot5$ và $C_{8}^{4}$ rồi cộng.
+#060
+1 Mỗi bạn lớp C chỉ được ngồi cạnh bạn lớp B hoặc ngồi ở đầu hàng. Lớp B chỉ có hai bạn.
+2 Các kiểu xếp lớp là CBCBAAA, AAABCBC và CBAAABC. Mỗi kiểu có $2!\cdot2!\cdot3!$ cách.
+3 Tính $\d{3\cdot2!\cdot2!\cdot3!}{7!}$ rồi rút gọn.
+A Tử số $(2\cdot2\cdot3)!$ lớn hơn cả $7!$. Xác suất không thể lớn hơn $1$.
+B Tử số này chưa tính cách xếp ba bạn lớp A. Nó cũng chỉ ứng với một kiểu xếp lớp.
+D Đây là $\d{48}{7!}$, mới tính hai kiểu xếp lớp. Có tất cả ba kiểu.
+#061
+1 Đội nào cũng có học sinh lớp 11 mà chỉ có $4$ bạn lớp 11. Vậy mỗi đội có mấy bạn lớp 11?
+2 Mỗi đội đúng một bạn lớp 11: $4!$ cách. Năm bạn lớp 12 chia cho bốn đội thì một đội có hai bạn: $4\cdot C_{5}^{2}\cdot3!$ cách.
+3 Ba bạn lớp 10 vào ba chỗ còn lại: $3!$ cách. Nhân lại rồi chia cho $C_{12}^{3}C_{9}^{3}C_{6}^{3}C_{3}^{3}$.
+B Số này nhỏ hơn kết quả đúng $6$ lần. Ba bạn lớp 10 xếp vào ba đội có $3!$ cách.
+C Số này nhỏ hơn kết quả đúng $24$ lần. Bốn bạn lớp 11 xếp vào bốn đội có $4!$ cách.
+D Số này nhỏ hơn kết quả đúng $4$ lần. Còn phải chọn đội có hai bạn lớp 12.
+#062
+1 Đa giác đều nội tiếp một đường tròn. Tam giác tù khi ba đỉnh cùng nằm trên một phần nhỏ hơn nửa đường tròn.
+2 Đếm theo đỉnh đầu tiên khi đi theo một chiều. Có $100$ cách chọn, hai đỉnh sau nằm trong $49$ đỉnh kế tiếp.
+3 Tính $\d{100\cdot C_{49}^{2}}{C_{100}^{3}}=\d{117600}{161700}$ rồi rút gọn.
+A Bạn rút gọn lại $\d{117600}{161700}$. Mẫu số sau khi rút gọn là ước của $161700$ nhưng tỉ số lớn hơn $0{,}72$.
+B Số này nhỏ hơn một nửa. Số tam giác tù là $117600$, nhiều hơn một nửa số tam giác.
+C Đây là xác suất tam giác không tù, gồm tam giác nhọn và tam giác vuông.
+#063
+1 Các bạn nữ không đứng cạnh nhau. Nên xếp nam hay nữ trước?
+2 Xếp $7$ bạn nam trước, tạo ra $8$ khoảng trống kể cả hai đầu. Mỗi khoảng nhận nhiều nhất một bạn nữ.
+3 Tính $\d{7!\cdot A_{8}^{4}}{11!}=\d{1680}{7920}$ rồi rút gọn.
+A Đây là $\d{960}{7920}$. Bạn tính lại $A_{8}^{4}=8\cdot7\cdot6\cdot5$.
+B $7$ không là ước của $C_{11}^{4}=330$. Mẫu số sau khi rút gọn phải là ước của $330$.
+C Phần lớn cách xếp có hai bạn nữ cạnh nhau. Xác suất không thể lớn như vậy.
+#064
+1 Số chia hết cho $5$ có chữ số tận cùng là $0$ hoặc $5$. Các chữ số $2;3;4$ đứng liền nhau thành một khối.
+2 Khối có $3!$ cách xếp. Còn lại một chữ số tận cùng và một chữ số khác, chú ý chữ số đầu khác $0$.
+3 Tận cùng $0$: $2\cdot4\cdot3!$ số. Tận cùng $5$: $(4+3)\cdot3!$ số. Cộng lại rồi chia cho $7\cdot7\cdot6\cdot5\cdot4=5880$.
+A Đây là $\d{42}{5880}$, chỉ tính các số tận cùng bằng $5$. Còn các số tận cùng bằng $0$.
+B Đây là $\d{15}{5880}$. Khối ba chữ số $2;3;4$ còn đổi chỗ được trong $3!$ cách.
+C Đây là $\d{96}{5880}$. Có $6$ số bắt đầu bằng chữ số $0$, phải bỏ đi.
