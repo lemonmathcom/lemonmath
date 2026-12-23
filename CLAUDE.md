@@ -275,3 +275,9 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Nay mỗi bản web đăng kèm `/hinh-da-kiem.json` (mã băm địa chỉ hình → ngày kiểm). Lượt dựng sau, ở máy nào cũng vậy, tải danh sách này và chỉ hỏi hình mới hoặc hình đã 3–6 ngày chưa kiểm (`checkImages` trong tools/figure-rules.js). Hình mất không được nhớ nên lượt nào cũng hỏi lại. Không tải được danh sách thì kiểm hết như trước.
 - Vừa xoá hoặc thay hình trên kho R2: dựng với `LM_FIGURE_CHECK=full` để kiểm lại mọi hình ngay. Thử: `node --test tools/test/figure-memory.test.js`.
 - Xem khách thật: Cloudflare → Observability → Analytics → Web analytics. Trang Analytics của tên miền đếm mọi tệp được tải, kể cả của bot và công cụ của mình.
+
+## Đề thi thử tốt nghiệp THPT của Lemonmath (23/12/2026, chủ dự án: "chép 41 tệp Word … vào dự án để làm đề thi thử", duyệt đăng đề số 1)
+- Đề số 1: mục `rhfugs` trong data/library-online.json (`loai: "de-luyen"`, `nguon_chan_trang: "Lemonmath"`), 12 câu nhiều lựa chọn, 4 đúng sai, 6 trả lời ngắn, 90 phút, hình ở assets/img/de-thi-thu/. Câu soạn mới, không chép đề của trường hay giáo viên khác.
+- Tệp dựng ở tools/de-thi-thu/: so-1/soan.py (đề, lời giải), so-1/ve_hinh.py (hình SVG), so-1/kiem.py (tính lại đáp án bằng sympy), chen.py (chèn vào dữ liệu). Bản tiếng Anh dịch theo câu bằng tools/de-on-tap/dich.py. Đề lớp 12 chỉ gắn bài lớp 12: kiến thức lớp 11 gắn vào các bài review-*.
+- Tình huống đã dùng, đề sau nên tránh: điện mặt trời, mái hiên, rút thẻ trúng thưởng, góc nhìn màn hình, khối thạch cao có mặt cắt nửa hình tròn, bóng tấm biển, thắng trước 3 ván, vay trả góp. Đề luyện 1–4 của lớp 12 đã dùng zipline, hai drone, đoàn tàu, lọc thư rác, hai dây chuyền.
+- Nguồn đề của trường, Sở nằm ở C:\TaiLieuToan\_lemonmath\nguon-de-thi-thu trên máy chủ dự án (có CLAUDE.md riêng), KHÔNG đưa tệp gốc lên kho công khai.
