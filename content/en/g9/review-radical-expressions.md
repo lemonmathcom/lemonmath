@@ -149,6 +149,29 @@ The perimeter is $4a=24\sqrt2\approx33.9$ (dm).
 So the side is $6\sqrt2\approx8.5$ dm, the diagonal is $12$ dm and the perimeter is $24\sqrt2\approx33.9$ dm.
 :::
 
+The sheet of paper you are writing on hides a square root too.
+
+:::example The secret of A4 paper
+Fold a sheet of A3 paper in half across its long side and you get exactly A4. The two sheets have the same shape: the ratio of length to width does not change.
+
+a) Take the A3 sheet to have width $1$ and length $x$ ($x>1$). Find $x$.
+
+b) To shrink an A3 page to A4, each dimension is multiplied by $\dfrac1x$. Rationalise the denominator and write the result as a percentage, to the nearest whole number.
+
+**Solution.** a) After folding, the new sheet has sides $1$ and $\dfrac x2$. Since $\dfrac x2<1$, the new length is $1$ and the new width is $\dfrac x2$.
+
+The ratio of length to width is the same for both sheets, so
+$$\frac{x}{1}=\frac{1}{\frac x2}=\frac2x.$$
+
+Hence $x^2=2$. Since $x>1$, we get $x=\sqrt2$.
+
+So the length is $\sqrt2$ times the width. You can check this with an A4 sheet: $29.7\div21\approx1.414$.
+
+b) We have $\dfrac{1}{\sqrt2}=\dfrac{\sqrt2}{2}\approx0.707$, which is about $71\%$.
+
+So each dimension shrinks to about $71\%$. That is why many photocopiers have a ready-made $71\%$ button.
+:::
+
 :::warning Common mistakes
 - **Splitting the root of a sum.** **Incorrect** $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. **Why?** $\sqrt{a+b}\neq\sqrt a+\sqrt b$ (here $\sqrt{25}=5$). **Correction** We may only split the root of a **product** or a quotient.
 - **Forgetting the absolute value.** **Incorrect** $\sqrt{(\sqrt3-2)^2}=\sqrt3-2$. **Why?** a square root is never negative, but $\sqrt3-2<0$. **Correction** $\sqrt{(\sqrt3-2)^2}=|\sqrt3-2|=2-\sqrt3$.

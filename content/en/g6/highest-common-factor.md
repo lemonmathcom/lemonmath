@@ -448,4 +448,9 @@ $42=2\cdot3\cdot7$ and $70=2\cdot5\cdot7$, so the HCF is $2\cdot7=14$.
 How many common factors do $54$ and $90$ have?
 ::key 6
 $\text{HCF}(54,90)=2\cdot3^2=18$, and $18$ has $6$ factors: $1$; $2$; $3$; $6$; $9$; $18$.
+
+::sa VD
+Class 6A is making Tết gift bags from $72$ coconut sweets and $90$ peanut bars. All the bags must be identical and nothing may be left over. What is the greatest number of bags the class can make?
+::key 18
+The greatest number of bags is the HCF of $72$ and $90$. We have $72=2^3\cdot3^2$ and $90=2\cdot3^2\cdot5$, so the HCF is $2\cdot3^2=18$. Each bag holds $4$ coconut sweets and $5$ peanut bars.
 :::

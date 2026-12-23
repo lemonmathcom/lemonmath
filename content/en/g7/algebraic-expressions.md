@@ -511,4 +511,9 @@ $3\cdot4+4+1=17$.
 Find the root of the polynomial $5x+3$ (give your answer as a decimal).
 ::key -0.6
 $5x+3=0$ gives $x=-\dfrac35=-0.6$.
+
+::sa VD
+A shop by the lake hires out tandem bicycles. Hiring one for $x$ hours costs $20+15x$ thousand đồng. Hà and her sister ride round the lake eating ice cream and pay $65$ thousand đồng when they return. For how many hours did they hire the bicycle?
+::key 3
+We need $20+15x=65$, so $x$ is the root of the polynomial $15x-45$. Hence $15x=45$ and $x=3$ (hours).
 :::

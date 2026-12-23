@@ -163,6 +163,26 @@ Vậy viên bi chạm đất sau $3$ giây; sau $2$ giây nó còn cách mặt �
 
 **Kết nối.** Bài này dựa trên hàm số, đồ thị (lớp 8) và căn bậc hai. Giải $ax^2=k$ là trường hợp đơn giản nhất của [phương trình bậc hai một ẩn](lesson:quadratic-equations). Parabol còn xuất hiện ở nhiều nơi khác: đó là quỹ đạo của quả bóng được ném xiên (khi bỏ qua sức cản không khí) và là đồ thị của hàm số bậc hai ở lớp 10.
 
+Hàm số $y=ax^2$ giải thích được một điều mà ai đi đường cũng nên biết.
+
+:::example Vì sao xe chạy nhanh gấp đôi lại phanh dài gấp bốn?
+Giả sử trên mặt đường khô, quãng đường phanh $y$ (m) của một chiếc xe máy phụ thuộc vào tốc độ $x$ (km/h) theo công thức $y=0{,}01x^2$.
+
+a) Tính quãng đường phanh khi xe chạy $30$ km/h và khi xe chạy $60$ km/h.
+
+b) Một chú chó bất ngờ chạy ra đường, cách xe $20$ m đúng lúc người lái bắt đầu phanh. Với mỗi tốc độ trên, xe có dừng kịp không?
+
+**Lời giải.** a) Thay $x=30$ vào công thức, ta được $y=0{,}01\cdot30^2=9$ (m).
+
+Thay $x=60$ vào công thức, ta được $y=0{,}01\cdot60^2=36$ (m).
+
+Vậy quãng đường phanh lần lượt là $9$ m và $36$ m. Tốc độ tăng gấp $2$ nhưng quãng đường phanh tăng gấp $4$, vì $0{,}01\cdot(2x)^2=4\cdot0{,}01x^2$.
+
+b) Ta có $9<20$ và $36>20$.
+
+Vậy khi chạy $30$ km/h xe dừng kịp và còn cách chú chó $11$ m, còn khi chạy $60$ km/h thì xe không dừng kịp.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Bình phương cả hệ số.** **Dòng sai** với $y=-2x^2$, tại $x=-3$ tính $y=(-2\cdot(-3))^2=36$. **Vì sao?** Chỉ $x$ được bình phương. **Sửa lại** $y=-2\cdot(-3)^2=-18$. Chỗ này nhiều bạn hay nhầm.
 - **Bỏ sót một giá trị của $x$.** **Dòng sai** "$x^2=9$ nên $x=3$". **Vì sao?** $(-3)^2=9$ cũng đúng. **Sửa lại** $x=3$ hoặc $x=-3$, rồi đối chiếu điều kiện của bài toán (như $t>0$).

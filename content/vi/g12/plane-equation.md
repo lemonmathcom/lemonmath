@@ -216,6 +216,24 @@ $$(A'BD): \frac{x}{2}+\frac{y}{2}+\frac{z}{2}=1\iff x+y+z-2=0,\qquad d(A, (A'BD)
 *Nhìn lại.* Chọn hệ trục khéo làm mặt phẳng cắt ba trục đúng tại ba đỉnh, nên không cần tính tích có hướng.
 :::
 
+Căng một tấm bạt cho phẳng thật ra là viết phương trình một mặt phẳng.
+
+:::example Cây cột thứ tư của mái bạt
+Lớp 12A dựng mái bạt che nắng trong ngày hội trại. Bốn cột thẳng đứng đặt tại bốn đỉnh của một hình vuông cạnh $4$ m trên mặt sân. Chọn hệ trục $Oxyz$ có mặt sân là $(Oxy)$, đơn vị là mét. Đỉnh ba cột đã dựng là $A(4; 0; 3)$, $B(0; 4; 3)$, $C(0; 0; 4)$. Cột thứ tư đặt tại điểm $(4; 4; 0)$. Cột này phải cao bao nhiêu để tấm bạt phẳng hoàn toàn, không bị chùng?
+
+**Lời giải.** Tấm bạt phẳng khi đỉnh $D(4; 4; h)$ của cột thứ tư nằm trên mặt phẳng $(ABC)$.
+
+Ta có $\overrightarrow{CA}=(4; 0; -1)$ và $\overrightarrow{CB}=(0; 4; -1)$. Suy ra
+$$[\overrightarrow{CA}, \overrightarrow{CB}]=(4; 4; 16)=4\cdot(1; 1; 4).$$
+
+Mặt phẳng $(ABC)$ đi qua $C(0; 0; 4)$ và có vectơ pháp tuyến $\vec{n}=(1; 1; 4)$ nên có phương trình
+$$x+y+4(z-4)=0\iff x+y+4z-16=0.$$
+
+Điểm $D(4; 4; h)$ thuộc mặt phẳng này khi $4+4+4h-16=0$, suy ra $h=2$.
+
+Vậy cột thứ tư cao $2$ m. Mái thấp dần từ cột cao $4$ m về cột cao $2$ m nên trời mưa thì nước cũng tự chảy xuống.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Sai dấu khi thay điểm.** **Dòng sai** mặt phẳng qua $M(1; -2; 3)$ với $\vec{n}=(2; -1; 4)$ viết thành $2(x-1)-(y-2)+4(z-3)=0$. **Vì sao?** $y-y_0=y-(-2)=y+2$. **Sửa lại** $2(x-1)-(y+2)+4(z-3)=0$.
 - **Quên $D$ hoặc quên căn trong công thức khoảng cách.** **Dòng sai** $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ hoặc $\dfrac{12}{9}$. **Vì sao?** Tử số là cả vế trái $Ax_0+By_0+Cz_0+D$, mẫu số là $\sqrt{A^2+B^2+C^2}$. **Sửa lại** $\dfrac{12}{3}=4$.
@@ -572,4 +590,9 @@ Thay $A$: $2+2+2+d=0$, nên $d=-6$ (khác $7$, nên hai mặt phẳng không tr�
 Tính khoảng cách giữa hai mặt phẳng song song $(P): x+2y-2z+1=0$ và $(Q): 2x+4y-4z-7=0$ (làm tròn đến hàng phần mười).
 ::key 1,5
 Chia phương trình $(Q)$ cho $2$: $x+2y-2z-3{,}5=0$. Khoảng cách là $\dfrac{|1-(-3{,}5)|}{3}=1{,}5$.
+
+::sa TH
+Mái kính nghiêng của nhà kính trồng hoa nằm trong mặt phẳng $2x+2y+z-12=0$ (đơn vị: mét). Một quả bóng bay đang lơ lửng tại điểm $M(3; 4; 7)$ phía trên mái. Quả bóng cách mái kính bao nhiêu mét?
+::key 3
+Khoảng cách từ $M$ đến mặt phẳng là $\dfrac{|2\cdot3+2\cdot4+7-12|}{\sqrt{2^2+2^2+1^2}}=\dfrac{9}{3}=3$ (m).
 :::

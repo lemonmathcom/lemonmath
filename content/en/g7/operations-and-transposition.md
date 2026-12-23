@@ -532,4 +532,9 @@ Moving terms: $x\div\dfrac34=2$, so $x=2\cdot\dfrac34=\dfrac32=1.5$.
 Calculate $\left(\dfrac23-\dfrac12\right)\cdot12-\dfrac32$ and give the answer as a decimal.
 ::key 0.5
 Bracket: $\dfrac23-\dfrac12=\dfrac16$. Multiply: $\dfrac16\cdot12=2$. Subtract: $2-\dfrac32=\dfrac12=0.5$.
+
+::sa VD
+Hùng's bottle holds $1.5$ litres of water. He drinks $\dfrac{2}{5}$ of a litre in the morning and another $\dfrac{3}{4}$ of a litre after football. How many litres are left in the bottle (write your answer as a decimal)?
+::key 0.35
+The amount left is $1.5-\dfrac{2}{5}-\dfrac{3}{4}=1.5-0.4-0.75=0.35$ (litres).
 :::

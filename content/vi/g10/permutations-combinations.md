@@ -490,6 +490,11 @@ $C_n^2=\dfrac{n(n-1)}{2}=45\iff n^2-n-90=0\iff(n-10)(n+9)=0$. Vì $n\ge2$ nên $
 Từ các chữ số $0, 1, 2, 3, 4, 5$ lập được bao nhiêu số chẵn có ba chữ số đôi một khác nhau?
 ::key 52
 Tận cùng là $0$: hai chữ số đầu là một chỉnh hợp chập $2$ của $5$ chữ số còn lại, $A_5^2=20$ số. Tận cùng là $2$ hoặc $4$: chữ số đầu có $4$ cách (khác $0$ và khác chữ số cuối), chữ số giữa có $4$ cách, được $2\cdot4\cdot4=32$ số. Tổng cộng $20+32=52$.
+
+::sa VD
+Năm bạn chụp ảnh kỉ niệm, đứng thành một hàng ngang. An và Bình chơi thân nên nhất định phải đứng cạnh nhau. Có bao nhiêu cách xếp hàng?
+::key 48
+Coi An và Bình là một nhóm, ta xếp nhóm này cùng ba bạn còn lại: $4!=24$ cách. Trong nhóm, An và Bình đổi chỗ cho nhau được $2$ cách. Vậy có $24\cdot2=48$ cách.
 :::
 
 :::quiz Tìm lỗi sai

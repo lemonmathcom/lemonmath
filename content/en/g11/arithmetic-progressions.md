@@ -495,4 +495,9 @@ The numbers $5, 10, \dots, 100$ have $20$ terms, so the sum is $\dfrac{20\cdot(5
 An arithmetic progression has $u_3=2$ and $u_7=14$. Find $u_{10}$.
 ::key 23
 $4d=14-2=12$, so $d=3$, and $u_{10}=u_7+3d=14+9=23$.
+
+::sa TH
+Class 11A stacks paper cups into a triangular wall. The top row has $1$ cup and, going down, each row has $1$ more cup than the last. How many cups are needed for $15$ rows?
+::key 120
+The numbers of cups form an arithmetic sequence with $u_1=1$ and $d=1$. So $S_{15}=\dfrac{15\cdot(1+15)}{2}=120$ cups.
 :::

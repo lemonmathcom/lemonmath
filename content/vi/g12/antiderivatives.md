@@ -503,4 +503,9 @@ Ta có $F(x)=2x^3-2x^2+3x+C$ và $F(0)=C=-2$. Vậy $F(2)=16-8+6-2=12$.
 Cho $F(x)$ là một nguyên hàm của hàm số $f(x)=e^x+\dfrac1x$ trên $(0; +\infty)$ thoả mãn $F(1)=e$. Tính $F(2)$ (làm tròn kết quả đến hàng phần mười).
 ::key 8,1
 Ta có $F(x)=e^x+\ln x+C$. Vì $F(1)=e+C=e$ nên $C=0$. Vậy $F(2)=e^2+\ln2\approx7{,}389+0{,}693\approx8{,}1$.
+
+::sa TH
+Khi Hà trồng, cây mướp cao $10$ cm. Sau $t$ ngày, cây lớn với tốc độ $h'(t)=2t+3$ (cm/ngày). Hỏi sau $5$ ngày cây mướp cao bao nhiêu xăng-ti-mét?
+::key 50
+Ta có $h(t)=\displaystyle\int(2t+3)\,dt=t^2+3t+C$. Vì $h(0)=10$ nên $C=10$. Do đó $h(5)=25+15+10=50$ (cm).
 :::

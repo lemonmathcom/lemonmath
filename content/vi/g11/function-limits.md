@@ -473,4 +473,9 @@ $\dfrac{x^2-1}{x-1}=x+1\to2$.
 Tính $\lim\limits_{x\to+\infty}\dfrac{5x^2+1}{x^2-2}$.
 ::key 5
 Chia cho $x^2$: $\dfrac{5+\frac1{x^2}}{1-\frac2{x^2}}\to5$.
+
+::sa TH
+Lan để quên cốc nước lạnh trên bàn. Sau $t$ phút, nhiệt độ của nước là $T(t)=\dfrac{30t+10}{t+5}$ (°C). Nếu để rất lâu, nhiệt độ của nước tiến dần tới nhiệt độ phòng. Nhiệt độ phòng là bao nhiêu độ C?
+::key 30
+Ta có $\lim\limits_{t\to+\infty}\dfrac{30t+10}{t+5}=\lim\limits_{t\to+\infty}\dfrac{30+\frac{10}{t}}{1+\frac{5}{t}}=30$. Nhiệt độ phòng là $30$ °C.
 :::

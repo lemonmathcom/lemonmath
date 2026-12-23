@@ -196,6 +196,31 @@ Vậy bộ thu đặt cách đáy chảo $0{,}5$ m.
 
 :::
 
+Elip có một tính chất kì lạ: tiếng nói nhỏ ở tiêu điểm này lại nghe rõ ở tiêu điểm kia.
+
+:::example Phòng thì thầm
+Tường của một căn phòng triển lãm cong theo hình elip dài $20$ m và rộng $16$ m. Âm thanh phát ra từ một tiêu điểm, sau khi dội vào tường, đều đi qua tiêu điểm còn lại.
+
+a) Nam muốn thì thầm với Hà. Hai bạn phải đứng cách nhau bao nhiêu mét?
+
+b) Tiếng thì thầm dội vào nhiều chỗ khác nhau trên tường. Vì sao tất cả đến tai Hà cùng một lúc?
+
+**Lời giải.** a) Chọn hệ trục toạ độ sao cho elip có phương trình chính tắc $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ với $a>b>0$.
+
+Ta có $2a=20$ và $2b=16$, nên $a=10$, $b=8$. Suy ra
+$$c=\sqrt{a^2-b^2}=\sqrt{100-64}=6.$$
+
+Hai bạn đứng ở hai tiêu điểm nên khoảng cách là $F_1F_2=2c=12$ (m).
+
+Vậy hai bạn đứng cách nhau $12$ m.
+
+b) Giả sử tiếng nói dội vào tường tại điểm $M$. Quãng đường âm thanh đi là $MF_1+MF_2$.
+
+Vì $M$ nằm trên elip nên $MF_1+MF_2=2a=20$ (m), dù $M$ ở vị trí nào.
+
+Vậy mọi tiếng vọng đều đi quãng đường dài $20$ m nên đến tai Hà cùng một lúc. Vì thế Hà nghe rất rõ, còn người đứng giữa phòng có thể không nghe thấy gì.
+:::
+
 :::warning Những sai lầm thường gặp
 Ba đường conic có công thức na ná nhau nên rất dễ lẫn. Mỗi khi làm bài, bạn tự hỏi lại: đây là elip, hypebol hay parabol, và hệ thức nào đi với nó?
 

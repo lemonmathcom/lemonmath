@@ -471,4 +471,9 @@ Khoảng cách bằng đường cao ứng với cạnh huyền của tam giác v
 Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc và đều bằng $6$. Tính khoảng cách từ $O$ đến $(ABC)$, làm tròn đến hàng phần mười.
 ::key 3,5
 $d=\dfrac{6}{\sqrt3}=2\sqrt3\approx3{,}5$.
+
+::sa VD
+Quả bóng bay của bé Na bay lên và mắc ngay tại tâm của trần nhà. Phòng có dạng hình hộp chữ nhật, sàn dài $5$ m, rộng $4$ m, cao $3$ m. Tính khoảng cách (mét) từ quả bóng đến mép sàn dài $5$ m (làm tròn kết quả đến hàng phần trăm).
+::key 3,61
+Hình chiếu của bóng trên sàn là tâm của sàn, cách mép dài $5$ m một khoảng $4:2=2$ (m). Theo định lí ba đường vuông góc, khoảng cách cần tìm là $\sqrt{3^2+2^2}=\sqrt{13}\approx3{,}61$ (m).
 :::

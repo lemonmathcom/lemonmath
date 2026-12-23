@@ -578,4 +578,9 @@ $180-(75+45)=60$.
 The angles of a triangle are in the ratio $1:2:3$. How many degrees is the largest angle?
 ::key 90
 $k+2k+3k=180$ so $k=30$, and the largest angle is $3k=90$.
+
+::sa TH
+Ants have carried off one corner of Lan's triangular piece of cake. The two corners that are left measure $52^\circ$ and $74^\circ$. How large was the missing corner, in degrees?
+::key 54
+The angles of a triangle add up to $180^\circ$, so the missing corner was $180^\circ-52^\circ-74^\circ=54^\circ$.
 :::

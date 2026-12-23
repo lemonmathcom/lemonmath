@@ -547,4 +547,9 @@ $5\dfrac23=\dfrac{5\cdot3+2}{3}=\dfrac{17}{3}$, so $x=17$.
 How many integers $x$ satisfy $\dfrac{1}{3}<\dfrac{x}{6}<\dfrac{3}{2}$?
 ::key 6
 With denominator $6$: $\dfrac26<\dfrac{x}{6}<\dfrac96$, so $2<x<9$. The integers are $3$; $4$; $5$; $6$; $7$; $8$, six in all.
+
+::sa VD
+At the end of a picnic, Nam's phone has $\dfrac{3}{8}$ of its battery left, Lan's has $\dfrac{2}{5}$ and Minh's has $\dfrac{7}{20}$. The group asks the friend with the most battery to call a car. What percentage of battery does that phone have left?
+::key 40
+Over the common denominator $40$ we get $\dfrac{3}{8}=\dfrac{15}{40}$, $\dfrac{2}{5}=\dfrac{16}{40}$, $\dfrac{7}{20}=\dfrac{14}{40}$. Lan's phone has the most left, and $\dfrac{2}{5}=40\%$.
 :::

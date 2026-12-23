@@ -417,4 +417,9 @@ Tính bán kính (đơn vị: cm) đường tròn ngoại tiếp hình vuông c�
 Tứ giác $ABCD$ nội tiếp đường tròn có $\widehat{A}=3\widehat{C}$. Tính số đo (đơn vị: độ) của $\widehat{A}$.
 ::key 135
 $4\widehat{C}=180^\circ$ nên $\widehat{C}=45^\circ$, $\widehat{A}=135^\circ$.
+
+::sa TH
+Bốn bạn ngồi ở bốn điểm $A$, $B$, $C$, $D$ quanh mép chiếc bàn tròn và căng dây đèn nối các bạn thành tứ giác $ABCD$. Góc của dây đèn ở chỗ bạn $A$ là $78^\circ$. Góc ở chỗ bạn $C$ ngồi đối diện bằng bao nhiêu độ?
+::key 102
+Tứ giác $ABCD$ nội tiếp đường tròn mép bàn nên $\widehat{A}+\widehat{C}=180^\circ$. Suy ra $\widehat{C}=180^\circ-78^\circ=102^\circ$.
 :::

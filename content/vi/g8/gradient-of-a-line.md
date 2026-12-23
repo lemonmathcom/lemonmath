@@ -170,6 +170,28 @@ Giả sử một đường dốc lên cao $3$ m khi đi ngang $40$ m. Tính đ�
 Vậy độ dốc là $0{,}075$ ($7{,}5\%$) và đi ngang $100$ m thì đường lên cao thêm $7{,}5$ m.
 :::
 
+Hệ số góc trả lời được cả câu hỏi của một chú mèo thích trượt mái nhà.
+
+:::example Chú mèo trượt mái nhà nào nhanh hơn?
+Vẽ mặt cắt hai mái nhà trên cùng một hệ trục toạ độ (đơn vị: mét). Mái nhà An là một đoạn của đường thẳng $y=0{,}5x+3$, mái nhà Bình là một đoạn của đường thẳng $y=0{,}8x+2{,}4$. Chú mèo Mướp thích mái dốc hơn.
+
+a) Mướp nên chọn mái nhà nào?
+
+b) Trên mái nhà đã chọn, khi đi ngang được $3$ m thì Mướp lên cao thêm bao nhiêu mét?
+
+**Lời giải.** a) Đường thẳng $y=0{,}5x+3$ có hệ số góc $0{,}5$, đường thẳng $y=0{,}8x+2{,}4$ có hệ số góc $0{,}8$.
+
+Cả hai hệ số góc đều dương và $0{,}8>0{,}5$, nên góc tạo bởi đường thẳng thứ hai với trục $Ox$ lớn hơn.
+
+Vậy Mướp nên chọn mái nhà Bình.
+
+b) Hệ số góc $0{,}8$ cho biết khi $x$ tăng $1$ thì $y$ tăng $0{,}8$. Khi $x$ tăng $3$ thì $y$ tăng $0{,}8\cdot3=2{,}4$.
+
+Vậy Mướp lên cao thêm $2{,}4$ m.
+
+**Nhận xét.** Số $3$ và số $2{,}4$ trong hai công thức chỉ cho biết mái bắt đầu ở độ cao nào. Chúng không ảnh hưởng tới độ dốc.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Lấy hệ số tự do làm hệ số góc.** **Dòng sai** hệ số góc của $y=3x-2$ là $-2$. **Vì sao?** Hệ số góc là hệ số của $x$, còn $-2$ là tung độ của giao điểm với trục tung. **Sửa lại** Hệ số góc của $y=3x-2$ là $3$.
 - **Đảo thứ tự khi tính hệ số góc.** **Dòng sai** $a=\dfrac{y_2-y_1}{x_1-x_2}$. **Vì sao?** Hiệu ở tử và ở mẫu phải cùng thứ tự điểm nên $a$ bị đổi dấu; với $A(1; 2)$, $B(3; 8)$ ta được $-3$ trong khi đường đi lên. **Sửa lại** $a=\dfrac{y_2-y_1}{x_2-x_1}$.

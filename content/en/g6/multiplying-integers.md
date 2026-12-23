@@ -593,4 +593,9 @@ $(-3)\cdot(-4)=12$; $12\cdot(-5)=-60$; $-60+70=10$.
 How many integer factors does $-18$ have in total?
 ::key 12
 The positive factors of $18$ are $1$; $2$; $3$; $6$; $9$; $18$ ($6$ factors). Adding the $6$ opposites gives $12$ factors.
+
+::sa VD
+In a video game you score $30$ points for each level you clear and lose $15$ points each time you fall into a pit. Nam starts at $0$, clears $4$ levels and falls into a pit $10$ times. What is his score now?
+::key -30
+Nam's score is $4\cdot30+10\cdot(-15)=120-150=-30$.
 :::

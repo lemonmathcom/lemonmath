@@ -189,6 +189,28 @@ So the angles of the frame are $65^\circ$, $115^\circ$, $65^\circ$, $115^\circ$ 
 *Look back.* The four angles add up to $65+115+65+115=360$, in agreement with the angle sum of a quadrilateral. The perimeter does not change because the lengths of the bars do not change, however far we push the frame.
 :::
 
+Parallelograms hide in many everyday objects: desk lamps, wiper arms, sewing boxes with folding trays.
+
+:::example Why does the sewing tray never tip over?
+Grandma's sewing box has an upper tray $AB$ that is $30$ cm long, joined to the bottom $DC$ by two metal rods $AD$ and $BC$. We know $DC=30$ cm and $AD=BC=18$ cm. When she pulls the lid the rods lean over, but the tray stays horizontal and nothing spills.
+
+a) Explain why the tray $AB$ is always parallel to the bottom $DC$.
+
+b) When $\angle ADC=70^\circ$, find $\angle BCD$.
+
+**Solution.** a) Quadrilateral $ABCD$ has $AB=DC=30$ cm and $AD=BC=18$ cm.
+
+A quadrilateral whose opposite sides are equal is a parallelogram, so $ABCD$ is a parallelogram. Hence $AB\parallel DC$.
+
+The four lengths do not change when the rods lean over. So in every position the tray $AB$ is parallel to the bottom, and it always stays horizontal.
+
+b) In parallelogram $ABCD$ we have $AD\parallel BC$. Hence $\angle ADC+\angle BCD=180^\circ$ (co-interior angles).
+
+It follows that $\angle BCD=180^\circ-70^\circ=110^\circ$.
+
+So $\angle BCD=110^\circ$.
+:::
+
 :::warning Common mistakes
 - **One pair of equal opposite sides is enough.** **Incorrect** a quadrilateral with two equal opposite sides is a parallelogram. **Why?** An isosceles trapezium has equal legs but is not a parallelogram. **Correction** The two opposite sides must be both parallel and equal.
 - **Confusing adjacent angles with opposite angles.** **Incorrect** two adjacent angles of a parallelogram are equal. **Why?** Adjacent angles are co-interior angles of parallel lines, so they add up to $180^\circ$. **Correction** $\angle A+\angle B=180^\circ$ and $\angle A=\angle C$.
@@ -505,4 +527,9 @@ The perimeter is $2(12+9)=42$ cm.
 The parallelogram $ABCD$ has $AC=14$ cm and $BD=10$ cm, and its diagonals meet at $O$. Find $OA+OB$ (cm).
 ::key 12
 $OA=7$ cm and $OB=5$ cm, so $OA+OB=12$ cm.
+
+::sa TH
+The arm of a desk lamp is made of four rods hinged to form a parallelogram $ABCD$. Hà pulls the lamp down towards her notebook until $\angle A=65^\circ$. What is angle $B$ then, in degrees?
+::key 115
+Two neighbouring angles of a parallelogram add up to $180^\circ$, so $\angle B=180^\circ-65^\circ=115^\circ$.
 :::

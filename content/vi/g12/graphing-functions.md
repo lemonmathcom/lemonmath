@@ -511,4 +511,9 @@ Ta có $y'=3(x+1)(x-3)$ nên $A(-1; 6)$, $B(3; -26)$. Vậy diện tích tam gi�
 Tiếp tuyến của đồ thị hàm số $y=\dfrac{x+2}{x-1}$ tại điểm có hoành độ $x_0=3$ cắt trục hoành tại điểm có hoành độ bằng bao nhiêu (làm tròn kết quả đến hàng phần mười)?
 ::key 6,3
 Ta có $y(3)=\dfrac52$ và $y'=\dfrac{-3}{(x-1)^2}$ nên $y'(3)=-\dfrac34$. Tiếp tuyến là $y=-\dfrac34(x-3)+\dfrac52$. Cho $y=0$, ta được $x=\dfrac{19}{3}\approx6{,}33$. Vậy hoành độ cần tìm làm tròn là $6{,}3$.
+
+::sa VD
+Nhóm bạn thuê một chiếc xe đi biển hết $1\,200$ nghìn đồng, vé vào khu vui chơi $100$ nghìn đồng một người. Nếu có $x$ người thì mỗi người góp $f(x)=\dfrac{100x+1200}{x}$ nghìn đồng. Nhóm cần ít nhất bao nhiêu người để mỗi người góp không quá $180$ nghìn đồng?
+::key 15
+Ta có $f(x)=100+\dfrac{1200}{x}$, hàm số nghịch biến trên $(0; +\infty)$. Do đó $f(x)\le180\iff\dfrac{1200}{x}\le80\iff x\ge15$. Đi đông đến đâu thì mỗi người vẫn góp hơn $100$ nghìn đồng, đó là tiệm cận ngang $y=100$.
 :::

@@ -457,4 +457,9 @@ Có bao nhiêu số nguyên $x$ thoả mãn $-3<x\le2$?
 Tìm giá trị nhỏ nhất của biểu thức $(x-3)^2+4$.
 ::key 4
 $(x-3)^2\ge0$ nên biểu thức $\ge4$, và bằng $4$ khi $x=3$.
+
+::sa TH
+Một quán trà sữa miễn phí giao hàng cho đơn từ $150$ nghìn đồng trở lên. Hà đã chọn hai cốc, mỗi cốc giá $38$ nghìn đồng. Hà cần rủ bạn đặt thêm ít nhất bao nhiêu nghìn đồng để được miễn phí giao hàng?
+::key 74
+Gọi số tiền đặt thêm là $x$ (nghìn đồng). Ta cần $76+x\ge150$. Cộng $-76$ vào hai vế, ta được $x\ge74$.
 :::

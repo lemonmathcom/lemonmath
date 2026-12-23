@@ -496,4 +496,9 @@ Nửa hai đường chéo là $12$ cm và $5$ cm, nên cạnh là $\sqrt{144+25}
 Hình vuông có chu vi $36$ cm. Tính cạnh của hình vuông (cm).
 ::key 9
 Cạnh hình vuông là $36:4=9$ cm.
+
+::sa VD
+Hùng làm diều hình thoi từ hai nan tre dài $48$ cm và $64$ cm, đặt vuông góc với nhau tại trung điểm của mỗi nan. Hùng căng dây viền kín quanh mép diều. Đoạn dây viền dài bao nhiêu xăng-ti-mét?
+::key 160
+Hai nan tre là hai đường chéo của hình thoi, hai nửa đường chéo dài $24$ cm và $32$ cm. Mỗi cạnh dài $\sqrt{24^2+32^2}=\sqrt{1600}=40$ (cm), nên dây viền dài $4\cdot40=160$ (cm).
 :::

@@ -543,4 +543,9 @@ $\Delta=41>0$, $S=7$, $P=2$, so $x_1^2+x_2^2=49-4=45$.
 Find mentally the larger root of the equation $2x^2-11x+9=0$ (give your answer as a decimal).
 ::key 4.5
 $a+b+c=2-11+9=0$, so the roots are $1$ and $\dfrac92=4.5$.
+
+::sa VD
+Tí has forgotten the two-digit code of his bicycle lock. He only remembers that the two digits have sum $13$ and product $36$, and that the smaller digit comes first. What is the code?
+::key 49
+The two digits are the roots of $x^2-13x+36=0$. Here $\Delta=169-144=25$, so the roots are $4$ and $9$. The smaller digit comes first, so the code is $49$.
 :::

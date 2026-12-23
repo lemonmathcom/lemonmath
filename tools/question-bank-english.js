@@ -226,4 +226,4 @@ function localizeQuestionFigures(question) {
     explanation: localizeField(question.explanation) };
 }
 
-module.exports = { FILE, VI, mask, validate, refine, repairParagraphTokens, normalizeFormulaProse, teacherKey, collect, localize };
+module.exports = { FILE, VI, needsTranslation, mask, validate, refine, repairParagraphTokens, normalizeFormulaProse, teacherKey, collect, localize };

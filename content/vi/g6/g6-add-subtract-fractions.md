@@ -542,4 +542,9 @@ $\dfrac34+\dfrac14=1$; $1+\dfrac12=\dfrac32=1{,}5$.
 Tìm $x$, biết $x-\dfrac{1}{3}=\dfrac{1}{6}$ (viết kết quả dưới dạng số thập phân).
 ::key 0,5
 $x=\dfrac16+\dfrac13=\dfrac16+\dfrac26=\dfrac36=\dfrac12=0{,}5$.
+
+::sa VD
+Nhà Bình gọi một chiếc pizza cắt sẵn thành $12$ miếng bằng nhau. Bố ăn $\dfrac{1}{4}$ chiếc, mẹ ăn $\dfrac{1}{6}$ chiếc, Bình ăn $\dfrac{1}{3}$ chiếc. Phần còn lại để dành cho chị đi học về muộn. Chị được mấy miếng?
+::key 3
+Phần còn lại là $1-\dfrac{1}{4}-\dfrac{1}{6}-\dfrac{1}{3}=\dfrac{12-3-2-4}{12}=\dfrac{3}{12}$ chiếc bánh, tức là $3$ miếng.
 :::

@@ -645,4 +645,9 @@ $\dfrac37=0{,}(428571)$ có chu kì $6$ chữ số; $50=6\cdot8+2$ nên chữ s�
 Tính $\sqrt{0{,}64}+\sqrt{1{,}21}$ và viết kết quả dưới dạng số thập phân.
 ::key 1,9
 $\sqrt{0{,}64}=0{,}8$ và $\sqrt{1{,}21}=1{,}1$, nên tổng là $1{,}9$.
+
+::sa VD
+Mặt bàn cờ vua hình vuông có diện tích $1\,296$ cm² và được chia thành $8$ hàng, $8$ cột ô vuông bằng nhau. Cạnh mỗi ô dài bao nhiêu xăng-ti-mét (viết dưới dạng số thập phân)?
+::key 4,5
+Cạnh bàn cờ dài $\sqrt{1\,296}=36$ (cm). Mỗi cạnh có $8$ ô nên cạnh mỗi ô dài $36:8=4{,}5$ (cm).
 :::

@@ -635,4 +635,9 @@ $2x+10=x+40$ nên $x=30$.
 Cho $a\parallel b$, một góc trong cùng phía bằng $115^\circ$. Góc trong cùng phía còn lại bằng bao nhiêu độ?
 ::key 65
 $180-115=65$.
+
+::sa TH
+Các vạch sơn trong bãi đỗ xe song song với nhau và cùng cắt mép vỉa hè thẳng. Ở vạch thứ nhất, góc nằm phía trong chỗ đỗ xe bằng $62^\circ$. Góc trong cùng phía với nó ở vạch thứ hai bằng bao nhiêu độ?
+::key 118
+Hai vạch sơn song song nên hai góc trong cùng phía có tổng bằng $180^\circ$. Góc cần tìm là $180^\circ-62^\circ=118^\circ$.
 :::

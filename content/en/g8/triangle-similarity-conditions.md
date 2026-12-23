@@ -480,4 +480,9 @@ $\triangle MNP\sim\triangle ABC$ (SAS) with scale factor $\dfrac23$, so $NP=\dfr
 In $\triangle ABC$, $D\in AC$ with $\angle ABD=\angle ACB$, $AB=10$, $AD=5$. Find $AC$.
 ::key 20
 $AB^2=AD\cdot AC$, so $AC=\dfrac{100}{5}=20$.
+
+::sa VD
+Nam wants to know the height of the flame tree in the school yard without climbing it. Nam is $1.6$ m tall and his shadow is $1.2$ m long. At the same moment the shadow of the tree is $6$ m long. How tall is the tree, in metres?
+::key 8
+The sun's rays make equal angles with the ground, so the two right-angled triangles (Nam and his shadow, the tree and its shadow) are similar (AA). Let the height of the tree be $h$. Then $\dfrac{h}{1.6}=\dfrac{6}{1.2}=5$, so $h=8$ (m).
 :::

@@ -442,4 +442,9 @@ $\dfrac{18}{50}=36\%$.
 Find the midpoint of the class $[12.5, 17.5)$.
 ::key 15
 $\dfrac{12.5+17.5}{2}=15$.
+
+::sa VD
+Class 9C surveys the daily phone time (minutes) of its $40$ students. The class $[0, 60)$ has $8$ students, $[60, 120)$ has $15$, $[120, 180)$ has $12$ and $[180, 240)$ has $5$. What percentage of the students spend $2$ hours or more on their phones?
+::key 42.5
+We know that $2$ hours is $120$ minutes. The last two classes contain $12+5=17$ students, which is $\dfrac{17}{40}\cdot100\%=42.5\%$.
 :::

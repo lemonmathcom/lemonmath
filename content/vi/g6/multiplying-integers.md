@@ -593,4 +593,9 @@ $(-3)\cdot(-4)=12$; $12\cdot(-5)=-60$; $-60+70=10$.
 Số $-18$ có tất cả bao nhiêu ước nguyên?
 ::key 12
 Các ước dương của $18$ là $1$; $2$; $3$; $6$; $9$; $18$ ($6$ ước). Thêm $6$ số đối, được $12$ ước.
+
+::sa VD
+Trong một trò chơi điện tử, mỗi lần qua màn được $30$ điểm, mỗi lần rơi xuống hố bị trừ $15$ điểm. Nam bắt đầu từ $0$ điểm, qua $4$ màn và rơi xuống hố $10$ lần. Lúc đó Nam có bao nhiêu điểm?
+::key -30
+Số điểm của Nam là $4\cdot30+10\cdot(-15)=120-150=-30$.
 :::

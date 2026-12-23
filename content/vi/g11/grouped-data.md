@@ -551,4 +551,9 @@ $\dfrac{28}{80}\cdot100\%=35\%$.
 Giá trị đại diện của nhóm $[12{,}5; 17{,}5)$ bằng bao nhiêu?
 ::key 15
 $\dfrac{12{,}5+17{,}5}{2}=15$.
+
+::sa TH
+Một phòng khám thú y ghi cân nặng (kg) của $20$ chú mèo. Nhóm $[3; 4)$ có $5$ chú, nhóm $[4; 5)$ có $8$ chú, nhóm $[5; 6)$ có $5$ chú, nhóm $[6; 7)$ có $2$ chú. Bác sĩ khuyên các chú mèo nặng từ $5$ kg trở lên ăn ít pa-tê lại. Lời khuyên này dành cho bao nhiêu phần trăm số mèo?
+::key 35
+Các chú mèo nặng từ $5$ kg trở lên thuộc hai nhóm $[5; 6)$ và $[6; 7)$, có $5+2=7$ chú. Tỉ lệ là $\dfrac{7}{20}\cdot100\%=35\%$.
 :::

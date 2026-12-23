@@ -514,6 +514,11 @@ Số hạng chứa $x^2$ là $C_5^3x^2(-2)^3=10\cdot(-8)x^2=-80x^2$.
 Tìm hệ số của $x^3$ trong khai triển $(x+2)(x-1)^4$.
 ::key -2
 $(x-1)^4=x^4-4x^3+6x^2-4x+1$. Số hạng $x^3$ của tích đến từ $x\cdot6x^2$ và $2\cdot(-4x^3)$, nên hệ số là $6-8=-2$.
+
+::sa VD
+Quán pizza cho khách tự chọn lớp phủ từ $5$ loại: phô mai, nấm, xúc xích, dứa, ngô. Khách có thể chọn bao nhiêu loại tuỳ thích, kể cả không chọn loại nào. Có tất cả bao nhiêu chiếc pizza khác nhau?
+::key 32
+Số cách chọn là $C_5^0+C_5^1+C_5^2+C_5^3+C_5^4+C_5^5$. Thay $a=b=1$ vào khai triển $(a+b)^5$, ta được tổng này bằng $2^5=32$.
 :::
 
 :::quiz Tìm lỗi sai

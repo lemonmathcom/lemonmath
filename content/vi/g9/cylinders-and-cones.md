@@ -506,4 +506,9 @@ $V=\pi\cdot1\cdot2=2\pi\approx6{,}28$ cm³.
 Một hình nón và một hình trụ có cùng bán kính đáy và cùng chiều cao. Thể tích hình trụ là $27$ dm³. Tính thể tích (đơn vị: dm³) của hình nón.
 ::key 9
 $V_{\text{nón}}=\dfrac13V_{\text{trụ}}=9$ dm³.
+
+::sa VD
+Quán kem có một thùng kem hình trụ đầy, bán kính đáy $9$ cm và cao $20$ cm. Mỗi ốc quế là hình nón bán kính miệng $3$ cm, cao $12$ cm, được múc kem vừa đầy tới miệng. Thùng kem đủ cho bao nhiêu ốc quế?
+::key 45
+Thể tích thùng kem là $\pi\cdot9^2\cdot20=1620\pi$ (cm³). Thể tích mỗi ốc quế là $\dfrac13\pi\cdot3^2\cdot12=36\pi$ (cm³). Số ốc quế là $1620\pi:36\pi=45$.
 :::

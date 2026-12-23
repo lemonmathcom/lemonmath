@@ -540,4 +540,9 @@ $11^3=(10+1)^3=1000+300+30+1=1331$.
 Given $a-b=1$ and $ab=6$, find $a^3-b^3$.
 ::key 19
 $a^3-b^3=(a-b)^3+3ab(a-b)=1+18=19$.
+
+::sa VDC
+A giant cube puzzle is built from equal small cubes, with $11$ small cubes along each edge. Peeling off the outer layer leaves a cube with $9$ small cubes along each edge. How many small cubes are in the outer layer? (Hint: write $11=10+1$ and $9=10-1$.)
+::key 602
+The outer layer has $(10+1)^3-(10-1)^3$ small cubes. Expanding and simplifying gives $2\cdot(3\cdot10^2\cdot1+1^3)=2\cdot301=602$.
 :::

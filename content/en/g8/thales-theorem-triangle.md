@@ -144,6 +144,23 @@ So $AE=9.6$ m and $EC=14.4$ m.
 *Look back.* Check with the other ratio: $DB=30-12=18$ m, $\dfrac{AD}{DB}=\dfrac{12}{18}=\dfrac23$ and $\dfrac{AE}{EC}=\dfrac{9.6}{14.4}=\dfrac23$. The two ratios are equal, so the answer is correct.
 :::
 
+The intercept theorem also gives a neat craft trick: dividing a segment equally without doing any division.
+
+:::example Sharing a ribbon equally with lined paper
+Lan has a ribbon $17$ cm long and wants to mark it so that it can be cut into $5$ equal parts. On a sheet of paper with parallel, equally spaced lines, she lays the ribbon at a slant with the end $A$ on the first line and the end $B$ on the sixth line. The ribbon crosses the second line at $M$. Prove that $AM$ is exactly one fifth of the ribbon and find $AM$.
+
+**Solution.** Draw $AC$ perpendicular to the lines ($C$ on the sixth line). Let $N$ be the point where $AC$ meets the second line.
+
+From the first line to the sixth there are $5$ equal gaps, so $\dfrac{AN}{AC}=\dfrac15$.
+
+In triangle $ABC$ we have $MN\parallel BC$ (two lines of the paper are parallel), so by the intercept theorem
+$$\frac{AM}{AB}=\frac{AN}{AC}=\frac15.$$
+
+Hence $AM=\dfrac15AB=\dfrac{17}{5}=3.4$ (cm).
+
+So $AM$ is exactly one fifth of the ribbon, $3.4$ cm long. The next lines on the paper give Lan the other cutting points.
+:::
+
 :::warning Common mistakes
 - **Mixing up the ratios.** **Incorrect** $\dfrac{AD}{DB}=\dfrac{AE}{AC}$. **Why?** The left side compares a part with a part, the right side compares a part with the whole side. **Correction** $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ or $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
 - **Using the theorem without parallel lines.** **Incorrect** take any $D\in AB$ and $E\in AC$ and write $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. **Why?** This equality holds only when $DE\parallel BC$. **Correction** First make sure that $DE\parallel BC$, then write the ratios.
@@ -475,4 +492,9 @@ $\dfrac{AE}{15}=\dfrac4{10}$, so $AE=6$ cm.
 In triangle $ABC$, $DE\parallel BC$ ($D\in AB$, $E\in AC$), $AD=2$ cm, $DB=3$ cm and $AC=10$ cm. Find $AE$ (cm).
 ::key 4
 $\dfrac{AD}{AB}=\dfrac25$, so $AE=\dfrac25\cdot10=4$ cm.
+
+::sa VD
+Mai's group builds a wooden Christmas-tree frame in the shape of a triangle $ABC$ with $AB=5$ m. They want a crossbar $MN$ parallel to $BC$ to hang lights on ($M\in AB$, $N\in AC$). The end $N$ is already nailed where $AN=\dfrac{2}{5}AC$. How many metres from the top $A$ must the end $M$ be nailed?
+::key 2
+Since $MN\parallel BC$, we have $\dfrac{AM}{AB}=\dfrac{AN}{AC}=\dfrac{2}{5}$. Hence $AM=\dfrac{2}{5}\cdot5=2$ (m).
 :::

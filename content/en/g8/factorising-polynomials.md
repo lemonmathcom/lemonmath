@@ -556,4 +556,9 @@ $65^2-35^2=(65-35)(65+35)=30\cdot100=3000$.
 Given $x+y=5$ and $x-y=3$, find $x^2-y^2$.
 ::key 15
 $x^2-y^2=(x-y)(x+y)=3\cdot5=15$.
+
+::sa TH
+The ice-cream seller at the school gate sells $35$ lollies in the morning and $65$ in the afternoon, at $12$ thousand đồng each. Take out a common factor to work out in your head how many thousand đồng she takes that day.
+::key 1200
+The amount is $12\cdot35+12\cdot65=12\cdot(35+65)=12\cdot100=1200$ (thousand đồng).
 :::

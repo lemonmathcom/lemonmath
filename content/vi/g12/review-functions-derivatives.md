@@ -563,4 +563,9 @@ Tiệm cận đứng $x=3$, tiệm cận ngang $y=2$, nên $I(3; 2)$ và $a+b=5$
 Gọi $M$, $m$ là giá trị lớn nhất và nhỏ nhất của $y=x+\dfrac1x$ trên đoạn $\left[\dfrac12; 3\right]$. Tính $M+m$ (làm tròn kết quả đến hàng phần mười).
 ::key 5,3
 $y'=1-\dfrac{1}{x^2}=0\iff x=1$. $y\left(\dfrac12\right)=2{,}5$, $y(1)=2$, $y(3)=\dfrac{10}{3}$. Vậy $M+m=\dfrac{10}{3}+2=\dfrac{16}{3}\approx5{,}3$.
+
+::sa VD
+Sau khi uống một tách trà, độ tỉnh táo của Bình sau $t$ giờ được mô tả bởi $E(t)=\dfrac{20t}{t^2+4}$ ($t\ge0$, thang điểm $10$). Bình nên uống trà trước giờ kiểm tra bao nhiêu giờ để tỉnh táo nhất đúng lúc làm bài?
+::key 2
+Ta có $E'(t)=\dfrac{20(t^2+4)-20t\cdot2t}{(t^2+4)^2}=\dfrac{20(4-t^2)}{(t^2+4)^2}$. Trên $[0; +\infty)$, $E'(t)=0\iff t=2$, và $E'$ đổi dấu từ dương sang âm tại đó. Vậy $E(t)$ lớn nhất khi $t=2$ (giờ).
 :::

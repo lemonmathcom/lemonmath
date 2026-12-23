@@ -381,4 +381,9 @@ $7$ chục chia $6$ được $1$ chục, dư $1$ chục; hạ $8$ được $18$,
 Tìm số dư của phép chia $53:8$.
 ::key 5
 $8\times 6=48$ và $53-48=5$, nên $53:8=6$ (dư $5$).
+
+::sa VD
+Lớp 3A có $30$ bạn đi thuyền thiên nga trên hồ. Mỗi thuyền chở nhiều nhất $4$ bạn. Hỏi cần ít nhất mấy chiếc thuyền để bạn nào cũng được đi?
+::key 8
+Ta có $30:4=7$ (dư $2$). Xếp đủ $7$ thuyền thì còn $2$ bạn chưa có chỗ. Vậy cần thêm $1$ thuyền nữa, tất cả là $8$ thuyền.
 :::

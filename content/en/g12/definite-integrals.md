@@ -518,4 +518,9 @@ The volume is $\displaystyle\int_0^2(t^3+3t^2)\,dt=\Big[\dfrac{t^4}{4}+t^3\Big]_
 Evaluate $\displaystyle\int_1^e\left(2x+\frac1x\right)dx$ (give your answer to 1 decimal place).
 ::key 7.4
 We have $\displaystyle\int_1^e\left(2x+\frac1x\right)dx=\Big[x^2+\ln x\Big]_1^e=(e^2+1)-(1+0)=e^2\approx7.389$. So the answer, rounded, is $7.4$.
+
+::sa VD
+Minh's phone battery is completely flat. He plugs it in, and after $t$ minutes it charges at a rate of $r(t)=2-0.02t$ (per cent per minute, $0\le t\le100$). After $60$ minutes he unplugs it and goes out. What percentage of charge does the phone have then?
+::key 84
+The charge added is $\displaystyle\int_0^{60}(2-0.02t)\,dt=\Big[2t-0.01t^2\Big]_0^{60}=120-36=84$ (per cent).
 :::

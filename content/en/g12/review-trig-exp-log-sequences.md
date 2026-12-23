@@ -517,4 +517,9 @@ $u_1=6$ and $q=\dfrac13$, so $S=\dfrac{6}{1-\frac13}=9$.
 How many solutions does the equation $\sin x=\dfrac12$ have in $[0, 3\pi]$?
 ::key 4
 The solutions are $x=\dfrac{\pi}{6}+k2\pi$ and $x=\dfrac{5\pi}{6}+k2\pi$. In $[0, 3\pi]$ they are $\dfrac{\pi}{6}$, $\dfrac{5\pi}{6}$, $\dfrac{13\pi}{6}$, $\dfrac{17\pi}{6}$, that is $4$ solutions.
+
+::sa TH
+Mai's class posts a clip of their teacher dancing with the students. It has $500$ views at the moment it is posted, and the number of views doubles every hour. After at least how many whole hours does it pass $100\,000$ views?
+::key 8
+After $n$ hours there are $500\cdot2^n$ views. We need $500\cdot2^n>100\,000\iff2^n>200\iff n>\log_2200\approx7.64$. So at least $8$ hours are needed.
 :::

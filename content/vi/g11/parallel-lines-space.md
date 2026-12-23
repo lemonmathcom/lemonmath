@@ -464,4 +464,9 @@ Mỗi cạnh chéo nhau với $4$ cạnh (ví dụ $AB$ chéo nhau với $CC'$, 
 Tứ diện $ABCD$ có bao nhiêu cặp cạnh chéo nhau?
 ::key 3
 Các cặp cạnh đối chéo nhau là $(AB, CD)$, $(AC, BD)$, $(AD, BC)$: $3$ cặp.
+
+::sa NB
+Hộp quà của Lan có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$. Lan đã dán dải ruy băng vàng dọc theo cạnh $AB$ và muốn dán ruy băng vàng lên mọi cạnh song song với $AB$. Lan phải dán thêm bao nhiêu cạnh nữa?
+::key 3
+Các cạnh song song với $AB$ là $CD$, $A'B'$ và $C'D'$. Lan phải dán thêm $3$ cạnh.
 :::

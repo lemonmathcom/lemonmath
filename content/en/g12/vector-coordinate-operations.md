@@ -167,6 +167,30 @@ $$\cos(\overrightarrow{A'C}, \overrightarrow{AB})=\frac{1}{\sqrt3\cdot1}=\frac{1
 *Look back.* The coordinate system turns a proof in solid geometry into a three-line calculation. The key step is placing the figure so that many coordinates are $0$.
 :::
 
+The pictures drawn with lights in the night sky are all controlled by coordinates and vectors.
+
+:::example A show with three drones
+In a light show, two red drones are at $A(10, 20, 30)$ and $B(30, 10, 50)$ (in metres).
+
+a) Find the distance between the red drones.
+
+b) A yellow drone must fly to the point exactly halfway between them. Find the coordinates of its destination $M$.
+
+c) The yellow drone then flies along the vector $\vec{v}=(10, 20, 0)$. Is its path perpendicular to the line $AB$?
+
+**Solution.** a) We have $\overrightarrow{AB}=(30-10, 10-20, 50-30)=(20, -10, 20)$. Hence
+$$AB=\sqrt{20^2+(-10)^2+20^2}=\sqrt{900}=30\ (\text{m}).$$
+
+So the red drones are $30$ m apart.
+
+b) $M$ is the midpoint of $AB$, so
+$$M\left(\frac{10+30}{2}, \frac{20+10}{2}, \frac{30+50}{2}\right),\quad\text{that is}\quad M(20, 15, 40).$$
+
+c) We have $\overrightarrow{AB}\cdot\vec{v}=20\cdot10+(-10)\cdot20+20\cdot0=0$.
+
+So the path of the yellow drone is perpendicular to the line $AB$. Seen from a distance, the three drones draw a letter T.
+:::
+
 :::warning Common mistakes
 - **Treating the scalar product as a vector.** **Incorrect** $(1, 2, 2)\cdot(2, -1, 2)=(2, -2, 4)$. **Why?** The scalar product is a number. **Correction** $2-2+4=4$.
 - **Forgetting the square root for a length.** Wrong: $|(1, 2, 2)|=1+4+4=9$. Right: $|(1, 2, 2)|=\sqrt9=3$.

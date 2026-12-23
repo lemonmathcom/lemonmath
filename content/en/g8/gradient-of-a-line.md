@@ -170,6 +170,28 @@ Suppose a road climbs $3$ m while moving $40$ m horizontally. Find its steepness
 So the steepness is $0.075$ ($7.5\%$), and after $100$ m horizontally the road has risen $7.5$ m.
 :::
 
+The gradient can even answer a question from a cat who likes sliding down roofs.
+
+:::example Which roof is steeper for the cat?
+The cross-sections of two roofs are drawn on the same axes (in metres). An's roof is part of the line $y=0.5x+3$ and Bình's roof is part of the line $y=0.8x+2.4$. Mướp the cat prefers the steeper roof.
+
+a) Which roof should Mướp choose?
+
+b) On that roof, how many metres does Mướp climb while moving $3$ m horizontally?
+
+**Solution.** a) The line $y=0.5x+3$ has gradient $0.5$ and the line $y=0.8x+2.4$ has gradient $0.8$.
+
+Both gradients are positive and $0.8>0.5$, so the second line makes a larger angle with the $x$-axis.
+
+So Mướp should choose Bình's roof.
+
+b) The gradient $0.8$ tells us that when $x$ increases by $1$, $y$ increases by $0.8$. When $x$ increases by $3$, $y$ increases by $0.8\cdot3=2.4$.
+
+So Mướp climbs $2.4$ m.
+
+**Remark.** The numbers $3$ and $2.4$ in the two formulas only tell us at what height each roof starts. They have no effect on how steep it is.
+:::
+
 :::warning Mistakes to watch out for
 - **Using the constant term as the gradient.** **Incorrect** the gradient of $y=3x-2$ is $-2$. **Why?** The gradient is the coefficient of $x$, while $-2$ is the $y$-coordinate where the line meets the $y$-axis. **Correction** The gradient of $y=3x-2$ is $3$.
 - **Reversing the order when finding the gradient.** **Incorrect** $a=\dfrac{y_2-y_1}{x_1-x_2}$. **Why?** The differences in numerator and denominator must use the points in the same order, otherwise the sign flips; for $A(1, 2)$, $B(3, 8)$ we would get $-3$ though the line rises. **Correction** $a=\dfrac{y_2-y_1}{x_2-x_1}$.

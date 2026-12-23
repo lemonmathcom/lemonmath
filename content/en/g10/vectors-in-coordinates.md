@@ -193,6 +193,29 @@ So $D(2, 4)$.
 **Check.** The diagonals must bisect each other: the midpoint of $AC$ is $(3, 3)$, and the midpoint of $BD$ is also $(3, 3)$.
 :::
 
+Coordinates and vectors can save a group of friends an argument about where to meet.
+
+:::example A fair meeting point
+On a map of the town (in km), An's house is at $A(1, 2)$, Bình's at $B(7, 4)$ and Chi's at $C(4, 9)$. An and Bình meet at the midpoint $M$ of $AB$ and then cycle together straight to Chi's house.
+
+a) Find the coordinates of $M$. How far does each of them travel to the meeting point (to 1 decimal place)?
+
+b) Find the coordinates of $\overrightarrow{MC}$. In which direction must they go from the meeting point, and how far?
+
+**Solution.** a) The midpoint $M$ of $AB$ has coordinates
+$$x_M=\frac{1+7}{2}=4,\qquad y_M=\frac{2+4}{2}=3.$$
+
+So $M(4, 3)$ and $\overrightarrow{AM}=(3, 1)$, which gives $AM=\sqrt{3^2+1^2}=\sqrt{10}\approx3.2$ (km). Since $M$ is the midpoint of $AB$, $BM=AM$.
+
+So each of them travels about $3.2$ km, and nobody is worse off.
+
+b) We have $\overrightarrow{MC}=(4-4, 9-3)=(0, 6)$.
+
+The first coordinate is $0$ and the second is positive, so $\overrightarrow{MC}$ points in the direction of the ray $Oy$. Its length is $6$.
+
+So from the meeting point they go straight in the direction of $Oy$ (north on the map) for $6$ km.
+:::
+
 :::warning Common mistakes
 - **Subtracting in the wrong order.** Wrong: for $A(1, 2)$, $B(4, 6)$, writing $\overrightarrow{AB}=(1-4,\ 2-6)=(-3, -4)$. That is $\overrightarrow{BA}$. Right: end minus start, $\overrightarrow{AB}=(3, 4)$.
 - **Adding coordinates instead of finding the length.** Wrong: $|(3, 4)|=3+4=7$. Right: $|(3, 4)|=\sqrt{9+16}=5$.
@@ -562,6 +585,11 @@ $\overrightarrow{AB}=(6, -8)$, so $AB=\sqrt{36+64}=\sqrt{100}=10$.
 Let $A(2, 1)$ and $B(6, 4)$. The line $AB$ meets the $y$-axis at the point $M$. Find the $y$-coordinate of $M$.
 ::key -0.5
 $M(0, t)$. We need $\overrightarrow{AM}=(-2,\ t-1)$ to be collinear with $\overrightarrow{AB}=(4, 3)$: $(-2)\cdot3-4(t-1)=0\iff 4t=-2\iff t=-0.5$.
+
+::sa VD
+On a map (in hundreds of metres), a drone delivering bubble tea takes off from the shop $A(1, 2)$ and moves by the vector $\vec{u}=(3, 4)$ every minute. After $3$ minutes it lands at Lan's house. How far is the house from the shop along the flight path, in hundreds of metres?
+::key 15
+The displacement after $3$ minutes is $3\vec{u}=(9, 12)$. Its length is $\sqrt{9^2+12^2}=\sqrt{225}=15$ (hundred metres), which is $1.5$ km.
 :::
 
 :::quiz Spot the mistake

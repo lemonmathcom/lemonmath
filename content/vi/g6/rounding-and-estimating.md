@@ -481,4 +481,9 @@ Chữ số ngay bên phải hàng phần trăm là $8\ge5$, nên $2{,}718\approx
 Làm tròn $198{,}6$ đến hàng chục và $4{,}97$ đến hàng đơn vị, rồi ước lượng thương $198{,}6:4{,}97$.
 ::key 40
 $198{,}6\approx200$ và $4{,}97\approx5$, nên $198{,}6:4{,}97\approx200:5=40$.
+
+::sa VD
+Hà cầm $160$ nghìn đồng đi siêu thị và chọn ba món giá $48{,}5$ nghìn, $31{,}2$ nghìn, $69{,}8$ nghìn đồng. Trước khi ra quầy, Hà làm tròn từng giá đến hàng chục rồi cộng nhẩm. Hà nhẩm được tổng khoảng bao nhiêu nghìn đồng?
+::key 150
+Làm tròn đến hàng chục: $48{,}5\approx50$; $31{,}2\approx30$; $69{,}8\approx70$. Tổng khoảng $50+30+70=150$ (nghìn đồng). Tổng đúng là $149{,}5$ nghìn đồng, nên Hà đủ tiền.
 :::

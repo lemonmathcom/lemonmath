@@ -224,6 +224,28 @@ So there are $10$ lines in all.
 *Look back.* Try this method with four points: $\dfrac{4\cdot3}{2}=6$, which agrees with Example 2. In general, with $n$ points, no three of which are collinear, there are $\dfrac{n(n-1)}{2}$ lines.
 :::
 
+A familiar puzzle can be solved just by thinking about where two lines cross.
+
+:::example Five trees, two rows of three
+Grandpa gives Bi a puzzle: "I have $5$ guava saplings. Plant them in $2$ straight rows with $3$ trees in each row."
+
+a) How should Bi plant them?
+
+b) With $6$ trees, can you make $3$ straight rows of $3$ trees?
+
+**Solution.** a) Two rows of $3$ trees would need $3+3=6$ trees, but there are only $5$. So exactly one tree must belong to both rows.
+
+Think of each row as a line. Two lines that cross have exactly one common point $O$. Bi plants one tree at $O$, then $2$ more trees on each line.
+
+The number of trees used is $1+2+2=5$. So Bi can do what Grandpa asked.
+
+b) Three rows of $3$ trees need $3\cdot3=9$ places, which is $9-6=3$ more than the number of trees. So we look for a way in which $3$ trees each belong to two rows.
+
+Take three points $A$, $B$, $C$ that are not in a straight line and plant a tree at each. Each of these trees lies on two of the three lines $AB$, $BC$, $CA$. On each line, plant one more tree between the two that are already there.
+
+The number of trees used is $3+3=6$. So it can be done, and the garden has the shape of a triangle.
+:::
+
 :::warning Common mistakes
 - **Not writing the endpoint first in the name of a ray.** **Incorrect** calling the ray from $O$ towards $x$ "ray $xO$". **Why?** a ray's name always begins with its endpoint. **Correction** Ray $Ox$.
 - **Thinking any two rays with the same endpoint are opposite.** **Incorrect** $B$ lies between $A$ and $C$, so $AB$ and $AC$ are opposite rays. **Why?** $AB$ and $AC$ share an endpoint but go the same way, so they coincide. **Correction** The opposite rays are $BA$ and $BC$.

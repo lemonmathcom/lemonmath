@@ -559,4 +559,9 @@ The midpoints are $1$, $3$, $5$ and $\bar x=3$. $s^2=\dfrac{3\cdot4+4\cdot0+3\cd
 Given $P(B)=0.4$, $P(A\mid B)=0.5$ and $P(A\mid\overline B)=0.25$, find $P(B\mid A)$ (to 2 decimal places).
 ::key 0.57
 $P(A)=0.4\cdot0.5+0.6\cdot0.25=0.35$, so $P(B\mid A)=\dfrac{0.2}{0.35}\approx0.571$, which rounds to $0.57$.
+
+::sa VD
+An has a cat, Mướp, and a dog, Vàng. Whenever nobody is home, one of them gets into mischief: $70\%$ of the time it is Mướp and $30\%$ of the time it is Vàng. Mischief by Mướp breaks something $40\%$ of the time, mischief by Vàng only $10\%$ of the time. Today An comes home to a broken vase. Find the probability that Mướp did it (give your answer to 1 decimal place).
+::key 0.9
+By Bayes' theorem the probability is $\dfrac{0.7\cdot0.4}{0.7\cdot0.4+0.3\cdot0.1}=\dfrac{0.28}{0.31}\approx0.9$. Mướp is the main suspect, but the case is not proved beyond doubt.
 :::

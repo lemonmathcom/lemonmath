@@ -528,4 +528,9 @@ $AB=\sqrt{4+16+16}=6$, so $R=3$. A common slip is to take $R=AB=6$.
 The plane $z=1$ cuts the sphere $(x-1)^2+(y+2)^2+(z-4)^2=25$ in a circle. Find the area of the disc bounded by that circle (to 1 decimal place).
 ::key 50.3
 $h=|1-4|=3$, $r=\sqrt{25-9}=4$, and the area is $16\pi\approx50.27$, which rounds to $50.3$.
+
+::sa TH
+A football of radius $11$ cm rolls into the corner of a room and stops when it touches the floor and both walls. Take the corner as the origin $O$ and these three surfaces as the coordinate planes. How far is the centre of the ball from the corner, in centimetres (give your answer to 1 decimal place)?
+::key 19.1
+The ball touches all three coordinate planes, so its centre is $I(11, 11, 11)$. The distance from $I$ to the corner is $OI=\sqrt{11^2+11^2+11^2}=11\sqrt3\approx19.1$ (cm).
 :::

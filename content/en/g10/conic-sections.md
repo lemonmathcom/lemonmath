@@ -196,6 +196,31 @@ So the receiver is $0.5$ m from the bottom of the dish.
 
 :::
 
+The ellipse has a curious property: a whisper at one focus can be heard clearly at the other.
+
+:::example The whispering room
+The walls of an exhibition room curve in the shape of an ellipse $20$ m long and $16$ m wide. Sound that starts at one focus and bounces off the wall always passes through the other focus.
+
+a) Nam wants to whisper to Hà. How far apart must they stand, in metres?
+
+b) The whisper bounces off many different points of the wall. Why does all of it reach Hà at the same moment?
+
+**Solution.** a) Choose axes so that the ellipse has the standard equation $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ with $a>b>0$.
+
+We have $2a=20$ and $2b=16$, so $a=10$ and $b=8$. Hence
+$$c=\sqrt{a^2-b^2}=\sqrt{100-64}=6.$$
+
+They stand at the two foci, so the distance between them is $F_1F_2=2c=12$ (m).
+
+So they must stand $12$ m apart.
+
+b) Suppose the sound bounces off the wall at a point $M$. The distance it travels is $MF_1+MF_2$.
+
+Since $M$ lies on the ellipse, $MF_1+MF_2=2a=20$ (m) wherever $M$ is.
+
+So every echo travels $20$ m and they all arrive together. That is why Hà hears clearly, while someone in the middle of the room may hear nothing.
+:::
+
 :::warning Common mistakes
 The three conics have formulas that look alike, so they are easy to mix up. Each time, ask yourself: is this an ellipse, a hyperbola or a parabola, and which relation goes with it?
 

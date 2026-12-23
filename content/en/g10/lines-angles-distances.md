@@ -558,6 +558,11 @@ Divide the second equation by $2$: $3x+4y+7.5=0$. Then $d=\dfrac{|-5-7.5|}{\sqrt
 Triangle $ABC$ has $A(1, 2)$, $B(4, -2)$, $C(5, 3)$. Find the area of triangle $ABC$.
 ::key 9.5
 $\overrightarrow{AB}=(3, -4)$, so $AB=5$ and the line $AB$ has normal vector $(4, 3)$: $4x+3y-10=0$. The distance from $C$ to $AB$ is $\dfrac{|20+9-10|}{5}=\dfrac{19}{5}$, so $S=\dfrac12\cdot5\cdot\dfrac{19}{5}=9.5$.
+
+::sa VD
+On a plan of the living room (in metres), a robot vacuum cleaner runs along the line $3x+4y-12=0$. The cat is asleep at $M(5, 3)$. At its closest, how many metres is the robot from the cat?
+::key 3
+The shortest distance is the distance from $M$ to the line: $\dfrac{|3\cdot5+4\cdot3-12|}{\sqrt{3^2+4^2}}=\dfrac{15}{5}=3$ (m). The cat can go on sleeping.
 :::
 
 :::quiz Spot the mistake

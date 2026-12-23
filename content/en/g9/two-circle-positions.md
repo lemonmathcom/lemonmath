@@ -387,4 +387,9 @@ Touching internally gives $10-r=3.5$, so $r=6.5$ cm.
 The circles $(O, 8\text{ cm})$ and $(O', 2\text{ cm})$ touch externally. A common tangent touches the two circles at $B$ and $C$ and does not pass through the point where the circles touch. Find $BC$ (in cm).
 ::key 8
 $OO'=10$ cm and $OK=8-2=6$ cm, so $BC=\sqrt{10^2-6^2}=8$ cm.
+
+::sa VD
+On a rectangular tray Mum places two round plates of radius $12$ cm and $9$ cm so that they touch each other externally. Their centres lie on a line parallel to the long side of the tray. What is the shortest length of tray that holds both plates completely, in centimetres?
+::key 42
+The plates touch externally, so the distance between the centres is $12+9=21$ (cm). Adding one radius at each end, the tray must be at least $12+21+9=42$ (cm) long.
 :::

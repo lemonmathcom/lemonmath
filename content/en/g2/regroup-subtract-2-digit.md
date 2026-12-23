@@ -32,6 +32,12 @@ Trade one ten. Ones · $11-5=6$. Tens · $4-1-1=2$. $41-15=26$.
 Trade one ten. Ones · $13-8=5$. Tens · $6-2-1=3$. $63-28=35$.
 :::
 
+## Try together 3
+
+:::example A flock has $52$ ducks. $27$ ducks have left the pond. How many are still in it?
+Leaving means taking away. Work out $52-27$. Trade one ten. Ones · $12-7=5$. Tens · $5-2-1=2$. There are $25$ ducks still in the pond.
+:::
+
 ## Your turn
 
 :::exercise

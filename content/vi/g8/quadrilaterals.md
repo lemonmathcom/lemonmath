@@ -502,4 +502,9 @@ $\widehat{D}=360^\circ-(85^\circ+95^\circ+100^\circ)=360^\circ-280^\circ=80^\cir
 Bốn góc của một tứ giác tỉ lệ với $1:3:4:4$. Tính góc nhỏ nhất (độ).
 ::key 30
 Tổng các phần là $12$ nên mỗi phần là $30^\circ$, và góc nhỏ nhất là $1\cdot30^\circ=30^\circ$.
+
+::sa TH
+Minh cắt giấy làm diều hình tứ giác. Góc ở đầu diều bằng $80^\circ$, hai góc hai bên cánh bằng nhau và cùng bằng $110^\circ$. Góc ở đuôi diều, chỗ buộc dải ruy băng, bằng bao nhiêu độ?
+::key 60
+Tổng bốn góc của tứ giác bằng $360^\circ$. Góc ở đuôi diều là $360^\circ-80^\circ-2\cdot110^\circ=60^\circ$.
 :::

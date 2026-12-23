@@ -409,4 +409,9 @@ Lăng trụ đáy $n$-giác có $3n$ cạnh, với $n=8$ là $24$.
 Ba mặt phẳng song song chắn trên cát tuyến $d$ các đoạn $AB=4$, $AC=10$ và trên cát tuyến $d'$ đoạn $A'B'=6$. Tính $A'C'$.
 ::key 15
 $\dfrac{AB}{AC}=\dfrac{A'B'}{A'C'}$ nên $A'C'=\dfrac{6\cdot10}{4}=15$.
+
+::sa VD
+Chiếc bánh sinh nhật có ba lát bánh phẳng, mỏng và song song với nhau. Ở giữa là lớp kem dày $2$ cm và lớp mứt dày $3$ cm. Tí cắm chiếc nến nghiêng xuyên qua cả hai lớp. Đoạn nến nằm trong lớp kem dài $2{,}4$ cm. Đoạn nến nằm trong lớp mứt dài bao nhiêu xăng-ti-mét?
+::key 3,6
+Ba mặt phẳng song song chắn trên hai cát tuyến (đường thẳng đứng và cây nến) những đoạn tỉ lệ. Gọi đoạn cần tìm là $x$, ta có $\dfrac{x}{2{,}4}=\dfrac{3}{2}$, nên $x=3{,}6$ (cm).
 :::

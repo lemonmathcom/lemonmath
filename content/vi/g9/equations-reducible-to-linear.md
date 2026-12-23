@@ -470,4 +470,9 @@ Hai nghiệm là $4$ và $-7$, tổng bằng $-3$.
 Giải phương trình $\dfrac{5}{x+2}=\dfrac{3}{x-2}$.
 ::key 8
 Điều kiện $x\neq\pm2$. $5(x-2)=3(x+2)\iff 2x=16\iff x=8$ (thoả mãn).
+
+::sa VD
+Hà đạp xe $9$ km về quê ngoại. Cũng trong khoảng thời gian ấy, bố đi xe máy được $24$ km. Xe máy đi nhanh hơn xe đạp $20$ km/h. Tốc độ của Hà là bao nhiêu ki-lô-mét trên giờ?
+::key 12
+Gọi tốc độ của Hà là $x$ (km/h, $x>0$). Hai người đi trong thời gian như nhau nên $\dfrac{9}{x}=\dfrac{24}{x+20}$. Suy ra $9x+180=24x$, do đó $x=12$ (thoả mãn điều kiện).
 :::

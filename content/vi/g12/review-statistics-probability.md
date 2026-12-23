@@ -559,4 +559,9 @@ Giá trị đại diện $1$, $3$, $5$ và $\bar x=3$. $s^2=\dfrac{3\cdot4+4\cdo
 Cho $P(B)=0{,}4$, $P(A\mid B)=0{,}5$ và $P(A\mid\overline B)=0{,}25$. Tính $P(B\mid A)$ (làm tròn kết quả đến hàng phần trăm).
 ::key 0,57
 $P(A)=0{,}4\cdot0{,}5+0{,}6\cdot0{,}25=0{,}35$, nên $P(B\mid A)=\dfrac{0{,}2}{0{,}35}\approx0{,}571$, làm tròn được $0{,}57$.
+
+::sa VD
+Nhà An có mèo Mướp và chó Vàng, cứ vắng chủ là một trong hai con bày trò. Trong các lần đó, $70\%$ là do Mướp, $30\%$ là do Vàng. Mướp bày trò thì $40\%$ số lần làm vỡ đồ, Vàng bày trò thì chỉ $10\%$ số lần làm vỡ đồ. Hôm nay An về nhà thấy lọ hoa vỡ. Tính xác suất thủ phạm là Mướp (làm tròn kết quả đến hàng phần mười).
+::key 0,9
+Theo công thức Bayes, xác suất cần tìm là $\dfrac{0{,}7\cdot0{,}4}{0{,}7\cdot0{,}4+0{,}3\cdot0{,}1}=\dfrac{0{,}28}{0{,}31}\approx0{,}9$. Mướp là nghi phạm số một, nhưng vẫn chưa thể kết tội chắc chắn.
 :::

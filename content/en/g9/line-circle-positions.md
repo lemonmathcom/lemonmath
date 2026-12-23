@@ -125,6 +125,32 @@ Since $MO$ bisects $\angle AMB$, we get $\angle AMB=60^\circ$. The triangle $MAB
 So $MA=AB=5\sqrt3\approx8.66$ cm and $\angle AMB=60^\circ$.
 :::
 
+The three positions of a line and a circle are easy to see on a lawn that is being watered.
+
+:::example Which path for a cat that hates water?
+A sprinkler at point $O$ wets a circle of radius $3$ m. Three straight paths $a$, $b$, $c$ are $2$ m, $3$ m and $4.5$ m from the sprinkler. Mướp the cat wants to walk the whole length of a path without getting wet.
+
+a) Describe the position of each path relative to the circle with centre $O$ and radius $3$ m. Which path should Mướp choose?
+
+b) If Mướp is in a hurry and takes path $a$ by mistake, on how many metres does he get wet (to 2 decimal places)?
+
+**Solution.** a) Let $d$ be the distance from $O$ to the path; the radius is $R=3$ m.
+
+- Path $a$: $d=2<3$, so $a$ cuts the circle at two points.
+- Path $b$: $d=3=R$, so $b$ touches the circle.
+- Path $c$: $d=4.5>3$, so $c$ and the circle do not meet.
+
+So Mướp should choose path $c$. Path $b$ still touches the edge of the water at exactly one point.
+
+b) Let $A$ and $B$ be the points where path $a$ meets the circle and $H$ the foot of the perpendicular from $O$ to $a$. Then $H$ is the midpoint of $AB$.
+
+In triangle $OHA$, right-angled at $H$, we have $HA=\sqrt{OA^2-OH^2}=\sqrt{3^2-2^2}=\sqrt5$ (m).
+
+Hence $AB=2\sqrt5\approx4.47$ (m).
+
+So Mướp gets wet on about $4.47$ m of the path.
+:::
+
 :::warning Common mistakes
 - **Measuring $d$ to any point of the line.** **Incorrect** "$M$ is on $a$ and $OM=7>5$, so $a$ does not meet $(O, 5)$". **Why?** $d=OH$ with $OH\perp a$, which is shorter than $OM$. **Correction** Compute $OH$.
 - **Calling a line a tangent too soon.** **Incorrect** "$a\perp OA$, so $a$ is a tangent". **Why?** $A$ must also lie on the circle. **Correction** Check both conditions.
@@ -396,4 +422,9 @@ Half the chord is $3$ cm, so $R=\sqrt{4^2+3^2}=5$ cm.
 The two tangents $MA$, $MB$ to the circle $(O)$ have $MA=7.5$ cm. The tangent at a point $C$ on the minor arc $AB$ meets $MA$ and $MB$ at $D$ and $E$. Find the perimeter (in cm) of the triangle $MDE$.
 ::key 15
 $DC=DA$ and $EC=EB$, so the perimeter is $MA+MB=15$ cm.
+
+::sa VD
+The school's Wi-Fi router covers a circle of radius $20$ m. The straight corridor outside Nam's classroom is $12$ m from the router. How long is the part of the corridor with Wi-Fi, in metres?
+::key 32
+Since $12<20$, the corridor cuts the circle at two points. Half of the covered part is $\sqrt{20^2-12^2}=16$ (m), so the whole part is $2\cdot16=32$ (m) long.
 :::

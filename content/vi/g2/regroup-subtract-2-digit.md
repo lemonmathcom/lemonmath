@@ -32,6 +32,12 @@ Em đếm lại các gói nhé. Sau khi mở một gói, em còn $2$ chục. B�
 Đổi một chục. Đơn vị · $13-8=5$. Chục · $6-2-1=3$. $63-28=35$.
 :::
 
+## Cùng làm 3
+
+:::example Đàn vịt có $52$ con. $27$ con đã lên bờ. Còn mấy con dưới ao?
+Lên bờ thì bớt đi. Em tính $52-27$. Đổi một chục. Đơn vị · $12-7=5$. Chục · $5-2-1=2$. Còn $25$ con vịt dưới ao.
+:::
+
 ## Em thử làm
 
 :::exercise

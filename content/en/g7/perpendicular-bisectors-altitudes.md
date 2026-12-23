@@ -437,4 +437,9 @@ $\angle BHC=180^\circ-\angle A=180^\circ-64^\circ=116^\circ$.
 Triangle $ABC$ is isosceles at $A$ with $AB=AC=5$ cm and $BC=6$ cm. How far is the circumcentre $O$ from each vertex, in centimetres (give your answer to 1 decimal place)?
 ::key 3.1
 $AM=\sqrt{25-9}=4$. Let $OA=R$, $OM=4-R$, so $R^2=(4-R)^2+9$, which gives $8R=25$ and $R=3.125\approx3.1$ (cm).
+
+::sa TH
+Nam, Hà and Việt sit at the three vertices of a triangle on the grass. So that everyone hears the music equally well, they place the speaker where the three perpendicular bisectors of the sides meet. The speaker is $3.5$ m from Nam. How many metres is it from Hà?
+::key 3.5
+The point where the perpendicular bisectors meet is the same distance from all three vertices. So the speaker is also $3.5$ m from Hà.
 :::

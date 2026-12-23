@@ -471,4 +471,9 @@ The distance is the altitude to the hypotenuse of the right triangle with legs $
 The tetrahedron $OABC$ has $OA$, $OB$, $OC$ mutually perpendicular and all equal to $6$. Find the distance from $O$ to $(ABC)$, to the nearest tenth.
 ::key 3.5
 $d=\dfrac{6}{\sqrt3}=2\sqrt3\approx3.5$.
+
+::sa VD
+Little Na's balloon floats up and gets stuck at the centre of the ceiling. The room is a cuboid with a floor $5$ m long and $4$ m wide, and it is $3$ m high. Find the distance, in metres, from the balloon to one of the $5$ m edges of the floor (give your answer to 2 decimal places).
+::key 3.61
+The projection of the balloon on the floor is the centre of the floor, which is $4\div2=2$ (m) from the $5$ m edge. By the theorem of three perpendiculars the distance is $\sqrt{3^2+2^2}=\sqrt{13}\approx3.61$ (m).
 :::

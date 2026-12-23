@@ -490,4 +490,9 @@ $\bar{x}=\dfrac{3\cdot2.5+7\cdot7.5}{10}=\dfrac{60}{10}=6$.
 The table of size $40$: $[0, 10)$: $5$; $[10, 20)$: $10$; $[20, 30)$: $15$; $[30, 40)$: $10$. What is the upper quartile $Q_3$?
 ::key 30
 $\dfrac{3n}{4}=30$; the cumulative frequencies are $5, 15, 30, 40$, so the class is $[20, 30)$ ($C_2=15$, $m_3=15$): $Q_3=20+\dfrac{30-15}{15}\cdot10=30$.
+
+::sa TH
+One morning Bình records the queuing times (minutes) of $20$ customers at the bánh mì stall by the school gate. The class $[0, 4)$ has $6$ customers, $[4, 8)$ has $10$ and $[8, 12)$ has $4$. Estimate the mean waiting time per customer (in minutes).
+::key 5.6
+The class midpoints are $2$, $6$ and $10$. The mean is $\dfrac{6\cdot2+10\cdot6+4\cdot10}{20}=\dfrac{112}{20}=5.6$ (minutes).
 :::

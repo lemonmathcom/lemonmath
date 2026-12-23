@@ -563,4 +563,9 @@ We need $1.08^t\ge3$, that is $t\ge\dfrac{\ln3}{\ln1.08}\approx14.3$, so $t=15$.
 What is the solution of the equation $5^{2x-1}=40$ (to one decimal place)?
 ::key 1.6
 $2x-1=\log_540\approx2.292$, so $x\approx\dfrac{3.292}{2}\approx1.6$.
+
+::sa VD
+Mum makes a cup of hot cocoa. After $t$ minutes its temperature is $T(t)=25+60\cdot0.9^t$ (°C). Hà can only drink it once it has cooled to $40$ °C. How many minutes must she wait (give your answer to 1 decimal place)?
+::key 13.2
+We have $25+60\cdot0.9^t=40\iff0.9^t=\dfrac{15}{60}=0.25$. Hence $t=\log_{0.9}0.25\approx13.2$ (minutes).
 :::

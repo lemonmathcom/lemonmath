@@ -1,0 +1,91 @@
+# Việc giao Gemini: id | cần (C = câu cuối bài kiểm tra, V = ví dụ) | bối cảnh câu | bối cảnh ví dụ | phạm vi toán
+g1/add-1-digit-to-2-digit | CV | chim sẻ đậu trên dây điện, vài con nữa bay đến | nhãn dán khủng long của Bi, được bạn tặng thêm | số có hai chữ số cộng số có một chữ số; không nhớ; kết quả dưới 100
+g1/add-2-digit-numbers | CV | hai lớp đi xem xiếc, cộng số bạn | hai anh em nhặt vỏ ốc trên bãi biển | cộng hai số có hai chữ số; không nhớ; kết quả dưới 100
+g1/addition-subtraction-facts-to-10 | CV | bóng bay sinh nhật bị nổ mất mấy quả | mèo con ngủ trong giỏ, vài con chui ra chơi | cộng, trừ trong phạm vi 10
+g1/addition-within-10 | V |  | hai chiếc bánh kem, đếm nến trên cả hai chiếc | cộng trong phạm vi 10
+g1/comparing-two-digit-numbers | CV | hai bạn thi nhảy dây; đáp số là số lần nhảy của bạn nhảy nhiều hơn | hai chú ốc sên thi bò, so quãng đường tính bằng xăng-ti-mét | so sánh hai số có hai chữ số
+g1/g1-comparing-numbers | CV | ba đĩa bánh quy; đáp số là số bánh ở đĩa nhiều nhất | hai chú thỏ ăn cà rốt, ai ăn nhiều hơn | số từ 0 đến 10
+g1/hundred-square | CV | quân cờ đang ở một ô trên bảng 100, tiến thêm 10 ô hoặc 1 ô | tìm ghế của mình trong rạp xiếc theo số ghế | bảng các số từ 1 đến 100; thêm hoặc bớt 1, 10
+g1/number-bonds | C | kẹo để trong hai túi áo, biết một túi, tìm túi kia |  | tách và gộp số trong phạm vi 10
+g1/numbers-0-to-5 | C | năm chú vịt, mấy chú đã xuống ao, đếm số vịt còn trên bờ |  | các số 0 đến 5
+g1/numbers-6-to-10 | C | đếm nến trên bánh sinh nhật, thêm một cây nến |  | các số 6 đến 10
+g1/squares-circles-triangles-rectangles | C | chú rô-bốt ghép từ các miếng hình; tả bằng lời từng bộ phận, hỏi có mấy hình tròn (hoặc hình vuông) |  | nhận ra bốn hình phẳng; phải tả đủ bằng lời vì không có hình vẽ
+g1/subtract-1-digit-from-2-digit | CV | đàn vịt trên ao, mấy con lên bờ | hộp bánh quy, cả nhà ăn mấy chiếc | số có hai chữ số trừ số có một chữ số; không nhớ
+g1/subtract-2-digit-numbers | CV | xe buýt có khách xuống bến | cuốn truyện tranh, còn mấy trang chưa đọc | trừ hai số có hai chữ số; không nhớ
+g1/subtraction-within-10 | CV | chú khỉ ăn chuối | tất phơi trên dây bị gió thổi bay mấy chiếc | trừ trong phạm vi 10
+g1/two-digit-numbers | CV | hoa bó thành bó một chục và mấy bông lẻ | trứng xếp hộp một chục và mấy quả lẻ | chục và đơn vị trong số có hai chữ số
+g2/add-within-1000-no-regrouping | CV | hai suất chiếu phim hoạt hình, cộng số khán giả | hai bạn gom nắp chai để ghép tranh | cộng trong phạm vi 1000; nhớ nhiều nhất một lượt
+g2/adding-on-taking-away-problems | C | trò chơi ném vòng, bạn này được nhiều điểm hơn bạn kia |  | bài toán thêm, bớt, nhiều hơn, ít hơn; trong phạm vi 20
+g2/addition-crossing-10 | CV | hai túi hạt dẻ của chú sóc | hai hàng nến trên bánh sinh nhật của bà | cộng qua 10, trong phạm vi 20
+g2/addition-facts-crossing-10 | CV | số bàn thắng của đội lớp em trong hai trận | đom đóm bay trong vườn, thêm mấy con | cộng qua 10, trong phạm vi 20
+g2/comparing-multiples-of-10-100 | CV | hai bộ xếp hình, đáp số là số mảnh của bộ nhiều mảnh hơn | hai toà nhà đồ chơi xếp từ các khối gỗ | số tròn chục, tròn trăm
+g2/comparing-three-digit-numbers | CV | ba bạn chơi trò chơi điện tử, tìm điểm cao nhất | hai con đường đến nhà bà, so số bước chân | so sánh số có ba chữ số
+g2/decimetres-metres-kilometres | C | chiếc khăn len bà đan cho hươu cao cổ, đổi mét ra đề-xi-mét |  | đổi m, dm, cm đơn giản
+g2/division-facts-for-2 | CV | giày dép xếp thành đôi trước cửa lớp | chia đều dâu tây vào 5 chiếc bát | bảng chia 2 và bảng chia 5
+g2/how-many-more-or-fewer | C | hai đội thổi bong bóng xà phòng, đội này hơn đội kia mấy quả |  | hơn, kém bao nhiêu; trong phạm vi 20
+g2/intro-to-division | C | xếp bánh trung thu vào hộp, mỗi hộp mấy chiếc |  | chia hết, trong phạm vi 20
+g2/intro-to-multiplication | CV | bánh xe của mấy chiếc xe ba bánh | bông hoa giấy, mỗi bông 5 cánh | phép nhân là tổng các số hạng bằng nhau; kết quả không quá 30
+g2/multiples-of-10-and-100 | CV | nhãn vở bán theo tập một chục | que kem bán theo hộp một trăm | số tròn chục, tròn trăm trong phạm vi 1000
+g2/number-line-before-after | CV | chú ếch nhảy trên tia số | thang máy đi lên mấy tầng | tia số, số liền trước, số liền sau, số hạng, tổng; trong phạm vi 100
+g2/ones-tens-hundreds-thousands | CV | thùng bút có các hộp 100 chiếc | hoa hồng bó thành bó một chục | 10 đơn vị là 1 chục, 10 chục là 1 trăm, 10 trăm là 1 nghìn
+g2/partitioning-hundreds-tens-ones | CV | đổi điểm thưởng bằng thẻ 100, thẻ 10, thẻ 1 | kho báu cướp biển: hòm 100 đồng vàng, túi 10 đồng, mấy đồng lẻ | viết số có ba chữ số thành tổng các trăm, chục, đơn vị
+g2/points-lines-curves | CV | dải ruy băng thẳng bị mèo cắn mất một đoạn | dây phơi căng thẳng và đường bay lượn của chú ong: đâu là đoạn thẳng, đâu là đường cong | điểm, đoạn thẳng, đường thẳng, đường cong; số đo trong phạm vi 100
+g2/regroup-add-1-digit | CV | tàu lượn trẻ em có khách, thêm mấy khách nữa | đàn kiến tha hạt gạo về tổ | số có hai chữ số cộng số có một chữ số; có nhớ; trong phạm vi 100
+g2/regroup-add-2-digit | CV | hai buổi bán nước chanh gây quỹ, cộng số cốc | hai bạn nối hàng quân cờ đô-mi-nô | cộng có nhớ trong phạm vi 100
+g2/regroup-subtract-1-digit | CV | ngôi sao dạ quang dán trên trần, rơi mất mấy ngôi | hộp bánh gấu, em mời bạn mấy chiếc | số có hai chữ số trừ số có một chữ số; có nhớ
+g2/regroup-subtract-2-digit | C | vé tàu điện ở công viên, đã bán một số vé |  | trừ có nhớ trong phạm vi 100
+g2/subtract-within-1000-no-regrouping | CV | bộ xếp hình 500 mảnh hoặc hơn, đã ghép một phần | cuốn sách dày, còn mấy trang chưa đọc | trừ trong phạm vi 1000; nhớ nhiều nhất hai lượt
+g2/subtraction-crossing-10 | CV | đàn gà con, mấy con chui dưới cánh gà mẹ | cây ổi, chim ăn mất mấy quả | trừ qua 10, trong phạm vi 20
+g2/three-digit-numbers | CV | tìm số nhà của bạn mới theo gợi ý về hàng trăm, chục, đơn vị | vé gửi xe có ba chữ số | đọc, viết, cấu tạo số có ba chữ số
+g2/two-times-table | CV | mấy đôi đũa có bao nhiêu chiếc đũa | mấy bàn tay vẫy chào có bao nhiêu ngón tay | bảng nhân 2 và bảng nhân 5
+g2/vietnamese-money | C | mua bóng bay ở công viên, trả tiền và nhận lại tiền thừa |  | các tờ 1 000 đến 20 000 đồng; hỏi "bao nhiêu nghìn đồng" để đáp số ngắn
+g3/addition-within-100000 | C | số bước chân đi trong hai ngày của bà, hỏi ngày này hơn ngày kia bao nhiêu bước |  | cộng, trừ trong phạm vi 100 000; đáp số không quá 4 chữ số
+g3/area-square-centimetres | CV | nhãn vở tự vẽ hình chữ nhật | tấm bưu thiếp tự làm, chừa một ô vuông để dán ảnh | diện tích hình chữ nhật, hình vuông theo xăng-ti-mét vuông
+g3/circle-centre-radius-diameter | CV | chiếc pi-da tròn đặt vừa khít hộp vuông | vòng lắc eo, sợi dây căng qua tâm vòng | tâm, bán kính, đường kính; không tính chu vi, diện tích
+g3/divide-4-digit-by-1-digit | C | chia hạt hướng dương vào các gói để trồng |  | chia số có bốn chữ số cho số có một chữ số
+g3/five-digit-numbers | C | bộ phim ngắn của lớp sắp đủ 10 000 hoặc 50 000 lượt xem, còn thiếu bao nhiêu lượt |  | số có năm chữ số; đáp số không quá 4 chữ số
+g3/four-digit-numbers | C | câu đố tìm năm xây ngôi trường theo gợi ý từng chữ số |  | số có bốn chữ số, trong phạm vi 10 000
+g3/g3-cubes-and-cuboids | C | làm khung đèn lồng hình lập phương bằng que tre, mỗi cạnh một que |  | đỉnh, mặt, cạnh của khối lập phương và khối hộp chữ nhật
+g3/multiply-3-digit-by-1-digit | C | leo tháp có mấy trăm bậc thang, lên xuống mấy lượt |  | nhân, chia số có ba chữ số với số có một chữ số
+g3/numerical-expressions | C | mua vé các trò chơi ở hội chợ, viết một biểu thức có hai phép tính |  | thứ tự thực hiện phép tính, có hoặc không có dấu ngoặc
+g3/perimeter-of-shapes | C | chú chó chạy mấy vòng quanh sân hình chữ nhật hoặc hình vuông |  | chu vi hình tam giác, tứ giác, hình chữ nhật, hình vuông
+g3/roman-numerals | C | cuốn truyện ghi số chương bằng số La Mã, còn mấy chương nữa thì hết |  | số La Mã từ I đến XX; viết số La Mã bằng chữ thường, không đặt trong $...$
+g3/rounding-to-tens-hundreds | C | thi đoán số viên kẹo trong lọ, làm tròn số thật |  | làm tròn đến hàng chục, hàng trăm
+g3/eight-times-table | V |  | mỗi chiếc pi-da cắt 8 miếng, mấy chiếc có bao nhiêu miếng | bảng nhân 8, bảng chia 8
+g3/nine-times-table | V |  | mỗi bảng cờ ca-rô nhỏ có 9 ô, mấy bảng có bao nhiêu ô | bảng nhân 9, bảng chia 9
+g3/seven-times-table | V |  | bọ rùa bảy chấm, đếm số chấm của mấy con bọ rùa | bảng nhân 7, bảng chia 7
+g3/six-times-table | V |  | mỗi con kiến có 6 chân, đếm chân của mấy con kiến | bảng nhân 6, bảng chia 6
+g3/triangles-quadrilaterals-rectangles | V |  | làm khung ảnh từ bốn que kem, dùng ê ke kiểm tra góc | nhận biết hình tam giác, tứ giác, hình chữ nhật, hình vuông qua góc và cạnh
+g4/basic-property-of-fractions | C | hai bạn ăn hai thanh sô-cô-la giống nhau, bẻ thành số miếng khác nhau mà phần ăn bằng nhau |  | nhân hoặc chia cả tử số và mẫu số với cùng một số
+g4/commutative-associative-addition | C | cộng nhanh bốn món đồ mang đi dã ngoại bằng cách ghép cặp tròn trăm (đơn vị: nghìn đồng) |  | tính chất giao hoán, kết hợp của phép cộng; đáp số không quá 4 chữ số
+g4/commutative-associative-multiplication | C | xếp ghế xem xiếc: số khu, số hàng, số ghế, tính nhanh |  | tính chất giao hoán, kết hợp, phân phối của phép nhân; đáp số không quá 4 chữ số
+g4/expressions-with-letters | C | thuê thuyền thiên nga theo số giờ $a$, có phí áo phao |  | tính giá trị biểu thức chứa một hoặc hai, ba chữ
+g4/finding-the-mean | C | số lần tâng cầu của một bạn trong bốn lượt |  | số trung bình cộng; kết quả là số tự nhiên
+g4/fractions-and-division | C | chia đều mấy chiếc bánh cho các bạn, mỗi bạn được mấy phần chiếc bánh; hỏi tử số hoặc mẫu số |  | thương của hai số tự nhiên viết thành phân số
+g4/odd-and-even-numbers | C | chia đội theo số áo chẵn, lẻ |  | số chẵn, số lẻ
+g4/parallelograms-and-rhombuses | CV | cánh diều hình thoi, cần bao nhiêu dây viền | giá treo mũ kéo ra kéo vào gồm các hình thoi, vì sao các cạnh vẫn bằng nhau | cạnh song song, cạnh bằng nhau của hình bình hành, hình thoi; tổng độ dài các cạnh
+g4/review-numbers-to-100000 | CV | tìm mã tủ đồ ở bể bơi theo gợi ý từng chữ số (mã có 4 chữ số) | số khách thăm vườn thú trong hai ngày cuối tuần: so sánh, làm tròn | đọc, viết, so sánh, làm tròn số trong phạm vi 100 000
+g4/rounding-hundred-thousands | CV | bài hát có mấy triệu lượt nghe, báo viết "khoảng … trăm nghìn lượt"; hỏi số trăm nghìn để đáp số ngắn | tổng số khán giả đến sân cả mùa giải bóng đá | làm tròn đến hàng trăm nghìn
+g4/simplifying-fractions | CV | bánh cắt 24 miếng, đã ăn mấy miếng; viết phân số tối giản rồi hỏi tử số | ghép tranh 60 mảnh, đã ghép xong bao nhiêu phần bức tranh | rút gọn, quy đồng phân số
+g4/square-dm-m-mm | C | dán giấy một mặt bàn, đổi mét vuông ra đề-xi-mét vuông |  | $1$ m² $=100$ dm², $1$ dm² $=100$ cm², $1$ cm² $=100$ mm²
+g4/statistical-data-lists | C | số lần mèo đòi ăn mỗi ngày trong một tuần, viết thành dãy số liệu |  | dãy số liệu, số lần xuất hiện, số lớn nhất, số bé nhất
+g4/sum-and-difference-problems | C | hai chị em hái dâu tây, biết tổng và hiệu |  | tìm hai số khi biết tổng và hiệu
+g4/what-is-a-fraction | C | tấm thảm chia thành các ô bằng nhau, mấy ô màu xanh; hỏi tử số hoặc mẫu số |  | tử số, mẫu số, ý nghĩa của phân số
+g5/area-of-a-triangle | C | chiếc khăn quàng hoặc cánh buồm hình tam giác |  | diện tích hình tam giác, hình thang
+g5/circumference-area-circle | C | chú chuột chạy trong bánh xe quay, mỗi vòng dài bao nhiêu |  | lấy $\pi$ là $3{,}14$; đáp số viết được trong 4 kí tự
+g5/decimals-by-powers-of-ten | C | một chồng 100 (hoặc 1000) tờ giấy dày bao nhiêu |  | nhân, chia nhẩm số thập phân với 10; 100; 1000; 0,1; 0,01
+g5/dividing-decimals | C | rót đều nước ép vào các cốc |  | chia có số thập phân; chia hết; đáp số viết được trong 4 kí tự
+g5/g5-review-geometry-measures | C | bể cá hình hộp chữ nhật, đổ bao nhiêu lít nước |  | diện tích, thể tích, đổi đơn vị
+g5/g5-review-numbers-fractions | C | cuốn truyện 120 trang, mỗi ngày đọc một phần, còn lại mấy trang |  | bốn phép tính với phân số, tìm phân số của một số
+g5/introducing-decimals | C | thi nhảy xa ba bạn; đáp số là số đo xa nhất, hai chữ số phần thập phân |  | đọc, viết, so sánh số thập phân
+g5/ratios-and-percentages | C | số quả bóng ném vào rổ trên tổng số lần ném, tính tỉ số phần trăm |  | tỉ số, tỉ số phần trăm, tìm số phần trăm của một số
+g5/sum-and-ratio-problems | C | tuổi của bà và tuổi của chú mèo, biết tổng (hoặc hiệu) và tỉ số |  | tìm hai số khi biết tổng (hiệu) và tỉ số
+g5/surface-area-of-a-cube | CV | may vỏ con xúc xắc bông khổng lồ | đèn lồng giấy hình lập phương để hở mặt trên | diện tích xung quanh, toàn phần hình lập phương
+g5/surface-area-of-a-cuboid | CV | hộp bút tự làm bằng bìa, không nắp | ngôi nhà bìa cho chuột lang, để hở mặt đáy | diện tích xung quanh, toàn phần hình hộp chữ nhật
+g5/using-a-calculator | C | trung bình mỗi ngày em uống bao nhiêu lít nước trong một tuần, làm tròn |  | dùng máy tính cầm tay; ghi rõ làm tròn đến hàng nào
+g5/volume-of-a-cube | C | xếp viên đá lạnh hình lập phương cạnh 2 cm vào khay |  | thể tích hình lập phương
+g5/volume-of-a-shape | C | thả hòn đá cuội vào bình nước, nước dâng lên, tìm thể tích hòn đá |  | thể tích theo cm³, dm³; 1 lít là 1 dm³
+g5/mixed-numbers | V |  | công thức làm bánh: mấy cốc bột và mấy cốc sữa viết bằng hỗn số | hỗn số, cộng trừ hỗn số
+g5/review-fraction-operations | V |  | bình nước cam, sáng uống một phần, trưa uống một phần | bốn phép tính với phân số
+g5/review-geometry-measures | V |  | dây đèn nháy viền quanh tấm bảng tin của lớp | chu vi, diện tích, đơn vị đo
+g5/review-natural-number-operations | V |  | chuẩn bị liên hoan lớp: số hộp bánh, số chai nước, tổng số tiền | bốn phép tính với số tự nhiên

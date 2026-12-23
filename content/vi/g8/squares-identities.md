@@ -531,4 +531,9 @@ $51\cdot49=(50+1)(50-1)=50^2-1=2499$.
 Cho $a+b=7$ và $ab=12$. Tính $a^2+b^2$.
 ::key 25
 $a^2+b^2=(a+b)^2-2ab=49-24=25$.
+
+::sa VD
+Sàn nhà hát được lát gạch thành $103$ hàng, mỗi hàng $97$ viên. Minh nhìn một lát rồi nói ngay số viên gạch mà không cần máy tính. Hãy dùng hằng đẳng thức hiệu hai bình phương để tìm số viên gạch.
+::key 9991
+Ta có $103\cdot97=(100+3)(100-3)=100^2-3^2=10\,000-9=9991$ (viên).
 :::

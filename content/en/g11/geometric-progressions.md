@@ -500,4 +500,9 @@ $S_5=\dfrac{2\left(3^5-1\right)}{3-1}=3^5-1=242$.
 In the geometric progression $1, 2, 4, 8, \dots$, which term is the first to be greater than $1000$?
 ::key 11
 $u_n=2^{n-1}$; $2^9=512<1000<1024=2^{10}$, so $n-1=10$ and $n=11$.
+
+::sa TH
+On the first evening Linh reads $3$ pages of a detective novel. The story is so gripping that every evening she reads twice as many pages as the evening before. She finishes the book after $7$ evenings. How many pages does it have?
+::key 381
+The numbers of pages form a geometric sequence with $u_1=3$ and $q=2$. So $S_7=\dfrac{3(2^7-1)}{2-1}=3\cdot127=381$ pages.
 :::

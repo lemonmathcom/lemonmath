@@ -565,4 +565,9 @@ The vertical asymptote is $x=3$ and the horizontal asymptote is $y=2$, so $I(3, 
 Let $M$, $m$ be the maximum and minimum values of $y=x+\dfrac1x$ on $\left[\dfrac12, 3\right]$. Find $M+m$, to 1 decimal place.
 ::key 5.3
 $y'=1-\dfrac{1}{x^2}=0\iff x=1$. $y\left(\dfrac12\right)=2.5$, $y(1)=2$, $y(3)=\dfrac{10}{3}$. So $M+m=\dfrac{10}{3}+2=\dfrac{16}{3}\approx5.3$.
+
+::sa VD
+After a cup of tea, Bình's alertness $t$ hours later is modelled by $E(t)=\dfrac{20t}{t^2+4}$ ($t\ge0$, on a scale of $10$). How many hours before a test should he drink the tea so that he is most alert when it starts?
+::key 2
+We have $E'(t)=\dfrac{20(t^2+4)-20t\cdot2t}{(t^2+4)^2}=\dfrac{20(4-t^2)}{(t^2+4)^2}$. On $[0, +\infty)$, $E'(t)=0\iff t=2$, and $E'$ changes from positive to negative there. So $E(t)$ is greatest when $t=2$ (hours).
 :::

@@ -592,4 +592,9 @@ $\cos\dfrac{4\pi}3=-\dfrac12$, so $h=12+5=17$.
 Given $\tan\alpha=2$, find $\dfrac{3\sin\alpha-\cos\alpha}{\sin\alpha+2\cos\alpha}$ (to 2 decimal places if necessary).
 ::key 1.25
 Dividing the numerator and the denominator by $\cos\alpha$: $\dfrac{3\tan\alpha-1}{\tan\alpha+2}=\dfrac54=1.25$.
+
+::sa TH
+Minh and his friends watch a film that lasts $2$ hours $30$ minutes. Through what angle, in radians, does the hour hand of a clock sweep during the film (give your answer to 2 decimal places)?
+::key 1.31
+The hour hand sweeps $30^\circ$ each hour. In $2.5$ hours it sweeps $75^\circ=\dfrac{75\pi}{180}=\dfrac{5\pi}{12}\approx1.31$ (rad).
 :::

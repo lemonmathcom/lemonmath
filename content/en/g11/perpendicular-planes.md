@@ -232,6 +232,28 @@ So the angle between $(SBC)$ and $(ABCD)$ is about $41.4^\circ$.
 **Check.** The height is $SO=\sqrt{SM^2-OM^2}=\sqrt7$, and $SB^2=SO^2+OB^2=7+18=25$, which matches the lateral edge $5$.
 :::
 
+You open doors every day but may never have noticed: however far a door swings, it never leans towards the floor.
+
+:::example A door is always perpendicular to the floor
+A rectangular door $ABCD$ turns about its hinge edge $AB$, where $AB$ is perpendicular to the floor and $B$ is on the floor. The door is $BC=0.8$ m wide.
+
+a) Prove that in every position the plane of the door is perpendicular to the floor.
+
+b) When the door is closed, its lower edge lies along the segment $BC_0$. Mướp the cat wants to come in, so Lan opens the door until the dihedral angle between the door and the wall is $60^\circ$. What is the distance $CC_0$ then, in metres?
+
+**Solution.** a) As the door turns, the edge $AB$ stays still and always lies in the plane of the door.
+
+Since $AB$ is perpendicular to the floor, the plane of the door contains a line perpendicular to the floor.
+
+So in every position the plane of the door is perpendicular to the floor.
+
+b) The edge of the dihedral angle is $AB$. Since $AB$ is perpendicular to the floor, $AB\perp BC$ and $AB\perp BC_0$. Hence $\angle CBC_0$ is the plane angle of the dihedral angle, so $\angle CBC_0=60^\circ$.
+
+Triangle $CBC_0$ has $BC=BC_0=0.8$ m and an angle of $60^\circ$ between these sides, so it is equilateral.
+
+So $CC_0=0.8$ m, wide enough for Mướp.
+:::
+
 :::warning Common mistakes
 - **Taking any two lines.** **Incorrect** the angle between two planes equals the angle between any two lines, one in each plane. **Why?** Those lines may not be perpendicular to the line of intersection. **Correction** Take two lines that are both perpendicular to the line of intersection at one point.
 - **Forgetting to change an obtuse angle.** **Incorrect** the plane angle is $120^\circ$, so the angle between the planes is $120^\circ$. **Why?** The angle between two planes is never more than $90^\circ$. **Correction** $180^\circ-120^\circ=60^\circ$.

@@ -420,4 +420,9 @@ $25\times16=400$, with two decimal places in total, so the product is $4.00=4$.
 A square has side $0.3$ m. What is the area of the square in square metres?
 ::key 0.09
 $0.3\times0.3$: $3\times3=9$ and there are two decimal places in total, so the product is $0.09$ ($\text{m}^2$).
+
+::sa TH
+A snail crawls to the garden next door to visit a friend. It crawls $0.6$ m every hour and arrives after $2.5$ hours. How many metres has the snail crawled?
+::key 1.5
+The snail has crawled $0.6\times2.5=1.5$ (m).
 :::

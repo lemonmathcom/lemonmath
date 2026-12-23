@@ -454,4 +454,9 @@ Cạnh huyền $\sqrt{64+225}=17$ cm, nên $R=8{,}5$ cm.
 Một tam giác có diện tích $24$ cm² và chu vi $24$ cm. Tính bán kính (đơn vị: cm) đường tròn nội tiếp.
 ::key 2
 $S=\dfrac12r\cdot(\text{chu vi})$, nên $r=\dfrac{2\cdot24}{24}=2$ cm.
+
+::sa VD
+Chiếc khay gỗ có lòng khay là tam giác vuông với hai cạnh góc vuông $30$ cm và $40$ cm. Mẹ muốn đặt vào khay chiếc bánh tròn lớn nhất có thể. Bán kính của chiếc bánh đó bằng bao nhiêu xăng-ti-mét?
+::key 10
+Bánh lớn nhất ứng với đường tròn nội tiếp. Cạnh huyền dài $\sqrt{30^2+40^2}=50$ (cm), diện tích là $600$ cm², nửa chu vi là $60$ cm. Vậy $r=\dfrac{600}{60}=10$ (cm).
 :::

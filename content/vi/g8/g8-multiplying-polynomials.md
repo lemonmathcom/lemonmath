@@ -139,6 +139,23 @@ Vậy diện tích tăng thêm là $7x+30$ (m²), và bằng $100$ m² khi $x=10
 *Nhìn lại.* Kiểm tra bằng số: khi $x=10$, mảnh đất cũ có $10\cdot16=160$ m², mảnh đất mới có $20\cdot13=260$ m², hiệu là $100$ m², khớp với $7\cdot10+30$.
 :::
 
+Nhân đa thức còn giúp bạn hiểu một trò ảo thuật nhỏ. Bạn hãy lấy tờ lịch ra và làm thử cùng một người bạn.
+
+:::example Trò ảo thuật với tờ lịch
+Trên tờ lịch tháng có $7$ cột ứng với $7$ ngày trong tuần, bạn mời một người khoanh bốn ngày tạo thành ô vuông $2\times2$ bất kì. Chẳng hạn bốn ngày đó là $9$, $10$ ở hàng trên và $16$, $17$ ở hàng dưới. Người ấy nhân chéo hai cặp số rồi lấy tích lớn trừ tích nhỏ. Bạn không nhìn mà vẫn nói đúng kết quả là $7$. Hãy giải thích vì sao.
+
+**Lời giải.** Với bốn ngày trong ví dụ, ta có $10\cdot16-9\cdot17=160-153=7$.
+
+Bây giờ ta xét ô vuông bất kì. Gọi ngày ở góc trên bên trái là $x$ ($x$ là số tự nhiên khác $0$). Ngày bên cạnh là $x+1$. Hàng dưới cách hàng trên một tuần nên hai ngày ở hàng dưới là $x+7$ và $x+8$.
+
+Hai tích chéo là:
+$$\begin{aligned} (x+1)(x+7)&=x^2+7x+x+7=x^2+8x+7,\\ x(x+8)&=x^2+8x. \end{aligned}$$
+
+Hiệu của chúng là $(x^2+8x+7)-(x^2+8x)=7$, không còn chứa $x$.
+
+Vậy dù chọn bốn ngày nào, kết quả luôn bằng $7$.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Sai dấu khi nhân với số âm.** **Dòng sai** $-2x(x-3)=-2x^2-6x$. **Vì sao?** $(-2x)\cdot(-3)=+6x$. **Sửa lại** $-2x(x-3)=-2x^2+6x$.
 - **Chỉ nhân với một hạng tử.** **Dòng sai** $3x(x+2)=3x^2+2$. **Vì sao?** Phải nhân $3x$ với cả hai hạng tử. **Sửa lại** $3x(x+2)=3x^2+6x$.
@@ -471,4 +488,9 @@ $(3-1)(3+4)=2\cdot7=14$.
 Thực hiện phép chia $(12x^3y^2-6x^2y):(3xy)$ rồi tính giá trị của thương tại $x=2$, $y=1$.
 ::key 12
 Thương là $4x^2y-2x$. Tại $x=2$, $y=1$: $16-4=12$.
+
+::sa VD
+Mặt bàn ăn hình chữ nhật dài $(x+3)$ dm và rộng $x$ dm. Mẹ may khăn trải bàn sao cho khăn rủ xuống đều $1$ dm ở cả bốn phía. Khi $x=8$, diện tích khăn lớn hơn diện tích mặt bàn bao nhiêu đề-xi-mét vuông?
+::key 42
+Khăn dài $(x+5)$ dm và rộng $(x+2)$ dm. Phần lớn hơn là $(x+5)(x+2)-x(x+3)=x^2+7x+10-x^2-3x=4x+10$. Khi $x=8$, ta được $4\cdot8+10=42$ (dm²).
 :::

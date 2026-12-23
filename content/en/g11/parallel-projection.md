@@ -413,4 +413,9 @@ $h=\dfrac{9\cdot2}{1.5}=12$ m.
 Three collinear points $A$, $B$, $C$ satisfy $AB=3BC$. Their parallel projection has $A'B'=9$. Find $B'C'$.
 ::key 3
 $\dfrac{A'B'}{B'C'}=3$, so $B'C'=\dfrac93=3$.
+
+::sa TH
+A bird is sitting exactly halfway along a straight electric cable $AB$. The afternoon sun casts the shadow of the cable on flat ground, and the shadows of its two ends are $8$ m apart. How far is the bird's shadow from the shadow of $A$, in metres?
+::key 4
+Parallel projection (along the sun's rays) sends the midpoint of a segment to the midpoint of its image. The bird's shadow is $8\div2=4$ (m) from the shadow of $A$.
 :::

@@ -532,4 +532,9 @@ Chuyển vế: $x:\dfrac34=2$, nên $x=2\cdot\dfrac34=\dfrac32=1{,}5$.
 Tính $\left(\dfrac23-\dfrac12\right)\cdot12-\dfrac32$ và viết kết quả dưới dạng số thập phân.
 ::key 0,5
 Ngoặc: $\dfrac23-\dfrac12=\dfrac16$. Nhân: $\dfrac16\cdot12=2$. Trừ: $2-\dfrac32=\dfrac12=0{,}5$.
+
+::sa VD
+Bình nước của Hùng có $1{,}5$ lít. Buổi sáng Hùng uống $\dfrac{2}{5}$ lít, sau giờ đá bóng uống thêm $\dfrac{3}{4}$ lít. Trong bình còn bao nhiêu lít nước (viết dưới dạng số thập phân)?
+::key 0,35
+Lượng nước còn lại là $1{,}5-\dfrac{2}{5}-\dfrac{3}{4}=1{,}5-0{,}4-0{,}75=0{,}35$ (lít).
 :::

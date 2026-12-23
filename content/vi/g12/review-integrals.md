@@ -495,4 +495,9 @@ $v(t)\ge0$ trên $[0; 4]$, $s=\Big[t^3+t^2\Big]_0^4=64+16=80$.
 Tính $\displaystyle\int_0^1\left(e^x+1\right)dx$ (làm tròn kết quả đến hàng phần trăm).
 ::key 2,72
 $\Big[e^x+x\Big]_0^1=(e+1)-1=e\approx2{,}718$, làm tròn được $2{,}72$.
+
+::sa TH
+Cơn mưa rào chiều thứ Bảy kéo dài $6$ giờ, làm hỏng kế hoạch đi chơi của cả nhóm. Sau $t$ giờ kể từ lúc bắt đầu, mưa rơi với cường độ $r(t)=6t-t^2$ (mm/giờ). Tổng lượng mưa của cả cơn là bao nhiêu mi-li-mét?
+::key 36
+Tổng lượng mưa là $\displaystyle\int_0^6(6t-t^2)\,dt=\Big[3t^2-\frac{t^3}{3}\Big]_0^6=108-72=36$ (mm).
 :::

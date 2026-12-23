@@ -381,4 +381,9 @@ $7$ tens divided by $6$ is $1$ ten, with $1$ ten left over; bring down $8$ to ma
 Find the remainder of $53\div8$.
 ::key 5
 $8\times 6=48$ and $53-48=5$, so $53\div8=6$ (remainder $5$).
+
+::sa VD
+Class 3A has $30$ children who want to ride the swan boats on the lake. Each boat carries at most $4$ children. What is the smallest number of boats needed so that everyone gets a ride?
+::key 8
+We have $30\div4=7$ remainder $2$. With $7$ full boats, $2$ children still have no place. So $1$ more boat is needed, which makes $8$ boats altogether.
 :::

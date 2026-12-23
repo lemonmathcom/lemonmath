@@ -273,6 +273,26 @@ Do đó $\triangle OAC=\triangle OBC$ (c.c.c). Suy ra $\widehat{AOC}=\widehat{BO
 Vì $C$ nằm trong góc $xOy$ nên tia $OC$ nằm giữa hai tia $Ox$, $Oy$. Vậy $OC$ là tia phân giác của góc $xOy$.
 :::
 
+Không có thước thăng bằng, người thợ vẫn biết mặt sàn có nằm ngang hay không. Bí mật nằm ở trường hợp bằng nhau cạnh – cạnh – cạnh.
+
+:::example Kiểm tra sàn nhà bằng một sợi dây
+Bác thợ đóng một khung gỗ hình chữ A có hai chân $AB=AC$, rồi đánh dấu trung điểm $M$ của thanh ngang $BC$. Từ đỉnh $A$, bác thả một sợi dây buộc hòn đá. Dây đứng yên và đi qua đúng điểm $M$. Vì sao bác kết luận được thanh $BC$ nằm ngang?
+
+**Lời giải.** Xét hai tam giác $ABM$ và $ACM$, ta có:
+
+- $AB=AC$ (giả thiết);
+- $MB=MC$ ($M$ là trung điểm của $BC$);
+- $AM$ là cạnh chung.
+
+Do đó $\triangle ABM=\triangle ACM$ (c.c.c). Suy ra $\widehat{AMB}=\widehat{AMC}$ (hai góc tương ứng).
+
+Hai góc $AMB$ và $AMC$ kề bù nên $\widehat{AMB}+\widehat{AMC}=180^\circ$. Suy ra mỗi góc bằng $180^\circ:2=90^\circ$, tức là $AM\perp BC$.
+
+Sợi dây buộc đá luôn có phương thẳng đứng. Thanh $BC$ vuông góc với dây nên $BC$ nằm ngang.
+
+Vậy đặt khung lên sàn mà dây đi qua $M$ thì chỗ sàn đó phẳng ngang.
+:::
+
 :::warning Những lỗi hay gặp
 - **Viết sai thứ tự đỉnh.** **Dòng sai** có $AB=MN$, $BC=NP$ nhưng lại viết $\triangle ABC=\triangle NMP$. **Vì sao?** Viết như vậy là nói $A$ ứng với $N$, trong khi $A$ ứng với $M$. **Sửa lại** $\triangle ABC=\triangle MNP$.
 - **Cho rằng ba góc bằng nhau là đủ.** **Dòng sai** "Hai tam giác đều cùng có ba góc $60^\circ$ nên bằng nhau." **Vì sao?** Tam giác đều cạnh $3$ cm và tam giác đều cạnh $5$ cm có cùng ba góc nhưng không chồng khít. **Sửa lại** Phải có ba cặp *cạnh* bằng nhau (c.c.c).
@@ -570,4 +590,9 @@ $\widehat F=\widehat C=180^\circ-48^\circ-67^\circ=65^\circ$.
 Cho tứ giác $ABCD$ có $AB=AD$, $CB=CD$ và $\widehat{BAC}=32^\circ$, tia $AC$ nằm trong góc $BAD$. Tính số đo góc $BAD$ (đơn vị: độ).
 ::key 64
 $\triangle ABC=\triangle ADC$ (c.c.c) nên $\widehat{DAC}=\widehat{BAC}=32^\circ$, do đó $\widehat{BAD}=32^\circ+32^\circ=64^\circ$.
+
+::sa TH
+Con diều của Tí là tứ giác $ABCD$ có $AB=AD=40$ cm, $CB=CD=60$ cm, nan tre $AC$ làm sống diều. Tí đo được $\widehat{ABC}=115^\circ$ thì trời nổi gió nên chạy đi thả luôn. Góc $ADC$ chưa kịp đo bằng bao nhiêu độ?
+::key 115
+Xét hai tam giác $ABC$ và $ADC$ có $AB=AD$, $CB=CD$, cạnh $AC$ chung. Do đó $\triangle ABC=\triangle ADC$ (c.c.c), nên $\widehat{ADC}=\widehat{ABC}=115^\circ$.
 :::

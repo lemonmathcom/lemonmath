@@ -136,6 +136,28 @@ So the smallest velocity is $-1.5$ m/s at $t=1.5$ seconds, when the acceleration
 *Look back.* Is the result reasonable? The table at the start gives $v(1)=0$, $v(1.5)=-1.5$, $v(2)=0$: the smallest value lies exactly midway between the two zeros $t=1$ and $t=2$ of $v$, at $1.5$. What if $s(t)$ changes? Whenever $v$ is quadratic, its extreme value occurs when $a=0$; if $a$ never changes sign, the velocity has no extreme value.
 :::
 
+Your body feels the second derivative every time you ride a bus.
+
+:::example Why do bus passengers lean back, then forward?
+A bus travels between two stops. The distance covered $t$ seconds after it leaves is $s(t)=-\dfrac13t^3+4t^2$ (metres, $0\le t\le8$). When the acceleration is positive, passengers are pushed back; when it is negative, they tip forward.
+
+a) Find the velocity and the acceleration of the bus at time $t$.
+
+b) From which second do the passengers begin to tip forward? How fast is the bus going then, in kilometres per hour?
+
+**Solution.** a) The velocity is $v(t)=s'(t)=-t^2+8t$ (m/s).
+
+The acceleration is $a(t)=s''(t)=-2t+8$ (m/s²).
+
+b) We have $a(t)<0\iff-2t+8<0\iff t>4$.
+
+At $t=4$ the velocity is $v(4)=-16+32=16$ (m/s), which is $16\cdot3.6=57.6$ (km/h).
+
+So after $4$ seconds the passengers begin to tip forward. The bus is then going at $57.6$ km/h, its greatest speed.
+
+**Remark.** During the first $4$ seconds the bus speeds up, so $a>0$. During the next $4$ seconds it brakes for the stop, so $a<0$, although it is still moving forward.
+:::
+
 :::warning Common mistakes
 - **Confusing the second derivative with the square of the derivative.** **Incorrect** $(e^{2x})''=\left((e^{2x})'\right)^2=4e^{4x}$. **Why?** $y''$ is the derivative of $y'$, not the square of $y'$. **Correction** $(e^{2x})''=\left(2e^{2x}\right)'=4e^{2x}$.
 - **Forgetting the rules in the second differentiation.** **Incorrect** $(xe^x)'=(x+1)e^x$, so $(xe^x)''=1\cdot e^x=e^x$. **Why?** $(x+1)e^x$ is still a product, so the product rule is needed again. **Correction** $(xe^x)''=(x+2)e^x$.
@@ -537,4 +559,9 @@ $v=6t^2-18t+12$, and $a=12t-18=0$ when $t=1.5$. Then $v=13.5-27+12=-1.5$.
 Find $y''(2)$ for $y=\dfrac1x$.
 ::key 0.25
 $y'=-\dfrac1{x^2}$ and $y''=\dfrac{2}{x^3}$, so $y''(2)=\dfrac28=0.25$.
+
+::sa TH
+A roller coaster leaves the station, and the distance covered after $t$ seconds is $s(t)=t^3+t^2$ (metres, $0\le t\le3$). What is its acceleration at $t=2$ seconds, when everyone starts to scream, in m/s²?
+::key 14
+We have $s'(t)=3t^2+2t$ and $s''(t)=6t+2$. The acceleration at $t=2$ is $s''(2)=14$ (m/s²).
 :::

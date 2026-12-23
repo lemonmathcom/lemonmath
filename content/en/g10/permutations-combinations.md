@@ -490,6 +490,11 @@ $\binom{n}{2}=\dfrac{n(n-1)}{2}=45\iff n^2-n-90=0\iff(n-10)(n+9)=0$. Since $n\ge
 Using the digits $0, 1, 2, 3, 4, 5$, how many even three-digit numbers with distinct digits can be made?
 ::key 52
 Ending in $0$: the first two digits are an arrangement of $2$ of the other $5$ digits, $P(5, 2)=20$ numbers. Ending in $2$ or $4$: the first digit has $4$ choices (not $0$ and not the last digit) and the middle digit has $4$ choices, giving $2\cdot4\cdot4=32$ numbers. In total $20+32=52$.
+
+::sa VD
+Five friends stand in a row for a photo. An and Bình are best friends and insist on standing next to each other. In how many ways can the row be arranged?
+::key 48
+Treat An and Bình as one block and arrange it with the other three friends: $4!=24$ ways. Within the block, An and Bình can swap places in $2$ ways. So there are $24\cdot2=48$ ways.
 :::
 
 :::quiz Spot the mistake

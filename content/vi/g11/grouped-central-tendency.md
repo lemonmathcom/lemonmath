@@ -490,4 +490,9 @@ $\bar{x}=\dfrac{3\cdot2{,}5+7\cdot7{,}5}{10}=\dfrac{60}{10}=6$.
 Bảng cỡ $40$: $[0; 10)$: $5$; $[10; 20)$: $10$; $[20; 30)$: $15$; $[30; 40)$: $10$. Tứ phân vị thứ ba $Q_3$ bằng bao nhiêu?
 ::key 30
 $\dfrac{3n}{4}=30$; tần số tích luỹ là $5, 15, 30, 40$ nên nhóm $[20; 30)$ ($C_2=15$, $m_3=15$): $Q_3=20+\dfrac{30-15}{15}\cdot10=30$.
+
+::sa TH
+Buổi sáng, Bình ghi thời gian xếp hàng (phút) của $20$ khách ở tiệm bánh mì trước cổng trường. Nhóm $[0; 4)$ có $6$ khách, nhóm $[4; 8)$ có $10$ khách, nhóm $[8; 12)$ có $4$ khách. Ước lượng thời gian chờ trung bình của một khách (đơn vị: phút).
+::key 5,6
+Các giá trị đại diện là $2$, $6$, $10$. Số trung bình là $\dfrac{6\cdot2+10\cdot6+4\cdot10}{20}=\dfrac{112}{20}=5{,}6$ (phút).
 :::

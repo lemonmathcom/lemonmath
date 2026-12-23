@@ -361,4 +361,9 @@ Bán kính bằng nửa đường chéo: $\dfrac{6\sqrt2}{2}=3\sqrt2\approx4{,}2
 Cho đường tròn $(O; 10\text{ cm})$ và điểm $M$ với $OM=6$ cm. Đường thẳng qua $M$ vuông góc với $OM$ cắt đường tròn tại $A$ và $B$. Tính $AB$ (đơn vị: cm).
 ::key 16
 $MA=\sqrt{10^2-6^2}=8$ cm và $MB=MA$ (đối xứng qua $OM$), nên $AB=16$ cm.
+
+::sa TH
+Vòng quay ở công viên là một đường tròn bán kính $20$ m, tâm cách mặt đất $22$ m. Khi cabin của Mai lên tới điểm cao nhất, Mai nhìn thấy cả thành phố. Lúc đó cabin cách mặt đất bao nhiêu mét?
+::key 42
+Điểm cao nhất nằm ngay phía trên tâm và cách tâm một bán kính. Cabin cách mặt đất $22+20=42$ (m).
 :::

@@ -521,4 +521,9 @@ $V=120\cdot50\cdot80=480\,000\ \text{cm}^3=480$ litres.
 A right prism has a right-angled triangle as base, with legs $5$ cm and $12$ cm (hypotenuse $13$ cm), and its height is $4$ cm. Find the total surface area (in $\text{cm}^2$).
 ::key 180
 $B=\dfrac12\cdot5\cdot12=30$ and $P=5+12+13=30$. $S_{tot}=30\cdot4+2\cdot30=180\ (\text{cm}^2)$.
+
+::sa VD
+A tent is a triangular prism lying on its side. The front is a triangle with base $2$ m and height $1.5$ m, and the tent is $3$ m long. How many cubic metres of air does it hold?
+::key 4.5
+The area of the base of the prism (the front of the tent) is $\dfrac12\cdot2\cdot1.5=1.5$ (m²). The volume is $1.5\cdot3=4.5$ (m³).
 :::

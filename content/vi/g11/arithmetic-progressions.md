@@ -495,4 +495,9 @@ Các số $5, 10, \dots, 100$ có $20$ số hạng nên tổng là $\dfrac{20\cd
 Cho cấp số cộng có $u_3=2$ và $u_7=14$. Tính $u_{10}$.
 ::key 23
 $4d=14-2=12$ nên $d=3$, và $u_{10}=u_7+3d=14+9=23$.
+
+::sa TH
+Lớp 11A xếp cốc giấy thành một bức tường hình tam giác. Tầng trên cùng có $1$ chiếc cốc, mỗi tầng dưới nhiều hơn tầng ngay trên nó $1$ chiếc. Muốn xếp được $15$ tầng, lớp cần tất cả bao nhiêu chiếc cốc?
+::key 120
+Số cốc ở các tầng là cấp số cộng có $u_1=1$, $d=1$. Ta có $S_{15}=\dfrac{15\cdot(1+15)}{2}=120$ (chiếc).
 :::

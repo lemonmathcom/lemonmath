@@ -216,6 +216,24 @@ $$(A'BD): \frac{x}{2}+\frac{y}{2}+\frac{z}{2}=1\iff x+y+z-2=0,\qquad d(A, (A'BD)
 *Look back.* A clever choice of axes makes the plane meet the three axes exactly at three vertices, so no cross product is needed.
 :::
 
+Stretching a canopy flat is really a matter of writing the equation of a plane.
+
+:::example The fourth pole of the canopy
+Class 12A puts up a sunshade at the school camp. Four vertical poles stand at the vertices of a square of side $4$ m on the ground. Take axes $Oxyz$ with the ground as the plane $(Oxy)$ and the metre as the unit. The tops of three poles are $A(4, 0, 3)$, $B(0, 4, 3)$ and $C(0, 0, 4)$. The fourth pole stands at the point $(4, 4, 0)$. How tall must it be for the canopy to be perfectly flat?
+
+**Solution.** The canopy is flat when the top $D(4, 4, h)$ of the fourth pole lies in the plane $(ABC)$.
+
+We have $\overrightarrow{CA}=(4, 0, -1)$ and $\overrightarrow{CB}=(0, 4, -1)$. Hence
+$$[\overrightarrow{CA}, \overrightarrow{CB}]=(4, 4, 16)=4\cdot(1, 1, 4).$$
+
+The plane $(ABC)$ passes through $C(0, 0, 4)$ with normal vector $\vec{n}=(1, 1, 4)$, so its equation is
+$$x+y+4(z-4)=0\iff x+y+4z-16=0.$$
+
+The point $D(4, 4, h)$ lies in this plane when $4+4+4h-16=0$, which gives $h=2$.
+
+So the fourth pole must be $2$ m tall. The canopy slopes down from the $4$ m pole to the $2$ m pole, so rain runs off by itself.
+:::
+
 :::warning Common mistakes
 - **A wrong sign when substituting the point.** **Incorrect** the plane through $M(1, -2, 3)$ with $\vec{n}=(2, -1, 4)$ written as $2(x-1)-(y-2)+4(z-3)=0$. **Why?** $y-y_0=y-(-2)=y+2$. **Correction** $2(x-1)-(y+2)+4(z-3)=0$.
 - **Forgetting $D$ or the square root in the distance formula.** **Incorrect** $d(M, (ABC))=\dfrac{|6+6+6|}{3}=6$ or $\dfrac{12}{9}$. **Why?** The numerator is the whole left-hand side $Ax_0+By_0+Cz_0+D$, and the denominator is $\sqrt{A^2+B^2+C^2}$. **Correction** $\dfrac{12}{3}=4$.
@@ -572,4 +590,9 @@ Substituting $A$: $2+2+2+d=0$, so $d=-6$ (which differs from $7$, so the planes 
 Find the distance between the parallel planes $(P): x+2y-2z+1=0$ and $(Q): 2x+4y-4z-7=0$ (to 1 decimal place).
 ::key 1.5
 Divide the equation of $(Q)$ by $2$: $x+2y-2z-3.5=0$. The distance is $\dfrac{|1-(-3.5)|}{3}=1.5$.
+
+::sa TH
+The sloping glass roof of a greenhouse lies in the plane $2x+2y+z-12=0$ (in metres). A balloon is floating at the point $M(3, 4, 7)$ over the roof. How far is the balloon from the glass, in metres?
+::key 3
+The distance from $M$ to the plane is $\dfrac{|2\cdot3+2\cdot4+7-12|}{\sqrt{2^2+2^2+1^2}}=\dfrac{9}{3}=3$ (m).
 :::

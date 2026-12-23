@@ -139,6 +139,23 @@ So the increase in area is $7x+30$ (m²), which equals $100$ m² when $x=10$.
 *Look back.* Check with numbers: when $x=10$, the old plot has $10\cdot16=160$ m², the new plot has $20\cdot13=260$ m², the difference is $100$ m², in agreement with $7\cdot10+30$.
 :::
 
+Multiplying polynomials also explains a small magic trick. Take a calendar and try it with a friend.
+
+:::example A calendar magic trick
+A monthly calendar has $7$ columns, one for each day of the week. You ask a friend to circle any four dates that form a $2\times2$ square, for example $9$, $10$ in the upper row and $16$, $17$ in the lower row. Your friend multiplies the two diagonal pairs and subtracts the smaller product from the larger one. Without looking, you announce that the result is $7$. Explain why it always works.
+
+**Solution.** For the four dates in the example, $10\cdot16-9\cdot17=160-153=7$.
+
+Now take any square. Let the date in the top left corner be $x$ ($x$ is a positive whole number). The next date is $x+1$. The lower row is one week later, so its two dates are $x+7$ and $x+8$.
+
+The two diagonal products are:
+$$\begin{aligned} (x+1)(x+7)&=x^2+7x+x+7=x^2+8x+7,\\ x(x+8)&=x^2+8x. \end{aligned}$$
+
+Their difference is $(x^2+8x+7)-(x^2+8x)=7$, which no longer contains $x$.
+
+So whichever four dates are chosen, the result is always $7$.
+:::
+
 :::warning Common mistakes
 - **Wrong sign when multiplying by a negative.** **Incorrect** $-2x(x-3)=-2x^2-6x$. **Why?** $(-2x)\cdot(-3)=+6x$. **Correction** $-2x(x-3)=-2x^2+6x$.
 - **Multiplying by only one term.** **Incorrect** $3x(x+2)=3x^2+2$. **Why?** $3x$ must multiply both terms. **Correction** $3x(x+2)=3x^2+6x$.
@@ -471,4 +488,9 @@ $(3-1)(3+4)=2\cdot7=14$.
 Find $(12x^3y^2-6x^2y)\div(3xy)$, then find the value of the quotient at $x=2$, $y=1$.
 ::key 12
 The quotient is $4x^2y-2x$. At $x=2$, $y=1$: $16-4=12$.
+
+::sa VD
+A rectangular dining table is $(x+3)$ dm long and $x$ dm wide. Mum sews a tablecloth that hangs down $1$ dm on all four sides. When $x=8$, by how many square decimetres is the cloth larger than the table top?
+::key 42
+The cloth is $(x+5)$ dm long and $(x+2)$ dm wide. The difference is $(x+5)(x+2)-x(x+3)=x^2+7x+10-x^2-3x=4x+10$. When $x=8$ this is $4\cdot8+10=42$ (dm²).
 :::

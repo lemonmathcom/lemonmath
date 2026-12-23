@@ -1,0 +1,77 @@
+### CAU g1/addition-within-10
+MUC: TH
+DAP_SO: 9
+PHEP_TINH: 4+5
+DE_VI: Vườn nhà Na có $4$ con bướm vàng. Thêm $5$ con bướm trắng bay đến. Trong vườn có tất cả mấy con bướm?
+GIAI_VI: Đếm thêm $5$ từ $4$. $4+5=9$. Có $9$ con bướm.
+DE_EN: There are $4$ yellow butterflies in Na's garden. Then $5$ white butterflies fly in. How many butterflies are there altogether?
+GIAI_EN: Count on $5$ from $4$. $4+5=9$. There are $9$ butterflies.
+### HET
+
+### VIDU g2/regroup-subtract-2-digit
+PHEP_TINH: 52-27==25
+TEN_VI: Đàn vịt có $52$ con. $27$ con đã lên bờ. Còn mấy con dưới ao?
+TEN_EN: A flock has $52$ ducks. $27$ ducks have left the pond. How many are still in it?
+NOI_DUNG_VI:
+Lên bờ thì bớt đi. Em tính $52-27$. Đổi một chục. Đơn vị · $12-7=5$. Chục · $5-2-1=2$. Còn $25$ con vịt dưới ao.
+NOI_DUNG_EN:
+Leaving means taking away. Work out $52-27$. Trade one ten. Ones · $12-7=5$. Tens · $5-2-1=2$. There are $25$ ducks still in the pond.
+### HET
+
+### CAU g3/division-with-remainders
+MUC: VD
+DAP_SO: 8
+PHEP_TINH: 30//4+1
+DE_VI: Lớp 3A có $30$ bạn đi thuyền thiên nga trên hồ. Mỗi thuyền chở nhiều nhất $4$ bạn. Hỏi cần ít nhất mấy chiếc thuyền để bạn nào cũng được đi?
+GIAI_VI: Ta có $30:4=7$ (dư $2$). Xếp đủ $7$ thuyền thì còn $2$ bạn chưa có chỗ. Vậy cần thêm $1$ thuyền nữa, tất cả là $8$ thuyền.
+DE_EN: Class 3A has $30$ children who want to ride the swan boats on the lake. Each boat carries at most $4$ children. What is the smallest number of boats needed so that everyone gets a ride?
+GIAI_EN: We have $30\div4=7$ remainder $2$. With $7$ full boats, $2$ children still have no place. So $1$ more boat is needed, which makes $8$ boats altogether.
+### HET
+
+### VIDU g4/square-dm-m-mm
+PHEP_TINH: 8*5*100==4000
+TEN_VI: Tấm chăn cho mèo Mướp
+TEN_EN: A blanket for Mướp the cat
+NOI_DUNG_VI:
+Bà khâu các mảnh vải vuông cạnh $1$ dm thành một tấm chăn hình chữ nhật cho mèo Mướp. Tấm chăn dài $8$ dm và rộng $5$ dm.
+
+a) Bà cần bao nhiêu mảnh vải?
+
+b) Diện tích tấm chăn bằng bao nhiêu xăng-ti-mét vuông?
+
+**Lời giải.** a) Diện tích tấm chăn là:
+$$8\times5=40\ (\text{dm}^2).$$
+
+Mỗi mảnh vải có diện tích $1\ \text{dm}^2$. Vậy bà cần $40$ mảnh vải.
+
+b) Ta có $1\ \text{dm}^2=100\ \text{cm}^2$. Diện tích tấm chăn là:
+$$40\times100=4\,000\ (\text{cm}^2).$$
+
+Vậy diện tích tấm chăn là $4\,000\ \text{cm}^2$.
+NOI_DUNG_EN:
+Grandma sews square pieces of cloth with side $1$ dm into a rectangular blanket for Mướp the cat. The blanket is $8$ dm long and $5$ dm wide.
+
+a) How many pieces of cloth does Grandma need?
+
+b) What is the area of the blanket in square centimetres?
+
+**Solution.** a) The area of the blanket is:
+$$8\times5=40\ (\text{dm}^2).$$
+
+Each piece of cloth has area $1\ \text{dm}^2$. So Grandma needs $40$ pieces.
+
+b) We know that $1\ \text{dm}^2=100\ \text{cm}^2$. The area of the blanket is:
+$$40\times100=4\,000\ (\text{cm}^2).$$
+
+So the area of the blanket is $4\,000\ \text{cm}^2$.
+### HET
+
+### CAU g5/multiplying-decimals
+MUC: TH
+DAP_SO: 1.5
+PHEP_TINH: 0.6*2.5
+DE_VI: Chú ốc sên bò sang vườn bên cạnh thăm bạn. Mỗi giờ chú bò được $0{,}6$ m. Sau $2{,}5$ giờ thì chú tới nơi. Quãng đường chú ốc sên đã bò dài bao nhiêu mét?
+GIAI_VI: Quãng đường chú ốc sên đã bò là $0{,}6\times2{,}5=1{,}5$ (m).
+DE_EN: A snail crawls to the garden next door to visit a friend. It crawls $0.6$ m every hour and arrives after $2.5$ hours. How many metres has the snail crawled?
+GIAI_EN: The snail has crawled $0.6\times2.5=1.5$ (m).
+### HET

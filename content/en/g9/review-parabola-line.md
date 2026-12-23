@@ -157,6 +157,32 @@ point: (0, 4) "C" above-left
 point: (0, 0) "O" below-right
 :::
 
+Finding where a parabola meets a line can also begin with an afternoon spent decorating the school hall.
+
+:::example Lights across the flower arch
+The school's flower arch is the parabola $y=-\dfrac12x^2$ (in metres, with the origin $O$ at the top of the arch). Its two feet stand on the ground $y=-4.5$. Class 9A stretches a straight string of lights between two points of the arch, along the line $y=-\dfrac12x-3$.
+
+a) Find the distance between the feet of the arch.
+
+b) Find the coordinates of the two points where the string is tied and its length (to 2 decimal places).
+
+**Solution.** a) At the feet, $-\dfrac12x^2=-4.5$. Hence $x^2=9$, so $x=3$ or $x=-3$.
+
+So the feet are $3-(-3)=6$ (m) apart.
+
+b) The $x$-coordinates of the points where the parabola meets the line are the roots of
+$$-\frac12x^2=-\frac12x-3,\quad\text{or}\quad x^2-x-6=0.$$
+
+Here $\Delta=(-1)^2-4\cdot1\cdot(-6)=25$, so $x_1=3$ and $x_2=-2$.
+
+When $x=3$, $y=-\dfrac12\cdot3^2=-4.5$. When $x=-2$, $y=-\dfrac12\cdot(-2)^2=-2$.
+
+The string is tied at $A(3, -4.5)$ and $B(-2, -2)$. By Pythagoras' theorem,
+$$AB=\sqrt{(3+2)^2+(-4.5+2)^2}=\sqrt{31.25}\approx5.59\ (\text{m}).$$
+
+So one end is tied at the right foot of the arch, the other at the point $B(-2, -2)$, and the string is about $5.59$ m long.
+:::
+
 :::warning Common mistakes
 - **Forgetting $a\neq0$ or getting the direction wrong.** **Incorrect** saying $y=-x^2$ opens upwards. **Why?** When $a<0$, $y\leq0$ for every $x$. **Correction** If $a<0$ the parabola opens downwards.
 - **Forming the equation for the $x$-coordinates wrongly.** **Incorrect** for $y=x^2$ and $y=2x+3$, writing $x^2-2x+3=0$. **Why?** Moving $2x+3$ to the left side changes the sign of both terms. **Correction** $x^2-2x-3=0$.

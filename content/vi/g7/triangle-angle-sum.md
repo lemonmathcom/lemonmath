@@ -578,4 +578,9 @@ $180-(75+45)=60$.
 Ba góc của một tam giác tỉ lệ $1:2:3$. Góc lớn nhất bằng bao nhiêu độ?
 ::key 90
 $k+2k+3k=180$ nên $k=30$, góc lớn nhất là $3k=90$.
+
+::sa TH
+Miếng bánh hình tam giác của Lan bị đàn kiến tha mất một góc. Hai góc còn nguyên bằng $52^\circ$ và $74^\circ$. Góc đã bị kiến tha đi bằng bao nhiêu độ?
+::key 54
+Tổng ba góc của một tam giác bằng $180^\circ$, nên góc bị mất bằng $180^\circ-52^\circ-74^\circ=54^\circ$.
 :::

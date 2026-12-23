@@ -541,4 +541,9 @@ $N(5)=200\cdot2^{2{,}5}\approx200\cdot5{,}657\approx1131$ (con).
 Tính giá trị của $81^{3/4}\cdot16^{-1/2}$ (viết dưới dạng số thập phân).
 ::key 6,75
 $81^{3/4}=\left(3^4\right)^{3/4}=27$ và $16^{-1/2}=\dfrac14$, nên tích bằng $\dfrac{27}{4}=6{,}75$.
+
+::sa VD
+Trên đàn piano, cứ lên một phím liền kề (tính cả phím đen) thì tần số âm thanh nhân với $2^{1/12}$. Nốt La chuẩn có tần số $440$ Hz. Mai gõ phím cao hơn nốt La này $3$ phím. Âm phát ra có tần số bao nhiêu héc (làm tròn kết quả đến hàng đơn vị)?
+::key 523
+Tần số là $440\cdot\left(2^{1/12}\right)^3=440\cdot2^{1/4}\approx523$ (Hz). Đó chính là nốt Đô ngay phía trên nốt La.
 :::

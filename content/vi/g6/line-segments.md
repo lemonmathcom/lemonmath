@@ -462,4 +462,9 @@ $AM=MB=5$ cm, $MN=2{,}5$ cm, $AN=AM+MN=7{,}5$ cm.
 Trên tia $Ox$, lấy hai điểm $A$, $B$ sao cho $OA=2{,}5$ cm và $OB=6$ cm. Tính độ dài $AB$ (đơn vị cm).
 ::key 3,5
 $OA<OB$ nên $A$ nằm giữa $O$ và $B$; $AB=6-2{,}5=3{,}5$ cm.
+
+::sa VD
+Một chú kiến bò dọc mép thước thẳng, từ vạch $3$ cm đến vạch $18$ cm. Đúng trung điểm của quãng đường có một hạt đường. Hạt đường nằm ở vạch bao nhiêu xăng-ti-mét?
+::key 10,5
+Quãng đường dài $18-3=15$ (cm), nửa quãng đường là $7{,}5$ cm. Hạt đường ở vạch $3+7{,}5=10{,}5$ (cm).
 :::

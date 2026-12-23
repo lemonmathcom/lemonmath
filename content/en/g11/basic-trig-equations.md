@@ -513,4 +513,9 @@ $x=\dfrac{\pi}{4}+k\pi$ gives the solutions $\dfrac{\pi}{4}$, $\dfrac{5\pi}{4}$ 
 What is the smallest positive solution, in degrees, of $\sin x=0.3$? (give your answer to 1 decimal place)
 ::key 17.5
 The calculator gives $x=\arcsin0.3\approx17.5^\circ$, and the other solution $162.5^\circ$ is larger.
+
+::sa VD
+At $6$ a.m. some friends build a sandcastle on the beach. The water level $t$ hours later is modelled by $h(t)=3+2\sin\dfrac{\pi t}{6}$ (metres). The water reaches the castle when the level is $4$ m. After how many hours does the water first reach the castle?
+::key 1
+We have $3+2\sin\dfrac{\pi t}{6}=4\iff\sin\dfrac{\pi t}{6}=\dfrac12$. The smallest positive solution comes from $\dfrac{\pi t}{6}=\dfrac{\pi}{6}$, so $t=1$ (hour).
 :::

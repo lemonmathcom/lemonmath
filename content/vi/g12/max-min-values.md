@@ -492,4 +492,9 @@ Ta có $P'(x)=-3(x-15)(x+3)=0\iff x=15$ (loại $x=-3$). Ta có $P(0)=0$, $P(15)
 Tìm giá trị lớn nhất của hàm số $y=\sqrt{x}\,(6-x)$ trên đoạn $[0; 6]$ (làm tròn kết quả đến hàng phần mười).
 ::key 5,7
 Ta có $y=6\sqrt x-x\sqrt x$, suy ra $y'=\dfrac{3}{\sqrt x}-\dfrac32\sqrt x=0\iff x=2$. Ta có $y(0)=y(6)=0$ và $y(2)=4\sqrt2\approx5{,}66$. Vậy giá trị lớn nhất làm tròn đến hàng phần mười là $5{,}7$.
+
+::sa VD
+Câu lạc bộ kịch bán vé $40$ nghìn đồng thì có $100$ người mua. Cứ tăng giá thêm $5$ nghìn đồng thì bớt đi $10$ người. Câu lạc bộ nên bán vé với giá bao nhiêu nghìn đồng để thu được nhiều tiền nhất?
+::key 45
+Gọi $x$ là số lần tăng giá ($0\le x\le10$). Doanh thu là $R(x)=(40+5x)(100-10x)=-50x^2+100x+4000$. Ta có $R'(x)=-100x+100=0\iff x=1$, và $R(1)=4050$ là giá trị lớn nhất. Giá vé nên là $40+5\cdot1=45$ (nghìn đồng).
 :::

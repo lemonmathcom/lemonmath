@@ -556,4 +556,9 @@ Các số vô tỉ là $\sqrt2$, $\pi$, $-\sqrt7$. Còn lại $0{,}(3)$, $\sqrt{
 Hai số nguyên liên tiếp mà $\sqrt{30}$ nằm giữa có tổng bằng bao nhiêu?
 ::key 11
 Vì $25<30<36$ nên $5<\sqrt{30}<6$; tổng $5+6=11$.
+
+::sa VD
+An và Bình thi đoán cân nặng của chú mèo Mướp. An đoán $4{,}5$ kg, Bình đoán $3{,}8$ kg. Đặt lên cân thì Mướp nặng $4{,}2$ kg. Người đoán gần hơn lệch bao nhiêu ki-lô-gam?
+::key 0,3
+Ta có $|4{,}5-4{,}2|=0{,}3$ và $|3{,}8-4{,}2|=0{,}4$. Vì $0{,}3<0{,}4$ nên An đoán gần hơn, lệch $0{,}3$ kg.
 :::

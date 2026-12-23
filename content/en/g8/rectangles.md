@@ -181,6 +181,29 @@ So both diagonals must be $150$ cm, and a frame measuring $152$ cm and $146$ cm 
 *Look back.* When $AC=150$ cm we have $AB^2+BC^2=AC^2$, so by the converse of Pythagoras' theorem the angle $\angle ABC$ is a right angle. This lets the carpenter check a right angle with only a tape measure: measure the two diagonals and compare them.
 :::
 
+The tests for a rectangle are very useful when you have no giant set square.
+
+:::example Marking out a pitch with one rope
+Nam's group wants to mark out a small rectangular pitch $ABCD$ on a field, $12$ m long and $5$ m wide. All they have is one measuring rope. They drive in four pegs so that $AB=DC=12$ m and $AD=BC=5$ m.
+
+a) Can they already be sure that the pitch is a rectangle?
+
+b) They also measure the diagonals and find $AC=BD$. What can they conclude now? How long is each diagonal, in metres?
+
+**Solution.** a) Quadrilateral $ABCD$ has equal opposite sides, so it is a parallelogram.
+
+A parallelogram may be "pushed over" sideways, so its angles need not be right angles. They cannot yet conclude that the pitch is a rectangle.
+
+b) Parallelogram $ABCD$ has equal diagonals $AC$ and $BD$, so $ABCD$ is a rectangle.
+
+In triangle $ABC$, right-angled at $B$, Pythagoras' theorem gives
+$$AC^2=AB^2+BC^2=12^2+5^2=169.$$
+
+Hence $AC=13$ (m).
+
+So the pitch really is a rectangle and each diagonal is $13$ m long.
+:::
+
 :::warning Common mistakes
 - **Two right angles are enough.** **Incorrect** a quadrilateral with two right angles is a rectangle. **Why?** a right trapezium has two right angles but not four. **Correction** We need three right angles, or a parallelogram with one right angle.
 - **Using the diagonal test for any quadrilateral.** **Incorrect** a quadrilateral with equal diagonals is a rectangle. **Why?** An isosceles trapezium has equal diagonals but is not a rectangle. **Correction** It must be a parallelogram with equal diagonals.
@@ -488,4 +511,9 @@ $d=\sqrt{81+144}=\sqrt{225}=15$ cm.
 A right triangle has a hypotenuse of $14$ cm. Find the length of the median to the hypotenuse (cm).
 ::key 7
 The median to the hypotenuse is half the hypotenuse: $14\div2=7$ cm.
+
+::sa VD
+A carpenter makes a picture frame with sides $60$ cm and $80$ cm. To see whether the corners are square, he only needs to measure the two diagonals. If the frame really is a rectangle, how long must each diagonal be, in centimetres?
+::key 100
+By Pythagoras' theorem the diagonal is $\sqrt{60^2+80^2}=\sqrt{10\,000}=100$ (cm). The diagonals of a rectangle are equal, so both must be $100$ cm.
 :::

@@ -474,4 +474,9 @@ Adding: $5x=10$, $x=2$, $y=1-4=-3$, so $x+y=-1$.
 The graph of $y=ax+b$ passes through $(1, 4)$ and $(3, 0)$. Find $b$.
 ::key 6
 $a+b=4$, $3a+b=0$; subtracting: $2a=-4$, $a=-2$, $b=6$.
+
+::sa VD
+At a café, two peach teas and three cream puffs cost $130$ thousand đồng. The next table orders one peach tea and two cream puffs for $75$ thousand đồng. Nam only wants a peach tea. How many thousand đồng does one cost?
+::key 35
+Let the price of a peach tea and a cream puff be $x$ and $y$ (thousand đồng). From $x+2y=75$ we get $x=75-2y$. Substituting into $2x+3y=130$ gives $150-y=130$, so $y=20$ and $x=35$.
 :::

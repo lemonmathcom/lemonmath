@@ -361,4 +361,9 @@ The radius is half the diagonal: $\dfrac{6\sqrt2}{2}=3\sqrt2\approx4.2$ cm.
 Consider the circle $(O, 10\text{ cm})$ and a point $M$ with $OM=6$ cm. The line through $M$ perpendicular to $OM$ cuts the circle at $A$ and $B$. Find $AB$ (in cm).
 ::key 16
 $MA=\sqrt{10^2-6^2}=8$ cm and $MB=MA$ (symmetry in $OM$), so $AB=16$ cm.
+
+::sa TH
+The big wheel at the park is a circle of radius $20$ m whose centre is $22$ m from the ground. When Mai's cabin reaches the highest point, she can see the whole city. How many metres is the cabin from the ground then?
+::key 42
+The highest point is directly above the centre, one radius away. The cabin is $22+20=42$ (m) above the ground.
 :::

@@ -437,4 +437,9 @@ $\widehat{BHC}=180^\circ-\widehat{A}=180^\circ-64^\circ=116^\circ$.
 Tam giác $ABC$ cân tại $A$ có $AB=AC=5$ cm và $BC=6$ cm. Tâm $O$ của đường tròn ngoại tiếp cách mỗi đỉnh bao nhiêu xăng-ti-mét (làm tròn đến hàng phần mười)?
 ::key 3,1
 $AM=\sqrt{25-9}=4$. Đặt $OA=R$, $OM=4-R$, $R^2=(4-R)^2+9$ nên $8R=25$ và $R=3{,}125\approx3{,}1$ (cm).
+
+::sa TH
+Ba bạn Nam, Hà, Việt ngồi ở ba đỉnh của một tam giác trên bãi cỏ. Để cả ba nghe nhạc rõ như nhau, các bạn đặt loa tại giao điểm ba đường trung trực của tam giác đó. Loa cách Nam $3{,}5$ m. Loa cách Hà bao nhiêu mét?
+::key 3,5
+Giao điểm ba đường trung trực cách đều ba đỉnh của tam giác. Vì vậy loa cũng cách Hà $3{,}5$ m.
 :::

@@ -508,4 +508,9 @@ $V=\pi\cdot1\cdot2=2\pi\approx6.28$ cm³.
 A cone and a cylinder have the same base radius and the same height. The volume of the cylinder is $27$ dm³. Find the volume (in dm³) of the cone.
 ::key 9
 $V_{\text{cone}}=\dfrac13V_{\text{cylinder}}=9$ dm³.
+
+::sa VD
+An ice-cream shop has a full cylindrical tub of ice cream with base radius $9$ cm and height $20$ cm. Each wafer is a cone with radius $3$ cm and height $12$ cm, filled level with the rim. How many cones does the tub fill?
+::key 45
+The volume of the tub is $\pi\cdot9^2\cdot20=1620\pi$ (cm³). Each cone holds $\dfrac13\pi\cdot3^2\cdot12=36\pi$ (cm³). The number of cones is $1620\pi\div36\pi=45$.
 :::

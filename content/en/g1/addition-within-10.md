@@ -134,6 +134,11 @@ Count on $3$ numbers from $4$: five, six, seven.
 Work out $7+3$.
 ::key 10
 Count on $3$ numbers from $7$: eight, nine, ten.
+
+::sa TH
+There are $4$ yellow butterflies in Na's garden. Then $5$ white butterflies fly in. How many butterflies are there altogether?
+::key 9
+Count on $5$ from $4$. $4+5=9$. There are $9$ butterflies.
 :::
 
 ## Play with your family

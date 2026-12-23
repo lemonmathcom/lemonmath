@@ -645,4 +645,9 @@ $\dfrac37=0.\overline{428571}$ has a block of $6$ digits; $50=6\cdot8+2$, so the
 Calculate $\sqrt{0.64}+\sqrt{1.21}$ and give the answer as a decimal.
 ::key 1.9
 $\sqrt{0.64}=0.8$ and $\sqrt{1.21}=1.1$, so the sum is $1.9$.
+
+::sa VD
+A square chessboard has area $1\,296$ cm² and is divided into $8$ rows and $8$ columns of equal squares. How long is the side of each small square, in centimetres (as a decimal)?
+::key 4.5
+The board is $\sqrt{1\,296}=36$ (cm) wide. Each side has $8$ squares, so each is $36\div8=4.5$ (cm) wide.
 :::

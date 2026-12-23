@@ -442,4 +442,9 @@ $2^3\cdot5=8\cdot5=40$.
 How many different prime factors does $210$ have?
 ::key 4
 $210=2\cdot3\cdot5\cdot7$, which has $4$ different prime factors.
+
+::sa TH
+Lan sets her suitcase code to the largest two-digit prime number, easy to remember but hard to guess. What is the code?
+::key 97
+Work down from the top: $99$ is divisible by $3$ and $98$ is divisible by $2$. The number $97$ is not divisible by $2$, $3$, $5$ or $7$, so $97$ is prime.
 :::

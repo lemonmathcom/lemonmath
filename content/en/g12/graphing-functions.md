@@ -511,4 +511,9 @@ We have $y'=3(x+1)(x-3)$, so $A(-1, 6)$ and $B(3, -26)$. So the area of triangle
 The tangent to the graph of $y=\dfrac{x+2}{x-1}$ at the point with x-coordinate $x_0=3$ meets the x-axis at a point. Find the x-coordinate of that point (give your answer to 1 decimal place).
 ::key 6.3
 We have $y(3)=\dfrac52$ and $y'=\dfrac{-3}{(x-1)^2}$, so $y'(3)=-\dfrac34$. The tangent is $y=-\dfrac34(x-3)+\dfrac52$. Setting $y=0$, we get $x=\dfrac{19}{3}\approx6.33$. So the required x-coordinate, rounded, is $6.3$.
+
+::sa VD
+A group of friends hires a minibus to the beach for $1\,200$ thousand đồng, and tickets for the fun park cost $100$ thousand đồng each. With $x$ people, each pays $f(x)=\dfrac{100x+1200}{x}$ thousand đồng. What is the smallest number of people for which each pays no more than $180$ thousand đồng?
+::key 15
+We have $f(x)=100+\dfrac{1200}{x}$, which is decreasing on $(0, +\infty)$. So $f(x)\le180\iff\dfrac{1200}{x}\le80\iff x\ge15$. However many people come, each still pays more than $100$ thousand đồng: that is the horizontal asymptote $y=100$.
 :::

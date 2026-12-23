@@ -443,4 +443,9 @@ $n=18:0{,}12=150$.
 Một hình quạt trong biểu đồ hình quạt tròn có góc ở tâm $126^\circ$. Tần số tương đối của nhóm đó bằng bao nhiêu phần trăm?
 ::key 35
 $\dfrac{126}{360}=0{,}35=35\%$.
+
+::sa VD
+Minh đổ một túi $50$ viên kẹo dẻo ra bàn để đếm theo màu. Tần số tương đối của màu đỏ là $24\%$, màu vàng là $30\%$, màu xanh là $18\%$, còn lại là màu cam. Túi kẹo có bao nhiêu viên màu cam?
+::key 14
+Tổng các tần số tương đối bằng $100\%$ nên màu cam chiếm $100\%-24\%-30\%-18\%=28\%$. Số viên màu cam là $50\cdot28\%=14$ (viên).
 :::

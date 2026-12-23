@@ -462,4 +462,9 @@ $AM=MB=5$ cm, $MN=2.5$ cm, $AN=AM+MN=7.5$ cm.
 On ray $Ox$, take two points $A$, $B$ such that $OA=2.5$ cm and $OB=6$ cm. Find the length $AB$ in cm.
 ::key 3.5
 $OA<OB$, so $A$ lies between $O$ and $B$; $AB=6-2.5=3.5$ cm.
+
+::sa VD
+An ant walks along the edge of a ruler from the $3$ cm mark to the $18$ cm mark. A grain of sugar lies exactly at the midpoint of its path. At which mark, in centimetres, is the sugar?
+::key 10.5
+The path is $18-3=15$ (cm) long, and half of it is $7.5$ cm. The sugar is at the $3+7.5=10.5$ (cm) mark.
 :::

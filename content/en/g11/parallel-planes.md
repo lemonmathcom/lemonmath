@@ -409,4 +409,9 @@ A prism with an $n$-sided base has $3n$ edges; for $n=8$ that is $24$.
 Three parallel planes cut off $AB=4$, $AC=10$ on a transversal $d$ and $A'B'=6$ on a transversal $d'$. Find $A'C'$.
 ::key 15
 $\dfrac{AB}{AC}=\dfrac{A'B'}{A'C'}$, so $A'C'=\dfrac{6\cdot10}{4}=15$.
+
+::sa VD
+A birthday cake has three thin, flat layers of sponge that are parallel to one another. Between them are a layer of cream $2$ cm thick and a layer of jam $3$ cm thick. Tí pushes a candle in at a slant, through both fillings. The part of the candle in the cream is $2.4$ cm long. How long is the part in the jam, in centimetres?
+::key 3.6
+Three parallel planes cut proportional segments on two transversals (the vertical and the candle). If the length is $x$, then $\dfrac{x}{2.4}=\dfrac{3}{2}$, so $x=3.6$ (cm).
 :::

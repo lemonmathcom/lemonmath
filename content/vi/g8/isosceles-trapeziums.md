@@ -489,4 +489,9 @@ Chu vi là $7+13+5+5=30$ cm.
 Hình thang cân có hai đáy $6$ cm và $14$ cm, cạnh bên $5$ cm. Tính chiều cao (cm).
 ::key 3
 Mỗi bên nhô ra $\dfrac{14-6}{2}=4$ cm, nên chiều cao là $\sqrt{25-16}=3$ cm.
+
+::sa VD
+Nhìn ngang, xô bắp rang bơ ở rạp chiếu phim là một hình thang cân. Miệng xô rộng $22$ cm, đáy rộng $12$ cm, cạnh bên dài $13$ cm. Xô cao bao nhiêu xăng-ti-mét?
+::key 12
+Kẻ hai đường cao từ hai đầu đáy nhỏ, mỗi bên còn dư $(22-12):2=5$ (cm). Theo định lí Pythagore, chiều cao là $\sqrt{13^2-5^2}=\sqrt{144}=12$ (cm).
 :::

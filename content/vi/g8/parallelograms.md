@@ -189,6 +189,28 @@ Vậy các góc của khung là $65^\circ$, $115^\circ$, $65^\circ$, $115^\circ$
 *Nhìn lại.* Tổng bốn góc là $65+115+65+115=360$, đúng với tổng các góc của tứ giác. Chu vi không đổi vì độ dài các thanh không đổi, dù ta đẩy khung nghiêng bao nhiêu.
 :::
 
+Hình bình hành có mặt trong nhiều đồ vật quen thuộc: đèn bàn, cần gạt, hộp kim chỉ nhiều tầng.
+
+:::example Vì sao khay kim chỉ không bao giờ đổ?
+Hộp kim chỉ của bà có khay trên $AB$ dài $30$ cm, nối với đáy hộp $DC$ bằng hai thanh kim loại $AD$ và $BC$. Biết $DC=30$ cm và $AD=BC=18$ cm. Khi bà kéo nắp, hai thanh nghiêng đi nhưng khay trên vẫn nằm ngang và kim chỉ không bị đổ.
+
+a) Giải thích vì sao khay $AB$ luôn song song với đáy hộp $DC$.
+
+b) Khi $\widehat{ADC}=70^\circ$, tính $\widehat{BCD}$.
+
+**Lời giải.** a) Tứ giác $ABCD$ có $AB=DC=30$ cm và $AD=BC=18$ cm.
+
+Tứ giác có các cạnh đối bằng nhau là hình bình hành, nên $ABCD$ là hình bình hành. Suy ra $AB\parallel DC$.
+
+Độ dài bốn cạnh không đổi khi các thanh nghiêng đi. Vậy ở mọi vị trí, khay $AB$ vẫn song song với đáy hộp nên luôn nằm ngang.
+
+b) Trong hình bình hành $ABCD$, ta có $AD\parallel BC$. Suy ra $\widehat{ADC}+\widehat{BCD}=180^\circ$ (hai góc trong cùng phía).
+
+Do đó $\widehat{BCD}=180^\circ-70^\circ=110^\circ$.
+
+Vậy $\widehat{BCD}=110^\circ$.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Chỉ cần một cặp cạnh đối bằng nhau.** **Dòng sai** tứ giác có hai cạnh đối bằng nhau là hình bình hành. **Vì sao?** Hình thang cân có hai cạnh bên bằng nhau nhưng không phải hình bình hành. **Sửa lại** Hai cạnh đối phải vừa song song vừa bằng nhau.
 - **Nhầm góc kề với góc đối.** **Dòng sai** hai góc kề nhau của hình bình hành bằng nhau. **Vì sao?** Hai góc kề ở trong cùng phía của hai đường thẳng song song nên bù nhau. **Sửa lại** $\widehat{A}+\widehat{B}=180^\circ$ và $\widehat{A}=\widehat{C}$.
@@ -505,4 +527,9 @@ Chu vi là $2(12+9)=42$ cm.
 Hình bình hành $ABCD$ có $AC=14$ cm và $BD=10$ cm, hai đường chéo cắt nhau tại $O$. Tính $OA+OB$ (cm).
 ::key 12
 $OA=7$ cm và $OB=5$ cm nên $OA+OB=12$ cm.
+
+::sa TH
+Tay đỡ của chiếc đèn bàn gồm bốn thanh nối khớp thành hình bình hành $ABCD$. Hà kéo đèn xuống gần trang vở cho đến khi $\widehat{A}=65^\circ$. Lúc đó góc $B$ bằng bao nhiêu độ?
+::key 115
+Hai góc kề một cạnh của hình bình hành có tổng bằng $180^\circ$, nên $\widehat{B}=180^\circ-65^\circ=115^\circ$.
 :::

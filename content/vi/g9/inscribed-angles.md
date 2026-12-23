@@ -422,4 +422,9 @@ Cung bị chắn bằng hai lần góc nội tiếp: $2\cdot27^\circ=54^\circ$.
 Cho tam giác nhọn $ABC$ nội tiếp đường tròn $(O)$ có $\widehat{ABC}=62^\circ$. Tính số đo (đơn vị: độ) của góc $\widehat{AOC}$.
 ::key 124
 Góc nội tiếp $\widehat{ABC}$ và góc ở tâm $\widehat{AOC}$ cùng chắn cung nhỏ $AC$, nên $\widehat{AOC}=2\cdot62^\circ=124^\circ$.
+
+::sa TH
+Trong rạp chiếu phim, ghế của Lan và ghế của Minh cùng nằm trên một đường tròn đi qua hai mép $A$, $B$ của màn hình, ở cùng phía với màn. Lan nhìn trọn màn hình dưới góc $35^\circ$, và Minh cũng vậy. Cung $AB$ nằm sau màn hình (không chứa hai ghế) có số đo bao nhiêu độ?
+::key 70
+Góc nhìn của Lan là góc nội tiếp chắn cung $AB$ không chứa hai ghế. Số đo cung bằng hai lần góc nội tiếp, tức là $2\cdot35^\circ=70^\circ$.
 :::

@@ -521,4 +521,9 @@ $V=120\cdot50\cdot80=480\,000\ \text{cm}^3=480$ lít.
 Một hình lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông $5$ cm, $12$ cm (cạnh huyền $13$ cm) và chiều cao $4$ cm. Tính diện tích toàn phần (đơn vị: $\text{cm}^2$).
 ::key 180
 $S_{\text{đ}}=\dfrac12\cdot5\cdot12=30$, $C_{\text{đ}}=5+12+13=30$. $S_{tp}=30\cdot4+2\cdot30=180\ (\text{cm}^2)$.
+
+::sa VD
+Một chiếc lều trại có dạng hình lăng trụ đứng tam giác nằm ngang. Mặt trước là tam giác có cạnh đáy $2$ m và chiều cao $1{,}5$ m, lều dài $3$ m. Trong lều có bao nhiêu mét khối không khí?
+::key 4,5
+Diện tích mặt đáy (mặt trước của lều) là $\dfrac12\cdot2\cdot1{,}5=1{,}5$ (m²). Thể tích là $1{,}5\cdot3=4{,}5$ (m³).
 :::

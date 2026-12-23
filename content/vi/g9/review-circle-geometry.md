@@ -421,4 +421,9 @@ $AB=\sqrt{10^2-6^2}=8$.
 Tính diện tích hình quạt tròn bán kính $6$ cm, góc ở tâm $60^\circ$ (đơn vị cm², làm tròn đến một chữ số thập phân).
 ::key 18,8
 $S=\dfrac{\pi\cdot36\cdot60}{360}=6\pi\approx18{,}8$.
+
+::sa VD
+Chiếc pizza bán kính $15$ cm được cắt qua tâm thành $6$ miếng bằng nhau. Nam chỉ thích phần vỏ giòn ở mép bánh. Phần vỏ của một miếng dài bao nhiêu xăng-ti-mét (làm tròn đến hàng phần mười)?
+::key 15,7
+Mỗi miếng ứng với cung $360^\circ:6=60^\circ$. Độ dài cung là $\dfrac{60}{180}\pi\cdot15=5\pi\approx15{,}7$ (cm).
 :::

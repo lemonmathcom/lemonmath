@@ -136,6 +136,28 @@ Vậy vận tốc nhỏ nhất bằng $-1{,}5$ m/s tại $t=1{,}5$ giây, lúc g
 *Nhìn lại.* Kết quả có hợp lí không? Bảng ở đầu bài cho $v(1)=0$, $v(1{,}5)=-1{,}5$, $v(2)=0$: giá trị nhỏ nhất nằm đúng giữa hai nghiệm $t=1$ và $t=2$ của $v$, ở trung điểm $1{,}5$. Nếu đổi $s(t)$ thì sao? Chỉ cần $v$ là bậc hai thì vận tốc cực trị luôn xảy ra khi $a=0$; nếu $a$ không đổi dấu thì vận tốc không có cực trị.
 :::
 
+Cơ thể bạn cảm nhận được đạo hàm cấp hai mỗi khi đi xe buýt.
+
+:::example Vì sao khách trên xe buýt lúc ngả ra sau, lúc chúi về trước?
+Xe buýt chạy giữa hai bến. Quãng đường đi được sau $t$ giây kể từ lúc rời bến là $s(t)=-\dfrac13t^3+4t^2$ (mét, $0\le t\le8$). Khi gia tốc dương, hành khách bị ngả ra sau; khi gia tốc âm, hành khách bị chúi về trước.
+
+a) Tính vận tốc và gia tốc của xe tại thời điểm $t$.
+
+b) Hành khách bắt đầu chúi về trước từ giây thứ mấy? Lúc đó xe chạy với tốc độ bao nhiêu ki-lô-mét trên giờ?
+
+**Lời giải.** a) Vận tốc là $v(t)=s'(t)=-t^2+8t$ (m/s).
+
+Gia tốc là $a(t)=s''(t)=-2t+8$ (m/s²).
+
+b) Ta có $a(t)<0\iff-2t+8<0\iff t>4$.
+
+Tại $t=4$, vận tốc của xe là $v(4)=-16+32=16$ (m/s), tức là $16\cdot3{,}6=57{,}6$ (km/h).
+
+Vậy sau giây thứ $4$, hành khách bắt đầu chúi về trước. Lúc đó xe đang chạy $57{,}6$ km/h, cũng là lúc nhanh nhất.
+
+**Nhận xét.** Trong $4$ giây đầu, xe nhanh dần nên $a>0$. Trong $4$ giây sau, xe phanh dần để vào bến nên $a<0$, dù xe vẫn tiến về phía trước.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Nhầm đạo hàm cấp hai với bình phương đạo hàm.** **Dòng sai** $(e^{2x})''=\left((e^{2x})'\right)^2=4e^{4x}$. **Vì sao?** $y''$ là đạo hàm của $y'$, không phải bình phương của $y'$. **Sửa lại** $(e^{2x})''=\left(2e^{2x}\right)'=4e^{2x}$.
 - **Quên quy tắc ở lần đạo hàm thứ hai.** **Dòng sai** $(xe^x)'=(x+1)e^x$ nên $(xe^x)''=1\cdot e^x=e^x$. **Vì sao?** $(x+1)e^x$ vẫn là tích, phải dùng quy tắc tích lần nữa. **Sửa lại** $(xe^x)''=(x+2)e^x$.
@@ -537,4 +559,9 @@ $v=6t^2-18t+12$, $a=12t-18=0$ khi $t=1{,}5$. Khi đó $v=13{,}5-27+12=-1{,}5$.
 Tính $y''(2)$ với $y=\dfrac1x$.
 ::key 0,25
 $y'=-\dfrac1{x^2}$ và $y''=\dfrac{2}{x^3}$ nên $y''(2)=\dfrac28=0{,}25$.
+
+::sa TH
+Tàu lượn siêu tốc rời ga, quãng đường đi được sau $t$ giây là $s(t)=t^3+t^2$ (mét, $0\le t\le3$). Tại thời điểm $t=2$ giây, khi mọi người bắt đầu hét lên, gia tốc của tàu là bao nhiêu m/s²?
+::key 14
+Ta có $s'(t)=3t^2+2t$ và $s''(t)=6t+2$. Gia tốc tại $t=2$ là $s''(2)=14$ (m/s²).
 :::

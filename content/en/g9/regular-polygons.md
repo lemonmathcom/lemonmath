@@ -438,4 +438,9 @@ $(8-2)\cdot180^\circ=1080^\circ$.
 Find the area (in cm²) of a regular hexagon with side $2$ cm (give your answer to 1 decimal place).
 ::key 10.4
 The hexagon consists of $6$ equilateral triangles with side $2$ cm, with area $6\cdot\dfrac{4\sqrt3}{4}=6\sqrt3\approx10.4$ cm².
+
+::sa TH
+Seen from the top, Hà's open umbrella is a regular octagon with $8$ ribs. When the rain stops she spins the handle for fun. What is the smallest turn, in degrees, after which the umbrella looks exactly as it did at the start?
+::key 45
+The vertices of a regular octagon divide the circle into $8$ equal arcs. The smallest turn is $360^\circ\div8=45^\circ$.
 :::

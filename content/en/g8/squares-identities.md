@@ -531,4 +531,9 @@ $51\cdot49=(50+1)(50-1)=50^2-1=2499$.
 Given $a+b=7$ and $ab=12$, find $a^2+b^2$.
 ::key 25
 $a^2+b^2=(a+b)^2-2ab=49-24=25$.
+
+::sa VD
+The floor of a theatre is tiled in $103$ rows of $97$ tiles. Minh looks at it for a moment and gives the number of tiles without a calculator. Use the difference of two squares to find the number of tiles.
+::key 9991
+We have $103\cdot97=(100+3)(100-3)=100^2-3^2=10\,000-9=9991$ tiles.
 :::

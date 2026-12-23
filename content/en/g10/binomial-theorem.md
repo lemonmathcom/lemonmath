@@ -514,6 +514,11 @@ The term containing $x^2$ is $\binom{5}{3}x^2(-2)^3=10\cdot(-8)x^2=-80x^2$.
 Find the coefficient of $x^3$ in the expansion of $(x+2)(x-1)^4$.
 ::key -2
 $(x-1)^4=x^4-4x^3+6x^2-4x+1$. The $x^3$ term of the product comes from $x\cdot6x^2$ and $2\cdot(-4x^3)$, so the coefficient is $6-8=-2$.
+
+::sa VD
+A pizza shop lets customers choose toppings from $5$ kinds: cheese, mushroom, sausage, pineapple and sweetcorn. You may choose as many kinds as you like, or none at all. How many different pizzas are possible?
+::key 32
+The number of choices is $\binom{5}{0}+\binom{5}{1}+\binom{5}{2}+\binom{5}{3}+\binom{5}{4}+\binom{5}{5}$. Putting $a=b=1$ in the expansion of $(a+b)^5$ shows that this sum is $2^5=32$.
 :::
 
 :::quiz Spot the mistake

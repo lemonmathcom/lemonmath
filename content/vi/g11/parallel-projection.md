@@ -413,4 +413,9 @@ $h=\dfrac{9\cdot2}{1{,}5}=12$ m.
 Ba điểm $A$, $B$, $C$ thẳng hàng với $AB=3BC$. Hình chiếu song song có $A'B'=9$. Tính $B'C'$.
 ::key 3
 $\dfrac{A'B'}{B'C'}=3$ nên $B'C'=\dfrac93=3$.
+
+::sa TH
+Một chú chim đậu đúng chính giữa đoạn dây điện căng thẳng $AB$. Nắng chiều in bóng dây lên mặt sân phẳng, bóng của hai đầu dây cách nhau $8$ m. Bóng của chú chim cách bóng của đầu $A$ bao nhiêu mét?
+::key 4
+Phép chiếu song song (theo tia nắng) biến trung điểm của đoạn thẳng thành trung điểm của hình chiếu. Bóng của chú chim cách bóng của $A$ là $8:2=4$ (m).
 :::

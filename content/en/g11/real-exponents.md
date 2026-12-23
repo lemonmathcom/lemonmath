@@ -541,4 +541,9 @@ $N(5)=200\cdot2^{2.5}\approx200\cdot5.657\approx1131$.
 Work out the value of $81^{3/4}\cdot16^{-1/2}$ (give your answer as a decimal).
 ::key 6.75
 $81^{3/4}=\left(3^4\right)^{3/4}=27$ and $16^{-1/2}=\dfrac14$, so the product is $\dfrac{27}{4}=6.75$.
+
+::sa VD
+On a piano, moving up to the next key (black keys included) multiplies the frequency by $2^{1/12}$. The standard note A has frequency $440$ Hz. Mai plays the key that is $3$ keys higher than this A. What is its frequency, in hertz (give your answer to the nearest whole number)?
+::key 523
+The frequency is $440\cdot\left(2^{1/12}\right)^3=440\cdot2^{1/4}\approx523$ (Hz). This is the note C just above A.
 :::

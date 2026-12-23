@@ -224,6 +224,28 @@ Vậy có tất cả $10$ đường thẳng.
 *Nhìn lại.* Thử cách đếm này với bốn điểm: $\dfrac{4\cdot3}{2}=6$, khớp với Ví dụ 2. Tổng quát, với $n$ điểm không có ba điểm nào thẳng hàng, số đường thẳng là $\dfrac{n(n-1)}{2}$.
 :::
 
+Một câu đố dân gian quen thuộc lại giải được chỉ nhờ giao điểm của hai đường thẳng.
+
+:::example Trồng 5 cây thành 2 hàng, mỗi hàng 3 cây
+Ông ngoại đố Bi: "Ông có $5$ cây ổi giống. Cháu hãy trồng thành $2$ hàng thẳng, mỗi hàng $3$ cây."
+
+a) Bi phải trồng thế nào?
+
+b) Có $6$ cây thì trồng được $3$ hàng thẳng, mỗi hàng $3$ cây không?
+
+**Lời giải.** a) Hai hàng, mỗi hàng $3$ cây thì cần $3+3=6$ cây, nhưng chỉ có $5$ cây. Vậy phải có đúng một cây thuộc cả hai hàng.
+
+Coi mỗi hàng là một đường thẳng. Hai đường thẳng cắt nhau có đúng một điểm chung $O$. Bi trồng một cây tại $O$, rồi trồng thêm $2$ cây trên mỗi đường thẳng.
+
+Số cây đã dùng là $1+2+2=5$ (cây). Vậy Bi trồng được theo yêu cầu của ông.
+
+b) Ba hàng, mỗi hàng $3$ cây thì cần $3\cdot3=9$ lượt cây, nhiều hơn số cây có thật là $9-6=3$. Ta tìm cách cho $3$ cây, mỗi cây thuộc hai hàng.
+
+Lấy ba điểm $A$, $B$, $C$ không thẳng hàng rồi trồng ba cây tại đó. Mỗi cây này nằm trên hai trong ba đường thẳng $AB$, $BC$, $CA$. Trên mỗi đường thẳng, trồng thêm một cây ở giữa hai cây đã có.
+
+Số cây đã dùng là $3+3=6$ (cây). Vậy trồng được, và khu vườn có hình một tam giác.
+:::
+
 :::warning Những chỗ hay nhầm
 - **Viết tên tia không bắt đầu bằng gốc.** **Dòng sai** gọi tia gốc $O$ đi về phía $x$ là "tia $xO$". **Vì sao?** Tên tia luôn đọc, viết gốc trước. **Sửa lại** Tia $Ox$.
 - **Cho rằng hai tia chung gốc là hai tia đối nhau.** **Dòng sai** $B$ nằm giữa $A$ và $C$, nên $AB$ và $AC$ là hai tia đối nhau. **Vì sao?** $AB$ và $AC$ chung gốc nhưng cùng đi về một phía, chúng trùng nhau. **Sửa lại** Hai tia đối nhau là $BA$ và $BC$.

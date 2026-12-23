@@ -472,4 +472,9 @@ $A-B=x^2-4xy+3y^2$. Tại $x=2$, $y=1$: $4-8+3=-1$.
 Tính giá trị của biểu thức $(x^2y+3xy-2)+(2x^2y-xy+5)$ tại $x=1$, $y=2$.
 ::key 13
 Biểu thức bằng $3x^2y+2xy+3$. Tại $x=1$, $y=2$: $6+4+3=13$.
+
+::sa VD
+Tết này Tí nhận được $x$ phong bao có $50$ nghìn đồng và $y$ phong bao có $20$ nghìn đồng. Tí tặng lại em gái một phong bao mỗi loại. Khi $x=6$ và $y=8$, Tí còn bao nhiêu nghìn đồng?
+::key 390
+Số tiền còn lại là $50x+20y-50-20=50x+20y-70$ (nghìn đồng). Khi $x=6$, $y=8$, ta được $50\cdot6+20\cdot8-70=390$ (nghìn đồng).
 :::

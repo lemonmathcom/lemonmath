@@ -131,6 +131,27 @@ As $t\to2$ this tends to $20$. So the instantaneous velocity at $t=2$ is $20$ m/
 *Look back.* Is the result reasonable? The average velocity from the 1st to the 2nd second is $15$ m/s, and the object speeds up as it falls, so the velocity at the end of the 2nd second must exceed $15$: $20$ is reasonable. The same method at $t=1$ gives $10$ m/s, and we see that the velocity at $t=2$ is double the velocity at $t=1$. What if we repeat this at any $t_0$? We get $s'(t_0)=10t_0$, so the velocity is proportional to the time of fall.
 :::
 
+Every time you look at a speedometer, you are looking at a derivative.
+
+:::example What does a speedometer show?
+Hà freewheels down a gentle slope on her bicycle. The distance covered after $t$ seconds is $s(t)=0.5t^2+2t$ (metres).
+
+a) Find Hà's average velocity from $t=4$ to $t=6$.
+
+b) What does her speedometer show, in kilometres per hour, exactly at $t=4$? Use the definition of the derivative.
+
+**Solution.** a) We have $s(4)=0.5\cdot4^2+2\cdot4=16$ and $s(6)=0.5\cdot6^2+2\cdot6=30$.
+
+The average velocity is $\dfrac{s(6)-s(4)}{6-4}=\dfrac{30-16}{2}=7$ (m/s).
+
+b) The speedometer shows the instantaneous velocity at $t=4$, which is $s'(4)$. By definition,
+$$\begin{aligned} s'(4)&=\lim_{t\to4}\frac{s(t)-s(4)}{t-4}=\lim_{t\to4}\frac{0.5t^2+2t-16}{t-4}\\ &=\lim_{t\to4}\frac{0.5(t-4)(t+8)}{t-4}=\lim_{t\to4}0.5(t+8)=6. \end{aligned}$$
+
+Changing units: $6$ m/s $=6\cdot3.6$ km/h $=21.6$ km/h.
+
+So at $t=4$ seconds the speedometer shows about $21.6$ km/h. The average velocity in part a) is greater because Hà is speeding up.
+:::
+
 :::warning Common mistakes
 - **Substituting $x=x_0$ straight into the quotient.** **Incorrect** $\dfrac{x^2-9}{x-3}$ at $x=3$ gives $\dfrac00=0$, so $f'(3)=0$. **Why?** $\dfrac00$ is undefined; we must cancel the factor $x-3$ first. **Correction** The quotient equals $x+3$, so the limit is $6$.
 - **Assuming continuous means differentiable.** **Incorrect** $y=|x|$ is continuous at $0$, so it is differentiable at $0$. **Why?** The converse of the theorem is false; the one-sided limits are $1$ and $-1$. **Correction** $|x|$ is continuous but not differentiable at $0$.
@@ -546,4 +567,9 @@ $\dfrac{3t^2+t-80}{t-5}=\dfrac{(t-5)(3t+16)}{t-5}=3t+16\to31$.
 Find the gradient of the tangent to the graph of $y=\dfrac1x$ at the point with $x$-coordinate $\dfrac14$.
 ::key -16
 $\dfrac{\frac1x-4}{x-\frac14}=\dfrac{\frac{1-4x}{x}}{x-\frac14}=\dfrac{-4\left(x-\frac14\right)}{x\left(x-\frac14\right)}=-\dfrac4x\to-16$.
+
+::sa TH
+A cat pushes a plastic cup off the edge of a table. The distance it falls in $t$ seconds is approximately $s(t)=5t^2$ (metres). How fast is the cup falling at $t=0.4$ seconds, just before it hits the floor, in metres per second?
+::key 4
+The instantaneous velocity is $v(t)=s'(t)=10t$. At $t=0.4$ this gives $v=10\cdot0.4=4$ (m/s).
 :::

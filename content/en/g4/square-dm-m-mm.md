@@ -109,6 +109,24 @@ $$72\ \text{dm}^2=72\times100\ \text{cm}^2=7\,200\ \text{cm}^2.$$
 So the tabletop has an area of $72\ \text{dm}^2$, which is $7\,200\ \text{cm}^2$.
 :::
 
+:::example A blanket for Mướp the cat
+Grandma sews square pieces of cloth with side $1$ dm into a rectangular blanket for Mướp the cat. The blanket is $8$ dm long and $5$ dm wide.
+
+a) How many pieces of cloth does Grandma need?
+
+b) What is the area of the blanket in square centimetres?
+
+**Solution.** a) The area of the blanket is:
+$$8\times5=40\ (\text{dm}^2).$$
+
+Each piece of cloth has area $1\ \text{dm}^2$. So Grandma needs $40$ pieces.
+
+b) We know that $1\ \text{dm}^2=100\ \text{cm}^2$. The area of the blanket is:
+$$40\times100=4\,000\ (\text{cm}^2).$$
+
+So the area of the blanket is $4\,000\ \text{cm}^2$.
+:::
+
 :::warning Mistakes to watch out for
 - **Thinking $1\ \text{dm}^2=10\ \text{cm}^2$.** Many pupils slip here. Wrong: $3\ \text{dm}^2=30\ \text{cm}^2$. Why it is wrong: $10$ is only the number of centimetres in one side, but the area is $10\times10$ times as big. Right: $3\ \text{dm}^2=300\ \text{cm}^2$.
 - **Forgetting the $0$ in the middle.** **Incorrect** $4\ \text{dm}^2\ 5\ \text{cm}^2=45\ \text{cm}^2$. **Why?** $4\ \text{dm}^2=400\ \text{cm}^2$, and $400+5=405$, so the $0$ in the middle must stay. **Correction** $405\ \text{cm}^2$.

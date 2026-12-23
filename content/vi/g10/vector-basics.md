@@ -572,6 +572,11 @@ Các đoạn song song với $AB$ và dài bằng $\dfrac{AB}{2}$ là $AM$, $MB$
 Hình thoi $ABCD$ có cạnh $5$ và $\widehat{BAD}=60^\circ$. Tính $|\overrightarrow{AC}|$ (làm tròn đến hàng phần mười).
 ::key 8,7
 Đường chéo $AC$ là phân giác góc $A$ và vuông góc với $BD$, nên $AC=2\cdot5\cos30^\circ=5\sqrt3\approx8{,}66$, làm tròn được $8{,}7$.
+
+::sa TH
+Trong trò chơi tìm kho báu, tờ mật thư ghi: "Từ gốc đa $A$, đi $30$ bước về phía đông tới $B$, rồi đi $40$ bước về phía bắc tới kho báu $C$." Tính $|\overrightarrow{AC}|$ (đơn vị: bước) để biết đi thẳng thì mất bao nhiêu bước.
+::key 50
+Hướng đông và hướng bắc vuông góc với nhau nên tam giác $ABC$ vuông tại $B$. Do đó $|\overrightarrow{AC}|=AC=\sqrt{30^2+40^2}=50$ (bước).
 :::
 
 :::quiz Tìm lỗi sai

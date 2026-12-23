@@ -482,4 +482,9 @@ Divide by $n^2$: $\dfrac{4+\frac1{n^2}}{2+\frac1n}\to\dfrac42=2$.
 Find the sum $6+3+\dfrac32+\dfrac34+\dots$.
 ::key 12
 An infinite geometric series with $u_1=6$, $q=\dfrac12$ has $S=\dfrac{6}{1-\frac12}=12$.
+
+::sa TH
+A frog enters a jumping contest. Its first jump is $1.2$ m long, but its legs get tired and each jump is only half as long as the one before. However long it goes on, the total distance never exceeds a certain limit. What is this limit, in metres?
+::key 2.4
+The total distance is the sum of an infinite geometric series with $u_1=1.2$ and $q=\dfrac12$. So $S=\dfrac{1.2}{1-\frac12}=2.4$ (m).
 :::

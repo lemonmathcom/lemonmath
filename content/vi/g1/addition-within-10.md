@@ -134,6 +134,11 @@ Từ $4$ đếm thêm $3$ số: năm, sáu, bảy.
 Tính $7+3$.
 ::key 10
 Từ $7$ đếm thêm $3$ số: tám, chín, mười.
+
+::sa TH
+Vườn nhà Na có $4$ con bướm vàng. Thêm $5$ con bướm trắng bay đến. Trong vườn có tất cả mấy con bướm?
+::key 9
+Đếm thêm $5$ từ $4$. $4+5=9$. Có $9$ con bướm.
 :::
 
 ## Chơi cùng bố mẹ

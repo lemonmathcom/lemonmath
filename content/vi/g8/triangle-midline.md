@@ -427,4 +427,9 @@ Chu vi tam giác $ABC$ là $10+14+16=40$ cm, nên chu vi tam giác $DEF$ là $40
 Tam giác $ABC$ có $D$, $E$ là trung điểm của $AB$, $AC$ và $DE=4{,}5$ cm. Tính $BC$ (cm).
 ::key 9
 $BC=2DE=2\cdot4{,}5=9$ cm.
+
+::sa TH
+Khung bên của chiếc xích đu có dạng chữ A. Thanh ngang nối trung điểm hai chân khung dài $0{,}75$ m để giữ cho xích đu không bị choãi ra. Hai chân khung chạm đất cách nhau bao nhiêu mét?
+::key 1,5
+Thanh ngang là đường trung bình của tam giác tạo bởi hai chân khung và mặt đất. Khoảng cách hai chân là $2\cdot0{,}75=1{,}5$ (m).
 :::

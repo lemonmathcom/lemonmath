@@ -131,6 +131,27 @@ Khi $t\to2$, giá trị này tiến về $20$. Vậy vận tốc tức thời t�
 *Nhìn lại.* Kết quả có hợp lí không? Vận tốc trung bình từ giây $1$ đến giây $2$ là $15$ m/s, và vật càng rơi càng nhanh, nên vận tốc cuối giây thứ $2$ phải lớn hơn $15$: $20$ hợp lí. Cùng cách làm ở $t=1$ cho $10$ m/s, và ta thấy vận tốc tại $t=2$ gấp đôi vận tốc tại $t=1$. Nếu lặp lại ở $t_0$ bất kì thì sao? Ta được $s'(t_0)=10t_0$, tức vận tốc tỉ lệ thuận với thời gian rơi.
 :::
 
+Mỗi lần nhìn đồng hồ tốc độ là một lần bạn nhìn thấy đạo hàm.
+
+:::example Đồng hồ tốc độ đang chỉ điều gì?
+Hà thả xe đạp xuống một con dốc thoai thoải. Quãng đường đi được sau $t$ giây là $s(t)=0{,}5t^2+2t$ (mét).
+
+a) Tính vận tốc trung bình của Hà từ giây thứ $4$ đến giây thứ $6$.
+
+b) Đúng lúc $t=4$, đồng hồ tốc độ trên xe chỉ bao nhiêu ki-lô-mét trên giờ? Dùng định nghĩa đạo hàm để tính.
+
+**Lời giải.** a) Ta có $s(4)=0{,}5\cdot4^2+2\cdot4=16$ và $s(6)=0{,}5\cdot6^2+2\cdot6=30$.
+
+Vận tốc trung bình là $\dfrac{s(6)-s(4)}{6-4}=\dfrac{30-16}{2}=7$ (m/s).
+
+b) Đồng hồ chỉ vận tốc tức thời tại $t=4$, tức là $s'(4)$. Theo định nghĩa, ta có
+$$\begin{aligned} s'(4)&=\lim_{t\to4}\frac{s(t)-s(4)}{t-4}=\lim_{t\to4}\frac{0{,}5t^2+2t-16}{t-4}\\ &=\lim_{t\to4}\frac{0{,}5(t-4)(t+8)}{t-4}=\lim_{t\to4}0{,}5(t+8)=6. \end{aligned}$$
+
+Đổi đơn vị: $6$ m/s $=6\cdot3{,}6$ km/h $=21{,}6$ km/h.
+
+Vậy lúc $t=4$ giây, đồng hồ chỉ khoảng $21{,}6$ km/h. Vận tốc trung bình ở câu a) lớn hơn vì Hà đang đi nhanh dần.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Thay thẳng $x=x_0$ vào tỉ số.** **Dòng sai** $\dfrac{x^2-9}{x-3}$ tại $x=3$ cho $\dfrac00=0$, nên $f'(3)=0$. **Vì sao?** $\dfrac00$ chưa xác định, phải rút gọn thừa số $x-3$ trước. **Sửa lại** Tỉ số bằng $x+3$ nên giới hạn là $6$.
 - **Cho rằng liên tục thì có đạo hàm.** **Dòng sai** $y=|x|$ liên tục tại $0$ nên có đạo hàm tại $0$. **Vì sao?** Chiều ngược lại của định lí không đúng; hai giới hạn một bên là $1$ và $-1$. **Sửa lại** $|x|$ liên tục nhưng không có đạo hàm tại $0$.
@@ -546,4 +567,9 @@ $\dfrac{3t^2+t-80}{t-5}=\dfrac{(t-5)(3t+16)}{t-5}=3t+16\to31$.
 Tính hệ số góc của tiếp tuyến của đồ thị $y=\dfrac1x$ tại điểm có hoành độ $\dfrac14$.
 ::key -16
 $\dfrac{\frac1x-4}{x-\frac14}=\dfrac{\frac{1-4x}{x}}{x-\frac14}=\dfrac{-4\left(x-\frac14\right)}{x\left(x-\frac14\right)}=-\dfrac4x\to-16$.
+
+::sa TH
+Chú mèo gạt chiếc cốc nhựa rơi khỏi mép bàn. Quãng đường cốc rơi sau $t$ giây được tính gần đúng bởi $s(t)=5t^2$ (mét). Tại thời điểm $t=0{,}4$ giây, ngay trước khi chạm sàn, cốc rơi với vận tốc bao nhiêu mét trên giây?
+::key 4
+Vận tốc tức thời là $v(t)=s'(t)=10t$. Tại $t=0{,}4$, ta được $v=10\cdot0{,}4=4$ (m/s).
 :::

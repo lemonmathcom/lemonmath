@@ -578,4 +578,9 @@ $\triangle ABT\equiv\triangle CBD$ (ASA), so $AT=CD=28$ m.
 In quadrilateral $ABCD$ we have $AB\parallel CD$, $AB=CD=5$ cm and $BC=7$ cm, with $B$ and $D$ on opposite sides of $AC$. Find $AD$ (in cm).
 ::key 7
 $\triangle ABC\equiv\triangle CDA$ (SAS), so $AD=BC=7$ cm.
+
+::sa TH
+To measure the inside of a clay jar, Minh screws two bamboo sticks $AC$ and $BD$ together at the midpoint $O$ of each stick. He lowers the ends $C$ and $D$ into the jar until they touch both sides, then measures $AB=6.4$ cm on the outside. How wide is the jar at $CD$, in centimetres?
+::key 6.4
+Triangles $OAB$ and $OCD$ have $OA=OC$, $OB=OD$ and equal angles at $O$ (vertically opposite). Hence $\triangle OAB=\triangle OCD$ (SAS), so $CD=AB=6.4$ cm.
 :::

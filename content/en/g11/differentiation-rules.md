@@ -155,6 +155,27 @@ point: (3, 0) "" below
 label: (0.2, 5.5) "s(t)"
 :::
 
+The quotient rule tells us how much attention a video is getting now, not just how many views it has collected.
+
+:::example When does a video cool down?
+Suppose that a funny class video has $V(t)=\dfrac{900t}{t+3}$ views $t$ hours after it is posted ($t\ge0$).
+
+a) Find $V'(t)$.
+
+b) Compare the rate at which views increase at the moment of posting with the rate $6$ hours later (to the nearest whole number).
+
+**Solution.** a) By the quotient rule,
+$$V'(t)=\frac{(900t)'(t+3)-900t\,(t+3)'}{(t+3)^2}=\frac{900(t+3)-900t}{(t+3)^2}=\frac{2700}{(t+3)^2}.$$
+
+b) At the moment of posting, $V'(0)=\dfrac{2700}{3^2}=300$ (views per hour).
+
+After $6$ hours, $V'(6)=\dfrac{2700}{9^2}\approx33$ (views per hour).
+
+So after $6$ hours the rate is only about $33$ views per hour, $\dfrac19$ of the rate at the start.
+
+**Remark.** The number of views $V(6)=600$ is still greater than at any earlier time. The video keeps gaining views but it has cooled down: $V$ is about how many, $V'$ is about how fast.
+:::
+
 :::warning Common mistakes
 - **The derivative of a product is the product of the derivatives.** **Incorrect** $(x\cdot x^2)'=1\cdot2x=2x$. **Why?** The product rule has two terms, $u'v+uv'$. **Correction** $(x^3)'=3x^2$, and $1\cdot x^2+x\cdot2x=3x^2$.
 - **Losing the minus sign or the order in the quotient rule.** **Incorrect** $\left(\dfrac uv\right)'=\dfrac{uv'-u'v}{v^2}$. **Why?** Reversing the order gives the opposite sign. **Correction** $\dfrac{u'v-uv'}{v^2}$; for example $\left(\dfrac1x\right)'=\dfrac{0\cdot x-1\cdot1}{x^2}=-\dfrac1{x^2}$.
@@ -595,4 +616,9 @@ $N'(t)=300e^{0.3t}$, so $N'(2)=300e^{0.6}\approx300\cdot1.8221\approx547$.
 Find the gradient of the tangent to the graph of $y=\dfrac{x^2+1}{x}$ at the point with $x$-coordinate $2$.
 ::key 0.75
 $y'=\dfrac{2x\cdot x-(x^2+1)}{x^2}=\dfrac{x^2-1}{x^2}$, so $y'(2)=\dfrac34=0.75$.
+
+::sa TH
+Nam posts a video of his cat learning to use a slide. After $t$ hours it has $V(t)=50t^2+20t$ views. At $t=5$ hours, how fast is the number of views increasing, in views per hour?
+::key 520
+The rate of increase is $V'(t)=100t+20$. At $t=5$ this is $V'(5)=520$ (views per hour).
 :::

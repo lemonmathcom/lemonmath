@@ -332,5 +332,10 @@ $3\times8+25=24+25=49$.
 Calculate $2\times[30-(4+6)]$.
 ::key 40
 $2\times[30-10]=2\times20=40$.
+
+::sa VD
+A group of $5$ friends goes for bubble tea. Each friend orders a cup for $30$ thousand đồng and adds tapioca pearls for $5$ thousand đồng. The group has a voucher that takes $25$ thousand đồng off the bill. If they share the bill equally, how many thousand đồng does each friend pay?
+::key 30
+Each friend pays $[5\cdot(30+5)-25]\div5=[175-25]\div5=150\div5=30$ (thousand đồng). The voucher exactly pays for the pearls.
 :::
 

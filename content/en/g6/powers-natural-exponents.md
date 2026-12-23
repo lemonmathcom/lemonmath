@@ -337,5 +337,10 @@ $3\times3\times3\times3=81$.
 What is the value of $5^8\div5^6$?
 ::key 25
 $5^8\div5^6=5^2=25$.
+
+::sa VD
+Minh folds a sheet of newspaper in half, then in half again, and so on, exactly $6$ times. How many layers of paper is he holding now?
+::key 64
+Each fold multiplies the number of layers by $2$. After $6$ folds there are $2^6=64$ layers.
 :::
 

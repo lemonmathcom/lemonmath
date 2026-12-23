@@ -592,4 +592,9 @@ $\cos\dfrac{4\pi}3=-\dfrac12$ nên $h=12+5=17$.
 Cho $\tan\alpha=2$. Tính $\dfrac{3\sin\alpha-\cos\alpha}{\sin\alpha+2\cos\alpha}$ (làm tròn đến hàng phần trăm nếu cần).
 ::key 1,25
 Chia tử và mẫu cho $\cos\alpha$: $\dfrac{3\tan\alpha-1}{\tan\alpha+2}=\dfrac54=1{,}25$.
+
+::sa TH
+Nhóm bạn Minh vào rạp xem một bộ phim dài $2$ giờ $30$ phút. Trong thời gian đó, kim giờ của đồng hồ quét một góc có độ lớn bao nhiêu radian (làm tròn kết quả đến hàng phần trăm)?
+::key 1,31
+Mỗi giờ kim giờ quét $30^\circ$. Sau $2{,}5$ giờ kim quét $75^\circ=\dfrac{75\pi}{180}=\dfrac{5\pi}{12}\approx1{,}31$ (rad).
 :::

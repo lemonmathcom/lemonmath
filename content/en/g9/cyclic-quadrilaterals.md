@@ -417,4 +417,9 @@ The diagonal is $6\sqrt2$ cm, so $R=3\sqrt2\approx4.24$ cm.
 The quadrilateral $ABCD$ is cyclic with $\angle A=3\angle C$. Find $\angle A$ (in degrees).
 ::key 135
 $4\angle C=180^\circ$, so $\angle C=45^\circ$ and $\angle A=135^\circ$.
+
+::sa TH
+Four friends sit at points $A$, $B$, $C$, $D$ around the edge of a round table and stretch a string of lights to form the quadrilateral $ABCD$. The angle of the string at friend $A$ is $78^\circ$. What is the angle at friend $C$, who sits opposite, in degrees?
+::key 102
+Quadrilateral $ABCD$ is inscribed in the circular edge of the table, so $\angle A+\angle C=180^\circ$. Hence $\angle C=180^\circ-78^\circ=102^\circ$.
 :::

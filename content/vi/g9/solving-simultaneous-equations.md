@@ -472,4 +472,9 @@ Cộng: $5x=10$, $x=2$, $y=1-4=-3$, nên $x+y=-1$.
 Đồ thị hàm số $y=ax+b$ đi qua $(1; 4)$ và $(3; 0)$. Tìm $b$.
 ::key 6
 $a+b=4$, $3a+b=0$; trừ: $2a=-4$, $a=-2$, $b=6$.
+
+::sa VD
+Ở quán nước, hai cốc trà đào và ba chiếc bánh su giá $130$ nghìn đồng. Bàn bên cạnh gọi một cốc trà đào và hai chiếc bánh su hết $75$ nghìn đồng. Nam chỉ muốn uống trà đào. Một cốc trà đào giá bao nhiêu nghìn đồng?
+::key 35
+Gọi giá một cốc trà đào và một chiếc bánh su là $x$, $y$ (nghìn đồng). Từ $x+2y=75$ suy ra $x=75-2y$. Thay vào $2x+3y=130$, ta được $150-y=130$, nên $y=20$ và $x=35$.
 :::

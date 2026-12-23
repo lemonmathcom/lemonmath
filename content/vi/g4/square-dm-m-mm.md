@@ -109,6 +109,24 @@ $$72\ \text{dm}^2=72\times100\ \text{cm}^2=7\,200\ \text{cm}^2.$$
 Vậy diện tích mặt bàn là $72\ \text{dm}^2$, tức $7\,200\ \text{cm}^2$.
 :::
 
+:::example Tấm chăn cho mèo Mướp
+Bà khâu các mảnh vải vuông cạnh $1$ dm thành một tấm chăn hình chữ nhật cho mèo Mướp. Tấm chăn dài $8$ dm và rộng $5$ dm.
+
+a) Bà cần bao nhiêu mảnh vải?
+
+b) Diện tích tấm chăn bằng bao nhiêu xăng-ti-mét vuông?
+
+**Lời giải.** a) Diện tích tấm chăn là:
+$$8\times5=40\ (\text{dm}^2).$$
+
+Mỗi mảnh vải có diện tích $1\ \text{dm}^2$. Vậy bà cần $40$ mảnh vải.
+
+b) Ta có $1\ \text{dm}^2=100\ \text{cm}^2$. Diện tích tấm chăn là:
+$$40\times100=4\,000\ (\text{cm}^2).$$
+
+Vậy diện tích tấm chăn là $4\,000\ \text{cm}^2$.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Nhầm $1\ \text{dm}^2=10\ \text{cm}^2$.** **Dòng sai** $3\ \text{dm}^2=30\ \text{cm}^2$. **Vì sao?** $10$ chỉ là số xăng-ti-mét của một cạnh, còn diện tích thì gấp $10\times10$ lần. **Sửa lại** $3\ \text{dm}^2=300\ \text{cm}^2$.
 - **Quên số $0$ ở giữa.** **Dòng sai** $4\ \text{dm}^2\ 5\ \text{cm}^2=45\ \text{cm}^2$. **Vì sao?** $4\ \text{dm}^2=400\ \text{cm}^2$, và $400+5=405$, nên số $0$ ở giữa không được bỏ. **Sửa lại** $405\ \text{cm}^2$.

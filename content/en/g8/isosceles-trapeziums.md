@@ -489,4 +489,9 @@ The perimeter is $7+13+5+5=30$ cm.
 An isosceles trapezium has bases $6$ cm and $14$ cm and legs $5$ cm. Find the height (cm).
 ::key 3
 Each side sticks out $\dfrac{14-6}{2}=4$ cm, so the height is $\sqrt{25-16}=3$ cm.
+
+::sa VD
+Seen from the side, a popcorn bucket at the cinema is an isosceles trapezium. The top is $22$ cm wide, the bottom is $12$ cm wide and the slanted sides are $13$ cm long. How tall is the bucket, in centimetres?
+::key 12
+Draw the two heights from the ends of the shorter base: each side has $(22-12)\div2=5$ (cm) left over. By Pythagoras' theorem the height is $\sqrt{13^2-5^2}=\sqrt{144}=12$ (cm).
 :::

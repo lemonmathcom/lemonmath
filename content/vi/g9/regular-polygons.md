@@ -438,4 +438,9 @@ $(8-2)\cdot180^\circ=1080^\circ$.
 Tính diện tích (đơn vị: cm²) của lục giác đều cạnh $2$ cm (làm tròn kết quả đến hàng phần mười).
 ::key 10,4
 Lục giác gồm $6$ tam giác đều cạnh $2$ cm, diện tích $6\cdot\dfrac{4\sqrt3}{4}=6\sqrt3\approx10{,}4$ cm².
+
+::sa TH
+Chiếc ô của Hà khi mở ra và nhìn từ trên xuống là một hình bát giác đều với $8$ nan. Trời tạnh, Hà xoay cán ô cho vui. Phải xoay ít nhất bao nhiêu độ thì chiếc ô lại trùng khít với hình ban đầu?
+::key 45
+Các đỉnh của bát giác đều chia đường tròn thành $8$ cung bằng nhau. Góc quay nhỏ nhất là $360^\circ:8=45^\circ$.
 :::

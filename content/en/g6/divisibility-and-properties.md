@@ -364,5 +364,10 @@ $\text{D}(20)=\{1,2,4,5,10,20\}$.
 Which digit replaces $*$ so that $\overline{47*}$ is divisible by $9$?
 ::key 7
 $4+7+*=11+*$ is divisible by $9$, so $*=7$.
+
+::sa VD
+Grandma's box holds between $40$ and $50$ sweets. They can be shared equally between $2$ grandchildren with none left over, and equally among $5$ as well. When $3$ grandchildren visit, sharing equally leaves exactly $2$ sweets for Grandma. How many sweets are in the box?
+::key 50
+The number is divisible by both $2$ and $5$, so its last digit is $0$: it is $40$ or $50$. Dividing $40$ by $3$ leaves $1$, and dividing $50$ by $3$ leaves $2$. So the box holds $50$ sweets.
 :::
 

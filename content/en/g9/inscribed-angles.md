@@ -422,4 +422,9 @@ The arc subtended is twice the inscribed angle: $2\cdot27^\circ=54^\circ$.
 The acute triangle $ABC$ is inscribed in the circle $(O)$ with $\angle ABC=62^\circ$. Find the angle $\angle AOC$ (in degrees).
 ::key 124
 The inscribed angle $\angle ABC$ and the angle at the centre $\angle AOC$ subtend the same minor arc $AC$, so $\angle AOC=2\cdot62^\circ=124^\circ$.
+
+::sa TH
+In a cinema, Lan's seat and Minh's seat both lie on a circle through the two edges $A$ and $B$ of the screen, on the same side of it. Lan sees the whole screen under an angle of $35^\circ$, and so does Minh. What is the measure of the arc $AB$ behind the screen (the arc without the two seats), in degrees?
+::key 70
+Lan's viewing angle is an inscribed angle that intercepts the arc $AB$ without the seats. The arc is twice the inscribed angle, so it measures $2\cdot35^\circ=70^\circ$.
 :::

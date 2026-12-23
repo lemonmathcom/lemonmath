@@ -558,6 +558,11 @@ Chia phương trình thứ hai cho $2$: $3x+4y+7{,}5=0$. Khi đó $d=\dfrac{|-5-
 Tam giác $ABC$ có $A(1; 2)$, $B(4; -2)$, $C(5; 3)$. Tính diện tích tam giác $ABC$.
 ::key 9,5
 $\overrightarrow{AB}=(3; -4)$ nên $AB=5$ và đường thẳng $AB$ có vectơ pháp tuyến $(4; 3)$: $4x+3y-10=0$. Khoảng cách từ $C$ đến $AB$ là $\dfrac{|20+9-10|}{5}=\dfrac{19}{5}$, nên $S=\dfrac12\cdot5\cdot\dfrac{19}{5}=9{,}5$.
+
+::sa VD
+Trên sơ đồ phòng khách (đơn vị: mét), robot hút bụi chạy dọc theo đường thẳng $3x+4y-12=0$. Chú mèo đang ngủ ở điểm $M(5; 3)$. Khi robot đi ngang qua chỗ gần nhất, nó cách chú mèo bao nhiêu mét?
+::key 3
+Khoảng cách ngắn nhất là khoảng cách từ $M$ đến đường thẳng: $\dfrac{|3\cdot5+4\cdot3-12|}{\sqrt{3^2+4^2}}=\dfrac{15}{5}=3$ (m). Chú mèo cứ yên tâm ngủ tiếp.
 :::
 
 :::quiz Tìm lỗi sai

@@ -167,6 +167,30 @@ $$\cos(\overrightarrow{A'C}, \overrightarrow{AB})=\frac{1}{\sqrt3\cdot1}=\frac{1
 *Nhìn lại.* Hệ toạ độ biến một chứng minh hình học không gian thành một phép tính ba dòng. Bước quan trọng nhất là đặt hình vào hệ trục sao cho nhiều toạ độ bằng $0$.
 :::
 
+Những hình vẽ bằng ánh sáng trên bầu trời đêm hội đều được điều khiển bằng toạ độ và vectơ.
+
+:::example Màn trình diễn của ba chiếc drone
+Trong màn trình diễn ánh sáng, hai drone đỏ đang ở $A(10; 20; 30)$ và $B(30; 10; 50)$ (đơn vị: mét).
+
+a) Tính khoảng cách giữa hai drone đỏ.
+
+b) Drone vàng phải bay tới chính giữa hai drone đỏ. Tìm toạ độ điểm đến $M$.
+
+c) Sau đó drone vàng bay theo vectơ $\vec{v}=(10; 20; 0)$. Đường bay này có vuông góc với đường thẳng $AB$ không?
+
+**Lời giải.** a) Ta có $\overrightarrow{AB}=(30-10; 10-20; 50-30)=(20; -10; 20)$. Do đó
+$$AB=\sqrt{20^2+(-10)^2+20^2}=\sqrt{900}=30\ (\text{m}).$$
+
+Vậy hai drone đỏ cách nhau $30$ m.
+
+b) Điểm $M$ là trung điểm của $AB$ nên
+$$M\left(\frac{10+30}{2}; \frac{20+10}{2}; \frac{30+50}{2}\right),\quad\text{tức là}\quad M(20; 15; 40).$$
+
+c) Ta có $\overrightarrow{AB}\cdot\vec{v}=20\cdot10+(-10)\cdot20+20\cdot0=0$.
+
+Vậy đường bay của drone vàng vuông góc với đường thẳng $AB$. Nhìn từ xa, ba chiếc drone vẽ nên một chữ T.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Coi tích vô hướng là vectơ.** **Dòng sai** $(1; 2; 2)\cdot(2; -1; 2)=(2; -2; 4)$. **Vì sao?** Tích vô hướng là một số. **Sửa lại** $2-2+4=4$.
 - **Quên căn khi tính độ dài.** Sai: $|(1; 2; 2)|=1+4+4=9$. Đúng: $|(1; 2; 2)|=\sqrt9=3$.

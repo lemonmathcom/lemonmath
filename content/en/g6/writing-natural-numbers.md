@@ -131,6 +131,24 @@ Write the set $X$ of natural numbers $x$ satisfying $17<x\le22$. How many elemen
 **Solution.** The condition $17<x$ excludes $17$, while $x\le22$ keeps $22$. So $X=\{18,19,20,21,22\}$ and $X$ has $5$ elements.
 :::
 
+Sometimes a trip of a few kilometres changes every digit on the dashboard. Let us see why.
+
+:::example When all five digits change
+The mileage counter on Dad's motorbike reads $29\,998$ km. It is $5$ km from home to Mai's school.
+
+a) What does the counter read when they arrive?
+
+b) In that number the digit $3$ appears twice. What is each $3$ worth?
+
+**Solution.** a) We have $29\,998+5=30\,003$.
+
+So on arrival the counter reads $30\,003$ km. All five digits have changed: when the ones reach $10$ they pass $1$ to the tens, the tens digit was already $9$ so it fills up too, and so on all the way to the ten-thousands.
+
+b) We can write $30\,003=3\cdot10\,000+3$.
+
+So the $3$ in the ten-thousands place is worth $30\,000$, while the $3$ in the ones place is worth only $3$.
+:::
+
 :::warning Mistakes to avoid
 - **Allowing a number to start with $0$.** **Incorrect** the smallest three-digit number made from $0$, $3$, $7$ is $037$. **Why?** $037=37$ has only two digits. **Correction** $307$.
 - **Breaking the Roman numeral rules.** **Incorrect** $4=\text{IIII}$. **Why?** I is not written more than three times in a row. **Correction** $4=\text{IV}$.
@@ -391,5 +409,10 @@ $\text{XXIV}=10+10+4=24$.
 How many two-digit natural numbers are there?
 ::key 90
 From $10$ to $99$ there are $99-10+1=90$ numbers.
+
+::sa VD
+An draws a comic book and numbers its pages from $1$ to $120$. How many digits does An write altogether?
+::key 252
+From $1$ to $9$ there are $9$ digits. From $10$ to $99$ there are $90$ numbers, which need $90\cdot2=180$ digits. From $100$ to $120$ there are $21$ numbers, which need $21\cdot3=63$ digits. The total is $9+180+63=252$ digits.
 :::
 

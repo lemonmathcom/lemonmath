@@ -556,4 +556,9 @@ $CG=\dfrac23\cdot24=16$ cm.
 Triangle $ABC$ has $\widehat B=70^\circ$ and $\widehat C=40^\circ$. The bisectors of angles $B$ and $C$ meet at $I$. Find the size of $\widehat{BIC}$ (in degrees).
 ::key 125
 $\widehat{IBC}=35^\circ$, $\widehat{ICB}=20^\circ$, so $\widehat{BIC}=180^\circ-35^\circ-20^\circ=125^\circ$.
+
+::sa TH
+A caretaker places a sprinkler where the three angle bisectors of a triangular lawn meet, so that the water reaches all three edges equally. The sprinkler is $4.5$ m from the first edge. What is the total of its distances to the three edges, in metres?
+::key 13.5
+The point where the angle bisectors meet is the same distance from all three sides. The total is $3\cdot4.5=13.5$ (m).
 :::

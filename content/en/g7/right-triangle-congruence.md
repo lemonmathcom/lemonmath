@@ -224,6 +224,25 @@ So $OB=3$ m.
 *Look back.* The mast being upright is what gives the right angle at $O$. If it leaned, there would be no right-angled triangles and the result would fail. And if the wires were different lengths, say $TA=5$ m and $TB=6$ m, would $OB$ still equal $OA$?
 :::
 
+Sometimes an argument in the kitchen ends with a proof.
+
+:::example Is a diagonal cut fair?
+Mum cuts a rectangular sandwich $ABCD$ in a straight line along the diagonal $AC$. Little Tí gets the part $ABC$ and his sister Na gets the part $CDA$. Tí says that his sister's part is bigger. Prove that the two parts are equal.
+
+**Solution.** Since $ABCD$ is a rectangle, $\angle B=\angle D=90^\circ$ and $AB=CD$.
+
+In triangle $ABC$, right-angled at $B$, and triangle $CDA$, right-angled at $D$, we have:
+
+- $AC$ is a common hypotenuse;
+- $AB=CD$ (opposite sides of a rectangle).
+
+Hence $\triangle ABC=\triangle CDA$ (HL).
+
+Congruent triangles fit exactly on top of each other, so their areas are equal.
+
+So brother and sister get the same amount. To check, Tí only has to turn one part round and place it on the other.
+:::
+
 :::warning Common mistakes
 - **Forgetting to say the triangles are right-angled.** **Incorrect** "In $\triangle OAM$ and $\triangle OBM$, $OM$ is common and $MA=MB$, so they are congruent." **Why?** Two equal sides are not enough on their own; we need the right angle to use HL. **Correction** Write "triangle $OAM$ right-angled at $A$ and triangle $OBM$ right-angled at $B$", and only then list the equal sides.
 - **Matching a hypotenuse with a leg.** **Incorrect** "$BC=MN$, so the triangles are congruent", where $BC$ is a hypotenuse and $MN$ is a leg. **Why?** The hypotenuse of one triangle must equal the hypotenuse of the other. **Correction** Match hypotenuse with hypotenuse and leg with leg.
@@ -545,4 +564,9 @@ $\triangle OAT\equiv\triangle OBT$ (HL), so $OB=OA=2.4$ m.
 Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $BC=EF=10$ cm and $\angle B=\angle E$. Given that $AC=6$ cm, find $DF$ (in cm).
 ::key 6
 $\triangle ABC\equiv\triangle DEF$ (HA), so $DF=AC=6$ cm.
+
+::sa VD
+A vertical flagpole is held by two ropes of equal length, stretched from the same point on the pole to two pegs on opposite sides. The foot of the pole and the two pegs lie in a straight line. The first peg is $2.4$ m from the foot of the pole. How far apart are the pegs, in metres?
+::key 4.8
+The two right-angled triangles formed by the pole and the ropes have equal hypotenuses and share a leg, so they are congruent. The second peg is also $2.4$ m from the foot, so the pegs are $2\cdot2.4=4.8$ (m) apart.
 :::

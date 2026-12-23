@@ -425,4 +425,9 @@ $DB=25\cdot\dfrac{14}{35}=10$.
 Cho tam giác $ABC$ có $AB=6$ cm, $AC=8$ cm, $BC=9$ cm. Đường phân giác $AD$ ($D\in BC$). Tính $DC$ (đơn vị: cm, làm tròn đến hàng phần mười).
 ::key 5,1
 $DC=9\cdot\dfrac{8}{14}=\dfrac{36}{7}\approx5{,}14$, làm tròn là $5{,}1$.
+
+::sa VD
+Chiếc bánh quy hình tam giác $ABC$ có $AB=6$ cm và $AC=9$ cm. Hai chị em bẻ bánh theo đường phân giác $AD$ của góc $A$ ($D\in BC$). Phần bánh $ACD$ có diện tích gấp bao nhiêu lần phần bánh $ABD$?
+::key 1,5
+Theo tính chất đường phân giác, $\dfrac{DC}{DB}=\dfrac{AC}{AB}=\dfrac{9}{6}=1{,}5$. Hai tam giác $ACD$ và $ABD$ có cùng chiều cao kẻ từ $A$ nên tỉ số diện tích bằng $\dfrac{DC}{DB}=1{,}5$.
 :::

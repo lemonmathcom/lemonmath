@@ -435,4 +435,9 @@ Ta có $5<BC<19$, nên $BC\in\{6;7;\dots;18\}$, gồm $18-6+1=13$ giá trị.
 Một tam giác cân có hai cạnh dài $8$ cm và $17$ cm. Tính chu vi của tam giác (đơn vị: cm).
 ::key 42
 Cạnh thứ ba phải bằng $17$ cm vì $8+8=16<17$. Chu vi là $17+17+8=42$ (cm).
+
+::sa VD
+Nam có hai que kem dài $10$ cm và $15$ cm. Nam muốn tìm que thứ ba có độ dài là một số nguyên xăng-ti-mét để ghép thành khung tam giác. Que thứ ba dài nhất có thể là bao nhiêu xăng-ti-mét?
+::key 24
+Que thứ ba phải ngắn hơn tổng hai que kia: $x<10+15=25$. Số nguyên lớn nhất thoả mãn là $24$, và khi đó $24>15-10=5$ nên ghép được tam giác.
 :::

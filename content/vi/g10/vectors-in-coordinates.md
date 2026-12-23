@@ -193,6 +193,29 @@ Vậy $D(2; 4)$.
 **Kiểm tra.** Hai đường chéo phải cắt nhau tại trung điểm mỗi đường: trung điểm của $AC$ là $(3; 3)$ và trung điểm của $BD$ cũng là $(3; 3)$.
 :::
 
+Toạ độ và vectơ cũng giúp một nhóm bạn đỡ phải tranh cãi xem hẹn nhau ở đâu.
+
+:::example Chọn điểm hẹn cho công bằng
+Trên bản đồ thị trấn (đơn vị: km), nhà An ở $A(1; 2)$, nhà Bình ở $B(7; 4)$ và nhà Chi ở $C(4; 9)$. An và Bình hẹn nhau ở trung điểm $M$ của đoạn thẳng $AB$ rồi cùng đạp xe thẳng đến nhà Chi.
+
+a) Tìm toạ độ của $M$. Tính quãng đường mỗi bạn đi đến điểm hẹn (làm tròn đến hàng phần mười).
+
+b) Tìm toạ độ của $\overrightarrow{MC}$. Từ điểm hẹn, hai bạn phải đi theo hướng nào và đi bao xa?
+
+**Lời giải.** a) Toạ độ trung điểm $M$ của $AB$ là
+$$x_M=\frac{1+7}{2}=4,\qquad y_M=\frac{2+4}{2}=3.$$
+
+Ta có $M(4; 3)$ và $\overrightarrow{AM}=(3; 1)$, nên $AM=\sqrt{3^2+1^2}=\sqrt{10}\approx3{,}2$ (km). Vì $M$ là trung điểm của $AB$ nên $BM=AM$.
+
+Vậy mỗi bạn đi khoảng $3{,}2$ km, không ai bị thiệt.
+
+b) Ta có $\overrightarrow{MC}=(4-4; 9-3)=(0; 6)$.
+
+Hoành độ bằng $0$ và tung độ dương nên $\overrightarrow{MC}$ cùng hướng với tia $Oy$. Độ dài của nó là $6$.
+
+Vậy từ điểm hẹn, hai bạn đi thẳng theo hướng của tia $Oy$ (hướng bắc trên bản đồ) một quãng $6$ km.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Trừ sai thứ tự.** Sai: với $A(1; 2)$, $B(4; 6)$, viết $\overrightarrow{AB}=(1-4;\ 2-6)=(-3; -4)$. Đó mới là $\overrightarrow{BA}$. Đúng: điểm cuối trừ điểm đầu, $\overrightarrow{AB}=(3; 4)$.
 - **Cộng toạ độ thay cho tính độ dài.** Sai: $|(3; 4)|=3+4=7$. Đúng: $|(3; 4)|=\sqrt{9+16}=5$.
@@ -562,6 +585,11 @@ $\overrightarrow{AB}=(6; -8)$, nên $AB=\sqrt{36+64}=\sqrt{100}=10$.
 Cho $A(2; 1)$ và $B(6; 4)$. Đường thẳng $AB$ cắt trục $Oy$ tại điểm $M$. Tìm tung độ của $M$.
 ::key -0,5
 $M(0; t)$. Cần $\overrightarrow{AM}=(-2;\ t-1)$ cùng phương với $\overrightarrow{AB}=(4; 3)$: $(-2)\cdot3-4(t-1)=0\iff 4t=-2\iff t=-0{,}5$.
+
+::sa VD
+Trên bản đồ (đơn vị: trăm mét), một chiếc drone giao trà sữa cất cánh từ quán $A(1; 2)$ và mỗi phút dịch chuyển theo vectơ $\vec{u}=(3; 4)$. Sau $3$ phút, drone hạ cánh ở nhà Lan. Nhà Lan cách quán bao nhiêu trăm mét theo đường bay?
+::key 15
+Vectơ dịch chuyển sau $3$ phút là $3\vec{u}=(9; 12)$. Độ dài của nó là $\sqrt{9^2+12^2}=\sqrt{225}=15$ (trăm mét), tức là $1{,}5$ km.
 :::
 
 :::quiz Tìm lỗi sai

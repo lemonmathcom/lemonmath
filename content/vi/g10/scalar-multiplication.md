@@ -220,6 +220,23 @@ $$\overrightarrow{DN} = \overrightarrow{AN} - \overrightarrow{AD} = \frac{2}{3}(
 Vậy $\overrightarrow{DN} = \dfrac{2}{3}\overrightarrow{DM}$, nên $D$, $N$, $M$ thẳng hàng, và $N$ nằm trên đoạn $DM$, cách $D$ hai phần ba đoạn đó.
 :::
 
+Tích của vectơ với một số còn cho ta biết phải kê bập bênh ở đâu để một em bé nâng được mẹ.
+
+:::example Hai mẹ con chơi bập bênh
+Bập bênh là tấm ván $AB$ dài $4$ m. Bé nặng $20$ kg ngồi ở đầu $A$, mẹ nặng $60$ kg ngồi ở đầu $B$. Theo quy tắc đòn bẩy (bỏ qua khối lượng tấm ván), bập bênh thăng bằng khi điểm tựa $I$ thoả mãn $20\overrightarrow{IA}+60\overrightarrow{IB}=\vec{0}$. Tìm vị trí của $I$ trên tấm ván.
+
+**Lời giải.** Từ đẳng thức đã cho, ta có $20\overrightarrow{IA}=-60\overrightarrow{IB}$. Suy ra
+$$\overrightarrow{IA}=-3\overrightarrow{IB}.$$
+
+Số $-3$ âm nên $\overrightarrow{IA}$ và $\overrightarrow{IB}$ ngược hướng, tức là $I$ nằm giữa $A$ và $B$. Hơn nữa $IA=3IB$.
+
+Vì $I$ nằm giữa $A$ và $B$ nên $IA+IB=AB=4$. Do đó $3IB+IB=4$, suy ra $IB=1$ (m) và $IA=3$ (m).
+
+Vậy phải kê điểm tựa cách chỗ mẹ ngồi $1$ m và cách chỗ bé ngồi $3$ m.
+
+**Nhận xét.** Mẹ nặng gấp $3$ lần bé nên phải ngồi gần điểm tựa hơn gấp $3$ lần.
+:::
+
 :::warning Những sai lầm thường gặp
 Vectơ tính giống đại số, nhưng không giống hoàn toàn. Mấy chỗ dưới đây là nơi nhiều bạn quen tay mà viết sai.
 - **Nhân hay chia hai vectơ cho nhau.** Sai: "$\overrightarrow{AC}=3\overrightarrow{AB}$ nên $\dfrac{\overrightarrow{AC}}{\overrightarrow{AB}}=3$". Phép chia hai vectơ không có nghĩa; chỉ viết $\overrightarrow{AC}=3\overrightarrow{AB}$ hoặc $AC=3AB$ (độ dài).
@@ -572,6 +589,11 @@ Ta cần $\vec{v}=t\vec{u}$: so sánh hệ số của $\vec{b}$ được $-2t=4$
 Tam giác $ABC$ có $AB=4$, $AC=6$, $\widehat{BAC}=60^\circ$ và trọng tâm $G$. Tính $AG$ (làm tròn đến hàng phần mười).
 ::key 2,9
 Với $M$ là trung điểm của $BC$: $\overrightarrow{AG}=\dfrac23\overrightarrow{AM}=\dfrac13(\overrightarrow{AB}+\overrightarrow{AC})$. Dựng hình bình hành $ABDC$ thì $AD^2=4^2+6^2-2\cdot4\cdot6\cos120^\circ=76$, nên $AG=\dfrac{AD}{3}=\dfrac{\sqrt{76}}{3}\approx2{,}91$, làm tròn được $2{,}9$.
+
+::sa TH
+An dắt chó đi dạo với vectơ vận tốc $\vec{v}$, $|\vec{v}|=1{,}2$ m/s. Thấy một chú mèo phía sau, chó tuột dây chạy ngược lại với vectơ vận tốc $-2{,}5\vec{v}$. Chú chó chạy với tốc độ bao nhiêu mét trên giây?
+::key 3
+Tốc độ của chó là $|-2{,}5\vec{v}|=2{,}5\cdot|\vec{v}|=2{,}5\cdot1{,}2=3$ (m/s). Dấu trừ chỉ cho biết chó chạy ngược hướng với An.
 :::
 
 :::quiz Tìm lỗi sai

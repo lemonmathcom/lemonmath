@@ -480,4 +480,9 @@ $\triangle MNP\sim\triangle ABC$ (c.g.c) với tỉ số $\dfrac23$ nên $NP=\df
 Cho $\triangle ABC$, $D\in AC$ với $\widehat{ABD}=\widehat{ACB}$, $AB=10$, $AD=5$. Tính $AC$.
 ::key 20
 $AB^2=AD\cdot AC$ nên $AC=\dfrac{100}{5}=20$.
+
+::sa VD
+Nam muốn biết cây phượng ở sân trường cao bao nhiêu mà không phải trèo. Nam cao $1{,}6$ m và bóng của Nam trên sân dài $1{,}2$ m. Cùng lúc đó bóng cây phượng dài $6$ m. Cây phượng cao bao nhiêu mét?
+::key 8
+Tia nắng tạo với mặt sân những góc bằng nhau nên hai tam giác vuông (người và bóng, cây và bóng) đồng dạng (g.g). Gọi chiều cao của cây là $h$, ta có $\dfrac{h}{1{,}6}=\dfrac{6}{1{,}2}=5$, nên $h=8$ (m).
 :::

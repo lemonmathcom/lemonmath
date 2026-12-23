@@ -225,6 +225,22 @@ Vậy $\widehat{mOn}=90^\circ$.
 **Nhận xét.** Con số $50^\circ$ không quan trọng: $\widehat{mOn}=\dfrac12\widehat{xOy}+\dfrac12\widehat{yOz}=\dfrac12\cdot180^\circ=90^\circ$ với mọi cặp góc kề bù.
 :::
 
+Tia phân giác không chỉ có trong hình vẽ trên giấy. Bạn thử tìm nó trên mặt đồng hồ.
+
+:::example Dán chú mèo lên đồng hồ
+Đồng hồ treo tường nhà Lan chỉ đúng $4$ giờ. Lan muốn dán một chú mèo giấy lên mép đồng hồ, đúng trên tia phân giác của góc tạo bởi kim giờ và kim phút (góc nhỏ hơn $180^\circ$). Chú mèo nằm ở vạch số mấy?
+
+**Lời giải.** Mặt đồng hồ là một góc đầy $360^\circ$ chia thành $12$ khoảng bằng nhau, nên góc giữa hai vạch số liền nhau là $360^\circ:12=30^\circ$.
+
+Lúc $4$ giờ, kim phút chỉ số $12$ và kim giờ chỉ số $4$. Góc giữa hai kim là $4\cdot30^\circ=120^\circ$.
+
+Tia phân giác chia góc này thành hai góc bằng nhau, mỗi góc bằng $120^\circ:2=60^\circ$.
+
+Ta có $60^\circ:30^\circ=2$, nên tia phân giác cách vạch số $12$ đúng hai khoảng.
+
+Vậy chú mèo nằm ở vạch số $2$.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Lẫn đối đỉnh với kề bù.** **Dòng sai** "$\widehat{AOC}+\widehat{BOD}=180^\circ$ vì chúng đối đỉnh". **Vì sao?** Hai góc đối đỉnh thì bằng nhau, tổng $180^\circ$ là của hai góc kề bù. **Sửa lại** $\widehat{AOC}=\widehat{BOD}$ và $\widehat{AOC}+\widehat{AOD}=180^\circ$.
 - **Cho rằng hai góc bù nhau thì kề bù.** **Dòng sai** "$100^\circ$ và $80^\circ$ bù nhau nên kề bù". **Vì sao?** Kề bù cần hai góc có chung đỉnh và chung một cạnh. **Sửa lại** Bù nhau chỉ nói về tổng.
@@ -541,4 +557,9 @@ $180-38=142$.
 Tia $Oz$ là phân giác của $\widehat{xOy}=130^\circ$. Tính $\widehat{xOz}$ (đơn vị: độ).
 ::key 65
 $130:2=65$.
+
+::sa TH
+Hai lưỡi và hai tay cầm của chiếc kéo tạo thành hai đường thẳng cắt nhau tại đinh ốc. Góc giữa hai lưỡi kéo đang là $35^\circ$. Bạn mở kéo rộng thêm $12^\circ$ để cắt tấm bìa. Lúc này góc giữa hai tay cầm bằng bao nhiêu độ?
+::key 47
+Góc giữa hai lưỡi và góc giữa hai tay cầm là hai góc đối đỉnh nên luôn bằng nhau. Góc đó là $35^\circ+12^\circ=47^\circ$.
 :::

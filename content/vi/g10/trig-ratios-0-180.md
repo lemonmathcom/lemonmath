@@ -245,6 +245,30 @@ $$180^\circ-53{,}13^\circ=126{,}87^\circ.$$
 Vậy $\alpha\approx53{,}13^\circ$ hoặc $\alpha\approx126{,}87^\circ$.
 :::
 
+Công thức $\sin(180^\circ-\alpha)=\sin\alpha$ hiện ra ngay trên một chiếc cổng bóng bay.
+
+:::example Hai quả bóng bay treo cao bằng nhau
+Cổng bóng bay trong ngày hội trường là nửa đường tròn tâm $O$ bán kính $3$ m, hai chân cổng chạm đất. Lấy tia $Ox$ nằm ngang hướng sang phải. Quả bóng đỏ được gắn tại điểm $M$ có $\widehat{xOM}=40^\circ$, quả bóng vàng tại điểm $N$ có $\widehat{xON}=140^\circ$.
+
+a) Hai quả bóng cách mặt đất bao nhiêu mét (làm tròn đến hàng phần trăm)?
+
+b) Hai quả bóng cách nhau bao nhiêu mét (làm tròn đến hàng phần mười)?
+
+**Lời giải.** a) Trên nửa đường tròn bán kính $3$, điểm ứng với góc $\alpha$ có tung độ bằng $3\sin\alpha$.
+
+Độ cao của bóng đỏ là $3\sin40^\circ\approx1{,}93$ (m).
+
+Vì $140^\circ=180^\circ-40^\circ$ nên $\sin140^\circ=\sin40^\circ$. Độ cao của bóng vàng cũng là $3\sin140^\circ\approx1{,}93$ (m).
+
+Vậy hai quả bóng cùng cách mặt đất khoảng $1{,}93$ m.
+
+b) Hoành độ của $M$ là $3\cos40^\circ$. Hoành độ của $N$ là $3\cos140^\circ=-3\cos40^\circ$.
+
+Hai điểm có cùng tung độ nên $MN=3\cos40^\circ-(-3\cos40^\circ)=6\cos40^\circ\approx4{,}6$ (m).
+
+Vậy hai quả bóng cách nhau khoảng $4{,}6$ m.
+:::
+
 ## Thuật ngữ
 
 :::terms
@@ -628,6 +652,11 @@ $\sin65^\circ=\cos25^\circ$ (hai góc phụ nhau) nên $\sin^2 25^\circ+\sin^2 6
 Trên mặt phẳng toạ độ, điểm $M$ nằm trên nửa đường tròn tâm $O$ bán kính $4$ (phía trên trục hoành) với $\widehat{xOM}=140^\circ$. Tìm hoành độ của $M$ (làm tròn đến hàng phần mười).
 ::key -3,1
 Phóng to nửa đường tròn đơn vị lên $4$ lần: hoành độ của $M$ là $4\cos140^\circ\approx4\cdot(-0{,}766)\approx-3{,}06$, làm tròn được $-3{,}1$. Hoành độ âm vì góc tù đưa $M$ sang bên trái trục tung.
+
+::sa TH
+Cánh tay robot rót nước dài $0{,}8$ m, quay quanh khớp vai $O$ trong một mặt phẳng thẳng đứng. Khi cánh tay hợp với tia nằm ngang $Ox$ một góc $150^\circ$ (phía trên), bàn tay robot cao hơn khớp vai bao nhiêu mét?
+::key 0,4
+Độ cao so với khớp vai là $0{,}8\cdot\sin150^\circ=0{,}8\cdot\sin30^\circ=0{,}8\cdot0{,}5=0{,}4$ (m).
 :::
 
 :::quiz Tìm lỗi sai

@@ -1337,4 +1337,4 @@ function stackBank(bank) {
   }) };
 }
 
-module.exports = { stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };
+module.exports = { lessonQuestions, stackBank, questionBankDir, questionBankText, buildQuestionBank, translationSource, prepareQuestionBank, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet };

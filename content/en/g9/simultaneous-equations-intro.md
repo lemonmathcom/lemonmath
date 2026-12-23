@@ -430,4 +430,9 @@ $6-2y=12\iff -2y=6\iff y=-3$.
 How many solutions $(x, y)$ of the equation $x+2y=9$ have both $x$ and $y$ positive whole numbers?
 ::key 4
 $x=9-2y>0$, so $y\in\{1, 2, 3, 4\}$, giving the solutions $(7, 1)$, $(5, 2)$, $(3, 3)$, $(1, 4)$.
+
+::sa TH
+In Grandma's yard there are $x$ cats and $y$ chickens, $9$ animals with $26$ legs in all. This gives the system $\begin{cases} x+y=9\\ 4x+2y=26. \end{cases}$ Exactly one of the pairs $(3, 6)$, $(4, 5)$, $(5, 4)$ is a solution. How many cats does Grandma have?
+::key 4
+All three pairs satisfy $x+y=9$. Substituting into the second equation: $4\cdot3+2\cdot6=24$, $4\cdot4+2\cdot5=26$, $4\cdot5+2\cdot4=28$. The solution is $(4, 5)$, so Grandma has $4$ cats.
 :::

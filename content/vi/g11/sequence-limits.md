@@ -482,4 +482,9 @@ Chia cho $n^2$: $\dfrac{4+\frac1{n^2}}{2+\frac1n}\to\dfrac42=2$.
 Tính tổng $6+3+\dfrac32+\dfrac34+\dots$.
 ::key 12
 Cấp số nhân lùi vô hạn có $u_1=6$, $q=\dfrac12$ nên $S=\dfrac{6}{1-\frac12}=12$.
+
+::sa TH
+Chú ếch tham gia cuộc thi nhảy. Cú nhảy đầu tiên dài $1{,}2$ m, nhưng vì mỏi chân nên mỗi cú sau chỉ dài bằng một nửa cú trước. Dù nhảy mãi, tổng quãng đường của ếch cũng không vượt quá một giới hạn. Giới hạn đó là bao nhiêu mét?
+::key 2,4
+Tổng quãng đường là tổng của cấp số nhân lùi vô hạn có $u_1=1{,}2$, $q=\dfrac12$. Ta có $S=\dfrac{1{,}2}{1-\frac12}=2{,}4$ (m).
 :::

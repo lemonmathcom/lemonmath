@@ -157,6 +157,32 @@ point: (0, 4) "C" above-left
 point: (0, 0) "O" below-right
 :::
 
+Bài toán giao điểm của parabol và đường thẳng cũng có thể bắt đầu từ một buổi trang trí hội trường.
+
+:::example Căng dây đèn qua cổng hoa
+Cổng hoa của trường có dạng parabol $y=-\dfrac12x^2$ (đơn vị: mét, gốc toạ độ $O$ đặt tại đỉnh cổng). Hai chân cổng nằm trên mặt đất $y=-4{,}5$. Lớp 9A căng một dây đèn thẳng nối hai điểm trên cổng, nằm trên đường thẳng $y=-\dfrac12x-3$.
+
+a) Tính khoảng cách giữa hai chân cổng.
+
+b) Tìm toạ độ hai điểm buộc dây đèn và độ dài dây (làm tròn đến hàng phần trăm).
+
+**Lời giải.** a) Tại chân cổng, ta có $-\dfrac12x^2=-4{,}5$. Suy ra $x^2=9$, nên $x=3$ hoặc $x=-3$.
+
+Vậy khoảng cách giữa hai chân cổng là $3-(-3)=6$ (m).
+
+b) Hoành độ giao điểm của parabol và đường thẳng là nghiệm của phương trình
+$$-\frac12x^2=-\frac12x-3,\quad\text{hay}\quad x^2-x-6=0.$$
+
+Ta có $\Delta=(-1)^2-4\cdot1\cdot(-6)=25$, nên $x_1=3$, $x_2=-2$.
+
+Với $x=3$ thì $y=-\dfrac12\cdot3^2=-4{,}5$. Với $x=-2$ thì $y=-\dfrac12\cdot(-2)^2=-2$.
+
+Hai điểm buộc dây là $A(3; -4{,}5)$ và $B(-2; -2)$. Theo định lí Pythagore, ta có
+$$AB=\sqrt{(3+2)^2+(-4{,}5+2)^2}=\sqrt{31{,}25}\approx5{,}59\ (\text{m}).$$
+
+Vậy một đầu dây buộc ngay chân cổng bên phải, đầu kia ở điểm $B(-2; -2)$ và dây dài khoảng $5{,}59$ m.
+:::
+
 :::warning Lỗi hay gặp
 - **Quên điều kiện $a\neq0$ hoặc nhầm hướng mở.** **Dòng sai** cho rằng $y=-x^2$ mở lên trên. **Vì sao?** Khi $a<0$ thì $y\leq0$ với mọi $x$. **Sửa lại** $a<0$ thì parabol mở xuống dưới.
 - **Lập sai phương trình hoành độ giao điểm.** **Dòng sai** với $y=x^2$ và $y=2x+3$ viết $x^2-2x+3=0$. **Vì sao?** Chuyển $2x+3$ sang vế trái phải đổi dấu cả hai số hạng. **Sửa lại** $x^2-2x-3=0$.

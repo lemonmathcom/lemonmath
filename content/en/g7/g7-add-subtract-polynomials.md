@@ -501,4 +501,9 @@ The expression equals $x^2+x-6-x^2=x-6$; at $x=4$ it is $-2$.
 Find the coefficient of $x^2$ in the product $(x+2)(3x^2-x+1)$.
 ::key 5
 $(x+2)(3x^2-x+1)=3x^3+5x^2-x+2$, where $5x^2$ comes from $-x^2+6x^2$.
+
+::sa VD
+A guessing game: think of any number, add $4$, multiply the result by $3$, then subtract three times the number you first thought of. Without asking anything, Lemon guesses everyone's result. What is it?
+::key 12
+Let the number be $x$. The result is $3(x+4)-3x=3x+12-3x=12$, which does not depend on $x$.
 :::

@@ -472,4 +472,9 @@ $A-B=x^2-4xy+3y^2$. At $x=2$, $y=1$: $4-8+3=-1$.
 Find the value of $(x^2y+3xy-2)+(2x^2y-xy+5)$ at $x=1$, $y=2$.
 ::key 13
 The expression equals $3x^2y+2xy+3$. At $x=1$, $y=2$: $6+4+3=13$.
+
+::sa VD
+This Tết, Tí receives $x$ lucky envelopes of $50$ thousand đồng and $y$ envelopes of $20$ thousand đồng. He gives his little sister one envelope of each kind. When $x=6$ and $y=8$, how many thousand đồng does he have left?
+::key 390
+The amount left is $50x+20y-50-20=50x+20y-70$ (thousand đồng). When $x=6$ and $y=8$ this is $50\cdot6+20\cdot8-70=390$ (thousand đồng).
 :::

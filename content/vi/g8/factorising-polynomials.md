@@ -556,4 +556,9 @@ $65^2-35^2=(65-35)(65+35)=30\cdot100=3000$.
 Cho $x+y=5$ và $x-y=3$. Tính $x^2-y^2$.
 ::key 15
 $x^2-y^2=(x-y)(x+y)=3\cdot5=15$.
+
+::sa TH
+Cô bán kem trước cổng trường bán được $35$ que buổi sáng và $65$ que buổi chiều, mỗi que giá $12$ nghìn đồng. Hãy đặt nhân tử chung để nhẩm xem cả ngày cô thu về bao nhiêu nghìn đồng.
+::key 1200
+Số tiền là $12\cdot35+12\cdot65=12\cdot(35+65)=12\cdot100=1200$ (nghìn đồng).
 :::

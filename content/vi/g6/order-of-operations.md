@@ -332,5 +332,10 @@ $3\times8+25=24+25=49$.
 Tính $2\times[30-(4+6)]$.
 ::key 40
 $2\times[30-10]=2\times20=40$.
+
+::sa VD
+Nhóm $5$ bạn đi uống trà sữa. Mỗi bạn gọi một cốc giá $30$ nghìn đồng và thêm trân châu giá $5$ nghìn đồng. Cả nhóm có một phiếu giảm $25$ nghìn đồng cho hoá đơn. Nếu góp đều nhau thì mỗi bạn trả bao nhiêu nghìn đồng?
+::key 30
+Mỗi bạn trả $[5\cdot(30+5)-25]:5=[175-25]:5=150:5=30$ (nghìn đồng). Phiếu giảm giá vừa đủ để trân châu thành miễn phí.
 :::
 

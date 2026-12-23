@@ -563,4 +563,9 @@ Cần $1{,}08^t\ge3$, tức $t\ge\dfrac{\ln3}{\ln1{,}08}\approx14{,}3$ nên $t=1
 Nghiệm của phương trình $5^{2x-1}=40$ là bao nhiêu (làm tròn đến hàng phần mười)?
 ::key 1,6
 $2x-1=\log_540\approx2{,}292$, suy ra $x\approx\dfrac{3{,}292}{2}\approx1{,}6$.
+
+::sa VD
+Mẹ pha một cốc ca cao nóng. Sau $t$ phút, nhiệt độ của ca cao là $T(t)=25+60\cdot0{,}9^t$ (°C). Hà chỉ uống được khi ca cao nguội còn $40$ °C. Hà phải chờ bao nhiêu phút (làm tròn kết quả đến hàng phần mười)?
+::key 13,2
+Ta có $25+60\cdot0{,}9^t=40\iff0{,}9^t=\dfrac{15}{60}=0{,}25$. Do đó $t=\log_{0{,}9}0{,}25\approx13{,}2$ (phút).
 :::

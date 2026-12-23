@@ -728,4 +728,9 @@ Ta có $|x|<3{,}5$ nên $-3{,}5<x<3{,}5$, tức $x\in\{-3; -2; -1; 0; 1; 2; 3\}$
 Số đối của $-\dfrac7{20}$ viết dưới dạng số thập phân là bao nhiêu?
 ::key 0,35
 Số đối của $-\dfrac7{20}$ là $\dfrac7{20}=\dfrac{35}{100}=0{,}35$.
+
+::sa VD
+Trong bể cá nhà Mai, so với mặt nước, cá vàng đang ở vị trí $-0{,}35$ m, cá bảy màu ở $-\dfrac{2}{5}$ m và chú rùa nhỏ ở $-\dfrac{3}{8}$ m. Con vật ở sâu nhất cách mặt nước bao nhiêu mét (viết dưới dạng số thập phân)?
+::key 0,4
+Ta có $-\dfrac{2}{5}=-0{,}4$ và $-\dfrac{3}{8}=-0{,}375$. Vì $-0{,}4<-0{,}375<-0{,}35$ nên cá bảy màu ở sâu nhất, cách mặt nước $0{,}4$ m.
 :::

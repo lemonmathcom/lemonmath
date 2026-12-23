@@ -728,4 +728,9 @@ We have $|x|<3.5$, so $-3.5<x<3.5$, that is $x\in\{-3, -2, -1, 0, 1, 2, 3\}$: $7
 Write the opposite of $-\dfrac7{20}$ as a decimal.
 ::key 0.35
 The opposite of $-\dfrac7{20}$ is $\dfrac7{20}=\dfrac{35}{100}=0.35$.
+
+::sa VD
+In Mai's fish tank, measured from the surface of the water, the goldfish is at $-0.35$ m, the guppy at $-\dfrac{2}{5}$ m and the little turtle at $-\dfrac{3}{8}$ m. How far below the surface is the deepest animal, in metres (as a decimal)?
+::key 0.4
+We have $-\dfrac{2}{5}=-0.4$ and $-\dfrac{3}{8}=-0.375$. Since $-0.4<-0.375<-0.35$, the guppy is deepest, $0.4$ m below the surface.
 :::

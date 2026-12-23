@@ -144,6 +144,23 @@ Vậy $AE=9{,}6$ m và $EC=14{,}4$ m.
 *Nhìn lại.* Kiểm tra bằng tỉ số còn lại: $DB=30-12=18$ m, $\dfrac{AD}{DB}=\dfrac{12}{18}=\dfrac23$ và $\dfrac{AE}{EC}=\dfrac{9{,}6}{14{,}4}=\dfrac23$. Hai tỉ số bằng nhau nên kết quả đúng.
 :::
 
+Định lí Thalès còn cho bạn một mẹo thủ công: chia đều một đoạn thẳng mà không cần làm phép chia.
+
+:::example Chia đều dải ruy băng bằng tờ giấy kẻ ngang
+Lan có dải ruy băng dài $17$ cm và muốn đánh dấu để cắt thành $5$ phần bằng nhau. Trên tờ giấy có các dòng kẻ song song và cách đều nhau, Lan đặt ruy băng nằm nghiêng sao cho đầu $A$ ở dòng thứ nhất, đầu $B$ ở dòng thứ sáu. Ruy băng cắt dòng thứ hai tại $M$. Chứng minh $AM$ đúng bằng một phần năm dải ruy băng và tính $AM$.
+
+**Lời giải.** Kẻ $AC$ vuông góc với các dòng kẻ ($C$ nằm trên dòng thứ sáu). Gọi $N$ là giao điểm của $AC$ với dòng thứ hai.
+
+Từ dòng thứ nhất đến dòng thứ sáu có $5$ khoảng cách bằng nhau, nên $\dfrac{AN}{AC}=\dfrac15$.
+
+Xét tam giác $ABC$ có $MN\parallel BC$ (hai dòng kẻ song song), theo định lí Thalès, ta có
+$$\frac{AM}{AB}=\frac{AN}{AC}=\frac15.$$
+
+Suy ra $AM=\dfrac15AB=\dfrac{17}{5}=3{,}4$ (cm).
+
+Vậy $AM$ đúng bằng một phần năm dải ruy băng và dài $3{,}4$ cm. Các dòng kẻ tiếp theo cho Lan những vị trí cắt còn lại.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Lập tỉ số lẫn lộn.** **Dòng sai** $\dfrac{AD}{DB}=\dfrac{AE}{AC}$. **Vì sao?** Vế trái so một phần với một phần, vế phải so một phần với cả cạnh. **Sửa lại** $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ hoặc $\dfrac{AD}{AB}=\dfrac{AE}{AC}$.
 - **Dùng định lí Thalès khi chưa có song song.** **Dòng sai** lấy $D\in AB$, $E\in AC$ bất kì rồi viết $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. **Vì sao?** Đẳng thức này chỉ đúng khi $DE\parallel BC$. **Sửa lại** Phải có $DE\parallel BC$ trước khi viết các tỉ số.
@@ -475,4 +492,9 @@ $\dfrac{AE}{15}=\dfrac4{10}$ nên $AE=6$ cm.
 Tam giác $ABC$ có $DE\parallel BC$ ($D\in AB$, $E\in AC$), $AD=2$ cm, $DB=3$ cm và $AC=10$ cm. Tính $AE$ (cm).
 ::key 4
 $\dfrac{AD}{AB}=\dfrac25$ nên $AE=\dfrac25\cdot10=4$ cm.
+
+::sa VD
+Nhóm của Mai làm khung cây thông bằng gỗ hình tam giác $ABC$ có $AB=5$ m. Các bạn muốn đóng thanh ngang $MN$ song song với $BC$ để treo đèn ($M\in AB$, $N\in AC$). Đầu $N$ đã được đóng tại vị trí $AN=\dfrac{2}{5}AC$. Phải đóng đầu $M$ cách đỉnh $A$ bao nhiêu mét?
+::key 2
+Vì $MN\parallel BC$ nên $\dfrac{AM}{AB}=\dfrac{AN}{AC}=\dfrac{2}{5}$. Suy ra $AM=\dfrac{2}{5}\cdot5=2$ (m).
 :::

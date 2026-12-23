@@ -125,6 +125,32 @@ Vì $MO$ là tia phân giác của $\widehat{AMB}$ nên $\widehat{AMB}=60^\circ$
 Vậy $MA=AB=5\sqrt3\approx8{,}66$ cm, $\widehat{AMB}=60^\circ$.
 :::
 
+Ba vị trí tương đối của đường thẳng và đường tròn hiện ra rất rõ trên một bãi cỏ đang tưới.
+
+:::example Chú mèo ghét nước nên đi lối nào?
+Vòi phun nước đặt tại điểm $O$ làm ướt một hình tròn bán kính $3$ m. Có ba lối đi thẳng $a$, $b$, $c$ cách vòi lần lượt $2$ m; $3$ m; $4{,}5$ m. Chú mèo Mướp muốn đi hết lối đi mà không bị ướt.
+
+a) Xét vị trí tương đối của mỗi lối đi với đường tròn $(O; 3\text{ m})$. Mướp nên chọn lối nào?
+
+b) Nếu vội mà đi nhầm lối $a$ thì Mướp bị ướt trên đoạn dài bao nhiêu mét (làm tròn đến hàng phần trăm)?
+
+**Lời giải.** a) Gọi $d$ là khoảng cách từ $O$ đến lối đi, bán kính là $R=3$ m.
+
+- Lối $a$: $d=2<3$ nên $a$ cắt đường tròn tại hai điểm.
+- Lối $b$: $d=3=R$ nên $b$ tiếp xúc với đường tròn.
+- Lối $c$: $d=4{,}5>3$ nên $c$ và đường tròn không giao nhau.
+
+Vậy Mướp nên chọn lối $c$. Đi lối $b$ thì vẫn chạm mép nước tại đúng một điểm.
+
+b) Gọi $A$, $B$ là hai giao điểm của lối $a$ với đường tròn, $H$ là chân đường vuông góc kẻ từ $O$ đến $a$. Khi đó $H$ là trung điểm của $AB$.
+
+Xét tam giác $OHA$ vuông tại $H$, ta có $HA=\sqrt{OA^2-OH^2}=\sqrt{3^2-2^2}=\sqrt5$ (m).
+
+Suy ra $AB=2\sqrt5\approx4{,}47$ (m).
+
+Vậy Mướp bị ướt trên đoạn dài khoảng $4{,}47$ m.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Đo $d$ đến một điểm bất kì của đường thẳng.** **Dòng sai** "$M\in a$, $OM=7>5$ nên $a$ không giao $(O; 5)$". **Vì sao?** $d=OH$ với $OH\perp a$, ngắn hơn $OM$. **Sửa lại** Tính $OH$.
 - **Kết luận tiếp tuyến khi chưa đủ điều kiện.** **Dòng sai** "$a\perp OA$ nên $a$ là tiếp tuyến". **Vì sao?** Còn cần $A$ thuộc đường tròn. **Sửa lại** Kiểm tra cả hai điều kiện.
@@ -396,4 +422,9 @@ Nửa dây dài $3$ cm, nên $R=\sqrt{4^2+3^2}=5$ cm.
 Hai tiếp tuyến $MA$, $MB$ của đường tròn $(O)$ có $MA=7{,}5$ cm. Tiếp tuyến tại một điểm $C$ trên cung nhỏ $AB$ cắt $MA$, $MB$ tại $D$, $E$. Tính chu vi (đơn vị: cm) của tam giác $MDE$.
 ::key 15
 $DC=DA$ và $EC=EB$, nên chu vi bằng $MA+MB=15$ cm.
+
+::sa VD
+Bộ phát Wi-Fi của trường phủ sóng trong hình tròn bán kính $20$ m. Hành lang thẳng của lớp Nam cách bộ phát $12$ m. Đoạn hành lang có sóng Wi-Fi dài bao nhiêu mét?
+::key 32
+Vì $12<20$ nên hành lang cắt đường tròn tại hai điểm. Nửa đoạn có sóng dài $\sqrt{20^2-12^2}=16$ (m), nên cả đoạn dài $2\cdot16=32$ (m).
 :::

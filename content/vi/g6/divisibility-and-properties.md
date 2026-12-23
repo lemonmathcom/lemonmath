@@ -364,5 +364,10 @@ $\text{Ư}(20)=\{1;2;4;5;10;20\}$.
 Thay $*$ bởi chữ số nào để $\overline{47*}$ chia hết cho $9$?
 ::key 7
 $4+7+*=11+*$ chia hết cho $9$ nên $*=7$.
+
+::sa VD
+Hộp kẹo của bà có từ $40$ đến $50$ viên. Chia đều cho $2$ cháu thì vừa hết, chia đều cho $5$ cháu cũng vừa hết. Nhưng khi cả $3$ cháu cùng về chơi, chia đều xong lại thừa đúng $2$ viên cho bà. Hộp kẹo có bao nhiêu viên?
+::key 50
+Số kẹo chia hết cho cả $2$ và $5$ nên có chữ số tận cùng là $0$, tức là $40$ hoặc $50$. Ta có $40$ chia cho $3$ dư $1$, còn $50$ chia cho $3$ dư $2$. Vậy hộp có $50$ viên.
 :::
 

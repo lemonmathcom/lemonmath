@@ -486,4 +486,9 @@ The probability that neither machine fails is $0.98\cdot0.97=0.9506=95.06\%$, wh
 Two independent trials have the same success probability $p$. The probability that both trials fail is $0.09$. Find $p$.
 ::key 0.7
 We have $(1-p)^2=0.09$ and $1-p\ge0$, so $1-p=0.3$ and $p=0.7$.
+
+::sa TH
+The forecast says the probability of rain this afternoon is $0.3$. Nam is forgetful: the probability that he has left his raincoat at home is $0.2$. Assume the two are independent. Find the probability that it rains this afternoon and Nam has forgotten his raincoat.
+::key 0.06
+The events are independent, so the probability is $0.3\cdot0.2=0.06$.
 :::

@@ -517,4 +517,9 @@ Thương là $x^2+2x+4$; tại $x=1$ bằng $1+2+4=7$.
 Tìm số dư trong phép chia $(x^3-3x^2+3x+5):(x-1)$.
 ::key 6
 $x^3-3x^2+3x+5=(x-1)(x^2-2x+1)+6$.
+
+::sa VD
+Câu lạc bộ mĩ thuật vẽ một bức tranh tường hình chữ nhật có diện tích $x^2+9x+20$ (dm²) và chiều rộng $x+4$ (dm). Các bạn muốn treo dây đèn dọc theo cạnh dài. Khi $x=6$, cạnh dài của bức tranh bằng bao nhiêu đề-xi-mét?
+::key 11
+Ta có $(x^2+9x+20):(x+4)=x+5$. Khi $x=6$, chiều dài là $6+5=11$ (dm).
 :::

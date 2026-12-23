@@ -551,4 +551,9 @@ $\dfrac{28}{80}\cdot100\%=35\%$.
 What is the representative value of the class $[12.5, 17.5)$?
 ::key 15
 $\dfrac{12.5+17.5}{2}=15$.
+
+::sa TH
+A vet records the weights (kg) of $20$ cats. The class $[3, 4)$ has $5$ cats, $[4, 5)$ has $8$, $[5, 6)$ has $5$ and $[6, 7)$ has $2$. The vet advises cats weighing $5$ kg or more to eat less pâté. What percentage of the cats does this advice concern?
+::key 35
+Cats weighing $5$ kg or more are in the classes $[5, 6)$ and $[6, 7)$, which contain $5+2=7$ cats. The percentage is $\dfrac{7}{20}\cdot100\%=35\%$.
 :::

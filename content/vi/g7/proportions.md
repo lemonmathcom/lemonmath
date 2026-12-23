@@ -458,4 +458,9 @@ $\dfrac x5=\dfrac y3=\dfrac{24}8=3$, nên $x=5\cdot3=15$.
 Tìm $x$, biết $\dfrac{0{,}6}x=\dfrac{1{,}2}5$ (viết dưới dạng số thập phân).
 ::key 2,5
 $1{,}2x=0{,}6\cdot5=3$, nên $x=3:1{,}2=2{,}5$.
+
+::sa VD
+Công thức nước chanh của lớp 7A là cứ $2$ quả chanh thì pha với $3$ thìa đường. Hôm liên hoan, lớp vắt hết $14$ quả chanh. Cần bao nhiêu thìa đường để nước chanh vẫn ngon như công thức?
+::key 21
+Gọi số thìa đường là $x$. Ta có $\dfrac{x}{14}=\dfrac{3}{2}$, nên $x=\dfrac{3\cdot14}{2}=21$ (thìa).
 :::

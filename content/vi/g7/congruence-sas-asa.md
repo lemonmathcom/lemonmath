@@ -578,4 +578,9 @@ $\triangle ABT=\triangle CBD$ (g.c.g) nên $AT=CD=28$ m.
 Cho tứ giác $ABCD$ có $AB\parallel CD$, $AB=CD=5$ cm và $BC=7$ cm, trong đó $B$, $D$ khác phía đối với $AC$. Tính $AD$ (đơn vị: cm).
 ::key 7
 $\triangle ABC=\triangle CDA$ (c.g.c) nên $AD=BC=7$ cm.
+
+::sa TH
+Muốn đo bề rộng bên trong một chiếc lọ gốm, Minh bắt vít hai thanh tre $AC$ và $BD$ tại trung điểm $O$ của mỗi thanh. Minh luồn hai đầu $C$, $D$ vào lọ cho chạm hai thành, rồi đo bên ngoài được $AB=6{,}4$ cm. Lòng lọ chỗ $CD$ rộng bao nhiêu xăng-ti-mét?
+::key 6,4
+Xét hai tam giác $OAB$ và $OCD$ có $OA=OC$, $OB=OD$ và hai góc ở đỉnh $O$ bằng nhau (đối đỉnh). Do đó $\triangle OAB=\triangle OCD$ (c.g.c), nên $CD=AB=6{,}4$ cm.
 :::

@@ -337,5 +337,10 @@ $3\times3\times3\times3=81$.
 Giá trị của $5^8:5^6$ là bao nhiêu?
 ::key 25
 $5^8:5^6=5^2=25$.
+
+::sa VD
+Minh gấp đôi một tờ báo, rồi lại gấp đôi, cứ như vậy đúng $6$ lần. Lúc này xấp giấy trên tay Minh dày bao nhiêu lớp?
+::key 64
+Mỗi lần gấp, số lớp giấy tăng gấp $2$. Sau $6$ lần gấp có $2^6=64$ (lớp).
 :::
 

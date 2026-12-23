@@ -503,4 +503,9 @@ We have $F(x)=2x^3-2x^2+3x+C$ and $F(0)=C=-2$. So $F(2)=16-8+6-2=12$.
 Let $F(x)$ be the antiderivative of the function $f(x)=e^x+\dfrac1x$ on $(0, +\infty)$ that satisfies $F(1)=e$. Find $F(2)$ (give your answer to 1 decimal place).
 ::key 8.1
 We have $F(x)=e^x+\ln x+C$. Since $F(1)=e+C=e$, $C=0$. So $F(2)=e^2+\ln2\approx7.389+0.693\approx8.1$.
+
+::sa TH
+When Hà plants it, a luffa vine is $10$ cm tall. After $t$ days it is growing at a rate of $h'(t)=2t+3$ (cm per day). How tall is the vine after $5$ days, in centimetres?
+::key 50
+We have $h(t)=\displaystyle\int(2t+3)\,dt=t^2+3t+C$. Since $h(0)=10$, $C=10$. Hence $h(5)=25+15+10=50$ (cm).
 :::

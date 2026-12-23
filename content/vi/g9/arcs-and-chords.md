@@ -394,4 +394,9 @@ $OH=\sqrt{17^2-15^2}=\sqrt{64}=8$ (cm).
 Ba điểm chia một đường tròn thành ba cung có số đo tỉ lệ với $2$, $3$, $4$. Tính số đo (đơn vị: độ) của cung nhỏ nhất.
 ::key 80
 Tổng ba cung là $360^\circ$, mỗi phần bằng $\dfrac{360^\circ}{9}=40^\circ$, nên cung nhỏ nhất là $2\cdot40^\circ=80^\circ$.
+
+::sa TH
+Chiếc pizza tròn được cắt qua tâm thành $8$ miếng bằng nhau. Nam ăn liền ba miếng cạnh nhau rồi mới nhớ ra phải phần em. Phần vỏ bánh còn lại là một cung tròn có số đo bao nhiêu độ?
+::key 225
+Mỗi miếng ứng với cung $360^\circ:8=45^\circ$. Nam đã ăn $3\cdot45^\circ=135^\circ$, nên cung còn lại có số đo $360^\circ-135^\circ=225^\circ$.
 :::

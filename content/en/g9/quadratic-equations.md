@@ -560,4 +560,9 @@ $\Delta=1+48=49$, $x=\dfrac{-1\pm7}{2}$, that is $x=3$ or $x=-4$.
 Find the smaller root of the equation $2x^2-5x-3=0$ (give your answer as a decimal).
 ::key -0.5
 $\Delta=25+24=49$, $x=\dfrac{5\pm7}{4}$, that is $x=3$ or $x=-0.5$.
+
+::sa VD
+At the end of the school year, each member of a group writes a card to every other member. The group writes $90$ cards altogether. How many members are there?
+::key 10
+Let the number of members be $n$ ($n\in\mathbb{N}$, $n\ge2$). Each writes $n-1$ cards, so $n(n-1)=90$, or $n^2-n-90=0$. Here $\Delta=361$, so $n=10$ or $n=-9$ (rejected).
 :::

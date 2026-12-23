@@ -517,4 +517,9 @@ $2x^3y\cdot(-5xy^2)=-10x^4y^3$, bậc là $4+3=7$.
 Tính giá trị của đơn thức $-2x^2y$ tại $x=3$, $y=-1$.
 ::key 18
 $-2\cdot3^2\cdot(-1)=-2\cdot9\cdot(-1)=18$.
+
+::sa VD
+Chiếc bánh chưng nhà Hoa có mặt hình vuông cạnh $x$ cm và dày bằng $\dfrac13$ cạnh. Thể tích của bánh là một đơn thức của $x$. Khi $x=15$, thể tích bánh bằng bao nhiêu xăng-ti-mét khối?
+::key 1125
+Thể tích của bánh là $x\cdot x\cdot\dfrac13x=\dfrac13x^3$ (cm³). Khi $x=15$, ta được $\dfrac13\cdot15^3=\dfrac13\cdot3375=1125$ (cm³).
 :::

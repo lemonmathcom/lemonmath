@@ -420,4 +420,9 @@ $25\times16=400$, tổng hai chữ số thập phân nên tích là $4{,}00=4$.
 Một hình vuông có cạnh $0{,}3$ m. Diện tích hình vuông là bao nhiêu mét vuông?
 ::key 0,09
 $0{,}3\times0{,}3$: $3\times3=9$ và tổng hai chữ số thập phân nên tích là $0{,}09$ ($\text{m}^2$).
+
+::sa TH
+Chú ốc sên bò sang vườn bên cạnh thăm bạn. Mỗi giờ chú bò được $0{,}6$ m. Sau $2{,}5$ giờ thì chú tới nơi. Quãng đường chú ốc sên đã bò dài bao nhiêu mét?
+::key 1,5
+Quãng đường chú ốc sên đã bò là $0{,}6\times2{,}5=1{,}5$ (m).
 :::

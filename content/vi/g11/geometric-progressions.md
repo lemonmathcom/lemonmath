@@ -500,4 +500,9 @@ $S_5=\dfrac{2\left(3^5-1\right)}{3-1}=3^5-1=242$.
 Trong cấp số nhân $1, 2, 4, 8, \dots$, số hạng đầu tiên lớn hơn $1000$ là số hạng thứ mấy?
 ::key 11
 $u_n=2^{n-1}$; $2^9=512<1000<1024=2^{10}$, nên $n-1=10$ và $n=11$.
+
+::sa TH
+Tối đầu tiên, Linh đọc $3$ trang của một cuốn tiểu thuyết trinh thám. Truyện càng đọc càng cuốn nên mỗi tối Linh đọc số trang gấp đôi tối hôm trước. Sau $7$ tối thì Linh đọc xong. Cuốn sách có bao nhiêu trang?
+::key 381
+Số trang mỗi tối là cấp số nhân có $u_1=3$, $q=2$. Ta có $S_7=\dfrac{3(2^7-1)}{2-1}=3\cdot127=381$ (trang).
 :::

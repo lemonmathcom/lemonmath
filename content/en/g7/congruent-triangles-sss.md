@@ -273,6 +273,26 @@ Hence $\triangle OAC\equiv\triangle OBC$ (SSS). So $\angle AOC=\angle BOC$ (corr
 Since $C$ lies inside the angle $xOy$, the ray $OC$ lies between the rays $Ox$ and $Oy$. So $OC$ is the bisector of the angle $xOy$.
 :::
 
+Without a spirit level, a builder can still tell whether a floor is horizontal. The secret is the side–side–side case.
+
+:::example Checking a floor with a piece of string
+A builder makes an A-shaped wooden frame with legs $AB=AC$ and marks the midpoint $M$ of the crossbar $BC$. From the top $A$ he hangs a string with a stone tied to it. The string comes to rest and passes exactly through $M$. Why can he conclude that the bar $BC$ is horizontal?
+
+**Solution.** In triangles $ABM$ and $ACM$ we have:
+
+- $AB=AC$ (given);
+- $MB=MC$ ($M$ is the midpoint of $BC$);
+- $AM$ is a common side.
+
+Hence $\triangle ABM=\triangle ACM$ (SSS). It follows that $\angle AMB=\angle AMC$ (corresponding angles).
+
+Angles $AMB$ and $AMC$ lie on a straight line, so $\angle AMB+\angle AMC=180^\circ$. Each angle is therefore $180^\circ\div2=90^\circ$, which means $AM\perp BC$.
+
+A string with a stone on it always hangs vertically. The bar $BC$ is perpendicular to the string, so $BC$ is horizontal.
+
+So if the frame stands on a floor and the string passes through $M$, that part of the floor is level.
+:::
+
 :::warning Common mistakes
 - **Writing the vertices in the wrong order.** **Incorrect** we have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\equiv\triangle NMP$. **Why?** That says $A$ corresponds to $N$, but $A$ corresponds to $M$. **Correction** $\triangle ABC\equiv\triangle MNP$.
 - **Thinking that equal angles are enough.** **Incorrect** "Two equilateral triangles both have three angles of $60^\circ$, so they are congruent." **Why?** An equilateral triangle of side $3$ cm and one of side $5$ cm have the same angles but do not fit on each other. **Correction** We need three pairs of equal *sides* (SSS).
@@ -570,4 +590,9 @@ $\angle F=\angle C=180^\circ-48^\circ-67^\circ=65^\circ$.
 In quadrilateral $ABCD$ we have $AB=AD$, $CB=CD$ and $\angle BAC=32^\circ$, and the ray $AC$ lies inside the angle $BAD$. Find the angle $BAD$ (in degrees).
 ::key 64
 $\triangle ABC\equiv\triangle ADC$ (SSS), so $\angle DAC=\angle BAC=32^\circ$, hence $\angle BAD=32^\circ+32^\circ=64^\circ$.
+
+::sa TH
+Tí's kite is a quadrilateral $ABCD$ with $AB=AD=40$ cm and $CB=CD=60$ cm, and a bamboo stick $AC$ as its spine. Tí has just measured $\angle ABC=115^\circ$ when the wind picks up and he runs off to fly it. What is angle $ADC$, which he had no time to measure, in degrees?
+::key 115
+Triangles $ABC$ and $ADC$ have $AB=AD$, $CB=CD$ and the side $AC$ in common. Hence $\triangle ABC=\triangle ADC$ (SSS), so $\angle ADC=\angle ABC=115^\circ$.
 :::

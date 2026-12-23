@@ -547,4 +547,9 @@ $5\dfrac23=\dfrac{5\cdot3+2}{3}=\dfrac{17}{3}$ nên $x=17$.
 Có bao nhiêu số nguyên $x$ thoả mãn $\dfrac{1}{3}<\dfrac{x}{6}<\dfrac{3}{2}$?
 ::key 6
 Quy đồng mẫu $6$: $\dfrac26<\dfrac{x}{6}<\dfrac96$ nên $2<x<9$. Các số đó là $3$; $4$; $5$; $6$; $7$; $8$, gồm $6$ số.
+
+::sa VD
+Cuối buổi dã ngoại, pin điện thoại của Nam còn $\dfrac{3}{8}$, của Lan còn $\dfrac{2}{5}$, của Minh còn $\dfrac{7}{20}$. Cả nhóm nhờ bạn còn nhiều pin nhất gọi xe về. Máy của bạn đó còn bao nhiêu phần trăm pin?
+::key 40
+Quy đồng mẫu số $40$, ta được $\dfrac{3}{8}=\dfrac{15}{40}$, $\dfrac{2}{5}=\dfrac{16}{40}$, $\dfrac{7}{20}=\dfrac{14}{40}$. Máy của Lan còn nhiều pin nhất, và $\dfrac{2}{5}=40\%$.
 :::

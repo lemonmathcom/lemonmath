@@ -394,4 +394,9 @@ $OH=\sqrt{17^2-15^2}=\sqrt{64}=8$ (cm).
 Three points split a circle into three arcs whose measures are in the ratio $2:3:4$. Find the measure (in degrees) of the smallest arc.
 ::key 80
 The arcs add up to $360^\circ$; one part is $\dfrac{360^\circ}{9}=40^\circ$, so the smallest arc is $80^\circ$.
+
+::sa TH
+A round pizza is cut through the centre into $8$ equal slices. Nam eats three slices next to one another before he remembers to save some for his brother. The crust that is left forms an arc. What is the measure of this arc, in degrees?
+::key 225
+Each slice corresponds to an arc of $360^\circ\div8=45^\circ$. Nam has eaten $3\cdot45^\circ=135^\circ$, so the remaining arc measures $360^\circ-135^\circ=225^\circ$.
 :::

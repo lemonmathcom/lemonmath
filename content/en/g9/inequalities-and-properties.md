@@ -457,4 +457,9 @@ They are $-2$, $-1$, $0$, $1$, $2$ ($-3$ is excluded, $2$ is included).
 Find the least value of the expression $(x-3)^2+4$.
 ::key 4
 $(x-3)^2\ge0$, so the expression is $\ge4$, and it equals $4$ when $x=3$.
+
+::sa TH
+A bubble-tea shop delivers free of charge for orders of $150$ thousand đồng or more. Hà has chosen two cups at $38$ thousand đồng each. At least how many thousand đồng more must she and her friends order to get free delivery?
+::key 74
+Let the extra amount be $x$ (thousand đồng). We need $76+x\ge150$. Adding $-76$ to both sides gives $x\ge74$.
 :::

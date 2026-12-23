@@ -120,6 +120,23 @@ $$DK=MK\tan35^\circ=15\tan35^\circ\approx10.50;\qquad DF=DK+KF\approx10.50+1.5=1
 So the flagpole is about $12.0$ m tall.
 :::
 
+Nobody climbs into the sky to measure the height of a kite. The string and one angle are enough.
+
+:::example How high is the kite?
+On a summer afternoon Bình flies a kite from the top of a dyke. The string is pulled straight, is $50$ m long and makes an angle of $60^\circ$ with the horizontal. Bình's hand holds the string $1.5$ m above the dyke. How high is the kite above the dyke, in metres (to 1 decimal place)?
+
+**Solution.** Let $A$ be the hand, $B$ the kite and $C$ the foot of the perpendicular from $B$ to the horizontal line through $A$.
+
+In triangle $ABC$, right-angled at $C$, with $AB=50$ m and $\angle A=60^\circ$, we have
+$$BC=AB\cdot\sin A=50\cdot\sin60^\circ=25\sqrt3\approx43.3\ (\text{m}).$$
+
+Adding the height of the hand gives $43.3+1.5=44.8$ (m).
+
+So the kite is about $44.8$ m above the dyke.
+
+**Remark.** A real kite string sags a little, so the true height is slightly less than this.
+:::
+
 :::warning Common mistakes
 - **Choosing the wrong ratio.** **Incorrect** $AC=BC\cos B$. **Why?** $AC$ is opposite angle $B$, so it goes with sine. **Correction** $AC=BC\sin B$ (or $BC\cos C$).
 - **Dividing instead of multiplying.** **Incorrect** $AC=\dfrac{AB}{\tan B}$. **Why?** $\tan B=\dfrac{AC}{AB}$, so $AC=AB\tan B$. **Correction** Divide only when the side you want is in the denominator, for example $BC=\dfrac{AC}{\sin B}$.

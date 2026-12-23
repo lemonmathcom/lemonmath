@@ -502,4 +502,9 @@ $\angle D=360^\circ-(85^\circ+95^\circ+100^\circ)=360^\circ-280^\circ=80^\circ$.
 The four angles of a quadrilateral are in the ratio $1:3:4:4$. Find the smallest angle (in degrees).
 ::key 30
 The parts add up to $12$, so each part is $30^\circ$, and the smallest angle is $1\cdot30^\circ=30^\circ$.
+
+::sa TH
+Minh cuts out a paper kite in the shape of a quadrilateral. The angle at the head is $80^\circ$ and the two angles at the wings are both $110^\circ$. How large is the angle at the tail, where the ribbon is tied, in degrees?
+::key 60
+The angles of a quadrilateral add up to $360^\circ$. The angle at the tail is $360^\circ-80^\circ-2\cdot110^\circ=60^\circ$.
 :::

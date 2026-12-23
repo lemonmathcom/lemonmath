@@ -496,4 +496,9 @@ Half of the diagonals are $12$ cm and $5$ cm, so the side is $\sqrt{144+25}=13$ 
 A square has perimeter $36$ cm. Find its side (cm).
 ::key 9
 The side of the square is $36:4=9$ cm.
+
+::sa VD
+Hùng makes a rhombus-shaped kite from two bamboo sticks of length $48$ cm and $64$ cm, crossing at right angles at the midpoint of each stick. He runs a string all the way round the edge. How long is the string, in centimetres?
+::key 160
+The sticks are the diagonals of the rhombus, and half of each is $24$ cm and $32$ cm. Each side is $\sqrt{24^2+32^2}=\sqrt{1600}=40$ (cm) long, so the string is $4\cdot40=160$ (cm) long.
 :::

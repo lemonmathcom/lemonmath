@@ -566,6 +566,11 @@ $n^2+1$ chia hết cho $5$ khi $n$ chia $5$ dư $2$ hoặc dư $3$ (khi đó $n^
 Xét khẳng định "Với mọi số tự nhiên $n$, số $n^2+n+41$ là số nguyên tố". Tìm số tự nhiên $n$ nhỏ nhất là phản ví dụ của khẳng định này.
 ::key 40
 Với $n=40$: $40^2+40+41=40\cdot41+41=41^2=1681$, không phải số nguyên tố. Kiểm tra bằng máy với $n=0, 1, \dots, 39$ đều cho số nguyên tố, nên $40$ là phản ví dụ nhỏ nhất.
+
+::sa VDC
+Trên bàn có ba chiếc hộp, đúng một hộp đựng kẹo. Hộp $1$ ghi: "Kẹo ở hộp này". Hộp $2$ ghi: "Kẹo không ở hộp này". Hộp $3$ ghi: "Kẹo không ở hộp $1$". Biết rằng chỉ có đúng một câu là mệnh đề đúng. Kẹo ở hộp số mấy?
+::key 2
+Nếu kẹo ở hộp $1$ thì câu $1$ và câu $2$ cùng đúng (loại). Nếu kẹo ở hộp $3$ thì câu $2$ và câu $3$ cùng đúng (loại). Nếu kẹo ở hộp $2$ thì chỉ câu $3$ đúng. Vậy kẹo ở hộp $2$.
 :::
 
 :::quiz Tìm lỗi sai

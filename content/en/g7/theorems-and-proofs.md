@@ -259,6 +259,28 @@ So the two crossbars are parallel.
 *Look back.* We did not need to measure the distance between the bars. Two right angles are enough. If one bar were welded at a slant, the angles would no longer be equal and the conclusion would fail.
 :::
 
+Hypothesis, conclusion and the direction of an argument are not only for geometry. Detectives need them too.
+
+:::example Who ate the cake?
+The cream cake on the table has vanished. Tí says something that everyone in the family accepts as true: "If Mướp the cat ate the cake, then Mướp has cream on his whiskers."
+
+a) Identify the hypothesis and the conclusion in Tí's sentence.
+
+b) Tí sees cream on Mướp's whiskers and concludes that Mướp ate the cake. Is this argument certain?
+
+c) If Mướp's whiskers are perfectly clean, is it certain that Mướp did not eat the cake?
+
+**Solution.** a) The part between "If" and "then" is the hypothesis: Mướp ate the cake. The part after "then" is the conclusion: Mướp has cream on his whiskers.
+
+b) Tí has argued backwards, from the conclusion to the hypothesis. The sentence guarantees only one direction: eating the cake leaves cream on the whiskers. There could be cream because Mướp only sniffed the plate.
+
+So Tí's argument is not certain.
+
+c) Suppose Mướp did eat the cake. By Tí's sentence, his whiskers would have cream on them. This contradicts the clean whiskers, so what we supposed is false.
+
+So it is certain that Mướp did not eat the cake.
+:::
+
 :::warning Common mistakes
 - **Measuring a few figures and calling it a proof.** **Incorrect** "I measured five figures and $\angle xOy=\angle x'Oy'$ every time, so we are done". **Why?** Measuring only checks particular figures and may fail for others. **Correction** Argue from reasons.
 - **Using what you want to prove as a reason.** **Incorrect** proving that vertically opposite angles are equal and writing "because vertically opposite angles are equal". **Why?** The argument goes in a circle. **Correction** Use the property of adjacent supplementary angles, which is already known.
@@ -588,4 +610,9 @@ Vertically opposite angles are equal, so $3x-5=x+25$, giving $2x=30$ and $x=15$.
 The bisectors of two adjacent supplementary angles make an angle of how many degrees?
 ::key 90
 By the theorem proved in Example 3, that angle is $90^\circ$.
+
+::sa TH
+A straight road crosses a railway whose two rails are parallel. The acute angle between the road and the first rail is $75^\circ$. You need not cross the track to measure again, because the theorem on alternate angles gives the result. What is the alternate angle at the second rail, in degrees?
+::key 75
+When a line crosses two parallel lines, alternate angles are equal. The angle is $75^\circ$.
 :::

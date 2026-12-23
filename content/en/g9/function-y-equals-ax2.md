@@ -163,6 +163,26 @@ So the marble reaches the ground after $3$ seconds; after $2$ seconds it is $25$
 
 **Connections.** This lesson builds on functions, graphs (grade 8) and square roots. Solving $ax^2=k$ is the simplest case of a [quadratic equation in one unknown](lesson:quadratic-equations). Parabolas turn up elsewhere too: a parabola is the path of a ball thrown at an angle (ignoring air resistance) and the graph of the quadratic functions of grade 10.
 
+The function $y=ax^2$ explains something that everyone on the road should know.
+
+:::example Why does double the speed need four times the braking distance?
+Suppose that on a dry road the braking distance $y$ (m) of a motorbike depends on its speed $x$ (km/h) by the formula $y=0.01x^2$.
+
+a) Find the braking distance at $30$ km/h and at $60$ km/h.
+
+b) A dog suddenly runs into the road $20$ m ahead, just as the rider starts to brake. Does the motorbike stop in time at each of these speeds?
+
+**Solution.** a) Substituting $x=30$ into the formula, we get $y=0.01\cdot30^2=9$ (m).
+
+Substituting $x=60$, we get $y=0.01\cdot60^2=36$ (m).
+
+So the braking distances are $9$ m and $36$ m. The speed is multiplied by $2$ but the braking distance by $4$, because $0.01\cdot(2x)^2=4\cdot0.01x^2$.
+
+b) We have $9<20$ and $36>20$.
+
+So at $30$ km/h the motorbike stops in time, $11$ m short of the dog, while at $60$ km/h it does not.
+:::
+
 :::warning Common mistakes
 - **Squaring the coefficient as well.** **Incorrect** for $y=-2x^2$ at $x=-3$, working out $y=(-2\cdot(-3))^2=36$. **Why?** Only $x$ is squared. **Correction** $y=-2\cdot(-3)^2=-18$. Many people slip here.
 - **Missing one value of $x$.** **Incorrect** "$x^2=9$, so $x=3$". **Why?** $(-3)^2=9$ as well. **Correction** $x=3$ or $x=-3$, then check the condition of the problem (such as $t>0$).

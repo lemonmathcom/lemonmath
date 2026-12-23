@@ -517,4 +517,9 @@ The quotient is $x^2+2x+4$; at $x=1$ it equals $1+2+4=7$.
 Find the remainder when $(x^3-3x^2+3x+5)$ is divided by $(x-1)$.
 ::key 6
 $x^3-3x^2+3x+5=(x-1)(x^2-2x+1)+6$.
+
+::sa VD
+The art club paints a rectangular mural with area $x^2+9x+20$ (dm²) and width $x+4$ (dm). They want to hang fairy lights along the long side. When $x=6$, how long is that side, in decimetres?
+::key 11
+We have $(x^2+9x+20)\div(x+4)=x+5$. When $x=6$ the length is $6+5=11$ (dm).
 :::

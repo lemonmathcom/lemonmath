@@ -564,6 +564,11 @@ $\bar x=\dfrac{2\cdot1+5\cdot2+3\cdot3}{10}=2.1$; the mean of the squares is $\d
 Find the standard deviation of the data set $10, 12, 14, 16, 18$ (rounded to two decimal places).
 ::key 2.83
 $\bar x=14$ and the deviations are $-4, -2, 0, 2, 4$, so $s^2=\dfrac{16+4+0+4+16}{5}=8$ and $s=\sqrt8\approx2.83$.
+
+::sa TH
+Hà writes down her waiting times (minutes) on five visits to each of two bubble-tea shops. Shop A: $5, 6, 5, 7, 7$. Shop B: $2, 10, 4, 9, 5$. The mean waiting times are equal, but shop B is very unpredictable. By how many minutes is the range of shop B greater than the range of shop A?
+::key 6
+The range for shop A is $7-5=2$ (minutes) and for shop B it is $10-2=8$ (minutes). The difference is $8-2=6$ (minutes). Both shops have a mean waiting time of $6$ minutes.
 :::
 
 :::quiz Spot the mistake

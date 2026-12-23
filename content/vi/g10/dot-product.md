@@ -187,6 +187,27 @@ Vậy $C(0; 0)$.
 **Kiểm tra.** $\overrightarrow{AC}=(-1; -2)$ và $2\cdot(-1)+(-1)(-2)=0$.
 :::
 
+Tích vô hướng còn làm được một việc bất ngờ: đo xem hai người có sở thích giống nhau tới đâu.
+
+:::example Ai hợp gu âm nhạc với An?
+Một ứng dụng nghe nhạc cho mỗi người chấm điểm hai thể loại Pop và Rock theo thang từ $-5$ (rất ghét) đến $5$ (rất thích). Điểm của mỗi người được viết thành một vectơ: An $\vec{a}=(4; 3)$, Bình $\vec{b}=(3; 4)$, Chi $\vec{c}=(-3; 4)$. Ứng dụng coi hai người càng hợp gu khi côsin của góc giữa hai vectơ càng gần $1$. Nên gợi ý cho An kết bạn với Bình hay với Chi?
+
+**Lời giải.** Ta tính độ dài các vectơ:
+$$|\vec{a}|=\sqrt{4^2+3^2}=5,\quad |\vec{b}|=\sqrt{3^2+4^2}=5,\quad |\vec{c}|=\sqrt{(-3)^2+4^2}=5.$$
+
+Với An và Bình, ta có
+$$\cos(\vec{a}, \vec{b})=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}=\frac{4\cdot3+3\cdot4}{5\cdot5}=\frac{24}{25}=0{,}96.$$
+
+Với An và Chi, ta có
+$$\cos(\vec{a}, \vec{c})=\frac{\vec{a}\cdot\vec{c}}{|\vec{a}|\cdot|\vec{c}|}=\frac{4\cdot(-3)+3\cdot4}{5\cdot5}=0.$$
+
+Số $0{,}96$ rất gần $1$. Còn $\vec{a}\perp\vec{c}$, sở thích của An và Chi gần như không liên quan đến nhau.
+
+Vậy ứng dụng nên gợi ý cho An kết bạn với Bình.
+
+**Nhận xét.** Với nhiều thể loại nhạc hơn, vectơ có nhiều toạ độ hơn, nhưng cách so sánh vẫn như vậy.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Coi tích vô hướng là vectơ.** Sai: "$\vec{a}\cdot\vec{b}=(8; -3)$" với $\vec{a}=(2; 3)$, $\vec{b}=(4; -1)$. Đúng: $\vec{a}\cdot\vec{b}=8-3=5$, một số.
 - **Đọc góc khi hai vectơ không chung điểm đầu.** Sai: "$(\overrightarrow{AB}, \overrightarrow{BC})=\widehat{ABC}$". Phải dời vectơ cho chung điểm đầu; trong tam giác đều, góc đó là $120^\circ$, không phải $60^\circ$.

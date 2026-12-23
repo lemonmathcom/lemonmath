@@ -481,4 +481,9 @@ The digit to the right of the hundredths place is $8\ge5$, so $2.718\approx2.72$
 Round $198.6$ to the nearest ten and $4.97$ to the nearest whole number, then estimate $198.6:4.97$.
 ::key 40
 $198.6\approx200$ and $4.97\approx5$, so $198.6:4.97\approx200:5=40$.
+
+::sa VD
+Hà takes $160$ thousand đồng to the supermarket and picks three items costing $48.5$, $31.2$ and $69.8$ thousand đồng. Before going to the till she rounds each price to the nearest ten and adds in her head. What estimate, in thousand đồng, does she get?
+::key 150
+To the nearest ten: $48.5\approx50$, $31.2\approx30$, $69.8\approx70$. The total is about $50+30+70=150$ (thousand đồng). The exact total is $149.5$ thousand đồng, so she has enough money.
 :::

@@ -542,4 +542,9 @@ $\dfrac34+\dfrac14=1$; $1+\dfrac12=\dfrac32=1.5$.
 Find $x$, given that $x-\dfrac{1}{3}=\dfrac{1}{6}$ (give your answer as a decimal).
 ::key 0.5
 $x=\dfrac16+\dfrac13=\dfrac16+\dfrac26=\dfrac36=\dfrac12=0.5$.
+
+::sa VD
+Bình's family orders a pizza cut into $12$ equal slices. Dad eats $\dfrac{1}{4}$ of the pizza, Mum eats $\dfrac{1}{6}$ and Bình eats $\dfrac{1}{3}$. The rest is saved for his sister, who is home late. How many slices does she get?
+::key 3
+The part left is $1-\dfrac{1}{4}-\dfrac{1}{6}-\dfrac{1}{3}=\dfrac{12-3-2-4}{12}=\dfrac{3}{12}$ of the pizza, which is $3$ slices.
 :::

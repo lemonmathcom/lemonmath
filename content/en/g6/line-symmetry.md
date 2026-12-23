@@ -563,4 +563,9 @@ The three main diagonals and the three lines joining midpoints of opposite sides
 A parallelogram $ABCD$ has centre of symmetry $O$ and $AC=18$ cm. How many centimetres long is $OA$?
 ::key 9
 $O$ is the midpoint of $AC$, so $OA=18:2=9$ (cm).
+
+::sa TH
+Hoa folds a sheet of paper in half and cuts out half a butterfly along the fold. The far tip of the wing is $7.5$ cm from the fold. When she opens the paper, how many centimetres wide is the butterfly?
+::key 15
+The fold is a line of symmetry, so both wing tips are the same distance from it. The butterfly is $7.5\cdot2=15$ (cm) wide.
 :::

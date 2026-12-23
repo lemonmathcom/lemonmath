@@ -220,6 +220,23 @@ $$\overrightarrow{DN} = \overrightarrow{AN} - \overrightarrow{AD} = \frac{2}{3}(
 So $\overrightarrow{DN} = \dfrac{2}{3}\overrightarrow{DM}$: the points $D$, $N$, $M$ are collinear, and $N$ lies on the segment $DM$, two thirds of the way from $D$.
 :::
 
+Multiplying a vector by a number even tells us where to put the pivot of a seesaw so that a small child can lift her mother.
+
+:::example Mother and child on a seesaw
+A seesaw is a plank $AB$ of length $4$ m. A child of $20$ kg sits at the end $A$ and her mother, $60$ kg, sits at the end $B$. By the law of the lever (ignoring the mass of the plank), the seesaw balances when the pivot $I$ satisfies $20\overrightarrow{IA}+60\overrightarrow{IB}=\vec{0}$. Find the position of $I$ on the plank.
+
+**Solution.** From the given equality, $20\overrightarrow{IA}=-60\overrightarrow{IB}$. Hence
+$$\overrightarrow{IA}=-3\overrightarrow{IB}.$$
+
+The number $-3$ is negative, so $\overrightarrow{IA}$ and $\overrightarrow{IB}$ have opposite directions, which means that $I$ lies between $A$ and $B$. Moreover $IA=3IB$.
+
+Since $I$ lies between $A$ and $B$, $IA+IB=AB=4$. So $3IB+IB=4$, which gives $IB=1$ (m) and $IA=3$ (m).
+
+So the pivot must be $1$ m from the mother and $3$ m from the child.
+
+**Remark.** The mother is $3$ times as heavy as the child, so she must sit $3$ times as close to the pivot.
+:::
+
 :::warning Common mistakes
 Vectors behave like algebra, but not in every way. These are the places where habit makes many students write something wrong.
 - **Multiplying or dividing vectors by each other.** Wrong: "$\overrightarrow{AC}=3\overrightarrow{AB}$, so $\dfrac{\overrightarrow{AC}}{\overrightarrow{AB}}=3$". Dividing vectors means nothing; write $\overrightarrow{AC}=3\overrightarrow{AB}$, or $AC=3AB$ for lengths.
@@ -574,6 +591,11 @@ We need $\vec{v}=t\vec{u}$: comparing the coefficients of $\vec{b}$ gives $-2t=4
 Triangle $ABC$ has $AB=4$, $AC=6$, $\angle BAC=60^\circ$ and centroid $G$. Find $AG$ (rounded to one decimal place).
 ::key 2.9
 With $M$ the midpoint of $BC$: $\overrightarrow{AG}=\dfrac23\overrightarrow{AM}=\dfrac13(\overrightarrow{AB}+\overrightarrow{AC})$. Completing the parallelogram $ABDC$ gives $AD^2=4^2+6^2-2\cdot4\cdot6\cos120^\circ=76$, so $AG=\dfrac{AD}{3}=\dfrac{\sqrt{76}}{3}\approx2.91$, which rounds to $2.9$.
+
+::sa TH
+An walks his dog with velocity $\vec{v}$, where $|\vec{v}|=1.2$ m/s. The dog sees a cat behind them, slips the lead and runs back with velocity $-2.5\vec{v}$. What is the dog's speed, in metres per second?
+::key 3
+The dog's speed is $|-2.5\vec{v}|=2.5\cdot|\vec{v}|=2.5\cdot1.2=3$ (m/s). The minus sign only tells us that the dog runs in the opposite direction to An.
 :::
 
 :::quiz Spot the mistake

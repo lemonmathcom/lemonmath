@@ -454,4 +454,9 @@ The hypotenuse is $\sqrt{64+225}=17$ cm, so $R=8.5$ cm.
 A triangle has area $24$ cm² and perimeter $24$ cm. Find the radius (in cm) of its incircle.
 ::key 2
 Area $=\dfrac12r\cdot(\text{perimeter})$, so $r=\dfrac{2\cdot24}{24}=2$ cm.
+
+::sa VD
+The inside of a wooden tray is a right-angled triangle with legs $30$ cm and $40$ cm. Mum wants to put the largest possible round cake in it. What is the radius of that cake, in centimetres?
+::key 10
+The largest cake corresponds to the incircle. The hypotenuse is $\sqrt{30^2+40^2}=50$ (cm), the area is $600$ cm² and half the perimeter is $60$ cm. So $r=\dfrac{600}{60}=10$ (cm).
 :::

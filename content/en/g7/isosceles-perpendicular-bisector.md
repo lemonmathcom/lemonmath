@@ -606,4 +606,9 @@ $\angle C=\angle B=72^\circ$, so $\angle A=180^\circ-72^\circ-72^\circ=36^\circ$
 The point $M$ lies on the perpendicular bisector of the segment $AB$ and $MA=6.5$ cm. Find $MB$ (in cm).
 ::key 6.5
 A point on the perpendicular bisector is equidistant from the ends, so $MB=MA=6.5$ cm.
+
+::sa TH
+A coat hanger is an isosceles triangle whose top angle, just below the hook, is $124^\circ$. How large is the angle at each shoulder of the hanger, in degrees?
+::key 28
+The two base angles of an isosceles triangle are equal, so each is $(180^\circ-124^\circ)\div2=28^\circ$.
 :::

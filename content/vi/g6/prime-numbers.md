@@ -442,4 +442,9 @@ $2^3\cdot5=8\cdot5=40$.
 Số $210$ có bao nhiêu thừa số nguyên tố khác nhau?
 ::key 4
 $210=2\cdot3\cdot5\cdot7$, có $4$ thừa số nguyên tố khác nhau.
+
+::sa TH
+Lan đặt mật mã cho vali là số nguyên tố lớn nhất có hai chữ số để dễ nhớ mà khó đoán. Mật mã đó là số nào?
+::key 97
+Ta thử từ số lớn trở xuống: $99$ chia hết cho $3$, $98$ chia hết cho $2$. Số $97$ không chia hết cho $2$, $3$, $5$, $7$ nên $97$ là số nguyên tố.
 :::

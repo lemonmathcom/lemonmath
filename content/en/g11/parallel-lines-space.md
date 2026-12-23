@@ -464,4 +464,9 @@ Each edge is skew to $4$ edges (for example $AB$ is skew to $CC'$, $DD'$, $B'C'$
 How many pairs of skew edges does the tetrahedron $ABCD$ have?
 ::key 3
 The pairs of opposite edges are skew: $(AB, CD)$, $(AC, BD)$, $(AD, BC)$, so there are $3$ pairs.
+
+::sa NB
+Lan's gift box is a cuboid $ABCD.A'B'C'D'$. She has stuck a yellow ribbon along the edge $AB$ and wants a yellow ribbon on every edge parallel to $AB$. How many more edges must she cover?
+::key 3
+The edges parallel to $AB$ are $CD$, $A'B'$ and $C'D'$. She must cover $3$ more edges.
 :::

@@ -427,4 +427,9 @@ The perimeter of triangle $ABC$ is $10+14+16=40$ cm, so the perimeter of triangl
 In triangle $ABC$, $D$ and $E$ are the midpoints of $AB$ and $AC$, and $DE=4.5$ cm. Find $BC$ (cm).
 ::key 9
 $BC=2DE=2\cdot4.5=9$ cm.
+
+::sa TH
+The side frame of a swing is shaped like a letter A. A crossbar joining the midpoints of the two legs is $0.75$ m long and keeps the legs from sliding apart. How far apart are the feet of the legs on the ground, in metres?
+::key 1.5
+The crossbar is the midsegment of the triangle formed by the two legs and the ground. The feet are $2\cdot0.75=1.5$ (m) apart.
 :::

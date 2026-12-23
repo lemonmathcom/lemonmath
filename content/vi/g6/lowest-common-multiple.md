@@ -470,4 +470,9 @@ $18=2\cdot3^2$, $24=2^3\cdot3$, nên BCNN là $2^3\cdot3^2=72$.
 Một số chia hết cho $4$, $5$ và $6$. Số nhỏ nhất khác $0$ như vậy là bao nhiêu?
 ::key 60
 Đó là $\text{BCNN}(4,5,6)=2^2\cdot3\cdot5=60$.
+
+::sa VD
+Lớp 6B làm bánh mì kẹp xúc xích, mỗi chiếc bánh kẹp một chiếc xúc xích. Xúc xích bán theo gói $10$ chiếc, bánh mì bán theo túi $8$ chiếc. Muốn không thừa chiếc nào, lớp cần mua ít nhất bao nhiêu gói xúc xích?
+::key 4
+Số chiếc mỗi loại phải là bội chung của $10$ và $8$. BCNN của $10$ và $8$ là $40$, nên cần $40:10=4$ gói xúc xích (và $5$ túi bánh mì).
 :::

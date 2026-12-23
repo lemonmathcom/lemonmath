@@ -245,6 +245,30 @@ $$180^\circ-53.13^\circ=126.87^\circ.$$
 So $\alpha\approx53.13^\circ$ or $\alpha\approx126.87^\circ$.
 :::
 
+The formula $\sin(180^\circ-\alpha)=\sin\alpha$ can be seen on a balloon arch.
+
+:::example Two balloons at the same height
+The balloon arch at the school fair is a semicircle with centre $O$ and radius $3$ m, with both feet on the ground. Take the horizontal ray $Ox$ pointing to the right. A red balloon is fixed at $M$ with $\angle xOM=40^\circ$ and a yellow balloon at $N$ with $\angle xON=140^\circ$.
+
+a) How high above the ground is each balloon (to 2 decimal places)?
+
+b) How far apart are the balloons (to 1 decimal place)?
+
+**Solution.** a) On a semicircle of radius $3$, the point at angle $\alpha$ has $y$-coordinate $3\sin\alpha$.
+
+The height of the red balloon is $3\sin40^\circ\approx1.93$ (m).
+
+Since $140^\circ=180^\circ-40^\circ$, we have $\sin140^\circ=\sin40^\circ$. The height of the yellow balloon is also $3\sin140^\circ\approx1.93$ (m).
+
+So both balloons are about $1.93$ m above the ground.
+
+b) The $x$-coordinate of $M$ is $3\cos40^\circ$. The $x$-coordinate of $N$ is $3\cos140^\circ=-3\cos40^\circ$.
+
+The two points have the same $y$-coordinate, so $MN=3\cos40^\circ-(-3\cos40^\circ)=6\cos40^\circ\approx4.6$ (m).
+
+So the balloons are about $4.6$ m apart.
+:::
+
 ## Key terms
 
 :::terms
@@ -628,6 +652,11 @@ $\sin65^\circ=\cos25^\circ$ (complementary angles), so $\sin^2 25^\circ+\sin^2 6
 In the coordinate plane, the point $M$ lies on the semicircle with centre $O$ and radius $4$ (above the $x$-axis), with $\angle xOM=140^\circ$. Find the $x$-coordinate of $M$ (rounded to one decimal place).
 ::key -3.1
 Scale the unit semicircle by $4$: the $x$-coordinate of $M$ is $4\cos140^\circ\approx4\cdot(-0.766)\approx-3.06$, which rounds to $-3.1$. It is negative because the obtuse angle puts $M$ to the left of the $y$-axis.
+
+::sa TH
+The arm of a drinks-serving robot is $0.8$ m long and turns about its shoulder $O$ in a vertical plane. When the arm makes an angle of $150^\circ$ with the horizontal ray $Ox$ (on the upper side), how many metres higher than its shoulder is the robot's hand?
+::key 0.4
+The height above the shoulder is $0.8\cdot\sin150^\circ=0.8\cdot\sin30^\circ=0.8\cdot0.5=0.4$ (m).
 :::
 
 :::quiz Spot the mistake

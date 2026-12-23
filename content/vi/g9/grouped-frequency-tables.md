@@ -442,4 +442,9 @@ $\dfrac{18}{50}=36\%$.
 Tìm giá trị đại diện của nhóm $[12{,}5; 17{,}5)$.
 ::key 15
 $\dfrac{12{,}5+17{,}5}{2}=15$.
+
+::sa VD
+Lớp 9C tự khảo sát thời gian lướt điện thoại mỗi ngày (phút) của $40$ bạn. Nhóm $[0; 60)$ có $8$ bạn, nhóm $[60; 120)$ có $15$ bạn, nhóm $[120; 180)$ có $12$ bạn, nhóm $[180; 240)$ có $5$ bạn. Có bao nhiêu phần trăm số bạn lướt điện thoại từ $2$ giờ trở lên?
+::key 42,5
+Ta có $2$ giờ là $120$ phút. Hai nhóm cuối có $12+5=17$ bạn, chiếm $\dfrac{17}{40}\cdot100\%=42{,}5\%$.
 :::

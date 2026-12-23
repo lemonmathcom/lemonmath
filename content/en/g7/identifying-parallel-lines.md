@@ -635,4 +635,9 @@ $2x+10=x+40$, so $x=30$.
 $a\parallel b$ and one co-interior angle is $115^\circ$. What is the other co-interior angle, in degrees?
 ::key 65
 $180-115=65$.
+
+::sa TH
+The painted lines in a car park are parallel and all meet the straight edge of the pavement. At the first line, the angle inside the parking space is $62^\circ$. What is the co-interior angle at the second line, in degrees?
+::key 118
+The two painted lines are parallel, so co-interior angles add up to $180^\circ$. The angle is $180^\circ-62^\circ=118^\circ$.
 :::

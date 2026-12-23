@@ -453,4 +453,9 @@ Part I: $11\cdot0.25=2.75$; Part II: $4\cdot0.5=2$; Part III: $3\cdot0.5=1.5$. T
 Find $\displaystyle\int_0^1 e^x\,dx$. Give your answer to 2 decimal places.
 ::key 1.72
 $\Big[e^x\Big]_0^1=e-1\approx1.718$, which rounds to $1.72$.
+
+::sa VD
+After a mock exam Minh checks his own answers. In Part I he has $10$ questions right. In Part II two questions have all $4$ statements right, one has $3$ right and one has $2$ right. In Part III he has $4$ questions right. What is his mark?
+::key 7.25
+Part I: $10\cdot0.25=2.5$. Part II: $1+1+0.5+0.25=2.75$. Part III: $4\cdot0.5=2$. The total is $2.5+2.75+2=7.25$ marks.
 :::

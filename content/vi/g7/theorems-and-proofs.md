@@ -259,6 +259,28 @@ Vậy hai thanh ngang song song.
 *Nhìn lại.* Ta không cần đo khoảng cách giữa hai thanh. Chỉ cần hai góc vuông là đủ. Nếu một thanh bị hàn nghiêng, góc không còn bằng nhau và kết luận không còn đúng.
 :::
 
+Giả thiết, kết luận và chiều suy luận không chỉ dùng trong hình học. Thám tử cũng cần đến chúng.
+
+:::example Ai đã ăn chiếc bánh?
+Chiếc bánh kem trên bàn biến mất. Tí nói một câu mà cả nhà đều công nhận là đúng: "Nếu mèo Mướp ăn bánh thì ria của Mướp dính kem."
+
+a) Xác định phần giả thiết và phần kết luận trong câu của Tí.
+
+b) Tí thấy ria Mướp dính kem và kết luận Mướp đã ăn bánh. Suy luận này có chắc chắn không?
+
+c) Nếu ria Mướp sạch bong thì có chắc Mướp không ăn bánh không?
+
+**Lời giải.** a) Phần nằm giữa "Nếu" và "thì" là giả thiết: Mướp ăn bánh. Phần sau "thì" là kết luận: ria của Mướp dính kem.
+
+b) Tí đã suy luận ngược, từ kết luận về giả thiết. Câu đã cho chỉ đảm bảo một chiều: ăn bánh thì ria dính kem. Ria có thể dính kem vì Mướp chỉ ngửi chiếc đĩa.
+
+Vậy suy luận của Tí chưa chắc chắn.
+
+c) Giả sử Mướp đã ăn bánh. Theo câu của Tí, ria Mướp phải dính kem. Điều này trái với việc ria sạch bong, nên điều giả sử là sai.
+
+Vậy chắc chắn Mướp không ăn bánh.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Đo vài hình rồi coi như đã chứng minh.** **Dòng sai** "Em đo năm hình đều thấy $\widehat{xOy}=\widehat{x'Oy'}$ nên xong". **Vì sao?** Đo chỉ kiểm tra từng hình cụ thể, chưa chắc đúng cho hình khác. **Sửa lại** Lập luận từ các căn cứ.
 - **Dùng điều cần chứng minh làm căn cứ.** **Dòng sai** khi chứng minh hai góc đối đỉnh bằng nhau lại viết "vì hai góc đối đỉnh bằng nhau". **Vì sao?** Lập luận quẩn quanh. **Sửa lại** Dùng tính chất kề bù đã biết.
@@ -588,4 +610,9 @@ Hai góc đối đỉnh bằng nhau nên $3x-5=x+25$, suy ra $2x=30$, $x=15$.
 Hai tia phân giác của hai góc kề bù tạo thành một góc bao nhiêu độ?
 ::key 90
 Theo định lí đã chứng minh ở Ví dụ 3, góc đó bằng $90^\circ$.
+
+::sa TH
+Một con đường thẳng cắt ngang đoạn đường tàu có hai thanh ray song song. Góc nhọn giữa con đường và thanh ray thứ nhất là $75^\circ$. Bạn không cần bước qua đường tàu để đo tiếp, vì định lí về hai góc so le trong đã cho biết kết quả. Góc so le trong với nó ở thanh ray thứ hai bằng bao nhiêu độ?
+::key 75
+Một đường thẳng cắt hai đường thẳng song song thì hai góc so le trong bằng nhau. Góc cần tìm bằng $75^\circ$.
 :::

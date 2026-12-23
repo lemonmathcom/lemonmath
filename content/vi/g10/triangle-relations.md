@@ -175,6 +175,23 @@ Vậy $AB\approx125$ m.
 
 :::
 
+Định lí sin giúp nhà khảo cổ biết chiếc đĩa to bằng nào, dù trong tay chỉ có một mảnh vỡ.
+
+:::example Phục hồi chiếc đĩa cổ bị vỡ
+Người ta đào được một mảnh vỡ còn giữ một phần vành của chiếc đĩa cổ hình tròn. Trên phần vành đó, nhà khảo cổ chọn ba điểm $B$, $A$, $C$ theo thứ tự rồi đo được $BC=15$ cm và $\widehat{BAC}=150^\circ$. Tính bán kính của chiếc đĩa khi còn nguyên vẹn.
+
+**Lời giải.** Ba điểm $A$, $B$, $C$ nằm trên vành đĩa nên đường tròn vành đĩa chính là đường tròn ngoại tiếp tam giác $ABC$. Gọi $R$ (cm) là bán kính của nó.
+
+Theo định lí sin, ta có $\dfrac{BC}{\sin A}=2R$.
+
+Thay số, với $\sin150^\circ=\dfrac12$, ta được
+$$R=\frac{BC}{2\sin A}=\frac{15}{2\cdot\frac12}=15\ (\text{cm}).$$
+
+Vậy chiếc đĩa có bán kính $15$ cm.
+
+**Nhận xét.** Chỉ cần ba điểm trên vành là đủ, vì qua ba điểm không thẳng hàng có đúng một đường tròn.
+:::
+
 :::warning Những lỗi thường gặp
 Những lỗi dưới đây không phải do không hiểu bài, mà thường do vội. Trước khi bấm máy, bạn dừng lại vài giây soát chúng.
 - **Sai:** $a^2=b^2+c^2-bc\cos A$. **Vì sao sai:** thiếu hệ số $2$; với $b=3$, $c=4$, $A=60^\circ$ sẽ ra $a^2=19$ thay vì $13$. **Đúng:** $a^2=b^2+c^2-2bc\cos A$.

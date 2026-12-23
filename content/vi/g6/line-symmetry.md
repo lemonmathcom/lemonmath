@@ -563,4 +563,9 @@ Ba đường chéo chính và ba đường nối trung điểm các cặp cạnh
 Hình bình hành $ABCD$ có tâm đối xứng $O$ và $AC=18$ cm. Độ dài đoạn $OA$ là bao nhiêu xăng-ti-mét?
 ::key 9
 $O$ là trung điểm của $AC$ nên $OA=18:2=9$ (cm).
+
+::sa TH
+Hoa gấp đôi tờ giấy rồi cắt nửa con bướm sát nếp gấp. Chỗ xa nhất của cánh bướm cách nếp gấp $7{,}5$ cm. Khi mở tờ giấy ra, con bướm rộng bao nhiêu xăng-ti-mét?
+::key 15
+Nếp gấp là trục đối xứng nên hai cánh cách nếp gấp những khoảng bằng nhau. Con bướm rộng $7{,}5\cdot2=15$ (cm).
 :::

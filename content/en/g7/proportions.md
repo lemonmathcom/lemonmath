@@ -458,4 +458,9 @@ $\dfrac x5=\dfrac y3=\dfrac{24}8=3$, so $x=5\cdot3=15$.
 Find $x$, given that $\dfrac{0.6}x=\dfrac{1.2}5$ (give your answer as a decimal).
 ::key 2.5
 $1.2x=0.6\cdot5=3$, so $x=3\div1.2=2.5$.
+
+::sa VD
+Class 7A's lemonade recipe uses $3$ spoons of sugar for every $2$ lemons. For the class party they squeeze $14$ lemons. How many spoons of sugar do they need to keep the same taste?
+::key 21
+Let the number of spoons be $x$. We have $\dfrac{x}{14}=\dfrac{3}{2}$, so $x=\dfrac{3\cdot14}{2}=21$ (spoons).
 :::

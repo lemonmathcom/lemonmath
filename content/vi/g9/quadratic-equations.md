@@ -560,4 +560,9 @@ $\Delta=1+48=49$, $x=\dfrac{-1\pm7}{2}$, tức $x=3$ hoặc $x=-4$.
 Tìm nghiệm nhỏ hơn của phương trình $2x^2-5x-3=0$ (viết dưới dạng số thập phân).
 ::key -0,5
 $\Delta=25+24=49$, $x=\dfrac{5\pm7}{4}$, tức $x=3$ hoặc $x=-0{,}5$.
+
+::sa VD
+Cuối năm học, mỗi bạn trong nhóm viết tặng mỗi bạn còn lại một tấm thiệp. Cả nhóm đã viết $90$ tấm thiệp. Nhóm có bao nhiêu bạn?
+::key 10
+Gọi số bạn là $n$ ($n\in\mathbb{N}$, $n\ge2$). Mỗi bạn viết $n-1$ tấm nên $n(n-1)=90$, hay $n^2-n-90=0$. Ta có $\Delta=361$, suy ra $n=10$ hoặc $n=-9$ (loại).
 :::

@@ -155,6 +155,27 @@ point: (3, 0) "" below
 label: (0.2, 5.5) "s(t)"
 :::
 
+Quy tắc đạo hàm của thương cho biết một video đang được chú ý đến mức nào, chứ không chỉ đã có bao nhiêu lượt xem.
+
+:::example Khi nào một video bớt nóng?
+Giả sử một video vui của lớp sau $t$ giờ đăng tải có $V(t)=\dfrac{900t}{t+3}$ lượt xem ($t\ge0$).
+
+a) Tính $V'(t)$.
+
+b) So sánh tốc độ tăng lượt xem ngay lúc vừa đăng với lúc đã đăng được $6$ giờ (làm tròn đến hàng đơn vị).
+
+**Lời giải.** a) Áp dụng quy tắc đạo hàm của thương, ta có
+$$V'(t)=\frac{(900t)'(t+3)-900t\,(t+3)'}{(t+3)^2}=\frac{900(t+3)-900t}{(t+3)^2}=\frac{2700}{(t+3)^2}.$$
+
+b) Lúc vừa đăng, $V'(0)=\dfrac{2700}{3^2}=300$ (lượt/giờ).
+
+Sau $6$ giờ, $V'(6)=\dfrac{2700}{9^2}\approx33$ (lượt/giờ).
+
+Vậy sau $6$ giờ, tốc độ tăng chỉ còn khoảng $33$ lượt/giờ, bằng $\dfrac19$ lúc đầu.
+
+**Nhận xét.** Số lượt xem $V(6)=600$ vẫn lớn hơn mọi thời điểm trước đó. Video vẫn tăng lượt xem nhưng đã bớt nóng: $V$ nói về số lượng, còn $V'$ nói về tốc độ.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Đạo hàm của tích bằng tích các đạo hàm.** **Dòng sai** $(x\cdot x^2)'=1\cdot2x=2x$. **Vì sao?** Quy tắc tích có hai số hạng $u'v+uv'$. **Sửa lại** $(x^3)'=3x^2$, và $1\cdot x^2+x\cdot2x=3x^2$.
 - **Quên dấu trừ và thứ tự của quy tắc thương.** **Dòng sai** $\left(\dfrac uv\right)'=\dfrac{uv'-u'v}{v^2}$. **Vì sao?** Đảo dấu cho ra kết quả ngược. **Sửa lại** $\dfrac{u'v-uv'}{v^2}$; ví dụ $\left(\dfrac1x\right)'=\dfrac{0\cdot x-1\cdot1}{x^2}=-\dfrac1{x^2}$.
@@ -595,4 +616,9 @@ $N'(t)=300e^{0{,}3t}$ nên $N'(2)=300e^{0{,}6}\approx300\cdot1{,}8221\approx547$
 Tính hệ số góc của tiếp tuyến của đồ thị $y=\dfrac{x^2+1}{x}$ tại điểm có hoành độ $2$.
 ::key 0,75
 $y'=\dfrac{2x\cdot x-(x^2+1)}{x^2}=\dfrac{x^2-1}{x^2}$ nên $y'(2)=\dfrac34=0{,}75$.
+
+::sa TH
+Nam đăng video chú mèo tập đi cầu trượt. Sau $t$ giờ, video có $V(t)=50t^2+20t$ lượt xem. Tại thời điểm $t=5$ giờ, số lượt xem đang tăng với tốc độ bao nhiêu lượt mỗi giờ?
+::key 520
+Tốc độ tăng là $V'(t)=100t+20$. Tại $t=5$, ta được $V'(5)=520$ (lượt/giờ).
 :::

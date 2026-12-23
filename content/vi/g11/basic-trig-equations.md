@@ -513,4 +513,9 @@ $x=\dfrac{\pi}{4}+k\pi$ cho các nghiệm $\dfrac{\pi}{4}$, $\dfrac{5\pi}{4}$, $
 Nghiệm dương nhỏ nhất của phương trình $\sin x=0{,}3$ bằng bao nhiêu độ? (làm tròn kết quả đến hàng phần mười)
 ::key 17,5
 Máy tính cho $x=\arcsin0{,}3\approx17{,}5^\circ$, và nghiệm còn lại $162{,}5^\circ$ lớn hơn.
+
+::sa VD
+Các bạn xây lâu đài cát trên bãi biển lúc $6$ giờ sáng. Mực nước biển sau đó $t$ giờ được mô tả bởi $h(t)=3+2\sin\dfrac{\pi t}{6}$ (mét). Nước chạm tới lâu đài khi mực nước đạt $4$ m. Sau bao nhiêu giờ thì lâu đài bị nước chạm tới lần đầu?
+::key 1
+Ta có $3+2\sin\dfrac{\pi t}{6}=4\iff\sin\dfrac{\pi t}{6}=\dfrac12$. Nghiệm dương nhỏ nhất ứng với $\dfrac{\pi t}{6}=\dfrac{\pi}{6}$, nên $t=1$ (giờ).
 :::

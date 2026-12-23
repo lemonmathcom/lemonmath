@@ -543,4 +543,9 @@ $\Delta=41>0$, $S=7$, $P=2$, nên $x_1^2+x_2^2=49-4=45$.
 Tính nhẩm nghiệm lớn hơn của phương trình $2x^2-11x+9=0$ (viết dưới dạng số thập phân).
 ::key 4,5
 $a+b+c=2-11+9=0$ nên hai nghiệm là $1$ và $\dfrac92=4{,}5$.
+
+::sa VD
+Tí quên mã khoá xe đạp gồm hai chữ số. Tí chỉ nhớ hai chữ số có tổng bằng $13$, tích bằng $36$ và chữ số nhỏ đứng trước. Mã khoá là số nào?
+::key 49
+Hai chữ số là hai nghiệm của phương trình $x^2-13x+36=0$. Ta có $\Delta=169-144=25$, nên hai nghiệm là $4$ và $9$. Chữ số nhỏ đứng trước nên mã khoá là $49$.
 :::

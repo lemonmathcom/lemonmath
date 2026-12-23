@@ -187,6 +187,27 @@ So $C(0, 0)$.
 **Check.** $\overrightarrow{AC}=(-1, -2)$ and $2\cdot(-1)+(-1)(-2)=0$.
 :::
 
+The scalar product can do something unexpected: it measures how similar two people's tastes are.
+
+:::example Who shares An's taste in music?
+A music app asks each user to rate two genres, pop and rock, from $-5$ (hate it) to $5$ (love it). Each person's ratings form a vector: An $\vec{a}=(4, 3)$, Bình $\vec{b}=(3, 4)$, Chi $\vec{c}=(-3, 4)$. The app says two people match better when the cosine of the angle between their vectors is closer to $1$. Should it suggest Bình or Chi as a friend for An?
+
+**Solution.** First find the lengths of the vectors:
+$$|\vec{a}|=\sqrt{4^2+3^2}=5,\quad |\vec{b}|=\sqrt{3^2+4^2}=5,\quad |\vec{c}|=\sqrt{(-3)^2+4^2}=5.$$
+
+For An and Bình we have
+$$\cos(\vec{a}, \vec{b})=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}=\frac{4\cdot3+3\cdot4}{5\cdot5}=\frac{24}{25}=0.96.$$
+
+For An and Chi we have
+$$\cos(\vec{a}, \vec{c})=\frac{\vec{a}\cdot\vec{c}}{|\vec{a}|\cdot|\vec{c}|}=\frac{4\cdot(-3)+3\cdot4}{5\cdot5}=0.$$
+
+The value $0.96$ is very close to $1$. On the other hand $\vec{a}\perp\vec{c}$, so An's and Chi's tastes have almost nothing to do with each other.
+
+So the app should suggest Bình.
+
+**Remark.** With more genres the vectors have more coordinates, but the comparison works in the same way.
+:::
+
 :::warning Common mistakes
 - **Treating the scalar product as a vector.** Wrong: "$\vec{a}\cdot\vec{b}=(8, -3)$" for $\vec{a}=(2, 3)$, $\vec{b}=(4, -1)$. Right: $\vec{a}\cdot\vec{b}=8-3=5$, a number.
 - **Reading the angle when the vectors do not share a tail.** Wrong: "$(\overrightarrow{AB}, \overrightarrow{BC})=\angle ABC$". Move a vector so the tails coincide; in an equilateral triangle that angle is $120^\circ$, not $60^\circ$.

@@ -556,4 +556,9 @@ $CG=\dfrac23\cdot24=16$ cm.
 Tam giác $ABC$ có $\widehat B=70^\circ$ và $\widehat C=40^\circ$. Hai đường phân giác của góc $B$ và góc $C$ cắt nhau tại $I$. Tính số đo $\widehat{BIC}$ (đơn vị: độ).
 ::key 125
 $\widehat{IBC}=35^\circ$, $\widehat{ICB}=20^\circ$, nên $\widehat{BIC}=180^\circ-35^\circ-20^\circ=125^\circ$.
+
+::sa TH
+Bác bảo vệ đặt vòi phun nước tại giao điểm ba đường phân giác của một bãi cỏ hình tam giác, để nước tới ba mép cỏ đều như nhau. Vòi cách mép thứ nhất $4{,}5$ m. Tổng khoảng cách từ vòi đến ba mép cỏ là bao nhiêu mét?
+::key 13,5
+Giao điểm ba đường phân giác cách đều ba cạnh của tam giác. Tổng ba khoảng cách là $3\cdot4{,}5=13{,}5$ (m).
 :::

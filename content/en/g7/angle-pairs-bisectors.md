@@ -225,6 +225,22 @@ So $\angle mOn=90^\circ$.
 **Remark.** The number $50^\circ$ does not matter: $\angle mOn=\dfrac12\angle xOy+\dfrac12\angle yOz=\dfrac12\cdot180^\circ=90^\circ$ for every pair of adjacent supplementary angles.
 :::
 
+Angle bisectors do not live only on paper. Try to find one on a clock face.
+
+:::example A cat on the clock
+The clock on Lan's wall shows exactly $4$ o'clock. Lan wants to stick a paper cat on the rim, exactly on the bisector of the angle between the hour hand and the minute hand (the angle less than $180^\circ$). At which number does the cat sit?
+
+**Solution.** The clock face is a full turn of $360^\circ$ divided into $12$ equal parts, so the angle between two neighbouring numbers is $360^\circ\div12=30^\circ$.
+
+At $4$ o'clock the minute hand points to $12$ and the hour hand points to $4$. The angle between the hands is $4\cdot30^\circ=120^\circ$.
+
+The bisector divides this angle into two equal angles of $120^\circ\div2=60^\circ$.
+
+We have $60^\circ\div30^\circ=2$, so the bisector is exactly two parts away from the number $12$.
+
+So the cat sits at the number $2$.
+:::
+
 :::warning Common mistakes
 - **Mixing up vertically opposite and adjacent supplementary angles.** **Incorrect** "$\angle AOC+\angle BOD=180^\circ$ because they are vertically opposite". **Why?** Vertically opposite angles are equal; the sum $180^\circ$ belongs to adjacent supplementary angles. **Correction** $\angle AOC=\angle BOD$ and $\angle AOC+\angle AOD=180^\circ$.
 - **Thinking supplementary angles are always adjacent.** **Incorrect** "$100^\circ$ and $80^\circ$ are supplementary, so they are adjacent supplementary". **Why?** Adjacent supplementary angles need a common vertex and a common arm. **Correction** "supplementary" is only about the sum.
@@ -541,4 +557,9 @@ $180-38=142$.
 The ray $Oz$ bisects $\angle xOy=130^\circ$. Find $\angle xOz$ (in degrees).
 ::key 65
 $130\div2=65$.
+
+::sa TH
+The two blades and two handles of a pair of scissors form two straight lines that cross at the screw. The angle between the blades is $35^\circ$. You open the scissors by another $12^\circ$ to cut some card. What is the angle between the handles now, in degrees?
+::key 47
+The angle between the blades and the angle between the handles are vertically opposite, so they are always equal. The angle is $35^\circ+12^\circ=47^\circ$.
 :::

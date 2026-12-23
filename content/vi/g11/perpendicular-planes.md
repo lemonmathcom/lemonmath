@@ -232,6 +232,28 @@ Vậy góc giữa $(SBC)$ và $(ABCD)$ xấp xỉ $41{,}4^\circ$.
 **Kiểm tra.** Chiều cao $SO=\sqrt{SM^2-OM^2}=\sqrt7$, và $SB^2=SO^2+OB^2=7+18=25$, đúng với cạnh bên $5$.
 :::
 
+Bạn vẫn mở cửa mỗi ngày mà có lẽ chưa để ý: cánh cửa quay đi đâu cũng không bao giờ nghiêng so với sàn.
+
+:::example Cánh cửa mở kiểu gì cũng vuông góc với sàn
+Cánh cửa hình chữ nhật $ABCD$ quay quanh cạnh bản lề $AB$, trong đó $AB$ vuông góc với mặt sàn và $B$ nằm trên sàn. Cửa rộng $BC=0{,}8$ m.
+
+a) Chứng minh ở mọi vị trí, mặt phẳng cánh cửa vuông góc với mặt sàn.
+
+b) Khi đóng, mép dưới của cửa trùng với đoạn $BC_0$. Mèo Mướp muốn vào phòng nên Lan mở cửa đến khi góc nhị diện giữa cánh cửa và mặt tường bằng $60^\circ$. Khoảng cách $CC_0$ lúc đó bằng bao nhiêu mét?
+
+**Lời giải.** a) Khi cửa quay, cạnh $AB$ đứng yên và luôn nằm trong mặt phẳng cánh cửa.
+
+Vì $AB$ vuông góc với mặt sàn nên mặt phẳng cánh cửa chứa một đường thẳng vuông góc với mặt sàn.
+
+Vậy ở mọi vị trí, mặt phẳng cánh cửa vuông góc với mặt sàn.
+
+b) Cạnh của góc nhị diện là $AB$. Vì $AB$ vuông góc với mặt sàn nên $AB\perp BC$ và $AB\perp BC_0$. Do đó $\widehat{CBC_0}$ là góc phẳng nhị diện, suy ra $\widehat{CBC_0}=60^\circ$.
+
+Tam giác $CBC_0$ có $BC=BC_0=0{,}8$ m và góc ở đỉnh bằng $60^\circ$ nên là tam giác đều.
+
+Vậy $CC_0=0{,}8$ m, đủ rộng cho Mướp đi qua.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Lấy hai đường thẳng tuỳ ý.** **Dòng sai** góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng bất kì, mỗi đường nằm trong một mặt phẳng. **Vì sao?** Hai đường thẳng đó có thể không vuông góc với giao tuyến. **Sửa lại** Lấy hai đường thẳng cùng vuông góc với giao tuyến tại một điểm.
 - **Quên đổi góc tù.** **Dòng sai** góc phẳng nhị diện là $120^\circ$ nên góc giữa hai mặt phẳng là $120^\circ$. **Vì sao?** Góc giữa hai mặt phẳng không vượt quá $90^\circ$. **Sửa lại** $180^\circ-120^\circ=60^\circ$.

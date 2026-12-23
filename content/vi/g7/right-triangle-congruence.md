@@ -224,6 +224,25 @@ Vậy $OB=3$ m.
 *Nhìn lại.* Điều kiện cột thẳng đứng cho ta góc vuông tại $O$; nếu cột nghiêng thì không còn tam giác vuông và kết quả không còn đúng. Nếu hai dây dài không bằng nhau, chẳng hạn $TA=5$ m và $TB=6$ m, thì $OB$ có còn bằng $OA$ không?
 :::
 
+Có khi một trận cãi nhau trong bếp lại kết thúc bằng một phép chứng minh.
+
+:::example Cắt chéo chiếc bánh có công bằng không?
+Chiếc bánh mì kẹp hình chữ nhật $ABCD$ được mẹ cắt một đường thẳng theo đường chéo $AC$. Em Tí được phần $ABC$, chị Na được phần $CDA$. Tí bảo phần của chị to hơn. Hãy chứng minh hai phần bằng nhau.
+
+**Lời giải.** Vì $ABCD$ là hình chữ nhật nên $\widehat{B}=\widehat{D}=90^\circ$ và $AB=CD$.
+
+Xét tam giác $ABC$ vuông tại $B$ và tam giác $CDA$ vuông tại $D$, ta có:
+
+- $AC$ là cạnh huyền chung;
+- $AB=CD$ (hai cạnh đối của hình chữ nhật).
+
+Do đó $\triangle ABC=\triangle CDA$ (cạnh huyền – cạnh góc vuông).
+
+Hai tam giác bằng nhau thì đặt chồng khít lên nhau, nên diện tích của chúng bằng nhau.
+
+Vậy hai chị em được hai phần bánh như nhau. Muốn kiểm tra, Tí chỉ cần xoay một phần rồi úp lên phần kia.
+:::
+
 :::warning Những lỗi hay gặp
 - **Quên nêu tam giác vuông.** **Dòng sai** "$\triangle OAM$, $\triangle OBM$ có $OM$ chung và $MA=MB$ nên bằng nhau." **Vì sao?** Hai cạnh bằng nhau chưa đủ, ta cần góc vuông để dùng được trường hợp cạnh huyền – cạnh góc vuông. **Sửa lại** Viết "tam giác $OAM$ vuông tại $A$ và tam giác $OBM$ vuông tại $B$", rồi mới nêu hai cạnh.
 - **Ghép sai cạnh huyền với cạnh góc vuông.** **Dòng sai** "$BC=MN$ nên hai tam giác bằng nhau", trong đó $BC$ là cạnh huyền còn $MN$ là cạnh góc vuông. **Vì sao?** Cạnh huyền của tam giác này phải bằng cạnh huyền của tam giác kia. **Sửa lại** Ghép cạnh huyền với cạnh huyền, cạnh góc vuông với cạnh góc vuông.
@@ -543,4 +562,9 @@ $\triangle OAT=\triangle OBT$ (cạnh huyền – cạnh góc vuông) nên $OB=O
 Tam giác $ABC$ vuông tại $A$ và tam giác $DEF$ vuông tại $D$ có $BC=EF=10$ cm và $\widehat B=\widehat E$. Biết $AC=6$ cm. Tính $DF$ (đơn vị: cm).
 ::key 6
 $\triangle ABC=\triangle DEF$ (cạnh huyền – góc nhọn) nên $DF=AC=6$ cm.
+
+::sa VD
+Cột cờ thẳng đứng trên sân được giữ bằng hai sợi dây dài bằng nhau, căng từ cùng một điểm trên cột xuống hai cọc ở hai phía. Chân cột và hai cọc thẳng hàng. Cọc thứ nhất cách chân cột $2{,}4$ m. Hai cọc cách nhau bao nhiêu mét?
+::key 4,8
+Hai tam giác vuông tạo bởi cột và hai sợi dây có cạnh huyền bằng nhau, một cạnh góc vuông chung nên bằng nhau. Cọc thứ hai cũng cách chân cột $2{,}4$ m, do đó hai cọc cách nhau $2\cdot2{,}4=4{,}8$ (m).
 :::

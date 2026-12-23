@@ -175,6 +175,23 @@ So $AB\approx125$ m.
 
 :::
 
+The sine rule lets an archaeologist find the size of a plate from a single broken piece.
+
+:::example Restoring a broken plate
+A dig uncovers a fragment that still has part of the rim of an old round plate. On that part of the rim an archaeologist picks three points $B$, $A$, $C$ in order and measures $BC=15$ cm and $\angle BAC=150^\circ$. Find the radius of the plate when it was whole.
+
+**Solution.** The points $A$, $B$, $C$ lie on the rim, so the rim is the circumcircle of triangle $ABC$. Let its radius be $R$ (cm).
+
+By the sine rule, $\dfrac{BC}{\sin A}=2R$.
+
+Substituting $\sin150^\circ=\dfrac12$, we get
+$$R=\frac{BC}{2\sin A}=\frac{15}{2\cdot\frac12}=15\ (\text{cm}).$$
+
+So the plate had radius $15$ cm.
+
+**Remark.** Three points of the rim are enough, because exactly one circle passes through three points that are not in a straight line.
+:::
+
 :::warning Common mistakes
 These mistakes rarely come from not understanding; they usually come from rushing. Before you press the calculator, pause for a few seconds and check for them.
 - **Wrong:** $a^2=b^2+c^2-bc\cos A$. **Why it is wrong:** the factor $2$ is missing; with $b=3$, $c=4$, $A=60^\circ$ it gives $a^2=19$ instead of $13$. **Right:** $a^2=b^2+c^2-2bc\cos A$.

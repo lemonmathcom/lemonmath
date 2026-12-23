@@ -470,4 +470,9 @@ $18=2\cdot3^2$ and $24=2^3\cdot3$, so the LCM is $2^3\cdot3^2=72$.
 A number is divisible by $4$, $5$ and $6$. What is the smallest such non-zero number?
 ::key 60
 It is $\text{LCM}(4,5,6)=2^2\cdot3\cdot5=60$.
+
+::sa VD
+Class 6B is making hot dogs, one sausage in each roll. Sausages come in packs of $10$ and rolls in bags of $8$. To have nothing left over, what is the smallest number of packs of sausages the class must buy?
+::key 4
+The number of each item must be a common multiple of $10$ and $8$. The LCM of $10$ and $8$ is $40$, so the class needs $40\div10=4$ packs of sausages (and $5$ bags of rolls).
 :::

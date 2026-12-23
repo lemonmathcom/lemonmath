@@ -564,6 +564,11 @@ $\bar x=\dfrac{2\cdot1+5\cdot2+3\cdot3}{10}=2{,}1$; trung bình các bình phư�
 Tính độ lệch chuẩn của mẫu số liệu $10, 12, 14, 16, 18$ (làm tròn đến hàng phần trăm).
 ::key 2,83
 $\bar x=14$, các độ lệch là $-4, -2, 0, 2, 4$, nên $s^2=\dfrac{16+4+0+4+16}{5}=8$ và $s=\sqrt8\approx2{,}83$.
+
+::sa TH
+Hà ghi lại thời gian chờ (phút) ở hai quán trà sữa trong năm lần mua. Quán A: $5, 6, 5, 7, 7$. Quán B: $2, 10, 4, 9, 5$. Hai quán có thời gian chờ trung bình bằng nhau, nhưng quán B rất thất thường. Khoảng biến thiên của quán B lớn hơn của quán A bao nhiêu phút?
+::key 6
+Khoảng biến thiên của quán A là $7-5=2$ (phút), của quán B là $10-2=8$ (phút). Hiệu là $8-2=6$ (phút). Cả hai quán đều có thời gian chờ trung bình là $6$ phút.
 :::
 
 :::quiz Tìm lỗi sai

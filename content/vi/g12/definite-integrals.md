@@ -518,4 +518,9 @@ Lượng nước bằng $\displaystyle\int_0^2(t^3+3t^2)\,dt=\Big[\dfrac{t^4}{4}
 Tính $\displaystyle\int_1^e\left(2x+\frac1x\right)dx$ (làm tròn kết quả đến hàng phần mười).
 ::key 7,4
 Ta có $\displaystyle\int_1^e\left(2x+\frac1x\right)dx=\Big[x^2+\ln x\Big]_1^e=(e^2+1)-(1+0)=e^2\approx7{,}389$. Vậy kết quả làm tròn là $7{,}4$.
+
+::sa VD
+Điện thoại của Minh cạn sạch pin. Minh cắm sạc, sau $t$ phút pin được nạp với tốc độ $r(t)=2-0{,}02t$ (phần trăm/phút, $0\le t\le100$). Sau $60$ phút, Minh rút sạc để đi chơi. Lúc đó điện thoại có bao nhiêu phần trăm pin?
+::key 84
+Lượng pin đã nạp là $\displaystyle\int_0^{60}(2-0{,}02t)\,dt=\Big[2t-0{,}01t^2\Big]_0^{60}=120-36=84$ (phần trăm).
 :::

@@ -459,4 +459,9 @@ $B'D'\parallel BD$ và $OA=OB=2{,}5$ nên $\cos\widehat{AOB}=\dfrac{2\cdot6{,}25
 Cho tứ diện đều $ABCD$ cạnh $a$, $M$ là trung điểm $BC$. Tính côsin của góc giữa $AB$ và $DM$ (làm tròn kết quả đến hàng phần trăm).
 ::key 0,29
 Gọi $N$ là trung điểm $AC$ thì $MN\parallel AB$ và $MN=\dfrac a2$, còn $DM=DN=\dfrac{a\sqrt3}{2}$. Trong tam giác $DMN$ cân tại $D$: $\cos\widehat{DMN}=\dfrac{MN}{2DM}=\dfrac{\sqrt3}{6}\approx0{,}29$.
+
+::sa VD
+Đồng hồ treo trên bức tường thẳng đứng chỉ đúng $2$ giờ. Mép bàn học của Hà nằm ngang và song song với bức tường. Góc giữa kim giờ và mép bàn bằng bao nhiêu độ?
+::key 30
+Mép bàn song song với đường nằm ngang nối số $9$ với số $3$ trên mặt đồng hồ, nên góc cần tìm bằng góc giữa kim giờ và đường này. Lúc $2$ giờ, kim giờ cách vạch số $3$ một khoảng, ứng với góc $30^\circ$.
 :::

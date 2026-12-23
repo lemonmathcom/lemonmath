@@ -517,4 +517,9 @@ $u_1=6$, $q=\dfrac13$, nên $S=\dfrac{6}{1-\frac13}=9$.
 Phương trình $\sin x=\dfrac12$ có bao nhiêu nghiệm thuộc đoạn $[0; 3\pi]$?
 ::key 4
 Các nghiệm là $x=\dfrac{\pi}{6}+k2\pi$ và $x=\dfrac{5\pi}{6}+k2\pi$. Trên $[0; 3\pi]$ có $\dfrac{\pi}{6}$, $\dfrac{5\pi}{6}$, $\dfrac{13\pi}{6}$, $\dfrac{17\pi}{6}$, tức $4$ nghiệm.
+
+::sa TH
+Đoạn phim lớp Mai quay cảnh thầy giáo nhảy cùng học sinh có $500$ lượt xem lúc mới đăng. Cứ sau mỗi giờ, số lượt xem lại tăng gấp đôi. Sau ít nhất bao nhiêu giờ (số nguyên) thì đoạn phim vượt $100\,000$ lượt xem?
+::key 8
+Sau $n$ giờ, số lượt xem là $500\cdot2^n$. Ta cần $500\cdot2^n>100\,000\iff2^n>200\iff n>\log_2200\approx7{,}64$. Vậy cần ít nhất $8$ giờ.
 :::

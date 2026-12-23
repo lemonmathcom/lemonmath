@@ -420,4 +420,9 @@ $AB=\sqrt{10^2-6^2}=8$.
 Find the area of a sector of a circle of radius $6$ cm with an angle at the centre of $60^\circ$ (in cm², round to 1 decimal place).
 ::key 18.8
 $S=\dfrac{\pi\cdot36\cdot60}{360}=6\pi\approx18.8$.
+
+::sa VD
+A pizza of radius $15$ cm is cut through the centre into $6$ equal slices. Nam only likes the crunchy crust along the edge. How long is the crust of one slice, in centimetres (to 1 decimal place)?
+::key 15.7
+Each slice corresponds to an arc of $360^\circ\div6=60^\circ$. The length of the arc is $\dfrac{60}{180}\pi\cdot15=5\pi\approx15.7$ (cm).
 :::

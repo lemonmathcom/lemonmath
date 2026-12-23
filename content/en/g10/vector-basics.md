@@ -574,6 +574,11 @@ The segments parallel to $AB$ with length $\dfrac{AB}{2}$ are $AM$, $MB$, $DN$, 
 Rhombus $ABCD$ has side $5$ and $\angle BAD=60^\circ$. Find $|\overrightarrow{AC}|$ (rounded to one decimal place).
 ::key 8.7
 The diagonal $AC$ bisects the angle $A$ and is perpendicular to $BD$, so $AC=2\cdot5\cos30^\circ=5\sqrt3\approx8.66$, which rounds to $8.7$.
+
+::sa TH
+In a treasure hunt the secret note says: "From the banyan tree $A$, walk $30$ paces east to $B$, then $40$ paces north to the treasure $C$." Find $|\overrightarrow{AC}|$ (in paces) to see how long the direct route is.
+::key 50
+East and north are perpendicular, so triangle $ABC$ is right-angled at $B$. Hence $|\overrightarrow{AC}|=AC=\sqrt{30^2+40^2}=50$ (paces).
 :::
 
 :::quiz Spot the mistake

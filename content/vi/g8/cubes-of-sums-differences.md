@@ -540,4 +540,9 @@ $11^3=(10+1)^3=1000+300+30+1=1331$.
 Cho $a-b=1$ và $ab=6$. Tính $a^3-b^3$.
 ::key 19
 $a^3-b^3=(a-b)^3+3ab(a-b)=1+18=19$.
+
+::sa VDC
+Một khối ru-bích khổng lồ hình lập phương được ghép từ các khối nhỏ bằng nhau, mỗi cạnh có $11$ khối nhỏ. Bóc bỏ lớp ngoài cùng thì còn một khối lập phương mỗi cạnh $9$ khối nhỏ. Lớp ngoài cùng có bao nhiêu khối nhỏ? (Gợi ý: viết $11=10+1$ và $9=10-1$.)
+::key 602
+Số khối nhỏ ở lớp ngoài là $(10+1)^3-(10-1)^3$. Khai triển rồi rút gọn, ta được $2\cdot(3\cdot10^2\cdot1+1^3)=2\cdot301=602$.
 :::

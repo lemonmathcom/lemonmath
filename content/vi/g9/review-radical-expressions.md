@@ -149,6 +149,29 @@ Chu vi là $4a=24\sqrt2\approx33{,}9$ (dm).
 Vậy cạnh $6\sqrt2\approx8{,}5$ dm, đường chéo $12$ dm, chu vi $24\sqrt2\approx33{,}9$ dm.
 :::
 
+Tờ giấy bạn đang viết cũng giấu một căn bậc hai.
+
+:::example Bí mật của tờ giấy A4
+Gấp đôi tờ giấy A3 theo cạnh dài, ta được đúng khổ A4, và hai tờ có cùng hình dáng: tỉ số giữa chiều dài và chiều rộng không đổi.
+
+a) Coi tờ A3 có chiều rộng $1$ và chiều dài $x$ ($x>1$). Tìm $x$.
+
+b) Muốn thu nhỏ một trang A3 thành trang A4, mỗi kích thước phải nhân với $\dfrac1x$. Trục căn thức ở mẫu rồi viết kết quả dưới dạng phần trăm, làm tròn đến hàng đơn vị.
+
+**Lời giải.** a) Gấp đôi theo cạnh dài, tờ giấy mới có hai cạnh là $1$ và $\dfrac x2$. Vì $\dfrac x2<1$ nên chiều dài mới là $1$, chiều rộng mới là $\dfrac x2$.
+
+Hai tờ có cùng tỉ số giữa chiều dài và chiều rộng nên
+$$\frac{x}{1}=\frac{1}{\frac x2}=\frac2x.$$
+
+Suy ra $x^2=2$. Vì $x>1$ nên $x=\sqrt2$.
+
+Vậy chiều dài gấp $\sqrt2$ lần chiều rộng. Bạn có thể kiểm tra với tờ A4: $29{,}7:21\approx1{,}414$.
+
+b) Ta có $\dfrac{1}{\sqrt2}=\dfrac{\sqrt2}{2}\approx0{,}707$, tức là khoảng $71\%$.
+
+Vậy mỗi kích thước phải thu nhỏ còn khoảng $71\%$. Đó là lí do nhiều máy photocopy có sẵn nút $71\%$.
+:::
+
 :::warning Lỗi hay gặp
 - **Tách căn của một tổng.** **Dòng sai** $\sqrt{9+16}=\sqrt9+\sqrt{16}=7$. **Vì sao?** $\sqrt{a+b}\neq\sqrt a+\sqrt b$ (ở đây $\sqrt{25}=5$). **Sửa lại** Chỉ được tách căn của một **tích** hoặc một thương.
 - **Quên dấu giá trị tuyệt đối.** **Dòng sai** $\sqrt{(\sqrt3-2)^2}=\sqrt3-2$. **Vì sao?** Kết quả của căn bậc hai không bao giờ âm, mà $\sqrt3-2<0$. **Sửa lại** $\sqrt{(\sqrt3-2)^2}=|\sqrt3-2|=2-\sqrt3$.

@@ -473,4 +473,9 @@ $\dfrac{x^2-1}{x-1}=x+1\to2$.
 Find $\lim\limits_{x\to+\infty}\dfrac{5x^2+1}{x^2-2}$.
 ::key 5
 Divide by $x^2$: $\dfrac{5+\frac1{x^2}}{1-\frac2{x^2}}\to5$.
+
+::sa TH
+Lan leaves a glass of cold water on the table. After $t$ minutes its temperature is $T(t)=\dfrac{30t+10}{t+5}$ (°C). If it is left for a very long time, its temperature approaches that of the room. What is the room temperature, in degrees Celsius?
+::key 30
+We have $\lim\limits_{t\to+\infty}\dfrac{30t+10}{t+5}=\lim\limits_{t\to+\infty}\dfrac{30+\frac{10}{t}}{1+\frac{5}{t}}=30$. The room temperature is $30$ °C.
 :::

@@ -131,6 +131,24 @@ Viết tập hợp $X$ các số tự nhiên $x$ thoả mãn $17<x\le22$. Tập 
 **Lời giải.** Điều kiện $17<x$ loại $17$, còn $x\le22$ giữ lại $22$. Vậy $X=\{18;19;20;21;22\}$ và $X$ có $5$ phần tử.
 :::
 
+Có những lúc chỉ đi thêm vài ki-lô-mét mà mọi chữ số trên đồng hồ xe đều thay đổi. Ta xem vì sao.
+
+:::example Công-tơ-mét đổi cả năm chữ số
+Đồng hồ đo quãng đường trên xe máy của bố đang chỉ $29\,998$ km. Từ nhà đến trường của Mai là $5$ km.
+
+a) Khi tới trường, đồng hồ chỉ số nào?
+
+b) Trong số vừa tìm được, chữ số $3$ xuất hiện hai lần. Mỗi chữ số $3$ có giá trị bằng bao nhiêu?
+
+**Lời giải.** a) Ta có $29\,998+5=30\,003$.
+
+Vậy khi tới trường, đồng hồ chỉ $30\,003$ km. Cả năm chữ số đều đã đổi: hàng đơn vị đầy $10$ thì thêm $1$ vào hàng chục, hàng chục đang là $9$ nên lại đầy, và cứ thế lan đến hàng chục nghìn.
+
+b) Số $30\,003$ được viết là $30\,003=3\cdot10\,000+3$.
+
+Vậy chữ số $3$ ở hàng chục nghìn có giá trị $30\,000$, còn chữ số $3$ ở hàng đơn vị chỉ có giá trị $3$.
+:::
+
 :::warning Những lỗi bạn hay gặp
 - **Cho phép số bắt đầu bằng $0$.** **Dòng sai** số nhỏ nhất có ba chữ số lập từ $0$, $3$, $7$ là $037$. **Vì sao?** $037=37$ chỉ có hai chữ số. **Sửa lại** $307$.
 - **Viết số La Mã sai quy tắc.** **Dòng sai** $4=\text{IIII}$. **Vì sao?** I không viết liền quá ba lần. **Sửa lại** $4=\text{IV}$.
@@ -391,5 +409,10 @@ $\text{XXIV}=10+10+4=24$.
 Có bao nhiêu số tự nhiên có hai chữ số?
 ::key 90
 Từ $10$ đến $99$ có $99-10+1=90$ số.
+
+::sa VD
+Bạn An tự vẽ một cuốn truyện tranh và đánh số trang từ $1$ đến $120$. An phải viết tất cả bao nhiêu chữ số để đánh số trang?
+::key 252
+Từ $1$ đến $9$ có $9$ chữ số. Từ $10$ đến $99$ có $90$ số, cần $90\cdot2=180$ chữ số. Từ $100$ đến $120$ có $21$ số, cần $21\cdot3=63$ chữ số. Tổng cộng $9+180+63=252$ (chữ số).
 :::
 

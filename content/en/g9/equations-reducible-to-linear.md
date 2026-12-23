@@ -472,4 +472,9 @@ The two solutions are $4$ and $-7$, and their sum is $-3$.
 Solve the equation $\dfrac{5}{x+2}=\dfrac{3}{x-2}$.
 ::key 8
 Defined for $x\neq\pm2$. $5(x-2)=3(x+2)\iff 2x=16\iff x=8$ (not an excluded value).
+
+::sa VD
+Hà cycles $9$ km to her grandparents' village. In the same time her father covers $24$ km by motorbike. The motorbike is $20$ km/h faster than the bicycle. What is Hà's speed, in kilometres per hour?
+::key 12
+Let Hà's speed be $x$ (km/h, $x>0$). The times are equal, so $\dfrac{9}{x}=\dfrac{24}{x+20}$. Hence $9x+180=24x$ and $x=12$, which satisfies the condition.
 :::

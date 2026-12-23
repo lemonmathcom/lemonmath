@@ -453,4 +453,9 @@ Phần I: $11\cdot0{,}25=2{,}75$; Phần II: $4\cdot0{,}5=2$; Phần III: $3\cdo
 Tính $\displaystyle\int_0^1 e^x\,dx$ (làm tròn kết quả đến hàng phần trăm).
 ::key 1,72
 $\Big[e^x\Big]_0^1=e-1\approx1{,}718$, làm tròn được $1{,}72$.
+
+::sa VD
+Thi thử xong, Minh tự dò đáp án. Phần I Minh đúng $10$ câu. Phần II có hai câu đúng cả $4$ ý, một câu đúng $3$ ý, một câu đúng $2$ ý. Phần III Minh đúng $4$ câu. Minh được bao nhiêu điểm?
+::key 7,25
+Phần I: $10\cdot0{,}25=2{,}5$. Phần II: $1+1+0{,}5+0{,}25=2{,}75$. Phần III: $4\cdot0{,}5=2$. Tổng là $2{,}5+2{,}75+2=7{,}25$ (điểm).
 :::

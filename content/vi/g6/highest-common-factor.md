@@ -448,4 +448,9 @@ $42=2\cdot3\cdot7$, $70=2\cdot5\cdot7$, nên $\text{ƯCLN}=2\cdot7=14$.
 Hai số $54$ và $90$ có bao nhiêu ước chung?
 ::key 6
 $\text{ƯCLN}(54,90)=2\cdot3^2=18$, và $18$ có $6$ ước: $1$; $2$; $3$; $6$; $9$; $18$.
+
+::sa VD
+Lớp 6A chuẩn bị túi quà Tết từ $72$ viên kẹo dừa và $90$ thanh kẹo lạc. Các túi phải giống hệt nhau và không để thừa chiếc kẹo nào. Lớp làm được nhiều nhất bao nhiêu túi quà?
+::key 18
+Số túi nhiều nhất là ƯCLN của $72$ và $90$. Ta có $72=2^3\cdot3^2$ và $90=2\cdot3^2\cdot5$, nên ƯCLN bằng $2\cdot3^2=18$. Mỗi túi có $4$ viên kẹo dừa và $5$ thanh kẹo lạc.
 :::

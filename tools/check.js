@@ -138,7 +138,7 @@ function stats(file) {
     else {
       const it = require('./render.js').parseQuiz(qk[1]);
       s.quiz = it.length + '';
-      if (it.length < 3 || it.length > 5) problem(file + ': ":::quiz kids" cần 3–5 câu (đang có ' + it.length + ')');
+      if (it.length < 3 || it.length > 6) problem(file + ': ":::quiz kids" cần 3–6 câu (đang có ' + it.length + ')');
       it.forEach((i, k) => {
         if (i.type === 'tf') problem(file + ': ":::quiz kids" câu ' + (k + 1) + ': bài tiểu học không dùng câu đúng/sai 4 ý, hãy dùng ::mc (chọn hình) hoặc ::sa (điền số)');
         if (i.type === 'mc' && (i.opts.length < 2 || i.opts.length > 4 || !/^[A-D]$/.test(i.key))) problem(file + ': ":::quiz kids" câu ' + (k + 1) + ' cần 2–4 phương án và ::key A–D');

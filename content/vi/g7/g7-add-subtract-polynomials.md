@@ -501,4 +501,9 @@ Biểu thức bằng $x^2+x-6-x^2=x-6$; tại $x=4$ bằng $-2$.
 Tìm hệ số của $x^2$ trong tích $(x+2)(3x^2-x+1)$.
 ::key 5
 $(x+2)(3x^2-x+1)=3x^3+5x^2-x+2$, trong đó $5x^2$ đến từ $-x^2+6x^2$.
+
+::sa VD
+Trò đoán số: bạn nghĩ một số bất kì, cộng thêm $4$, nhân kết quả với $3$, rồi trừ đi ba lần số đã nghĩ. Lemon không hỏi gì mà vẫn đoán đúng kết quả của mọi người. Kết quả đó là số nào?
+::key 12
+Gọi số đã nghĩ là $x$. Kết quả là $3(x+4)-3x=3x+12-3x=12$, không phụ thuộc vào $x$.
 :::

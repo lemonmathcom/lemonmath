@@ -511,4 +511,9 @@ $3\cdot4+4+1=17$.
 Tìm nghiệm của đa thức $5x+3$ (viết dưới dạng số thập phân).
 ::key -0,6
 $5x+3=0$ nên $x=-\dfrac35=-0{,}6$.
+
+::sa VD
+Cửa hàng bên hồ cho thuê xe đạp đôi. Thuê $x$ giờ thì trả $20+15x$ nghìn đồng. Hà và chị đạp vòng quanh hồ, vừa đi vừa ăn kem, lúc trả xe hết $65$ nghìn đồng. Hai chị em đã thuê xe mấy giờ?
+::key 3
+Ta cần $20+15x=65$, hay $x$ là nghiệm của đa thức $15x-45$. Suy ra $15x=45$, nên $x=3$ (giờ).
 :::

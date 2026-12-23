@@ -425,4 +425,9 @@ $DB=25\cdot\dfrac{14}{35}=10$.
 In triangle $ABC$, $AB=6$ cm, $AC=8$ cm and $BC=9$ cm. The bisector $AD$ meets $BC$ at $D$. Find $DC$ (in cm, to 1 decimal place).
 ::key 5.1
 $DC=9\cdot\dfrac{8}{14}=\dfrac{36}{7}\approx5.14$, which is $5.1$ to 1 decimal place.
+
+::sa VD
+A triangular biscuit $ABC$ has $AB=6$ cm and $AC=9$ cm. Two sisters break it along the bisector $AD$ of angle $A$ ($D\in BC$). How many times as large is the area of piece $ACD$ as the area of piece $ABD$?
+::key 1.5
+By the angle bisector theorem, $\dfrac{DC}{DB}=\dfrac{AC}{AB}=\dfrac{9}{6}=1.5$. Triangles $ACD$ and $ABD$ have the same height from $A$, so the ratio of their areas is $\dfrac{DC}{DB}=1.5$.
 :::

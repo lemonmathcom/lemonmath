@@ -556,4 +556,9 @@ The irrational ones are $\sqrt2$, $\pi$, $-\sqrt7$. The others, $0.\dot3$, $\sqr
 What is the sum of the two consecutive integers between which $\sqrt{30}$ lies?
 ::key 11
 Since $25<30<36$, we have $5<\sqrt{30}<6$; the sum is $5+6=11$.
+
+::sa VD
+An and Bình try to guess the weight of Mướp the cat. An guesses $4.5$ kg and Bình guesses $3.8$ kg. On the scales Mướp weighs $4.2$ kg. By how many kilograms is the closer guess out?
+::key 0.3
+We have $|4.5-4.2|=0.3$ and $|3.8-4.2|=0.4$. Since $0.3<0.4$, An is closer, out by $0.3$ kg.
 :::

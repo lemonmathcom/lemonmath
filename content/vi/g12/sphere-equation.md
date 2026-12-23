@@ -528,4 +528,9 @@ $AB=\sqrt{4+16+16}=6$, nên $R=3$. Nhầm lẫn thường gặp là lấy $R=AB=
 Mặt phẳng $z=1$ cắt mặt cầu $(x-1)^2+(y+2)^2+(z-4)^2=25$ theo một đường tròn. Tính diện tích hình tròn đó (làm tròn đến hàng phần mười).
 ::key 50,3
 $h=|1-4|=3$, $r=\sqrt{25-9}=4$, diện tích $16\pi\approx50{,}27$, làm tròn được $50{,}3$.
+
+::sa TH
+Quả bóng đá bán kính $11$ cm lăn vào góc phòng và dừng lại khi tiếp xúc với sàn nhà cùng hai bức tường. Chọn góc phòng làm gốc toạ độ $O$, ba mặt đó là ba mặt phẳng toạ độ. Tâm quả bóng cách góc phòng bao nhiêu xăng-ti-mét (làm tròn kết quả đến hàng phần mười)?
+::key 19,1
+Quả bóng tiếp xúc với ba mặt phẳng toạ độ nên tâm là $I(11; 11; 11)$. Khoảng cách từ $I$ đến góc phòng là $OI=\sqrt{11^2+11^2+11^2}=11\sqrt3\approx19{,}1$ (cm).
 :::

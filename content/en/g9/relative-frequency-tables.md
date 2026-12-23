@@ -443,4 +443,9 @@ $n=18\div0.12=150$.
 A sector of a pie chart has an angle at the centre of $126^\circ$. What is the relative frequency of that group, as a percentage?
 ::key 35
 $\dfrac{126}{360}=0.35=35\%$.
+
+::sa VD
+Minh pours a bag of $50$ gummy sweets onto the table and counts them by colour. The relative frequency of red is $24\%$, of yellow $30\%$ and of green $18\%$; the rest are orange. How many orange sweets are there?
+::key 14
+The relative frequencies add up to $100\%$, so orange makes up $100\%-24\%-30\%-18\%=28\%$. The number of orange sweets is $50\cdot28\%=14$.
 :::

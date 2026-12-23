@@ -497,4 +497,9 @@ $v(t)\ge0$ on $[0, 4]$, so $s=\Big[t^3+t^2\Big]_0^4=64+16=80$.
 Evaluate $\displaystyle\int_0^1\left(e^x+1\right)dx$. Give your answer to 2 decimal places.
 ::key 2.72
 $\Big[e^x+x\Big]_0^1=(e+1)-1=e\approx2.718$, which rounds to $2.72$.
+
+::sa TH
+A Saturday downpour lasts $6$ hours and ruins everyone's plans. $t$ hours after it starts, rain is falling at a rate of $r(t)=6t-t^2$ (mm per hour). What is the total rainfall, in millimetres?
+::key 36
+The total rainfall is $\displaystyle\int_0^6(6t-t^2)\,dt=\Big[3t^2-\frac{t^3}{3}\Big]_0^6=108-72=36$ (mm).
 :::

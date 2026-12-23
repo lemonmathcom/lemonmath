@@ -492,4 +492,9 @@ We have $P'(x)=-3(x-15)(x+3)=0\iff x=15$ (reject $x=-3$). We have $P(0)=0$, $P(1
 Find the maximum value of the function $y=\sqrt{x}\,(6-x)$ on $[0, 6]$ (give your answer to 1 decimal place).
 ::key 5.7
 We have $y=6\sqrt x-x\sqrt x$, so $y'=\dfrac{3}{\sqrt x}-\dfrac32\sqrt x=0\iff x=2$. We have $y(0)=y(6)=0$ and $y(2)=4\sqrt2\approx5.66$. So the maximum value, to 1 decimal place, is $5.7$.
+
+::sa VD
+The drama club sells $100$ tickets when the price is $40$ thousand đồng. Each increase of $5$ thousand đồng loses $10$ buyers. What price, in thousand đồng, brings in the most money?
+::key 45
+Let $x$ be the number of increases ($0\le x\le10$). The income is $R(x)=(40+5x)(100-10x)=-50x^2+100x+4000$. We have $R'(x)=-100x+100=0\iff x=1$, and $R(1)=4050$ is the maximum. The best price is $40+5\cdot1=45$ (thousand đồng).
 :::

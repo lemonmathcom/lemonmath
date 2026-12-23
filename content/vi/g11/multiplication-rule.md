@@ -484,4 +484,9 @@ Xác suất cả hai máy không hỏng là $0{,}98\cdot0{,}97=0{,}9506=95{,}06\
 Hai lần thử độc lập có cùng xác suất thành công là $p$. Biết xác suất cả hai lần đều thất bại là $0{,}09$. Tìm $p$.
 ::key 0,7
 Ta có $(1-p)^2=0{,}09$ và $1-p\ge0$, nên $1-p=0{,}3$ và $p=0{,}7$.
+
+::sa TH
+Theo dự báo, xác suất chiều nay có mưa là $0{,}3$. Nam vốn đãng trí, xác suất Nam quên áo mưa ở nhà là $0{,}2$. Giả sử hai việc này độc lập với nhau. Tính xác suất để chiều nay trời mưa mà Nam lại quên áo mưa.
+::key 0,06
+Hai biến cố độc lập nên xác suất cần tìm là $0{,}3\cdot0{,}2=0{,}06$.
 :::

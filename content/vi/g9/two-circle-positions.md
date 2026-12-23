@@ -387,4 +387,9 @@ Tiếp xúc trong nên $10-r=3{,}5$, suy ra $r=6{,}5$ cm.
 Hai đường tròn $(O; 8\text{ cm})$ và $(O'; 2\text{ cm})$ tiếp xúc ngoài. Một tiếp tuyến chung tiếp xúc với hai đường tròn tại $B$ và $C$, không đi qua tiếp điểm của hai đường tròn. Tính $BC$ (đơn vị: cm).
 ::key 8
 $OO'=10$ cm, $OK=8-2=6$ cm, nên $BC=\sqrt{10^2-6^2}=8$ cm.
+
+::sa VD
+Trên chiếc khay hình chữ nhật, mẹ xếp hai chiếc đĩa tròn bán kính $12$ cm và $9$ cm tiếp xúc ngoài với nhau. Tâm hai đĩa nằm trên đường thẳng song song với cạnh dài của khay. Khay phải dài ít nhất bao nhiêu xăng-ti-mét để cả hai đĩa nằm gọn bên trong?
+::key 42
+Hai đĩa tiếp xúc ngoài nên khoảng cách hai tâm là $12+9=21$ (cm). Cộng thêm một bán kính ở mỗi đầu, chiều dài ít nhất là $12+21+9=42$ (cm).
 :::

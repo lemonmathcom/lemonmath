@@ -517,4 +517,9 @@ $2x^3y\cdot(-5xy^2)=-10x^4y^3$, of degree $4+3=7$.
 Find the value of the monomial $-2x^2y$ when $x=3$, $y=-1$.
 ::key 18
 $-2\cdot3^2\cdot(-1)=-2\cdot9\cdot(-1)=18$.
+
+::sa VD
+Hoa's family makes a square bánh chưng (Tết rice cake) with side $x$ cm and thickness $\dfrac13$ of the side. Its volume is a monomial in $x$. When $x=15$, what is the volume, in cubic centimetres?
+::key 1125
+The volume is $x\cdot x\cdot\dfrac13x=\dfrac13x^3$ (cm³). When $x=15$ this is $\dfrac13\cdot15^3=\dfrac13\cdot3375=1125$ (cm³).
 :::

@@ -564,4 +564,9 @@ Substituting: $2t-6=0$, $t=3$, so $M(5, 5, 0)$ and $a+b+c=10$. Another way: $M$ 
 Find the distance from $M(2, 3, 1)$ to the line $d: x=1+2t$, $y=-1+t$, $z=1+2t$ (to 2 decimal places).
 ::key 3.61
 $\overrightarrow{MH}=(2t-1, t-4, 2t)$ for $H\in d$; $\overrightarrow{MH}\cdot(2, 1, 2)=9t-6=0$, $t=\dfrac23$. Then $\overrightarrow{MH}=\left(\dfrac13, -\dfrac{10}{3}, \dfrac43\right)$ and $MH=\sqrt{13}\approx3.61$.
+
+::sa VD
+Lan points a laser pen at the floor to tease the cat. The beam starts at $A(1, 2, 3)$ and travels in the direction of $\vec{u}=(2, 1, -1)$; the floor is the plane $z=0$ (units: dm). The cat is sitting at the origin $O$. How far is the red dot on the floor from the cat, in decimetres (give your answer to 1 decimal place)?
+::key 8.6
+The beam lies on the line $x=1+2t$, $y=2+t$, $z=3-t$. It meets the floor when $3-t=0$, so $t=3$, at the point $(7, 5, 0)$. The distance to the cat is $\sqrt{7^2+5^2}=\sqrt{74}\approx8.6$ (dm).
 :::

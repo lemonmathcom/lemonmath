@@ -568,6 +568,11 @@ $n^2+1$ is divisible by $5$ when $n$ leaves remainder $2$ or $3$ on division by 
 Consider the claim "For every natural number $n$, the number $n^2+n+41$ is prime". Find the smallest natural number $n$ that is a counter-example to this claim.
 ::key 40
 For $n=40$: $40^2+40+41=40\cdot41+41=41^2=1681$, which is not prime. A computer check of $n=0, 1, \dots, 39$ gives primes every time, so $40$ is the smallest counter-example.
+
+::sa VDC
+There are three boxes on a table, and exactly one of them contains sweets. Box $1$ says: "The sweets are in this box". Box $2$ says: "The sweets are not in this box". Box $3$ says: "The sweets are not in box $1$". Exactly one of these statements is true. Which box contains the sweets?
+::key 2
+If the sweets were in box $1$, statements $1$ and $2$ would both be true (rejected). If they were in box $3$, statements $2$ and $3$ would both be true (rejected). If they are in box $2$, only statement $3$ is true. So the sweets are in box $2$.
 :::
 
 :::quiz Spot the mistake

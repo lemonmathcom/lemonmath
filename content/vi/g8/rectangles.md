@@ -181,6 +181,29 @@ Vậy hai đường chéo cần cùng bằng $150$ cm, và khung đo được $1
 *Nhìn lại.* Khi $AC=150$ cm thì $AB^2+BC^2=AC^2$, nên theo định lí Pythagore đảo, góc $\widehat{ABC}$ vuông. Cách này giúp thợ mộc kiểm tra góc vuông chỉ bằng thước dây: đo hai đường chéo và so sánh.
 :::
 
+Dấu hiệu nhận biết hình chữ nhật rất có ích khi trong tay bạn không có ê ke lớn.
+
+:::example Kẻ sân bóng chỉ với một sợi dây
+Nhóm của Nam muốn kẻ một sân bóng nhỏ hình chữ nhật $ABCD$ trên bãi đất, dài $12$ m và rộng $5$ m. Cả nhóm chỉ có một sợi dây đo. Các bạn đóng bốn cọc sao cho $AB=DC=12$ m và $AD=BC=5$ m.
+
+a) Như vậy đã chắc chắn được một sân hình chữ nhật chưa?
+
+b) Các bạn đo thêm hai đường chéo và thấy $AC=BD$. Lúc này kết luận được gì? Mỗi đường chéo dài bao nhiêu mét?
+
+**Lời giải.** a) Tứ giác $ABCD$ có các cạnh đối bằng nhau nên là hình bình hành.
+
+Hình bình hành có thể bị "xô nghiêng", bốn góc chưa chắc vuông. Vậy chưa thể kết luận sân là hình chữ nhật.
+
+b) Hình bình hành $ABCD$ có hai đường chéo $AC$ và $BD$ bằng nhau nên $ABCD$ là hình chữ nhật.
+
+Xét tam giác $ABC$ vuông tại $B$, theo định lí Pythagore, ta có
+$$AC^2=AB^2+BC^2=12^2+5^2=169.$$
+
+Suy ra $AC=13$ (m).
+
+Vậy sân đúng là hình chữ nhật và mỗi đường chéo dài $13$ m.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Chỉ cần hai góc vuông.** **Dòng sai** tứ giác có hai góc vuông là hình chữ nhật. **Vì sao?** Hình thang vuông có hai góc vuông nhưng không có bốn góc vuông. **Sửa lại** Cần ba góc vuông, hoặc hình bình hành có một góc vuông.
 - **Dấu hiệu đường chéo cho mọi tứ giác.** **Dòng sai** tứ giác có hai đường chéo bằng nhau là hình chữ nhật. **Vì sao?** Hình thang cân có hai đường chéo bằng nhau nhưng không phải hình chữ nhật. **Sửa lại** Phải là hình bình hành có hai đường chéo bằng nhau.
@@ -488,4 +511,9 @@ $d=\sqrt{81+144}=\sqrt{225}=15$ cm.
 Tam giác vuông có cạnh huyền $14$ cm. Tính độ dài trung tuyến ứng với cạnh huyền (cm).
 ::key 7
 Trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền: $14:2=7$ cm.
+
+::sa VD
+Bác thợ đóng khung tranh có hai cạnh $60$ cm và $80$ cm. Muốn biết khung đã vuông vắn chưa, bác chỉ cần đo hai đường chéo. Nếu khung đúng là hình chữ nhật thì mỗi đường chéo phải dài bao nhiêu xăng-ti-mét?
+::key 100
+Theo định lí Pythagore, đường chéo dài $\sqrt{60^2+80^2}=\sqrt{10\,000}=100$ (cm). Hai đường chéo của hình chữ nhật bằng nhau nên cả hai phải dài $100$ cm.
 :::

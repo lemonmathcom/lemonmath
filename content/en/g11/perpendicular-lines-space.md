@@ -459,4 +459,9 @@ $B'D'\parallel BD$ and $OA=OB=2.5$, so $\cos\angle AOB=\dfrac{2\cdot6.25-9}{2\cd
 Let $ABCD$ be a regular tetrahedron of edge $a$ and $M$ the midpoint of $BC$. Find the cosine of the angle between $AB$ and $DM$ (to two decimal places).
 ::key 0.29
 Let $N$ be the midpoint of $AC$; then $MN\parallel AB$ and $MN=\dfrac a2$, while $DM=DN=\dfrac{a\sqrt3}{2}$. In triangle $DMN$, isosceles at $D$: $\cos\angle DMN=\dfrac{MN}{2DM}=\dfrac{\sqrt3}{6}\approx0.29$.
+
+::sa VD
+A clock on a vertical wall shows exactly $2$ o'clock. The edge of Hà's desk is horizontal and parallel to the wall. What is the angle between the hour hand and the edge of the desk, in degrees?
+::key 30
+The edge of the desk is parallel to the horizontal line joining $9$ and $3$ on the clock face, so we need the angle between the hour hand and that line. At $2$ o'clock the hour hand is one division away from the number $3$, which is $30^\circ$.
 :::

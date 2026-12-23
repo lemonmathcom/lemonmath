@@ -606,4 +606,9 @@ $\widehat C=\widehat B=72^\circ$ nên $\widehat A=180^\circ-72^\circ-72^\circ=36
 Điểm $M$ nằm trên đường trung trực của đoạn $AB$ và $MA=6{,}5$ cm. Tính $MB$ (đơn vị: cm).
 ::key 6,5
 Điểm trên đường trung trực cách đều hai đầu mút nên $MB=MA=6{,}5$ cm.
+
+::sa TH
+Chiếc móc treo áo có dạng tam giác cân, góc ở đỉnh (ngay dưới cái móc) bằng $124^\circ$. Mỗi góc ở hai đầu vai móc bằng bao nhiêu độ?
+::key 28
+Hai góc ở đáy của tam giác cân bằng nhau, nên mỗi góc bằng $(180^\circ-124^\circ):2=28^\circ$.
 :::

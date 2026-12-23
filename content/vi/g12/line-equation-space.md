@@ -565,4 +565,9 @@ Thay vào: $2t-6=0$, $t=3$, nên $M(5; 5; 0)$ và $a+b+c=10$. Một cách khác:
 Tính khoảng cách từ $M(2; 3; 1)$ đến đường thẳng $d: x=1+2t$, $y=-1+t$, $z=1+2t$ (làm tròn đến hàng phần trăm).
 ::key 3,61
 $\overrightarrow{MH}=(2t-1; t-4; 2t)$ với $H\in d$; $\overrightarrow{MH}\cdot(2; 1; 2)=9t-6=0$, $t=\dfrac23$. Khi đó $\overrightarrow{MH}=\left(\dfrac13; -\dfrac{10}{3}; \dfrac43\right)$, $MH=\sqrt{13}\approx3{,}61$.
+
+::sa VD
+Lan chiếu bút laser xuống sàn để trêu mèo. Tia sáng xuất phát từ $A(1; 2; 3)$ và đi theo hướng của vectơ $\vec{u}=(2; 1; -1)$, sàn nhà là mặt phẳng $z=0$ (đơn vị: dm). Mèo đang ngồi ở gốc toạ độ $O$. Chấm đỏ trên sàn cách mèo bao nhiêu đề-xi-mét (làm tròn kết quả đến hàng phần mười)?
+::key 8,6
+Tia sáng nằm trên đường thẳng $x=1+2t$, $y=2+t$, $z=3-t$. Tia gặp sàn khi $3-t=0$, tức là $t=3$, tại điểm $(7; 5; 0)$. Khoảng cách tới mèo là $\sqrt{7^2+5^2}=\sqrt{74}\approx8{,}6$ (dm).
 :::

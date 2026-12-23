@@ -120,6 +120,23 @@ $$DK=MK\tan35^\circ=15\tan35^\circ\approx10{,}50;\qquad DF=DK+KF\approx10{,}50+1
 Vậy cột cờ cao khoảng $12{,}0$ m.
 :::
 
+Không ai trèo lên trời để đo độ cao của cánh diều. Chỉ cần sợi dây và một góc là đủ.
+
+:::example Cánh diều đang ở độ cao nào?
+Chiều hè, Bình thả diều trên đê. Dây diều căng thẳng dài $50$ m và tạo với phương ngang một góc $60^\circ$. Tay Bình cầm dây cách mặt đê $1{,}5$ m. Diều cách mặt đê bao nhiêu mét (làm tròn đến hàng phần mười)?
+
+**Lời giải.** Gọi $A$ là vị trí tay cầm dây, $B$ là vị trí của diều, $C$ là chân đường vuông góc kẻ từ $B$ đến đường nằm ngang qua $A$.
+
+Xét tam giác $ABC$ vuông tại $C$ có $AB=50$ m và $\widehat{A}=60^\circ$, ta có
+$$BC=AB\cdot\sin A=50\cdot\sin60^\circ=25\sqrt3\approx43{,}3\ (\text{m}).$$
+
+Cộng thêm độ cao của tay cầm, ta được $43{,}3+1{,}5=44{,}8$ (m).
+
+Vậy diều cách mặt đê khoảng $44{,}8$ m.
+
+**Nhận xét.** Dây diều thật thường hơi võng xuống nên độ cao thật nhỏ hơn kết quả này một chút.
+:::
+
 :::warning Những sai lầm thường gặp
 - **Chọn sai tỉ số.** **Dòng sai** $AC=BC\cos B$. **Vì sao?** $AC$ đối diện góc $B$, nên đi với sin. **Sửa lại** $AC=BC\sin B$ (hoặc $BC\cos C$).
 - **Chia thay vì nhân.** **Dòng sai** $AC=\dfrac{AB}{\tan B}$. **Vì sao?** $\tan B=\dfrac{AC}{AB}$ nên $AC=AB\tan B$. **Sửa lại** Chỉ chia khi cần tìm cạnh ở mẫu, ví dụ $BC=\dfrac{AC}{\sin B}$.

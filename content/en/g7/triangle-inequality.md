@@ -435,4 +435,9 @@ We have $5<BC<19$, so $BC\in\{6,7,\dots,18\}$, which is $18-6+1=13$ values.
 An isosceles triangle has two sides of length $8$ cm and $17$ cm. Find its perimeter (in cm).
 ::key 42
 The third side must be $17$ cm because $8+8=16<17$. The perimeter is $17+17+8=42$ (cm).
+
+::sa VD
+Nam has two lolly sticks of length $10$ cm and $15$ cm. He wants a third stick, a whole number of centimetres long, to make a triangular frame. What is the longest the third stick can be, in centimetres?
+::key 24
+The third stick must be shorter than the other two together: $x<10+15=25$. The largest whole number that works is $24$, and $24>15-10=5$, so a triangle can be made.
 :::
