@@ -10,9 +10,9 @@ minutes: 20
 - Solve equations with the unknown in the denominator and reject any value that makes a denominator zero.
 :::
 
-An solves the equation $x^2=3x$ like this: "Divide both sides by $x$, so $x=3$." Bình says: "You have lost a solution." Let us try $x=0$: we get $0^2=3\cdot0$, which is true, so $0$ really is a solution too. Where did An go wrong? And how can we make sure no solution is lost? Losing a solution is an easy slip to make, and hard to notice.
+An takes a shortcut when solving $x^2=3x$. “Divide both sides by $x$ and we get $x=3$.” Bình thinks An has missed a solution. Try substituting $x=0$ into the original equation. We get $0^2=3\cdot0$, which is true, so $0$ is a solution too. At which step did An lose it?
 
-The equation $x^2=3x$ is not linear. But with a little care we can **reduce** it to linear equations, which we already know how to solve. This lesson covers two kinds of equation like this: equations in factorised form, and equations with the unknown in the denominator. By the end, you will be able to answer An and Bình.
+The equation $x^2=3x$ is not linear. Can we **reduce** it to familiar linear equations without losing any solutions? We will try this with equations in factorised form and equations with the unknown in the denominator.
 
 ## Equations in factorised form
 
@@ -134,15 +134,15 @@ point: (1, 0) "1" above
 - Never divide both sides by an expression containing the unknown.
 - Unknown in the denominator: find the excluded values, use a common denominator and clear the fractions, solve, then **reject any excluded value**.
 - An equation may have no solution if every value found is rejected.
-Back to An and Bình: An lost a solution by dividing both sides by the unknown itself. The safe way is to move everything to one side, take out the common factor, and solve the product. And never skip the check for excluded values: it is short, and it can save a whole answer.
+An divided both sides by the unknown without considering what happens when it is zero. Move all the terms to one side and factorise instead. Setting each factor equal to zero reveals both solutions.
 
-Many equations that look complicated reduce to linear equations or products. Never divide both sides by an expression containing the unknown, because you might lose a solution.
+Before dividing by an expression containing the unknown, ask whether it can equal zero. For equations with the unknown in a denominator, identify the excluded values first and check each candidate against them at the end.
 
 ## Practice
 
-Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.
+Try each exercise on your own first. If you get stuck, read the suggested steps, then compare your work with the solution. Where did your approach start to differ?
 
-**A question to start with.** What value must at least one factor have for the product to vanish?
+**A question to start with.** For a product to be zero, what value must at least one factor have?
 
 :::exercise
 Solve the equation $(x-5)(3x+6)=0$.

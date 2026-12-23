@@ -10,9 +10,9 @@ minutes: 20
 - Reduce inequalities to linear form and solve real-life problems.
 :::
 
-Minh has $200$ thousand đồng to spend. He buys a box of pens for $50$ thousand đồng, and he would like to spend what is left on exercise books at $12$ thousand đồng each. Money is limited, so there must be a top number he cannot pass. What is the **greatest** number of books he can buy?
+Minh goes into a shop with $200$ thousand đồng. He spends $50$ thousand đồng on a box of pens and plans to use the rest for exercise books costing $12$ thousand đồng each. What is the **greatest** number of exercise books he can afford?
 
-Call the number of books $x$. He pays $50+12x$, and that must not go above $200$. So we write $50+12x\le200$. This is not an equation, because the two sides are not claimed to be equal. It is an **inequality**, and we want every value of $x$ that makes it true.
+Let $x$ be the number of exercise books Minh buys. In thousands of đồng, the total cost is $50+12x$. He can spend up to and including $200$, so we write $50+12x\le200$. This is an **inequality**. We want to find every value of $x$ that makes it true.
 
 ## Linear inequalities in one unknown
 
@@ -23,7 +23,7 @@ Call the number of books $x$. He pays $50+12x$, and that must not go above $200$
 | $50+12x$ | $170$ | $194$ | $206$ |
 | $\le200$? | yes | yes | no |
 
-The table shows that with $12$ books he has enough money, and with $13$ he does not. But trying numbers one by one gets slow when the amounts are bigger. We need a method, like the one we use for solving equations.
+The table shows that Minh can afford $12$ books but falls short with $13$. With a larger budget, trying one number at a time could take a while. Can we find the limit directly using the methods we learnt for equations?
 
 :::definition Linear inequality in one unknown
 A **linear inequality in one unknown** $x$ is an inequality of the form
@@ -120,7 +120,7 @@ $$3(x+1)-2(x-2)<6\iff 3x+3-2x+4<6\iff x+7<6\iff x<-1.$$
 So the solution of the inequality is $x<-1$.
 :::
 
-Now we can go back to Minh's question from the start. We have the tools to answer it without trying every number.
+Now try solving the inequality for Minh. How many books can he afford without having to test each number in turn?
 
 :::example How many books?
 Solve $50+12x\le200$ where $x$ is a whole number, then answer the question at the start.
@@ -159,13 +159,13 @@ These are the three places where people slip most often. Once you have an answer
 - Multiplying or dividing by a positive number: keep the direction; by a negative number: **reverse** it.
 - Brackets or fractions: expand, multiply by a positive common denominator, reach $ax<c$, then divide by $a$.
 - Real problems: check the conditions (whole numbers…) before choosing the answer.
-So Minh's question has its answer: the inequality tells us every number of books he can afford, and the greatest of them is the answer. If you remember one thing, remember to reverse the sign when you multiply or divide by a negative number. Do a few more exercises to make it feel natural.
+Minh buys whole books, so we look for non-negative integers among the solutions. The largest of these tells us how many books he can afford.
 
-Solving a linear inequality is just like solving an equation, with one important difference. When you multiply or divide both sides by a negative number, remember to reverse the inequality sign.
+Many of the steps in solving a linear inequality will look familiar from equations. Watch out for one important difference. If you multiply or divide both sides by a negative number, reverse the inequality sign.
 
 ## Practice
 
-**A question to start with.** Which two values should you compare after each substitution?
+**A question to start with.** After substituting each number, how do the values on the two sides compare?
 
 :::exercise
 Which of the numbers $-1$, $0$, $3$ are solutions of the inequality $2x+1>0$?

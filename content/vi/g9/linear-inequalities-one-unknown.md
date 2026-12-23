@@ -10,9 +10,9 @@ minutes: 20
 - Đưa bất phương trình về dạng bậc nhất và giải các bài toán thực tế.
 :::
 
-Bạn Minh có $200$ nghìn đồng. Minh mua một hộp bút giá $50$ nghìn đồng, rồi muốn dùng số tiền còn lại để mua vở, mỗi quyển $12$ nghìn đồng. Tiền thì có hạn, nên chắc chắn có một con số không thể vượt qua. Minh mua được **nhiều nhất** bao nhiêu quyển vở?
+Minh mang $200$ nghìn đồng đến cửa hàng. Sau khi mua một hộp bút giá $50$ nghìn đồng, Minh muốn dùng số tiền còn lại để mua vở giá $12$ nghìn đồng một quyển. Minh mua được **nhiều nhất** bao nhiêu quyển vở?
 
-Ta gọi số vở là $x$. Số tiền phải trả là $50+12x$, và số này không được vượt quá $200$. Viết lại, ta có $50+12x\le200$. Đây không phải phương trình, vì hai vế không còn là bằng nhau. Người ta gọi nó là một **bất phương trình**. Điều ta cần tìm là mọi giá trị của $x$ làm cho nó đúng.
+Gọi số vở Minh mua là $x$. Tính theo nghìn đồng, tổng số tiền cần trả là $50+12x$. Minh có thể tiêu ít hơn hoặc vừa đủ $200$, nên ta viết $50+12x\le200$. Đây là một **bất phương trình**. Ta cần tìm tất cả các giá trị của $x$ làm cho bất phương trình đúng.
 
 ## Bất phương trình bậc nhất một ẩn
 
@@ -23,7 +23,7 @@ Ta gọi số vở là $x$. Số tiền phải trả là $50+12x$, và số này
 | $50+12x$ | $170$ | $194$ | $206$ |
 | $\le200$? | có | có | không |
 
-Bảng cho thấy mua $12$ quyển thì vẫn đủ tiền, còn mua $13$ quyển thì thiếu. Nhưng nếu số tiền lớn hơn, ta sẽ phải thử rất lâu. Ta cần một cách giải gọn, giống như cách ta giải phương trình.
+Nhìn vào bảng, bạn thấy Minh đủ tiền mua $12$ quyển, nhưng mua $13$ quyển thì thiếu. Nếu Minh có nhiều tiền hơn, thử lần lượt từng số sẽ rất lâu. Liệu có cách nào tìm ngay giới hạn này bằng các phép biến đổi quen thuộc khi giải phương trình?
 
 :::definition Bất phương trình bậc nhất một ẩn
 **Bất phương trình bậc nhất một ẩn** $x$ là bất phương trình dạng
@@ -120,7 +120,7 @@ $$3(x+1)-2(x-2)<6\iff 3x+3-2x+4<6\iff x+7<6\iff x<-1.$$
 Vậy nghiệm của bất phương trình là $x<-1$.
 :::
 
-Đến lúc quay lại câu hỏi của Minh ở đầu bài. Ta đã có đủ công cụ để trả lời mà không phải thử từng số.
+Bây giờ, bạn thử giải bất phương trình của Minh để tìm số vở tối đa mà không cần lập bảng xem sao.
 
 :::example Mua được bao nhiêu vở?
 Giải $50+12x\le200$ với $x$ là số tự nhiên, rồi trả lời bài toán ở đầu bài.
@@ -159,13 +159,13 @@ Số vở là số tự nhiên không vượt quá $12{,}5$, nên lớn nhất l
 - Nhân, chia với số dương: giữ chiều; với số âm: **đổi chiều**.
 - Có ngoặc, có mẫu: phá ngoặc, nhân với mẫu chung dương, đưa về $ax<c$ rồi chia cho $a$.
 - Bài thực tế: đối chiếu điều kiện (số tự nhiên…) rồi chọn đáp số.
-Vậy câu hỏi của Minh có lời đáp: bất phương trình cho ta biết mọi số vở có thể mua, và số lớn nhất trong đó chính là đáp số. Điều đáng nhớ nhất là đổi chiều khi nhân hoặc chia với số âm. Bạn hãy làm thêm vài bài để quen tay.
+Trong các nghiệm của bất phương trình, ta chọn những số nguyên không âm vì Minh mua từng quyển vở. Số lớn nhất trong các số đó chính là số vở nhiều nhất Minh có thể mua.
 
-Giải bất phương trình bậc nhất giống giải phương trình, chỉ khác ở một chỗ quan trọng. Khi nhân hay chia hai vế cho một số âm, bạn nhớ đổi chiều dấu bất đẳng thức.
+Khi giải bất phương trình bậc nhất, bạn có thể dùng nhiều phép biến đổi quen thuộc khi giải phương trình. Hãy chú ý một bước dễ nhầm. Nếu nhân hoặc chia cả hai vế cho một số âm, bạn phải đổi chiều bất đẳng thức.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Thay từng số vào, bạn cần so sánh hai giá trị nào?
+**Gợi ý cho bài đầu.** Sau khi thay từng số vào bất phương trình, bạn cần so sánh giá trị của hai vế như thế nào?
 
 :::exercise
 Trong các số $-1$, $0$, $3$, số nào là nghiệm của bất phương trình $2x+1>0$?

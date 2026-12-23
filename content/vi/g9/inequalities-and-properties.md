@@ -10,9 +10,9 @@ minutes: 20
 - Chứng minh một số bất đẳng thức đơn giản.
 :::
 
-Bạn An cao hơn bạn Bình. Một năm sau, cả hai đều cao thêm $5$ cm. An có còn cao hơn Bình không? Chắc chắn là có. Nhưng nếu chỉ biết $a>b$ thì giữa $-2a$ và $-2b$, số nào lớn hơn? Nhiều bạn trả lời ngay theo cảm giác, và câu trả lời ấy thường sai.
+An cao hơn Bình. Sau một năm, cả hai cùng cao thêm $5$ cm. Bạn có thể khẳng định ngay An vẫn cao hơn Bình. Bây giờ, nếu biết $a>b$, bạn sẽ so sánh $-2a$ và $-2b$ thế nào?
 
-Đoán theo cảm giác thì dễ nhầm. Ta cần vài quy tắc chắc chắn: cộng, trừ, nhân, chia hai vế của một bất đẳng thức thì chiều của nó thay đổi ra sao. Nắm được chúng, bạn trả lời câu hỏi trên mà không phải đoán.
+Trong câu hỏi về chiều cao, ta cộng cùng một số vào hai vế. Còn ở câu hỏi sau, ta nhân hai vế với một số âm. Phép tính nào giữ nguyên chiều bất đẳng thức, phép tính nào làm đổi chiều? Hãy thử tìm quy tắc cho từng trường hợp.
 
 ## Bất đẳng thức
 
@@ -148,11 +148,11 @@ Lỗi đầu tiên là chỗ nhiều bạn hay nhầm nhất. Mỗi lần nhân 
 - Nhân (chia) cùng một số dương: giữ chiều; số âm: **đổi chiều**.
 - Chứng minh: đưa về $(\dots)^2\ge0$.
 
-Quay lại câu hỏi đầu bài: nhân hai vế với một số âm thì bất đẳng thức đổi chiều, nên câu trả lời ngược với điều nhiều bạn đoán. Nếu chỉ nhớ một điều, bạn hãy nhớ: nhân hay chia với số âm thì đổi chiều.
+Ở câu hỏi đầu bài, thứ tự hai số đảo ngược vì ta đã nhân cả hai vế với một số âm. Mỗi khi nhân hoặc chia hai vế của bất đẳng thức, hãy nhìn dấu của số bạn dùng. Nếu số đó âm, bạn cần đổi chiều bất đẳng thức.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cách diễn đạt nào trong đề cho phép hai vế bằng nhau?
+**Gợi ý cho bài đầu.** Bạn thử đọc lại từng cụm từ trong đề. Cụm từ nào cho phép hai vế bằng nhau?
 
 :::exercise
 Viết bất đẳng thức để mô tả mỗi tình huống sau:

@@ -10,9 +10,9 @@ minutes: 20
 - Giải phương trình chứa ẩn ở mẫu và loại các giá trị không thoả mãn điều kiện xác định.
 :::
 
-Bạn An giải phương trình $x^2=3x$ như sau: "Chia hai vế cho $x$, được $x=3$." Bạn Bình nói: "Còn thiếu một nghiệm." Ta thử thay $x=0$ vào: $0^2=3\cdot0$ đúng, nên $0$ cũng là nghiệm. Vậy An đã sai ở đâu? Và làm thế nào để không bỏ sót nghiệm? Bỏ sót nghiệm là lỗi rất dễ mắc, mà chính người giải lại khó nhận ra.
+Khi giải phương trình $x^2=3x$, An làm rất nhanh. “Chia hai vế cho $x$, ta được $x=3$.” Bình lại bảo An còn thiếu một nghiệm. Bạn thử thay $x=0$ vào phương trình ban đầu xem sao. Đẳng thức $0^2=3\cdot0$ đúng, nên $0$ cũng là nghiệm. Vậy An đã bỏ sót nghiệm này ở bước nào?
 
-Phương trình $x^2=3x$ không phải là phương trình bậc nhất. Nhưng nếu khéo, ta có thể **quy về** các phương trình bậc nhất mà ta đã biết giải. Bài này có hai dạng như vậy gồm phương trình tích và phương trình chứa ẩn ở mẫu. Học xong, bạn sẽ trả lời được câu hỏi của An và Bình.
+Thoạt nhìn, $x^2=3x$ không có dạng bậc nhất. Liệu ta có thể **quy về** những phương trình bậc nhất quen thuộc mà vẫn giữ đủ nghiệm không? Ta sẽ thử với hai dạng thường gặp là phương trình tích và phương trình chứa ẩn ở mẫu.
 
 ## Phương trình tích
 
@@ -134,13 +134,13 @@ point: (1, 0) "1" above
 - Không chia hai vế cho biểu thức chứa ẩn.
 - Phương trình chứa ẩn ở mẫu: tìm điều kiện xác định, quy đồng và khử mẫu, giải, rồi **đối chiếu điều kiện**.
 - Một phương trình có thể vô nghiệm nếu mọi giá trị tìm được đều bị loại.
-Quay lại câu hỏi đầu bài: An mất nghiệm vì chia hai vế cho chính ẩn. Cách an toàn là chuyển vế, đặt nhân tử chung, rồi giải phương trình tích. Đừng ngại làm chậm ở bước điều kiện xác định: bước ấy ngắn mà cứu được cả bài.
+An đã chia hai vế cho ẩn mà chưa xét trường hợp ẩn bằng không. Nếu chuyển các hạng tử về một vế rồi đặt nhân tử chung, bạn sẽ thấy cả hai nghiệm khi giải phương trình tích.
 
-Nhiều phương trình trông phức tạp nhưng lại quy được về phương trình bậc nhất hay phương trình tích. Bạn nhớ không chia hai vế cho một biểu thức chứa ẩn, vì làm vậy có thể đánh rơi nghiệm.
+Trước khi chia hai vế cho một biểu thức chứa ẩn, hãy kiểm tra xem biểu thức ấy có thể nhận giá trị bằng không hay không. Với phương trình chứa ẩn ở mẫu, bạn nhớ tìm điều kiện xác định trước rồi đối chiếu từng giá trị tìm được với điều kiện ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tích bằng không khi ít nhất một thừa số nhận giá trị nào?
+**Gợi ý cho bài đầu.** Muốn tích bằng không, ít nhất một thừa số phải nhận giá trị nào?
 
 :::exercise
 Giải phương trình $(x-5)(3x+6)=0$.

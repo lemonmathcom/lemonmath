@@ -10,9 +10,9 @@ minutes: 20
 - Prove some simple inequalities.
 :::
 
-An is taller than Bình. A year later both have grown by $5$ cm. Is An still taller than Bình? Certainly. But if all we know is $a>b$, which is larger, $-2a$ or $-2b$? Many students answer at once by feel, and that answer is usually wrong.
+An is taller than Bình. Over the next year, they both grow $5$ cm. You can tell straight away that An is still taller. Now suppose $a>b$. Which is greater, $-2a$ or $-2b$?
 
-Guessing by feel is easy to get wrong. We need a few sure rules: what happens to the direction of an inequality when we add, subtract, multiply or divide both sides. Once you know them, you can answer the question above without guessing.
+In the height problem, we added the same number to both sides. In the second problem, we multiplied both sides by a negative number. Which operations preserve the order and which reverse it? Let us find a rule for each case.
 
 ## Inequalities
 
@@ -148,11 +148,11 @@ The first one is where most people slip. Each time you multiply or divide both s
 - Multiplying (dividing) by a positive number: keep the direction; by a negative number: **reverse** it.
 - Proofs: reduce to $(\dots)^2\ge0$.
 
-Back to the question at the start: multiplying both sides by a negative number reverses the inequality, so the answer is the opposite of what many people guess. If you remember one thing, remember this: multiply or divide by a negative number and the direction flips.
+The order in the opening puzzle reversed because we multiplied both sides by a negative number. Whenever you multiply or divide both sides of an inequality, check the sign of the number you are using. If it is negative, reverse the inequality sign.
 
 ## Practice
 
-**A question to start with.** Which words allow equality in this situation?
+**A question to start with.** Read each phrase in the problem. Which ones allow the two sides to be equal?
 
 :::exercise
 Write an inequality to describe each of the following situations:
