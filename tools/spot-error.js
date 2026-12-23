@@ -31,8 +31,8 @@ function render(lang, lessonUrl, notebook, savePack) {
   const vi = lang === 'vi';
   const t = (v,e) => vi ? v : e;
   const title = t('Tìm bước sai', 'Spot the error');
-  const description = t('Thử tìm dòng sai đầu tiên trong một lời giải, giải thích vì sao rồi tự làm bài mới. Có phiếu in cho 387 bài học từ lớp 1 đến lớp 12.',
-    'Find the first mistake in a worked example, explain why and try a different problem. Printable tasks for 387 lessons in grades 1 to 12.');
+  const description = t('Thử tìm dòng sai đầu tiên trong một lời giải, giải thích vì sao rồi tự làm bài mới. Có phiếu in cho 396 bài học từ lớp 1 đến lớp 12.',
+    'Find the first mistake in a worked example, explain why and try a different problem. Printable tasks for 396 lessons in grades 1 to 12.');
   const label = n => t('Lớp ', 'Grade ') + n;
   const catalog = grades.map(activities);
   const sheet = (item) => {
