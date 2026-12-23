@@ -17,17 +17,17 @@ A robot starts at the origin and takes three steps in turn: $(2, 1)$, then $(-1,
 At $(5, 2)$: just add the first coordinates, $2-1+4=5$, and the second coordinates, $1+3-2=2$. With coordinates, drawing and joining arrows turns into adding numbers. That is the power of vector coordinates in this lesson.
 :::
 
-On a map of a neighbourhood drawn on a square grid, Lan's house is at the point $(0, 0)$. A map app tells Lan "walk $3$ blocks east, then $2$ blocks north" to reach school. Minh's house is at the point $(1, 4)$, and Minh follows exactly the same two instructions. Where does Minh end up? We can answer without drawing the map, using only addition. That is the idea of this lesson: give every move a pair of numbers, then calculate with those pairs.
+Picture a neighbourhood map drawn on a square grid. Lan lives at $(0, 0)$. To get to school, a navigation app tells her to walk $3$ blocks east and then $2$ blocks north. Minh starts at home at $(1, 4)$ and follows exactly the same directions. Where does Minh end up? Try finding the destination without drawing the map. You can describe the move with a pair of numbers and use addition.
 
 ## Coordinates of a vector
 
-Let us compute. Wherever you start, the move "$3$ to the right, $2$ up" adds $3$ to the $x$-coordinate and $2$ to the $y$-coordinate:
+Wherever you start, moving $3$ squares to the right and $2$ squares up adds $3$ to the $x$-coordinate and $2$ to the $y$-coordinate of your starting point.
 
 $$\text{Lan: } (0+3,\ 0+2)=(3, 2),\qquad \text{Minh: } (1+3,\ 4+2)=(4, 6).$$
 
-Lan and Minh walk along arrows in different places, but the two arrows are **equal**, and the pair $(3, 2)$ describes that arrow completely. So Minh ends up at $(4, 6)$. A pair such as $(3, 2)$ is called the coordinates of the vector.
+Draw an arrow from each home to the corresponding destination. The arrows start in different places but represent **equal** vectors. The pair $(3, 2)$ describes the displacement in both cases. Minh ends up at $(4, 6)$, while $(3, 2)$ gives the coordinates of the displacement vector.
 
-To say this neatly, we pick two vectors to serve as units for the whole plane. In the plane with axes $Ox$ and $Oy$, let $\vec{i}$ be the vector of length $1$ along $Ox$, pointing the way of the axis, and $\vec{j}$ the same kind of vector along $Oy$. These are the **unit vectors** of the axes.
+How can we describe a single step along each axis? On the axes $Ox$ and $Oy$, take $\vec{i}$ to be a vector of length $1$ pointing in the positive direction along $Ox$. Choose $\vec{j}$ in the same way along $Oy$. These are the **unit vectors** of the axes.
 
 :::definition Coordinates of a vector
 Every vector $\vec{a}$ can be written in exactly one way as
@@ -223,13 +223,13 @@ These are all places where many people slip. After each problem, check these fou
 - Midpoint: average of two sets of coordinates; centroid: average of three.
 - $\vec{a}$, $\vec{b}$ collinear $\iff x_1y_2-x_2y_1=0$; three points are collinear when $\overrightarrow{AB}$, $\overrightarrow{AC}$ are collinear.
 - Fourth vertex of parallelogram $ABCD$: solve $\overrightarrow{AB}=\overrightarrow{DC}$.
-Back to the opening question: with nothing but addition, one coordinate at a time, we find where Minh ends up without drawing the map. The thing to remember is that every job with vectors comes down to calculating on each coordinate. A few practice exercises will make it feel natural.
+To locate Minh, we added each component of the displacement vector to the corresponding coordinate of the starting point. If you knew both locations, how would you recover the displacement vector?
 
-Once vectors have coordinates, every operation becomes simple work on each component. Keep "end point minus start point" in mind and most problems in this chapter fall neatly into place.
+Remember “end point minus starting point”. Subtract the first coordinate of the starting point from the first coordinate of the end point, then repeat for the second coordinate.
 
 ## Practice
 
-**A question to start with.** Which components change when you scale a vector?
+**A question to start with.** When you multiply a vector by a number, which components do you multiply by that number?
 
 :::exercise
 Let $\vec{a}=(3, -2)$ and $\vec{b}=(-1, 5)$. Find the coordinates of $2\vec{a}+\vec{b}$ and $\vec{a}-3\vec{b}$.

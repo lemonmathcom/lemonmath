@@ -17,17 +17,17 @@ Một robot bắt đầu ở gốc toạ độ và đi lần lượt ba bước:
 Ở điểm $(5;2)$: chỉ cần cộng riêng các hoành độ $2-1+4=5$ và riêng các tung độ $1+3-2=2$. Khi có toạ độ, việc vẽ và nối mũi tên biến thành phép cộng số. Đó là sức mạnh của toạ độ vectơ trong bài này.
 :::
 
-Trên bản đồ một khu phố kẻ ô vuông, nhà Lan ở điểm $(0; 0)$. Ứng dụng chỉ đường bảo Lan "đi $3$ dãy nhà về phía đông, rồi $2$ dãy nhà về phía bắc" để tới trường. Nhà Minh ở điểm $(1; 4)$, và Minh làm đúng hai thao tác ấy. Minh sẽ đến điểm nào? Ta trả lời được mà không cần vẽ bản đồ, chỉ cần một phép cộng. Đó cũng là ý tưởng của cả bài: gắn cho mỗi bước đi một cặp số, rồi tính toán với các cặp số ấy.
+Hãy hình dung khu phố của Lan trên một bản đồ kẻ ô vuông. Nhà Lan ở điểm $(0; 0)$. Để đến trường, Lan đi $3$ dãy nhà về phía đông rồi đi thêm $2$ dãy nhà về phía bắc theo chỉ dẫn của ứng dụng bản đồ. Minh xuất phát từ nhà mình ở điểm $(1; 4)$ và làm theo đúng chỉ dẫn ấy. Minh sẽ dừng ở đâu? Bạn thử tìm điểm đến mà không cần vẽ bản đồ. Ta chỉ cần dùng một cặp số để mô tả cách di chuyển rồi thực hiện phép cộng.
 
 ## Toạ độ của vectơ
 
-Ta thử tính. Dù xuất phát ở đâu, thao tác "đi $3$ sang phải, $2$ lên trên" cũng chỉ cộng $3$ vào hoành độ và cộng $2$ vào tung độ:
+Dù xuất phát ở đâu, bạn cũng đi $3$ ô sang phải rồi $2$ ô lên trên. Như vậy, ta cộng $3$ vào hoành độ và cộng $2$ vào tung độ của điểm xuất phát.
 
 $$\text{Lan: } (0+3;\ 0+2)=(3; 2),\qquad \text{Minh: } (1+3;\ 4+2)=(4; 6).$$
 
-Lan và Minh đi hai mũi tên đặt ở hai chỗ khác nhau, nhưng hai mũi tên ấy **bằng nhau**, và cặp số $(3; 2)$ mô tả trọn vẹn mũi tên đó. Vì thế Minh đến điểm $(4; 6)$. Một cặp số như $(3; 2)$ gọi là toạ độ của vectơ.
+Hãy nối điểm xuất phát của mỗi bạn với điểm đến bằng một mũi tên. Hai mũi tên ở hai vị trí khác nhau nhưng biểu diễn hai vectơ **bằng nhau**. Cặp số $(3; 2)$ mô tả độ dời chung của hai bạn. Minh đến điểm $(4; 6)$, còn $(3; 2)$ là toạ độ của vectơ độ dời.
 
-Để nói cho gọn, ta chọn sẵn hai vectơ làm "đơn vị" cho cả mặt phẳng. Trong mặt phẳng có hệ trục $Ox$, $Oy$, gọi $\vec{i}$ là vectơ có độ dài $1$ trên trục $Ox$, cùng hướng với trục, và $\vec{j}$ là vectơ như vậy trên trục $Oy$. Hai vectơ này là các **vectơ đơn vị** của hai trục.
+Làm sao mô tả một bước đi theo từng trục? Trên hai trục $Ox$ và $Oy$, ta chọn $\vec{i}$ có độ dài $1$ và hướng theo chiều dương của trục $Ox$. Tương tự, ta chọn $\vec{j}$ trên trục $Oy$. Đó là hai **vectơ đơn vị** của các trục.
 
 :::definition Toạ độ của vectơ
 Mỗi vectơ $\vec{a}$ viết được duy nhất dưới dạng
@@ -223,13 +223,13 @@ Vậy $D(2; 4)$.
 - Trung điểm: trung bình cộng hai toạ độ; trọng tâm: trung bình cộng ba toạ độ.
 - $\vec{a}$, $\vec{b}$ cùng phương $\iff x_1y_2-x_2y_1=0$; ba điểm thẳng hàng khi $\overrightarrow{AB}$, $\overrightarrow{AC}$ cùng phương.
 - Đỉnh thứ tư của hình bình hành $ABCD$: giải $\overrightarrow{AB}=\overrightarrow{DC}$.
-Quay lại câu hỏi đầu bài: chỉ bằng phép cộng từng toạ độ, ta tìm được nơi Minh đến mà không cần vẽ bản đồ. Điều đáng nhớ nhất là mọi việc với vectơ đều quy về tính toán trên từng toạ độ. Bạn làm thêm các bài luyện tập để quen tay nhé.
+Để tìm nơi Minh đến, ta đã cộng từng toạ độ của vectơ độ dời vào toạ độ tương ứng của điểm xuất phát. Nếu biết cả hai địa điểm, bạn sẽ tìm lại vectơ độ dời bằng cách nào?
 
-Khi đã có toạ độ, mọi phép toán với vectơ chỉ còn là cộng, trừ và nhân từng thành phần. Bạn cứ nhớ cụm "điểm cuối trừ điểm đầu", phần lớn bài trong chương sẽ trở nên gọn gàng.
+Hãy nhớ “điểm cuối trừ điểm đầu”. Bạn lấy hoành độ điểm cuối trừ hoành độ điểm đầu, rồi làm tương tự với tung độ.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi nhân vectơ với một số, bạn nhân những tọa độ nào?
+**Gợi ý cho bài đầu.** Khi nhân một vectơ với một số, bạn cần nhân những toạ độ nào với số đó?
 
 :::exercise
 Cho $\vec{a}=(3; -2)$ và $\vec{b}=(-1; 5)$. Tìm toạ độ của $2\vec{a}+\vec{b}$ và $\vec{a}-3\vec{b}$.

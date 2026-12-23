@@ -17,17 +17,17 @@ Bạn kéo vali bằng lực $50$ N theo sợi dây nghiêng $60^\circ$ so với
 Là $250$ J. Chỉ phần lực dọc theo mặt đường mới làm vali tiến lên, và phần đó bằng $50\cos 60^\circ=25$ N, nên công là $25\cdot 10=250$ J. Công thức "lực nhân quãng đường nhân côsin góc xen giữa" chính là tích vô hướng của hai vectơ.
 :::
 
-Bạn kéo một chiếc xe hàng trên mặt sân bằng một sợi dây, với lực $10$ N. Sợi dây hợp với mặt đất góc $60^\circ$, và xe đi được $5$ m. Lực kéo đã sinh công bao nhiêu? Nếu dây nằm ngang, câu trả lời là $10\cdot5=50$ J. Nhưng dây đang chếch lên, vậy có còn là $50$ J không?
+Bạn dùng dây kéo một chiếc xe hàng trên sân với lực $10$ N. Dây nghiêng một góc $60^\circ$ so với mặt sân và xe đi được $5$ m. Nếu kéo theo phương ngang, lực kéo sẽ sinh công $10\cdot5=50$ J. Khi dây chếch lên, công có còn bằng $50$ J không?
 
-Cảm giác mách bảo là không: khi kéo chếch lên, một phần sức của bạn như bị "phí" vào việc nhấc xe lên chứ không đẩy xe đi. Câu hỏi là phí mất bao nhiêu. Trả lời được điều đó, ta sẽ gặp một phép toán mới giữa hai vectơ, và phép toán này hoá ra dùng được ở rất nhiều chỗ: xét hai đường vuông góc, tìm góc, tính độ dài.
+Hãy chú ý đến hướng chuyển động của xe. Xe lăn theo phương ngang, còn dây lại chếch lên. Vậy thành phần nào của lực kéo sinh công? Từ câu hỏi này, ta sẽ tìm hiểu một phép toán giữa hai vectơ còn giúp ta xét tính vuông góc, tìm góc và tính độ dài.
 
 ## Góc giữa hai vectơ
 
-Ta làm như các nhà vật lí vẫn làm: tách lực kéo thành hai phần vuông góc, một phần dọc mặt đất, một phần thẳng đứng. Lực, phần dọc mặt đất và phần thẳng đứng tạo thành một tam giác vuông có góc $60^\circ$, nên:
+Bạn thử tách lực kéo thành hai thành phần vuông góc, một nằm ngang theo hướng xe đi và một thẳng đứng. Trong tam giác vuông tạo bởi lực kéo và hai thành phần ấy, cạnh nào kề với góc $60^\circ$?
 
 $$\text{phần dọc mặt đất}=10\cos60^\circ=10\cdot\frac12=5\ \text{(N)}.$$
 
-Chỉ phần này kéo xe đi; phần thẳng đứng chỉ nhấc nhẹ xe lên. Vậy công là $5\cdot5=25$ J, tức $10\cdot5\cdot\cos60^\circ$, chỉ bằng một nửa so với khi kéo dây nằm ngang. Bạn để ý con số này được ghép từ ba thứ: **độ dài hai vectơ** (lực, độ dời) và **góc giữa chúng**. Cách ghép ấy hay đến mức ta đặt cho nó một cái tên riêng: tích vô hướng.
+Vì xe dịch chuyển theo phương ngang nên thành phần thẳng đứng của lực kéo không sinh công. Công của lực kéo là $5\cdot5=25$ J, tức $10\cdot5\cdot\cos60^\circ$, chỉ bằng một nửa so với khi kéo ngang. Hãy nhìn lại phép tính. Ta đã dùng **độ dài hai vectơ** lực và độ dời cùng với **góc giữa chúng**. Kết quả của phép tính ấy gọi là tích vô hướng của hai vectơ.
 
 Muốn vậy, trước hết phải nói cho rõ "góc giữa hai vectơ" là góc nào, vì hai vectơ có thể nằm ở hai chỗ khác nhau trên mặt phẳng. Đặt hai vectơ khác $\vec{0}$ là $\vec{a}$ và $\vec{b}$ sao cho chúng cùng xuất phát từ một điểm $O$: $\overrightarrow{OA}=\vec{a}$, $\overrightarrow{OB}=\vec{b}$. **Góc giữa** hai vectơ, kí hiệu $(\vec{a}, \vec{b})$, là góc $\widehat{AOB}$, với $0^\circ\le(\vec{a}, \vec{b})\le 180^\circ$.
 
@@ -215,11 +215,11 @@ Vậy $C(0; 0)$.
 - Toạ độ: $\vec{a}\cdot\vec{b}=x_1x_2+y_1y_2$; $\vec{a}\perp\vec{b}\iff x_1x_2+y_1y_2=0$.
 - $\cos(\vec{a}, \vec{b})=\dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}|\,|\vec{b}|}$; góc tại một đỉnh tam giác dùng hai vectơ xuất phát từ đỉnh đó.
 
-Chiếc xe hàng ở đầu bài đã cho ta câu trả lời: kéo chếch $60^\circ$ thì công chỉ còn $25$ J, vì chỉ phần lực dọc mặt đất mới làm việc. Tích vô hướng chính là cách viết gọn ý ấy: nó đo xem hai vectơ "cùng chiều" với nhau đến mức nào.
+Khi dây nghiêng $60^\circ$, lực kéo sinh công $25$ J. Muốn hiểu vì sao, hãy hình dung hình chiếu của lực kéo lên hướng xe đi. Tích vô hướng của lực và độ dời bằng thành phần lực theo hướng ấy nhân với độ dài của độ dời.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Ngoài độ dài hai vectơ, bạn còn cần biết góc nào?
+**Gợi ý cho bài đầu.** Hãy đặt hai vectơ chung điểm đầu. Ngoài độ dài của chúng, bạn cần biết góc nào?
 
 :::exercise
 Tìm $\vec{a}\cdot\vec{b}$ trong hai trường hợp: (a) $|\vec{a}|=5$, $|\vec{b}|=2$, $(\vec{a}, \vec{b})=60^\circ$; (b) $|\vec{a}|=4$, $|\vec{b}|=3$, $(\vec{a}, \vec{b})=150^\circ$.

@@ -17,17 +17,17 @@ You pull a suitcase with a force of $50$ N along a strap at $60^\circ$ to the gr
 It is $250$ J. Only the part of the force along the ground moves the suitcase forward, and that part is $50\cos 60^\circ=25$ N, so the work is $25\cdot 10=250$ J. "Force times distance times the cosine of the angle between them" is exactly the dot product of two vectors.
 :::
 
-You pull a trolley across a playground with a rope, using a force of $10$ N. The rope makes an angle of $60^\circ$ with the ground, and the trolley moves $5$ m. How much work does the pull do? If the rope were horizontal, the answer would be $10\cdot5=50$ J. But the rope slopes upwards, so is it still $50$ J?
+Imagine pulling a trolley across a playground with a force of $10$ N. The rope makes an angle of $60^\circ$ with the ground and the trolley rolls $5$ m. A horizontal pull would do $10\cdot5=50$ J of work. With the rope tilted upwards, does the pull still do $50$ J of work?
 
-Your instinct probably says no: when you pull at a slant, some of your effort seems to go into lifting the trolley rather than moving it along. The question is how much. Answering it leads us to a new operation between two vectors, and this operation turns out to be useful in many places: testing whether lines are perpendicular, finding angles, finding lengths.
+Look at the direction in which the trolley moves. It travels horizontally while the rope slopes upwards. Which component of the pull does work? This question leads us to an operation on two vectors that also helps us test for perpendicularity, find angles and calculate lengths.
 
 ## The angle between two vectors
 
-We do what physicists do: split the pull into two perpendicular parts, one along the ground and one straight up. The force, the part along the ground and the vertical part form a right-angled triangle with an angle of $60^\circ$, so:
+Resolve the pull into two perpendicular components, one along the ground in the direction of motion and one pointing straight up. In the right-angled triangle formed by the force and its components, which leg lies next to the angle of $60^\circ$?
 
 $$\text{part along the ground}=10\cos60^\circ=10\cdot\frac12=5\ \text{(N)}.$$
 
-Only this part moves the trolley; the vertical part just lifts it slightly. So the work is $5\cdot5=25$ J, that is $10\cdot5\cdot\cos60^\circ$, only half of what a horizontal rope would give. Notice that this number is built from three things: the **lengths of two vectors** (force, displacement) and **the angle between them**. This way of combining them is so useful that it gets its own name: the **scalar product** (also called the dot product).
+The trolley moves horizontally, so the vertical component of the pull does no work. The work done is $5\cdot5=25$ J, or $10\cdot5\cdot\cos60^\circ$, just half the work a horizontal pull would do. Look at what we used in the calculation. We needed the **lengths of two vectors** (force and displacement) and **the angle between them**. The result is called their **scalar product**, also known as the dot product.
 
 Before that, we must say exactly which angle "the angle between two vectors" is, because two vectors may sit in different places on the plane. Place two non-zero vectors $\vec{a}$ and $\vec{b}$ so that they start at the same point $O$: $\overrightarrow{OA}=\vec{a}$, $\overrightarrow{OB}=\vec{b}$. The **angle between** them, written $(\vec{a}, \vec{b})$, is the angle $\angle AOB$, with $0^\circ\le(\vec{a}, \vec{b})\le 180^\circ$.
 
@@ -215,11 +215,11 @@ So $C(0, 0)$.
 - Coordinates: $\vec{a}\cdot\vec{b}=x_1x_2+y_1y_2$; $\vec{a}\perp\vec{b}\iff x_1x_2+y_1y_2=0$.
 - $\cos(\vec{a}, \vec{b})=\dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}|\,|\vec{b}|}$; for the angle at a vertex of a triangle use the two vectors leaving that vertex.
 
-The trolley at the start has its answer: pulling at $60^\circ$, the work is only $25$ J, because only the part of the force along the ground does the job. The scalar product is a short way of writing exactly that idea: it measures how much two vectors "go the same way".
+With the rope at $60^\circ$, the pull does $25$ J of work. To see why, picture the projection of the force onto the direction of motion. The scalar product of force and displacement equals the component of force in that direction times the length of the displacement.
 
 ## Practice
 
-**A question to start with.** Besides the two lengths, which angle do you need?
+**A question to start with.** Place the two vectors tail to tail. Besides their lengths, which angle do you need?
 
 :::exercise
 Find $\vec{a}\cdot\vec{b}$ in two cases: (a) $|\vec{a}|=5$, $|\vec{b}|=2$, $(\vec{a}, \vec{b})=60^\circ$; (b) $|\vec{a}|=4$, $|\vec{b}|=3$, $(\vec{a}, \vec{b})=150^\circ$.
