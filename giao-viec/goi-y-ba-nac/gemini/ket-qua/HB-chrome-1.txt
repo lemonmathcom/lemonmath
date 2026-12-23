@@ -1,0 +1,1644 @@
+=== HB-001
+DAPAN: B
+G1: Điều kiện xác định của hàm số gồm biểu thức dưới căn và mẫu số.
+G2: Biểu thức trong căn bậc hai phải không âm, còn mẫu số phải khác $0$.
+G3: Viết hai điều kiện riêng cho $x+1$ và $x-3$, rồi hợp nhất chúng.
+A: Điều kiện dưới căn đã đúng, nhưng bạn chưa loại giá trị làm mẫu bằng $0$.
+KIEM A: -
+C: Khoảng cách từ đầu mút đến điểm loại trừ đã đúng, nhưng đầu mút bên trái phải lấy.
+KIEM C: -
+D: Điều kiện mẫu khác $0$ đã đúng, nhưng bạn bỏ qua căn thức ở tử.
+KIEM D: -
+GHICHU: -
+=== HB-002
+DAPAN: B
+G1: Mỗi giá trị của $x$ được ứng với mấy giá trị của $y$ trong một hàm số?
+G2: Với mỗi $x$ thuộc tập xác định, hàm số chỉ gắn với duy nhất một giá trị $y$.
+G3: Kiểm tra xem có hoành độ nào lặp lại với hai tung độ khác nhau không.
+A: Hoành độ $1$ xuất hiện cùng hai tung độ $2$ và $4$ nên không đạt.
+KIEM A: -
+C: Hoành độ $0$ xuất hiện cùng hai tung độ $1$ và $-1$ nên không đạt.
+KIEM C: -
+D: Hoành độ $2$ xuất hiện cùng hai tung độ $1$ và $2$ nên không đạt.
+KIEM D: -
+GHICHU: -
+=== HB-003
+DAPAN: A
+G1: Hàm số cho theo từng nhánh nên cần chọn đúng công thức cho từng giá trị $x$.
+G2: Với $x<1$ dùng $2x-1$, còn với $x\ge 1$ dùng $x^2+1$.
+G3: Xác định nhánh tương ứng cho $1$ và $-2$, rồi đặt phép cộng hai giá trị.
+B: Giá trị này có thể xuất hiện khi tính $f(-2)=-5$ đúng nhưng tính $f(1)$ bằng $1^2$ thay vì $1^2+1$.
+KIEM B: 1^2+(2*(-2)-1)
+C: Tổng này có khi lấy nhầm nhánh $x^2+1$ cho cả $x=1$ và $x=-2$.
+KIEM C: (1^2+1)+((-2)^2+1)
+D: Giá trị này có khi lấy nhầm nhánh $2x-1$ cho $x=1$ rồi trừ đi $f(-2)$.
+KIEM D: (2*1-1)-(2*(-2)-1)
+GHICHU: -
+=== HB-004
+DAPAN: A
+G1: Đây là hàm số bậc hai có hệ số $a$ âm nên đồ thị hướng bề lõm thế nào?
+G2: Parabol $y=ax^2+bx+c$ có hoành độ đỉnh $x_I=-\dfrac{b}{2a}$ và đồng biến bên trái đỉnh khi $a<0$.
+G3: Tính hoành độ đỉnh của hàm số rồi so sánh với chiều biến thiên khi $a<0$.
+B: Đây là khoảng nghịch biến của hàm số vì hệ số bậc hai mang dấu âm.
+KIEM B: -
+C: Khoảng này chỉ là khoảng giữa hai nghiệm của phương trình $f(x)=0$.
+KIEM C: -
+D: Phần từ $2$ đến $4$ nằm bên phải đỉnh nên hàm số giảm ở đó.
+KIEM D: -
+GHICHU: -
+=== HB-005
+DAPAN: A
+G1: Bạn cần kiểm tra từng phép thay số từ đầu để tìm chỗ viết sai đầu tiên.
+G2: Với mỗi giá trị $x$, thay vào $x^2-3$ và nhớ bình phương cả dấu của $x$.
+G3: Tính thử giá trị của $f(-2)$ rồi so sánh với biểu thức ở bước đầu.
+B: Phép thay $x=0$ vào $x^2-3$ cho kết quả đúng là $-3$.
+KIEM B: -
+C: Phép thay $x=1$ vào $x^2-3$ cho kết quả đúng là $-2$.
+KIEM C: -
+D: Phép thay $x=2$ vào $x^2-3$ cho kết quả đúng là $1$.
+KIEM D: -
+GHICHU: -
+=== HB-007
+DAPAN: A
+G1: Làm sao biết một công thức cho $y$ là hàm số của biến $x$?
+G2: Mỗi giá trị $x$ chỉ được ứng với đúng một giá trị $y$ xác định.
+G3: Thử thay $x=4$ vào từng công thức để xem có bao nhiêu giá trị $y$ tìm được.
+B: Khi $x=4$ có hai giá trị $y=2$ và $y=-2$ nên không phải hàm số.
+KIEM B: -
+C: Khi $x=4$ có hai giá trị $y=\sqrt{2}$ và $y=-\sqrt{2}$ nên không phải hàm số.
+KIEM C: -
+D: Khi $x=4$ có hai giá trị $y=4$ và $y=-4$ nên không phải hàm số.
+KIEM D: -
+GHICHU: -
+=== HB-008
+DAPAN: D
+G1: Đề yêu cầu tìm công thức không biểu diễn $y$ theo duy nhất một giá trị $x$.
+G2: Hàm số đòi hỏi mỗi $x$ hợp lệ chỉ tương ứng với một giá trị $y$.
+G3: Thử giải tìm $y$ theo $x$ ở từng công thức để kiểm tra số nghiệm.
+B: Đây là hàm bậc nhất nên mỗi $x$ luôn cho đúng một giá trị $y$.
+KIEM B: -
+C: Với mỗi $x\ge 0$, biểu thức căn chỉ lấy giá trị không âm duy nhất.
+KIEM C: -
+A: Đây là hàm bậc ba nên mỗi $x$ luôn cho đúng một giá trị $y$.
+KIEM A: -
+GHICHU: -
+=== HB-009
+DAPAN: D
+G1: So sánh tỉ số giữa quãng đường và thời gian ở các cột trong bảng.
+G2: Nếu quãng đường tỉ lệ thuận với thời gian thì $S=v\cdot t$.
+G3: Lấy $S$ chia cho $t$ ở hai cột đầu để kiểm tra quy luật.
+A: Hệ số $30$ gấp đôi tốc độ thực tế nên không khớp cột $t=1$.
+KIEM A: -
+B: Công thức này chỉ cho quãng đường $2$ km sau $1$ giờ, lệch bảng.
+KIEM B: -
+C: Phép cộng thêm $t$ không cho giá trị $45$ km khi $t=3$.
+KIEM C: -
+GHICHU: -
+=== HB-010
+DAPAN: D
+G1: Biểu thức này có chứa mẫu số hoặc căn bậc hai nào không?
+G2: Hàm đa thức xác định trên toàn bộ tập số thực $\mathbb{R}$.
+G3: Kiểm tra xem có giá trị $x$ nào làm biểu thức không tính được không.
+A: Tập này bỏ mất các số thực nhỏ hơn hoặc bằng $-1$ vốn vẫn hợp lệ.
+KIEM A: -
+B: Hàm đa thức vẫn xác định cả khi $x\ge 0$, không chỉ phần âm.
+KIEM B: -
+C: Hàm đa thức vẫn xác định cả khi $x\le 0$, không chỉ phần dương.
+KIEM C: -
+GHICHU: -
+=== HB-011
+DAPAN: A
+G1: Hàm số xác định trên $\mathbb{R}$ khi không có điều kiện ràng buộc nào cho $x$.
+G2: Mẫu thức phải khác $0$ và biểu thức dưới căn phải không âm.
+G3: Tìm tập giá trị làm mẫu số bằng $0$ ở từng công thức phân thức.
+B: Mẫu số bằng $0$ khi $x=0$ nên tập xác định không phải $\mathbb{R}$.
+KIEM B: -
+C: Mẫu số bằng $0$ khi $x=0$ nên tập xác định không phải $\mathbb{R}$.
+KIEM C: -
+D: Mẫu số bằng $0$ khi $x=1$ nên tập xác định không phải $\mathbb{R}$.
+KIEM D: -
+GHICHU: -
+=== HB-012
+DAPAN: B
+G1: Tập xác định của hàm số cho bởi bảng là tập hợp nào?
+G2: Tập xác định gồm các giá trị của biến $x$ xuất hiện trong bảng.
+G3: Đếm số phần tử ở hàng $x$, không đếm nhầm sang hàng giá trị.
+A: Số $5$ ít hơn số cột dữ liệu có trong bảng của hàm số.
+KIEM A: -
+C: Số $10$ lớn hơn số giá trị $x$ được liệt kê trong bảng.
+KIEM C: -
+D: Số $22$ là giá trị lớn nhất của $x$, không phải số phần tử.
+KIEM D: -
+GHICHU: -
+=== HB-013
+DAPAN: C
+G1: Biểu thức này là phân thức nên điều kiện xác định nằm ở đâu?
+G2: Mẫu thức của phân thức phải khác $0$.
+G3: Giải phương trình $x-1=0$ để tìm giá trị cần loại khỏi $\mathbb{R}$.
+A: Giá trị $-1$ không làm mẫu bằng $0$ nên không cần loại bỏ.
+KIEM A: -
+B: Bạn đã đặt nhầm điều kiện cho tử số thay vì mẫu số.
+KIEM B: -
+D: Khoảng này bỏ sót toàn bộ các số thực nhỏ hơn $1$ vẫn hợp lệ.
+KIEM D: -
+GHICHU: -
+=== HB-014
+DAPAN: D
+G1: Tổng hai phân thức đòi hỏi mọi mẫu số đều phải khác $0$.
+G2: Điều kiện xác định là đồng thời $x-1\ne 0$ và $x+5\ne 0$.
+G3: Giải từng phương trình mẫu bằng $0$ rồi bỏ cả hai nghiệm khỏi $\mathbb{R}$.
+A: Tập số thực chứa cả $-5$ và $1$, làm hai phân thức không xác định.
+KIEM A: -
+B: Bạn mới loại nghiệm của mẫu thứ nhất mà quên mẫu thứ hai.
+KIEM B: -
+C: Bạn mới loại nghiệm của mẫu thứ hai mà quên mẫu thứ nhất.
+KIEM C: -
+GHICHU: -
+=== HB-015
+DAPAN: C
+G1: Hàm số có căn bậc hai nên cần điều kiện gì cho biểu thức bên trong?
+G2: Biểu thức dưới căn bậc hai phải lớn hơn hoặc bằng $0$.
+G3: Lập bất phương trình $3x-1\ge 0$ rồi chuyển vế tìm $x$.
+A: Khoảng mở bắt đầu từ $0$ không khớp với nghiệm của $3x-1\ge 0$.
+KIEM A: -
+B: Nửa khoảng bắt đầu từ $0$ không khớp với nghiệm của $3x-1\ge 0$.
+KIEM B: -
+D: Đầu mút $\dfrac{1}{3}$ vẫn làm căn thức xác định nên phải lấy.
+KIEM D: -
+GHICHU: -
+=== HB-016
+DAPAN: A
+G1: Phần $-x$ có hạn chế $x$ không, hay chỉ căn thức mới tạo điều kiện?
+G2: Biểu thức trong căn bậc hai phải không âm, còn $-x$ xác định với mọi $x$.
+G3: Giải bất phương trình $8-2x\ge 0$ để tìm miền giá trị của $x$.
+B: Chiều bất đẳng thức bị đảo ngược khi chia cho hệ số âm của $x$.
+KIEM B: -
+C: Đoạn này chặn thêm điều kiện $x\ge 0$ vốn không có trong đề.
+KIEM C: -
+D: Nửa khoảng này loại bỏ các số âm vốn vẫn làm $8-2x\ge 0$.
+KIEM D: -
+GHICHU: -
+=== HB-017
+DAPAN: B
+G1: Hàm số có hai căn bậc hai nên $x$ phải thỏa mãn mấy điều kiện?
+G2: Cả hai biểu thức $4-x$ và $x-2$ đều phải lớn hơn hoặc bằng $0$.
+G3: Giải hai bất phương trình rồi lấy phần giao của hai tập nghiệm.
+A: Hai đầu mút $2$ và $4$ vẫn làm căn thức có nghĩa nên cần lấy.
+KIEM A: -
+C: Tập này chỉ gồm hai điểm rời rạc, bỏ sót các số ở giữa.
+KIEM C: -
+D: Hợp hai khoảng này trái ngược với điều kiện giao của hai bất phương trình.
+KIEM D: -
+GHICHU: -
+=== HB-018
+DAPAN: C
+G1: Căn bậc hai nằm ở mẫu số nên điều kiện khác gì căn ở tử số?
+G2: Biểu thức dưới căn vừa phải không âm vừa phải khác $0$, tức là dương hẳn.
+G3: Giải bất phương trình $x-1>0$ để tìm tập xác định.
+A: Giá trị $x<1$ làm biểu thức dưới căn âm nên không thể giữ lại.
+KIEM A: -
+B: Tập số thực chứa cả $x\le 1$ làm mẫu không xác định.
+KIEM B: -
+D: Tại $x=1$, mẫu số bằng $0$ nên không thuộc tập xác định.
+KIEM D: -
+GHICHU: -
+=== HB-019
+DAPAN: D
+G1: Hàm số gồm một căn thức và một phân thức nên cần kiểm tra cả hai.
+G2: Cần $x-1\ge 0$ cho căn thức và $x+4\ne 0$ cho phân thức.
+G3: So sánh giá trị loại trừ $x=-4$ với miền $x\ge 1$ trước khi kết luận.
+A: Giá trị $4$ không làm mẫu bằng $0$ nên không cần loại khỏi tập.
+KIEM A: -
+B: Đầu mút $1$ vẫn hợp lệ và giá trị $4$ không làm mẫu bằng $0$.
+KIEM B: -
+C: Khoảng này bỏ sót các số từ $-4$ đến $1$ và lấy sai phần âm.
+KIEM C: -
+GHICHU: -
+=== HB-020
+DAPAN: B
+G1: Hiệu hai căn bậc hai đòi hỏi từng biểu thức dưới căn thỏa mãn điều kiện gì?
+G2: Cần đồng thời $x+2\ge 0$ và $x+3\ge 0$.
+G3: Giải hai bất phương trình rồi lấy giao của hai tập nghiệm.
+A: Các số từ $-3$ đến $-2$ làm $\sqrt{x+2}$ không xác định.
+KIEM A: -
+C: Tập số thực chứa cả các số nhỏ hơn $-3$ làm hai căn vô nghĩa.
+KIEM C: -
+D: Nửa khoảng này bỏ sót các số từ $-2$ đến $2$ vẫn hợp lệ.
+KIEM D: -
+GHICHU: -
+=== HB-021
+DAPAN: A
+G1: Hàm số chứa hai căn thức và một thừa số ở mẫu, nên cần xét đủ cả ba chỗ.
+G2: Biểu thức $5-2x\ge 0$, biểu thức dưới căn ở mẫu $x-1>0$ và $x-2\ne 0$.
+G3: Giải từng điều kiện để tìm khoảng chung rồi loại bỏ nghiệm của mẫu.
+B: Bạn đã đảo ngược chiều bất đẳng thức của $5-2x\ge 0$ và bỏ qua mẫu thức.
+KIEM B: -
+C: Đầu mút $\dfrac{5}{2}$ nằm trên tử nên vẫn làm hàm số xác định, cần lấy dấu ngoặc vuông.
+KIEM C: -
+D: Khoảng này vẫn chứa $x=2$, giá trị làm cho mẫu số bằng $0$.
+KIEM D: -
+GHICHU: -
+=== HB-022
+DAPAN: A
+G1: Trước hết cần rút gọn biểu thức bên trong căn bậc hai thành một phân thức.
+G2: Quy đồng $\dfrac{3x+5}{x-1}-4\ge 0$ rồi xét dấu của phân thức thu được.
+G3: Tìm hai nghiệm của tử và mẫu, lập bảng xét dấu để xác định $a$ và $b$.
+B: Giá trị này lệch so với tổng hai đầu mút thực tế của nửa khoảng xác định.
+KIEM B: -
+C: Dấu của hai đầu mút bị ngược so với nghiệm của tử và mẫu.
+KIEM C: -
+D: Thử thay $x=9$ vào biểu thức dưới căn sẽ thấy giá trị nhận được bị âm.
+KIEM D: -
+GHICHU: -
+=== HB-023
+DAPAN: B
+G1: Điều kiện xác định gồm phần căn bậc hai ở số hạng đầu và mẫu số ở số hạng sau.
+G2: Cần đồng thời $x+2\ge 0$ và $4|x|-3\ne 0$.
+G3: Giải phương trình $|x|=\dfrac{3}{4}$ để tìm các giá trị cần loại khỏi nửa khoảng $[-2;+\infty)$.
+A: Nửa khoảng này đã đúng cho căn thức, nhưng còn thiếu bước loại nghiệm của mẫu số.
+KIEM A: -
+C: Tập này chỉ liệt kê hai giá trị làm mẫu bằng $0$, không phải tập xác định.
+KIEM C: -
+D: Bạn đã loại đúng nghiệm của mẫu, nhưng quên điều kiện $x+2\ge 0$ của căn thức.
+KIEM D: -
+GHICHU: -
+=== HB-024
+DAPAN: C
+G1: Quan sát sự thay đổi của tung độ khi hoành độ tăng dần qua từng cặp điểm.
+G2: Hàm số đồng biến khi $x$ tăng thì $y$ tăng, nghịch biến khi $x$ tăng thì $y$ giảm.
+G3: So sánh tung độ tại $x=1$ và $x=3$, cũng như tại $x=-1$ và $x=1$.
+A: Từ $-3$ đến $-1$ tung độ tăng từ $-1$ lên $1$, nên hàm không nghịch biến trên cả đoạn.
+KIEM A: -
+B: Từ $1$ đến $3$ tung độ tăng từ $0$ lên $4$, nên hàm số đồng biến chứ không nghịch biến.
+KIEM B: -
+D: Từ $-1$ đến $1$ tung độ giảm từ $1$ xuống $0$, nên hàm không đồng biến trên cả đoạn.
+KIEM D: -
+GHICHU: -
+=== HB-025
+DAPAN: C
+G1: Đề hỏi khoảng đồng biến của hàm số, tức là tìm khoảng giá trị của biến $x$.
+G2: Hàm số đồng biến trên khoảng mà đồ thị đi lên từ trái sang phải theo trục hoành.
+G3: Nhìn vào dòng của $x$ ứng với phần $y$ tăng từ $-\infty$ đến $1$.
+A: Khi $x>0$ giá trị của $y$ giảm dần, nên hàm không đồng biến trên toàn trục số.
+KIEM A: -
+B: Khoảng này dùng nhầm giá trị cực đại $1$ của $y$ làm đầu mút cho biến $x$.
+KIEM B: -
+D: Với $x>1$ thì $x>0$, khi đó $y$ đang giảm nên hàm số nghịch biến.
+KIEM D: -
+GHICHU: -
+=== HB-026
+DAPAN: B
+G1: Điểm thuộc đồ thị hàm số nghĩa là tọa độ của nó thỏa mãn phương trình hàm số.
+G2: Thay hoành độ $x=1$ vào công thức $y=\sqrt{x+3}$ để tính tung độ.
+G3: Tính giá trị dưới căn $1+3$ rồi lấy căn bậc hai số học.
+A: Số $4$ là giá trị biểu thức dưới căn, bạn quên thực hiện phép khai phương.
+KIEM A: 1+3
+C: Nếu $y=1$ thì $x+3=1$, không khớp với hoành độ $x=1$ của điểm $A$.
+KIEM C: -
+D: Giá trị $3$ không bằng $\sqrt{4}$, bạn hãy tính lại căn bậc hai của $4$.
+KIEM D: -
+GHICHU: -
+=== HB-027
+DAPAN: B
+G1: Với mỗi điểm, cần xem hoành độ thuộc nhánh nào rồi thay vào công thức tương ứng.
+G2: Điểm $(x_0;y_0)$ thuộc đồ thị khi $y_0=f(x_0)$ tính đúng theo điều kiện nhánh.
+G3: Kiểm tra nhánh $x\le 2$ cho các điểm có hoành độ $0,2$ và nhánh $x>2$ cho hoành độ $3$.
+A: Với $x=0\le 2$, thay vào $2x+3$ được $y=3$ chứ không phải $-3$.
+KIEM A: -
+C: Với $x=2\le 2$, phải dùng nhánh $2x+3$ cho $y=7$ thay vì nhánh dưới.
+KIEM C: -
+D: Giá trị $y=1$ là kết quả khi thay nhầm $x=2$ vào nhánh dưới $x^2-3$.
+KIEM D: -
+GHICHU: -
+=== HB-028
+DAPAN: C
+G1: So sánh $5$ và $-5$ với mốc $4$ để chọn đúng công thức tính cho từng giá trị.
+G2: Dùng $\dfrac{\sqrt{x+4}-1}{x-1}$ cho $x=5>4$ và dùng $3-x$ cho $x=-5\le 4$.
+G3: Tính riêng $f(5)$ và $f(-5)$, sau đó cộng hai phân số lại với nhau.
+A: Kết quả này có khi tính nhầm $f(-5)$ bằng $3+(-5)=-2$ rồi cộng với $\dfrac{1}{2}$.
+KIEM A: (sqrt(5+4)-1)/(5-1)+(3+(-5))
+B: Kết quả này có khi tính $f(-5)=8$ đúng nhưng bỏ qua bước trừ $1$ ở tử của $f(5)$.
+KIEM B: sqrt(5+4)/(5-1)+(3-(-5))
+D: Giá trị âm này không khớp vì cả $f(5)$ và $f(-5)$ đều là số dương.
+KIEM D: -
+GHICHU: -
+=== HB-029
+DAPAN: B
+G1: Hàm số có căn thức ở mẫu và cả tổng ở mẫu nên cần xét hai điều kiện.
+G2: Điều kiện là $x^2-3\ge 0$ và $\sqrt{x^2-3}+x-2\ne 0$.
+G3: Giải phương trình $\sqrt{x^2-3}=2-x$ bằng cách đặt $2-x\ge 0$ rồi bình phương hai vế.
+A: Tập này bỏ mất hai đầu mút $\pm\sqrt{3}$ và chưa loại nghiệm của mẫu số.
+KIEM A: -
+C: Hai đầu mút $\pm\sqrt{3}$ vẫn làm căn thức có nghĩa nên cần dùng ngoặc vuông.
+KIEM C: -
+D: Cách viết này bỏ sót cả hai đầu mút và toàn bộ khoảng $(\dfrac{7}{4};+\infty)$.
+KIEM D: -
+GHICHU: -
+=== HB-030
+DAPAN: C
+G1: Đây là hàm phân thức nên điều kiện xác định chỉ liên quan đến mẫu số.
+G2: Phân thức xác định khi mẫu số $x-1$ khác $0$.
+G3: Tìm giá trị của $x$ làm cho $x-1=0$ và loại bỏ khỏi $\mathbb{R}$.
+A: Giá trị $-1$ làm tử số bằng $0$ chứ không làm mẫu số bằng $0$.
+KIEM A: -
+B: Bạn đã tìm nghiệm của tử số $x+1=0$ thay vì nghiệm của mẫu số.
+KIEM B: -
+D: Khoảng này bỏ sót toàn bộ các số thực nhỏ hơn $1$ vẫn làm mẫu khác $0$.
+KIEM D: -
+GHICHU: -
+=== HB-031
+DAPAN: C
+G1: Mẫu số là bình phương của một nhị thức, khi nào thì bình phương đó bằng $0$?
+G2: Biểu thức $(x-3)^2$ khác $0$ khi và chỉ khi $x-3\ne 0$.
+G3: Giải phương trình $x-3=0$ rồi loại nghiệm đó khỏi tập số thực $\mathbb{R}$.
+A: Khoảng này chỉ lấy phần bên trái điểm $3$, bỏ sót các số lớn hơn $3$.
+KIEM A: -
+B: Khoảng này chỉ lấy phần bên phải điểm $3$, bỏ sót các số nhỏ hơn $3$.
+KIEM B: -
+D: Tại $x=3$, mẫu số bằng $0$ nên hàm số không xác định trên toàn $\mathbb{R}$.
+KIEM D: -
+GHICHU: -
+=== HB-032
+DAPAN: A
+G1: Để tìm tập xác định của hàm phân thức, ta cần tìm các nghiệm của mẫu số.
+G2: Giải phương trình bậc hai $x^2-5x-6=0$ rồi loại các nghiệm đó khỏi $\mathbb{R}$.
+G3: Phân tích hoặc bấm máy tìm hai nghiệm của $x^2-5x-6=0$ rồi viết hiệu tập hợp.
+B: Hai số $1$ và $-6$ bị ngược dấu so với nghiệm đúng của phương trình $x^2-5x-6=0$.
+KIEM B: -
+C: Tập $\{-1;6\}$ là tập các giá trị làm mẫu bằng $0$, cần lấy phần bù trong $\mathbb{R}$.
+KIEM C: -
+D: Tập này vừa viết ngược dấu nghiệm vừa quên lấy hiệu của $\mathbb{R}$ với tập nghiệm.
+KIEM D: -
+GHICHU: -
+=== HB-033
+DAPAN: D
+G1: Không được rút gọn thừa số $x+1$ ở tử và mẫu trước khi tìm tập xác định.
+G2: Hàm số xác định khi toàn bộ mẫu số $(x+1)(x^2-4)$ khác $0$.
+G3: Cho từng nhân tử $x+1$ và $x^2-4$ bằng $0$ để tìm đủ các giá trị cần loại.
+A: Tập này chỉ loại mỗi $x=2$, bỏ sót nghiệm $-2$ và nghiệm $-1$ của mẫu.
+KIEM A: -
+B: Bạn đã rút gọn $x+1$ trước nên bỏ sót điều kiện $x\ne -1$ của hàm ban đầu.
+KIEM B: -
+C: Phương trình $x^2-4=0$ có hai nghiệm là $2$ và $-2$, bạn mới loại mỗi $2$.
+KIEM C: -
+GHICHU: -
+=== HB-034
+DAPAN: C
+G1: Biểu thức nằm dưới dấu căn bậc hai cần thỏa mãn điều kiện gì để có nghĩa?
+G2: Căn thức $\sqrt{A}$ xác định khi $A\ge 0$.
+G3: Giải bất phương trình $3x-1\ge 0$ để tìm tập xác định của hàm số.
+A: Khoảng mở từ $0$ không khớp với nghiệm của bất phương trình $3x-1\ge 0$.
+KIEM A: -
+B: Nửa khoảng từ $0$ lấy thừa cả các số nhỏ hơn $\dfrac{1}{3}$ làm biểu thức âm.
+KIEM B: -
+D: Tại $x=\dfrac{1}{3}$ căn thức bằng $0$ vẫn xác định, nên phải dùng ngoặc vuông.
+KIEM D: -
+GHICHU: -
+=== HB-035
+DAPAN: C
+G1: Căn bậc hai nằm ở mẫu số nên điều kiện chặt hơn căn bậc hai nằm ở tử số.
+G2: Biểu thức $\dfrac{1}{\sqrt{A}}$ xác định khi $A>0$.
+G3: Giải bất phương trình $x-1>0$ để tìm tập hợp các giá trị của $x$.
+A: Các giá trị $x<1$ làm biểu thức dưới căn bị âm nên không thể thuộc tập xác định.
+KIEM A: -
+B: Hàm số không xác định với mọi $x\le 1$ nên tập xác định không phải $\mathbb{R}$.
+KIEM B: -
+D: Tại $x=1$ mẫu số bằng $0$ nên không được lấy đầu mút $1$.
+KIEM D: -
+GHICHU: -
+=== HB-036
+DAPAN: D
+G1: Hàm số có dạng phân thức bậc nhất trên bậc nhất, điều kiện nằm ở mẫu số.
+G2: Phân thức xác định khi mẫu số $18x-90\ne 0$.
+G3: Giải phương trình $18x-90=0$ rồi loại giá trị tìm được khỏi $\mathbb{R}$.
+A: Tại $x=5$ mẫu số bằng $0$, nên hàm số không xác định trên toàn bộ $\mathbb{R}$.
+KIEM A: -
+B: Nghiệm của phương trình $18x-90=0$ là $5$ chứ không phải $-5$.
+KIEM B: -
+C: Mẫu số là bậc nhất nên chỉ có một nghiệm là $5$, không có nghiệm $-5$.
+KIEM C: -
+GHICHU: -
+=== HB-037
+DAPAN: D
+G1: Để căn bậc hai xác định thì biểu thức bên trong dấu căn phải như thế nào?
+G2: Giải bất phương trình $2x-9\ge 0$ để tìm tập xác định $D$.
+G3: Chuyển vế và chia cho $2$ để tìm khoảng giá trị của $x$.
+A: Với $x<\dfrac{9}{2}$, biểu thức $2x-9$ âm nên căn thức không xác định.
+KIEM A: -
+B: Nửa khoảng này lấy ngược chiều bất đẳng thức, làm $2x-9\le 0$.
+KIEM B: -
+C: Đầu mút $\dfrac{9}{2}$ vẫn làm biểu thức dưới căn bằng $0$, cần lấy dấu ngoặc vuông.
+KIEM C: -
+GHICHU: -
+=== HB-038
+DAPAN: D
+G1: Hàm số có cả căn thức trên tử và đa thức dưới mẫu, cần kết hợp hai điều kiện.
+G2: Cần đồng thời $x+2\ge 0$ và $x^2+x-12\ne 0$.
+G3: Giải phương trình $x^2+x-12=0$, sau đó kiểm tra nghiệm nào thuộc $[-2;+\infty)$.
+A: Nghiệm $x=-4$ đã nằm ngoài $[-2;+\infty)$, còn nghiệm $x=3$ mới cần loại bỏ.
+KIEM A: -
+B: Nửa khoảng $[-2;+\infty)$ vẫn chứa $x=3$ làm mẫu số bằng $0$.
+KIEM B: -
+C: Bạn mới xét điều kiện mẫu khác $0$ mà quên điều kiện $x+2\ge 0$ của căn thức.
+KIEM C: -
+GHICHU: -
+=== HB-039
+DAPAN: D
+G1: Hàm phân thức xác định trên $\mathbb{R}$ khi mẫu số của nó vô nghiệm.
+G2: Tam thức bậc hai $ax^2+bx+c$ vô nghiệm khi $\Delta=b^2-4ac<0$.
+G3: Kiểm tra xem biểu thức ở mẫu của từng phân thức có bằng $0$ tại giá trị nào không.
+A: Mẫu số $4x-2$ bằng $0$ khi $x=\dfrac{1}{2}$ nên tập xác định không phải $\mathbb{R}$.
+KIEM A: -
+B: Căn thức $\sqrt{x-1}$ chỉ xác định khi $x\ge 1$, không xác định với $x<1$.
+KIEM B: -
+C: Mẫu số $|x^3+1|$ bằng $0$ tại $x=-1$ nên không xác định trên $\mathbb{R}$.
+KIEM C: -
+GHICHU: -
+=== HB-040
+DAPAN: B
+G1: Hàm số là hiệu của hai căn bậc hai nên $x$ phải làm cả hai căn cùng xác định.
+G2: Giải hệ điều kiện $x+2\ge 0$ và $x+3\ge 0$.
+G3: Tìm giao của hai nửa khoảng $[-2;+\infty)$ và $[-3;+\infty)$.
+A: Nếu $x=-2{,}5$ thuộc nửa khoảng này thì $\sqrt{x+2}$ không xác định.
+KIEM A: -
+C: Các số nhỏ hơn $-3$ làm cả hai biểu thức dưới căn đều nhận giá trị âm.
+KIEM C: -
+D: Nửa khoảng này bỏ sót các giá trị từ $-2$ đến $2$ vốn vẫn thỏa mãn cả hai căn.
+KIEM D: -
+GHICHU: -
+=== HB-041
+DAPAN: B
+G1: Hàm số có hai căn bậc hai, một căn ở tử và một căn nằm ở mẫu số.
+G2: Căn ở tử cần $2-x\ge 0$, còn căn ở mẫu cần $x+4>0$.
+G3: Giải từng bất phương trình rồi lấy phần giao của hai khoảng nghiệm.
+A: Đầu mút $-4$ làm cho mẫu số bằng $0$, nên không thể dùng ngoặc vuông ở đầu trái.
+KIEM A: -
+C: Bạn đã đảo ngược điều kiện lấy đầu mút giữa tử số và mẫu số.
+KIEM C: -
+D: Hai đầu mút $-2$ và $4$ bị đổi dấu so với nghiệm của $x+4>0$ và $2-x\ge 0$.
+KIEM D: -
+GHICHU: -
+=== HB-042
+DAPAN: D
+G1: Cần kết hợp điều kiện của hai căn bậc hai trên tử với điều kiện mẫu số khác $0$.
+G2: Giải đồng thời $4-x\ge 0$, $x+2\ge 0$ và $x^2-x-12\ne 0$.
+G3: Tìm hai nghiệm của mẫu số và kiểm tra xem nghiệm nào nằm trong đoạn $[-2;4]$.
+A: Đoạn $[-2;4]$ đã đúng cho hai căn thức, nhưng còn chứa nghiệm $x=4$ của mẫu số.
+KIEM A: -
+B: Khoảng này lấy nhầm nghiệm $x=-3$ làm đầu mút trái, dù $x=-3$ làm $\sqrt{x+2}$ vô nghĩa.
+KIEM B: -
+C: Đầu mút $-2$ không làm mẫu số bằng $0$, nên vẫn phải lấy dấu ngoặc vuông.
+KIEM C: -
+GHICHU: -
+=== HB-043
+DAPAN: A
+G1: Hàm số gồm căn trên tử, căn dưới mẫu và một nhị thức dưới mẫu.
+G2: Cần thỏa mãn cả ba điều kiện $5-2x\ge 0$, $x-1>0$ và $x-2\ne 0$.
+G3: Giải các bất phương trình để tìm khoảng chung rồi loại bỏ nghiệm của mẫu.
+B: Chiều của bất đẳng thức $5-2x\ge 0$ bị đảo ngược, đồng thời thiếu điều kiện mẫu số.
+KIEM B: -
+C: Đầu mút $\dfrac{5}{2}$ nằm trên tử nên vẫn xác định, cần dùng dấu ngoặc vuông.
+KIEM C: -
+D: Khoảng này chưa loại giá trị $x=2$ làm mẫu số bằng $0$ và thiếu đầu mút $\dfrac{5}{2}$.
+KIEM D: -
+GHICHU: -
+=== HB-044
+DAPAN: A
+G1: Tổng ba căn bậc hai xác định khi cả ba biểu thức dưới căn đều không âm.
+G2: Lập hệ ba bất phương trình $x+1\ge 0$, $x+2\ge 0$ và $x+3\ge 0$.
+G3: Giải từng bất phương trình rồi lấy phần giao của ba nửa khoảng tìm được.
+B: Giá trị $x=-1{,}5$ thuộc nửa khoảng này nhưng làm cho $\sqrt{x+1}$ không xác định.
+KIEM B: -
+C: Nửa khoảng này chỉ thỏa mãn một căn thức, làm hai căn còn lại mang giá trị âm.
+KIEM C: -
+D: Nửa khoảng này bỏ sót các giá trị từ $-1$ đến $0$ vẫn làm cả ba căn có nghĩa.
+KIEM D: -
+GHICHU: -
+=== HB-045
+DAPAN: A
+G1: Cần xét điều kiện của một căn thức ở mẫu số và một căn thức ở tử số.
+G2: Biểu thức dưới căn ở mẫu phải dương hẳn $2x-5>0$, còn $9-x\ge 0$.
+G3: Giải hai bất phương trình này rồi tìm phần giao của hai tập nghiệm.
+B: Đầu mút $9$ làm căn thức $\sqrt{9-x}$ bằng $0$ vẫn hợp lệ, nên phải dùng ngoặc vuông.
+KIEM B: -
+C: Bạn đã đảo ngược quy tắc lấy đầu mút giữa căn dưới mẫu và căn trên tử.
+KIEM C: -
+D: Tại $x=\dfrac{5}{2}$ mẫu số bằng $0$, nên không được lấy ngoặc vuông ở đầu trái.
+KIEM D: -
+GHICHU: -
+=== HB-046
+DAPAN: C
+G1: Điều kiện xác định gồm căn thức đầu tiên, nhân tử $x^2-4$ và căn thức dưới mẫu.
+G2: Cần giải hệ $x-1\ge 0$, $x^2-4\ne 0$ và $5-x>0$.
+G3: Tìm giao của hai miền bất phương trình trước, sau đó loại các nghiệm của $x^2-4=0$ nằm trong đó.
+A: Tại $x=5$ mẫu số bằng $0$, nên đầu mút bên phải phải dùng dấu ngoặc tròn.
+KIEM A: -
+B: Nửa khoảng này bỏ qua điều kiện $x-1\ge 0$ và chưa loại nghiệm $x=2$ của mẫu.
+KIEM B: -
+D: Bạn đã giải ngược chiều bất đẳng thức $5-x>0$ thành $x>5$.
+KIEM D: -
+GHICHU: -
+=== HB-047
+DAPAN: B
+G1: Hàm số chứa một căn bậc hai và một phân thức có mẫu chứa giá trị tuyệt đối.
+G2: Giải đồng thời hai điều kiện $x+2\ge 0$ và $4|x|-3\ne 0$.
+G3: Tìm hai giá trị của $x$ thỏa mãn $|x|=\dfrac{3}{4}$ và kiểm tra xem chúng có thuộc $[-2;+\infty)$ không.
+A: Nửa khoảng này đã đúng cho căn thức, nhưng thiếu bước loại nghiệm của mẫu số.
+KIEM A: -
+C: Tập này chỉ gồm hai giá trị làm mẫu bằng $0$, không phải tập xác định của hàm số.
+KIEM C: -
+D: Bạn đã loại đúng nghiệm của mẫu nhưng bỏ sót điều kiện $x+2\ge 0$ của căn thức.
+KIEM D: -
+GHICHU: -
+=== HB-048
+DAPAN: B
+G1: Các hàm số đều có dạng hàm bậc nhất $y=ax$, tính đơn điệu phụ thuộc vào dấu hệ số $a$.
+G2: Hàm số bậc nhất $y=ax+b$ nghịch biến trên $\mathbb{R}$ khi và chỉ khi $a<0$.
+G3: Xác định hệ số của $x$ ở từng công thức và chọn hàm số có hệ số âm.
+A: Hệ số của $x$ bằng $1>0$, nên hàm số này đồng biến trên $\mathbb{R}$.
+KIEM A: -
+C: Hệ số của $x$ bằng $2>0$, nên hàm số này đồng biến trên $\mathbb{R}$.
+KIEM C: -
+D: Hệ số của $x$ bằng $\dfrac{1}{2}>0$, nên hàm số này đồng biến trên $\mathbb{R}$.
+KIEM D: -
+GHICHU: -
+=== HB-049
+DAPAN: A
+G1: Lấy hai giá trị dương bất kì $x_1<x_2$ rồi so sánh giá trị tương ứng của hàm số.
+G2: Trên $(0;+\infty)$, nếu $x_1<x_2$ thì $\dfrac{3}{x_1}>\dfrac{3}{x_2}$, chứng tỏ hàm số nghịch biến.
+G3: Thử tính và so sánh $f(1)$ với $f(3)$ để kiểm tra chiều biến thiên trên khoảng dương.
+B: Trên khoảng dương, giá trị của hàm số chỉ giảm chứ không đổi chiều biến thiên.
+KIEM B: -
+C: Khi $x$ tăng từ $1$ lên $3$, giá trị hàm giảm từ $3$ xuống $1$, nên không đồng biến.
+KIEM C: -
+D: Hàm số có chiều biến thiên giảm rõ rệt trên toàn bộ khoảng $(0;+\infty)$.
+KIEM D: -
+GHICHU: -
+=== HB-050
+DAPAN: C
+G1: Hàm số giảm trên khoảng $(0;1)$ nghĩa là khi $x$ tăng trong khoảng này thì $y$ giảm.
+G2: Với hai số $0<x_1<x_2<1$, hàm số giảm khi $f(x_1)>f(x_2)$.
+G3: Chọn hai số cụ thể như $\dfrac{1}{4}$ và $\dfrac{1}{2}$ rồi thay vào từng công thức để so sánh.
+A: Khi $x$ tăng từ $\dfrac{1}{4}$ lên $\dfrac{1}{2}$, giá trị $x^2$ tăng từ $\dfrac{1}{16}$ lên $\dfrac{1}{4}$.
+KIEM A: -
+B: Khi $x$ tăng từ $\dfrac{1}{4}$ lên $\dfrac{1}{2}$, giá trị $x^3$ tăng từ $\dfrac{1}{64}$ lên $\dfrac{1}{8}$.
+KIEM B: -
+D: Khi $x$ tăng từ $\dfrac{1}{4}$ lên $\dfrac{1}{2}$, giá trị $\sqrt{x}$ tăng từ $\dfrac{1}{2}$ lên $\dfrac{\sqrt{2}}{2}$.
+KIEM D: -
+GHICHU: -
+=== HB-051
+DAPAN: A
+G1: Các phương án đều là hàm số bậc nhất, tính đồng biến phụ thuộc vào hệ số góc.
+G2: Hàm số bậc nhất $y=ax+b$ đồng biến trên $\mathbb{R}$ khi $a>0$.
+G3: Xác định hệ số đi với $x$ ở từng hàm số để tìm hệ số dương.
+B: Hệ số góc bằng $-1<0$, nên hàm số này nghịch biến trên $\mathbb{R}$.
+KIEM B: -
+C: Hệ số góc bằng $-3<0$, nên hàm số này nghịch biến trên $\mathbb{R}$.
+KIEM C: -
+D: Hệ số góc bằng $-2<0$, nên hàm số này nghịch biến trên $\mathbb{R}$.
+KIEM D: -
+GHICHU: -
+=== HB-052
+DAPAN: D
+G1: Chu vi mảnh vườn hình chữ nhật bằng độ dài dây thép gai, từ đó biểu diễn diện tích theo một cạnh.
+G2: Nửa chu vi bằng $12\text{ m}$, nên diện tích có dạng $S(x)=x(12-x)=-x^2+12x$.
+G3: Tìm hoành độ đỉnh của parabol $S(x)=-x^2+12x$ rồi tính tung độ đỉnh tương ứng.
+A: Nếu diện tích bằng $9\text{ m}^2$ thì có thể chọn hai cạnh là $1\text{ m}$ và $11\text{ m}$ để được $11\text{ m}^2$ lớn hơn.
+KIEM A: -
+B: Số $12$ là nửa chu vi của mảnh vườn, chưa phải diện tích lớn nhất đạt được.
+KIEM B: 24/2
+C: Giá trị này vượt quá bình phương của nửa chu vi nên không thể rào được với $24\text{ m}$ dây.
+KIEM C: -
+GHICHU: -
+=== HB-053
+DAPAN: B
+G1: Đây là hàm số bậc nhất, hãy chú ý đến dấu của hệ số đứng trước biến $x$.
+G2: Hàm số $f(x)=ax+b$ có $a<0$ thì nghịch biến trên $\mathbb{R}$, nên cũng nghịch biến trên mọi khoảng con.
+G3: Xác định hệ số $a=-3$, suy ra chiều biến thiên của hàm số trên $\mathbb{R}$ và đối chiếu các khoảng.
+A: Hệ số của $x$ là $-3<0$, nên hàm số nghịch biến chứ không đồng biến trên khoảng này.
+KIEM A: -
+C: Hàm số bậc nhất có hệ số góc âm sẽ nghịch biến trên $\mathbb{R}$, không phải đồng biến.
+KIEM C: -
+D: Vì $a=-3<0$, hàm số luôn giảm trên mọi khoảng của trục số.
+KIEM D: -
+GHICHU: -
+=== HB-054
+DAPAN: D
+G1: Ta có thể tách phân thức thành tổng một hằng số và một phân thức đơn giản hơn để xét.
+G2: Viết $f(x)=1-\dfrac{8}{x+5}$ rồi xét sự tăng giảm của $-\dfrac{8}{x+5}$ trên từng khoảng xác định.
+G3: Khi $x$ tăng trên mỗi khoảng, mẫu $x+5$ tăng nên $\dfrac{8}{x+5}$ giảm, suy ra chiều biến thiên của $f(x)$.
+A: Trên cả hai khoảng tách biệt bởi $-5$, khi $x$ tăng thì giá trị $f(x)$ đều tăng.
+KIEM A: -
+B: Chiều biến thiên trên hai khoảng này giống nhau, đều tăng từ trái sang phải.
+KIEM B: -
+C: Thử tính $f(-4)=-7$ và $f(-1)=-1$, khi $x$ tăng thì $f(x)$ tăng nên hàm đồng biến.
+KIEM C: -
+GHICHU: -
+=== HB-055
+DAPAN: A
+G1: Hàm số có tập xác định là $\mathbb{R}$ khi biểu thức tính được với mọi số thực $x$.
+G2: Hàm đa thức luôn xác định trên $\mathbb{R}$, còn hàm phân thức đòi hỏi mẫu số khác $0$.
+G3: Kiểm tra giá trị làm cho mẫu số bằng $0$ ở ba hàm phân thức để loại trừ.
+B: Mẫu số bằng $0$ khi $x=0$, nên hàm số không xác định trên toàn bộ $\mathbb{R}$.
+KIEM B: -
+C: Mẫu số $x^2$ bằng $0$ tại $x=0$, nên tập xác định phải loại bỏ điểm $0$.
+KIEM C: -
+D: Mẫu số $x-1$ bằng $0$ tại $x=1$, nên tập xác định là $\mathbb{R}\setminus\{1\}$.
+KIEM D: -
+GHICHU: -
+=== HB-062
+DAPAN: A
+G1: Đề hỏi công thức tổng quát xác định tọa độ đỉnh của đồ thị hàm số bậc hai.
+G2: Parabol $y=ax^2+bx+c$ có hoành độ đỉnh $x_I=-\dfrac{b}{2a}$ và tung độ đỉnh $y_I=-\dfrac{\Delta}{4a}$.
+G3: Đối chiếu dấu trừ và hệ số ở mẫu của cả hoành độ và tung độ đỉnh.
+B: Hoành độ đỉnh phải chia cho $2a$, công thức này thiếu hệ số $2$ ở mẫu.
+KIEM B: -
+C: Cả hoành độ và tung độ đỉnh đều bị thiếu dấu trừ phía trước phân thức.
+KIEM C: -
+D: Hoành độ đỉnh đã đúng, nhưng tung độ đỉnh phải mang dấu trừ phía trước $\dfrac{\Delta}{4a}$.
+KIEM D: -
+GHICHU: -
+=== HB-063
+DAPAN: B
+G1: Xác định các hệ số $a,b,c$ của parabol rồi tính lần lượt hoành độ và tung độ đỉnh.
+G2: Hoành độ đỉnh là $x_I=-\dfrac{b}{2a}$, tung độ đỉnh tìm bằng cách thay $x_I$ vào hàm số.
+G3: Tính $x_I=-\dfrac{-2}{2\cdot 3}$, sau đó thay giá trị vừa tìm vào $3x^2-2x+1$.
+A: Điểm $(0;1)$ là giao điểm của parabol với trục tung, không phải đỉnh của parabol.
+KIEM A: -
+C: Tung độ đỉnh đã đúng, nhưng hoành độ đỉnh bị ngược dấu do quên dấu trừ trong $-\dfrac{b}{2a}$.
+KIEM C: -
+D: Hoành độ đỉnh đã đúng, nhưng tung độ đỉnh bị tính sai dấu.
+KIEM D: -
+GHICHU: -
+=== HB-064
+DAPAN: A
+G1: Ta cần tìm hoành độ đỉnh trước rồi thay vào phương trình parabol để tìm tung độ đỉnh.
+G2: Với $y=ax^2+bx+c$, hoành độ đỉnh là $x_I=-\dfrac{b}{2a}$ và tung độ đỉnh là $y_I=f(x_I)$.
+G3: Tính $x_I=-\dfrac{-4}{2\cdot(-2)}$, rồi thay $x_I$ vào $-2x^2-4x+6$.
+B: Hoành độ đỉnh bị ngược dấu do nhầm lẫn dấu của ba dấu trừ trong công thức $-\dfrac{b}{2a}$.
+KIEM B: -
+C: Điểm $(2;-10)$ thuộc parabol nhưng không có hoành độ bằng $-\dfrac{b}{2a}$.
+KIEM C: -
+D: Hoành độ đỉnh $-1$ đã đúng, nhưng tung độ lấy nhầm hệ số tự do $c=6$.
+KIEM D: -
+GHICHU: -
+=== HB-065
+DAPAN: C
+G1: Chú ý rằng tổng $a+b+c$ chính là giá trị của hàm số $y=ax^2+bx+c$ tại $x=1$.
+G2: Vì $I(1;2)$ là đỉnh của parabol nên điểm $I$ thuộc đồ thị, tức là $f(1)=2$.
+G3: Thay $x=1$ vào công thức $y=ax^2+bx+c$ và đối chiếu với tung độ của đỉnh $I$.
+A: Tổng này không khớp với tung độ tại $x=1$ của đỉnh parabol đã cho trong đề.
+KIEM A: -
+B: Giá trị này không bằng $f(1)$, bạn hãy nhớ $a+b+c$ chính là tung độ tại $x=1$.
+KIEM B: -
+D: Nếu $a+b+c=\dfrac{1}{2}$ thì điểm $(1;\dfrac{1}{2})$ thuộc đồ thị, mâu thuẫn với đỉnh $I(1;2)$.
+KIEM D: -
+GHICHU: -
+=== HB-066
+DAPAN: B
+G1: Một parabol được xác định khi biết tọa độ đỉnh và một điểm đi qua.
+G2: Parabol đỉnh $S(x_0;y_0)$ có dạng $y=a(x-x_0)^2+y_0$, hoặc thỏa mãn $-\dfrac{b}{2a}=\dfrac{5}{2}$ và đi qua $S,A$.
+G3: Thay tọa độ điểm $A(1;-4)$ vào dạng chính tắc $y=a\left(x-\dfrac{5}{2}\right)^2+\dfrac{1}{2}$ để tìm hệ số $a$.
+A: Parabol này có đỉnh đúng tại $\left(\dfrac{5}{2};-\dfrac{7}{4}\right)$ và không đi qua điểm $S\left(\dfrac{5}{2};\dfrac{1}{2}\right)$.
+KIEM A: -
+C: Parabol này có bề lõm hướng lên và đỉnh tại $\left(\dfrac{5}{2};-\dfrac{25}{4}\right)$, không khớp điểm $S$.
+KIEM C: -
+D: Hoành độ đỉnh của parabol này bằng $\dfrac{5}{4}$ chứ không phải $\dfrac{5}{2}$.
+KIEM D: -
+GHICHU: -
+=== HB-067
+DAPAN: A
+G1: Đạt cực tiểu tại $x=-2$ cho ta biết ngay hoành độ đỉnh và dấu của hệ số $a$.
+G2: Parabol đỉnh $(-2;4)$ có dạng $y=a(x+2)^2+4$ với $a>0$.
+G3: Thay tọa độ điểm $A(0;6)$ vào phương trình trên để tìm $a$, sau đó khai triển.
+B: Nếu thay $x=-2$ vào công thức này thì tung độ nhận được là $6$ chứ không phải $4$.
+KIEM B: -
+C: Hoành độ đỉnh của parabol này bằng $-3$, lệch khỏi vị trí đạt cực tiểu $x=-2$.
+KIEM C: -
+D: Parabol này không đi qua điểm $A(0;6)$ vì tại $x=0$ giá trị của hàm là $4$.
+KIEM D: -
+GHICHU: -
+=== HB-068
+DAPAN: B
+G1: Phương trình parabol chỉ còn hai ẩn số $a$ và $b$ cần tìm.
+G2: Điểm thuộc đồ thị thì tọa độ của nó thỏa mãn phương trình hàm số.
+G3: Thay lần lượt tọa độ của $M$ và $N$ vào công thức để lập hệ hai phương trình bậc nhất.
+A: Nếu $a=1$ và $b=1$ thì tại $x=1$ hàm số chỉ cho giá trị $4$ thay vì $5$.
+KIEM A: -
+C: Tại $x=1$ biểu thức này cho giá trị $6$, không khớp tung độ của điểm $M$.
+KIEM C: -
+D: Hệ số tự do của parabol này bằng $0$, không đi qua điểm $M(1;5)$.
+KIEM D: -
+GHICHU: -
+=== HB-069
+DAPAN: A
+G1: Điểm $A(-1;3)$ nằm trên parabol nên tọa độ của nó làm thỏa mãn phương trình.
+G2: Thay $x=-1$ và $y=3$ vào $y=x^2+bx+1$ để được phương trình bậc nhất ẩn $b$.
+G3: Chú ý tính đúng $(-1)^2=1$ và $b\cdot(-1)=-b$ trước khi chuyển vế tìm $b$.
+B: Giá trị này có khi quên đổi dấu của $b$ khi thay $x=-1$ vào biểu thức $bx$.
+KIEM B: 3-1-1
+C: Kết quả này xuất hiện nếu chuyển vế sai dấu sau khi thay $x=-1$ và $y=3$.
+KIEM C: 3+1-1
+D: Giá trị này không thỏa mãn vì khi $b=-2$ thì $f(-1)=4$ chứ không phải $3$.
+KIEM D: -
+GHICHU: -
+=== HB-070
+DAPAN: A
+G1: Xét dấu của hệ số bậc hai để biết bề lõm parabol quay lên hay quay xuống.
+G2: Với $a<0$, hàm số bậc hai nghịch biến trên khoảng $\left(-\dfrac{b}{2a};+\infty\right)$.
+G3: Tính hoành độ đỉnh $x_I=-\dfrac{2}{2\cdot(-1)}$ rồi viết khoảng nằm bên phải đỉnh.
+B: Với $a=-1<0$, khoảng bên trái đỉnh là khoảng đồng biến của hàm số.
+KIEM B: -
+C: Khoảng này chứa phần từ $-1$ đến $1$, nơi giá trị hàm số đang tăng lên.
+KIEM C: -
+D: Toàn bộ khoảng này nằm bên trái hoành độ đỉnh $x_I=1$ nên hàm số đồng biến.
+KIEM D: -
+GHICHU: -
+=== HB-071
+DAPAN: A
+G1: Hệ số $a=-3<0$ cho biết parabol quay bề lõm xuống dưới.
+G2: Khi $a<0$, hàm số đồng biến trên khoảng $\left(-\infty;-\dfrac{b}{2a}\right)$.
+G3: Tính hoành độ đỉnh $x_I=-\dfrac{6}{2\cdot(-3)}$ để xác định đầu mút của khoảng đồng biến.
+B: Hàm số bậc hai không đơn điệu trên toàn trục số vì đồ thị đổi chiều tại đỉnh.
+KIEM B: -
+C: Đây là khoảng nghịch biến của hàm số vì nằm bên phải đỉnh và có $a<0$.
+KIEM C: -
+D: Trên khoảng $(1;+\infty)$ hàm số nghịch biến chứ không đồng biến.
+KIEM D: -
+GHICHU: -
+=== HB-072
+DAPAN: B
+G1: Khi $a>0$, parabol có bề lõm hướng lên trên nên đi xuống rồi mới đi lên.
+G2: Đồ thị đi lên từ trái sang phải ở phần nằm bên phải trục đối xứng $x=-\dfrac{b}{2a}$.
+G3: Chú ý khoảng đồng biến là tập hợp các giá trị của biến $x$, không phải tung độ đỉnh.
+A: Với $a>0$, đây là khoảng nghịch biến nằm bên trái trục đối xứng.
+KIEM A: -
+C: Biểu thức $-\dfrac{\Delta}{4a}$ là tung độ đỉnh, không phải hoành độ để chia khoảng biến thiên.
+KIEM C: -
+D: Sai cả chiều biến thiên lẫn việc dùng tung độ đỉnh thay cho hoành độ đỉnh.
+KIEM D: -
+GHICHU: -
+=== HB-073
+DAPAN: A
+G1: Với $a>0$, đồ thị parabol hướng bề lõm lên trên và đạt giá trị nhỏ nhất tại đỉnh.
+G2: Hàm số đi xuống từ trái sang phải trên khoảng nằm bên trái hoành độ đỉnh $x_I=-\dfrac{b}{2a}$.
+G3: Chọn khoảng có đầu mút trái là $-\infty$ và đầu mút phải là hoành độ đỉnh.
+B: Đây là khoảng đồng biến của hàm số khi hệ số bậc hai $a>0$.
+KIEM B: -
+C: Khoảng biến thiên phải lấy theo hoành độ đỉnh $-\dfrac{b}{2a}$, không dùng tung độ đỉnh.
+KIEM C: -
+D: Giá trị $-\dfrac{\Delta}{4a}$ là tung độ đỉnh nên không dùng làm mốc chia khoảng của $x$.
+KIEM D: -
+GHICHU: -
+=== HB-074
+DAPAN: D
+G1: Xác định dấu của hệ số bậc hai $a$ và tìm hoành độ đỉnh của parabol.
+G2: Với $a=1>0$, hàm số đồng biến trên khoảng $\left(-\dfrac{b}{2a};+\infty\right)$.
+G3: Tính $x_I=-\dfrac{-4}{2\cdot 1}$ rồi chọn khoảng bắt đầu từ $x_I$ đến $+\infty$.
+A: Khoảng này dùng sai dấu hoành độ đỉnh và lấy nhầm chiều nghịch biến.
+KIEM A: -
+B: Với $a>0$, khoảng $(-\infty;2)$ nằm bên trái đỉnh nên hàm số nghịch biến.
+KIEM B: -
+C: Hoành độ đỉnh của parabol là $2$ chứ không phải $-2$, bạn đã quên dấu trừ trong công thức.
+KIEM C: -
+GHICHU: -
+=== HB-075
+DAPAN: D
+G1: Tìm hoành độ đỉnh của parabol và chú ý hệ số $a=-1<0$.
+G2: Với $a<0$, hàm số đồng biến trên $(-\infty;x_I)$ và nghịch biến trên $(x_I;+\infty)$.
+G3: Tính $x_I=-\dfrac{4}{2\cdot(-1)}$ rồi kiểm tra chiều biến thiên trên các khoảng tương ứng.
+A: Hàm số bậc hai đổi chiều biến thiên tại đỉnh nên không đồng biến trên $\mathbb{R}$.
+KIEM A: -
+B: Với $x<2$ hàm số đồng biến, nên không thể nghịch biến trên toàn bộ trục số.
+KIEM B: -
+C: Vì $a=-1<0$, trên khoảng bên phải đỉnh $(2;+\infty)$ hàm số phải nghịch biến.
+KIEM C: -
+GHICHU: -
+=== HB-076
+DAPAN: A
+G1: Đây là parabol có bề lõm quay lên trên vì hệ số $a=1>0$.
+G2: Hàm số đồng biến trên khoảng $\left(-\dfrac{b}{2a};+\infty\right)$.
+G3: Tính hoành độ đỉnh $x_I=-\dfrac{-2}{2\cdot 1}$ để xác định khoảng đồng biến lớn nhất.
+B: Khoảng này chứa phần từ $-2$ đến $1$, nơi hàm số đang nghịch biến.
+KIEM B: -
+C: Vì $a>0$, hàm số nghịch biến trên khoảng $(-\infty;1)$ chứ không đồng biến.
+KIEM C: -
+D: Trên đoạn từ $\dfrac{1}{2}$ đến $1$ giá trị hàm số giảm nên không đồng biến trên cả khoảng.
+KIEM D: -
+GHICHU: -
+=== HB-077
+DAPAN: A
+G1: Hệ số bậc hai là $-3<0$, nên đồ thị là parabol có bề lõm quay xuống dưới.
+G2: Khi $a<0$, hàm số nghịch biến trên khoảng $\left(-\dfrac{b}{2a};+\infty\right)$.
+G3: Tính hoành độ đỉnh $x_I=-\dfrac{1}{2\cdot(-3)}$ rồi xác định khoảng nằm bên phải đỉnh.
+B: Khoảng này nằm bên trái đỉnh nên hàm số đồng biến, đồng thời sai dấu hoành độ đỉnh.
+KIEM B: -
+C: Hoành độ đỉnh bằng $\dfrac{1}{6}$ chứ không phải $-\dfrac{1}{6}$, bạn đã nhầm dấu trừ.
+KIEM C: -
+D: Vì $a<0$, trên khoảng $\left(-\infty;\dfrac{1}{6}\right)$ hàm số đồng biến chứ không nghịch biến.
+KIEM D: -
+GHICHU: -
+=== HB-078
+DAPAN: A
+G1: Xác định dấu của hệ số bậc hai và tính hoành độ đỉnh của parabol.
+G2: Với $a=-1<0$, hàm số đồng biến trên khoảng $\left(-\infty;-\dfrac{b}{2a}\right)$.
+G3: Tính $x_I=-\dfrac{6}{2\cdot(-1)}$ và chọn khoảng nằm bên trái giá trị này.
+B: Vì $a=-1<0$, hàm số nghịch biến trên khoảng $(3;+\infty)$ chứ không đồng biến.
+KIEM B: -
+C: Bạn đã quên chia cho $2a$ khi tìm hoành độ đỉnh, nên lấy nhầm mốc $6$ thay vì $3$.
+KIEM C: -
+D: Khoảng này vừa dùng sai mốc hoành độ đỉnh vừa lấy nhầm chiều biến thiên.
+KIEM D: -
+GHICHU: -
+=== HB-079
+DAPAN: D
+G1: Cần tìm đúng hoành độ đỉnh và xét dấu hệ số $a=2>0$ để xác định chiều biến thiên.
+G2: Với $a>0$, hàm số nghịch biến trên $(-\infty;x_I)$ và đồng biến trên $(x_I;+\infty)$.
+G3: Tính $x_I=-\dfrac{4}{2\cdot 2}$ rồi đối chiếu chiều biến thiên trên hai khoảng hai bên đỉnh.
+A: Hoành độ đỉnh bằng $-1$ chứ không phải $-2$, đồng thời chiều biến thiên bị đảo ngược.
+KIEM A: -
+B: Chiều biến thiên đã đúng cho $a>0$, nhưng bạn quên chia cho $2a$ nên ra mốc $-2$.
+KIEM B: -
+C: Hoành độ đỉnh $-1$ đã đúng, nhưng với $a>0$ hàm số phải giảm trước rồi mới tăng.
+KIEM C: -
+GHICHU: -
+=== HB-080
+DAPAN: D
+G1: Muốn hàm số bậc hai nghịch biến trên $(-1;+\infty)$ thì hệ số $a$ phải âm và đỉnh nằm ở $x_I\le -1$.
+G2: Parabol dạng $y=a(x-x_0)^2+y_0$ có đỉnh $(x_0;y_0)$ và nghịch biến trên $(x_0;+\infty)$ khi $a<0$.
+G3: Kiểm tra dấu hệ số bậc hai và hoành độ đỉnh của từng hàm số đã cho.
+A: Hàm số này có $a=\sqrt{2}>0$ và đỉnh tại $x_I=0$, nên đồng biến trên $(0;+\infty)$.
+KIEM A: -
+B: Hàm số này có $a=-\sqrt{2}<0$ nhưng hoành độ đỉnh bằng $0$, nên đồng biến trên $(-1;0)$.
+KIEM B: -
+C: Hàm số này có đỉnh tại $x_I=-1$ nhưng hệ số $a=\sqrt{2}>0$, nên đồng biến trên $(-1;+\infty)$.
+KIEM C: -
+GHICHU: -
+=== HB-081
+DAPAN: D
+G1: Vì hệ số $a=2>0$, parabol quay bề lõm lên trên và đạt giá trị nhỏ nhất tại đỉnh.
+G2: Tính hoành độ đỉnh $x_I=-\dfrac{b}{2a}$ rồi thay vào hàm số để tìm tung độ đỉnh $y_I$.
+G3: Tính $x_I=-\dfrac{1}{2\cdot 2}=-\dfrac{1}{4}$, sau đó thay $x=-\dfrac{1}{4}$ vào $2x^2+x-3$.
+A: Giá trị $-3$ là tung độ giao điểm với trục tung tại $x=0$, chưa phải giá trị nhỏ nhất.
+KIEM A: -
+B: Giá trị này lớn hơn tung độ đỉnh, bạn có thể kiểm tra tại $x=-\dfrac{1}{4}$ để thấy $y$ nhỏ hơn.
+KIEM B: -
+C: Kết quả này xuất hiện nếu tính sai dấu số hạng bậc nhất thành $2\left(-\dfrac{1}{4}\right)^2+\dfrac{1}{4}-3$.
+KIEM C: 2*(-1/4)^2+1/4-3
+GHICHU: -
+=== HB-085
+DAPAN: D
+G1: Chú ý đề yêu cầu tìm khẳng định sai về tính đơn điệu của hàm số bậc hai.
+G2: Với $a=-1<0$ và $x_I=2$, hàm số đồng biến trên $(-\infty;2)$ và nghịch biến trên $(2;+\infty)$.
+G3: Kiểm tra xem từng khoảng nêu trong các phương án có nằm gọn trong miền đồng biến hoặc nghịch biến không.
+A: Khoảng $(-\infty;1)$ nằm trọn trong $(-\infty;2)$ nên khẳng định này đúng, mà đề hỏi câu sai.
+KIEM A: -
+B: Đây chính là hai khoảng đơn điệu lớn nhất của parabol, nên khẳng định này đúng.
+KIEM B: -
+C: Khoảng $(3;+\infty)$ nằm trọn trong $(2;+\infty)$ nên hàm nghịch biến là đúng, không phải câu sai.
+KIEM C: -
+GHICHU: -
+=== HB-086
+DAPAN: C
+G1: Tìm hoành độ đỉnh của parabol và chú ý hệ số bậc hai $a=1>0$.
+G2: Với $a>0$, hàm số bậc hai đồng biến trên khoảng $\left(-\dfrac{b}{2a};+\infty\right)$.
+G3: Tính $x_I=-\dfrac{-4}{2\cdot 1}$ rồi xác định khoảng nằm bên phải đỉnh.
+A: Hoành độ đỉnh bằng $2$ chứ không phải $-2$, bạn đã tính sai dấu của $x_I$.
+KIEM A: -
+B: Hàm số bậc hai đổi chiều tại đỉnh nên không thể đồng biến trên toàn bộ $\mathbb{R}$.
+KIEM B: -
+D: Vì $a=1>0$, trên khoảng $(-\infty;2)$ hàm số nghịch biến chứ không đồng biến.
+KIEM D: -
+GHICHU: -
+=== HB-087
+DAPAN: D
+G1: Thay giá trị $m=1$ vào công thức hàm số trước để được một hàm số bậc hai cụ thể.
+G2: Với $m=1$, hàm số trở thành $y=x^2-3x+2$ có $a=1>0$ và đồng biến trên $\left(-\dfrac{b}{2a};+\infty\right)$.
+G3: Tính hoành độ đỉnh của parabol $y=x^2-3x+2$ để tìm đầu mút của khoảng đồng biến.
+A: Vì $a=1>0$, khoảng bên trái đỉnh là khoảng nghịch biến chứ không phải đồng biến.
+KIEM A: -
+B: Giá trị $\dfrac{1}{4}$ không phải hoành độ đỉnh của parabol khi thay $m=1$.
+KIEM B: -
+C: Khoảng này vừa dùng sai mốc hoành độ đỉnh vừa lấy nhầm chiều nghịch biến.
+KIEM C: -
+GHICHU: -
+=== HB-088
+DAPAN: C
+G1: Hàm số có $a=1>0$ nên đồng biến trên khoảng $\left(-\dfrac{b'}{a};+\infty\right)$ kể từ hoành độ đỉnh trở đi.
+G2: Để hàm số đồng biến trên $(6;+\infty)$ thì khoảng này phải là tập con của $(x_I;+\infty)$, tức là $x_I\le 6$.
+G3: Tính hoành độ đỉnh $x_I=-(b+6)$ theo tham số $b$, rồi giải bất phương trình $-(b+6)\le 6$.
+A: Điều kiện $b\ge 0$ quá chặt, chẳng hạn với $b=-6$ thì $x_I=0$ nên hàm vẫn đồng biến trên $(6;+\infty)$.
+KIEM A: -
+B: Giá trị $b=-12$ chỉ ứng với trường hợp đỉnh trùng đúng điểm $6$, bỏ sót các giá trị $b>-12$.
+KIEM B: -
+D: Mốc $-9$ không khớp với điều kiện $-(b+6)\le 6$, bạn hãy giải lại bất phương trình tìm $b$.
+KIEM D: -
+GHICHU: -
+=== HB-106
+DAPAN: C
+G1: Căn bậc hai xác định khi biểu thức nằm dưới dấu căn không âm.
+G2: Lập và giải bất phương trình $x+5\ge 0$ để tìm tập xác định $D$.
+G3: Chuyển hạng tử $5$ sang vế phải để tìm điều kiện của $x$.
+A: Nửa khoảng này bỏ sót các giá trị từ $-5$ đến $0$ vốn vẫn làm cho $x+5\ge 0$.
+KIEM A: -
+B: Khi $x=-6$, biểu thức dưới căn bằng $-1<0$ nên hàm số không xác định trên toàn $\mathbb{R}$.
+KIEM B: -
+D: Khoảng này vừa sai dấu của đầu mút $-5$ vừa bỏ mất dấu ngoặc vuông tại đầu mút.
+KIEM D: -
+GHICHU: -
+=== HB-107
+DAPAN: B
+G1: Biểu thức này có dạng phân thức nên điều kiện xác định nằm ở mẫu số.
+G2: Phân thức xác định khi mẫu số $2x-1$ khác $0$.
+G3: Giải phương trình $2x-1=0$ rồi loại nghiệm tìm được khỏi tập số thực $\mathbb{R}$.
+A: Nửa khoảng này bỏ sót toàn bộ các số thực nhỏ hơn $2$ vốn vẫn làm mẫu khác $0$.
+KIEM A: -
+C: Khoảng này bỏ sót các số thực nhỏ hơn $\dfrac{1}{2}$ vẫn làm cho biểu thức xác định.
+KIEM C: -
+D: Tại $x=\dfrac{1}{2}$ mẫu số bằng $0$, nên hàm số không xác định trên toàn $\mathbb{R}$.
+KIEM D: -
+GHICHU: -
+=== HB-108
+DAPAN: A
+G1: Một điểm thuộc đồ thị hàm số khi tọa độ của nó làm thỏa mãn công thức hàm số.
+G2: Thay hoành độ $x_0$ của từng điểm vào $y=3x+2$ rồi đối chiếu với tung độ $y_0$.
+G3: Thử thay $x=0$ và $x=1$ vào hàm số để tìm tung độ tương ứng.
+B: Khi thay $x=1$ vào $y=3x+2$, tung độ phải bằng $5$ chứ không phải $0$.
+KIEM B: -
+C: Khi thay $x=3$ vào $y=3x+2$, tung độ phải bằng $11$ chứ không phải $2$.
+KIEM C: -
+D: Tại $x=0$, giá trị của hàm số là $2$ chứ không phải $3$.
+KIEM D: -
+GHICHU: -
+=== HB-109
+DAPAN: C
+G1: Hàm số phân thức xác định khi mẫu số nhận giá trị khác $0$.
+G2: Giải phương trình $x+1=0$ để tìm giá trị cần loại bỏ khỏi $\mathbb{R}$.
+G3: Chuyển vế tìm nghiệm của $x+1=0$ rồi viết tập xác định dưới dạng hiệu tập hợp.
+A: Khoảng này bỏ sót toàn bộ các số thực lớn hơn $-1$ vẫn làm mẫu khác $0$.
+KIEM A: -
+B: Tại $x=-1$ mẫu số bằng $0$, còn $x=1$ vẫn làm hàm số xác định bình thường.
+KIEM B: -
+D: Khoảng này bỏ sót các số thực nhỏ hơn $-1$ vốn vẫn làm cho phân thức có nghĩa.
+KIEM D: -
+GHICHU: -
+=== HB-110
+DAPAN: A
+G1: Cần tìm lần lượt hoành độ đỉnh và tung độ đỉnh của parabol đã cho.
+G2: Với $y=ax^2+bx+c$, hoành độ đỉnh là $x_I=-\dfrac{b}{2a}$ và tung độ đỉnh là $y_I=f(x_I)$.
+G3: Tính $x_I=-\dfrac{-8}{2\cdot 2}$, sau đó thay giá trị vừa tìm vào $2x^2-8x+5$.
+B: Hoành độ đỉnh bằng $2$ chứ không phải $-2$, bạn đã nhầm dấu trừ trong công thức.
+KIEM B: -
+C: Bạn đã quên chia cho $2a$ nên tính nhầm hoành độ đỉnh thành $4$.
+KIEM C: -
+D: Hoành độ đỉnh $2$ đã đúng, nhưng tung độ đỉnh phải bằng $-3$ chứ không phải $3$.
+KIEM D: -
+GHICHU: -
+=== HB-111
+DAPAN: B
+G1: Hệ số $a=-1<0$ cho biết đồ thị là parabol có bề lõm hướng xuống dưới.
+G2: Khi $a<0$, hàm số đồng biến trên khoảng $\left(-\infty;-\dfrac{b}{2a}\right)$.
+G3: Tính hoành độ đỉnh $x_I=-\dfrac{6}{2\cdot(-1)}$ và chọn khoảng nằm bên trái đỉnh.
+A: Với $a=-1<0$, trên khoảng $(3;+\infty)$ hàm số nghịch biến chứ không đồng biến.
+KIEM A: -
+C: Hoành độ đỉnh của parabol bằng $3$ chứ không phải $-3$, bạn đã tính sai dấu.
+KIEM C: -
+D: Khoảng này vừa dùng sai dấu hoành độ đỉnh vừa lấy nhầm chiều biến thiên.
+KIEM D: -
+GHICHU: -
+=== HB-112
+DAPAN: B
+G1: Công thức dạng chính tắc giúp đọc trực tiếp tọa độ đỉnh của parabol.
+G2: Parabol $y=a(x-x_0)^2+y_0$ có tọa độ đỉnh là $(x_0;y_0)$.
+G3: Chú ý đổi dấu số hạng đi với $x$ trong ngoặc để tìm đúng hoành độ đỉnh $-1$.
+A: Parabol này có đỉnh là $(1;4)$, bị ngược dấu hoành độ so với đề bài.
+KIEM A: -
+C: Hoành độ đỉnh $-1$ đã đúng, nhưng tung độ đỉnh của parabol này là $-4$ chứ không phải $4$.
+KIEM C: -
+D: Parabol này có tọa độ đỉnh là $(4;-1)$, bị đảo ngược vị trí hoành độ và tung độ.
+KIEM D: -
+GHICHU: -
+=== HB-113
+DAPAN: A
+G1: Vì hệ số $a=-2<0$, parabol quay bề lõm xuống dưới và đạt giá trị lớn nhất tại đỉnh.
+G2: Tính hoành độ đỉnh $x_I=-\dfrac{b}{2a}$ rồi thay vào hàm số để tìm tung độ đỉnh $y_I$.
+G3: Tính $x_I=-\dfrac{4}{2\cdot(-2)}$, sau đó thay giá trị này vào $-2x^2+4x+3$.
+B: Giá trị $3$ là tung độ giao điểm với trục tung tại $x=0$, chưa phải giá trị lớn nhất.
+KIEM B: -
+C: Giá trị $1$ là hoành độ đỉnh của parabol, chưa phải giá trị lớn nhất của hàm số.
+KIEM C: -4/(2*(-2))
+D: Giá trị $-5$ đạt được tại $x=-1$, nhỏ hơn giá trị tại đỉnh của parabol.
+KIEM D: -2*(-1)^2+4*(-1)+3
+GHICHU: -
+=== HB-114
+DAPAN: D
+G1: Kiểm tra lần lượt việc xác định các hệ số $a,b,c$ rồi đối chiếu công thức hoành độ đỉnh.
+G2: Hoành độ đỉnh của parabol $y=ax^2+bx+c$ được tính theo công thức $x_I=-\dfrac{b}{2a}$.
+G3: Thay $a=1$ và $b=-4$ vào công thức $x_I=-\dfrac{b}{2a}$ rồi so sánh với phép tính ở bước cuối.
+A: Hệ số đứng trước $x^2$ đúng là $1$, nên phép xác định này không sai.
+KIEM A: -
+B: Hệ số đứng trước $x$ đúng là $-4$, nên phép xác định này không sai.
+KIEM B: -
+C: Hệ số tự do đúng là $1$, nên phép xác định này không sai.
+KIEM C: -
+GHICHU: -
+=== HB-115
+DAPAN: A
+G1: Trục đối xứng của parabol là đường thẳng đứng đi qua đỉnh của nó.
+G2: Parabol $y=ax^2+bx+c$ có trục đối xứng là đường thẳng $x=-\dfrac{b}{2a}$.
+G3: Thay $a=1$ và $b=-4$ vào công thức $x=-\dfrac{b}{2a}$ để tìm phương trình đường thẳng.
+B: Trục đối xứng của parabol là đường thẳng đứng dạng $x=x_I$, không phải đường nằm ngang $y=2$.
+KIEM B: -
+C: Bạn đã quên chia cho $2a$ nên tính nhầm hoành độ đỉnh thành $4$.
+KIEM C: -
+D: Bạn đã quên dấu trừ phía trước phân thức trong công thức $x=-\dfrac{b}{2a}$.
+KIEM D: -
+GHICHU: -
+=== HB-116
+DAPAN: D
+G1: Xác định đúng hai hệ số $a$ và $b$ của hàm số bậc hai trước khi áp dụng công thức.
+G2: Hoành độ đỉnh của parabol $y=ax^2+bx+c$ là $x_I=-\dfrac{b}{2a}$.
+G3: Thay $a=2$ và $b=-4$ vào công thức $x_I=-\dfrac{b}{2a}$ để tính kết quả.
+A: Giá trị này có khi lấy nhầm $\dfrac{b}{a}$ mà quên cả dấu trừ lẫn hệ số $2$ ở mẫu.
+KIEM A: -4/2
+B: Giá trị này có khi quên chia cho $2a$ hoặc quên hệ số $2$ ở mẫu số.
+KIEM B: -(-4)/2
+C: Bạn đã tính đúng độ lớn nhưng quên dấu trừ phía trước $\dfrac{b}{2a}$.
+KIEM C: -4/(2*2)
+GHICHU: -
+=== HB-118
+DAPAN: D
+G1: Điểm thuộc parabol nghĩa là tọa độ của nó làm thỏa mãn phương trình hàm số.
+G2: Thay hoành độ $x_0$ của từng điểm vào $y=x^2-2x+4$ rồi so sánh với tung độ $y_0$.
+G3: Tính giá trị của hàm số tại $x=4$ và tại $x=-3$ để kiểm tra bốn điểm.
+A: Khi thay $x=4$ vào hàm số, tung độ nhận được bằng $12$ chứ không phải $2$.
+KIEM A: -
+B: Khi thay $x=-3$ vào hàm số, tung độ nhận được bằng $19$ chứ không phải $1$.
+KIEM B: -
+C: Tại $x=4$, giá trị của hàm số là $12$ chứ không phải $0$.
+KIEM C: -
+GHICHU: -
+=== HB-119
+DAPAN: B
+G1: Với $a>0$, đồ thị parabol hướng bề lõm lên trên nên đi xuống rồi mới đi lên.
+G2: Hàm số bậc hai có $a>0$ đồng biến trên khoảng $\left(-\dfrac{b}{2a};+\infty\right)$.
+G3: Chọn khoảng biến thiên của $x$ nằm bên phải hoành độ đỉnh $-\dfrac{b}{2a}$.
+A: Khi $a>0$, đây là khoảng nghịch biến nằm bên trái hoành độ đỉnh.
+KIEM A: -
+C: Khoảng đồng biến lấy theo hoành độ đỉnh $-\dfrac{b}{2a}$, không dùng tung độ đỉnh $-\dfrac{\Delta}{4a}$.
+KIEM C: -
+D: Sai cả chiều biến thiên lẫn việc dùng tung độ đỉnh thay cho hoành độ đỉnh.
+KIEM D: -
+GHICHU: -
+=== HB-120
+DAPAN: A
+G1: Với $a>0$, parabol quay bề lõm lên trên nên đồ thị đi xuống ở phía bên trái đỉnh.
+G2: Hàm số bậc hai có $a>0$ nghịch biến trên khoảng $\left(-\infty;-\dfrac{b}{2a}\right)$.
+G3: Chọn khoảng của biến $x$ nằm bên trái hoành độ đỉnh $-\dfrac{b}{2a}$.
+B: Khi $a>0$, đây là khoảng đồng biến nằm bên phải hoành độ đỉnh.
+KIEM B: -
+C: Khoảng biến thiên phải lấy theo hoành độ đỉnh $-\dfrac{b}{2a}$, không dùng tung độ đỉnh.
+KIEM C: -
+D: Giá trị $-\dfrac{\Delta}{4a}$ là tung độ đỉnh nên không dùng làm đầu mút cho biến $x$.
+KIEM D: -
+GHICHU: -
+=== HB-121
+DAPAN: D
+G1: Lưu ý đề bài yêu cầu chọn mệnh đề sai về sự tăng giảm của hàm số.
+G2: Với $a=-1<0$ và đỉnh $x_I=2$, hàm số tăng trên $(-\infty;2)$ và giảm trên $(2;+\infty)$.
+G3: So sánh các khoảng trong từng phương án với hai khoảng đơn điệu của hàm số.
+A: Khoảng $(-\infty;1)$ nằm trọn trong $(-\infty;2)$ nên hàm số tăng trên đó là mệnh đề đúng.
+KIEM A: -
+B: Đây chính là hai khoảng tăng giảm lớn nhất của hàm số, nên mệnh đề này đúng.
+KIEM B: -
+C: Khoảng $(3;+\infty)$ nằm trọn trong $(2;+\infty)$ nên hàm số giảm trên đó là mệnh đề đúng.
+KIEM C: -
+GHICHU: -
+=== HB-122
+DAPAN: C
+G1: Xác định dấu của hệ số bậc hai $a=1>0$ và tìm hoành độ đỉnh của parabol.
+G2: Với $a>0$, hàm số đồng biến trên khoảng $\left(-\dfrac{b}{2a};+\infty\right)$.
+G3: Tính $x_I=-\dfrac{-4}{2\cdot 1}$ rồi viết khoảng nằm bên phải hoành độ đỉnh.
+A: Hoành độ đỉnh của parabol là $2$ chứ không phải $-2$, bạn đã tính sai dấu.
+KIEM A: -
+B: Hàm số bậc hai đổi chiều biến thiên tại đỉnh nên không đồng biến trên toàn $\mathbb{R}$.
+KIEM B: -
+D: Với $a=1>0$, trên khoảng $(-\infty;2)$ hàm số nghịch biến chứ không đồng biến.
+KIEM D: -
+GHICHU: -
+=== HB-123
+DAPAN: D
+G1: Tìm hoành độ đỉnh của parabol và chú ý hệ số $a=-1<0$.
+G2: Với $a<0$, hàm số đồng biến trên $(-\infty;x_I)$ và nghịch biến trên $(x_I;+\infty)$.
+G3: Tính $x_I=-\dfrac{4}{2\cdot(-1)}$ rồi đối chiếu chiều biến thiên trên hai khoảng hai bên đỉnh.
+A: Hàm số bậc hai không đơn điệu trên toàn trục số vì đổi chiều tại đỉnh.
+KIEM A: -
+B: Với $x<2$ hàm số đồng biến, nên không nghịch biến trên toàn bộ $\mathbb{R}$.
+KIEM B: -
+C: Vì $a=-1<0$, trên khoảng bên phải đỉnh $(2;+\infty)$ hàm số phải nghịch biến.
+KIEM C: -
+GHICHU: -
+=== HB-124
+DAPAN: A
+G1: Đề hỏi công thức tổng quát xác định tọa độ đỉnh của đồ thị hàm số bậc hai.
+G2: Parabol $y=ax^2+bx+c$ có hoành độ đỉnh $x_I=-\dfrac{b}{2a}$ và tung độ đỉnh $y_I=-\dfrac{\Delta}{4a}$.
+G3: Đối chiếu dấu trừ và hệ số ở mẫu của cả hai tọa độ trong công thức.
+B: Hoành độ đỉnh phải chia cho $2a$, công thức này thiếu hệ số $2$ ở mẫu số.
+KIEM B: -
+C: Cả hoành độ đỉnh và tung độ đỉnh đều bị thiếu dấu trừ phía trước phân thức.
+KIEM C: -
+D: Hoành độ đỉnh đã đúng, nhưng tung độ đỉnh phải mang dấu trừ phía trước $\dfrac{\Delta}{4a}$.
+KIEM D: -
+GHICHU: -
+=== HB-125
+DAPAN: B
+G1: Xác định các hệ số $a,b,c$ rồi tính lần lượt hoành độ đỉnh và tung độ đỉnh.
+G2: Hoành độ đỉnh là $x_I=-\dfrac{b}{2a}$ và tung độ đỉnh là $y_I=f(x_I)$.
+G3: Tính $x_I=-\dfrac{-2}{2\cdot 3}$, rồi thay giá trị tìm được vào $3x^2-2x+1$.
+A: Điểm $(0;1)$ là giao điểm với trục tung tại $x=0$, không phải đỉnh của parabol.
+KIEM A: -
+C: Tung độ đỉnh đã đúng, nhưng hoành độ đỉnh bị ngược dấu do quên dấu trừ trong $-\dfrac{b}{2a}$.
+KIEM C: -
+D: Hoành độ đỉnh đã đúng, nhưng tung độ đỉnh bị tính sai dấu.
+KIEM D: -
+GHICHU: -
+=== HB-126
+DAPAN: A
+G1: Trục đối xứng của parabol là đường thẳng đứng đi qua đỉnh của nó.
+G2: Parabol $y=ax^2+bx+c$ có trục đối xứng là $x=-\dfrac{b}{2a}$.
+G3: Đối chiếu đúng các hệ số $a,b$ và dấu trừ trong công thức hoành độ đỉnh.
+B: Trục đối xứng phụ thuộc vào hệ số $b$ của số hạng bậc nhất, không dùng hệ số tự do $c$.
+KIEM B: -
+C: Biểu thức $-\dfrac{\Delta}{4a}$ là tung độ đỉnh, không phải hoành độ xác định trục đối xứng.
+KIEM C: -
+D: Công thức này thiếu dấu trừ phía trước phân thức $\dfrac{b}{2a}$.
+KIEM D: -
+GHICHU: -
+=== HB-127
+DAPAN: B
+G1: Tọa độ đỉnh $(-1;-5)$ cung cấp hai phương trình liên hệ giữa $a$ và $b$.
+G2: Hoành độ đỉnh cho $-\dfrac{4}{2a}=-1$, còn đỉnh thuộc parabol nên thay $(-1;-5)$ vào phương trình.
+G3: Tìm $a$ từ phương trình hoành độ đỉnh trước, sau đó thay $a$ và tọa độ đỉnh vào để tìm $b$.
+A: Nếu $b=-2$ thì tại $x=-1$ giá trị của hàm số là $3\cdot(-1)^2+4\cdot(-1)-(-2)=1$ thay vì $-5$.
+KIEM A: -
+C: Với $a=2$, hoành độ đỉnh của parabol là $-\dfrac{4}{2\cdot 2}=-1$ đúng nhưng $b=3$ làm $y(-1)=-5$ sai.
+KIEM C: -
+D: Giá trị $a=2$ làm hoành độ đỉnh bằng $-1$, nhưng $b=-3$ cho tung độ đỉnh bằng $1$ thay vì $-5$.
+KIEM D: -
+GHICHU: -
+=== HB-128
+DAPAN: C
+G1: Đề bài yêu cầu tính tổng $a+b+c$, biểu thức này chính là giá trị của hàm số tại điểm nào?
+G2: Vì đỉnh $(1;2)$ thuộc parabol nên tung độ của đỉnh bằng giá trị $f(1)=a+b+c$.
+G3: Thay $x=1$ vào $y=ax^2+bx+c$ và đối chiếu với tung độ của đỉnh $(1;2)$.
+A: Giá trị $3$ không khớp với tung độ tại $x=1$ của đỉnh $(1;2)$ đã cho trong đề.
+KIEM A: -
+B: Nếu $a+b+c=\dfrac{3}{2}$ thì điểm $\left(1;\dfrac{3}{2}\right)$ thuộc đồ thị, mâu thuẫn với đỉnh $(1;2)$.
+KIEM B: -
+D: Giá trị $\dfrac{1}{2}$ là hệ số $b$ hoặc $c$ khi giải hệ, chưa phải tổng $a+b+c$.
+KIEM D: -
+GHICHU: -
+=== HB-129
+DAPAN: D
+G1: Biết tọa độ đỉnh giúp ta viết ngay phương trình parabol dưới dạng chính tắc chỉ còn một ẩn $a$.
+G2: Parabol đỉnh $\left(\dfrac{3}{2};\dfrac{1}{4}\right)$ có dạng $y=a\left(x-\dfrac{3}{2}\right)^2+\dfrac{1}{4}$.
+G3: Thay tọa độ điểm $(2;0)$ vào dạng chính tắc để tìm $a$, sau đó khai triển rút gọn.
+A: Nếu thay $x=2$ vào công thức này thì $y=4$ chứ không bằng $0$ như điểm đã cho.
+KIEM A: -
+B: Hoành độ đỉnh của parabol này bằng $-\dfrac{3}{2}$, bị ngược dấu so với đề bài.
+KIEM B: -
+C: Parabol này có bề lõm hướng lên với đỉnh $\left(\dfrac{3}{2};-\dfrac{1}{4}\right)$, không khớp đỉnh đề cho.
+KIEM C: -
+GHICHU: -
+=== HB-130
+DAPAN: B
+G1: Ba điểm đã cho đều thuộc parabol, trong đó điểm $(0;-1)$ giúp tìm ngay hệ số tự do $c$.
+G2: Thay tọa độ từng điểm vào $y=ax^2+bx+c$ để lập hệ ba phương trình bậc nhất theo $a,b,c$.
+G3: Tìm $c$ từ điểm $(0;-1)$, rồi thay hai điểm còn lại để lập hệ phương trình tìm $a$ và $b$.
+A: Tại $x=0$ phương trình này cho $y=1$, không đi qua điểm $(0;-1)$.
+KIEM A: -
+C: Khi thay $x=1$ vào công thức này thì $y=1$, lệch so với điểm $(1;-1)$.
+KIEM C: -
+D: Phương trình này có $c=1$, không thỏa mãn tọa độ của điểm $(0;-1)$.
+KIEM D: -
+GHICHU: -
+=== HB-131
+DAPAN: D
+G1: Đường thẳng trục đối xứng và điểm đi qua cho ta hai phương trình bậc nhất ẩn $a,b$.
+G2: Trục đối xứng $x=\dfrac{1}{3}$ cho $-\dfrac{b}{2a}=\dfrac{1}{3}$, còn điểm $(1;3)$ cho $a+b+4=3$.
+G3: Biểu diễn $b$ theo $a$ từ phương trình trục đối xứng rồi thế vào phương trình $a+b=-1$.
+A: Giá trị này lệch so với nghiệm của hệ phương trình xác định hai hệ số $a$ và $b$.
+KIEM A: -
+B: Giá trị $1$ là hệ số $b$ tìm được, chưa phải giá trị của biểu thức $a+2b$.
+KIEM B: -
+C: Nếu $a+2b=\dfrac{1}{2}$ thì kết hợp với $a+b=-1$ sẽ cho $b=\dfrac{3}{2}$ và $a=-\dfrac{5}{2}$, sai trục đối xứng.
+KIEM C: -
+GHICHU: -
+=== HB-132
+DAPAN: D
+G1: Dựa vào tọa độ đỉnh $(1;-3)$ để thiết lập dạng chính tắc của parabol.
+G2: Parabol đỉnh $(1;-3)$ có phương trình $y=a(x-1)^2-3$.
+G3: Thay tọa độ điểm $(0;-1)$ vào phương trình trên để tìm $a$ rồi khai triển.
+A: Hoành độ đỉnh của parabol này bằng $\dfrac{1}{2}$, không khớp với điểm $(1;-3)$.
+KIEM A: -
+B: Hoành độ đỉnh của parabol này bằng $-1$, bị ngược dấu so với tọa độ đỉnh đề cho.
+KIEM B: -
+C: Nếu thay $x=1$ vào công thức này thì tung độ nhận được là $-2$ chứ không phải $-3$.
+KIEM C: -
+GHICHU: -
+=== HB-133
+DAPAN: A
+G1: Cần tìm hai hệ số $a$ và $c$ của parabol trước khi kiểm tra xem điểm nào thuộc đồ thị.
+G2: Trục đối xứng $x=1$ cho $-\dfrac{-2}{2a}=1$, còn điểm $(2;0)$ cho $4a-4+c=0$.
+G3: Tìm $a$ và $c$ để viết phương trình đầy đủ của parabol, sau đó thay hoành độ từng điểm để thử.
+B: Khi thay $x=1$ vào $y=x^2-2x$, tung độ nhận được bằng $-1$ chứ không phải $1$.
+KIEM B: -
+C: Khi thay $x=-2$ vào $y=x^2-2x$, tung độ nhận được bằng $8$ chứ không phải $5$.
+KIEM C: -
+D: Tại $x=0$, giá trị của hàm số là $0$ chứ không phải $3$.
+KIEM D: -
+GHICHU: -
+=== HB-134
+DAPAN: B
+G1: Xác định dấu của hệ số bậc hai $a=-2<0$ và tìm tọa độ đỉnh của parabol.
+G2: Với $a<0$, hàm số đồng biến đến đỉnh $\left(-\dfrac{b}{2a};y_I\right)$ rồi nghịch biến sau đỉnh.
+G3: Tính hoành độ đỉnh $x_I=-\dfrac{4}{2\cdot(-2)}$ và thay vào hàm số để tìm tung độ đỉnh.
+A: Vì $a=-2<0$, đồ thị phải hướng bề lõm xuống dưới nên tăng trước rồi mới giảm.
+KIEM A: -
+C: Hoành độ đỉnh của parabol bằng $1$ chứ không phải $2$, bạn đã quên chia cho $2$ ở mẫu.
+KIEM C: -
+D: Chiều biến thiên bị ngược so với dấu của hệ số $a=-2<0$.
+KIEM D: -
+GHICHU: -
+=== HB-136
+DAPAN: B
+G1: Hướng bề lõm của parabol phụ thuộc hoàn toàn vào dấu của hệ số $a$ đứng trước $x^2$.
+G2: Parabol $y=ax^2+bx+c$ có bề lõm quay xuống dưới khi và chỉ khi $a<0$.
+G3: Xác định điều kiện về dấu của $a$ ứng với đồ thị mở xuống.
+A: Khi $a>0$, đồ thị parabol có bề lõm hướng lên trên chứ không mở xuống.
+KIEM A: -
+C: Với $a=1>0$, bề lõm của parabol quay lên trên.
+KIEM C: -
+D: Với $a=2>0$, bề lõm của parabol quay lên trên.
+KIEM D: -
+GHICHU: -
+=== HB-137
+DAPAN: C
+G1: Ba đặc điểm hình học của đồ thị tương ứng với dấu của từng hệ số $a,c$ và tích $ab$.
+G2: Parabol mở xuống thì $a<0$, cắt trục tung phía trên $O$ thì $c>0$, đỉnh bên phải trục tung thì $-\dfrac{b}{2a}>0$.
+G3: Từ $a<0$ và $-\dfrac{b}{2a}>0$, suy ra dấu của $b$.
+A: Giao điểm với trục tung nằm phía trên gốc tọa độ nên tung độ giao điểm $c$ phải dương.
+KIEM A: -
+B: Sai cả dấu của $b$ và dấu của $c$ so với vị trí đỉnh và giao điểm trục tung.
+KIEM B: -
+D: Nếu $a<0$ và $b<0$ thì hoành độ đỉnh $-\dfrac{b}{2a}$ âm, tức là đỉnh nằm bên trái trục tung.
+KIEM D: -
+GHICHU: -
+=== HB-140
+DAPAN: A
+G1: Xét lần lượt dấu của $a$ theo bề lõm, dấu của $c$ theo giao điểm trục tung và dấu của $b$ theo vị trí đỉnh.
+G2: Mở lên cho $a>0$, cắt trục tung ở vùng $y<0$ cho $c<0$, đỉnh bên phải trục tung cho $-\dfrac{b}{2a}>0$.
+G3: Kết hợp $a>0$ với bất phương trình $-\dfrac{b}{2a}>0$ để xác định dấu của $b$.
+B: Giao điểm với trục tung nằm ở vùng $y<0$ nên hệ số tự do $c$ phải mang dấu âm.
+KIEM B: -
+C: Sai cả dấu của $b$ và dấu của $c$ so với các giả thiết hình học của đồ thị.
+KIEM C: -
+D: Đồ thị parabol mở lên trên thì hệ số bậc hai $a$ phải dương.
+KIEM D: -
+GHICHU: -
+=== HB-141
+DAPAN: A
+G1: Vì hệ số $a=1>0$, parabol quay bề lõm lên trên và đạt giá trị nhỏ nhất tại đỉnh.
+G2: Tính hoành độ đỉnh $x_I=-\dfrac{b}{2a}$ rồi thay vào hàm số để tìm tung độ đỉnh $y_I$.
+G3: Tính $x_I=-\dfrac{-4}{2\cdot 1}$, sau đó thay $x_I$ vào công thức $y=x^2-4x+1$.
+B: Giá trị $1$ là tung độ giao điểm với trục tung tại $x=0$, chưa phải giá trị nhỏ nhất.
+KIEM B: -
+C: Giá trị $3$ không phải giá trị nhỏ nhất vì tại $x=2$ hàm số nhận giá trị nhỏ hơn nhiều.
+KIEM C: -
+D: Kết quả này xuất hiện nếu thay nhầm hoành độ đỉnh thành $x=-2$ vào hàm số.
+KIEM D: (-2)^2-4*(-2)+1
+GHICHU: -
+=== HB-142
+DAPAN: A
+G1: Hệ số bậc hai $a=-3<0$ cho biết hàm số có giá trị lớn nhất chứ không có giá trị nhỏ nhất.
+G2: Parabol có $a<0$ đạt giá trị lớn nhất tại đỉnh với tung độ $y_I=-\dfrac{\Delta}{4a}$.
+G3: Tính biệt thức $\Delta=1^2-4\cdot(-3)\cdot 2$ rồi thay vào công thức $y_I=-\dfrac{\Delta}{4a}$.
+B: Vì $a=-3<0$, bề lõm parabol quay xuống dưới nên hàm số đạt giá trị lớn nhất, không phải nhỏ nhất.
+KIEM B: -
+C: Mẫu số của tung độ đỉnh phải là $4a=-12$, bạn đã quên nhân $4$ với hệ số $a$.
+KIEM C: -(1^2-4*(-3)*2)/(-3)
+D: Sai cả loại cực trị lẫn mẫu số trong công thức tung độ đỉnh $-\dfrac{\Delta}{4a}$.
+KIEM D: -
+GHICHU: -
+=== HB-143
+DAPAN: B
+G1: Cần kiểm tra xem hoành độ đỉnh của parabol có nằm trong đoạn $[1;3]$ hay không.
+G2: Tính $x_I=-\dfrac{b}{2a}$, rồi lập bảng biến thiên của hàm số trên đoạn $[1;3]$.
+G3: So sánh $x_I=\dfrac{1}{3}$ với đoạn $[1;3]$ để biết hàm số đồng biến hay nghịch biến trên đoạn này.
+A: Giá trị $\dfrac{4}{3}$ là giá trị lớn nhất trên toàn $\mathbb{R}$, đạt tại $x=\dfrac{1}{3}$ nằm ngoài đoạn $[1;3]$.
+KIEM A: -
+C: Giá trị $\dfrac{1}{3}$ là hoành độ đỉnh trên $\mathbb{R}$, không phải giá trị lớn nhất trên đoạn $[1;3]$.
+KIEM C: -2/(2*(-3))
+D: Giá trị $-20$ đạt được tại $x=3$, đây là giá trị nhỏ nhất của hàm số trên đoạn $[1;3]$.
+KIEM D: -3*3^2+2*3+1
+GHICHU: -
+=== HB-144
+DAPAN: C
+G1: Tìm hoành độ đỉnh của parabol và kiểm tra xem điểm này có thuộc đoạn $[-1;4]$ không.
+G2: Với $a=1>0$ và $x_I=2\in[-1;4]$, giá trị nhỏ nhất là $f(2)$, còn giá trị lớn nhất nằm ở một trong hai đầu mút.
+G3: Tính ba giá trị $f(-1)$, $f(2)$ và $f(4)$ để xác định số lớn nhất và số nhỏ nhất rồi cộng lại.
+A: Giá trị $-1$ chính là giá trị nhỏ nhất $f(2)$ của hàm số, bạn quên cộng thêm giá trị lớn nhất.
+KIEM A: 2^2-4*2+3
+B: Kết quả này có khi tính nhầm giá trị lớn nhất tại đầu mút $x=4$ thay vì $x=-1$.
+KIEM B: (4^2-4*4+3)+(2^2-4*2+3)
+D: Giá trị $8$ chính là giá trị lớn nhất $f(-1)$ của hàm số, bạn quên cộng với giá trị nhỏ nhất.
+KIEM D: (-1)^2-4*(-1)+3
+GHICHU: -
+=== HB-145
+DAPAN: D
+G1: Chú ý lãi suất $x\%$ mỗi tháng nghĩa là tỉ lệ lãi bằng $\dfrac{x}{100}$ và lãi được nhập vào gốc sau tháng đầu.
+G2: Sau $2$ tháng gửi tiết kiệm lãi kép, tổng số tiền nhận được là $T=50\left(1+\dfrac{x}{100}\right)^2$.
+G3: Khai triển hằng đẳng thức $\left(1+\dfrac{x}{100}\right)^2$ rồi nhân phân phối với $50$.
+A: Số hạng bậc hai bị gấp mười lần do chia nhầm $x^2$ cho $1000$ thay vì $10\,000$.
+KIEM A: -
+B: Số hạng bậc nhất bị giảm một nửa do quên nhân đôi tích $2\cdot\dfrac{x}{100}$ khi khai triển bình phương.
+KIEM B: -
+C: Sai cả hệ số của $x^2$ lẫn hệ số của $x$ khi nhân $50$ vào bình phương của tổng.
+KIEM C: -
+GHICHU: -
+=== HB-146
+DAPAN: A
+G1: Tổng chiều dài hàng rào chính là chu vi của mảnh đất hình chữ nhật.
+G2: Nửa chu vi bằng $150\text{ m}$, nên diện tích theo một cạnh $x$ là $S(x)=x(150-x)=-x^2+150x$.
+G3: Tìm hoành độ đỉnh $x_I=-\dfrac{150}{2\cdot(-1)}$ của parabol rồi tính diện tích lớn nhất tại đó.
+B: Đơn vị của diện tích phải là $\text{m}^2$, phương án này ghi sai đơn vị đo độ dài $\text{m}$.
+KIEM B: -
+C: Giá trị này nhỏ hơn bình phương của một nửa nửa chu vi, tức là nhỏ hơn $75^2$.
+KIEM C: -
+D: Diện tích hình chữ nhật có chu vi $300\text{ m}$ không thể vượt quá diện tích hình vuông cạnh $75\text{ m}$.
+KIEM D: -
+GHICHU: -
+=== HB-147
+DAPAN: A
+G1: Tiền lãi mỗi đôi giày là hiệu giữa giá bán $x$ và giá nhập $40$, nhân với số đôi bán được sẽ ra tổng lãi.
+G2: Hàm lợi nhuận là $L(x)=(x-40)(120-x)=-x^2+160x-4\,800$.
+G3: Tìm hoành độ đỉnh $x_I=-\dfrac{b}{2a}$ của parabol lợi nhuận để xác định giá bán tối ưu.
+B: Giá trị $160$ bị thiếu phép chia cho $2$ ở mẫu số trong công thức hoành độ đỉnh $-\dfrac{b}{2a}$.
+KIEM B: -160/(-1)
+C: Nếu bán với giá $40$ USD bằng đúng giá nhập thì cửa hàng hòa vốn, lợi nhuận bằng $0$.
+KIEM C: -
+D: Nếu bán giá $240$ USD thì số đôi bán được là $120-240=-120$, vô lí về mặt thực tế.
+KIEM D: -
+GHICHU: -
+=== HB-149
+DAPAN: A
+G1: So sánh phương trình đã cho với dạng chính tắc của parabol để tìm tham số tiêu $p$.
+G2: Parabol $y^2=2px$ có tiêu điểm $F\left(\dfrac{p}{2};0\right)$ và đường chuẩn $\Delta:x=-\dfrac{p}{2}$.
+G3: Từ $2p=12$, tính giá trị của $p$ rồi suy ra $\dfrac{p}{2}$ cho tiêu điểm và đường chuẩn.
+B: Bạn đã lấy nhầm $p=6$ thay vì $\dfrac{p}{2}=3$ cho tọa độ tiêu điểm và đường chuẩn.
+KIEM B: -
+C: Tiêu điểm đã đúng, nhưng đường chuẩn nằm ở phía đối diện nên phải là $x=-3$.
+KIEM C: -
+D: Tọa độ tiêu điểm và phương trình đường chuẩn phải đối xứng nhau qua gốc tọa độ với cùng trị tuyệt đối.
+KIEM D: -
+GHICHU: -
+=== HB-150
+DAPAN: B
+G1: Từ tọa độ tiêu điểm $F(2;0)$ và đường chuẩn $x=-2$, ta xác định được ngay giá trị $\dfrac{p}{2}$.
+G2: Parabol chính tắc có tiêu điểm $F\left(\dfrac{p}{2};0\right)$ mang phương trình $y^2=2px$.
+G3: Tìm $p$ từ $\dfrac{p}{2}=2$, sau đó thay $p$ vào công thức $y^2=2px$.
+A: Phương trình này ứng với $2p=4$ nên tiêu điểm là $(1;0)$, không khớp với đề bài.
+KIEM A: -
+C: Phương trình này cho $\dfrac{p}{2}=\dfrac{1}{2}$, không khớp với tiêu điểm $F(2;0)$.
+KIEM C: -
+D: Tiêu điểm nằm trên trục hoành nên biến bậc hai trong phương trình chính tắc phải là $y^2$.
+KIEM D: -
+GHICHU: -
+=== HB-151
+DAPAN: C
+G1: Điểm thuộc parabol thì tọa độ của nó thỏa mãn phương trình parabol đã cho.
+G2: Thay tung độ $y=-6$ vào phương trình $y^2=4x$ để tìm hoành độ $x$.
+G3: Tính $(-6)^2$ rồi chia cho $4$ để tìm giá trị của $x$.
+A: Nếu $x=6$ thì $y^2=24$, không khớp với giá trị $(-6)^2=36$.
+KIEM A: -
+B: Nếu $x=8$ thì $y^2=32$, không bằng $(-6)^2=36$.
+KIEM B: -
+D: Nếu $x=12$ thì $y^2=48$, lớn hơn $(-6)^2=36$.
+KIEM D: -
+GHICHU: -
+=== HB-153
+DAPAN: D
+G1: Lợi nhuận mỗi đôi giày là $x-30$, nhân với số đôi bán được sẽ ra hàm lợi nhuận.
+G2: Lợi nhuận theo giá bán là $L(x)=(x-30)(90-x)=-x^2+120x-2\,700$.
+G3: Tìm hoành độ đỉnh $x_I=-\dfrac{b}{2a}$ của parabol $L(x)$ để xác định giá bán.
+A: Nếu bán $120$ USD thì $90-x=-30$, số đôi bán được bị âm.
+KIEM A: -
+B: Nếu bán $90$ USD thì số đôi bán được bằng $0$, lợi nhuận bằng $0$.
+KIEM B: -
+C: Nếu bán $30$ USD bằng giá nhập thì lợi nhuận bằng $0$.
+KIEM C: -
+GHICHU: -
+=== HB-154
+DAPAN: B
+G1: Cần tìm lần lượt hoành độ đỉnh và tung độ đỉnh của parabol đã cho.
+G2: Với $y=ax^2+bx+c$, hoành độ đỉnh là $x_I=-\dfrac{b}{2a}$ và tung độ đỉnh là $y_I=f(x_I)$.
+G3: Tính $x_I=-\dfrac{-2}{2\cdot 1}$, rồi thay giá trị đó vào $x^2-2x-2$.
+A: Hoành độ đỉnh của parabol bằng $1$ chứ không phải $2$, tung độ cũng sai.
+KIEM A: -
+C: Hoành độ đỉnh $1$ đã đúng, nhưng tung độ đỉnh phải là $-3$ chứ không phải $-2$.
+KIEM C: -
+D: Điểm $(0;-2)$ là giao điểm với trục tung, không phải đỉnh của parabol.
+KIEM D: -
+GHICHU: -
+=== HB-155
+DAPAN: D
+G1: Tam thức bậc hai là đa thức có bậc mấy theo biến $x$?
+G2: Biểu thức $ax^2+bx+c$ với $a\ne 0$ là tam thức bậc hai.
+G3: Kiểm tra bậc cao nhất của $x$ ở từng biểu thức đã cho.
+A: Biểu thức này có bậc $3$, không phải tam thức bậc hai.
+KIEM A: -
+B: Biểu thức này có bậc $4$, không phải tam thức bậc hai.
+KIEM B: -
+C: Biểu thức này có bậc $1$, không phải tam thức bậc hai.
+KIEM C: -
+GHICHU: -
+=== HB-156
+DAPAN: C
+G1: Trục đối xứng của parabol là đường thẳng đứng đi qua đỉnh.
+G2: Đồ thị $y=ax^2+bx+c$ có trục đối xứng là đường thẳng $x=-\dfrac{b}{2a}$.
+G3: Đối chiếu đúng biến của đường thẳng và dấu trừ trong công thức.
+A: Đây là đường nằm ngang chứa tung độ đỉnh, không phải trục đối xứng.
+KIEM A: -
+B: Công thức này thiếu dấu trừ phía trước phân thức $\dfrac{b}{2a}$.
+KIEM B: -
+D: Mẫu số của công thức trục đối xứng phải là $2a$, không phải $a$.
+KIEM D: -
+GHICHU: -
+=== HB-157
+DAPAN: B
+G1: Tìm hai nghiệm của tam thức bậc hai rồi xét dấu theo hệ số $a=1>0$.
+G2: Tam thức $a(x-x_1)(x-x_2)$ với $a>0$ âm trong khoảng hai nghiệm $(x_1;x_2)$.
+G3: Giải phương trình $x^2-6x+8=0$ để tìm hai nghiệm rồi chọn khoảng giữa.
+A: Trên hai khoảng này, tam thức nhận giá trị dương vì cùng dấu với $a=1$.
+KIEM A: -
+C: Hai số $-4$ và $-2$ không phải nghiệm của phương trình $x^2-6x+8=0$.
+KIEM C: -
+D: Khoảng này dùng sai cặp nghiệm, thử tại $x=-3$ cho giá trị $35>0$.
+KIEM D: -
+GHICHU: -
+=== HB-158
+DAPAN: B
+G1: Tính biệt thức $\Delta$ của tam thức bậc hai để biết đồ thị có cắt trục hoành không.
+G2: Với $a=1>0$ và $\Delta=b^2-4ac<0$, tam thức luôn dương với mọi $x$.
+G3: Tính $\Delta=2^2-4\cdot 1\cdot 3$ rồi so sánh với $0$.
+A: Vì $a>0$ và $\Delta<0$, tam thức không bao giờ nhận giá trị nhỏ hơn hoặc bằng $0$.
+KIEM A: -
+C: Tại $x=-1$, giá trị của tam thức là $2>0$ nên không thỏa mãn bất phương trình.
+KIEM C: -
+D: Đoạn này không phải tập nghiệm vì tam thức luôn lớn hơn $0$ trên toàn $\mathbb{R}$.
+KIEM D: -
+GHICHU: -
+=== HB-159
+DAPAN: C
+G1: Tam thức bậc hai luôn âm với mọi $x$ khi nào?
+G2: Điều kiện cần và đủ là $a<0$ và $\Delta=b^2-4ac<0$.
+G3: Tính $\Delta$ của từng tam thức có hệ số bậc hai âm để kiểm tra dấu.
+A: Hệ số bậc hai bằng $1>0$ nên tam thức không thể luôn âm.
+KIEM A: -
+B: Tam thức này có $\Delta=0$, nên bằng $0$ tại $x=2$ chứ không luôn âm.
+KIEM B: -
+D: Tam thức này có $\Delta=3^2-4\cdot(-2)\cdot 1=17>0$, nên đổi dấu theo $x$.
+KIEM D: -
+GHICHU: -
+=== HB-160
+DAPAN: C
+G1: Bất phương trình chứa phân thức nên cần chú ý điều kiện mẫu số khác $0$.
+G2: Lập bảng xét dấu tử $x-3$ và mẫu $x+1$, nhớ loại nghiệm của mẫu.
+G3: Tìm hai mốc $-1$ và $3$, xác định dấu phân thức trên ba khoảng rồi lấy đầu mút hợp lệ.
+A: Trên khoảng $(-1;3)$, tử âm và mẫu dương nên phân thức âm, không thỏa mãn.
+KIEM A: -
+B: Tại $x=-1$ mẫu bằng $0$, đồng thời trên $(-1;3)$ phân thức mang dấu âm.
+KIEM B: -
+D: Tại $x=-1$ mẫu số bằng $0$ nên không thể lấy ngoặc vuông ở đầu mút $-1$.
+KIEM D: -
+GHICHU: -
+=== HB-161
+DAPAN: A
+G1: Kiểm tra lần lượt dấu và giá trị của tích $(x-1)(x-3)$ tại từng bước.
+G2: Thay giá trị $x$ vào $(x-1)(x-3)$ rồi so sánh với kết quả ở từng bước.
+G3: Tính $f(2)=(2-1)(2-3)$ để kiểm tra khẳng định ở Bước 1.
+B: Thay $x=1$ vào tích cho $0\cdot(-2)=0$, nên Bước 2 đúng.
+KIEM B: -
+C: Thay $x=3$ vào tích cho $2\cdot 0=0$, nên Bước 3 đúng.
+KIEM C: -
+D: Thay $x=4$ vào tích cho $3\cdot 1=3$, nên Bước 4 đúng.
+KIEM D: -
+GHICHU: -
+=== HB-162
+DAPAN: D
+G1: Thay trực tiếp từng giá trị $x$ vào $x^2-5x+4$ để xem giá trị nào âm.
+G2: Số $x_0$ là nghiệm của bất phương trình khi $x_0^2-5x_0+4<0$.
+G3: Tính $f(1)$, $f(0)$, $f(5)$ và $f(2)$ rồi chọn giá trị âm.
+A: Tại $x=1$, giá trị của tam thức bằng $0$, không nhỏ hơn $0$.
+KIEM A: -
+B: Tại $x=0$, giá trị của tam thức bằng $4>0$, không thỏa mãn bất phương trình.
+KIEM B: -
+C: Tại $x=5$, giá trị của tam thức bằng $4>0$, không thỏa mãn bất phương trình.
+KIEM C: -
+GHICHU: -
+=== HB-163
+DAPAN: B
+G1: Phân tích $25-x^2$ thành tích hoặc tìm hai nghiệm của phương trình $25-x^2=0$.
+G2: Với $a=-1<0$, tam thức dương trong khoảng hai nghiệm $(-5;5)$.
+G3: Giải $25-x^2>0$ bằng cách đưa về $(5-x)(5+x)>0$.
+A: Bất phương trình dùng dấu $>$, nên hai đầu mút $-5$ và $5$ không thuộc tập nghiệm.
+KIEM A: -
+C: Hai mốc $\pm\dfrac{1}{5}$ không phải nghiệm của phương trình $25-x^2=0$.
+KIEM C: -
+D: Trên hai khoảng này, $25-x^2$ nhận giá trị âm chứ không dương.
+KIEM D: -
+GHICHU: -
+=== HB-164
+DAPAN: B
+G1: Tam thức bậc hai luôn dương với mọi $x$ khi nào?
+G2: Điều kiện cần và đủ là $a>0$ và $\Delta=b^2-4ac<0$.
+G3: Tính $\Delta$ của các tam thức có hệ số $a>0$ để chọn biểu thức vô nghiệm.
+A: Tam thức này có $\Delta=(-10)^2-4\cdot 1\cdot(-2)=108>0$, nên đổi dấu.
+KIEM A: -
+C: Tam thức này có $\Delta=(-10)^2-4\cdot 1\cdot 2=92>0$, nên đổi dấu.
+KIEM C: -
+D: Hệ số bậc hai bằng $-1<0$ nên tam thức không thể luôn dương.
+KIEM D: -
+GHICHU: -
+=== HB-165
+DAPAN: B
+G1: Thay từng giá trị $x$ vào $x^2-2x-3$ để tìm giá trị dương.
+G2: Tam thức nhận giá trị dương tại $x_0$ khi $x_0^2-2x_0-3>0$.
+G3: Tính $f(2)$, $f(4)$, $f(0)$ và $f(-1)$ rồi đối chiếu dấu.
+A: Tại $x=2$, giá trị của tam thức bằng $-3<0$, không dương.
+KIEM A: -
+C: Tại $x=0$, giá trị của tam thức bằng $-3<0$, không dương.
+KIEM C: -
+D: Tại $x=-1$, giá trị của tam thức bằng $0$, không dương.
+KIEM D: -
+GHICHU: -
+=== HB-166
+DAPAN: B
+G1: Nhớ lại định nghĩa tam thức bậc hai theo bậc của đa thức.
+G2: Biểu thức $ax^2+bx+c$ với $a\ne 0$ là tam thức bậc hai.
+G3: Xác định số mũ lớn nhất của $x$ ở từng phương án.
+A: Biểu thức này có bậc $3$, không phải tam thức bậc hai.
+KIEM A: -
+C: Biểu thức này có bậc $1$, không phải tam thức bậc hai.
+KIEM C: -
+D: Biểu thức này có bậc $1$, không phải tam thức bậc hai.
+KIEM D: -
+GHICHU: -
+=== HB-167
+DAPAN: A
+G1: Hai nghiệm $2$ và $3$ cho ta biết tích $(x-2)(x-3)$, còn dấu phụ thuộc hệ số $a$.
+G2: Với $a<0$, tam thức âm ngoài hai nghiệm và dương trong khoảng $(2;3)$.
+G3: Khai triển $a(x-2)(x-3)$ với $a=-1$ để tìm tam thức tương ứng.
+B: Tam thức này có hai nghiệm là $-6$ và $1$, không phải $2$ và $3$.
+KIEM B: -
+C: Tam thức này có hai nghiệm là $-1$ và $6$, không phải $2$ và $3$.
+KIEM C: -
+D: Tam thức này có hai nghiệm là $-6$ và $1$, không phải $2$ và $3$.
+KIEM D: -
+GHICHU: -
+=== HB-168
+DAPAN: A
+G1: Tìm hai nghiệm của $2x^2+x-6=0$ rồi xét dấu theo hệ số $a=2>0$.
+G2: Tam thức có $a>0$ nhận giá trị dương ngoài khoảng hai nghiệm.
+G3: Giải phương trình $2x^2+x-6=0$ để tìm hai nghiệm rồi viết hợp hai khoảng.
+B: Tại $x=-\dfrac{1}{2}$, giá trị của tam thức bằng $-\dfrac{13}{2}<0$, không dương.
+KIEM B: -
+C: Tại $x=0$, giá trị của tam thức bằng $-6<0$, không dương.
+KIEM C: -
+D: Tại $x=10$, giá trị của tam thức bằng $204>0$, không thể luôn âm.
+KIEM D: -
+GHICHU: -
+=== HB-169
+DAPAN: C
+G1: Giải phương trình $-x^2-4x+5=0$ để tìm hai mốc chia trục số.
+G2: Với $a=-1<0$, tam thức không âm trên đoạn giữa hai nghiệm.
+G3: Tìm hai nghiệm của $-x^2-4x+5=0$ rồi lấy đoạn đóng giữa chúng.
+A: Trên hai khoảng này, tam thức nhận giá trị âm chứ không không âm.
+KIEM A: -
+B: Hai mốc $-1$ và $5$ bị ngược dấu so với nghiệm của $-x^2-4x+5=0$.
+KIEM B: -
+D: Bất phương trình có dấu $\ge$, nên cần dùng ngoặc vuông ở hai đầu mút.
+KIEM D: -
+GHICHU: -
+=== HB-170
+DAPAN: D
+G1: Tam thức bậc hai không âm với mọi $x$ khi nào?
+G2: Điều kiện là $a>0$ và $\Delta=b^2-4ac\le 0$.
+G3: Viết lại từng biểu thức dưới dạng bình phương hoặc tính $\Delta$ để kiểm tra.
+A: Với $x=0$ tam thức bằng $-9<0$, không thể không âm trên $\mathbb{R}$.
+KIEM A: -
+B: Hệ số bậc hai bằng $-1<0$ nên tam thức không thể không âm với mọi $x$.
+KIEM B: -
+C: Với $x=0$ tam thức bằng $-9<0$, không thể không âm trên $\mathbb{R}$.
+KIEM C: -
+GHICHU: -
