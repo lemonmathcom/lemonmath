@@ -11,15 +11,15 @@ minutes: 22
 - Xét vị trí của một điểm, một mặt phẳng với mặt cầu; viết phương trình mặt phẳng tiếp diện.
 :::
 
-Bạn ngồi trong một hội trường có bộ phát Wi-Fi đặt ở $I(2; 3; 1)$ (đơn vị: mét). Sóng đủ mạnh trong phạm vi $10$ m quanh bộ phát. Chiếc điện thoại của bạn ở $M(8; 10; 3)$ có bắt được sóng không? Còn chiếc loa treo trên trần tại $N(2; 3; 12)$ thì sao?
+Hãy hình dung bạn đang ngồi trong một hội trường có bộ phát Wi-Fi đặt tại $I(2; 3; 1)$ (đơn vị mét). Giả sử tín hiệu đủ mạnh trong phạm vi $10$ m quanh bộ phát. Điện thoại của bạn ở $M(8; 10; 3)$ có nằm trong vùng phủ sóng không? Còn chiếc loa treo trên trần tại $N(2; 3; 12)$ thì sao?
 
-Để trả lời, ta nghĩ đến tập hợp các điểm cách $I$ đúng $10$ m. Tập hợp ấy là một **mặt cầu**. Khi viết được mặt cầu thành một phương trình, mọi câu hỏi "ở trong hay ở ngoài" chỉ còn là một phép tính. Cách này dùng được cả cho vùng quét của radar ở cuối bài.
+Để xác định ranh giới vùng phủ sóng, hãy hình dung tất cả các điểm cách $I$ đúng $10$ m. Các điểm ấy tạo thành một **mặt cầu**. Khi có phương trình mặt cầu, bạn có thể dùng toạ độ của từng thiết bị để kiểm tra vị trí của nó. Cuối bài, bạn sẽ dùng lại cách này để xác định vùng quét của radar.
 
 ## Phương trình mặt cầu
 
 ### Khám phá: khoảng cách tới bộ phát
 
-Ta thử tính xem điện thoại và loa cách bộ phát bao xa:
+Bạn thử dự đoán thiết bị nào gần bộ phát hơn. Để kiểm tra, ta tính khoảng cách từ bộ phát đến điện thoại và đến loa.
 $$IM=\sqrt{6^2+7^2+2^2}=\sqrt{89}\approx9{,}43<10,\qquad IN=\sqrt{0^2+0^2+11^2}=11>10.$$
 Điện thoại nằm gần hơn mức giới hạn của sóng, nên bắt được sóng. Chiếc loa nằm xa hơn, tức là ở ngoài vùng phủ sóng. Bây giờ hỏi thêm: điểm $P(x; y; z)$ nằm **đúng** trên biên của vùng phủ sóng khi nào? Khi $IP=10$, tức
 $$(x-2)^2+(y-3)^2+(z-1)^2=100.$$
@@ -197,11 +197,11 @@ Vậy máy bay bay khoảng $69{,}3$ km trong vùng radar.
 - Với mặt phẳng, đặt $h=d(I, (P))$: $h>R$ không cắt, $h=R$ tiếp xúc, $h<R$ cắt theo đường tròn bán kính $\sqrt{R^2-h^2}$.
 - Tiếp diện tại $M$: đi qua $M$, nhận $\overrightarrow{IM}$ làm vectơ pháp tuyến.
 
-Quay lại bộ phát Wi-Fi: điện thoại ở trong vùng sóng, chiếc loa ở ngoài, và ta biết điều đó chỉ nhờ so khoảng cách từ tâm với bán kính. Bạn chỉ cần nhớ một điều: mọi câu hỏi "ở trong hay ở ngoài" đều quy về phép so sánh ấy.
+Trong mô hình phủ sóng ở đầu bài, điện thoại ở trong vùng phủ sóng còn loa ở ngoài. Để xác định vị trí của một điểm so với mặt cầu, bạn hãy so sánh khoảng cách từ điểm đó đến tâm với bán kính. Nếu hai độ dài bằng nhau, điểm nằm ngay trên mặt cầu.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Thử thay tọa độ tâm, vế chứa các bình phương bằng bao nhiêu?
+**Gợi ý cho bài đầu.** Bạn thử thay toạ độ tâm vào từng bình phương ở vế trái. Khi đó, tổng các bình phương bằng bao nhiêu?
 
 :::exercise
 Viết phương trình mặt cầu tâm $I(-1; 2; 0)$, bán kính $3$. Điểm $A(1; 3; 2)$ nằm trong, trên hay ngoài mặt cầu?
