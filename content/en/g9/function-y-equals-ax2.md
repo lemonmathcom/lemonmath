@@ -13,19 +13,19 @@ minutes: 20
 
 Between about 1602 and 1604, in Padua (Italy), Galileo Galilei rolled balls down sloping channels. Free fall is too fast to measure, so he slowed the motion down. He found a surprising law: the distance travelled is not proportional to the time, but to the **square** of the time (MacTutor, University of St Andrews). In grade 10 physics, the law of free fall is written as $s=\dfrac12gt^2$ with $g\approx9.8$ m/s²; rounding to $g\approx10$ gives $s\approx5t^2$ (metres).
 
-Imagine standing on the roof of a building $45$ m high (about $15$ storeys), dropping a marble and ignoring air resistance. How long does it take the marble to reach the ground? And why does it fall so much further in the third second than in the first?
+Imagine a marble dropped from the roof of a building $45$ m high (about $15$ storeys). If we ignore air resistance, how long will it take to reach the ground? Why might the marble travel so much further in the third second than in the first?
 
 ## The function $y=ax^2$ ($a\neq0$)
 
 ### Explore: distance fallen over time
 
-To see the law at work, we work out $s=5t^2$ at a few times:
+To test your prediction, use $s=5t^2$ to find how far the marble has fallen at each time in the table.
 
 | $t$ (seconds) | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
 | $s$ (metres) | $0$ | $5$ | $20$ | $45$ |
 
-Look at the table. When the time doubles (from $1$ to $2$ seconds), the distance becomes four times as large (from $5$ to $20$ m); three times the time gives nine times the distance. In each second the marble falls $5$ m, then $15$ m, then $25$ m: it keeps speeding up. Each value of $t$ gives exactly one value of $s$, so $s$ is a function of $t$.
+Read across the table. When the time doubles (from $1$ to $2$ seconds), the distance increases fourfold (from $5$ to $20$ m). Triple the time and the marble falls nine times as far. Subtract consecutive distances to see how far it falls in each second. The distances are $5$ m, $15$ m and then $25$ m. The marble is speeding up. Each value of $t$ gives exactly one value of $s$, so $s$ is a function of $t$.
 
 :::definition The function $y=ax^2$
 A function of the form $y=ax^2$, where $a$ is a real number other than $0$, is defined for every real number $x$. The number $a$ is called the **coefficient** of the function.
@@ -54,7 +54,7 @@ So the corresponding values of $y$ are $-18$, $-\dfrac12$ and $-4$.
 | $y=x^2$ | $4$ | $1$ | $0$ | $1$ | $4$ |
 | $y=-x^2$ | $-4$ | $-1$ | $0$ | $-1$ | $-4$ |
 
-Two opposite values of $x$ give the same value of $y$, because $(-x)^2=x^2$. We plot the points $(x, y)$ on a coordinate grid and join them with a smooth curve, and we get the picture below.
+Have you noticed that opposite values of $x$ give the same value of $y$? That happens because $(-x)^2=x^2$. Plot the points $(x, y)$ on a coordinate grid and join them with a smooth curve to get the graph below.
 
 :::graph The graphs of $y=x^2$ and $y=-x^2$
 alt: Two parabolas with their vertex at the origin O; y equals x squared opens upwards and y equals minus x squared opens downwards, each the reflection of the other in the x-axis
@@ -107,7 +107,7 @@ point: (-4, 8) "(-4, 8)" left
 point: (4, 8) "(4, 8)" right
 :::
 
-Check it for yourself: on a computer or phone, press **Explore this graph** under the picture below and drag the slider $a$. When $a>0$ the parabola lies above the $x$-axis, when $a<0$ it flips below; the larger $|a|$, the narrower the two arms. The point $M$ with $x$-coordinate $2$ always stays on the graph, with $y$-coordinate $4a$.
+Select **Explore this graph** below and drag the slider $a$. Watch the arms of the parabola. When $a>0$, they rise above the $x$-axis. When $a<0$, they curve downwards. The larger $|a|$ is, the narrower the parabola becomes. Now follow point $M$. Its $x$-coordinate stays at $2$ and it moves along with the graph, always with $y$-coordinate $4a$.
 
 :::graph Drag the slider $a$ to see how the graph of $y=ax^2$ changes
 alt: The parabola y=x^2 with vertex O and the point M(2, 4) on the graph; on the website a slider changes a from -3 to 3 and the point M, with y-coordinate 4a, moves with it
@@ -189,13 +189,13 @@ So the marble reaches the ground after $3$ seconds; after $2$ seconds it is $25$
 - $a>0$: the graph is above the $x$-axis and $O$ is lowest; $a<0$: the graph is below the $x$-axis and $O$ is highest.
 - $M(x_0, y_0)$ is on the graph $\Leftrightarrow y_0=ax_0^2$; use this to find $a$ or to find points.
 - To draw the graph: make a table of values with opposite pairs of $x$ and join with a smooth curve.
-Back to the marble dropped from the roof: the distance fallen is proportional to the square of the time, so one simple equation tells us when it lands. One thing to remember: the graph is always a parabola with the vertical axis as its axis of symmetry. Draw a few more graphs to get used to it.
+To find when the marble reaches the ground, set the distance fallen equal to the height of the building and solve the equation. When you sketch a parabola like this one, use its symmetry about the vertical axis. Once you have drawn one arm, try picturing the other before you draw it.
 
 The graph of y = ax² is a parabola symmetric about the vertical axis, opening up or down depending on the sign of a. When substituting a negative number, put it in brackets before squaring.
 
 ## Practice
 
-**A question to start with.** When substituting a negative number, what must go in brackets before squaring?
+**A question to start with.** When you substitute a negative number, where should the brackets go so that you square the entire number?
 
 :::exercise
 Consider the function $y=3x^2$. Find the value of $y$ when $x=-2$, $x=0$, $x=\dfrac13$ and $x=\sqrt3$.

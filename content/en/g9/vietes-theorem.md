@@ -13,13 +13,13 @@ minutes: 20
 
 François Viète (1540–1603) was a lawyer. He served as a royal counsellor to King Henry III of France and later worked for King Henry IV. He decoded secret letters sent to King Philip II of Spain, so Henry IV learnt of his enemy's military plans in advance. In mathematics he introduced the first systematic algebraic notation, with vowels for the unknowns and consonants for the known numbers. That let him write general rules for *every* equation (MacTutor, University of St Andrews). The link between roots and coefficients that we study today bears his name.
 
-Minh tells the class: "The equation $x^2-7x+12=0$ has roots $3$ and $4$. I knew at once, without working out $\Delta$, because $3+4=7$ and $3\cdot4=12$." Was that luck, or is there a rule behind it? And if there is, what can it let us do without solving the equation first?
+Minh looks at $x^2-7x+12=0$ and tells the class that the roots are $3$ and $4$. "I didn't need to work out $\Delta$," he explains. "I just noticed that $3+4=7$ and $3\cdot4=12$." What link has Minh spotted between the coefficients and the roots? What else might the coefficients tell us before we solve the equation?
 
 ## Viète's theorem
 
 ### Explore: the sum and product of the roots
 
-Let us look for a pattern. We solve three equations with the quadratic formula, then work out the sum and the product of the roots in each case:
+To look for a pattern, let's put three equations side by side. We'll solve each one using the quadratic formula, then record the sum and product of its roots in the last two columns.
 
 | Equation | Roots | $x_1+x_2$ | $x_1x_2$ |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Let us look for a pattern. We solve three equations with the quadratic formula, 
 | $2x^2-7x+3=0$ | $3$; $\frac12$ | $\frac72$ | $\frac32$ |
 | $x^2+2x-8=0$ | $2$; $-4$ | $-2$ | $-8$ |
 
-Look at the second row: the sum is $\dfrac72=\dfrac{-(-7)}{2}$ and the product is $\dfrac32$. The other rows follow the same pattern: the sum is always $-\dfrac{b}{a}$ and the product is always $\dfrac{c}{a}$. This pattern is Viète's theorem.
+Compare the second row with the coefficients of its equation. The roots add up to $\dfrac72=\dfrac{-(-7)}{2}$ and their product is $\dfrac32$. Check the other two rows and you'll see the same pattern. The sum is $-\dfrac{b}{a}$ and the product is $\dfrac{c}{a}$. This is Viète's theorem.
 
 :::theorem Viète's theorem
 If $x_1$, $x_2$ are the two roots of the equation $ax^2+bx+c=0$ ($a\neq0$), then
@@ -52,7 +52,7 @@ So the sum of the roots is $\dfrac92$ and the product is $2$.
 **Check.** The roots are $4$ and $\dfrac12$: $4+\dfrac12=\dfrac92$ and $4\cdot\dfrac12=2$.
 :::
 
-Once we have the sum $S$ and the product $P$, we can work out many "symmetric" expressions, meaning that swapping $x_1$ and $x_2$ does not change the value. For example, $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=S^2-2P$. The next example puts this to work.
+Once we know the sum $S$ and the product $P$, we can evaluate many symmetric expressions. We call them symmetric because swapping $x_1$ and $x_2$ leaves the value unchanged. For instance, $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=S^2-2P$. We'll use this identity in the next example.
 
 :::example Symmetric expressions in the roots
 Let $x_1$, $x_2$ be the roots of the equation $x^2-5x+3=0$. Without solving the equation, find $x_1^2+x_2^2$ and $\dfrac1{x_1}+\dfrac1{x_2}$.
@@ -201,13 +201,13 @@ Many people slip up here. Each time you use the theorem, pause to check that the
 - Two numbers with sum $S$ and product $P$ are the roots of $x^2-Sx+P=0$ (need $S^2-4P\geq0$).
 - $x_1^2+x_2^2=S^2-2P$; $\dfrac1{x_1}+\dfrac1{x_2}=\dfrac SP$.
 - $P<0$: opposite signs; $P>0$, $S>0$: both positive; $P>0$, $S<0$: both negative (when $\Delta\geq0$).
-Back to Minh's question: it was not luck. There is a real rule, and it lets us find sums, products, roots and signs without solving the equation first. The practice exercises are the best way to make it feel natural.
+Now you can see how Minh spotted the roots so quickly. The coefficients tell us the sum and product of the roots. We can use these to find the roots mentally or work out their signs before solving the equation.
 
-Viète's theorem links the roots of an equation to its coefficients in a beautiful way. You can use it to spot roots mentally, check answers or find two numbers from their sum and product.
+Next time you solve a quadratic, try using Viète's theorem to check the sum and product of your roots. You can also work backwards to find two numbers from their sum and product.
 
 ## Practice
 
-**A question to start with.** What must you check before applying Vieta’s formulas to real roots?
+**A question to start with.** Before using Viète's formulas, how can you tell whether the equation has real roots?
 
 :::exercise
 Without solving, find the sum and the product of the roots (if any) of each equation:

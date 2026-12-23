@@ -13,7 +13,7 @@ minutes: 20
 
 Phương trình bậc hai là một trong những bài toán lâu đời nhất của loài người. Trên các tấm đất sét của người Babylon, có tấm đã khoảng $4000$ năm tuổi, đã có những bài toán kiểu "tìm cạnh của hình chữ nhật khi biết diện tích và hiệu hai cạnh". Khoảng năm $830$, nhà toán học al-Khwarizmi ở Baghdad giải những phương trình như vậy bằng cách ghép hình để "đưa về hình vuông". Tên cuốn sách của ông (*Hisab al-jabr w'al-muqabala*) còn để lại cho ta chữ "algebra", tức đại số (theo MacTutor, Đại học St Andrews).
 
-Bài toán của người xưa vẫn rất gần với ta. Giả sử nhà bạn có một mảnh vườn hình chữ nhật, chiều dài hơn chiều rộng $3$ m và diện tích là $40$ m². Chiều rộng của mảnh vườn là bao nhiêu? Gọi chiều rộng là $x$ (m), ta có $x(x+3)=40$, tức là $x^2+3x-40=0$. Thử từng số thì mất công, mà nghiệm cũng không phải lúc nào cũng là số nguyên. Vậy có cách nào giải được mọi phương trình như thế không? Đến cuối bài, bạn sẽ có một công thức làm được việc đó.
+Một mảnh vườn hình chữ nhật có chiều dài hơn chiều rộng $3$ m và diện tích $40$ m². Làm thế nào để tìm chiều rộng? Nếu gọi chiều rộng là $x$ (m), ta có $x(x+3)=40$, hay $x^2+3x-40=0$. Bạn có thể thử vài số để tìm ra chiều rộng của mảnh vườn này. Nhưng nếu nghiệm không phải là số nguyên thì sao? Công thức ta tìm hiểu trong bài sẽ giúp bạn giải cả những trường hợp ấy.
 
 ## Phương trình bậc hai một ẩn
 
@@ -71,7 +71,7 @@ c) Ta có $(x-2)^2=5\Leftrightarrow x-2=\sqrt5$ hoặc $x-2=-\sqrt5$, suy ra $x=
 Vậy a) $x=0$, $x=4$; b) $x=3$, $x=-3$; c) $x=2\pm\sqrt5$.
 :::
 
-Phương trình $x^2=k$ có bao nhiêu nghiệm? Hình dưới giúp ta nhìn ra: số nghiệm chính là số giao điểm của parabol $y=x^2$ (bài [hàm số $y=ax^2$](lesson:function-y-equals-ax2)) với đường thẳng nằm ngang $y=k$. Có hai giao điểm khi $k>0$, một giao điểm khi $k=0$, và không có giao điểm nào khi $k<0$.
+Muốn biết phương trình $x^2=k$ có bao nhiêu nghiệm, bạn hãy đếm xem parabol $y=x^2$ (bài [hàm số $y=ax^2$](lesson:function-y-equals-ax2)) gặp đường thẳng nằm ngang $y=k$ ở mấy điểm. Khi $k>0$, hai đường có hai giao điểm. Khi $k=0$, chúng chỉ gặp nhau ở một điểm. Còn khi $k<0$, chúng không có điểm chung.
 
 :::graph Số nghiệm của $x^2=k$
 alt: Parabol y bằng x bình phương; đường thẳng y bằng 4 cắt parabol tại hai điểm (-2; 4) và (2; 4); đường thẳng nét đứt y bằng -1 không cắt parabol
@@ -104,7 +104,7 @@ Xét phương trình $ax^2+bx+c=0$ ($a\neq0$) và **biệt thức** $\Delta=b^2-
 - Nếu $\Delta<0$ thì phương trình vô nghiệm.
 :::
 
-**Vì sao?** Ta chia hai vế cho $a$, rồi thêm cùng một số vào hai vế như ở phần khám phá. Kết quả là.
+**Vì sao?** Ta chia cả hai vế cho $a$. Tiếp theo, như ở phần khám phá, ta cộng cùng một số vào hai vế để đưa vế trái về dạng bình phương. Ta thu được biểu thức sau.
 
 $$\left(x+\frac{b}{2a}\right)^2=\frac{b^2-4ac}{4a^2}=\frac{\Delta}{4a^2}.$$
 
@@ -156,7 +156,7 @@ Vì $x>0$ nên $x=5$. Vậy mảnh vườn rộng $5$ m và dài $8$ m.
 
 ## Công thức nghiệm thu gọn
 
-Khi $b$ là số chẵn, ta đặt $b=2b'$ để phép tính nhẹ đi. Khi đó $\Delta=4b'^2-4ac=4(b'^2-ac)$, và các phân số trong công thức nghiệm rút gọn được cho $2$.
+Nếu $b$ là số chẵn, bạn có thể viết $b=2b'$ để tính gọn hơn. Khi ấy $\Delta=4b'^2-4ac=4(b'^2-ac)$, nên ta có thể chia cả tử và mẫu trong công thức nghiệm cho $2$.
 
 :::theorem Công thức nghiệm thu gọn
 Xét phương trình $ax^2+bx+c=0$ ($a\neq0$) với $b=2b'$ và $\Delta'=b'^2-ac$.
@@ -214,13 +214,13 @@ Máy tính cầm tay có chế độ giải phương trình bậc hai: bạn nh�
 - $b=2b'$: $\Delta'=b'^2-ac$, $x_{1,2}=\dfrac{-b'\pm\sqrt{\Delta'}}{a}$.
 - $a$, $c$ trái dấu thì luôn có hai nghiệm phân biệt.
 - Bài toán thực tế: đối chiếu nghiệm với điều kiện của ẩn.
-Vậy mảnh vườn ở đầu bài giải được bằng đúng ba việc: lập phương trình, tính $\Delta$, rồi chọn nghiệm hợp với bài toán. Điều đáng nhớ nhất là $\Delta$ cho ta biết trước phương trình có mấy nghiệm. Bạn hãy luyện thêm vài bài để quen tay.
+Trở lại mảnh vườn đầu bài, ta lập phương trình, tính $\Delta$ rồi chọn nghiệm phù hợp với chiều rộng của mảnh vườn. Bạn có để ý rằng ngay khi biết dấu của $\Delta$, ta đã biết phương trình có bao nhiêu nghiệm thực chưa?
 
-Phương trình bậc hai có nhiều cách giải, từ đặt nhân tử chung đến dùng công thức nghiệm. Bạn thử chọn cách gọn nhất cho từng dạng, và nhớ kiểm tra lại nghiệm bằng cách thay vào phương trình.
+Trước khi dùng công thức nghiệm, bạn thử xem có thể đặt nhân tử chung để giải nhanh hơn không. Dù chọn cách nào, hãy thay từng nghiệm vào phương trình ban đầu để kiểm tra.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Phương trình đầu thiếu số hạng bậc nào?
+**Gợi ý cho bài đầu.** Bạn hãy nhìn các số hạng của phương trình đầu tiên. Số hạng bậc nào đang thiếu?
 
 :::exercise
 Giải các phương trình sau:

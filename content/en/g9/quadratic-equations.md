@@ -13,7 +13,7 @@ minutes: 20
 
 Quadratic equations are among the oldest problems in mathematics. On Babylonian clay tablets, some of them about $4000$ years old, there are already problems such as "find the sides of a rectangle given its area and the difference of its sides". Around the year $830$, the mathematician al-Khwarizmi in Baghdad solved such equations by rearranging pieces to "complete a square". The title of his book (*Hisab al-jabr w'al-muqabala*) gave us the word "algebra" (MacTutor, University of St Andrews).
 
-The old problem is still close to home. Suppose your family has a rectangular garden whose length is $3$ m more than its width and whose area is $40$ m². How wide is the garden? Let the width be $x$ (m); then $x(x+3)=40$, that is $x^2+3x-40=0$. Trying numbers one by one takes time, and the solutions are not always whole numbers. Is there a way to solve every equation like this? By the end of the lesson you will have a formula that does.
+A rectangular garden is $3$ m longer than it is wide and has an area of $40$ m². How wide is it? If the width in metres is $x$, then $x(x+3)=40$, or $x^2+3x-40=0$. Trying a few numbers might work for this garden. What if the roots are not whole numbers? The formula you will learn in this lesson works in those cases too.
 
 ## Quadratic equations in one unknown
 
@@ -71,7 +71,7 @@ c) We have $(x-2)^2=5\Leftrightarrow x-2=\sqrt5$ or $x-2=-\sqrt5$, so $x=2+\sqrt
 So a) $x=0$, $x=4$; b) $x=3$, $x=-3$; c) $x=2\pm\sqrt5$.
 :::
 
-How many solutions does $x^2=k$ have? The picture helps: the number of solutions is the number of points where the parabola $y=x^2$ (lesson [the function $y=ax^2$](lesson:function-y-equals-ax2)) meets the horizontal line $y=k$. There are two points when $k>0$, one when $k=0$, and none when $k<0$.
+How many solutions does $x^2=k$ have? Count the points where the parabola $y=x^2$ (see [the function $y=ax^2$](lesson:function-y-equals-ax2)) meets the horizontal line $y=k$. When $k>0$, the two graphs meet twice. When $k=0$, they touch at a single point. When $k<0$, they never meet.
 
 :::graph The number of solutions of $x^2=k$
 alt: The parabola y equals x squared; the line y equals 4 meets it at the two points (-2, 4) and (2, 4); the dashed line y equals -1 does not meet it
@@ -156,7 +156,7 @@ Since $x>0$, $x=5$. So the garden is $5$ m wide and $8$ m long.
 
 ## The reduced discriminant
 
-When $b$ is even, we write $b=2b'$ to make the working lighter. Then $\Delta=4b'^2-4ac=4(b'^2-ac)$, and the fractions in the quadratic formula can be simplified by $2$.
+If $b$ is even, writing $b=2b'$ saves a little work. Since $\Delta=4b'^2-4ac=4(b'^2-ac)$, we can divide both the numerator and the denominator in the quadratic formula by $2$.
 
 :::theorem The formula with the reduced discriminant
 Consider the equation $ax^2+bx+c=0$ ($a\neq0$) with $b=2b'$ and the reduced discriminant $\Delta'=b'^2-ac$.
@@ -214,13 +214,13 @@ These are the three places where people slip most often. Taking care over signs 
 - $b=2b'$: $\Delta'=b'^2-ac$, $x_{1,2}=\dfrac{-b'\pm\sqrt{\Delta'}}{a}$.
 - If $a$ and $c$ have opposite signs, there are always two distinct roots.
 - Real-life problems: check each root against the condition on the unknown.
-So the garden from the opening comes down to three jobs: form the equation, work out $\Delta$, then choose the root that fits the problem. If you remember one thing, remember that $\Delta$ tells you in advance how many roots there are. Practise a few more to make it feel natural.
+For the garden problem, we formed an equation, worked out $\Delta$ and chose the root that made sense as a width. Did you notice that the sign of $\Delta$ told us how many real roots to expect before we worked them out?
 
-Quadratic equations can be solved in several ways, from factorising to the quadratic formula. Choose the neatest method for each type, and check your roots by substituting them back.
+Before reaching for the quadratic formula, see whether taking out a common factor would be quicker. Whichever method you choose, check each root by substituting it into the original equation.
 
 ## Practice
 
-**A question to start with.** Which power is missing from the first quadratic?
+**A question to start with.** Look at the terms in the first equation. Which power of the unknown is missing?
 
 :::exercise
 Solve the following equations:

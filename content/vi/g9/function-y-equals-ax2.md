@@ -13,19 +13,19 @@ minutes: 20
 
 Khoảng những năm 1602–1604, ở Padova (Ý), Galileo Galilei cho các viên bi lăn trên máng nghiêng. Rơi tự do quá nhanh để đo, nên ông làm chậm chuyển động lại. Từ đó ông tìm ra một quy luật bất ngờ: quãng đường đi được không tỉ lệ với thời gian, mà tỉ lệ với **bình phương** của thời gian (theo MacTutor, Đại học St Andrews). Ở môn Vật lí lớp 10, quy luật rơi tự do được viết là $s=\dfrac12gt^2$ với $g\approx9{,}8$ m/s²; lấy tròn $g\approx10$ ta được $s\approx5t^2$ (mét).
 
-Hãy tưởng tượng bạn đứng trên sân thượng của một toà nhà cao $45$ m (khoảng $15$ tầng), thả một viên bi và bỏ qua sức cản của không khí. Sau bao lâu thì viên bi chạm đất? Vì sao giây thứ ba viên bi rơi được nhiều hơn hẳn giây thứ nhất?
+Giả sử một viên bi được thả từ sân thượng của toà nhà cao $45$ m (khoảng $15$ tầng). Nếu bỏ qua sức cản của không khí, sau bao lâu viên bi sẽ chạm đất? Bạn thử đoán xem vì sao trong giây thứ ba, viên bi lại rơi xa hơn hẳn trong giây đầu tiên.
 
 ## Hàm số $y=ax^2$ ($a\neq0$)
 
 ### Khám phá: quãng đường rơi theo thời gian
 
-Để xem quy luật ấy trông thế nào, ta tính $s=5t^2$ tại vài thời điểm.
+Để kiểm tra dự đoán của mình, bạn hãy dùng công thức $s=5t^2$ để tính quãng đường viên bi đã rơi ở từng thời điểm.
 
 | $t$ (giây) | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
 | $s$ (mét) | $0$ | $5$ | $20$ | $45$ |
 
-Nhìn bảng, ta thấy thời gian tăng gấp đôi (từ $1$ lên $2$ giây) thì quãng đường tăng gấp bốn (từ $5$ lên $20$ m); thời gian gấp ba thì quãng đường gấp chín. Trong từng giây, viên bi rơi được $5$ m, rồi $15$ m, rồi $25$ m: nó rơi ngày càng nhanh. Mỗi giá trị của $t$ cho đúng một giá trị của $s$, nên $s$ là một hàm số của $t$.
+Bạn hãy đọc ngang bảng. Khi thời gian tăng gấp đôi (từ $1$ lên $2$ giây), quãng đường tăng gấp bốn (từ $5$ lên $20$ m). Khi thời gian tăng gấp ba, quãng đường tăng gấp chín. Nếu lấy hai quãng đường liên tiếp trừ nhau, bạn sẽ thấy trong từng giây viên bi lần lượt rơi được $5$ m, $15$ m rồi $25$ m. Viên bi rơi ngày càng nhanh. Mỗi giá trị của $t$ cho đúng một giá trị của $s$, nên $s$ là một hàm số của $t$.
 
 :::definition Hàm số $y=ax^2$
 Hàm số có dạng $y=ax^2$, trong đó $a$ là một số thực khác $0$, xác định với mọi số thực $x$. Số $a$ gọi là **hệ số** của hàm số.
@@ -54,7 +54,7 @@ Vậy các giá trị tương ứng của $y$ là $-18$; $-\dfrac12$; $-4$.
 | $y=x^2$ | $4$ | $1$ | $0$ | $1$ | $4$ |
 | $y=-x^2$ | $-4$ | $-1$ | $0$ | $-1$ | $-4$ |
 
-Hai giá trị đối nhau của $x$ cho cùng một giá trị của $y$, vì $(-x)^2=x^2$. Ta biểu diễn các điểm $(x; y)$ trên mặt phẳng toạ độ rồi nối chúng bằng một đường cong trơn, và được hình dưới đây.
+Bạn có thấy mỗi cặp giá trị đối nhau của $x$ đều cho cùng một giá trị của $y$ không? Đó là vì $(-x)^2=x^2$. Ta biểu diễn các điểm $(x; y)$ trên mặt phẳng toạ độ rồi nối chúng bằng một đường cong trơn như hình dưới đây.
 
 :::graph Đồ thị của $y=x^2$ và $y=-x^2$
 alt: Hai parabol cùng có đỉnh tại gốc toạ độ O; parabol y bằng x bình phương mở lên trên, parabol y bằng trừ x bình phương mở xuống dưới, đối xứng với nhau qua trục hoành
@@ -107,7 +107,7 @@ point: (-4, 8) "(-4; 8)" left
 point: (4, 8) "(4; 8)" right
 :::
 
-Bạn hãy tự kiểm chứng: trên máy tính hay điện thoại, bấm **Mở hình tương tác** ở hình dưới rồi kéo thanh trượt $a$. Khi $a>0$ parabol nằm phía trên trục hoành, khi $a<0$ nó lật xuống phía dưới; $|a|$ càng lớn thì hai nhánh càng hẹp. Điểm $M$ có hoành độ $2$ luôn nằm trên đồ thị, với tung độ $4a$.
+Bấm **Mở hình tương tác** bên dưới rồi kéo thanh trượt $a$. Bạn hãy quan sát hai nhánh của parabol. Khi $a>0$, hai nhánh hướng lên trên trục hoành. Khi $a<0$, chúng hướng xuống dưới. Giá trị $|a|$ càng lớn thì parabol càng hẹp. Hãy theo dõi cả điểm $M$ có hoành độ $2$. Điểm này luôn nằm trên đồ thị và có tung độ $4a$.
 
 :::graph Kéo thanh trượt $a$ để xem đồ thị $y=ax^2$ thay đổi
 alt: Parabol y=x^2 đỉnh O và điểm M(2; 4) trên đồ thị; trên trang web có thanh trượt để đổi a từ -3 đến 3 và điểm M có tung độ 4a di chuyển theo
@@ -189,13 +189,13 @@ Vậy viên bi chạm đất sau $3$ giây; sau $2$ giây nó còn cách mặt �
 - $a>0$: đồ thị ở phía trên trục hoành, $O$ thấp nhất; $a<0$: đồ thị ở phía dưới trục hoành, $O$ cao nhất.
 - $M(x_0; y_0)$ thuộc đồ thị $\Leftrightarrow y_0=ax_0^2$; dùng điều này để tìm $a$ hoặc tìm điểm.
 - Vẽ đồ thị: lập bảng giá trị với các cặp $x$ đối nhau, nối bằng đường cong trơn.
-Quay lại viên bi thả từ sân thượng: quãng đường rơi tỉ lệ với bình phương của thời gian, nên chỉ cần giải một phương trình đơn giản là biết lúc nó chạm đất. Điều cần nhớ là đồ thị luôn là một parabol nhận trục tung làm trục đối xứng. Hãy vẽ thêm vài đồ thị cho quen tay.
+Giờ bạn đã có thể tính lúc viên bi chạm đất bằng cách giải phương trình trong đó quãng đường rơi bằng chiều cao của toà nhà. Khi vẽ parabol, bạn cũng có thể tận dụng tính đối xứng qua trục tung. Vẽ xong một nhánh, bạn thử hình dung nhánh kia trước khi đặt bút nhé.
 
 Đồ thị hàm số y = ax² là một parabol đối xứng qua trục tung, mở lên hay úp xuống tùy dấu của a. Khi thay một số âm vào, bạn nhớ đặt nó trong ngoặc trước khi bình phương.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi thay một số âm, bạn cần đặt ngoặc quanh phần nào trước khi bình phương?
+**Gợi ý cho bài đầu.** Khi thay một số âm vào công thức, bạn sẽ đặt ngoặc thế nào để bình phương cả số âm ấy?
 
 :::exercise
 Cho hàm số $y=3x^2$. Tính giá trị của $y$ khi $x=-2$; $x=0$; $x=\dfrac13$; $x=\sqrt3$.

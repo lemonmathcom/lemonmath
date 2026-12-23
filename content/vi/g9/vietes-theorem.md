@@ -13,13 +13,13 @@ minutes: 20
 
 François Viète (1540–1603) là một luật sư, từng làm cố vấn cho vua Pháp Henri III rồi làm việc cho vua Henri IV. Ông giải mã được những bức thư mật gửi vua Tây Ban Nha Philip II, nên Henri IV biết trước kế hoạch quân sự của đối phương. Với toán học, đóng góp của ông là hệ thống kí hiệu đại số đầu tiên: nguyên âm dành cho ẩn, phụ âm dành cho các số đã biết. Nhờ vậy, ông viết được những quy luật chung cho *mọi* phương trình (theo MacTutor, Đại học St Andrews). Mối liên hệ giữa nghiệm và hệ số mà ta học hôm nay mang tên ông.
 
-Bạn Minh nói với cả lớp: "Phương trình $x^2-7x+12=0$ có nghiệm $3$ và $4$, mình biết ngay mà không cần tính $\Delta$, vì $3+4=7$ và $3\cdot4=12$." Nghe như đoán may, nhưng liệu có một quy luật đằng sau không? Nếu có, quy luật ấy cho ta làm được điều gì mà trước giờ phải giải xong phương trình mới biết?
+Minh nhìn phương trình $x^2-7x+12=0$ rồi nói ngay với cả lớp rằng hai nghiệm là $3$ và $4$. Bạn ấy giải thích: "Mình không cần tính $\Delta$. Mình chỉ để ý thấy $3+4=7$ và $3\cdot4=12$." Minh đã nhìn ra mối liên hệ nào giữa các hệ số và hai nghiệm? Bạn thử xem từ các hệ số, ta còn biết được gì trước khi giải phương trình.
 
 ## Định lí Viète
 
 ### Khám phá: tổng và tích của hai nghiệm
 
-Ta thử tìm quy luật bằng cách giải ba phương trình (dùng công thức nghiệm), rồi tính tổng và tích hai nghiệm của từng phương trình. Bạn nhìn kĩ bảng dưới đây:
+Để tìm quy luật, ta thử đặt ba phương trình cạnh nhau. Với mỗi phương trình, ta dùng công thức nghiệm rồi ghi tổng và tích hai nghiệm vào hai cột cuối của bảng.
 
 | Phương trình | Nghiệm | $x_1+x_2$ | $x_1x_2$ |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Ta thử tìm quy luật bằng cách giải ba phương trình (dùng công th�
 | $2x^2-7x+3=0$ | $3$; $\frac12$ | $\frac72$ | $\frac32$ |
 | $x^2+2x-8=0$ | $2$; $-4$ | $-2$ | $-8$ |
 
-Nhìn dòng thứ hai: tổng là $\dfrac72=\dfrac{-(-7)}{2}$ và tích là $\dfrac32$. Các dòng còn lại cũng theo đúng nếp ấy: tổng luôn bằng $-\dfrac{b}{a}$, tích luôn bằng $\dfrac{c}{a}$. Quy luật này mang tên định lí Viète.
+Bạn hãy đối chiếu dòng thứ hai với các hệ số của phương trình. Tổng hai nghiệm là $\dfrac72=\dfrac{-(-7)}{2}$, còn tích là $\dfrac32$. Thử kiểm tra hai dòng còn lại, bạn sẽ thấy cùng một quy luật. Tổng hai nghiệm bằng $-\dfrac{b}{a}$ và tích bằng $\dfrac{c}{a}$. Đó chính là định lí Viète.
 
 :::theorem Định lí Viète
 Nếu $x_1$, $x_2$ là hai nghiệm của phương trình $ax^2+bx+c=0$ ($a\neq0$) thì
@@ -52,7 +52,7 @@ Vậy tổng hai nghiệm là $\dfrac92$, tích là $2$.
 **Kiểm tra.** Hai nghiệm là $4$ và $\dfrac12$: $4+\dfrac12=\dfrac92$, $4\cdot\dfrac12=2$.
 :::
 
-Khi đã có tổng $S$ và tích $P$, ta tính được cả những biểu thức "đối xứng", tức là đổi chỗ $x_1$, $x_2$ thì giá trị không đổi. Chẳng hạn $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=S^2-2P$. Ví dụ sau cho thấy cách làm.
+Biết tổng $S$ và tích $P$, ta còn tính được nhiều biểu thức đối xứng. Gọi là đối xứng vì khi đổi chỗ $x_1$ và $x_2$, giá trị của biểu thức vẫn giữ nguyên. Chẳng hạn, $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=S^2-2P$. Ta sẽ dùng cách viết này trong ví dụ sau.
 
 :::example Biểu thức đối xứng của hai nghiệm
 Gọi $x_1$, $x_2$ là hai nghiệm của phương trình $x^2-5x+3=0$. Không giải phương trình, tính $x_1^2+x_2^2$ và $\dfrac1{x_1}+\dfrac1{x_2}$.
@@ -201,13 +201,13 @@ Chỗ này nhiều bạn hay nhầm. Mỗi lần dùng định lí, bạn hãy d
 - Hai số có tổng $S$, tích $P$ là nghiệm của $x^2-Sx+P=0$ (cần $S^2-4P\geq0$).
 - $x_1^2+x_2^2=S^2-2P$; $\dfrac1{x_1}+\dfrac1{x_2}=\dfrac SP$.
 - $P<0$: trái dấu; $P>0$, $S>0$: cùng dương; $P>0$, $S<0$: cùng âm (khi $\Delta\geq0$).
-Quay lại câu hỏi đầu bài: Minh không đoán may. Có một quy luật thật sự, và nhờ nó ta tính được tổng, tích, nhẩm nghiệm và xét dấu mà không phải giải phương trình. Bạn làm thêm các bài luyện tập để quen tay nhé.
+Giờ bạn đã biết vì sao Minh có thể nhẩm nghiệm nhanh đến vậy. Từ các hệ số, ta tìm được tổng và tích hai nghiệm, rồi dùng chúng để nhẩm nghiệm hoặc xét dấu mà chưa cần giải phương trình.
 
-Định lí Viète nối nghiệm của phương trình với các hệ số một cách rất đẹp. Bạn có thể dùng nó để nhẩm nghiệm, kiểm tra kết quả hay tìm hai số khi biết tổng và tích của chúng.
+Lần tới khi giải xong một phương trình bậc hai, bạn thử dùng định lí Viète để kiểm tra tổng và tích hai nghiệm. Theo chiều ngược lại, nếu biết tổng và tích, bạn cũng có thể tìm hai số ban đầu.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trước khi dùng hệ thức Viète cho nghiệm thực, bạn cần kiểm tra điều gì?
+**Gợi ý cho bài đầu.** Trước khi dùng hệ thức Viète, làm thế nào để biết phương trình có nghiệm thực?
 
 :::exercise
 Không giải phương trình, tính tổng và tích các nghiệm (nếu có) của mỗi phương trình sau:
