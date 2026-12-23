@@ -5,7 +5,7 @@ minutes: 100
 type: test
 ---
 
-Before you walk into the real exam, it helps to know where you stand. This is a full multiple-choice section in the format of the AP Calculus AB exam from May 2027, so you can try it under conditions close to the real thing. All questions are written by Lemonmath: they are not real AP questions, but they follow the official units and question styles. The multiple-choice section is half of the AP score. For the other half, practise with released free-response questions and the guide [AP Calculus free-response types and how to write them](lesson:apcalc-frq-strategies).
+Before you walk into the real exam, it helps to know where you stand. This is a full multiple-choice section in the format of the AP Calculus AB exam from May 2027, so you can try it under conditions close to the real thing. All questions are written by Lemonmath: they are not real AP questions, but they follow the official units and question styles. The multiple-choice section is half of the AP score. The other half is in the [AB free-response exam](lesson:apcalc-frq-exam-ab), with a point-by-point key. If you are new to writing these answers, read [AP Calculus free-response types](lesson:apcalc-frq-strategies) first.
 
 Mark any graph you understand but struggle to turn into an expression. Afterwards, pick one and describe what you need to find in words before writing a formula.
 

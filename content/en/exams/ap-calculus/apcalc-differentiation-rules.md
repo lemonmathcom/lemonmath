@@ -11,7 +11,7 @@ minutes: 40
 - Write the equation of a tangent line, use it to approximate values, and explain why differentiability implies continuity.
 :::
 
-When you glance at a car's speedometer, you read how fast it is going at that very moment, not the average over the whole journey. The derivative is exactly that number: the instantaneous rate of change. Unit 2 turns the idea of a limit into the derivative, and gives us rules to find it quickly. Most of its questions are fast multiple-choice items in the no-calculator part, but the same skills are needed in every free-response question, so accuracy here is worth a lot. Vietnamese students already know these rules from grade 11. What the AP style adds are questions that **disguise** a derivative as a limit, and we will practise spotting them.
+When you glance at a car's speedometer, you read how fast it is going at that very moment, not the average over the whole journey. The derivative is exactly that number: the instantaneous rate of change. Unit 2 turns the idea of a limit into the derivative, and gives us rules to find it quickly. Most of its questions are fast multiple-choice items in the no-calculator part, but the same skills are needed in every free-response question, so accuracy here is worth a lot. Vietnamese students already know these rules from grade 11. What the AP style adds are questions that **disguise** a derivative as a limit, and we will practice spotting them.
 
 ## The derivative as a limit
 
@@ -122,7 +122,7 @@ In the calculator parts, your graphing calculator can compute $f'(a)$ numericall
 - corner / cusp | điểm góc / điểm lùi
 :::
 
-The differentiation rules will stay with you for the whole AP Calculus course. Practise until they are automatic, especially the minus sign in the derivative of cosine.
+The differentiation rules will stay with you for the whole AP Calculus course. Practice until they are automatic, especially the minus sign in the derivative of cosine.
 
 ## Similar exercises
 

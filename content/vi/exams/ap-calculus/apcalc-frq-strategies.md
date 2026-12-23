@@ -60,6 +60,8 @@ Giải thích thế nào thì được điểm? Người chấm chỉ cho điể
 | Tồn tại một giá trị đạo hàm (MVT) | "$f$ khả vi, do đó liên tục, trên $[a,b]$, và $\dfrac{f(b)-f(a)}{b-a}=m$, nên ..." |
 | Lớn hơn hay nhỏ hơn giá trị thật | Gắn với tính đơn điệu (tổng trái và phải) hoặc tính lồi lõm (tiếp tuyến, hình thang). |
 
+Muốn thấy từng mẫu câu ấy ăn điểm ra sao, bạn ghé [Phòng luyện lập luận](lesson:apcalc-justification-lab): mỗi bẫy có một bài mất điểm đặt cạnh một bài được điểm.
+
 Có hai thói quen nhỏ mà hiệu quả. Thứ nhất, nêu **giả thiết** của định lí trước khi dùng: liên tục cho định lí giá trị trung gian, khả vi cho định lí giá trị trung bình. Vì sao? Vì định lí chỉ đúng khi giả thiết đúng, và người chấm muốn thấy bạn biết điều đó. Thứ hai, giải thích kết quả **trong ngữ cảnh, kèm đơn vị**, chẳng hạn: "Tại thời điểm $t=3$ giờ, lượng nước trong bể đang giảm với tốc độ $2{,}5$ lít mỗi giờ."
 
 ## Một ví dụ có chấm điểm minh hoạ
@@ -107,13 +109,13 @@ Những lỗi này đều sửa được bằng thói quen, không cần học t
 Đừng lo nếu những lần tự chấm đầu tiên còn thấp. Chép lỗi vào sổ rồi tập lại, điểm sẽ lên dần.
 :::
 
-Trên AP Central, trang kì thi AP Calculus AB và AP Calculus BC có các câu tự luận đã công bố của nhiều năm, kèm hướng dẫn chấm và bài làm mẫu. Khi luyện, hãy dùng hướng dẫn chấm để xem từng bước được tính điểm thế nào. Quay lại câu hỏi ban đầu: làm đúng toán mà vẫn mất điểm là chuyện có thật, nhưng cũng là chuyện luyện được. Hãy nhớ một điều: mỗi điểm gắn với một điều bạn viết ra. Chọn một câu, bấm giờ và bắt đầu từ tuần này.
+Trên AP Central, trang kì thi AP Calculus AB và AP Calculus BC có các câu tự luận đã công bố của nhiều năm, kèm hướng dẫn chấm và bài làm mẫu. Khi luyện, hãy dùng hướng dẫn chấm để xem từng bước được tính điểm thế nào. Bạn cũng có thể làm trọn [đề tự luận AB](lesson:apcalc-frq-exam-ab) hoặc [đề tự luận BC](lesson:apcalc-frq-exam-bc) của Lemonmath, có khung tự chấm từng điểm. Quay lại câu hỏi ban đầu: làm đúng toán mà vẫn mất điểm là chuyện có thật, nhưng cũng là chuyện luyện được. Hãy nhớ một điều: mỗi điểm gắn với một điều bạn viết ra. Chọn một câu, bấm giờ và bắt đầu từ tuần này.
 
 <section id="practice-ab" tabindex="-1">
 
 ## Luyện nhanh AP Calculus · Tự chấm lời giải về cực trị
 
-**Lượt A · 7 phút.** Viết lời giải trên giấy, gồm cả đơn vị và lý do. Mở hướng dẫn sau khi viết xong. Mỗi bước đủ ý được một điểm luyện tập. Đây là thang bốn điểm do Lemonmath tự soạn, không phải thang chấm chính thức của AP. Các dấu chọn chỉ dùng trên trang này.
+**Lượt A · 7 phút.** Viết lời giải trên giấy, gồm cả đơn vị và lí do. Mở hướng dẫn sau khi viết xong. Mỗi bước đủ ý được một điểm luyện tập. Đây là thang bốn điểm do Lemonmath tự soạn, không phải thang chấm chính thức của AP. Các dấu chọn chỉ dùng trên trang này.
 
 Một bể ban đầu chứa 10 lít nước. Trong khoảng $0\le t\le 4$ phút, tốc độ thay đổi lượng nước trong bể là $r(t)=6-2t$ lít/phút. Sau 4 phút, bể chứa bao nhiêu lít? Lúc nào lượng nước trong bể lớn nhất trên khoảng thời gian đã cho? Giải thích.
 
@@ -130,7 +132,7 @@ Một bể ban đầu chứa 10 lít nước. Trong khoảng $0\le t\le 4$ phút
 
 </div>
 
-**Bước tự sửa.** Che phần trên và viết một câu giải thích bằng tiếng Anh, bắt đầu bằng “The amount of water increases until…”. Nếu quên lượng nước ban đầu, hãy ôn [tích lũy và định lý cơ bản](lesson:apcalc-accumulation-ftc).
+**Bước tự sửa.** Che phần trên và viết một câu giải thích bằng tiếng Anh, bắt đầu bằng “The amount of water increases until…”. Nếu quên lượng nước ban đầu, hãy ôn [tích luỹ và định lí cơ bản](lesson:apcalc-accumulation-ftc).
 
 <details class="drill-b" id="practice-b">
 <summary>Lượt B · 7 phút · Thử lại sau 3 ngày</summary>

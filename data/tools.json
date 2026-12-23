@@ -346,6 +346,92 @@
       }
     },
     {
+      "id": "calculus-lab",
+      "cat": "visualize",
+      "icon": "∫",
+      "status": "live",
+      "added": "2026-12-23",
+      "slug": {
+        "en": "calculus-lab",
+        "vi": "phong-thi-nghiem-giai-tich"
+      },
+      "name": {
+        "en": "Calculus Lab",
+        "vi": "Phòng thí nghiệm giải tích"
+      },
+      "short": {
+        "en": "Four moving pictures for calculus: Riemann sums, f with f′ and f″, slope fields with Euler's method, and Taylor polynomials.",
+        "vi": "Bốn hình động cho giải tích: tổng Riemann, đồ thị f cùng f′ và f″, trường hướng với phương pháp Euler, đa thức Taylor."
+      },
+      "kw": {
+        "en": [
+          "calculus",
+          "ap calculus",
+          "riemann sum",
+          "trapezoid",
+          "derivative",
+          "velocity",
+          "acceleration",
+          "concavity",
+          "slope field",
+          "euler's method",
+          "taylor polynomial",
+          "lagrange error bound"
+        ],
+        "vi": [
+          "giải tích",
+          "ap calculus",
+          "tổng riemann",
+          "hình thang",
+          "đạo hàm",
+          "vận tốc",
+          "gia tốc",
+          "bề lõm",
+          "trường hướng",
+          "phương pháp euler",
+          "đa thức taylor",
+          "cận sai số lagrange",
+          "tích phân"
+        ]
+      },
+      "related": [
+        "graphing-calculator",
+        "variation-table"
+      ],
+      "deps": [
+        "assets/katex/katex.min.js"
+      ],
+      "learn": {
+        "topics": [
+          "Differentiation",
+          "Integration"
+        ],
+        "core": "11",
+        "align": [
+          [
+            "vn",
+            "Một số yếu tố giải tích: đạo hàm (lớp 11), tích phân (lớp 12)",
+            "Elements of calculus: derivatives (Grade 11), integrals (Grade 12)"
+          ],
+          [
+            "us",
+            "AP Calculus AB/BC: Unit 2, 5, 6, 7 và 10",
+            "AP Calculus AB/BC: Units 2, 5, 6, 7 and 10"
+          ],
+          [
+            "uk",
+            "A-level Pure Mathematics: đạo hàm, tích phân, phương pháp số",
+            "A-level Pure Mathematics: differentiation, integration, numerical methods"
+          ],
+          [
+            "ib",
+            "IB Diploma Mathematics: Calculus",
+            "IB Diploma Mathematics: Calculus"
+          ]
+        ]
+      }
+    },
+    {
       "id": "equation-editor",
       "cat": "teach",
       "icon": "∑",

@@ -613,3 +613,46 @@ html.tl-embed .tl-embed-credit { display: block !important; margin: 0 0 6px; tex
 .tl-learn .tl-align li { margin: .25rem 0; }
 .tl-learn p { margin: .4rem 0; }
 html.tl-embed .tl-learn { display: none; }
+
+/* ---------- Calculus Lab (23/12/2026) ---------- */
+.cl-tabs { margin-bottom: 12px; }
+.cl-tabs button { min-height: 44px; }
+.cl-tabs button.on { background: var(--lemon); color: var(--lemon-ink); }
+.cl-body { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(280px, 1fr); gap: 12px; align-items: start; }
+.cl-body > .tl-panel + .tl-panel { margin-top: 0; }
+.cl-pic svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cl-tap { cursor: crosshair; touch-action: manipulation; }
+.cl-grid { stroke: var(--line); stroke-width: 1; } .cl-axis { stroke: var(--ink); stroke-width: 1.6; }
+.cl-tick { fill: var(--muted); font: 600 14px var(--font); }
+.cl-curve { fill: none; stroke: var(--c-curve); stroke-width: 3.4; stroke-linejoin: round; }
+.cl-euler { fill: none; stroke: #D9480F; stroke-width: 3; stroke-dasharray: 9 6; stroke-linejoin: round; }
+.cl-c1 { stroke: #15803D; } .cl-c2 { stroke: #A21CAF; }
+.cl-bar { fill: var(--c-region); stroke: var(--lvl); stroke-width: 1.2; }
+.cl-seg { stroke: var(--muted); stroke-width: 1.7; stroke-linecap: round; }
+.cl-dot { fill: var(--c-pt); stroke: var(--surface); stroke-width: 2; } .cl-edot { fill: #D9480F; stroke: var(--surface); stroke-width: 2; }
+.cl-now { stroke: var(--c-pt); stroke-width: 1.6; stroke-dasharray: 4 4; }
+.cl-zone { fill: var(--c-region); opacity: .45; }
+.cl-cap { margin: .2em 0 .1em; font-weight: 600; } .cl-row + .cl-row { margin-top: 6px; }
+.cl-key { margin: 0 0 6px; font-weight: 800; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.cl-k1::before, .cl-k2::before { content: ""; display: inline-block; width: 26px; margin-right: 7px; vertical-align: 4px; border-top: 4px solid var(--c-curve); }
+.cl-k2::before { border-top: 4px dashed #D9480F; }
+.cl-pick { border: 0; margin: 0 0 10px; padding: 0; min-width: 0; } .cl-pick legend { font-weight: 800; padding: 0; margin-bottom: 4px; }
+.cl-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.cl-opts label { position: relative; cursor: pointer; }
+.cl-opts input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.cl-opts label > span { display: inline-flex; align-items: center; min-height: 44px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); font-weight: 700; font-size: .95rem; }
+.cl-opts input:checked + span { background: var(--lemon); color: var(--lemon-ink); border-color: var(--edge); }
+.cl-opts input:focus-visible + span { outline: 3px solid var(--lvl); outline-offset: 2px; }
+.cl-ctl { display: block; margin: 0 0 8px; font-weight: 700; } .cl-ctl output { color: var(--lvl-ink); font-weight: 800; font-variant-numeric: tabular-nums; }
+.cl-ctl input { display: block; width: 100%; height: 34px; margin: 0; accent-color: var(--lvl); }
+.cl-check { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; min-height: 44px; cursor: pointer; } .cl-check input { width: 22px; height: 22px; accent-color: var(--lvl); }
+#cl-read { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 10px; }
+.cl-facts { margin: 0 0 .6em; } .cl-facts > div { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px dashed var(--line); }
+.cl-facts dt { color: var(--muted); font-weight: 600; } .cl-facts dd { margin: 0; font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; }
+.cl-say { padding-left: 1.1em; margin: 0; } .cl-say li { margin: .3em 0; }
+.cl-tw { overflow-x: auto; } .cl-t { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: .93rem; } .cl-t th, .cl-t td { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: right; }
+.cl-ask { margin-top: 12px; } .cl-ask ul { margin: 0; padding-left: 1.15em; } .cl-ask li { margin: .35em 0; }
+@media (max-width: 900px) { .cl-body { grid-template-columns: minmax(0, 1fr); } }
+/* on a phone the picture stays in view while a slider below it moves */
+@media (max-width: 900px) and (min-height: 700px) { .cl-pic { position: sticky; top: calc(var(--topbar) + 4px); z-index: 2; box-shadow: 0 6px 16px rgba(0, 0, 0, .08); } }
+@media (max-width: 480px) { .cl-tabs { display: grid; grid-template-columns: 1fr 1fr; border-radius: 16px; } .cl-tick { font-size: 21px; } .cl-pic { padding: 8px 12px 8px 8px; } .cl-cap { margin: 0; line-height: 1.35; } .cl-row + .cl-row { margin-top: 3px; } }

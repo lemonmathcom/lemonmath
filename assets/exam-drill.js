@@ -19,7 +19,7 @@
       if (mark && mark.dataset.reviewUrl) skills.set(mark.dataset.drillSkill, mark.dataset);
     }
     if (!skills.size) {
-      if (!skipped) panel.textContent = vi ? 'Em đã hoàn thành lượt này. Thử giải thích lại cách làm mà không nhìn lời giải.' :
+      if (!skipped) panel.textContent = vi ? 'Bạn đã hoàn thành lượt này. Bạn thử giải thích lại cách làm mà không nhìn lời giải nhé.' :
         'Round complete. Try explaining your method without looking at the solution.';
       return;
     }

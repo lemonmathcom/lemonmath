@@ -105,7 +105,7 @@ D. The limit does not exist.
 :::
 
 :::tip The sentence template
-When you meet an "interpret" question, you do not need to invent the wording from scratch. Fill in: "At $t=$ ___ (units), the ___ is increasing/decreasing at a rate of ___ (units) per (units)." Readers of the AP exam look for exactly these pieces, so filling them in earns the marks. Practise it a few times and it will fit almost any context.
+When you meet an "interpret" question, you do not need to invent the wording from scratch. Fill in: "At $t=$ ___ (units), the ___ is increasing/decreasing at a rate of ___ (units) per (units)." Readers of the AP exam look for exactly these pieces, so filling them in earns the marks. Practice it a few times and it will fit almost any context.
 :::
 
 :::terms

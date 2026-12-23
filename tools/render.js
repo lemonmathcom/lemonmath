@@ -38,6 +38,13 @@ const KINDS = {
 // Grades 1–5 (opts.young): a primary pupil remembers a rule, so the "theorem" box gets an everyday name (16/12/2026).
 const YOUNG_KINDS = { en: { theorem: 'Remember' }, vi: { theorem: 'Em ghi nhớ' } };
 const SOLUTION = { en: 'Show solution', vi: 'Xem lời giải' };
+// :::rubric (23/12/2026, AP free response): one line per point, "part | what earns the point | how it is usually lost",
+// optional last line "> links to review". :::compare: "::lose" / "::earn" / "::why", a losing answer beside a full-mark one.
+const RUBRIC = {
+  en: { sum: (n) => 'Score this question: ' + n + ' points', lead: 'Tick a point only when your paper already shows it.', part: 'Part', lose: 'Often lost:', review: 'Review:', apx: 'Points for question' },
+  vi: { sum: (n) => 'Tự chấm câu này: ' + n + ' điểm', lead: 'Chỉ tích một điểm khi bài làm trên giấy đã có đúng điều đó.', part: 'Ý', lose: 'Hay mất điểm:', review: 'Ôn lại:', apx: 'Thang điểm câu' }
+};
+const COMPARE = { en: { lose: 'Loses the point', earn: 'Earns the point', why: 'Why?' }, vi: { lose: 'Bài mất điểm', earn: 'Bài được điểm', why: 'Vì sao?' } };
 const WARMUP = { en: { kind: 'Warm-up', sub: (n) => n + ' quick questions, about 30 seconds each', show: 'Show answer' }, vi: { kind: 'Khởi động', sub: (n) => n + ' câu nhanh, mỗi câu khoảng 30 giây', show: 'Xem đáp án' } };
 const GUESS = { en: { kind: 'Quick guess', sub: '30 seconds, no working out', reveal: 'Made your guess? See what happens' }, vi: { kind: 'Đoán nhanh', sub: '30 giây, chưa cần tính', reveal: 'Đoán xong rồi? Bấm xem' } };
 // ":::quiz kids" (N1/N7, Đợt 2, 16/12/2026): 3–5 picture or number questions for grades 1–5, in the order written, 1 point each.
@@ -224,6 +231,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
   let out = '';
   let last = 0;
   let m;
+  const foldAll = /^:::rubric\b/m.test(text); // a free-response exam: hints stay closed until asked for
   let exNo = 0, egNo = 0, qzNo = 0, anNo = 0, apx = '';
   while ((m = re.exec(text))) {
     out += parse(text.slice(last, m.index));
@@ -333,11 +341,33 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       const pts = pm ? pm[1].replace(',', '.') : '';
       out += '<section class="box box-exercise' + (PAPER ? ' paper-q' : '') + '" id="ex-' + exNo + '"' + (pts ? ' data-pts="' + pts + '"' : '') + '><div class="box-title">' + (PAPER && title ? '<span class="box-kind">' + esc(title) + '</span>' : '<span class="box-kind">' + EXERCISE[lang] + ' ' + exNo + '</span>' + (title ? ' ' + esc(title) : '')) +
         '</div><div class="box-body"><div class="ex-q">' + parse(q) + '</div>' +
-        (hint.trim() && opts.foldHints ? '<details class="ex-sol folded-hint"><summary>' + (lang === 'vi' ? 'Gợi ý' : 'Hint') + '</summary><div class="ex-hint">' + parse(hint) + '</div></details>' :
+        (hint.trim() && (opts.foldHints || foldAll) ? '<details class="ex-sol folded-hint"><summary>' + (lang === 'vi' ? 'Gợi ý' : 'Hint') + '</summary><div class="ex-hint">' + parse(hint) + '</div></details>' :
           hint.trim() ? '<div class="ex-hint"><div class="ex-hint-t">' + HINTS[lang] + '</div>' + parse(hint) + '</div>' : '') +
         (sol.trim() ? '<details class="ex-sol"><summary>' + SOLUTION[lang] + '</summary><div class="ex-sol-b">' + parse(sol) + '</div></details>' : '') +
         '<div class="ex-write" aria-hidden="true"></div></div></section>';
       if (sol.trim()) apx += '<div class="pa-item"><b>' + (PAPER && title ? esc(title) : EXERCISE[lang] + ' ' + exNo) + '.</b>' + parse(sol) + '</div>';
+    } else if (type === 'rubric') {
+      const R = RUBRIC[lang];
+      const bare = (t) => parse(t).replace(/^<p>|<\/p>\s*$/g, '').trim();
+      const rows = [], review = [];
+      body.split('\n').map((l) => l.trim()).filter(Boolean).forEach((l) => {
+        if (/^>\s*/.test(l)) { review.push(l.replace(/^>\s*/, '')); return; }
+        const c = l.split(/\s+\|\s+/);
+        if (c.length < 2 || c.length > 3) throw new Error(':::rubric: dòng phải có dạng "ý | được điểm khi | hay mất điểm": "' + l + '"');
+        rows.push(c);
+      });
+      const li = (c, i, box) => '<li>' + (box ? '<label><input type="checkbox" autocomplete="off"> ' : '☐ ') + '<b class="rb-p">P' + (i + 1) + (c[0] === '-' ? '' : ' · ' + R.part + ' ' + esc(c[0])) + '</b> <span class="rb-t">' + bare(c[1]) + '</span>' + (box ? '</label>' : '') +
+        (c[2] && box ? '<div class="rb-lose"><b>' + R.lose + '</b> ' + bare(c[2]) + '</div>' : '') + '</li>';
+      out += '<details class="box box-rubric" data-rubric="' + rows.length + '" data-q="' + exNo + '"><summary>' + esc(title || R.sum(rows.length)) + '</summary><div class="box-body"><p class="rb-lead">' + R.lead + '</p><ol class="rb-list">' +
+        rows.map((c, i) => li(c, i, true)).join('') + '</ol>' + (review.length ? '<p class="rb-review"><b>' + R.review + '</b> ' + bare(review.join(' ')) + '</p>' : '') + '</div></details>';
+      apx += '<div class="pa-item"><b>' + R.apx + ' ' + exNo + '.</b><ol class="rb-print">' + rows.map((c, i) => li(c, i, false)).join('') + '</ol></div>';
+    } else if (type === 'compare') {
+      const C = COMPARE[lang], bits = body.split(/^::(lose|earn|why)[ \t]*$/m), P = {};
+      for (let k = 1; k < bits.length; k += 2) P[bits[k]] = bits[k + 1];
+      if (!P.lose || !P.earn) throw new Error(':::compare cần đủ hai phần ::lose và ::earn');
+      out += '<section class="box box-compare"><div class="box-title">' + esc(title) + '</div><div class="box-body">' + (bits[0].trim() ? parse(bits[0]) : '') +
+        '<div class="cmp-two"><div class="cmp-side cmp-lose"><p class="cmp-h">✗ ' + C.lose + '</p>' + parse(P.lose) + '</div><div class="cmp-side cmp-earn"><p class="cmp-h">✓ ' + C.earn + '</p>' + parse(P.earn) + '</div></div>' +
+        (P.why ? '<div class="cmp-why"><p class="cmp-h">' + C.why + '</p>' + parse(P.why) + '</div>' : '') + '</div></section>';
     } else if (type === 'warmup') {
       // :::warmup  "? question" / "= answer" lines: quick recall questions before the mini test, not marked or logged (N2, Đợt 1)
       const items = [];

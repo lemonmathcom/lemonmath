@@ -11,7 +11,7 @@ minutes: 40
 - Differentiate inverse trigonometric functions and find second derivatives.
 :::
 
-Some functions do not stand alone: one sits inside another, or two variables are tangled together in one equation and cannot be separated. How do we differentiate then? Unit 3 answers that, and it completes the toolkit of differentiation. From here on, the chain rule appears in nearly every AP Calculus question, often hidden inside a context or a table. Implicit differentiation is the key to the related-rates problems of Unit 4. The derivative of an inverse function at a point is a favourite multiple-choice item that many students find strange at first. Do not worry: practise it a few times and it becomes automatic.
+Some functions do not stand alone: one sits inside another, or two variables are tangled together in one equation and cannot be separated. How do we differentiate then? Unit 3 answers that, and it completes the toolkit of differentiation. From here on, the chain rule appears in nearly every AP Calculus question, often hidden inside a context or a table. Implicit differentiation is the key to the related-rates problems of Unit 4. The derivative of an inverse function at a point is a favourite multiple-choice item that many students find strange at first. Do not worry: practice it a few times and it becomes automatic.
 
 ## The chain rule
 

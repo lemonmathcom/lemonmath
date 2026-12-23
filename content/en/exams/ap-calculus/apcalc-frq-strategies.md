@@ -12,7 +12,7 @@ type: guide
 - Avoid the presentation errors that cost points even when the mathematics is right.
 :::
 
-Have you ever done the mathematics correctly and still lost points? On the free-response section of AP Calculus, it happens all the time. This section is half of your AP Calculus score: six questions of nine points each. Unlike the multiple-choice section, every point is tied to something you write down. Many students understand the calculus but lose points on presentation, and the remedy is concrete: learn what graders look for, and practise writing it. See the [published scoring guidelines and sample responses on AP Central](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions). The practice at the end uses Lemonmath’s own criteria. Do read the scoring guidelines for a few recent questions yourself.
+Have you ever done the mathematics correctly and still lost points? On the free-response section of AP Calculus, it happens all the time. This section is half of your AP Calculus score: six questions of nine points each. Unlike the multiple-choice section, every point is tied to something you write down. Many students understand the calculus but lose points on presentation, and the remedy is concrete: learn what graders look for, and practice writing it. See the [published scoring guidelines and sample responses on AP Central](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions). The practice at the end uses Lemonmath’s own criteria. Do read the scoring guidelines for a few recent questions yourself.
 
 Cover your working and leave just the conclusion about a maximum. If a reader asks “How do you know?”, which line would you uncover?
 
@@ -60,6 +60,8 @@ What makes a justification earn its point? Graders award it only when the reason
 | A derivative value exists (MVT) | "$f$ is differentiable, hence continuous, on $[a,b]$, and $\dfrac{f(b)-f(a)}{b-a}=m$, so ..." |
 | Over- or underestimate | Tie it to monotonicity (left and right sums) or concavity (tangent lines, trapezoids). |
 
+To see how each of these sentences wins or loses a point, visit the [justification lab](lesson:apcalc-justification-lab): every trap has a losing answer beside a full-mark one.
+
 Two small habits help. First, state the **hypotheses** of a theorem before using it: continuity for the intermediate value theorem, differentiability for the mean value theorem. Why? Because a theorem only works when its hypotheses hold, and graders want to see that you know it. Second, interpret answers **in context, with units**. For example: "At time $t=3$ hours, the amount of water in the tank is decreasing at a rate of $2.5$ litres per hour."
 
 ## A worked example with an illustrative scoring
@@ -99,15 +101,15 @@ Now look back at the question and see where points could disappear even with cor
 Every one of these is cured by habit, not by more calculus. Before you hand in a paper, read your work once against this list.
 :::
 
-:::tip How to practise in the last six weeks
+:::tip How to practice in the last six weeks
 1. Each week, do two released free-response questions under time: $15$ minutes each.
 2. Grade yourself with the official scoring guideline, point by point, as strictly as a real grader would.
 3. Copy every justification you missed into your error log, in the exact form the guideline uses.
 4. Read the scoring commentary for one question a week: it shows real student responses and why each point was or was not earned.
-Do not worry if your first self-scored papers look low. Log the errors, practise again, and the score will climb.
+Do not worry if your first self-scored papers look low. Log the errors, practice again, and the score will climb.
 :::
 
-The AP Calculus AB and AP Calculus BC exam pages on AP Central have released questions from past years, with scoring guidelines and sample responses. Use the guidelines to see how the graders award points for each step. To come back to where we began: losing points with correct mathematics is real, but it can be trained away. Remember that every point is tied to something you write down. Pick one question, set a timer and begin this week.
+The AP Calculus AB and AP Calculus BC exam pages on AP Central have released questions from past years, with scoring guidelines and sample responses. Use the guidelines to see how the graders award points for each step. You can also take Lemonmath's full [AB free-response exam](lesson:apcalc-frq-exam-ab) or [BC free-response exam](lesson:apcalc-frq-exam-bc), each with a point-by-point key. To come back to where we began: losing points with correct mathematics is real, but it can be trained away. Remember that every point is tied to something you write down. Pick one question, set a timer and begin this week.
 
 <section id="practice-ab" tabindex="-1">
 

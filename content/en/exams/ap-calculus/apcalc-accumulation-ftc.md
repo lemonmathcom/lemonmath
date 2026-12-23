@@ -122,7 +122,7 @@ Distance: $v<0$ on $(0,2)$ and $v>0$ on $(2,5)$, so the distance is $\left|\disp
 :::
 
 :::tip On the calculator section
-When a rate is given by a formula on a calculator part, write the integral with its limits first, for example $\displaystyle\int_0^{10}R(t)\,dt$, then the value correct to three decimal places. The written setup earns a point on its own. Back to the opening question: how much has accumulated? The answer is always the integral of the rate, with the right units. Practise below until writing the limits and units comes without thinking.
+When a rate is given by a formula on a calculator part, write the integral with its limits first, for example $\displaystyle\int_0^{10}R(t)\,dt$, then the value correct to three decimal places. The written setup earns a point on its own. Back to the opening question: how much has accumulated? The answer is always the integral of the rate, with the right units. Practice below until writing the limits and units comes without thinking.
 :::
 
 :::terms

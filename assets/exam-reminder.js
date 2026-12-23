@@ -43,7 +43,7 @@
     return b;
   };
   const unavailable = () => {
-    note.textContent = vi ? 'Trình duyệt không lưu được lịch. Em vẫn có thể làm lượt B bất cứ lúc nào.' :
+    note.textContent = vi ? 'Trình duyệt không lưu được lịch. Bạn vẫn có thể làm lượt B bất cứ lúc nào.' :
       'This browser could not save your reminder. Round B is always available.';
   };
   function save(dates) {
@@ -96,7 +96,7 @@
     if (offered && ids.includes(currentId) && !dates[currentId]) {
       const invite = button(vi ? 'Nhắc ôn sau 3 ngày' : 'Remind me in 3 days', () => change(currentId, day(new Date(), 3)));
       const info = document.createElement('p');
-      info.textContent = vi ? 'Chỉ lưu ngày hẹn trên máy này. Lời nhắc hiện khi em mở lại trang Ôn thi hoặc bài này.' :
+      info.textContent = vi ? 'Chỉ lưu ngày hẹn trên máy này. Lời nhắc hiện khi bạn mở lại trang Ôn thi hoặc bài này.' :
         'Only the due date is saved on this device. Return to Exams or this lesson to see your reminder.';
       note.append(invite, info);
     }

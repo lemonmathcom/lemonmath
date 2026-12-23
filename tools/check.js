@@ -118,6 +118,15 @@ function stats(file) {
       });
       return s;
     }
+    // AP free-response paper: 6 questions, each followed by a :::rubric box with exactly 9 points
+    const rubrics = body.match(/^:::rubric[^\n]*\n[\s\S]*?^:::[ \t]*$/gm) || [];
+    if (rubrics.length) {
+      if (nEx !== 6 || rubrics.length !== nEx) problem(file + ': đề tự luận AP cần 6 câu, mỗi câu một hộp :::rubric (đang có ' + nEx + ' câu, ' + rubrics.length + ' thang điểm)');
+      rubrics.forEach((b, k) => { const n = b.split('\n').filter((l) => / \| /.test(l)).length; if (n !== 9) problem(file + ': thang điểm câu ' + (k + 1) + ' có ' + n + ' điểm (cần 9)'); });
+      if (nSol !== nEx) problem(file + ': số lời giải (' + nSol + ') khác số câu (' + nEx + ')');
+      s.quiz = 'rubric-' + rubrics.length;
+      return s;
+    }
     if (nEx < 10) problem(file + ': đề luyện chỉ có ' + nEx + ' câu (cần ≥ 10)');
     if (nSol !== nEx) problem(file + ': số lời giải (' + nSol + ') khác số câu (' + nEx + ')');
     return s;

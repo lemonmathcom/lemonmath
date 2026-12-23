@@ -5,7 +5,7 @@ minutes: 100
 type: test
 ---
 
-Bạn đã sẵn sàng cho phần chỉ có ở BC chưa? Đây là trọn phần trắc nghiệm theo cấu trúc đề AP Calculus BC từ tháng 5/2027. Trong đề thật, khoảng 60% điểm đến từ nội dung AB. Vì nội dung AB đã có trong [đề luyện AB](lesson:apcalc-practice-exam-ab), đề luyện này tập trung vào các unit chỉ có ở BC: 27 trên 42 câu về phương pháp Euler và mô hình logistic, kĩ thuật tích phân nâng cao, hàm tham số, hàm véc-tơ, toạ độ cực và chuỗi. Mọi câu hỏi đều do Lemonmath soạn: đây không phải câu hỏi AP thật, nhưng bám theo các unit và kiểu câu chính thức. Phần trắc nghiệm chiếm một nửa điểm AP. Với nửa còn lại, hãy luyện các câu tự luận đã công bố cùng bài [Các dạng câu tự luận AP Calculus và cách trình bày](lesson:apcalc-frq-strategies).
+Bạn đã sẵn sàng cho phần chỉ có ở BC chưa? Đây là trọn phần trắc nghiệm theo cấu trúc đề AP Calculus BC từ tháng 5/2027. Trong đề thật, khoảng 60% điểm đến từ nội dung AB. Vì nội dung AB đã có trong [đề luyện AB](lesson:apcalc-practice-exam-ab), đề luyện này tập trung vào các unit chỉ có ở BC: 27 trên 42 câu về phương pháp Euler và mô hình logistic, kĩ thuật tích phân nâng cao, hàm tham số, hàm véc-tơ, toạ độ cực và chuỗi. Mọi câu hỏi đều do Lemonmath soạn: đây không phải câu hỏi AP thật, nhưng bám theo các unit và kiểu câu chính thức. Phần trắc nghiệm chiếm một nửa điểm AP. Nửa còn lại nằm ở [đề tự luận BC](lesson:apcalc-frq-exam-bc), có thang điểm từng ý. Nếu chưa quen cách trình bày, bạn đọc trước bài [Các dạng câu tự luận AP Calculus](lesson:apcalc-frq-strategies).
 
 Lúc chữa bài, chia những câu còn vướng thành hai nhóm. Nhóm nào cần kiến thức riêng của BC? Nhóm nào có thể giải bằng kiến thức chung với AB?
 

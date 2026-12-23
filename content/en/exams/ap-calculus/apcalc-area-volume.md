@@ -12,7 +12,7 @@ minutes: 45
 - (BC) Find the length of a curve.
 :::
 
-Picture a plot of land with a curved edge on each side. How would you measure its area? Unit 8 asks questions of exactly this kind, and it supplies one of the most predictable free-response questions on the exam. You are given a region $R$ bounded by two curves, then asked for its area, for the volume of a solid with $R$ as its base, and for the volume when $R$ is revolved around a line. It usually sits in the calculator part. The calculator does the arithmetic, so the points come from a correct integral with correct limits. That setup is the skill we practise here.
+Picture a plot of land with a curved edge on each side. How would you measure its area? Unit 8 asks questions of exactly this kind, and it supplies one of the most predictable free-response questions on the exam. You are given a region $R$ bounded by two curves, then asked for its area, for the volume of a solid with $R$ as its base, and for the volume when $R$ is revolved around a line. It usually sits in the calculator part. The calculator does the arithmetic, so the points come from a correct integral with correct limits. That setup is the skill we practice here.
 
 ## Average value
 

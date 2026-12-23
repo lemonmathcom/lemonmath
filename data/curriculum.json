@@ -2,13 +2,37 @@
   "site": {
     "name": "Lemonmath",
     "url": "https://lemonmath.com",
-    "contact": { "email": "support@lemonmath.com", "phone": "+84396281258", "phoneShow": "+84 396 281 258", "social": { "x": "https://x.com/Lemonmathcom", "whatsapp": "https://wa.me/84396281258", "telegram": "https://t.me/+84396281258", "facebook": "https://www.facebook.com/lemonmathcom", "messenger": "https://m.me/lemonmathcom", "zalo": "https://zalo.me/0396281258" } },
-    "analytics": { "cloudflare": "6a74655cf2b249db96db252439a4f446" },
-    "verify": { "google": "uasMEvj5Mx2JKhXh_ibckxpB1MWIHRTAvvNPT0LKwj0" },
-    "live": { "firebase": "https://lemonmathlive-default-rtdb.asia-southeast1.firebasedatabase.app" },
+    "contact": {
+      "email": "support@lemonmath.com",
+      "phone": "+84396281258",
+      "phoneShow": "+84 396 281 258",
+      "social": {
+        "x": "https://x.com/Lemonmathcom",
+        "whatsapp": "https://wa.me/84396281258",
+        "telegram": "https://t.me/+84396281258",
+        "facebook": "https://www.facebook.com/lemonmathcom",
+        "messenger": "https://m.me/lemonmathcom",
+        "zalo": "https://zalo.me/0396281258"
+      }
+    },
+    "analytics": {
+      "cloudflare": "6a74655cf2b249db96db252439a4f446"
+    },
+    "verify": {
+      "google": "uasMEvj5Mx2JKhXh_ibckxpB1MWIHRTAvvNPT0LKwj0"
+    },
+    "live": {
+      "firebase": "https://lemonmathlive-default-rtdb.asia-southeast1.firebasedatabase.app"
+    },
     "api": "https://lemonmath-api.chanh101.workers.dev",
-    "math": { "mode": "hybrid", "keep": 25 },
-    "hosting": { "pages": false, "maxFiles": 20000 },
+    "math": {
+      "mode": "hybrid",
+      "keep": 25
+    },
+    "hosting": {
+      "pages": false,
+      "maxFiles": 20000
+    },
     "indexnow": "5731d72b4656e910560e8277e9c0c104"
   },
   "grades": [
@@ -4958,8 +4982,8 @@
           "vi": "Làm quen với AP Calculus",
           "en": "Getting started with AP Calculus",
           "summary": {
-            "vi": "AB khác BC thế nào, cấu trúc đề, cách học.",
-            "en": "How AB differs from BC, the exam format and how to study."
+            "vi": "AB khác BC thế nào, bài chẩn đoán 18 câu, cầu nối từ Toán 11–12.",
+            "en": "How AB differs from BC, an 18-question diagnostic and a bridge from Grade 11–12 math."
           },
           "lessons": [
             {
@@ -4967,6 +4991,18 @@
               "vi": "AP Calculus AB/BC gồm những gì và cách ôn",
               "en": "What AP Calculus AB/BC tests and how to prepare",
               "minutes": 25
+            },
+            {
+              "id": "apcalc-diagnostic",
+              "vi": "Bài chẩn đoán: nên thi AB hay BC?",
+              "en": "Diagnostic: should you take AB or BC?",
+              "minutes": 35
+            },
+            {
+              "id": "apcalc-gdpt-bridge",
+              "vi": "Từ Toán 11–12 sang AP Calculus",
+              "en": "From Vietnam's Grade 11–12 math to AP Calculus",
+              "minutes": 30
             }
           ]
         },
@@ -5078,8 +5114,8 @@
           "vi": "Tự luận và đề luyện",
           "en": "Free response and practice exams",
           "summary": {
-            "vi": "Các dạng câu tự luận quen thuộc và đề luyện AB, BC.",
-            "en": "Common free-response types and AB and BC practice exams."
+            "vi": "Cách viết lập luận được điểm, Desmos, đề trắc nghiệm và tự luận đầy đủ cho AB và BC.",
+            "en": "Reasons that score, Desmos, and full multiple-choice and free-response practice for AB and BC."
           },
           "lessons": [
             {
@@ -5089,16 +5125,46 @@
               "minutes": 35
             },
             {
+              "id": "apcalc-justification-lab",
+              "vi": "Phòng luyện lập luận: viết sao cho được điểm",
+              "en": "Justification lab: how to write reasons that score",
+              "minutes": 45
+            },
+            {
+              "id": "apcalc-desmos-bluebook",
+              "vi": "Desmos trong Bluebook: 7 thao tác",
+              "en": "Desmos in Bluebook: 7 moves",
+              "minutes": 35
+            },
+            {
               "id": "apcalc-practice-exam-ab",
               "vi": "Đề luyện AP Calculus AB",
               "en": "AP Calculus AB practice exam",
               "minutes": 100
             },
             {
+              "id": "apcalc-frq-exam-ab",
+              "vi": "Đề tự luận AP Calculus AB, chấm từng điểm",
+              "en": "AP Calculus AB free-response exam, point by point",
+              "minutes": 90
+            },
+            {
               "id": "apcalc-practice-exam-bc",
               "vi": "Đề luyện AP Calculus BC",
               "en": "AP Calculus BC practice exam",
               "minutes": 100
+            },
+            {
+              "id": "apcalc-frq-exam-bc",
+              "vi": "Đề tự luận AP Calculus BC, chấm từng điểm",
+              "en": "AP Calculus BC free-response exam, point by point",
+              "minutes": 90
+            },
+            {
+              "id": "apcalc-final-week",
+              "vi": "Tuần cuối và tờ tóm tắt A4",
+              "en": "The final week and one-page A4 summaries",
+              "minutes": 20
             }
           ]
         }

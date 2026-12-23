@@ -129,7 +129,7 @@ A population satisfies $\dfrac{dP}{dt}=0.2P\left(1-\dfrac{P}{1000}\right)$ with 
 - **Wrong branch.** Once you have $y^2=\dots$, do not rush to take the positive root: the initial condition decides the sign of the root.
 - **Dividing by zero.** To separate $\dfrac{dy}{dx}=xy$ we must divide by $y$, so the constant solution $y=0$ is lost. This is fine when $y(0)\ne0$.
 - **Domain.** A solution such as $y=\dfrac{1}{1-x}$ through $(0,1)$ only lives on $x<1$, so remember that it is valid only on an interval.
-From start to finish the aim is the same: from a rate of change, find the quantity itself. Keep to the steps above and practise with the exercises below until they feel natural.
+From start to finish the aim is the same: from a rate of change, find the quantity itself. Keep to the steps above and practice with the exercises below until they feel natural.
 :::
 
 :::terms

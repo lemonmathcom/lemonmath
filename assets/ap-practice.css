@@ -1,0 +1,36 @@
+/* AP free-response practice: point-by-point self-marking, a losing answer beside a full-mark one, timer (assets/ap-practice.js). */
+.box-rubric { border-color: #B45309; }
+.box-rubric > summary { padding: 12px 16px; cursor: pointer; font-weight: 800; background: var(--surface2); color: var(--ink); min-height: 44px; }
+.box-rubric[open] > summary { border-bottom: 1px solid var(--line); }
+.rb-lead { color: var(--muted); }
+.rb-list { list-style: none; margin: 0; padding: 0; }
+.rb-list > li { padding: 10px 0; border-top: 1px solid var(--line); }
+.rb-list > li:first-child { border-top: 0; }
+.rb-list label { display: block; cursor: pointer; padding: 4px 0 4px 2.1rem; text-indent: -2.1rem; }
+.rb-list label .katex { text-indent: 0; }
+.rb-list input { width: 1.3rem; height: 1.3rem; margin: 0 .8rem 0 0; vertical-align: -.2rem; accent-color: #B45309; }
+.rb-p { white-space: nowrap; margin-right: .35em; }
+.rb-lose { padding-left: 2.1rem; color: var(--muted); font-size: .95em; }
+.rb-sum, .frq-sum { font-weight: 800; margin-top: .8em; }
+.rb-review { margin-top: .4em; }
+.frq-total { border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); padding: 6px 18px 14px; margin: 1.4em 0; }
+.frq-total:empty { display: none; }
+.frq-rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5em, 1fr)); gap: 2px 18px; padding: 0; list-style: none; margin: 0 0 .6em; }
+.frq-next, .unit-h { font-weight: 800; margin-bottom: .3em; }
+[data-frq-min] { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: .6em 0 1.2em; }
+.frq-clock { font-weight: 800; font-variant-numeric: tabular-nums; font-size: 1.15rem; }
+.is-over .frq-clock { font-size: 1rem; color: var(--link); }
+.cmp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: .8em 0; }
+.cmp-side { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; background: var(--surface); min-width: 0; overflow-x: auto; }
+.cmp-lose { border-top: 5px solid #C2410C; }
+.cmp-earn { border-top: 5px solid #15803D; }
+.cmp-h { font-weight: 800; margin: 0 0 .35em; }
+.cmp-side > :last-child, .cmp-why > :last-child { margin-bottom: 0; }
+.unit-res { border: 1px solid var(--line); border-left: 5px solid var(--lvl); border-radius: 12px; background: var(--surface); padding: 12px 18px; margin: 1.2em 0; }
+.unit-res ol { margin: 0; padding-left: 1.3em; }
+@media (max-width: 720px) { .cmp-two { grid-template-columns: 1fr; } }
+@media print {
+  .box-rubric, .frq-total, [data-frq-min], .unit-res { display: none !important; }
+  .cmp-two { gap: 4mm; } .cmp-side { padding: 1.5mm 2.5mm; break-inside: avoid; }
+  .rb-print { list-style: none; padding: 0; margin: 0; }
+}

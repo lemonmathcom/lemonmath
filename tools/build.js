@@ -510,8 +510,12 @@ const ANALYTICS = (function () {
 function resolveLinks(html, dir, lang, where) {
   const assetsPrefix = px.relative(dir || '.', 'assets') + '/';
   html = html.replace(/(src|href)="\/?assets\//g, (m, attr) => attr + '="' + assetsPrefix);
-  return html.replace(/href="(lesson|grade|exam|review):([^"]*)"/g, (m, kind, id) => {
+  return html.replace(/href="(lesson|grade|exam|review|tool):([^"]*)"/g, (m, kind, id) => {
     let target;
+    if (kind === 'tool') { // [..](tool:<id>) or (tool:<id>#<tab>): a LemonMath tool page
+      const [tid, hash] = id.split('#'), t = TOOLS && TOOLS.live.find((x) => x.id === tid);
+      if (t) return 'href="' + relDir(dir, toolDir(lang, t)) + (hash ? '#' + hash : '') + '"';
+    }
     if (kind === 'lesson' && byId[id] && lessons.indexOf(byId[id]) !== -1) target = lessonDir(lang, byId[id]);
     if (kind === 'grade') { const g = grades.find((x) => String(x.n) === id); if (g) target = gradeDir(lang, g); }
     if (kind === 'exam') { const e = exams.find((x) => x.id === id); if (id === '') target = examsDir(lang); else if (e) target = examTarget(lang, e); }
@@ -1521,6 +1525,8 @@ function textbookLine(lang, id) {
     '</small><details><summary>📚 Bài này trong sách giáo khoa</summary>' + text + '</details></div>';
 }
 
+// free-response practice boxes (:::rubric, :::compare), the timer and the diagnostic's topic table (23/12/2026)
+const AP_BOXES = /data-rubric|box-compare|class="unit-map"|data-frq-min/;
 function lessonPage(lang, ls) {
   const hasLab = !ls.grade.exam;
   const T = UI[lang], d = lessonDir(lang, ls), alt = lessonDir(other(lang), ls), ch = ls.chapter, g = ls.grade;
@@ -1606,9 +1612,9 @@ function lessonPage(lang, ls) {
     math: r.math > 0 || !!miniTests?.math, level: g.level, side: { grade: g, lesson: ls.id, chapter: ch.id },
     documentCredit: meta.source && meta.source + (meta.year ? ' (' + meta.year + ')' : ''),
     // function graphs can be opened as interactive JSXGraph pictures; "Check yourself" boxes check typed answers (MathLive optional)
-    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : [], g.exam ? [] : ['assets/why-lessons.css'], hasLab ? ['assets/lesson-labs.css'] : []),
+    styles: (video ? ['assets/skill-video/player.css'] : []).concat(quick ? [checks.style] : [], drill ? ['assets/exam-drill.css'] : [], AP_BOXES.test(r.html) ? ['assets/ap-practice.css'] : [], g.exam ? [] : ['assets/why-lessons.css'], hasLab ? ['assets/lesson-labs.css'] : []),
     lightPrint: !!drill,
-    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : [], hasLab ? ['assets/lesson-labs.js'] : []),
+    scripts: (video ? ['assets/skill-video/player.js'] : []).concat(isPaper ? [] : ['assets/mistakes.js', 'assets/learn.js'], r.html.indexOf('data-graph=') >= 0 ? ['assets/graph.js'] : [], r.html.indexOf('box-answer') >= 0 ? ['assets/tools/expr.js', 'assets/answer.js'] : [], /data-rubric|class="unit-map"|data-frq-min/.test(r.html) ? ['assets/ap-practice.js'] : [], drill ? ['assets/exam-drill.js', 'assets/exam-reminder.js'] : [], hasLab ? ['assets/lesson-labs.js'] : []),
     jsonld: [crumbLD([{ name: T.home, url: abs(homeDir(lang)) }, { name: gName(lang, g), url: abs(gradeDir(lang, g)) }, { name: ch[lang], url: abs(chapterDir(lang, ch)) }, { name: meta.title, url: abs(d) }]), learning]
   }), C.modified);
 }
@@ -2867,6 +2873,7 @@ function writePwa() {
         const html = fs.readFileSync(f, 'utf8');
         h.update(u); h.update(html);
         if (html.includes(checks.style)) assets.add('/' + checks.style);
+        ['ap-practice.js', 'ap-practice.css'].forEach((f) => { if (html.includes('assets/' + f)) assets.add('/assets/' + f); });
         if (html.includes('assets/exam-drill.js')) {
           assets.add('/assets/exam-reminder.js');
           assets.add('/assets/exam-drill.js');
