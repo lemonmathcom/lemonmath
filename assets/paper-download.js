@@ -62,6 +62,24 @@
     Array.prototype.slice.call(c.querySelectorAll('[id]')).forEach(function (n) { n.removeAttribute('id'); });
     return c;
   }
+  // a short answer written as paragraphs ("4500", "a) x = −7; b) x = 2.") goes on the same line as "Câu 1. Đáp án:",
+  // to save room on the answer pages (23/12/2026, chủ dự án: "ưu tiên đáp án ở cùng dòng để tiết kiệm số trang").
+  // Paragraphs are joined with "; " unless one already ends in punctuation. A picture, a table, a list or a displayed
+  // formula keeps the answer on lines of its own.
+  function inlineAnswer(nodes) {
+    var ps = nodes.filter(function (x) { return x.nodeType === 1; });
+    if (!ps.length || ps.some(function (x) { return !x.matches('p') || x.querySelector('img, table, ol, ul, figure, div, [data-d], .katex-display'); })) return nodes;
+    var html = '';
+    nodes.forEach(function (x) {
+      var part = x.nodeType === 1 ? x.innerHTML.trim() : esc(x.textContent.trim());
+      if (!part) return;
+      if (html) html += /[.;:,!?]$/.test(html.replace(/<[^>]*>/g, '').trim()) ? ' ' : '; ';
+      html += part;
+    });
+    var span = d.createElement('span');
+    span.innerHTML = html;
+    return [span];
+  }
   function inner(nodes) { return nodes.map(function (n) { return n.outerHTML || esc(n.textContent); }).join(''); }
   function kids(node, skip) {
     return Array.prototype.slice.call(node.childNodes).filter(function (n) {
@@ -102,6 +120,7 @@
           var a = answer ? kids(answer, 'strong') : [];
           if (answer) answer.remove();
           var label = s.querySelector('h4'); if (label) label.remove();
+          a = inlineAnswer(a);
           var blocky = a.some(function (x) { return x.nodeType === 1 && x.matches('p, div, ol, ul, table, figure'); });
           key.push('<div class="tq-q lp-dl-key"><div class="tq-stem"><b>' + T.q + ' ' + m + '.</b> <b>' + T.answer + ':</b>' +
             (blocky ? '</div><div class="tq-ka-b">' + inner(a) + '</div>' : ' <span class="tq-ka">' + inner(a) + '</span></div>') +
