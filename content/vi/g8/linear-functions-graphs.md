@@ -11,7 +11,7 @@ minutes: 20
 - Dùng hàm số và đồ thị để giải một số bài toán thực tế.
 :::
 
-Bạn đi thuê một chiếc xe đạp. Cửa hàng thu 20 nghìn đồng để mở khoá và 15 nghìn đồng mỗi giờ. Thuê $x$ giờ hết $y=15x+20$ nghìn đồng. Sau $3$ giờ, bạn trả bao nhiêu? Và nếu đặt các điểm $(x; y)$ lên mặt phẳng toạ độ, chúng tạo thành hình gì?
+Bạn thuê một chiếc xe đạp với phí mở khoá là 20 nghìn đồng. Bạn trả thêm 15 nghìn đồng cho mỗi giờ thuê. Sau $x$ giờ, số tiền bạn phải trả là $y=15x+20$ nghìn đồng. Nếu thuê $3$ giờ, bạn sẽ trả bao nhiêu? Hãy thử đánh dấu các điểm $(x; y)$ ứng với những thời gian thuê khác nhau trên mặt phẳng toạ độ. Bạn có nhận xét gì về vị trí của chúng?
 
 ## Hàm số bậc nhất
 
@@ -92,7 +92,7 @@ Muốn vẽ đồ thị, ta xác định hai điểm phân biệt thuộc đồ 
 
 Vì sao lại như vậy? Đồ thị $y=ax$ là đường thẳng qua gốc toạ độ. Bây giờ so sánh với $y=ax+b$: với cùng $x$, tung độ chỉ thay đổi thêm $b$. Mọi điểm đều được dịch theo phương thẳng đứng một đoạn như nhau, nên chúng vẫn tạo thành đường thẳng.
 
-Vì hai điểm là đủ, ta nên chọn hai điểm dễ tính nhất. Có hai cách chọn thường thuận tiện:
+Bạn chỉ cần hai điểm phân biệt để xác định một đường thẳng. Vậy chọn những điểm nào để tính toạ độ cho nhanh? Hãy thử hai cách sau.
 
 - Nếu $b\ne0$, cho $x=0$ được $P(0; b)$ trên trục tung; cho $y=0$ được $Q\left(-\dfrac ba; 0\right)$ trên trục hoành.
 - Nếu $b=0$, đồ thị qua $O(0; 0)$, nên chỉ cần thêm một điểm nữa. Chọn $x=1$ để được $(1; a)$.
@@ -206,15 +206,15 @@ Công thức có dạng bậc nhất. Vì $0\le t\le15$, đồ thị thực tế
 - Khi $b\ne0$, thường chọn hai điểm $P(0; b)$ và $Q\left(-\dfrac ba; 0\right)$.
 - Khi $b=0$, đồ thị đi qua $O(0; 0)$; chọn thêm một điểm để vẽ.
 - Trong tình huống thực tế, luôn xét điều kiện của biến trước khi chọn phần đồ thị phù hợp.
-Quay lại chuyện thuê xe đạp: tiền thuê theo giờ là một hàm số bậc nhất, nên các điểm biểu diễn nó nằm trên một đường thẳng, và chỉ cần hai điểm là vẽ được. Bạn nhớ một điều: hai điểm phân biệt là đủ. Bạn làm thêm vài bài luyện tập để quen tay nhé.
+Trở lại với chiếc xe đạp, bạn hãy so sánh chi phí ở hai thời điểm thuê cách nhau một giờ. Khoản nào giữ nguyên và khoản nào làm tổng tiền tăng lên? Điều đó giúp bạn giải thích vì sao các điểm biểu diễn thời gian thuê và số tiền phải trả cùng nằm trên một đường thẳng.
 
-Đồ thị hàm số bậc nhất là một đường thẳng, nên chỉ cần hai điểm là bạn đã vẽ được. Hai giao điểm với hai trục toạ độ thường là hai điểm dễ tìm nhất.
+Để vẽ đồ thị hàm số bậc nhất, bạn chỉ cần tìm hai điểm phân biệt. Nếu đường thẳng cắt hai trục tại hai điểm khác nhau, bạn có thể chọn ngay hai giao điểm ấy.
 
 ## Luyện tập
 
-Bạn hãy tự làm từng bài trước, rồi mới xem lời giải. Làm sai một lần cũng không sao, vì chính chỗ sai giúp bạn nhớ lâu hơn.
+Bạn hãy thử giải từng bài trước khi mở lời giải. Nếu kết quả khác nhau, hãy tìm bước đầu tiên mà cách làm của bạn khác với lời giải rồi kiểm tra lại bước ấy.
 
-**Gợi ý cho bài đầu.** Biến xuất hiện với số mũ nào trong mỗi công thức?
+**Gợi ý cho bài đầu.** Bạn hãy tìm số mũ của biến trong từng công thức. Nhớ kiểm tra xem hệ số của biến bậc nhất có bằng không hay không.
 
 :::exercise
 Công thức nào sau đây cho hàm số bậc nhất? Hãy xác định $a$, $b$.

@@ -11,9 +11,9 @@ minutes: 25
 - Nhận biết hai đường thẳng song song, trùng nhau hoặc cắt nhau.
 :::
 
-Giả sử một đoạn đường dốc lên cao $3$ m khi người đi tiến ngang $40$ m. Để nói đường này dốc nhiều hay ít, ta so sánh độ cao tăng thêm với quãng đường đi ngang: $\dfrac{3}{40}=0{,}075$. Con số này cho biết mỗi mét đi ngang, đường lên cao thêm $0{,}075$ m, tức độ dốc là $7{,}5\%$.
+Một đoạn đường lên cao $3$ m trên quãng đường ngang $40$ m. Làm sao biết đoạn đường này dốc đến đâu? Bạn hãy lấy độ cao tăng thêm chia cho quãng đường ngang, được $\dfrac{3}{40}=0{,}075$. Như vậy, cứ đi ngang một mét thì đường lên cao thêm $0{,}075$ m, tức là độ dốc bằng $7{,}5\%$.
 
-Trong toán học, con số mô tả độ dốc của một đường thẳng gọi là hệ số góc. Nó cho biết đường thẳng đi lên hay đi xuống, và dốc nhiều hay ít. Hai đường thẳng có cùng độ dốc thì sao? Bài này trả lời những câu hỏi đó.
+Trong toán học, ta dùng hệ số góc để mô tả độ dốc của một đường thẳng. Nhìn từ trái sang phải, làm sao biết đường thẳng đi lên hay đi xuống? Nếu hai đường thẳng có cùng hệ số góc, chúng có thể nằm ở những vị trí nào?
 
 ## Cùng khám phá
 
@@ -87,7 +87,7 @@ Kiểm tra với $B$: $3\cdot3-1=8$, đúng.
 Vậy phương trình đường thẳng là $y=3x-1$.
 :::
 
-Ta vẽ đường thẳng bằng cách tìm hai điểm của nó rồi nối lại.
+Bạn hãy chọn hai điểm phân biệt trên đường thẳng, đánh dấu chúng trên mặt phẳng toạ độ rồi kẻ đường thẳng đi qua cả hai điểm.
 
 :::example Vẽ đồ thị hàm số bậc nhất
 Vẽ đồ thị của hàm số $y=-2x+3$.
@@ -200,11 +200,11 @@ Vậy độ dốc là $0{,}075$ ($7{,}5\%$) và đi ngang $100$ m thì đường
 - Song song: $a=a'$, $b\neq b'$; trùng nhau: $a=a'$, $b=b'$; cắt nhau: $a\neq a'$.
 - Để vẽ đường thẳng chỉ cần hai điểm.
 
-Hệ số góc cho biết đường thẳng dốc đến đâu và nghiêng về phía nào, chỉ cần nhìn dấu và độ lớn của nó. Hai đường thẳng có cùng hệ số góc thì song song, một điều bạn sẽ dùng rất nhiều.
+Dấu của hệ số góc cho biết đường thẳng đi lên hay đi xuống khi nhìn từ trái sang phải. Hệ số góc bằng không thì đường thẳng nằm ngang. Giá trị tuyệt đối của hệ số góc càng lớn, đường thẳng càng dốc. Hai đường thẳng phân biệt có cùng hệ số góc thì song song.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Sau khi sắp xếp lại, hệ số nào đứng ngay trước biến?
+**Gợi ý cho bài đầu.** Bạn hãy đưa phương trình về dạng có tung độ đứng riêng ở vế trái. Ở vế phải, số nào nhân với hoành độ?
 
 :::exercise
 Xác định hệ số góc $a$ và hệ số $b$ của mỗi hàm số:

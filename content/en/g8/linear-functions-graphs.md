@@ -11,7 +11,7 @@ minutes: 20
 - Use linear functions and their graphs to solve real-life problems.
 :::
 
-Imagine you hire a bicycle. The shop charges 20 thousand dong to unlock it and 15 thousand dong per hour. Hiring for $x$ hours costs $y=15x+20$ thousand dong. What is the cost after $3$ hours? And if we plot the points $(x, y)$, what shape do they make?
+Imagine hiring a bicycle. The shop charges 20 thousand dong to unlock it, then 15 thousand dong for each hour. After $x$ hours, the cost is $y=15x+20$ thousand dong. How much would you pay for $3$ hours? Plot the points $(x, y)$ for several different hire times. What do you notice about their positions?
 
 ## Linear functions
 
@@ -92,7 +92,7 @@ To draw the graph, find two distinct points on it, then draw the straight line t
 
 Why does this happen? The graph of $y=ax$ is a straight line through the origin. In $y=ax+b$, every y-coordinate changes by $b$. All points move vertically by the same amount, so they still form a straight line.
 
-Two points are enough, so we pick the two that are easiest to find. Two convenient ways to choose them are:
+Two distinct points determine a straight line. Which points have coordinates that are easy to calculate? Here are two ways to choose them.
 
 - If $b\ne0$, set $x=0$ to obtain $P(0, b)$ on the y-axis; set $y=0$ to obtain $Q\left(-\dfrac ba, 0\right)$ on the x-axis.
 - If $b=0$, the graph passes through $O(0, 0)$, so only one more point is needed. Choose one more value of $x$, for example $x=1$, to obtain $(1, a)$.
@@ -206,15 +206,15 @@ The formula has linear form. However, only $0\le t\le15$ makes sense here, so th
 - When $b\ne0$, convenient points are $P(0, b)$ and $Q\left(-\dfrac ba, 0\right)$.
 - When $b=0$, the graph passes through $O(0, 0)$; choose one more point before drawing it.
 - In a real situation, check the restrictions on the variable before choosing the relevant part of the graph.
-Back to the bicycle: the hire cost by the hour is a linear function, so its points lie on a straight line, and two points are enough to draw it. Remember just that: two distinct points are enough. A few practice questions will help it stay with you.
+Think back to the bicycle. Compare the cost of two hire periods that differ by one hour. Which charge stays the same and which one increases the total? How does this explain why the points lie on a straight line?
 
-The graph of a linear function is a straight line, so two points are all you need to draw it. The points where it crosses the axes are usually the easiest to find.
+To draw the graph of a linear function, find two distinct points. If the line crosses the axes at different points, the two intercepts are convenient choices.
 
 ## Practice
 
-Try each exercise before opening the solution. A mistake made here teaches you more than a solution read too soon.
+Try each exercise before looking at the solution. If your answer differs, find the first step where your working differs from the solution and check that step.
 
-**A question to start with.** What power of the variable appears in each formula?
+**A question to start with.** What power of the variable appears in each formula? Check whether the coefficient of the first power is zero.
 
 :::exercise
 Which of the following formulas give a linear function? For each linear function, state $a$ and $b$.

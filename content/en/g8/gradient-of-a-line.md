@@ -11,9 +11,9 @@ minutes: 25
 - Recognise parallel, coincident and intersecting lines.
 :::
 
-Suppose a stretch of road climbs $3$ m while a walker moves $40$ m horizontally. To say whether the road is steep or gentle, we compare the height gained with the horizontal distance: $\dfrac{3}{40}=0.075$. This number tells us that for every metre travelled horizontally the road rises $0.075$ m, a steepness of $7.5\%$.
+A stretch of road rises $3$ m over a horizontal distance of $40$ m. How steep is it? Divide the rise by the horizontal distance to get $\dfrac{3}{40}=0.075$. For every metre measured horizontally, the road rises $0.075$ m. That gives a gradient of $7.5\%$.
 
-In mathematics, the number that describes the steepness of a straight line is called its gradient. It tells us whether the line rises or falls, and how steep it is. What about two lines with the same steepness? This lesson answers such questions.
+In mathematics, the gradient describes the steepness of a straight line. As you look from left to right, how can you tell whether the line rises or falls? How might two lines with the same gradient be positioned relative to each other?
 
 ## Let's explore
 
@@ -87,7 +87,7 @@ Check with $B$: $3\cdot3-1=8$, correct.
 So the equation of the line is $y=3x-1$.
 :::
 
-We draw a line by finding two of its points and joining them.
+Choose two distinct points on the line. Plot them on the coordinate plane and draw the straight line that passes through both.
 
 :::example Drawing a linear graph
 Draw the graph of the function $y=-2x+3$.
@@ -200,11 +200,11 @@ So the steepness is $0.075$ ($7.5\%$), and after $100$ m horizontally the road h
 - Parallel: $a=a'$, $b\neq b'$; coincident: $a=a'$, $b=b'$; intersecting: $a\neq a'$.
 - To draw a line you only need two points.
 
-The gradient tells you how steep a line is and which way it tilts, just from its sign and size. Lines with the same gradient are parallel, a fact you will use again and again.
+The sign of the gradient tells you whether a line rises or falls from left to right. A line with zero gradient is horizontal. The greater the absolute value of the gradient, the steeper the line. Two distinct lines with the same gradient are parallel.
 
 ## Practice
 
-**A question to start with.** After rearranging, which coefficient multiplies the variable?
+**A question to start with.** Rearrange the equation so that the vertical coordinate is alone on the left. Which number multiplies the horizontal coordinate on the right?
 
 :::exercise
 Find the gradient $a$ and the constant $b$ of each function:
