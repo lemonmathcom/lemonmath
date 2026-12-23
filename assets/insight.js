@@ -18,7 +18,7 @@
     mc: 'Chọn một đáp án', tf: 'Chọn đúng hoặc sai cho từng ý', sa: 'Nhập đáp số', T: 'Đúng', F: 'Sai',
     verify: 'Kiểm tra', next: 'Câu tiếp theo', done: 'Xem kết quả', incomplete: 'Hãy hoàn thành câu trả lời trước.',
     decimal: 'Hãy nhập một số, ví dụ −2,5.', skip: 'Xem lời giải', skipNote: 'Xem lời giải sẽ kết thúc câu này và ghi là bỏ qua.', keep: 'Làm tiếp', reveal: 'Bỏ qua và xem', passed: 'Đã bỏ qua', reviewOnly: 'Chỉ xem câu sai hoặc bỏ qua', skipped: 'Đã bỏ qua. Bạn có thể thử lại ở lượt sau.', right: 'Đúng rồi!', wrong: 'Mình cùng xem lại nhé.',
-    solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý có sẵn', hintStep: (n) => 'Gợi ý ' + n, ai: 'Gợi ý từ AI',
+    solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', why: 'Xem lại chỗ này', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý có sẵn', hintStep: (n) => 'Gợi ý ' + n, ai: 'Gợi ý từ AI',
     nextHint: 'Thêm một bước', feedback: 'Hiểu chỗ sai', aiFeedback: 'Nhận xét từ AI',
     hintLoading: 'Đang chuẩn bị…', feedbackFallback: 'Đặt bài làm cạnh lời giải. Hai cách bắt đầu khác nhau từ dòng nào? Thử kiểm tra dòng đó với dữ kiện trong đề.',
     sharing: 'Khi bạn dùng trợ giúp AI, OpenAI nhận đề bài, câu trả lời và kết quả gần đây.',
@@ -49,7 +49,7 @@
     mc: 'Choose one answer', tf: 'Mark each statement true or false', sa: 'Enter your answer', T: 'True', F: 'False',
     verify: 'Check answer', next: 'Next question', done: 'See results', incomplete: 'Complete your answer first.',
     decimal: 'Enter a number, for example −2.5.', skip: 'View solution', skipNote: 'Viewing the solution ends this question and marks it as skipped.', keep: 'Keep trying', reveal: 'Skip and view', passed: 'Skipped', reviewOnly: 'Only show incorrect or skipped questions', skipped: 'Skipped. You can try this skill again next round.', right: 'That’s right!', wrong: 'Let’s look at this one together.',
-    solution: 'Solution', answer: 'Answer', yours: 'Your answer', source: 'Source', hint: 'Get a hint', hintTitle: 'Practice hint', hintStep: (n) => 'Hint ' + n, ai: 'AI hint',
+    solution: 'Solution', answer: 'Answer', yours: 'Your answer', why: 'Look at this again', source: 'Source', hint: 'Get a hint', hintTitle: 'Practice hint', hintStep: (n) => 'Hint ' + n, ai: 'AI hint',
     nextHint: 'One more step', feedback: 'Understand my mistake', aiFeedback: 'AI feedback',
     hintLoading: 'Preparing help…', feedbackFallback: 'Put your work next to the solution. Where do the methods first differ? Check that line against the question.',
     sharing: 'When you ask for AI help, OpenAI receives the question, your answer and recent results.',
@@ -68,7 +68,7 @@
     again: 'Practise again', reviewTopic: 'Review this topic', history: 'Review your answers'
   };
 
-  const hintSteps = window.LMHintSteps?.hintSteps || (() => []);
+  const { hintSteps, withNote } = window.LMHintSteps || { hintSteps: () => [], withNote: (item) => item };
   const { topicsFor, choose, record, adapt, startingLevel, reviewFocus, gradeAnswer } = window.LMInsight;
   const goals = ['review', 'steady', 'stretch'];
   const lengths = [3, 5, 8];
@@ -312,7 +312,8 @@
       recent: profile.recent?.[round.settings.grade]
     });
     const file = ref.file === 'base' ? round.settings.grade + '.json' : 'nh/' + round.settings.grade + '-' + ref.file + '.json';
-    const item = (await getJSON(file)).items[ref.at];
+    const notes = round.hints ? await getJSON('practice/' + round.settings.grade + '-hints.json').catch(() => ({})) : {};
+    const item = withNote((await getJSON(file)).items[ref.at], notes[ref.key]);
     if (!item?.e || !item.q) throw new Error('Question unavailable');
     const source = ref.file === 'base' || item.m ? '' : round.sources[item.s];
     return { item, ref, source, steps: hintSteps(item), graded: false, usedHint: false, hints: [] };
@@ -390,7 +391,8 @@
   function comparison({ item, answer, correct }, history = false) {
     if (item.y !== 'tf') {
       return answer && (!correct || history)
-        ? '<p><strong>' + copy.yours + '</strong> · ' + displayAnswer(item, answer) + '</p>' : '';
+        ? '<p><strong>' + copy.yours + '</strong> · ' + displayAnswer(item, answer) + '</p>' + (!correct && item.why?.[answer]
+          ? '<div class="in-why"><strong>' + copy.why + '</strong><div>' + item.why[answer] + '</div></div>' : '') : '';
     }
     const missed = item.o.flatMap((_, i) => answer && answer[i] !== item.k[i] ? [letters[i].toLowerCase()] : []);
     const title = missed.length ? (vi ? 'Xem lại ý ' : 'Review parts ') + missed.join(', ')
@@ -495,7 +497,7 @@
     const selected = pool();
     const round = {
       settings, pool: selected, size: count(), results: [], used: new Set(), streak: 0,
-      sources: topicState.sources,
+      sources: topicState.sources, hints: topicState.hints,
       difficulty: startingLevel(settings.goal, selected, profile.grades?.[settings.grade] || {})
     };
     $('fields').disabled = $('start').disabled = true;
@@ -595,7 +597,7 @@
     showProgress(grade.value);
     $('meter').value = session.results.length;
     response.hidden = answers.disabled = true;
-    if (api) $('sharing').hidden = $('ai-feedback').hidden = correct || !answer || !aiFor(session.settings);
+    if (api) $('sharing').hidden = $('ai-feedback').hidden = correct || !answer || !!current.item.why?.[answer] || !aiFor(session.settings);
     $('outcome').classList.toggle('is-right', correct);
     $('feedback').hidden = false;
     $('outcome').textContent = correct ? copy.right : answer ? copy.wrong : copy.skipped;

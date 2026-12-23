@@ -22,8 +22,8 @@
   }
 
   // Step-by-step hints live in hint-steps.js, shared with "Bài luyện của bạn" (assets/insight.js).
-  const { hintSteps, solutionSteps } = typeof module === 'object' && module.exports ? require('./hint-steps.js')
-    : root.LMHintSteps || { hintSteps: () => [], solutionSteps: () => [] };
+  const { hintSteps, solutionSteps, withNote } = typeof module === 'object' && module.exports ? require('./hint-steps.js')
+    : root.LMHintSteps || { hintSteps: () => [], solutionSteps: () => [], withNote: (item) => item };
 
   if (typeof module === 'object' && module.exports) {
     selectQuestions.hintSteps = hintSteps;
@@ -57,7 +57,7 @@
       decimal: 'Ví dụ 12, −3 hoặc 2,5.', T: 'Đúng', F: 'Sai',
       result: 'Kết quả luyện tập', score: 'Điểm', review: 'Lời giải từng câu',
       correct: 'Đúng', wrong: 'Sai', incomplete: 'Chưa hoàn thành', blank: 'Chưa trả lời',
-      yours: 'Bạn trả lời', key: 'Đáp án đúng', solution: 'Lời giải', more: 'Luyện tiếp', source: 'Nguồn',
+      yours: 'Bạn trả lời', why: 'Xem lại chỗ này', key: 'Đáp án đúng', solution: 'Lời giải', more: 'Luyện tiếp', source: 'Nguồn',
       hints: 'Gợi ý', hintNo: (n) => 'Gợi ý ' + n, hint: (n, total) => (n ? 'Gợi ý tiếp' : '💡 Xem gợi ý') + ' (' + (n + 1) + '/' + total + ')',
       hintsDone: 'Bạn đã xem hết gợi ý. Thử tự làm tiếp nhé, lời giải đầy đủ có ở phần kết quả.',
       hintsUsed: (n, total) => '💡 Bạn đã xem ' + n + '/' + total + ' gợi ý ở câu này.',
@@ -87,7 +87,7 @@
       decimal: 'For example, 12, −3 or 2.5.', T: 'True', F: 'False',
       result: 'Practice results', score: 'Score', review: 'Worked solutions',
       correct: 'Correct', wrong: 'Incorrect', incomplete: 'Unfinished', blank: 'Unanswered',
-      yours: 'Your answer', key: 'Correct answer', solution: 'Solution', more: 'Practise again', source: 'Source',
+      yours: 'Your answer', why: 'Look at this again', key: 'Correct answer', solution: 'Solution', more: 'Practise again', source: 'Source',
       hints: 'Hints', hintNo: (n) => 'Hint ' + n, hint: (n, total) => (n ? 'Next hint' : '💡 Show a hint') + ' (' + (n + 1) + '/' + total + ')',
       hintsDone: 'That was the last hint. Have a go now, and the full solution is waiting in your results.',
       hintsUsed: (n, total) => '💡 You used ' + n + ' of ' + total + ' hints on this question.'
@@ -213,6 +213,9 @@
       }
       return cache.get(file);
     }
+
+    // hints written by hand for this grade, by question key; a grade without any asks for nothing
+    const getNotes = (grade, data) => data.hints ? getJSON('practice/' + grade + '-hints.json').catch(() => ({})) : Promise.resolve({});
 
     function notice(message, error) {
       status.textContent = message;
@@ -349,11 +352,11 @@
       retry.hidden = true;
       notice(text.loadingSet);
       try {
-        questions = vectorMode.checked ? generatedSet(wanted) : await Promise.all(refs.map(async ({ file, at }) => {
-          const data = await getJSON(file === 'base' ? selected + '.json' : 'nh/' + selected + '-' + file + '.json');
+        questions = vectorMode.checked ? generatedSet(wanted) : await Promise.all(refs.map(async ({ file, at, key }) => {
+          const [data, notes] = await Promise.all([getJSON(file === 'base' ? selected + '.json' : 'nh/' + selected + '-' + file + '.json'), getNotes(selected, index)]);
           const item = data.items[at];
           if (!item?.e) throw new Error('Question unavailable');
-          return { ...item, source: file !== 'base' && !item.m ? source[item.s] : '' };
+          return withNote({ ...item, source: file !== 'base' && !item.m ? source[item.s] : '' }, notes[key]);
         }));
         // a question is known by its grade and its content key (the same key after the bank grows), not by its position
         setRefs = vectorMode.checked ? [] : refs.map((r) => ({ id: selected + ':' + (r.key || r.file + '@' + r.at), k: r.key || '', f: r.file, a: r.at }));
@@ -522,6 +525,7 @@
         return '<details class="mpb-review"' + (i === Math.max(firstMiss, 0) ? ' open' : '') + '><summary>' + text.question(i + 1) +
           ' <span class="mpb-mark mpb-' + marks[i] + '">' + text[marks[i]] + '</span></summary><div class="mpb-content">' + item.q + statements +
           '<div class="mpb-answer"><b>' + text.yours + '</b><div>' + reviewAnswer(item, answers[i]) + '</div></div>' +
+          (marks[i] === 'wrong' && item.why?.[answers[i]] ? '<div class="mpb-why"><b>' + text.why + '</b><div>' + item.why[answers[i]] + '</div></div>' : '') +
           '<div class="mpb-answer"><b>' + text.key + '</b><div>' + reviewAnswer(item, item.k) + '</div></div>' +
           (hintsUsed[i] ? '<p class="tl-help">' + text.hintsUsed(hintsUsed[i], hints[i].length) + '</p>' : '') +
           '<h4>' + text.solution + '</h4>' + item.e + source + '</div></details>';
@@ -611,9 +615,9 @@
           let ref = null;
           if (r.k) idx.chapters.some((c) => c.lessons.some((l) => l.items.some((x) => { if (x.key === r.k) { ref = x; return true; } return false; })));
           if (!ref) return null;
-          const data = await getJSON(ref.file === 'base' ? r.g + '.json' : 'nh/' + r.g + '-' + ref.file + '.json');
+          const [data, notes] = await Promise.all([getJSON(ref.file === 'base' ? r.g + '.json' : 'nh/' + r.g + '-' + ref.file + '.json'), getNotes(r.g, idx)]);
           const item = data.items[ref.at];
-          return item && item.e ? { r: Object.assign({}, r, { f: ref.file, a: ref.at }), item: { ...item, source: ref.file !== 'base' && !item.m && idx.sources ? idx.sources[item.s] || '' : '' } } : null;
+          return item && item.e ? { r: Object.assign({}, r, { f: ref.file, a: ref.at }), item: withNote({ ...item, source: ref.file !== 'base' && !item.m && idx.sources ? idx.sources[item.s] || '' : '' }, notes[r.k]) } : null;
         } catch { return null; }
       }));
       const ok = got.filter(Boolean), gone = due.filter((r, i) => !got[i]).map((r) => r.id);

@@ -29,7 +29,7 @@
       all.push(...chapterItems);
     });
     topics.set('', all);
-    return { groups, topics, keys, sources: data.sources || [] };
+    return { groups, topics, keys, sources: data.sources || [], hints: data.hints === true };
   }
 
   function choose(pool, used, difficulty, skills, { retrySkill, recent = [], now = Date.now(), random = Math.random } = {}) {

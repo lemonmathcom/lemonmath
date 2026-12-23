@@ -2,6 +2,8 @@
    (paragraphs, list items, line breaks, then sentences) and shown one at a time while practising. The hints stop before
    the first step that gives the answer away (the key letter or the correct option for multiple choice, the number for a
    short answer). A verdict on a true/false statement is taken out, so the full solution still waits for the review.
+   A question may also carry hints written by hand (data/hints/, published as bank/practice/<grade>-hints.json): they come
+   first, with a note on why each wrong option is wrong.
    Used by assets/tools/math-practice-bank.js and assets/insight.js. */
 (function (root) {
   'use strict';
@@ -106,7 +108,11 @@
     return forms.some((f) => new RegExp('(?:^|[^\\d.,])' + escapeRe(f) + '(?![\\d])').test(text.replace(/\s/g, '')));
   }
 
+  /* note: the entry of this question in <grade>-hints.json, { h: hints, w: { A: why A is wrong, ... } } */
+  const withNote = (item, note) => note ? { ...item, hints: note.h, why: note.w } : item;
+
   function hintSteps(item) {
+    if (item?.hints?.length) return item.hints;
     if (!item || !item.e || !['mc', 'tf', 'sa'].includes(item.y)) return [];
     const steps = solutionSteps(item.e).map((step) => step.replace(/^::\w+\s+/, '')).filter((step) => !HEADING.test(plain(step)));
     let hints = [];
@@ -125,7 +131,7 @@
     return hints;
   }
 
-  const api = { hintSteps, solutionSteps };
+  const api = { hintSteps, solutionSteps, withNote };
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.LMHintSteps = api;
 })(typeof window === 'undefined' ? globalThis : window);

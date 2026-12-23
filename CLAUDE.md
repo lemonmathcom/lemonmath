@@ -151,6 +151,12 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Lớp 1–5 (`aiFor`): không gọi AI, không có nút "Hiểu chỗ sai", không có dòng nhắc OpenAI.
 - 23/12/2026: `/v1/insight/hint` trả 503 trên web thật, có thể vì Worker chưa có secret OPENAI_API_KEY. Trước khi bật lại cho lớp 6–12 cần bước đồng ý của phụ huynh (điều khoản OpenAI). Không dùng Gemini API cho trang học sinh (điều khoản Google cấm với người dưới 18 tuổi).
 
+## Gợi ý ba nấc soạn tay, giải thích phương án sai (23/12/2026, chủ dự án đồng ý "đợt 2": "triển khai tiếp luôn đi nha")
+- Dữ liệu: data/hints/<vi|en>/g<N>-<chương>.json, mỗi dòng một câu trắc nghiệm: `"<key>": { k: đáp án, h: [3 gợi ý], w: { A: vì sao A sai, … } }`, công thức viết `$...$`. `key` là mã nội dung của câu trong bank/practice/g<N>.json (tools/practice-bank.js): sửa đề hay phương án của câu thì key đổi, phải sửa cả ở đây. Đáp án trong ngân hàng khác `k` thì build bỏ gợi ý của câu đó và cảnh báo.
+- Build (tools/authored-hints.js) ghi bank/practice/g<N>-hints.json và đặt `hints: true` trong g<N>.json; lớp chưa có gợi ý soạn tay thì trang không tải thêm gì. Dùng ở Bài luyện của bạn (assets/insight.js) và Luyện toán (math-practice-bank.js): gợi ý soạn tay thay cho gợi ý cắt từ lời giải; chọn phương án sai thì hiện "Xem lại chỗ này" và ẩn nút hỏi AI.
+- Đã có: lớp 10, chương Hệ thức lượng trong tam giác, 226 câu trắc nghiệm, bản Việt. Chưa có: bản Anh, câu trả lời ngắn, câu đúng sai (các câu này vẫn dùng gợi ý cắt từ lời giải).
+- Soạn chương mới: `node giao-viec/goi-y-ba-nac/lay-cau.js g10 <chương> <tệp>`, viết gợi ý, rồi dung.py và kiem_dap_an.py cùng thư mục tính lại đáp án, kiểm giá trị từng phương án sai và soi gợi ý lộ đáp số. Nấc 1 là điều cần nhận ra, nấc 2 là hệ thức cần dùng, nấc 3 là cách đặt phép tính, không nêu kết quả. Không tìm ra lỗi dẫn tới phương án thì chỉ cách thấy nó không thể đúng, không bịa nguyên nhân. Kiểm: `node --test tools/test/authored-hints.test.js`.
+
 ## Lịch sử Toán học (17/12/2026, chủ dự án: "Làm nghiên cứu về lịch sử toán đăng lên web")
 - Một bài nghiên cứu song ngữ: content/<lang>/history-of-maths.md (frontmatter title, seotitle, description, date) → /vi/lich-su-toan-hoc/ và /history-of-maths/ (historyPage, historyDir, HIST_TEXT trong tools/build.js; JSON-LD Article; mục lục khi có từ 3 mục ##). Liên kết ở cột "Học" của chân trang.
 - Thân bài dùng cú pháp bài học (:::example, :::story, :::exercise ::hint ::solution) và liên kết lesson:<id> sang bài học liên quan; id bài bị đổi/xoá thì build báo lỗi.

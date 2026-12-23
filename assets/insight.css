@@ -181,15 +181,18 @@
 .insight .jn-sa-hint { font-size: .87rem; margin: .4rem 0 0; color: var(--in-muted); }
 .in-status { margin: .55rem 0 0; color: var(--in-muted); }
 .in-status:empty { display: none; }
-.in-hint { margin-top: .85rem; padding: .72rem .9rem; border-radius: .7rem; background: var(--in-soft); color: var(--in-ink); }
+.in-hint, .in-why { margin-top: .85rem; padding: .72rem .9rem; border-radius: .7rem; background: var(--in-soft); color: var(--in-ink); }
+.in-why { margin: 0 0 .85rem; overflow-wrap: anywhere; }
 .in-hint p { margin: .15rem 0 0; }
-.in-hint > strong { display: block; }
+.in-hint > strong, .in-why > strong { display: block; }
 .in-hint > div + strong { margin-top: .6rem; }
 .in-outcome { color: var(--in-ink); font-weight: 900; margin: .9rem 0 .45rem; }
 .in-outcome.is-right { color: var(--in-success); }
 .in-solution, .in-history { padding: .6rem .8rem; border-radius: .75rem; border: 1px solid var(--in-border); }
 .insight summary { cursor: pointer; color: var(--in-accent); font-weight: 850; }
 .in-solution > div { overflow-wrap: anywhere; }
+/* a long line of working scrolls inside its box instead of pushing the page sideways */
+.in-question, .in-solution > div { overflow: auto hidden; padding-block: .1rem; }
 .in-solution p:last-child { margin-bottom: 0; }
 .in-score { margin: 0; color: var(--in-accent); font-size: clamp(1.6rem, 5vw, 2.55rem); font-weight: 900; }
 .in-recommend { margin: .35rem 0 0; }

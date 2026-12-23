@@ -442,6 +442,7 @@ html.tl-maxed, html.tl-maxed body { overflow: hidden; }
 .mpb-mark { margin-left: 8px; font-size: .9rem; color: var(--muted); }
 .mpb-correct { color: var(--lvl-ink); }
 .mpb-answer { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; margin: 8px 0; }
+.mpb-why { margin: 8px 0; padding: 10px 14px; border-radius: 14px; background: var(--surface2); }
 .mpb-review h4 { margin: 12px 0 4px; }
 .mpb-hints { display: grid; gap: 10px; margin-top: 14px; }
 .mpb-hints #mpb-hint { justify-self: start; }

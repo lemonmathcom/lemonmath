@@ -39,6 +39,7 @@ const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxC
 const { questionBankDir, questionBankText, prepareQuestionBank, translationSource, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
 const { missingFigure } = require('./figure-rules.js');
 const practiceBank = require('./practice-bank.js');
+const { authoredHints } = require('./authored-hints.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
 const { examBankPages, examBankTitle, examTopicPools, examGeneratedPools, schoolGeneratedPools, collectionId, collectionTitle } = require('./exam-question-bank.js');
 const skillPractice = require('./skill-practice.js');
@@ -2239,6 +2240,14 @@ function writeBank(lang, questionBank) {
         const ls = pl.id && lessons.find((x) => x.grade === g && x.id === pl.id), o = ls && onThemData(lang, ls);
         if (o) pl.o = o;
       }));
+      // Hints and "why this option is wrong" written by hand (data/hints/), in a file of their own: only a grade that has them asks for it
+      const answers = new Map();
+      practice.chapters.forEach((pc) => pc.lessons.forEach((pl) => pl.items.forEach((it) => {
+        const row = (it.file === 'base' ? out.items : extended.files.find(([n]) => String(n) === it.file)[1])[it.at];
+        if (row.y === 'mc') answers.set(it.key, row.k);
+      })));
+      const written = authoredHints(lang, key, answers, warn);
+      if (written) { practice.hints = true; fs.writeFileSync(path.join(practiceDir, key + '-hints.json'), JSON.stringify(written)); }
       fs.writeFileSync(path.join(practiceDir, key + '.json'), JSON.stringify(practice));
       practice.chapters.forEach((pc) => {
         const seen = new Map();
