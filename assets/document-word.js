@@ -273,32 +273,52 @@ function documentBody(sections, images, optionColumns, tableWidths) {
       (start, style = '', properties = '') => properties.includes('<w:keepNext/>') ? start :
         `<w:p><w:pPr>${style}<w:keepNext/>${properties}</w:pPr>`);
   }
-  function table(rows, center = false, bordered = false, proportions, measuredWidths, keepRows = false) {
+  function table(rows, center = false, bordered = false, proportions, measuredWidths, keepRows = false, lines) {
     if (!rows.length) return '';
     const columns = Math.max(...rows.map((row) => row.reduce((count, cell) => count + cell.span, 0)));
     if (!columns) return '';
     const widths = measuredWidths || Array.from({ length: columns }, (_, i) => Math.floor(contentWidth * (proportions?.[i] ?? 1 / columns)));
     const margins = measuredWidths ? '<w:tblCellMar><w:top w:w="28" w:type="dxa"/><w:left w:w="52" w:type="dxa"/><w:bottom w:w="28" w:type="dxa"/><w:right w:w="52" w:type="dxa"/></w:tblCellMar>' : '';
-    const borders = bordered ? '<w:tblBorders>' + ['top', 'left', 'bottom', 'right', 'insideH', 'insideV']
+    const borders = lines ? lines.table : bordered ? '<w:tblBorders>' + ['top', 'left', 'bottom', 'right', 'insideH', 'insideV']
       .map((edge) => `<w:${edge} w:val="single" w:sz="4" w:color="B0B0B0"/>`).join('') + '</w:tblBorders>' : '';
     const grid = `<w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join('')}</w:tblGrid>`;
-    const cells = (row, keep) => {
+    const cells = (row, keep, r) => {
       let column = 0;
       return row.map(({ node, span, merge }) => {
         const width = widths.slice(column, column + span).reduce((sum, size) => sum + size, 0);
         column += span;
         const code = node?.matches('.tq-code');
+        const at = column - span, middle = lines ? lines.center(at, r) : center;
         const content = measuredWidths && node ? paragraph(inlineContent(node, { size: 22, bold: tag(node) === 'th' }), { center, compact: true })
-          : code ? paragraph(inline(node, { bold: true }), { center: true }) : (node && groups(node, center)) || '<w:p/>';
+          : code ? paragraph(inline(node, { bold: true }), { center: true }) : (node && groups(node, middle)) || '<w:p/>';
         const gridSpan = span > 1 ? `<w:gridSpan w:val="${span}"/>` : '';
         const vertical = merge ? `<w:vMerge w:val="${merge}"/>` : '';
-        const border = code ? '<w:tcBorders><w:top w:val="single" w:sz="6"/><w:left w:val="single" w:sz="6"/><w:bottom w:val="single" w:sz="6"/><w:right w:val="single" w:sz="6"/></w:tcBorders><w:vAlign w:val="bottom"/>' : '';
+        const border = lines ? lines.cell(at, r) : code ? '<w:tcBorders><w:top w:val="single" w:sz="6"/><w:left w:val="single" w:sz="6"/><w:bottom w:val="single" w:sz="6"/><w:right w:val="single" w:sz="6"/></w:tcBorders><w:vAlign w:val="bottom"/>' : '';
         const body = content.endsWith('</w:tbl>') ? content + '<w:p></w:p>' : content;
         return `<w:tc><w:tcPr><w:tcW w:w="${width}" w:type="dxa"/>${gridSpan}${vertical}${border}</w:tcPr>${keep ? keepWithNext(body) : body}</w:tc>`;
       }).join('');
     };
     return `<w:tbl><w:tblPr><w:tblW w:w="${contentWidth}" w:type="dxa"/>${borders}<w:tblLayout w:type="fixed"/>${margins}</w:tblPr>${grid}${rows.map((row, index) =>
-      `<w:tr><w:trPr><w:cantSplit/></w:trPr>${cells(row, keepRows && index < rows.length - 1)}</w:tr>`).join('')}</w:tbl>`;
+      `<w:tr><w:trPr><w:cantSplit/>${lines?.header && !index ? '<w:tblHeader/>' : ''}</w:trPr>${cells(row, keepRows && index < rows.length - 1, index)}</w:tr>`).join('')}</w:tbl>`;
+  }
+  // The mark scheme (paper-download.js markTable) comes as one table per part, so that the page breaks fall
+  // between parts; Word gets them back as one table, header row repeated on every page. Rules: solid between
+  // questions, dashed between the parts of a question (none in the Câu column), none between the steps of a part.
+  // Câu, Ý and Điểm are centred.
+  function keyTable(tables) {
+    const rows = [], ends = [], head = tables[0].matches('.kt-head');
+    tables.forEach((part) => tableRows(part).forEach((row, i, all) => {
+      rows.push(row);
+      ends.push(i < all.length - 1 ? '' : part.matches('.kt-head,.kt-endq') ? 'solid' : 'dashed');
+    }));
+    const solid = 'w:val="single" w:sz="4" w:color="555555"', dashed = 'w:val="dashed" w:sz="4" w:color="888888"', none = 'w:val="nil"';
+    const lines = {
+      table: `<w:tblBorders><w:top ${solid}/><w:left ${solid}/><w:bottom ${solid}/><w:right ${solid}/><w:insideH ${none}/><w:insideV ${solid}/></w:tblBorders>`,
+      cell: (column, r) => !ends[r] ? '' : `<w:tcBorders><w:bottom ${ends[r] === 'solid' ? solid : column ? dashed : none}/></w:tcBorders>`,
+      center: (column, r) => (head && !r) || column !== 2,
+      header: head
+    };
+    return table(rows, false, true, [.14, .07, .68, .11], undefined, false, lines);
   }
   function tableRows(node) {
     const active = new Map();
@@ -352,6 +372,8 @@ function documentBody(sections, images, optionColumns, tableWidths) {
       return keepWithNext(content.slice(0, last)) + content.slice(last) + end;
     }
     if (node.matches('.tq-part')) return paragraph(inlineContent(node, { bold: true }), { keep: true });
+    // name line of a Lemonmath paper's heading ("ĐÁP ÁN – THANG ĐIỂM", the paper's title): bold as on the page
+    if (node.matches('.lm-ph-name')) return paragraph(inlineContent(node, { bold: true, size: 28 }), { center: true, keep: true });
     if (node.matches('.qb-sheet-identification')) {
       const [student, code] = node.children;
       return table([[{ node: student, span: 1 }, { node: code, span: 1 }]], false, false, [.76, .24]);
@@ -373,6 +395,8 @@ function documentBody(sections, images, optionColumns, tableWidths) {
       const style = name === 'h1' || node.matches('.tq-head h2') ? 'Title' : name === 'h2' ? 'Heading1' : 'Heading2';
       return paragraph(inlineContent(node), { style, center: center || style === 'Title', keep: true });
     }
+    // mark scheme of the entrance papers (paper-download.js): Câu · Ý · Đáp án · Điểm, cell contents keep their paragraphs
+    if (name === 'table' && node.matches('.lm-key-table')) return keyTable([node]);
     if (name === 'table') return node.matches('.lm-doc-exam') ? table(tableRows(node), true, false, node.rows[0]?.cells.length === 2 ? [.34, .66] : undefined)
       : table(tableRows(node), true, true, undefined, tableWidths.get(node));
     if ((name === 'ol' || name === 'ul') && !node.matches('.qb-options')) {
@@ -412,7 +436,16 @@ function documentBody(sections, images, optionColumns, tableWidths) {
     }
     return groups(node, center || node.matches('.tq-head'));
   }
-  return sections.map((blocks) => blocks.map((node) => block(node)).join(''));
+  return sections.map((blocks) => {
+    let out = '';
+    for (let i = 0; i < blocks.length; i++) {
+      if (!blocks[i]?.matches?.('table.lm-key-table')) { out += block(blocks[i]); continue; }
+      const tables = [blocks[i]];
+      while (blocks[i + 1]?.matches?.('table.lm-key-table')) tables.push(blocks[++i]);
+      out += keyTable(tables);
+    }
+    return out;
+  });
 }
 
 const paperFont = 'Schola Print';

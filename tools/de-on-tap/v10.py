@@ -126,10 +126,10 @@ def bai3(p, k):
         s1 = ('1) Gọi số xe lúc đầu của đội là $x$ (xe), $x\\in\\mathbb N^*$.\n\n'
               'Theo dự định mỗi xe chở $\\dfrac{%d}{x}$ (tấn); thực tế có $x+%d$ xe, mỗi xe chở $\\dfrac{%d}{x+%d}$ (tấn).\n\n'
               'Vì mỗi xe chở ít hơn dự định $%d$ tấn nên ta có phương trình $\\dfrac{%d}{x}-\\dfrac{%d}{x+%d}=%d$.\n\n'
-              'Biến đổi được $%d(x+%d)-%dx=%dx(x+%d)$, tức là $x^2+%dx-%d=0$.\n\n'
+              'Biến đổi được $%d(x+%d)-%dx=%sx(x+%d)$, tức là $x^2+%sx-%d=0$.\n\n'
               'Ta có $\\Delta=%d^2+4\\cdot%d=%d=%d^2$, nên phương trình có hai nghiệm $x_1=%d$ (thỏa mãn), $x_2=%d$ (loại).\n\n'
               'Vậy lúc đầu đội có $%d$ xe. ($1$ điểm)'
-              % (N, kk, N, kk, dd, N, N, kk, dd, N, kk, N, dd, kk, kk, c0, kk, c0, kk * kk + 4 * c0, 2 * x0 + kk, x0, -(x0 + kk), x0))
+              % (N, kk, N, kk, dd, N, N, kk, dd, N, kk, N, '' if dd == 1 else dd, kk, '' if kk == 1 else kk, c0, kk, c0, kk * kk + 4 * c0, 2 * x0 + kk, x0, -(x0 + kk), x0))
         a1 = 'Lúc đầu đội có $%d$ xe' % x0
     else:
         while True:
@@ -145,10 +145,10 @@ def bai3(p, k):
         s1 = ('1) Gọi số ngày tổ dự định làm là $x$ (ngày), $x\\in\\mathbb N^*$, $x>%d$.\n\n'
               'Theo dự định mỗi ngày làm $\\dfrac{%s}{x}$ (sản phẩm); thực tế làm trong $x-%d$ ngày, mỗi ngày làm $\\dfrac{%s}{x-%d}$ (sản phẩm).\n\n'
               'Vì mỗi ngày làm thêm được $%d$ sản phẩm nên ta có phương trình $\\dfrac{%s}{x-%d}-\\dfrac{%s}{x}=%d$.\n\n'
-              'Biến đổi được $%sx-%s(x-%d)=%dx(x-%d)$, tức là $x^2-%dx-%s=0$.\n\n'
+              'Biến đổi được $%sx-%s(x-%d)=%dx(x-%d)$, tức là $x^2-%sx-%s=0$.\n\n'
               'Ta có $\\Delta=%d^2+4\\cdot%s=%s=%d^2$, nên phương trình có hai nghiệm $x_1=%d$ (thỏa mãn), $x_2=%d$ (loại).\n\n'
               'Vậy theo dự định tổ làm xong trong $%d$ ngày. ($1$ điểm)'
-              % (t, n(N), t, n(N), t, e, n(N), t, n(N), e, n(N), n(N), t, e, t, t, n(c0), t, n(c0), n(t * t + 4 * c0), 2 * x0 - t, x0, t - x0, x0))
+              % (t, n(N), t, n(N), t, e, n(N), t, n(N), e, n(N), n(N), t, e, t, '' if t == 1 else t, n(c0), t, n(c0), n(t * t + 4 * c0), 2 * x0 - t, x0, t - x0, x0))
         a1 = 'Dự định làm trong $%d$ ngày' % x0
     # 2) hệ phương trình
     if k % 2 == 0:

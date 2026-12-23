@@ -7,7 +7,7 @@
 | g1.py, g2.py | Đề ôn tập số 1–10 – Kiểm tra học kì 1 · Toán 1, 2 | 35 phút: 6 trắc nghiệm (3 điểm), 1 đúng sai (1), 2 trả lời ngắn (1), 3 tự luận (5) |
 | g3.py, g4.py | Đề ôn tập số 1–10 – Kiểm tra học kì 1 · Toán 3, 4 | 40 phút: như trên, 4 tự luận (2 + 1 + 1,5 + 0,5) |
 | g6.py, g7.py, g8.py | Đề ôn tập số 2–10 – Kiểm tra học kì 1 · Toán 6, 7, 8 (Đề 1 soạn tay 18/12) | 90 phút: 8 trắc nghiệm (2), 2 đúng sai (2), 4 trả lời ngắn (2), 4–5 tự luận (4) |
-| v10.py, v10_hinh.py | Đề ôn thi vào lớp 10 số 1–10 · Toán 9 | 120 phút, 5 bài tự luận như đề Hà Nội 2025, 2026: I thống kê, xác suất (1,5); II biểu thức chứa căn (1,5); III lập phương trình, hệ, Viète (2,5); IV hình không gian thực tế + đường tròn (4); V tối ưu (0,5). Điểm từng ý ghi trong lời giải |
+| v10.py, v10_hinh.py | Đề ôn thi vào lớp 10 số 1–10 · Toán 9 | 120 phút, 5 bài tự luận như đề Hà Nội 2025, 2026: I thống kê, xác suất (1,5); II biểu thức chứa căn (1,5); III lập phương trình, hệ, Viète (2,5); IV hình không gian thực tế + đường tròn (4); V tối ưu (0,5). Điểm từng ý ghi cuối lời giải của ý, "($0{,}5$ điểm)": trang dùng nó để lập bảng đáp án Câu · Ý · Đáp án · Điểm khi tải về |
 
 Lớp 1–4 viết hoàn toàn bằng chữ (không cần hình), xưng "em". Đề vào 10 có 8 bài hình học phẳng (T1–T8 trong v10_hinh.py), Đề 9 và 10 dùng lại T2, T8 với số liệu khác.
 
