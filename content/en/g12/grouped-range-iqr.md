@@ -11,14 +11,14 @@ minutes: 20
 - Understand why these measures are only approximations of the measures of the raw data.
 :::
 
-A school surveyed how long students in classes 12A and 12B take to travel from home to school, $40$ students in each class. The results were grouped as follows.
+How long does it take you to get to school? A school surveyed classes 12A and 12B, with $40$ students in each, and grouped their travel times as shown below.
 
 | Time (minutes) | $[0, 10)$ | $[10, 20)$ | $[20, 30)$ | $[30, 40)$ | $[40, 50)$ |
 |---|---|---|---|---|---|
 | Class 12A | $4$ | $12$ | $12$ | $8$ | $4$ |
 | Class 12B | $2$ | $6$ | $24$ | $6$ | $2$ |
 
-Looking at the table, in both classes the times stretch from $0$ to $50$ minutes. But the two rows of numbers do not look alike: class 12B has many students bunched in the middle. So which class has the more even travel times, and which number measures that?
+The intervals run from $0$ to $50$ minutes for both classes. Compare the two rows of frequencies. More students in 12B fall in the middle intervals. Which class has more consistent travel times? What measure would reveal that difference?
 
 In grade 10 we measured the spread of raw data, where we knew every value. Here we only have a grouped table, and we do not know each student's exact time. This lesson finds a way to measure spread in that situation, and shows how far we can trust the result.
 
@@ -174,13 +174,13 @@ So the grouped table gives $R=50$ (really $42$) and $\Delta_Q=15$ (really $13.5$
 - These are approximate values; $\Delta_Q$ is less affected by the two end classes than $R$.
 Back to the opening question: the two classes have the same range, but it is the interquartile range that shows which class is more even. When you compare spread, look at both measures, and remember that for grouped data they are only approximate.
 
-The interquartile range shows how widely the middle of the data is spread, and outliers barely affect it. That is why it is often more trustworthy than the range when comparing two groups.
+The interquartile range measures the spread of the middle half of the data. A few unusually high or low values generally affect the range more than they affect the interquartile range.
 
 ## Practice
 
 Each exercise comes with what you need and some steps to start. Try it yourself first, then open the solution. Many students slip when choosing the class that holds a quartile, so build the cumulative frequency row before you calculate.
 
-**A question to start with.** Which groups give the endpoints for the range?
+**A question to start with.** Find the first and last intervals with nonzero frequencies. Which endpoint of each interval will you use?
 
 :::exercise
 The masses (g) of $40$ apples are given in the table. Find $R$, $Q_1$, $Q_3$ and $\Delta_Q$.

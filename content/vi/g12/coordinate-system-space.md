@@ -11,9 +11,9 @@ minutes: 22
 - Tính khoảng cách giữa hai điểm, toạ độ trung điểm và trọng tâm.
 :::
 
-Một phòng học dài $8$ m, rộng $6$ m, cao $3$ m. Một chiếc đèn treo cách bức tường phía trước $2$ m, cách bức tường bên trái $3$ m và cách sàn $2{,}5$ m. Một cảm biến độ ẩm đặt ở góc sàn đối diện, cách hai bức tường đó lần lượt $8$ m và $6$ m. Đèn cách cảm biến bao xa?
+Hãy hình dung một phòng học dài $8$ m, rộng $6$ m, cao $3$ m. Một chiếc đèn treo cách tường trước $2$ m, cách tường bên trái $3$ m và cách sàn $2{,}5$ m. Ở góc sàn đối diện, một cảm biến độ ẩm cách hai bức tường ấy lần lượt $8$ m và $6$ m. Làm sao biết đèn cách cảm biến bao xa mà không cần trèo lên đo?
 
-Trong mặt phẳng, hai số đủ để chỉ vị trí một điểm. Trong không gian ta cần ba số. Có ba số ấy rồi, ta tính được khoảng cách mà không cần vẽ hình, cũng không cần thước dây.
+Nếu chỉ biết khoảng cách đến hai bức tường, bạn đã xác định được độ cao của đèn chưa? Trong mặt phẳng, hai toạ độ đủ để xác định một điểm. Trong không gian, ta cần thêm toạ độ thứ ba.
 
 Ý tưởng dùng các con số để chỉ vị trí, nhờ đó biến bài toán hình học thành bài toán đại số, được René Descartes trình bày trong cuốn *La Géométrie* (năm 1637) cho các điểm trong mặt phẳng (theo MacTutor History of Mathematics). Mở rộng lên ba chiều, ý tưởng ấy là nền tảng của bản vẽ kĩ thuật, của phần mềm thiết kế 3D và của việc điều khiển một chiếc flycam: mọi vị trí đều được mô tả bằng ba con số.
 
@@ -209,11 +209,11 @@ Hai lỗi đầu hay gặp vì ta quen nhìn hình phẳng. Khi lúng túng, b�
 - $\overrightarrow{AB}=(x_B-x_A;\ y_B-y_A;\ z_B-z_A)$; $AB$ là căn của tổng ba bình phương.
 - Trung điểm, trọng tâm: trung bình cộng từng toạ độ.
 
-Quay lại căn phòng: chỉ với ba con số cho mỗi vị trí, ta tính được khoảng cách từ đèn đến cảm biến mà không phải trèo lên đo. Nếu chỉ nhớ một điều, bạn hãy nhớ: trong không gian, mỗi điểm là ba con số, và hầu hết mọi phép tính đều làm riêng trên từng con số ấy.
+Trong hệ trục đã chọn, mỗi điểm ứng với một bộ ba toạ độ có thứ tự. Để tìm khoảng cách từ đèn đến cảm biến, trước hết hãy so sánh hai vị trí theo từng trục. Ba hiệu toạ độ ấy cho biết ta phải đi bao xa và theo chiều nào dọc mỗi trục.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hệ số nào cho biết tọa độ theo từng trục?
+**Gợi ý cho bài đầu.** Hãy ghép từng vectơ đơn vị với trục tương ứng rồi đọc hệ số theo thứ tự các trục. Nếu thiếu một vectơ đơn vị, hệ số của nó bằng bao nhiêu?
 
 :::exercise
 a) Tìm toạ độ điểm $M$ biết $\overrightarrow{OM}=2\vec{i}-3\vec{j}+\vec{k}$.

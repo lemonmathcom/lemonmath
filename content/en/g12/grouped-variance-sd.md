@@ -11,14 +11,14 @@ minutes: 22
 - Understand the effect of the class width and of changing units.
 :::
 
-Open a bag of rice and the label gives a weight. Is every bag exactly that weight? Usually it is a little off. A factory has two machines that fill $1$ kg bags of rice. Fifty bags from each machine were weighed and the masses (grams) were grouped:
+If you weighed several bags of rice with the same label, would they match to the nearest gram? A factory uses two machines to fill $1$ kg bags. Workers weighed fifty bags from each machine and grouped the masses in grams as shown below.
 
 | Mass (g) | $[990, 994)$ | $[994, 998)$ | $[998, 1002)$ | $[1002, 1006)$ | $[1006, 1010)$ |
 |---|---|---|---|---|---|
 | Machine A | $2$ | $8$ | $30$ | $8$ | $2$ |
 | Machine B | $6$ | $10$ | $18$ | $10$ | $6$ |
 
-Both tables are symmetric about $1000$ g, so the two machines have the same mean mass. The mean alone cannot tell them apart. So which machine fills more evenly, and by how much?
+Both rows of frequencies are symmetric about $1000$ g, so the grouped means are equal. Compare the frequencies in the outer intervals. Which machine fills bags more consistently, and how can we measure the difference?
 
 The previous lesson used the interquartile range, which looks only at the middle half of the data. Here we want a number that takes **every** value into account, even the bags that stray far. The variance and the standard deviation do exactly that.
 
@@ -162,11 +162,11 @@ When you finish, glance back at your answer: a variance is never negative.
 - The $s$ of grouped data is an approximate value; narrower classes usually give a better approximation.
 Back to the opening question: the machine with the smaller standard deviation fills more evenly. The one thing to keep is that the standard deviation measures how widely the values spread around the mean. Now try the practice exercises.
 
-The standard deviation tells you how far values typically sit from the mean, in the same units as the data. The smaller it is, the more tightly the data clusters and the more consistent the results.
+Standard deviation measures spread around the mean in the same units as the data. For the rice bags, a smaller standard deviation means more consistent masses from bag to bag.
 
 ## Practice
 
-**A question to start with.** What unit of time does the table use?
+**A question to start with.** What unit does the table use for time? What unit will you use for the standard deviation?
 
 :::exercise
 The daily phone use (hours) of $20$ students is given in the table. Find $s^2$ and $s$ with the definition.

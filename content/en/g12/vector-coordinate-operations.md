@@ -11,9 +11,9 @@ minutes: 24
 - Use coordinates to find a vertex of a parallelogram, an angle of a triangle, and to prove perpendicularity.
 :::
 
-Picture a camping tent with a vertical pole whose top is $3$ m above the ground. From the top of the pole, two guy ropes run down to two pegs in the ground. With the foot of the pole at the origin and the metre as unit, the top of the pole is $T(0, 0, 3)$ and the pegs are $P(2, -1, 0)$ and $Q(-1, 2, 0)$. What angle do the two ropes make with each other? We can answer without a protractor.
+A vertical tent pole reaches $3$ m above the ground. Two guy ropes run from its tip to pegs in the ground. Take the foot of the pole as the origin and measure in metres. The tip is at $T(0, 0, 3)$ and the pegs are at $P(2, -1, 0)$ and $Q(-1, 2, 0)$. Can you find the angle between the ropes without a protractor?
 
-In the previous lesson every point and every vector got coordinates. Now we go one step further: every vector operation, the scalar product included, becomes arithmetic on numbers. Then the tent question needs only a few multiplications and additions.
+Picture two arrows starting at the tip of the pole, each pointing towards a peg. We will use coordinates to calculate the lengths of these vectors and their scalar product, then use those results to find the angle between them.
 
 ## Addition, subtraction and multiplication by a number
 
@@ -222,11 +222,11 @@ The first and the last are where most people slip. Before you find an angle, che
 - The angle $\angle BAC$ of a triangle is the angle between $\overrightarrow{AB}$ and $\overrightarrow{AC}$.
 - Parallelogram $ABCD$: $\overrightarrow{AD}=\overrightarrow{BC}$.
 
-Back to the tent: from the coordinates of three points alone, we found the angle between the ropes without measuring anything. If you remember one thing, remember that the scalar product is a number, found by multiplying the coordinates in the same position and adding.
+To find the angle between the ropes, we used the scalar product of two vectors starting at the tip of the pole. The scalar product is a number. Multiply matching coordinates in pairs and add the products.
 
 ## Practice
 
-**A question to start with.** Which components should you pair when adding the vectors?
+**A question to start with.** Write the two sets of coordinates one above the other. Before adding, check each column. Do both entries refer to the same axis?
 
 :::exercise
 Let $\vec{u}=(2, -1, 3)$ and $\vec{v}=(-1, 4, 0)$. Find $\vec{u}+\vec{v}$, $3\vec{u}-2\vec{v}$ and $\vec{u}\cdot\vec{v}$.

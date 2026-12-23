@@ -11,9 +11,9 @@ minutes: 22
 - Find the distance between two points and the coordinates of a midpoint and a centroid.
 :::
 
-A classroom is $8$ m long, $6$ m wide and $3$ m high. A lamp hangs $2$ m from the front wall, $3$ m from the left wall and $2.5$ m above the floor. A humidity sensor sits in the opposite floor corner, $8$ m and $6$ m from those two walls. How far is the lamp from the sensor?
+Imagine a classroom $8$ m long, $6$ m wide and $3$ m high. A lamp hangs $2$ m from the front wall, $3$ m from the left wall and $2.5$ m above the floor. A humidity sensor in the opposite floor corner sits $8$ m and $6$ m from those walls respectively. How far apart are the lamp and the sensor? Can you tell without climbing up to measure?
 
-In the plane, two numbers are enough to fix the position of a point. In space we need three. Once we have those three numbers, we can find distances without drawing anything and without a tape measure.
+If you knew only the distances from the two walls, could you tell how high the lamp hangs? Two coordinates locate a point in a plane. In space we need a third.
 
 The idea of using numbers to fix positions, and so turning geometry problems into algebra, was set out by René Descartes in *La Géométrie* (1637) for points in the plane (MacTutor History of Mathematics). Extended to three dimensions, the same idea underlies technical drawings, 3D design software and the control of a drone: every position is described by three numbers.
 
@@ -209,11 +209,11 @@ The first two slips are common because we are used to flat pictures. When in dou
 - $\overrightarrow{AB}=(x_B-x_A,\ y_B-y_A,\ z_B-z_A)$; $AB$ is the square root of the sum of three squares.
 - Midpoint, centroid: the mean of each coordinate.
 
-Back to the classroom: with just three numbers for each position, we found the distance from the lamp to the sensor without climbing up to measure it. If you remember one thing, remember this: in space each point is three numbers, and almost every calculation works on each of those numbers separately.
+Once you choose a coordinate system, each point has an ordered triple of coordinates. To find the distance from the lamp to the sensor, first compare their positions along each axis. The three differences tell you how far to move along each axis and in which direction.
 
 ## Practice
 
-**A question to start with.** Which coefficient gives the coordinate along each axis?
+**A question to start with.** Match each unit vector to its axis and read the coefficients in axis order. What coefficient should you use if a unit vector is missing?
 
 :::exercise
 a) Find the coordinates of the point $M$ given $\overrightarrow{OM}=2\vec{i}-3\vec{j}+\vec{k}$.

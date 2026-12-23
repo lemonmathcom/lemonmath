@@ -11,9 +11,9 @@ minutes: 24
 - Dùng toạ độ để tìm đỉnh hình bình hành, góc của tam giác, chứng minh vuông góc.
 :::
 
-Bạn hình dung một chiếc lều cắm trại có cột dựng thẳng đứng, đỉnh cột cao $3$ m. Từ đỉnh cột, hai sợi dây néo chạy xuống hai cọc cắm trên mặt đất. Đặt chân cột ở gốc toạ độ, lấy mét làm đơn vị, ta có đỉnh cột $T(0; 0; 3)$ và hai cọc $P(2; -1; 0)$, $Q(-1; 2; 0)$. Hai sợi dây hợp với nhau một góc bao nhiêu độ? Không cần thước đo góc, ta vẫn trả lời được.
+Một cây cột thẳng đứng đỡ mái lều, đỉnh cột cao $3$ m so với mặt đất. Hai sợi dây néo từ đỉnh cột chạy xuống hai cọc. Chọn chân cột làm gốc toạ độ và lấy mét làm đơn vị, ta có đỉnh cột $T(0; 0; 3)$ và hai cọc $P(2; -1; 0)$, $Q(-1; 2; 0)$. Bạn có thể tìm góc giữa hai sợi dây mà không cần thước đo góc không?
 
-Ở bài trước, mỗi điểm và mỗi vectơ đã có toạ độ. Lần này ta đi thêm một bước: mọi phép toán vectơ, kể cả tích vô hướng, đều trở thành phép tính trên các con số. Khi đó, câu hỏi về chiếc lều chỉ còn là vài phép nhân và phép cộng.
+Hãy hình dung hai mũi tên cùng xuất phát từ đỉnh cột, mỗi mũi tên hướng về một cọc. Ta sẽ dùng toạ độ để tính độ dài và tích vô hướng của hai vectơ ấy, từ đó tìm góc giữa chúng.
 
 ## Cộng, trừ và nhân với một số
 
@@ -222,11 +222,11 @@ Lỗi đầu tiên và lỗi cuối cùng là hai chỗ nhiều bạn hay nhầm
 - Góc $\widehat{BAC}$ của tam giác là góc giữa $\overrightarrow{AB}$ và $\overrightarrow{AC}$.
 - Hình bình hành $ABCD$: $\overrightarrow{AD}=\overrightarrow{BC}$.
 
-Quay lại chiếc lều: chỉ với toạ độ của ba điểm, ta tính được góc giữa hai sợi dây mà không cần đo. Nếu chỉ nhớ một điều, bạn hãy nhớ rằng tích vô hướng là một số, có được bằng cách nhân các toạ độ cùng vị trí rồi cộng lại.
+Để tìm góc giữa hai dây néo, ta đã dùng tích vô hướng của hai vectơ cùng xuất phát từ đỉnh cột. Hãy nhớ rằng tích vô hướng là một số. Ta nhân từng cặp toạ độ cùng vị trí rồi cộng các tích lại.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi cộng hai vectơ, bạn ghép những tọa độ nào?
+**Gợi ý cho bài đầu.** Trước khi cộng, hãy viết hai bộ toạ độ thẳng hàng. Các toạ độ trong mỗi cột có cùng ứng với một trục không?
 
 :::exercise
 Cho $\vec{u}=(2; -1; 3)$ và $\vec{v}=(-1; 4; 0)$. Tìm $\vec{u}+\vec{v}$, $3\vec{u}-2\vec{v}$ và $\vec{u}\cdot\vec{v}$.

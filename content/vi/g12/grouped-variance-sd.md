@@ -11,14 +11,14 @@ minutes: 22
 - Hiểu ảnh hưởng của độ rộng nhóm và của việc đổi đơn vị.
 :::
 
-Bạn cầm một túi gạo có ghi cân nặng trên bao bì. Túi nào cũng nặng đúng như ghi sao? Thường thì lệch một chút. Một nhà máy có hai máy đóng gạo vào túi loại $1$ kg. Người ta cân $50$ túi của mỗi máy và ghép nhóm khối lượng (gam):
+Nếu cân từng túi gạo cùng loại, bạn có nghĩ chúng sẽ nặng bằng nhau đến từng gam? Một nhà máy dùng hai máy để đóng gạo vào túi loại $1$ kg. Người ta cân $50$ túi của mỗi máy rồi ghép nhóm khối lượng theo gam như sau.
 
 | Khối lượng (g) | $[990; 994)$ | $[994; 998)$ | $[998; 1002)$ | $[1002; 1006)$ | $[1006; 1010)$ |
 |---|---|---|---|---|---|
 | Máy A | $2$ | $8$ | $30$ | $8$ | $2$ |
 | Máy B | $6$ | $10$ | $18$ | $10$ | $6$ |
 
-Hai bảng đều đối xứng quanh $1000$ g, nên hai máy có cùng khối lượng trung bình. Chỉ nhìn trung bình thì ta không phân biệt được hai máy. Nhưng máy nào đóng gói đều hơn, và đều hơn bao nhiêu? Đó là câu hỏi ta sẽ trả lời.
+Hai hàng tần số đều đối xứng quanh $1000$ g nên khối lượng trung bình tính từ bảng của hai máy bằng nhau. Hãy nhìn vào các nhóm xa tâm đối xứng. Máy nào đóng gạo đều hơn? Ta đo mức chênh lệch ấy thế nào?
 
 Bài trước ta dùng khoảng tứ phân vị, mà nó chỉ nhìn vào nửa giữa của số liệu. Lần này ta muốn một con số tính đến **mọi** giá trị, kể cả những túi lệch xa. Phương sai và độ lệch chuẩn làm được việc đó.
 
@@ -162,11 +162,11 @@ Làm xong, bạn nên liếc lại kết quả: phương sai không bao giờ â
 - $s$ của mẫu ghép nhóm là giá trị xấp xỉ; nhóm hẹp hơn thường cho xấp xỉ tốt hơn.
 Quay lại câu hỏi đầu bài: máy nào có độ lệch chuẩn nhỏ hơn thì đóng gói đều hơn. Chỉ cần nhớ rằng độ lệch chuẩn đo mức các giá trị tản ra quanh trung bình. Giờ bạn thử sức ở phần luyện tập nhé.
 
-Độ lệch chuẩn cho biết các giá trị thường cách số trung bình bao xa, cùng đơn vị với dữ liệu. Độ lệch chuẩn càng nhỏ, dữ liệu càng chụm lại và kết quả càng ổn định.
+Độ lệch chuẩn cho biết mức phân tán quanh số trung bình và có cùng đơn vị với dữ liệu. Với các túi gạo, độ lệch chuẩn càng nhỏ thì khối lượng các túi càng đồng đều.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bảng ghi thời gian theo đơn vị nào?
+**Gợi ý cho bài đầu.** Bảng ghi thời gian theo đơn vị nào? Độ lệch chuẩn sẽ mang đơn vị gì?
 
 :::exercise
 Thời gian dùng điện thoại mỗi ngày (giờ) của $20$ học sinh được cho trong bảng. Tính $s^2$ và $s$ bằng công thức định nghĩa.
