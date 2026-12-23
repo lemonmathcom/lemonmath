@@ -10,9 +10,9 @@ minutes: 20
 - Giải các bài toán về số, chuyển động, phần trăm và pha trộn dung dịch.
 :::
 
-Một trang trại nuôi gà và bò, tổng cộng $50$ con. Bạn Nam đếm được tất cả $140$ cái chân. Chỉ từ hai con số ấy, ta có biết được trang trại có bao nhiêu con gà, bao nhiêu con bò không?
+Trong một trang trại có cả gà và bò, tổng cộng $50$ con. Nam đếm được $140$ cái chân. Từ hai số đếm ấy, bạn có thể tìm số gà và số bò trong trang trại không?
 
-Bài toán này có hai số chưa biết là số gà và số bò, cùng hai điều kiện là tổng số con và tổng số chân. Hai ẩn, hai điều kiện: đó là dấu hiệu cho thấy ta nên lập một hệ hai phương trình. Biết cách làm này, bạn giải được cả những bài mà đoán mò khó ra.
+Hãy gọi số gà và số bò là hai ẩn. Tổng số con cho bạn một phương trình. Để viết phương trình còn lại, bạn thử tính xem đàn gà có bao nhiêu chân, đàn bò có bao nhiêu chân rồi cộng lại.
 
 ## Ba bước giải bài toán
 
@@ -127,13 +127,13 @@ Vậy tháng trước tổ I làm $300$ sản phẩm, tổ II làm $500$ sản p
 - Bước 2: giải hệ (phương pháp thế hoặc cộng đại số).
 - Bước 3: đối chiếu điều kiện rồi trả lời, có đơn vị.
 - Số $\overline{ab}=10a+b$; xuôi dòng $x+y$, ngược dòng $x-y$; tăng $p\%$ thì nhân với $1+\dfrac{p}{100}$.
-Quay lại câu hỏi về trang trại: hai ẩn, hai điều kiện, lập hệ rồi giải là ra số gà và số bò. Điều cần nhớ là luôn đặt điều kiện cho ẩn và kiểm tra lại ở cuối. Bạn thử sức với phần luyện tập nhé.
+Khi tìm được số gà và số bò, bạn hãy kiểm tra xem cả hai có phải là số nguyên không âm không. Sau đó, tính lại tổng số con và tổng số chân. Cả hai kết quả có khớp với số liệu của Nam không?
 
-Giải bài toán bằng hệ phương trình cho phép bạn dùng hai ẩn để mô tả tình huống tự nhiên hơn. Lập đủ hai phương trình từ hai dữ kiện độc lập là chìa khóa của dạng toán này.
+Khi lập hệ, bạn hãy ghi rõ mỗi ẩn biểu thị đại lượng nào và cần thỏa mãn điều kiện gì. Tiếp theo, tìm hai dữ kiện độc lập rồi viết mỗi dữ kiện thành một phương trình.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu thay một con gà bằng một con thỏ, tổng số chân thay đổi thế nào?
+**Gợi ý cho bài đầu.** Nếu thay một con gà bằng một con thỏ, tổng số con có đổi không? Tổng số chân tăng thêm bao nhiêu?
 
 :::exercise
 Vừa gà vừa thỏ có $36$ con, đếm được $100$ chân. Hỏi có bao nhiêu con gà, bao nhiêu con thỏ?

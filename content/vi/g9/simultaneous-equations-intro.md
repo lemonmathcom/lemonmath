@@ -10,9 +10,9 @@ minutes: 20
 - Nhận biết hệ hai phương trình bậc nhất hai ẩn và kiểm tra nghiệm của hệ.
 :::
 
-Bạn Lan có $60$ nghìn đồng để mua đồ dùng học tập. Mỗi chiếc bút giá $5$ nghìn đồng, mỗi quyển vở giá $8$ nghìn đồng, và Lan muốn tiêu vừa hết số tiền, không thừa đồng nào. Lan có thể mua bao nhiêu bút, bao nhiêu vở? Nếu Lan còn muốn mua đúng $9$ món đồ thì sao?
+Lan mang $60$ nghìn đồng đi mua đồ dùng học tập. Một chiếc bút giá $5$ nghìn đồng, một quyển vở giá $8$ nghìn đồng. Lan có thể mua bao nhiêu bút và bao nhiêu vở để vừa hết tiền? Nếu Lan muốn mua đúng $9$ món thì sao?
 
-Trong bài toán có hai số mà ta chưa biết: số bút và số vở. Phương trình một ẩn quen thuộc không đủ chỗ cho cả hai số cùng lúc. Ta cần một loại phương trình mới, có **hai ẩn**, để viết được điều kiện "vừa hết tiền" của Lan.
+Bạn cần tìm cả số bút lẫn số vở. Hãy dùng một chữ để chỉ số bút, một chữ khác để chỉ số vở. Bạn sẽ viết điều kiện Lan tiêu vừa hết tiền thành một phương trình có **hai ẩn** như thế nào?
 
 ## Phương trình bậc nhất hai ẩn
 
@@ -134,13 +134,13 @@ Vậy Lan mua $4$ bút và $5$ vở. Bài sau sẽ chỉ cách tìm nghiệm nà
 - $(x_0; y_0)$ là nghiệm khi $ax_0+by_0=c$; phương trình có vô số nghiệm.
 - Tập nghiệm là một đường thẳng: $y=-\dfrac{a}{b}x+\dfrac{c}{b}$ nếu $b\neq0$; $x=\dfrac{c}{a}$ nếu $b=0$.
 - Nghiệm của hệ hai phương trình là cặp số thoả mãn **cả hai** phương trình, tức là giao điểm của hai đường thẳng.
-Quay lại câu hỏi của Lan: mỗi cách mua vừa hết tiền là một nghiệm của một phương trình hai ẩn, còn khi thêm điều kiện về số món đồ thì ta cần nghiệm của cả hệ. Điều đáng nhớ là nghiệm của hệ phải thoả mãn cả hai phương trình. Bạn làm phần luyện tập để quen tay nhé.
+Trở lại với Lan, bạn thử kiểm tra một cách mua bằng hai câu hỏi. Lan có tiêu vừa hết tiền không? Lan có mua đủ số món yêu cầu không? Chỉ khi cả hai câu trả lời đều là có thì cặp số ấy mới thỏa mãn cả hệ.
 
-Phương trình bậc nhất hai ẩn có vô số nghiệm, và tập nghiệm của nó là một đường thẳng trên mặt phẳng toạ độ. Hệ hai phương trình chính là câu hỏi hai đường thẳng ấy gặp nhau ở đâu.
+Trên mặt phẳng tọa độ, các nghiệm của một phương trình bậc nhất hai ẩn tạo thành một đường thẳng. Muốn tìm nghiệm của hệ, bạn hãy tìm những điểm cùng nằm trên cả hai đường thẳng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi phương trình có mấy ẩn và các ẩn xuất hiện với số mũ nào?
+**Gợi ý cho bài đầu.** Bạn hãy xác định các ẩn trong từng phương trình. Mỗi ẩn xuất hiện với số mũ nào? Có hạng tử nào chứa tích của hai ẩn không?
 
 :::exercise
 Trong các phương trình sau, phương trình nào là phương trình bậc nhất hai ẩn?

@@ -10,9 +10,9 @@ minutes: 20
 - Recognise equations with no solution or infinitely many solutions, and check answers on a calculator.
 :::
 
-At the school canteen, Mai buys $2$ cups of milk tea and $1$ cake for $65$ thousand đồng. Tú buys $1$ cup of milk tea and $1$ cake for $40$ thousand đồng. We know the total on each bill, but not the price of each item. How much is a cup of milk tea, and how much is a cake?
+At the school canteen, Mai buys $2$ cups of milk tea and $1$ cake for $65$ thousand đồng. Tú buys $1$ cup of milk tea and $1$ cake for $40$ thousand đồng. Compare their bills. What extra item did Mai buy? How could that help you find each price?
 
-Let the price of milk tea be $x$ and the price of a cake be $y$ (thousand đồng). Then $2x+y=65$ and $x+y=40$. In the last lesson we could only **check** whether a pair of numbers is a solution. Once we can **find** the solution, we no longer need to guess, and that is what we do in this lesson.
+Let $x$ be the price of a cup of milk tea and $y$ the price of a cake, both in thousands of đồng. The bills give us $2x+y=65$ and $x+y=40$. In the previous lesson, you learnt to **check** whether a pair of numbers solves a system. Now you will **find** the solution directly from the equations.
 
 ## The idea: get rid of one unknown
 
@@ -138,15 +138,15 @@ Many scientific calculators have a mode for solving two simultaneous linear equa
 - Substitution: write one unknown in terms of the other and substitute into the other equation.
 - Elimination: make the coefficients of one unknown equal (then subtract) or opposite (then add); multiply both sides when needed.
 - If you reach $0x=c$ with $c\neq0$: no solution. If you reach $0x=0$: infinitely many solutions.
-Back to the canteen: once one unknown disappears, the price of each item follows. What to remember is that every method leads to an equation in one unknown. Keep practising, and you will soon pick the quicker method at a glance.
+Subtract the amount Tú paid from the amount Mai paid. They bought the same number of cakes, so the cost of the cakes cancels out. The difference is the price of one cup of milk tea.
 
-Substitution and elimination both aim to turn the system into an equation in one unknown. Choose whichever is neater for each system, and check the solution in both equations.
+Substitution and elimination both help you remove one unknown. Look at the coefficients before deciding which method is more convenient. Once you find a pair of values, check them in both equations.
 
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.
 
-**A question to start with.** Which variable is already expressed in terms of the other?
+**A question to start with.** Which unknown does the first equation express in terms of the other? Where could you substitute that expression?
 
 :::exercise
 Solve $\begin{cases} x=2y\\ x+y=9 \end{cases}$ by substitution.

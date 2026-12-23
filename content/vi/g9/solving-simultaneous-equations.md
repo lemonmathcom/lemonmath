@@ -10,9 +10,9 @@ minutes: 20
 - Nhận biết hệ vô nghiệm hoặc có vô số nghiệm, và dùng máy tính cầm tay để kiểm tra.
 :::
 
-Ở căng tin trường, bạn Mai mua $2$ cốc trà sữa và $1$ chiếc bánh, hết $65$ nghìn đồng. Bạn Tú mua $1$ cốc trà sữa và $1$ chiếc bánh, hết $40$ nghìn đồng. Ta chỉ biết số tiền của mỗi hoá đơn, không biết giá từng món. Vậy mỗi cốc trà sữa giá bao nhiêu, mỗi chiếc bánh giá bao nhiêu?
+Ở căng tin trường, Mai mua $2$ cốc trà sữa và $1$ chiếc bánh, hết $65$ nghìn đồng. Tú mua $1$ cốc trà sữa và $1$ chiếc bánh, hết $40$ nghìn đồng. Đặt hai hóa đơn cạnh nhau, bạn thấy Mai mua nhiều hơn Tú món gì? Từ đó, bạn có thể tìm giá của từng món không?
 
-Đặt giá trà sữa là $x$, giá bánh là $y$ (nghìn đồng), ta có hệ $2x+y=65$, $x+y=40$. Ở bài trước, ta mới chỉ **kiểm tra** được một cặp số có là nghiệm hay không. Biết cách **tìm** nghiệm thì ta không cần đoán nữa, và đó là việc ta làm ở bài này.
+Gọi giá một cốc trà sữa là $x$ và giá một chiếc bánh là $y$, tính bằng nghìn đồng. Hai hóa đơn cho ta hệ phương trình $2x+y=65$, $x+y=40$. Ở bài trước, bạn đã biết **kiểm tra** một cặp số có phải là nghiệm của hệ hay không. Lần này, bạn sẽ **tìm** nghiệm từ chính hai phương trình ấy.
 
 ## Ý tưởng: bớt đi một ẩn
 
@@ -138,13 +138,13 @@ Nhiều máy tính cầm tay có chương trình giải hệ hai phương trình
 - Phương pháp thế: rút một ẩn theo ẩn kia, thế vào phương trình còn lại.
 - Phương pháp cộng đại số: làm cho hệ số của một ẩn bằng nhau (thì trừ) hoặc đối nhau (thì cộng); nhân cả hai vế khi cần.
 - Gặp $0x=c$ với $c\neq0$: hệ vô nghiệm. Gặp $0x=0$: hệ có vô số nghiệm.
-Quay lại căng tin: chỉ cần làm một ẩn biến mất là ta tìm được giá của từng món. Điều đáng nhớ là mọi cách giải đều dẫn về một phương trình một ẩn. Bạn luyện tập thêm để chọn nhanh được cách thế hay cách cộng nhé.
+Bạn thử lấy số tiền Mai trả trừ đi số tiền Tú trả. Vì hai bạn mua cùng số bánh nên phần tiền bánh được khử đi. Hiệu còn lại chính là giá một cốc trà sữa.
 
-Phương pháp thế và phương pháp cộng đều nhằm đưa hệ về một phương trình một ẩn. Bạn chọn cách nào gọn hơn cho từng hệ, và nhớ thay nghiệm vào cả hai phương trình để kiểm tra.
+Phương pháp thế và phương pháp cộng đều giúp bạn khử một ẩn. Trước khi tính, hãy nhìn vào các hệ số để chọn cách thuận tiện hơn. Khi tìm được một cặp số, bạn nhớ thay vào cả hai phương trình để kiểm tra.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Phương trình đầu đã biểu diễn ẩn nào theo ẩn còn lại?
+**Gợi ý cho bài đầu.** Phương trình đầu đã biểu diễn ẩn nào theo ẩn còn lại? Bạn có thể thay biểu thức đó vào đâu?
 
 :::exercise
 Giải hệ $\begin{cases} x=2y\\ x+y=9 \end{cases}$ bằng phương pháp thế.

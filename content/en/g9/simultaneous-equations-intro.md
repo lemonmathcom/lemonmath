@@ -10,9 +10,9 @@ minutes: 20
 - Recognise a pair of simultaneous linear equations and check a solution of them.
 :::
 
-Lan has $60$ thousand đồng to spend on school supplies. Each pen costs $5$ thousand đồng, each exercise book costs $8$ thousand đồng, and Lan wants to spend all of it, with nothing left over. How many pens and how many books can she buy? And what if she also wants to buy exactly $9$ items?
+Lan has $60$ thousand đồng for school supplies. A pen costs $5$ thousand đồng and an exercise book costs $8$ thousand đồng. How many pens and exercise books could she buy to spend all her money? What if she also wants exactly $9$ items?
 
-The problem has two numbers we do not know: the number of pens and the number of books. An equation with one unknown has no room for both at once. We need a new kind of equation, one with **two unknowns**, to write down Lan's condition of spending exactly all her money.
+You need to find both the number of pens and the number of exercise books. Use a different letter for each. How can you write an equation with **two unknowns** to show that Lan spends all her money?
 
 ## Linear equations in two unknowns
 
@@ -134,15 +134,15 @@ So Lan buys $4$ pens and $5$ books. The next lesson shows how to find this solut
 - $(x_0, y_0)$ is a solution when $ax_0+by_0=c$; the equation has infinitely many solutions.
 - The solution set is a straight line: $y=-\dfrac{a}{b}x+\dfrac{c}{b}$ if $b\neq0$; $x=\dfrac{c}{a}$ if $b=0$.
 - A solution of two simultaneous equations is a pair that satisfies **both** equations, that is, the point where the two lines meet.
-Back to Lan's question: each way of spending all the money is a solution of one equation in two unknowns, and once we add the condition on the number of items we need a solution of the pair. What to remember is that a solution of simultaneous equations must satisfy both equations. The practice exercises will make this familiar.
+Check a possible purchase by asking two questions. Does Lan spend all her money? Does she buy the required number of items? The pair of numbers solves the system only if both answers are yes.
 
-A linear equation in two unknowns has infinitely many solutions, and they form a line on the coordinate plane. A pair of simultaneous equations simply asks where two such lines meet.
+On the coordinate plane, the solutions of a linear equation in two unknowns form a straight line. To solve a pair of simultaneous equations, look for all the points that lie on both lines.
 
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.
 
-**A question to start with.** How many unknowns appear in each equation and to what powers?
+**A question to start with.** Identify the unknowns in each equation. What power does each have? Does any term contain a product of two unknowns?
 
 :::exercise
 Which of the following equations are linear equations in two unknowns?

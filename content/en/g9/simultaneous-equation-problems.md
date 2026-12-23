@@ -10,9 +10,9 @@ minutes: 20
 - Solve problems about numbers, motion, percentages and mixing solutions.
 :::
 
-A farm keeps chickens and cows, $50$ animals in all. Nam counts $140$ legs altogether. From just those two numbers, can we tell how many chickens and how many cows there are on the farm?
+A farm has chickens and cows, $50$ animals in all. Nam counts $140$ legs. Can you use these two counts to find the number of chickens and the number of cows?
 
-The problem has two unknown numbers, the chickens and the cows, and two conditions, the total number of animals and the total number of legs. Two unknowns and two conditions: that is the sign that we should form a pair of simultaneous equations. With this method you can solve problems that are hard to guess.
+Use one unknown for the number of chickens and another for the number of cows. The total number of animals gives you one equation. To write the other, work out how many legs the chickens have and how many the cows have, then add the two expressions.
 
 ## Three steps to solve a problem
 
@@ -127,15 +127,15 @@ So last month team I made $300$ products and team II made $500$.
 - Step 2: solve the equations (substitution or elimination).
 - Step 3: check against the conditions, then answer, with units.
 - $\overline{ab}=10a+b$; downstream $x+y$, upstream $x-y$; an increase of $p\%$ means multiplying by $1+\dfrac{p}{100}$.
-Back to the farm question: two unknowns, two conditions, so we form the equations and solve them to find the chickens and the cows. What to remember is to state the conditions on the unknowns and to check against them at the end. Have a go at the practice exercises.
+Once you find the numbers of chickens and cows, check that both are non-negative integers. Then calculate the total number of animals and the total number of legs. Do both totals match the counts Nam recorded?
 
-Using simultaneous equations lets you describe a situation more naturally with two unknowns. Building two equations from two independent facts is the key to this type of problem.
+When you set up a system, say what each unknown represents and which conditions it must satisfy. Then identify two independent facts and write an equation for each one.
 
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.
 
-**A question to start with.** How does the leg count change if a rabbit replaces a chicken?
+**A question to start with.** If you replace one chicken with one rabbit, does the number of animals change? How many extra legs would you count?
 
 :::exercise
 There are $36$ chickens and rabbits, with $100$ legs altogether. How many chickens and how many rabbits are there?
