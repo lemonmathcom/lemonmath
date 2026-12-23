@@ -11,9 +11,9 @@ minutes: 20
 - Recognise the similar right-angled triangles formed when we draw the altitude to the hypotenuse.
 :::
 
-Suppose Nam is $1.6$ m tall and stands next to a tree in the school yard. At the same moment, Nam's shadow on the ground is $2$ m long and the tree's shadow is $7.5$ m long.
+Imagine Nam standing upright next to a tree in the school playground. He is $1.6$ m tall and his shadow on the level ground is $2$ m long. At the same moment, the tree casts a shadow $7.5$ m long.
 
-Can you find the height of the tree without climbing it? Each person and each tree, together with its shadow, forms a right-angled triangle, and these two triangles have "the same shape". To use that, we need a quick way to recognise similar right-angled triangles.
+Can you find the height of the tree without climbing it? Draw a line from the top of Nam's head to the tip of his shadow. Do the same for the tree. Which two right-angled triangles can you see? How can you tell whether they are similar?
 
 A general triangle needs at least two equal angles or three proportional sides before we can call it similar. A right-angled triangle already has a right angle, so there is much less to check.
 
@@ -62,7 +62,7 @@ Notice that one pair of proportional sides is not enough: two right-angled trian
 
 ## Examples
 
-We start by recognising similar right-angled triangles.
+Find the right angle in each triangle first. What else could you compare to decide whether the triangles are similar?
 
 :::example Recognising similar right-angled triangles
 Which of the following pairs of right-angled triangles are similar? Explain.
@@ -86,7 +86,7 @@ d) We have $\dfrac{DE}{AB}=\dfrac42=2$ but $\dfrac{DF}{AC}=\dfrac73\neq2$. Try t
 So the pairs a), b), c) are similar and the pair d) is not.
 :::
 
-Once triangles are similar, every ratio is known, including the ratio of perimeters.
+Once you know the scale factor, what ratio would you expect the perimeters of the two triangles to have?
 
 :::example The similarity ratio and the perimeter
 Triangle $ABC$ is right-angled at $A$ with $AB=9$, $AC=12$, and triangle $A'B'C'$ is right-angled at $A'$ with $A'B'=3$, $A'C'=4$. Prove that $\triangle A'B'C'\backsim\triangle ABC$, then compare the similarity ratio with the ratio of the perimeters.
@@ -218,11 +218,11 @@ So the tree is $6$ m tall.
 - The altitude to the hypotenuse splits a right-angled triangle into two right-angled triangles similar to it.
 - The ratio of the perimeters of similar triangles equals the similarity ratio. Always match the vertices correctly and check for a right angle.
 
-Two right-angled triangles are similar as soon as one acute angle matches, which shortens many proofs. Write the corresponding vertices in the right order so the ratios come out correctly.
+Two right-angled triangles already have one pair of equal angles. If a pair of acute angles also match, the triangles are similar. Write corresponding vertices in the same positions so that you can match the sides when forming ratios.
 
 ## Practice
 
-**A question to start with.** What is the sum of the acute angles of a right triangle?
+**A question to start with.** You know the size of the right angle. Subtract it from the sum of the three angles. What is the sum of the two acute angles?
 
 :::exercise
 Triangle $ABC$ is right-angled at $A$ with $\angle B=50^\circ$ and triangle $DEF$ is right-angled at $D$ with $\angle F=40^\circ$. Prove that $\triangle ABC\backsim\triangle DEF$.

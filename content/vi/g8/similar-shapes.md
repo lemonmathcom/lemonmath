@@ -11,9 +11,9 @@ minutes: 20
 - Vận dụng hình đồng dạng vào phóng ảnh, bản đồ, mô hình và bóng của vật.
 :::
 
-Một tấm ảnh $9\ \text{cm}\times12\ \text{cm}$ được phóng to thành hai bản: một bản $18\ \text{cm}\times24\ \text{cm}$ và một bản $18\ \text{cm}\times27\ \text{cm}$. Nhìn bằng mắt, bạn thấy bản thứ hai hơi "bị kéo dài".
+Bạn đem một tấm ảnh $9\ \text{cm}\times12\ \text{cm}$ đi phóng to và nhận được hai bản, một bản $18\ \text{cm}\times24\ \text{cm}$ và một bản $18\ \text{cm}\times27\ \text{cm}$. Đặt hai bản cạnh nhau, bạn thấy hình trong bản thứ hai có vẻ bị kéo dài.
 
-Làm sao biết chắc bản nào giữ nguyên hình dạng của ảnh gốc? Câu hỏi này xuất hiện ở khắp nơi như phóng ảnh, đọc bản đồ, làm mô hình và chiếu hình lên màn. Ta đã biết thế nào là hai tam giác đồng dạng. Bài này mở rộng ý đó cho mọi hình.
+Bạn sẽ so sánh những kích thước nào để biết bản nào giữ nguyên hình dạng của ảnh gốc? Hãy thử dùng điều bạn đã biết về các cạnh tương ứng của hai tam giác đồng dạng. Liệu ý tưởng ấy có thể áp dụng cho những hình khác không?
 
 ## Khám phá: góc bằng nhau là chưa đủ
 
@@ -62,7 +62,7 @@ Khi $k>1$, hình được phóng to; khi $0<k<1$, hình được thu nhỏ; khi 
 
 ## Ví dụ
 
-Ta bắt đầu với việc nhận biết hai hình đồng dạng.
+Bạn thử ghép từng cạnh của hình thứ nhất với cạnh tương ứng của hình thứ hai rồi so sánh các tỉ số độ dài.
 
 :::example Nhận biết hai hình đồng dạng
 Trong các cặp hình sau, cặp nào đồng dạng? Nếu đồng dạng, hãy nêu tỉ số đồng dạng.
@@ -192,11 +192,11 @@ Vậy bóng của tấm bìa là hình vuông cạnh $60$ cm.
 - $k>1$ là phóng to, $0<k<1$ là thu nhỏ. Tỉ số chu vi bằng $k$.
 - Bản đồ tỉ lệ $1:n$ và mô hình thu nhỏ là các hình đồng dạng; chú ý tỉ số theo đúng chiều (từ hình nào sang hình nào).
 
-Hai hình đồng dạng có cùng hình dạng nhưng có thể khác kích thước, như một tấm ảnh được phóng to. Tỉ số đồng dạng cho biết mọi độ dài được phóng to hay thu nhỏ bao nhiêu lần.
+Hai hình đồng dạng có cùng hình dạng nhưng có thể khác kích thước. Khi phóng to hay thu nhỏ một tấm ảnh, bạn phải nhân chiều dài và chiều rộng với cùng một số để giữ nguyên hình dạng. Số đó chính là tỉ số đồng dạng của ảnh mới so với ảnh gốc.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Các độ dài tương ứng có cùng tỉ số không?
+**Gợi ý cho bài đầu.** Bạn thử chia từng độ dài của hình thứ hai cho độ dài tương ứng của hình thứ nhất. Các tỉ số có bằng nhau không?
 
 :::exercise
 Cặp hình nào sau đây đồng dạng? Nếu đồng dạng, nêu tỉ số đồng dạng.
@@ -319,7 +319,7 @@ Nhớ lại định lí Thalès đảo. Cho $A'$, $B'$ nằm trên các tia $OA$
 **Kiến thức:** nếu một đường thẳng cắt hai cạnh của một tam giác và chia hai cạnh đó thành các đoạn tương ứng tỉ lệ thì nó song song với cạnh còn lại.
 
 **Gợi ý các bước:**
-1. Xét tam giác $OAB$ (hoặc $OA'B'$ nếu $k<1$).
+1. So sánh hai tam giác $OAB$ và $OA'B'$ khi $k<1$. Tam giác nào chứa tam giác kia? Hãy xét tam giác lớn hơn rồi làm tương tự trong trường hợp phóng to.
 2. Lập các tỉ số $\dfrac{OA'}{OA}$ và $\dfrac{OB'}{OB}$.
 
 ::solution

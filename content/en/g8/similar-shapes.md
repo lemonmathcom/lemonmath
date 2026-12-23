@@ -11,9 +11,9 @@ minutes: 20
 - Use similar shapes for photo enlargements, maps, scale models and shadows.
 :::
 
-A $9\ \text{cm}\times12\ \text{cm}$ photo is enlarged to two prints: one $18\ \text{cm}\times24\ \text{cm}$ and one $18\ \text{cm}\times27\ \text{cm}$. Looking at them, you may feel the second print is slightly "stretched".
+You have a $9\ \text{cm}\times12\ \text{cm}$ photo enlarged to make two prints. One measures $18\ \text{cm}\times24\ \text{cm}$ and the other measures $18\ \text{cm}\times27\ \text{cm}$. When you put them side by side, the second picture looks a little stretched.
 
-How can we be sure which print keeps the shape of the original? This question appears everywhere: enlarging photos, reading maps, building models, projecting images onto a screen. We already know what similar triangles are; this lesson extends the idea to any shape.
+Which measurements would you compare to check which print keeps the shape of the original? Think about what you know about corresponding sides of similar triangles. How might the same idea apply to other shapes?
 
 ## Explore: equal angles are not enough
 
@@ -62,7 +62,7 @@ When $k>1$ the shape is enlarged; when $0<k<1$ it is reduced; when $k=1$ it does
 
 ## Examples
 
-We start by recognising similar shapes.
+Match each side of the first shape with the corresponding side of the second, then compare the ratios of their lengths.
 
 :::example Recognising similar shapes
 Which of the following pairs of shapes are similar? If they are, state the similarity ratio.
@@ -192,11 +192,11 @@ So the shadow of the card is a square of side $60$ cm.
 - $k>1$ is an enlargement, $0<k<1$ a reduction. The ratio of the perimeters is $k$.
 - A map with scale $1:n$ and a scale model are similar shapes; take care to use the ratio in the right direction (from which shape to which).
 
-Similar shapes have the same form but can differ in size, like a photo that has been enlarged. The scale factor tells you how many times every length has been enlarged or reduced.
+Similar shapes have the same form but can differ in size. To resize a photo without distorting it, multiply its length and width by the same number. That number is the scale factor from the original to the new photo.
 
 ## Practice
 
-**A question to start with.** Do the corresponding lengths have the same ratio?
+**A question to start with.** Divide each length in the second shape by the corresponding length in the first. Are all the ratios equal?
 
 :::exercise
 Which of these pairs of shapes are similar? If they are, state the similarity ratio.
@@ -319,7 +319,7 @@ Remember the converse of the intercept theorem. The points $A'$, $B'$ lie on the
 **What you need:** if a line cuts two sides of a triangle in proportional segments, it is parallel to the third side.
 
 **Steps:**
-1. Look at triangle $OAB$ (or $OA'B'$ if $k>1$).
+1. Compare triangles $OAB$ and $OA'B'$ when $k>1$. Which triangle contains the other? Consider the larger triangle, then repeat the comparison for a reduction.
 2. Form the ratios $\dfrac{OA'}{OA}$ and $\dfrac{OB'}{OB}$.
 
 ::solution

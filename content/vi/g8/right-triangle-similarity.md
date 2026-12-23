@@ -11,9 +11,9 @@ minutes: 20
 - Nhận ra các tam giác vuông đồng dạng khi kẻ đường cao ứng với cạnh huyền.
 :::
 
-Giả sử Nam cao $1{,}6$ m đứng cạnh một cây xanh trong sân trường. Cùng lúc đó, bóng của Nam trên mặt đất dài $2$ m còn bóng của cây dài $7{,}5$ m.
+Hãy hình dung Nam cao $1{,}6$ m đang đứng thẳng cạnh một cây trong sân trường. Trên mặt sân phẳng, bóng của Nam dài $2$ m. Cùng lúc ấy, bóng cây dài $7{,}5$ m.
 
-Không cần trèo lên cây, bạn có tính được chiều cao của cây không? Mỗi người và mỗi cây cùng với bóng của chúng tạo thành một tam giác vuông, và hai tam giác này có "cùng hình dạng". Muốn dùng được điều đó, ta cần cách nhận biết nhanh hai tam giác vuông đồng dạng.
+Bạn có thể tính chiều cao của cây mà không cần trèo lên không? Hãy nối đỉnh đầu Nam với đầu mút bóng của bạn ấy, rồi làm tương tự với ngọn cây và bóng cây. Bạn thấy hai tam giác vuông nào? Dựa vào đâu bạn biết chúng đồng dạng?
 
 Tam giác bất kì cần ít nhất hai góc bằng nhau hoặc ba cạnh tỉ lệ mới đồng dạng. Tam giác vuông đã có sẵn một góc vuông, nên điều kiện cần kiểm tra ít hơn nhiều.
 
@@ -62,7 +62,7 @@ Lưu ý rằng chỉ một cặp cạnh tỉ lệ thì chưa đủ: hai tam giá
 
 ## Ví dụ
 
-Ta bắt đầu với việc nhận biết các cặp tam giác vuông đồng dạng.
+Bạn thử tìm góc vuông trong mỗi tam giác trước. Muốn biết hai tam giác ấy có đồng dạng hay không, bạn cần so sánh thêm những gì?
 
 :::example Nhận biết hai tam giác vuông đồng dạng
 Trong các cặp tam giác vuông sau, cặp nào đồng dạng? Giải thích.
@@ -86,7 +86,7 @@ d) Ta có $\dfrac{DE}{AB}=\dfrac42=2$ nhưng $\dfrac{DF}{AC}=\dfrac73\neq2$. Th�
 Vậy các cặp a), b), c) đồng dạng; cặp d) không đồng dạng.
 :::
 
-Khi đã đồng dạng, ta tính được mọi tỉ số, kể cả tỉ số chu vi.
+Khi đã biết tỉ số đồng dạng, bạn thử dự đoán xem chu vi của hai tam giác có cùng tỉ số ấy không.
 
 :::example Tỉ số đồng dạng và chu vi
 Cho tam giác $ABC$ vuông tại $A$ có $AB=9$, $AC=12$ và tam giác $A'B'C'$ vuông tại $A'$ có $A'B'=3$, $A'C'=4$. Chứng minh $\triangle A'B'C'\backsim\triangle ABC$, rồi so sánh tỉ số đồng dạng với tỉ số chu vi.
@@ -218,11 +218,11 @@ Vậy cây cao $6$ m.
 - Đường cao ứng với cạnh huyền chia tam giác vuông thành hai tam giác vuông đồng dạng với nó.
 - Tỉ số chu vi của hai tam giác đồng dạng bằng tỉ số đồng dạng. Luôn ghép đúng các đỉnh tương ứng và kiểm tra có góc vuông.
 
-Hai tam giác vuông chỉ cần thêm một góc nhọn bằng nhau là đã đồng dạng, điều giúp nhiều bài chứng minh ngắn lại. Bạn nhớ viết đúng thứ tự các đỉnh tương ứng để lập tỉ số không bị nhầm.
+Hai tam giác vuông đã có một cặp góc bằng nhau. Nếu có thêm một cặp góc nhọn bằng nhau thì chúng đồng dạng. Hãy viết các đỉnh tương ứng ở cùng vị trí để ghép đúng các cạnh khi lập tỉ số.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai góc nhọn của tam giác vuông có tổng bằng bao nhiêu?
+**Gợi ý cho bài đầu.** Bạn đã biết số đo góc vuông. Lấy tổng ba góc của tam giác trừ đi số đo ấy, bạn được tổng hai góc nhọn bằng bao nhiêu?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ có $\widehat{B}=50^\circ$ và tam giác $DEF$ vuông tại $D$ có $\widehat{F}=40^\circ$. Chứng minh $\triangle ABC\backsim\triangle DEF$.
