@@ -568,7 +568,7 @@ B. Màu sắc yêu thích của các bạn trong tổ.
 C. Mức độ yêu thích của các môn học.
 D. Số học sinh của từng lớp trong khối 7.
 ::key A
-Chỉ nhiệt độ theo từng giờ là dữ liệu có thứ tự thời gian. A, B, C là các đối tượng riêng rẽ nên dùng biểu đồ cột.
+Chỉ nhiệt độ theo từng giờ là dữ liệu có thứ tự thời gian. B, C, D là các đối tượng riêng rẽ nên dùng biểu đồ cột.
 
 ::mc NB
 Doanh thu của một cửa hàng trong bốn tháng liên tiếp là $12$; $15$; $15$; $11$ (triệu đồng). Doanh thu giảm trong khoảng nào?
@@ -577,7 +577,7 @@ B. Từ tháng 3 đến tháng 4.
 C. Từ tháng 2 đến tháng 3.
 D. Cả ba khoảng.
 ::key B
-$15\to11$ là giảm $4$ triệu đồng. B là tăng $3$ triệu đồng, C không đổi (đoạn nằm ngang).
+$15\to11$ là giảm $4$ triệu đồng. A là tăng $3$ triệu đồng, C không đổi (đoạn nằm ngang).
 
 ::mc TH
 Nhiệt độ lúc 6 giờ, 9 giờ, 12 giờ, 15 giờ lần lượt là $22$ °C, $26$ °C, $30$ °C, $28$ °C. Từ 6 giờ đến 12 giờ nhiệt độ tăng bao nhiêu độ?
@@ -586,7 +586,7 @@ B. $30$ °C.
 C. $8$ °C.
 D. $2$ °C.
 ::key C
-$30-22=8$. A chỉ tính khoảng 6 giờ đến 9 giờ; C nhầm với nhiệt độ lúc 12 giờ; D là mức giảm từ 12 giờ đến 15 giờ.
+$30-22=8$. A chỉ tính khoảng 6 giờ đến 9 giờ; B nhầm với nhiệt độ lúc 12 giờ; D là mức giảm từ 12 giờ đến 15 giờ.
 
 ::mc NB
 Khi vẽ biểu đồ đoạn thẳng, điều nào sau đây đúng?

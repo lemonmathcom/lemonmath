@@ -334,7 +334,7 @@ B. $4$ remainder $3$.
 C. $5$ remainder $3$.
 D. $18$.
 ::key B
-$5\times 4=20$ and $23-20=3$, so $23\div5=4$ (remainder $3$). B has a remainder greater than the divisor, C rounds up, D is $23-5$.
+$5\times 4=20$ and $23-20=3$, so $23\div5=4$ (remainder $3$). A has a remainder greater than the divisor, C rounds up, D is $23-5$.
 
 ::mc TH
 $84\div4$ equals
@@ -361,7 +361,7 @@ B. $7$ rows.
 C. $5$ rows.
 D. $9$ rows.
 ::key A
-$47\div6=7$ (remainder $5$), and the $5$ pupils left need $1$ more row, so we need $8$ rows. A ignores the remainder, C is the remainder, D is one row too many.
+$47\div6=7$ (remainder $5$), and the $5$ pupils left need $1$ more row, so we need $8$ rows. B ignores the remainder, C is the remainder, D is one row too many.
 
 ::tf TH TH TH NB
 Look at the division $38\div5$.

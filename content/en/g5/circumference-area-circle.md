@@ -446,7 +446,7 @@ B. $20$ cm.
 C. $197.192$ cm.
 D. $31.4$ cm.
 ::key B
-$d=62.8\div3.14=20$ cm. Option A is the radius; B multiplies instead of dividing; D divides the circumference by $2$.
+$d=62.8\div3.14=20$ cm. Option A is the radius; C multiplies instead of dividing; D divides the circumference by $2$.
 
 ::mc VD
 Suppose a bicycle wheel has diameter $0.65$ m. When the wheel rolls $10$ times, the bicycle travels
@@ -455,7 +455,7 @@ B. $204.1$ m.
 C. $20.41$ m.
 D. $6.5$ m.
 ::key C
-The circumference of the wheel is $0.65\times3.14=2.041$ m, and after $10$ rolls the bicycle travels $20.41$ m. Option A is only one roll; C multiplies by $100$; D multiplies the diameter by $10$.
+The circumference of the wheel is $0.65\times3.14=2.041$ m, and after $10$ rolls the bicycle travels $20.41$ m. Option A is only one roll; B multiplies by $100$; D multiplies the diameter by $10$.
 
 ::tf NB TH TH TH
 Look at the circle with radius $4$ dm.

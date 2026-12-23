@@ -52,7 +52,7 @@ B. $0.25$.
 C. $\sqrt{16}$.
 D. $0.\dot5$. 
 ::key A
-$\sqrt7$ is an infinite non-recurring decimal. A is a terminating decimal, C equals $4$, D is a recurring decimal; all three are rational.
+$\sqrt7$ is an infinite non-recurring decimal. B is a terminating decimal, C equals $4$, D is a recurring decimal; all three are rational.
 
 👉 Review · [The set of real numbers](lesson:set-of-real-numbers)
 

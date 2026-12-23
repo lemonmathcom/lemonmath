@@ -501,7 +501,7 @@ B. $22\ \text{cm}^2$.
 C. $29\ \text{cm}^2$.
 D. $308\ \text{cm}^2$.
 ::key A
-$S_{lat}=22\cdot7=154\ \text{cm}^2$. A is the base perimeter, C is $22+7$, and D wrongly doubles the answer.
+$S_{lat}=22\cdot7=154\ \text{cm}^2$. B is the base perimeter, C is $22+7$, and D wrongly doubles the answer.
 
 ::tf NB TH TH VD
 A cuboid has length $6$ cm, width $4$ cm and height $3$ cm. Decide whether each statement is true or false.

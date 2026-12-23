@@ -337,7 +337,7 @@ B. $92$.
 C. $12$.
 D. $23$.
 ::key A
-Multiply first: $3\times 4=12$, then $20+12=32$. A adds first and then multiplies, C only works out $3\times 4$, D only works out $20+3$.
+Multiply first: $3\times 4=12$, then $20+12=32$. B adds first and then multiplies, C only works out $3\times 4$, D only works out $20+3$.
 
 ::mc TH
 The value of the expression $72\div8\times 3$ is
@@ -346,7 +346,7 @@ B. $27$.
 C. $9$.
 D. $216$.
 ::key B
-Work from left to right: $72\div8=9$, then $9\times 3=27$. B multiplies first, C stops at the division, D works out $72\times 3$.
+Work from left to right: $72\div8=9$, then $9\times 3=27$. A multiplies first, C stops at the division, D works out $72\times 3$.
 
 ::mc TH
 The value of the expression $(50-18)\times 2$ is

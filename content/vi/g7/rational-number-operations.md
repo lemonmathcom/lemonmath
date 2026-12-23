@@ -531,7 +531,7 @@ B. $-\dfrac15$.
 C. $\dfrac1{12}$.
 D. $-\dfrac{19}{12}$.
 ::key A
-Mẫu số chung là $12$: $-\dfrac{10}{12}+\dfrac9{12}=-\dfrac1{12}$. A là cộng tử với tử, mẫu với mẫu; C sai dấu; D trừ thay vì cộng.
+Mẫu số chung là $12$: $-\dfrac{10}{12}+\dfrac9{12}=-\dfrac1{12}$. B là cộng tử với tử, mẫu với mẫu; C sai dấu; D trừ thay vì cộng.
 
 ::mc TH
 Kết quả của phép tính $\left(-\dfrac3{10}\right):\dfrac65$ là
@@ -540,7 +540,7 @@ B. $-\dfrac14$.
 C. $-\dfrac9{25}$.
 D. $-4$.
 ::key B
-$\left(-\dfrac3{10}\right)\cdot\dfrac56=-\dfrac{15}{60}=-\dfrac14$. A sai dấu; B đảo nhầm số bị chia; C quên đảo số chia.
+$\left(-\dfrac3{10}\right)\cdot\dfrac56=-\dfrac{15}{60}=-\dfrac14$. A sai dấu; D đảo nhầm số bị chia; C quên đảo số chia.
 
 ::mc TH
 Kết quả của phép tính $\dfrac23-\left(-\dfrac14\right)$ là
@@ -549,7 +549,7 @@ B. $\dfrac5{12}$.
 C. $\dfrac{11}{12}$.
 D. $\dfrac{11}{24}$.
 ::key C
-Trừ một số âm là cộng số đối: $\dfrac8{12}+\dfrac3{12}=\dfrac{11}{12}$. B bỏ qua dấu âm; C cộng tử với tử, mẫu với mẫu; D cộng cả hai mẫu số sau khi quy đồng.
+Trừ một số âm là cộng số đối: $\dfrac8{12}+\dfrac3{12}=\dfrac{11}{12}$. B bỏ qua dấu âm; A cộng tử với tử, mẫu với mẫu; D cộng cả hai mẫu số sau khi quy đồng.
 
 ::mc VD
 Giá trị của $\left(-\dfrac38\right)\cdot\dfrac57+\left(-\dfrac38\right)\cdot\dfrac27$ là
@@ -558,7 +558,7 @@ B. $\dfrac38$.
 C. $-\dfrac{21}8$.
 D. $-\dfrac38$.
 ::key D
-Đặt $-\dfrac38$ ra ngoài: $-\dfrac38\cdot\left(\dfrac57+\dfrac27\right)=-\dfrac38\cdot1$. A chỉ tính số hạng đầu; B sai dấu; D quên mẫu $7$ khi cộng.
+Đặt $-\dfrac38$ ra ngoài: $-\dfrac38\cdot\left(\dfrac57+\dfrac27\right)=-\dfrac38\cdot1$. A chỉ tính số hạng đầu; B sai dấu; C quên mẫu $7$ khi cộng.
 
 ::tf TH TH TH TH
 Cho $x=-\dfrac34$ và $y=\dfrac56$. Xét tính đúng sai của các mệnh đề sau:

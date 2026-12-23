@@ -519,7 +519,7 @@ B. $70^\circ$.
 C. $20^\circ$.
 D. $290^\circ$.
 ::key B
-$\widehat{BOD}$ và $\widehat{AOC}$ đối đỉnh nên bằng nhau. B là góc kề bù, C là $90^\circ-70^\circ$, D là $360^\circ-70^\circ$.
+$\widehat{BOD}$ và $\widehat{AOC}$ đối đỉnh nên bằng nhau. A là góc kề bù, C là $90^\circ-70^\circ$, D là $360^\circ-70^\circ$.
 
 ::mc TH
 Tia $Oz$ là tia phân giác của $\widehat{xOy}=84^\circ$. Khi đó $\widehat{xOz}$ bằng
@@ -537,7 +537,7 @@ B. $45^\circ$.
 C. $120^\circ$.
 D. $135^\circ$.
 ::key D
-Gọi góc nhỏ là $y$, ta có $y+3y=180^\circ$, nên $y=45^\circ$ và góc lớn là $135^\circ$. D là góc nhỏ.
+Gọi góc nhỏ là $y$, ta có $y+3y=180^\circ$, nên $y=45^\circ$ và góc lớn là $135^\circ$. B là góc nhỏ.
 
 ::tf NB TH TH TH
 Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$, $\widehat{xOy}=55^\circ$. Xét tính đúng sai của các mệnh đề sau:

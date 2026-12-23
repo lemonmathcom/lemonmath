@@ -281,3 +281,6 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Tệp dựng ở tools/de-thi-thu/: so-1/soan.py (đề, lời giải), so-1/ve_hinh.py (hình SVG), so-1/kiem.py (tính lại đáp án bằng sympy), chen.py (chèn vào dữ liệu). Bản tiếng Anh dịch theo câu bằng tools/de-on-tap/dich.py. Đề lớp 12 chỉ gắn bài lớp 12: kiến thức lớp 11 gắn vào các bài review-*.
 - Tình huống đã dùng, đề sau nên tránh: điện mặt trời, mái hiên, rút thẻ trúng thưởng, góc nhìn màn hình, khối thạch cao có mặt cắt nửa hình tròn, bóng tấm biển, thắng trước 3 ván, vay trả góp. Đề luyện 1–4 của lớp 12 đã dùng zipline, hai drone, đoàn tàu, lọc thư rác, hai dây chuyền.
 - Nguồn đề của trường, Sở nằm ở C:\TaiLieuToan\_lemonmath\nguon-de-thi-thu trên máy chủ dự án (có CLAUDE.md riêng), KHÔNG đưa tệp gốc lên kho công khai.
+
+## Chữ cái phương án trong lời giải thích (23/12/2026, chủ dự án đồng ý rà và sửa)
+- tools/qa/fixmc.py (rải đều đáp án khi nhận bài) đổi chỗ hai phương án nhưng trước đây chỉ đổi chữ A–D đứng sau vài từ, nên khoảng 110 câu trắc nghiệm mỗi bản ghi nhầm chữ trong lời giải thích (lớp 3, 5, 7, 8 nhiều nhất). Đã sửa cả hai bản; nay `relabel` đổi mọi chữ ngoài công thức. Đổi chỗ phương án bằng tay thì phải sửa chữ trong lời giải thích.

@@ -441,7 +441,7 @@ B. $x^2+5x-6$.
 C. $x^2-6$.
 D. $x^2-x-6$.
 ::key A
-$(x+3)(x-2)=x^2-2x+3x-6=x^2+x-6$. A bỏ sót các tích chéo, B cộng sai $-2x+3x$, D sai dấu của hạng tử $x$.
+$(x+3)(x-2)=x^2-2x+3x-6=x^2+x-6$. C bỏ sót các tích chéo, B cộng sai $-2x+3x$, D sai dấu của hạng tử $x$.
 
 ::mc TH
 Kết quả của phép nhân $-2x^2y(3x-y+4)$ là
@@ -450,7 +450,7 @@ B. $-6x^3y+2x^2y^2-8x^2y$.
 C. $-6x^3y+2x^2y^2+4$.
 D. $-6x^3y+2x^2y^2+8x^2y$.
 ::key B
-Nhân $-2x^2y$ lần lượt với $3x$, $-y$, $4$ được $-6x^3y$, $+2x^2y^2$, $-8x^2y$. B sai dấu hạng tử thứ hai, C quên nhân hạng tử $4$, D sai dấu hạng tử thứ ba.
+Nhân $-2x^2y$ lần lượt với $3x$, $-y$, $4$ được $-6x^3y$, $+2x^2y^2$, $-8x^2y$. A sai dấu hạng tử thứ hai, C quên nhân hạng tử $4$, D sai dấu hạng tử thứ ba.
 
 ::mc TH
 Thương của phép chia $(6x^3y^2-4x^2y):(2xy)$ là

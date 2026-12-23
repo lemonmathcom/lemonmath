@@ -491,7 +491,7 @@ B. $\dfrac13$.
 C. $\dfrac{1}{30}$.
 D. $\dfrac15$.
 ::key D
-Các số $5, 10, 15, 20, 25, 30$ thuận lợi: $k=6$, nên $P=\dfrac{6}{30}=\dfrac15$. Phương án C chỉ tính một kết quả; D là xác suất số chia hết cho $3$ ($k=10$).
+Các số $5, 10, 15, 20, 25, 30$ thuận lợi: $k=6$, nên $P=\dfrac{6}{30}=\dfrac15$. Phương án C chỉ tính một kết quả; B là xác suất số chia hết cho $3$ ($k=10$).
 
 ::tf TH TH NB TH
 Một hộp có $3$ bi trắng, $5$ bi đen và $2$ bi vàng. Lấy ngẫu nhiên một viên bi.

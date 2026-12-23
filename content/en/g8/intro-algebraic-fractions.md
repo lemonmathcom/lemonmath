@@ -519,7 +519,7 @@ B. $x$.
 C. $0$.
 D. $1$.
 ::key A
-$3-x=-(x-3)$, so the fraction equals $-1$. A forgets the sign change, C thinks the numerator is $0$.
+$3-x=-(x-3)$, so the fraction equals $-1$. D forgets the sign change, C thinks the numerator is $0$.
 
 ::tf NB TH TH TH
 Let $P=\dfrac{x^2-4}{x+2}$. Decide whether each statement is true or false.

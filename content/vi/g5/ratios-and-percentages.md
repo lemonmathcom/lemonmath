@@ -483,7 +483,7 @@ B. $1:40$.
 C. $4:1$.
 D. $1:4$.
 ::key D
-$2$ m $=200$ cm nên tỉ số là $50:200=1:4$. Phương án A không đổi đơn vị; C đảo ngược tỉ số; D chia sai.
+$2$ m $=200$ cm nên tỉ số là $50:200=1:4$. Phương án A không đổi đơn vị; C đảo ngược tỉ số; B chia sai.
 
 ::mc TH
 Tỉ số phần trăm của $24$ và $40$ là

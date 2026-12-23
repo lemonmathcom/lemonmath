@@ -543,7 +543,7 @@ B. $AB=MP$.
 C. $AC=MN$.
 D. $\angle A=\angle N$.
 ::key A
-$A$, $B$, $C$ correspond to $M$, $N$, $P$ in that order, so $BC$ corresponds to $NP$. A and C match the wrong sides; D matches the wrong angle ($\angle A=\angle M$).
+$A$, $B$, $C$ correspond to $M$, $N$, $P$ in that order, so $BC$ corresponds to $NP$. B and C match the wrong sides; D matches the wrong angle ($\angle A=\angle M$).
 
 ::mc TH
 Given $\triangle ABC\equiv\triangle DEF$ with $AB=3$ cm, $BC=5$ cm and $CA=6$ cm, the perimeter of triangle $DEF$ is

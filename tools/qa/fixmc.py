@@ -1,6 +1,19 @@
 import re,sys,hashlib
-REF=re.compile(r'((?:Option|Options|option|options|Phương án|phương án|Đáp án|đáp án|choice|and|và|hoặc|or|,) )([A-D])\b|(\()([A-D])(?=\))')
-def process(text, targets=None):
+# Đổi chỗ hai phương án thì MỌI chữ A–D chỉ phương án trong lời giải thích phải đổi theo, kể cả chữ
+# đứng đầu câu, sau dấu chấm phẩy, trong "Ở B: …" (bản trước 23/12/2026 bỏ sót, làm sai khoảng 110 câu).
+# Không đụng chữ trong công thức $...$; chữ "A" là mạo từ tiếng Anh ("A cube has …") thì giữ nguyên.
+VERB=r'(?:is|and|or|to|has|uses|used|gives|comes|forgets|takes|adds|counts|swaps|only|ignores|multiplies|divides|misses|would|mixes|leaves|treats|reverses|confuses|results|corresponds|subtracts|stops|was|fails|does|keeps|puts|gets|drops|mistakes|squares|needs|equals|assumes|cannot|can|holds|lacks|inverts|also|just|includes|omits|doubles|halves|rounds|reads|skips|repeats|writes|shows|satisfies|contains|lies|differs|computes|finds|works|applies|cancels|changes|makes|moves|places|reports|finishes|chooses|picks|thinks|compares|joins|says|names|describes)'
+REF=re.compile(r"(?<![\w$])([A-D])(?![\w'’$])")
+def relabel(line, perm, en):
+    out=[]
+    for k,part in enumerate(re.split(r'(\$\$.*?\$\$|\$.*?\$)',line)):
+        if k%2: out.append(part); continue
+        def f(m):
+            if m.group(1)=='A' and re.match(r' [a-z]',part[m.end():]) and en and not re.match(' '+VERB+r'\b',part[m.end():]) and (m.start()==0 or re.search(r'[.:?!;]\s*$',part[:m.start()])): return 'A'
+            return perm.get(m.group(1),m.group(1))
+        out.append(REF.sub(f,part))
+    return ''.join(out)
+def process(text, targets=None, en=False):
     lines=text.split('\n'); out=[]; i=0; qi=0; used=[]
     # find quiz block
     in_quiz=False
@@ -28,7 +41,7 @@ def process(text, targets=None):
                 blk[k]=L+'. '+texts[src]
             blk[key_idx]='::key '+perm[key]
             for k in range(key_idx+1,len(blk)):
-                blk[k]=REF.sub(lambda m: (m.group(1)+perm.get(m.group(2),m.group(2))) if m.group(1) else (m.group(3)+perm.get(m.group(4),m.group(4))),blk[k])
+                blk[k]=relabel(blk[k],perm,en)
             out+=blk; continue
         out.append(l); i+=1
     return '\n'.join(out), used
@@ -39,5 +52,5 @@ for en,vi in zip(sys.argv[1::2],sys.argv[2::2]):
     seed=int(hashlib.md5(en.encode()).hexdigest(),16)
     base=['A','B','C','D']; r=seed%4; order=base[r:]+base[:r]
     targets=[order[k%4] for k in range(n)]
-    ne,ue=process(te,targets); nv,uv=process(tv,targets)
+    ne,ue=process(te,targets,True); nv,uv=process(tv,targets)
     open(en,'w').write(ne); open(vi,'w').write(nv); print(en.split('/')[-1],ue)

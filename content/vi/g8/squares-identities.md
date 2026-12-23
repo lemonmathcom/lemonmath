@@ -484,7 +484,7 @@ B. $x^2+25$.
 C. $x^2+5x+25$.
 D. $x^2-10x+25$.
 ::key A
-$(x+5)^2=x^2+2\cdot x\cdot5+5^2=x^2+10x+25$. A quên hạng tử giữa, C tính $2ab$ sai, D sai dấu hạng tử giữa.
+$(x+5)^2=x^2+2\cdot x\cdot5+5^2=x^2+10x+25$. B quên hạng tử giữa, C tính $2ab$ sai, D sai dấu hạng tử giữa.
 
 ::mc TH
 Khai triển $(3x-2)^2$ được

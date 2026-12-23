@@ -381,7 +381,7 @@ B. $2$.
 C. $14$.
 D. $86$.
 ::key A
-$8\times 6=48$. A cộng $8+6$, B trừ $8-6$, D ghép hai chữ số.
+$8\times 6=48$. C cộng $8+6$, B trừ $8-6$, D ghép hai chữ số.
 
 ::mc NB
 Giảm $56$ đi $7$ lần được

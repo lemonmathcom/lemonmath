@@ -498,7 +498,7 @@ B. $50$ ha.
 C. $500$ ha.
 D. $5$ ha.
 ::key C
-$1\ \text{km}^2=100$ ha, so $5\ \text{km}^2=500$ ha. Option A uses $1\ \text{km}^2=1000$ ha; B uses $1\ \text{km}^2=10$ ha; C does not change the unit.
+$1\ \text{km}^2=100$ ha, so $5\ \text{km}^2=500$ ha. Option A uses $1\ \text{km}^2=1000$ ha; B uses $1\ \text{km}^2=10$ ha; D does not change the unit.
 
 ::mc VD
 A field is a rectangle $300$ m long and $200$ m wide. The area of the field is
@@ -507,7 +507,7 @@ B. $0.6$ ha.
 C. $600$ ha.
 D. $6$ ha.
 ::key D
-The area is $300\times200=60\,000\ \text{m}^2=6$ ha. Option A uses $1$ ha $=1000\ \text{m}^2$; C uses $1$ ha $=100\ \text{m}^2$; D uses $1$ ha $=100\,000\ \text{m}^2$.
+The area is $300\times200=60\,000\ \text{m}^2=6$ ha. Option A uses $1$ ha $=1000\ \text{m}^2$; C uses $1$ ha $=100\ \text{m}^2$; B uses $1$ ha $=100\,000\ \text{m}^2$.
 
 ::tf NB TH TH VD
 Look at a square with side $100$ m.

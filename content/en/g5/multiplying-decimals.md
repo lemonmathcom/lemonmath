@@ -382,7 +382,7 @@ B. $5.46$.
 C. $0.546$.
 D. $54.6$.
 ::key B
-$42\times13=546$ and the two factors have $1+1=2$ decimal places, so the product is $5.46$. Option A multiplies the parts separately; B uses only one decimal place; C uses three decimal places.
+$42\times13=546$ and the two factors have $1+1=2$ decimal places, so the product is $5.46$. Option A multiplies the parts separately; D uses only one decimal place; C uses three decimal places.
 
 ::mc TH
 $0.6\times0.05$ equals
@@ -400,7 +400,7 @@ B. $11\,250$ dong.
 C. $1\,125\,000$ dong.
 D. $112\,500$ dong.
 ::key D
-$45\,000\times2.5=112\,500$ dong. Options B and C put the decimal point in the wrong place; D only works out the cost of $2$ m of cloth ($45\,000\times2$).
+$45\,000\times2.5=112\,500$ dong. Options B and C put the decimal point in the wrong place; A only works out the cost of $2$ m of cloth ($45\,000\times2$).
 
 ::tf TH TH TH NB
 Look at the product $1.2\times0.5$.

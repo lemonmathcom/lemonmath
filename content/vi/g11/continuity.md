@@ -485,7 +485,7 @@ B. $y=\dfrac{x}{x^2-4}$.
 C. $y=\sqrt{x}$.
 D. $y=x^3-2x+5$.
 ::key D
-Đa thức liên tục trên $\mathbb{R}$. Hàm số ở A và B không xác định tại một số điểm, còn hàm số ở D chỉ xác định khi $x\ge0$.
+Đa thức liên tục trên $\mathbb{R}$. Hàm số ở A và B không xác định tại một số điểm, còn hàm số ở C chỉ xác định khi $x\ge0$.
 
 ::mc VD
 Cho hàm số $f(x)=\begin{cases}\dfrac{x^2-x-2}{x-2}&\text{nếu }x\neq2,\\3&\text{nếu }x=2.\end{cases}$ Phát biểu nào sau đây đúng?

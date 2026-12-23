@@ -398,7 +398,7 @@ B. $DE\parallel BC$ và $DE=BC$.
 C. $DE\parallel AC$ và $DE=\dfrac12AC$.
 D. $DE\parallel AB$ và $DE=\dfrac12AB$.
 ::key A
-Đường trung bình $DE$ song song với cạnh thứ ba $BC$ và bằng nửa $BC$. A, C nhầm cạnh song song và B thiếu một nửa.
+Đường trung bình $DE$ song song với cạnh thứ ba $BC$ và bằng nửa $BC$. C, D nhầm cạnh song song và B thiếu một nửa.
 
 ::mc TH
 Tam giác $ABC$ có chu vi $24$ cm. Tam giác tạo bởi ba trung điểm của ba cạnh có chu vi bằng
@@ -407,7 +407,7 @@ B. $12$ cm.
 C. $24$ cm.
 D. $48$ cm.
 ::key B
-Mỗi cạnh của tam giác trung điểm bằng nửa cạnh tương ứng nên chu vi bằng $24:2=12$ cm. B là $24:4$, C là chu vi ban đầu và D là $2\cdot24$.
+Mỗi cạnh của tam giác trung điểm bằng nửa cạnh tương ứng nên chu vi bằng $24:2=12$ cm. A là $24:4$, C là chu vi ban đầu và D là $2\cdot24$.
 
 ::tf NB TH NB TH
 Tam giác $ABC$ có $BC=16$ cm; $M$, $N$ là trung điểm của $AB$, $AC$.

@@ -515,7 +515,7 @@ B. A certain event has probability $0$.
 C. $0\le P(A)\le1$.
 D. An impossible event has probability $1$.
 ::key C
-Probability always lies between $0$ and $1$. A certain event has probability $1$ and an impossible event has probability $0$, so C and D are wrong; A is wrong because $P(A)$ never exceeds $1$.
+Probability always lies between $0$ and $1$. A certain event has probability $1$ and an impossible event has probability $0$, so B and D are wrong; A is wrong because $P(A)$ never exceeds $1$.
 
 ::tf NB TH TH TH
 A bag has $20$ identical balls: $8$ red, $7$ blue, $5$ yellow. One ball is taken at random. Decide whether each statement is true or false.

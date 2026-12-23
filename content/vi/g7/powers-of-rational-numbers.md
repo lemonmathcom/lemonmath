@@ -558,7 +558,7 @@ B. $2^7$.
 C. $2^{81}$.
 D. $8^7$.
 ::key A
-Lũy thừa của lũy thừa thì nhân số mũ: $3\cdot4=12$. A cộng số mũ, C lấy $3^4$ làm số mũ, D cộng số mũ khi đã đổi cơ số.
+Lũy thừa của lũy thừa thì nhân số mũ: $3\cdot4=12$. B cộng số mũ, C lấy $3^4$ làm số mũ, D cộng số mũ khi đã đổi cơ số.
 
 ::tf TH NB NB NB
 Xét tính đúng sai của các mệnh đề sau:

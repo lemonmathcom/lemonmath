@@ -422,7 +422,7 @@ B. $13\%$.
 C. $115\%$.
 D. $6\%$.
 ::key A
-$\dfrac{46-40}{40}\cdot100\%=15\%$. A lấy hiệu $6$ làm phần trăm, B chia cho giá trị mới ($\dfrac{6}{46}\approx13\%$), C là tỉ số $\dfrac{46}{40}$.
+$\dfrac{46-40}{40}\cdot100\%=15\%$. D lấy hiệu $6$ làm phần trăm, B chia cho giá trị mới ($\dfrac{6}{46}\approx13\%$), C là tỉ số $\dfrac{46}{40}$.
 
 ::mc TH
 Biểu đồ hình quạt tròn cho thấy $35\%$ trong $200$ học sinh chọn môn bơi. Số học sinh chọn bơi là

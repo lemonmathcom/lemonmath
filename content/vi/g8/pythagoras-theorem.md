@@ -476,7 +476,7 @@ B. $4$.
 C. $8$.
 D. $2\sqrt2$.
 ::key A
-$\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2$. A là tổng hai cạnh, B là chính cạnh, D chia đôi.
+$\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2$. C là tổng hai cạnh, B là chính cạnh, D chia đôi.
 
 ::tf TH TH VD VD
 Tam giác $ABC$ có $AB=9$, $AC=12$, $BC=15$. Xét tính đúng sai của các mệnh đề sau:

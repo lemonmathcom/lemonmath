@@ -422,7 +422,7 @@ B. $13\%$.
 C. $115\%$.
 D. $6\%$.
 ::key A
-$\dfrac{46-40}{40}\cdot100\%=15\%$. A takes the difference $6$ as a percentage, B divides by the new value ($\dfrac{6}{46}\approx13\%$), C is the ratio $\dfrac{46}{40}$.
+$\dfrac{46-40}{40}\cdot100\%=15\%$. D takes the difference $6$ as a percentage, B divides by the new value ($\dfrac{6}{46}\approx13\%$), C is the ratio $\dfrac{46}{40}$.
 
 ::mc TH
 A pie chart shows that $35\%$ of $200$ students chose swimming. The number who chose swimming is

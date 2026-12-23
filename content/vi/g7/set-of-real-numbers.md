@@ -509,7 +509,7 @@ B. $0{,}25$.
 C. $\sqrt{16}$.
 D. $0{,}(5)$.
 ::key A
-$\sqrt7$ là số thập phân vô hạn không tuần hoàn. A là số thập phân hữu hạn, C bằng $4$, D là số thập phân vô hạn tuần hoàn; cả ba đều là số hữu tỉ.
+$\sqrt7$ là số thập phân vô hạn không tuần hoàn. B là số thập phân hữu hạn, C bằng $4$, D là số thập phân vô hạn tuần hoàn; cả ba đều là số hữu tỉ.
 
 ::mc TH
 Khẳng định nào sau đây **sai**?

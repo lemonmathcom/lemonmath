@@ -536,7 +536,7 @@ B. $(x+2)(y+6)$.
 C. $(x+2)(y+3)$.
 D. $x(y+2)+6$.
 ::key A
-$xy+2x+3y+6=x(y+2)+3(y+2)=(x+3)(y+2)$. A và C cho hạng tử sai khi nhân lại, D chưa phải là tích.
+$xy+2x+3y+6=x(y+2)+3(y+2)=(x+3)(y+2)$. B và C cho hạng tử sai khi nhân lại, D chưa phải là tích.
 
 ::tf NB TH TH TH
 Xét đa thức $2x^2-8$.

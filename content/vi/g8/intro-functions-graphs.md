@@ -439,7 +439,7 @@ B. mỗi giá trị của $x$ cho đúng một giá trị của $y$.
 C. hai giá trị khác nhau của $x$ luôn cho hai giá trị khác nhau của $y$.
 D. $y$ luôn lớn hơn $x$.
 ::key B
-Đó là định nghĩa hàm số. B và C là điều kiện thừa (hàm số vẫn có thể cho cùng $y$ với hai $x$ khác nhau), D không liên quan.
+Đó là định nghĩa hàm số. A và C là điều kiện thừa (hàm số vẫn có thể cho cùng $y$ với hai $x$ khác nhau), D không liên quan.
 
 ::mc NB
 Cho $f(x)=2x-3$. Giá trị $f(4)$ bằng
@@ -466,7 +466,7 @@ B. $(1; 2)$.
 C. $(0; 1)$.
 D. $(3; 4)$.
 ::key A
-$2\cdot2-1=3$ nên $(2; 3)$ thuộc đồ thị. Với A: $2\cdot1-1=1\neq2$; C: $-1\neq1$; D: $5\neq4$.
+$2\cdot2-1=3$ nên $(2; 3)$ thuộc đồ thị. Với B: $2\cdot1-1=1\neq2$; C: $-1\neq1$; D: $5\neq4$.
 
 ::tf NB NB TH TH
 Cho hàm số $y=-x+4$. Xét tính đúng sai của các mệnh đề sau:

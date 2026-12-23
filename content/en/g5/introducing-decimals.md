@@ -452,7 +452,7 @@ B. $70.6$.
 C. $7.06$.
 D. $7.006$.
 ::key C
-The tenths digit is $0$ and the hundredths digit is $6$, so the number is $7.06$. Option A drops the digit $0$; C puts the $7$ in the tens place; D puts the $6$ in the thousandths place.
+The tenths digit is $0$ and the hundredths digit is $6$, so the number is $7.06$. Option A drops the digit $0$; B puts the $7$ in the tens place; D puts the $6$ in the thousandths place.
 
 ::mc NB
 The value of the digit $8$ in $25.184$ is
@@ -479,7 +479,7 @@ B. Mai.
 C. Lan.
 D. Ngoc.
 ::key B
-The least time is $12.08$ seconds, so Mai is the fastest. Option A picks the slowest runner; B picks the number with more digits or misreads it; D compares the decimal parts as whole numbers ($5<8<75$).
+The least time is $12.08$ seconds, so Mai is the fastest. Option A picks the slowest runner; C picks the number with more digits or misreads it; D compares the decimal parts as whole numbers ($5<8<75$).
 
 ::tf NB NB TH TH
 Look at the decimal $40.605$.

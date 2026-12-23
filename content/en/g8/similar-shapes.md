@@ -453,7 +453,7 @@ B. $2\times5$ and $6\times10$.
 C. $3\times5$ and $6\times8$.
 D. $5\times5$ and $5\times7$.
 ::key A
-$\dfrac{10}4=\dfrac{15}6=2.5$. In A the ratios $2$ and $1.6$ differ; in B the ratios $3$ and $2$ differ; in D a square and a non-square rectangle have sides that are not proportional ($1$ and $\frac75$).
+$\dfrac{10}4=\dfrac{15}6=2.5$. In C the ratios $2$ and $1.6$ differ; in B the ratios $3$ and $2$ differ; in D a square and a non-square rectangle have sides that are not proportional ($1$ and $\frac75$).
 
 ::mc NB
 A shape $\mathcal{H}'$ is in perspective similarity with a shape $\mathcal{H}$, centre $O$, ratio $k=2$. A point $A$ of $\mathcal{H}$ has $OA=3$ cm. The length $OA'$ is

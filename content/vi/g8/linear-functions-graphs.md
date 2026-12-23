@@ -464,7 +464,7 @@ B. $y=5$.
 C. $y=4x-7$.
 D. $y=\dfrac3x$.
 ::key C
-A có dạng $y=ax+b$ với $a=4\ne0$. B có $a=0$, còn C và D không có dạng bậc nhất.
+C có dạng $y=ax+b$ với $a=4\ne0$. B có $a=0$, còn A và D không có dạng bậc nhất.
 
 ::mc TH
 Điểm nào thuộc đồ thị $y=-2x+4$?
@@ -482,7 +482,7 @@ B. $(0; 6)$ và $(2; 0)$.
 C. $(0; -6)$ và $(2; 0)$.
 D. $(6; 0)$ và $(0; -2)$.
 ::key A
-Cho $x=0$ được $(0; 6)$; cho $y=0$ được $3x+6=0\Rightarrow x=-2$. A và B mắc lỗi về dấu.
+Cho $x=0$ được $(0; 6)$; cho $y=0$ được $3x+6=0\Rightarrow x=-2$. B và C mắc lỗi về dấu.
 
 ::mc TH
 Đồ thị $y=-x+3$ cắt trục hoành tại điểm nào?

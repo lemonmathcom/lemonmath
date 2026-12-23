@@ -491,7 +491,7 @@ B. $\dfrac13$.
 C. $\dfrac{1}{30}$.
 D. $\dfrac15$.
 ::key D
-The numbers $5, 10, 15, 20, 25, 30$ are favourable: $k=6$, so $P=\dfrac{6}{30}=\dfrac15$. Option C counts only one outcome; D is the probability of a number divisible by $3$ ($k=10$).
+The numbers $5, 10, 15, 20, 25, 30$ are favourable: $k=6$, so $P=\dfrac{6}{30}=\dfrac15$. Option C counts only one outcome; B is the probability of a number divisible by $3$ ($k=10$).
 
 ::tf TH TH NB TH
 A box holds $3$ white, $5$ black and $2$ yellow marbles. One marble is taken at random.

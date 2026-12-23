@@ -464,7 +464,7 @@ B. $3$.
 C. $-2$.
 D. $1$.
 ::key A
-Số mũ lớn nhất của biến là $5$. A là số mũ của hạng tử đầu, C là hệ số cao nhất, D là số mũ của hạng tử cuối.
+Số mũ lớn nhất của biến là $5$. B là số mũ của hạng tử đầu, C là hệ số cao nhất, D là số mũ của hạng tử cuối.
 
 ::mc TH
 Giá trị của biểu thức $2x^2-x$ tại $x=-3$ là
@@ -473,7 +473,7 @@ B. $21$.
 C. $-21$.
 D. $-15$.
 ::key B
-$2\cdot(-3)^2-(-3)=18+3=21$. B tính $(-3)^2$ thành $-9$, A bỏ qua dấu trừ trước $x$, C sai cả hai chỗ.
+$2\cdot(-3)^2-(-3)=18+3=21$. D tính $(-3)^2$ thành $-9$, A bỏ qua dấu trừ trước $x$, C sai cả hai chỗ.
 
 ::mc TH
 Hệ số cao nhất của đa thức $4-3x^2+x$ là

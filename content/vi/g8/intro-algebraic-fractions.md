@@ -519,7 +519,7 @@ B. $x$.
 C. $0$.
 D. $1$.
 ::key A
-$3-x=-(x-3)$ nên phân thức bằng $-1$. A quên đổi dấu, C nhầm tử bằng $0$.
+$3-x=-(x-3)$ nên phân thức bằng $-1$. D quên đổi dấu, C nhầm tử bằng $0$.
 
 ::tf NB TH TH TH
 Cho phân thức $P=\dfrac{x^2-4}{x+2}$. Xét tính đúng sai của các mệnh đề sau:

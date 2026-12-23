@@ -515,7 +515,7 @@ B. Biến cố chắc chắn có xác suất $0$.
 C. $0\le P(A)\le1$.
 D. Biến cố không thể có xác suất $1$.
 ::key C
-Xác suất luôn nằm từ $0$ đến $1$. Biến cố chắc chắn có xác suất $1$ và biến cố không thể có xác suất $0$, nên C, D sai; A sai vì $P(A)$ không vượt quá $1$.
+Xác suất luôn nằm từ $0$ đến $1$. Biến cố chắc chắn có xác suất $1$ và biến cố không thể có xác suất $0$, nên B, D sai; A sai vì $P(A)$ không vượt quá $1$.
 
 ::tf NB TH TH TH
 Một túi có $20$ viên bi giống hệt nhau gồm $8$ viên đỏ, $7$ viên xanh, $5$ viên vàng. Lấy ngẫu nhiên một viên. Xét tính đúng sai của các mệnh đề sau:

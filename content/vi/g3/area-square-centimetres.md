@@ -402,7 +402,7 @@ B. $14\ \text{cm}^2$.
 C. $28\ \text{cm}^2$.
 D. $77\ \text{cm}^2$.
 ::key A
-$7\times 7=49$. A cộng $7+7$, C là chu vi, D ghép hai chữ số.
+$7\times 7=49$. B cộng $7+7$, C là chu vi, D ghép hai chữ số.
 
 ::mc TH
 Tấm thiệp hình chữ nhật dài $12$ cm, rộng $8$ cm có diện tích

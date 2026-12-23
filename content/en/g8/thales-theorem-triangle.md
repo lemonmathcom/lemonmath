@@ -472,7 +472,7 @@ B. $AD=2$, $AB=6$, $AE=3$, $AC=9$.
 C. $AD=3$, $DB=6$, $AE=4$, $EC=6$.
 D. $AD=2$, $DB=4$, $AE=2$, $EC=6$.
 ::key B
-In C, $\dfrac{AD}{AB}=\dfrac26=\dfrac13$ and $\dfrac{AE}{AC}=\dfrac39=\dfrac13$, so the lines are parallel by the converse of the intercept theorem. In A, $\dfrac13\ne\dfrac29$; in B, $\dfrac12\ne\dfrac23$; in D, $\dfrac12\ne\dfrac13$.
+In B, $\dfrac{AD}{AB}=\dfrac26=\dfrac13$ and $\dfrac{AE}{AC}=\dfrac39=\dfrac13$, so the lines are parallel by the converse of the intercept theorem. In A, $\dfrac13\ne\dfrac29$; in C, $\dfrac12\ne\dfrac23$; in D, $\dfrac12\ne\dfrac13$.
 
 ::tf NB NB TH TH
 Triangle $ABC$ has $AB=12$ cm and $AC=15$ cm; $D\in AB$ with $AD=4$ cm and $E\in AC$ with $AE=6$ cm.

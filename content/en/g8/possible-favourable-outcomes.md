@@ -456,7 +456,7 @@ B. $\dfrac37$.
 C. $\dfrac12$.
 D. $\dfrac{3}{10}$.
 ::key A
-There are $5+2=7$ non-red marbles out of $10$, so $P=\dfrac7{10}$. A is the probability of red, B uses $3$ out of $7$, C is the probability of blue.
+There are $5+2=7$ non-red marbles out of $10$, so $P=\dfrac7{10}$. D is the probability of red, B uses $3$ out of $7$, C is the probability of blue.
 
 ::mc VD
 A fair coin is tossed twice. The probability that the two faces are the same is
@@ -465,7 +465,7 @@ B. $\dfrac12$.
 C. $\dfrac14$.
 D. $\dfrac34$.
 ::key B
-The favourable outcomes are $TT$ and $HH$, out of $4$ outcomes, so $P=\dfrac24=\dfrac12$. B thinks there are only $3$ outcomes, C counts only one outcome, D is the probability of at least one head.
+The favourable outcomes are $TT$ and $HH$, out of $4$ outcomes, so $P=\dfrac24=\dfrac12$. A thinks there are only $3$ outcomes, C counts only one outcome, D is the probability of at least one head.
 
 ::mc TH
 A card is drawn from $20$ cards numbered $1$ to $20$. The probability that the number is divisible by $5$ is

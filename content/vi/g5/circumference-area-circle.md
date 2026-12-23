@@ -446,7 +446,7 @@ B. $20$ cm.
 C. $197{,}192$ cm.
 D. $31{,}4$ cm.
 ::key B
-$d=62{,}8:3{,}14=20$ cm. Phương án A là bán kính; B nhân thay vì chia; D chia chu vi cho $2$.
+$d=62{,}8:3{,}14=20$ cm. Phương án A là bán kính; C nhân thay vì chia; D chia chu vi cho $2$.
 
 ::mc VD
 Giả sử bánh xe đạp có đường kính $0{,}65$ m. Bánh xe lăn $10$ vòng thì xe đi được
@@ -455,7 +455,7 @@ B. $204{,}1$ m.
 C. $20{,}41$ m.
 D. $6{,}5$ m.
 ::key C
-Chu vi bánh xe là $0{,}65\times3{,}14=2{,}041$ m, sau $10$ vòng xe đi được $20{,}41$ m. Phương án A chỉ là một vòng; C nhân với $100$; D nhân đường kính với $10$.
+Chu vi bánh xe là $0{,}65\times3{,}14=2{,}041$ m, sau $10$ vòng xe đi được $20{,}41$ m. Phương án A chỉ là một vòng; B nhân với $100$; D nhân đường kính với $10$.
 
 ::tf NB TH TH TH
 Em xét hình tròn có bán kính $4$ dm.

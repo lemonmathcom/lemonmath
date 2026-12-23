@@ -337,7 +337,7 @@ B. $92$.
 C. $12$.
 D. $23$.
 ::key A
-Nhân trước: $3\times 4=12$, rồi $20+12=32$. A cộng trước rồi nhân, C chỉ tính $3\times 4$, D chỉ tính $20+3$.
+Nhân trước: $3\times 4=12$, rồi $20+12=32$. B cộng trước rồi nhân, C chỉ tính $3\times 4$, D chỉ tính $20+3$.
 
 ::mc TH
 Giá trị của biểu thức $72:8\times 3$ là
@@ -346,7 +346,7 @@ B. $27$.
 C. $9$.
 D. $216$.
 ::key B
-Tính từ trái sang phải: $72:8=9$, rồi $9\times 3=27$. B nhân trước, C dừng ở phép chia, D lấy $72\times 3$.
+Tính từ trái sang phải: $72:8=9$, rồi $9\times 3=27$. A nhân trước, C dừng ở phép chia, D lấy $72\times 3$.
 
 ::mc TH
 Giá trị của biểu thức $(50-18)\times 2$ là

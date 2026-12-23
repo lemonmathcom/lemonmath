@@ -428,7 +428,7 @@ B. $30\ \text{cm}^2$.
 C. $62\ \text{cm}^2$.
 D. $124\ \text{cm}^2$.
 ::key C
-The three different faces have areas $15$, $10$, $6$ ($\text{cm}^2$), which total $31$; multiplying by $2$ gives $62\ \text{cm}^2$. Option A only adds three faces; C only counts the two $5\times3$ faces; D multiplies by $4$ instead of $2$.
+The three different faces have areas $15$, $10$, $6$ ($\text{cm}^2$), which total $31$; multiplying by $2$ gives $62\ \text{cm}^2$. Option A only adds three faces; B only counts the two $5\times3$ faces; D multiplies by $4$ instead of $2$.
 
 ::mc TH
 A cylinder has base radius $5$ cm and height $10$ cm. The length of the rectangle in its net is
@@ -437,7 +437,7 @@ B. $15.7$ cm.
 C. $10$ cm.
 D. $31.4$ cm.
 ::key D
-The length is the circumference of the base: $2\times3.14\times5=31.4$ cm. Option B is half the circumference; C is the height; D is the area of one base.
+The length is the circumference of the base: $2\times3.14\times5=31.4$ cm. Option B is half the circumference; C is the height; A is the area of one base.
 
 ::mc VD
 Suppose a drink can is a cylinder with base diameter $6$ cm and height $12$ cm. A label covering the curved surface has area

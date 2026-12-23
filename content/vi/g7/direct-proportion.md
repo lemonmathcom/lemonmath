@@ -482,7 +482,7 @@ B. $16$.
 C. $\dfrac13$.
 D. $192$.
 ::key A
-$y=\dfrac{24}8=3$. A là $24\cdot8$, B là $24-8$, C là $\dfrac8{24}$.
+$y=\dfrac{24}8=3$. D là $24\cdot8$, B là $24-8$, C là $\dfrac8{24}$.
 
 ::mc VD
 Một đội $5$ người làm xong một việc trong $12$ ngày. Nếu đội có $10$ người (năng suất như nhau) thì xong việc trong

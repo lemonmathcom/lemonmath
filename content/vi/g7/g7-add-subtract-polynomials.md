@@ -472,7 +472,7 @@ B. $x^2-6$.
 C. $x^2+x-6$.
 D. $x^2-5x-6$.
 ::key A
-$x^2-3x+2x-6=x^2-x-6$. A bỏ qua các tích chéo, C nhầm dấu của hạng tử $x$, D cộng nhầm $-3x-2x$.
+$x^2-3x+2x-6=x^2-x-6$. B bỏ qua các tích chéo, C nhầm dấu của hạng tử $x$, D cộng nhầm $-3x-2x$.
 
 ::mc VD
 Đa thức $M$ thoả mãn $M+(x^2-3x)=2x^2+x-4$ là
@@ -481,7 +481,7 @@ B. $x^2+4x-4$.
 C. $3x^2-2x-4$.
 D. $x^2+4x+4$.
 ::key B
-$M=(2x^2+x-4)-(x^2-3x)=x^2+4x-4$. B quên đổi dấu của $-3x$, C cộng thay vì trừ, D sai dấu hạng tử tự do.
+$M=(2x^2+x-4)-(x^2-3x)=x^2+4x-4$. A quên đổi dấu của $-3x$, C cộng thay vì trừ, D sai dấu hạng tử tự do.
 
 ::tf TH TH TH VD
 Cho $A=x^2+2x-3$ và $B=x^2-x-2$. Xét tính đúng sai của các mệnh đề sau:

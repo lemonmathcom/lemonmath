@@ -428,7 +428,7 @@ B. $100\ \text{cm}^2$.
 C. $25\ \text{cm}^2$.
 D. $400\ \text{cm}^2$.
 ::key C
-Cạnh là $20:4=5$ cm nên diện tích là $5\times5=25\ \text{cm}^2$. Phương án B nhân chu vi với cạnh; C nhân cạnh với $4$; D lấy chu vi nhân chu vi.
+Cạnh là $20:4=5$ cm nên diện tích là $5\times5=25\ \text{cm}^2$. Phương án B nhân chu vi với cạnh; A nhân cạnh với $4$; D lấy chu vi nhân chu vi.
 
 ::mc VD
 Nền một căn phòng hình chữ nhật dài $5$ m, rộng $4$ m được lát bằng gạch vuông cạnh $50$ cm. Số viên gạch cần dùng là
@@ -437,7 +437,7 @@ B. $40$ viên.
 C. $8$ viên.
 D. $80$ viên.
 ::key D
-Dọc chiều dài xếp $500:50=10$ viên, dọc chiều rộng xếp $400:50=8$ viên, nên cần $10\times8=80$ viên. Phương án A quên đổi đơn vị; B lấy $50$ làm diện tích một viên gạch; D coi $1\ \text{m}^2=10\ \text{dm}^2$.
+Dọc chiều dài xếp $500:50=10$ viên, dọc chiều rộng xếp $400:50=8$ viên, nên cần $10\times8=80$ viên. Phương án A quên đổi đơn vị; B lấy $50$ làm diện tích một viên gạch; C coi $1\ \text{m}^2=10\ \text{dm}^2$.
 
 ::tf NB TH TH VD
 Một hình chữ nhật có chiều dài $8$ m và chiều rộng $5$ m.

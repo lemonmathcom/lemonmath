@@ -543,7 +543,7 @@ B. $AB=MP$.
 C. $AC=MN$.
 D. $\widehat A=\widehat N$.
 ::key A
-$A$, $B$, $C$ lần lượt ứng với $M$, $N$, $P$, nên $BC$ ứng với $NP$. A, C ghép sai cạnh; D ghép sai góc ($\widehat A=\widehat M$).
+$A$, $B$, $C$ lần lượt ứng với $M$, $N$, $P$, nên $BC$ ứng với $NP$. B, C ghép sai cạnh; D ghép sai góc ($\widehat A=\widehat M$).
 
 ::mc TH
 Cho $\triangle ABC=\triangle DEF$ có $AB=3$ cm, $BC=5$ cm, $CA=6$ cm. Chu vi tam giác $DEF$ là

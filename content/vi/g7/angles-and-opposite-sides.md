@@ -591,7 +591,7 @@ B. $\widehat{E}$.
 C. $\widehat{D}$.
 D. Ba góc bằng nhau.
 ::key A
-Cạnh nhỏ nhất là $DE=4$ cm, đối diện với $\widehat{F}$. A là góc đối diện với cạnh lớn nhất $EF$, B đối diện với $DF$.
+Cạnh nhỏ nhất là $DE=4$ cm, đối diện với $\widehat{F}$. C là góc đối diện với cạnh lớn nhất $EF$, B đối diện với $DF$.
 
 ::mc TH
 Từ điểm $A$ ngoài đường thẳng $d$, kẻ $AH\perp d$ và các đường xiên $AB$, $AC$ với $B$, $C$ thuộc $d$, cùng phía với $H$, $HB=3$ cm, $HC=5$ cm. Khẳng định đúng là

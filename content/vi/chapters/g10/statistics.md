@@ -41,7 +41,7 @@ B. $13\%$.
 C. $115\%$.
 D. $6\%$. 
 ::key A
-$\dfrac{46-40}{40}\cdot100\%=15\%$. A lấy hiệu $6$ làm phần trăm, B chia cho giá trị mới ($\dfrac{6}{46}\approx13\%$), C là tỉ số $\dfrac{46}{40}$.
+$\dfrac{46-40}{40}\cdot100\%=15\%$. D lấy hiệu $6$ làm phần trăm, B chia cho giá trị mới ($\dfrac{6}{46}\approx13\%$), C là tỉ số $\dfrac{46}{40}$.
 
 👉 Ôn lại · [Phân tích số liệu thống kê dựa vào biểu đồ](lesson:analysing-charts)
 

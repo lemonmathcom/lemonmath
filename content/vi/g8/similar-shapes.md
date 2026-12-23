@@ -451,7 +451,7 @@ B. $2\times5$ và $6\times10$.
 C. $3\times5$ và $6\times8$.
 D. $5\times5$ và $5\times7$.
 ::key A
-$\dfrac{10}4=\dfrac{15}6=2{,}5$. Ở A, $2$ và $1{,}6$ khác nhau; ở B, $3$ và $2$ khác nhau; ở D, hình vuông và hình chữ nhật không vuông có cạnh không tỉ lệ ($1$ và $\frac75$).
+$\dfrac{10}4=\dfrac{15}6=2{,}5$. Ở C, $2$ và $1{,}6$ khác nhau; ở B, $3$ và $2$ khác nhau; ở D, hình vuông và hình chữ nhật không vuông có cạnh không tỉ lệ ($1$ và $\frac75$).
 
 ::mc NB
 Hình $\mathcal{H}'$ đồng dạng phối cảnh với hình $\mathcal{H}$ tâm $O$, tỉ số $k=2$. Điểm $A$ của $\mathcal{H}$ có $OA=3$ cm. Độ dài $OA'$ bằng

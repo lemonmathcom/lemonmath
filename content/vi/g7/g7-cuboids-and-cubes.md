@@ -501,7 +501,7 @@ B. $22\ \text{cm}^2$.
 C. $29\ \text{cm}^2$.
 D. $308\ \text{cm}^2$.
 ::key A
-$S_{xq}=22\cdot7=154\ \text{cm}^2$. A là chu vi đáy, C là $22+7$, D nhân đôi sai.
+$S_{xq}=22\cdot7=154\ \text{cm}^2$. B là chu vi đáy, C là $22+7$, D nhân đôi sai.
 
 ::tf NB TH TH VD
 Một hình hộp chữ nhật có chiều dài $6$ cm, chiều rộng $4$ cm, chiều cao $3$ cm.

@@ -389,7 +389,7 @@ B. $3045$; $345$; $3450$; $3504$.
 C. $345$; $3504$; $3450$; $3045$.
 D. $3504$; $3450$; $3045$; $345$.
 ::key A
-$345$ has the fewest digits; among the three four-digit numbers, the hundreds digits satisfy $0<4<5$. Option D is decreasing order; A and B are mis-ordered.
+$345$ has the fewest digits; among the three four-digit numbers, the hundreds digits satisfy $0<4<5$. Option D is decreasing order; B and C are mis-ordered.
 
 ::tf NB NB TH TH
 About the set $\mathbb{N}$ of natural numbers and the set $\mathbb{N}^*$ of natural numbers other than $0$.

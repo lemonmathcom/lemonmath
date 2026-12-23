@@ -19,7 +19,7 @@ B. $y=5$.
 C. $y=4x-7$.
 D. $y=\dfrac3x$. 
 ::key C
-A có dạng $y=ax+b$ với $a=4\ne0$. B có $a=0$, còn C và D không có dạng bậc nhất.
+C có dạng $y=ax+b$ với $a=4\ne0$. B có $a=0$, còn A và D không có dạng bậc nhất.
 
 👉 Ôn lại · [Hàm số bậc nhất và đồ thị của hàm số bậc nhất](lesson:linear-functions-graphs)
 

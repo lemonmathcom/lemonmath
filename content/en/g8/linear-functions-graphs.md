@@ -464,7 +464,7 @@ B. $y=5$.
 C. $y=4x-7$.
 D. $y=\dfrac3x$.
 ::key C
-A has the form $y=ax+b$ with $a=4\ne0$. B has $a=0$, while C and D are not of linear form.
+C has the form $y=ax+b$ with $a=4\ne0$. B has $a=0$, while A and D are not of linear form.
 
 ::mc TH
 Which point lies on the graph of $y=-2x+4$?
@@ -482,7 +482,7 @@ B. $(0, 6)$ and $(2, 0)$.
 C. $(0, -6)$ and $(2, 0)$.
 D. $(6, 0)$ and $(0, -2)$.
 ::key A
-Setting $x=0$ gives $(0, 6)$; setting $y=0$ gives $3x+6=0\Rightarrow x=-2$. A and B contain sign errors.
+Setting $x=0$ gives $(0, 6)$; setting $y=0$ gives $3x+6=0\Rightarrow x=-2$. B and C contain sign errors.
 
 ::mc TH
 Where does the graph of $y=-x+3$ meet the x-axis?

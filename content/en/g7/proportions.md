@@ -411,7 +411,7 @@ B. $\dfrac12=\dfrac35$.
 C. $\dfrac34=\dfrac9{12}$.
 D. $\dfrac56=\dfrac{10}{13}$.
 ::key C
-$3\cdot12=36=4\cdot9$, so B is correct. In A, B and D the cross-products are not equal ($18\neq20$; $5\neq6$; $65\neq60$).
+$3\cdot12=36=4\cdot9$, so C is correct. In A, B and D the cross-products are not equal ($18\neq20$; $5\neq6$; $65\neq60$).
 
 ::mc TH
 Find $x$, given that $\dfrac6x=\dfrac9{15}$.

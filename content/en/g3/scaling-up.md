@@ -381,7 +381,7 @@ B. $2$.
 C. $14$.
 D. $86$.
 ::key A
-$8\times 6=48$. A adds $8+6$, B subtracts $8-6$, D joins the digits.
+$8\times 6=48$. C adds $8+6$, B subtracts $8-6$, D joins the digits.
 
 ::mc NB
 $56$ made $7$ times smaller is

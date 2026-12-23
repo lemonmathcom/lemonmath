@@ -387,7 +387,7 @@ B. $12$.
 C. $14$.
 D. $5{,}4$.
 ::key A
-$\dfrac{AB}{AC}=\dfrac{DB}{DC}$ nên $AC=9\cdot\dfrac53=15$. A viết ngược tỉ số, B và C cộng thay vì nhân.
+$\dfrac{AB}{AC}=\dfrac{DB}{DC}$ nên $AC=9\cdot\dfrac53=15$. D viết ngược tỉ số, B và C cộng thay vì nhân.
 
 ::mc TH
 Cho tam giác $ABC$ có $AB=AC$. Đường phân giác $AD$ ($D\in BC$). Khẳng định nào sau đây đúng?

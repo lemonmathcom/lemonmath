@@ -397,7 +397,7 @@ B. $24$.
 C. $26$.
 D. $6$.
 ::key A
-$50\cdot\dfrac{24}{100}=12$. A just takes the number of red draws (forgetting to scale), C and D do not follow any sensible method.
+$50\cdot\dfrac{24}{100}=12$. B just takes the number of red draws (forgetting to scale), C and D do not follow any sensible method.
 
 ::tf NB NB TH TH
 A fair coin is tossed $10$ times and lands heads $7$ times. Decide whether each statement is true or false.

@@ -334,7 +334,7 @@ B. $4$ dư $3$.
 C. $5$ dư $3$.
 D. $18$.
 ::key B
-$5\times 4=20$ và $23-20=3$, nên $23:5=4$ (dư $3$). B có số dư lớn hơn số chia, C làm tròn lên, D là $23-5$.
+$5\times 4=20$ và $23-20=3$, nên $23:5=4$ (dư $3$). A có số dư lớn hơn số chia, C làm tròn lên, D là $23-5$.
 
 ::mc TH
 Kết quả của $84:4$ là
@@ -361,7 +361,7 @@ B. $7$ hàng.
 C. $5$ hàng.
 D. $9$ hàng.
 ::key A
-$47:6=7$ (dư $5$), còn $5$ bạn cần thêm $1$ hàng nữa nên cần $8$ hàng. A bỏ quên số dư, C là số dư, D thừa một hàng.
+$47:6=7$ (dư $5$), còn $5$ bạn cần thêm $1$ hàng nữa nên cần $8$ hàng. B bỏ quên số dư, C là số dư, D thừa một hàng.
 
 ::tf TH TH TH NB
 Em xét phép chia $38:5$.

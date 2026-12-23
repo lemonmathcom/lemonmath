@@ -525,7 +525,7 @@ B. $25^\circ$.
 C. $180^\circ$.
 D. $250^\circ$.
 ::key A
-$25\%\cdot360^\circ=90^\circ$. A nhầm phần trăm với độ, D nhân với $10$.
+$25\%\cdot360^\circ=90^\circ$. B nhầm phần trăm với độ, D nhân với $10$.
 
 ::tf TH TH TH NB
 Khảo sát $40$ bạn về môn thể thao yêu thích: Bóng đá $14$, Cầu lông $10$, Bóng rổ $6$, Bơi $6$, Khác $4$. Xét tính đúng sai của các mệnh đề sau:

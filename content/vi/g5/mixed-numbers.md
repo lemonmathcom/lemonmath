@@ -422,7 +422,7 @@ B. $3\dfrac{5}{12}$.
 C. $3\dfrac{17}{12}$.
 D. $4\dfrac{5}{12}$.
 ::key D
-$\dfrac{3}{4}+\dfrac{2}{3}=\dfrac{17}{12}=1\dfrac{5}{12}$ và $2+1=3$, nên tổng là $4\dfrac{5}{12}$. Phương án A cộng tử với tử, mẫu với mẫu; C để phần phân số lớn hơn $1$; D quên nhớ $1$.
+$\dfrac{3}{4}+\dfrac{2}{3}=\dfrac{17}{12}=1\dfrac{5}{12}$ và $2+1=3$, nên tổng là $4\dfrac{5}{12}$. Phương án A cộng tử với tử, mẫu với mẫu; C để phần phân số lớn hơn $1$; B quên nhớ $1$.
 
 ::tf NB NB TH TH
 Em xét hỗn số $3\dfrac{2}{5}$.

@@ -537,7 +537,7 @@ B. $\log_{1/2}3>\log_{1/2}5$.
 C. $\log_32>1$.
 D. $0{,}9^{0{,}5}>0{,}9^{0{,}4}$.
 ::key B
-Cơ số $\dfrac12<1$ nên hàm nghịch biến, $3<5$ cho $\log_{1/2}3>\log_{1/2}5$. B sai vì $\sqrt3\approx1{,}73>1{,}7$; C sai vì $2<3$; D sai vì cơ số $0{,}9<1$ và $0{,}5>0{,}4$.
+Cơ số $\dfrac12<1$ nên hàm nghịch biến, $3<5$ cho $\log_{1/2}3>\log_{1/2}5$. A sai vì $\sqrt3\approx1{,}73>1{,}7$; C sai vì $2<3$; D sai vì cơ số $0{,}9<1$ và $0{,}5>0{,}4$.
 
 ::mc TH
 Đường tiệm cận ngang của đồ thị hàm số $y=3^x-5$ là

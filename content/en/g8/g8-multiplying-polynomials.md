@@ -441,7 +441,7 @@ B. $x^2+5x-6$.
 C. $x^2-6$.
 D. $x^2-x-6$.
 ::key A
-$(x+3)(x-2)=x^2-2x+3x-6=x^2+x-6$. A misses the cross products, B adds $-2x+3x$ wrongly, D has the wrong sign on the $x$ term.
+$(x+3)(x-2)=x^2-2x+3x-6=x^2+x-6$. C misses the cross products, B adds $-2x+3x$ wrongly, D has the wrong sign on the $x$ term.
 
 ::mc TH
 The product $-2x^2y(3x-y+4)$ equals
@@ -450,7 +450,7 @@ B. $-6x^3y+2x^2y^2-8x^2y$.
 C. $-6x^3y+2x^2y^2+4$.
 D. $-6x^3y+2x^2y^2+8x^2y$.
 ::key B
-Multiplying $-2x^2y$ by $3x$, $-y$, $4$ gives $-6x^3y$, $+2x^2y^2$, $-8x^2y$. B has the wrong sign on the second term, C forgets to multiply the term $4$, D has the wrong sign on the third term.
+Multiplying $-2x^2y$ by $3x$, $-y$, $4$ gives $-6x^3y$, $+2x^2y^2$, $-8x^2y$. A has the wrong sign on the second term, C forgets to multiply the term $4$, D has the wrong sign on the third term.
 
 ::mc TH
 The quotient $(6x^3y^2-4x^2y)\div(2xy)$ equals

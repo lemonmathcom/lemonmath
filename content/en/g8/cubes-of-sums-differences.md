@@ -511,7 +511,7 @@ B. $(x+3)^3$.
 C. $(x+3)(x^2-9x+9)$.
 D. $(x+3)(x^2+3x+9)$.
 ::key A
-$x^3+27=x^3+3^3=(x+3)(x^2-3x+9)$. A has the wrong sign on the middle term, B has four terms, C gets the middle term wrong.
+$x^3+27=x^3+3^3=(x+3)(x^2-3x+9)$. D has the wrong sign on the middle term, B has four terms, C gets the middle term wrong.
 
 ::mc TH
 The expression $8x^3-y^3$ equals

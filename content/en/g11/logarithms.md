@@ -553,7 +553,7 @@ B. $3$.
 C. $-3$.
 D. $\dfrac13$.
 ::key C
-Since $\left(\dfrac12\right)^{-3}=8$, $\log_{1/2}8=-3$. Option B ignores that the base is less than $1$; C and D take the reciprocal of the result.
+Since $\left(\dfrac12\right)^{-3}=8$, $\log_{1/2}8=-3$. Option B ignores that the base is less than $1$; A and D take the reciprocal of the result.
 
 ::mc TH
 The domain of the function $y=\log(x^2-1)$ is

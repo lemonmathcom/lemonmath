@@ -397,7 +397,7 @@ B. $\dfrac{x}{6y}$.
 C. $\dfrac{6}{xy}$.
 D. $\dfrac{x^2y}{6}$.
 ::key A
-$\dfrac{12x^2y^2}{72xy}=\dfrac{xy}{6}$. A không rút gọn hết $x$, B và C nhầm lũy thừa của $y$ và vị trí tử, mẫu.
+$\dfrac{12x^2y^2}{72xy}=\dfrac{xy}{6}$. D không rút gọn hết $x$, B và C nhầm lũy thừa của $y$ và vị trí tử, mẫu.
 
 ::mc NB
 Phân thức nghịch đảo của $\dfrac{x+1}{x-3}$ ($x\neq-1$) là
@@ -406,7 +406,7 @@ B. $\dfrac{x-3}{x+1}$.
 C. $\dfrac{x+1}{3-x}$.
 D. $\dfrac{x-3}{x-1}$.
 ::key B
-Nghịch đảo là đổi chỗ tử và mẫu. B là phân thức đối, C đổi dấu mẫu mà không đảo, D sai tử.
+Nghịch đảo là đổi chỗ tử và mẫu. A là phân thức đối, C đổi dấu mẫu mà không đảo, D sai tử.
 
 ::mc VD
 Kết quả của $\dfrac{x}{x+1}:\dfrac{x^2}{x^2-1}$ là

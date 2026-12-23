@@ -460,7 +460,7 @@ B. $2$.
 C. $8$.
 D. $-4$.
 ::key A
-$5x-3x=6+2$, so $2x=8$ and $x=4$. B and C forget to divide by $2$ or divide wrongly, D has the wrong sign.
+$5x-3x=6+2$, so $2x=8$ and $x=4$. B divides $8$ by $4$ by mistake, C forgets to divide by $2$, D has the wrong sign.
 
 ::mc VD
 The solution of $\dfrac{x+1}{2}=\dfrac{x-1}{3}$ is
@@ -469,7 +469,7 @@ B. $-5$.
 C. $\dfrac15$.
 D. $-\dfrac15$.
 ::key B
-Multiply both sides by $6$: $3(x+1)=2(x-1)$, that is $3x+3=2x-2$, so $x=-5$. A has the wrong sign; B and D divide incorrectly.
+Multiply both sides by $6$: $3(x+1)=2(x-1)$, that is $3x+3=2x-2$, so $x=-5$. A has the wrong sign; C and D divide incorrectly.
 
 ::tf NB TH TH TH
 Consider the equation $2(x+1)=2x+5$. Decide whether each statement is true or false.

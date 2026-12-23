@@ -402,7 +402,7 @@ B. $14\ \text{cm}^2$.
 C. $28\ \text{cm}^2$.
 D. $77\ \text{cm}^2$.
 ::key A
-$7\times 7=49$. A adds $7+7$, C is the perimeter, D joins the digits.
+$7\times 7=49$. B adds $7+7$, C is the perimeter, D joins the digits.
 
 ::mc TH
 A rectangular card $12$ cm long and $8$ cm wide has an area of

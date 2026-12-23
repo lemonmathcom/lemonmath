@@ -411,7 +411,7 @@ B. $\dfrac12=\dfrac35$.
 C. $\dfrac34=\dfrac9{12}$.
 D. $\dfrac56=\dfrac{10}{13}$.
 ::key C
-$3\cdot12=36=4\cdot9$ nên B đúng. Ở A, B, D tích chéo không bằng nhau ($18\neq20$; $5\neq6$; $65\neq60$).
+$3\cdot12=36=4\cdot9$ nên C đúng. Ở A, B, D tích chéo không bằng nhau ($18\neq20$; $5\neq6$; $65\neq60$).
 
 ::mc TH
 Tìm $x$, biết $\dfrac6x=\dfrac9{15}$.

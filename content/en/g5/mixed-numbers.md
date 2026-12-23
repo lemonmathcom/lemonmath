@@ -422,7 +422,7 @@ B. $3\dfrac{5}{12}$.
 C. $3\dfrac{17}{12}$.
 D. $4\dfrac{5}{12}$.
 ::key D
-$\dfrac{3}{4}+\dfrac{2}{3}=\dfrac{17}{12}=1\dfrac{5}{12}$ and $2+1=3$, so the sum is $4\dfrac{5}{12}$. Option A adds numerators and adds denominators; C leaves a fractional part greater than $1$; D forgets to carry $1$.
+$\dfrac{3}{4}+\dfrac{2}{3}=\dfrac{17}{12}=1\dfrac{5}{12}$ and $2+1=3$, so the sum is $4\dfrac{5}{12}$. Option A adds numerators and adds denominators; C leaves a fractional part greater than $1$; B forgets to carry $1$.
 
 ::tf NB NB TH TH
 Look at the mixed number $3\dfrac{2}{5}$.

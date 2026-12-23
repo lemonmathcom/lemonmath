@@ -525,7 +525,7 @@ B. $\tan\dfrac{\pi}{5}<\tan\dfrac{2\pi}{5}$.
 C. $\sin\dfrac{3\pi}{5}>\sin\dfrac{\pi}{2}$.
 D. $\tan\dfrac{3\pi}{5}>\tan\dfrac{2\pi}{5}$.
 ::key B
-$\tan$ is increasing on $\left(0, \dfrac{\pi}{2}\right)$, so A is true. B is false because $\cos$ is decreasing on $(0, \pi)$; C is false because $\sin\dfrac{\pi}{2}=1$ is the greatest value; D is false because $\tan\dfrac{3\pi}{5}<0<\tan\dfrac{2\pi}{5}$.
+$\tan$ is increasing on $\left(0, \dfrac{\pi}{2}\right)$, so B is true. A is false because $\cos$ is decreasing on $(0, \pi)$; C is false because $\sin\dfrac{\pi}{2}=1$ is the greatest value; D is false because $\tan\dfrac{3\pi}{5}<0<\tan\dfrac{2\pi}{5}$.
 
 ::tf TH TH TH NB
 Consider the function $y=3-2\cos x$. Decide whether each statement is true or false.

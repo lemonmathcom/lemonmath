@@ -444,7 +444,7 @@ B. $3570$.
 C. $357$.
 D. $0.0357$.
 ::key C
-Move the decimal point right by two places: $3.57\times100=357$. Option A moves it only one place; B writes an extra digit $0$; C moves the decimal point left.
+Move the decimal point right by two places: $3.57\times100=357$. Option A moves it only one place; B writes an extra digit $0$; D moves the decimal point left.
 
 ::mc NB
 $45.6\div100$ equals

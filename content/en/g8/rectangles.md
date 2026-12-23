@@ -464,7 +464,7 @@ B. $14$ cm.
 C. $12$ cm.
 D. $100$ cm.
 ::key A
-$d=\sqrt{6^2+8^2}=\sqrt{100}=10$ cm. A adds the two sides, C is a wrong value, D forgets to take the square root.
+$d=\sqrt{6^2+8^2}=\sqrt{100}=10$ cm. B adds the two sides, C is a wrong value, D forgets to take the square root.
 
 ::mc TH
 Which quadrilateral is certainly a rectangle?

@@ -19,7 +19,7 @@ B. $y=5$.
 C. $y=4x-7$.
 D. $y=\dfrac3x$. 
 ::key C
-A has the form $y=ax+b$ with $a=4\ne0$. B has $a=0$, while C and D are not of linear form.
+C has the form $y=ax+b$ with $a=4\ne0$. B has $a=0$, while A and D are not of linear form.
 
 👉 Review · [Linear functions and their graphs](lesson:linear-functions-graphs)
 

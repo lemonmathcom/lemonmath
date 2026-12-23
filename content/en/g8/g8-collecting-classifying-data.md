@@ -525,7 +525,7 @@ B. $25^\circ$.
 C. $180^\circ$.
 D. $250^\circ$.
 ::key A
-$25\%\cdot360^\circ=90^\circ$. A confuses percentages with degrees, D multiplies by $10$.
+$25\%\cdot360^\circ=90^\circ$. B confuses percentages with degrees, D multiplies by $10$.
 
 ::tf TH TH TH NB
 A survey of $40$ students about their favourite sport gives: Football $14$, Badminton $10$, Basketball $6$, Swimming $6$, Other $4$. Decide whether each statement is true or false.

@@ -516,7 +516,7 @@ B. an obtuse triangle.
 C. a right-angled triangle.
 D. a triangle with three equal angles.
 ::key B
-There is an angle $110^\circ>90^\circ$, so it is an obtuse triangle. Option A needs three acute angles; B needs one angle of $90^\circ$; D is wrong because the three angles are different.
+There is an angle $110^\circ>90^\circ$, so it is an obtuse triangle. Option A needs three acute angles; C needs one angle of $90^\circ$; D is wrong because the three angles are different.
 
 ::mc TH
 The area of a triangle with base $14$ cm and height $6$ cm is
@@ -525,7 +525,7 @@ B. $20\ \text{cm}^2$.
 C. $42\ \text{cm}^2$.
 D. $168\ \text{cm}^2$.
 ::key C
-$14\times6\div2=42\ \text{cm}^2$. Option A forgets to divide by $2$; C adds instead of multiplying; D multiplies by an extra $2$.
+$14\times6\div2=42\ \text{cm}^2$. Option A forgets to divide by $2$; B adds instead of multiplying; D multiplies by an extra $2$.
 
 ::mc TH
 The area of a trapezium with bases $8$ cm and $12$ cm and height $5$ cm is
@@ -534,7 +534,7 @@ B. $100\ \text{cm}^2$.
 C. $38\ \text{cm}^2$.
 D. $50\ \text{cm}^2$.
 ::key D
-$(8+12)\times5\div2=50\ \text{cm}^2$. Option B forgets to divide by $2$; C does the operations in the wrong order; D divides by $2$ twice.
+$(8+12)\times5\div2=50\ \text{cm}^2$. Option B forgets to divide by $2$; C does the operations in the wrong order; A divides by $2$ twice.
 
 ::mc VD
 A triangular garden has base $18$ m and height $12$ m. $\dfrac{1}{3}$ of its area is used for vegetables, so the area for vegetables is

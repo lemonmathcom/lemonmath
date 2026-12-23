@@ -433,7 +433,7 @@ B. $\dfrac32$.
 C. $2$.
 D. $3$.
 ::key B
-$\dfrac64=\dfrac96=\dfrac{12}{8}=\dfrac32$. A inverts the ratio; B and D are not ratios of corresponding sides.
+$\dfrac64=\dfrac96=\dfrac{12}{8}=\dfrac32$. A inverts the ratio; C and D are not ratios of corresponding sides.
 
 ::mc NB
 Two triangles with two pairs of equal angles
@@ -460,7 +460,7 @@ B. $2.5$.
 C. $15$.
 D. $5$.
 ::key A
-$AB^2=AD\cdot AC$, so $AC=\dfrac{100}{5}=20$. C is $DC$; A and D do not satisfy the relation.
+$AB^2=AD\cdot AC$, so $AC=\dfrac{100}{5}=20$. C is $DC$; B and D do not satisfy the relation.
 
 ::tf TH TH TH VD
 In $\triangle ABC$, $AB=6$, $AC=9$, $\angle A=50^\circ$; in $\triangle MNP$, $MN=4$, $MP=6$, $\angle M=50^\circ$. Decide whether each statement is true or false.

@@ -444,7 +444,7 @@ B. $3570$.
 C. $357$.
 D. $0{,}0357$.
 ::key C
-Chuyển dấu phẩy sang phải hai chữ số: $3{,}57\times100=357$. Phương án A chỉ chuyển một chữ số; B thêm chữ số $0$ thừa; C chuyển dấu phẩy sang trái.
+Chuyển dấu phẩy sang phải hai chữ số: $3{,}57\times100=357$. Phương án A chỉ chuyển một chữ số; B thêm chữ số $0$ thừa; D chuyển dấu phẩy sang trái.
 
 ::mc NB
 Kết quả của $45{,}6:100$ là

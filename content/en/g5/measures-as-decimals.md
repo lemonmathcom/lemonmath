@@ -478,7 +478,7 @@ B. $508$ m.
 C. $5.008$ m.
 D. $5.08$ m.
 ::key D
-$8$ cm $=\dfrac{8}{100}$ m $=0.08$ m, so $5$ m $8$ cm $=5.08$ m. Option A takes $8$ cm as $0.8$ m; C takes $1$ m $=1000$ cm; D writes the digits side by side.
+$8$ cm $=\dfrac{8}{100}$ m $=0.08$ m, so $5$ m $8$ cm $=5.08$ m. Option A takes $8$ cm as $0.8$ m; C takes $1$ m $=1000$ cm; B writes the digits side by side.
 
 ::mc TH
 The measurement $2$ kg $75$ g written as a decimal in kilograms is
@@ -505,7 +505,7 @@ B. $4.96$ kg.
 C. $5.0$ kg.
 D. $4.97$ kg.
 ::key C
-The hundredths digit is $6\ge5$, so add $0.1$ to $4.9$ to get $5.0$ kg. Option A just drops the digits on the right; B drops the digit $3$; C rounds to two decimal places.
+The hundredths digit is $6\ge5$, so add $0.1$ to $4.9$ to get $5.0$ kg. Option A just drops the digits on the right; B only drops the digit $3$; D rounds up by mistake in the hundredths place.
 
 ::tf NB TH TH TH
 Look at the measurement $3$ m $4$ cm.

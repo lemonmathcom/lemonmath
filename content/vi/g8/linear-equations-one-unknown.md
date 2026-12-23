@@ -460,7 +460,7 @@ B. $2$.
 C. $8$.
 D. $-4$.
 ::key A
-$5x-3x=6+2$ nên $2x=8$ và $x=4$. B quên chia cho $2$, C quên chia, D sai dấu.
+$5x-3x=6+2$ nên $2x=8$ và $x=4$. B chia nhầm $8$ cho $4$, C quên chia cho $2$, D sai dấu.
 
 ::mc VD
 Nghiệm của phương trình $\dfrac{x+1}{2}=\dfrac{x-1}{3}$ là

@@ -405,7 +405,7 @@ B. $16$ kg.
 C. $13$ kg.
 D. $120$ kg.
 ::key A
-The rice in $3$ bags is $5\times 3=15$ (kg), then $15+8=23$ (kg). A adds $3+5+8$, C forgets there are $3$ bags, D multiplies all the numbers.
+The rice in $3$ bags is $5\times 3=15$ (kg), then $15+8=23$ (kg). B adds $3+5+8$, C forgets there are $3$ bags, D multiplies all the numbers.
 
 ::mc VD
 A teacher has $48$ exercise books to share equally among $6$ children. Each child has used $3$ books. Each child has left

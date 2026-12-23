@@ -568,7 +568,7 @@ B. The favourite colours of the students in a group.
 C. How much students like each school subject.
 D. The number of students in each class of Year 7.
 ::key A
-Only the hourly temperature is data in time order. A, B and C are separate items, so a bar chart is better.
+Only the hourly temperature is data in time order. B, C and D are separate items, so a bar chart is better.
 
 ::mc NB
 A shop's takings over four consecutive months are $12$; $15$; $15$; $11$ (million đồng). In which interval did the takings fall?
@@ -577,7 +577,7 @@ B. From month 3 to month 4.
 C. From month 2 to month 3.
 D. In all three intervals.
 ::key B
-$15\to11$ is a fall of $4$ million đồng. B is a rise of $3$ million đồng, and C is no change (a horizontal segment).
+$15\to11$ is a fall of $4$ million đồng. A is a rise of $3$ million đồng, and C is no change (a horizontal segment).
 
 ::mc TH
 The temperatures at 6, 9, 12 and 15 o'clock are $22$ °C, $26$ °C, $30$ °C and $28$ °C. By how many degrees did the temperature rise from 6 to 12 o'clock?
@@ -586,7 +586,7 @@ B. $30$ °C.
 C. $8$ °C.
 D. $2$ °C.
 ::key C
-$30-22=8$. A only counts the interval from 6 to 9 o'clock; C confuses the change with the temperature at 12 o'clock; D is the fall from 12 to 15 o'clock.
+$30-22=8$. A only counts the interval from 6 to 9 o'clock; B confuses the change with the temperature at 12 o'clock; D is the fall from 12 to 15 o'clock.
 
 ::mc NB
 Which statement about drawing a line graph is correct?

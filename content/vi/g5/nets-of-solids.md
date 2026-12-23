@@ -428,7 +428,7 @@ B. $30\ \text{cm}^2$.
 C. $62\ \text{cm}^2$.
 D. $124\ \text{cm}^2$.
 ::key C
-Ba mặt khác nhau có diện tích $15$, $10$, $6$ ($\text{cm}^2$), tổng $31$; nhân $2$ được $62\ \text{cm}^2$. Phương án A chỉ cộng ba mặt; C chỉ tính hai mặt $5\times3$; D nhân với $4$ thay vì $2$.
+Ba mặt khác nhau có diện tích $15$, $10$, $6$ ($\text{cm}^2$), tổng $31$; nhân $2$ được $62\ \text{cm}^2$. Phương án A chỉ cộng ba mặt; B chỉ tính hai mặt $5\times3$; D nhân với $4$ thay vì $2$.
 
 ::mc TH
 Hình trụ có bán kính đáy $5$ cm và chiều cao $10$ cm. Hình chữ nhật trong hình khai triển của nó có chiều dài là
@@ -437,7 +437,7 @@ B. $15{,}7$ cm.
 C. $10$ cm.
 D. $31{,}4$ cm.
 ::key D
-Chiều dài bằng chu vi đáy: $2\times3{,}14\times5=31{,}4$ cm. Phương án B là nửa chu vi; C là chiều cao; D là diện tích một đáy.
+Chiều dài bằng chu vi đáy: $2\times3{,}14\times5=31{,}4$ cm. Phương án B là nửa chu vi; C là chiều cao; A là diện tích một đáy.
 
 ::mc VD
 Giả sử một lon nước hình trụ có đường kính đáy $6$ cm và chiều cao $12$ cm. Tờ nhãn dán kín mặt xung quanh có diện tích là

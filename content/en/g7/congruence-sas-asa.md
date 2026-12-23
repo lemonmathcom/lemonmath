@@ -531,7 +531,7 @@ B. $\angle A=\angle D$.
 C. $\angle C=\angle F$.
 D. $AC=DF$.
 ::key A
-The angle between $AB$ and $BC$ is $\angle B$, so we need $\angle B=\angle E$. A and C are angles that are not included; D would give SSS.
+The angle between $AB$ and $BC$ is $\angle B$, so we need $\angle B=\angle E$. B and C are angles that are not included; D would give SSS.
 
 ::mc NB
 Triangles $ABC$ and $MNP$ have $\angle A=\angle M$ and $\angle B=\angle N$. To make them congruent by ASA, we also need
@@ -549,7 +549,7 @@ B. $\triangle ODB$.
 C. $\triangle OBD$.
 D. $\triangle OAD$.
 ::key C
-$OA=OB$, $\angle AOC=\angle BOD$ (vertically opposite) and $OC=OD$, so $\triangle OAC\equiv\triangle OBD$ (SAS). B lists the vertices in the wrong order; C and D lack the conditions.
+$OA=OB$, $\angle AOC=\angle BOD$ (vertically opposite) and $OC=OD$, so $\triangle OAC\equiv\triangle OBD$ (SAS). B lists the vertices in the wrong order; A and D lack the conditions.
 
 ::mc TH
 Triangles $ABC$ and $DEF$ have $AB=DE$, $AC=DF$ and $\angle B=\angle E$. Which statement is correct?

@@ -558,7 +558,7 @@ B. $2^7$.
 C. $2^{81}$.
 D. $8^7$.
 ::key A
-A power of a power multiplies the exponents: $3\cdot4=12$. A adds the exponents, C uses $3^4$ as the exponent, D adds exponents after changing the base.
+A power of a power multiplies the exponents: $3\cdot4=12$. B adds the exponents, C uses $3^4$ as the exponent, D adds exponents after changing the base.
 
 ::tf TH NB NB NB
 Decide whether each statement is true or false.

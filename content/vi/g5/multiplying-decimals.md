@@ -382,7 +382,7 @@ B. $5{,}46$.
 C. $0{,}546$.
 D. $54{,}6$.
 ::key B
-$42\times13=546$ và hai thừa số có $1+1=2$ chữ số thập phân nên tích là $5{,}46$. Phương án A nhân từng phần riêng; B chỉ lấy một chữ số thập phân; C lấy ba chữ số thập phân.
+$42\times13=546$ và hai thừa số có $1+1=2$ chữ số thập phân nên tích là $5{,}46$. Phương án A nhân từng phần riêng; D chỉ lấy một chữ số thập phân; C lấy ba chữ số thập phân.
 
 ::mc TH
 Kết quả của $0{,}6\times0{,}05$ là
@@ -400,7 +400,7 @@ B. $11\,250$ đồng.
 C. $1\,125\,000$ đồng.
 D. $112\,500$ đồng.
 ::key D
-$45\,000\times2{,}5=112\,500$ đồng. Phương án B và C đặt dấu phẩy sai chỗ; D chỉ tính $2$ m vải ($45\,000\times2$).
+$45\,000\times2{,}5=112\,500$ đồng. Phương án B và C đặt dấu phẩy sai chỗ; A chỉ tính $2$ m vải ($45\,000\times2$).
 
 ::tf TH TH TH NB
 Em xét tích $1{,}2\times0{,}5$.

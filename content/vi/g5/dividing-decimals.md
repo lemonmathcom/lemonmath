@@ -389,7 +389,7 @@ B. $0{,}39$.
 C. $3{,}09$.
 D. $3{,}9$.
 ::key D
-$15:4=3$ (dư $3$), viết dấu phẩy, hạ $6$ được $36$ và $36:4=9$, nên thương là $3{,}9$. Phương án A quên dấu phẩy; B đặt dấu phẩy sai chỗ; D thêm chữ số $0$ thừa.
+$15:4=3$ (dư $3$), viết dấu phẩy, hạ $6$ được $36$ và $36:4=9$, nên thương là $3{,}9$. Phương án A quên dấu phẩy; B đặt dấu phẩy sai chỗ; C thêm chữ số $0$ thừa.
 
 ::mc TH
 Kết quả của $0{,}36:6$ là
@@ -407,7 +407,7 @@ B. $4{,}9$.
 C. $0{,}049$.
 D. $0{,}49$.
 ::key B
-$7{,}35:1{,}5=73{,}5:15=4{,}9$. Phương án A chỉ chuyển dấu phẩy ở số bị chia ($73{,}5:1{,}5$); B chỉ chuyển dấu phẩy ở số chia ($7{,}35:15$); C chuyển sai số chữ số.
+$7{,}35:1{,}5=73{,}5:15=4{,}9$. Phương án A chỉ chuyển dấu phẩy ở số bị chia ($73{,}5:1{,}5$); D chỉ chuyển dấu phẩy ở số chia ($7{,}35:15$); C chuyển sai số chữ số.
 
 ::mc VD
 Giả sử mua $2{,}5$ kg thịt hết $187\,500$ đồng. Giá $1$ kg thịt là

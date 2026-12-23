@@ -531,7 +531,7 @@ B. $\widehat A=\widehat D$.
 C. $\widehat C=\widehat F$.
 D. $AC=DF$.
 ::key A
-Góc xen giữa $AB$, $BC$ là $\widehat B$, nên cần $\widehat B=\widehat E$. A và C là góc không xen giữa; D dẫn đến c.c.c.
+Góc xen giữa $AB$, $BC$ là $\widehat B$, nên cần $\widehat B=\widehat E$. B và C là góc không xen giữa; D dẫn đến c.c.c.
 
 ::mc NB
 Cho hai tam giác $ABC$ và $MNP$ có $\widehat A=\widehat M$ và $\widehat B=\widehat N$. Để hai tam giác bằng nhau theo trường hợp g.c.g, cần thêm điều kiện
@@ -549,7 +549,7 @@ B. $\triangle ODB$.
 C. $\triangle OBD$.
 D. $\triangle OAD$.
 ::key C
-$OA=OB$, $\widehat{AOC}=\widehat{BOD}$ (đối đỉnh), $OC=OD$ nên $\triangle OAC=\triangle OBD$ (c.g.c). B ghép sai thứ tự đỉnh; C và D không có đủ điều kiện.
+$OA=OB$, $\widehat{AOC}=\widehat{BOD}$ (đối đỉnh), $OC=OD$ nên $\triangle OAC=\triangle OBD$ (c.g.c). B ghép sai thứ tự đỉnh; A và D không có đủ điều kiện.
 
 ::mc TH
 Tam giác $ABC$ và $DEF$ có $AB=DE$, $AC=DF$ và $\widehat B=\widehat E$. Khẳng định nào sau đây đúng?

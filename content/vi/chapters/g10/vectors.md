@@ -63,7 +63,7 @@ B. $4$.
 C. $8$.
 D. $2\sqrt2$. 
 ::key A
-$\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2$. A là tổng hai cạnh, B là chính cạnh, D chia đôi.
+$\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2$. C là tổng hai cạnh, B là chính cạnh, D chia đôi.
 
 👉 Ôn lại · [Định lí Pythagore và ứng dụng](lesson:pythagoras-theorem)
 :::

@@ -531,7 +531,7 @@ B. $-\dfrac15$.
 C. $\dfrac1{12}$.
 D. $-\dfrac{19}{12}$.
 ::key A
-The common denominator is $12$: $-\dfrac{10}{12}+\dfrac9{12}=-\dfrac1{12}$. A adds numerators and denominators separately; C has the wrong sign; D subtracts instead of adding.
+The common denominator is $12$: $-\dfrac{10}{12}+\dfrac9{12}=-\dfrac1{12}$. B adds numerators and denominators separately; C has the wrong sign; D subtracts instead of adding.
 
 ::mc TH
 The value of $\left(-\dfrac3{10}\right)\div\dfrac65$ is
@@ -540,7 +540,7 @@ B. $-\dfrac14$.
 C. $-\dfrac9{25}$.
 D. $-4$.
 ::key B
-$\left(-\dfrac3{10}\right)\cdot\dfrac56=-\dfrac{15}{60}=-\dfrac14$. A has the wrong sign; B inverts the first number; C forgets to invert the divisor.
+$\left(-\dfrac3{10}\right)\cdot\dfrac56=-\dfrac{15}{60}=-\dfrac14$. A has the wrong sign; D inverts the first number; C forgets to invert the divisor.
 
 ::mc TH
 The value of $\dfrac23-\left(-\dfrac14\right)$ is
@@ -549,7 +549,7 @@ B. $\dfrac5{12}$.
 C. $\dfrac{11}{12}$.
 D. $\dfrac{11}{24}$.
 ::key C
-Subtracting a negative is adding the opposite: $\dfrac8{12}+\dfrac3{12}=\dfrac{11}{12}$. B ignores the negative sign; C adds numerators and denominators separately; D adds the two denominators after finding the common denominator.
+Subtracting a negative is adding the opposite: $\dfrac8{12}+\dfrac3{12}=\dfrac{11}{12}$. B ignores the negative sign; A adds numerators and denominators separately; D adds the two denominators after finding the common denominator.
 
 ::mc VD
 The value of $\left(-\dfrac38\right)\cdot\dfrac57+\left(-\dfrac38\right)\cdot\dfrac27$ is
@@ -558,7 +558,7 @@ B. $\dfrac38$.
 C. $-\dfrac{21}8$.
 D. $-\dfrac38$.
 ::key D
-Take out $-\dfrac38$: $-\dfrac38\cdot\left(\dfrac57+\dfrac27\right)=-\dfrac38\cdot1$. A only works out the first term; B has the wrong sign; D forgets the denominator $7$ when adding.
+Take out $-\dfrac38$: $-\dfrac38\cdot\left(\dfrac57+\dfrac27\right)=-\dfrac38\cdot1$. A only works out the first term; B has the wrong sign; C forgets the denominator $7$ when adding.
 
 ::tf TH TH TH TH
 Let $x=-\dfrac34$ and $y=\dfrac56$. Decide whether each statement is true or false.

@@ -389,7 +389,7 @@ B. $0.39$.
 C. $3.09$.
 D. $3.9$.
 ::key D
-$15\div4=3$ (remainder $3$), write the decimal point, bring down $6$ to make $36$ and $36\div4=9$, so the quotient is $3.9$. Option A forgets the decimal point; B puts the decimal point in the wrong place; D adds an extra digit $0$.
+$15\div4=3$ (remainder $3$), write the decimal point, bring down $6$ to make $36$ and $36\div4=9$, so the quotient is $3.9$. Option A forgets the decimal point; B puts the decimal point in the wrong place; C adds an extra digit $0$.
 
 ::mc TH
 $0.36\div6$ equals
@@ -407,7 +407,7 @@ B. $4.9$.
 C. $0.049$.
 D. $0.49$.
 ::key B
-$7.35\div1.5=73.5\div15=4.9$. Option A moves the decimal point only in the dividend ($73.5\div1.5$); B moves it only in the divisor ($7.35\div15$); C moves it the wrong number of places.
+$7.35\div1.5=73.5\div15=4.9$. Option A moves the decimal point only in the dividend ($73.5\div1.5$); D moves it only in the divisor ($7.35\div15$); C moves it the wrong number of places.
 
 ::mc VD
 Suppose $2.5$ kg of meat costs $187\,500$ dong. The price of $1$ kg of meat is

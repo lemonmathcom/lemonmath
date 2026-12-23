@@ -362,7 +362,7 @@ B. $2500\ \text{g}$.
 C. $250\ \text{g}$.
 D. $52\ \text{g}$.
 ::key A
-$2\ \text{kg}=2000\ \text{g}$, so $2000+50=2050\ \text{g}$. A and B join the digits wrongly, D adds $2+50$.
+$2\ \text{kg}=2000\ \text{g}$, so $2000+50=2050\ \text{g}$. B and C join the digits wrongly, D adds $2+50$.
 
 ::mc TH
 Mum buys $800$ g of meat and $700$ g of fish. She buys altogether

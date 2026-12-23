@@ -540,7 +540,7 @@ B. $110^\circ$.
 C. $70^\circ$.
 D. $130^\circ$.
 ::key C
-$\widehat C=180^\circ-(50^\circ+60^\circ)=70^\circ$. C là $180^\circ-70^\circ$, D là $180^\circ-50^\circ$.
+$\widehat C=180^\circ-(50^\circ+60^\circ)=70^\circ$. B là $180^\circ-70^\circ$, D là $180^\circ-50^\circ$.
 
 ::mc TH
 Tam giác $ABC$ vuông tại $A$, $\widehat B=28^\circ$. Khi đó $\widehat C$ bằng
@@ -558,7 +558,7 @@ B. $115^\circ$.
 C. $75^\circ$.
 D. $140^\circ$.
 ::key A
-Góc ngoài tại $A$ bằng $\widehat B+\widehat C=105^\circ$. A là $\widehat A$ (góc trong).
+Góc ngoài tại $A$ bằng $\widehat B+\widehat C=105^\circ$. C là $\widehat A$ (góc trong).
 
 ::tf VD TH TH VD
 Tam giác $ABC$ có $\widehat A=40^\circ$ và $\widehat B=\widehat C$. Xét tính đúng sai của các mệnh đề sau:

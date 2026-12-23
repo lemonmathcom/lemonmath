@@ -484,7 +484,7 @@ B. $x^2+25$.
 C. $x^2+5x+25$.
 D. $x^2-10x+25$.
 ::key A
-$(x+5)^2=x^2+2\cdot x\cdot5+5^2=x^2+10x+25$. A forgets the middle term, C gets $2ab$ wrong, D has the wrong sign on the middle term.
+$(x+5)^2=x^2+2\cdot x\cdot5+5^2=x^2+10x+25$. B forgets the middle term, C gets $2ab$ wrong, D has the wrong sign on the middle term.
 
 ::mc TH
 Expanding $(3x-2)^2$ gives

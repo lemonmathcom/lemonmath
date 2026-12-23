@@ -362,7 +362,7 @@ B. $2500\ \text{g}$.
 C. $250\ \text{g}$.
 D. $52\ \text{g}$.
 ::key A
-$2\ \text{kg}=2000\ \text{g}$, nên $2000+50=2050\ \text{g}$. A và B ghép sai các chữ số, D cộng $2+50$.
+$2\ \text{kg}=2000\ \text{g}$, nên $2000+50=2050\ \text{g}$. B và C ghép sai các chữ số, D cộng $2+50$.
 
 ::mc TH
 Mẹ mua $800$ g thịt và $700$ g cá. Mẹ mua tất cả

@@ -476,7 +476,7 @@ B. $u_n=n^2-n$.
 C. $u_n=\dfrac1n$.
 D. $u_n=5-2n$.
 ::key B
-$u_{n+1}-u_n=2n>0$. Sequence B goes up and down, and sequences C and D are decreasing.
+$u_{n+1}-u_n=2n>0$. Sequence A goes up and down, and sequences C and D are decreasing.
 
 ::mc TH
 Which of the following sequences is bounded?

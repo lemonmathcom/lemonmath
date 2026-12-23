@@ -397,7 +397,7 @@ B. $24$.
 C. $26$.
 D. $6$.
 ::key A
-$50\cdot\dfrac{24}{100}=12$. A lấy luôn số lần xuất hiện bi đỏ (quên nhân với tỉ lệ), C và D không theo cách tính nào hợp lí.
+$50\cdot\dfrac{24}{100}=12$. B lấy luôn số lần xuất hiện bi đỏ (quên nhân với tỉ lệ), C và D không theo cách tính nào hợp lí.
 
 ::tf NB NB TH TH
 Tung một đồng xu cân đối $10$ lần được $7$ lần ngửa. Xét tính đúng sai của các mệnh đề sau:

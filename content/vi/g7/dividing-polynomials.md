@@ -497,7 +497,7 @@ B. $5$.
 C. $1$.
 D. $2$.
 ::key A
-$x^2+3x+5=(x+1)(x+2)+3$. A là hệ số tự do của thương, B là hạng tử tự do của số bị chia, C là hạng tử tự do của số chia.
+$x^2+3x+5=(x+1)(x+2)+3$. D là hệ số tự do của thương, B là hạng tử tự do của số bị chia, C là hạng tử tự do của số chia.
 
 ::tf VD VD TH TH
 Cho $A=x^3+3x^2+3x+1$ và $B=x+1$. Xét tính đúng sai của các mệnh đề sau:

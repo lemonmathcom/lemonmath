@@ -397,7 +397,7 @@ B. $\dfrac{x}{6y}$.
 C. $\dfrac{6}{xy}$.
 D. $\dfrac{x^2y}{6}$.
 ::key A
-$\dfrac{12x^2y^2}{72xy}=\dfrac{xy}{6}$. A does not cancel all of $x$; B and C get the power of $y$ or the position of numerator and denominator wrong.
+$\dfrac{12x^2y^2}{72xy}=\dfrac{xy}{6}$. D does not cancel all of $x$; B and C get the power of $y$ or the position of numerator and denominator wrong.
 
 ::mc NB
 The reciprocal of $\dfrac{x+1}{x-3}$ ($x\neq-1$) is
@@ -406,7 +406,7 @@ B. $\dfrac{x-3}{x+1}$.
 C. $\dfrac{x+1}{3-x}$.
 D. $\dfrac{x-3}{x-1}$.
 ::key B
-The reciprocal swaps numerator and denominator. B is the opposite fraction, C changes the sign of the denominator without swapping, D has the wrong numerator.
+The reciprocal swaps numerator and denominator. A is the opposite fraction, C changes the sign of the denominator without swapping, D has the wrong numerator.
 
 ::mc VD
 The result of $\dfrac{x}{x+1}\div\dfrac{x^2}{x^2-1}$ is

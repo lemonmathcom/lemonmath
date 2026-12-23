@@ -428,7 +428,7 @@ B. $100\ \text{cm}^2$.
 C. $25\ \text{cm}^2$.
 D. $400\ \text{cm}^2$.
 ::key C
-The side is $20\div4=5$ cm, so the area is $5\times5=25\ \text{cm}^2$. Option B multiplies the perimeter by the side; C multiplies the side by $4$; D multiplies the perimeter by itself.
+The side is $20\div4=5$ cm, so the area is $5\times5=25\ \text{cm}^2$. Option B multiplies the perimeter by the side; A multiplies the side by $4$; D multiplies the perimeter by itself.
 
 ::mc VD
 The floor of a rectangular room $5$ m long and $4$ m wide is covered with square tiles of side $50$ cm. The number of tiles needed is
@@ -437,7 +437,7 @@ B. $40$ tiles.
 C. $8$ tiles.
 D. $80$ tiles.
 ::key D
-Along the length $500\div50=10$ tiles fit, along the width $400\div50=8$ tiles fit, so $10\times8=80$ tiles are needed. Option A forgets to change units; B takes $50$ as the area of one tile; D uses $1\ \text{m}^2=10\ \text{dm}^2$.
+Along the length $500\div50=10$ tiles fit, along the width $400\div50=8$ tiles fit, so $10\times8=80$ tiles are needed. Option A forgets to change units; B takes $50$ as the area of one tile; C uses $1\ \text{m}^2=10\ \text{dm}^2$.
 
 ::tf NB TH TH VD
 A rectangle has length $8$ m and width $5$ m.

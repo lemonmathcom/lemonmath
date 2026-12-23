@@ -498,7 +498,7 @@ B. $50$ ha.
 C. $500$ ha.
 D. $5$ ha.
 ::key C
-$1\ \text{km}^2=100$ ha nên $5\ \text{km}^2=500$ ha. Phương án A coi $1\ \text{km}^2=1000$ ha; B coi $1\ \text{km}^2=10$ ha; C không đổi đơn vị.
+$1\ \text{km}^2=100$ ha nên $5\ \text{km}^2=500$ ha. Phương án A coi $1\ \text{km}^2=1000$ ha; B coi $1\ \text{km}^2=10$ ha; D không đổi đơn vị.
 
 ::mc VD
 Một thửa ruộng hình chữ nhật dài $300$ m, rộng $200$ m. Diện tích thửa ruộng là
@@ -507,7 +507,7 @@ B. $0{,}6$ ha.
 C. $600$ ha.
 D. $6$ ha.
 ::key D
-Diện tích là $300\times200=60\,000\ \text{m}^2=6$ ha. Phương án A coi $1$ ha $=1000\ \text{m}^2$; C coi $1$ ha $=100\ \text{m}^2$; D coi $1$ ha $=100\,000\ \text{m}^2$.
+Diện tích là $300\times200=60\,000\ \text{m}^2=6$ ha. Phương án A coi $1$ ha $=1000\ \text{m}^2$; C coi $1$ ha $=100\ \text{m}^2$; B coi $1$ ha $=100\,000\ \text{m}^2$.
 
 ::tf NB TH TH VD
 Em xét hình vuông có cạnh $100$ m.

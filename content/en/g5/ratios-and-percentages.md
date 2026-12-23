@@ -483,7 +483,7 @@ B. $1:40$.
 C. $4:1$.
 D. $1:4$.
 ::key D
-$2$ m $=200$ cm, so the ratio is $50:200=1:4$. Option A does not change units; C inverts the ratio; D simplifies wrongly.
+$2$ m $=200$ cm, so the ratio is $50:200=1:4$. Option A does not change units; C inverts the ratio; B simplifies wrongly.
 
 ::mc TH
 $24$ as a percentage of $40$ is

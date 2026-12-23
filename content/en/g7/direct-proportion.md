@@ -482,7 +482,7 @@ B. $16$.
 C. $\dfrac13$.
 D. $192$.
 ::key A
-$y=\dfrac{24}8=3$. A is $24\cdot8$, B is $24-8$, and C is $\dfrac8{24}$.
+$y=\dfrac{24}8=3$. D is $24\cdot8$, B is $24-8$, and C is $\dfrac8{24}$.
 
 ::mc VD
 A team of $5$ people finishes a job in $12$ days. If the team had $10$ people (working at the same rate), the job would be finished in

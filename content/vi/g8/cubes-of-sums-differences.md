@@ -511,7 +511,7 @@ B. $(x+3)^3$.
 C. $(x+3)(x^2-9x+9)$.
 D. $(x+3)(x^2+3x+9)$.
 ::key A
-$x^3+27=x^3+3^3=(x+3)(x^2-3x+9)$. A sai dấu hạng tử giữa, B có bốn hạng tử, C tính hạng tử giữa sai.
+$x^3+27=x^3+3^3=(x+3)(x^2-3x+9)$. D sai dấu hạng tử giữa, B có bốn hạng tử, C tính hạng tử giữa sai.
 
 ::mc TH
 Biểu thức $8x^3-y^3$ bằng

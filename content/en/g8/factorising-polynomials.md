@@ -536,7 +536,7 @@ B. $(x+2)(y+6)$.
 C. $(x+2)(y+3)$.
 D. $x(y+2)+6$.
 ::key A
-$xy+2x+3y+6=x(y+2)+3(y+2)=(x+3)(y+2)$. A and C give wrong terms when multiplied back, D is not yet a product.
+$xy+2x+3y+6=x(y+2)+3(y+2)=(x+3)(y+2)$. B and C give wrong terms when multiplied back, D is not yet a product.
 
 ::tf NB TH TH TH
 Consider the polynomial $2x^2-8$.

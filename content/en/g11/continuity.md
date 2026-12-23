@@ -485,7 +485,7 @@ B. $y=\dfrac{x}{x^2-4}$.
 C. $y=\sqrt{x}$.
 D. $y=x^3-2x+5$.
 ::key D
-A polynomial is continuous on $\mathbb{R}$. The functions in A and B are undefined at some points, and the function in D is defined only for $x\ge0$.
+A polynomial is continuous on $\mathbb{R}$. The functions in A and B are undefined at some points, and the function in C is defined only for $x\ge0$.
 
 ::mc VD
 Let $f(x)=\begin{cases}\dfrac{x^2-x-2}{x-2}&\text{if }x\neq2,\\3&\text{if }x=2.\end{cases}$ Which statement is correct?

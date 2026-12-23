@@ -387,7 +387,7 @@ B. $12$.
 C. $14$.
 D. $5.4$.
 ::key A
-$\dfrac{AB}{AC}=\dfrac{DB}{DC}$, so $AC=9\cdot\dfrac53=15$. A has the ratio upside down; B and C add instead of multiplying.
+$\dfrac{AB}{AC}=\dfrac{DB}{DC}$, so $AC=9\cdot\dfrac53=15$. D has the ratio upside down; B and C add instead of multiplying.
 
 ::mc TH
 In triangle $ABC$, $AB=AC$. The bisector $AD$ meets $BC$ at $D$. Which statement is true?
@@ -396,7 +396,7 @@ B. $D$ is the midpoint of $BC$.
 C. $AD=AB$.
 D. $DB<DC$.
 ::key B
-$\dfrac{DB}{DC}=\dfrac{AB}{AC}=1$, so $DB=DC$. Statements B, C and D do not follow from the angle bisector theorem.
+$\dfrac{DB}{DC}=\dfrac{AB}{AC}=1$, so $DB=DC$. Statements A, C and D do not follow from the angle bisector theorem.
 
 ::mc VD
 In triangle $ABC$, $AB=4$ and $AC=6$. The bisector $AD$ meets $BC$ at $D$, and $S_{ABD}=12$. The area $S_{ACD}$ is

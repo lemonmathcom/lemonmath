@@ -63,7 +63,7 @@ B. $4$.
 C. $8$.
 D. $2\sqrt2$. 
 ::key A
-$\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2$. A is the sum of two sides, B is the side itself, D halves the result.
+$\sqrt{4^2+4^2}=\sqrt{32}=4\sqrt2$. C is the sum of two sides, B is the side itself, D halves the result.
 
 👉 Review · [Pythagoras' theorem and its applications](lesson:pythagoras-theorem)
 :::

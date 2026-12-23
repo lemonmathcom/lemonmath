@@ -361,7 +361,7 @@ B. $20$.
 C. $17$.
 D. $34$.
 ::key A
-Let the smaller number be $x$: $x+(x+6)=40$, so $x=17$ and the larger is $23$. A is the smaller number, B is half the sum, D is $40-6$.
+Let the smaller number be $x$: $x+(x+6)=40$, so $x=17$ and the larger is $23$. C is the smaller number, B is half the sum, D is $40-6$.
 
 ::mc VD
 A rectangle has perimeter $50$ m, and its length is $5$ m more than its width. The width is
@@ -370,7 +370,7 @@ B. $10$ m.
 C. $20$ m.
 D. $12.5$ m.
 ::key B
-$2(x+x+5)=50$, so $x=10$. B is the length; C and D come from dividing the perimeter by $2$ or $4$ without using the difference.
+$2(x+x+5)=50$, so $x=10$. A is the length; C and D come from dividing the perimeter by $2$ or $4$ without using the difference.
 
 ::mc VD
 The price of a shirt after a $20\%$ discount is $360\,000$ dong. The original price is

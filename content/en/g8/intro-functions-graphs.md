@@ -439,7 +439,7 @@ B. each value of $x$ gives exactly one value of $y$.
 C. two different values of $x$ always give two different values of $y$.
 D. $y$ is always greater than $x$.
 ::key B
-This is the definition of a function. B and C are extra conditions (a function can still give the same $y$ for two different $x$), D is unrelated.
+This is the definition of a function. A and C are extra conditions (a function can still give the same $y$ for two different $x$), D is unrelated.
 
 ::mc NB
 Let $f(x)=2x-3$. The value $f(4)$ is

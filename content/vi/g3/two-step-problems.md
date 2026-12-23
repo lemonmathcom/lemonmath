@@ -405,7 +405,7 @@ B. $16$ kg.
 C. $13$ kg.
 D. $120$ kg.
 ::key A
-Số gạo trong $3$ túi là $5\times 3=15$ (kg), rồi $15+8=23$ (kg). A cộng cả $3+5+8$, C quên có $3$ túi, D nhân tất cả các số.
+Số gạo trong $3$ túi là $5\times 3=15$ (kg), rồi $15+8=23$ (kg). B cộng cả $3+5+8$, C quên có $3$ túi, D nhân tất cả các số.
 
 ::mc VD
 Cô có $48$ quyển vở chia đều cho $6$ bạn. Mỗi bạn đã dùng $3$ quyển. Mỗi bạn còn lại

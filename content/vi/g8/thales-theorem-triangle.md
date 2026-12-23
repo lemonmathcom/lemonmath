@@ -472,7 +472,7 @@ B. $AD=2$, $AB=6$, $AE=3$, $AC=9$.
 C. $AD=3$, $DB=6$, $AE=4$, $EC=6$.
 D. $AD=2$, $DB=4$, $AE=2$, $EC=6$.
 ::key B
-Ở C: $\dfrac{AD}{AB}=\dfrac26=\dfrac13$ và $\dfrac{AE}{AC}=\dfrac39=\dfrac13$ nên song song theo định lí Thalès đảo. Ở A: $\dfrac13\ne\dfrac29$; ở B: $\dfrac12\ne\dfrac23$; ở D: $\dfrac12\ne\dfrac13$.
+Ở B: $\dfrac{AD}{AB}=\dfrac26=\dfrac13$ và $\dfrac{AE}{AC}=\dfrac39=\dfrac13$ nên song song theo định lí Thalès đảo. Ở A: $\dfrac13\ne\dfrac29$; ở C: $\dfrac12\ne\dfrac23$; ở D: $\dfrac12\ne\dfrac13$.
 
 ::tf NB NB TH TH
 Tam giác $ABC$ có $AB=12$ cm, $AC=15$ cm; $D\in AB$ với $AD=4$ cm và $E\in AC$ với $AE=6$ cm.

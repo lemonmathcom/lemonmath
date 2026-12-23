@@ -537,7 +537,7 @@ B. $\log_{1/2}3>\log_{1/2}5$.
 C. $\log_32>1$.
 D. $0.9^{0.5}>0.9^{0.4}$.
 ::key B
-The base $\dfrac12<1$, so the function is decreasing, and $3<5$ gives $\log_{1/2}3>\log_{1/2}5$. B is false because $\sqrt3\approx1.73>1.7$; C is false because $2<3$; D is false because the base $0.9<1$ and $0.5>0.4$.
+The base $\dfrac12<1$, so the function is decreasing, and $3<5$ gives $\log_{1/2}3>\log_{1/2}5$. A is false because $\sqrt3\approx1.73>1.7$; C is false because $2<3$; D is false because the base $0.9<1$ and $0.5>0.4$.
 
 ::mc TH
 The horizontal asymptote of the graph of $y=3^x-5$ is

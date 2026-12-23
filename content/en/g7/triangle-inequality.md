@@ -388,7 +388,7 @@ B. $2$ cm; $7$ cm; $9$ cm.
 C. $5$ cm; $6$ cm; $10$ cm.
 D. $4$ cm; $4$ cm; $8$ cm.
 ::key C
-In B: $5+6=11>10$. A has $3+4=7<8$, B has $2+7=9$ (equal, not less), and D has $4+4=8$ (equal).
+In C: $5+6=11>10$. A has $3+4=7<8$, B has $2+7=9$ (equal, not less), and D has $4+4=8$ (equal).
 
 ::mc VD
 An isosceles triangle has two sides of length $4$ cm and $9$ cm. Its perimeter is
@@ -406,7 +406,7 @@ B. $16$ cm.
 C. $17$ cm.
 D. $4$ cm.
 ::key A
-The third side $x$ satisfies $4<x<16$. A and B are the two boundary values (excluded because of equality), and C is greater than $16$.
+The third side $x$ satisfies $4<x<16$. B and D are the two boundary values (excluded because of equality), and C is greater than $16$.
 
 ::mc VDC
 A piece of wire $30$ cm long is bent into a triangle with whole-number sides in cm. The greatest possible length of the longest side is
@@ -415,7 +415,7 @@ B. $14$ cm.
 C. $16$ cm.
 D. $13$ cm.
 ::key B
-The longest side $c$ satisfies $c<30-c$, that is $c<15$, so $c\le 14$. B equals half the perimeter (equality), C is more than half, and D is below the maximum.
+The longest side $c$ satisfies $c<30-c$, that is $c<15$, so $c\le 14$. A equals half the perimeter (equality), C is more than half, and D is below the maximum.
 
 ::tf TH TH NB VD
 In triangle $ABC$, $AB=5$ cm and $AC=9$ cm. Decide whether each statement is true or false.

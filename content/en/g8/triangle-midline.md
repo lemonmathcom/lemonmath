@@ -398,7 +398,7 @@ B. $DE\parallel BC$ and $DE=BC$.
 C. $DE\parallel AC$ and $DE=\dfrac12AC$.
 D. $DE\parallel AB$ and $DE=\dfrac12AB$.
 ::key A
-The midsegment $DE$ is parallel to the third side $BC$ and half as long. A and C name the wrong parallel side, and B leaves out the half.
+The midsegment $DE$ is parallel to the third side $BC$ and half as long. C and D name the wrong parallel side, and B leaves out the half.
 
 ::mc TH
 Triangle $ABC$ has perimeter $24$ cm. The triangle formed by the midpoints of the three sides has perimeter
@@ -407,7 +407,7 @@ B. $12$ cm.
 C. $24$ cm.
 D. $48$ cm.
 ::key B
-Each side of the midpoint triangle is half the corresponding side, so its perimeter is $24:2=12$ cm. B is $24:4$, C is the original perimeter and D is $2\cdot24$.
+Each side of the midpoint triangle is half the corresponding side, so its perimeter is $24:2=12$ cm. A is $24:4$, C is the original perimeter and D is $2\cdot24$.
 
 ::tf NB TH NB TH
 Triangle $ABC$ has $BC=16$ cm; $M$ and $N$ are the midpoints of $AB$ and $AC$.

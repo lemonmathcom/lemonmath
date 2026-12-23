@@ -390,7 +390,7 @@ B. $2{,}5$ cm.
 C. $3$ cm.
 D. $10$ cm.
 ::key A
-$O$ cách đều ba đỉnh nên $OB=OA=5$ cm. A nhân đôi và B chia đôi $OA$ một cách vô căn cứ.
+$O$ cách đều ba đỉnh nên $OB=OA=5$ cm. D nhân đôi và B chia đôi $OA$ một cách vô căn cứ.
 
 ::mc TH
 Trực tâm của tam giác $ABC$ vuông tại $A$ là
@@ -399,7 +399,7 @@ B. điểm $A$.
 C. điểm $B$.
 D. điểm cách đều $B$ và $C$ trên $AB$.
 ::key B
-Hai đường cao kẻ từ $B$ và $C$ là $BA$ và $CA$, cắt nhau tại $A$. B nhầm với tâm đường tròn ngoại tiếp tam giác vuông.
+Hai đường cao kẻ từ $B$ và $C$ là $BA$ và $CA$, cắt nhau tại $A$. A nhầm với tâm đường tròn ngoại tiếp tam giác vuông.
 
 ::mc NB
 Điểm cách đều ba đỉnh của một tam giác là giao điểm của
@@ -417,7 +417,7 @@ B. Đường thẳng qua $A$ song song với $BC$.
 C. Đường thẳng $AB$.
 D. Đường thẳng $AM$.
 ::key D
-$A$ và $M$ đều cách đều $B$, $C$ nên $AM$ là đường trung trực của $BC$. D vuông góc với $AM$, không với $BC$.
+$A$ và $M$ đều cách đều $B$, $C$ nên $AM$ là đường trung trực của $BC$. B vuông góc với $AM$, không với $BC$.
 
 ::tf NB TH VD VD
 Cho tam giác $ABC$ nhọn, các đường cao $BD$ và $CE$ cắt nhau tại $H$.

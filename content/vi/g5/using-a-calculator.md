@@ -390,7 +390,7 @@ B. $26\%$.
 C. $0{,}26\%$.
 D. $260\%$.
 ::key B
-$325:1250=0{,}26$ và $0{,}26\times100=26$, nên chiếm $26\%$. Phương án A chia ngược thứ tự; B quên nhân với $100$; D nhân với $1000$.
+$325:1250=0{,}26$ và $0{,}26\times100=26$, nên chiếm $26\%$. Phương án A chia ngược thứ tự; C quên nhân với $100$; D nhân với $1000$.
 
 ::tf NB TH TH TH
 Em dùng máy tính để tính $36:0{,}4$.

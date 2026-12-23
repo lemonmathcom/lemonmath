@@ -482,7 +482,7 @@ B. $BC$ and $DA$.
 C. $AB$ and $CD$.
 D. $AB$ and $BC$.
 ::key A
-A diagonal joins opposite vertices, so they are $AC$ and $BD$. A and B are pairs of opposite sides, D is a pair of adjacent sides.
+A diagonal joins opposite vertices, so they are $AC$ and $BD$. B and C are pairs of opposite sides, D is a pair of adjacent sides.
 
 ::tf TH TH NB NB
 The quadrilateral $ABCD$ has $\angle A=90^\circ$, $\angle B=100^\circ$, $\angle C=70^\circ$.

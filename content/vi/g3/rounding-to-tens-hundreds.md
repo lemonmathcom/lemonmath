@@ -342,7 +342,7 @@ B. $50$.
 C. $47$.
 D. $5$.
 ::key B
-Chữ số hàng đơn vị là $7$, làm tròn lên: $47\approx 50$. B làm tròn xuống nhầm, C không làm tròn, D chỉ ghi chữ số hàng chục mới.
+Chữ số hàng đơn vị là $7$, làm tròn lên: $47\approx 50$. A làm tròn xuống nhầm, C không làm tròn, D chỉ ghi chữ số hàng chục mới.
 
 ::mc TH
 Làm tròn $365$ đến hàng chục được
@@ -369,7 +369,7 @@ B. $120$.
 C. $111$.
 D. $100$.
 ::key A
-$48\approx 50$ và $63\approx 60$, nên $50+60=110$. A làm tròn $48$ xuống $40$, B làm tròn $63$ lên $70$, C là tổng đúng.
+$48\approx 50$ và $63\approx 60$, nên $50+60=110$. D làm tròn $48$ xuống $40$, B làm tròn $63$ lên $70$, C là tổng đúng.
 
 ::tf NB NB TH TH
 Em xét việc làm tròn số.

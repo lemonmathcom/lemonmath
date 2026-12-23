@@ -464,7 +464,7 @@ B. $3$.
 C. $-2$.
 D. $1$.
 ::key A
-The highest exponent of the variable is $5$. A is the exponent of the first term, C is the leading coefficient and D is the exponent of the last term.
+The highest exponent of the variable is $5$. B is the exponent of the first term, C is the leading coefficient and D is the exponent of the last term.
 
 ::mc TH
 The value of the expression $2x^2-x$ when $x=-3$ is
@@ -473,7 +473,7 @@ B. $21$.
 C. $-21$.
 D. $-15$.
 ::key B
-$2\cdot(-3)^2-(-3)=18+3=21$. B works out $(-3)^2$ as $-9$, A ignores the minus sign before $x$ and C makes both mistakes.
+$2\cdot(-3)^2-(-3)=18+3=21$. D works out $(-3)^2$ as $-9$, A ignores the minus sign before $x$ and C makes both mistakes.
 
 ::mc TH
 The leading coefficient of the polynomial $4-3x^2+x$ is

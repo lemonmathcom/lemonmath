@@ -476,7 +476,7 @@ B. $u_n=n^2-n$.
 C. $u_n=\dfrac1n$.
 D. $u_n=5-2n$.
 ::key B
-$u_{n+1}-u_n=2n>0$. Dãy B lúc tăng lúc giảm, dãy C và dãy D là dãy giảm.
+$u_{n+1}-u_n=2n>0$. Dãy A lúc tăng lúc giảm, dãy C và dãy D là dãy giảm.
 
 ::mc TH
 Dãy số nào sau đây là dãy số bị chặn?

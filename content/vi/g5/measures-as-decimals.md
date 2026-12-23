@@ -478,7 +478,7 @@ B. $508$ m.
 C. $5{,}008$ m.
 D. $5{,}08$ m.
 ::key D
-$8$ cm $=\dfrac{8}{100}$ m $=0{,}08$ m nên $5$ m $8$ cm $=5{,}08$ m. Phương án A coi $8$ cm là $0{,}8$ m; C coi $1$ m $=1000$ cm; D viết liền các chữ số.
+$8$ cm $=\dfrac{8}{100}$ m $=0{,}08$ m nên $5$ m $8$ cm $=5{,}08$ m. Phương án A coi $8$ cm là $0{,}8$ m; C coi $1$ m $=1000$ cm; B viết liền các chữ số.
 
 ::mc TH
 Số đo $2$ kg $75$ g viết dưới dạng số thập phân có đơn vị ki-lô-gam là
@@ -505,7 +505,7 @@ B. $4{,}96$ kg.
 C. $5{,}0$ kg.
 D. $4{,}97$ kg.
 ::key C
-Chữ số hàng phần trăm là $6\ge5$ nên tăng $4{,}9$ thêm $0{,}1$, được $5{,}0$ kg. Phương án A chỉ bỏ các chữ số bên phải; B bỏ chữ số $3$; C làm tròn đến hàng phần trăm.
+Chữ số hàng phần trăm là $6\ge5$ nên tăng $4{,}9$ thêm $0{,}1$, được $5{,}0$ kg. Phương án A chỉ bỏ các chữ số bên phải; B chỉ bỏ chữ số $3$; D làm tròn lên nhầm ở hàng phần trăm.
 
 ::tf NB TH TH TH
 Em xét số đo $3$ m $4$ cm.

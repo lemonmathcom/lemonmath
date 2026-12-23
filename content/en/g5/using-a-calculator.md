@@ -390,7 +390,7 @@ B. $26\%$.
 C. $0.26\%$.
 D. $260\%$.
 ::key B
-$325\div1250=0.26$ and $0.26\times100=26$, so they make up $26\%$. Option A divides in the wrong order; B forgets to multiply by $100$; D multiplies by $1000$.
+$325\div1250=0.26$ and $0.26\times100=26$, so they make up $26\%$. Option A divides in the wrong order; C forgets to multiply by $100$; D multiplies by $1000$.
 
 ::tf NB TH TH TH
 You use a calculator to work out $36\div0.4$.

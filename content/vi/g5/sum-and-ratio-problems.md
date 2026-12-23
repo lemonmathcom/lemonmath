@@ -566,7 +566,7 @@ B. $12$ và $36$.
 C. $8$ và $40$.
 D. $24$ và $24$.
 ::key C
-Số bé có $1$ phần, số lớn có $5$ phần, tổng $6$ phần, một phần là $48:6=8$, nên hai số là $8$ và $40$. Phương án A chia tổng cho $5$; C ứng với tỉ số $\dfrac{1}{3}$; D chia đôi tổng.
+Số bé có $1$ phần, số lớn có $5$ phần, tổng $6$ phần, một phần là $48:6=8$, nên hai số là $8$ và $40$. Phương án A chia tổng cho $5$; B ứng với tỉ số $\dfrac{1}{3}$; D chia đôi tổng.
 
 ::mc VD
 Hiệu của hai số là $24$. Tỉ số của số lớn và số bé là $\dfrac{5}{3}$. Số lớn là
@@ -575,7 +575,7 @@ B. $15$.
 C. $120$.
 D. $60$.
 ::key D
-Hiệu số phần là $5-3=2$, một phần là $24:2=12$, số lớn là $12\times5=60$. Phương án B chia hiệu cho tổng số phần; C nhân hiệu với số phần; D là số bé.
+Hiệu số phần là $5-3=2$, một phần là $24:2=12$, số lớn là $12\times5=60$. Phương án B chia hiệu cho tổng số phần; C nhân hiệu với số phần; A là số bé.
 
 ::mc VD
 Một lớp có $36$ học sinh. Số học sinh nam bằng $\dfrac{4}{5}$ số học sinh nữ. Số học sinh nữ là
@@ -593,7 +593,7 @@ B. $36$ tuổi.
 C. $180$ tuổi.
 D. $30$ tuổi.
 ::key B
-Hiệu số phần là $6-1=5$, một phần là $30:5=6$, tuổi bố là $6\times6=36$. Phương án A là tuổi con; B là hiệu; C nhân hiệu với $6$.
+Hiệu số phần là $6-1=5$, một phần là $30:5=6$, tuổi bố là $6\times6=36$. Phương án A là tuổi con; D là hiệu; C nhân hiệu với $6$.
 
 ::tf TH VD VD TH
 Hai số có tổng là $24$ và tỉ số của số bé và số lớn là $\dfrac{1}{3}$.

@@ -566,7 +566,7 @@ B. $12$ and $36$.
 C. $8$ and $40$.
 D. $24$ and $24$.
 ::key C
-The smaller number has $1$ part and the larger number has $5$ parts, which is $6$ parts in total; one part is $48\div6=8$, so the numbers are $8$ and $40$. Option A divides the sum by $5$; C matches the ratio $\dfrac{1}{3}$; D halves the sum.
+The smaller number has $1$ part and the larger number has $5$ parts, which is $6$ parts in total; one part is $48\div6=8$, so the numbers are $8$ and $40$. Option A divides the sum by $5$; B matches the ratio $\dfrac{1}{3}$; D halves the sum.
 
 ::mc VD
 The difference of two numbers is $24$. The ratio of the larger number to the smaller number is $\dfrac{5}{3}$. The larger number is
@@ -575,7 +575,7 @@ B. $15$.
 C. $120$.
 D. $60$.
 ::key D
-The difference in parts is $5-3=2$, one part is $24\div2=12$, and the larger number is $12\times5=60$. Option B divides the difference by the total number of parts; C multiplies the difference by the number of parts; D is the smaller number.
+The difference in parts is $5-3=2$, one part is $24\div2=12$, and the larger number is $12\times5=60$. Option B divides the difference by the total number of parts; C multiplies the difference by the number of parts; A is the smaller number.
 
 ::mc VD
 A class has $36$ students. The number of boys is $\dfrac{4}{5}$ of the number of girls. The number of girls is
@@ -593,7 +593,7 @@ B. $36$ years.
 C. $180$ years.
 D. $30$ years.
 ::key B
-The difference in parts is $6-1=5$, one part is $30\div5=6$, and the father's age is $6\times6=36$. Option A is the child's age; B is the difference; C multiplies the difference by $6$.
+The difference in parts is $6-1=5$, one part is $30\div5=6$, and the father's age is $6\times6=36$. Option A is the child's age; D is the difference; C multiplies the difference by $6$.
 
 ::tf TH VD VD TH
 Two numbers have sum $24$, and the ratio of the smaller number to the larger number is $\dfrac{1}{3}$.

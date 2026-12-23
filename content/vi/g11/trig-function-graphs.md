@@ -525,7 +525,7 @@ B. $\tan\dfrac{\pi}{5}<\tan\dfrac{2\pi}{5}$.
 C. $\sin\dfrac{3\pi}{5}>\sin\dfrac{\pi}{2}$.
 D. $\tan\dfrac{3\pi}{5}>\tan\dfrac{2\pi}{5}$.
 ::key B
-$\tan$ đồng biến trên $\left(0; \dfrac{\pi}{2}\right)$ nên A đúng. B sai vì $\cos$ nghịch biến trên $(0; \pi)$; C sai vì $\sin\dfrac{\pi}{2}=1$ là giá trị lớn nhất; D sai vì $\tan\dfrac{3\pi}{5}<0<\tan\dfrac{2\pi}{5}$.
+$\tan$ đồng biến trên $\left(0; \dfrac{\pi}{2}\right)$ nên B đúng. A sai vì $\cos$ nghịch biến trên $(0; \pi)$; C sai vì $\sin\dfrac{\pi}{2}=1$ là giá trị lớn nhất; D sai vì $\tan\dfrac{3\pi}{5}<0<\tan\dfrac{2\pi}{5}$.
 
 ::tf TH TH TH NB
 Cho hàm số $y=3-2\cos x$. Xét tính đúng sai của các mệnh đề sau:

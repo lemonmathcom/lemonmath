@@ -452,7 +452,7 @@ B. $70{,}6$.
 C. $7{,}06$.
 D. $7{,}006$.
 ::key C
-Hàng phần mười là $0$, hàng phần trăm là $6$ nên số đó là $7{,}06$. Phương án A bỏ chữ số $0$; C coi $7$ ở hàng chục; D đặt $6$ ở hàng phần nghìn.
+Hàng phần mười là $0$, hàng phần trăm là $6$ nên số đó là $7{,}06$. Phương án A bỏ chữ số $0$; B coi $7$ ở hàng chục; D đặt $6$ ở hàng phần nghìn.
 
 ::mc NB
 Giá trị của chữ số $8$ trong số $25{,}184$ là
@@ -479,7 +479,7 @@ B. Mai.
 C. Lan.
 D. Ngọc.
 ::key B
-Thời gian ít nhất là $12{,}08$ giây, nên Mai nhanh nhất. Phương án A chọn bạn chậm nhất; B chọn số có nhiều chữ số hơn hoặc nhìn nhầm; D so sánh phần thập phân như số tự nhiên ($5<8<75$).
+Thời gian ít nhất là $12{,}08$ giây, nên Mai nhanh nhất. Phương án A chọn bạn chậm nhất; C chọn số có nhiều chữ số hơn hoặc nhìn nhầm; D so sánh phần thập phân như số tự nhiên ($5<8<75$).
 
 ::tf NB NB TH TH
 Em xét số thập phân $40{,}605$.

@@ -388,7 +388,7 @@ B. $2$ cm; $7$ cm; $9$ cm.
 C. $5$ cm; $6$ cm; $10$ cm.
 D. $4$ cm; $4$ cm; $8$ cm.
 ::key C
-Ở B: $5+6=11>10$. A có $3+4=7<8$, B có $2+7=9$ (bằng, không nhỏ hơn), D có $4+4=8$ (bằng).
+Ở C: $5+6=11>10$. A có $3+4=7<8$, B có $2+7=9$ (bằng, không nhỏ hơn), D có $4+4=8$ (bằng).
 
 ::mc VD
 Một tam giác cân có hai cạnh dài $4$ cm và $9$ cm. Chu vi của tam giác là
@@ -406,7 +406,7 @@ B. $16$ cm.
 C. $17$ cm.
 D. $4$ cm.
 ::key A
-Cạnh thứ ba $x$ thoả mãn $4<x<16$. A và B là hai giá trị biên (bị loại vì dấu bằng), C lớn hơn $16$.
+Cạnh thứ ba $x$ thoả mãn $4<x<16$. B và D là hai giá trị biên (bị loại vì dấu bằng), C lớn hơn $16$.
 
 ::mc VDC
 Một sợi dây dài $30$ cm được uốn thành tam giác có ba cạnh nguyên cm. Cạnh dài nhất có thể dài nhiều nhất là
@@ -415,7 +415,7 @@ B. $14$ cm.
 C. $16$ cm.
 D. $13$ cm.
 ::key B
-Cạnh lớn nhất $c$ thoả mãn $c<30-c$, tức $c<15$, nên $c\le 14$. B bằng nửa chu vi (dấu bằng), C lớn hơn nửa chu vi, D nhỏ hơn mức tối đa.
+Cạnh lớn nhất $c$ thoả mãn $c<30-c$, tức $c<15$, nên $c\le 14$. A bằng nửa chu vi (dấu bằng), C lớn hơn nửa chu vi, D nhỏ hơn mức tối đa.
 
 ::tf TH TH NB VD
 Cho tam giác $ABC$ có $AB=5$ cm và $AC=9$ cm.

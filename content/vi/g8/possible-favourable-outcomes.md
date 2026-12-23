@@ -456,7 +456,7 @@ B. $\dfrac37$.
 C. $\dfrac12$.
 D. $\dfrac{3}{10}$.
 ::key A
-Có $5+2=7$ bi không đỏ trong $10$ bi nên $P=\dfrac7{10}$. A là xác suất lấy bi đỏ, B lấy $3$ trên $7$, C là xác suất lấy bi xanh.
+Có $5+2=7$ bi không đỏ trong $10$ bi nên $P=\dfrac7{10}$. D là xác suất lấy bi đỏ, B lấy $3$ trên $7$, C là xác suất lấy bi xanh.
 
 ::mc VD
 Tung một đồng xu cân đối hai lần. Xác suất để hai mặt giống nhau là
@@ -465,7 +465,7 @@ B. $\dfrac12$.
 C. $\dfrac14$.
 D. $\dfrac34$.
 ::key B
-Các kết quả thuận lợi là $SS$ và $NN$, trong $4$ kết quả nên $P=\dfrac24=\dfrac12$. B coi chỉ có $3$ kết quả, C chỉ đếm một kết quả, D là xác suất có ít nhất một mặt ngửa.
+Các kết quả thuận lợi là $SS$ và $NN$, trong $4$ kết quả nên $P=\dfrac24=\dfrac12$. A coi chỉ có $3$ kết quả, C chỉ đếm một kết quả, D là xác suất có ít nhất một mặt ngửa.
 
 ::mc TH
 Rút một thẻ từ $20$ thẻ đánh số từ $1$ đến $20$. Xác suất để số trên thẻ chia hết cho $5$ là

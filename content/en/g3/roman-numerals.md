@@ -359,7 +359,7 @@ B. XIIII.
 C. VXI.
 D. XIV.
 ::key A
-$16=10+5+1$, so it is written XVI. A is $14$, B writes a symbol four times, C has the wrong order.
+$16=10+5+1$, so it is written XVI. D is $14$, B writes a symbol four times, C has the wrong order.
 
 ::mc TH
 Which statement below is correct?

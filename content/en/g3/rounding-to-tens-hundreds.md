@@ -342,7 +342,7 @@ B. $50$.
 C. $47$.
 D. $5$.
 ::key B
-The ones digit is $7$, round up: $47\approx 50$. B rounds down by mistake, C does not round, D writes only the new tens digit.
+The ones digit is $7$, round up: $47\approx 50$. A rounds down by mistake, C does not round, D writes only the new tens digit.
 
 ::mc TH
 $365$ rounded to the nearest ten is
@@ -369,7 +369,7 @@ B. $120$.
 C. $111$.
 D. $100$.
 ::key A
-$48\approx 50$ and $63\approx 60$, so $50+60=110$. A rounds $48$ down to $40$, B rounds $63$ up to $70$, C is the exact total.
+$48\approx 50$ and $63\approx 60$, so $50+60=110$. D rounds $48$ down to $40$, B rounds $63$ up to $70$, C is the exact total.
 
 ::tf NB NB TH TH
 Look at these roundings.

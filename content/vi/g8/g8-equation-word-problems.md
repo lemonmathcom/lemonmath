@@ -361,7 +361,7 @@ B. $20$.
 C. $17$.
 D. $34$.
 ::key A
-Gọi số bé $x$: $x+(x+6)=40$ nên $x=17$ và số lớn là $23$. A là số bé, B là một nửa tổng, D là $40-6$.
+Gọi số bé $x$: $x+(x+6)=40$ nên $x=17$ và số lớn là $23$. C là số bé, B là một nửa tổng, D là $40-6$.
 
 ::mc VD
 Hình chữ nhật có chu vi $50$ m, chiều dài hơn chiều rộng $5$ m. Chiều rộng là
@@ -370,7 +370,7 @@ B. $10$ m.
 C. $20$ m.
 D. $12{,}5$ m.
 ::key B
-$2(x+x+5)=50$ nên $x=10$. B là chiều dài, C và D nhầm với chu vi chia $2$ hoặc chia $4$.
+$2(x+x+5)=50$ nên $x=10$. A là chiều dài, C và D nhầm với chu vi chia $2$ hoặc chia $4$.
 
 ::mc VD
 Giá một chiếc áo sau khi giảm $20\%$ là $360\,000$ đồng. Giá ban đầu là

@@ -519,7 +519,7 @@ B. $70^\circ$.
 C. $20^\circ$.
 D. $290^\circ$.
 ::key B
-$\angle BOD$ and $\angle AOC$ are vertically opposite, so they are equal. B is the adjacent supplementary angle, C is $90^\circ-70^\circ$, D is $360^\circ-70^\circ$.
+$\angle BOD$ and $\angle AOC$ are vertically opposite, so they are equal. A is the adjacent supplementary angle, C is $90^\circ-70^\circ$, D is $360^\circ-70^\circ$.
 
 ::mc TH
 The ray $Oz$ bisects $\angle xOy=84^\circ$. Then $\angle xOz$ equals
@@ -537,7 +537,7 @@ B. $45^\circ$.
 C. $120^\circ$.
 D. $135^\circ$.
 ::key D
-Let the smaller angle be $y$; then $y+3y=180^\circ$, so $y=45^\circ$ and the larger angle is $135^\circ$. D is the smaller angle.
+Let the smaller angle be $y$; then $y+3y=180^\circ$, so $y=45^\circ$ and the larger angle is $135^\circ$. B is the smaller angle.
 
 ::tf NB TH TH TH
 The lines $xx'$ and $yy'$ meet at $O$ and $\angle xOy=55^\circ$. Decide whether each statement is true or false.

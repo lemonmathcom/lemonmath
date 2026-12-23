@@ -482,7 +482,7 @@ B. $BC$ và $DA$.
 C. $AB$ và $CD$.
 D. $AB$ và $BC$.
 ::key A
-Đường chéo nối hai đỉnh đối nhau, là $AC$ và $BD$. A và B là các cặp cạnh đối, D là hai cạnh kề.
+Đường chéo nối hai đỉnh đối nhau, là $AC$ và $BD$. B và C là các cặp cạnh đối, D là hai cạnh kề.
 
 ::tf TH TH NB NB
 Tứ giác $ABCD$ có $\widehat{A}=90^\circ$, $\widehat{B}=100^\circ$, $\widehat{C}=70^\circ$.

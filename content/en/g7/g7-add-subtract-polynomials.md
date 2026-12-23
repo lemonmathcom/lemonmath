@@ -472,7 +472,7 @@ B. $x^2-6$.
 C. $x^2+x-6$.
 D. $x^2-5x-6$.
 ::key A
-$x^2-3x+2x-6=x^2-x-6$. A leaves out the cross products, C has the wrong sign for the $x$ term and D adds $-3x-2x$ by mistake.
+$x^2-3x+2x-6=x^2-x-6$. B leaves out the cross products, C has the wrong sign for the $x$ term and D adds $-3x-2x$ by mistake.
 
 ::mc VD
 The polynomial $M$ that satisfies $M+(x^2-3x)=2x^2+x-4$ is
@@ -481,7 +481,7 @@ B. $x^2+4x-4$.
 C. $3x^2-2x-4$.
 D. $x^2+4x+4$.
 ::key B
-$M=(2x^2+x-4)-(x^2-3x)=x^2+4x-4$. B forgets to change the sign of $-3x$, C adds instead of subtracting and D has the wrong sign for the constant term.
+$M=(2x^2+x-4)-(x^2-3x)=x^2+4x-4$. A forgets to change the sign of $-3x$, C adds instead of subtracting and D has the wrong sign for the constant term.
 
 ::tf TH TH TH VD
 Let $A=x^2+2x-3$ and $B=x^2-x-2$. Decide whether each statement is true or false.

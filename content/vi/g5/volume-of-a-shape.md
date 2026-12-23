@@ -451,7 +451,7 @@ B. $5000\ \text{cm}^3$.
 C. $500\ \text{cm}^3$.
 D. $50\,000\ \text{cm}^3$.
 ::key B
-$5\ \text{dm}^3=5\times1000=5000\ \text{cm}^3$. Phương án A coi $1\ \text{dm}^3=10\ \text{cm}^3$; B coi $1\ \text{dm}^3=100\ \text{cm}^3$; D coi $1\ \text{dm}^3=10\,000\ \text{cm}^3$.
+$5\ \text{dm}^3=5\times1000=5000\ \text{cm}^3$. Phương án A coi $1\ \text{dm}^3=10\ \text{cm}^3$; C coi $1\ \text{dm}^3=100\ \text{cm}^3$; D coi $1\ \text{dm}^3=10\,000\ \text{cm}^3$.
 
 ::mc NB
 Số đo $7\,000\,000\ \text{cm}^3$ đổi ra mét khối là

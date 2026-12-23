@@ -359,7 +359,7 @@ B. XIIII.
 C. VXI.
 D. XIV.
 ::key A
-$16=10+5+1$ nên viết là XVI. A là $14$, B viết một kí hiệu bốn lần, C đặt sai thứ tự.
+$16=10+5+1$ nên viết là XVI. D là $14$, B viết một kí hiệu bốn lần, C đặt sai thứ tự.
 
 ::mc TH
 Câu nào dưới đây đúng?

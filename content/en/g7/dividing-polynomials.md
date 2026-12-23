@@ -497,7 +497,7 @@ B. $5$.
 C. $1$.
 D. $2$.
 ::key A
-$x^2+3x+5=(x+1)(x+2)+3$. A is the constant term of the quotient, B is the constant term of the dividend and C is the constant term of the divisor.
+$x^2+3x+5=(x+1)(x+2)+3$. D is the constant term of the quotient, B is the constant term of the dividend and C is the constant term of the divisor.
 
 ::tf VD VD TH TH
 Let $A=x^3+3x^2+3x+1$ and $B=x+1$. Decide whether each statement is true or false.

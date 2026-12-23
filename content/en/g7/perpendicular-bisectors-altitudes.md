@@ -390,7 +390,7 @@ B. $2.5$ cm.
 C. $3$ cm.
 D. $10$ cm.
 ::key A
-$O$ is equidistant from the three vertices, so $OB=OA=5$ cm. A doubles and B halves $OA$ for no reason.
+$O$ is equidistant from the three vertices, so $OB=OA=5$ cm. D doubles and B halves $OA$ for no reason.
 
 ::mc TH
 The orthocentre of triangle $ABC$, right-angled at $A$, is
@@ -399,7 +399,7 @@ B. the point $A$.
 C. the point $B$.
 D. a point on $AB$ equidistant from $B$ and $C$.
 ::key B
-The altitudes from $B$ and $C$ are $BA$ and $CA$, which meet at $A$. B confuses it with the circumcentre of a right-angled triangle.
+The altitudes from $B$ and $C$ are $BA$ and $CA$, which meet at $A$. A confuses it with the circumcentre of a right-angled triangle.
 
 ::mc NB
 The point equidistant from the three vertices of a triangle is the intersection of
@@ -417,7 +417,7 @@ B. The line through $A$ parallel to $BC$.
 C. The line $AB$.
 D. The line $AM$.
 ::key D
-$A$ and $M$ are both equidistant from $B$ and $C$, so $AM$ is the perpendicular bisector of $BC$. D is perpendicular to $AM$, not to $BC$.
+$A$ and $M$ are both equidistant from $B$ and $C$, so $AM$ is the perpendicular bisector of $BC$. B is perpendicular to $AM$, not to $BC$.
 
 ::tf NB TH VD VD
 In acute triangle $ABC$, the altitudes $BD$ and $CE$ meet at $H$. Decide whether each statement is true or false.

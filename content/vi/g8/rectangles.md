@@ -464,7 +464,7 @@ B. $14$ cm.
 C. $12$ cm.
 D. $100$ cm.
 ::key A
-$d=\sqrt{6^2+8^2}=\sqrt{100}=10$ cm. A cộng hai cạnh, C lấy sai, D quên lấy căn bậc hai.
+$d=\sqrt{6^2+8^2}=\sqrt{100}=10$ cm. B cộng hai cạnh, C lấy sai, D quên lấy căn bậc hai.
 
 ::mc TH
 Tứ giác nào sau đây chắc chắn là hình chữ nhật?

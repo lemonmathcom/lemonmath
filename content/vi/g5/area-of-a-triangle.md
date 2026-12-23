@@ -516,7 +516,7 @@ B. tam giác tù.
 C. tam giác vuông.
 D. tam giác có ba góc bằng nhau.
 ::key B
-Có góc $110^\circ>90^\circ$ nên là tam giác tù. Phương án A cần ba góc nhọn; B cần một góc $90^\circ$; D sai vì ba góc khác nhau.
+Có góc $110^\circ>90^\circ$ nên là tam giác tù. Phương án A cần ba góc nhọn; C cần một góc $90^\circ$; D sai vì ba góc khác nhau.
 
 ::mc TH
 Diện tích hình tam giác có đáy $14$ cm và chiều cao $6$ cm là
@@ -525,7 +525,7 @@ B. $20\ \text{cm}^2$.
 C. $42\ \text{cm}^2$.
 D. $168\ \text{cm}^2$.
 ::key C
-$14\times6:2=42\ \text{cm}^2$. Phương án A quên chia $2$; C cộng thay vì nhân; D nhân thêm $2$.
+$14\times6:2=42\ \text{cm}^2$. Phương án A quên chia $2$; B cộng thay vì nhân; D nhân thêm $2$.
 
 ::mc TH
 Diện tích hình thang có hai đáy $8$ cm và $12$ cm, chiều cao $5$ cm là
@@ -534,7 +534,7 @@ B. $100\ \text{cm}^2$.
 C. $38\ \text{cm}^2$.
 D. $50\ \text{cm}^2$.
 ::key D
-$(8+12)\times5:2=50\ \text{cm}^2$. Phương án B quên chia $2$; C tính sai thứ tự phép tính; D chia $2$ hai lần.
+$(8+12)\times5:2=50\ \text{cm}^2$. Phương án B quên chia $2$; C tính sai thứ tự phép tính; A chia $2$ hai lần.
 
 ::mc VD
 Mảnh vườn hình tam giác có đáy $18$ m, chiều cao $12$ m. Dành $\dfrac{1}{3}$ diện tích để trồng rau thì diện tích trồng rau là

@@ -540,7 +540,7 @@ B. $110^\circ$.
 C. $70^\circ$.
 D. $130^\circ$.
 ::key C
-$\angle C=180^\circ-(50^\circ+60^\circ)=70^\circ$. C is $180^\circ-70^\circ$, D is $180^\circ-50^\circ$.
+$\angle C=180^\circ-(50^\circ+60^\circ)=70^\circ$. B is $180^\circ-70^\circ$, D is $180^\circ-50^\circ$.
 
 ::mc TH
 Triangle $ABC$ is right-angled at $A$ and $\angle B=28^\circ$. Then $\angle C$ equals
@@ -558,7 +558,7 @@ B. $115^\circ$.
 C. $75^\circ$.
 D. $140^\circ$.
 ::key A
-The exterior angle at $A$ equals $\angle B+\angle C=105^\circ$. A is the interior angle $\angle A$.
+The exterior angle at $A$ equals $\angle B+\angle C=105^\circ$. C is the interior angle $\angle A$.
 
 ::tf VD TH TH VD
 Triangle $ABC$ has $\angle A=40^\circ$ and $\angle B=\angle C$. Decide whether each statement is true or false.
