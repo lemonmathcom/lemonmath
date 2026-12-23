@@ -8,8 +8,9 @@ const ROOT = 'vi/on-hk1/tphcm-2026/de-that';
 const EXAM = 'Kiểm tra định kỳ cuối học kỳ I năm học 2026–2027';
 const ISSUER = 'Sở Giáo dục và Đào tạo TP.HCM';
 const DATE = '22/12/2026';
-// Giờ kết thúc buổi kiểm tra của từng lớp. Sở chưa công bố giờ cụ thể: điền khi có thông báo, trước đó trang không được dựng.
-const END = {5: null, 9: null, 12: null};
+// Mốc "sau giờ thi" của từng lớp. Sở không công bố giờ kết thúc từng buổi; đề và đáp án đã được công bố công khai
+// trên VnExpress lúc 11:09 ngày 22/12/2026, nên lấy mốc đó (lớp 5 chưa có đề đã kiểm).
+const END = {5: null, 9: '2026-12-22T11:09:00+07:00', 12: '2026-12-22T11:09:00+07:00'};
 const esc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const valid = s => typeof s === 'string' && s.trim() && !/TODO|TBD|\?\?\?|^\s*…\s*$|ĐIỀN/i.test(s);
 function check(ok, msg) { if (!ok) throw Error('[đề thật TP.HCM] ' + msg); }
@@ -30,12 +31,18 @@ function validate(p, now = Date.now()) {
   }
 }
 
+function keyTable(k) {
+  check(Array.isArray(k.head) && k.rows.every(r => r.length === k.head.length && r.every(valid)), 'bảng đáp án các mã đề chưa đủ');
+  return `<details><summary>Đáp án bốn mã đề</summary><p>${esc(k.note)}</p><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><tr>${k.head.map(h => `<th style="border:1px solid #bfd8cd;padding:.3rem">${esc(h)}</th>`).join('')}</tr>${k.rows.map(r => `<tr>${r.map(c => `<td style="border:1px solid #bfd8cd;padding:.3rem;text-align:center">${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div></details>`;
+}
+
 function gradePage(p) {
   const g = p.grade, q = p.questions;
   const title = `${EXAM} – Môn Toán lớp ${g} – ${ISSUER} – ${DATE}${p.code ? ' · Mã ' + p.code : ''}`;
   const body = `<p>${g === 5 ? 35 : 90} phút${p.code ? ' · Mã đề ' + esc(p.code) : ''}</p>
 <p class="note">Đề được gõ lại từ bản công bố (nguồn bên dưới). Lời giải tham khảo của Lemonmath, đã giải hai lần độc lập và kiểm bằng máy. Đây không phải đáp án chính thức của Sở.</p>
 <details><summary>Tra nhanh đáp án</summary><nav>${q.map((r, i) => `<a href="#c${i + 1}">${esc(r.label)} · ${esc(r.answer)}</a>`).join('')}</nav></details>
+${p.keys ? keyTable(p.keys) : ''}
 ${q.map((r, i) => `<article id="c${i + 1}"><h2>${esc(r.label)}${r.points ? ' <small>(' + esc(r.points) + ' điểm)</small>' : ''}</h2><div class="q">${esc(r.question)}</div>
 <details><summary>Xem đáp án và hướng dẫn giải</summary><strong>${esc(r.answer)}</strong><div class="q">${esc(r.solution)}</div></details></article>`).join('\n')}
 <footer><p>Nguồn đề: ${p.links.map((l, i) => `<a href="${esc(l)}" rel="nofollow noopener">nguồn ${i + 1}</a>`).join(' · ')}</p>
