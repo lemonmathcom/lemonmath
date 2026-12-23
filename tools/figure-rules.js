@@ -10,10 +10,16 @@
  *      (tai-lieu.lemonmath.com, lemonmath.com/d/…) hỏi qua mạng một lần mỗi lượt dựng (checkImages, bất đồng bộ).
  *      Chỉ 404/410 hoặc trả về thứ không phải ảnh mới coi là mất; mất mạng thì giữ câu và cảnh báo, để một lần
  *      mạng chập chờn không xoá hàng trăm câu. LM_FIGURE_CHECK=0 thì bỏ bước hỏi qua mạng.
+ *      Nhớ hình đã kiểm (23/12/2026, chủ dự án đồng ý): trước đây mỗi lượt dựng hỏi lại hơn 1.000 hình, 100 lượt một
+ *      ngày thành hơn 100.000 yêu cầu "từ Mỹ" trong Cloudflare. Nay mỗi bản web đăng kèm danh sách hình còn tốt
+ *      (CHECKED_FILE), lượt dựng sau, ở máy nào cũng vậy, tải danh sách đó và chỉ hỏi hình mới hoặc hình đã 3–6 ngày
+ *      chưa kiểm. Hình mất không bao giờ được nhớ. Không tải được danh sách thì kiểm hết như cũ.
+ *      LM_FIGURE_CHECK=full: kiểm lại mọi hình ngay.
  * Câu trong bài học vẫn ở nguyên trong bài (hình của bài nằm ngay phía trên), chỉ không được đưa đi chỗ khác.
  */
 const fs = require('fs');
 const path = require('path');
+const { createHash } = require('crypto');
 
 const ROOT = path.join(__dirname, '..');
 
@@ -126,18 +132,57 @@ async function probe(url, timeoutMs) {
   return last;
 }
 
-/* Ask the network about every remote image once (cached for the rest of the build). */
+/*
+ * Images found good by an earlier build: { v: 1, ok: { <first 16 hex digits of sha256(url)>: <day checked> } }, a file
+ * at the root of the published site. A day is a whole number of days since 1970 (UTC).
+ */
+const CHECKED_FILE = 'hinh-da-kiem.json';
+const today = () => Math.floor(Date.now() / 86400000);
+const imageKey = (url) => createHash('sha256').update(url).digest('hex').slice(0, 16);
+// 3 to 6 days, fixed per image, so that the images are not all due on the same day
+const keepDays = (key) => 3 + parseInt(key.slice(0, 2), 16) % 4;
+const isFresh = (key, day, now) => Number.isInteger(day) && day <= now && now - day < keepDays(key);
+const checkedOn = new Map();                                           // url -> day, only for images that are 'ok'
+
+async function rememberedImages(timeoutMs) {
+  try {
+    const response = await fetch(SITE + '/' + CHECKED_FILE, { headers: { 'User-Agent': 'lemonmath-build' },
+      signal: AbortSignal.timeout(timeoutMs) });
+    if (!response.ok) { await response.body?.cancel(); return {}; }
+    const list = await response.json();
+    return list && list.v === 1 && list.ok && typeof list.ok === 'object' ? list.ok : {};
+  } catch { return {}; }                                               // no list: every image is checked, as before
+}
+
+/* The list to publish with this build: the images it uses that are good, with the day each was last checked. */
+function checkedImagesFile() {
+  const rows = [...checkedOn].map(([url, day]) => [imageKey(url), day]).sort((a, b) => (a[0] < b[0] ? -1 : 1));
+  return JSON.stringify({ v: 1, ok: Object.fromEntries(rows) });
+}
+
+/* Ask the network about the remote images that no recent build has checked (each at most once per build). */
 async function checkImages(sources, { concurrency = 16, timeoutMs = 15000 } = {}) {
-  const urls = [...new Set([...sources].filter((src) => localImage(src) === 'remote').map(remoteUrl))].filter((url) => !remote.has(url));
-  if (process.env.LM_FIGURE_CHECK === '0') { urls.forEach((url) => remote.set(url, 'unknown')); return { checked: 0, skipped: urls.length }; }
+  const all = [...new Set([...sources].filter((src) => localImage(src) === 'remote').map(remoteUrl))].filter((url) => !remote.has(url));
+  if (process.env.LM_FIGURE_CHECK === '0') { all.forEach((url) => remote.set(url, 'unknown')); return { checked: 0, remembered: 0, skipped: all.length }; }
+  const known = all.length && process.env.LM_FIGURE_CHECK !== 'full' ? await rememberedImages(timeoutMs) : {};
+  const now = today();
+  const urls = all.filter((url) => {
+    const key = imageKey(url), day = Object.hasOwn(known, key) ? known[key] : null;
+    if (!isFresh(key, day, now)) return true;
+    remote.set(url, 'ok');
+    checkedOn.set(url, day);
+    return false;
+  });
   let next = 0;
   await Promise.all(Array.from({ length: Math.min(concurrency, urls.length) }, async () => {
     while (next < urls.length) {
       const url = urls[next++];
-      remote.set(url, await probe(url, timeoutMs));
+      const status = await probe(url, timeoutMs);
+      remote.set(url, status);
+      if (status === 'ok') checkedOn.set(url, now);
     }
   }));
-  return { checked: urls.length, skipped: 0 };
+  return { checked: urls.length, remembered: all.length - urls.length, skipped: 0 };
 }
 
 /* 'ok' | 'missing' | 'unknown' for one image address (after checkImages for remote ones) */
@@ -172,4 +217,5 @@ function uncheckedImages(questions) {
   return out;
 }
 
-module.exports = { missingFigure, figureProblem, imageSources, imageStatus, checkImages, uncheckedImages, plainText };
+module.exports = { missingFigure, figureProblem, imageSources, imageStatus, checkImages, uncheckedImages, plainText,
+  CHECKED_FILE, checkedImagesFile, imageKey, keepDays };
