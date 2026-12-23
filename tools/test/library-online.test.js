@@ -42,6 +42,11 @@ test('online library papers mark each question type and its solution for formula
       assert.ok(solutions.includes(`<section data-question-type="${type}"><h4>Câu ${localNumber}.</h4>`),
         `${slug} solution ${number} should use the matching number within ${type}`);
     }
+    assert.equal((questions.match(/class="lm-doc-part"/g) || []).length, new Set(sheet.questions.map(({ type }) => type)).size);
+    // parts are numbered in order among the parts the paper has (a paper of written questions only: PHẦN I. Tự luận)
+    const present = ['mc', 'tf', 'sa', 'tl'].filter((type) => sheet.questions.some((question) => question.type === type));
+    if (present.includes('tl')) assert.ok(questions.includes(`PHẦN ${['I', 'II', 'III', 'IV'][present.indexOf('tl')]}. Tự luận`));
+    else assert.ok(!questions.includes('Tự luận'));
   }
 });
 

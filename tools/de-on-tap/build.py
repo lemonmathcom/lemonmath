@@ -93,7 +93,10 @@ def main():
             s = sheet(mod, no, taken, used)
             taken.add(s['ma'])
             new.append(s)
-    out = keep + new
+    # a paper written again takes its old place in the file; new ones go at the end
+    fresh = {r['slug']: r for r in new}
+    out = [fresh.pop(r['slug'], r) if r not in keep else r for r in rows]
+    out = [r for r in out if r in keep or r in new] + list(fresh.values())
     if '--ghi' in sys.argv:
         with open(path, 'w') as f:
             f.write(json.dumps(out, ensure_ascii=False, indent=2) + '\n')

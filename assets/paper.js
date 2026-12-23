@@ -92,6 +92,16 @@
     group.style.zoom = low || 1 / 4096;
   }
 
+  // A displayed formula wider than its box (a long chain of equalities in a table cell of the mark scheme) is
+  // drawn smaller to fit, rather than running into the next column or off the page.
+  function fitWideMath(root) {
+    Array.prototype.slice.call(root.querySelectorAll('.katex-display > .katex')).forEach(function (k) {
+      var room = k.parentElement.clientWidth, wide = k.scrollWidth;
+      // a smaller font, not zoom: KaTeX measures in em, and the PDF copy (html2canvas) keeps the spacing right
+      if (room && wide > room + 1) k.style.fontSize = (parseFloat(getComputedStyle(k).fontSize) * Math.max(.5, .98 * room / wide)).toFixed(2) + 'px';
+    });
+  }
+
   /* docs -> pages, laid out off screen at full size */
   // Four answer options on one line when they fit, else two per line, else one per line: measured on the
   // page itself (fonts, formulas and pictures drawn), so the guess made at build time (c4/c2/c1) is corrected.
@@ -232,6 +242,7 @@
         markMissing(image);
       });
       fitOptions(stage);
+      fitWideMath(stage);
       col.remove();
       var all = [];
       docs.forEach(function (doc, di) {

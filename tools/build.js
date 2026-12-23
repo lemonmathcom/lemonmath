@@ -961,7 +961,9 @@ function paperDownloadFooter(lang, d, sheet, title) {
     const sub = lang === 'vi' ? `Môn Toán, lớp ${grade}${sheet.phut ? ` · Thời gian làm bài: ${sheet.phut} phút` : ''}`
       : `Mathematics, Grade ${grade}${sheet.phut ? ` · Time allowed: ${sheet.phut} minutes` : ''}`;
     const scale = lang === 'vi' && /Thang điểm: (.+)$/.exec(sheet.nguon || '');
-    own = ` data-heading="${esc(heading)}" data-sub="${esc(sub)}"${scale ? ` data-scale="${esc(scale[1])}"` : ''}`;
+    // written questions only (the grade 10 entrance papers): the downloaded key is a mark scheme table (paper-download.js)
+    const marks = sheet.questions.length && sheet.questions.every((q) => q.type === 'tl') ? ' data-key-table' : '';
+    own = ` data-heading="${esc(heading)}" data-sub="${esc(sub)}"${scale ? ` data-scale="${esc(scale[1])}"` : ''}${marks}`;
   }
   return `<section class="paper-dl no-print" id="tai-de" aria-labelledby="tai-de-h" data-title="${esc(title)}" data-file="${esc(sheet.slug)}"${sheet.phut ? ` data-minutes="${esc(sheet.phut)}"` : ''}${own}>
     <h2 id="tai-de-h">${esc(T.h)}</h2>

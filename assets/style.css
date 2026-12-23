@@ -915,6 +915,20 @@ body.menu-open .install-bar { display: none; }
 .lp-page .tq-head h2 { color: #1f1f24; line-height: 1.4; }
 .lp-page .tq-opts { align-items: baseline; } .lp-page .tq-opts.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lp-page .tq-opts.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .lp-page table:not(.tq-tf) { border-collapse: collapse; margin: 4px 0; display: table; width: auto; } .lp-page table:not(.tq-tf) th, .lp-page table:not(.tq-tf) td { border: 1px solid #888; padding: 2px 8px; text-align: center; }
+/* Answer key as a mark scheme table (assets/paper-download.js, entrance papers): Câu · Ý · Đáp án · Điểm, one table per part,
+   solid rules between questions, dashed between parts, no rules between the lines of one part */
+.lp-page table.lm-key-table:not(.tq-tf) { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 0; }
+.lp-page table.lm-key-table col.kt-c1 { width: 14%; } .lp-page table.lm-key-table col.kt-c2 { width: 7%; }
+.lp-page table.lm-key-table col.kt-c3 { width: 68%; } .lp-page table.lm-key-table col.kt-c4 { width: 11%; }
+.lp-page table.lm-key-table:not(.tq-tf) td { border: 0; border-left: 1px solid #555; border-right: 1px solid #555; padding: .5mm 2mm; text-align: left; vertical-align: top; }
+.lp-page table.lm-key-table:not(.tq-tf) td.kt-q, .lp-page table.lm-key-table:not(.tq-tf) td.kt-y, .lp-page table.lm-key-table:not(.tq-tf) td.kt-p { text-align: center; }
+.lp-page table.lm-key-table:not(.tq-tf) td.kt-q { padding-top: 1.2mm; line-height: 1.35; }
+.lp-page table.kt-head:not(.tq-tf) td { border: 1px solid #555; text-align: center; padding: 1mm 2mm; }
+.lp-page table.kt-endy:not(.tq-tf) tr:last-child td.kt-a, .lp-page table.kt-endy:not(.tq-tf) tr:last-child td.kt-p,
+.lp-page table.kt-endy:not(.tq-tf) td.kt-y { border-bottom: 1px dashed #888; }
+.lp-page table.kt-endq:not(.tq-tf) tr:last-child td, .lp-page table.kt-endq:not(.tq-tf) td.kt-q, .lp-page table.kt-endq:not(.tq-tf) td.kt-y { border-bottom: 1px solid #555; }
+.lp-page table.lm-key-table td.kt-a p { margin: .3mm 0; }
+.lp-page table.lm-key-table td.kt-a table:not(.tq-tf) { margin: 1mm auto; }
 .lp-page img, .lp-page svg:not(.katex *) { max-width: 100%; height: auto; }   /* KaTeX's svg (roots, arrows) keeps KaTeX's height */
 /* a picture that could not be loaded (assets/paper.js loadPictures): marked on the page; PDF, Word and printing wait */
 .lp-page img.lp-miss { display: inline-block; min-width: 40mm; min-height: 18mm; outline: 2px dashed #c62828; outline-offset: 2px; background: #fdecea; color: #c62828; font: 700 10pt/1.3 system-ui, sans-serif; }
