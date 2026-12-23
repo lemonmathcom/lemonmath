@@ -18,7 +18,7 @@
     mc: 'Chọn một đáp án', tf: 'Chọn đúng hoặc sai cho từng ý', sa: 'Nhập đáp số', T: 'Đúng', F: 'Sai',
     verify: 'Kiểm tra', next: 'Câu tiếp theo', done: 'Xem kết quả', incomplete: 'Hãy hoàn thành câu trả lời trước.',
     decimal: 'Hãy nhập một số, ví dụ −2,5.', skip: 'Xem lời giải', skipNote: 'Xem lời giải sẽ kết thúc câu này và ghi là bỏ qua.', keep: 'Làm tiếp', reveal: 'Bỏ qua và xem', passed: 'Đã bỏ qua', reviewOnly: 'Chỉ xem câu sai hoặc bỏ qua', skipped: 'Đã bỏ qua. Bạn có thể thử lại ở lượt sau.', right: 'Đúng rồi!', wrong: 'Mình cùng xem lại nhé.',
-    solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý có sẵn', ai: 'Gợi ý từ AI',
+    solution: 'Lời giải', answer: 'Đáp án', yours: 'Bạn trả lời', source: 'Nguồn', hint: 'Gợi ý một bước', hintTitle: 'Gợi ý có sẵn', hintStep: (n) => 'Gợi ý ' + n, ai: 'Gợi ý từ AI',
     nextHint: 'Thêm một bước', feedback: 'Hiểu chỗ sai', aiFeedback: 'Nhận xét từ AI',
     hintLoading: 'Đang chuẩn bị…', feedbackFallback: 'Đặt bài làm cạnh lời giải. Hai cách bắt đầu khác nhau từ dòng nào? Thử kiểm tra dòng đó với dữ kiện trong đề.',
     sharing: 'Khi bạn dùng trợ giúp AI, OpenAI nhận đề bài, câu trả lời và kết quả gần đây.',
@@ -49,7 +49,7 @@
     mc: 'Choose one answer', tf: 'Mark each statement true or false', sa: 'Enter your answer', T: 'True', F: 'False',
     verify: 'Check answer', next: 'Next question', done: 'See results', incomplete: 'Complete your answer first.',
     decimal: 'Enter a number, for example −2.5.', skip: 'View solution', skipNote: 'Viewing the solution ends this question and marks it as skipped.', keep: 'Keep trying', reveal: 'Skip and view', passed: 'Skipped', reviewOnly: 'Only show incorrect or skipped questions', skipped: 'Skipped. You can try this skill again next round.', right: 'That’s right!', wrong: 'Let’s look at this one together.',
-    solution: 'Solution', answer: 'Answer', yours: 'Your answer', source: 'Source', hint: 'Get a hint', hintTitle: 'Practice hint', ai: 'AI hint',
+    solution: 'Solution', answer: 'Answer', yours: 'Your answer', source: 'Source', hint: 'Get a hint', hintTitle: 'Practice hint', hintStep: (n) => 'Hint ' + n, ai: 'AI hint',
     nextHint: 'One more step', feedback: 'Understand my mistake', aiFeedback: 'AI feedback',
     hintLoading: 'Preparing help…', feedbackFallback: 'Put your work next to the solution. Where do the methods first differ? Check that line against the question.',
     sharing: 'When you ask for AI help, OpenAI receives the question, your answer and recent results.',
@@ -68,6 +68,7 @@
     again: 'Practise again', reviewTopic: 'Review this topic', history: 'Review your answers'
   };
 
+  const hintSteps = window.LMHintSteps?.hintSteps || (() => []);
   const { topicsFor, choose, record, adapt, startingLevel, reviewFocus, gradeAnswer } = window.LMInsight;
   const goals = ['review', 'steady', 'stretch'];
   const lengths = [3, 5, 8];
@@ -79,6 +80,8 @@
   const storageKey = 'lm:insight:v1:' + (vi ? 'vi' : 'en');
   let profile = readProfile(), topicState, topicLoad = 0, session, current;
   let abortHint;
+  // Grades 1–5 practise without AI help (23/12/2026); the hints come from the worked solution or are the general ones.
+  const aiFor = (settings) => !!api && Number(settings.grade.slice(1)) > 5;
 
   app.innerHTML = [
     '<div class="in-layout"><div class="in-stage">',
@@ -312,7 +315,7 @@
     const item = (await getJSON(file)).items[ref.at];
     if (!item?.e || !item.q) throw new Error('Question unavailable');
     const source = ref.file === 'base' || item.m ? '' : round.sources[item.s];
-    return { item, ref, source, graded: false, usedHint: false, hints: [] };
+    return { item, ref, source, steps: hintSteps(item), graded: false, usedHint: false, hints: [] };
   }
 
   function showQuestion(question) {
@@ -336,7 +339,7 @@
     $('hint').textContent = copy.hint;
     if (api) $('ai-feedback').disabled = false;
     response.hidden = answers.disabled = $('check').hidden = $('hint').disabled = $('skip').hidden = false;
-    if (api) $('sharing').hidden = false;
+    if (api) $('sharing').hidden = !aiFor(session.settings) || current.steps.length > 0;
     render($('question'), item.q);
     const heading = '<legend>' + copy[item.y] + '</legend>';
     if (item.y === 'sa') {
@@ -424,6 +427,24 @@
     if (button.disabled || question.graded !== feedback) return;
     const box = feedback ? $('feedback-hint') : hintBox;
     const step = question.hints.length + 1;
+    const addHint = (heading, fill, total) => {
+      const title = document.createElement('strong'), message = document.createElement('div');
+      title.textContent = heading;
+      fill(message);
+      box.hidden = false;
+      box.append(title, message);
+      box.scrollIntoView({ block: 'nearest' });
+      if (feedback) return;
+      question.usedHint = true;
+      question.hints.push(message.textContent);
+      button.textContent = copy.nextHint;
+      button.disabled = button.hidden = step >= total;
+    };
+    // Steps from the worked solution come first: they fit this question and nothing leaves the device.
+    if (!feedback && question.steps.length) {
+      addHint(copy.hintStep(step), (message) => render(message, question.steps[step - 1]), question.steps.length);
+      return;
+    }
     const previousHint = question.hints[0] || '';
     const skill = profile.grades?.[session.settings.grade]?.[ref.skill];
     const controller = new AbortController();
@@ -436,7 +457,7 @@
     box.append(loading);
     box.scrollIntoView({ block: 'nearest' });
     try {
-      if (api) {
+      if (aiFor(session.settings)) {
         const result = await fetch(api + '/v1/insight/hint', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -456,17 +477,9 @@
     loading.remove();
     if (current !== question || question.graded !== feedback || controller.signal.aborted) return;
     if (guess === previousHint) guess = '';
-    const title = document.createElement('strong');
-    title.textContent = guess ? (feedback ? copy.aiFeedback : copy.ai) : copy.hintTitle;
-    const message = document.createElement('p');
-    message.textContent = guess || (feedback ? copy.feedbackFallback : (step === 1 ? copy.fallback : copy.second)[item.y]);
-    box.append(title, message);
-    if (!feedback) {
-      question.usedHint = true;
-      question.hints.push(message.textContent);
-      button.textContent = copy.nextHint;
-      button.disabled = button.hidden = step >= 2;
-    }
+    addHint(guess ? (feedback ? copy.aiFeedback : copy.ai) : copy.hintTitle, (message) => {
+      message.textContent = guess || (feedback ? copy.feedbackFallback : (step === 1 ? copy.fallback : copy.second)[item.y]);
+    }, 2);
   }
 
   async function begin() {
@@ -582,7 +595,7 @@
     showProgress(grade.value);
     $('meter').value = session.results.length;
     response.hidden = answers.disabled = true;
-    if (api) $('sharing').hidden = $('ai-feedback').hidden = correct || !answer;
+    if (api) $('sharing').hidden = $('ai-feedback').hidden = correct || !answer || !aiFor(session.settings);
     $('outcome').classList.toggle('is-right', correct);
     $('feedback').hidden = false;
     $('outcome').textContent = correct ? copy.right : answer ? copy.wrong : copy.skipped;

@@ -2482,7 +2482,7 @@ function insightPage(lang) {
   </article>`;
   put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: copy.name + ' | ' + site.name,
     description: copy.desc, body, wide: true, math: true, styles: ['assets/insight.css'],
-    scripts: ['assets/katex/katex.min.js', 'assets/short-answer.js', 'assets/insight-core.js', 'assets/insight.js'] }), null);
+    scripts: ['assets/katex/katex.min.js', 'assets/short-answer.js', 'assets/tools/hint-steps.js', 'assets/insight-core.js', 'assets/insight.js'] }), null);
 }
 
 /* Lemon Arena: quick maths games, today's challenge, rooms with friends (assets/arena.js). Rooms use the live-class

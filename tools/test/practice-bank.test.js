@@ -70,3 +70,33 @@ test('cuts a worked solution into hints that stop before the answer', () => {
   assert.deepEqual(hintSteps({ y: 'mc', k: 'A', o: ['x'], e: '<p>Vậy chọn A.</p>' }), []);
   assert.deepEqual(hintSteps({ y: 'mc', k: 'A', o: ['x'] }), []);
 });
+
+test('hints never show the answer, a verdict or an empty heading', () => {
+  const { hintSteps } = selectQuestions;
+  const tex = (s) => '<span class="tex">' + s + '</span>';
+  // a one-digit option counts as the answer too, also when the solution writes the unit apart
+  const share = { y: 'mc', k: 'B', o: ['4', '5', '6', '24'], q: 'Có 30 cái kẹo chia đều cho 6 bạn. Mỗi bạn được bao nhiêu cái?',
+    e: '<p>Bài giải</p><p>Mỗi bạn được số cái kẹo là: ' + tex('30:6=5') + ' (cái).</p><p>Đáp số: 5 cái kẹo.</p>' };
+  assert.deepEqual(hintSteps(share), []);
+  const least = { y: 'mc', k: 'B', o: ['3', '2', '10', '7'], q: 'Trong các số 10, 7, 3, 2, số nào bé nhất?',
+    e: '<p>So sánh từng cặp số. Số bé nhất là 2.</p>' };
+  assert.deepEqual(hintSteps(least), ['So sánh từng cặp số.']);
+  const round = { y: 'sa', k: '88000', o: [], q: 'Làm tròn ' + tex('87\\,557') + ' đến hàng nghìn.',
+    e: '<p>Chữ số hàng trăm là 5 nên làm tròn lên.</p><p>Ta được ' + tex('88\\,000') + '.</p><p>Kiểm tra lại trên tia số.</p>' };
+  assert.deepEqual(hintSteps(round), ['Chữ số hàng trăm là 5 nên làm tròn lên.']);
+  const worded = { y: 'mc', k: 'A', o: ['Tâm hình tròn', 'Trên đường kính', 'Trên bán kính', 'Trên cung'], q: 'Khoan lỗ ở đâu để biển báo cân đối?',
+    e: '<p>Biển báo có dạng đối xứng. Hãy tìm điểm cách đều mép biển. Cần khoan tại tâm của hình tròn. Lỗ ở đó giữ biển cân.</p>' };
+  assert.deepEqual(hintSteps(worded), ['Biển báo có dạng đối xứng.']);
+  // the same formula answer in another spelling: brackets, \\frac or a/b, "và" for a comma
+  const foci = { y: 'mc', k: 'B', o: ['x', tex('F_1\\left(-2\\sqrt6;0\\right),F_2\\left(2\\sqrt6;0\\right)'), 'y', 'z'], q: 'Elip có hai tiêu điểm là',
+    e: '<p>Ta có c² = a² − b². Suy ra c² = 24. Hai tiêu điểm là ' + tex('F_1(-2\\sqrt6;0)') + ' và ' + tex('F_2(2\\sqrt6;0)') + '. Đối chiếu các phương án.</p>' };
+  assert.deepEqual(hintSteps(foci), ['Ta có c² = a² − b².']);
+  const part = { y: 'mc', k: 'A', o: [tex('S=\\dfrac{7}{13}'), 'x', 'y', 'z'], q: 'Tính S.', e: '<p>Quy đồng mẫu số. Cộng các tử số. Kết quả là 7/13. Rút gọn không được nữa.</p>' };
+  assert.deepEqual(hintSteps(part), ['Quy đồng mẫu số.']);
+  const tf = { y: 'tf', k: 'TFFT', o: [], e: '<p>a) Đúng b) Sai c) Sai d) Đúng</p><p>a) <strong>Đúng.</strong> Bán kính vuông góc với tiếp tuyến.</p>' +
+    '<p>b) Tính được độ dài MA. Vậy chọn SAI.</p><p>d) Dùng định lí Pythagore.</p>' };
+  const shown = hintSteps(tf).join(' ');
+  assert.match(shown, /Bán kính vuông góc/);
+  assert.match(shown, /định lí Pythagore/);
+  assert.doesNotMatch(shown, /đúng|sai/i);
+});

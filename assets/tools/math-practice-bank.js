@@ -21,66 +21,9 @@
     return selected;
   }
 
-  /* Step-by-step hints (14/12/2026): the worked solution already in the bank, cut into steps (paragraphs, list items,
-     line breaks, then sentences) and shown one at a time while practising. The hints stop before the first step that
-     gives the answer away (the key letter or the correct option for multiple choice, the number for a short answer,
-     a verdict for true/false, which is masked inside the step), so the full solution still waits for the review. */
-  const MAX_HINTS = 3;
-  const plain = (html) => String(html).replace(/<span class="tex"[^>]*>([\s\S]*?)<\/span>/g, ' $1 ').replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
-  const squash = (s) => plain(s).replace(/[\s{}$\\]|\\,/g, '').replace(/,/g, '.').toLowerCase();
-
-  function splitSentences(inner) {
-    const keep = [];
-    const masked = inner.replace(/<span class="tex"[^>]*>[\s\S]*?<\/span>/g, (m) => '\u0000' + (keep.push(m) - 1) + '\u0001');
-    if (/</.test(masked)) return [inner];   // other markup inside: keep the paragraph whole rather than break it
-    return masked.split(/(?<=[.!?])\s+(?=[A-ZĐÀ-ỸÂÊÔƠƯĂ\u0000(“"]|[a-d]\)\s)/u)
-      .map((s) => s.replace(/\u0000(\d+)\u0001/g, (_, i) => keep[Number(i)]).trim()).filter(Boolean);
-  }
-
-  function solutionSteps(html) {
-    const steps = [];
-    const blocks = String(html || '').match(/<(p|li|h\d)\b[^>]*>[\s\S]*?<\/\1>|<(table|figure|div|svg|ol|ul)\b[\s\S]*?<\/\2>|[^<]+/g) || [];
-    for (const block of blocks) {
-      const m = /^<(p|li|h\d)\b[^>]*>([\s\S]*)<\/\1>$/.exec(block.trim());
-      if (!m) { if (block.trim()) steps.push(block.trim()); continue; }
-      for (const line of m[2].split(/<br\s*\/?>/i)) for (const s of splitSentences(line.trim())) steps.push(s);
-    }
-    return steps;
-  }
-
-  const VERDICT = /^([a-d]\)\s*)?(?:Đúng|Sai|True|False)(?![\p{L}\d])\s*(?:[:.,;–-]\s*)?(?:(?:vì|bởi vì|do|because|since)\s+)?/iu;
-  // a step that names one of the options (the key or a distractor) belongs to the answer, not to a hint
-  const NAMES_OPTION = /(?:câu|phương án|đáp án|chọn|lựa chọn|options?|answers?|choices?|choose)\s*\(?[A-D]\)?(?![\p{L}\d])|(?:^|[,;]\s)[A-D]\s+\p{Ll}/iu;
-  function revealing(item, step) {
-    const text = plain(step);
-    if (item.y === 'mc') {
-      if (NAMES_OPTION.test(text)) return true;
-      if (new RegExp('(?:^|[\\s(])' + item.k + '[.):]?\\s*(?:đúng|là đúng|is correct|is right)', 'u').test(text)) return true;
-      const option = squash(item.o[letters.indexOf(item.k)] || '');
-      return option.length >= 2 && squash(step).includes(option);
-    }
-    if (item.y === 'sa') {
-      const key = String(item.k).trim().replace(/−/g, '-');
-      const forms = [key, key.replace('.', ','), key.replace(',', '.'), key.replace(',', '{,}')];
-      return forms.some((f) => new RegExp('(?:^|[^\\d.,])' + f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\d])').test(text.replace(/\s/g, '')));
-    }
-    return false;
-  }
-
-  function hintSteps(item) {
-    if (!item || !item.e || !['mc', 'tf', 'sa'].includes(item.y)) return [];
-    let hints = [];
-    for (const step of solutionSteps(item.e)) {
-      if (revealing(item, step)) break;
-      hints.push(item.y === 'tf' ? step.replace(VERDICT, '$1') : step);
-    }
-    // the last working step before the answer usually holds the result itself: keep it for the review
-    if (item.y !== 'tf') hints.pop();
-    hints = hints.filter((h) => plain(h).replace(/^[a-d]\)\s*/, '').length >= 8);
-    if (hints.length > MAX_HINTS) hints.splice(MAX_HINTS - 1, hints.length, hints.slice(MAX_HINTS - 1).join(' '));
-    return hints;
-  }
+  // Step-by-step hints live in hint-steps.js, shared with "Bài luyện của bạn" (assets/insight.js).
+  const { hintSteps, solutionSteps } = typeof module === 'object' && module.exports ? require('./hint-steps.js')
+    : root.LMHintSteps || { hintSteps: () => [], solutionSteps: () => [] };
 
   if (typeof module === 'object' && module.exports) {
     selectQuestions.hintSteps = hintSteps;
