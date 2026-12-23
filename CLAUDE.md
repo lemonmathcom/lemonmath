@@ -289,3 +289,7 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Tách được 761 câu, bỏ 180 câu vì trang đã có. Phần lớn nằm ở data/question-bank-package.json (mã "goi-1300-cau-N"), trường `originalSource` ghi đúng tên tệp đề, phần và số câu: trước khi tách thêm đề nào thì so trường này trước.
 - Khi so đã sửa 12 đáp án sai đang đăng trong question-bank-package.json (33gbkn câu 7, 10, 11; c5t6h3 câu 12; jk25xi câu 11, 13; rgzh5f câu 14; f35h4a câu 14; qbqnqj câu 15; tosw3r câu 12; uroyto câu 12; iji6jb câu 14).
 - Bản tiếng Anh do Claude tự dịch theo câu, không cần Gemini: bảng câu ở tools/de-on-tap/en.json, dùng bằng tools/de-on-tap/dich.py. Dịch xong chạy `node tools/translate-question-bank.js --refresh --audit` (remaining phải bằng 0) và `node tools/audit-question-bank-english.js`.
+
+## Ảnh xem trước khi gửi link trang đề (23/12/2026, chủ dự án: "mình muốn trang được biết đến và sử dụng nhiều hơn")
+- Các trang đề dựng riêng ở /vi/on-hk1/ (Hà Nội, TP.HCM, đề luyện) không qua `shell()` nên trước đây không có og:image: link gửi vào nhóm Zalo, Facebook không hiện ảnh. Nay `shareTagsForLatePages` trong tools/build.js thêm ảnh và thẻ còn thiếu (tools/share/cards.js); mỗi trang một ảnh riêng ở assets/share/.
+- Thêm trang đề mới (tỉnh khác, học kì 2): thêm một dòng trong CARDS, chạy `python3 tools/share/make_cards.py`, rồi `node --test tools/test/share-cards.test.js`. Nhớ thêm trang vào sitemap (urls.push trong main() của build.js): 30 đề luyện mẫu Hà Nội từng bị sót.
