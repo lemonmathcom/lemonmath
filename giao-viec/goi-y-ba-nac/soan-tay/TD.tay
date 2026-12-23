@@ -1,0 +1,1595 @@
+#001,006,037,048
+1 Vectơ pháp tuyến đọc được ngay từ phương trình tổng quát. Đó là những hệ số nào?
+2 Đường thẳng $Ax+By+C=0$ có một vectơ pháp tuyến là $(A;B)$. Giữ nguyên dấu của từng hệ số.
+#001
+3 Ở đây hệ số của $x$ là $2$, hệ số của $y$ là $-5$. Viết thành cặp số theo đúng thứ tự.
+A Hệ số của $y$ mang dấu trừ. Cặp này đã đổi dấu của nó.
+B Tích vô hướng với $(2;-5)$ bằng $0$ nên đây là một vectơ chỉ phương.
+D Cặp này lấy hệ số của $y$ và hệ số tự do. Phải lấy hệ số của $x$ và $y$.
+#006,037
+3 Hệ số của $x$ là $2$, hệ số của $y$ là $-3$. Viết thành cặp số theo đúng thứ tự.
+B Tích vô hướng với vectơ hệ số bằng $2\cdot3-3\cdot2=0$ nên đây là một vectơ chỉ phương.
+C Cặp này đổi chỗ hai hệ số. Hệ số của $x$ phải đứng trước.
+D Hệ số của $y$ mang dấu trừ. Cặp này đã đổi dấu của nó.
+#048
+3 Hệ số của $x$ là $3$, hệ số của $y$ là $-7$. Viết thành cặp số theo đúng thứ tự.
+B Cặp này không liên quan đến hệ số $3$ và $-7$ của phương trình.
+C Hệ số của $y$ mang dấu trừ. Cặp này đã đổi dấu của nó.
+D Tích vô hướng với vectơ hệ số bằng $3\cdot7-7\cdot3=0$ nên đây là một vectơ chỉ phương.
+#002
+1 Phương trình tham số cần một điểm và một vectơ chỉ phương. Số nào đứng riêng, số nào nhân với $t$?
+2 $x=x_0+at$, $y=y_0+bt$ với điểm $(x_0;y_0)$ và vectơ chỉ phương $(a;b)$.
+3 Thay $(x_0;y_0)=(1;-2)$ và $(a;b)=(3;1)$.
+A Phương trình này đổi vai trò của điểm và vectơ. Số nhân với $t$ phải là tọa độ của $\overrightarrow u$.
+B Hai tọa độ của $\overrightarrow u$ bị đổi chỗ. Tọa độ $3$ phải đi với $x$.
+C Tung độ của $A$ là $-2$. Phương trình này viết thành $2$.
+#003
+1 Đưa phương trình về dạng $y=kx+m$ rồi đọc $k$.
+2 Từ $Ax+By+C=0$ với $B\ne0$ suy ra hệ số góc $k=-\d{A}{B}$.
+3 Chuyển vế: $4y=-3x+8$. Chia hai vế cho $4$ rồi đọc hệ số của $x$.
+A Khi chuyển $3x$ sang vế phải thì phải đổi dấu.
+C Số này là $-\d{B}{A}$. Hệ số của $x$ phải ở tử số.
+D Đây là tung độ giao điểm với trục tung, không phải hệ số góc.
+#004,025,028,038,026
+1 Hai đường thẳng vuông góc thì hai vectơ pháp tuyến vuông góc. Từ đó tìm vectơ pháp tuyến mới.
+2 Nếu đường đã cho có vectơ pháp tuyến $(A;B)$ thì đường vuông góc nhận $(B;-A)$ hoặc $(-B;A)$ làm vectơ pháp tuyến.
+#004
+3 Vectơ pháp tuyến mới là $(3;1)$. Viết phương trình $3(x-1)+1(y-2)=0$ rồi khai triển.
+A Đây chính là đường thẳng đã cho, không vuông góc với chính nó.
+B Thay tọa độ $M$ được $3+2+5\ne0$ nên đường này không đi qua $M$.
+D Tích vô hướng $1\cdot3+(-3)\cdot(-1)=6\ne0$ nên hai đường không vuông góc.
+#025
+3 Vectơ pháp tuyến mới là $(2;3)$. Viết phương trình $2(x-1)+3(y+2)=0$ rồi khai triển.
+A Đường này có cùng vectơ pháp tuyến với $\Delta$ nên song song với $\Delta$.
+C Tích vô hướng $3\cdot1+(-2)\cdot3=-3\ne0$ nên hai đường không vuông góc.
+D Thay tọa độ $A$ được $2-6-3\ne0$ nên đường này không đi qua $A$.
+#028
+3 Đường vuông góc có dạng $x+2y+m=0$. Thay tọa độ $I$ để tìm $m$.
+A Thay tọa độ $I$ được $-1+4\ne0$ nên đường này không đi qua $I$.
+C Thay tọa độ $I$ được $-1+4+3\ne0$. Hệ số tự do bị sai dấu.
+D Tích vô hướng $2\cdot1+(-1)\cdot(-2)=4\ne0$ nên hai đường không vuông góc.
+#038
+3 Vectơ pháp tuyến mới là $(2;3)$. Viết phương trình $2(x-0)+3(y-1)=0$ rồi khai triển.
+A Thay tọa độ $M$ được $3-1\ne0$ nên đường này không đi qua $M$.
+B Đường này có cùng vectơ pháp tuyến với $d$ nên song song với $d$.
+C Đường này có cùng vectơ pháp tuyến với $d$ nên song song với $d$.
+#026
+3 Đường vuông góc có dạng $6x+8y+m=0$ và đi qua $O(0;0)$. Tìm $m$ rồi rút gọn.
+A Đường này có vectơ pháp tuyến cùng phương với $(8;-6)$ nên song song với $d$.
+B Tích vô hướng $8\cdot4+(-6)\cdot3=14\ne0$ nên hai đường không vuông góc.
+D Tích vô hướng $8\cdot3+(-6)\cdot(-4)=48\ne0$ nên hai đường không vuông góc.
+#005
+1 Phương trình ở bước 4 có đi qua $A$ và $B$ không? Thử thay tọa độ vào.
+2 Đường thẳng $x-y=c$ đi qua $A$ thì $c$ bằng hiệu hai tọa độ của $A$.
+3 Bước 3 đã tính $1-2$. So kết quả đó với vế phải ở bước 4.
+A $\v{AB}=(3-1;4-2)$. Bước này đúng.
+B Hai tọa độ của $\v{AB}$ bằng nhau nên $(1;-1)$ là vectơ pháp tuyến. Bước này đúng.
+C $1-2=-1$. Bước này đúng.
+#007,042,008,009,049,058
+1 Vectơ chỉ phương đọc được từ phương trình tham số. Đó là các hệ số của số nào?
+2 Đường thẳng $x=x_0+at$, $y=y_0+bt$ có vectơ chỉ phương $(a;b)$. Mọi vectơ khác $\overrightarrow0$ cùng phương với nó cũng dùng được.
+#007,042
+3 Các hệ số của $t$ là $-2$ và $3$. Tìm phương án tỉ lệ với $(-2;3)$.
+A Tỉ số hai tọa độ phải bằng $-2:3$. Ở đây hai tọa độ cùng dấu.
+B Cặp này đổi chỗ hai hệ số và mất dấu trừ.
+C Cặp này đổi chỗ hai hệ số. Hệ số của $t$ ở dòng $x$ phải đứng trước.
+#008
+3 Hệ số của $t$ ở dòng $x$ là $1$, ở dòng $y$ là $2$. Viết theo đúng thứ tự.
+B Cặp này đổi chỗ hai hệ số của $t$.
+C Đây là tọa độ một điểm thuộc đường thẳng, không phải vectơ chỉ phương.
+D Tích vô hướng với vectơ chỉ phương bằng $0$ nên đây là một vectơ pháp tuyến.
+#009
+3 Hệ số của $t$ ở dòng $x$ là $-1$, ở dòng $y$ là $2$. Viết theo đúng thứ tự.
+A Dòng $x=1-t$ có hệ số của $t$ là $-1$, không phải $1$.
+B Tích vô hướng với vectơ chỉ phương bằng $0$ nên đây là một vectơ pháp tuyến.
+D Cặp này đổi chỗ hai hệ số của $t$.
+#049
+3 Hệ số của $t$ ở dòng $x$ là $2$, ở dòng $y$ là $-1$. Viết theo đúng thứ tự.
+A Dòng $y=5-t$ có hệ số của $t$ là $-1$, không phải $1$.
+B Tích vô hướng với vectơ chỉ phương bằng $0$ nên đây là một vectơ pháp tuyến.
+C Đây là tọa độ một điểm thuộc đường thẳng, không phải vectơ chỉ phương.
+#058
+3 Hệ số của $t$ ở dòng $x$ là $-4$, ở dòng $y$ là $3$. Viết theo đúng thứ tự.
+B Dòng $x=1-4t$ có hệ số của $t$ mang dấu trừ. Cặp này làm mất dấu đó.
+C Tích vô hướng với vectơ chỉ phương bằng $0$ nên đây là một vectơ pháp tuyến.
+D Đây là tọa độ một điểm thuộc đường thẳng, không phải vectơ chỉ phương.
+#010,024,035
+1 Hai điểm đã cho nằm trên hai trục tọa độ. Dạng phương trình nào viết nhanh nhất?
+2 Đường thẳng qua $(a;0)$ và $(0;b)$ có phương trình đoạn chắn $\d{x}{a}+\d{y}{b}=1$.
+#010
+3 Ở đây $a=4$ và $b=-3$. Thay vào rồi đưa dấu trừ ra trước phân số.
+A Hai đoạn chắn bị đổi chỗ và mất dấu trừ. Số $4$ phải ở dưới $x$.
+C Đoạn chắn trên $Oy$ là $-3$. Phương trình này dùng $3$.
+D Vế phải của phương trình đoạn chắn là $1$. Đường này đi qua gốc tọa độ.
+#024
+3 Ở đây $a=-6$ và $b=4$. Thay vào rồi đưa dấu trừ lên tử số.
+A Điểm $B$ có hoành độ $-6$. Phương trình này dùng $6$.
+B Hai đoạn chắn bị đổi chỗ. Số $-6$ phải ở dưới $x$.
+C Thay $A(0;4)$ được $\d{4}{-6}\ne1$ nên đường này không đi qua $A$.
+#035
+3 Ở đây $a=4$ và $b=-3$. Quy đồng $\d{x}{4}-\d{y}{3}=1$ với mẫu chung $12$.
+A Thay $(4;0)$ được $12+12\ne0$. Hệ số tự do bị sai dấu.
+B Thay $(4;0)$ được $16-12\ne0$. Hai hệ số của $x$ và $y$ bị đổi chỗ.
+C Thay $(4;0)$ được $16+12\ne0$ nên đường này không đi qua điểm trên $Ox$.
+#011
+1 Điểm thuộc $d$ khi có cùng một giá trị $t$ thỏa mãn cả hai dòng.
+2 Từ hoành độ của mỗi điểm tìm $t$. Sau đó thay $t$ vào dòng $y=-3+t$ và so với tung độ.
+3 Từ $x=1+2t$ suy ra $t=\d{x-1}{2}$. Tính $t$ cho từng điểm rồi kiểm tra $y$.
+A Với $x=3$ thì $t=1$ và $y=-2$, khác $0$.
+C Với $x=-1$ thì $t=-1$ và $y=-4$, khác $-1$.
+D Với $x=1$ thì $t=0$ và $y=-3$, khác $3$.
+#012
+1 Đường thẳng qua hai điểm nhận vectơ nào làm vectơ chỉ phương?
+2 $\v{MN}=(x_N-x_M;y_N-y_M)$. Mọi vectơ cùng phương với $\v{MN}$ đều là vectơ chỉ phương.
+3 $\v{MN}=(-2-2;5-3)$. Tính ra rồi tìm phương án tỉ lệ với nó.
+A Hai tọa độ của $\v{MN}$ trái dấu. Ở đây chúng cùng dấu.
+C Hai tọa độ của $\v{MN}$ trái dấu. Ở đây chúng cùng dấu.
+D Tỉ số hoành độ và tung độ của $\v{MN}$ là $-2$. Ở đây tỉ số bị đảo ngược.
+#013
+1 Đưa phương trình về dạng $Ax+By+C=0$ với hệ số nguyên trước.
+2 $\d{y}{\frac{4}{3}}=\d{3y}{4}$. Vectơ chỉ phương vuông góc với vectơ pháp tuyến $(A;B)$.
+3 Nhân hai vế với $4$ được $2x-3y+4=0$. Tìm vectơ có tích vô hướng với $(2;-3)$ bằng $0$.
+A Tích vô hướng $2\cdot3+(-3)\cdot(-2)=12\ne0$ nên vectơ này không vuông góc với vectơ pháp tuyến.
+B Tích vô hướng $2\cdot2+(-3)\cdot3=-5\ne0$ nên vectơ này không vuông góc với vectơ pháp tuyến.
+C Đây là vectơ pháp tuyến. Đề hỏi vectơ chỉ phương.
+#014
+1 Đường thẳng $AB$ phải đi qua cả $A$ và $B$. Thử tọa độ hai điểm vào từng phương án.
+2 Với phương trình tham số, tìm $t$ từ hoành độ rồi kiểm tra tung độ.
+3 Thay $A(-2;3)$ và $B(4;-1)$ lần lượt. Chỉ cần một điểm không thỏa mãn là loại.
+A Thay $A$ được $-2+3-3\ne0$ nên đường này không đi qua $A$.
+B Thay $A$: $2\cdot(-2)+1=-3$, khác $3$.
+C Thay $B$: vế trái bằng $0$, vế phải là $\d{-2}{-4}\ne0$.
+#015
+1 Hai điểm có cùng hoành độ. Đường thẳng $AB$ có gì đặc biệt?
+2 $\v{AB}=(0;6)$. Phương trình tham số là $x=x_A+0\cdot t$, $y=y_A+6t$.
+3 Thay tọa độ $A(2;-1)$ vào. Hoành độ có thay đổi theo $t$ không?
+A Hoành độ của mọi điểm trên $AB$ đều bằng $2$. Ở đây $x$ thay đổi theo $t$.
+B Hoành độ của mọi điểm trên $AB$ đều bằng $2$. Ở đây $x$ thay đổi theo $t$.
+C Mọi điểm trên $AB$ có hoành độ $2$, không phải $1$.
+#016
+1 Tìm phương trình không mô tả đường thẳng $AB$. Kiểm tra cả hướng lẫn điểm đi qua.
+2 $\v{AB}=(-9;3)$ cùng phương với $(3;-1)$. Vectơ chỉ phương phải tỉ lệ với vectơ này.
+3 Đọc các hệ số của $t$ trong từng phương án. Hai hệ số nào không trái dấu nhau?
+A Vectơ chỉ phương $(3;-1)$ và điểm $(3;-1)$ đều đúng. Phương trình này mô tả $AB$.
+C Vectơ chỉ phương $(-3;1)$ cùng phương với $\v{AB}$. Với $t=-1$ được điểm $A$ nên phương trình này mô tả $AB$.
+D Vectơ chỉ phương $(-3;1)$ cùng phương với $\v{AB}$, điểm $(-6;2)$ là $B$. Phương trình này mô tả $AB$.
+#017
+1 Đường thẳng $MN$ nhận vectơ nào làm vectơ chỉ phương?
+2 $\v{MN}=(4-1;3-(-2))$. Phương trình tham số lấy $M$ làm điểm đi qua.
+3 $\v{MN}=(3;5)$. Viết $x=1+3t$ rồi viết tương tự cho $y$.
+A Vectơ $(1;-2)$ là tọa độ của $M$, không phải vectơ chỉ phương.
+B Tích vô hướng của $(5;-3)$ với $\v{MN}$ bằng $0$ nên đó là vectơ pháp tuyến.
+C Điểm $(3;4)$ không thuộc $MN$. Tọa độ của $N$ là $(4;3)$.
+#018,044
+1 Tính $\v{AB}$ trước, rồi rút gọn để được một vectơ chỉ phương đơn giản.
+2 $\v{AB}=(-9;3)$ cùng phương với $(3;-1)$. Phương trình đi qua $A(3;-1)$.
+3 Viết $x=3+3t$ và $y=-1+bt$ với $b$ là tung độ của vectơ chỉ phương vừa rút gọn.
+#018
+A Vectơ $(3;2)$ không cùng phương với $\v{AB}$.
+C Điểm $(3;-6)$ không thuộc $AB$. Tung độ của $A$ là $-1$.
+D Vectơ $(3;1)$ không cùng phương với $\v{AB}$. Hai tọa độ phải trái dấu.
+#044
+B Vectơ $(3;2)$ không cùng phương với $\v{AB}$.
+C Vectơ $(3;1)$ không cùng phương với $\v{AB}$. Hai tọa độ phải trái dấu.
+D Điểm $(3;-6)$ không thuộc $AB$. Tung độ của $A$ là $-1$.
+#019
+1 Hai đường song song thì cùng vectơ pháp tuyến. Viết phương trình tổng quát của $\Delta$ trước.
+2 $\Delta$ có dạng $x+y+c=0$ và đi qua $A(3;0)$. Tìm $c$ rồi thử từng phương án.
+3 $\Delta$ là $x+y-3=0$, tức tổng hai tọa độ luôn bằng $3$. Tính $x+y$ trong từng phương án.
+B Ở đây $x+y=3+2t$, thay đổi theo $t$.
+C Ở đây $x+y=3-2t$, thay đổi theo $t$.
+D Ở đây $x+y=-3$ với mọi $t$. Đường này song song với $d$ nhưng không đi qua $A$.
+#020,022
+1 Muốn có phương trình tổng quát thì phải khử $t$. Rút $t$ từ dòng nào dễ hơn?
+#020
+2 Từ $x=5+t$ suy ra $t=x-5$. Thay vào dòng $y=-9-2t$.
+3 Được $y=-9-2(x-5)$. Khai triển rồi chuyển hết về một vế.
+B Vectơ chỉ phương là $(1;-2)$. Tích vô hướng với $(-2;1)$ khác $0$ nên hướng không khớp.
+C Vectơ chỉ phương là $(1;-2)$. Tích vô hướng với $(1;2)$ khác $0$ nên hướng không khớp.
+D Vectơ chỉ phương là $(1;-2)$. Tích vô hướng với $(2;3)$ khác $0$ nên hướng không khớp.
+#022
+2 Vectơ chỉ phương là $(-5;4)$ nên vectơ pháp tuyến là $(4;5)$. Đường thẳng đi qua điểm $(3;1)$.
+3 Viết $4(x-3)+5(y-1)=0$ rồi khai triển.
+A Vectơ $(4;-5)$ không vuông góc với vectơ chỉ phương $(-5;4)$.
+C Vectơ $(4;-5)$ không vuông góc với vectơ chỉ phương $(-5;4)$.
+D Thay điểm $(3;1)$ được $12+5+17\ne0$. Hệ số tự do bị sai dấu.
+#021
+1 Hình chiếu của $M$ lên $Ox$ và $Oy$ có tọa độ thế nào?
+2 $A(1;0)$ và $B(0;2)$ nằm trên hai trục nên dùng được phương trình đoạn chắn.
+3 Viết $\d{x}{1}+\d{y}{2}=1$ rồi quy đồng với mẫu chung $2$.
+A Thay $B(0;2)$ được $4-1\ne0$ nên đường này không đi qua $B$.
+B Thay $A(1;0)$ được $2+2\ne0$. Hệ số tự do bị sai dấu.
+D Đường này đi qua $M(1;2)$ nhưng không đi qua $A$ và $B$.
+#023
+1 Nhớ lại phương trình đoạn chắn. Số nào nằm dưới $x$, số nào nằm dưới $y$?
+2 Phương trình đúng phải thỏa mãn khi thay $A(a;0)$ và khi thay $B(0;b)$.
+3 Thay $x=a$, $y=0$ rồi $x=0$, $y=b$ vào từng phương án. Vế trái phải bằng vế phải.
+A Thay $A$ được $1=0$, sai. Vế phải của phương trình đoạn chắn là $1$.
+B Thay $B$ được $-1=1$, sai. Hai phân số phải cộng với nhau.
+D Thay $A$ được $\d{a}{b}=1$, không đúng nói chung. Hai mẫu số bị đổi chỗ.
+#027,134
+1 Hai đường song song có cùng vectơ pháp tuyến. Chỉ còn phải tìm hệ số tự do.
+#027
+2 $d$ có dạng $x+y+c=0$ với $c\ne-1$ và đi qua $M(1;1)$.
+3 Thay tọa độ $M$: $1+1+c=0$. Tìm $c$.
+A Đây chính là $d'$. Thay $M$ được $1+1-1\ne0$.
+B Vectơ pháp tuyến $(1;-1)$ không cùng phương với $(1;1)$ nên không song song.
+C Vectơ pháp tuyến $(-1;1)$ không cùng phương với $(1;1)$ nên không song song.
+#029
+1 Đường phân giác góc phần tư thứ hai có phương trình nào? Lấy một điểm trên đó để kiểm tra.
+2 Đường phân giác ấy là $y=-x$, vectơ chỉ phương là $(1;-1)$. Đường vuông góc nhận vectơ này làm vectơ pháp tuyến.
+3 Viết $1(x-3)-1(y+1)=0$ rồi khai triển.
+A Đường này song song với phân giác $x+y=0$, không vuông góc.
+C Đường này song song với phân giác $x+y=0$, không vuông góc.
+D Thay $M(3;-1)$ được $3+1+4\ne0$. Hệ số tự do bị sai dấu.
+#030
+1 $\Delta$ vuông góc với $AB$. Vectơ nào làm vectơ pháp tuyến của $\Delta$?
+2 $\v{AB}=(-2;5)$ là vectơ pháp tuyến của $\Delta$. Đường thẳng đi qua $A(2;-1)$.
+3 Viết $-2(x-2)+5(y+1)=0$ rồi khai triển.
+A Thay $A$ được $-4-5-9\ne0$. Hệ số tự do bị sai dấu.
+C Vectơ $(2;-1)$ là tọa độ của $A$, không cùng phương với $\v{AB}$.
+D Vectơ $(2;3)$ không cùng phương với $\v{AB}$.
+#031
+1 Tính $\v{AB}$ rồi suy ra vectơ pháp tuyến. Hoặc thử tọa độ $A$ và $B$ vào từng phương án.
+2 $\v{AB}=(-4;1)$ nên một vectơ pháp tuyến là $(1;4)$.
+3 Viết $1(x-1)+4(y-1)=0$ rồi khai triển.
+A Thay $A$ được $4-1+14\ne0$ nên đường này không đi qua $A$.
+B Thay $A$ được $-3+2+14\ne0$ nên đường này không đi qua $A$.
+C Thay $A$ được $1+4+5\ne0$. Hệ số tự do bị sai dấu.
+#032
+1 Tìm giao điểm của hai đường thẳng trước. Hệ số góc đã biết.
+2 Lấy phương trình thứ hai trừ phương trình thứ nhất được $x=-1$. Từ đó tìm $y$.
+3 Giao điểm là $(-1;2)$. Viết $y=3(x+1)+2$ rồi khai triển.
+B Hệ số góc phải bằng $3$, không phải $-3$.
+C Hệ số góc phải bằng $3$. Ở đây hệ số của $x$ là $\d{1}{3}$.
+D Hệ số góc phải bằng $3$. Ở đây hệ số của $x$ là $\d{-1}{3}$.
+#033
+1 Phương trình đoạn chắn cần hai giao điểm với hai trục. Tìm chúng bằng cách nào?
+2 Cho $y=0$ để tìm $a$, cho $x=0$ để tìm $b$. Phương trình là $\d{x}{a}+\d{y}{b}=1$.
+3 Từ $4x=24$ và $3y=24$ tìm $a$ và $b$.
+A Số $4$ và $3$ là hệ số của phương trình tổng quát, không phải đoạn chắn.
+B Số $3$ và $4$ là hệ số của phương trình tổng quát, không phải đoạn chắn.
+C Hai đoạn chắn bị đổi chỗ. Cho $y=0$ thì $x$ phải bằng số dưới $x$.
+#034
+1 Viết phương trình $d$ trước, rồi thử tọa độ từng điểm.
+2 $d$ cắt hai trục tại $(2;0)$ và $(0;3)$ nên có phương trình $\d{x}{2}+\d{y}{3}=1$.
+3 Quy đồng được $3x+2y-6=0$. Thay từng điểm vào vế trái, tìm điểm cho kết quả $0$.
+A Thay $M$ được $6+6-6\ne0$.
+B Thay $N$ được $9+4-6\ne0$.
+C Thay $P$ được $-9+8-6\ne0$.
+#036
+1 Gọi $A(a;0)$ và $B(0;b)$. Điều kiện $M$ là trung điểm cho biết gì về $a$ và $b$?
+2 $\d{a+0}{2}=5$ và $\d{0+b}{2}=-7$. Sau đó dùng phương trình đoạn chắn.
+3 Tìm $a$ và $b$ rồi thay vào $\d{x}{a}+\d{y}{b}=1$. Chú ý dấu của $b$.
+A Số $5$ và $7$ là tọa độ của $M$. Đoạn chắn lớn gấp đôi.
+B Số $5$ và $7$ là tọa độ của $M$. Đoạn chắn lớn gấp đôi.
+C Tung độ của $M$ âm nên $b$ cũng âm. Phương trình này dùng $b=14$.
+#039
+1 $\Delta$ cho biết vectơ chỉ phương. Từ đó suy ra vectơ pháp tuyến của đường cần tìm.
+2 Vectơ chỉ phương $(5;-1)$ nên vectơ pháp tuyến là $(1;5)$. Đường thẳng đi qua $M(2;0)$.
+3 Viết $1(x-2)+5(y-0)=0$ rồi khai triển.
+B Vectơ $(5;-1)$ là vectơ chỉ phương của $\Delta$. Đường này vuông góc với $\Delta$.
+C Thay $M$ được $2+1\ne0$ nên đường này không đi qua $M$.
+D Thay $M$ được $4-13\ne0$ nên đường này không đi qua $M$.
+#040
+1 Đường thẳng vuông góc với $Oy$ thì song song với trục nào?
+2 Mọi điểm trên đường thẳng ấy có cùng tung độ. Phương trình có dạng $y=c$.
+3 Đường thẳng đi qua $M(6;-10)$. Đọc tung độ của $M$ rồi chuyển vế.
+B Đường này song song với $Oy$, không vuông góc với $Oy$.
+C Đường này đi qua $M$ nhưng không vuông góc với $Oy$.
+D Đường này là $y=10$. Tung độ của $M$ là số âm.
+#041
+1 $A$ là giao điểm của $AB$ và $AC$. Trực tâm cho biết $AH$ vuông góc với $BC$.
+2 Giải hệ được $A(0;3)$. Vectơ $\v{AH}=(1;-2)$ là vectơ pháp tuyến của $BC$.
+3 $BC$ có dạng $x-2y+c=0$. Tìm $B$ từ $AB$ và đường cao $BH$ có phương trình $7x-4y-3=0$, rồi thay vào để tìm $c$.
+A Vectơ $(4;-2)$ không cùng phương với $\v{AH}=(1;-2)$.
+B Vectơ pháp tuyến đúng nhưng hệ số tự do sai dấu. Thay $B\left(-5;-\d{19}{2}\right)$ được $28\ne0$.
+C Vectơ $(1;2)$ không cùng phương với $\v{AH}=(1;-2)$.
+#043
+1 Giao điểm $I$ của $d_1$ và $d_2$ cũng thuộc $d$. Cần thêm một điểm nữa.
+2 $I(0;1)$. Lấy $M(1;0)$ thuộc $d_1$ rồi tìm điểm $M'$ đối xứng với $M$ qua $d_2$.
+3 Hình chiếu của $M$ lên $d_2$ là $\left(\d{3}{5};\d{6}{5}\right)$ nên $M'\left(\d{1}{5};\d{12}{5}\right)$. Viết phương trình đường thẳng $IM'$.
+A Thay $I(0;1)$ được $-7+1\ne0$ nên đường này không đi qua $I$.
+B Thay $I(0;1)$ được $7+1\ne0$ nên đường này không đi qua $I$.
+C Thay $I(0;1)$ được $1+1\ne0$ nên đường này không đi qua $I$.
+#045
+1 $\Delta$ vuông góc với $d$. Vectơ chỉ phương của $\Delta$ liên hệ thế nào với vectơ chỉ phương của $d$?
+2 $d$ có vectơ chỉ phương $(-3;1)$. Vectơ $(1;3)$ vuông góc với nó nên là vectơ chỉ phương của $\Delta$.
+3 Viết phương trình tham số qua $M(0;1)$ với vectơ $(1;3)$.
+B Với $x=0$ thì $t=-1$ và $y=-3$. Đường này không đi qua $M$.
+C Vectơ $(-3;1)$ là vectơ chỉ phương của $d$ nên đường này song song với $d$.
+D Với $x=0$ thì $t=-2$ và $y=-7$. Đường này không đi qua $M$.
+#046,050,060
+1 Phương trình tổng quát cho vectơ pháp tuyến. Đề lại hỏi vectơ chỉ phương.
+2 Nếu $(A;B)$ là vectơ pháp tuyến thì $(B;-A)$ và $(-B;A)$ là vectơ chỉ phương. Tích vô hướng của hai vectơ phải bằng $0$.
+#046
+3 Vectơ pháp tuyến là $(2;-1)$. Tìm vectơ có tích vô hướng với nó bằng $0$.
+A Tích vô hướng $2\cdot1+(-1)\cdot(-2)=4\ne0$.
+B Tích vô hướng $2\cdot2+(-1)\cdot1=3\ne0$.
+C Đây là vectơ pháp tuyến. Đề hỏi vectơ chỉ phương.
+#050
+3 Vectơ pháp tuyến là $(2;3)$. Tìm vectơ có tích vô hướng với nó bằng $0$.
+A Đây là vectơ pháp tuyến. Đề hỏi vectơ chỉ phương.
+B Tích vô hướng $2\cdot3+3\cdot2=12\ne0$. Đổi chỗ thì phải đổi dấu một tọa độ.
+C Tích vô hướng $2\cdot2+3\cdot(-3)=-5\ne0$.
+#060
+3 Vectơ pháp tuyến là $(7;3)$. Tìm vectơ có tích vô hướng với nó bằng $0$.
+A Đây là vectơ pháp tuyến. Đề hỏi vectơ chỉ phương.
+B Tích vô hướng $7\cdot3+3\cdot7=42\ne0$. Đổi chỗ thì phải đổi dấu một tọa độ.
+D Tích vô hướng $7\cdot2+3\cdot3=23\ne0$.
+#047
+1 Gọi $A(a;0)$, $B(0;b)$ với $a>0$, $b>0$. Diện tích tam giác $OAB$ tính theo $a$ và $b$ thế nào?
+2 $S=\d{ab}{2}$ và $\d{1}{a}+\d{2}{b}=1$. Bất đẳng thức giữa trung bình cộng và trung bình nhân cho $1\ge2\sqrt{\d{2}{ab}}$.
+3 Diện tích nhỏ nhất khi $\d{1}{a}=\d{2}{b}=\d{1}{2}$. Tìm $a$ và $b$ rồi viết phương trình đoạn chắn.
+A Thay $M(1;2)$ được $1+4+4\ne0$ nên đường này không đi qua $M$.
+B Thay $M(1;2)$ được $1+4-4\ne0$ nên đường này không đi qua $M$.
+C Thay $M(1;2)$ được $2+2+4\ne0$. Hệ số tự do bị sai dấu.
+#051
+1 $BK$ là đường cao và đi qua trực tâm $H$. Viết phương trình $BK$ và $AC$ trước.
+2 $BK$ là $2x+y-2=0$, còn $AC$ đi qua $K$ và vuông góc với $BK$ nên là $x-2y+4=0$. Điểm $M$ là trung điểm của $AB$.
+3 Đặt $A(2a-4;a)$ và $B(b;2-2b)$. Giải được $A(4;4)$ và $B(2;-2)$. $BC$ đi qua $B$ và vuông góc với $\v{HA}=(3;4)$.
+A Vectơ $(3;-1)$ không cùng phương với $\v{HA}=(3;4)$ nên $AH$ không vuông góc với đường này.
+B Vectơ $(3;-4)$ không cùng phương với $\v{HA}=(3;4)$ nên $AH$ không vuông góc với đường này.
+C Vectơ $(1;-2)$ không cùng phương với $\v{HA}=(3;4)$ nên $AH$ không vuông góc với đường này.
+#052
+1 Đưa phương trình $y=-3x+5$ về dạng tổng quát trước.
+2 Chuyển hết về một vế: $3x+y-5=0$. Vectơ pháp tuyến là cặp hệ số của $x$ và $y$.
+3 Hệ số của $x$ là $3$, hệ số của $y$ là $1$. Viết theo đúng thứ tự.
+A Cặp này đổi chỗ hai hệ số.
+C Khi chuyển $-3x$ sang vế trái thì phải đổi dấu.
+D Đây là một vectơ chỉ phương, ứng với hệ số góc $-3$.
+#053
+1 $A$ là giao điểm của $AB$ và $AD$. $I$ là trung điểm của $AC$ nên tìm được $C$.
+2 Giải hệ được $A(-3;-1)$. Từ $I(1;2)$ suy ra $C(5;5)$. $BC$ song song với $AD$.
+3 $BC$ có dạng $x-4y+c=0$. Thay tọa độ $C$ để tìm $c$.
+A Thay $C(5;5)$ được $5-20+3\ne0$ nên đường này không đi qua $C$.
+C Đường này song song với $AB$. $BC$ phải song song với $AD$.
+D Đường này song song với $AB$. $BC$ phải song song với $AD$.
+#054
+1 Mọi vectơ khác $\overrightarrow0$ cùng phương với $(A;B)$ đều là vectơ pháp tuyến. Tìm vectơ không cùng phương.
+2 Vectơ pháp tuyến là $(4;5)$. Vectơ $(m;n)$ cùng phương với nó khi $5m=4n$.
+3 Kiểm tra tỉ số hai tọa độ của từng vectơ. Vectơ nào có hai tọa độ trái dấu?
+A Đây chính là cặp hệ số của $x$ và $y$.
+B Vectơ này bằng $-2$ lần $(4;5)$ nên vẫn là vectơ pháp tuyến.
+D Vectơ này bằng $\d{1}{3}$ lần $(4;5)$ nên vẫn là vectơ pháp tuyến.
+#055,056
+1 Đường cần tìm vuông góc với một đoạn thẳng đã biết. Vectơ của đoạn đó đóng vai trò gì?
+#055
+2 Đường trung trực vuông góc với $AB$ nên nhận $\v{AB}$ làm vectơ pháp tuyến.
+3 Tính $\v{AB}=(2-1;3-1)$.
+A Tung độ của $\v{AB}$ là $3-1$, một số dương.
+B Cặp này đổi chỗ hai tọa độ của $\v{AB}$.
+C Hai tọa độ của $\v{AB}$ cùng dấu. Ở đây chúng trái dấu.
+#056
+2 Đường cao kẻ từ $B$ vuông góc với $AC$ nên nhận $\v{AC}$ làm vectơ pháp tuyến.
+3 Tính $\v{AC}=(2-(-1);4-(-1))$.
+B Tung độ của $\v{AC}$ là $4+1$, một số dương.
+C Cặp này đổi chỗ hai tọa độ của $\v{AC}$.
+D Vectơ này vuông góc với $\v{AC}$ nên là vectơ chỉ phương của đường cao.
+#057
+1 Điểm $A$ thuộc $d$ khi cùng một giá trị $t$ thỏa mãn cả hai dòng.
+2 Giải $2-3t=\d{7}{2}$ và $-1+2t=-2$.
+3 Từ dòng thứ hai: $2t=-2+1$. Tìm $t$ rồi kiểm tra ở dòng thứ nhất.
+B Thay vào dòng $y$ được $-1+\d{4}{3}=\d{1}{3}$, khác $-2$.
+C Thay vào dòng $y$ được $-1+\d{1}{2}=-\d{1}{2}$, khác $-2$.
+D Thay vào dòng $y$ được $-1+\d{5}{2}=\d{3}{2}$, khác $-2$.
+#059
+1 Đường thẳng song song với $Ox$ thì mọi điểm có cùng tung độ. Vectơ dọc theo nó có tung độ bằng bao nhiêu?
+2 Vectơ chỉ phương của $Ox$ là vectơ đơn vị nằm trên trục hoành.
+3 Khi đi dọc đường thẳng, chỉ hoành độ thay đổi. Chọn vectơ có tung độ bằng $0$.
+B Vectơ này có tung độ khác $0$ nên không song song với $Ox$.
+C Vectơ này có tung độ khác $0$ nên không song song với $Ox$.
+D Đây là vectơ chỉ phương của trục $Oy$.
+#061
+1 Tính $\v{AB}$ trước. Vectơ pháp tuyến vuông góc với nó.
+2 $\v{AB}=(4;2)$ cùng phương với $(2;1)$. Vectơ pháp tuyến có tích vô hướng với $(2;1)$ bằng $0$.
+3 Đổi chỗ hai tọa độ của $(2;1)$ rồi đổi dấu một tọa độ.
+A Tích vô hướng $2\cdot(-1)+1\cdot(-2)=-4\ne0$.
+B Tích vô hướng $2\cdot1+1\cdot2=4\ne0$. Đổi chỗ thì phải đổi dấu một tọa độ.
+C Tích vô hướng $2\cdot(-2)+1\cdot1=-3\ne0$.
+#062
+1 $N$ và $P$ là trung điểm của $BC$ và $CA$. Đoạn $NP$ có quan hệ gì với $AB$?
+2 $NP$ là đường trung bình nên song song với $AB$. $AB$ đi qua $M(1;2)$ và nhận $\v{NP}$ làm vectơ chỉ phương.
+3 Tính $\v{NP}=(0-(-3);5-4)$ rồi viết phương trình tham số qua $M$.
+A Vectơ $(-3;4)$ là tọa độ của điểm $N$, không phải vectơ $\v{NP}$.
+B Hai tọa độ của $\v{NP}$ bị đổi chỗ.
+D Vectơ $(-1;3)$ vuông góc với $\v{NP}$ nên là vectơ pháp tuyến của $AB$.
+#063
+1 $AB$ vuông góc với $CH$. $B$ là giao điểm của $AB$ và phân giác $BN$.
+2 $AB$ là $x+y+1=0$ nên $B(-4;3)$. Lấy đối xứng $A$ qua $BN$ được $A'(-3;-4)$ thuộc $BC$.
+3 $BC$ là $7x+y+25=0$, cắt $CH$ tại $C\left(-\d{13}{4};-\d{9}{4}\right)$. Tính $AB=5\sqrt2$ và khoảng cách từ $C$ đến $AB$, rồi lấy nửa tích.
+B Đây là tích của $AB$ và đường cao. Diện tích còn phải chia cho $2$.
+C Bạn tính lại khoảng cách từ $C$ đến $AB$, bằng $\d{9}{2\sqrt2}$. Nhân với $5\sqrt2$ rồi chia $2$ không ra số này.
+D Bạn tính lại khoảng cách từ $C$ đến $AB$, bằng $\d{9}{2\sqrt2}$. Nhân với $5\sqrt2$ rồi chia $2$ không ra số này.
+#064,069,071,073
+1 So sánh các tỉ số hệ số tương ứng của hai phương trình. Hoặc rút gọn phương trình thứ hai trước.
+2 Tỉ số hệ số của $x$ và $y$ bằng nhau thì hai đường cùng phương. Khi đó so tiếp tỉ số hệ số tự do.
+#064
+3 Chia phương trình thứ hai cho $-2$. So kết quả với phương trình thứ nhất.
+A Hai vectơ pháp tuyến $(1;-2)$ và $(-2;4)$ cùng phương nên hai đường không cắt nhau tại một điểm.
+B Hai đường cùng phương, nhưng tỉ số hệ số tự do $\d{1}{-2}$ cũng bằng hai tỉ số kia.
+D Hai vectơ pháp tuyến cùng phương nên hai đường không vuông góc.
+#069
+3 Chia $d_2$ cho $-2$ được $x-y-3=0$. So hệ số tự do với $d_1$.
+A Hệ số tự do $-4$ và $-3$ khác nhau nên hai đường không trùng nhau.
+C Hai vectơ pháp tuyến cùng phương nên hai đường không vuông góc.
+D Hai vectơ pháp tuyến cùng phương nên hai đường không cắt nhau.
+#071
+3 Chia $d_2$ cho $-2$ được $x+y-3=0$. So hệ số tự do với $d_1$.
+A Hệ số tự do $-4$ và $-3$ khác nhau nên hai đường không trùng nhau.
+C Hai vectơ pháp tuyến cùng phương nên hai đường không vuông góc.
+D Hai vectơ pháp tuyến cùng phương nên hai đường không cắt nhau.
+#073
+3 Nhân $\Delta_1$ với $2$ được $4x-6y+2=0$. So hệ số tự do với $\Delta_2$.
+B Hai vectơ pháp tuyến cùng phương nên hai đường không cắt nhau.
+C Sau khi nhân $\Delta_1$ với $2$, hệ số tự do $2$ và $5$ khác nhau nên hai đường không trùng nhau.
+D Hai vectơ pháp tuyến cùng phương nên hai đường không vuông góc.
+#065,072
+1 Viết công thức khoảng cách từ một điểm đến một đường thẳng. Tử số có dấu giá trị tuyệt đối.
+2 Khoảng cách từ $(x_0;y_0)$ đến đường thẳng $ax+by+c=0$ là $\d{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$.
+#065
+3 Tử số là $|3\cdot1-4\cdot(-2)+4|$, mẫu số là $\sqrt{3^2+(-4)^2}$. Tính rồi chia.
+B Đây mới là tử số. Còn phải chia cho $\sqrt{3^2+4^2}$.
+C Số này ứng với tử số bằng $1$. Tung độ của $M$ là $-2$ nên $-4\cdot(-2)$ là số dương.
+D Số này ứng với tử số $3+8$. Còn thiếu hệ số tự do $4$.
+#072
+3 Tử số là $|3\cdot2+4\cdot(-1)-10|$, mẫu số là $\sqrt{3^2+4^2}$. Tính rồi chia.
+A Mẫu số đúng, nhưng tử số không phải $2$. Tính lại $6-4-10$.
+B Mẫu số đúng, nhưng tử số không phải $4$. Tính lại $6-4-10$.
+C Mẫu số đúng, nhưng tử số không phải $6$. Tính lại $6-4-10$.
+#066
+1 Góc giữa hai đường thẳng tính qua hai vectơ pháp tuyến. Góc này có thể lớn hơn $90^\circ$ không?
+2 $\cos\varphi=\d{|a_1a_2+b_1b_2|}{\sqrt{a_1^2+b_1^2}\cdot\sqrt{a_2^2+b_2^2}}$ với hai vectơ $(1;0)$ và $(-1;1)$.
+3 Tử số là $|-1|$, mẫu số là $1\cdot\sqrt2$. Tìm góc nhọn có côsin này.
+A Góc giữa hai đường thẳng không vượt quá $90^\circ$. Tử số thiếu dấu giá trị tuyệt đối.
+C Tích vô hướng của hai vectơ pháp tuyến là $-1$, khác $0$.
+D $\cos30^\circ=\d{\sqrt3}{2}$, không khớp với $\d{1}{\sqrt2}$.
+#067,070
+1 Hai đường thẳng vuông góc khi hai vectơ pháp tuyến vuông góc.
+2 Điều kiện là $a_1a_2+b_1b_2=0$. Tính tích này cho từng phương án.
+#067
+3 Vectơ pháp tuyến đã cho là $(2;3)$. Tìm phương án có $2a+3b=0$.
+A Vectơ pháp tuyến trùng với $(2;3)$ nên hai đường song song.
+B $2\cdot3+3\cdot2=12\ne0$. Đổi chỗ hai hệ số thì còn phải đổi dấu một hệ số.
+C Tích vô hướng là $2\cdot2+3\cdot(-3)=-5\ne0$ nên hai đường không vuông góc.
+#070
+3 Vectơ pháp tuyến đã cho là $(1;-2)$. Tìm phương án có $a-2b=0$.
+A Tích vô hướng là $1\cdot1-2\cdot2=-3\ne0$ nên hai đường không vuông góc.
+B Tích vô hướng là $1\cdot2-2\cdot(-1)=4\ne0$ nên hai đường không vuông góc.
+D Vectơ $(-2;4)$ cùng phương với $(1;-2)$ nên hai đường song song.
+#068
+1 Khoảng cách có thể là số âm không? Tìm bước cho kết quả âm.
+2 Tử số của công thức khoảng cách là giá trị tuyệt đối.
+3 Thay số ở bước 2 vào công thức có dấu giá trị tuyệt đối. So với bước 3.
+A Tổng bình phương hai hệ số là $1+1$. Bước này đúng.
+B Thay $O(0;0)$ vào vế trái được $-2$. Bước này đúng.
+D $\sqrt2$ là số dương. Bước này đúng.
+#134
+2 $\Delta$ có dạng $x+3y+c=0$ với $c\ne10$. Khoảng cách từ tâm $I(3;-1)$ đến $\Delta$ bằng $R=\sqrt{10}$.
+3 Khoảng cách ấy là $\d{|3-3+c|}{\sqrt{10}}$. Giải $|c|=10$ rồi loại giá trị trùng với đường đã cho.
+A Khoảng cách từ $I$ đến đường này là $\d{5}{\sqrt{10}}$, khác $\sqrt{10}$.
+B Vectơ pháp tuyến $(3;-1)$ không cùng phương với $(1;3)$ nên không song song.
+D Đây chính là đường thẳng đã cho. Tiếp tuyến phải song song, không trùng với nó.
+#074,080,083,084,093,142
+1 So phương trình với dạng $(x-a)^2+(y-b)^2=R^2$. Chú ý dấu trừ trong mỗi ngoặc.
+2 Tâm là $(a;b)$, vế phải là $R^2$. Nếu gặp $x+m$ thì viết thành $x-(-m)$.
+#074
+3 $x+3=x-(-3)$ và $y-1$ giữ nguyên. Vế phải là $16$, lấy căn để có $R$.
+A Bán kính đúng nhưng hai tọa độ của tâm đều bị sai dấu.
+B Tâm đúng, nhưng $16$ là $R^2$. Còn phải lấy căn bậc hai.
+D Hai tọa độ của tâm bị sai dấu, và $16$ là $R^2$ chứ không phải $R$.
+#080
+3 $x-1$ giữ nguyên và $y+7=y-(-7)$. Đọc $a$ và $b$.
+A Hai tọa độ đều bị sai dấu.
+B Hai tọa độ bị đổi chỗ và sai dấu.
+D Hai tọa độ bị đổi chỗ. Số trừ đi ở ngoặc chứa $x$ là hoành độ.
+#083
+3 Viết $x^2=(x-0)^2$. Đọc $a$ từ ngoặc này và $b$ từ ngoặc $(y-2)$.
+A Trong ngoặc là $y-2$ nên tung độ của tâm là số dương.
+C Hai tọa độ bị đổi chỗ. Số $2$ nằm trong ngoặc chứa $y$.
+D $x^2=(x-0)^2$ nên hoành độ của tâm không phải $1$.
+#084
+3 $x-2$ giữ nguyên và $y+1=y-(-1)$. Vế phải là $25$, lấy căn để có $R$.
+B Hai tọa độ của tâm đều bị sai dấu.
+C Tung độ của tâm bị sai dấu, và $25$ là $R^2$ chứ không phải $R$.
+D Hoành độ của tâm bị sai dấu, và $25$ là $R^2$ chứ không phải $R$.
+#093
+3 $x+5=x-(-5)$ và $y-4$ giữ nguyên. Vế phải là $16$, lấy căn để có $R$.
+A Hai tọa độ của tâm bị sai dấu, và $16$ là $R^2$ chứ không phải $R$.
+B Tâm đúng, nhưng $16$ là $R^2$. Còn phải lấy căn bậc hai.
+D Bán kính đúng nhưng hai tọa độ của tâm đều bị sai dấu.
+#142
+3 $x-3$ giữ nguyên và $y+1=y-(-1)$. Đọc $a$ và $b$.
+A Trong ngoặc là $x-3$ nên hoành độ của tâm là số dương.
+B Trong ngoặc là $y+1$ nên tung độ của tâm là số âm.
+C Hai tọa độ đều bị sai dấu.
+#075,079,090,096,111,135,138
+1 Phương trình đường tròn cần hai điều kiện: hệ số của $x^2$ và $y^2$ bằng nhau, và bán kính là số thực dương.
+2 Phương trình $x^2+y^2-2ax-2by+c=0$ là đường tròn khi $a^2+b^2-c>0$.
+#075
+3 Tính $a^2+b^2-c$ cho từng phương án có hệ số $x^2$ và $y^2$ bằng nhau. Tìm phương án cho kết quả dương.
+A Ở đây $a=1$, $b=-2$, $c=6$ nên $a^2+b^2-c=-1<0$.
+C Hệ số của $x^2$ là $1$, của $y^2$ là $2$, không bằng nhau.
+D Ở đây $a=2$, $b=-1$, $c=5$ nên $a^2+b^2-c=0$. Phương trình chỉ mô tả một điểm.
+#079
+3 So với dạng $(x-a)^2+(y-b)^2=R^2$. Kiểm tra dấu cộng, hệ số và vế phải.
+A Giữa hai bình phương là dấu trừ. Đường tròn phải có tổng hai bình phương.
+C Hai bình phương có hệ số $1$ và $5$, không bằng nhau.
+D Vế phải là số âm nhưng tổng hai bình phương không âm. Không có điểm nào thỏa mãn.
+#090
+3 Loại phương án có tích $xy$ và phương án có hai hệ số khác nhau. Sau đó tính $a^2+b^2-c$.
+A Phương trình có số hạng $-4xy$. Phương trình đường tròn không có tích $xy$.
+B Hệ số của $x^2$ là $1$, của $y^2$ là $2$, không bằng nhau.
+C Ở đây $a=7$, $b=-1$, $c=2018$ nên $a^2+b^2-c<0$.
+#096
+3 Loại phương án có hai hệ số khác nhau. Sau đó tính $a^2+b^2-c$ cho các phương án còn lại.
+A Hệ số của $x^2$ là $2$, của $y^2$ là $1$, không bằng nhau.
+B Ở đây $a=-3$, $b=0$, $c=16$ nên $a^2+b^2-c=-7<0$.
+C Ở đây $a=1$, $b=4$, $c=20$ nên $a^2+b^2-c=-3<0$.
+#111
+3 Đề hỏi phương trình không phải đường tròn. Tìm phương án có $a^2+b^2-c\le0$.
+A Ở đây $a=0$, $b=50$, $c=1$ nên $a^2+b^2-c=2499>0$. Đây là đường tròn.
+B Ở đây $a=0$, $b=\d{1}{2}$, $c=0$ nên $a^2+b^2-c=\d{1}{4}>0$. Đây là đường tròn.
+C Viết lại $x^2+y^2=2$. Đây là đường tròn tâm $O$, bán kính $\sqrt2$.
+#135
+3 Loại phương án có hai hệ số khác nhau. Sau đó tính $a^2+b^2-c$ cho các phương án còn lại.
+A Hệ số của $x^2$ là $4$, của $y^2$ là $1$, không bằng nhau.
+C Hệ số của $x^2$ là $1$, của $y^2$ là $2$, không bằng nhau.
+D Ở đây $a=1$, $b=4$, $c=20$ nên $a^2+b^2-c=-3<0$.
+#138
+3 Nếu hai hệ số bằng nhau nhưng khác $1$ thì chia hai vế cho hệ số đó. Sau đó tính $a^2+b^2-c$.
+A Hệ số của $x^2$ là $2$, của $y^2$ là $1$, không bằng nhau.
+B Hệ số của $x^2$ là $1$, của $y^2$ là $2$, không bằng nhau.
+C Ở đây $a=1$, $b=4$, $c=18$ nên $a^2+b^2-c=-1<0$.
+#076,087,113
+1 $AB$ là đường kính. Tâm nằm ở đâu, bán kính bằng bao nhiêu phần của $AB$?
+2 Tâm là trung điểm của $AB$. Bán kính bằng nửa $AB$ nên $R^2=\d{AB^2}{4}$.
+#076
+3 Tâm là $(1;-1)$ và $AB^2=4^2+6^2=52$. Tính $R^2$ rồi viết phương trình.
+B Vế phải là $AB^2$. Bán kính chỉ bằng nửa đường kính.
+C Hai tọa độ của tâm bị sai dấu trong ngoặc.
+D Vế phải phải là $R^2$, không phải $R$.
+#087
+3 Tâm là $(1;3)$ và $AB^2=6^2+4^2=52$. Tính $R^2$ rồi viết phương trình.
+A Vế phải là $AB^2$. Bán kính chỉ bằng nửa đường kính.
+B Hai tọa độ của tâm bị sai dấu trong ngoặc.
+C Vế phải là $\d{AB^2}{2}$. Bình phương của một nửa là một phần tư.
+#113
+3 Tâm là $(2;1)$ và $AB^2=6^2+6^2=72$. Tính $R^2$ rồi viết phương trình.
+A Tâm $(3;2)$ không phải trung điểm của $AB$. Tính lại $\d{-1+5}{2}$.
+B Tâm $(4;2)$ không phải trung điểm của $AB$. Tính lại $\d{-1+5}{2}$.
+C Vế phải là $AB^2$. Bán kính chỉ bằng nửa đường kính.
+#077,088,119,124,125,129,130,131,133
+1 Tiếp tuyến vuông góc với bán kính tại tiếp điểm. Vectơ nào là vectơ pháp tuyến của tiếp tuyến?
+2 Với tâm $I$ và tiếp điểm $M$, vectơ $\v{IM}$ là vectơ pháp tuyến. Tiếp tuyến đi qua $M$.
+#077
+3 $I(2;-1)$ nên $\v{IM}=(1;3)$. Viết $1(x-3)+3(y-2)=0$ rồi khai triển.
+A Vectơ pháp tuyến $(3;-1)$ vuông góc với $\v{IM}$. Đường này chứa bán kính.
+B Đường này đi qua tâm $I$ chứ không đi qua $M$.
+C Vectơ pháp tuyến $(1;-3)$ không cùng phương với $\v{IM}=(1;3)$.
+#088
+3 Tâm là gốc tọa độ nên $\v{OM}=(3;4)$. Viết $3(x-3)+4(y-4)=0$ rồi khai triển.
+B Vectơ pháp tuyến $(4;3)$ đổi chỗ hai tọa độ của $\v{OM}$.
+C Vectơ pháp tuyến $(3;-4)$ không cùng phương với $\v{OM}=(3;4)$.
+D Đường này đi qua tâm $O$ nên chứa bán kính, không phải tiếp tuyến.
+#119
+3 $I(0;3)$ nên $\v{IM}=(1;0)$. Viết $1(x-1)+0(y-3)=0$.
+A Vectơ pháp tuyến $(1;3)$ là tọa độ của $M$, không phải $\v{IM}$.
+B Thay $M(1;3)$ được $1+1\ne0$ nên đường này không đi qua $M$.
+C Đường này đi qua cả $I$ và $M$ nên chứa bán kính.
+#124
+3 $I(2;-1)$ nên $\v{IM}=(-1;2)$. Viết $-1(x-1)+2(y-1)=0$ rồi khai triển.
+A Thay $M(1;1)$ được $1+1-1\ne0$ nên đường này không đi qua $M$.
+B Vectơ pháp tuyến $(1;2)$ không cùng phương với $\v{IM}=(-1;2)$.
+C Thay $M(1;1)$ được $1-2-1\ne0$. Hệ số tự do bị sai dấu.
+#125
+3 $I(2;-1)$ nên $\v{IM}=(0;2)$. Viết $0(x-2)+2(y-1)=0$ rồi rút gọn.
+A Thay $M(2;1)$ được $4+1-2\ne0$ nên đường này không đi qua $M$.
+B Thay $M(2;1)$ được $1+1\ne0$. Đường này đi qua tâm $I$.
+C Đường này đi qua $M$ nhưng $(2;-1)$ không cùng phương với $\v{IM}=(0;2)$.
+#129
+3 $I(-3;2)$ nên $\v{IM}=(2;2)$. Viết $2(x+1)+2(y-4)=0$ rồi rút gọn.
+A Thay $M(-1;4)$ được $-1+4+1\ne0$ nên đường này không đi qua $M$.
+B Vectơ pháp tuyến $(2;-2)$ không cùng phương với $\v{IM}=(2;2)$.
+C Vectơ pháp tuyến $(1;-2)$ không cùng phương với $\v{IM}=(2;2)$.
+#130
+3 $I(-5;1)$ nên $\v{IK}=(4;-2)$. Viết $4(x+1)-2(y+1)=0$ rồi rút $y$ theo $x$.
+B Thay $K(-1;-1)$ được $1-4=-3\ne-1$ nên đường này không đi qua $K$.
+C Thay $K(-1;-1)$ được $-2+11=9\ne-1$ nên đường này không đi qua $K$.
+D Đường này đi qua $K$ nhưng hệ số góc $5$ không khớp với phương trình ở bước 3.
+#131
+3 $I(1;2)$ nên $\v{MI}=(3;4)$. Viết $3(x+2)+4(y+2)=0$ rồi khai triển.
+A Thay $M(-2;-2)$ được $6+8+14\ne0$ nên đường này không đi qua $M$.
+B Thay $M(-2;-2)$ được $6+8+11\ne0$ nên đường này không đi qua $M$.
+D Thay $M(-2;-2)$ được $-6-8+15\ne0$ nên đường này không đi qua $M$.
+#133
+3 Tâm $I(1;0)$, bán kính $1$ và $IM=1$ nên $M$ thuộc đường tròn. Dùng $\v{IM}=(0;1)$ làm vectơ pháp tuyến.
+B Đường này đi qua cả $I$ và $M$ nên chứa bán kính.
+C Vectơ pháp tuyến $(2;-1)$ không cùng phương với $\v{IM}=(0;1)$.
+D Vectơ pháp tuyến $(1;1)$ không cùng phương với $\v{IM}=(0;1)$.
+#078
+1 Vế phải của phương trình đường tròn là $R$ hay $R^2$?
+2 Dạng chuẩn là $(x-a)^2+(y-b)^2=R^2$ với tâm $(a;b)$.
+3 So $R^2=9$ với giá trị của $R$ ghi trong từng bước.
+B Ngoặc $(x-2)$ và $(y+1)$ cho tâm $(2;-1)$. Bước này đúng.
+C Thay $(5;-1)$ được $3^2+0^2=9$ nên điểm này thuộc đường tròn. Bước này đúng.
+D $3^2+0^2=9$. Bước này đúng.
+#081,101,106,128
+1 Đường tròn tiếp xúc với một đường thẳng. Bán kính bằng khoảng cách nào?
+2 Bán kính bằng khoảng cách từ tâm đến tiếp tuyến: $R=\d{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$.
+#081
+3 Tính $\d{|6\cdot3+8\cdot(-2)-10|}{\sqrt{6^2+8^2}}$ rồi rút gọn.
+B Số này ứng với tử số bằng $2$. Còn thiếu hệ số tự do $-10$.
+C Số này ứng với tử số bằng $12$. Tính lại $18-16-10$ rồi lấy giá trị tuyệt đối.
+D Số này ứng với tử số $44$. Tung độ của tâm là $-2$ nên $8\cdot(-2)$ là số âm.
+#101
+3 Tính $\d{|3\cdot1+4\cdot3|}{\sqrt{3^2+4^2}}$.
+A Tử số không phải $3$. Còn thiếu phần $4\cdot3$.
+B Tử số là $15$, mẫu số là $5$. Thương của chúng lớn hơn $1$.
+D Đây mới là tử số. Còn phải chia cho $\sqrt{3^2+4^2}$.
+#106
+3 Tâm là $(1;3)$. Tính $\d{|5\cdot1+12\cdot3-60|}{\sqrt{5^2+12^2}}$.
+A Mẫu số $\sqrt{5^2+12^2}=13$ là số nguyên nên kết quả là số hữu tỉ.
+C Mẫu số $\sqrt{5^2+12^2}=13$ là số nguyên nên kết quả là số hữu tỉ.
+D Mẫu số $\sqrt{5^2+12^2}=13$ là số nguyên nên kết quả là số hữu tỉ.
+#128
+2 Mọi tiếp tuyến đều cách tâm một khoảng bằng bán kính. Vế phải của phương trình là $R^2$.
+3 Từ $R^2=10$ suy ra $R$, rồi so với $d(I,\Delta)$.
+A Số $5$ là nửa của $10$. Muốn có $R$ thì phải lấy căn, không chia đôi.
+C Số $10$ là $R^2$. Còn phải lấy căn bậc hai.
+D Vế phải của phương trình là $10$, không phải $5$.
+#082,086,112,114,115,117,089
+1 Phương trình đường tròn cần tâm và $R^2$. Tâm đã biết, còn phải tìm $R^2$.
+#082
+2 Đường tròn đi qua $A$ nên $R^2=IA^2=(x_A-x_I)^2+(y_A-y_I)^2$.
+3 Tính $(-5+3)^2+(8-6)^2$. Trong ngoặc viết $x-(-3)$ và $y-6$.
+A Hai tọa độ của tâm bị sai dấu trong ngoặc.
+B Vế phải phải là $R^2$, không phải $R$.
+C Hai tọa độ của tâm bị sai dấu, và vế phải là $R$ thay vì $R^2$.
+#086
+2 Đường tròn đi qua $A$ nên $R^2=IA^2=(x_A-x_I)^2+(y_A-y_I)^2$.
+3 Tính $(2+1)^2+(7-3)^2$. Trong ngoặc viết $x-(-1)$ và $y-3$.
+A Hai tọa độ của tâm bị sai dấu trong ngoặc.
+B Vế phải phải là $R^2$, không phải $R$.
+D Hai tọa độ của tâm bị sai dấu, và vế phải là $R$ thay vì $R^2$.
+#112
+2 Dạng chuẩn là $(x-a)^2+(y-b)^2=R^2$ với tâm $(a;b)$.
+3 Thay $a=3$, $b=-7$, $R=3$. Chú ý $y-(-7)$ và $R^2$.
+A Vế phải phải là $R^2$, không phải $R$.
+B Hai tọa độ của tâm bị sai dấu trong ngoặc.
+D Hoành độ của tâm là $3$ nên trong ngoặc phải là $x-3$.
+#114
+2 Đường tròn đi qua $A$ nên $R^2=IA^2=(x_A-x_I)^2+(y_A-y_I)^2$.
+3 Tính $(-3-3)^2+(-1+7)^2$. Trong ngoặc viết $x-3$ và $y-(-7)$.
+A Vế phải phải là $R^2$, không phải $R$.
+C Hai tọa độ của tâm bị sai dấu trong ngoặc.
+D Hoành độ của tâm bị sai dấu trong ngoặc, và vế phải là $R$ thay vì $R^2$.
+#115
+2 Đọc tâm $I(1;2)$ từ phương trình $(C_1)$. Đường tròn $(C)$ đi qua $A$ nên $R^2=IA^2$.
+3 Tính $(3-1)^2+(4-2)^2$ rồi viết phương trình.
+A Số $10$ là bình phương bán kính của $(C_1)$. Bán kính của $(C)$ là $IA$.
+C Hai tọa độ của tâm bị sai dấu trong ngoặc.
+D Tâm bị sai dấu, và $10$ là bình phương bán kính của $(C_1)$.
+#117
+2 Đường tròn tiếp xúc với $d$ nên $R$ bằng khoảng cách từ $A$ đến $d$.
+3 $R=\d{|3\cdot2-4\cdot(-5)-1|}{\sqrt{3^2+4^2}}=\d{25}{5}$. Bình phương lên rồi viết phương trình.
+B Hai tọa độ của tâm bị sai dấu trong ngoặc.
+C Vế phải phải là $R^2$, không phải $R$.
+D Hai tọa độ của tâm bị sai dấu, và vế phải là $R$ thay vì $R^2$.
+#089
+2 Đường tròn tiếp xúc với đường thẳng nên $R$ bằng khoảng cách từ $I$ đến đường thẳng đó.
+3 $R=\d{|1+2-6|}{\sqrt{1^2+1^2}}=\d{3}{\sqrt2}$. Bình phương lên rồi viết phương trình.
+A Số $3$ là tử số của khoảng cách. Còn phải chia cho $\sqrt2$ rồi bình phương.
+B Số $9$ là bình phương của tử số. Còn phải chia cho bình phương của $\sqrt2$.
+D Hai tọa độ của tâm bị sai dấu trong ngoặc.
+#085,091,092,109,110,137
+1 So phương trình với dạng $x^2+y^2-2ax-2by+c=0$. Đọc $a$, $b$, $c$ trước.
+2 Tâm là $(a;b)$ và bán kính là $\sqrt{a^2+b^2-c}$.
+#085
+3 Từ $-2a=-6$ và $-2b=4$ suy ra $a=3$, $b=-2$, còn $c=-12$. Tính $\sqrt{a^2+b^2-c}$.
+A Tính lại $9+4-c$ với $c=-12$. Trừ một số âm là cộng.
+C Tính lại $9+4-c$ với $c=-12$ rồi lấy căn. $6^2$ lớn hơn kết quả này.
+D Tính lại $9+4-c$ với $c=-12$ rồi lấy căn. $7^2$ lớn hơn kết quả này.
+#091
+3 Ở đây $a=0$ và $c=0$. Tìm $b$ từ $-2b=-5$ rồi tính $\sqrt{a^2+b^2-c}$.
+A Bình phương bán kính là $\left(\d{5}{2}\right)^2$, không phải $5$.
+B Hệ số của $y$ là $-5=-2b$ nên $b$ chỉ bằng một nửa của $5$. Sau đó còn phải lấy căn.
+C Bình phương bán kính là $\left(\d{5}{2}\right)^2=\d{25}{4}$. Còn phải lấy căn.
+#092
+3 Từ $-2a=-2$ và $-2b=10$ tìm $a$ và $b$.
+A Hệ số của $y$ là $10=-2b$ nên $b$ là số âm.
+B Hai tọa độ đều bị sai dấu.
+D Hệ số của $x$ là $-2=-2a$ nên $a$ là số dương.
+#109
+3 Từ $-2a=-2$ và $-2b=6$ tìm $a$ và $b$.
+A Đây là hai hệ số của $x$ và $y$. Còn phải chia cho $-2$.
+B Hai tọa độ đều bị sai dấu.
+C Hai hệ số phải chia cho $-2$, không chỉ đổi dấu.
+#110
+3 Từ $-2a=-2$ và $-2b=6$ suy ra $a=1$, $b=-3$, còn $c=-8$. Tính $\sqrt{a^2+b^2-c}$.
+A Hệ số của $x$ là $-2=-2a$ nên hoành độ của tâm là số dương.
+C Tâm đúng, nhưng bán kính sai. $a^2+b^2-c=1+9+8$, vì trừ một số âm là cộng.
+D Hệ số của $y$ là $6=-2b$ nên tung độ của tâm là số âm.
+#137
+3 Chia hai vế cho $3$ được $x^2+y^2-2x+4y-4=0$. Tìm $a$, $b$, $R$ rồi cộng.
+A Hai vế chưa được chia cho $3$ khi tính bán kính. Tâm cũng bị sai dấu.
+B Hai vế chưa được chia cho $3$ khi tính bán kính.
+C Số này là $-1+2+3$. Hai tọa độ của tâm đều bị sai dấu.
+#094,102,098
+1 Khoảng cách từ tâm đến đường thẳng quyết định độ dài dây cung.
+#094
+2 Dây cung dài nhất là đường kính. Khi đó đường thẳng đi qua điểm nào?
+3 $d'$ có dạng $3x-4y+c=0$ và đi qua tâm $I(-1;3)$. Thay tọa độ $I$ để tìm $c$.
+A Vectơ pháp tuyến $(4;3)$ không cùng phương với $(3;-4)$ nên không song song với $d$.
+B Thay $I(-1;3)$ được $-3-12+25\ne0$ nên đường này không đi qua tâm.
+D Vectơ pháp tuyến $(4;3)$ không cùng phương với $(3;-4)$ nên không song song với $d$.
+#098
+2 Tâm là $(1;1)$ và $R=\sqrt{1+1+23}$. Thay tâm vào phương trình đường thẳng.
+3 $1+1-2=0$ nên đường thẳng đi qua tâm. Dây cung khi đó là gì của đường tròn?
+B Đường thẳng đi qua tâm nên dây cung là đường kính. Tính lại $R$ rồi nhân đôi.
+C Đường thẳng đi qua tâm nên dây cung là đường kính. Tính lại $R$ rồi nhân đôi.
+D Đường thẳng đi qua tâm nên dây cung là đường kính. Tính lại $R$ rồi nhân đôi.
+#102
+2 Tâm là $I(a;b)$. Thay tọa độ $I$ vào phương trình đường thẳng.
+3 $a+b-a-b=0$ nên đường thẳng đi qua tâm. Dây cung khi đó là gì của đường tròn?
+B Số này ứng với đường thẳng cách tâm một khoảng $\d{R\sqrt2}{2}$. Ở đây khoảng cách bằng $0$.
+C Đường thẳng đi qua tâm nên dây cung phải dài hơn bán kính.
+D Đây là bán kính. Dây cung đi qua tâm dài gấp đôi.
+#095
+1 Giao điểm thỏa mãn cả hai phương trình. Thử tọa độ hoặc giải hệ.
+2 Từ $x-2y+3=0$ suy ra $x=2y-3$. Thay vào phương trình đường tròn.
+3 Rút gọn được $y^2-4y+3=0$. Tìm hai giá trị $y$ rồi tính $x$.
+B Thay $(3;-3)$ vào đường thẳng được $3+6+3\ne0$.
+C Thay $(1;1)$ vào đường thẳng được $1-2+3\ne0$.
+D Thay $(2;1)$ vào đường thẳng được $2-2+3\ne0$.
+#097
+1 Xét dấu của vế trái $f(x;y)=x^2+y^2-4x+6y-3$ tại từng điểm.
+2 $f>0$ thì điểm nằm ngoài đường tròn, $f<0$ thì điểm nằm trong. Giao với trục tung thì cho $x=0$.
+3 Tính $f(1;1)$ và $f(0;0)$, rồi đếm số nghiệm của $y^2+6y-3=0$.
+A Mệnh đề (I) đúng nhưng chưa đủ. Thử $f(0;0)$ và phương trình khi $x=0$.
+B Mệnh đề (II) đúng nhưng chưa đủ. Thử $f(1;1)$ và phương trình khi $x=0$.
+C Mệnh đề (III) đúng nhưng chưa đủ. Thử $f(1;1)$ và $f(0;0)$.
+#099
+1 Trừ hai phương trình cho nhau thì mất $x^2$ và $y^2$. Kết quả là một phương trình đường thẳng.
+2 Trừ vế với vế được $4x+4y-8=0$, tức $x+y=2$. Kết hợp với $x^2+y^2=4$.
+3 Thay $y=2-x$ vào $x^2+y^2=4$ rồi giải phương trình bậc hai.
+A Điểm $(\sqrt2;\sqrt2)$ có tổng hai tọa độ là $2\sqrt2\ne2$.
+B Điểm $(0;-2)$ có tổng hai tọa độ là $-2\ne2$.
+D Điểm $(-2;0)$ có tổng hai tọa độ là $-2\ne2$.
+#100,103
+1 So sánh khoảng cách hai tâm với tổng và hiệu hai bán kính.
+2 Hai đường tròn cắt nhau khi $|R_1-R_2|<I_1I_2<R_1+R_2$. Nếu $I_1I_2>R_1+R_2$ thì chúng ở ngoài nhau.
+#100
+3 $I_1I_2=\sqrt{10^2+16^2}$ còn $R_1+R_2=2+1$. So sánh hai số này.
+A Muốn cắt nhau thì khoảng cách hai tâm phải nhỏ hơn $3$. Ở đây nó lớn hơn $18$.
+C Tiếp xúc ngoài thì khoảng cách hai tâm phải bằng $3$.
+D Tiếp xúc trong thì khoảng cách hai tâm phải bằng $2-1$.
+#103
+3 $I_1(2;0)$, $R_1=2$ và $I_2(0;-4)$, $R_2=4$. Tính $I_1I_2=\sqrt{2^2+4^2}$ rồi so với $2$ và $6$.
+A Tiếp xúc trong thì khoảng cách hai tâm phải bằng $4-2$.
+B Khoảng cách hai tâm là $\sqrt{20}$, nhỏ hơn tổng hai bán kính là $6$.
+D Tiếp xúc ngoài thì khoảng cách hai tâm phải bằng $4+2$.
+#104
+1 Tiếp điểm $H$ là hình chiếu của tâm $I$ lên $d$. Viết phương trình $IH$ trước.
+2 $IH$ vuông góc với $d$ nên có dạng $4x+3y+c=0$. Thay $I(-1;3)$ được $c=-5$.
+3 Giải hệ $4x+3y-5=0$ và $3x-4y+5=0$.
+A Thay vào $d$: $-\d{3}{5}+\d{28}{5}+5\ne0$ nên điểm này không thuộc $d$.
+C Thay vào $d$: $\d{3}{5}+\d{28}{5}+5\ne0$ nên điểm này không thuộc $d$.
+D Thay vào $d$: $-\d{3}{5}-\d{28}{5}+5\ne0$ nên điểm này không thuộc $d$.
+#105
+1 Nối tâm với tiếp điểm. Tam giác tạo bởi $M$, tâm và tiếp điểm có gì đặc biệt?
+2 Tam giác vuông tại tiếp điểm nên độ dài tiếp tuyến bằng $\sqrt{IM^2-R^2}$.
+3 $I(1;-4)$, $R^2=1+16+23=40$ và $IM^2=7^2+1^2=50$. Thay vào công thức.
+A Đây là $IM^2-R^2$. Còn phải lấy căn bậc hai.
+B Số này là $\sqrt{40}$, tức bán kính của đường tròn.
+C Số này bằng một nửa kết quả. Công thức không chia cho $2$.
+#107
+1 Tâm và bán kính của $(T)$ là gì? So $IA$ với bán kính để biết tam giác $ABC$ có gì đặc biệt.
+2 $I(-1;2)$, $R=5$ và $IA=10$. Vì $IA=2R$ nên góc $BAC$ bằng $60^\circ$ và tam giác $ABC$ đều.
+3 $AB=\sqrt{10^2-5^2}=5\sqrt3$ nên bán kính nội tiếp là $\d{AB\sqrt3}{6}=\d{5}{2}$. Tâm cách $A$ một khoảng $5$ trên đoạn $AI$, tức là trung điểm của $AI$.
+B Trung điểm của $AI$ có tung độ $\d{-6+2}{2}$, là số âm.
+C Trung điểm của $AI$ có hoành độ $\d{5-1}{2}$, là số dương.
+D Tâm $(-2;2)$ không nằm trên đoạn $AI$. Tính lại trung điểm của $AI$.
+#108
+1 Biết tâm, bán kính và đường thẳng. Nửa dây cung tính bằng định lí Pythagore.
+2 Khoảng cách từ $I(1;-3)$ đến $\Delta$ là $d=\d{|1-3+1|}{\sqrt2}=\d{1}{\sqrt2}$. Dây cung $AB=2\sqrt{R^2-d^2}$.
+3 Thay $R^2=10$ và $d^2=\d{1}{2}$ rồi đưa số $2$ vào trong căn.
+A Đây là $R^2-d^2$. Còn phải lấy căn rồi nhân đôi.
+C $\sqrt{R^2-d^2}=\sqrt{\d{19}{2}}$, không phải $\d{\sqrt{19}}{2}$. Sau đó còn phải nhân đôi.
+D Đây mới là nửa dây cung. Còn phải nhân đôi.
+#116,123
+1 Đường tròn đi qua một điểm thì tọa độ điểm đó thỏa mãn phương trình. Thử lần lượt từng điểm.
+2 Hoặc đặt $x^2+y^2-2ax-2by+c=0$ rồi thay ba điểm để có hệ ba phương trình.
+#116
+3 Thay $A(1;7)$ trước: $1+49$ cộng các số hạng còn lại phải bằng $0$. Phương án nào qua được thì thử tiếp $B$ và $C$.
+B Thay $A(1;7)$ được $50+2+28-20\ne0$.
+C Thay $A(1;7)$ được $50-2+28-20\ne0$.
+D Thay $A(1;7)$ được $50+2-28-20\ne0$.
+#123
+3 Thay $A(-1;1)$ và $B(3;1)$ vào từng phương án. Phương án nào qua được thì thử tiếp $C(1;3)$.
+B Thay $A(-1;1)$ được $2-2-2\ne0$.
+C Thay $A(-1;1)$ được $2+2-2+2\ne0$.
+D Thay $B(3;1)$ được $10+6+2-2\ne0$.
+#118
+1 Đặt tọa độ $N$ theo $\Delta_1$ và $P$ theo $\Delta_2$. Đẳng thức vectơ cho hai phương trình.
+2 $N(n;n+9)$ và $P(p;-2p-1)$. Từ $\v{NQ}=3\v{NP}$ giải được $N(-4;5)$, $P(-2;3)$.
+3 Đường tròn đi qua $M(-6;3)$, $N(-4;5)$, $P(-2;3)$. Thay tọa độ ba điểm vào từng phương án.
+B Thay $M(-6;3)$ được $4+\d{4}{9}$, khác $\d{10}{9}$.
+C Thay $M(-6;3)$ được $100+36$, khác $2$.
+D Thay $M(-6;3)$ được $0$, khác $\d{5}{2}$. Điểm này là tâm của đường tròn ấy.
+#120
+1 Đường tròn nội tiếp hình vuông có tâm là tâm hình vuông. Bán kính bằng nửa cạnh.
+2 Khoảng cách từ $A$ đến $BD$ là nửa đường chéo: $\d{|9+8-7|}{5}=2$. Tâm $I$ là hình chiếu của $A$ lên $BD$.
+3 Nửa đường chéo bằng $2$ nên cạnh là $2\sqrt2$ và bán kính là $\sqrt2$. Tâm là giao điểm của $BD$ với đường $4x-3y-6=0$.
+A Số $4$ là bình phương nửa đường chéo. Bán kính nội tiếp là nửa cạnh.
+B Thay $\left(\d{9}{5};\d{1}{5}\right)$ vào $BD$ được $\d{27}{5}+\d{4}{5}-7\ne0$. Tâm phải nằm trên $BD$.
+C Tâm có hoành độ dương nên trong ngoặc phải là dấu trừ. Số $4$ cũng là bình phương nửa đường chéo.
+#121
+1 Tâm nằm trên trục hoành nên có tọa độ $(a;0)$. Điều kiện nào giúp tìm $a$?
+2 Tâm cách đều $A$ và $B$: $(2-a)^2+25=(4-a)^2+9$.
+3 Giải được $a=-1$, suy ra $R^2=3^2+5^2=34$. Khai triển $(x+1)^2+y^2=34$.
+B Thay $A(2;-5)$ được $29-4+33\ne0$ nên đường tròn này không đi qua $A$.
+C Phương trình có số hạng $2y$ nên tâm nằm trên trục tung.
+D Phương trình có số hạng $-2y$ nên tâm nằm trên trục tung.
+#122
+1 Tìm tọa độ $B$ và $C$ trước. $M$ là trung điểm cho hai phương trình.
+2 $B$ thuộc $d$, $C$ thuộc $d'$ và $M$ là trung điểm của $BC$. Giải được $B\left(2;\d{9}{2}\right)$ và $C\left(5;\d{3}{2}\right)$.
+3 $A$ và $C$ có cùng tung độ nên tâm có hoành độ $3$. Thay tọa độ ba điểm vào từng phương án.
+A Thay $A$ được $1+\d{9}{4}-7-9+\d{15}{4}\ne0$ nên đường tròn này không đi qua $A$.
+B Tâm đúng nhưng bán kính sai. Thay $A$ được vế trái bằng $4+1=5$.
+D Tâm này là điểm $M$. Tam giác $ABC$ vuông tại $A$ thì mới có tâm ở $M$.
+#126
+1 Biết độ dài dây cung và tâm. Tìm khoảng cách từ tâm đến đường thẳng để tính bán kính.
+2 Khoảng cách từ $I(1;1)$ đến $\Delta$ là $\d{|3+4+13|}{5}=4$. Nửa dây cung cũng bằng $4$.
+3 $R^2=4^2+4^2=32$. Khai triển $(x-1)^2+(y-1)^2=32$ rồi chuyển vế.
+A Số hạng $2y$ cho tung độ của tâm là $-1$, khác $1$.
+B Hệ số tự do bị sai dấu. Khi đó $a^2+b^2-c=1+1-30<0$.
+D Các số hạng $2x$ và $2y$ cho tâm $(-1;-1)$, khác $(1;1)$.
+#127
+1 Tâm cách đều ba đỉnh. Hai đỉnh $A$ và $C$ có cùng hoành độ thì tâm nằm trên đường nào?
+2 Đường trung trực của $AC$ là $y=2$ nên $b=2$. Dùng thêm $IA=IB$.
+3 $(1-a)^2+1=(-1-a)^2+9$. Giải tìm $a$ rồi tính $a-b$.
+A Bạn kiểm tra lại dấu của hiệu $a-b$ khi $a$ là số âm.
+C Tính lại $a$ từ $1-2a+1=1+2a+9$. Hiệu $a-b$ là số âm.
+D Tính lại $a$ từ $1-2a+1=1+2a+9$. Khi đó $a$ khác $b$.
+#132
+1 Tiếp tuyến vuông góc với $x+y=0$ thì có dạng nào? Chỉ còn phải tìm hệ số tự do.
+2 Tiếp tuyến có dạng $x-y+c=0$. Khoảng cách từ $O$ đến nó bằng $R=4$.
+3 Giải $\d{|c|}{\sqrt2}=4$. Có hai giá trị $c$ đối nhau.
+A Hai giá trị $c$ phải đối nhau. Ở đây $3\sqrt2$ và $-4\sqrt2$ không đối nhau.
+B Hai đường này song song với $x+y=0$, không vuông góc.
+C Hai đường này song song với $x+y=0$, không vuông góc.
+#136
+1 Vùng giao hàng là một hình tròn. Điểm thuộc vùng khi khoảng cách đến tâm thế nào?
+2 Thay tọa độ từng điểm vào vế trái $(x-1)^2+(y-1)^2$ rồi so với $100$.
+3 Tính vế trái cho bốn điểm. Điểm nào cho kết quả không vượt quá $100$?
+A Thay $M$ được $6^2+9^2=117$, lớn hơn $100$.
+B Thay $N$ được $(-5)^2+(-9)^2=106$, lớn hơn $100$.
+C Thay $P$ được $8^2+(-7)^2=113$, lớn hơn $100$.
+#139
+1 Tâm $I(4;-1)$ và $R=5$. $T_1T_2$ vuông góc với đường nào?
+2 $AT_1=AT_2=\sqrt{IA^2-R^2}=\sqrt{26-25}=1$. Vậy $T_1$ và $T_2$ thuộc đường tròn tâm $A$, bán kính $1$.
+3 Lấy phương trình $(x+1)^2+y^2=1$ trừ phương trình của $(C)$ rồi rút gọn.
+B Hệ số tự do bị sai dấu. $T_1T_2$ phải cách $A(-1;0)$ một khoảng nhỏ hơn $1$.
+C Khoảng cách từ $A(-1;0)$ đến đường này là $\d{27}{\sqrt{104}}$, lớn hơn $1$ nên không cắt đường tròn tâm $A$.
+D Trừ hai phương trình thì hệ số tự do chia hết cho $2$. Rút gọn lại $10x-2y+8=0$.
+#140
+1 Khi gãy, đầu cành cây vạch một cung tròn. Tâm và bán kính của cung là gì?
+2 Lấy gốc cây làm gốc tọa độ thì cung tròn có tâm $A(0;7)$ và bán kính $4$: $x^2+(y-7)^2=16$.
+3 Đỉnh công trình có tung độ $3{,}7$. Thay $y=3{,}7$ rồi tìm $|x|$.
+A Đây là độ dài cành cây. Ở độ cao $3{,}7$ m thì đầu cành không vươn xa tới mức đó.
+B Phải dùng hiệu độ cao $7-3{,}7$, không dùng trực tiếp $7$ hay $3{,}7$.
+C Đây là độ cao của điểm rẽ nhánh. Đề hỏi khoảng cách theo phương ngang.
+#141
+1 Đưa phương trình về dạng $(x-a)^2+(y-b)^2=R^2$. Bán kính phụ thuộc $m$ thế nào?
+2 $R^2=m^2+9-2m$. Đây là một tam thức bậc hai theo $m$.
+3 Viết $R^2=(m-1)^2+8$. Biểu thức này nhỏ nhất khi nào?
+A Với $m=-2$ thì $R^2=9+8$, chưa phải nhỏ nhất.
+C Với $m=\d{1}{2}$ thì $R^2=\d{1}{4}+8$, chưa phải nhỏ nhất.
+D Với $m=2$ thì $R^2=1+8$, chưa phải nhỏ nhất.
+#143,164,189,192,210,215,237,244,245,246,252,261
+1 Đây là elip. Các tiêu điểm nằm trên trục nào, và $c$ tính từ $a$, $b$ ra sao?
+2 Elip $\d{x^2}{a^2}+\d{y^2}{b^2}=1$ với $a>b$ có $c^2=a^2-b^2$. Hai tiêu điểm là $(\pm c;0)$, tiêu cự là $2c$.
+#143
+3 Tính $c^2=36-20$ rồi lấy căn.
+B Số này dùng $c^2=36+20$. Đó là công thức của hypebol.
+C Đây là hai đỉnh trên trục lớn, vì $a=6$.
+D Số $16$ là $c^2$. Còn phải lấy căn bậc hai.
+#164
+3 $a=\sqrt5$ và $c^2=5-4$. Lập tỉ số $\d{2c}{2a}$ rồi khử căn ở mẫu.
+A Số $4$ là $b^2$. Tỉ số cần tìm chỉ dùng $a$ và $c$.
+C Số này ứng với $c=3$. Phải dùng $c^2=5-4$, không dùng $5+4$.
+D Số này ứng với $c=2$. Số $2$ là $b$.
+#189
+3 Chia hai vế cho $6$ được $\d{x^2}{6}+\d{y^2}{2}=1$. Tìm $c^2$ từ hai mẫu số, lấy căn, rồi nhân đôi.
+A Đây mới là $c$. Tiêu cự là $2c$. ;; 2
+B Đưa về dạng chính tắc trước: vế phải phải bằng $1$. Số $3$ chỉ là hệ số của $y^2$.
+C Đây là $a^2$. Tiêu cự là $2c$ với $c^2=a^2-b^2$.
+#192
+3 Ở đây $a^2=4$ và $b^2=1$. Tính $c$ rồi chọn điểm nằm trên trục $Ox$.
+B Trục lớn nằm trên $Ox$ nên tiêu điểm có tung độ bằng $0$.
+C Số này dùng $c^2=4+1$. Đó là công thức của hypebol.
+D Trục lớn nằm trên $Ox$ nên tiêu điểm có tung độ bằng $0$.
+#210
+3 Tính $c^2=25-9$, lấy căn, rồi chọn điểm nằm trên trục $Ox$.
+A Số $16$ là $c^2$. Còn phải lấy căn bậc hai.
+C Trục lớn nằm trên $Ox$ nên tiêu điểm có tung độ bằng $0$.
+D Đây là đỉnh trên trục lớn, vì $a=5$.
+#215
+3 Ở đây $a^2=25$ và $b^2=21$. Tìm $c^2$, lấy căn, rồi nhân đôi.
+A Đây mới là $c$. Tiêu cự là $2c$. ;; 2
+B Đây là $2a$, độ dài trục lớn.
+C Đây là $2b$, độ dài trục nhỏ.
+#237
+3 Tính $c^2=5-4$ rồi chọn cặp điểm nằm trên trục $Ox$.
+A Trục lớn nằm trên $Ox$ nên tiêu điểm có tung độ bằng $0$.
+C Số này dùng $c^2=5+4$. Đó là công thức của hypebol.
+D Tiêu điểm phải nằm trên trục $Ox$, tức tung độ bằng $0$.
+#244
+3 Tính $c^2=36-16$, lấy căn, rồi nhân đôi.
+A Đây là $2a$, độ dài trục lớn.
+B Đây là $2b$, độ dài trục nhỏ.
+C Đây mới là $c$. Tiêu cự là $2c$.
+#245
+3 Tính $c^2=25-16$, lấy căn, rồi nhân đôi.
+A Đây mới là $c$. Tiêu cự là $2c$. ;; 3
+C Đây là $b$. Tiêu cự là $2c$ với $c^2=a^2-b^2$.
+D Đây là $a$. Tiêu cự là $2c$ với $c^2=a^2-b^2$.
+#246
+3 Tính $c^2=9-1$ rồi chọn cặp điểm đối xứng nhau qua $O$ trên trục $Ox$.
+A Hai tiêu điểm phải đối xứng nhau qua $O$. Hai điểm này nằm trên hai trục khác nhau.
+B Hai tiêu điểm phải cùng nằm trên $Ox$. Điểm thứ hai lại nằm trên $Oy$.
+C Hai tiêu điểm phải đối xứng nhau qua $O$. Hai điểm này nằm trên hai trục khác nhau.
+#252
+3 Tính $c^2=49-25$ rồi rút gọn căn.
+A Số này dùng $c^2=49+25$. Đó là công thức của hypebol.
+C $4^2=16$, khác $49-25$.
+D $6^2=36$, khác $49-25$.
+#261
+3 Tính $c^2=12-11$, lấy căn, rồi nhân đôi.
+A Số $11$ là $b^2$. Tiêu cự là $2c$ với $c^2=a^2-b^2$.
+B Số $12$ là $a^2$. Tiêu cự là $2c$ với $c^2=a^2-b^2$.
+D Đây mới là $c$. Tiêu cự là $2c$. ;; 1
+#144
+1 Hai đường tiệm cận của hypebol đi qua gốc tọa độ. Hệ số góc tính từ $a$ và $b$.
+2 Hypebol $\d{x^2}{a^2}-\d{y^2}{b^2}=1$ có tiệm cận $y=\pm\d{b}{a}x$.
+3 Từ $a^2=16$ và $b^2=9$ tìm $a$ và $b$ rồi lập tỉ số.
+A Tỉ số bị đảo ngược thành $\d{a}{b}$. Hệ số góc phải có $b$ ở tử số.
+C Số này là $\d{b^2}{a^2}$. Phải lấy căn trước khi chia.
+D Số này là $\d{c}{a}$ với $c=5$. Tiệm cận không dùng $c$.
+#145,193,195,201,262
+1 So phương trình với dạng $y^2=2px$. Tiêu điểm nằm trên trục nào?
+2 Parabol $y^2=2px$ với $p>0$ có tiêu điểm $F\left(\d{p}{2};0\right)$.
+#145
+3 Từ $2p=6$ tìm $p$, rồi lấy một nửa của $p$.
+A Đây mới là $p$. Hoành độ của tiêu điểm là $\d{p}{2}$.
+B Đây là $2p$. Hoành độ của tiêu điểm là $\d{p}{2}$.
+D Điểm này nằm trên đường chuẩn. Tiêu điểm có hoành độ dương.
+#193
+3 Từ $2p=4$ tìm $p$, rồi lấy một nửa của $p$.
+A Điểm này nằm trên đường chuẩn. Tiêu điểm có hoành độ dương.
+C Trục đối xứng là $Ox$ nên tiêu điểm có tung độ bằng $0$.
+D Trục đối xứng là $Ox$ nên tiêu điểm có tung độ bằng $0$.
+#262
+3 Từ $2p=4$ tìm $p$, rồi lấy một nửa của $p$.
+A Điểm này nằm trên đường chuẩn. Tiêu điểm có hoành độ dương.
+B Trục đối xứng là $Ox$ nên tiêu điểm có tung độ bằng $0$.
+C Trục đối xứng là $Ox$ nên tiêu điểm có tung độ bằng $0$.
+#195
+3 Từ $2p=16$ tìm $p$, rồi lấy một nửa của $p$.
+A Trục đối xứng là $Ox$ nên tiêu điểm có tung độ bằng $0$.
+B Điểm này nằm trên đường chuẩn. Tiêu điểm có hoành độ dương.
+C Trục đối xứng là $Ox$ nên tiêu điểm có tung độ bằng $0$.
+#201
+3 Chia hai vế cho $4$ được $y^2=\d{1}{4}x$, tức $2p=\d{1}{4}$. Tìm $p$ rồi lấy một nửa.
+A Điểm này nằm trên đường chuẩn. Tiêu điểm có hoành độ dương.
+B Số $\d{1}{4}$ là $2p$. Hoành độ của tiêu điểm là $\d{p}{2}$.
+C Số $\d{1}{8}$ là $p$. Hoành độ của tiêu điểm là $\d{p}{2}$.
+#146,216,228,240,253,225
+1 Phương trình chính tắc của elip cần $a^2$ và $b^2$. Đề cho $a$ và $c$ dưới dạng nào?
+2 Độ dài trục lớn là $2a$, tiêu cự là $2c$. Với elip thì $b^2=a^2-c^2$.
+#146
+3 Từ $2a=10$ và $2c=6$ tìm $a$ và $c$. Sau đó tính $b^2=25-9$.
+A Số $34$ là $a^2+c^2$. Với elip phải lấy hiệu.
+B Phương trình này lấy $a=10$, $c=6$. Đó là $2a$ và $2c$.
+D Số $9$ là $c^2$. Dưới $y^2$ phải là $b^2$.
+#216
+3 Từ $2a=10$ và $2c=6$ tìm $a$ và $c$. Sau đó tính $b^2=25-9$.
+A Số $9$ là $c^2$. Dưới $y^2$ phải là $b^2$.
+B Số $100$ là bình phương của $2a$. Dưới $x^2$ phải là $a^2$.
+C Giữa hai phân số là dấu trừ nên đây là hypebol.
+#228,240
+3 $A(5;0)$ là đỉnh trên trục lớn nên $a=5$, còn $c=3$. Tính $b^2=25-9$.
+A Thay $A(5;0)$ được $\d{25}{100}\ne1$ nên elip này không đi qua $A$.
+B Thay $A(5;0)$ được $\d{25}{15}\ne1$ nên elip này không đi qua $A$.
+C Số $9$ là $c^2$. Dưới $y^2$ phải là $b^2$.
+#253
+3 Ở đây $a=5$ và $c=3$. Tính $b^2=25-9$.
+A Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+B Số $9$ là $c^2$. Dưới $y^2$ phải là $b^2$.
+D Giữa hai phân số là dấu trừ nên đây là hypebol.
+#225
+3 Ở đây $a=3$ và $c=1$. Tính $b^2=9-1$.
+A Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+C Khi đó $c^2=9-4=5$, khác $1$.
+D Khi đó $c^2=9-2=7$, khác $1$.
+#147
+1 Bước 3 cho $c^2$. Từ $c^2$ suy ra $c$ thế nào?
+2 Với elip thì $c^2=a^2-b^2$, còn $c$ là căn bậc hai của số đó.
+3 Tính $25-9$ rồi so với $c$ và $c^2$ ở bước 4.
+A $a^2=25$ nên $a=5$. Bước này đúng.
+B $b^2=9$ nên $b=3$. Bước này đúng.
+C Với elip thì $c^2=a^2-b^2$. Bước này đúng.
+#148,242,243
+1 Nhớ lại dạng chính tắc của elip. Dấu giữa hai phân số và vế phải là gì?
+2 Phương trình chính tắc là $\d{x^2}{a^2}+\d{y^2}{b^2}=1$ với $a>b>0$.
+#148
+3 Loại phương án có dấu trừ, phương án chỉ có $y^2$ và phương án có $a=b$.
+A Đây là đường tròn bán kính $2$, vì hai hệ số bằng nhau.
+C Giữa hai phân số là dấu trừ nên đây là hypebol.
+D Chỉ có $y$ ở bậc hai nên đây là parabol.
+#242
+3 Đưa từng phương trình về vế phải bằng $1$, rồi so mẫu số dưới $x^2$ và dưới $y^2$.
+B Ở đây $a^2=\d{1}{5}$ nhỏ hơn $b^2=\d{1}{2}$. Dạng chính tắc cần $a>b$.
+C Vế phải là $-1$ nhưng vế trái không âm. Không có điểm nào thỏa mãn.
+D Giữa hai phân số là dấu trừ nên đây là hypebol.
+#243
+3 Chia hai vế cho $2$ rồi đọc mẫu số dưới $x^2$ và dưới $y^2$.
+A Giữa hai bình phương là dấu trừ nên đây là hypebol.
+B Đây là đường tròn, vì hai hệ số bằng nhau.
+D Phương trình này tương đương $x=\pm\sqrt2\,y$, tức hai đường thẳng.
+#149
+1 Đường cong có mấy nhánh rời nhau?
+2 Đường tròn và elip là đường khép kín. Parabol chỉ có một nhánh.
+3 Hình có hai nhánh đối xứng qua cả hai trục tọa độ. Đường nào có tính chất này?
+A Đường tròn là một đường khép kín, không có hai nhánh rời nhau.
+B Elip là một đường khép kín, không có hai nhánh rời nhau.
+C Parabol chỉ có một nhánh.
+#150,162,163,168,171,172,175,176,177,247,255,260,157,159,160,161
+1 Đây là hypebol. Đưa về dạng chính tắc để đọc $a^2$ và $b^2$.
+2 Hypebol $\d{x^2}{a^2}-\d{y^2}{b^2}=1$ có $c^2=a^2+b^2$. Hai tiêu điểm là $(\pm c;0)$, tiêu cự là $2c$.
+#150
+3 Chia hai vế cho $144$ được $a^2=9$ và $b^2=36$. Tính $c^2=9+36$ rồi rút gọn căn.
+A Số $9$ là $a^2$. Tiêu điểm có hoành độ $\pm c$.
+B Đây là hai đỉnh, vì $a=3$.
+C Số $45$ là $c^2$. Còn phải lấy căn bậc hai.
+#162
+3 Viết $9x^2=\d{x^2}{\frac{1}{9}}$ nên $a^2=\d{1}{9}$ và $b^2=1$. Tính $c^2$ rồi lấy căn.
+B Số này ứng với $c^2=10$. Phải dùng $a^2=\d{1}{9}$, không dùng $9$.
+C Hai tiêu điểm của hypebol này nằm trên $Ox$, không nằm trên $Oy$.
+D Hai tiêu điểm của hypebol này nằm trên $Ox$, không nằm trên $Oy$.
+#163
+3 Tính $c^2=16+9$, lấy căn, rồi nhân đôi.
+A Tính lại $c^2=16+9$. Căn bậc hai của nó là số nguyên.
+C Đây mới là $c$. Tiêu cự là $2c$. ;; 5
+D Tính lại $c^2=16+9$. Căn bậc hai của nó là số nguyên.
+#168
+3 Chia hai vế cho $144$ được $a^2=9$ và $b^2=16$. Tính $c^2=9+16$ rồi lấy căn.
+B Hai tiêu điểm của hypebol này nằm trên $Ox$, không nằm trên $Oy$.
+C Số $4$ là $b$. Tiêu điểm có hoành độ $\pm c$.
+D Hai tiêu điểm của hypebol này nằm trên $Ox$, không nằm trên $Oy$.
+#171
+3 Tính $c^2=4+5$, lấy căn, rồi nhân đôi.
+A Đây mới là $c$. Tiêu cự là $2c$.
+B Đây là $2a$, độ dài trục thực.
+C Tính lại $c=\sqrt{4+5}$ rồi nhân đôi. Kết quả nhỏ hơn $8$.
+#172
+3 Tính $c^2=9+7$ rồi lấy căn.
+A Đây là hai đỉnh, vì $a=3$.
+B $2^2=4$, khác $9+7$.
+D Số $16$ là $c^2$. Còn phải lấy căn bậc hai.
+#175
+3 Ở đây $a^2=1$ và $b^2=1$. Tính $c^2=1+1$, lấy căn, rồi nhân đôi.
+A Số $2$ là $c^2$. Tiêu cự là $2c$.
+C Số này là hai lần $c^2$. Còn thiếu bước lấy căn.
+D Tính lại $c=\sqrt{1+1}$ rồi nhân đôi. Kết quả nhỏ hơn $3$.
+#176
+3 Chia hai vế cho $63$ được $a^2=9$ và $b^2=7$. Tính $c$ rồi nhân đôi.
+B Số $16$ là $c^2$. Tiêu cự là $2c$.
+C Đây mới là $c$. Tiêu cự là $2c$. ;; 4
+D Số $63$ là vế phải của phương trình. Phải đưa về dạng chính tắc trước.
+#177
+3 Chia hai vế cho $16$ được $a^2=4$ và $b^2=16$. Tính $c^2=4+16$ rồi rút gọn căn.
+A Đây là đỉnh, vì $a=2$.
+B Đây là đỉnh, vì $a=2$.
+C Số này dùng $c^2=16-4$. Với hypebol phải lấy tổng.
+#247
+3 Tính $c^2=4+3$ rồi lấy căn. Hai tiêu điểm nằm trên $Ox$.
+A $5^2=25$, khác $4+3$.
+B $5^2=25$, khác $4+3$. Hai tiêu điểm cũng không nằm trên $Oy$.
+C Hai tiêu điểm của hypebol này nằm trên $Ox$, không nằm trên $Oy$.
+#255
+3 Tính $c^2=16+9$ rồi lấy căn.
+B Đây là hai đỉnh, vì $a=4$.
+C Số $3$ là $b$. Tiêu điểm có hoành độ $\pm c$.
+D Số này dùng $c^2=16-9$. Đó là công thức của elip.
+#260
+3 Tính $c^2=5+4$ rồi lấy căn. Hai tiêu điểm nằm trên $Ox$.
+A Số $9$ là $c^2$, và hai tiêu điểm nằm trên $Ox$ chứ không nằm trên $Oy$.
+C Số này dùng $c^2=5-4$. Đó là công thức của elip.
+D Hai tiêu điểm của hypebol này nằm trên $Ox$, không nằm trên $Oy$.
+#157
+3 Tính $c^2=16+12$, rút gọn căn, rồi nhân đôi.
+B Tính lại $c^2=16+12$. Số này ứng với $c^2=5$.
+C Đây là $b$. Khoảng cách hai tiêu điểm là $2c$.
+D Tính lại $c^2=16+12$. Số này ứng với $c^2=2$.
+#159
+3 Chia hai vế cho $100$ được $a^2=1$ và $b^2=4$. Tính $c^2=1+4$, lấy căn, rồi nhân đôi.
+A Tính lại $c^2=1+4$. Số này ứng với $c^2=10$.
+C Tính lại $c^2=1+4$ rồi lấy $2c$. Số này không khớp.
+D Mẫu số dưới $x^2$ là $1$ sau khi chia cho $100$. Tính lại $c^2=1+4$.
+#160
+3 Viết $9x^2=\d{x^2}{\frac{1}{9}}$ nên $a^2=\d{1}{9}$ và $b^2=1$. Tính $c$ rồi nhân đôi.
+B Hai tiêu điểm là hai điểm khác nhau nên khoảng cách phải dương.
+C Đây mới là $c$. Khoảng cách hai tiêu điểm là $2c$.
+D Tính lại $c^2=\d{1}{9}+1$. Số này ứng với $c^2=2$.
+#161
+3 Chia hai vế cho $9$ được $a^2=1$ và $b^2=9$. Tính $c$ rồi nhân đôi.
+B Đây mới là $c$. Tiêu cự là $2c$.
+C Tính lại $c^2=1+9$. Số này ứng với $c^2=2$.
+D Số này dùng $c^2=9-1$. Với hypebol phải lấy tổng.
+#151,169
+1 Điểm thuộc đường cong khi tọa độ thỏa mãn phương trình. Thay từng điểm vào vế trái.
+#151
+2 Vế trái phải bằng đúng $1$. Điểm có tung độ $0$ thì chỉ cần xét $\d{x^2}{25}$.
+3 Tính vế trái tại từng điểm rồi so với $1$.
+A Vế trái tại $N$ bằng $\d{9}{25}$, khác $1$.
+B Vế trái tại $P$ bằng $\d{16}{25}$, khác $1$.
+C Vế trái tại $Q$ bằng $\d{1}{25}+\d{9}{16}$, khác $1$.
+#169
+2 Bốn điểm đều có tung độ $0$ nên chỉ cần xét $\d{x^2}{16}$. Kết quả phải bằng $1$.
+3 Giải $x^2=16$ rồi so với hoành độ của từng điểm.
+B Vế trái bằng $\d{4}{16}$, khác $1$.
+C Vế trái bằng $\d{256}{16}=16$, khác $1$.
+D Vế trái bằng $\d{64}{16}=4$, khác $1$.
+#152,198,202,207,208
+1 Đề cho tiêu điểm hoặc đường chuẩn. Từ đó tìm $p$ rồi viết $y^2=2px$.
+2 Parabol $y^2=2px$ có tiêu điểm $\left(\d{p}{2};0\right)$ và đường chuẩn $x=-\d{p}{2}$.
+#152
+3 Từ $\d{p}{2}=3$ tìm $p$. Hệ số của $x$ là $2p$.
+A Khi đó $\d{p}{2}=5$, khác $3$.
+B Khi đó $\d{p}{2}=2{,}5$, khác $3$.
+D Khi đó $\d{p}{2}=3{,}75$, khác $3$.
+#198
+3 Từ $\d{p}{2}=5$ tìm $p$. Hệ số của $x$ là $2p$.
+B Khi đó $\d{p}{2}=7{,}5$, khác $5$.
+C Khi đó $\d{p}{2}=3{,}75$, khác $5$.
+D Số $10$ là $p$. Hệ số của $x$ phải là $2p$.
+#202
+3 Đường chuẩn là $x=-\d{1}{2}$ nên $\d{p}{2}=\d{1}{2}$. Tìm $p$ rồi tính $2p$.
+A Khi đó $\d{p}{2}=1$, khác $\d{1}{2}$.
+B Số $1$ là $p$. Hệ số của $x$ phải là $2p$.
+C Số $\d{1}{2}$ là $\d{p}{2}$. Hệ số của $x$ phải là $2p$.
+#207
+3 Từ $\d{p}{2}=5$ tìm $p$. Hệ số của $x$ là $2p$.
+A Số $5$ là $\d{p}{2}$. Hệ số của $x$ phải là $2p$.
+B Khi đó $\d{p}{2}$ nhỏ hơn $1$, khác $5$.
+D Dạng chính tắc có $y^2$, không có $x^2$.
+#208
+3 Đường chuẩn là $x=-2$ nên $\d{p}{2}=2$. Tìm $p$ rồi tính $2p$.
+B Số $4$ là $p$. Hệ số của $x$ phải là $2p$.
+C Dạng chính tắc cần $p>0$ nên hệ số của $x$ phải dương.
+D Dạng chính tắc cần $p>0$ nên hệ số của $x$ phải dương.
+#153
+1 Nhớ lại dạng chính tắc của parabol. Biến nào ở bậc hai?
+2 Phương trình chính tắc là $y^2=2px$ với $p>0$.
+3 Tìm phương án có $y$ ở bậc hai, $x$ ở bậc nhất và hệ số của $x$ dương.
+A Cả $x$ và $y$ đều ở bậc nhất nên đây là đường thẳng.
+C Đây là một parabol nhưng có trục đối xứng $Oy$. Dạng chính tắc có trục đối xứng $Ox$.
+D Cả $x$ và $y$ đều ở bậc hai, đây là đường tròn.
+#154,158,181,183,186,256
+1 Phương trình chính tắc của hypebol cần $a^2$ và $b^2$. Đề cho $a$ và $c$ dưới dạng nào?
+2 Hypebol có $c^2=a^2+b^2$ nên $b^2=c^2-a^2$.
+#154
+3 Từ $2a=10$ và $c^2=34$ tìm $a^2$. Sau đó tính $b^2=34-25$.
+B Vế phải của phương trình chính tắc là $1$, không phải $-1$.
+C Giữa hai phân số là dấu cộng nên đây là elip.
+D Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+#158
+3 $A_2(4;0)$ là đỉnh nên $a=4$, còn $c=6$. Tính $b^2=36-16$.
+A Thay $A_2(4;0)$ được $\d{16}{9}\ne1$ nên hypebol này không đi qua $A_2$.
+B Thay $A_2(4;0)$ được $\d{16}{25}\ne1$ nên hypebol này không đi qua $A_2$.
+D Thay $A_2(4;0)$ được $\d{16}{4}\ne1$ nên hypebol này không đi qua $A_2$.
+#181
+3 Giao điểm với trục hoành là đỉnh nên $a=2$, còn $c=3$. Tính $b^2=9-4$.
+A Giữa hai phân số là dấu cộng nên đây là elip.
+B Khi đó $c^2=4+1=5$, khác $9$.
+C Giữa hai phân số là dấu cộng nên đây là elip.
+#183
+3 Từ $2c=8$ và $2a=6$ tìm $c$ và $a$. Sau đó tính $b^2=16-9$.
+A Số $25$ là $c^2+a^2$. Dưới $x^2$ phải là $a^2$.
+C Số $25$ là $c^2+a^2$. Với hypebol thì $b^2=c^2-a^2$.
+D Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+#186
+3 $MF_2-MF_1=2a$ cho $a=4$. Từ $MF_1=\left|a+\d{c}{a}x\right|=\d{9}{4}$ với $x=-5$ tìm $c$, rồi tính $b^2$.
+A Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+C Hiệu $\d{41}{4}-\d{9}{4}$ bằng $2a$, từ đó $a^2$ khác $25$.
+D Hiệu $\d{41}{4}-\d{9}{4}$ bằng $2a$, từ đó $a^2$ khác $25$.
+#256
+3 Ở đây $c=13$ và $a=5$. Tính $b^2=169-25$.
+A Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+C Giữa hai phân số là dấu cộng nên đây là elip.
+D Số $169$ là $c^2$. Dưới $x^2$ phải là $a^2$.
+#155,165,174,178,257
+1 Nhớ lại định nghĩa hypebol. Hiệu khoảng cách từ $M$ đến hai tiêu điểm có thay đổi không?
+2 Với mọi điểm $M$ thuộc hypebol, $|MF_1-MF_2|=2a$. Số $a^2$ là mẫu số dưới $x^2$.
+#155
+3 Từ $a^2=16$ tìm $a$, rồi nhân đôi.
+B Số $16$ là $a^2$. Hiệu khoảng cách là $2a$.
+C Đây mới là $a$. Hiệu khoảng cách là $2a$. ;; 4
+D Số $5$ là $b^2$. Hiệu khoảng cách là $2a$.
+#165
+3 Từ $a^2=6$ tìm $a$, rồi nhân đôi.
+A Đây mới là $a$. Hiệu khoảng cách là $2a$.
+B Số $6$ là $a^2$. Hiệu khoảng cách là $2a$.
+D Số này là hai lần $a^2$. Còn thiếu bước lấy căn.
+#174
+3 Từ $a^2=25$ tìm $a$, rồi nhân đôi.
+A Đây mới là $a$. Hiệu khoảng cách là $2a$. ;; 5
+C Đây là $b$. Hiệu khoảng cách là $2a$.
+D Đây là $2b$. Hiệu khoảng cách là $2a$.
+#178
+3 Chia hai vế cho $36$ được $\d{x^2}{9}-\d{y^2}{4}=1$. Tìm $a$ rồi nhân đôi.
+A Số $4$ là $2b$, vì $b^2=4$. Hiệu khoảng cách là $2a$.
+C Tính lại $a$ từ $a^2=9$. Hiệu khoảng cách là $2a$, không phải $4a$.
+D Số này là $\sqrt{9-4}$. Hiệu khoảng cách chỉ phụ thuộc vào $a$.
+#257
+3 Từ $a^2=9$ tìm $a$, rồi nhân đôi.
+A Đây là $b$. Hiệu khoảng cách là $2a$.
+B Đây là $c$, vì $9+16=25$. Hiệu khoảng cách là $2a$.
+D Đây là $2b$. Hiệu khoảng cách là $2a$.
+#156,180
+1 Nhớ lại dạng chính tắc của hypebol. Dấu giữa hai phân số và vế phải là gì?
+2 Phương trình chính tắc là $\d{x^2}{a^2}-\d{y^2}{b^2}=1$ với $a>0$, $b>0$.
+3 Kiểm tra hai điều: giữa hai phân số là dấu trừ, và vế phải là $1$.
+#156
+A Vế phải là $-1$. Dạng chính tắc có vế phải là $1$.
+B Giữa hai phân số là dấu cộng nên đây không phải hypebol.
+C Giữa hai phân số là dấu cộng, và vế phải là số âm. Không có điểm nào thỏa mãn.
+#180
+A Giữa hai phân số là dấu cộng nên đây là elip.
+B Giữa hai phân số là dấu cộng, và vế phải là số âm. Không có điểm nào thỏa mãn.
+C Vế phải là $-1$. Dạng chính tắc có vế phải là $1$.
+#166
+1 Với hypebol, $c$ liên hệ với $a$ và $b$ thế nào? Tiêu cự là $c$ hay $2c$?
+2 $c^2=a^2+b^2$ và hai tiêu điểm là $(\pm c;0)$ nên khoảng cách giữa chúng gấp đôi $c$.
+3 Lấy căn hai vế của $c^2=a^2+b^2$, rồi nhân với $2$.
+B Vế phải đúng là tiêu cự nhưng vế trái ghi $c$. Hai vế lệch nhau một thừa số $2$.
+C Vế phải gấp bốn lần $c$, không khớp với vế trái.
+D Vế phải gấp đôi tiêu cự. Từ $c=\sqrt{a^2+b^2}$ chỉ nhân với $2$.
+#167,184
+1 Hypebol đi qua hai điểm nên có hai phương trình. Đặt hai ẩn mới cho gọn.
+2 Đặt $u=\d{1}{a^2}$ và $v=\d{1}{b^2}$. Thay tọa độ hai điểm được hệ bậc nhất.
+#167
+3 Giải hệ $9u-4v=1$ và $27u-16v=1$ để có $a^2$, $b^2$. Sau đó tính $2\sqrt{a^2+b^2}$.
+B Đây mới là $c$. Tiêu cự là $2c$.
+C Số $5$ là $c^2$. Tiêu cự là $2c$.
+D Số này là hai lần $c^2$. Còn thiếu bước lấy căn.
+#184
+3 Giải hệ $32u-4v=1$ và $36u-5v=1$ rồi suy ra $a^2$ và $b^2$.
+B Thay $A$ được $\d{32}{31}-\d{4}{31}=\d{28}{31}\ne1$.
+C Thay $B$ được $\d{36}{24}-\d{5}{12}=\d{13}{12}\ne1$.
+D Thay $A$ được $\d{32}{32}-\d{4}{8}=\d{1}{2}\ne1$.
+#170
+1 Độ dài trục thực là $2a$. Muốn đọc $a^2$ thì vế phải phải bằng $1$.
+2 Chia hai vế cho $36$ được $\d{x^2}{9}-\d{y^2}{4}=1$.
+3 Từ $a^2=9$ tìm $a$, rồi nhân đôi.
+B Đây mới là $a$. Trục thực dài $2a$. ;; 3
+C Số $9$ là $a^2$. Trục thực dài $2a$.
+D Số $4$ là $2b$, độ dài trục ảo.
+#173,226
+1 Trục lớn gấp $2$ lần trục nhỏ. Từ đó $a$ và $b$ liên hệ thế nào?
+#173
+2 $a=2b$ nên $a^2=4b^2$. Elip đi qua $A(2;-2)$ cho thêm một phương trình.
+3 Thay vào được $\d{4}{4b^2}+\d{4}{b^2}=1$. Tìm $b^2$ rồi tính $a^2$.
+A Khi đó $a^2:b^2=24:16$, khác $4$.
+B Thay $A(2;-2)$ được $\d{4}{36}+\d{4}{9}\ne1$ nên elip này không đi qua $A$.
+C Thay $A(2;-2)$ được $\d{4}{16}+\d{4}{4}\ne1$ nên elip này không đi qua $A$.
+#226
+2 $a=2b$ và $2c=4\sqrt3$. Dùng $a^2-b^2=c^2$.
+3 Thay vào được $4b^2-b^2=12$. Tìm $b^2$ rồi tính $a^2$.
+A Khi đó $c^2=36-9=27$, khác $12$.
+B Khi đó $a^2:b^2=36:24$, khác $4$.
+C Khi đó $c^2=24-6=18$, khác $12$.
+#179
+1 Từ hoành độ của $M$ tính được khoảng cách đến hai tiêu điểm. Cần tìm $a$ và $c$ trước.
+2 $a=4$ và $c=\sqrt{16+9}=5$. Với điểm $M(x;y)$ thuộc hypebol, $MF_1=\left|a+\d{c}{a}x\right|$ và $MF_2=\left|a-\d{c}{a}x\right|$.
+3 Thay $x=8$: $\d{c}{a}x=\d{5}{4}\cdot8$. Tính hai giá trị tuyệt đối.
+A Hiệu hai khoảng cách phải bằng $2a=8$. Ở đây hiệu là $8\sqrt2$.
+B Hiệu hai khoảng cách phải bằng $2a=8$. Ở đây hiệu là $2\sqrt5$.
+D Hiệu hai khoảng cách bằng $8$, nhưng tính lại $4+10$ và $10-4$ thì không ra hai số này.
+#182
+1 Hình chữ nhật cơ sở của elip có các đỉnh $(\pm a;\pm b)$. Điểm $M$ cho biết điều gì?
+2 $M(4;3)$ là một đỉnh nên $a$ và $b$ lần lượt là hoành độ và tung độ của $M$.
+3 Bình phương hai tọa độ của $M$ rồi đặt dưới $x^2$ và $y^2$.
+B Khi đó $b=2$, khác tung độ của $M$.
+C Số $3$ là $b$. Dưới $y^2$ phải là $b^2$.
+D Khi đó $a=3$ và $b=2$, không khớp với tọa độ của $M$.
+#185
+1 Góc $F_1MF_2$ vuông. $O$ là trung điểm của $F_1F_2$ nên $OM$ bằng bao nhiêu?
+2 $OM=\d{F_1F_2}{2}=c$. Tính $OM^2=\d{544}{25}+\d{81}{25}=25$ nên $a^2+b^2=25$.
+3 $M$ thuộc $(H)$ cho $\d{544}{25a^2}-\d{81}{25b^2}=1$. Kết hợp với $a^2+b^2=25$ để tìm $a$ và $b$.
+B Tìm lại $a$ và $b$: chúng là hai số nguyên có tổng bình phương $25$. Tích của chúng khác $15$.
+C Tìm lại $a$ và $b$: chúng là hai số nguyên có tổng bình phương $25$. Tích của chúng khác $20$.
+D Tìm lại $a$ và $b$: chúng là hai số nguyên có tổng bình phương $25$. Tích của chúng khác $10$.
+#187,227
+1 Đường chuẩn của elip liên hệ với $a$ và $c$ thế nào?
+2 Hai đường chuẩn là $x=\pm\d{a^2}{c}$.
+#187
+3 Từ $2\cdot\d{a^2}{c}=\d{50}{3}$ và $2c=6$ tìm $a^2$. Sau đó tính $b^2=a^2-c^2$.
+A Khi đó $c^2=64-25=39$, khác $9$.
+B Khi đó $c^2=89-64=25$, khác $9$.
+D Khi đó $c^2=16-7=9$ đúng, nhưng $\d{2a^2}{c}=\d{32}{3}$, khác $\d{50}{3}$.
+#227
+3 Ở đây $\d{a^2}{c}=4$ và $c=1$. Tìm $a^2$ rồi tính $b^2=a^2-c^2$.
+B Khi đó $\d{a^2}{c}=16$, khác $4$.
+C Khi đó $c^2=16-9=7$, khác $1$.
+D Khi đó $\d{a^2}{c}=9$, khác $4$.
+#188
+1 Nhớ lại định nghĩa elip. Tổng khoảng cách từ $M$ đến hai tiêu điểm có thay đổi không?
+2 Với mọi điểm $M$ thuộc elip, $MF_1+MF_2=2a$. Số $a^2$ là mẫu số dưới $x^2$.
+3 Từ $a^2=9$ tìm $a$, rồi nhân đôi.
+A Số $5$ là $c^2=9-4$. Tổng khoảng cách là $2a$.
+C Đây mới là $a$. Tổng khoảng cách là $2a$. ;; 3
+D Đây là $b$. Tổng khoảng cách là $2a$.
+#190,191,241
+1 Tìm $a$, $b$, $c$ trước. Sau đó kiểm tra từng khẳng định.
+2 Elip có $c^2=a^2-b^2$. Trục lớn dài $2a$, trục nhỏ dài $2b$, tiêu cự là $2c$.
+#190
+3 Ở đây $a=5$, $b=3$, $c=4$. Đề hỏi khẳng định sai, chú ý phân biệt $b$ với $2b$.
+A $c=4$ nên hai tiêu điểm là $(\pm4;0)$. Khẳng định này đúng.
+B $c=4$ và $a=5$. Khẳng định này đúng.
+C $a=5$ nên $(-5;0)$ là một đỉnh. Khẳng định này đúng.
+#191
+3 Ở đây $a=3$, $b=2$ và $c^2=9-4$. Tâm sai là $\d{c}{a}$.
+B Trục lớn nằm trên $Ox$ nên tiêu điểm có tung độ bằng $0$.
+C Số $9$ là $a^2$. Trục lớn dài $2a$.
+D Trục lớn nằm trên $Ox$ nên hai đỉnh này phải có tung độ bằng $0$.
+#241
+3 Chia hai vế cho $36$ được $a^2=9$ và $b^2=4$. Đề hỏi mệnh đề sai, chú ý phân biệt $c$ với $2c$.
+A $c^2=9-4=5$ và $a=3$. Mệnh đề này đúng.
+B $a=3$ nên trục lớn dài $2\cdot3$. Mệnh đề này đúng.
+C $b=2$ nên trục nhỏ dài $2\cdot2$. Mệnh đề này đúng.
+#194,203,205
+1 Nhớ lại tiêu điểm, đường chuẩn và trục đối xứng của parabol $y^2=2px$.
+2 Tiêu điểm là $\left(\d{p}{2};0\right)$, đường chuẩn là $x=-\d{p}{2}$ và trục đối xứng là $Ox$.
+#194
+3 So từng mệnh đề với ba tính chất trên. Chú ý dấu và biến $x$ hay $y$.
+A Tiêu điểm nằm trên $Ox$ nên tung độ của nó bằng $0$.
+B Đường chuẩn vuông góc với $Ox$ nên phương trình có dạng $x=c$.
+C Tiêu điểm có hoành độ dương vì $p>0$.
+#203
+3 Từ $2p=6$ tìm $\d{p}{2}$. Kiểm tra cả hai phần của mỗi khẳng định.
+A Đường chuẩn đúng nhưng trục đối xứng là $Ox$, không phải $Oy$.
+B Đường chuẩn nằm bên trái trục $Oy$ nên $x$ phải âm.
+C Đường chuẩn đúng nhưng tiêu điểm có hoành độ dương.
+#205
+3 Viết lại $y^2=\d{1}{4}x$ nên $2p=\d{1}{4}$. Tìm $p$ rồi tính $\d{p}{2}$.
+A Trục đối xứng là $Ox$. Đường chuẩn cũng phải là $x=-\d{p}{2}$ với $p=\d{1}{8}$.
+B Đường chuẩn nằm bên trái trục $Oy$ nên $x$ phải âm.
+C Số $\d{1}{4}$ là $2p$. Đường chuẩn và tiêu điểm dùng $\d{p}{2}$.
+#196
+1 Elip có bốn đỉnh. Tứ giác tạo bởi chúng là hình gì?
+2 Tứ giác là hình thoi có hai đường chéo $2a$ và $2b$. Diện tích bằng nửa tích hai đường chéo.
+3 Ở đây $a=2$ và $b=1$. Tính $\d{1}{2}\cdot2a\cdot2b$.
+A Đây là tích hai đường chéo. Còn phải chia cho $2$. ;; 4*2
+C Đây là diện tích của một nửa hình thoi. ;; 4*2/4
+D Tính lại nửa tích hai đường chéo $4$ và $2$.
+#197
+1 Đỉnh là trung điểm của đoạn nối tiêu điểm với hình chiếu của nó lên đường chuẩn.
+2 Hình chiếu của $I$ lên $\Delta$ là $P\left(-\d{1}{2};0\right)$ nên tiêu điểm là $F(1;-2)$.
+3 Điểm $M(x;y)$ thuộc parabol khi $MF=d(M,\Delta)$: $100\left[(x-1)^2+(y+2)^2\right]=(6x-8y+3)^2$. Khai triển rồi rút gọn.
+A Thay đỉnh $I\left(\d{1}{4};-1\right)$ được $4+36-24\ne0$ nên đường này không đi qua $I$.
+C Đường chuẩn của parabol này là $x=-1$, khác $\Delta$.
+D Phương trình phải có số hạng $xy$ vì đường chuẩn không song song với trục tọa độ nào.
+#199,200
+1 Đưa phương trình về dạng $y^2=2px$. Đường chuẩn nằm bên nào của trục $Oy$?
+2 Parabol $y^2=2px$ có đường chuẩn $x=-\d{p}{2}$.
+#199
+3 Chia hai vế cho $4$ được $y^2=5x$, tức $2p=5$. Tìm $\d{p}{2}$ rồi đổi dấu.
+A Đây là hoành độ của tiêu điểm. Đường chuẩn có dấu trừ.
+B Đường chuẩn nằm bên trái trục $Oy$ nên $x$ phải âm.
+C Tỉ số bị đảo ngược. Tính lại $\d{p}{2}$ từ $2p=5$.
+#200
+3 Từ $2p=6$ tìm $\d{p}{2}$ rồi đổi dấu.
+A Tỉ số bị đảo ngược. Từ $2p=6$ thì $p=3$.
+B Từ $2p=6$ thì $p=3$. Phải lấy $\d{p}{2}$, không lấy $\d{1}{p}$.
+D Đường chuẩn nằm bên trái trục $Oy$ nên $x$ phải âm.
+#204
+1 Bán kính qua tiêu là khoảng cách từ $M$ đến một tiêu điểm. Nó thay đổi trong khoảng nào?
+2 $MF_1=a+\d{c}{a}x$ với $-a\le x\le a$. Biểu thức này nhỏ nhất khi $x=-a$.
+3 Giá trị nhỏ nhất là $a-c$ với $a=5$ và $c=\sqrt{25-16}$.
+A Tiêu điểm nằm bên trong elip nên khoảng cách từ $M$ đến nó luôn dương.
+B Số này là $a-b$. Giá trị nhỏ nhất phải là $a-c$. ;; 5-4
+C Số này là tâm sai $\d{c}{a}$, không phải một khoảng cách.
+#206
+1 Tìm phương trình đường chuẩn trước. Đường chuẩn vuông góc với $Ox$ nên khoảng cách chỉ phụ thuộc vào hoành độ.
+2 Từ $2p=6$ suy ra đường chuẩn $x=-\d{3}{2}$.
+3 Khoảng cách từ $M(6;36)$ là $\left|6-\left(-\d{3}{2}\right)\right|$.
+B Số này bằng một nửa kết quả. Bạn không cần chia cho $2$.
+C Số này gấp đôi kết quả. Tính lại $6+\d{3}{2}$.
+D Số này không khớp với $6+\d{3}{2}$. Quy đồng rồi cộng lại.
+#209,212
+1 $(P)$ và $\Delta$ luôn cắt nhau tại gốc tọa độ. Tìm giao điểm còn lại theo $p$.
+2 Thay $y=3x$ vào $y^2=2px$ được $9x^2=2px$. Giao điểm thứ hai là $B\left(\d{2p}{9};\d{2p}{3}\right)$ và $OB=\d{2p}{9}\sqrt{10}$.
+#209
+3 Giải $\d{2p}{9}\sqrt{10}=2\sqrt{10}$ để tìm $2p$.
+A Dạng chính tắc cần $p>0$ nên hệ số của $x$ phải dương.
+B Khi đó $\d{2p}{9}=9$, khác $2$.
+C Khi đó $\d{2p}{9}=1$, khác $2$.
+#212
+3 Giải $\d{2p}{9}\sqrt{10}=4\sqrt2$ để tìm $2p$, rồi rút gọn căn.
+A Rút gọn lại $\d{36\sqrt2}{\sqrt{10}}$ bằng cách viết $\sqrt{10}=\sqrt2\cdot\sqrt5$.
+C Rút gọn lại $\d{36\sqrt2}{\sqrt{10}}$ bằng cách viết $\sqrt{10}=\sqrt2\cdot\sqrt5$.
+D Số này chỉ bằng một nửa. Hệ số của $x$ là $2p$, không phải $p$.
+#211
+1 Dây cung vuông góc với $Ox$ nên hai đầu mút đối xứng qua $Ox$. Tọa độ một đầu mút là gì?
+2 Dây dài $8$ và cách $O$ một khoảng $1$ nên một đầu mút là $(1;4)$.
+3 Thay $(1;4)$ vào $y^2=2px$ để tìm $2p$.
+B Thay $x=1$ được $y^2=32$ nên dây cung dài $8\sqrt2$, khác $8$.
+C Thay $x=1$ được $y^2=24$ nên dây cung dài $4\sqrt6$, khác $8$.
+D Thay $x=1$ được $y^2=12$ nên dây cung dài $4\sqrt3$, khác $8$.
+#213
+1 Hai giao điểm đối xứng qua $Ox$. $AB=2$ cho biết tung độ của mỗi giao điểm.
+2 Hai giao điểm là $(t;1)$ và $(t;-1)$ với $t>0$. Thay vào elip để tìm $t$.
+3 $4t^2+6=24$ nên $t=\d{3}{\sqrt2}$. Thay $(t;1)$ vào $y^2=2px$ để tìm $2p$.
+A Khi đó $x=t$ cho $y^2=\d{\sqrt2}{6}\cdot\d{3}{\sqrt2}=\d{1}{2}$, khác $1$.
+C Khi đó $x=t$ cho $y^2=\d{\sqrt2}{12}\cdot\d{3}{\sqrt2}=\d{1}{4}$, khác $1$.
+D Khi đó $x=t$ cho $y^2=\d{\sqrt2}{2}\cdot\d{3}{\sqrt2}=\d{3}{2}$, khác $1$.
+#214,249
+1 Đề hỏi độ dài trục nào? Đọc $a^2$ và $b^2$ từ phương trình.
+2 Trục lớn dài $2a$, trục nhỏ dài $2b$ với $a>b$.
+#214
+3 Từ $b^2=16$ tìm $b$, rồi nhân đôi.
+A Đây là $a$. Trục nhỏ dài $2b$.
+B Đây mới là $b$. Trục nhỏ dài $2b$. ;; 4
+C Số này không phải $b$. Từ $b^2=16$ tìm lại $b$.
+#249
+3 Từ $a^2=25$ tìm $a$, rồi nhân đôi.
+A Số $25$ là $a^2$. Trục lớn dài $2a$.
+B Số này là hai lần $a^2$. Còn thiếu bước lấy căn.
+D Đây mới là $a$. Trục lớn dài $2a$. ;; 5
+#217,219,222,230,232
+1 Đề cho độ dài hai trục. Từ đó tìm $a$ và $b$.
+2 Trục lớn dài $2a$, trục nhỏ dài $2b$. Phương trình là $\d{x^2}{a^2}+\d{y^2}{b^2}=1$.
+#217
+3 Từ $2a=8$ và $2b=6$ viết phương trình chính tắc, rồi nhân hai vế với $144$.
+B Vế phải phải là $144$ khi vế trái là $9x^2+16y^2$.
+C Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+D Hai mẫu số là bình phương của $8$ và $6$. Phải chia đôi trước rồi mới bình phương.
+#219
+3 Từ $2a=12$ và $2b=6$ tìm $a$ và $b$, rồi bình phương.
+A Hai mẫu số là bình phương của $12$ và $6$. Phải chia đôi trước rồi mới bình phương.
+B Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+D Vế phải bằng $0$ thì chỉ có gốc tọa độ thỏa mãn. Hai mẫu số cũng chưa chia đôi độ dài trục.
+#222
+3 Từ $2a=8$ và $2b=6$ tìm $a$ và $b$, rồi bình phương.
+A Hai mẫu số là bình phương của $8$ và $6$. Phải chia đôi trước rồi mới bình phương.
+B Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+C Phương trình này cho $a=\d{1}{3}$ và $b=\d{1}{4}$. Vế phải phải là $144$.
+#230
+3 Từ $2a=8$ và $2b=6$ tìm $a$ và $b$, rồi bình phương.
+A Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+B Hai mẫu số là bình phương của $8$ và $6$. Phải chia đôi trước rồi mới bình phương.
+D Số $7$ là $a^2-b^2$. Dưới $y^2$ phải là $b^2$.
+#232
+3 $A_1A_2=2a=10$ và $B_1B_2=2b=6$. Tìm $a$ và $b$, rồi bình phương.
+A Khi đó $b=4$ nên $B_1B_2=8$, khác $6$.
+B Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+C Vế phải của phương trình chính tắc là $1$, không phải $0$.
+#218
+1 Hình chữ nhật cơ sở có hai cạnh $2a$ và $2b$. Diện tích và chu vi cho hai phương trình.
+2 $2a\cdot2b=8$ và $2(2a+2b)=12$. Rút gọn thành $ab=2$ và $a+b=3$.
+3 Tìm hai số có tổng $3$ và tích $2$. Số lớn là $a$.
+A Số $2$ là $a$. Dưới $x^2$ phải là $a^2$.
+C Khi đó $ab=2\sqrt2$, khác $2$.
+D Khi đó $a=4$ và $b=2$ nên $ab=8$, khác $2$. Hai cạnh là $2a$ và $2b$.
+#220,224,223,229
+1 Tâm sai, tức tỉ số giữa tiêu cự và độ dài trục lớn, bằng $\d{c}{a}$. Kết hợp với dữ kiện còn lại.
+#220,224
+2 Từ $2a=6$ tìm $a$. Từ $\d{c}{a}=\d{1}{3}$ tìm $c$. Sau đó $b^2=a^2-c^2$.
+3 Ở đây $a=3$ và $c=1$. Tính $b^2=9-1$.
+A Khi đó $c^2=9-3=6$, khác $1$.
+#220
+C Khi đó $c^2=9-5=4$ nên $\d{c}{a}=\d{2}{3}$, khác $\d{1}{3}$.
+D Số $6$ là $2a$. Dưới $x^2$ phải là $a^2$.
+#224
+C Dưới $x^2$ phải là $a^2=9$, không phải $19$.
+D Số $6$ là $2a$. Dưới $x^2$ phải là $a^2$.
+#223
+2 Từ $2b=12$ tìm $b$. Từ $\d{c}{a}=\d{4}{5}$ suy ra $c^2=\d{16}{25}a^2$, rồi dùng $a^2-c^2=b^2$.
+3 $a^2-\d{16}{25}a^2=36$, tức $\d{9}{25}a^2=36$. Tìm $a^2$.
+A Dưới $x^2$ là $25$, nhỏ hơn $36$. Dạng chính tắc cần $a>b$.
+B Khi đó $c^2=64-36=28$ nên tâm sai khác $\d{4}{5}$.
+D Khi đó $b^2=25$, khác $36$.
+#229
+2 Hai tiêu điểm cho $c=1$. Từ $\d{c}{a}=\d{1}{5}$ tìm $a$, rồi $b^2=a^2-c^2$.
+3 Ở đây $a=5$. Tính $b^2=25-1$.
+B Vế phải là số âm trong khi vế trái không âm. Không có điểm nào thỏa mãn.
+C Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+D Vế phải là số âm trong khi vế trái không âm. Không có điểm nào thỏa mãn.
+#239
+1 Tổng khoảng cách từ mỗi điểm trên elip đến hai tiêu điểm cho biết đại lượng nào?
+2 Tổng ấy bằng $2a$, còn hai tiêu điểm cho $c=1$. Sau đó $b^2=a^2-c^2$.
+3 Từ $2a=10$ tìm $a$. Tính $b^2=25-1$.
+B Vế phải là số âm trong khi vế trái không âm. Không có điểm nào thỏa mãn.
+C Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+D Vế phải là số âm trong khi vế trái không âm. Không có điểm nào thỏa mãn.
+#221,236
+1 Đề cho $2a$ và $c$. Khoảng cách lớn nhất giữa hai điểm trên elip chính là độ dài trục lớn.
+2 Từ $2a=2\sqrt5$ có $a^2=5$, còn $c=1$. Tính $b^2=a^2-c^2$.
+3 Viết $\d{x^2}{5}+\d{y^2}{b^2}=1$ rồi nhân hai vế với mẫu chung $20$.
+B Chia hai vế cho $12$ được $a^2=3$, khác $5$.
+C Phương trình này cho mẫu số dưới $x^2$ là $4$, dưới $y^2$ là $5$. Hai mẫu số bị đổi chỗ.
+D Chia hai vế cho $12$ thì mẫu số dưới $x^2$ là $\d{12}{5}$, khác $5$.
+#231
+1 Bốn đỉnh tạo thành hình thoi tâm $O$. Góc $60^\circ$ bị trục $Ox$ chia đôi thành hai góc bao nhiêu độ?
+2 Trong tam giác vuông tạo bởi $O$ và hai đỉnh, $b=a\tan30^\circ$ nên $a^2=3b^2$. Tiêu cự $2c=8$ cho $c=4$.
+3 $a^2-b^2=c^2=16$. Thay $a^2=3b^2$ để tìm $b^2$, rồi tính $a^2+b^2$.
+A Đây là $c^2=a^2-b^2$. Đề hỏi tổng $a^2+b^2$. ;; 4^2
+C Số $64$ là bình phương của tiêu cự $2c$. Phải dùng $c=4$. ;; 8^2
+D Số này lấy $a^2-b^2=64$. Tiêu cự bằng $8$ là $2c$ nên $c^2$ nhỏ hơn $64$. ;; 96+32
+#233,234,235,238
+1 Giao điểm của elip với hai trục cho biết $a$ và $b$ thế nào?
+2 Elip cắt $Ox$ tại $(\pm a;0)$ và cắt $Oy$ tại $(0;\pm b)$.
+#233
+3 Đọc $a=3$ và $b=2$ rồi bình phương.
+B Số $5$ là $a^2-b^2$. Dưới $x^2$ phải là $a^2$.
+C Vế phải của phương trình chính tắc là $1$, không phải $0$.
+D Số $5$ là $a^2-b^2$. Dưới $y^2$ phải là $b^2$.
+#234
+3 Đọc $a=6$ và $b=\sqrt{32}$ rồi bình phương.
+A Thay $M(0;\sqrt{32})$ được $\d{32}{4}\ne1$ nên elip này không đi qua $M$.
+C Thay $A_1(6;0)$ được $\d{36}{144}\ne1$ nên elip này không đi qua $A_1$.
+D Vế phải của phương trình chính tắc là $1$, không phải $0$.
+#235
+3 $M(0;3)$ cho $b=3$. Tổng khoảng cách đến hai tiêu điểm là $2a=2\sqrt{34}$. Bình phương $a$ và $b$.
+A Số $25$ là $a^2-b^2$. Dưới $y^2$ phải là $b^2$.
+C Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+D Vế phải của phương trình chính tắc là $1$, không phải $0$.
+#238
+3 $M(0;3)$ cho $b=3$. Khoảng cách lớn nhất giữa hai điểm trên elip là $2a=8$. Bình phương $a$ và $b$.
+A Hai mẫu số bị đổi chỗ. Dưới $x^2$ phải là $a^2$.
+C Hai mẫu số bị đổi chỗ, và $64$ là bình phương của $2a$.
+D Số $64$ là bình phương của $2a$. Dưới $x^2$ phải là $a^2$.
+#248
+1 Đỉnh của hypebol nằm trên trục nào? Đó là giao điểm của hypebol với trục $Ox$.
+2 Hypebol $\d{x^2}{a^2}-\d{y^2}{b^2}=1$ có hai đỉnh $(\pm a;0)$.
+3 Từ $a^2=25$ tìm $a$.
+B Hypebol này không cắt trục $Oy$ nên không có đỉnh trên $Oy$.
+C Số $4$ là $\sqrt{25-9}$. Đỉnh có hoành độ $\pm a$.
+D Hypebol này không cắt trục $Oy$ nên không có đỉnh trên $Oy$.
+#250
+1 Kết quả đúng với mọi đường thẳng đi qua $F$. Hãy thử một vị trí thật đơn giản.
+2 Chọn đường thẳng qua $F$ và vuông góc với $Ox$. Khi đó hoành độ của $M$ và $N$ là $\d{p}{2}$.
+3 Khoảng cách từ $M$ đến $F$ bằng khoảng cách đến đường chuẩn: $FM=\d{p}{2}+\d{p}{2}$. Tính tương tự cho $FN$ rồi cộng hai nghịch đảo.
+A Đây mới là $\d{1}{FM}$ ở vị trí vuông góc. Còn phải cộng $\d{1}{FN}$.
+C Tổng hai nghịch đảo độ dài phải có $p$ ở mẫu số.
+D Tổng hai nghịch đảo độ dài phải có $p$ ở mẫu số.
+#251
+1 Trục $Ox$ hướng lên trên theo trục đối xứng. Vậy độ cao là hoành độ hay tung độ?
+2 Đầu dây cáp cao hơn đỉnh $20$ m và cách trục đối xứng $60$ m nên có tọa độ $(20;60)$.
+3 Thay $x=20$, $y=60$ vào $y^2=2px$ để tìm $2p$.
+A Thay $x=20$ được $y^2=180$, khác $60^2$.
+C Thay $x=20$ được $y^2=900$, khác $60^2$.
+D Phương trình này đi qua $(60;20)$. Hai tọa độ bị đổi vai trò.
+#254,258,259
+1 Biết hoành độ và phương trình của đường cong. Tung độ tìm thế nào?
+#254
+2 Thay $x=3$ được $\d{9}{36}+\d{y^2}{20}=1$. Nửa phía trên nghĩa là $y>0$.
+3 $\d{y^2}{20}=\d{3}{4}$. Tìm $y^2$ rồi lấy căn dương.
+A Khi đó $y^2=5$, ứng với $\d{y^2}{20}=\d{1}{4}$. Tổng hai phân số phải bằng $1$.
+B Khi đó $y^2=20$ nên $\d{y^2}{20}=1$. Tổng hai phân số sẽ lớn hơn $1$.
+C Khi đó $y^2=12$ nên $\d{y^2}{20}=\d{3}{5}$, khác $\d{3}{4}$.
+#258
+2 Thay $x=3$ được $\d{9}{4}-\d{y^2}{5}=1$. Chọn giá trị $y$ dương.
+3 $\d{y^2}{5}=\d{9}{4}-1$. Tìm $y^2$ rồi lấy căn dương.
+A Khi đó $\d{y^2}{5}=\d{9}{20}$, khác $\d{5}{4}$.
+B Khi đó $\d{y^2}{5}=\d{4}{5}$, khác $\d{5}{4}$.
+C Khi đó $\d{y^2}{5}=1$, khác $\d{5}{4}$.
+#259
+2 Thay $x=2$ được $\d{4}{16}+\d{y^2}{9}=1$. Chiều cao là giá trị $y$ dương.
+3 $\d{y^2}{9}=\d{3}{4}$. Tìm $y^2$ rồi lấy căn dương.
+A Khi đó $y^2=\d{9}{2}$ nên $\d{y^2}{9}=\d{1}{2}$, khác $\d{3}{4}$.
+B Khi đó $y^2=6$ nên $\d{y^2}{9}=\d{2}{3}$, khác $\d{3}{4}$.
+C Khi đó $y^2=12$ lớn hơn $9$. Chiều cao của vòm không vượt quá $3$.
