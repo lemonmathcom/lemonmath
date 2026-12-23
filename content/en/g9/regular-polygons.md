@@ -13,7 +13,7 @@ minutes: 20
 
 More than two thousand years ago, Archimedes (287–212 BC) wanted to know how many times longer a circle is than its diameter. He could not measure it directly. So he "trapped" the circle between two **regular polygons** with $96$ sides, one inscribed and one circumscribed, and computed the perimeters of both. The result: $3\frac{10}{71}<\pi<3\frac17$ (according to MacTutor, University of St Andrews).
 
-Why did Archimedes choose *regular* polygons, and not any polygon? Because a regular polygon is completely determined by its number of sides and the radius of its circumcircle. Once we know those two things, we can calculate every other measurement of it. His first tools are exactly what we learn below.
+Why did Archimedes choose *regular* polygons? Think about what you need to work out the perimeter of one. If you know the number of sides and the radius of the circumcircle, you can find the length of one side and hence the perimeter. Let's see how that works.
 
 ## Regular polygons and their angles
 
@@ -21,11 +21,11 @@ Why did Archimedes choose *regular* polygons, and not any polygon? Because a reg
 A **regular polygon** is a convex polygon whose sides are all equal and whose angles are all equal.
 :::
 
-The equilateral triangle and the square are two regular polygons you already know. What about a rhombus? Its sides are equal, but its angles are not, so it is **not** a regular polygon. A non-square rectangle is the same story: equal angles, but unequal sides. A regular polygon needs both conditions.
+You already know two regular polygons, the equilateral triangle and the square. What about a rhombus? If its angles are unequal, it is **not** regular, even though its sides are equal. A rectangle that is not a square has equal angles, but its sides are not all the same length. You need to check both conditions.
 
 ### Explore: the sum of the angles
 
-Let us try a convex polygon with $n$ sides. From one vertex we draw the diagonals, and they split the polygon into $n-2$ triangles. Each triangle has angles adding up to $180^\circ$, so the angles of the polygon add up to $(n-2)\cdot180^\circ$. A regular polygon has $n$ equal angles. So to find one angle, we just divide the total by the number of angles:
+Draw a convex polygon with $n$ sides. Choose one vertex and draw all the diagonals from it. You should count $n-2$ triangles. The angles in each triangle add up to $180^\circ$, so the interior angles of the polygon add up to $(n-2)\cdot180^\circ$. In a regular polygon, all $n$ interior angles are equal. Dividing the sum by the number of angles gives
 
 :::theorem Each angle of a regular polygon with $n$ sides
 $$\alpha=\frac{(n-2)\cdot180^\circ}{n}.$$
@@ -65,7 +65,7 @@ So hexagonal tiles can be used and pentagonal tiles cannot.
 Every regular polygon has exactly one circumcircle and exactly one incircle; these two circles have the same centre, called the **centre of the regular polygon**.
 :::
 
-Joining the centre $O$ to the vertices, we split a regular polygon with $n$ sides into $n$ congruent isosceles triangles. The angles at the centre fill one full turn, so each triangle has an angle of $\dfrac{360^\circ}{n}$ at $O$. Two important lengths sit right inside these triangles: the circumradius $R$ is the equal side, and the inradius $r$ is the height of these isosceles triangles.
+Join the centre $O$ to each vertex. This divides a regular polygon with $n$ sides into $n$ congruent isosceles triangles. The angles at the centre make a full turn, so each triangle has an angle of $\dfrac{360^\circ}{n}$ at $O$. Now focus on just one triangle. Each equal side has length $R$, the circumradius. The perpendicular from the centre to the base has length $r$, the inradius.
 
 :::diagram The regular hexagon $ABCDEF$ inscribed in the circle $(O, R)$
 alt: The regular hexagon ABCDEF inscribed in a circle with centre O; the radii OA, OB and the segment OH perpendicular to AB at its midpoint H
@@ -153,13 +153,13 @@ These three are easy to mix up, so when you finish, ask yourself whether you che
 - Each angle: $\dfrac{(n-2)\cdot180^\circ}{n}$; the angle at the centre on one side: $\dfrac{360^\circ}{n}$.
 - The circumcircle and incircle share a centre; a regular hexagon has $R=a$, $r=\dfrac{a\sqrt3}{2}$; a square has $R=\dfrac{a\sqrt2}{2}$, $r=\dfrac a2$.
 - The rotations about $O$ through $k\cdot\dfrac{360^\circ}{n}$ ($k=1,\dots,n-1$) map a regular $n$-sided polygon onto itself.
-Back to Archimedes: knowing only the number of sides and the circumradius, we can work out everything about a regular polygon, and that is why he chose it to trap the circle. Try the practice exercises so that each formula becomes familiar.
+Now you can see why Archimedes chose regular polygons. Knowing the number of sides and the circumradius lets us find one side length and multiply it by the number of sides to get the perimeter. Comparing the two perimeters helped him estimate the circumference of the circle.
 
 A regular polygon has all sides and all angles equal, so knowing the number of sides gives you every angle. Such shapes appear everywhere, from honeycombs to floor tiles.
 
 ## Practice
 
-**A question to start with.** How many equal angles share the interior angle sum?
+**A question to start with.** Once you know the sum of the interior angles, how many equal angles share that total?
 
 :::exercise
 Find each angle of a regular decagon ($10$ sides) and of a regular polygon with $12$ sides.

@@ -13,7 +13,7 @@ minutes: 20
 
 Hơn hai nghìn năm trước, Archimedes (287–212 TCN) muốn biết đường tròn dài gấp bao nhiêu lần đường kính của nó. Ông không đo được trực tiếp. Vì vậy ông "kẹp" đường tròn vào giữa hai **đa giác đều** $96$ cạnh, một nội tiếp và một ngoại tiếp, rồi tính chu vi của cả hai đa giác. Kết quả là $3\frac{10}{71}<\pi<3\frac17$ (theo MacTutor, Đại học St Andrews).
 
-Vì sao Archimedes chọn đa giác *đều*, mà không chọn đa giác bất kì? Vì một đa giác đều được xác định hoàn toàn bởi số cạnh và bán kính đường tròn ngoại tiếp. Biết hai điều ấy là ta tính được mọi đại lượng khác của nó. Những công cụ đầu tiên của ông cũng chính là điều ta học dưới đây.
+Vì sao Archimedes lại chọn đa giác *đều*? Hãy thử nghĩ xem ta cần biết những gì để tính chu vi của một đa giác như thế. Chỉ cần số cạnh và bán kính đường tròn ngoại tiếp, ta đã xác định được độ dài mỗi cạnh và từ đó tính được chu vi. Trong bài này, bạn sẽ thấy cách làm ấy dựa vào đâu.
 
 ## Đa giác đều và số đo các góc
 
@@ -21,11 +21,11 @@ Vì sao Archimedes chọn đa giác *đều*, mà không chọn đa giác bất 
 **Đa giác đều** là đa giác lồi có tất cả các cạnh bằng nhau và tất cả các góc bằng nhau.
 :::
 
-Tam giác đều và hình vuông là hai đa giác đều bạn đã quen. Còn hình thoi thì sao? Cạnh của nó bằng nhau, nhưng góc thì không, nên nó **không** phải đa giác đều. Hình chữ nhật không vuông cũng vậy: góc bằng nhau nhưng cạnh lại không. Một đa giác đều cần đủ cả hai điều kiện.
+Bạn đã quen với tam giác đều và hình vuông. Còn hình thoi thì sao? Nếu các góc của hình thoi không bằng nhau thì dù các cạnh bằng nhau, hình đó vẫn **không** phải đa giác đều. Với hình chữ nhật không phải hình vuông, các góc bằng nhau nhưng các cạnh lại không bằng nhau hết. Bạn cần kiểm tra cả hai điều kiện.
 
 ### Khám phá: tổng các góc
 
-Hãy thử với một đa giác lồi $n$ cạnh. Từ một đỉnh, ta kẻ các đường chéo và chia đa giác thành $n-2$ tam giác. Mỗi tam giác có tổng ba góc là $180^\circ$, nên tổng các góc của đa giác là $(n-2)\cdot180^\circ$. Đa giác đều có $n$ góc bằng nhau. Vậy muốn biết một góc, ta chỉ cần chia tổng cho số góc:
+Bạn hãy vẽ một đa giác lồi $n$ cạnh, chọn một đỉnh rồi kẻ tất cả các đường chéo từ đỉnh ấy. Bạn đếm được $n-2$ tam giác. Vì tổng ba góc của mỗi tam giác bằng $180^\circ$, tổng các góc trong của đa giác bằng $(n-2)\cdot180^\circ$. Nếu đa giác đều thì $n$ góc trong bằng nhau. Chia tổng vừa tìm được cho số góc, ta có
 
 :::theorem Số đo mỗi góc của đa giác đều $n$ cạnh
 $$\alpha=\frac{(n-2)\cdot180^\circ}{n}.$$
@@ -65,7 +65,7 @@ Vậy gạch lục giác đều dùng được, gạch ngũ giác đều không 
 Mỗi đa giác đều có đúng một đường tròn ngoại tiếp và đúng một đường tròn nội tiếp; hai đường tròn này có cùng tâm, gọi là **tâm của đa giác đều**.
 :::
 
-Nối tâm $O$ với các đỉnh, ta chia đa giác đều $n$ cạnh thành $n$ tam giác cân bằng nhau. Các góc ở tâm ghép lại thành một vòng đầy, nên mỗi tam giác có góc ở đỉnh $O$ bằng $\dfrac{360^\circ}{n}$. Hai độ dài quan trọng nằm ngay trong các tam giác này: bán kính ngoại tiếp $R$ là cạnh bên, còn bán kính nội tiếp $r$ là đường cao của các tam giác cân đó.
+Nối tâm $O$ với từng đỉnh, bạn sẽ thấy đa giác đều $n$ cạnh được chia thành $n$ tam giác cân bằng nhau. Các góc ở tâm ghép lại thành một vòng tròn nên góc ở đỉnh $O$ của mỗi tam giác bằng $\dfrac{360^\circ}{n}$. Bây giờ hãy nhìn vào một tam giác. Mỗi cạnh bên có độ dài bằng bán kính ngoại tiếp $R$. Đường cao từ đỉnh ở tâm xuống cạnh đáy có độ dài bằng bán kính nội tiếp $r$.
 
 :::diagram Lục giác đều $ABCDEF$ nội tiếp đường tròn $(O; R)$
 alt: Lục giác đều ABCDEF nội tiếp đường tròn tâm O; các bán kính OA, OB và đoạn OH vuông góc với AB tại trung điểm H
@@ -153,13 +153,13 @@ Ba chỗ này nhiều bạn hay nhầm, nên làm xong hãy tự hỏi mình đ�
 - Mỗi góc: $\dfrac{(n-2)\cdot180^\circ}{n}$; góc ở tâm chắn một cạnh: $\dfrac{360^\circ}{n}$.
 - Đường tròn ngoại tiếp và nội tiếp có chung tâm; lục giác đều có $R=a$, $r=\dfrac{a\sqrt3}{2}$; hình vuông có $R=\dfrac{a\sqrt2}{2}$, $r=\dfrac a2$.
 - Các phép quay tâm $O$ góc $k\cdot\dfrac{360^\circ}{n}$ ($k=1,\dots,n-1$) giữ nguyên đa giác đều $n$ cạnh.
-Quay lại câu chuyện của Archimedes: chỉ cần biết số cạnh và bán kính ngoại tiếp, ta tính được mọi thứ của đa giác đều, và đó là lí do ông chọn nó để "kẹp" đường tròn. Bạn hãy làm các bài luyện tập để quen với từng công thức.
+Giờ bạn đã thấy vì sao Archimedes chọn đa giác đều. Khi biết số cạnh và bán kính ngoại tiếp, ta tính được độ dài một cạnh rồi nhân với số cạnh để tìm chu vi. So sánh hai chu vi ấy giúp ông ước lượng độ dài đường tròn.
 
 Đa giác đều có mọi cạnh và mọi góc bằng nhau, nên chỉ cần biết số cạnh là tính được từng góc. Những hình đều như vậy xuất hiện khắp nơi, từ tổ ong đến những viên gạch lát nền.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tổng số đo các góc trong của đa giác này được chia đều cho mấy góc?
+**Gợi ý cho bài đầu.** Sau khi tính tổng số đo các góc trong, bạn sẽ chia đều tổng ấy cho bao nhiêu góc?
 
 :::exercise
 Tính số đo mỗi góc của thập giác đều ($10$ cạnh) và của đa giác đều $12$ cạnh.
