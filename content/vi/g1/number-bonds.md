@@ -125,6 +125,11 @@ Từ $7$ lên $10$: "tám, chín, mười", có $3$ số.
 $9$ gồm $4$ và mấy?
 ::key 5
 Từ $4$ lên $9$: "năm, sáu, bảy, tám, chín", có $5$ số.
+
+::sa TH
+Hà để $9$ viên kẹo vào hai túi áo. Túi phải có $5$ viên. Hỏi túi trái có mấy viên kẹo?
+::key 4
+$9$ gồm $5$ và $4$. Túi trái có $4$ viên kẹo.
 :::
 
 ## Chơi cùng bố mẹ

@@ -32,6 +32,12 @@ So hàng chục. $35<42$.
 So hàng đơn vị. $56>52$.
 :::
 
+## Cùng làm 3
+
+:::example Ốc sên Na bò được $54$ cm. Ốc sên Nâu bò được $38$ cm. Bạn ốc sên nào bò xa hơn?
+So sánh hàng chục: $5$ chục lớn hơn $3$ chục. Ta có $54>38$. Ốc sên Na bò xa hơn.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -112,6 +118,11 @@ Hàng chục $5$ lớn nhất, chỉ có $54$.
 $20+4=\square$
 ::key 24
 $20+4=24$.
+
+::sa TH
+Bình nhảy dây được $36$ lần. Chi nhảy được $48$ lần. Hỏi bạn nhảy nhiều hơn nhảy được bao nhiêu lần?
+::key 48
+So sánh hàng chục: $4$ chục lớn hơn $3$ chục nên $48>36$. Bạn nhảy nhiều hơn là Chi, được $48$ lần.
 :::
 
 ## Chơi cùng bố mẹ

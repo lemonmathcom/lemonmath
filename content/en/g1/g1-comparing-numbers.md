@@ -45,6 +45,12 @@ We reach $4$ first. So $4<6$.
 They are equal. $7=7$.
 :::
 
+## Try together 3
+
+:::example Tí the rabbit eats $6$ carrots. Vy the rabbit eats $4$ carrots. Who eats more?
+Compare $6$ and $4$. The wide end faces the greater number: $6>4$. Tí eats more.
+:::
+
 ## Your turn
 
 :::exercise
@@ -132,6 +138,11 @@ $0$ is at the start of the number row, so it is the least.
 What is the greatest number in $3, 10, 7$?
 ::key 10
 Counting: ..., seven, ..., ten. The number $10$ comes last.
+
+::sa TH
+There are three plates of biscuits with $5$, $9$ and $7$ biscuits. How many biscuits are on the fullest plate?
+::key 9
+Compare the numbers: $9$ is the greatest of $5$, $9$ and $7$. The fullest plate has $9$ biscuits.
 :::
 
 ## Play with your family

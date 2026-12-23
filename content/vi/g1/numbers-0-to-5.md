@@ -141,6 +141,11 @@ Số đứng ngay sau số $3$ là số nào?
 Đếm ngược: $5, 4, 3, \square, 1$. Số cần điền là số nào?
 ::key 2
 Sau $3$ là $2$, rồi đến $1$.
+
+::sa TH
+Có $5$ chú vịt trên bờ. $3$ chú lạch bạch xuống ao tắm. Hỏi còn mấy chú vịt trên bờ?
+::key 2
+Em giơ $5$ ngón tay làm $5$ chú vịt, rồi gập $3$ ngón lại. Đếm các ngón còn giơ: một, hai. Còn $2$ chú vịt trên bờ.
 :::
 
 ## Chơi cùng bố mẹ

@@ -52,6 +52,12 @@ Count on $1$ from $4$. $4+1=5$.
 Count on $3$ from $5$. $5+3=8$.
 :::
 
+## Try together 3
+
+:::example A small cake has $4$ candles. A large cake has $5$ candles. How many candles are there on both cakes altogether?
+Count the candles on both cakes together. We have $4+5=9$. There are $9$ candles altogether.
+:::
+
 ## Your turn
 
 :::exercise

@@ -37,6 +37,12 @@ Em nhận ra điều gì?
 Đếm lùi $4$ từ $7$. $7-4=3$.
 :::
 
+## Cùng làm 3
+
+:::example Có $7$ mèo con ngủ trong giỏ. $3$ con chui ra chơi đuổi bóng. Hỏi còn mấy mèo con trong giỏ?
+Chui ra thì bớt đi. Ta có $7-3=4$. Có thể thử lại: $4+3=7$. Còn $4$ mèo con trong giỏ.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -124,6 +130,11 @@ $6+3=9$ nên $9-6=3$.
 $6-4=\square$
 ::key 2
 $6-4=2$.
+
+::sa TH
+Tiệc sinh nhật của An có $8$ quả bóng bay. Bỗng $5$ quả nổ bụp làm cả nhóm bật cười. Hỏi còn lại mấy quả bóng bay?
+::key 3
+Ta có $8-5=3$. Còn lại $3$ quả bóng bay.
 :::
 
 ## Chơi cùng bố mẹ

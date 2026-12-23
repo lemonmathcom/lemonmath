@@ -45,6 +45,12 @@ point: (8, 0) "8" below
 Hai số bằng nhau. $7=7$.
 :::
 
+## Cùng làm 3
+
+:::example Thỏ Tí ăn $6$ củ cà rốt. Thỏ Vy ăn $4$ củ cà rốt. Ai ăn nhiều hơn?
+So sánh $6$ và $4$. Miệng rộng của dấu quay về phía số lớn: $6>4$. Thỏ Tí ăn nhiều hơn.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -132,6 +138,11 @@ $0$ đứng đầu hàng số nên bé nhất.
 Số lớn nhất trong các số $3, 10, 7$ là số nào?
 ::key 10
 Đếm: ..., bảy, ..., mười. Số $10$ đếm sau cùng.
+
+::sa TH
+Trên bàn có ba đĩa bánh quy với $5$, $9$ và $7$ chiếc. Hỏi đĩa nhiều bánh nhất có mấy chiếc?
+::key 9
+So sánh các số: $9$ lớn nhất trong $5$, $9$, $7$. Đĩa nhiều bánh nhất có $9$ chiếc.
 :::
 
 ## Chơi cùng bố mẹ

@@ -33,6 +33,12 @@ Cộng đơn vị với đơn vị. Khi chưa đủ chục mới, giữ nguyên 
 Đơn vị · $2+6=8$. Chục · $5+0=5$. $52+6=58$.
 :::
 
+## Cùng làm 3
+
+:::example Bi có $22$ nhãn dán khủng long. Lan tặng thêm $4$ nhãn dán nữa. Hỏi Bi có tất cả bao nhiêu nhãn dán?
+Được tặng thêm thì cộng. Hàng đơn vị: $2+4=6$. Hàng chục giữ nguyên là $2$. Bi có $26$ nhãn dán.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -107,6 +113,11 @@ $4+5=9$ và hàng chục là $3$, nên $34+5=39$.
 Tính $41+7$.
 ::key 48
 $1+7=8$ và hàng chục là $4$, nên $41+7=48$.
+
+::sa TH
+Có $53$ chim sẻ đậu trên dây điện. Thêm $6$ con nữa bay tới nghe hát. Hỏi có tất cả bao nhiêu con chim sẻ?
+::key 59
+Cộng hàng đơn vị: $3+6=9$, giữ nguyên hàng chục là $5$. Có $59$ con chim sẻ.
 :::
 
 ## Chơi cùng bố mẹ

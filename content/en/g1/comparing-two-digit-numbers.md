@@ -32,6 +32,12 @@ Compare the tens. $35<42$.
 Compare the ones. $56>52$.
 :::
 
+## Try together 3
+
+:::example Na the snail crawls $54$ cm. Nâu the snail crawls $38$ cm. Which snail crawls farther?
+Compare the tens: $5$ tens is greater than $3$ tens. We have $54>38$. Na crawls farther.
+:::
+
 ## Your turn
 
 :::exercise
@@ -112,6 +118,11 @@ The tens digit $5$ is the greatest, and only $54$ has it.
 $20+4=\square$
 ::key 24
 $20+4=24$.
+
+::sa TH
+Bình skips rope $36$ times. Chi skips $48$ times. How many times does the child who skips more skip?
+::key 48
+Compare the tens: $4$ tens is greater than $3$ tens, so $48>36$. Chi skips more, $48$ times.
 :::
 
 ## Play with your family

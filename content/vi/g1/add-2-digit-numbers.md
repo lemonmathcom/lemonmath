@@ -33,6 +33,12 @@ Viết các chữ số cùng hàng thẳng cột. Cộng đơn vị trước, ch
 Đơn vị · $1+5=6$. Chục · $4+2=6$. $41+25=66$.
 :::
 
+## Cùng làm 3
+
+:::example Mai nhặt được $23$ vỏ ốc trên bãi biển. Em Minh nhặt được $14$ vỏ ốc. Hỏi hai chị em nhặt được tất cả bao nhiêu vỏ ốc?
+Gộp hai số thì cộng. Hàng đơn vị: $3+4=7$. Hàng chục: $2+1=3$. Hai chị em nhặt được $37$ vỏ ốc.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -112,6 +118,11 @@ $4+5=9$ và $3+2=5$, nên $34+25=59$.
 $31+25=\square$
 ::key 56
 $31+25=56$.
+
+::sa TH
+Lớp 1A có $34$ bạn đi xem xiếc. Lớp 1B cũng có $34$ bạn đi cùng. Hỏi cả hai lớp có tất cả bao nhiêu bạn?
+::key 68
+Cộng hàng đơn vị: $4+4=8$. Cộng hàng chục: $3+3=6$. Có $68$ bạn.
 :::
 
 ## Chơi cùng bố mẹ

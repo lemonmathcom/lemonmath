@@ -37,6 +37,12 @@ Count on $3$ from $4$. $4+3=7$.
 Count back $4$ from $7$. $7-4=3$.
 :::
 
+## Try together 3
+
+:::example There are $7$ kittens sleeping in a basket. $3$ of them crawl out to chase a ball. How many kittens are left in the basket?
+Crawling out means taking away. We have $7-3=4$. We can check: $4+3=7$. There are $4$ kittens left in the basket.
+:::
+
 ## Your turn
 
 :::exercise
@@ -124,6 +130,11 @@ $6+3=9$, so $9-6=3$.
 $6-4=\square$
 ::key 2
 $6-4=2$.
+
+::sa TH
+An has $8$ balloons at her birthday party. Suddenly $5$ of them pop and everyone laughs. How many balloons are left?
+::key 3
+We have $8-5=3$. There are $3$ balloons left.
 :::
 
 ## Play with your family

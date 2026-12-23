@@ -33,6 +33,12 @@ Ones · $3+4=7$. Tens · $2+0=2$. $23+4=27$.
 Ones · $2+6=8$. Tens · $5+0=5$. $52+6=58$.
 :::
 
+## Try together 3
+
+:::example Bi has $22$ dinosaur stickers. Lan gives him $4$ more. How many stickers does Bi have altogether?
+Getting more means adding. Ones: $2+4=6$. Keep the tens as $2$. Bi has $26$ stickers.
+:::
+
 ## Your turn
 
 :::exercise
@@ -107,6 +113,11 @@ $4+5=9$ and the tens are $3$, so $34+5=39$.
 Work out $41+7$.
 ::key 48
 $1+7=8$ and the tens are $4$, so $41+7=48$.
+
+::sa TH
+There are $53$ sparrows perched on a wire. Then $6$ more fly over to listen. How many sparrows are there altogether?
+::key 59
+Add the ones: $3+6=9$, keep the tens as $5$. There are $59$ sparrows.
 :::
 
 ## Play with your family

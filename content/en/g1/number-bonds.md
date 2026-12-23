@@ -126,6 +126,11 @@ From $7$ to $10$: "eight, nine, ten", which is $3$ numbers.
 $9$ is made of $4$ and what?
 ::key 5
 From $4$ to $9$: "five, six, seven, eight, nine", which is $5$ numbers.
+
+::sa TH
+Hà puts $9$ sweets into two pockets. The right pocket has $5$ sweets. How many sweets are in the left pocket?
+::key 4
+$9$ is made of $5$ and $4$. There are $4$ sweets in the left pocket.
 :::
 
 ## Play with your family

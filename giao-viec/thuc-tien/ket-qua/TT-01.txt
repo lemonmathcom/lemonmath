@@ -1,0 +1,149 @@
+### CAU g1/add-1-digit-to-2-digit
+MUC: TH
+DAP_SO: 59
+PHEP_TINH: 53+6
+DE_VI: Có $53$ chim sẻ đậu trên dây điện. Thêm $6$ con nữa bay tới nghe hát. Hỏi có tất cả bao nhiêu con chim sẻ?
+GIAI_VI: Cộng hàng đơn vị: $3+6=9$, giữ nguyên hàng chục là $5$. Có $59$ con chim sẻ.
+DE_EN: There are $53$ sparrows perched on a wire. Then $6$ more fly over to listen. How many sparrows are there altogether?
+GIAI_EN: Add the ones: $3+6=9$, keep the tens as $5$. There are $59$ sparrows.
+### HET
+
+### CAU g1/add-2-digit-numbers
+MUC: TH
+DAP_SO: 68
+PHEP_TINH: 34+34
+DE_VI: Lớp 1A có $34$ bạn đi xem xiếc. Lớp 1B cũng có $34$ bạn đi cùng. Hỏi cả hai lớp có tất cả bao nhiêu bạn?
+GIAI_VI: Cộng hàng đơn vị: $4+4=8$. Cộng hàng chục: $3+3=6$. Có $68$ bạn.
+DE_EN: Class 1A has $34$ children going to the circus. Class 1B also has $34$ children going. How many children are there altogether?
+GIAI_EN: Add the ones: $4+4=8$. Add the tens: $3+3=6$. There are $68$ children.
+### HET
+
+### CAU g1/addition-subtraction-facts-to-10
+MUC: TH
+DAP_SO: 3
+PHEP_TINH: 8-5
+DE_VI: Tiệc sinh nhật của An có $8$ quả bóng bay. Bỗng $5$ quả nổ bụp làm cả nhóm bật cười. Hỏi còn lại mấy quả bóng bay?
+GIAI_VI: Ta có $8-5=3$. Còn lại $3$ quả bóng bay.
+DE_EN: An has $8$ balloons at her birthday party. Suddenly $5$ of them pop and everyone laughs. How many balloons are left?
+GIAI_EN: We have $8-5=3$. There are $3$ balloons left.
+### HET
+
+### CAU g1/comparing-two-digit-numbers
+MUC: TH
+DAP_SO: 48
+PHEP_TINH: max(36,48)
+DE_VI: Bình nhảy dây được $36$ lần. Chi nhảy được $48$ lần. Hỏi bạn nhảy nhiều hơn nhảy được bao nhiêu lần?
+GIAI_VI: So sánh hàng chục: $4$ chục lớn hơn $3$ chục nên $48>36$. Bạn nhảy nhiều hơn là Chi, được $48$ lần.
+DE_EN: Bình skips rope $36$ times. Chi skips $48$ times. How many times does the child who skips more skip?
+GIAI_EN: Compare the tens: $4$ tens is greater than $3$ tens, so $48>36$. Chi skips more, $48$ times.
+### HET
+
+### CAU g1/g1-comparing-numbers
+MUC: TH
+DAP_SO: 9
+PHEP_TINH: max(5,9,7)
+DE_VI: Trên bàn có ba đĩa bánh quy với $5$, $9$ và $7$ chiếc. Hỏi đĩa nhiều bánh nhất có mấy chiếc?
+GIAI_VI: So sánh các số: $9$ lớn nhất trong $5$, $9$, $7$. Đĩa nhiều bánh nhất có $9$ chiếc.
+DE_EN: There are three plates of biscuits with $5$, $9$ and $7$ biscuits. How many biscuits are on the fullest plate?
+GIAI_EN: Compare the numbers: $9$ is the greatest of $5$, $9$ and $7$. The fullest plate has $9$ biscuits.
+### HET
+
+### CAU g1/hundred-square
+MUC: TH
+DAP_SO: 34
+PHEP_TINH: 24+10
+DE_VI: Quân cờ của Dũng đang ở ô $24$ trên bảng $100$. Quân cờ tiến thêm $10$ ô. Hỏi quân cờ dừng ở ô nào?
+GIAI_VI: Thêm $10$ là xuống một ô trong cùng một cột. Từ ô $24$ xuống một ô là ô $34$. Quân cờ dừng ở ô $34$.
+DE_EN: Dũng's counter is on square $24$ of the $100$ square. It moves forward $10$ squares. Which square does it stop on?
+GIAI_EN: Adding $10$ means going down one square in the same column. One square down from $24$ is $34$. The counter stops on square $34$.
+### HET
+
+### CAU g1/number-bonds
+MUC: TH
+DAP_SO: 4
+PHEP_TINH: 9-5
+DE_VI: Hà để $9$ viên kẹo vào hai túi áo. Túi phải có $5$ viên. Hỏi túi trái có mấy viên kẹo?
+GIAI_VI: $9$ gồm $5$ và $4$. Túi trái có $4$ viên kẹo.
+DE_EN: Hà puts $9$ sweets into two pockets. The right pocket has $5$ sweets. How many sweets are in the left pocket?
+GIAI_EN: $9$ is made of $5$ and $4$. There are $4$ sweets in the left pocket.
+### HET
+
+### CAU g1/numbers-0-to-5
+MUC: TH
+DAP_SO: 2
+PHEP_TINH: 5-3
+DE_VI: Có $5$ chú vịt trên bờ. $3$ chú lạch bạch xuống ao tắm. Hỏi còn mấy chú vịt trên bờ?
+GIAI_VI: Em giơ $5$ ngón tay làm $5$ chú vịt, rồi gập $3$ ngón lại. Đếm các ngón còn giơ: một, hai. Còn $2$ chú vịt trên bờ.
+DE_EN: There are $5$ ducks on the bank. $3$ of them waddle down to the pond for a swim. How many ducks are still on the bank?
+GIAI_EN: Hold up $5$ fingers for the $5$ ducks, then fold $3$ fingers down. Count the fingers still up: one, two. There are $2$ ducks still on the bank.
+### HET
+
+### VIDU g1/add-1-digit-to-2-digit
+PHEP_TINH: 22+4==26
+TEN_VI: Bi có $22$ nhãn dán khủng long. Lan tặng thêm $4$ nhãn dán nữa. Hỏi Bi có tất cả bao nhiêu nhãn dán?
+TEN_EN: Bi has $22$ dinosaur stickers. Lan gives him $4$ more. How many stickers does Bi have altogether?
+NOI_DUNG_VI:
+Được tặng thêm thì cộng. Hàng đơn vị: $2+4=6$. Hàng chục giữ nguyên là $2$. Bi có $26$ nhãn dán.
+NOI_DUNG_EN:
+Getting more means adding. Ones: $2+4=6$. Keep the tens as $2$. Bi has $26$ stickers.
+### HET
+
+### VIDU g1/add-2-digit-numbers
+PHEP_TINH: 23+14==37
+TEN_VI: Mai nhặt được $23$ vỏ ốc trên bãi biển. Em Minh nhặt được $14$ vỏ ốc. Hỏi hai chị em nhặt được tất cả bao nhiêu vỏ ốc?
+TEN_EN: Mai collects $23$ shells on the beach. Her little brother Minh collects $14$ shells. How many shells do they collect altogether?
+NOI_DUNG_VI:
+Gộp hai số thì cộng. Hàng đơn vị: $3+4=7$. Hàng chục: $2+1=3$. Hai chị em nhặt được $37$ vỏ ốc.
+NOI_DUNG_EN:
+Putting two amounts together means adding. Ones: $3+4=7$. Tens: $2+1=3$. They collect $37$ shells altogether.
+### HET
+
+### VIDU g1/addition-subtraction-facts-to-10
+PHEP_TINH: 7-3==4
+TEN_VI: Có $7$ mèo con ngủ trong giỏ. $3$ con chui ra chơi đuổi bóng. Hỏi còn mấy mèo con trong giỏ?
+TEN_EN: There are $7$ kittens sleeping in a basket. $3$ of them crawl out to chase a ball. How many kittens are left in the basket?
+NOI_DUNG_VI:
+Chui ra thì bớt đi. Ta có $7-3=4$. Có thể thử lại: $4+3=7$. Còn $4$ mèo con trong giỏ.
+NOI_DUNG_EN:
+Crawling out means taking away. We have $7-3=4$. We can check: $4+3=7$. There are $4$ kittens left in the basket.
+### HET
+
+### VIDU g1/addition-within-10
+PHEP_TINH: 4+5==9
+TEN_VI: Bánh kem nhỏ có $4$ cây nến. Bánh kem lớn có $5$ cây nến. Hỏi cả hai chiếc có tất cả mấy cây nến?
+TEN_EN: A small cake has $4$ candles. A large cake has $5$ candles. How many candles are there on both cakes altogether?
+NOI_DUNG_VI:
+Đếm gộp số nến của hai bánh. Ta có $4+5=9$. Cả hai chiếc có $9$ cây nến.
+NOI_DUNG_EN:
+Count the candles on both cakes together. We have $4+5=9$. There are $9$ candles altogether.
+### HET
+
+### VIDU g1/comparing-two-digit-numbers
+PHEP_TINH: 54>38
+TEN_VI: Ốc sên Na bò được $54$ cm. Ốc sên Nâu bò được $38$ cm. Bạn ốc sên nào bò xa hơn?
+TEN_EN: Na the snail crawls $54$ cm. Nâu the snail crawls $38$ cm. Which snail crawls farther?
+NOI_DUNG_VI:
+So sánh hàng chục: $5$ chục lớn hơn $3$ chục. Ta có $54>38$. Ốc sên Na bò xa hơn.
+NOI_DUNG_EN:
+Compare the tens: $5$ tens is greater than $3$ tens. We have $54>38$. Na crawls farther.
+### HET
+
+### VIDU g1/g1-comparing-numbers
+PHEP_TINH: 6>4
+TEN_VI: Thỏ Tí ăn $6$ củ cà rốt. Thỏ Vy ăn $4$ củ cà rốt. Ai ăn nhiều hơn?
+TEN_EN: Tí the rabbit eats $6$ carrots. Vy the rabbit eats $4$ carrots. Who eats more?
+NOI_DUNG_VI:
+So sánh $6$ và $4$. Miệng rộng của dấu quay về phía số lớn: $6>4$. Thỏ Tí ăn nhiều hơn.
+NOI_DUNG_EN:
+Compare $6$ and $4$. The wide end faces the greater number: $6>4$. Tí eats more.
+### HET
+
+### VIDU g1/hundred-square
+PHEP_TINH: 35+1==36
+TEN_VI: Trong rạp xiếc, ghế của Khoa ở số $35$. Ghế của Linh ở ngay bên phải, thêm $1$ số. Hỏi ghế của Linh số mấy?
+TEN_EN: In the circus tent, Khoa's seat is number $35$. Linh's seat is just to the right, $1$ number more. What is Linh's seat number?
+NOI_DUNG_VI:
+Sang phải một ô là thêm $1$. Liền sau $35$ là $36$. Ghế của Linh là số $36$.
+NOI_DUNG_EN:
+Moving one square right adds $1$. The number just after $35$ is $36$. Linh's seat is number $36$.
+### HET

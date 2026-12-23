@@ -141,6 +141,11 @@ Count: three, four. The number just after $3$ is $4$.
 Count backwards: $5, 4, 3, \square, 1$. Which number goes in the box?
 ::key 2
 After $3$ comes $2$, then $1$.
+
+::sa TH
+There are $5$ ducks on the bank. $3$ of them waddle down to the pond for a swim. How many ducks are still on the bank?
+::key 2
+Hold up $5$ fingers for the $5$ ducks, then fold $3$ fingers down. Count the fingers still up: one, two. There are $2$ ducks still on the bank.
 :::
 
 ## Play with your family

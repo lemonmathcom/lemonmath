@@ -47,6 +47,12 @@ Xuống một hàng. $47+10=57$.
 Đếm lùi một. $30-1=29$.
 :::
 
+## Cùng làm 3
+
+:::example Trong rạp xiếc, ghế của Khoa ở số $35$. Ghế của Linh ở ngay bên phải, thêm $1$ số. Hỏi ghế của Linh số mấy?
+Sang phải một ô là thêm $1$. Liền sau $35$ là $36$. Ghế của Linh là số $36$.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -121,6 +127,11 @@ $37+10=47$.
 Số liền sau của 99 là số nào?
 ::key 100
 Số liền sau hơn 99 một đơn vị: $99+1=100$.
+
+::sa TH
+Quân cờ của Dũng đang ở ô $24$ trên bảng $100$. Quân cờ tiến thêm $10$ ô. Hỏi quân cờ dừng ở ô nào?
+::key 34
+Thêm $10$ là xuống một ô trong cùng một cột. Từ ô $24$ xuống một ô là ô $34$. Quân cờ dừng ở ô $34$.
 :::
 
 ## Chơi cùng bố mẹ

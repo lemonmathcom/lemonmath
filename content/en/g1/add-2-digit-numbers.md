@@ -33,6 +33,12 @@ Ones · $3+4=7$. Tens · $2+3=5$. $23+34=57$.
 Ones · $1+5=6$. Tens · $4+2=6$. $41+25=66$.
 :::
 
+## Try together 3
+
+:::example Mai collects $23$ shells on the beach. Her little brother Minh collects $14$ shells. How many shells do they collect altogether?
+Putting two amounts together means adding. Ones: $3+4=7$. Tens: $2+1=3$. They collect $37$ shells altogether.
+:::
+
 ## Your turn
 
 :::exercise
@@ -112,6 +118,11 @@ $4+5=9$ and $3+2=5$, so $34+25=59$.
 $31+25=\square$
 ::key 56
 $31+25=56$.
+
+::sa TH
+Class 1A has $34$ children going to the circus. Class 1B also has $34$ children going. How many children are there altogether?
+::key 68
+Add the ones: $4+4=8$. Add the tens: $3+3=6$. There are $68$ children.
 :::
 
 ## Play with your family

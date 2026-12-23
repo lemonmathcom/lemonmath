@@ -52,6 +52,12 @@ Em nhận ra điều gì?
 Đếm thêm $3$ từ $5$. $5+3=8$.
 :::
 
+## Cùng làm 3
+
+:::example Bánh kem nhỏ có $4$ cây nến. Bánh kem lớn có $5$ cây nến. Hỏi cả hai chiếc có tất cả mấy cây nến?
+Đếm gộp số nến của hai bánh. Ta có $4+5=9$. Cả hai chiếc có $9$ cây nến.
+:::
+
 ## Em thử làm
 
 :::exercise

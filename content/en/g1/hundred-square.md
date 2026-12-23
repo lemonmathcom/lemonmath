@@ -47,6 +47,12 @@ Go down a row. $47+10=57$.
 Count back one. $30-1=29$.
 :::
 
+## Try together 3
+
+:::example In the circus tent, Khoa's seat is number $35$. Linh's seat is just to the right, $1$ number more. What is Linh's seat number?
+Moving one square right adds $1$. The number just after $35$ is $36$. Linh's seat is number $36$.
+:::
+
 ## Your turn
 
 :::exercise
@@ -121,6 +127,11 @@ $37+10=47$.
 What is the number after 99?
 ::key 100
 The number after is 1 more than 99: $99+1=100$.
+
+::sa TH
+Dũng's counter is on square $24$ of the $100$ square. It moves forward $10$ squares. Which square does it stop on?
+::key 34
+Adding $10$ means going down one square in the same column. One square down from $24$ is $34$. The counter stops on square $34$.
 :::
 
 ## Play with your family
