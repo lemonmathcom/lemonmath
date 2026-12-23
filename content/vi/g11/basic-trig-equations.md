@@ -13,13 +13,13 @@ minutes: 25
 
 Một vòng quay khổng lồ có tâm cách mặt đất $22$ m và bán kính $20$ m, quay đều một vòng hết $8$ phút. Giả sử độ cao của một cabin sau $t$ phút (kể từ lúc ở điểm thấp nhất) là $h(t)=22-20\cos\dfrac{\pi t}{4}$ (mét).
 
-Trong vòng quay đầu tiên, cabin ở độ cao đúng $32$ m vào những thời điểm nào? Ở bài trước ta đã biết $\cos$ lặp lại sau mỗi $2\pi$, nên ta chờ đợi có nhiều thời điểm như vậy. Bài này cho cách tìm tất cả chúng.
+Trong vòng quay đầu tiên, cabin ở độ cao đúng $32$ m vào những thời điểm nào? Hãy hình dung cabin đi qua độ cao ấy một lần khi đi lên và một lần khi đi xuống. Sang vòng tiếp theo, chuyển động lặp lại vì hàm $\cos$ có chu kì $2\pi$. Làm thế nào để tìm đủ các thời điểm trong vòng đầu tiên?
 
 ## Phương trình $\sin x=m$ và $\cos x=m$
 
 ### Khám phá: giải $\sin x=\dfrac12$
 
-Từ bảng giá trị đặc biệt, ta biết $\sin\dfrac{\pi}{6}=\dfrac12$. Còn nghiệm nào khác? Nhìn đồ thị $y=\sin x$: đường thẳng $y=\dfrac12$ cắt đồ thị tại vô số điểm.
+Có lẽ bạn nhớ ngay $\sin\dfrac{\pi}{6}=\dfrac12$ khi nhìn bảng giá trị đặc biệt. Liệu ta có bỏ sót nghiệm nào không? Hãy nhìn đồ thị $y=\sin x$ và lần theo đường thẳng ngang $y=\dfrac12$. Bạn sẽ thấy hai đường cắt nhau tại vô số điểm.
 
 :::graph Đường thẳng $y=\dfrac12$ cắt đồ thị $y=\sin x$
 alt: Đồ thị hình sin và đường thẳng nằm ngang y bằng 1/2, các giao điểm đầu tiên có hoành độ π/6 và 5π/6, lặp lại sau mỗi 2π
@@ -32,7 +32,7 @@ point: (2.618, 0.5) "5π/6" above-right
 point: (6.8068, 0.5) "13π/6" above
 :::
 
-Trong một chu kì $[0; 2\pi]$ có hai giao điểm: $x=\dfrac{\pi}{6}$ và $x=\pi-\dfrac{\pi}{6}=\dfrac{5\pi}{6}$ (vì $\sin(\pi-x)=\sin x$). Mỗi chu kì sau lại có hai giao điểm như vậy, cách nhau $2\pi$. Vậy nghiệm là $x=\dfrac{\pi}{6}+k2\pi$ hoặc $x=\dfrac{5\pi}{6}+k2\pi$, $k\in\mathbb{Z}$. Cách làm này tổng quát được.
+Trong một chu kì $[0; 2\pi]$, hai giao điểm có hoành độ $x=\dfrac{\pi}{6}$ và $x=\pi-\dfrac{\pi}{6}=\dfrac{5\pi}{6}$ vì $\sin(\pi-x)=\sin x$. Khi dịch từng giao điểm sang trái hoặc sang phải một đoạn $2\pi$, bạn lại gặp một giao điểm cùng độ cao. Từ hai điểm ban đầu, ta có hai họ nghiệm $x=\dfrac{\pi}{6}+k2\pi$ hoặc $x=\dfrac{5\pi}{6}+k2\pi$, với $k\in\mathbb{Z}$.
 
 :::theorem Phương trình $\sin x=m$
 - Nếu $|m|>1$ thì phương trình vô nghiệm.
@@ -182,11 +182,11 @@ Vậy phương trình có nghiệm $x=\dfrac{\pi}{3}+k2\pi$ và $x=\dfrac{2\pi}{
 - Dùng độ thì thay $2\pi$ bằng $360^\circ$ và $\pi$ bằng $180^\circ$; không trộn lẫn hai đơn vị.
 - Để chọn nghiệm trong một khoảng, thay lần lượt các giá trị của $k$ rồi kiểm tra.
 
-Mỗi phương trình lượng giác cơ bản thường có cả một họ nghiệm lặp lại theo chu kì. Bạn nhớ kiểm tra điều kiện có nghiệm trước, rồi mới viết đủ các họ nghiệm.
+Khi giải phương trình lượng giác, bạn hãy kiểm tra điều kiện có nghiệm trước. Sau đó, tìm đủ các nghiệm trong một chu kì rồi dùng tính tuần hoàn để viết từng họ nghiệm. Nếu đề giới hạn thời gian như bài vòng quay, hãy giữ lại những nghiệm thuộc khoảng thời gian đó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trên đường tròn lượng giác, nửa nào có tung độ âm?
+**Gợi ý cho bài đầu.** Bạn thử hình dung trục hoành chia đường tròn lượng giác thành hai nửa. Các điểm có tung độ âm nằm ở nửa nào?
 
 :::exercise
 Giải phương trình $\sin x=-\dfrac12$.
