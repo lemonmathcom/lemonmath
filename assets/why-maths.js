@@ -25,7 +25,8 @@
     buttons.forEach((button, i) => button.addEventListener('click', () => {
       for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
       const correct = i === Number(group.dataset.answer);
-      response.textContent = (correct ? '✓ ' : (vi ? 'Thử lại nhé. ' : 'Try again. ')) + button.dataset.feedback;
+      // HTML written by the build (tools/why-maths.js), so a fraction keeps its numerator above its denominator
+      response.innerHTML = (correct ? '✓ ' : (vi ? 'Thử lại nhé. ' : 'Try again. ')) + button.dataset.feedback;
       if (onChoice) onChoice(correct);
     }));
   }

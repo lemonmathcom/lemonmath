@@ -71,6 +71,13 @@ function mathNode(node) {
   }
 }
 
+// a fraction written in the words of a page (tools/plain-fractions.js): <lm-fr><lm-n>2</lm-n><lm-s>/</lm-s><lm-d>5</lm-d></lm-fr>
+function wordFraction(node) {
+  if (node.nodeType === 3) return mathRun(node.textContent, true);
+  if (tag(node) !== 'lm-fr') return [...node.childNodes].map(wordFraction).join('');
+  return `<m:f>${argument('num', wordFraction(node.querySelector('lm-n')))}${argument('den', wordFraction([...node.children].pop()))}</m:f>`;
+}
+
 async function png(source, maxWidth, maxHeight, enlarge) {
   const image = new Image();
   image.src = source;
@@ -226,6 +233,7 @@ function documentBody(sections, images, optionColumns, tableWidths) {
       const equation = node.matches('.katex') ? node.querySelector('math') : node;
       if (equation) return `<m:oMath>${mathNode(equation)}</m:oMath>`;
     }
+    if (tag(node) === 'lm-fr') return `<m:oMath>${wordFraction(node)}</m:oMath>`;
     if (tag(node) === 'br') return '<w:r><w:br/></w:r>';
     if (node.matches('.tq-fields i,.tq-ans i,.ws-fields i,.ws-info i,.qb-sheet-student i,.ws-line')) return run(node.matches('.s,.ws-info i,.ws-line,.qb-sheet-student span:not(:first-child) i') ? ' .............. ' : ' ................................................ ', format);
     if (node.matches('.tq-tf td i')) return run('☐', format);

@@ -50,4 +50,4 @@
  <circle cx="580" cy="168" r="13" fill="#2563eb"/>
  <text x="536" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B1</text>
  <text x="580" y="215" font-family="Arial" font-size="22" font-weight="bold" fill="#202b3b" text-anchor="middle">B2</text>
- <text x="320" y="284" font-family="Arial" font-size="28" font-weight="bold" fill="#dc2626" text-anchor="middle">3/10</text></svg>
+ <g font-family="Arial" font-weight="bold" fill="#dc2626"><text x="320" y="269.72" style="text-anchor:middle;font-size:23.52px">3</text><rect x="304.39" y="274.27" width="31.21" height="2.1" fill="rgb(220, 38, 38)"/><text x="320" y="297.72" style="text-anchor:middle;font-size:23.52px">10</text></g></svg>

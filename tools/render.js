@@ -28,6 +28,7 @@ function esc(s) {
 }
 
 const figures = require('./figures.js');
+const { stackFractions } = require('./plain-fractions.js');
 const documentParts = require('../assets/document-parts.js');
 const { lmTex } = require('../assets/tex-style.js');
 
@@ -184,15 +185,16 @@ function slugify(s) {
 }
 
 // Display math may span lines. Inline math stays on one line and usually has
-// no padding inside the delimiters. A closing $ followed by a digit is treated as money.
+// no padding inside the delimiters. A closing $ followed by a digit is treated as money;
+// \$ inside a formula is a dollar sign.
 function hideMath(text, store, paddedInlineMath) {
   text = text.replace(/\$\$([\s\S]+?)\$\$/g, (m, tex) => {
     store.push({ tex: tex.trim(), display: true });
     return OPEN + 'M' + (store.length - 1) + CLOSE;
   });
   const inlineMath = paddedInlineMath
-    ? /(^|[^\\$])\$[^\S\n]*([^\s$](?:[^$\n]*?[^\s$])?)[^\S\n]*\$(?!\d)/g
-    : /(^|[^\\$])\$([^\s$](?:[^$\n]*[^\s$])?)\$(?!\d)/g;
+    ? /(^|[^\\$])\$[^\S\n]*((?:\\\$|[^\s$])(?:(?:\\\$|[^$\n])*?(?:\\\$|[^\s$]))?)[^\S\n]*(?<!\\)\$(?!\d)/g
+    : /(^|[^\\$])\$((?:\\\$|[^\s$])(?:(?:\\\$|[^$\n])*(?:\\\$|[^\s$]))?)(?<!\\)\$(?!\d)/g;
   text = text.replace(inlineMath, (m, pre, tex) => {
     store.push({ tex, display: false });
     return pre + OPEN + 'M' + (store.length - 1) + CLOSE;
@@ -226,6 +228,7 @@ function splitTfParts(md) {
 }
 
 function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
+  const words = parse.words;
   const re = /^:::([a-z]+)[ \t]*([^\n]*)\n([\s\S]*?)^:::[ \t]*$/gm;
   const writtenCount = PAPER ? (text.match(/^:::exercise\b/gm) || []).length : 0;
   let out = '';
@@ -269,14 +272,14 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       }
       if (tol && !(parseFloat(tol) > 0)) throw new Error(':::answer số ' + anNo + ': ::tol phải là số dương');
       const id = 'an-' + anNo;
-      out += '<section class="box box-answer" id="' + id + '" data-key="' + esc(key) + '"' + (tol ? ' data-tol="' + esc(tol) + '"' : '') + (simplest ? ' data-simplest' : '') + '><div class="box-title"><span class="box-kind">' + A.kind + '</span>' + (title ? ' ' + esc(title) : '') + '</div><div class="box-body">' +
+      out += '<section class="box box-answer" id="' + id + '" data-key="' + esc(key) + '"' + (tol ? ' data-tol="' + esc(tol) + '"' : '') + (simplest ? ' data-simplest' : '') + '><div class="box-title"><span class="box-kind">' + A.kind + '</span>' + (title ? ' ' + words(title) : '') + '</div><div class="box-body">' +
         '<div class="an-q">' + parse(q) + '</div>' +
         '<form class="an-form" novalidate><label class="sr" for="' + id + '-in">' + A.label + '</label><span class="an-field"><input type="text" id="' + id + '-in" class="an-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + esc(A.ph) + '"></span>' +
         '<button type="submit" class="btn an-check">' + A.check + '</button><button type="button" class="btn btn-outline an-kb" hidden>' + A.kb + '</button></form>' +
         '<p class="an-msg" aria-live="polite"></p>' +
         (sol.trim() ? '<details class="ex-sol"><summary>' + SOLUTION[lang] + '</summary><div class="ex-sol-b">' + parse(sol) + '</div></details>' : '') +
         '<div class="ex-write" aria-hidden="true"></div></div></section>';
-      apx += '<div class="pa-item"><b>' + A.kind + ' ' + anNo + '.</b> ' + A.key + ': ' + esc(key) + '.' + (sol.trim() ? parse(sol) : '') + '</div>';
+      apx += '<div class="pa-item"><b>' + A.kind + ' ' + anNo + '.</b> ' + A.key + ': ' + words(key) + '.' + (sol.trim() ? parse(sol) : '') + '</div>';
     } else if (type === 'story') {
       out += '<details class="box box-story"><summary>' + (lang === 'vi' ? 'Câu chuyện toán học' : 'A story from maths') +
         '</summary><div class="box-body">' + parse(body) + '</div></details>';
@@ -322,7 +325,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
         });
         html += '</div>';
       });
-      const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (kids ? K.kind : title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' && title !== 'ready' && !kids ? ' ' + esc(title) : '') + '</div>';
+      const heading = opts.extraQuiz ? '' : '<div class="box-title"><span class="box-kind">' + (kids ? K.kind : title === 'exam' || title === 'test' ? L.examKind : L.kind) + '</span>' + (title && title !== 'exam' && title !== 'test' && title !== 'ready' && !kids ? ' ' + words(title) : '') + '</div>';
       out += '<section class="box box-quiz' + (kids ? ' qz-kids' : '') + '" data-quiz' + (['Tìm lỗi sai', 'Spot the mistake'].includes(title) ? ' data-spot' : '') + (opts.chapterReview ? ' data-chapter-review' : '') + (title === 'test' || kids ? ' data-count' : '') + (PAPER ? ' data-paper' : '') + '>' + heading + '<div class="box-body">' +
         '<p class="qz-note">' + (kids ? K.note(items.length) : title === 'test' ? L.noteTest : PAPER || opts.extraQuiz ? paperNote(L, items) : quizNote(L, items, opts.chapterReview)) + '</p>' + html +
         '<p class="qz-actions"><button type="button" class="btn qz-submit" hidden>' + (kids ? K.submit : L.submit) + '</button> <button type="button" class="btn btn-outline qz-retry" hidden>' + L.retry + '</button> <span class="qz-score" aria-live="polite"></span></p>' +
@@ -339,7 +342,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       if (!hint.trim() && !PAPER) warn('bài tập số ' + exNo + ' (:::exercise) thiếu phần ::hint (kiến thức và gợi ý các bước)');
       const pm = /\(\s*(\d+(?:[.,]\d+)?)\s*(?:điểm|points?|marks?)\s*\)/i.exec(title);
       const pts = pm ? pm[1].replace(',', '.') : '';
-      out += '<section class="box box-exercise' + (PAPER ? ' paper-q' : '') + '" id="ex-' + exNo + '"' + (pts ? ' data-pts="' + pts + '"' : '') + '><div class="box-title">' + (PAPER && title ? '<span class="box-kind">' + esc(title) + '</span>' : '<span class="box-kind">' + EXERCISE[lang] + ' ' + exNo + '</span>' + (title ? ' ' + esc(title) : '')) +
+      out += '<section class="box box-exercise' + (PAPER ? ' paper-q' : '') + '" id="ex-' + exNo + '"' + (pts ? ' data-pts="' + pts + '"' : '') + '><div class="box-title">' + (PAPER && title ? '<span class="box-kind">' + esc(title) + '</span>' : '<span class="box-kind">' + EXERCISE[lang] + ' ' + exNo + '</span>' + (title ? ' ' + words(title) : '')) +
         '</div><div class="box-body"><div class="ex-q">' + parse(q) + '</div>' +
         (hint.trim() && (opts.foldHints || foldAll) ? '<details class="ex-sol folded-hint"><summary>' + (lang === 'vi' ? 'Gợi ý' : 'Hint') + '</summary><div class="ex-hint">' + parse(hint) + '</div></details>' :
           hint.trim() ? '<div class="ex-hint"><div class="ex-hint-t">' + HINTS[lang] + '</div>' + parse(hint) + '</div>' : '') +
@@ -378,13 +381,13 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       });
       items.forEach((x, i) => { if (!x.a) warn(':::warmup: câu ' + (i + 1) + ' thiếu đáp án "= …"'); });
       const one = (t) => parse(t).replace(/^<p>|<\/p>\s*$/g, '').trim();
-      out += '<aside class="box box-warmup"><div class="box-title"><span class="box-kind">' + WARMUP[lang].kind + '</span> ' + esc(title || WARMUP[lang].sub(items.length)) +
+      out += '<aside class="box box-warmup"><div class="box-title"><span class="box-kind">' + WARMUP[lang].kind + '</span> ' + words(title || WARMUP[lang].sub(items.length)) +
         '</div><div class="box-body"><ol class="wu-list">' + items.map((x) => '<li><div class="wu-q">' + one(x.q) + '</div><details class="wu-a"><summary>' + WARMUP[lang].show + '</summary><div>' + one(x.a) + '</div></details></li>').join('') + '</ol></div></aside>';
     } else if (type === 'guess') {
       // :::guess  a question to guess in 30 seconds before the lesson  ::reveal  what happens  ::: (N11, Đợt 1, 16/12/2026)
       const parts = body.split(/^::reveal[ \t]*$/m);
       if (parts.length < 2) warn(':::guess thiếu phần ::reveal');
-      out += '<aside class="box box-guess"><div class="box-title"><span class="box-kind">' + GUESS[lang].kind + '</span> ' + esc(title || GUESS[lang].sub) +
+      out += '<aside class="box box-guess"><div class="box-title"><span class="box-kind">' + GUESS[lang].kind + '</span> ' + words(title || GUESS[lang].sub) +
         '</div><div class="box-body">' + parse(parts[0]) + (parts[1] && parts[1].trim() ? '<details class="guess-r"><summary>' + GUESS[lang].reveal + '</summary><div class="guess-b">' + parse(parts.slice(1).join('')) + '</div></details>' : '') + '</div></aside>';
     } else if (type === 'objects') {
       out += objectsBox(title, body, esc);
@@ -396,7 +399,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
           (parts[2] ? '<td>' + parse(parts.slice(2).join(' | ')).replace(/^<p>|<\/p>\s*$/g, '').trim() + '</td>' : '') + '</tr>';
       });
       const three = rows.some((r) => /<td>.*<td>/.test(r));
-      out += '<aside class="box box-terms"><div class="box-title"><span class="box-kind">' + KINDS[lang].terms + '</span>' + (title ? ' ' + esc(title) : '') +
+      out += '<aside class="box box-terms"><div class="box-title"><span class="box-kind">' + KINDS[lang].terms + '</span>' + (title ? ' ' + words(title) : '') +
         '</div><div class="box-body"><table class="terms"><thead><tr><th scope="col">' + TERMS_HEAD[lang][0] + '</th><th scope="col">' + TERMS_HEAD[lang][1] + '</th>' + (three ? '<th scope="col"></th>' : '') + '</tr></thead><tbody>' + rows.join('') + '</tbody></table></div></aside>';
     } else {
       if (!KINDS[lang][type]) {
@@ -405,7 +408,7 @@ function blocks(text, parse, restoreCode, warn, lang, uid, opts) {
       }
       const example = type === 'example' ? ++egNo : 0;
       out += '<aside class="box box-' + type + '"' + (example ? ' id="example-' + example + '"' : '') + '><div class="box-title"><span class="box-kind">' +
-        ((opts.young && YOUNG_KINDS[lang][type]) || KINDS[lang][type]) + (example ? ' ' + example : '') + '</span>' + (title ? ' ' + esc(title) : '') +
+        ((opts.young && YOUNG_KINDS[lang][type]) || KINDS[lang][type]) + (example ? ' ' + example : '') + '</span>' + (title ? ' ' + words(title) : '') +
         '</div><div class="box-body">' + parse(body) + '</div></aside>';
     }
     last = re.lastIndex;
@@ -421,7 +424,7 @@ function addHeadingIds(html, store, list, prefix = '') {
   const appendix = html.indexOf('<section class="print-answers"');
   return html.replace(/<h([23])(?:\s[^>]*)?>([\s\S]*?)<\/h\1>/g, (m, level, inner, offset) => {
     const plain = inner
-      .replace(/⟦M(\d+)⟧/g, (x, i) => ' ' + store[+i].tex.replace(/[\\{}^_$]/g, '') + ' ')
+      .replace(/⟦M(\d+)⟧/g, (x, i) => store[+i].src || ' ' + store[+i].tex.replace(/[\\{}^_$]/g, '') + ' ')
       .replace(/<[^>]+>/g, '')
       .replace(/&[a-z]+;/g, ' ');
     const base = slugify(plain) || 'section';
@@ -461,6 +464,9 @@ function render(md, opts) {
   MATH_STORE = store;
   PAPER = !!opts.paper;
 
+  // a fraction typed in the words, 1/2 or (x − 1)/(x + 2), is printed like every other fraction (tools/plain-fractions.js)
+  // (opts.stack === false: the question bank does it after its English version is made, tools/question-bank.js stackBank)
+  const stack = (s) => opts.stack === false ? s : stackFractions(s, (tex, src) => { store.push({ tex, display: false, src }); return OPEN + 'M' + (store.length - 1) + CLOSE; });
   const restoreCode = (s) => s.replace(/⟪C(\d+)⟫/g, (m, i) => codes[+i]);
   // a line starting "a) ", "b) " … (parts of an exercise) always starts a new paragraph, even without a blank line
   const parts = (s) => s.replace(/([^\n])\n(?=\(?[a-h]\) )/g, '$1\n\n');
@@ -472,13 +478,14 @@ function render(md, opts) {
   const inline = (md) => marked.parseInline(md, { gfm: true });
   const drawOpts = (html) => html.replace(/(?:<p>)?⟦O(\d+)⟧(?:<\/p>)?/g, (m, i) => {
     const o = optStore[+i];
-    return '<div class="mc-opts cols-' + optCols(o) + '">' + o.map((x, k) => '<span><b>' + 'ABCD'[k] + '.</b> <span class="opt-t">' + inline(x.replace(/\.\s*$/, '')) + '</span></span>').join('') + '</div>';
+    return '<div class="mc-opts cols-' + optCols(o) + '">' + o.map((x, k) => '<span><b>' + 'ABCD'[k] + '.</b> <span class="opt-t">' + inline(stack(x).replace(/\.\s*$/, '')) + '</span></span>').join('') + '</div>';
   });
   // opts.breaks: every single line break is a new line (text converted from Word, where each line was its own paragraph)
-  const parse = (s) => drawOpts(marked.parse(mcOpts(parts(restoreCode(s))).replace(/[ \t]+\n(?=⟦O)/g, '\n'), { gfm: true, breaks: !!opts.breaks, async: false }));
+  const parse = (s) => drawOpts(marked.parse(mcOpts(parts(restoreCode(stack(s)))).replace(/[ \t]+\n(?=⟦O)/g, '\n'), { gfm: true, breaks: !!opts.breaks, async: false }));
 
   const lang = opts.lang === 'vi' ? 'vi' : 'en';
-  let html = opts.inline ? inline(restoreCode(text)) : blocks(text, parse, restoreCode, warn, lang, opts.uid || { n: 1 }, opts);
+  parse.words = (s) => esc(stack(String(s)));                // a title or a key: words only, but fractions still stacked
+  let html = opts.inline ? inline(restoreCode(stack(text))) : blocks(text, parse, restoreCode, warn, lang, opts.uid || { n: 1 }, opts);
 
   const headings = [];
   html = addHeadingIds(html, store, headings, opts.quizPrefix);

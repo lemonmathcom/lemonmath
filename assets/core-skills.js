@@ -115,7 +115,9 @@
       }
     }
     view.innerHTML=html;
-    out.textContent=text;
+    // the text is built above from numbers and fixed words; 3/5 and B/A are shown with the numerator above the denominator
+    out.innerHTML=text.replace(/&/g,'&amp;').replace(/</g,'&lt;')
+      .replace(/(\d+|\b[A-Z])\/(\d+|[A-Z]\b)/g,'<lm-fr><lm-n>$1</lm-n><lm-s>/</lm-s><lm-d>$2</lm-d></lm-fr>');
     slider.setAttribute('aria-valuetext',text);
     lab.querySelectorAll('[data-step]').forEach(b=>b.disabled=n+Number(b.dataset.step)<0 || n+Number(b.dataset.step)>Number(slider.max));
   }
@@ -173,10 +175,11 @@
     } else {
       const section=box.closest('section');
       const index=Array.from(section.querySelectorAll('.c-task')).indexOf(box);
-      const answer=section.querySelectorAll('.c-guide li')[index].textContent;
+      const answer=section.querySelectorAll('.c-guide li')[index].innerHTML;
       const correct=selected.value==='0';
-      const hint = section.querySelector('.c-guide p:nth-of-type(3)').textContent;
-      status.textContent=correct ? t('Đúng lựa chọn. Đối chiếu cách làm của em với lời giải. ','Correct choice. Compare your reasoning with this solution. ')+answer
+      const hint = section.querySelector('.c-guide p:nth-of-type(3)').innerHTML;
+      // HTML written by the build (tools/core-skills.js), so a fraction keeps its numerator above its denominator
+      status.innerHTML=correct ? t('Đúng lựa chọn. Đối chiếu cách làm của em với lời giải. ','Correct choice. Compare your reasoning with this solution. ')+answer
         : t('Chưa đúng. ','Try again. ')+(index===1 ? (selected.dataset.feedback || hint) : t('Kiểm tra lại cách làm.','Check your reasoning.'));
     }
   });

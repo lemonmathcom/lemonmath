@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
  <rect x="0" y="0" width="640" height="300" fill="#fffaf0"/>
  <text x="48" y="52" font-family="Arial" font-size="24" fill="#202b3b">x = 6</text>
- <text x="350" y="52" font-family="Arial" font-size="24" fill="#202b3b">1/x + 1/(x + 3)</text>
+ <g font-family="Arial" fill="#202b3b"><text x="361.61" y="39.76" style="text-anchor:middle;font-size:20.16px">1</text><rect x="353.84" y="43.66" width="15.54" height="1.8" fill="rgb(32, 43, 59)"/><text x="361.61" y="63.76" style="text-anchor:middle;font-size:20.16px">x</text><text x="385.03" y="52" style="text-anchor:middle;font-size:24px">+</text><text x="424.97" y="39.76" style="text-anchor:middle;font-size:20.16px">1</text><rect x="400.67" y="43.66" width="48.59" height="1.8" fill="rgb(32, 43, 59)"/><text x="424.97" y="63.76" style="text-anchor:middle;font-size:20.16px">x + 3</text></g>
  <rect x="48" y="76" width="90" height="46" fill="#86efac" stroke="#202b3b" stroke-width="2"/>
  <rect x="138" y="76" width="60" height="46" fill="#fde68a" stroke="#202b3b" stroke-width="2"/>
  <rect x="198" y="76" width="390" height="46" fill="#fffaf0" stroke="#202b3b" stroke-width="2"/>
@@ -21,7 +21,7 @@
  <line x1="528" y1="76" x2="528" y2="122" stroke="#202b3b" stroke-width="1.5"/>
  <line x1="558" y1="76" x2="558" y2="122" stroke="#202b3b" stroke-width="1.5"/>
  <path d="M 48 132 V 143 H 138 V 132 M 138 132 V 143 H 198 V 132" stroke="#202b3b" stroke-width="2" fill="none"/>
- <text x="93" y="173" font-family="Arial" font-size="23" fill="#202b3b" text-anchor="middle">1/6</text>
- <text x="168" y="173" font-family="Arial" font-size="23" fill="#202b3b" text-anchor="middle">1/9</text>
- <text x="48" y="206" font-family="Arial" font-size="24" fill="#202b3b">3/18 + 2/18 = 5/18</text>
- <text x="48" y="254" font-family="Arial" font-size="24" fill="#202b3b">1 ÷ (5/18) = 3.6 h</text></svg>
+ <g font-family="Arial" fill="#202b3b"><text x="93" y="161.27" style="text-anchor:middle;font-size:19.32px">1</text><rect x="85.56" y="165.01" width="14.89" height="1.73" fill="rgb(32, 43, 59)"/><text x="93" y="184.27" style="text-anchor:middle;font-size:19.32px">6</text></g>
+ <g font-family="Arial" fill="#202b3b"><text x="168" y="161.27" style="text-anchor:middle;font-size:19.32px">1</text><rect x="160.56" y="165.01" width="14.89" height="1.73" fill="rgb(32, 43, 59)"/><text x="168" y="184.27" style="text-anchor:middle;font-size:19.32px">9</text></g>
+ <g transform="translate(0 12)" font-family="Arial" fill="#202b3b"><text x="65.21" y="193.76" style="text-anchor:middle;font-size:20.16px">3</text><rect x="51.84" y="197.66" width="26.74" height="1.8" fill="rgb(32, 43, 59)"/><text x="65.21" y="217.76" style="text-anchor:middle;font-size:20.16px">18</text><text x="94.23" y="206" style="text-anchor:middle;font-size:24px">+</text><text x="123.25" y="193.76" style="text-anchor:middle;font-size:20.16px">2</text><rect x="109.88" y="197.66" width="26.74" height="1.8" fill="rgb(32, 43, 59)"/><text x="123.25" y="217.76" style="text-anchor:middle;font-size:20.16px">18</text><text x="152.27" y="206" style="text-anchor:middle;font-size:24px">=</text><text x="181.29" y="193.76" style="text-anchor:middle;font-size:20.16px">5</text><rect x="167.92" y="197.66" width="26.74" height="1.8" fill="rgb(32, 43, 59)"/><text x="181.29" y="217.76" style="text-anchor:middle;font-size:20.16px">18</text></g>
+ <g transform="translate(0 16)" font-family="Arial" fill="#202b3b"><text x="81.19" y="254" style="text-anchor:end;font-size:24px">1 ÷</text><text transform="translate(90.19 259.04) scale(1 1.95)" style="text-anchor:middle;font-size:24px">(</text><text x="111.6" y="241.76" style="text-anchor:middle;font-size:20.16px">5</text><rect x="98.23" y="245.66" width="26.74" height="1.8" fill="rgb(32, 43, 59)"/><text x="111.6" y="265.76" style="text-anchor:middle;font-size:20.16px">18</text><text transform="translate(133.01 259.04) scale(1 1.95)" style="text-anchor:middle;font-size:24px">)</text><text x="142.01" y="254" style="text-anchor:start;font-size:24px">= 3.6 h</text></g></svg>

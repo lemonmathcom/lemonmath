@@ -1,6 +1,7 @@
 'use strict';
 
 const { esc } = require('./render.js');
+const { stackWords } = require('./plain-fractions.js');
 const dir = lang => lang === 'vi' ? 'vi/vi-sao-can-hoc-toan' : 'why-learn-maths';
 const title = { vi: 'Vì sao cần học Toán?', en: 'Why learn maths?' };
 
@@ -200,7 +201,7 @@ const challenges = [
 
 function options(id, question, answer) {
   return `<div role="group" aria-labelledby="${id}-question" class="wm-options" data-answer="${answer}">
-    ${question.choices.map((choice, i) => `<button type="button" aria-pressed="false" data-feedback="${esc(question.feedback[i])}">${esc(choice)}</button>`).join('')}
+    ${question.choices.map((choice, i) => `<button type="button" aria-pressed="false" data-feedback="${esc(stackWords(esc(question.feedback[i])))}">${esc(choice)}</button>`).join('')}
   </div>
   <p class="wm-response" role="status"></p>`;
 }
@@ -247,7 +248,7 @@ function gradeStories(lang, lessonUrl, chapterLinks) {
       <p class="wg-prompt" id="${id}-question">${esc(c.question)}</p>
       ${illustration(grade, vi)}
       <div class="wg-choices" role="group" aria-labelledby="${id}-question" data-answer="${answer}">
-        ${c.choices.map((choice,i) => `<button type="button" aria-pressed="false" data-feedback="${esc(c.feedback[i])}">${esc(choice)}</button>`).join('')}
+        ${c.choices.map((choice,i) => `<button type="button" aria-pressed="false" data-feedback="${esc(stackWords(esc(c.feedback[i])))}">${esc(choice)}</button>`).join('')}
       </div>
       <p role="status" class="wm-response"></p>
       <details class="wg-hint"><summary>${vi ? 'Gợi ý cho em' : 'Give me a hint'}</summary><p>${esc(c.hint)}</p></details>

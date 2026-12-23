@@ -63,7 +63,7 @@ If a present value $PV$ earns $r\%$ per year, compounded $k$ times a year, then 
 $$FV=PV\left(1+\frac{r}{100k}\right)^{kn}.$$
 Depreciation works the same way with a factor below $1$: a value that falls by $r\%$ per year becomes $PV\left(1-\dfrac{r}{100}\right)^n$.
 
-The **TVM solver** on the GDC does these calculations. Money you pay out is entered as negative and money you receive as positive. The inputs are $N$ (number of periods), $I\%$ (annual rate), $PV$, $PMT$ (regular payment), $FV$, $P/Y$ (payments per year) and $C/Y$ (compounding periods per year). In the exam, write these inputs down: they are your working.
+The **TVM solver** on the GDC does these calculations. Money you pay out is entered as negative and money you receive as positive. The inputs are $N$ (number of periods), $I\%$ (annual rate), $PV$, $PMT$ (regular payment), $FV$, $\text{P/Y}$ (payments per year) and $\text{C/Y}$ (compounding periods per year). In the exam, write these inputs down: they are your working.
 
 :::example How often interest is added
 $2000$ dollars is invested at $3\%$ per year for $10$ years. Find the final value if interest is compounded:
@@ -97,7 +97,7 @@ A loan is repaid in equal payments that cover the interest and slowly reduce the
 :::example A car loan
 Minh borrows $15{,}000$ dollars at $6\%$ per year, compounded monthly, and repays it with equal monthly payments over $5$ years. Find the monthly payment and the total interest paid.
 
-**Solution.** Enter $N=60$, $I\%=6$, $PV=15{,}000$, $FV=0$, $P/Y=C/Y=12$ and solve: $PMT\approx-289.99$, so each payment is $289.99$ dollars.
+**Solution.** Enter $N=60$, $I\%=6$, $PV=15{,}000$, $FV=0$, $\text{P/Y}=\text{C/Y}=12$ and solve: $PMT\approx-289.99$, so each payment is $289.99$ dollars.
 
 The total paid is $60\times289.99=17{,}399.40$ dollars, so the interest is $17{,}399.40-15{,}000=2399.40$ dollars.
 
@@ -232,10 +232,10 @@ So the investment first doubles after $15$ years.
 A family borrows $180{,}000$ dollars to buy a flat, at $4.5\%$ per year compounded monthly, repaid monthly over $20$ years. Find the monthly payment and the total interest.
 
 ::hint
-**What you need:** $N=240$, $I\%=4.5$, $PV=180{,}000$, $FV=0$, $P/Y=C/Y=12$.
+**What you need:** $N=240$, $I\%=4.5$, $PV=180{,}000$, $FV=0$, $\text{P/Y}=\text{C/Y}=12$.
 
 ::solution
-With $N=240$, $I\%=4.5$, $PV=180{,}000$, $FV=0$ and $P/Y=C/Y=12$, the TVM solver gives $PMT\approx-1138.77$, so each payment is $1138.77$ dollars.
+With $N=240$, $I\%=4.5$, $PV=180{,}000$, $FV=0$ and $\text{P/Y}=\text{C/Y}=12$, the TVM solver gives $PMT\approx-1138.77$, so each payment is $1138.77$ dollars.
 
 The total paid is $240\times1138.77=273{,}304.80$ dollars, so the interest is $273{,}304.80-180{,}000=93{,}304.80$ dollars.
 

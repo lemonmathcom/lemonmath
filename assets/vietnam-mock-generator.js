@@ -140,7 +140,7 @@
           detail.append(make('summary', label), solution);
           review.append(detail);
           const entry = make('li');
-          entry.append(link('#' + detail.id, label), ' · ', item.spec.type === 'tl' ? (vi ? 'Tự luận' : 'Written response') : item.answer);
+          entry.append(link('#' + detail.id, label), ' · ', item.spec.type === 'tl' ? (vi ? 'Tự luận' : 'Written response') : item.answerHtml ? parseMarkup(item.answerHtml) : item.answer);
           keyList.append(entry);
         }
         fragment.append(group);

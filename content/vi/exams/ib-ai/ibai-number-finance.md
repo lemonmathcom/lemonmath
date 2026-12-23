@@ -63,7 +63,7 @@ Nếu số tiền hiện tại $PV$ hưởng lãi $r\%$ một năm, ghép lãi $
 $$FV=PV\left(1+\frac{r}{100k}\right)^{kn}.$$
 Khấu hao cũng vận hành như vậy với hệ số nhỏ hơn $1$: một giá trị giảm $r\%$ mỗi năm sẽ còn $PV\left(1-\dfrac{r}{100}\right)^n$.
 
-**TVM solver** trên GDC làm các phép tính này. Tiền bạn chi ra nhập với dấu âm, tiền bạn nhận về nhập với dấu dương. Các ô nhập là $N$ (số kì), $I\%$ (lãi suất năm), $PV$, $PMT$ (khoản trả đều mỗi kì), $FV$, $P/Y$ (số lần trả mỗi năm) và $C/Y$ (số lần ghép lãi mỗi năm). Trong bài thi, hãy ghi lại các giá trị nhập: đó chính là phần trình bày của bạn.
+**TVM solver** trên GDC làm các phép tính này. Tiền bạn chi ra nhập với dấu âm, tiền bạn nhận về nhập với dấu dương. Các ô nhập là $N$ (số kì), $I\%$ (lãi suất năm), $PV$, $PMT$ (khoản trả đều mỗi kì), $FV$, $\text{P/Y}$ (số lần trả mỗi năm) và $\text{C/Y}$ (số lần ghép lãi mỗi năm). Trong bài thi, hãy ghi lại các giá trị nhập: đó chính là phần trình bày của bạn.
 
 :::example Ghép lãi bao lâu một lần
 Gửi $2000$ đô la với lãi suất $3\%$ một năm trong $10$ năm. Tìm giá trị cuối cùng nếu lãi được ghép:
@@ -97,7 +97,7 @@ Một khoản vay được trả bằng các kì trả bằng nhau, vừa trả 
 :::example Vay mua xe
 Minh vay $15.000$ đô la với lãi suất $6\%$ một năm, ghép lãi hằng tháng, và trả bằng các khoản đều nhau hằng tháng trong $5$ năm. Tìm khoản trả mỗi tháng và tổng tiền lãi.
 
-**Lời giải.** Nhập $N=60$, $I\%=6$, $PV=15.000$, $FV=0$, $P/Y=C/Y=12$ rồi giải: $PMT\approx-289{,}99$, nên mỗi tháng trả $289{,}99$ đô la.
+**Lời giải.** Nhập $N=60$, $I\%=6$, $PV=15.000$, $FV=0$, $\text{P/Y}=\text{C/Y}=12$ rồi giải: $PMT\approx-289{,}99$, nên mỗi tháng trả $289{,}99$ đô la.
 
 Tổng số tiền đã trả là $60\times289{,}99=17.399{,}40$ đô la, nên tiền lãi là $17.399{,}40-15.000=2399{,}40$ đô la.
 
@@ -232,10 +232,10 @@ Vậy số tiền lần đầu tăng gấp đôi sau $15$ năm.
 Một gia đình vay $180.000$ đô la để mua căn hộ, lãi suất $4{,}5\%$ một năm ghép lãi hằng tháng, trả hằng tháng trong $20$ năm. Tìm khoản trả mỗi tháng và tổng tiền lãi.
 
 ::hint
-**Kiến thức:** $N=240$, $I\%=4{,}5$, $PV=180.000$, $FV=0$, $P/Y=C/Y=12$.
+**Kiến thức:** $N=240$, $I\%=4{,}5$, $PV=180.000$, $FV=0$, $\text{P/Y}=\text{C/Y}=12$.
 
 ::solution
-Với $N=240$, $I\%=4{,}5$, $PV=180.000$, $FV=0$ và $P/Y=C/Y=12$, TVM solver cho $PMT\approx-1138{,}77$, nên mỗi tháng trả $1138{,}77$ đô la.
+Với $N=240$, $I\%=4{,}5$, $PV=180.000$, $FV=0$ và $\text{P/Y}=\text{C/Y}=12$, TVM solver cho $PMT\approx-1138{,}77$, nên mỗi tháng trả $1138{,}77$ đô la.
 
 Tổng số tiền đã trả là $240\times1138{,}77=273.304{,}80$ đô la, nên tiền lãi là $273.304{,}80-180.000=93.304{,}80$ đô la.
 

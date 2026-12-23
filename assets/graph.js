@@ -42,7 +42,8 @@
   function num(v, dp) { return window.LMX ? window.LMX.fmt(v, vi ? 'vi' : 'en', dp) : String(v); }
   function pair(x, y) { return '(' + num(x, 2) + (vi ? '; ' : ', ') + num(y, 2) + ')'; }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-  function sub(t) { return esc(t).replace(/_(\w+)/g, '<sub>$1</sub>'); }
+  // ⁅5¦8⁆: a fraction from tools/figures.js, numerator above denominator
+  function sub(t) { return esc(t).replace(/_(\w+)/g, '<sub>$1</sub>').replace(/⁅([^⁅⁆¦]*)¦([^⁅⁆¦]*)⁆/g, '<lm-fr><lm-n>$1</lm-n><lm-s>/</lm-s><lm-d>$2</lm-d></lm-fr>'); }
   var POS = { above: [0, 12, 'middle', 'bottom'], below: [0, -12, 'middle', 'top'], left: [-10, 0, 'right', 'middle'], right: [10, 0, 'left', 'middle'],
     'above-left': [-8, 8, 'right', 'bottom'], 'above-right': [8, 8, 'left', 'bottom'], 'below-left': [-8, -8, 'right', 'top'], 'below-right': [8, -8, 'left', 'top'] };
 

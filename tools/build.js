@@ -85,7 +85,8 @@ function spotPage(lang) {
     const found = lessons.filter(l => l.id === item.lesson);
     if (found.length !== 1 || found[0].chapter.grade.n !== item.grade) throw Error('Check lesson for grade ' + item.grade);
     return relDir(d, lessonDir(lang, found[0]));
-  }, notebookHref(lang,d), (chapter, markup) => {
+  }, notebookHref(lang,d), (chapter, sheets) => {
+    const markup = stackWords(sheets);
     const hash = crypto.createHash('sha256').update(markup).digest('hex').slice(0,12);
     const file = chapter + '-' + hash + '.json';
     fs.mkdirSync(path.join(OUT, d), { recursive:true });
@@ -98,6 +99,7 @@ function spotPage(lang) {
 }
 const { mockTitle } = require('./vietnam-mock-exams.js');
 const { slim, addScripts } = require('./slim-math.js');
+const { stackWords, fractionCss } = require('./plain-fractions.js');
 const checks = require('./quick-checks.js');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -2952,10 +2954,27 @@ function slimFile(file, noindex) {
   const before = Buffer.byteLength(html);
   const r = slim(html, MATH.keep);
   html = r.html;
+  html = withFractionStyle(stackWords(html)); // fractions still typed with a slash in the words of the page: numerator above denominator
   if (r.left) html = addScripts(html, relDir(px.dirname(path.relative(OUT, file).split(path.sep).join('/')), ''));
   if (noindex && html.indexOf('name="robots"') < 0) html = html.replace('<head>\n', '<head>\n<meta name="robots" content="noindex,follow">\n');
   fs.writeFileSync(file, html);
   return [before, Buffer.byteLength(html), r.left];
+}
+/* a page with its own style (no assets/style.css) still needs the few lm-… rules; some of them have no </head> tag */
+function withFractionStyle(html) {
+  if (!html.includes('<lm-fr') || /assets\/style\.css|lm-fr\s*\{/.test(html)) return html;
+  const css = '<style>' + fractionCss() + '</style>';
+  const at = html.search(/<\/head>|<style[\s>]/i);
+  return at < 0 ? html.replace(/<lm-fr/, css + '<lm-fr') : html.slice(0, at) + css + html.slice(at);
+}
+/* the pages of semester 1 papers are written after slimPages, with their own style */
+function stackLatePages(dir) {
+  htmlFiles(path.join(OUT, dir)).forEach((file) => {
+    const html = fs.readFileSync(file, 'utf8');
+    const stacked = stackWords(html);
+    if (stacked === html) return;
+    fs.writeFileSync(file, withFractionStyle(stacked));
+  });
 }
 function slimPages() {
   const sum = (rows) => rows.reduce((a, r) => [a[0] + r[0], a[1] + r[1], a[2] + r[2]], [0, 0, 0]);
@@ -3163,8 +3182,10 @@ async function main() {
   LANGS.forEach((l) => { const m = teach[l] && /<h2 id="([^"]+)"[^>]*>[^<]*(trực tiếp|live)/i.exec(teach[l].rendered.html); TEACH_LIVE[l] = m ? m[1] : 'tq-app'; });
   if (errors.length) report();
 
-  const questionBank = await prepareQuestionBank(grades);
-  const englishSource = require('./question-bank-english').localize(translationSource(questionBank));
+  const typedBank = await prepareQuestionBank(grades);
+  const { stackBank } = require('./question-bank.js');
+  const englishSource = stackBank(require('./question-bank-english').localize(translationSource(typedBank)));
+  const questionBank = stackBank(typedBank);
   const englishQuestionBank = { ...englishSource, questions: englishSource.questions.slice(0, questionBank.questions.length) };
   console.log(`Validated ${questionBank.questions.length} questions in both languages.`);
   fs.rmSync(OUT, { recursive: true, force: true });
@@ -3248,6 +3269,7 @@ async function main() {
   urls.push(...require('./hcm22/de-that/page')(OUT, ANALYTICS, site.url).map((dir) => ({lang: 'vi', dir, altDir: null})));
   require('./hn18/render')(OUT, ANALYTICS);
   urls.push(...require('./hn18/render').sitemap(OUT));
+  stackLatePages('vi/on-hk1');
   writeSitemap();
   writeLlms();
   const size = sizeFuse();

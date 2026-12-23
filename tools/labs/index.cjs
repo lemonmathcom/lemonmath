@@ -26,7 +26,7 @@ function englishPair(g, i, id) {
 function geometry(d) {
   if (d[0] === 'bars') return d.slice(0,2);
   if (d[0] === 'flow') return ['flow', d[1].length];
-  if (d[0] === 'svg') return ['svg', d[1].replace(/<text[\s\S]*?<\/text>/g, '')];
+  if (d[0] === 'svg') return ['svg', d[1].replace(/<g class="fr-label"[\s\S]*?<\/g>/g, '').replace(/<text[\s\S]*?<\/text>/g, '')];
   return d;
 }
 

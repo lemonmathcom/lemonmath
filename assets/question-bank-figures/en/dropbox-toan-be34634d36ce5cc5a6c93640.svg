@@ -7,8 +7,8 @@
 <text x="80" y="266" font-size="19">0.45</text>
 <text x="161" y="72" font-size="19">A</text>
 <text x="158" y="308" font-size="19">B</text>
-<text x="230" y="37" font-size="19">2/9</text>
-<text x="230" y="144" font-size="19">7/9</text>
+<g><text x="230" y="27.31" style="text-anchor:middle;font-size:15.96px">2</text><rect x="223.85" y="30.4" width="12.3" height="1.43" fill="rgb(25, 46, 64)"/><text x="230" y="46.31" style="text-anchor:middle;font-size:15.96px">9</text></g>
+<g><text x="230" y="134.31" style="text-anchor:middle;font-size:15.96px">7</text><rect x="223.85" y="137.4" width="12.3" height="1.43" fill="rgb(25, 46, 64)"/><text x="230" y="153.31" style="text-anchor:middle;font-size:15.96px">9</text></g>
 <text x="230" y="231" font-size="19">0.2</text>
 <text x="232" y="274" font-size="19">0.25</text>
 <text x="230" y="349" font-size="19">0.55</text>

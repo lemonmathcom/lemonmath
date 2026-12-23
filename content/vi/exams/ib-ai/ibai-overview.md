@@ -63,7 +63,7 @@ Bạn gửi $5000$ đô la với lãi suất $4\%$ một năm, ghép lãi hằng
 **Lời giải.** Mỗi tháng số tiền được nhân với $1+\dfrac{0{,}04}{12}$, và có $6\times12=72$ tháng, nên giá trị là
 $$5000\left(1+\frac{0{,}04}{12}\right)^{72}\approx6353{,}71\text{ đô la}.$$
 
-Trên GDC, bạn nhập $N=72$, $I\%=4$, $PV=-5000$, $PMT=0$, $P/Y=C/Y=12$ rồi giải tìm $FV$; hãy ghi các giá trị nhập này vào bài làm.
+Trên GDC, bạn nhập $N=72$, $I\%=4$, $PV=-5000$, $PMT=0$, $\text{P/Y}=\text{C/Y}=12$ rồi giải tìm $FV$; hãy ghi các giá trị nhập này vào bài làm.
 
 Vậy sau $6$ năm khoản tiền có giá trị khoảng $6353{,}71$ đô la.
 :::

@@ -4,12 +4,12 @@
  <rect x="150" y="36" width="114" height="46" fill="#2563eb" stroke="#202b3b" stroke-width="2.5"/>
  <rect x="264" y="36" width="114" height="46" fill="#2563eb" stroke="#202b3b" stroke-width="2.5"/>
  <rect x="378" y="36" width="114" height="46" fill="#ffffff" stroke="#202b3b" stroke-width="2.5"/>
- <text x="552" y="67" font-family="Arial" font-size="26" font-weight="bold" fill="#2563eb" text-anchor="middle">3/4</text>
+ <g font-family="Arial" font-weight="bold" fill="#2563eb"><text x="552" y="53.74" style="text-anchor:middle;font-size:21.84px">3</text><rect x="543.59" y="57.97" width="16.82" height="1.95" fill="rgb(37, 99, 235)"/><text x="552" y="79.74" style="text-anchor:middle;font-size:21.84px">4</text></g>
  <rect x="36" y="106" width="76" height="46" fill="#dc2626" stroke="#202b3b" stroke-width="2.5"/>
  <rect x="112" y="106" width="76" height="46" fill="#dc2626" stroke="#202b3b" stroke-width="2.5"/>
  <rect x="188" y="106" width="76" height="46" fill="#dc2626" stroke="#202b3b" stroke-width="2.5"/>
  <rect x="264" y="106" width="76" height="46" fill="#dc2626" stroke="#202b3b" stroke-width="2.5"/>
  <rect x="340" y="106" width="76" height="46" fill="#dc2626" stroke="#202b3b" stroke-width="2.5"/>
  <rect x="416" y="106" width="76" height="46" fill="#ffffff" stroke="#202b3b" stroke-width="2.5"/>
- <text x="552" y="137" font-family="Arial" font-size="26" font-weight="bold" fill="#dc2626" text-anchor="middle">5/6</text>
- <text x="320" y="206" font-family="Arial" font-size="28" font-weight="bold" fill="#202b3b" text-anchor="middle">3/4 &lt; 5/6</text></svg>
+ <g font-family="Arial" font-weight="bold" fill="#dc2626"><text x="552" y="123.74" style="text-anchor:middle;font-size:21.84px">5</text><rect x="543.59" y="127.97" width="16.82" height="1.95" fill="rgb(220, 38, 38)"/><text x="552" y="149.74" style="text-anchor:middle;font-size:21.84px">6</text></g>
+ <g font-family="Arial" font-weight="bold" fill="#202b3b"><text x="292.67" y="191.72" style="text-anchor:middle;font-size:23.52px">3</text><rect x="283.61" y="196.27" width="18.13" height="2.1" fill="rgb(32, 43, 59)"/><text x="292.67" y="219.72" style="text-anchor:middle;font-size:23.52px">4</text><text x="320" y="206" style="text-anchor:middle;font-size:28px">&lt;</text><text x="347.33" y="191.72" style="text-anchor:middle;font-size:23.52px">5</text><rect x="338.26" y="196.27" width="18.13" height="2.1" fill="rgb(32, 43, 59)"/><text x="347.33" y="219.72" style="text-anchor:middle;font-size:23.52px">6</text></g></svg>

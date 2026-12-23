@@ -63,7 +63,7 @@ You invest $5000$ dollars at $4\%$ per year, compounded monthly. What is the inv
 **Solution.** Each month the money is multiplied by $1+\dfrac{0.04}{12}$, and there are $6\times12=72$ months, so the value is
 $$5000\left(1+\frac{0.04}{12}\right)^{72}\approx6353.71\text{ dollars}.$$
 
-On the GDC you would enter $N=72$, $I\%=4$, $PV=-5000$, $PMT=0$, $P/Y=C/Y=12$ and solve for $FV$; write these inputs in your answer.
+On the GDC you would enter $N=72$, $I\%=4$, $PV=-5000$, $PMT=0$, $\text{P/Y}=\text{C/Y}=12$ and solve for $FV$; write these inputs in your answer.
 
 So the investment is worth about $6353.71$ dollars after $6$ years.
 :::

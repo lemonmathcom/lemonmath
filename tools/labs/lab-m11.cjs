@@ -30,7 +30,7 @@ function path(d,stroke=navy,fill='none',width=2,dash=''){
 }
 const line=(a,b,c,d,color=navy,w=2,dash='')=>path('M'+a+' '+b+'L'+c+' '+d,color,'none',w,dash);
 const dot=(x,y,r=4,fill=gold,stroke=gold)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2"/>';
-const txt=(x,y,t,color=navy)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+color+'" font-size="13">'+t+'</text>';
+const txt=(x,y,t,color=navy)=>require('../svg-fractions.js').fractionLabel(t,x,y,13,color)||'<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+color+'" font-size="13">'+t+'</text>';
 const project=(x,clock)=>{
  const a=clock?90-x:x,m=160+70*cos(a),n=90-70*sin(a);
  return svg(dot(160,90,70,'none',aqua),line(160,12,160,168),line(82,90,238,90),line(160,90,m,n,navy,3),

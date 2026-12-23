@@ -5,6 +5,7 @@ const papers = require('../data/exam-mock-vietnam.json');
 const mockTopics = require('../data/exam-mock-topics.json');
 const { createHash } = require('node:crypto');
 const { slim } = require('./slim-math.js');
+const { stackWords } = require('./plain-fractions.js');
 const { schoolMockProfiles, samplePaper, STEPS } = require('./school-exam-mocks.js');
 const { selectPaper } = require('../assets/vietnam-mock-generator.js');
 const { asksForParameterM } = require('./parameter-m-filter.js');
@@ -304,7 +305,7 @@ function mockPage(paper, ctx) {
     '<form data-mock-form autocomplete="off" hidden><div class="mock-toolbar" data-mock-toolbar tabindex="-1">' +
     '<div class="mock-time" role="timer" aria-live="off">' + esc(L.timeLeft) + ' <strong data-mock-clock></strong></div>' +
     '<span data-mock-progress></span>' + submit + '</div><div data-mock-questions>' +
-    (nav.length > 1 ? linkList(nav) : '') + '<p id="mock-number-hint" class="mock-number-hint">' + esc(L.numberHint) + '</p>' +
+    (nav.length > 1 ? linkList(nav) : '') + '<p id="mock-number-hint" class="mock-number-hint keep-slash">' + esc(L.numberHint) + '</p>' +
     questions + '</div><div data-mock-bottom>' + submit + '</div></form>';
   const historyUrl = root + 'de-thi-thu/?ky-thi=' + paper.id + '#lich-su';
   const generatorUrl = root + paper.id + '/de-thi-thu/?tao-de=mo';
@@ -415,6 +416,7 @@ function generatedMockPools(lang, root, markdown, collection) {
             prompt: part(item.prompt.slice(cut < 0 ? 0 : cut + 2), 'prompt'),
             fields: answerFields(q, { ...spec, no }, lang, part),
             answer: item.answer,
+            ...(item.answer.includes('/') ? { answerHtml: stackWords(esc(item.answer)) } : {}),
             solution: part('**' + (lang === 'vi' ? 'Đáp án' : 'Answer') + '** ' + item.answer, 'answer') + part(item.solution, 'solution'),
             url: root + bankSource(ref)
           };

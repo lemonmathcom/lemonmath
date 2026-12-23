@@ -7,6 +7,18 @@
   const dot = (x,y,r,c) => '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
   const line = (x,y,a,b,c,w=2) => '<path d="M'+x+' '+y+'L'+a+' '+b+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round"/>';
   const label = (x,y,t,size=13,c=ink) => '<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+c+'">'+t+'</text>';
+  // fractions: numerator above denominator, in the drawings (flabel: words and [n,d] pairs) and in the notes (fr)
+  const fr = (n,d) => '<lm-fr><lm-n>'+n+'</lm-n><lm-s>/</lm-s><lm-d>'+d+'</lm-d></lm-fr>';
+  const flabel = (x,y,parts,size=13,c=ink) => {
+    const wide = p => Array.isArray(p) ? size*.85 : String(p).length*size*.56;
+    let at = x-parts.reduce((sum,p) => sum+wide(p),0)/2;
+    return parts.map(p => {
+      const w = wide(p), m = at+w/2;
+      at += w;
+      return Array.isArray(p) ? label(m,y-size*.42,p[0],size*.92,c)+rect(m-size*.34,y-size*.33,size*.68,Math.max(1,size*.09),c,0)+label(m,y+size*.52,p[1],size*.92,c)
+        : label(m,y,p,size,c);
+    }).join('');
+  };
   const figure = (height,body) => '<svg class="hl-art" viewBox="0 0 360 '+height+'" aria-hidden="true">'+body+'</svg>';
   const ln = (v, a, b) => v ? a : b;
   function nile() {
@@ -39,7 +51,7 @@
       return '<g>'+rect(x,11,62,32,'#9c4c20',11)+rect(x,8,62,30,'#e59235',11)+rect(x+3,10,56,23,'#ffca68',10)+
         seq(3,j=>line(x+10+j*18,26,x+15+j*18,16,'#d7812b',3))+
         seq(n-1,j=>line(x+62*(j+1)/n,8,x+62*(j+1)/n,43,'#fff5dc',3))+
-        (cuts[i]?label(x+31,60,n===2?'2 × ½':'3 × ⅓',12,sea):i===cuts.length?label(x+31,60,'↑',17,rust):'')+'</g>';
+        (cuts[i]?flabel(x+31,60,[n+' × ',[1,n]],12,sea):i===cuts.length?label(x+31,60,'↑',17,rust):'')+'</g>';
     });
     const plates=seq(6,i=>{
       const x=8+i*58;
@@ -47,7 +59,7 @@
         rect(x+6,78,42,22,'#edf1ef',3)+(i<halves?rect(x+6,78,21,22,'#f3a332',2):'')+
         (i<thirds?rect(x+27,78,14,22,'#e07242',2):'')+
         seq(5,j=>line(x+13+j*7,78,x+13+j*7,100,'#fff',1))+
-        label(x+27,113,i<halves&&i<thirds?'½ + ⅓':i<halves?'½':i<thirds?'⅓':'–',12);
+        flabel(x+27,112,i<halves&&i<thirds?[[1,2],' + ',[1,3]]:i<halves?[[1,2]]:i<thirds?[[1,3]]:['–'],11);
     });
     let note=t('Mũi tên chỉ ổ sắp cắt. Cắt đôi một ổ, em sẽ chia được cho mấy bạn?', 'The arrow points to the next loaf. If you halve it, how many friends get a piece?');
     if (cuts.length) note=t('Em đã cắt '+cuts.length+' ổ. Có '+halves+' miếng nửa ổ và '+thirds+' miếng một phần ba. Mỗi đĩa chỉ nhận một miếng mỗi cỡ.',
@@ -55,8 +67,8 @@
     if (halves>6||thirds>6) note=t('Còn thừa '+(halves>6?halves-6:thirds-6)+' miếng cùng cỡ ngoài đĩa. Mỗi bạn chỉ được một miếng cỡ này. Lùi một bước và thử cách cắt khác nhé.',
       (halves>6?halves-6:thirds-6)+' pieces of one size are left off the plates. Each friend can only take one of that size. Undo a cut and try the other size.');
     else if(!done && (halves===6||thirds===6))note+=t(' Đủ 6 miếng một cỡ rồi. Giờ hãy đổi cách cắt.', ' Enough of one size! Switch cuts now.');
-    if(done)note=t('Sáu đĩa giống hệt nhau! Ba ổ cắt đôi cho 6 nửa. Hai ổ chia ba cho 6 phần ba. Nhìn các ô trên một đĩa. Nửa ổ chiếm 3 ô, một phần ba chiếm 2 ô. Vậy mỗi bạn có 5 trong 6 ô, tức ⅚ ổ.',
-      'Six matching plates! Three loaves make 6 halves. Two make 6 thirds. On each plate, a half fills 3 little spaces and a third fills 2. That makes 5 out of 6 spaces, or ⅚ of a loaf.');
+    if(done)note=t('Sáu đĩa giống hệt nhau! Ba ổ cắt đôi cho 6 nửa. Hai ổ chia ba cho 6 phần ba. Nhìn các ô trên một đĩa. Nửa ổ chiếm 3 ô, một phần ba chiếm 2 ô. Vậy mỗi bạn có 5 trong 6 ô, tức '+fr(5,6)+' ổ.',
+      'Six matching plates! Three loaves make 6 halves. Two make 6 thirds. On each plate, a half fills 3 little spaces and a third fills 2. That makes 5 out of 6 spaces, or '+fr(5,6)+' of a loaf.');
     return {art:figure(131,loaves+plates),note,done,buttons:[[2,t('Cắt đôi','Halve'),cuts.length===5],[3,t('Chia ba','Cut in thirds'),cuts.length===5],['undo',t('Lùi','Undo'),!cuts.length]]};
   }
 
@@ -132,16 +144,16 @@
     const shape='<g class="hl-roll" style="transform:translate('+x+'px,53px) rotate('+k*90+'deg)">'+dot(0,0,r,ink)+dot(0,0,35,'#fff')+spokes+dot(0,0,6,sea)+line(0,0,0,38,rust,3)+dot(0,38,5,'#e7501d')+'</g>';
     const track=line(48,95,48+rail,95,'#adaba1',3)+line(48,95,x,95,rust,4)+
       seq(3,i=>rect(48+80*i,106,79,20,i%2?'#c5e8dd':'#a5dfd0',3)+label(88+80*i,120,'70 cm',11))+
-      (k===4?rect(288,106,rail-240,20,gold,2)+label(329,121,v?'≈9,9 cm':'≈9.9 cm',12):'')+label(178,147,['0','¼','½','¾','1'][k]+t(' vòng',' turn'),14);
+      (k===4?rect(288,106,rail-240,20,gold,2)+label(329,121,v?'≈9,9 cm':'≈9.9 cm',12):'')+flabel(178,146,[['0',[1,4],[1,2],[3,4],'1'][k],t(' vòng',' turn')],14);
     const note=[
       t('Chấm đỏ đang chạm đất. Em đoán khi nó chạm đất lần nữa, bánh xe đi được đúng 3 đoạn xanh hay xa hơn?', 'The red dot touches the ground. When it touches again, will the wheel have travelled exactly 3 green bars or farther?'),
       t('Một phần tư vòng. Bánh đã đi gần 55 cm. Chấm đỏ ở ngang tâm bánh xe. Mỗi đoạn xanh dài bằng một đường kính.', 'A quarter turn. We have rolled about 55 cm. The red dot is level with the hub. Each green bar is one diameter long.'),
       t('Nửa vòng. Chấm đỏ ở trên cùng. Quãng đường đã dài hơn một đoạn xanh rưỡi một chút.', 'Half a turn. The dot is at the top. We have travelled just over one and a half green bars.'),
       t('Bánh đã đi khoảng 164,9 cm. Còn một phần tư vòng. Để ý vệt đỏ và đầu mút của đoạn xanh thứ ba nhé.', 'About 164.9 cm so far. One quarter to go. Watch the red trail and the end of the third green bar.'),
-      t('Chấm đỏ lại chạm đất! Một vòng dài hơn 3 đường kính một chút. Lấy quãng đường ấy chia cho đường kính, ta được π. Với bánh xe này, 3 đoạn là 210 cm. Phần vàng dài khoảng 9,9 cm. Cả vòng dài khoảng 219,9 cm. Còn 10/71 cm trong lời giải bên dưới là khoảng cách giữa hai cận ước lượng.',
-        'The dot touches again! One turn covers a little more than 3 diameters. Distance divided by diameter gives π. Three bars make 210 cm. The yellow bit is about 9.9 cm, making about 219.9 cm in all. The 10/71 cm in the solution below is the gap between two estimates.')
+      t('Chấm đỏ lại chạm đất! Một vòng dài hơn 3 đường kính một chút. Lấy quãng đường ấy chia cho đường kính, ta được π. Với bánh xe này, 3 đoạn là 210 cm. Phần vàng dài khoảng 9,9 cm. Cả vòng dài khoảng 219,9 cm. Còn '+fr(10,71)+' cm trong lời giải bên dưới là khoảng cách giữa hai cận ước lượng.',
+        'The dot touches again! One turn covers a little more than 3 diameters. Distance divided by diameter gives π. Three bars make 210 cm. The yellow bit is about 9.9 cm, making about 219.9 cm in all. The '+fr(10,71)+' cm in the solution below is the gap between two estimates.')
     ][k];
-    return {art:figure(155,'<g>'+track+'</g>'+shape),note,done:k===4,buttons:[[1,t('Lăn ¼ vòng','Roll ¼ turn'),k===4],[-1,t('Lùi ¼ vòng','Back ¼ turn'),k===0]]};
+    return {art:figure(155,'<g>'+track+'</g>'+shape),note,done:k===4,buttons:[[1,t('Lăn một phần tư vòng','Roll a quarter turn'),k===4],[-1,t('Lùi một phần tư vòng','Back a quarter turn'),k===0]]};
   }
 
   // A path to spot three takes exactly two right turns among five steps.
@@ -414,7 +426,7 @@
       controls.innerHTML=fresh.querySelector('.hl-controls').innerHTML;
       const note=play.querySelector('.hl-note'),nextNote=fresh.querySelector('.hl-note');
       note.className=nextNote.className;
-      note.textContent=nextNote.textContent;
+      note.innerHTML=nextNote.innerHTML;
       const focus=Array.from(controls.querySelectorAll('button:enabled')).find(b=>b.dataset.step===button.dataset.step);
       (focus||controls.querySelector('button:enabled')).focus({preventScroll:true});
     });

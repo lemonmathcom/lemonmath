@@ -2,6 +2,7 @@
 
 // The same scales apply to every setting of an experiment.
 const { esc } = require('../render');
+const { fractionLabel } = require('../svg-fractions.js');
 const teal = '#087e78', orange = '#cc5919', ink = '#193459', light = '#d5eee8', gold = '#ffcf69';
 const seq = (n, f) => Array.from({length:n}, (_, i) => f(i)).join('');
 const round = n => +n.toFixed(2);
@@ -25,7 +26,9 @@ function picture(draw, family, lang) {
     ? v.toLocaleString('en-GB', {maximumFractionDigits: 4})
     : String(+v.toFixed(4)).replace('.', ',');
   function text(x,y,t,size=14,fill=ink,max=110) {
-    const s = String(num(t));
+    const drawn = fractionLabel(String(num(t)), x, y, size, fill, max);      // 1/3: numerator above denominator; "1\\/3" is a date
+    if (drawn) return drawn;
+    const s = String(num(t)).replace(/\\\//g, '/');
     const fit = s.length*size*.62 > max ? ' textLength="'+max+'" lengthAdjust="spacingAndGlyphs"' : '';
     return `<text x="${round(x)}" y="${round(y)}" font-size="${size}" fill="${fill}" text-anchor="middle"${fit}>${esc(s)}</text>`;
   }

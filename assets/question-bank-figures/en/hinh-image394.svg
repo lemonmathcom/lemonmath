@@ -19,9 +19,9 @@
 <path fill="none" stroke="#324858" stroke-width="1" d="M0 0.5H798"/>
 <text x="77" y="67" font-size="16">y</text>
 <text x="216" y="67" font-size="16">y ≤ 2, y ∈ ℕ</text>
-<text x="346" y="67" font-size="16">y ≤ 3/2, y ∈ ℕ</text>
+<g><text x="321.01" y="67" style="text-anchor:end;font-size:16px">y ≤</text><text x="331.95" y="58.84" style="text-anchor:middle;font-size:13.44px">3</text><rect x="326.77" y="61.44" width="10.36" height="1.2" fill="rgb(25, 46, 64)"/><text x="331.95" y="74.84" style="text-anchor:middle;font-size:13.44px">2</text><text x="339.69" y="67" style="text-anchor:start;font-size:16px">, y ∈ ℕ</text></g>
 <text x="476" y="67" font-size="16">y ≤ 1, y ∈ ℕ</text>
-<text x="606" y="67" font-size="16">y ≤ 1/2, y ∈ ℕ</text>
+<g><text x="581.01" y="67" style="text-anchor:end;font-size:16px">y ≤</text><text x="591.95" y="58.84" style="text-anchor:middle;font-size:13.44px">1</text><rect x="586.77" y="61.44" width="10.36" height="1.2" fill="rgb(25, 46, 64)"/><text x="591.95" y="74.84" style="text-anchor:middle;font-size:13.44px">2</text><text x="599.69" y="67" style="text-anchor:start;font-size:16px">, y ∈ ℕ</text></g>
 <text x="736" y="67" font-size="16">y ≤ 0, y ∈ ℕ</text>
 <path fill="none" stroke="#324858" stroke-width="1" d="M0 41.5H798"/>
 <text x="77" y="108" font-size="16">Number of pairs</text>

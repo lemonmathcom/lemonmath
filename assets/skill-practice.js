@@ -24,9 +24,26 @@
   const generate = host.querySelector('[data-skill-refresh]');
   const mount = host.querySelector('[data-skill-mount]');
   const last = new Map();
+  // ⁅2¦5⁆ in the data is a fraction (tools/skill-practice.js): numerator above denominator, read as "2/5"
+  const plain = text => String(text).replace(/⁅([^⁅⁆¦]*)¦([^⁅⁆¦]*)⁆/g,'$1/$2');
+  const write = (element, text) => {
+    const parts=String(text).split(/⁅([^⁅⁆¦]*)¦([^⁅⁆¦]*)⁆/);
+    element.replaceChildren();
+    for (let i=0;i<parts.length;i+=3) {
+      if (parts[i]) element.append(parts[i]);
+      if (i+2>=parts.length) break;
+      const fraction=document.createElement('lm-fr');
+      [['lm-n',parts[i+1]],['lm-s','/'],['lm-d',parts[i+2]]].forEach(([name,value])=>{
+        const part=document.createElement(name);
+        part.textContent=value;
+        fraction.append(part);
+      });
+      element.append(fraction);
+    }
+  };
   const node = (tag, text, attributes={}) => {
     const element = document.createElement(tag);
-    if (text) element.textContent=text;
+    if (text) write(element,text);
     for (const [key,value] of Object.entries(attributes)) element.setAttribute(key,value);
     return element;
   };
@@ -226,7 +243,7 @@
       const offset=step.label.length%step.options.length;
       for (const opt of step.options.slice(offset).concat(step.options.slice(0,offset))) field.append(node('option',opt,{value:opt}));
     }
-    field.setAttribute('aria-label',step.label);
+    field.setAttribute('aria-label',plain(step.label));
     return [field,()=>field.value];
   }
 
@@ -302,7 +319,7 @@
     const answer=read(), blank=answer===null || answer==='';
     const correct=!blank && sameAnswer(answer,step.answer);
     list.dataset.result=blank?'blank':correct?'correct':'incorrect';
-    feedback.textContent=blank?'Hãy nhập đáp án hoặc thao tác trước.':(correct?'Đúng. ':'Chưa đúng. ')+step.reason;
+    write(feedback,blank?'Hãy nhập đáp án hoặc thao tác trước.':(correct?'Đúng. ':'Chưa đúng. ')+step.reason);
     return correct;
   }
 

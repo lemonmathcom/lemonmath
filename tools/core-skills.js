@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const skills = require('../data/core-skills.json');
 const renderVideo = require('./skill-video.js');
+const { stackWords, fractionCss } = require('./plain-fractions.js');
 const dir = lang => lang === 'vi' ? 'vi/12-ky-nang' : 'core-skills';
 const esc = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const range = n => Array.from({length:n}, (_, i) => i);
@@ -116,7 +117,7 @@ function render(lang, lessonUrl) {
     const items = s.items.map((q,j)=>{
       const id = s.id+'-'+'ABC'[j], stage = 'ABC'[j]+' · '+names[j];
       const order = [[0,1,2],[1,0,2],[1,2,0]][[1,2,0,0,2,1,2,1,0,1,0,2,2,2,1,0,1,0,1,0,2,0,2,1,2,1,0,1,2,0,0,1,2,2,0,1][3*i+j]];
-      const choices = order.map(m=>`<label><input type="radio" name="${id}" value="${m}"${s.id==='S09' ? ' aria-label="'+signName[q.choices[m]]+'"' : ''}${q.feedback && m ? ' data-feedback="'+esc(q.feedback[m-1][l])+'"' : ''} required> <span>${esc(q.choices[m])}</span></label>`).join('');
+      const choices = order.map(m=>`<label><input type="radio" name="${id}" value="${m}"${s.id==='S09' ? ' aria-label="'+signName[q.choices[m]]+'"' : ''}${q.feedback && m ? ' data-feedback="'+esc(stackWords(esc(q.feedback[m-1][l])))+'"' : ''} required> <span>${esc(q.choices[m])}</span></label>`).join('');
       return `<details class="c-task" id="${id}"><summary>${stage}</summary>
         <div class="c-printable"><h3 class="c-paper">Lemonmath 1.3 · ${head} · ${stage}</h3>
         <fieldset><legend${q.q[l].includes('□') ? ' aria-label="'+esc(q.q[l].replace('□',t('ô trống','blank')))+'"' : ''}>${esc(q.q[l])}</legend>${diagram(q.chart,t)}
@@ -155,7 +156,7 @@ function offline(lang) {
   const asset = ext => fs.readFileSync(path.join(__dirname,'../assets/core-skills.'+ext),'utf8');
   // printed sheets carry the QR footer of the online page (works offline: the footer is inside this file)
   const footer = require('./print-footer').printFooter('https://lemonmath.com/' + dir(lang) + '/', lang);
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} · Lemonmath</title><style>body{margin:0;padding:16px;background:#f8faf8;color:#183531;font:17px/1.55 system-ui}${asset('css')}${footer.css}</style></head><body>${body}${footer.html}<script>${asset('js')}</script></body></html>`;
+  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} · Lemonmath</title><style>body{margin:0;padding:16px;background:#f8faf8;color:#183531;font:17px/1.55 system-ui}${asset('css')}${fractionCss()}${footer.css}</style></head><body>${body}${footer.html}<script>${asset('js')}</script></body></html>`;
 }
 function write({lang,lessons,lessonDir,relDir,other,put,shell}) {
   const d=dir(lang), alt=dir(other(lang));

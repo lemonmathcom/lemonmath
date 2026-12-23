@@ -59,10 +59,10 @@ Nam invests $8000$ dollars in an account paying $3.5\%$ per year, compounded qua
 (c) Inflation is $2\%$ per year. Find the real value, in today's money, of the amount in (a). [2 marks]
 
 ::hint
-**What you need:** $FV=PV\left(1+\dfrac{r}{100k}\right)^{kn}$, or the TVM solver with $C/Y=4$.
+**What you need:** $FV=PV\left(1+\dfrac{r}{100k}\right)^{kn}$, or the TVM solver with $\text{C/Y}=4$.
 
 ::solution
-(a) With $N=24$, $I\%=3.5$, $PV=-8000$, $PMT=0$ and $P/Y=C/Y=4$, or by the formula $8000\left(1+\dfrac{3.5}{400}\right)^{24}$, the value is $9860.41$ dollars.
+(a) With $N=24$, $I\%=3.5$, $PV=-8000$, $PMT=0$ and $\text{P/Y}=\text{C/Y}=4$, or by the formula $8000\left(1+\dfrac{3.5}{400}\right)^{24}$, the value is $9860.41$ dollars.
 
 (b) After $11$ years the value is $8000\left(1.00875\right)^{44}\approx11{,}737.24$ dollars, and after $12$ years it is $8000\left(1.00875\right)^{48}\approx12{,}153.47$ dollars. So it first exceeds $12{,}000$ dollars after $12$ years.
 

@@ -16,6 +16,6 @@
  <circle cx="322" cy="101" r="5" fill="#f9a8d4" stroke="#202b3b" stroke-width="1.5"/>
  <circle cx="342" cy="101" r="5" fill="#f9a8d4" stroke="#202b3b" stroke-width="1.5"/>
  <line x1="418" y1="101" x2="601" y2="101" stroke="#202b3b" stroke-width="2.5" stroke-dasharray="8 6"/>
- <text x="154" y="182" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">3/8 = 90 m²</text>
- <text x="332" y="182" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">2/8 = 60 m²</text>
- <text x="509" y="182" font-family="Arial" font-size="22" fill="#202b3b" text-anchor="middle">3/8 = 90 m²</text></svg>
+ <g font-family="Arial" fill="#202b3b"><text x="114.2" y="170.78" style="text-anchor:middle;font-size:18.48px">3</text><rect x="107.08" y="174.36" width="14.24" height="1.65" fill="rgb(32, 43, 59)"/><text x="114.2" y="192.78" style="text-anchor:middle;font-size:18.48px">8</text><text x="129.24" y="182" style="text-anchor:start;font-size:22px">= 90 m²</text></g>
+ <g font-family="Arial" fill="#202b3b"><text x="292.2" y="170.78" style="text-anchor:middle;font-size:18.48px">2</text><rect x="285.08" y="174.36" width="14.24" height="1.65" fill="rgb(32, 43, 59)"/><text x="292.2" y="192.78" style="text-anchor:middle;font-size:18.48px">8</text><text x="307.24" y="182" style="text-anchor:start;font-size:22px">= 60 m²</text></g>
+ <g font-family="Arial" fill="#202b3b"><text x="469.2" y="170.78" style="text-anchor:middle;font-size:18.48px">3</text><rect x="462.08" y="174.36" width="14.24" height="1.65" fill="rgb(32, 43, 59)"/><text x="469.2" y="192.78" style="text-anchor:middle;font-size:18.48px">8</text><text x="484.24" y="182" style="text-anchor:start;font-size:22px">= 90 m²</text></g></svg>

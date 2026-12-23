@@ -23581,10 +23581,10 @@
    ],
    "prompt": "Với biểu thức có các dấu ngoặc, thứ tự xử lí các phép tính bên trong ngoặc là gì?",
    "options": [
-    "$\\{\\}\to[]\to()$",
-    "$()\to[]\to\\{\\}$",
-    "$\\{\\}\to()\to[]$",
-    "$[]\to()\to\\{\\}$"
+    "$\\{\\}\\to[]\\to()$",
+    "$()\\to[]\\to\\{\\}$",
+    "$\\{\\}\\to()\\to[]$",
+    "$[]\\to()\\to\\{\\}$"
    ],
    "answer": "B",
    "solution": "Thực hiện trong ngoặc tròn trước, rồi ngoặc vuông, cuối cùng ngoặc nhọn.",

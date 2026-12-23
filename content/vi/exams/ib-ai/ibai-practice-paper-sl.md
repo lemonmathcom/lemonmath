@@ -59,10 +59,10 @@ Nam gửi $8000$ đô la vào một tài khoản lãi suất $3{,}5\%$ một nă
 (c) Lạm phát là $2\%$ mỗi năm. Tính giá trị thực, theo tiền hôm nay, của số tiền ở ý (a). [2 marks]
 
 ::hint
-**Kiến thức:** $FV=PV\left(1+\dfrac{r}{100k}\right)^{kn}$, hoặc TVM solver với $C/Y=4$.
+**Kiến thức:** $FV=PV\left(1+\dfrac{r}{100k}\right)^{kn}$, hoặc TVM solver với $\text{C/Y}=4$.
 
 ::solution
-(a) Với $N=24$, $I\%=3{,}5$, $PV=-8000$, $PMT=0$ và $P/Y=C/Y=4$, hoặc theo công thức $8000\left(1+\dfrac{3{,}5}{400}\right)^{24}$, giá trị là $9860{,}41$ đô la.
+(a) Với $N=24$, $I\%=3{,}5$, $PV=-8000$, $PMT=0$ và $\text{P/Y}=\text{C/Y}=4$, hoặc theo công thức $8000\left(1+\dfrac{3{,}5}{400}\right)^{24}$, giá trị là $9860{,}41$ đô la.
 
 (b) Sau $11$ năm, giá trị là $8000\left(1{,}00875\right)^{44}\approx11.737{,}24$ đô la, và sau $12$ năm là $8000\left(1{,}00875\right)^{48}\approx12.153{,}47$ đô la. Do đó giá trị lần đầu vượt $12.000$ đô la sau $12$ năm.
 

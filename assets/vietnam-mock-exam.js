@@ -450,7 +450,7 @@
   function snapshotMarkup(html, fromCloud) {
     const markup = window.DOMPurify.sanitize(html, {
       RETURN_DOM_FRAGMENT: true,
-      USE_PROFILES: { html: true, mathMl: true, svg: true },
+      USE_PROFILES: { html: true, mathMl: true, svg: true }, ADD_TAGS: ['lm-fr', 'lm-n', 'lm-s', 'lm-d', 'lm-fb'],
       FORBID_TAGS: ['button', 'form', 'iframe', 'style', 'template', 'audio', 'video', 'source'],
       FORBID_ATTR: ['is', 'form', 'action', 'formaction', 'formmethod', 'ping', 'srcset', ...(fromCloud ? ['style'] : [])]
     });

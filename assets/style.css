@@ -53,6 +53,13 @@ h2 { font-size: 1.7rem; } h3 { font-size: 1.3rem; }
 p { margin: 0 0 1em; }
 a { color: var(--link); text-underline-offset: 3px; }
 img { max-width: 100%; height: auto; }
+/* a fraction in the words of a page, numerator above denominator (tools/plain-fractions.js, 23/12/2026) */
+lm-fr { position: relative; display: inline-flex; flex-direction: column; vertical-align: middle; margin: 0 .1em; font-size: .88em; line-height: 1.2; text-align: center; text-indent: 0; white-space: nowrap; }
+lm-n { padding: 0 .18em; border-bottom: max(1px, .065em) solid currentColor; }
+lm-d { padding: .04em .18em 0; }
+lm-s { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+lm-fr lm-fr { font-size: .92em; }
+lm-fb { display: inline-block; transform: scaleY(1.75); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 /* wrapper that only hides menus and footers from Google's search snippets; no box of its own */
 .ns { display: contents; }

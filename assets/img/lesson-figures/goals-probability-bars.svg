@@ -28,4 +28,4 @@
  <rect x="478" y="216.0" width="48" height="40.0" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
  <text x="502.0" y="280" font-size="24" fill="#1E293B" text-anchor="middle" font-weight="bold" dominant-baseline="central">3</text>
  <line x1="325.2" y1="262" x2="325.2" y2="78" stroke="#B45309" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="6,5"/>
- <text x="335.2" y="84" font-size="23" fill="#B45309" text-anchor="start" font-weight="bold" dominant-baseline="central">μ = 13/10</text></svg>
+ <g fill="#B45309" font-weight="bold"><text x="369.11" y="92.05" style="text-anchor:end;font-size:23px">μ =</text><text x="390.2" y="80.32" style="text-anchor:middle;font-size:19.32px">13</text><rect x="377.39" y="84.06" width="25.62" height="1.73" fill="rgb(180, 83, 9)"/><text x="390.2" y="103.32" style="text-anchor:middle;font-size:19.32px">10</text></g></svg>

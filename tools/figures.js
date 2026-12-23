@@ -12,6 +12,8 @@ const f = (n) => (Math.round(n * 100) / 100).toString();
 
 /* ---------------- expressions: the same reader as the browser (assets/tools/expr.js) ---------------- */
 const X = require('../assets/tools/expr.js');
+const { fractionPieces } = require('./plain-fractions.js');
+const { drawPieces } = require('./svg-fractions.js');
 let PARAMS = {};   // slider values of the graph being drawn (static picture = the default values)
 function compile(src, allowed) {
   let fn;
@@ -35,7 +37,22 @@ function fitViewBox(W, H) {
   if (a < 0) a -= m; if (b < 0) b -= m; if (c > W) c += m; if (d > H) d += m;
   return { vb: f(a) + ' ' + f(b) + ' ' + f(c - a) + ' ' + f(d - b), w: Math.round(c - a) };
 }
-function label(text, x, y, cls, anchor) {
+/* the same label for the interactive picture: assets/graph.js draws ⁅5¦8⁆ as a stacked fraction */
+function marked(text) {
+  const pieces = text ? fractionPieces(text) : null;
+  return pieces ? pieces.map((p) => (p.t != null ? p.t : '⁅' + p.n + '¦' + p.d + '⁆')).join('') : text && text.replace(/\\\//g, '/');
+}
+function label(text, x, y, cls, anchor, pos) {
+  const stacked = fractionPieces(text);
+  if (stacked) {                                            // 5/8 → tử trên, mẫu dưới (tools/svg-fractions.js)
+    const size = FONT_PX[cls || 'fl'] || 15;
+    // a stacked fraction is taller than a line of text: keep it clear of the point it names
+    const dy = /^above/.test(pos || '') ? -0.5 * size : /^below/.test(pos || '') || (cls === 'ft' && anchor === 'middle') ? 0.42 * size : 0;
+    const d = drawPieces(stacked, { x, y: y + dy, size, anchor: anchor || 'middle', attrs: 'class="' + (cls || 'fl').replace(' i', '') + ' ffrac"' });
+    if (BOXES) BOXES.push(d.box);
+    return d.svg;
+  }
+  text = String(text).replace(/\\\//g, '/');
   if (BOXES) {
     const k = cls || 'fl', plain = String(text).replace(/_/g, '');
     const w = plain.length * (CHAR_W[k] || 8.6), fp = FONT_PX[k] || 15;
@@ -275,7 +292,7 @@ function graph(body, o) {
   });
   cfg.points.forEach((p) => {
     s += '<circle class="' + (p.open ? 'fpt open' : 'fpt') + '" cx="' + f(X(p.p[0])) + '" cy="' + f(Y(p.p[1])) + '" r="4.5"/>';
-    if (p.text) { const pp = POS[p.pos] || POS['above-right']; s += label(p.text, X(p.p[0]) + pp[0], Y(p.p[1]) + pp[1], 'fl', pp[2]); }
+    if (p.text) { const pp = POS[p.pos] || POS['above-right']; s += label(p.text, X(p.p[0]) + pp[0], Y(p.p[1]) + pp[1], 'fl', pp[2], p.pos || 'above-right'); }
   });
   cfg.labels.forEach((l) => { s += label(l.text, X(l.p[0]), Y(l.p[1]), 'fl'); });
 
@@ -287,11 +304,11 @@ function graph(body, o) {
   const data = live ? {
     x: xr, y: yr, free: cfg.shape === 'free' || undefined, alt: cfg.alt,
     plots: cfg.plots.map((p) => ({ f: p.src, dom: p.dom || undefined, dash: p.dashed || undefined })),
-    points: cfg.points.length ? cfg.points.map((p) => ({ p: p.p.src || p.p, t: p.text || undefined, open: p.open || undefined, pos: p.pos || undefined })) : undefined,
+    points: cfg.points.length ? cfg.points.map((p) => ({ p: p.p.src || p.p, t: marked(p.text) || undefined, open: p.open || undefined, pos: p.pos || undefined })) : undefined,
     segs: cfg.segs.length ? cfg.segs.map((g) => [g.a, g.b, g.dashed ? 1 : 0]) : undefined,
     vl: cfg.vlines.length ? cfg.vlines.map((l) => [l.v, l.dashed ? 1 : 0]) : undefined,
     hl: cfg.hlines.length ? cfg.hlines.map((l) => [l.v, l.dashed ? 1 : 0]) : undefined,
-    labels: cfg.labels.length ? cfg.labels.map((l) => ({ p: l.p.src || l.p, t: l.text })) : undefined,
+    labels: cfg.labels.length ? cfg.labels.map((l) => ({ p: l.p.src || l.p, t: marked(l.text) })) : undefined,
     sliders: cfg.sliders.length ? cfg.sliders : undefined
   } : null;
   PARAMS = {};
@@ -427,7 +444,7 @@ function diagram(body, o) {
       }
       const pp = POS[pos];
       if (!pp) throw new Error('vị trí nhãn không hợp lệ: "' + pos + '" (above, below, left, right, above-left...)');
-      s += label(P.text, X(P.x) + pp[0], Y(P.y) + pp[1], 'fl i', pp[2]);
+      s += label(P.text, X(P.x) + pp[0], Y(P.y) + pp[1], 'fl i', pp[2], pos);
     }
   });
   const fit = fitViewBox(W, H);
