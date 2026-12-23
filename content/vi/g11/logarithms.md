@@ -11,9 +11,9 @@ minutes: 25
 - Vận dụng lôgarit vào các bài toán thực tế như lãi kép, độ pH và mức cường độ âm.
 :::
 
-Giả sử bạn gửi $100$ triệu đồng với lãi suất $6\%$ một năm, lãi kép (số liệu giả định). Sau $t$ năm, số tiền là $100\cdot1{,}06^t$ triệu đồng. Bạn muốn biết sau bao lâu số tiền thành $200$ triệu đồng. Khi đó phải giải $1{,}06^t=2$.
+Giả sử bạn gửi $100$ triệu đồng với lãi suất $6\%$ một năm theo hình thức lãi kép. Theo mô hình này, sau $t$ năm bạn có $100\cdot1{,}06^t$ triệu đồng. Mất bao lâu để số tiền tăng gấp đôi, đạt $200$ triệu đồng? Muốn tìm thời gian ấy, ta cần giải phương trình $1{,}06^t=2$.
 
-Ở bài trước, ta biết tính luỹ thừa khi biết số mũ. Bây giờ bài toán đi ngược lại: biết kết quả, phải tìm số mũ. Phép toán ngược đó là **lôgarit**, và nó cho ta cách đọc ra số mũ từ một số đã cho.
+Ở bài trước, bạn biết cơ số và số mũ rồi tính giá trị của luỹ thừa. Lần này, bạn biết cơ số và kết quả. Phép toán giúp bạn tìm lại số mũ gọi là **lôgarit**.
 
 ## Khám phá: tìm số mũ
 
@@ -247,11 +247,11 @@ vì $6^2=36$.
 - $\log_ab=\dfrac{\log_cb}{\log_ca}$; $\lg$ là cơ số $10$, $\ln$ là cơ số $e$.
 - Bài toán thực tế: giải $a^t=b$ bằng $t=\dfrac{\ln b}{\ln a}$; độ pH $=-\lg[\mathrm{H}^+]$.
 
-Lôgarit trả lời một câu hỏi rất tự nhiên: cần nâng cơ số lên mũ mấy để được một số cho trước. Các tính chất biến tích thành tổng chính là lí do lôgarit từng giúp người xưa tính toán nhanh hơn nhiều.
+Đọc một lôgarit, hãy tự hỏi cần nâng cơ số lên mũ mấy để được số đã cho. Một tính chất hữu ích là lôgarit của một tích bằng tổng các lôgarit của từng thừa số dương. Nhờ đó, người ta từng dùng bảng lôgarit để thay phép nhân bằng phép cộng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cơ số phải nâng lên lũy thừa nào để được số trong dấu lôgarit?
+**Gợi ý cho bài đầu.** Hãy xác định cơ số và số nằm trong dấu lôgarit. Bạn cần nâng cơ số lên mũ mấy để được số ấy?
 
 :::exercise
 Tính:

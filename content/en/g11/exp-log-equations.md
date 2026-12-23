@@ -11,13 +11,13 @@ minutes: 25
 - Apply these methods to real-life problems on compound interest, falling value and sound level.
 :::
 
-Suppose Lan invests $200$ million dong at $7\%$ a year, compounded annually (hypothetical figures). After $t$ years the amount is $200\cdot1.07^t$ million dong. She wants at least $300$ million dong to buy a motorbike. What is the smallest whole number of years she must invest?
+Suppose Lan deposits $200$ million dong at $7\%$ annual interest, with interest added to the balance each year. After $t$ years she has $200\cdot1.07^t$ million dong. She wants at least $300$ million dong to buy a motorbike. What is the least number of full years she must wait?
 
-This is a problem with the unknown in the exponent. With what we know about exponential and logarithmic functions, we can solve it as an exponential inequality. This lesson gathers the methods for problems of this kind.
+Notice the words “at least”. The balance can equal or exceed the target. Since the number of years is in the exponent, we can write an exponential inequality and use logarithms to find the smallest whole number of years that works.
 
 ## Exploration: from $a^x=b$ to $x=\log_ab$
 
-Let us solve three equations:
+Compare the three equations below. In which ones can you immediately write the right side as a power of the base on the left?
 
 | Equation | $2^x=8$ | $2^x=\dfrac14$ | $2^x=5$ |
 |---|---|---|---|
@@ -186,7 +186,7 @@ Solve $\log_3(2x-1)=2$. Type the value of $x$.
 Condition: $2x-1>0$, that is $x>\dfrac12$. By the definition of the logarithm, $\log_3(2x-1)=2$ means $2x-1=3^2=9$, so $2x=10$ and $x=5$. This value satisfies $x>\dfrac12$, so the solution is $x=5$.
 :::
 
-**Connections.** This lesson uses the definition and rules of [logarithms](lesson:logarithms) and the monotonicity of [exponential and logarithmic functions](lesson:exp-log-functions). Continuity from the lesson on [continuous functions](lesson:continuity) guarantees an unbroken graph, so when two sides differ in sign an equation has a solution. In practice these equations answer the question "how long until we reach a given level?", as in the savings problem above.
+**Connections.** To solve equations, we use the rules of [logarithms](lesson:logarithms) and the monotonicity of [exponential and logarithmic functions](lesson:exp-log-functions). The lesson on [continuous functions](lesson:continuity) also gives us a way to check whether a solution exists. If the difference between the two sides is continuous on a closed interval and has opposite signs at the endpoints, the equation has at least one solution between them.
 
 ## Key terms
 
@@ -209,13 +209,13 @@ Condition: $2x-1>0$, that is $x>\dfrac12$. By the definition of the logarithm, $
 - $a^{f}=a^{g}\Leftrightarrow f=g$; $\log_af=\log_ag\Leftrightarrow f=g>0$.
 - Inequalities: the direction is kept when $a>1$ and reversed when $0<a<1$; for logarithms we need $f>0$ and $g>0$.
 - Methods: common base, taking logarithms, substitution $t=a^x>0$; check the domain condition to reject extraneous solutions.
-- Real life: solve $a^t\ge b$ by $t\ge\log_ab$, then take the suitable whole number.
+- In the savings problem, the base exceeds one and the target is positive. Rewrite $a^t\ge b$ as $t\ge\log_ab$ and choose the smallest whole number of years that satisfies it.
 
-With exponential and logarithmic equations, stating the conditions and using a common base do most of the work. With inequalities, also watch whether the base is greater or less than one.
+Start by checking where the expressions are defined. Then try to use a common base. When comparing exponents or logarithm arguments, reverse the inequality if the base lies between zero and one.
 
 ## Practice
 
-**A question to start with.** What power of the base on the left gives the right side?
+**A question to start with.** Look at the base on the left. Which exponent will give you the number on the right?
 
 :::exercise
 Solve:

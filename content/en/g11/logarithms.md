@@ -11,9 +11,9 @@ minutes: 25
 - Apply logarithms to real-life problems such as compound interest, pH and sound level.
 :::
 
-Suppose you invest $100$ million dong at $6\%$ a year, compounded annually (hypothetical figures). After $t$ years the amount is $100\cdot1.06^t$ million dong. You want to know when the amount reaches $200$ million dong. That means solving $1.06^t=2$.
+Suppose you deposit $100$ million dong at $6\%$ annual interest, compounded yearly. In this model, after $t$ years the balance is $100\cdot1.06^t$ million dong. How long will it take the balance to double to $200$ million dong? To find out, we need to solve $1.06^t=2$.
 
-In the previous lesson we learned to find a power when the exponent is known. Now the problem runs the other way: the result is known and we must find the exponent. The inverse operation is the **logarithm**, and it lets us read off an exponent from a given number.
+In the previous lesson you knew the base and the exponent and calculated the value of the power. This time you know the base and the result. The **logarithm** gives you the missing exponent.
 
 ## Exploration: finding the exponent
 
@@ -247,11 +247,11 @@ because $6^2=36$.
 - $\log_ab=\dfrac{\log_cb}{\log_ca}$; $\log$ means base $10$, $\ln$ means base $e$.
 - Real-life problems: solve $a^t=b$ by $t=\dfrac{\ln b}{\ln a}$; $\mathrm{pH}=-\log[\mathrm{H}^+]$.
 
-A logarithm answers a natural question: what power of the base gives a certain number? Turning products into sums is exactly why logarithms once made calculation so much faster.
+A logarithm tells you which exponent produces a given number from a particular base. The logarithm of a product of positive numbers is the sum of their logarithms. This is why people once used logarithm tables to turn multiplication into addition.
 
 ## Practice
 
-**A question to start with.** What power of the base gives the number inside the logarithm?
+**A question to start with.** Identify the base and the number inside the logarithm. Which exponent takes you from the base to that number?
 
 :::exercise
 Evaluate:

@@ -11,9 +11,9 @@ minutes: 25
 - Vận dụng hai hàm số vào bài toán thực tế về suy giảm và tăng trưởng.
 :::
 
-Giả sử một loại thuốc, sau mỗi giờ, lượng thuốc còn lại trong máu bằng $85\%$ lượng của giờ trước (số liệu giả định). Nếu lúc đầu có $40$ mg thì sau $t$ giờ còn $C(t)=40\cdot0{,}85^t$ mg. Bác sĩ chỉ cho uống liều tiếp theo khi lượng thuốc xuống dưới $10$ mg. Sau bao nhiêu giờ thì được uống?
+Trong một mô hình giả định, sau mỗi giờ, lượng thuốc còn lại trong máu bằng $85\%$ lượng thuốc một giờ trước đó. Nếu ban đầu có $40$ mg thì sau $t$ giờ, lượng thuốc còn lại là $C(t)=40\cdot0{,}85^t$ mg. Trong bài toán này, bác sĩ đặt điều kiện chỉ dùng liều tiếp theo khi lượng thuốc còn dưới $10$ mg. Sau bao nhiêu giờ thì điều kiện ấy được thoả mãn?
 
-Để trả lời, ta cần hiểu $C(t)$ giảm thế nào khi $t$ tăng, và cần "đọc ngược" từ lượng thuốc ra thời gian. Hai việc đó chính là nghiên cứu hàm số mũ và hàm số lôgarit.
+Hãy nhìn vào công thức. Khi $C(t)$ giảm, thời gian $t$ tăng. Nếu biết thời gian, ta dùng hàm số mũ để tính lượng thuốc. Nếu biết lượng thuốc, làm thế nào để tìm lại thời gian? Đó là lúc ta cần hàm số lôgarit.
 
 ## Khám phá: hai họ đồ thị
 
@@ -221,11 +221,11 @@ Vì hàm nghịch biến nên $C(t)<10$ khi $t>8{,}53$. Số giờ nguyên nhỏ
 - Hai hàm ngược nhau, đồ thị đối xứng qua đường thẳng $y=x$.
 - So sánh số cùng cơ số bằng tính đơn điệu, nhớ đảo chiều khi cơ số nhỏ hơn $1$; khác cơ số thì so với số trung gian.
 
-Hàm số mũ và hàm số lôgarit là hai mặt của cùng một ý tưởng, nên đồ thị của chúng soi bóng nhau qua đường phân giác. Ghi nhớ hình dạng hai đồ thị ấy, bạn sẽ đoán được rất nhiều tính chất mà không cần học thuộc.
+Hàm số mũ và hàm số lôgarit cùng cơ số là hai hàm ngược nhau. Khi đổi chỗ hoành độ và tung độ của mỗi điểm trên đồ thị này, ta được một điểm trên đồ thị kia. Vì vậy, hai đồ thị đối xứng qua đường phân giác của góc phần tư thứ nhất.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Biểu thức nào phải dương để lôgarit có nghĩa?
+**Gợi ý cho bài đầu.** Hãy xác định biểu thức nằm trong dấu lôgarit. Biểu thức ấy phải thoả mãn điều kiện gì?
 
 :::exercise
 Tìm tập xác định của các hàm số:

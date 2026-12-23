@@ -11,9 +11,9 @@ minutes: 25
 - Vận dụng luỹ thừa với số mũ thực vào bài toán lãi kép và tăng trưởng.
 :::
 
-Giả sử bạn gửi $100$ triệu đồng vào ngân hàng với lãi suất $6\%$ một năm, lãi kép (số liệu giả định). Sau mỗi năm, số tiền được nhân với $1{,}06$: sau $2$ năm là $100\cdot1{,}06^2=112{,}36$ triệu đồng, sau $3$ năm là $100\cdot1{,}06^3=119{,}1016$ triệu đồng.
+Giả sử bạn gửi $100$ triệu đồng với lãi suất $6\%$ một năm theo hình thức lãi kép. Mỗi năm, số tiền tăng theo hệ số $1{,}06$. Sau $2$ năm, bạn có $100\cdot1{,}06^2=112{,}36$ triệu đồng. Sau $3$ năm, bạn có $100\cdot1{,}06^3=119{,}1016$ triệu đồng.
 
-Còn sau $2{,}5$ năm thì sao? Ta cần hiểu $1{,}06^{2{,}5}$ nghĩa là gì, và sâu hơn nữa, $2^{\sqrt2}$ nghĩa là gì khi số mũ không còn là số nguyên, thậm chí không còn là phân số. Bài này trả lời câu hỏi đó: ta mở rộng luỹ thừa từng bước, sao cho các tính chất quen thuộc vẫn giữ nguyên.
+Nếu dùng cùng mô hình tăng trưởng cho $2{,}5$ năm thì sao? Bạn sẽ hiểu $1{,}06^{2{,}5}$ như thế nào? Thử đi xa hơn với $2^{\sqrt2}$, khi số mũ là một số vô tỉ. Ta sẽ mở rộng khái niệm luỹ thừa từng bước để các quy tắc quen thuộc vẫn đúng.
 
 ## Từ số mũ nguyên đến số mũ hữu tỉ
 
@@ -210,11 +210,11 @@ Vậy sau $3$ năm bác Hoa có khoảng $119{,}10$ triệu đồng và sau $2{,
 - So sánh: $a>1$ thì số mũ lớn hơn cho giá trị lớn hơn; $0<a<1$ thì ngược lại.
 - Bài toán thực tế: lãi kép, tăng trưởng, khấu hao đều có dạng (giá trị đầu) $\times$ (tỉ lệ)$^{t}$.
 
-Lũy thừa với số mũ thực mở rộng những gì bạn đã biết về lũy thừa nguyên mà vẫn giữ nguyên các tính chất quen thuộc. Bạn chỉ cần nhớ thêm điều kiện cơ số dương mỗi khi số mũ không còn là số nguyên.
+Với cơ số dương, các quy tắc nhân, chia và nâng một luỹ thừa lên một luỹ thừa khác vẫn đúng khi số mũ là số thực. Hãy kiểm tra cơ số trước khi áp dụng các quy tắc ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đổi dấu số mũ thì phải làm gì với cơ số?
+**Gợi ý cho bài đầu.** Muốn đổi dấu số mũ mà vẫn giữ nguyên giá trị của luỹ thừa, bạn cần làm gì với cơ số?
 
 :::exercise
 Tính:

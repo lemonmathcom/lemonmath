@@ -11,13 +11,13 @@ minutes: 25
 - Vận dụng vào các bài toán thực tế về lãi kép, giảm giá trị và mức cường độ âm.
 :::
 
-Giả sử bác Lan gửi $200$ triệu đồng với lãi suất $7\%$ một năm, lãi kép (số liệu giả định). Sau $t$ năm số tiền là $200\cdot1{,}07^t$ triệu đồng. Bác muốn có ít nhất $300$ triệu đồng để mua một chiếc xe. Phải gửi tối thiểu bao nhiêu năm nguyên?
+Giả sử bác Lan gửi tiết kiệm $200$ triệu đồng với lãi suất $7\%$ một năm. Cuối mỗi năm, tiền lãi được nhập vào vốn. Sau $t$ năm, bác có $200\cdot1{,}07^t$ triệu đồng. Bác muốn dành ít nhất $300$ triệu đồng để mua xe. Bác cần gửi ít nhất bao nhiêu năm tròn?
 
-Bài toán chứa ẩn ở số mũ. Kiến thức về hàm số mũ và lôgarit giúp bạn giải quyết nó như một bất phương trình mũ. Bài này tổng hợp các phương pháp giải những bài toán như vậy.
+Hãy để ý cụm từ “ít nhất”. Số tiền có thể bằng hoặc vượt mức bác Lan cần. Vì số năm nằm ở số mũ, ta sẽ lập bất phương trình mũ rồi dùng lôgarit để tìm số năm tròn nhỏ nhất thoả mãn yêu cầu.
 
 ## Khám phá: từ $a^x=b$ đến $x=\log_ab$
 
-Hãy giải ba phương trình sau:
+Hãy so sánh ba phương trình dưới đây. Bạn có thể viết ngay vế phải của những phương trình nào thành luỹ thừa của cơ số bên trái?
 
 | Phương trình | $2^x=8$ | $2^x=\dfrac14$ | $2^x=5$ |
 |---|---|---|---|
@@ -186,7 +186,7 @@ Giải phương trình $\log_3(2x-1)=2$. Gõ giá trị của $x$.
 Điều kiện: $2x-1>0$, tức là $x>\dfrac12$. Theo định nghĩa lôgarit, $\log_3(2x-1)=2$ nghĩa là $2x-1=3^2=9$, nên $2x=10$ và $x=5$. Giá trị này thoả mãn điều kiện $x>\dfrac12$, vậy nghiệm của phương trình là $x=5$.
 :::
 
-**Kết nối.** Bài này dùng định nghĩa và quy tắc của [lôgarit](lesson:logarithms) và tính đơn điệu của [hàm số mũ và hàm số lôgarit](lesson:exp-log-functions). Tính liên tục từ bài [hàm số liên tục](lesson:continuity) đảm bảo đồ thị liền nét, nên khi hai vế lệch dấu thì phương trình có nghiệm. Trong thực tế, các phương trình này trả lời câu hỏi "bao lâu thì đạt mức nào", như bài gửi tiền ở trên.
+**Kết nối.** Khi giải phương trình, ta dùng các quy tắc của [lôgarit](lesson:logarithms) và tính đơn điệu của [hàm số mũ và hàm số lôgarit](lesson:exp-log-functions). Bài [hàm số liên tục](lesson:continuity) còn cho ta cách kiểm tra sự tồn tại của nghiệm. Nếu hiệu hai vế liên tục trên một đoạn và nhận hai giá trị trái dấu tại hai đầu mút thì phương trình có ít nhất một nghiệm trong khoảng giữa hai đầu mút ấy.
 
 ## Thuật ngữ
 
@@ -209,13 +209,13 @@ Giải phương trình $\log_3(2x-1)=2$. Gõ giá trị của $x$.
 - $a^{f}=a^{g}\Leftrightarrow f=g$; $\log_af=\log_ag\Leftrightarrow f=g>0$.
 - Bất phương trình: giữ chiều khi $a>1$, đảo chiều khi $0<a<1$; với lôgarit phải có $f>0$ và $g>0$.
 - Phương pháp: cùng cơ số, lấy lôgarit, đặt ẩn phụ $t=a^x>0$; kiểm tra điều kiện xác định để loại nghiệm ngoại lai.
-- Thực tế: giải $a^t\ge b$ bằng $t\ge\log_ab$ rồi lấy số nguyên phù hợp.
+- Trong bài toán gửi tiền với cơ số lớn hơn một và mức cần đạt dương, ta giải $a^t\ge b$ bằng cách viết $t\ge\log_ab$ rồi chọn số năm nguyên nhỏ nhất thoả mãn.
 
-Với phương trình mũ và lôgarit, bước đặt điều kiện và đưa về cùng cơ số làm nên phần lớn lời giải. Bạn cũng nhớ để ý cơ số lớn hơn hay nhỏ hơn một khi giải bất phương trình.
+Trước hết, hãy xác định điều kiện để các biểu thức có nghĩa. Tiếp theo, thử đưa hai vế về cùng cơ số. Khi so sánh số mũ hoặc các biểu thức trong dấu lôgarit, hãy nhớ đảo chiều bất phương trình nếu cơ số nằm giữa không và một.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Vế phải viết được thành lũy thừa nào của cơ số bên trái?
+**Gợi ý cho bài đầu.** Hãy nhìn cơ số ở vế trái. Bạn cần nâng cơ số ấy lên số mũ nào để được vế phải?
 
 :::exercise
 Giải các phương trình:
