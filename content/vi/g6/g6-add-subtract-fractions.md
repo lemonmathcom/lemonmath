@@ -11,9 +11,9 @@ minutes: 30
 - Giải được bài toán thực tế có cộng, trừ phân số và hỗn số.
 :::
 
-Trong bình có $\dfrac{1}{3}$ lít nước cam. Bạn rót thêm $\dfrac{1}{4}$ lít. Có thể nào lúc này trong bình có $\dfrac{2}{7}$ lít không?
+Bình đang có $\dfrac{1}{3}$ lít nước cam. Bạn rót thêm $\dfrac{1}{4}$ lít. Một bạn đoán trong bình bây giờ có $\dfrac{2}{7}$ lít. Bạn có thể kiểm tra dự đoán ấy mà chưa cần tính tổng không?
 
-**Khoan tính tổng.** Rót thêm thì lượng nước cam phải lớn hơn $\dfrac{1}{3}$ lít. Thử so sánh hai số bằng cách cùng viết chúng theo phần hai mươi mốt.
+**Khoan tính tổng.** Sau khi rót thêm, lượng nước cam phải lớn hơn $\dfrac{1}{3}$ lít. Hãy viết lượng nước ban đầu và lượng nước bạn vừa đoán dưới dạng hai phân số có mẫu là hai mươi mốt.
 
 $\dfrac{2}{7}=\dfrac{6}{21}<\dfrac{7}{21}=\dfrac{1}{3}$. Vậy $\dfrac{2}{7}$ lít còn ít hơn lượng nước ban đầu. Ta có thể loại đáp số ấy ngay.
 
@@ -226,11 +226,11 @@ Vậy Hà còn lại $\dfrac{7}{20}$ số tiền tiêu vặt.
 - Số đối của $\dfrac{a}{b}$ là $-\dfrac{a}{b}=\dfrac{-a}{b}$; hai số đối nhau có tổng bằng $0$.
 - Trừ là cộng với số đối: $\dfrac{a}{b}-\dfrac{c}{d}=\dfrac{a}{b}+\left(-\dfrac{c}{d}\right)$; quy tắc dấu ngoặc giữ nguyên như với số nguyên.
 
-Bình nước cam ở đầu bài có $\dfrac{7}{12}$ lít, chứ không phải $\dfrac27$ lít. Mỗi khi làm xong một phép cộng phân số, bạn hãy tự hỏi một câu: "Kết quả có lớn hơn từng số hạng dương không?" Câu hỏi nhỏ ấy bắt được rất nhiều lỗi. Bài sau, ta học [phép nhân và phép chia phân số](lesson:g6-multiply-divide-fractions).
+Trong bình có $\dfrac{7}{12}$ lít nước cam. Ta đã loại được dự đoán $\dfrac27$ lít ngay từ đầu vì lượng nước phải tăng sau khi rót thêm. Khi cộng hai phân số dương, hãy kiểm tra xem tổng có lớn hơn từng số hạng không. Bài sau, ta học [phép nhân và phép chia phân số](lesson:g6-multiply-divide-fractions).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong mỗi phép cộng, có mẫu số nào âm cần đổi dấu cả tử và mẫu không?
+**Gợi ý cho bài đầu.** Hãy tìm các mẫu số âm. Với mỗi phân số như vậy, bạn cần đổi dấu những gì để mẫu dương mà giá trị phân số vẫn giữ nguyên?
 
 :::exercise
 Tính:

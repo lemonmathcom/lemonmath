@@ -11,11 +11,11 @@ minutes: 25
 - Bring a fraction to its simplest form.
 :::
 
-Share $3$ oranges equally among $4$ friends, and each gets $\dfrac34$ of an orange. You have known that fraction since primary school: it is the result of the division $3:4$.
+Share $3$ oranges equally among $4$ friends. Each friend gets $\dfrac34$ of an orange. You know this fraction from primary school. It records the result of the division $3:4$.
 
-Now for a different story. Over $4$ hours, the temperature outside falls steadily by $3^\circ\text{C}$ in total. How much does the temperature change each hour? The total change is $-3$, shared equally over $4$ hours, that is, $(-3):4$. This division does not give an integer. To write the result, we need a fraction with a negative numerator: $\dfrac{-3}{4}$.
+Now look at a thermometer. Over $4$ hours the temperature drops steadily by $3^\circ\text{C}$ in total. How much does it change each hour? The change is $-3$ degrees over $4$ hours, so we calculate $(-3):4$. The result is not an integer. We can write it as a fraction with a negative numerator, $\dfrac{-3}{4}$.
 
-Now that we have negative integers, fractions have to "grow" too. The sections below show you that these new fractions behave exactly like the old ones.
+What do the two divisions have in common? By allowing integers in the numerator and denominator, with the denominator always nonzero, we can use fractions to describe negative changes too.
 
 ## Extending the idea of a fraction
 
@@ -238,11 +238,11 @@ So Hà is not right: cycling is equally popular in the two classes.
 - Change the signs of both the numerator and the denominator to get a positive denominator: $\dfrac{5}{-7}=\dfrac{-5}{7}$.
 - Simplest form: divide the numerator and the denominator by the HCF of their number parts.
 
-Each hour the temperature changes by $\dfrac{-3}{4}$ of a degree: the answer to the opening situation now has a proper name, and you know it is also $\dfrac{-6}{8}$ or $\dfrac{3}{-4}$. One number, many ways of writing it. In the next lesson we use this to [compare two fractions](lesson:comparing-fractions-mixed-numbers). If you need to revise how to find an HCF, look back at [Common factors. Highest common factor](lesson:highest-common-factor).
+The temperature changes by $\dfrac{-3}{4}$ of a degree each hour. We can also write that change as $\dfrac{-6}{8}$ or $\dfrac{3}{-4}$. Equivalent fractions represent the same number. Next we will use this idea to [compare two fractions](lesson:comparing-fractions-mixed-numbers). To review how to find an HCF, see [Common factors. Highest common factor](lesson:highest-common-factor).
 
 ## Practice
 
-**A question to start with.** Which number becomes the numerator in the first division?
+**A question to start with.** Identify the dividend and the divisor in the first division. Which goes above the fraction bar?
 
 :::exercise
 Write each division as a fraction and state the numerator and the denominator of each fraction:
