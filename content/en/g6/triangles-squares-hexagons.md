@@ -11,13 +11,13 @@ minutes: 35
 - Tell the shapes apart by the properties they share and the ones they do not.
 :::
 
-Look around for a moment. A floor tile is a square. A warning sign by the road is a triangle with three equal sides. Each cell of a honeycomb is a neat six-sided shape. A door is a rectangle, the pattern on a jumper is made of rhombuses, the side of an escalator leans into a parallelogram, and the side of a handbag widens into an isosceles trapezium.
+Look around your classroom. Can you spot a square floor tile or a rectangular door? Outside, you might see an equilateral triangle on a road sign and a parallelogram in the side panel of an escalator. Look for regular hexagons in a honeycomb, rhombuses on a jumper and an isosceles trapezium on the side of a handbag.
 
-You have been able to name these shapes for a long time. But if someone asks "why is this a rhombus and not a square?", what do you say? To answer, we have to be able to talk about the sides, angles and diagonals of each shape. That is the job of this lesson.
+One friend calls the shape on the jumper a rhombus. Another calls it a square. If all you know is that its four sides are equal, can you decide whether it is a square? What else can the angles and diagonals tell you?
 
 ## Three "regular" shapes: equilateral triangle, square, regular hexagon
 
-"Regular" has a very precise meaning here: all the sides are equal and all the angles are equal.
+To check whether a polygon is regular, look at both its sides and its angles. All the sides must be equal in length and all the angles must be equal in size.
 
 ### The equilateral triangle
 
@@ -387,11 +387,11 @@ So the builder needs $520$ cm of aluminium altogether.
 - Parallelogram: opposite sides parallel and equal, equal opposite angles, diagonals that cut each other at their midpoints.
 - Isosceles trapezium: two parallel bases, two equal legs, two equal diagonals, equal angles on each base.
 
-So why is a shape a rhombus and not a square? Now you can answer: it has four equal sides, but its angles are not right angles and its diagonals are not equal. Naming a shape is one thing; being able to say why is what understanding it means. In the next lesson we use these shapes to work out [perimeter and area](lesson:quadrilateral-perimeter-area).
+Think back to the pattern on the jumper. Four equal sides tell you the shape is a rhombus. If one angle is not a right angle, you can rule out a square. Unequal diagonals give you another way to do that. In the next lesson we will use these shapes to find [perimeter and area](lesson:quadrilateral-perimeter-area).
 
 ## Practice
 
-**A question to start with.** Which other side lengths follow from the one you know?
+**A question to start with.** Mark the sides equal to the one you know. Which lengths can you now fill in?
 
 :::exercise
 An equilateral triangle $MNP$ has $MN=7$ cm.

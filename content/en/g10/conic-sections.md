@@ -17,15 +17,15 @@ Put two pins $8$ cm apart, tie the ends of a $10$ cm string to them, and draw ro
 It is $6$ cm. You have drawn an ellipse with $2a=10$ and focal distance $2c=8$, so $b=\sqrt{a^2-c^2}=\sqrt{25-16}=3$ and the minor axis is $2b=6$ cm. Move the pins closer and the ellipse gets rounder; move them apart and it gets flatter.
 :::
 
-A gardener wants an oval flower bed. He drives two stakes into the ground $8$ m apart, ties the ends of a $10$ m rope to the stakes, pulls the rope tight with a stick and walks the stick all the way round. The stick traces a closed curve. How long and how wide is the flower bed, and what is the equation of the curve?
+Picture a gardener marking out an oval flower bed. He places two stakes $8$ m apart and ties one end of a $10$ m rope to each stake. He pulls the rope tight with a stick and keeps it taut as he moves the stick all the way round. The tip traces a closed curve. How long and how wide is the bed, and what equation describes its outline?
 
-That curve is an **ellipse**. Drawing with a rope and two stakes sounds homely, but it holds the curve's whole secret: the sum of the distances to the two stakes never changes. The ellipse has two relatives, the hyperbola and the parabola; together they form the family of **conic sections**. You meet them more often than you might think: planets move on ellipses, a satellite dish has a parabolic cross-section, and power-station cooling towers have the shape of a hyperbola. For each curve we go from a property about distances to a neat equation.
+The curve is an **ellipse**. Imagine stopping the stick anywhere along the outline. The two stretches of rope from the stick to the stakes may have different lengths, but together they always add up to the length of the rope. The ellipse, hyperbola and parabola form the family of **conic sections**. Look for an ellipse in a planetary orbit, a parabola in a cross-section through the axis of a satellite dish and a hyperbola in the outline of some cooling towers. For each curve, we will use a relationship between distances to build its equation.
 
 ## The ellipse
 
 ### Explore: a constant sum of two distances
 
-To use coordinates, we put the stakes symmetrically about the origin, at $F_1(-4, 0)$ and $F_2(4, 0)$. The rope is always tight, so the stick is always at a position $M$ with $MF_1+MF_2=10$ (the length of the rope). Let us try a few points:
+To keep the coordinates simple, put the origin halfway between the stakes and place them at $F_1(-4, 0)$ and $F_2(4, 0)$. When the tip of the stick is at $M$, the taut rope gives us $MF_1+MF_2=10$. Read down each column of the table. As one distance increases, what happens to the other?
 
 | $M$ | $(5, 0)$ | $(0, 3)$ | $(-5, 0)$ | $(3, 2.4)$ |
 |---|---|---|---|---|
@@ -249,11 +249,11 @@ The three conics have formulas that look alike, so they are easy to mix up. Each
 - Parabola: $MF=d(M, \Delta)$; $y^2=2px$; focus $\left(\dfrac p2, 0\right)$, directrix $x=-\dfrac p2$.
 - In standard form the foci always lie on $Ox$. To read off $a^2$, $b^2$: make the right side $1$.
 
-Think back to the rope and the two stakes at the start: a single condition about distances was enough to draw a whole curve and then write its equation. The hyperbola and the parabola work the same way. If you forget a formula, go back to the definition in terms of distances; everything else follows from it.
+Think back to the taut rope. The constant sum of the distances gave us both a way to draw the ellipse and a way to write its equation. If you forget a formula, ask how the distances are related. For a hyperbola, think of the absolute difference between two distances. For a parabola, compare the distances to the focus and the directrix.
 
 ## Practice
 
-**A question to start with.** Which lengths have their squares in the denominators?
+**A question to start with.** Before you calculate anything, look at the denominators. Which lengths on the ellipse do they represent when you take their square roots?
 
 :::exercise
 For the ellipse $\dfrac{x^2}{49}+\dfrac{y^2}{25}=1$, find $a$, $b$, $c$, the foci and the vertices.

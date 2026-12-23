@@ -11,9 +11,9 @@ minutes: 25
 - Tính góc và tích vô hướng của hai vectơ, rồi dùng chúng để tìm độ dài, góc, chứng minh vuông góc.
 :::
 
-Hãy nghĩ đến một phòng học hình hộp chữ nhật dài $5$ m, rộng $4$ m, cao $3$ m. Ta muốn căng một sợi dây trang trí thẳng từ một góc sàn lên góc trần đối diện xa nhất. Sợi dây đi theo hướng nào, và cần dài bao nhiêu mét?
+Hãy hình dung lớp học của bạn là một hình hộp chữ nhật dài $5$ m, rộng $4$ m, cao $3$ m. Bạn muốn căng một sợi dây trang trí từ một góc sàn đến góc trần xa nhất. Sợi dây căng thẳng theo hướng nào? Bạn cần cắt bao nhiêu mét dây?
 
-Ở mặt phẳng, một vectơ cho ta biết hai điều: đi theo hướng nào và đi bao xa. Căn phòng thì có ba chiều, nên ta cần vectơ cũng dùng được trong không gian. Làm được điều đó, đến cuối bài ta sẽ tính được độ dài sợi dây chỉ bằng các phép toán vectơ, không cần đo.
+Trong mặt phẳng, một vectơ cho biết hướng đi và quãng đường cần đi theo hướng đó. Trong căn phòng, ta còn có thể đi lên hoặc xuống. Hãy thử dùng các vectơ dọc theo ba cạnh phòng để tìm độ dài sợi dây.
 
 Thế giới quanh ta có ba chiều. Một chiếc flycam bay về phía đông, rồi về phía bắc, rồi bay lên. Ba sợi cáp cùng kéo một vật nặng theo ba hướng khác nhau. Một xà nhà nghiêng trong khung mái. Muốn nói rõ và tính được những chuyển động, những lực như vậy, ta cần một ngôn ngữ chung cho "hướng" và "độ lớn" trong không gian. Vectơ chính là ngôn ngữ đó.
 
@@ -245,11 +245,11 @@ Vậy $(\overrightarrow{AC}, \overrightarrow{A'D})=60^\circ$.
 - $\vec{a}\cdot\vec{b}=|\vec{a}||\vec{b}|\cos(\vec{a}, \vec{b})$; $\vec{a}^2=|\vec{a}|^2$; $\vec{a}\perp\vec{b}\iff\vec{a}\cdot\vec{b}=0$.
 - Muốn tính độ dài: biểu diễn vectơ qua các cạnh đã biết, rồi bình phương vô hướng.
 
-Quay lại câu hỏi đầu bài: sợi dây đi theo hướng của vectơ tổng ba cạnh xuất phát từ một đỉnh, và độ dài của nó tìm được nhờ bình phương vô hướng. Điều đáng nhớ là cách làm này dùng được cả khi các cạnh không vuông góc, miễn là ta biết các tích vô hướng. Bạn hãy thử sức với phần luyện tập để quen tay.
+Ba vectơ dọc theo ba cạnh cùng xuất phát từ góc sàn có tổng là vectơ chạy dọc theo sợi dây. Lấy tích vô hướng của vectơ tổng với chính nó, ta được bình phương độ dài dây. Cách này còn dùng được cho hình hộp xiên nếu ta biết các tích vô hướng cần thiết.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Có thể nối đuôi những vectơ nào trên hình hộp?
+**Gợi ý cho bài đầu.** Trên hình hộp, những mũi tên nào đã nối đuôi nhau? Bạn có thể tịnh tiến mũi tên nào để nối tiếp chúng?
 
 :::exercise
 Cho hình hộp $ABCD.A'B'C'D'$. Rút gọn

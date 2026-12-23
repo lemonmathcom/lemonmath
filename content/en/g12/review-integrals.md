@@ -13,7 +13,7 @@ minutes: 40
 
 In the exam, antiderivatives and integrals usually take two or three questions in Part I (standard results, properties). Part II may have a true/false question, and Part III may have a question on area or a real-life situation. Altogether this topic is usually worth about $1$ to $2$ marks. There is some good news: a scientific calculator can evaluate definite integrals, so this is the easiest part of the paper to check. So what do you need to remember to work quickly and still be sure?
 
-This lesson gathers what appears most often. If a topic still feels shaky, look back at the lessons on [antiderivatives](lesson:antiderivatives), [definite integrals](lesson:definite-integrals) and [applications of integrals](lesson:integral-applications).
+Try each example before reading the solution. If you get stuck, go back to the relevant part of the lessons on [antiderivatives](lesson:antiderivatives), [definite integrals](lesson:definite-integrals) or [applications of integrals](lesson:integral-applications).
 
 ## Antiderivatives
 
@@ -92,7 +92,7 @@ To 2 decimal places, the answer is $7.39$.
 - The volume of the solid formed by rotating the region bounded by $y=f(x)$, the $x$-axis, $x=a$, $x=b$ about the $x$-axis is $V=\pi\displaystyle\int_a^b f^2(x)\,dx$.
 :::
 
-An area is never negative, so if the two graphs cross somewhere in between, we cannot integrate in one go. To remove the modulus, find the roots of $f(x)-g(x)=0$ in $[a, b]$ and split the interval at those roots. On each piece one curve lies above the other, and we take "upper curve minus lower curve".
+Sketch the two graphs. Do they swap places as you move from left to right? To remove the absolute value bars, find the roots of $f(x)-g(x)=0$ in $[a, b]$ and split the interval at those roots. On each piece, subtract the lower function value from the upper one so that the areas add together.
 
 :::graph The region between $y=2x$ and $y=x^2$
 alt: The parabola y equals x squared and the line y equals 2x meet at the origin and at the point (2, 4); the region between them from x equal 0 to x equal 2 is shaded, with the line on top
@@ -171,7 +171,7 @@ So the car travels a further $40$ m.
 
 Each exercise comes with the facts you need and a few steps to get started. Try it yourself first, then open the solution. A mistake you find and fix on your own is usually remembered longer than a solution you read straight away.
 
-**A question to start with.** What exponent expresses the reciprocal as a power?
+**A question to start with.** What happens to the exponent when you move a power from the denominator to the numerator? Check the sign in front of the fraction too.
 
 :::exercise Multiple choice
 $\displaystyle\int\left(4x^3-\frac{1}{x^2}\right)dx$ equals

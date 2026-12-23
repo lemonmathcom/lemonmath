@@ -11,9 +11,9 @@ minutes: 25
 - Apply SSS in real situations such as placing a support beam or copying an angle with compasses.
 :::
 
-A carpenter needs two identical roof trusses for a porch. Each truss is a triangular frame made from three timber pieces of length $3$ m, $3$ m and $4.8$ m. He has a tape measure but no protractor. He cuts all six pieces, nails together two frames and wonders: will the two frames fit exactly on top of each other, even in the slope of the roof?
+A carpenter needs two matching roof trusses for a porch. Each is a triangular frame made of pieces measuring $3$ m, $3$ m and $4.8$ m. He has a tape measure but no protractor. If he cuts all six pieces to those lengths and assembles the two frames, will they fit exactly on top of each other?
 
-The answer is yes. Comparing the three sides is enough to know that two triangles are identical, with no angle measured at all, and so we can prove that two angles are equal without any measuring instrument. It is also why a triangular frame cannot be pushed out of shape, while a four-sided frame can.
+Imagine fixing the horizontal piece in place and joining the other two at the top. Can you change the slope of the roof while keeping all three lengths fixed? The side–side–side condition explains why the frames fit together exactly.
 
 ## Congruent triangles
 
@@ -324,11 +324,11 @@ So if the frame stands on a floor and the string passes through $M$, that part o
 - A proof has four parts: consider the two triangles, list three pairs of sides with reasons, conclude (SSS), then deduce the angle or side that is asked for.
 - Congruent triangles let us prove equal angles, parallel lines and angle bisectors.
 
-The carpenter from the opening can relax: three timber pieces of the same lengths give two identical trusses.
+The carpenter can check the lengths of the matching pieces in the two frames. If all three pairs match, the triangles are congruent and their corresponding angles are equal. Both trusses will give the roof the same slope.
 
 ## Practice
 
-**A question to start with.** Which sides correspond according to the order of the vertices?
+**A question to start with.** Write the triangle names in two rows with corresponding vertices lined up. Which side in the second row matches each side in the first?
 
 :::exercise
 Given $\triangle ABC\equiv\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$, find $DE$ and $\angle F$.

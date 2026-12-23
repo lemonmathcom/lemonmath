@@ -11,9 +11,9 @@ minutes: 25
 - Apply powers with real exponents to compound interest and growth.
 :::
 
-Suppose you put $100$ million dong into a bank at $6\%$ a year, with compound interest (made-up figures). After each year the amount is multiplied by $1.06$: after $2$ years it is $100\cdot1.06^2=112.36$ million dong, and after $3$ years it is $100\cdot1.06^3=119.1016$ million dong.
+Suppose you deposit $100$ million dong at $6\%$ annual interest, compounded yearly. Each year the balance is multiplied by $1.06$. After $2$ years, you have $100\cdot1.06^2=112.36$ million dong. After $3$ years, you have $100\cdot1.06^3=119.1016$ million dong.
 
-What about after $2.5$ years? We need to know what $1.06^{2.5}$ means and, going deeper, what $2^{\sqrt2}$ means when the exponent is no longer a whole number, or even a fraction. This lesson answers that question: we extend powers step by step so that the familiar properties stay true.
+What if we extend the same growth model to $2.5$ years? How would you interpret $1.06^{2.5}$? Now consider $2^{\sqrt2}$, where the exponent is irrational. We will extend the meaning of powers step by step while keeping the familiar rules.
 
 ## From integer exponents to rational exponents
 
@@ -210,11 +210,11 @@ So after $3$ years Mrs Hoa has about $119.10$ million dong, and after $2.5$ year
 - Comparison: if $a>1$, a larger exponent gives a larger value; if $0<a<1$, it is the other way round.
 - Real-life problems: compound interest, growth and depreciation all have the form (starting value) $\times$ (ratio)$^{t}$.
 
-Powers with real exponents extend what you know about whole-number powers while keeping the familiar rules. Just remember that the base must be positive whenever the exponent is not an integer.
+With a positive base, the familiar rules for multiplying and dividing powers and raising a power to another power still hold for real exponents. Check the base before applying these rules.
 
 ## Practice
 
-**A question to start with.** How must the base change when you reverse the exponent’s sign?
+**A question to start with.** If you reverse the sign of the exponent, how must you change the base to keep the value of the power unchanged?
 
 :::exercise
 Work out:

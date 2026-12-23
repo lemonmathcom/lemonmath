@@ -11,9 +11,9 @@ minutes: 25
 - Explain real situations using a line parallel to a plane.
 :::
 
-A football goal has two vertical posts set in the flat pitch and a crossbar joining the tops of the posts. The two posts are equally tall. However far we extend the crossbar in both directions, it never touches the pitch.
+Picture a football goal on a level pitch. Two vertical posts of equal height support a crossbar joining their tops. If you extended the crossbar endlessly in both directions, would it ever meet the ground?
 
-Why is the crossbar always parallel to the pitch? To answer, we need to know when a line is parallel to a plane, and how to check this without extending the line to infinity.
+Imagine drawing a line on the pitch through the feet of the posts. How does its direction compare with that of the crossbar? Use that comparison to explain why the line through the crossbar is parallel to the pitch.
 
 ## Positions of a line and a plane
 
@@ -150,11 +150,11 @@ By the condition, $d\parallel(ABCD)$.
 - If two planes that meet are both parallel to $d$, their line of intersection is parallel to $d$.
 - To prove $d\parallel(P)$: find $a\subset(P)$ parallel to $d$ (often a midsegment or a side of a parallelogram) and check $d\not\subset(P)$.
 
-To decide whether a line is parallel to a plane, look for a parallel line lying inside that plane. This habit of finding a go-between line will help you a great deal in later lessons.
+First check that the given line does not lie in the plane. Then look for a line in the plane that is parallel to the given line. Finding one proves that the given line is parallel to the plane.
 
 ## Practice
 
-**A question to start with.** Which edge in the plane is parallel to the given line?
+**A question to start with.** Look at the edges in the given plane. Which one runs in the same direction as the line you are testing?
 
 :::exercise
 Take a parallelepiped $ABCD.A'B'C'D'$. Prove that $AB\parallel(CDD'C')$ and $AC\parallel(A'B'C'D')$.

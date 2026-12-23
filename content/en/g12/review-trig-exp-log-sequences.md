@@ -13,7 +13,7 @@ minutes: 40
 
 Open an exam paper and you will not find one long question on these grade 11 topics. They turn up here and there instead. Part I usually has two to four short questions: a trigonometric identity, a logarithmic equation, a term of a sequence, a limit. Part II or Part III often has a real-life model using an exponential or trigonometric function. Altogether these topics are usually worth about $1$ to $1.5$ marks, and you can collect them in full if the formulas are ready in your head.
 
-So we revise in the quickest way: a short reminder of the formulas in each area, then worked examples that look exactly like exam questions. If a formula has slipped away, don't worry. It usually comes back once you use it.
+Each section starts with a few formulas followed by exam-style examples. If a formula has slipped your mind, find the step where it is used in an example and try that step again on your own.
 
 ## Trigonometric functions and equations
 
@@ -200,9 +200,9 @@ The answer is **C**. Option B takes the ratio $\dfrac{1}{-3}$ of the lowest-orde
 
 ## Exercises
 
-Now it is your turn. The exercises go from easy to hard, and each one states its exam format so you can get used to how questions are asked. Take them one at a time. If one will not work out, look back at the formula and try again.
+Work through the exercises in order of increasing difficulty. Each one shows the exam format it follows. If you get stuck, look back at the relevant formula and try again before opening the solution.
 
-**A question to start with.** Which double-angle formula needs only the sine?
+**A question to start with.** Look at the double-angle formulas. Which one can you use if you know only the sine of the original angle?
 
 :::exercise Multiple choice
 Given $\sin x=\dfrac13$, the value of $\cos2x$ is

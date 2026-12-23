@@ -11,13 +11,13 @@ minutes: 25
 - Solve real-life problems about fencing a garden, tiling a floor and laying turf.
 :::
 
-Hoa's family has a garden. Her father wants to put a wire fence round it to keep the chickens out, and her mother wants to cover the whole garden with grass. Her father asks: "How many metres of fencing do we need to buy?" Her mother asks: "How many square metres of turf do we need to buy?"
+Hoa’s father wants to fence the garden to keep the chickens out. Her mother wants to cover the whole garden with grass. How many metres of fencing should her father buy? How many square metres of turf will her mother need?
 
-Two questions about the same garden, but two completely different measurements. The fence runs along the **boundary**, so her father needs the perimeter. The grass covers the **surface inside**, so her mother needs the area. You have known how to find both for squares and rectangles since primary school. Now we go on to parallelograms, rhombuses and trapeziums, and the nice thing is that every new formula can be worked out from the rectangle.
+Imagine walking all the way around the garden beside the fence. You have followed its **boundary**, and the distance you walked is the perimeter. The grass covers the **surface inside**, so Hoa’s mother needs the area. We will use the familiar formula for the area of a rectangle to find the areas of parallelograms, rhombuses and trapeziums.
 
 ## Perimeter: once round the shape
 
-The perimeter of a quadrilateral is the total length of its four sides. No special formula is needed: just add the four sides. For shapes with equal sides, that addition can be written more briefly.
+Trace a quadrilateral once around its edge and add the lengths of all four sides to find the perimeter. If some sides are equal, how could you shorten the calculation?
 
 :::theorem Perimeter
 - Square of side $a$: $C=4a$.
@@ -273,11 +273,11 @@ So $96$ tiles are needed, costing $4320$ thousand dong, that is, $4$ million $32
 - Rhombus of side $a$ with diagonals $m$, $n$: $C=4a$, $S=\dfrac{m\cdot n}{2}$.
 - Trapezium with bases $a$, $b$ and height $h$: $C$ is the sum of the four sides, $S=\dfrac{(a+b)\cdot h}{2}$.
 
-So Hoa's father and mother both have their answers, as long as each uses the right measurement: her father adds the sides, her mother works out the surface inside. Before you calculate, ask yourself one question: "Am I going round the edge, or covering the inside?" If you need to look back at the properties of the shapes, open the lesson on [familiar flat shapes](lesson:triangles-squares-hexagons).
+Hoa’s father needs the length of the fence. Her mother needs the area to cover with turf. Before calculating, ask yourself whether you are measuring around the edge or covering the inside. To review the properties of each shape, see [familiar flat shapes](lesson:triangles-squares-hexagons).
 
 ## Practice
 
-**A question to start with.** How do the units for perimeter and area differ?
+**A question to start with.** If the sides are measured in metres, which unit will you use for the perimeter? What about the area?
 
 :::exercise
 Find the perimeter and the area of a square of side $9$ cm.

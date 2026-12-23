@@ -13,15 +13,15 @@ minutes: 20
 
 A car is travelling at $20$ m/s when the driver brakes. From that moment, its velocity after $t$ seconds is $v(t)=20-5t$ (m/s), and the car comes to a stop after $4$ seconds. How many metres does it travel in those $4$ seconds?
 
-You might think: $20\cdot 4=80$ m. But the car keeps slowing down, so the distance must be less. To answer, we need to run differentiation backwards.
+If the car kept its initial speed, it would travel $20\cdot 4=80$ m. Braking slows it down, so the actual distance must be shorter. How can we find that distance when the velocity keeps changing?
 
-A car's speedometer shows the velocity at each moment, while its odometer shows how far the car has gone. Differentiation goes from distance to velocity. Now we learn to make the journey in reverse, from velocity back to distance. The same reverse step finds the amount of water in a tank from its rate of flow, or a population from its rate of growth.
+Think of the two readings on a dashboard. The speedometer tells you how fast the car is moving, while the odometer records the total distance travelled. As the car brakes without changing direction, differentiating the distance travelled with respect to time gives its velocity. Now we want to go from velocity back to distance. The same idea lets us find the amount of water added to a tank from the inflow rate, or the change in a population from its growth rate.
 
 ## What is an antiderivative?
 
 ### Explore: which functions have derivative $2x$?
 
-In grade 11 you got used to differentiating. Now we ask the reverse question: if the derivative is $2x$, what was the function? Have a guess before you read on.
+In grade 11 you usually started with a function and found its derivative. Can you now find a function whose derivative is $2x$? What happens to the derivative if you add a constant to your function?
 
 | Function $F(x)$ | $x^2$ | $x^2+1$ | $x^2-5$ | $x^2+\sqrt3$ |
 |---|---|---|---|---|
@@ -209,11 +209,11 @@ The second and third slips are common when you work in a hurry. The simplest saf
 - Given $F(x_0)=y_0$, substitute it to find $C$.
 - Distance is an antiderivative of velocity; always check by differentiating.
 
-Back to the car: the extra distance it travels is an antiderivative of its velocity, so we can find it from the velocity formula alone. If you remember one thing, remember this: finding an antiderivative is reading a derivative backwards, and do not forget the added constant.
+The distance travelled since braking began is an antiderivative of the velocity. To choose the right antiderivative, use the fact that this distance was zero when braking began. To describe all the antiderivatives, remember to include an arbitrary constant.
 
 ## Practice
 
-**A question to start with.** Which expression should you recover by differentiation?
+**A question to start with.** Differentiate your answer. Which expression in the question should you get back?
 
 :::exercise
 Find $\displaystyle\int(4x^3-6x+7)\,dx$.

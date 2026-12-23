@@ -13,13 +13,13 @@ minutes: 25
 
 Suppose the water level at a port (in metres) $t$ hours after midnight is given by $h(t)=3+2\sin\dfrac{\pi t}{6}$. The water rises, falls, rises again, and keeps repeating.
 
-What are the highest and lowest water levels? After how long does the pattern repeat exactly? To answer, we need to understand how $\sin$ behaves as $x$ increases: where it reaches its greatest and least values, and how soon it repeats.
+How high and how low can the water get at this port? How long does it take for the whole cycle to repeat? Follow the values of $\sin$ as $x$ increases. Where does the function reach its maximum and minimum, and when does the cycle begin again?
 
 ## The functions $y=\sin x$ and $y=\cos x$
 
 ### Explore: how does $\sin x$ repeat?
 
-For an angle $x$ (in radians), the point $M$ on the unit circle that corresponds to $x$ has coordinates $(\cos x, \sin x)$. We compute $\sin x$ for some familiar angles:
+For an angle $x$ in radians, the point $M$ corresponding to $x$ on the unit circle has coordinates $(\cos x, \sin x)$. Follow its vertical coordinate to see how $\sin x$ changes at the familiar angles below.
 
 | $x$ | $0$ | $\dfrac{\pi}{6}$ | $\dfrac{\pi}{2}$ | $\dfrac{5\pi}{6}$ | $\pi$ | $\dfrac{7\pi}{6}$ | $\dfrac{3\pi}{2}$ | $\dfrac{11\pi}{6}$ | $2\pi$ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -234,11 +234,11 @@ So the period is $0.02$ seconds and the peak voltage is about $311$ V.
 - The greatest and least values of a function of the form $a\sin(\cdot)+b$ follow from $-1\le\sin\le1$: they are $b+|a|$ and $b-|a|$.
 - The solutions of $\sin x=m$ or $\cos x=m$ are the $x$-coordinates of the intersections of the graph with the line $y=m$.
 
-The graphs of trigonometric functions repeat regularly, like ocean waves or a heartbeat. From a single period you can read off the range, the symmetry and where the function rises or falls.
+Think back to the rising and falling water. Like the tide in our model, a trigonometric graph repeats after each period. Read the range and the rising and falling intervals over one period, then use the pattern to extend your results. To test whether a function is even or odd, check for symmetry about the vertical axis or the origin.
 
 ## Practice
 
-**A question to start with.** Which value of cosine makes the tangent undefined?
+**A question to start with.** Write tangent as a fraction with cosine in the denominator. What value of cosine would make that division impossible?
 
 :::exercise
 Find the domain of a) $y=\tan\left(x+\dfrac{\pi}{6}\right)$; b) $y=\dfrac{1}{1+\sin x}$.

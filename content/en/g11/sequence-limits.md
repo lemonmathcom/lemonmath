@@ -11,9 +11,9 @@ minutes: 25
 - Recognise and find infinite limits of sequences.
 :::
 
-A ball is dropped from a height of $2$ m onto a hard floor. After each bounce, it rises to $60\%$ of the height it fell from. The ball rises, falls, rises less high, falls again, and so on without end.
+Drop a ball from a height of $2$ m onto a hard floor. After each bounce it rises to $60\%$ of the height it just fell from. Imagine this pattern continuing forever, with each bounce a little lower than the last.
 
-The ball bounces infinitely often, yet we can ask: what is the total distance it travels before it finally comes to rest, in metres? Can a sum of infinitely many terms be a finite number? The answer needs the idea of the limit of a sequence.
+After each bounce, add the distance the ball travels up and back down. The running total keeps growing. Could it still approach a finite number of metres? To find out, we will look at the limit of the sequence of running totals.
 
 ## Finite limits of sequences
 
@@ -165,11 +165,11 @@ So both limits are $+\infty$.
 - An infinite geometric series ($|q|<1$) has the sum $S=\dfrac{u_1}{1-q}$.
 - $\lim n^k=+\infty$ ($k>0$); $\lim q^n=+\infty$ ($q>1$); $\lim\dfrac1{u_n}=0$ if $u_n\to\pm\infty$.
 
-The limit of a sequence tells you where the terms settle as you go further and further along. A few basic limits and the rules for combining them handle most problems in this chapter.
+To study a limit, follow the terms of a sequence as the index increases. The bouncing ball gives us two different sequences. The heights approach zero, while the running totals of the distances travelled approach a positive number.
 
 ## Practice
 
-**A question to start with.** What fractions do you get by splitting the first numerator?
+**A question to start with.** Try dividing each term in the numerator by the same denominator. Do you recognise the limits of the two fractions?
 
 :::exercise
 Find a) $\lim\dfrac{2n+1}{n}$; b) $\lim\left(1-\dfrac3n\right)$; c) $\lim\dfrac{n+5}{2n-1}$.

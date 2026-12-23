@@ -13,7 +13,7 @@ minutes: 40
 
 A test comes back positive: how likely is it that the person really has the disease? Statistics and probability give us a way to answer, and this area is certain to appear in the graduation exam. Part I usually has two or three questions that ask for a quick measure from a grouped frequency table or a probability. Part II or Part III usually has one real-life question on conditional probability or Bayes' theorem, like the question above. Altogether this topic is usually worth about $1$ to $1.5$ marks. By the end of the lesson we will come back to the test, with a tree diagram.
 
-For the statistics part we use one data set throughout, so you only need to get to know it once. It is the daily phone use (minutes) of $40$ students, grouped as follows:
+You will use the same data set to calculate several statistical measures. Start by looking at how the table groups the daily phone use of $40$ students, measured in minutes.
 
 | Time (minutes) | $[0, 30)$ | $[30, 60)$ | $[60, 90)$ | $[90, 120)$ | $[120, 150)$ |
 |---|---|---|---|---|---|
@@ -213,9 +213,9 @@ So the answers are a) True, b) True, c) False, d) True.
 
 ## Exercises
 
-The exercises go from easy to hard, and each one states its exam format. Afterwards, go back to the opening question and remember: Bayes' theorem is the branch you want divided by the sum of the branches.
+The exercises progress from easier to harder and show the exam format for each question. Afterwards, return to the tree diagram for the test. Find all the paths leading to a positive result. Divide the probability of the path for having the disease and testing positive by the sum of the probabilities of those paths.
 
-**A question to start with.** Which value represents each waiting time interval?
+**A question to start with.** What value would you choose to represent each waiting-time interval? Look at the two endpoints of each interval.
 
 :::exercise Multiple choice
 The waiting times (minutes) of $10$ customers are grouped: the class $[0, 4)$ has $3$ people, $[4, 8)$ has $5$ people and $[8, 12)$ has $2$ people. The mean of the data is

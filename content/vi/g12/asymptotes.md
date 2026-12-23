@@ -11,9 +11,9 @@ minutes: 20
 - Giải thích ý nghĩa của tiệm cận trong bài toán thực tế.
 :::
 
-Một xưởng nhỏ đóng chai nước khoáng. Mỗi tháng xưởng mất $2000$ nghìn đồng chi phí cố định (thuê mặt bằng, điện), và mỗi chai tốn thêm $5$ nghìn đồng. Nếu làm $x$ chai, chi phí trung bình cho một chai là
+Mỗi tháng, một xưởng đóng chai nước khoáng phải trả $2000$ nghìn đồng tiền thuê mặt bằng và tiền điện cố định. Mỗi chai sản xuất thêm tốn $5$ nghìn đồng. Nếu xưởng làm $x$ chai trong tháng thì chi phí trung bình mỗi chai là
 $$A(x)=\frac{5x+2000}{x}\ \ (\text{nghìn đồng}).$$
-Làm càng nhiều chai thì chi phí trung bình càng giảm, vì chi phí cố định được chia cho nhiều chai hơn. Liệu nó có giảm xuống dưới $5$ nghìn đồng được không? Bạn thử đoán trước khi đọc tiếp.
+Khi sản lượng tăng, chi phí cố định được chia cho nhiều chai hơn. Phần chi phí ấy tính trên mỗi chai có thể nhỏ đến mức nào? Liệu chi phí trung bình mỗi chai có thể xuống dưới $5$ nghìn đồng không?
 
 Đây cũng là câu hỏi của mọi nhà sản xuất: làm thật nhiều thì giá thành tiến về đâu? Câu trả lời là một đường thẳng mà đồ thị tiến sát dần khi $x$ rất lớn, gọi là **tiệm cận**. Chữ "tiệm" có nghĩa là "dần dần": tiệm cận là "dần dần tiến gần". Tên gọi quốc tế *asymptote* bắt nguồn từ tiếng Hy Lạp *asymptotos*, nghĩa đen là "không cùng rơi vào một chỗ", tức là đường cong và đường thẳng ngày càng gần nhau mà không gặp nhau.
 
@@ -224,11 +224,11 @@ Lỗi đầu tiên là chỗ nhiều bạn hay nhầm nhất. Thấy mẫu bằn
 - $y=\dfrac{ax+b}{cx+d}$: tiệm cận đứng $x=-\dfrac dc$, tiệm cận ngang $y=\dfrac ac$.
 - Hình vẽ: tiệm cận là đường nét đứt; đồ thị tiến sát chúng nhưng không cần cắt hay chạm.
 
-Quay lại xưởng đóng chai: làm càng nhiều chai, chi phí trung bình càng tiến sát chi phí riêng của một chai, nhưng không bao giờ xuống dưới mức đó. Nếu chỉ nhớ một điều, bạn hãy nhớ: tiệm cận cho biết đồ thị đi về đâu khi ta đi thật xa, và muốn tìm nó thì phải tính giới hạn.
+Ở xưởng đóng chai, chi phí trung bình tiến sát chi phí làm thêm một chai từ phía trên. Trên đồ thị, mức chi phí mà ta tiến gần tới xác định một tiệm cận ngang. Để tìm tiệm cận, hãy xét giới hạn thích hợp của hàm số.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Giá trị nào làm mẫu bằng không?
+**Gợi ý cho bài đầu.** Giá trị nào làm mẫu số bằng không? Khi biến tiến đến giá trị ấy từ mỗi phía, hàm số thay đổi thế nào?
 
 :::exercise
 Tìm các tiệm cận của đồ thị hàm số $y=\dfrac{3x+2}{x-4}$.

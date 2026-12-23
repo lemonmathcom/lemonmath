@@ -11,9 +11,9 @@ minutes: 25
 - Recognise a pyramid and a tetrahedron, and find the line of intersection of two planes and the intersection point of a line and a plane.
 :::
 
-A three-legged stool placed on a flat floor always stands firmly, even if the floor is slightly uneven. A four-legged table, on the other hand, sometimes rocks, and we have to slip a piece of paper under one leg.
+Have you ever slipped a folded piece of paper under one leg to stop a table from rocking? A three-legged stool rarely needs that trick, even on a slightly uneven floor.
 
-Why are three legs always steady and four legs not? To answer, we need to know how many points determine a plane, and when four points lie in one plane.
+Imagine each foot of the stool as a point. How many planes pass through three points that are not on one line? If you add a fourth leg, must its foot lie in the same plane as the other three?
 
 ## Planes and the accepted properties
 
@@ -225,11 +225,11 @@ Explain why a three-legged stool always stands firmly on a flat floor while a fo
 - A pyramid whose base has $n$ sides has $n+1$ faces, $2n$ edges and $n+1$ vertices; a tetrahedron has $4$ faces, $6$ edges and $4$ vertices.
 - To find where a line $d$ meets a plane $(P)$: choose an auxiliary plane containing $d$, find its line of intersection with $(P)$, then find where $d$ meets that line.
 
-Solid geometry starts from a few simple facts about points, lines and planes. Once finding intersections becomes familiar, complicated solids gradually become much easier to see.
+When you look at a solid, first identify points that lie in the same plane. To find the line where two distinct planes meet, look for two distinct points they share and draw the line through them.
 
 ## Practice
 
-**A question to start with.** How many side faces correspond to each base edge?
+**A question to start with.** Pick one edge of the base of the pyramid. How many lateral faces contain that edge?
 
 :::exercise
 How many faces, edges and vertices does a pyramid whose base has $7$ sides have?

@@ -13,7 +13,7 @@ minutes: 40
 
 Mở đề thi Toán lớp 12 ra, bạn sẽ thấy toạ độ trong không gian xuất hiện ở nhiều phần. Phần I thường có hai đến bốn câu chỉ cần đọc từ phương trình là ra đáp số: vectơ pháp tuyến, tâm và bán kính mặt cầu, khoảng cách. Phần II hoặc Phần III thường có một câu tổng hợp, nhiều khi đặt trong một tình huống thực tế. Cộng lại, chủ đề này thường đáng khoảng $1$ đến $1{,}5$ điểm, và đây là chỗ dễ lấy điểm nếu bạn nắm chắc công thức. Vậy cần chuẩn bị những gì để lấy trọn chỗ điểm ấy?
 
-Câu trả lời khá giản dị: thuộc chắc các công thức và cẩn thận từng dấu cộng, dấu trừ. Ta sẽ đi lần lượt qua bốn mảng: vectơ, mặt phẳng, đường thẳng, rồi mặt cầu cùng các mô hình thực tế. Mỗi mảng có những công thức cần nhớ và một hai ví dụ cho thấy công thức ấy được dùng ra sao.
+Bạn thử đọc một phương trình rồi tự hỏi mình có thể nhận ra ngay những dữ kiện nào. Khi đối chiếu với công thức, hãy kiểm tra từng dấu cộng và dấu trừ. Ta sẽ lần lượt ôn vectơ, mặt phẳng, đường thẳng và mặt cầu, rồi xem cách dùng các kiến thức ấy trong tình huống thực tế. Mỗi phần đều có công thức và ví dụ minh hoạ.
 
 :::diagram Hệ trục toạ độ $Oxyz$ và điểm $M(2; 3; 2)$
 alt: Ba trục Ox, Oy, Oz vuông góc từng đôi vẽ theo phép chiếu song song; điểm M ở phía trên mặt phẳng Oxy, hình chiếu M' của M trên mặt Oxy nối với các điểm trên trục Ox và Oy bằng nét đứt
@@ -190,9 +190,9 @@ $$\sqrt5\cdot\frac{8}{\sqrt5}=8\ \text{(km)}.$$
 
 ## Bài tập
 
-Các bài tập xếp từ dễ đến khó, và mỗi bài ghi rõ nó thuộc dạng câu hỏi nào trong đề thi. Bạn cứ làm theo thứ tự. Nếu vướng ở một dạng nào, hãy quay lại phần ôn tương ứng ở trên rồi làm lại.
+Hãy làm lần lượt từ bài dễ đến bài khó. Mỗi bài đều ghi rõ dạng câu hỏi trong đề thi. Nếu mắc ở một bước, bạn hãy xem lại ví dụ cùng dạng ở trên, sau đó che lời giải và thử làm lại từ bước ấy.
 
-**Gợi ý cho bài đầu.** Thay tọa độ điểm đã cho giúp loại những phương án nào?
+**Gợi ý cho bài đầu.** Bạn thử thay toạ độ điểm đã cho vào từng phương trình. Những phương án nào không thoả mãn điều kiện đi qua điểm đó?
 
 :::exercise Trắc nghiệm
 Mặt phẳng đi qua $M(1; -2; 3)$ và có vectơ pháp tuyến $\vec n=(2; -1; 1)$ có phương trình là

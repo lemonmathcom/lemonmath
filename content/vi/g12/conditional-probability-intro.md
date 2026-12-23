@@ -11,7 +11,7 @@ minutes: 18
 - Nhận biết hai biến cố độc lập qua đẳng thức $P(A\mid B)=P(A)$.
 :::
 
-Một trường khảo sát $200$ học sinh lớp 12 về việc tham gia câu lạc bộ thể thao:
+Một trường khảo sát $200$ học sinh lớp 12 về việc tham gia câu lạc bộ thể thao. Bạn hãy đọc bảng dưới đây và thử tìm xem có bao nhiêu bạn tham gia câu lạc bộ trong từng nhóm.
 
 | | Có tham gia | Không tham gia | Tổng |
 |---|---|---|---|
@@ -19,13 +19,13 @@ Một trường khảo sát $200$ học sinh lớp 12 về việc tham gia câu 
 | Nữ | $30$ | $70$ | $100$ |
 | Tổng | $90$ | $110$ | $200$ |
 
-Chọn ngẫu nhiên một học sinh. Xác suất bạn đó tham gia câu lạc bộ là $\dfrac{90}{200}=0{,}45$. Nhưng nếu ta **biết thêm** bạn được chọn là nữ, thì xác suất bạn ấy tham gia câu lạc bộ là bao nhiêu? Bạn thử nghĩ xem: thông tin mới có làm con số thay đổi không?
+Nếu chọn ngẫu nhiên một học sinh trong số các bạn được khảo sát, xác suất bạn ấy tham gia câu lạc bộ là $\dfrac{90}{200}=0{,}45$. Bây giờ, ta **biết thêm** học sinh được chọn là nữ. Bạn sẽ nhìn vào hàng nào của bảng để tính lại xác suất tham gia câu lạc bộ?
 
 ## Xác suất có điều kiện
 
 ### Khám phá: thu hẹp không gian mẫu
 
-Khi đã biết bạn được chọn là nữ, ta chỉ còn xét $100$ bạn nữ ở hàng thứ hai. Trong đó có $30$ bạn tham gia, nên xác suất cần tìm là
+Khi đã biết học sinh được chọn là nữ, ta chỉ xét $100$ bạn nữ ở hàng thứ hai. Đếm trong nhóm này, ta thấy có $30$ bạn tham gia câu lạc bộ. Vậy xác suất cần tìm là
 
 $$\frac{30}{100}=0{,}3.$$
 
@@ -192,11 +192,11 @@ Lỗi đầu tiên không chỉ học sinh mắc, người lớn cũng hay nhầ
 - Công thức nhân: $P(A\cap B)=P(B)\cdot P(A\mid B)$; trên sơ đồ cây, nhân các xác suất dọc một đường đi.
 - $A$, $B$ độc lập $\iff P(A\mid B)=P(A)\iff P(A\cap B)=P(A)P(B)$.
 
-Quay lại cuộc khảo sát: khi đã biết bạn được chọn là nữ, ta chỉ đếm trong nhóm các bạn nữ, và xác suất thay đổi theo. Nếu chỉ nhớ một điều, bạn hãy nhớ: xác suất có điều kiện là xác suất trong một không gian mẫu đã được thu hẹp.
+Trong cuộc khảo sát, khi biết học sinh được chọn là nữ, ta tính tỉ lệ tham gia câu lạc bộ trong nhóm nữ. Mỗi khi gặp một bài toán xác suất có điều kiện, bạn hãy tự hỏi những kết quả nào còn có thể xảy ra sau khi biết điều kiện đó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Biết số chấm lẻ, bạn loại được những mặt nào?
+**Gợi ý cho bài đầu.** Bạn biết mặt xuất hiện có số chấm lẻ. Vậy có thể gạch bỏ ngay những mặt nào của xúc xắc?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Biết xuất hiện mặt lẻ, tính xác suất số chấm không vượt quá $3$.

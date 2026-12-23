@@ -13,13 +13,13 @@ minutes: 25
 
 Một rạp chiếu phim có $25$ hàng ghế. Hàng thứ nhất có $20$ ghế, và mỗi hàng sau có nhiều hơn hàng ngay trước nó $2$ ghế. Ở bài trước ta đã viết số ghế ở hàng thứ $n$ là $a_n=18+2n$.
 
-Cả rạp có bao nhiêu ghế? Cộng lần lượt $25$ số thì dài và dễ nhầm. Ta sẽ thấy các dãy số mà mỗi số hạng hơn số hạng trước một lượng không đổi có cả công thức số hạng thứ $n$ lẫn công thức tổng gọn gàng.
+Cả rạp có bao nhiêu ghế? Thay vì cộng lần lượt $25$ số, bạn thử ghép hàng đầu với hàng cuối, rồi ghép hàng thứ hai với hàng áp chót. Tổng số ghế của mỗi cặp có gì đặc biệt? Quy luật này sẽ giúp ta tìm cả số ghế ở hàng thứ $n$ lẫn tổng số ghế trong rạp.
 
 ## Cấp số cộng và số hạng tổng quát
 
 ### Khám phá: hiệu không đổi
 
-Hai dãy số sau có gì khác nhau?
+Bạn hãy lấy mỗi số hạng sau trừ đi số hạng ngay trước nó. Các hiệu ở hai dãy sau có gì khác nhau?
 $$2, 5, 8, 11, 14, \dots\qquad\text{và}\qquad1, 4, 9, 16, 25, \dots$$
 Ở dãy thứ nhất, hiệu hai số liên tiếp luôn bằng $3$. Ở dãy thứ hai, các hiệu là $3, 5, 7, 9, \dots$, luôn thay đổi. Dãy thứ nhất, giống như số ghế trong rạp ($20, 22, 24, \dots$) và số tiền bỏ ống heo ($20, 25, 30, \dots$), tăng đều theo từng bước.
 
@@ -172,11 +172,11 @@ Vậy sau $12$ tháng có $570\,000$ đồng, và sau ít nhất $17$ tháng th�
 - Số số hạng từ $u_1$ đến $u_n$ là $\dfrac{u_n-u_1}{d}+1$.
 - Trường hợp riêng: $1+2+\dots+n=\dfrac{n(n+1)}{2}$.
 
-Cấp số cộng chỉ có một bí mật nhỏ: mỗi bước luôn thêm đúng một lượng như nhau. Nắm được điều ấy, bạn tìm được số hạng bất kì mà không cần viết hết cả dãy.
+Trong cấp số cộng, mỗi bước từ một số hạng sang số hạng kế tiếp đều cộng thêm cùng một công sai. Muốn đi từ số hạng đầu đến một số hạng bất kì, bạn cần đếm xem có bao nhiêu bước ở giữa.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hiệu hai số hạng liên tiếp có còn phụ thuộc vào vị trí không?
+**Gợi ý cho bài đầu.** Lấy số hạng sau trừ số hạng ngay trước nó rồi rút gọn. Hiệu có còn phụ thuộc vào vị trí của số hạng không?
 
 :::exercise
 Chứng minh dãy số $(u_n)$ với $u_n=3n-5$ là cấp số cộng. Tìm $u_1$ và công sai.

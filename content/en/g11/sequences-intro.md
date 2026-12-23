@@ -13,13 +13,13 @@ minutes: 25
 
 Suppose you put money into a piggy bank once a month: $20\,000$ dong in the first month, and each month after that $5\,000$ dong more than the month before. This gives an ordered list of amounts: month $1$, month $2$, month $3$, and so on.
 
-How much do you put in during month $12$? In which month does the amount you put in first go above $100\,000$ dong? Listing every month is long, so we need a short way to talk about "the amount in month $n$" for any $n$.
+How much do you put in during month $12$? In which month does your deposit first exceed $100\,000$ dong? You could list the deposits month by month. A rule for the deposit in month $n$ would let you substitute any month number for $n$.
 
 ## The idea of a sequence
 
 ### Explore: an ordered list
 
-Let $u_n$ be the amount put into the piggy bank in month $n$ (in thousands of dong). We have the table:
+Let $u_n$ be the amount you put into the piggy bank in month $n$, in thousands of dong. Read the table one column at a time. What does the bottom entry tell you about the month above it?
 
 | Month $n$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
 |---|---|---|---|---|---|---|
@@ -177,11 +177,11 @@ So $(u_n)$ is increasing and bounded.
 - Bounded above: $u_n\le M$; bounded below: $u_n\ge m$; bounded: both.
 - Increasing does not mean unbounded; not increasing does not mean decreasing.
 
-A sequence is a function whose input is a counting number, so you can describe it by a formula or a recurrence. Spotting the rule from the first few terms is a skill you will use throughout this chapter.
+Each position in a sequence has a term. An explicit formula lets you go straight to the term at a given position. With a recurrence, you start with known terms and work forward step by step.
 
 ## Practice
 
-**A question to start with.** What index gives the first term?
+**A question to start with.** Before you substitute into the formula, which index does the sequence start with?
 
 :::exercise
 Let $(u_n)$ be the sequence with $u_n=n^2-3n$. Write down the first five terms. Is $28$ a term of the sequence? If so, which term is it?

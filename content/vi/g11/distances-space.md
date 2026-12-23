@@ -11,11 +11,11 @@ minutes: 30
 - Vận dụng vào hình chóp, hình lập phương, hình hộp chữ nhật và bài toán thực tế.
 :::
 
-Giả sử trong một căn phòng hình hộp chữ nhật, một đường ống chạy thẳng đứng dọc một góc tường, còn một sợi cáp căng theo đường chéo của sàn (số liệu giả định). Hai vật này không cắt nhau và cũng không song song. Khoảng cách ngắn nhất giữa chúng là bao nhiêu? Để trả lời, ta cần khái niệm khoảng cách trong không gian.
+Hãy hình dung một căn phòng hình hộp chữ nhật. Một đường ống chạy thẳng đứng ở góc phòng. Một sợi cáp căng dọc theo đường chéo của sàn không đi qua góc ấy. Ống và cáp không cắt nhau, cũng không song song. Nếu muốn đo khoảng cách ngắn nhất giữa chúng, bạn sẽ đặt hai đầu thước ở đâu?
 
 ## Khám phá: điểm trên đường nào gần nhất?
 
-Trên mặt phẳng, xét đường thẳng $\Delta$ là trục hoành và điểm $M(0;3)$. Với điểm $X(t;0)$ trên $\Delta$, độ dài $MX=\sqrt{9+t^2}$.
+Hãy thử với một hình phẳng trước. Lấy $\Delta$ làm trục hoành và xét điểm $M(0;3)$. Khi điểm $X(t;0)$ di chuyển trên $\Delta$, ta có $MX=\sqrt{9+t^2}$.
 
 | $t$ | $0$ | $1$ | $2$ | $4$ |
 |---|---|---|---|---|
@@ -178,11 +178,11 @@ Vậy khoảng cách ngắn nhất giữa ống và cáp khoảng $3{,}3$ m.
 - Để tìm $d(A,(P))$, dựng $AH\perp(P)$ bằng cách chứng minh $AH$ vuông góc với hai đường cắt nhau của $(P)$, rồi tính trong tam giác vuông.
 - Công thức hay dùng trong tam giác vuông: đường cao $h=\dfrac{xy}{\sqrt{x^2+y^2}}$ với hai cạnh góc vuông $x$, $y$.
 
-Mọi khoảng cách trong không gian đều quy về một đoạn vuông góc ngắn nhất. Tìm đúng hình chiếu vuông góc là bạn đã đi được hơn nửa chặng đường của bài toán.
+Để tìm khoảng cách từ một điểm đến một đường thẳng hay mặt phẳng, hãy xác định chân đường vuông góc. Với hai đường thẳng chéo nhau, hãy tìm đoạn vuông góc chung. Khi đã xác định đúng đoạn cần đo, bạn thường có thể tính độ dài của nó bằng các hệ thức trong tam giác vuông.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chân đường vuông góc từ đỉnh xuống đáy là điểm nào?
+**Gợi ý cho bài đầu.** Từ đỉnh, hãy hạ đường vuông góc xuống mặt phẳng đáy. Dữ kiện nào cho bạn biết chân đường vuông góc nằm ở đâu?
 
 :::exercise
 Cho hình chóp $S.ABC$ có $SA\perp(ABC)$, tam giác $ABC$ vuông tại $A$, $AB=15$, $AC=20$ và $SA=16$ (đơn vị tuỳ ý). Tính $d(A,BC)$ và $d(A,(SBC))$.

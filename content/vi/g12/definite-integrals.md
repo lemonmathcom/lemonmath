@@ -13,7 +13,7 @@ minutes: 22
 
 Một chiếc xe máy tăng tốc trong $3$ giây. Vận tốc sau $t$ giây là $v(t)=t^2+2$ (m/s): lúc đầu $2$ m/s, sau $1$ giây $3$ m/s, sau $2$ giây $6$ m/s, sau $3$ giây $11$ m/s. Trong $3$ giây đó xe đi được bao nhiêu mét?
 
-Một cách đoán nhanh là lấy trung bình vận tốc đầu và cuối: $\dfrac{2+11}{2}\cdot3=19{,}5$ m. Cách này chỉ đúng khi vận tốc tăng đều, mà ở đây vận tốc tăng ngày càng nhanh. Ta sẽ tìm câu trả lời đúng.
+Nếu lấy trung bình vận tốc đầu và cuối rồi nhân với thời gian, bạn sẽ được $\dfrac{2+11}{2}\cdot3=19{,}5$ m. Hãy so sánh mức tăng vận tốc trong từng giây. Vận tốc tăng ngày càng nhanh, nên cách tính dành cho chuyển động có gia tốc không đổi này không cho ta quãng đường chính xác.
 
 Bài toán "cộng dồn một đại lượng thay đổi liên tục" có từ thời Archimedes, khi ông tính diện tích hình giới hạn bởi một parabol bằng cách chia nhỏ hình ấy. Phải đến nửa sau thế kỉ XVII, Isaac Newton và Gottfried Wilhelm Leibniz, độc lập với nhau, mới tìm ra con đường ngắn: dùng nguyên hàm (theo MacTutor History of Mathematics, Đại học St Andrews). Ta sẽ đi lại con đường ấy, bắt đầu từ chiếc xe máy.
 
@@ -21,7 +21,7 @@ Bài toán "cộng dồn một đại lượng thay đổi liên tục" có từ
 
 ### Khám phá: chia nhỏ thời gian
 
-Nếu vận tốc không đổi, quãng đường bằng vận tốc nhân thời gian, chính là diện tích một hình chữ nhật. Khi vận tốc thay đổi, ta chia $[0; 3]$ thành các đoạn nhỏ và coi vận tốc gần như không đổi trên mỗi đoạn.
+Khi xe đi với vận tốc dương không đổi, quãng đường bằng vận tốc nhân với thời gian. Trên đồ thị vận tốc theo thời gian, tích ấy là diện tích một hình chữ nhật. Bây giờ, bạn thử chia khoảng thời gian $[0; 3]$ thành nhiều đoạn ngắn để có thể coi vận tốc gần như không đổi trên từng đoạn.
 
 Với các đoạn dài $1$ giây, lấy vận tốc ở đầu mỗi đoạn ta được một ước lượng thiếu, lấy ở cuối mỗi đoạn được một ước lượng thừa:
 
@@ -78,7 +78,7 @@ $$\int_1^2(3x^2-2x+1)\,dx=\Big[x^3-x^2+x\Big]_1^2=(8-4+2)-(1-1+1)=6-1=5.$$
 Vậy tích phân bằng $5$.
 :::
 
-Chỗ này nhiều bạn hay nhầm: giá trị tại cận dưới không phải lúc nào cũng bằng $0$, đặc biệt với hàm lượng giác. Ví dụ sau cho thấy điều đó.
+Bạn có thể bỏ qua giá trị của nguyên hàm tại cận dưới không? Hãy tính thử trong ví dụ lượng giác sau. Giá trị ấy không phải lúc nào cũng bằng $0$.
 
 :::example Hàm lượng giác
 Tính $\displaystyle\int_0^{\frac{\pi}{2}}(2\cos x-\sin x)\,dx$.
@@ -185,7 +185,7 @@ Vậy xe đi được $15$ m, không phải $19{,}5$ m như cách đoán bằng 
 Lỗi thứ ba là chỗ dễ sai nhất trong cả bài. Khi gặp dấu giá trị tuyệt đối, bạn nhớ: tách đoạn trước, tính sau.
 :::
 
-Đến lượt bạn. Gõ đáp án vào ô rồi bấm **Kiểm tra**. Trang chấm theo giá trị, nên mọi cách viết bằng nhau đều được tính là đúng; bấm **Bàn phím toán** nếu muốn gõ phân số, luỹ thừa như viết trên giấy.
+Bạn hãy nhập đáp án vào ô bên dưới rồi bấm **Kiểm tra**. Hệ thống chấm theo giá trị nên bạn có thể viết đáp án dưới các dạng tương đương. Để nhập phân số hoặc luỹ thừa như trên giấy, hãy mở **Bàn phím toán**.
 
 :::answer Tích phân của đa thức
 Tính $\displaystyle\int_0^2(3x^2-2x+1)\,\mathrm dx$.
@@ -224,11 +224,11 @@ $$\int_1^{\mathrm e}\frac2x\,\mathrm dx=2\ln\mathrm e-2\ln1=2\cdot1-2\cdot0=2.$$
 - Có dấu giá trị tuyệt đối: tìm chỗ đổi dấu, tách đoạn, bỏ dấu trên từng đoạn.
 - $\displaystyle\int f(ax+b)\,dx=\frac1aF(ax+b)+C$.
 
-Quay lại chiếc xe máy: quãng đường xe đi được là diện tích dưới đồ thị vận tốc, và nhờ nguyên hàm, ta tính được nó chỉ bằng một phép trừ. Nếu chỉ nhớ một điều, bạn hãy nhớ: tích phân là một số, bằng nguyên hàm tại cận trên trừ nguyên hàm tại cận dưới.
+Trong bài xe máy, vận tốc luôn dương nên diện tích dưới đồ thị vận tốc cho ta quãng đường xe đi được. Để tính tích phân xác định, hãy chọn một nguyên hàm rồi lấy giá trị của nó tại cận trên trừ đi giá trị tại cận dưới.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tìm nguyên hàm xong, bạn thay cận nào trước khi trừ?
+**Gợi ý cho bài đầu.** Bạn hãy viết riêng hai giá trị của nguyên hàm ở hai cận. Giá trị nào đứng trước dấu trừ?
 
 :::exercise
 Tính $\displaystyle\int_0^2(x^3-2x+3)\,dx$.

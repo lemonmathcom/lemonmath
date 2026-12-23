@@ -17,9 +17,9 @@ Hai cách đọc một bảng số đo: "chiều cao của bạn theo tuổi" v�
 Chỉ cách thứ nhất. Ở mỗi tuổi, bạn có đúng một chiều cao. Nhưng khi đã lớn hẳn, nhiều năm liền bạn vẫn cao như nhau, nên một chiều cao có thể ứng với nhiều tuổi, và "tuổi theo chiều cao" không phải hàm số. Điều kiện "mỗi $x$ cho đúng một $y$" chính là định nghĩa trong bài này.
 :::
 
-Một hãng taxi tính $15$ nghìn đồng cho kilômét đầu tiên (hoặc ít hơn) và $12$ nghìn đồng cho mỗi kilômét tiếp theo. Một chuyến đi $3$ km hết bao nhiêu tiền? Và nếu biết số tiền, ta có luôn biết được quãng đường không?
+Một hãng taxi tính $15$ nghìn đồng cho kilômét đầu tiên, dù bạn đi hết hay chỉ đi một đoạn. Từ đó, mỗi kilômét đi thêm có giá $12$ nghìn đồng. Đi $3$ km thì bạn phải trả bao nhiêu? Nếu chỉ nhìn số tiền trên hoá đơn, liệu bạn có luôn biết được xe đã đi bao xa?
 
-Câu hỏi đầu dễ, chỉ cần cộng và nhân. Câu thứ hai mới thú vị: nghe thì tưởng tất nhiên là được, nhưng thử vài chuyến đi ngắn là thấy có chuyện. Chính chỗ "có chuyện" ấy dẫn ta đến khái niệm hàm số, một trong những ý quan trọng nhất của toán phổ thông.
+Để tính tiền, bạn chỉ cần nhân rồi cộng. Còn để suy ra quãng đường, hãy thử so sánh vài chuyến đi ngắn. Liệu hai chuyến dài ngắn khác nhau có thể cùng một giá? Câu hỏi ấy sẽ giúp ta hiểu thế nào là hàm số.
 
 ## Hàm số là gì?
 
@@ -29,7 +29,7 @@ Cách dễ nhất để nhìn rõ là ghi ra một bảng. Ta lập bảng số 
 |---|---|---|---|---|---|
 | $T$ (nghìn đồng) | $15$ | $15$ | $27$ | $39$ | $63$ |
 
-Chuyến đi $3$ km hết $15+12\cdot2=39$ nghìn đồng. Giờ bạn nhìn bảng theo hai chiều và để ý hai điều:
+Chuyến đi $3$ km hết $15+12\cdot2=39$ nghìn đồng. Bây giờ, bạn thử đọc bảng từ hàng trên xuống hàng dưới, rồi đọc theo chiều ngược lại. Bạn có nhận ra hai điều sau không?
 
 - Mỗi quãng đường cho **đúng một** số tiền. Vậy $T$ là một hàm số của $d$.
 - Ngược lại, số tiền $15$ nghìn ứng với **hai** quãng đường khác nhau ($0{,}5$ km và $1$ km). Vậy biết số tiền chưa chắc biết được quãng đường: $d$ **không** là hàm số của $T$.
@@ -203,11 +203,11 @@ Ba chỗ dưới đây nhiều bạn hay vấp, kể cả khi đã hiểu bài. 
 - Đồ thị cho biết giá trị, không điểm, tập giá trị và khoảng đồng biến, nghịch biến.
 - Hàm số nhiều công thức: chọn dòng theo điều kiện, và kiểm tra nghiệm với điều kiện đó.
 
-Quay lại câu hỏi đầu bài: số tiền là hàm số của quãng đường, nhưng quãng đường thì không là hàm số của số tiền, vì $15$ nghìn có thể là chuyến $0{,}5$ km hay $1$ km. Khi gặp một quan hệ mới, bạn hãy tự hỏi đúng câu ấy: mỗi đầu vào có cho đúng một kết quả không?
+Với mỗi quãng đường, ta tính được đúng một số tiền. Chiều ngược lại thì sao? Cùng trả $15$ nghìn đồng, bạn có thể đã đi $0{,}5$ km hoặc $1$ km. Vì vậy, chỉ có tiền cước là hàm số của quãng đường. Khi xét một quan hệ mới, hãy hỏi xem mỗi đầu vào có cho đúng một kết quả hay không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi thay một số âm vào công thức, bạn đặt ngoặc ở đâu?
+**Gợi ý cho bài đầu.** Khi thay một số âm vào công thức, bạn sẽ đặt dấu ngoặc thế nào để giữ cả dấu âm của số đó?
 
 :::exercise
 Cho $f(x)=3x-2$. Tính $f(-1)$ và $f(4)$.

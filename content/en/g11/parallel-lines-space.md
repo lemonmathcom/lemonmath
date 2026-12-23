@@ -11,15 +11,15 @@ minutes: 25
 - Use parallel lines to find the line of intersection of two planes and to explain real situations.
 :::
 
-A roof has two flat slopes that meet along the ridge. The lower edges (eaves) of the two slopes are parallel to each other, and the ridge also runs parallel to them, so seen from the front of the house all these lines look to be going in the same direction.
+Picture the two flat slopes of a roof meeting along the ridge. The two lower edges of the roof are parallel. Look along one of those edges and notice how the ridge runs in the same direction.
 
-Why is the ridge always parallel to the two eaves, rather than slanting off in another direction? To answer, we need to know when two lines in space are parallel and what this tells us about the line of intersection of two planes.
+Why must the ridge run parallel to both lower edges? What can two parallel lines tell us about the intersection of the two planes that contain them, one in each plane?
 
 ## Positions of two lines
 
 ### Explore: the edges of a cuboid
 
-In a plane, two distinct lines either meet or are parallel. In space there is one more possibility. We look at the edges of the cuboid $ABCD.A'B'C'D'$.
+In a plane, two distinct lines either meet or are parallel. Look at the edges of the cuboid $ABCD.A'B'C'D'$. Can you find two edges whose lines do not lie in a common plane?
 
 :::diagram The cuboid $ABCD.A'B'C'D'$ (dashed lines are hidden edges)
 alt: A cuboid with the base ABCD at the bottom and the top face A'B'C'D' above, with the edges AD, DC and DD' drawn dashed because they are hidden
@@ -175,11 +175,11 @@ So the ridge is parallel to the two eaves.
 - If two planes contain two parallel lines, their line of intersection (if any) is parallel to those lines or coincides with one of them.
 - In a cuboid, each edge is parallel to $3$ edges, meets $4$ edges and is skew to $4$ edges.
 
-In space, two lines that never meet are not necessarily parallel, because they can also be skew. Keeping that in mind makes you read three-dimensional diagrams much more carefully.
+If two lines in space never meet, ask whether they lie in a common plane. If they do, they are parallel. If they do not, they are skew.
 
 ## Practice
 
-**A question to start with.** Which edges run in the same direction as the given edge?
+**A question to start with.** Look along the given edge. Which other edges of the solid run in the same direction?
 
 :::exercise
 In the cube $ABCD.A'B'C'D'$, how many other edges is the line $AA'$ parallel to, how many does it meet, and how many are skew to it?

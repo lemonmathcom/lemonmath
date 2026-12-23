@@ -11,9 +11,9 @@ minutes: 20
 - Apply these ideas to a real measuring problem.
 :::
 
-Suppose a triangular field $ABC$ has its corner $C$ right next to a pond, so nobody can stand there to place a protractor. The farmer can only measure the two angles at $A$ and $B$: $62^\circ$ and $81^\circ$. He wants to know the angle at $C$ so that he can drive in the stake correctly.
+Picture a triangular field $ABC$. Corner $C$ lies right beside a pond, so the farmer cannot get there with a protractor. He measures the angles at $A$ and $B$ and finds that they are $62^\circ$ and $81^\circ$ respectively. He needs the angle at $C$ to position a stake.
 
-Without measuring, can we work out the angle $C$? Yes, because the three angles of every triangle are tied together very tightly. This lesson finds that link, proves it, and then uses it to solve the farmer's problem.
+Can you help the farmer find angle $C$ using just the two measurements? Try fitting the three angles of a triangle together. We will prove what you observe and use it to solve the problem by the pond.
 
 ## The angle sum of a triangle
 
@@ -245,7 +245,7 @@ So $\angle ADC=110^\circ$.
 - **Doubting the theorem because you measured $181^\circ$.** **Incorrect** "I measured $181^\circ$, so the sum is not $180^\circ$". **Why?** a protractor has some error, while the theorem has been proved. **Correction** The exact sum is $180^\circ$.
 :::
 
-**Connections.** This lesson uses everything from the last three lessons: adjacent supplementary angles, the properties of parallel lines, Euclid's axiom and how to write a proof. From the angle sum you can find the missing angle of a triangle without measuring, and you will use it again and again in the lessons on triangles. Back to the farmer: the angle at $C$ is $37^\circ$.
+**Connections.** Draw a line through one vertex parallel to the opposite side. The angles formed there let you see all three angles of the triangle side by side, making a straight angle. The farmer can subtract the sum of the two measured angles from a straight angle to find that the angle at $C$ is $37^\circ$.
 
 ## Key terms
 
@@ -274,7 +274,7 @@ The three angles of any triangle always add up to the same total, whatever its s
 
 ## Practice
 
-**A question to start with.** How many degrees do the known angles add up to?
+**A question to start with.** How many degrees do the two known angles add up to? How many more would make a straight angle?
 
 :::exercise
 Find the third angle of triangle $ABC$:

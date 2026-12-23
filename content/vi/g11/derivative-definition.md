@@ -11,9 +11,9 @@ minutes: 25
 - Vận dụng đạo hàm vào bài toán chuyển động và tốc độ thay đổi.
 :::
 
-Giả sử một vật rơi tự do, sau $t$ giây đi được $s(t)=5t^2$ mét (số liệu giả định). Từ giây thứ $1$ đến giây thứ $2$, vật đi được $s(2)-s(1)=15$ mét, nên vận tốc trung bình là $15$ m/s. Nhưng đồng hồ tốc độ không đo trung bình, nó cho biết tốc độ **ngay tại một thời điểm**. Vận tốc tại đúng giây thứ $1$ là bao nhiêu?
+Giả sử một vật rơi tự do và sau $t$ giây đi được $s(t)=5t^2$ mét. Từ thời điểm $1$ giây đến thời điểm $2$ giây, vật rơi thêm $s(2)-s(1)=15$ mét. Vậy vận tốc trung bình theo chiều rơi trong khoảng đó là $15$ m/s. Nhưng nếu chỉ xét **ngay tại một thời điểm** thì sao? Khi vừa hết giây thứ $1$, vật đang rơi với vận tốc bao nhiêu?
 
-Ta không thể chia cho khoảng thời gian bằng $0$. Điều ta làm được là thu hẹp dần khoảng thời gian và xem vận tốc trung bình tiến về đâu. Ý tưởng đó chính là đạo hàm.
+Ta không thể chia cho khoảng thời gian bằng $0$. Hãy giữ nguyên thời điểm bắt đầu và thu hẹp dần khoảng thời gian quan sát. Vận tốc trung bình tiến tới giá trị nào? Đó là ý tưởng dẫn ta đến đạo hàm.
 
 ## Khám phá: thu hẹp khoảng thời gian
 
@@ -184,11 +184,11 @@ Vậy lúc $t=4$ giây, đồng hồ chỉ khoảng $21{,}6$ km/h. Vận tốc t
 - Có đạo hàm tại $x_0$ thì liên tục tại $x_0$; ngược lại không đúng.
 - Hàm có đạo hàm tại $x_0$ khi hai giới hạn một bên của tỉ số số gia tồn tại và bằng nhau.
 
-Đạo hàm là cách ta đo tốc độ thay đổi ngay tại một thời điểm, cũng là độ dốc của tiếp tuyến. Hình ảnh ấy sẽ theo bạn suốt phần còn lại của giải tích, nên đáng để bạn nghĩ chậm một chút.
+Đạo hàm tại một điểm cho biết tốc độ thay đổi tức thời của hàm số tại đó. Trên đồ thị, cũng chính giá trị ấy cho ta hệ số góc của tiếp tuyến tại điểm tương ứng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tử của tỉ số trong định nghĩa là hiệu của hai giá trị nào?
+**Gợi ý cho bài đầu.** Trước khi rút gọn tỉ số trong định nghĩa, hãy viết riêng hai giá trị của hàm số. Bạn lấy giá trị nào trừ giá trị nào để được tử số?
 
 :::exercise
 Tính đạo hàm bằng định nghĩa:

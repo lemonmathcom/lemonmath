@@ -11,11 +11,11 @@ minutes: 25
 - Vận dụng đạo hàm vào các bài toán chuyển động, tăng trưởng và lợi nhuận.
 :::
 
-Giả sử một vật chuyển động trên đường thẳng, sau $t$ giây ở cách gốc $s(t)=t^3-6t^2+9t$ mét (số liệu giả định). Ta có $s(1)=4$, $s(2)=2$, $s(3)=0$, $s(4)=4$. Vật đi tới rồi lùi lại rồi lại đi tới. Nếu tính vận tốc từng lúc bằng định nghĩa thì mỗi lần phải lập một giới hạn dài. Có cách nào tính nhanh vận tốc ở mọi thời điểm, và biết khi nào vật đứng yên tức thời?
+Một vật chuyển động trên đường thẳng. Sau $t$ giây, vị trí của vật so với gốc được cho bởi $s(t)=t^3-6t^2+9t$ mét. Hãy so sánh bốn giá trị $s(1)=4$, $s(2)=2$, $s(3)=0$, $s(4)=4$. Vật đi tới, lùi lại rồi lại đi tới. Làm sao tìm được vận tốc ở mọi thời điểm và biết lúc nào vật tạm dừng mà không phải lập lại giới hạn cho từng thời điểm?
 
 ## Khám phá: tìm quy luật
 
-Dùng định nghĩa, ta tính $(x^n)'$ cho vài giá trị $n$: rút gọn thương $\dfrac{x^n-x_0^n}{x-x_0}$ rồi cho $x\to x_0$.
+Hãy dùng định nghĩa để tìm $(x^n)'$ với một vài giá trị của $n$. Mỗi lần, bạn hãy rút gọn thương $\dfrac{x^n-x_0^n}{x-x_0}$ trước rồi mới cho $x\to x_0$.
 
 | Hàm số | $x^2$ | $x^3$ | $x^4$ |
 |---|---|---|---|
@@ -236,11 +236,11 @@ $$y'=\frac{1\cdot(x-1)-(x+2)\cdot1}{(x-1)^2}=\frac{x-1-x-2}{(x-1)^2}=\frac{-3}{(
 - Hàm hợp: $y'_x=f'(u)\,g'(x)$; $\left(u^n\right)'=nu^{n-1}u'$, $\left(e^u\right)'=u'e^u$, $(\ln u)'=\dfrac{u'}{u}$.
 - Tiếp tuyến: $y=f'(x_0)(x-x_0)+f(x_0)$; tiếp tuyến nằm ngang khi $f'(x_0)=0$.
 
-Các quy tắc đạo hàm giống như bộ dụng cụ: thuộc từng món và biết lúc nào dùng món nào. Khi gặp hàm phức tạp, bạn tách nó thành tổng, tích, thương hay hàm hợp trước rồi mới tính.
+Trước khi tính đạo hàm, hãy xác định phép toán ngoài cùng. Hàm số là tổng, tích, thương hay hàm hợp? Chọn quy tắc tương ứng rồi xét lần lượt các phần bên trong.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi lấy đạo hàm một lũy thừa, số mũ thay đổi thế nào?
+**Gợi ý cho bài đầu.** Khi lấy đạo hàm từng luỹ thừa, số mũ ban đầu xuất hiện ở đâu trong hệ số mới? Số mũ mới bằng bao nhiêu?
 
 :::exercise
 Tính đạo hàm:

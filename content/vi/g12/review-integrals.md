@@ -13,7 +13,7 @@ minutes: 40
 
 Trong đề thi, nguyên hàm và tích phân thường chiếm hai đến ba câu ở Phần I (bảng nguyên hàm, tính chất). Phần II có thể có một câu đúng/sai, và Phần III có thể có một câu về diện tích hoặc bài toán thực tế. Tổng cộng chủ đề này thường đáng khoảng $1$ đến $2$ điểm. Có một điều dễ chịu: máy tính cầm tay tính được tích phân xác định, nên đây là phần dễ kiểm tra lại nhất. Vậy cần nhớ gì để làm nhanh mà vẫn chắc?
 
-Bài này gom lại những gì hay gặp nhất. Nếu chỗ nào còn lơ mơ, bạn quay lại các bài [nguyên hàm](lesson:antiderivatives), [tích phân](lesson:definite-integrals) và [ứng dụng của tích phân](lesson:integral-applications) để xem kĩ hơn.
+Bạn hãy thử làm các ví dụ trước khi đọc lời giải. Nếu còn vướng, hãy chọn đúng phần mình cần xem lại trong ba bài [nguyên hàm](lesson:antiderivatives), [tích phân](lesson:definite-integrals) và [ứng dụng của tích phân](lesson:integral-applications).
 
 ## Nguyên hàm
 
@@ -92,7 +92,7 @@ Làm tròn đến hàng phần trăm, đáp số là $7{,}39$.
 - Thể tích khối tròn xoay khi quay hình phẳng giới hạn bởi $y=f(x)$, trục $Ox$, $x=a$, $x=b$ quanh trục $Ox$: $V=\pi\displaystyle\int_a^b f^2(x)\,dx$.
 :::
 
-Diện tích không bao giờ âm, nên nếu đồ thị hai hàm cắt nhau giữa chừng thì ta không thể tích phân một mạch được. Để bỏ dấu giá trị tuyệt đối, ta tìm các nghiệm của $f(x)-g(x)=0$ trong $[a; b]$ và chia đoạn tại các nghiệm đó. Trên mỗi đoạn con, một hàm nằm trên hàm kia, và ta lấy "hàm trên trừ hàm dưới".
+Bạn thử phác hai đồ thị và nhìn xem chúng có đổi vị trí trên dưới không. Để bỏ dấu giá trị tuyệt đối, hãy tìm các nghiệm của $f(x)-g(x)=0$ trong $[a; b]$ rồi chia đoạn tại các nghiệm đó. Trên mỗi đoạn con, lấy giá trị của hàm có đồ thị ở trên trừ đi giá trị của hàm có đồ thị ở dưới. Như vậy, các phần diện tích sẽ được cộng lại.
 
 :::graph Hình phẳng giữa $y=2x$ và $y=x^2$
 alt: Parabol y bằng x bình phương và đường thẳng y bằng 2x cắt nhau tại gốc toạ độ và tại điểm (2; 4); phần giữa hai đường từ x bằng 0 đến x bằng 2 được tô màu, đường thẳng nằm trên
@@ -169,7 +169,7 @@ Vậy ô tô đi thêm $40$ m.
 
 ## Bài tập
 
-**Gợi ý cho bài đầu.** Viết phân thức dưới dạng lũy thừa thì số mũ bằng bao nhiêu?
+**Gợi ý cho bài đầu.** Nếu đưa luỹ thừa ở mẫu lên tử, số mũ sẽ thay đổi thế nào? Bạn nhớ kiểm tra cả dấu đứng trước phân thức.
 
 :::exercise Trắc nghiệm
 $\displaystyle\int\left(4x^3-\frac{1}{x^2}\right)dx$ bằng

@@ -5,9 +5,9 @@ minutes: 90
 type: exam
 ---
 
-This paper has $22$ questions, to be done in $90$ minutes, in three parts. Part I has $12$ multiple-choice questions, $0.25$ points each. Part II has $4$ true/false questions, up to $1$ point each. Part III has $6$ short-answer questions, $0.5$ points each. This is the hardest paper of the series. In many statements of Part II and Part III you need to check the conditions and the rounding carefully, because that is where many students slip. Work on the printed sheet first and keep to the time, then enter your answers below to be marked out of $10$.
+You have $22$ questions to complete in $90$ minutes. Part I has $12$ multiple-choice questions worth $0.25$ points each. Part II has $4$ true-or-false questions worth up to $1$ point each. Part III has $6$ short-answer questions worth $0.5$ points each. This is the hardest paper in the series. In Parts II and III, leave time to check that each result meets the conditions in the question and that you have rounded as requested. Set a timer, work on the printed sheet and then enter your answers below for a mark out of $10$.
 
-Circle the questions you guessed. If possible, pick one lucky guess and one wrong answer after marking. Cover the solutions and work through both from the start.
+As you work, circle the numbers of the questions you had to guess. After marking, choose one correct guess and one incorrect answer if you have both. Cover the solutions and work through each question again from scratch.
 
 :::quiz exam
 ::mc VD

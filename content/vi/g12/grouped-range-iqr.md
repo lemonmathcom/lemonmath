@@ -11,14 +11,14 @@ minutes: 20
 - Hiểu vì sao các số đo này chỉ là giá trị xấp xỉ của số đo của mẫu số liệu gốc.
 :::
 
-Nhà trường khảo sát thời gian đi từ nhà đến trường của học sinh hai lớp 12A và 12B, mỗi lớp $40$ bạn. Kết quả được ghép nhóm như sau.
+Mỗi sáng, bạn mất bao lâu để đến trường? Nhà trường khảo sát hai lớp 12A và 12B, mỗi lớp $40$ bạn, rồi ghép nhóm thời gian đi học như sau.
 
 | Thời gian (phút) | $[0; 10)$ | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ |
 |---|---|---|---|---|---|
 | Lớp 12A | $4$ | $12$ | $12$ | $8$ | $4$ |
 | Lớp 12B | $2$ | $6$ | $24$ | $6$ | $2$ |
 
-Nhìn vào bảng, ở cả hai lớp thời gian đi học đều trải từ $0$ đến $50$ phút. Nhưng hai hàng số trông không giống nhau: lớp 12B dồn nhiều bạn vào giữa. Vậy lớp nào có thời gian đi học đồng đều hơn, và ta đo điều đó bằng con số nào?
+Ở cả hai lớp, các nhóm thời gian trải từ $0$ đến $50$ phút. Hãy so sánh hai hàng tần số. Lớp 12B có nhiều bạn tập trung ở các nhóm giữa hơn. Vậy thời gian đi học của lớp nào đồng đều hơn? Ta dùng số đo nào để thấy sự khác biệt ấy?
 
 Ở lớp 10, ta đã đo độ phân tán của số liệu gốc, khi biết từng giá trị. Ở đây ta chỉ có bảng ghép nhóm, không biết giá trị chính xác của từng bạn. Bài này tìm cách đo độ phân tán trong hoàn cảnh ấy, và cho biết con số tìm được đáng tin đến đâu.
 
@@ -174,11 +174,11 @@ Vậy từ bảng ghép nhóm ta được $R=50$ (thật là $42$) và $\Delta_Q
 - Đây là các giá trị xấp xỉ; $\Delta_Q$ ít bị ảnh hưởng bởi hai nhóm ở hai đầu hơn $R$.
 Quay lại câu hỏi đầu bài: hai lớp có cùng khoảng biến thiên, nhưng khoảng tứ phân vị mới cho biết lớp nào đồng đều hơn. Khi so sánh độ phân tán, bạn hãy nhìn cả hai số đo, và nhớ rằng với số liệu ghép nhóm chúng chỉ là xấp xỉ.
 
-Khoảng tứ phân vị cho biết phần giữa của dữ liệu trải rộng đến đâu, và ít bị ảnh hưởng bởi những giá trị bất thường. Đó là lí do nó thường đáng tin hơn khoảng biến thiên khi so sánh hai nhóm.
+Khoảng tứ phân vị đo độ phân tán của nửa giữa mẫu số liệu. Khi một vài giá trị ở hai đầu cách xa phần còn lại, chúng thường ảnh hưởng đến khoảng biến thiên nhiều hơn đến khoảng tứ phân vị.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai nhóm nào cho biết hai đầu của khoảng biến thiên?
+**Gợi ý cho bài đầu.** Hãy tìm nhóm đầu tiên và nhóm cuối cùng có tần số khác không. Bạn sẽ dùng đầu mút nào của mỗi nhóm?
 
 :::exercise
 Khối lượng (g) của $40$ quả táo được cho trong bảng. Tính $R$, $Q_1$, $Q_3$ và $\Delta_Q$.

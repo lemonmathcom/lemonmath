@@ -135,6 +135,7 @@ def builder(br, lang):
     check(orphans == 0, 'builder: no part heading alone at the foot of a page')
     f = download(page, '#tq-out [data-lp="pdf"][data-w="all"]'); check(npages(f) == n, 'builder: PDF %s has %d pages, %d KB' % (os.path.basename(f), npages(f), os.path.getsize(f) // 1024))
     enabled(page, '#tq-out'); f = download(page, '#tq-out [data-lp="pdf"][data-w="test"]'); check(npages(f) == n - nk, 'builder: "test only" PDF has %d pages' % npages(f))
+    enabled(page, '#tq-out'); f = download(page, '#tq-out [data-lp="pdf"][data-w="key"]'); check(npages(f) == nk, 'builder: "answers only" PDF has %d pages' % npages(f))
     enabled(page, '#tq-out')
     n, nk = make('g10', 30, 4, 6, 1, True)
     check(overfull(page, '#tq-out') == 0 and page.locator('#tq-out .lp-page[data-key] ol.tq-kx').count() == 40, 'builder with explanations: %d pages, all 40 explanations, none overfull' % n)

@@ -11,13 +11,13 @@ minutes: 25
 - Vận dụng vào bài toán chuyển động nhanh dần, chậm dần và tốc độ thay đổi của một đại lượng.
 :::
 
-Giả sử một vật chuyển động thẳng, sau $t$ giây ở cách gốc $s(t)=2t^3-9t^2+12t$ mét (số liệu giả định). Vận tốc là $v(t)=s'(t)=6t^2-18t+12$. Ta có bảng:
+Một vật chuyển động trên đường thẳng. Sau $t$ giây, vị trí của vật so với gốc là $s(t)=2t^3-9t^2+12t$ mét. Từ đó, ta tính được vận tốc $v(t)=s'(t)=6t^2-18t+12$. Hãy đọc các giá trị vận tốc trong bảng dưới đây.
 
 | $t$ (giây) | $0$ | $1$ | $1{,}5$ | $2$ | $3$ |
 |---|---|---|---|---|---|
 | $v(t)$ (m/s) | $12$ | $0$ | $-1{,}5$ | $0$ | $12$ |
 
-Vận tốc của vật giảm từ $12$ xuống $-1{,}5$ rồi tăng ngược lại lên $12$. Bản thân vận tốc cũng thay đổi, và bạn cần một đại lượng đo **tốc độ thay đổi của vận tốc** để biết thời điểm nào vận tốc đạt giá trị nhỏ nhất. Đại lượng đó chính là đạo hàm của đạo hàm.
+Đọc từ trái sang phải, bạn thấy vận tốc giảm từ $12$ xuống $-1{,}5$ rồi tăng trở lại đến $12$. Làm sao xác định chính xác lúc vận tốc nhỏ nhất? Ta cần xét **tốc độ thay đổi của vận tốc**, tức là lấy đạo hàm của hàm vận tốc.
 
 ## Khám phá: đạo hàm của đạo hàm
 
@@ -190,11 +190,11 @@ Vậy sau giây thứ $4$, hành khách bắt đầu chúi về trước. Lúc �
 - $f''>0$ trên một khoảng thì $f'$ tăng trên khoảng đó; $f''<0$ thì $f'$ giảm.
 - Các quy tắc đạo hàm dùng được lần thứ hai; tránh nhầm $y''$ với $(y')^2$.
 
-Đạo hàm cấp hai cho biết tốc độ thay đổi của chính tốc độ, như gia tốc trong một chuyển động. So dấu vận tốc và gia tốc, bạn biết ngay vật đang nhanh dần hay chậm dần.
+Lấy đạo hàm của vị trí theo thời gian, ta được vận tốc. Lấy đạo hàm của vận tốc, ta được gia tốc. Trong chuyển động thẳng, khi vận tốc và gia tốc cùng dấu thì vật nhanh dần, khi chúng trái dấu thì vật chậm dần.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Sau lần lấy đạo hàm đầu tiên, còn những số hạng nào?
+**Gợi ý cho bài đầu.** Hãy viết đạo hàm cấp một ra trước. Những số hạng nào còn chứa biến? Số hạng nào sẽ mất đi khi bạn lấy đạo hàm lần nữa?
 
 :::exercise
 Tính đạo hàm cấp hai:

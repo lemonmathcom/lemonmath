@@ -11,9 +11,9 @@ minutes: 20
 - Nhận biết lăng trụ đứng, lăng trụ đều, hình hộp chữ nhật, hình chóp đều và tính góc giữa các mặt của chúng.
 :::
 
-Màn hình laptop quay quanh bản lề, là một đường thẳng $d$ nằm trên đế. Lấy $H$ trên bản lề, điểm $A$ trên đế và điểm $B$ trên màn hình sao cho $HA$ và $HB$ đều vuông góc với bản lề và dài $20$ cm.
+Khi bạn mở laptop, màn hình quay quanh bản lề. Coi bản lề là đường thẳng $d$ nằm trên mặt đế. Chọn điểm $H$ trên bản lề, điểm $A$ trên đế và điểm $B$ trên màn hình sao cho $HA$ và $HB$ cùng vuông góc với bản lề và đều dài $20$ cm.
 
-Khi nào màn hình dựng thẳng đứng so với đế? Nếu đo được $AB=20\sqrt2$ cm thì ta có kết luận được không? Thước đo góc khó đặt vào chỗ bản lề, còn đo một đoạn thẳng thì dễ hơn nhiều.
+Đặt thước đo góc sát bản lề khá khó. Nếu dùng thước thẳng và đo được $AB=20\sqrt2$ cm, bạn có thể kết luận màn hình vuông góc với mặt đế không?
 
 Muốn trả lời, ta cần một cách đo "độ mở" giữa hai mặt phẳng, giống như đo xem một quyển sách đang mở rộng đến đâu.
 
@@ -288,11 +288,11 @@ Lỗi đầu tiên và lỗi cuối cùng là hai chỗ nhiều bạn hay nhầm
 - Nếu $(\alpha)\perp(\beta)$ và $a\subset(\alpha)$, $a\perp d$ thì $a\perp(\beta)$. Hai mặt phẳng cắt nhau cùng vuông góc với mặt phẳng thứ ba thì giao tuyến vuông góc với mặt phẳng đó.
 - Lăng trụ đứng: các mặt bên vuông góc với đáy. Hình chóp đều: chân đường cao là tâm đáy; góc giữa mặt bên và đáy là $\widehat{SMO}$ với $M$ là trung điểm cạnh đáy.
 
-Quay lại chiếc laptop: hai đoạn thẳng ta đo đều vuông góc với bản lề, nên góc giữa chúng chính là độ mở của màn hình, và định lí Pythagore đảo cho biết khi nào góc ấy vuông. Nếu chỉ nhớ một điều, bạn hãy nhớ: muốn đo góc giữa hai mặt phẳng, hãy lấy hai đường thẳng cùng vuông góc với giao tuyến tại một điểm.
+Hai đoạn thẳng trên đế và màn hình cùng vuông góc với bản lề tại một điểm. Dùng định lí Pythagore đảo, ta kiểm tra được góc giữa chúng có vuông hay không. Với hai mặt phẳng cắt nhau, hãy chọn một điểm trên giao tuyến rồi kẻ trong mỗi mặt phẳng một đường thẳng vuông góc với giao tuyến tại điểm ấy. Góc giữa hai đường thẳng là góc giữa hai mặt phẳng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai mặt phẳng có chung đường thẳng nào?
+**Gợi ý cho bài đầu.** Trước tiên, hãy tìm hai điểm cùng thuộc cả hai mặt phẳng. Đường thẳng qua hai điểm ấy có vai trò gì?
 
 :::exercise
 Hai mặt phẳng $(\alpha)$ và $(\beta)$ cắt nhau theo đường thẳng $d$. Một góc nhị diện tạo bởi chúng có góc phẳng $135^\circ$. Tính góc giữa $(\alpha)$ và $(\beta)$.

@@ -1,5 +1,5 @@
 /* Lemonmath · Góc ôn thi (tools/exam-corner.js, assets/exam-corner.js), 22/12/2026. Simple cards, one idea each. */
-.ec-count, .ec-today, .ec-tinh, .ec-calc { margin: 14px 0 18px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 6px 18px rgba(0, 0, 0, .05); }
+.ec-count, .ec-today, .ec-tinh, .ec-calc, .ec-daily, .ec-ready { margin: 14px 0 18px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 6px 18px rgba(0, 0, 0, .05); }
 .ec-count { background: var(--lvl-soft); }
 .ec-days { margin: 0; font-family: var(--head); font-size: clamp(28px, 7vw, 40px); font-weight: 700; line-height: 1.15; color: var(--lvl-ink); }
 .ec-when { margin: .3em 0 0; }
@@ -10,7 +10,7 @@
 .ec-set input { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
 .ec-link { font: inherit; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; cursor: pointer; }
 .ec-small { font-size: .9em; color: var(--muted); margin: .6em 0 0; }
-.ec-today h2, .ec-tinh h2, .ec-calc h2 { margin-top: 0; }
+.ec-today h2, .ec-tinh h2, .ec-calc h2, .ec-daily h2, .ec-ready h2 { margin-top: 0; }
 .ec-today ol { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; }
 .ec-today li a { font-weight: 700; }
 .ec-today li small { display: block; color: var(--muted); }
@@ -31,6 +31,21 @@
 .ec-last { margin: 18px 0; font-weight: 700; }
 .ec-chapter-link { margin: 6px 0 14px; font-weight: 700; }
 .ec-print h2 { margin-top: 1.1em; }
+.ec-daily-go { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.ec-daily-go span { font-weight: 600; color: var(--lvl-ink); }
+.ec-sprint { font-weight: 700; margin: .6em 0 0; }
+.ec-week { list-style: none; display: flex; gap: 6px; padding: 0; margin: 10px 0 0; }
+.ec-week li { width: 2.4em; height: 2.4em; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); font-size: .85em; color: var(--muted); }
+.ec-week li.is-done { background: var(--lvl-ink); border-color: var(--lvl-ink); color: #fff; font-weight: 700; }
+.ec-topic-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.ec-topic-list li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.ec-topic-list .ec-n { display: inline-block; min-width: 3.6em; margin-right: 6px; padding: 2px 8px; border-radius: 999px; background: var(--lvl-soft); color: var(--lvl-ink); font-weight: 700; text-align: center; }
+.ec-topic-list small { display: block; color: var(--muted); margin-top: 2px; }
+.ec-hn, .ec-check, .ec-plan { padding-left: 1.2em; display: grid; gap: 6px; }
+.ec-logic { padding-left: 1.4em; display: grid; gap: 10px; }
+.ec-logic p { margin: 0 0 .3em; }
+.ec-logic summary { cursor: pointer; color: var(--link); font-weight: 600; }
+.ec-bridge ul { padding-left: 1.2em; display: grid; gap: 6px; }
 @media print {
   .ec-print h2 { break-after: avoid; margin-top: .7em; }
   .ec-print li { break-inside: avoid; }

@@ -11,7 +11,7 @@ minutes: 26
 - Find the orthogonal projection of a point on a plane and on a line.
 :::
 
-A drone takes off from the point $M_0(1, 2, 0)$ in a school yard (unit: metre). It flies in a straight line, moving by the vector $\vec{u}=(2, 1, 2)$ every second. High above, a checkpoint ring is placed at $N(9, 6, 8)$. Does the drone fly through the ring, and if so, after how many seconds? We do not need a test flight. Once we write the flight path as an equation, we can answer both questions on paper.
+A drone takes off from $M_0(1, 2, 0)$ in a school yard, with coordinates measured in metres. It flies in a straight line with displacement $\vec{u}=(2, 1, 2)$ each second. A checkpoint ring is positioned at $N(9, 6, 8)$. Do you think the drone will fly through it? If so, how many seconds after take-off? You can test your prediction by writing an equation for the flight path.
 
 In the plane you already know that a point and a direction are enough to draw a line. Space works the same way: a line is fixed by **one point** and **one direction**. The only difference is that every point now has three coordinates instead of two.
 
@@ -19,7 +19,7 @@ In the plane you already know that a point and a direction are enough to draw a 
 
 ### Exploring: the drone's positions
 
-After $t$ seconds the drone is at the point $M$ with $\overrightarrow{M_0M}=t\vec{u}$. In other words, it has moved that many times its one-second step away from its take-off point. We record a few positions to see the pattern:
+After $t$ seconds the drone reaches $M$, so $\overrightarrow{M_0M}=t\vec{u}$. Look down each column of the table. How much does each coordinate change every second?
 
 | $t$ (seconds) | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -214,11 +214,11 @@ Many people slip on these at first, so do not worry if you do too. Substituting 
 - Projection on $(P)$: where $(P)$ meets the line through $M$ with direction $\vec{n}$. Projection on $d$: $H\in d$ with $\overrightarrow{MH}\cdot\vec{u}=0$.
 Back to the drone: one point and one direction vector were enough to write its whole flight path, and what remained was solving an equation in the parameter. Keep that in mind and you have the heart of the lesson.
 
-A line in space is fixed by one point and one direction. Hold on to that pair and you can write the equation of a line in almost any situation.
+A point on the line and a direction vector let you write its parametric equations. To test whether another point lies on the line, check whether the same parameter value satisfies all three coordinate equations.
 
 ## Practice
 
-**A question to start with.** Which point do you want at parameter zero?
+**A question to start with.** Set the parameter to zero in your equations. Do you get back the coordinates of the point you chose as your starting point?
 
 :::exercise
 Write parametric equations of the line through $A(2, -1, 3)$ with direction vector $\vec{u}=(1, 4, -2)$. Find the point for $t=-1$ and check whether $B(4, 7, -1)$ lies on the line.

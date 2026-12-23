@@ -13,7 +13,7 @@ minutes: 40
 
 Mở đề thi tốt nghiệp ra, bạn sẽ không thấy lượng giác, mũ, lôgarit hay cấp số đứng thành một câu dài. Các chủ đề lớp 11 này nằm rải rác khắp đề. Ở Phần I, thường có hai đến bốn câu hỏi ngắn: một công thức lượng giác, một phương trình lôgarit, một số hạng của cấp số, một giới hạn. Ở Phần II hoặc Phần III, đề hay có một mô hình thực tế dùng hàm số mũ hoặc hàm số lượng giác. Cộng lại, chúng thường đáng khoảng $1$ đến $1{,}5$ điểm, và đó là những điểm bạn lấy trọn được nếu công thức đã nằm sẵn trong đầu.
 
-Vì vậy ta ôn theo cách gọn nhất: nhắc công thức của từng mảng bằng vài dòng, rồi làm ngay những ví dụ giống hệt câu trong đề. Đừng lo nếu có công thức đã quên. Dùng đến đâu, nó sẽ hiện lại đến đó.
+Mỗi phần ôn tập bắt đầu bằng một vài công thức rồi đến ví dụ theo dạng câu hỏi trong đề thi. Nếu bạn chưa nhớ một công thức, hãy xem nó được dùng ở bước nào trong ví dụ rồi thử tự làm lại bước đó.
 
 ## Hàm số và phương trình lượng giác
 
@@ -200,9 +200,9 @@ Chọn **C**. Phương án B lấy nhầm tỉ số $\dfrac{1}{-3}$ của các h
 
 ## Bài tập
 
-Bây giờ đến phần của bạn. Các bài xếp từ dễ đến khó, và mỗi bài ghi rõ dạng câu hỏi trong đề thi để bạn quen với cách đề hỏi. Cứ làm từng bài một. Nếu chưa ra, hãy xem lại công thức rồi thử thêm lần nữa.
+Các bài tập được xếp từ dễ đến khó và có ghi dạng câu hỏi trong đề thi. Bạn hãy làm từng bài một. Nếu chưa tìm ra cách giải, hãy xem lại công thức liên quan rồi thử thêm lần nữa trước khi mở lời giải.
 
-**Gợi ý cho bài đầu.** Công thức góc đôi nào chỉ cần biết sin?
+**Gợi ý cho bài đầu.** Hãy nhìn lại các công thức góc đôi. Công thức nào cho phép bạn tính kết quả khi chỉ biết sin của góc ban đầu?
 
 :::exercise Trắc nghiệm
 Cho $\sin x=\dfrac13$. Giá trị của $\cos2x$ là

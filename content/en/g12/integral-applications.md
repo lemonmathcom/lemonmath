@@ -11,9 +11,9 @@ minutes: 22
 - Find the volume of the solid of revolution formed by rotating a region about the $x$-axis.
 :::
 
-We walk under arches and past curved roofs every day without asking how much surface they cover. The front of a school gate is shaped like a parabola: $4$ m wide at the base and $4$ m high at the top. The whole front of the gate must be painted. What area, in square metres, needs paint? With a curved edge, we have no familiar formula to reach for.
+Imagine painting the entire front of a school gate with a parabolic arch. The gate is $4$ m wide at the base and $4$ m high at its peak. With a curved upper edge, how can you work out how many square metres need painting?
 
-Let us estimate first. The rectangle around the gate has area $4\cdot4=16$ m², and the triangle inside the gate has area $\dfrac12\cdot4\cdot4=8$ m². So the answer lies between $8$ and $16$. But "somewhere between" is a wide range, and an integral gives the exact number.
+Draw a rectangle that fits snugly around the gate. Its area is $4\cdot4=16$ m². Join the peak to both ends of the base to form a triangle inside the arch. Its area is $\dfrac12\cdot4\cdot4=8$ m². The area to paint lies between $8$ and $16$ square metres. An integral will give us the exact value.
 
 ## Area of a plane region
 
@@ -189,11 +189,11 @@ All four slips can be avoided by sketching the graphs before you calculate.
 - Solid of revolution about the $x$-axis: $V=\pi\displaystyle\int_a^bf^2(x)\,dx$ (remember the square and the $\pi$).
 Back to the gate at the start: one integral replaces a rough estimate between two numbers with the exact answer. The idea to keep is to cut into thin slices and add them up. Now try the practice exercises.
 
-Integration turns area and volume problems into tidy calculations, as long as you set the limits and the function correctly. A quick sketch of the region usually saves you from sign mistakes.
+To find an area or volume, sketch the shape and imagine cutting it into thin slices. Which dimensions change from slice to slice? Where do the slices begin and end? Use the sketch to choose the integrand, set the limits and check the sign.
 
 ## Practice
 
-**A question to start with.** Which side of the horizontal axis contains the curve?
+**A question to start with.** On the interval in the question, which side of the horizontal axis does the graph lie on? How does that help you remove the absolute value bars?
 
 :::exercise
 Find the area of the region bounded by the graph of $y=x^2+1$, the $x$-axis and the lines $x=0$, $x=3$.

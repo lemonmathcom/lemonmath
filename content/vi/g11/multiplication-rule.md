@@ -11,9 +11,9 @@ minutes: 16
 - Phân biệt hai biến cố độc lập với hai biến cố xung khắc.
 :::
 
-Trong một trò chơi ở ngày hội trường, bạn gieo một con xúc xắc cân đối và tung một đồng xu cân đối. Bạn nhận quà nếu xúc xắc xuất hiện số chẵn **và** đồng xu xuất hiện mặt ngửa. Xác suất nhận quà là bao nhiêu: ta cộng hay nhân hai xác suất?
+Ở ngày hội trường, bạn gieo một con xúc xắc cân đối và tung một đồng xu cân đối. Bạn nhận quà nếu xúc xắc ra số chẵn **và** đồng xu rơi ngửa. Muốn tính xác suất nhận quà, bạn sẽ cộng hay nhân hai xác suất?
 
-Bạn để ý: xúc xắc ra số mấy cũng không làm đồng xu lật khác đi. Kết quả của dụng cụ này không ảnh hưởng đến dụng cụ kia. Đó chính là dấu hiệu của hai biến cố độc lập, và khi ấy câu trả lời là phép nhân, như ta sắp thấy.
+Giả sử bạn đã thấy số chấm trên xúc xắc. Thông tin đó có làm thay đổi khả năng đồng xu rơi ngửa không? Trong trò chơi này, xác suất ấy vẫn như cũ. Hai biến cố độc lập với nhau.
 
 ## Nhận biết hai biến cố độc lập
 
@@ -177,11 +177,11 @@ Hai lỗi đầu là chỗ nhiều bạn hay vấp nhất. Trước khi nhân, b
 - “Ít nhất một” thường tính bằng $1-P(\overline A\cap\overline B)$; “đúng một” là hợp của $A\cap\overline B$ và $\overline A\cap B$.
 - Độc lập không có nghĩa là xung khắc. Hai biến cố có xác suất dương và xung khắc thì không độc lập.
 
-Quay lại trò chơi ở ngày hội: xúc xắc và đồng xu không ảnh hưởng đến nhau, nên ta nhân hai xác suất chứ không cộng. Nếu chỉ nhớ một điều, bạn hãy nhớ: chỉ nhân khi hai biến cố độc lập.
+Để nhận quà, cả hai biến cố phải cùng xảy ra. Vì chúng độc lập, xác suất nhận quà bằng tích hai xác suất. Trước khi dùng công thức này, hãy kiểm tra xem hai biến cố có độc lập không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Kết quả của đồng xu có ảnh hưởng tới số chấm trên xúc xắc không?
+**Gợi ý cho bài đầu.** Nếu biết đồng xu vừa rơi ngửa, bạn có thay đổi dự đoán về số chấm trên xúc xắc không?
 
 :::exercise
 Gieo một con xúc xắc cân đối và tung một đồng xu cân đối. Tính xác suất để số chấm là bội của $3$ và đồng xu xuất hiện mặt sấp.

@@ -13,7 +13,7 @@ minutes: 25
 
 Một giá sách có ba tấm ván nằm ngang song song với nhau: ván trên cùng $(P)$, ván giữa $(Q)$ và ván dưới cùng $(R)$. Hai thanh gỗ thẳng được dựng nghiêng, mỗi thanh cắt cả ba tấm ván. Ván giữa chia thanh thứ nhất thành hai đoạn dài $36$ cm (phía trên) và $24$ cm (phía dưới).
 
-Thanh gỗ thứ hai được dựng nghiêng theo một hướng khác. Nếu đoạn phía trên của nó dài $45$ cm thì đoạn phía dưới dài bao nhiêu? Kết quả này không phụ thuộc vào cách bạn dựng thanh gỗ và cung cấp một định lí đẹp trong hình học không gian.
+Bây giờ, bạn hãy nhìn thanh gỗ thứ hai. Thanh này nghiêng theo một hướng khác và có đoạn phía trên dài $45$ cm. Đoạn phía dưới dài bao nhiêu? Hãy thử dự đoán xem khi đổi độ nghiêng của thanh, tỉ số giữa độ dài đoạn trên và độ dài đoạn dưới có thay đổi không.
 
 ## Hai mặt phẳng song song
 
@@ -21,7 +21,7 @@ Thanh gỗ thứ hai được dựng nghiêng theo một hướng khác. Nếu �
 Hai mặt phẳng $(P)$ và $(Q)$ gọi là **song song** (viết $(P)\parallel(Q)$) nếu chúng không có điểm chung.
 :::
 
-Hai mặt phẳng phân biệt hoặc cắt nhau theo một đường thẳng (tính chất 5 ở bài đầu chương) hoặc song song. Làm sao biết hai mặt phẳng song song mà không phải kiểm tra từng điểm? Ta dùng đường thẳng song song với mặt phẳng ở bài trước.
+Theo tính chất 5 ở bài đầu chương, hai mặt phẳng phân biệt hoặc cắt nhau theo một đường thẳng hoặc song song với nhau. Nếu chỉ nhìn vào một vài đường thẳng trong mặt phẳng thứ nhất, ta có thể loại trừ khả năng hai mặt phẳng cắt nhau không?
 
 :::theorem Điều kiện để hai mặt phẳng song song
 Nếu mặt phẳng $(P)$ chứa hai đường thẳng $a$, $b$ cắt nhau và cả hai đường thẳng đó cùng song song với mặt phẳng $(Q)$ thì $(P)\parallel(Q)$.
@@ -150,11 +150,11 @@ Vậy lăng trụ ngũ giác có $10$ đỉnh, $15$ cạnh, $7$ mặt; hình h�
 - Thalès trong không gian: ba mặt phẳng song song chắn trên hai cát tuyến những đoạn tỉ lệ: $\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}$.
 - Lăng trụ đáy $n$-giác có $2n$ đỉnh, $3n$ cạnh, $n+2$ mặt; hình hộp có $8$ đỉnh, $12$ cạnh, $6$ mặt.
 
-Hai mặt phẳng song song khi một mặt chứa hai đường thẳng cắt nhau cùng song song với mặt kia. Điều kiện này cũng giúp bạn dựng thiết diện song song một cách có hệ thống.
+Để chứng minh hai mặt phẳng song song, bạn hãy tìm trong mặt phẳng thứ nhất hai đường thẳng cắt nhau rồi chứng minh từng đường song song với mặt phẳng thứ hai. Khi dựng thiết diện song song, bạn cũng có thể dựa vào hai phương của các đường thẳng ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Có thể chọn hai đường cắt nhau nào trên mặt thứ nhất?
+**Gợi ý cho bài đầu.** Trên mặt thứ nhất, bạn thử chọn hai cạnh chung một đỉnh. Trên mặt đối diện, cạnh nào song song với từng cạnh bạn vừa chọn?
 
 :::exercise
 Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh $(ABB'A')\parallel(CDD'C')$.

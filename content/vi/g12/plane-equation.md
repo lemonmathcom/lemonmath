@@ -13,7 +13,7 @@ minutes: 26
 
 Hình dung một tấm bạt che nắng hình tam giác được căng giữa ba điểm: hai cọc trên mặt đất và một móc trên cột ở góc sân. Đặt chân cột ở gốc toạ độ, đơn vị mét: ba góc tấm bạt là $A(3; 0; 0)$, $B(0; 6; 0)$ và $C(0; 0; 3)$. Một chiếc drone quay phim đang đứng yên tại $M(3; 6; 3)$. Drone cách mặt phẳng tấm bạt bao xa?
 
-Muốn đo khoảng cách ấy, trước hết ta phải mô tả được tấm bạt bằng toán học: cần một phương trình mà mọi điểm của mặt phẳng $(ABC)$ đều thoả mãn. Có phương trình đó rồi, một công thức khoảng cách chỉ gồm vài phép tính sẽ cho ta đáp số.
+Bạn đã biết toạ độ ba góc tấm bạt. Làm thế nào để từ ba điểm ấy viết được một phương trình mà mọi điểm trên mặt phẳng $(ABC)$ đều thoả mãn? Khi có phương trình này, ta có thể dùng công thức khoảng cách từ một điểm đến một mặt phẳng để trả lời câu hỏi về chiếc drone.
 
 :::diagram Tấm bạt che nắng $ABC$
 alt: Hệ trục Oxyz; tấm bạt hình tam giác ABC có A trên trục Ox, B trên trục Oy, C trên trục Oz
@@ -267,11 +267,11 @@ Mục đầu tiên là chỗ nhiều bạn hay nhầm nhất, nên đừng lo n�
 - $d(M_0, (P))=\dfrac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}$.
 Quay lại tấm bạt và chiếc drone: một vectơ pháp tuyến cùng một điểm cho ta phương trình của tấm bạt, rồi công thức khoảng cách cho ta đáp số. Nếu chỉ nhớ một điều, bạn hãy nhớ rằng mọi bài trong phần này đều xoay quanh vectơ pháp tuyến.
 
-Một mặt phẳng được xác định bởi một điểm và một vectơ pháp tuyến vuông góc với nó. Khi đề chưa cho sẵn pháp tuyến, tích có hướng của hai vectơ chỉ phương sẽ giúp bạn tìm ra nó.
+Để viết phương trình mặt phẳng, bạn cần một điểm thuộc mặt phẳng và một vectơ pháp tuyến. Nếu chưa biết pháp tuyến, hãy chọn hai vectơ chỉ phương không cùng phương của mặt phẳng. Tích có hướng của chúng chính là một vectơ pháp tuyến.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Vectơ nào cho biết hướng vuông góc với mặt phẳng?
+**Gợi ý cho bài đầu.** Hãy xem lại các dữ kiện đã cho. Vectơ nào chỉ hướng vuông góc với mặt phẳng cần tìm?
 
 :::exercise
 Viết phương trình mặt phẳng đi qua $M(2; 1; -1)$ và có vectơ pháp tuyến $\vec{n}=(1; -3; 2)$.

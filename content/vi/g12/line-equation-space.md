@@ -11,7 +11,7 @@ minutes: 26
 - Tìm hình chiếu vuông góc của một điểm trên mặt phẳng và trên đường thẳng.
 :::
 
-Một chiếc drone cất cánh từ điểm $M_0(1; 2; 0)$ trên sân trường (đơn vị: mét). Nó bay thẳng, và mỗi giây lại dịch chuyển theo vectơ $\vec{u}=(2; 1; 2)$. Trên cao có một vòng kiểm tra đặt tại $N(9; 6; 8)$. Bạn thử đoán xem: drone có bay xuyên qua vòng không, và nếu có thì sau bao nhiêu giây? Ta không cần thả drone bay thử. Chỉ cần viết đường bay của nó thành phương trình là trả lời được.
+Một chiếc drone cất cánh từ $M_0(1; 2; 0)$ trên sân trường, với toạ độ tính bằng mét. Drone bay thẳng và mỗi giây dịch chuyển theo vectơ $\vec{u}=(2; 1; 2)$. Trên cao có một vòng kiểm tra đặt tại $N(9; 6; 8)$. Bạn thử dự đoán xem drone có bay qua vòng không. Nếu có, mất bao nhiêu giây kể từ lúc cất cánh? Ta có thể kiểm tra dự đoán bằng cách viết phương trình đường bay.
 
 Ở mặt phẳng, bạn đã biết một điểm và một hướng là đủ để vẽ một đường thẳng. Trong không gian cũng vậy: đường thẳng được xác định bởi **một điểm** và **một hướng**. Chỉ khác là bây giờ mỗi điểm có ba toạ độ thay vì hai.
 
@@ -19,7 +19,7 @@ Một chiếc drone cất cánh từ điểm $M_0(1; 2; 0)$ trên sân trường
 
 ### Khám phá: vị trí của drone
 
-Sau $t$ giây, drone ở điểm $M$ với $\overrightarrow{M_0M}=t\vec{u}$. Nói cách khác, nó đã dịch chuyển bấy nhiêu lần bước bay mỗi giây kể từ chỗ cất cánh. Ta ghi vài vị trí để xem quy luật:
+Sau $t$ giây, drone đến điểm $M$ và ta có $\overrightarrow{M_0M}=t\vec{u}$. Hãy theo dõi từng cột trong bảng dưới đây. Sau mỗi giây, mỗi toạ độ của drone thay đổi bao nhiêu?
 
 | $t$ (giây) | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -214,11 +214,11 @@ Mấy chỗ này nhiều bạn hay nhầm ở lần đầu, nên đừng lo nế
 - Hình chiếu trên $(P)$: giao của $(P)$ với đường thẳng qua $M$ có vectơ chỉ phương $\vec{n}$. Hình chiếu trên $d$: $H\in d$, $\overrightarrow{MH}\cdot\vec{u}=0$.
 Quay lại câu hỏi về chiếc drone: một điểm và một vectơ chỉ phương đủ để viết cả đường bay, và việc còn lại chỉ là giải phương trình theo tham số. Bạn nhớ điều đó là đã nắm được ý chính của cả bài.
 
-Một đường thẳng trong không gian được xác định bởi một điểm và một hướng đi. Nắm chắc cặp thông tin ấy, bạn viết được phương trình đường thẳng trong hầu hết mọi tình huống.
+Bạn có thể viết phương trình tham số của đường thẳng khi biết một điểm trên đường thẳng và một vectơ chỉ phương. Để kiểm tra một điểm khác có thuộc đường thẳng hay không, hãy xem có cùng một giá trị tham số thoả mãn cả ba phương trình toạ độ không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi tham số bằng không, bạn muốn thu lại điểm nào?
+**Gợi ý cho bài đầu.** Hãy cho tham số bằng không trong phương trình bạn vừa viết. Bạn có thu lại toạ độ của điểm đã chọn làm điểm xuất phát không?
 
 :::exercise
 Viết phương trình tham số của đường thẳng đi qua $A(2; -1; 3)$ và có vectơ chỉ phương $\vec{u}=(1; 4; -2)$. Tìm điểm ứng với $t=-1$ và kiểm tra xem $B(4; 7; -1)$ có thuộc đường thẳng không.

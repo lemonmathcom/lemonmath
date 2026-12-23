@@ -11,15 +11,15 @@ minutes: 22
 - Decide where a point or a plane lies relative to a sphere; write the equation of a tangent plane.
 :::
 
-You are sitting in a hall where a Wi-Fi router is placed at $I(2, 3, 1)$ (unit: metre). The signal is strong enough within $10$ m of the router. Does your phone at $M(8, 10, 3)$ get the signal? What about a speaker hanging from the ceiling at $N(2, 3, 12)$?
+Imagine sitting in a hall with a Wi-Fi router at $I(2, 3, 1)$, with coordinates in metres. Suppose the signal is strong enough within $10$ m of the router. Is your phone at $M(8, 10, 3)$ within range? What about the speaker hanging from the ceiling at $N(2, 3, 12)$?
 
-To answer, think of all the points exactly $10$ m from $I$. That set is a **sphere**. Once we can write a sphere as an equation, every "inside or outside" question becomes a calculation. The same idea works for the radar example at the end of the lesson.
+To picture the boundary of the coverage region, imagine all the points exactly $10$ m from $I$. Together they form a **sphere**. Once you have its equation, you can use the coordinates of each device to check its position. You will use the same idea to study radar coverage at the end of the lesson.
 
 ## The equation of a sphere
 
 ### Exploring: distances from the router
 
-We work out how far the phone and the speaker are from the router:
+Which device do you think is closer to the router? Check your prediction by finding the distance from the router to each device.
 $$IM=\sqrt{6^2+7^2+2^2}=\sqrt{89}\approx9.43<10,\qquad IN=\sqrt{0^2+0^2+11^2}=11>10.$$
 The phone is closer than the limit of the signal, so it gets the signal. The speaker is further away, so it is outside the coverage area. Now ask: when does a point $P(x, y, z)$ lie **exactly** on the edge of the coverage area? That happens when $IP=10$, that is
 $$(x-2)^2+(y-3)^2+(z-1)^2=100.$$
@@ -197,11 +197,11 @@ So the aeroplane flies about $69.3$ km inside the radar zone.
 - A plane: $h=d(I, (P))$; $h>R$ means no common point, $h=R$ means tangent, $h<R$ means a circle of radius $\sqrt{R^2-h^2}$.
 - The tangent plane at $M$: through $M$ with normal vector $\overrightarrow{IM}$.
 
-Back to the router: the phone is inside the coverage sphere and the speaker is outside, and we found that out just by comparing a distance from the centre with the radius. That one comparison is what to remember. Every "inside or outside" question comes down to it.
+In our model, the phone is within range and the speaker is outside it. To locate a point relative to a sphere, compare its distance from the centre with the radius. If the two lengths are equal, the point lies on the sphere.
 
 ## Practice
 
-**A question to start with.** What does the sum of squares become at the centre?
+**A question to start with.** Substitute the coordinates of the centre into each squared term on the left. What do those squares add up to?
 
 :::exercise
 Write the equation of the sphere with centre $I(-1, 2, 0)$ and radius $3$. Is the point $A(1, 3, 2)$ inside, on or outside the sphere?

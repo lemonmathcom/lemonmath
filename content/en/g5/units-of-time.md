@@ -11,9 +11,9 @@ minutes: 20
 - Solve word problems about time.
 :::
 
-You watch a film that lasts $1$ hour $45$ minutes. It starts at $19{:}30$. At what time does it finish?
+You are going to see a film that lasts $1$ hour $45$ minutes. The screening starts at $19{:}30$. What time should you tell your family the film will finish?
 
-You cannot add as you do with decimals, because it takes $60$ minutes, not $100$, to make $1$ hour. This lesson helps you add and subtract times without mistakes.
+Add the minutes first. You need $60$ minutes, not $100$, to make $1$ hour. Can you turn any of the minutes into a whole hour?
 
 ## Units of time
 
@@ -163,13 +163,13 @@ $$7\text{ h }40\text{ min}+4\text{ h }45\text{ min}=11\text{ h }85\text{ min}=12
 - $1$ century $=100$ years; $1$ year $=12$ months; $1$ week $=7$ days; $1$ day $=24$ hours; $1$ hour $=60$ minutes; $1$ minute $=60$ seconds.
 - A common year has $365$ days and a leap year has $366$ days (February has $29$ days). Every $4$ years there is a leap year.
 - To add, add the same units; every $60$ minutes becomes $1$ hour.
-- To subtract, if there are not enough minutes, change $1$ hour to $60$ minutes.
+- When subtracting times, if the top number of minutes is smaller than the bottom one, change $1$ hour from the top time into $60$ minutes and add these to the minutes before subtracting.
 
 Units of time do not go up in tens like other units. Remember that 60 minutes make an hour and 24 hours make a day.
 
 ## Practice
 
-**A question to start with.** How many minutes make an hour?
+**A question to start with.** How many minutes does the minute hand take to go all the way round the clock? How many minutes is that in an hour?
 
 :::exercise
 Fill in the missing numbers.

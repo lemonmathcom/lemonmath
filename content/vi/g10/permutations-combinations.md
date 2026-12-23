@@ -19,7 +19,7 @@ Là $435$. Mỗi bạn bắt tay $29$ bạn khác, nhưng $30\cdot 29$ đếm m�
 
 Câu lạc bộ Toán của trường có $6$ thành viên. Vào cuối năm, câu lạc bộ cần thực hiện ba việc gồm xếp tất cả $6$ bạn thành một hàng để chụp ảnh, bầu ra $3$ bạn giữ các chức vụ chủ nhiệm, phó chủ nhiệm cùng thủ quỹ, và cử $3$ bạn đi thi đấu. Ba công việc này có chung số cách thực hiện không?
 
-Thoạt nhìn, ba việc khá giống nhau: việc nào cũng là chọn vài bạn rồi xếp vào chỗ. Nhưng thử nghĩ kĩ một chút. Khi chụp ảnh, ai đứng đầu hàng là chuyện khác hẳn. Khi bầu ban chủ nhiệm, ai làm chủ nhiệm, ai làm thủ quỹ cũng khác. Còn khi cử đi thi, ba bạn đi cùng nhau là xong, chẳng ai đứng trước ai. Chỗ khác nhau nằm ở **thứ tự**. Khi đã nhìn ra thứ tự có quan trọng hay không, bạn sẽ chọn đúng công thức và đếm được nhanh mà không phải liệt kê.
+Thử đổi chỗ hai bạn trong hàng chụp ảnh. Bạn sẽ có một bức ảnh khác. Đổi vai trò của chủ nhiệm và thủ quỹ cũng làm thay đổi kết quả bầu cử. Nhưng nếu chỉ đổi chỗ hai cái tên trong danh sách đi thi, đội dự thi vẫn như cũ. Vậy khi nào **thứ tự** tạo ra một kết quả mới?
 
 ## Có thứ tự hay không có thứ tự?
 
@@ -28,7 +28,7 @@ Ta làm một thí nghiệm nhỏ, đủ ít để liệt kê được hết: c�
 - Nếu chọn **một lớp trưởng và một lớp phó**, thì "$A$ trưởng, $B$ phó" khác "$B$ trưởng, $A$ phó". Liệt kê: $AB, BA, AC, CA, AD, DA, BC, CB, BD, DB, CD, DC$, tức $4\cdot3=12$ cách.
 - Nếu chỉ chọn **hai bạn đi trực nhật**, thì $AB$ và $BA$ là một. Mỗi nhóm hai bạn xuất hiện $2$ lần trong danh sách trên, nên chỉ còn $12:2=6$ cách: $\{A; B\}$, $\{A; C\}$, $\{A; D\}$, $\{B; C\}$, $\{B; D\}$, $\{C; D\}$.
 
-Cùng là chọn $2$ trong $4$, vậy mà một cách ra $12$, một cách ra $6$. Lí do duy nhất là ở cách thứ nhất thứ tự có ý nghĩa, ở cách thứ hai thì không. Vì hai kiểu đếm này gặp rất thường xuyên, ta đặt tên cho từng loại.
+Cùng chọn $2$ bạn trong $4$ bạn, vì sao lần đầu ta đếm được $12$ cách, còn lần sau chỉ có $6$? Hãy thử đổi chỗ hai bạn đã chọn. Ở lần đầu, bạn có một kết quả mới. Ở lần sau, bạn vẫn có cùng một nhóm.
 
 ## Hoán vị
 
@@ -175,11 +175,11 @@ Vậy có $240$ cách để An và Bình đứng cạnh nhau và $480$ cách đ�
 - Phép thử: đổi chỗ hai phần tử đã chọn có làm kết quả thay đổi không? Có: chỉnh hợp; không: tổ hợp.
 - "Cạnh nhau": buộc thành khối và nhân với số cách xếp trong khối; "không cạnh nhau": đếm phần bù.
 
-Quay lại câu lạc bộ $6$ bạn ở đầu bài: chụp ảnh có $720$ cách, bầu ban chủ nhiệm có $120$ cách, cử đi thi chỉ có $20$ cách. Cùng sáu bạn, cùng chọn ba hay xếp cả sáu, mà con số khác xa nhau, chỉ vì thứ tự có quan trọng hay không. Trước mỗi bài đếm, bạn hãy dừng lại hỏi câu ấy trước khi viết công thức.
+Với câu lạc bộ $6$ bạn, ta có $720$ cách xếp hàng chụp ảnh, $120$ cách bầu ban chủ nhiệm và $20$ cách chọn đội đi thi. Trước khi chọn công thức, bạn hãy hỏi hai điều. Ta chọn bao nhiêu người? Đổi chỗ những người đã chọn có tạo ra kết quả mới không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong mỗi biểu thức, những giai thừa nào có thể rút gọn với nhau?
+**Gợi ý cho bài đầu.** Bạn thử viết giai thừa lớn hơn thành một tích có chứa giai thừa nhỏ hơn. Những thừa số nào có thể rút gọn?
 
 :::exercise
 Tính $7!$, $A_8^3$ và $C_9^2$.

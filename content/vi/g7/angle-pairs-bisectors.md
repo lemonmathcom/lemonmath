@@ -11,9 +11,9 @@ minutes: 20
 - Vận dụng vào tình huống thực tế như chiếc kéo, cái thang, ngã tư.
 :::
 
-Cầm một chiếc kéo và mở hai lưỡi ra một góc $40^\circ$. Hai lưỡi kéo là hai đường thẳng cắt nhau tại ốc, còn hai tay cầm là phần kéo dài của chúng về phía sau. Mở lưỡi rộng hơn thì tay cầm cũng mở rộng theo.
+Khi hai lưỡi kéo mở ra một góc $40^\circ$, bạn thử nhìn hai tay cầm phía sau. Hãy hình dung mỗi lưỡi kéo và tay cầm tương ứng nằm trên cùng một đường thẳng đi qua chốt kéo. Khi bạn mở rộng hai lưỡi, góc giữa hai tay cầm thay đổi thế nào?
 
-Nếu hai lưỡi kéo tạo góc $40^\circ$ thì góc giữa hai tay cầm là bao nhiêu độ, và hai góc còn lại là bao nhiêu? Chỉ cần biết một góc là ta tính được tất cả. Thợ mộc, thợ may, người vẽ kĩ thuật làm việc này hằng ngày, và bài này cho bạn lí do vì sao làm được.
+Biết góc giữa hai lưỡi kéo là $40^\circ$, bạn có tìm được góc giữa hai tay cầm và hai góc còn lại không? Hãy nhìn xem những góc nào nằm đối diện nhau qua chốt và những góc nào nằm kề nhau.
 
 ## Hai góc kề nhau, bù nhau, kề bù
 
@@ -247,7 +247,7 @@ Vậy chú mèo nằm ở vạch số $2$.
 - **Bỏ điều kiện "nằm giữa".** **Dòng sai** "$\widehat{xOz}=\widehat{zOy}$ nên $Oz$ là tia phân giác của $\widehat{xOy}$". **Vì sao?** Tia đối của tia phân giác cũng tạo với $Ox$, $Oy$ hai góc bằng nhau (cùng bằng $140^\circ$ khi $\widehat{xOy}=80^\circ$) nhưng không nằm giữa hai cạnh. **Sửa lại** Cần cả hai điều kiện.
 :::
 
-**Kết nối.** Bài này dựa vào góc và tia đối mà bạn đã học ở lớp 6, và cho bạn hai công cụ tính góc: kề bù cho tổng $180^\circ$, đối đỉnh cho hai góc bằng nhau. Bài sau, các cặp góc tạo bởi một đường thẳng cắt hai đường thẳng sẽ cho ta nhận biết hai đường thẳng song song. Trở lại chiếc kéo: góc giữa hai tay cầm là $40^\circ$, hai góc còn lại là $140^\circ$.
+**Kết nối.** Từ kiến thức về góc và hai tia đối nhau ở lớp 6, ta biết hai góc kề bù có tổng bằng $180^\circ$. Hai góc đối đỉnh thì bằng nhau. Vì thế, góc giữa hai tay cầm của kéo là $40^\circ$ và mỗi góc còn lại bằng $140^\circ$. Bài sau, bạn sẽ dùng các cặp góc để nhận biết hai đường thẳng song song.
 
 ## Thuật ngữ
 
@@ -276,7 +276,7 @@ Những cặp góc đặc biệt như kề bù hay đối đỉnh là viên gạ
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Những tia nào là hai tia đối nhau?
+**Gợi ý cho bài đầu.** Hãy tìm các tia chung gốc nằm trên cùng một đường thẳng. Những tia nào hướng về hai phía ngược nhau?
 
 :::exercise
 Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$. Hãy kể tên:

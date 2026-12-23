@@ -11,11 +11,11 @@ minutes: 25
 - Apply this to pyramids, cubes and real-life problems (ladders, poles, anchor cables).
 :::
 
-Suppose a $4$ m ladder leans against a vertical wall with its foot $1.5$ m from the wall (assumed figures). How steeply does the ladder lean relative to the ground? To answer, we need a way to measure the angle between a line and a plane.
+A $4$ m ladder leans against a vertical wall. Its foot rests on level ground $1.5$ m from the wall. To find how steeply the ladder leans, which line on the ground would you use to measure the angle with the ladder?
 
 ## Exploration: the shadow of a line
 
-When sunlight falls straight down onto a flat yard, the shadow of a stick on the yard is a segment. This shadow is the orthogonal projection of the stick onto the yard. The closer the stick stands to vertical, the shorter its shadow.
+Imagine sunlight shining straight down on level ground. The shadow of a tilted stick is its orthogonal projection onto the ground. As you raise the stick towards the vertical, the shadow gets shorter. What does the shadow become when the stick is upright?
 
 Take a stick $SA$ of length $5$ with its foot $A$ on the yard and its tip $S$ at height $h$ above the yard (any unit). The shadow is the segment $AH$, where $H$ is the projection of $S$ onto the yard, and $AH=\sqrt{25-h^2}$.
 
@@ -169,11 +169,11 @@ So the ladder leans at about $68.0^\circ$ to the ground.
 - To find the angle, drop $SH\perp(P)$ and use the right triangle $SAH$: $\sin\angle SAH=\dfrac{SH}{SA}$, $\cos\angle SAH=\dfrac{AH}{SA}$.
 - The three perpendiculars theorem: for $b\subset(P)$, $b\perp a\iff b\perp a'$.
 
-The angle between a line and a plane is always measured through the line's projection. Find the foot of the perpendicular first, and the rest is a familiar right-angled triangle.
+When a line meets a plane at an oblique angle, find its orthogonal projection onto the plane. The angle between the line and its projection gives the angle between the line and the plane. You can often calculate it using a right triangle.
 
 ## Practice
 
-**A question to start with.** Which line through the apex is perpendicular to the base?
+**A question to start with.** Check the given information. Which line through the apex is perpendicular to the base, and where does it meet the base?
 
 :::exercise
 The pyramid $S.ABCD$ has a rectangular base $ABCD$ with $AB=3$, $AD=4$, $SA\perp(ABCD)$ and $SA=5$. Find the angle between $SC$ and $(ABCD)$, to the nearest tenth of a degree.

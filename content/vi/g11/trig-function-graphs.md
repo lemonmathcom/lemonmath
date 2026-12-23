@@ -13,13 +13,13 @@ minutes: 25
 
 Giả sử mực nước tại một cảng (đơn vị: mét) sau $t$ giờ kể từ $0$ giờ sáng được cho bởi $h(t)=3+2\sin\dfrac{\pi t}{6}$. Nước lên rồi xuống, rồi lại lên, cứ thế lặp đi lặp lại.
 
-Mực nước cao nhất và thấp nhất là bao nhiêu? Sau bao lâu thì cảnh nước lên xuống lặp lại y như cũ? Để trả lời, ta cần hiểu hàm số $\sin$ "chạy" thế nào khi $x$ tăng dần: nó đạt giá trị lớn nhất, nhỏ nhất ở đâu và sau bao nhiêu thì lặp lại.
+Ở cảng này, nước có thể dâng cao nhất và rút thấp nhất đến đâu? Sau bao lâu thì cả chu trình lặp lại? Để trả lời, bạn hãy theo dõi giá trị của hàm $\sin$ khi $x$ tăng dần. Khi nào hàm đạt giá trị lớn nhất, nhỏ nhất và khi nào một chu kì mới bắt đầu?
 
 ## Hàm số $y=\sin x$ và $y=\cos x$
 
 ### Khám phá: $\sin x$ lặp lại như thế nào?
 
-Với góc $x$ (đơn vị radian), điểm $M$ trên đường tròn lượng giác ứng với $x$ có toạ độ $(\cos x; \sin x)$. Ta tính $\sin x$ ở một số góc quen thuộc:
+Với góc $x$ đo bằng radian, điểm $M$ ứng với góc $x$ trên đường tròn lượng giác có toạ độ $(\cos x; \sin x)$. Bạn hãy theo dõi tung độ của điểm ấy để xem $\sin x$ thay đổi thế nào qua các góc quen thuộc dưới đây.
 
 | $x$ | $0$ | $\dfrac{\pi}{6}$ | $\dfrac{\pi}{2}$ | $\dfrac{5\pi}{6}$ | $\pi$ | $\dfrac{7\pi}{6}$ | $\dfrac{3\pi}{2}$ | $\dfrac{11\pi}{6}$ | $2\pi$ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -234,11 +234,11 @@ Vậy chu kì là $0{,}02$ giây và điện áp cực đại xấp xỉ $311$ V
 - Giá trị lớn nhất, nhỏ nhất của hàm số dạng $a\sin(\cdot)+b$ suy ra từ $-1\le\sin\le1$: nằm giữa $b-|a|$ và $b+|a|$.
 - Nghiệm của $\sin x=m$ hay $\cos x=m$ là hoành độ giao điểm của đồ thị với đường thẳng $y=m$.
 
-Đồ thị hàm số lượng giác lặp lại đều đặn theo chu kì, như sóng biển hay nhịp tim. Nhìn vào một chu kì, bạn đã đọc được tập giá trị, tính chẵn lẻ và cả những khoảng đồng biến, nghịch biến.
+Hãy trở lại với nhịp lên xuống của mực nước. Cũng như trong mô hình thuỷ triều, đồ thị hàm số lượng giác lặp lại sau mỗi chu kì. Bạn có thể đọc tập giá trị và các khoảng tăng, giảm trong một chu kì rồi dùng tính tuần hoàn để suy ra phần còn lại. Muốn xét tính chẵn lẻ, hãy kiểm tra tính đối xứng của đồ thị qua trục tung hoặc qua gốc toạ độ.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hàm tang không xác định khi cosin nhận giá trị nào?
+**Gợi ý cho bài đầu.** Khi viết tang dưới dạng thương, bạn thấy côsin nằm ở mẫu. Giá trị nào của côsin khiến phép chia không thực hiện được?
 
 :::exercise
 Tìm tập xác định của hàm số a) $y=\tan\left(x+\dfrac{\pi}{6}\right)$; b) $y=\dfrac{1}{1+\sin x}$.

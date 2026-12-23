@@ -19,13 +19,13 @@ The radius is $5$ and the circle **does** pass through the origin, since $x=y=0$
 
 A mobile phone mast stands at the point $I(1, 2)$ on a map (units: km) and covers every place within $5$ km of it. A house stands at $P(5, 1)$. Does the house have signal? A road runs along the line $3x+4y-31=0$: how long is the stretch of road with signal?
 
-If you sketch it, you will see at once that the edge of the coverage zone is a circle. But a sketch is never quite accurate, especially when you need to know how many kilometres of road are covered. So we do what we did with lines: write the circle as an equation, so that every question about it becomes a calculation.
+A sketch shows that the boundary of the coverage area is a circle. But how accurately could you measure the length of road with a signal on a hand-drawn map? Let’s use the same idea as we did for lines. Writing an equation for the circle will help us locate where the road enters and leaves the coverage area.
 
 ## The equation of a circle
 
 ### Explore: the points exactly $5$ km from $I$
 
-Whether a point has signal depends only on its distance from the mast. To avoid square roots, we compute the squared distance $IM^2=(x-1)^2+(y-2)^2$ for a few points $M(x, y)$:
+Whether a point has a signal depends on its distance from the mast. Comparing squared distances saves us a square root. Try calculating $IM^2=(x-1)^2+(y-2)^2$ for the points $M(x, y)$ in the table.
 
 | $M$ | $(4, 6)$ | $(6, 2)$ | $(1, -3)$ | $(-3, 5)$ | $(5, 1)$ |
 |---|---|---|---|---|---|
@@ -203,11 +203,11 @@ Most mistakes in this topic are sign slips and forgotten squares. Read these car
 - Tangent at $M_0$: through $M_0$, normal vector $\overrightarrow{IM_0}$.
 - Compare $IP$ and $d(I, \Delta)$ with $R$ to find positions; a chord has length $2\sqrt{R^2-d^2}$.
 
-The questions about the house and the road at the start turned out to be just two comparisons of a distance with the radius. That is the thing to remember: a circle is the set of points exactly $R$ from the centre, and almost every problem about it starts from the word "distance".
+For the house, we compared its distance from the mast with the radius. For the road, we used the distance from the mast to the road to find the length of the chord. Both ideas start with the same definition. A circle consists of all points exactly $R$ from its centre.
 
 ## Practice
 
-**A question to start with.** How does the negative horizontal coordinate affect the sign inside the bracket?
+**A question to start with.** When you subtract the negative horizontal coordinate of the centre, which sign will you write inside the brackets?
 
 :::exercise
 Write the equation of the circle with centre $(-2, 3)$ and radius $4$.

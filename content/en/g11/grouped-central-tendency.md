@@ -19,13 +19,13 @@ In the previous lesson, $40$ students in grade 11 were asked how long their jour
 
 ![A histogram of journey times. Five classes from 0 to 50 minutes have frequencies 6, 14, 12, 6 and 2. The bar for 10 to under 20 minutes is highlighted.](/assets/img/lesson-figures/grouped-commute.svg)
 
-Suppose the $40$ raw values have been lost and only this table is left. How long does the journey take on average? What time do half of the students not exceed? What time is the most common? In grade 10 we answered such questions with the mean, median, quartiles and mode. This lesson shows how to estimate them when only grouped data are available.
+Suppose the table is all you have left of the $40$ original journey times. How long does the trip take on average? What time divides the ordered list into two halves? Which journey time is most common? In grade 10 you found the mean, median, quartiles and mode from raw data. How can you estimate them from this table alone?
 
 ## The mean
 
 ### Explore: replacing each value by the representative value
 
-We do not know the exact values for the $14$ students in the class $[10, 20)$, but we know they take from $10$ up to but not including $20$ minutes. If we treat each student in the class as taking exactly the representative time of $15$ minutes, then these $14$ students together contribute $14\cdot15=210$ minutes to the total. Doing the same for the other classes and dividing by the number of students gives an estimate of the mean.
+What do you know about the $14$ students in the interval $[10, 20)$? Each journey takes at least $10$ but less than $20$ minutes. The table gives no individual times, so we use the midpoint of $15$ minutes to represent each journey. For these $14$ students, the estimated total is $14\cdot15=210$ minutes. Repeat for the other intervals, add the totals and divide by the number of students to estimate the mean.
 
 :::theorem The mean of grouped data
 Take grouped data of sample size $n$ with $k$ classes, where class $i$ has representative value $c_i$ and frequency $m_i$. The (estimated) mean is
@@ -165,11 +165,11 @@ So one very large value raises the mean by about $1.7$ minutes but the median by
 - These values are only estimates of the numbers computed from raw data, because we assume the data in each class are spread evenly.
 - The mean is strongly affected by outliers; the median and quartiles are affected less.
 
-With grouped data every measure is an estimate, yet it is still good enough to compare and decide. Identify the class containing the median or quartile before you substitute into the formula.
+Estimates from grouped data can help you compare samples. To find a median or quartile, use the cumulative frequencies to identify the relevant interval before substituting values into the formula.
 
 ## Practice
 
-**A question to start with.** What is the midpoint of each height interval?
+**A question to start with.** Before multiplying by the frequency, find the midpoint of each height interval. Which two endpoints do you need?
 
 :::exercise
 The heights of $40$ students are grouped: $[150, 155)$ has $4$, $[155, 160)$ has $10$, $[160, 165)$ has $14$, $[165, 170)$ has $9$, $[170, 175)$ has $3$ students. Estimate the mean height (to 1 decimal place).

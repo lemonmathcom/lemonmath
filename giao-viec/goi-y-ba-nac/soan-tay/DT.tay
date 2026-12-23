@@ -1,0 +1,1360 @@
+#001,007,009,010,013,014,015,016,017,021,024,025,029,066,067,075
+1 Chỉ chọn một đối tượng, thuộc nhóm này hoặc nhóm kia. Từ “hoặc” gợi đến quy tắc nào?
+2 Hai nhóm không có phần tử chung. Khi chọn một trong hai nhóm thì dùng quy tắc cộng.
+#001
+3 Cộng số bút xanh với số bút đỏ: $6+4$.
+B Bạn đã nhân $6$ với $4$. Phép nhân dùng khi lấy cả một bút xanh và một bút đỏ. ;; 6*4
+C Đây là số cách lấy hai chiếc bút từ $10$ chiếc. Đề chỉ lấy một chiếc. ;; C(10,2)
+D Đây mới là số bút xanh. Chiếc bút lấy ra có thể là bút đỏ.
+#007
+3 Cộng số học sinh nữ với số học sinh nam: $5+6$.
+A Chọn một người thì số cách bằng số người trong tổ. Tổ không có tới $20$ người.
+C Bạn đã nhân $5$ với $6$. Phép nhân dùng khi chọn một nữ và một nam. ;; 5*6
+D Bạn đếm lại số người trong tổ: $5$ nữ và $6$ nam. Tổng lớn hơn $10$.
+#009
+3 Cộng số nữ với số nam: $24+20$.
+A Đây mới là số nam. Bạn được chọn có thể là nữ.
+B Đây mới là số nữ. Bạn được chọn có thể là nam.
+D Bạn đã nhân $24$ với $20$. Phép nhân dùng khi chọn một nữ và một nam. ;; 24*20
+#010
+3 Cộng số nữ với số nam: $19+28$.
+A Đây mới là số nam. Học sinh được chọn có thể là nữ.
+C Đây mới là số nữ. Học sinh được chọn có thể là nam.
+D Bạn đã nhân $19$ với $28$. Phép nhân dùng khi chọn một nữ và một nam. ;; 19*28
+#013
+3 Cộng số nam với số nữ: $5+6$.
+B Bạn đã nhân $5$ với $6$. Phép nhân dùng khi chọn một nam và một nữ. ;; 5*6
+C Đây mới là số học sinh nữ. Còn những cách chọn học sinh nam.
+D Đây mới là số học sinh nam. Còn những cách chọn học sinh nữ.
+#014
+3 Cộng số nam với số nữ: $6+9$.
+A Đây mới là số học sinh nữ. Còn những cách chọn học sinh nam.
+B Bạn đã nhân $6$ với $9$. Phép nhân dùng khi chọn một nam và một nữ. ;; 6*9
+D Đây mới là số học sinh nam. Còn những cách chọn học sinh nữ.
+#015
+3 Cộng số nam với số nữ: $5+7$.
+A Đây mới là số học sinh nữ. Còn những cách chọn học sinh nam.
+C Đây mới là số học sinh nam. Còn những cách chọn học sinh nữ.
+D Bạn đã nhân $5$ với $7$. Phép nhân dùng khi chọn một nam và một nữ. ;; 5*7
+#016
+3 Cộng số nam với số nữ: $7+8$.
+A Đây mới là số học sinh nữ. Còn những cách chọn học sinh nam.
+C Bạn đã nhân $7$ với $8$. Phép nhân dùng khi chọn một nam và một nữ. ;; 7*8
+D Đây mới là số học sinh nam. Còn những cách chọn học sinh nữ.
+#017
+3 Cộng số cam sành với số cam canh: $5+7$.
+A Bạn đã nhân $5$ với $7$. Phép nhân dùng khi lấy mỗi loại một quả. ;; 5*7
+B Đây mới là số cam canh. Còn những cách chọn cam sành.
+D Đây mới là số cam sành. Còn những cách chọn cam canh.
+#021
+3 Cộng số nam với số nữ: $25+20$.
+A Đây mới là số nam. Lớp trưởng có thể là nữ.
+C Đây mới là số nữ. Lớp trưởng có thể là nam.
+D Bạn đã nhân $25$ với $20$. Phép nhân dùng khi chọn một nam và một nữ. ;; 25*20
+#024
+3 Cộng số nam với số nữ: $39+10$.
+B Đây mới là số nữ. Còn những cách chọn bạn nam.
+C Bạn đã nhân $39$ với $10$. Phép nhân dùng khi chọn một nam và một nữ. ;; 39*10
+D Đây mới là số nam. Còn những cách chọn bạn nữ.
+#025
+3 Cộng số nam với số nữ: $16+28$.
+A Đây mới là số nữ. Còn những cách chọn học sinh nam.
+B Đây mới là số nam. Còn những cách chọn học sinh nữ.
+D Số cách chọn một học sinh bằng sĩ số lớp. Riêng số nữ đã lớn hơn $22$.
+#029
+3 Cộng số nam với số nữ: $280+325$.
+A Đây là hiệu $325-280$. Muốn biết có bao nhiêu người để chọn thì phải cộng. ;; 325-280
+B Đây mới là số nam. Còn những cách chọn học sinh nữ.
+C Đây mới là số nữ. Còn những cách chọn học sinh nam.
+#066
+3 Cộng số sách Văn với số sách Toán: $8+10$.
+A Bạn đã nhân $8$ với $10$. Phép nhân dùng khi lấy mỗi loại một quyển. ;; 8*10
+B Đây mới là số sách Toán. Còn những cách chọn sách Văn.
+C Đây mới là số sách Văn. Còn những cách chọn sách Toán.
+#067
+3 Cộng số nam với số nữ: $25+20$.
+A Đây mới là số nữ. Còn những cách chọn học sinh nam.
+C Đây mới là số nam. Còn những cách chọn học sinh nữ.
+D Bạn đã nhân $25$ với $20$. Phép nhân dùng khi chọn một nam và một nữ. ;; 25*20
+#075
+3 Cộng số bóng đỏ với số bóng xanh: $3+9$.
+B Bạn đã lấy hiệu $9-3$. Muốn biết có bao nhiêu bóng để chọn thì phải cộng. ;; 9-3
+C Bạn đã nhân $3$ với $9$. Phép nhân dùng khi lấy mỗi màu một bóng. ;; 3*9
+D Đây mới là số bóng xanh. Còn những cách chọn bóng đỏ.
+#002
+1 Mở khóa cần chọn chữ số cho cả ba vòng, lần lượt từng vòng. Các vòng có phụ thuộc nhau không?
+2 Từ $0$ đến $9$ có $10$ chữ số. Ba lựa chọn nối tiếp nhau nên dùng quy tắc nhân.
+3 Mỗi vòng có $10$ cách chọn, các chữ số được lặp lại. Tính $10\cdot10\cdot10$.
+A Bạn đã cộng ba lần $10$. Phải chọn cả ba vòng nên dùng phép nhân. ;; 10+10+10
+B Bạn đã cho các chữ số phải khác nhau. Ba vòng khóa được phép trùng chữ số. ;; 10*9*8
+C Bạn đã bỏ chữ số $0$ ở vòng đầu, như khi lập số có ba chữ số. Mã khóa được bắt đầu bằng $0$. ;; 9*10*10
+#003
+1 Số lẻ được quyết định bởi chữ số nào? Bạn nên chọn chữ số đó trước.
+2 Chữ số hàng đơn vị phải lẻ. Sau đó chọn hai chữ số còn lại, khác các chữ số đã dùng.
+3 Hàng đơn vị có $3$ cách chọn, hàng trăm còn $5$ cách, hàng chục còn $4$ cách. Nhân lại.
+B Bạn đã đếm tất cả các số có ba chữ số khác nhau. Còn điều kiện là số lẻ. ;; 6*5*4
+C Bạn đã cho phép các chữ số trùng nhau. Đề yêu cầu khác nhau. ;; 3*6*6
+D Bạn đã đếm mọi số có ba chữ số, chưa dùng điều kiện nào. ;; 6*6*6
+#004
+1 Có hai kiểu đi: đi qua $B$ hoặc đi thẳng. Bạn đếm riêng từng kiểu.
+2 Đi qua $B$ gồm hai chặng nối tiếp nên nhân. Hai kiểu đi tách rời nhau nên cộng.
+3 Đi qua $B$ có $3\cdot4$ cách. Cộng thêm $2$ con đường đi thẳng.
+A Bạn đã cộng tất cả các con đường. Hai chặng $A$ đến $B$ và $B$ đến $C$ phải nhân. ;; 3+4+2
+B Bạn đã nhân cả ba số. Đường đi thẳng là một kiểu đi khác nên phải cộng. ;; 3*4*2
+C Đây mới là số cách đi qua $B$. Còn các đường đi thẳng. ;; 3*4
+#005
+1 Kiểm tra từng bước. Khi hai tập không có phần chung, số phần tử của hợp tính thế nào?
+2 $A\cap B=\varnothing$ thì $n(A\cup B)=n(A)+n(B)$. Đó là quy tắc cộng.
+3 Liệt kê $A\cup B=\{1;2;3;4;5\}$ rồi đếm. So sánh với kết quả ở bước cuối.
+A $A$ có phần tử $2$. Bước này đúng.
+B $B$ có phần tử $3$. Bước này đúng.
+C Hai tập không có phần tử chung. Bước này đúng.
+#006
+1 Mỗi kết quả là một cặp số, gồm số chấm lần đầu và số chấm lần sau.
+2 Mỗi lần gieo có $6$ khả năng. Hai lần gieo nối tiếp nhau nên dùng quy tắc nhân.
+3 Tính $6\cdot6$.
+A Đây mới là số khả năng của một lần gieo.
+B Bạn đã cộng $6$ với $6$. Hai lần gieo nối tiếp nhau nên phải nhân. ;; 6+6
+C Mỗi kết quả của lần đầu ghép được với $6$ kết quả của lần sau. Số cách phải chia hết cho $6$.
+#008
+1 Hai bi khác màu thì gồm những màu nào? Bạn chọn từng màu một.
+2 Phải lấy cả một bi xanh và một bi đỏ. Hai việc nối tiếp nhau nên nhân.
+3 Có $2$ cách chọn bi xanh và $3$ cách chọn bi đỏ. Nhân hai số.
+A Đây là số cách lấy hai bi bất kì từ $5$ bi. Trong đó có những cặp cùng màu. ;; C(5,2)
+B Đây là số cách lấy hai bi bất kì có kể thứ tự. Đề cần hai bi khác màu, không kể thứ tự. ;; 5*4
+C Bạn đã cộng số bi. Phải lấy cả hai màu nên dùng phép nhân. ;; 2+3
+#011,012,018,036,037,046,047,048,050,051,043,034
+1 Phải thực hiện cả hai lựa chọn mới xong việc. Khi đó dùng quy tắc nào?
+2 Hai lựa chọn nối tiếp nhau và không phụ thuộc nhau. Số cách bằng tích số cách của từng bước.
+#011
+3 Có $5$ cách chọn bút và $8$ cách chọn tập. Tính $5\cdot8$.
+A Đây mới là số cách chọn bút chì. Còn phải chọn một cuốn tập.
+B Đây mới là số cách chọn cuốn tập. Còn phải chọn một bút chì.
+C Bạn đã cộng $5$ với $8$. Phải chọn cả hai thứ nên dùng phép nhân. ;; 5+8
+#012
+3 Chặng đầu có $5$ đường, chặng sau có $6$ đường. Tính $5\cdot6$.
+A Mỗi đường của chặng đầu ghép với $6$ đường của chặng sau. Có $5$ đường ở chặng đầu nên kết quả lớn hơn $12$.
+C Bạn đã cộng $5$ với $6$. Phải đi cả hai chặng nên dùng phép nhân. ;; 5+6
+D Mỗi đường của chặng đầu ghép với $6$ đường của chặng sau. Kết quả phải chia hết cho $6$.
+#018
+3 Chặng đầu có $5$ đường, chặng sau có $6$ đường. Tính $5\cdot6$.
+A $5^6$ là số cách khi có $6$ bước, mỗi bước $5$ lựa chọn. Ở đây chỉ có hai chặng.
+C Bạn đã cộng $5$ với $6$. Phải đi cả hai chặng nên dùng phép nhân. ;; 5+6
+D Giai thừa dùng để đếm số cách sắp xếp. Ở đây mỗi chặng chỉ chọn một con đường.
+#036
+3 Tháng 3 có $2$ cách chọn ca, tháng 5 có $3$ cách. Nhân hai số.
+B Số ca thi là $2$ và $3$. Hai bước chọn này không cho tới $15$ cách.
+C Số ca thi là $2$ và $3$. Tích của chúng nhỏ hơn $9$.
+D Số ca thi là $2$ và $3$. Tích của chúng nhỏ hơn $10$.
+#037
+3 Có $3$ cách chọn mặt và $4$ cách chọn dây. Nhân hai số.
+A Đây mới là số kiểu dây. Còn phải chọn mặt đồng hồ.
+B Bạn đã cộng $3$ với $4$. Phải chọn cả mặt và dây nên dùng phép nhân. ;; 3+4
+D Có $3$ kiểu mặt, không phải $4$. Bạn đọc lại đề. ;; 4*4
+#046
+3 Chặng đầu có $4$ đường, chặng sau có $6$ đường. Tính $4\cdot6$.
+A Đây mới là số đường của chặng sau. Còn phải tính chặng đầu.
+B Đây mới là số đường của chặng đầu. Còn phải tính chặng sau.
+C Bạn đã cộng $4$ với $6$. Phải đi cả hai chặng nên dùng phép nhân. ;; 4+6
+#047
+3 Có $3$ cách chọn áo và $2$ cách chọn quần. Nhân hai số.
+A Mỗi cái áo ghép được với $2$ cái quần. Có ba cái áo nên không thể tới $10$ bộ.
+B Mỗi cái áo ghép được với $2$ cái quần. Có ba cái áo nên không thể tới $20$ bộ.
+D Bạn đã cộng $3$ với $2$. Một bộ gồm cả áo và quần nên dùng phép nhân. ;; 3+2
+#048
+3 Có $6$ cách chọn nam và $4$ cách chọn nữ. Nhân hai số.
+A Bạn đã cộng $6$ với $4$. Phải chọn cả nam và nữ nên dùng phép nhân. ;; 6+4
+B Đây là số cách chọn hai người bất kì có kể thứ tự. Đề cần một nam và một nữ. ;; 10*9
+C Đây là số cách chọn hai người bất kì trong $10$ người. Đề cần một nam và một nữ. ;; C(10,2)
+#050
+3 Có $14$ cách chọn nam và $29$ cách chọn nữ. Nhân hai số.
+B Đây mới là số cách chọn nữ. Còn phải chọn một nam.
+C Bạn đã cộng $29$ với $14$. Phải chọn cả nam và nữ nên dùng phép nhân. ;; 29+14
+D Đây là số cách chọn hai người bất kì trong lớp. Đề cần một nam và một nữ. ;; C(43,2)
+#051
+3 Có $20$ cách chọn nữ và $16$ cách chọn nam. Nhân hai số.
+A Đây là số cách chọn hai người bất kì trong $36$ người. Đề cần một nam và một nữ. ;; C(36,2)
+B Bạn đã cộng $20$ với $16$. Phải chọn cả nam và nữ nên dùng phép nhân. ;; 20+16
+D Mỗi bạn nữ ghép với $16$ bạn nam nên kết quả phải chia hết cho $16$. Số $1220$ thì không.
+#043
+3 Có $280$ cách chọn nam và $325$ cách chọn nữ. Nhân hai số, chú ý đếm đủ chữ số $0$.
+A Bạn tính lại $28\cdot325=9100$ rồi nhân với $10$. Phương án này thừa một chữ số $0$. ;; 280*325*10
+C Bạn tính lại $28\cdot325=9100$ rồi nhân với $10$. Phương án này thiếu hai chữ số $0$. ;; 280*325/100
+D Mỗi nam ghép được với $325$ nữ. Có $280$ nam nên kết quả phải lớn hơn $625$ rất nhiều.
+#034
+3 Tổ I có $6+4$ người, tổ II có $5+5$ người. Nhân hai số.
+B Mỗi tổ có $10$ người. Tích hai số nhỏ hơn $600$.
+C Bạn đã cộng số người hai tổ. Phải chọn ở cả hai tổ nên dùng phép nhân. ;; 10+10
+D Mỗi tổ có $10$ người nên kết quả phải chia hết cho $10$. Số $72$ thì không.
+#019,022,023,026,027,028,030,033,035
+1 Chỉ chọn một đối tượng, thuộc một trong các nhóm. Từ “hoặc” gợi đến quy tắc nào?
+2 Các nhóm không có phần tử chung. Khi chỉ chọn một nhóm thì dùng quy tắc cộng.
+#019
+3 Cộng số bút của ba loại: $8+6+10$.
+A Bạn đã nhân ba số. Phép nhân dùng khi lấy mỗi loại một cây. ;; 8*6*10
+C Tổng số bút trong hộp nhỏ hơn $48$. Bạn cộng lại ba số.
+D Tổng số bút trong hộp nhỏ hơn $60$. Bạn cộng lại ba số.
+#022
+3 Thử $m=2$, $n=3$: có $2$ cách kiểu này và $3$ cách kiểu kia. Đếm trực tiếp rồi so với từng công thức.
+A Với $m=2$, $n=3$ công thức này cho $8$, nhiều hơn số cách đếm được.
+B Đây là quy tắc nhân, dùng khi phải làm cả hai hành động nối tiếp nhau.
+D Với $m=2$, $n=3$ công thức này cho $9$, nhiều hơn số cách đếm được.
+#023,026
+3 Áo cỡ 39 có $5$ lựa chọn, áo cỡ 40 có $4$ lựa chọn. Chỉ mua một áo nên cộng hai số.
+B Đây mới là số lựa chọn của áo cỡ 39. Còn áo cỡ 40.
+C Đây mới là số lựa chọn của áo cỡ 40. Còn áo cỡ 39.
+D Bạn đã lấy hiệu $5-4$. Hai nhóm áo đều có thể chọn nên phải cộng. ;; 5-4
+#027
+3 Cộng số quần, số áo và số cà vạt: $4+6+3$.
+B Bạn đã nhân ba số. Phép nhân dùng khi chọn mỗi thứ một món. ;; 4*6*3
+C Bạn cộng lại $4+6+3$. Kết quả lớn hơn $12$.
+D Bạn cộng lại $4+6+3$. Kết quả nhỏ hơn $30$.
+#028
+3 Cộng số bút chì, số bút bi và số cuốn tập: $8+6+10$.
+A Bạn đã nhân ba số. Phép nhân dùng khi lấy mỗi loại một món. ;; 8*6*10
+C Bạn cộng lại $8+6+10$. Kết quả nhỏ hơn $48$.
+D Bạn cộng lại $8+6+10$. Kết quả nhỏ hơn $60$.
+#030
+3 Cộng số quần, số áo và số cà vạt: $5+7+9$.
+A Bạn quên số cà vạt. Người đó cũng có thể chọn một cà vạt. ;; 5+7
+B Bạn đã nhân ba số. Phép nhân dùng khi chọn mỗi thứ một món. ;; 5*7*9
+C Chỉ chọn một món thì số cách bằng tổng số món. Tổng này nhỏ hơn nhiều so với $6615$.
+#033
+3 Cộng số học sinh giỏi của ba khối: $26+43+59$.
+A Riêng khối 12 đã có $26$ cách chọn nên kết quả phải lớn hơn $23$.
+C Đây mới là số học sinh giỏi khối 11. Còn khối 10 và khối 12.
+D Bạn quên khối 10. ;; 26+43
+#035
+3 Cộng số hoa của ba màu: $6+7+8$.
+A Bạn đã nhân ba số. Phép nhân dùng khi lấy mỗi màu một bông. ;; 6*7*8
+B Bạn cộng lại $6+7+8$. Kết quả nhỏ hơn $48$.
+C Đây là $6\cdot7$. Đề chỉ lấy một bông trong ba màu nên phải cộng. ;; 6*7
+#020
+1 Bạn giỏi cả hai môn nằm trong cả hai nhóm. Khi cộng, bạn ấy được đếm mấy lần?
+2 Dùng công thức $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
+3 Tính $5+3$ rồi trừ $1$ bạn được đếm hai lần.
+B Bạn chưa trừ bạn giỏi cả hai môn, bạn này đã được đếm hai lần. ;; 5+3
+C Bạn đã cộng cả ba số. Bạn giỏi cả hai môn phải trừ đi một lần. ;; 5+3+1
+D Bạn đã trừ hai lần. Người giỏi cả hai môn vẫn phải được đếm một lần. ;; 5+3-2*1
+#031
+1 Một số có thể chia hết cho cả $2$ và $3$. Khi cộng hai nhóm, những số này được đếm mấy lần?
+2 Số chia hết cho cả $2$ và $3$ là số chia hết cho $6$. Dùng công thức $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
+3 Đến $2020$ có $1010$ bội của $2$, $673$ bội của $3$ và $336$ bội của $6$. Cộng hai số đầu rồi trừ số cuối.
+A Số $1684$ còn lớn hơn tổng $1010+673$. Những bội của $6$ lại phải trừ bớt.
+B Bạn chưa trừ các bội của $6$, chúng đã được đếm hai lần. ;; 1010+673
+D Bạn tính lại số bội của $3$ và bội của $6$, chỉ lấy phần nguyên của phép chia. Kết quả lệch một đơn vị.
+#032
+1 Hai quyển thuộc hai môn khác nhau. Có những cặp môn nào?
+2 Có ba cặp môn: Toán và Văn, Toán và Anh, Văn và Anh. Mỗi cặp dùng quy tắc nhân, các cặp cộng lại.
+3 Tính $6\cdot7+6\cdot8+7\cdot8$.
+B Bạn đã nhân cả ba số, tức là lấy ba quyển thuộc ba môn. Đề chỉ lấy hai quyển. ;; 6*7*8
+C Đây là số cách lấy hai quyển bất kì có kể thứ tự. Hai quyển phải khác môn và không kể thứ tự. ;; 21*20
+D Đây là số cách lấy hai quyển bất kì. Trong đó có những cặp cùng môn. ;; C(21,2)
+#038,040,041,042,044
+1 Phải chọn đủ mỗi loại một phần tử. Các lựa chọn nối tiếp nhau.
+2 Khi việc chọn gồm nhiều bước độc lập, dùng quy tắc nhân: nhân số cách của từng bước.
+#038
+3 Có $4$ cách chọn quần, $6$ cách chọn áo và $3$ cách chọn cà vạt. Nhân ba số.
+A Bạn đã cộng ba số. Phép cộng dùng khi chỉ chọn một món. ;; 4+6+3
+C Riêng việc chọn quần và áo đã có $24$ cách. Kết quả phải lớn hơn $12$.
+D Riêng việc chọn quần và áo đã có $24$ cách, còn nhân với $3$. Kết quả lớn hơn $30$.
+#040
+3 Có $8$ cách chọn bút chì, $6$ cách chọn bút bi và $10$ cách chọn cuốn tập. Nhân ba số.
+A Bạn đã cộng ba số. Phép cộng dùng khi chỉ chọn một món. ;; 8+6+10
+B Bạn mới nhân số bút chì với số bút bi. Còn phải chọn cuốn tập. ;; 8*6
+D Bạn mới nhân số bút bi với số cuốn tập. Còn phải chọn bút chì. ;; 6*10
+#041
+3 Có $5$ cách chọn hoa trắng, $6$ cách chọn hoa đỏ và $7$ cách chọn hoa vàng. Nhân ba số.
+A Tính lần lượt $5\cdot6=30$ rồi nhân với $7$. Kết quả không phải $240$.
+C Bạn đã cộng ba số. Phép cộng dùng khi chỉ lấy một bông. ;; 5+6+7
+D Tính lần lượt $5\cdot6=30$ rồi nhân với $7$. Kết quả không phải $120$.
+#042
+3 Có $5$ cách chọn món ăn, $5$ cách chọn quả và $3$ cách chọn nước uống. Nhân ba số.
+A Bạn mới nhân số món ăn với số loại quả. Còn phải chọn nước uống. ;; 5*5
+C Tính $5\cdot5=25$ rồi nhân với $3$. Kết quả không phải $100$.
+D Bạn mới nhân $5$ với $3$. Còn một nhóm có $5$ lựa chọn nữa. ;; 5*3
+#044
+3 Có $5$ cách chọn khối 12, $4$ cách chọn khối 11 và $3$ cách chọn khối 10. Nhân ba số.
+A Bạn đã cộng ba số. Phép cộng dùng khi chỉ chọn một người. ;; 5+4+3
+B Đây là số cách chọn ba người bất kì trong $12$ người. Đề cần mỗi khối một người. ;; C(12,3)
+D Đây là số người cần chọn, không phải số cách chọn.
+#039
+1 “Đồng thời một hộp đỏ, một hộp xanh” là hai lựa chọn nối tiếp nhau. Dùng quy tắc nào?
+2 Phải lấy cả hai màu nên số cách bằng tích số cách của từng bước.
+3 Có $12$ cách chọn hộp đỏ và $18$ cách chọn hộp xanh. Nhân hai số.
+A Mỗi hộp đỏ ghép được với $18$ hộp xanh. Kết quả phải lớn hơn $13$ rất nhiều.
+B Đây mới là số cách chọn hộp đỏ. Còn phải chọn hộp xanh.
+C Đây mới là số cách chọn hộp xanh. Còn phải chọn hộp đỏ.
+#045
+1 Chọn người đàn ông trước. Khi đó người đàn bà phải tránh ai?
+2 Có $10$ cách chọn người đàn ông. Người đàn bà không được là vợ của người đó.
+3 Còn $10-1$ cách chọn người đàn bà. Nhân hai số.
+A Bạn chưa bỏ những cặp là vợ chồng. ;; 10*10
+B Mỗi người đàn ông ghép được với cùng một số người đàn bà nên kết quả chia hết cho $10$. Số $91$ thì không.
+C Đây là số cặp vợ chồng, đúng những cặp phải bỏ đi.
+#049
+1 Số lẻ và không chia hết cho $5$. Hai điều kiện này đều nói về chữ số nào?
+2 Chữ số hàng đơn vị phải lẻ và khác $5$. Có mấy chữ số của $A$ thỏa mãn?
+3 Hàng đơn vị chọn trong $1,3,7$. Bảy chữ số còn lại xếp tùy ý, có $7!$ cách. Nhân hai số.
+A Kết quả phải chia hết cho $7!=5040$. Số $20100$ thì không.
+B Kết quả phải chia hết cho $7!=5040$. Số $12260$ thì không.
+C Đây là số cách xếp tất cả $8$ chữ số, chưa dùng điều kiện nào. ;; P(8)
+#052,058,102
+1 Một tuần có $7$ ngày, mỗi ngày thăm một người khác nhau. Thứ tự các ngày có quan trọng không?
+2 Ngày đầu có $12$ cách chọn, ngày sau bớt đi một người. Đây là chỉnh hợp chập $7$ của $12$ phần tử.
+3 Tính $12\cdot11\cdot10\cdot9\cdot8\cdot7\cdot6$, đủ bảy thừa số.
+#052
+B $12!$ là số cách xếp lịch thăm cả $12$ người. Một tuần chỉ có $7$ ngày.
+C Bạn đã cho phép thăm một người nhiều lần. Mỗi người chỉ được thăm không quá một lần. ;; 12^7
+D $7!$ là số cách xếp lịch cho $7$ người đã chọn sẵn. Ở đây còn phải chọn $7$ người trong $12$.
+#058
+B $12!$ là số cách xếp lịch thăm cả $12$ người. Một tuần chỉ có $7$ ngày.
+C Bạn đã cho phép thăm một người nhiều lần. Kế hoạch này thăm mỗi ngày một người khác. ;; 12^7
+D $7!$ là số cách xếp lịch cho $7$ người đã chọn sẵn. Ở đây còn phải chọn $7$ người trong $12$.
+#102
+B $12!$ là số cách xếp lịch thăm cả $12$ người. Một tuần chỉ có $7$ ngày.
+C Bạn đã cho phép thăm một người nhiều lần. Mỗi người chỉ được thăm không quá một lần. ;; 12^7
+D $7!$ là số cách xếp lịch cho $7$ người đã chọn sẵn. Ở đây còn phải chọn $7$ người trong $12$.
+#053,059
+1 Mỗi nhãn gồm một chữ cái và một số. Hai phần này được chọn độc lập.
+2 Số nguyên dương nhỏ hơn $26$ là các số từ $1$ đến $25$. Có $24$ chữ cái.
+3 Nhân số chữ cái với số các số: $24\cdot25$.
+#053
+A Bạn đã lấy $26$ số. Số nguyên dương nhỏ hơn $26$ chỉ đến $25$. ;; 24*26
+B Mỗi chữ cái ghép được với $25$ số. Có $24$ chữ cái nên kết quả lớn hơn $48$ rất nhiều.
+D Mỗi chữ cái đã ghép được với $25$ số. Kết quả phải lớn hơn $26$ rất nhiều.
+#059
+A Bạn đã lấy $26$ số. Số nguyên dương nhỏ hơn $26$ chỉ đến $25$. ;; 24*26
+B Mỗi chữ cái ghép được với $25$ số. Có $24$ chữ cái nên kết quả lớn hơn $48$ rất nhiều.
+D Bạn đã lấy $25$ chữ cái. Bảng chữ cái dùng ở đây có $24$ chữ. ;; 25*25
+#054,060
+1 Biển số có $6$ kí tự, chọn lần lượt từng vị trí. Các kí tự có được phép trùng nhau không?
+2 Vị trí đầu có $26$ chữ cái, vị trí thứ hai có $9$ chữ số. Mỗi vị trí trong bốn vị trí sau có $10$ chữ số.
+3 Tính $26\cdot9\cdot10^4$.
+#054
+B Bạn mới nhân với $10^3$. Có bốn vị trí, mỗi vị trí $10$ chữ số. ;; 26*9*10^3
+C Bạn đã cộng số cách của các vị trí. Phải chọn đủ mọi vị trí nên dùng phép nhân. ;; 26+9+4*10
+D Bạn đã cho vị trí thứ hai có $10$ chữ số. Vị trí này không được là $0$. ;; 26*10*10^4
+#060
+B Bạn mới nhân với $10^3$. Có bốn vị trí, mỗi vị trí $10$ chữ số. ;; 26*9*10^3
+C Bạn đã cộng số cách của các vị trí. Phải chọn đủ mọi vị trí nên dùng phép nhân. ;; 26+9+4*10
+D Bạn đã cho vị trí thứ hai có $10$ chữ số. Vị trí này không được là $0$. ;; 26*10*10^4
+#055
+1 Phân tích số đã cho ra thừa số nguyên tố trước.
+2 $253125000=2^3\cdot3^4\cdot5^8$. Mỗi ước có dạng $2^a\cdot3^b\cdot5^c$, chỉ cần đếm số cách chọn $a,b,c$.
+3 $a$ chạy từ $0$ đến $3$, $b$ từ $0$ đến $4$, $c$ từ $0$ đến $8$. Nhân số giá trị của ba số mũ.
+A Bạn đếm lại số giá trị của từng số mũ, nhớ cả giá trị $0$. Tích phải chia hết cho $9$ mà $160$ thì không.
+B Bạn đếm lại số giá trị của từng số mũ, nhớ cả giá trị $0$. Tích phải chia hết cho $9$ mà $240$ thì không.
+D Bạn đếm lại số giá trị của từng số mũ, nhớ cả giá trị $0$. Tích phải chia hết cho $9$ mà $120$ thì không.
+#056
+1 Số có $5$ chữ số gồm ba chữ số $1$, một chữ số $2$ và một chữ số $3$. Đặt chữ số nào trước thì gọn?
+2 Đặt chữ số $2$ và $3$ vào hai trong năm vị trí. Các vị trí còn lại đều là chữ số $1$.
+3 Chữ số $2$ có $5$ vị trí, sau đó chữ số $3$ còn $4$ vị trí. Nhân hai số.
+A Tính bằng hoán vị lặp $\d{5!}{3!}$ thì phải chia cho cả $3!=6$. Số $60$ chỉ mới chia cho $2$. ;; P(5)/2
+B Đây là số cách chọn hai vị trí, chưa phân biệt chữ số $2$ đứng đâu và chữ số $3$ đứng đâu. ;; C(5,2)
+D Chữ số $2$ có $5$ vị trí, sau đó chữ số $3$ có $4$ vị trí. Tích của chúng không phải $30$.
+#057
+1 Liệt kê các số chẵn và các số nguyên tố trong $X$. Có số nào thuộc cả hai nhóm không?
+2 Số chẵn: $2,4,6,8$. Số nguyên tố: $2,3,5,7$. Số $2$ có mặt ở cả hai nhóm.
+3 Cộng số phần tử hai nhóm rồi trừ số phần tử chung.
+A Đây mới là số phần tử của một nhóm. Còn nhóm kia.
+B Bạn liệt kê lại hai nhóm và gộp lại. Số phần tử khác nhau nhiều hơn $5$.
+C Bạn chỉ được bỏ số $2$ một lần vì nó đếm hai lần. Ở đây nó đã bị bỏ hẳn. ;; 4+4-2
+#061
+1 Đếm trực tiếp hơi khó. Bạn đếm tất cả rồi bỏ những số có $0$ và $5$ đứng cạnh nhau.
+2 Số tự nhiên không bắt đầu bằng $0$. Khi $0$ và $5$ đứng cạnh nhau thì coi chúng như một khối.
+3 Tất cả có $5\cdot5!$ số. Số có $0$ và $5$ cạnh nhau là $2\cdot5!-4!$, đã bỏ các số bắt đầu bằng $0$. Lấy hiệu.
+B Đây là $5!$. Bạn mới xếp được năm chữ số, chưa tính chỗ của chữ số còn lại. ;; P(5)
+C Đây là số các số có $0$ và $5$ đứng cạnh nhau, đúng phần phải bỏ đi. ;; 2*P(5)-P(4)
+D Đây là tất cả các số có $6$ chữ số khác nhau. Còn phải bỏ những số có $0$ và $5$ đứng cạnh nhau. ;; 5*P(5)
+#062
+1 Trước hết tính số cách trả lời khác nhau của cả phiếu. Sau đó nghĩ đến trường hợp xấu nhất.
+2 Mỗi câu có $4$ cách chọn nên có $4^{10}$ cách trả lời khác nhau. Có thể mọi phiếu đều khác nhau đến bao giờ?
+3 Khi số phiếu bằng $4^{10}$ vẫn có thể chưa có hai phiếu giống nhau. Cần thêm bao nhiêu phiếu nữa?
+A Đây là $2\cdot4^{10}$. Để có hai phiếu giống nhau thì không cần nhiều như vậy. ;; 2*4^10
+B Đây là $10^4+1$. Số cách trả lời là $4$ mũ $10$ chứ không phải $10$ mũ $4$. ;; 10^4+1
+D Đây là $4^{10}$. Với đúng từng ấy phiếu, vẫn có thể mỗi phiếu một cách trả lời khác nhau. ;; 4^10
+#063
+1 Không cần liệt kê hết. Mỗi chữ số xuất hiện bao nhiêu lần ở mỗi hàng?
+2 Có $5!$ số. Ở mỗi hàng, mỗi chữ số xuất hiện $4!$ lần. Tổng các chữ số là $5+6+7+8+9$.
+3 Tổng ở mỗi hàng là $24\cdot35$. Nhân với $11111$ để tính đủ năm hàng.
+A Tổng phải chia hết cho $11111$. Tính $11111\cdot840$ rồi so từng chữ số với phương án này.
+B Bạn đã cho mỗi chữ số xuất hiện $5!$ lần ở mỗi hàng. Thật ra chỉ có $4!$ lần. ;; 120*35*11111
+D Tổng ở mỗi hàng là $24\cdot35=840$. Số này lớn gấp khoảng năm lần tổng đúng.
+#064
+1 Hai cạnh đối có thể cùng màu hoặc khác màu. Điều này ảnh hưởng thế nào đến các cạnh còn lại?
+2 Tô cạnh $AB$ rồi $BC$, sau đó đến $CD$. Cạnh $DA$ kề cả $AB$ và $CD$ nên phải xét hai trường hợp.
+3 Nếu $CD$ cùng màu với $AB$: $6\cdot5\cdot1\cdot5$ cách. Nếu khác màu: $6\cdot5\cdot4\cdot4$ cách. Cộng lại.
+A Bạn đã tô bốn cạnh bằng bốn màu khác nhau. Hai cạnh đối được phép cùng màu. ;; 6*5*4*3
+B Đây mới là trường hợp $AB$ và $CD$ khác màu. Còn trường hợp cùng màu. ;; 6*5*4*4
+C Trường hợp cùng màu có $150$ cách, trường hợp khác màu có $480$ cách. Tổng của chúng lớn hơn $600$.
+#065
+1 Không cần liệt kê hết. Mỗi chữ số xuất hiện bao nhiêu lần ở mỗi hàng?
+2 Khi cố định một chữ số ở một hàng, hai hàng kia có $4\cdot3$ cách chọn. Tổng các chữ số là $1+2+3+4+6$.
+3 Tổng ở mỗi hàng là $12\cdot16$. Nhân với $111$ để tính đủ ba hàng.
+A Tổng phải chia hết cho $12\cdot111=1332$. Số $12321$ thì không.
+C Tổng phải chia hết cho $12\cdot111=1332$. Số $12312$ thì không.
+D Tổng phải chia hết cho $12\cdot111=1332$. Số $21321$ thì không.
+#070,072
+1 Nam và nữ ngồi xen kẽ. Người đầu tiên có thể là nam hoặc nữ.
+2 Khi biết người đầu là nam hay nữ thì vị trí của mỗi giới đã cố định. Chỉ còn xếp thứ tự trong từng giới.
+3 Có $2$ cách chọn giới đứng đầu, $3!$ cách xếp nam và $3!$ cách xếp nữ. Nhân lại.
+#070
+B Số nam và số nữ bằng nhau nên có $2$ kiểu xếp, mỗi kiểu $3!\cdot3!=36$ cách. Tổng không phải $74$.
+C Số nam và số nữ bằng nhau nên có $2$ kiểu xếp, mỗi kiểu $3!\cdot3!=36$ cách. Tổng không phải $76$.
+D Số nam và số nữ bằng nhau nên có $2$ kiểu xếp, mỗi kiểu $3!\cdot3!=36$ cách. Tổng không phải $78$.
+#072
+A Đây mới là số cách xếp ba người của một giới. Còn giới kia. ;; P(3)
+C Đây là số cách xếp $6$ người tùy ý, chưa dùng điều kiện xen kẽ. ;; P(6)
+D Bạn đã nhân thừa một lần $2$. Chỉ có hai kiểu: bắt đầu bằng nam hoặc bắt đầu bằng nữ. ;; 4*P(3)*P(3)
+#071
+1 Mỗi trận đấu ứng với một cặp đội. Cặp $A,B$ và cặp $B,A$ có phải hai trận khác nhau không?
+2 Hai đội gặp nhau đúng một lần nên không kể thứ tự. Số trận bằng số cách chọn $2$ đội trong $20$ đội.
+3 Tính $C_{20}^2=\d{20\cdot19}{2}$.
+B Tính $20\cdot19=380$ rồi chia cho $2$. Kết quả không phải $182$.
+C Tính $20\cdot19=380$ rồi chia cho $2$. Kết quả không phải $280$.
+D Tính $20\cdot19=380$ rồi chia cho $2$. Kết quả không phải $194$.
+#073
+1 Ba chữ số đầu đã cố định là $790$. Còn mấy chữ số được tùy ý chọn?
+2 Còn $7-3$ chữ số, mỗi chữ số có $10$ cách chọn và được phép trùng nhau.
+3 Tính $10^{7-3}$.
+A Bạn mới tính ba chữ số. Còn bốn chữ số được chọn. ;; 10^3
+B Bạn đã tính năm chữ số. Chỉ còn bốn chữ số được chọn. ;; 10^5
+D Bạn đã tính sáu chữ số. Chỉ còn bốn chữ số được chọn. ;; 10^6
+#074
+1 Ba chữ số đôi một khác nhau. Sau khi chọn một chữ số thì hàng sau còn bao nhiêu lựa chọn?
+2 Trong các chữ số đã cho không có $0$ nên hàng trăm chọn tùy ý. Mỗi hàng sau bớt đi một lựa chọn.
+3 Tính $6\cdot5\cdot4$.
+B Bạn đã cho phép các chữ số trùng nhau. ;; 6^3
+C Bạn mới cho hàng chục khác hàng trăm, còn hàng đơn vị thì chọn tùy ý. ;; 6*5*6
+D Tính lần lượt $6\cdot5=30$ rồi nhân với $4$. Số $240$ gấp đôi kết quả này. ;; 2*6*5*4
+#068
+1 Đếm trên hình số con đường nối từng cặp thành phố liền nhau. Đi từ $A$ đến $D$ qua mấy chặng?
+2 Ba chặng nối tiếp nhau: $A$ đến $B$, $B$ đến $C$, $C$ đến $D$. Dùng quy tắc nhân.
+3 Trên hình có $4$ đường nối $A$ với $B$, $2$ đường nối $B$ với $C$, $3$ đường nối $C$ với $D$. Nhân ba số.
+A Bạn đã cộng số đường của ba chặng. Phải đi hết cả ba chặng nên dùng phép nhân. ;; 4+2+3
+B Số cách đi phải chia hết cho $4$, vì chặng đầu có $4$ đường. Số $10$ thì không.
+C Số cách đi phải chia hết cho $4$, vì chặng đầu có $4$ đường. Số $18$ thì không.
+#069
+1 Chuyến đi gồm lượt đi và lượt về. Đếm số cách của lượt đi trước.
+2 Lượt đi qua ba chặng có $4$, $2$ và $3$ con đường. Lượt về cũng chọn tùy ý trên các con đường đó.
+3 Lượt đi có $4\cdot2\cdot3$ cách, lượt về cũng vậy. Nhân hai lượt.
+A Kết quả là bình phương của số cách đi một lượt. $1296=36^2$, trong khi một lượt có $4\cdot2\cdot3$ cách.
+B Kết quả là bình phương của số cách đi một lượt. $784=28^2$, trong khi một lượt có $4\cdot2\cdot3$ cách.
+D Kết quả là bình phương của số cách đi một lượt. $324=18^2$, trong khi một lượt có $4\cdot2\cdot3$ cách.
+#076,132
+1 Hai bạn trực nhật có vai trò khác nhau không? Chọn An rồi Bình với chọn Bình rồi An có là hai cách khác nhau?
+2 Không phân biệt thứ tự nên dùng tổ hợp chập $2$.
+#076
+3 Tính $C_7^2=\d{7\cdot6}{2}$.
+B Bạn đã tính cả thứ tự. Mỗi nhóm hai bạn bị đếm hai lần. ;; 7*6
+C Bạn đã nhân $7$ với $2$. Số cách chọn nhóm phải tính bằng tổ hợp. ;; 7*2
+D Bạn đã cho phép chọn một bạn hai lần và tính cả thứ tự. ;; 7^2
+#132
+3 Tính $C_{12}^2=\d{12\cdot11}{2}$.
+A Đây là số học sinh cần chọn, không phải số cách chọn.
+B Đây là số học sinh của tổ. Đề hỏi số cách chọn hai người.
+C Bạn đã tính cả thứ tự. Mỗi nhóm hai người bị đếm hai lần. ;; 12*11
+#077,120
+1 Đổi chỗ người nhất và người nhì thì có được kết quả khác không? Từ đó chọn tổ hợp hay chỉnh hợp.
+2 Ba vị trí khác nhau nên thứ tự quan trọng. Dùng chỉnh hợp chập $3$.
+#077
+3 Vị trí nhất có $8$ khả năng, vị trí nhì còn $7$, vị trí ba còn $6$. Nhân lại.
+A Bạn dùng tổ hợp nên chưa phân biệt nhất, nhì, ba. ;; C(8,3)
+C Bạn đã cho phép một người đạt nhiều vị trí. ;; 8^3
+D Đây là số cách xếp ba người đã chọn sẵn. Còn phải chọn ba người trong tám người. ;; P(3)
+#120
+3 Giải nhất có $20$ khả năng, giải nhì còn $19$, giải ba còn $18$. Nhân lại.
+A Bạn dùng tổ hợp nên chưa phân biệt nhất, nhì, ba. ;; C(20,3)
+C Riêng giải nhất đã có $20$ khả năng nên kết quả phải lớn hơn $1$ rất nhiều.
+D Riêng giải nhất đã có $20$ khả năng nên kết quả phải lớn hơn $3$ rất nhiều.
+#078
+1 Chọn $3$ phần tử trong $10$ phần tử thì còn lại bao nhiêu phần tử không được chọn?
+2 Tính chất đối xứng: mỗi cách chọn $k$ phần tử ứng với một cách bỏ lại $n-k$ phần tử.
+3 Với $n=10$ và $k=3$, tính $n-k$. Tìm phương án dùng tổ hợp với chỉ số đó.
+A Đây là chỉnh hợp, có kể thứ tự nên lớn hơn nhiều so với tổ hợp.
+B Chỉ số dưới đã đổi thành $7$. Số phần tử ban đầu phải giữ nguyên là $10$.
+D Công thức tổ hợp là $\d{10!}{3!\cdot7!}$. Phương án này thiếu $7!$ ở mẫu.
+#079
+1 Nối hai đỉnh bất kì thì được một cạnh hoặc một đường chéo. Bạn đếm tất cả các đoạn trước.
+2 Số đoạn nối hai đỉnh là $C_{10}^2$. Trong đó có $10$ cạnh.
+3 Lấy $\d{10\cdot9}{2}$ trừ đi số cạnh.
+A Đây là số đoạn nối hai đỉnh, gồm cả $10$ cạnh. ;; C(10,2)
+C Bạn đã tính cả thứ tự hai đỉnh và chưa bỏ các cạnh. ;; 10*9
+D Bạn đã bỏ $10$ cạnh từ $90$, nhưng $90$ đã tính mỗi đoạn hai lần. ;; 10*9-10
+#080
+1 Tính lại từng giai thừa. Nhớ $n!$ là tích các số từ $1$ đến $n$.
+2 $\binom52=\d{5!}{2!\cdot3!}$. Kiểm tra từng số xuất hiện trong công thức này.
+3 Viết $2!$ thành tích rồi so với giá trị ghi trong lời giải.
+A $5!=5\cdot4\cdot3\cdot2\cdot1=120$. Bước này đúng.
+C $3!=3\cdot2\cdot1=6$. Bước này đúng.
+D $5-2=3$. Bước này đúng.
+#081,099
+1 Ba chức vụ khác nhau. Đổi chức của hai người thì có được cách chọn khác không?
+#081
+2 Thứ tự quan trọng nên dùng chỉnh hợp chập $3$ của $37$ phần tử.
+3 Lớp trưởng có $37$ cách chọn, lớp phó còn $36$, bí thư còn $35$. Nhân lại.
+A Bạn dùng tổ hợp nên chưa phân biệt ba chức vụ. ;; C(37,3)
+C Kết quả phải chia hết cho $37$, $36$ và $35$. Số $5234$ thì không.
+D Đây là số cách chia chức cho ba người đã chọn sẵn. Còn phải chọn ba người trong lớp. ;; P(3)
+#099
+2 Thứ tự quan trọng nên dùng chỉnh hợp. Có $40$ học sinh và $3$ chức vụ.
+3 Kí hiệu chỉnh hợp là chữ $A$, số phần tử viết ở dưới, số vị trí viết ở trên.
+A Đây là số cách chia chức cho ba người đã chọn sẵn. Còn phải chọn ba người trong lớp.
+C Tổ hợp không phân biệt thứ tự. Ở đây ba chức vụ khác nhau.
+D Đây là số cách xếp cả $40$ học sinh. Chỉ cần $3$ vị trí.
+#082
+1 Ba bạn nữ ngồi liền nhau thì có thể coi như một khối. Khi đó hàng có mấy phần tử?
+2 Có $5$ nam và một khối nữ. Xếp các phần tử này, rồi xếp thứ tự bên trong khối.
+3 Đếm số phần tử cần xếp gồm $5$ nam và $1$ khối. Trong khối có $3!$ cách xếp ba bạn nữ. Nhân lại.
+A $5!$ chỉ xếp năm bạn nam. Khối nữ cũng là một phần tử nên phải xếp nhiều hơn.
+B Đây là số cách xếp $8$ người tùy ý, chưa dùng điều kiện ba bạn nữ ngồi liền nhau.
+D Nhân với $2$ nghĩa là khối nữ chỉ đứng ở một trong hai đầu hàng. Khối này có thể đứng xen giữa những bạn nam.
+#083,084
+1 Thử công thức với một trường hợp nhỏ, chẳng hạn $n=4$ và $k=2$. Đếm trực tiếp số nhóm $2$ phần tử.
+2 Chỉnh hợp là $\d{n!}{(n-k)!}$. Tổ hợp không kể thứ tự nên phải chia thêm cho số cách xếp $k$ phần tử.
+#083
+3 Với $n=4$, $k=2$ có $6$ nhóm. Tính giá trị từng công thức rồi so với $6$.
+B Tử và mẫu bị đảo vai trò của $n$ và $k$. Với $n=4$, $k=2$ thì công thức cho $\d{2}{48}$, nhỏ hơn $1$.
+C Với $n=4$, $k=2$ công thức này cho $\d{2!}{2!}=1$, khác số nhóm đếm được.
+D Đây là công thức chỉnh hợp $A_n^k$, có kể thứ tự.
+#084
+3 Đề hỏi tổ hợp. Kiểm tra cả kí hiệu lẫn công thức với $n=4$, $k=2$.
+A Công thức này đúng cho chỉnh hợp, có kể thứ tự. Đề hỏi tổ hợp.
+C Kí hiệu là tổ hợp nhưng công thức lại của chỉnh hợp, còn thiếu $k!$ ở mẫu.
+D Kí hiệu này chỉ chỉnh hợp. Công thức $(n+k)!$ cũng không đúng cho chỉnh hợp.
+#085,107
+1 Ba học sinh được chọn có vai trò như nhau. Thứ tự chọn có quan trọng không?
+2 Không phân biệt thứ tự nên dùng tổ hợp chập $3$ của $40$ phần tử.
+3 Tính $C_{40}^3=\d{40\cdot39\cdot38}{3!}$.
+#085
+A Bạn dùng chỉnh hợp nên đã tính cả thứ tự. Còn phải chia cho $3!$. ;; A(40,3)
+B Bạn đã nhân $40$ với $3$. Số cách chọn nhóm phải tính bằng tổ hợp. ;; 40*3
+D Riêng những nhóm có một học sinh cho trước đã là $C_{39}^2=741$. Kết quả phải lớn hơn $49$ rất nhiều.
+#107
+B Bạn dùng chỉnh hợp nên đã tính cả thứ tự. Còn phải chia cho $3!$. ;; A(40,3)
+C Đây là số cách chọn ba nữ. Đề không yêu cầu cả ba đều là nữ. ;; C(25,3)
+D Đây là số cách chọn ba nam. Đề không yêu cầu cả ba đều là nam. ;; C(15,3)
+#086
+1 “Có cả nam và nữ” gồm những cơ cấu nào? Hoặc bạn đếm phần trái lại rồi trừ đi.
+2 Có hai cơ cấu: $1$ nữ và $2$ nam, hoặc $2$ nữ và $1$ nam. Mỗi cơ cấu dùng quy tắc nhân.
+3 Tính $C_2^1\cdot C_5^2+C_2^2\cdot C_5^1$.
+B Đây mới là trường hợp $1$ nữ và $2$ nam. Còn trường hợp $2$ nữ và $1$ nam. ;; 2*C(5,2)
+C Đây là số cách chọn ba người bất kì. Còn phải bỏ những nhóm toàn nam. ;; C(7,3)
+D Đây là số người trong nhóm, không phải số cách chọn.
+#087
+1 Đếm trực tiếp có nhiều trường hợp. Bạn thử lấy tất cả rồi bỏ những cách thiếu ít nhất một lớp.
+2 Có $C_9^5$ cách chọn tùy ý. Chọn $5$ người thì phải có ít nhất hai lớp, nên chỉ có thể thiếu đúng một lớp.
+3 Thiếu lớp 12C có $C_7^5$ cách, thiếu lớp 12B có $C_6^5$ cách, thiếu lớp 12A có $C_5^5$ cách. Trừ cả ba số.
+A Thử lại: số cách phải bỏ là $C_7^5+C_6^5+C_5^5=28$. Lấy $126-28$ thì khác $120$.
+C Chọn tùy ý chỉ có $C_9^5=126$ cách. Thêm điều kiện thì không thể tới $150$.
+D Chọn tùy ý chỉ có $C_9^5=126$ cách. Thêm điều kiện thì không thể tới $360$.
+#088,131
+1 Xếp mọi người vào hàng, mỗi người một chỗ. Người thứ nhất có mấy chỗ, người thứ hai còn mấy chỗ?
+#088
+2 Mỗi cách xếp $n$ người thành một hàng là một hoán vị của $n$ phần tử.
+3 Tích các số giảm dần từ $8$ đến $1$ viết gọn bằng kí hiệu nào?
+B Chỉ cần đổi chỗ hai người đã được cách xếp khác. Số cách phải nhiều hơn $1$.
+C Đây mới là số chỗ cho người thứ nhất. Còn phải xếp những người khác.
+D $8^8$ cho phép nhiều người ở cùng một chỗ. Mỗi chỗ chỉ có một người.
+#131
+2 Mỗi cách xếp $5$ người thành một hàng là một hoán vị của $5$ phần tử.
+3 Tính $5\cdot4\cdot3\cdot2\cdot1$.
+A Bạn đã nhân $5$ với $5$. Phải nhân lần lượt số chỗ còn lại cho từng người. ;; 5*5
+B Đây là $6!$. Chỉ có $5$ học sinh. ;; P(6)
+C Đây là số cách chọn hai người trong năm người, hoặc $5\cdot2$. Đề yêu cầu xếp cả năm người. ;; C(5,2)
+#089
+1 Tổ trưởng và tổ phó là hai chức khác nhau. Đổi chức của hai người thì có được cách khác không?
+2 Thứ tự quan trọng nên dùng chỉnh hợp. Có $9$ người và $2$ chức.
+3 Tổ trưởng có $9$ cách chọn, tổ phó còn $8$ cách. Tích này là chỉnh hợp chập mấy của mấy?
+A $2^9$ là số cách khi mỗi người trong $9$ người chọn một trong hai khả năng. Đề khác hẳn.
+B Tổ hợp không phân biệt thứ tự. Ở đây hai chức khác nhau.
+C $9^2$ cho phép một người giữ cả hai chức.
+#090
+1 Có đúng $5$ chữ số và số cần lập cũng có $5$ chữ số khác nhau. Vậy phải dùng hết các chữ số.
+2 Mỗi số là một cách xếp thứ tự các chữ số của $X$, tức là một hoán vị.
+3 Hàng đầu có $5$ cách chọn, mỗi hàng sau bớt đi một. Viết tích này bằng kí hiệu giai thừa.
+A Chỉ có $5$ chữ số để xếp. $30!$ là số cách xếp $30$ phần tử.
+B Chỉ có $5$ chữ số để xếp. $11!$ là số cách xếp $11$ phần tử.
+D Chỉ có $5$ chữ số để xếp. $6!$ là số cách xếp $6$ phần tử.
+#091
+1 Danh sách có thứ tự đá. Đổi thứ tự hai cầu thủ thì có được danh sách khác không?
+2 Thứ tự quan trọng nên dùng chỉnh hợp chập $3$ của $7$ phần tử.
+3 Lượt đầu có $7$ cách chọn, lượt sau còn $6$, lượt cuối còn $5$. Nhân lại.
+A Kết quả là tích của ba số nguyên liên tiếp $7\cdot6\cdot5$. Tính $7\cdot6=42$ rồi nhân tiếp thì lớn hơn $70$.
+B Bạn đã tính $3^7$. Mỗi lượt đá chọn một cầu thủ chưa đá. ;; 3^7
+C Bạn đã tính $7^7$. Chỉ có ba lượt đá và mỗi cầu thủ đá một lần. ;; 7^7
+#092
+1 Có điều kiện ở hai vị trí: chữ số đầu lẻ, chữ số cuối chẵn. Bạn chọn hai vị trí này trước.
+2 Chữ số đầu có $5$ cách chọn, chữ số cuối có $5$ cách. Hai chữ số này luôn khác nhau vì một lẻ, một chẵn.
+3 Còn $8$ chữ số cho $4$ vị trí giữa, có $A_8^4$ cách. Nhân với $5\cdot5$.
+A Bạn mới nhân với $5$ một lần. Cả chữ số đầu và chữ số cuối đều có $5$ cách chọn. ;; 5*A(8,4)
+C Tích là $25\cdot A_8^4$ nên phải chia hết cho $25$. Số $60480$ thì không.
+D Bạn đã bỏ chữ số $0$ ở hàng đơn vị. Số chẵn được tận cùng bằng $0$. ;; 5*4*A(8,4)
+#093,103
+1 Vectơ có điểm đầu và điểm cuối. Đổi chỗ hai điểm thì có được vectơ khác không?
+#093
+2 Thứ tự quan trọng nên mỗi vectơ khác vectơ-không ứng với một chỉnh hợp chập $2$.
+3 Điểm đầu có $10$ cách chọn, điểm cuối còn $9$ cách. Tích này viết bằng kí hiệu nào?
+A $10!$ là số cách xếp cả mười điểm. Mỗi vectơ chỉ cần hai điểm.
+B Tổ hợp đếm số đoạn thẳng. Mỗi đoạn cho hai vectơ ngược hướng nhau.
+C Đây là số điểm. Từ mỗi điểm vẽ được nhiều vectơ.
+#103
+2 Thứ tự quan trọng nên mỗi vectơ ứng với một chỉnh hợp chập $2$ của $6$ điểm.
+3 Điểm đầu có $6$ cách chọn, điểm cuối còn $5$ cách. Nhân lại.
+A Đây là số đoạn thẳng. Mỗi đoạn cho hai vectơ ngược hướng nhau. ;; C(6,2)
+B Bạn đã nhân $6$ với $2$. Với mỗi điểm đầu có $5$ cách chọn điểm cuối. ;; 6*2
+C Mỗi điểm chỉ là điểm đầu của $5$ vectơ. Có $6$ điểm nên kết quả nhỏ hơn $1440$ rất nhiều.
+#094
+1 Ở mỗi chỗ một nam ngồi cạnh một nữ thì hai người đó phải là vợ chồng. Bạn chia hàng thành các đoạn toàn nam và toàn nữ.
+2 Tại chỗ giáp ranh giữa đoạn nam và đoạn nữ là một cặp vợ chồng. Mỗi người chỉ ngồi cạnh nhiều nhất hai người.
+3 Xét theo số chỗ giáp ranh, từ $1$ đến $7$. Trong mỗi trường hợp, đếm cách chia đoạn rồi đếm cách xếp các cặp.
+B Riêng kiểu xếp các cặp liền nhau, mỗi cặp ngồi cạnh nhau, đã cho nhiều hơn $18$ cách.
+C $8!$ là số cách xếp tùy ý. Điều kiện của đề loại đi rất nhiều cách.
+D Mỗi cách xếp tương ứng với việc hoán đổi $4$ cặp nên kết quả phải chia hết cho $4!=24$. Số $604$ thì không.
+#095
+1 Số chẵn có chữ số cuối chẵn. Chữ số $0$ ở cuối và khác $0$ ở cuối có cần tách ra không?
+2 Nếu cuối là $0$ thì hai chữ số đầu chọn tùy ý trong $9$ chữ số. Nếu cuối khác $0$ thì chữ số đầu còn phải tránh $0$.
+3 Cuối là $0$: $9\cdot8$ số. Cuối khác $0$: $4\cdot8\cdot8$ số. Cộng hai trường hợp.
+A Có tất cả $9\cdot9\cdot8=648$ số có ba chữ số khác nhau. Trong đó số các số lẻ là $5\cdot8\cdot8=320$, phần còn lại nhỏ hơn $500$.
+B Có tất cả $648$ số có ba chữ số khác nhau, trong đó $320$ số lẻ. Hiệu của chúng không phải $405$.
+C Bạn chưa loại những số bắt đầu bằng $0$. ;; 5*9*8
+#096
+1 Hai bạn phải ngồi bên chẵn, hai bạn phải ngồi bên lẻ. Bạn xếp bốn người này trước.
+2 Bên chẵn có $3$ ghế cho $2$ bạn, có $A_3^2$ cách. Bên lẻ cũng vậy.
+3 Còn lại $2$ ghế cho hai bạn không có yêu cầu gì. Nhân số cách của ba bước.
+B Bạn mới xếp bốn người có yêu cầu. Hai bạn còn lại có thể đổi chỗ cho nhau. ;; A(3,2)*A(3,2)
+C Bạn dùng tổ hợp ở một bên nên chưa tính thứ tự ngồi. Các ghế khác số nên thứ tự có ý nghĩa. ;; C(3,2)*A(3,2)
+D Kết quả phải là tích của $A_3^2=6$, $6$ và $2$. Số $180$ không khớp.
+#097
+1 Chỉ có hai chữ số chẵn là $2$ và $4$. Đếm phần trái lại, tức là chúng đứng liền nhau, có dễ hơn không?
+2 Tất cả có $7!$ số. Khi $2$ và $4$ đứng liền nhau thì coi như một khối, có $2$ thứ tự bên trong.
+3 Số cách có khối là $2\cdot6!$. Lấy $7!$ trừ đi số này.
+B Đây là số các số có hai chữ số chẵn đứng liền nhau, đúng phần phải bỏ đi. ;; 2*P(6)
+C Đây là tất cả các số lập được. Còn phải bỏ những số có hai chữ số chẵn đứng liền nhau. ;; P(7)
+D Bạn mới trừ $6!$. Khối gồm $2$ và $4$ có hai thứ tự bên trong. ;; P(7)-P(6)
+#098
+1 Bạn tách thành hai phần: chọn hai chữ cái và chọn bốn chữ số. Hai phần độc lập với nhau.
+2 Hai chữ cái khác nhau có $26\cdot25$ cách. Với bốn chữ số, chọn vị trí cho hai chữ số lẻ trước.
+3 Phần chữ số: $C_4^2$ cách chọn vị trí, $5$ cách chọn chữ số lẻ, $5\cdot5$ cách chọn hai chữ số chẵn. Nhân tất cả.
+A Phần chữ số có $6\cdot5\cdot25=750$ cách. Kết quả là $650$ nhân với số này, lớn hơn phương án này nhiều.
+B Phần chữ số có $6\cdot5\cdot25=750$ cách. Kết quả là $650$ nhân với số này, lớn hơn phương án này nhiều.
+C Phần chữ số có $6\cdot5\cdot25=750$ cách. Kết quả là $650$ nhân với số này, lớn hơn phương án này nhiều.
+#100
+1 Bạn $C$ đã có chỗ cố định. Còn bao nhiêu người và bao nhiêu chỗ?
+2 Bốn người còn lại xếp vào bốn chỗ còn lại, đó là một hoán vị.
+3 Tính $4\cdot3\cdot2\cdot1$.
+A Đây là số cách xếp cả năm người tùy ý. Bạn $C$ đã phải ngồi giữa. ;; P(5)
+C Bạn đã lấy một nửa của $5!$. Bạn $C$ chỉ ngồi giữa ở một phần năm số cách. ;; P(5)/2
+D Bạn đã lấy $4\cdot4$. Phải nhân lần lượt số chỗ còn lại cho từng người. ;; 4*4
+#101,129
+1 Ba chữ số $1,2,3$ đứng liền nhau với $2$ ở giữa. Coi chúng như một khối, khối này có mấy dạng?
+2 Khối là $123$ hoặc $321$. Cần thêm $4$ chữ số từ bảy chữ số còn lại, trong đó có $0$.
+3 Chưa xét $0$ đứng đầu: $2\cdot C_7^4\cdot5!$ số. Bắt đầu bằng $0$: $2\cdot C_6^3\cdot4!$ số. Lấy hiệu.
+#101
+A Kết quả là hiệu của $2\cdot35\cdot120$ và $2\cdot20\cdot24$. Số hạng đầu đã là $8400$ nên hiệu lớn hơn $2942$.
+B Kết quả là hiệu của $2\cdot35\cdot120$ và $2\cdot20\cdot24$. Hiệu này lớn hơn $5880$.
+D Kết quả là hiệu của $2\cdot35\cdot120$ và $2\cdot20\cdot24$. Số hạng đầu đã là $8400$ nên hiệu lớn hơn $3204$.
+#129
+A Kết quả là hiệu của $2\cdot35\cdot120$ và $2\cdot20\cdot24$. Số hạng đầu đã là $8400$ nên hiệu lớn hơn $2942$.
+B Kết quả là hiệu của $2\cdot35\cdot120$ và $2\cdot20\cdot24$. Hiệu này lớn hơn $5880$.
+C Kết quả là hiệu của $2\cdot35\cdot120$ và $2\cdot20\cdot24$. Số hạng đầu đã là $8400$ nên hiệu lớn hơn $3204$.
+#104
+1 Giải nhất đã biết. Còn mấy giải và bao nhiêu vé có thể trúng các giải đó?
+2 Ba giải còn lại khác nhau nên thứ tự quan trọng. Dùng chỉnh hợp chập $3$ của $99$ phần tử.
+3 Tính $99\cdot98\cdot97$, làm lần lượt từng phép nhân.
+A Tính $99\cdot98=9702$ rồi nhân với $97$. Chữ số tận cùng phải là $2\cdot7=14$, tức $4$, nên số này sai.
+B Tính $99\cdot98=9702$ rồi nhân với $97$. Chữ số tận cùng phải là $2\cdot7=14$, tức $4$, nên số này sai.
+D Bạn dùng tổ hợp nên chưa phân biệt giải nhì, ba, tư. ;; C(99,3)
+#105
+1 Chỉ quan tâm đến thứ tự của hai học sinh lớp A và ba học sinh lớp B. Học sinh lớp C đứng xen vào đâu cũng được.
+2 Xét riêng $5$ người lớp A và lớp B: hai người lớp A phải đứng liền nhau trong thứ tự này. Khối đó có $2\cdot4!$ cách xếp.
+3 Có $5!$ thứ tự của năm người ấy, trong đó $2\cdot4!$ thứ tự thỏa mãn. Nhân tỉ số này với $9!$.
+A Tỉ số thỏa mãn là $\d{48}{120}$. Phương án này ứng với tỉ số $\d{2}{9}$.
+B Tỉ số thỏa mãn là $\d{48}{120}=\d{2}{5}$. Phương án này ứng với tỉ số $\d{3}{10}$.
+D Tỉ số thỏa mãn là $\d{48}{120}=\d{2}{5}$. Phương án này ứng với tỉ số $\d{3}{5}$, là phần không thỏa mãn.
+#108
+1 Phải chọn cả một nam và một nữ. Hai bước chọn này dùng quy tắc nào?
+2 Có $6$ học sinh nam và $9$ học sinh nữ. Mỗi bước chọn một người, hai bước nối tiếp nhau.
+3 Viết số cách của từng bước bằng tổ hợp chập $1$, rồi nối hai số bằng phép tính phù hợp.
+A Phép cộng dùng khi chỉ chọn một người. Ở đây phải chọn cả hai người.
+B $15$ là số người của cả tổ. Bước chọn nữ chỉ có $9$ khả năng.
+C $15$ là số người của cả tổ. Hơn nữa phải chọn cả hai người nên không dùng phép cộng.
+#109
+1 Đề có phân biệt bánh dẻo với bánh nướng khi lấy không? Có tất cả bao nhiêu chiếc bánh?
+2 Lấy $6$ chiếc trong $4+6$ chiếc bánh khác nhau, không kể thứ tự. Đó là tổ hợp.
+3 Dùng $C_{10}^6=C_{10}^4$ để tính cho gọn: $\d{10\cdot9\cdot8\cdot7}{4!}$.
+A Bạn tính lại $\d{10\cdot9\cdot8\cdot7}{24}$, tức $5040$ chia cho $24$. Kết quả không phải $240$.
+B Bạn dùng chỉnh hợp nên đã tính cả thứ tự lấy bánh. ;; A(10,6)
+C Bạn tính lại $\d{10\cdot9\cdot8\cdot7}{24}$, tức $5040$ chia cho $24$. Kết quả nhỏ hơn $14200$ rất nhiều.
+#110
+1 “Nhiều nhất một nữ” gồm những trường hợp nào?
+2 Có hai trường hợp: không có nữ, hoặc đúng một nữ. Mỗi trường hợp tính bằng tổ hợp.
+3 Tính $C_{25}^3+C_{25}^2\cdot C_{20}^1$.
+A Hai trường hợp cho $2300$ cách và $6000$ cách. Tổng của chúng nhỏ hơn $12102$.
+C Đây mới là trường hợp có đúng một nữ. Còn trường hợp cả ba là nam. ;; C(25,2)*20
+D Riêng trường hợp cả ba là nam đã có $2300$ cách. Kết quả phải lớn hơn $1200$.
+#111
+1 Có ba việc: chọn trưởng đoàn, chọn phó đoàn, chọn thành viên. Việc nào làm trước ảnh hưởng đến việc sau?
+2 Trưởng đoàn chọn trong $3$ bác sĩ, phó đoàn chọn trong $10$ y tá. Các thành viên chọn trong số y tá còn lại.
+3 Tính $3\cdot10\cdot C_9^5$.
+A $C_9^5=126$ nên kết quả là $30\cdot126$. Bạn nhân lại xem có ra $8730$ không.
+C $C_9^5=126$ nên kết quả là $30\cdot126$. Bạn nhân lại xem có ra $3870$ không.
+D $C_9^5=126$ nên kết quả là $30\cdot126$. Bạn nhân lại xem có ra $7830$ không.
+#112
+1 “Đúng hai màu” khá nhiều trường hợp. Bạn thử lấy tất cả rồi bỏ những cách chỉ có một màu và đủ ba màu.
+2 Tất cả có $C_{28}^3$ cách. Một màu: $C_7^3+C_9^3+C_{12}^3$ cách. Ba màu: $7\cdot9\cdot12$ cách.
+3 Lấy số cách chọn tùy ý trừ đi hai số còn lại.
+A Đây là số cách chọn ba quả bất kì. Còn phải bỏ những cách một màu và ba màu. ;; C(28,3)
+B Đây là số cách một màu cộng số cách ba màu, đúng phần phải bỏ đi. ;; C(7,3)+C(9,3)+C(12,3)+7*9*12
+C Tính lại: một màu có $339$ cách, ba màu có $756$ cách. Lấy $3276$ trừ cả hai số này.
+#113
+1 Hai bi khác màu thì có những cặp màu nào? Hoặc bạn lấy tất cả rồi bỏ những cặp cùng màu.
+2 Có ba cặp màu: đỏ và xanh, đỏ và vàng, xanh và vàng. Mỗi cặp dùng quy tắc nhân.
+3 Tính $3\cdot6+3\cdot9+6\cdot9$.
+A Bạn quên một cặp màu. Ba cặp cho $18$, $27$ và $54$ cách. ;; 18+54
+B Bạn quên cặp xanh và vàng. ;; 3*6+3*9
+C Đây là số cách lấy hai bi bất kì. Trong đó có những cặp cùng màu. ;; C(18,2)
+#114
+1 Lấy $5$ bóng mà loại I nhiều hơn loại II. Số bóng loại I có thể là bao nhiêu?
+2 Loại I có thể là $3$, $4$ hoặc $5$ bóng. Khi đó loại II là $2$, $1$ hoặc $0$ bóng.
+3 Tính $C_6^3\cdot C_8^2+C_6^4\cdot C_8^1+C_6^5$.
+B Lấy $5$ bóng bất kì trong $14$ bóng chỉ có $2002$ cách. Kết quả không thể là $6480$.
+C Bạn quên trường hợp cả $5$ bóng đều loại I. ;; C(6,3)*C(8,2)+C(6,4)*8
+D Lấy $5$ bóng bất kì trong $14$ bóng chỉ có $2002$ cách. Kết quả không thể là $6460$.
+#115
+1 Số tam giác và số đoạn thẳng tính theo $n$ thế nào? Thứ tự các đỉnh có quan trọng không?
+2 Số tam giác là $C_n^3$, số đoạn thẳng là $C_n^2$. Lập phương trình $C_n^3=3C_n^2$.
+3 Rút gọn: $\d{n(n-1)(n-2)}{6}=3\cdot\d{n(n-1)}{2}$. Chia hai vế cho $n(n-1)$ rồi tìm $n$.
+A Thử $n=7$: $C_7^3=35$ và $3C_7^2=63$. Hai số khác nhau.
+B Thử $n=12$: $C_{12}^3=220$ và $3C_{12}^2=198$. Hai số khác nhau.
+C Thử $n=9$: $C_9^3=84$ và $3C_9^2=108$. Hai số khác nhau.
+#116
+1 Chia theo số chữ số $1$ có mặt trong số đó. Nhiều nhất có thể có mấy chữ số $1$?
+2 Nếu có $k$ chữ số $1$ thì có $8-k$ chữ số $8$, tạo ra $9-k$ khoảng trống. Đặt $k$ chữ số $1$ vào các khoảng khác nhau.
+3 Số cách ứng với $k$ là $C_{9-k}^k$. Cộng các giá trị với $k$ từ $0$ đến $4$.
+A Bạn quên trường hợp không có chữ số $1$ nào, tức số gồm toàn chữ số $8$. ;; 8+21+20+5
+B Các trường hợp cho $1,8,21,20,5$ cách. Tổng của chúng nhỏ hơn $110$.
+D Các trường hợp cho $1,8,21,20,5$ cách. Tổng của chúng nhỏ hơn $108$.
+#117
+1 Phải lấy đủ ba màu và ba số khác nhau. Nên chọn màu có ít quả nhất trước hay sau?
+2 Chọn quả vàng trước. Quả đỏ phải tránh số của quả vàng, quả xanh phải tránh hai số đã dùng.
+3 Quả vàng có $4$ cách, quả đỏ còn $5-1$ cách, quả xanh còn $6-2$ cách. Nhân lại.
+B Chọn từ màu ít quả đến màu nhiều quả thì mỗi bước đều có $4$ cách. Tích ba bước nhỏ hơn $96$.
+C Kết quả này gấp đôi tích của ba bước chọn. Mỗi quả lấy ra đã có màu xác định nên không nhân thêm.
+D Kết quả này chỉ bằng một nửa tích của ba bước chọn. Mỗi bước đều có $4$ cách.
+#118
+1 Bức thư thứ nhất có mấy cách chọn tem? Bức thư thứ hai còn mấy cách?
+2 Mỗi cách dán ba con tem lên ba bức thư là một hoán vị.
+3 Tính $3\cdot2\cdot1$.
+A Đây mới là số cách chọn tem cho bức thư thứ nhất. Còn hai bức thư nữa.
+C Chỉ cần đổi tem của hai bức thư đã được cách dán khác. Số cách phải nhiều hơn $1$.
+D $2!$ mới xếp hai con tem. Có ba con tem và ba bức thư.
+#119
+1 Hai quả cùng màu thì có thể cùng trắng hoặc cùng đen. Hai trường hợp này có trùng nhau không?
+2 Cùng trắng có $C_6^2$ cách, cùng đen có $C_4^2$ cách. Hai trường hợp tách rời nên cộng.
+3 Tính $\d{6\cdot5}{2}+\d{4\cdot3}{2}$.
+B Bạn đã tính cả thứ tự lấy hai quả. ;; 6*5+4*3
+C Đây là số quả cầu trong hộp, không phải số cách lấy hai quả. ;; 6+4
+D Đây là số cách lấy hai quả khác màu. ;; 6*4
+#121
+1 Hình chữ nhật nội tiếp đường tròn thì hai đường chéo có gì đặc biệt?
+2 Hai đường chéo của nó là hai đường kính của đường tròn. Đa giác đều $20$ đỉnh có bao nhiêu đường kính nối hai đỉnh?
+3 Có $10$ đường kính. Chọn hai đường kính thì được một hình chữ nhật, không kể thứ tự.
+A Có $10$ đường kính. Số cách chọn hai đường kính nhỏ hơn $60$.
+B Có $10$ đường kính. Số cách chọn hai đường kính là $\d{10\cdot9}{2}$, khác $38$.
+D Có $10$ đường kính. Số cách chọn hai đường kính là $\d{10\cdot9}{2}$, khác $30$.
+#122
+1 Lấy tất cả cách chọn $5$ người rồi bỏ những cách có cặp vợ chồng. Có thể có mấy cặp trong $5$ người?
+2 Có đủ một cặp cho trước: chọn thêm $3$ người trong $20$ người. Có cả hai cặp: chọn thêm $1$ người trong $18$ người.
+3 Lấy $C_{22}^5-2C_{20}^3+C_{18}^1$. Số cuối được cộng lại vì những cách có cả hai cặp đã bị trừ hai lần.
+A Bạn chưa cộng lại $18$ cách có cả hai cặp vợ chồng, chúng đã bị trừ hai lần. ;; C(22,5)-2*C(20,3)
+B Ba số trong phép tính là $26334$, $2280$ và $18$. Kết quả phải là số chẵn.
+C Bạn đã cộng $18$ hai lần. Những cách có cả hai cặp chỉ cần cộng lại một lần. ;; C(22,5)-2*C(20,3)+2*18
+#123
+1 “Có học sinh cả ba tổ và nhiều nhất $2$ học sinh tổ 1” nghĩa là số học sinh tổ 1 có thể bằng bao nhiêu?
+2 Tổ 1 có $1$ hoặc $2$ người. Những người còn lại chọn trong $10$ học sinh của tổ 2 và tổ 3.
+3 Tính $C_5^1\cdot C_{10}^9+C_5^2\cdot C_{10}^8$. Kiểm tra: chọn $8$ hay $9$ người trong hai tổ thì luôn có đủ cả hai tổ.
+A Riêng trường hợp tổ 1 có $1$ người đã là $5\cdot10=50$ cách. Trường hợp kia lớn hơn nhiều.
+B Đây mới là trường hợp tổ 1 có $1$ người. Còn trường hợp có $2$ người. ;; 5*C(10,9)
+C Hai trường hợp cho $50$ cách và $10\cdot45$ cách. Tổng của chúng không phải $506$.
+#124
+1 Mỗi đứa trẻ ngồi giữa hai phụ nữ. Vậy nên xếp ai trước để tạo chỗ cho hai đứa trẻ?
+2 Xếp $4$ phụ nữ trước, tạo ba khoảng giữa. Hai đứa trẻ ở hai khoảng khác nhau, đàn ông không được chen vào khoảng có trẻ.
+3 Chọn khoảng cho trẻ: $A_3^2$ cách. Đàn ông còn ba chỗ: hai đầu hàng và khoảng giữa còn lại. Nhân $4!$, $A_3^2$ và $3!$.
+A Tích ba bước là $24\cdot6\cdot6$. Phương án này chỉ bằng một phần ba tích đó.
+C Đây mới là số cách xếp bốn người phụ nữ. Còn phải xếp hai đứa trẻ và ba người đàn ông. ;; P(4)
+D Tích ba bước là $24\cdot6\cdot6$. Phương án này chỉ bằng hai phần ba tích đó.
+#125
+1 Điều kiện “mỗi loại còn ít nhất một” nghĩa là không được tặng hết loại nào. Bạn đếm phần trái lại thử.
+2 Chọn $5$ món trong $10$ có $C_{10}^5$ cách. Không thể tặng hết hai loại cùng lúc, vì cần ít nhất $6$ món.
+3 Bỏ $C_6^1$ cách hết cặp sách, $C_7^2$ cách hết hộp bút, $C_7^2$ cách hết vở. Nhân số còn lại với $5!$.
+A Đây mới là số cách chọn $5$ món quà. Các học sinh khác nhau nên còn phải nhân với $5!$. ;; C(10,5)-C(6,1)-2*C(7,2)
+C $720=6!$. Kết quả là số cách chọn quà nhân với $5!=120$, lớn hơn nhiều.
+D $2520$ là $21\cdot120$, tức chỉ tính những cách tặng hết một loại. Đó là phần phải bỏ đi. ;; C(7,2)*P(5)
+#126
+1 Không có hai bạn nữ đứng cạnh nhau thì giữa hai bạn nữ phải có bạn nam. Nên xếp ai trước?
+2 Xếp $5$ bạn nam trước, có $5!$ cách. Năm bạn nam tạo ra $6$ chỗ trống, tính cả hai đầu hàng.
+3 Đặt $3$ bạn nữ vào $3$ trong $6$ chỗ trống, có kể thứ tự. Nhân $5!$ với $A_6^3$.
+A Kết quả phải là $120$ nhân với $A_6^3=120$. Phương án này nhỏ hơn nhiều.
+B Kết quả phải là $120$ nhân với $A_6^3=120$. Phương án này nhỏ hơn nhiều.
+D Kết quả phải là $120$ nhân với $A_6^3=120$. Phương án này nhỏ hơn.
+#127
+1 Tổng chia hết cho $3$ phụ thuộc vào số dư của từng số khi chia cho $3$. Bạn chia $20$ số thành ba nhóm.
+2 Nhóm chia hết cho $3$ có $6$ số, nhóm dư $1$ có $7$ số, nhóm dư $2$ có $7$ số. Tổng chia hết khi ba số cùng nhóm hoặc mỗi nhóm một số.
+3 Tính $C_6^3+C_7^3+C_7^3+6\cdot7\cdot7$.
+A Bốn số hạng là $20$, $35$, $35$ và $294$. Tổng của chúng không phải $390$.
+B Riêng trường hợp mỗi nhóm một số đã có $294$ cách. Kết quả phải lớn hơn $120$.
+D Bốn số hạng là $20$, $35$, $35$ và $294$. Tổng của chúng nhỏ hơn $502$.
+#128
+1 Tam giác cân được xác định bởi đỉnh cân và hai đỉnh đối xứng nhau. Với mỗi đỉnh cân có mấy cặp như vậy?
+2 Với mỗi đỉnh, $14$ đỉnh còn lại chia thành $7$ cặp đối xứng. Tam giác đều cũng là tam giác cân nên phải xét riêng.
+3 Có $15\cdot7$ lượt đếm. Có $5$ tam giác đều, mỗi tam giác đã được đếm $3$ lần. Trừ phần này đi.
+A Có $15\cdot7=105$ lượt đếm, phải bỏ $5\cdot3$ lượt của tam giác đều. Kết quả lớn hơn $64$.
+B Có $15\cdot7=105$ lượt đếm, phải bỏ $5\cdot3$ lượt của tam giác đều. Kết quả lớn hơn $70$.
+C Có $15\cdot7=105$ lượt đếm, phải bỏ $5\cdot3$ lượt của tam giác đều. Kết quả lớn hơn $72$.
+#130
+1 Tam giác tù nội tiếp đường tròn thì ba đỉnh nằm gọn trong một nửa đường tròn. Bạn chọn đỉnh đầu tiên theo một chiều quay.
+2 Lấy một đỉnh $A$. Đi theo chiều kim đồng hồ, có $49$ đỉnh nằm trong nửa đường tròn mở bắt đầu từ $A$.
+3 Chọn hai đỉnh trong $49$ đỉnh đó thì được một tam giác tù. Nhân $C_{49}^2$ với số cách chọn $A$.
+A Kết quả là $100\cdot C_{49}^2$ với $C_{49}^2=1176$. Phương án này chỉ bằng một nửa.
+B Đây mới là số tam giác ứng với một đỉnh $A$. Có $100$ cách chọn $A$. ;; C(49,2)
+C Kết quả này gấp đôi số đúng. Nếu đi cả hai chiều quay thì mỗi tam giác bị đếm hai lần. ;; 2*100*C(49,2)
+#133
+1 Có $5$ ghế cho $4$ người. Người thứ nhất có mấy ghế để chọn, người thứ hai còn mấy ghế?
+2 Các ghế khác nhau, các người khác nhau. Đó là chỉnh hợp chập $4$ của $5$ phần tử.
+3 Tính $5\cdot4\cdot3\cdot2$.
+B Bạn mới xếp hai người. Còn hai người nữa. ;; 5*4
+C Bạn đã cộng số người với số ghế. Phải nhân số cách chọn ghế của từng người. ;; 5+4
+D Đây là số cách chọn hai ghế trong năm ghế. Phải xếp bốn người vào bốn ghế có thứ tự. ;; C(5,2)
+#106
+1 Tô lần lượt từng ô. Mỗi ô có $4$ cạnh, gồm hai màu, mỗi màu trên hai cạnh.
+2 Ô đầu tiên có $3\cdot6=18$ cách. Ô kề đã biết một cạnh thì chọn màu thứ hai và chọn cạnh cùng màu, có $2\cdot3$ cách.
+3 Tô ô giữa hàng trên, rồi ba ô kề với nó. Hai ô góc dưới đã biết hai cạnh nên mỗi ô có $2$ cách. Nhân tất cả.
+A Kết quả phải là $18\cdot6^3\cdot2^2$. Số $4374$ không chia hết cho $4$ nên không khớp.
+B Kết quả phải là $18\cdot6^3\cdot2^2$. Số $139968$ là $18\cdot6^5$, chưa xét hai ô đã biết hai cạnh. ;; 18*6^5
+C Kết quả phải là $18\cdot6^3\cdot2^2$. Phương án này nhỏ hơn nhiều.
+#134
+1 Dấu của các số hạng trong $(x-1)^4$ thay đổi thế nào? Hệ số lấy từ hàng nào của tam giác Pascal?
+2 Hàng thứ tư của tam giác Pascal là $1,4,6,4,1$. Trong $(x-1)^4$ thì lũy thừa lẻ của $-1$ mang dấu âm.
+3 Viết $x^4$ rồi giảm dần số mũ, dấu cộng và dấu trừ đan xen nhau. Kiểm tra bằng cách thay $x=1$.
+B Đây là $(x+1)^4$. Thay $x=1$ được $16$, trong khi $(1-1)^4=0$.
+C Lũy thừa của một hiệu không bằng hiệu hai lũy thừa. Thay $x=2$: $(2-1)^4=1$ còn $2^4-1=15$.
+D Số hạng chứa $x^2$ là $6x^2\cdot(-1)^2$ nên mang dấu dương. Số hạng cuối $(-1)^4$ cũng vậy.
+#135
+1 Viết số hạng tổng quát của $(2x+1)^4$. Số mũ của $x$ bằng $3$ khi nào?
+2 Số hạng chứa $x^3$ là $C_4^1(2x)^3\cdot1$. Nhớ lũy thừa áp dụng cho cả số $2$.
+3 Tính $4\cdot2^3$.
+A Đây mới là $C_4^1$. Còn phải nhân với $2^3$. ;; 4
+B Đây mới là $2^3$. Còn phải nhân với $C_4^1$. ;; 2^3
+C Bạn đã tính $4\cdot6$, hoặc $C_4^2\cdot2^2$ là hệ số của $x^2$. Đề hỏi $x^3$. ;; 6*2^2
+#136
+1 Trong số hạng không chứa $x$ thì các lũy thừa của $x$ triệt tiêu hết. Viết số hạng tổng quát trước.
+2 Số hạng tổng quát là $C_4^k x^{4-k}\left(-\d{2}{x}\right)^k$. Số mũ của $x$ là $4-2k$.
+3 Cho $4-2k=0$ để tìm $k$. Thay vào $C_4^k(-2)^k$.
+A Bạn xem lại dấu: $(-2)^2$ là số dương. ;; -6*2^2
+B Đây mới là $C_4^2$. Còn phải nhân với $(-2)^2$. ;; C(4,2)
+C Bạn mới nhân $C_4^2$ với $2$. Phải nhân với $(-2)^2$. ;; 6*2
+#137,153,173
+1 Không cần khai triển. Thay $x$ bằng số nào thì mỗi số hạng $a_kx^k$ chỉ còn lại $a_k$?
+2 Khi $x=1$ thì mọi lũy thừa của $x$ đều bằng $1$. Giá trị của đa thức chính là tổng các hệ số.
+#137
+3 Thay $x=1$ vào $(2x-3)^5$: tính $2-3$ rồi nâng lên lũy thừa bậc $5$. Chú ý dấu.
+B Cơ số sau khi thay là $2\cdot1-3=-1$. Lũy thừa bậc lẻ của số âm mang dấu âm.
+C Đây là $(2+3)^5$. Trong đề là dấu trừ. ;; (2+3)^5
+D Đây là $(-3)^5$, hệ số tự do. Đề hỏi tổng tất cả các hệ số. ;; (-3)^5
+#153
+3 Thay $x=1$ vào $(1-2x)^4$: tính $1-2$ rồi nâng lên lũy thừa bậc $4$.
+B Cơ số sau khi thay là $1-2=-1$. Lũy thừa bậc chẵn thì mang dấu dương.
+C Đây là $(1+2)^4$. Trong đề là dấu trừ. ;; (1+2)^4
+D Lũy thừa bậc $4$ của một số thực không thể âm.
+#173
+3 Thay $x=1$ vào $(2-3x)^4$: tính $2-3$ rồi nâng lên lũy thừa bậc $4$.
+A Kết quả phải là lũy thừa bậc $4$ của $2-3$. Số $9$ không phải như vậy.
+B Kết quả phải là lũy thừa bậc $4$ của $2-3$. Số $6$ không phải như vậy.
+C Kết quả phải là lũy thừa bậc $4$ của $2-3$. Số $3$ không phải như vậy.
+#138
+1 Tính lại từng số hạng của $(x+2)^3$. Kiểm tra cả phép nhân các số.
+2 Số hạng thứ hai là $C_3^1x^2\cdot2$. Hệ số gồm hai thừa số là $3$ và $2$.
+3 Nhân $3$ với $2$ rồi so với kết quả ghi trong lời giải.
+A $C_3^1=3$. Bước này đúng.
+B $C_3^2=3$. Bước này đúng.
+D $2^3=8$ là số hạng tự do. Bước này đúng.
+#139,159,164
+1 Hệ số trong khai triển bậc $5$ lấy từ hàng nào của tam giác Pascal?
+#139
+2 Các hệ số là $1,5,10,10,5,1$. Trong $(x+y)^5$ hai số hạng đều mang dấu cộng.
+3 Thay $x=y=1$ thì tổng các hệ số phải bằng $2^5$. Dùng cách này để kiểm tra từng phương án.
+A Thay $x=y=1$ được $1+5-10+10-5+1=2$, khác $2^5$.
+B Mọi số hạng của $(x+y)^5$ đều mang dấu cộng. Phương án này có nhiều dấu trừ.
+D Đây là khai triển của $(x-y)^5$, dấu đan xen.
+#159
+2 Các hệ số là $1,5,10,10,5,1$. Trong $(x+1)^5$ hai số hạng đều mang dấu cộng.
+3 Thay $x=1$ thì tổng các hệ số phải bằng $2^5$. Dùng cách này để kiểm tra từng phương án.
+B Mọi số hạng của $(x+1)^5$ đều mang dấu cộng. Phương án này có dấu trừ.
+C Đây là khai triển của $(x-1)^5$, dấu đan xen.
+D Hệ số của $x^5$ phải là $1$. Các hệ số ở đây bị lệch một vị trí.
+#164
+2 Số hạng tổng quát là $C_5^k(2x)^{5-k}y^k$. Lũy thừa áp dụng cho cả số $2$.
+3 Tính lần lượt $1\cdot2^5$, $5\cdot2^4$, $10\cdot2^3$ và tiếp tục cho đến $y^5$.
+A Các số ở đây chỉ là lũy thừa của $2$. Còn phải nhân với $1,5,10,10,5,1$.
+C Số $2$ mới được tính một lần ở mỗi số hạng. Hệ số của $x^5$ phải là $2^5$.
+D Các hệ số ở giữa bị viết thừa chữ số $0$. Ví dụ $5\cdot2^4=80$.
+#140,142,143,145,149,150
+1 Thử khai triển $(a+b)^2$ rồi $(a+b)^3$. Số các số hạng liên hệ thế nào với số mũ?
+2 Khai triển $(a+b)^n$ có các số hạng ứng với $k=0,1,2,\ldots,n$. Đừng quên $k=0$.
+#140
+3 Ở đây $n=6$. Đếm các giá trị của $k$ từ $0$ đến $6$.
+A Đây là số mũ. Còn thêm số hạng ứng với $k=0$.
+C Số các số hạng nhiều hơn số mũ một đơn vị. Số $5$ còn nhỏ hơn số mũ.
+D Số các số hạng nhiều hơn số mũ một đơn vị. Số $4$ còn nhỏ hơn số mũ.
+#142
+3 Ở đây $n=5$. Đếm các giá trị của $k$ từ $0$ đến $5$.
+A Số các số hạng nhiều hơn số mũ một đơn vị. Số $4$ còn nhỏ hơn số mũ.
+B Số các số hạng nhiều hơn số mũ một đơn vị. Số $3$ còn nhỏ hơn số mũ.
+C Đây là số mũ. Còn thêm số hạng ứng với $k=0$.
+#143
+3 Ở đây $n=2022$. Đếm các giá trị của $k$ từ $0$ đến $2022$.
+A Đây là số mũ. Còn thêm số hạng ứng với $k=0$.
+C Bạn đã bớt đi một. Phải thêm một số hạng ứng với $k=0$. ;; 2022-1
+D Bạn đã thêm hai. Chỉ thêm một số hạng ứng với $k=0$. ;; 2022+2
+#145
+3 Có $n+1$ số hạng. Lập phương trình $n+1=18$.
+A Với $n=16$ thì khai triển có $17$ số hạng.
+C Với $n=15$ thì khai triển có $16$ số hạng.
+D Với $n=14$ thì khai triển có $15$ số hạng.
+#149
+3 Ở đây $n=4$. Đếm các giá trị của $k$ từ $0$ đến $4$.
+A Bạn đã thêm hai. Chỉ thêm một số hạng ứng với $k=0$. ;; 4+2
+B Số các số hạng nhiều hơn số mũ một đơn vị. Số $3$ còn nhỏ hơn số mũ.
+D Đây là số mũ. Còn thêm số hạng ứng với $k=0$.
+#150
+3 Ở đây $n=4$. Đếm các giá trị của $k$ từ $0$ đến $4$.
+A Bạn đã thêm hai. Chỉ thêm một số hạng ứng với $k=0$. ;; 4+2
+B Số các số hạng nhiều hơn số mũ một đơn vị. Số $3$ còn nhỏ hơn số mũ.
+D Đây là số mũ. Còn thêm số hạng ứng với $k=0$.
+#141
+1 Viết số hạng tổng quát của $(2-3x)^4$. Số mũ của $x$ bằng $3$ khi nào? Chú ý dấu của $-3x$.
+2 Số hạng chứa $x^3$ là $C_4^3\cdot2\cdot(-3x)^3$.
+3 Tính $4\cdot2\cdot(-3)^3$. Lũy thừa bậc lẻ của số âm mang dấu âm.
+A Hệ số là $4\cdot2\cdot(-3)^3$, một số âm và có độ lớn hơn $100$.
+C Hệ số của $x^3$ có thừa số $(-3)^3$ là số âm. Kết quả phải âm.
+D Hệ số của $x^3$ có thừa số $(-3)^3$ là số âm. Kết quả phải âm.
+#144
+1 Viết số hạng tổng quát của $(2x+1)^5$. Số mũ của $x$ bằng $3$ khi nào?
+2 Số hạng chứa $x^3$ là $C_5^2(2x)^3$. Nhớ lũy thừa áp dụng cho cả số $2$.
+3 Tính $10\cdot2^3$.
+A Mọi số hạng của $(2x+1)^5$ đều dương. Hệ số không thể âm.
+B Đây mới là $C_5^2$. Còn phải nhân với $2^3$. ;; C(5,2)
+C Bạn mới nhân với $2^2$, đó là hệ số của $x^2$. Đề hỏi $x^3$. ;; C(5,2)*2^2
+#146
+1 Viết số hạng tổng quát của $(2x-3)^5$. Số mũ của $x$ bằng $4$ khi nào? Chú ý dấu của $-3$.
+2 Số hạng chứa $x^4$ là $C_5^1(2x)^4\cdot(-3)$.
+3 Tính $5\cdot2^4\cdot(-3)$.
+A Kết quả là $80\cdot(-3)$. Bạn nhân lại xem có ra $-270$ không.
+B Bạn quên nhân với $3$. ;; -5*2^4
+C Độ lớn đúng nhưng ngược dấu. Thừa số $-3$ làm kết quả âm. ;; 5*2^4*3
+#147
+1 Số hạng chứa $x^5$ là số hạng có số mũ cao nhất. Nó đến từ lũy thừa nào?
+2 Số hạng này là $(2x)^5$. Lũy thừa áp dụng cho cả số $2$ và $x$.
+3 Tính $2^5$.
+B Bạn đã nhân $2$ với $5$. Phải tính $2$ mũ $5$. ;; 2*5
+C Hệ số của $x^5$ chỉ là lũy thừa của $2$. Số $100$ không phải lũy thừa của $2$.
+D Hệ số của $x^5$ chỉ là lũy thừa của $2$. Số $1000$ không phải lũy thừa của $2$.
+#148
+1 Hai khai triển chỉ khác nhau ở dấu của $\sqrt3$. Khi trừ, những số hạng nào triệt tiêu?
+2 Số hạng có lũy thừa chẵn của $\sqrt3$ triệt tiêu, số hạng có lũy thừa lẻ được nhân đôi. Vậy $a=0$.
+3 Tính $2\left(C_5^1\cdot2^4\sqrt3+C_5^3\cdot2^2(\sqrt3)^3+(\sqrt3)^5\right)$. Đưa về dạng $b\sqrt3$.
+A Cả ba số hạng còn lại đều dương nên $b$ dương. Kết quả không thể âm.
+B Bạn quên nhân đôi. Hai khai triển đóng góp phần như nhau sau khi trừ. ;; 5*2^4+10*2^2*3+9
+C Cả ba số hạng còn lại đều dương nên $b$ dương. Kết quả không thể âm.
+#151
+1 Trong mỗi số hạng, tổng số mũ của $a$ và $b$ luôn bằng bao nhiêu?
+2 Với $(a+b)^n$, số hạng tổng quát là $C_n^ka^{n-k}b^k$. Ở đây $n=4$.
+3 Kiểm tra với $k=0$: số hạng phải là $a^4$. Phương án nào thỏa mãn và có tổng số mũ bằng $4$?
+A Tổng số mũ ở đây là $k+5-k=5$, trong khi khai triển bậc $4$ phải có tổng bằng $4$.
+C Tổng số mũ ở đây là $5-k+k+1=6$, trong khi khai triển bậc $4$ phải có tổng bằng $4$.
+D Với $k=0$ công thức này cho $a^4b^4$. Tổng số mũ phải bằng $4$.
+#152
+1 Coi $(2x-3)^4$ là $\left(2x+(-3)\right)^4$. Dấu trừ đi cùng với số $3$.
+2 Số hạng tổng quát là $C_4^k(2x)^{4-k}(-3)^k$. Tách riêng phần số và phần $x$.
+3 Kiểm tra với $k=0$: số hạng phải là $16x^4$. Kiểm tra tiếp với $k=1$: hệ số phải âm.
+A Với $k=0$ công thức này cho $81x^4$, trong khi số hạng đầu là $(2x)^4=16x^4$.
+C Với $k=1$ công thức này cho số dương, trong khi số hạng thứ hai có thừa số $-3$.
+D Với $k=0$ công thức này cho $81x^4$, trong khi số hạng đầu là $(2x)^4=16x^4$.
+#154
+1 Sắp theo số mũ tăng dần thì số hạng thứ nhất là $1$. Số hạng thứ hai chứa $x$ với số mũ mấy?
+2 Số hạng chứa $x$ là $C_4^1\cdot(3x)$.
+3 Tính $4\cdot3$ rồi viết kèm $x$.
+A Hệ số này là $C_4^3\cdot3^3$, thuộc số hạng chứa $x^3$. Số hạng thứ hai chỉ có $3x$ mũ $1$.
+B Đây là số hạng thứ ba, chứa $x^2$.
+C Đây là số hạng thứ nhất, ứng với số mũ $0$.
+#155
+1 Viết số hạng tổng quát của $(x+2y)^4$. Khi nào cả $x$ và $y$ đều có số mũ $2$?
+2 Số hạng cần tìm là $C_4^2x^2(2y)^2$. Lũy thừa áp dụng cho cả số $2$.
+3 Tính $6\cdot2^2$.
+A Đây là $C_4^3\cdot2^3$, hệ số của $xy^3$. Đề hỏi $x^2y^2$. ;; 4*2^3
+B Đây là $C_4^1\cdot2$, hệ số của $x^3y$. Đề hỏi $x^2y^2$. ;; 4*2
+D Đây là $2^4$, hệ số của $y^4$. Đề hỏi $x^2y^2$. ;; 2^4
+#156
+1 $x^2$ xuất hiện ở hai nơi: trong $4x^2$ và trong $x(x-2)^4$. Phần sau cần số hạng nào của $(x-2)^4$?
+2 Nhân với $x$ thì số mũ tăng một. Vì vậy cần số hạng chứa $x$ trong $(x-2)^4$, là $C_4^3x\cdot(-2)^3$.
+3 Hệ số của $x$ trong $(x-2)^4$ là $4\cdot(-8)$. Cộng thêm $4$ rồi viết kèm $x^2$.
+A Độ lớn đúng nhưng ngược dấu. Thừa số $(-2)^3$ mang dấu âm.
+C Bạn tính lại $4\cdot(-8)=-32$ rồi cộng $4$. Kết quả không phải $-24$.
+D Thừa số $(-2)^3$ mang dấu âm nên hệ số phải âm.
+#157
+1 Tìm $n$ trước. Thử các giá trị nhỏ của $n$ vào $A_n^3+2A_n^2$, bắt đầu từ $n=3$.
+2 $A_n^3=n(n-1)(n-2)$ và $A_n^2=n(n-1)$. Với $n=4$ thì tổng là $24+2\cdot12$.
+3 Số hạng chứa $x^3$ trong $(1-3x)^4$ là $C_4^3(-3x)^3$. Tính hệ số, chú ý dấu.
+B Đây là $(-3)^4$, hệ số của $x^4$. Đề hỏi $x^3$. ;; (-3)^4
+C Đây là $C_4^2\cdot3^2$, hệ số của $x^2$. Đề hỏi $x^3$. ;; 6*3^2
+D Đây là $C_4^1\cdot(-3)$, hệ số của $x$. Đề hỏi $x^3$. ;; 4*(-3)
+#158
+1 Trong số hạng không chứa $x$ thì các lũy thừa của $x$ triệt tiêu hết. Viết số hạng tổng quát trước.
+2 Số hạng tổng quát là $C_4^k\left(\d{1}{x}\right)^{4-k}(x^3)^k$. Số mũ của $x$ là $3k-(4-k)$.
+3 Cho $4k-4=0$ để tìm $k$. Thay vào $C_4^k$.
+A Hệ số $1$ ứng với $k=0$ hoặc $k=4$. Khi đó số mũ $4k-4$ khác $0$.
+C Hệ số $6$ ứng với $k=2$. Khi đó số mũ $4k-4=4$, khác $0$.
+D Các hệ số $C_4^k$ chỉ nhận giá trị $1$, $4$ và $6$. Không có $12$.
+#160
+1 Hệ số lấy từ hàng thứ năm của tam giác Pascal. Dấu của các số hạng thay đổi thế nào?
+2 Các hệ số là $1,5,10,10,5,1$. Trong $(x-y)^5$ số hạng có lũy thừa lẻ của $y$ mang dấu âm.
+3 Số hạng đầu mang dấu cộng, sau đó dấu đan xen nhau. Thay $x=y=1$ thì tổng phải bằng $0$.
+B Đây là khai triển của $(x+y)^5$, mọi số hạng đều dương.
+C Số hạng chứa $y^2$ có $(-y)^2$ nên mang dấu dương. Ở đây lại là dấu trừ.
+D Số hạng chứa $y$ có lũy thừa lẻ của $-y$ nên mang dấu âm. Ở đây lại là dấu cộng.
+#161
+1 Số hạng tổng quát của $(x-2)^5$ là gì? Dấu thay đổi thế nào?
+2 Số hạng tổng quát là $C_5^kx^{5-k}(-2)^k$. Các hệ số $C_5^k$ là $1,5,10,10,5,1$.
+3 Hệ số lần lượt là $1$, rồi các tích $5\cdot(-2);\ 10\cdot4;\ 10\cdot(-8);\ 5\cdot16$ và cuối cùng là $(-2)^5$.
+A Hệ số của $x^4$ là $5\cdot(-2)=-10$. Các hệ số ở giữa của phương án này bị viết thừa chữ số $0$.
+B Hệ số của $x^5$ phải là $1$. Ở đây lại là $5$.
+D Đây là khai triển của $(x+2)^5$, mọi số hạng đều dương.
+#162
+1 Số hạng đầu là $(3x)^5$. Lũy thừa áp dụng cho cả số $3$.
+2 Số hạng tổng quát là $C_5^k(3x)^{5-k}4^k$. Hai số hạng trong ngoặc đều dương nên không có dấu trừ.
+3 Tính $3^5$ và $5\cdot3^4\cdot4$ để kiểm tra hai hệ số đầu tiên.
+A Hệ số của $x^5$ là $3^5=243$, không phải $1$.
+B Hệ số của $x^4$ là $5\cdot81\cdot4$. Số $405$ thiếu thừa số $4$.
+C Đây là khai triển của $(3x-4)^5$, dấu đan xen.
+#163
+1 Số hạng tổng quát của $(1-2x)^5$ là gì? Dấu phụ thuộc vào số mũ của $x$ thế nào?
+2 Số hạng tổng quát là $C_5^k(-2x)^k$. Với $k$ chẵn thì dương, với $k$ lẻ thì âm.
+3 Bắt đầu từ $1$ mang dấu cộng, sau đó dấu đan xen nhau. Kiểm tra dấu của từng phương án.
+A Số hạng tự do phải là $1^5=1$, không phải $5$.
+B Số hạng chứa $x$ là $5\cdot(-2x)$, mang dấu âm.
+D Đây là khai triển của $(1+2x)^5$, mọi số hạng đều dương.
+#165
+1 Số hạng tổng quát của $\left(x-\d{1}{x}\right)^5$ có số mũ của $x$ thay đổi thế nào? Dấu ra sao?
+2 Số hạng tổng quát là $C_5^k(-1)^kx^{5-2k}$. Các hệ số $C_5^k$ là $1,5,10,10,5,1$.
+3 Viết lần lượt với $k$ từ $0$ đến $5$, dấu đan xen. Thay $x=1$ thì tổng phải bằng $0$.
+A Đây là khai triển của $\left(x+\d{1}{x}\right)^5$, mọi số hạng đều dương.
+C Hệ số của $x^5$ phải là $1$. Ở đây lại là $5$.
+D Hệ số của $x^5$ phải là $1$, và các số hạng phải có dấu đan xen.
+#166
+1 Coi $xy$ là một số hạng, $2$ là số hạng kia. Viết số hạng tổng quát.
+2 Số hạng tổng quát là $C_5^k(xy)^{5-k}2^k$. Các hệ số $C_5^k$ là $1,5,10,10,5,1$.
+3 Hệ số lần lượt là $1$, rồi các tích $5\cdot2;\ 10\cdot4;\ 10\cdot8;\ 5\cdot16$ và cuối cùng là $2^5$. Mọi số hạng đều dương.
+B Hệ số của $x^5y^5$ phải là $1$. Ở đây lại là $5$.
+C Hệ số của $x^4y^4$ là $5\cdot2=10$. Phương án này viết thừa chữ số $0$.
+D Đây là khai triển của $(xy-2)^5$, dấu đan xen.
+#167
+1 Hệ số lấy từ hàng thứ tư của tam giác Pascal. Dấu của các số hạng thay đổi thế nào?
+2 Các hệ số là $1,4,6,4,1$. Trong $(x-y)^4$ số hạng có lũy thừa lẻ của $y$ mang dấu âm.
+3 Số hạng đầu mang dấu cộng, sau đó dấu đan xen nhau. Thay $x=y=1$ thì tổng phải bằng $0$.
+B Số hạng cuối là $(-y)^4$ nên mang dấu dương.
+C Số hạng chứa $y$ có lũy thừa lẻ của $-y$ nên mang dấu âm. Ở đây lại là dấu cộng.
+D Số hạng chứa $y^2$ có $(-y)^2$ nên mang dấu dương.
+#168
+1 Nhìn số hạng đầu và số hạng cuối của $P(x)$. Chúng là lũy thừa bậc $5$ của những biểu thức nào?
+2 $32x^5=(2x)^5$ và $-1=(-1)^5$.
+3 Ghép hai cơ số vừa tìm thành một nhị thức. Kiểm tra thêm số hạng thứ hai: $5\cdot(2x)^4\cdot(-1)$.
+A Trong $(1-2x)^5$ số hạng chứa $x^5$ là $(-2x)^5=-32x^5$, ngược dấu với đề.
+B Mọi số hạng của $(1+2x)^5$ đều dương. Trong $P(x)$ có dấu trừ.
+D Trong $(x-1)^5$ hệ số của $x^5$ là $1$, không phải $32$.
+#169
+1 Số hạng thứ ba ứng với $k$ bằng mấy? Nhớ rằng số hạng thứ nhất ứng với $k=0$.
+2 Số hạng thứ $k+1$ là $C_5^k(2a)^{5-k}(-b)^k$. Với số hạng thứ ba thì $k=2$.
+3 Tính $C_5^2\cdot2^3\cdot(-1)^2$.
+A Thừa số $(-b)^2$ mang dấu dương nên hệ số phải dương.
+C Thừa số $(-b)^2$ mang dấu dương nên hệ số phải dương.
+D Đây mới là $C_5^2$. Còn phải nhân với $2^3$. ;; C(5,2)
+#170
+1 Viết số hạng tổng quát của $(a+2b)^5$. Khi nào $a$ có số mũ $3$ và $b$ có số mũ $2$?
+2 Số hạng cần tìm là $C_5^2a^3(2b)^2$. Lũy thừa áp dụng cho cả số $2$.
+3 Tính $10\cdot2^2$.
+A Số $2$ chỉ được nâng lên lũy thừa bậc $2$. Tích $10\cdot4$ nhỏ hơn $160$. ;; 10*2^4
+B Đây là $10\cdot2^3$, hệ số của $a^2b^3$. Đề hỏi $a^3b^2$. ;; 10*2^3
+C Bạn mới nhân với $2$. Phải nhân với $2^2$. ;; 10*2
+#171
+1 Khai triển bậc $4$ có mấy số hạng? Số hạng ở giữa ứng với $k$ bằng mấy?
+2 Có năm số hạng nên số hạng chính giữa là số hạng thứ ba, ứng với $k=2$: $C_4^2(3x)^2(2y)^2$.
+3 Tính $3^2\cdot2^2$ rồi đưa ra trước $C_4^2$.
+A Phương án này thiếu các thừa số $3^2$ và $2^2$.
+B Hệ số của số hạng chính giữa là $C_4^2=6$, không phải $4$.
+C Bạn xem lại: $3^2\cdot2^2$ khác $3\cdot2$. Cả hai số đều phải bình phương.
+#172
+1 Viết số hạng tổng quát của $\left(x-\d{2}{x^2}\right)^{12}$. Số mũ của $x$ là bao nhiêu?
+2 Số hạng tổng quát là $C_{12}^k(-2)^kx^{12-3k}$. Cho $12-3k=6$ để tìm $k$.
+3 Tính $C_{12}^2\cdot(-2)^2$ rồi viết kèm $x^6$. Đề hỏi số hạng, không hỏi hệ số.
+B Đây mới là hệ số. Đề hỏi số hạng nên phải có cả $x^6$.
+C Hệ số là $C_{12}^2\cdot4$ với $C_{12}^2=66$. Tích này khác $100$.
+D Hệ số là $C_{12}^2\cdot4$ với $C_{12}^2=66$, và đề hỏi số hạng nên phải có cả $x^6$.
+#174
+1 Khai triển bậc $10$ có $11$ số hạng. Số hạng chính giữa ứng với $k$ bằng mấy?
+2 Số hạng chính giữa ứng với $k=5$: $C_{10}^5(x^2)^5\left(-\d{2}{x}\right)^5$. Đề hỏi hệ số.
+3 Tách phần số: $C_{10}^5\cdot(-2)^5$. Xét dấu của lũy thừa bậc lẻ.
+A Phương án này có cả $x^5$. Đề chỉ hỏi hệ số.
+B Phương án này có cả $x^5$, và dấu cũng chưa đúng vì $(-2)^5$ âm.
+C $(-2)^5$ là số âm nên hệ số phải âm.
+#175
+1 Để có $x^4$, mỗi số hạng của $2x^2+3x+1$ phải nhân với số hạng nào của $(2x+1)^4$?
+2 Cần hệ số của $x^2$, $x^3$ và $x^4$ trong $(2x+1)^4$: đó là $6\cdot2^2$, $4\cdot2^3$ và $2^4$.
+3 Tính $2\cdot24+3\cdot32+1\cdot16$ rồi viết kèm $x^4$. Đề hỏi số hạng.
+B Đây mới là hệ số. Đề hỏi số hạng nên phải có cả $x^4$.
+C Ba phần đóng góp là $48$, $96$ và $16$. Tổng của chúng lớn hơn $80$.
+D Ba phần đóng góp là $48$, $96$ và $16$. Tổng lớn hơn $80$, và đề hỏi số hạng nên phải có $x^4$.
+#176
+1 Viết hệ số của số hạng thứ hai và thứ ba. Số hạng thứ hai ứng với $k=1$.
+2 Hệ số thứ hai là $C_n^1\cdot2^{n-1}\cdot3$, hệ số thứ ba là $C_n^2\cdot2^{n-2}\cdot3^2$. Lập tỉ số rồi rút gọn.
+3 Tỉ số rút gọn thành $\d{3(n-1)}{4}$. Cho bằng $\d{9}{2}$ rồi tìm $n$.
+A Với $n=5$ thì tỉ số là $\d{3\cdot4}{4}=3$, khác $\d{9}{2}$.
+B Với $n=6$ thì tỉ số là $\d{3\cdot5}{4}=\d{15}{4}$, khác $\d{9}{2}$.
+D Với $n=8$ thì tỉ số là $\d{3\cdot7}{4}=\d{21}{4}$, khác $\d{9}{2}$.
+#177
+1 Đặt $t=\sqrt[3]{2}$ rồi khai triển $(1+t)^4$. Lũy thừa nào của $t$ rút gọn được?
+2 $t^3=2$ và $t^4=2t$. Khai triển là $1+4t+6t^2+4t^3+t^4$.
+3 Thay $t^3$ và $t^4$ rồi gộp hệ số của $t$ và của $t^2$. Nhân hai hệ số đó.
+A Bạn quên phần $t^4=2t$, phần này góp thêm $2$ vào hệ số của $t$. ;; 4*6
+B Hệ số của $t^2$ là $6$ và hệ số của $t$ là $4+2$. Tích của chúng lớn hơn $8$.
+C Hệ số của $t^2$ là $6$ và hệ số của $t$ là $4+2$. Tích của chúng nhỏ hơn $54$.
+#178
+1 Viết số hạng tổng quát. Số mũ của $x$ phải bằng $\d{1}{2}$ để có $\sqrt x$.
+2 Số hạng tổng quát là $C_4^k(\sqrt x)^{4-k}\left(\d{2}{x}\right)^k$. Số mũ của $x$ là $\d{4-k}{2}-k$.
+3 Cho $\d{4-k}{2}-k=\d{1}{2}$ để tìm $k$. Số hạng này đứng thứ $k+1$.
+A Số hạng thứ $5$ ứng với $k=4$. Khi đó số mũ của $x$ là $-4$.
+B Số hạng thứ $3$ ứng với $k=2$. Khi đó số mũ của $x$ là $-1$.
+D Số hạng thứ $4$ ứng với $k=3$. Khi đó số mũ của $x$ là $-\d{5}{2}$.
+#179
+1 Trong số hạng không chứa $x$ thì các lũy thừa của $x$ triệt tiêu hết. Viết số hạng tổng quát trước.
+2 Số hạng tổng quát là $C_5^k(-1)^kx^{15-5k}$.
+3 Cho $15-5k=0$ để tìm $k$. Thay vào $C_5^k(-1)^k$, chú ý dấu.
+B Hệ số $5$ ứng với $k=1$ hoặc $k=4$. Khi đó số mũ $15-5k$ khác $0$.
+C Với $k=3$ thì $(-1)^3$ mang dấu âm. Kết quả phải âm.
+D Hệ số $5$ ứng với $k=1$ hoặc $k=4$. Khi đó số mũ $15-5k$ khác $0$.
+#180
+1 Viết $a_0$, $a_1$ và $a_2$ theo $n$. Từ tổng của chúng tìm $n$.
+2 $a_0=1$, $a_1=-2n$ và $a_2=4C_n^2=2n(n-1)$. Lập phương trình với tổng bằng $31$.
+3 Rút gọn thành $n^2-2n-15=0$ rồi lấy nghiệm dương. Sau đó tính $a_4=C_n^4\cdot(-2)^4$.
+B $(-2)^4$ là số dương nên $a_4$ phải dương.
+C Đây là $4C_5^2$, tức $a_2$. Đề hỏi $a_4$. ;; 4*C(5,2)
+D $(-2)^4$ là số dương nên $a_4$ phải dương.
+#181,182
+1 Viết ba hệ số đầu theo $n$ rồi dùng tổng bằng $33$ để tìm $n$.
+2 Ba hệ số đầu là $1$, $2n$ và $4C_n^2$. Phương trình $1+2n+2n(n-1)=33$ rút gọn thành $2n^2=32$.
+#181
+3 Với $n=4$, số hạng tổng quát là $C_4^k2^kx^{12-5k}$. Cho $12-5k=2$ rồi tính hệ số.
+A Hệ số cần tìm là $C_4^k2^k$ với $k=2$. Bạn tính lại $6\cdot4$.
+C Đây mới là $C_4^2$. Còn phải nhân với $2^2$. ;; C(4,2)
+D Bạn mới nhân $C_4^2$ với $2$. Phải nhân với $2^2$. ;; 6*2
+#182
+3 Với $n=4$, số hạng tổng quát là $C_4^k2^kx^{12-5k}$. Cho $12-5k=7$ rồi tính hệ số.
+A Hệ số cần tìm là $C_4^k2^k$ với $k=1$. Bạn tính lại $4\cdot2$.
+C Đây là $C_4^2$, ứng với $k=2$. Khi đó số mũ $12-5k=2$, khác $7$. ;; C(4,2)
+D Hệ số cần tìm là $C_4^k2^k$ với $k=1$. Bạn tính lại $4\cdot2$.
+#183
+1 Vế trái của đẳng thức đã cho giống khai triển của biểu thức nào? Dùng nó để tìm $n$ trước.
+2 $(1+2)^n=C_n^0+2C_n^1+\ldots+2^nC_n^n$. Tổng tất cả hệ số của $(3x-5)^n$ là giá trị tại $x=1$, còn $a_0$ là giá trị tại $x=0$.
+3 Từ $3^n=243$ tìm $n$. Tổng $S$ thiếu $a_0$ nên $S=(3-5)^n-(-5)^n$.
+B Đây là $(3-5)^5+(-5)^5$. $S$ không có $a_0$ nên phải trừ $a_0$, không cộng. ;; (3-5)^5+(-5)^5
+C Bạn xem lại dấu của $(3-5)^5$. Lũy thừa bậc lẻ của số âm mang dấu âm. ;; (5-3)^5+5^5
+D Độ lớn đúng nhưng ngược dấu. $a_0=(-5)^5$ âm nên khi trừ $a_0$ thì được số dương. ;; (5-3)^5-5^5
+#184,193
+1 Tổng này gồm mọi hệ số của khai triển $(a+b)^n$. Chọn $a$ và $b$ bằng bao nhiêu để chỉ còn lại các hệ số?
+2 Với $a=b=1$ thì mỗi số hạng $C_n^ka^{n-k}b^k$ chỉ còn $C_n^k$.
+3 Tính giá trị của $(a+b)^n$ khi $a=b=1$. Thử lại với $n=2$: $1+2+1$.
+#184
+A Với $n=2$ thì tổng là $1+2+1=4$, còn công thức này cho $8$.
+B Với $n=2$ thì tổng là $1+2+1=4$, còn công thức này cho $2$.
+D Mọi số hạng đều dương nên tổng khác $0$.
+#193
+A Với $n=2$ thì tổng là $1+2+1=4$, còn công thức này cho $9$.
+C Với $n=2$ thì tổng là $1+2+1=4$, còn công thức này cho $2$.
+D Với $n=2$ thì tổng là $1+2+1=4$, còn công thức này cho $8$.
+#185,187
+1 So sánh tổng các hệ số ở vị trí chẵn với tổng ở vị trí lẻ. Khai triển nào cho biết hai tổng này bằng nhau?
+2 $(1+1)^n$ cho tổng cả hai phần, còn $(1-1)^n=0$ cho biết hai phần bằng nhau.
+3 Mỗi phần bằng một nửa của tổng tất cả hệ số. Kiểm tra với $n=4$.
+#185
+A Với $n=4$ thì tổng là $1+6+1=8$, còn công thức này cho $2^7=128$.
+C Với $n=4$ thì tổng là $1+6+1=8$, còn công thức này cho $16$. Đó là tổng của mọi hệ số.
+D Với $n=4$ thì tổng là $1+6+1=8$, còn công thức này cho $15$.
+#187
+A Với $n=4$ thì tổng là $4+4=8$, còn công thức này cho $2^7=128$.
+C Với $n=4$ thì tổng là $4+4=8$, còn công thức này cho $16$. Đó là tổng của mọi hệ số.
+D Với $n=4$ thì tổng là $4+4=8$, còn công thức này cho $15$.
+#186,194
+1 Dấu của các số hạng đan xen. Khai triển của lũy thừa nào cho dấu như vậy?
+2 Xét $(1-1)^n$: số hạng tổng quát là $C_n^k(-1)^k$, đúng như trong tổng.
+3 Cơ số $1-1$ bằng bao nhiêu? Kiểm tra lại với $n=2$: $1-2+1$.
+#186
+A Với $n=2$ thì tổng là $1-2+1=0$, còn công thức này cho $8$.
+B Với $n=2$ thì tổng là $1-2+1=0$, còn công thức này cho $2$.
+C Đây là tổng khi mọi số hạng đều mang dấu cộng. Ở đây dấu đan xen.
+#194
+B Đây là tổng khi mọi số hạng đều mang dấu cộng. Ở đây dấu đan xen.
+C Với $n=2$ thì tổng là $1-2+1=0$, còn công thức này cho $2$.
+D Với $n=2$ thì tổng là $1-2+1=0$, còn công thức này cho $8$.
+#188
+1 Hai số hạng ở vế trái có thể gộp thành một tổ hợp. Đó là công thức nào?
+2 Công thức Pascal: $C_n^7+C_n^8=C_{n+1}^8$. Phương trình trở thành $C_{n+1}^8=C_{n+1}^9$.
+3 Hai tổ hợp cùng chỉ số dưới bằng nhau khi hai chỉ số trên cộng lại bằng chỉ số dưới. Giải $8+9=n+1$.
+B Với $n=24$ thì $n+1=25$, khác $8+9$.
+C Với $n=18$ thì $n+1=19$, khác $8+9$.
+D Đây là $n+1$, không phải $n$. ;; 8+9
+#189
+1 Dùng tính chất đối xứng hoặc công thức Pascal để gộp hiệu ở vế trái thành một tổ hợp.
+2 $C_{n+4}^{n+1}=C_{n+3}^{n}+C_{n+3}^{n+1}$ nên vế trái bằng $C_{n+3}^{n+1}=C_{n+3}^2$.
+3 Giải $\d{(n+3)(n+2)}{2}=8(n+2)$. Vì $n+2>0$ nên chia được hai vế cho $n+2$.
+A Với $n=14$ thì vế trái là $\d{17\cdot16}{2}=136$, vế phải là $8\cdot16=128$.
+C Đây là $n+3$, không phải $n$. ;; 8*2
+D Với $n=15$ thì vế trái là $\d{18\cdot17}{2}=153$, vế phải là $8\cdot17=136$.
+#190
+1 Tổng này thiếu một số hạng so với tổng tất cả hệ số. Đó là số hạng nào?
+2 $C_n^0+C_n^1+\ldots+C_n^n=2^n$ và $C_n^0=1$.
+3 Lập phương trình $2^n-1=4095$. Viết $4096$ thành lũy thừa của $2$.
+A $2^{14}=16384$, khác $4096$.
+B $2^{16}=65536$, khác $4096$.
+C $2^{13}=8192$, khác $4096$.
+#191,195
+1 Tổng này gồm các hệ số ở vị trí chẵn của khai triển bậc $2n$. So sánh nó với tổng các hệ số ở vị trí lẻ.
+2 $(1-1)^{2n}=0$ cho biết hai phần bằng nhau, còn $(1+1)^{2n}$ cho tổng của cả hai phần.
+3 Mỗi phần bằng một nửa của $2^{2n}$. Kiểm tra với $n=1$: $C_2^0+C_2^2$.
+#191
+A Với $n=1$ thì tổng là $1+1=2$, còn công thức này cho $1$.
+C Với $n=1$ thì tổng là $1+1=2$, còn công thức này cho $3$.
+D Với $n=1$ thì tổng là $1+1=2$, còn công thức này cho $4$. Đó là tổng của mọi hệ số.
+#195
+A Với $n=1$ thì tổng là $1+1=2$, còn công thức này cho $1$.
+B Với $n=2$ thì tổng là $1+6+1=8$, còn công thức này cho $4$.
+D Với $n=1$ thì tổng là $1+1=2$, còn công thức này cho $8$.
+#192
+1 Tổng này gồm các hệ số ở vị trí lẻ của khai triển bậc $2022$. So sánh nó với tổng ở vị trí chẵn.
+2 $(1-1)^{2022}=0$ cho biết hai phần bằng nhau. Tổng cả hai phần là $2^{2022}$.
+3 Mỗi phần bằng một nửa của $2^{2022}$. Chia cho $2$ thì số mũ thay đổi thế nào?
+A $2^{2023}$ gấp đôi tổng của mọi hệ số. $T$ chỉ là một phần của tổng đó.
+B $2^{2022}$ là tổng của mọi hệ số. $T$ chỉ gồm các hệ số ở vị trí lẻ.
+D $2^{2020}$ chỉ bằng một phần tư tổng của mọi hệ số. $T$ chiếm đúng một nửa.
+#196
+1 Tổng tất cả hệ số là giá trị của đa thức tại $x$ bằng mấy?
+2 Thay $x=1$ thì mọi lũy thừa của $x$ đều bằng $1$. Hoặc viết $1+2x+x^2=(1+x)^2$ trước.
+3 Tính $(1+2+1)^{20}$ rồi viết thành lũy thừa của $2$.
+A Số $40$ là bậc của đa thức. Tổng là $4$ mũ $20$, không phải $4$ mũ $40$.
+B Tổng là $4^{20}$. Vì $4=2^2$ nên số mũ của $2$ phải gấp đôi $20$.
+D Tổng là $4^{20}$. Phương án này chỉ có số mũ $10$.
+#197
+1 Hệ số $n,n-1,n-2,\ldots$ đứng trước lũy thừa giảm dần của $2$. Dấu hiệu này gợi đến công thức nào?
+2 Dùng $(n-k)C_n^k=n\,C_{n-1}^k$ để đưa $n$ ra ngoài. Phần còn lại là một khai triển bậc $n-1$.
+3 Tổng thành $n\left(C_{n-1}^02^{n-1}+C_{n-1}^12^{n-2}\cdot3+\ldots\right)$. Nhận ra khai triển của $(2+3)^{n-1}$.
+A Thử $n=1$: tổng chỉ có một số hạng $1\cdot2^0\cdot C_1^0=1$, còn công thức này cho $5$.
+B Thử $n=1$: tổng chỉ có một số hạng $1\cdot2^0\cdot C_1^0=1$, còn công thức này cho $5$.
+D Thử $n=2$: tổng là $2\cdot2+1\cdot3\cdot2=10$, còn công thức này cho $5$.
+#198
+1 Rút gọn một số hạng tổng quát $k\cdot\d{C_n^k}{C_n^{k-1}}$ trước.
+2 $\d{C_n^k}{C_n^{k-1}}=\d{n-k+1}{k}$. Nhân với $k$ thì chỉ còn $n-k+1$.
+3 Các số hạng lần lượt là $n,n-1,\ldots,2,1$. Tính tổng của chúng.
+A Thử $n=2$: tổng là $2+2\cdot\d{1}{2}=3$, còn công thức này cho $9$.
+B Thử $n=2$: tổng là $2+2\cdot\d{1}{2}=3$, còn công thức này cho $4$.
+C Thử $n=2$: tổng là $2+2\cdot\d{1}{2}=3$, còn công thức này cho $1$.
+#199
+1 Tách $1{,}01$ thành $1+0{,}01$. Đề yêu cầu dùng mấy số hạng?
+2 Hai số hạng đầu của $(x+\Delta x)^4$ là $x^4$ và $4x^3\cdot\Delta x$.
+3 Thay $x=1$ và $\Delta x=0{,}01$: tính $1+4\cdot0{,}01$.
+B Bạn đã dùng thêm số hạng thứ ba $6\cdot0{,}01^2$. Đề chỉ dùng hai số hạng. ;; 1+4*0.01+6*0.01^2
+C Bạn đã dùng thêm số hạng thứ ba và thứ tư. Đề chỉ dùng hai số hạng. ;; 1+4*0.01+6*0.01^2+4*0.01^3
+D Đây là giá trị đúng của $1{,}01^4$. Đề yêu cầu tính gần đúng bằng hai số hạng.
+#200
+1 Tách $2{,}01$ thành $2+0{,}01$. Đề yêu cầu dùng mấy số hạng?
+2 Hai số hạng đầu của $(x+\Delta x)^5$ là $x^5$ và $5x^4\cdot\Delta x$.
+3 Thay $x=2$ và $\Delta x=0{,}01$: tính $2^5+5\cdot2^4\cdot0{,}01$.
+A Bạn đã dùng thêm số hạng thứ ba $10\cdot2^3\cdot0{,}01^2$. Đề chỉ dùng hai số hạng. ;; 32+5*16*0.01+10*8*0.01^2
+B Bạn đã dùng thêm số hạng thứ ba và thứ tư. Đề chỉ dùng hai số hạng. ;; 32+5*16*0.01+10*8*0.01^2+10*4*0.01^3
+D Đây là giá trị rất sát $2{,}01^5$, dùng gần hết các số hạng. Đề chỉ dùng hai số hạng.
+#201
+1 Tách $1{,}02$ thành $1+0{,}02$. Đề yêu cầu dùng mấy số hạng?
+2 Ba số hạng đầu của $(x+\Delta x)^4$ là $x^4$, $4x^3\cdot\Delta x$ và $6x^2\cdot(\Delta x)^2$.
+3 Thay $x=1$ và $\Delta x=0{,}02$: tính $1+4\cdot0{,}02+6\cdot0{,}02^2$.
+A Bạn mới dùng hai số hạng. Đề yêu cầu ba số hạng. ;; 1+4*0.02
+C Số hạng thứ tư đã được cộng thêm. Đề chỉ dùng ba số hạng.
+D Bạn đã dùng thêm số hạng thứ tư $4\cdot0{,}02^3$. Đề chỉ dùng ba số hạng. ;; 1+4*0.02+6*0.02^2+4*0.02^3
+#202
+1 Tách $2{,}03$ thành $2+0{,}03$. Đề yêu cầu dùng mấy số hạng?
+2 Ba số hạng đầu của $(x+\Delta x)^5$ là $x^5$, $5x^4\cdot\Delta x$ và $10x^3\cdot(\Delta x)^2$.
+3 Thay $x=2$ và $\Delta x=0{,}03$: tính $32+5\cdot16\cdot0{,}03+10\cdot8\cdot0{,}03^2$.
+B Số này đã làm tròn đến hàng phần trăm. Tổng ba số hạng có ba chữ số sau dấu phẩy.
+C Số hạng thứ tư $10\cdot2^2\cdot0{,}03^3$ đã được cộng thêm. Đề chỉ dùng ba số hạng.
+D Đây là giá trị rất sát $2{,}03^5$, dùng nhiều hơn ba số hạng.
+#203
+1 Tách $1{,}03$ thành $1+0{,}03$. Đề yêu cầu dùng mấy số hạng?
+2 Bốn số hạng đầu của $(1+\Delta x)^5$ là $1$, $5\Delta x$, $10(\Delta x)^2$ và $10(\Delta x)^3$.
+3 Thay $\Delta x=0{,}03$: tính $1+0{,}15+10\cdot0{,}0009+10\cdot0{,}000027$.
+A Bạn mới dùng hai số hạng. Đề yêu cầu bốn số hạng. ;; 1+5*0.03
+B Số này đã bị cắt bớt chữ số. Tổng bốn số hạng có năm chữ số sau dấu phẩy.
+D Đây là giá trị rất sát $1{,}03^5$, dùng nhiều hơn bốn số hạng.
+#204
+1 Tách $4{,}001$ thành $4+0{,}001$. Đề yêu cầu dùng mấy số hạng?
+2 Bốn số hạng đầu của $(x+\Delta x)^4$ là $x^4$, $4x^3\Delta x$, $6x^2(\Delta x)^2$ và $4x(\Delta x)^3$.
+3 Thay $x=4$ và $\Delta x=0{,}001$: tính $256+256\cdot0{,}001+96\cdot0{,}001^2+16\cdot0{,}001^3$.
+B Hai số hạng đầu đã cho $256+0{,}256$, lớn hơn số này.
+C Bạn mới dùng hai số hạng. Đề yêu cầu bốn số hạng. ;; 256+4*64*0.001
+D Bạn mới dùng ba số hạng. Còn số hạng thứ tư $16\cdot0{,}001^3$. ;; 256+4*64*0.001+6*16*0.001^2
+#205
+1 Tách $2{,}0003$ thành $2+0{,}0003$. Đề yêu cầu dùng mấy số hạng?
+2 Ba số hạng đầu của $(x+\Delta x)^5$ là $x^5$, $5x^4\cdot\Delta x$ và $10x^3\cdot(\Delta x)^2$.
+3 Thay $x=2$ và $\Delta x=0{,}0003$: tính $32+80\cdot0{,}0003+80\cdot0{,}0003^2$.
+A Số hạng thứ hai là $80\cdot0{,}0003=0{,}024$. Số này đã bị cắt bớt chữ số.
+B Bạn mới dùng hai số hạng. Đề yêu cầu ba số hạng. ;; 32+80*0.0003
+D Số hạng thứ ba là $80\cdot0{,}0003^2=0{,}0000072$. Số này đã bị cắt mất chữ số cuối.
+#206
+1 Tách $4{,}0002$ thành $4+0{,}0002$. Đề yêu cầu dùng mấy số hạng?
+2 Bốn số hạng đầu của $(x+\Delta x)^5$ là $x^5$, $5x^4\Delta x$, $10x^3(\Delta x)^2$ và $10x^2(\Delta x)^3$.
+3 Tính $1024+1280\cdot0{,}0002+640\cdot0{,}0002^2+160\cdot0{,}0002^3$ rồi làm tròn đến hàng phần triệu.
+A Số hạng thứ hai là $1280\cdot0{,}0002=0{,}256$. Số này đã bị cắt bớt chữ số.
+C Số hạng thứ ba là $640\cdot0{,}0002^2=0{,}0000256$. Làm tròn đến hàng phần triệu thì khác số này.
+D Bạn mới dùng hai số hạng. Đề yêu cầu bốn số hạng. ;; 1024+1280*0.0002
+#207
+1 Dấu đan xen và có lũy thừa của $2$. Đây là khai triển của lũy thừa nào?
+2 Số hạng tổng quát là $C_{15}^k(-2)^k$. So với $C_{15}^ka^{15-k}b^k$ thì $a=1$ và $b=-2$.
+3 Tính $(1-2)^{15}$. Chú ý số mũ lẻ.
+A Đây là $-(1+2)^{15}$. Dấu trong tổng đan xen nên cơ số là $1-2$.
+B Đây là $(1+2)^{15}$, ứng với tổng toàn dấu cộng.
+C Cơ số là $-1$ và số mũ lẻ. Lũy thừa bậc lẻ của số âm mang dấu âm.
+#208
+1 Lũy thừa của $3$ giảm dần, của $4$ tăng dần, dấu đan xen. Đây là khai triển của lũy thừa nào?
+2 Số hạng tổng quát là $C_{20}^k3^{20-k}(-4)^k$.
+3 Tính $(3-4)^{20}$. Chú ý số mũ chẵn.
+A Đây là $(3+4)^{20}$, ứng với tổng toàn dấu cộng.
+B Dấu trong tổng đan xen nên cơ số là $3-4$, không phải $3+4$.
+C Cơ số là $-1$ và số mũ chẵn. Lũy thừa bậc chẵn của số âm mang dấu dương.
+#209
+1 Số hạng là số nguyên khi cả hai căn đều mất. Số mũ của $\sqrt3$ và của $\sqrt[3]{2}$ phải thế nào?
+2 Số hạng tổng quát là $C_5^k(\sqrt3)^{5-k}(\sqrt[3]{2})^k$. Cần $5-k$ chia hết cho $2$ và $k$ chia hết cho $3$.
+3 Tìm $k$ từ $0$ đến $5$ thỏa mãn cả hai điều kiện. Tính số hạng đó.
+A Với $k=3$ số hạng là $C_5^3\cdot(\sqrt3)^2\cdot2$. Bạn tính lại tích ba thừa số này.
+C Với $k=3$ số hạng là $C_5^3\cdot(\sqrt3)^2\cdot2$. Bạn tính lại tích ba thừa số này.
+D Bạn quên thừa số $(\sqrt3)^2=3$. ;; C(5,3)*2
+#210
+1 Đề cho sẵn công thức. Dùng ba số hạng đầu để tính gần đúng $(1+0{,}0865)^5$ trước.
+2 $(1+r)^5\approx1+5r+10r^2$. Sau đó nhân với số tiền gửi $20$ triệu đồng.
+3 Tính $1+5\cdot0{,}0865+10\cdot0{,}0865^2$ rồi nhân với $20$.
+A $1+5r+10r^2=1{,}5073225$. Nhân với $20$ rồi so từng chữ số sau dấu phẩy.
+C $1+5r+10r^2=1{,}5073225$. Nhân với $20$ rồi so từng chữ số sau dấu phẩy.
+D $1+5r+10r^2=1{,}5073225$. Nhân với $20$ thì phần nguyên nhỏ hơn $31$.
+#211
+1 Dân số sau $5$ năm bằng dân số ban đầu nhân với $(1+0{,}015)^5$. Dùng ba số hạng đầu để tính lũy thừa này.
+2 $(1+r)^5\approx1+5r+10r^2$ với $r=0{,}015$.
+3 Tính $1+0{,}075+10\cdot0{,}000225$ rồi nhân với $212942000$.
+B Hệ số nhân là $1{,}07725$, tức tăng chưa tới một phần mười. Số này đã tăng hơn một nửa.
+C Tính $212942000\cdot1{,}07725$ rồi so hai chữ số cuối. Số này lệch $10$ người.
+D Tính $212942000\cdot1{,}07725$ rồi so chữ số hàng triệu. Số này lệch khoảng một triệu người.

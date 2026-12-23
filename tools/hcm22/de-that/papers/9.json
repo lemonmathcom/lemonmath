@@ -1,0 +1,85 @@
+{
+ "grade": 9,
+ "count": 8,
+ "updated": "2026-12-23T08:20:00+07:00",
+ "sourceChecked": true,
+ "keyCompared": true,
+ "links": [
+  "https://vnexpress.net/tp-hcm-cong-bo-de-dap-an-hai-mon-kiem-tra-chung-5158822.html",
+  "https://thcs.toanmath.com/2026/12/de-cuoi-hoc-ky-1-toan-9-nam-2026-2027-so-gddt-tp-ho-chi-minh.html"
+ ],
+ "questions": [
+  {
+   "label": "Câu 1",
+   "question": "Rút gọn biểu thức: A = √8 − 2√(9/2) + √((1 − √2)²).",
+   "answer": "A = −1",
+   "recheck": "A = −1",
+   "solution": "√8 = 2√2.\n2√(9/2) = 2·3/√2 = 6/√2 = 3√2.\n√((1 − √2)²) = |1 − √2| = √2 − 1 (vì √2 > 1).\nA = 2√2 − 3√2 + √2 − 1 = −1.",
+   "checked": true,
+   "points": "1,0"
+  },
+  {
+   "label": "Câu 2a",
+   "question": "Giải phương trình (2x − 3)(x + 4) = 0.",
+   "answer": "x = 3/2 hoặc x = −4",
+   "recheck": "x = 3/2 hoặc x = −4",
+   "solution": "(2x − 3)(x + 4) = 0 ⇔ 2x − 3 = 0 hoặc x + 4 = 0 ⇔ x = 3/2 hoặc x = −4.\nVậy phương trình có hai nghiệm x = 3/2 và x = −4.",
+   "checked": true,
+   "points": "1,0"
+  },
+  {
+   "label": "Câu 2b",
+   "question": "Giải phương trình (x + 2)/(x − 2) − 1/x = (x² + 3)/(x(x − 2)).",
+   "answer": "x = 1",
+   "recheck": "x = 1",
+   "solution": "Điều kiện xác định: x ≠ 0 và x ≠ 2.\nQuy đồng mẫu x(x − 2) rồi khử mẫu: x(x + 2) − (x − 2) = x² + 3\n⇔ x² + 2x − x + 2 = x² + 3 ⇔ x = 1 (thỏa mãn điều kiện).\nVậy phương trình có nghiệm x = 1.",
+   "checked": true,
+   "points": "1,0"
+  },
+  {
+   "label": "Câu 2c",
+   "question": "Giải bất phương trình 3x − 5 > 2(x + 1).",
+   "answer": "x > 7",
+   "recheck": "x > 7",
+   "solution": "3x − 5 > 2x + 2 ⇔ 3x − 2x > 2 + 5 ⇔ x > 7.\nVậy nghiệm của bất phương trình là x > 7.",
+   "checked": true,
+   "points": "1,0"
+  },
+  {
+   "label": "Câu 3",
+   "question": "Một cột đèn thẳng đứng có bóng trên mặt đất dài 4,5 m. Tia nắng tạo với mặt đất góc 55°. Tính chiều cao cột đèn (làm tròn đến hàng phần mười của mét).",
+   "answer": "khoảng 6,4 m",
+   "recheck": "khoảng 6,4 m",
+   "solution": "Gọi AB là cột đèn, B là chân cột, C là đầu bóng: tam giác ABC vuông tại B, BC = 4,5 m, góc C = 55°.\nAB = BC·tan C = 4,5·tan 55° ≈ 6,43 (m).\nVậy cột đèn cao khoảng 6,4 m.",
+   "checked": true,
+   "points": "1,0"
+  },
+  {
+   "label": "Câu 4",
+   "question": "Khu vườn hình chữ nhật có chiều rộng x mét (x > 0), chiều dài hơn chiều rộng 5 m. Ở bốn góc làm bồn hoa hình quạt tròn tâm là đỉnh khu vườn, bán kính x/3 mét, góc 90°. Phần còn lại lát gạch.\na) Viết biểu thức thu gọn theo x biểu thị tổng diện tích bốn bồn hoa.\nb) Tính diện tích phần lát gạch (làm tròn đến hàng phần chục của mét vuông), biết bán kính bồn hoa bằng 1/5 chiều dài khu vườn.",
+   "answer": "a) πx²/9 (m²) · b) khoảng 74,1 m²",
+   "recheck": "a) πx²/9 (m²) · b) khoảng 74,1 m²",
+   "solution": "a) Mỗi bồn hoa là một phần tư hình tròn bán kính x/3, nên bốn bồn hoa ghép lại thành một hình tròn:\nS_hoa = π(x/3)² = πx²/9 (m²).\nb) Chiều dài là x + 5. Theo đề: x/3 = (x + 5)/5 ⇔ 5x = 3x + 15 ⇔ x = 7,5 (m).\nDiện tích khu vườn: 7,5·12,5 = 93,75 (m²). Diện tích bồn hoa: π·7,5²/9 = 6,25π ≈ 19,63 (m²).\nDiện tích lát gạch ≈ 93,75 − 19,63 ≈ 74,1 (m²).",
+   "checked": true,
+   "points": "1,0"
+  },
+  {
+   "label": "Câu 5",
+   "question": "Học sinh lớp 9A được chia đều thành các nhóm 6 em. Đến ngày thực hành lớp vắng 2 em nên chia lại mỗi nhóm 5 em, khi đó số nhóm tăng thêm 1. Hỏi lớp 9A có bao nhiêu học sinh?",
+   "answer": "42 học sinh",
+   "recheck": "42 học sinh",
+   "solution": "Gọi x là số học sinh lớp 9A (x ∈ ℕ*, x > 2).\nSố nhóm theo kế hoạch: x/6; số nhóm thực tế: (x − 2)/5.\nTheo đề: (x − 2)/5 − x/6 = 1 ⇔ 6(x − 2) − 5x = 30 ⇔ x = 42 (thỏa mãn).\nKiểm tra: 42 em chia 7 nhóm 6 em; vắng 2 còn 40 em chia 8 nhóm 5 em, đúng là thêm 1 nhóm.\nVậy lớp 9A có 42 học sinh.",
+   "checked": true,
+   "points": "1,0"
+  },
+  {
+   "label": "Câu 6",
+   "question": "Cho đường tròn (O; R) và điểm A nằm ngoài đường tròn. Từ A kẻ hai tiếp tuyến AB, AC (B, C là tiếp điểm). Gọi H là giao điểm của OA và BC.\na) Chứng minh OA vuông góc với BC tại H.\nb) Kẻ đường kính BD. Chứng minh tam giác AHB đồng dạng với tam giác BCD và AB = BC·BD/(2CD).\nc) Cho CD = R/2. Tính độ dài AD theo R.",
+   "answer": "a), b) chứng minh · c) AD = R√19",
+   "recheck": "a), b) chứng minh · c) AD = R√19",
+   "solution": "a) AB, AC là hai tiếp tuyến cắt nhau tại A nên AB = AC và AO là tia phân giác của góc BAC. Tam giác ABC cân tại A có AH là đường phân giác nên cũng là đường cao: OA ⊥ BC tại H.\nb) BD là đường kính nên góc BCD = 90°. Góc ABH = góc BDC (cùng phụ với góc CBD, vì AB ⊥ BD và tam giác BCD vuông tại C). Hai tam giác vuông AHB (vuông tại H) và BCD (vuông tại C) có một góc nhọn bằng nhau nên đồng dạng (g.g).\nSuy ra AB/BD = BH/CD, hay AB = BH·BD/CD. Mà BH = BC/2 nên AB = BC·BD/(2CD).\nc) Tam giác BCD vuông tại C: BC = √(BD² − CD²) = √(4R² − R²/4) = R√15/2.\nAB = BC·BD/(2CD) = (R√15/2·2R)/(2·R/2) = R√15.\nTam giác ABD vuông tại B (AB ⊥ BD): AD = √(AB² + BD²) = √(15R² + 4R²) = R√19.",
+   "checked": true,
+   "points": "3,0"
+  }
+ ]
+}

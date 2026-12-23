@@ -11,13 +11,13 @@ minutes: 25
 - Giải được bài toán thực tế về rào vườn, lát nền, trồng cỏ.
 :::
 
-Nhà bạn Hoa có một mảnh vườn. Bố muốn rào lưới xung quanh để gà khỏi vào, còn mẹ muốn trồng cỏ kín mặt vườn. Bố hỏi: "Phải mua bao nhiêu mét lưới?" Mẹ hỏi: "Phải mua bao nhiêu mét vuông cỏ?"
+Bố Hoa muốn rào lưới quanh vườn để gà khỏi vào. Mẹ Hoa muốn trồng cỏ phủ kín mặt vườn. Bố cần mua bao nhiêu mét lưới? Mẹ cần mua bao nhiêu mét vuông cỏ?
 
-Hai câu hỏi về cùng một mảnh vườn, nhưng là hai phép đo khác hẳn nhau. Lưới chạy theo **đường bao**, nên bố cần chu vi. Cỏ phủ **mặt bên trong**, nên mẹ cần diện tích. Bạn đã biết tính hai thứ này cho hình vuông và hình chữ nhật từ tiểu học. Giờ ta làm tiếp cho hình bình hành, hình thoi, hình thang, và điều thú vị là mọi công thức mới đều suy ra được từ hình chữ nhật.
+Hãy tưởng tượng bạn đi một vòng sát hàng rào. Bạn vừa đi theo **đường bao**. Độ dài đường ấy là chu vi. Còn cỏ phủ **mặt bên trong**, nên mẹ cần biết diện tích. Từ công thức diện tích hình chữ nhật đã học ở tiểu học, ta sẽ tìm cách tính diện tích hình bình hành, hình thoi và hình thang.
 
 ## Chu vi: đi một vòng quanh hình
 
-Chu vi của một tứ giác là tổng độ dài bốn cạnh của nó. Không cần công thức riêng nào cả: cứ cộng bốn cạnh lại. Với những hình có cạnh bằng nhau, phép cộng ấy viết gọn được.
+Muốn tìm chu vi một tứ giác, hãy đi một vòng quanh hình và cộng độ dài của cả bốn cạnh. Nếu có những cạnh bằng nhau, bạn có thể viết phép cộng ấy gọn hơn thế nào?
 
 :::theorem Chu vi
 - Hình vuông cạnh $a$: $C=4a$.
@@ -273,11 +273,11 @@ Vậy cần $96$ viên gạch, hết $4320$ nghìn đồng, tức là $4$ triệ
 - Hình thoi cạnh $a$, hai đường chéo $m$, $n$: $C=4a$, $S=\dfrac{m\cdot n}{2}$.
 - Hình thang đáy $a$, $b$, chiều cao $h$: $C$ bằng tổng bốn cạnh, $S=\dfrac{(a+b)\cdot h}{2}$.
 
-Vậy là bố và mẹ bạn Hoa đều có câu trả lời, miễn là mỗi người dùng đúng phép đo của mình: bố cộng các cạnh, mẹ tính phần mặt bên trong. Trước khi tính, bạn hãy tự hỏi một câu: "Mình đang đi vòng quanh, hay đang phủ kín?" Nếu cần xem lại tính chất của các hình, bạn mở bài [các hình phẳng quen thuộc](lesson:triangles-squares-hexagons).
+Bố Hoa cần biết độ dài hàng rào, còn mẹ Hoa cần biết diện tích trồng cỏ. Trước khi tính, hãy tự hỏi mình cần đo một vòng quanh mép hay phần được phủ kín. Bạn có thể ôn lại đặc điểm từng hình trong bài [các hình phẳng quen thuộc](lesson:triangles-squares-hexagons).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi tính chu vi và diện tích, đơn vị ghi ở hai kết quả khác nhau thế nào?
+**Gợi ý cho bài đầu.** Nếu các cạnh được đo bằng mét, bạn sẽ ghi đơn vị gì sau kết quả tính chu vi? Còn diện tích thì sao?
 
 :::exercise
 Tính chu vi và diện tích của hình vuông có cạnh $9$ cm.

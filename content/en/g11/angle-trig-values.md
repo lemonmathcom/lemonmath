@@ -13,13 +13,13 @@ minutes: 35
 
 A wall clock has a minute hand $10$ cm long. We place the origin $O$ at the pivot of the hands, with the $x$-axis horizontal pointing right and the $y$-axis pointing up. At exactly $12$ o'clock the tip of the hand is at $(0, 10)$.
 
-After $20$ minutes, where is the tip? Through what angle has the hand turned, and in which direction? The angles $90^\circ$, $180^\circ$ or $360^\circ$ are not enough to answer, because the hand can turn through several revolutions and can also turn the other way. This lesson builds the tools for such situations: **directed angles**, then **trigonometric values**, which give us the coordinates of a point on a circle.
+Where is the tip after $20$ minutes? Trace the motion with your finger. Whether the turn is $90^\circ$, $180^\circ$ or $360^\circ$, you still need to say which way the hand turned. An extra full turn brings the tip back to the same spot. We use **directed angles** to record the direction and number of turns, then **trigonometric values** to find the coordinates of the tip.
 
 ## Directed angles and their measures
 
 ### Explore: the minute hand turning
 
-The minute hand turns steadily through one revolution ($360^\circ$) in $60$ minutes, that is $6^\circ$ per minute, in the clockwise direction. We agree that anticlockwise is the positive direction, so a clockwise turn has a negative measure.
+Watch the minute hand. It turns through one full revolution ($360^\circ$) in $60$ minutes, covering $6^\circ$ each minute. We take anticlockwise turns as positive, so the hand turns through a negative angle as it moves clockwise.
 
 | Time | $15$ minutes | $30$ minutes | $60$ minutes | $90$ minutes |
 |---|---|---|---|---|
@@ -260,11 +260,11 @@ So the cabin is at height $7$ m when $\theta=\dfrac\pi3$ and at height $22$ m (t
 - Identities: $\sin^2\alpha+\cos^2\alpha=1$, $1+\tan^2\alpha=\dfrac1{\cos^2\alpha}$, $1+\cot^2\alpha=\dfrac1{\sin^2\alpha}$, $\tan\alpha\cot\alpha=1$.
 - Related angles: $-\alpha$, $\pi-\alpha$, $\pi+\alpha$, $\dfrac\pi2-\alpha$; signs by quadrant.
 
-The unit circle is the picture that lets you read off the signs and values of sine and cosine for any angle. Whenever you hesitate, sketch it quickly on scrap paper and the answer usually appears.
+Unsure of the sign of sine or cosine? Sketch the unit circle and mark the point for your angle. Its horizontal coordinate gives the cosine and its vertical coordinate gives the sine. Check where the point lies relative to each axis to read off the signs.
 
 ## Practice
 
-**A question to start with.** How many radians make a straight angle?
+**A question to start with.** Picture the hand making half a turn. How many radians are in that straight angle?
 
 :::exercise
 Convert the following angles to radians: $150^\circ$, $-60^\circ$. Convert to degrees: $\dfrac{5\pi}4$, $\dfrac{7\pi}{18}$.

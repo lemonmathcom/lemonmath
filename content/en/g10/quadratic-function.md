@@ -17,13 +17,13 @@ You throw a ball straight up, and its height after $t$ seconds is $h=-5t^2+20t$ 
 After $2$ seconds, at a height of $20$ m. The ball lands again at $t=4$, and the top is exactly halfway, at $t=-\dfrac{20}{2\cdot(-5)}=2$. The graph of height against time is a parabola, and its vertex is the first thing this lesson helps you find.
 :::
 
-A farmer has $40$ m of netting and wants to fence a rectangular chicken run against a straight wall (the side along the wall needs no netting). Which dimensions give the largest area?
+A farmer has $40$ m of netting for a rectangular chicken run beside a straight wall. The side along the wall needs no netting. What length and width would give the chickens the most space?
 
-At first many people guess that a square run must be best. But here the wall gives us one side for free, so the answer is not that simple. This lesson gives you a tool to answer for certain rather than guess: the quadratic function and its graph.
+You might be picturing a square. But if the farmer extends the side along the wall, only the opposite side needs extra netting. How does that affect the best way to divide up the netting? We can test our guess with the graph of a quadratic function.
 
 ## The function $y=ax^2+bx+c$
 
-Before any formula, let us just try some numbers. Let the two sides perpendicular to the wall be $x$ m long; the side parallel to the wall is $40-2x$ m long, and the area is $S=x(40-2x)$:
+Try a few ways of dividing the netting. If each side perpendicular to the wall measures $x$ m, that leaves $40-2x$ m for the side parallel to the wall. The area is $S=x(40-2x)$. Here are some possible values:
 
 | $x$ (m) | $5$ | $8$ | $10$ | $12$ | $15$ |
 |---|---|---|---|---|---|
@@ -238,13 +238,13 @@ None of these is hard, yet they are exactly where people slip when rushing. Read
 - $y=a(x-p)^2+q$ has vertex $(p, q)$: a translation of $y=ax^2$.
 - Real-life problems: build the function, find the vertex, check the condition on the variable.
 
-Back to the farmer's chicken run: the answer is not a square but a $10$ m by $20$ m run, and we know it for certain from the vertex of the parabola $S=-2x^2+40x$. Next time you meet a "largest" or "smallest" question, try writing the quantity as a quadratic function and look for its vertex.
+The largest run measures $10$ m by $20$ m. The vertex of the parabola $S=-2x^2+40x$ confirms what the table only suggested. Next time you need a maximum or minimum, see if you can write the quantity as a quadratic and check whether its vertex lies in the allowed domain.
 
 ## Practice
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first, and do sketch the parabola on paper; once your hand is used to it, your eye will spot the vertex quickly. Then open the solution and compare.
 
-**A question to start with.** Which line can you describe once you know the vertex’s horizontal coordinate?
+**A question to start with.** Which line through the vertex divides the parabola into two mirror images? How can you write its equation using the horizontal coordinate of the vertex?
 
 :::exercise
 Find the vertex, the axis of symmetry and the points where the parabola $y=x^2-6x+5$ meets the $x$-axis.

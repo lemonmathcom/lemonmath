@@ -11,7 +11,7 @@ minutes: 25
 - Vận dụng vào gieo xúc xắc, rút bài, khảo sát và các tình huống thực tế.
 :::
 
-Giả sử trong một lớp $40$ học sinh, có $25$ bạn thích bóng đá, $18$ bạn thích bóng rổ và $8$ bạn thích cả hai (số liệu giả định). Chọn ngẫu nhiên một học sinh. Xác suất để bạn đó thích ít nhất một trong hai môn là bao nhiêu? Hai sở thích này có độc lập với nhau không? Để trả lời, ta cần ngôn ngữ của biến cố hợp, biến cố giao và biến cố độc lập.
+Giả sử lớp bạn có $40$ học sinh, trong đó $25$ bạn thích bóng đá, $18$ bạn thích bóng rổ và $8$ bạn thích cả hai môn. Nếu cộng số bạn thích từng môn, bạn sẽ được một số lớn hơn cả sĩ số lớp. Những bạn nào đã được tính hai lần? Chọn ngẫu nhiên một bạn trong lớp, xác suất để bạn ấy thích ít nhất một trong hai môn là bao nhiêu? Hai biến cố thích bóng đá và thích bóng rổ có độc lập không?
 
 ## Khám phá: hai biến cố trên cùng một con xúc xắc
 
@@ -22,7 +22,7 @@ Gieo một con xúc xắc cân đối, có $6$ kết quả đồng khả năng. 
 | Thuộc $A$ | không | có | không | có | không | có |
 | Thuộc $B$ | không | không | không | có | có | có |
 
-Các kết quả thuận lợi cho $A$ là $\{2,4,6\}$, cho $B$ là $\{4,5,6\}$. Những kết quả thuộc ít nhất một biến cố là $\{2,4,5,6\}$; những kết quả thuộc cả hai là $\{4,6\}$. Hai tập này cho ta hai biến cố mới.
+Hãy đọc từng hàng trong bảng. Các kết quả thuận lợi cho $A$ là $\{2,4,6\}$, còn các kết quả thuận lợi cho $B$ là $\{4,5,6\}$. Chọn các cột có ít nhất một chữ “có”, ta được $\{2,4,5,6\}$. Chỉ chọn những cột có cả hai chữ “có”, ta được $\{4,6\}$. Hai cách chọn này tương ứng với hai biến cố mới.
 
 ## Biến cố hợp, biến cố giao
 
@@ -150,11 +150,11 @@ Vậy $P(A\cup B)=\dfrac78$ và hai biến cố không độc lập.
 - Nếu $A$, $B$ độc lập thì $A$ và $\overline B$ cũng độc lập; xung khắc và độc lập là hai khái niệm khác nhau.
 - Số kết quả của hợp: $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 
-Biến cố hợp, biến cố giao và biến cố độc lập là ngôn ngữ giúp bạn nói chính xác về khả năng xảy ra. Trước khi tính, bạn cứ viết rõ biến cố bằng lời, phần lớn nhầm lẫn sẽ tự biến mất.
+Trước khi tính, hãy diễn đạt từng biến cố bằng lời. Biến cố hợp xảy ra khi ít nhất một trong hai biến cố xảy ra. Biến cố giao đòi hỏi cả hai cùng xảy ra. Để kiểm tra tính độc lập, hãy so sánh xác suất của giao với tích hai xác suất.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mặt nào của xúc xắc có số chấm chia hết cho ba?
+**Gợi ý cho bài đầu.** Hãy lần lượt xét sáu mặt của xúc xắc. Những mặt nào có số chấm chia hết cho ba?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Gọi $A$: "số chấm chia hết cho $3$" và $B$: "số chấm lẻ". Mô tả $A\cup B$, $A\cap B$ và tính xác suất của chúng.

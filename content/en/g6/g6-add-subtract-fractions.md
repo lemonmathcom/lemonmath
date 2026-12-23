@@ -11,9 +11,9 @@ minutes: 30
 - Solve real-life problems involving adding and subtracting fractions and mixed numbers.
 :::
 
-There’s $\dfrac{1}{3}$ of a litre of orange juice in a jug. You pour in another $\dfrac{1}{4}$ of a litre. Could the jug now hold $\dfrac{2}{7}$ of a litre of juice?
+A jug contains $\dfrac{1}{3}$ of a litre of orange juice. You pour in another $\dfrac{1}{4}$ of a litre. A friend thinks the jug now holds $\dfrac{2}{7}$ of a litre. Can you check that guess before adding?
 
-**Pause before adding.** There must be more than $\dfrac{1}{3}$ of a litre. Compare the proposed answer with the starting amount in twenty-firsts.
+**Pause before adding.** The jug must now contain more than $\dfrac{1}{3}$ of a litre. Write the starting amount and your friend’s guess in twenty-firsts.
 
 $\dfrac{2}{7}=\dfrac{6}{21}<\dfrac{7}{21}=\dfrac{1}{3}$. With $\dfrac{2}{7}$ of a litre you would have less juice. You can rule it out already.
 
@@ -226,11 +226,11 @@ So Hà has $\dfrac{7}{20}$ of her pocket money left.
 - The opposite of $\dfrac{a}{b}$ is $-\dfrac{a}{b}=\dfrac{-a}{b}$; two opposite numbers add up to $0$.
 - Subtracting means adding the opposite: $\dfrac{a}{b}-\dfrac{c}{d}=\dfrac{a}{b}+\left(-\dfrac{c}{d}\right)$; the bracket rule is the same as for integers.
 
-The jug from the opening holds $\dfrac{7}{12}$ of a litre, not $\dfrac27$ of a litre. Every time you finish adding fractions, ask yourself one question: "Is the result bigger than each positive term?" That small question catches a great many mistakes. In the next lesson we learn [multiplying and dividing fractions](lesson:g6-multiply-divide-fractions).
+The jug now contains $\dfrac{7}{12}$ of a litre. We ruled out the guess of $\dfrac27$ of a litre because pouring in more juice must increase the amount. When adding two positive fractions, check that the sum is greater than each one. Next we will study [multiplying and dividing fractions](lesson:g6-multiply-divide-fractions).
 
 ## Practice
 
-**A question to start with.** In which sum would you change both signs to make a denominator positive?
+**A question to start with.** Look for negative denominators. Which signs must you change to make each denominator positive without changing the value of the fraction?
 
 :::exercise
 Calculate:

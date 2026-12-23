@@ -13,13 +13,13 @@ minutes: 25
 
 Một vật rơi tự do (bỏ qua sức cản của không khí) từ trạng thái nghỉ. Sau $t$ giây vật đã rơi được quãng đường $s(t)=4{,}9t^2$ mét. Từ giây thứ $1$ đến giây thứ $1+h$, vận tốc trung bình là $\dfrac{s(1+h)-s(1)}{h}$.
 
-Vận tốc của vật đúng tại thời điểm $t=1$ giây là bao nhiêu? Ta không thể đặt $h=0$ vì khi đó cả tử và mẫu đều bằng $0$. Nhưng ta có thể cho $h$ nhỏ dần và xem vận tốc trung bình tiến tới số nào. Đó là ý nghĩa của giới hạn của hàm số.
+Vật chuyển động với vận tốc bao nhiêu vào đúng lúc $t=1$ giây? Nếu đặt $h=0$, cả tử và mẫu đều bằng $0$ nên ta không tính được thương. Thay vào đó, hãy thu ngắn khoảng thời gian $h$ và quan sát xem vận tốc trung bình tiến gần đến số nào.
 
 ## Giới hạn hữu hạn của hàm số tại một điểm
 
 ### Khám phá: hàm số không xác định tại một điểm
 
-Xét $f(x)=\dfrac{x^2-1}{x-1}$. Hàm số không xác định tại $x=1$ vì mẫu bằng $0$. Ta tính $f(x)$ với $x$ gần $1$:
+Xét $f(x)=\dfrac{x^2-1}{x-1}$. Tại $x=1$, mẫu bằng $0$ nên hàm số không xác định. Vậy các giá trị $f(x)$ thay đổi thế nào khi $x$ tiến gần đến $1$ từ hai phía? Hãy quan sát bảng sau.
 
 | $x$ | $0{,}9$ | $0{,}99$ | $0{,}999$ | $1{,}001$ | $1{,}01$ | $1{,}1$ |
 |---|---|---|---|---|---|---|
@@ -164,11 +164,11 @@ Vậy a) $2$; b) giới hạn phải là $+\infty$, giới hạn trái là $-\in
 - Giới hạn tồn tại khi và chỉ khi giới hạn trái bằng giới hạn phải.
 - $\lim\limits_{x\to\pm\infty}\dfrac1{x^k}=0$; phân thức khi $x\to\pm\infty$: chia cho luỹ thừa cao nhất; $\lim\limits_{x\to x_0^\pm}\dfrac{1}{x-x_0}=\pm\infty$.
 
-Giới hạn của hàm số cho biết giá trị hàm tiến về đâu, kể cả khi tại điểm ấy hàm chưa xác định. Gặp dạng chưa xác định, bạn thử rút gọn hay nhân liên hợp trước khi kết luận.
+Giới hạn cho biết các giá trị của hàm số tiến về đâu khi biến tiến đến một điểm. Ngay cả khi hàm số không xác định tại điểm ấy, giới hạn vẫn có thể tồn tại. Nếu thay trực tiếp cho dạng vô định, hãy thử rút gọn biểu thức hoặc nhân với biểu thức liên hợp.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Ở ý đầu, thay trực tiếp giá trị vào đa thức được không?
+**Gợi ý cho bài đầu.** Biểu thức ở ý đầu là một đa thức. Bạn có thể tính giới hạn bằng cách thay trực tiếp giá trị mà biến tiến tới không?
 
 :::exercise
 Tính a) $\lim\limits_{x\to3}(x^2-2x+1)$; b) $\lim\limits_{x\to-1}\dfrac{2x+3}{x^2+2}$.

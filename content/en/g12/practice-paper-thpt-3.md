@@ -5,9 +5,9 @@ minutes: 90
 type: exam
 ---
 
-This paper has $22$ questions, to be done in $90$ minutes, in three parts. Part I has $12$ multiple-choice questions, $0.25$ points each. Part II has $4$ true/false questions, up to $1$ point each. Part III has $6$ short-answer questions, $0.5$ points each. It is harder than papers 1 and 2: many questions need two or three steps of reasoning, so don't worry if some of them make you stop and think. Work on the printed sheet first and keep to the time, as you would in the exam hall. Then enter your answers below to be marked out of $10$.
+You have $22$ questions to complete in $90$ minutes. Part I has $12$ multiple-choice questions worth $0.25$ points each. Part II has $4$ true-or-false questions worth up to $1$ point each. Part III has $6$ short-answer questions worth $0.5$ points each. This paper is harder than papers 1 and 2. Many questions take two or three steps of reasoning, so allow yourself time to think them through. Set a timer and work on the printed sheet under exam conditions. Then enter your answers below for a mark out of $10$.
 
-Keep the unrounded value in your notes for each short answer. Check the requested precision against what you entered.
+For each short answer, keep the unrounded result in your working. When you check your answers, reread the rounding instruction and compare it with the number you entered.
 
 :::quiz exam
 ::mc TH

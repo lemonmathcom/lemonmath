@@ -13,7 +13,7 @@ minutes: 25
 
 Vào buổi chiều, các tia nắng chiếu xuống mặt đất gần như song song với nhau. Cột cờ thẳng đứng trên sân phẳng có bóng dài $8$ m. Cùng lúc đó, một cọc tre cao $1{,}5$ m cắm thẳng đứng gần đó có bóng dài $1{,}2$ m.
 
-Cột cờ cao bao nhiêu mét? Ta không thể leo lên đo, nhưng bóng nắng cho ta cách tính. Bài này giải thích vì sao tỉ số giữa chiều cao và bóng không đổi, và nó cũng giải thích vì sao các hình không gian vẽ trên giấy như hình hộp, hình chóp lại "đúng".
+Làm thế nào để tìm chiều cao của cột cờ mà chỉ cần đo trên mặt sân? Bạn thử so sánh tỉ số giữa chiều cao và độ dài bóng của mỗi vật. Cách ánh nắng tạo ra hai chiếc bóng cũng gợi cho ta cách biểu diễn hình hộp hay hình chóp trên giấy.
 
 ## Phép chiếu song song
 
@@ -21,7 +21,7 @@ Cột cờ cao bao nhiêu mét? Ta không thể leo lên đo, nhưng bóng nắn
 Cho mặt phẳng $(P)$ và đường thẳng $l$ cắt $(P)$. Với mỗi điểm $M$ trong không gian, đường thẳng qua $M$ song song hoặc trùng với $l$ cắt $(P)$ tại đúng một điểm $M'$. Điểm $M'$ gọi là **hình chiếu song song** của $M$ lên $(P)$ theo phương $l$. Mặt phẳng $(P)$ gọi là **mặt phẳng chiếu**, đường thẳng $l$ gọi là **phương chiếu**. Hình chiếu của một hình $\mathcal{H}$ là tập hợp các hình chiếu của mọi điểm của $\mathcal{H}$.
 :::
 
-Ánh sáng mặt trời gần như song song, nên bóng của một vật trên mặt đất là hình chiếu song song của vật lên mặt đất theo phương của tia nắng.
+Hãy hình dung một tia nắng đi qua đỉnh cột cờ. Nơi tia đó gặp mặt sân chính là đầu mút của bóng cột cờ. Nếu coi các tia nắng song song với nhau, bóng của vật trên sân là hình chiếu song song của vật theo phương của các tia nắng.
 
 :::diagram Hình chiếu song song của tam giác $ABC$ lên mặt phẳng $(P)$ theo phương $l$
 alt: Một tam giác ABC phía trên mặt phẳng P và hình chiếu A'B'C' của nó trên mặt phẳng, các đoạn nối AA', BB', CC' vẽ nét đứt và song song với nhau
@@ -148,11 +148,11 @@ Vậy hình biểu diễn là hình thang $A'B'C'D'$ có $A'B'\parallel C'D'$ v�
 - Hình biểu diễn của một hình không gian là hình chiếu song song của nó, giữ tính song song và tỉ số, nhưng không giữ độ dài và góc.
 - Bóng nắng: cùng lúc, vật thẳng đứng có chiều cao tỉ lệ với độ dài bóng.
 
-Phép chiếu song song là cách ta vẽ hình không gian lên trang giấy mà vẫn giữ được tính song song và tỉ số. Hiểu nó, bạn sẽ hiểu vì sao hình vẽ trong sách trông như thế.
+Khi vẽ hình không gian trên giấy bằng phép chiếu song song, bạn hãy để ý các cạnh song song. Nếu hình chiếu của chúng là các đoạn thẳng, các đoạn này nằm trên những đường thẳng song song hoặc trùng nhau và vẫn giữ nguyên tỉ số độ dài của các cạnh ban đầu.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chiều cao của mỗi vật ứng với bóng nào?
+**Gợi ý cho bài đầu.** Bạn hãy ghép chiều cao của từng vật với độ dài bóng của chính vật đó rồi viết hai tỉ số theo cùng một thứ tự.
 
 :::exercise
 Cùng một thời điểm, một cái cây thẳng đứng có bóng dài $12$ m và một cọc thẳng đứng cao $2$ m có bóng dài $1{,}6$ m. Tính chiều cao của cây.

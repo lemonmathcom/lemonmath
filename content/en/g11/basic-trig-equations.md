@@ -13,13 +13,13 @@ minutes: 25
 
 A giant Ferris wheel has its centre $22$ m above the ground and a radius of $20$ m, and turns steadily, one revolution in $8$ minutes. Suppose the height of a cabin $t$ minutes after it is at the lowest point is $h(t)=22-20\cos\dfrac{\pi t}{4}$ (metres).
 
-During the first revolution, at what times is the cabin exactly $32$ m high? In the previous lesson we saw that $\cos$ repeats every $2\pi$, so we expect more than one such time. This lesson shows how to find all of them.
+During the first revolution, when is the cabin exactly $32$ m above the ground? Picture it passing that height once on the way up and once on the way down. The motion repeats on the next turn because $\cos$ has period $2\pi$. How can we find both times on the first turn?
 
 ## The equations $\sin x=m$ and $\cos x=m$
 
 ### Explore: solving $\sin x=\dfrac12$
 
-From the table of special values we know $\sin\dfrac{\pi}{6}=\dfrac12$. Are there other solutions? Look at the graph of $y=\sin x$: the line $y=\dfrac12$ meets it infinitely often.
+You may remember $\sin\dfrac{\pi}{6}=\dfrac12$ from the table of special values. Could there be other solutions? Look at the graph of $y=\sin x$ and follow the horizontal line $y=\dfrac12$. It crosses the curve infinitely many times.
 
 :::graph The line $y=\dfrac12$ meets the graph of $y=\sin x$
 alt: The sine graph and the horizontal line y = 1/2; the first intersections have x-coordinates π/6 and 5π/6, and the pattern repeats every 2π
@@ -32,7 +32,7 @@ point: (2.618, 0.5) "5π/6" above-right
 point: (6.8068, 0.5) "13π/6" above
 :::
 
-In one period $[0, 2\pi]$ there are two intersections: $x=\dfrac{\pi}{6}$ and $x=\pi-\dfrac{\pi}{6}=\dfrac{5\pi}{6}$ (because $\sin(\pi-x)=\sin x$). Every further period has two more intersections like these, spaced $2\pi$ apart. So the solutions are $x=\dfrac{\pi}{6}+k2\pi$ or $x=\dfrac{5\pi}{6}+k2\pi$, $k\in\mathbb{Z}$. This method works in general.
+In one period $[0, 2\pi]$, the two intersections have horizontal coordinates $x=\dfrac{\pi}{6}$ and $x=\pi-\dfrac{\pi}{6}=\dfrac{5\pi}{6}$ because $\sin(\pi-x)=\sin x$. Move either intersection a distance of $2\pi$ to the left or right and you reach another intersection at the same height. The two starting points give the families $x=\dfrac{\pi}{6}+k2\pi$ or $x=\dfrac{5\pi}{6}+k2\pi$, with $k\in\mathbb{Z}$.
 
 :::theorem The equation $\sin x=m$
 - If $|m|>1$, the equation has no solution.
@@ -182,11 +182,11 @@ So the solutions are $x=\dfrac{\pi}{3}+k2\pi$ and $x=\dfrac{2\pi}{9}+\dfrac{k2\p
 - In degrees, replace $2\pi$ by $360^\circ$ and $\pi$ by $180^\circ$; never mix the two units.
 - To pick solutions in an interval, try values of $k$ in turn and check.
 
-A basic trigonometric equation usually has a whole family of solutions repeating with the period. Check first that a solution exists, then write out every family of solutions.
+First check whether the trigonometric equation has any solutions. Then find all the solutions in one period and use the period to write each family. If the problem specifies a time interval, as in the Ferris wheel example, keep only the solutions in that interval.
 
 ## Practice
 
-**A question to start with.** Which half of the unit circle has negative vertical coordinates?
+**A question to start with.** Picture the horizontal axis dividing the unit circle in half. Which half contains the points with negative vertical coordinates?
 
 :::exercise
 Solve $\sin x=-\dfrac12$.

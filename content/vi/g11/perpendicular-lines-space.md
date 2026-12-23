@@ -11,11 +11,11 @@ minutes: 25
 - Vận dụng vào các hình lập phương, hình hộp chữ nhật, hình chóp, tứ diện và các bài toán thực tế.
 :::
 
-Giả sử một giá đỡ bằng thép là khung của hình lập phương $ABCD.A'B'C'D'$ cạnh $60$ cm (số liệu giả định). Người thợ hàn thêm hai thanh chéo: thanh $AB'$ ở mặt trước và thanh $BC'$ ở mặt bên phải. Hai thanh này không cắt nhau và cũng không song song. Cần biết chúng hợp với nhau một góc bao nhiêu để cắt đúng mối hàn. Góc giữa hai thanh chéo nhau là gì, và đo nó bằng cách nào?
+Hãy hình dung một giá đỡ bằng thép có dạng khung hình lập phương $ABCD.A'B'C'D'$ cạnh $60$ cm. Người thợ hàn thêm thanh chéo $AB'$ ở mặt trước và thanh chéo $BC'$ ở mặt bên phải. Hai thanh không cắt nhau, cũng không song song. Muốn cắt đúng mối hàn, người thợ cần biết góc giữa hai thanh. Bạn sẽ đo góc ấy ở đâu khi hai thanh không có điểm chung?
 
 ## Khám phá: dời đường thẳng về một điểm
 
-Hai đường thẳng chéo nhau không có điểm chung nên ta chưa thể nói "góc tạo bởi" chúng. Ý tưởng là dời một đường thẳng, giữ nguyên phương, cho đến khi cắt đường thẳng kia. Trong hình lập phương ta thử ba cặp:
+Hãy thử giữ nguyên một đường thẳng rồi tịnh tiến đường kia đến khi hai đường cắt nhau. Phương của mỗi đường có thay đổi không? Ta cùng thử với ba cặp đường thẳng trong hình lập phương.
 
 | Cặp đường thẳng | Đường song song dời tới | Góc tạo thành |
 |---|---|---|
@@ -175,11 +175,11 @@ Vậy $AD\perp BC$.
 - Tính góc: dời đường thẳng về cắt nhau, xét tam giác, dùng tam giác vuông hoặc định lí côsin; nếu góc tù thì lấy góc bù.
 - Trong hình lập phương, ba đường chéo của ba mặt chung một đỉnh tạo thành tam giác đều, nên nhiều góc giữa hai đường thẳng bằng $60^\circ$.
 
-Góc giữa hai đường thẳng trong không gian được đo bằng cách dời chúng về cùng một điểm. Nhờ vậy, hai đường thẳng chéo nhau vẫn có thể vuông góc với nhau.
+Qua cùng một điểm, kẻ hai đường thẳng lần lượt cùng phương với hai đường đã cho. Góc giữa hai đường vừa kẻ chính là góc giữa hai đường ban đầu. Vì thế, ngay cả hai đường thẳng chéo nhau cũng có thể vuông góc với nhau.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Dời một đường song song với chính nó, bạn đưa hai đường về chung đỉnh nào?
+**Gợi ý cho bài đầu.** Nếu giữ nguyên một đường và tịnh tiến đường còn lại, bạn sẽ chọn đỉnh nào để hai đường cùng đi qua?
 
 :::exercise
 Cho hình lập phương $ABCD.A'B'C'D'$. Tính góc giữa:

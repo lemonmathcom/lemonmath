@@ -11,7 +11,7 @@ minutes: 25
 - Apply this to dice, cards, surveys and real-life situations.
 :::
 
-Suppose that in a class of $40$ students, $25$ like football, $18$ like basketball and $8$ like both (assumed figures). A student is chosen at random. What is the probability that the student likes at least one of the two sports? Are the two preferences independent? To answer, we need the language of union, intersection and independent events.
+Suppose your class has $40$ students. Of these, $25$ like football, $18$ like basketball and $8$ like both. Adding the two group sizes gives more students than there are in the class. Who got counted twice? If you pick a student at random, what is the probability that they like at least one of the sports? Are the two preferences independent?
 
 ## Exploration: two events on the same die
 
@@ -22,7 +22,7 @@ Roll a fair die, which has $6$ equally likely outcomes. Let $A$ be "the number i
 | In $A$ | no | yes | no | yes | no | yes |
 | In $B$ | no | no | no | yes | yes | yes |
 
-The outcomes favourable to $A$ are $\{2,4,6\}$ and to $B$ are $\{4,5,6\}$. The outcomes in at least one of the events are $\{2,4,5,6\}$; those in both are $\{4,6\}$. These two sets give two new events.
+Read the table one row at a time. The outcomes for $A$ are $\{2,4,6\}$, and those for $B$ are $\{4,5,6\}$. Choosing columns with at least one yes gives $\{2,4,5,6\}$. Choosing only columns with two yes entries gives $\{4,6\}$. These choices define two new events.
 
 ## Union and intersection
 
@@ -150,11 +150,11 @@ So $P(A\cup B)=\dfrac78$ and the events are not independent.
 - If $A$, $B$ are independent, so are $A$ and $\overline B$; mutually exclusive and independent are different ideas.
 - Counting a union: $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
 
-Unions, intersections and independent events give you a precise language for chance. Before calculating, describe each event in words; most confusion disappears straight away.
+Describe each event in words before calculating. The union occurs if at least one event occurs. The intersection requires both. To check independence, compare the probability of the intersection with the product of the two probabilities.
 
 ## Practice
 
-**A question to start with.** Which die scores are multiples of three?
+**A question to start with.** Look at all six faces of the die. Which scores are multiples of three?
 
 :::exercise
 Roll a fair die. Let $A$ be "the number is divisible by $3$" and $B$ be "the number is odd". Describe $A\cup B$ and $A\cap B$ and find their probabilities.

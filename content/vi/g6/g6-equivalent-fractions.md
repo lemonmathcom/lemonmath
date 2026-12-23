@@ -11,11 +11,11 @@ minutes: 25
 - Đưa được một phân số về dạng tối giản.
 :::
 
-Chia đều $3$ quả cam cho $4$ bạn, mỗi bạn được $\dfrac34$ quả. Phân số ấy bạn đã quen từ tiểu học: nó là thương của phép chia $3:4$.
+Nếu chia đều $3$ quả cam cho $4$ bạn, mỗi bạn được $\dfrac34$ quả. Bạn đã gặp phân số này từ tiểu học. Nó ghi lại kết quả của phép chia $3:4$.
 
-Bây giờ đổi sang một chuyện khác. Trong $4$ giờ, nhiệt độ ngoài trời giảm đều tổng cộng $3^\circ\text{C}$. Vậy mỗi giờ nhiệt độ thay đổi bao nhiêu? Tổng mức thay đổi là $-3$, chia đều cho $4$ giờ, tức là $(-3):4$. Phép chia này không ra số nguyên. Muốn ghi kết quả, ta cần một phân số có tử là số âm: $\dfrac{-3}{4}$.
+Bây giờ hãy nhìn vào nhiệt kế. Trong $4$ giờ, nhiệt độ giảm đều tổng cộng $3^\circ\text{C}$. Mỗi giờ nhiệt độ thay đổi bao nhiêu độ? Mức thay đổi là $-3$ độ trong $4$ giờ, nên ta thực hiện phép chia $(-3):4$. Kết quả không phải số nguyên. Ta viết nó dưới dạng phân số có tử âm là $\dfrac{-3}{4}$.
 
-Khi đã có số nguyên âm, phân số cũng phải "lớn lên" theo. Phần dưới đây cho bạn thấy những phân số mới này vẫn cư xử đúng như các phân số cũ.
+Hai phép chia trên có gì giống nhau? Khi cho phép tử số và mẫu số là số nguyên, với mẫu khác không, ta có thể dùng phân số để diễn tả cả những mức thay đổi âm.
 
 ## Mở rộng khái niệm phân số
 
@@ -238,11 +238,11 @@ Vậy bạn Hà nói chưa đúng: phong trào đi xe đạp của hai lớp là
 - Đổi dấu cả tử và mẫu để có mẫu dương: $\dfrac{5}{-7}=\dfrac{-5}{7}$.
 - Rút gọn về tối giản: chia cả tử và mẫu cho ƯCLN của phần số tự nhiên của chúng.
 
-Mỗi giờ nhiệt độ thay đổi $\dfrac{-3}{4}$ độ: câu trả lời cho tình huống đầu bài giờ đã có tên gọi đàng hoàng, và bạn biết nó cũng chính là $\dfrac{-6}{8}$ hay $\dfrac{3}{-4}$. Một số, nhiều cách viết. Bài sau, ta dùng điều này để [so sánh hai phân số](lesson:comparing-fractions-mixed-numbers). Nếu cần ôn cách tìm ƯCLN, bạn xem lại bài [Ước chung. Ước chung lớn nhất](lesson:highest-common-factor).
+Mỗi giờ nhiệt độ thay đổi $\dfrac{-3}{4}$ độ. Bạn cũng có thể viết mức thay đổi ấy là $\dfrac{-6}{8}$ hoặc $\dfrac{3}{-4}$. Các phân số bằng nhau biểu diễn cùng một số. Bài sau, ta sẽ dùng tính chất này để [so sánh hai phân số](lesson:comparing-fractions-mixed-numbers). Muốn ôn cách tìm ƯCLN, hãy xem lại bài [Ước chung. Ước chung lớn nhất](lesson:highest-common-factor).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong phép chia đầu tiên, số nào sẽ trở thành tử số?
+**Gợi ý cho bài đầu.** Hãy chỉ ra số bị chia và số chia trong phép chia đầu tiên. Số nào sẽ nằm trên gạch phân số?
 
 :::exercise
 Viết các phép chia sau dưới dạng phân số và chỉ ra tử, mẫu của mỗi phân số:

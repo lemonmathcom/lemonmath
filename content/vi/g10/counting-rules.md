@@ -19,7 +19,7 @@ Khoảng $17$ phút. Mỗi vòng có $10$ cách chọn, ba vòng có $10\cdot 10
 
 Thư viện trường cấp cho mỗi bạn đọc một mã thẻ gồm một chữ cái trong năm chữ $A, B, C, D, E$, theo sau là ba chữ số. Thư viện có $4\,800$ bạn đọc. Liệu có đủ mã để mỗi bạn một mã khác nhau không? Và nếu quy định ba chữ số trong mã phải khác nhau thì sao?
 
-Bạn có thể thử ngồi viết ra từng mã: $A000$, $A001$, $A002$, … Nhưng chỉ sau vài chục mã là đã thấy mỏi tay, mà còn dễ sót. Cách khôn hơn là nhìn vào *cách* một mã được tạo ra: chọn chữ cái trước, rồi đến từng chữ số. Các **quy tắc đếm** trong bài này giúp ta đếm theo cấu trúc ấy, không cần liệt kê. Về sau, hoán vị, tổ hợp và cả xác suất đều đứng trên hai quy tắc nhỏ này.
+Bạn thử viết lần lượt các mã $A000$, $A001$, $A002$, … Đến khi nào bạn mới biết mình đã ghi đủ mà không bỏ sót mã nào? Hãy nhìn vào *cách* tạo một mã. Ta chọn chữ cái trước, rồi chọn từng chữ số. Hai **quy tắc đếm** dưới đây giúp ta đếm theo từng bước ấy mà không cần liệt kê. Đó cũng là nền tảng để học hoán vị, tổ hợp và xác suất.
 
 ## Quy tắc cộng
 
@@ -66,7 +66,7 @@ segment J J2
 segment J J3
 :::
 
-Đếm các đầu nhánh bên phải: $3+3=6$. Bạn để ý, đồ uống nào cũng mở ra đúng $3$ nhánh như nhau, nên thay vì cộng $3$ hai lần, ta viết gọn $2\cdot3=6$. Phép nhân xuất hiện từ đó.
+Bạn thử đếm các đầu nhánh bên phải xem có đủ $3+3=6$ lựa chọn không. Từ mỗi đồ uống đều có đúng $3$ nhánh đi tiếp. Vì vậy, thay vì cộng $3$ hai lần, ta viết gọn thành $2\cdot3=6$.
 
 :::definition Quy tắc nhân
 Nếu một công việc được thực hiện qua **các bước liên tiếp**, bước 1 có $n_1$ cách, ứng với mỗi cách đó bước 2 có $n_2$ cách, ..., bước $k$ có $n_k$ cách, thì cả công việc có
@@ -204,11 +204,11 @@ print(count, even)   # 100 52
 - Có điều kiện: điền vị trí bị ràng buộc nhiều nhất trước (chữ số đầu khác $0$, chữ số cuối chẵn, ...), chia trường hợp khi số cách thay đổi.
 - **Đếm phần bù**: số cách thoả điều kiện $=$ tất cả $-$ số cách không thoả. Rất hợp với "có ít nhất một".
 
-Nhớ lại thư viện ở đầu bài: không cần viết ra mã nào, chỉ một phép nhân $5\cdot10\cdot10\cdot10$ đã cho biết có đủ mã hay không. Đó là sức mạnh của việc đếm theo cấu trúc. Khi làm bài, bạn cứ tự hỏi "đây là *hoặc* hay là *rồi*?" trước, phần còn lại sẽ dễ hơn nhiều.
+Với các mã thư viện, mỗi thừa số trong phép tính $5\cdot10\cdot10\cdot10$ ứng với một bước tạo mã. Lần tới, trước khi tính, bạn hãy tự hỏi mình đang chọn cách này *hoặc* cách kia, hay phải làm xong bước này *rồi* mới làm tiếp bước sau.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chọn xong món chính, bạn còn phải chọn mấy loại món?
+**Gợi ý cho bài đầu.** Sau khi chọn món chính, bạn còn phải chọn thêm những loại món nào? Hãy kể tên từng loại trước khi đếm.
 
 :::exercise
 Căng tin có $4$ món chính, $3$ món canh và $2$ món tráng miệng. Một suất ăn gồm một món chính, một món canh và một món tráng miệng. Có bao nhiêu suất ăn khác nhau?

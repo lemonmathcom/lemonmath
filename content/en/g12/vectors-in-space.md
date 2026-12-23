@@ -11,9 +11,9 @@ minutes: 25
 - Find the angle and the scalar product (dot product) of two vectors, and use them to find lengths and angles and to prove perpendicularity.
 :::
 
-Picture a classroom shaped like a cuboid, $5$ m long, $4$ m wide and $3$ m high. We want to stretch a straight decorative string from one floor corner to the farthest corner of the ceiling, the one diagonally opposite. In which direction does the string run, and how many metres long must it be?
+Imagine a cuboid classroom $5$ m long, $4$ m wide and $3$ m high. You want to stretch a string from one corner of the floor to the farthest corner of the ceiling. Which way will the string run? How many metres should you cut?
 
-In the plane, a vector tells us two things: which way to go and how far. A room has three dimensions, so we need vectors that work in space too. Once we have them, we can find the length of the string with vector operations alone, without measuring anything.
+In a plane, a vector tells you which way to go and how far. In the classroom you can also move up or down. How might vectors along three edges of the room help you find the length of the string?
 
 The world around us has three dimensions. A drone flies east, then north, then up. Three cables pull a heavy load in three different directions. A rafter slopes inside a roof frame. To describe and work out movements and forces like these, we need one language for "direction" and "size" in space. Vectors are that language.
 
@@ -245,13 +245,13 @@ Do not worry if you have made some of these slips: nearly everyone does at first
 - $\vec{a}\cdot\vec{b}=|\vec{a}||\vec{b}|\cos(\vec{a}, \vec{b})$; $\vec{a}^2=|\vec{a}|^2$; $\vec{a}\perp\vec{b}\iff\vec{a}\cdot\vec{b}=0$.
 - To find a length: write the vector in terms of known edges, then square it.
 
-Back to the opening question: the string runs along the sum of the three edges from one corner, and its length comes from squaring that sum with the scalar product. The thing to remember is that the method still works when the edges are not perpendicular, as long as we know the scalar products. Try the exercises below to make it feel natural.
+Add the three edge vectors that start at the chosen floor corner. Their sum points along the string, and its scalar product with itself gives the squared length of the string. The method also works for a slanted box if you know the necessary scalar products.
 
 ## Practice
 
 Each exercise comes with the facts you need and a few steps to get started. Try it yourself first, even if you are not sure, and only then open the solution. Fixing your own mistake usually teaches more than reading a finished solution straight away.
 
-**A question to start with.** Which vectors on the box can you place head to tail?
+**A question to start with.** Which arrows on the box already line up head to tail? Which could you slide into place without changing their direction or length?
 
 :::exercise
 Let $ABCD.A'B'C'D'$ be a parallelepiped. Simplify

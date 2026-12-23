@@ -11,11 +11,11 @@ minutes: 25
 - Apply this to cubes, cuboids, pyramids, tetrahedra and real-life problems.
 :::
 
-Suppose a steel stand is the frame of a cube $ABCD.A'B'C'D'$ with edge $60$ cm (hypothetical figures). The welder adds two diagonal bars: bar $AB'$ on the front face and bar $BC'$ on the right-hand face. The two bars do not meet and are not parallel. We need the angle between them to cut the joints correctly. What is the angle between two skew bars, and how do we measure it?
+Imagine a steel frame shaped like a cube $ABCD.A'B'C'D'$ with edges $60$ cm long. A welder adds a diagonal bar $AB'$ across the front face and another bar $BC'$ across the right face. The bars neither meet nor run parallel. The welder needs the angle between them to cut the joints correctly. Where could you measure that angle if the bars never meet?
 
 ## Exploration: shifting a line to a point
 
-Two skew lines have no common point, so we cannot yet speak of the angle "formed" by them. The idea is to shift one line, keeping its direction, until it meets the other. In the cube we try three pairs:
+Keep one line fixed and slide the other without turning it until the two meet. Has either direction changed? Try this with three pairs of lines in the cube.
 
 | Pair of lines | Parallel line shifted to | Angle formed |
 |---|---|---|
@@ -175,11 +175,11 @@ So $AD\perp BC$.
 - Calculating the angle: shift lines until they meet, look at a triangle, use a right-angled triangle or the cosine rule; if the angle is obtuse, take the supplement.
 - In a cube, the three face diagonals from one vertex form an equilateral triangle, so many angles between lines equal $60^\circ$.
 
-The angle between two lines in space is measured by moving them to a common point. That is why two skew lines can still be perpendicular.
+Through a single point, draw two lines that follow the directions of the original lines. The angle between the new lines gives the angle between the originals. This explains how even skew lines can be perpendicular.
 
 ## Practice
 
-**A question to start with.** Where could a parallel copy of one line meet the other?
+**A question to start with.** If you keep one line fixed and slide the other without turning it, which vertex could they meet at?
 
 :::exercise
 Let $ABCD.A'B'C'D'$ be a cube. Find the angle between:

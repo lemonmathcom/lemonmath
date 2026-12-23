@@ -19,7 +19,7 @@ Là $2$. Công thức trong bài này cho $\dfrac{|3\cdot 0+4\cdot 0-10|}{\sqrt{
 
 Trên một bản đồ (đơn vị: km), một con đường chạy theo đường thẳng $d_1: x+y-3=0$ và một đường sắt chạy theo $d_2: 2x-y=0$. Một ngôi nhà ở điểm $M(4; 3)$. Đường bộ và đường sắt gặp nhau ở đâu, dưới góc bao nhiêu độ? Ngôi nhà cách con đường bao xa?
 
-Bạn có thể vẽ thật cẩn thận rồi đo bằng thước và thước đo góc, nhưng hình vẽ tay khó mà chính xác. Thật ra ta chẳng cần vẽ: cả ba câu hỏi đều trả lời được chỉ từ phương trình của hai đường thẳng. Chìa khoá là **vectơ pháp tuyến**, mũi tên nhỏ vuông góc với mỗi đường, cho ta biết đường ấy "quay mặt" về hướng nào.
+Bạn có thể dùng thước và thước đo góc để ước lượng trên bản đồ. Muốn tính chính xác hơn, ta hãy nhìn vào phương trình của hai đường thẳng và toạ độ ngôi nhà. Từ mỗi phương trình, bạn đọc được một **vectơ pháp tuyến** vuông góc với đường thẳng. Những vectơ ấy giúp ta tính góc và khoảng cách như thế nào?
 
 :::graph Đường bộ $d_1$, đường sắt $d_2$ và ngôi nhà $M$
 alt: Hai đường thẳng x cộng y bằng 3 và y bằng 2x cắt nhau tại điểm (1; 2), ngôi nhà ở điểm M(4; 3)
@@ -208,11 +208,11 @@ Vậy đường cao kẻ từ $A$ dài $\dfrac{8}{\sqrt5}$ và diện tích tam 
 - Hai đường song song: đưa về cùng $a$, $b$ rồi dùng $\dfrac{|c_1-c_2|}{\sqrt{a^2+b^2}}$.
 - Diện tích tam giác $=\dfrac12\cdot$ cạnh $\cdot$ khoảng cách từ đỉnh đối diện.
 
-Quay lại tấm bản đồ ở đầu bài: chỉ với hai phương trình, ta đã biết đường bộ và đường sắt gặp nhau tại $(1; 2)$, dưới góc khoảng $71{,}57^\circ$, và ngôi nhà cách con đường khoảng $2{,}83$ km. Điều đáng nhớ nhất là vectơ pháp tuyến: so sánh chúng để biết vị trí, dùng chúng để tính góc và khoảng cách.
+Trở lại bản đồ, ta đã tìm được giao điểm $(1; 2)$ của đường bộ và đường sắt, góc giữa chúng khoảng $71{,}57^\circ$ và khoảng cách từ nhà đến đường bộ khoảng $2{,}83$ km. Khi gặp một bản đồ khác, hãy bắt đầu bằng cách đọc vectơ pháp tuyến của mỗi đường. Nếu hai vectơ cùng phương, nhớ kiểm tra thêm xem hai đường song song hay trùng nhau.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nhân cả phương trình đầu với cùng một số có cho phương trình sau không?
+**Gợi ý cho bài đầu.** Bạn có thể nhân tất cả các hệ số của phương trình đầu, kể cả số hạng tự do, với cùng một số để được phương trình sau không?
 
 :::exercise
 Xác định vị trí tương đối của hai đường thẳng $x-3y+2=0$ và $-2x+6y-4=0$.

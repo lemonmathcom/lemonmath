@@ -11,15 +11,15 @@ minutes: 22
 - Trả lời đầy đủ, có đơn vị, và kiểm tra kết quả có hợp lí không.
 :::
 
-Một xưởng làm những chiếc thùng tôn **không nắp**, đáy hình vuông, chứa đúng $32$ dm³ (tức $32$ lít). Thùng nào tốn ít tôn thì rẻ hơn. Thử hai cách làm: đáy rộng $2$ dm thì thùng phải cao $8$ dm; đáy rộng $6$ dm thì chỉ cần cao chưa đến $1$ dm. Hai chiếc thùng này trông rất khác nhau. Vậy nên chọn cạnh đáy bao nhiêu để tốn ít tôn nhất?
+Một xưởng làm thùng tôn **không nắp** có đáy hình vuông, mỗi thùng chứa đúng $32$ dm³ (tức $32$ lít). Nếu cạnh đáy dài $2$ dm thì thùng phải cao $8$ dm. Tăng cạnh đáy lên $6$ dm, thùng chỉ cần cao chưa đến $1$ dm. Đáy rộng hơn nhưng các mặt bên lại thấp hơn. Chọn cạnh đáy dài bao nhiêu để dùng ít tôn nhất?
 
-Câu hỏi "làm sao cho tốt nhất" không chỉ của người thợ tôn. Người làm vườn hỏi rào sao cho tốn ít lưới nhất, người bán hàng hỏi định giá sao cho doanh thu cao nhất, người lái xe hỏi chạy tốc độ nào thì chuyến đi đỡ tốn kém nhất. Đạo hàm cho ta một cách trả lời chắc chắn: biến những câu hỏi đời thường ấy thành bài toán tìm giá trị lớn nhất, nhỏ nhất, mà ta đã biết cách giải.
+Người làm vườn muốn dùng ít lưới nhất để rào vườn. Người bán hàng muốn chọn mức giá cho doanh thu cao nhất. Trong mỗi bài toán, hãy xác định đại lượng cần tối ưu và viết nó thành hàm của một biến. Khi đó, ta có thể dùng đạo hàm để tìm giá trị lớn nhất hoặc nhỏ nhất.
 
 ## Bài toán tối ưu
 
 ### Khám phá: thử vài kích thước
 
-Gọi cạnh đáy là $x$ (dm). Chiều cao là $h=\dfrac{32}{x^2}$, và diện tích tôn (đáy và bốn mặt bên) là
+Gọi độ dài cạnh đáy là $x$ (dm). Vì dung tích thùng đã cố định nên chiều cao là $h=\dfrac{32}{x^2}$. Hãy cộng diện tích đáy với diện tích bốn mặt bên để tìm diện tích tôn cần dùng
 $$S(x)=x^2+4xh=x^2+\frac{128}{x}.$$
 
 | $x$ (dm) | $2$ | $3$ | $4$ | $5$ | $6$ |
@@ -185,11 +185,11 @@ Vậy chọn $M$ cách $H$ là $2{,}25$ km (cách $A$ là $5{,}75$ km); chi phí
 - Luôn kiểm tra kết quả: có thoả điều kiện không, có hợp lí với thực tế không.
 Quay lại câu hỏi đầu bài: chiếc thùng nào tốn ít tôn nhất? Ta không đoán qua bảng nữa, mà lập hàm số, tìm chỗ đạo hàm triệt tiêu rồi kiểm tra. Nhớ rằng bước cuối là nhìn lại kết quả.
 
-Bài toán thực tế với đạo hàm luôn đi qua bốn bước: chọn ẩn, lập hàm, tìm giá trị lớn nhất hay nhỏ nhất và kết luận có đơn vị. Bước chọn ẩn cùng điều kiện của nó thường quyết định cả lời giải có gọn hay không.
+Hãy chọn ẩn và ghi rõ những giá trị mà ẩn có thể nhận trong thực tế. Tiếp theo, lập hàm số rồi tìm giá trị lớn nhất hoặc nhỏ nhất trên miền đó. Cuối cùng, đọc lại câu hỏi để trả lời đúng đại lượng và ghi kèm đơn vị.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đại lượng nào thu được khi lấy đạo hàm theo thời gian?
+**Gợi ý cho bài đầu.** Bạn cần lấy đạo hàm mấy lần để tìm vận tốc, rồi thêm mấy lần nữa để tìm gia tốc?
 
 :::exercise
 Một vật chuyển động trên đường thẳng với quãng đường $s(t)=t^3-6t^2+9t$ (mét) sau $t$ giây. Tìm các thời điểm vận tốc bằng $0$, và tính gia tốc tại các thời điểm đó.

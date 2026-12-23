@@ -11,9 +11,9 @@ minutes: 30
 - Vận dụng để tính khoảng cách mà không đo trực tiếp được, như bề rộng của ao hay của khúc sông.
 :::
 
-Hai điểm $A$ và $B$ nằm ở hai đầu một cái ao, giữa là nước nên bạn không thể căng thước dây từ $A$ sang $B$. Bạn đứng trên bờ ở điểm $O$ nhìn thấy cả hai điểm, đo được $OA=12$ m và $OB=15$ m. Làm sao biết được $AB$ mà không phải bơi qua ao?
+Hai điểm $A$ và $B$ nằm ở hai phía của một cái ao. Mặt nước ngăn bạn căng thước dây trực tiếp từ $A$ đến $B$. Từ một điểm $O$ trên bờ, bạn nhìn thấy cả hai điểm và đo được $OA=12$ m, $OB=15$ m. Làm cách nào để tìm độ dài $AB$ mà vẫn đứng trên bờ?
 
-Ý tưởng là dựng, ngay trên đất liền, một tam giác bằng tam giác $OAB$, rồi đo cạnh tương ứng với $AB$. Muốn làm vậy ta cần những cách nhận ra hai tam giác bằng nhau mà không phải kiểm tra cả sáu yếu tố. Bài trước cho ta trường hợp ba cạnh; hôm nay ta học hai trường hợp nữa, trong đó có góc.
+Hãy hình dung bạn dựng được một tam giác bằng tam giác $OAB$ trên đất liền. Khi đó, bạn chỉ cần đo cạnh tương ứng với $AB$. Nhưng nếu chưa biết độ dài cạnh thứ ba, bạn có thể dùng những góc nào để dựng tam giác?
 
 ## Trường hợp thứ hai: cạnh – góc – cạnh
 
@@ -299,11 +299,11 @@ Vậy bề rộng của sông là $35$ m.
 - Hai cạnh và một góc không xen giữa chưa đủ để kết luận hai tam giác bằng nhau.
 - Hai tam giác bằng nhau cho ta khoảng cách, góc và tính song song mà ta không đo trực tiếp được.
 
-Người đứng bên bờ ao ở đầu bài có thể kết luận: $AB=A'B'$, chỉ cần đo đoạn nằm trên đất liền.
+Nhờ hai tam giác bằng nhau, ta có $AB=A'B'$. Vậy để biết khoảng cách qua ao, bạn chỉ cần đo cạnh tương ứng trên đất liền.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai cạnh đã biết tương ứng với những cạnh nào ở tam giác kia?
+**Gợi ý cho bài đầu.** Hãy ghép từng cạnh đã biết với cạnh tương ứng trong tam giác kia. Hai cạnh ấy gặp nhau ở đỉnh nào trong mỗi tam giác?
 
 :::exercise
 Cho hai tam giác $ABC$ và $MNP$ có $AB=MN$ và $BC=NP$. Với mỗi điều kiện bổ sung sau, cho biết có kết luận được $\triangle ABC=\triangle MNP$ hay không; nếu được thì theo trường hợp nào.

@@ -11,9 +11,9 @@ minutes: 20
 - Giải bài toán có lời văn về chuyển động đều.
 :::
 
-Ô tô đi $150$ km trong $3$ giờ. Trung bình mỗi giờ ô tô đi được bao nhiêu ki-lô-mét? Sau $5$ giờ xe đi được bao xa?
+Một ô tô đi được $150$ km trong $3$ giờ. Trung bình mỗi giờ xe đi được bao nhiêu ki-lô-mét? Nếu giữ nguyên vận tốc ấy, xe đi được bao xa trong $5$ giờ?
 
-Trên đường thật, xe lúc nhanh lúc chậm. Trong bài này, em coi xe đi với cùng một vận tốc suốt quãng đường. Ta gọi đó là **chuyển động đều**.
+Trên đường, ô tô có thể tăng tốc hoặc đi chậm lại. Trong bài này, ta giả sử xe luôn đi được những quãng đường bằng nhau trong những khoảng thời gian bằng nhau. Đó là **chuyển động đều**.
 
 ## Vận tốc của một chuyển động đều
 
@@ -140,13 +140,13 @@ $$6\text{ giờ }15\text{ phút}+3\text{ giờ }30\text{ phút}=9\text{ giờ }4
 - Vận tốc là quãng đường đi được trong một đơn vị thời gian: $v=s:t$.
 - Quãng đường $s=v\times t$; thời gian $t=s:v$.
 - Đơn vị phải ăn khớp: km, giờ thì được km/giờ; m, giây thì được m/giây.
-- Thời gian có giờ và phút thì đổi ra giờ trước khi tính ($30$ phút $=0{,}5$ giờ).
+- Khi vận tốc tính theo ki-lô-mét trên giờ, em hãy đổi thời gian ra giờ trước khi tính quãng đường. Chẳng hạn, $30$ phút $=0{,}5$ giờ.
 
 Vận tốc bằng quãng đường chia cho thời gian, và từ đó em tìm được hai đại lượng còn lại. Em nhớ để các đơn vị khớp nhau trước khi tính nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu xe đi đều, trong mỗi giờ xe đi được bao nhiêu ki-lô-mét?
+**Gợi ý cho bài đầu.** Xe đi đều nên mỗi giờ đi được quãng đường như nhau. Em chia tổng quãng đường cho số nào để tìm quãng đường đi trong một giờ?
 
 :::exercise
 Một xe máy đi $135$ km hết $3$ giờ. Tính vận tốc của xe máy.

@@ -11,13 +11,13 @@ minutes: 25
 - Apply it to problems of speeding up, slowing down and the rate of change of a quantity.
 :::
 
-Suppose an object moves in a straight line and after $t$ seconds is $s(t)=2t^3-9t^2+12t$ metres from the origin (hypothetical figures). Its velocity is $v(t)=s'(t)=6t^2-18t+12$. We tabulate:
+An object moves along a straight line. After $t$ seconds its position relative to the origin is $s(t)=2t^3-9t^2+12t$ metres. Its velocity is $v(t)=s'(t)=6t^2-18t+12$. Look at the velocity readings in the table below.
 
 | $t$ (seconds) | $0$ | $1$ | $1.5$ | $2$ | $3$ |
 |---|---|---|---|---|---|
 | $v(t)$ (m/s) | $12$ | $0$ | $-1.5$ | $0$ | $12$ |
 
-The velocity falls from $12$ to $-1.5$ and then rises again to $12$. So the velocity itself changes, and we want a quantity that measures **the rate of change of the velocity**, to find when the velocity is smallest. That quantity is the derivative of the derivative.
+Reading from left to right, the velocity drops from $12$ to $-1.5$ and rises again to $12$. How can we pinpoint the instant when velocity is smallest? We need **the rate of change of velocity**, so we differentiate the velocity function.
 
 ## Exploration: the derivative of the derivative
 
@@ -190,11 +190,11 @@ So after $4$ seconds the passengers begin to tip forward. The bus is then going 
 - $f''>0$ on an interval means $f'$ is increasing there; $f''<0$ means $f'$ is decreasing.
 - The rules of differentiation work a second time; avoid confusing $y''$ with $(y')^2$.
 
-The second derivative measures how fast the rate of change itself is changing, like acceleration in motion. Compare the signs of velocity and acceleration to see whether an object is speeding up or slowing down.
+Differentiating position with respect to time gives velocity. Differentiating velocity gives acceleration. In straight-line motion, the object speeds up when velocity and acceleration have the same sign and slows down when they have opposite signs.
 
 ## Practice
 
-**A question to start with.** Which terms remain after the first derivative?
+**A question to start with.** Write out the first derivative. Which terms still contain the variable? Which will disappear when you differentiate again?
 
 :::exercise
 Find the second derivative:

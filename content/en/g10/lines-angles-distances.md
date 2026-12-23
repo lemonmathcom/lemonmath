@@ -19,7 +19,7 @@ It is $2$. The formula in this lesson gives $\dfrac{|3\cdot 0+4\cdot 0-10|}{\sqr
 
 On a map (units: km), a road runs along the line $d_1: x+y-3=0$ and a railway runs along $d_2: 2x-y=0$. A house stands at the point $M(4, 3)$. Where do the road and the railway meet, and at what angle? How far is the house from the road?
 
-You could draw it all very carefully and measure with a ruler and a protractor, but a hand drawing is rarely exact. In fact we do not need a drawing at all: all three questions can be answered from the equations of the two lines alone. The key is the **normal vector**, a small arrow perpendicular to each line that tells us which way the line "faces".
+A ruler and a protractor can give you estimates on the map. For more precise answers, look at the two equations and the coordinates of the house. Each equation gives you a **normal vector** perpendicular to its line. How might those vectors help you find angles and distances?
 
 :::graph The road $d_1$, the railway $d_2$ and the house $M$
 alt: The lines x plus y equals 3 and y equals 2x meeting at the point (1, 2), with the house at the point M(4, 3)
@@ -208,11 +208,11 @@ So the altitude from $A$ has length $\dfrac{8}{\sqrt5}$ and the area of the tria
 - Two parallel lines: make $a$, $b$ the same, then use $\dfrac{|c_1-c_2|}{\sqrt{a^2+b^2}}$.
 - Area of a triangle $=\dfrac12\cdot$ side $\cdot$ distance from the opposite vertex.
 
-Back to the map from the start: from two equations alone, we found that the road and the railway meet at $(1, 2)$ at an angle of about $71.57^\circ$, and that the house is about $2.83$ km from the road. The one thing to remember is the normal vector: compare them to find the position, use them to find angles and distances.
+On our map, the road and the railway meet at $(1, 2)$ at an angle of about $71.57^\circ$. The house is about $2.83$ km from the road. On a new map, start by finding a normal vector for each line. If the normals are parallel, check whether the lines are distinct or coincide.
 
 ## Practice
 
-**A question to start with.** Can one multiplier turn the entire first equation into the second?
+**A question to start with.** Can you multiply every term in the first equation, including the constant, by the same number to get the second equation?
 
 :::exercise
 Determine the relative position of the lines $x-3y+2=0$ and $-2x+6y-4=0$.

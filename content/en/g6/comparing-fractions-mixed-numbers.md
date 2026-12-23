@@ -11,11 +11,11 @@ minutes: 25
 - Write a fraction greater than $1$ as a positive mixed number, and change a positive mixed number into a fraction.
 :::
 
-An and Binh take two different tests. An gets $\dfrac{7}{10}$ of the questions on his test right, and Binh gets $\dfrac34$ of the questions on his test right. Who did better?
+An and Binh take different tests. An answers $\dfrac{7}{10}$ of his questions correctly and Binh answers $\dfrac34$ of his correctly. Who gets a higher proportion of the questions right?
 
-Looking at the two fractions, it is hard to say straight away. $7$ is bigger than $3$, but $10$ is also bigger than $4$. One splits into ten parts and takes seven; the other splits into four parts and takes three. The two ways of splitting are different, so the "parts" have different sizes and cannot be counted together.
+Compare the numerators. $7$ is greater than $3$. But among the denominators, $10$ is also greater than $4$. Imagine two strips of paper of equal length. Divide one into ten equal parts and the other into four equal parts. Are the parts the same size on both strips?
 
-To compare, we must bring the two fractions to the same way of splitting. This is called finding a common denominator, and it is the key to the whole lesson.
+Shade each fraction on its strip, then divide both strips into pieces of the same size. Now you can compare the counts of shaded pieces. For fractions, this means finding a common denominator.
 
 ## Giving fractions a common denominator
 
@@ -249,11 +249,11 @@ So Chi has read the most and Binh has read the least.
 - A negative fraction is less than $0$ and less than every positive fraction.
 - Positive mixed numbers: $\dfrac{17}{5}=3\dfrac25$ ($17$ divided by $5$ is $3$ remainder $2$); the other way, $2\dfrac37=\dfrac{2\cdot7+3}{7}=\dfrac{17}{7}$.
 
-Back to An and Binh: $\dfrac{7}{10}=\dfrac{14}{20}$ and $\dfrac{3}{4}=\dfrac{15}{20}$, so Binh got a larger part right. Two fractions can only be compared when they speak the same "language", that is, when they have the same denominator. You will meet exactly this idea again in [adding and subtracting fractions](lesson:g6-add-subtract-fractions). If you need to revise how to find an LCM, see [Common multiples. Lowest common multiple](lesson:lowest-common-multiple).
+With a common denominator, we have $\dfrac{7}{10}=\dfrac{14}{20}$ and $\dfrac{3}{4}=\dfrac{15}{20}$. Binh got a larger fraction of his questions right. Once the denominators are equal and positive, you can compare the numerators directly. We will use common denominators again in [adding and subtracting fractions](lesson:g6-add-subtract-fractions). To review how to find an LCM, see [Common multiples. Lowest common multiple](lesson:lowest-common-multiple).
 
 ## Practice
 
-**A question to start with.** Which numbers must divide the common denominator?
+**A question to start with.** List the denominators. Does each one divide your chosen common denominator exactly?
 
 :::exercise
 Write the fractions in each part with a common denominator:

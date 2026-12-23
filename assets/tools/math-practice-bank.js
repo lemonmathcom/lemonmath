@@ -109,6 +109,11 @@
     // Ôn thêm (21/12/2026): ?grade=g7&lesson=<lesson id> starts up to 10 questions of that one lesson
     const linkedLesson = !linkedMix && /^[a-z0-9-]+$/.test(linked.get('lesson') || '') ? linked.get('lesson') : '';
     let lessonStart = !!linkedLesson;
+    // 5 câu mỗi ngày (Góc ôn thi, 22/12/2026): ?grade=g9&daily=1 starts the same 5 questions for everyone on the same
+    // day (Vietnam time), one from each of 5 chapters picked by the date, so a class can talk about them together.
+    const linkedDaily = !linkedMix && !linkedLesson && linked.get('daily') === '1';
+    let dailyStart = linkedDaily;
+    if (linkedDaily) { settings.topic = ''; settings.level = ''; settings.count = 5; }
     if (linkedLesson) { settings.level = ''; settings.count = 10; }
     const lessonOf = new Map();
     let setLessons = [];
@@ -290,6 +295,7 @@
         updatePool();
         if (vectorMode.checked && shared !== null) { count.value = 1; updatePool(); startSet(); }
         if (mixStart && topic.value === 'mix' && !start.disabled) { mixStart = false; startSet(); }
+        if (dailyStart && topic.value === '' && !start.disabled) { dailyStart = false; startSet(dailyPick(), true); }
         if (lessonStart && /^\d+-\d+$/.test(topic.value)) {
           lessonStart = false;
           if (pool.length && pool.length < count.valueAsNumber) { count.value = pool.length; updatePool(); }
@@ -339,13 +345,35 @@
       return out;
     }
 
-    async function startSet() {
+    function dailyPick() {
+      const day = Math.floor((Date.now() + 7 * 36e5) / 864e5);
+      let h = (Math.imul(day, 2654435761) ^ Math.imul(Number(grade.value.slice(1)) || 1, 40503)) >>> 0 || 1;
+      const rnd = () => { h ^= h << 13; h >>>= 0; h ^= h >>> 17; h ^= h << 5; h >>>= 0; return h / 4294967296; };
+      const shuffled = (list) => { const a = list.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+      const groups = index.chapters.map((chapter) => {
+        const unique = new Map();
+        chapter.lessons.forEach((lesson) => lesson.items.forEach((item) => { if (!unique.has(item.id)) unique.set(item.id, item); }));
+        return Array.from(unique.values());
+      }).filter((items) => items.length);
+      const out = [];
+      shuffled(groups).forEach((items) => {
+        if (out.length >= 5) return;
+        const middle = items.filter((item) => item.level === 'TH' || item.level === 'VD');
+        const from = middle.length ? middle : items;
+        out.push(from[Math.floor(rnd() * from.length)]);
+      });
+      return out;
+    }
+
+    let dailyGrade = '';
+    async function startSet(forced, daily) {
+      dailyGrade = daily ? grade.value : '';
       if (start.disabled) return;
       const selected = grade.value, wanted = count.valueAsNumber;
       const config = { grade: selected, topic: topic.value, level: level.value, count: wanted };
       const source = index.sources;
       const seenBefore = settings.grade === selected ? previous : new Set();
-      const refs = vectorMode.checked ? [] : topic.value === 'mix' ? mixQuestions(pool, wanted, seenBefore) : selectQuestions(pool, wanted, seenBefore, sampleIndexes);
+      const refs = Array.isArray(forced) && forced.length ? forced : vectorMode.checked ? [] : topic.value === 'mix' ? mixQuestions(pool, wanted, seenBefore) : selectQuestions(pool, wanted, seenBefore, sampleIndexes);
       setLessons = refs.map((ref) => lessonOf.get(ref) || null);
       const formFields = setup.querySelector('fieldset');
       formFields.disabled = start.disabled = true;
@@ -577,6 +605,15 @@
 
     function record(marks) {
       const now = Date.now(), done = marks.filter((m) => m !== 'incomplete').length;
+      // 5 câu mỗi ngày: the Góc ôn thi page ticks the Vietnam-time days on which today's 5 were handed in (lm-5cau-g9).
+      if (dailyGrade && done) {
+        try {
+          const key = 'lm-5cau-' + dailyGrade, day = Math.floor((now + 7 * 36e5) / 864e5);
+          let list = JSON.parse(root.localStorage.getItem(key) || '[]'); if (!Array.isArray(list)) list = [];
+          if (!list.includes(day)) list.push(day);
+          root.localStorage.setItem(key, JSON.stringify(list.slice(-150)));
+        } catch (_) { /* Private browsing can disable storage. */ }
+      }
       if (done) {
         let days = ctx.store.get('days', []); if (!Array.isArray(days)) days = [];
         const k = dayKey(now); if (days[days.length - 1] !== k) days.push(k);

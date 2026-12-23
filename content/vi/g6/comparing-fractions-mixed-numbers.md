@@ -11,11 +11,11 @@ minutes: 25
 - Viết được phân số lớn hơn $1$ dưới dạng hỗn số dương và đổi hỗn số dương thành phân số.
 :::
 
-An và Bình làm hai bài kiểm tra khác nhau. An làm đúng $\dfrac{7}{10}$ số câu trong bài của mình, Bình làm đúng $\dfrac34$ số câu trong bài của mình. Ai làm bài tốt hơn?
+An và Bình làm hai bài kiểm tra khác nhau. An trả lời đúng $\dfrac{7}{10}$ số câu trong bài của mình, còn Bình trả lời đúng $\dfrac34$ số câu trong bài của bạn ấy. Bạn nào có tỉ lệ câu trả lời đúng cao hơn?
 
-Nhìn hai phân số, khó nói ngay được. $7$ lớn hơn $3$, nhưng $10$ cũng lớn hơn $4$. Một bên chia làm mười phần lấy bảy, bên kia chia làm bốn phần lấy ba: hai cách chia khác nhau nên các "phần" to nhỏ khác nhau, không đem đếm chung được.
+Nhìn vào tử số, bạn thấy $7$ lớn hơn $3$. Nhưng ở mẫu số, $10$ cũng lớn hơn $4$. Hãy tưởng tượng hai thanh giấy dài bằng nhau. Một thanh chia thành mười phần bằng nhau, thanh kia chia thành bốn phần bằng nhau. Một phần ở mỗi thanh có dài bằng nhau không?
 
-Muốn so sánh, ta phải đưa hai phân số về cùng một cách chia. Việc đó gọi là quy đồng mẫu, và nó là chìa khoá của cả bài này.
+Hãy tô màu phần tương ứng với mỗi phân số rồi chia lại hai thanh thành những phần nhỏ bằng nhau để chỉ cần so sánh số phần đã tô trên mỗi thanh. Với phân số, cách làm tương ứng là quy đồng mẫu số.
 
 ## Quy đồng mẫu nhiều phân số
 
@@ -249,11 +249,11 @@ Vậy Chi đọc được nhiều nhất, Bình đọc được ít nhất.
 - Phân số âm nhỏ hơn $0$ và nhỏ hơn mọi phân số dương.
 - Hỗn số dương: $\dfrac{17}{5}=3\dfrac25$ (lấy $17$ chia $5$ được $3$ dư $2$); ngược lại $2\dfrac37=\dfrac{2\cdot7+3}{7}=\dfrac{17}{7}$.
 
-Trở lại với An và Bình: $\dfrac{7}{10}=\dfrac{14}{20}$ còn $\dfrac{3}{4}=\dfrac{15}{20}$, nên Bình làm đúng nhiều phần hơn. Hai phân số chỉ so được với nhau khi cùng nói một "ngôn ngữ", tức là cùng mẫu. Bạn sẽ gặp lại đúng ý này ở bài [phép cộng và phép trừ phân số](lesson:g6-add-subtract-fractions). Nếu cần ôn cách tìm BCNN, bạn xem bài [Bội chung. Bội chung nhỏ nhất](lesson:lowest-common-multiple).
+Sau khi quy đồng, ta có $\dfrac{7}{10}=\dfrac{14}{20}$ và $\dfrac{3}{4}=\dfrac{15}{20}$. Bình trả lời đúng một phần lớn hơn trong bài của mình. Khi các mẫu số đã bằng nhau và dương, bạn chỉ cần so sánh tử số. Ta sẽ dùng lại cách quy đồng trong bài [phép cộng và phép trừ phân số](lesson:g6-add-subtract-fractions). Để ôn cách tìm BCNN, hãy xem bài [Bội chung. Bội chung nhỏ nhất](lesson:lowest-common-multiple).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mẫu chung cần chia hết cho những số nào?
+**Gợi ý cho bài đầu.** Hãy liệt kê các mẫu số. Mẫu chung bạn chọn có chia hết cho từng mẫu ấy không?
 
 :::exercise
 Quy đồng mẫu các phân số sau:

@@ -11,9 +11,9 @@ minutes: 25
 - Apply the derivative to problems of motion and rate of change.
 :::
 
-Suppose an object falls freely and after $t$ seconds has fallen $s(t)=5t^2$ metres (hypothetical figures). From the 1st second to the 2nd, it falls $s(2)-s(1)=15$ metres, so the average velocity is $15$ m/s. But a speedometer does not measure an average; it shows the speed **at one instant**. What is the velocity at exactly $t=1$?
+Suppose that after $t$ seconds a freely falling object has travelled $s(t)=5t^2$ metres. From the end of the 1st second to the end of the 2nd, it falls another $s(2)-s(1)=15$ metres. Its average downward velocity over that interval is $15$ m/s. What if we want the velocity **at one instant**? How fast is the object falling at $t=1$?
 
-We cannot divide by a time interval of $0$. What we can do is shrink the interval gradually and see where the average velocity is heading. That idea is the derivative.
+We cannot divide by a time interval of $0$. Keep the starting time fixed and gradually shorten the interval. What value does the average velocity approach? This question leads us to the derivative.
 
 ## Exploration: shrinking the time interval
 
@@ -184,11 +184,11 @@ So at $t=4$ seconds the speedometer shows about $21.6$ km/h. The average velocit
 - Differentiable at $x_0$ implies continuous at $x_0$; the converse is false.
 - A function is differentiable at $x_0$ when the two one-sided limits of the difference quotient exist and are equal.
 
-A derivative measures the rate of change at a single instant, which is also the slope of the tangent. That picture stays with you through the rest of calculus, so it is worth thinking about slowly.
+The derivative at a point tells us the instantaneous rate of change of the function there. On the graph, that same value gives the slope of the tangent at the corresponding point.
 
 ## Practice
 
-**A question to start with.** Which two function values form the numerator of the difference quotient?
+**A question to start with.** Write down the two function values before simplifying the difference quotient. Which one do you subtract from which to get the numerator?
 
 :::exercise
 Calculate the derivative from the definition:

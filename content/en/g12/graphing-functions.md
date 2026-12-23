@@ -11,13 +11,13 @@ minutes: 25
 - Write the tangent line to a graph at a point.
 :::
 
-Lan wants to draw the graph of $y=x^3-3x+1$ by hand. She plots five points:
+Lan wants to sketch $y=x^3-3x+1$ by hand. She starts by plotting the five points in this table.
 
 | $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
 |---|---|---|---|---|---|
 | $y$ | $-1$ | $3$ | $1$ | $-1$ | $3$ |
 
-and joins them up with a smooth curve. But what if, between two plotted points, the graph has a "bump" that Lan cannot see? And how many solutions does the equation $x^3-3x+1=0$ have? Plotting points alone cannot answer either question.
+Lan joins the points with a smooth curve. How can she tell whether the graph changes direction between consecutive points? How can she be sure how many solutions the equation $x^3-3x+1=0$ has?
 
 However many more points we plot, we still cannot be sure what the graph does between two neighbouring points. To be sure, we analyse the function. This brings together everything we have learnt about derivatives, extrema and asymptotes into one complete picture of the shape of the graph, so we no longer have to guess.
 
@@ -25,7 +25,7 @@ However many more points we plot, we still cannot be sure what the graph does be
 
 ### Explore: the derivative tells the shape
 
-Look at the derivative $y'=3x^2-3=3(x-1)(x+1)$. It is zero only at $x=-1$ and $x=1$. A graph can only "turn round" where the derivative is $0$, so it goes up on $(-\infty, -1)$, down on $(-1, 1)$ and up again on $(1, +\infty)$. There is no other bump between Lan's points.
+Examine the sign of $y'=3x^2-3=3(x-1)(x+1)$. The derivative equals zero only at $x=-1$ and $x=1$. The two linear factors have the same sign outside these two points and opposite signs between them. Comparing the derivative with $0$ shows that the graph rises on $(-\infty, -1)$, falls on $(-1, 1)$ and rises again on $(1, +\infty)$. That accounts for both turns in the graph.
 
 So a few points and the table of variations are enough to draw the graph with the right shape. That is the idea of the procedure. We now go through it step by step.
 
@@ -245,11 +245,11 @@ So the tangent is $y=-2x+7$.
 - The number of solutions of $f(x)=k$ is the number of intersections of the graph with the line $y=k$. Tangent at $x_0$: $y=f'(x_0)(x-x_0)+f(x_0)$.
 Back to Lan: instead of plotting many more points and guessing, she only needs the sign of the derivative to know where the graph rises and falls, and to count the solutions. Try a few functions in the practice section.
 
-Studying a function means fitting many pieces of information into one complete picture of its graph. Once the sequence of steps is familiar, you can see the shape of the graph straight from the variation table.
+Read the variation table before joining the points. On each interval, does the graph rise or fall? Where does it turn? Use the points you plotted to position the curve.
 
 ## Practice
 
-**A question to start with.** Does the curve pass through the origin?
+**A question to start with.** What output do you get when the input is zero? Does the graph pass through the origin?
 
 :::exercise
 Analyse $y=x^3-3x$ and sketch its graph.

@@ -11,9 +11,9 @@ minutes: 20
 - Recognise right prisms, regular prisms, cuboids and regular pyramids, and find the angles between their faces.
 :::
 
-A laptop screen turns about its hinge, which is a line $d$ lying in the base. Take a point $H$ on the hinge, a point $A$ on the base and a point $B$ on the screen so that $HA$ and $HB$ are both perpendicular to the hinge and each is $20$ cm long.
+As you open a laptop, the screen rotates about the hinge. Treat the hinge as a line $d$ in the plane of the base. Choose $H$ on the hinge, $A$ on the base and $B$ on the screen so that $HA$ and $HB$ are both perpendicular to the hinge and each is $20$ cm long.
 
-When is the screen upright, at a right angle to the base? If we measure $AB=20\sqrt2$ cm, can we draw a conclusion? A protractor is awkward to fit at the hinge, but a length is easy to measure.
+Fitting a protractor against the hinge is awkward. If a ruler shows that $AB=20\sqrt2$ cm, can you tell whether the screen is perpendicular to the base?
 
 To answer, we need a way to measure how far open two planes are, rather like seeing how wide a book has been opened.
 
@@ -288,11 +288,11 @@ The first and the last are where most people slip. Each time you use a line, che
 - If $(\alpha)\perp(\beta)$ and $a\subset(\alpha)$ with $a\perp d$, then $a\perp(\beta)$. If two intersecting planes are both perpendicular to a third plane, their line of intersection is perpendicular to it.
 - Right prism: the lateral faces are perpendicular to the base. Regular pyramid: the foot of the height is the centre of the base; the angle between a lateral face and the base is $\angle SMO$, where $M$ is the midpoint of a side of the base.
 
-Back to the laptop: the two segments we measured are both perpendicular to the hinge, so the angle between them is exactly the opening of the screen, and the converse of Pythagoras' theorem tells us when that angle is a right angle. If you remember one thing, remember this: to measure the angle between two planes, take two lines perpendicular to the line of intersection at one point.
+The segments on the screen and the base meet the hinge at right angles at the same point. The converse of Pythagoras’ theorem tells us whether the angle between the segments is a right angle. For any two intersecting planes, choose a point on their intersection and draw a line in each plane perpendicular to the intersection at that point. The angle between these lines gives the angle between the planes.
 
 ## Practice
 
-**A question to start with.** Which line do the planes share?
+**A question to start with.** Find two distinct points that lie in both planes. What does the line through them represent?
 
 :::exercise
 The planes $(\alpha)$ and $(\beta)$ intersect along a line $d$. One of their dihedral angles has plane angle $135^\circ$. Find the angle between $(\alpha)$ and $(\beta)$.

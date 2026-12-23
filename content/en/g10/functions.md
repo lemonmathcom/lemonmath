@@ -17,9 +17,9 @@ Two ways to read a table of measurements: "your height by age" and "your age by 
 Only the first. At each age you have exactly one height. But once you stop growing you stay the same height for years, so one height can match many ages, and "age by height" is not a function. "Each $x$ gives exactly one $y$" is the definition in this lesson.
 :::
 
-A taxi company charges $15$ thousand dong for the first kilometre (or less) and $12$ thousand dong for each further kilometre. How much does a $3$ km trip cost? And if you know the price, do you always know the distance?
+A taxi company charges $15$ thousand dong for the first kilometre, even if you travel only part of it. Each additional kilometre costs $12$ thousand dong. How much would you pay for a $3$ km trip? If all you saw was the fare on the receipt, could you always tell how far the taxi travelled?
 
-The first question is easy: a little adding and multiplying. The second is more interesting. It sounds as if the answer must be yes, but try a few short trips and something goes wrong. That small surprise leads us to the idea of a function, one of the most important ideas in school mathematics.
+To find the fare, you multiply and add. To work backwards, try comparing a few short trips. Could two different distances cost the same? That question takes us straight to the idea of a function.
 
 ## What is a function?
 
@@ -29,7 +29,7 @@ The easiest way to see what is going on is to write a table. Let us make a table
 |---|---|---|---|---|---|
 | $T$ (thousand dong) | $15$ | $15$ | $27$ | $39$ | $63$ |
 
-A $3$ km trip costs $15+12\cdot2=39$ thousand dong. Now read the table both ways and notice two things:
+A $3$ km trip costs $15+12\cdot2=39$ thousand dong. Read the table from the top row to the bottom row, then try going the other way. Can you spot these two differences?
 
 - Each distance gives **exactly one** fare. So $T$ is a function of $d$.
 - The other way round, the fare $15$ thousand belongs to **two** different distances ($0.5$ km and $1$ km). So the price does not always tell you the distance: $d$ is **not** a function of $T$.
@@ -203,13 +203,13 @@ Many students trip over the three points below, even when they understand the le
 - A graph shows values, zeros, the range and where the function increases or decreases.
 - Piecewise function: choose the line by its condition, and check solutions against that condition.
 
-Back to the question at the start: the fare is a function of the distance, but the distance is not a function of the fare, because $15$ thousand could be a $0.5$ km trip or a $1$ km trip. Whenever you meet a new relationship, ask yourself that same question: does each input give exactly one output?
+Each distance gives exactly one fare. What happens in reverse? A fare of $15$ thousand dong could mean a $0.5$ km trip or a $1$ km trip. So the fare is a function of distance, but distance is not a function of the fare. For any new relationship, ask yourself whether each input gives exactly one output.
 
 ## Practice
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first, even if you are not sure; making a mistake and then finding out why is the way that sticks longest. Then open the solution and compare.
 
-**A question to start with.** Where would you put brackets around a negative input?
+**A question to start with.** When you substitute a negative number, where should the brackets go to keep the minus sign with the number?
 
 :::exercise
 Let $f(x)=3x-2$. Compute $f(-1)$ and $f(4)$.

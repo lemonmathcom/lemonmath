@@ -4,7 +4,7 @@
  *
  *   var p = lmPaper.make({
  *     docs: [ { blocks: ['<header class="tq-head">…', '<h3 class="tq-part">…', '<div class="tq-q">…', …], label: 'Mã đề 101' },
- *             { blocks: [ … ], label: 'Đáp án', key: true } ],   // each doc starts on a new page; "key" docs are left out of "test only"
+ *             { blocks: [ … ], label: 'Đáp án', key: true } ],   // each doc starts on a new page; "key" docs are left out of "test only", and are all of "answers only"
  *     file: 'kiem-tra', title: 'Kiểm tra ngày 1/12' });
  *   box.appendChild(p.el);                                         // toolbar + pages (p.ready resolves once the pages are laid out)
  *
@@ -19,7 +19,7 @@
   var d = document, vi = d.documentElement.lang === 'vi';
   var SCALE = 2, JPEG = 0.8;            // about 190 dpi: sharp on paper, about 200–350 KB a page
   var T = vi ? {
-    pdf: '⬇ Tải PDF', print: '🖨 In', both: 'Đề và đáp án', test: 'Chỉ đề', one: function (k) { return k === 'pdf' ? '⬇ Tải file PDF' : '🖨 In'; },
+    pdf: '⬇ Tải PDF', print: '🖨 In', both: 'Đề và đáp án', test: 'Chỉ đề', key: 'Chỉ đáp án', one: function (k) { return k === 'pdf' ? '⬇ Tải file PDF' : '🖨 In'; },
     laying: 'Đang dàn trang…', count: function (a, b) { return b ? 'Đề ' + a + ' trang · đáp án ' + b + ' trang (khổ A4)' : a + ' trang A4'; },
     making: function (i, n) { return 'Đang tạo file PDF: trang ' + i + '/' + n + '…'; },
     done: '✓ Đã tạo file PDF. Xem trong mục Tải xuống của máy.', fail: 'Chưa tạo được file PDF (có thể do mất mạng). Thầy cô bấm "In" rồi chọn "Lưu dưới dạng PDF" cũng được.',
@@ -28,7 +28,7 @@
     missing: function (list) { return '⚠ Chưa tải được hình của ' + list + '. Chưa thể tải PDF, Word hay in để đề không bị thiếu hình. Thầy cô kiểm tra mạng rồi bấm "Thử lại", hoặc bỏ câu đó khỏi đề.'; },
     retry: '↻ Thử lại', missingImg: 'Chưa tải được hình', question: 'câu', and: ' và '
   } : {
-    pdf: '⬇ Download PDF', print: '🖨 Print', both: 'Test and answers', test: 'Test only', one: function (k) { return k === 'pdf' ? '⬇ Download the PDF' : '🖨 Print'; },
+    pdf: '⬇ Download PDF', print: '🖨 Print', both: 'Test and answers', test: 'Test only', key: 'Answers only', one: function (k) { return k === 'pdf' ? '⬇ Download the PDF' : '🖨 Print'; },
     laying: 'Laying out the pages…', count: function (a, b) { return b ? 'Test ' + a + (a === 1 ? ' page' : ' pages') + ' · answers ' + b + (b === 1 ? ' page' : ' pages') + ' (A4)' : a + (a === 1 ? ' A4 page' : ' A4 pages'); },
     making: function (i, n) { return 'Making the PDF: page ' + i + ' of ' + n + '…'; },
     done: '✓ PDF ready. Look in your Downloads.', fail: 'The PDF could not be made (perhaps you are offline). Press "Print" and choose "Save as PDF" instead.',
@@ -334,7 +334,7 @@
     var btn = function (k, w, label, main) { return '<button type="button" class="btn' + (main ? '' : ' btn-outline') + '" data-lp="' + k + '" data-w="' + w + '" disabled>' + label + '</button>'; };
     var group = function (k) {
       var label = k === 'word' ? documentTools.text.word : T[k];
-      return split ? '<span class="lp-grp" role="group" aria-label="' + esc(label) + '"><span class="lp-gl">' + label + '</span>' + btn(k, 'all', T.both, k === 'pdf') + btn(k, 'test', T.test) + '</span>' : btn(k, 'all', k === 'word' ? label : T.one(k), k === 'pdf');
+      return split ? '<span class="lp-grp" role="group" aria-label="' + esc(label) + '"><span class="lp-gl">' + label + '</span>' + btn(k, 'all', T.both, k === 'pdf') + btn(k, 'test', T.test) + btn(k, 'key', T.key) + '</span>' : btn(k, 'all', k === 'word' ? label : T.one(k), k === 'pdf');
     };
     var view = el('section', 'lp-view', '<div class="lp-bar">' + group('pdf') + group('word') + group('print') + '</div><p class="lp-info" aria-live="polite">' + T.laying + '</p><p class="lp-zoom" hidden>' + T.zoom + '</p><div class="lp-pages" role="region" aria-label="' + esc(T.pagesL) + '"></div>');
     var box = view.querySelector('.lp-pages'), info = view.querySelector('.lp-info'), zoom = view.querySelector('.lp-zoom');
@@ -399,16 +399,18 @@
     view.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('[data-lp]') : null;
       if (!b || b.disabled || busy || !pages.length || missing) return;
-      var testOnly = b.getAttribute('data-w') === 'test';
-      var list = testOnly ? pages.filter(function (p) { return !p.hasAttribute('data-key'); }) : pages;
+      var which = b.getAttribute('data-w'), testOnly = which === 'test', keyOnly = which === 'key';
+      // "Chỉ đáp án": the answer pages alone, as their own file (23/12/2026, chủ dự án: "Xuất file đáp án")
+      var keep = function (isKey) { return testOnly ? !isKey : keyOnly ? isKey : true; };
+      var list = pages.filter(function (p) { return keep(p.hasAttribute('data-key')); });
       var action = b.getAttribute('data-lp');
       if (action === 'print') { printPages(list, o.title || o.file); return; }
       busy = true; syncButtons();
-      var f = { file: o.file + (split && testOnly ? (vi ? '-chi-de' : '-test-only') : ''), title: o.title };
+      var f = { file: o.file + (split && testOnly ? (vi ? '-chi-de' : '-test-only') : split && keyOnly ? (vi ? '-dap-an' : '-answers') : ''), title: o.title };
       var pending;
       if (action === 'word') {
         say(documentTools.text.wordBusy);
-        var content = (testOnly ? sections.filter(function (section) { return !section.key; }) : sections).map(function (section) { return section.blocks; });
+        var content = sections.filter(function (section) { return keep(!!section.key); }).map(function (section) { return section.blocks; });
         pending = documentTools.downloadWord(content, f.file, { language: o.language, exam: (o.kind || 'test') === 'test', credit: o.credit, url: o.url, teacher: o.teacher });
       } else pending = makePdf(list, f, say);
       pending.then(function () { say(action === 'pdf' ? T.done : summary()); setTimeout(function () { if (!busy && !updating) say(summary()); }, 6000); }, function (error) {

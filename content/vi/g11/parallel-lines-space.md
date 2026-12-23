@@ -11,15 +11,15 @@ minutes: 25
 - Dùng hai đường thẳng song song để tìm giao tuyến của hai mặt phẳng và giải thích các hiện tượng thực tế.
 :::
 
-Mái nhà gồm hai mặt phẳng dốc phẳng gặp nhau ở đường nóc. Mép dưới của hai mái dốc là hai đường thẳng song song, và đường nóc cũng chạy song song với hai mép này. Do đó, nhìn từ mặt trước ngôi nhà, các đường này trông như song song theo cùng một hướng.
+Hãy hình dung hai mái dốc phẳng của một ngôi nhà gặp nhau dọc theo đường nóc. Hai mép dưới của mái song song với nhau. Nếu nhìn dọc theo một mép mái, bạn sẽ thấy đường nóc cũng chạy theo hướng ấy.
 
-Vì sao đường nóc luôn song song với hai mép mái, mà không "xiên" sang hướng khác? Để trả lời, ta cần biết khi nào hai đường thẳng trong không gian song song với nhau và điều đó cho ta biết gì về giao tuyến của hai mặt phẳng.
+Vì sao đường nóc không thể chạy xiên so với hai mép mái? Hãy xem hai đường thẳng song song trong không gian cho ta biết gì về giao tuyến của hai mặt phẳng lần lượt chứa chúng.
 
 ## Vị trí tương đối của hai đường thẳng
 
 ### Khám phá: các cạnh của một hình hộp
 
-Trong mặt phẳng, hai đường thẳng phân biệt hoặc cắt nhau hoặc song song. Trong không gian có thêm một khả năng. Ta xem các cạnh của hình hộp chữ nhật $ABCD.A'B'C'D'$.
+Trong cùng một mặt phẳng, hai đường thẳng phân biệt hoặc cắt nhau hoặc song song. Hãy nhìn các cạnh của hình hộp chữ nhật $ABCD.A'B'C'D'$. Bạn có tìm được hai cạnh mà hai đường thẳng chứa chúng không cùng nằm trong một mặt phẳng không?
 
 :::diagram Hình hộp chữ nhật $ABCD.A'B'C'D'$ (nét đứt là các cạnh bị che)
 alt: Hình hộp chữ nhật với đáy ABCD ở dưới, mặt trên A'B'C'D' ở trên, các cạnh AD, DC và DD' vẽ nét đứt vì bị che
@@ -175,11 +175,11 @@ Vậy đường nóc song song với hai mép mái.
 - Hai mặt phẳng chứa hai đường thẳng song song thì giao tuyến (nếu có) song song với hai đường thẳng đó hoặc trùng với một trong hai.
 - Trong hình hộp chữ nhật, mỗi cạnh song song với $3$ cạnh, cắt $4$ cạnh và chéo nhau với $4$ cạnh.
 
-Trong không gian, hai đường thẳng không cắt nhau chưa chắc đã song song, vì chúng còn có thể chéo nhau. Ghi nhớ điều ấy, bạn sẽ đọc hình vẽ không gian tỉnh táo hơn hẳn.
+Khi hai đường thẳng trong không gian không cắt nhau, bạn còn cần kiểm tra xem chúng có đồng phẳng không. Nếu có, chúng song song. Nếu không, chúng chéo nhau.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Những cạnh nào có cùng phương với cạnh đã cho?
+**Gợi ý cho bài đầu.** Hãy nhìn dọc theo cạnh đã cho. Những cạnh nào khác của hình chạy cùng phương với cạnh ấy?
 
 :::exercise
 Trong hình lập phương $ABCD.A'B'C'D'$, đường thẳng $AA'$ song song với bao nhiêu cạnh khác, cắt bao nhiêu cạnh và chéo nhau với bao nhiêu cạnh?

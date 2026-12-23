@@ -19,11 +19,11 @@ Tổng $7$ dễ hơn gấp $6$ lần. Có $36$ kết quả đồng khả năng; 
 
 Lớp 10A có $40$ học sinh, gồm $22$ bạn nữ và $18$ bạn nam. Cô giáo bốc thăm ngẫu nhiên $2$ bạn đi dự lễ kỉ niệm của trường. Khả năng cả hai bạn được chọn đều là nữ là bao nhiêu? Và khả năng có ít nhất một bạn nam là bao nhiêu?
 
-Không ai biết trước tờ thăm nào sẽ được bốc. Vậy mà ta vẫn có thể nói khá chắc rằng chuyện này "dễ xảy ra" hơn chuyện kia. Toán học làm cho cảm giác ấy trở nên chính xác: nó đo **khả năng** xảy ra bằng một con số từ $0$ đến $1$. Muốn có con số đó, việc đầu tiên bao giờ cũng là liệt kê (hoặc đếm) cho cẩn thận **những điều có thể xảy ra**.
+Trước khi mở lá thăm, bạn chưa thể biết tên ai sẽ xuất hiện. Nhưng bạn thử đoán xem trường hợp nào dễ xảy ra hơn. Ta có thể kiểm tra dự đoán ấy bằng cách biểu thị **khả năng** xảy ra của một biến cố bằng một số từ $0$ đến $1$. Trước hết, hãy xác định **những điều có thể xảy ra** để đếm sao cho không sót, không trùng.
 
 ## Phép thử và không gian mẫu
 
-Ta bắt đầu từ một trò rất quen: tung một đồng xu hai lần. Trước khi tung, ta không biết kết quả, nhưng biết chắc nó là một trong bốn khả năng. Kí hiệu $S$ là mặt sấp, $N$ là mặt ngửa và ghi lần lượt kết quả hai lần tung:
+Bạn thử tung một đồng xu hai lần. Dù chưa biết kết quả, bạn vẫn có thể viết ra cả bốn khả năng. Gọi $S$ là mặt sấp và $N$ là mặt ngửa. Khi ghi kết quả theo thứ tự hai lần tung, bạn được danh sách sau:
 
 $$SS,\quad SN,\quad NS,\quad NN.$$
 
@@ -190,11 +190,11 @@ Vậy xác suất cả hai bạn là nữ là $\dfrac{77}{260}$, và xác suất
 - Đếm $n(\Omega)$, $n(A)$ bằng quy tắc đếm, bảng, hoặc tổ hợp; hai phép đếm phải cùng kiểu (cùng có thứ tự hoặc cùng không).
 - "Có ít nhất một": tính qua biến cố đối "không có cái nào".
 
-Nhìn lại buổi bốc thăm ở đầu bài: dù lớp có nhiều bạn nữ hơn, khả năng cả hai bạn được chọn đều là nữ chỉ khoảng $30\%$, còn khả năng có ít nhất một bạn nam khoảng $70\%$. Cảm giác ban đầu có khi đánh lừa ta; đếm cẩn thận rồi chia mới cho câu trả lời đáng tin.
+Lớp có nhiều bạn nữ hơn, vậy vì sao xác suất chọn được hai bạn nữ chỉ khoảng $30\%$, còn xác suất có ít nhất một bạn nam lại khoảng $70\%$? Hai biến cố này đối nhau. Một khi đã đếm được số cặp gồm hai bạn nữ, ta biết ngay các cặp còn lại đều có ít nhất một bạn nam.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong các mặt xúc xắc, mặt nào thỏa điều kiện chia hết?
+**Gợi ý cho bài đầu.** Bạn thử liệt kê sáu số trên các mặt xúc xắc. Những số nào thoả mãn điều kiện chia hết trong đề?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Tính xác suất để số chấm xuất hiện chia hết cho $3$.

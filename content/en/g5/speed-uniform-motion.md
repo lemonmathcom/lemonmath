@@ -11,9 +11,9 @@ minutes: 20
 - Solve word problems about uniform motion.
 :::
 
-A car travels $150$ km in $3$ hours. On average, how many kilometres does it travel each hour? If it keeps going at that speed, how far does it travel in $5$ hours?
+A car covers $150$ km in $3$ hours. How many kilometres does it travel each hour on average? If it keeps that speed, how far will it travel in $5$ hours?
 
-On a real road a vehicle speeds up and slows down. In this lesson we pretend it moves at the same speed all the way. We call this **uniform motion**.
+On the road, cars speed up and slow down. In this lesson, imagine a car covering equal distances in equal amounts of time throughout its journey. We call this **uniform motion**.
 
 ## Speed in uniform motion
 
@@ -140,13 +140,13 @@ $$6\text{ h }15\text{ min}+3\text{ h }30\text{ min}=9\text{ h }45\text{ min}.$$
 - Speed is the distance travelled in one unit of time: $v=s\div t$.
 - Distance $s=v\times t$; time $t=s\div v$.
 - Units must match: km and hours give km/h; m and seconds give m/s.
-- If the time is in hours and minutes, change it to hours before calculating ($30$ minutes $=0.5$ hour).
+- If the speed is in kilometres per hour, convert the time to hours before finding the distance. For example, $30$ minutes $=0.5$ hour.
 
 Speed is distance divided by time, and from that you can find the other two. Make sure the units match before you calculate.
 
 ## Practice
 
-**A question to start with.** At a constant speed, how many kilometres does the motorbike cover each hour?
+**A question to start with.** At a steady speed, the motorbike covers the same distance each hour. What should you divide the total distance by to find the distance for one hour?
 
 :::exercise
 A motorbike travels $135$ km in $3$ hours. Find its speed.

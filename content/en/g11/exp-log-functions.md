@@ -11,9 +11,9 @@ minutes: 25
 - Apply both functions to real-life problems of decay and growth.
 :::
 
-Suppose that, each hour, the amount of a drug left in the blood is $85\%$ of the amount an hour earlier (hypothetical figures). If there is $40$ mg at first, then after $t$ hours there is $C(t)=40\cdot0.85^t$ mg. The doctor allows the next dose only when the amount falls below $10$ mg. After how many hours may the next dose be taken?
+In a hypothetical model, the amount of a drug in the blood each hour is $85\%$ of the amount an hour earlier. Starting with $40$ mg, after $t$ hours the amount remaining is $C(t)=40\cdot0.85^t$ mg. In this problem, the doctor allows the next dose only when the amount falls below $10$ mg. After how many hours is that condition met?
 
-To answer, we need to understand how $C(t)$ falls as $t$ grows, and we need to "read backwards" from an amount to a time. These two tasks are exactly the study of exponential and logarithmic functions.
+Look at the formula. As $C(t)$ decreases, the elapsed time $t$ increases. Given the time, we use an exponential function to find the amount remaining. How can we work backwards from the amount to the time? This is where the logarithmic function comes in.
 
 ## Exploration: two families of graphs
 
@@ -221,11 +221,11 @@ Since the function is decreasing, $C(t)<10$ when $t>8.53$. The smallest whole nu
 - The two functions are inverses; their graphs are symmetric about the line $y=x$.
 - Compare numbers with the same base by monotonicity, reversing the inequality when the base is less than $1$; for different bases, compare with an intermediate number.
 
-Exponential and logarithmic functions are two sides of one idea, so their graphs mirror each other across the line y equals x. Remember those two shapes and many properties follow without memorising.
+Exponential and logarithmic functions with the same base are inverses. Swap the coordinates of a point on one graph and you get a point on the other. The graphs are reflections of each other across the line y equals x.
 
 ## Practice
 
-**A question to start with.** Which expression must be positive for the logarithm to exist?
+**A question to start with.** Identify the expression inside the logarithm. What condition must it satisfy for the logarithm to be defined?
 
 :::exercise
 Find the domain of each function:

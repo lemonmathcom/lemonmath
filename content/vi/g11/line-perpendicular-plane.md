@@ -11,11 +11,11 @@ minutes: 25
 - Vận dụng vào các hình chóp, hình lập phương, tứ diện và bài toán thực tế.
 :::
 
-Giả sử người thợ dựng một cột cao $6$ m trên sân phẳng (số liệu giả định). Trên sân có vô số đường thẳng đi qua chân cột, nhưng để kiểm tra cột có thẳng đứng, người thợ chỉ dùng thước vuông áp vào chân cột theo hai hướng khác nhau trên sân. Nếu cả hai đều cho góc vuông thì kết luận cột thẳng đứng. Vì sao chỉ cần kiểm tra hai hướng mà không phải vô số hướng?
+Một người thợ vừa dựng một chiếc cột cao $6$ m trên sân nằm ngang. Qua chân cột có vô số đường thẳng nằm trên mặt sân. Người thợ chỉ đặt thước vuông theo hai đường thẳng khác nhau qua chân cột. Cả hai lần đều đo được góc vuông. Vì sao thế là đủ để kết luận cột thẳng đứng?
 
 ## Khám phá: một đường vuông góc với nhiều đường
 
-Xét hình hộp chữ nhật $ABCD.A'B'C'D'$ có các kích thước $AB=4$, $AD=3$, $AA'=5$. Cạnh $AA'$ vuông góc với hai cạnh $AB$ và $AD$. Bạn dùng định lí Pythagore đảo để kiểm tra xem $AA'$ có vuông góc với các đường thẳng khác thuộc mặt đáy và đi qua $A$ hay không.
+Xét hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB=4$, $AD=3$, $AA'=5$. Ta biết cạnh $AA'$ vuông góc với cả $AB$ và $AD$. Hãy dùng định lí Pythagore đảo để kiểm tra xem $AA'$ có vuông góc với những đường thẳng khác trong mặt đáy đi qua $A$ hay không.
 
 | Đường $AX$ trong đáy | $AX^2$ | $A'X^2$ | $AA'^2+AX^2$ | Kết luận |
 |---|---|---|---|---|
@@ -170,11 +170,11 @@ Vậy cột vuông góc với mặt sân.
 - Qua một điểm có duy nhất một mặt phẳng vuông góc với đường thẳng cho trước và duy nhất một đường thẳng vuông góc với mặt phẳng cho trước.
 - Nếu $d\perp(P)$ thì $d$ vuông góc với mọi đường thẳng trong $(P)$; dùng để tạo tam giác vuông và tính độ dài.
 
-Để chứng minh một đường thẳng vuông góc với mặt phẳng, bạn chỉ cần hai đường thẳng cắt nhau nằm trong mặt phẳng ấy. Điều kiện gọn gàng này là chìa khóa của gần như mọi bài vuông góc trong không gian.
+Muốn chứng minh một đường thẳng vuông góc với một mặt phẳng, hãy tìm hai đường thẳng cắt nhau trong mặt phẳng ấy. Sau đó, chứng minh đường thẳng đã cho vuông góc với từng đường vừa tìm được.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cạnh đứng vuông góc với hai đường cắt nhau nào trong đáy?
+**Gợi ý cho bài đầu.** Hãy nhìn vào chân của cạnh đứng. Hai cạnh nào trong mặt đáy cắt nhau ở đó và cùng vuông góc với cạnh đứng?
 
 :::exercise
 Cho hình lập phương $ABCD.A'B'C'D'$. Chứng minh:

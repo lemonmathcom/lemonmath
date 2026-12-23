@@ -14,7 +14,7 @@ minutes: 25
 
 Giả sử một công ty chuyển phát tính phí theo khối lượng $x$ (kg) của kiện hàng: $20$ nghìn đồng nếu $0<x\le1$, $30$ nghìn đồng nếu $1<x\le2$ và $40$ nghìn đồng nếu $2<x\le3$. Đồ thị của hàm phí bị đứt thành những đoạn rời nhau. Ngược lại, nhiệt độ trong phòng thay đổi suốt cả ngày, và ta vẽ đồ thị của nó bằng một nét liền.
 
-Sự khác nhau giữa "đứt" và "liền" có phải chỉ là chuyện hình vẽ không? Hay có thể nói nó bằng ngôn ngữ giới hạn mà bạn vừa học? Câu trả lời cho ta một công cụ rất mạnh: nếu một hàm số "liền nét" đổi dấu thì đồ thị buộc phải cắt trục hoành.
+Hãy hình dung bạn thêm một món đồ rất nhẹ vào kiện hàng vừa chạm ngưỡng tính phí. Vì sao phí có thể tăng ngay một bậc? Ta sẽ dùng giới hạn để mô tả sự gián đoạn này và tìm hiểu vì sao một hàm số liên tục trên một đoạn, nhận hai giá trị trái dấu ở hai đầu đoạn, phải có ít nhất một nghiệm ở giữa.
 
 :::graph Phí chuyển phát (nghìn đồng) theo khối lượng $x$ (kg)
 alt: Đồ thị gồm ba đoạn nằm ngang ở độ cao 20, 30, 40 trên các khoảng từ 0 đến 1, từ 1 đến 2 và từ 2 đến 3; đầu mút trái của mỗi đoạn là điểm rỗng, đầu mút phải là điểm đặc, nên đồ thị bị đứt ở x = 1 và x = 2
@@ -227,11 +227,11 @@ Từ khoảng $(0; 1)$, ta thu hẹp dần để có nghiệm gần đúng: $f(0
 - Nếu $f$ liên tục trên $[a; b]$ và $f(a)f(b)<0$ thì $f(x)=0$ có ít nhất một nghiệm trong $(a; b)$.
 - Cách tính theo bậc thang làm cho hóa đơn liên tục; cách tính theo nấc làm cho cước phí gián đoạn.
 
-Nói giản dị, hàm số liên tục khi bạn vẽ được đồ thị của nó mà không phải nhấc bút. Ở những chỗ nối giữa hai công thức, bạn chỉ cần so giới hạn hai phía với giá trị tại điểm ấy.
+Ở điểm nối giữa hai công thức, hãy tính giới hạn bên trái, giới hạn bên phải và giá trị của hàm số tại điểm nối. Khi cả ba giá trị tồn tại và bằng nhau, hàm số liên tục tại đó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bạn cần so sánh giới hạn với giá trị nào của hàm số?
+**Gợi ý cho bài đầu.** Sau khi tính giới hạn, bạn hãy trở lại công thức của hàm số. Cần tính giá trị của hàm tại điểm nào để so sánh?
 
 :::exercise
 Cho hàm số $f(x)=x^2-3x+5$. Chứng minh rằng $f$ liên tục tại $x=2$.

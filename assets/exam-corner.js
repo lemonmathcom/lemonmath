@@ -91,6 +91,7 @@
     if (!ol) return;
     var done = doneSet(), steps = [];
     var wrong = openMistakes();
+    if (left !== null && left <= 100 && !dailyDone()) steps.push(li(D.daily, 'Làm 5 câu mỗi ngày', 'Khoảng 10 phút, mỗi câu một chương.'));
     if (wrong) steps.push(li(D.mistakes, 'Làm lại ' + wrong + ' câu đã sai trong Sổ lỗi sai', 'Sửa lỗi cũ là cách thêm điểm chắc nhất.'));
     var topics = D.lessons.filter(function (l) { return !l.p; }), papers = D.lessons.filter(function (l) { return l.p; });
     var nextTopic = topics.filter(function (l) { return !done[l.id]; })[0];
@@ -107,6 +108,39 @@
     if (steps.length < 3) steps.push(li(D.practice, 'Luyện 10 câu Toán lớp ' + D.g, 'Khoảng 15 phút.'));
     if (steps.length < 3 && !wrong) steps.push(li(D.mistakes, 'Xem lại Sổ lỗi sai', 'Chưa có câu sai nào thì càng tốt.'));
     ol.replaceChildren.apply(ol, steps.slice(0, 3));
+  }
+
+  /* ---------- 5 câu mỗi ngày: days handed in (lm-5cau-gN, written by Luyện toán) ---------- */
+  function dailyDays() {
+    var list = [];
+    try { list = JSON.parse(get('lm-5cau-g' + D.g) || '[]'); } catch (e) {}
+    return Array.isArray(list) ? list.filter(function (x) { return typeof x === 'number'; }) : [];
+  }
+  function dailyDone() { return dailyDays().indexOf(today()) >= 0; }
+  var WD = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
+  function paintDaily(left, examDay) {
+    var state = $('[data-ec-daily-state]'), week = $('[data-ec-week]'), sprint = $('[data-ec-sprint]');
+    if (!state) return;
+    var days = dailyDays(), t = today(), has = {};
+    days.forEach(function (x) { has[x] = 1; });
+    state.textContent = has[t] ? 'Hôm nay ' + you + ' đã làm xong ✓' : '';
+    if (days.length) {
+      var items = [];
+      for (var k = t - 6; k <= t; k++) {
+        var item = d.createElement('li'), wd = WD[(k + 4) % 7];
+        item.className = has[k] ? 'is-done' : '';
+        item.textContent = wd;
+        item.setAttribute('aria-label', wd + (has[k] ? ': đã làm' : ': chưa làm'));
+        items.push(item);
+      }
+      week.replaceChildren.apply(week, items);
+      week.hidden = false;
+    }
+    if (left !== null && left > 0 && left <= 100) {
+      var start = examDay - 100, n = days.filter(function (x) { return x >= start && x <= t; }).length;
+      sprint.textContent = 'Ngày thứ ' + (101 - left) + ' của 100 ngày nước rút' + (n ? '. ' + you.charAt(0).toUpperCase() + you.slice(1) + ' đã làm ' + n + ' ngày.' : '.');
+      sprint.hidden = false;
+    } else sprint.hidden = true;
   }
 
   function paint() {
@@ -126,6 +160,7 @@
     var reset = $('[data-ec-reset]');
     if (reset) reset.hidden = !(get(KEY) && suggested());
     todayList(left !== null && left >= 0 ? left : null);
+    paintDaily(left !== null && left >= 0 ? left : null, c ? dayOf(c[0]) : null);
   }
 
   var box = $('[data-ec-set]'), input = $('[data-ec-date]');
@@ -177,5 +212,5 @@
   }
 
   paint();
-  window.addEventListener('storage', function (e) { if (!e.key || /^lm-(done|mistakes|exam-date|tinh)/.test(e.key)) paint(); });
+  window.addEventListener('storage', function (e) { if (!e.key || /^lm-(done|mistakes|exam-date|tinh|5cau)/.test(e.key)) paint(); });
 })();

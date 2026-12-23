@@ -11,7 +11,7 @@ minutes: 25
 - Làm tròn và ghi đáp số trả lời ngắn vào 4 ô đúng quy định.
 :::
 
-Hai bạn Hà và Nam cùng thi thử, và cả hai làm đúng $8$ ý đúng/sai ở Phần II. Hà đúng đủ $4$ ý ở hai câu, còn hai câu kia sai hết. Nam thì đúng $2$ ý ở mỗi câu trong bốn câu. Cùng $8$ ý đúng, vậy ai được nhiều điểm hơn?
+Trong một lần thi thử, Hà và Nam đều trả lời đúng $8$ ý ở Phần II. Hà làm đúng cả $4$ ý trong hai câu và sai hết hai câu còn lại. Nam làm đúng $2$ ý trong mỗi câu của cả bốn câu. Cùng đúng $8$ ý, liệu hai bạn có được bằng điểm nhau không?
 
 Câu trả lời nằm ở cách tính điểm Phần II, và nó ảnh hưởng trực tiếp đến cách bạn nên làm bài. Bài này nói về cấu trúc đề theo đề minh hoạ của Bộ GD&ĐT từ năm 2025, và vài thói quen giúp bạn không mất điểm oan. Bộ có thể điều chỉnh cấu trúc hoặc cách tính điểm theo từng năm, nên bạn hãy theo dõi thông báo chính thức của năm mình thi.
 
@@ -163,7 +163,7 @@ $90$ phút cho $22$ câu là khá gấp, nên có kế hoạch từ trước th�
 
 Bạn không nhất thiết làm theo thứ tự câu. Hãy làm theo **độ dễ**: lượt đầu làm hết những câu bạn chắc chắn, đánh dấu câu khó, rồi quay lại sau. Vì sao? Vì một câu khó có thể ngốn mất thời gian của vài câu dễ. Đừng dừng quá $5$ phút ở một câu Phần I.
 
-Máy tính cầm tay là công cụ để **kiểm tra**: tính giá trị hàm số tại các điểm, tính tích phân xác định, giải phương trình bậc hai, bậc ba. Máy giúp bạn phát hiện sai sót, nhưng muốn biết phải tính gì thì vẫn cần lập luận của chính bạn.
+Hãy dùng máy tính cầm tay để **kiểm tra** kết quả của bạn. Chẳng hạn, bạn có thể tính giá trị hàm số tại một điểm, tính tích phân xác định hoặc giải phương trình bậc hai, bậc ba. Trước khi bấm máy, hãy tự hỏi kết quả nào sẽ giúp mình kiểm tra bước lập luận vừa rồi.
 
 :::warning Những sai lầm thường gặp
 - **Bỏ trống câu trắc nghiệm.** Không bị trừ điểm khi sai, nên luôn chọn một phương án.
@@ -188,7 +188,7 @@ Máy tính cầm tay là công cụ để **kiểm tra**: tính giá trị hàm 
 
 ## Bài tập
 
-**Gợi ý cho bài đầu.** Bảng điểm phân biệt các trường hợp theo số ý nào?
+**Gợi ý cho bài đầu.** Hãy nhìn từng dòng trong bảng điểm Phần II. Để tính điểm của một câu, bạn cần đếm số ý đúng trong phạm vi nào?
 
 :::exercise Trắc nghiệm
 Trong một câu đúng/sai, bạn chọn đúng $3$ ý. Bạn được bao nhiêu điểm ở câu đó?

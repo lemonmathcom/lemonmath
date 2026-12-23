@@ -17,26 +17,26 @@ To solve $\sqrt{x+2}=x$ you square both sides and get $x^2-x-2=0$, with roots $x
 Only $x=2$. Try $x=-1$: the left side is $\sqrt{1}=1$ but the right side is $-1$. Squaring both sides can add extra roots, so this lesson always ends with a check or a condition.
 :::
 
-A $10$ m ladder leans against a wall. Let $d$ be the distance from the foot of the ladder to the wall. By Pythagoras' theorem, the top of the ladder is at height $\sqrt{100-d^2}$ metres. The builder wants the top to be exactly $2$ m higher than $d$. How far from the wall should the foot of the ladder stand?
+Picture a $10$ m ladder leaning against a wall. If its foot is $d$ metres from the wall, Pythagoras' theorem puts the top $\sqrt{100-d^2}$ metres above the ground. A builder wants that height to exceed $2$ by exactly $d$ m. How far from the wall should the foot of the ladder be?
 
-Written as an equation, we need to solve $\sqrt{100-d^2}=d+2$. The unknown sits under a square root, and that is the awkward part. The most natural idea is to **square** both sides to get rid of the root, then solve a familiar quadratic. That idea points the right way, but there is a small trap hidden in the squaring. This lesson helps you see the trap and step around it.
+This gives us the equation $\sqrt{100-d^2}=d+2$. With the unknown under a square root, your first instinct might be to **square** both sides to get a familiar quadratic. Will every solution of that quadratic also work in the original equation?
 
 ## Why squaring needs a check
 
 ### Explore: squaring adds a solution
 
-Let us try a small equation, $\sqrt{x+6}=x$, and simply follow the natural idea of squaring both sides:
+To see what can happen, let's square both sides of $\sqrt{x+6}=x$.
 
 $$x+6=x^2\iff x^2-x-6=0\iff x=3\ \text{ or }\ x=-2.$$
 
-Two values, and they look fine. But to be careful, we substitute them back into the original equation:
+Both values look plausible. Try substituting each one into the original equation, then compare the two sides in the table below.
 
 | $x$ | left side $\sqrt{x+6}$ | right side $x$ | result |
 |---|---|---|---|
 | $3$ | $\sqrt9=3$ | $3$ | true |
 | $-2$ | $\sqrt4=2$ | $-2$ | false |
 
-Surprising: the value $x=-2$ satisfies the squared equation but not the original one. It slipped in somewhere along the way. We call it an **extraneous solution**.
+Look at the last row. When $x=-2$, the two sides of the original equation are opposites, so their squares are equal. A value that solves the transformed equation but fails the original check is called an **extraneous solution**.
 
 ### The reason
 
@@ -170,11 +170,11 @@ So the foot of the ladder is $6$ m from the wall and the top is at height $h=8$ 
 - Always check every value you find in the original equation.
 - Real-life problems: set up the equation, solve it, then keep only the answers that make sense (positive lengths).
 
-In the ladder problem, squaring gave two values, $6$ and $-8$, but only $d=6$ is a real distance. Squaring is a handy way to remove a root; just keep one habit: whatever value you find, check it.
+Back at the ladder, we can rule out one of the two values, $6$ and $-8$, straight away. A distance cannot be negative. Substitution confirms that $d=6$ works. Whenever you square both sides to remove a root, check each candidate in the original equation.
 
 ## Practice
 
-**A question to start with.** What condition must both radicands satisfy?
+**A question to start with.** Before you square both sides, what condition must each expression under a square root satisfy?
 
 :::exercise
 Solve $\sqrt{x+5}=\sqrt{3x-1}$.

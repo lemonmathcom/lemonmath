@@ -11,13 +11,13 @@ minutes: 35
 - Phân biệt được các hình dựa vào những tính chất chúng có chung và có riêng.
 :::
 
-Bạn hãy nhìn quanh mình một chút. Viên gạch lát nền có hình vuông, tấm biển báo nguy hiểm bên đường hình tam giác có ba cạnh bằng nhau, mỗi ô của tảng sáp ong là hình sáu cạnh đều tăm tắp. Cánh cửa hình chữ nhật, họa tiết hình thoi trên áo len, bậc thang cuốn nghiêng thành hình bình hành, mặt bên chiếc túi xách loe ra thành hình thang cân.
+Hãy nhìn quanh lớp học. Bạn có thấy viên gạch lát nền hình vuông hay cánh cửa hình chữ nhật không? Ra ngoài đường, bạn có thể gặp biển báo hình tam giác đều và tấm chắn bên hông thang cuốn hình bình hành. Thử tìm thêm hình lục giác đều ở tổ ong, hình thoi trên áo len và hình thang cân ở mặt bên một chiếc túi xách.
 
-Bạn gọi được tên các hình ấy từ lâu rồi. Nhưng nếu ai đó hỏi "vì sao đây là hình thoi mà không phải hình vuông?" thì trả lời thế nào? Muốn trả lời, ta phải nói được về cạnh, góc và đường chéo của từng hình. Đó là việc của bài này.
+Một bạn nhìn hoạ tiết trên áo và gọi đó là hình thoi. Bạn khác lại bảo đó là hình vuông. Nếu chỉ biết bốn cạnh bằng nhau, bạn đã kết luận được chưa? Hãy xem các góc và đường chéo cho ta biết thêm điều gì.
 
 ## Ba hình "đều": tam giác đều, hình vuông, lục giác đều
 
-Chữ "đều" ở đây có nghĩa rất cụ thể: các cạnh bằng nhau và các góc bằng nhau.
+Khi gọi một đa giác là “đều”, ta cần kiểm tra cả hai điều. Các cạnh của nó phải bằng nhau và các góc của nó cũng phải bằng nhau.
 
 ### Hình tam giác đều
 
@@ -387,11 +387,11 @@ Vậy bác thợ cần tất cả $520$ cm nhôm.
 - Hình bình hành: cạnh đối song song và bằng nhau, góc đối bằng nhau, hai đường chéo cắt nhau tại trung điểm mỗi đường.
 - Hình thang cân: hai đáy song song, hai cạnh bên bằng nhau, hai đường chéo bằng nhau, hai góc kề một đáy bằng nhau.
 
-Vậy vì sao một hình là hình thoi mà không phải hình vuông? Giờ bạn trả lời được rồi: nó có bốn cạnh bằng nhau, nhưng các góc không vuông và hai đường chéo không bằng nhau. Biết gọi tên là một chuyện, biết nói vì sao mới là hiểu hình. Bài sau, ta dùng các hình này để tính [chu vi và diện tích](lesson:quadrilateral-perimeter-area).
+Quay lại hoạ tiết trên áo. Bốn cạnh bằng nhau cho ta biết đó là hình thoi. Nếu một góc không vuông, ta có thể loại trừ hình vuông. Hai đường chéo không bằng nhau cũng giúp bạn nhận ra điều này. Bài sau, ta sẽ dùng những hình vừa học để tính [chu vi và diện tích](lesson:quadrilateral-perimeter-area).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Từ độ dài một cạnh, bạn biết thêm độ dài những cạnh nào?
+**Gợi ý cho bài đầu.** Hãy đánh dấu những cạnh bằng cạnh đã biết. Bạn suy ra được độ dài của những cạnh nào?
 
 :::exercise
 Cho tam giác đều $MNP$ có $MN=7$ cm.

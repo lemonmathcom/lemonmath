@@ -17,15 +17,15 @@ minutes: 28
 Là $6$ cm. Hình vẽ được là một elip với $2a=10$ và tiêu cự $2c=8$, nên $b=\sqrt{a^2-c^2}=\sqrt{25-16}=3$ và trục nhỏ dài $2b=6$ cm. Đưa hai đinh lại gần nhau thì elip tròn dần; tách xa ra thì elip dẹt dần.
 :::
 
-Một người làm vườn muốn tạo một bồn hoa hình bầu dục. Anh cắm hai cọc cách nhau $8$ m, buộc hai đầu một sợi dây dài $10$ m vào hai cọc, rồi căng dây bằng một que và kéo que đi một vòng. Que vạch ra một đường cong khép kín. Bồn hoa dài bao nhiêu, rộng bao nhiêu, và đường cong đó có phương trình gì?
+Hãy hình dung một người làm vườn đang vạch đường viền cho một bồn hoa hình bầu dục. Anh cắm hai cọc cách nhau $8$ m rồi buộc mỗi đầu của sợi dây dài $10$ m vào một cọc. Anh dùng que kéo căng dây và di chuyển que một vòng, luôn giữ dây căng. Đầu que vạch ra một đường cong khép kín. Bồn hoa dài bao nhiêu, rộng bao nhiêu và đường cong ấy có phương trình gì?
 
-Đường cong ấy là một **elip**. Cách vẽ bằng dây và cọc nghe có vẻ mộc mạc, nhưng nó chứa đúng bí mật của đường cong: tổng hai khoảng cách đến hai cọc không bao giờ đổi. Elip có hai "người anh em" là hypebol và parabol; cả ba hợp thành nhóm các **đường conic**. Bạn gặp chúng nhiều hơn bạn tưởng: quỹ đạo hành tinh là elip, mặt cắt chảo ăn-ten là parabol, tháp làm mát nhà máy điện có dạng hypebol. Với mỗi đường, ta sẽ đi từ một tính chất về khoảng cách đến một phương trình gọn gàng.
+Đường cong ấy là một **elip**. Bạn thử dừng đầu que ở một điểm bất kì. Hai đoạn dây từ đầu que đến hai cọc có thể dài ngắn khác nhau, nhưng tổng độ dài của chúng luôn bằng chiều dài sợi dây. Elip, hypebol và parabol hợp thành nhóm các **đường conic**. Bạn có thể nhận ra elip ở quỹ đạo hành tinh, parabol ở mặt cắt qua trục của chảo ăng-ten và hypebol ở đường viền của một số tháp làm mát. Với mỗi đường, ta sẽ tìm xem điều gì không đổi về khoảng cách rồi dùng điều đó để lập phương trình.
 
 ## Elip
 
 ### Khám phá: tổng hai khoảng cách không đổi
 
-Để dùng được toạ độ, ta đặt hai cọc đối xứng nhau qua gốc, tại $F_1(-4; 0)$ và $F_2(4; 0)$. Dây luôn căng nên que luôn ở vị trí $M$ có $MF_1+MF_2=10$ (độ dài dây). Ta thử vài điểm:
+Để tính toán cho thuận tiện, ta chọn gốc toạ độ ở trung điểm của hai cọc và đặt hai cọc tại $F_1(-4; 0)$ và $F_2(4; 0)$. Khi đầu que ở điểm $M$, dây căng nên $MF_1+MF_2=10$. Bạn thử nhìn từng cột trong bảng xem khi một khoảng cách tăng thì khoảng cách kia thay đổi thế nào.
 
 | $M$ | $(5; 0)$ | $(0; 3)$ | $(-5; 0)$ | $(3; 2{,}4)$ |
 |---|---|---|---|---|
@@ -249,11 +249,11 @@ Ba đường conic có công thức na ná nhau nên rất dễ lẫn. Mỗi khi
 - Parabol: $MF=d(M, \Delta)$; $y^2=2px$; tiêu điểm $\left(\dfrac p2; 0\right)$, đường chuẩn $x=-\dfrac p2$.
 - Tiêu điểm luôn nằm trên $Ox$ ở dạng chính tắc. Muốn đọc $a^2$, $b^2$: đưa vế phải về $1$.
 
-Nhớ lại sợi dây và hai chiếc cọc ở đầu bài: chỉ một điều kiện về khoảng cách đã đủ để vẽ nên cả một đường cong, rồi viết được phương trình của nó. Hypebol và parabol cũng vậy. Khi quên công thức, bạn hãy quay về định nghĩa bằng khoảng cách; mọi thứ khác đều suy ra từ đó.
+Bạn còn nhớ sợi dây buộc vào hai cọc chứ? Chính tổng khoảng cách không đổi đã giúp ta vẽ elip và viết phương trình của nó. Nếu quên công thức, bạn hãy tự hỏi điều gì đặc biệt về các khoảng cách. Với hypebol, hãy nghĩ đến giá trị tuyệt đối của hiệu hai khoảng cách. Với parabol, hãy so sánh khoảng cách đến tiêu điểm và đến đường chuẩn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai mẫu số cho biết bình phương của những độ dài nào?
+**Gợi ý cho bài đầu.** Trước khi tính, bạn hãy nhìn hai mẫu số. Chúng là bình phương của những độ dài nào trên elip?
 
 :::exercise
 Với elip $\dfrac{x^2}{49}+\dfrac{y^2}{25}=1$, tìm $a$, $b$, $c$, các tiêu điểm và các đỉnh.

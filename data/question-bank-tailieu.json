@@ -1375,6 +1375,51 @@
    "grade": 0,
    "href": "",
    "title": "Đề thi học kì 1 môn Toán năm học 2025-2026 - Trường THCS Nhân Hòa – Trường THCS Nhân Hòa, Phường Mỹ Hào"
+  },
+  "3ad74x": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2025-2026 MÔN TOÁN 7"
+  },
+  "l67lk4": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II MÔN TOÁN 6 – TRƯỜNG TH&THCS QUANG HANH"
+  },
+  "ksp42o": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ 1 - MÔN TOÁN - LỚP 8 - BỘ SÁCH: KẾT NỐI TRI THỨC – TRƯỜNG THCS"
+  },
+  "gguknp": {
+   "grade": 0,
+   "href": "",
+   "title": "UBND PHƯỜNG QUANG HANH TRƯỜNG TH&THCS QUANG HANH (Đề thi có 01 trang) ĐỀ KIỂM TRA CUỐI KÌ I NĂM HỌC 2025 - 2026 MÔN: TOÁN 6 Thời gian làm bài: 90 phút (không kể thời gian phát đề)"
+  },
+  "5jw4zl": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra cuối học kỳ 2 môn Toán 10 năm học 2025-2026 trường THPT Nguyễn Trãi – Trường THPT Nguyễn Trãi TP.HCM"
+  },
+  "jll7mb": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ I NĂM HỌC 2025 – 2026 MÔN: TOÁN 8 – TRƯỜNG THCS BÌNH THẮNG"
+  },
+  "i463om": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA, ĐÁNH GIÁ CUỐI HỌC KÌ II, NĂM HỌC 2025-2026 MÔN: TOÁN - KHỐI 7"
+  },
+  "igiejf": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I MÔN TOÁN 6 NĂM HỌC 2025-2026 TRƯỜNG THCS HÀ HUY TẬP – UBND XÃ IALE TRƯỜNG THCS HÀ HUY TẬP"
+  },
+  "kuftat": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ I MÔN TOÁN 7 NĂM HỌC 2025 - 2026 TRƯỜNG TH&THCS QUANG HANH – UBND PHƯỜNG QUANG HANH - TRƯỜNG TH&THCS QUANG HANH"
   }
  },
  "questions": [
@@ -87012,6 +87057,182 @@
    ],
    "answer": "B",
    "solution": "Bất phương trình $x-y\\sqrt{2}\\le 3$ có dạng $ax+by\\le c$ với $a=1$, $b=-\\sqrt{2}$ và $c=3$.",
+   "variant": false
+  },
+  {
+   "code": "3ad74x",
+   "anchor": "3ad74x-007-18",
+   "type": "tl",
+   "title": "Câu 16b",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "Tính giá trị biểu thức",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Tính $2^6:2^2$.",
+   "options": [],
+   "answer": "$16$",
+   "solution": "$2^6:2^2=2^{6-2}=2^4=16$.",
+   "variant": false
+  },
+  {
+   "code": "l67lk4",
+   "anchor": "l67lk4-001-19",
+   "type": "tl",
+   "title": "Bài 2c",
+   "lesson": "g6/powers-natural-exponents",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x:\n$(x - 0,47)^3 = 27$",
+   "options": [],
+   "answer": "$3,47$",
+   "solution": "Ta có:\n$(x - 0,47)^3 = 3^3$\n$x - 0,47 = 3$\n$x = 3 + 0,47 = 3,47$.\nVậy $x = 3,47$.",
+   "variant": false
+  },
+  {
+   "code": "ksp42o",
+   "anchor": "ksp42o-009-01",
+   "type": "tl",
+   "title": "Câu 15",
+   "lesson": "g8/factorising-polynomials",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết: $x^2 + 4x = 0$",
+   "options": [],
+   "answer": "$x\\in\\{0;-4\\}$",
+   "solution": "$x^2+4x=0\\Leftrightarrow x(x+4)=0\\Leftrightarrow x\\in\\{0;-4\\}$.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-20",
+   "type": "tl",
+   "title": "Câu 19.2",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$ biết: $3x - 8 = -20$",
+   "options": [],
+   "answer": "$x = -4$",
+   "solution": "$3x=-20+8=-12\\Rightarrow x=-4$.",
+   "variant": false
+  },
+  {
+   "code": "gguknp",
+   "anchor": "gguknp-001-10",
+   "type": "tl",
+   "title": "Bài 2b",
+   "lesson": "g6/add-subtract-integers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết: $x - 45 = -26$",
+   "options": [],
+   "answer": "$19$",
+   "solution": "Ta có: $x - 45 = -26 \\Rightarrow x = -26 + 45 \\Rightarrow x = 19$. Vậy $x = 19$.",
+   "variant": false
+  },
+  {
+   "code": "5jw4zl",
+   "anchor": "5jw4zl-006-05",
+   "type": "tl",
+   "title": "Phần IV - Câu 1",
+   "lesson": "g10/binomial-theorem",
+   "skill": "Khai triển",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khai triển biểu thức $(x+3)^4$.",
+   "options": [],
+   "answer": "$x^4 + 12x^3 + 54x^2 + 108x + 81$",
+   "solution": "Ta có $(x+3)^4 = C_4^0 x^4 + C_4^1 x^3 \\cdot 3 + C_4^2 x^2 \\cdot 3^2 + C_4^3 x \\cdot 3^3 + C_4^4 \\cdot 3^4 = x^4 + 12x^3 + 54x^2 + 108x + 81$.",
+   "variant": false
+  },
+  {
+   "code": "jll7mb",
+   "anchor": "jll7mb-003-02",
+   "type": "tl",
+   "title": "14b",
+   "lesson": "g8/linear-equations-one-unknown",
+   "skill": "Giải phương trình",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm x, biết: $x(2x+9)-4x-18=0$.",
+   "options": [],
+   "answer": "$x\\in\\{-9/2;2\\}$",
+   "solution": "$x(2x+9)-2(2x+9)=0\\Leftrightarrow(2x+9)(x-2)=0\\Leftrightarrow x\\in\\{-9/2;2\\}$.",
+   "variant": false
+  },
+  {
+   "code": "5jw4zl",
+   "anchor": "5jw4zl-006-07",
+   "type": "tl",
+   "title": "Phần IV - Câu 1",
+   "lesson": "g10/binomial-theorem",
+   "skill": "Khai triển",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khai triển biểu thức $(3x-2)^4$.",
+   "options": [],
+   "answer": "$81x^4 - 216x^3 + 216x^2 - 96x + 16$",
+   "solution": "Ta có $(3x-2)^4 = C_4^0(3x)^4(-2)^0 + C_4^1(3x)^3(-2)^1 + C_4^2(3x)^2(-2)^2 + C_4^3(3x)^1(-2)^3 + C_4^4(3x)^0(-2)^4 = 81x^4 - 216x^3 + 216x^2 - 96x + 16$.",
+   "variant": false
+  },
+  {
+   "code": "i463om",
+   "anchor": "i463om-003-16",
+   "type": "tl",
+   "title": "Bài 4d",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Tìm nghiệm của đa thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm nghiệm của đa thức: $9x - 7$.",
+   "options": [],
+   "answer": "$x = \\dfrac{7}{9}$",
+   "solution": "Đa thức $9x - 7$ có nghiệm khi:\n$9x - 7 = 0$\n$9x = 7$\n$x = \\dfrac{7}{9}$.\nVậy $x = \\dfrac{7}{9}$ là nghiệm của đa thức.",
+   "variant": false
+  },
+  {
+   "code": "igiejf",
+   "anchor": "igiejf-016-02",
+   "type": "tl",
+   "title": "Câu 13a",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Kể các số nguyên tố nhỏ hơn $13$.",
+   "options": [],
+   "answer": "$2; 3; 5; 7; 11$",
+   "solution": "Các số nguyên tố nhỏ hơn $13$ là: $2; 3; 5; 7; 11$.\n\nVậy các số nguyên tố nhỏ hơn $13$ là $2; 3; 5; 7; 11$.",
+   "variant": false
+  },
+  {
+   "code": "kuftat",
+   "anchor": "kuftat-001-20",
+   "type": "tl",
+   "title": "Bài 5",
+   "lesson": "g7/powers-of-rational-numbers",
+   "skill": "So sánh lũy thừa",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "So sánh $20^{99}$ và $10^{9999}$.",
+   "options": [],
+   "answer": "$20^{99} < 10^{9999}$",
+   "solution": "$20^{99}<100^{99}=10^{198}<10^{9999}$.",
    "variant": false
   }
  ]

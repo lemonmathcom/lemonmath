@@ -10,15 +10,15 @@ minutes: 15
 - Read a data table and put data in ascending or descending order.
 :::
 
-Class 5A has $24$ children. The teacher asks: "Which fruit do you like best?" She writes down each answer in the order she asks:
+The teacher asks each child in Class 5A which fruit they like best. She writes down the answers from all $24$ children in the order they give them.
 
 Orange, Mango, Guava, Orange, Banana, Mango, Orange, Watermelon, Orange, Mango, Banana, Guava, Orange, Mango, Orange, Watermelon, Banana, Mango, Orange, Guava, Mango, Banana, Orange, Watermelon.
 
-The list is long and messy, and one read-through will not tell us how many children chose each fruit. So which fruit did the most children choose?
+After reading the list once, can you remember how many children chose each fruit? How could you make it easier to spot the most popular fruit?
 
 ## Let's explore
 
-Let us tidy it up. Draw a table with one row for each fruit. Then read the answers one at a time, and for each child make one stroke in the row of the fruit they chose. A long run of strokes is hard to count, so after every $5$ strokes we group them together. This way of recording is called a **tally**.
+Draw a table with one row for each fruit. Read the answers in order and mark a stroke in the matching row for each answer. Group the strokes in sets of $5$ to make counting easier. This way of keeping count is called a **tally**.
 
 | Fruit | Tally | Number of children |
 |---|---|---|
@@ -133,13 +133,13 @@ Everyone slips on these now and then. Checking each step as you go will help you
 - **Ascending:** smallest to largest. **Descending:** largest to smallest.
 - When the total is known, a missing number is the total minus the known numbers.
 
-Back to our opening question: with a tally table, the messy list gave us a clear answer, orange. Remember to add up and check the total, then keep practising.
+The orange row has the most tally marks, so orange is the most popular fruit. Add the counts in all the rows and compare the total with the number of children in the class.
 
 ## Practice
 
 Each exercise comes with what you need to remember and a hint to get you started. Try it yourself first, look at the hint if you are stuck, and open the solution last. A mistake along the way is fine: the method is what we are practising.
 
-**A question to start with.** Which number belongs first in ascending order?
+**A question to start with.** When you put numbers in order from smallest to largest, which one do you need first? Circle it in the list.
 
 :::exercise
 Put these numbers in ascending order: $47, 39, 52, 40, 45$.

@@ -13,13 +13,13 @@ minutes: 35
 
 Một chiếc đồng hồ treo tường có kim phút dài $10$ cm. Ta đặt gốc toạ độ $O$ tại trục kim, trục $Ox$ nằm ngang hướng sang phải, trục $Oy$ hướng lên trên. Lúc $12$ giờ đúng, đầu kim ở điểm $(0;10)$.
 
-Sau $20$ phút, đầu kim ở đâu? Kim đã quay một góc bao nhiêu, và theo chiều nào? Góc $90^\circ$, $180^\circ$ hay $360^\circ$ chưa đủ để trả lời, vì kim còn quay được nhiều vòng và có thể quay ngược chiều. Bài này xây dựng công cụ cho những tình huống như vậy: **góc lượng giác**, rồi **các giá trị lượng giác** cho ta toạ độ của điểm trên đường tròn.
+Sau $20$ phút, đầu kim ở đâu? Bạn thử dùng tay vẽ lại chuyển động của kim. Dù quay $90^\circ$, $180^\circ$ hay $360^\circ$, ta vẫn cần nói rõ kim quay theo chiều nào. Nếu kim đi thêm một vòng, đầu kim lại trở về cùng một chỗ. Ta dùng **góc lượng giác** để ghi lại cả chiều quay lẫn số vòng đã đi, rồi dùng **các giá trị lượng giác** để tìm toạ độ đầu kim.
 
 ## Góc lượng giác và số đo
 
 ### Khám phá: kim phút quay
 
-Kim phút quay đều một vòng ($360^\circ$) trong $60$ phút, tức là $6^\circ$ mỗi phút, và quay theo chiều kim đồng hồ. Ta thống nhất chiều ngược kim đồng hồ là chiều dương, nên khi kim quay theo chiều kim đồng hồ thì số đo là số âm.
+Bạn hãy theo dõi kim phút trên mặt đồng hồ. Kim quay đều một vòng ($360^\circ$) trong $60$ phút, tức là $6^\circ$ mỗi phút. Ta quy ước chiều ngược kim đồng hồ là chiều dương. Vậy khi kim phút chạy theo chiều thông thường, góc quay mang dấu âm.
 
 | Thời gian | $15$ phút | $30$ phút | $60$ phút | $90$ phút |
 |---|---|---|---|---|
@@ -260,11 +260,11 @@ Vậy cabin ở độ cao $7$ m khi $\theta=\dfrac\pi3$ và ở độ cao $22$ m
 - Hệ thức: $\sin^2\alpha+\cos^2\alpha=1$, $1+\tan^2\alpha=\dfrac1{\cos^2\alpha}$, $1+\cot^2\alpha=\dfrac1{\sin^2\alpha}$, $\tan\alpha\cot\alpha=1$.
 - Góc liên quan: $-\alpha$, $\pi-\alpha$, $\pi+\alpha$, $\dfrac\pi2-\alpha$; dấu theo góc phần tư.
 
-Đường tròn lượng giác là bức tranh giúp bạn đọc ra dấu và giá trị của sin, côsin ở mọi góc. Nếu còn phân vân, bạn cứ vẽ nhanh đường tròn ấy ra nháp, câu trả lời thường hiện ra ngay.
+Khi phân vân về dấu của sin hay côsin, bạn hãy phác nhanh đường tròn lượng giác và đánh dấu điểm ứng với góc đã cho. Hoành độ của điểm ấy cho bạn côsin, còn tung độ cho bạn sin. Điểm nằm về phía nào của mỗi trục sẽ giúp bạn xác định dấu.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một góc bẹt ứng với bao nhiêu radian?
+**Gợi ý cho bài đầu.** Bạn thử hình dung đầu kim quay nửa vòng. Góc bẹt ấy ứng với bao nhiêu radian?
 
 :::exercise
 Đổi số đo các góc sau sang radian: $150^\circ$, $-60^\circ$. Đổi sang độ: $\dfrac{5\pi}4$, $\dfrac{7\pi}{18}$.
