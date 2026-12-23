@@ -10,13 +10,13 @@ minutes: 20
 - Vận dụng tính chất hai tiếp tuyến cắt nhau.
 :::
 
-Một trạm phát sóng điện thoại phủ sóng trong bán kính $5$ km. Một đường quốc lộ thẳng cách trạm $3$ km, một đường khác cách trạm $7$ km. Trên mỗi đường, đoạn có sóng dài bao nhiêu? Câu trả lời phụ thuộc vào một điều duy nhất: con đường cách trạm bao xa so với bán kính phủ sóng.
+Hãy hình dung một trạm điện thoại có bán kính phủ sóng $5$ km. Hai tuyến quốc lộ thẳng lần lượt cách trạm $3$ km và $7$ km. Trên mỗi tuyến, đoạn đường có sóng dài bao nhiêu? Trước khi tính, bạn thử so sánh khoảng cách từ trạm đến từng con đường với bán kính phủ sóng để đoán xem đường nào đi qua vùng có sóng.
 
 ## Ba vị trí của đường thẳng và đường tròn
 
 ### Khám phá: dịch đường thẳng ra xa tâm
 
-Gọi $d=OH$ là khoảng cách từ $O$ đến đường thẳng $a$ ($OH\perp a$). Bạn hình dung dịch dần $a$ ra xa tâm. Lúc đầu đường thẳng cắt đường tròn tại hai điểm. Hai điểm ấy xích lại gần nhau, nhập làm một khi $d=R$, rồi biến mất hẳn khi $d>R$. Vậy chỉ cần so sánh khoảng cách với bán kính là biết đường thẳng và đường tròn có bao nhiêu điểm chung.
+Gọi $d=OH$ là khoảng cách từ $O$ đến đường thẳng $a$ ($OH\perp a$). Bạn hãy tưởng tượng mình đang dịch đường thẳng $a$ ra xa tâm. Lúc đầu, đường thẳng cắt đường tròn tại hai điểm. Hãy theo dõi hai giao điểm ấy. Chúng tiến lại gần nhau, trùng nhau khi $d=R$ rồi biến mất khi $d>R$. Vậy để biết có bao nhiêu điểm chung, ta chỉ cần so sánh khoảng cách từ tâm đến đường thẳng với bán kính.
 
 :::theorem Vị trí tương đối của đường thẳng $a$ và đường tròn $(O; R)$
 - $d<R$: $a$ và $(O)$ cắt nhau (có $2$ điểm chung);
@@ -150,11 +150,11 @@ Lỗi đầu tiên hay gặp vì khoảng cách từ một điểm đến đư�
 - Độ dài tiếp tuyến: $MA=\sqrt{OM^2-R^2}$.
 - Hai tiếp tuyến từ $M$: $MA=MB$, $MO$ và $OM$ là các tia phân giác.
 
-Quay lại trạm phát sóng: con đường gần trạm hơn bán kính phủ sóng thì cắt vùng sóng theo một dây, còn con đường xa hơn bán kính thì không có sóng. Mọi thứ đều quyết định bởi một phép so sánh: khoảng cách từ tâm với bán kính.
+Trên bản đồ, đoạn đường có sóng của tuyến quốc lộ gần trạm là một dây của đường tròn giới hạn vùng phủ sóng. Tuyến còn lại nằm ngoài vùng này vì khoảng cách từ trạm đến đường lớn hơn bán kính phủ sóng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khoảng cách từ tâm đến mỗi đường thẳng so với bán kính thế nào?
+**Gợi ý cho bài đầu.** Với mỗi đường thẳng, bạn hãy tìm khoảng cách từ tâm đến đường đó. Khoảng cách ấy nhỏ hơn, bằng hay lớn hơn bán kính?
 
 :::exercise
 Ba đường thẳng cách tâm của đường tròn $(O; 6\text{ cm})$ lần lượt $4$ cm, $6$ cm, $7{,}5$ cm. Xác định vị trí của mỗi đường thẳng đối với đường tròn.

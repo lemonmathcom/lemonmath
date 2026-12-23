@@ -10,13 +10,13 @@ minutes: 20
 - Use the property of two tangents from a point.
 :::
 
-A mobile phone mast covers a radius of $5$ km. One straight main road is $3$ km from the mast, and another road is $7$ km from it. How long is the stretch with signal on each road? The answer depends on just one thing: how far the road is from the mast compared with the radius of coverage.
+Picture a mobile phone mast with a coverage radius of $5$ km. Two straight main roads run past the mast, one $3$ km away and the other $7$ km away. How long is the stretch of road with a signal on each route? Before you calculate, compare each distance with the coverage radius. Which road do you expect to pass through the coverage area?
 
 ## Three positions of a line and a circle
 
 ### Explore: move the line away from the centre
 
-Let $d=OH$ be the distance from $O$ to the line $a$ ($OH\perp a$). Picture moving $a$ slowly away from the centre. At first the line cuts the circle at two points. The two points move closer together, merge into one when $d=R$, and then disappear altogether when $d>R$. So comparing the distance with the radius tells us how many points the line and the circle share.
+Let $d=OH$ be the distance from $O$ to the line $a$ ($OH\perp a$). Imagine sliding $a$ away from the centre. At first the line crosses the circle at two points. Watch what happens to them as the line moves. They draw closer, meet when $d=R$ and disappear when $d>R$. Comparing the distance from the centre with the radius tells us how many points the line and circle share.
 
 :::theorem Relative position of a line $a$ and a circle $(O, R)$
 - $d<R$: $a$ and $(O)$ intersect (they have $2$ common points);
@@ -150,11 +150,11 @@ The first slip is common because the distance from a point to a line must be mea
 - Length of a tangent: $MA=\sqrt{OM^2-R^2}$.
 - Two tangents from $M$: $MA=MB$, and $MO$, $OM$ are angle bisectors.
 
-Back to the phone mast: a road closer to the mast than the radius of coverage cuts the signal area along a chord, while a road farther away than the radius gets no signal. Everything comes down to one comparison: the distance from the centre against the radius.
+On the map, the stretch of the nearer road that gets a signal forms a chord of the circle marking the edge of the coverage area. The other road lies outside that area because its distance from the mast exceeds the coverage radius.
 
 ## Practice
 
-**A question to start with.** How does each line’s distance from the centre compare with the radius?
+**A question to start with.** Find the distance from the centre to each line. Is it less than, equal to or greater than the radius?
 
 :::exercise
 Three lines are at distances $4$ cm, $6$ cm and $7.5$ cm from the centre of the circle $(O, 6\text{ cm})$. Find the position of each line relative to the circle.

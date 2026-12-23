@@ -10,13 +10,13 @@ minutes: 20
 - Tính được độ dài dây chung, bán kính hoặc khoảng cách giữa hai tâm.
 :::
 
-Hai trạm phát sóng $O$ và $O'$ cách nhau $7$ km, phủ sóng trong bán kính lần lượt $5$ km và $3$ km. Hai vùng phủ sóng có chồng lên nhau không? Nếu dời trạm $O'$ ra xa để hai trạm cách nhau $8$ km thì sao? Muốn trả lời, ta so khoảng cách giữa hai tâm với các bán kính, và bài này cho ta cách làm.
+Hai trạm điện thoại $O$ và $O'$ cách nhau $7$ km, có bán kính phủ sóng lần lượt là $5$ km và $3$ km. Bạn thử phác hai vùng phủ sóng trên giấy. Chúng có phần nào chồng lên nhau không? Nếu dời trạm $O'$ ra xa để hai trạm cách nhau $8$ km, hai vùng phủ sóng sẽ thay đổi thế nào?
 
 ## Số điểm chung của hai đường tròn
 
 ### Khám phá: kéo hai đường tròn ra xa nhau
 
-Cho $(O; R)$ và $(O'; r)$ với $R\geq r$, $d=OO'$. Bạn hãy hình dung đường tròn nhỏ lúc đầu nằm gọn trong đường tròn lớn, rồi ta kéo nó ra xa dần. Chúng chạm nhau từ bên trong khi $d=R-r$, rồi cắt nhau, rồi chạm nhau từ bên ngoài khi $d=R+r$, và cuối cùng rời xa nhau. Mỗi lần số điểm chung thay đổi đều gắn với một giá trị đặc biệt của khoảng cách giữa hai tâm, và đó là điều ta cần ghi lại.
+Xét hai đường tròn $(O; R)$ và $(O'; r)$ với $R\geq r$, đặt $d=OO'$. Hãy hình dung đường tròn nhỏ nằm hẳn bên trong đường tròn lớn. Khi bạn dịch tâm đường tròn nhỏ ra xa tâm đường tròn lớn, hai đường tròn tiếp xúc trong lúc $d=R-r$. Dịch tiếp, bạn sẽ thấy hai giao điểm. Chúng tiến lại gần nhau cho đến khi hai đường tròn tiếp xúc ngoài lúc $d=R+r$. Xa hơn nữa, hai đường tròn không còn điểm chung.
 
 ![Vị trí tương đối của hai đường tròn. Ký hiệu d là khoảng cách hai tâm; ở năm hình đầu R > r > 0.](/assets/img/lemonmath80/vi/LM-043-g9-two-circle-positions.svg)
 
@@ -129,13 +129,13 @@ Vậy bánh nhỏ có bán kính $5$ cm, bánh lớn có bán kính $10$ cm.
 - Cắt nhau: $R-r<d<R+r$; tiếp xúc ngoài: $d=R+r$; tiếp xúc trong: $d=R-r$; ở ngoài nhau: $d>R+r$; đựng nhau: $d<R-r$.
 - Đường nối tâm là trục đối xứng, là trung trực của dây chung và đi qua tiếp điểm.
 - Tính dây chung: đặt $OH=x$, viết $AH^2$ theo hai cách.
-Quay lại hai trạm phát sóng: chỉ cần so khoảng cách giữa hai tâm với tổng và hiệu hai bán kính là biết hai vùng phủ sóng chồng lên nhau, chạm nhau hay rời nhau. Hãy nhớ so với cả hai mốc ấy. Bạn làm thêm vài bài luyện tập để quen với từng trường hợp nhé.
+Trở lại hai trạm phát sóng, bạn thử so sánh khoảng cách giữa hai trạm với tổng hai bán kính phủ sóng trước và sau khi dời trạm. Ở vị trí ban đầu, hai vùng có phần chung. Khi khoảng cách bằng tổng hai bán kính, chúng chỉ còn chạm nhau tại một điểm.
 
 Vị trí tương đối của hai đường tròn được quyết định bởi khoảng cách giữa hai tâm so với tổng và hiệu hai bán kính. Đường nối tâm là trục đối xứng của hình, một chi tiết giúp nhiều bài chứng minh gọn hẳn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khoảng cách hai tâm so với tổng và hiệu tuyệt đối hai bán kính thế nào?
+**Gợi ý cho bài đầu.** Bạn hãy tính tổng và giá trị tuyệt đối của hiệu hai bán kính. So với từng mốc ấy, khoảng cách giữa hai tâm lớn hơn, nhỏ hơn hay bằng?
 
 :::exercise
 Cho hai đường tròn $(O; 6\text{ cm})$ và $(O'; 4\text{ cm})$. Xác định vị trí tương đối của hai đường tròn trong mỗi trường hợp sau:

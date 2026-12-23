@@ -10,13 +10,13 @@ minutes: 20
 - Find the length of a common chord, a radius or the distance between the centres.
 :::
 
-Two phone masts $O$ and $O'$ are $7$ km apart and cover radii of $5$ km and $3$ km respectively. Do the two coverage zones overlap? What if mast $O'$ is moved so that the masts are $8$ km apart? To answer, we compare the distance between the centres with the radii, and this lesson shows how.
+Two phone masts $O$ and $O'$ stand $7$ km apart, with coverage radii of $5$ km and $3$ km respectively. Sketch the two coverage areas. Do they overlap? What changes if we move mast $O'$ further away until the masts are $8$ km apart?
 
 ## Common points of two circles
 
 ### Explore: pull two circles apart
 
-Take $(O, R)$ and $(O', r)$ with $R\geq r$, and $d=OO'$. Picture the small circle sitting inside the large one at first, and slowly pull it out. They touch from inside when $d=R-r$, then intersect, touch from outside when $d=R+r$, and finally move apart. Each time the number of common points changes, the distance between the centres has a special value, and that is what we want to record.
+Consider the circles $(O, R)$ and $(O', r)$ with $R\geq r$, and let $d=OO'$. Picture the smaller circle lying entirely inside the larger one. Move its centre away from the centre of the larger circle. The circles touch internally when $d=R-r$. Keep moving and you will see two points of intersection. These draw closer until the circles touch externally when $d=R+r$. Beyond that point, the circles have no points in common.
 
 ![Relative positions of two circles. d is the distance between centres; in the first five cases R > r > 0.](/assets/img/lemonmath80/en/LM-043-g9-two-circle-positions.svg)
 
@@ -129,13 +129,13 @@ So the small wheel has radius $5$ cm and the large wheel has radius $10$ cm.
 - Intersect: $R-r<d<R+r$; touch externally: $d=R+r$; touch internally: $d=R-r$; outside each other: $d>R+r$; one inside the other: $d<R-r$.
 - The line of centres is a line of symmetry, the perpendicular bisector of the common chord, and passes through the point of contact.
 - For a common chord: let $OH=x$ and write $AH^2$ in two ways.
-Back to the two masts: comparing the distance between the centres with the sum and the difference of the radii tells us whether the zones overlap, touch or stay apart. Remember to compare with both. Work through the practice problems to get used to each case.
+Compare the distance between the masts with the sum of the coverage radii before and after the move. At first the two areas overlap. When the distance equals the sum of the radii, the areas touch at just one point.
 
 How two circles sit relative to each other depends on the distance between their centres compared with the sum and difference of their radii. The line joining the centres is an axis of symmetry, which shortens many proofs.
 
 ## Practice
 
-**A question to start with.** How does the distance between centres compare with the sum and absolute difference of the radii?
+**A question to start with.** Find the sum and the absolute difference of the radii. How does the distance between the centres compare with each of these values?
 
 :::exercise
 Consider the circles $(O, 6\text{ cm})$ and $(O', 4\text{ cm})$. Find their relative position in each of the following cases:
