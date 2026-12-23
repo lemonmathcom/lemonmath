@@ -14,19 +14,19 @@ Suppose the PE teacher has just measured the heights (in cm) of the 20 students 
 
 $$154,\ 161,\ 164,\ 151,\ 161,\ 155,\ 153,\ 163,\ 159,\ 159,\ 154,\ 149,\ 155,\ 146,\ 158,\ 168,\ 169,\ 159,\ 152,\ 157.$$
 
-A frequency table as in the previous lessons would have 15 different values, most appearing only once. Such a long table shows us nothing. Yet to choose shirt sizes, the teacher only needs to know "how many students are from 155 cm up to 160 cm". How can a table be short and still say what we need?
+A separate entry for each height would give us 15 different values, most appearing only once. To choose shirt sizes, the teacher wants to know how many students are at least 155 cm tall but under 160 cm. How could you organise the measurements so the teacher can read off that number?
 
 ## Grouping data
 
 ### Explore: counting in 5 cm steps
 
-Let us try another way: we split the heights into intervals 5 cm wide and count how many students fall in each:
+Try dividing the heights into intervals 5 cm wide. Place each student in the appropriate interval and count the students in each one.
 
 | Height (cm) | $[145, 150)$ | $[150, 155)$ | $[155, 160)$ | $[160, 165)$ | $[165, 170)$ |
 |---|---|---|---|---|---|
 | Number of students | $2$ | $5$ | $7$ | $4$ | $2$ |
 
-The notation $[155, 160)$ means the numbers $x$ with $155\leq x<160$. So a student 155 cm tall belongs to this class, while one 160 cm tall belongs to the next. Now the table tells us what we need: the class $[155, 160)$ is the largest, with $7$ students.
+Look closely at the two ends of the interval. The notation $[155, 160)$ includes the values of $x$ for which $155\leq x<160$. A student who is 155 cm tall belongs to this class, while one who is 160 cm tall belongs to the next. The frequency row shows that $[155, 160)$ is the largest class, with $7$ students.
 
 :::definition Grouped data
 - Grouping means sorting the data into **classes** $[a_1, a_2), [a_2, a_3), \ldots, [a_k, a_{k+1})$, so that each data value belongs to exactly one class. For the class $[a, b)$: $a$ is the **lower boundary**, $b$ is the **upper boundary**, $b-a$ is the **class width** and $\dfrac{a+b}{2}$ is the **midpoint** of the class (in Vietnamese textbooks, its representative value).
@@ -156,13 +156,13 @@ So the company's claim is true ($65\%$), but the number of passengers waiting le
 - Relative frequency of a class: $f_i=\dfrac{m_i}{n}\cdot100\%$.
 - Histogram: the bars touch. Frequency polygon: join the points (midpoint, $f_i$).
 - Grouping loses the information inside each class.
-Back to the opening question: a grouped table tells the teacher at once how many students are in each height range, enough to choose shirt sizes, and the price is the detail lost inside each class. One thing to remember: classes are written as half-open intervals, and the bars must touch.
+The grouped table tells the teacher how many students fall in each height range, which helps with choosing shirt sizes. But can you still tell exactly how tall each student is from that table alone?
 
-Grouping makes a table with many values tidy while keeping the overall picture. The representative value of each class is its midpoint, which you will use a great deal in later calculations.
+We use half-open intervals so that each measurement belongs to just one class. When drawing bars for adjacent intervals, make sure the bars touch. The midpoint of each interval represents the class.
 
 ## Practice
 
-**A question to start with.** Which group includes a value on a shared boundary?
+**A question to start with.** If a measurement falls exactly on a shared boundary, look at the brackets. Which class includes that endpoint?
 
 :::exercise
 Suppose the daily private study times (in minutes) of 20 students are:

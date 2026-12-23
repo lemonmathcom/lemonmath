@@ -14,19 +14,19 @@ Giả sử thầy giáo thể dục vừa đo chiều cao (cm) của 20 bạn tr
 
 $$154,\ 161,\ 164,\ 151,\ 161,\ 155,\ 153,\ 163,\ 159,\ 159,\ 154,\ 149,\ 155,\ 146,\ 158,\ 168,\ 169,\ 159,\ 152,\ 157.$$
 
-Nếu lập bảng tần số như ở bài trước, ta sẽ có tới 15 giá trị khác nhau, phần lớn chỉ xuất hiện một lần. Bảng dài như vậy mà chẳng nói được gì. Trong khi đó, để chọn cỡ áo, thầy chỉ cần biết "bao nhiêu bạn cao từ 155 cm đến dưới 160 cm". Làm sao để bảng vừa gọn, vừa nói được điều cần nói?
+Nếu ghi riêng từng chiều cao, bảng tần số sẽ có tới 15 giá trị khác nhau, phần lớn chỉ xuất hiện một lần. Để chọn cỡ áo, thầy lại cần biết có bao nhiêu bạn cao từ 155 cm đến dưới 160 cm. Bạn sẽ sắp xếp các số đo thế nào để thầy đọc được ngay kết quả ấy?
 
 ## Ghép nhóm số liệu
 
 ### Khám phá: gom theo từng khoảng 5 cm
 
-Thử một cách khác: ta chia các chiều cao vào các khoảng dài 5 cm, rồi đếm xem mỗi khoảng có bao nhiêu bạn:
+Ta thử chia các số đo thành những khoảng rộng 5 cm. Bạn hãy lần lượt xếp từng bạn vào đúng khoảng chiều cao rồi đếm số bạn trong mỗi khoảng.
 
 | Chiều cao (cm) | $[145; 150)$ | $[150; 155)$ | $[155; 160)$ | $[160; 165)$ | $[165; 170)$ |
 |---|---|---|---|---|---|
 | Số bạn | $2$ | $5$ | $7$ | $4$ | $2$ |
 
-Kí hiệu $[155; 160)$ gồm các số $x$ với $155\leq x<160$. Vậy bạn cao $155$ cm thuộc nhóm này, còn bạn cao $160$ cm thuộc nhóm sau. Giờ thì bảng nói được điều ta cần: nhóm $[155; 160)$ đông nhất, với $7$ bạn.
+Bạn hãy để ý hai dấu ngoặc. Khoảng $[155; 160)$ gồm các số $x$ thoả mãn $155\leq x<160$. Vì thế, bạn cao $155$ cm thuộc nhóm này, còn bạn cao $160$ cm thuộc nhóm kế tiếp. Nhìn vào hàng tần số, ta thấy nhóm $[155; 160)$ đông nhất, có $7$ bạn.
 
 :::definition Mẫu số liệu ghép nhóm
 - Ghép nhóm là chia các số liệu vào các **nhóm** $[a_1; a_2), [a_2; a_3), \ldots, [a_k; a_{k+1})$, mỗi số liệu thuộc đúng một nhóm. Với nhóm $[a; b)$: $a$ là **đầu mút trái**, $b$ là **đầu mút phải**, $b-a$ là **độ dài nhóm**, $\dfrac{a+b}{2}$ là **giá trị đại diện** của nhóm (số chính giữa nhóm trên trục số).
@@ -156,13 +156,13 @@ Vậy lời nói của công ty là đúng ($65\%$); còn số hành khách ch�
 - Tần số tương đối của nhóm: $f_i=\dfrac{m_i}{n}\cdot100\%$.
 - Dạng cột: các cột liền nhau. Dạng đoạn thẳng: nối các điểm (giá trị đại diện; $f_i$).
 - Ghép nhóm làm mất thông tin bên trong mỗi nhóm.
-Quay lại câu hỏi đầu bài: bảng ghép nhóm cho thầy biết ngay có bao nhiêu bạn ở mỗi khoảng chiều cao, đủ để chọn cỡ áo, và cái giá phải trả là mất chi tiết trong từng nhóm. Điều cần nhớ là nhóm viết dưới dạng nửa khoảng, và các cột phải liền nhau.
+Từ bảng ghép nhóm, thầy có thể đọc ngay số bạn trong mỗi khoảng chiều cao để chọn cỡ áo. Nhưng nếu chỉ nhìn bảng ấy, ta có biết chính xác từng bạn cao bao nhiêu không?
 
-Ghép nhóm giúp một bảng nhiều giá trị trở nên gọn mà vẫn giữ được bức tranh chung. Giá trị đại diện của mỗi nhóm là trung điểm của nhóm, và nó sẽ dùng rất nhiều khi tính toán về sau.
+Khi ghép nhóm, ta dùng các nửa khoảng để mỗi số đo chỉ thuộc một nhóm. Khi vẽ biểu đồ cột cho các khoảng liên tiếp, bạn nhớ vẽ các cột liền nhau. Trung điểm của mỗi khoảng là giá trị đại diện cho nhóm đó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một số đúng bằng đầu mút chung của hai nhóm thuộc nhóm nào?
+**Gợi ý cho bài đầu.** Nếu số đo nằm đúng ở ranh giới hai nhóm, bạn hãy nhìn các dấu ngoặc. Nhóm nào nhận giá trị ở đầu mút ấy?
 
 :::exercise
 Giả sử thời gian tự học (phút) trong một ngày của 20 học sinh là:

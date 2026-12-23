@@ -10,17 +10,17 @@ minutes: 20
 - Use relative frequencies to compare data sets of different sizes.
 :::
 
-Suppose school A surveys 300 students and finds that $84$ of them use social media for more than 3 hours a day. School B surveys 180 students and finds $63$ such students. School A has more of them, so are school A's students more "hooked" on social media? Not necessarily. $84$ out of $300$ and $63$ out of $180$ are different things. To compare fairly, we need to know what *fraction* of the whole sample each group is. That number is called the relative frequency.
+School A surveys 300 students and finds that $84$ spend more than 3 hours a day on social media. At school B, a survey of 180 students finds $63$ who do so. School A has the higher count, but does it have the higher proportion? Compare $84$ out of $300$ with $63$ out of $180$. We want to know what *fraction* of the students surveyed at each school spend that much time on social media. This proportion is called the relative frequency.
 
 ## Relative frequency
 
 ### Explore: dividing by the sample size
 
-The simplest way is to divide the number of students using social media for more than 3 hours by the number surveyed at each school:
+For each school, divide the number who spend more than 3 hours a day on social media by the total number surveyed at that school.
 
 $$\text{School A: } \frac{84}{300}=0.28=28\%;\qquad \text{School B: } \frac{63}{180}=0.35=35\%.$$
 
-So it is school B that has the higher proportion, even though it has fewer such students. The figure $28\%$ says that for every 100 students in school A, about 28 use social media for more than 3 hours a day. Because we divide by the sample size, the two schools now speak the same language.
+Did you notice how the order has changed? School B has the smaller count but the higher proportion. At school A, $28\%$ means that for every 100 students surveyed, an average of 28 spend more than 3 hours a day on social media.
 
 :::definition Relative frequency
 Consider a data set of size $n$ with values $x_1, x_2, \ldots, x_k$ and frequencies $m_1, m_2, \ldots, m_k$.
@@ -178,13 +178,13 @@ Many people slip here, so before you divide, ask yourself again: what is my samp
 - Conversely: $m_i=f_i\cdot n$.
 - Bar chart: bar height equals $f_i$. Pie chart: angle at the centre $f_i\cdot360^\circ$.
 - To compare two data sets of different sizes, use relative frequencies, not frequencies.
-Back to the two schools at the start: having more students says nothing by itself, but a proportion does. Try the practice exercises so that dividing by the sample size becomes a habit.
+In the opening survey, school A comes first if you count students who spend more than the stated time on social media. School B comes first if you compare proportions. Check which comparison the question asks you to make.
 
-Relative frequency lets you compare two groups of different sizes fairly. Check that the relative frequencies add up to one, or one hundred percent, before you draw a chart.
+Relative frequency helps you compare groups of different sizes. Before drawing a chart, add the unrounded relative frequencies. They should total one, or one hundred per cent.
 
 ## Practice
 
-**A question to start with.** What total converts each frequency to a relative frequency?
+**A question to start with.** How can you find the sample size from the frequencies in the table? What will you then divide each frequency by?
 
 :::exercise
 Suppose the numbers of children in 25 families have the frequency table: values $1, 2, 3, 4$ with frequencies $7, 12, 5, 1$. Build the relative frequency table.

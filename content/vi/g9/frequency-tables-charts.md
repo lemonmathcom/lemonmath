@@ -14,19 +14,19 @@ Bạn có biết thiếu niên từ 13 đến 18 tuổi cần ngủ từ 8 đế
 
 $$7,\ 8,\ 8,\ 8,\ 8,\ 7,\ 8,\ 6,\ 7,\ 9,\ 6,\ 7,\ 6,\ 9,\ 7,\ 7,\ 5,\ 8,\ 5,\ 9,\ 7,\ 7,\ 5,\ 8,\ 6,\ 6,\ 6,\ 7,\ 8,\ 7.$$
 
-Lớp có bao nhiêu bạn ngủ đủ giấc? Ba mươi con số lộn xộn đang che mất câu trả lời. Muốn thấy nó, ta cần sắp xếp chúng lại cho gọn, và đó là việc của bài này: với bảng tần số và biểu đồ, câu trả lời sẽ hiện ra chỉ sau một cái nhìn.
+Theo các số liệu đã làm tròn, bao nhiêu bạn trong lớp ngủ đủ số giờ được khuyến nghị? Nếu bạn vừa đếm vừa dò lại từ đầu vì sợ bỏ sót, hãy thử ghi số lần xuất hiện của từng giá trị vào một bảng tần số. Từ bảng ấy, ta còn có thể vẽ biểu đồ để so sánh các nhóm.
 
 ## Bảng tần số
 
 ### Khám phá: đếm từng giá trị
 
-Nhìn kĩ dãy số, ta thấy chỉ có năm giá trị khác nhau: $5$, $6$, $7$, $8$, $9$. Vậy thay vì đọc ba mươi con số, ta chỉ cần đếm xem mỗi giá trị xuất hiện bao nhiêu lần:
+Bạn thử tìm xem có bao nhiêu số khác nhau trong dãy. Chỉ có năm giá trị là $5$, $6$, $7$, $8$ và $9$. Mỗi lần gặp một giá trị, ta ghi thêm một dấu vào cột tương ứng rồi đếm số dấu trong từng cột.
 
 | Số giờ ngủ | $5$ | $6$ | $7$ | $8$ | $9$ |
 |---|---|---|---|---|---|
 | Số bạn | $3$ | $6$ | $10$ | $8$ | $3$ |
 
-Kiểm tra lại cho chắc: $3+6+10+8+3=30$, đúng bằng số bạn được hỏi. Giờ ta trả lời được câu hỏi ban đầu: chỉ có $8+3=11$ bạn ngủ từ 8 giờ trở lên, chưa đến một nửa lớp.
+Trước khi trả lời cô chủ nhiệm, hãy cộng các tần số lại. Ta được $3+6+10+8+3=30$, vừa đúng số bạn được hỏi. Cộng số bạn ở hai cột cuối, ta thấy có $8+3=11$ bạn ngủ từ 8 giờ trở lên, chưa đến một nửa lớp.
 
 :::definition Tần số và bảng tần số
 - Số lần xuất hiện của một giá trị trong mẫu dữ liệu gọi là **tần số** của giá trị đó.
@@ -62,7 +62,7 @@ Vậy cả giải có $37$ bàn thắng.
 
 ## Biểu đồ tần số dạng cột
 
-Bảng tần số cho con số chính xác, còn biểu đồ cho ta thấy *hình dạng* của dữ liệu. Giả sử nhà trường hỏi 200 học sinh khối 9 về giấc ngủ và được bảng tần số dưới đây. Dữ liệu nhiều như vậy thì nhìn hình dễ hơn đọc từng số:
+Muốn biết chính xác mỗi nhóm có bao nhiêu bạn, bạn có thể đọc bảng tần số. Còn để nhìn rõ *hình dạng* của dữ liệu, ta thử vẽ biểu đồ. Dưới đây là bảng tần số thu được khi nhà trường hỏi 200 học sinh khối 9 về giấc ngủ.
 
 | Số giờ ngủ | $5$ | $6$ | $7$ | $8$ | $9$ |
 |---|---|---|---|---|---|
@@ -155,13 +155,13 @@ Vậy kế hoạch chia đều không hợp lí: nên nhập nhiều cỡ 39, 40
 - Biểu đồ cột: cột cao bằng tần số, các cột rộng bằng nhau.
 - Biểu đồ đoạn thẳng: nối các điểm $(x_i; m_i)$; chỉ dùng khi giá trị là số.
 - Tổng các dữ liệu: $x_1m_1+x_2m_2+\ldots+x_km_k$.
-Quay lại câu hỏi của cô chủ nhiệm: chỉ cần đếm và lập bảng, ba mươi con số lộn xộn đã cho ta biết bao nhiêu bạn ngủ đủ giấc. Điều cần nhớ là luôn cộng các tần số và so với cỡ mẫu.
+Trở lại câu hỏi của cô chủ nhiệm, bạn chỉ cần cộng tần số ở những cột ứng với số giờ ngủ được khuyến nghị. Nhờ có bảng, ta tìm được câu trả lời mà không cần đếm lại cả dãy.
 
-Bảng tần số gom một dãy số liệu dài thành vài dòng dễ nhìn, còn biểu đồ giúp ta thấy ngay giá trị nào xuất hiện nhiều nhất. Trước khi vẽ, bạn nhớ kiểm tra tổng các tần số có bằng cỡ mẫu không.
+Bảng tần số cho biết mỗi giá trị xuất hiện bao nhiêu lần. Trên biểu đồ cột, bạn chỉ cần tìm cột cao nhất để biết giá trị nào xuất hiện nhiều nhất. Trước khi vẽ, hãy kiểm tra xem tổng các tần số có bằng cỡ mẫu không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi lần xuất hiện một giá trị, bạn đánh dấu ở hàng nào?
+**Gợi ý cho bài đầu.** Khi gặp lại một giá trị đã đếm, bạn sẽ thêm một dấu vào hàng nào?
 
 :::exercise
 Giả sử số con trong gia đình của 20 học sinh là:

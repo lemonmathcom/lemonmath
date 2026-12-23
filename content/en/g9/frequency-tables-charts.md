@@ -14,19 +14,19 @@ Did you know that teenagers aged 13 to 18 are advised to sleep 8 to 10 hours in 
 
 $$7,\ 8,\ 8,\ 8,\ 8,\ 7,\ 8,\ 6,\ 7,\ 9,\ 6,\ 7,\ 6,\ 9,\ 7,\ 7,\ 5,\ 8,\ 5,\ 9,\ 7,\ 7,\ 5,\ 8,\ 6,\ 6,\ 6,\ 7,\ 8,\ 7.$$
 
-How many students in the class sleep enough? Thirty numbers in no order are hiding the answer. To bring it out, we need to arrange them neatly, and that is what this lesson does: with a frequency table and a chart, the answer shows up at a glance.
+Using the rounded figures, how many students slept for the recommended number of hours? If you find yourself starting over because you may have missed a number, try recording how often each value appears in a frequency table. You can then use a chart to compare the groups.
 
 ## Frequency tables
 
 ### Explore: counting each value
 
-Look closely at the list and you will see only five different values: $5$, $6$, $7$, $8$, $9$. So instead of reading thirty numbers, we count how many times each value appears:
+How many different numbers can you find in the list? There are just five values, $5$, $6$, $7$, $8$ and $9$. Each time you see a value, make a tally mark in its column. Then count the marks in each column.
 
 | Hours of sleep | $5$ | $6$ | $7$ | $8$ | $9$ |
 |---|---|---|---|---|---|
 | Number of students | $3$ | $6$ | $10$ | $8$ | $3$ |
 
-Let us check: $3+6+10+8+3=30$, which is exactly the number of students asked. Now we can answer the opening question: only $8+3=11$ students slept 8 hours or more, less than half of the class.
+Before answering the form tutor's question, add the frequencies. The total is $3+6+10+8+3=30$, exactly the number of students surveyed. Adding the counts in the last two columns shows that $8+3=11$ students slept for 8 hours or more. That is less than half the class.
 
 :::definition Frequency and frequency table
 - The number of times a value appears in a data set is the **frequency** of that value.
@@ -62,7 +62,7 @@ So $37$ goals were scored in the whole tournament.
 
 ## Frequency bar charts
 
-A frequency table gives exact numbers; a chart shows us the *shape* of the data. Suppose the school asks 200 students in year 9 about their sleep and gets the frequency table below. With this much data, a picture is easier to read than a row of numbers:
+A frequency table tells you exactly how many students are in each group. To see the *shape* of the data, try drawing a chart. Here is the frequency table from a school survey of 200 students in year 9 about their sleep.
 
 | Hours of sleep | $5$ | $6$ | $7$ | $8$ | $9$ |
 |---|---|---|---|---|---|
@@ -155,13 +155,13 @@ So the equal split is not sensible: the shop should order more of sizes 39 and 4
 - Bar chart: bar height equals the frequency; all bars have the same width.
 - Line graph: join the points $(x_i, m_i)$; use it only when the values are numbers.
 - Total of the data: $x_1m_1+x_2m_2+\ldots+x_km_k$.
-Back to the form tutor's question: by counting and building a table, thirty jumbled numbers told us how many students sleep enough. One thing to remember: always add the frequencies and compare the total with the sample size.
+To answer the form tutor's question, add the frequencies for the recommended hours of sleep. With the table in front of you, there is no need to count through the whole list again.
 
-A frequency table turns a long list of data into a few easy rows, and a chart shows at a glance which value appears most. Before drawing, check that the frequencies add up to the sample size.
+A frequency table tells you how often each value occurs. On a bar chart, look for the tallest bar to find the most frequent value. Before drawing the chart, check that the frequencies add up to the sample size.
 
 ## Practice
 
-**A question to start with.** Where do you tally each occurrence of a value?
+**A question to start with.** When a value appears again, which row gets another tally mark?
 
 :::exercise
 Suppose the numbers of children in the families of 20 students are:

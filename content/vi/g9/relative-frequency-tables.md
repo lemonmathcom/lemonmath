@@ -10,17 +10,17 @@ minutes: 20
 - Dùng tần số tương đối để so sánh các mẫu dữ liệu có cỡ khác nhau.
 :::
 
-Giả sử trường A khảo sát 300 học sinh và thấy $84$ bạn dùng mạng xã hội hơn 3 giờ mỗi ngày. Trường B khảo sát 180 học sinh và thấy $63$ bạn như vậy. Trường A có nhiều bạn hơn, vậy có phải học sinh trường A "nghiện" mạng xã hội hơn không? Chưa chắc. $84$ trên $300$ và $63$ trên $180$ là hai chuyện khác nhau. Muốn so sánh công bằng, ta cần biết mỗi nhóm chiếm *bao nhiêu phần* của cả mẫu. Con số ấy có tên là tần số tương đối.
+Trường A khảo sát 300 học sinh, trong đó có $84$ bạn dùng mạng xã hội hơn 3 giờ mỗi ngày. Ở trường B, trong 180 học sinh được hỏi, có $63$ bạn dùng mạng xã hội lâu như vậy. Trường A có số bạn vượt mốc này nhiều hơn, nhưng liệu tỉ lệ có cao hơn không? Hãy so sánh $84$ trên $300$ với $63$ trên $180$. Điều ta cần biết là nhóm ấy chiếm *bao nhiêu phần* trong số học sinh được hỏi ở mỗi trường. Tỉ lệ đó gọi là tần số tương đối.
 
 ## Tần số tương đối
 
 ### Khám phá: chia cho cỡ mẫu
 
-Cách đơn giản nhất là chia số bạn dùng mạng xã hội hơn 3 giờ cho số bạn được khảo sát ở mỗi trường.
+Với từng trường, bạn hãy lấy số bạn dùng mạng xã hội hơn 3 giờ mỗi ngày chia cho số học sinh được khảo sát ở chính trường đó.
 
 $$\text{Trường A: } \frac{84}{300}=0{,}28=28\%;\qquad \text{Trường B: } \frac{63}{180}=0{,}35=35\%.$$
 
-Vậy trường B mới là trường có tỉ lệ cao hơn, dù số bạn ít hơn. Con số $28\%$ nói rằng cứ 100 học sinh trường A thì có khoảng 28 bạn dùng mạng xã hội hơn 3 giờ mỗi ngày. Nhờ chia cho cỡ mẫu, hai trường đã nói được cùng một thứ tiếng.
+Bạn có thấy thứ tự hai trường đã đảo ngược không? Trong hai mẫu khảo sát, trường B có ít bạn vượt mốc thời gian ấy hơn nhưng tỉ lệ lại cao hơn. Ở trường A, $28\%$ nghĩa là cứ 100 học sinh được khảo sát thì trung bình có 28 bạn dùng mạng xã hội hơn 3 giờ mỗi ngày.
 
 :::definition Tần số tương đối
 Cho mẫu dữ liệu cỡ $n$ có các giá trị $x_1, x_2, \ldots, x_k$ với tần số $m_1, m_2, \ldots, m_k$.
@@ -178,13 +178,13 @@ Chỗ này nhiều bạn hay nhầm, nên trước khi chia hãy hỏi lại: c�
 - Ngược lại: $m_i=f_i\cdot n$.
 - Biểu đồ cột: chiều cao cột bằng $f_i$. Biểu đồ hình quạt tròn: góc ở tâm $f_i\cdot360^\circ$.
 - So sánh hai mẫu có cỡ khác nhau: dùng tần số tương đối, không dùng tần số.
-Quay lại hai trường ở đầu bài: số bạn nhiều hơn chưa nói lên điều gì, còn tỉ lệ thì có. Bạn hãy làm các bài luyện tập để việc chia cho cỡ mẫu thành thói quen.
+Ở đầu bài, nếu bạn đếm số học sinh dùng mạng xã hội quá mốc thời gian đã nêu, trường A đứng trước. Nếu bạn so sánh tỉ lệ, trường B lại đứng trước. Vì vậy, hãy đọc kĩ xem câu hỏi yêu cầu so sánh số lượng hay tỉ lệ.
 
-Tần số tương đối cho phép so sánh công bằng hai nhóm có số lượng khác nhau. Bạn nhớ kiểm tra tổng các tần số tương đối có bằng một, hay một trăm phần trăm, trước khi vẽ biểu đồ.
+Khi hai nhóm có cỡ mẫu khác nhau, ta có thể so sánh chúng bằng tần số tương đối. Trước khi vẽ biểu đồ, hãy cộng các tần số tương đối chưa làm tròn. Tổng phải bằng một, tức một trăm phần trăm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn đổi tần số thành tần số tương đối, bạn chia cho tổng nào?
+**Gợi ý cho bài đầu.** Bạn có thể tìm cỡ mẫu từ các tần số trong bảng bằng cách nào? Sau đó, bạn sẽ chia mỗi tần số cho số nào?
 
 :::exercise
 Giả sử số con trong 25 gia đình có bảng tần số: giá trị $1, 2, 3, 4$ với tần số lần lượt $7, 12, 5, 1$. Lập bảng tần số tương đối.
