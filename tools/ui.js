@@ -405,7 +405,7 @@ const UI = {
     levelLead: { primary: 'Lớp 1–5 có bài ngắn, nhiều ví dụ và bài luyện để con tự tin từng bước. Bố mẹ chỉ cần ngồi cùng con một ít mỗi ngày.', middle: 'Lớp 6–9 có bài giảng rõ ràng, lời giải chi tiết và bài kiểm tra chỉ đúng chỗ còn hổng. Nền THCS chắc, cấp trên nhẹ hơn.', high: 'Lớp 10–12 có khoá học đầy đủ lời giải, trắc nghiệm và đề thi bấm giờ. Nắm chắc từng chương rồi hãy luyện đề.' },
     featuredG10: 'Các chương Toán lớp 10',
     gradeTitle: (n) => 'Toán lớp ' + n + ': bài học theo chương trình mới',
-    gradeFullLead: (l, c, a, b) => c + ' chương gồm ' + l + ' bài học, mở đầu bằng ' + a + ' và khép lại ở ' + b + ', sắp xếp mạch lạc để theo dõi trọn năm học.',
+    gradeFullLead: (l, c, a, b) => { const p = (s) => s.replace(/\. (\p{Lu})/gu, (m, x) => ': ' + x.toLocaleLowerCase('vi')); return c + ' chương gồm ' + l + ' bài học, mở đầu bằng ' + p(a) + ' và khép lại ở ' + p(b) + ', sắp xếp mạch lạc để theo dõi trọn năm học.'; },
     gradeRoadmapLead: (c) => 'Lộ trình: ' + c + ' chương trong chương trình toán của Việt Nam.',
     gradeFullDesc: (n, l, c) => 'Toán lớp ' + n + ': ' + c + ' chương, ' + l + ' bài học có ví dụ giải chi tiết, hình minh hoạ và bài tập, theo chương trình của Việt Nam.',
     gradeRoadmapDesc: (n, c) => 'Lộ trình ' + c + ' chương của môn Toán lớp ' + n + ' theo chương trình của Việt Nam. Bài học sắp ra mắt.',
