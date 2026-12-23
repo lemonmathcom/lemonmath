@@ -28,7 +28,7 @@ def ghi(p, d):
 class May:
     """Gọi Gemini; hết hạn mức ngày của một mô hình thì chuyển sang mô hình kế tiếp."""
     def __init__(self, client, cfg, st):
-        self.c, self.cfg, self.st, self.lan_cuoi = client, cfg, st, 0
+        self.c, self.cfg, self.st, self.lan_cuoi, self.ban = client, cfg, st, 0, {}
         names = [m.name.split('/')[-1] for m in client.models.list()]
         pick = [m for m in cfg['mo_hinh'] if m in names]
         extra = sorted((n for n in names if re.fullmatch(r'gemini-\d+(\.\d+)?-(flash|hydrogen)', n) and n not in pick), key=lambda n: -float(re.search(r'\d+(\.\d+)?', n)[0]))
@@ -36,9 +36,12 @@ class May:
         if not self.ds: raise SystemExit('Khoá API này không có mô hình phù hợp. Các mô hình có: ' + ', '.join(names[:40]))
     def mo_hinh(self):
         het = self.st.setdefault('het', {})
-        for m in self.ds:
-            if het.get(m) not in (ngay_my(), 'bo'): return m
-        raise HetHanMuc()
+        con = [m for m in self.ds if het.get(m) not in (ngay_my(), 'bo')]
+        if not con: raise HetHanMuc()
+        while True:
+            for m in con:
+                if self.ban.get(m, 0) <= time.time(): return m
+            cho = min(self.ban[m] for m in con) - time.time(); log(f'  Mọi mô hình đang quá tải, nghỉ {int(max(cho, 1) // 60) + 1} phút'); time.sleep(max(cho, 1) + 1)
     def hoi(self, chu, anh=None):
         from google.genai import errors, types
         parts = ([types.Part.from_bytes(data=anh, mime_type='image/png')] if anh else []) + [types.Part.from_text(text=chu)]; loi = cham_ = 0
@@ -56,8 +59,8 @@ class May:
                 if e.code == 429 and re.search(r'PerDay|per day|daily', d, re.I): self.st['het'][m] = ngay_my(); ghi(ST, self.st); log(f'  Hết hạn mức hôm nay của {m}, chuyển mô hình khác'); continue
                 if e.code == 429 or e.code >= 500:
                     loi += 1
-                    if loi > 6: self.st['het'][m] = ngay_my(); loi = 0; log(f'  {m} quá tải nhiều lần, chuyển mô hình khác'); continue
-                    s = re.search(r'retryDelay"?\s*:\s*"?(\d+)', d); n = int(s[1]) + 3 if s else 30 * loi; log(f'  Gemini báo bận ({e.code}), nghỉ {n} giây'); time.sleep(n); continue
+                    if loi >= 2: self.ban[m] = time.time() + 1200; loi = 0; log(f'  {m} đang quá tải, dùng mô hình khác, 20 phút sau thử lại'); continue
+                    s = re.search(r'retryDelay"?\s*:\s*"?(\d+)', d); n = int(s[1]) + 3 if s else 15; log(f'  Gemini báo bận ({e.code}), nghỉ {n} giây'); time.sleep(n); continue
                 if e.code == 404: self.st['het'][m] = 'bo'; continue
                 raise
             except QuaLau: raise
