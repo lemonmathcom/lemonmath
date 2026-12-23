@@ -39,7 +39,7 @@ const lemonmathBank = fs.existsSync(lemonmathFile) ? JSON.parse(fs.readFileSync(
 // Same shape, several files: school outlines split by hand (decuong) and documents turned into questions by the
 // Gemini program on the owner's computer (tailieu, imported with tools/qa/gemini_nhap.py).
 const outlineBank = { documents: {}, questions: [] };
-for (const name of ['question-bank-decuong.json', 'question-bank-tailieu.json']) {
+for (const name of ['question-bank-decuong.json', 'question-bank-tailieu.json', 'question-bank-thpt-2026.json']) {
   const file = path.join(__dirname, '..', 'data', name);
   if (!fs.existsSync(file)) continue;
   const part = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -776,7 +776,7 @@ function lemonmathQuestions(grades) {
 // "href", its link opens the lesson. A variant ("variant": true) is Lemonmath's own question: it is filed under its
 // lesson like the questions written for the bank, so the teacher tools do not credit the school for it.
 // Pictures: only figures drawn for these questions, /assets/img/ngan-hang/<name>.svg with a width.
-const OUTLINE_IMG = /^<img src="\/assets\/img\/ngan-hang\/[a-z0-9-]+\.svg" alt="[^"<>]+" width="\d+">$/;
+const OUTLINE_IMG = /^<img src="\/assets\/img\/ngan-hang\/[a-z0-9-]+\.(?:svg|png|jpg)" alt="[^"<>]+" width="\d+">$/;
 
 function outlineQuestions(grades) {
   const index = new Map();

@@ -3000,6 +3000,15 @@ function stackLatePages(dir) {
     fs.writeFileSync(file, withFractionStyle(stacked));
   });
 }
+/* The exam pages that do not go through shell(): share image and tags, so a link sent on Zalo or Facebook shows a picture. */
+function shareTagsForLatePages() {
+  const { withShareTags } = require('./share/cards');
+  [...htmlFiles(path.join(OUT, 'vi/on-hk1')), ...htmlFiles(path.join(OUT, 'vi/lich-su-toan-hoc/y-nghia-cac-buoc-tien'))].forEach((file) => {
+    const html = fs.readFileSync(file, 'utf8');
+    const tagged = withShareTags(html, path.relative(OUT, path.dirname(file)).split(path.sep).join('/'), site.url);
+    if (tagged !== html) fs.writeFileSync(file, tagged);
+  });
+}
 function slimPages() {
   const sum = (rows) => rows.reduce((a, r) => [a[0] + r[0], a[1] + r[1], a[2] + r[2]], [0, 0, 0]);
   const mb = (b) => (b / 1048576).toFixed(1) + ' MB';
@@ -3296,6 +3305,8 @@ async function main() {
   require('./hn18/render')(OUT, ANALYTICS);
   urls.push(...require('./hn18/render').sitemap(OUT));
   stackLatePages('vi/on-hk1');
+  for (const g of ['5', '9', '12']) urls.push({lang: 'vi', dir: 'vi/on-hk1/luyen-2026/' + g, altDir: null}); // 23/12/2026: the 30 practice papers were in no sitemap
+  shareTagsForLatePages();
   writeSitemap();
   writeLlms();
   const size = sizeFuse();

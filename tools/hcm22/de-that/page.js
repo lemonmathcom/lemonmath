@@ -48,13 +48,14 @@ ${q.map((r, i) => `<article id="c${i + 1}"><h2>${esc(r.label)}${r.points ? ' <sm
 <footer><p>Nguồn đề: ${p.links.map((l, i) => `<a href="${esc(l)}" rel="nofollow noopener">nguồn ${i + 1}</a>`).join(' · ')}</p>
 <p>Cập nhật ${new Date(p.updated).toLocaleString('vi-VN', {timeZone: 'Asia/Ho_Chi_Minh'})} · <a href="/vi/lien-he/">Báo lỗi kèm lớp${p.code ? ', mã đề' : ''} và số câu</a></p>
 <p><a href="../../${g}/">Luyện thêm 10 đề ôn Toán ${g} theo cấu trúc TP.HCM</a></p></footer>`;
-  return {title, body, short: `Đề kiểm tra học kì 1 Toán lớp ${g} TP.HCM 2026${p.code ? ' mã ' + p.code : ''} có lời giải`};
+  return {title, body, short: `Đề kiểm tra học kì 1 Toán lớp ${g} TP.HCM 2026${p.code ? ' mã ' + p.code : ''} có lời giải`,
+    about: `Đề kiểm tra học kì 1 Toán lớp ${g} TP.HCM ngày ${DATE}${p.code ? ', mã đề ' + p.code : ''}, kèm đáp án và lời giải tham khảo từng câu của Lemonmath.`};
 }
 
-function html(siteUrl, dir, {title, body, short}, analytics) {
+function html(siteUrl, dir, {title, body, short, about}, analytics) {
   const url = `${siteUrl}/${ROOT}/${dir}`;
   return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(short || title)} | Lemonmath</title><link rel="canonical" href="${url}"><meta property="og:title" content="${esc(short || title)}"><meta property="og:url" content="${url}">
+<title>${esc(short || title)} | Lemonmath</title><meta name="description" content="${esc(about)}"><link rel="canonical" href="${url}"><meta property="og:title" content="${esc(short || title)}"><meta property="og:url" content="${url}">
 <style>body{max-width:46rem;margin:auto;padding:1rem;color:#18352f;font:1.1rem/1.6 system-ui;overflow-wrap:anywhere}h1{font-size:1.6rem;line-height:1.3}h2{font-size:1.15rem}a,strong{color:#086353}nav{display:flex;flex-wrap:wrap;gap:.5rem}nav a{background:#eef7ed;padding:.6rem;border-radius:.5rem}article{border-top:1px solid #bfd8cd;padding:.8rem 0}.q{white-space:pre-line}details{background:#eef7f2;padding:.7em;border-radius:.6em;margin:.8em 0}summary{cursor:pointer;font-weight:650;color:#075b4b}.note{background:#fff7d2;border-radius:10px;padding:.6rem .9rem}@media print{nav,footer{display:none}}</style>${analytics}</head>
 <body><a href="/vi/">Lemonmath</a> · <a href="${dir ? '../' : '../'}">${dir ? 'Chọn lớp' : 'Đề ôn TP.HCM'}</a><main><h1>${esc(title)}</h1>${body}</main></body></html>`;
 }
@@ -67,6 +68,7 @@ module.exports = function publish(out, analytics = '', siteUrl = 'https://lemonm
   const write = (d, s) => { const t = path.join(out, ROOT, d); fs.mkdirSync(t, {recursive: true}); fs.writeFileSync(path.join(t, 'index.html'), s); };
   const pages = papers.map(p => [p.grade + '/', gradePage(p)]);
   write('', html(siteUrl, '', {title: `${EXAM} – Môn Toán – ${ISSUER} – ${DATE}`, short: 'Đề Toán học kì 1 TP.HCM 2026 lớp 5, 9, 12 và lời giải',
+    about: `Đề kiểm tra học kì 1 môn Toán TP.HCM ngày ${DATE} (lớp ${papers.map(p => p.grade).sort((a, b) => a - b).join(', ')}), kèm đáp án và lời giải tham khảo từng câu của Lemonmath.`,
     body: `<p>Chọn lớp để xem đề và lời giải tham khảo từng câu.</p><nav>${pages.map(([d, p]) => `<a href="${d}">${esc(p.short)}</a>`).join('')}</nav>`}, analytics));
   for (const [d, p] of pages) write(d, html(siteUrl, d, p, analytics));
   return [ROOT, ...pages.map(([d]) => ROOT + '/' + d.replace(/\/$/, ''))];
