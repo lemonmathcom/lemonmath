@@ -1,7 +1,7 @@
 ---
 title: Học toán không cần mạng
 description: Lưu bài học, lời giải, trắc nghiệm và đề thi Toán lớp 1–12 để mở khi không có mạng.
-lead: Chọn lớp và bấm Tải về. Đợi tải xong, tắt Wi-Fi và dữ liệu di động rồi mở lại bài trên chính máy này.
+lead: Chọn lớp và bấm Tải về, đợi tải xong rồi tắt mạng, bạn vẫn mở lại được bài trên chính máy này.
 ---
 
 Ngày mai bạn cần học ở nơi không có mạng? Khi còn kết nối, mở chương cần dùng và bấm **Tải chương này**. Trước khi đi, thử ngắt mạng rồi mở lại một bài trong chương.

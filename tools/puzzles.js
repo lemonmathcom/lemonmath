@@ -14,7 +14,7 @@ const path = require('path');
 const LIST = { vi: 'cac-tuan-truoc', en: 'past-weeks' };
 const TEXT = {
   vi: { listTitle: 'Các tuần trước của Câu đố tuần', listDesc: 'Tất cả Câu đố tuần của Lemonmath kèm lời giải đầy đủ. Mỗi câu đố ai cũng bắt đầu được, ai thích thì đi xa đến đâu cũng được.',
-    lead: 'Mỗi tuần Lemonmath đăng một câu đố toán vui, lời giải mở vào tuần sau. Ở đây bạn tìm lại được mọi câu đố đã qua, kèm lời giải.',
+    lead: 'Mọi câu đố toán vui hằng tuần của Lemonmath đều lưu ở đây, kèm lời giải. Thử tự nghĩ vài phút rồi hãy mở đáp án nhé.',
     now: 'Tuần này', past: 'Các tuần đã qua', none: 'Câu đố của tuần trước sẽ được lưu ở đây khi câu đố mới lên trang.',
     link: 'Xem các tuần trước', back: 'Câu đố tuần này', all: 'Tất cả các tuần', week: (w) => 'Tuần bắt đầu ' + w.split('-').reverse().join('/') },
   en: { listTitle: 'Past weekly puzzles', listDesc: 'Every Lemonmath weekly puzzle with full solutions. Anyone can make a start, and keen solvers can go as far as they like.',

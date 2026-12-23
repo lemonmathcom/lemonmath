@@ -91,7 +91,7 @@
       },
       "short": {
         "en": "Big countdown or stopwatch for the projector, with a progress bar and a gentle alarm.",
-        "vi": "Đếm ngược hoặc bấm giờ chữ số lớn cho màn chiếu, có thanh tiến trình và chuông báo nhẹ."
+        "vi": "Đồng hồ đếm ngược và bấm giờ chữ số lớn cho màn chiếu, có thanh tiến trình cùng chuông báo nhẹ. Rất tiện để giữ nhịp làm bài và thảo luận cả lớp."
       },
       "kw": {
         "en": [
@@ -133,7 +133,7 @@
       },
       "short": {
         "en": "Fair random picks from your class list, with a spinning wheel, no repeats and a history.",
-        "vi": "Gọi tên công bằng từ danh sách lớp, có vòng quay, không gọi trùng và lưu lịch sử."
+        "vi": "Vòng quay gọi tên công bằng từ danh sách lớp, không gọi trùng và có lưu lịch sử. Giúp tiết học hào hứng hơn mà học sinh nào cũng được tham gia."
       },
       "kw": {
         "en": [
@@ -175,7 +175,7 @@
       },
       "short": {
         "en": "Split the class into balanced random groups, rename them and move students around.",
-        "vi": "Chia lớp thành các nhóm ngẫu nhiên cân bằng, đặt tên nhóm và đổi chỗ học sinh."
+        "vi": "Chia lớp thành các nhóm ngẫu nhiên cân bằng, đặt tên nhóm và đổi chỗ linh hoạt. Thầy cô đỡ tốn thời gian xếp nhóm để tập trung vào bài giảng."
       },
       "kw": {
         "en": [
@@ -209,7 +209,7 @@
       },
       "short": {
         "en": "Square, dot, triangle and exercise-book paper, Oxy grids, polar grids and unit circles, ready to print or save as PDF.",
-        "vi": "Giấy ô vuông, ô li, chấm, tam giác, hệ trục Oxy, lưới cực, đường tròn lượng giác: in ngay hoặc lưu PDF."
+        "vi": "Giấy ô vuông, ô li, chấm, tam giác, hệ trục Oxy, lưới cực, đường tròn lượng giác để in ngay hoặc lưu PDF. Giấy chuẩn giúp hình vẽ gọn đẹp hơn."
       },
       "added": "2026-12-01",
       "slug": {
@@ -269,7 +269,7 @@
       },
       "short": {
         "en": "Draw several functions at once with sliders, a table of values, roots and intersections; zoom, trace and save the picture.",
-        "vi": "Vẽ nhiều hàm số cùng lúc, có thanh trượt tham số, bảng giá trị, nghiệm và giao điểm; phóng to, dò điểm và lưu ảnh."
+        "vi": "Vẽ nhiều hàm số cùng lúc, có thanh trượt tham số, bảng giá trị, nghiệm, giao điểm và lưu ảnh. Kéo thanh trượt để thấy đồ thị đổi dáng."
       },
       "kw": {
         "en": [
@@ -361,7 +361,7 @@
       },
       "short": {
         "en": "Four moving pictures for calculus: Riemann sums, f with f′ and f″, slope fields with Euler's method, and Taylor polynomials.",
-        "vi": "Bốn hình động cho giải tích: tổng Riemann, đồ thị f cùng f′ và f″, trường hướng với phương pháp Euler, đa thức Taylor."
+        "vi": "Bốn hình động cho giải tích: tổng Riemann, f cùng f′ và f″, trường hướng với phương pháp Euler, đa thức Taylor. Nhìn hình, công thức dễ hiểu hơn."
       },
       "kw": {
         "en": [
@@ -442,7 +442,7 @@
       },
       "short": {
         "en": "Type formulas with a maths keyboard, copy LaTeX or MathML, or save the formula as an SVG or PNG picture.",
-        "vi": "Gõ công thức bằng bàn phím toán, chép mã LaTeX, MathML hoặc lưu công thức thành ảnh SVG, PNG."
+        "vi": "Gõ công thức bằng bàn phím toán rồi chép mã LaTeX, MathML hoặc lưu ảnh SVG, PNG. Giúp học sinh và thầy cô trình bày lời giải sáng rõ, chuẩn đẹp."
       },
       "added": "2026-12-01",
       "slug": {
@@ -497,7 +497,7 @@
       },
       "short": {
         "en": "Add, subtract, multiply, divide, simplify and compare fractions, with every step explained and a picture.",
-        "vi": "Cộng, trừ, nhân, chia, rút gọn, quy đồng, so sánh phân số, có lời giải từng bước và hình minh hoạ."
+        "vi": "Cộng, trừ, nhân, chia, rút gọn, quy đồng và so sánh phân số kèm lời giải từng bước và hình minh hoạ. Dùng để hiểu rõ bản chất từng phép biến đổi."
       },
       "added": "2026-12-01",
       "slug": {
@@ -591,7 +591,7 @@
       },
       "short": {
         "en": "Toss coins, roll dice, draw balls and spin a spinner up to 10,000 times, and watch relative frequency settle towards the probability.",
-        "vi": "Tung đồng xu, gieo xúc xắc, rút bóng, quay vòng quay tới 10 000 lần và xem tần số tương đối tiến dần về xác suất."
+        "vi": "Tung đồng xu, gieo xúc xắc, rút bóng, quay vòng quay tới 10 000 lần để thấy tần số tương đối tiến dần về xác suất. Xác suất hiện ra trước mắt."
       },
       "added": "2026-12-01",
       "slug": {
@@ -679,7 +679,7 @@
       },
       "short": {
         "en": "Build variation tables and sign charts the textbook way, with arrows, infinity and undefined points; copy into Word or save as PNG, SVG or PDF.",
-        "vi": "Lập bảng biến thiên, bảng xét dấu đúng kiểu sách giáo khoa, có mũi tên, vô cực, điểm không xác định; chép vào Word hoặc lưu PNG, SVG, PDF."
+        "vi": "Lập bảng biến thiên, bảng xét dấu đúng chuẩn sách giáo khoa để chép vào Word hoặc lưu PNG, SVG, PDF. Rất gọn khi bạn soạn bài hay trình bày lời giải."
       },
       "added": "2026-12-01",
       "slug": {
@@ -769,7 +769,7 @@
       },
       "short": {
         "en": "Build a maths worksheet from the question bank. Work online, share a link or download a PDF.",
-        "vi": "Tạo phiếu Toán từ ngân hàng đề. Làm trực tuyến, chia sẻ liên kết hoặc tải PDF."
+        "vi": "Soạn phiếu bài Toán từ ngân hàng đề để làm trực tuyến, gửi liên kết hoặc tải PDF. Thầy cô giao bài nhẹ nhàng, học sinh mở ra làm được ngay."
       },
       "added": "2026-12-01",
       "slug": {
@@ -870,7 +870,7 @@
       },
       "short": {
         "en": "Practise questions by grade, topic and difficulty. Submit to see your score and a worked solution for every question.",
-        "vi": "Tự luyện theo lớp, chủ đề và độ khó. Nộp bài để xem điểm và lời giải từng câu."
+        "vi": "Chọn lớp, chủ đề và độ khó để tự luyện, nộp bài xong xem ngay điểm và lời giải từng câu. Luyện vừa sức giúp bạn tiến bộ đều đặn mỗi ngày."
       },
       "added": "2026-12-01",
       "slug": {
@@ -954,7 +954,7 @@
       },
       "short": {
         "en": "A board for the lesson: pen with pressure, dynamic geometry you can drag (measures update), formulas, graphs, pictures, several pages; save, PDF, print.",
-        "vi": "Bảng viết cho tiết học: bút có lực nhấn, dựng hình học kéo được (số đo tự đổi), công thức, đồ thị, chèn ảnh, nhiều trang; lưu, xuất PDF, in."
+        "vi": "Bảng viết cho tiết học: bút có lực nhấn, hình học kéo được và số đo tự đổi, công thức, đồ thị, chèn ảnh, nhiều trang; lưu, xuất PDF hoặc in."
       },
       "added": "2026-12-01",
       "slug": {

@@ -65,7 +65,7 @@ const questionBankText = {
     // no counts in the lead (17/12/2026): "934 đề thi, tài liệu · 387 bài học" here read as a contradiction of the home page's
     // "903 đề thi · 489 bài học", which count other things; the number of questions shows under the filters
     lead: (count, lessons = 0) => lessons
-      ? 'Câu hỏi có đáp án và lời giải, lấy từ đề thi, tài liệu của các trường và bài học Toán lớp 1–12.'
+      ? 'Câu hỏi có đáp án và lời giải, lấy từ đề thi, tài liệu các trường và bài học lớp 1–12, để bạn luyện đúng phần còn yếu.'
       : `Câu hỏi từ ${count} đề thi và tài liệu Toán lớp 6–12.`,
     grade: 'Lớp', lesson: 'Bài học', type: 'Dạng câu', level: 'Mức độ', all: 'Tất cả',
     selected: '{count} mục đã chọn', clearChoices: 'Bỏ chọn trong nhóm',

@@ -25,7 +25,7 @@ const WORDS = {
     title: 'Đề thi thử Toán', paper: (exam) => 'Đề thi thử Toán · ' + exam,
     time: (minutes) => minutes + ' phút', practice: 'thời lượng luyện phần Toán',
     answers: 'Bảng đáp án', solutions: 'Lời giải chi tiết',
-    lead: 'Chọn kì thi để làm bài có bấm giờ. Sau khi nộp, xem điểm và lời giải từng câu.',
+    lead: 'Chọn kì thi, làm đề bấm giờ rồi xem điểm và lời giải từng câu. Tập đúng giờ để vào phòng thi thật bình tĩnh.',
     dataset: (first, last) => 'Dữ kiện dùng cho câu ' + first + '–' + last,
     start: 'Bắt đầu làm bài', submit: 'Nộp bài', timeLeft: 'Thời gian còn lại',
     help: 'Đồng hồ bắt đầu khi bạn bấm nút. Hệ thống tự nộp khi hết giờ. Bạn có thể tải lại trang để tiếp tục bài đang làm.',

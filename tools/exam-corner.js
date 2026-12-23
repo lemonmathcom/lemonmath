@@ -37,14 +37,14 @@ const EXAMS = [
   {
     id: 'vao-10', slug: 'vao-10', grade: 9, chapter: 'exam-prep-grade10', you: 'bạn',
     name: 'Ôn thi vào lớp 10', short: 'Thi vào lớp 10', card: 'Lớp 9',
-    lead: 'Chọn tỉnh, thành nơi bạn thi để xem đề thi trông thế nào, còn bao nhiêu ngày và hôm nay nên ôn gì.',
+    lead: 'Chọn tỉnh, thành nơi bạn thi để xem cấu trúc đề, số ngày còn lại và việc nên ôn hôm nay. Mỗi ngày một phần nhỏ là đủ.',
     description: 'Góc ôn thi vào lớp 10 môn Toán: cấu trúc đề theo từng tỉnh, đếm ngược đến ngày thi, việc nên làm mỗi ngày, đề tự luận tự chấm theo barem.',
     noDate: 'Lịch thi năm 2027 chưa được công bố. Chọn tỉnh, thành hoặc nhập ngày thi khi Sở công bố.'
   },
   {
     id: 'tot-nghiep', slug: 'tot-nghiep-thpt', grade: 12, chapter: 'exam-prep-thpt', you: 'bạn',
     name: 'Ôn thi tốt nghiệp THPT', short: 'Thi tốt nghiệp THPT', card: 'Lớp 12',
-    lead: 'Còn bao nhiêu ngày, hôm nay nên ôn gì, và muốn đạt điểm mục tiêu thì cần làm đúng bao nhiêu câu ở mỗi phần.',
+    lead: 'Xem số ngày còn lại, việc nên ôn hôm nay và số câu cần đúng mỗi phần cho điểm mục tiêu. Chắc từng bước nhỏ là đến đích.',
     description: 'Góc ôn thi tốt nghiệp THPT môn Toán 2027: đếm ngược đến ngày thi dự kiến 11/6/2027, việc nên làm mỗi ngày, tính điểm theo ba phần của đề.',
     date: '2027-06-11',
     dateNote: 'Ngày thi dự kiến 11–12/6/2027 theo Bộ GD&ĐT (' + linkText(SRC.tn2027) + ').'
@@ -52,7 +52,7 @@ const EXAMS = [
   {
     id: 'lop-6', slug: 'len-lop-6', grade: 5, chapter: 'g5-ready-for-grade6', you: 'em',
     name: 'Sẵn sàng lên lớp 6', short: 'Lên lớp 6', card: 'Lớp 5',
-    lead: 'Em ôn lại những gì quan trọng nhất của tiểu học, để bước vào lớp 6 thật vững vàng và tự tin.',
+    lead: 'Em ôn lại những điều quan trọng nhất của tiểu học để vào lớp 6 thật tự tin. Bố mẹ có thể cùng con ôn nhẹ nhàng mỗi tối.',
     description: 'Góc ôn tập cuối lớp 5 môn Toán: ôn số, phân số, số thập phân, hình học và chuyển động, kèm việc nên làm mỗi ngày và lời khuyên cho bố mẹ.',
     noDate: 'Nếu em dự khảo sát vào một trường THCS, nhập ngày khảo sát để Lemon đếm ngược cùng em.'
   }
@@ -342,7 +342,7 @@ module.exports = function examCorner(ctx) {
     const pack = {
       'vao-10': {
         title: 'Tuần cuối và ngày thi vào lớp 10',
-        lead: 'Một trang để in và dán ở góc học tập. Bảy ngày cuối không phải lúc học dạng mới, mà là lúc giữ sức và làm chắc những gì bạn đã có.',
+        lead: 'Một trang gọn để bạn in và dán ở góc học tập. Bảy ngày cuối không dành cho dạng mới mà để giữ sức và làm chắc phần bạn đã có.',
         time: ['Năm phút đầu đọc lướt cả đề, đánh dấu bài chắc chắn làm được.', 'Làm các bài quen trước: thống kê, rút gọn biểu thức, giải phương trình và hệ.', 'Bài hình: vẽ hình to, rõ, đúng giả thiết trước khi chứng minh. Ý khó nhất để sau cùng.', 'Bài tối ưu hoặc bài thực tế cuối đề: viết được bước nào, ghi bước đó.', 'Mười phút cuối: đọc lại câu hỏi từng ý và soát kết luận, đơn vị.'],
         slips: ['Quên điều kiện xác định khi rút gọn biểu thức chứa căn.', 'Dùng định lí Viète mà chưa kiểm tra phương trình có nghiệm.', 'Đặt ẩn nhưng không nêu điều kiện, rồi quên đối chiếu nghiệm với điều kiện.', 'Giải ra nghiệm mà không trả lời đúng câu hỏi của bài toán thực tế.', 'Thiếu đơn vị, hoặc làm tròn sai so với yêu cầu của đề.', 'Vẽ hình nhỏ, sai giả thiết, nên nhìn nhầm quan hệ.', 'Chép sai số hay dấu khi chuyển từ nháp vào bài.', 'Bỏ trống cả bài khi chỉ vướng một ý, dù các ý trước làm được.'],
         more: [L('exam-day-strategy', 'Chiến thuật trong phòng thi'), L('calm-under-pressure', 'Giữ bình tĩnh: giấc ngủ, căng thẳng và phong độ')],
@@ -350,7 +350,7 @@ module.exports = function examCorner(ctx) {
       },
       'tot-nghiep': {
         title: 'Tuần cuối và ngày thi tốt nghiệp THPT',
-        lead: 'Một trang để in và dán ở góc học tập. Bảy ngày cuối không phải lúc học dạng mới, mà là lúc giữ sức và làm chắc những gì bạn đã có.',
+        lead: 'Một trang gọn để bạn in và dán ở góc học tập. Bảy ngày cuối không dành cho dạng mới mà để giữ sức và làm chắc phần bạn đã có.',
         time: ['Phần I trước, không bỏ trống câu nào vì chọn sai không bị trừ điểm.', 'Phần II: đọc kĩ phần dẫn chung, tính sẵn những gì dùng nhiều lần, xét từng ý độc lập.', 'Phần III: làm tròn đúng yêu cầu ở bước cuối; mỗi dấu trừ, dấu phẩy chiếm một ô.', 'Câu nào quá ba phút chưa ra hướng, đánh dấu rồi đi tiếp, lượt hai quay lại.', 'Mười phút cuối: soát phiếu, mã đề và những câu còn trống.'],
         slips: ['Ghi đáp số Phần III quá 4 kí tự, hoặc quên làm tròn theo đề.', 'Làm tròn ở bước giữa, khiến kết quả cuối lệch.', 'Đọc lướt chữ nhỏ ở câu đúng/sai: "phân biệt", "trên khoảng", "lớn nhất", đơn vị.', 'Nhầm giá trị cực đại với điểm cực đại.', 'Tìm giá trị lớn nhất mà quên xét hai đầu mút của đoạn.', 'Quên điều kiện của logarit hoặc mẫu số.', 'Tô phiếu sai, tẩy chưa sạch khi đổi đáp án.', 'Dành quá nhiều thời gian cho một câu khó ở Phần III.'],
         more: [L('exam-format-strategy', 'Cấu trúc đề thi và cách làm bài'), L('exam-day-strategy', 'Chiến thuật trong phòng thi'), L('calm-under-pressure', 'Giữ bình tĩnh: giấc ngủ, căng thẳng và phong độ')],
@@ -358,7 +358,7 @@ module.exports = function examCorner(ctx) {
       },
       'lop-6': {
         title: 'Tuần cuối trước khi lên lớp 6',
-        lead: 'Một trang để em và bố mẹ cùng đọc. Những ngày cuối, mình ôn nhẹ nhàng những gì đã học và giữ tinh thần thật thoải mái.',
+        lead: 'Một trang để em và bố mẹ cùng đọc trong những ngày cuối. Mình ôn nhẹ điều đã học và giữ lòng thật thoải mái nhé.',
         time: ['Đọc kĩ đề, gạch chân điều đề hỏi.', 'Làm câu dễ trước, câu khó để sau.', 'Viết phép tính và đơn vị đầy đủ.', 'Còn thời gian thì thử lại kết quả bằng một phép tính ngược.'],
         slips: ['Quên đổi về cùng đơn vị trước khi tính.', 'Nhầm chu vi với diện tích.', 'Đặt dấu phẩy sai khi nhân, chia số thập phân.', 'Quên quy đồng mẫu số trước khi cộng, trừ phân số.', 'Trong bài chuyển động, nhầm thời gian đi với giờ đến.', 'Trả lời thiếu, không ghi đáp số.'],
         more: [a(d, journeyDir(lang), 'Sổ lỗi sai', '#mistakes')],

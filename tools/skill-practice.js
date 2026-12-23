@@ -76,7 +76,7 @@ function lessonLinks(lesson) {
 }
 
 function practiceBody() {
-  return '<header class="gradehead"><div><h1>Luyện Toán theo kỹ năng</h1><p class="lead">Thực hành từng bước, thao tác trên hình và tự đối chiếu bài tự luận với lời giải.</p></div></header>'+
+  return '<header class="gradehead"><div><h1>Luyện Toán theo kỹ năng</h1><p class="lead">Luyện từng bước, thao tác ngay trên hình và tự đối chiếu bài tự luận với lời giải. Hiểu mạch giải sẽ bớt lỗi vặt.</p></div></header>'+
     '<div class="prose sp-body" data-skill-practice="'+url+'bai-luyen.json">'+
     '<p><a href="#ha-noi">Đề tự luận vào 10 Hà Nội</a> · <a href="#tp-hcm">Đề tự luận vào 10 TP.HCM</a></p>'+
     '<p data-skill-status role="status">Đang tải bài luyện…</p><noscript><p>Bật JavaScript để làm bài.</p></noscript>'+

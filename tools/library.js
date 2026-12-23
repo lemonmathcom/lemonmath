@@ -25,7 +25,7 @@ const pastPapersText = {
     shown: (shown, total) => `${shown} of ${total} exam papers`
   },
   vi: {
-    lead: 'Tìm đề Toán lớp 6–12, đề vào lớp 10 và đề tốt nghiệp THPT. Xem nhanh PDF hoặc mở trang nguồn.',
+    lead: 'Tổng hợp đề Toán lớp 6–12, đề vào lớp 10 và đề tốt nghiệp THPT để bạn xem nhanh PDF hoặc mở trang nguồn đối chiếu.',
     search: 'Tìm theo trường, tỉnh hoặc năm',
     admissionGrade: 'Tuyển sinh lớp 10',
     count: (n) => `${n} đề thi`,
@@ -82,7 +82,7 @@ const libraryText = {
   },
   vi: {
     nav: 'Thư viện', title: 'Thư viện tài liệu Toán',
-    lead: 'Tìm đề, phiếu bài tập, chuyên đề và đề cương theo lớp hoặc kì thi.',
+    lead: 'Tìm đề thi, phiếu bài tập, chuyên đề và đề cương sắp xếp gọn theo từng lớp và từng kì thi bạn cần ôn.',
     filters: 'Lọc tài liệu', grade: 'Lớp', gradeName: (n) => 'Lớp ' + n,
     allGrades: 'Tất cả', type: 'Loại tài liệu', allTypes: 'Tất cả', clear: 'Xóa bộ lọc',
     period: 'Thời điểm luyện tập', allPeriods: 'Tất cả', purpose: 'Mục đích ôn tập',

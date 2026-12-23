@@ -2009,8 +2009,8 @@ const HANDBOOKS = { vi: [], en: [] };
 const HB_PLAN = (() => { const f = path.join(ROOT, 'data', 'handbooks.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).handbooks || [] : []; })();
 const HB_TEXT = {
   vi: { nav: 'Cẩm nang chuyên đề', navDesc: 'Kiến thức hệ thống, các dạng toán, bài luyện có lời giải', title: 'Cẩm nang Toán theo chuyên đề',
-    lead: 'Mỗi cẩm nang gói gọn một chuyên đề: kiến thức cần nhớ được hệ thống lại, các dạng toán thường gặp kèm phương pháp và ví dụ giải chi tiết, những lỗi hay mắc, rồi bài luyện tập có lời giải đầy đủ để bạn tự đối chiếu. Đọc trên web hoặc tải bản PDF để in.',
-    how: 'Cách dùng hiệu quả: đọc phần kiến thức, che lời giải và thử tự làm từng ví dụ, làm hết bài luyện tập rồi mới mở lời giải, ghi lỗi sai vào sổ.',
+    lead: 'Mỗi cẩm nang gói trọn một chuyên đề: kiến thức cốt lõi, dạng toán hay gặp, lỗi dễ mắc và bài luyện có lời giải để bạn đọc ngay hoặc in PDF. Hãy tự làm trước khi mở đáp án, vì hiểu sâu một dạng luôn quý hơn lướt qua mười dạng.',
+    how: 'Đọc phần cần nhớ, che lời giải và tự thử từng ví dụ, làm hết bài luyện rồi mới đối chiếu. Ghi lại lỗi sai để lần sau tránh.',
     gradeH: (n) => 'Toán lớp ' + n, levels: { primary: 'Tiểu học', middle: 'Trung học cơ sở', high: 'Trung học phổ thông' },
     read: 'Đọc cẩm nang', pdf: 'Tải PDF để in', count: (n, all) => n + '/' + all + ' cẩm nang đã có', soon: 'Đang soạn', all: 'Tất cả cẩm nang', lesson: 'Bài học của chương', review: 'Ôn tập chương',
     chapterLink: 'Cẩm nang chuyên đề', chapterNote: 'kiến thức hệ thống, dạng toán và bài luyện có lời giải', prev: 'Cẩm nang trước', next: 'Cẩm nang tiếp theo',

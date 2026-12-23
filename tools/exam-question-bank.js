@@ -163,7 +163,7 @@ function examBankPages(lang, root, examRoot, journeyUrl, schoolMocks) {
   });
 
   const collectionLead = lang === 'vi'
-    ? 'Chọn kì thi để mở 125 câu luyện theo chủ đề. Mỗi câu có đáp án và lời giải. Dạng câu được tham khảo từ đề minh họa và hướng dẫn của các đơn vị tổ chức.'
+    ? 'Chọn kì thi để mở 125 câu luyện theo chủ đề, có đáp án và lời giải, dạng câu theo đề minh họa của đơn vị tổ chức. Nên làm chủ đề còn yếu trước.'
     : 'Choose an exam to browse 125 questions by topic. Each has an answer and a worked solution. Question formats draw on the organisers’ samples and guidance.';
   pages.push({
     suffix: collectionId, title: collectionTitle[lang], description: collectionLead,

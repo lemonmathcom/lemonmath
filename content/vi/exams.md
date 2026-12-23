@@ -1,7 +1,7 @@
 ---
 title: Ôn thi Toán: từ thi vào 10 đến SAT, AP, IB
 description: Ôn thi Toán cho kì thi đánh giá năng lực, thi vào lớp 10, tốt nghiệp THPT, SAT, ACT, AP, IB và IGCSE. Có bài tập kèm lời giải.
-lead: Chọn kì thi để xem lộ trình, ví dụ mẫu và đề luyện có lời giải.
+lead: Chọn kì thi để xem lộ trình ôn, ví dụ mẫu và đề luyện có lời giải. Thấy rõ toàn cảnh, việc ôn sẽ gọn hơn.
 ---
 
 ## Mỗi kì thi được ôn như thế nào?
