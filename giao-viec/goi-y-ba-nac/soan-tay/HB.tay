@@ -1,0 +1,502 @@
+#001
+C Tại $x=-1$ căn bằng $0$ nên hàm số vẫn xác định. Đầu mút này phải được lấy.
+#006
+1 Đề hỏi khoảng đồng biến. Trong bảng, đó là phần mũi tên đi lên hay đi xuống?
+2 Khoảng đồng biến đọc ở dòng $x$. Dòng $f(x)$ chỉ cho biết giá trị của hàm số.
+3 Tìm chỗ mũi tên đổi từ đi xuống sang đi lên. Nhìn thẳng lên dòng $x$ để đọc hoành độ tại đó.
+A Số $1$ là giá trị nhỏ nhất của hàm số, nằm ở dòng $f(x)$. Đầu mút của khoảng phải lấy ở dòng $x$.
+C Ở phía trái của bảng, mũi tên đi xuống. Số $1$ cũng là giá trị của $f(x)$ chứ không phải của $x$.
+D Trên khoảng này mũi tên đi xuống nên hàm số nghịch biến.
+#010
+2 Phân thức đòi mẫu khác $0$, căn bậc hai đòi biểu thức dưới căn không âm. Đa thức không có hai chỗ ấy.
+#019
+C Lấy $x=0$ trong khoảng này. Khi đó $x-1=-1<0$ nên căn không xác định.
+#021
+C Tại $x=\dfrac{5}{2}$ căn ở tử bằng $0$, còn mẫu khác $0$. Hàm số vẫn xác định nên phải lấy đầu mút này.
+#022
+1 Biểu thức dưới căn phải không âm. Bạn nên đưa nó về một phân thức trước khi xét dấu.
+2 Quy đồng: $\dfrac{3x+5}{x-1}-4=\dfrac{3x+5-4(x-1)}{x-1}$. Thu gọn tử rồi xét dấu cả phân thức.
+3 Tử thu gọn là $9-x$ và mẫu là $x-1$. Tìm $x$ để phân thức không âm, nhớ mẫu khác $0$, rồi cộng hai đầu mút.
+A Hai đầu mút là nghiệm của mẫu $x-1$ và của tử $9-x$, đều dương. Tổng của chúng không thể âm.
+B Độ lớn đã đúng nhưng ngược dấu. Nghiệm của $x-1=0$ và $9-x=0$ đều là số dương.
+C Bạn đã lấy hiệu hai đầu mút. Đề hỏi tổng $a+b$. ;; 9-1
+#025
+B Số $1$ là giá trị lớn nhất của $y$. Đầu mút của khoảng phải là giá trị của $x$.
+#028
+A $f(5)$ và $f(-5)$ đều dương nên tổng không thể âm.
+B Bạn đã lấy $f(-5)-f(5)$. Đề hỏi tổng của hai giá trị. ;; (3-(-5))-(sqrt(9)-1)/4
+D Kết quả này có khi tính $f(-5)=3-5$. Thay $x=-5$ vào $3-x$ thì được $3-(-5)$. ;; (sqrt(9)-1)/4+(3-5)
+#044
+C Lấy $x=-2{,}5$ trong nửa khoảng này. Khi đó $x+1$ và $x+2$ đều âm nên hai căn đầu không xác định.
+#046
+D Lấy $x=6$ trong tập này. Khi đó $5-x=-1<0$ nên căn ở mẫu không xác định.
+#049
+2 Lấy hai số dương $x_1<x_2$. Hai phân số $\dfrac{3}{x_1}$ và $\dfrac{3}{x_2}$ cùng tử, so sánh chúng qua mẫu.
+B Trên khoảng này, $x$ càng lớn thì $\dfrac{3}{x}$ càng nhỏ. Hàm số không đổi chiều lần nào.
+D So sánh $f(1)=3$ với $f(3)=1$. Hàm số có chiều biến thiên rõ ràng trên khoảng này.
+#052
+A Mảnh vườn $1\text{ m}\times 11\text{ m}$ cũng dùng đúng $24\text{ m}$ dây và có diện tích $11\text{ m}^2$. Vậy $9\text{ m}^2$ chưa phải lớn nhất.
+C Muốn có $48\text{ m}^2$ thì phải có $x(12-x)=48$. Phương trình này vô nghiệm.
+#053
+2 Hàm số $y=ax+b$ có $a<0$ thì nghịch biến trên $\mathbb{R}$, vì thế cũng nghịch biến trên mọi khoảng nằm trong $\mathbb{R}$.
+#056
+1 Đề hỏi khoảng đồng biến. Trong bảng, đó là phần mũi tên đi lên.
+2 Đầu mút của khoảng đồng biến đọc ở dòng $x$. Dòng $y$ cho giá trị của hàm số.
+3 Mũi tên đổi từ đi lên sang đi xuống tại đâu? Đọc số ở dòng $x$ ngay phía trên chỗ đó.
+A Bên phải $x=0$ mũi tên đi xuống. Hàm số không đồng biến trên cả $\mathbb{R}$.
+B Số $1$ là giá trị lớn nhất của $y$. Khoảng này còn chứa các số từ $0$ đến $1$, ở đó hàm số giảm.
+D Với $x>1$ mũi tên đi xuống nên hàm số nghịch biến.
+#057
+1 Đồng biến nghĩa là đồ thị đi lên khi nhìn từ trái sang phải. Phần nào của đồ thị như vậy?
+2 Đồ thị đổi chiều tại $x=-1$, $x=0$ và $x=1$. Ba điểm này chia trục hoành thành bốn khoảng.
+3 Đặt bút theo đồ thị trên từng khoảng, từ trái sang phải. Chọn khoảng mà bút luôn đi lên.
+A Trên khoảng này đồ thị đi lên đến $x=-1$ rồi đi xuống đến $x=0$. Hàm số không đồng biến trên cả khoảng.
+C Từ $x=1$ trở đi đồ thị đi xuống nên hàm số nghịch biến.
+D Từ $x=-1$ đến $x=0$ đồ thị đi từ độ cao $2$ xuống $1$. Hàm số nghịch biến ở đây.
+#058
+1 Đồ thị đi lên thì hàm số đồng biến, đi xuống thì nghịch biến. Hãy tìm hai điểm đồ thị đổi chiều.
+2 Hai chỗ đổi chiều có hoành độ $0$ và $2$. Đầu mút các khoảng phải lấy theo hoành độ.
+3 Nhìn đồ thị từ $x=0$ đến $x=2$ xem đi lên hay đi xuống. Rồi đối chiếu từng khẳng định.
+A Trên khoảng này đồ thị đi xuống đến $x=2$ rồi lại đi lên. Hàm số không nghịch biến trên cả khoảng.
+B Số $1$ là tung độ của điểm cao trên trục tung. Từ $x=0$ đến $x=1$ đồ thị đã đi xuống.
+D Khoảng này chứa đoạn từ $x=0$ đến $x=2$, nơi đồ thị đi xuống.
+#059
+1 Đề hỏi khẳng định sai. Bạn cần kiểm tra lần lượt từng khẳng định trên đồ thị.
+2 Đồ thị đổi chiều tại $x=-1$ và $x=1$. Trên mỗi phần, xem đồ thị đi lên hay đi xuống.
+3 Với mỗi khoảng trong đề, xem nó có chứa điểm đổi chiều ở giữa không. Khoảng chứa điểm đổi chiều thì không đơn điệu.
+A Từ $x=-3$ đến $x=-1$ đồ thị đi lên, khẳng định này đúng. Đề đang hỏi khẳng định sai.
+B Từ $x=1$ đến $x=2$ đồ thị đi lên, khẳng định này đúng. Đề đang hỏi khẳng định sai.
+D Từ $x=-1$ đến $x=0$ đồ thị đi xuống, khẳng định này đúng. Đề đang hỏi khẳng định sai.
+#060
+1 Không cần tính $f(2022)$ hay $f(2023)$. Đồ thị là đường thẳng đi lên hay đi xuống?
+2 Hàm số đồng biến thì $x_1<x_2$ kéo theo $f(x_1)<f(x_2)$. Hàm số nghịch biến thì ngược lại.
+3 Đường thẳng qua $(-2;0)$ và $(0;2)$ nên đi lên. Xếp hai hoành độ theo thứ tự rồi so sánh hai giá trị.
+A Vì $0<2023$ mà đồ thị đi lên nên $f(0)$ phải nhỏ hơn $f(2023)$.
+B Vì $2022<2023$ mà đồ thị đi lên nên dấu của bất đẳng thức này bị ngược.
+D Trong hai số âm, $-2023$ nhỏ hơn $-2022$. Đồ thị đi lên nên $f(-2023)$ phải nhỏ hơn.
+#061
+1 Đồ thị trong hình có nằm ở cả hai phía của trục tung không?
+2 Hình chỉ vẽ phần ứng với $x$ âm. Đọc một điểm trên hình, chẳng hạn $(-1;1)$, để tìm công thức.
+3 Bạn cần một công thức đi qua $(-1;1)$ và chỉ xét với các giá trị $x$ có mặt trên hình.
+A Đồ thị $y=|x|$ có thêm một nhánh đi lên ở bên phải trục tung. Trong hình không có nhánh đó.
+B Đồ thị $y=-x$ là cả đường thẳng, còn kéo dài xuống phía dưới bên phải. Trong hình chỉ có nửa bên trái.
+C Với $x>0$ đồ thị nằm bên phải trục tung. Trong hình, đồ thị nằm bên trái.
+#062,124
+2 Viết $ax^2+bx+c=a\left(x+\dfrac{b}{2a}\right)^2-\dfrac{\Delta}{4a}$. Đỉnh ứng với giá trị $x$ làm bình phương bằng $0$.
+3 Cho $x+\dfrac{b}{2a}=0$ để có hoành độ. Tung độ là phần còn lại của biểu thức khi bình phương bằng $0$.
+#063,125
+D Hoành độ đỉnh đã đúng. Với $x=\dfrac{1}{3}$ thì $3x^2+1>2x$, nên tung độ đỉnh phải dương.
+#064
+B Bạn đã quên một dấu trừ khi thay vào $-\dfrac{b}{2a}$. Cả $a$ và $b$ ở đây đều âm.
+C Tính lại $-\dfrac{b}{2a}$ với $a=-2$ và $b=-4$, bạn sẽ không được $2$.
+#065,128
+A Nếu tổng bằng $3$ thì điểm $(1;3)$ thuộc đồ thị. Tại $x=1$ đồ thị chỉ có một điểm là đỉnh $(1;2)$.
+B Giải hệ sẽ thấy $\dfrac{3}{2}$ là hệ số $c$. Đề hỏi tổng cả ba hệ số.
+D Nếu tổng bằng $\dfrac{1}{2}$ thì $f(1)=\dfrac{1}{2}$. Đỉnh $(1;2)$ cho $f(1)$ một giá trị khác.
+#088
+1 Hàm số có $a=1>0$. Nó đồng biến kể từ hoành độ nào trở đi?
+2 Hàm số đồng biến trên $(x_I;+\infty)$. Muốn đồng biến trên $(6;+\infty)$ thì cần $x_I\le 6$.
+D Lấy $b=-10$, đỉnh có hoành độ $4$ nên hàm số vẫn đồng biến trên $(6;+\infty)$. Điều kiện này đã bỏ sót $b=-10$.
+#082
+1 Bảng cho biết hai điều: hàm số giảm rồi tăng, và tọa độ của đỉnh.
+2 Giảm rồi tăng thì $a>0$. Hoành độ đỉnh $-\dfrac{b}{2a}$ phải bằng số ở dòng $x$.
+3 Đỉnh là $(-1;-3)$. Tính $-\dfrac{b}{2a}$ của từng hàm số có $a>0$ rồi thử lại tung độ.
+B Hoành độ đỉnh của hàm số này là $1$, ngược dấu với số $-1$ trong bảng.
+C Hoành độ đỉnh của hàm số này là $-\dfrac{3}{2}$, không khớp với $-1$ trong bảng.
+D Hàm số này có $a=-1<0$ nên tăng rồi giảm. Bảng cho thấy giảm rồi tăng.
+#083
+1 Đồng biến ứng với phần mũi tên đi lên trong bảng.
+2 Đầu mút của khoảng đọc ở dòng $x$, không đọc ở dòng $y$.
+3 Tìm chỗ mũi tên đổi từ đi xuống sang đi lên. Đọc số ở dòng $x$ tại đó.
+A Số $-1$ là giá trị nhỏ nhất của $y$. Ở phía trái của bảng mũi tên còn đi xuống.
+B Số $-1$ là giá trị của $y$. Từ $x=-1$ đến $x=2$ hàm số vẫn đang giảm.
+D Trên khoảng này mũi tên đi xuống nên hàm số nghịch biến.
+#084
+1 Nhìn đồ thị từ trái sang phải. Nó đổi từ đi xuống sang đi lên ở đâu?
+2 Đồ thị đi lên trên khoảng nào thì hàm số đồng biến trên khoảng đó. Khoảng lấy theo hoành độ.
+3 Điểm thấp nhất có hoành độ $1$. Xem đồ thị ở hai bên hoành độ này.
+A Bên trái $x=1$ đồ thị đi xuống. Hàm số không đồng biến trên cả $\mathbb{R}$.
+B Trên khoảng này đồ thị đi xuống nên hàm số nghịch biến.
+D Bên phải $x=1$ đồ thị đi lên. Hàm số không nghịch biến trên cả $\mathbb{R}$.
+#089
+1 Dấu của $a$ cho biết bề lõm của parabol quay về phía nào.
+2 Nhớ lại đồ thị $y=x^2$ và $y=-x^2$. Đồ thị trong hình giống dáng của đồ thị nào?
+3 Đồ thị trong hình có điểm cao nhất hay điểm thấp nhất? Từ đó suy ra dấu của $a$.
+A Với $a>0$ parabol có điểm thấp nhất và mở lên trên. Hình vẽ thì ngược lại.
+C $a=1$ là số dương nên parabol mở lên trên, không giống hình.
+D $a=2$ là số dương nên parabol mở lên trên, không giống hình.
+#090
+1 Đọc ba điều trên hình: bề lõm, giao điểm với trục tung và vị trí của đỉnh.
+2 Bề lõm cho dấu của $a$. Tung độ giao điểm với trục tung là $c$. Hoành độ đỉnh là $-\dfrac{b}{2a}$.
+3 Parabol mở lên và đỉnh nằm bên phải trục tung nên $-\dfrac{b}{2a}>0$. Từ đó suy ra dấu của $b$, rồi đọc dấu của $c$.
+B Dấu của $a$ và $b$ đã đúng. Đồ thị cắt trục tung ở phía dưới $O$ nên $c$ không thể dương.
+C Nếu $a>0$ và $b>0$ thì đỉnh nằm bên trái trục tung. Trong hình đỉnh nằm bên phải.
+D Với $a<0$ parabol mở xuống. Trong hình parabol mở lên.
+#091
+1 Đọc ba điều trên hình: bề lõm, giao điểm với trục tung và vị trí của đỉnh.
+2 Bề lõm cho dấu của $a$. Tung độ giao điểm với trục tung là $c$. Hoành độ đỉnh là $-\dfrac{b}{2a}$.
+3 Parabol mở xuống và đỉnh nằm bên phải trục tung nên $-\dfrac{b}{2a}>0$. Từ đó suy ra dấu của $b$, rồi đọc dấu của $c$.
+A Với $a>0$ parabol mở lên. Trong hình parabol mở xuống.
+B Với $a>0$ parabol mở lên. Ngoài ra đồ thị cắt trục tung ở phía trên $O$ nên $c$ không âm.
+C Nếu $a<0$ và $b<0$ thì đỉnh nằm bên trái trục tung. Trong hình đỉnh nằm bên phải.
+#092
+1 Đọc ba điều trên hình: bề lõm, giao điểm với trục tung và vị trí của đỉnh.
+2 Bề lõm cho dấu của $a$. Tung độ giao điểm với trục tung là $c$. Hoành độ đỉnh là $-\dfrac{b}{2a}$.
+3 Parabol mở lên và đỉnh nằm bên phải trục tung nên $-\dfrac{b}{2a}>0$. Từ đó suy ra dấu của $b$.
+A Khi $b=0$ thì đỉnh nằm trên trục tung. Trong hình đỉnh nằm bên phải trục tung.
+B Nếu $a>0$ và $b>0$ thì đỉnh nằm bên trái trục tung. Trong hình đỉnh nằm bên phải.
+D Với $a<0$ parabol mở xuống. Trong hình parabol mở lên.
+#093
+1 Hình cho biết bề lõm và trục đối xứng của parabol. Bạn dùng hai điều đó để loại bớt.
+2 Parabol mở xuống thì $a<0$. Trục đối xứng là $x=-\dfrac{b}{2a}$.
+3 Trên hình trục đối xứng là $x=2$. Tính $-\dfrac{b}{2a}$ của từng hàm số có $a<0$.
+B Trục đối xứng của hàm số này là $x=-2$, nằm bên trái trục tung.
+C Trục đối xứng của hàm số này là $x=-\dfrac{1}{4}$, không khớp với hình.
+D Hàm số này có $a=1>0$ nên parabol mở lên, trái với hình.
+#094
+1 Bảng cho biết hàm số giảm rồi tăng, và cho tọa độ của đỉnh.
+2 Giảm rồi tăng thì $a>0$. Đỉnh có hoành độ $-\dfrac{b}{2a}$.
+3 Đỉnh là $(2;-4)$. Tính hoành độ đỉnh của hai hàm số có $a>0$ rồi so sánh.
+B Hoành độ đỉnh của hàm số này là $-2$, ngược dấu với bảng.
+C Hàm số này có $a=-1<0$ nên tăng rồi giảm, trái với bảng.
+D Hàm số này có $a=-1<0$ nên tăng rồi giảm. Hoành độ đỉnh $-2$ cũng không khớp.
+#095
+1 Bạn đọc được hai điều trên hình: đỉnh và giao điểm với trục tung.
+2 Hoành độ đỉnh là $-\dfrac{b}{2a}$. Tung độ giao điểm với trục tung là hệ số $c$.
+3 Đỉnh có hoành độ $1$ và tung độ $-2$. Thay $x=1$ vào những hàm số có hoành độ đỉnh bằng $1$.
+A Hoành độ đỉnh của hàm số này là $-1$. Trong hình đỉnh nằm bên phải trục tung.
+B Hoành độ đỉnh của hàm số này là $-1$. Đồ thị cũng cắt trục tung tại $-2$, thấp hơn trong hình.
+C Hoành độ đỉnh bằng $1$ đã đúng. Nhưng thay $x=1$ được $y=-4$, còn trong hình là $-2$.
+#096
+1 Xem bề lõm trước, rồi xem đồ thị cắt trục tung ở phía trên hay phía dưới $O$.
+2 Mở xuống thì $a<0$. Tung độ giao điểm với trục tung bằng $c$. Hoành độ đỉnh bằng $-\dfrac{b}{2a}$.
+3 Trên hình đỉnh có hoành độ $\dfrac{3}{2}$ và đồ thị cắt trục tung phía trên $O$. Đối chiếu với các hàm số có $a<0$.
+A Hàm số này có $a=1>0$ nên parabol mở lên, trái với hình.
+B Hoành độ đỉnh đúng bằng $\dfrac{3}{2}$, nhưng $a=1>0$ nên parabol mở lên.
+C Hoành độ đỉnh của hàm số này là $-\dfrac{3}{2}$. Đồ thị lại cắt trục tung tại $-1$, phía dưới $O$.
+#097
+1 Trên hình parabol mở xuống và đỉnh đã ghi rõ tọa độ.
+2 Mở xuống thì $a<0$. Tọa độ đỉnh $(2;1)$ phải thỏa phương trình của hàm số.
+3 Thay $x=2$ vào hai hàm số có $a<0$. Hàm số nào cho $y=1$?
+A Thay $x=2$ được $y=-3$. Trong hình, tại $x=2$ tung độ là $1$.
+C Hàm số này có $a=1>0$ nên parabol mở lên, trái với hình.
+D Hàm số này có $a=1>0$ nên parabol mở lên. Hoành độ đỉnh $1$ cũng không khớp.
+#098
+1 Bảng cho biết hàm số tăng rồi giảm, và cho tọa độ của đỉnh.
+2 Tăng rồi giảm thì $a<0$. Tọa độ đỉnh phải thỏa công thức của hàm số.
+3 Đỉnh là $(-2;-4)$. Thay $x=-2$ vào từng hàm số có $a<0$ xem hàm nào cho $y=-4$.
+A Hàm số này có $a=1>0$ nên giảm rồi tăng, trái với bảng.
+C Thay $x=-2$ được $y=12$. Trong bảng, tung độ đỉnh là $-4$.
+D Thay $x=-2$ được $y=4$, ngược dấu với tung độ đỉnh trong bảng.
+#099
+1 So sánh $4a+2b+c$ với công thức $f(x)=ax^2+bx+c$. Thay $x$ bằng số nào thì được biểu thức này?
+2 Biểu thức $4a+2b+c$ chính là giá trị của hàm số tại $x=2$.
+3 Tìm trên đồ thị điểm có hoành độ $2$ rồi đọc tung độ của nó.
+A Số $2$ là hoành độ của đỉnh. Bạn cần đọc tung độ của điểm đó.
+C Trên đồ thị, điểm có hoành độ $2$ nằm phía dưới trục hoành. Giá trị $T$ không thể dương.
+D Số $3$ là tung độ giao điểm với trục tung, tức là $c=f(0)$. Đề cần $f(2)$.
+#100
+1 Trên hình có ba điểm đọc được tọa độ. Ba điểm đủ để tìm $a$, $b$, $c$.
+2 Hai giao điểm với trục hoành là $-1$ và $3$, nên $y=a(x+1)(x-3)$. Đỉnh là $(1;-4)$.
+3 Thay $x=1$ và $y=-4$ để tìm $a$. Khai triển để có $b$ và $c$, rồi thay vào $2a+b+2c$.
+A Hoành độ đỉnh bằng $1$ nên $2a+b=0$, biểu thức chỉ còn $2c$. Với $c=-3$ bạn không thể được $-9$.
+B Đồ thị cắt trục tung phía dưới $O$ nên $c<0$. Vì $2a+b=0$ nên biểu thức bằng $2c$, một số âm.
+D Bạn đã quên dấu của $c$. Đồ thị cắt trục tung ở phía dưới $O$ nên $c=-3$. ;; 2*1+(-2)+2*3
+#101
+1 Hệ số của $x^2$ cho biết hàm số tăng rồi giảm hay giảm rồi tăng.
+2 Đỉnh có hoành độ $-\dfrac{b}{2a}$. Thay hoành độ này vào hàm số để có tung độ đỉnh.
+3 Ở đây $a=-1$ và $b=2$. Tính hoành độ đỉnh, rồi tìm bảng tăng rồi giảm có đúng đỉnh đó.
+B Chiều biến thiên đã đúng. Nhưng $-\dfrac{b}{2a}$ với $a=-1$, $b=2$ không bằng $2$, bạn quên chia cho $2a$.
+C Đỉnh đã đúng. Vì $a=-1<0$ nên hàm số phải tăng rồi giảm, bảng này thì ngược lại.
+D Bảng này sai cả đỉnh lẫn chiều. Với $a<0$ hàm số phải tăng rồi giảm.
+#102
+1 Hệ số của $x^2$ cho biết hàm số tăng rồi giảm hay giảm rồi tăng.
+2 Đỉnh có hoành độ $-\dfrac{b}{2a}$. Thay hoành độ này vào hàm số để có tung độ đỉnh.
+3 Ở đây $a=-1$ và $b=2$. Tính hoành độ đỉnh, rồi tìm bảng tăng rồi giảm có đúng đỉnh đó.
+A Bảng này giảm rồi tăng, ứng với $a>0$. Hoành độ đỉnh $-1$ cũng bị ngược dấu.
+B Chiều biến thiên đã đúng. Hoành độ đỉnh bị ngược dấu, bạn xem lại dấu trừ trong $-\dfrac{b}{2a}$.
+D Đỉnh đã đúng. Vì $a=-1<0$ nên hàm số phải tăng rồi giảm.
+#103
+1 Trục đối xứng của parabol chỉ phụ thuộc hai hệ số $a$ và $b$.
+2 Parabol $y=ax^2+bx+c$ có trục đối xứng $x=-\dfrac{b}{2a}$.
+3 Ở đây $a=-1$ và $b=2$. Thay vào công thức, chú ý cả tử và mẫu đều có dấu.
+A Độ lớn đã đúng. Bạn quên dấu trừ phía trước $\dfrac{b}{2a}$. ;; 2/(2*(-1))
+B Bạn đã chia cho $a$ thay vì chia cho $2a$. ;; -2/(-1)
+D Bạn vừa quên dấu trừ vừa chia cho $a$ thay vì $2a$. ;; 2/(-1)
+#104
+1 Trục đối xứng cho bạn một liên hệ giữa $a$ và $b$. Đó là liên hệ nào?
+2 Trục đối xứng là $x=-\dfrac{b}{2a}$. Cho biểu thức này bằng $1$ rồi viết $b$ theo $a$.
+3 Từ $-\dfrac{b}{2a}=1$ suy ra $b=-2a$. Thay vào $4a+2b$ rồi thu gọn.
+A Thử với $a=1$ và $b=-2$, parabol có trục $x=1$. Tính $4a+2b$ bạn sẽ không được $-1$.
+C Số $1$ là hoành độ của trục đối xứng. Đề hỏi giá trị của $4a+2b$.
+D Thử với $a=1$ và $b=-2$, parabol có trục $x=1$. Tính $4a+2b$ bạn sẽ không được $2$.
+#105,141
+1 Hệ số của $x^2$ dương nên parabol mở lên. Giá trị nhỏ nhất đạt tại điểm nào?
+2 Giá trị nhỏ nhất là tung độ đỉnh. Hoành độ đỉnh là $-\dfrac{b}{2a}$.
+3 Tính $x_I=-\dfrac{-4}{2\cdot 1}$ rồi thay vào $x^2-4x+1$.
+B Số $1$ là giá trị tại $x=0$. Tại đỉnh, hàm số còn nhỏ hơn.
+C Độ lớn đã đúng nhưng ngược dấu. Tại $x=0$ hàm số bằng $1$, đã nhỏ hơn $3$ rồi.
+D Bạn đã thay $x=-2$ vào hàm số. Hoành độ đỉnh là $-\dfrac{-4}{2}$, một số dương. ;; (-2)^2-4*(-2)+1
+#112
+3 Viết $x-x_0$ sao cho $x_0=-1$. Tung độ đỉnh là số cộng ở cuối công thức.
+#113
+D Tại $x=0$ hàm số đã bằng $3$, lớn hơn $-5$. Vậy $-5$ không thể là giá trị lớn nhất.
+#115
+C Bạn mới lấy $-b$. Công thức hoành độ đỉnh còn phải chia cho $2a$. ;; -(-4)
+D Độ lớn đã đúng. Bạn quên dấu trừ phía trước $\dfrac{b}{2a}$. ;; (-4)/2
+#117
+1 Đồng biến là phần đồ thị đi lên khi nhìn từ trái sang phải.
+2 Đồ thị đổi chiều tại đỉnh. Khoảng đồng biến lấy theo hoành độ, một đầu mút là hoành độ đỉnh.
+3 Đỉnh có hoành độ $2$. Parabol mở xuống thì đi lên ở phía nào của đỉnh?
+A Khoảng này chứa đỉnh. Từ $x=2$ đến $x=3$ đồ thị đã đi xuống.
+B Bên phải đỉnh đồ thị đi xuống nên hàm số nghịch biến.
+D Từ $x=2$ đến $x=3$ đồ thị đi từ đỉnh xuống trục hoành. Hàm số nghịch biến ở đây.
+#119
+2 Bề lõm quay lên nên đồ thị đi xuống đến đỉnh rồi đi lên. Hoành độ đỉnh là $x_I=-\dfrac{b}{2a}$.
+3 Phần đồ thị đi lên nằm bên trái hay bên phải $x_I$? Viết khoảng theo hoành độ, không theo tung độ.
+#120
+2 Bề lõm quay lên nên đồ thị đi xuống đến đỉnh rồi đi lên. Hoành độ đỉnh là $x_I=-\dfrac{b}{2a}$.
+3 Phần đồ thị đi xuống nằm bên trái hay bên phải $x_I$? Viết khoảng theo hoành độ, không theo tung độ.
+#126,156
+2 Hoành độ đỉnh tính từ hai hệ số $a$ và $b$. Đường thẳng đứng đi qua đỉnh có dạng $x=x_I$.
+3 Thử với $y=x^2-2x$, đồ thị cắt trục hoành tại $0$ và $2$ nên có trục $x=1$. Công thức nào cho đúng kết quả này?
+#127
+1 Đỉnh $(-1;-5)$ cho hai thông tin: hoành độ đỉnh và một điểm thuộc parabol.
+2 Hoành độ đỉnh cho $-\dfrac{4}{2a}=-1$. Đỉnh thuộc parabol nên $a\cdot(-1)^2+4\cdot(-1)-b=-5$.
+3 Tìm $a$ từ phương trình thứ nhất. Thay vào phương trình thứ hai để tìm $b$, chú ý dấu trừ trước $b$.
+A Với $a=3$ thì hoành độ đỉnh là $-\dfrac{4}{6}$, không bằng $-1$.
+B Với $a=3$ thì hoành độ đỉnh là $-\dfrac{4}{6}$, không bằng $-1$.
+D Hệ số $a$ đã đúng. Với $b=-3$ thì tại $x=-1$ được $y=2-4+3=1$, không phải $-5$.
+#131
+1 Trục đối xứng và điểm $(1;3)$ cho hai phương trình với hai ẩn $a$, $b$.
+2 Trục đối xứng cho $-\dfrac{b}{2a}=\dfrac{1}{3}$. Điểm $(1;3)$ cho $a+b+4=3$.
+3 Từ phương trình đầu có $b=-\dfrac{2a}{3}$. Thế vào $a+b=-1$ để tìm $a$, rồi tìm $b$ và tính $a+2b$.
+A Kết hợp $a+2b=-\dfrac{1}{2}$ với $a+b=-1$ thì $b=\dfrac{1}{2}$ và $a=-\dfrac{3}{2}$. Khi đó trục là $x=\dfrac{1}{6}$.
+C Kết hợp $a+2b=\dfrac{1}{2}$ với $a+b=-1$ thì $b=\dfrac{3}{2}$ và $a=-\dfrac{5}{2}$. Khi đó trục là $x=\dfrac{3}{10}$.
+D Đây là giá trị của $a+b$. Đề hỏi $a+2b$. ;; -3+2
+#135
+1 Tính nhanh ba điều của $y=x^2-2x-3$: bề lõm, hoành độ đỉnh và giao điểm với trục tung.
+2 Ở đây $a=1>0$ nên parabol mở lên. Hoành độ đỉnh là $-\dfrac{b}{2a}$ với $b=-2$.
+3 Cho $y=0$ được $x=-1$ hoặc $x=3$. Tìm hình mở lên cắt trục hoành tại hai điểm đó.
+A Parabol này nằm hoàn toàn phía trên trục hoành. Hàm số trong đề có $y=-3$ khi $x=0$.
+B Parabol này mở xuống. Hàm số trong đề có $a=1>0$ nên phải mở lên.
+C Đỉnh của parabol này nằm bên trái trục tung. Hàm số trong đề có hoành độ đỉnh dương.
+#136
+2 So với hai đồ thị quen thuộc: $y=x^2$ mở lên trên, $y=-x^2$ mở xuống dưới.
+3 Dấu của $a$ quyết định bề lõm, còn độ lớn của $a$ chỉ làm parabol rộng hay hẹp.
+#138
+1 Ba dấu cho ba thông tin về hình: bề lõm, vị trí của đỉnh và giao điểm với trục tung.
+2 $a>0$ thì parabol mở lên. $c<0$ thì cắt trục tung phía dưới $O$. Hoành độ đỉnh là $-\dfrac{b}{2a}$.
+3 Với $a>0$ và $b>0$ thì $-\dfrac{b}{2a}$ âm, đỉnh nằm bên trái trục tung. Tìm hình thỏa cả ba.
+A Hình này mở xuống nên $a<0$, trái với yêu cầu.
+B Hình này mở lên nhưng cắt trục tung phía trên $O$ nên $c>0$. Đỉnh cũng nằm bên phải trục tung.
+D Hình này mở xuống nên $a<0$, trái với yêu cầu.
+#139
+1 Ba dấu cho ba thông tin về hình: bề lõm, vị trí của đỉnh và giao điểm với trục tung.
+2 Bốn hình đều mở lên. Bạn phân biệt chúng bằng dấu của $c$ và vị trí của đỉnh.
+3 $c>0$ thì cắt trục tung phía trên $O$. Với $a>0$ và $b<0$ thì $-\dfrac{b}{2a}$ dương, đỉnh nằm bên phải.
+A Đỉnh nằm bên phải là đúng. Nhưng hình này cắt trục tung phía dưới $O$ nên $c<0$.
+B Hình này có đỉnh bên trái trục tung và cắt trục tung phía dưới $O$, sai cả $b$ lẫn $c$.
+D Hình này cắt trục tung phía trên $O$ là đúng. Nhưng đỉnh nằm bên trái trục tung nên $b>0$.
+#143
+A Trên $[1;3]$ hàm số luôn giảm nên không giá trị nào vượt quá $f(1)$. Tính $f(1)$ rồi so với $\dfrac{4}{5}$.
+#146
+C Số này nhỏ hơn $75^2$. Bạn thực hiện lại phép bình phương $75\cdot 75$.
+#148
+1 Mua càng nhiều thì giá mỗi đôi càng giảm. Khi nào thì cửa hàng bắt đầu lỗ?
+2 Giảm $5\%$ của $800$ là $40$. Với $n$ đôi, mỗi đôi được giảm $40(n-1)$.
+3 Không lỗ khi $800-40(n-1)\ge 400$. Giải bất phương trình rồi lấy $n$ nguyên lớn nhất.
+A Đây là số đôi mua thêm sau đôi đầu tiên. Bạn quên cộng đôi thứ nhất. ;; (800-400)/40
+B Với $5$ đôi, giá mỗi đôi còn $640$. Cửa hàng vẫn lãi nên còn bán thêm được.
+D Với $20$ đôi, giá mỗi đôi chỉ còn $800-40\cdot 19=40$. Số này thấp hơn chi phí $400$.
+#152
+1 Bộ phận thu tín hiệu đặt tại tiêu điểm. Khoảng cách từ đỉnh đến tiêu điểm tính theo $p$ thế nào?
+2 Parabol $y^2=2px$ có đỉnh $O$ và tiêu điểm $F\left(\dfrac{p}{2};0\right)$.
+3 So sánh $y^2=16x$ với $y^2=2px$ để tìm $p$. Sau đó tính $OF=\dfrac{p}{2}$.
+A Nếu $OF=2$ thì $p=4$ và phương trình là $y^2=8x$, không phải $y^2=16x$.
+B Nếu $OF=6$ thì $p=12$ và phương trình là $y^2=24x$, không phải $y^2=16x$.
+C Số $8$ là giá trị của $p$. Khoảng cách từ đỉnh đến tiêu điểm chỉ bằng $\dfrac{p}{2}$. ;; 16/2
+#163
+2 Phân tích $25-x^2=(5-x)(5+x)$. Tam thức có $a=-1<0$ nên dương ở phía trong hai nghiệm.
+3 Tìm hai nghiệm của $25-x^2=0$. Dấu $>$ có nhận hai nghiệm này không?
+#168
+B Lấy $x=0$ trong tập này, $f(0)=-6<0$. Khẳng định $f>0$ không đúng.
+C Lấy $x=1$ trong tập này, $f(1)=-3<0$. Khẳng định $f>0$ không đúng.
+#169
+A Thử $x=-6$ thuộc tập này: $-36+24+5=-7<0$, không thỏa.
+D Thử $x=6$ thuộc tập này: $-36-24+5=-55<0$, không thỏa.
+#171
+1 Tam thức âm với mọi $x$ thì đồ thị nằm ở phía nào của trục hoành?
+2 Tam thức $ax^2+bx+c$ âm với mọi $x$ khi $a<0$ và $\Delta<0$.
+3 Loại tam thức có $a>0$. Tính $\Delta=b^2-4ac$ của các tam thức còn lại.
+A Tại $x=0$ tam thức này bằng $4>0$.
+C Hệ số của $x^2$ là $1>0$. Tại $x=0$ tam thức này bằng $4>0$.
+D Tam thức này bằng $-(x+2)^2$. Tại $x=-2$ nó bằng $0$ chứ không âm.
+#172
+1 Đồ thị mở lên và cắt trục hoành tại hai điểm. Phần nào nằm dưới trục hoành?
+2 $f(x)<0$ ở phần đồ thị nằm dưới trục hoành, $f(x)>0$ ở phần nằm trên.
+3 Phác nhanh parabol mở lên qua $-3$ và $1$. Xét dấu của $f$ ở giữa và ở ngoài hai điểm này.
+A Ngoài hai điểm cắt, parabol mở lên nằm phía trên trục hoành. Ở đó $f$ dương.
+B Khoảng này chứa các số giữa $-3$ và $1$, nơi đồ thị nằm dưới trục hoành.
+D Khoảng này chứa cả các số nhỏ hơn $-3$, ở đó đồ thị nằm trên trục hoành.
+#173
+1 Thử đưa $-2$ ra ngoài. Phần còn lại có phải là một bình phương không?
+2 $f(x)=-2(x^2-4x+4)=-2(x-2)^2$. Bình phương thì không âm.
+3 Nhân một số không âm với $-2$ thì được số có dấu thế nào? Nhớ xét cả $x=2$.
+A Tại $x=2$ thì $f(2)=0$. Khẳng định $f(x)<0$ không đúng với giá trị này.
+B Tại $x=0$ thì $f(0)=-8<0$.
+D Tại $x=0$ thì $f(0)=-8<0$.
+#174
+1 Tam thức luôn dương thì đồ thị nằm hoàn toàn phía trên trục hoành.
+2 Tam thức $ax^2+bx+c$ luôn dương khi $a>0$ và $\Delta<0$.
+3 Loại tam thức có $a<0$. Tính $\Delta=b^2-4ac$ của các tam thức còn lại.
+A Tại $x=1$ tam thức này bằng $-7<0$.
+B Tại $x=0$ tam thức này bằng $-10<0$.
+D Hệ số của $x^2$ là $-1<0$. Tại $x=10$ tam thức này bằng $-70<0$.
+#175
+1 Nếu tam thức có nghiệm $x_0$ thì tại $x_0$ nó bằng bao nhiêu? Số đó có cùng dấu với $a$ không?
+2 Dấu của $\Delta$ cho biết tam thức có hai nghiệm, một nghiệm kép hay vô nghiệm.
+3 Tam thức luôn cùng dấu với $a$ thì không được bằng $0$ tại bất kì $x$ nào. Vậy nó có mấy nghiệm?
+B Khi $\Delta=0$ tam thức có nghiệm kép. Tại nghiệm đó nó bằng $0$, không cùng dấu với $a$.
+C Khi $\Delta>0$ tam thức có hai nghiệm và đổi dấu khi đi qua mỗi nghiệm.
+D Điều kiện này cho phép tam thức có nghiệm. Tại nghiệm, tam thức bằng $0$ nên không cùng dấu với $a$.
+#176
+1 Bề lõm cho biết dấu của $a$. Số giao điểm với trục hoành cho biết điều gì về $\Delta$?
+2 Parabol mở lên khi $a>0$, mở xuống khi $a<0$. Số giao điểm với trục hoành bằng số nghiệm của $ax^2+bx+c=0$.
+3 Hai giao điểm phân biệt thì phương trình có hai nghiệm phân biệt. Khi đó $\Delta$ mang dấu gì?
+B Dấu của $\Delta$ đã đúng. Parabol mở lên thì $a$ phải dương.
+C Dấu của $a$ đã đúng. Với $\Delta=0$ parabol chỉ chạm trục hoành tại một điểm.
+D Parabol mở lên thì $a>0$. Hai giao điểm phân biệt thì $\Delta$ khác $0$.
+#177
+1 Bất phương trình hỏi khi nào tam thức dương. Hệ số của $x^2$ mang dấu gì?
+2 Tam thức có $a>0$ dương ở phía ngoài hai nghiệm. Phân tích $2x^2+x-6=(x+2)(2x-3)$.
+3 Tìm nghiệm của từng nhân tử. Dấu $>$ có nhận hai nghiệm này không?
+A Hai nghiệm bị ngược dấu. Thay $x=2$ vào $2x^2+x-6$ được $4$, không phải $0$.
+B Hai nghiệm làm vế trái bằng $0$. Dấu $>$ không nhận hai giá trị này.
+C Thử $x=0$ thuộc khoảng này, vế trái bằng $-6<0$.
+#178
+1 Chia hai vế cho $2$ để hệ số gọn hơn. Bạn cần tìm khi nào tam thức âm.
+2 Bất phương trình thành $x^2-6x+8<0$. Tam thức có $a>0$ âm ở giữa hai nghiệm.
+3 Tìm hai số có tổng $6$ và tích $8$. Dấu $<$ có nhận hai nghiệm này không?
+A Thử $x=0$ thuộc tập này, vế trái bằng $16>0$, không thỏa.
+B Thử $x=0$ thuộc tập này, vế trái bằng $16>0$, không thỏa.
+D Tại $x=5$ vế trái bằng $50-60+16=6>0$. Đoạn này lấy dư.
+#179
+1 Phân tích vế trái thành tích hai nhân tử bậc nhất.
+2 Tam thức có $a>0$ không âm ở ngoài hai nghiệm, kể cả hai nghiệm.
+3 Tìm hai số có tổng $1$ và tích $-12$. Viết hai nửa khoảng ở phía ngoài, nhớ dấu $\ge$.
+A Thử $x=3$ thuộc tập này: $9-3-12=-6<0$, không thỏa.
+B Thử $x=1$ thuộc tập này: $1-1-12=-12<0$, không thỏa.
+D Thử $x=0$ thuộc khoảng này: vế trái bằng $-12<0$, không thỏa.
+#180
+1 Căn bậc hai xác định khi biểu thức bên trong thế nào?
+2 Cần $-x^2+2x+3\ge 0$. Tam thức có $a=-1<0$ không âm ở giữa hai nghiệm, kể cả hai nghiệm.
+3 Giải $-x^2+2x+3=0$ để có hai đầu mút. Dấu $\ge$ cho phép lấy hai đầu mút.
+A Tại $x=0$ biểu thức dưới căn bằng $3$ nên hàm số xác định. Khoảng này bỏ sót $x=0$.
+B Tại $x=4$ biểu thức dưới căn bằng $-5<0$ nên hàm số không xác định.
+D Tại $x=4$ biểu thức dưới căn bằng $-5<0$. Tam thức có $a<0$ nên phải lấy phía trong hai nghiệm.
+#181
+1 Đưa điều kiện $h(t)>5$ về dạng một tam thức so với $0$.
+2 Chuyển $5$ sang vế trái được $-t^2+10t-9>0$. Tam thức có $a<0$ dương ở giữa hai nghiệm.
+3 Tìm hai nghiệm của $t^2-10t+9=0$. Khoảng thời gian cần tìm nằm giữa chúng.
+A Thử $t=9{,}5$: $h=-90{,}25+95-4=0{,}75$, chưa vượt $5$.
+C Thử $t=0{,}5$: $h=-0{,}25+5-4=0{,}75$, chưa vượt $5$.
+D Thời gian $t$ không thể âm. Bạn xem lại dấu của hai nghiệm.
+#182
+1 Biết chu vi, bạn viết cạnh còn lại theo $x$ như thế nào?
+2 Nửa chu vi là $20$ nên cạnh kia là $20-x$. Diện tích ít nhất $96$ nghĩa là $x(20-x)\ge 96$.
+3 Khai triển rồi chuyển hết sang một vế để hệ số của $x^2$ dương. Chú ý chiều của bất đẳng thức.
+B Diện tích được phép bằng đúng $96$. Vì vậy phải dùng dấu có cả trường hợp bằng.
+C Chuyển $96$ từ vế phải sang vế trái thì phải đổi dấu thành $-96$.
+D Chuyển $96$ sang vế trái phải đổi dấu. Ngoài ra diện tích được phép bằng đúng $96$.
+#183
+1 Cạnh hình vuông bên trong là cạnh huyền của tam giác vuông ở góc.
+2 Theo định lí Pythagore, diện tích hình vuông trong là $x^2+(20-x)^2=2(x-10)^2+200$.
+3 Giải $2(x-10)^2+200\le 208$. Rút gọn về dạng $(x-10)^2\le k$ rồi tìm $x$.
+B Thử $x=6$: diện tích bằng $36+196=232$, vượt quá $208$.
+C Thử $x=14$: diện tích bằng $196+36=232$, vượt quá $208$.
+D Thử $x=18$: diện tích bằng $324+4=328$, vượt quá $208$.
+#184
+1 Hệ số của $x^2$ âm. Tam thức dương ở phía trong hay phía ngoài hai nghiệm?
+2 Với $a<0$ và $\Delta>0$, tam thức dương ở giữa hai nghiệm và âm ở phía ngoài.
+3 Tổng các hệ số $-2+5-3$ bằng $0$ nên có một nghiệm là $1$. Tìm nghiệm còn lại.
+B Thử $x=2$: $f(2)=-8+10-3=-1<0$.
+C Thử $x=0$: $f(0)=-3<0$.
+D Tại $x=0$ thì $f(0)=-3<0$. Tam thức không dương với mọi $x$.
+#185
+1 Hai căn bằng nhau khi hai biểu thức dưới căn liên hệ thế nào?
+2 $\sqrt{A}=\sqrt{B}$ khi $A=B$ và $B\ge 0$.
+3 Giải $3x-2=x+4$ rồi thử lại điều kiện $x+4\ge 0$.
+B Với $x=-3$ thì $3x-2=-11<0$, căn thứ nhất không xác định.
+C Với $x=1$ thì vế trái là $\sqrt{1}$ còn vế phải là $\sqrt{5}$.
+D Thử giải $3x-2=x+4$. Phương trình này có nghiệm và nghiệm đó thỏa điều kiện.
+#186
+1 Vế trái không âm. Vậy $x$ phải thỏa điều kiện gì để vế phải cũng không âm?
+2 Với $x\ge 1$, bình phương hai vế được $x+1=(x-1)^2$.
+3 Khai triển $(x-1)^2$ rồi giải phương trình bậc hai. Đối chiếu từng nghiệm với $x\ge 1$.
+A Với $x=0$ vế trái bằng $1$ còn vế phải bằng $-1$. Nghiệm này phải loại.
+C Với $x=0$ vế trái bằng $1$ còn vế phải bằng $-1$.
+D Với $x=2$ vế trái bằng $\sqrt{3}$ còn vế phải bằng $1$.
+#187
+1 Nghiệm ngoại lai là nghiệm của phương trình sau khi bình phương nhưng không thỏa phương trình đầu.
+2 Bình phương được $2x+3=x^2$. Giải phương trình này để có hai nghiệm.
+3 Thay từng nghiệm vào $\sqrt{2x+3}=x$. Giá trị nào làm vế phải âm?
+A Với $x=3$ thì $\sqrt{9}=3$. Đây là nghiệm thật của phương trình.
+C Với $x=-3$ thì $2x+3=-3$ còn $x^2=9$. Số này không phải nghiệm của phương trình sau khi bình phương.
+D Với $x=1$ thì $2x+3=5$ còn $x^2=1$. Số này không phải nghiệm của phương trình sau khi bình phương.
+#188
+1 Hai căn bằng nhau khi hai biểu thức dưới căn bằng nhau và không âm.
+2 Giải $x^2+2x+4=2x+13$, với điều kiện $2x+13\ge 0$.
+3 Rút gọn được $x^2=9$. Kiểm tra điều kiện của cả hai giá trị $x$ rồi mới cộng.
+B Bạn đã loại $x=-3$. Tại $x=-3$ thì $2x+13=7\ge 0$ nên nghiệm này vẫn nhận. ;; 3
+C Bạn mới tính một nghiệm. Tại $x=3$ hai vế đều bằng $\sqrt{19}$ nên cũng là nghiệm. ;; -3
+D Hai nghiệm trái dấu nhau. Khi cộng phải giữ dấu của từng nghiệm.
+#189
+1 Kiểm tra từng bước xem có suy ra được từ bước trước không.
+2 Từ $x+2=x^2$, bạn tự chuyển mọi hạng tử sang một vế rồi so sánh.
+3 Khi chuyển $x+2$ sang vế có $x^2$, cả $x$ và $2$ đều phải đổi dấu.
+A Vế trái là căn bậc hai nên không âm. Điều kiện $x\ge 0$ là đúng.
+B Bình phương hai vế không âm được $x+2=x^2$. Bước này đúng.
+D Thay $x=2$ được $\sqrt{4}=2$, đúng. Chỗ sai nằm ở bước khác.
+#190
+1 Chuyển căn thứ hai sang vế phải để có hai căn bằng nhau.
+2 Giải $x^2-5x+4=2x-3$ với điều kiện $2x-3\ge 0$.
+3 Phương trình thành $x^2-7x+7=0$. So từng nghiệm với $\dfrac{3}{2}$ trước khi tính tổng.
+A Nghiệm này xấp xỉ $1{,}2$. Khi đó $2x-3<0$ nên căn thứ hai không xác định.
+C Bạn đã bỏ mất phần chứa $\sqrt{21}$. Thử $x=\dfrac{7}{2}$ thì $x^2-7x+7=-5{,}25$, khác $0$. ;; 7/2
+D Bạn đã cộng cả hai nghiệm của $x^2-7x+7=0$. Một nghiệm nhỏ hơn $\dfrac{3}{2}$ nên bị loại. ;; (7-sqrt(21))/2+(7+sqrt(21))/2
+#191
+1 Hai căn bằng nhau khi hai biểu thức dưới căn bằng nhau và không âm.
+2 Giải $3x^2-x-3=x^2-x+1$. Biểu thức $x^2-x+1$ luôn dương nên không cần loại nghiệm.
+3 Rút gọn được $x^2=2$. Viết hai nghiệm rồi nhân chúng với nhau.
+A Đây là một nghiệm. Bạn còn phải nhân với nghiệm kia.
+B Số $0$ là tổng hai nghiệm. Đề hỏi tích. ;; sqrt(2)+(-sqrt(2))
+D Bạn đã bỏ dấu trừ. Hai nghiệm trái dấu nên tích phải âm. ;; sqrt(2)*sqrt(2)
+#192
+1 Để căn thức một mình ở một vế trước khi bình phương.
+2 Chuyển vế rồi chia cho $2$ được $\sqrt{2x^2+x+3}=1-x$, với điều kiện $x\le 1$.
+3 Bình phương rồi thu gọn thành $x^2+3x+2=0$. So hai nghiệm với điều kiện rồi cộng.
+B Số $2$ là tích hai nghiệm. Đề hỏi tổng. ;; (-1)*(-2)
+C Hai nghiệm của $x^2+3x+2=0$ đều âm. Tổng của chúng không thể là số dương.
+D $x=-2$ chỉ là một nghiệm. Phương trình còn một nghiệm nữa cũng thỏa $x\le 1$.
+#193
+1 Vế trái không âm. Vậy $x$ phải thỏa điều kiện gì?
+2 Với $x\ge 0$, bình phương hai vế được $2x^2-2x+1=x^2$.
+3 Thu gọn thành $x^2-2x+1=0$. Vế trái là một bình phương quen thuộc.
+A Với $x=2$ vế trái bằng $\sqrt{5}$, khác $2$.
+B Với $x=-1$ vế phải âm, còn vế trái là căn bậc hai nên không âm.
+D Với $x=0$ vế trái bằng $1$ còn vế phải bằng $0$.
+#194
+1 Hai căn bằng nhau khi hai biểu thức dưới căn bằng nhau và không âm.
+2 Giải $2x^2-3x=x^2-2$ với điều kiện $x^2-2\ge 0$.
+3 Phương trình thành $x^2-3x+2=0$. Thay từng nghiệm vào $x^2-2$ để kiểm tra điều kiện.
+B Với $x=3$ hai biểu thức dưới căn là $9$ và $7$, không bằng nhau.
+C Với $x=1$ thì $x^2-2=-1<0$ nên căn không xác định.
+D Bạn chưa kiểm tra điều kiện. Với $x=1$ thì $x^2-2=-1<0$ nên phải loại.
+#195
+1 Tìm nghiệm trước, rồi xem nghiệm thuộc tập hợp nào.
+2 Với $x\ge 4$, bình phương hai vế được $x^2-7x+10=(x-4)^2$.
+3 Khai triển vế phải, $x^2$ triệt tiêu và còn phương trình bậc nhất. Chú ý ngoặc tròn hay ngoặc vuông ở đầu mút.
+A Thử $x=5$: vế trái bằng $0$ còn vế phải bằng $1$. Các số nhỏ hơn $5$ trong tập này làm biểu thức dưới căn âm.
+B Tập này không chứa đầu mút $6$. Bạn thử thay $x=6$ vào phương trình.
+C Hai ngoặc tròn đều bỏ đầu mút. Bạn thử thay $x=6$ vào phương trình.

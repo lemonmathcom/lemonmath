@@ -23541,6 +23541,7 @@
     "779f608f9764545e1572104f": {"source":"[[LM0]]Ta có [[LM1]] hàm số đồng biến trên [[LM2]].[[LM3]]\n","en":"[[LM0]]We have [[LM1]], the function is increasing on [[LM2]].[[LM3]]"},
     "7ca59f243196a12c7e9a68eb": {"source":"[[LM0]]Hàm số [[LM1]] [[LM2]] đồng biến trong khoảng nào sau đậy?[[LM3]]\n","en":"[[LM0]]The function [[LM1]] [[LM2]] is increasing on which of the following intervals?[[LM3]]"},
     "f048ec7fef4cb4a30cb105bf": {"source":"[[LM0]]Hệ số [[LM1]] nên hàm số đồng biến trên khoảng [[LM2]][[LM3]]\n","en":"[[LM0]]Coefficient [[LM1]], so the function is increasing on the interval [[LM2]][[LM3]]"},
+    "776f11ad76a6a4a164e1b674": {"source":"[[LM0]]Hệ số [[LM1]] nên hàm số nghịch biến trên khoảng [[LM2]][[LM3]]\n","en":"[[LM0]]Coefficient [[LM1]], so the function is decreasing on the interval [[LM2]][[LM3]]"},
     "473c4e307d1f8fa3ac450d64": {"source":"[[LM0]]Hàm số [[LM1]], [[LM2]] nghịch biến trong khoảng nào sau đậy?[[LM3]]\n","en":"[[LM0]]The function [[LM1]], [[LM2]] is decreasing on which of the following intervals?[[LM3]]"},
     "480cc61377309d8fc75b7327": {"source":"[[LM0]]Khoảng đồng biến của hàm số [[LM1]]là:[[LM2]]\n","en":"[[LM0]]The increasing interval of the function [[LM1]] is:[[LM2]]"},
     "81b48f590e727a06f47df571": {"source":"[[LM0]]Cho hàm số [[LM1]] Chọn khẳng định đúng.[[LM2]]\n","en":"[[LM0]]Given the function [[LM1]]. Choose the correct statement.[[LM2]]"},
