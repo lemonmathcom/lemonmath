@@ -17,11 +17,11 @@ Hai bờ rào dài $3$ m và $5$ m gặp nhau tạo thành góc $120^\circ$. Đo
 Đúng $7$ m. Định lí côsin cho $c^2=3^2+5^2-2\cdot 3\cdot 5\cdot\cos 120^\circ=9+25+15=49$, nên $c=7$. Góc tù làm cạnh đối dài hơn so với góc vuông (khi đó chỉ khoảng $5{,}8$ m), nhưng vẫn ngắn hơn $3+5=8$ m. Bài này dạy bạn tính cạnh và góc của mọi tam giác như thế.
 :::
 
-Bạn muốn biết khoảng cách giữa hai điểm $A$ và $B$ ở hai bờ đối diện của một cái ao, nhưng không thể lội qua. Đứng ở điểm $C$ trên bờ, bạn đo được $CA=120$ m, $CB=95$ m và $\widehat{ACB}=70^\circ$. Từ ba số đo đó, có tính được $AB$ không?
+Bạn muốn đo khoảng cách giữa hai điểm $A$ và $B$ ở hai bờ đối diện của một cái ao. Làm sao đo được khi không thể căng thước dây qua mặt nước? Từ một điểm $C$ trên bờ, bạn đo được $CA=120$ m, $CB=95$ m và $\widehat{ACB}=70^\circ$. Liệu ba số đo ấy đã đủ để tính $AB$ chưa?
 
-Nếu góc $C$ là góc vuông thì quá dễ: dùng định lí Pythagore là xong. Nhưng ở đây góc $C$ bằng $70^\circ$, mà ngoài đời hiếm khi ta gặp đúng góc vuông. Tin vui là bạn đã có sẵn công cụ: ở [bài trước](lesson:trig-ratios-0-180) bạn đã biết $\sin$ và $\cos$ của mọi góc từ $0^\circ$ đến $180^\circ$. Bài này dùng chúng để tính cạnh, góc và diện tích của bất kì tam giác nào, vuông hay không vuông.
+Nếu góc $C$ vuông, bạn có thể dùng ngay định lí Pythagore. Nhưng ở đây góc $C$ chỉ bằng $70^\circ$. Trong [bài trước](lesson:trig-ratios-0-180), bạn đã học cách tìm $\sin$ và $\cos$ của các góc từ $0^\circ$ đến $180^\circ$. Ta sẽ dùng chúng để tính cạnh, góc và diện tích của một tam giác bất kì.
 
-Để khỏi nhắc lại nhiều lần, trong cả bài ta quy ước: tam giác là $ABC$, các cạnh đối diện $A, B, C$ là $a, b, c$; $R$ là bán kính đường tròn ngoại tiếp, $r$ là bán kính đường tròn nội tiếp, $p=\frac{a+b+c}{2}$ là nửa chu vi. Mẹo nhớ: chữ thường đứng đối diện chữ hoa cùng tên.
+Trong tam giác $ABC$, ta kí hiệu các cạnh đối diện với các đỉnh $A, B, C$ lần lượt là $a, b, c$. Bạn có thể nhớ theo cặp chữ hoa và chữ thường cùng tên. Ta dùng $R$ cho bán kính đường tròn ngoại tiếp, $r$ cho bán kính đường tròn nội tiếp và $p=\frac{a+b+c}{2}$ cho nửa chu vi.
 
 :::diagram Tam giác $ABC$ và các cạnh
 alt: Tam giác ABC có A ở bên trái, B ở bên phải, C ở phía trên; các cạnh đối diện mỗi đỉnh được ghi là a, b, c
@@ -39,7 +39,7 @@ label 3,-0.4 "c"
 
 ### Khám phá: Pythagore cần sửa thế nào?
 
-Ta bắt đầu từ thứ quen thuộc. Xét tam giác có $b=3$, $c=4$. Nếu $A=90^\circ$ thì $a^2=9+16=25$. Còn nếu góc $A$ khép lại còn $60^\circ$ thì sao? Cạnh $a$ chắc chắn ngắn đi, nhưng ngắn đi bao nhiêu? Đặt $A$ ở gốc toạ độ, $B(4; 0)$ trên trục hoành, khi đó $C$ có toạ độ $(3\cos60^\circ; 3\sin60^\circ)\approx(1{,}5; 2{,}598)$. Tính $a^2=BC^2$:
+Hãy thử giữ nguyên hai cạnh $b=3$, $c=4$ rồi thay đổi góc xen giữa. Khi $A=90^\circ$, ta có $a^2=9+16=25$. Nếu khép góc $A$ lại còn $60^\circ$, cạnh $a$ sẽ ngắn đi bao nhiêu? Đặt $A$ ở gốc toạ độ và $B(4; 0)$ trên trục hoành. Khi đó $C$ có toạ độ $(3\cos60^\circ; 3\sin60^\circ)\approx(1{,}5; 2{,}598)$. Ta tính $a^2=BC^2$ như sau.
 
 $$a^2=(4-1{,}5)^2+2{,}598^2\approx6{,}25+6{,}75=13.$$
 
@@ -204,11 +204,11 @@ Những lỗi dưới đây không phải do không hiểu bài, mà thường d
 - Diện tích: $S=\frac12ab\sin C=\sqrt{p(p-a)(p-b)(p-c)}=\frac{abc}{4R}=pr$.
 - Máy tính ở chế độ độ; làm tròn ở bước cuối.
 
-Vậy là không cần lội qua ao, chỉ với hai cạnh và một góc đo trên bờ, định lí côsin đã cho ta $AB\approx125$ m. Điều đáng nhớ nhất: nhìn dữ kiện trước, biết góc xen giữa thì dùng côsin, biết cặp cạnh – góc đối diện thì dùng sin.
+Chỉ với hai cạnh và góc xen giữa đo được trên bờ, ta đã dùng định lí côsin để tìm ra $AB\approx125$ m. Lần sau, hãy đánh dấu các dữ kiện trên hình trước. Nếu biết hai cạnh và góc xen giữa, bạn hãy nghĩ đến định lí côsin. Nếu biết một cạnh và góc đối diện, hãy thử dùng định lí sin.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Góc đã biết nằm giữa hai cạnh nào?
+**Gợi ý cho bài đầu.** Bạn thử đánh dấu góc đã biết trên hình. Hai cạnh nào tạo nên góc đó?
 
 :::exercise
 Cho tam giác $ABC$ có $b=6$, $c=8$ và $A=60^\circ$. Tính $a$.

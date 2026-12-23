@@ -17,15 +17,15 @@ You know that $\sin 30^\circ=\dfrac12$. What about $\sin 150^\circ$: negative, $
 Positive, and exactly $\dfrac12$, the same as $\sin 30^\circ$. On the unit semicircle, $150^\circ$ and $30^\circ$ give two points that mirror each other across the vertical axis, at the same height, while their cosines have opposite signs. This lesson helps you "see" trigonometric values on that semicircle.
 :::
 
-A barrier arm $1$ m long turns about a pivot $O$ at road level. When the arm makes $30^\circ$ with the road, its tip is $0.5$ m high and about $0.87$ m to the right of $O$. If the arm keeps turning until it reaches $150^\circ$, where is the tip: how high, on which side of $O$, and how far?
+Imagine a barrier arm $1$ m long turning about a pivot $O$ at road level. When the arm makes an angle of $30^\circ$ with the road, its tip is $0.5$ m high and about $0.87$ m to the right of $O$. If the arm keeps turning to $150^\circ$, how high will the tip be? Which side of $O$ will it be on, and how far across?
 
-For $30^\circ$ we can draw a right-angled triangle and work it out at once. But $150^\circ$ does not fit inside any right-angled triangle, because the sine and cosine you met in grade 9 are only for acute angles. This lesson extends them to every angle from $0^\circ$ to $180^\circ$. The extension is very natural, and it answers the barrier question too: which side the tip is on, and how high.
+At $30^\circ$, you can draw a perpendicular from the tip to the road to form a right-angled triangle. But $150^\circ$ is an obtuse angle. How can we extend the definitions of sine and cosine you learnt for acute angles in grade 9? Follow the tip as the arm turns from $0^\circ$ to $180^\circ$.
 
 ## The unit semicircle
 
-The idea is to replace the right-angled triangle with a shape that never "runs out of room" as the angle grows: a semicircle. Draw the half of the circle above the $x$-axis with centre $O(0, 0)$ and radius $1$. This is the **unit semicircle**: its points $(x, y)$ satisfy $x^2+y^2=1$ and $y\geq0$.
+The tip traces a semicircle. Draw it above the $x$-axis with centre $O(0, 0)$ and radius $1$. On this **unit semicircle**, every point $(x, y)$ satisfies $x^2+y^2=1$ and $y\geq0$.
 
-Take an angle $\alpha$ from $0^\circ$ to $180^\circ$. Think of the barrier arm from the start: it begins lying along the ray $Ox$ and turns anticlockwise through $\alpha$. This ray meets the semicircle at exactly one point $M(x_0, y_0)$.
+Choose an angle $\alpha$ between $0^\circ$ and $180^\circ$, including the endpoints. Start with the arm along the ray $Ox$ and turn it anticlockwise through $\alpha$. The ray from the pivot through the tip meets the semicircle at exactly one point $M(x_0, y_0)$.
 
 :::graph The point $M$ for the angle $\alpha$
 drag: trig
@@ -268,11 +268,11 @@ So $\alpha\approx53.13^\circ$ or $\alpha\approx126.87^\circ$.
 - $\sin^2\alpha+\cos^2\alpha=1$, $1+\tan^2\alpha=\dfrac1{\cos^2\alpha}$, $1+\cot^2\alpha=\dfrac1{\sin^2\alpha}$. After taking a square root, choose the sign.
 - Calculator: degree mode; $\sin^{-1}$ gives only the acute angle, so remember the supplementary one.
 
-Back to the barrier from the start: at $150^\circ$ the tip is still $0.5$ m high and about $0.87$ m from $O$, but on the left, because $\cos150^\circ<0$. You only need to remember one picture: the point $M$ on the semicircle, whose $x$-coordinate is the cosine and $y$-coordinate the sine. Everything else in the lesson can be read from that picture.
+When the arm reaches $150^\circ$, the tip is still $0.5$ m high. It now lies about $0.87$ m to the left of $O$ horizontally because $\cos150^\circ<0$. Look again at the point $M$ on the unit semicircle. Its $x$-coordinate gives the cosine of the angle and its $y$-coordinate gives the sine.
 
 ## Practice
 
-**A question to start with.** What is the supplement of the given angle?
+**A question to start with.** What acute angle supplements the given angle? Which coordinate do the two points on the semicircle share?
 
 :::exercise
 Use the supplementary rule to find $\sin150^\circ$, $\cos150^\circ$, $\tan150^\circ$, $\cot150^\circ$.

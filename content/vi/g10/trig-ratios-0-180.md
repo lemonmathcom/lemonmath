@@ -17,15 +17,15 @@ Bạn đã biết $\sin 30^\circ=\dfrac12$. Còn $\sin 150^\circ$ thì sao: âm,
 Dương, và bằng đúng $\dfrac12$, như $\sin 30^\circ$. Trên nửa đường tròn đơn vị, góc $150^\circ$ và góc $30^\circ$ cho hai điểm đối xứng nhau qua trục tung, cùng một độ cao. Còn côsin của chúng thì trái dấu. Bài này giúp bạn "nhìn" thấy các giá trị lượng giác trên nửa đường tròn đó.
 :::
 
-Một thanh chắn dài $1$ m quay quanh trục $O$ đặt sát mặt đường. Khi thanh nghiêng $30^\circ$ so với mặt đường, đầu thanh cao $0{,}5$ m và ở bên phải $O$ khoảng $0{,}87$ m. Nếu thanh quay tiếp đến $150^\circ$ thì đầu thanh ở đâu: cao bao nhiêu, bên nào của $O$, cách bao xa?
+Hãy hình dung một thanh chắn dài $1$ m quay quanh trục $O$ sát mặt đường. Khi thanh nghiêng $30^\circ$ so với mặt đường, đầu thanh cao $0{,}5$ m và nằm bên phải $O$ khoảng $0{,}87$ m. Nếu thanh quay tiếp đến $150^\circ$, đầu thanh sẽ cao bao nhiêu? Nó nằm bên nào của $O$ và cách trục bao xa theo phương ngang?
 
-Với góc $30^\circ$, ta vẽ một tam giác vuông là tính được ngay. Nhưng góc $150^\circ$ thì không nằm gọn trong tam giác vuông nào cả, vì sin và côsin bạn học ở lớp 9 chỉ dành cho góc nhọn. Bài này mở rộng chúng cho mọi góc từ $0^\circ$ đến $180^\circ$. Cách mở rộng rất tự nhiên, và nó sẽ trả lời luôn câu hỏi về thanh chắn: đầu thanh ở bên nào, cao bao nhiêu.
+Với góc $30^\circ$, bạn có thể hạ một đường vuông góc từ đầu thanh xuống mặt đường để được một tam giác vuông. Nhưng góc $150^\circ$ lại là góc tù. Làm thế nào để dùng sin và côsin mà bạn đã học ở lớp 9 cho góc nhọn? Hãy quan sát đường đi của đầu thanh khi góc quay tăng từ $0^\circ$ đến $180^\circ$.
 
 ## Nửa đường tròn đơn vị
 
-Ý tưởng là thay tam giác vuông bằng một hình không bao giờ "hết chỗ" khi góc lớn dần: một nửa đường tròn. Vẽ nửa đường tròn nằm phía trên trục hoành, tâm $O(0; 0)$, bán kính $1$. Đó là **nửa đường tròn đơn vị**: các điểm $(x; y)$ của nó thoả mãn $x^2+y^2=1$ và $y\geq0$.
+Đầu thanh vạch ra một nửa đường tròn. Ta vẽ nửa đường tròn ấy phía trên trục hoành, với tâm $O(0; 0)$ và bán kính $1$. Trên **nửa đường tròn đơn vị** này, mỗi điểm $(x; y)$ đều thoả mãn $x^2+y^2=1$ và $y\geq0$.
 
-Lấy một góc $\alpha$ từ $0^\circ$ đến $180^\circ$. Bạn cứ hình dung chính thanh chắn ở đầu bài: xuất phát nằm trên tia $Ox$ rồi quay ngược chiều kim đồng hồ một góc $\alpha$. Tia này cắt nửa đường tròn tại đúng một điểm $M(x_0; y_0)$.
+Chọn một góc $\alpha$ từ $0^\circ$ đến $180^\circ$. Hãy đặt thanh chắn dọc theo tia $Ox$ rồi quay thanh ngược chiều kim đồng hồ một góc $\alpha$. Tia xuất phát từ trục quay và đi qua đầu thanh cắt nửa đường tròn tại đúng một điểm $M(x_0; y_0)$.
 
 :::graph Điểm $M$ ứng với góc $\alpha$
 drag: trig
@@ -268,11 +268,11 @@ Vậy $\alpha\approx53{,}13^\circ$ hoặc $\alpha\approx126{,}87^\circ$.
 - $\sin^2\alpha+\cos^2\alpha=1$, $1+\tan^2\alpha=\dfrac1{\cos^2\alpha}$, $1+\cot^2\alpha=\dfrac1{\sin^2\alpha}$. Khai căn xong phải chọn dấu.
 - Máy tính: chế độ độ; $\sin^{-1}$ chỉ cho góc nhọn, nhớ thêm góc bù.
 
-Trở lại thanh chắn ở đầu bài: quay đến $150^\circ$, đầu thanh vẫn cao $0{,}5$ m, cách $O$ khoảng $0{,}87$ m nhưng ở bên trái, vì $\cos150^\circ<0$. Bạn chỉ cần nhớ một hình: điểm $M$ trên nửa đường tròn, hoành độ là côsin, tung độ là sin. Mọi điều khác trong bài đều đọc ra từ hình ấy.
+Khi thanh chắn quay đến $150^\circ$, đầu thanh vẫn cao $0{,}5$ m. Theo phương ngang, đầu thanh nằm bên trái $O$ khoảng $0{,}87$ m vì $\cos150^\circ<0$. Hãy nhìn lại điểm $M$ trên nửa đường tròn đơn vị. Hoành độ cho bạn biết côsin của góc quay, còn tung độ cho biết sin.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Góc bù với góc đã cho có số đo bao nhiêu?
+**Gợi ý cho bài đầu.** Bạn thử tìm góc nhọn bù với góc đã cho. Hai điểm tương ứng trên nửa đường tròn có cùng toạ độ nào?
 
 :::exercise
 Dùng quy tắc góc bù nhau để tìm $\sin150^\circ$, $\cos150^\circ$, $\tan150^\circ$, $\cot150^\circ$.

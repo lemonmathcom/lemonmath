@@ -17,11 +17,11 @@ Two fences $3$ m and $5$ m long meet at an angle of $120^\circ$. How long is the
 Exactly $7$ m. The cosine rule gives $c^2=3^2+5^2-2\cdot 3\cdot 5\cdot\cos 120^\circ=9+25+15=49$, so $c=7$. The obtuse angle makes the opposite side longer than a right angle would (about $5.8$ m), yet still shorter than $3+5=8$ m. This lesson shows you how to find the sides and angles of any triangle.
 :::
 
-You want the distance between two points $A$ and $B$ on opposite sides of a pond, but you cannot walk across. Standing at a point $C$ on the shore, you measure $CA=120$ m, $CB=95$ m and $\angle ACB=70^\circ$. Can you work out $AB$ from these three measurements?
+How could you measure the distance between two points $A$ and $B$ on opposite banks of a pond if you could not stretch a tape measure across the water? From a point $C$ on the bank, you measure $CA=120$ m, $CB=95$ m and $\angle ACB=70^\circ$. Is that enough to find $AB$?
 
-If the angle at $C$ were a right angle, it would be easy: Pythagoras' theorem and we are done. But here the angle is $70^\circ$, and in real life right angles are rare. The good news is that you already have the tools: in [the previous lesson](lesson:trig-ratios-0-180) you learned $\sin$ and $\cos$ for every angle from $0^\circ$ to $180^\circ$. This lesson uses them to find the sides, angles and area of any triangle, right-angled or not.
+If the angle at $C$ were a right angle, you could use Pythagoras' theorem straight away. Here the angle is $70^\circ$. In [the previous lesson](lesson:trig-ratios-0-180), you learnt how to find $\sin$ and $\cos$ for angles from $0^\circ$ to $180^\circ$. We can use them to find sides, angles and areas in any triangle.
 
-So we do not have to repeat ourselves, we agree on this for the whole lesson: the triangle is $ABC$, the sides opposite $A, B, C$ are $a, b, c$; $R$ is the radius of the circumscribed circle, $r$ the radius of the inscribed circle, and $p=\frac{a+b+c}{2}$ the semi-perimeter. A way to remember: each small letter sits opposite the capital with the same name.
+In triangle $ABC$, we label the sides opposite vertices $A, B, C$ as $a, b, c$ respectively. To remember which side is which, look across from each capital letter for its lowercase partner. We use $R$ for the circumradius, $r$ for the inradius and $p=\frac{a+b+c}{2}$ for the semi-perimeter.
 
 :::diagram Triangle $ABC$ with its sides
 alt: Triangle ABC with vertices A at the left, B at the right and C at the top, and the sides opposite each vertex labelled a, b and c
@@ -39,7 +39,7 @@ label 3,-0.4 "c"
 
 ### Exploring: how should Pythagoras' theorem be corrected?
 
-We start from something familiar. Take a triangle with $b=3$, $c=4$. If $A=90^\circ$, then $a^2=9+16=25$. But what if angle $A$ closes up to $60^\circ$? Side $a$ must get shorter, but by how much? Put $A$ at the origin and $B(4, 0)$ on the $x$-axis; then $C$ has coordinates $(3\cos60^\circ, 3\sin60^\circ)\approx(1.5, 2.598)$. Compute $a^2=BC^2$:
+Keep two sides $b=3$ and $c=4$ fixed and vary the angle between them. When $A=90^\circ$, we have $a^2=9+16=25$. If we narrow angle $A$ to $60^\circ$, how much shorter does side $a$ get? Place $A$ at the origin and $B(4, 0)$ on the $x$-axis. Then $C$ has coordinates $(3\cos60^\circ, 3\sin60^\circ)\approx(1.5, 2.598)$. We can now calculate $a^2=BC^2$.
 
 $$a^2=(4-1.5)^2+2.598^2\approx6.25+6.75=13.$$
 
@@ -204,13 +204,13 @@ These mistakes rarely come from not understanding; they usually come from rushin
 - Area: $S=\frac12ab\sin C=\sqrt{p(p-a)(p-b)(p-c)}=\frac{abc}{4R}=pr$.
 - Calculator in degree mode; round only at the last step.
 
-So without wading across the pond, two sides and one angle measured on the shore were enough: the cosine rule gives $AB\approx125$ m. The thing most worth remembering: look at the data first; an included angle means the cosine rule, a side–opposite angle pair means the sine rule.
+With just two sides and the angle between them measured from the bank, we used the cosine rule to find $AB\approx125$ m. Next time, mark the measurements on a sketch first. If you know two sides and the included angle, consider the cosine rule. If you know a side and its opposite angle, try the sine rule.
 
 ## Practice
 
-Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; before each one, sketch the triangle and mark what you know, and the picture will tell you which rule to use. Then open the solution and compare.
+Before each exercise, sketch the triangle and mark what you know. Which rule connects those measurements to the quantity you need? Try it yourself, then compare your working with the solution.
 
-**A question to start with.** Which two sides enclose the known angle?
+**A question to start with.** Mark the known angle on your sketch. Which two sides form it?
 
 :::exercise
 In triangle $ABC$, $b=6$, $c=8$ and $A=60^\circ$. Find $a$.
