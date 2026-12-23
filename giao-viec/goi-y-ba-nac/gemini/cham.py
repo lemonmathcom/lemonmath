@@ -147,7 +147,7 @@ def menh_de_so(f):
 CMD = set('''dfrac frac tfrac sqrt sin cos tan cot log ln cdot times le ge ne neq leq geq leqslant geqslant approx pm mp infty in notin subset subseteq supset supseteq not cup cap setminus backslash
 vdots varnothing emptyset forall exists Rightarrow Leftrightarrow Leftarrow rightarrow to iff mathbb mathrm text overrightarrow vec overline widehat hat bar alpha beta gamma varphi phi pi Delta Omega omega lambda
 begin end left right quad qquad perp parallel angle circ ldots cdots dots sum lim limits displaystyle min max triangle mid lvert rvert lVert rVert vert Vert colon land lor equiv sim cong binom'''.split())
-CAM = [(r'(?:phương án|đáp án|lựa chọn|câu|ý|chọn)\s+(?:đúng là\s+)?[A-D](?![\wÀ-ỹ])', 'nhắc chữ cái của phương án'), (r'(?<![\wÀ-ỹ])(?:em|các bạn|các em|(?<!tập )(?<!Tập )(?<!hợp )(?<!khoảng )con)(?![\wÀ-ỹ])', 'phải xưng "bạn"'),
+CAM = [(r'(?:phương án|đáp án|lựa chọn|câu|ý|chọn)\s+(?:đúng là\s+)?[A-D](?![\wÀ-ỹ])', 'nhắc chữ cái của phương án'), (r'(?<![\wÀ-ỹ])(?:em|các bạn|các em|(?<!tập )(?<!Tập )(?<!hợp )(?<!khoảng )con(?! đường| số| xúc xắc| tem))(?![\wÀ-ỹ])', 'phải xưng "bạn"'),
        (r'[Dd]ễ thấy|[Hh]iển nhiên|[Dd]ễ dàng|[Đđ]ơn giản là|cẩu thả|ngớ ngẩn|bất cẩn', 'từ chê trách hoặc "dễ thấy"'), (r'!', 'dấu chấm than'),
        (r'[\U0001F300-\U0001FAFF\u2600-\u27BF]', 'biểu tượng cảm xúc'), (r'lời giải (?:trên|mẫu)|theo đáp án', 'nhắc tới lời giải ngoài câu')]
 NGUYEN_NHAN = re.compile(r'[Bb]ạn (?:đã|quên|nhầm|mới|chưa|thiếu|thừa|bỏ)|[Bb]ạn (?:tính|lấy|cộng|trừ|nhân|chia|dùng|đổi) (?!lại|thử)|[Kk]ết quả này (?:có khi|có được|là do|do)|[Cc]ó thể bạn|[Cc]ó lẽ bạn')
