@@ -863,6 +863,8 @@ body.menu-open .install-bar { display: none; }
   .online-worksheet .library-paper-part > section > h4 + div > strong:first-child::after { content: ":"; }
   .online-worksheet .library-paper-part > section > h4 + :is(p, div) + p { margin-top: .35em; }
   .online-worksheet .worksheet-choice-list { margin: .35em 0 .1em; }
+  /* a stacked fraction inside a line (\dfrac in "a) … nhỏ hơn 43/10 triệu đồng") overlapped the line below: room above and below */
+  .paper-prose [data-question-type] .katex:not(.katex-display > .katex):has(.mfrac) { vertical-align: middle; padding: .25em 0; }
 }
 @media screen and (max-width: 600px) {
   .online-worksheet { font-size: 1.04rem; }
