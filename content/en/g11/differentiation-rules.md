@@ -11,11 +11,11 @@ minutes: 25
 - Apply the derivative to problems on motion, growth and profit.
 :::
 
-Suppose an object moves along a straight line and after $t$ seconds is $s(t)=t^3-6t^2+9t$ metres from the origin (hypothetical figures). We have $s(1)=4$, $s(2)=2$, $s(3)=0$, $s(4)=4$. The object moves forward, then back, then forward again. Finding the velocity at each moment from the definition means setting up a long limit every time. Is there a quick way to find the velocity at every instant, and to tell when the object is momentarily at rest?
+An object moves along a straight line. After $t$ seconds its position relative to the origin is $s(t)=t^3-6t^2+9t$ metres. Compare the four readings $s(1)=4$, $s(2)=2$, $s(3)=0$ and $s(4)=4$. The object moves forwards, backwards and then forwards again. Can we find its velocity at any instant and tell when it comes to rest without setting up a fresh limit each time?
 
 ## Exploration: finding the pattern
 
-Using the definition, we find $(x^n)'$ for a few values of $n$: simplify the quotient $\dfrac{x^n-x_0^n}{x-x_0}$, then let $x\to x_0$.
+Use the definition to find $(x^n)'$ for several values of $n$. In each case, simplify the quotient $\dfrac{x^n-x_0^n}{x-x_0}$ before letting $x\to x_0$.
 
 | Function | $x^2$ | $x^3$ | $x^4$ |
 |---|---|---|---|
@@ -236,11 +236,11 @@ $$y'=\frac{1\cdot(x-1)-(x+2)\cdot1}{(x-1)^2}=\frac{x-1-x-2}{(x-1)^2}=\frac{-3}{(
 - Chain rule: $y'_x=f'(u)\,g'(x)$; $\left(u^n\right)'=nu^{n-1}u'$, $\left(e^u\right)'=u'e^u$, $(\ln u)'=\dfrac{u'}{u}$.
 - Tangent: $y=f'(x_0)(x-x_0)+f(x_0)$; the tangent is horizontal when $f'(x_0)=0$.
 
-The rules of differentiation are like a toolkit: know each tool and when to reach for it. With a complicated function, break it into sums, products, quotients or composites before you start.
+Identify the outermost operation first. Is the function a sum, a product, a quotient or a composition? Choose the matching rule, then work through the parts inside.
 
 ## Practice
 
-**A question to start with.** How does the exponent change when you differentiate a power?
+**A question to start with.** When you differentiate a power, how does the original exponent affect the new coefficient? What is the new exponent?
 
 :::exercise
 Differentiate:

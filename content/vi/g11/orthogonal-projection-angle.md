@@ -11,11 +11,11 @@ minutes: 25
 - Vận dụng vào hình chóp, hình lập phương và bài toán thực tế (thang, cột, dây neo).
 :::
 
-Giả sử một chiếc thang dài $4$ m dựa vào tường thẳng đứng, chân thang cách tường $1{,}5$ m (số liệu giả định). Thang nghiêng bao nhiêu so với mặt đất? Để trả lời, ta cần một cách đo góc giữa một đường thẳng và một mặt phẳng.
+Một chiếc thang dài $4$ m tựa vào tường thẳng đứng. Chân thang cách tường $1{,}5$ m trên mặt đất nằm ngang. Muốn biết thang nghiêng bao nhiêu so với mặt đất, bạn sẽ đo góc giữa thang và đường nào trên mặt đất?
 
 ## Khám phá: bóng của đường thẳng
 
-Khi ánh nắng chiếu thẳng đứng xuống sân phẳng, bóng của cây gậy trên sân là một đoạn thẳng. Bóng đó chính là hình chiếu vuông góc của cây gậy lên sân. Cây gậy càng dựng đứng thì bóng trên sân càng ngắn.
+Hãy hình dung ánh nắng chiếu thẳng đứng xuống sân nằm ngang. Bóng của một cây gậy đặt nghiêng chính là hình chiếu vuông góc của nó lên mặt sân. Khi bạn dựng gậy dần lên, bóng ngắn đi. Nếu gậy thẳng đứng, bóng còn lại hình gì?
 
 Cho cây gậy $SA$ dài $5$ có chân $A$ trên sân, đầu $S$ cách sân $h$ (đơn vị tuỳ ý). Bóng của gậy là đoạn $AH$ với $H$ là hình chiếu của $S$ lên sân, và $AH=\sqrt{25-h^2}$.
 
@@ -169,11 +169,11 @@ Vậy thang nghiêng khoảng $68{,}0^\circ$ so với mặt đất.
 - Muốn tính góc, dựng $SH\perp(P)$ rồi dùng tam giác vuông $SAH$: $\sin\widehat{SAH}=\dfrac{SH}{SA}$, $\cos\widehat{SAH}=\dfrac{AH}{SA}$.
 - Định lí ba đường vuông góc: $b\subset(P)$ thì $b\perp a\iff b\perp a'$.
 
-Góc giữa đường thẳng và mặt phẳng luôn được đo qua hình chiếu của đường thẳng ấy. Bạn tìm chân đường vuông góc trước, phần còn lại chỉ là một tam giác vuông quen thuộc.
+Với đường thẳng cắt mặt phẳng và không vuông góc với nó, hãy tìm hình chiếu vuông góc của đường thẳng lên mặt phẳng. Góc giữa đường thẳng và hình chiếu chính là góc cần tìm. Bạn thường có thể tính góc đó trong một tam giác vuông.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đường nào đi qua đỉnh và vuông góc với đáy?
+**Gợi ý cho bài đầu.** Hãy đọc lại giả thiết. Đường nào qua đỉnh đã vuông góc với mặt đáy? Đường ấy gặp mặt đáy ở đâu?
 
 :::exercise
 Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB=3$, $AD=4$, $SA\perp(ABCD)$ và $SA=5$. Tính góc giữa $SC$ và $(ABCD)$, làm tròn đến hàng phần mười của độ.

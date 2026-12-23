@@ -11,11 +11,11 @@ minutes: 25
 - Apply this to pyramids, cubes, tetrahedra and real-life problems.
 :::
 
-Suppose a builder sets up a $6$ m pole on a flat yard (assumed figures). Infinitely many lines on the yard pass through the foot of the pole, yet to check that the pole is upright the builder only presses a set square against its foot in two different directions. If both give a right angle, the pole is upright. Why is it enough to check two directions instead of infinitely many?
+A builder sets up a $6$ m pole on level ground. Infinitely many lines on the ground pass through the foot of the pole. The builder places a set square along just two distinct lines through that point. Both checks give right angles. Why is that enough to conclude that the pole is upright?
 
 ## Exploration: one line perpendicular to many lines
 
-Consider the cuboid $ABCD.A'B'C'D'$ with $AB=4$, $AD=3$, $AA'=5$. The edge $AA'$ is perpendicular to $AB$ and $AD$. We use the converse of Pythagoras' theorem to test whether $AA'$ is also perpendicular to other lines of the base through $A$.
+Consider the cuboid $ABCD.A'B'C'D'$ with $AB=4$, $AD=3$ and $AA'=5$. We know that $AA'$ is perpendicular to both $AB$ and $AD$. Use the converse of Pythagoras’ theorem to check whether $AA'$ is also perpendicular to other lines in the base through $A$.
 
 | Line $AX$ in the base | $AX^2$ | $A'X^2$ | $AA'^2+AX^2$ | Conclusion |
 |---|---|---|---|---|
@@ -170,11 +170,11 @@ So the pole is perpendicular to the yard.
 - Through a point there is exactly one plane perpendicular to a given line and exactly one line perpendicular to a given plane.
 - If $d\perp(P)$ then $d$ is perpendicular to every line in $(P)$; this creates right triangles for computing lengths.
 
-To show a line is perpendicular to a plane, you only need two intersecting lines inside that plane. This neat condition is the key to almost every perpendicularity problem in space.
+To prove that a line is perpendicular to a plane, first find two intersecting lines in the plane. Then show that the given line is perpendicular to each of them.
 
 ## Practice
 
-**A question to start with.** Which two intersecting lines in the base are perpendicular to the upright edge?
+**A question to start with.** Look at the foot of the upright edge. Which two edges of the base meet there at right angles to the upright edge?
 
 :::exercise
 In the cube $ABCD.A'B'C'D'$, prove that:
