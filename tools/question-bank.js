@@ -629,14 +629,14 @@ function renderOnlineWorksheet(sheet, lang = 'vi', bank) {
   const groups = documentParts.group(questions);
   const questionLabel = en ? 'Question' : 'Câu';
   const solutions = `<h2 id="loi-giai">${en ? 'Answers and solutions' : 'Đáp án và lời giải'}</h2>
-    ${groups.map(({ type, items }) => `<div class="library-paper-part"><h3 class="lm-doc-part">${documentParts.part(lang, type, items.length).title}</h3>
+    ${groups.map(({ type, items }, at) => `<div class="library-paper-part"><h3 class="lm-doc-part">${documentParts.part(lang, type, items.length, undefined, at).title}</h3>
       ${items.map((q, i) => `<section data-question-type="${q.type}"><h4>${questionLabel} ${i + 1}.</h4><div><strong>${en ? 'Answer' : 'Đáp án'}</strong> ${q.answerHtml || esc(q.answers[0])}</div>${q.explanation}</section>`).join('')}</div>`).join('')}`;
   const html = `<div class="prose paper-prose online-worksheet" lang="${lang}">
     <p class="library-source-details">${en ? (sheet.sourcePath ? 'Digitised and edited by Lemonmath. ' : 'Questions and solutions by Lemonmath. ') : (sheet.sourcePath ? 'Số hoá và biên tập bởi Lemonmath. ' : 'Biên soạn và lời giải của Lemonmath. ')}${esc(en ? credit : sheet.nguon)}</p>
     ${credit ? `<p class="library-source-print">${en ? 'Source' : 'Nguồn'}: ${esc(credit)}</p>` : ''}
     ${sourceUrl ? `<p class="library-source-details"><a href="${esc(sourceUrl)}">${en ? 'Download the original document (Vietnamese)' : 'Tải tài liệu gốc'}</a></p>` : ''}
     <h2>${en ? 'Questions' : 'Đề bài'}</h2>
-    ${groups.map(({ type, items }) => `<div class="library-paper-part">${documentParts.heading(lang, type, items.length)}
+    ${groups.map(({ type, items }, at) => `<div class="library-paper-part">${documentParts.heading(lang, type, items.length, undefined, at)}
       ${items.map((q, i) => `<section aria-labelledby="${q.anchor}" data-question-type="${q.type}"><h4 id="${q.anchor}">${questionLabel} ${i + 1}.</h4>
       ${q.prompt}${q.options.length ? `<ol type="${q.type === 'mc' ? 'A' : 'a'}" class="worksheet-choice-list${q.type === 'mc' ? ' columns-' + optionColumns.get(q.anchor) : ''}">${q.options.map((o) => `<li>${o}</li>`).join('')}</ol>` : ''}</section>`).join('')}</div>`).join('')}
     ${sheet.loai === 'phieu-on-tap' ? `<details class="box box-solution worksheet-answers">

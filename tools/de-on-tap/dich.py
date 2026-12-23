@@ -13,7 +13,8 @@ instead of through the Gemini command.
 
 In en.json each "§" is a formula in the Vietnamese order; English may write "§2" to place
 the second formula (then every formula must be numbered). "‹›" stands for a survey
-category such as "bóng đá" and is translated from CATS.
+category such as "bóng đá" (CATS); "‹p›", "‹n›", "‹d›" for a name, a counted thing and a weekday
+(NAMES, NOUNS, DAYS), tried only when the sentence as written is not in en.json.
 """
 import json
 import os
@@ -31,6 +32,17 @@ CATS = {'bóng đá': 'football', 'cầu lông': 'badminton', 'bóng rổ': 'bas
         'xe đạp': 'cycling', 'đi bộ': 'walking', 'xe buýt': 'bus', 'được đưa đón': 'being driven'}
 CAT_RE = re.compile(r'(?<![\wÀ-ỹ])(' + '|'.join(sorted(map(re.escape, CATS), key=len, reverse=True)) + r')(?![\wÀ-ỹ])')
 TF = {'đúng': 'true', 'sai': 'false'}
+# Primary papers: names, counted things and weekdays vary from paper to paper; one English sentence covers them all.
+# Used only when the sentence as written is not in en.json. Placeholders keep the Vietnamese order.
+NAMES = {x: x for x in ('Mai', 'Lan', 'Minh', 'Hùng', 'Hoa', 'An')}
+NOUNS = {'quả cam': 'oranges', 'bông hoa': 'flowers', 'con vịt': 'ducks', 'quyển vở': 'notebooks', 'cái kẹo': 'sweets', 'quả bóng': 'balls'}
+DAYS = {'Hai': 'Monday', 'Ba': 'Tuesday', 'Tư': 'Wednesday', 'Năm': 'Thursday', 'Sáu': 'Friday'}
+MORE = [
+    ('‹p›', re.compile(r'(?<!\w)(' + '|'.join(NAMES) + r')(?!\w)'), NAMES),
+    ('‹n›', re.compile(r'(?:(?<=§ )|(?<=hiêu ))(' + '|'.join(NOUNS) + r')(?!\w)'), NOUNS),
+    ('‹d›', re.compile(r'[Tt]hứ (' + '|'.join(DAYS) + r')(?!\w)'), DAYS),
+]
+MARKS = ['‹›'] + [mark for mark, _, _ in MORE]
 
 
 def is_tag(value):
@@ -97,15 +109,31 @@ def special(key):
     return None
 
 
+def key_more(key):
+    """Second try: names, counted things and weekdays as placeholders."""
+    found = []
+    for mark, rx, words in MORE:
+        found.append([words[w] for w in rx.findall(key)])
+        key = rx.sub(mark, key)
+    return key, found
+
+
 def english(core, table):
     key, tokens, cats = key_of(core)
     en = special(key)
     if en is None:
         en = table.get(key)
+    more = []
+    if en is None:
+        key, more = key_more(key)
+        en = table.get(key)
     if en is None:
         return None
     for c in cats:
         en = en.replace('‹›', CATS[c], 1)
+    for (mark, _, _), words in zip(MORE, more):
+        for w in words:
+            en = en.replace(mark, w, 1)
     if re.search(r'§\d', en):
         out = re.sub(r'§(\d)', lambda m: tokens[int(m.group(1)) - 1], en)
     else:
@@ -122,7 +150,7 @@ def translate(item, table):
             continue
         en = english(text, table)
         if en is None:
-            missing.append(key_of(text)[0])
+            missing.append(key_more(key_of(text)[0])[0])
             parts.append(text)
         else:
             parts.append(en)
@@ -170,7 +198,7 @@ def main():
                     continue
                 n, en = line.split('|', 1)
                 k = keys[int(n) - 1]
-                if k.count('§') != len(re.findall(r'§', en)) or k.count('‹›') != en.count('‹›'):
+                if k.count('§') != len(re.findall(r'§', en)) or any(k.count(x) != en.count(x) for x in MARKS):
                     sys.exit('Số công thức không khớp ở dòng %s: %s' % (n, en))
                 table[k] = en.strip()
         with open(TABLE, 'w', encoding='utf-8') as f:
