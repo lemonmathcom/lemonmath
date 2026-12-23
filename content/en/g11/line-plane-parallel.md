@@ -406,4 +406,9 @@ The edge $AB$ is parallel to the two faces $(CDD'C')$ and $(A'B'C'D')$; it lies 
 How many edges of the parallelepiped $ABCD.A'B'C'D'$ are parallel to the plane $(ABCD)$?
 ::key 4
 These are the four edges of the top face $A'B'C'D'$; the four base edges lie in $(ABCD)$ and the four lateral edges meet $(ABCD)$.
+
+::sa TH
+A clothes rail is parallel to the floor, and one end of it is $1.9$ m from the floor. Exactly in the middle Mum hangs a dress that reaches $1.4$ m down from the rail to its hem. How many metres is the hem from the floor?
+::key 0.5
+The rail is parallel to the floor, so every point of it is the same distance from the floor, $1.9$ m. The hem is $1.9-1.4=0.5$ (m) from the floor.
 :::

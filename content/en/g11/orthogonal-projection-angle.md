@@ -471,4 +471,9 @@ $\cos\varphi=\dfrac36=0.5$, so $\varphi=60^\circ$.
 The pyramid $S.ABCD$ has a square base of side $4$, $SA\perp(ABCD)$ and $SA=4$. Find the tangent of the angle between $SC$ and $(ABCD)$, to two decimal places.
 ::key 0.71
 $AC=4\sqrt2$, so $\tan=\dfrac4{4\sqrt2}=\dfrac1{\sqrt2}\approx0.71$.
+
+::sa TH
+The slide in a playground is a flat chute $4$ m long. Its top end is $2$ m higher than the horizontal ground and its lower end touches the ground. You slide straight from the top end to the lower end. What angle does your path make with the ground, in degrees?
+::key 30
+The orthogonal projection of the path on the ground makes an angle $\alpha$ with the path, where $\sin\alpha=\dfrac24=\dfrac12$. Hence $\alpha=30^\circ$.
 :::

@@ -508,4 +508,9 @@ $5t^2=80\Leftrightarrow t^2=16$, mà $t>0$ nên $t=4$.
 Đồ thị của hàm số $y=ax^2$ đi qua điểm $A(4; 4)$. Tính $a$ (viết kết quả dưới dạng số thập phân).
 ::key 0,25
 $16a=4$ nên $a=0{,}25$.
+
+::sa VD
+Chú mèo đẩy một chiếc ô tô đồ chơi xuống dốc. Quãng đường xe lăn được sau $x$ giây là $y=ax^2$ (mét). Sau $2$ giây xe lăn được $3$ m. Sau $4$ giây xe lăn được bao nhiêu mét?
+::key 12
+Thay $x=2$, $y=3$, ta được $4a=3$, nên $a=\dfrac34$. Khi $x=4$ thì $y=\dfrac34\cdot4^2=12$ (m).
 :::

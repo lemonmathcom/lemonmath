@@ -510,4 +510,9 @@ $S_{\text{đáy}}=9\sqrt3$ nên $V=\dfrac13\cdot9\sqrt3\cdot2=6\sqrt3\approx10{,
 Hình chóp tứ giác đều có cạnh đáy $6$ dm và trung đoạn $7$ dm. Tính diện tích toàn phần (đơn vị: dm²).
 ::key 120
 $S_{xq}=12\cdot7=84$ và $S_{\text{đáy}}=36$ nên $S_{tp}=84+36=120$.
+
+::sa TH
+Bà gói bánh ú thành hình chóp tam giác đều. Đáy bánh có diện tích $24$ cm², bánh cao $7$ cm. Mỗi chiếc bánh ú có thể tích bao nhiêu xăng-ti-mét khối?
+::key 56
+Thể tích chiếc bánh là $V=\dfrac13\cdot24\cdot7=56$ (cm³).
 :::

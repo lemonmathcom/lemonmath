@@ -479,4 +479,9 @@ A tetrahedron has $6$ edges, each $6$ cm long, so the total is $6\cdot6=36$ cm.
 Take seven points in space, with no three collinear and no four coplanar. How many planes pass through three of the seven points?
 ::key 35
 The number of ways to choose three points from seven is $\dbinom{7}{3}=35$, and these planes are all different.
+
+::sa TH
+Some campers put up four poles whose tops $A$, $B$, $C$, $D$ do not all lie in one plane. Each triangular sheet is stretched flat over the tops of three poles. In how many ways can they choose the three poles for a sheet?
+::key 4
+Three points that are not in a straight line determine a plane. There are $4$ choices: $ABC$, $ABD$, $ACD$, $BCD$.
 :::

@@ -555,6 +555,11 @@ Hàng trăm khác $0$: $4$ cách; hàng chục: $4$ cách; hàng đơn vị: $3$
 Có bao nhiêu số có bốn chữ số mà trong đó có ít nhất một chữ số $0$?
 ::key 2439
 Có tất cả $9\cdot10^3=9000$ số có bốn chữ số. Số không có chữ số $0$ nào là $9^4=6561$. Vậy có $9000-6561=2439$ số.
+
+::sa TH
+Hà có $3$ chiếc áo, $4$ chiếc quần và $2$ đôi giày. Mỗi ngày Hà mặc một bộ gồm một áo, một quần, một đôi giày. Hà có thể ăn mặc khác nhau trong nhiều nhất bao nhiêu ngày?
+::key 24
+Theo quy tắc nhân, số bộ khác nhau là $3\cdot4\cdot2=24$. Hà có thể ăn mặc khác nhau trong $24$ ngày.
 :::
 
 :::quiz Tìm lỗi sai

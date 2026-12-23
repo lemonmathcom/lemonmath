@@ -510,4 +510,9 @@ $S_{\text{base}}=9\sqrt3$, so $V=\dfrac13\cdot9\sqrt3\cdot2=6\sqrt3\approx10.4$.
 A regular square-based pyramid has base side $6$ dm and slant height $7$ dm. Find its total surface area (in dm²).
 ::key 120
 $S_{\text{lat}}=12\cdot7=84$ and $S_{\text{base}}=36$, so $S_{\text{total}}=84+36=120$.
+
+::sa TH
+Grandma wraps sticky rice cakes in the shape of a regular triangular pyramid. The base has area $24$ cm² and the cake is $7$ cm high. What is the volume of each cake, in cubic centimetres?
+::key 56
+The volume of the cake is $V=\dfrac13\cdot24\cdot7=56$ (cm³).
 :::

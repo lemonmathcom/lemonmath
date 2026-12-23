@@ -547,4 +547,9 @@ $\dfrac{7\cdot6}{2}=21$.
 Trên một đường thẳng lấy bốn điểm phân biệt. Có bao nhiêu tia có gốc là một trong bốn điểm đó?
 ::key 8
 Mỗi điểm là gốc của hai tia đối nhau: $4\cdot2=8$ tia.
+
+::sa VD
+Sáu bạn chơi trò mạng nhện, đứng ở sáu vị trí mà không có ba bạn nào thẳng hàng. Cứ hai bạn lại căng với nhau một sợi dây thẳng. Cả nhóm cần bao nhiêu sợi dây?
+::key 15
+Mỗi bạn căng dây với $5$ bạn còn lại nên đếm được $6\cdot5=30$ lượt. Mỗi sợi dây đã được đếm hai lần, vì vậy cần $30:2=15$ (sợi).
 :::

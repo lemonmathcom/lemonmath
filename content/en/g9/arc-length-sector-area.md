@@ -404,4 +404,9 @@ $l=\dfrac{\pi\cdot10\cdot36}{180}=2\pi\approx6.28$ cm.
 Find the area (in cm²) of the annulus between two concentric circles of radii $6$ cm and $4$ cm (give your answer to the nearest whole number).
 ::key 63
 $S=\pi\left(36-16\right)=20\pi\approx62.83\approx63$ cm².
+
+::sa TH
+Grandma's paper fan opens into a sector of radius $24$ cm with a central angle of $150^\circ$. Lan wants to glue lace along the curved edge. How many centimetres of lace does she need (give your answer to 1 decimal place)?
+::key 62.8
+The length of the curved edge is $l=\dfrac{150}{180}\pi\cdot24=20\pi\approx62.8$ (cm).
 :::

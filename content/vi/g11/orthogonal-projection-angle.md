@@ -471,4 +471,9 @@ $\cos\varphi=\dfrac36=0{,}5$ nên $\varphi=60^\circ$.
 Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $4$, $SA\perp(ABCD)$ và $SA=4$. Tính $\tan$ của góc giữa $SC$ và $(ABCD)$, làm tròn đến hàng phần trăm.
 ::key 0,71
 $AC=4\sqrt2$ nên $\tan=\dfrac4{4\sqrt2}=\dfrac1{\sqrt2}\approx0{,}71$.
+
+::sa TH
+Máng trượt ở sân chơi là một mặt phẳng dài $4$ m. Đầu trên của máng cao $2$ m so với mặt đất nằm ngang, đầu dưới chạm đất. Bạn trượt thẳng từ đầu trên xuống đầu dưới. Đường trượt tạo với mặt đất một góc bao nhiêu độ?
+::key 30
+Hình chiếu vuông góc của đường trượt trên mặt đất tạo với đường trượt góc $\alpha$ có $\sin\alpha=\dfrac24=\dfrac12$. Do đó $\alpha=30^\circ$.
 :::

@@ -406,4 +406,9 @@ Cạnh $AB$ song song với hai mặt $(CDD'C')$ và $(A'B'C'D')$; nó nằm tro
 Hình hộp $ABCD.A'B'C'D'$ có bao nhiêu cạnh song song với mặt phẳng $(ABCD)$?
 ::key 4
 Đó là bốn cạnh của mặt trên $A'B'C'D'$; bốn cạnh đáy nằm trong $(ABCD)$ và bốn cạnh bên cắt $(ABCD)$.
+
+::sa TH
+Thanh phơi quần áo song song với mặt sàn, một đầu thanh cách sàn $1{,}9$ m. Mẹ treo ngay giữa thanh một chiếc váy dài $1{,}4$ m, tính từ thanh xuống gấu váy. Gấu váy cách sàn bao nhiêu mét?
+::key 0,5
+Thanh phơi song song với mặt sàn nên mọi điểm của thanh cách sàn một khoảng bằng nhau, đều bằng $1{,}9$ m. Gấu váy cách sàn $1{,}9-1{,}4=0{,}5$ (m).
 :::

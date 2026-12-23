@@ -547,4 +547,9 @@ $\dfrac{7\cdot6}{2}=21$.
 Four different points are marked on a line. How many rays have one of these points as their endpoint?
 ::key 8
 Each point is the endpoint of two opposite rays: $4\cdot2=8$ rays.
+
+::sa VD
+Six friends play spider's web. They stand at six places, with no three of them in a straight line, and every two friends stretch a straight piece of string between them. How many pieces of string does the group need?
+::key 15
+Each friend holds strings to the $5$ others, which gives $6\cdot5=30$. Every string has been counted twice, so $30\div2=15$ pieces are needed.
 :::

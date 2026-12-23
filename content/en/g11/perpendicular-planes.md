@@ -623,4 +623,9 @@ Let $O$ be the centre of $ABCD$. The plane angle is $\angle A'OA$ with $\tan=\df
 The pyramid $S.ABCD$ has a rectangular base with $AB=4$ and $BC=3$, triangle $SAB$ is equilateral and $(SAB)\perp(ABCD)$. Find the length $SC$.
 ::key 5
 Let $H$ be the midpoint of $AB$. Then $SH\perp(ABCD)$, $SH=2\sqrt3$ and $HC=\sqrt{4+9}=\sqrt{13}$. So $SC=\sqrt{12+13}=5$.
+
+::sa VD
+Minh opens his laptop on a horizontal desk. The dihedral angle between the screen and the keyboard is $120^\circ$. The screen is a rectangle whose top edge is $20$ cm from the hinge. How far is the top edge from the plane of the keyboard, in centimetres (give your answer to 1 decimal place)?
+::key 17.3
+The screen makes an angle of $180^\circ-120^\circ=60^\circ$ with the plane of the keyboard. The distance is $20\sin60^\circ=10\sqrt3\approx17.3$ (cm).
 :::

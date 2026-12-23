@@ -479,4 +479,9 @@ Tứ diện có $6$ cạnh, mỗi cạnh dài $6$ cm nên tổng là $6\cdot6=36
 Cho bảy điểm trong không gian, không có ba điểm nào thẳng hàng và không có bốn điểm nào đồng phẳng. Có bao nhiêu mặt phẳng đi qua ba trong bảy điểm đó?
 ::key 35
 Số cách chọn ba điểm trong bảy điểm là $\dbinom{7}{3}=35$, và các mặt phẳng này đôi một khác nhau.
+
+::sa TH
+Nhóm cắm trại dựng bốn chiếc cọc có đỉnh là $A$, $B$, $C$, $D$ không cùng nằm trên một mặt phẳng. Mỗi tấm bạt tam giác được căng phẳng qua đỉnh của ba cọc. Có bao nhiêu cách chọn ba cọc để căng bạt?
+::key 4
+Cứ ba điểm không thẳng hàng xác định một mặt phẳng. Có $4$ cách chọn: $ABC$, $ABD$, $ACD$, $BCD$.
 :::

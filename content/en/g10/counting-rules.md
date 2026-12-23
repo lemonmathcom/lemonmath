@@ -555,6 +555,11 @@ The hundreds digit is not $0$: $4$ ways; the tens digit: $4$ ways; the units dig
 How many four-digit numbers contain at least one digit $0$?
 ::key 2439
 There are $9\cdot10^3=9000$ four-digit numbers in all, and $9^4=6561$ of them contain no $0$. So $9000-6561=2439$ numbers contain at least one $0$.
+
+::sa TH
+Hà has $3$ shirts, $4$ pairs of trousers and $2$ pairs of shoes. Each day she wears one shirt, one pair of trousers and one pair of shoes. For how many days at most can she wear a different outfit?
+::key 24
+By the multiplication rule, the number of different outfits is $3\cdot4\cdot2=24$. She can wear a different outfit for $24$ days.
 :::
 
 :::quiz Spot the mistake

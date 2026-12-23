@@ -532,4 +532,9 @@ $B=\dfrac{2^2\sqrt3}{4}=\sqrt3$ and $V=3\sqrt3\approx5.196$, which rounds to $5.
 The pyramid $S.ABC$ has $SA\perp(ABC)$, triangle $ABC$ has its right angle at $B$, and $SA=AB=2$. Find the distance from $A$ to the plane $(SBC)$ (to 2 decimal places).
 ::key 1.41
 $BC\perp(SAB)$, so the distance is the altitude $AH$ of the isosceles right-angled triangle $SAB$: $AH=\dfrac{SB}{2}=\dfrac{2\sqrt2}{2}=\sqrt2\approx1.41$.
+
+::sa VD
+A mouse has bitten a corner off a cube of cheese with edge $6$ cm. The bite is flat and passes through the midpoints of the three edges that meet at one vertex. How many cubic centimetres of cheese has the mouse eaten?
+::key 4.5
+The part eaten is a tetrahedron with three mutually perpendicular edges, each $3$ cm long. Its volume is $\dfrac16\cdot3^3=4.5$ (cm³).
 :::

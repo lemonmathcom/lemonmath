@@ -508,4 +508,9 @@ $5t^2=80\Leftrightarrow t^2=16$, and $t>0$, so $t=4$.
 The graph of $y=ax^2$ passes through the point $A(4, 4)$. Find $a$ (give your answer as a decimal).
 ::key 0.25
 $16a=4$, so $a=0.25$.
+
+::sa VD
+A cat pushes a toy car down a slope. The distance the car rolls in $x$ seconds is $y=ax^2$ (metres). After $2$ seconds it has rolled $3$ m. How many metres has it rolled after $4$ seconds?
+::key 12
+Substituting $x=2$, $y=3$ gives $4a=3$, so $a=\dfrac34$. When $x=4$, $y=\dfrac34\cdot4^2=12$ (m).
 :::

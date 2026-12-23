@@ -532,4 +532,9 @@ $B=\dfrac{2^2\sqrt3}{4}=\sqrt3$, $V=3\sqrt3\approx5{,}196$, làm tròn được 
 Cho hình chóp $S.ABC$ có $SA\perp(ABC)$, tam giác $ABC$ vuông tại $B$, $SA=AB=2$. Tính khoảng cách từ $A$ đến mặt phẳng $(SBC)$ (làm tròn kết quả đến hàng phần trăm).
 ::key 1,41
 $BC\perp(SAB)$ nên khoảng cách là đường cao $AH$ của tam giác vuông cân $SAB$: $AH=\dfrac{SB}{2}=\dfrac{2\sqrt2}{2}=\sqrt2\approx1{,}41$.
+
+::sa VD
+Miếng phô mai hình lập phương cạnh $6$ cm bị chú chuột gặm mất một góc. Vết gặm phẳng, đi qua trung điểm của ba cạnh cùng xuất phát từ một đỉnh. Chú chuột đã ăn bao nhiêu xăng-ti-mét khối phô mai?
+::key 4,5
+Phần bị ăn là khối tứ diện có ba cạnh đôi một vuông góc, mỗi cạnh dài $3$ cm. Thể tích của nó là $\dfrac16\cdot3^3=4{,}5$ (cm³).
 :::

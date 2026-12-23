@@ -623,4 +623,9 @@ Gọi $O$ là tâm $ABCD$, góc phẳng là $\widehat{A'OA}$ với $\tan=\dfrac{
 Hình chóp $S.ABCD$ có đáy là hình chữ nhật $AB=4$, $BC=3$, tam giác $SAB$ đều và $(SAB)\perp(ABCD)$. Tính độ dài $SC$.
 ::key 5
 Gọi $H$ là trung điểm $AB$ thì $SH\perp(ABCD)$ và $SH=2\sqrt3$, $HC=\sqrt{4+9}=\sqrt{13}$. Vậy $SC=\sqrt{12+13}=5$.
+
+::sa VD
+Minh mở máy tính xách tay đặt trên bàn nằm ngang. Góc nhị diện giữa màn hình và bàn phím bằng $120^\circ$. Màn hình là hình chữ nhật, mép trên cách bản lề $20$ cm. Mép trên của màn hình cách mặt phẳng bàn phím bao nhiêu xăng-ti-mét (làm tròn kết quả đến hàng phần mười)?
+::key 17,3
+Màn hình tạo với mặt phẳng bàn phím góc $180^\circ-120^\circ=60^\circ$. Khoảng cách cần tìm là $20\sin60^\circ=10\sqrt3\approx17{,}3$ (cm).
 :::

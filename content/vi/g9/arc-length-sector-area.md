@@ -404,4 +404,9 @@ $l=\dfrac{\pi\cdot10\cdot36}{180}=2\pi\approx6{,}28$ cm.
 Tính diện tích (đơn vị: cm²) của hình vành khuyên giới hạn bởi hai đường tròn đồng tâm bán kính $6$ cm và $4$ cm (làm tròn kết quả đến hàng đơn vị).
 ::key 63
 $S=\pi\left(36-16\right)=20\pi\approx62{,}83\approx63$ cm².
+
+::sa TH
+Chiếc quạt giấy của bà mở ra thành một hình quạt tròn bán kính $24$ cm, góc ở tâm $150^\circ$. Lan muốn dán ren dọc theo mép cong của quạt. Lan cần đoạn ren dài bao nhiêu xăng-ti-mét (làm tròn kết quả đến hàng phần mười)?
+::key 62,8
+Độ dài mép cong là $l=\dfrac{150}{180}\pi\cdot24=20\pi\approx62{,}8$ (cm).
 :::
