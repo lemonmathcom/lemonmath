@@ -12,13 +12,13 @@ minutes: 20
 
 The PE teacher ties a $5$ m rope to the tree in the middle of the schoolyard, ties a piece of chalk to the other end, pulls the rope tight and walks all the way round to draw a line. From the tree, An walks $3$ m east and then $4$ m north; Binh walks $4$ m east, $4$ m north; Chi walks $2$ m west, $4$ m south.
 
-Who is standing exactly on the line, who is inside the ring, and who is outside? Make a guess first, then we will check it together.
+Sketch each path and predict who ends up on the chalk line, who is inside the circle and who is outside. We'll check your predictions by finding each student's distance from the tree.
 
 ## The circle
 
 ### Explore: the points exactly $5$ m from the tree
 
-The chalk always stays exactly $5$ m from the foot of the tree $O$, because the rope is kept tight. To find how far each child is from the tree, notice that east and north are perpendicular, so each distance comes from Pythagoras' theorem:
+The rope stays taut, so the chalk always stays exactly $5$ m from the foot of the tree $O$. How far is An from the tree? The eastward and northward parts of An's walk meet at a right angle. Join An's final position to the tree to see the hypotenuse of a right-angled triangle. We can use Pythagoras' theorem to find each distance.
 
 | Student | An | Binh | Chi |
 |---|---|---|---|
@@ -84,7 +84,7 @@ So $MA=12$ cm.
 
 ## The symmetry of a circle
 
-Fold a paper disc in half along a crease through the centre: the two halves fit exactly on top of each other. Any crease through the centre does the same.
+Fold a paper disc along a crease through the centre. Do the two halves match exactly? Unfold the disc and try a different crease through the centre. You'll find that the halves still match.
 
 :::theorem Centre of symmetry and lines of symmetry
 - A circle has its centre as a centre of symmetry.
@@ -125,11 +125,11 @@ The second slip is easy to make because our eyes trust the picture. Whenever you
 - $M$ lies on, inside or outside $(O, R)$ when $OM=R$, $OM<R$ or $OM>R$.
 - The centre is a centre of symmetry; every line through the centre is a line of symmetry.
 
-Back to the schoolyard: An is on the line, Binh is outside the ring and Chi is inside it. We found that out just by comparing each distance from the tree with the length of the rope.
+Check your predictions against the results. An is on the chalk line, Binh is outside the circle and Chi is inside. All we needed to do was compare each student's distance from the tree with the length of the rope.
 
 ## Practice
 
-**A question to start with.** What length do you compare the distance from the centre with?
+**A question to start with.** Once you know how far each point is from the centre, which length should you compare that distance with?
 
 :::exercise
 Consider the circle $(O, 4\text{ cm})$ and three points $A$, $B$, $C$ with $OA=3$ cm, $OB=4$ cm and $OC=4.5$ cm. Does each point lie inside, on or outside the circle?

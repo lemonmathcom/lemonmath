@@ -10,13 +10,13 @@ minutes: 20
 - Vận dụng các công thức vào bài toán thực tế (bánh xe, đồng hồ, cần gạt nước).
 :::
 
-Khi trời mưa, cần gạt nước của ô tô quét qua mặt kính. Cần gạt quay quanh trục $O$. Lưỡi cao su gắn trên thanh gạt, từ điểm cách $O$ là $10$ cm đến điểm cách $O$ là $50$ cm. Mỗi lần gạt, thanh quay một góc $120^\circ$. Phần kính được lau có dạng gì, và mỗi lần gạt lau được bao nhiêu xăng-ti-mét vuông kính?
+Bạn đã bao giờ để ý vệt nước mà cần gạt ô tô lau sạch trên kính chưa? Cần gạt quay quanh trục $O$. Một đầu lưỡi cao su cách $O$ một đoạn $10$ cm, đầu kia cách $O$ một đoạn $50$ cm. Mỗi lần gạt, thanh quay một góc $120^\circ$. Phần kính được lau có hình gì? Diện tích phần đó là bao nhiêu xăng-ti-mét vuông?
 
 ## Độ dài cung tròn
 
 ### Khám phá: chia đường tròn thành $360$ phần
 
-Muốn đo một đoạn cong, ta chia nó thành những phần nhỏ bằng nhau. Đường tròn bán kính $R$ có độ dài $C=2\pi R$. Cả đường tròn ứng với $360^\circ$, nên cung $1^\circ$ dài $\dfrac{2\pi R}{360}=\dfrac{\pi R}{180}$. Cung $n^\circ$ gồm $n$ phần như thế, nên dài gấp $n$ lần cung $1^\circ$.
+Ta đã biết đường tròn bán kính $R$ có chu vi $C=2\pi R$. Hãy hình dung chia cả vòng tròn $360^\circ$ thành các cung bằng nhau, mỗi cung $1^\circ$. Độ dài mỗi cung là $\dfrac{2\pi R}{360}=\dfrac{\pi R}{180}$. Một cung $n^\circ$ gồm $n$ cung nhỏ như thế, nên dài gấp $n$ lần cung $1^\circ$.
 
 :::theorem Độ dài cung tròn
 Trên đường tròn bán kính $R$, cung $n^\circ$ có độ dài
@@ -143,13 +143,13 @@ Vậy mỗi lần gạt lau được khoảng $2513$ cm² kính.
 - Cung $n^\circ$ có độ dài $l=\dfrac{\pi Rn}{180}$.
 - Hình quạt $n^\circ$ có diện tích $S=\dfrac{\pi R^2n}{360}=\dfrac{lR}{2}$.
 - Hình vành khuyên có diện tích $S=\pi\left(R^2-r^2\right)$.
-Câu hỏi về cần gạt nước đã có lời đáp. Phần kính được lau là hiệu của hai hình quạt, và ta tính được diện tích của nó. Điều cần nhớ là trước khi chọn công thức, hãy biết mình đang tính độ dài hay diện tích.
+Bạn hãy hình dung hai đầu lưỡi cao su cùng quay quanh trục cần gạt. Mỗi đầu vạch ra một cung. Muốn tính diện tích phần kính được lau, ta lấy diện tích hình quạt lớn trừ đi diện tích hình quạt nhỏ.
 
-Độ dài cung và diện tích hình quạt đều tỉ lệ với số đo cung, nên bạn chỉ cần nhớ một ý tưởng chung. Khi tính, bạn để ý đơn vị của góc và của bán kính để kết quả không bị lệch.
+Với cùng một bán kính, độ dài cung và diện tích hình quạt đều tỉ lệ với số đo góc ở tâm. Trước khi tính, bạn hãy xác định đề hỏi độ dài hay diện tích rồi kiểm tra đơn vị của góc và bán kính.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Góc ở tâm đã cho chiếm bao nhiêu phần của một vòng tròn?
+**Gợi ý cho bài đầu.** Bạn thử so sánh số đo góc ở tâm với số đo của một vòng tròn. Góc ấy chiếm bao nhiêu phần của cả vòng?
 
 :::exercise
 Tính độ dài cung $45^\circ$ của đường tròn bán kính $12$ cm (làm tròn kết quả đến hàng phần trăm).

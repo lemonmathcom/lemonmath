@@ -12,13 +12,13 @@ minutes: 20
 
 Thầy thể dục buộc sợi dây dài $5$ m vào gốc cây giữa sân, đầu kia buộc viên phấn, kéo căng dây và đi một vòng để vẽ vạch. Từ gốc cây, An đi $3$ m về phía đông rồi $4$ m về phía bắc; Bình đi $4$ m đông, $4$ m bắc; Chi đi $2$ m tây, $4$ m nam.
 
-Bạn nào đứng đúng trên vạch, bạn nào ở trong vòng, bạn nào ở ngoài vòng? Bạn thử đoán trước, rồi ta cùng tính để kiểm tra.
+Bạn thử phác đường đi của từng bạn rồi đoán xem ai đứng trên vạch phấn, ai ở trong vòng và ai ở ngoài. Ta sẽ kiểm tra dự đoán ấy bằng cách tính khoảng cách đến gốc cây.
 
 ## Đường tròn
 
 ### Khám phá: những điểm cách gốc cây đúng $5$ m
 
-Viên phấn lúc nào cũng cách gốc cây $O$ đúng $5$ m, vì sợi dây luôn được kéo căng. Muốn biết mỗi bạn cách gốc cây bao xa, ta để ý rằng hướng đông và hướng bắc vuông góc với nhau, nên khoảng cách tính được bằng định lí Pythagore.
+Vì dây luôn căng nên viên phấn lúc nào cũng cách gốc cây $O$ đúng $5$ m. Còn An cách gốc cây bao xa? Hai chặng đường về phía đông và phía bắc vuông góc với nhau. Nối điểm An đứng với gốc cây, bạn sẽ thấy cạnh huyền của một tam giác vuông. Ta dùng định lí Pythagore để tính khoảng cách cho từng bạn.
 
 | Bạn | An | Bình | Chi |
 |---|---|---|---|
@@ -84,7 +84,7 @@ Vậy $MA=12$ cm.
 
 ## Tính đối xứng của đường tròn
 
-Bạn thử gấp đôi một tấm bìa tròn theo nếp đi qua tâm: hai nửa trùng khít lên nhau. Gấp theo nếp nào đi qua tâm cũng vậy.
+Bạn hãy gấp một tấm bìa tròn sao cho nếp gấp đi qua tâm. Hai nửa có trùng khít lên nhau không? Mở tấm bìa ra rồi thử với một nếp gấp khác cũng đi qua tâm. Bạn sẽ thấy kết quả vẫn như vậy.
 
 :::theorem Tâm đối xứng và trục đối xứng
 - Đường tròn có tâm đối xứng là tâm của nó.
@@ -125,11 +125,11 @@ Lỗi thứ hai rất dễ mắc vì mắt ta hay tin vào hình. Khi cần kế
 - $M$ nằm trên, trong, ngoài $(O; R)$ khi $OM=R$, $OM<R$, $OM>R$.
 - Tâm là tâm đối xứng; mỗi đường thẳng qua tâm là một trục đối xứng.
 
-Quay lại sân trường: An đứng trên vạch, Bình ở ngoài vòng, Chi ở trong vòng. Ta biết được điều đó chỉ bằng cách so sánh khoảng cách đến gốc cây với độ dài sợi dây.
+Giờ bạn hãy đối chiếu với dự đoán lúc đầu. An đứng trên vạch phấn, Bình ở ngoài vòng, còn Chi ở trong vòng. Để biết mỗi bạn ở đâu, ta chỉ cần so sánh khoảng cách từ bạn ấy đến gốc cây với độ dài sợi dây.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn biết vị trí của điểm, bạn so khoảng cách đến tâm với độ dài nào?
+**Gợi ý cho bài đầu.** Bạn đã biết khoảng cách từ mỗi điểm đến tâm. Bạn cần so sánh khoảng cách ấy với độ dài nào để biết điểm nằm ở đâu?
 
 :::exercise
 Cho đường tròn $(O; 4\text{ cm})$ và ba điểm $A$, $B$, $C$ với $OA=3$ cm, $OB=4$ cm, $OC=4{,}5$ cm. Mỗi điểm nằm trong, nằm trên hay nằm ngoài đường tròn?

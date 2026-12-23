@@ -10,13 +10,13 @@ minutes: 20
 - Nhận biết góc ở tâm, cung nhỏ, cung lớn và tính số đo cung.
 :::
 
-Chiếc đồng hồ treo tường trong lớp có kim phút dài $15$ cm. Từ $7$ giờ đến $7$ giờ $20$ phút, đầu kim phút đi từ vị trí $A$ đến vị trí $B$ trên một cung tròn. Ta hay nhìn kim quay mà không để ý nó đã vẽ nên hình gì. Cung đó có số đo bao nhiêu độ? Đoạn thẳng $AB$ dài bao nhiêu?
+Hãy dõi theo đầu kim phút dài $15$ cm của chiếc đồng hồ trong lớp. Từ $7$ giờ đến $7$ giờ $20$ phút, đầu kim vạch nên một cung tròn từ $A$ đến $B$. Cung ấy có số đo bao nhiêu độ? Nếu nối thẳng hai vị trí đầu và cuối, đoạn $AB$ dài bao nhiêu?
 
 ## Dây của đường tròn
 
 ### Khám phá: dây nào dài nhất?
 
-Trên đường tròn $(O; 5\text{ cm})$, nối hai điểm bất kì ta được một **dây**. Dây nào dài nhất? Ta thử vài dây. Dây cách tâm $4$ cm dài $6$ cm, dây cách tâm $3$ cm dài $8$ cm, dây đi qua tâm dài $10$ cm. Dây càng gần tâm càng dài, và dài nhất khi đi qua tâm.
+Trên đường tròn $(O; 5\text{ cm})$, nối hai điểm phân biệt bằng một đoạn thẳng, ta được một **dây**. Bạn thử đoán xem dây nào dài nhất. Dây cách tâm $4$ cm dài $6$ cm, còn dây cách tâm $3$ cm dài $8$ cm. Dây đi qua tâm dài $10$ cm. Bạn có thấy dây càng gần tâm thì càng dài không? Dây dài nhất chính là dây đi qua tâm.
 
 :::definition Dây cung
 Đoạn thẳng nối hai điểm phân biệt của một đường tròn gọi là **dây cung** (gọi tắt là **dây**). Dây đi qua tâm là đường kính.
@@ -149,13 +149,13 @@ Vậy $\text{sđ}\,\overset{\frown}{CA}=120^\circ$ và $\text{sđ}\,\overset{\fr
 - Nếu $OH\perp AB$ thì $H$ là trung điểm của $AB$ và $AB=2\sqrt{R^2-OH^2}$.
 - Số đo cung nhỏ bằng góc ở tâm chắn nó; cung lớn bằng $360^\circ$ trừ số đo cung nhỏ; nửa đường tròn là $180^\circ$.
 - Nếu $C$ nằm trên cung $AB$ thì $\text{sđ}\,\overset{\frown}{AB}=\text{sđ}\,\overset{\frown}{AC}+\text{sđ}\,\overset{\frown}{CB}$.
-Câu hỏi về chiếc đồng hồ đã có lời đáp. Kim quay bao nhiêu độ thì cung có bấy nhiêu độ, và độ dài dây tính được nhờ định lí Pythagore hoặc tỉ số lượng giác. Điều cần nhớ là khi tính dây, ta tìm nửa dây trước rồi nhân đôi.
+Trở lại chiếc đồng hồ, số đo cung mà đầu kim vạch ra bằng số đo góc quay của kim. Để tìm độ dài dây nối hai vị trí của đầu kim, ta có thể dùng định lí Pythagore hoặc tỉ số lượng giác để tính nửa dây rồi nhân đôi.
 
-Dây càng gần tâm thì càng dài, và đường kính là dây dài nhất của đường tròn. Đường kính vuông góc với một dây thì đi qua trung điểm của dây ấy, một tính chất giúp nhiều bài tính độ dài gọn hẳn.
+Trong cùng một đường tròn, dây càng gần tâm thì càng dài. Đường kính là dây dài nhất. Muốn chia một dây thành hai phần bằng nhau, bạn có thể kẻ đường kính vuông góc với dây ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai cạnh của góc ở tâm cắt đường tròn tại những điểm nào?
+**Gợi ý cho bài đầu.** Bạn hãy lần theo từng cạnh của góc ở tâm. Mỗi cạnh gặp đường tròn tại điểm nào?
 
 :::exercise
 Cho góc ở tâm $\widehat{AOB}=65^\circ$. Tính số đo cung nhỏ $AB$ và cung lớn $AB$.

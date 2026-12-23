@@ -10,13 +10,13 @@ minutes: 20
 - Recognise angles at the centre, minor and major arcs, and find the measure of an arc.
 :::
 
-The classroom clock has a minute hand $15$ cm long. From $7{:}00$ to $7{:}20$, its tip moves along an arc from $A$ to $B$. We often watch a hand turn without noticing the shape it draws. What is the measure of that arc? How long is the segment $AB$?
+Follow the tip of the minute hand on a classroom clock. The hand is $15$ cm long. From $7{:}00$ to $7{:}20$, its tip traces an arc from $A$ to $B$. How many degrees does the arc measure? If you join the starting and finishing points with a straight line segment, how long is $AB$?
 
 ## Chords of a circle
 
 ### Explore: which chord is the longest?
 
-On the circle $(O, 5\text{ cm})$, joining two points gives a **chord**. Which chord is the longest? Try a few. A chord $4$ cm from the centre is $6$ cm long, one $3$ cm from the centre is $8$ cm long, and one through the centre is $10$ cm long. The closer to the centre, the longer the chord.
+Join two distinct points on the circle $(O, 5\text{ cm})$ with a straight line segment to make a **chord**. Which chord do you think is longest? A chord $4$ cm from the centre is $6$ cm long. One $3$ cm from the centre is $8$ cm long. A chord through the centre is $10$ cm long. Notice how the chords get longer as they approach the centre.
 
 :::definition Chord
 A segment joining two different points of a circle is called a **chord**. A chord through the centre is a diameter.
@@ -149,13 +149,13 @@ So the arc $CA$ measures $120^\circ$ and the arc $ACB$ measures $260^\circ$.
 - If $OH\perp AB$, then $H$ is the midpoint of $AB$ and $AB=2\sqrt{R^2-OH^2}$.
 - A minor arc equals the angle at the centre subtending it; a major arc is $360^\circ$ minus the minor arc; a semicircle is $180^\circ$.
 - If $C$ lies on the arc $AB$, then $\overset{\frown}{AB}=\overset{\frown}{AC}+\overset{\frown}{CB}$.
-The clock question has its answer: the tip turns through as many degrees as the arc measures, and the chord comes from Pythagoras' theorem or a trigonometric ratio. The thing to remember is to find half the chord first, then double it.
+On the clock, the arc traced by the tip of the hand measures as many degrees as the hand turns through. To find the length of the chord joining the two positions, use Pythagoras' theorem or a trigonometric ratio to find half the length, then double it.
 
-The closer a chord is to the centre, the longer it is, and the diameter is the longest chord of all. A diameter perpendicular to a chord passes through its midpoint, which makes many length problems much shorter.
+In a given circle, the closer a chord is to the centre, the longer it is. A diameter is the longest possible chord. To divide a chord into two equal parts, draw a diameter perpendicular to it.
 
 ## Practice
 
-**A question to start with.** Where do the arms of the central angle meet the circle?
+**A question to start with.** Trace each arm of the central angle outwards. Where does each one meet the circle?
 
 :::exercise
 An angle at the centre has $\angle AOB=65^\circ$. Find the measures of the minor arc $AB$ and the major arc $AB$.

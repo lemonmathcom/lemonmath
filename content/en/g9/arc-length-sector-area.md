@@ -10,13 +10,13 @@ minutes: 20
 - Use the formulas in real-life problems (wheels, clocks, windscreen wipers).
 :::
 
-On a rainy day, a car's windscreen wiper sweeps across the glass. The wiper turns about a pivot $O$. The rubber blade is fixed on the arm from the point $10$ cm from $O$ to the point $50$ cm from $O$. On each sweep the arm turns through $120^\circ$. What shape is the cleaned part of the glass, and how many square centimetres does one sweep clean?
+Have you ever noticed the shape a windscreen wiper clears on a rainy day? The arm turns about a pivot $O$. One end of the rubber blade is $10$ cm from $O$ and the other is $50$ cm from $O$. The arm turns through $120^\circ$ on each sweep. What shape does the blade clear, and how many square centimetres of glass does it wipe?
 
 ## Arc length
 
 ### Explore: split the circle into $360$ parts
 
-To measure a curve, we cut it into equal small pieces. A circle of radius $R$ has circumference $C=2\pi R$. The whole circle corresponds to $360^\circ$, so an arc of $1^\circ$ has length $\dfrac{2\pi R}{360}=\dfrac{\pi R}{180}$. An arc of $n^\circ$ is made of $n$ such pieces, so it is $n$ times as long as an arc of $1^\circ$.
+A circle of radius $R$ has circumference $C=2\pi R$. Imagine dividing the full $360^\circ$ turn into equal arcs of $1^\circ$ each. Each small arc has length $\dfrac{2\pi R}{360}=\dfrac{\pi R}{180}$. An arc of $n^\circ$ consists of $n$ such pieces, so it is $n$ times as long as an arc of $1^\circ$.
 
 :::theorem Arc length
 On a circle of radius $R$, an arc of $n^\circ$ has length
@@ -143,13 +143,13 @@ So one sweep cleans about $2513$ cm² of glass.
 - An arc of $n^\circ$ has length $l=\dfrac{\pi Rn}{180}$.
 - A sector of $n^\circ$ has area $S=\dfrac{\pi R^2n}{360}=\dfrac{lR}{2}$.
 - An annulus has area $S=\pi\left(R^2-r^2\right)$.
-The wiper question has its answer: the cleaned glass is the difference of two sectors, and we can find its area. The thing to remember is to decide whether you are finding a length or an area before you choose a formula.
+Picture the two ends of the wiper blade moving around the pivot. Each traces an arc. To find the area of glass the blade clears, subtract the area of the smaller sector from that of the larger sector.
 
-Arc length and sector area both scale with the angle, so one shared idea covers them both. When calculating, watch the units of the angle and the radius so your answer stays consistent.
+For a fixed radius, both arc length and sector area are proportional to the central angle. Decide whether you need a length or an area, then check the units of the angle and the radius.
 
 ## Practice
 
-**A question to start with.** What fraction of a full turn is the given central angle?
+**A question to start with.** Compare the central angle with a full turn. What fraction of the turn does it cover?
 
 :::exercise
 Find the length of an arc of $45^\circ$ on a circle of radius $12$ cm (give your answer to 2 decimal places).
