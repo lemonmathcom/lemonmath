@@ -11,7 +11,7 @@ minutes: 22
 - Đặt hình lập phương, hình chóp vào hệ $Oxyz$ để tính góc.
 :::
 
-Một cột ăng-ten cao $10$ m được giữ bằng dây cáp nối từ đỉnh cột xuống một móc neo trên mặt đất. Đặt chân cột ở gốc toạ độ, đơn vị mét: đỉnh cột là $T(0; 0; 10)$, móc neo là $A(6; 8; 0)$. Dây cáp hợp với mặt đất một góc bao nhiêu độ? Không cần trèo lên đo, toạ độ cho ta câu trả lời ngay trên giấy.
+Hãy hình dung một sợi cáp căng từ đỉnh cột ăng-ten cao $10$ m đến một móc neo trên mặt đất. Chọn chân cột làm gốc toạ độ và lấy mét làm đơn vị. Đỉnh cột ở $T(0; 0; 10)$, còn móc neo ở $A(6; 8; 0)$. Từ toạ độ của hai đầu dây cáp, bạn có thể tính được góc giữa dây cáp và mặt đất bằng bao nhiêu độ không?
 
 Ở bài [Biểu thức toạ độ của các phép toán vectơ](lesson:vector-coordinate-operations), ta đã tính được góc giữa hai vectơ. Chỉ cần thêm dấu giá trị tuyệt đối và một chút suy nghĩ, công thức đó cho ta cả góc giữa đường thẳng và mặt phẳng.
 
@@ -192,11 +192,11 @@ Lỗi thứ hai là chỗ nhiều bạn hay nhầm nhất. Gặp góc giữa đ�
 - Mặt đất, mặt đáy: $(Oxy)$ với $\vec{k}=(0; 0; 1)$.
 - Hình lập phương, hình chóp: chọn gốc ở một đỉnh hoặc tâm đáy để nhiều toạ độ bằng $0$.
 
-Quay lại cột ăng-ten: tính bằng tam giác vuông hay bằng vectơ, ta đều được cùng một góc. Nếu chỉ nhớ một điều, bạn hãy nhớ: các góc này không bao giờ tù, nên luôn có dấu giá trị tuyệt đối; riêng góc giữa đường thẳng và mặt phẳng thì dùng sin.
+Ở bài cột ăng-ten, cách dùng tam giác vuông và cách dùng vectơ đều cho cùng một góc. Khi dùng vectơ, bạn hãy lấy giá trị tuyệt đối của tích vô hướng vì các góc đang xét không vượt quá góc vuông. Riêng với góc giữa đường thẳng và mặt phẳng, tỉ số trong công thức cho ta sin của góc cần tìm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bạn đọc được vectơ chỉ phương nào từ mỗi phương trình?
+**Gợi ý cho bài đầu.** Trước khi tính góc, bạn hãy đọc từng phương trình đường thẳng. Từ mỗi phương trình, bạn chọn được vectơ chỉ phương nào?
 
 :::exercise
 Tính góc giữa $d_1: x=1+t$, $y=2t$, $z=-t$ và $d_2: \dfrac{x-1}{2}=\dfrac{y}{-1}=\dfrac{z+3}{1}$ (làm tròn đến hàng phần mười của độ).

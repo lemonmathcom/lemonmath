@@ -13,7 +13,7 @@ minutes: 26
 
 Picture a triangular shade sail stretched between three points: two pegs in the ground and a hook on a pole in the corner of a yard. With the foot of the pole at the origin and the metre as unit, the corners of the sail are $A(3, 0, 0)$, $B(0, 6, 0)$ and $C(0, 0, 3)$. A filming drone hovers at $M(3, 6, 3)$. How far is the drone from the plane of the sail?
 
-To measure that distance, we first have to describe the sail in maths: we need an equation that every point of the plane $(ABC)$ satisfies. Once we have it, a distance formula that takes only a few calculations gives the answer.
+You know the coordinates of the three corners of the sail. How can you use them to write an equation satisfied by every point in the plane $(ABC)$? Once you have that equation, the point-to-plane distance formula will tell you how far the drone is from the plane.
 
 :::diagram The shade sail $ABC$
 alt: The axes Oxyz; the triangular sail ABC has A on the x-axis, B on the y-axis and C on the z-axis
@@ -267,11 +267,11 @@ The first one is where most people slip, so do not worry if you do too. When you
 - $d(M_0, (P))=\dfrac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}$.
 Back to the sail and the drone: a normal vector and one point gave us the equation of the sail, and the distance formula gave us the answer. If you remember one thing, remember that everything in this lesson revolves around the normal vector.
 
-A plane is fixed by one point and a normal vector perpendicular to it. When the normal is not given, the cross product of two direction vectors will find it for you.
+To write the equation of a plane, start with a point on it and a normal vector. If you need to find a normal, choose two non-parallel direction vectors in the plane. Their cross product gives you a normal vector.
 
 ## Practice
 
-**A question to start with.** Which vector gives the direction perpendicular to the plane?
+**A question to start with.** Look at the information given. Which vector points in a direction perpendicular to the plane you want?
 
 :::exercise
 Write the equation of the plane through $M(2, 1, -1)$ with normal vector $\vec{n}=(1, -3, 2)$.

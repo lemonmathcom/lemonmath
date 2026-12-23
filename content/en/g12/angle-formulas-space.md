@@ -11,7 +11,7 @@ minutes: 22
 - Place a cube or a pyramid in $Oxyz$ to compute angles.
 :::
 
-A $10$ m radio mast is held by a cable running from the top of the mast to an anchor in the ground. With the foot of the mast at the origin and the metre as unit, the top of the mast is $T(0, 0, 10)$ and the anchor is $A(6, 8, 0)$. What angle does the cable make with the ground? No need to climb up and measure: the coordinates give the answer on paper.
+Picture a taut cable running from the top of a $10$ m radio mast to an anchor in the ground. Take the foot of the mast as the origin and measure coordinates in metres. The top is at $T(0, 0, 10)$ and the anchor is at $A(6, 8, 0)$. Can you use these two points to find the angle in degrees between the cable and the ground?
 
 In the lesson [Operations on vectors in coordinates](lesson:vector-coordinate-operations) we found the angle between two vectors. Add an absolute value and a little thought, and the same formula gives angles between lines and planes as well.
 
@@ -192,11 +192,11 @@ The second one is where most people slip. When you meet the angle between a line
 - The ground or a base: $(Oxy)$ with $\vec{k}=(0, 0, 1)$.
 - Cubes and pyramids: put the origin at a vertex or at the centre of the base so that many coordinates are $0$.
 
-Back to the radio mast: whether we used a right-angled triangle or vectors, we got the same angle. If you remember one thing, remember this: these angles are never obtuse, so there is always an absolute value; and for a line and a plane, use sine.
+For the mast, the right-angled triangle and the vector calculation gave the same angle. Use the absolute value of the dot product because the angles we are finding are at most a right angle. For a line and a plane, the ratio in the formula gives the sine of the angle you want.
 
 ## Practice
 
-**A question to start with.** Which direction vector can you read from each equation?
+**A question to start with.** Before calculating the angle, look at the equation of each line. Which direction vector can you read from it?
 
 :::exercise
 Find the angle between $d_1: x=1+t$, $y=2t$, $z=-t$ and $d_2: \dfrac{x-1}{2}=\dfrac{y}{-1}=\dfrac{z+3}{1}$ (to one decimal place of a degree).
