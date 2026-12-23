@@ -13,7 +13,7 @@ minutes: 40
 
 The new exam format loves real-life problems. They usually appear in Part III (short answer, with a single number in some unit), and sometimes as a whole true/false question in Part II. Altogether they are usually worth about $1$ to $2$ marks. The calculus is usually not hard. The hard part is two things: **setting up the function** and **finding the right domain** for the variable. So how do we get past those two hard spots?
 
-The way through is a clear method, and we write it down just below. The background is in the lessons on [maximum and minimum values](lesson:max-min-values) and [derivatives in real-life problems](lesson:derivative-real-problems), which you can look back at whenever you need.
+Before differentiating, ask which quantity you need to maximise or minimise and which values the variable can take. Work through these questions in the examples below. If you need a reminder, revisit the lessons on [maximum and minimum values](lesson:max-min-values) and [derivatives in real-life problems](lesson:derivative-real-problems).
 
 ## A method for optimisation problems
 
@@ -165,7 +165,7 @@ Comparing: $T(0)=390$, $T\left(\frac94\right)=172.5+187.5=360$, $T(8)=50\sqrt{73
 
 Each exercise comes with the facts you need and a few steps to get started. Try it yourself first, then open the solution. A mistake you find and fix on your own is usually remembered longer than a solution you read straight away.
 
-**A question to start with.** How does the perimeter give the sum of length and width?
+**A question to start with.** How can you find the sum of the garden’s length and width from its perimeter? If you choose the width as your variable, how would you express the length?
 
 :::exercise Multiple choice
 A rectangular garden has perimeter $40$ m. Its greatest possible area is

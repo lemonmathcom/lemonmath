@@ -11,7 +11,7 @@ minutes: 25
 - Round and write a short answer in the 4 boxes correctly.
 :::
 
-Two students, Hà and Nam, each get $8$ true/false statements right in Part II. Hà gets all $4$ statements right in two questions and none in the other two. Nam gets $2$ statements right in each of the four questions. With the same $8$ right, who scores more?
+In a mock exam, Hà and Nam each get $8$ statements right in Part II. Hà gets all $4$ statements right in two questions and none right in the other two. Nam gets $2$ statements right in each of the four questions. Will the same total of $8$ correct statements earn them the same mark?
 
 The answer lies in how Part II is marked, and it directly affects how you should work. This lesson describes the format of the specimen papers published by the Ministry of Education and Training from 2025, and a few habits that stop you losing marks needlessly. The Ministry may adjust the format or the marking from year to year, so follow the official announcement for your exam year.
 
@@ -163,7 +163,7 @@ $90$ minutes for $22$ questions is tight, so a plan made beforehand saves you fr
 
 You do not have to work in question order. Work in order of **difficulty**: on a first pass do every question you are sure of, mark the hard ones, then come back. Why? Because one hard question can eat the time of several easy ones. Do not spend more than $5$ minutes on one Part I question.
 
-Your scientific calculator is a tool to **check** with: evaluate a function at given points, compute definite integrals, solve quadratic and cubic equations. It helps you catch slips, but knowing what to compute still needs your own reasoning.
+Use your scientific calculator to **check** your work. You can evaluate a function at a point, calculate a definite integral or solve a quadratic or cubic equation. Before reaching for the keys, ask yourself which calculation would help you check the step you just took.
 
 :::warning Common mistakes
 - **Leaving a multiple-choice question blank.** Wrong answers lose nothing, so always choose an option.
@@ -188,7 +188,7 @@ Your scientific calculator is a tool to **check** with: evaluate a function at g
 
 ## Exercises
 
-**A question to start with.** What does the marking table count for each question?
+**A question to start with.** Look down the marking table for Part II. Which statements do you count when working out the mark for a single question?
 
 :::exercise Multiple choice
 In one true/false question you judge $3$ statements correctly. What mark do you get for that question?

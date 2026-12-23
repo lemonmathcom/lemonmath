@@ -13,7 +13,7 @@ minutes: 40
 
 Hàm số và đạo hàm có mặt ở cả ba phần của đề, nên ôn chắc chỗ này có lợi cho cả bài thi. Phần I có vài câu ngắn (đọc bảng biến thiên, tìm tiệm cận). Phần II thường có một câu đúng/sai về một hàm số. Phần III có một hai câu về giá trị lớn nhất, nhỏ nhất. Cộng lại, chủ đề này thường đáng khoảng $1{,}5$ đến $2{,}5$ điểm. Vậy cần nắm những gì để câu nào về hàm số cũng làm được?
 
-Bài này không dạy lại từ đầu, mà gom những gì hay gặp nhất vào một chỗ. Nếu chỗ nào còn lơ mơ, bạn có thể quay lại các bài [cực trị](lesson:monotonicity-extrema), [giá trị lớn nhất, nhỏ nhất](lesson:max-min-values), [tiệm cận](lesson:asymptotes) và [khảo sát hàm số](lesson:graphing-functions) để xem kĩ hơn.
+Bạn hãy thử đọc bảng biến thiên, tìm cực trị và phác đồ thị trong các ví dụ dưới đây. Khi cần ôn lại một bước, bạn có thể mở bài tương ứng về [cực trị](lesson:monotonicity-extrema), [giá trị lớn nhất, nhỏ nhất](lesson:max-min-values), [tiệm cận](lesson:asymptotes) hoặc [khảo sát hàm số](lesson:graphing-functions).
 
 ## Tính đơn điệu và cực trị
 
@@ -191,7 +191,7 @@ Kiểm tra A: $y'=3(x-1)(x-3)$, $y(1)=3$, $y(3)=-1$, khớp với hình. Chọn 
 
 ## Bài tập
 
-**Gợi ý cho bài đầu.** Bạn cần kiểm tra dấu đạo hàm ở hai phía của những điểm nào?
+**Gợi ý cho bài đầu.** Bạn hãy đánh dấu những điểm cần xét trên trục số. Khi đi qua mỗi điểm ấy, đạo hàm có đổi dấu không?
 
 :::exercise Trắc nghiệm
 Hàm số $y=x^4-2x^2+1$ có bao nhiêu điểm cực trị?

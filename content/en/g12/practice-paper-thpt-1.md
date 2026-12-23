@@ -5,9 +5,9 @@ minutes: 90
 type: exam
 ---
 
-This paper follows the three parts of the Vietnamese upper-secondary graduation exam: 12 multiple-choice questions, 4 true-or-false questions and 6 short-answer questions, all in 90 minutes. Part I gives 0.25 points per question. Part II gives up to 1 point per question, depending on how many statements you judge correctly. Part III gives 0.5 points per question. Print the sheet and work on paper first, as you would in the exam hall, then enter your answers below to get a mark out of 10. If you get a question wrong, don't worry: every solution names the revision lesson to go back to. A wrong answer here is the gentlest way to find out what needs more practice.
+This practice paper follows the three-part format of the Vietnamese upper-secondary graduation exam. You have 12 multiple-choice questions, 4 true-or-false questions and 6 short-answer questions to complete in 90 minutes. Each question in Part I is worth 0.25 points. In Part II you can earn up to 1 point per question, depending on how many statements you judge correctly. Each question in Part III is worth 0.5 points. Work on the printed sheet under exam conditions, then enter your answers below for a mark out of 10. For each incorrect answer, try to find the step that gave you trouble. The solution points you to the relevant revision lesson.
 
-Record when you move between sections. Afterwards, identify the section you rushed and allow it more time on the next paper.
+On your first attempt, note the time whenever you start a new section. Which section felt rushed? Try allowing a little more time for it on your next paper.
 
 :::quiz exam
 ::mc NB

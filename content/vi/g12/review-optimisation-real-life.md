@@ -13,7 +13,7 @@ minutes: 40
 
 Đề thi theo cấu trúc mới rất thích những bài toán thực tế. Chúng thường nằm ở Phần III (trả lời ngắn, đáp số là một con số có đơn vị), và đôi khi là cả một câu đúng/sai ở Phần II. Tổng cộng thường đáng khoảng $1$ đến $2$ điểm. Phần tính toán thường không khó. Cái khó nằm ở hai việc: **lập được hàm số** và **xác định đúng miền** của biến. Vậy làm sao để qua được hai chỗ khó ấy?
 
-Cách qua hai chỗ khó đó là làm theo một quy trình rõ ràng, và ngay dưới đây ta ghi lại quy trình ấy. Phần kiến thức nền nằm ở bài [giá trị lớn nhất và nhỏ nhất](lesson:max-min-values) và bài [đạo hàm và bài toán thực tế](lesson:derivative-real-problems), bạn có thể xem lại khi cần.
+Trước khi tính đạo hàm, hãy tự hỏi đại lượng nào cần đạt giá trị lớn nhất hoặc nhỏ nhất và biến có thể nhận những giá trị nào. Ta sẽ lần lượt trả lời hai câu hỏi ấy qua các ví dụ. Khi cần, bạn có thể xem lại bài [giá trị lớn nhất và nhỏ nhất](lesson:max-min-values) và bài [đạo hàm và bài toán thực tế](lesson:derivative-real-problems).
 
 ## Quy trình giải bài toán tối ưu
 
@@ -163,7 +163,7 @@ So sánh: $T(0)=390$, $T\left(\frac94\right)=172{,}5+187{,}5=360$, $T(8)=50\sqrt
 
 ## Bài tập
 
-**Gợi ý cho bài đầu.** Biết chu vi, bạn suy ra tổng chiều dài và chiều rộng thế nào?
+**Gợi ý cho bài đầu.** Từ chu vi mảnh vườn, bạn tìm được tổng chiều dài và chiều rộng bằng cách nào? Nếu chọn chiều rộng làm biến, bạn sẽ viết chiều dài theo biến đó ra sao?
 
 :::exercise Trắc nghiệm
 Một mảnh vườn hình chữ nhật có chu vi $40$ m. Diện tích lớn nhất của mảnh vườn là

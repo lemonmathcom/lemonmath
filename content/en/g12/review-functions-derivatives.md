@@ -13,7 +13,7 @@ minutes: 40
 
 Functions and derivatives show up in all three parts of the paper, so revising them well pays off across the whole exam. Part I has a few short questions (reading a table of variations, finding asymptotes). Part II usually has a true/false question about one function. Part III has one or two maximum/minimum questions. Altogether this topic is usually worth about $1.5$ to $2.5$ marks. So what do you need to have ready to answer any of them?
 
-This lesson does not teach everything again from the start. It gathers what appears most often in one place. If a topic still feels shaky, look back at the lessons on [turning points](lesson:monotonicity-extrema), [maximum and minimum values](lesson:max-min-values), [asymptotes](lesson:asymptotes) and [curve sketching](lesson:graphing-functions).
+Use the examples below to practise reading a table of variations, locating turning points and sketching graphs. To revisit a particular step, go to the lesson on [turning points](lesson:monotonicity-extrema), [maximum and minimum values](lesson:max-min-values), [asymptotes](lesson:asymptotes) or [curve sketching](lesson:graphing-functions).
 
 ## Monotonicity and turning points
 
@@ -193,7 +193,7 @@ Check A: $y'=3(x-1)(x-3)$, $y(1)=3$, $y(3)=-1$, matching the figure. The answer 
 
 Each exercise comes with the facts you need and a few steps to get started. Try it yourself first, then open the solution. A mistake you find and fix on your own is usually remembered longer than a solution you read straight away.
 
-**A question to start with.** At which points should you compare derivative signs on either side?
+**A question to start with.** Mark the points you need to check on a number line. Does the derivative change sign as you pass each one?
 
 :::exercise Multiple choice
 How many turning points does $y=x^4-2x^2+1$ have?

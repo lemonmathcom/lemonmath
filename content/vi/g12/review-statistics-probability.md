@@ -13,7 +13,7 @@ minutes: 40
 
 Một xét nghiệm cho kết quả dương tính: khả năng người đó thật sự mắc bệnh là bao nhiêu? Thống kê và xác suất cho ta cách trả lời, và mảng này chắc chắn có trong đề thi tốt nghiệp. Phần I thường có hai đến ba câu tính nhanh một số đặc trưng hoặc một xác suất. Ở Phần II hoặc Phần III, đề thường có một câu xác suất có điều kiện hoặc công thức Bayes gắn với thực tế, như câu hỏi vừa rồi. Chủ đề này thường chiếm khoảng $1$ đến $1{,}5$ điểm. Cuối bài, ta sẽ quay lại câu hỏi về xét nghiệm với một sơ đồ cây.
 
-Với phần thống kê, ta dùng chung một bảng số liệu cho cả bài, nên bạn chỉ cần làm quen với nó một lần. Đó là thời gian dùng điện thoại mỗi ngày (phút) của $40$ học sinh:
+Trong phần thống kê, bạn sẽ dùng cùng một bảng số liệu để tính nhiều số đặc trưng. Hãy xem trước cách chia nhóm thời gian dùng điện thoại mỗi ngày, tính bằng phút, của $40$ học sinh trong bảng dưới đây.
 
 | Thời gian (phút) | $[0; 30)$ | $[30; 60)$ | $[60; 90)$ | $[90; 120)$ | $[120; 150)$ |
 |---|---|---|---|---|---|
@@ -213,9 +213,9 @@ Vậy đáp án là a) Đúng, b) Đúng, c) Sai, d) Đúng.
 
 ## Bài tập
 
-Các bài xếp từ dễ đến khó, có ghi dạng câu hỏi trong đề thi. Làm xong, bạn thử trả lời câu hỏi đầu bài và nhớ: nhánh cần tìm chia cho tổng các nhánh.
+Các bài tập được xếp từ dễ đến khó và có ghi dạng câu hỏi trong đề thi. Làm xong, bạn hãy trở lại sơ đồ cây ở bài xét nghiệm. Hãy tìm tất cả các nhánh dẫn đến kết quả dương tính rồi lấy xác suất của nhánh vừa mắc bệnh vừa dương tính chia cho tổng xác suất của những nhánh ấy.
 
-**Gợi ý cho bài đầu.** Mỗi nhóm thời gian chờ được đại diện bằng giá trị nào?
+**Gợi ý cho bài đầu.** Bạn sẽ chọn giá trị nào để đại diện cho mỗi nhóm thời gian chờ? Hãy nhìn hai đầu mút của từng khoảng.
 
 :::exercise Trắc nghiệm
 Thời gian chờ (phút) của $10$ khách hàng được ghép nhóm: nhóm $[0; 4)$ có $3$ người, nhóm $[4; 8)$ có $5$ người, nhóm $[8; 12)$ có $2$ người. Số trung bình của mẫu số liệu là
