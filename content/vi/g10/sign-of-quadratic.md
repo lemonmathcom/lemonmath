@@ -18,13 +18,13 @@ Không bao giờ. Viết lại $x^2-6x+10=(x-3)^2+1$, mà $(x-3)^2\ge 0$, nên b
 
 Bạn Minh ném một quả bóng thẳng lên cao. Độ cao của bóng sau $t$ giây là $h=-5t^2+20t$ (mét). Sau $1$ giây bóng ở độ cao $15$ m, sau $2$ giây ở $20$ m, sau $3$ giây lại về $15$ m. Vậy trong khoảng thời gian nào bóng cao **hơn** $15$ m?
 
-Nhìn bảng số, ta đoán ngay là "giữa giây thứ $1$ và giây thứ $3$". Nhưng đoán từ vài con số thì chưa chắc: biết đâu bóng lại xuống dưới $15$ m ở đâu đó trong khoảng ấy? Câu hỏi này thật ra là một bất phương trình bậc hai. Để trả lời chắc chắn, ta cần biết một tam thức bậc hai dương ở đâu, âm ở đâu, và bài này cho bạn đúng công cụ đó.
+Bạn có thể đoán bóng ở trên mốc ấy từ sau giây thứ $1$ đến trước giây thứ $3$. Nhưng vài lần đo có đủ để khẳng định bóng luôn cao hơn $15$ m trong suốt khoảng đó không? Muốn biết chắc, ta cần giải một bất phương trình bậc hai bằng cách xét dấu của tam thức.
 
 ## Định lí về dấu
 
 ### Khám phá: dấu đổi ở đâu?
 
-Trước khi có định lí, ta cứ tò mò tính thử. Xét $f(x)=x^2-5x+6$ và một vài giá trị của $x$:
+Trước khi phát biểu định lí, ta thử tính $f(x)=x^2-5x+6$ tại vài giá trị của $x$. Bạn hãy để ý xem dấu của kết quả thay đổi ở đâu.
 
 | $x$ | $0$ | $1$ | $2$ | $2{,}5$ | $3$ | $4$ | $5$ |
 |---|---|---|---|---|---|---|---|
@@ -205,11 +205,11 @@ Bốn lỗi dưới đây đều đến từ việc nhớ quy tắc mà quên l�
 - Giải bất phương trình: một vế bằng $0$ → $\Delta$ và nghiệm → định lí về dấu → viết tập nghiệm, chú ý dấu bằng.
 - Chia hoặc nhân với số âm thì đổi chiều. Bất phương trình dạng thương: lập bảng xét dấu, loại giá trị làm mẫu bằng $0$.
 
-Quay lại câu hỏi đầu bài: bóng của Minh cao hơn $15$ m đúng trong khoảng $1<t<3$, và giờ ta biết chắc vì sao, không còn phải đoán từ vài con số. Điều đáng nhớ nhất: dấu của tam thức chỉ đổi tại nghiệm, còn đổi ra sao thì do dấu của $a$ quyết định.
+Bóng của Minh cao hơn $15$ m đúng khi $1<t<3$. Hai đầu mút bị loại vì lúc ấy bóng vừa chạm mốc đã cho. Khi xét dấu một tam thức, bạn hãy tìm các nghiệm trước. Nếu có hai nghiệm phân biệt, tam thức cùng dấu với $a$ ở ngoài hai nghiệm và trái dấu ở giữa. Với nghiệm kép, dấu không đổi khi đi qua nghiệm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tại những điểm nào tam thức bằng không?
+**Gợi ý cho bài đầu.** Bạn hãy tìm những giá trị làm tam thức bằng không. Chúng chia trục số thành những khoảng nào?
 
 :::exercise
 Giải $x^2-4x+3>0$.

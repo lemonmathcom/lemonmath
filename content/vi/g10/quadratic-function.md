@@ -17,13 +17,13 @@ Bạn tung một quả bóng thẳng lên, độ cao sau $t$ giây là $h=-5t^2+
 Sau $2$ giây, khi bóng ở độ cao $20$ m. Bóng chạm đất lại lúc $t=4$, và đỉnh nằm chính giữa, tại $t=-\dfrac{20}{2\cdot(-5)}=2$. Đồ thị của độ cao theo thời gian là một parabol, và đỉnh của parabol là điều đầu tiên bài này giúp bạn tìm.
 :::
 
-Một bác nông dân có $40$ m lưới và muốn quây một chuồng gà hình chữ nhật, một cạnh dựa vào bức tường thẳng (cạnh này không cần lưới). Chuồng có kích thước bao nhiêu thì diện tích lớn nhất?
+Một bác nông dân có $40$ m lưới để quây một chuồng gà hình chữ nhật sát bức tường thẳng. Cạnh dọc theo tường không cần lưới. Bác nên chọn chiều dài và chiều rộng thế nào để chuồng có diện tích lớn nhất?
 
-Thoạt nghe, nhiều người nghĩ cứ làm chuồng hình vuông là rộng nhất. Nhưng ở đây có một bức tường giúp ta một cạnh, nên câu trả lời không đơn giản thế. Bài này cho bạn một công cụ để trả lời chắc chắn, không phải đoán: hàm số bậc hai và đồ thị của nó.
+Có thể bạn đang nghĩ đến một hình vuông. Nhưng nếu kéo dài cạnh dọc theo tường, bác chỉ cần thêm lưới cho cạnh đối diện. Điều này ảnh hưởng thế nào đến cách chia lưới? Ta sẽ dùng đồ thị hàm số bậc hai để kiểm tra dự đoán của mình.
 
 ## Hàm số $y=ax^2+bx+c$
 
-Trước khi dùng công thức, ta cứ thử vài con số đã. Gọi hai cạnh vuông góc với tường dài $x$ m; cạnh song song với tường dài $40-2x$ m, và diện tích là $S=x(40-2x)$:
+Trước hết, bạn thử vài cách chia lưới. Nếu mỗi cạnh vuông góc với tường dài $x$ m thì phần lưới còn lại cho cạnh song song với tường dài $40-2x$ m. Diện tích chuồng là $S=x(40-2x)$. Ta có bảng sau:
 
 | $x$ (m) | $5$ | $8$ | $10$ | $12$ | $15$ |
 |---|---|---|---|---|---|
@@ -238,11 +238,11 @@ Mấy chỗ dưới đây không khó, nhưng lại rất dễ trượt khi bạ
 - $y=a(x-p)^2+q$ có đỉnh $(p; q)$: tịnh tiến $y=ax^2$.
 - Bài toán thực tế: lập hàm số, tìm đỉnh, kiểm tra điều kiện của biến.
 
-Quay lại chuồng gà của bác nông dân: hình vuông không phải đáp án, mà là chuồng $10$ m nhân $20$ m, và ta biết chắc điều đó nhờ đỉnh của parabol $S=-2x^2+40x$. Lần sau gặp câu hỏi "lớn nhất, nhỏ nhất", bạn hãy thử viết đại lượng cần tìm thành một hàm bậc hai rồi đi tìm đỉnh.
+Chuồng rộng $10$ m và dài $20$ m cho diện tích lớn nhất. Chính đỉnh của parabol $S=-2x^2+40x$ giúp ta khẳng định điều mà bảng số mới chỉ gợi ý. Khi gặp một bài toán tìm giá trị lớn nhất hay nhỏ nhất, bạn thử xem có thể viết đại lượng cần tìm thành hàm bậc hai rồi xét đỉnh trên miền cho phép hay không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Biết hoành độ đỉnh, bạn viết được ngay phương trình đường nào?
+**Gợi ý cho bài đầu.** Đường thẳng nào đi qua đỉnh và chia parabol thành hai phần đối xứng? Biết hoành độ đỉnh, bạn viết phương trình đường ấy thế nào?
 
 :::exercise
 Tìm đỉnh, trục đối xứng và các giao điểm với trục hoành của parabol $y=x^2-6x+5$.

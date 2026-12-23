@@ -18,13 +18,13 @@ Never. Rewrite it as $x^2-6x+10=(x-3)^2+1$; since $(x-3)^2\ge 0$, the expression
 
 Minh throws a ball straight up. Its height after $t$ seconds is $h=-5t^2+20t$ (metres). After $1$ second the ball is at $15$ m, after $2$ seconds at $20$ m, and after $3$ seconds back at $15$ m. So during which time interval is the ball **higher** than $15$ m?
 
-Looking at the numbers, we would guess "between second $1$ and second $3$". But a guess from a few values is not certain: what if the ball dipped below $15$ m somewhere in between? The question is really a quadratic inequality. To answer it for sure, we need to know where a quadratic expression is positive and where it is negative, and this lesson gives you exactly that tool.
+You might guess that the ball stays above that mark between $1$ and $3$ seconds. But can a few measurements tell you whether it stays above $15$ m the entire time? To find out, we need to solve a quadratic inequality by checking the sign of a quadratic expression.
 
 ## The sign theorem
 
 ### Explore: where does the sign change?
 
-Before any theorem, let us just be curious and try some values. Take $f(x)=x^2-5x+6$:
+Before stating the theorem, try evaluating $f(x)=x^2-5x+6$ at a few points. Watch where the sign changes.
 
 | $x$ | $0$ | $1$ | $2$ | $2.5$ | $3$ | $4$ | $5$ |
 |---|---|---|---|---|---|---|---|
@@ -205,13 +205,13 @@ All four mistakes below come from remembering a rule but forgetting the reason. 
 - Solving an inequality: one side zero → $\Delta$ and roots → sign theorem → solution set, minding the equals sign.
 - Multiplying or dividing by a negative number reverses the inequality. For a quotient: make a sign table and exclude values that make the denominator $0$.
 
-Back to the opening question: Minh's ball is higher than $15$ m exactly for $1<t<3$, and now we know why for certain, rather than guessing from a few numbers. The thing to remember: the sign of a quadratic can only change at a root, and how it changes is decided by the sign of $a$.
+Minh’s ball is higher than $15$ m exactly when $1<t<3$. At both endpoints it is level with the mark, so we leave them out. To study the sign of a quadratic, find its roots first. With two distinct roots, the sign matches that of $a$ outside the roots and is opposite between them. At a double root, the sign does not change as you cross it.
 
 ## Practice
 
 Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; for each one, sketch a small parabola in the margin to check the signs, a habit that saves you from many slips. Then open the solution and compare.
 
-**A question to start with.** Where does the quadratic equal zero?
+**A question to start with.** Which values make the quadratic zero? What intervals do they mark off on the number line?
 
 :::exercise
 Solve $x^2-4x+3>0$.
