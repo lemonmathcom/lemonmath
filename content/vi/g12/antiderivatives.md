@@ -13,15 +13,15 @@ minutes: 20
 
 Một ô tô đang chạy với vận tốc $20$ m/s thì người lái đạp phanh. Từ lúc đó, vận tốc của xe sau $t$ giây là $v(t)=20-5t$ (m/s), và xe dừng hẳn sau $4$ giây. Trong $4$ giây ấy xe đi thêm được bao nhiêu mét?
 
-Bạn có thể nghĩ: $20\cdot 4=80$ m. Nhưng xe chạy chậm dần, nên quãng đường phải ít hơn. Để trả lời, ta cần làm ngược lại phép tính đạo hàm.
+Nếu xe giữ nguyên vận tốc lúc bắt đầu phanh, bạn sẽ tính được $20\cdot 4=80$ m. Nhưng xe chậm dần nên quãng đường thực tế ngắn hơn. Làm thế nào để tìm quãng đường khi biết vận tốc thay đổi theo thời gian?
 
-Đồng hồ tốc độ trên xe cho biết vận tốc ở từng thời điểm, còn đồng hồ quãng đường (đồng hồ ODO) cho biết xe đã đi bao xa. Đạo hàm đi từ quãng đường đến vận tốc. Giờ ta học cách đi theo chiều ngược lại: từ vận tốc tìm lại quãng đường. Cũng phép ngược ấy giúp tìm lượng nước trong bể khi biết tốc độ chảy, hay dân số khi biết tốc độ tăng dân số.
+Hãy nhìn hai đồng hồ trên xe. Đồng hồ tốc độ cho biết xe đang chạy nhanh đến đâu, còn đồng hồ quãng đường ghi lại tổng số ki-lô-mét xe đã đi. Trong lúc xe phanh và vẫn đi theo một hướng, đạo hàm của quãng đường theo thời gian cho ta vận tốc. Bây giờ ta đi ngược lại, từ vận tốc tìm quãng đường xe đi thêm. Cách làm này cũng giúp ta tính lượng nước tăng thêm trong bể từ tốc độ nước chảy vào hay mức tăng dân số từ tốc độ tăng dân số.
 
 ## Nguyên hàm là gì?
 
 ### Khám phá: hàm số nào có đạo hàm là $2x$?
 
-Ở lớp 11, bạn đã quen lấy đạo hàm. Bây giờ ta hỏi ngược lại: biết đạo hàm là $2x$, hàm số ban đầu là gì? Bạn thử đoán trước khi đọc tiếp.
+Ở lớp 11, bạn thường bắt đầu với một hàm số rồi tính đạo hàm. Bây giờ, bạn thử tìm một hàm số có đạo hàm bằng $2x$. Nếu cộng thêm một hằng số vào hàm vừa tìm, đạo hàm có thay đổi không?
 
 | Hàm số $F(x)$ | $x^2$ | $x^2+1$ | $x^2-5$ | $x^2+\sqrt3$ |
 |---|---|---|---|---|
@@ -209,11 +209,11 @@ Lỗi thứ hai và lỗi thứ ba rất hay gặp khi làm vội. Cách chống
 - Cho thêm $F(x_0)=y_0$ thì thay vào để tìm $C$.
 - Quãng đường là nguyên hàm của vận tốc; luôn kiểm tra bằng cách lấy đạo hàm.
 
-Quay lại chiếc ô tô: quãng đường xe đi thêm là một nguyên hàm của vận tốc, nên ta tìm được nó chỉ từ công thức vận tốc. Nếu chỉ nhớ một điều, bạn hãy nhớ: tìm nguyên hàm là đọc ngược đạo hàm, và đừng quên hằng số cộng thêm.
+Trong bài ô tô, quãng đường tính từ lúc bắt đầu phanh là một nguyên hàm của vận tốc. Để chọn đúng nguyên hàm, ta dùng điều kiện quãng đường đi thêm bằng không ngay lúc bắt đầu phanh. Khi viết tất cả các nguyên hàm, bạn nhớ cộng thêm một hằng số tuỳ ý.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Lấy đạo hàm của kết quả phải thu lại biểu thức nào?
+**Gợi ý cho bài đầu.** Bạn hãy lấy đạo hàm của kết quả vừa tìm. Biểu thức thu được phải trùng với biểu thức nào trong đề?
 
 :::exercise
 Tìm $\displaystyle\int(4x^3-6x+7)\,dx$.

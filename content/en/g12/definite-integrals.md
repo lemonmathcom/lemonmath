@@ -13,7 +13,7 @@ minutes: 22
 
 A motorbike accelerates for $3$ seconds. Its velocity after $t$ seconds is $v(t)=t^2+2$ (m/s): $2$ m/s at the start, $3$ m/s after $1$ second, $6$ m/s after $2$ seconds and $11$ m/s after $3$ seconds. How many metres does it travel in those $3$ seconds?
 
-A quick guess is to average the first and last velocities: $\dfrac{2+11}{2}\cdot3=19.5$ m. That only works when the velocity rises steadily, but here it rises faster and faster. Let us find the right answer.
+Averaging the initial and final velocities and multiplying by the time gives $\dfrac{2+11}{2}\cdot3=19.5$ m. Compare the increase in velocity over each second. The increases get larger, so the shortcut for constant acceleration does not give the exact distance here.
 
 The problem of "adding up a quantity that changes continuously" goes back to Archimedes, who found the area of a region bounded by a parabola by cutting it into small pieces. Only in the second half of the 17th century did Isaac Newton and Gottfried Wilhelm Leibniz, independently of each other, find the short cut: use an antiderivative (MacTutor History of Mathematics, University of St Andrews). We shall retrace that path, starting with the motorbike.
 
@@ -21,7 +21,7 @@ The problem of "adding up a quantity that changes continuously" goes back to Arc
 
 ### Explore: cutting time into small pieces
 
-If the velocity is constant, the distance is velocity times time, which is the area of a rectangle. When the velocity changes, we cut $[0, 3]$ into small pieces and treat the velocity as almost constant on each one.
+At a constant positive velocity, distance equals velocity times time. On a velocity–time graph, that product is the area of a rectangle. Try splitting $[0, 3]$ into short intervals so that the velocity is nearly constant on each one.
 
 With pieces $1$ second long, taking the velocity at the start of each piece gives an underestimate, and taking it at the end gives an overestimate:
 
@@ -78,7 +78,7 @@ $$\int_1^2(3x^2-2x+1)\,dx=\Big[x^3-x^2+x\Big]_1^2=(8-4+2)-(1-1+1)=6-1=5.$$
 So the integral equals $5$.
 :::
 
-This is where many people slip: the value at the lower limit is not always $0$, especially for trigonometric functions. The next example shows this.
+Can you skip evaluating the antiderivative at the lower limit? Try it in the next trigonometric example. The value there is not always $0$.
 
 :::example A trigonometric function
 Evaluate $\displaystyle\int_0^{\frac{\pi}{2}}(2\cos x-\sin x)\,dx$.
@@ -185,7 +185,7 @@ So the motorbike travels $15$ m, not the $19.5$ m from the averaging guess.
 The third one is the easiest to get wrong in the whole lesson. When you meet an absolute value, remember: split first, then calculate.
 :::
 
-Your turn. Type your answer and press **Check**. Answers are marked by value, so any equal way of writing it counts as correct; press **Maths keyboard** to type fractions and powers as on paper.
+Enter your answer in the box below and press **Check**. The system checks the value, so you can use an equivalent form. Open the **Maths keyboard** to enter fractions or powers as you would on paper.
 
 :::answer The integral of a polynomial
 Work out $\displaystyle\int_0^2(3x^2-2x+1)\,\mathrm dx$.
@@ -224,11 +224,11 @@ $$\int_1^{\mathrm e}\frac2x\,\mathrm dx=2\ln\mathrm e-2\ln1=2\cdot1-2\cdot0=2.$$
 - With an absolute value: find where the sign changes, split the interval, remove the bars on each piece.
 - $\displaystyle\int f(ax+b)\,dx=\frac1aF(ax+b)+C$.
 
-Back to the motorbike: the distance it travels is the area under the velocity graph, and thanks to an antiderivative we found it with a single subtraction. If you remember one thing, remember this: a definite integral is a number, the antiderivative at the upper limit minus the antiderivative at the lower limit.
+The motorbike’s velocity stays positive, so the area under its velocity graph gives the distance travelled. To evaluate the definite integral, choose an antiderivative and subtract its value at the lower limit from its value at the upper limit.
 
 ## Practice
 
-**A question to start with.** Which endpoint goes first in the subtraction?
+**A question to start with.** Write down the value of the antiderivative at each endpoint. Which value goes before the minus sign?
 
 :::exercise
 Evaluate $\displaystyle\int_0^2(x^3-2x+3)\,dx$.

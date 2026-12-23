@@ -11,9 +11,9 @@ minutes: 22
 - Tính thể tích khối tròn xoay sinh ra khi quay một hình phẳng quanh trục $Ox$.
 :::
 
-Ta đi qua cổng vòm và dưới mái cong mỗi ngày mà ít khi nghĩ xem chúng chiếm bao nhiêu chỗ. Một cổng trường có mặt trước hình parabol: chân cổng rộng $4$ m, đỉnh cao $4$ m. Người ta cần sơn kín mặt trước của cổng. Diện tích cần sơn là bao nhiêu mét vuông? Hình có cạnh cong thì ta chưa có công thức quen thuộc nào để dùng.
+Bạn cần sơn kín mặt trước của một cổng trường có mép trên hình parabol. Chân cổng rộng $4$ m và đỉnh cổng cao $4$ m. Làm thế nào để tính số mét vuông cần sơn khi mép trên của cổng là một đường cong?
 
-Thử ước lượng trước. Hình chữ nhật bao quanh cổng có diện tích $4\cdot4=16$ m², còn tam giác nằm trong cổng có diện tích $\dfrac12\cdot4\cdot4=8$ m². Vậy đáp số nằm giữa $8$ và $16$. Nhưng "nằm giữa" thì còn rộng quá, và tích phân cho ta con số chính xác.
+Bạn thử vẽ một hình chữ nhật vừa khít bao quanh cổng. Diện tích của nó là $4\cdot4=16$ m². Nối đỉnh cổng với hai đầu chân cổng, bạn được một tam giác nằm bên trong có diện tích $\dfrac12\cdot4\cdot4=8$ m². Vậy diện tích cần sơn nằm giữa $8$ và $16$ mét vuông. Ta sẽ dùng tích phân để tìm giá trị chính xác.
 
 ## Diện tích hình phẳng
 
@@ -189,11 +189,11 @@ Cả bốn lỗi này đều tránh được nếu bạn phác nhanh đồ thị
 - Khối tròn xoay quanh $Ox$: $V=\pi\displaystyle\int_a^bf^2(x)\,dx$ (nhớ bình phương và $\pi$).
 Quay lại chiếc cổng ở đầu bài: một tích phân đủ cho ta diện tích chính xác, thay cho phép ước lượng giữa hai số. Điều cần nhớ là cắt thành lát mỏng rồi cộng lại, và sau đó bạn hãy làm bài luyện tập để quen tay.
 
-Tích phân biến bài toán diện tích, thể tích thành một phép tính gọn gàng, miễn là bạn xác định đúng cận và hàm số. Một hình vẽ phác nhanh vùng cần tính thường giúp bạn tránh được nhầm lẫn về dấu.
+Khi tính diện tích hoặc thể tích, bạn hãy phác hình trước rồi hình dung mình chia hình thành những lát rất mỏng. Mỗi lát có kích thước nào thay đổi? Hai lát ngoài cùng nằm ở đâu? Hình vẽ giúp bạn chọn hàm số, xác định cận và kiểm tra dấu trước khi tính tích phân.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đồ thị nằm phía nào của trục hoành?
+**Gợi ý cho bài đầu.** Hãy nhìn đồ thị trên đoạn cần tính. Đồ thị nằm phía nào của trục hoành và điều đó giúp bạn bỏ dấu giá trị tuyệt đối như thế nào?
 
 :::exercise
 Tính diện tích hình phẳng giới hạn bởi đồ thị $y=x^2+1$, trục hoành và hai đường thẳng $x=0$, $x=3$.
