@@ -19,13 +19,13 @@ Khoảng $50\%$, chính xác là khoảng $50{,}7\%$, cao hơn hẳn điều đa
 
 Câu lạc bộ toán của trường có $6$ bạn nam và $4$ bạn nữ. Thầy giáo chọn ngẫu nhiên $3$ bạn đi thi. Khả năng cả ba bạn được chọn đều là nữ là bao nhiêu? Khả năng có ít nhất một bạn nữ là bao nhiêu?
 
-Có tất cả $120$ cách chọn $3$ bạn. Ngồi viết hết ra thì mỏi tay mà dễ sót. May là ta không cần liệt kê: chỉ cần **đếm** cho đúng, bằng tổ hợp, rồi chia theo định nghĩa cổ điển của xác suất. Bài này là để luyện cho cách đếm ấy thật vững tay.
+Có tới $120$ cách chọn $3$ bạn. Nếu viết từng nhóm ra giấy, làm sao bạn biết mình không bỏ sót nhóm nào? Ta sẽ dùng tổ hợp để **đếm** số nhóm có thể chọn và số nhóm thoả mãn yêu cầu, rồi chia theo định nghĩa cổ điển của xác suất.
 
 ## Một chiến lược hiệu quả
 
 ### Khám phá: liệt kê một trường hợp nhỏ
 
-Trước khi đếm những con số lớn, ta thử với một hộp thật nhỏ, nhỏ đến mức viết ra được hết. Một hộp có $3$ bóng đỏ $\text{Đ}_1, \text{Đ}_2, \text{Đ}_3$ và $2$ bóng xanh $X_1, X_2$. Lấy cùng lúc $2$ bóng. Mọi cách lấy là:
+Hãy thử với một hộp đủ nhỏ để ta có thể kiểm tra cách đếm bằng cách liệt kê. Trong hộp có $3$ bóng đỏ $\text{Đ}_1, \text{Đ}_2, \text{Đ}_3$ và $2$ bóng xanh $X_1, X_2$. Nếu lấy cùng lúc $2$ bóng, ta có những cặp sau:
 
 $$\text{Đ}_1\text{Đ}_2,\ \text{Đ}_1\text{Đ}_3,\ \text{Đ}_2\text{Đ}_3,\ \text{Đ}_1X_1,\ \text{Đ}_1X_2,\ \text{Đ}_2X_1,\ \text{Đ}_2X_2,\ \text{Đ}_3X_1,\ \text{Đ}_3X_2,\ X_1X_2.$$
 
@@ -177,13 +177,13 @@ Vậy xác suất rút được hai lá át là $\dfrac{1}{221}$.
 - Nhiều nhóm: quy tắc nhân, ví dụ $C_6^2\cdot C_4^1$.
 - "Ít nhất một": $P(A)=1-P(\overline{A})$, với $\overline{A}$ là "không có cái nào".
 
-Quay lại câu lạc bộ toán: khả năng cả ba bạn đều là nữ chỉ là $\dfrac{1}{30}$, còn khả năng có ít nhất một bạn nữ lên tới $\dfrac56$. Ta có được hai con số ấy mà không phải liệt kê $120$ cách chọn, chỉ nhờ đếm cho khéo. Điều đáng nhớ nhất: tử số và mẫu số phải đếm theo cùng một cách.
+Ở câu lạc bộ toán, xác suất chọn được cả ba bạn nữ là $\dfrac{1}{30}$, còn xác suất có ít nhất một bạn nữ là $\dfrac56$. Ta tìm được cả hai mà không cần liệt kê $120$ cách chọn. Bạn hãy kiểm tra xem tử số và mẫu số có cùng đếm các nhóm không xét thứ tự hay không.
 
 ## Luyện tập
 
 Mỗi bài có phần kiến thức và gợi ý các bước. Bạn cứ tự làm trước, đi lần lượt qua bốn bước, đếm $n(\Omega)$ rồi mới đến $n(A)$. Bí quá hãy mở gợi ý, sau cùng mới xem lời giải để so.
 
-**Gợi ý cho bài đầu.** Lấy cùng lúc hai bóng thì thứ tự có quan trọng không?
+**Gợi ý cho bài đầu.** Khi lấy cùng lúc hai quả bóng, đổi thứ tự ghi tên chúng có tạo ra một kết quả mới không?
 
 :::exercise
 Một hộp có $6$ bóng trắng và $4$ bóng đen. Lấy ngẫu nhiên cùng lúc hai bóng. Tính xác suất để cả hai bóng đều trắng.

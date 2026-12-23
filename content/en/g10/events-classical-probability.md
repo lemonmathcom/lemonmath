@@ -19,11 +19,11 @@ A total of $7$ is $6$ times as likely. There are $36$ equally likely outcomes; a
 
 Class 10A has $40$ students: $22$ girls and $18$ boys. The teacher draws $2$ students at random to attend the school's anniversary ceremony. How likely is it that both chosen students are girls? And how likely is it that at least one is a boy?
 
-Nobody knows in advance which names will be drawn. Even so, we can say with some confidence that one thing is "more likely" than another. Mathematics makes that feeling precise: it measures the **likelihood** with a number between $0$ and $1$. To get that number, the first job is always to list (or count) carefully **what can happen**.
+Before the names are drawn, you can only guess who will be chosen. Which of the two events seems more likely to you? To check your guess, we can express the **likelihood** of an event as a number between $0$ and $1$. First, work out **what can happen** so that you can count each outcome exactly once.
 
 ## Experiments and sample spaces
 
-We start with a very familiar game: toss a coin twice. Before tossing we do not know the result, but we know for sure it is one of four possibilities. Write $H$ for heads and $T$ for tails, and record the two tosses in order:
+Imagine tossing a coin twice. Even before you toss it, you can list all four possible results. Write $H$ for heads and $T$ for tails. Recording the tosses in order gives this list:
 
 $$HH,\quad HT,\quad TH,\quad TT.$$
 
@@ -190,11 +190,11 @@ So the probability that both are girls is $\dfrac{77}{260}$, and the probability
 - Count $n(\Omega)$ and $n(A)$ with counting rules, a table or combinations; both counts must be of the same kind (both ordered or both unordered).
 - "At least one": go through the complement "none at all".
 
-Think back to the draw at the start: even though the class has more girls, the chance that both chosen students are girls is only about $30\%$, and the chance of at least one boy is about $70\%$. First impressions can mislead us; careful counting and dividing give an answer we can trust.
+There are more girls than boys in the class. Why, then, is the chance of drawing two girls about $30\%$, while the chance of drawing at least one boy is about $70\%$? The two events are complements. Once you have counted the pairs of girls, every remaining pair must include at least one boy.
 
 ## Practice
 
-**A question to start with.** Which faces satisfy the divisibility condition?
+**A question to start with.** List the six numbers on the faces of a die. Which ones meet the divisibility condition in the question?
 
 :::exercise
 Roll a fair die. Find the probability that the number shown is divisible by $3$.

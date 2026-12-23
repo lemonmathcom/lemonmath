@@ -19,13 +19,13 @@ About $50\%$, in fact about $50.7\%$, far higher than most people guess. The rea
 
 The school maths club has $6$ boys and $4$ girls. The teacher picks $3$ members at random for a competition. How likely is it that all three are girls? How likely is it that at least one is a girl?
 
-There are $120$ ways to choose $3$ members. Writing them all out would take ages, and it is easy to miss one. Luckily we do not need the list: we only need to **count** correctly, using combinations, and then divide as the classical definition of probability says. This lesson is practice in counting like that until it feels steady.
+There are $120$ ways to choose $3$ members. If you listed every team, how would you know you had not missed one? We can use combinations to **count** all possible teams and then the teams that meet the condition. Dividing the second count by the first gives the probability.
 
 ## A strategy that works
 
 ### Explore: list a small case
 
-Before counting big numbers, we try a box so small that we can write everything down. A box holds $3$ red balls $R_1, R_2, R_3$ and $2$ blue balls $B_1, B_2$. We take $2$ balls at the same time. All the possible draws are:
+Let’s start with a box small enough to check our count by listing every possibility. It contains $3$ red balls $R_1, R_2, R_3$ and $2$ blue balls $B_1, B_2$. If we take $2$ balls together, these are the possible pairs:
 
 $$R_1R_2,\ R_1R_3,\ R_2R_3,\ R_1B_1,\ R_1B_2,\ R_2B_1,\ R_2B_2,\ R_3B_1,\ R_3B_2,\ B_1B_2.$$
 
@@ -175,13 +175,13 @@ So the probability of drawing two aces is $\dfrac{1}{221}$.
 - Several groups: multiplication rule, for example $\binom{6}{2}\cdot\binom{4}{1}$.
 - "At least one": $P(A)=1-P(\overline{A})$, where $\overline{A}$ is "none at all".
 
-Back to the maths club: the chance that all three are girls is only $\dfrac{1}{30}$, while the chance of at least one girl is as high as $\dfrac56$. We found both without listing the $120$ choices, just by counting carefully. The thing to remember most: count the top and the bottom of the fraction in the same way.
+In the maths club, the probability of choosing three girls is $\dfrac{1}{30}$, while the probability of choosing at least one girl is $\dfrac56$. We found both without listing all $120$ teams. Check that your numerator and denominator both count teams without regard to order.
 
 ## Practice
 
 Each exercise comes with what you need and some steps to start. Try it yourself first, working through the four steps: $n(\Omega)$ first, then $n(A)$. If you get stuck, open the hint, and only look at the solution at the end to compare.
 
-**A question to start with.** Does order matter when you take both balls together?
+**A question to start with.** If you draw both balls together, does writing their names in reverse order give a different outcome?
 
 :::exercise
 A box holds $6$ white balls and $4$ black balls. Two balls are drawn at random at the same time. Find the probability that both are white.
