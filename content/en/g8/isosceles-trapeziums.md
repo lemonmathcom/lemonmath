@@ -11,9 +11,9 @@ minutes: 35
 - Find angles, side lengths and heights of isosceles trapeziums, and apply them to real problems.
 :::
 
-Suppose the cross-section of a water channel is a shape whose top and bottom sides are parallel: the channel is $8$ m wide at the top, $4$ m wide at the bottom, and $3$ m deep. The two banks slope in the same way on both sides.
+Picture a cross-section of a water channel. It measures $8$ m across the top and $4$ m across the bottom and is $3$ m deep. The top and bottom are parallel, and the banks slope equally on either side.
 
-How long is each bank of the channel? Are the two banks equally long? This cross-section is an **isosceles trapezium**, and this lesson gives us the properties we need to answer.
+Are the two sloping sides of the cross-section equal in length? How long is each one? We can use the properties of an **isosceles trapezium** to find out.
 
 ## Trapeziums and isosceles trapeziums
 
@@ -206,11 +206,11 @@ So each bank is about $3.61$ m long (the two banks are equal) and about $361$ mÂ
 - A trapezium with equal diagonals is an isosceles trapezium.
 - To find a height, draw the two heights and use Pythagoras' theorem.
 
-An isosceles trapezium has equal base angles and equal diagonals, two features you will use often. When proving, simply pick whichever feature is easiest to see in the diagram.
+To show that a trapezium is isosceles, prove that the two angles at one base are equal or that its diagonals are equal. Does the problem give you information about angles or lengths? Let that guide your choice.
 
 ## Practice
 
-**A question to start with.** Which angles lie along the same leg between the parallel bases?
+**A question to start with.** Choose one leg as a transversal across the parallel bases. Which two co-interior angles lie at the ends of that leg?
 
 :::exercise
 The trapezium $ABCD$ ($AB\parallel CD$) has $\angle A=120^\circ$ and $\angle B=100^\circ$. Find $\angle D$ and $\angle C$.

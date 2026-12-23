@@ -11,15 +11,15 @@ minutes: 30
 - Use the angle sum of a quadrilateral to solve real problems.
 :::
 
-Suppose the owner of a garden shaped like a quadrilateral measures the angles at three corners of the garden: $80^\circ$, $95^\circ$ and $110^\circ$. The fourth angle is hidden behind a clump of trees and cannot be measured. Can we still work it out?
+A gardener measures three angles of a quadrilateral garden and gets $80^\circ$, $95^\circ$ and $110^\circ$. A clump of trees blocks access to the fourth corner. Can you help the gardener find the missing angle without measuring it?
 
-For a triangle, we know the three angles always add up to $180^\circ$. This lesson shows that a quadrilateral also has a fixed angle sum, and with it we can find the fourth angle without measuring.
+You know that the angles of a triangle add up to $180^\circ$. If you split the garden into two triangles, how could you use that fact to find the sum of its four angles?
 
 ## Quadrilaterals
 
 ### Explore: built from two triangles
 
-We draw a quadrilateral $ABCD$ and join the two vertices $A$ and $C$. The segment $AC$ cuts the quadrilateral into two triangles, $ABC$ and $ACD$. Each triangle has angle sum $180^\circ$. Put together, the two triangles give $2\cdot180^\circ=360^\circ$. We shall see whether this is the sum of the four angles of the quadrilateral.
+Draw a convex quadrilateral $ABCD$ and join vertices $A$ and $C$. The diagonal $AC$ divides it into triangles $ABC$ and $ACD$. The angles in each triangle add up to $180^\circ$, so all six angles together give $2\cdot180^\circ=360^\circ$. Which angles fit together to form the original angles of the quadrilateral?
 
 :::definition Quadrilateral
 A **quadrilateral** $ABCD$ is a figure made of four segments $AB$, $BC$, $CD$, $DA$, in which no two segments lie on the same line and the segments meet only at their endpoints.
@@ -207,11 +207,11 @@ So $\angle D=75^\circ$.
 - The angles of a quadrilateral add up to $360^\circ$ (it splits into two triangles along a diagonal).
 - When the angles are in the ratio $a:b:c:d$, divide $360^\circ$ by the sum $a+b+c+d$.
 
-A quadrilateral has four vertices, sides and angles and two diagonals, and its angles always have the same total. Naming adjacent sides, opposite sides and diagonals correctly is the foundation for the special quadrilaterals ahead.
+A quadrilateral has four vertices, four sides, four angles and two diagonals. Its angles add up to a full turn. To find the missing angle in the garden, subtract the sum of the three measured angles from that total.
 
 ## Practice
 
-**A question to start with.** Which vertices can you reach from one vertex along a single side?
+**A question to start with.** Put your finger on one vertex and trace each of the two sides that start there. Which vertices do you reach?
 
 :::exercise
 Let $MNPQ$ be a quadrilateral. State:

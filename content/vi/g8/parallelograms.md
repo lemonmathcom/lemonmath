@@ -11,9 +11,9 @@ minutes: 35
 - Dùng tính chất và dấu hiệu để tính độ dài, số đo góc, chứng minh và giải bài toán thực tế.
 :::
 
-Giả sử một khung gỗ gồm bốn thanh nối bằng đinh vít ở các góc: hai thanh dài $60$ cm và hai thanh dài $40$ cm, hai thanh cùng độ dài đặt đối diện nhau. Khi đặt thẳng, khung là một hình chữ nhật. Nếu ta đẩy nghiêng khung cho một góc còn $65^\circ$, hình dạng khung thay đổi.
+Một khung gỗ hình chữ nhật gồm hai thanh dài $60$ cm và hai thanh dài $40$ cm. Các thanh cùng độ dài nằm đối diện nhau và được bắt vít ở các góc. Bạn đẩy khung nghiêng sang một bên cho đến khi một góc còn $65^\circ$. Hình dạng khung thay đổi, còn độ dài các thanh thì sao?
 
-Sau khi đẩy nghiêng, bốn thanh còn song song từng đôi một không? Các góc của khung là bao nhiêu, và chu vi có đổi không? Khung bị đẩy nghiêng là một **hình bình hành**, và bài này cho ta những tính chất để trả lời.
+Các thanh đối diện có còn song song với nhau không? Bạn tính được ba góc còn lại của khung không? Chu vi có thay đổi không? Hãy dùng các tính chất của **hình bình hành** để kiểm tra dự đoán của bạn.
 
 ## Hình bình hành
 
@@ -242,11 +242,11 @@ Vậy $\widehat{BCD}=110^\circ$.
 - Dấu hiệu nhận biết: các cạnh đối song song; các cạnh đối bằng nhau; hai cạnh đối song song và bằng nhau; các góc đối bằng nhau; hai đường chéo cắt nhau tại trung điểm của mỗi đường.
 - Chu vi hình bình hành bằng $2$ lần tổng hai cạnh kề.
 
-Hình bình hành có cạnh đối song song và bằng nhau, góc đối bằng nhau, hai đường chéo cắt nhau tại trung điểm. Chỉ cần một trong những dấu hiệu ấy là bạn đã có thể khẳng định một tứ giác là hình bình hành.
+Trong hình bình hành, mỗi cặp cạnh đối vừa song song vừa bằng nhau, các góc đối bằng nhau và hai đường chéo cắt nhau tại trung điểm của mỗi đường. Với khung gỗ, hãy dùng độ dài các cạnh để kiểm tra chu vi và dùng các cặp góc đối để tìm góc còn thiếu.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai cạnh đối của hình bình hành có độ dài liên hệ thế nào?
+**Gợi ý cho bài đầu.** Hãy tìm cạnh đối diện với mỗi cạnh đã biết độ dài. Bạn suy ra được độ dài nào mà không cần đo thêm?
 
 :::exercise
 Hình bình hành $ABCD$ có $AB=9$ cm và $AD=5$ cm. Tính $CD$, $BC$ và chu vi.

@@ -11,9 +11,9 @@ minutes: 35
 - Use the properties and tests to find lengths and angles, to prove statements and to solve real problems.
 :::
 
-Suppose a wooden frame is made of four bars joined by screws at the corners: two bars $60$ cm long and two bars $40$ cm long, with the bars of equal length opposite each other. Standing straight, the frame is a rectangle. If we push the frame sideways until one angle is $65^\circ$, the shape of the frame changes.
+A rectangular wooden frame has two bars measuring $60$ cm and two measuring $40$ cm. Bars of equal length face each other, with screws joining the corners. You push the frame sideways until one angle measures $65^\circ$. The shape changes. What happens to the lengths of the bars?
 
-After pushing, are the bars still parallel in pairs? What are the angles of the frame, and does the perimeter change? A frame pushed sideways is a **parallelogram**, and this lesson gives us the properties to answer.
+Are the opposite bars still parallel? Can you find the other three angles? Has the perimeter changed? Use the properties of a **parallelogram** to check your predictions.
 
 ## Parallelograms
 
@@ -242,11 +242,11 @@ So $\angle BCD=110^\circ$.
 - Tests: opposite sides parallel; opposite sides equal; two opposite sides parallel and equal; opposite angles equal; diagonals that bisect each other.
 - The perimeter of a parallelogram is $2$ times the sum of two adjacent sides.
 
-A parallelogram has equal and parallel opposite sides, equal opposite angles and diagonals that bisect each other. Any one of these signs is enough to show that a quadrilateral is a parallelogram.
+In a parallelogram, each pair of opposite sides is equal and parallel, opposite angles are equal and the diagonals bisect each other. For the wooden frame, use the side lengths to check the perimeter and the opposite angles to find missing angles.
 
 ## Practice
 
-**A question to start with.** How do opposite side lengths compare in a parallelogram?
+**A question to start with.** Find the side opposite each side of known length. Which lengths can you now fill in without measuring?
 
 :::exercise
 The parallelogram $ABCD$ has $AB=9$ cm and $AD=5$ cm. Find $CD$, $BC$ and the perimeter.

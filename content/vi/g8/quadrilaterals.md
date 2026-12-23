@@ -11,15 +11,15 @@ minutes: 30
 - Dùng tổng các góc của tứ giác để giải bài toán thực tế.
 :::
 
-Giả sử chủ một mảnh vườn hình tứ giác đo được ba góc ở ba góc vườn là $80^\circ$, $95^\circ$ và $110^\circ$. Góc thứ tư nằm sau một lùm cây nên không đo được. Liệu ta có tính được góc đó không?
+Chủ một mảnh vườn hình tứ giác đo được ba góc lần lượt là $80^\circ$, $95^\circ$ và $110^\circ$. Góc thứ tư khuất sau một lùm cây nên bác không đặt được thước đo góc ở đó. Bạn có thể giúp bác tính góc còn thiếu không?
 
-Với tam giác, ta biết tổng ba góc luôn bằng $180^\circ$. Bài này cho thấy tứ giác cũng có một tổng góc cố định, và nhờ đó ta tìm được góc thứ tư mà không cần đo.
+Bạn đã biết tổng ba góc trong một tam giác bằng $180^\circ$. Nếu chia mảnh vườn thành hai tam giác, bạn có thể dùng kết quả ấy để tìm tổng bốn góc của mảnh vườn không?
 
 ## Tứ giác
 
 ### Khám phá: ghép từ hai tam giác
 
-Ta vẽ một tứ giác $ABCD$ rồi kẻ đường thẳng nối hai đỉnh $A$ và $C$. Đoạn $AC$ chia tứ giác thành hai tam giác $ABC$ và $ACD$. Mỗi tam giác có tổng ba góc bằng $180^\circ$. Hai tam giác ghép lại cho ta tổng $2\cdot180^\circ=360^\circ$. Ta sẽ xem tổng này có phải là tổng bốn góc của tứ giác không.
+Hãy vẽ một tứ giác lồi $ABCD$ rồi nối hai đỉnh $A$ và $C$. Đường chéo $AC$ chia tứ giác thành hai tam giác $ABC$ và $ACD$. Tổng ba góc của mỗi tam giác bằng $180^\circ$ nên tổng sáu góc là $2\cdot180^\circ=360^\circ$. Bạn hãy tìm xem những góc nào ghép lại thành các góc của tứ giác ban đầu.
 
 :::definition Tứ giác
 **Tứ giác** $ABCD$ là hình gồm bốn đoạn thẳng $AB$, $BC$, $CD$, $DA$, trong đó không có hai đoạn thẳng nào nằm trên cùng một đường thẳng và các đoạn thẳng chỉ chung nhau các đầu mút.
@@ -207,11 +207,11 @@ Vậy $\widehat{D}=75^\circ$.
 - Tổng các góc của tứ giác bằng $360^\circ$ (chia thành hai tam giác bằng một đường chéo).
 - Khi các góc tỉ lệ với $a:b:c:d$, chia $360^\circ$ cho tổng $a+b+c+d$.
 
-Tứ giác có bốn đỉnh, bốn cạnh, bốn góc và hai đường chéo, cùng tổng bốn góc luôn không đổi. Gọi đúng tên cạnh kề, cạnh đối và đường chéo là bước nền cho các bài về tứ giác đặc biệt phía sau.
+Một tứ giác có bốn đỉnh, bốn cạnh, bốn góc và hai đường chéo. Tổng bốn góc bằng số đo của một góc đầy. Để tìm góc còn thiếu của mảnh vườn, bạn chỉ cần lấy tổng ấy trừ đi tổng ba góc đã đo.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Từ một đỉnh, bạn đi theo cạnh đến được hai đỉnh nào?
+**Gợi ý cho bài đầu.** Đặt ngón tay vào một đỉnh rồi lần lượt đi theo hai cạnh xuất phát từ đó. Bạn chạm tới hai đỉnh nào?
 
 :::exercise
 Cho tứ giác $MNPQ$. Hãy chỉ ra:
