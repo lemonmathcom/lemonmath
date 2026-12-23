@@ -11,9 +11,9 @@ minutes: 25
 - Dùng định lí Pythagore để tìm trung đoạn, chiều cao, cạnh bên và giải các bài toán thực tế.
 :::
 
-Một chiếc lều có dạng hình chóp tứ giác đều, cạnh đáy $4$ m và chiều cao $1{,}5$ m (đây là số liệu giả định). Cần bao nhiêu mét vuông vải để che bốn mặt bên? Bên trong lều chứa được bao nhiêu mét khối không khí?
+Hãy hình dung bạn đang may một chiếc lều hình chóp tứ giác đều. Giả sử mỗi cạnh đáy dài $4$ m và lều cao $1{,}5$ m. Bạn cần bao nhiêu mét vuông vải để che bốn mặt bên? Khi dựng xong, lều chứa được bao nhiêu mét khối không khí?
 
-Hai câu hỏi này gồm một về mặt ngoài và một về lòng khối. Đó là hai việc ta thường làm với mọi hình khối. Ta tính diện tích xung quanh để biết cần bao nhiêu vật liệu, và tính thể tích để biết khối chứa được bao nhiêu. Bài này trả lời chúng cho hai loại hình chóp thường gặp nhất, bắt đầu từ hình chóp tam giác đều.
+Để tính lượng vải, bạn cần cộng diện tích các mặt bên của lều. Để biết lượng không khí bên trong, bạn cần tính thể tích. Ta sẽ thử cả hai cách tính với hình chóp tam giác đều trước, rồi quay lại chiếc lều có đáy hình vuông.
 
 ## Hình chóp tam giác đều
 
@@ -147,7 +147,7 @@ Vậy cần $20$ m² vải và lều chứa được $8$ m³ không khí.
 
 :::
 
-Khi đề cho cạnh bên thay vì chiều cao, ta tìm trung đoạn trước.
+Lần này, bạn biết độ dài cạnh bên. Hãy nhìn vào một mặt bên của hình chóp. Bạn có thể dùng định lí Pythagore để tìm trung đoạn như thế nào?
 
 :::example Cho cạnh bên
 Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy $10$ cm và cạnh bên $13$ cm. Tính diện tích xung quanh và diện tích toàn phần của hình chóp.
@@ -169,7 +169,7 @@ Vậy $S_{xq}=240$ cm² và $S_{tp}=340$ cm².
 - **Nhầm khoảng cách $OM$.** **Dòng sai** ở hình chóp tam giác đều cạnh đáy $a$, lấy $OM=\dfrac a2$. **Vì sao?** $\dfrac a2$ là $BM$; $O$ là trọng tâm nên $OM=\dfrac13AM=\dfrac{a\sqrt3}6$. **Sửa lại** Chỉ ở hình vuông mới có $OM=\dfrac a2$.
 :::
 
-**Kết nối.** Bài này dùng định lí Pythagore (trong các tam giác vuông $SOM$, $SBM$), tính chất trọng tâm của tam giác và diện tích tam giác, hình vuông. Nó chuẩn bị cho phần hình khối ở lớp 9 (hình nón, hình cầu), nơi ta lại gặp ý "xung quanh" và "thể tích bằng một phần ba tích đáy với chiều cao".
+**Kết nối.** Trong các tam giác vuông $SOM$ và $SBM$, bạn đã dùng định lí Pythagore để tìm độ dài còn thiếu. Bạn cũng đã dùng tính chất trọng tâm của tam giác và công thức tính diện tích tam giác, hình vuông. Ở lớp 9, bạn sẽ tìm hiểu hình nón và hình cầu. Riêng với hình nón, bạn sẽ gặp lại cách tính thể tích bằng một phần ba tích của diện tích đáy và chiều cao.
 
 ## Thuật ngữ
 
@@ -194,11 +194,11 @@ Vậy $S_{xq}=240$ cm² và $S_{tp}=340$ cm².
 - $d^2=h^2+OM^2$ và $SA^2=h^2+OA^2$. Tam giác đều cạnh $a$: $OM=\dfrac{a\sqrt3}6$, $OA=\dfrac{a\sqrt3}3$. Hình vuông cạnh $a$: $OM=\dfrac a2$, $OB=\dfrac{a\sqrt2}2$.
 - Trung đoạn khác đường cao: trung đoạn nằm trong mặt bên, đường cao vuông góc với đáy.
 
-Hình chóp đều có đáy là đa giác đều và các mặt bên là những tam giác cân bằng nhau. Khi tính diện tích xung quanh, bạn nhớ dùng trung đoạn chứ không phải chiều cao của hình chóp.
+Hình chóp đều có đáy là đa giác đều và các mặt bên là những tam giác cân bằng nhau. Trên hình vẽ, bạn hãy chỉ ra trung đoạn và chiều cao của hình chóp. Dùng trung đoạn khi tính diện tích xung quanh và dùng chiều cao khi tính thể tích.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đáy của hình chóp trong nhận định đầu có mấy cạnh?
+**Gợi ý cho bài đầu.** Ở ý đầu, đáy hình chóp có mấy cạnh? Điều đó cho bạn biết gì về số mặt bên? Các cạnh bên có nhất thiết dài bằng cạnh đáy không?
 
 :::exercise
 Mỗi khẳng định sau đúng hay sai?

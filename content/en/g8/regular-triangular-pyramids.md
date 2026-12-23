@@ -11,9 +11,9 @@ minutes: 25
 - Use Pythagoras' theorem to find the slant height, height and lateral edge, and solve real-life problems.
 :::
 
-A tent is shaped like a regular square-based pyramid with base side $4$ m and height $1.5$ m (these are made-up figures). How many square metres of fabric are needed to cover the four sloping sides? How many cubic metres of air does the tent hold?
+Imagine making a tent in the shape of a regular square-based pyramid. Suppose each side of the base is $4$ m long and the tent is $1.5$ m high. How many square metres of fabric will you need to cover the four sloping faces? How many cubic metres of air will the tent hold?
 
-These two questions, one about the outside and one about the inside, are what we ask about every solid: the surface area tells us how much material we need, and the volume tells us how much the solid holds. This lesson answers them for the two most common pyramids, starting with the regular triangular pyramid.
+To work out how much fabric you need, add the areas of the sloping faces. To find how much air the tent holds, calculate its volume. We will try both calculations with a regular triangular pyramid first, then return to the tent with its square base.
 
 ## Regular triangular pyramids
 
@@ -147,7 +147,7 @@ So $20$ m² of fabric is needed and the tent holds $8$ m³ of air.
 
 :::
 
-When the lateral edge is given instead of the height, we find the slant height first.
+This time you know the length of a lateral edge. Look at one triangular face. How could you use Pythagoras' theorem to find the slant height?
 
 :::example Given the lateral edge
 The regular square-based pyramid $S.ABCD$ has base side $10$ cm and lateral edge $13$ cm. Find the lateral surface area and the total surface area.
@@ -169,7 +169,7 @@ So $S_{\text{lat}}=240$ cm² and $S_{\text{total}}=340$ cm².
 - **Mixing up the distance $OM$.** **Incorrect** in a regular triangular pyramid with base side $a$, taking $OM=\dfrac a2$. **Why?** $\dfrac a2$ is $BM$; $O$ is the centroid, so $OM=\dfrac13AM=\dfrac{a\sqrt3}6$. **Correction** Only for a square is $OM=\dfrac a2$.
 :::
 
-**Connections.** This lesson uses Pythagoras' theorem (in the right-angled triangles $SOM$ and $SBM$), the centroid of a triangle, and the areas of a triangle and a square. It prepares for solids in grade 9 (cone and sphere), where we meet the same ideas of "lateral area" and "volume is one third of base times height".
+**Connections.** You used Pythagoras' theorem in the right-angled triangles $SOM$ and $SBM$ to find missing lengths. You also used the properties of the centroid of a triangle and the area formulas for triangles and squares. In grade 9 you will study cones and spheres. For a cone, you will again find the volume by multiplying the base area by the perpendicular height and dividing by three.
 
 ## Key terms
 
@@ -194,11 +194,11 @@ So $S_{\text{lat}}=240$ cm² and $S_{\text{total}}=340$ cm².
 - $d^2=h^2+OM^2$ and $SA^2=h^2+OA^2$. Equilateral triangle of side $a$: $OM=\dfrac{a\sqrt3}6$, $OA=\dfrac{a\sqrt3}3$. Square of side $a$: $OM=\dfrac a2$, $OB=\dfrac{a\sqrt2}2$.
 - The slant height is not the height: the slant height lies in a lateral face, the height is perpendicular to the base.
 
-A regular pyramid has a regular polygon as its base and identical isosceles triangles as its sides. When finding the lateral area, use the slant height rather than the height of the pyramid.
+A regular pyramid has a regular polygon as its base and congruent isosceles triangles as its lateral faces. Locate the slant height and the perpendicular height on your sketch. Use the slant height for the lateral area and the perpendicular height for the volume.
 
 ## Practice
 
-**A question to start with.** How many sides does the pyramid’s base have in the first statement?
+**A question to start with.** How many sides does the base have in the first statement? What does that tell you about the number of lateral faces? Must the lateral edges be as long as the base edges?
 
 :::exercise
 Is each statement true or false?
