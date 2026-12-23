@@ -9,6 +9,16 @@ const { stackWords } = require('./plain-fractions.js');
 const { schoolMockProfiles, samplePaper, STEPS } = require('./school-exam-mocks.js');
 const { selectPaper } = require('../assets/vietnam-mock-generator.js');
 const { asksForParameterM } = require('./parameter-m-filter.js');
+const katex = require('../assets/tex-style.js').patch(require('katex'));
+
+/* Questions from the question bank keep their formulas as <span class="tex">TeX</span>, which only the question bank page
+ * draws. On the mock pages they showed as raw code (\dfrac{264}{3}), 23/12/2026. drawTex draws them at build time for the
+ * page itself; lazyTex hands them to the browser (assets/vietnam-mock-exam.js draws .lm-m) for papers assembled there. */
+const TEX_SPAN = /<span class="tex"( data-d="1")?>([^<]*)<\/span>/g;
+const unesc = (x) => x.replace(/&quot;/g, '"').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
+const drawTex = (html) => html.replace(TEX_SPAN, (_, d, x) => katex.renderToString(unesc(x),
+  { displayMode: !!d, throwOnError: false, strict: 'ignore', trust: false, output: 'htmlAndMathml' }));
+const lazyTex = (html) => html.replace(TEX_SPAN, (_, d, x) => '<span class="lm-m' + (d ? ' lm-d' : '') + '">' + x + '</span>');
 
 const WORDS = {
   vi: {
@@ -251,7 +261,7 @@ function mockPage(paper, ctx) {
   const summary = labels.count(count) + ' · ' + L.time(minutes) + (paper.practiceMinutes ? ' (' + L.practice + ')' : '');
   const key = lang + '/' + paper.id + '/mock/';
   const part = (value, field) => paper.school && /\/(?:prompt|option|solution)$/.test(field)
-    ? value : markdown(value, lang, key + field);
+    ? drawTex(value) : markdown(value, lang, key + field);
   const nav = sections.map((section, i) => link('#phan-' + (i + 1), section.title[lang]));
   const all = sections.flatMap((section) => section.groups.flatMap((group) => group.questions));
   const specs = all.map((q) => answerSpec(q, lang, paper));
@@ -385,8 +395,8 @@ function schoolGeneratedMocks(bank, markdown) {
         const { no, ...spec } = answerSpec({ ...q, no: 0 }, 'vi', profile);
         return {
           ref: q.ref, topic: q.topic, family: q.lesson, spec, context: '',
-          prompt: q.vi.prompt, fields: answerFields(q, { ...spec, no }, 'vi', (html) => html),
-          answer: q.vi.answer, solution: markdown('**Đáp án** ' + q.vi.answer, 'vi', q.ref) + q.vi.solution,
+          prompt: lazyTex(q.vi.prompt), fields: answerFields(q, { ...spec, no }, 'vi', lazyTex),
+          answer: q.vi.answer, solution: markdown('**Đáp án** ' + q.vi.answer, 'vi', q.ref) + lazyTex(q.vi.solution),
           url: q.source
         };
       })
