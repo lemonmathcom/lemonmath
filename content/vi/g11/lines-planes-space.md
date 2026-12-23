@@ -11,9 +11,9 @@ minutes: 25
 - Nhận biết hình chóp, hình tứ diện và tìm giao tuyến của hai mặt phẳng, giao điểm của đường thẳng và mặt phẳng.
 :::
 
-Chiếc ghế đẩu ba chân đặt trên nền nhà phẳng luôn đứng vững, dù nền có hơi gồ ghề. Còn chiếc bàn bốn chân thì đôi khi bị "kênh", phải kê thêm miếng giấy dưới một chân.
+Bạn đã bao giờ phải kê một mẩu giấy dưới chân bàn để bàn khỏi cập kênh chưa? Một chiếc ghế đẩu ba chân thường không gặp rắc rối ấy, ngay cả khi nền nhà hơi gồ ghề.
 
-Vì sao ghế ba chân luôn vững chãi còn bàn bốn chân thì không? Bạn cần biết bao nhiêu điểm thì xác định được một mặt phẳng, và điều kiện để bốn điểm cùng nằm trên một mặt phẳng.
+Hãy hình dung mỗi đầu chân ghế là một điểm. Ba điểm không thẳng hàng xác định được mấy mặt phẳng? Nếu thêm một chân thứ tư, liệu đầu chân đó có nhất thiết nằm trên cùng mặt phẳng với ba điểm ban đầu không?
 
 ## Mặt phẳng và các tính chất thừa nhận
 
@@ -225,11 +225,11 @@ Giải thích vì sao ghế ba chân luôn đứng vững trên nền phẳng c�
 - Hình chóp có đáy $n$-giác có $n+1$ mặt, $2n$ cạnh, $n+1$ đỉnh; tứ diện có $4$ mặt, $6$ cạnh, $4$ đỉnh.
 - Để tìm giao điểm của đường thẳng $d$ và mặt phẳng $(P)$: chọn mặt phẳng phụ chứa $d$, tìm giao tuyến với $(P)$, rồi tìm giao điểm của $d$ với giao tuyến đó.
 
-Hình học không gian bắt đầu từ vài điều rất giản dị về điểm, đường thẳng và mặt phẳng. Khi đã quen tìm giao điểm, giao tuyến, bạn sẽ thấy những hình khối phức tạp dần trở nên dễ nhìn.
+Khi nhìn một hình không gian, bạn hãy tìm xem những điểm nào cùng nằm trên một mặt phẳng. Muốn tìm giao tuyến của hai mặt phẳng phân biệt, hãy tìm hai điểm chung phân biệt rồi nối chúng lại.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi cạnh đáy ứng với mấy mặt bên?
+**Gợi ý cho bài đầu.** Hãy chọn một cạnh đáy của hình chóp. Có bao nhiêu mặt bên chứa cạnh đó?
 
 :::exercise
 Hình chóp có đáy là đa giác $7$ cạnh có bao nhiêu mặt, cạnh và đỉnh?

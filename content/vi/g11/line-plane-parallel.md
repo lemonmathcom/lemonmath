@@ -11,9 +11,9 @@ minutes: 25
 - Giải thích các tình huống thực tế bằng quan hệ đường thẳng song song với mặt phẳng.
 :::
 
-Khung thành bóng đá có hai cột dọc thẳng đứng trên mặt sân phẳng và một xà ngang nối liền hai đỉnh cột. Hai cột có chiều cao bằng nhau. Dù bạn kéo dài xà ngang về hai phía đến đâu, nó cũng không bao giờ chạm mặt sân.
+Hãy hình dung một khung thành trên sân bóng phẳng. Hai cột dọc thẳng đứng, cao bằng nhau, còn xà ngang nối hai đỉnh cột. Nếu kéo dài xà ngang mãi về hai phía, liệu nó có chạm mặt sân không?
 
-Vì sao xà ngang luôn song song với mặt sân? Để trả lời, bạn cần biết điều kiện để một đường thẳng song song với một mặt phẳng, và cách kiểm tra mà không cần kéo dài đường thẳng ra vô tận.
+Bạn thử nối hai chân cột bằng một đoạn thẳng trên sân. Đường thẳng đi qua hai chân cột có quan hệ gì với xà ngang? Từ đó, ta có thể giải thích vì sao đường thẳng chứa xà ngang song song với mặt sân.
 
 ## Vị trí tương đối của đường thẳng và mặt phẳng
 
@@ -150,11 +150,11 @@ Theo điều kiện, $d\parallel(ABCD)$.
 - Nếu hai mặt phẳng cắt nhau cùng song song với $d$ thì giao tuyến của chúng song song với $d$.
 - Cách chứng minh $d\parallel(P)$: tìm $a\subset(P)$ song song với $d$ (thường là một đường trung bình hoặc một cạnh của hình bình hành) và kiểm tra $d\not\subset(P)$.
 
-Muốn biết một đường thẳng có song song với mặt phẳng hay không, bạn tìm một đường thẳng song song với nó nằm trong mặt phẳng ấy. Thói quen tìm "đường thẳng trung gian" này sẽ giúp bạn rất nhiều ở các bài sau.
+Trước hết, hãy kiểm tra xem đường thẳng cần xét có nằm trong mặt phẳng không. Nếu nó không nằm trong mặt phẳng, bạn chỉ cần tìm một đường thẳng trong mặt phẳng song song với nó để kết luận đường thẳng đã cho song song với mặt phẳng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong mặt phẳng đã cho, cạnh nào song song với đường cần xét?
+**Gợi ý cho bài đầu.** Hãy nhìn các cạnh nằm trong mặt phẳng đã cho. Cạnh nào chạy cùng phương với đường thẳng cần xét?
 
 :::exercise
 Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh $AB\parallel(CDD'C')$ và $AC\parallel(A'B'C'D')$.
