@@ -11,9 +11,9 @@ minutes: 22
 - Apply addition and subtraction of fractions to real-life problems.
 :::
 
-Suppose a water tank is filled by two taps. The first tap alone fills the tank in $x$ hours, and the second tap alone fills it in $x+3$ hours. In one hour the first tap fills $\dfrac1x$ of the tank and the second fills $\dfrac{1}{x+3}$ of it.
+Two taps supply a water tank. On its own, the first tap fills the tank in $x$ hours and the second in $x+3$ hours. In one hour, the first tap fills $\dfrac1x$ of the tank and the second fills $\dfrac{1}{x+3}$ of it.
 
-With both taps open, the fraction of the tank filled each hour is $\dfrac1x+\dfrac{1}{x+3}$. Can this be written as a single fraction? And if $x=6$, how long do the two taps take together to fill the tank? This lesson gives you the tools to answer.
+With both taps running, the fraction of the tank filled in one hour is $\dfrac1x+\dfrac{1}{x+3}$. Can you write this sum as a single fraction? If $x=6$, how long will the two taps take to fill the tank together?
 
 ## Let's explore
 
@@ -75,7 +75,7 @@ $$\frac1x+\frac{1}{x+3}=\frac{x+3}{x(x+3)}+\frac{x}{x(x+3)}=\frac{2x+3}{x(x+3)}.
 So $\dfrac1x+\dfrac{1}{x+3}=\dfrac{2x+3}{x(x+3)}$.
 :::
 
-When a denominator can be factorised, the result often simplifies nicely.
+Try factorising the denominator before finding a common denominator. Can you spot a factor that both denominators share?
 
 :::example A denominator with a special product
 Work out $\dfrac{1}{x-2}-\dfrac{4}{x^2-4}$.
@@ -163,11 +163,11 @@ So the two taps together fill the tank in $3.6$ hours ($3$ hours $36$ minutes).
 - Opposite denominators (like $x-1$ and $1-x$): change the signs of one fraction first.
 - After calculating, always simplify the result if possible.
 
-Adding and subtracting algebraic fractions needs a common denominator just like ordinary fractions, so factorise the denominators first. When subtracting, change the sign of every term in the second numerator, which is the easiest place to slip.
+To add or subtract fractions with different denominators, factorise the denominators and find a common one. When subtracting fractions with the same denominator, put brackets around the second numerator so you remember to change every sign when removing the brackets.
 
 ## Practice
 
-**A question to start with.** Do the first two rational expressions share a denominator?
+**A question to start with.** Compare the denominators in the first part. Can you add the numerators straight away, or do you need to find a common denominator first?
 
 :::exercise
 Work out:

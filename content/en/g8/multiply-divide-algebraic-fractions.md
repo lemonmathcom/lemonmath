@@ -11,9 +11,9 @@ minutes: 22
 - Work out expressions with several operations and solve real-life problems.
 :::
 
-Suppose two cars each travel $120$ km. Car A takes $x$ hours and car B takes $x+2$ hours. The speed of car A is $\dfrac{120}{x}$ km/h and the speed of car B is $\dfrac{120}{x+2}$ km/h.
+Two cars each travel $120$ km. Car A takes $x$ hours and car B takes $x+2$ hours. Dividing distance by time gives an average speed of $\dfrac{120}{x}$ km/h for car A and $\dfrac{120}{x+2}$ km/h for car B.
 
-How many times as fast as car B is car A? To find out we must divide $\dfrac{120}{x}$ by $\dfrac{120}{x+2}$, that is, divide one algebraic fraction by another. When $x=4$, how many times as fast is car A? This lesson teaches you to multiply and divide algebraic fractions.
+How many times as fast as car B is car A? To compare their speeds, divide $\dfrac{120}{x}$ by $\dfrac{120}{x+2}$. How would you divide these two algebraic fractions? Try finding the ratio when $x=4$.
 
 ## Let's explore
 
@@ -86,7 +86,7 @@ $$\frac{6x^2}{x+1}\div\frac{3x}{x^2-1}=\frac{6x^2}{x+1}\cdot\frac{x^2-1}{3x}=\fr
 So the result is $2x(x-1)$.
 :::
 
-When factors differ only in sign, we change signs to cancel.
+If two factors differ only in sign, take out a minus sign before cancelling.
 
 :::example Dividing with a change of sign
 Work out $\dfrac{x^2-4}{x-3}\div\dfrac{2-x}{x^2-9}$.
@@ -162,11 +162,11 @@ So car A is $\dfrac{x+2}{x}$ times as fast as car B, which is $1.5$ times when $
 - In an expression with several operations: brackets first, then multiplication and division from left to right, and finally addition and subtraction.
 - Always remember the conditions that keep every denominator and divisor non-zero.
 
-Multiplying and dividing algebraic fractions is easier than adding them because no common denominator is needed; factorise and simplify early. When dividing, add the condition that the divisor is not zero.
+To multiply algebraic fractions, factorise the numerators and denominators and cancel common factors. You do not need a common denominator. For division, check that all denominators and the divisor are non-zero before multiplying by the reciprocal of the divisor.
 
 ## Practice
 
-**A question to start with.** Which numerator and denominator factors can you cancel?
+**A question to start with.** Try writing the numerator and denominator as products. Which common factors can you cancel?
 
 :::exercise
 Work out:

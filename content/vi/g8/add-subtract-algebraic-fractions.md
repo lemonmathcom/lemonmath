@@ -11,9 +11,9 @@ minutes: 22
 - Vận dụng phép cộng, trừ phân thức vào bài toán thực tế.
 :::
 
-Giả sử một bể nước được bơm bởi hai vòi. Vòi thứ nhất chảy một mình thì đầy bể sau $x$ giờ, vòi thứ hai chảy một mình thì đầy bể sau $x+3$ giờ. Mỗi giờ vòi thứ nhất chảy được $\dfrac1x$ bể, vòi thứ hai chảy được $\dfrac{1}{x+3}$ bể.
+Hai vòi nước cùng chảy vào một bể. Nếu mở riêng từng vòi, vòi thứ nhất làm đầy bể trong $x$ giờ, vòi thứ hai trong $x+3$ giờ. Như vậy, trong một giờ, vòi thứ nhất chảy được $\dfrac1x$ bể, còn vòi thứ hai chảy được $\dfrac{1}{x+3}$ bể.
 
-Khi mở cả hai vòi, mỗi giờ bể được bơm $\dfrac1x+\dfrac{1}{x+3}$ bể. Biểu thức này có thể viết thành một phân thức duy nhất không? Và nếu $x=6$ thì hai vòi cùng chảy bao lâu thì đầy bể? Bài này cho bạn công cụ để trả lời.
+Mở cả hai vòi cùng lúc thì sau một giờ, lượng nước chảy vào bằng $\dfrac1x+\dfrac{1}{x+3}$ bể. Bạn có thể viết tổng này thành một phân thức duy nhất không? Nếu $x=6$, hai vòi cùng chảy trong bao lâu thì đầy bể?
 
 ## Cùng khám phá
 
@@ -75,7 +75,7 @@ $$\frac1x+\frac{1}{x+3}=\frac{x+3}{x(x+3)}+\frac{x}{x(x+3)}=\frac{2x+3}{x(x+3)}.
 Vậy $\dfrac1x+\dfrac{1}{x+3}=\dfrac{2x+3}{x(x+3)}$.
 :::
 
-Khi một mẫu có thể phân tích thành nhân tử, kết quả thường rút gọn được rất đẹp.
+Bạn thử phân tích mẫu thành nhân tử trước khi quy đồng. Có nhân tử nào xuất hiện ở cả hai mẫu không?
 
 :::example Mẫu có hằng đẳng thức
 Thực hiện phép tính $\dfrac{1}{x-2}-\dfrac{4}{x^2-4}$.
@@ -163,11 +163,11 @@ Vậy hai vòi cùng chảy thì sau $3{,}6$ giờ (tức $3$ giờ $36$ phút) 
 - Mẫu đối nhau (như $x-1$ và $1-x$): đổi dấu một phân thức trước.
 - Sau khi tính, luôn rút gọn kết quả nếu có thể.
 
-Cộng, trừ phân thức cũng cần mẫu chung như phân số, nên phân tích mẫu thành nhân tử trước sẽ giúp bạn tìm mẫu chung gọn nhất. Khi trừ, bạn nhớ đổi dấu mọi hạng tử của tử thứ hai, đó là chỗ dễ trượt nhất.
+Để cộng hoặc trừ hai phân thức khác mẫu, hãy phân tích các mẫu thành nhân tử rồi tìm mẫu chung. Khi trừ hai phân thức cùng mẫu, bạn nên đặt tử thứ hai trong ngoặc để nhớ đổi dấu từng hạng tử khi bỏ ngoặc.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai phân thức ở ý đầu đã cùng mẫu chưa?
+**Gợi ý cho bài đầu.** Bạn hãy so sánh hai mẫu ở ý đầu. Bạn có thể cộng ngay các tử hay cần quy đồng trước?
 
 :::exercise
 Thực hiện các phép tính:

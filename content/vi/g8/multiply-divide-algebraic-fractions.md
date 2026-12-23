@@ -11,9 +11,9 @@ minutes: 22
 - Thực hiện các biểu thức có nhiều phép tính và giải bài toán thực tế.
 :::
 
-Giả sử hai xe cùng đi quãng đường $120$ km. Xe A đi hết $x$ giờ, xe B đi hết $x+2$ giờ. Vận tốc của xe A là $\dfrac{120}{x}$ km/h, vận tốc của xe B là $\dfrac{120}{x+2}$ km/h.
+Hai xe cùng đi một quãng đường dài $120$ km. Xe A đi hết $x$ giờ, còn xe B mất $x+2$ giờ. Chia quãng đường cho thời gian, bạn được vận tốc trung bình của xe A là $\dfrac{120}{x}$ km/h và của xe B là $\dfrac{120}{x+2}$ km/h.
 
-Xe A nhanh gấp mấy lần xe B? Muốn biết, ta phải chia $\dfrac{120}{x}$ cho $\dfrac{120}{x+2}$, tức là chia một phân thức cho một phân thức. Khi $x=4$ thì xe A nhanh gấp bao nhiêu lần? Bài này dạy bạn nhân và chia phân thức.
+Xe A đi nhanh gấp mấy lần xe B? Muốn so sánh hai vận tốc, bạn hãy lấy $\dfrac{120}{x}$ chia cho $\dfrac{120}{x+2}$. Bạn sẽ thực hiện phép chia hai phân thức này thế nào? Thử tính tỉ số ấy khi $x=4$.
 
 ## Cùng khám phá
 
@@ -86,7 +86,7 @@ $$\frac{6x^2}{x+1}:\frac{3x}{x^2-1}=\frac{6x^2}{x+1}\cdot\frac{x^2-1}{3x}=\frac{
 Vậy kết quả là $2x(x-1)$.
 :::
 
-Khi các nhân tử chỉ khác nhau về dấu, ta đổi dấu để rút gọn.
+Nếu hai nhân tử chỉ khác nhau về dấu, bạn hãy đưa dấu trừ ra ngoài rồi mới rút gọn.
 
 :::example Chia có đổi dấu
 Thực hiện phép tính $\dfrac{x^2-4}{x-3}:\dfrac{2-x}{x^2-9}$.
@@ -162,11 +162,11 @@ Vậy xe A nhanh gấp $\dfrac{x+2}{x}$ lần xe B, bằng $1{,}5$ lần khi $x=
 - Trong biểu thức nhiều phép tính: làm phép trong ngoặc trước, rồi nhân, chia từ trái sang phải, cuối cùng cộng, trừ.
 - Luôn nhớ điều kiện để mọi mẫu và số chia khác $0$.
 
-Nhân và chia phân thức dễ hơn cộng trừ vì không cần quy đồng, chỉ cần phân tích thành nhân tử để rút gọn sớm. Khi chia, bạn nhớ ghi thêm điều kiện để phân thức chia khác không.
+Khi nhân các phân thức, bạn có thể phân tích tử và mẫu thành nhân tử rồi rút gọn ngay, không cần quy đồng. Khi chia, hãy kiểm tra các mẫu đều khác không và phân thức chia cũng khác không trước khi nhân với nghịch đảo của nó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Những thừa số nào ở tử và mẫu có thể rút gọn?
+**Gợi ý cho bài đầu.** Bạn thử viết tử và mẫu dưới dạng tích. Những nhân tử chung nào có thể rút gọn?
 
 :::exercise
 Thực hiện các phép tính:

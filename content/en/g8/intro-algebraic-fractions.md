@@ -11,9 +11,9 @@ minutes: 25
 - Simplify algebraic fractions and solve real-life problems that involve them.
 :::
 
-Suppose a print shop prints leaflets for a set-up fee of $200\,000$ dong for the printing plate, plus $5\,000$ dong for each leaflet. Printing $x$ leaflets costs $200\,000+5\,000x$ dong in total. The average cost per leaflet is then $\dfrac{200\,000+5\,000x}{x}$ dong.
+A print shop charges a fixed set-up fee of $200\,000$ dong plus $5\,000$ dong for each leaflet. If you order $x$ leaflets, the total cost is $200\,000+5\,000x$ dong. Divide this by the number of leaflets to get the average cost of $\dfrac{200\,000+5\,000x}{x}$ dong per leaflet.
 
-This expression looks like a fraction, but its numerator and denominator contain letters. How does the average cost per leaflet change when more leaflets are printed? Can we write the expression more simply? This lesson answers questions like these.
+Does this expression look like a fraction? Both the numerator and the denominator contain a variable. Try rewriting the expression to see how the average cost per leaflet changes as you order more copies.
 
 ## Let's explore
 
@@ -142,7 +142,7 @@ $$\frac{x^2-4x+4}{x^2-2x}=\frac{(x-2)^2}{x(x-2)}=\frac{x-2}{x}.$$
 So a) $\dfrac{2x}{3y}$; b) $\dfrac{x-2}{2}$; c) $\dfrac{x-2}{x}$.
 :::
 
-When the common factors differ only in sign, we change signs first.
+These factors look almost alike but have opposite signs. Try taking a minus sign outside one of them. What can you cancel now?
 
 :::example Simplifying with a change of sign
 Simplify $\dfrac{x-3}{9-x^2}$.
@@ -177,7 +177,7 @@ So the average cost per leaflet is $7\,000$ dong for $100$ leaflets and $5\,500$
 - **Forgetting when the fraction is defined.** **Incorrect** saying $\dfrac{x^2-4}{x+2}=x-2$ for every $x$. **Why?** The fraction on the left is not defined when $x=-2$. **Correction** $\dfrac{x^2-4}{x+2}=x-2$ for $x\neq-2$.
 :::
 
-Now it is your turn. Type your answer in the box, for example `(x - 3)/3`, or press **Maths keyboard** to write fractions as you would on paper, then press **Check**. The page checks the value, so $\dfrac{x-3}{3}$ and $\dfrac{x}{3}-1$ both count as correct; if the expression can still be simplified, the page will tell you.
+Type your answer, for example `(x - 3)/3`, or select **Maths keyboard** to enter a fraction as you would write it on paper. Then press **Check**. Both $\dfrac{x-3}{3}$ and $\dfrac{x}{3}-1$ are accepted because they have the same value. If you can simplify further, you will see a reminder.
 
 :::answer Simplify the fraction
 Simplify $\dfrac{x^2-9}{3x+9}$ (for $x\neq-3$).
@@ -234,11 +234,11 @@ So $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
 - Changing signs: $\dfrac{A}{B}=\dfrac{-A}{-B}$; remember $3-x=-(x-3)$.
 - To simplify: factorise the numerator and denominator, then divide by the common factor; never cancel terms.
 
-An algebraic fraction is like an ordinary fraction, except that the top and bottom are polynomials. The most important habit is to state the condition that keeps the denominator away from zero before any manipulation.
+An algebraic fraction has a polynomial numerator and a polynomial denominator. The denominator cannot be the zero polynomial. Before simplifying, note which values make the original denominator zero. Those values remain excluded after cancellation.
 
 ## Practice
 
-**A question to start with.** Are the numerator and denominator both polynomials?
+**A question to start with.** Are the numerator and denominator both polynomials? Check also whether the denominator is the zero polynomial.
 
 :::exercise
 Which of these expressions are algebraic fractions?

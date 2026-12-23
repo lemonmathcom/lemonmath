@@ -11,9 +11,9 @@ minutes: 25
 - Rút gọn phân thức và giải bài toán thực tế có phân thức.
 :::
 
-Giả sử một xưởng in nhận in tờ rơi với tiền chuẩn bị bản in là $200\,000$ đồng, cộng $5\,000$ đồng cho mỗi tờ. In $x$ tờ thì tổng chi phí là $200\,000+5\,000x$ (đồng). Chi phí trung bình cho mỗi tờ khi đó là $\dfrac{200\,000+5\,000x}{x}$ đồng.
+Một xưởng in tính phí chuẩn bị bản in là $200\,000$ đồng. Ngoài khoản cố định ấy, bạn trả thêm $5\,000$ đồng cho mỗi tờ rơi. Nếu in $x$ tờ, bạn phải trả tổng cộng $200\,000+5\,000x$ đồng. Chia tổng số tiền cho số tờ, bạn được chi phí trung bình mỗi tờ là $\dfrac{200\,000+5\,000x}{x}$ đồng.
 
-Biểu thức này giống phân số, nhưng tử và mẫu là các biểu thức chứa chữ. Khi in nhiều tờ hơn, chi phí trung bình mỗi tờ thay đổi thế nào? Ta có thể viết gọn biểu thức đó không? Bài này trả lời những câu hỏi như vậy.
+Bạn có thấy biểu thức này giống một phân số không? Cả tử và mẫu đều chứa biến. Hãy thử viết biểu thức gọn hơn để xem khi in nhiều tờ hơn, chi phí trung bình mỗi tờ thay đổi thế nào.
 
 ## Cùng khám phá
 
@@ -142,7 +142,7 @@ $$\frac{x^2-4x+4}{x^2-2x}=\frac{(x-2)^2}{x(x-2)}=\frac{x-2}{x}.$$
 Vậy a) $\dfrac{2x}{3y}$; b) $\dfrac{x-2}{2}$; c) $\dfrac{x-2}{x}$.
 :::
 
-Khi nhân tử chung chỉ khác nhau về dấu, ta đổi dấu trước.
+Hai nhân tử trông gần giống nhau nhưng trái dấu. Bạn thử đặt dấu trừ ra ngoài một nhân tử xem có thể rút gọn được gì.
 
 :::example Rút gọn có đổi dấu
 Rút gọn $\dfrac{x-3}{9-x^2}$.
@@ -177,7 +177,7 @@ Vậy chi phí trung bình mỗi tờ là $7\,000$ đồng khi in $100$ tờ và
 - **Quên điều kiện xác định.** **Dòng sai** nói $\dfrac{x^2-4}{x+2}=x-2$ với mọi $x$. **Vì sao?** Phân thức bên trái không xác định khi $x=-2$. **Sửa lại** $\dfrac{x^2-4}{x+2}=x-2$ với $x\neq-2$.
 :::
 
-Bây giờ đến lượt bạn. Gõ đáp án vào ô, ví dụ `(x - 3)/3`, hoặc bấm **Bàn phím toán** để gõ phân số như viết trên giấy, rồi bấm **Kiểm tra**. Trang chấm theo giá trị nên $\dfrac{x-3}{3}$ hay $\dfrac{x}{3}-1$ đều được tính là đúng; còn nếu biểu thức vẫn rút gọn tiếp được, trang sẽ nhắc bạn.
+Bạn hãy nhập đáp án, chẳng hạn `(x - 3)/3`, hoặc chọn **Bàn phím toán** để viết phân số như trên giấy. Sau đó, bấm **Kiểm tra**. Hai cách viết $\dfrac{x-3}{3}$ và $\dfrac{x}{3}-1$ có cùng giá trị nên đều được chấp nhận. Nếu còn rút gọn được, bạn sẽ nhận được lời nhắc.
 
 :::answer Rút gọn phân thức
 Rút gọn phân thức $\dfrac{x^2-9}{3x+9}$ (với $x\neq-3$).
@@ -234,11 +234,11 @@ Vậy $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
 - Đổi dấu: $\dfrac{A}{B}=\dfrac{-A}{-B}$; chú ý $3-x=-(x-3)$.
 - Rút gọn: phân tích tử và mẫu thành nhân tử rồi chia cho nhân tử chung, không gạch các số hạng.
 
-Phân thức đại số giống phân số, chỉ khác là tử và mẫu đều là đa thức. Điều quan trọng nhất là luôn nhớ điều kiện để mẫu khác không trước mọi phép biến đổi.
+Một phân thức đại số có tử và mẫu là các đa thức, trong đó mẫu không phải là đa thức không. Trước khi rút gọn, bạn hãy ghi lại điều kiện để mẫu ban đầu khác không. Điều kiện ấy vẫn cần được giữ sau khi rút gọn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tử và mẫu có đều là đa thức không?
+**Gợi ý cho bài đầu.** Bạn hãy xét riêng tử và mẫu. Cả hai có phải là đa thức không? Hãy kiểm tra thêm xem mẫu có đồng nhất bằng không hay không.
 
 :::exercise
 Biểu thức nào sau đây là phân thức đại số?
