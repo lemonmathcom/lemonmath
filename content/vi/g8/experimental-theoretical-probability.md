@@ -11,9 +11,9 @@ minutes: 25
 - Ước lượng xác suất hoặc số phần tử chưa biết từ kết quả thực nghiệm.
 :::
 
-Bạn Nam nghi ngờ con xúc xắc của mình không cân đối. Nam gieo nó $60$ lần và thấy mặt $6$ chấm xuất hiện $13$ lần. Nếu con xúc xắc cân đối, xác suất ra mặt $6$ chỉ là $\dfrac16$, tức là trong $60$ lần ta chỉ mong đợi khoảng $10$ lần.
+Nam nghi ngờ con xúc xắc của mình bị lệch. Sau $60$ lần gieo, Nam đếm được mặt $6$ chấm xuất hiện $13$ lần. Nếu xúc xắc cân đối, xác suất ra mặt $6$ chấm là $\dfrac16$. Vậy trong $60$ lần gieo, Nam có thể mong đợi mặt ấy xuất hiện khoảng $10$ lần.
 
-Vậy $13$ lần có phải là bằng chứng cho thấy xúc xắc bị lệch không? Hay chỉ là sự ngẫu nhiên thông thường? Để trả lời, ta cần hiểu kết quả thực tế của thí nghiệm liên quan thế nào đến xác suất tính bằng lí thuyết.
+Liệu chỉ từ $13$ lần xuất hiện ấy, Nam đã có thể kết luận xúc xắc bị lệch chưa? Để trả lời, bạn hãy so sánh kết quả quan sát được khi làm thí nghiệm với xác suất tính theo lí thuyết.
 
 ## Cùng khám phá
 
@@ -24,7 +24,7 @@ Giả sử một bạn tung một đồng xu cân đối nhiều lần và ghi l
 | Số lần ngửa | $7$ | $28$ | $47$ | $254$ | $497$ |
 | Tỉ lệ ngửa | $0{,}7$ | $0{,}56$ | $0{,}47$ | $0{,}508$ | $0{,}497$ |
 
-Khi số lần tung ít, tỉ lệ dao động khá nhiều ($0{,}7$ sau $10$ lần). Khi số lần tung tăng lên, tỉ lệ dần ổn định quanh $0{,}5$, đúng là xác suất lí thuyết $\dfrac12$ của mặt ngửa. Đây là mối liên hệ ta sẽ gọi tên chính xác.
+Bạn hãy nhìn vào bảng. Tỉ lệ xuất hiện mặt ngửa là $0{,}7$ sau $10$ lần tung. Khi số lần tung tăng lên, tỉ lệ này có xu hướng ổn định quanh $0{,}5$. Bạn có nhận ra đó chính là xác suất lí thuyết $\dfrac12$ của mặt ngửa không?
 
 ![Tỉ lệ mặt ngửa qua 10, 50, 100, 500 và 1 000 lần tung lần lượt là 70%, 56%, 47%, 50,8% và 49,7%. Nét đứt đánh dấu 50%.](/assets/img/lesson-figures/coin-trial-frequency.svg)
 
@@ -141,11 +141,11 @@ Vậy không có lí do thuyết phục để cho rằng xúc xắc của Nam kh
 - Dự đoán: số lần $E$ xảy ra khoảng $n\cdot p$ trong $n$ lần thử.
 - Ước lượng: dùng xác suất thực nghiệm (với nhiều lần thử) để ước lượng xác suất hoặc một số lượng chưa biết.
 
-Xác suất thực nghiệm đến gần xác suất lí thuyết khi số lần thử càng lớn. Vì vậy, trước khi dùng một con số từ thực nghiệm để dự đoán, bạn hãy để ý xem nó dựa trên bao nhiêu lần thử.
+Khi số lần thử tăng lên, xác suất thực nghiệm có xu hướng ổn định quanh xác suất lí thuyết. Tỉ lệ quan sát được vẫn có thể dao động sau mỗi lượt. Vì vậy, khi dùng kết quả thí nghiệm để dự đoán, bạn hãy xem kết quả ấy dựa trên bao nhiêu lần thử.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mẫu số của tần suất thực nghiệm đếm những lượt nào?
+**Gợi ý cho bài đầu.** Khi tính xác suất thực nghiệm của mặt ngửa và mặt sấp, bạn dùng tổng số lượt tung nào ở mẫu số?
 
 :::exercise
 Tung một đồng xu $50$ lần, được $27$ lần ngửa. Tính xác suất thực nghiệm của mặt ngửa, của mặt sấp và so sánh với $50\%$.

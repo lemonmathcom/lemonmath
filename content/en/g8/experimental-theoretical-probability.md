@@ -11,9 +11,9 @@ minutes: 25
 - Estimate a probability, or an unknown quantity, from experimental results.
 :::
 
-Nam suspects that his die is not fair. He rolls it $60$ times and sees the face with $6$ dots $13$ times. If the die is fair, the probability of a $6$ is only $\dfrac16$, so in $60$ rolls we would expect about $10$ sixes.
+Nam suspects his die is biased. He rolls it $60$ times and sees the face with $6$ dots on $13$ rolls. With a fair die, the probability of rolling a $6$ is $\dfrac16$. So in $60$ rolls, Nam would expect about $10$ sixes.
 
-So is $13$ evidence that the die is biased? Or is it just ordinary chance? To answer, we need to understand how the actual results of an experiment relate to the probability calculated by theory.
+Are those $13$ sixes enough to conclude that the die is biased? To explore this question, compare the results you observe in an experiment with the probability you calculate from theory.
 
 ## Let's explore
 
@@ -24,7 +24,7 @@ Suppose a student tosses a fair coin many times and records the number of heads.
 | Number of heads | $7$ | $28$ | $47$ | $254$ | $497$ |
 | Proportion of heads | $0.7$ | $0.56$ | $0.47$ | $0.508$ | $0.497$ |
 
-With few tosses the proportion varies quite a lot ($0.7$ after $10$ tosses). As the number of tosses grows, the proportion settles down around $0.5$, which is exactly the theoretical probability $\dfrac12$ of heads. This is the relationship we now name precisely.
+Look at the table. The proportion of heads is $0.7$ after $10$ tosses. As the number of tosses increases, the proportion tends to settle around $0.5$. Do you recognise this as the theoretical probability $\dfrac12$ of getting heads?
 
 ![The proportion of heads at 10, 50, 100, 500 and 1,000 tosses is 70%, 56%, 47%, 50.8% and 49.7%. A dashed line marks 50%.](/assets/img/lesson-figures/coin-trial-frequency.svg)
 
@@ -141,11 +141,11 @@ So there is no convincing reason to say that Nam's die is unfair.
 - Prediction: $E$ occurs about $n\cdot p$ times in $n$ trials.
 - Estimation: use experimental probability (from many trials) to estimate a probability or an unknown quantity.
 
-Experimental probability gets closer to theoretical probability as the number of trials grows. So before using an experimental figure to make a prediction, check how many trials it is based on.
+As you run more trials, the experimental probability tends to settle around the theoretical probability. It can still fluctuate from one trial to the next. Before using an experimental result to make a prediction, check how many trials it is based on.
 
 ## Practice
 
-**A question to start with.** Which tosses count towards the denominator of the relative frequency?
+**A question to start with.** When you work out the experimental probabilities of heads and tails, which tosses should you count in the denominator of each fraction?
 
 :::exercise
 A coin is tossed $50$ times and lands heads $27$ times. Find the experimental probability of heads and of tails, and compare them with $50\%$.

@@ -11,11 +11,11 @@ minutes: 25
 - Understand that a probability lies between $0$ and $1$, and know the probability of a certain event and of an impossible event.
 :::
 
-Suppose your class holds a prize draw: a closed box holds $20$ identical slips, of which $4$ say "Prize". You close your eyes and take out one slip. You might win and you might not, and nobody can predict the result.
+Imagine a prize draw in your class. A closed box contains $20$ slips of the same size, and $4$ of them say “Prize”. You close your eyes and pick one slip at random. Until you open it, you cannot tell whether you have won.
 
 ![Twenty slips are arranged in four rows of five. Four are marked with stars.](/assets/img/lesson-figures/raffle-outcomes.svg)
 
-Even so, we feel that the chance of winning is "not very large". How large is it? In mathematics, the chance that an event happens is measured by a number called its probability. This lesson teaches you to calculate that number.
+You might think your chance of winning is fairly small. How could you express that chance as a number? Try comparing the number of winning slips with the total number of slips in the box. This is a first step towards finding the probability of an event.
 
 ## Let's explore
 
@@ -114,7 +114,7 @@ Check with the complementary event: a blue marble has probability $\dfrac{5}{10}
 So $P(E)=\dfrac{3}{10}$ and $P(F)=\dfrac12$.
 :::
 
-When an experiment has several stages, we must list the outcomes carefully so that none is missed or counted twice.
+If an experiment has several stages, list the possibilities at each stage in turn. Check that you have included every outcome and counted each one only once.
 
 :::example Tossing two coins
 A fair coin is tossed twice. Find the probability of the event $A$: "the two faces are the same" and the event $B$: "at least one head".
@@ -177,11 +177,11 @@ So the probability of winning a prize is $\dfrac15$, that is $20\%$.
 - $0\leq P(E)\leq1$; a certain event has probability $1$ and an impossible event has probability $0$.
 - Probability of the complementary event: $P(\overline E)=1-P(E)$.
 
-When outcomes are equally likely, probability is simply favourable outcomes divided by all possible outcomes. Listing every outcome carefully is what makes the answer accurate.
+First check whether all outcomes are equally likely. If they are, list the possible outcomes and mark those that are favourable to the event. Divide the number of favourable outcomes by the total number of possible outcomes.
 
 ## Practice
 
-**A question to start with.** Which of the six faces satisfy the event?
+**A question to start with.** List the numbers of dots on all six faces of the die. Which of these results make the event happen?
 
 :::exercise
 A fair die is rolled. State the possible outcomes and the favourable outcomes for the event "the face shows a number of dots divisible by $3$", and find the probability of the event.

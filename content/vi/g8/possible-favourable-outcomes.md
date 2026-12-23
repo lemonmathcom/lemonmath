@@ -11,11 +11,11 @@ minutes: 25
 - Hiểu xác suất nằm giữa $0$ và $1$ và biết xác suất của biến cố chắc chắn, biến cố không thể.
 :::
 
-Giả sử lớp bạn tổ chức bốc thăm nhận quà: trong một hộp kín có $20$ phiếu giống hệt nhau, trong đó $4$ phiếu ghi "Trúng quà". Bạn nhắm mắt bốc một phiếu. Bạn có thể trúng mà cũng có thể trượt, và không ai đoán trước được kết quả.
+Lớp bạn tổ chức bốc thăm nhận quà. Trong hộp kín có $20$ phiếu cùng kích thước, trong đó $4$ phiếu ghi “Trúng quà”. Bạn nhắm mắt bốc ngẫu nhiên một phiếu. Trước khi mở phiếu, bạn chưa thể biết mình có trúng quà hay không.
 
 ![Hai mươi phiếu xếp thành 4 hàng, mỗi hàng 5 phiếu. Có 4 phiếu được đánh dấu sao.](/assets/img/lesson-figures/raffle-outcomes.svg)
 
-Dù vậy, ta vẫn cảm nhận được rằng khả năng trúng "không nhiều lắm". Khả năng đó là bao nhiêu? Trong toán học, người ta đo khả năng xảy ra của một sự kiện bằng một số gọi là xác suất. Bài này dạy bạn tính con số đó.
+Bạn có thể đoán cơ hội trúng quà khá thấp. Nhưng làm thế nào để diễn tả cơ hội ấy bằng một con số? Hãy thử so sánh số phiếu trúng quà với tổng số phiếu trong hộp. Đó là cách ta bắt đầu tìm hiểu xác suất của một biến cố.
 
 ## Cùng khám phá
 
@@ -114,7 +114,7 @@ Kiểm tra bằng biến cố đối: bi xanh có xác suất $\dfrac{5}{10}$ v�
 Vậy $P(E)=\dfrac{3}{10}$ và $P(F)=\dfrac12$.
 :::
 
-Khi có nhiều lần thử, ta phải liệt kê cẩn thận để không bỏ sót hay đếm trùng kết quả.
+Nếu thí nghiệm có nhiều bước, bạn hãy liệt kê lần lượt các khả năng ở mỗi bước. Kiểm tra lại xem bạn có bỏ sót kết quả nào hoặc đếm một kết quả hai lần không.
 
 :::example Tung hai đồng xu
 Tung một đồng xu cân đối hai lần. Tính xác suất của biến cố $A$: "hai mặt giống nhau" và biến cố $B$: "có ít nhất một mặt ngửa".
@@ -177,11 +177,11 @@ Vậy xác suất bạn trúng quà là $\dfrac15$, tức $20\%$.
 - $0\leq P(E)\leq1$; biến cố chắc chắn có xác suất $1$, biến cố không thể có xác suất $0$.
 - Xác suất biến cố đối: $P(\overline E)=1-P(E)$.
 
-Khi các kết quả đồng khả năng, xác suất chỉ là tỉ số giữa số kết quả thuận lợi và số kết quả có thể. Liệt kê đủ mọi kết quả là bước quyết định độ chính xác của đáp số.
+Trước hết, hãy kiểm tra xem các kết quả có cùng khả năng xảy ra không. Nếu có, hãy liệt kê tất cả kết quả có thể, đánh dấu những kết quả thuận lợi cho biến cố rồi chia số kết quả thuận lợi cho tổng số kết quả có thể.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong sáu mặt, những mặt nào thỏa điều kiện của biến cố?
+**Gợi ý cho bài đầu.** Bạn hãy liệt kê số chấm trên cả sáu mặt xúc xắc. Những mặt nào thỏa mãn điều kiện của biến cố?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Nêu các kết quả có thể, các kết quả thuận lợi cho biến cố "mặt xuất hiện có số chấm chia hết cho $3$" và tính xác suất của biến cố đó.
