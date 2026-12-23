@@ -11,9 +11,9 @@ minutes: 35
 - Dùng trung tuyến ứng với cạnh huyền của tam giác vuông, tính độ dài và giải bài toán thực tế.
 :::
 
-Giả sử một thợ mộc đóng khung cửa sổ rộng $90$ cm và cao $120$ cm. Anh ta đã cắt hai thanh ngang dài $90$ cm và hai thanh dọc dài $120$ cm, nhưng không có ê-ke trong tay. Khung ghép xong có thể bị lệch thành hình bình hành.
+Hãy hình dung một người thợ mộc đang đóng khung cửa sổ rộng $90$ cm và cao $120$ cm. Anh đã cắt hai thanh ngang dài $90$ cm và hai thanh dọc dài $120$ cm. Khi ghép các thanh lại, anh thấy khung hơi nghiêng. Trong tay anh chỉ có thước dây, không có ê-ke.
 
-Làm sao để kiểm tra khung có bốn góc vuông chỉ bằng thước dây? Câu trả lời nằm ở hai đường chéo của một **hình chữ nhật**, và bài này cho ta những tính chất cần thiết.
+Nếu là người thợ mộc, bạn sẽ đo những đoạn nào để kiểm tra xem cả bốn góc đã vuông chưa? Hãy thử nối từng cặp góc đối diện của khung và nghĩ đến hai đường chéo của **hình chữ nhật**.
 
 ## Hình chữ nhật
 
@@ -101,7 +101,7 @@ Dấu hiệu 1 đúng vì tổng bốn góc của tứ giác là $360^\circ$, n�
 
 ## Ví dụ
 
-Ta bắt đầu với dấu hiệu ba góc vuông.
+Nếu đã biết ba góc của một tứ giác là góc vuông, bạn có cần đo góc còn lại không? Vì sao?
 
 :::example Tứ giác có ba góc vuông
 Tứ giác $ABCD$ có $\widehat{A}=\widehat{B}=\widehat{C}=90^\circ$. Chứng minh rằng $ABCD$ là hình chữ nhật.
@@ -212,11 +212,11 @@ Vậy hai đường chéo cần cùng bằng $150$ cm, và khung đo được $1
 - Trong tam giác vuông, trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền.
 - Đường chéo hình chữ nhật tính bằng định lí Pythagore: $d^2=a^2+b^2$.
 
-Hình chữ nhật là hình bình hành có thêm bốn góc vuông, nên hai đường chéo của nó bằng nhau. Dấu hiệu đường chéo bằng nhau là cách gọn để chứng minh một hình bình hành là hình chữ nhật.
+Khung cửa ở đầu bài có hai cặp cạnh đối bằng nhau nên là hình bình hành. Người thợ chỉ cần đo hai đường chéo. Nếu chúng dài bằng nhau, anh có thể kết luận khung là hình chữ nhật.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đường chéo chia hình chữ nhật thành hai tam giác gì?
+**Gợi ý cho bài đầu.** Bạn hãy vẽ một đường chéo của hình chữ nhật. Trong mỗi tam giác vừa tạo thành, góc vuông nằm ở đâu? Đường chéo là cạnh nào của tam giác?
 
 :::exercise
 Hình chữ nhật $ABCD$ có $AB=15$ cm và $BC=8$ cm. Tính $AC$, $OA$ (với $O$ là giao điểm hai đường chéo) và chu vi.

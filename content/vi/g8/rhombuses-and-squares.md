@@ -11,9 +11,9 @@ minutes: 35
 - Dùng tính chất và dấu hiệu để tính độ dài, số đo góc, chứng minh và giải bài toán thực tế.
 :::
 
-Giả sử một mảnh vườn có dạng một hình có bốn cạnh bằng nhau. Hai lối đi thẳng nối các góc đối diện của vườn, cắt nhau ở giữa vườn, dài $24$ m và $18$ m. Chủ vườn muốn rào xung quanh vườn.
+Hãy hình dung một mảnh vườn có bốn cạnh bằng nhau. Hai lối đi thẳng nối các góc đối diện, cắt nhau ở giữa vườn và dài lần lượt $24$ m và $18$ m. Chủ vườn muốn dựng hàng rào quanh vườn.
 
-Hàng rào dài bao nhiêu mét? Hai lối đi cắt nhau theo góc nào? Mảnh vườn này là một **hình thoi**, và bài này cho ta những tính chất để trả lời. Ta cũng tìm hiểu **hình vuông**, hình vừa là hình thoi vừa là hình chữ nhật.
+Hai lối đi cắt nhau theo góc nào? Từ độ dài hai lối đi, bạn có thể tính được cần bao nhiêu mét hàng rào không? Để trả lời, ta sẽ tìm hiểu các đường chéo của **hình thoi**. Bạn cũng sẽ thấy vì sao **hình vuông** vừa là hình thoi vừa là hình chữ nhật.
 
 ## Hình thoi
 
@@ -112,7 +112,7 @@ Tứ giác là hình vuông nếu nó có một trong các dấu hiệu sau:
 
 ## Ví dụ
 
-Ta bắt đầu với các cạnh và góc của hình thoi.
+Bạn thử đánh dấu các cạnh bằng nhau và các góc bằng nhau trên hình thoi. Những dấu nào giúp bạn giải bài toán sau?
 
 :::example Cạnh, góc và chu vi của hình thoi
 Hình thoi $ABCD$ có cạnh $7$ cm và $\widehat{A}=70^\circ$. Tính chu vi và các góc còn lại.
@@ -223,11 +223,11 @@ Vậy hàng rào dài $60$ m và cần $20$ cọc.
 - Hình vuông là tứ giác có bốn góc vuông và bốn cạnh bằng nhau; nó vừa là hình chữ nhật vừa là hình thoi.
 - Trong hình vuông, hai đường chéo bằng nhau, vuông góc, cắt nhau tại trung điểm và tạo với các cạnh góc $45^\circ$.
 
-Hình thoi có bốn cạnh bằng nhau và hai đường chéo vuông góc, còn hình vuông vừa là hình chữ nhật vừa là hình thoi. Nhìn ra mối quan hệ giữa các hình này, bạn sẽ chọn được dấu hiệu nhận biết gọn nhất.
+Hình thoi có bốn cạnh bằng nhau và hai đường chéo vuông góc. Nếu một hình thoi có thêm một góc vuông, nó cũng là hình chữ nhật. Khi đó, ta gọi nó là hình vuông.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Biết chu vi hình thoi, bạn chia cho mấy để tìm độ dài một cạnh?
+**Gợi ý cho bài đầu.** Bạn thử viết chu vi hình thoi thành tổng độ dài các cạnh bằng nhau. Muốn tìm độ dài một cạnh, bạn chia tổng đó cho mấy?
 
 :::exercise
 Hình thoi $ABCD$ có chu vi $36$ cm và $\widehat{A}=110^\circ$. Tính cạnh $AB$ và các góc còn lại.

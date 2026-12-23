@@ -11,9 +11,9 @@ minutes: 35
 - Use the properties and tests to find lengths and angles, to prove statements and to solve real problems.
 :::
 
-Suppose a garden has a shape with four equal sides. Two straight paths join opposite corners of the garden and cross in the middle; they are $24$ m and $18$ m long. The owner wants to fence all the way round the garden.
+Imagine a garden with four equal sides. Two straight paths join opposite corners and cross in the middle of the garden. One path is $24$ m long and the other is $18$ m long. The owner wants to put a fence around the garden.
 
-What fence length is needed and at what angle do the paths cross? This garden is a **rhombus** and this lesson provides the properties to solve both questions alongside the **square**, which is both a rhombus and rectangle.
+At what angle do the paths cross? Can you use their lengths to work out how much fencing the owner needs? To find out, explore the diagonals of a **rhombus**. You will also see why a **square** is both a rhombus and a rectangle.
 
 ## Rhombuses
 
@@ -112,7 +112,7 @@ A quadrilateral is a square if it satisfies one of the following:
 
 ## Examples
 
-We start with the sides and angles of a rhombus.
+Mark the equal sides and equal angles on a sketch of a rhombus. Which marks help you solve the next problem?
 
 :::example Sides, angles and perimeter of a rhombus
 Rhombus $ABCD$ has side $7$ cm and $\angle A=70^\circ$. Find the perimeter and the other angles.
@@ -223,11 +223,11 @@ So the fence is $60$ m long and $20$ posts are needed.
 - A square is a quadrilateral with four right angles and four equal sides; it is both a rectangle and a rhombus.
 - In a square the diagonals are equal, perpendicular and bisect each other, and they make angles of $45^\circ$ with the sides.
 
-A rhombus has four equal sides and perpendicular diagonals, while a square is both a rectangle and a rhombus. Seeing how these shapes relate helps you pick the quickest test to recognise each one.
+A rhombus has four equal sides and perpendicular diagonals. If a rhombus has a right angle, it is also a rectangle. We call this shape a square.
 
 ## Practice
 
-**A question to start with.** What do you divide the perimeter of a rhombus by to find one side?
+**A question to start with.** Write the perimeter of the rhombus as a sum of equal side lengths. What should you divide that sum by to find one side?
 
 :::exercise
 Rhombus $ABCD$ has perimeter $36$ cm and $\angle A=110^\circ$. Find the side $AB$ and the other angles.

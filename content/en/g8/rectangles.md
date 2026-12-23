@@ -11,9 +11,9 @@ minutes: 35
 - Use the median to the hypotenuse of a right triangle, find lengths and solve real problems.
 :::
 
-Suppose a carpenter builds a window frame $90$ cm wide and $120$ cm high. He has cut two horizontal bars $90$ cm long and two vertical bars $120$ cm long, but has no set square at hand. Once joined, the frame may lean over into a parallelogram.
+Imagine a carpenter building a window frame $90$ cm wide and $120$ cm high. He has cut two horizontal pieces $90$ cm long and two vertical pieces $120$ cm long. When he joins them, the frame looks slightly tilted. He has a tape measure but no set square.
 
-How can he check that the frame has four right angles using only a tape measure? The answer lies in the two diagonals of a **rectangle**, and this lesson gives us the facts we need.
+Which lengths would you measure to check that all four corners are right angles? Try joining each pair of opposite corners and think about the diagonals of a **rectangle**.
 
 ## Rectangles
 
@@ -101,7 +101,7 @@ Test 1 holds because the angles of a quadrilateral add up to $360^\circ$, so the
 
 ## Examples
 
-We begin with the test of three right angles.
+If three angles of a quadrilateral are right angles, do you need to measure the fourth? Why?
 
 :::example A quadrilateral with three right angles
 The quadrilateral $ABCD$ has $\angle A=\angle B=\angle C=90^\circ$. Prove that $ABCD$ is a rectangle.
@@ -212,11 +212,11 @@ So both diagonals must be $150$ cm, and a frame measuring $152$ cm and $146$ cm 
 - In a right triangle, the median to the hypotenuse equals half of the hypotenuse.
 - The diagonal of a rectangle is found with Pythagoras' theorem: $d^2=a^2+b^2$.
 
-A rectangle is a parallelogram with four right angles, so its diagonals are equal. Equal diagonals are a neat way to prove that a parallelogram is a rectangle.
+Both pairs of opposite sides of the window frame are equal in length, so the frame is a parallelogram. The carpenter only needs to measure the diagonals. If they are equal in length, the frame is a rectangle.
 
 ## Practice
 
-**A question to start with.** What kind of triangles does a diagonal form in a rectangle?
+**A question to start with.** Draw a diagonal of the rectangle. Where is the right angle in each of the two triangles? Which side of each triangle is the diagonal?
 
 :::exercise
 The rectangle $ABCD$ has $AB=15$ cm and $BC=8$ cm. Find $AC$, $OA$ (where $O$ is the intersection of the diagonals) and the perimeter.
