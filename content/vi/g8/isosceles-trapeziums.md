@@ -11,9 +11,9 @@ minutes: 35
 - Tính góc, độ dài cạnh và chiều cao của hình thang cân; áp dụng vào bài toán thực tế.
 :::
 
-Giả sử mặt cắt ngang của một con mương dẫn nước là một hình có hai cạnh trên và dưới song song: miệng mương rộng $8$ m, đáy mương rộng $4$ m, và mương sâu $3$ m. Hai bờ mương nghiêng như nhau về hai phía.
+Hãy nhìn mặt cắt ngang của một con mương dẫn nước. Miệng mương rộng $8$ m, đáy rộng $4$ m và mương sâu $3$ m. Miệng và đáy mương song song với nhau, còn hai bờ nghiêng đều về hai phía.
 
-Mỗi bờ mương dài bao nhiêu mét? Hai bờ có dài bằng nhau không? Mặt cắt này là một **hình thang cân**, và bài này cho ta những tính chất để trả lời.
+Trên mặt cắt, hai đoạn thẳng biểu diễn hai bờ mương có dài bằng nhau không? Mỗi đoạn dài bao nhiêu mét? Hãy xem các tính chất của **hình thang cân** giúp bạn trả lời hai câu hỏi ấy thế nào.
 
 ## Hình thang và hình thang cân
 
@@ -206,11 +206,11 @@ Vậy mỗi bờ dài khoảng $3{,}61$ m (hai bờ bằng nhau) và cần lát 
 - Hình thang có hai đường chéo bằng nhau là hình thang cân.
 - Muốn tính chiều cao, kẻ hai đường cao rồi dùng định lí Pythagore.
 
-Hình thang cân có hai góc kề một đáy bằng nhau và hai đường chéo bằng nhau, hai dấu hiệu rất hay dùng. Khi chứng minh, bạn chỉ cần chọn dấu hiệu nào dễ thấy nhất trên hình vẽ.
+Để nhận biết một hình thang cân, bạn có thể chứng minh hai góc kề cùng một đáy bằng nhau hoặc hai đường chéo bằng nhau. Hãy xem giả thiết cho bạn thông tin về góc hay về độ dài để chọn cách chứng minh.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai góc nào nằm cùng phía của một cạnh bên giữa hai đáy song song?
+**Gợi ý cho bài đầu.** Hãy chọn một cạnh bên làm đường cắt hai đáy song song. Hai góc trong cùng phía nằm ở hai đầu cạnh ấy là những góc nào?
 
 :::exercise
 Hình thang $ABCD$ ($AB\parallel CD$) có $\widehat{A}=120^\circ$ và $\widehat{B}=100^\circ$. Tính $\widehat{D}$ và $\widehat{C}$.
