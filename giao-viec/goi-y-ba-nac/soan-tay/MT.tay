@@ -1,0 +1,1351 @@
+#001,008,013,043,048,063,081
+1 Mệnh đề phải là một câu khẳng định. Câu hỏi, câu cảm thán, câu ra lệnh có khẳng định điều gì không?
+2 Mệnh đề là câu khẳng định đúng hoặc sai, không vừa đúng vừa sai. Câu khẳng định sai vẫn là mệnh đề.
+#001
+3 Với từng câu, tự hỏi: có kết luận ngay được đúng hay sai không? Câu có chứa $x$ thì phụ thuộc vào $x$.
+A Với $x=4$ thì đúng, với $x=1$ thì sai. Câu này là mệnh đề chứa biến, chưa phải mệnh đề.
+B Đây là câu cảm thán nên không có tính đúng sai.
+D Đây là câu hỏi nên không có tính đúng sai.
+#008
+3 Với từng câu, tự hỏi: có kết luận ngay được đúng hay sai không? Câu có chứa $x$ thì phụ thuộc vào $x$.
+A Đây là câu cảm thán nên không có tính đúng sai.
+C Với $x=5$ thì đúng, với $x=1$ thì sai. Câu này là mệnh đề chứa biến, chưa phải mệnh đề.
+D Đây là câu hỏi nên không có tính đúng sai.
+#013
+3 Loại câu ra lệnh, câu hỏi và câu cấm đoán. Câu còn lại khẳng định một điều kiểm tra được bằng số liệu.
+A Đây là câu ra lệnh nên không có tính đúng sai.
+C Đây là câu hỏi nên không có tính đúng sai.
+D Đây là câu cấm đoán, thuộc loại câu ra lệnh. Câu này không có tính đúng sai.
+#043
+3 Loại các câu hỏi và câu yêu cầu. Câu còn lại dù sai thì có phải là mệnh đề không?
+B Đây là câu hỏi nên không có tính đúng sai.
+C Đây là câu hỏi nên không có tính đúng sai.
+D Đây là câu yêu cầu nên không có tính đúng sai.
+#048
+3 Loại các câu cảm thán và câu hỏi. Tìm câu khẳng định một điều có thể kiểm tra được.
+A Đây là câu cảm thán nên không có tính đúng sai.
+B Đây là câu hỏi nên không có tính đúng sai.
+C Đây là câu cảm thán, nêu cảm nhận của người nói. Câu này không có tính đúng sai.
+#063
+3 Đề cần mệnh đề toán học: vừa là câu khẳng định đúng hoặc sai, vừa nói về một nội dung toán học.
+B Câu này không nói về nội dung toán học.
+C Đây là câu hỏi nên không có tính đúng sai.
+D Đây là câu cảm thán nên không có tính đúng sai.
+#081
+3 Loại câu ra lệnh và các câu hỏi. Tìm câu khẳng định một điều kiểm tra được trên bản đồ.
+A Đây là câu ra lệnh nên không có tính đúng sai.
+C Đây là câu hỏi nên không có tính đúng sai.
+D Đây là câu hỏi nên không có tính đúng sai.
+#011,012,031,057,086
+1 Đề hỏi câu không phải mệnh đề. Bạn tìm câu không khẳng định điều gì.
+2 Câu khẳng định sai vẫn là mệnh đề. Câu hỏi và câu cảm thán thì không phải mệnh đề.
+#011
+3 Nhìn cách kết thúc của từng câu. Câu nào đang hỏi chứ không khẳng định?
+B Câu này khẳng định một điều sai. Vì có tính đúng sai nên vẫn là mệnh đề.
+C Câu này khẳng định một điều sai vì $\sqrt2$ là số vô tỉ. Có tính đúng sai nên vẫn là mệnh đề.
+D Câu này khẳng định một điều đúng nên là mệnh đề.
+#012
+3 Ba câu nêu một khẳng định có thể kiểm tra đúng sai. Câu nào chỉ nói lên cảm giác của người nói?
+B Câu này khẳng định một tính chất đúng của hình thoi nên là mệnh đề.
+C Câu này khẳng định một điều sai vì $8$ không là bình phương của số tự nhiên nào. Vẫn là mệnh đề.
+D Câu này khẳng định một điều sai vì Băng Cốc là thủ đô của Thái Lan. Vẫn là mệnh đề.
+#031
+3 Ba câu nêu khẳng định có thể kiểm tra đúng sai. Câu nào chỉ là lời khen?
+A Câu này khẳng định một điều đúng về tam giác đều nên là mệnh đề.
+B Câu này khẳng định một điều sai vì $3$ lớn hơn $1$. Vẫn là mệnh đề.
+C Câu này khẳng định một điều sai vì $4-5=-1$. Vẫn là mệnh đề.
+#057
+3 Nhìn cách kết thúc của từng câu. Câu nào đang hỏi chứ không khẳng định?
+A Câu này khẳng định một điều đúng vì $16=4^2$. Đây là mệnh đề.
+B Câu này khẳng định một điều đúng vì $24$ chia hết cho $2$. Đây là mệnh đề.
+D Câu này khẳng định một điều đúng nên là mệnh đề.
+#086
+3 Ba câu nêu khẳng định có thể kiểm tra đúng sai. Câu nào chỉ là lời cảm thán?
+B Câu này khẳng định một điều đúng về tam giác đều nên là mệnh đề.
+C Câu này khẳng định một điều đúng vì số âm nhỏ hơn số dương. Đây là mệnh đề.
+D Câu này khẳng định một phép tính đúng nên là mệnh đề.
+#002
+1 Phủ định một mệnh đề có kí hiệu $\exists$ thì kí hiệu này đổi thành kí hiệu nào?
+2 Phủ định của “$\exists x$, $P(x)$” là “$\forall x$, không $P(x)$”. Phủ định của dấu $<$ phải gồm cả trường hợp bằng nhau.
+3 Đổi kí hiệu $\exists$, rồi viết điều ngược lại của $x^2<2x$. Nhớ xét $x^2=2x$ thuộc về bên nào.
+A Phủ định của $<$ phải gồm cả dấu bằng. Với $x=2$ thì $x^2=2x$, chưa được tính đến.
+C Kí hiệu $\exists$ chưa đổi thành $\forall$.
+D Kí hiệu $\exists$ chưa đổi thành $\forall$, và dấu bằng bị thiếu.
+#003
+1 Mệnh đề “Nếu $P$ thì $Q$” chỉ sai trong đúng một trường hợp. Đó là trường hợp nào?
+2 $P\Rightarrow Q$ sai khi $P$ đúng mà $Q$ sai. Nếu $P$ sai thì mệnh đề kéo theo luôn đúng.
+3 Với mỗi phương án, xét riêng vế “Nếu” rồi đến vế “thì”. Tìm phương án có vế đầu đúng, vế sau sai.
+A Cả hai vế đều đúng nên mệnh đề kéo theo đúng.
+B Vế “Nếu $2>3$” sai. Khi giả thiết sai thì mệnh đề kéo theo đúng.
+C Cả hai vế đều đúng nên mệnh đề kéo theo đúng.
+#004
+1 Xét hai chiều. Từ $x=2$ có suy ra $x^2=4$ không? Ngược lại, từ $x^2=4$ có suy ra $x=2$ không?
+2 Nếu $P\Rightarrow Q$ đúng thì $P$ là điều kiện đủ để có $Q$. Nếu $Q\Rightarrow P$ đúng thì $P$ là điều kiện cần.
+3 Kiểm tra chiều ngược lại với $x=-2$. Từ đó biết $x=2$ có là điều kiện cần hay không.
+A Từ $x=2$ suy ra $x^2=4$ nên $x=2$ là điều kiện đủ. Còn $x=-2$ cũng cho $x^2=4$ nên $x=2$ không bắt buộc.
+C Chiều ngược lại không đúng, vì $x=-2$ cũng thỏa mãn $x^2=4$.
+D Từ $x=2$ suy ra được $x^2=4$. Vậy ít nhất $x=2$ là điều kiện đủ.
+#005
+1 Tính lại từng bước. Riêng bước cuối, phủ định của “nhỏ hơn” là gì?
+2 Phủ định của $a<b$ là “$a$ không nhỏ hơn $b$”, gồm cả trường hợp bằng nhau.
+3 So sánh cách viết phủ định trong lời giải với quy tắc trên. Dấu của nó có thiếu gì không?
+A $2-3=-1$ là phép tính đúng.
+B $-1$ là số âm nên $-1<0$. Bước này đúng.
+C Hai số $2$ và $3$ khác nhau. Bước này đúng.
+#006,051
+1 Mệnh đề ban đầu có kí hiệu $\exists$. Khi phủ định, kí hiệu này đổi thành gì?
+2 Phủ định của “$\exists x$, $P(x)$” là “$\forall x$, không $P(x)$”. Phủ định của dấu $=$ là dấu $\ne$.
+#006
+3 Đổi $\exists$ thành $\forall$, rồi đổi dấu bằng trong $3x-x^2=0$.
+A Kí hiệu $\exists$ chưa đổi. Phủ định của dấu $=$ cũng không phải là $\ge$.
+B Kí hiệu $\exists$ chưa đổi. Phủ định của dấu $=$ cũng không phải là $<$.
+C Kí hiệu đã đổi thành $\forall$ nhưng dấu $=$ vẫn giữ nguyên.
+#051
+3 Đổi $\exists$ thành $\forall$, rồi đổi dấu bằng trong $x^2+x+13=0$.
+B Kí hiệu $\exists$ chưa đổi. Phủ định của dấu $=$ là $\ne$, gồm cả lớn hơn và nhỏ hơn.
+C Kí hiệu đã đổi thành $\forall$ nhưng dấu $=$ vẫn giữ nguyên.
+D Dấu đã đổi thành $\ne$ nhưng kí hiệu $\exists$ thì chưa đổi.
+#007
+1 Mệnh đề nói “tồn tại $x$ sao cho …”. Muốn phủ định thì phải nói về mọi $x$ hay một số $x$?
+2 Đổi $\exists$ thành $\forall$. Điều ngược lại của “là số nguyên tố” là “không là số nguyên tố”.
+3 Chú ý: “không là số nguyên tố” khác với “là hợp số”, vì các số $0$ và $1$ không thuộc loại nào.
+A Kí hiệu $\exists$ chưa đổi, và “là số thực” không phải điều ngược lại của “là số nguyên tố”.
+B “Không phải là hợp số” không phải điều ngược lại của “là số nguyên tố”. Số $1$ là một ví dụ.
+D Kí hiệu $\exists$ chưa đổi. “Là hợp số” cũng khác với “không là số nguyên tố”.
+#009
+1 Đề hỏi mệnh đề sai. Bạn kiểm tra từng khẳng định bằng định nghĩa.
+2 Số nguyên tố chỉ có hai ước là $1$ và chính nó. Số chia hết cho $2$ có chữ số tận cùng chẵn.
+3 Xét chữ số tận cùng của $7$ và $2024$. Sau đó xem $17$ có ước nào khác $1$ và $17$ không.
+A $17$ chỉ chia hết cho $1$ và $17$ nên là số nguyên tố. Mệnh đề này đúng.
+B $\sqrt5$ là số vô tỉ nên thuộc tập số thực. Mệnh đề này đúng.
+D $2024$ có chữ số tận cùng là $4$ nên là số chẵn. Mệnh đề này đúng.
+#010
+1 Mệnh đề ban đầu có kí hiệu $\forall$. Khi phủ định, kí hiệu này đổi thành gì?
+2 Phủ định của “$\forall x$, $P(x)$” là “$\exists x$, không $P(x)$”. Phủ định của $\ge$ không còn dấu bằng.
+3 Đổi $\forall$ thành $\exists$, rồi viết điều ngược lại của $x^2+x+1\ge0$.
+A Kí hiệu $\forall$ chưa đổi, và phủ định của $\ge$ không gồm dấu bằng.
+B Kí hiệu đã đổi đúng nhưng phủ định của $\ge$ không gồm dấu bằng. Trường hợp bằng $0$ đã thuộc mệnh đề ban đầu.
+C $x^2+x+1>0$ vẫn thỏa mãn $x^2+x+1\ge0$ nên không phải điều ngược lại.
+#014
+1 Thử từng mệnh đề với hai số cụ thể. Nhớ thử cả hai chiều của “khi và chỉ khi”.
+2 Hai số lẻ có tổng chẵn. Chỉ cần một thừa số chẵn thì tích đã chẵn.
+3 Tìm phản ví dụ với các cặp như $3$ và $5$, hoặc $2$ và $3$. Mệnh đề nào không có phản ví dụ?
+A $3+5=8$ là số chẵn mà cả hai số đều lẻ.
+B $2\cdot3=6$ là số chẵn mà chỉ có một số chẵn.
+C $3+5=8$: hai số lẻ có tổng là số chẵn.
+#015
+1 Kiểm tra từng khẳng định. Với phương trình bậc hai, nhìn dấu của $a\cdot c$ và của $\Delta$.
+2 Nếu $ac<0$ thì phương trình bậc hai có hai nghiệm trái dấu. Nếu $\Delta<0$ thì phương trình vô nghiệm.
+3 Tính $ac$ của phương trình $x^2+7x-2=0$ và $\Delta$ của phương trình $x^2+x+7=0$.
+A $\sqrt2$ là số vô tỉ nên $6\sqrt2$ cũng là số vô tỉ.
+C $17$ có chữ số tận cùng là $7$ nên là số lẻ.
+D $\Delta=1^2-4\cdot7=-27<0$ nên phương trình vô nghiệm.
+#016,065
+1 Mệnh đề chứa biến là câu có biến. Tính đúng sai của nó phụ thuộc vào giá trị của biến.
+2 Tìm câu có chữ như $n$ hoặc $x$. Khi thay biến bằng một số cụ thể thì câu trở thành mệnh đề.
+#016
+3 Thử $n=1$ rồi $n=3$ với câu có chứa $n$. Tính đúng sai có thay đổi không?
+A Câu này không có biến. Đây là mệnh đề đúng.
+C Câu này không có biến. Đây là một mệnh đề.
+D Câu này nói về mọi số chia hết cho $18$ và luôn đúng. Đây là mệnh đề kéo theo.
+#065
+3 Tìm câu có chữ $x$. Thay $x=0$ thì câu đó đúng hay sai?
+B Câu này không có biến. Đây là mệnh đề đúng vì $4=2^2$.
+C Đây là câu cảm thán, không phải mệnh đề chứa biến.
+D Đây là câu hỏi, không phải mệnh đề chứa biến.
+#017,020
+1 “Có một học sinh …” tương ứng với kí hiệu $\exists$. Khi phủ định phải nói về mọi học sinh hay một số học sinh?
+2 Phủ định của “có một … không làm việc đó” là “mọi … đều làm việc đó”.
+#017
+3 Đổi “Có một” thành “Mọi”, rồi đổi “không chấp hành” thành điều ngược lại.
+A Câu này nói mọi học sinh đều không chấp hành. Mệnh đề ban đầu vẫn đúng khi đó nên đây không phải phủ định.
+C Câu này vẫn dùng “Có một”. Nó có thể cùng đúng với mệnh đề ban đầu.
+D “Có một” đã đổi thành “Mọi” nhưng “không chấp hành” thì chưa đổi.
+#020
+3 Đổi “Có một” thành “Mọi”, rồi đổi “không thích” thành điều ngược lại. Môn học giữ nguyên.
+B “Có một” đã đổi thành “Mọi” nhưng “không thích” thì chưa đổi.
+C Mệnh đề ban đầu nói về môn Toán. Phủ định không được đổi sang môn khác.
+D Câu này vẫn dùng “Có một”. Nó có thể cùng đúng với mệnh đề ban đầu.
+#018,021,082
+1 Phủ định của “$a$ là …” viết thế nào? Bạn chỉ cần thêm một từ.
+2 Phủ định một mệnh đề là thêm từ “không” (hoặc “không phải”) vào trước vị ngữ. Nội dung khác giữ nguyên.
+#018
+3 Giữ nguyên cụm “số nguyên tố” và thêm “không phải” vào trước cụm đó.
+A Mệnh đề ban đầu nói về số nguyên tố, không nói về số hữu tỉ.
+B Câu này đúng cùng lúc với mệnh đề ban đầu nên không phải phủ định.
+D “Là hợp số” không phải phủ định của “là số nguyên tố”. Số $1$ không thuộc loại nào.
+#021
+3 Giữ nguyên cụm “số tự nhiên chẵn” và thêm “không” vào trước cụm đó.
+A Câu này đúng cùng lúc với mệnh đề ban đầu nên không phải phủ định.
+B Câu này nói về tính chất khác. Phủ định chỉ thêm từ “không” vào mệnh đề ban đầu.
+D Câu này nói về tính chất khác. Phủ định chỉ thêm từ “không” vào mệnh đề ban đầu.
+#082
+3 Giữ nguyên cụm “số nguyên tố” và thêm “không phải” vào trước cụm đó.
+A Câu này nói về tính chẵn lẻ, không phải tính nguyên tố.
+C Câu này đúng, nhưng nói về tính chẵn lẻ chứ không phủ định tính nguyên tố.
+D Câu này nói về số chính phương, không phải số nguyên tố.
+#019
+1 Những số nào không thỏa mãn $n>9$? Nhớ xét cả số $9$.
+2 Phủ định của “lớn hơn” là “không lớn hơn”, tức nhỏ hơn hoặc bằng.
+3 Thử $n=9$: mệnh đề $9>9$ sai nên phủ định phải đúng tại $n=9$.
+A Phủ định không phải là đổi dấu của $n$. Phải viết điều ngược lại của $n>9$.
+B $-n>-9$ tương đương với $n<9$. Tại $n=9$ cả hai mệnh đề đều sai.
+C Tại $n=9$ thì cả $n>9$ và $n<9$ đều sai. Phủ định phải gồm cả $n=9$.
+#022
+1 Mệnh đề nói về đặc điểm nào của hai đường chéo? Phủ định phải nói ngược lại đúng đặc điểm đó.
+2 Phủ định thêm từ “không” vào trước đặc điểm được khẳng định. Phủ định của một mệnh đề đúng là một mệnh đề sai.
+3 Đặc điểm được khẳng định là “vuông góc với nhau”. Thêm “không” vào trước cụm này.
+A Câu này nói lại đúng nội dung ban đầu bằng cách khác.
+C Câu này nói về độ dài hai đường chéo, không nói về vuông góc.
+D Câu này vẫn khẳng định hai đường chéo vuông góc.
+#023
+1 Trước hết phủ định “có nghiệm”. Sau đó giải phương trình để biết phủ định đúng hay sai.
+2 Phủ định của “có nghiệm” là “vô nghiệm”. Phương trình $x^2-4x+4=0$ viết thành $(x-2)^2=0$.
+3 Phương trình có nghiệm hay không? Mệnh đề và phủ định của nó luôn có tính đúng sai trái ngược nhau.
+A Đây là mệnh đề ban đầu, chưa phải phủ định.
+B Đây là mệnh đề ban đầu, chưa phải phủ định. Mệnh đề này đúng vì $x=2$ là nghiệm.
+C Phần phủ định đúng, nhưng $x=2$ là nghiệm nên câu “vô nghiệm” sai.
+#024,045
+1 Từ “Mọi” tương ứng với kí hiệu $\forall$. Khi phủ định, từ này đổi thành gì?
+2 Phủ định của “mọi … đều có tính chất” là “có ít nhất một … không có tính chất”.
+3 Đổi “Mọi” thành “Có ít nhất một”, rồi đổi “di chuyển” thành điều ngược lại.
+#024
+A “Mọi” đã đổi nhưng “di chuyển” chưa đổi. Câu này đúng cùng lúc với mệnh đề ban đầu.
+C “Mọi” chưa đổi. Chỉ cần một động vật không di chuyển là mệnh đề ban đầu đã sai.
+D “Mọi” chưa đổi. Chỉ cần một động vật không di chuyển là mệnh đề ban đầu đã sai, không cần tất cả.
+#045
+A “Mọi” đã đổi nhưng “di chuyển” chưa đổi. Câu này đúng cùng lúc với mệnh đề ban đầu.
+B “Mọi” chưa đổi. Chỉ cần một động vật không di chuyển là mệnh đề ban đầu đã sai, không cần tất cả.
+D “Mọi” chưa đổi. Chỉ cần một động vật không di chuyển là mệnh đề ban đầu đã sai.
+#025
+1 Đề hỏi mệnh đề sai. Chú ý mệnh đề có dấu $\Leftrightarrow$, vì phải kiểm tra cả hai chiều.
+2 Mệnh đề $P\Leftrightarrow Q$ sai nếu một trong hai chiều sai. Một tam giác có một góc $60^\circ$ đã chắc là tam giác đều chưa?
+3 Thử với tam giác có ba góc $60^\circ$, $90^\circ$ và $30^\circ$.
+A Hình chữ nhật có bốn góc vuông nên có ba góc vuông. Mệnh đề này đúng.
+C Tam giác cân tại $A$ có hai cạnh bên $AB$ và $AC$ bằng nhau. Mệnh đề này đúng.
+D Bốn đỉnh nằm trên đường tròn tâm $O$ nên cách đều $O$. Mệnh đề này đúng.
+#026
+1 Đề hỏi mệnh đề sai. Xét riêng từng vế của mỗi mệnh đề xem đúng hay sai.
+2 $P\Leftrightarrow Q$ sai khi một vế đúng còn vế kia sai. Bình phương hai vế âm thì chiều bất đẳng thức đổi.
+3 Với mệnh đề có $-\pi<-2$, tính xem $\pi^2$ lớn hơn hay nhỏ hơn $4$.
+A Nhân hai vế với $-2$ thì đổi chiều, và ở đây chiều đã đổi. Mệnh đề này đúng.
+B Hai vế đều dương nên bình phương giữ nguyên chiều. Mệnh đề này đúng.
+D Nhân hai vế với $2$ thì giữ nguyên chiều. Mệnh đề này đúng.
+#027
+1 $P\Leftrightarrow Q$ đúng nghĩa là $P$ và $Q$ cùng đúng hoặc cùng sai. Khi đó $\overline P$ và $\overline Q$ thế nào?
+2 Phủ định làm đổi tính đúng sai. Hai mệnh đề cùng tính đúng sai thì hai phủ định cũng cùng tính đúng sai.
+3 Xét hai trường hợp: $P,Q$ cùng đúng và $P,Q$ cùng sai. Trong mỗi trường hợp, xem $\overline P\Leftrightarrow\overline Q$ đúng hay sai.
+A $\overline P$ và $\overline Q$ luôn cùng đúng hoặc cùng sai. Khẳng định này đúng.
+B $\overline Q$ và $P$ luôn trái ngược nhau nên $\overline Q\Leftrightarrow P$ sai. Khẳng định này đúng.
+D $\overline P$ và $Q$ luôn trái ngược nhau nên $\overline P\Leftrightarrow Q$ sai. Khẳng định này đúng.
+#028
+1 $P\Rightarrow Q$ đọc là “Nếu … thì …”. Mệnh đề nào đứng sau chữ “Nếu”?
+2 Mệnh đề $P\Rightarrow Q$ phát biểu là “Nếu $P$ thì $Q$”. Đổi chỗ $P$ và $Q$ sẽ được mệnh đề đảo.
+3 Thay $P$ là “hình bình hành $ABCD$ có một góc vuông” vào sau “Nếu”, $Q$ vào sau “thì”.
+A Câu này đặt $Q$ sau chữ “Nếu”. Đây là $Q\Rightarrow P$.
+C “Khi và chỉ khi” dùng cho $P\Leftrightarrow Q$.
+D “Điều kiện cần và đủ” dùng cho $P\Leftrightarrow Q$.
+#029
+1 Trong định lí “Nếu $P$ thì $Q$”, $P$ là điều kiện gì để có $Q$? $Q$ là điều kiện gì để có $P$?
+2 $P$ là điều kiện đủ để có $Q$. $Q$ là điều kiện cần để có $P$.
+3 Ở đây $P$ là “hai tam giác bằng nhau”, $Q$ là “diện tích bằng nhau”. Chiều ngược lại có đúng không?
+A Hai tam giác có diện tích bằng nhau chưa chắc bằng nhau. Vì vậy không có “cần và đủ”.
+B Hai tam giác không bằng nhau vẫn có thể có diện tích bằng nhau. Điều này không bắt buộc phải có.
+C Hai tam giác có diện tích bằng nhau chưa chắc bằng nhau. Diện tích bằng nhau chỉ là điều kiện cần.
+#030
+1 $P\Rightarrow Q$ đọc là “Nếu $P$ thì $Q$”. Bạn giữ nguyên nội dung của cả hai mệnh đề.
+2 Đặt $P$ sau chữ “Nếu” và $Q$ sau chữ “thì”. Không thêm từ “không”, cũng không đổi chỗ.
+3 $P$ nói về hai số nguyên, $Q$ nói về tổng của chúng. Ghép đúng thứ tự.
+A Vế sau đã bị phủ định. $Q$ nói tổng chia hết cho $7$.
+C Cả hai vế đều bị phủ định.
+D Hai vế bị đổi chỗ. Đây là mệnh đề đảo $Q\Rightarrow P$.
+#032,035,041,042,061
+1 Bạn phát biểu mệnh đề đảo của từng phương án trước. Sau đó mới xét mệnh đề đảo đúng hay sai.
+2 Mệnh đề đảo của “Nếu $P$ thì $Q$” là “Nếu $Q$ thì $P$”. Chỉ cần một phản ví dụ là mệnh đề đảo sai.
+#032
+3 Tìm phản ví dụ cho mệnh đề đảo. Ví dụ: hình có hai đường chéo vuông góc mà không là hình thoi.
+A Tứ giác có hai đường chéo vuông góc chưa chắc là hình thoi, vì hai đường chéo có thể không cắt nhau tại trung điểm.
+C Hình bình hành là hình thang có hai cạnh bên bằng nhau. Nó nói chung không phải hình thang cân.
+D Tứ giác có bốn cạnh bằng nhau là hình thoi, chưa chắc là hình vuông.
+#035
+3 Tìm phản ví dụ bằng số cụ thể. Thử số $10$ với mệnh đề về chữ số tận cùng, bộ $2,3,6$ với mệnh đề về tích.
+A Số $10$ chia hết cho $5$ nhưng tận cùng bằng $0$.
+B Hai tam giác có diện tích bằng nhau chưa chắc bằng nhau.
+C Lấy $a=2$, $b=3$, $c=6$: $ab$ chia hết cho $6$ nhưng $a$ và $b$ thì không.
+#041
+3 Tìm phản ví dụ: số chia hết cho $5$ mà không tận cùng bằng $5$, hình thang cân có hai đường chéo bằng nhau.
+A Số $10$ chia hết cho $5$ nhưng tận cùng bằng $0$.
+C Hình thang cân có hai đường chéo bằng nhau nhưng không phải hình chữ nhật.
+D Tứ giác có hai đường chéo vuông góc chưa chắc là hình thoi, vì hai đường chéo có thể không cắt nhau tại trung điểm.
+#042
+3 Tìm phản ví dụ với số: $c=0$ cho mệnh đề về tích, $a=-3$ và $b=1$ cho mệnh đề về bình phương.
+A Tứ giác nội tiếp nào cũng có hai góc đối bù nhau, mà không nhất thiết là hình thang cân.
+B Khi $c=0$ thì $a\cdot c=b\cdot c$ với mọi $a$ và $b$.
+C Lấy $a=-3$, $b=1$: $a^2>b^2$ nhưng $a<b$.
+#061
+3 Tìm phản ví dụ với số: $t=0$, số $12$, hay $x=-3$ và $y=1$. Mệnh đề nào chịu được mọi phép thử?
+A Khi $t=0$ thì $tx=ty$ với mọi $x$ và $y$.
+C Số $12$ chia hết cho $3$ nhưng tổng các chữ số bằng $3$, khác $9$.
+D Lấy $x=-3$, $y=1$: $x^2>y^2$ nhưng $x<y$.
+#033,067
+1 Đề hỏi phát biểu không đúng. Bạn xác định chiều nào của mệnh đề kéo theo là đúng.
+#033
+2 Hai tam giác bằng nhau thì diện tích bằng nhau. Chiều ngược lại có đúng không?
+3 Lấy tam giác có đáy $4$, chiều cao $3$ và tam giác có đáy $6$, chiều cao $2$. Phát biểu “cần và đủ” đòi cả hai chiều.
+A Hai tam giác bằng nhau thì diện tích phải bằng nhau, nên đây là điều kiện cần. Mệnh đề này đúng.
+B Hai tam giác bằng nhau có cùng đáy và chiều cao tương ứng. Mệnh đề này đúng.
+D Từ hai tam giác bằng nhau suy ra diện tích bằng nhau, nên đây là điều kiện đủ. Mệnh đề này đúng.
+#067
+2 $P\Rightarrow Q$ đúng thì $P$ là điều kiện đủ để có $Q$, còn $Q$ là điều kiện cần để có $P$.
+3 Đề không cho biết $Q\Rightarrow P$ đúng hay sai. Phát biểu nào cần cả hai chiều?
+A Từ $P$ suy ra $Q$ nên $P$ là điều kiện đủ. Phát biểu này đúng.
+B Đây chính là cách đọc $P\Rightarrow Q$. Phát biểu này đúng.
+D Có $P$ thì bắt buộc có $Q$ nên $Q$ là điều kiện cần. Phát biểu này đúng.
+#034,039,068,078,084
+1 Tách mệnh đề thành hai phần: phần sau chữ “Nếu” và phần sau chữ “thì”.
+2 Mệnh đề đảo của “Nếu $P$ thì $Q$” là “Nếu $Q$ thì $P$”. Chỉ đổi chỗ, không thêm từ “không”.
+#034
+3 $P$ là “$12$ chia hết cho $6$”, $Q$ là “$12$ chia hết cho $3$”. Đổi chỗ hai phần này.
+A Hai vế bị phủ định mà chưa đổi chỗ. Mệnh đề đảo chỉ đổi chỗ hai vế.
+C Đây là cách nói khác của chính mệnh đề ban đầu.
+D “Khi và chỉ khi” là mệnh đề tương đương, gồm cả hai chiều.
+#039
+3 $P$ là “có $2$ cạnh bằng nhau”, $Q$ là “là tam giác cân”. Đổi chỗ hai phần này.
+A Câu này chỉ có phần kết luận, thiếu phần “Nếu”.
+B “Nếu và chỉ nếu” là mệnh đề tương đương, gồm cả hai chiều.
+C Hai vế bị phủ định mà chưa đổi chỗ. Mệnh đề đảo chỉ đổi chỗ hai vế.
+#068
+3 $P$ là “chia hết cho $9$”, $Q$ là “chia hết cho $3$”. Đổi chỗ hai phần này.
+A Hai vế bị phủ định mà chưa đổi chỗ. Mệnh đề đảo chỉ đổi chỗ hai vế.
+B Vế đầu bị phủ định, thứ tự hai vế chưa đổi.
+D Vế sau bị phủ định, thứ tự hai vế chưa đổi.
+#078
+3 $P$ là “$a$ chia hết cho $3$”, $Q$ là “$a$ chia hết cho $6$”. Đổi chỗ hai phần này.
+A Vế sau bị phủ định, thứ tự hai vế chưa đổi.
+B Hai vế bị phủ định mà chưa đổi chỗ. Mệnh đề đảo chỉ đổi chỗ hai vế.
+C Hai vế đã đổi chỗ nhưng còn bị phủ định. Mệnh đề đảo không thêm từ “không”.
+#084
+3 $P$ là “ở vị trí so le trong”, $Q$ là “bằng nhau”. Đổi chỗ hai phần này.
+B Vế sau bị phủ định, thứ tự hai vế chưa đổi.
+C Hai vế đã đổi chỗ nhưng còn bị phủ định. Mệnh đề đảo không thêm từ “không”.
+D Hai vế bị phủ định mà chưa đổi chỗ. Mệnh đề đảo chỉ đổi chỗ hai vế.
+#036
+1 Định lí có dạng “Nếu $P$ thì $Q$”. $P$ là điều kiện gì để có $Q$?
+2 $P$ là điều kiện đủ để có $Q$, $Q$ là điều kiện cần để có $P$. Muốn có “cần và đủ” thì chiều ngược cũng phải đúng.
+3 Thử chiều ngược với tam giác có ba góc $45^\circ$, $60^\circ$ và $75^\circ$. Tam giác này có vuông cân không?
+B Tam giác có ba góc $45^\circ$, $60^\circ$, $75^\circ$ không vuông cân. Chiều ngược sai nên không có “cần và đủ”.
+C Tam giác không vuông cân vẫn có thể có góc $45^\circ$. Vì vậy vuông cân không phải điều kiện cần.
+D Tam giác có một góc $45^\circ$ chưa chắc vuông cân, ví dụ ba góc $45^\circ$, $60^\circ$ và $75^\circ$.
+#037,038
+1 “Nếu trời mưa thì tôi mang ô”. Khi nào bạn nói người này nói sai?
+2 Giả thiết sai thì mệnh đề kéo theo luôn đúng. Vì vậy chỉ cần xét khi giả thiết đúng.
+3 Với giả thiết đúng, kết luận phải thế nào thì lời hứa bị phá vỡ?
+#037
+A Giả thiết đúng và kết luận đúng thì mệnh đề kéo theo đúng.
+B Giả thiết sai thì mệnh đề kéo theo đúng, dù kết luận thế nào.
+C Giả thiết sai thì mệnh đề kéo theo đúng, kể cả khi kết luận cũng sai.
+#038
+A Giả thiết sai thì mệnh đề kéo theo đúng, dù kết luận thế nào.
+C Giả thiết sai thì mệnh đề kéo theo đúng, kể cả khi kết luận cũng sai.
+D Giả thiết đúng và kết luận đúng thì mệnh đề kéo theo đúng.
+#040
+1 Lấy ví dụ $P$: “chia hết cho $10$”, $Q$: “chia hết cho $5$”. Có $P$ thì chắc chắn có $Q$ không?
+2 Khi $P\Rightarrow Q$, có $P$ là đủ để kết luận $Q$. Còn $Q$ là điều bắt buộc phải có nếu có $P$.
+3 Trong ví dụ trên, số $15$ có $Q$ mà không có $P$. Dùng nó để loại phương án sai.
+A Số $15$ chia hết cho $5$ mà không chia hết cho $10$. $Q$ chưa đủ để có $P$.
+B Số $15$ chia hết cho $5$ mà không chia hết cho $10$. Vậy không cần có $P$ vẫn có $Q$.
+C Số $15$ chia hết cho $5$ mà không chia hết cho $10$. $Q$ chưa đủ để có $P$.
+#044
+1 Xét từng câu: có khẳng định điều gì không, và có kết luận ngay được đúng hay sai không?
+2 Câu cảm thán không phải mệnh đề. Câu có biến chưa phải mệnh đề. Câu khẳng định sai vẫn là mệnh đề.
+3 Chú ý câu về số $15$ khẳng định sai, còn câu về $x$ thì phụ thuộc vào $x$. Đếm lại số mệnh đề.
+A Câu “$x$ là số nguyên dương” đúng hay sai còn tùy $x$ nên chưa phải mệnh đề. Trong ba câu còn lại có một câu cảm thán.
+C Câu “Cố lên, sắp đói rồi” là câu cảm thán nên không thể cả bốn câu đều là mệnh đề.
+D Câu “Số $15$ là số nguyên tố” khẳng định sai nhưng vẫn là mệnh đề. Câu về tổng ba góc cũng là mệnh đề.
+#046,047,049,050,066,073,085
+1 Mệnh đề ban đầu có kí hiệu $\forall$. Khi phủ định, kí hiệu này đổi thành gì?
+2 Phủ định của “$\forall x$, $P(x)$” là “$\exists x$, không $P(x)$”. Dấu bất đẳng thức cũng phải đổi thành điều ngược lại.
+#046
+3 Đổi $\forall$ thành $\exists$. Điều ngược lại của dấu $<$ có gồm trường hợp bằng nhau không?
+B Kí hiệu $\forall$ chưa đổi, và phủ định của $<$ phải gồm cả dấu bằng.
+C Đây là chính mệnh đề ban đầu.
+D Kí hiệu đã đổi nhưng dấu bất đẳng thức chưa đổi.
+#047
+3 Đổi $\forall$ thành $\exists$. Điều ngược lại của dấu $>$ có gồm trường hợp bằng nhau không?
+B Dấu bất đẳng thức đã đổi đúng nhưng kí hiệu $\forall$ chưa đổi.
+C Kí hiệu đã đổi đúng nhưng phủ định của $>$ phải gồm cả dấu bằng.
+D Kí hiệu $\forall$ chưa đổi, và phủ định của $>$ phải gồm cả dấu bằng.
+#049
+3 Đổi $\forall$ thành $\exists$. Điều ngược lại của dấu $>$ có gồm trường hợp bằng nhau không?
+A Kí hiệu đã đổi đúng nhưng phủ định của $>$ phải gồm cả dấu bằng.
+B Kí hiệu $\forall$ chưa đổi, và phủ định của $>$ phải gồm cả dấu bằng.
+C Dấu bất đẳng thức đã đổi đúng nhưng kí hiệu $\forall$ chưa đổi.
+#050
+3 Đổi $\forall$ thành $\exists$. Điều ngược lại của dấu $>$ có gồm trường hợp bằng nhau không?
+A Dấu bất đẳng thức đã đổi đúng nhưng kí hiệu $\forall$ chưa đổi.
+B Kí hiệu đã đổi nhưng dấu bất đẳng thức chưa đổi.
+D Phủ định của $>$ phải gồm cả dấu bằng. Với $x=1$ thì $x^2=x$, chưa được tính đến.
+#066
+3 Đổi $\forall$ thành $\exists$. Điều ngược lại của dấu $>$ có gồm trường hợp bằng nhau không?
+B Đây là chính mệnh đề ban đầu.
+C Phủ định của $>$ phải gồm cả dấu bằng. Với $x=1$ thì $x^2-1=0$, chưa được tính đến.
+D Kí hiệu đã đổi nhưng dấu bất đẳng thức chưa đổi.
+#073
+3 Đổi $\forall$ thành $\exists$. Điều ngược lại của dấu $>$ có gồm trường hợp bằng nhau không?
+A Dấu bất đẳng thức đã đổi đúng nhưng kí hiệu $\forall$ chưa đổi.
+B Kí hiệu đã đổi đúng nhưng phủ định của $>$ phải gồm cả dấu bằng.
+C Đây là chính mệnh đề ban đầu.
+#085
+3 Đổi $\forall$ thành $\exists$. Điều ngược lại của dấu $>$ có gồm trường hợp bằng nhau không?
+A Dấu bất đẳng thức đã đổi đúng nhưng kí hiệu $\forall$ chưa đổi.
+B Phủ định của $>$ phải gồm cả dấu bằng. Với $x=1$ thì $x^2=x$, chưa được tính đến.
+D Kí hiệu đã đổi nhưng dấu bất đẳng thức chưa đổi.
+#074
+1 Mệnh đề ban đầu có kí hiệu $\exists$ và dấu $=$. Cả hai đều phải thay đổi khi phủ định.
+2 Phủ định của “$\exists x$, $P(x)$” là “$\forall x$, không $P(x)$”. Phủ định của dấu $=$ là dấu $\ne$.
+3 Đổi $\exists$ thành $\forall$, rồi đổi dấu bằng trong $x^2-5x+4=0$. Tập $\mathbb{Q}$ giữ nguyên.
+A Dấu đã đổi thành $\ne$ nhưng kí hiệu $\exists$ thì chưa đổi.
+B Kí hiệu đã đổi thành $\forall$ nhưng dấu $=$ vẫn giữ nguyên.
+D Phủ định của dấu $=$ là $\ne$, gồm cả lớn hơn và nhỏ hơn. Dấu $>$ chỉ là một phần.
+#052,056
+1 Mệnh đề có $\forall$ sai khi có một phản ví dụ. Mệnh đề có $\exists$ đúng khi tìm được một giá trị thỏa mãn.
+2 Viết $x^2-x+1=\left(x-\dfrac12\right)^2+\dfrac34$. Số tự nhiên không âm. $\sqrt2$ là số vô tỉ.
+3 Xét dấu của biểu thức vừa viết với mọi $x$. Với mệnh đề có $\dfrac1x$, thử một số nguyên âm.
+B Mọi số tự nhiên đều lớn hơn hoặc bằng $0$ nên không có số nào thỏa mãn.
+C $x^2=2$ chỉ khi $x=\sqrt2$ hoặc $x=-\sqrt2$. Cả hai đều là số vô tỉ.
+D Với $x=-1$ thì $\dfrac1x=-1$, là số âm.
+#053,054
+1 Đề hỏi mệnh đề sai. Mệnh đề có $\forall$ chỉ cần một phản ví dụ là sai.
+2 Bạn thử những số đặc biệt như $0$ và $1$, rồi thử một số thập phân giữa $0$ và $1$.
+3 Bình phương của một số thực có thể bằng $0$ không? Đối chiếu với dấu $>$ trong mệnh đề.
+#053
+B Với $x=\dfrac12$ thì $x^2=\dfrac14$, nhỏ hơn $x$. Mệnh đề này đúng.
+C Với $n=1$ thì $n^2=n$. Mệnh đề này đúng.
+D $2n-n=n$, là số không âm. Mệnh đề này đúng.
+#054
+B Với $n=1$ thì $n^2=n$. Mệnh đề này đúng.
+C $2n-n=n$, là số không âm. Mệnh đề này đúng.
+D Với $x=0$ thì $0<1$. Mệnh đề này đúng.
+#055
+1 Đề hỏi mệnh đề sai. Mệnh đề “Nếu … thì …” sai khi có một trường hợp thỏa giả thiết mà không thỏa kết luận.
+2 Dấu hiệu chia hết cho $5$: chữ số tận cùng là $0$ hoặc $5$.
+3 Thử số $15$ với hai mệnh đề nói về số chia hết cho $5$.
+A Hai số $3m$ và $3n$ có tổng là $3(m+n)$. Mệnh đề này đúng.
+B Hai tam giác bằng nhau có cùng đáy và chiều cao tương ứng. Mệnh đề này đúng.
+C Số có tận cùng bằng $0$ chia hết cho cả $2$ và $5$. Mệnh đề này đúng.
+#058
+1 Các phương án nói về dấu của nghiệm. Bạn xét dấu của $ac$ trước khi giải.
+2 Khi $ac<0$ thì phương trình bậc hai có hai nghiệm phân biệt. Hai nghiệm ấy cùng dấu hay trái dấu?
+3 Ở đây $a=1$, $c=-6$. Có thể giải hẳn: hai số có tích $-6$ và tổng $-5$.
+B $\Delta=5^2+4\cdot6=49>0$ nên phương trình có nghiệm.
+C Tích hai nghiệm bằng $-6$. Hai số dương không thể có tích âm.
+D Tích hai nghiệm bằng $-6$. Hai số âm không thể có tích âm.
+#059
+1 Mệnh đề có $\forall$ sai khi có một phản ví dụ. Bạn thử các giá trị nhỏ, kể cả $0$.
+2 $n$ và $n+1$ là hai số liên tiếp. Trong hai số đó luôn có một số thế nào?
+3 Thử $n=2$ với $n^2=n$, thử $n=0$ với $n\vdots n$. Căn bậc hai của số âm có xác định không?
+B Với $n=2$ thì $n^2=4$, khác $2$.
+C $n$ là số nguyên âm nên $\sqrt n$ không xác định trong tập số thực.
+D Với $n=0$ thì không có phép chia cho $0$. Mệnh đề không đúng với mọi $n$.
+#060
+1 Mệnh đề nói phương trình “có nghiệm”. Điều ngược lại nói thế nào?
+2 Phủ định chỉ thay đổi điều được khẳng định, tức cụm “có nghiệm”. Phương trình giữ nguyên.
+3 Phủ định của “có nghiệm” là “không có nghiệm nào”. Tìm cách nói tương đương.
+A Phương trình đã bị sửa thành $\ne$. Phủ định phải nói về cụm “có nghiệm”.
+B “Có vô số nghiệm” vẫn là có nghiệm.
+C “Có hai nghiệm phân biệt” vẫn là có nghiệm.
+#062
+1 Đề hỏi mệnh đề sai. “Khi và chỉ khi” đòi cả hai chiều đều đúng.
+2 Chiều xuôi thường đã quen. Bạn kiểm tra kĩ chiều ngược lại của từng mệnh đề.
+3 Hai tam giác có diện tích bằng nhau có chắc bằng nhau không? Thử đáy $4$, chiều cao $3$ với đáy $6$, chiều cao $2$.
+A Hai trung tuyến bằng nhau thì tam giác cân. Thêm một góc $60^\circ$ thì tam giác đều. Mệnh đề này đúng.
+B Đây là định lí Pythagore và định lí Pythagore đảo. Mệnh đề này đúng.
+C Tứ giác có ba góc vuông thì góc thứ tư cũng vuông. Mệnh đề này đúng.
+#064
+1 Kiểm tra từng tính chất bằng một hình vẽ cụ thể.
+2 Trọng tâm chia mỗi trung tuyến theo tỉ số $2:1$. Tam giác tù có trực tâm ở ngoài tam giác.
+3 Phân biệt đường tròn nội tiếp với đường tròn ngoại tiếp. Hình thoi thêm điều kiện nào thì thành hình vuông?
+B Ba đường trung tuyến cắt nhau tại trọng tâm, cách mỗi đỉnh $\dfrac23$ trung tuyến. Đó không phải trung điểm.
+C Trung điểm cạnh huyền là tâm đường tròn ngoại tiếp, không phải nội tiếp.
+D Với tam giác tù, ba đường cao cắt nhau ở ngoài tam giác.
+#069
+1 Kí hiệu $\Leftrightarrow$ gồm mấy chiều? Cách nói nào diễn tả đủ cả các chiều đó?
+2 $P\Leftrightarrow Q$ đọc là “$P$ khi và chỉ khi $Q$”, hoặc “$P$ là điều kiện cần và đủ để có $Q$”.
+3 Loại các câu chỉ có một chiều: “Nếu … thì …”, “điều kiện đủ”, “… thì …”.
+A “Điều kiện đủ” chỉ diễn tả chiều $P\Rightarrow Q$.
+C Câu này chỉ diễn tả chiều $Q\Rightarrow P$.
+D Câu này chỉ diễn tả chiều $P\Rightarrow Q$.
+#070
+1 Đề hỏi mệnh đề sai. “Khi và chỉ khi” đòi cả hai chiều đều đúng, nên bạn kiểm tra chiều ngược.
+2 Chú ý hình ban đầu là hình bình hành hay chỉ là tứ giác. Điều kiện này quyết định chiều ngược có đúng không.
+3 Vẽ một tứ giác có hai đường chéo vuông góc nhưng không cắt nhau tại trung điểm. Tứ giác ấy có là hình thoi không?
+A Tứ giác có ba góc vuông thì góc thứ tư cũng vuông. Mệnh đề này đúng.
+B Hình bình hành có hai đường chéo bằng nhau là hình chữ nhật và ngược lại. Mệnh đề này đúng.
+C Hình bình hành có một góc vuông thì cả bốn góc đều vuông. Mệnh đề này đúng.
+#071
+1 Bốn mệnh đề chỉ khác nhau ở tập hợp. Tập nào không chứa số âm?
+2 Mệnh đề $\forall x\in X,\ x\ge0$ sai khi $X$ có một số âm.
+3 Thử $x=-1$ với từng tập $\mathbb{N},\mathbb{Z},\mathbb{Q},\mathbb{R}$.
+A $-1$ là số thực mà nhỏ hơn $0$.
+C $-1$ là số hữu tỉ mà nhỏ hơn $0$.
+D $-1$ là số nguyên mà nhỏ hơn $0$.
+#072
+1 Đề hỏi mệnh đề sai. Mệnh đề có $\exists$ sai khi không có giá trị nào thỏa mãn.
+2 $2n$ và $2n+2$ đều là số chẵn. Có bao nhiêu số nguyên tố chẵn?
+3 Hai số $2n$ và $2n+2$ khác nhau. Chúng có thể cùng là số nguyên tố không?
+B Lấy $n=3$ thì $3>2$. Mệnh đề này đúng.
+C Lấy $n=3$: hai số $3$ và $5$ đều là số nguyên tố. Mệnh đề này đúng.
+D Lấy $n=0$ thì $0<3$. Mệnh đề này đúng.
+#075
+1 Tìm câu mà tính đúng sai thay đổi khi thay $x$ bằng các giá trị khác nhau.
+2 $x^2\ge0$ với mọi $x$. Hãy dùng điều này để xét hai bất đẳng thức có $x^2$.
+3 Với câu là phương trình, thay $x=1$ rồi $x=0$. So sánh tính đúng sai của hai lần thay.
+A $x^2+1>0$ đúng với mọi số thực $x$ nên tính đúng sai không phụ thuộc $x$.
+C $4+x^2<0$ sai với mọi số thực $x$ nên tính đúng sai không phụ thuộc $x$.
+D Câu này không có biến. Đây là mệnh đề đúng.
+#076
+1 Kiểm tra từng khẳng định bằng định nghĩa.
+2 Số chính phương là bình phương của số tự nhiên. Số chia hết cho $3$ khi tổng các chữ số chia hết cho $3$.
+3 Tính tổng các chữ số của $2023$. Tìm các ước của $2$.
+A $\dfrac32=1{,}5$ không phải là số nguyên.
+B $1^2=1$ và $2^2=4$ nên $2$ không là bình phương của số tự nhiên nào.
+D Tổng các chữ số là $2+0+2+3=7$, không chia hết cho $3$.
+#077
+1 Mũi tên $\Rightarrow$ đi từ mệnh đề nào đến mệnh đề nào?
+2 Mệnh đề đứng trước mũi tên là giả thiết, đứng sau mũi tên là kết luận.
+3 Giả thiết đặt sau chữ “Nếu”, kết luận đặt sau chữ “thì”.
+A Hai vế bị đổi chỗ. Đây là $Q\Rightarrow P$.
+C “Khi và chỉ khi” dùng cho $P\Leftrightarrow Q$.
+D “Điều kiện cần và đủ” dùng cho $P\Leftrightarrow Q$.
+#079
+1 Từ “Mọi” viết bằng kí hiệu nào? Tập hợp nào gồm tất cả số tự nhiên?
+2 “Mọi” là $\forall$, “có” là $\exists$. $\mathbb{N}$ có số $0$ còn $\mathbb{N}^*$ thì không.
+3 Số $0$ cũng là số tự nhiên và $0\cdot1=0$. Chọn kí hiệu và tập hợp khớp cả hai điều.
+A $\mathbb{N}^*$ không có số $0$, trong khi đề nói mọi số tự nhiên.
+B Kí hiệu $\exists$ nghĩa là “có”, và $\mathbb{N}^*$ không có số $0$.
+C Kí hiệu $\exists$ nghĩa là “có”. Đề nói “mọi”.
+#080
+1 Từ “Có” viết bằng kí hiệu $\exists$. Đề nói “một số” mà không nói rõ là số loại gì.
+2 Khi chỉ nói “số”, ta hiểu là số thực. Tập số thực viết là $\mathbb{R}$.
+3 Loại các phương án giới hạn “số” trong một tập nhỏ hơn.
+A Tập $\mathbb{Q}$ chỉ gồm số hữu tỉ. Đề không nói số này phải là số hữu tỉ.
+B Tập $\mathbb{N}$ chỉ gồm số tự nhiên. Số cần tìm là số âm nên không thuộc $\mathbb{N}$.
+D Tập $\mathbb{Z}$ chỉ gồm số nguyên. Đề không nói số này phải là số nguyên.
+#083
+1 Đề hỏi cách nói không dùng được. Trong $A\Rightarrow B$, có $A$ thì chắc chắn có $B$.
+2 Mệnh đề đứng trước mũi tên là điều kiện đủ. Mệnh đề đứng sau mũi tên là điều kiện cần.
+3 Tìm phương án gán sai vai trò “cần” và “đủ”.
+A “Nếu … thì …” là cách đọc quen thuộc của mệnh đề kéo theo.
+B “Kéo theo” chính là tên gọi của kí hiệu $\Rightarrow$.
+C Có $A$ là đủ để kết luận $B$, nên cách nói này đúng.
+#087
+1 Tập hợp gồm các số nguyên. Hai đầu $-2$ và $3$ có được lấy không?
+2 Dấu $\le$ lấy đầu mút, dấu $<$ không lấy đầu mút.
+3 Liệt kê các số nguyên bắt đầu từ $-2$ và dừng trước $3$. Nhớ cả số $0$ rồi đếm.
+A Bạn đếm thiếu một số. Thử xem đã có cả $-2$ và $0$ chưa. ;; 2-(-2)
+C Bạn đã tính cả số $3$. Dấu $<$ không lấy đầu mút này. ;; 3-(-2)+1
+D Bạn mới đếm các số không âm. Còn hai số âm $-2$ và $-1$. ;; 2+1
+#088
+1 Biểu diễn hai tập trên cùng một trục số. Phần nào được phủ bởi cả hai?
+2 $x\in A\cap B$ khi $-1<x\le4$ và $2\le x<6$. Đầu trái lấy số lớn hơn, đầu phải lấy số nhỏ hơn.
+3 Đầu trái là $2$, đầu phải là $4$. Kiểm tra từng đầu xem có thuộc cả hai tập không.
+B $2$ thuộc cả $A$ và $B$, $4$ cũng vậy. Hai đầu mút phải được lấy.
+C Đây là $A\cup B$. Đề hỏi phần chung.
+D $4$ thuộc $A$ vì $A$ lấy đầu mút $4$, và $4$ thuộc $B$. Đầu này phải được lấy.
+#089
+1 Phần bù gồm mọi số thực không thuộc $[1;+\infty)$. Đó là những số nằm bên nào của $1$?
+2 $C_{\mathbb{R}}A=\mathbb{R}\setminus A$. Đầu mút thuộc $A$ thì không thuộc phần bù.
+3 Số $1$ có thuộc $[1;+\infty)$ không? Từ đó chọn ngoặc cho phần bù.
+A Số $1$ đã thuộc $[1;+\infty)$ nên không thuộc phần bù.
+C Các số lớn hơn $1$ đều thuộc $[1;+\infty)$ nên không thuộc phần bù.
+D Số $0$ không thuộc $[1;+\infty)$ nên phải thuộc phần bù. Khoảng này thiếu số $0$.
+#090
+1 Trước hết liệt kê các ước tự nhiên của $6$. Sau đó bỏ chúng khỏi $A$.
+2 $A\setminus B$ gồm các phần tử thuộc $A$ mà không thuộc $B$.
+3 $B=\{1;2;3;6\}$. Gạch khỏi $A$ những phần tử có trong $B$.
+B Đây là $B\setminus A$. Thứ tự của hiệu bị ngược.
+C Đây là $A\cap B$, phần chung của hai tập.
+D Số $6$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+#091
+1 Tính lại $A\cap B$. Kí hiệu $\cap$ là giao hay hợp?
+2 Giao gồm các phần tử thuộc cả hai tập. Hợp gồm các phần tử thuộc ít nhất một tập.
+3 Trong các số $1$, $3$ và $5$, số nào thuộc cả $A$ lẫn $B$? So với kết quả ghi trong lời giải.
+A $A$ có phần tử $3$. Bước này đúng.
+C $B$ có phần tử $3$. Bước này đúng.
+D $A$ chỉ có $1$ và $3$ nên $5$ không thuộc $A$. Bước này đúng.
+#092
+1 Biểu diễn hai tập trên cùng một trục số. Phần nào được phủ bởi cả hai?
+2 Đầu trái của giao là số lớn hơn trong $-2$ và $1$. Đầu phải là số nhỏ hơn trong $5$ và $7$.
+3 Xét từng đầu mút: $1$ có thuộc $B$ không, $5$ có thuộc $A$ không? Từ đó chọn ngoặc.
+A Đây là $A\cup B$. Đề hỏi phần chung.
+B Đây là phần của $B$ nằm ngoài $A$, và lấy thiếu số $5$.
+D Đây là phần của $A$ nằm ngoài $B$.
+#093
+1 Giải bất phương trình $2x+1\le0$ trước. Sau đó viết tập nghiệm dưới dạng khoảng.
+2 Chuyển vế được $2x\le-1$. Chia hai vế cho số dương $2$ thì chiều bất đẳng thức giữ nguyên.
+3 Đầu mút là nghiệm của $2x+1=0$. Dấu $\le$ cho biết đầu mút có được lấy hay không.
+A Thử $x=0$: $2\cdot0+1=1$, không thỏa mãn. Tập này lại chứa số $0$.
+B Thử $x=-0{,}1$: $2\cdot(-0{,}1)+1=0{,}8$, không thỏa mãn. Tập này lại chứa số đó.
+C Thử $x=0$: $2\cdot0+1=1$, không thỏa mãn. Tập này lại chứa số $0$.
+#094,176,193
+1 Mỗi tập con gồm hai phần tử là một cách chọn hai phần tử, không kể thứ tự.
+2 $\{a;b\}$ và $\{b;a\}$ là cùng một tập hợp. Vì vậy mỗi cặp chỉ được đếm một lần.
+#094
+3 Liệt kê: ghép $1$ với từng số còn lại, rồi ghép $3$ với số còn lại sau nó.
+B Có thể ghép $1$ với $3$, và cũng có thể ghép $1$ với $5$. Vậy phải nhiều hơn một tập.
+C Tập $A$ có ba phần tử. Bạn liệt kê các cặp rồi bỏ cặp trùng, sẽ không đủ $4$ cặp.
+D Bạn mới ghép $1$ với hai số còn lại. Còn cặp không có số $1$. ;; 3-1
+#176
+3 Liệt kê có thứ tự: ghép $1$ với ba số còn lại, ghép $3$ với hai số sau nó, rồi tiếp tục.
+B Số cặp là $3+2+1$. Bạn cộng lại xem có ra $8$ không.
+C Số cặp là $3+2+1$. Bạn cộng lại xem có ra $10$ không.
+D Bạn đã đếm mỗi cặp hai lần, theo cả hai thứ tự. ;; 4*3
+#193
+3 Liệt kê có thứ tự: ghép $0$ với ba số còn lại, ghép $3$ với hai số sau nó, rồi tiếp tục.
+A Bạn đã đếm mỗi cặp hai lần, theo cả hai thứ tự. ;; 4*3
+B Số cặp là $3+2+1$. Bạn cộng lại xem có ra $8$ không.
+C Số cặp là $3+2+1$. Bạn cộng lại xem có ra $10$ không.
+#095
+1 Cả bốn phương án đều hỏi $X\cup Y$. Hợp gồm những phần tử nào?
+2 $X\cup Y$ gồm mọi phần tử thuộc $X$ hoặc thuộc $Y$. Phần tử chung chỉ viết một lần.
+3 Viết đủ các phần tử của $X$, rồi thêm những phần tử của $Y$ chưa có trong $X$.
+A Đây là $X\cap Y$, phần chung của hai tập.
+B Tập này thiếu số $5$, một phần tử của $Y$.
+D Tập này thiếu các số $8$ và $9$ của $X$, và cả $4$ và $5$ của $Y$.
+#096
+1 Biểu diễn hai tập trên cùng một trục số. Hợp là toàn bộ phần được phủ bởi ít nhất một tập.
+2 $A=[-1;1)$ và $B=(0;3]$. Hai tập này có phần chồng lên nhau nên hợp là một đoạn liền.
+3 Đầu trái là đầu trái của $A$, đầu phải là đầu phải của $B$. Xét xem hai đầu ấy có được lấy không.
+A Đây là phần của $A$ nằm ngoài $B$, và đầu $-1$ cũng phải được lấy.
+C Đây là $A\cap B$, phần chung của hai tập.
+D Đây chỉ là tập $A$. Hợp còn phải có cả tập $B$.
+#097
+1 Tìm từng tập trước. Với tập $A$, mẫu $x^2+1$ luôn dương nên bạn nhân chéo được.
+2 Điều kiện của $A$ thành $2x\ge x^2+1$, tức $(x-1)^2\le0$. Phương trình của $B$ vô nghiệm khi $\Delta'<0$.
+3 Bình phương nhỏ hơn hoặc bằng $0$ chỉ khi bằng $0$. Còn $b^2-4<0$ cho các giá trị nguyên của $b$. Tìm phần chung.
+B Điều kiện $(x-1)^2\le0$ cho $A$ đúng một phần tử. Phần chung không thể có $2$ phần tử.
+C Đây là số phần tử của $B$. Tập $A$ thì chỉ có một phần tử.
+D Tập $B$ chỉ gồm các số nguyên $b$ có $b^2<4$, là một tập hữu hạn.
+#098
+1 $C_XY$ gồm những phần tử của $X$ mà không thuộc tập nào?
+2 Khi $Y\subset X$ thì $C_XY=X\setminus Y$.
+3 Viết các phần tử của $X$ rồi gạch đi những phần tử có trong $Y$.
+A Đây chính là $Y$. Phần bù gồm các phần tử không thuộc $Y$.
+B Đây là $X$. Còn phải bỏ các phần tử của $Y$.
+D Phần bù rỗng chỉ khi $Y=X$. Ở đây $X$ còn phần tử không thuộc $Y$.
+#100
+1 Tìm $C_BA$ trước, rồi mới đếm số tập con của nó.
+2 $C_BA=B\setminus A$. Một tập có $n$ phần tử thì có $2^n$ tập con, kể cả $\varnothing$ và chính nó.
+3 Bỏ $0$ và $1$ khỏi $B$, đếm số phần tử còn lại rồi thay vào $2^n$.
+A Đây là số phần tử của $C_BA$. Đề hỏi số tập con. ;; 5-2
+B Đây là số phần tử của $B$. Đề hỏi số tập con của $C_BA$.
+C Bạn mới đếm các tập con khác $\varnothing$ và khác chính nó. Hai tập này cũng thỏa mãn. ;; 2^3-2
+#101
+1 Hai điều kiện cho biết phần nào của $X$? Bạn tách $X$ thành phần nằm trong $A$ và phần nằm ngoài $A$.
+2 $X\setminus A$ là phần của $X$ ngoài $A$. Phần của $X$ trong $A$ là $A\setminus(A\setminus X)$.
+3 $A\setminus X=\{1;3;5\}$ nên các phần tử còn lại của $A$ phải thuộc $X$. Ghép với $\{6;7\}$, có mấy cách?
+B Cả phần trong $A$ và phần ngoài $A$ của $X$ đều đã xác định. Không có chỗ nào để chọn hai cách.
+C Cả phần trong $A$ và phần ngoài $A$ của $X$ đều đã xác định. Không có chỗ nào để chọn.
+D $\{2;4\}$ có $4$ tập con, nhưng $2$ và $4$ đều bắt buộc thuộc $X$. Nếu không, chúng đã nằm trong $A\setminus X$. ;; 2^2
+#102
+1 Vẽ biểu đồ Venn ba hình tròn. Khi cộng ba số học sinh giỏi từng môn, ai bị đếm nhiều lần?
+2 Công thức: $|T\cup L\cup H|=|T|+|L|+|H|-|T\cap L|-|L\cap H|-|T\cap H|+|T\cap L\cap H|$.
+3 Mọi học sinh đều giỏi ít nhất một môn nên vế trái bằng $45$. Giải $45=25+23+20-11-8-9+x$.
+A Thay $x=3$ vào công thức thì vế phải bằng $43$, chưa đủ $45$.
+B Thay $x=4$ vào công thức thì vế phải bằng $44$, chưa đủ $45$.
+D Thay $x=6$ vào công thức thì vế phải bằng $46$, vượt quá $45$.
+#103
+1 Tính riêng $A\cap B$, $A\cup B$ và $A\setminus B$ rồi đối chiếu.
+2 Giao gồm phần tử chung. Hợp gồm mọi phần tử của hai tập. Hiệu $A\setminus B$ bỏ phần tử của $B$ khỏi $A$.
+3 Trong bốn phần tử của $A$, tìm những số cũng có mặt trong $B$.
+B Số $5$ không thuộc $A$ và cũng không thuộc $B$ nên không thể thuộc hợp.
+C $1$ thuộc $A$ nhưng không thuộc $B$ nên $A$ không nằm trong $B$.
+D Đây là $B\setminus A$. Thứ tự của hiệu bị ngược.
+#104
+1 Mỗi học sinh hoặc là nam, hoặc là nữ. Hai tập $T$ và $G$ có phần chung không?
+2 $T$ và $G$ không có phần tử chung, và hợp lại thành cả lớp $H$.
+3 $G\setminus T$ là những bạn nữ, bỏ đi những bạn nam. Bỏ như vậy có mất ai không?
+A Cả lớp chỉ gồm nam và nữ. Khẳng định này đúng.
+B Không ai vừa là nam vừa là nữ. Khẳng định này đúng.
+C Lấy cả lớp bỏ những bạn nam thì còn những bạn nữ. Khẳng định này đúng.
+#105
+1 $X$ phải chứa những phần tử nào? Còn những phần tử nào được tùy ý lấy hoặc bỏ?
+2 $X$ luôn chứa $a,b,c$. Với mỗi phần tử còn lại của $B$, ta chọn lấy hoặc không lấy.
+3 Hai phần tử $d$ và $e$, mỗi phần tử có $2$ cách chọn. Nhân các số cách.
+A Đây là số phần tử của $B$. Đề hỏi số tập $X$.
+B Có hai phần tử được chọn tự do, mỗi phần tử có $2$ cách. Tích $2\cdot2$ nhỏ hơn $6$.
+D Đây là số tập con của tập có ba phần tử. Ở đây chỉ có $d$ và $e$ được chọn tự do. ;; 2^3
+#106,112,117,133,177,186,208
+1 Kí hiệu $\cap$ là giao. Giao gồm những phần tử nào?
+2 Một phần tử thuộc giao khi nó có mặt trong cả hai tập.
+#106
+3 Xét lần lượt các số $1,2,3,4,5$ của $A$. Giữ lại những số cũng có trong $B$.
+B Đây là chính tập $A$. Số $2$ và $4$ không thuộc $B$.
+C Số $6$ và $8$ không thuộc tập nào trong hai tập đã cho.
+D Đây là $A\cup B$. Đề hỏi phần chung.
+#112
+3 Xét lần lượt các phần tử của $Y$ là $1,3,7,4$. Giữ lại những số cũng có trong $X$.
+A Đây là $X\cup Y$. Đề hỏi phần chung.
+B Đây là $X\setminus Y$, các phần tử chỉ thuộc $X$.
+D Đây là $Y\setminus X$, các phần tử chỉ thuộc $Y$.
+#117
+3 Mọi phần tử của $A$ đều thuộc $B$. Khi đó phần chung là tập nào?
+A Số $5$ cũng thuộc cả hai tập nên phải có mặt trong giao.
+B Số $3$ không thuộc $A$, còn số $5$ thuộc cả hai tập mà lại thiếu.
+D Đây là $A\cup B$. Số $3$ không thuộc $A$.
+#133
+3 Mọi phần tử của $X$ đều thuộc $Y$. Khi đó phần chung là tập nào?
+A Số $5$ cũng thuộc cả hai tập nên phải có mặt trong giao.
+B Số $3$ không thuộc $X$, còn số $5$ thuộc cả hai tập mà lại thiếu.
+C Đây là $X\cup Y$. Số $3$ không thuộc $X$.
+#177
+3 Chú ý $-1$ khác $1$ và $-2$ khác $2$. Tìm những số có mặt trong cả hai tập.
+A Đây là $A\cup B$. Đề hỏi phần chung.
+B Đây là $A\setminus B$, các phần tử chỉ thuộc $A$.
+C Đây là $B\setminus A$, các phần tử chỉ thuộc $B$.
+#186
+3 Xét lần lượt các số $1,3,5,7$ của $A$. Giữ lại những số cũng có trong $B$.
+A Đây là $A\cup B$. Đề hỏi phần chung.
+C Đây là $A\setminus B$, các phần tử chỉ thuộc $A$.
+D Đây là $B\setminus A$, các phần tử chỉ thuộc $B$.
+#208
+3 Xét lần lượt các số $-1,1,5$ của $A$. Giữ lại những số cũng có trong $B$.
+A Đây là $B\setminus A$, các phần tử chỉ thuộc $B$.
+B Đây là $A\cup B$. Đề hỏi phần chung.
+C Đây là $A\setminus B$, các phần tử chỉ thuộc $A$.
+#107,113,115,116,120,159,170
+1 Hiệu của hai tập có thứ tự. Bạn bắt đầu từ tập đứng trước.
+2 $A\setminus B$ gồm các phần tử thuộc $A$ mà không thuộc $B$.
+#107
+3 Viết các số $2,4,6,9$ của $A$. Gạch đi những số có trong $B$.
+A Số $1$, $3$ và $5$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+B Đây là $A\cup B$, gồm mọi phần tử của hai tập.
+D Hiệu rỗng khi $A$ nằm trong $B$. Ở đây $A$ còn phần tử không thuộc $B$.
+#113
+3 Viết các số $2,4,6,9$ của $A$. Gạch đi những số có trong $B$.
+A Số $1$, $3$ và $5$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+B Số $1$ và $3$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+D Hiệu rỗng khi $A$ nằm trong $B$. Ở đây $A$ còn phần tử không thuộc $B$.
+#115
+3 Viết các số $0,1,2,3,4$ của $A$. Gạch đi những số có trong $B$.
+A Số $1$ cũng thuộc $A$ và không thuộc $B$ nên phải có mặt.
+C Số $2$ thuộc $B$ nên phải bỏ đi. Số $0$ thì còn thiếu.
+D Số $5$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+#116
+2 $B\setminus A$ gồm các phần tử thuộc $B$ mà không thuộc $A$.
+3 Viết các số $2,3,4,5,6$ của $B$. Gạch đi những số có trong $A$.
+A Số $6$ cũng thuộc $B$ và không thuộc $A$ nên phải có mặt.
+B Đây là $A\setminus B$. Thứ tự của hiệu bị ngược.
+C Đây là $A\cap B$, phần chung của hai tập.
+#120
+2 $X\setminus Y$ gồm các phần tử thuộc $X$ mà không thuộc $Y$.
+3 Viết các số $2,4,6,9$ của $X$. Gạch đi những số có trong $Y$.
+A Số $1$, $3$ và $5$ không thuộc $X$ nên không thể thuộc $X\setminus Y$.
+B Số $1$ và $3$ không thuộc $X$ nên không thể thuộc $X\setminus Y$.
+D Số $1$ không thuộc $X$ nên không thể thuộc $X\setminus Y$.
+#159
+3 Xem $A$ và $B$ có phần tử chung không. Nếu không có thì phải gạch đi bao nhiêu phần tử?
+A Số $3$ và $4$ cũng thuộc $A$ và không thuộc $B$ nên phải có mặt.
+C Đây là $B$. Hiệu $A\setminus B$ chỉ gồm các phần tử của $A$.
+D Đây là $A\cup B$, gồm mọi phần tử của hai tập.
+#170
+3 Xem $A$ và $B$ có phần tử chung không. Nếu không có thì phải gạch đi bao nhiêu phần tử?
+B Phần tử $g$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+C Đây là $B$. Hiệu $A\setminus B$ chỉ gồm các phần tử của $A$.
+D Phần tử $g$ và $h$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+#108
+1 Viết hai tập dưới dạng liệt kê trước. Nhớ $B$ chỉ gồm các số tự nhiên.
+2 $x^2-7x+6=0$ có $a+b+c=0$. Còn $|x|<4$ với $x\in\mathbb{N}$ cho các số $0,1,2,3$.
+3 Tính $A\setminus B$ rồi kiểm tra từng khẳng định. Hiệu $A\setminus B$ luôn lấy phần tử từ tập nào?
+A $B$ có số $0$ mà $A$ thì không, nên $A\cup B$ lớn hơn $A$.
+B Giao bằng hợp chỉ khi hai tập bằng nhau. Ở đây $0$ thuộc $B$ mà không thuộc $A$.
+D $B\setminus A$ có số $0$ nên khác rỗng.
+#109
+1 Trong $25$ bạn chơi bóng đá có cả những bạn chơi hai môn. Bạn tách riêng nhóm này ra.
+2 Số bạn chỉ chơi bóng đá bằng số bạn chơi bóng đá trừ số bạn chơi cả hai môn. Bóng bàn tương tự.
+3 Tính $25-14$ và $23-14$ rồi cộng lại. Số bạn không chơi môn nào không dùng đến.
+A Bạn đã cộng $25$ với $23$. Tổng này đếm cả những bạn chơi hai môn, mỗi bạn hai lần. ;; 25+23
+C Đây là số bạn chơi ít nhất một môn. Còn phải bỏ những bạn chơi cả hai môn. ;; 25+23-14
+D Đây là số lượt đếm của những bạn chơi cả hai môn, tức $2\cdot14$. Đề hỏi những bạn chỉ chơi một môn. ;; 2*14
+#110
+1 Nhớ lại quan hệ bao hàm: $\mathbb{N}^*\subset\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$.
+2 Nếu $A\subset B$ thì $A\cap B=A$ và $A\cup B=B$.
+3 Với mỗi phép giao, hợp, xác định tập nào nằm trong tập nào rồi áp dụng.
+A $\mathbb{R}\setminus\mathbb{Q}$ gồm các số vô tỉ, không phải số tự nhiên.
+B $\mathbb{N}^*\subset\mathbb{N}$ nên hợp là $\mathbb{N}$. Số âm không thuộc hợp này.
+C $\mathbb{N}^*\subset\mathbb{Z}$ nên giao là $\mathbb{N}^*$. Số âm không thuộc giao này.
+#111
+1 Đề hỏi kết quả sai. Vẽ biểu đồ Venn với $A$ nằm trong $B$ rồi kiểm tra từng dòng.
+2 Khi $A\subset B$ thì giao là tập nhỏ, còn hợp là tập lớn.
+3 Thử $A=\{1\}$ và $B=\{1;2\}$. Tính $A\cap B$, $A\cup B$ rồi đối chiếu.
+A Khi $A$ nằm trong $B$ thì phần chung là cả $A$. Kết quả này đúng.
+C Hiệu $A\setminus B$ bằng $A$ khi không phải bỏ phần tử nào, tức là không có phần chung. Kết quả này đúng.
+D Hiệu $B\setminus A$ bằng $B$ khi không phải bỏ phần tử nào, tức là không có phần chung. Kết quả này đúng.
+#114,124
+1 Tính riêng từng hiệu trong ngoặc trước, rồi mới lấy hợp.
+2 $A\setminus B$ gồm phần tử chỉ thuộc $A$. $B\setminus A$ gồm phần tử chỉ thuộc $B$.
+3 Phần chung của hai tập là $\{2;3;4\}$. Bỏ phần này khỏi $A$, bỏ khỏi $B$ rồi gộp hai phần còn lại.
+#114
+B Số $2$ thuộc cả hai tập nên không thuộc hiệu nào.
+C Đây là $A\cap B$, đúng phần phải bỏ đi.
+D Đây mới là $B\setminus A$. Còn phải gộp với $A\setminus B$.
+#124
+B Số $2$ thuộc cả hai tập nên không thuộc hiệu nào.
+C Đây là $A\cap B$, đúng phần phải bỏ đi.
+D Đây mới là $B\setminus A$. Còn phải gộp với $A\setminus B$.
+#118
+1 Viết hai tập dưới dạng liệt kê. Chú ý $A$ lấy số tự nhiên, $B$ lấy số tự nhiên khác $0$.
+2 Tích bằng $0$ khi một thừa số bằng $0$. Giải $2x-x^2=0$ và $2x^2-3x-2=0$ rồi giữ nghiệm tự nhiên.
+3 $B$ gồm các số $n$ có $n^2$ nằm giữa $3$ và $30$. Tìm những nghiệm của $A$ cũng có trong $B$.
+A Thay $x=4$: $2x-x^2=-8$ và $2x^2-3x-2=18$ đều khác $0$ nên $4$ không thuộc $A$.
+C Số $4$ và $5$ thuộc $B$ nhưng không phải nghiệm của phương trình trong $A$.
+D Thay $x=3$: $2x-x^2=-3$ và $2x^2-3x-2=7$ đều khác $0$ nên $3$ không thuộc $A$.
+#119
+1 Hai khoảng $(-\infty;9a)$ và $\left(\dfrac4a;+\infty\right)$ có phần chung khi đầu mút nào nhỏ hơn đầu mút nào?
+2 Điều kiện là $\dfrac4a<9a$. Vì $a<0$ nên khi nhân hai vế với $a$ phải đổi chiều.
+3 Nhân với $a$ được $4>9a^2$, tức $a^2<\dfrac49$. Kết hợp với $a<0$.
+A Thử $a=-\dfrac34$: $9a=-6{,}75$ và $\dfrac4a\approx-5{,}33$. Hai khoảng không có phần chung.
+C Thử $a=-\dfrac23$: $9a=-6$ và $\dfrac4a=-6$. Hai khoảng không có phần chung nên không lấy đầu mút.
+D Thử $a=-0{,}7$: $9a=-6{,}3$ và $\dfrac4a\approx-5{,}71$. Hai khoảng không có phần chung.
+#121
+1 Đề hỏi mệnh đề sai. Vẽ biểu đồ Venn với $A$ nằm trong $B$.
+2 Khi $A\subset B$ thì giao là $A$, hợp là $B$. Hiệu $B\setminus A$ bỏ đi phần nào của $B$?
+3 $A$ khác rỗng và nằm trong $B$. Khi bỏ $A$ khỏi $B$ thì $B$ có mất phần tử nào không?
+A Mọi phần tử của $A$ đều thuộc $B$ nên bỏ hết thì không còn gì. Mệnh đề này đúng.
+B Phần chung của $A$ và $B$ là cả tập $A$. Mệnh đề này đúng.
+D Gộp $A$ vào $B$ không thêm phần tử nào mới. Mệnh đề này đúng.
+#122
+1 Đề hỏi câu sai. Biểu diễn ba tập trên trục số rồi tính $A\cap B$ và $A\cup B$ trước.
+2 $A$ và $B$ có chung đúng một điểm, và phủ kín cả trục số.
+3 Điểm chung của $A$ và $B$ là số nào? Số đó có thuộc $C$ không?
+A $A\cup B=\mathbb{R}$, bỏ $(0;1]$ thì còn đúng hai khoảng này. Câu này đúng.
+C $A\cup B$ đã phủ kín trục số. Câu này đúng.
+D Điểm chung của $A$ và $B$ thuộc $C$ nên bỏ đi thì không còn gì. Câu này đúng.
+#123
+1 So sánh $\sqrt2$ với $\dfrac{\sqrt5}{2}$. Hai tập có phần chung không?
+2 $\sqrt2\approx1{,}41$ và $\dfrac{\sqrt5}{2}\approx1{,}12$. Hai phần $A\cap B$ và $B\setminus A$ gộp lại thành tập nào?
+3 Mỗi phần tử của $B$ hoặc thuộc $A$, hoặc không thuộc $A$. Vậy gộp hai phần thì được lại chính $B$.
+A Các số từ $\dfrac{\sqrt5}{2}$ đến $\sqrt2$ không thuộc tập nào trong hai tập.
+B Đây là tập $A$. Hợp trong đề chỉ gồm các phần tử của $B$.
+C $B$ không lấy đầu mút $\dfrac{\sqrt5}{2}$. Hợp này cũng không được lấy.
+#125,126
+1 Biểu diễn hai tập trên cùng một trục số. Phần của $A$ nằm ngoài $B$ ở bên nào?
+2 $A\setminus B$ gồm các số thuộc $A$ mà không thuộc $B$. Ở đây $B$ bắt đầu ngay sau số $2$.
+#125
+3 Phần còn lại của $A$ đi từ đầu trái của $A$ đến $2$. Số $2$ có thuộc $B$ không?
+B Các số này thuộc cả $A$ và $B$ nên đã bị bỏ đi.
+C Số $0$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+D Số $0$ không thuộc $A$ nên không thể thuộc $A\setminus B$.
+#126
+3 Phần còn lại của $A$ đi từ đầu trái của $A$ đến $2$. Số $2$ có thuộc $B$ không?
+B Đây là $A\cap B$. Đề hỏi phần của $A$ nằm ngoài $B$.
+C Đây là $A\cup B$. Đề hỏi phần của $A$ nằm ngoài $B$.
+D Số $2$ thuộc $A$ và không thuộc $B$ nên phải được lấy.
+#127
+1 Tính $A\setminus B$ trước. Vẽ ba tập trên cùng một trục số.
+2 $B$ bắt đầu từ số $1$ và lấy cả $1$. Vậy $A\setminus B$ gồm các số từ $-2$ đến trước $1$.
+3 Lấy phần chung của $[-2;1)$ với $C$. $C$ có nằm trọn trong tập này không?
+A Đây là tập chỉ gồm hai số $0$ và $1$. Phần chung là cả một nửa khoảng, có số $0{,}5$ chẳng hạn.
+C Số $-1$ không thuộc $C$ nên không thể thuộc phần giao.
+D Số $3$ không thuộc $C$ nên không thể thuộc phần giao.
+#128
+1 Tìm cách viết phần bù của giao theo hai phần bù đã cho, không cần tìm $A$ và $B$.
+2 $C_{\mathbb{R}}(A\cap B)=C_{\mathbb{R}}A\cup C_{\mathbb{R}}B$. Một số không thuộc giao khi nó nằm ngoài ít nhất một tập.
+3 Vẽ $[-3;\sqrt8)$, $(-5;2)$ và $(\sqrt3;\sqrt{11})$ trên trục số. Chúng có nối liền nhau không?
+A Số $3$ thuộc $(\sqrt3;\sqrt{11})$ nên phải thuộc hợp. Khoảng này không chứa số $3$.
+B Hợp chứa cả $[-3;\sqrt8)$ nên không thể rỗng.
+D Đây là phần giao của hai phần bù. Phần bù của giao phải lấy hợp.
+#129
+1 Phần bù gồm mọi số thực không thuộc $[a;a+1)$. Có mấy phần trên trục số?
+2 Đầu mút thuộc $A$ thì không thuộc phần bù, và ngược lại.
+3 $a$ thuộc $A$ còn $a+1$ thì không. Từ đó chọn ngoặc cho từng đầu.
+A $a$ đã thuộc $A$ nên không được lấy trong phần bù.
+C $a$ thuộc $A$ nên không được lấy, còn $a+1$ không thuộc $A$ nên phải được lấy. Cả hai đầu đều sai.
+D $a+1$ không thuộc $A$ nên phải thuộc phần bù.
+#130
+1 Trước hết tìm số bạn giỏi ít nhất một môn. Cả lớp có $40$ bạn, $22$ bạn không giỏi môn nào.
+2 Cộng số bạn giỏi Toán với số bạn giỏi Lý thì những bạn giỏi cả hai môn được đếm hai lần.
+3 Có $40-22$ bạn giỏi ít nhất một môn. Lấy $10+15$ trừ đi số này.
+B Đây là tổng số lượt giỏi. Còn phải trừ số bạn giỏi ít nhất một môn. ;; 10+15
+C Nếu cả $10$ bạn giỏi Toán đều giỏi Lý thì số bạn giỏi ít nhất một môn là $15$. Theo đề, số này là $40-22$.
+D Đây là số bạn giỏi ít nhất một môn. ;; 40-22
+#131,141
+1 Mỗi học sinh có mặt trong ít nhất một nhóm. Khi cộng hai nhóm, ai được đếm hai lần?
+2 Số phần tử của hợp bằng tổng hai nhóm trừ đi phần chung.
+#131
+3 Tổng hai nhóm là $35+15$. So với sĩ số $45$ thì dư ra bao nhiêu?
+B Nếu có $10$ bạn chơi cả hai môn thì sĩ số là $35+15-10=40$, chưa đủ $45$.
+C Chỉ có $15$ bạn chơi bóng chuyền nên không thể có $30$ bạn chơi cả hai môn.
+D Chỉ có $15$ bạn chơi bóng chuyền nên không thể có $25$ bạn chơi cả hai môn.
+#141
+3 Tổng hai nhóm là $15+20$. So với sĩ số $30$ thì dư ra bao nhiêu?
+A Chỉ có $15$ bạn giỏi Hóa nên không thể có $25$ bạn giỏi cả hai môn.
+B Chỉ có $15$ bạn giỏi Hóa nên không thể có $20$ bạn giỏi cả hai môn.
+C Nếu có $10$ bạn giỏi cả hai môn thì sĩ số là $15+20-10=25$, chưa đủ $30$.
+#132,135,139
+1 Mỗi bạn trong nhóm cần tìm thuộc ít nhất một tập. Khi cộng hai tập, ai được đếm hai lần?
+2 Số phần tử của hợp bằng tổng số phần tử hai tập trừ đi số phần tử chung.
+#132
+3 Tính $25+20$ rồi trừ $10$ bạn chơi cả hai môn.
+B Bạn tính lại $25+20-10$. Số $30$ nhỏ hơn kết quả này.
+C Đây là số bạn chơi bóng đá. Còn những bạn chỉ chơi bóng chuyền.
+D Đây là số bạn chơi bóng chuyền. Còn những bạn chỉ chơi bóng đá.
+#135
+3 Tính $30+35$ rồi trừ $20$ bạn giỏi cả hai môn.
+A Có $30-20$ bạn chỉ giỏi Toán. Cộng với $35$ bạn giỏi Hóa thì đã nhiều hơn $40$.
+C Có $30-20$ bạn chỉ giỏi Toán. Cộng với $35$ bạn giỏi Hóa thì ít hơn $50$.
+D Có $30-20$ bạn chỉ giỏi Toán. Cộng với $35$ bạn giỏi Hóa thì ít hơn $55$.
+#139
+3 Tính $15+20$ rồi trừ $10$ bạn được cả hai.
+B Đây là số bạn có hạnh kiểm Tốt. Còn những bạn chỉ có học lực Giỏi.
+C Bạn chưa trừ $10$ bạn được đếm hai lần. ;; 15+20
+D Tổng hai nhóm mới là $15+20=35$. Số bạn cần tìm không thể lớn hơn $35$.
+#134,142
+1 Trước hết tìm số bạn giỏi ít nhất một môn, bằng cách bỏ những bạn không đạt.
+2 Tổng số bạn giỏi hai môn trừ đi số bạn giỏi ít nhất một môn thì được số bạn giỏi cả hai.
+#134
+3 Số bạn giỏi ít nhất một môn là $40-14$. Lấy $15+22$ trừ đi số này.
+A Nếu có $4$ bạn giỏi cả hai môn thì số bạn giỏi ít nhất một môn là $15+22-4=33$. Theo đề, số này là $26$.
+B Đây là hiệu $22-15$. Số bạn giỏi cả hai môn không tính như vậy. ;; 22-15
+D Chỉ có $15$ bạn giỏi Văn nên không thể có $20$ bạn giỏi cả hai môn.
+#142
+3 Số bạn giỏi ít nhất một môn là $45-13$. Lấy $17+25$ trừ đi số này.
+B Đây là số bạn giỏi ít nhất một môn. ;; 45-13
+C Chỉ có $17$ bạn giỏi Văn nên không thể có $30$ bạn giỏi cả hai môn.
+D Nếu có $15$ bạn giỏi cả hai môn thì số bạn giỏi ít nhất một môn là $17+25-15=27$. Theo đề, số này là $32$.
+#136
+1 Tìm số bạn giỏi ít nhất một môn, rồi số bạn giỏi cả hai môn. Sau đó mới tính số bạn chỉ giỏi một môn.
+2 Có $40-5$ bạn giỏi ít nhất một môn. Số bạn giỏi cả hai môn là $30+25$ trừ đi số này.
+3 Số bạn chỉ giỏi một môn bằng số bạn giỏi ít nhất một môn trừ số bạn giỏi cả hai môn.
+A Đây là số bạn giỏi cả hai môn. ;; 30+25-(40-5)
+C Đây là số bạn không giỏi môn nào, hoặc chỉ giỏi riêng môn Văn. Còn nhóm chỉ giỏi Toán.
+D Đây là số bạn chỉ giỏi Toán. Còn nhóm chỉ giỏi Văn. ;; 30-20
+#137,179,189,207,210
+1 Kí hiệu $\cup$ là hợp. Hợp gồm những phần tử nào?
+2 Hợp gồm mọi phần tử của hai tập. Phần tử chung chỉ viết một lần.
+#137
+3 Viết các phần tử của $Y$, rồi thêm phần tử của $X$ chưa có trong $Y$.
+A Phần tử $d$ không thuộc tập nào trong hai tập đã cho.
+B Đây là $X\cap Y$. Hợp còn phải có phần tử $c$.
+C Đây là $Y\setminus X$. Hợp còn phải có $a$ và $b$.
+#179
+3 Viết đủ $1,2,3,4$ rồi thêm những phần tử của $B$ chưa có.
+B Đây là $A\cap B$, phần chung của hai tập.
+C Đây là $A\setminus B$, các phần tử chỉ thuộc $A$.
+D Đây là $B\setminus A$, các phần tử chỉ thuộc $B$.
+#189
+3 Viết đủ $1,3,5$ rồi thêm những phần tử của $Y$ chưa có.
+B Đây là $X\cap Y$, phần chung của hai tập.
+C Đây là $X\setminus Y$, các phần tử chỉ thuộc $X$.
+D Đây là $Y\setminus X$, phần tử chỉ thuộc $Y$.
+#207
+3 Viết đủ các phần tử của $A$, rồi thêm $-2$ và $4$ của $B$. Sắp xếp theo thứ tự tăng dần.
+B Đây là $A\cap B$, phần chung của hai tập.
+C Tập này thiếu $-3$ và $1$, hai phần tử thuộc cả $A$ và $B$.
+D Số $4$ không thuộc $A$. Tập này cũng thiếu nhiều phần tử của $A$ như $-4$ và $0$.
+#210
+3 Viết đủ các phần tử của $A$, rồi thêm những phần tử của $B$ chưa có. Sắp xếp theo thứ tự tăng dần.
+A Đây là $A\cap B$, phần chung của hai tập.
+B Tập này chỉ gồm các phần tử thuộc đúng một trong hai tập. Hợp còn phải có phần chung.
+C Tập này chỉ ghi phần tử nhỏ nhất và lớn nhất. Hợp phải có mọi phần tử của hai tập.
+#138,149,150,151,152
+1 Vẽ biểu đồ Venn ba hình tròn. Khi cộng ba nhóm, phần tử thuộc hai nhóm bị đếm mấy lần?
+2 Công thức: $|A\cup B\cup C|$ bằng tổng ba tập, trừ các giao của từng cặp, rồi cộng lại giao của cả ba.
+#138
+3 Tính $7+5+6-3-4-2+1$.
+A Bạn mới cộng ba nhóm. Những bạn giỏi nhiều môn đã bị đếm lặp. ;; 7+5+6
+C Bạn chưa cộng lại $1$ bạn giỏi cả ba môn. ;; 7+5+6-3-4-2
+D Bạn đã cộng tất cả các số. Các giao của từng cặp phải trừ đi. ;; 7+5+6+3+4+2+1
+#149
+3 Tính $7+5+6-3-4-2+1$.
+A Bạn chưa cộng lại $1$ bạn giỏi cả ba môn. ;; 7+5+6-3-4-2
+B Bạn mới cộng ba nhóm. Những bạn giỏi nhiều môn đã bị đếm lặp. ;; 7+5+6
+D Bạn đã cộng tất cả các số. Các giao của từng cặp phải trừ đi. ;; 7+5+6+3+4+2+1
+#150
+3 Tính $10+10+11-6-4-5+3$.
+B Bạn tính lại từng bước: $31-15$ rồi cộng $3$. Kết quả không phải $18$.
+C Bạn mới cộng ba nhóm. Những bạn giỏi nhiều môn đã bị đếm lặp. ;; 10+10+11
+D Bạn đã cộng tất cả các số. Các giao của từng cặp phải trừ đi. ;; 10+10+11+6+4+5+3
+#151
+3 Tính $10+8+6-5-4-3+1$.
+A Tổng ba nhóm là $24$, các giao từng cặp là $12$. Lấy $24-12$ rồi cộng $1$ thì không ra $14$.
+C Tổng ba nhóm là $24$, các giao từng cặp là $12$. Lấy $24-12$ rồi cộng $1$ thì không ra $15$.
+D Tổng ba nhóm là $24$, các giao từng cặp là $12$. Lấy $24-12$ rồi cộng $1$ thì không ra $16$.
+#152
+3 Tính $18+10+12-3-4-5+2$.
+A Tổng ba nhóm là $40$, các giao từng cặp là $12$. Lấy $40-12$ rồi cộng $2$ thì lớn hơn $25$.
+B Riêng số học sinh giỏi Văn đã là $18$, và còn $10+12-4-3-5+2$ bạn không giỏi Văn. Tổng lớn hơn $20$.
+D Dùng công thức ba tập hợp sẽ ra một số có trong các phương án. Bạn tính lại cẩn thận từng số hạng.
+#140
+1 Tìm số bạn đạt ít nhất một danh hiệu trước. Số bạn còn lại là số cần tìm.
+2 Số bạn đạt ít nhất một danh hiệu bằng $15+20-10$, vì $10$ bạn đã được đếm hai lần.
+3 Lấy sĩ số $45$ trừ đi số bạn vừa tìm được.
+A Đây là số bạn đạt ít nhất một danh hiệu. Đề hỏi những bạn chưa đạt danh hiệu nào. ;; 15+20-10
+C Đây là tổng hai nhóm. Đề hỏi những bạn chưa đạt danh hiệu nào. ;; 15+20
+D Lớp có $20$ học sinh hạnh kiểm Tốt. Vậy số học sinh không đạt danh hiệu nào nhiều nhất là $45-20=25$.
+#143
+1 Tổng của hai số không âm bằng $0$ khi nào?
+2 $|f(x)|\ge0$ và $|g(x)|\ge0$. Tổng bằng $0$ thì cả hai số hạng đều phải bằng $0$.
+3 $x\in H$ khi $f(x)=0$ và $g(x)=0$. Từ “và” ứng với phép toán nào trên tập hợp?
+B Hợp ứng với “$f(x)=0$ hoặc $g(x)=0$”. Chỉ một trong hai bằng $0$ thì tổng chưa chắc bằng $0$.
+C $F\setminus G$ gồm các $x$ có $f(x)=0$ mà $g(x)\ne0$. Khi đó tổng khác $0$.
+D $G\setminus F$ gồm các $x$ có $g(x)=0$ mà $f(x)\ne0$. Khi đó tổng khác $0$.
+#144
+1 $X$ bắt buộc phải chứa những phần tử nào để hợp với $A$ được $B$?
+2 Các số $1,3,4$ không thuộc $A$ nên phải thuộc $X$. Còn $0$ và $2$ đã có trong $A$ nên lấy hay không đều được.
+3 Với mỗi số $0$ và $2$ có $2$ cách chọn: thuộc $X$ hoặc không. Nhân các số cách.
+A Bạn mới xét một trong hai số $0$ và $2$. Mỗi số đều có $2$ cách chọn. ;; 2^1
+B Bạn liệt kê lại: $X$ có thể chứa riêng $0$, riêng $2$, cả hai hoặc không số nào.
+D Đây là số phần tử của $B$. Đề hỏi số tập $X$.
+#145
+1 Đề hỏi mệnh đề sai. Cộng $|A|$ với $|B|$ thì phần tử chung được đếm mấy lần?
+2 $|A|+|B|$ đếm phần chung hai lần, còn $|A\cup B|$ đếm phần chung một lần. Suy ra hiệu của chúng.
+3 Thử $A=\{1;2\}$, $B=\{2;3\}$. Tính $|A|+|B|$, $|A\cup B|$ và $|A\cap B|$ rồi thay vào từng mệnh đề.
+A Khi $A\cap B=\varnothing$ thì $|A\cap B|=0$, hai vế bằng nhau. Mệnh đề này đúng.
+C Thử $A=\{1;2\}$, $B=\{2;3\}$: $2+2=3+1$. Mệnh đề này đúng.
+D Hai tập không có phần tử chung nên không phần tử nào bị đếm lặp. Mệnh đề này đúng.
+#146
+1 Tìm số bạn giỏi ít nhất một môn, rồi mới tính cả lớp.
+2 Số bạn giỏi ít nhất một môn bằng $25+23-14$, vì những bạn giỏi cả hai môn đã được đếm hai lần.
+3 Cộng thêm $6$ bạn không giỏi môn nào.
+A Bạn chưa trừ $14$ bạn được đếm hai lần. ;; 25+23+6
+C Đây là $20$ bạn chỉ giỏi một môn cộng với $6$ bạn không giỏi môn nào. Còn thiếu nhóm giỏi cả hai môn. ;; (25-14)+(23-14)+6
+D Bạn đã cộng tất cả các số. Số bạn giỏi cả hai môn phải trừ đi. ;; 25+23+14+6
+#147
+1 Đề hỏi mệnh đề sai. Thử với ba tập nhỏ cụ thể, có $A$ nằm trong $B$.
+2 Khi $A\subset B$, bỏ $B$ khỏi $C$ thì bỏ nhiều hơn hay ít hơn khi bỏ $A$?
+3 Thử $A=\{1\}$, $B=\{1;2\}$, $C=\{1;2;3\}$. Tính $C\setminus A$ và $C\setminus B$ rồi so sánh.
+A Phần tử thuộc $A$ và $C$ thì cũng thuộc $B$ và $C$. Mệnh đề này đúng.
+C Thêm cùng một tập $C$ vào hai bên thì quan hệ bao hàm giữ nguyên. Mệnh đề này đúng.
+D Đây là tính chất bắc cầu của quan hệ bao hàm. Mệnh đề này đúng.
+#148,153
+1 Chia những bạn thành ba nhóm: chỉ một môn, đúng hai môn và cả ba môn. Gọi số bạn mỗi nhóm bằng một chữ.
+2 Gọi $x$ là số bạn chỉ một môn, $y$ là số bạn đúng hai môn. Khi cộng ba môn, mỗi bạn nhóm $y$ được đếm $2$ lần.
+#148
+3 Có hai phương trình: $x+y+5=45-6$ và $x+2y+3\cdot5=25+20+18$. Giải tìm $x$.
+A Thử $x=15$: phương trình đầu cho $y=19$. Khi đó $x+2y+15=68$, khác $63$.
+C Thử $x=25$: phương trình đầu cho $y=9$. Khi đó $x+2y+15=58$, khác $63$.
+D Thử $x=30$: phương trình đầu cho $y=4$. Khi đó $x+2y+15=53$, khác $63$.
+#153
+3 Có hai phương trình: $x+y+5=45-7$ và $x+2y+3\cdot5=25+20+15$. Giải tìm $x$.
+A Thử $x=20$: phương trình đầu cho $y=13$. Khi đó $x+2y+15=61$, khác $60$.
+B Đây là sĩ số cả lớp. Trong lớp còn có bạn không tham gia môn nào.
+C Đây là số bạn tham gia ít nhất một môn, gồm cả những bạn tham gia nhiều môn. ;; 45-7
+#154,163
+1 Mỗi tập con có một phần tử được tạo bằng cách chọn mấy phần tử của $X$?
+2 Mỗi phần tử $a$ của $X$ cho đúng một tập con $\{a\}$.
+3 Liệt kê các tập con có một phần tử rồi đếm. Không tính $\varnothing$ và chính tập $X$.
+#154
+A Đây là số tất cả tập con của $X$, kể cả $\varnothing$ và $X$. ;; 2^2
+C $5$ là một phần tử của $X$, không phải số tập con.
+D $X$ chỉ có hai phần tử nên không thể có ba tập con một phần tử.
+#163
+A Đây là số tất cả tập con của $X$, kể cả $\varnothing$ và $X$. ;; 2^2
+C $X$ chỉ có hai phần tử nên không thể có năm tập con một phần tử.
+D $X$ chỉ có hai phần tử nên không thể có ba tập con một phần tử.
+#155
+1 Kí hiệu $\cap$ là giao. Hai tập này có chữ cái nào chung không?
+2 Giao gồm các phần tử thuộc cả hai tập. Không có phần tử chung thì giao là $\varnothing$.
+3 So sánh từng chữ cái của $A$ với $B$. Tập $\varnothing$ có bao nhiêu phần tử?
+A Đây là số phần tử của $A\cup B$. ;; 3+2
+C Đây là số phần tử của $A$. Các phần tử này không thuộc $B$.
+D Đây là số phần tử của $B$. Các phần tử này không thuộc $A$.
+#156,164
+1 Biểu diễn hai khoảng trên cùng một trục số. Phần nào được phủ bởi cả hai?
+2 Số $x$ thuộc giao khi thỏa mãn cả hai điều kiện: một điều kiện chặn trên, một điều kiện chặn dưới.
+#156
+3 Viết gộp $x<3$ và $x>1$ thành một bất đẳng thức kép. Hai đầu mút có được lấy không?
+A Cả hai khoảng đều dùng ngoặc tròn nên không lấy đầu mút.
+B Số $4$ không thuộc $(-\infty;3)$ nên không thuộc giao.
+D Số $0$ không thuộc $(1;+\infty)$ nên không thuộc giao.
+#164
+3 Viết gộp $x<7$ và $x>-5$ thành một bất đẳng thức kép. Hai đầu mút có được lấy không?
+A Cả hai khoảng đều dùng ngoặc tròn nên không lấy đầu mút.
+B Số $8$ không thuộc $(-\infty;7)$ nên không thuộc giao.
+D Số $-6$ không thuộc $(-5;+\infty)$ nên không thuộc giao.
+#167
+1 Biểu diễn hai tập trên cùng một trục số. Phần nào được phủ bởi cả hai?
+2 Số $x$ thuộc giao khi thỏa mãn cả $x\le4$ và $x\ge-1$.
+3 Viết gộp hai điều kiện thành một bất đẳng thức kép. Hai đầu mút có được lấy không?
+B Số $5$ không thuộc $(-\infty;4]$ nên không thuộc giao.
+C Cả hai tập đều lấy đầu mút của mình, và mỗi đầu cũng thuộc tập kia. Hai đầu mút phải được lấy.
+D Số $-2$ không thuộc $[-1;+\infty)$ nên không thuộc giao.
+#157
+1 Tập con của $A$ chỉ được chứa phần tử của $A$. Bạn kiểm tra từng phần tử.
+2 Chỉ cần một phần tử không thuộc $A$ là tập đó không phải tập con của $A$.
+3 $A$ gồm các số nguyên từ $-2$ đến $4$. Tìm trong mỗi phương án số nào nằm ngoài phạm vi này.
+B Số $5$ không thuộc $A$.
+C Số $-3$ không thuộc $A$.
+D Số $5$ không thuộc $A$.
+#165
+1 $A$ là tập con của $X$ khi mọi phần tử của $A$ đều thuộc $X$.
+2 Lần lượt kiểm tra $1,2,3,4$ có mặt trong từng phương án hay không.
+3 Chỉ cần thiếu một số trong $1,2,3,4$ là loại phương án đó.
+A Tập này thiếu số $1$ và số $3$.
+C Tập này thiếu số $4$.
+D Tập này thiếu số $2$. Nó lại là tập con của $A$.
+#158,166
+1 $A\cap B=\varnothing$ cho biết hai tập có phần tử chung không?
+2 Hai tập không có phần tử chung thì $|A\cup B|=|A|+|B|$.
+#158
+3 Thay $|A|=8$ và $|B|=10$ vào công thức.
+A Bạn đã nhân hai số phần tử. Hợp thì phải cộng. ;; 8*10
+C Hai tập có $8$ và $10$ phần tử, không có phần tử chung. Tổng của chúng nhỏ hơn $20$.
+D Đây là hiệu $10-8$. Hợp phải có ít nhất $10$ phần tử. ;; 10-8
+#166
+3 Thay $|A\cup B|=17$ và $|A|=12$ vào công thức rồi tìm $|B|$.
+B Thử lại: $12+8=20$, khác $17$.
+C Thử lại: $12+11=23$, khác $17$.
+D Bạn đã cộng $17$ với $12$. Tập $B$ nằm trong $A\cup B$ nên không thể có nhiều hơn $17$ phần tử. ;; 17+12
+#160,171
+1 Tìm $A\cup B$ trước. Phần bù của $B$ trong $A\cup B$ là phần nào còn lại?
+2 $C_{A\cup B}B=(A\cup B)\setminus B$. Bỏ hết $B$ ra khỏi hợp thì chỉ còn phần của $A$ nằm ngoài $B$.
+#160
+3 Phần còn lại đi từ $-7$ đến $-4$. Số $-4$ có thuộc $B$ không? Từ đó chọn ngoặc.
+B $B=(-4;5)$ không lấy $-4$, mà $-4$ thuộc $A$. Đầu này phải được lấy.
+C $A\cup B$ có số $-5$ không thuộc $B$ nên phần bù khác rỗng.
+D Đây là tập $A$. Phần của $A$ nằm trong $B$ phải bỏ đi.
+#171
+3 Phần còn lại đi từ $-7$ đến $-3$. Số $-3$ có thuộc $B$ không? Từ đó chọn ngoặc.
+B $B$ bắt đầu sau $-3$. Các số từ $-4$ đến $-3$ thuộc $A$ mà không thuộc $B$ nên phải được lấy.
+C $A\cup B$ có số $-5$ không thuộc $B$ nên phần bù khác rỗng.
+D Đây là tập $A$. Phần của $A$ nằm trong $B$ phải bỏ đi.
+#161,172
+1 Phần bù gồm mọi số thực không thuộc $A$. Trên trục số có mấy phần như vậy?
+2 Đầu mút không thuộc $A$ thì thuộc phần bù. Đầu mút thuộc $A$ thì không thuộc phần bù.
+#161
+3 Số $2$ không thuộc $A$, số $6$ thuộc $A$. Từ đó chọn ngoặc cho từng đầu.
+A Hai đầu mút bị ngược: $2$ không thuộc $A$ nên phải được lấy, $6$ thuộc $A$ nên không được lấy.
+B Còn thiếu các số lớn hơn $6$, chúng cũng không thuộc $A$.
+D Còn thiếu các số nhỏ hơn hoặc bằng $2$, chúng cũng không thuộc $A$.
+#172
+3 Số $1$ không thuộc $A$, số $5$ thuộc $A$. Từ đó chọn ngoặc cho từng đầu.
+A Hai đầu mút bị ngược: $1$ không thuộc $A$ nên phải được lấy, $5$ thuộc $A$ nên không được lấy.
+B Còn thiếu các số lớn hơn $5$, chúng cũng không thuộc $A$.
+D Còn thiếu các số nhỏ hơn hoặc bằng $1$, chúng cũng không thuộc $A$.
+#162,173
+1 Đếm số nguyên trong từng tập trước. Chú ý những đầu mút không được lấy.
+2 Hai tập không có phần chung nên số phần tử nguyên của hợp bằng tổng của hai tập.
+#162
+3 $A$ có các số nguyên từ $0$ đến $4$. $B$ có các số nguyên từ $6$ đến $8$. Đếm rồi cộng.
+A Bạn đã tính cả số $5$. Số này không thuộc $A$ và cũng không thuộc $B$. ;; 5+1+3
+C Các số nguyên từ $0$ đến $9$ có $10$ số, nhưng $5$ và $9$ không thuộc tập nào. ;; 9-0+1
+D Từ $0$ đến $9$ chỉ có $10$ số nguyên. Kết quả không thể là $11$.
+#173
+3 $A$ có các số nguyên từ $1$ đến $3$. $B$ có các số nguyên từ $6$ đến $7$. Đếm rồi cộng.
+A Bạn xem lại các số $4$, $5$ và $8$. Không số nào trong đó thuộc $A$ hoặc $B$.
+C Từ $1$ đến $7$ có $7$ số nguyên, nhưng $4$ và $5$ không thuộc tập nào. ;; 7-1+1
+D Từ $1$ đến $8$ chỉ có $8$ số nguyên. Kết quả không thể là $10$.
+#168
+1 Viết hai tập dưới dạng liệt kê trước. Chú ý chỉ lấy số nguyên.
+2 $4x^2<9$ nghĩa là $|x|<1{,}5$. Tích bằng $0$ khi $x-x^2=0$ hoặc $x^2-3x-4=0$.
+3 Tìm các số nguyên của $A$, các nghiệm nguyên của $B$ rồi gộp lại, không viết lặp.
+A Tập này thiếu nhiều phần tử, chẳng hạn $0$ thỏa mãn $4\cdot0^2<9$.
+B Số $1$ cũng thỏa mãn $4\cdot1^2<9$ nên phải có mặt.
+C Đây là $A$. Phương trình $x^2-3x-4=0$ của $B$ còn một nghiệm lớn hơn $1$.
+#169
+1 Tìm tập $(C_UA)\cap B$ trước, rồi mới đếm số tập con của nó.
+2 $(C_UA)\cap B$ gồm các phần tử của $B$ không thuộc $A$. Tập có $n$ phần tử thì có $2^n$ tập con.
+3 Bỏ khỏi $B$ các số $6$ và $8$ của $A$. Đếm số phần tử còn lại rồi thay vào $2^n$.
+A Đây là số phần tử của tập đó. Đề hỏi số tập con. ;; 4-2
+C Tập có $n$ phần tử có $2^n$ tập con. $6$ không phải lũy thừa của $2$.
+D Tập này chỉ có hai phần tử. $8$ là số tập con của tập có ba phần tử. ;; 2^3
+#174,199
+1 Biến $x$ chạy trên các số tự nhiên. Đừng quên giá trị nhỏ nhất của $x$.
+#174
+2 Phần tử của $A$ là $x-1$, không phải $x$. Mỗi giá trị của $x$ cho một phần tử.
+3 Cho $x$ lần lượt bằng $0,1,2,3,4$ rồi tính $x-1$.
+A Đây là các giá trị của $x$. Phần tử của $A$ là $x-1$.
+B Với $x=0$ thì $x-1=-1$, một phần tử của $A$ mà tập này không có.
+C Tập này thiếu phần tử ứng với $x=0$.
+#199
+2 Phần tử của $A$ là $x+1$, không phải $x$. Mỗi giá trị của $x$ cho một phần tử.
+3 Cho $x$ lần lượt bằng $0,1,2,3,4,5$ rồi tính $x+1$.
+A Tập này thiếu phần tử ứng với $x=5$.
+B $x\ge0$ nên $x+1\ge1$. Số $0$ không thuộc $A$.
+C Đây là các giá trị của $x$. Phần tử của $A$ là $x+1$.
+#175
+1 Tập $X$ chỉ có số dương. Khái niệm “ước” có gồm số âm không?
+2 $-1$ cũng là ước của $12$ vì $12=(-1)\cdot(-12)$. Muốn chỉ lấy số dương thì phải nói rõ.
+3 Kiểm tra số $12$ là ước của số nào, và cách mô tả nào loại được các số âm.
+A $24$ và $8$ cũng là ước của $24$ nhưng không có trong $X$.
+B Các ước âm như $-1$ và $-2$ cũng là ước của $12$ nhưng không có trong $X$.
+D $4$ và $12$ không phải là ước của $6$.
+#178
+1 Phương trình $x^2+x+1=0$ có nghiệm thực không? Tính $\Delta$.
+2 $\Delta=1^2-4\cdot1\cdot1$. Tập không có phần tử nào gọi là gì?
+3 Xét dấu của $\Delta$. Phân biệt $\varnothing$ với $\{\varnothing\}$, tập này có một phần tử.
+A $X$ là một tập hợp, không phải một số. Hơn nữa $0^2+0+1=1$, khác $0$.
+B Thay $x=0$: $0^2+0+1=1$, khác $0$. Số $0$ không phải nghiệm.
+D $\{\varnothing\}$ là tập có một phần tử. Ở đây $X$ không có phần tử nào.
+#180
+1 Liệt kê $A$ trước. Số tự nhiên nhỏ hơn $6$ gồm những số nào?
+2 $C_AB=A\setminus B$: lấy $A$ bỏ đi các phần tử của $B$. Kí hiệu viết tập lớn ở chỉ số dưới.
+3 $A=\{0;1;2;3;4;5\}$. Gạch đi $1$ và $2$.
+A Số $6$ không thuộc $A$ vì $A$ chỉ lấy $n<6$. Kí hiệu cũng bị ngược.
+C Số $0$ cũng là số tự nhiên nhỏ hơn $6$ mà ở đây bị thiếu. Kí hiệu cũng bị ngược.
+D Số $6$ không thuộc $A$, còn số $0$ thuộc $A$ mà lại thiếu.
+#181
+1 Chú ý $x\in\mathbb{R}$. Giữa hai số nguyên còn vô số số thực khác.
+2 $|x|<a$ với $a>0$ tương đương $-a<x<a$.
+3 Viết $|x|<3$ thành bất đẳng thức kép rồi chuyển sang kí hiệu khoảng. Đầu mút có được lấy không?
+A Tập này chỉ gồm các số nguyên. Số $0{,}5$ cũng thỏa mãn $|x|<3$.
+B Tập này chỉ gồm các số nguyên, và $|3|=3$ không nhỏ hơn $3$.
+D Tập này chỉ gồm vài số tự nhiên. Số $-1$ cũng thỏa mãn $|x|<3$.
+#182,188
+1 $x$ là số tự nhiên. Số tự nhiên nhỏ nhất là số nào?
+2 Dấu $\le$ lấy cả đầu mút. Liệt kê từng số tự nhiên thỏa mãn điều kiện.
+#182
+3 Bắt đầu từ $0$, viết lần lượt cho đến $4$.
+B Đoạn $[0;4]$ gồm mọi số thực từ $0$ đến $4$, kể cả $0{,}5$. Đề chỉ lấy số tự nhiên.
+C Tập này chỉ ghi hai đầu. Các số $1,2,3$ cũng thỏa mãn.
+D Các số âm không phải là số tự nhiên.
+#188
+3 Bắt đầu từ $0$, viết lần lượt cho đến $5$.
+A Số $0$ cũng là số tự nhiên và nhỏ hơn $5$.
+B Thiếu số $0$ và số $5$. Dấu $\le$ lấy cả $5$.
+D Thiếu số $5$. Dấu $\le$ lấy cả $5$.
+#183
+1 $M$ gồm các số tự nhiên từ $0$ đến $3$. Tập nền phải chứa số $0$ và không chứa số âm.
+2 $x^2\le9$ tương đương $-3\le x\le3$. Kết hợp với tập nền để biết những số nào được lấy.
+3 Liệt kê các phần tử của từng phương án, rồi so với $M$.
+A $\mathbb{R}$ gồm mọi số thực. Các số $0{,}5$ và $-1$ cũng thỏa mãn $x\le3$.
+B $\mathbb{N}^*$ không có số $0$, trong khi $0\in M$.
+D $\mathbb{Z}$ có cả số âm. Các số $-1,-2,-3$ cũng thỏa mãn $x^2\le9$.
+#184,194
+1 Mỗi tập con được tạo bằng cách quyết định lấy hay không lấy từng phần tử.
+2 Mỗi phần tử có $2$ cách chọn. Tập có $n$ phần tử thì có $2^n$ tập con, kể cả $\varnothing$ và chính nó.
+#184
+3 Đếm số phần tử của $A$ rồi thay vào $2^n$.
+A Tập có $n$ phần tử có $2^n$ tập con. $2$ là số tập con của tập có một phần tử.
+B Đây là số phần tử của $A$. Đề hỏi số tập con.
+C Bạn đã lấy $2\cdot4$. Phải tính $2$ mũ $4$. ;; 2*4
+#194
+3 Đếm số phần tử của $X$ rồi thay vào $2^n$.
+A Tập có $n$ phần tử có $2^n$ tập con. $4$ là số tập con của tập có hai phần tử. ;; 2^2
+B Bạn đã lấy $2\cdot3$. Phải tính $2$ mũ $3$. ;; 2*3
+D $12$ không phải lũy thừa của $2$ nên không thể là số tập con của một tập hữu hạn.
+#185
+1 Viết $C$ và $D$ dưới dạng liệt kê. Chú ý hai đầu không được lấy.
+2 Hai tập bằng nhau khi có đúng các phần tử như nhau.
+3 $C$ gồm các số tự nhiên lớn hơn $4$ và nhỏ hơn $8$. So với $A$ và $B$.
+A $5$ thuộc $A$ mà không thuộc $B$.
+C $8$ thuộc $B$ nhưng không thuộc $C$ vì $C$ chỉ lấy $x<8$.
+D $D$ gồm $2,3,4$. Không có phần tử nào chung với $A$.
+#187
+1 Mỗi chữ cái trong ngoặc nhọn là một phần tử của tập hợp.
+2 Các phần tử được ngăn cách bởi dấu chấm phẩy. Không có phần tử nào viết lặp.
+3 Đếm lần lượt từ $a$ đến $e$.
+A Bạn đếm lại từ $a$ đến $e$. Phần tử thứ sáu sẽ là $f$, không có trong tập.
+B Dừng ở $3$ thì mới đến $c$. Còn $d$ và $e$.
+C Dừng ở $4$ thì mới đến $d$. Còn $e$.
+#190,209
+1 Đọc từng dấu bất đẳng thức. Dấu nào lấy đầu mút, dấu nào không?
+2 Dấu $<$ ứng với ngoặc tròn, dấu $\le$ ứng với ngoặc vuông.
+#190
+3 Bên trái là $0<x$, bên phải là $x\le2$. Ghép hai loại ngoặc tương ứng.
+A Dấu $<$ ở bên trái không lấy số $0$.
+C Hai loại ngoặc bị đổi chỗ. Số $0$ không được lấy còn số $2$ được lấy.
+D Dấu $\le$ ở bên phải lấy cả số $2$.
+#209
+3 Cả hai bên đều là dấu $<$. Chọn ngoặc cho từng đầu, chú ý đây là tập các số thực.
+A Dấu $<$ ở bên trái không lấy số $-3$.
+C Cả hai đầu đều là dấu $<$ nên không lấy $-3$ và $1$.
+D Tập này chỉ có hai số, trong khi điều kiện lấy mọi số thực nằm giữa. Hai số ấy lại không được lấy.
+#191
+1 Viết hai tập dưới dạng liệt kê trước. $B$ chỉ lấy số nguyên.
+2 $x^2-2x=0$ viết thành $x(x-2)=0$. Còn $1<|x|\le2$ với $x$ nguyên cho $|x|=2$.
+3 $B$ gồm cả số âm và số dương có giá trị tuyệt đối bằng $2$. Bỏ các phần tử của $B$ khỏi $A$.
+A Đây là $A\cup B$. Đề hỏi hiệu.
+B $2$ thuộc cả $A$ và $B$ nên bị bỏ đi. Đây là $A\cap B$.
+D $-2$ không phải nghiệm của $x^2-2x=0$ nên không thuộc $A$. Đây là $B\setminus A$.
+#192
+1 Biểu diễn hai tập trên cùng một trục số. Phần nào được phủ bởi cả hai?
+2 Đầu trái của giao là số lớn hơn trong $-5$ và $1$. Đầu phải do $A$ quyết định.
+3 Xét từng đầu mút: $1$ có thuộc $B$ không, $3$ có thuộc $A$ không? Từ đó chọn ngoặc.
+A Đây là phần của $A$ nằm ngoài $B$.
+C $3$ không thuộc $A$ nên không được lấy.
+D Đây là $A\cup B$. Đề hỏi phần chung.
+#195
+1 Tập có $n$ phần tử thì có $2^n$ tập con. Khi nào $2^n=1$?
+2 Mọi tập hợp đều có tập con là tập rỗng và chính nó. Hai tập này trùng nhau khi nào?
+3 Chú ý: tập có một phần tử là tập rỗng thì vẫn có một phần tử. Đếm số phần tử của từng phương án.
+B Tập này có một phần tử nên có hai tập con: $\varnothing$ và chính nó.
+C Tập này có một phần tử là $\varnothing$ nên có hai tập con.
+D Tập này có hai phần tử nên có bốn tập con.
+#196
+1 Đề hỏi mệnh đề sai. Phân biệt kí hiệu $\in$ (phần tử thuộc tập hợp) với $\subset$ (tập con).
+2 $\varnothing$ là tập con của mọi tập hợp. Mỗi tập hợp là tập con của chính nó.
+3 Tập rỗng có chứa phần tử nào không? Tìm phương án nói điều ngược lại.
+A Mỗi tập hợp là tập con của chính nó. Mệnh đề này đúng.
+B Tập rỗng là tập con của mọi tập hợp. Mệnh đề này đúng.
+D Tập rỗng là tập con của mọi tập hợp, kể cả chính nó. Mệnh đề này đúng.
+#197
+1 $\sqrt5$ là một số, $\mathbb{Q}$ là một tập hợp. Quan hệ giữa phần tử và tập hợp dùng kí hiệu nào?
+2 $\in$ và $\notin$ dùng giữa phần tử với tập hợp. $\subset$ dùng giữa hai tập hợp.
+3 “Không phải là số hữu tỉ” nghĩa là không thuộc $\mathbb{Q}$. Chọn kí hiệu có dấu gạch chéo phù hợp.
+A Dấu $\ne$ dùng để so sánh hai số hoặc hai tập hợp, không dùng giữa số với tập hợp.
+B Kí hiệu này dùng giữa hai tập hợp, mà $\sqrt5$ là một số.
+D Kí hiệu này dùng giữa hai tập hợp. Nó cũng không diễn tả ý “không phải”.
+#198
+1 Liệt kê các số nguyên dương nhỏ hơn $10$ và chia hết cho $3$.
+2 $\mathbb{N}^*$ không có số $0$. Dấu $<$ không lấy số $10$.
+3 Bắt đầu từ $3$, mỗi lần cộng thêm $3$, dừng trước $10$. Đếm số các số viết được.
+A Bạn đã tính cả số $0$ chăng? $\mathbb{N}^*$ không có số $0$, nên chỉ còn các bội dương nhỏ hơn $10$.
+C Các bội dương của $3$ tiếp theo là $12$ và $15$, đều lớn hơn $10$.
+D Bạn viết lại dãy bắt đầu từ $3$: sau $6$ vẫn còn một bội của $3$ nhỏ hơn $10$.
+#200
+1 Mỗi phần tử của $M$ là một cặp số tự nhiên. Tổng hai số tự nhiên bằng $1$ thì mỗi số có thể là gì?
+2 $(0;1)$ và $(1;0)$ là hai cặp khác nhau vì có thứ tự.
+3 Cho $x$ lần lượt bằng $0$ và $1$ rồi tìm $y$. Đếm số cặp.
+A Thử $x=0$ thì $y=1$ thỏa mãn. Vậy $M$ khác rỗng.
+B Đổi chỗ $x$ và $y$ được một cặp khác, vì cặp số có thứ tự.
+D Khi $x\ge2$ thì $y$ âm, không phải số tự nhiên. $x$ chỉ có hai giá trị.
+#201
+1 Phần tử của $A$ là $x^2+1$, không phải $x$. $x$ chạy trên các số tự nhiên nào?
+2 $x$ nhận các giá trị từ $0$ đến $5$. Mỗi giá trị cho một phần tử.
+3 Thay lần lượt $x=0,1,2,3,4,5$ vào $x^2+1$.
+A Đây là các giá trị của $x$. Phần tử của $A$ là $x^2+1$.
+C Tập này thiếu phần tử ứng với $x=0$.
+D Đây là các giá trị của $x^2$. Còn phải cộng thêm $1$.
+#202,205
+1 $x^2$ và $y^2$ đều không âm. Tổng của chúng có thể nhỏ hơn $0$ không?
+2 $x^2+y^2\ge0$ với mọi $x$ và $y$. Vậy điều kiện chỉ còn $x^2+y^2=0$.
+#202
+3 Tổng hai số không âm bằng $0$ khi cả hai bằng $0$. Có mấy cặp $(x;y)$ như vậy?
+A Cặp $(0;0)$ thỏa mãn vì $0^2+0^2=0\le0$. Vậy $M$ khác rỗng.
+C Chỉ cần $x$ hoặc $y$ khác $0$ là $x^2+y^2>0$. Không có cặp thứ hai.
+D Chỉ cần $x$ hoặc $y$ khác $0$ là $x^2+y^2>0$. Không thể có vô số cặp.
+#205
+3 Tìm số phần tử của $M$, rồi dùng công thức: tập có $n$ phần tử có $2^n$ tập con.
+A Mọi tập hợp đều có ít nhất một tập con là $\varnothing$.
+B Đây là số phần tử của $M$, hoặc số tập con của tập rỗng. $M$ có phần tử $(0;0)$ nên còn tập con khác.
+D $M$ là tập hữu hạn nên số tập con cũng hữu hạn.
+#203
+1 Vẽ bốn vòng lồng nhau theo thứ tự đề cho.
+2 Quan hệ bao hàm có tính bắc cầu: $A\subset B$ và $B\subset C$ thì $A\subset C$.
+3 $E$ nằm trong $F$, $F$ nằm trong $G$, $G$ nằm trong $K$. Tập trong cùng so với tập ngoài cùng thì sao?
+A Đề cho $F\subset G$. Chiều ngược lại chỉ đúng khi hai tập bằng nhau.
+B Đề cho $G\subset K$. Chiều ngược lại chỉ đúng khi hai tập bằng nhau.
+C Lấy $E=\{1\}$, $F=\{1;2\}$ và $G=\{1;2;3\}$ thì ba tập khác nhau mà vẫn thỏa mãn đề.
+#204
+1 Đề hỏi mệnh đề sai. Vẽ hai tập trên cùng một trục số rồi kiểm tra từng phương án.
+2 Với hiệu $A\setminus B$, đầu mút thuộc $B$ thì phải bỏ đi.
+3 Kiểm tra kĩ đầu mút $2$ và $4$: mỗi số thuộc tập nào, có bị bỏ đi trong từng hiệu không?
+A Phần chung đi từ $2$ đến $4$, hai đầu đều thuộc cả hai tập. Mệnh đề này đúng.
+B Hợp đi từ $-3$ (không lấy) đến $6$ (có lấy). Mệnh đề này đúng.
+D $4$ thuộc $A$ nên bị bỏ khỏi $B$, $6$ thì được giữ. Mệnh đề này đúng.
+#206
+1 Tập rỗng khi không có số nào trong tập nền thỏa mãn điều kiện. Bạn giải từng phương trình.
+2 Tìm nghiệm rồi kiểm tra nghiệm có thuộc tập nền $\mathbb{Z}$, $\mathbb{Q}$ hay $\mathbb{R}$ không.
+3 Với phương trình bậc hai, tính $\Delta$. Nếu $\Delta$ dương mà không phải số chính phương thì nghiệm là số vô tỉ.
+A $7\cdot1^2-8\cdot1+1=0$ nên $x=1$ thuộc tập này.
+B $|0|=0<1$ nên $0$ thuộc tập này.
+C $1^2-5\cdot1+4=0$ nên $x=1$ thuộc tập này.
+#099
+1 Phần gạch sọc nằm trong những hình tròn nào? Có nằm trong hình tròn $C$ không?
+2 “Nằm trong cả hai” ứng với phép giao. “Bỏ đi phần thuộc $C$” ứng với phép hiệu.
+3 Lấy phần chung của $A$ và $B$, rồi bỏ phần thuộc $C$.
+A $A\cup B$ gồm toàn bộ hai hình tròn, rộng hơn nhiều so với phần gạch sọc.
+C $A\setminus B$ là phần của $A$ nằm ngoài $B$. Phần đó không được gạch sọc.
+D $\cup\,C$ thêm cả hình tròn $C$, trong khi $C$ không được gạch sọc.

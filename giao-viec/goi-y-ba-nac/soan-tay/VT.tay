@@ -1,0 +1,1543 @@
+#001,026
+1 Mỗi vectơ cần một điểm đầu và một điểm cuối khác nhau. Đổi chỗ hai điểm ấy có được vectơ mới không?
+2 Hai vectơ $\v{AB}$ và $\v{BA}$ ngược hướng nên là hai vectơ khác nhau. Vì vậy phải tính cả thứ tự.
+3 Chọn điểm đầu: có $3$ cách. Với mỗi điểm đầu, đếm số cách chọn điểm cuối trong các điểm còn lại rồi nhân.
+#001
+A Đây là số đoạn thẳng. Mỗi đoạn thẳng cho hai vectơ ngược hướng nhau. ;; 3*2/2
+C Bạn đã tính cả ba vectơ-không $\v{AA},\v{BB},\v{CC}$. Đề chỉ đếm vectơ khác vectơ-không. ;; 3*3
+D Từ mỗi điểm chỉ vẽ được hai vectơ đến hai điểm còn lại. Ba điểm không thể cho tới $12$ vectơ.
+#026
+A Đây là số cạnh của tam giác. Mỗi cạnh cho hai vectơ ngược hướng nhau. ;; 3*2/2
+C Số vectơ phải chẵn, vì mỗi vectơ $\v{AB}$ đi cùng một vectơ $\v{BA}$. Bạn liệt kê tiếp từ đỉnh $C$ xem.
+D Bạn đã tính cả ba vectơ-không. Đề chỉ đếm vectơ khác vectơ-không. ;; 3*3
+#002
+1 Hai vectơ bằng nhau phải cùng độ dài và cùng hướng. Bạn vẽ hình bình hành rồi đánh dấu mũi tên trên hai cạnh đối.
+2 Trong hình bình hành $ABCD$, đi từ $A$ đến $B$ cùng chiều với đi từ đỉnh kề $A$ đến đỉnh kề $B$.
+3 Đỉnh kề với $A$ trên cạnh bên là $D$, đỉnh kề với $B$ là $C$. Từ đó chọn cách đọc đúng thứ tự hai chữ.
+A Hai cạnh này song song và bằng nhau, nhưng $\v{CD}$ đi ngược chiều với $\v{AB}$.
+C Hai cạnh này song song và bằng nhau, nhưng $\v{CB}$ đi ngược chiều với $\v{AD}$.
+D $AC$ và $BD$ là hai đường chéo, chúng cắt nhau. Hai vectơ này không cùng phương.
+#003
+1 Độ dài của $\v{AM}$ chính là độ dài đoạn $AM$. Trong tam giác đều, đường trung tuyến còn là đường gì?
+2 $AM$ vuông góc với $BC$ tại $M$. Tam giác $AMB$ vuông tại $M$, có $AB=2$ và $MB=1$.
+3 Dùng định lí Pythagore: $AM=\sqrt{AB^2-MB^2}=\sqrt{2^2-1^2}$.
+B Đây là độ dài cạnh $AB$. Đường cao $AM$ phải ngắn hơn cạnh $AB$.
+C Đây là độ dài $MB$, bằng nửa cạnh $BC$. Đề hỏi $AM$. ;; 2/2
+D Bạn đã cộng hai bình phương. $AB$ là cạnh huyền nên phải trừ. ;; sqrt(2^2+1^2)
+#004
+1 Bạn thử tìm một phản ví dụ cho từng câu. Câu nào không có phản ví dụ thì đúng.
+2 Hai vectơ cùng phương có thể ngược hướng. Hai đường thẳng song song vẫn cho các vectơ cùng phương.
+3 Nhớ lại quy ước trong sách giáo khoa về phương và hướng của vectơ $\vec 0$.
+A Hai vectơ cùng độ dài có thể khác hướng. Trong hình vuông $ABCD$, $\v{AB}$ và $\v{AD}$ là một ví dụ.
+B Hai vectơ $\v{AB}$ và $\v{BA}$ cùng phương nhưng ngược hướng.
+D Hai đường thẳng $AB$ và $CD$ có thể song song. Khi đó bốn điểm không thẳng hàng.
+#005
+1 Bạn tính lại từng bước. Đặc biệt, so sánh tọa độ của $\v{AB}$ và $\v{BA}$.
+2 Hai vectơ bằng nhau khi hoành độ bằng nhau và tung độ bằng nhau.
+3 Kiểm tra: tọa độ của $\v{AB}$ lấy $B$ trừ $A$, tọa độ của $\v{BA}$ lấy $A$ trừ $B$. Sau đó so sánh hai kết quả.
+A Lấy tọa độ $B$ trừ tọa độ $A$ được $(1;2)$. Bước này đúng.
+B Lấy tọa độ $A$ trừ tọa độ $B$ được $(-1;-2)$. Bước này đúng.
+C $AB=\sqrt{1^2+2^2}=\sqrt5$. Bước này đúng.
+#006
+1 Vectơ cùng phương nằm trên hai đường thẳng song song hoặc trùng nhau. Đường nào trong lục giác song song với $AB$?
+2 Trong lục giác đều, hai cạnh đối song song. Đường chéo đi qua tâm cũng song song với hai cạnh của lục giác.
+3 Vẽ lục giác với $AB$ nằm ngang ở trên. Tìm các đoạn nằm ngang nối hai đỉnh khác.
+A $CD$ là cạnh nghiêng, tạo với $AB$ một góc $60^\circ$. Hai vectơ không cùng phương.
+B $AF$ cắt $AB$ tại $A$ nên hai vectơ không cùng phương.
+C $BC$ cắt $AB$ tại $B$ nên hai vectơ không cùng phương.
+#009,030
+1 Kí hiệu vectơ cần cho biết hai điều: đâu là điểm đầu và đâu là điểm cuối.
+2 Viết hai chữ cái theo thứ tự điểm đầu rồi điểm cuối, trên đầu có mũi tên.
+3 Điểm đầu là $A$ nên chữ $A$ đứng trước. Nhớ thêm mũi tên ở trên.
+#009
+A $AB$ không có mũi tên nên chỉ đoạn thẳng, hoặc độ dài đoạn thẳng.
+C Kí hiệu này chỉ độ dài của vectơ. Độ dài là một số.
+D Vectơ này có điểm đầu $B$ và điểm cuối $A$, ngược với đề.
+#030
+A $AB$ không có mũi tên nên chỉ đoạn thẳng, hoặc độ dài đoạn thẳng.
+C Hai vạch đứng chỉ độ dài của vectơ. Độ dài là một số.
+D Vectơ này có điểm đầu $B$ và điểm cuối $A$, ngược với đề.
+#010
+1 Vectơ-không có gì đặc biệt về điểm đầu và điểm cuối?
+2 Vectơ-không là vectơ có điểm đầu và điểm cuối trùng nhau.
+3 Điểm đầu là đỉnh nào thì điểm cuối cũng là đỉnh ấy.
+A $\v{PQ}$ có độ dài bằng cạnh hình vuông, khác $0$.
+C $\v{PN}$ có độ dài bằng cạnh hình vuông, khác $0$.
+D $\v{PM}$ có độ dài bằng đường chéo hình vuông, khác $0$.
+#011
+1 Vectơ bằng $\v{AB}$ phải song song, cùng chiều và dài bằng cạnh lục giác. Những đoạn nào song song với $AB$?
+2 Các đoạn song song với $AB$ và dài bằng cạnh nằm trên đường thẳng $AB$, $FC$ và $ED$. Tâm $O$ là trung điểm của $FC$.
+3 Trên mỗi đường thẳng đó, đếm các vectơ đi cùng chiều từ $A$ sang $B$. Đề không loại chính $\v{AB}$.
+A Bạn quên tính chính $\v{AB}$, vì vectơ này cũng có hai đầu là đỉnh lục giác. ;; 1+2
+B Trên $AB$ và $ED$ mỗi cạnh có một vectơ, trên $FC$ có hai vectơ. Không còn đoạn nào khác song song với $AB$.
+D Trên $AB$ và $ED$ mỗi cạnh có một vectơ, trên $FC$ có hai vectơ. Các đoạn khác không song song với $AB$.
+#012
+1 Đề hỏi câu sai. Bạn vẽ đoạn $AB$ rồi vẽ hai mũi tên theo hai chiều.
+2 Hai vectơ $\v{AB}$ và $\v{BA}$ là hai vectơ đối nhau.
+3 Hai vectơ đối nhau có quan hệ gì về phương, độ dài và hướng? Đối chiếu từng câu.
+A Mũi tên từ $A$ đến $B$ và mũi tên từ $B$ về $A$ chỉ hai phía trái nhau. Câu này đúng.
+C Cả hai vectơ đều nằm trên đường thẳng $AB$ nên cùng phương. Câu này đúng.
+D Cả hai vectơ đều dài bằng đoạn $AB$. Câu này đúng.
+#014
+1 Vẽ một đường thẳng nằm ngang với thứ tự $A,B,C$ từ trái sang phải. Mỗi vectơ chỉ sang trái hay sang phải?
+2 Khi các điểm thẳng hàng, hai vectơ cùng hướng nếu cùng chỉ sang một phía.
+3 Các vectơ đi theo chiều từ $A$ đến $C$ chỉ sang phải, đi ngược lại thì chỉ sang trái. Xét từng cặp.
+A $\v{BC}$ chỉ sang phải còn $\v{BA}$ chỉ sang trái. Hai vectơ này ngược hướng.
+B $\v{CB}$ chỉ sang trái còn $\v{AC}$ chỉ sang phải. Hai vectơ này ngược hướng.
+C $\v{CB}$ chỉ sang trái còn $\v{AB}$ chỉ sang phải. Hai vectơ này ngược hướng.
+#015
+1 Có hai lựa chọn cho điểm đầu. Với mỗi điểm đầu, điểm cuối không được trùng với nó.
+2 Đếm theo từng bước: chọn điểm đầu rồi chọn điểm cuối. Nhân số cách của hai bước.
+3 Điểm đầu là $A$ hoặc $B$. Khi đã có điểm đầu, còn $3$ điểm có thể làm điểm cuối.
+A Bạn đã cho cả bốn điểm làm điểm đầu. Đề chỉ cho $A$ hoặc $B$. ;; 4*3
+B Số vectơ xuất phát từ $A$ bằng số vectơ xuất phát từ $B$. Tổng của hai số bằng nhau không thể là số lẻ.
+D Đây mới là số vectơ xuất phát từ một điểm. Còn điểm đầu kia nữa. ;; 4-1
+#016
+1 Vẽ $\v{AB}$, rồi từ ngọn $B$ vẽ tiếp $\v{BC}$. Muốn cùng hướng thì từ $B$ phải đi tiếp về phía nào?
+2 Hai vectơ $\v{AB}$ và $\v{BC}$ cùng hướng khi đi từ $A$ đến $B$ rồi đi tiếp đến $C$ mà không quay lại.
+3 Khi không quay lại, ba điểm nằm theo thứ tự $A,B,C$. Điểm nào nằm giữa hai điểm kia?
+B Khi $A$ nằm giữa $B$ và $C$ thì đi từ $A$ đến $B$ xong phải quay lại mới tới $C$. Hai vectơ ngược hướng.
+C Khi $C$ nằm giữa $A$ và $B$ thì từ $B$ phải quay lại mới tới $C$. Hai vectơ ngược hướng.
+D $A$ nằm ngoài đoạn $BC$ vẫn có thể rơi vào thứ tự $A,C,B$. Khi đó hai vectơ ngược hướng.
+#017
+1 $AH$ và $OM$ cùng vuông góc với một cạnh của tam giác. Cạnh đó là cạnh nào?
+2 $AH\perp BC$ vì $H$ là trực tâm, $OM\perp BC$ vì $M$ là trung điểm dây $BC$. Vậy $AH\parallel OM$.
+3 Vẽ một tam giác nhọn rồi đặt $H$ và $O$ vào hình. So sánh chiều đi từ $A$ tới $H$ với chiều đi từ $O$ tới $M$.
+B Độ dài $AH$ gấp đôi $OM$. Vì vậy hai vectơ này không bằng nhau.
+C Vẽ một tam giác nhọn: từ $A$ đến $H$ và từ $O$ đến $M$ đều đi về phía $BC$. Hai vectơ không ngược hướng.
+D Tam giác không cân nên đường cao từ $A$ không đi qua $O$. Hai đường thẳng $AH$ và $OM$ song song, không trùng nhau.
+#018
+1 Đề cho $M$ là điểm bất kì. Đẳng thức nào vẫn đúng dù bạn đặt $M$ ở đâu?
+2 Ba điểm phân biệt $A,B,C$ thẳng hàng khi hai vectơ chung gốc $\v{AB}$ và $\v{AC}$ cùng phương.
+3 Thử đặt $M$ ở ngoài đường thẳng $AB$. Loại các đẳng thức có $M$ mà không còn đúng.
+A Đẳng thức này nói $M,A,B$ thẳng hàng. Khi $M$ nằm ngoài đường thẳng thì không có $k$ nào.
+B Đẳng thức này chỉ đúng với một vị trí của $M$. Đề cho $M$ là điểm bất kì.
+C $\v{MA}+\v{MB}$ hướng về trung điểm của $AB$. Khi $M$ ở ngoài đường thẳng và $C$ khác trung điểm đó thì không có $k$.
+#019
+1 Đề chỉ cho độ dài của $\v{CD}$. Đề có cho hướng của vectơ này không?
+2 Điểm $C$ cố định và độ dài $CD$ bằng số không đổi $AB$. Các điểm $D$ như vậy tạo thành hình gì?
+3 Vẽ đường tròn tâm $C$ bán kính $AB$. Đếm số điểm trên đường tròn đó.
+B Chỉ có một điểm $D$ khi yêu cầu $\v{CD}=\v{AB}$. Ở đây chỉ cần độ dài bằng nhau.
+C Có hai điểm $D$ nếu thêm điều kiện $CD\parallel AB$. Đề không cho điều kiện này.
+D Quay đoạn $CD$ quanh $C$ thì độ dài không đổi. Số vị trí của $D$ không dừng ở ba.
+#020
+1 Mỗi vectơ có điểm đầu và điểm cuối khác nhau, có tính thứ tự. Đừng quên hai đường chéo.
+2 Hai vectơ $\v{AB}$ và $\v{BA}$ là hai vectơ khác nhau. Đếm theo hai bước: chọn điểm đầu rồi chọn điểm cuối.
+3 Có $4$ cách chọn điểm đầu. Với mỗi điểm đầu còn $3$ cách chọn điểm cuối.
+A Đây là số cạnh của tứ giác. Còn hai đường chéo, và mỗi đoạn cho hai vectơ.
+B Đây là số đoạn thẳng nối hai đỉnh. Mỗi đoạn cho hai vectơ ngược hướng. ;; 4*3/2
+C Bạn mới tính các vectơ trên bốn cạnh. Hai đường chéo cũng cho thêm vectơ. ;; 4*2
+#021
+1 Đối xứng qua trung điểm tạo ra hình bình hành. Bạn tìm hình bình hành nhận $A'$, $B'$ hoặc $C'$ làm tâm.
+2 Ba hình bình hành là $BMCN$, $CMAP$ và $AMBQ$. Mỗi hình cho các cặp vectơ bằng nhau.
+3 Từ $BMCN$ và $AMBQ$, so sánh $\v{NC}$ với $\v{QA}$. Suy ra tứ giác tạo bởi $Q,A,C,N$ là hình gì.
+A $\v{QB}=\v{AM}$ còn $\v{NC}=\v{BM}$. Hai vectơ $\v{AM}$ và $\v{BM}$ không bằng nhau.
+C $\v{CN}=\v{MB}$ chứ không bằng $\v{AB}$, vì $M$ khác $A$.
+D $\v{BN}=\v{MC}$ còn $\v{AB'}$ bằng nửa $\v{AC}$. Hai vectơ này nói chung khác nhau.
+#022
+1 $BD$ là đường kính của đường tròn ngoại tiếp. Các góc $\widehat{BAD}$ và $\widehat{BCD}$ bằng bao nhiêu?
+2 $DC\perp BC$ và $AH\perp BC$ nên $AH\parallel DC$. Tương tự, $DA\perp AB$ và $CH\perp AB$.
+3 Tứ giác $AHCD$ có các cạnh đối song song. Đọc cặp vectơ bằng nhau từ tứ giác này.
+B $DC$ vuông góc với $BC$ còn $AB$ nói chung thì không. Hai vectơ này không cùng phương.
+C $AD$ vuông góc với $AB$. Muốn $\v{AD}=\v{BC}$ thì tam giác phải vuông tại $B$.
+D $O$ và $H$ nói chung là hai điểm khác nhau. Hai vectơ chung gốc $A$ mà ngọn khác nhau thì không bằng nhau.
+#023
+1 Bạn cần một điều kiện đúng khi thẳng hàng và chỉ đúng khi thẳng hàng. Hai vectơ chung gốc $A$ phải quan hệ thế nào?
+2 Ba điểm thẳng hàng khi $\v{AB}$ và $\v{AC}$ cùng phương.
+3 Hai vectơ khác $\vec 0$ cùng phương khi vectơ này bằng một số nhân với vectơ kia. Tìm phương án diễn tả điều đó.
+A Tam giác cân tại $A$ cũng có $AB=AC$ mà ba đỉnh không thẳng hàng.
+C Đây là quy tắc hiệu, đúng với mọi ba điểm. Nó không cho biết ba điểm có thẳng hàng hay không.
+D Vế trái có hai vectơ còn vế phải có hệ số $3$. Đẳng thức này không thể đúng với mọi $M$.
+#024
+1 Ba điểm $B,I,K$ thẳng hàng khi $\v{BK}$ bằng một số nhân với $\v{BI}$. Bạn viết cả hai theo $\v{BA}$ và $\v{BC}$.
+2 $I$ là trung điểm $AM$ nên $\v{BI}=\d{1}{2}\left(\v{BA}+\v{BM}\right)$, với $\v{BM}=\d{1}{2}\v{BC}$. Còn $\v{BK}=\v{BA}+\d{1}{3}\v{AC}$.
+3 Thu gọn: $\v{BI}=\d{1}{2}\v{BA}+\d{1}{4}\v{BC}$ và $\v{BK}=\d{2}{3}\v{BA}+\d{1}{3}\v{BC}$. Tìm số nhân để vế này thành vế kia.
+A Nhân $\v{BI}$ với $\d{2}{3}$ thì hệ số của $\v{BA}$ là $\d{1}{3}$. Trong $\v{BK}$ hệ số này là $\d{2}{3}$.
+C Nhân $\v{BI}$ với $2$ thì hệ số của $\v{BA}$ là $1$. Trong $\v{BK}$ hệ số này là $\d{2}{3}$.
+D Nhân $\v{BI}$ với $\d{3}{2}$ thì hệ số của $\v{BA}$ là $\d{3}{4}$. Trong $\v{BK}$ hệ số này là $\d{2}{3}$.
+#025
+1 Hai vectơ đầu có hệ số bằng nhau. Bạn gộp chúng nhờ trung điểm $I$ của $AB$.
+2 Với $I$ là trung điểm $AB$ thì $\v{MA}+\v{MB}=2\v{MI}$.
+3 Thay vào được $2\v{MI}+2\v{MC}=\vec 0$, tức $\v{MI}+\v{MC}=\vec 0$. Đẳng thức này cho biết vị trí của $M$ trên đoạn nào?
+A Nếu $M$ là trung điểm $BC$ thì $\v{MB}+\v{MC}=\vec 0$. Tổng còn lại $\v{MA}+\v{MC}$ khác $\vec 0$.
+C Nếu $M$ là trung điểm $IA$ thì $M$ nằm trên $AB$. Khi đó $\v{MA}+\v{MB}$ không thể triệt tiêu $2\v{MC}$.
+D Khi $IM=2MC$ thì $\v{MI}=-2\v{MC}$. Đẳng thức cần $\v{MI}=-\v{MC}$.
+#027
+1 Đề hỏi câu sai. Vẽ đoạn $AB$ chia năm phần, đặt $M$ ở vạch đầu tiên kể từ $A$.
+2 $MA$ dài một phần, $MB$ dài bốn phần. Hai vectơ $\v{MA}$ và $\v{MB}$ ngược hướng.
+3 Kiểm tra cả độ dài lẫn chiều của từng đẳng thức. Chú ý $\v{MB}$ và $\v{AB}$ cùng chiều hay ngược chiều.
+A $\v{AM}$ cùng chiều $\v{AB}$ và dài một phần năm. Đẳng thức này đúng.
+B $\v{MA}$ ngược chiều $\v{MB}$, một phần so với bốn phần. Đẳng thức này đúng.
+C $\v{MB}$ ngược chiều $\v{MA}$, bốn phần so với một phần. Đẳng thức này đúng.
+#028
+1 Đáp án viết theo gốc $B$. Bạn đổi mọi vectơ trong hệ thức về gốc $B$.
+2 $\v{NA}=\v{BA}-\v{BN}$, $\v{NB}=-\v{BN}$ và $\v{CB}=-\v{BC}$. Trung điểm $I$ của $AC$ cho $\v{BA}+\v{BC}=2\v{BI}$.
+3 Thay vào được $\v{BA}-3\v{BN}=-\v{BC}$. Chuyển vế rồi dùng trung điểm $I$.
+A Từ $3\v{BN}=\v{BA}+\v{BC}$, tổng bên phải là $2\v{BI}$. Hệ số $\d{1}{3}$ ứng với tổng chỉ bằng $\v{BI}$.
+B Hệ số $2$ ứng với $\v{BN}=\v{BA}+\v{BC}$. Vế trái thật ra là $3\v{BN}$.
+D Lấy $\v{BN}=3\v{BI}$ thì $3\v{BN}=9\v{BI}$. Trong khi đó $\v{BA}+\v{BC}$ chỉ bằng $2\v{BI}$.
+#029
+1 Đáp án viết theo gốc $A$. Bạn thay $\v{IB}$ bằng hiệu hai vectơ gốc $A$.
+2 $\v{IA}=-\v{AI}$ và $\v{IB}=\v{AB}-\v{AI}$.
+3 Thay vào: $-2\v{AI}+3\left(\v{AB}-\v{AI}\right)=\vec 0$. Chuyển $\v{AI}$ về một vế.
+A Với $k=\d{3}{4}$ thì $IA=3IB$. Đề cho $2IA=3IB$.
+C Đây là tỉ số $\d{BI}{AB}$, tính từ đầu $B$. Đề hỏi tỉ số tính từ đầu $A$. ;; 2/5
+D Đây là tỉ số $\d{IA}{IB}$. Khi $k>1$ thì $I$ nằm ngoài đoạn $AB$, trong khi hai hệ số cùng dấu nên $I$ phải nằm trong đoạn. ;; 3/2
+#031
+1 Vẽ đường thẳng nằm ngang với thứ tự $M,N,P$ từ trái sang phải. Mỗi vectơ chỉ về phía nào?
+2 Các vectơ trên cùng một đường thẳng cùng hướng khi cùng chỉ về một phía.
+3 Đi từ $M$ đến $P$ là sang phải. Xét xem trong từng cặp, cả hai có cùng sang phải hay cùng sang trái không.
+A $\v{MP}$ chỉ sang phải còn $\v{PN}$ chỉ sang trái.
+B $\v{MN}$ chỉ sang phải còn $\v{PN}$ chỉ sang trái.
+C $\v{NM}$ chỉ sang trái còn $\v{NP}$ chỉ sang phải.
+#032
+1 Vẽ hình rồi vẽ mũi tên cho từng vectơ. Trước hết loại các cặp ngược chiều.
+2 $M$ nằm giữa $A$ và $B$, $N$ nằm giữa $A$ và $C$. Đoạn $MN$ là đường trung bình nên $MN\parallel BC$.
+3 Trên cạnh $AB$, đi từ $A$ đến $B$ và đi từ $M$ đến $B$ có cùng chiều không? Làm tương tự với các cặp khác.
+A $\v{MN}$ cùng chiều với $\v{BC}$ nên ngược chiều với $\v{CB}$.
+C $M$ nằm giữa $A$ và $B$ nên $\v{MA}$ và $\v{MB}$ ngược chiều.
+D $\v{AN}$ đi từ $A$ về phía $C$ còn $\v{CA}$ đi từ $C$ về phía $A$.
+#033
+1 Vectơ khác $\vec 0$ có một phương xác định. Vectơ nào không bị ràng buộc điều đó?
+2 Sách giáo khoa quy ước vectơ $\vec 0$ cùng phương với mọi vectơ.
+3 Các vectơ-không đều bằng nhau nên coi là một vectơ. Một vectơ khác $\vec 0$ có thể cùng phương với mọi vectơ không?
+B Vectơ thứ hai sẽ phải khác $\vec 0$. Một vectơ khác $\vec 0$ không thể cùng phương với hai vectơ khác phương nhau.
+C Mọi vectơ-không đều bằng nhau và được coi là một. Các vectơ khác thì không có tính chất này.
+D Bạn xem lại quy ước về vectơ $\vec 0$ trong sách giáo khoa.
+#034
+1 $MN$ là đường trung bình của tam giác. Nó song song với cạnh nào?
+2 $MN\parallel AC$. Điểm $P$ nằm trên $AC$ nên các đoạn $AP$ và $PC$ cũng song song với $MN$.
+3 Liệt kê các đoạn $AC,AP,PC$ rồi viết hai chiều cho mỗi đoạn. Đừng quên vectơ ngược chiều của chính $\v{MN}$.
+A Danh sách này thiếu $\v{NM}$. Vectơ này nằm trên chính đường thẳng $MN$.
+B $BC$ cắt $MN$ tại $N$ nên $\v{BC}$ và $\v{CB}$ không cùng phương với $\v{MN}$.
+D $BC$ cắt $MN$ tại $N$, còn $AM$ cắt $MN$ tại $M$. Các vectơ trên hai đường này không cùng phương với $\v{MN}$.
+#035
+1 Độ dài của $\v{AC}$ là độ dài đường chéo hình vuông. Đường chéo chia hình vuông thành hai tam giác gì?
+2 Tam giác $ABC$ vuông tại $B$ có $AB=BC=a$.
+3 Dùng định lí Pythagore: $AC=\sqrt{a^2+a^2}$.
+A Đây là độ dài cạnh. Đường chéo phải dài hơn cạnh.
+C Nếu $AC=a\sqrt3$ thì $AC^2=3a^2$. Trong khi đó $AB^2+BC^2=2a^2$.
+D Đây là tổng hai cạnh $AB+BC$. Đoạn thẳng $AC$ ngắn hơn đường gấp khúc $A,B,C$.
+#036
+1 Độ dài của $\v{BM}$ là độ dài đường trung tuyến $BM$. Trong tam giác đều, đường này còn là đường cao.
+2 Tam giác $ABM$ vuông tại $M$ có $AB=a\sqrt3$ và $AM=\d{a\sqrt3}{2}$.
+3 Tính $BM=\sqrt{AB^2-AM^2}=\sqrt{3a^2-\d{3a^2}{4}}$.
+B $BM$ phải ngắn hơn cạnh $AB=a\sqrt3$. Số $3a$ lớn hơn cạnh.
+C Đây là độ dài cạnh $AB$. Đường cao $BM$ phải ngắn hơn.
+D Đây là độ dài $AM$, bằng nửa cạnh. Đề hỏi $BM$.
+#037
+1 Hai cạnh $BA$ và $BC$ của hình thoi bằng nhau. Góc xen giữa bằng $60^\circ$ thì tam giác $ABC$ là tam giác gì?
+2 Tam giác cân có một góc $60^\circ$ là tam giác đều.
+3 Vậy $AC$ bằng cạnh của hình thoi. Đọc lại độ dài cạnh trong đề.
+A Đáp số này ứng với hình thoi cạnh $a$. Đề cho cạnh khác.
+B $AC$ là cạnh của tam giác đều $ABC$. Trong tam giác này không có cạnh nào dài $a\sqrt3$.
+D $2a$ là đường chéo của hình vuông cạnh $a\sqrt2$, tức khi góc $B$ bằng $90^\circ$. Ở đây góc $B$ bằng $60^\circ$.
+#038
+1 Góc $\widehat{ABC}=60^\circ$ và $BA=BC$ cho biết tam giác $ABC$ là tam giác gì? Chú ý vectơ và độ dài là hai thứ khác nhau.
+2 Tam giác $ABC$ đều cạnh $a$ nên $AC=a$. Đường chéo $BD$ gấp đôi đường cao kẻ từ $B$ của tam giác này.
+3 Đường cao của tam giác đều cạnh $a$ là $\d{a\sqrt3}{2}$. Từ đó tính $BD$ rồi đối chiếu.
+A Vế trái là vectơ, vế phải là độ dài. Phải viết $\left|\v{AC}\right|=a$.
+C $AC$ và $AD$ bằng nhau về độ dài nhưng khác hướng. Hai vectơ này không bằng nhau.
+D Tam giác $ABC$ đều nên $AC$ bằng cạnh hình thoi, không phải $a\sqrt3$.
+#039
+1 Trong hình bình hành, cạnh nào song song với $AB$?
+2 Vectơ cùng phương với $\v{AB}$ nằm trên đường thẳng $AB$ hoặc $CD$, theo chiều nào cũng được.
+3 Kiểm tra từng danh sách. Danh sách nào có vectơ nằm trên $BC$ hoặc $AD$ thì loại.
+B $BC$ và $DA$ cắt đường thẳng $AB$. Hai vectơ $\v{BC}$ và $\v{DA}$ không cùng phương với $\v{AB}$.
+C $AD$ cắt $AB$ tại $A$ nên $\v{AD}$ không cùng phương với $\v{AB}$.
+D $CB$ cắt $AB$ tại $B$ nên $\v{CB}$ không cùng phương với $\v{AB}$.
+#040
+1 Vectơ bằng $\v{AB}$ phải song song, cùng chiều và cùng độ dài. Chỉ dài bằng nhau thì chưa đủ.
+2 Các đường song song với $AB$ là $FC$ (đi qua tâm $O$) và $ED$.
+3 Trên $FC$ và $ED$, chọn những vectơ đi cùng chiều từ $A$ sang $B$. Loại danh sách có vectơ ngược chiều hoặc nghiêng.
+A Các vectơ này dài bằng $\v{AB}$ nhưng khác hướng, ví dụ $\v{BC}$ là cạnh nghiêng.
+C Danh sách này có cả $\v{BA}$, $\v{OF}$ và $\v{DE}$. Các vectơ đó ngược chiều với $\v{AB}$.
+D $\v{AF}$ và $\v{BC}$ nằm trên các cạnh nghiêng nên không cùng phương với $\v{AB}$.
+#041
+1 Nối hai đường chéo $EG$ và $HF$. Mỗi đoạn nối hai trung điểm kề nhau song song với đường chéo nào?
+2 Theo tính chất đường trung bình, $QM\parallel HF\parallel PN$ và $MN\parallel EG\parallel QP$.
+3 Với mỗi phương án, kiểm tra chiều mũi tên. Ví dụ $Q$ ở trên $HE$ và $M$ ở trên $EF$ nên $\v{QM}$ đi từ phía $H$ sang phía $F$.
+A $M$ nằm giữa $E$ và $F$ nên $\v{ME}$ ngược chiều với $\v{EF}$.
+C $\v{MN}$ và $\v{QP}$ đi theo chiều từ $E$ đến $G$. Vectơ $\v{GE}$ ngược chiều với chúng.
+D $FG$ và $EH$ là hai cạnh đối của tứ giác bất kì, không chắc song song. $\v{EH}$ nói chung không cùng phương với $\v{FN}$.
+#042
+1 $M$ là trung điểm của $AD$ nên $MD=a$. So sánh $MD$ với $BC$ về độ dài và chiều.
+2 $BC\parallel MD$ và $BC=MD=a$. Tứ giác có hai cạnh đối song song và bằng nhau là hình gì?
+3 Từ tứ giác $BCDM$, đọc cặp vectơ bằng nhau trên hai cạnh còn lại. Tính thêm $BM$ trong tam giác $ABM$ để loại phương án.
+A Tam giác $ABM$ vuông tại $A$ có $AB=AM=a$. Vậy $BM=a\sqrt2$.
+C $AC$ và $CD$ dài bằng nhau nhưng vuông góc với nhau. Hai vectơ này khác hướng.
+D $CD$ là cạnh huyền của tam giác vuông cân $CMD$ có $CM=MD=a$. Vậy $CD=a\sqrt2$.
+#043
+1 Ba điểm thẳng hàng khi $\v{MN}$ và $\v{MP}$ cùng phương. Bạn viết hai vectơ này theo $\v{AB}$ và $\v{AC}$.
+2 $\v{AM}=\d{1}{2}\v{AB}$, $\v{AN}=\d{3}{5}\v{AC}$ và $\v{BP}=\d{1}{k}\v{BC}$. Suy ra $\v{AP}=\left(1-\d{1}{k}\right)\v{AB}+\d{1}{k}\v{AC}$.
+3 $\v{MN}=-\d{1}{2}\v{AB}+\d{3}{5}\v{AC}$ và $\v{MP}=\left(\d{1}{2}-\d{1}{k}\right)\v{AB}+\d{1}{k}\v{AC}$. Lập tỉ lệ thức giữa các hệ số tương ứng.
+A Với $k=\d{2}{5}$ thì $\v{MP}=-2\v{AB}+\d{5}{2}\v{AC}$. Các hệ số không tỉ lệ với $-\d{1}{2}$ và $\d{3}{5}$.
+B Với $k=\d{2}{3}$ thì $\v{MP}=-\v{AB}+\d{3}{2}\v{AC}$. Các hệ số không tỉ lệ với $-\d{1}{2}$ và $\d{3}{5}$.
+D Số $\d{3}{5}$ là hệ số trong $\v{AN}=\d{3}{5}\v{AC}$. Đó chưa phải giá trị của $k$. ;; 3/5
+#044
+1 Hai lực vuông góc với nhau. Hợp lực là đường chéo của hình gì?
+2 Hợp lực $\v{MA}+\v{MB}=\v{MC}$ với $MACB$ là hình chữ nhật. Cường độ của nó là độ dài đường chéo.
+3 Dùng định lí Pythagore: $MC=\sqrt{300^2+400^2}$.
+A Hợp lực không thể lớn hơn tổng hai cường độ, tức $300+400=700$.
+B Bạn đã cộng hai cường độ. Cách này chỉ đúng khi hai lực cùng hướng. ;; 300+400
+C Bạn đã trừ hai cường độ. Cách này chỉ đúng khi hai lực ngược hướng. ;; 400-300
+#045
+1 Đề hỏi câu sai. Dấu $\left|\ \right|$ chỉ độ dài, nên bạn chỉ cần so sánh độ dài các đoạn.
+2 Trong hình bình hành, các cạnh đối bằng nhau. Hai đường chéo cắt nhau tại trung điểm mỗi đường.
+3 Xét xem cặp nào là hai cạnh đối, cặp nào là hai đường chéo. Hai đường chéo bằng nhau khi nào?
+A $AD$ và $BC$ là hai cạnh đối nên bằng nhau. Câu này đúng.
+B $BC$ và $DA$ là hai cạnh đối nên bằng nhau. Câu này đúng.
+D $AB$ và $CD$ là hai cạnh đối nên bằng nhau. Câu này đúng.
+#046
+1 Góc $A$ bằng $60^\circ$ và $AB=AD$. Tam giác $ABD$ là tam giác gì?
+2 Tam giác $ABD$ đều cạnh $a$. $O$ là trung điểm $BD$ nên $AO$ là đường cao của tam giác này.
+3 Tính đường cao của tam giác đều cạnh $a$, với $OB=\d{a}{2}$ và $AB=a$.
+B $AO$ là cạnh góc vuông của tam giác vuông $AOB$ có cạnh huyền $a$. Nó phải ngắn hơn $a$.
+C $OB=\d{a}{2}$ còn $OA$ là đường cao của tam giác đều $ABD$. Hai đoạn này bằng nhau chỉ khi hình thoi là hình vuông.
+D Giá trị này ứng với góc $A$ bằng $90^\circ$, khi hình thoi là hình vuông.
+#047
+1 Trong hình bình hành, những cạnh nào song song với $AB$? Mỗi cạnh cho mấy vectơ?
+2 Vectơ cùng phương với $\v{AB}$ nằm trên $AB$ hoặc $CD$, chiều nào cũng được.
+3 Liệt kê các vectơ trên $AB$ và $CD$ theo cả hai chiều, rồi bỏ chính $\v{AB}$ ra.
+A Chỉ riêng cạnh $CD$ đã cho hai vectơ $\v{CD}$ và $\v{DC}$, nên phải nhiều hơn một.
+B Bạn mới đếm hai vectơ trên $CD$. Trên $AB$ còn vectơ ngược chiều $\v{BA}$. ;; 2*1
+D Bạn đã đếm cả chính $\v{AB}$. Đề hỏi các vectơ cùng phương với $\v{AB}$, tức các vectơ khác nó. ;; 2*2
+#049
+1 Các phương án viết $\v{BC}$ theo $\v{AC}$. Bạn tách $\v{BC}$ thành hiệu hai vectơ gốc $A$.
+2 Quy tắc hiệu: $\v{BC}=\v{AC}-\v{AB}$.
+3 Thay $\v{AB}=-3\v{AC}$ vào. Chú ý trừ một số âm.
+A Độ lớn đúng nhưng ngược dấu. Bạn xem lại $\v{BC}=\v{AC}-\v{AB}$, không phải $\v{AB}-\v{AC}$.
+B Đây là kết quả của $\v{AC}+\v{AB}$. Quy tắc hiệu là lấy $\v{AC}$ trừ $\v{AB}$.
+C Bạn thử $\v{AC}-\left(-3\v{AC}\right)$: trừ số âm thành cộng, hệ số phải lớn hơn $3$.
+#050
+1 Các hệ số ở vế trái có tổng bằng $0$. Bạn tách $2\v{OC}$ ra để điểm $O$ biến mất.
+2 $\v{OA}-\v{OC}=\v{CA}$ và $\v{OB}-\v{OC}=\v{CB}$. Vế phải là $\left|\v{BA}\right|$.
+3 Gọi $I$ là trung điểm $AB$ thì $\v{CA}+\v{CB}=2\v{CI}$. Vậy $CI=\d{AB}{2}$. Trung tuyến bằng nửa cạnh ấy thì tam giác có gì đặc biệt?
+A Tam giác đều cạnh $a$ có trung tuyến $CI=\d{a\sqrt3}{2}$, khác $\d{a}{2}$.
+B Tam giác cân tại $C$ có $CI\perp AB$, nhưng $CI$ không nhất thiết bằng nửa $AB$.
+D Điều kiện tìm được là $CI=\d{AB}{2}$. Nó không cho biết $BA$ và $BC$ bằng nhau.
+#052
+1 Phân biệt vectơ với độ dài của nó. Vế nào là vectơ, vế nào là số?
+2 Trong tam giác đều, ba cạnh bằng nhau về độ dài. Các cạnh cắt nhau nên các vectơ không cùng phương.
+3 Loại các đẳng thức có một vế là vectơ còn vế kia là số. Sau đó kiểm tra câu còn lại.
+B $AB$ và $BC$ cắt nhau tại $B$. Hai vectơ không cùng phương nên không thể cùng hướng.
+C Vế trái là một số còn vế phải là một vectơ. Hai thứ này không so sánh được.
+D Vế trái là vectơ còn vế phải là một số. Phải viết $|\v{AC}|=a$.
+#053
+1 Vectơ bằng $\v{AB}$ phải cùng độ dài và cùng hướng. Vẽ hình rồi đánh dấu chiều mũi tên trên cạnh đối.
+2 Cạnh song song và bằng $AB$ là cạnh nối $C$ với $D$. Bạn còn phải chọn chiều.
+3 $D$ kề với $A$ còn $C$ kề với $B$. Đi từ đỉnh kề $A$ đến đỉnh kề $B$.
+A $\v{CD}$ dài bằng $\v{AB}$ nhưng ngược chiều.
+B $\v{BA}$ nằm trên cùng cạnh nhưng ngược chiều với $\v{AB}$.
+D $BC$ cắt $AB$ tại $B$ nên hai vectơ khác phương.
+#054
+1 Phân biệt "bằng nhau về độ dài" với "bằng nhau về vectơ". Vectơ bằng nhau còn phải cùng hướng.
+2 Trong hình vuông, bốn cạnh bằng nhau và hai đường chéo bằng nhau.
+3 Với mỗi đẳng thức vectơ, kiểm tra hướng. Với đẳng thức độ dài, chỉ cần so sánh hai đoạn thẳng.
+A $AB$ và $BC$ dài bằng nhau nhưng vuông góc. Hai vectơ này khác hướng.
+B $AB$ và $AC$ tạo với nhau góc $45^\circ$ nên hai vectơ không cùng hướng.
+D $\v{CD}$ đi ngược chiều với $\v{AB}$.
+#055
+1 Muốn dùng quy tắc ba điểm, điểm cuối của vectơ trước phải là điểm đầu của vectơ sau. Bạn thử đổi chỗ hai vectơ.
+2 Phép cộng vectơ có tính giao hoán: $\v{AB}+\v{CA}=\v{CA}+\v{AB}$.
+3 Trong $\v{CA}+\v{AB}$, điểm $A$ là điểm nối. Đọc điểm đầu rồi điểm cuối.
+A Tổng bằng $\vec 0$ khi hai vectơ đối nhau. $\v{AB}$ và $\v{CA}$ nói chung không đối nhau.
+B Độ dài đúng nhưng ngược chiều. Đường đi bắt đầu từ $C$, không phải từ $B$.
+C $\v{AC}=\v{AB}+\v{BC}$. Đề cho $\v{CA}$ chứ không phải $\v{BC}$.
+#056
+1 Hai vectơ chung gốc $M$. Hiệu của chúng là vectơ nối hai ngọn, chỉ cần xác định chiều.
+2 Quy tắc hiệu: $\v{MX}-\v{MY}=\v{YX}$. Mũi tên chỉ về ngọn của vectơ bị trừ.
+3 Vectơ bị trừ là $\v{MA}$ nên điểm cuối là $A$. Điểm đầu là ngọn của vectơ trừ.
+B Vectơ này là $\v{MB}-\v{MA}$. Thứ tự phép trừ bị ngược.
+C Hiệu bằng $\vec 0$ chỉ khi $A$ trùng $B$.
+D $2\v{MA}$ phụ thuộc vị trí của $M$. Hiệu $\v{MA}-\v{MB}$ thì không phụ thuộc $M$.
+#057,064,069
+1 Hai vectơ chung gốc $A$ và nằm trên hai cạnh kề của hình vuông. Tổng của chúng là vectơ nào?
+2 Quy tắc hình bình hành: $\v{AB}+\v{AD}=\v{AC}$. Độ dài cần tìm là đường chéo hình vuông.
+#057
+3 Tính $AC=\sqrt{AB^2+BC^2}=\sqrt{3^2+3^2}$.
+A Bạn đã cộng hai độ dài $AB+AD$. Hai vectơ này vuông góc nên không cộng độ dài như vậy. ;; 3+3
+B Đây là độ dài cạnh. Đường chéo phải dài hơn cạnh.
+D Tổng bằng $\vec 0$ chỉ khi hai vectơ đối nhau. Ở đây chúng vuông góc.
+#064
+3 Tính $AC=\sqrt{AB^2+BC^2}=\sqrt{a^2+a^2}$.
+B Đây là độ dài cạnh. Đường chéo $AC$ phải dài hơn cạnh.
+C Đây là tổng hai độ dài $AB+AD$. Hai vectơ vuông góc nên độ dài tổng nhỏ hơn số này.
+D Nếu $AC=a\sqrt3$ thì $AC^2=3a^2$. Trong khi đó $AB^2+BC^2=2a^2$.
+#069
+3 Tính $AC=\sqrt{AB^2+BC^2}=\sqrt{a^2+a^2}$.
+A Đây là nửa đường chéo, tức độ dài $AO$ với $O$ là tâm. Tổng hai vectơ là cả đường chéo $\v{AC}$.
+B Đây là độ dài cạnh. Đường chéo $AC$ phải dài hơn cạnh.
+C Đây là tổng hai độ dài $AB+AD$. Hai vectơ vuông góc nên độ dài tổng nhỏ hơn số này.
+#058
+1 $M$ là trung điểm nên $\v{MA}$ và $\v{MB}$ dài bằng nhau. Chúng cùng chiều hay ngược chiều?
+2 Từ $M$ đi đến $A$ và từ $M$ đi đến $B$ là hai chiều trái nhau. Hai vectơ này đối nhau.
+3 Tổng của hai vectơ đối nhau bằng gì? Đối chiếu với từng phương án.
+A Hai vectơ này dài bằng nhau nhưng ngược chiều nên không bằng nhau.
+C $\v{AM}$ và $\v{BM}$ cũng là hai vectơ đối nhau. Tổng của chúng là $\vec 0$.
+D $\v{MA}-\v{MB}=\v{BA}$, khác $\vec 0$ vì $A$ khác $B$.
+#059
+1 Tính lại $u-v$ và $u+v$ theo từng tọa độ. Chú ý dấu của hiệu.
+2 Tọa độ của hiệu lấy tọa độ của $u$ trừ tọa độ của $v$, theo đúng thứ tự.
+3 Hoành độ của $u-v$ là $2-3$, tung độ là $1-4$. So sánh với tọa độ ghi trong lời giải.
+A $2+3=5$ là hoành độ của tổng. Bước này đúng.
+B $1+4=5$ là tung độ của tổng. Bước này đúng.
+D Ghép hai kết quả ở hai bước đầu được $u+v=(5;5)$. Bước này đúng.
+#060
+1 Kiểm tra từng mệnh đề bằng hình vẽ. Chú ý cả chiều mũi tên lẫn hệ số.
+2 Trung điểm: $\v{AB}+\v{AC}=2\v{AI}$. Trọng tâm: $G$ nằm giữa $A$ và $I$, với $GA=2GI$.
+3 Xem $\v{IB}$ và $\v{BC}$ cùng chiều hay ngược chiều, $\v{GA}$ và $\v{GI}$ cũng vậy. Mệnh đề cuối là công thức trọng tâm với điểm $M$ bất kì.
+A Có ít nhất hai mệnh đề sai: $\v{IB}$ ngược chiều $\v{BC}$, còn $\v{AB}+\v{AC}=2\v{AI}$. Vì vậy không thể có ba mệnh đề đúng.
+C Ba mệnh đề đầu đều cần sửa dấu hoặc hệ số. Bạn vẽ hình xem chiều của $\v{IB}$ với $\v{BC}$ và của $\v{GA}$ với $\v{GI}$.
+D Mệnh đề cuối đúng với mọi điểm $M$, vì $\v{GA}+\v{GB}+\v{GC}=\vec 0$.
+#061
+1 Tổng hai vectơ rút gọn nhanh khi điểm cuối của vectơ này là điểm đầu của vectơ kia.
+2 Quy tắc ba điểm: $\v{XY}+\v{YZ}=\v{XZ}$. Quy tắc hiệu: $\v{AX}-\v{AY}=\v{YX}$.
+3 Đổi chỗ hai vectơ nếu cần để điểm nối đứng cạnh nhau. Sau đó đọc điểm đầu và điểm cuối.
+A Theo quy tắc hiệu, $\v{AB}-\v{AC}=\v{CB}$. Phương án này ngược chiều.
+B $\v{AB}+\v{AC}$ là đường chéo của hình bình hành dựng trên hai cạnh, không phải $\v{BC}$.
+D $\v{CB}$ là hiệu $\v{AB}-\v{AC}$, không phải tổng.
+#062
+1 Đổi thứ tự các vectơ để điểm cuối của vectơ trước là điểm đầu của vectơ sau.
+2 Khi các vectơ nối đuôi nhau, tổng là vectơ đi từ điểm đầu tiên đến điểm cuối cùng.
+3 Các vectơ đã nối sẵn: $M\to N\to P\to Q\to R\to P$. Đọc điểm đầu tiên và điểm cuối cùng.
+A Đường đi không dừng ở $Q$. Còn $\v{QR}$ và $\v{RP}$ nữa.
+B Đường đi không dừng ở $R$. Còn $\v{RP}$ nữa.
+C Đường đi không dừng ở $N$. Còn bốn vectơ nữa.
+#063
+1 Các phương án dùng tổng hoặc hiệu của hai vectơ. Với hai vectơ chung gốc $O$, hiệu là vectơ nào?
+2 Quy tắc hiệu: $\v{OX}-\v{OY}=\v{YX}$. Mũi tên chỉ về ngọn của vectơ bị trừ.
+3 Viết lại từng vế trái bằng quy tắc hiệu hoặc quy tắc hình bình hành, rồi so với vế phải.
+A $\v{OM}+\v{ON}=2\v{OI}$ với $I$ là trung điểm $MN$. Đó không phải $2\v{MN}$.
+B $\v{MN}-\v{ON}=\v{MN}+\v{NO}=\v{MO}$. Phương án này ngược chiều.
+D $\v{MN}=\v{ON}-\v{OM}$. Đó là hiệu, không phải tổng.
+#065
+1 Đề hỏi câu sai. Bạn rút gọn từng vế trái rồi so với vế phải.
+2 Quy tắc ba điểm: $\v{XY}+\v{YZ}=\v{XZ}$. Quy tắc hiệu: $\v{CX}-\v{CY}=\v{YX}$.
+3 Trong mỗi tổng, tìm điểm nối rồi đọc điểm đầu và điểm cuối. Hai phương án có cùng vế trái thì so kĩ vế phải.
+A Hai vectơ chung gốc $C$ nên hiệu là $\v{BA}$. Câu này đúng.
+C $\v{BC}+\v{CA}=\v{BA}$. Câu này đúng.
+D $\v{AC}+\v{CB}=\v{AB}$. Câu này đúng.
+#066
+1 Hai vectơ chung gốc $A$ và nằm trên hai cạnh kề. Quy tắc nào cho tổng của chúng?
+2 Theo quy tắc hình bình hành, tổng là vectơ nằm trên đường chéo xuất phát từ gốc chung.
+3 Đường chéo xuất phát từ $A$ nối $A$ với đỉnh đối diện. Mũi tên đi ra từ $A$.
+A $\v{BD}=\v{AD}-\v{AB}$. Đây là hiệu.
+B $\v{DB}=\v{AB}-\v{AD}$. Đây là hiệu.
+D Đường chéo đúng nhưng chiều ngược. Tổng phải đi ra từ gốc chung $A$.
+#067,099
+1 Các vectơ đang xếp lộn xộn. Bạn xếp lại để chúng nối đuôi nhau, bắt đầu từ $M$.
+2 Quy tắc ba điểm dùng được nhiều lần: $\v{XY}+\v{YZ}+\v{ZT}=\v{XT}$.
+3 Đường đi sau khi xếp lại là $M\to N\to P\to Q\to R\to N$. Đọc điểm đầu tiên và điểm cuối cùng.
+#067
+A Đường đi đến $R$ rồi còn đi tiếp theo $\v{RN}$.
+C Trong tổng, $\v{MN}$ đứng đầu đường đi. Vectơ kết quả phải bắt đầu từ $M$, không phải từ $P$.
+D Đường đi đến $P$ rồi còn đi tiếp qua $Q$, $R$.
+#099
+A Đường đi đến $R$ rồi còn đi tiếp theo $\v{RN}$.
+C Trong tổng, $\v{MN}$ đứng đầu đường đi. Vectơ kết quả phải bắt đầu từ $M$, không phải từ $P$.
+D Đường đi đến $P$ rồi còn đi tiếp qua $Q$, $R$.
+#068
+1 Hai vectơ $\v{CB}$ và $\v{CD}$ chung gốc $C$. Bạn cộng chúng trước.
+2 Theo quy tắc hình bình hành, tổng hai cạnh xuất phát từ $C$ là đường chéo xuất phát từ $C$.
+3 Thay $\v{CB}+\v{CD}$ bằng vectơ đường chéo vừa tìm. Sau đó trừ $\v{CA}$.
+A Muốn được $2\v{CB}$ thì $\v{CD}-\v{CA}$ phải bằng $\v{CB}$. Thật ra $\v{CD}-\v{CA}=\v{AD}=\v{BC}$.
+B Muốn được $2\v{CD}$ thì $\v{CB}-\v{CA}$ phải bằng $\v{CD}$. Thật ra $\v{CB}-\v{CA}=\v{AB}=\v{DC}$.
+D $\v{CB}+\v{CD}$ bằng $\v{CA}$, không phải $-\v{CA}$. Bạn vẽ đường chéo từ $C$ xem.
+#070
+1 Hai lực cùng hướng. Khi đó độ dài của tổng hai vectơ tính thế nào?
+2 Với hai vectơ cùng hướng, $|\vec a+\vec b|=|\vec a|+|\vec b|$.
+3 Độ lớn hợp lực bằng $2+3$ (N).
+A Đây mới là lực của một người. Người kia cũng tác động cùng hướng.
+B Đây mới là lực của một người. Người kia cũng tác động cùng hướng.
+C Bạn đã lấy hiệu hai lực. Cách này dùng khi hai lực ngược hướng. ;; 3-2
+#071
+1 Trong ba vectơ, có hai vectơ là hai cạnh kề của hình vuông. Bạn cộng hai vectơ đó trước.
+2 $\v{AB}+\v{AD}=\v{AC}$ theo quy tắc hình bình hành.
+3 Tổng cả ba vectơ là $2\v{AC}$. Đường chéo hình vuông cạnh $a$ dài $a\sqrt2$.
+A Đây là cộng ba độ dài như thể ba cạnh cùng hướng và cùng bằng $a$. Ba vectơ này khác hướng.
+C Đây là độ dài của $\v{AB}+\v{AD}$. Còn phải cộng thêm $\v{AC}$.
+D Tổng là $2\v{AC}$, trong khi $2a$ là độ dài của $2\v{AB}$. Đường chéo dài hơn cạnh.
+#072
+1 Muốn đi từ $A$ đến $B$ qua $M$, bạn đi những đoạn nào?
+2 $\v{AB}=\v{AM}+\v{MB}$. $M$ là trung điểm $BC$ nên $MB$ bằng nửa $BC$.
+3 So chiều của $\v{MB}$ với $\v{BC}$ để đặt dấu cho hệ số $\d{1}{2}$.
+B $\v{AM}+\d{1}{2}\v{BC}=\v{AM}+\v{MC}=\v{AC}$. Đề cần $\v{AB}$.
+C Hệ số của $\v{AM}$ phải là $1$, vì đi từ $A$ đến $M$ hết cả đoạn $AM$.
+D Hệ số của $\v{AM}$ phải là $1$, còn hệ số $\d{1}{2}$ thuộc về $\v{BC}$.
+#073
+1 Vật đứng yên thì tổng ba lực bằng $\vec 0$. Lực thứ ba quan hệ thế nào với hợp lực của hai lực đầu?
+2 Lực thứ ba là vectơ đối của $\v{F_1}+\v{F_2}$ nên có cùng độ lớn. Hai lực đầu vuông góc.
+3 Độ lớn cần tìm bằng $\sqrt{300^2+400^2}$.
+A Bạn đã cộng hai độ lớn. Cách này chỉ đúng khi hai lực cùng hướng. ;; 300+400
+B Đây là một nửa độ lớn của hợp lực. Lực thứ ba phải cân bằng cả hợp lực. ;; sqrt(300^2+400^2)/2
+D Đây là gấp đôi độ lớn của hợp lực. Lực thứ ba chỉ cần bằng hợp lực. ;; 2*sqrt(300^2+400^2)
+#074
+1 Dựng hình bình hành trên hai cạnh $AB$ và $AC$. Góc $A$ vuông thì hình đó là hình gì?
+2 Tổng là đường chéo của hình chữ nhật có hai cạnh $3$ và $4$. Hai đường chéo hình chữ nhật bằng nhau.
+3 Độ dài cần tìm bằng $BC=\sqrt{3^2+4^2}$.
+A Đây là độ dài trung tuyến $AM$, bằng nửa $BC$. Tổng hai vectơ là $2\v{AM}$. ;; sqrt(3^2+4^2)/2
+B Đây là độ dài $AB$. Đường chéo phải dài hơn mỗi cạnh.
+C Đây là độ dài $AC$. Đường chéo phải dài hơn mỗi cạnh.
+#075
+1 $O$ là trung điểm $AD$ nên $\v{OA}+\v{OD}=\vec 0$. Bạn tách $\v{OB}$ và $\v{OC}$ qua $A$ và $D$.
+2 $\v{OB}=\v{OA}+\v{AB}$ và $\v{OC}=\v{OD}+\v{DC}$. Cộng lại chỉ còn $\v{AB}+\v{DC}$.
+3 Hai vectơ $\v{AB}$ và $\v{DC}$ cùng hướng. Độ dài tổng bằng $AB+DC$.
+A Tổng bằng $\vec 0$ khi hai vectơ đối nhau. $\v{AB}$ và $\v{DC}$ lại cùng hướng.
+B Đây là hiệu $AB-CD$. Hai vectơ $\v{AB}$ và $\v{DC}$ cùng hướng nên phải cộng. ;; 2-1
+C Đây là độ dài đường trung bình, tức độ dài $OI$ với $I$ là trung điểm $BC$. Tổng bằng $2\v{OI}$. ;; (2+1)/2
+#076
+1 Tổng các hệ số là $1-2+3-2=0$. Vì vậy kết quả không phụ thuộc vào $M$.
+2 Với hình vuông (hay hình bình hành) $ABCD$ thì $\v{MA}+\v{MC}=\v{MB}+\v{MD}$.
+3 Thay $2\v{MB}+2\v{MD}$ bằng $2\v{MA}+2\v{MC}$. Tổng còn lại là $\v{MC}-\v{MA}=\v{AC}$.
+B Tổng rút gọn thành $\v{AC}$, là đường chéo. Số $5$ chỉ là độ dài cạnh.
+C Đường chéo của hình vuông cạnh $5$ có bình phương bằng $50$. Bình phương của $5\sqrt3$ là $75$.
+D Tổng rút gọn thành $\v{AC}$. Đường chéo hình vuông cạnh $5$ ngắn hơn $5+5$.
+#077
+1 $A$ cố định còn $B$ di động. Bạn tìm một đoạn thẳng có độ dài không đổi nối $M$ với một điểm cố định.
+2 Từ $\v{OM}=\v{OA}+\v{OB}$ suy ra $\v{OM}-\v{OA}=\v{OB}$, tức $\v{AM}=\v{OB}$.
+3 $AM=OB$ và $OB$ là bán kính. Khoảng cách từ $M$ đến điểm cố định nào không đổi?
+A $OM$ thay đổi theo vị trí của $B$. Nếu $B$ đối xứng với $A$ qua $O$ thì $M$ trùng $O$.
+C Khi $B$ chạy hết đường tròn thì $M$ cũng quay một vòng quanh một điểm cố định. $M$ không chạy trên đường thẳng.
+D Khoảng cách không đổi là $AM=OB=R$. Không có đoạn nào dài $R\sqrt3$.
+#078
+1 $M$ là trung điểm $AB$. Hai vectơ nào ở vế phải cộng lại bằng $\vec 0$?
+2 $\v{MA}+\v{MB}=\vec 0$ nên $\v{MK}+\v{MN}=\v{MC}$. Suy ra $\v{MK}=\v{MC}-\v{MN}=\v{NC}$.
+3 $MK$ song song và bằng $NC$, tức bằng nửa $BC$. Từ $M$ kẻ đường trung bình song song với $BC$ thì đến điểm nào?
+A Nếu $K$ trùng $N$ thì $2\v{MN}=\v{MC}$, tức $N$ là trung điểm $MC$. Điều này không đúng.
+C $\v{MK}=\v{NC}$ có phương của $BC$. Còn $MA$ nằm trên $AB$.
+D $\v{MK}=\v{NC}$ có phương của $BC$. Còn $MB$ nằm trên $AB$.
+#079
+1 Đề hỏi câu sai. Hai vectơ đối nhau được định nghĩa bằng những điều kiện nào?
+2 Hai vectơ đối nhau thì ngược hướng và cùng độ dài. Định nghĩa không nói gì đến vị trí đặt vectơ.
+3 Thử với hình bình hành $ABCD$: $\v{AB}$ và $\v{CD}$ đối nhau. Kiểm tra từng câu với cặp này.
+A Hai vectơ ngược hướng thì cùng phương. Câu này đúng.
+B Đây là một điều kiện trong định nghĩa hai vectơ đối nhau. Câu này đúng.
+C Đây là một điều kiện trong định nghĩa hai vectơ đối nhau. Câu này đúng.
+#080,089
+1 Hai vectơ chung gốc $O$. Hiệu của chúng là vectơ nối hai đỉnh nào?
+2 $\v{OB}-\v{OC}=\v{CB}$. Phương án không có $\v{CB}$ nên bạn tìm vectơ bằng nó trên cạnh đối.
+3 Cạnh đối của $CB$ là cạnh nối $D$ với $A$. $C$ kề $D$ và $B$ kề $A$, từ đó chọn chiều.
+#080
+A Hiệu $\v{OB}-\v{OC}$ chỉ về phía $B$. $\v{BC}$ đi ngược chiều.
+C $\v{OD}-\v{OA}=\v{AD}$, ngược chiều với $\v{CB}$.
+D $AB$ vuông góc với $CB$ nên hai vectơ khác phương.
+#089
+A $\v{AD}=\v{BC}$, ngược chiều với $\v{CB}$.
+C $\v{OD}-\v{OA}=\v{AD}$, ngược chiều với $\v{CB}$.
+D $AB$ vuông góc với $CB$ nên hai vectơ khác phương.
+#081
+1 Trừ $\v{DO}$ cũng là cộng $\v{OD}$. Khi đó hai vectơ có nối đuôi nhau không?
+2 $\v{AO}-\v{DO}=\v{AO}+\v{OD}$. Dùng quy tắc ba điểm.
+3 Tổng là vectơ đi từ $A$ đến $D$. Tìm vectơ bằng nó trên cạnh đối của hình bình hành.
+A $\v{BA}$ nằm trên cạnh $AB$, còn kết quả nằm theo phương của $AD$.
+C $\v{DC}$ có phương của $AB$, còn kết quả nằm theo phương của $AD$.
+D $\v{AC}=2\v{AO}$. Muốn có $\v{AC}$ thì phải cộng $\v{AO}$ với $\v{OC}$.
+#082
+1 Đề hỏi câu sai. Vẽ đoạn $AB$ với trung điểm $I$, rồi đánh dấu chiều của từng vectơ.
+2 $\v{AI}=\v{IB}$ và $\v{IA}=\v{BI}$. Hai vectơ $\v{IA}$ và $\v{IB}$ đối nhau.
+3 Hiệu của hai vectơ bằng nhau là $\vec 0$. Trong từng phương án, xét hai vectơ là bằng nhau hay đối nhau.
+B $\v{AI}-\v{BI}=\v{AI}+\v{IB}=\v{AB}$. Câu này đúng.
+C $\v{AI}$ và $\v{IB}$ cùng chiều, cùng độ dài nên hiệu bằng $\vec 0$. Câu này đúng.
+D $\v{IA}$ và $\v{BI}$ cùng chiều, cùng độ dài nên hiệu bằng $\vec 0$. Câu này đúng.
+#083
+1 Đổi mọi phép trừ thành phép cộng vectơ đối. Sau đó xếp cho các vectơ nối đuôi nhau.
+2 $-\v{AC}=\v{CA}$. Quy tắc hiệu: $\v{OX}-\v{OY}=\v{YX}$.
+3 Với mỗi phương án, rút gọn một vế rồi so với vế kia. Đường đi khép kín thì tổng bằng $\vec 0$.
+A $\v{OA}=\v{CA}-\v{CO}$ theo quy tắc hiệu. Phương án này viết dấu cộng.
+C $\v{OB}-\v{OA}=\v{AB}$. Vế trái là $\v{BA}$ nên ngược chiều.
+D $\v{OA}=\v{OB}+\v{BA}$ theo quy tắc ba điểm. Phương án này viết dấu trừ.
+#084
+1 Trong mỗi vế, xem hai vectơ có chung điểm đầu hoặc chung điểm cuối không. Khi đó hiệu rút gọn được ngay.
+2 Chung điểm đầu: $\v{AX}-\v{AY}=\v{YX}$. Chung điểm cuối: $\v{XC}-\v{YC}=\v{XY}$.
+3 Rút gọn cả hai vế của phương án có vectơ chung đầu. Với các phương án khác, chuyển vế rồi thử trên hình bình hành.
+A Chuyển vế thành $\v{AB}+\v{DA}=\v{BC}+\v{CD}$, tức $\v{DB}=\v{BD}$. Điều này sai vì $B$ khác $D$.
+B Chuyển vế thành $\v{AC}+\v{AD}=\v{CB}+\v{BD}=\v{CD}$. Trong khi đó $\v{CD}=\v{AD}-\v{AC}$, nên phải có $\v{AC}=\vec 0$.
+C Chuyển vế thành $\v{DA}+\v{AC}=\v{CB}+\v{DB}$, tức $\v{DC}=\v{CB}+\v{DB}$. Vì $\v{DC}=\v{DB}+\v{BC}$ nên phải có $\v{BC}=\v{CB}$, vô lí.
+#085
+1 Hai đường chéo hình bình hành cắt nhau tại trung điểm. Bạn thử dùng tâm $O$ của hình.
+2 $O$ là trung điểm $AC$ nên $\v{MA}+\v{MC}=2\v{MO}$. $O$ cũng là trung điểm $BD$.
+3 Áp dụng cho cả hai đường chéo rồi so sánh hai tổng. Các phương án khác thì gộp theo cạnh.
+A $\v{MA}+\v{MB}$ hướng về trung điểm $AB$, còn $\v{MC}+\v{MD}$ hướng về trung điểm $CD$. Hai trung điểm này khác nhau.
+B $\v{MA}+\v{MD}$ hướng về trung điểm $AD$, còn $\v{MC}+\v{MB}$ hướng về trung điểm $BC$. Hai trung điểm này khác nhau.
+C Vế trái là $\v{AB}$, vế phải là $\v{CD}$. Hai vectơ này đối nhau.
+#086
+1 Hai vectơ chung gốc $A$. Hiệu của chúng là vectơ nối hai ngọn $B$ và $C$, còn phải chọn chiều.
+2 Quy tắc hiệu: $\v{AX}-\v{AY}=\v{YX}$. Mũi tên chỉ về ngọn của vectơ bị trừ.
+3 Vectơ bị trừ là $\v{AB}$ nên ngọn của kết quả là $B$.
+A Hiệu bằng $\vec 0$ chỉ khi $B$ trùng $C$.
+B Hai điểm đúng nhưng ngược chiều. $\v{BC}=\v{AC}-\v{AB}$.
+C Điểm $D$ không có trong biểu thức nên không thể xuất hiện ở kết quả với tứ giác bất kì.
+#087
+1 Viết mỗi vectơ theo quy tắc hiệu với một gốc chung. Chú ý thứ tự hai chữ.
+2 $\v{CX}-\v{CY}=\v{YX}$ và $\v{OB}-\v{OA}=\v{AB}$.
+3 Rút gọn vế phải của từng phương án rồi so với vế trái.
+A $\v{OB}-\v{BA}$ khác $\v{OB}+\v{BA}$. Quy tắc ba điểm cho $\v{OA}=\v{OB}+\v{BA}$.
+C Quy tắc ba điểm cho $\v{AB}=\v{AC}+\v{CB}$. Phương án này viết $\v{BC}$, ngược chiều.
+D $\v{OA}-\v{OB}=\v{BA}$. Vế trái là $\v{AB}$ nên ngược chiều.
+#088
+1 Rút gọn hiệu hai vectơ chung gốc $A$ trước khi tính độ dài.
+2 $\v{AB}-\v{AC}=\v{CB}$. Độ dài cần tìm là cạnh huyền $BC$.
+3 Dùng định lí Pythagore: $BC=\sqrt{(3a)^2+(4a)^2}$.
+B Cạnh huyền phải dài hơn cạnh góc vuông $4a$.
+C Đây là hiệu hai độ dài $4a-3a$. Độ dài của hiệu hai vectơ không tính như vậy.
+D Bình phương của $a\sqrt5$ là $5a^2$. Trong khi đó $(3a)^2+(4a)^2=25a^2$.
+#090
+1 Chuyển vế để được một đẳng thức có dạng "vectơ này bằng vectơ kia". Từ đó nhận ra hình bình hành.
+2 $\v{MA}=\v{MC}-\v{MB}=\v{BC}$ theo quy tắc hiệu.
+3 $\v{MA}=\v{BC}$ nghĩa là đi từ $M$ đến $A$ cùng chiều và bằng đi từ $B$ đến $C$. Vẽ rồi đọc tên bốn đỉnh theo vòng.
+B Hình bình hành $MABC$ cho $\v{MA}=\v{CB}$. Đề cho $\v{MA}=\v{BC}$.
+C Hình bình hành $MBAC$ cho $\v{MA}=\v{MB}+\v{MC}$. Đề cho $\v{MC}=\v{MA}+\v{MB}$.
+D Hình bình hành $MCAB$ có đường chéo xuất phát từ $M$ là $MA$. Theo đề, đường chéo xuất phát từ $M$ phải là $MC$.
+#091
+1 Đề hỏi mệnh đề sai. Rút gọn từng vế trái bằng cách thay vectơ bằng nhau trong hình bình hành.
+2 $\v{CO}=\v{OA}$, $\v{BC}=\v{AD}$ và $-\v{BD}=\v{DB}$, $-\v{CD}=\v{DC}$.
+3 Với mệnh đề có ba vectơ, đổi hết dấu trừ thành dấu cộng: $\v{DA}+\v{DB}+\v{DC}$. Dùng quy tắc hình bình hành cho $\v{DA}+\v{DC}$.
+A $\v{CO}-\v{OB}=\v{OA}-\v{OB}=\v{BA}$. Mệnh đề này đúng.
+B $\v{AB}-\v{BC}=\v{AB}-\v{AD}=\v{DB}$. Mệnh đề này đúng.
+C Vế trái là $\v{BA}$, vế phải là $\v{CD}$. Hai vectơ này bằng nhau nên mệnh đề đúng.
+#092
+1 Rút gọn mỗi hiệu thành một vectơ cạnh của hình bình hành.
+2 Quy tắc hiệu: $\v{OX}-\v{OY}=\v{YX}$. Hai cạnh đối cùng chiều thì cho hai vectơ bằng nhau.
+3 $\v{OB}-\v{OA}=\v{AB}$. Vectơ $\v{AB}$ bằng $\v{DC}$ hay $\v{CD}$?
+A Vế trái là $\v{BA}$, vế phải là $\v{DC}$. Hai vectơ này đối nhau.
+B Vế trái là $\v{AB}$, vế phải là $\v{CD}$. Hai vectơ này đối nhau.
+C Vế trái là $\v{BA}$, không phụ thuộc $O$. Vế phải lại thay đổi khi $O$ thay đổi.
+#093
+1 Rút gọn hai vế: một vế có tổng, một vế có hiệu. Vế nào không còn phụ thuộc $M$?
+2 $\v{MA}+\v{MB}=2\v{MI}$ và $\v{MA}-\v{MB}=\v{BA}$.
+3 Đẳng thức trở thành $2MI=AB$. Khoảng cách từ $M$ đến điểm $I$ cố định bằng bao nhiêu?
+B Trung trực là tập hợp điểm có $MA=MB$. Đẳng thức này cho $2MI=AB$.
+C $2MI=AB$ nên bán kính là một nửa $AB$, không phải $AB$.
+D Mọi điểm $M$ có $2MI=AB$ đều thỏa mãn, ở cả hai phía của $AB$. Không chỉ nửa đường tròn.
+#094
+1 Dựng hình bình hành $ABDC$. Tổng và hiệu của $\v{AB}$ và $\v{AC}$ là hai đường chéo của nó.
+2 Hình bình hành có hai đường chéo bằng nhau là hình chữ nhật.
+3 Tìm phương án nói rằng độ dài của tổng và độ dài của hiệu bằng nhau. Thử lại với góc $A$ vuông.
+B Đẳng thức này cho $2\v{AC}=\vec 0$, tức $A$ trùng $C$. Khi đó không còn tam giác.
+C Đẳng thức này chỉ xảy ra khi $\v{AB}$ và $\v{AC}$ cùng hướng. Khi đó ba điểm thẳng hàng.
+D Vế phải là $CB$. Trong tam giác, hiệu hai cạnh luôn nhỏ hơn cạnh thứ ba.
+#095
+1 Hai vectơ chung gốc $A$. Hiệu của chúng là vectơ nằm trên cạnh nào?
+2 $\v{AB}-\v{AC}=\v{CB}$ theo quy tắc hiệu.
+3 Độ dài cần tìm là độ dài cạnh $CB$ của tam giác đều.
+B Đây là độ dài đường cao. Hiệu hai vectơ nằm trên cạnh $BC$. ;; 3*sqrt(3)/2
+C Hai độ dài $AB$ và $AC$ bằng nhau nhưng hai vectơ khác hướng. Hiệu của chúng khác $\vec 0$. ;; 3-3
+D Đây là tổng hai độ dài $AB+AC$. Đề hỏi độ dài của hiệu hai vectơ. ;; 3+3
+#096
+1 Hai vectơ $\d{11}{4}\v{AB}$ và $\d{3}{7}\v{AC}$ vuông góc với nhau. Độ dài hiệu của chúng tính bằng định lí nào?
+2 Hiệu của hai vectơ vuông góc có độ dài $\sqrt{m^2+n^2}$, với $m$ và $n$ là độ dài của hai vectơ.
+3 Tính $\sqrt{\left(\d{11}{4}a\right)^2+\left(\d{3}{7}a\right)^2}$. Quy đồng mẫu là $28$.
+A Độ dài này phải lớn hơn $\d{11}{4}a$, tức lớn hơn $2{,}75a$. Số $2a$ nhỏ hơn.
+C Độ dài này phải lớn hơn $\d{11}{4}a$. Số $\d{\sqrt3}{2}a$ còn nhỏ hơn $a$.
+D Độ dài này phải lớn hơn $\d{11}{4}a$. Số $\d{\sqrt2}{2}a$ còn nhỏ hơn $a$.
+#097
+1 Hai lực vuông góc với nhau. Lực tổng hợp là đường chéo của hình gì?
+2 Hình bình hành có góc vuông là hình chữ nhật. Đường chéo tính bằng định lí Pythagore.
+3 Cường độ lực tổng hợp bằng $\sqrt{6^2+8^2}$.
+B Bạn đã cộng hai cường độ. Cách này chỉ đúng khi hai lực cùng hướng. ;; 6+8
+C Lực tổng hợp không thể lớn hơn $6+8=14$. Số $10\sqrt3$ lớn hơn $17$.
+D Đây là cường độ của một lực. Đường chéo hình chữ nhật phải dài hơn mỗi cạnh.
+#098
+1 Quy tắc ba điểm đúng với mọi ba điểm, dù tên chúng là gì. Bạn xét từng đẳng thức.
+2 $\v{XY}+\v{YZ}=\v{XZ}$. Nếu điểm nối chưa đứng cạnh nhau thì đổi chỗ hai vectơ.
+3 Tìm phương án mà sau khi đổi chỗ, điểm cuối của vectơ trước là điểm đầu của vectơ sau.
+A $\v{BC}=\v{AC}-\v{AB}$. Vế trái là tổng nên không bằng $\v{BC}$.
+C $\v{CA}+\v{AB}=\v{CB}$. Phương án này viết $\v{BA}$, ngược chiều.
+D $\v{AA}+\v{BB}=\vec 0$, còn $\v{AB}$ khác $\vec 0$ vì $A$ khác $B$.
+#100
+1 Bốn điểm là bất kì. Bạn thử chèn điểm để biến đổi một vế thành vế kia.
+2 $\v{AB}=\v{AD}+\v{DB}$ và $\v{CD}=\v{CB}+\v{BD}$. Hai vectơ $\v{DB}$ và $\v{BD}$ đối nhau.
+3 Cộng hai đẳng thức trên rồi so với các phương án. Các phương án khác thì rút gọn bằng quy tắc ba điểm.
+B $\v{AB}+\v{BC}+\v{CD}=\v{AD}$. Phương án này viết ngược chiều.
+C Vế trái là $\v{AC}$, vế phải là $\v{CA}$. Hai vectơ này đối nhau.
+D Vế phải là $\v{CB}=\v{AB}-\v{AC}$. Muốn bằng vế trái thì $\v{AD}=-\v{AC}$, không đúng với bốn điểm bất kì.
+#101
+1 Trong ba vectơ, hai vectơ nào nối đuôi nhau?
+2 $\v{AP}+\v{PC}=\v{AC}$. Cộng tiếp với $\v{CM}$ cũng bằng quy tắc ba điểm.
+3 Tổng cả ba là $\v{AM}$. $M$ là trung điểm của cạnh $AB$ dài $2a$.
+A Đường đi $A\to P\to C\to M$ kết thúc ở $M$, không quay về $A$.
+C Đây là nửa đường cao của tam giác cạnh $2a$. Kết quả $\v{AM}$ nằm trên cạnh $AB$.
+D Đây là độ dài cả cạnh $AB$. Vectơ tổng chỉ đi đến trung điểm $M$.
+#102
+1 Tổng hai vectơ xuất phát từ cùng một đỉnh cho đường chéo. Tổng hai vectơ nối đuôi nhau dùng quy tắc ba điểm.
+2 Quy tắc hình bình hành: tổng hai cạnh xuất phát từ $A$ là đường chéo xuất phát từ $A$.
+3 Rút gọn từng vế trái. Khi cần, thay $\v{CB}$ bằng $\v{DA}$ hoặc $\v{BC}$ bằng $\v{AD}$.
+A $\v{AB}+\v{CB}=\v{AB}+\v{DA}=\v{DB}$. Phương án này viết ngược chiều.
+B Theo quy tắc ba điểm, $\v{AB}+\v{BC}=\v{AC}$, không phải $\v{BD}$.
+C $\v{AC}=\v{AB}+\v{BC}$. Phương án này thay $\v{BC}$ bằng $\v{DB}$, là một đường chéo.
+#103
+1 Bốn phương án có cùng vế phải $\v{CA}$. Bạn rút gọn từng vế trái xem đi theo chiều nào.
+2 Thay vectơ bằng nhau trên hai cạnh đối: $\v{BA}=\v{CD}$, $\v{DA}=\v{CB}$, $\v{BC}=\v{AD}$.
+3 Tổng hai cạnh xuất phát từ $C$ mới cho $\v{CA}$. Tìm phương án đưa được về dạng đó.
+A $\v{AB}+\v{BC}=\v{AC}$, ngược chiều với $\v{CA}$.
+B $\v{AO}+\v{OC}=\v{AC}$, ngược chiều với $\v{CA}$.
+D $\v{DC}+\v{BC}=\v{AB}+\v{BC}=\v{AC}$, ngược chiều với $\v{CA}$.
+#104
+1 $M$ và $N$ là trung điểm của hai cạnh đối. Vectơ $\v{MC}$ bằng vectơ nào trên cạnh $AD$?
+2 $M$ và $N$ là trung điểm nên $\v{MC}=\d{1}{2}\v{BC}=\d{1}{2}\v{AD}=\v{AN}$.
+3 Thay vào: $\v{NC}+\v{MC}=\v{AN}+\v{NC}$. Dùng quy tắc ba điểm.
+B $\v{NM}=\v{NC}+\v{CM}$. Đề cho $\v{MC}$, ngược chiều với $\v{CM}$.
+C Đường chéo đúng nhưng ngược chiều. Đường đi bắt đầu từ $A$.
+D $\v{MN}$ có phương của $AB$. Tổng này đi từ $A$ đến $C$.
+#105
+1 Bạn dời $\v{FE}$ về cùng gốc $A$ với $\v{AB}$. Vectơ nào gốc $A$ bằng $\v{FE}$?
+2 Tứ giác $AOEF$ là hình thoi nên $\v{FE}=\v{AO}$. Tam giác $ABO$ đều nên góc giữa hai vectơ là $60^\circ$.
+3 $\v{AB}+\v{AO}=2\v{AI}$ với $I$ là trung điểm $BO$. $AI$ là đường cao của tam giác đều cạnh $a$.
+A Độ dài tổng bằng $a$ khi góc giữa hai vectơ là $120^\circ$. Ở đây góc này là $60^\circ$.
+C Độ dài tổng bằng $a\sqrt2$ khi hai vectơ vuông góc. Ở đây góc giữa chúng là $60^\circ$.
+D Đây là độ dài đường cao $AI$. Tổng hai vectơ bằng $2\v{AI}$.
+#106
+1 Hai lực bằng nhau và hợp góc $60^\circ$. Hình bình hành dựng trên chúng là hình gì?
+2 Đó là hình thoi cạnh $60$. Đường chéo ứng với góc $60^\circ$ gấp đôi đường cao của tam giác đều cạnh $60$.
+3 Đường cao của tam giác đều cạnh $60$ bằng $60\sin 60^\circ$. Gấp đôi số này.
+A Góc giữa hai lực nhọn nên hợp lực phải lớn hơn mỗi lực $60$ N.
+B Đây mới là nửa đường chéo, tức đường cao của tam giác đều cạnh $60$. ;; 60*sqrt(3)/2
+C Bạn đã cộng hai cường độ. Cách này chỉ đúng khi hai lực cùng hướng. ;; 60+60
+#107,136
+1 $AC$ và $AH$ không vuông góc và cũng không bằng nhau. Góc giữa hai vectơ này là bao nhiêu?
+2 $AH=\d{a\sqrt3}{2}$ và $\widehat{HAC}=30^\circ$. Dùng $|\vec x+\vec y|^2=|\vec x|^2+|\vec y|^2+2\vec x\cdot\vec y$.
+3 Tính $a^2+\d{3a^2}{4}+2\cdot a\cdot\d{a\sqrt3}{2}\cos 30^\circ$ rồi lấy căn bậc hai.
+#107
+A Đây là độ dài $AH$. Hai vectơ tạo góc nhọn nên tổng phải dài hơn mỗi vectơ.
+C $a+\d{a\sqrt3}{2}$ là số lớn nhất có thể, và nó nhỏ hơn $2a$.
+D Bình phương của $a\sqrt3$ là $3a^2$. Bình phương độ dài tổng tính được lớn hơn $3a^2$.
+#136
+A Hai vectơ tạo góc nhọn nên tổng phải dài hơn mỗi vectơ. $AC$ đã dài bằng $a$.
+B $a+\d{a\sqrt3}{2}$ là số lớn nhất có thể, và nó nhỏ hơn $2a$.
+C Đây là độ dài $AH$. Tổng còn có thêm $\v{AC}$.
+#108
+1 $N$ đối xứng với $C$ qua $D$. Vectơ $\v{DC}$ bằng vectơ nào có điểm cuối là $D$?
+2 $D$ là trung điểm $NC$ nên $\v{DC}=\v{ND}$. Suy ra $\v{DC}+\v{DM}=\v{ND}+\v{DM}=\v{NM}$.
+3 Kẻ $MK\perp CD$ tại $K$, $K$ là trung điểm $CD$. Khi đó $MK=3a$ và $NK=3a+\d{3a}{2}$.
+A $NM^2=(3a)^2+\left(\d{9a}{2}\right)^2=\d{117a^2}{4}$. Bình phương của phương án này là $\d{135a^2}{4}$.
+B Bình phương của $3a\sqrt5$ là $45a^2$. Còn $NM^2=(3a)^2+\left(\d{9a}{2}\right)^2$, nhỏ hơn $30a^2$.
+D Số này nhỏ hơn $2a$. $NM$ phải dài hơn khoảng cách $3a$ từ $M$ đến đường thẳng $CD$.
+#109
+1 $M$ là trung điểm $BC$. Tổng $\v{GB}+\v{GC}$ viết theo $\v{GM}$ thế nào?
+2 $\v{GB}+\v{GC}=2\v{GM}$. Trọng tâm cho $GM=\d{1}{3}AM$ với $AM=\d{a\sqrt3}{2}$.
+3 Tính $2\cdot\d{1}{3}\cdot\d{a\sqrt3}{2}$.
+A Tổng bằng $2GM$, tức bằng $AG$. Số $a\sqrt3$ dài hơn cả cạnh tam giác.
+B $AG=\d{2}{3}AM$ với $AM=\d{a\sqrt3}{2}$. Phương án này là $\d{4}{3}AM$, dài hơn cả $AM$.
+D Đây là độ dài $AM$. Tổng $\v{GB}+\v{GC}$ chỉ dài bằng $\d{2}{3}AM$.
+#110
+1 Đề hỏi đẳng thức sai. Rút gọn mỗi hiệu thành một vectơ rồi so chiều của hai vế.
+2 Quy tắc hiệu: $\v{OX}-\v{OY}=\v{YX}$. Trong hình bình hành, $\v{BA}=\v{CD}$ và $\v{BC}=\v{AD}$.
+3 Với đẳng thức có hiệu ở cả hai vế, rút gọn riêng từng vế. Hai vectơ cùng độ dài vẫn có thể ngược chiều.
+A $\v{OA}-\v{OB}=\v{BA}=\v{CD}$. Đẳng thức này đúng.
+C $\v{AB}-\v{AD}=\v{DB}$ theo quy tắc hiệu. Đẳng thức này đúng.
+D Cả hai vế đều bằng $\v{AC}$. Đẳng thức này đúng.
+#111
+1 $DN$ là đường trung bình. Nó song song với cạnh nào và bằng bao nhiêu phần cạnh đó?
+2 $\v{DN}=\d{1}{2}\v{BA}=\v{BM}=\v{MA}$. Vectơ đối phải có chiều ngược lại.
+3 Lấy các vectơ bằng $\v{DN}$ rồi đảo chiều từng vectơ. Nhớ cả vectơ trên chính đoạn $DN$.
+B $\v{MA}$ cùng chiều với $\v{DN}$ nên bằng $\v{DN}$, không phải vectơ đối.
+C Danh sách này còn thiếu $\v{ND}$, vectơ đối nằm trên chính đoạn $DN$.
+D $\v{BM}$ cùng chiều với $\v{DN}$ nên bằng $\v{DN}$, không phải vectơ đối.
+#112
+1 Trừ $\v{CB}$ là cộng $\v{BC}$. Vectơ $\v{BC}$ bằng vectơ nào có điểm đầu $A$?
+2 $\v{BC}=\v{AD}$ nên $\v{OA}-\v{CB}=\v{OA}+\v{AD}$. Dùng quy tắc ba điểm.
+3 Tổng là $\v{OD}$. Độ dài $OD$ bằng nửa đường chéo của hình vuông cạnh $a$.
+A Kết quả là nửa đường chéo hình vuông, phải nhỏ hơn cạnh $a$.
+B Bình phương của số này là $\d{3a^2}{4}$. Còn $OD^2+OA^2=a^2$ nên $OD^2$ chỉ bằng nửa $a^2$.
+D Đây là độ dài cả đường chéo. $O$ là trung điểm của đường chéo.
+#113
+1 Biết độ dài hai vectơ và góc giữa chúng. Bạn tính bình phương độ dài của tổng và của hiệu.
+2 $|\vec a\pm\vec b|^2=|\vec a|^2+|\vec b|^2\pm2\vec a\cdot\vec b$, với $\vec a\cdot\vec b=6\cdot3\cdot\cos60^\circ$.
+3 $\vec a\cdot\vec b=9$. Tính $\sqrt{36+9+18}$ và $\sqrt{36+9-18}$ rồi đưa thừa số ra ngoài căn.
+A $3\sqrt5=\sqrt{45}$ là độ dài tổng khi hai vectơ vuông góc. Độ dài hiệu ở đây là $\sqrt{27}$.
+C Tổng này xấp xỉ $31$. Theo bất đẳng thức tam giác, mỗi độ dài không vượt quá $6+3=9$ nên tổng không quá $18$.
+D Số này xấp xỉ $5{,}3$. Riêng $|\vec a+\vec b|=\sqrt{63}$ đã lớn hơn $7$.
+#114
+1 Hai vế có tổng ba vectơ gốc $O$. Bạn viết $\v{OD}$ theo $\v{OA}$ và $\v{OM}$.
+2 $D$ là trung điểm $AM$ nên $2\v{OD}=\v{OA}+\v{OM}$. Tương tự với $E$ và $F$.
+3 Cộng ba đẳng thức. Dùng thêm $2\v{OM}=\v{OB}+\v{OC}$ và hai hệ thức tương tự để tính $\v{OM}+\v{ON}+\v{OP}$.
+B Khi $O$ ở rất xa tam giác, sáu vectơ gần bằng nhau. Hai tổng gần bằng nhau nên hệ số ở hai vế không thể là $2$ và $3$.
+C Khi $O$ ở rất xa tam giác, sáu vectơ gần bằng nhau. Hai tổng gần bằng nhau nên không thể có hệ số $2$.
+D Khi $O$ ở rất xa tam giác, sáu vectơ gần bằng nhau. Hai tổng gần bằng nhau nên không thể có hệ số $3$.
+#116
+1 Độ dài của một vectơ không bao giờ âm. Hệ số $-3$ ảnh hưởng thế nào đến độ dài?
+2 $|k\vec a|=|k|\cdot|\vec a|$. Dấu của $k$ chỉ quyết định hướng.
+3 Tính $|-3|\cdot 4$.
+B Độ dài không thể âm. Phải lấy giá trị tuyệt đối của $-3$.
+C Bạn đã cộng $3$ với $4$. Phải nhân hai số này. ;; 3+4
+D Bạn đã cộng $-3$ với $4$. Phải nhân $|-3|$ với $4$. ;; -3+4
+#117
+1 Phá ngoặc trước rồi gộp các vectơ giống nhau. Chú ý dấu trừ đứng trước ngoặc thứ hai.
+2 $-3(\vec a-\vec b)=-3\vec a+3\vec b$. Cả hai số hạng trong ngoặc đều đổi dấu.
+3 Gộp $2\vec a-3\vec a$ và $2\vec b+3\vec b$.
+A Hệ số của $\vec b$ là $2-3$ khi bạn quên đổi dấu trong ngoặc thứ hai. Đúng ra phải là $2+3$.
+C Kết quả này lấy $2\vec a+3\vec a$ và $2\vec b-3\vec b$. Dấu trừ trước ngoặc thứ hai đã bị bỏ qua.
+D Hệ số của $\vec b$ là $2+3$, vì số $3$ cũng nhân vào $\vec b$.
+#118
+1 Hai vectơ cùng phương khi vectơ này bằng một số nhân với vectơ kia. Hai hệ số phải cùng nhân với một số.
+2 Vectơ $m\vec a+n\vec b$ cùng phương với $2\vec a-3\vec b$ khi $\d{m}{2}=\d{n}{-3}$.
+3 Với mỗi phương án, chia hệ số của $\vec a$ cho $2$ và hệ số của $\vec b$ cho $-3$. Hai thương phải bằng nhau.
+A Hai thương là $\d{4}{2}=2$ và $\d{6}{-3}=-2$. Chúng khác nhau.
+B Hai thương là $\d{2}{2}=1$ và $\d{3}{-3}=-1$. Chúng khác nhau.
+D Hai thương là $\d{-2}{2}=-1$ và $\d{-6}{-3}=2$. Chúng khác nhau.
+#119
+1 Dựng hình bình hành nhận $AB$ và $AC$ làm hai cạnh. $M$ nằm ở đâu trên đường chéo?
+2 Tổng $\v{AB}+\v{AC}$ là đường chéo xuất phát từ $A$. Trung điểm $M$ của $BC$ cũng là trung điểm của đường chéo này.
+3 Vậy $\v{AM}$ bằng mấy phần của tổng $\v{AB}+\v{AC}$?
+A Tổng này là cả đường chéo hình bình hành, dài gấp đôi $AM$.
+B $\v{AB}-\v{AC}=\v{CB}$. Vectơ này nằm trên cạnh $BC$, không cùng phương với $\v{AM}$.
+C $\v{AC}-\v{AB}=\v{BC}$. Vectơ này nằm trên cạnh $BC$, không cùng phương với $\v{AM}$.
+#120
+1 Nhân vectơ với số $k$ thì từng tọa độ đều nhân với $k$. Bạn tính lại hai tích rồi so với kết quả ghi ở bước sau.
+2 $ku=(k\cdot2;k\cdot(-3))$. Tích của hai số âm là số dương.
+3 Xem bước ghép tọa độ có dùng đúng hai kết quả đã tính trước đó hay không.
+A $-2\cdot2=-4$. Bước này đúng.
+B $-2\cdot(-3)=6$. Bước này đúng.
+D $k=-2<0$. Bước này đúng.
+#121
+1 Hệ số $-3$ cho biết hai điều: dấu cho biết hướng, giá trị tuyệt đối cho biết độ dài.
+2 Nếu $k<0$ thì $k\vec a$ và $\vec a$ có hướng thế nào? Độ dài của $k\vec a$ bằng $|k|\cdot|\vec a|$.
+3 Kiểm tra từng câu với $k=-3$: xét dấu cho câu về hướng, xét $|-3|=3$ cho câu về độ dài.
+A Hệ số $-3$ là số âm nên hướng bị đảo lại.
+C Độ dài không thể âm. Độ dài của $-3\vec a$ bằng $3|\vec a|$.
+D Phần độ dài đúng nhưng phần hướng sai, vì hệ số $-3$ là số âm.
+#122
+1 $G$ nằm trên $AM$. Vẽ rồi xem $\v{GA}$ cùng chiều hay ngược chiều với $\v{AM}$ và $\v{GM}$.
+2 Trọng tâm cho $GA=\d{2}{3}AM$ và $GA=2GM$.
+3 Tỉ số độ dài đã có, bạn chỉ còn phải đặt dấu. Từ $G$ đi đến $A$ là đi ngược chiều từ $A$ xuống $M$.
+A Tỉ số độ dài đúng nhưng $\v{GA}$ ngược chiều với $\v{GM}$, nên hệ số phải âm.
+C $GA$ dài gấp đôi $GM$, không phải $\d{2}{3}GM$. Chiều cũng ngược nhau.
+D $\d{1}{2}\v{AM}$ đi từ $A$ về phía $M$. $\v{GA}$ lại đi về phía $A$, và $GA=\d{2}{3}AM$.
+#124
+1 Hai vectơ cùng phương khi vectơ này bằng một số nhân với vectơ kia. Hai hệ số phải cùng nhân với một số.
+2 Vectơ $p\vec a+q\vec b$ cùng phương với $\vec a-2\vec b$ khi $\d{q}{p}=-2$.
+3 Với mỗi phương án, lấy hệ số của $\vec b$ chia cho hệ số của $\vec a$. So kết quả với $-2$.
+A Tỉ số là $\d{4}{2}=2$, khác $-2$.
+B Tỉ số là $\d{2}{-4}=-\d{1}{2}$, khác $-2$.
+D Tỉ số là $\d{-5}{10}=-\d{1}{2}$, khác $-2$.
+#125
+1 $I$ là trung điểm của $AG$. Bạn viết $\v{CI}$ theo hai vectơ gốc $C$ là $\v{CA}$ và $\v{CG}$.
+2 $\v{CI}=\d{1}{2}\left(\v{CA}+\v{CG}\right)$. Trọng tâm cho $\v{CG}=\d{1}{3}\left(\v{CA}+\v{CB}\right)$.
+3 Thay vào: $\d{1}{2}\left(\v{CA}+\d{1}{3}\v{CA}+\d{1}{3}\v{CB}\right)$. Gộp hệ số của từng vectơ.
+A Hệ số của $\v{CB}$ chỉ đến từ $\v{CG}$, là $\d{1}{2}\cdot\d{1}{3}$. Số này nhỏ hơn $\d{1}{3}$.
+B Hệ số của $\v{CA}$ là $\d{1}{2}\left(1+\d{1}{3}\right)$. Số này lớn hơn $\d{1}{2}$ nên không thể là $\d{2}{5}$.
+C Hệ số của $\v{CB}$ chỉ đến từ $\v{CG}$, là $\d{1}{2}\cdot\d{1}{3}$. Số này nhỏ hơn $\d{1}{2}$.
+#126
+1 Tọa độ của vectơ lấy điểm nào trừ điểm nào?
+2 $\v{AB}=(x_B-x_A;y_B-y_A)$: lấy điểm cuối trừ điểm đầu.
+3 Tính $-1-2$ cho hoành độ và $3-(-1)$ cho tung độ.
+B Đây là tọa độ của $\v{BA}$, lấy $A$ trừ $B$.
+C Đây là tổng hai tọa độ. Tọa độ của vectơ phải lấy hiệu.
+D Tung độ là $3-(-1)$. Trừ số $-1$ thành cộng $1$.
+#127
+1 Tọa độ của vectơ cho biết hai cạnh góc vuông. Độ dài là cạnh huyền.
+2 $|\vec a|=\sqrt{x^2+y^2}$ với $\vec a=(x;y)$. Bình phương của số âm là số dương.
+3 Tính $\sqrt{(-5)^2+12^2}$.
+A Bạn đã cộng hai tọa độ. Phải bình phương từng tọa độ, cộng lại rồi lấy căn. ;; -5+12
+C Bạn đã cộng hai giá trị tuyệt đối. Phải bình phương từng tọa độ, cộng lại rồi lấy căn. ;; 5+12
+D Bạn đã lấy hiệu hai bình phương. Công thức là tổng: $(-5)^2=25$ mang dấu cộng. ;; sqrt(12^2-5^2)
+#128
+1 Trọng tâm có tọa độ là trung bình cộng của ba đỉnh. Phải chia cho mấy?
+2 $x_G=\d{x_A+x_B+x_C}{3}$, tung độ tính tương tự.
+3 Tính $\d{1+3+5}{3}$ và $\d{4+(-2)+7}{3}$.
+A Tổng mỗi tọa độ là $9$. Kết quả $4{,}5$ có được khi chia cho $2$, trong khi tam giác có ba đỉnh.
+B Đây mới là tổng ba tọa độ. Còn phải chia cho $3$.
+D Đây là trung bình cộng của $A$ và $B$, tức là trung điểm $AB$. Còn đỉnh $C$ nữa.
+#129
+1 Hai vectơ cùng phương khi hai tọa độ của vectơ này cùng nhân với một số để ra vectơ kia.
+2 $(x;y)$ cùng phương với $(2;-3)$ khi $\d{x}{2}=\d{y}{-3}$.
+3 Với mỗi phương án, tính hai thương rồi so sánh. Chú ý dấu.
+A Hai thương là $\d{3}{2}$ và $\d{-2}{-3}=\d{2}{3}$. Chúng khác nhau.
+B Hai thương là $\d{4}{2}=2$ và $\d{6}{-3}=-2$. Chúng khác nhau.
+C Hai thương là $\d{-2}{2}=-1$ và $\d{-3}{-3}=1$. Chúng khác nhau.
+#130
+1 Tính lại từng hiệu. Tọa độ của $\v{AB}$ lấy điểm cuối trừ điểm đầu.
+2 $\v{AB}=(x_B-x_A;y_B-y_A)$. Hai hiệu này đã xuất hiện trong lời giải.
+3 So sánh tọa độ $\v{AB}$ ghi trong lời giải với hai hiệu $5-2$ và $3-1$, kể cả dấu.
+A $5-2=3$ là hiệu hai hoành độ. Bước này đúng.
+C $3-1=2$ là hiệu hai tung độ. Bước này đúng.
+D $AB=\sqrt{3^2+2^2}=\sqrt{13}$. Bước này đúng.
+#131
+1 Tọa độ của vectơ là hai hệ số đứng trước $\vec i$ và $\vec j$.
+2 Nếu $\vec u=x\vec i+y\vec j$ thì $\vec u=(x;y)$. Hệ số của $\vec i$ viết trước.
+3 Hệ số của $\vec i$ là $2$. Hệ số của $\vec j$ trong $-\vec j$ là số nào?
+A Hai hệ số bị đổi chỗ. Hệ số của $\vec i$ phải đứng trước.
+C Hệ số của $\vec i$ phải đứng trước, và dấu trừ trước $\vec j$ không được bỏ.
+D Tọa độ là hai số. Không viết kèm $\vec i$ và $\vec j$.
+#132
+1 Tọa độ của vectơ là hai hệ số đứng trước $\vec i$ và $\vec j$, kể cả dấu.
+2 Nếu $\vec u=x\vec i+y\vec j$ thì $\vec u=(x;y)$.
+3 Đọc hệ số của $\vec i$ trước, rồi hệ số của $\vec j$. Hệ số không viết ra thì bằng $1$.
+A Trước $\vec j$ là dấu cộng nên tung độ dương.
+C Trước $\vec i$ là $-2$ và trước $\vec j$ là $+1$. Cả hai dấu đều bị đảo.
+D Hệ số của $\vec i$ là $-2$, mang dấu âm.
+#133
+1 Tính $2\vec b$ trước rồi mới cộng với $\vec a$. Làm riêng từng tọa độ.
+2 $2\vec b=(2\cdot(-3);2\cdot(-2))$. Cộng hai vectơ thì cộng từng tọa độ.
+3 Tính $-4+2\cdot(-3)$ và $1+2\cdot(-2)$.
+A Hoành độ của $\vec a$ và của $\vec b$ đều âm. Tổng $-4-6$ không thể dương.
+C Đây là $\vec a-\vec b$. Đề yêu cầu $\vec a+2\vec b$.
+D Hoành độ của $\vec a$ và của $\vec b$ đều âm. Tổng $-4-6$ không thể bằng $1$.
+#134
+1 Hoành độ đi với $\vec i$ hay $\vec j$?
+2 Nếu $\vec a=(x;y)$ thì $\vec a=x\vec i+y\vec j$.
+3 Hoành độ là $2$, tung độ là $3$. Đặt mỗi số trước đúng vectơ đơn vị.
+A Hai hệ số bị đổi chỗ. Vectơ này có tọa độ $(3;2)$.
+B Vectơ này có tọa độ $(0;3)$, thiếu phần hoành độ.
+C Vectơ này có tọa độ $(2;0)$, thiếu phần tung độ.
+#135
+1 $N$ đối xứng với $C$ qua $D$ nên $DN=CD$. Bạn tạo một tam giác vuông có cạnh huyền $MN$.
+2 Kẻ $MK\perp CD$ tại $K$ thì $K$ là trung điểm $CD$ và $MK=a$.
+3 $NK=ND+DK=a+\d{a}{2}$. Dùng định lí Pythagore trong tam giác $MKN$.
+A Bình phương của số này là $\d{15a^2}{4}$. Còn $MK^2+NK^2=a^2+\d{9a^2}{4}$.
+B Số này nhỏ hơn $a$. $MN$ phải dài hơn khoảng cách $a$ từ $M$ đến đường thẳng $CD$.
+D Số này nhỏ hơn $a$. $MN$ phải dài hơn khoảng cách $a$ từ $M$ đến đường thẳng $CD$.
+#137
+1 Đổi dấu trừ thành dấu cộng: $-\v{HC}=\v{CH}$. Khi đó hai vectơ có chung gốc nào?
+2 $\v{CA}-\v{HC}=\v{CA}+\v{CH}$. Góc giữa hai vectơ này là $\widehat{ACH}=60^\circ$.
+3 Bình phương độ dài: $a^2+\left(\d{a}{2}\right)^2+2\cdot a\cdot\d{a}{2}\cos60^\circ$. Tính rồi lấy căn.
+A Hai vectơ $\v{CA}$ và $\v{CH}$ tạo góc nhọn. Tổng phải dài hơn $CA=a$.
+B $a+\d{a}{2}$ là độ dài tổng khi hai vectơ cùng hướng. Ở đây góc giữa chúng là $60^\circ$.
+C Bình phương của số này là $\d{4a^2}{3}$. Còn tổng $a^2+\d{a^2}{4}+\d{a^2}{2}$ lớn hơn $\d{3a^2}{2}$.
+#138
+1 Tọa độ của vectơ là hai hệ số đứng trước $\vec i$ và $\vec j$, kể cả dấu.
+2 Nếu $\vec u=x\vec i+y\vec j$ thì $\vec u=(x;y)$. Hệ số của $\vec i$ viết trước.
+3 Đọc hệ số của $\vec i$ rồi đến hệ số của $\vec j$, giữ nguyên dấu.
+A Hai hệ số bị đổi chỗ. Hệ số của $\vec i$ phải đứng trước.
+C Số $6$ là hệ số của $\vec j$ nên phải là tung độ, và mang dấu dương.
+D Hai số đúng chỗ nhưng dấu đều bị đảo.
+#139
+1 Nhân $\vec u$ với một số để mất mẫu. Vectơ mới vẫn cùng phương với $\vec u$.
+2 Nhân $\vec u$ với $3$ được $(-5;3)$. Vectơ cùng phương với $\vec u$ có hai tọa độ tỉ lệ với $-5$ và $3$.
+3 Với mỗi phương án, chia hoành độ cho $-5$ và tung độ cho $3$. Hai thương phải bằng nhau.
+A Hai thương là $\d{-5}{-5}=1$ và $\d{2}{3}$. Chúng khác nhau.
+B Hai tọa độ cùng dấu, trong khi hai tọa độ của $\vec u$ trái dấu. Hai vectơ không cùng phương.
+C Hai thương là $\d{1}{5}$ và $\d{5}{9}$. Hai tọa độ đã bị đổi chỗ.
+#140
+1 Viết tọa độ của $\vec u$ trước rồi mới tính độ dài.
+2 $\vec u=(7;-2)$ và $|\vec u|=\sqrt{x^2+y^2}$.
+3 Tính $\sqrt{7^2+(-2)^2}$. Bình phương của $-2$ mang dấu dương.
+B Bạn đã lấy hiệu hai bình phương. $(-2)^2=4$ phải cộng vào $49$. ;; sqrt(7^2-2^2)
+C Đây là căn của $7-2$. Công thức cần bình phương từng tọa độ. ;; sqrt(7-2)
+D Đây là căn của $7+2$. Công thức cần bình phương từng tọa độ. ;; sqrt(7+2)
+#141
+1 Chọn một điểm làm gốc rồi tính các vectơ đi đến ba điểm còn lại. Hai vectơ nào cùng phương?
+2 Lấy gốc $A(3;0)$: $\v{AB}=(1;-3)$, $\v{AC}=(5;-1)$, $\v{AD}=(-5;1)$.
+3 So sánh từng cặp trong ba vectơ này. Cặp cùng phương cho ba điểm thẳng hàng.
+A $\v{BC}=(4;2)$ và $\v{BD}=(-6;4)$. Hai thương $\d{-6}{4}$ và $\d{4}{2}$ khác nhau.
+B $\v{AB}=(1;-3)$ và $\v{AC}=(5;-1)$. Hai thương $5$ và $\d{1}{3}$ khác nhau.
+C $\v{AB}=(1;-3)$ và $\v{AD}=(-5;1)$. Hai thương $-5$ và $-\d{1}{3}$ khác nhau.
+#142
+1 Trung điểm nằm chính giữa hai điểm. Tọa độ của nó là trung bình cộng của hai số nào?
+2 Hoành độ trung điểm là trung bình cộng hai hoành độ, tung độ là trung bình cộng hai tung độ.
+3 Thử công thức với $M(0;0)$ và $N(2;4)$. Trung điểm phải là $(1;2)$.
+A Với $M(2;2)$ và $N(4;4)$, công thức này cho $(-1;-1)$, không nằm giữa hai điểm.
+C Chia cho $3$ là công thức trọng tâm tam giác. Trung điểm chỉ có hai điểm.
+D Công thức này lấy hoành độ của $M$ cộng tung độ của $M$. Phải cộng hoành độ với hoành độ.
+#143
+1 Cộng hai vectơ thì cộng những tọa độ nào với nhau?
+2 Cộng tọa độ tương ứng: $\vec a+\vec b=(x_1+x_2;y_1+y_2)$.
+3 Tính $3+(-1)$ và $-4+2$.
+A Đây là $\vec b-\vec a$. Đề yêu cầu cộng.
+C Đây là $\vec a-\vec b$. Đề yêu cầu cộng.
+D Đây là tích từng cặp tọa độ. Phải cộng chứ không nhân.
+#144
+1 Tọa độ trung điểm là trung bình cộng. Bạn làm riêng hoành độ và tung độ.
+2 Công thức trung điểm là $I\left(\d{x_A+x_B}{2};\d{y_A+y_B}{2}\right)$.
+3 Tính $\d{3+1}{2}$ và $\d{-5+7}{2}$.
+A Tung độ là $\d{-5+7}{2}$. Tử số dương nên kết quả phải dương.
+B Đây là $B$ trừ $A$, tức tọa độ của $\v{AB}$.
+C Đây mới là hai tổng. Còn phải chia mỗi tổng cho $2$.
+#145
+1 Tích vô hướng là một số. Bạn nhân hoành độ với hoành độ, tung độ với tung độ.
+2 Công thức theo tọa độ là $\vec a\cdot\vec b=x_1x_2+y_1y_2$.
+3 Tính $1\cdot(-3)+(-4)\cdot2$. Cả hai tích đều âm.
+A Bạn đã trừ hai tích. Công thức là cộng: $-3$ cộng với $-8$. ;; 1*(-3)-(-4)*2
+C Hai tích là $-3$ và $-8$. Bạn cộng lại hai số này xem có ra $-10$ không.
+D Bạn đã nhân chéo. Phải nhân hoành độ với hoành độ, tung độ với tung độ. ;; 1*2+(-4)*(-3)
+#146
+1 Tam giác $OAB$ có đỉnh $O$ là gốc tọa độ. Tọa độ của $O$ là gì?
+2 Trọng tâm: cộng ba hoành độ rồi chia $3$, cộng ba tung độ rồi chia $3$.
+3 Tính $\d{0+(-2)+5}{3}$ và $\d{0+(-2)+(-4)}{3}$.
+B Đây mới là hai tổng. Còn phải chia mỗi tổng cho $3$.
+C Tổng ba hoành độ là $0-2+5$, một số dương. Hoành độ của $G$ không thể âm.
+D Tổng ba hoành độ dương, tổng ba tung độ âm. Cả hai dấu ở đây đều bị đảo.
+#147
+1 Tính $-2\vec a$ và $3\vec b$ trước, rồi cộng. Làm riêng từng tọa độ.
+2 $-2\vec a=(2;-4)$ và $3\vec b=(9;6)$.
+3 Tính $2+9$ và $-4+6$.
+A Hoành độ là $-2\cdot(-1)+3\cdot3$. Số $3\cdot3=9$ cộng với một số dương phải lớn hơn $9$.
+B Tung độ là $-2\cdot2+3\cdot2$. Số hạng đầu âm nên kết quả nhỏ hơn $6$.
+D Đây là $\vec a+\vec b$. Đề yêu cầu nhân thêm các hệ số $-2$ và $3$.
+#148
+1 Biết trọng tâm và hai đỉnh. Tổng ba hoành độ của ba đỉnh bằng bao nhiêu?
+2 $x_A+x_B+x_C=3x_G$, tung độ tương tự.
+3 Tính $3\cdot1-2-(-3)$ và $3\cdot1-1-0$.
+B Tung độ là $3-1-0$, một số dương.
+C Thử lại: $\d{2-3-2}{3}=-1$, khác hoành độ $1$ của $G$.
+D Thử lại: $\d{2-3+2}{3}=\d{1}{3}$, khác hoành độ $1$ của $G$.
+#149
+1 Gọi $M(x;y)$. Bạn đổi đẳng thức vectơ thành hai phương trình, một cho $x$ và một cho $y$.
+2 Hoành độ: $(1-x)+(4-x)-3(2-x)=0$. Tung độ: $(3-y)+(0-y)-3(-5-y)=0$.
+3 Rút gọn từng phương trình. Các hệ số của $x$ là $-1-1+3$.
+A Thay $y=18$ vào phương trình tung độ được $3-2\cdot18+15+3\cdot18$, khác $0$.
+B Thay $x=-1$ vào phương trình hoành độ được $2+5-9=-2$, khác $0$.
+C Hoành độ và tung độ bị đổi chỗ.
+#150
+1 $B$ là trung điểm của $AI$. Điểm cần tìm $I$ là một đầu mút, không phải trung điểm.
+2 $x_B=\d{x_A+x_I}{2}$ nên $x_I=2x_B-x_A$. Tung độ tương tự.
+3 Tính $2\cdot(-1)-2$ và $2\cdot6-2$.
+A Điểm này có hoành độ $-\d{3}{2}$. Hoành độ trung điểm của $A$ và nó là $\d{1}{4}$, khác $-1$.
+B Hoành độ trung điểm của $A$ và điểm này là $\d{2+0}{2}=1$, khác $-1$.
+D Đây là trung điểm của $AB$. Đề yêu cầu $B$ là trung điểm của $AI$.
+#151
+1 Đề hỏi câu sai. Tính độ dài ba cạnh trước rồi kiểm tra từng câu.
+2 $AB=3$, $AC=4$, $BC=5$ và $\v{AC}=(4;0)$. Côsin của góc giữa hai vectơ bằng tích vô hướng chia cho tích hai độ dài.
+3 Phân biệt $\v{CB}=(-4;3)$ với $\v{BC}=(4;-3)$. Tính dấu của $\v{AC}\cdot\v{CB}$ và $\v{AC}\cdot\v{BC}$.
+A $3^2+4^2=5^2$ nên tam giác vuông tại $A$. Câu này đúng.
+B Chu vi bằng $3+4+5=12$. Câu này đúng.
+D $\v{AC}\cdot\v{BC}=4\cdot4+0\cdot(-3)=16$. Câu này đúng.
+#152
+1 $C$ nằm trên $Ox$ nên tung độ của $C$ đã biết. Tam giác vuông tại $A$ thì hai vectơ nào vuông góc?
+2 Đặt $C(c;0)$. Điều kiện là $\v{AB}\cdot\v{AC}=0$ với $\v{AB}=(2;-3)$ và $\v{AC}=(c-1;2)$.
+3 Giải phương trình $2(c-1)-3\cdot2=0$.
+A Thay $c=-4$: $2\cdot(-5)-6=-16$, khác $0$.
+B Thay $c=-2$: $2\cdot(-3)-6=-12$, khác $0$.
+C Thay $c=2$: $2\cdot1-6=-4$, khác $0$.
+#153
+1 Hai số hạng cuối có hệ số $2$ và $-2$. Bạn gộp chúng thành một vectơ.
+2 $2\v{DA}-2\v{DB}=2\v{BA}$. Suy ra $\v{OD}=-2\v{BA}=2\v{AB}$.
+3 Tính $\v{AB}=(4-0;2-3)$ rồi nhân với $2$. Tọa độ của $\v{OD}$ chính là tọa độ của $D$.
+A Muốn $\v{OD}=2\v{AB}$ thì hoành độ của $D$ phải dương, vì $\v{AB}$ có hoành độ $4$.
+C Đây là $2\v{BA}$, ngược chiều với vectơ cần tìm.
+D Đây là trung điểm của $AB$. Đẳng thức trong đề không cho trung điểm.
+#154
+1 $M$ nằm trên $Oy$ nên hoành độ của $M$ đã biết. Ba điểm thẳng hàng thì hai vectơ nào cùng phương?
+2 Đặt $M(0;m)$. $\v{AB}=(-3;4)$ và $\v{AM}=(-1;m-2)$.
+3 Hai vectơ cùng phương khi $\d{-1}{-3}=\d{m-2}{4}$. Giải để tìm $m$.
+B Với $m=-\d{10}{3}$ thì $m-2$ âm. Tỉ số $\d{m-2}{4}$ không thể bằng $\d{1}{3}$.
+C Điểm này nằm trên trục $Ox$. Đề yêu cầu điểm nằm trên $Oy$.
+D Điểm này nằm trên trục $Ox$. Đề yêu cầu điểm nằm trên $Oy$.
+#155
+1 $E$ đối xứng với $C$ qua $B$. Trong ba điểm $C,B,E$, điểm nào là trung điểm?
+2 $B$ là trung điểm của $CE$ nên $x_E=2x_B-x_C$, tung độ tương tự.
+3 Tính $2\cdot5-3$ và $2\cdot(-4)-7$.
+A Đây là điểm đối xứng của $B$ qua $C$. Đề yêu cầu đối xứng của $C$ qua $B$.
+B Tung độ là $2\cdot(-4)-7$. Cả hai số hạng đều âm nên kết quả âm.
+C Tung độ là $-8-7$. Bạn tính lại phép cộng hai số âm này.
+#156
+1 Gọi $M(x;y)$. Đổi đẳng thức vectơ thành hai phương trình cho $x$ và $y$.
+2 $\v{MA}=(-3-x;3-y)$, $\v{BC}=(1;-9)$ và $\v{CM}=(x-2;y+5)$.
+3 Giải $2(-3-x)-1=4(x-2)$ và $2(3-y)+9=4(y+5)$.
+A Thay $y=\d{5}{6}$: vế trái $2(3-y)+9$ nhỏ hơn $15$, vế phải $4(y+5)$ lớn hơn $20$.
+B Thay $x=-\d{1}{6}$: vế trái là $-\d{20}{3}$, vế phải là $-\d{26}{3}$. Hai vế khác nhau.
+D Hoành độ và tung độ bị đổi chỗ.
+#157
+1 $\vec a$ có tung độ bằng $0$. Vectơ này nằm theo phương của trục nào?
+2 Vectơ cùng phương với $\vec a$ phải có dạng $k\vec a$. Tung độ của $k\vec a$ bằng bao nhiêu?
+3 So sánh tung độ $x$ của $\vec b$ với tung độ của $k\vec a$. Con số $2016\sqrt{2015}$ không ảnh hưởng.
+A Tung độ của $k\vec a$ luôn bằng $k\cdot0=0$, không thể bằng $504$.
+C Tung độ của $k\vec a$ luôn bằng $k\cdot0=0$, không thể bằng $-504$.
+D Tung độ của $k\vec a$ luôn bằng $k\cdot0=0$, không thể bằng $2017$.
+#158
+1 Trục hoành là trục nằm ngang. Lấy đối xứng qua nó thì tọa độ nào giữ nguyên?
+2 Đối xứng qua $Ox$: hoành độ giữ nguyên, tung độ đổi dấu.
+3 Giữ hoành độ $2$ và đổi dấu tung độ $-1$.
+B Đây là điểm đối xứng qua trục tung. Đề hỏi trục hoành.
+C Điểm này đã đổi chỗ hai tọa độ. Đối xứng qua $Ox$ chỉ đổi dấu tung độ.
+D Điểm này đã đổi chỗ hai tọa độ. Đối xứng qua $Ox$ chỉ đổi dấu tung độ.
+#159
+1 Đọc tên hình bình hành theo vòng: $A\to B\to D\to C$. Vectơ nào bằng $\v{AB}$?
+2 Trong hình bình hành $ABDC$ thì $\v{AB}=\v{CD}$.
+3 $\v{AB}=(-4-3;2-(-1))$. Cộng tọa độ này vào tọa độ của $C(4;3)$.
+A Hoành độ của $D$ là $4+(-7)$, một số âm.
+C Hoành độ của $D$ là $4+(-7)$, một số âm. Tung độ là $3+3$, một số dương.
+D Tung độ của $D$ là $3+3$, một số dương.
+#160
+1 $A$ thuộc $Ox$, $B$ thuộc $Oy$. Mỗi điểm chỉ còn một tọa độ chưa biết.
+2 Đặt $A(a;0)$, $B(0;b)$. $A$ là trung điểm $KB$ nên $a=\d{1+0}{2}$ và $0=\d{-3+b}{2}$.
+3 Tìm $a$ và $b$ rồi tính $\v{OB}-2\v{OA}=(0-2a;b)$.
+B Tung độ của $\v{OB}-2\v{OA}$ bằng $b$. Từ $0=\d{-3+b}{2}$ thì $b$ khác $0$.
+C Đây mới là $\v{OB}$. Còn phải trừ $2\v{OA}$.
+D Hai số đúng nhưng ngược dấu. Đây là $2\v{OA}-\v{OB}$.
+#161
+1 Chọn $A$ làm gốc rồi tính các vectơ đến ba điểm còn lại. Hai vectơ nào cùng phương?
+2 $\v{AB}=(-1;5)$, $\v{AC}=(-4;6)$, $\v{AD}=(-2;10)$.
+3 Tìm hai vectơ mà vectơ này bằng một số nhân với vectơ kia.
+A $\v{AB}=(-1;5)$ và $\v{AC}=(-4;6)$. Hai thương $4$ và $\d{6}{5}$ khác nhau.
+B $\v{BC}=(-3;1)$ và $\v{BD}=(-1;5)$. Hai thương $\d{1}{3}$ và $5$ khác nhau.
+D $\v{AC}=(-4;6)$ và $\v{AD}=(-2;10)$. Hai thương $\d{1}{2}$ và $\d{5}{3}$ khác nhau.
+#162
+1 Biết $M$ là trung điểm $BC$ và biết $C$. Bạn tìm được đỉnh nào trước?
+2 $B=2M-C$ theo từng tọa độ. Trọng tâm cho $x_A=3x_G-x_B-x_C$, tung độ tương tự.
+3 Tính $x_B=2\cdot2-(-2)$ và $y_B=2\cdot0-(-4)$. Sau đó thay vào công thức trọng tâm.
+A Thử lại trung điểm $BC$: hoành độ $\d{4+(-2)}{2}=1$, khác hoành độ $2$ của $M$.
+B $B$ đúng, còn tung độ của $A$ là $3\cdot4-4-(-4)$, một số dương.
+D Thử lại trung điểm $BC$: hoành độ $\d{-6+(-2)}{2}=-4$, khác hoành độ $2$ của $M$.
+#163
+1 Mỗi giờ ca nô dịch chuyển đúng một vectơ $\vec v$. Sau $2$ giờ, ca nô dịch chuyển bao nhiêu?
+2 Vị trí mới $B$ thỏa mãn $\v{AB}=2\vec v$.
+3 Lấy tọa độ $A(2;3)$ cộng với $(2\cdot2;2\cdot1)$.
+A Đây là hai lần tọa độ của $A$. Phải cộng $2\vec v$ vào $A$.
+B Đây mới là $2\vec v$. Còn phải cộng tọa độ điểm xuất phát $A$.
+C Hoành độ mới là $2+4$ và tung độ mới là $3+2$. Hai tọa độ bị đổi chỗ.
+#164
+1 Hai vectơ bằng nhau khi hoành độ bằng hoành độ và tung độ bằng tung độ.
+2 Lập hai phương trình: $x-4=-2$ và $3=y+1$.
+3 Chuyển vế từng phương trình. Chú ý đổi dấu khi chuyển.
+A Với $x=6$ thì $x-4=2$, khác $-2$.
+B Với $y=-2$ thì $y+1=-1$, khác $3$.
+C Với $x=-2$ thì $x-4=-6$, khác $-2$.
+#165
+1 $ABCD$ là hình bình hành. Vectơ nào bằng $\v{AB}$? Chú ý thứ tự hai chữ.
+2 $\v{AB}=\v{DC}$, hoặc dùng tâm: $A+C=B+D$ theo từng tọa độ.
+3 Tính $x_D=1+2-(-1)$ và $y_D=2+0-0$.
+B Với $D(0;2)$ thì $\v{DC}=(2;-2)$, khác $\v{AB}=(-2;-2)$.
+C Điểm này thỏa mãn $\v{AB}=\v{CD}$, tức là hình bình hành $ABDC$. Thứ tự đỉnh đã sai.
+D Đây là tọa độ của chính điểm $A$.
+#168
+1 Trực tâm là giao điểm các đường cao. Bạn viết hai điều kiện vuông góc.
+2 Gọi $H(x;y)$. Điều kiện là $\v{AH}\cdot\v{BC}=0$ và $\v{BH}\cdot\v{AC}=0$.
+3 $\v{BC}=(-3;6)$ và $\v{AC}=(-6;2)$. Giải hệ $-3(x-5)+6(y-3)=0$ và $-6(x-2)+2(y+1)=0$.
+B Thay vào phương trình đầu: $-3\cdot(-2)+6\cdot(-5)=-24$, khác $0$.
+C Đây là trọng tâm: $\d{5+2-1}{3}=2$ và $\d{3-1+5}{3}=\d{7}{3}$. Đề hỏi trực tâm.
+D Hai số này là đối của tọa độ trọng tâm. Đề hỏi trực tâm.
+#169
+1 $M,N,P$ là trung điểm ba cạnh. Tứ giác $BMNP$ là hình gì?
+2 $NP$ là đường trung bình nên $\v{BM}=\v{PN}$. Vậy $B=M+P-N$ theo từng tọa độ.
+3 Tính $2+(-1)-2$ và $0+3-2$.
+A Hoành độ là $2-1-2$, một số âm.
+B Tung độ là $0+3-2$, một số dương.
+D Hai số đúng nhưng ngược dấu. Bạn xem lại: cộng $M$ với $P$ rồi trừ $N$.
+#174
+1 Tọa độ của vectơ lấy điểm nào trừ điểm nào?
+2 $\v{AB}=(x_B-x_A;y_B-y_A)$: lấy điểm cuối trừ điểm đầu.
+3 Tính $3-(-1)$ cho hoành độ và $-2-3$ cho tung độ.
+A Đây là tích từng cặp tọa độ. Phải lấy hiệu.
+B Hoành độ là $3-(-1)$. Trừ số $-1$ thành cộng $1$, kết quả lớn hơn $3$.
+C Đây là tọa độ của $\v{BA}$, lấy $A$ trừ $B$.
+#175
+1 Biết hai độ dài và góc giữa hai vectơ. Góc $120^\circ$ là góc tù nên tích vô hướng mang dấu gì?
+2 $\vec a\cdot\vec b=|\vec a|\cdot|\vec b|\cos(\vec a,\vec b)$ và $\cos120^\circ=-\d{1}{2}$.
+3 Tính $4\cdot5\cdot\cos120^\circ$.
+A Độ lớn đúng nhưng dấu ngược. Góc $120^\circ$ là góc tù nên côsin âm. ;; 4*5/2
+C Bạn chưa nhân với $\cos120^\circ$. ;; 4*5
+D Bạn đã dùng $\d{\sqrt3}{2}$, là giá trị của $\sin120^\circ$. Tích vô hướng dùng côsin. ;; -4*5*sqrt(3)/2
+#176
+1 Tích vô hướng của hai vectơ là một số hay một vectơ?
+2 Đó là một số. Công thức theo tọa độ là $\vec a\cdot\vec b=x_1x_2+y_1y_2$.
+3 Tính $2\cdot4+(-3)\cdot1$.
+B Tích vô hướng là một số. Bạn còn phải cộng hai tích $8$ và $-3$.
+C Bạn đã trừ hai tích. Công thức là cộng: $8$ cộng với $-3$. ;; 2*4-(-3)*1
+D Độ lớn đúng nhưng ngược dấu. $8$ cộng với $-3$ là số dương.
+#177
+1 Hai vectơ vuông góc khi tích vô hướng bằng bao nhiêu?
+2 $(x;y)$ vuông góc với $(3;-2)$ khi $3x-2y=0$.
+3 Thay từng phương án vào $3x-2y$ và chọn phương án cho kết quả $0$.
+B $3\cdot3-2\cdot2=5$, khác $0$.
+C $3\cdot(-3)-2\cdot2=-13$, khác $0$. Vectơ này là $-\vec a$.
+D $3\cdot2-2\cdot(-3)=12$, khác $0$.
+#178
+1 Hai vectơ $\v{AB}$ và $\v{BC}$ không chung gốc. Góc giữa chúng có phải là góc $B$ của tam giác không?
+2 Dời về gốc $B$: góc giữa $\v{AB}$ và $\v{BC}$ bù với góc $\widehat{ABC}=60^\circ$.
+3 Tính $2\cdot2\cdot\cos(180^\circ-60^\circ)$.
+A Bạn đã dùng góc $60^\circ$. Hai vectơ nối đuôi nhau nên góc giữa chúng là góc bù. ;; 2*2*cos(60)
+C Bạn chưa nhân với côsin của góc giữa hai vectơ. ;; 2*2
+D Bạn đã dùng $\sin60^\circ$. Tích vô hướng dùng côsin. ;; 2*2*sin(60)
+#179
+1 Tích vô hướng là tổng của hai tích tọa độ. Bạn tính lại từng tích, chú ý dấu.
+2 $u\cdot v=x_1x_2+y_1y_2$ với $y_1y_2=2\cdot(-1)$.
+3 So sánh dấu của tích thứ hai với dấu ghi trong từng bước. Bước nào ghi khác?
+B $1\cdot3=3$. Bước này đúng.
+C $2\cdot(-1)=-2$. Bước này đúng.
+D $3-2=1$. Bước này đúng.
+#180,184,185
+1 Tích vô hướng phụ thuộc hai độ dài và góc giữa hai vectơ. Hàm lượng giác nào của góc xuất hiện?
+2 Thử với hai vectơ vuông góc: tích vô hướng phải bằng $0$. Lại thử với hai vectơ cùng hướng.
+3 Khi góc bằng $90^\circ$ thì $\cos90^\circ=0$ và $\sin90^\circ=1$. Phương án nào cho kết quả $0$ và vẫn chứa cả hai độ dài?
+#180
+A Công thức này chỉ đúng khi hai vectơ ngược hướng, góc giữa chúng là $180^\circ$.
+C Công thức này chỉ đúng khi hai vectơ cùng hướng, góc giữa chúng là $0^\circ$.
+D Với hai vectơ vuông góc, công thức này cho $|\vec a|\cdot|\vec b|$, trong khi tích vô hướng bằng $0$.
+#184
+B Vế phải lại chứa chính $\vec a\cdot\vec b$. Đúng ra phải là tích hai độ dài $|\vec a|\cdot|\vec b|$.
+C Công thức này chỉ đúng khi hai vectơ cùng hướng, góc giữa chúng là $0^\circ$.
+D Với hai vectơ vuông góc, công thức này cho $|\vec a|\cdot|\vec b|$, trong khi tích vô hướng bằng $0$.
+#185
+B Vế phải lại chứa chính $\vec a\cdot\vec b$. Đúng ra phải là tích hai độ dài $|\vec a|\cdot|\vec b|$.
+C Với hai vectơ vuông góc, công thức này cho $|\vec a|\cdot|\vec b|$, trong khi tích vô hướng bằng $0$.
+D Công thức này chỉ đúng khi hai vectơ cùng hướng, góc giữa chúng là $0^\circ$.
+#186
+1 Tích vô hướng phụ thuộc hai độ dài và góc giữa hai vectơ. Hàm lượng giác nào của góc xuất hiện?
+2 Thử với hai vectơ vuông góc: tích vô hướng phải bằng $0$. Lại thử với hai vectơ cùng hướng.
+3 Khi hai vectơ vuông góc thì côsin của góc bằng $0$ còn sin bằng $1$. Phương án nào cho kết quả $0$ và vẫn chứa cả hai độ dài?
+A Công thức này chỉ đúng khi hai vectơ cùng hướng, góc giữa chúng là $0^\circ$.
+C Vế phải lại chứa chính $\vec a\cdot\vec b$. Đúng ra phải là tích hai độ dài.
+D Với hai vectơ vuông góc, công thức này cho tích hai độ dài, trong khi tích vô hướng bằng $0$.
+#181
+1 Hai vectơ $\v{BA}$ và $\v{CA}$ có chung điểm cuối $A$. Góc giữa chúng là góc nào trong hình?
+2 Đảo cả hai chiều thì góc không đổi: góc giữa $\v{AB}$ và $\v{AC}$ là $45^\circ$. Đường chéo $AC=a\sqrt2$.
+3 Tính $a\cdot a\sqrt2\cdot\cos45^\circ$.
+A Đây mới là tích hai độ dài. Còn phải nhân với $\cos45^\circ$.
+C Góc giữa hai vectơ là $45^\circ$, góc nhọn. Tích vô hướng phải dương.
+D Góc giữa hai vectơ là $45^\circ$, góc nhọn. Tích vô hướng phải dương.
+#182
+1 Thu gọn vectơ trong ngoặc trước. Tổng hai cạnh kề là vectơ nào?
+2 $\v{AB}+\v{AD}=\v{AC}$. Hai đường chéo $AC$ và $BD$ của hình vuông có quan hệ gì?
+3 Tích vô hướng của hai vectơ vuông góc bằng bao nhiêu?
+A $\v{AC}\perp\v{BD}$ nên tích vô hướng không thể khác $0$.
+B Tách ra: $\v{AB}\cdot\v{BD}=-a^2$ và $\v{AD}\cdot\v{BD}=a^2$. Tổng của hai số đối nhau không thể là $a^2$.
+C Số này lớn hơn cả $AC\cdot BD=2a^2$. Tích vô hướng không thể vượt quá tích hai độ dài.
+#183,191,223
+1 Hai vectơ $\v{AB}$ và $\v{BC}$ nối đuôi nhau, không chung gốc. Góc giữa chúng có phải $60^\circ$ không?
+2 Góc giữa $\v{AB}$ và $\v{BC}$ bù với góc $\widehat{ABC}$, nên bằng $120^\circ$.
+3 Tính $a\cdot a\cdot\cos120^\circ$.
+#183
+A Kết quả này ứng với góc $60^\circ$. Hai vectơ nối đuôi nhau nên góc giữa chúng là góc bù.
+C Đây là tích hai độ dài, chưa nhân với côsin của góc.
+D Số $\d{\sqrt3}{2}$ là $\sin120^\circ$. Tích vô hướng dùng côsin.
+#191
+A Số $\d{\sqrt3}{2}$ là $\sin120^\circ$. Tích vô hướng dùng côsin, và côsin của góc tù mang dấu âm.
+B Số $\d{\sqrt3}{2}$ là $\sin120^\circ$. Tích vô hướng dùng côsin.
+C Kết quả này ứng với góc $60^\circ$. Hai vectơ nối đuôi nhau nên góc giữa chúng là góc bù.
+#223
+A Đây là tích hai độ dài, chưa nhân với côsin của góc.
+B Số $\d{\sqrt3}{2}$ là $\sin120^\circ$. Tích vô hướng dùng côsin, và côsin của góc tù mang dấu âm.
+D Kết quả này ứng với góc $60^\circ$. Hai vectơ nối đuôi nhau nên góc giữa chúng là góc bù.
+#187
+1 Hai vectơ chung gốc $A$. Góc giữa chúng là góc nào của tam giác đều?
+2 Góc giữa hai vectơ là $60^\circ$ nên $\v{AB}\cdot\v{AC}=AB\cdot AC\cdot\cos60^\circ$.
+3 Tính $4a\cdot4a\cdot\cos60^\circ$. Chú ý $a$ nhân với $a$.
+B Tích của $4a$ và $4a$ chứa $a^2$. Phương án này chỉ có $a$.
+C Số $\d{\sqrt3}{2}$ là $\sin60^\circ$. Tích vô hướng dùng côsin.
+D Tích của $4a$ và $4a$ chứa $a^2$, và phải dùng $\cos60^\circ$ chứ không phải $\sin60^\circ$.
+#188
+1 Hai vectơ nằm trên hai cạnh kề của hình vuông. Góc giữa chúng bằng bao nhiêu?
+2 Tích vô hướng bằng tích hai độ dài nhân với côsin của góc. Côsin của góc vuông bằng bao nhiêu?
+3 Tính $a\cdot a\cdot\cos90^\circ$.
+B Tích hai độ dài phải chứa $a^2$, và còn phải nhân với $\cos90^\circ$.
+C Kết quả này ứng với góc $60^\circ$. Hai cạnh kề của hình vuông tạo góc $90^\circ$.
+D Đây là tích hai độ dài, chưa nhân với $\cos90^\circ$.
+#189
+1 Đề hỏi đẳng thức không phải lúc nào cũng đúng. Bạn thử với hai vectơ vuông góc.
+2 Khai triển: $|\vec a\pm\vec b|^2=|\vec a|^2+|\vec b|^2\pm2\vec a\cdot\vec b$.
+3 Với hai vectơ vuông góc thì $\vec a\cdot\vec b=0$. Thay vào từng đẳng thức xem đẳng thức nào hỏng.
+A Đây là định nghĩa của tích vô hướng nên luôn đúng.
+B Rút $\vec a\cdot\vec b$ từ khai triển của $|\vec a-\vec b|^2$ thì được đẳng thức này. Nó luôn đúng.
+D Rút $\vec a\cdot\vec b$ từ khai triển của $|\vec a+\vec b|^2$ thì được đẳng thức này. Nó luôn đúng.
+#190
+1 $\v{AC}$ và $\v{CB}$ nối đuôi nhau tại $C$. Góc giữa chúng là góc $C$ hay góc bù với góc $C$?
+2 $\v{AC}\cdot\v{CB}=-\v{CA}\cdot\v{CB}$. Tam giác có $AC=a\sqrt3$, $BC=2a$ và $\widehat C=30^\circ$.
+3 Tính $-a\sqrt3\cdot2a\cdot\cos30^\circ$.
+A Hình chiếu của $B$ lên đường thẳng $AC$ là $A$, nên $\v{CA}\cdot\v{CB}=CA^2$. Ở đây $CA^2$ khác $2a^2$.
+B Hai vectơ nối đuôi nhau tại góc nhọn $C$ nên góc giữa chúng là góc tù. Kết quả phải âm.
+C Độ lớn đúng nhưng ngược dấu. Đây là $\v{CA}\cdot\v{CB}$, còn đề cho $\v{AC}$.
+#192,205
+1 $AM$ là trung tuyến nên viết được theo $\v{AB}$ và $\v{AC}$. Góc $A$ vuông thì $\v{AB}\cdot\v{AC}$ bằng bao nhiêu?
+2 $\v{AM}=\d{1}{2}\left(\v{AB}+\v{AC}\right)$ và $\v{BA}=-\v{AB}$.
+3 Khai triển $-\d{1}{2}\v{AB}\cdot\left(\v{AB}+\v{AC}\right)$ với $AB=a$ và $\v{AB}\cdot\v{AC}=0$.
+#192
+A Độ lớn đúng nhưng ngược dấu. Đây là $\v{AB}\cdot\v{AM}$, còn đề cho $\v{BA}$.
+B Hệ số $\d{1}{2}$ của trung tuyến bị bỏ qua, và dấu của $\v{BA}$ cũng vậy.
+C Dấu đúng nhưng hệ số $\d{1}{2}$ của trung tuyến bị bỏ qua.
+#205
+A Độ lớn đúng nhưng ngược dấu. Đây là $\v{AB}\cdot\v{AM}$, còn đề cho $\v{BA}$.
+B Hệ số $\d{1}{2}$ của trung tuyến bị bỏ qua, và dấu của $\v{BA}$ cũng vậy.
+C Dấu đúng nhưng hệ số $\d{1}{2}$ của trung tuyến bị bỏ qua.
+#193
+1 Hai vectơ chung gốc $A$. Đề đã cho hai độ dài và góc giữa chúng.
+2 Dùng định nghĩa: $\v{AB}\cdot\v{AD}=AB\cdot AD\cdot\cos\widehat{BAD}$.
+3 Tính $2\cdot1\cdot\cos60^\circ$.
+A Góc $60^\circ$ là góc nhọn nên côsin dương. Tích vô hướng không thể âm.
+C Góc $60^\circ$ là góc nhọn nên côsin dương. Tích vô hướng không thể âm.
+D Đây mới là $\cos60^\circ$. Còn phải nhân với $AB\cdot AD$. ;; cos(60)
+#194
+1 $BD$ là đường chéo đối diện góc $A$. Trong tam giác $ABD$ bạn biết hai cạnh và góc xen giữa.
+2 $\v{BD}=\v{AD}-\v{AB}$ nên $BD^2=AD^2+AB^2-2\v{AB}\cdot\v{AD}$.
+3 Tính $1^2+2^2-2\cdot2\cdot1\cdot\cos60^\circ$ rồi lấy căn bậc hai.
+B Đây là đường chéo khi góc $A$ vuông. Ở đây còn phải trừ $2\v{AB}\cdot\v{AD}$. ;; sqrt(2^2+1^2)
+C Đây mới là $AB^2+AD^2$. Còn phải trừ $2\v{AB}\cdot\v{AD}$ rồi lấy căn. ;; 2^2+1^2
+D Đây là $BD^2$. Còn phải lấy căn bậc hai. ;; 2^2+1^2-2*2*1*cos(60)
+#195
+1 Từ giả thiết, $\vec a+\vec b=-3\vec c$. Bạn nhóm hai số hạng của $A$ có chứa $\vec c$.
+2 $\vec b\cdot\vec c+\vec c\cdot\vec a=\vec c\cdot(\vec a+\vec b)=-3z^2$. Còn $\vec a\cdot\vec b$ tìm bằng cách bình phương $\vec a+\vec b=-3\vec c$.
+3 $x^2+y^2+2\vec a\cdot\vec b=9z^2$. Rút $\vec a\cdot\vec b$ rồi cộng với $-3z^2$ và quy đồng.
+A Vai trò của $\vec a$ và $\vec b$ như nhau nên kết quả phải đối xứng theo $x$ và $y$. Biểu thức này thì không.
+C Vai trò của $\vec a$ và $\vec b$ như nhau nên kết quả phải đối xứng theo $x$ và $y$. Biểu thức này thì không.
+D Khi rút $\vec a\cdot\vec b$, bạn chuyển $x^2+y^2$ sang vế phải nên hai số hạng này phải mang dấu trừ.
+#196
+1 Đề hỏi mệnh đề sai. Với mỗi tích vô hướng, xác định góc giữa hai vectơ trước.
+2 Hai vectơ chung gốc thì góc giữa chúng là góc trong hình. Hai vectơ nối đuôi nhau thì lấy góc bù.
+3 Xét dấu của $\v{AC}\cdot\v{CB}$: góc giữa hai vectơ này là $60^\circ$ hay $120^\circ$?
+A $AH$ là đường cao nên $AH\perp BC$. Mệnh đề này đúng.
+B $\widehat{BAH}=30^\circ$ và $\v{HA}$ ngược chiều $\v{AH}$, nên góc là $180^\circ-30^\circ$. Mệnh đề này đúng.
+C $a\cdot a\cdot\cos60^\circ=\d{a^2}{2}$. Mệnh đề này đúng.
+#197
+1 Tam giác vuông cân tại $A$ có $BC=a\sqrt2$ và góc $B$ bằng $45^\circ$. $\v{AB}$ và $\v{BC}$ nối đuôi nhau nên góc giữa chúng là bao nhiêu?
+2 $\v{AB}\cdot\v{BC}=-\v{BA}\cdot\v{BC}$. Hai vectơ $\v{BA}$ và $\v{BC}$ tạo góc $45^\circ$.
+3 Tính $-a\cdot a\sqrt2\cdot\cos45^\circ$.
+B Độ lớn đúng nhưng ngược dấu. Đây là $\v{BA}\cdot\v{BC}$.
+C Dấu đúng, nhưng $a\cdot a\sqrt2\cdot\d{\sqrt2}{2}$ không còn căn. Bạn tính lại tích này.
+D Góc giữa hai vectơ là góc tù $135^\circ$ nên tích phải âm.
+#198
+1 Góc $A$ vuông nên hình chiếu của $C$ lên đường thẳng $AB$ là điểm nào?
+2 $\v{BA}\cdot\v{BC}=BA\cdot BC\cdot\cos B$. Trong tam giác vuông tại $A$, $\cos B=\d{BA}{BC}$.
+3 Thay $\cos B$ vào rồi rút gọn. Kết quả chỉ còn một cạnh.
+A $b=AC$ là cạnh đối diện góc $B$. $\v{BA}\cdot\v{BC}$ rút gọn theo cạnh kề góc $B$.
+C $b^2+c^2=BC^2$ là $\v{BC}\cdot\v{BC}$. Đề cho $\v{BA}\cdot\v{BC}$.
+D Góc $B$ nhọn nên tích luôn dương. Còn $b^2-c^2$ âm khi $b<c$.
+#199
+1 So sánh $AB+BC$ với $CA$. Ba điểm này có vị trí gì đặc biệt?
+2 $2+3=5$ nên $B$ nằm giữa $A$ và $C$. Hai vectơ $\v{CA}$ và $\v{CB}$ cùng hướng.
+3 Góc giữa chúng là $0^\circ$. Tính $CA\cdot CB\cdot\cos0^\circ$ với $CA=5$ và $CB=3$.
+A Hai vectơ cùng hướng nên tích vô hướng bằng đúng $CA\cdot CB$. Số $13$ không phải tích của $5$ và $3$.
+C Tích vô hướng không thể lớn hơn $CA\cdot CB$. Bạn tính $5\cdot3$ xem.
+D Tích vô hướng không thể lớn hơn $CA\cdot CB$. Tích hai độ dài $5$ và $3$ nhỏ hơn $19$.
+#200
+1 Viết $\v{BC}$ theo hai vectơ $\v{AB}$ và $\v{AC}$. Biểu thức có dạng hằng đẳng thức nào?
+2 $\v{BC}=\v{AC}-\v{AB}$ nên $P=\left(\v{AC}+\v{AB}\right)\cdot\left(\v{AC}-\v{AB}\right)$.
+3 Dùng hiệu hai bình phương: $P=AC^2-AB^2$. Thay kí hiệu độ dài các cạnh.
+B Khi $b=c$ thì trung tuyến từ $A$ vuông góc với $BC$ nên $P=0$. Biểu thức này lại dương.
+C Khi $b=c$ thì trung tuyến từ $A$ vuông góc với $BC$ nên $P=0$. Biểu thức này lại dương.
+D Đây là $\v{AB}\cdot\v{AC}$. Khi $b=c$ thì $P=0$, còn biểu thức này nói chung khác $0$.
+#201
+1 Nhân phân phối: $P=\v{AC}\cdot\v{CD}+\v{AC}\cdot\v{CA}$. Xét dấu từng tích.
+2 $\v{AC}\cdot\v{CA}=-AC^2$ với $AC=a\sqrt2$. Còn $\v{AC}\cdot\v{CD}=-\v{CA}\cdot\v{CD}$, góc $\widehat{ACD}=45^\circ$.
+3 Tính $-a\sqrt2\cdot a\cdot\cos45^\circ$ và $-\left(a\sqrt2\right)^2$ rồi cộng lại.
+A Kết quả phải chứa $a^2$, vì mỗi số hạng là tích của hai độ dài.
+B Độ lớn đúng nhưng ngược dấu. Trong mỗi tích, góc giữa hai vectơ là góc tù hoặc góc bẹt nên tích âm.
+D $\v{AC}\cdot\v{CA}$ là tích của hai vectơ ngược hướng nên âm. Tích kia cũng âm.
+#202
+1 Chú ý chiều: $\v{AO}$ đi từ $A$ về $O$. Tọa độ của nó khác tọa độ của $\v{OA}$ thế nào?
+2 $\v{AO}=(-3;1)$ và $\v{OB}=(2;10)$. Tích vô hướng bằng $x_1x_2+y_1y_2$.
+3 Tính $-3\cdot2+1\cdot10$.
+A Đây là $\v{OA}\cdot\v{OB}$. Đề cho $\v{AO}$, ngược chiều với $\v{OA}$. ;; 3*2+(-1)*10
+B Hai tích là $-6$ và $10$. Tổng của chúng khác $0$.
+D Bạn đã cộng $6$ với $10$. Tích $-3\cdot2$ mang dấu âm. ;; 3*2+1*10
+#203
+1 Viết tọa độ của $\vec a$ và $\vec b$ từ các hệ số của $\vec i$ và $\vec j$.
+2 $\vec a=(4;6)$, $\vec b=(3;-7)$ và $\vec a\cdot\vec b=x_1x_2+y_1y_2$.
+3 Tính $4\cdot3+6\cdot(-7)$.
+B Hai tích là $12$ và $-42$. Số âm có độ lớn hơn nên tổng phải âm.
+C Độ lớn đúng nhưng ngược dấu. $12$ cộng với $-42$ là số âm.
+D Muốn được $43$ thì hai tích phải cùng dương. Tích $6\cdot(-7)$ mang dấu âm.
+#204
+1 Tính vectơ trong ngoặc trước. Sau đó mới nhân vô hướng.
+2 $\vec b+\vec c=(4+2;3+3)$. Tích vô hướng bằng $x_1x_2+y_1y_2$.
+3 Tính $1\cdot6+2\cdot6$.
+A Mọi tọa độ trong đề đều dương nên kết quả phải dương.
+C Hai tích là $6$ và $12$. Bạn cộng lại hai số này xem có ra $20$ không.
+D Hai tích là $6$ và $12$. Tổng của chúng nhỏ hơn $28$.
+#206
+1 Từ $\v{AK}=-2\v{DK}$, điểm $K$ nằm ở đâu trên $AD$? Sau đó viết mọi vectơ theo $\v{AB}$ và $\v{AD}$.
+2 $\v{AK}=\d{2}{3}\v{AD}$ nên $\v{BK}=\d{2}{3}\v{AD}-\v{AB}$. Còn $\v{AC}=\v{AB}+\v{AD}$ và $\v{AB}\cdot\v{AD}=3a^2$.
+3 Khai triển: $\d{2}{3}AD^2-AB^2-\d{1}{3}\v{AB}\cdot\v{AD}$. Thay $AD=3a$ và $AB=2a$.
+A $\d{2}{3}AD^2-AB^2=6a^2-4a^2$. Số này chỉ là $2a^2$ và còn bị trừ thêm nên không thể tới $3a^2$.
+B Đây mới là $\d{2}{3}AD^2$. Còn phải trừ hai số hạng nữa.
+C Muốn bằng $0$ thì $BK\perp AC$. Bạn thay số: $6a^2-4a^2$ rồi trừ $\d{1}{3}\cdot3a^2$ thì khác $0$.
+#207
+1 So sánh đề với công thức $\vec a\cdot\vec b=|\vec a|\cdot|\vec b|\cos\alpha$. Côsin của góc bằng bao nhiêu?
+2 Hai vectơ khác $\vec 0$ nên chia được hai vế cho $|\vec a|\cdot|\vec b|$. Khi đó $\cos\alpha=-1$.
+3 Tìm góc từ $0^\circ$ đến $180^\circ$ có côsin bằng $-1$.
+A $\cos90^\circ=0$. Khi đó tích vô hướng bằng $0$.
+B $\cos0^\circ=1$. Khi đó tích vô hướng bằng $|\vec a|\cdot|\vec b|$, mang dấu dương.
+C $\cos45^\circ=\d{\sqrt2}{2}$, là số dương. Đề cho tích vô hướng âm.
+#209
+1 So sánh đề với công thức $\vec a\cdot\vec b=|\vec a|\cdot|\vec b|\cos(\vec a,\vec b)$. Côsin của góc bằng bao nhiêu?
+2 Hai vectơ khác $\vec 0$ nên chia được hai vế cho $|\vec a|\cdot|\vec b|$. Khi đó côsin bằng $-1$.
+3 Tìm góc từ $0^\circ$ đến $180^\circ$ có côsin bằng $-1$.
+A $\cos45^\circ=\d{\sqrt2}{2}$, là số dương. Đề cho tích vô hướng âm.
+B $\cos0^\circ=1$. Khi đó tích vô hướng bằng $|\vec a|\cdot|\vec b|$, mang dấu dương.
+D $\cos90^\circ=0$. Khi đó tích vô hướng bằng $0$.
+#208
+1 Góc $\widehat{BAC}$ là góc giữa hai vectơ chung gốc $A$. Bạn tính tọa độ hai vectơ này.
+2 $\v{AB}=(-1;2)$, $\v{AC}=(2;-1)$ và $\cos A=\d{\v{AB}\cdot\v{AC}}{AB\cdot AC}$.
+3 Tử số là $-1\cdot2+2\cdot(-1)$, mẫu số là $\sqrt5\cdot\sqrt5$. Bấm máy tìm góc có côsin này.
+A Góc $90^\circ$ cần tích vô hướng bằng $0$. Ở đây $\v{AB}\cdot\v{AC}=-4$.
+B Côsin của góc là số âm nên góc phải tù. Góc này nhọn.
+D Côsin của góc là số âm nên góc phải tù. Góc này nhọn.
+#210
+1 Góc giữa hai vectơ tính từ tích vô hướng và hai độ dài.
+2 $\cos\alpha=\d{x_1x_2+y_1y_2}{|\vec a|\cdot|\vec b|}$ với $|\vec a|=5$ và $|\vec b|=\sqrt{1^2+7^2}=5\sqrt2$.
+3 Tính $\d{4\cdot1+3\cdot7}{5\cdot5\sqrt2}$ rồi tìm góc.
+B Góc $90^\circ$ cần tích vô hướng bằng $0$. Ở đây tích vô hướng là $25$.
+C $\cos60^\circ=\d{1}{2}$. Côsin tính được là $\d{25}{25\sqrt2}$, lớn hơn $\d{1}{2}$.
+D $\cos30^\circ=\d{\sqrt3}{2}$. Côsin tính được là $\d{25}{25\sqrt2}$, nhỏ hơn $\d{\sqrt3}{2}$.
+#211
+1 Tính tích vô hướng trước. Dấu của nó cho biết góc nhọn, vuông hay tù.
+2 $\vec a\cdot\vec b=x_1x_2+y_1y_2$. Tích này bằng $0$ khi hai vectơ vuông góc.
+3 Tính $2\cdot3+1\cdot(-6)$ rồi kết luận về góc.
+A Góc $0^\circ$ cần hai vectơ cùng hướng. Hai tung độ trái dấu nên không cùng hướng.
+C Góc $180^\circ$ cần hai vectơ ngược hướng. Hai hoành độ cùng dấu nên không ngược hướng.
+D Góc $60^\circ$ cho tích vô hướng dương. Bạn tính lại $6$ cộng với $-6$.
+#212
+1 Độ dài của $-\vec a$ và của $\vec a$ quan hệ thế nào? Sau đó so sánh đề với công thức tích vô hướng.
+2 $|-\vec a|=|\vec a|$ nên $\vec a\cdot\vec b=\d{1}{2}|\vec a|\cdot|\vec b|$. Suy ra côsin của góc giữa hai vectơ.
+3 Tìm góc từ $0^\circ$ đến $180^\circ$ có côsin bằng $\d{1}{2}$.
+B $\cos120^\circ=-\d{1}{2}$. Dấu trừ trong $|-\vec a|$ không làm đổi dấu độ dài.
+C $\cos150^\circ=-\d{\sqrt3}{2}$, là số âm. Đề cho tích vô hướng dương.
+D $\cos30^\circ=\d{\sqrt3}{2}$. Đề cho côsin bằng $\d{1}{2}$.
+#213
+1 $\vec x\perp\vec y$ nghĩa là $\vec x\cdot\vec y=0$. Bạn khai triển tích này theo $\vec a$ và $\vec b$.
+2 Nhân phân phối: $(\vec a+\vec b)\cdot(2\vec a-\vec b)=2|\vec a|^2+\vec a\cdot\vec b-|\vec b|^2$.
+3 Thay $|\vec a|^2=2$ và $|\vec b|^2=4$ để tìm $\vec a\cdot\vec b$. Từ đó suy ra góc.
+A Góc $120^\circ$ cho $\vec a\cdot\vec b=-\sqrt2$. Khi đó $2\cdot2-\sqrt2-4$ khác $0$.
+B Góc $60^\circ$ cho $\vec a\cdot\vec b=\sqrt2$. Khi đó $2\cdot2+\sqrt2-4$ khác $0$.
+D Góc $30^\circ$ cho $\vec a\cdot\vec b=\sqrt6$. Khi đó $2\cdot2+\sqrt6-4$ khác $0$.
+#214
+1 Kiểm tra từng câu: độ dài, cùng phương, vuông góc. Câu nào chỉ cần một phép tính?
+2 Vuông góc khi $x_1x_2+y_1y_2=0$. Cùng phương khi hai tọa độ tương ứng tỉ lệ.
+3 Tính $3\cdot(-8)+4\cdot6$. Tính thêm hai độ dài $\sqrt{3^2+4^2}$ và $\sqrt{8^2+6^2}$.
+A $-\vec v=(8;-6)$, khác $(3;4)$.
+C $|\vec u|=5$ còn $|\vec v|=10$.
+D $\d{-8}{3}$ và $\d{6}{4}$ khác nhau nên hai vectơ không cùng phương.
+#215
+1 Tính các vectơ cạnh trước. Có hai cạnh nào vuông góc không?
+2 $\v{AB}=(2;-2)$ và $\v{BC}=(3;3)$ nên $\v{AB}\cdot\v{BC}=0$. Tam giác vuông tại $B$.
+3 Diện tích bằng $\d{1}{2}AB\cdot BC$ với $AB=2\sqrt2$ và $BC=3\sqrt2$.
+B Tích $2\sqrt2\cdot3\sqrt2$ không còn căn, vì $\sqrt2\cdot\sqrt2=2$.
+C Bạn quên hệ số $\d{1}{2}$. ;; 2*sqrt(2)*3*sqrt(2)
+D Diện tích bằng nửa tích hai cạnh góc vuông. Muốn được $9$ thì tích đó phải là $18$, trong khi $2\sqrt2\cdot3\sqrt2=12$.
+#216
+1 Trực tâm là giao điểm các đường cao. Bạn viết hai điều kiện vuông góc.
+2 Gọi $H(x;y)$. $\v{BC}=(6;-2)$ và $\v{AC}=(4;-1)$. Điều kiện là $\v{AH}\cdot\v{BC}=0$, $\v{BH}\cdot\v{AC}=0$.
+3 Giải hệ $6(x-1)-2y=0$ và $4(x+1)-(y-1)=0$.
+A Thay vào phương trình đầu: $6\cdot(-2)-2\cdot(-9)=6$, khác $0$.
+C Thay vào phương trình đầu: $6\cdot(-3)-2\cdot5=-28$, khác $0$.
+D Thay vào phương trình đầu: $6\cdot2-2\cdot14=-16$, khác $0$.
+#217
+1 Trước hết tìm đỉnh $C$ từ trọng tâm. Tam giác vuông cân tại $M$ cho hai điều kiện: vuông góc và hai cạnh bằng nhau.
+2 $C(-6;-2)$. Đặt $M(0;m)$ thì $\v{MB}=(1;3-m)$ và $\v{MC}=(-6;-2-m)$.
+3 Từ $\v{MB}\cdot\v{MC}=0$ được $m^2-m-12=0$. Trong hai nghiệm, chọn nghiệm làm cho $MB=MC$.
+B Thay $m=3$: $\v{MB}\cdot\v{MC}=1\cdot(-6)+0\cdot(-5)=-6$, khác $0$.
+C Với $m=4$ tam giác vuông tại $M$ nhưng $MB=\sqrt2$, $MC=6\sqrt2$. Tam giác không cân.
+D Thay $m=-4$: $\v{MB}\cdot\v{MC}=1\cdot(-6)+7\cdot2=8$, khác $0$.
+#218
+1 Chân đường cao $H$ thỏa mãn hai điều kiện. $H$ nằm trên $BC$, còn $AH$ thì sao?
+2 Gọi $H(x;y)$, $\v{BC}=(-5;-15)$. Điều kiện là $\v{AH}\cdot\v{BC}=0$ và $\v{BH}$ cùng phương với $\v{BC}$.
+3 Rút gọn thành hệ $(x-4)+3(y-3)=0$ và $y-7=3(x-2)$. Giải hệ này.
+A Thay vào $y-7=3(x-2)$: $-11$ và $-3$ khác nhau nên điểm này không nằm trên $BC$.
+B Thay vào $y-7=3(x-2)$: $-3$ và $-9$ khác nhau nên điểm này không nằm trên $BC$.
+D Thay vào $y-7=3(x-2)$: $-6$ và $6$ khác nhau. Hai tọa độ bị đổi chỗ.
+#219
+1 Chuyển hai vế về một phía rồi đặt $\v{CB}$ làm nhân tử chung.
+2 $\left(\v{CM}-\v{CA}\right)\cdot\v{CB}=0$, và $\v{CM}-\v{CA}=\v{AM}$.
+3 $\v{AM}\cdot\v{CB}=0$ cho biết $AM$ và $CB$ có quan hệ gì. Đường nào luôn đi qua $A$?
+A Đường tròn đường kính $AB$ ứng với $\v{MA}\cdot\v{MB}=0$. Đẳng thức này khác.
+C Thay $M$ trùng $A$ thì đẳng thức đúng. Đường này nói chung không đi qua $A$.
+D Thay $M$ trùng $A$ thì đẳng thức đúng. Đường này nói chung không đi qua $A$.
+#220
+1 Tích vô hướng của hai vectơ bằng $0$. Bạn thu gọn mỗi ngoặc thành một vectơ gốc $M$.
+2 Từ giả thiết về $K$: $\v{MA}+\v{MB}+2\v{MC}=4\v{MK}$. Từ $\v{AK}=3\v{KJ}$: $3\v{MK}+\v{AK}=3\v{MJ}$.
+3 Đẳng thức trở thành $\v{MJ}\cdot\v{MK}=0$. Điểm $M$ nhìn đoạn nào dưới góc vuông?
+A Điểm $I$ chỉ dùng để dựng hình. Hai vectơ sau khi thu gọn có ngọn là $J$ và $K$.
+B Ngoặc đầu thu gọn thành $3\v{MJ}$, không phải vectơ có ngọn $I$.
+D Trung trực của $JK$ ứng với $MJ=MK$. Ở đây ta có $MJ\perp MK$.
+#221
+1 Hai vectơ cùng hướng thì góc giữa chúng bằng bao nhiêu?
+2 Dùng định nghĩa: $\vec a\cdot\vec b=|\vec a|\cdot|\vec b|\cos(\vec a,\vec b)$.
+3 Thay $\cos0^\circ$ vào công thức.
+B Tích bằng $0$ khi hai vectơ vuông góc. Hai vectơ cùng hướng thì không vuông góc.
+C Tích vô hướng còn phụ thuộc hai độ dài, không thể luôn bằng một số cố định.
+D Công thức này ứng với góc $180^\circ$, khi hai vectơ ngược hướng.
+#222
+1 Hai vectơ chung gốc $A$. Góc giữa chúng là góc nào của tam giác đều?
+2 Góc giữa hai vectơ là $60^\circ$ nên $\v{AB}\cdot\v{AC}=AB\cdot AC\cdot\cos60^\circ$.
+3 Tính $a\cdot a\cdot\cos60^\circ$.
+A Tích vô hướng không thể lớn hơn tích hai độ dài $a\cdot a=a^2$.
+B Góc $60^\circ$ là góc nhọn nên tích phải dương. Số $\d{\sqrt3}{2}$ là $\sin60^\circ$.
+C Góc giữa hai vectơ chung gốc $A$ là $60^\circ$, góc nhọn. Tích phải dương.
+#224
+1 Đề hỏi mệnh đề sai. Với mỗi tích, xác định góc giữa hai vectơ rồi xét dấu trước.
+2 $G$ là tâm tam giác đều nên $GA=GB=\d{a\sqrt3}{3}$ và $\widehat{AGB}=120^\circ$. Góc $\widehat{BAG}=30^\circ$.
+3 Góc tù cho tích âm, góc nhọn cho tích dương. Mệnh đề nào có dấu không khớp?
+A $a\cdot a\cdot\cos60^\circ=\d{1}{2}a^2$. Mệnh đề này đúng.
+B Hai vectơ nối đuôi nhau tạo góc $120^\circ$ nên tích bằng $-\d{1}{2}a^2$. Mệnh đề này đúng.
+D $a\cdot\d{a\sqrt3}{3}\cdot\cos30^\circ=\d{1}{2}a^2$. Mệnh đề này đúng.
+#007
+1 Vectơ bằng $\v{OB}$ phải song song, cùng chiều và cùng độ dài. Nhìn hình xem cạnh nào song song với $OB$.
+2 Trong lục giác đều, $OBAF$ là hình thoi. Đường $OB$ song song với hai cạnh $AF$ và $CD$.
+3 $\v{OB}$ chỉ lên phía trên bên phải. Chọn chiều trên cạnh $AF$ cũng chỉ về phía đó.
+A $\v{DE}$ nằm ngang, còn $\v{OB}$ thì nghiêng.
+B $\v{AB}$ nằm ngang, còn $\v{OB}$ thì nghiêng.
+C $\v{DO}$ chỉ lên phía trên bên trái, còn $\v{OB}$ chỉ lên phía trên bên phải.
+#008
+1 Nhìn hình rồi vẽ mũi tên cho từng cặp. Hai mũi tên phải song song và cùng chiều.
+2 $MN\parallel BC$. Trên hình, $M$ và $B$ ở bên trái, $N$ và $C$ ở bên phải.
+3 Đi từ trái sang phải trên cả hai đoạn song song thì cùng hướng. Kiểm tra chiều đọc của từng cặp.
+A $\v{MA}$ đi về phía $A$ còn $\v{AB}$ đi ra xa $A$. Hai vectơ ngược hướng.
+B $\v{MN}$ đi sang phải còn $\v{CB}$ đi sang trái. Hai vectơ ngược hướng.
+C $AB$ và $AC$ cắt nhau tại $A$. Hai vectơ không cùng phương.
+#013
+1 $\vec u$ nằm ngang và chỉ sang phải. Đánh dấu những vectơ nằm ngang trong hình trước.
+2 Cùng hướng nghĩa là cùng phương và cùng chiều. Độ dài khác nhau cũng không sao.
+3 Loại vectơ nghiêng và vectơ chỉ sang trái. Đề yêu cầu tính cả chính $\vec u$.
+A $\vec b$ nằm nghiêng còn $\vec c$ chỉ sang trái. Trừ hai vectơ này khỏi năm vectơ thì không còn đủ $4$.
+B Bạn quên tính chính $\vec u$. Đề ghi rõ "tính cả $\vec u$". ;; 3-1
+D Ngoài $\vec u$, hình còn những vectơ khác nằm ngang và chỉ sang phải.
+#048
+1 Hệ số $-3$ cho biết $\v{MN}$ và $\v{MP}$ cùng chiều hay ngược chiều?
+2 Hệ số âm nên $N$ và $P$ nằm về hai phía của $M$. Độ dài: $MN=3MP$.
+3 Tìm hình có $M$ nằm giữa $N$ và $P$. Sau đó đếm số khoảng chia của $MN$ và $MP$.
+B Trong hình này $P$ nằm giữa $M$ và $N$, nên $\v{MN}$ và $\v{MP}$ cùng chiều.
+C Trong hình này $P$ nằm giữa $M$ và $N$, nên $\v{MN}$ và $\v{MP}$ cùng chiều.
+D $M$ nằm giữa $N$ và $P$, nhưng $MN$ có một khoảng còn $MP$ có hai khoảng. Đề cần $MN=3MP$.
+#051
+1 Vật đứng yên thì tổng ba lực bằng $\vec 0$. Vậy $\v{F_3}$ quan hệ thế nào với $\v{F_1}+\v{F_2}$?
+2 $|\v{F_3}|=|\v{F_1}+\v{F_2}|$. Hai lực bằng nhau tạo góc $60^\circ$ nên $MAB$ là tam giác đều cạnh $25$.
+3 Hợp lực dài gấp đôi đường cao kẻ từ $M$ của tam giác đều cạnh $25$. Đường cao này bằng $25\sin60^\circ$.
+A Hợp lực không thể lớn hơn $25+25=50$ (N). Số này lớn hơn $86$.
+B Hợp lực không thể lớn hơn $25+25=50$ (N). Số này lớn hơn $70$.
+D Hợp lực không thể lớn hơn $25+25=50$ (N). Số này lớn hơn $173$.
+#115
+1 Vật đứng yên thì tổng ba lực bằng $\vec 0$. Vậy $\v{F_3}$ quan hệ thế nào với $\v{F_1}+\v{F_2}$?
+2 $|\v{F_3}|=|\v{F_1}+\v{F_2}|$. Hai lực bằng nhau tạo góc $60^\circ$ nên $OAB$ là tam giác đều cạnh $100$.
+3 Hợp lực dài gấp đôi đường cao kẻ từ $O$ của tam giác đều cạnh $100$. Đường cao này bằng $100\sin60^\circ$.
+A Đây mới là đường cao của tam giác đều cạnh $100$. Hợp lực dài gấp đôi. ;; 100*sqrt(3)/2
+C Hợp lực bằng $100$ khi góc giữa hai lực là $120^\circ$. Ở đây góc là $60^\circ$ nên hợp lực lớn hơn.
+D Bạn đã cộng hai cường độ. Cách này chỉ đúng khi hai lực cùng hướng. ;; 100+100
+#123
+1 Đoạn $AB$ gồm năm phần bằng nhau. $AC$ gồm mấy phần?
+2 $C$ nằm trên đoạn $AB$ nên $\v{AC}$ và $\v{AB}$ cùng hướng. Tỉ số độ dài lấy từ số phần.
+3 Viết vectơ dài theo vectơ ngắn: hệ số là số phần của $AB$ chia cho số phần của $AC$.
+A Đẳng thức này nói $AC$ dài gấp năm lần $AB$. Trên hình thì $AC$ ngắn hơn.
+C Hệ số âm nghĩa là hai vectơ ngược hướng. $C$ nằm trên đoạn $AB$ nên chúng cùng hướng.
+D Hệ số $3$ ứng với đoạn chia ba phần. Hình chia $AB$ thành năm phần.
+#166
+1 Đọc trên hình: từ $O$ sang $N$ đi ngang mấy đơn vị, đi dọc mấy đơn vị? Chú ý hướng.
+2 Nếu $N(x;y)$ thì $\v{ON}=x\vec i+y\vec j$.
+3 Gióng $N$ xuống trục $Ox$ và sang trục $Oy$ để đọc hai tọa độ. $N$ nằm bên trái trục $Oy$.
+A Số $3$ nằm trên trục $Oy$ nên phải đi với $\vec j$, không đi với $\vec i$.
+B Trên hình, $N$ ở phía trên trục $Ox$. Hệ số của $\vec j$ phải dương.
+D Trên hình, $N$ ở bên trái trục $Oy$ và phía trên trục $Ox$. Cả hai dấu ở đây đều ngược.
+#167
+1 Đọc tọa độ của $M$ và $N$ trên hình trước. Tọa độ của $\v{MN}$ lấy điểm nào trừ điểm nào?
+2 Trên hình, $M(4;2)$ và $N(-2;3)$. $\v{MN}=(x_N-x_M)\vec i+(y_N-y_M)\vec j$.
+3 Tính $-2-4$ và $3-2$, rồi đặt trước $\vec i$ và $\vec j$.
+A Hệ số của $\vec j$ là hiệu $3-2$. Số $5$ là tổng $3+2$.
+B Hệ số của $\vec i$ là $-2-4$, và hệ số của $\vec j$ là $3-2$. Cả hai số ở đây đều không khớp.
+D Từ $M$ đến $N$ đi lên $1$ đơn vị nên hệ số của $\vec j$ phải dương.
+#170
+1 Gióng điểm $M$ xuống trục $Ox$ và sang trục $Oy$. Số nào đọc trên trục nào?
+2 Hoành độ đọc trên trục $Ox$ và viết trước. Tung độ đọc trên trục $Oy$ và viết sau.
+3 Trên trục $Ox$ thấy số $1$, trên trục $Oy$ thấy số $3$. Viết chúng theo đúng thứ tự.
+A $M$ nằm bên phải trục $Oy$ nên hoành độ phải dương.
+C $M$ nằm phía trên trục $Ox$ nên tung độ phải dương.
+D Hai tọa độ bị đổi chỗ. Số đọc trên trục $Ox$ phải viết trước.
+#171
+1 $\v{OA}=\vec i$ dài một đơn vị. $OM$ dài mấy đơn vị, và $M$ ở cùng phía với $A$ không?
+2 Trên trục số, điểm biểu diễn số $m$ thỏa mãn $\v{OM}=m\vec i$.
+3 $M$ biểu diễn số nào thì hệ số của $\vec i$ là số đó.
+A Vectơ $3\vec i$ là $\v{AM}$, tính từ $A$. Đề hỏi $\v{OM}$, tính từ $O$.
+B Vectơ $5\vec i$ đi đến điểm biểu diễn số $5$. Điểm $M$ biểu diễn số khác.
+C Vectơ $\d{5}{2}\vec i$ đi đến điểm biểu diễn số $2{,}5$. Điểm $M$ biểu diễn số khác.
+#172
+1 $\vec i$ chỉ từ $O$ về phía số $1$. Điểm $N$ ở cùng phía hay khác phía với số $1$?
+2 Trên trục số, điểm biểu diễn số $m$ có vectơ gốc $O$ bằng $m\vec i$.
+3 $N$ biểu diễn số nào thì hệ số của $\vec i$ là số đó, kể cả dấu.
+A Hệ số dương cho điểm ở cùng phía với số $1$. $N$ nằm ở phía ngược lại.
+B Vectơ $-\vec i$ đi đến điểm biểu diễn số $-1$. $N$ ở xa $O$ hơn.
+D Vectơ $-3\vec i$ đi đến điểm biểu diễn số $-3$. $N$ ở gần $O$ hơn.
+#173
+1 Đọc trên hình: từ $O$ đến $M$ đi ngang mấy đơn vị, đi dọc mấy đơn vị? Chú ý hướng.
+2 Nếu $M(x;y)$ thì $\v{OM}=x\vec i+y\vec j$.
+3 Gióng $M$ xuống trục $Ox$ và sang trục $Oy$ để đọc hai số. $M$ nằm bên phải và phía trên gốc $O$.
+A $M$ nằm phía trên trục $Ox$ nên hệ số của $\vec j$ phải dương.
+B $M$ nằm bên phải trục $Oy$ nên hệ số của $\vec i$ phải dương.
+D $M$ nằm bên phải và phía trên gốc $O$ nên cả hai hệ số phải dương.

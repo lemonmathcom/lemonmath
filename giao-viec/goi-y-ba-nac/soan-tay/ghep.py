@@ -18,7 +18,7 @@ def doc_tay(p,pre):
         m=re.match(r'#([\d,]+)$',x.strip())
         if m: cur=[pre+'-'+k for k in m[1].split(',')]; [D.setdefault(k,{}) for k in cur]; continue
         m=re.match(r'([123A-D]) (.*)$',x); assert m and cur,x
-        f,t=m[1],m[2].strip(); kq='-'
+        f,t=m[1],m[2].strip().replace('\\v{','\\overrightarrow{').replace('\\d{','\\dfrac{'); kq='-'
         if ' ;; ' in t: t,kq=t.split(' ;; ')
         for k in cur:
             if f in '123': D[k]['G'+f]=t
