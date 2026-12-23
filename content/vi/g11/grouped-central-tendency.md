@@ -19,13 +19,13 @@ minutes: 25
 
 ![Biểu đồ tần số thời gian đi học. Năm lớp từ 0 đến 50 phút có tần số 6, 14, 12, 6, 2. Cột 10 đến dưới 20 phút được tô nổi bật.](/assets/img/lesson-figures/grouped-commute.svg)
 
-Giả sử $40$ số liệu gốc đã mất, chỉ còn bảng này. Trung bình các bạn đi bao lâu? Thời gian nào mà một nửa số bạn không vượt quá? Thời gian nào là phổ biến nhất? Ở lớp 10 ta trả lời các câu hỏi này bằng số trung bình, trung vị, tứ phân vị và mốt. Bài này cho cách ước lượng chúng khi chỉ có số liệu ghép nhóm.
+Giả sử bạn chỉ còn bảng này và đã mất danh sách $40$ số liệu ban đầu. Trung bình mỗi bạn đi học mất bao lâu? Mốc thời gian nào chia lớp thành hai nửa theo thời gian đi học? Thời gian nào phổ biến nhất? Ở lớp 10, bạn đã biết cách tìm số trung bình, trung vị, tứ phân vị và mốt từ số liệu gốc. Khi chỉ còn bảng ghép nhóm, ta có thể ước lượng các số đó như thế nào?
 
 ## Số trung bình
 
 ### Khám phá: thay mỗi số liệu bằng giá trị đại diện
 
-Ta không biết giá trị chính xác của $14$ bạn trong nhóm $[10; 20)$, nhưng biết họ đi từ $10$ đến dưới $20$ phút. Nếu coi mỗi bạn trong nhóm đi đúng thời gian đại diện $15$ phút, thì $14$ bạn này cùng góp $14\cdot15=210$ phút vào tổng thời gian. Làm tương tự cho các nhóm khác rồi chia cho số bạn, ta được một ước lượng của số trung bình.
+Bạn biết gì về $14$ bạn trong nhóm $[10; 20)$? Mỗi bạn đi từ $10$ đến dưới $20$ phút, nhưng bảng không cho biết thời gian của từng bạn. Ta lấy trung điểm của nhóm là $15$ phút làm thời gian đại diện. Như vậy, tổng thời gian đi học của $14$ bạn này ước tính là $14\cdot15=210$ phút. Hãy làm tương tự với các nhóm còn lại, cộng các kết quả rồi chia cho tổng số bạn để ước lượng số trung bình.
 
 :::theorem Số trung bình của mẫu số liệu ghép nhóm
 Cho mẫu số liệu ghép nhóm cỡ $n$ có $k$ nhóm; nhóm thứ $i$ có giá trị đại diện $c_i$ và tần số $m_i$. Số trung bình (ước lượng) là
@@ -165,11 +165,11 @@ Vậy một giá trị rất lớn làm số trung bình tăng khoảng $1{,}7$ 
 - Các giá trị này chỉ là ước lượng của các số tính từ số liệu gốc, vì ta giả sử số liệu trong nhóm phân bố đều.
 - Số trung bình chịu ảnh hưởng nhiều của giá trị ngoại lai; trung vị và tứ phân vị ít hơn.
 
-Với số liệu ghép nhóm, các số đặc trưng chỉ là ước lượng, nhưng vẫn đủ để so sánh và ra quyết định. Bạn nhớ ghi rõ nhóm chứa trung vị hay tứ phân vị trước khi thay vào công thức.
+Khi chỉ có bảng ghép nhóm, ta dùng các giá trị ước lượng để so sánh các mẫu số liệu. Để tìm trung vị hay tứ phân vị, bạn hãy dựa vào tần số tích luỹ để xác định nhóm cần dùng rồi mới thay số vào công thức.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi nhóm chiều cao có trung điểm là bao nhiêu?
+**Gợi ý cho bài đầu.** Trước khi nhân với tần số, bạn hãy tìm trung điểm của từng khoảng chiều cao. Bạn cần dùng hai đầu mút nào?
 
 :::exercise
 Chiều cao của $40$ bạn được ghép nhóm: $[150; 155)$ có $4$, $[155; 160)$ có $10$, $[160; 165)$ có $14$, $[165; 170)$ có $9$, $[170; 175)$ có $3$ bạn. Ước lượng chiều cao trung bình (làm tròn đến hàng phần mười).

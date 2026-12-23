@@ -11,9 +11,9 @@ minutes: 25
 - Xác định giá trị đại diện của nhóm và nhận ra thông tin bị mất khi ghép nhóm.
 :::
 
-Giả sử cô giáo hỏi $40$ bạn lớp 11 mất bao nhiêu phút để đi từ nhà đến trường. Kết quả là $40$ số, mỗi số là một số nguyên phút. Ta muốn nói được những câu như "đa số các bạn đi khoảng $10$ đến $20$ phút" hoặc "có bao nhiêu bạn đi chưa đến $20$ phút".
+Cô giáo hỏi $40$ bạn lớp 11 xem mỗi bạn đi từ nhà đến trường mất bao lâu. Cô ghi lại $40$ số đo bằng số nguyên phút. Bạn thử đếm xem có bao nhiêu bạn đi từ $10$ đến dưới $20$ phút. Nếu tính cả những bạn đi nhanh hơn, có bao nhiêu bạn đến trường trong chưa đầy $20$ phút?
 
-Bạn khó rút ra kết luận khi nhìn $40$ số liệu rời rạc. Làm cách nào để tóm tắt chúng thành một bảng gọn gàng nhưng vẫn giữ nguyên các thông tin trọng tâm?
+Mỗi lần muốn trả lời một câu hỏi như vậy, bạn lại phải dò qua $40$ số liệu. Liệu ta có thể đếm một lần rồi trình bày kết quả trong một bảng ngắn gọn để dễ tra cứu không?
 
 ## Ghép nhóm số liệu
 
@@ -27,7 +27,7 @@ Số nhỏ nhất là $5$, số lớn nhất là $44$. Ta chia khoảng từ $0$
 |---|---|---|---|---|---|
 | Số bạn | $6$ | $14$ | $12$ | $6$ | $2$ |
 
-Tổng các số trong bảng là $6+14+12+6+2=40$, bằng số bạn được hỏi, nên ta không bỏ sót ai. Bây giờ ta thấy ngay nhóm $[10; 20)$ có nhiều bạn nhất.
+Bạn hãy cộng các tần số để kiểm tra. Tổng $6+14+12+6+2=40$ khớp với số bạn được hỏi. Bây giờ, chỉ cần tìm tần số lớn nhất trong bảng là bạn biết nhóm $[10; 20)$ có đông bạn nhất.
 
 :::definition Mẫu số liệu ghép nhóm
 Khi số liệu nhận nhiều giá trị khác nhau, ta chia chúng vào các **nhóm** dạng $[a_i; a_{i+1})$. Số liệu đã được chia như vậy gọi là **mẫu số liệu ghép nhóm**. Số $a_{i+1}-a_i$ là **độ rộng** của nhóm. **Tần số** $m_i$ của một nhóm là số số liệu thuộc nhóm đó, và bảng liệt kê các nhóm cùng tần số của chúng gọi là **bảng tần số ghép nhóm**. Tổng các tần số bằng **cỡ mẫu** $n$.
@@ -228,11 +228,11 @@ Vậy tỉ lệ học sinh tự học từ $2$ giờ trở lên ở hai lớp b�
 - Giá trị đại diện của nhóm $[a_i; a_{i+1})$ là $\dfrac{a_i+a_{i+1}}{2}$.
 - Ghép nhóm làm mất thông tin: ta chỉ biết số liệu thuộc nhóm nào, nên nhiều đại lượng chỉ ước lượng được.
 
-Ghép nhóm giúp một bảng dài hàng trăm số trở nên gọn gàng mà vẫn giữ được bức tranh chung. Điều quan trọng là các nhóm nối tiếp nhau, không chồng lấn và bao phủ hết mọi số liệu.
+Ghép nhóm giúp bạn nhìn ra ngay khoảng nào có nhiều số liệu nhất. Khi lập bảng, hãy chọn các khoảng liên tiếp, không chồng lấn và bao phủ hết các giá trị. Nhớ kiểm tra xem mỗi số liệu đã được đếm đúng một lần chưa.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Số đo nào nhỏ nhất trong danh sách?
+**Gợi ý cho bài đầu.** Trước khi chia nhóm, bạn hãy tìm số đo nhỏ nhất trong danh sách. Khoảng đầu tiên có chứa số đo đó không?
 
 :::exercise
 Chiều cao (cm) của $20$ bạn: $152, 158, 161, 165, 149, 170, 155, 162, 168, 157, 160, 173, 154, 163, 166, 159, 151, 164, 169, 156$. Lập bảng tần số ghép nhóm với các nhóm $[145; 150)$, $[150; 155)$, $[155; 160)$, $[160; 165)$, $[165; 170)$, $[170; 175)$.

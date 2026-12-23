@@ -11,9 +11,9 @@ minutes: 25
 - Find the representative value (midpoint) of a class and see what information is lost by grouping.
 :::
 
-Suppose a teacher asks $40$ students in grade 11 how many minutes it takes them to get from home to school. The result is $40$ numbers, each a whole number of minutes. We would like to say things like "most students take about $10$ to $20$ minutes" or "so many students take less than $20$ minutes".
+A teacher asks $40$ students in grade 11 how long it takes them to get to school. She records $40$ journey times in whole minutes. How many students take at least $10$ but less than $20$ minutes? If you include the students with shorter journeys, how many take less than $20$ minutes in all?
 
-It is hard to draw such conclusions from $40$ separate numbers. How can we summarise them in a compact table that still keeps the main information?
+Each new question sends you back through the list of $40$ values. Could you count them once and put the results in a table that makes these questions easy to answer?
 
 ## Grouping data
 
@@ -27,7 +27,7 @@ The smallest value is $5$ and the largest is $44$. We split the range from $0$ t
 |---|---|---|---|---|---|
 | Students | $6$ | $14$ | $12$ | $6$ | $2$ |
 
-The numbers in the table add up to $6+14+12+6+2=40$, the number of students asked, so nobody was missed. Now we see at once that the class $[10, 20)$ has the most students.
+Add the frequencies to check your count. The total, $6+14+12+6+2=40$, matches the number of students surveyed. Now look for the largest frequency. It tells you that the interval $[10, 20)$ has the most students.
 
 :::definition Grouped data
 When data take many different values, we divide them into **classes** of the form $[a_i, a_{i+1})$. Data divided in this way are called **grouped data**. The number $a_{i+1}-a_i$ is the **class width**. The **frequency** $m_i$ of a class is the number of data values in that class, and a table listing the classes with their frequencies is called a **grouped frequency table**. The frequencies add up to the **sample size** $n$.
@@ -228,11 +228,11 @@ So the proportion of students who study $2$ hours or more is the same in both cl
 - The representative value of the class $[a_i, a_{i+1})$ is $\dfrac{a_i+a_{i+1}}{2}$.
 - Grouping loses information: we only know which class each value lies in, so many quantities can only be estimated.
 
-Grouping turns a table of hundreds of values into something tidy while keeping the overall picture. What matters is that the classes follow one another, do not overlap and cover every value.
+Grouping helps you spot the interval with the most observations. Choose consecutive intervals that cover all the values without overlapping. Check that you have counted each observation exactly once.
 
 ## Practice
 
-**A question to start with.** Which measurement is the smallest?
+**A question to start with.** Find the smallest measurement in the list. Does your first interval include it?
 
 :::exercise
 The heights (in cm) of $20$ students are $152, 158, 161, 165, 149, 170, 155, 162, 168, 157, 160, 173, 154, 163, 166, 159, 151, 164, 169, 156$. Build a grouped frequency table with the classes $[145, 150)$, $[150, 155)$, $[155, 160)$, $[160, 165)$, $[165, 170)$, $[170, 175)$.
