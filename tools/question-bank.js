@@ -950,7 +950,8 @@ function translationSource(bank) {
 
 async function prepareQuestionBank(grades) {
   const gathered = gatherQuestionBank(grades);
-  await checkImages(questionImages(gathered.gathered));
+  const images = await checkImages(questionImages(gathered.gathered));
+  console.log(`Hình trong ngân hàng câu hỏi: hỏi mạng ${images.checked} hình, ${images.remembered} hình đã kiểm trong mấy ngày qua.`);
   return finishQuestionBank(gathered);
 }
 

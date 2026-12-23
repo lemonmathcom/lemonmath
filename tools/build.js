@@ -37,7 +37,7 @@ const { libraryDir, libraryText, renderLibrary, onlineWorksheets, onlineWorkshee
 const { PDF_PREVIEW_STYLES, PDF_PREVIEW_SCRIPT } = require('./library-pdf-preview.js');
 const { dropboxPages, dropboxPageDescription, hasDropboxPreviews, renderDropboxCollections, renderDropboxPage } = require('./library-dropbox.js');
 const { questionBankDir, questionBankText, prepareQuestionBank, translationSource, writeQuestionBank, renderQuestionBank, teacherBankItems, renderOnlineWorksheet } = require('./question-bank.js');
-const { missingFigure } = require('./figure-rules.js');
+const { missingFigure, CHECKED_FILE, checkedImagesFile } = require('./figure-rules.js');
 const practiceBank = require('./practice-bank.js');
 const { authoredHints } = require('./authored-hints.js');
 const { journeyDiagnostic } = require('./journey-diagnostic.js');
@@ -3212,6 +3212,8 @@ async function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   copyAssets();
+  // read by the next build, so that it only asks the network about new images (tools/figure-rules.js, 23/12/2026)
+  fs.writeFileSync(path.join(OUT, CHECKED_FILE), checkedImagesFile());
   await writeQuestionBank(OUT, grades, 'vi', questionBank);
   await writeQuestionBank(OUT, grades, 'en', englishQuestionBank);
   figureReport(questionBank);
