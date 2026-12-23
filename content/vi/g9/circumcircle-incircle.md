@@ -10,9 +10,9 @@ minutes: 20
 - Vận dụng vào các bài toán thực tế.
 :::
 
-Ba bản làng $A$, $B$, $C$ ở vùng núi muốn dùng chung một trạm phát sóng. Bản nào cũng muốn trạm không xa mình hơn bản khác, nghĩa là khoảng cách từ trạm đến ba bản phải **bằng nhau**. Vậy trạm nên đặt ở đâu?
+Ba bản vùng cao $A$, $B$ và $C$ dự định dùng chung một trạm phát sóng. Người dân muốn khoảng cách từ trạm đến ba bản **bằng nhau**. Nếu đánh dấu ba bản trên bản đồ, bạn sẽ chọn điểm nào để đặt trạm?
 
-Một bài toán khác là người thợ có một tấm gỗ hình tam giác và muốn cắt ra một mặt bàn tròn **lớn nhất**. Mép bàn phải chạm cả ba cạnh, vì nếu còn hở một cạnh thì ta vẫn nới rộng được mặt bàn. Hai bài toán này dẫn đến hai đường tròn đặc biệt của tam giác, và ta sẽ tìm cả hai.
+Ở xưởng mộc, một người thợ muốn cắt từ tấm gỗ hình tam giác một mặt bàn tròn **lớn nhất** có thể. Khi ấy, mép bàn sẽ chạm cả ba cạnh của tấm gỗ. Trong bài toán đặt trạm, ta quan tâm đến ba đỉnh. Còn với mặt bàn, bạn thử nghĩ xem ba cạnh đóng vai trò gì.
 
 ## Đường tròn ngoại tiếp tam giác
 
@@ -24,7 +24,7 @@ Ta thử tìm điểm cần tìm. Điểm cách đều $A$ và $B$ phải nằm 
 Đường tròn đi qua ba đỉnh của một tam giác gọi là **đường tròn ngoại tiếp** tam giác đó; tam giác gọi là **tam giác nội tiếp** đường tròn. Tâm của nó là giao điểm ba đường trung trực của tam giác.
 :::
 
-Mỗi tam giác có đúng một đường tròn ngoại tiếp. Vị trí của tâm $O$ phụ thuộc vào loại tam giác. Tam giác nhọn thì $O$ nằm trong tam giác, tam giác tù thì $O$ nằm ngoài, còn tam giác vuông thì $O$ nằm trên cạnh huyền. Ta xem kĩ trường hợp tam giác vuông, vì ở đó có một kết quả rất gọn.
+Mỗi tam giác có đúng một đường tròn ngoại tiếp. Bạn thử đoán vị trí của tâm $O$ khi hình dạng tam giác thay đổi. Với tam giác nhọn, $O$ nằm bên trong. Với tam giác tù, $O$ nằm bên ngoài. Riêng với tam giác vuông, $O$ nằm ngay trên cạnh huyền. Ta hãy tìm xem đó là điểm nào trên cạnh huyền.
 
 :::diagram Đường tròn ngoại tiếp tam giác $ABC$
 alt: Tam giác ABC nội tiếp đường tròn tâm O; từ O kẻ các đoạn vuông góc tới trung điểm ba cạnh
@@ -175,13 +175,13 @@ Vậy $R=2\sqrt3$ cm và $r=\sqrt3$ cm.
 - Tâm nội tiếp $I$: giao ba đường phân giác, cách đều ba cạnh một khoảng $r$.
 - Tam giác vuông: $O$ là trung điểm cạnh huyền, $R=\dfrac a2$; $r=\dfrac{b+c-a}{2}$.
 - Tam giác đều cạnh $a$: $R=\dfrac{a\sqrt3}{3}$, $r=\dfrac{a\sqrt3}{6}$, hai tâm trùng nhau.
-Quay lại hai bài toán đầu bài: trạm phát sóng đặt ở tâm đường tròn ngoại tiếp, còn mặt bàn tròn lớn nhất là hình tròn nội tiếp tam giác. Chỉ cần nhớ: trung trực cho đường tròn ngoại tiếp, phân giác cho đường tròn nội tiếp.
+Giờ ta có thể đánh dấu vị trí đặt trạm trên bản đồ, ngay tại tâm đường tròn ngoại tiếp tam giác tạo bởi ba bản. Còn để cắt mặt bàn tròn lớn nhất, người thợ cần vẽ đường tròn nội tiếp tam giác trên tấm gỗ.
 
-Tâm đường tròn ngoại tiếp là giao điểm ba đường trung trực, còn tâm đường tròn nội tiếp là giao điểm ba đường phân giác. Nhớ đúng cặp này, bạn sẽ không còn lẫn hai đường tròn ấy với nhau.
+Khi phân vân giữa hai tâm, bạn hãy tự hỏi mình cần cách đều các đỉnh hay các cạnh. Muốn cách đều ba đỉnh, hãy tìm giao điểm các đường trung trực. Muốn cách đều ba cạnh ở bên trong tam giác, hãy tìm giao điểm các đường phân giác trong.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trung điểm cạnh huyền cách ba đỉnh của tam giác vuông thế nào?
+**Gợi ý cho bài đầu.** Bạn thử nối trung điểm cạnh huyền với ba đỉnh của tam giác vuông. Độ dài ba đoạn thẳng ấy có gì đặc biệt?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ có $AB=5$ cm, $AC=12$ cm. Xác định tâm và tính bán kính đường tròn ngoại tiếp tam giác.

@@ -12,17 +12,17 @@ minutes: 20
 
 Trong bóng đá, khung thành rộng $7{,}32$ m (khoảng cách giữa mép trong của hai cột dọc, theo Luật 1 trong Luật bóng đá của IFAB). Một tiền đạo đứng ở điểm $M$ "nhìn" hai cột dọc $A$, $B$ dưới góc $\widehat{AMB}$, gọi là góc sút: góc càng lớn, khung thành càng "rộng" trong mắt cầu thủ.
 
-Vậy có những vị trí *khác nhau* mà góc sút lại *bằng nhau* không? Nếu có, chúng nằm trên đường nào? Câu trả lời khá bất ngờ: chúng nằm trên một cung tròn đi qua hai cột dọc. Muốn hiểu vì sao, ta cần làm quen với một loại góc mới, gọi là góc nội tiếp.
+Bạn thử hình dung tiền đạo di chuyển sang một bên. Liệu hai vị trí *khác nhau* trên sân có thể cho hai góc sút *bằng nhau* không? Có đấy. Những vị trí như vậy nằm trên một cung tròn đi qua hai cột dọc. Để hiểu vì sao, ta cùng tìm hiểu góc nội tiếp.
 
 ## Góc nội tiếp là gì?
 
-Ở bài [Cung và dây](lesson:arcs-and-chords), góc ở tâm có đỉnh tại tâm $O$. Bây giờ ta thử dời đỉnh của góc ra khỏi tâm và đặt nó lên chính đường tròn.
+Trong bài [Cung và dây](lesson:arcs-and-chords), ta đã xét góc có đỉnh ở tâm $O$. Bây giờ, bạn hãy giữ nguyên hai đầu mút của cung và thử đặt đỉnh của góc lên đường tròn.
 
 :::definition Góc nội tiếp
 **Góc nội tiếp** là góc có đỉnh nằm trên đường tròn và hai cạnh chứa hai dây cung của đường tròn đó. Cung nằm bên trong góc gọi là **cung bị chắn**.
 :::
 
-Chẳng hạn, $A$, $B$, $M$ thuộc đường tròn $(O)$ thì $\widehat{AMB}$ là góc nội tiếp chắn cung $AB$ (cung không chứa $M$).
+Giả sử $A$, $B$ và $M$ cùng nằm trên đường tròn $(O)$. Khi ấy, $\widehat{AMB}$ là một góc nội tiếp. Trong hai cung $AB$, cung bị chắn là cung không chứa đỉnh $M$.
 
 **Không phải góc nội tiếp:** góc có đỉnh trong hoặc ngoài đường tròn (chẳng hạn góc ở tâm), hay góc có đỉnh trên đường tròn nhưng một cạnh không cắt đường tròn thêm điểm nào.
 
@@ -168,11 +168,11 @@ Chỗ thứ hai nhiều bạn hay nhầm. Trước khi tính, bạn tô đậm c
 - Góc nội tiếp $\leq 90^\circ$ bằng nửa góc ở tâm cùng chắn một cung.
 - Chắn nửa đường tròn thì là góc vuông; góc nội tiếp vuông thì chắn đường kính.
 
-Quay lại sân bóng: mọi vị trí nhìn hai cột dọc dưới cùng một góc đều nằm trên một cung tròn đi qua hai cột, vì các góc nội tiếp cùng chắn một cung thì bằng nhau. Nếu chỉ nhớ một điều, bạn hãy nhớ: góc nội tiếp bằng nửa cung bị chắn.
+Trở lại sân bóng, bạn hãy tưởng tượng tiền đạo chạy dọc theo một cung tròn nối hai cột dọc. Góc sút vẫn giữ nguyên vì các góc nội tiếp ấy cùng chắn một cung. Muốn tính số đo góc nội tiếp, ta lấy một nửa số đo cung bị chắn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Góc nội tiếp đang xét chắn cung nào?
+**Gợi ý cho bài đầu.** Bạn hãy tìm hai điểm mà các cạnh của góc gặp lại đường tròn. Trong hai cung nối chúng, cung nào không chứa đỉnh của góc?
 
 :::exercise
 Cho các điểm $A$, $B$, $C$, $D$ thuộc đường tròn $(O)$ với $\widehat{AOB}=130^\circ$, $C$ thuộc cung lớn $AB$ và $D$ thuộc cung nhỏ $AB$.

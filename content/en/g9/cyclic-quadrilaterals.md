@@ -10,9 +10,9 @@ minutes: 20
 - Find the circle through the vertices of a rectangle, a square and an isosceles trapezium.
 :::
 
-Through three points that are not collinear we can always draw exactly one circle (lesson [The circumcircle and incircle](lesson:circumcircle-incircle)). With **four** points, things change. The circle through the first three is already fixed, and the fourth point lies on it only by "luck".
+Exactly one circle passes through any three non-collinear points (see [The circumcircle and incircle](lesson:circumcircle-incircle)). Now add another point. For all **four** points to lie on the same circle, the new point must lie on the circle already determined by the first three.
 
-So how can we tell whether the four vertices of a quadrilateral lie on one circle, without drawing? Think of a craftsman making a round arch through the four corners of a window. If the window is an isosceles trapezium, that is easy. If it is an arbitrary parallelogram, it cannot be done. Why the difference? Once we know the test, we can decide just by looking at the angles.
+A craftsperson wants a circular frame to pass through all four corners of a window. This always works for an isosceles trapezium. For a parallelogram, it works only in a special case. Can you spot that case by looking at the angles before you draw the circle?
 
 ## Cyclic quadrilaterals and their property
 
@@ -22,7 +22,7 @@ A quadrilateral whose four vertices lie on a circle is called a **cyclic quadril
 
 ### Explore: two opposite angles
 
-Let us add up two opposite angles of a cyclic quadrilateral. Let $ABCD$ be inscribed in the circle $(O)$. The angle $\angle DAB$ is an inscribed angle subtending the arc $BCD$. The angle $\angle BCD$ is an inscribed angle subtending the arc $BAD$. Together, these two arcs make the whole circle. An inscribed angle is half the arc it subtends (lesson [Inscribed angles](lesson:inscribed-angles)), so
+Look at a pair of opposite angles in the quadrilateral $ABCD$ inscribed in the circle $(O)$. The angle $\angle DAB$ intercepts the arc $BCD$, while the angle $\angle BCD$ intercepts the arc $BAD$. Can you see how the two arcs fit together to make the whole circle? Each inscribed angle measures half the arc it intercepts (see [Inscribed angles](lesson:inscribed-angles)), so
 
 $$\angle DAB+\angle BCD=\frac12\left(\overset{\frown}{BCD}+\overset{\frown}{BAD}\right)=\frac12\cdot360^\circ=180^\circ.$$
 
@@ -150,15 +150,15 @@ So the radius of the arch is $50$ cm.
 - Cyclic $\Leftrightarrow$ a pair of opposite angles adds up to $180^\circ$.
 - Two vertices seeing a segment at right angles: the four points lie on the circle with that segment as diameter.
 - Rectangles, squares (centre where the diagonals meet) and isosceles trapezia are always cyclic.
-Back to the opening question: the trapezium window can have a round arch because an isosceles trapezium is always cyclic, while a parallelogram window can have one only when it is a rectangle. A few practice problems will make the two tests feel natural.
+You can now explain why the circular frame fits all four corners of the window shaped like an isosceles trapezium. Every isosceles trapezium is cyclic. If the window is a parallelogram, the frame fits all four corners only when the window is a rectangle.
 
-In a cyclic quadrilateral opposite angles add up to a straight angle, a sign you will use often in proofs. When you need to show four points lie on a circle, look for that pair of opposite angles first.
+To show that the four vertices of a quadrilateral lie on a circle, try adding the measures of a pair of opposite angles. If they add up to a straight angle, the quadrilateral is cyclic.
 
 ## Practice
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.
 
-**A question to start with.** Which angle is opposite the known angle in the cyclic quadrilateral?
+**A question to start with.** Follow the diagonal from the vertex of the given angle. Which angle is at the other end?
 
 :::exercise
 The quadrilateral $ABCD$ is cyclic with $\angle A=80^\circ$ and $\angle B=95^\circ$. Find $\angle C$ and $\angle D$.

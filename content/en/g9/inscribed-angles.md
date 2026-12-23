@@ -12,17 +12,17 @@ minutes: 20
 
 In football, the goal is $7.32$ m wide (the distance between the inside of the posts, by Law 1 of the IFAB Laws of the Game). A striker standing at a point $M$ "sees" the posts $A$ and $B$ at the angle $\angle AMB$, the shooting angle: the bigger the angle, the "wider" the goal looks to the player.
 
-So are there *different* positions with the *same* shooting angle? If so, on what line do they lie? The answer is rather surprising: they lie on an arc of a circle through the two posts. To see why, we need to meet a new kind of angle, called the inscribed angle.
+Imagine the striker moving across the pitch. Can two *different* positions give the *same* shooting angle? They can. Those positions lie on an arc of a circle through both posts. To see why, let's take a closer look at inscribed angles.
 
 ## What is an inscribed angle?
 
-In the lesson [Arcs and chords](lesson:arcs-and-chords), the angle at the centre had its vertex at the centre $O$. Now we move the vertex away from the centre and put it on the circle itself.
+In [Arcs and chords](lesson:arcs-and-chords), we studied an angle with its vertex at the centre $O$. Now keep the endpoints of the arc fixed and move the vertex onto the circle itself.
 
 :::definition Inscribed angle
 An **inscribed angle** (angle at the circumference) is an angle whose vertex lies on a circle and whose two arms contain two chords of the circle. The arc lying inside the angle is the **arc it subtends** (the intercepted arc).
 :::
 
-For example, if $A$, $B$, $M$ lie on the circle $(O)$, then $\angle AMB$ is an inscribed angle subtending the arc $AB$ (the arc that does not contain $M$).
+Suppose $A$, $B$ and $M$ lie on the circle $(O)$. Then $\angle AMB$ is an inscribed angle. Of the two arcs $AB$, the one it intercepts is the arc that does not contain the vertex $M$.
 
 **Not inscribed angles:** an angle with its vertex inside or outside the circle (such as the angle at the centre), or an angle with its vertex on the circle but with one arm meeting the circle at no other point.
 
@@ -168,11 +168,11 @@ The second one is where many people slip. Before you calculate, shade the arc th
 - An inscribed angle $\leq 90^\circ$ is half the angle at the centre on the same arc.
 - The angle in a semicircle is a right angle; a right inscribed angle stands on a diameter.
 
-Back to the football pitch: all the positions that see the two posts at the same angle lie on one arc through the posts, because inscribed angles on the same arc are equal. If you remember one thing, remember that an inscribed angle is half the arc it subtends.
+Back on the pitch, imagine the striker running along a circular arc between the posts. The shooting angle stays the same because all these inscribed angles intercept the same arc. To find the measure of an inscribed angle, halve the measure of the arc it intercepts.
 
 ## Practice
 
-**A question to start with.** Which arc does the inscribed angle intercept?
+**A question to start with.** Find the points where the arms of the angle meet the circle again. Which of the two arcs joining those points leaves out the vertex?
 
 :::exercise
 The points $A$, $B$, $C$, $D$ lie on the circle $(O)$ with $\angle AOB=130^\circ$; $C$ is on the major arc $AB$ and $D$ is on the minor arc $AB$.

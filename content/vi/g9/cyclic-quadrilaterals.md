@@ -10,9 +10,9 @@ minutes: 20
 - Xác định đường tròn ngoại tiếp hình chữ nhật, hình vuông, hình thang cân.
 :::
 
-Qua ba điểm không thẳng hàng, ta luôn vẽ được đúng một đường tròn (bài [Đường tròn ngoại tiếp và nội tiếp](lesson:circumcircle-incircle)). Với **bốn** điểm thì chuyện khác hẳn. Đường tròn qua ba điểm đầu đã được định sẵn, còn điểm thứ tư chỉ nằm trên nó khi "may mắn".
+Qua ba điểm không thẳng hàng, ta vẽ được đúng một đường tròn (bài [Đường tròn ngoại tiếp và nội tiếp](lesson:circumcircle-incircle)). Bây giờ, bạn thử thêm một điểm nữa. Muốn cả **bốn** điểm cùng nằm trên một đường tròn, điểm vừa thêm phải nằm trên đường tròn đã xác định bởi ba điểm đầu.
 
-Vậy làm sao biết bốn đỉnh của một tứ giác có cùng nằm trên một đường tròn hay không, mà không cần vẽ? Hãy nghĩ đến người thợ làm khung vòm tròn đi qua bốn góc của một ô cửa. Với ô cửa hình thang cân, việc đó làm được dễ dàng. Với ô cửa hình bình hành bất kì thì không làm được. Vì sao lại khác nhau? Biết được dấu hiệu nhận biết, ta chỉ cần nhìn các góc là kết luận, không phải vẽ.
+Một người thợ muốn làm khung tròn đi qua cả bốn góc của một ô cửa. Với ô cửa hình thang cân, người thợ luôn làm được. Với ô cửa hình bình hành, điều đó chỉ đúng trong một trường hợp đặc biệt. Liệu bạn có thể nhận ra trường hợp ấy chỉ bằng cách xét các góc, trước khi vẽ đường tròn không?
 
 ## Tứ giác nội tiếp và tính chất
 
@@ -22,7 +22,7 @@ Tứ giác có bốn đỉnh nằm trên một đường tròn gọi là **tứ 
 
 ### Khám phá: hai góc đối
 
-Ta thử cộng hai góc đối của một tứ giác nội tiếp. Cho tứ giác $ABCD$ nội tiếp đường tròn $(O)$. Góc $\widehat{DAB}$ là góc nội tiếp chắn cung $BCD$. Góc $\widehat{BCD}$ là góc nội tiếp chắn cung $BAD$. Hai cung này ghép lại thành cả đường tròn. Vì góc nội tiếp có số đo bằng nửa số đo cung bị chắn (bài [Góc nội tiếp](lesson:inscribed-angles)), ta có
+Với tứ giác $ABCD$ nội tiếp đường tròn $(O)$, bạn hãy nhìn vào hai góc đối nhau. Góc $\widehat{DAB}$ chắn cung $BCD$, còn góc $\widehat{BCD}$ chắn cung $BAD$. Bạn có thấy hai cung ấy ghép lại vừa trọn một đường tròn không? Mỗi góc nội tiếp có số đo bằng một nửa số đo cung bị chắn (bài [Góc nội tiếp](lesson:inscribed-angles)), nên ta có
 
 $$\widehat{DAB}+\widehat{BCD}=\frac12\left(\text{sđ}\,\overset{\frown}{BCD}+\text{sđ}\,\overset{\frown}{BAD}\right)=\frac12\cdot360^\circ=180^\circ.$$
 
@@ -150,13 +150,13 @@ Vậy bán kính khung vòm là $50$ cm.
 - Tứ giác nội tiếp $\Leftrightarrow$ tổng hai góc đối bằng $180^\circ$.
 - Hai đỉnh cùng nhìn một đoạn thẳng dưới góc vuông: bốn điểm nằm trên đường tròn có đường kính là đoạn đó.
 - Hình chữ nhật, hình vuông (tâm là giao hai đường chéo) và hình thang cân luôn nội tiếp được.
-Quay lại câu hỏi đầu bài. Ô cửa hình thang cân làm được khung vòm tròn vì hình thang cân luôn nội tiếp, còn ô cửa hình bình hành chỉ làm được khi nó là hình chữ nhật. Bạn hãy làm vài bài luyện tập để quen với hai dấu hiệu nhận biết này.
+Giờ bạn có thể giải thích cho người thợ vì sao khung tròn đi qua được cả bốn góc của ô cửa hình thang cân. Hình thang cân luôn nội tiếp một đường tròn. Còn nếu ô cửa là hình bình hành thì nó phải là hình chữ nhật mới thoả mãn yêu cầu ấy.
 
-Tứ giác nội tiếp có tổng hai góc đối bằng một góc bẹt, một dấu hiệu rất hay dùng khi chứng minh. Gặp bốn điểm cần chứng minh cùng nằm trên một đường tròn, bạn thử tìm cặp góc đối ấy trước.
+Khi cần chứng minh bốn đỉnh của một tứ giác cùng nằm trên một đường tròn, bạn thử chọn một cặp góc đối và cộng số đo của chúng. Nếu tổng bằng số đo một góc bẹt thì tứ giác đó nội tiếp.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong tứ giác nội tiếp, góc nào đối diện góc đã biết?
+**Gợi ý cho bài đầu.** Từ đỉnh của góc đã biết, bạn hãy nhìn theo đường chéo. Góc ở đầu kia của đường chéo là góc nào?
 
 :::exercise
 Tứ giác $ABCD$ nội tiếp đường tròn có $\widehat{A}=80^\circ$, $\widehat{B}=95^\circ$. Tính $\widehat{C}$ và $\widehat{D}$.

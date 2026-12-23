@@ -10,9 +10,9 @@ minutes: 20
 - Apply these ideas to real-life problems.
 :::
 
-Three mountain villages $A$, $B$, $C$ want to share one phone mast. Each village wants the mast to be no further from it than from the others, so the mast must stand at the **same distance** from all three. Where should it go?
+Three mountain villages $A$, $B$ and $C$ plan to share a phone mast. The villagers want the mast to be the **same distance** from all three villages. If you marked the villages on a map, where would you put the mast?
 
-Here is a different problem. A carpenter has a triangular wooden board and wants to cut the **largest** round tabletop from it. The edge of the tabletop must touch all three sides, because if one side is not touched, the circle can still be enlarged. These two problems lead to two special circles of a triangle, and we will find both.
+A carpenter wants to cut the **largest** possible round tabletop from a triangular board. The rim of the tabletop will touch all three sides of the board. For the phone mast, we focused on the three vertices. What part do the three sides play in the carpenter's problem?
 
 ## The circumcircle of a triangle
 
@@ -24,7 +24,7 @@ Let us look for the point we want. A point equidistant from $A$ and $B$ lies on 
 The circle through the three vertices of a triangle is the **circumcircle** of the triangle; the triangle is **inscribed in** the circle. Its centre (the circumcentre) is the point where the three perpendicular bisectors of the triangle meet.
 :::
 
-Every triangle has exactly one circumcircle. Where the centre $O$ sits depends on the triangle: inside it if the triangle is acute, outside if it is obtuse, and on the hypotenuse if it is right-angled. The right-angled case gives a particularly neat result, so let us look at it.
+Every triangle has exactly one circumcircle. Where do you expect its centre $O$ to be as the shape of the triangle changes? In an acute triangle, it lies inside. In an obtuse triangle, it lies outside. In a right-angled triangle, it lies on the hypotenuse. Let's find out exactly where.
 
 :::diagram The circumcircle of the triangle $ABC$
 alt: The triangle ABC inscribed in a circle with centre O; from O, perpendicular segments go to the midpoints of the three sides
@@ -175,13 +175,13 @@ So $R=2\sqrt3$ cm and $r=\sqrt3$ cm.
 - Incentre $I$: where the three angle bisectors meet, at distance $r$ from each side.
 - Right-angled triangle: $O$ is the midpoint of the hypotenuse, $R=\dfrac a2$; $r=\dfrac{b+c-a}{2}$.
 - Equilateral triangle with side $a$: $R=\dfrac{a\sqrt3}{3}$, $r=\dfrac{a\sqrt3}{6}$, and the two centres coincide.
-Back to our two problems: the mast goes at the circumcentre, and the largest round tabletop is the disc inside the incircle. Remember: perpendicular bisectors give the circumcircle, angle bisectors give the incircle.
+You can now mark the position of the mast on the map at the circumcentre of the triangle formed by the villages. To cut out the largest round tabletop, the carpenter needs to draw the incircle of the triangle on the board.
 
-The circumcentre is where the perpendicular bisectors meet, and the incentre is where the angle bisectors meet. Keep that pairing straight and you will never mix up the two circles again.
+To choose the right centre, ask yourself whether you need equal distances from the vertices or from the sides. The perpendicular bisectors meet at the point equidistant from the vertices. The internal angle bisectors meet at the point inside the triangle equidistant from the sides.
 
 ## Practice
 
-**A question to start with.** How do the distances from the midpoint of the hypotenuse to the three vertices compare?
+**A question to start with.** Join the midpoint of the hypotenuse to all three vertices of the right-angled triangle. How do the lengths of those segments compare?
 
 :::exercise
 The triangle $ABC$ is right-angled at $A$, with $AB=5$ cm and $AC=12$ cm. Find the centre and the radius of its circumcircle.
