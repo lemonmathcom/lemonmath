@@ -1,67 +1,32 @@
-GÓI VIỆC CHO GEMINI: GỢI Ý BA NẤC VÀ LỜI GIẢI THÍCH PHƯƠNG ÁN SAI, TOÁN LỚP 10
-(Claude soạn ngày 23/12/2026)
+GIAO GEMINI MỘT LẦN CHO CẢ BẢY CHƯƠNG LỚP 10
 
-VIỆC GÌ
-Viết 3 gợi ý và lời giải thích từng phương án sai cho 2.694 câu trắc nghiệm của bảy chương lớp 10 còn lại.
-Mỗi tệp trong thư mục goi là một gói tự đủ: tiêu chuẩn, kiến thức chương, bài mẫu và khoảng 20 câu hỏi.
-Đề trong gói không ghi đáp án. Đó là cố ý: Gemini phải tự giải, nhờ vậy ta kiểm lại được đáp án đang có trên web.
+VIỆC CỦA BẠN: BẤM ĐÚP TỆP BAM-VAO-DAY.bat, MỘT LẦN DUY NHẤT.
 
-    Mã    Chương                                   Gói chữ    Gói có hình       Gói câu tự sinh
-{{BANG}}
+Máy tự làm hết phần còn lại: gửi từng gói cho Gemini, chấm từng câu, nhờ sửa câu chưa đạt.
+Hết hạn mức miễn phí trong ngày thì máy tự nghỉ. Hôm sau máy tự làm tiếp, bạn không phải bấm lại.
+Làm xong hết thì lịch chạy ngầm tự gỡ.
+Đóng cửa sổ hay tắt máy giữa chừng cũng không mất bài. Máy bật lên lại là làm tiếp.
 
-Thư mục goi: 73 gói chính (1.267 câu), làm trước.
-Thư mục goi-tu-sinh: 62 gói câu cùng dạng khác số liệu (1.427 câu), chỉ nên để chương trình làm.
+Lần đầu bấm, có thể máy hỏi hai thứ:
+- Chưa có Python: trang tải sẽ tự mở. Cài xong, nhớ tích "Add python.exe to PATH", rồi bấm lại tệp .bat.
+- Chưa có khoá API Gemini: trang lấy khoá sẽ tự mở. Bấm "Create API key", chép khoá, dán vào cửa sổ đen, bấm Enter.
+  Khoá chỉ lưu trên máy này. Đừng gửi khoá cho ai, kể cả Claude.
 
+KHI XONG
+Nhắn Claude: nhận bài gợi ý
+Gửi kèm tệp GUI-CLAUDE.zip trong thư mục này. Chưa xong hết cũng gửi được, tệp này luôn là bản mới nhất.
+Xem tiến độ: mở bao-cao.txt.
 
-CÁCH 1. BẤM ĐÚP CHO MÁY TỰ LÀM (nên dùng)
-Dùng khoá API Gemini đã cài trên máy từ lần soạn câu hỏi trước. Chương trình tự gửi từng gói, tự chấm, tự nhờ Gemini sửa câu chưa đạt.
-1. Giải nén cả thư mục này ra ổ C, ví dụ C:\TaiLieuToan\_lemonmath\gemini-goi-y.
-2. Bấm đúp CAI-DAT.bat. Thấy dòng "Khoá API dùng được" là xong. Đã có khoá từ trước thì để trống, bấm Enter.
-3. Bấm đúp CHAY-THU.bat: làm gói HB-01 (20 câu). Xong thì gửi tệp GUI-CLAUDE.zip cho Claude xem chất lượng.
-4. Claude báo đạt thì bấm đúp CHAY-HET.bat. Hết hạn mức trong ngày thì chương trình tự dừng.
-   Sau 15 giờ chiều hôm sau bấm lại, chương trình làm tiếp chỗ còn dở. Đóng cửa sổ giữa chừng cũng không mất bài.
-5. Muốn gửi dần từng đợt cũng được: lúc nào cũng có sẵn GUI-CLAUDE.zip mới nhất.
-Lưu ý chi phí: khoá ở gói miễn phí thì không mất tiền. Khoá đã gắn thẻ thanh toán thì Google tính tiền theo lượng chữ, cả bộ có thể tới vài chục USD.
+CHI PHÍ
+Khoá ở gói miễn phí thì không mất tiền. Khoá đã gắn thẻ thanh toán thì Google tính tiền, cả bộ có thể tới vài chục USD.
+Muốn dừng hẳn: bấm đúp TAT-LICH.bat.
 
+NẾU BẠN DÙNG GEMINI CLI HOẶC ANTIGRAVITY
+Mở thư mục này trong chương trình đó rồi gửi đúng một câu:
+    Làm hết việc trong thư mục này theo tệp GEMINI.md
 
-CÁCH 2. DÁN TAY VÀO GEMINI (gemini.google.com)
-1. Mở cuộc trò chuyện MỚI cho mỗi gói. Chọn mô hình mạnh nhất, có chế độ suy luận.
-2. Đính kèm tệp goi\HB-01.txt. Gói có hình (tên có chữ H, ví dụ HB-H1) thì đính kèm thêm tệp .png cùng tên.
-3. Gửi đúng câu này:
-       Làm đúng theo tệp đính kèm. Trả lời bằng một khung mã duy nhất, đủ mọi câu.
-4. Gemini dừng giữa chừng thì nhắn: tiếp
-5. Bấm nút sao chép ở góc KHUNG MÃ (không bôi đen bằng chuột, vì công thức sẽ bị mất dấu).
-   Dán vào Notepad, lưu vào thư mục ket-qua với tên HB-01-ketqua.txt, chọn mã hoá UTF-8.
-6. Bấm đúp CHAM.bat. Mở bao-cao.txt để xem gói nào đạt.
-   Gói chưa đạt có tệp sua\HB-01-sua.txt: gửi tệp đó vào đúng cuộc trò chuyện cũ, lưu câu trả lời thành HB-01-ketqua-2.txt, rồi chấm lại.
-
-
-THỨ TỰ NÊN LÀM
-HB, VT, MT (kiến thức học kì 1) → DT, TK, XS, TD (học kì 2). Chương trình tự đi theo thứ tự này.
-
-
-THẾ NÀO LÀ ĐẠT
-Máy chấm từng câu, một câu chỉ đạt khi không còn lỗi nào:
-- đủ ba gợi ý và đủ lời giải thích cho ba phương án sai;
-- không gợi ý nào chứa đáp số, không lời nào nhắc chữ cái của phương án;
-- lời giải thích nói bạn nhầm ở đâu thì phép tính nhầm phải ra đúng con số của phương án đó, máy tính lại từng dòng;
-- mọi phép tính bằng số viết trong lời đều đúng;
-- mỗi câu văn tối đa 26 từ và 2 dấu phẩy, xưng "bạn", không chê;
-- phân số có tử trên mẫu dưới, công thức viết đúng.
-Câu Gemini giải khác đáp án trên web: chương trình cho giải lại một lần. Vẫn khác thì để riêng, Claude tính tay rồi mới quyết định.
-
-
-GỬI LẠI CHO CLAUDE
-Đính kèm GUI-CLAUDE.zip vào cuộc trò chuyện, nhắn: nhận bài gợi ý
-Làm theo Cách 2 thì bấm CHAM.bat trước, tệp này sẽ tự có.
-Claude sẽ chấm lại, đọc mẫu, xử lí câu khác đáp án, sửa đề có lỗi rồi đăng lên web.
-Không gửi khoá API cho ai, kể cả Claude.
-
-
-CÁC TỆP
-goi, goi-tu-sinh   gói việc                     ket-qua            bài Gemini trả về
-CAI-DAT.bat        cài thư viện, nhập khoá      sua                lời nhắn sửa cho gói chưa đạt
-CHAY-THU.bat       làm một gói                  bao-cao.txt        gói nào đạt bao nhiêu câu
-CHAY-HET.bat       làm hết                      nhat-ky.txt        nhật kí chạy
-CHAM.bat           chỉ chấm, không gọi Gemini   GUI-CLAUDE.zip     tệp gửi lại cho Claude
-TIEU-CHUAN.txt     bản tiêu chuẩn để đọc riêng  du-lieu.json       dữ liệu chấm, có đáp án, KHÔNG gửi cho Gemini
+NẾU CHỈ MUỐN DÁN TAY VÀO gemini.google.com
+Dùng thư mục dan-tay: mỗi chương một tệp, tất cả {{SO_TEP}} tệp ({{SO_CAU_TAY}} câu).
+Đính kèm một tệp, nhắn: Làm theo tệp này. Mỗi lượt Gemini làm 20 câu, bạn nhắn "tiếp" cho tới khi hết chương.
+Chép các khung mã vào một tệp .txt trong thư mục ket-qua, tên gì cũng được.
+Cách này cần khoảng {{SO_LUOT}} lượt "tiếp" cho cả bảy chương, nên chỉ dùng khi hai cách trên không chạy được.

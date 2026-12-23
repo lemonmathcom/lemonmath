@@ -1,0 +1,20 @@
+2026-12-23 [15:42:44]   Gemini báo bận (503), nghỉ 15 giây
+2026-12-23 [15:42:44]   gemini-4-hydrogen đang quá tải, dùng mô hình khác, 20 phút sau thử lại
+2026-12-23 [15:42:44]   Gemini báo bận (503), nghỉ 15 giây
+2026-12-23 [15:42:44]   gemini-4-hydrogen đang quá tải, dùng mô hình khác, 20 phút sau thử lại
+2026-12-23 [15:42:44]   Gemini báo bận (503), nghỉ 15 giây
+2026-12-23 [15:42:44]   gemini-4-hydrogen đang quá tải, dùng mô hình khác, 20 phút sau thử lại
+2026-12-23 [15:42:44]   Gemini báo bận (503), nghỉ 15 giây
+2026-12-23 [15:42:44]   gemini-3.8-flash đang quá tải, dùng mô hình khác, 20 phút sau thử lại
+2026-12-23 [15:42:44]   Gemini báo bận (503), nghỉ 15 giây
+2026-12-23 [15:42:44]   gemini-3.6-flash đang quá tải, dùng mô hình khác, 20 phút sau thử lại
+2026-12-23 [15:42:44]   Mọi mô hình đang quá tải, nghỉ 19 phút
+2026-12-23 [15:42:44]   Gemini báo bận (503), nghỉ 15 giây
+2026-12-23 [15:42:44]   gemini-4-hydrogen đang quá tải, dùng mô hình khác, 20 phút sau thử lại
+2026-12-23 [15:42:44]   Mọi mô hình đang quá tải, nghỉ 1 phút
+2026-12-23 [15:42:44]   Gemini báo bận (503), nghỉ 15 giây
+2026-12-23 [15:42:44]   gemini-3.8-flash đang quá tải, dùng mô hình khác, 20 phút sau thử lại
+2026-12-23 [15:42:44]   Mọi mô hình đang quá tải, nghỉ 1 phút
+2026-12-23 [15:42:44]   Gemini báo bận (503), nghỉ 15 giây
+2026-12-23 [15:42:44]   gemini-3.6-flash đang quá tải, dùng mô hình khác, 20 phút sau thử lại
+2026-12-23 [15:42:44]   Mọi mô hình đang quá tải, nghỉ 19 phút

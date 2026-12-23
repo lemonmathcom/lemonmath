@@ -11,9 +11,9 @@ minutes: 30
 - Make a statistical table from raw data; read and draw pictograms.
 :::
 
-The form teacher wants to organise a sports afternoon for class 6A and needs to know which sport the students like best. She could guess. But guesses are easily wrong: the students who speak loudest in class do not necessarily represent the whole class. A better way is to ask every student, write down the answers, count them, and present the results so that the whole class understands them at a glance.
+The form teacher is planning a sports afternoon for class 6A. How can she find out which sport the class likes best? The first few students to speak up may have different favourites from their classmates. She decides to ask everyone, record each answer and count the votes for each sport.
 
-Ask, record, count, present: those are the four steps of statistics. This lesson starts with those first steps.
+How would you show the results so the whole class could understand them at a glance? Asking, recording, counting and presenting results are the first steps we will practise in statistics.
 
 ## Data and collecting data
 
@@ -231,11 +231,11 @@ So we get the pictogram above, with the key ● $=5$ trees.
 - A statistical table lists the values and how many times each appears; it is made by tallying.
 - A pictogram uses symbols; each symbol stands for the amount stated in the key.
 
-The teacher of class 6A now has a clear answer: football is the favourite, with $15$ of the $40$ students. No guessing needed, just asking, recording, counting and presenting properly. In the next lesson we learn a kind of chart that is more precise than a pictogram: [bar charts and dual bar charts](lesson:g6-bar-charts).
+By asking everyone and counting the votes, the teacher of class 6A found that football was the favourite, chosen by $15$ of the $40$ students. In the next lesson, you will see how to read and compare vote counts using [bar charts and dual bar charts](lesson:g6-bar-charts).
 
 ## Practice
 
-**A question to start with.** Which entries describe a feature in words?
+**A question to start with.** Read through the list. Which entries use words to describe a feature?
 
 :::exercise
 Which of these data are numerical and which are not: students' masses; home towns; test marks; favourite fruit; midday temperature?

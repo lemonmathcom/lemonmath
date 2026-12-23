@@ -2,7 +2,7 @@
 """Chấm bài gợi ý ba nấc do Gemini viết. Chỉ dùng thư viện có sẵn của Python.
   python cham.py                chấm mọi tệp trong ket-qua/, ghi bao-cao.txt và lời nhắn sửa trong sua/
 Chương trình chạy tự động (chay_goi_y.py) và công cụ nhận bài trên web (tools/qa/nhan_goi_y.py) dùng chung các hàm ở đây."""
-import ast, io, json, math, os, re, sys
+import ast, hashlib, io, json, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FX = re.compile(r'\$[^$]*\$')
@@ -229,22 +229,33 @@ def cham_cau(q, b):
 # ---------------------------------------------------------------- chấm cả thư mục
 def doc_json(p):
     with io.open(p, encoding='utf-8') as f: return json.load(f)
-def tep_ket_qua(folder, goi):
-    """Các tệp của một gói theo thứ tự cũ → mới: HB-01-ketqua.txt, HB-01-ketqua-2.txt, …"""
+def tep_ket_qua(folder):
     if not os.path.isdir(folder): return []
-    fs = [f for f in os.listdir(folder) if re.match(re.escape(goi) + r'(?![\dA-Za-z])', f) and f.lower().endswith(('.txt', '.md'))]
-    return [os.path.join(folder, f) for f in sorted(fs, key=lambda f: (int((re.findall(r'ketqua[ _-]*\(?(\d+)', f) or ['1'])[0]), f))]
+    def cu_moi(f):                            # X.txt trước, rồi X-2.txt, X-3.txt, X (4).txt
+        m = re.match(r'(.*?)(?:[ _-]*\(?(\d+)\)?)?\.\w+$', f); return m[1], int(m[2] or 1), f
+    return [os.path.join(folder, f) for f in sorted((f for f in os.listdir(folder) if f.lower().endswith(('.txt', '.md'))), key=cu_moi)]
+_nho = {}
+def doc_het(folder):
+    """Mọi khối bài làm trong thư mục, bất kể tên tệp: [{mã câu: bài}]. Tệp đã đọc thì nhớ lại."""
+    out = []
+    for p in tep_ket_qua(folder):
+        k = (p, os.path.getmtime(p), os.path.getsize(p))
+        if k not in _nho:
+            with io.open(p, encoding='utf-8-sig', errors='replace') as f: _nho[k] = doc_bai(f.read())
+        out.append(_nho[k])
+    return out
 def cham_goi(du, goi, folder):
-    """{mã câu: (lỗi, cảnh báo, bài)} của một gói; câu làm lại đè lên câu cũ khi không tệ hơn."""
+    """{mã câu: (lỗi, cảnh báo, bài)} của một gói; câu có nhiều bản thì lấy bản sau, trừ khi bản sau nhiều lỗi hơn."""
     got = {}
-    for p in tep_ket_qua(folder, goi):
-        with io.open(p, encoding='utf-8-sig', errors='replace') as f: bai = doc_bai(f.read())
-        for ma, b in bai.items():
-            if ma not in du['goi'][goi]: continue
-            r = cham_cau(du['cau'][ma], b)
+    for bai in doc_het(folder):
+        for ma in du['goi'][goi]:
+            if ma not in bai: continue
+            r = cham_cau(du['cau'][ma], bai[ma])
             if ma not in got or len(r[0]) <= len(got[ma][0]): got[ma] = r
     return got
-def lech(du, ma, b): return b.get('DAPAN') not in (None, '?', du['cau'][ma]['da'])
+def bam(ma, L): return hashlib.sha256(f'lemonmath {ma} {L}'.encode()).hexdigest()[:10]
+def dap_an(du, ma): return next(L for L in 'ABCD' if bam(ma, L) == du['cau'][ma]['da'])
+def lech(du, ma, b): return b.get('DAPAN') not in (None, '?', dap_an(du, ma))
 
 def loi_nhan_sua(du, ds):
     """Lời nhắn gửi lại Gemini cho các câu chưa đạt. ds: [(mã, lỗi, bài cũ hoặc None)]."""

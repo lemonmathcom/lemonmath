@@ -11,9 +11,9 @@ minutes: 30
 - Dùng biểu đồ cột kép để so sánh hai bộ dữ liệu, và nhận ra biểu đồ có thể gây hiểu lầm.
 :::
 
-Ở bài trước, lớp 6A đã có biểu đồ tranh về môn thể thao yêu thích. Biểu đồ tranh rất dễ nhìn, nhưng nó có một nhược điểm: khi số liệu là $13$ hay $17$, ta phải vẽ những phần biểu tượng lắt nhắt, khó đọc chính xác. Còn khi muốn so sánh lớp 6A với lớp 6B, hai biểu đồ tranh đặt cạnh nhau cũng không dễ nhìn ra chênh lệch.
+Ở bài trước, lớp 6A đã dùng biểu đồ tranh để giới thiệu các môn thể thao yêu thích. Nếu mỗi biểu tượng ứng với một nhóm học sinh, bạn sẽ vẽ thế nào khi có $13$ hay $17$ bạn chọn một môn? Nếu muốn so sánh lớp 6A với lớp 6B, bạn còn phải nhìn qua nhìn lại giữa hai biểu đồ tranh.
 
-Biểu đồ cột giải quyết cả hai chuyện. Mỗi giá trị là một cột, cột cao hay thấp đọc được chính xác nhờ một trục chia vạch. Và khi đặt hai cột cạnh nhau cho hai lớp, ta có biểu đồ cột kép: nhìn một lần là thấy ngay lớp nào hơn ở môn nào.
+Với biểu đồ cột, bạn chỉ cần nhìn xem đỉnh mỗi cột ngang với vạch nào trên trục chia độ. Nếu đặt hai cột của hai lớp cạnh nhau theo từng môn, ta có biểu đồ cột kép. Lúc này, bạn có thể so sánh ngay số bạn chọn cùng một môn ở hai lớp.
 
 ## Biểu đồ cột
 
@@ -373,11 +373,11 @@ Vậy lớp 6A yêu thích bóng đá hơn ($37{,}5\%$ so với $30\%$).
 - Biểu đồ cột kép: mỗi đối tượng có hai cột cạnh nhau cho hai bộ dữ liệu; phải có chú giải.
 - Từ biểu đồ, ta tìm giá trị lớn nhất, nhỏ nhất, tổng, chênh lệch, tỉ số phần trăm và rút ra nhận xét.
 
-Biểu đồ cột kép ở bài này cho thấy ngay điều mà hai biểu đồ tranh khó nói rõ: lớp 6A mê bóng đá và bóng rổ hơn, lớp 6B lại chuộng cầu lông và bơi. Một biểu đồ tốt giúp dữ liệu tự lên tiếng. Bài sau, ta bước sang những trò chơi may rủi với [kết quả có thể và sự kiện](lesson:outcomes-and-events). Nếu cần ôn cách lập bảng thống kê, bạn xem bài [Dữ liệu và thu thập dữ liệu](lesson:data-collection).
+Nhìn từng cặp cột, bạn thấy lớp 6A có nhiều bạn chọn bóng đá và bóng rổ hơn, còn lớp 6B có nhiều bạn chọn cầu lông và bơi hơn. Bài sau, ta sẽ tìm hiểu [kết quả có thể và sự kiện](lesson:outcomes-and-events) qua các trò chơi may rủi. Để ôn cách lập bảng thống kê, bạn có thể xem lại bài [Dữ liệu và thu thập dữ liệu](lesson:data-collection).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi cột cho biết số học sinh của câu lạc bộ nào?
+**Gợi ý cho bài đầu.** Trước khi đọc độ cao của từng cột, bạn hãy nhìn trục ngang. Cột đó ứng với câu lạc bộ nào?
 
 :::exercise
 Theo biểu đồ "Số học sinh tham gia các câu lạc bộ của trường":

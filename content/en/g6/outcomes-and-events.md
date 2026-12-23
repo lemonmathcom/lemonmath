@@ -11,9 +11,9 @@ minutes: 30
 - Use experimental probability to compare and to predict in real situations.
 :::
 
-Before a match, the referee tosses a coin to decide which team kicks off. Nobody knows in advance whether it will land heads or tails. But everyone knows one thing for certain: it can only land on one of those two sides, and never on a "third side".
+Before kick-off, the referee tosses a coin to decide which team starts. Can you tell which side will land face up? Even before the coin lands, you can name both possibilities, heads and tails.
 
-That is what games and experiments of chance are like: we do not know the outcome of **one** go in advance, but we do know **which outcomes are possible**. And if we repeat it many times, we also find out which outcomes happen more often. This lesson is the first step in probability, the mathematics of chance.
+In a game of chance, you usually cannot predict the result of **one** turn, but you can list **which outcomes are possible**. Play many times and record the results to see which outcomes occurred more often in your games. This is a first step towards understanding probability.
 
 ## Possible outcomes
 
@@ -283,11 +283,11 @@ So the stall should prepare about $150$ cups of soya milk.
 - If an experiment is done $n$ times and event $A$ happens $k$ times, the experimental probability of $A$ is $\dfrac{k}{n}$, a number from $0$ to $1$.
 - Experimental probability helps us compare how likely events are and estimate how often they will happen in future.
 
-The referee in the opening does not know which way the coin will land, but now you do know this: toss it enough times and tails will come up about half the time. That is the beauty of probability: within the chance of each single go there is a pattern in large numbers. You can try the experiment yourself with a coin tonight. If you need to revise reading bar charts, see [Bar charts](lesson:g6-bar-charts).
+Try tossing a fair coin and recording each result. You cannot predict the next toss, but over many tosses the proportion of tails tends to be close to half. You could use a chart to compare the counts for heads and tails. For a reminder, see [Bar charts](lesson:g6-bar-charts).
 
 ## Practice
 
-**A question to start with.** What does one outcome describe in each game?
+**A question to start with.** Imagine you have just finished a turn. What would you record as the outcome of that turn?
 
 :::exercise
 List the possible outcomes in each game:
