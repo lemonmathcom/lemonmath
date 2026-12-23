@@ -11,9 +11,9 @@ minutes: 25
 - Use the prime factorisation to list the factors of a number and to solve sharing problems.
 :::
 
-You have $12$ square tiles and want to lay them as a full rectangle with none left over. You can make $1$ row of $12$, $2$ rows of $6$ or $3$ rows of $4$. But what if you had only $13$ tiles? However hard you try, there is only one way: one long row of $13$.
+Arrange $12$ square tiles into a rectangle using every tile. Try $1$ row of $12$, $2$ rows of $6$ or $3$ rows of $4$. What if you had $13$ tiles? If turning the rectangle does not count as a new arrangement, the only possibility is a single row of $13$.
 
-Why is $12$ so easy to arrange and $13$ so stubborn? The answer lies in their factors. Numbers like $13$ are called prime numbers. They are like basic building blocks: every natural number greater than $1$ can be built from them by multiplication.
+Why do $12$ tiles give several rectangles while $13$ give just one? Compare the factors of the two numbers. Numbers like $13$ are called primes. Every natural number greater than $1$ is either prime or a product of primes.
 
 ## Prime numbers and composite numbers
 
@@ -203,11 +203,11 @@ So there are $6$ ways: $2$, $3$, $6$, $7$, $14$ or $21$ cakes per box.
 - Every number greater than $1$ has a prime factorisation, and it is unique.
 - From the prime factorisation you can find every factor of a number.
 
-Back to the $13$ tiles: because $13$ is prime, there is only one way to lay them. Next time you meet a number, ask yourself: which primes is it built from?
+The $13$ tiles form only one rectangle because $13$ is prime. Its only positive factors are one and itself. Next time you meet a natural number greater than one, try finding its prime factors.
 
 ## Practice
 
-**A question to start with.** Does each number have any positive divisor besides one and itself?
+**A question to start with.** For each number greater than one, can you find a positive factor other than one and the number itself? What would that tell you?
 
 :::exercise
 Which of the numbers $2$; $15$; $23$; $27$; $31$; $49$ are prime?

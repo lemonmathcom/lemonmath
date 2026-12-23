@@ -11,9 +11,9 @@ minutes: 25
 - Rút gọn phân số về phân số tối giản và giải bài toán chia đều thành phần lớn nhất.
 :::
 
-Cô Lan có $18$ quyển vở và $24$ cây bút. Cô muốn chia đều vào các phần quà sao cho phần nào cũng có số vở và số bút như nhau, không thừa món nào. Hỏi cô có thể chia được nhiều nhất bao nhiêu phần quà?
+Cô Lan có $18$ quyển vở và $24$ cây bút để làm quà. Cô muốn mỗi phần có cùng số vở và cùng số bút, không thừa món nào. Bạn có thể giúp cô chia được nhiều nhất bao nhiêu phần quà như thế?
 
-Số phần quà phải chia hết được $18$ quyển vở, và cũng phải chia hết được $24$ cây bút. Nói cách khác, nó vừa là ước của $18$, vừa là ước của $24$. Bài này giúp bạn tìm những số "chung" như vậy, và đặc biệt là số lớn nhất trong chúng.
+Muốn chia hết số vở và số bút, cả $18$ và $24$ đều phải chia hết cho số phần quà. Vậy số phần quà vừa là ước của $18$, vừa là ước của $24$. Hãy tìm các ước chung ấy rồi chọn số lớn nhất.
 
 ## Ước chung
 
@@ -189,11 +189,11 @@ Vậy mỗi đoạn dài $42$ m và cắt được tất cả $5$ đoạn.
 - $\text{ƯCLN}(a,b)=1$ thì $a$, $b$ nguyên tố cùng nhau; phân số $\dfrac{a}{b}$ khi đó là tối giản.
 - Bài toán "chia đều thành phần lớn nhất", "cắt thành đoạn dài nhất" thường dẫn đến ƯCLN.
 
-Trở lại món quà của cô Lan: số phần quà lớn nhất chính là $\text{ƯCLN}(18,24)=6$. Mỗi khi gặp chữ "nhiều nhất" cùng với "chia đều", bạn hãy nghĩ ngay đến ƯCLN.
+Số phần quà nhiều nhất cô Lan có thể chia là $\text{ƯCLN}(18,24)=6$. Muốn kiểm tra, bạn hãy chia số vở và số bút cho số phần quà này. Cả hai phép chia có dư không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Những số nào xuất hiện trong cả hai danh sách ước?
+**Gợi ý cho bài đầu.** Đặt hai danh sách ước cạnh nhau. Bạn thấy những số nào xuất hiện ở cả hai bên?
 
 :::exercise
 Tìm $\text{ƯC}(12,18)$ bằng cách liệt kê các ước, rồi cho biết $\text{ƯCLN}(12,18)$.

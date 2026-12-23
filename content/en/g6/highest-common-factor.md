@@ -11,9 +11,9 @@ minutes: 25
 - Simplify a fraction to its simplest form and solve "largest equal share" problems.
 :::
 
-Ms Lan has $18$ notebooks and $24$ pens. She wants to share them into gift packs so that every pack has the same number of notebooks and the same number of pens, with nothing left over. What is the greatest number of gift packs she can make?
+Ms Lan has $18$ notebooks and $24$ pens to put into gift packs. Each pack must contain the same number of notebooks and the same number of pens, with nothing left over. How many identical packs can she make at most?
 
-The number of packs must divide $18$ notebooks exactly, and it must also divide $24$ pens exactly. In other words, it is a factor of $18$ and a factor of $24$ at the same time. This lesson shows you how to find such "shared" numbers, and above all the largest one.
+To use every notebook and pen, both $18$ and $24$ must be divisible by the number of packs. So the number of packs must be a factor of $18$ and a factor of $24$. Find the common factors and choose the greatest one.
 
 ## Common factors
 
@@ -189,11 +189,11 @@ So each piece is $42$ m long, and there are $5$ pieces altogether.
 - If $\text{HCF}(a,b)=1$, then $a$ and $b$ are coprime, and $\dfrac{a}{b}$ is in its simplest form.
 - Problems about "the largest equal share" or "the longest equal pieces" usually lead to the HCF.
 
-Back to Ms Lan's gifts: the greatest number of packs is $\text{HCF}(18,24)=6$. Whenever you see "as many as possible" together with "share equally", think of the HCF.
+The greatest number of gift packs Ms Lan can make is $\text{HCF}(18,24)=6$. To check, divide the number of notebooks and the number of pens by this number of packs. Does either division leave a remainder?
 
 ## Practice
 
-**A question to start with.** Which numbers appear in both lists of divisors?
+**A question to start with.** Place the two lists of factors side by side. Which numbers appear in both lists?
 
 :::exercise
 Find $\text{CF}(12,18)$ by listing factors, then give $\text{HCF}(12,18)$.

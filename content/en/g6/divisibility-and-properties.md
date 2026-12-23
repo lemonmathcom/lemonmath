@@ -12,11 +12,11 @@ numbers: loose
 - Solve problems about arranging, sharing equally and filling in digits of a given number.
 :::
 
-Suppose $48$ Grade $6$ students line up for the flag ceremony. The teacher says: "In $4$ rows there are exactly $12$ in each row, a perfect fit. But in $5$ rows there are $9$ in each row and $3$ students left over." Why does $4$ rows fit exactly while $5$ rows leaves some over, and is there a quick way to tell without doing the division?
+Picture $48$ Grade $6$ students lining up for the flag ceremony. In $4$ equal rows, there are exactly $12$ students per row. In $5$ rows, there are $9$ students per row with $3$ left over. Why do $4$ rows work out evenly while $5$ rows leave students standing outside the rows? Can you tell without doing long division?
 
 ## Divisibility and its properties
 
-**Explore.** We have $48\div4=12$ and $48=4\times12$, a division with no remainder. But $48\div5=9$ remainder $3$, that is $48=5\times9+3$, a division with a remainder. The two cases differ precisely in the remainder.
+**Explore.** Look at the remainder. We have $48\div4=12$, so $48=4\times12$ and everyone fits. In the second arrangement, $48\div5=9$ with remainder $3$, which means $48=5\times9+3$. The remainder tells us how many students are left over.
 
 ![Two arrangements of 48 dots. Four rows of 12 use all the dots. Five rows of nine leave three extra dots.](/assets/img/lesson-figures/divisibility-and-properties.svg)
 
@@ -138,13 +138,13 @@ Using the three digits $0$, $3$, $5$, each once, form the three-digit numbers th
 - $a\vdots b$ ($b\ne0$) when $a=b\times q$; then $b$ is a divisor of $a$ and $a$ is a multiple of $b$. The number $0$ is a multiple of every non-zero number; $1$ is a divisor of every number.
 - If $a\vdots m$ and $b\vdots m$ then $a+b$ and $a-b$ (when $a\ge b$) are divisible by $m$. If only one term is divisible by $m$, the sum (difference) is not divisible by $m$.
 - Divisible by $2$: last digit $0$, $2$, $4$, $6$, $8$. Divisible by $5$: last digit $0$ or $5$.
-- Divisible by $3$ (or $9$): the sum of the digits is divisible by $3$ (or $9$).
+- To test divisibility by $3$ (or $9$), add the digits and check whether the sum is divisible by $3$ (or $9$).
 
 Divisibility tests let you answer quickly without actually dividing, which really helps with large numbers. With these properties in hand, the lessons on factors and multiples ahead will feel much lighter.
 
 ## Practice
 
-**A question to start with.** Once you find a divisor, what other divisor comes with it?
+**A question to start with.** Once you find a divisor, divide the original number by it. Which partner does the quotient give you?
 
 :::exercise
 **Question 1.** Write the set $\text{D}(20)$ and the set of multiples of $5$ that are less than $30$.

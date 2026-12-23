@@ -11,9 +11,9 @@ minutes: 25
 - Dùng dạng phân tích để tìm các ước của một số và giải bài toán chia đều.
 :::
 
-Bạn có $12$ viên gạch vuông và muốn lát thành một hình chữ nhật kín không thừa viên nào. Bạn có thể xếp $1$ hàng $12$ viên, $2$ hàng $6$ viên hoặc $3$ hàng $4$ viên. Nhưng nếu chỉ có $13$ viên thì sao? Dù thử cách nào đi nữa, bạn cũng chỉ xếp được đúng một kiểu là một hàng dài $13$ viên.
+Bạn có $12$ viên gạch vuông và muốn xếp thành một hình chữ nhật, vừa khít và không thừa viên nào. Hãy thử xếp $1$ hàng $12$ viên, $2$ hàng mỗi hàng $6$ viên hoặc $3$ hàng mỗi hàng $4$ viên. Nếu có $13$ viên thì sao? Không tính việc xoay hình, bạn chỉ xếp được một hàng dài $13$ viên.
 
-Vì sao $12$ thì "dễ tính" còn $13$ lại "khó chiều" như vậy? Câu trả lời nằm ở các ước của chúng. Những số như $13$ được gọi là số nguyên tố. Chúng giống như những viên gạch gốc: mọi số tự nhiên lớn hơn $1$ đều ghép được từ chúng bằng phép nhân.
+Vì sao $12$ viên xếp được nhiều kiểu mà $13$ viên chỉ xếp được một kiểu? Hãy so sánh các ước của hai số ấy. Những số như $13$ được gọi là số nguyên tố. Mọi số tự nhiên lớn hơn $1$ đều có thể viết dưới dạng một số nguyên tố hoặc một tích các số nguyên tố.
 
 ## Số nguyên tố và hợp số
 
@@ -203,11 +203,11 @@ Vậy có $6$ cách xếp: mỗi hộp $2$, $3$, $6$, $7$, $14$ hoặc $21$ chi�
 - Mọi số lớn hơn $1$ đều phân tích được ra thừa số nguyên tố, và kết quả là duy nhất.
 - Từ dạng phân tích, ta tìm được mọi ước của một số.
 
-Quay lại câu chuyện $13$ viên gạch: vì $13$ là số nguyên tố, nó chỉ có một cách xếp. Lần sau gặp một số, bạn thử hỏi: số này "ghép" từ những số nguyên tố nào?
+Với $13$ viên gạch, chỉ có một kiểu hình chữ nhật vì $13$ là số nguyên tố, chỉ có hai ước dương là một và chính nó. Khi gặp một số tự nhiên lớn hơn một, bạn hãy thử tìm các thừa số nguyên tố của nó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Ngoài một và chính nó, mỗi số còn có ước dương nào khác không?
+**Gợi ý cho bài đầu.** Với mỗi số lớn hơn một, hãy thử tìm một ước dương khác một và chính nó. Nếu tìm được, bạn có thể kết luận gì?
 
 :::exercise
 Trong các số $2$; $15$; $23$; $27$; $31$; $49$, số nào là số nguyên tố?

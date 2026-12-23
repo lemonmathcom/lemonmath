@@ -12,11 +12,11 @@ numbers: loose
 - Giải các bài toán xếp, chia đều và điền chữ số vào số cho trước.
 :::
 
-Giả sử có $48$ học sinh khối $6$ xếp hàng chào cờ. Cô tổng phụ trách nói: "Xếp $4$ hàng thì mỗi hàng đều $12$ bạn, vừa đủ. Còn xếp $5$ hàng thì mỗi hàng $9$ bạn và dư $3$ bạn." Vì sao $4$ hàng thì vừa đủ còn $5$ hàng thì dư, và có cách nào nhận ra nhanh mà không cần đặt phép chia?
+Sáng chào cờ, $48$ học sinh khối $6$ xếp hàng trên sân. Nếu xếp thành $4$ hàng đều nhau thì mỗi hàng có $12$ bạn. Nếu xếp thành $5$ hàng, mỗi hàng có $9$ bạn và còn dư $3$ bạn. Vì sao xếp $4$ hàng thì vừa đủ, còn xếp $5$ hàng lại dư? Bạn có thể nhận ra điều đó mà không cần đặt phép chia không?
 
 ## Quan hệ chia hết và tính chất
 
-**Khám phá.** Ta có $48:4=12$ và $48=4\times12$, phép chia không dư. Còn $48:5=9$ dư $3$, tức là $48=5\times9+3$, phép chia có dư. Hai trường hợp này khác nhau chính ở số dư.
+**Khám phá.** Hãy nhìn vào số dư. Ta có $48:4=12$ nên $48=4\times12$, vừa đủ để xếp đều các hàng. Trong cách xếp thứ hai, $48:5=9$ dư $3$, tức là $48=5\times9+3$. Chính số dư cho ta biết có bạn nào còn đứng ngoài hàng hay không.
 
 ![Hai cách xếp 48 chấm. Bốn hàng 12 chấm vừa đủ. Năm hàng 9 chấm thì dư ba chấm.](/assets/img/lesson-figures/divisibility-and-properties.svg)
 
@@ -138,13 +138,13 @@ Dùng ba chữ số $0$, $3$, $5$, mỗi chữ số dùng một lần, lập cá
 - $a\vdots b$ ($b\ne0$) khi $a=b\times q$; khi đó $b$ là ước của $a$ và $a$ là bội của $b$. Số $0$ là bội của mọi số khác $0$; $1$ là ước của mọi số.
 - Nếu $a\vdots m$ và $b\vdots m$ thì $a+b$ và $a-b$ (với $a\ge b$) chia hết cho $m$. Nếu chỉ một số hạng chia hết cho $m$ thì tổng (hiệu) không chia hết cho $m$.
 - Chia hết cho $2$: tận cùng $0$, $2$, $4$, $6$, $8$. Chia hết cho $5$: tận cùng $0$ hoặc $5$.
-- Chia hết cho $3$ (hoặc $9$): tổng các chữ số chia hết cho $3$ (hoặc $9$).
+- Muốn biết một số có chia hết cho $3$ (hoặc $9$) hay không, hãy cộng các chữ số của nó rồi kiểm tra xem tổng có chia hết cho $3$ (hoặc $9$) hay không.
 
 Dấu hiệu chia hết giúp bạn trả lời nhanh mà không phải chia thật, nhất là với những số lớn. Nắm chắc các tính chất ở bài này, bạn sẽ thấy những bài về ước và bội phía sau nhẹ nhàng hơn hẳn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi tìm một ước, bạn tìm được luôn ước nào đi cùng nó?
+**Gợi ý cho bài đầu.** Khi đã tìm được một ước, bạn hãy chia số đã cho cho ước ấy. Thương vừa tìm được cho bạn biết thêm điều gì?
 
 :::exercise
 **Bài 1.** Viết tập hợp $\text{Ư}(20)$ và tập hợp các bội của $5$ nhỏ hơn $30$.
