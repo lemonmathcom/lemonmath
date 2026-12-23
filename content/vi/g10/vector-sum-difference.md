@@ -17,15 +17,15 @@ Bạn đi bộ $3$ km về phía đông rồi $4$ km về phía bắc. Lúc đó
 Là $5$ km. Bạn đã đi $7$ km, nhưng khoảng cách tới chỗ xuất phát là cạnh huyền của tam giác vuông có hai cạnh $3$ và $4$: $\sqrt{3^2+4^2}=5$. Cộng hai lần di chuyển chính là cộng hai vectơ, theo quy tắc ba điểm trong bài này.
 :::
 
-Từ nhà, bạn đi $300$ m về phía đông đến cổng trường, rồi đi tiếp $400$ m về phía bắc đến thư viện. Bạn đã đi tổng cộng $700$ m. Vậy thư viện cách nhà bạn bao xa, và theo hướng nào?
+Từ nhà, bạn đi $300$ m về phía đông đến cổng trường, rồi rẽ về phía bắc và đi thêm $400$ m đến thư viện. Bạn đã đi cả thảy $700$ m. Nếu nhìn trên bản đồ, thư viện cách nhà bạn bao xa và nằm về hướng nào?
 
-Nhiều bạn sẽ trả lời ngay "$700$ m". Nhưng nếu có một con đường chéo đi thẳng từ nhà đến thư viện, chắc chắn nó ngắn hơn. Vì hai chặng đi theo hai hướng khác nhau, ta không thể cộng độ dài một cách đơn giản. Bài này dạy cách "cộng" những đại lượng có hướng như thế, gọi là cộng vectơ.
+Nếu bạn vừa nghĩ đến $700$ m, hãy thử nối nhà và thư viện bằng một đường thẳng. Đoạn đường này ngắn hơn đường đi qua cổng trường. Vậy làm sao gộp hai chặng đi có hướng khác nhau thành một độ dời duy nhất? Đó chính là việc ta làm khi cộng vectơ.
 
 ## Cộng hai vectơ
 
 ### Quy tắc ba điểm
 
-Cách chắc chắn nhất là vẽ ra. Gọi nhà là $A$, cổng trường là $B$, thư viện là $C$. Chặng thứ nhất là vectơ $\overrightarrow{AB}$ dài $300$ m, chặng thứ hai là $\overrightarrow{BC}$ dài $400$ m, và hai chặng vuông góc với nhau. Kết quả cuối cùng của chuyến đi chỉ phụ thuộc vào điểm đầu $A$ và điểm cuối $C$:
+Bạn hãy phác đường đi, đánh dấu nhà là $A$, cổng trường là $B$ và thư viện là $C$. Chặng đầu ứng với vectơ $\overrightarrow{AB}$ dài $300$ m, chặng sau ứng với vectơ $\overrightarrow{BC}$ dài $400$ m. Hai chặng vuông góc với nhau. Bây giờ, hãy vẽ một mũi tên từ điểm đầu $A$ đến điểm cuối $C$.
 
 $$AC=\sqrt{300^2+400^2}=\sqrt{250\,000}=500\ \text{(m)}.$$
 
@@ -267,11 +267,11 @@ Ba lỗi dưới đây rất hay gặp. Chúng đều có chung một gốc: qu�
 - Trung điểm: $\overrightarrow{MA} + \overrightarrow{MB} = \vec{0}$. Trọng tâm: $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0}$.
 - Hợp lực, vận tốc thật là tổng vectơ; độ dài tính bằng Pythagore hoặc định lí côsin.
 
-Quay lại câu hỏi đầu bài: đi $700$ m nhưng thư viện chỉ cách nhà $500$ m, vì $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$. Bạn nhớ điều này nhé: cộng vectơ là gộp các chặng đi lại, và độ dài của tổng thường không bằng tổng các độ dài.
+Bạn đã đi $700$ m, nhưng theo đường thẳng, thư viện chỉ cách nhà $500$ m. Đẳng thức $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$ cho thấy ta có thể thay hai chặng đi bằng một mũi tên nối điểm đầu với điểm cuối. Độ dài của vectơ tổng thường khác tổng độ dài của hai vectơ.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Điểm cuối của vectơ nào trùng với điểm đầu của vectơ kế tiếp?
+**Gợi ý cho bài đầu.** Bạn thử lần theo các mũi tên. Vectơ nào kết thúc đúng nơi vectơ tiếp theo bắt đầu?
 
 :::exercise
 Rút gọn: (a) $\overrightarrow{MN} + \overrightarrow{NP} + \overrightarrow{PQ}$; (b) $\overrightarrow{AB} - \overrightarrow{AC}$; (c) $\overrightarrow{AB} + \overrightarrow{BC} - \overrightarrow{AD}$.

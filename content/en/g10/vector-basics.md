@@ -17,15 +17,15 @@ Two friends each run $100$ m at the same speed from the same spot. Do they end u
 Not necessarily. You also need the **direction**: running opposite ways, they end up $200$ m apart. A quantity with both a size and a direction is shown by a vector, and two vectors are equal only when they have the same length **and** the same direction.
 :::
 
-From the school gate, Lan walks $200$ m straight towards the north, while Minh walks $200$ m straight towards the east. They cover the same distance. Are they standing in the same place?
+Imagine Lan and Minh setting off from the school gate. Lan walks $200$ m due north and Minh walks $200$ m due east. They cover the same distance. Do they end up in the same place?
 
-Certainly not. They walked the same distance but in different **directions**, so they end up quite far apart. The number $200$ m tells only half the story: how far. The other half is where to. Wrap the size and the direction into one object and you have a **vector**. A push, a velocity, a displacement in real life all need both pieces of information, which is why vectors are a language that physics, navigation maps and computer graphics use every day.
+Trace their paths on a map. They walk in different **directions**, so they finish in different places. The distance of $200$ m tells us how far each person walked. To locate them from the gate, we also need to know which way they went. A **vector** represents both magnitude and direction. That makes vectors useful for describing displacement, velocity and force.
 
 ## From a segment to a vector
 
-Let us experiment on squared paper. An ant crawls in a straight line from a point $A$ to a point $B$, $4$ squares to the right and $3$ squares up. By Pythagoras' theorem, it crawls $\sqrt{4^2+3^2}=5$ squares.
+Mark a point $A$ on squared paper. To locate $B$, count $4$ squares to the right and $3$ squares up. If an ant crawls straight between the two points, the distance it covers is $\sqrt{4^2+3^2}=5$ squares by Pythagoras' theorem.
 
-Now the ant crawls back from $B$ to $A$. The distance is still $5$ squares, but the motion is different: it goes the other way. A plain segment $AB$ cannot tell these two trips apart. To describe the motion fully we must give the **start**, the **end** and the **length**. An arrow does exactly that: one look tells you where it starts, where it ends and how long it is.
+Now the ant crawls back from $B$ to $A$. It still travels $5$ squares. If you draw only the segment $AB$, how can you tell the two trips apart? Add an arrow. Its tail marks the **start**, its tip marks the **end**, and its **length** tells you how far the ant travelled.
 
 :::definition Vector
 A **vector** is a line segment with a chosen direction: one endpoint is the **initial point** (the tail) and the other is the **terminal point** (the head). The vector with initial point $A$ and terminal point $B$ is written $\overrightarrow{AB}$. A vector can also be named by one small letter with an arrow, such as $\vec{a}$, $\vec{u}$.
@@ -223,13 +223,13 @@ When you first meet vectors, it is easy to trip over the points below. Each time
 - Opposite vector $-\vec{a}$: same magnitude, opposite direction; $\overrightarrow{BA} = -\overrightarrow{AB}$.
 - $ABCD$ is a parallelogram $\iff\overrightarrow{AB} = \overrightarrow{DC}$ (watch the order of the letters).
 
-Lan and Minh each walked $200$ m and still did not meet, because their displacement vectors have the same length but different directions. That is the heart of the whole lesson: a vector is fully known only when we know both its length and its direction.
+Lan and Minh each walked $200$ m from the school gate and ended up in different places. Their displacement vectors have equal lengths but point in different directions. When comparing vectors, remember to check both length and direction.
 
 ## Practice
 
-Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; when there is a figure, draw the arrows on paper, and their directions will stop you mixing up the order of the letters. Then open the solution and compare.
+Sketch the arrows before you start each exercise. Read each arrow from tail to tip to get the letters in the right order. Then compare your work with the solution.
 
-**A question to start with.** Which quantities need both magnitude and direction?
+**A question to start with.** If you change the direction but keep the magnitude the same, which quantities change?
 
 :::exercise
 Which of these are vectors and which are only numbers (scalars)? (a) the mass of a bag of rice, $5$ kg; (b) a wind of $30$ km/h blowing from the west; (c) the temperature, $25$ °C; (d) a force of $20$ N pushing downwards; (e) a displacement of $3$ km due east.

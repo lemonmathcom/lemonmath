@@ -17,15 +17,15 @@ You walk $3$ km east and then $4$ km north. How far are you from where you start
 It is $5$ km. You walked $7$ km, but the distance back to the start is the hypotenuse of a right triangle with legs $3$ and $4$: $\sqrt{3^2+4^2}=5$. Putting two moves together is adding two vectors, with the triangle rule in this lesson.
 :::
 
-From home you walk $300$ m east to the school gate, and then $400$ m north to the library. You have walked $700$ m in total. So how far is the library from your home, and in which direction?
+You walk $300$ m east from home to the school gate, then turn north and walk another $400$ m to the library. You have covered $700$ m in all. On a map, how far is the library from home, and in which direction?
 
-Many people would answer "$700$ m" straight away. But if there were a path cutting straight across from home to the library, it would surely be shorter. Because the two legs go in different directions, we cannot simply add the lengths. This lesson shows how to "add" quantities with a direction like these; it is called adding vectors.
+If your first thought was $700$ m, draw a straight line from home to the library. It is shorter than the route via the school gate. How can we combine two journeys in different directions into a single displacement? That is what vector addition does.
 
 ## Adding vectors
 
 ### The triangle rule
 
-The surest way is to draw it. Call home $A$, the school gate $B$ and the library $C$. The first leg is the vector $\overrightarrow{AB}$ of length $300$ m, the second leg is $\overrightarrow{BC}$ of length $400$ m, and the two legs are perpendicular. The overall result of the trip depends only on the start $A$ and the end $C$:
+Sketch the route and label your home $A$, the school gate $B$ and the library $C$. The first leg is the vector $\overrightarrow{AB}$ of length $300$ m and the second is $\overrightarrow{BC}$ of length $400$ m. The two legs meet at a right angle. Now draw a single arrow from the starting point $A$ to the endpoint $C$.
 
 $$AC=\sqrt{300^2+400^2}=\sqrt{250\,000}=500\ \text{(m)}.$$
 
@@ -267,13 +267,13 @@ These three mistakes are very common. They all have the same root: forgetting th
 - Midpoint: $\overrightarrow{MA} + \overrightarrow{MB} = \vec{0}$. Centroid: $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0}$.
 - A resultant force or a true velocity is a vector sum; find its length with Pythagoras' theorem or the cosine rule.
 
-Back to the opening question: you walked $700$ m, yet the library is only $500$ m from home, because $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$. Keep this in mind: adding vectors combines the legs of a journey, and the length of a sum is usually not the sum of the lengths.
+You walked $700$ m, yet the library is only $500$ m from home in a straight line. The equation $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$ shows how one arrow from start to finish represents the combined displacement. The length of a vector sum generally differs from the sum of the lengths.
 
 ## Practice
 
-Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; before adding, check whether the vectors are head to tail or share a starting point, so that you choose the right rule. Then open the solution and compare.
+Before you add the vectors, look at the arrows. Are they arranged head to tail, or do they share a starting point? Choose a rule that fits your sketch, then compare your work with the solution.
 
-**A question to start with.** Which vector ends where the next one starts?
+**A question to start with.** Trace the arrows. Which vector ends where the next one begins?
 
 :::exercise
 Simplify: (a) $\overrightarrow{MN} + \overrightarrow{NP} + \overrightarrow{PQ}$; (b) $\overrightarrow{AB} - \overrightarrow{AC}$; (c) $\overrightarrow{AB} + \overrightarrow{BC} - \overrightarrow{AD}$.

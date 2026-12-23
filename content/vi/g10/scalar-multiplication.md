@@ -17,13 +17,13 @@ Lấy một vectơ $\vec a$ rồi nhân với $-2$. Vectơ mới dài hơn hay n
 Dài gấp đôi và **ngược hướng**. Số $2$ cho biết độ dài nhân lên bao nhiêu lần, còn dấu trừ làm đổi hướng. Nhờ phép nhân này, bài học viết được những điều như "$M$ là trung điểm" hay "ba điểm thẳng hàng" thành một đẳng thức vectơ ngắn gọn.
 :::
 
-Ba bạn cùng đạp xe từ cổng trường. Bạn thứ nhất đi $3$ km về phía đông; gọi độ dời của bạn ấy là $\vec{a}$. Bạn thứ hai đi $6$ km về phía đông, bạn thứ ba đi $3$ km về phía tây. Có cách nào viết độ dời của hai bạn sau chỉ bằng $\vec{a}$ và một con số không?
+Ba bạn cùng đạp xe từ cổng trường. Bạn thứ nhất đi $3$ km về phía đông. Ta gọi vectơ độ dời của bạn ấy là $\vec{a}$. Bạn thứ hai đi $6$ km về phía đông, còn bạn thứ ba đi $3$ km về phía tây. Với mỗi bạn sau, liệu ta có thể biểu diễn độ dời chỉ bằng $\vec{a}$ và một con số?
 
-Câu hỏi nghe đơn giản, nhưng câu trả lời mở ra một công cụ rất mạnh. Khi biết nhân vectơ với một số, bạn sẽ chứng minh được ba điểm thẳng hàng hay một hệ thức hình học chỉ bằng vài dòng tính toán, không cần vẽ thêm đường phụ nào.
+Bạn thử so sánh từng chuyến đi với chuyến đi đầu tiên. Khi nào độ dài thay đổi? Khi nào hướng thay đổi? Từ hai nhận xét ấy, ta sẽ học cách nhân vectơ với một số rồi dùng phép nhân này để chứng minh ba điểm thẳng hàng và các hệ thức hình học.
 
 ## Tích của một số với một vectơ
 
-Ta bắt đầu từ thứ đã quen: phép cộng vectơ. Bạn thứ hai đi hai lần chặng của bạn thứ nhất, nối đuôi nhau:
+Hãy bắt đầu bằng phép cộng vectơ mà bạn đã biết. Bạn có thể hình dung đường đi của bạn thứ hai gồm hai chặng nối tiếp nhau, mỗi chặng giống hệt đường đi của bạn thứ nhất.
 
 $$\vec{a}+\vec{a}:\quad\text{cùng hướng đông, dài } 3+3=6 \text{ km}.$$
 
@@ -248,11 +248,11 @@ Vectơ tính giống đại số, nhưng không giống hoàn toàn. Mấy chỗ
 - Với mọi $O$: $\overrightarrow{OA} + \overrightarrow{OB} = 2\overrightarrow{OM}$ ($M$ trung điểm $AB$); $\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} = 3\overrightarrow{OG}$ ($G$ trọng tâm).
 - $\vec{a}$, $\vec{b}$ không cùng phương: mọi $\vec{w}$ viết duy nhất được dưới dạng $x\vec{a} + y\vec{b}$.
 
-Từ câu hỏi nhỏ về ba bạn đạp xe, ta đã đi khá xa: chỉ một con số đứng trước vectơ mà kiểm tra được thẳng hàng, gộp được trung điểm, trọng tâm. Điều cần nhớ nhất là: muốn chứng minh ba điểm thẳng hàng, hãy tìm số $k$ để $\overrightarrow{AC}=k\overrightarrow{AB}$.
+Với ba bạn đạp xe, hệ số cho ta biết độ dài và hướng của vectơ thay đổi thế nào. Ta cũng dùng phép nhân này để biểu diễn trung điểm, trọng tâm và kiểm tra tính thẳng hàng. Khi cần chứng minh ba điểm thẳng hàng, bạn hãy thử tìm số $k$ sao cho $\overrightarrow{AC}=k\overrightarrow{AB}$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Dấu âm của hệ số có làm độ dài vectơ âm đi không?
+**Gợi ý cho bài đầu.** Nếu bạn quay ngược một mũi tên, độ dài của nó có đổi không? Dấu âm của hệ số cho biết điều gì?
 
 :::exercise
 Cho $|\vec{a}| = 6$. Tìm $|2\vec{a}|$, $\left|-\dfrac{1}{2}\vec{a}\right|$ và $|0\vec{a}|$. Trong hai vectơ $2\vec{a}$ và $-\dfrac{1}{2}\vec{a}$, vectơ nào cùng hướng với $\vec{a}$?

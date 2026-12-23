@@ -17,15 +17,15 @@ Hai bạn cùng chạy $100$ m với cùng tốc độ, xuất phát từ cùng 
 Chưa chắc. Cần biết thêm **hướng** chạy: chạy về hai phía ngược nhau thì cách nhau $200$ m. Một đại lượng có cả độ lớn và hướng được biểu diễn bằng một vectơ, và hai vectơ chỉ bằng nhau khi cùng độ dài **và** cùng hướng.
 :::
 
-Từ cổng trường, Lan đi thẳng $200$ m về hướng bắc, còn Minh đi thẳng $200$ m về hướng đông. Hai bạn đi quãng đường như nhau. Vậy hai bạn có đứng ở cùng một chỗ không?
+Hãy hình dung Lan và Minh cùng xuất phát từ cổng trường. Lan đi thẳng $200$ m về phía bắc, còn Minh đi thẳng $200$ m về phía đông. Hai bạn đi xa như nhau. Liệu họ có dừng ở cùng một chỗ?
 
-Chắc chắn là không. Hai bạn đi xa như nhau nhưng theo hai **hướng** khác nhau, nên đứng ở hai chỗ cách nhau khá xa. Con số $200$ m chỉ kể được một nửa câu chuyện: đi bao xa. Nửa còn lại là đi về đâu. Gói cả độ lớn lẫn hướng vào một đối tượng, ta có **vectơ**. Lực đẩy, vận tốc, độ dời ngoài đời đều cần cả hai thông tin ấy, nên vectơ là thứ ngôn ngữ mà vật lí, bản đồ dẫn đường và đồ hoạ máy tính đều dùng hằng ngày.
+Bạn thử vẽ hai đường đi trên bản đồ. Hai bạn đi theo hai **hướng** khác nhau nên điểm dừng cũng khác nhau. Con số $200$ m cho biết mỗi bạn đi bao xa. Để xác định điểm đến từ cổng trường, ta còn cần biết mỗi bạn đi về hướng nào. Một **vectơ** biểu diễn cả độ lớn lẫn hướng. Đó là lí do ta dùng vectơ để mô tả độ dời, vận tốc hay lực đẩy.
 
 ## Từ đoạn thẳng đến vectơ
 
-Ta thử một chút trên lưới ô vuông. Một con kiến bò thẳng từ điểm $A$ đến điểm $B$, lệch $4$ ô sang phải và $3$ ô lên trên. Theo định lí Pythagore, nó bò được $\sqrt{4^2+3^2}=5$ ô.
+Trên giấy kẻ ô vuông, hãy đánh dấu điểm $A$ rồi tìm điểm $B$ bằng cách đếm $4$ ô sang phải và $3$ ô lên trên. Nếu một con kiến bò thẳng giữa hai điểm ấy, theo định lí Pythagore, nó đi được $\sqrt{4^2+3^2}=5$ ô.
 
-Bây giờ con kiến bò ngược từ $B$ về $A$. Quãng đường vẫn là $5$ ô, nhưng chuyển động đã khác hẳn: nó đi theo chiều ngược lại. Nếu chỉ vẽ đoạn thẳng $AB$ thì không phân biệt được hai lần bò ấy. Muốn mô tả đủ chuyển động, ta phải nói cả **điểm xuất phát**, **điểm kết thúc** và **độ dài**. Một mũi tên làm được đúng việc đó: nhìn vào là biết đi từ đâu, đến đâu, dài bao nhiêu.
+Giờ con kiến bò ngược từ $B$ về $A$. Nó vẫn đi $5$ ô, nhưng làm sao phân biệt lượt đi và lượt về nếu trên giấy chỉ có đoạn thẳng $AB$? Bạn thử thêm một mũi tên. Đuôi mũi tên cho biết **điểm xuất phát**, đầu mũi tên chỉ **điểm kết thúc**, còn **độ dài** của mũi tên cho biết con kiến đã bò bao xa.
 
 :::definition Vectơ
 **Vectơ** là một đoạn thẳng có hướng: một đầu mút là **điểm đầu**, đầu mút kia là **điểm cuối**. Vectơ có điểm đầu $A$, điểm cuối $B$ được kí hiệu là $\overrightarrow{AB}$. Vectơ cũng có thể được gọi tên bằng một chữ cái in thường có mũi tên, chẳng hạn $\vec{a}$, $\vec{u}$.
@@ -223,11 +223,11 @@ Lúc mới làm quen với vectơ, ai cũng dễ vấp vài chỗ dưới đây.
 - Vectơ đối $-\vec{a}$: cùng độ dài, ngược hướng; $\overrightarrow{BA} = -\overrightarrow{AB}$.
 - $ABCD$ là hình bình hành $\iff\overrightarrow{AB} = \overrightarrow{DC}$ (chú ý thứ tự chữ cái).
 
-Lan và Minh đi cùng $200$ m nhưng không gặp nhau, vì hai vectơ độ dời của họ cùng độ dài mà khác hướng. Đó là điều cốt lõi của cả bài: một vectơ chỉ được biết đầy đủ khi ta biết cả độ dài lẫn hướng.
+Lan và Minh cùng đi $200$ m từ cổng trường mà lại dừng ở hai nơi khác nhau. Hai vectơ độ dời của các bạn có cùng độ dài nhưng khác hướng. Khi so sánh hai vectơ, bạn nhớ kiểm tra cả độ dài lẫn hướng nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đại lượng nào cần cả độ lớn và hướng?
+**Gợi ý cho bài đầu.** Bạn thử đổi hướng mà giữ nguyên độ lớn. Đại lượng nào sẽ thay đổi?
 
 :::exercise
 Trong các đại lượng sau, đại lượng nào là vectơ, đại lượng nào chỉ là số (vô hướng)? (a) khối lượng một túi gạo, $5$ kg; (b) gió thổi từ phía tây với tốc độ $30$ km/h; (c) nhiệt độ $25$ °C; (d) một lực $20$ N đẩy xuống phía dưới; (e) một độ dời (độ dịch chuyển) $3$ km về hướng đông.

@@ -17,13 +17,13 @@ Take a vector $\vec a$ and multiply it by $-2$. Is the new vector longer or shor
 Twice as long and pointing the **opposite** way. The $2$ tells you how many times longer, and the minus sign turns it round. This multiplication lets the lesson write facts like "$M$ is the midpoint" or "three points lie on a line" as one short vector equation.
 :::
 
-Three friends cycle away from the school gate. The first rides $3$ km east; call her displacement $\vec{a}$. The second rides $6$ km east and the third rides $3$ km west. Can we write the displacements of the other two using only $\vec{a}$ and a number?
+Three friends cycle away from the school gate. The first rides $3$ km east. Call her displacement $\vec{a}$. The second rides $6$ km east and the third rides $3$ km west. Can you express each of the other two displacements using just $\vec{a}$ and a number?
 
-The question sounds small, but the answer opens up a very useful tool. Once you can multiply a vector by a number, you can prove that three points lie on a line, or that a geometric identity holds, in a few lines of working, without drawing any extra construction lines.
+Compare each ride with the first. When does the distance change? When does the direction change? These observations will help us see how to multiply a vector by a number. We can then use this operation to prove that three points lie on a line or to establish a geometric identity.
 
 ## The product of a number and a vector
 
-We start from something familiar: adding vectors. The second friend rides the first friend's leg twice, head to tail:
+Start with the vector addition you already know. Picture the second ride as two copies of the first ride placed head to tail.
 
 $$\vec{a}+\vec{a}:\quad\text{direction east, length } 3+3=6 \text{ km}.$$
 
@@ -248,13 +248,13 @@ Vectors behave like algebra, but not in every way. These are the places where ha
 - For any $O$: $\overrightarrow{OA} + \overrightarrow{OB} = 2\overrightarrow{OM}$ ($M$ midpoint of $AB$); $\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} = 3\overrightarrow{OG}$ ($G$ centroid).
 - $\vec{a}$, $\vec{b}$ non-collinear: every $\vec{w}$ is uniquely $x\vec{a} + y\vec{b}$.
 
-From a small question about three friends on bicycles we have come a long way: a single number in front of a vector lets us test collinearity and handle midpoints and centroids. The one thing to remember: to prove three points are collinear, look for a number $k$ with $\overrightarrow{AC}=k\overrightarrow{AB}$.
+For the three cyclists, the multiplier tells us how the length and direction of a displacement change. We can also use scalar multiplication to describe midpoints and centroids and test for collinearity. To prove that three points lie on a line, try finding a number $k$ such that $\overrightarrow{AC}=k\overrightarrow{AB}$.
 
 ## Practice
 
-Each exercise reminds you what you need and gives some steps to start. Have a go yourself first; if you get stuck, choose two base vectors and write everything in terms of them, and the way forward usually appears. Then open the solution and compare.
+Try each exercise on your own. If you get stuck, choose two base vectors and express the other vectors in terms of them. Then compare your working with the solution.
 
-**A question to start with.** Can a negative multiplier make a vector’s length negative?
+**A question to start with.** Does reversing an arrow change its length? What does the minus sign in the multiplier tell you?
 
 :::exercise
 Suppose $|\vec{a}| = 6$. Find $|2\vec{a}|$, $\left|-\dfrac{1}{2}\vec{a}\right|$ and $|0\vec{a}|$. Which of the two vectors $2\vec{a}$ and $-\dfrac{1}{2}\vec{a}$ has the same direction as $\vec{a}$?
