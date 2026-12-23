@@ -13,7 +13,7 @@ minutes: 40
 
 Grade 11 geometry in space has not left the graduation exam. In Part I (multiple choice) there are usually one or two questions on perpendicularity, angles or volume. In Part II or Part III there is usually one question on a distance, a dihedral angle or a volume in a real-life setting. Altogether this topic is usually worth about $0.5$ to $1$ mark, which makes it well worth revising carefully.
 
-This revision covers four areas: perpendicularity, angles, distances and volumes. One question runs through all of them: looking at a solid, how do you find the right-angled triangle you need? Every example is written exactly like an exam question, and most of them use the same familiar figure: a pyramid with one lateral edge perpendicular to the base.
+When you look at a solid, can you spot the right-angled triangle you need? Try looking for it as you revise perpendicularity, angles, distances and volumes. The examples follow the exam format. Most use a pyramid with one lateral edge perpendicular to its base.
 
 :::diagram The pyramid $S.ABCD$ with $SA\perp(ABCD)$ and a square base with centre $O$
 alt: The pyramid S.ABCD in parallel projection, with S directly above A so that edge SA is perpendicular to the base; the hidden segments AD, AC and BD are dashed and O is the point where AC meets BD
@@ -186,9 +186,9 @@ So the volume of air in the tent is about $31.7$ m³ (write $31.7$).
 
 ## Exercises
 
-The exercises go from easy to hard, and each one states its exam format. Draw the figure before you calculate, and ask yourself where the right-angled triangle is.
+The exercises progress from easier to harder, with the exam format shown for each one. Before calculating, draw the figure and mark the right angles you are given or can prove. Then look for a triangle that contains the quantity you need.
 
-**A question to start with.** Which two base edges meet at right angles?
+**A question to start with.** Focus on the base of the solid. Which two edges meet at a right angle?
 
 :::exercise Multiple choice
 The right prism $ABC.A'B'C'$ has a base that is a right-angled triangle at $A$, with $AB=3$, $AC=4$ and $AA'=5$. The volume of the prism is

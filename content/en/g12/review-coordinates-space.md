@@ -13,7 +13,7 @@ minutes: 40
 
 Open a grade 12 maths paper and you will find coordinates in space in several places. Part I usually has two to four questions that you can read straight off an equation: a normal vector, the centre and radius of a sphere, a distance. Part II or Part III usually has one mixed question, often set in a real-life context. Altogether this topic is usually worth about $1$ to $1.5$ marks, and they are marks you can win if you know the formulas well. So what do you need to have ready to collect all of them?
 
-The answer is simple: know the formulas well, and watch every plus and minus sign. We will go through four areas in turn: vectors, planes, lines, and spheres with real-life models. Each area has the formulas to remember and one or two examples that show how they are used.
+Look at an equation and ask what information you can read directly from it. As you compare it with the formula, check each plus and minus sign. We will review vectors, planes, lines and spheres, then see how to use them in real situations. Each section pairs the formulas with worked examples.
 
 :::diagram The coordinate system $Oxyz$ and the point $M(2, 3, 2)$
 alt: Three mutually perpendicular axes Ox, Oy, Oz in parallel projection; the point M lies above the plane Oxy, and its projection M' on the plane Oxy is joined to points on the x- and y-axes by dashed lines
@@ -190,9 +190,9 @@ $$\sqrt5\cdot\frac{8}{\sqrt5}=8\ \text{(km)}.$$
 
 ## Exercises
 
-The exercises go from easy to hard, and each one says which exam format it follows. Work through them in order, and if one type gives you trouble, go back to the matching section above and try again.
+Work through the exercises from easier to harder. Each one identifies the exam format. If you get stuck at a particular step, revisit a similar example above, cover the solution and try that step again.
 
-**A question to start with.** Which options can you eliminate by substituting the given point?
+**A question to start with.** Substitute the coordinates of the given point into each equation. Which options can you rule out because the plane misses the point?
 
 :::exercise Multiple choice
 The plane through $M(1, -2, 3)$ with normal vector $\vec n=(2, -1, 1)$ has equation

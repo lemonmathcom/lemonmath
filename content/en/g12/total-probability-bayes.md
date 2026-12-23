@@ -13,13 +13,13 @@ minutes: 20
 
 There is a rare disease that affects $1\%$ of the population. A test gives a positive result for $95\%$ of people who have the disease, but it also gives a false positive for $5\%$ of people who do not. Lan takes the test and gets a positive result. Is the chance that Lan has the disease $95\%$?
 
-Many people, adults included, answer "yes" straight away. But the right answer is much lower. It is an easy trap, because the figure for the test sounds so convincing. We will work it out in a way that feels natural: by counting people.
+Which group are we counting in? The question gives the proportion of people with the disease who test positive. Lan wants to know the proportion of people with a positive result who have the disease. Let’s count people to see why these proportions differ.
 
 ## The law of total probability
 
 ### Explore: picture $10\,000$ people
 
-Probabilities can feel abstract, so let us count people instead. Imagine $10\,000$ people taking the test.
+Imagine a group of $10\,000$ people with the same proportion of cases as in the problem. Count the positive results separately among those with the disease and those without it.
 - $1\%$ of them, that is $100$ people, have the disease. Of these, $95\%$, that is $95$ people, test positive.
 - $9\,900$ people do not have the disease. Of these, $5\%$, that is $495$ people, test positive by mistake.
 
@@ -190,11 +190,11 @@ After two positive tests, the probability of the disease rises from about $16\%$
 - For a rare disease, the false positives from the huge healthy group can dominate, so $P(\text{disease}\mid\text{positive})$ can be small.
 - $P(A\mid\overline B)$ is not $1-P(A\mid B)$.
 
-Back to Lan: the test is right for most people who have the disease, but a positive result alone is still not enough to say that Lan has it, because the healthy group is so large. The thing to remember: to find the chance of the disease given a positive test, work out each path, then divide one path by the sum of all of them.
+In Lan’s example, positive results come from two groups, people with the disease and people without it. To find the probability that Lan has the disease given a positive result, divide the number who have the disease and test positive by the total number who test positive in the model.
 
 ## Practice
 
-**A question to start with.** What probability belongs to the complementary case?
+**A question to start with.** If you know the probability of an event, how can you find the probability of its complement?
 
 :::exercise
 Given $P(B)=0.3$, $P(A\mid B)=0.6$ and $P(A\mid\overline B)=0.2$, find $P(A)$ and $P(B\mid A)$.

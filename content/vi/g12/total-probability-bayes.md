@@ -13,13 +13,13 @@ minutes: 20
 
 Có một căn bệnh hiếm, chỉ gặp ở $1\%$ dân số. Một xét nghiệm cho kết quả dương tính với $95\%$ người mắc bệnh, nhưng cũng dương tính nhầm với $5\%$ người không mắc bệnh. Bạn Lan đi xét nghiệm và nhận kết quả dương tính. Vậy khả năng Lan mắc bệnh có phải là $95\%$ không?
 
-Nhiều người, kể cả người lớn, trả lời "có" ngay. Nhưng câu trả lời đúng thấp hơn nhiều. Chỗ này nhiều bạn hay nhầm, vì con số của xét nghiệm nghe rất thuyết phục. Ta sẽ tính nó ra bằng một cách nghĩ khá gần gũi: đếm người.
+Hãy để ý xem ta đang đếm trong nhóm nào. Đề bài cho biết tỉ lệ dương tính trong nhóm người mắc bệnh. Câu hỏi của Lan lại là trong số những người có kết quả dương tính, bao nhiêu người thực sự mắc bệnh? Ta thử đếm để thấy vì sao hai tỉ lệ này khác nhau.
 
 ## Công thức xác suất toàn phần
 
 ### Khám phá: hình dung $10\,000$ người
 
-Xác suất nghe hơi trừu tượng, nên ta đếm người cho dễ. Hãy tưởng tượng có $10\,000$ người đi xét nghiệm.
+Để dễ hình dung, bạn hãy xét một nhóm $10\,000$ người có tỉ lệ mắc bệnh như đề bài. Ta sẽ đếm riêng số người có kết quả dương tính trong từng nhóm.
 - Có $1\%$, tức $100$ người, mắc bệnh. Trong đó $95\%$, tức $95$ người, dương tính.
 - Có $9\,900$ người không mắc bệnh. Trong đó $5\%$, tức $495$ người, dương tính nhầm.
 
@@ -190,11 +190,11 @@ Sau hai lần dương tính, xác suất mắc bệnh tăng từ khoảng $16\%$
 - Với bệnh hiếm, dương tính giả của nhóm người khoẻ rất đông có thể áp đảo, nên $P(\text{bệnh}\mid\text{dương})$ có thể nhỏ.
 - $P(A\mid\overline B)$ không phải $1-P(A\mid B)$.
 
-Quay lại bạn Lan: xét nghiệm đúng với đa số người bệnh, nhưng một kết quả dương tính vẫn chưa đủ để kết luận Lan mắc bệnh, vì nhóm người khoẻ quá đông. Điều cần nhớ: muốn biết khả năng mắc bệnh khi đã dương tính, ta tính từng đường đi, rồi lấy một đường chia cho tổng.
+Trong ví dụ của Lan, người có kết quả dương tính có thể thuộc một trong hai nhóm. Có người mắc bệnh và có người không mắc bệnh. Để tìm xác suất Lan mắc bệnh khi biết kết quả dương tính, ta lấy số người vừa mắc bệnh vừa có kết quả dương tính chia cho tổng số người có kết quả dương tính trong mô hình.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu biến cố đã cho không xảy ra thì xác suất của trường hợp ấy là bao nhiêu?
+**Gợi ý cho bài đầu.** Khi biết xác suất của một biến cố, bạn tính xác suất của biến cố đối bằng cách nào?
 
 :::exercise
 Cho $P(B)=0{,}3$, $P(A\mid B)=0{,}6$ và $P(A\mid\overline B)=0{,}2$. Tính $P(A)$ và $P(B\mid A)$.

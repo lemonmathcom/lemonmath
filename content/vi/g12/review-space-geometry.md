@@ -13,7 +13,7 @@ minutes: 40
 
 Hình học không gian của lớp 11 vẫn chưa rời khỏi đề thi tốt nghiệp. Ở Phần I (trắc nghiệm nhiều lựa chọn), thường có một đến hai câu về quan hệ vuông góc, góc hoặc thể tích. Ở Phần II hoặc Phần III, đề thường có một câu về khoảng cách, góc nhị diện hoặc thể tích trong một tình huống thực tế. Cộng lại, chủ đề này thường đáng khoảng $0{,}5$ đến $1$ điểm, một phần điểm đáng để ôn cho kĩ.
 
-Bài ôn đi qua bốn mảng: quan hệ vuông góc, góc, khoảng cách và thể tích. Cả bốn mảng cùng trả lời một câu hỏi: nhìn một hình trong không gian, làm sao tìm ra tam giác vuông cần dùng? Mọi ví dụ được viết đúng như một câu trong đề thi, và hầu hết dùng chung một hình quen thuộc: hình chóp có cạnh bên vuông góc với đáy.
+Khi nhìn vào một hình không gian, bạn có nhận ra tam giác vuông cần dùng không? Hãy thử tìm nó trong từng dạng bài về quan hệ vuông góc, góc, khoảng cách và thể tích. Các ví dụ được trình bày theo dạng câu hỏi trong đề thi. Hầu hết đều dùng hình chóp có một cạnh bên vuông góc với đáy.
 
 :::diagram Hình chóp $S.ABCD$ có $SA\perp(ABCD)$, đáy là hình vuông tâm $O$
 alt: Hình chóp S.ABCD vẽ theo phép chiếu song song, S ở ngay trên A, cạnh SA vuông góc với đáy; các đoạn khuất AD, AC, BD vẽ nét đứt, O là giao điểm của AC và BD
@@ -186,9 +186,9 @@ Vậy thể tích không khí trong lều khoảng $31{,}7$ m³ (ghi $31{,}7$).
 
 ## Bài tập
 
-Các bài xếp từ dễ đến khó, mỗi bài ghi rõ dạng câu hỏi trong đề thi. Bạn cứ vẽ hình trước rồi mới tính. Làm xong, thử hỏi: tam giác vuông cần dùng nằm ở đâu?
+Các bài được xếp từ dễ đến khó và đều ghi rõ dạng câu hỏi trong đề thi. Trước khi tính, hãy vẽ hình, đánh dấu những góc vuông mà đề bài cho hoặc bạn đã chứng minh được, rồi chọn tam giác chứa đại lượng cần tìm.
 
-**Gợi ý cho bài đầu.** Hai cạnh nào của đáy vuông góc với nhau?
+**Gợi ý cho bài đầu.** Bạn thử nhìn riêng vào mặt đáy. Hai cạnh nào gặp nhau tại một góc vuông?
 
 :::exercise Trắc nghiệm
 Khối lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác vuông tại $A$, $AB=3$, $AC=4$ và $AA'=5$. Thể tích của khối lăng trụ là

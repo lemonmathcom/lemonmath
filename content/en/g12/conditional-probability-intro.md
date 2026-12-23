@@ -11,7 +11,7 @@ minutes: 18
 - Recognise independent events through the equation $P(A\mid B)=P(A)$.
 :::
 
-A school surveys $200$ grade-12 students about joining a sports club:
+A school surveys $200$ students in grade 12 about membership of a sports club. Look at the table and see how many students in each group have joined.
 
 | | Joined | Not joined | Total |
 |---|---|---|---|
@@ -19,13 +19,13 @@ A school surveys $200$ grade-12 students about joining a sports club:
 | Girls | $30$ | $70$ | $100$ |
 | Total | $90$ | $110$ | $200$ |
 
-One student is chosen at random. The probability that the student has joined the club is $\dfrac{90}{200}=0.45$. But if we **also know** that the student chosen is a girl, what is the probability that she has joined the club? Think about it: does the new information change the number?
+If we pick a student at random from everyone surveyed, the probability that the student has joined the club is $\dfrac{90}{200}=0.45$. Now we **also know** that the student is a girl. Which row of the table would you use to work out the probability of club membership now?
 
 ## Conditional probability
 
 ### Explore: shrinking the sample space
 
-Once we know that the student is a girl, we only look at the $100$ girls in the second row. Of these, $30$ have joined, so the probability we want is
+Once we know the student is a girl, we need only the $100$ girls in the second row. Of these, $30$ have joined the club. The probability we want is therefore
 
 $$\frac{30}{100}=0.3.$$
 
@@ -192,11 +192,11 @@ The first slip is not only made by students; adults make it too. Each time you r
 - Multiplication rule: $P(A\cap B)=P(B)\cdot P(A\mid B)$; on a tree diagram, multiply along a path.
 - $A$, $B$ independent $\iff P(A\mid B)=P(A)\iff P(A\cap B)=P(A)P(B)$.
 
-Back to the survey: once we know the student is a girl, we count only among the girls, and the probability changes. If you remember one thing, remember this: a conditional probability is a probability in a sample space that has been narrowed down.
+In the survey, knowing that the student was a girl meant we calculated the proportion of club members among the girls. When you work out a conditional probability, start by asking which outcomes are still possible given the information you have.
 
 ## Practice
 
-**A question to start with.** Which faces can you rule out once you know the score is odd?
+**A question to start with.** You know the die shows an odd number. Which faces can you cross out straight away?
 
 :::exercise
 A fair die is rolled. Given that the result is odd, find the probability that it is at most $3$.
