@@ -1301,20 +1301,36 @@ function teacherBankItems(bank, fixed) {
   return { byLesson, skipped };
 }
 
+/* An answer typed as TeX without its $ signs ("\dfrac{3}{x+3}", "x \le 4", "68^\circ") showed the commands themselves: the piece around them
+   becomes a formula. A piece is numbers, signs, brackets, single letters and TeX commands; words, ";" and "1)" end it. */
+const TEX_PIECE = /(?:\\{1,2}[a-zA-Z]+(?:\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\})*|&(?:lt|gt);|\d+(?:[.,]\d+)*|(?<![\p{L}\\])\p{L}(?!\p{L})|\^\{[^{}]*\}|[-+=<>^_()[\]|'′−·:]|[ \t](?=\S))+/gu;
+function bareTex(html, make, eachWords) {
+  if (!/\\[a-zA-Z]/.test(html)) return html;
+  return eachWords(html, (s) => s.replace(/\\n(?=\p{Lu}|[a-m]\)|- )/gu, '<br>').replace(TEX_PIECE, (piece) => {      // a line break typed as \n
+    if (!/\\[a-zA-Z]/.test(piece)) return piece;
+    const head = /^\s*(?:(?:\d|[a-h])\)\s*)?/.exec(piece)[0], tail = /[\s:]*$/.exec(piece)[0];
+    const tex = piece.slice(head.length, piece.length - tail.length).replace(/\\\\(?=[a-zA-Z])/g, '\\').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/(\d),(?=\d)/g, '$1{,}');
+    try { require('katex').renderToString(tex, { throwOnError: true, strict: 'ignore' }); } catch { return piece; }
+    return head + make(tex) + tail;
+  }), true);
+}
+
 /* Fractions typed in the words of a question, an option, an answer or a solution (1/2, (x − 1)/(x + 2)) become formulas with the
    numerator above the denominator (tools/plain-fractions.js, 23/12/2026). It runs on the finished bank, after the English version is made:
    the English texts are looked up by the Vietnamese wording as it was typed. `answers` keeps the typed text, answerHtml is what is shown. */
 function stackBank(bank) {
-  const { stackHtml } = require('./plain-fractions.js');
+  const { stackHtml, eachWords } = require('./plain-fractions.js');
   const { teacherKey } = require('./question-bank-english');
-  const stack = (html) => typeof html === 'string' ? stackHtml(html, (t) => '<span class="tex">' + esc(t) + '</span>') : html;
+  const formula = (t) => '<span class="tex">' + esc(t) + '</span>';
+  const stack = (html) => typeof html === 'string' ? stackHtml(bareTex(html, formula, eachWords), formula) : html;
   return { ...bank, questions: bank.questions.map((q) => {
     let { answerHtml } = q;
-    if (!answerHtml && q.type !== 'mc' && q.answers.some((a) => /[/^]|sqrt\(/.test(a))) {
+    if (!answerHtml && q.type !== 'mc' && q.answers.some((a) => /[/^\\]|sqrt\(/.test(a))) {
       const shown = q.answers.map((a) => stack(esc(a)));
       if (shown.some((a, i) => a !== esc(q.answers[i]))) answerHtml = shown.length > 1 ? '<ul>' + shown.map((a) => '<li>' + a + '</li>').join('') + '</ul>' : shown[0];
     }
     const next = { ...q, prompt: stack(q.prompt), options: q.options.map(stack), explanation: stack(q.explanation), answerHtml: stack(answerHtml) };
+    if (q.tags.some((t) => /\^[23]/.test(t.skill || ''))) next.tags = q.tags.map((t) => ({ ...t, skill: t.skill && t.skill.replace(/\^2(?!\d)/g, '²').replace(/\^3(?!\d)/g, '³') }));
     if (next.prompt !== q.prompt || next.options.some((o, i) => o !== q.options[i])) next.teacherKey = q.teacherKey || teacherKey(q);
     return next;
   }) };

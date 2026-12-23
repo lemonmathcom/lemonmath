@@ -304,12 +304,13 @@ const PROTECT = /<\/?[a-z!][^>]*>|\]\([^)\s]*(?:\s+"[^"]*")?\)|https?:\/\/[^\s)<
 const SINGLE = { '½': [1, 2], '¼': [1, 4], '¾': [3, 4], '⅓': [1, 3], '⅔': [2, 3], '⅕': [1, 5], '⅖': [2, 5], '⅗': [3, 5], '⅘': [4, 5], '⅙': [1, 6], '⅚': [5, 6], '⅛': [1, 8], '⅜': [3, 8], '⅝': [5, 8], '⅞': [7, 8] };      // one character, drawn slanted by most fonts
 const SINGLES = new RegExp('[' + Object.keys(SINGLE).join('') + ']', 'g');
 const NOTHING = (s) => s.indexOf('/') < 0 && s.search(SINGLES) < 0;
+const IDLE = (s) => NOTHING(s) && !/sqrt\(|\^/.test(s);         // nor a typed root or power
 const singles = (s, make) => s.replace(SINGLES, (c) => { const [n, d] = SINGLE[c].map(String); return make('\\dfrac{' + n + '}{' + d + '}', c, n, d); });
 
 function stackFractions(text, make, raw, lead) {
   const read = raw ? (t) => t : typed;                    // raw: only slashes, the powers stay as typed
   text = String(text);
-  if (NOTHING(text) && !/sqrt\(|\^/.test(text)) return text;
+  if (IDLE(text)) return text;
   let out = '', pos = 0, m;
   PROTECT.lastIndex = 0;
   while ((m = PROTECT.exec(text))) {
@@ -343,12 +344,12 @@ function closing(html, name, from) {
   return html.length;
 }
 /* lead: what stands just before in the same paragraph ("ngày <b>22/12</b>" is a date) */
-function eachWords(html, change) {
+function eachWords(html, change, all) {                     // all: every piece of words, not only those with a slash, a root or a power
   html = String(html);
-  if (NOTHING(html)) return html;
+  if (!all && IDLE(html)) return html;
   const tag = /<!--[\s\S]*?-->|<(\/?)([a-z][a-z0-9-]*)((?:"[^"]*"|'[^']*'|[^>"'])*)>/gi;
   let out = '', pos = 0, lead = '', m;
-  const words = (s) => { const r = NOTHING(s) ? s : change(s, lead); if (s.trim()) lead = (lead + s).slice(-60); return r; };
+  const words = (s) => { const r = !all && IDLE(s) ? s : change(s, lead); if (s.trim()) lead = (lead + s).slice(-60); return r; };
   while ((m = tag.exec(html))) {
     if (m.index > pos) out += words(html.slice(pos, m.index));
     let end = tag.lastIndex;
@@ -359,8 +360,10 @@ function eachWords(html, change) {
   }
   return out + (pos < html.length ? words(html.slice(pos)) : '');
 }
+/* a power that has no single raised character: 100 × 2^t, (x + 1)^(n + 1) → <sup> */
+const raised = (s) => s.includes('^') ? s.replace(/(?<=[\p{L}\d)\]⁆])\^(?:\{([-+−]?[\p{L}\d]+(?:\s?[-+−]\s?[\p{L}\d]+)?)\}|\(([-+−]?[\p{L}\d]+(?:\s?[-+−]\s?[\p{L}\d]+)?)\)|([-−]?\d+|[a-z])(?![\p{L}\d]))/gu, (_, a, b, c) => '<sup>' + (a || b || c) + '</sup>') : s;
 /* the fractions become formulas: make(tex) returns their HTML */
-const stackHtml = (html, make) => eachWords(html, (s, lead) => stackFractions(s, make, false, lead));
+const stackHtml = (html, make) => eachWords(eachWords(html, (s, lead) => stackFractions(s, make, false, lead)), raised);
 
 /*
  * The same fractions drawn with a little HTML instead of a formula, so a page without KaTeX, a data file or a script that reads
@@ -374,8 +377,8 @@ function wordFractions(text, lead) {
     found.push('<lm-fr><lm-n>' + wordFractions(n) + '</lm-n><lm-s>/</lm-s><lm-d>' + wordFractions(d) + '</lm-d></lm-fr>');
     return '\u0002' + (found.length - 1) + '\u0003';
   }, true, lead);
-  if (!found.length) return text;
-  return s.replace(/\^\((\u0002\d+\u0003)\)/g, '<sup>$1</sup>').replace(/\((\u0002\d+\u0003)\)/g, '<lm-fb>(</lm-fb>$1<lm-fb>)</lm-fb>').replace(/\u0002(\d+)\u0003/g, (_, i) => found[+i]);
+  if (!found.length) return raised(typed(text));
+  return raised(typed(s.replace(/\^\((\u0002\d+\u0003)\)/g, '<sup>$1</sup>').replace(/\((\u0002\d+\u0003)\)\^(\d+|[a-z])(?![\p{L}\d])/gu, '($1)<sup>$2</sup>'))).replace(/\((\u0002\d+\u0003)\)/g, '<lm-fb>(</lm-fb>$1<lm-fb>)</lm-fb>').replace(/\u0002(\d+)\u0003/g, (_, i) => found[+i]);
 }
 const stackWords = (html) => eachWords(html, wordFractions);
 
@@ -392,4 +395,4 @@ function fractionPieces(text) {
 /* the lm-fr rules of assets/style.css, for a file that does not load it */
 const fractionCss = () => fs.readFileSync(path.join(__dirname, '../assets/style.css'), 'utf8').match(/^lm-[^\n]+/gm).join('');
 
-module.exports = { fractionCss, stackFractions, stackHtml, wordFractions, stackWords, fractionPieces };
+module.exports = { eachWords, fractionCss, stackFractions, stackHtml, wordFractions, stackWords, fractionPieces };

@@ -476,7 +476,7 @@
   function reviewHtml(res) {
     return '<details class="ar-rev"><summary>' + T.review + '</summary><ol>' + res.qs.map(function (q, i) {
       var a = res.ans[i] || { k: -1 }, ok = a.k === q.k, opt = function (k) { return k < 0 ? '<i>' + (k === -1 ? T.notSure.replace('❓ ', '') : k === -2 ? T.timeUp : T.noAns) + '</i>' : '<b>' + 'ABCD'[k] + '.</b> ' + (q.h != null ? q.o[k] : tex(q.o[k])); };
-      return '<li class="' + (ok ? 'ok' : 'no') + '"><div class="ar-rq">' + (q.h != null ? q.h : esc(q.p) + ' ' + tex(q.x)) + '</div><p class="ar-ra">' + (ok ? '✅ ' : '❌ ') + T.yours + ': ' + opt(a.k) + (ok ? '' : ' · ' + T.key + ': ' + opt(q.k)) + (a.pts && res.o.mode === 'speed' ? ' <span class="ar-pt ' + (a.pts > 0 ? 'up' : 'down') + '">' + (a.pts > 0 ? '+' : '−') + Math.abs(a.pts) + ' ' + T.score + '</span>' : '') + '</p>' + (q.e && !ok ? '<div class="ar-re">💡 ' + (q.h != null ? q.e : esc(q.e)) + '</div>' : '') + '</li>';
+      return '<li class="' + (ok ? 'ok' : 'no') + '"><div class="ar-rq">' + (q.h != null ? q.h : esc(q.p) + ' ' + tex(q.x)) + '</div><p class="ar-ra">' + (ok ? '✅ ' : '❌ ') + T.yours + ': ' + opt(a.k) + (ok ? '' : ' · ' + T.key + ': ' + opt(q.k)) + (a.pts && res.o.mode === 'speed' ? ' <span class="ar-pt ' + (a.pts > 0 ? 'up' : 'down') + '">' + (a.pts > 0 ? '+' : '−') + Math.abs(a.pts) + ' ' + T.score + '</span>' : '') + '</p>' + (q.e && !ok ? '<div class="ar-re">💡 ' + (q.h != null ? q.e : esc(q.e).replace(/\^(?:\(([−-]?\d+)\)|(\d+))/g, function (_, a, b) { return '<sup>' + (a || b) + '</sup>'; })) + '</div>' : '') + '</li>';
     }).join('') + '</ol></details>';
   }
   function notesHtml(res) {

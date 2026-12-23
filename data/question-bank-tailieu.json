@@ -68223,7 +68223,7 @@
    "prompt": "Khai triển hằng đẳng thức sau: a) $(x+2)^2$ b) $(x-y)^3$",
    "options": [],
    "answer": "a) x^2+4x+4; b) x^3-3x^2y+3xy^2-y^3",
-   "solution": "a) $(x+2)^2 = x^2 + 2 \\cdot x \\cdot 2 + 2^2 = x^2 + 4x + 4. b) $(x-y)^3 = x^3 - 3x^2y + 3xy^2 - y^3.",
+   "solution": "a) $(x+2)^2 = x^2 + 2 \\cdot x \\cdot 2 + 2^2 = x^2 + 4x + 4$. b) $(x-y)^3 = x^3 - 3x^2y + 3xy^2 - y^3$.",
    "variant": false
   },
   {
@@ -72283,7 +72283,7 @@
    "prompt": "Vẽ parabol $y=x^2$ và tìm điểm trên parabol có hoành độ $4$.",
    "options": [],
    "answer": "1. Vẽ đúng; 2. M(4; 16)",
-   "solution": "1. Bảng giá trị:\n| x | -2 | -1 | 0 | 1 | 2 |\n|---|---|---|---|---|---|\n| y | 4 | 1 | 0 | 1 | 4 |\nĐồ thị là đường cong parabol đỉnh O đi qua các điểm (-2; 4), (-1; 1), (0; 0), (1; 1), (2; 4).\n2. Gọi M là điểm thuộc (P) có hoành độ bằng 4. Thay $x = 4$ vào hàm số $y = x^2$, ta được $y = 4^2 = 16$. Vậy M(4; 16).",
+   "solution": "1. Bảng giá trị:\n| x | -2 | -1 | 0 | 1 | 2 |\n|---|---|---|---|---|---|\n| y | 4 | 1 | 0 | 1 | 4 |\n\nĐồ thị là đường cong parabol đỉnh O đi qua các điểm (-2; 4), (-1; 1), (0; 0), (1; 1), (2; 4).\n\n2. Gọi M là điểm thuộc (P) có hoành độ bằng 4. Thay $x = 4$ vào hàm số $y = x^2$, ta được $y = 4^2 = 16$. Vậy M(4; 16).",
    "variant": false
   },
   {

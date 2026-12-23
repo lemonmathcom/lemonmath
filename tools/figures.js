@@ -52,7 +52,7 @@ function label(text, x, y, cls, anchor, pos) {
     if (BOXES) BOXES.push(d.box);
     return d.svg;
   }
-  text = String(text).replace(/\\\//g, '/');
+  text = String(text).replace(/\\\//g, '/').replace(/\^([n\d])(?!\w)/g, (q, c) => 'ⁿ⁰¹²³⁴⁵⁶⁷⁸⁹'['n0123456789'.indexOf(c)]);
   if (BOXES) {
     const k = cls || 'fl', plain = String(text).replace(/_/g, '');
     const w = plain.length * (CHAR_W[k] || 8.6), fp = FONT_PX[k] || 15;
@@ -60,12 +60,13 @@ function label(text, x, y, cls, anchor, pos) {
     const left = al === 'start' ? x : al === 'end' ? x - w : x - w / 2;
     BOXES.push([left, y - fp * 0.8, left + w, y + fp * 0.3]);
   }
-  // "A_1" -> subscript, plain text otherwise
+  // "A_1" -> subscript, "2^x", "2^√2" -> superscript, plain text otherwise
+  const raise = (s) => esc(s).replace(/\^(√?\w+)/g, '<tspan dy="-6" font-size="72%">$1</tspan><tspan dy="6">\u200b</tspan>');
   const parts = String(text).split(/_(\w+)/);
   let inner = '';
   parts.forEach((p, k) => {
     if (!p) return;
-    inner += k % 2 ? '<tspan class="sub" dy="4" font-size="70%">' + esc(p) + '</tspan><tspan dy="-4"> </tspan>' : esc(p);
+    inner += k % 2 ? '<tspan class="sub" dy="4" font-size="70%">' + esc(p) + '</tspan><tspan dy="-4"> </tspan>' : raise(p);
   });
   return '<text class="' + (cls || 'fl') + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || 'middle') + '">' + inner + '</text>';
 }

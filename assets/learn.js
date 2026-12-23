@@ -221,6 +221,19 @@
     $$('button, details, .qz-expl, .ex-sol, .ex-hint, .lm-hide, .lm-try-note, .qz-boxes, .box-kind, script, figure.objects', c).forEach(function (x) { x.remove(); });
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
+  /* a heading copied into a list: its formulas and powers stay drawn (textContent gave "ax=ba^x=bax=b") */
+  function headInto(hh, a) {
+    var c = hh.cloneNode(true);
+    $$('button, script, .box-kind', c).forEach(function (x) { x.remove(); });
+    $$('a', c).forEach(function (x) { while (x.firstChild) x.parentNode.insertBefore(x.firstChild, x); x.remove(); });
+    $$('[id]', c).forEach(function (x) { x.removeAttribute('id'); });
+    if (w.katex) $$('.lm-m', c).forEach(function (m) {
+      try { m.outerHTML = w.katex.renderToString(m.textContent, { throwOnError: false, strict: 'ignore', trust: false, output: 'htmlAndMathml' }); } catch (e) { /* stays as typed */ }
+    });
+    a.textContent = '';
+    while (c.firstChild) a.appendChild(c.firstChild);
+  }
+  function headText(hh) { return hh.querySelector('.katex, .lm-m') ? sayText(hh) : hh.textContent.trim(); }
   function stopTalk() { if (synth) synth.cancel(); if (speaking) { speaking.classList.remove('on'); speaking.textContent = speaking.getAttribute('data-l'); } speaking = null; }
   function talk(btn, text) {
     var again = speaking === btn;
@@ -295,8 +308,8 @@
     screens.forEach(function (s, i) {
       var hh = $('h2', s), li = el('li'), b = el('button', null, String(i + 1));
       b.type = 'button';
-      b.title = hh ? hh.textContent.trim() : T.screen(i + 1, n);
-      b.setAttribute('aria-label', T.screen(i + 1, n) + (hh ? ': ' + hh.textContent.trim() : ''));
+      b.title = hh ? headText(hh) : T.screen(i + 1, n);
+      b.setAttribute('aria-label', T.screen(i + 1, n) + (hh ? ': ' + headText(hh) : ''));
       b.addEventListener('click', function () { show(i, true); });
       li.appendChild(b); dots.appendChild(li);
     });
@@ -368,9 +381,10 @@
         return li;
       });
       var toc = el('details', 'lp-toc'), sum = el('summary', null, T.toc), ol = el('ol');
-      heads.forEach(function (hh) { var li = el('li'), a = el('a', null, hh.textContent.trim()); a.href = '#' + hh.id; li.appendChild(a); ol.appendChild(li); });
+      var links = heads.map(function (hh) { var li = el('li'), a = el('a'); headInto(hh, a); a.href = '#' + hh.id; li.appendChild(a); ol.appendChild(li); return a; });
+      toc.addEventListener('toggle', function () { if (toc.open) heads.forEach(function (hh, i) { if ($('.lm-m', links[i])) headInto(hh, links[i]); }); });      // KaTeX came later than this list
       toc.appendChild(sum); toc.appendChild(ol);
-      toc.addEventListener('click', function (e) { if (e.target.tagName === 'A') toc.open = false; });
+      toc.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) toc.open = false; });
       bar.appendChild(parts);
       bar.appendChild(toc);
       var tick = false;

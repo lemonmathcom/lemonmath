@@ -8,6 +8,7 @@ const { stackFractions, stackWords } = require('../plain-fractions.js');
 const { marked } = require('marked');
 const katex = require('katex');
 const { render } = require('../render.js');
+const { stackBank } = require('../question-bank.js');
 const tex = (s) => stackFractions(s, (t) => '$' + t + '$');
 
 test('fractions in words are stacked', () => {
@@ -36,6 +37,21 @@ test('stackWords: finished HTML, class keep-slash is left alone', () => {
   assert.match(html, /<lm-n>2<\/lm-n><lm-s>\/<\/lm-s><lm-d>5<\/lm-d>/);
   assert.match(html, /ngày 22\/12 <span class="keep-slash">5\/2<\/span>/);
   assert.strictEqual(stackWords(html), html);             // a second pass changes nothing
+});
+
+test('typed powers are raised, in words of a page and in the bank', () => {
+  for (const [a, b] of [
+    ['100 × (1,2)^1 ≈ 120', '100 × (1,2)¹ ≈ 120'],
+    ['a^x = b; 2^(n + 1); 10^{-3}', 'a<sup>x</sup> = b; 2<sup>n + 1</sup>; 10⁻³'],
+    ['<code>x^2</code>', '<code>x^2</code>'],
+    ['<span class="tex">x^2</span>', '<span class="tex">x^2</span>'],
+  ]) assert.strictEqual(stackWords('<p>' + a + '</p>'), '<p>' + b + '</p>');
+  const bank = { questions: [{ type: 'tl', prompt: '<p>Tính.</p>', options: [], answers: ['x'], tags: [{ skill: 'Hàm số y = ax^2' }], explanation: '<p>2x^4 - 9x^3</p>',
+    answerHtml: '<p>1) \\dfrac{3}{x+3}; 2) x \\le 1,5 hoặc 4</p>' }] };
+  const q = stackBank(bank).questions[0];
+  assert.strictEqual(q.explanation, '<p>2x⁴ - 9x³</p>');
+  assert.strictEqual(q.answerHtml, '<p>1) <span class="tex">\\dfrac{3}{x+3}</span>; 2) <span class="tex">x \\le 1{,}5</span> hoặc 4</p>');
+  assert.strictEqual(q.tags[0].skill, 'Hàm số y = ax²');
 });
 
 test('a formula holding \\$ is still one formula', () => {
