@@ -21,26 +21,26 @@ The three angles of a triangle add up to $180^\circ$.
 :::definition Congruent triangles
 Two triangles are **congruent** if their corresponding sides are equal and their corresponding angles are equal.
 
-If the vertices $A$, $B$, $C$ correspond to the vertices $M$, $N$, $P$ in that order, we write $\triangle ABC\equiv\triangle MNP$. Then
+If the vertices $A$, $B$, $C$ correspond to the vertices $M$, $N$, $P$ in that order, we write $\triangle ABC\cong\triangle MNP$. Then
 $$AB=MN,\quad BC=NP,\quad CA=PM,\qquad \angle A=\angle M,\quad \angle B=\angle N,\quad \angle C=\angle P.$$
 :::
 
 :::theorem The SSS condition (side – side – side)
 If the three sides of one triangle are equal to the three sides of another triangle, then the two triangles are congruent.
 
-If $AB=A'B'$, $BC=B'C'$ and $CA=C'A'$, then $\triangle ABC\equiv\triangle A'B'C'$ (SSS).
+If $AB=A'B'$, $BC=B'C'$ and $CA=C'A'$, then $\triangle ABC\cong\triangle A'B'C'$ (SSS).
 :::
 
 :::theorem The SAS condition (side – angle – side)
 If two sides and the included angle of one triangle are equal to two sides and the included angle of another triangle, then the triangles are congruent.
 
-If $AB=A'B'$, $\angle B=\angle B'$ and $BC=B'C'$, then $\triangle ABC\equiv\triangle A'B'C'$ (SAS).
+If $AB=A'B'$, $\angle B=\angle B'$ and $BC=B'C'$, then $\triangle ABC\cong\triangle A'B'C'$ (SAS).
 :::
 
 :::theorem The ASA condition (angle – side – angle)
 If one side and the two angles adjacent to it in one triangle are equal to one side and the two angles adjacent to it in another triangle, then the triangles are congruent.
 
-If $\angle B=\angle B'$, $BC=B'C'$ and $\angle C=\angle C'$, then $\triangle ABC\equiv\triangle A'B'C'$ (ASA).
+If $\angle B=\angle B'$, $BC=B'C'$ and $\angle C=\angle C'$, then $\triangle ABC\cong\triangle A'B'C'$ (ASA).
 :::
 
 :::theorem Congruence conditions for right-angled triangles
@@ -110,7 +110,7 @@ Consider triangles $ABC$ and $ADC$. We have:
 - $CB=CD$ ($=65$ cm) (given);
 - $AC$ is a common side.
 
-Hence $\triangle ABC\equiv\triangle ADC$ (SSS). So $\angle ABC=\angle ADC$ and $\angle BAC=\angle DAC$ (corresponding angles).
+Hence $\triangle ABC\cong\triangle ADC$ (SSS). So $\angle ABC=\angle ADC$ and $\angle BAC=\angle DAC$ (corresponding angles).
 
 Since the ray $AC$ lies inside the angle $BAD$ and $\angle BAC=\angle DAC$, $AC$ is the bisector of the angle $BAD$.
 
@@ -124,7 +124,7 @@ A midpoint gives you a pair of equal sides for free, which is often the start of
 :::example
 In triangle $ABC$, $M$ is the midpoint of $BC$. On the extension of $MA$ beyond $M$, take a point $D$ with $MD=MA$.
 
-a) Prove that $\triangle MAB\equiv\triangle MDC$.
+a) Prove that $\triangle MAB\cong\triangle MDC$.
 
 b) Prove that $AB\parallel CD$.
 
@@ -142,11 +142,11 @@ a) Consider triangles $MAB$ and $MDC$. We have:
 - $\angle AMB=\angle DMC$ (vertically opposite angles);
 - $MB=MC$ (because $M$ is the midpoint of $BC$).
 
-Hence $\triangle MAB\equiv\triangle MDC$ (SAS).
+Hence $\triangle MAB\cong\triangle MDC$ (SAS).
 
 b) From a), $\angle MAB=\angle MDC$ (corresponding angles). These are alternate angles for the lines $AB$ and $CD$ cut by $AD$. Hence $AB\parallel CD$.
 
-So $\triangle MAB\equiv\triangle MDC$ and $AB\parallel CD$.
+So $\triangle MAB\cong\triangle MDC$ and $AB\parallel CD$.
 
 **Answer.** a) SAS. b) $AB\parallel CD$.
 :::
@@ -171,7 +171,7 @@ Consider triangle $OAM$, right-angled at $A$, and triangle $OBM$, right-angled a
 - $OM$ is a common hypotenuse;
 - $MA=MB$ (given).
 
-Hence $\triangle OAM\equiv\triangle OBM$ (HL). So $OA=OB$ (corresponding sides).
+Hence $\triangle OAM\cong\triangle OBM$ (HL). So $OA=OB$ (corresponding sides).
 
 So $OA=OB$.
 :::
@@ -193,11 +193,11 @@ These slips catch a lot of people, even after they have learned the rules. Readi
 :::warning
 **Writing the vertices in the wrong order.**
 
-**Common slip.** We have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\equiv\triangle NMP$.
+**Common slip.** We have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\cong\triangle NMP$.
 
 **Why?** That says $A$ corresponds to $N$, but $A$ corresponds to $M$.
 
-**Try this instead.** $\triangle ABC\equiv\triangle MNP$.
+**Try this instead.** $\triangle ABC\cong\triangle MNP$.
 :::
 
 :::warning
@@ -231,7 +231,7 @@ The four levels get harder as you go, so start wherever feels comfortable. Even 
 :::exercise Recall
 Triangle $ABC$ is right-angled at $A$ and triangle $MNP$ is right-angled at $M$, with $AB=MN=6$ cm and $AC=MP=8$ cm.
 
-a) Prove that $\triangle ABC\equiv\triangle MNP$.
+a) Prove that $\triangle ABC\cong\triangle MNP$.
 
 b) Given that $BC=10$ cm, find $NP$.
 
@@ -249,11 +249,11 @@ a) Consider triangles $ABC$ and $MNP$. We have:
 - $\angle BAC=\angle NMP$ ($=90^\circ$) (given);
 - $AC=MP$ ($=8$ cm) (given).
 
-Hence $\triangle ABC\equiv\triangle MNP$ (LL).
+Hence $\triangle ABC\cong\triangle MNP$ (LL).
 
 b) So $NP=BC=10$ cm (corresponding hypotenuses).
 
-So $\triangle ABC\equiv\triangle MNP$ and $NP=10$ cm.
+So $\triangle ABC\cong\triangle MNP$ and $NP=10$ cm.
 :::
 
 :::exercise Recall
@@ -279,7 +279,7 @@ So $\angle B=55^\circ$ and $\angle D=80^\circ$.
 ### Understanding
 
 :::exercise Understanding
-Given $\triangle ABC\equiv\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$, find $DE$ and $\angle F$.
+Given $\triangle ABC\cong\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$, find $DE$ and $\angle F$.
 
 ::hint
 **Key idea.** The vertices $A$, $B$, $C$ correspond to $D$, $E$, $F$; the angles of a triangle add up to $180^\circ$.
@@ -289,7 +289,7 @@ Given $\triangle ABC\equiv\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and
 2. The angle $F$ corresponds to the angle $C$; find $\angle C$ in triangle $ABC$.
 
 ::solution
-Since $\triangle ABC\equiv\triangle DEF$, the vertices $A$, $B$, $C$ correspond to $D$, $E$, $F$ in that order.
+Since $\triangle ABC\cong\triangle DEF$, the vertices $A$, $B$, $C$ correspond to $D$, $E$, $F$ in that order.
 
 We have $DE=AB=4$ cm (corresponding sides).
 
@@ -301,7 +301,7 @@ So $DE=4$ cm and $\angle F=60^\circ$.
 :::
 
 :::exercise Understanding
-Triangles $ABC$ and $MNP$ have $AB=MN$ and $BC=NP$. For each extra condition below, say whether we can conclude $\triangle ABC\equiv\triangle MNP$, and if so by which condition.
+Triangles $ABC$ and $MNP$ have $AB=MN$ and $BC=NP$. For each extra condition below, say whether we can conclude $\triangle ABC\cong\triangle MNP$, and if so by which condition.
 
 a) $\angle B=\angle N$.
 
@@ -317,11 +317,11 @@ c) $AC=MP$.
 2. For each condition, check whether the three parts of one of the conditions are all there.
 
 ::solution
-a) The angle $B$ lies between $AB$ and $BC$, and the angle $N$ lies between $MN$ and $NP$. With $AB=MN$, $\angle B=\angle N$ and $BC=NP$ we get $\triangle ABC\equiv\triangle MNP$ (SAS).
+a) The angle $B$ lies between $AB$ and $BC$, and the angle $N$ lies between $MN$ and $NP$. With $AB=MN$, $\angle B=\angle N$ and $BC=NP$ we get $\triangle ABC\cong\triangle MNP$ (SAS).
 
 b) The angle $A$ lies between $AB$ and $AC$, not between $AB$ and $BC$. So the data are not enough.
 
-c) With $AB=MN$, $BC=NP$ and $AC=MP$ we get $\triangle ABC\equiv\triangle MNP$ (SSS).
+c) With $AB=MN$, $BC=NP$ and $AC=MP$ we get $\triangle ABC\cong\triangle MNP$ (SSS).
 
 So a) yes (SAS); b) not enough; c) yes (SSS).
 
@@ -362,7 +362,7 @@ So $\angle C=70^\circ$ in a), $\angle C=45^\circ$ in b), $\angle C=50^\circ$ in 
 :::exercise Application
 Triangles $ABC$ and $DEF$ have $\angle B=\angle E=60^\circ$, $BC=EF=5$ cm and $\angle C=\angle F=80^\circ$.
 
-a) Prove that $\triangle ABC\equiv\triangle DEF$.
+a) Prove that $\triangle ABC\cong\triangle DEF$.
 
 b) Find $\angle D$.
 
@@ -380,7 +380,7 @@ a) Consider triangles $ABC$ and $DEF$. We have:
 - $BC=EF$ ($=5$ cm) (given);
 - $\angle C=\angle F$ ($=80^\circ$) (given).
 
-Hence $\triangle ABC\equiv\triangle DEF$ (ASA).
+Hence $\triangle ABC\cong\triangle DEF$ (ASA).
 
 b) In triangle $ABC$ we have $\angle A=180^\circ-60^\circ-80^\circ=40^\circ$ (angle sum). Since $\angle D=\angle A$ (corresponding angles), $\angle D=40^\circ$.
 
@@ -410,7 +410,7 @@ Consider triangles $OAB$ and $O'A'B'$. We have:
 - $OB=O'B'$ ($=r$);
 - $AB=A'B'$ (both are the radius of the arc with centre $A'$).
 
-Hence $\triangle OAB\equiv\triangle O'A'B'$ (SSS). So $\angle AOB=\angle A'O'B'$ (corresponding angles).
+Hence $\triangle OAB\cong\triangle O'A'B'$ (SSS). So $\angle AOB=\angle A'O'B'$ (corresponding angles).
 
 So $\angle A'O'B'=\angle AOB$.
 :::
@@ -432,7 +432,7 @@ Consider triangles $COA$ and $COB$. We have:
 - $\angle COA=\angle COB$ ($=90^\circ$) (because the pole is vertical);
 - $OC$ is a common side.
 
-Hence $\triangle COA\equiv\triangle COB$ (SAS). So $CA=CB$, and since $CA=9.8$ m, $CB=9.8$ m.
+Hence $\triangle COA\cong\triangle COB$ (SAS). So $CA=CB$, and since $CA=9.8$ m, $CB=9.8$ m.
 
 So the ropes have the same length and $CB=9.8$ m.
 :::

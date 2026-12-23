@@ -58,7 +58,7 @@ $$\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}.$$
 
 :::theorem Rule for dividing fractions
 To divide a fraction by a non-zero fraction, multiply the first fraction by the **reciprocal** of the divisor:
-$$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}\qquad\left(\dfrac{c}{d}\ne0\right).$$
+$$\dfrac{a}{b}\div\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}\qquad\left(\dfrac{c}{d}\ne0\right).$$
 :::
 
 The last two rules come up in word problems, when you know the whole and want a part, or know a part and want the whole.
@@ -70,7 +70,7 @@ $$b\cdot\dfrac{m}{n}\qquad(m,\ n\in\mathbb{N},\ n\ne0).$$
 
 :::theorem Finding a number from a fraction of it
 To find a number when $\dfrac{m}{n}$ of it equals $a$, work out
-$$a:\dfrac{m}{n}\qquad(m,\ n\in\mathbb{N}^*).$$
+$$a\div\dfrac{m}{n}\qquad(m,\ n\in\mathbb{N}^*).$$
 :::
 
 ## Worked examples
@@ -100,13 +100,13 @@ d) $\dfrac{121}{-33}$.
 
 **Solution**
 
-a) We have HCF$(24, 36)=12$, so $\dfrac{-24}{36}=\dfrac{-24:12}{36:12}=\dfrac{-2}{3}$.
+a) We have HCF$(24, 36)=12$, so $\dfrac{-24}{36}=\dfrac{-24\div12}{36\div12}=\dfrac{-2}{3}$.
 
-b) $\dfrac{35}{-49}=\dfrac{-35}{49}$. Since HCF$(35, 49)=7$, we get $\dfrac{-35}{49}=\dfrac{-35:7}{49:7}=\dfrac{-5}{7}$.
+b) $\dfrac{35}{-49}=\dfrac{-35}{49}$. Since HCF$(35, 49)=7$, we get $\dfrac{-35}{49}=\dfrac{-35\div7}{49\div7}=\dfrac{-5}{7}$.
 
-c) $\dfrac{-60}{-84}=\dfrac{60}{84}$. Since HCF$(60, 84)=12$, we get $\dfrac{60}{84}=\dfrac{60:12}{84:12}=\dfrac{5}{7}$.
+c) $\dfrac{-60}{-84}=\dfrac{60}{84}$. Since HCF$(60, 84)=12$, we get $\dfrac{60}{84}=\dfrac{60\div12}{84\div12}=\dfrac{5}{7}$.
 
-d) $\dfrac{121}{-33}=\dfrac{-121}{33}$. Since HCF$(121, 33)=11$, we get $\dfrac{-121}{33}=\dfrac{-121:11}{33:11}=\dfrac{-11}{3}$.
+d) $\dfrac{121}{-33}=\dfrac{-121}{33}$. Since HCF$(121, 33)=11$, we get $\dfrac{-121}{33}=\dfrac{-121\div11}{33\div11}=\dfrac{-11}{3}$.
 
 So the results are $\dfrac{-2}{3}$; $\dfrac{-5}{7}$; $\dfrac{5}{7}$; $\dfrac{-11}{3}$.
 :::
@@ -128,9 +128,9 @@ b) Write the mixed numbers $4\dfrac{2}{9}$ and $1\dfrac{7}{10}$ as fractions.
 
 **Solution**
 
-a) We have $23:6=3$ (remainder $5$), so $\dfrac{23}{6}=3\dfrac{5}{6}$.
+a) We have $23\div6=3$ (remainder $5$), so $\dfrac{23}{6}=3\dfrac{5}{6}$.
 
-We have $41:8=5$ (remainder $1$), so $\dfrac{41}{8}=5\dfrac{1}{8}$.
+We have $41\div8=5$ (remainder $1$), so $\dfrac{41}{8}=5\dfrac{1}{8}$.
 
 b) $4\dfrac{2}{9}=\dfrac{4\cdot9+2}{9}=\dfrac{38}{9}$.
 
@@ -181,7 +181,7 @@ Find $x$, given that:
 
 a) $x\cdot\dfrac{3}{4}=\dfrac{-9}{10}$;
 
-b) $\dfrac{2}{3}:x=\dfrac{-4}{9}$.
+b) $\dfrac{2}{3}\div x=\dfrac{-4}{9}$.
 
 **Key idea.** An unknown factor equals the product divided by the known factor; the divisor equals the number being divided divided by the quotient.
 
@@ -192,12 +192,12 @@ b) $\dfrac{2}{3}:x=\dfrac{-4}{9}$.
 **Solution**
 
 a) We have $x\cdot\dfrac{3}{4}=\dfrac{-9}{10}$, so
-$$x=\dfrac{-9}{10}:\dfrac{3}{4}=\dfrac{-9}{10}\cdot\dfrac{4}{3}=\dfrac{(-3)\cdot2}{5\cdot1}=\dfrac{-6}{5}.$$
+$$x=\dfrac{-9}{10}\div\dfrac{3}{4}=\dfrac{-9}{10}\cdot\dfrac{4}{3}=\dfrac{(-3)\cdot2}{5\cdot1}=\dfrac{-6}{5}.$$
 
-b) $\dfrac{2}{3}:x=\dfrac{-4}{9}$. The divisor equals the number being divided divided by the quotient, so
-$$x=\dfrac{2}{3}:\dfrac{-4}{9}=\dfrac{2}{3}\cdot\dfrac{-9}{4}=\dfrac{1\cdot(-3)}{1\cdot2}=\dfrac{-3}{2}.$$
+b) $\dfrac{2}{3}\div x=\dfrac{-4}{9}$. The divisor equals the number being divided divided by the quotient, so
+$$x=\dfrac{2}{3}\div\dfrac{-4}{9}=\dfrac{2}{3}\cdot\dfrac{-9}{4}=\dfrac{1\cdot(-3)}{1\cdot2}=\dfrac{-3}{2}.$$
 
-Check: $\dfrac{-6}{5}\cdot\dfrac34=\dfrac{-18}{20}=\dfrac{-9}{10}$; $\dfrac23:\dfrac{-3}{2}=\dfrac23\cdot\dfrac{-2}{3}=\dfrac{-4}{9}$. Both are correct.
+Check: $\dfrac{-6}{5}\cdot\dfrac34=\dfrac{-18}{20}=\dfrac{-9}{10}$; $\dfrac23\div\dfrac{-3}{2}=\dfrac23\cdot\dfrac{-2}{3}=\dfrac{-4}{9}$. Both are correct.
 
 So a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 :::
@@ -284,25 +284,25 @@ So the results are $18$; $40$; $\dfrac16$.
 :::exercise Recall
 Write each division as a fraction and state the numerator and the denominator of each fraction:
 
-a) $5:(-9)$;
+a) $5\div(-9)$;
 
-b) $(-4):7$;
+b) $(-4)\div7$;
 
-c) $(-11):(-3)$.
+c) $(-11)\div(-3)$.
 
 ::hint
-**Key idea.** $a:b=\dfrac{a}{b}$ for integers $a$, $b$ with $b\ne0$.
+**Key idea.** $a\div b=\dfrac{a}{b}$ for integers $a$, $b$ with $b\ne0$.
 
 **How to start**
 1. The number being divided is the numerator, and the divisor is the denominator.
 2. Keep the sign of each number.
 
 ::solution
-a) We have $5:(-9)=\dfrac{5}{-9}$, with numerator $5$ and denominator $-9$.
+a) We have $5\div(-9)=\dfrac{5}{-9}$, with numerator $5$ and denominator $-9$.
 
-b) We have $(-4):7=\dfrac{-4}{7}$, with numerator $-4$ and denominator $7$.
+b) We have $(-4)\div7=\dfrac{-4}{7}$, with numerator $-4$ and denominator $7$.
 
-c) We have $(-11):(-3)=\dfrac{-11}{-3}$, with numerator $-11$ and denominator $-3$.
+c) We have $(-11)\div(-3)=\dfrac{-11}{-3}$, with numerator $-11$ and denominator $-3$.
 
 So the fractions are $\dfrac{5}{-9}$; $\dfrac{-4}{7}$; $\dfrac{-11}{-3}$.
 :::

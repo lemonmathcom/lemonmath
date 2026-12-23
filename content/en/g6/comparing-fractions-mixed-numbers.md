@@ -83,7 +83,7 @@ $$\dfrac74=1+\dfrac34=1\dfrac34.$$
 The form $1\dfrac34$ is called a **positive mixed number**, read "one and three quarters"; $1$ is the **whole-number part** and $\dfrac34$ is the **fractional part**. The fractional part of a mixed number is always less than $1$.
 :::
 
-**Changing a fraction greater than $1$ into a mixed number.** Divide the numerator by the denominator: the quotient is the whole-number part, the remainder is the numerator of the fractional part, and the denominator stays the same. For example, $17:5=3$ remainder $2$, so $\dfrac{17}{5}=3\dfrac25$.
+**Changing a fraction greater than $1$ into a mixed number.** Divide the numerator by the denominator: the quotient is the whole-number part, the remainder is the numerator of the fractional part, and the denominator stays the same. For example, $17\div5=3$ remainder $2$, so $\dfrac{17}{5}=3\dfrac25$.
 
 **Changing a mixed number into a fraction.** Multiply the whole-number part by the denominator and add the numerator; the denominator stays the same:
 $$2\dfrac37=\dfrac{2\cdot7+3}{7}=\dfrac{17}{7}.$$
@@ -101,7 +101,7 @@ Write the fractions $\dfrac{-3}{4}$ and $\dfrac{5}{6}$ with a common denominator
 
 We have $\text{LCM}(4, 6)=12$, so we choose $12$ as the common denominator.
 
-The multiplying factor for the denominator $4$ is $12:4=3$; the multiplying factor for the denominator $6$ is $12:6=2$.
+The multiplying factor for the denominator $4$ is $12\div4=3$; the multiplying factor for the denominator $6$ is $12\div6=2$.
 
 Multiplying the numerator and the denominator of each fraction by its multiplying factor, we get
 $$\dfrac{-3}{4}=\dfrac{(-3)\cdot3}{4\cdot3}=\dfrac{-9}{12},\qquad \dfrac{5}{6}=\dfrac{5\cdot2}{6\cdot2}=\dfrac{10}{12}.$$
@@ -181,7 +181,7 @@ c) Compare $2\dfrac{1}{3}$ and $\dfrac{9}{4}$.
 
 **Solution.**
 
-a) We have $17:5=3$ (remainder $2$). Hence $\dfrac{17}{5}=3\dfrac{2}{5}$.
+a) We have $17\div5=3$ (remainder $2$). Hence $\dfrac{17}{5}=3\dfrac{2}{5}$.
 
 b) We have $2\dfrac{3}{7}=\dfrac{2\cdot7+3}{7}=\dfrac{17}{7}$.
 
@@ -383,9 +383,9 @@ b) Write the mixed numbers $4\dfrac{2}{9}$ and $1\dfrac{7}{10}$ as fractions.
 2. Part b): work out the new numerator and keep the denominator.
 
 ::solution
-a) We have $23:6=3$ (remainder $5$), so $\dfrac{23}{6}=3\dfrac{5}{6}$.
+a) We have $23\div6=3$ (remainder $5$), so $\dfrac{23}{6}=3\dfrac{5}{6}$.
 
-We have $41:8=5$ (remainder $1$), so $\dfrac{41}{8}=5\dfrac{1}{8}$.
+We have $41\div8=5$ (remainder $1$), so $\dfrac{41}{8}=5\dfrac{1}{8}$.
 
 b) We have $4\dfrac{2}{9}=\dfrac{4\cdot9+2}{9}=\dfrac{38}{9}$.
 
@@ -518,7 +518,7 @@ B. $4\dfrac{1}{4}$.
 C. $3\dfrac{3}{4}$.
 D. $5\dfrac{1}{4}$.
 ::key A
-$19:4=4$ remainder $3$, so $\dfrac{19}{4}=4\dfrac34$. B has the wrong remainder; C has the wrong whole-number part; D takes one whole too many.
+$19\div4=4$ remainder $3$, so $\dfrac{19}{4}=4\dfrac34$. B has the wrong remainder; C has the wrong whole-number part; D takes one whole too many.
 
 ::mc VD
 Of the fractions $\dfrac{2}{3}$; $\dfrac{5}{8}$; $\dfrac{7}{12}$; $\dfrac{3}{4}$, the largest is

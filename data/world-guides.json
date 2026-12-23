@@ -1,5 +1,5 @@
 {
- "_note": "Nguồn: SEAB (SEC 2027, G3 Mathematics K310; PSLE 0008), ACARA Australian Curriculum v9.0 (nội dung Year 7–10 qua bản tổng hợp của QCAA) và NAP/NAPLAN 2027, CBSE Class X Mathematics 2026–27; đối chiếu ngày 22/12/2026. Trang dựng bởi tools/world.js; lessons là id trong data/curriculum.json có tệp content/en.",
+ "_note": "Nguồn: SEAB (SEC 2027, G3 Mathematics K310; PSLE 0008), ACARA Australian Curriculum v9.0 (nội dung Year 7–10 qua bản tổng hợp của QCAA) và NAP/NAPLAN 2027, CBSE Class X Mathematics 2026–27; đối chiếu ngày 22/12/2026. Anh (23/12/2026): GOV.UK (National Curriculum, MTC, KS2 ARA 2027), AQA 8300, Pearson Edexcel 1MA1. Mỹ (23/12/2026): corestandards.org, Appendix A (bản của Oregon ODE), NCES, College Board (SAT, AP Precalculus, AP Calculus), ACT. Trang dựng bởi tools/world.js; lessons là id trong data/curriculum.json có tệp content/en.",
  "guides": [
   {
    "id": "singapore",
@@ -77,7 +77,8 @@
         "powers-of-rational-numbers",
         "real-exponents",
         "gcse-number",
-        "igcse-number"
+        "igcse-number",
+        "standard-form"
        ]
       },
       {
@@ -617,7 +618,8 @@
        "lessons": [
         "approximations-errors",
         "logarithms",
-        "gcse-number"
+        "gcse-number",
+        "standard-form"
        ]
       }
      ]
@@ -633,7 +635,8 @@
         "triangles-squares-hexagons",
         "quadrilaterals",
         "line-symmetry",
-        "igcse-transformations-vectors"
+        "igcse-transformations-vectors",
+        "coordinate-transformations"
        ]
       },
       {
@@ -653,7 +656,8 @@
        "lessons": [
         "acute-angle-trig-ratios",
         "similar-shapes",
-        "igcse-transformations-vectors"
+        "igcse-transformations-vectors",
+        "coordinate-transformations"
        ]
       },
       {
@@ -693,7 +697,8 @@
        "lessons": [
         "data-collection",
         "central-tendency",
-        "apstats-collecting-data"
+        "apstats-collecting-data",
+        "random-samples"
        ]
       },
       {
@@ -711,7 +716,8 @@
        "lessons": [
         "apstats-two-variable-regression",
         "gcse-statistics",
-        "gcse-probability"
+        "gcse-probability",
+        "scatter-plots-two-way-tables"
        ]
       }
      ]
@@ -1080,6 +1086,1009 @@
      "url": "https://www.cbse.gov.in/cbsenew/documents/Press_Release_18072026.pdf"
     }
    ]
+  },
+  {
+   "id": "england",
+   "en": {
+    "title": "Learn with Lemonmath if you study in England",
+    "lead": "If you go to school in England, Lemonmath can be a calm place beside your classroom, from the first times tables in Key Stage 2 to the GCSE papers at the end of Year 11. Below, the topics are grouped the way the GCSE subject content groups them, and each one is matched with lessons that explain the idea step by step, with worked examples and exercises you can check straight away. Come back to a topic whenever it feels shaky; a little steady practice each week adds up to more than you might expect.",
+    "exam": "This guide follows the National Curriculum in England for Key Stages 2 and 3 and the GCSE Mathematics specifications for Key Stage 4 (AQA 8300 and Pearson Edexcel 1MA1)."
+   },
+   "vi": {
+    "title": "Học cùng Lemonmath khi bạn theo chương trình Anh",
+    "lead": "Nếu bạn đang đi học ở Anh, Lemonmath mong được làm một góc học yên tĩnh bên cạnh lớp học của bạn, từ những bảng cửu chương đầu tiên ở Key Stage 2 cho tới các bài thi GCSE vào cuối Year 11. Ở bên dưới, các chủ đề được gom nhóm theo đúng cách nội dung môn Toán GCSE vẫn chia, và mỗi chủ đề đều được nối với những bài học giảng giải từng bước, có ví dụ giải mẫu và bài tập để bạn tự kiểm tra ngay. Mỗi khi thấy một phần nào đó còn chênh vênh, bạn cứ thong thả quay lại; chỉ cần đều đặn một chút mỗi tuần, những tiến bộ nhỏ sẽ cộng lại nhiều hơn bạn nghĩ.",
+    "exam": "Hướng dẫn này bám theo Chương trình quốc gia của Anh (National Curriculum) ở Key Stage 2 và 3, cùng chương trình thi Toán GCSE ở Key Stage 4 (AQA mã 8300 và Pearson Edexcel mã 1MA1)."
+   },
+   "facts": [
+    {
+     "en": "School years in England are grouped into key stages. Key Stage 2 is Years 3 to 6 (ages 7 to 11), Key Stage 3 is Years 7 to 9 (ages 11 to 14) and Key Stage 4 is Years 10 and 11 (ages 14 to 16), when most pupils take their GCSEs.",
+     "vi": "Các năm học ở Anh được chia thành từng giai đoạn (key stage). Key Stage 2 gồm Year 3 đến Year 6 (7 đến 11 tuổi), Key Stage 3 gồm Year 7 đến Year 9 (11 đến 14 tuổi), còn Key Stage 4 gồm Year 10 và Year 11 (14 đến 16 tuổi), là lúc phần lớn học sinh thi GCSE."
+    },
+    {
+     "en": "By the end of Year 4, pupils are expected to know their multiplication tables up to 12 × 12. In June of Year 4 they take the multiplication tables check: 25 on-screen questions with 6 seconds for each, and no pass mark. In 2027 it runs for two weeks from Monday 7 June.",
+     "vi": "Đến cuối Year 4, học sinh được kì vọng đã thuộc bảng nhân đến 12 × 12. Vào tháng 6 của Year 4, các bạn làm bài kiểm tra bảng nhân (multiplication tables check) gồm 25 câu trên màn hình, mỗi câu có 6 giây, và không có điểm đạt hay trượt. Năm 2027, đợt kiểm tra kéo dài hai tuần, bắt đầu từ thứ Hai ngày 7 tháng 6."
+    },
+    {
+     "en": "In May of Year 6, pupils sit the Key Stage 2 national tests, often called SATs. Maths has three papers: Paper 1 is arithmetic and Papers 2 and 3 are reasoning. In 2027 they fall on Wednesday 12 and Thursday 13 May, and results are given as scaled scores that show whether the expected standard was met.",
+     "vi": "Vào tháng 5 của Year 6, học sinh làm các bài kiểm tra quốc gia cuối Key Stage 2, thường được gọi là SATs. Môn Toán có ba bài: Bài 1 là tính toán (arithmetic), Bài 2 và Bài 3 là suy luận (reasoning). Năm 2027, các bài thi diễn ra vào thứ Tư 12/5 và thứ Năm 13/5; kết quả được báo bằng điểm quy đổi (scaled score), cho biết bạn đã đạt mức chuẩn kì vọng hay chưa."
+    },
+    {
+     "en": "From Key Stage 3 to GCSE, the content is organised in the same six areas: Number; Algebra; Ratio, proportion and rates of change; Geometry and measures; Probability; and Statistics.",
+     "vi": "Từ Key Stage 3 đến GCSE, nội dung được sắp theo cùng sáu mảng: Số; Đại số; Tỉ số, tỉ lệ và tốc độ thay đổi; Hình học và đo lường; Xác suất; và Thống kê."
+    },
+    {
+     "en": "GCSE Mathematics has two tiers: Foundation (grades 1 to 5) and Higher (grades 4 to 9), and you take all three papers at the same tier. Each paper lasts 1 hour 30 minutes, is worth 80 marks and counts for one third of the grade; a calculator is not allowed in Paper 1 but is allowed in Papers 2 and 3.",
+     "vi": "Môn Toán GCSE có hai mức: Foundation (điểm 1 đến 5) và Higher (điểm 4 đến 9), và bạn làm cả ba bài thi ở cùng một mức. Mỗi bài dài 1 giờ 30 phút, được 80 điểm và chiếm một phần ba kết quả; Bài 1 không được dùng máy tính cầm tay, còn Bài 2 và Bài 3 thì được dùng."
+    },
+    {
+     "en": "The weight of each area depends on the tier: in Pearson Edexcel's specification, Number and Ratio each make up 22–28% of the Foundation papers, while Algebra makes up 27–33% of the Higher papers.",
+     "vi": "Tỉ trọng của từng mảng phụ thuộc vào mức thi: theo chương trình của Pearson Edexcel, mảng Số và mảng Tỉ số mỗi mảng chiếm 22–28% đề Foundation, còn mảng Đại số chiếm 27–33% đề Higher."
+    }
+   ],
+   "sections": [
+    {
+     "en": "Number",
+     "vi": "Số",
+     "items": [
+      {
+       "en": "Place value and the four operations with written methods, including the order of operations (KS2–KS3)",
+       "vi": "Giá trị theo vị trí, bốn phép tính viết theo cột và thứ tự thực hiện phép tính (KS2–KS3)",
+       "lessons": [
+        "review-natural-number-operations",
+        "multiply-by-2-digit",
+        "divide-by-2-digit",
+        "order-of-operations"
+       ]
+      },
+      {
+       "en": "Times tables up to 12 × 12, ready for the Year 4 multiplication tables check (KS2)",
+       "vi": "Bảng nhân đến 12 × 12, chuẩn bị cho bài kiểm tra bảng nhân ở Year 4 (KS2)",
+       "lessons": [
+        "six-times-table",
+        "seven-times-table",
+        "eight-times-table",
+        "nine-times-table",
+        "missing-numbers-multiply-divide"
+       ]
+      },
+      {
+       "en": "Factors, multiples and primes, prime factorisation, HCF and LCM (KS2–KS3)",
+       "vi": "Ước, bội và số nguyên tố, phân tích ra thừa số nguyên tố, ƯCLN và BCNN (KS2–KS3)",
+       "lessons": [
+        "divisibility-and-properties",
+        "prime-numbers",
+        "highest-common-factor",
+        "lowest-common-multiple"
+       ]
+      },
+      {
+       "en": "Negative numbers and calculating with integers (KS2–KS3)",
+       "vi": "Số âm và các phép tính với số nguyên (KS2–KS3)",
+       "lessons": [
+        "set-of-integers",
+        "add-subtract-integers",
+        "multiplying-integers"
+       ]
+      },
+      {
+       "en": "Fractions, decimals and percentages, and moving between them (KS2–KS3)",
+       "vi": "Phân số, số thập phân, phần trăm và cách chuyển đổi qua lại giữa chúng (KS2–KS3)",
+       "lessons": [
+        "g6-add-subtract-fractions",
+        "g6-multiply-divide-fractions",
+        "decimal-numbers",
+        "one-number-as-percentage",
+        "recurring-decimals"
+       ]
+      },
+      {
+       "en": "Powers, roots and the laws of indices, standard form and, for Higher, surds (KS3–GCSE)",
+       "vi": "Lũy thừa, căn và các quy tắc lũy thừa, dạng chuẩn A × 10ⁿ, và với mức Higher là biến đổi căn thức (KS3–GCSE)",
+       "lessons": [
+        "powers-natural-exponents",
+        "square-roots-radicals",
+        "simplifying-root-expressions",
+        "standard-form",
+        "gcse-number"
+       ]
+      },
+      {
+       "en": "Rounding, estimation, significant figures, error intervals and bounds (KS2–GCSE)",
+       "vi": "Làm tròn, ước lượng, chữ số có nghĩa, khoảng sai số và cận trên, cận dưới (KS2–GCSE)",
+       "lessons": [
+        "rounding-to-tens-hundreds",
+        "rounding-and-estimating",
+        "approximations-errors",
+        "igcse-number"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Algebra",
+     "vi": "Đại số",
+     "items": [
+      {
+       "en": "Using letters, simplifying expressions and substituting into formulae (KS2–KS3)",
+       "vi": "Dùng chữ thay số, rút gọn biểu thức và thay số vào công thức (KS2–KS3)",
+       "lessons": [
+        "expressions-with-letters",
+        "algebraic-expressions",
+        "monomials",
+        "g7-add-subtract-polynomials"
+       ]
+      },
+      {
+       "en": "Expanding brackets, factorising (including quadratics and the difference of two squares) and simplifying algebraic fractions (KS3–GCSE)",
+       "vi": "Khai triển, phân tích thành nhân tử (kể cả tam thức bậc hai và hiệu hai bình phương) và rút gọn phân thức đại số (KS3–GCSE)",
+       "lessons": [
+        "g8-multiplying-polynomials",
+        "squares-identities",
+        "factorising-polynomials",
+        "intro-algebraic-fractions",
+        "gcse-algebra"
+       ]
+      },
+      {
+       "en": "Linear equations and inequalities, shown on a number line or a graph, and changing the subject of a formula (KS3–GCSE)",
+       "vi": "Phương trình và bất phương trình bậc nhất, biểu diễn trên trục số hoặc đồ thị, và biến đổi công thức (KS3–GCSE)",
+       "lessons": [
+        "linear-equations-one-unknown",
+        "equations-reducible-to-linear",
+        "linear-inequalities-one-unknown",
+        "linear-inequality-two-variables",
+        "gcse-algebra"
+       ]
+      },
+      {
+       "en": "Simultaneous equations, solved algebraically and with graphs (GCSE)",
+       "vi": "Hệ phương trình, giải bằng đại số và bằng đồ thị (GCSE)",
+       "lessons": [
+        "simultaneous-equations-intro",
+        "solving-simultaneous-equations",
+        "simultaneous-equation-problems",
+        "gcse-algebra"
+       ]
+      },
+      {
+       "en": "Quadratic equations by factorising, the formula and completing the square (GCSE)",
+       "vi": "Phương trình bậc hai giải bằng phân tích nhân tử, công thức nghiệm và phương pháp bình phương (GCSE)",
+       "lessons": [
+        "quadratic-equations",
+        "vietes-theorem",
+        "g9-equation-word-problems",
+        "gcse-algebra"
+       ]
+      },
+      {
+       "en": "Straight-line graphs y = mx + c, gradient, and parallel and perpendicular lines (KS3–GCSE)",
+       "vi": "Đồ thị đường thẳng y = mx + c, hệ số góc, đường thẳng song song và vuông góc (KS3–GCSE)",
+       "lessons": [
+        "linear-functions-graphs",
+        "gradient-of-a-line",
+        "equation-of-a-line",
+        "lines-angles-distances"
+       ]
+      },
+      {
+       "en": "Quadratic, cubic, reciprocal and exponential graphs, functions, iteration and algebraic proof (GCSE Higher)",
+       "vi": "Đồ thị bậc hai, bậc ba, nghịch đảo và hàm mũ, hàm số, phép lặp và chứng minh đại số (GCSE, mức Higher)",
+       "lessons": [
+        "function-y-equals-ax2",
+        "quadratic-function",
+        "functions",
+        "exp-log-functions",
+        "gcse-higher-algebra"
+       ]
+      },
+      {
+       "en": "Sequences: term-to-term rules, the nth term, arithmetic and geometric sequences (KS2–GCSE)",
+       "vi": "Dãy số: quy luật từ số hạng này sang số hạng kế tiếp, số hạng thứ n, cấp số cộng và cấp số nhân (KS2–GCSE)",
+       "lessons": [
+        "number-shape-patterns",
+        "sequences-intro",
+        "arithmetic-progressions",
+        "geometric-progressions"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Ratio, proportion and rates of change",
+     "vi": "Tỉ số, tỉ lệ và tốc độ thay đổi",
+     "items": [
+      {
+       "en": "Ratio notation, simplifying ratios and sharing in a given ratio (KS2–KS3)",
+       "vi": "Kí hiệu tỉ số, rút gọn tỉ số và chia một lượng theo tỉ số cho trước (KS2–KS3)",
+       "lessons": [
+        "ratios-and-percentages",
+        "sum-and-ratio-problems",
+        "proportions",
+        "gcse-ratio-proportion"
+       ]
+      },
+      {
+       "en": "Percentages of amounts, percentage change, reverse percentages, and simple and compound interest (KS2–GCSE)",
+       "vi": "Phần trăm của một lượng, tăng giảm theo phần trăm, tìm lại giá trị ban đầu, lãi đơn và lãi kép (KS2–GCSE)",
+       "lessons": [
+        "percentage-of-an-amount",
+        "ratio-percentage-problems",
+        "gcse-ratio-proportion",
+        "igcse-number"
+       ]
+      },
+      {
+       "en": "Direct and inverse proportion, including the unitary method (KS2–GCSE)",
+       "vi": "Tỉ lệ thuận, tỉ lệ nghịch và phương pháp rút về đơn vị (KS2–GCSE)",
+       "lessons": [
+        "unitary-method",
+        "direct-proportion",
+        "gcse-ratio-proportion"
+       ]
+      },
+      {
+       "en": "Compound measures such as speed and density, unit conversions, and rates of change on real-life graphs (KS2–GCSE)",
+       "vi": "Đại lượng ghép như vận tốc và khối lượng riêng, đổi đơn vị, và tốc độ thay đổi đọc trên đồ thị thực tế (KS2–GCSE)",
+       "lessons": [
+        "speed-uniform-motion",
+        "line-graphs",
+        "gradient-of-a-line",
+        "sat-ratios-percentages-units",
+        "gcse-ratio-proportion"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Geometry and measures",
+     "vi": "Hình học và đo lường",
+     "items": [
+      {
+       "en": "Angles: measuring, angles on a line and at a point, parallel lines and angles in polygons (KS2–KS3)",
+       "vi": "Góc: đo góc, góc trên đường thẳng và quanh một điểm, đường thẳng song song và góc của đa giác (KS2–KS3)",
+       "lessons": [
+        "measuring-angles",
+        "angle-pairs-bisectors",
+        "identifying-parallel-lines",
+        "triangle-angle-sum",
+        "regular-polygons"
+       ]
+      },
+      {
+       "en": "Properties of triangles and quadrilaterals, congruence and constructions (KS2–GCSE)",
+       "vi": "Tính chất của tam giác và tứ giác, tam giác bằng nhau và dựng hình (KS2–GCSE)",
+       "lessons": [
+        "quadrilaterals",
+        "congruent-triangles-sss",
+        "congruence-sas-asa",
+        "isosceles-perpendicular-bisector"
+       ]
+      },
+      {
+       "en": "Perimeter and area of rectangles, triangles, parallelograms, trapeziums and compound shapes (KS2–KS3)",
+       "vi": "Chu vi và diện tích hình chữ nhật, tam giác, hình bình hành, hình thang và hình ghép (KS2–KS3)",
+       "lessons": [
+        "perimeter-of-shapes",
+        "area-square-centimetres",
+        "area-of-a-triangle",
+        "quadrilateral-perimeter-area"
+       ]
+      },
+      {
+       "en": "Circles: parts of a circle, circumference, area, arcs and sectors (KS2–GCSE)",
+       "vi": "Đường tròn: các yếu tố, chu vi, diện tích, cung và hình quạt (KS2–GCSE)",
+       "lessons": [
+        "circle-centre-radius-diameter",
+        "circumference-area-circle",
+        "arc-length-sector-area",
+        "gcse-geometry-measures"
+       ]
+      },
+      {
+       "en": "3D shapes: nets, cross-sections, volume and surface area of prisms, cylinders, cones and spheres (KS2–GCSE)",
+       "vi": "Hình khối: hình khai triển, mặt cắt, thể tích và diện tích bề mặt của lăng trụ, hình trụ, hình nón và hình cầu (KS2–GCSE)",
+       "lessons": [
+        "nets-of-solids",
+        "cross-sections-of-solids",
+        "volume-of-a-cuboid",
+        "cylinders-and-cones",
+        "spheres"
+       ]
+      },
+      {
+       "en": "Transformations on a coordinate grid (reflection, rotation, translation and enlargement) and vectors (KS2–GCSE)",
+       "vi": "Phép biến hình trên lưới tọa độ (đối xứng, quay, tịnh tiến, phóng to) và vectơ (KS2–GCSE)",
+       "lessons": [
+        "line-symmetry",
+        "coordinate-transformations",
+        "vector-basics",
+        "scalar-multiplication",
+        "igcse-transformations-vectors"
+       ]
+      },
+      {
+       "en": "Similar shapes and Pythagoras' theorem (KS3–GCSE)",
+       "vi": "Hình đồng dạng và định lí Pythagore (KS3–GCSE)",
+       "lessons": [
+        "similar-triangles",
+        "triangle-similarity-conditions",
+        "similar-shapes",
+        "pythagoras-theorem",
+        "gcse-geometry-measures"
+       ]
+      },
+      {
+       "en": "Trigonometry in right-angled triangles with exact values and, for Higher, the sine rule, the cosine rule and ½ab sin C (GCSE)",
+       "vi": "Lượng giác trong tam giác vuông với các giá trị đặc biệt và, ở mức Higher, định lí sin, định lí côsin và công thức ½ab sin C (GCSE)",
+       "lessons": [
+        "acute-angle-trig-ratios",
+        "right-triangle-side-angle-relations",
+        "trig-ratios-0-180",
+        "triangle-relations",
+        "gcse-geometry-measures"
+       ]
+      },
+      {
+       "en": "Circle theorems (GCSE Higher)",
+       "vi": "Các định lí về đường tròn (GCSE, mức Higher)",
+       "lessons": [
+        "line-circle-positions",
+        "inscribed-angles",
+        "cyclic-quadrilaterals",
+        "gcse-geometry-measures"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Probability",
+     "vi": "Xác suất",
+     "items": [
+      {
+       "en": "The language of chance, the 0 to 1 scale and relative frequency from experiments (KS2–KS3)",
+       "vi": "Ngôn ngữ về khả năng xảy ra, thang xác suất từ 0 đến 1 và tần suất tương đối từ thí nghiệm (KS2–KS3)",
+       "lessons": [
+        "certain-possible-impossible",
+        "intro-to-probability",
+        "experimental-theoretical-probability",
+        "relative-frequency-tables"
+       ]
+      },
+      {
+       "en": "Listing outcomes systematically, sample spaces and Venn diagrams (KS3–GCSE)",
+       "vi": "Liệt kê kết quả có hệ thống, không gian mẫu và biểu đồ Venn (KS3–GCSE)",
+       "lessons": [
+        "random-experiments-sample-space",
+        "counting-rules",
+        "sets-and-set-operations",
+        "gcse-probability"
+       ]
+      },
+      {
+       "en": "Combined events, tree diagrams, independent events and, for Higher, conditional probability (GCSE)",
+       "vi": "Biến cố kết hợp, sơ đồ cây, biến cố độc lập và, ở mức Higher, xác suất có điều kiện (GCSE)",
+       "lessons": [
+        "union-intersection-events",
+        "multiplication-rule",
+        "conditional-probability-intro",
+        "gcse-probability"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Statistics",
+     "vi": "Thống kê",
+     "items": [
+      {
+       "en": "Tables, bar charts, pie charts and line graphs (KS2–KS3)",
+       "vi": "Bảng số liệu, biểu đồ cột, biểu đồ hình quạt và biểu đồ đoạn thẳng (KS2–KS3)",
+       "lessons": [
+        "data-tables",
+        "g4-bar-charts",
+        "g5-pie-charts",
+        "line-graphs",
+        "analysing-charts"
+       ]
+      },
+      {
+       "en": "Mean, median, mode and range, including from frequency tables (KS2–GCSE)",
+       "vi": "Số trung bình, trung vị, mốt và khoảng biến thiên, kể cả khi tính từ bảng tần số (KS2–GCSE)",
+       "lessons": [
+        "finding-the-mean",
+        "central-tendency",
+        "grouped-central-tendency",
+        "gcse-statistics"
+       ]
+      },
+      {
+       "en": "Scatter graphs, correlation, lines of best fit and two-way tables (KS3–GCSE)",
+       "vi": "Biểu đồ phân tán, tương quan, đường xu hướng và bảng hai chiều (KS3–GCSE)",
+       "lessons": [
+        "scatter-plots-two-way-tables",
+        "apstats-two-variable-regression",
+        "gcse-statistics"
+       ]
+      },
+      {
+       "en": "Populations and samples, and how a random sample can estimate a population (GCSE)",
+       "vi": "Tổng thể và mẫu, và cách một mẫu ngẫu nhiên giúp ước lượng cả tổng thể (GCSE)",
+       "lessons": [
+        "data-collection",
+        "random-samples",
+        "apstats-collecting-data"
+       ]
+      },
+      {
+       "en": "Cumulative frequency, box plots and histograms with unequal class widths (GCSE Higher)",
+       "vi": "Tần số tích lũy, biểu đồ hộp và biểu đồ tần số với các nhóm có độ rộng khác nhau (GCSE, mức Higher)",
+       "lessons": [
+        "grouped-frequency-tables",
+        "grouped-range-iqr",
+        "gcse-statistics"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "en": "Year N in England lines up roughly with Lemonmath grade N − 1, so Year 7 matches grade 6 and Year 11 matches grade 10. Some topics sit elsewhere here, though: vectors and the sine and cosine rules are in grade 10, sequences in grade 11, and standard form and scatter graphs have their own extension lessons.",
+     "vi": "Year N ở Anh gần tương ứng với lớp N − 1 trên Lemonmath, tức là Year 7 ứng với lớp 6 và Year 11 ứng với lớp 10. Tuy vậy, có vài chủ đề lại nằm ở chỗ khác: vectơ, định lí sin và định lí côsin học ở lớp 10, dãy số ở lớp 11, còn dạng chuẩn hay biểu đồ phân tán thì có bài mở rộng riêng."
+    },
+    {
+     "en": "Rows marked Higher are for the Higher tier only; if you are taking Foundation, spend that time making number, ratio and percentages really secure, because they carry a big share of the Foundation papers.",
+     "vi": "Những dòng có ghi mức Higher chỉ dành cho đề Higher; nếu bạn thi mức Foundation, hãy dành khoảng thời gian ấy để làm thật vững phần số, tỉ số và phần trăm, vì đây là những mảng chiếm phần lớn trong đề Foundation."
+    },
+    {
+     "en": "Paper 1 is taken without a calculator, so keep a few minutes a day for written and mental arithmetic, and for times tables if you are in Key Stage 2.",
+     "vi": "Vì Bài 1 không được dùng máy tính, mỗi ngày bạn hãy dành vài phút luyện tính viết và tính nhẩm, còn nếu bạn đang ở Key Stage 2 thì ôn thêm cả bảng nhân nữa nhé."
+    },
+    {
+     "en": "When you practise, write every step the way Lemonmath's worked solutions do, not only the final answer; clear working makes it much easier to spot exactly where a slip crept in.",
+     "vi": "Khi luyện tập, bạn hãy viết đủ từng bước như lời giải mẫu trên Lemonmath, chứ đừng chỉ ghi mỗi đáp số; một bài trình bày rõ ràng sẽ giúp bạn nhận ra ngay chỗ mình lỡ tay tính nhầm."
+    }
+   ],
+   "sources": [
+    {
+     "name": "GOV.UK – The national curriculum: key stages and assessments",
+     "url": "https://www.gov.uk/national-curriculum"
+    },
+    {
+     "name": "GOV.UK – National curriculum in England: mathematics programmes of study",
+     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+    },
+    {
+     "name": "GOV.UK – Multiplication tables check: information for parents",
+     "url": "https://gov.uk/government/publications/multiplication-tables-check-information-for-parents/multiplication-tables-check-information-for-parents-text-version--2"
+    },
+    {
+     "name": "GOV.UK – 2027 key stage 2 assessment and reporting arrangements",
+     "url": "https://www.gov.uk/government/publications/key-stage-2-assessment-and-reporting-arrangements-ara/2027-key-stage-2-assessment-and-reporting-arrangements"
+    },
+    {
+     "name": "GOV.UK – 2027 key stage 2 national curriculum tests: information for parents",
+     "url": "https://www.gov.uk/government/publications/key-stage-2-national-curriculum-tests-and-results-information-for-parents/2027-key-stage-2-national-curriculum-tests-information-for-parents"
+    },
+    {
+     "name": "GOV.UK – Key stage 1 and key stage 2 test dates",
+     "url": "https://www.gov.uk/guidance/key-stage-1-and-key-stage-2-test-dates"
+    },
+    {
+     "name": "AQA – GCSE Mathematics (8300) specification at a glance",
+     "url": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification/specification-at-a-glance"
+    },
+    {
+     "name": "AQA – GCSE Mathematics (8300) scheme of assessment",
+     "url": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification/scheme-of-assessment"
+    },
+    {
+     "name": "Pearson Edexcel – GCSE (9–1) Mathematics (1MA1) specification",
+     "url": "https://qualifications.pearson.com/content/dam/pdf/GCSE/mathematics/2015/specification-and-sample-assesment/gcse-maths-2015-specification.pdf"
+    }
+   ],
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "usa-high-school",
+   "en": {
+    "title": "Learn with Lemonmath if you study in a US high school",
+    "lead": "If you are taking Algebra 1, Geometry, Algebra 2 or Precalculus in an American high school, Lemonmath can be a patient study partner for the nights when a new idea needs a second look. Below, each course is broken into the topics you will usually meet, and every topic is matched with lessons that explain it step by step, with worked examples and exercises you can check straight away. Whether you are catching up on last year or getting ready for the SAT, the ACT or an AP exam, one small topic at a time is all it takes to keep moving.",
+    "exam": "This guide follows the Common Core high school standards as they are usually taught in four courses (Algebra 1, Geometry, Algebra 2 and Precalculus), with links to Lemonmath's SAT, ACT, AP Precalculus and AP Calculus lessons."
+   },
+   "vi": {
+    "title": "Học cùng Lemonmath khi bạn học trung học phổ thông ở Mỹ",
+    "lead": "Nếu bạn đang học Algebra 1, Geometry, Algebra 2 hay Precalculus ở một trường trung học Mỹ, Lemonmath mong được làm người bạn học kiên nhẫn trong những buổi tối mà một ý tưởng mới cần được xem lại thêm một lần. Ở bên dưới, mỗi môn học được chia thành những chủ đề bạn thường gặp, và mỗi chủ đề đều được nối với những bài học giảng giải từng bước, có ví dụ giải mẫu và bài tập để bạn tự kiểm tra ngay. Dù bạn đang bù lại phần của năm trước hay chuẩn bị cho SAT, ACT hoặc một kì thi AP, chỉ cần mỗi lần học chắc một chủ đề nhỏ, bạn sẽ luôn tiến lên phía trước.",
+    "exam": "Hướng dẫn này bám theo chuẩn Common Core bậc trung học phổ thông theo cách các trường thường dạy trong bốn môn (Algebra 1, Geometry, Algebra 2 và Precalculus), kèm liên kết đến các bài SAT, ACT, AP Precalculus và AP Calculus trên Lemonmath."
+   },
+   "facts": [
+    {
+     "en": "High school in the United States is grades 9 to 12; US education statistics pair these grades with ages 14 to 17.",
+     "vi": "Trung học phổ thông ở Mỹ (high school) gồm các lớp 9 đến 12; số liệu thống kê giáo dục của Mỹ xếp các lớp này tương ứng với lứa tuổi từ 14 đến 17."
+    },
+    {
+     "en": "The Common Core high school standards are written by conceptual category rather than by course: Number and Quantity, Algebra, Functions, Modeling, Geometry, and Statistics and Probability.",
+     "vi": "Chuẩn Common Core bậc trung học phổ thông được viết theo mạch nội dung chứ không theo từng môn học: Số và Đại lượng, Đại số, Hàm số, Mô hình hóa, Hình học, Thống kê và Xác suất."
+    },
+    {
+     "en": "A common order is Algebra 1, Geometry and Algebra 2 (the traditional pathway), often followed by Precalculus and then Calculus. Some students take Algebra 1 already in grade 8, and some schools use an integrated pathway called Mathematics I, II and III instead.",
+     "vi": "Thứ tự thường gặp là Algebra 1, Geometry rồi Algebra 2 (lộ trình truyền thống), sau đó thường là Precalculus và Calculus. Có những bạn học Algebra 1 ngay từ lớp 8, và cũng có trường dùng lộ trình tích hợp, gọi là Mathematics I, II và III."
+    },
+    {
+     "en": "The Common Core course pathways are models, not mandates, so course names, content and order vary from state to state and between school districts.",
+     "vi": "Các lộ trình môn học của Common Core chỉ là mô hình tham khảo, không phải quy định bắt buộc, vì vậy tên môn, nội dung và thứ tự học có thể khác nhau giữa các bang và giữa các khu học chánh."
+    },
+    {
+     "en": "The SAT Math section has 44 questions in 70 minutes: about 35% Algebra, 35% Advanced Math, 15% Problem-Solving and Data Analysis and 15% Geometry and Trigonometry.",
+     "vi": "Phần Toán của SAT có 44 câu trong 70 phút: khoảng 35% Đại số (Algebra), 35% Toán nâng cao (Advanced Math), 15% Giải quyết vấn đề và Phân tích dữ liệu, 15% Hình học và Lượng giác."
+    },
+    {
+     "en": "On the enhanced ACT, the mathematics test has 45 questions in 50 minutes; the Composite score comes from English, math and reading, and science is optional.",
+     "vi": "Ở bài thi ACT phiên bản mới (enhanced ACT), phần Toán có 45 câu trong 50 phút; điểm tổng (Composite) được tính từ tiếng Anh, Toán và Đọc hiểu, còn môn Khoa học là tự chọn."
+    },
+    {
+     "en": "AP Precalculus expects introductory algebra and geometry; its exam lasts 2 hours 55 minutes and covers Units 1 to 3 (Unit 4 is taught but not examined). The 2027 exam is on Tuesday 11 May.",
+     "vi": "AP Precalculus đòi hỏi bạn đã học qua đại số và hình học cơ bản; bài thi dài 2 giờ 55 phút và kiểm tra Unit 1 đến Unit 3 (Unit 4 có trong khóa học nhưng không thi). Kì thi năm 2027 diễn ra vào thứ Ba 11/5."
+    },
+    {
+     "en": "AP Calculus AB and BC expect algebra, geometry, trigonometry, analytic geometry and elementary functions, and BC builds on the ideas of AB. The AB exam lasts 3 hours 10 minutes, and both 2027 exams are on Monday 10 May.",
+     "vi": "AP Calculus AB và BC đòi hỏi nền tảng về đại số, hình học, lượng giác, hình học giải tích và các hàm số sơ cấp, trong đó BC xây dựng tiếp trên những ý tưởng của AB. Bài thi AB dài 3 giờ 10 phút, và cả hai kì thi năm 2027 đều diễn ra vào thứ Hai 10/5."
+    }
+   ],
+   "sections": [
+    {
+     "en": "Algebra 1",
+     "vi": "Algebra 1 (Đại số 1)",
+     "items": [
+      {
+       "en": "Real numbers, exponents and radicals, and working with units and quantities",
+       "vi": "Số thực, lũy thừa và căn thức, làm việc với đơn vị và đại lượng",
+       "lessons": [
+        "powers-of-rational-numbers",
+        "set-of-real-numbers",
+        "square-roots-radicals",
+        "simplifying-root-expressions",
+        "act-number-quantity"
+       ]
+      },
+      {
+       "en": "Polynomials: adding, subtracting, multiplying and factoring, and writing equivalent expressions",
+       "vi": "Đa thức: cộng, trừ, nhân, phân tích thành nhân tử và viết các biểu thức tương đương",
+       "lessons": [
+        "g7-add-subtract-polynomials",
+        "g8-multiplying-polynomials",
+        "squares-identities",
+        "factorising-polynomials",
+        "sat-equivalent-expressions"
+       ]
+      },
+      {
+       "en": "Linear equations and inequalities in one variable, and rearranging formulas",
+       "vi": "Phương trình và bất phương trình bậc nhất một ẩn, biến đổi công thức",
+       "lessons": [
+        "linear-equations-one-unknown",
+        "equations-reducible-to-linear",
+        "linear-inequalities-one-unknown",
+        "sat-linear-equations-systems"
+       ]
+      },
+      {
+       "en": "Systems of linear equations and inequalities, solved algebraically and by graphing",
+       "vi": "Hệ phương trình và hệ bất phương trình bậc nhất, giải bằng đại số và bằng đồ thị",
+       "lessons": [
+        "simultaneous-equations-intro",
+        "solving-simultaneous-equations",
+        "simultaneous-equation-problems",
+        "systems-linear-inequalities"
+       ]
+      },
+      {
+       "en": "Functions: notation, domain and range, and reading graphs",
+       "vi": "Hàm số: kí hiệu, tập xác định, tập giá trị và cách đọc đồ thị",
+       "lessons": [
+        "intro-functions-graphs",
+        "functions",
+        "act-algebra-functions"
+       ]
+      },
+      {
+       "en": "Linear functions, slope and modeling with lines",
+       "vi": "Hàm số bậc nhất, hệ số góc (slope) và mô hình hóa bằng đường thẳng",
+       "lessons": [
+        "linear-functions-graphs",
+        "gradient-of-a-line",
+        "sat-linear-functions-inequalities"
+       ]
+      },
+      {
+       "en": "Quadratic functions and equations: graphs, factoring, completing the square and the quadratic formula",
+       "vi": "Hàm số và phương trình bậc hai: đồ thị, phân tích nhân tử, phương pháp bình phương và công thức nghiệm",
+       "lessons": [
+        "function-y-equals-ax2",
+        "quadratic-equations",
+        "quadratic-function",
+        "sat-quadratics-nonlinear"
+       ]
+      },
+      {
+       "en": "Exponential growth and decay, compared with linear change",
+       "vi": "Tăng trưởng và suy giảm theo hàm mũ, so sánh với sự thay đổi tuyến tính",
+       "lessons": [
+        "geometric-progressions",
+        "sat-exponential-functions",
+        "apprecalc-sequences-exponentials"
+       ]
+      },
+      {
+       "en": "Describing data: center and spread, scatter plots, lines of fit and two-way tables",
+       "vi": "Mô tả dữ liệu: số đo xu thế trung tâm và độ phân tán, biểu đồ phân tán, đường xu hướng và bảng hai chiều",
+       "lessons": [
+        "central-tendency",
+        "dispersion",
+        "scatter-plots-two-way-tables",
+        "sat-statistics-probability"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Geometry",
+     "vi": "Geometry (Hình học)",
+     "items": [
+      {
+       "en": "Angles, parallel lines and writing geometric proofs",
+       "vi": "Góc, đường thẳng song song và cách viết chứng minh hình học",
+       "lessons": [
+        "angle-pairs-bisectors",
+        "identifying-parallel-lines",
+        "theorems-and-proofs",
+        "statements"
+       ]
+      },
+      {
+       "en": "Rigid motions on the coordinate plane and triangle congruence",
+       "vi": "Phép dời hình trên mặt phẳng tọa độ và tam giác bằng nhau",
+       "lessons": [
+        "coordinate-transformations",
+        "congruent-triangles-sss",
+        "congruence-sas-asa",
+        "right-triangle-congruence"
+       ]
+      },
+      {
+       "en": "Theorems about triangles and quadrilaterals: isosceles triangles, midsegments and parallelograms",
+       "vi": "Các định lí về tam giác và tứ giác: tam giác cân, đường trung bình và hình bình hành",
+       "lessons": [
+        "isosceles-perpendicular-bisector",
+        "triangle-midline",
+        "parallelograms",
+        "rhombuses-and-squares"
+       ]
+      },
+      {
+       "en": "Similarity, dilations and proportional segments",
+       "vi": "Đồng dạng, phép vị tự và các đoạn thẳng tỉ lệ",
+       "lessons": [
+        "thales-theorem-triangle",
+        "similar-triangles",
+        "triangle-similarity-conditions",
+        "similar-shapes"
+       ]
+      },
+      {
+       "en": "The Pythagorean theorem, right-triangle trigonometry and the laws of sines and cosines",
+       "vi": "Định lí Pythagore, lượng giác trong tam giác vuông, định lí sin và định lí côsin",
+       "lessons": [
+        "pythagoras-theorem",
+        "acute-angle-trig-ratios",
+        "right-triangle-side-angle-relations",
+        "triangle-relations",
+        "sat-triangles-trig-circles"
+       ]
+      },
+      {
+       "en": "Circles: chords, inscribed angles, tangents, arc length and sector area",
+       "vi": "Đường tròn: dây cung, góc nội tiếp, tiếp tuyến, độ dài cung và diện tích hình quạt",
+       "lessons": [
+        "arcs-and-chords",
+        "inscribed-angles",
+        "line-circle-positions",
+        "cyclic-quadrilaterals",
+        "arc-length-sector-area"
+       ]
+      },
+      {
+       "en": "Coordinate geometry: distance, slopes of parallel and perpendicular lines, and the equation of a circle",
+       "vi": "Hình học tọa độ: khoảng cách, hệ số góc của đường thẳng song song và vuông góc, phương trình đường tròn",
+       "lessons": [
+        "equation-of-a-line",
+        "lines-angles-distances",
+        "circles",
+        "act-geometry"
+       ]
+      },
+      {
+       "en": "Solids: cross-sections, volume and surface area of prisms, cylinders, pyramids, cones and spheres",
+       "vi": "Hình khối: mặt cắt, thể tích và diện tích bề mặt của lăng trụ, hình trụ, hình chóp, hình nón và hình cầu",
+       "lessons": [
+        "cross-sections-of-solids",
+        "cylinders-and-cones",
+        "spheres",
+        "volumes",
+        "sat-area-volume-lines-angles"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Algebra 2",
+     "vi": "Algebra 2 (Đại số 2)",
+     "items": [
+      {
+       "en": "Polynomial division, identities, the binomial theorem and the zeros of polynomials",
+       "vi": "Chia đa thức, các hằng đẳng thức, nhị thức Newton và nghiệm của đa thức",
+       "lessons": [
+        "dividing-polynomials",
+        "cubes-of-sums-differences",
+        "binomial-theorem",
+        "apprecalc-rates-polynomials"
+       ]
+      },
+      {
+       "en": "Rational expressions and equations",
+       "vi": "Biểu thức hữu tỉ (phân thức) và phương trình chứa ẩn ở mẫu",
+       "lessons": [
+        "intro-algebraic-fractions",
+        "add-subtract-algebraic-fractions",
+        "multiply-divide-algebraic-fractions",
+        "apprecalc-rational-transformations"
+       ]
+      },
+      {
+       "en": "Rational exponents and radical equations",
+       "vi": "Lũy thừa với số mũ hữu tỉ và phương trình chứa căn",
+       "lessons": [
+        "real-exponents",
+        "simplifying-root-expressions",
+        "equations-reducible-quadratic"
+       ]
+      },
+      {
+       "en": "Complex numbers and quadratic equations with no real solutions",
+       "vi": "Số phức và phương trình bậc hai không có nghiệm thực",
+       "lessons": [
+        "quadratic-equations",
+        "sign-of-quadratic",
+        "ibaa-hl-complex-proof"
+       ]
+      },
+      {
+       "en": "Families of functions, transformations of graphs and inverse functions",
+       "vi": "Các họ hàm số, phép biến đổi đồ thị và hàm số ngược",
+       "lessons": [
+        "functions",
+        "quadratic-function",
+        "ibaa-functions",
+        "apprecalc-rational-transformations"
+       ]
+      },
+      {
+       "en": "Exponential and logarithmic functions and equations",
+       "vi": "Hàm số mũ, hàm số lôgarit và phương trình mũ, lôgarit",
+       "lessons": [
+        "logarithms",
+        "exp-log-functions",
+        "exp-log-equations",
+        "apprecalc-logarithms-semilog"
+       ]
+      },
+      {
+       "en": "Arithmetic and geometric sequences and series",
+       "vi": "Cấp số cộng, cấp số nhân và tổng của chúng",
+       "lessons": [
+        "sequences-intro",
+        "arithmetic-progressions",
+        "geometric-progressions",
+        "apprecalc-sequences-exponentials"
+       ]
+      },
+      {
+       "en": "Trigonometric functions on the unit circle, radians and their graphs",
+       "vi": "Hàm số lượng giác trên đường tròn đơn vị, đơn vị radian và đồ thị",
+       "lessons": [
+        "angle-trig-values",
+        "trig-function-graphs",
+        "apprecalc-trig-functions-modelling"
+       ]
+      },
+      {
+       "en": "Counting, conditional probability and independence",
+       "vi": "Quy tắc đếm, xác suất có điều kiện và tính độc lập",
+       "lessons": [
+        "counting-rules",
+        "permutations-combinations",
+        "multiplication-rule",
+        "conditional-probability-intro"
+       ]
+      },
+      {
+       "en": "Samples, experiments, standard deviation and the normal model",
+       "vi": "Mẫu, thí nghiệm, độ lệch chuẩn và mô hình phân phối chuẩn",
+       "lessons": [
+        "random-samples",
+        "grouped-variance-sd",
+        "apstats-collecting-data",
+        "apstats-sampling-distributions"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Precalculus",
+     "vi": "Precalculus (Tiền giải tích)",
+     "items": [
+      {
+       "en": "Polynomial and rational functions, rates of change and asymptotes",
+       "vi": "Hàm đa thức, hàm phân thức, tốc độ thay đổi và đường tiệm cận",
+       "lessons": [
+        "apprecalc-rates-polynomials",
+        "apprecalc-rational-transformations",
+        "asymptotes"
+       ]
+      },
+      {
+       "en": "Exponential and logarithmic models and semi-log plots",
+       "vi": "Mô hình hàm mũ, hàm lôgarit và đồ thị nửa lôgarit",
+       "lessons": [
+        "exp-log-functions",
+        "apprecalc-sequences-exponentials",
+        "apprecalc-logarithms-semilog"
+       ]
+      },
+      {
+       "en": "Trigonometric identities and equations",
+       "vi": "Công thức lượng giác và phương trình lượng giác",
+       "lessons": [
+        "trig-formulas",
+        "basic-trig-equations",
+        "apprecalc-trig-equations-polar"
+       ]
+      },
+      {
+       "en": "Periodic models and polar functions",
+       "vi": "Mô hình tuần hoàn và hàm số trong tọa độ cực",
+       "lessons": [
+        "trig-function-graphs",
+        "apprecalc-trig-functions-modelling",
+        "apprecalc-trig-equations-polar"
+       ]
+      },
+      {
+       "en": "Vectors and matrices",
+       "vi": "Vectơ và ma trận",
+       "lessons": [
+        "vector-basics",
+        "vectors-in-coordinates",
+        "dot-product",
+        "ibai-hl-matrices-graphs"
+       ]
+      },
+      {
+       "en": "Conic sections",
+       "vi": "Ba đường conic",
+       "lessons": [
+        "circles",
+        "conic-sections"
+       ]
+      },
+      {
+       "en": "Limits and continuity, a first step toward calculus",
+       "vi": "Giới hạn và tính liên tục, bước đầu tiên hướng tới giải tích",
+       "lessons": [
+        "sequence-limits",
+        "function-limits",
+        "continuity",
+        "apcalc-limits-continuity"
+       ]
+      }
+     ]
+    },
+    {
+     "en": "Tests and next courses",
+     "vi": "Các kì thi và môn học tiếp theo",
+     "items": [
+      {
+       "en": "SAT Math: what it tests, strategies and full practice tests",
+       "vi": "Toán SAT: nội dung kiểm tra, chiến thuật và đề luyện đầy đủ",
+       "lessons": [
+        "sat-overview",
+        "sat-desmos-strategies",
+        "sat-practice-test-1"
+       ]
+      },
+      {
+       "en": "ACT Math: what it tests, topic revision and practice tests",
+       "vi": "Toán ACT: nội dung kiểm tra, ôn theo chủ đề và đề luyện",
+       "lessons": [
+        "act-overview",
+        "act-modelling-integrating",
+        "act-practice-test-1"
+       ]
+      },
+      {
+       "en": "AP Precalculus and AP Calculus: course guides and practice exams",
+       "vi": "AP Precalculus và AP Calculus: hướng dẫn môn học và đề luyện",
+       "lessons": [
+        "apprecalc-overview",
+        "apprecalc-practice-exam-1",
+        "apcalc-overview",
+        "apcalc-diagnostic"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "en": "Lemonmath follows Vietnam's curriculum, so its grade numbers will not match your courses exactly. Algebra 1 ideas sit mostly in grades 8 and 9, Geometry in grades 7 to 9, trigonometry beyond right triangles in grades 10 and 11, and exponential functions and sequences in grade 11; the links above take you straight to them.",
+     "vi": "Vì Lemonmath theo chương trình Việt Nam, số lớp trên trang sẽ không khớp hẳn với các môn bạn đang học. Kiến thức Algebra 1 phần lớn nằm ở lớp 8 và lớp 9, Geometry ở lớp 7 đến lớp 9, lượng giác ngoài tam giác vuông ở lớp 10 và lớp 11, còn hàm số mũ và dãy số ở lớp 11; các liên kết ở trên sẽ đưa bạn đến thẳng những bài ấy."
+    },
+    {
+     "en": "For grades K to 8, Lemonmath has a separate table that matches each Common Core standard code with lessons: open the US Common Core map (K–8) from the Find your level page.",
+     "vi": "Với các lớp từ mẫu giáo (K) đến lớp 8, Lemonmath có một bảng riêng nối từng mã chuẩn Common Core với các bài học: bạn mở trang Chuẩn Common Core của Mỹ (K–8) từ trang Tìm lớp phù hợp nhé."
+    },
+    {
+     "en": "Lemonmath's English pages use British words in places: gradient for slope, factorise for factor, trapezium for trapezoid; the Maths glossary lists pairs like these.",
+     "vi": "Trang tiếng Anh của Lemonmath có chỗ dùng từ kiểu Anh: gradient thay cho slope, factorise thay cho factor, trapezium thay cho trapezoid; trang Từ điển toán có ghi những cặp từ như thế."
+    },
+    {
+     "en": "SAT Math gives you about 1 minute 35 seconds per question and ACT math about 67 seconds, so once a topic feels solid, practise a few questions against the clock.",
+     "vi": "SAT Toán cho bạn khoảng 1 phút 35 giây mỗi câu, còn ACT Toán chỉ khoảng 67 giây, nên khi một chủ đề đã thật vững, bạn hãy thử luyện vài câu có bấm giờ."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Common Core State Standards for Mathematics (corestandards.org)",
+     "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf"
+    },
+    {
+     "name": "Oregon Department of Education – Common Core Appendix A: Designing high school mathematics courses (model course pathways)",
+     "url": "https://www.oregon.gov/ode/educator-resources/standards/mathematics/Documents/math-appendix-a-model-course-pathways.pdf"
+    },
+    {
+     "name": "NCES Digest of Education Statistics – Table 201.20 (grades 9 through 12 and ages 14 to 17)",
+     "url": "https://nces.ed.gov/programs/digest/d21/tables/dt21_201.20.asp"
+    },
+    {
+     "name": "College Board SAT Suite – Math alignment",
+     "url": "https://satsuite.collegeboard.org/k12-educators/about/alignment/math"
+    },
+    {
+     "name": "ACT – Enhanced ACT K–12 FAQs",
+     "url": "https://www.act.org/content/act/en/products-and-services/the-act-educator/the-act-test/enhancements-k12/faqs.html"
+    },
+    {
+     "name": "College Board – AP Precalculus",
+     "url": "https://apstudents.collegeboard.org/courses/ap-precalculus"
+    },
+    {
+     "name": "College Board – AP Precalculus exam",
+     "url": "https://apstudents.collegeboard.org/courses/ap-precalculus/assessment"
+    },
+    {
+     "name": "College Board – AP Calculus AB",
+     "url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab"
+    },
+    {
+     "name": "College Board – AP Calculus AB exam",
+     "url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab/assessment"
+    },
+    {
+     "name": "College Board – AP Calculus BC",
+     "url": "https://apstudents.collegeboard.org/courses/ap-calculus-bc"
+    }
+   ],
+   "checked": "2026-12-23"
   }
  ]
 }

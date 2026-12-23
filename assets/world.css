@@ -28,3 +28,16 @@
 @media (max-width: 560px) { .world-term { grid-template-columns: 1fr; } }
 @media print { .world-filter, .world-az { display: none; } }
 .world-none { color: var(--muted); font-style: italic; }
+/* plain-English meaning under a glossary word; placement check (23/12/2026) */
+.world-mean { display: block; font-weight: 400; font-size: .92em; color: var(--muted); }
+.world-quiz { margin: 1.2rem 0 1.6rem; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; }
+.world-quiz ol { padding-left: 1.4em; }
+.world-quiz li { margin: .7em 0; }
+.world-quiz li > p { margin: 0 0 .3em; }
+.world-opts { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.world-opts label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.world-q-ans { margin: .3em 0 0; font-size: .95em; }
+.world-q-ok .world-q-ans { color: var(--good, #2e7d32); }
+.world-q-no .world-q-ans { color: var(--bad, #b3261e); }
+.world-quiz-out { font-weight: 600; font-size: 1.05em; }
+.world-banks a { white-space: nowrap; }

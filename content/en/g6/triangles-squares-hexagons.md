@@ -286,7 +286,7 @@ The two diagonals of a rectangle are equal, so
 $$BD=AC=10\ \text{cm}.$$
 
 The diagonals cut each other at their midpoints, so $O$ is the midpoint of $AC$. Hence
-$$OA=AC:2=10:2=5\ (\text{cm}).$$
+$$OA=AC\div2=10\div2=5\ (\text{cm}).$$
 
 So $CD=8$ cm, $DA=6$ cm, $BD=10$ cm and $OA=5$ cm.
 :::
@@ -464,7 +464,7 @@ b) Find the total length of the six sides of the hexagon.
 
 ::solution
 a) The three main diagonals split the regular hexagon into six equilateral triangles, so a main diagonal is twice as long as a side. Hence a side of the hexagon is
-$$10:2=5\ (\text{cm}).$$
+$$10\div2=5\ (\text{cm}).$$
 
 b) A regular hexagon has six equal sides, so the total length of the six sides is
 $$5\cdot6=30\ (\text{cm}).$$
@@ -492,7 +492,7 @@ The two diagonals of a rectangle are equal, so
 $$NQ=MP=13\ \text{cm}.$$
 
 The point $O$ is the midpoint of the diagonal $MP$, so
-$$OM=MP:2=13:2=6.5\ (\text{cm}).$$
+$$OM=MP\div2=13\div2=6.5\ (\text{cm}).$$
 
 So $PQ=12$ cm, $QM=5$ cm, $NQ=13$ cm and $OM=6.5$ cm.
 
@@ -567,11 +567,11 @@ c) a regular hexagon.
 ::solution
 The $48$ cm of wire is shared equally among the sides of the shape.
 
-a) An equilateral triangle has $3$ equal sides, so each side is $48:3=16$ (cm).
+a) An equilateral triangle has $3$ equal sides, so each side is $48\div3=16$ (cm).
 
-b) A square has $4$ equal sides, so each side is $48:4=12$ (cm).
+b) A square has $4$ equal sides, so each side is $48\div4=12$ (cm).
 
-c) A regular hexagon has $6$ equal sides, so each side is $48:6=8$ (cm).
+c) A regular hexagon has $6$ equal sides, so each side is $48\div6=8$ (cm).
 
 So the sides of the equilateral triangle, the square and the regular hexagon are $16$ cm; $12$ cm; $8$ cm long.
 
@@ -664,5 +664,5 @@ A main diagonal is twice as long as a side: $7\cdot2=14$ (cm).
 ::sa TH
 A piece of wire $60$ cm long is bent exactly into a rhombus. How many centimetres long is each side of the rhombus?
 ::key 15
-A rhombus has four equal sides, so each side is $60:4=15$ (cm).
+A rhombus has four equal sides, so each side is $60\div4=15$ (cm).
 :::

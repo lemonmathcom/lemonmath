@@ -446,7 +446,7 @@ img[src*="/img/hinh-hoc-hsg/"] { display: block; max-width: 100%; margin: 12px a
 
 /* ---------- printed lesson (A4): everything needed to study without a computer ---------- */
 .print-answers, .qz-boxes, .ex-write { display: none; }
-@page { size: A4; margin: 7mm 14mm 9mm; }
+@page { size: auto; margin: 7mm 14mm 9mm; }   /* auto: A4 or US Letter, whatever the printer uses */
 @media print {
   html, body { background: #fff !important; color: #000 !important; }
   body { font-size: 10.5pt; line-height: 1.45; }
@@ -2530,3 +2530,4 @@ body:has(.print-lesson) .foot-print { display: none; }
 /* grade pages: "Ages 11–12 · about US Grade 6 …" (tools/world.js, 21/12/2026) */
 .world-line { margin: .25rem 0 0; font-size: .92rem; color: var(--muted); }
 .world-line a { white-space: nowrap; }
+.local-note { margin: .6em 0 1em; padding: 8px 12px; border-left: 3px solid var(--line); font-size: .93em; color: var(--muted); }

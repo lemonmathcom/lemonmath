@@ -288,7 +288,7 @@ a) $61.8+29.3$;
 
 b) $7.9\cdot4.05$;
 
-c) $59.4:3.1$.
+c) $59.4\div3.1$.
 
 ::hint
 **What you need:** round each number to a suitable place so the calculation can be done in your head.
@@ -305,7 +305,7 @@ b) Round to the nearest whole number: $7.9\approx8$ and $4.05\approx4$. Hence
 $$7.9\cdot4.05\approx8\cdot4=32.$$
 
 c) Round the number being divided to the nearest ten and the divisor to the nearest whole number: $59.4\approx60$ and $3.1\approx3$. Hence
-$$59.4:3.1\approx60:3=20.$$
+$$59.4\div3.1\approx60\div3=20.$$
 
 So the results are approximately $91$; $32$; $20$.
 
@@ -370,7 +370,7 @@ A car has to travel $245.6$ km at an average speed of $49.2$ km/h. Estimate how 
 Rounding to the nearest ten: $245.6\approx250$ and $49.2\approx50$.
 
 The time for the journey is approximately
-$$250:50=5\ (\text{hours}).$$
+$$250\div50=5\ (\text{hours}).$$
 
 So the journey takes about $5$ hours.
 
@@ -478,9 +478,9 @@ Round $2.718$ to 2 decimal places.
 The digit to the right of the hundredths place is $8\ge5$, so $2.718\approx2.72$.
 
 ::sa VD
-Round $198.6$ to the nearest ten and $4.97$ to the nearest whole number, then estimate $198.6:4.97$.
+Round $198.6$ to the nearest ten and $4.97$ to the nearest whole number, then estimate $198.6\div4.97$.
 ::key 40
-$198.6\approx200$ and $4.97\approx5$, so $198.6:4.97\approx200:5=40$.
+$198.6\approx200$ and $4.97\approx5$, so $198.6\div4.97\approx200\div5=40$.
 
 ::sa VD
 Hà takes $160$ thousand đồng to the supermarket and picks three items costing $48.5$, $31.2$ and $69.8$ thousand đồng. Before going to the till she rounds each price to the nearest ten and adds in her head. What estimate, in thousand đồng, does she get?

@@ -65,11 +65,11 @@ angle C A D "β"
 angle A C B "β"
 :::
 
-Since $AB\parallel CD$, we have $\angle BAC=\angle DCA$ (alternate angles). Since $AD\parallel BC$, we have $\angle CAD=\angle ACB$ (alternate angles). The two triangles $ABC$ and $CDA$ share $AC$, so $\triangle ABC=\triangle CDA$ (angle - side - angle).
+Since $AB\parallel CD$, we have $\angle BAC=\angle DCA$ (alternate angles). Since $AD\parallel BC$, we have $\angle CAD=\angle ACB$ (alternate angles). The two triangles $ABC$ and $CDA$ share $AC$, so $\triangle ABC\cong\triangle CDA$ (angle - side - angle).
 
 Hence $AB=CD$, $BC=DA$ and $\angle B=\angle D$. Also $\angle A=\angle BAC+\angle CAD=\angle DCA+\angle ACB=\angle C$. These are properties 1 and 2.
 
-Let $O$ be the intersection of $AC$ and $BD$. The two triangles $OAB$ and $OCD$ have $AB=CD$, $\angle OAB=\angle OCD$ (alternate angles, since $AB\parallel CD$) and $\angle OBA=\angle ODC$ (alternate angles). So $\triangle OAB=\triangle OCD$ (angle - side - angle), which gives $OA=OC$ and $OB=OD$. This is property 3.
+Let $O$ be the intersection of $AC$ and $BD$. The two triangles $OAB$ and $OCD$ have $AB=CD$, $\angle OAB=\angle OCD$ (alternate angles, since $AB\parallel CD$) and $\angle OBA=\angle ODC$ (alternate angles). So $\triangle OAB\cong\triangle OCD$ (angle - side - angle), which gives $OA=OC$ and $OB=OD$. This is property 3.
 
 :::diagram The two diagonals meet at the midpoint $O$
 alt: Parallelogram ABCD with the diagonals AC and BD meeting at O; OA equals OC and OB equals OD, with equal segments carrying the same number of tick marks
@@ -98,7 +98,7 @@ A quadrilateral is a parallelogram if it has one of the following:
 5. Diagonals that bisect each other.
 :::
 
-We prove test 2. The quadrilateral $ABCD$ has $AB=CD$ and $AD=BC$. The two triangles $ABC$ and $CDA$ have $AB=CD$, $BC=DA$ and the common side $AC$, so $\triangle ABC=\triangle CDA$ (side - side - side). It follows that $\angle BAC=\angle DCA$, so $AB\parallel CD$, and $\angle BCA=\angle DAC$, so $AD\parallel BC$. Hence $ABCD$ is a parallelogram. The other tests are proved in the practice section.
+We prove test 2. The quadrilateral $ABCD$ has $AB=CD$ and $AD=BC$. The two triangles $ABC$ and $CDA$ have $AB=CD$, $BC=DA$ and the common side $AC$, so $\triangle ABC\cong\triangle CDA$ (side - side - side). It follows that $\angle BAC=\angle DCA$, so $AB\parallel CD$, and $\angle BCA=\angle DAC$, so $AD\parallel BC$. Hence $ABCD$ is a parallelogram. The other tests are proved in the practice section.
 
 ## Examples
 
@@ -154,7 +154,7 @@ Let $ABCD$ be a parallelogram whose diagonals meet at $O$. A line through $O$ me
 - $\angle OAM=\angle OCN$ (alternate angles, since $AB\parallel CD$);
 - $\angle AOM=\angle CON$ (vertically opposite angles).
 
-Hence $\triangle OAM=\triangle OCN$ (angle - side - angle), so $OM=ON$.
+Hence $\triangle OAM\cong\triangle OCN$ (angle - side - angle), so $OM=ON$.
 
 So $OM=ON$.
 :::

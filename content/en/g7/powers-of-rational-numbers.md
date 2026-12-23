@@ -43,7 +43,7 @@ For $x=\dfrac ab$ ($b\neq0$) we have $\left(\dfrac ab\right)^n=\dfrac{a^n}{b^n}$
 A positive base always gives a positive power. A negative base gives a positive power when the exponent is even and a negative power when the exponent is odd.
 :::
 
-Why $x^0=1$? Because, by the rule in the next section, the quotient $x^n:x^n$ must equal $1$, and it must also equal $x^{n-n}=x^0$. The expression $0^0$ has no meaning, which is why we always write $x\neq0$.
+Why $x^0=1$? Because, by the rule in the next section, the quotient $x^n\div x^n$ must equal $1$, and it must also equal $x^{n-n}=x^0$. The expression $0^0$ has no meaning, which is why we always write $x\neq0$.
 
 ## Product and quotient of powers with the same base
 
@@ -57,7 +57,7 @@ Multiplying puts more factors together, so the exponents add; dividing cancels f
 For a rational number $x$ and natural numbers $m$, $n$:
 
 - $x^m\cdot x^n=x^{m+n}$;
-- $x^m:x^n=x^{m-n}$ ($x\neq0$, $m\geq n$).
+- $x^m\div x^n=x^{m-n}$ ($x\neq0$, $m\geq n$).
 :::
 
 ## A power of a power, of a product, of a quotient
@@ -103,7 +103,7 @@ Write each expression as a single power:
 
 a) $\left(\dfrac12\right)^3\cdot\left(\dfrac12\right)^5$;
 
-b) $(-3)^7:(-3)^4$;
+b) $(-3)^7\div(-3)^4$;
 
 c) $\left[\left(\dfrac23\right)^2\right]^3$.
 
@@ -111,7 +111,7 @@ c) $\left[\left(\dfrac23\right)^2\right]^3$.
 
 a) Both powers have the same base $\dfrac12$, so we keep the base and add the exponents: $\left(\dfrac12\right)^3\cdot\left(\dfrac12\right)^5=\left(\dfrac12\right)^{3+5}=\left(\dfrac12\right)^8$.
 
-b) Both powers have the same base $-3$, so we keep the base and subtract the exponents: $(-3)^7:(-3)^4=(-3)^{7-4}=(-3)^3$.
+b) Both powers have the same base $-3$, so we keep the base and subtract the exponents: $(-3)^7\div(-3)^4=(-3)^{7-4}=(-3)^3$.
 
 c) We multiply the two exponents: $\left[\left(\dfrac23\right)^2\right]^3=\left(\dfrac23\right)^{2\cdot3}=\left(\dfrac23\right)^6$.
 
@@ -181,7 +181,7 @@ b) If another tank is built with an edge twice as long, how many times larger is
 
 a) We have $V=\left(\dfrac32\right)^3=\dfrac{3^3}{2^3}=\dfrac{27}{8}$ (m³). In litres: $\dfrac{27}{8}\cdot1000=3375$ (litres).
 
-b) The new edge is $2\cdot\dfrac32=3$ m, so the new volume is $3^3=27$ m³. The ratio of the volumes is $27:\dfrac{27}8=8$.
+b) The new edge is $2\cdot\dfrac32=3$ m, so the new volume is $3^3=27$ m³. The ratio of the volumes is $27\div\dfrac{27}8=8$.
 
 So the tank holds $3375$ litres, and the tank with twice the edge holds $8$ times as much.
 
@@ -234,7 +234,7 @@ So after $3$ years Mrs Hà has $92.61$ million đồng.
 
 - $x^n$ is the product of $n$ factors $x$; $x^1=x$, $x^0=1$ ($x\neq0$); $\left(\dfrac ab\right)^n=\dfrac{a^n}{b^n}$.
 - Negative base: an even exponent gives a positive result and an odd exponent a negative one; $(-2)^2=4$ but $-2^2=-4$.
-- $x^m\cdot x^n=x^{m+n}$ and $x^m:x^n=x^{m-n}$: keep the base, add or subtract the exponents.
+- $x^m\cdot x^n=x^{m+n}$ and $x^m\div x^n=x^{m-n}$: keep the base, add or subtract the exponents.
 - $\left(x^m\right)^n=x^{mn}$, $(xy)^n=x^ny^n$, $\left(\dfrac xy\right)^n=\dfrac{x^n}{y^n}$.
 
 The tank with edges of length $\dfrac32$ m holds $3375$ litres. Doubling every edge multiplies its volume by $2^3=8$. As you check your work against the solutions, look at the sign of each answer and how you raised the numerator and denominator to a power.
@@ -312,14 +312,14 @@ Write each expression as a single power:
 
 a) $\left(\dfrac34\right)^2\cdot\left(\dfrac34\right)^3$;
 
-b) $(-0.5)^6:(-0.5)^2$;
+b) $(-0.5)^6\div(-0.5)^2$;
 
 c) $\left[\left(-\dfrac25\right)^3\right]^2$;
 
-d) $2^3\cdot2^5:2^4$ (then find its value).
+d) $2^3\cdot2^5\div2^4$ (then find its value).
 
 ::hint
-**What you need:** $x^m\cdot x^n=x^{m+n}$; $x^m:x^n=x^{m-n}$; $\left(x^m\right)^n=x^{mn}$.
+**What you need:** $x^m\cdot x^n=x^{m+n}$; $x^m\div x^n=x^{m-n}$; $\left(x^m\right)^n=x^{mn}$.
 
 **Steps:**
 1. Identify the base in each part.
@@ -328,11 +328,11 @@ d) $2^3\cdot2^5:2^4$ (then find its value).
 ::solution
 a) Same base $\dfrac34$: $\left(\dfrac34\right)^2\cdot\left(\dfrac34\right)^3=\left(\dfrac34\right)^{2+3}=\left(\dfrac34\right)^5$.
 
-b) Same base $-0.5$: $(-0.5)^6:(-0.5)^2=(-0.5)^{6-2}=(-0.5)^4$.
+b) Same base $-0.5$: $(-0.5)^6\div(-0.5)^2=(-0.5)^{6-2}=(-0.5)^4$.
 
 c) We multiply the exponents: $\left[\left(-\dfrac25\right)^3\right]^2=\left(-\dfrac25\right)^{3\cdot2}=\left(-\dfrac25\right)^6$.
 
-d) We have $2^3\cdot2^5=2^8$, then $2^8:2^4=2^{8-4}=2^4=16$.
+d) We have $2^3\cdot2^5=2^8$, then $2^8\div2^4=2^{8-4}=2^4=16$.
 
 So the results are $\left(\dfrac34\right)^5$, $(-0.5)^4$, $\left(-\dfrac25\right)^6$ and $2^4=16$.
 
@@ -344,16 +344,16 @@ Calculate quickly:
 
 a) $(0.25)^3\cdot4^3$;
 
-b) $15^5:3^5$;
+b) $15^5\div3^5$;
 
 c) $\left(\dfrac12\right)^3\cdot6^3$.
 
 ::hint
-**What you need:** $x^n\cdot y^n=(xy)^n$ and $x^n:y^n=\left(\dfrac xy\right)^n$ when the two powers have the same exponent.
+**What you need:** $x^n\cdot y^n=(xy)^n$ and $x^n\div y^n=\left(\dfrac xy\right)^n$ when the two powers have the same exponent.
 
 **Steps:**
 1. Part a: what is $0.25\cdot4$?
-2. Part b: what is $15:3$?
+2. Part b: what is $15\div3$?
 3. Part c: what is $\dfrac12\cdot6$?
 
 ::solution
@@ -363,7 +363,7 @@ a) We have
 $$(0.25)^3\cdot4^3=(0.25\cdot4)^3=1^3=1.$$
 
 b) We have
-$$15^5:3^5=(15:3)^5=5^5=3125.$$
+$$15^5\div3^5=(15\div3)^5=5^5=3125.$$
 
 c) We have
 $$\left(\frac12\right)^3\cdot6^3=\left(\frac12\cdot6\right)^3=3^3=27.$$
@@ -564,7 +564,7 @@ A power of a power multiplies the exponents: $3\cdot4=12$. B adds the exponents,
 Decide whether each statement is true or false.
 a) $-2^2=4$.
 b) $\left(\dfrac23\right)^3=\dfrac8{27}$.
-c) $5^6:5^2=5^4$.
+c) $5^6\div5^2=5^4$.
 d) $\left(3^2\right)^3=3^5$.
 ::key F T T F
 a) False: $-2^2=-4$, whereas $(-2)^2=4$. b) True: $\dfrac{2^3}{3^3}=\dfrac8{27}$. c) True: subtract the exponents, $6-2=4$. d) False: multiply the exponents, $\left(3^2\right)^3=3^6$.

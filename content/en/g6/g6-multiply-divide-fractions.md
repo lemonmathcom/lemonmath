@@ -84,13 +84,13 @@ Many students mix these up: the **opposite** makes the sum $0$ (change the sign)
 
 ## Dividing fractions
 
-There is $\dfrac34$ of a litre of water on the table. It is poured into small cups holding $\dfrac18$ of a litre each. How many cups can be filled? We need to work out $\dfrac34:\dfrac18$.
+There is $\dfrac34$ of a litre of water on the table. It is poured into small cups holding $\dfrac18$ of a litre each. How many cups can be filled? We need to work out $\dfrac34\div\dfrac18$.
 
 Think of it like this: $1$ litre fills $8$ cups, so $\dfrac34$ of a litre fills $\dfrac34\cdot8=6$ cups. So dividing by $\dfrac18$ is the same as multiplying by $8$, the reciprocal of $\dfrac18$.
 
 :::theorem Rule for dividing fractions
 To divide a fraction by a non-zero fraction, multiply the first fraction by the **reciprocal** of the divisor:
-$$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}\qquad\left(\dfrac{c}{d}\ne0\right).$$
+$$\dfrac{a}{b}\div\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}\qquad\left(\dfrac{c}{d}\ne0\right).$$
 :::
 
 With this rule, division comes back to multiplication. You do not need to learn anything new; just remember to turn over the **divisor**, not the number being divided.
@@ -147,7 +147,7 @@ Now for reciprocals and division.
 :::example Reciprocals and division
 a) Find the reciprocal of $\dfrac{-3}{7}$ and of $-6$.
 
-b) Work out $\dfrac{2}{3}:\dfrac{-4}{9}$ and $-6:\dfrac{3}{5}$.
+b) Work out $\dfrac{2}{3}\div\dfrac{-4}{9}$ and $-6\div\dfrac{3}{5}$.
 
 **Solution.**
 
@@ -156,8 +156,8 @@ a) The reciprocal of $\dfrac{-3}{7}$ is $\dfrac{7}{-3}=\dfrac{-7}{3}$.
 We have $-6=\dfrac{-6}{1}$, so the reciprocal of $-6$ is $\dfrac{1}{-6}=\dfrac{-1}{6}$.
 
 b) Multiply the first number by the reciprocal of the divisor:
-$$\dfrac{2}{3}:\dfrac{-4}{9}=\dfrac{2}{3}\cdot\dfrac{9}{-4}=\dfrac{2}{3}\cdot\dfrac{-9}{4}=\dfrac{1\cdot(-3)}{1\cdot2}=\dfrac{-3}{2};$$
-$$-6:\dfrac{3}{5}=-6\cdot\dfrac{5}{3}=\dfrac{(-6)\cdot5}{3}=-10.$$
+$$\dfrac{2}{3}\div\dfrac{-4}{9}=\dfrac{2}{3}\cdot\dfrac{9}{-4}=\dfrac{2}{3}\cdot\dfrac{-9}{4}=\dfrac{1\cdot(-3)}{1\cdot2}=\dfrac{-3}{2};$$
+$$-6\div\dfrac{3}{5}=-6\cdot\dfrac{5}{3}=\dfrac{(-6)\cdot5}{3}=-10.$$
 
 So a) $\dfrac{-7}{3}$ and $\dfrac{-1}{6}$; b) $\dfrac{-3}{2}$ and $-10$.
 :::
@@ -172,7 +172,7 @@ A coil of wire is $7\dfrac12$ m long. It is cut into pieces $\dfrac34$ m long. H
 Change the mixed number into a fraction: $7\dfrac{1}{2}=\dfrac{15}{2}$.
 
 The number of pieces is
-$$\dfrac{15}{2}:\dfrac{3}{4}=\dfrac{15}{2}\cdot\dfrac{4}{3}=\dfrac{15\cdot4}{2\cdot3}=\dfrac{60}{6}=10\ (\text{pieces}).$$
+$$\dfrac{15}{2}\div\dfrac{3}{4}=\dfrac{15}{2}\cdot\dfrac{4}{3}=\dfrac{15\cdot4}{2\cdot3}=\dfrac{60}{6}=10\ (\text{pieces}).$$
 
 So there are $10$ pieces of wire.
 :::
@@ -201,7 +201,7 @@ So the car travels $98$ km.
 
 :::warning Common mistakes
 - **Finding a common denominator when multiplying.** **Incorrect** $\dfrac34\cdot\dfrac23=\dfrac{9}{12}\cdot\dfrac{8}{12}=\dfrac{72}{12}$. **Why?** a common denominator is only needed for adding and subtracting; to multiply, multiply numerator by numerator and denominator by denominator. **Correction** $\dfrac34\cdot\dfrac23=\dfrac{6}{12}=\dfrac12$.
-- **Turning over the wrong fraction.** **Incorrect** $\dfrac23:\dfrac{-4}{9}=\dfrac32\cdot\dfrac{-4}{9}$. **Why?** Only the divisor is turned over; the number being divided stays as it is. **Correction** $\dfrac23\cdot\dfrac{9}{-4}=\dfrac{-3}{2}$.
+- **Turning over the wrong fraction.** **Incorrect** $\dfrac23\div\dfrac{-4}{9}=\dfrac32\cdot\dfrac{-4}{9}$. **Why?** Only the divisor is turned over; the number being divided stays as it is. **Correction** $\dfrac23\cdot\dfrac{9}{-4}=\dfrac{-3}{2}$.
 - **Mixing up the reciprocal and the opposite.** **Incorrect** "The reciprocal of $\dfrac{-3}{7}$ is $\dfrac37$." **Why?** $\dfrac{-3}{7}\cdot\dfrac37=\dfrac{-9}{49}\ne1$; $\dfrac37$ is the opposite. **Correction** The reciprocal is $\dfrac{-7}{3}$.
 - **Multiplying both numerator and denominator by the integer.** **Incorrect** $\dfrac{-5}{12}\cdot8=\dfrac{-40}{96}$. **Why?** $8=\dfrac81$, so the denominator is only multiplied by $1$. **Correction** $\dfrac{-5}{12}\cdot8=\dfrac{-40}{12}=\dfrac{-10}{3}$.
 :::
@@ -224,7 +224,7 @@ So the car travels $98$ km.
 - Multiplying: $\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}$; by an integer: $\dfrac{a}{b}\cdot m=\dfrac{a\cdot m}{b}$. Simplify before multiplying.
 - Multiplying fractions is commutative and associative, multiplying by $1$ changes nothing, and it is distributive over addition.
 - The reciprocal of $\dfrac{a}{b}$ ($a\ne0$) is $\dfrac{b}{a}$; the product of two reciprocals is $1$; $0$ has no reciprocal.
-- Dividing means multiplying by the reciprocal of the divisor: $\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$.
+- Dividing means multiplying by the reciprocal of the divisor: $\dfrac{a}{b}\div\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$.
 
 The pane from the opening has area $\dfrac34\cdot\dfrac23=\dfrac12\ \text{m}^2$, exactly $6$ of the $12$ boxes of the square. Keep that picture in mind: it explains why multiplying two fractions less than $1$ gives a result smaller than both. In the next lesson we use multiplication and division to solve [two problems about fractions](lesson:two-fraction-problems).
 
@@ -290,14 +290,14 @@ So the reciprocals are $\dfrac{5}{3}$; $\dfrac{-2}{7}$; $\dfrac{-1}{4}$; $1$.
 :::exercise
 Calculate:
 
-a) $\dfrac{5}{6}:\dfrac{10}{9}$;
+a) $\dfrac{5}{6}\div\dfrac{10}{9}$;
 
-b) $\dfrac{-8}{15}:\dfrac{4}{5}$;
+b) $\dfrac{-8}{15}\div\dfrac{4}{5}$;
 
-c) $\dfrac{3}{4}:(-6)$.
+c) $\dfrac{3}{4}\div(-6)$.
 
 ::hint
-**What you need:** $\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$.
+**What you need:** $\dfrac{a}{b}\div\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$.
 
 **Steps:**
 1. Turn the division into multiplying by the reciprocal of the divisor.
@@ -305,13 +305,13 @@ c) $\dfrac{3}{4}:(-6)$.
 
 ::solution
 a) We have
-$$\dfrac{5}{6}:\dfrac{10}{9}=\dfrac{5}{6}\cdot\dfrac{9}{10}=\dfrac{5\cdot9}{6\cdot10}=\dfrac{1\cdot3}{2\cdot2}=\dfrac{3}{4}.$$
+$$\dfrac{5}{6}\div\dfrac{10}{9}=\dfrac{5}{6}\cdot\dfrac{9}{10}=\dfrac{5\cdot9}{6\cdot10}=\dfrac{1\cdot3}{2\cdot2}=\dfrac{3}{4}.$$
 
 b) We have
-$$\dfrac{-8}{15}:\dfrac{4}{5}=\dfrac{-8}{15}\cdot\dfrac{5}{4}=\dfrac{(-8)\cdot5}{15\cdot4}=\dfrac{(-2)\cdot1}{3\cdot1}=\dfrac{-2}{3}.$$
+$$\dfrac{-8}{15}\div\dfrac{4}{5}=\dfrac{-8}{15}\cdot\dfrac{5}{4}=\dfrac{(-8)\cdot5}{15\cdot4}=\dfrac{(-2)\cdot1}{3\cdot1}=\dfrac{-2}{3}.$$
 
 c) The reciprocal of $-6$ is $\dfrac{-1}{6}$, so
-$$\dfrac{3}{4}:(-6)=\dfrac{3}{4}\cdot\dfrac{-1}{6}=\dfrac{3\cdot(-1)}{4\cdot6}=\dfrac{-3}{24}=\dfrac{-1}{8}.$$
+$$\dfrac{3}{4}\div(-6)=\dfrac{3}{4}\cdot\dfrac{-1}{6}=\dfrac{3\cdot(-1)}{4\cdot6}=\dfrac{-3}{24}=\dfrac{-1}{8}.$$
 
 So the results are $\dfrac{3}{4}$; $\dfrac{-2}{3}$; $\dfrac{-1}{8}$.
 
@@ -349,7 +349,7 @@ Find $x$, given that:
 
 a) $x\cdot\dfrac{3}{4}=\dfrac{-9}{10}$;
 
-b) $\dfrac{2}{3}:x=\dfrac{-4}{9}$.
+b) $\dfrac{2}{3}\div x=\dfrac{-4}{9}$.
 
 ::hint
 **What you need:** an unknown factor equals the product divided by the known factor; the divisor equals the number being divided divided by the quotient.
@@ -360,12 +360,12 @@ b) $\dfrac{2}{3}:x=\dfrac{-4}{9}$.
 
 ::solution
 a) We have $x\cdot\dfrac{3}{4}=\dfrac{-9}{10}$, so
-$$x=\dfrac{-9}{10}:\dfrac{3}{4}=\dfrac{-9}{10}\cdot\dfrac{4}{3}=\dfrac{(-3)\cdot2}{5\cdot1}=\dfrac{-6}{5}.$$
+$$x=\dfrac{-9}{10}\div\dfrac{3}{4}=\dfrac{-9}{10}\cdot\dfrac{4}{3}=\dfrac{(-3)\cdot2}{5\cdot1}=\dfrac{-6}{5}.$$
 
-b) We have $\dfrac{2}{3}:x=\dfrac{-4}{9}$. The divisor equals the number being divided divided by the quotient, so
-$$x=\dfrac{2}{3}:\dfrac{-4}{9}=\dfrac{2}{3}\cdot\dfrac{-9}{4}=\dfrac{1\cdot(-3)}{1\cdot2}=\dfrac{-3}{2}.$$
+b) We have $\dfrac{2}{3}\div x=\dfrac{-4}{9}$. The divisor equals the number being divided divided by the quotient, so
+$$x=\dfrac{2}{3}\div\dfrac{-4}{9}=\dfrac{2}{3}\cdot\dfrac{-9}{4}=\dfrac{1\cdot(-3)}{1\cdot2}=\dfrac{-3}{2}.$$
 
-Check: $\dfrac{-6}{5}\cdot\dfrac34=\dfrac{-18}{20}=\dfrac{-9}{10}$; $\dfrac23:\dfrac{-3}{2}=\dfrac23\cdot\dfrac{-2}{3}=\dfrac{-4}{9}$. Both are correct.
+Check: $\dfrac{-6}{5}\cdot\dfrac34=\dfrac{-18}{20}=\dfrac{-9}{10}$; $\dfrac23\div\dfrac{-3}{2}=\dfrac23\cdot\dfrac{-2}{3}=\dfrac{-4}{9}$. Both are correct.
 
 So a) $x=\dfrac{-6}{5}$; b) $x=\dfrac{-3}{2}$.
 
@@ -431,7 +431,7 @@ A motorbike travels $90$ km in $1\dfrac{1}{2}$ hours. Find its average speed.
 Change the mixed number into a fraction: $1\dfrac{1}{2}=\dfrac{3}{2}$ (hours).
 
 The average speed of the motorbike is
-$$90:\dfrac{3}{2}=90\cdot\dfrac{2}{3}=\dfrac{90\cdot2}{3}=60\ (\text{km/h}).$$
+$$90\div\dfrac{3}{2}=90\cdot\dfrac{2}{3}=\dfrac{90\cdot2}{3}=60\ (\text{km/h}).$$
 
 So the average speed of the motorbike is $60$ km/h.
 
@@ -483,7 +483,7 @@ D. $\dfrac{-5}{8}$.
 $\dfrac{-5}{8}\cdot\dfrac{-8}{5}=1$. A is the opposite; B has the wrong sign; D is the number itself.
 
 ::mc TH
-The value of $\dfrac{4}{5}:\dfrac{2}{15}$ is
+The value of $\dfrac{4}{5}\div\dfrac{2}{15}$ is
 A. $\dfrac{8}{75}$.
 B. $6$.
 C. $\dfrac{1}{6}$.
@@ -504,18 +504,18 @@ $40\cdot\dfrac34=30$ km. A divides instead of multiplying; B multiplies only by 
 Consider the fractions $\dfrac{-2}{3}$ and $\dfrac{3}{2}$. Decide whether each statement is true or false.
 a) The two fractions are reciprocals of each other.
 b) The product of the two fractions is $-1$.
-c) $\dfrac{-2}{3}:\dfrac{3}{2}=\dfrac{-4}{9}$.
+c) $\dfrac{-2}{3}\div\dfrac{3}{2}=\dfrac{-4}{9}$.
 d) $\dfrac{3}{2}\cdot\dfrac{-2}{3}\cdot(-1)=1$.
 ::key F T T T
 a) False: their product is $-1$, not $1$. b) True: $\dfrac{-6}{6}=-1$. c) True: $\dfrac{-2}{3}\cdot\dfrac23=\dfrac{-4}{9}$. d) True: $(-1)\cdot(-1)=1$.
 
 ::sa TH
-Work out $\dfrac{5}{6}:\dfrac{5}{12}$.
+Work out $\dfrac{5}{6}\div\dfrac{5}{12}$.
 ::key 2
 $\dfrac56\cdot\dfrac{12}{5}=\dfrac{12}{6}=2$.
 
 ::sa VD
 A plank $\dfrac{9}{2}$ m long is cut into pieces $\dfrac{3}{4}$ m long. How many pieces are there?
 ::key 6
-$\dfrac92:\dfrac34=\dfrac92\cdot\dfrac43=\dfrac{36}{6}=6$ (pieces).
+$\dfrac92\div\dfrac34=\dfrac92\cdot\dfrac43=\dfrac{36}{6}=6$ (pieces).
 :::

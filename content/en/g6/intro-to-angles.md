@@ -182,7 +182,7 @@ Find the angle between the hour hand and the minute hand at exactly $2$ o'clock,
 
 *Understand.* At an exact hour the minute hand points to $12$ and the hour hand points exactly to the hour. We need the angle between the hands.
 
-*Plan.* A full turn is $360^\circ$ (two straight angles). The clock face is split into $12$ equal gaps, so each gap between two neighbouring numbers is $360^\circ:12=30^\circ$. We count the gaps between the hands and multiply by $30^\circ$.
+*Plan.* A full turn is $360^\circ$ (two straight angles). The clock face is split into $12$ equal gaps, so each gap between two neighbouring numbers is $360^\circ\div12=30^\circ$. We count the gaps between the hands and multiply by $30^\circ$.
 
 *Solve.* At $2$ o'clock there are $2$ gaps between the hands, so the angle is $2\cdot30^\circ=60^\circ$, an acute angle.
 
@@ -368,7 +368,7 @@ So $\widehat{mOn}=140^\circ$.
 In one hour the minute hand turns exactly one full turn, that is, $360^\circ$. Through how many degrees does the minute hand turn in $15$ minutes? In $20$ minutes?
 
 ::hint
-**What you need:** each minute the minute hand turns $360^\circ:60=6^\circ$.
+**What you need:** each minute the minute hand turns $360^\circ\div60=6^\circ$.
 
 **Steps:**
 1. Find the turn in $1$ minute.
@@ -376,7 +376,7 @@ In one hour the minute hand turns exactly one full turn, that is, $360^\circ$. T
 
 ::solution
 In $60$ minutes the minute hand turns $360^\circ$. So in $1$ minute it turns
-$$360^\circ:60=6^\circ.$$
+$$360^\circ\div60=6^\circ.$$
 
 In $15$ minutes it turns $15\cdot6^\circ=90^\circ$.
 
@@ -421,7 +421,7 @@ Find the angle between the hour hand and the minute hand at half past $3$ ($3$:$
 At half past $3$, the minute hand points exactly to $6$.
 
 In $60$ minutes the hour hand moves one gap, that is, $30^\circ$. Thirty minutes after $3$ o'clock, the hour hand has moved past the $3$ by
-$$30^\circ:2=15^\circ,$$
+$$30^\circ\div2=15^\circ,$$
 and lies between the $3$ and the $4$.
 
 From $3$ to $6$ there are $3$ gaps, that is, $3\cdot30^\circ=90^\circ$. The hour hand has moved $15^\circ$ towards the $6$, so the angle between the hands is

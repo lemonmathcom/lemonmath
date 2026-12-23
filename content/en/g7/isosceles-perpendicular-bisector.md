@@ -61,7 +61,7 @@ angle B C A "α"
 - $BM=CM$ (because $M$ is the midpoint of $BC$);
 - $AM$ is a common side.
 
-Hence $\triangle ABM\equiv\triangle ACM$ (SSS). So $\angle B=\angle C$ (corresponding angles). We also get $\angle AMB=\angle AMC$; these angles are adjacent on a straight line, so each is $90^\circ$ and $AM\perp BC$.
+Hence $\triangle ABM\cong\triangle ACM$ (SSS). So $\angle B=\angle C$ (corresponding angles). We also get $\angle AMB=\angle AMC$; these angles are adjacent on a straight line, so each is $90^\circ$ and $AM\perp BC$.
 
 Is the reverse also true? If a triangle has two equal angles, must it be isosceles? This is the **converse**.
 
@@ -89,7 +89,7 @@ angle D A C "β"
 - $AD$ is a common side;
 - $\angle ADB=\angle ADC$, because $\angle ADB=180^\circ-\angle B-\angle BAD$ and $\angle ADC=180^\circ-\angle C-\angle CAD$, with $\angle B=\angle C$ (given) and $\angle BAD=\angle CAD$.
 
-Hence $\triangle ABD\equiv\triangle ACD$ (ASA). So $AB=AC$ (corresponding sides).
+Hence $\triangle ABD\cong\triangle ACD$ (ASA). So $AB=AC$ (corresponding sides).
 
 :::note A theorem and its converse
 The converse of a theorem swaps its hypothesis and its conclusion. A true theorem has a converse that is **not necessarily true**. For example, "vertically opposite angles are equal" is true, but "equal angles are vertically opposite" is false. So every converse needs its own proof. Here both directions for isosceles triangles are true: the **theorem** says "isosceles means equal base angles"; the **converse** says "equal angles mean isosceles".
@@ -177,7 +177,7 @@ Consider triangles $ABD$ and $ACE$. We have:
 - $\angle ABD=\angle ACE$ (shown above);
 - $BD=CE$ (given).
 
-Hence $\triangle ABD\equiv\triangle ACE$ (SAS). So $AD=AE$ (corresponding sides).
+Hence $\triangle ABD\cong\triangle ACE$ (SAS). So $AD=AE$ (corresponding sides).
 
 So triangle $ADE$ is isosceles with apex $A$.
 :::
@@ -235,7 +235,7 @@ label 3.3,3.2 "d"
 - $\angle MIA=\angle MIB$ ($=90^\circ$) (because $d\perp AB$);
 - $MI$ is a common side.
 
-Hence $\triangle MIA\equiv\triangle MIB$ (SAS). So $MA=MB$.
+Hence $\triangle MIA\cong\triangle MIB$ (SAS). So $MA=MB$.
 
 :::theorem The reverse (the converse)
 A point that is equidistant from the two ends of a segment lies on the perpendicular bisector of the segment.
@@ -265,7 +265,7 @@ angle M I B "y"
 - $IA=IB$ (because $I$ is the midpoint of $AB$);
 - $MI$ is a common side.
 
-Hence $\triangle MIA\equiv\triangle MIB$ (SSS). So $\angle MIA=\angle MIB$. These angles are adjacent on a straight line, so each is $90^\circ$. So $MI\perp AB$ at the midpoint $I$, that is, $M$ lies on the perpendicular bisector of $AB$.
+Hence $\triangle MIA\cong\triangle MIB$ (SSS). So $\angle MIA=\angle MIB$. These angles are adjacent on a straight line, so each is $90^\circ$. So $MI\perp AB$ at the midpoint $I$, that is, $M$ lies on the perpendicular bisector of $AB$.
 
 Together the two theorems say: **the perpendicular bisector of $AB$ is exactly the set of all points equidistant from $A$ and $B$.** This answers the opening question: the possible positions of the stake $M$ all lie on one straight line, the perpendicular bisector of $AB$.
 
@@ -444,7 +444,7 @@ Triangle $ABC$ is isosceles with apex $A$, $M$ is the midpoint of $BC$ and $D$ i
 2. Consider triangles $ABD$ and $ACD$.
 
 ::solution
-Consider triangles $ABM$ and $ACM$: $AB=AC$ (given), $BM=CM$ (given) and $AM$ is a common side. So $\triangle ABM\equiv\triangle ACM$ (SSS), giving $\angle BAM=\angle CAM$, that is, $\angle BAD=\angle CAD$.
+Consider triangles $ABM$ and $ACM$: $AB=AC$ (given), $BM=CM$ (given) and $AM$ is a common side. So $\triangle ABM\cong\triangle ACM$ (SSS), giving $\angle BAM=\angle CAM$, that is, $\angle BAD=\angle CAD$.
 
 Consider triangles $ABD$ and $ACD$. We have:
 
@@ -452,7 +452,7 @@ Consider triangles $ABD$ and $ACD$. We have:
 - $\angle BAD=\angle CAD$ (shown above);
 - $AD$ is a common side.
 
-Hence $\triangle ABD\equiv\triangle ACD$ (SAS). So $DB=DC$.
+Hence $\triangle ABD\cong\triangle ACD$ (SAS). So $DB=DC$.
 
 So $DB=DC$.
 
@@ -487,7 +487,7 @@ Consider triangles $ABD$ and $ACE$. We have:
 - $\angle ABD=\angle ACE$ (shown above);
 - $BD=CE$ (given).
 
-Hence $\triangle ABD\equiv\triangle ACE$ (SAS).
+Hence $\triangle ABD\cong\triangle ACE$ (SAS).
 
 So $AD=AE$ (corresponding sides), that is, triangle $ADE$ is isosceles with apex $A$.
 
@@ -514,7 +514,7 @@ Consider triangle $BDC$, right-angled at $D$, and triangle $CEB$, right-angled a
 - $BC$ is a common hypotenuse;
 - $\angle DBC=\angle ECB$ (shown above).
 
-Hence $\triangle BDC\equiv\triangle CEB$ (AAS). So $CD=BE$ (corresponding legs).
+Hence $\triangle BDC\cong\triangle CEB$ (AAS). So $CD=BE$ (corresponding legs).
 
 So $BE=CD$.
 
@@ -595,7 +595,7 @@ b) $AM\perp BC$.
 c) $A$ is equidistant from $B$ and $C$.
 d) $M$ is equidistant from $A$ and $B$.
 ::key T T T F
-a) True: base angles. b) True: $\triangle ABM\equiv\triangle ACM$ gives $\angle AMB=\angle AMC=90^\circ$. c) True: $AB=AC$. d) False: $MB=\dfrac{BC}{2}$ while $MA$ is the height, and in general these lengths are not equal.
+a) True: base angles. b) True: $\triangle ABM\cong\triangle ACM$ gives $\angle AMB=\angle AMC=90^\circ$. c) True: $AB=AC$. d) False: $MB=\dfrac{BC}{2}$ while $MA$ is the height, and in general these lengths are not equal.
 
 ::sa TH
 Triangle $ABC$ is isosceles with apex $A$ and $\angle B=72^\circ$. Find $\angle A$ (in degrees).

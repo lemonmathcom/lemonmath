@@ -185,7 +185,7 @@ $$\frac{AB}{DE}=\frac{AC}{DF}\Rightarrow\frac{1.6}{h}=\frac{2}{7.5}\Rightarrow h
 
 So the tree is $6$ m tall.
 
-*Look back.* Is there another method? At this moment the height is always $\dfrac{1.6}{2}=0.8$ times the length of the shadow, so the tree is $0.8\cdot7.5=6$ m tall, the same answer. Is the result reasonable? The tree's shadow is $7.5:2=3.75$ times Nam's shadow and the tree is $6:1.6=3.75$ times as tall as Nam, so yes. What if the tree's shadow were $9$ m? Then the tree would be $\dfrac{1.6\cdot9}{2}=7.2$ m tall. The method only works if both shadows are measured at the same moment on flat ground.
+*Look back.* Is there another method? At this moment the height is always $\dfrac{1.6}{2}=0.8$ times the length of the shadow, so the tree is $0.8\cdot7.5=6$ m tall, the same answer. Is the result reasonable? The tree's shadow is $7.5\div2=3.75$ times Nam's shadow and the tree is $6\div1.6=3.75$ times as tall as Nam, so yes. What if the tree's shadow were $9$ m? Then the tree would be $\dfrac{1.6\cdot9}{2}=7.2$ m tall. The method only works if both shadows are measured at the same moment on flat ground.
 :::
 
 :::warning Common mistakes

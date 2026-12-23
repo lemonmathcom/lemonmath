@@ -51,7 +51,7 @@ $$b\cdot\dfrac{m}{100}.$$
 
 :::theorem Finding the whole from a percentage of it
 To find a number when $m\%$ of it equals $a$, work out
-$$a:\dfrac{m}{100}.$$
+$$a\div\dfrac{m}{100}.$$
 :::
 
 The question "multiply or divide?" is answered just as in the last lesson: if you know the whole (which matches $100\%$), multiply; if you do not know the whole, divide.
@@ -134,7 +134,7 @@ In a survey, $14$ students chose swimming, which is $35\%$ of the students asked
 **Solution.**
 
 The number of students asked is the whole, which we do not know; $35\%$ of it is $14$. The number of students asked is
-$$14:\dfrac{35}{100}=14\cdot\dfrac{100}{35}=\dfrac{1400}{35}=40\ (\text{students}).$$
+$$14\div\dfrac{35}{100}=14\cdot\dfrac{100}{35}=\dfrac{1400}{35}=40\ (\text{students}).$$
 
 Check: $40\cdot\dfrac{35}{100}=14$, which is correct.
 
@@ -181,7 +181,7 @@ So a) each shop takes off $60$ thousand dong, and the first shop's jacket is che
 :::warning Common mistakes
 - **Not using the same unit.** **Incorrect** the ratio of $3$ m to $75$ cm is $\dfrac{3}{75}=\dfrac{1}{25}$. **Why?** Metres and centimetres are not the same unit. **Correction** $\dfrac{300}{75}=4$.
 - **Forgetting to multiply by $100\%$.** **Incorrect** $3$ as a percentage of $8$ is $0.375\%$. **Why?** $\dfrac38=0.375$ is the ratio; to get a percentage, multiply by $100\%$. **Correction** $37.5\%$.
-- **Multiplying when you should divide.** **Incorrect** "$35\%$ of the students is $14$, so there are $14\cdot\dfrac{35}{100}=4.9$ students." **Why?** The whole is unknown, so we must divide; and $4.9$ students makes no sense. **Correction** $14:\dfrac{35}{100}=40$.
+- **Multiplying when you should divide.** **Incorrect** "$35\%$ of the students is $14$, so there are $14\cdot\dfrac{35}{100}=4.9$ students." **Why?** The whole is unknown, so we must divide; and $4.9$ students makes no sense. **Correction** $14\div\dfrac{35}{100}=40$.
 - **Thinking that going up and then down by the same percentage gets you back.** **Incorrect** up $10\%$ then down $10\%$ returns to the original price. **Why?** The decrease is worked out on the higher price, which is more than the original. **Correction** The final price is $99\%$ of the original (see the Challenge exercise).
 :::
 
@@ -203,7 +203,7 @@ So a) each shop takes off $60$ thousand dong, and the first shop's jacket is che
 - The ratio of $a$ to $b$ ($b\ne0$) is $a:b=\dfrac{a}{b}$; two quantities of the same kind must be in the same unit.
 - $a$ as a percentage of $b$ is $\dfrac{a}{b}\cdot100\%$.
 - $m\%$ of $b$ is $b\cdot\dfrac{m}{100}$ (know the whole: multiply).
-- If $m\%$ of a number is $a$, the number is $a:\dfrac{m}{100}$ (whole unknown: divide).
+- If $m\%$ of a number is $a$, the number is $a\div\dfrac{m}{100}$ (whole unknown: divide).
 - Map scale $T=\dfrac{a}{b}$, where $a$ is the distance on the map and $b$ the real distance, in the same unit.
 
 Both shops take the same amount of money off the price. As a share of the original price, though, one discount is $25\%$ and the other is only about $21.4\%$. Percentages let you compare discounts even when the starting prices differ. Next time you see a sale sign, try working out the percentage discount yourself. For a refresher, see [Two problems about fractions](lesson:two-fraction-problems).
@@ -304,7 +304,7 @@ a) $30\%$ of the number is $21$;
 b) $1.5\%$ of the number is $3$.
 
 ::hint
-**What you need:** if $m\%$ of a number is $a$, the number is $a:\dfrac{m}{100}$.
+**What you need:** if $m\%$ of a number is $a$, the number is $a\div\dfrac{m}{100}$.
 
 **Steps:**
 1. Write the division.
@@ -312,10 +312,10 @@ b) $1.5\%$ of the number is $3$.
 
 ::solution
 a) The number is
-$$21:\dfrac{30}{100}=21\cdot\dfrac{100}{30}=70.$$
+$$21\div\dfrac{30}{100}=21\cdot\dfrac{100}{30}=70.$$
 
 b) The number is
-$$3:\dfrac{1.5}{100}=3\cdot\dfrac{100}{1.5}=\dfrac{300}{1.5}=200.$$
+$$3\div\dfrac{1.5}{100}=3\cdot\dfrac{100}{1.5}=\dfrac{300}{1.5}=200.$$
 
 Check: $70\cdot\dfrac{30}{100}=21$ and $200\cdot\dfrac{1.5}{100}=3$, both correct.
 
@@ -472,7 +472,7 @@ B. $160$.
 C. $65$.
 D. $1000$.
 ::key B
-$40:\dfrac{25}{100}=160$. A multiplies instead of dividing; C adds $40+25$; D multiplies $40\cdot25$.
+$40\div\dfrac{25}{100}=160$. A multiplies instead of dividing; C adds $40+25$; D multiplies $40\cdot25$.
 
 ::tf TH TH TH VD
 A shirt costing $300$ thousand dong is sold at $20\%$ off. Decide whether each statement is true or false.

@@ -102,6 +102,22 @@ How much of the second number will bring the first up to ten?
 Split $7=3+4$. $7+3=10$. $10+4=14$. $7+7=14$.
 :::
 
+## Three numbers in a story
+
+:::example Nam has $3$ red balloons, $8$ blue balloons and $7$ yellow balloons. How many balloons does Nam have altogether?
+Look for two numbers that make $10$. $3+7=10$. Then add the $8$ blue ones: $10+8=18$. Nam has $18$ balloons altogether.
+:::
+
+:::exercise
+A fish tank has $6$ red fish, $9$ yellow fish and $4$ blue fish. How many fish are in the tank altogether?
+
+::hint
+Which two numbers make $10$? Add those first.
+
+::solution
+$6+4=10$. Then $10+9=19$. There are $19$ fish in the tank.
+:::
+
 ## Summary
 
 - Split the second number to make ten first.

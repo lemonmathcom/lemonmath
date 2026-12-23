@@ -211,7 +211,7 @@ A rectangle has an area of $84\ \text{m}^2$ and a length of $12$ m. Find the wid
 **Solution.**
 
 The area equals length times width, so the width equals the area divided by the length:
-$$84:12=7\ (\text{m}).$$
+$$84\div12=7\ (\text{m}).$$
 
 The perimeter of the rectangle is
 $$C=2\cdot(12+7)=2\cdot19=38\ (\text{m}).$$
@@ -239,21 +239,21 @@ The area of one tile is
 $$50\cdot50=2500\ (\text{cm}^2).$$
 
 The number of tiles needed is
-$$240\,000:2500=96\ (\text{tiles}).$$
+$$240\,000\div2500=96\ (\text{tiles}).$$
 
 The cost of the tiles is
 $$96\cdot45=4320\ (\text{thousand dong}).$$
 
 So $96$ tiles are needed, costing $4320$ thousand dong, that is, $4$ million $320$ thousand dong.
 
-*Look back.* Is there another way? Along the length we can fit $600:50=12$ tiles, and along the width $400:50=8$ tiles, making $12\cdot8=96$ tiles. Both ways give the same result.
+*Look back.* Is there another way? Along the length we can fit $600\div50=12$ tiles, and along the width $400\div50=8$ tiles, making $12\cdot8=96$ tiles. Both ways give the same result.
 :::
 
 :::warning Common mistakes
 - **Mixing up perimeter and area.** **Incorrect** "A garden $12$ m long and $8$ m wide needs $96$ m of fencing." **Why?** $96$ is the area ($\text{m}^2$), but a fence runs along the boundary. **Correction** It needs $2\cdot(12+8)=40$ m of fencing.
 - **Finding the area of a parallelogram by multiplying adjacent sides.** **Incorrect** a parallelogram with sides $10$ cm and $6$ cm has $S=10\cdot6=60\ \text{cm}^2$. **Why?** a side must be multiplied by its corresponding height, which is shorter than the slanted side. **Correction** With height $5$ cm, $S=10\cdot5=50\ \text{cm}^2$.
 - **Forgetting to divide by $2$.** **Incorrect** a rhombus with diagonals $8$ cm and $6$ cm has $S=48\ \text{cm}^2$. **Why?** $8\cdot6$ is the area of the surrounding rectangle, and the rhombus is only half of it. **Correction** $S=24\ \text{cm}^2$. The same goes for a trapezium.
-- **Combining measurements in different units.** **Incorrect** the room is $6$ m long, the tile has side $50$ cm, so work out $6:50$. **Why?** Metres and centimetres are not the same unit. **Correction** Change $6\ \text{m}=600\ \text{cm}$ first, then calculate.
+- **Combining measurements in different units.** **Incorrect** the room is $6$ m long, the tile has side $50$ cm, so work out $6\div50$. **Why?** Metres and centimetres are not the same unit. **Correction** Change $6\ \text{m}=600\ \text{cm}$ first, then calculate.
 :::
 
 ## Key terms
@@ -406,7 +406,7 @@ A rectangular garden has a perimeter of $70$ m and a length of $20$ m. Find the 
 
 ::solution
 Half the perimeter of the garden is
-$$70:2=35\ (\text{m}).$$
+$$70\div2=35\ (\text{m}).$$
 
 Half the perimeter equals the length plus the width, so the width is
 $$35-20=15\ (\text{m}).$$
@@ -485,10 +485,10 @@ Nam has a piece of string $40$ cm long. First, Nam bends the string into a recta
 ::solution
 Both shapes have a perimeter equal to the length of the string, that is, $40$ cm.
 
-For the rectangle: half the perimeter is $40:2=20$ (cm), so the width is $20-12=8$ (cm). The area of the rectangle is
+For the rectangle: half the perimeter is $40\div2=20$ (cm), so the width is $20-12=8$ (cm). The area of the rectangle is
 $$12\cdot8=96\ (\text{cm}^2).$$
 
-For the square: the side is $40:4=10$ (cm). The area of the square is
+For the square: the side is $40\div4=10$ (cm). The area of the square is
 $$10\cdot10=100\ (\text{cm}^2).$$
 
 We have $100>96$ and $100-96=4$.
@@ -549,10 +549,10 @@ a) True: $2\cdot(10+6)=32$. b) True: $10\cdot6=60$. c) False: the new area is $2
 ::sa TH
 A rectangle has an area of $72\ \text{cm}^2$ and a length of $9$ cm. How many centimetres is the width of the rectangle?
 ::key 8
-The width equals the area divided by the length: $72:9=8$ (cm).
+The width equals the area divided by the length: $72\div9=8$ (cm).
 
 ::sa VD
 A square garden has a perimeter of $48$ m. How many square metres is the area of the garden?
 ::key 144
-The side of the garden is $48:4=12$ (m), so the area is $12\cdot12=144\ (\text{m}^2)$.
+The side of the garden is $48\div4=12$ (m), so the area is $12\cdot12=144\ (\text{m}^2)$.
 :::

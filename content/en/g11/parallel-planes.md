@@ -264,7 +264,7 @@ Three parallel boards cut two sticks into proportional parts. Hence the $2.4$ m 
 
 The total number of parts is $3+5=8$.
 
-The $1.2$ m stick: each part is $1.2:8=0.15$ m. So the upper part is
+The $1.2$ m stick: each part is $1.2\div8=0.15$ m. So the upper part is
 $$\frac38\cdot1.2=0.45\ \text{(m)},$$
 and the lower part is $1.2-0.45=0.75$ m.
 

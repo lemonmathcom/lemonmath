@@ -89,6 +89,36 @@ Write the hundreds first. Which place does “seventy” fill?
 $2$ hundreds, $7$ tens, $3$ ones. $273=200+70+3$.
 :::
 
+## Add or take away 10 and 100
+
+:::tip Ten more, a hundred more
+Adding $10$ means one more ten, so the tens digit goes up by $1$: $345+10=355$. Adding $100$ means one more hundred, so the hundreds digit goes up by $1$: $345+100=445$. Taking away $10$ or $100$ makes that digit go down by $1$: $345-10=335$ and $345-100=245$. Watch out when the tens digit is $9$: ten tens make a new hundred, so $390+10=400$.
+:::
+
+:::exercise
+Work out in your head.
+
+a) $527+10$
+
+b) $527+100$
+
+c) $527-10$
+
+d) $527-100$
+
+::hint
+Which digit changes: the tens or the hundreds? Does it go up or down by $1$?
+
+::solution
+a) One more ten: $527+10=537$.
+
+b) One more hundred: $527+100=627$.
+
+c) One ten fewer: $527-10=517$.
+
+d) One hundred fewer: $527-100=427$.
+:::
+
 ## Summary
 
 - Write the hundreds, tens and ones from left to right.

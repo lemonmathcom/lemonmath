@@ -22,7 +22,7 @@ Try drawing triangle $ABC$ with $BA=3$ cm, $BC=4$ cm and $\angle B=60^\circ$: dr
 :::theorem The SAS condition (side – angle – side)
 If two sides and the included angle of one triangle are equal to two sides and the included angle of another triangle, then the triangles are congruent.
 
-If $AB=A'B'$, $\angle B=\angle B'$ and $BC=B'C'$, then $\triangle ABC\equiv\triangle A'B'C'$ (SAS).
+If $AB=A'B'$, $\angle B=\angle B'$ and $BC=B'C'$, then $\triangle ABC\cong\triangle A'B'C'$ (SAS).
 :::
 
 :::diagram The SAS condition
@@ -66,7 +66,7 @@ angle M N P "50°"
 :::
 
 :::example Using the SAS condition
-Triangles $ABC$ and $MNP$ have $AB=MN=4$ cm, $\angle B=\angle N=50^\circ$ and $BC=NP=6$ cm. Prove that $\triangle ABC\equiv\triangle MNP$, and deduce that $AC=MP$ and $\angle A=\angle M$.
+Triangles $ABC$ and $MNP$ have $AB=MN=4$ cm, $\angle B=\angle N=50^\circ$ and $BC=NP=6$ cm. Prove that $\triangle ABC\cong\triangle MNP$, and deduce that $AC=MP$ and $\angle A=\angle M$.
 
 **Solution.** Consider triangles $ABC$ and $MNP$. We have:
 
@@ -74,7 +74,7 @@ Triangles $ABC$ and $MNP$ have $AB=MN=4$ cm, $\angle B=\angle N=50^\circ$ and $B
 - $\angle B=\angle N$ ($=50^\circ$) (given), the angle between $AB$, $BC$ and between $MN$, $NP$;
 - $BC=NP$ ($=6$ cm) (given).
 
-Hence $\triangle ABC\equiv\triangle MNP$ (SAS).
+Hence $\triangle ABC\cong\triangle MNP$ (SAS).
 
 So $AC=MP$ and $\angle A=\angle M$ (corresponding sides and angles).
 :::
@@ -105,7 +105,7 @@ The angle $xOy$ has bisector $Oz$. Take a point $A$ on $Ox$ and a point $B$ on $
 - $\angle AOM=\angle BOM$ (because $Oz$ bisects the angle $xOy$);
 - $OM$ is a common side.
 
-Hence $\triangle OAM\equiv\triangle OBM$ (SAS). So $MA=MB$ (corresponding sides).
+Hence $\triangle OAM\cong\triangle OBM$ (SAS). So $MA=MB$ (corresponding sides).
 
 So $MA=MB$.
 :::
@@ -147,7 +147,7 @@ From a point $O$ on the bank, a surveyor measures $OA=12$ m and $OB=15$ m. She e
 - $\angle AOB=\angle A'OB'$ (vertically opposite angles);
 - $OB=OB'$ ($=15$ m) (construction).
 
-Hence $\triangle OAB\equiv\triangle OA'B'$ (SAS). So $AB=A'B'=18$ m.
+Hence $\triangle OAB\cong\triangle OA'B'$ (SAS). So $AB=A'B'=18$ m.
 
 So the distance $AB$ is $18$ m.
 
@@ -161,7 +161,7 @@ Now we swap roles: we are given one side and two angles. Draw a segment $BC=5$ c
 :::theorem The ASA condition (angle – side – angle)
 If one side and the two angles adjacent to it in one triangle are equal to one side and the two angles adjacent to it in another triangle, then the triangles are congruent.
 
-If $\angle B=\angle B'$, $BC=B'C'$ and $\angle C=\angle C'$, then $\triangle ABC\equiv\triangle A'B'C'$ (ASA).
+If $\angle B=\angle B'$, $BC=B'C'$ and $\angle C=\angle C'$, then $\triangle ABC\cong\triangle A'B'C'$ (ASA).
 :::
 
 :::diagram The ASA condition
@@ -214,7 +214,7 @@ The segment $AB$ has midpoint $O$. Draw two parallel rays $Ax$ and $By$ on oppos
 - $AO=BO$ (because $O$ is the midpoint of $AB$);
 - $\angle AOC=\angle BOD$ (vertically opposite angles).
 
-Hence $\triangle AOC\equiv\triangle BOD$ (ASA). So $OC=OD$ (corresponding sides).
+Hence $\triangle AOC\cong\triangle BOD$ (ASA). So $OC=OD$ (corresponding sides).
 
 So $OC=OD$.
 :::
@@ -253,7 +253,7 @@ A stretch of river has parallel banks. You stand at a point $A$ on the near bank
 
 *Understand.* We need $AT$ but cannot cross the river. We can measure $CD$, and we know $AB=BC=20$ m.
 
-*Plan.* If $\triangle ABT\equiv\triangle CBD$, then $AT=CD$. The triangles have $AB=CB$ and the two angles adjacent to that side: the right angles at $A$ and $C$ on one hand, and the vertically opposite angles at $B$ on the other. So we use ASA.
+*Plan.* If $\triangle ABT\cong\triangle CBD$, then $AT=CD$. The triangles have $AB=CB$ and the two angles adjacent to that side: the right angles at $A$ and $C$ on one hand, and the vertically opposite angles at $B$ on the other. So we use ASA.
 
 *Solve.* Consider triangles $ABT$ and $CBD$. We have:
 
@@ -261,7 +261,7 @@ A stretch of river has parallel banks. You stand at a point $A$ on the near bank
 - $AB=CB$ ($=20$ m) (given);
 - $\angle ABT=\angle CBD$ (vertically opposite angles).
 
-Hence $\triangle ABT\equiv\triangle CBD$ (ASA). So $AT=CD=35$ m.
+Hence $\triangle ABT\cong\triangle CBD$ (ASA). So $AT=CD=35$ m.
 
 So the river is $35$ m wide.
 
@@ -306,7 +306,7 @@ The two triangles are congruent, so $AB=A'B'$. To find the distance across the p
 **A question to start with.** Match each known side to its partner in the other triangle. At which vertex do those two sides meet in each triangle?
 
 :::exercise
-Triangles $ABC$ and $MNP$ have $AB=MN$ and $BC=NP$. For each extra condition below, say whether we can conclude $\triangle ABC\equiv\triangle MNP$, and if so by which condition.
+Triangles $ABC$ and $MNP$ have $AB=MN$ and $BC=NP$. For each extra condition below, say whether we can conclude $\triangle ABC\cong\triangle MNP$, and if so by which condition.
 
 a) $\angle B=\angle N$.
 
@@ -322,11 +322,11 @@ c) $AC=MP$.
 2. For each condition, check whether the three parts of one of the conditions are all there.
 
 ::solution
-a) The angle $B$ lies between $AB$ and $BC$, and the angle $N$ lies between $MN$ and $NP$. With $AB=MN$, $\angle B=\angle N$ and $BC=NP$ we get $\triangle ABC\equiv\triangle MNP$ (SAS).
+a) The angle $B$ lies between $AB$ and $BC$, and the angle $N$ lies between $MN$ and $NP$. With $AB=MN$, $\angle B=\angle N$ and $BC=NP$ we get $\triangle ABC\cong\triangle MNP$ (SAS).
 
 b) The angle $A$ lies between $AB$ and $AC$, not between $AB$ and $BC$. So the data are not enough.
 
-c) With $AB=MN$, $BC=NP$ and $AC=MP$ we get $\triangle ABC\equiv\triangle MNP$ (SSS).
+c) With $AB=MN$, $BC=NP$ and $AC=MP$ we get $\triangle ABC\cong\triangle MNP$ (SSS).
 
 So a) yes (SAS); b) not enough; c) yes (SSS).
 
@@ -336,7 +336,7 @@ So a) yes (SAS); b) not enough; c) yes (SSS).
 :::exercise
 Triangles $ABC$ and $DEF$ have $\angle B=\angle E=60^\circ$, $BC=EF=5$ cm and $\angle C=\angle F=80^\circ$.
 
-a) Prove that $\triangle ABC\equiv\triangle DEF$.
+a) Prove that $\triangle ABC\cong\triangle DEF$.
 
 b) Find $\angle D$.
 
@@ -354,7 +354,7 @@ a) Consider triangles $ABC$ and $DEF$. We have:
 - $BC=EF$ ($=5$ cm) (given);
 - $\angle C=\angle F$ ($=80^\circ$) (given).
 
-Hence $\triangle ABC\equiv\triangle DEF$ (ASA).
+Hence $\triangle ABC\cong\triangle DEF$ (ASA).
 
 b) In triangle $ABC$ we have $\angle A=180^\circ-60^\circ-80^\circ=40^\circ$ (angle sum). Since $\angle D=\angle A$ (corresponding angles), $\angle D=40^\circ$.
 
@@ -366,7 +366,7 @@ So $\angle D=40^\circ$.
 :::exercise
 In triangle $ABC$, $M$ is the midpoint of $BC$. On the extension of $MA$ beyond $M$, take a point $D$ with $MD=MA$.
 
-a) Prove that $\triangle MAB\equiv\triangle MDC$.
+a) Prove that $\triangle MAB\cong\triangle MDC$.
 
 b) Prove that $AB\parallel CD$.
 
@@ -384,11 +384,11 @@ a) Consider triangles $MAB$ and $MDC$. We have:
 - $\angle AMB=\angle DMC$ (vertically opposite angles);
 - $MB=MC$ (because $M$ is the midpoint of $BC$).
 
-Hence $\triangle MAB\equiv\triangle MDC$ (SAS).
+Hence $\triangle MAB\cong\triangle MDC$ (SAS).
 
 b) From a), $\angle MAB=\angle MDC$ (corresponding angles). These are alternate angles for the lines $AB$ and $CD$ cut by $AD$. Hence $AB\parallel CD$.
 
-So $\triangle MAB\equiv\triangle MDC$ and $AB\parallel CD$.
+So $\triangle MAB\cong\triangle MDC$ and $AB\parallel CD$.
 
 **Answer.** a) SAS. b) $AB\parallel CD$.
 :::
@@ -410,7 +410,7 @@ Consider triangles $ABD$ and $ACD$. We have:
 - $AD$ is a common side;
 - $\angle ADB=\angle ADC$ ($=90^\circ$) (because $AD\perp BC$).
 
-Hence $\triangle ABD\equiv\triangle ACD$ (ASA). So $AB=AC$ (corresponding sides).
+Hence $\triangle ABD\cong\triangle ACD$ (ASA). So $AB=AC$ (corresponding sides).
 
 So $AB=AC$.
 
@@ -434,7 +434,7 @@ Consider triangles $COA$ and $COB$. We have:
 - $\angle COA=\angle COB$ ($=90^\circ$) (because the pole is vertical);
 - $OC$ is a common side.
 
-Hence $\triangle COA\equiv\triangle COB$ (SAS). So $CA=CB$, and since $CA=9.8$ m, $CB=9.8$ m.
+Hence $\triangle COA\cong\triangle COB$ (SAS). So $CA=CB$, and since $CA=9.8$ m, $CB=9.8$ m.
 
 So the ropes have the same length and $CB=9.8$ m.
 
@@ -458,7 +458,7 @@ Consider triangles $ABE$ and $ACD$. We have:
 - $\angle BAE=\angle CAD$ (both are the angle $A$);
 - $AE=AD$ ($=1.5$ m) (given).
 
-Hence $\triangle ABE\equiv\triangle ACD$ (SAS). So $BE=CD$ (corresponding sides).
+Hence $\triangle ABE\cong\triangle ACD$ (SAS). So $BE=CD$ (corresponding sides).
 
 So the two braces have the same length.
 
@@ -484,7 +484,7 @@ Consider triangles $ABC$ and $CDA$. We have:
 - $\angle BAC=\angle DCA$ (shown above);
 - $AC$ is a common side.
 
-Hence $\triangle ABC\equiv\triangle CDA$ (SAS). So $BC=DA$ and $\angle BCA=\angle DAC$ (corresponding sides and angles).
+Hence $\triangle ABC\cong\triangle CDA$ (SAS). So $BC=DA$ and $\angle BCA=\angle DAC$ (corresponding sides and angles).
 
 The angles $\angle BCA$ and $\angle DAC$ are alternate angles for $BC$ and $AD$ cut by $AC$. Hence $AD\parallel BC$.
 
@@ -514,7 +514,7 @@ Consider triangles $ADC$ and $ABE$. We have:
 - $\angle DAC=\angle BAE$ (shown above);
 - $AC=AE$ (given).
 
-Hence $\triangle ADC\equiv\triangle ABE$ (SAS). So $DC=BE$ (corresponding sides).
+Hence $\triangle ADC\cong\triangle ABE$ (SAS). So $DC=BE$ (corresponding sides).
 
 So $BE=CD$.
 
@@ -549,7 +549,7 @@ B. $\triangle ODB$.
 C. $\triangle OBD$.
 D. $\triangle OAD$.
 ::key C
-$OA=OB$, $\angle AOC=\angle BOD$ (vertically opposite) and $OC=OD$, so $\triangle OAC\equiv\triangle OBD$ (SAS). B lists the vertices in the wrong order; A and D lack the conditions.
+$OA=OB$, $\angle AOC=\angle BOD$ (vertically opposite) and $OC=OD$, so $\triangle OAC\cong\triangle OBD$ (SAS). B lists the vertices in the wrong order; A and D lack the conditions.
 
 ::mc TH
 Triangles $ABC$ and $DEF$ have $AB=DE$, $AC=DF$ and $\angle B=\angle E$. Which statement is correct?
@@ -572,15 +572,15 @@ a) False: at the start we do not know that $AB=CD$; the triangles are congruent 
 ::sa VD
 In the river problem, change the measurements to $AB=BC=15$ m and $CD=28$ m. Find the width $AT$ of the river (in metres).
 ::key 28
-$\triangle ABT\equiv\triangle CBD$ (ASA), so $AT=CD=28$ m.
+$\triangle ABT\cong\triangle CBD$ (ASA), so $AT=CD=28$ m.
 
 ::sa VD
 In quadrilateral $ABCD$ we have $AB\parallel CD$, $AB=CD=5$ cm and $BC=7$ cm, with $B$ and $D$ on opposite sides of $AC$. Find $AD$ (in cm).
 ::key 7
-$\triangle ABC\equiv\triangle CDA$ (SAS), so $AD=BC=7$ cm.
+$\triangle ABC\cong\triangle CDA$ (SAS), so $AD=BC=7$ cm.
 
 ::sa TH
 To measure the inside of a clay jar, Minh screws two bamboo sticks $AC$ and $BD$ together at the midpoint $O$ of each stick. He lowers the ends $C$ and $D$ into the jar until they touch both sides, then measures $AB=6.4$ cm on the outside. How wide is the jar at $CD$, in centimetres?
 ::key 6.4
-Triangles $OAB$ and $OCD$ have $OA=OC$, $OB=OD$ and equal angles at $O$ (vertically opposite). Hence $\triangle OAB=\triangle OCD$ (SAS), so $CD=AB=6.4$ cm.
+Triangles $OAB$ and $OCD$ have $OA=OC$, $OB=OD$ and equal angles at $O$ (vertically opposite). Hence $\triangle OAB\cong\triangle OCD$ (SAS), so $CD=AB=6.4$ cm.
 :::

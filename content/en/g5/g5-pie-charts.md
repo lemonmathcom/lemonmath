@@ -95,7 +95,7 @@ $$\text{number of times the event happens}:\text{total number of trials}.$$
 You can write this ratio as a fraction, a decimal or a percentage.
 :::
 
-This ratio does not have to be $50\%$. Nam only tossed the coin $50$ times, and every toss can give heads or tails. Notice that the total number of trials always comes **after** the division sign.
+This ratio does not have to be $50\%$. Nam only tossed the coin $50$ times, and every toss can give heads or tails. Notice that the total number of trials always comes **second**.
 
 :::example Tossing a coin
 Nam tosses a coin $50$ times and gets heads $27$ times. Find the percentage of tosses that gave heads and the percentage that gave tails.
@@ -130,7 +130,7 @@ The face $4$ has the greatest ratio ($24\%$).
 :::warning Mistakes to watch out for
 - **Treating a percentage as an amount.** **Incorrect** the chart says $25\%$, so $25$ pupils chose badminton. **Why?** $25\%$ means $25$ parts out of $100$ parts of the $40$ pupils. **Correction** $40\div100\times25=10$ pupils.
 - **Forgetting to write the ratio out of $100$.** **Incorrect** the percentage of $27$ out of $50$ is $27\%$. **Why?** $27\div50=0.54$. **Correction** $54\%$.
-- **Writing the ratio the wrong way round.** **Incorrect** the ratio of heads to the total number of tosses is $50:27$. **Why?** The total must come after the division sign. **Correction** $27:50$.
+- **Writing the ratio the wrong way round.** **Incorrect** the ratio of heads to the total number of tosses is $50:27$. **Why?** The total must come second. **Correction** $27:50$.
 :::
 
 ## Key terms
@@ -215,17 +215,17 @@ So other kinds make $10\%$.
 Of $25$ children, $7$ like drawing. Find the percentage of the group who like drawing.
 
 ::hint
-**What you need:** the percentage of $a$ out of $b$ is $a:b$ written as a percentage.
+**What you need:** the percentage of $a$ out of $b$ is $a\div b$ written as a percentage.
 
 **Steps:**
-1. Work out $7:25$.
+1. Work out $7\div25$.
 2. Write it as a percentage.
 
 ::solution
 To find the percentage of the group who like drawing, we divide the number of children who like drawing by the number of children in the group and write the result as a percentage.
 
 We have
-$$7:25=0.28=28\%.$$
+$$7\div25=0.28=28\%.$$
 
 So $28\%$ of the group like drawing.
 
@@ -236,7 +236,7 @@ So $28\%$ of the group like drawing.
 A school collects $50$ kg of recycling: $30$ kg of paper, $15$ kg of plastic and $5$ kg of metal. Find the percentage of each kind out of the total mass.
 
 ::hint
-**What you need:** percentage $=$ mass of each kind : total mass.
+**What you need:** percentage $=$ mass of each kind ÷ total mass.
 
 **Steps:**
 1. What do we know? What are we asked?
@@ -247,13 +247,13 @@ A school collects $50$ kg of recycling: $30$ kg of paper, $15$ kg of plastic and
 The total mass of recycling is $50$ kg. The percentage of each kind is its mass divided by $50$.
 
 The percentage of paper is:
-$$30:50=0.6=60\%$$
+$$30\div50=0.6=60\%$$
 
 The percentage of plastic is:
-$$15:50=0.3=30\%$$
+$$15\div50=0.3=30\%$$
 
 The percentage of metal is:
-$$5:50=0.1=10\%$$
+$$5\div50=0.1=10\%$$
 
 Check: $60+30+10=100$, which is $100\%$.
 
@@ -266,7 +266,7 @@ So paper is $60\%$, plastic is $30\%$ and metal is $10\%$ of the total mass.
 An's family spends $10$ million dong a month. The chart shows: food $40\%$, education $20\%$, water and electricity $10\%$, and the rest is saved. Find the amount for each item.
 
 ::hint
-**What you need:** amount for each item $=$ total : $100\times$ percentage.
+**What you need:** amount for each item $=$ total ÷ $100\times$ percentage.
 
 **Steps:**
 1. Find the percentage saved.
@@ -298,13 +298,13 @@ Ha tosses a coin $40$ times and gets heads $18$ times. Find the percentage of to
 
 ::solution
 The percentage of tosses that gave heads, out of all tosses, is:
-$$18:40=0.45=45\%$$
+$$18\div40=0.45=45\%$$
 
 The number of tosses that gave tails is:
 $$40-18=22\ \text{(times)}$$
 
 The percentage of tosses that gave tails is:
-$$22:40=0.55=55\%$$
+$$22\div40=0.55=55\%$$
 
 Check: $45+55=100$.
 
@@ -405,7 +405,7 @@ A box holds red and blue marbles. Hung picks a marble at random, notes its colou
 
 ::solution
 Hung gets a red marble $10$ times out of $40$ picks. The relative frequency of red marbles is:
-$$10:40=0.25=25\%$$
+$$10\div40=0.25=25\%$$
 
 We estimate that red marbles make $25\%$ of the marbles in the box. If the box holds $200$ marbles, the estimated number of red marbles is:
 $$200\div100\times25=50\ \text{(marbles)}$$
@@ -436,7 +436,7 @@ B. $32\%$.
 C. $400\%$.
 D. $8\%$.
 ::key A
-$8:32=0.25=25\%$. Option D writes the number as a percentage, B takes the total and C is $32:8=4$.
+$8\div32=0.25=25\%$. Option D writes the number as a percentage, B takes the total and C is $32\div8=4$.
 
 ::mc TH
 A coin is tossed $20$ times and lands heads $13$ times. The percentage of tosses that gave heads is
@@ -445,7 +445,7 @@ B. $65\%$.
 C. $35\%$.
 D. $\dfrac{20}{13}$.
 ::key B
-$13:20=0.65=65\%$. Option A writes the number of times as a percentage, C is the ratio for tails and D reverses the ratio.
+$13\div20=0.65=65\%$. Option A writes the number of times as a percentage, C is the ratio for tails and D reverses the ratio.
 
 ::mc TH
 Three sectors of a pie chart take $40\%$, $35\%$ and $15\%$. The remaining sector takes
@@ -468,11 +468,11 @@ a) True: $40\div100\times50=20$. b) True: $40\div100\times15=6$. c) False: $20\d
 ::sa TH
 Find the percentage that $6$ is of $25$ (do not write the $\%$ sign).
 ::key 24
-$6:25=0.24=24\%$.
+$6\div25=0.24=24\%$.
 
 ::sa TH
 A die is rolled $50$ times and the face with $6$ dots comes up $8$ times. What is the percentage of rolls that gave $6$ dots (do not write the $\%$ sign)?
 ::key 16
-$8:50=0.16=16\%$.
+$8\div50=0.16=16\%$.
 :::
 

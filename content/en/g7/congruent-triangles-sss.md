@@ -22,9 +22,11 @@ Fold a sheet of paper in half, draw a triangle on the top layer and cut through 
 :::definition Congruent triangles
 Two triangles are **congruent** if their corresponding sides are equal and their corresponding angles are equal.
 
-If the vertices $A$, $B$, $C$ correspond to the vertices $M$, $N$, $P$ in that order, we write $\triangle ABC\equiv\triangle MNP$. Then
+If the vertices $A$, $B$, $C$ correspond to the vertices $M$, $N$, $P$ in that order, we write $\triangle ABC\cong\triangle MNP$. Then
 $$AB=MN,\quad BC=NP,\quad CA=PM,\qquad \angle A=\angle M,\quad \angle B=\angle N,\quad \angle C=\angle P.$$
 :::
+
+In Vietnamese textbooks you will see $\equiv$ (or =) for congruence; English books write $\cong$.
 
 :::diagram Congruent triangles
 alt: Two identical triangles ABC and MNP; corresponding sides carry the same number of ticks and corresponding angles carry the same marks α, β, γ
@@ -50,7 +52,7 @@ angle M N P "β"
 angle N P M "γ"
 :::
 
-**Going deeper.** In $\triangle ABC\equiv\triangle MNP$ the order of the letters carries information: letters in the same position are corresponding vertices. Writing $\triangle ABC\equiv\triangle NMP$ would say that $A$ corresponds to $N$, which is something quite different. Congruent triangles may also be mirror images of each other, as when you turn the paper piece over.
+**Going deeper.** In $\triangle ABC\cong\triangle MNP$ the order of the letters carries information: letters in the same position are corresponding vertices. Writing $\triangle ABC\cong\triangle NMP$ would say that $A$ corresponds to $N$, which is something quite different. Congruent triangles may also be mirror images of each other, as when you turn the paper piece over.
 
 :::diagram The two triangles of example 1
 alt: Triangle ABC with AB equal to 5 cm, BC equal to 7 cm, CA equal to 8 cm and angle A equal to 60 degrees, and a congruent triangle MNP whose measurements are marked with question marks
@@ -79,9 +81,9 @@ label 8.9,3.6 "?"
 :::
 
 :::example Reading a congruence statement
-Given $\triangle ABC\equiv\triangle MNP$ with $AB=5$ cm, $BC=7$ cm, $CA=8$ cm and $\angle A=60^\circ$, find the sides $MN$, $NP$, $PM$, the angle $M$ and the perimeter of triangle $MNP$.
+Given $\triangle ABC\cong\triangle MNP$ with $AB=5$ cm, $BC=7$ cm, $CA=8$ cm and $\angle A=60^\circ$, find the sides $MN$, $NP$, $PM$, the angle $M$ and the perimeter of triangle $MNP$.
 
-**Solution.** Since $\triangle ABC\equiv\triangle MNP$, the vertices $A$, $B$, $C$ correspond to $M$, $N$, $P$ in that order.
+**Solution.** Since $\triangle ABC\cong\triangle MNP$, the vertices $A$, $B$, $C$ correspond to $M$, $N$, $P$ in that order.
 
 Corresponding sides are equal, so $MN=AB=5$ cm, $NP=BC=7$ cm and $PM=CA=8$ cm.
 
@@ -101,7 +103,7 @@ The arcs meet at only two points, which are mirror images of each other in $BC$.
 :::theorem The SSS condition (side – side – side)
 If the three sides of one triangle are equal to the three sides of another triangle, then the two triangles are congruent.
 
-If $AB=A'B'$, $BC=B'C'$ and $CA=C'A'$, then $\triangle ABC\equiv\triangle A'B'C'$ (SSS).
+If $AB=A'B'$, $BC=B'C'$ and $CA=C'A'$, then $\triangle ABC\cong\triangle A'B'C'$ (SSS).
 :::
 
 :::diagram The SSS condition
@@ -149,7 +151,7 @@ mark E F 3
 :::example Using the SSS condition
 Triangles $ABC$ and $DEF$ have $AB=DE=6$ cm, $AC=DF=4$ cm and $BC=EF=5$ cm.
 
-a) Prove that $\triangle ABC\equiv\triangle DEF$.
+a) Prove that $\triangle ABC\cong\triangle DEF$.
 
 b) State the pairs of corresponding angles that are equal.
 
@@ -159,11 +161,11 @@ b) State the pairs of corresponding angles that are equal.
 - $AC=DF$ ($=4$ cm) (given);
 - $BC=EF$ ($=5$ cm) (given).
 
-Hence $\triangle ABC\equiv\triangle DEF$ (SSS).
+Hence $\triangle ABC\cong\triangle DEF$ (SSS).
 
-b) From $\triangle ABC\equiv\triangle DEF$, the corresponding angles are equal: $\angle A=\angle D$, $\angle B=\angle E$, $\angle C=\angle F$. Each pair of angles lies opposite a pair of equal sides: $\angle A$ and $\angle D$ both lie opposite $BC=EF$.
+b) From $\triangle ABC\cong\triangle DEF$, the corresponding angles are equal: $\angle A=\angle D$, $\angle B=\angle E$, $\angle C=\angle F$. Each pair of angles lies opposite a pair of equal sides: $\angle A$ and $\angle D$ both lie opposite $BC=EF$.
 
-So $\triangle ABC\equiv\triangle DEF$, and $\angle A=\angle D$, $\angle B=\angle E$, $\angle C=\angle F$.
+So $\triangle ABC\cong\triangle DEF$, and $\angle A=\angle D$, $\angle B=\angle E$, $\angle C=\angle F$.
 :::
 
 Now back to the carpenter. He wants a support beam $AM$ from the apex of the roof down to the middle of the horizontal piece, and he needs to know whether the beam stands upright.
@@ -199,7 +201,7 @@ A truss is a triangle $ABC$ with $AB=AC=3$ m and $BC=4.8$ m. The carpenter marks
 - $BM=CM$ ($=2.4$ m) (given);
 - $AM$ is a common side.
 
-Hence $\triangle ABM\equiv\triangle ACM$ (SSS). So $\angle AMB=\angle AMC$ (corresponding angles).
+Hence $\triangle ABM\cong\triangle ACM$ (SSS). So $\angle AMB=\angle AMC$ (corresponding angles).
 
 Since $\angle AMB+\angle AMC=180^\circ$ (adjacent angles on a straight line), we get $\angle AMB=\angle AMC=90^\circ$.
 
@@ -233,7 +235,7 @@ In quadrilateral $ABCD$ we have $AB=CD$ and $BC=DA$, and $B$ and $D$ lie on oppo
 - $BC=DA$ (given);
 - $AC$ is a common side.
 
-Hence $\triangle ABC\equiv\triangle CDA$ (SSS). So $\angle BAC=\angle DCA$ (corresponding angles).
+Hence $\triangle ABC\cong\triangle CDA$ (SSS). So $\angle BAC=\angle DCA$ (corresponding angles).
 
 The angles $\angle BAC$ and $\angle DCA$ are alternate angles formed by the line $AC$ crossing the lines $AB$ and $CD$ (because $B$ and $D$ lie on opposite sides of $AC$).
 
@@ -268,7 +270,7 @@ Given an angle $xOy$, draw an arc with centre $O$ meeting $Ox$ at $A$ and $Oy$ a
 - $AC=BC$ (both are radii of the two arcs with centres $A$ and $B$);
 - $OC$ is a common side.
 
-Hence $\triangle OAC\equiv\triangle OBC$ (SSS). So $\angle AOC=\angle BOC$ (corresponding angles).
+Hence $\triangle OAC\cong\triangle OBC$ (SSS). So $\angle AOC=\angle BOC$ (corresponding angles).
 
 Since $C$ lies inside the angle $xOy$, the ray $OC$ lies between the rays $Ox$ and $Oy$. So $OC$ is the bisector of the angle $xOy$.
 :::
@@ -284,7 +286,7 @@ A builder makes an A-shaped wooden frame with legs $AB=AC$ and marks the midpoin
 - $MB=MC$ ($M$ is the midpoint of $BC$);
 - $AM$ is a common side.
 
-Hence $\triangle ABM=\triangle ACM$ (SSS). It follows that $\angle AMB=\angle AMC$ (corresponding angles).
+Hence $\triangle ABM\cong\triangle ACM$ (SSS). It follows that $\angle AMB=\angle AMC$ (corresponding angles).
 
 Angles $AMB$ and $AMC$ lie on a straight line, so $\angle AMB+\angle AMC=180^\circ$. Each angle is therefore $180^\circ\div2=90^\circ$, which means $AM\perp BC$.
 
@@ -294,7 +296,7 @@ So if the frame stands on a floor and the string passes through $M$, that part o
 :::
 
 :::warning Common mistakes
-- **Writing the vertices in the wrong order.** **Incorrect** we have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\equiv\triangle NMP$. **Why?** That says $A$ corresponds to $N$, but $A$ corresponds to $M$. **Correction** $\triangle ABC\equiv\triangle MNP$.
+- **Writing the vertices in the wrong order.** **Incorrect** we have $AB=MN$ and $BC=NP$, yet we write $\triangle ABC\cong\triangle NMP$. **Why?** That says $A$ corresponds to $N$, but $A$ corresponds to $M$. **Correction** $\triangle ABC\cong\triangle MNP$.
 - **Thinking that equal angles are enough.** **Incorrect** "Two equilateral triangles both have three angles of $60^\circ$, so they are congruent." **Why?** An equilateral triangle of side $3$ cm and one of side $5$ cm have the same angles but do not fit on each other. **Correction** We need three pairs of equal *sides* (SSS).
 - **Forgetting the common side.** **Incorrect** writing only $OA=OB$ and $AC=BC$ and then concluding SSS. **Why?** SSS needs three pairs of sides, and the common side $OC$ is one of them. **Correction** Add "$OC$ is a common side".
 :::
@@ -318,7 +320,7 @@ So if the frame stands on a floor and the string passes through $M$, that part o
 
 ## Summary
 
-- Congruent triangles have equal corresponding sides and equal corresponding angles; write $\triangle ABC\equiv\triangle MNP$ with the vertices in matching order.
+- Congruent triangles have equal corresponding sides and equal corresponding angles; write $\triangle ABC\cong\triangle MNP$ with the vertices in matching order.
 - SSS: if the three sides of one triangle equal the three sides of another, the triangles are congruent.
 - Three equal angles are not enough to conclude that two triangles are congruent.
 - A proof has four parts: consider the two triangles, list three pairs of sides with reasons, conclude (SSS), then deduce the angle or side that is asked for.
@@ -331,7 +333,7 @@ The carpenter can check the lengths of the matching pieces in the two frames. If
 **A question to start with.** Write the triangle names in two rows with corresponding vertices lined up. Which side in the second row matches each side in the first?
 
 :::exercise
-Given $\triangle ABC\equiv\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$, find $DE$ and $\angle F$.
+Given $\triangle ABC\cong\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$, find $DE$ and $\angle F$.
 
 ::hint
 **What you need:** the vertices $A$, $B$, $C$ correspond to $D$, $E$, $F$; the angles of a triangle add up to $180^\circ$.
@@ -341,7 +343,7 @@ Given $\triangle ABC\equiv\triangle DEF$ with $AB=4$ cm, $\angle A=50^\circ$ and
 2. The angle $F$ corresponds to the angle $C$; find $\angle C$ in triangle $ABC$.
 
 ::solution
-Since $\triangle ABC\equiv\triangle DEF$, the vertices $A$, $B$, $C$ correspond to $D$, $E$, $F$ in that order.
+Since $\triangle ABC\cong\triangle DEF$, the vertices $A$, $B$, $C$ correspond to $D$, $E$, $F$ in that order.
 
 We have $DE=AB=4$ cm (corresponding sides).
 
@@ -367,13 +369,13 @@ Triangle $ABC$ has $AB=3$ cm, $BC=4$ cm and $CA=5$ cm. Triangle $MNP$ has $MN=5$
 ::solution
 We have $AB=NP$ ($=3$ cm), $BC=PM$ ($=4$ cm) and $CA=MN$ ($=5$ cm).
 
-Consider triangles $ABC$ and $NPM$. We have $AB=NP$, $BC=PM$ and $CA=MN$ (given). Hence $\triangle ABC\equiv\triangle NPM$ (SSS).
+Consider triangles $ABC$ and $NPM$. We have $AB=NP$, $BC=PM$ and $CA=MN$ (given). Hence $\triangle ABC\cong\triangle NPM$ (SSS).
 
 The vertex $B$ is the common vertex of $AB$ and $BC$, and in the other triangle the common vertex of $NP$ and $PM$ is $P$, so $B$ corresponds to $P$. In the same way, $A$ corresponds to $N$ and $C$ corresponds to $M$.
 
-So $\triangle ABC\equiv\triangle NPM$.
+So $\triangle ABC\cong\triangle NPM$.
 
-**Answer.** $\triangle ABC\equiv\triangle NPM$ (SSS).
+**Answer.** $\triangle ABC\cong\triangle NPM$ (SSS).
 :::
 
 :::exercise
@@ -393,7 +395,7 @@ Consider triangles $ACB$ and $ADB$. We have:
 - $BC=BD$ (given);
 - $AB$ is a common side.
 
-Hence $\triangle ACB\equiv\triangle ADB$ (SSS). So $\angle CAB=\angle DAB$ (corresponding angles).
+Hence $\triangle ACB\cong\triangle ADB$ (SSS). So $\angle CAB=\angle DAB$ (corresponding angles).
 
 So $\angle CAB=\angle DAB$.
 
@@ -417,7 +419,7 @@ Consider triangles $ABC$ and $ADC$. We have:
 - $CB=CD$ ($=65$ cm) (given);
 - $AC$ is a common side.
 
-Hence $\triangle ABC\equiv\triangle ADC$ (SSS). So $\angle ABC=\angle ADC$ and $\angle BAC=\angle DAC$ (corresponding angles).
+Hence $\triangle ABC\cong\triangle ADC$ (SSS). So $\angle ABC=\angle ADC$ and $\angle BAC=\angle DAC$ (corresponding angles).
 
 Since the ray $AC$ lies inside the angle $BAD$ and $\angle BAC=\angle DAC$, $AC$ is the bisector of the angle $BAD$.
 
@@ -449,7 +451,7 @@ Consider triangles $OAB$ and $O'A'B'$. We have:
 - $OB=O'B'$ ($=r$);
 - $AB=A'B'$ (both are the radius of the arc with centre $A'$).
 
-Hence $\triangle OAB\equiv\triangle O'A'B'$ (SSS). So $\angle AOB=\angle A'O'B'$ (corresponding angles).
+Hence $\triangle OAB\cong\triangle O'A'B'$ (SSS). So $\angle AOB=\angle A'O'B'$ (corresponding angles).
 
 So $\angle A'O'B'=\angle AOB$.
 
@@ -457,7 +459,7 @@ So $\angle A'O'B'=\angle AOB$.
 :::
 
 :::exercise
-Given $\triangle MNP\equiv\triangle HIK$. The perimeter of triangle $MNP$ is $24$ cm; also $HI=7$ cm and $IK=8$ cm. Find the sides of triangle $MNP$.
+Given $\triangle MNP\cong\triangle HIK$. The perimeter of triangle $MNP$ is $24$ cm; also $HI=7$ cm and $IK=8$ cm. Find the sides of triangle $MNP$.
 
 ::hint
 **What you need:** congruent triangles have equal perimeters and equal corresponding sides.
@@ -467,7 +469,7 @@ Given $\triangle MNP\equiv\triangle HIK$. The perimeter of triangle $MNP$ is $24
 2. Find $KH$, then read off $MN$, $NP$ and $PM$.
 
 ::solution
-Since $\triangle MNP\equiv\triangle HIK$, the perimeter of triangle $HIK$ is also $24$ cm.
+Since $\triangle MNP\cong\triangle HIK$, the perimeter of triangle $HIK$ is also $24$ cm.
 
 We have $KH=24-7-8=9$ (cm).
 
@@ -493,7 +495,7 @@ b) Given $\angle ABC=110^\circ$, find $\angle BAD$.
 2. b) The angles $\angle BAD$ and $\angle ABC$ are co-interior angles of $AD$ and $BC$ cut by $AB$.
 
 ::solution
-a) Consider triangles $ABC$ and $CDA$. We have $AB=CD$ (given), $BC=DA$ (given) and $AC$ is a common side. Hence $\triangle ABC\equiv\triangle CDA$ (SSS).
+a) Consider triangles $ABC$ and $CDA$. We have $AB=CD$ (given), $BC=DA$ (given) and $AC$ is a common side. Hence $\triangle ABC\cong\triangle CDA$ (SSS).
 
 So $\angle ACB=\angle CAD$ (corresponding angles). These are alternate angles for the lines $BC$ and $AD$ cut by $AC$ (because $B$ and $D$ lie on opposite sides of $AC$). Hence $AD\parallel BC$.
 
@@ -507,9 +509,9 @@ So a) $AD\parallel BC$; b) $\angle BAD=70^\circ$.
 :::exercise Challenge
 A window frame is a rhombus $ABCD$ with $AB=BC=CD=DA=50$ cm and $\angle BAD=70^\circ$.
 
-a) Prove that $\triangle ABC\equiv\triangle ADC$ and deduce that $AC$ bisects the angle $BAD$.
+a) Prove that $\triangle ABC\cong\triangle ADC$ and deduce that $AC$ bisects the angle $BAD$.
 
-b) Prove that $\triangle ABC\equiv\triangle CDA$ and deduce that $AB\parallel CD$.
+b) Prove that $\triangle ABC\cong\triangle CDA$ and deduce that $AB\parallel CD$.
 
 c) Prove that $\angle BCD=70^\circ$.
 
@@ -522,11 +524,11 @@ c) Prove that $\angle BCD=70^\circ$.
 3. c) Consider the two triangles that share the side $BD$.
 
 ::solution
-a) Consider triangles $ABC$ and $ADC$. We have $AB=AD$ (given), $CB=CD$ (given) and $AC$ is a common side. Hence $\triangle ABC\equiv\triangle ADC$ (SSS). So $\angle BAC=\angle DAC$ (corresponding angles). Since the ray $AC$ lies inside the angle $BAD$, $AC$ bisects the angle $BAD$.
+a) Consider triangles $ABC$ and $ADC$. We have $AB=AD$ (given), $CB=CD$ (given) and $AC$ is a common side. Hence $\triangle ABC\cong\triangle ADC$ (SSS). So $\angle BAC=\angle DAC$ (corresponding angles). Since the ray $AC$ lies inside the angle $BAD$, $AC$ bisects the angle $BAD$.
 
-b) Consider triangles $ABC$ and $CDA$. We have $AB=CD$ (given), $BC=DA$ (given) and $CA=AC$ (common side). Hence $\triangle ABC\equiv\triangle CDA$ (SSS). So $\angle BAC=\angle DCA$ (corresponding angles). These are alternate angles for $AB$ and $CD$ cut by $AC$ (because $B$ and $D$ lie on opposite sides of $AC$), so $AB\parallel CD$.
+b) Consider triangles $ABC$ and $CDA$. We have $AB=CD$ (given), $BC=DA$ (given) and $CA=AC$ (common side). Hence $\triangle ABC\cong\triangle CDA$ (SSS). So $\angle BAC=\angle DCA$ (corresponding angles). These are alternate angles for $AB$ and $CD$ cut by $AC$ (because $B$ and $D$ lie on opposite sides of $AC$), so $AB\parallel CD$.
 
-c) Consider triangles $ABD$ and $CBD$. We have $AB=CB$ (given), $AD=CD$ (given) and $BD$ is a common side. Hence $\triangle ABD\equiv\triangle CBD$ (SSS). So $\angle BAD=\angle BCD$, that is, $\angle BCD=70^\circ$.
+c) Consider triangles $ABD$ and $CBD$. We have $AB=CB$ (given), $AD=CD$ (given) and $BD$ is a common side. Hence $\triangle ABD\cong\triangle CBD$ (SSS). So $\angle BAD=\angle BCD$, that is, $\angle BCD=70^\circ$.
 
 So parts a), b) and c) are proved and $\angle BCD=70^\circ$.
 
@@ -537,7 +539,7 @@ So parts a), b) and c) are proved and $\angle BCD=70^\circ$.
 
 :::quiz
 ::mc NB
-Given $\triangle ABC\equiv\triangle MNP$, which statement is correct?
+Given $\triangle ABC\cong\triangle MNP$, which statement is correct?
 A. $BC=NP$.
 B. $AB=MP$.
 C. $AC=MN$.
@@ -546,7 +548,7 @@ D. $\angle A=\angle N$.
 $A$, $B$, $C$ correspond to $M$, $N$, $P$ in that order, so $BC$ corresponds to $NP$. B and C match the wrong sides; D matches the wrong angle ($\angle A=\angle M$).
 
 ::mc TH
-Given $\triangle ABC\equiv\triangle DEF$ with $AB=3$ cm, $BC=5$ cm and $CA=6$ cm, the perimeter of triangle $DEF$ is
+Given $\triangle ABC\cong\triangle DEF$ with $AB=3$ cm, $BC=5$ cm and $CA=6$ cm, the perimeter of triangle $DEF$ is
 A. $8$ cm.
 B. $14$ cm.
 C. $30$ cm.
@@ -564,7 +566,7 @@ D. $AB=DE$ and the two triangles have the same perimeter.
 SSS needs three pairs of equal sides. B has only two sides and an angle that is not between them, A has only angles, and D is missing two pairs of sides.
 
 ::mc TH
-Triangles $OAC$ and $OBC$ have $OA=OB$ and $AC=BC$. To prove $\triangle OAC\equiv\triangle OBC$ by SSS, we also need
+Triangles $OAC$ and $OBC$ have $OA=OB$ and $AC=BC$. To prove $\triangle OAC\cong\triangle OBC$ by SSS, we also need
 A. $\angle OAC=\angle OBC$.
 B. $OC=AB$.
 C. $\angle AOB=90^\circ$.
@@ -573,26 +575,26 @@ D. $OC$ is a common side.
 The third pair of sides is $OC=OC$. A and C are angles, which SSS does not use; B compares two segments that do not correspond.
 
 ::tf TH NB VD TH
-Given $\triangle ABC\equiv\triangle MNP$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$. Decide whether each statement is true or false.
+Given $\triangle ABC\cong\triangle MNP$ with $AB=4$ cm, $\angle A=50^\circ$ and $\angle B=70^\circ$. Decide whether each statement is true or false.
 a) $\angle N=50^\circ$.
 b) $MN=4$ cm.
 c) $\angle P=60^\circ$.
-d) We may write $\triangle ABC\equiv\triangle NMP$.
+d) We may write $\triangle ABC\cong\triangle NMP$.
 ::key F T T F
 a) False: $N$ corresponds to $B$, so $\angle N=70^\circ$. b) True: $MN=AB$. c) True: $\angle P=\angle C=180^\circ-50^\circ-70^\circ=60^\circ$. d) False: $A$ corresponds to $M$, not $N$.
 
 ::sa VD
-Given $\triangle ABC\equiv\triangle DEF$ with $\angle A=48^\circ$ and $\angle B=67^\circ$, find the angle $F$ (in degrees).
+Given $\triangle ABC\cong\triangle DEF$ with $\angle A=48^\circ$ and $\angle B=67^\circ$, find the angle $F$ (in degrees).
 ::key 65
 $\angle F=\angle C=180^\circ-48^\circ-67^\circ=65^\circ$.
 
 ::sa VD
 In quadrilateral $ABCD$ we have $AB=AD$, $CB=CD$ and $\angle BAC=32^\circ$, and the ray $AC$ lies inside the angle $BAD$. Find the angle $BAD$ (in degrees).
 ::key 64
-$\triangle ABC\equiv\triangle ADC$ (SSS), so $\angle DAC=\angle BAC=32^\circ$, hence $\angle BAD=32^\circ+32^\circ=64^\circ$.
+$\triangle ABC\cong\triangle ADC$ (SSS), so $\angle DAC=\angle BAC=32^\circ$, hence $\angle BAD=32^\circ+32^\circ=64^\circ$.
 
 ::sa TH
 Tí's kite is a quadrilateral $ABCD$ with $AB=AD=40$ cm and $CB=CD=60$ cm, and a bamboo stick $AC$ as its spine. Tí has just measured $\angle ABC=115^\circ$ when the wind picks up and he runs off to fly it. What is angle $ADC$, which he had no time to measure, in degrees?
 ::key 115
-Triangles $ABC$ and $ADC$ have $AB=AD$, $CB=CD$ and the side $AC$ in common. Hence $\triangle ABC=\triangle ADC$ (SSS), so $\angle ADC=\angle ABC=115^\circ$.
+Triangles $ABC$ and $ADC$ have $AB=AD$, $CB=CD$ and the side $AC$ in common. Hence $\triangle ABC\cong\triangle ADC$ (SSS), so $\angle ADC=\angle ABC=115^\circ$.
 :::

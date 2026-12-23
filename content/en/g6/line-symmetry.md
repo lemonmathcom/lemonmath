@@ -192,10 +192,10 @@ a) The centre of symmetry of a parallelogram is the point where the diagonals me
 Hence the point symmetric to $A$ about $O$ is $C$, and the point symmetric to $B$ about $O$ is $D$.
 
 b) Since $A$ and $C$ are symmetric about $O$, the point $O$ is the midpoint of $AC$. So
-$$OA=AC:2=10:2=5\ (\text{cm}).$$
+$$OA=AC\div2=10\div2=5\ (\text{cm}).$$
 
 In the same way, $O$ is the midpoint of $BD$, so
-$$OB=BD:2=6:2=3\ (\text{cm}).$$
+$$OB=BD\div2=6\div2=3\ (\text{cm}).$$
 
 So $OA=5$ cm and $OB=3$ cm.
 :::
@@ -385,10 +385,10 @@ a) The centre of symmetry $O$ is the point where the diagonals $AC$ and $BD$ mee
 Hence the point symmetric to $B$ about $O$ is $D$.
 
 b) Since $O$ is the midpoint of $AC$,
-$$OA=AC:2=26:2=13\ (\text{cm}).$$
+$$OA=AC\div2=26\div2=13\ (\text{cm}).$$
 
 A rectangle has equal diagonals, so $BD=AC=26$ cm. Since $O$ is the midpoint of $BD$,
-$$OB=BD:2=26:2=13\ (\text{cm}).$$
+$$OB=BD\div2=26\div2=13\ (\text{cm}).$$
 
 So $D$ is symmetric to $B$ about $O$; $OA=OB=13$ cm.
 
@@ -415,7 +415,7 @@ c) Find the area of the rhombus.
 a) The rhombus $ABCD$ has two lines of symmetry, the lines $AC$ and $BD$. Its centre of symmetry is the point $O$ where the diagonals meet.
 
 b) Since $O$ is the centre of symmetry, $O$ is the midpoint of $AC$ and of $BD$. Hence
-$$OA=12:2=6\ (\text{cm}),\qquad OB=16:2=8\ (\text{cm}).$$
+$$OA=12\div2=6\ (\text{cm}),\qquad OB=16\div2=8\ (\text{cm}).$$
 
 c) The area of the rhombus is
 $$S=\dfrac{12\cdot16}{2}=\dfrac{192}{2}=96\ (\text{cm}^2).$$
@@ -499,7 +499,7 @@ The area of the whole card is
 $$8\cdot4=32\ (\text{cm}^2).$$
 
 The area of each piece is
-$$32:2=16\ (\text{cm}^2).$$
+$$32\div2=16\ (\text{cm}^2).$$
 
 So the two pieces have equal areas, $16\ \text{cm}^2$ each.
 
@@ -562,7 +562,7 @@ The three main diagonals and the three lines joining midpoints of opposite sides
 ::sa TH
 A parallelogram $ABCD$ has centre of symmetry $O$ and $AC=18$ cm. How many centimetres long is $OA$?
 ::key 9
-$O$ is the midpoint of $AC$, so $OA=18:2=9$ (cm).
+$O$ is the midpoint of $AC$, so $OA=18\div2=9$ (cm).
 
 ::sa TH
 Hoa folds a sheet of paper in half and cuts out half a butterfly along the fold. The far tip of the wing is $7.5$ cm from the fold. When she opens the paper, how many centimetres wide is the butterfly?

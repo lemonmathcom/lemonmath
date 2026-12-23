@@ -38,7 +38,7 @@
     add(p, 'b', vi ? 'Ôn thêm:' : 'Review more:');
     if (o.pr) links.push([o.pr[0], '🎯 ' + (vi ? 'Luyện thêm ' + o.pr[1] + ' câu bài này' : 'Practise ' + o.pr[1] + ' more from this lesson')]);
     if (o.hb) links.push([o.hb[1], '📘 ' + (vi ? 'Cẩm nang: ' : 'Handbook: ') + o.hb[0]]);
-    if (o.doc) links.push([o.doc[1], '📄 ' + o.doc[0]]);
+    if (o.doc) links.push([o.doc[1], '📄 ' + o.doc[0] + (vi ? '' : ' (in Vietnamese)')]);
     links.forEach(function (l) { p.appendChild(d.createTextNode(' ')); add(p, 'a', l[1]).href = l[0]; });
   }
   function mount(app, index) {

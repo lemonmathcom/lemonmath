@@ -407,7 +407,7 @@ B. $12$ cm.
 C. $24$ cm.
 D. $48$ cm.
 ::key B
-Each side of the midpoint triangle is half the corresponding side, so its perimeter is $24:2=12$ cm. A is $24:4$, C is the original perimeter and D is $2\cdot24$.
+Each side of the midpoint triangle is half the corresponding side, so its perimeter is $24\div 2=12$ cm. A is $24\div 4$, C is the original perimeter and D is $2\cdot24$.
 
 ::tf NB TH NB TH
 Triangle $ABC$ has $BC=16$ cm; $M$ and $N$ are the midpoints of $AB$ and $AC$.
@@ -421,7 +421,7 @@ a) True: $MN$ is the midsegment corresponding to $BC$. b) False: $MN=\dfrac12BC=
 ::sa VD
 Triangle $ABC$ has $AB=10$ cm, $AC=14$ cm and $BC=16$ cm. Let $D$, $E$, $F$ be the midpoints of $AB$, $AC$, $BC$. Find the perimeter of triangle $DEF$ (cm).
 ::key 20
-The perimeter of triangle $ABC$ is $10+14+16=40$ cm, so the perimeter of triangle $DEF$ is $40:2=20$ cm.
+The perimeter of triangle $ABC$ is $10+14+16=40$ cm, so the perimeter of triangle $DEF$ is $40\div2=20$ cm.
 
 ::sa TH
 In triangle $ABC$, $D$ and $E$ are the midpoints of $AB$ and $AC$, and $DE=4.5$ cm. Find $BC$ (cm).

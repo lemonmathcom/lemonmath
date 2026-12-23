@@ -60,7 +60,7 @@ $$(-m)\cdot(-n)=m\cdot n\quad\text{where } m,\ n \text{ are non-zero natural num
 :::
 
 :::definition Exact division
-Let $a$, $b$ be integers with $b\ne0$. If there is an integer $q$ such that $a=b\cdot q$, we say that $a$ is **divisible by** $b$, written $a\ \vdots\ b$. We write $a:b=q$ and call $q$ the **quotient** of $a$ divided by $b$.
+Let $a$, $b$ be integers with $b\ne0$. If there is an integer $q$ such that $a=b\cdot q$, we say that $a$ is **divisible by** $b$, written $a\ \vdots\ b$. We write $a\div b=q$ and call $q$ the **quotient** of $a$ divided by $b$.
 :::
 
 ## Worked examples
@@ -354,7 +354,7 @@ Find the integer $x$, given that:
 
 a) $(-6)\cdot x=42$;
 
-b) $x:(-4)=-9$.
+b) $x\div(-4)=-9$.
 
 ::hint
 **Key idea.** To find an unknown factor, divide the product by the known factor; to find the dividend, multiply the quotient by the divisor.
@@ -367,14 +367,14 @@ b) $x:(-4)=-9$.
 a) $(-6)\cdot x=42$.
 
 The unknown factor equals the product divided by the known factor, so
-$$x=42:(-6)=-7.$$
+$$x=42\div(-6)=-7.$$
 
-b) $x:(-4)=-9$.
+b) $x\div(-4)=-9$.
 
 The number being divided equals the quotient times the divisor, so
 $$x=(-9)\cdot(-4)=36.$$
 
-Check: $(-6)\cdot(-7)=42$ and $36:(-4)=-9$, both correct.
+Check: $(-6)\cdot(-7)=42$ and $36\div(-4)=-9$, both correct.
 
 So a) $x=-7$; b) $x=36$.
 :::

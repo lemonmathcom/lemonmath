@@ -35,15 +35,15 @@ We read it "three times two equals six": the $3$ pears are taken $2$ times. The 
 
 :::definition Division: sharing equally
 When we share $6$ oranges equally between $2$ plates, giving one orange to each plate in turn, each plate gets $3$ oranges. We write
-$$6:2=3$$
+$$6\div2=3$$
 and read it "six divided by two equals three". The number $6$ is the **dividend**, $2$ is the **divisor**, and the result $3$ is the **quotient**.
 
-Division also answers a grouping question: if we put $5$ oranges on each plate, $10$ oranges need $10:5=2$ plates.
+Division also answers a grouping question: if we put $5$ oranges on each plate, $10$ oranges need $10\div5=2$ plates.
 :::
 
 :::note Multiplication and division are partners
 One multiplication fact gives two division facts. Since $5\times2=10$,
-$$10:2=5\quad\text{and}\quad10:5=2.$$
+$$10\div2=5\quad\text{and}\quad10\div5=2.$$
 That is why we can check a division by multiplying: quotient times divisor gives back the dividend, for example $5\times2=10$.
 :::
 
@@ -125,11 +125,11 @@ So the results are $14$; $30$; $45$.
 :::example
 Work out, then check by multiplying:
 
-a) $16:2$;
+a) $16\div2$;
 
-b) $30:5$;
+b) $30\div5$;
 
-c) $45:5$.
+c) $45\div5$.
 
 **Key idea.** To divide by $2$, ask "two times what makes the dividend?"; to divide by $5$, ask "five times what?".
 
@@ -139,11 +139,11 @@ c) $45:5$.
 
 **Solution**
 
-a) Since $2\times8=16$, we get $16:2=8$. Check: $8\times2=16$.
+a) Since $2\times8=16$, we get $16\div2=8$. Check: $8\times2=16$.
 
-b) Since $5\times6=30$, we get $30:5=6$. Check: $6\times5=30$.
+b) Since $5\times6=30$, we get $30\div5=6$. Check: $6\times5=30$.
 
-c) Since $5\times9=45$, we get $45:5=9$. Check: $9\times5=45$.
+c) Since $5\times9=45$, we get $45\div5=9$. Check: $9\times5=45$.
 
 So the results are $8$; $6$; $9$.
 :::
@@ -170,10 +170,10 @@ b) Another day, she packs $12$ cupcakes into boxes, $2$ cupcakes in each box. Ho
 **Solution**
 
 a) The number of cupcakes on each plate is
-$$12:2=6\ \text{(cupcakes)}.$$
+$$12\div2=6\ \text{(cupcakes)}.$$
 
 b) The number of boxes Grandma needs is
-$$12:2=6\ \text{(boxes)}.$$
+$$12\div2=6\ \text{(boxes)}.$$
 
 Check: $6\times2=12$ in both parts.
 
@@ -197,31 +197,31 @@ These are the steps in this chapter that are easiest to rush. Read the "Why?" li
 :::warning
 **Sharing, but not equally.**
 
-**Common slip.** "Share $10$ sweets between $2$ children: one gets $6$ and the other gets $4$, so $10:2=6$."
+**Common slip.** "Share $10$ sweets between $2$ children: one gets $6$ and the other gets $4$, so $10\div2=6$."
 
 **Why?** Division means every part is the same size. With $6$ and $4$, one child would feel left out.
 
-**Try this instead.** Give one sweet to each child in turn until none are left: each gets $5$, so $10:2=5$.
+**Try this instead.** Give one sweet to each child in turn until none are left: each gets $5$, so $10\div2=5$.
 :::
 
 :::warning
 **Not checking a division.**
 
-**Common slip.** $20:5=5$.
+**Common slip.** $20\div5=5$.
 
 **Why?** If the answer were $5$, then $5\times5$ would give back $20$, but $5\times5=25$.
 
-**Try this instead.** Look for five times what makes $20$: $5\times4=20$, so $20:5=4$.
+**Try this instead.** Look for five times what makes $20$: $5\times4=20$, so $20\div5=4$.
 :::
 
 :::warning
 **Mixing up the names of the numbers.**
 
-**Common slip.** "In $18:2=9$, the number $2$ is the quotient."
+**Common slip.** "In $18\div2=9$, the number $2$ is the quotient."
 
 **Why?** The quotient is the result of a division. The number we divide by is the divisor.
 
-**Try this instead.** In $18:2=9$, the dividend is $18$, the divisor is $2$ and the quotient is $9$.
+**Try this instead.** In $18\div2=9$, the dividend is $18$, the divisor is $2$ and the quotient is $9$.
 :::
 
 ## Practice at four levels
@@ -259,7 +259,7 @@ c) The number $2$ is added $8$ times, so $2+2+2+2+2+2+2+2=2\times8=16$.
 :::exercise Recall
 a) In $2\times9=18$, name the factors and the product.
 
-b) In $18:2=9$, name the dividend, the divisor and the quotient.
+b) In $18\div2=9$, name the dividend, the divisor and the quotient.
 
 ::hint
 **Key idea.** The result of a multiplication is the product; the result of a division is the quotient.
@@ -271,7 +271,7 @@ b) In $18:2=9$, name the dividend, the divisor and the quotient.
 ::solution
 a) In $2\times9=18$, the factors are $2$ and $9$, and the product is $18$.
 
-b) In $18:2=9$, the dividend is $18$, the divisor is $2$ and the quotient is $9$.
+b) In $18\div2=9$, the dividend is $18$, the divisor is $2$ and the quotient is $9$.
 
 **Answer:** a) factors $2$ and $9$, product $18$; b) dividend $18$, divisor $2$, quotient $9$.
 :::
@@ -311,13 +311,13 @@ d) Counting in twos ten times ends at $20$. So $2\times10=20$.
 :::exercise Understanding
 Work out, then check by multiplying:
 
-a) $14:2$;
+a) $14\div2$;
 
-b) $40:5$;
+b) $40\div5$;
 
-c) $25:5$;
+c) $25\div5$;
 
-d) $20:2$.
+d) $20\div2$.
 
 ::hint
 **Key idea.** Find the times-table fact whose product is the dividend.
@@ -327,13 +327,13 @@ d) $20:2$.
 2. Multiply the quotient by the divisor to check.
 
 ::solution
-a) Since $2\times7=14$, we get $14:2=7$. Check: $7\times2=14$.
+a) Since $2\times7=14$, we get $14\div2=7$. Check: $7\times2=14$.
 
-b) Since $5\times8=40$, we get $40:5=8$. Check: $8\times5=40$.
+b) Since $5\times8=40$, we get $40\div5=8$. Check: $8\times5=40$.
 
-c) Since $5\times5=25$, we get $25:5=5$. Check: $5\times5=25$.
+c) Since $5\times5=25$, we get $25\div5=5$. Check: $5\times5=25$.
 
-d) Since $2\times10=20$, we get $20:2=10$. Check: $10\times2=20$.
+d) Since $2\times10=20$, we get $20\div2=10$. Check: $10\times2=20$.
 
 **Answer:** $7$; $8$; $5$; $10$.
 :::
@@ -341,9 +341,9 @@ d) Since $2\times10=20$, we get $20:2=10$. Check: $10\times2=20$.
 :::exercise Understanding
 Fill in each box:
 
-a) $2\times\square=16$ and $16:2=\square$;
+a) $2\times\square=16$ and $16\div2=\square$;
 
-b) $5\times\square=35$ and $35:5=\square$.
+b) $5\times\square=35$ and $35\div5=\square$.
 
 ::hint
 **Key idea.** A multiplication and a division from the same fact use the same three numbers.
@@ -353,9 +353,9 @@ b) $5\times\square=35$ and $35:5=\square$.
 2. Use that number as the quotient.
 
 ::solution
-a) Counting in twos, $2\times8=16$, so the missing factor is $8$. Then $16:2=8$.
+a) Counting in twos, $2\times8=16$, so the missing factor is $8$. Then $16\div2=8$.
 
-b) Counting in fives, $5\times7=35$, so the missing factor is $7$. Then $35:5=7$.
+b) Counting in fives, $5\times7=35$, so the missing factor is $7$. Then $35\div5=7$.
 
 **Answer:** a) $8$ and $8$; b) $7$ and $7$.
 :::
@@ -381,9 +381,9 @@ a) The number of chopsticks Mai needs is:
 $$2\times5=10\ \text{(chopsticks)}.$$
 
 b) The number of pairs Mai makes is:
-$$10:2=5\ \text{(pairs)}.$$
+$$10\div2=5\ \text{(pairs)}.$$
 
-The two answers come from the same fact: $2\times5=10$ gives $10:2=5$.
+The two answers come from the same fact: $2\times5=10$ gives $10\div2=5$.
 
 So Mai needs $10$ chopsticks, and she puts them back as $5$ pairs.
 
@@ -421,7 +421,7 @@ In a PE lesson, $18$ children stand in pairs for a game. How many pairs are ther
 
 ::solution
 The number of pairs is:
-$$18:2=9\ \text{(pairs)}.$$
+$$18\div2=9\ \text{(pairs)}.$$
 
 Check: $9\times2=18$.
 
@@ -470,7 +470,7 @@ A flower shop has $40$ roses. The florist makes bunches of $5$ roses each, and t
 
 ::solution
 The number of bunches the florist makes is:
-$$40:5=8\ \text{(bunches)}.$$
+$$40\div5=8\ \text{(bunches)}.$$
 
 The number of bunches left is:
 $$8-3=5\ \text{(bunches)}.$$

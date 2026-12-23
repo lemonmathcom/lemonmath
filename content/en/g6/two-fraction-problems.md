@@ -21,7 +21,7 @@ Who already knows the original price? Ms Mai knows the price of the shirt and wa
 
 ## Problem 1: finding a fraction of a given number
 
-To find $\dfrac35$ of $40$, we split $40$ into $5$ equal parts, each part being $40:5=8$. Taking $3$ such parts gives $3\cdot8=24$.
+To find $\dfrac35$ of $40$, we split $40$ into $5$ equal parts, each part being $40\div5=8$. Taking $3$ such parts gives $3\cdot8=24$.
 
 :::diagram $\dfrac35$ of $40$
 alt: A long strip standing for the number 40, split into 5 equal parts of 8 each; the first three parts are shaded, showing that 3/5 of 40 is 24
@@ -68,14 +68,14 @@ For Ms Mai: the saving is $\dfrac15$ of $300$ thousand dong, that is, $300\cdot\
 
 Now work backwards. If $\dfrac35$ of a number is $24$, how can you find the original number?
 
-Look at the strip again: $3$ parts make $24$, so $1$ part is $24:3=8$, and all $5$ parts make $5\cdot8=40$. The two steps "divide by $3$, then multiply by $5$" together are just multiplying by $\dfrac53$, that is, dividing by $\dfrac35$: $24:\dfrac35=24\cdot\dfrac53=40$.
+Look at the strip again: $3$ parts make $24$, so $1$ part is $24\div3=8$, and all $5$ parts make $5\cdot8=40$. The two steps "divide by $3$, then multiply by $5$" together are just multiplying by $\dfrac53$, that is, dividing by $\dfrac35$: $24\div\dfrac35=24\cdot\dfrac53=40$.
 
 :::theorem Finding a number from a fraction of it
 To find a number when $\dfrac{m}{n}$ of it equals $a$, work out
-$$a:\dfrac{m}{n}\qquad(m,\ n\in\mathbb{N}^*).$$
+$$a\div\dfrac{m}{n}\qquad(m,\ n\in\mathbb{N}^*).$$
 :::
 
-For Mr Tuấn: the original price is the whole, taken as $1$. After $\dfrac15$ is taken off, the price paid is $1-\dfrac15=\dfrac45$ of the original price, and that $\dfrac45$ equals $240$ thousand dong. So the original price is $240:\dfrac45=300$ thousand dong.
+For Mr Tuấn: the original price is the whole, taken as $1$. After $\dfrac15$ is taken off, the price paid is $1-\dfrac15=\dfrac45$ of the original price, and that $\dfrac45$ equals $240$ thousand dong. So the original price is $240\div\dfrac45=300$ thousand dong.
 
 :::tip Multiply or divide?
 Ask: **do I already know the whole?**
@@ -135,10 +135,10 @@ b) $\dfrac{5}{4}$ of the number is $35$.
 **Solution.**
 
 a) The number is
-$$18:\dfrac{2}{3}=18\cdot\dfrac{3}{2}=27.$$
+$$18\div\dfrac{2}{3}=18\cdot\dfrac{3}{2}=27.$$
 
 b) The number is
-$$35:\dfrac{5}{4}=35\cdot\dfrac{4}{5}=28.$$
+$$35\div\dfrac{5}{4}=35\cdot\dfrac{4}{5}=28.$$
 
 Check: $27\cdot\dfrac23=18$ and $28\cdot\dfrac54=35$, both correct.
 
@@ -155,7 +155,7 @@ An has read $\dfrac25$ of a book, which is $48$ pages. How many pages does the b
 **Solution.**
 
 We know that $\dfrac25$ of the book is $48$ pages, and we need the whole book. The number of pages in the book is
-$$48:\dfrac{2}{5}=48\cdot\dfrac{5}{2}=120\ (\text{pages}).$$
+$$48\div\dfrac{2}{5}=48\cdot\dfrac{5}{2}=120\ (\text{pages}).$$
 
 The number of pages An still has to read is
 $$120-48=72\ (\text{pages}).$$
@@ -178,7 +178,7 @@ A shop takes $\dfrac15$ off the marked price of every item. Mr Tuấn buys a pai
 $$1-\dfrac{1}{5}=\dfrac{4}{5}\ (\text{of the marked price}).$$
 
 So $\dfrac45$ of the marked price is $240$ thousand dong. The marked price of the shoes is
-$$240:\dfrac{4}{5}=240\cdot\dfrac{5}{4}=300\ (\text{thousand dong}).$$
+$$240\div\dfrac{4}{5}=240\cdot\dfrac{5}{4}=300\ (\text{thousand dong}).$$
 
 So the marked price of the shoes is $300$ thousand dong.
 
@@ -186,10 +186,10 @@ So the marked price of the shoes is $300$ thousand dong.
 :::
 
 :::warning Common mistakes
-- **Multiplying when you should divide.** **Incorrect** "$\dfrac23$ of a number is $18$, so the number is $18\cdot\dfrac23=12$." **Why?** $12$ is smaller than $18$, but the whole must be bigger than its part. **Correction** $18:\dfrac23=27$.
-- **Dividing when you should multiply.** **Incorrect** "$\dfrac35$ of $40$ is $40:\dfrac35=\dfrac{200}{3}$." **Why?** The whole, $40$, is already known; we only need to take a part of it. **Correction** $40\cdot\dfrac35=24$.
-- **Taking the fraction of the wrong quantity.** **Incorrect** the price after a $\dfrac15$ discount is $240$, so the original price is $240+240\cdot\dfrac15=288$. **Why?** The $\dfrac15$ is of the original price, not of $240$. **Correction** $240:\dfrac45=300$.
-- **Skipping the "remaining part" step.** **Incorrect** "$\dfrac15$ off, paid $240$ thousand, so the original price is $240:\dfrac15=1200$." **Why?** $240$ thousand matches the part still paid, which is $\dfrac45$, not $\dfrac15$. **Correction** $240:\dfrac45=300$.
+- **Multiplying when you should divide.** **Incorrect** "$\dfrac23$ of a number is $18$, so the number is $18\cdot\dfrac23=12$." **Why?** $12$ is smaller than $18$, but the whole must be bigger than its part. **Correction** $18\div\dfrac23=27$.
+- **Dividing when you should multiply.** **Incorrect** "$\dfrac35$ of $40$ is $40\div\dfrac35=\dfrac{200}{3}$." **Why?** The whole, $40$, is already known; we only need to take a part of it. **Correction** $40\cdot\dfrac35=24$.
+- **Taking the fraction of the wrong quantity.** **Incorrect** the price after a $\dfrac15$ discount is $240$, so the original price is $240+240\cdot\dfrac15=288$. **Why?** The $\dfrac15$ is of the original price, not of $240$. **Correction** $240\div\dfrac45=300$.
+- **Skipping the "remaining part" step.** **Incorrect** "$\dfrac15$ off, paid $240$ thousand, so the original price is $240\div\dfrac15=1200$." **Why?** $240$ thousand matches the part still paid, which is $\dfrac45$, not $\dfrac15$. **Correction** $240\div\dfrac45=300$.
 :::
 
 ## Key terms
@@ -207,7 +207,7 @@ So the marked price of the shoes is $300$ thousand dong.
 ## Summary
 
 - $\dfrac{m}{n}$ of the number $b$ is $b\cdot\dfrac{m}{n}$ (know the whole, want a part: multiply).
-- If $\dfrac{m}{n}$ of a number is $a$, then the number is $a:\dfrac{m}{n}$ (know a part, want the whole: divide).
+- If $\dfrac{m}{n}$ of a number is $a$, then the number is $a\div\dfrac{m}{n}$ (know a part, want the whole: divide).
 - In a problem with several steps, ask which fraction of the whole the given number represents. It is often the fraction left over, $1-\dfrac{m}{n}$.
 - Once you have found the whole, take the given fraction of your answer. Do you get the number you started with?
 
@@ -256,19 +256,19 @@ b) $\dfrac{4}{7}$ of the number is $36$;
 c) $\dfrac{5}{6}$ of the number is $\dfrac{10}{3}$.
 
 ::hint
-**What you need:** if $\dfrac{m}{n}$ of a number is $a$, then the number is $a:\dfrac{m}{n}$.
+**What you need:** if $\dfrac{m}{n}$ of a number is $a$, then the number is $a\div\dfrac{m}{n}$.
 
 **Steps:**
 1. Write the division.
 2. Turn it into multiplying by the reciprocal, then calculate.
 
 ::solution
-a) The number is $24:\dfrac{3}{5}=24\cdot\dfrac{5}{3}=8\cdot5=40$.
+a) The number is $24\div\dfrac{3}{5}=24\cdot\dfrac{5}{3}=8\cdot5=40$.
 
-b) The number is $36:\dfrac{4}{7}=36\cdot\dfrac{7}{4}=9\cdot7=63$.
+b) The number is $36\div\dfrac{4}{7}=36\cdot\dfrac{7}{4}=9\cdot7=63$.
 
 c) The number is
-$$\dfrac{10}{3}:\dfrac{5}{6}=\dfrac{10}{3}\cdot\dfrac{6}{5}=\dfrac{2\cdot2}{1\cdot1}=4.$$
+$$\dfrac{10}{3}\div\dfrac{5}{6}=\dfrac{10}{3}\cdot\dfrac{6}{5}=\dfrac{2\cdot2}{1\cdot1}=4.$$
 
 So the numbers are $40$; $63$; $4$.
 
@@ -354,12 +354,12 @@ Hùng is saving up for a bicycle. So far he has $1200$ thousand dong, which is $
 **What you need:** $\dfrac35$ of the price is known, so find the whole price by dividing.
 
 **Steps:**
-1. Find the price: $1200:\dfrac35$.
+1. Find the price: $1200\div\dfrac35$.
 2. Subtract the money Hùng already has.
 
 ::solution
 The price of the bicycle is
-$$1200:\dfrac{3}{5}=1200\cdot\dfrac{5}{3}=400\cdot5=2000\ (\text{thousand dong}).$$
+$$1200\div\dfrac{3}{5}=1200\cdot\dfrac{5}{3}=400\cdot5=2000\ (\text{thousand dong}).$$
 
 The extra money Hùng needs is
 $$2000-1200=800\ (\text{thousand dong}).$$
@@ -384,7 +384,7 @@ After $\dfrac14$ is taken off, the price paid is
 $$1-\dfrac{1}{4}=\dfrac{3}{4}\ (\text{of the marked price}).$$
 
 So $\dfrac34$ of the marked price is $270$ thousand dong. The marked price of the backpack is
-$$270:\dfrac{3}{4}=270\cdot\dfrac{4}{3}=360\ (\text{thousand dong}).$$
+$$270\div\dfrac{3}{4}=270\cdot\dfrac{4}{3}=360\ (\text{thousand dong}).$$
 
 So the marked price of the backpack is $360$ thousand dong.
 
@@ -435,7 +435,7 @@ After the two days, the water left is
 $$\dfrac{2}{3}-\dfrac{4}{15}=\dfrac{10}{15}-\dfrac{4}{15}=\dfrac{6}{15}=\dfrac{2}{5}\ (\text{of the tank}).$$
 
 So $\dfrac25$ of the water at the start is $120$ litres. The water in the tank at the start was
-$$120:\dfrac{2}{5}=120\cdot\dfrac{5}{2}=300\ (\text{litres}).$$
+$$120\div\dfrac{2}{5}=120\cdot\dfrac{5}{2}=300\ (\text{litres}).$$
 
 Check: on the first day they use $100$ litres, leaving $200$ litres; on the second day they use $200\cdot\dfrac25=80$ litres, leaving $120$ litres. Correct.
 
@@ -463,7 +463,7 @@ B. $18$.
 C. $36$.
 D. $24$.
 ::key B
-$12:\dfrac23=12\cdot\dfrac32=18$. A multiplies instead of dividing; C only multiplies by $3$; D only multiplies by $2$.
+$12\div\dfrac23=12\cdot\dfrac32=18$. A multiplies instead of dividing; C only multiplies by $3$; D only multiplies by $2$.
 
 ::mc VD
 A class has $32$ students, and girls make up $\dfrac38$ of the class. The number of boys is
@@ -481,7 +481,7 @@ B. $320$ thousand dong.
 C. $2000$ thousand dong.
 D. $500$ thousand dong.
 ::key D
-$400$ is $\dfrac45$ of the marked price, so the marked price is $400:\dfrac45=500$. A works out $400+80$; B multiplies by $\dfrac45$; C divides by $\dfrac15$.
+$400$ is $\dfrac45$ of the marked price, so the marked price is $400\div\dfrac45=500$. A works out $400+80$; B multiplies by $\dfrac45$; C divides by $\dfrac15$.
 
 ::tf TH VD VD VD
 A book has $150$ pages. On the first day, An reads $\dfrac25$ of the book. On the second day, An reads $\dfrac13$ of the remaining pages. Decide whether each statement is true or false.
@@ -500,5 +500,5 @@ $48\cdot\dfrac56=8\cdot5=40$.
 ::sa TH
 $\dfrac{3}{4}$ of a journey is $60$ km. How many kilometres long is the whole journey?
 ::key 80
-$60:\dfrac34=60\cdot\dfrac43=80$ (km).
+$60\div\dfrac34=60\cdot\dfrac43=80$ (km).
 :::

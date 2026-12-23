@@ -187,7 +187,7 @@ Suppose a garden is a rhombus $ABCD$ whose diagonals are $AC=24$ m and $BD=18$ m
 $$AB^2=OA^2+OB^2=144+81=225,\quad\text{so}\quad AB=15\ (\text{m}).$$
 A rhombus has four equal sides, so the perimeter is $4\cdot15=60$ (m).
 
-Each side is $15$ m long, which is $15:3=5$ gaps of $3$ m, so there are $4\cdot5=20$ gaps round the garden. The fence is a closed loop, so the number of posts equals the number of gaps: $20$ posts.
+Each side is $15$ m long, which is $15\div3=5$ gaps of $3$ m, so there are $4\cdot5=20$ gaps round the garden. The fence is a closed loop, so the number of posts equals the number of gaps: $20$ posts.
 
 So the fence is $60$ m long and $20$ posts are needed.
 
@@ -242,7 +242,7 @@ Rhombus $ABCD$ has perimeter $36$ cm and $\angle A=110^\circ$. Find the side $AB
 2. Find $\angle C$, $\angle B$ and $\angle D$.
 
 ::solution
-We have $AB=36:4=9$ cm. Opposite angles are equal, so $\angle C=\angle A=110^\circ$. Adjacent angles are supplementary, so $\angle B=180^\circ-110^\circ=70^\circ$ and $\angle D=\angle B=70^\circ$.
+We have $AB=36\div4=9$ cm. Opposite angles are equal, so $\angle C=\angle A=110^\circ$. Adjacent angles are supplementary, so $\angle B=180^\circ-110^\circ=70^\circ$ and $\angle D=\angle B=70^\circ$.
 
 So $AB=9$ cm, $\angle C=110^\circ$ and $\angle B=\angle D=70^\circ$.
 
@@ -394,7 +394,7 @@ b) About how long is the diagonal of one tile, in centimetres?
 2. Find the diagonal by Pythagoras' theorem.
 
 ::solution
-a) We have $4.8$ m $=480$ cm and $3.2$ m $=320$ cm. Along the length there are $480:40=12$ tiles and along the width $320:40=8$ tiles. The number of tiles is $12\cdot8=96$.
+a) We have $4.8$ m $=480$ cm and $3.2$ m $=320$ cm. Along the length there are $480\div40=12$ tiles and along the width $320\div40=8$ tiles. The number of tiles is $12\cdot8=96$.
 
 b) The diagonal of a tile is $40\sqrt2\approx56.6$ (cm).
 
@@ -428,11 +428,11 @@ Let $ABCD$ be a square. Points $E$ and $F$ lie on the sides $BC$ and $CD$ so tha
 **What you need:** congruent triangles (side-angle-side); corresponding angles are equal; the two acute angles of a right-angled triangle add up to $90^\circ$.
 
 **Steps:**
-1. Prove that $\triangle ABE=\triangle BCF$.
+1. Prove that $\triangle ABE\cong\triangle BCF$.
 2. Let $G$ be the intersection of $AE$ and $BF$, then consider triangle $BGE$.
 
 ::solution
-Consider $\triangle ABE$ and $\triangle BCF$: $AB=BC$ (sides of the square), $\angle ABE=\angle BCF=90^\circ$ and $BE=CF$ (given). Hence $\triangle ABE=\triangle BCF$ (side-angle-side), so $AE=BF$ and $\angle BAE=\angle CBF$.
+Consider $\triangle ABE$ and $\triangle BCF$: $AB=BC$ (sides of the square), $\angle ABE=\angle BCF=90^\circ$ and $BE=CF$ (given). Hence $\triangle ABE\cong\triangle BCF$ (side-angle-side), so $AE=BF$ and $\angle BAE=\angle CBF$.
 
 Let $G$ be the intersection of $AE$ and $BF$. In the right-angled triangle $ABE$ (right angle at $B$) we have $\angle BAE+\angle AEB=90^\circ$. Since $\angle BAE=\angle CBF$, we get $\angle GBE+\angle GEB=90^\circ$. In triangle $BGE$, $\angle BGE=180^\circ-90^\circ=90^\circ$, so $AE\perp BF$.
 
@@ -478,7 +478,7 @@ B. $60^\circ$.
 C. $30^\circ$.
 D. $90^\circ$.
 ::key A
-A diagonal bisects a right angle, so each angle is $90^\circ:2=45^\circ$. D is the angle at each vertex of the square.
+A diagonal bisects a right angle, so each angle is $90^\circ\div2=45^\circ$. D is the angle at each vertex of the square.
 
 ::tf TH NB TH NB
 Rhombus $ABCD$ has side $6$ cm and $\angle A=60^\circ$.
@@ -497,7 +497,7 @@ Half of the diagonals are $12$ cm and $5$ cm, so the side is $\sqrt{144+25}=13$ 
 ::sa TH
 A square has perimeter $36$ cm. Find its side (cm).
 ::key 9
-The side of the square is $36:4=9$ cm.
+The side of the square is $36\div4=9$ cm.
 
 ::sa VD
 Hùng makes a rhombus-shaped kite from two bamboo sticks of length $48$ cm and $64$ cm, crossing at right angles at the midpoint of each stick. He runs a string all the way round the edge. How long is the string, in centimetres?

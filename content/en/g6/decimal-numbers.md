@@ -144,7 +144,7 @@ Calculate:
 
 a) $(-1.25)\cdot0.8$;
 
-b) $(-3.6):(-0.12)$;
+b) $(-3.6)\div(-0.12)$;
 
 c) $0.45\cdot(-20)$.
 
@@ -153,8 +153,8 @@ c) $0.45\cdot(-20)$.
 a) The signs are different, so the product is negative. We have $1.25\cdot0.8=1$, so
 $$(-1.25)\cdot0.8=-1.$$
 
-b) The signs are the same, so the quotient is positive. We have $3.6:0.12=360:12=30$, so
-$$(-3.6):(-0.12)=30.$$
+b) The signs are the same, so the quotient is positive. We have $3.6\div0.12=360\div12=30$, so
+$$(-3.6)\div(-0.12)=30.$$
 
 c) The signs are different, so the product is negative. We have $0.45\cdot20=9$, so
 $$0.45\cdot(-20)=-9.$$
@@ -209,7 +209,7 @@ So in the evening the temperature on the mountain top is $0.3^\circ\text{C}$.
 - **Comparing negative decimals like positive ones.** **Incorrect** $-3.4>-3.25$ "because $3.4>3.25$". **Why?** For negative numbers, the one with the larger number part is smaller. **Correction** $-3.4<-3.25$.
 - **Comparing by counting digits.** **Incorrect** $3.25>3.4$ "because $325>34$". **Why?** Compare place by place from left to right, starting with the whole-number part. **Correction** In the tenths place $2<4$, so $3.25<3.4$.
 - **Forgetting the sign when subtracting.** **Incorrect** $3.2-5.75=2.55$. **Why?** The number subtracted is larger, so the difference must be negative. **Correction** $3.2-5.75=-2.55$.
-- **Putting the decimal point in the wrong place when dividing.** **Incorrect** $3.6:0.12=3$. **Why?** The decimal point must move the same number of places in both numbers: $360:12$. **Correction** $3.6:0.12=30$.
+- **Putting the decimal point in the wrong place when dividing.** **Incorrect** $3.6\div0.12=3$. **Why?** The decimal point must move the same number of places in both numbers: $360\div12$. **Correction** $3.6\div0.12=30$.
 :::
 
 ## Key terms
@@ -367,9 +367,9 @@ Calculate:
 
 a) $(-0.25)\cdot(-1.6)$;
 
-b) $4.5:(-0.15)$;
+b) $4.5\div(-0.15)$;
 
-c) $(-2.4)\cdot0.5-1.8:0.6$.
+c) $(-2.4)\cdot0.5-1.8\div0.6$.
 
 ::hint
 **What you need:** same signs give a positive product or quotient, different signs a negative one. Multiply and divide first, then add and subtract.
@@ -382,14 +382,14 @@ c) $(-2.4)\cdot0.5-1.8:0.6$.
 a) The signs are the same, so the product is positive:
 $$(-0.25)\cdot(-1.6)=0.25\cdot1.6=0.4.$$
 
-b) The signs are different, so the quotient is negative. We have $4.5:0.15=450:15=30$, so
-$$4.5:(-0.15)=-30.$$
+b) The signs are different, so the quotient is negative. We have $4.5\div0.15=450\div15=30$, so
+$$4.5\div(-0.15)=-30.$$
 
 c) Multiply and divide first:
-$$(-2.4)\cdot0.5=-1.2;\qquad 1.8:0.6=3.$$
+$$(-2.4)\cdot0.5=-1.2;\qquad 1.8\div0.6=3.$$
 
 Hence
-$$(-2.4)\cdot0.5-1.8:0.6=-1.2-3=-4.2.$$
+$$(-2.4)\cdot0.5-1.8\div0.6=-1.2-3=-4.2.$$
 
 So the results are $0.4$; $-30$; $-4.2$.
 

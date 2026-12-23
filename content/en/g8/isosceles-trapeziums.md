@@ -71,13 +71,13 @@ right A H D
 right B K C
 :::
 
-Since $AB\parallel CD$, the distances from $A$ and from $B$ to $CD$ are equal, that is, $AH=BK$. The two right triangles $AHD$ and $BKC$ have $\angle AHD=\angle BKC=90^\circ$, $AH=BK$ and $\angle DAH=90^\circ-\angle D=90^\circ-\angle C=\angle CBK$. Hence $\triangle AHD=\triangle BKC$ (angle - side - angle), so $AD=BC$.
+Since $AB\parallel CD$, the distances from $A$ and from $B$ to $CD$ are equal, that is, $AH=BK$. The two right triangles $AHD$ and $BKC$ have $\angle AHD=\angle BKC=90^\circ$, $AH=BK$ and $\angle DAH=90^\circ-\angle D=90^\circ-\angle C=\angle CBK$. Hence $\triangle AHD\cong\triangle BKC$ (angle - side - angle), so $AD=BC$.
 
 :::theorem The two diagonals are equal
 In an isosceles trapezium, the two diagonals are equal.
 :::
 
-Why? Consider $\triangle ADC$ and $\triangle BCD$. We have $AD=BC$ (just proved), $\angle ADC=\angle BCD$ (the base angles) and $DC$ is a common side. Hence $\triangle ADC=\triangle BCD$ (side - angle - side), so $AC=BD$.
+Why? Consider $\triangle ADC$ and $\triangle BCD$. We have $AD=BC$ (just proved), $\angle ADC=\angle BCD$ (the base angles) and $DC$ is a common side. Hence $\triangle ADC\cong\triangle BCD$ (side - angle - side), so $AC=BD$.
 
 :::diagram The two diagonals $AC$ and $BD$ are equal
 alt: Isosceles trapezium ABCD with the two diagonals AC and BD carrying two equal tick marks
@@ -416,14 +416,14 @@ So the four angles are $70^\circ$, $70^\circ$, $110^\circ$, $110^\circ$.
 The diagonals $AC$ and $BD$ of the isosceles trapezium $ABCD$ ($AB\parallel CD$) meet at $O$. Prove that $OC=OD$ and $OA=OB$.
 
 ::hint
-**What you need:** $\triangle ADC=\triangle BCD$ (shown in the lesson), so $\angle ACD=\angle BDC$; a triangle with two equal angles is isosceles.
+**What you need:** $\triangle ADC\cong\triangle BCD$ (shown in the lesson), so $\angle ACD=\angle BDC$; a triangle with two equal angles is isosceles.
 
 **Steps:**
 1. Prove that $\triangle OCD$ is isosceles at $O$.
 2. Use $AC=BD$ to deduce $OA=OB$.
 
 ::solution
-Since $\triangle ADC=\triangle BCD$, we have $\angle ACD=\angle BDC$, that is, $\angle OCD=\angle ODC$. Triangle $OCD$ has two equal base angles, so it is isosceles at $O$, and $OC=OD$.
+Since $\triangle ADC\cong\triangle BCD$, we have $\angle ACD=\angle BDC$, that is, $\angle OCD=\angle ODC$. Triangle $OCD$ has two equal base angles, so it is isosceles at $O$, and $OC=OD$.
 
 The two diagonals are equal, so $AC=BD$. Hence $OA=AC-OC=BD-OD=OB$.
 

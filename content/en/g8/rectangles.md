@@ -328,7 +328,7 @@ The parallelogram $ABCD$ has equal diagonals, $AC=BD$. Prove that $ABCD$ is a re
 **What you need:** $AB\parallel CD$, so $\angle ABC+\angle DCB=180^\circ$ (co-interior angles); congruent triangles have equal corresponding angles.
 
 **Steps:**
-1. Prove that $\triangle ABC=\triangle DCB$.
+1. Prove that $\triangle ABC\cong\triangle DCB$.
 2. Deduce that $\angle ABC=\angle DCB$, then calculate.
 
 ::solution
@@ -340,7 +340,7 @@ Consider the triangles $ABC$ and $DCB$. We have:
 - $BC$ is common;
 - $AC=DB$ (given).
 
-Hence $\triangle ABC=\triangle DCB$ (side - side - side). So $\angle ABC=\angle DCB$ (corresponding angles).
+Hence $\triangle ABC\cong\triangle DCB$ (side - side - side). So $\angle ABC=\angle DCB$ (corresponding angles).
 
 Since $ABCD$ is a parallelogram, $AB\parallel CD$. The angles $\angle ABC$ and $\angle DCB$ are co-interior angles of $AB\parallel CD$ with transversal $BC$, so
 $$\angle ABC+\angle DCB=180^\circ.$$

@@ -89,6 +89,36 @@ Viết số trăm trước. Tiếng “bảy mươi” cho em biết chữ số 
 $2$ trăm, $7$ chục, $3$ đơn vị. $273=200+70+3$.
 :::
 
+## Thêm, bớt 10 và 100
+
+:::tip Thêm một chục, thêm một trăm
+Cộng $10$ là thêm một chục, nên chữ số hàng chục tăng thêm $1$: $345+10=355$. Cộng $100$ là thêm một trăm, nên chữ số hàng trăm tăng thêm $1$: $345+100=445$. Trừ $10$ hay trừ $100$ thì chữ số ở hàng ấy giảm đi $1$: $345-10=335$ và $345-100=245$. Em cẩn thận khi chữ số hàng chục là $9$: mười chục thành một trăm mới, nên $390+10=400$.
+:::
+
+:::exercise
+Tính nhẩm.
+
+a) $527+10$
+
+b) $527+100$
+
+c) $527-10$
+
+d) $527-100$
+
+::hint
+Chữ số nào thay đổi: hàng chục hay hàng trăm? Nó tăng hay giảm $1$?
+
+::solution
+a) Thêm một chục: $527+10=537$.
+
+b) Thêm một trăm: $527+100=627$.
+
+c) Bớt một chục: $527-10=517$.
+
+d) Bớt một trăm: $527-100=427$.
+:::
+
 ## Tóm tắt
 
 - Viết lần lượt chữ số hàng trăm, hàng chục rồi hàng đơn vị.

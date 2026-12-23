@@ -39,7 +39,7 @@ $$b\cdot\dfrac{m}{100}.$$
 
 :::theorem Finding the whole from a percentage of it
 To find a number when $m\%$ of it equals $a$, work out
-$$a:\dfrac{m}{100}.$$
+$$a\div\dfrac{m}{100}.$$
 :::
 
 ## Worked examples
@@ -286,7 +286,7 @@ a) $30\%$ of the number is $21$;
 b) $1.5\%$ of the number is $3$.
 
 ::hint
-**Key idea.** If $m\%$ of a number is $a$, the number is $a:\dfrac{m}{100}$.
+**Key idea.** If $m\%$ of a number is $a$, the number is $a\div\dfrac{m}{100}$.
 
 **How to start**
 1. Write the division.
@@ -294,10 +294,10 @@ b) $1.5\%$ of the number is $3$.
 
 ::solution
 a) The number is
-$$21:\dfrac{30}{100}=21\cdot\dfrac{100}{30}=70.$$
+$$21\div\dfrac{30}{100}=21\cdot\dfrac{100}{30}=70.$$
 
 b) The number is
-$$3:\dfrac{1.5}{100}=3\cdot\dfrac{100}{1.5}=\dfrac{300}{1.5}=200.$$
+$$3\div\dfrac{1.5}{100}=3\cdot\dfrac{100}{1.5}=\dfrac{300}{1.5}=200.$$
 
 Check: $70\cdot\dfrac{30}{100}=21$ and $200\cdot\dfrac{1.5}{100}=3$, both correct.
 
