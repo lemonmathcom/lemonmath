@@ -39,7 +39,7 @@ def main(argv):
     if thieu: print('\nTHIẾU:', ' '.join(thieu))
     if lech:
         print('\nKHÁC ĐÁP ÁN TRÊN WEB (tính lại tay)')
-        for ma, q, b in lech: print(f'  {ma} {q["key"]}: web {q["da"]}, Gemini {b["DAPAN"]}\n     {q["q"][:400]}\n     {q["o"]}\n     ghi chú: {b.get("GHICHU", "")}')
+        for ma, q, b in lech: print(f'  {ma} {q["key"]}: web {K.dap_an(du, ma)}, Gemini {b["DAPAN"]}\n     {q["q"][:400]}\n     {q["o"]}\n     ghi chú: {b.get("GHICHU", "")}')
     if ghichu: print('\nGHI CHÚ VỀ ĐỀ'); [print(' ', ma, w) for ma, w in ghichu]
     if '--ghi' not in argv: return
     os.makedirs(hints, exist_ok=True)

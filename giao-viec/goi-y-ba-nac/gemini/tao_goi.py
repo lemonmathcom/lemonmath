@@ -6,7 +6,7 @@ du-lieu.json (mã câu → key, đề, giá trị phương án, đáp án trên 
 import html, io, json, os, re, shutil, subprocess, sys, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.abspath(HERE + '/../../..'); sys.path.insert(0, os.path.dirname(HERE)); sys.path.insert(0, HERE)
 from dung import value
-from cham import tex_so, tinh
+from cham import bam, tex_so, tinh
 
 CHUONG = [('HB', 'functions-quadratics'), ('VT', 'vectors'), ('MT', 'statements-sets'), ('DT', 'combinatorics'), ('TK', 'statistics'), ('XS', 'probability'), ('TD', 'coordinate-geometry')]
 MOI_GOI, MOI_GOI_HINH = 20, 9
@@ -98,7 +98,7 @@ def main(out):
     if os.path.exists(out): shutil.rmtree(out)
     os.makedirs(out + '/goi'); os.makedirs(out + '/goi-tu-sinh'); du = dict(goi={}, cau={}, ten={}); bang = []
     kt = re.split(r'^=== (\w\w) \| (.+)$', open(HERE + '/KIEN-THUC.txt', encoding='utf8').read(), flags=re.M); kt = {kt[i]: (kt[i + 1].strip(), kt[i + 2]) for i in range(1, len(kt), 3)}
-    tu_sinh_all = []
+    tu_sinh_all, rieng_all = [], []
     for pre, ch in CHUONG:
         tmp = out + '/cau.json'; subprocess.run(['node', HERE + '/../lay-cau.js', 'g10', ch, tmp], check=True, capture_output=True); I = json.load(open(tmp)); os.remove(tmp)
         rieng, hinh_ds, ts = [], [], []; n = 0
@@ -106,7 +106,7 @@ def main(out):
             c, h = cau(x)
             if x['ref'].get('generated'): ts.append(c); continue
             n += 1; ma = f'{pre}-{n:03d}'; (hinh_ds if h else rieng).append((ma, c, h))
-        lo = [(f'{pre}-{i // MOI_GOI + 1:02d}', rieng[i:i + MOI_GOI], '') for i in range(0, len(rieng), MOI_GOI)]
+        rieng_all.append((pre, rieng)); lo = [(f'{pre}-{i // MOI_GOI + 1:02d}', rieng[i:i + MOI_GOI], '') for i in range(0, len(rieng), MOI_GOI)]
         if len(lo) > 1 and len(lo[-1][1]) < 7: du_ra = lo.pop(); lo[-1] = (lo[-1][0], lo[-1][1] + du_ra[1], '')
         lo += [(f'{pre}-H{i // MOI_GOI_HINH + 1}', hinh_ds[i:i + MOI_GOI_HINH], 'h') for i in range(0, len(hinh_ds), MOI_GOI_HINH)]
         ts.sort(key=lambda c: re.sub(r'\d+', '0', c['q'])); ts = [(f'{pre}-T-{i:03d}', c, []) for i, c in enumerate(ts, 1)]
@@ -116,18 +116,27 @@ def main(out):
     for goi, ds, loai, pre in tu_sinh_all: ghi(out, du, kt, goi, ds, loai, pre)
     json.dump(du, open(out + '/du-lieu.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     for r in bang: print(*r, sep=' | ')
-    dong = '\n'.join(f'    {p:<6}{t[:32] if p == "TK" else t:<41}{f"{a} gói":<11}{f"{b} gói":<18}{f"{-(-c // 25)} gói"}' for p, t, n, a, b, c in bang)
-    doc_ = open(HERE + '/DOC-TRUOC.txt', encoding='utf8').read().replace('{{BANG}}', dong)
-    open(out + '/DOC-TRUOC.txt', 'w', encoding='utf-8-sig', newline='\r\n').write(doc_)
-    chuan_ = open(HERE + '/TIEU-CHUAN.txt', encoding='utf8').read().replace('GÓI VIỆC {{GOI}} · {{SO_CAU}} CÂU (từ {{DAU}} đến {{CUOI}})', 'BẢN TIÊU CHUẨN (đã có sẵn ở đầu mỗi gói)').replace('{{SO_CAU}}', '20').replace('{{DAU}}', 'HB-001')
-    open(out + '/TIEU-CHUAN.txt', 'w', encoding='utf-8-sig', newline='\r\n').write(chuan_)
+    tay = viet_tay(out, kt, rieng_all); doc_ = open(HERE + '/DOC-TRUOC.txt', encoding='utf8').read()
+    for a, b in (('{{SO_TEP}}', len(tay)), ('{{SO_CAU_TAY}}', f'{sum(tay):,}'.replace(',', '.')), ('{{SO_LUOT}}', sum(-(-n // MOI_GOI) for n in tay))): doc_ = doc_.replace(a, str(b))
+    open(out + '/DOC-TRUOC.txt', 'w', encoding='utf-8-sig', newline='\r\n').write(doc_); shutil.copy(HERE + '/GEMINI.md', out)
     for f in ('cham.py', 'chay_goi_y.py'): shutil.copy(HERE + '/' + f, out)
     for f in os.listdir(HERE + '/may'): shutil.copy(HERE + '/may/' + f, out)
     os.makedirs(out + '/ket-qua'); open(out + '/ket-qua/LUU-BAI-GEMINI-VAO-DAY.log', 'w').close()
     print(len(du['goi']), 'gói', len(du['cau']), 'câu')
+def viet_tay(out, kt, rieng_all):
+    """dan-tay/: mỗi chương một tệp chữ, Gemini trả lời 20 câu một lượt."""
+    os.makedirs(out + '/dan-tay'); so = []
+    for i, (pre, ds) in enumerate(rieng_all, 1):
+        t = viet_goi(f'chương {pre}', kt[pre][0], kt[pre][1], [(m, c) for m, c, _ in ds], False, False)
+        luat = f'''CÁCH TRẢ LỜI: tệp này có {len(ds)} câu. Mỗi lượt làm đúng {MOI_GOI} câu theo thứ tự trong Phần 9, rồi dừng.
+Khi được nhắn "tiếp" thì làm {MOI_GOI} câu kế tiếp, không nhắc lại gì. Lượt cuối làm nốt số câu còn lại và ghi HẾT CHƯƠNG ở ngoài khung mã.
+Chỗ nào bên dưới ghi {len(ds)} câu hoặc {len(ds)} khối thì hiểu là số câu của lượt đó.'''
+        dau, sau = t.split('\n', 1); k = sau.rindex('\n\nHẾT. Bây giờ')
+        open(f'{out}/dan-tay/{i}-{pre}.txt', 'w', encoding='utf8').write(dau + '\n\n' + luat + '\n' + sau[:k] + f'\n\nHẾT. Bây giờ làm {MOI_GOI} câu đầu tiên, từ {ds[0][0]}, đúng khuôn ở Phần 5.\n'); so.append(len(ds))
+    return so
 def ghi(out, du, kt, goi, ds, loai, pre):
     du['goi'][goi] = [m for m, _, _ in ds]; du['ten'][goi] = kt[pre][0]
-    for m, c, _ in ds: du['cau'][m] = c
+    for m, c, _ in ds: du['cau'][m] = dict(c, da=bam(m, c['da']))
     open(f'{out}/goi{"-tu-sinh" if loai == "t" else ""}/{goi}.txt', 'w', encoding='utf8').write(viet_goi(goi, kt[pre][0], kt[pre][1], [(m, c) for m, c, _ in ds], loai == 'h', loai == 't'))
     if loai == 'h': ghep_hinh([(f'{m} · hình {i}', lay_hinh(t)) for m, _, h in ds for i, t in enumerate(h, 1)], f'{out}/goi/{goi}.png')
 if __name__ == '__main__': main(sys.argv[1])

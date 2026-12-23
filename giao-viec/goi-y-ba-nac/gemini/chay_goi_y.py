@@ -1,9 +1,12 @@
 # -*- coding: utf-8 -*-
 """Gửi từng gói cho Gemini qua khoá API, chấm ngay, tự nhờ sửa câu chưa đạt. Chạy lại lúc nào cũng được: làm tiếp chỗ còn dở.
   python chay_goi_y.py            làm hết các gói          python chay_goi_y.py --thu        chỉ làm gói đầu tiên
-  python chay_goi_y.py --goi HB-03   làm một gói             python chay_goi_y.py --kiem-tra   thử khoá API"""
+  python chay_goi_y.py --goi HB-03   làm một gói             python chay_goi_y.py --kiem-tra   thử khoá API
+  --lich: do lịch Windows gọi mỗi giờ; làm xong hết thì tự gỡ lịch"""
 import datetime as dt, io, json, os, re, sys, time
 import cham as K
+
+TEN_LICH = 'Lemonmath goi y ba nac'
 
 HERE = os.path.dirname(os.path.abspath(__file__)); KQ = os.path.join(HERE, 'ket-qua'); ST = os.path.join(HERE, 'trang-thai.json')
 MAC_DINH = {'mo_hinh': ['gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash'], 'nghi_giua_hai_lan_goi_giay': 13, 'cho_toi_da_giay': 900, 'so_lan_sua': 2}
@@ -88,7 +91,7 @@ def con_lai(du, goi, giai_lai):
 def lam(may, du, cfg, st, goi):
     chu = io.open(tim(goi, '.txt'), encoding='utf-8').read(); anh = tim(goi, '.png'); anh = open(anh, 'rb').read() if anh else None
     s = st.setdefault('goi', {}).setdefault(goi, {'lan': 0, 'giai_lai': []}); ds = du['goi'][goi]
-    if s['lan'] == 0 and not K.tep_ket_qua(KQ, goi):
+    if len(con_lai(du, goi, ds)) == len(ds) and not K.cham_goi(du, goi, KQ):
         log(f'Gói {goi}: {du["ten"][goi]}, {len(ds)} câu ({may.mo_hinh()})')
         try: luu(goi, may.hoi(chu, anh))
         except QuaLau:
@@ -110,19 +113,52 @@ def tao_client(cfg):
     from google import genai
     return genai.Client(api_key=key, http_options={'timeout': int(cfg['cho_toi_da_giay']) * 1000})
 
+KHOA = os.path.join(HERE, 'dang-chay.lock')
+def con_song(pid):
+    if os.name == 'nt':
+        import ctypes
+        k = ctypes.windll.kernel32; h = k.OpenProcess(0x1000, False, pid)
+        if not h: return False
+        c = ctypes.c_ulong(); ok = k.GetExitCodeProcess(h, ctypes.byref(c)); k.CloseHandle(h); return bool(ok) and c.value == 259
+    try: os.kill(pid, 0); return True
+    except OSError: return False
+def dang_chay():
+    """Có cửa sổ khác đang làm không. Cửa sổ bị đóng ngang thì khoá cũ không tính."""
+    try: pid = int(open(KHOA).read())
+    except (OSError, ValueError): return False
+    return pid != os.getpid() and con_song(pid)
+def cham_khoa():
+    with open(KHOA, 'w') as f: f.write(str(os.getpid()))
+def go_lich():
+    if os.name == 'nt':
+        import subprocess
+        subprocess.run(['schtasks', '/delete', '/tn', TEN_LICH, '/f'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
 def main(argv, client=None):
+    if sys.stdout is None: sys.stdout = sys.stderr = open(os.devnull, 'w')      # chạy ngầm theo lịch
     try: sys.stdout.reconfigure(encoding='utf-8')
     except Exception: pass
     cfg = dict(MAC_DINH, **doc(os.path.join(HERE, 'cau-hinh.json'), {})); st = doc(ST, {}); du = K.doc_json(os.path.join(HERE, 'du-lieu.json'))
-    may = May(client or tao_client(cfg), cfg, st)
+    can = [g for g in du['goi'] if not st.get('goi', {}).get(g, {}).get('xong')]
+    if '--kiem-tra' not in argv and '--goi' not in argv and not can: go_lich(); print('Đã làm xong mọi gói. Gửi GUI-CLAUDE.zip cho Claude.'); K.main(); return 0
+    if '--kiem-tra' not in argv and dang_chay(): print('Chương trình đang chạy ở một cửa sổ khác, để nó làm tiếp.'); return 0
+    try: may = May(client or tao_client(cfg), cfg, st)
+    except Exception as e:
+        m = str(e); print('Khoá API không đúng hoặc chưa được bật.' if re.search(r'API.?key|API_KEY|PERMISSION|UNAUTH|40[013]', m, re.I) else 'Không gọi được Gemini, kiểm tra mạng rồi thử lại.'); print('  ' + m[:200]); return 1
     if '--kiem-tra' in argv: print('Khoá API dùng được. Thứ tự mô hình: ' + ', '.join(may.ds)); return 0
     goi = [argv[argv.index('--goi') + 1]] if '--goi' in argv else list(du['goi'])[:1] if '--thu' in argv else list(du['goi'])
+    cham_khoa()
     try:
         for g in goi:
             if st.get('goi', {}).get(g, {}).get('xong') and '--goi' not in argv: continue
             try: lam(may, du, cfg, st, g)
             except QuaLau: log(f'  Bỏ qua gói {g} lần này, lần chạy sau làm lại')
     except HetHanMuc:
-        ghi(ST, st); log('Hôm nay đã hết hạn mức miễn phí của mọi mô hình. Sau 15 giờ chiều (giờ Việt Nam) bấm chạy lại, chương trình làm tiếp.')
-    xong = sum(1 for g in du['goi'] if st.get('goi', {}).get(g, {}).get('xong')); log(f'Đã xong {xong} trong {len(du["goi"])} gói.'); print(); K.main(); return 0
+        ghi(ST, st); log('Hôm nay đã hết hạn mức miễn phí của mọi mô hình. Sau 15 giờ chiều (giờ Việt Nam) máy tự làm tiếp, bạn không cần làm gì.')
+    xong = sum(1 for g in du['goi'] if st.get('goi', {}).get(g, {}).get('xong')); log(f'Đã xong {xong} trong {len(du["goi"])} gói.')
+    try: os.remove(KHOA)
+    except OSError: pass
+    print(); K.main()
+    if xong == len(du['goi']): go_lich(); log('XONG HẾT. Đã gỡ lịch chạy tự động. Gửi GUI-CLAUDE.zip cho Claude.')
+    return 0
 if __name__ == '__main__': sys.exit(main(sys.argv[1:]))
