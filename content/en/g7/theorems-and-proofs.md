@@ -11,9 +11,9 @@ minutes: 20
 - Refute a false statement with a counterexample.
 :::
 
-Nam draws two crossing lines five times, measures four angles each time, and every time the two vertically opposite angles come out equal. Nam concludes: "Vertically opposite angles are always equal." Hà asks: "What if your sixth drawing is different?"
+Nam draws five pairs of intersecting lines. Each time he measures all four angles, he finds that vertically opposite angles are equal. “Vertically opposite angles are always equal,” he says. Hà asks, “What if your sixth drawing turns out differently?”
 
-How can we be sure of something that is true for every figure, even figures nobody has drawn? That is the job of proof. After this lesson you will be able to write a neat proof, in the style used throughout the next lessons.
+Even if Nam measures many more drawings, he cannot check every possible case. How can he convince Hà that the result holds even for figures nobody has drawn? He needs a proof.
 
 ## Theorems
 
@@ -287,7 +287,7 @@ So it is certain that Mướp did not eat the cake.
 - **Writing a step without a reason.** **Incorrect** "$\angle xOy=\angle x'Oy'$" appears from nowhere. **Why?** The reader cannot tell where it came from. **Correction** Write (given), (adjacent supplementary), (vertically opposite), (alternate)... right after each step.
 :::
 
-**Connections.** This lesson gathers what you learnt in the last two lessons into theorems and shows how to write them out: given facts, aim, and a proof with a reason at every step. In the next lesson you will use exactly this method to prove that the three angles of a triangle add up to $180^\circ$. Back to Hà's question: thanks to proof, we are sure that vertically opposite angles are equal, even in the sixth drawing.
+**Connections.** State what you know and what you need to prove, then give a reason for each step. Next you will use this method to prove that the angles of a triangle add up to $180^\circ$. Nam can now answer Hà. The proof applies to every pair of intersecting lines, so the vertically opposite angles will be equal in his sixth drawing too.
 
 ## Key terms
 
@@ -316,7 +316,7 @@ Proving a theorem means moving from what is known to what you want to show, with
 
 ## Practice
 
-**A question to start with.** Which part of the theorem follows the word “if”?
+**A question to start with.** Find the part between “if” and “then”. Does it tell you what is given or what you need to prove?
 
 :::exercise
 Write the given facts and the aim for the theorem: "If a line crosses two parallel lines then corresponding angles are equal." Use the symbols $a$, $b$, $c$ and the crossing points $A$, $B$.

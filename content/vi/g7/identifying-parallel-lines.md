@@ -11,9 +11,9 @@ minutes: 25
 - Dùng tính chất của hai đường thẳng song song để tính số đo góc.
 :::
 
-Hai sợi dây căng để thợ xây một bức tường phải thẳng hàng và luôn cách đều nhau, tức là hai đường thẳng song song. Người thợ không thể kéo dài hai sợi dây ra vô tận để thử xem chúng có gặp nhau không. Anh ta chỉ có một thanh gỗ vắt ngang và một chiếc thước đo góc.
+Một người thợ xây căng hai sợi dây để lấy dấu cho bức tường. Anh muốn hai dây song song với nhau nhưng không thể kéo dài chúng mãi để xem chúng có gặp nhau không. Anh đặt một thanh gỗ vắt ngang hai dây rồi lấy thước đo góc. Bạn đoán anh sẽ đo những góc nào?
 
-Chỉ bằng việc đo vài góc ở hai chỗ, làm sao biết hai đường thẳng sẽ không bao giờ cắt nhau? Và khi đã biết chúng song song, ta suy ra được những gì về các góc còn lại? Bài này trả lời cả hai câu hỏi, và cũng là nền cho việc chứng minh ở các bài sau.
+Ở mỗi chỗ thanh gỗ cắt một sợi dây, bạn thấy những góc nào? Hãy chọn một cặp góc để kiểm tra xem hai dây có song song không. Nếu biết hai dây song song, bạn có thể suy ra điều gì về các góc còn lại?
 
 ## Góc so le trong, góc đồng vị
 
@@ -298,7 +298,7 @@ Trường hợp hai: $72^\circ\ne78^\circ$. Nếu $a\parallel b$ thì hai góc �
 - **Nhầm góc so le trong với góc trong cùng phía.** **Dòng sai** "$a\parallel b$ nên $\widehat{A}_4=\widehat{B}_5$". **Vì sao?** Đó là cặp góc trong cùng phía, chúng bù nhau. **Sửa lại** $\widehat{A}_4+\widehat{B}_5=180^\circ$ và $\widehat{A}_3=\widehat{B}_5$.
 :::
 
-**Kết nối.** Bài này dùng lại góc kề bù và góc đối đỉnh ở bài trước, và cho bạn ba công cụ mới: dấu hiệu nhận biết, tiên đề Euclid, tính chất của hai đường thẳng song song. Bài sau ta học cách trình bày lập luận như một chứng minh hoàn chỉnh, và ở bài về tổng các góc trong tam giác, bạn sẽ thấy tiên đề Euclid ra tay thế nào. Trở lại người thợ xây: chỉ cần hai góc đồng vị bằng nhau là đủ để biết hai sợi dây song song.
+**Kết nối.** Người thợ chỉ cần tìm một cặp góc đồng vị bằng nhau để kết luận hai dây song song. Theo chiều ngược lại, từ tiên đề Euclid và dấu hiệu nhận biết, ta chứng minh được các tính chất về góc của hai đường thẳng song song. Bài sau, bạn sẽ tập trình bày từng bước của một chứng minh.
 
 ## Thuật ngữ
 
@@ -329,7 +329,7 @@ Khi cần chứng minh hai đường thẳng song song, bạn chỉ cần tìm m
 
 Mỗi bài có phần kiến thức và gợi ý các bước. Hãy tự làm trước, rồi mới bấm xem lời giải. Các góc $\widehat{A}_1,\dots,\widehat{B}_8$ đánh số theo hình ở phần lí thuyết.
 
-**Gợi ý cho bài đầu.** Hai góc đang xét nằm cùng phía hay khác phía của đường cắt?
+**Gợi ý cho bài đầu.** Hãy tô đậm đường thẳng cắt cả hai đường kia. Hai góc cần xét nằm cùng phía hay khác phía của đường vừa tô?
 
 :::exercise
 Đường thẳng $c$ cắt $a$ tại $A$, cắt $b$ tại $B$ (cách đánh số như hình lí thuyết). Điền vào chỗ trống:

@@ -11,9 +11,9 @@ minutes: 20
 - Bác bỏ một mệnh đề sai bằng một phản ví dụ.
 :::
 
-Nam vẽ hai đường thẳng cắt nhau năm lần, mỗi lần đo bốn góc, và lần nào hai góc đối đỉnh cũng bằng nhau. Nam kết luận: "Hai góc đối đỉnh luôn bằng nhau." Hà hỏi lại: "Nếu lần thứ sáu bạn vẽ khác đi thì sao?"
+Nam vẽ năm hình, mỗi hình có hai đường thẳng cắt nhau. Lần nào đo bốn góc, Nam cũng thấy hai góc đối đỉnh bằng nhau. Nam nói “Hai góc đối đỉnh luôn bằng nhau.” Hà thắc mắc “Nhỡ lần thứ sáu bạn vẽ khác đi thì sao?”
 
-Làm thế nào để chắc chắn một điều đúng với mọi hình, kể cả những hình chưa ai vẽ? Đó là việc của chứng minh. Học xong bài này, bạn sẽ biết viết một chứng minh gọn gàng, đúng kiểu mà các bài sau đều dùng.
+Dù đo thêm nhiều hình nữa, Nam vẫn chưa kiểm tra được mọi trường hợp. Làm sao thuyết phục Hà rằng kết quả đúng cả với những hình chưa ai vẽ? Ta cần một chứng minh.
 
 ## Định lí
 
@@ -287,7 +287,7 @@ Vậy chắc chắn Mướp không ăn bánh.
 - **Viết bước không ghi căn cứ.** **Dòng sai** "$\widehat{xOy}=\widehat{x'Oy'}$" xuất hiện không lí do. **Vì sao?** Người đọc không biết điều đó từ đâu ra. **Sửa lại** Ghi (gt), (kề bù), (đối đỉnh), (so le trong)... ngay sau mỗi bước.
 :::
 
-**Kết nối.** Bài này gom những gì bạn đã học ở hai bài trước thành định lí và cho bạn cách viết chúng thành văn: GT, KL, chứng minh từng bước có căn cứ. Bài sau, bạn sẽ dùng đúng cách ấy để chứng minh rằng tổng ba góc của một tam giác bằng $180^\circ$. Trở lại câu hỏi của Hà: nhờ chứng minh, ta chắc chắn hai góc đối đỉnh luôn bằng nhau, kể cả ở lần vẽ thứ sáu.
+**Kết nối.** Hãy ghi rõ giả thiết, kết luận rồi nêu căn cứ cho từng bước suy luận. Bài sau, bạn sẽ dùng cách này để chứng minh tổng ba góc của một tam giác bằng $180^\circ$. Giờ thì Nam có thể trả lời Hà. Chứng minh đúng cho mọi cặp đường thẳng cắt nhau nên hai góc đối đỉnh vẫn bằng nhau ở lần vẽ thứ sáu.
 
 ## Thuật ngữ
 
@@ -316,7 +316,7 @@ Chứng minh một định lí là đi từ những điều đã biết đến �
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Phần nào của định lí nằm sau chữ “nếu”?
+**Gợi ý cho bài đầu.** Hãy tìm phần nằm giữa “nếu” và “thì”. Phần này cho biết điều đã có hay điều cần chứng minh?
 
 :::exercise
 Viết GT và KL của định lí: "Nếu một đường thẳng cắt hai đường thẳng song song thì hai góc đồng vị bằng nhau." Dùng các kí hiệu $a$, $b$, $c$ và các giao điểm $A$, $B$.

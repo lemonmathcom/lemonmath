@@ -11,9 +11,9 @@ minutes: 25
 - Use the properties of parallel lines to find angle sizes.
 :::
 
-Two strings stretched by a bricklayer to build a wall must be in line and always the same distance apart: two parallel lines. He cannot extend the strings to infinity to see whether they ever meet. All he has is a batten laid across them and a protractor.
+A bricklayer stretches two strings to mark out a wall. He wants to check that they are parallel. He cannot extend them forever to see whether they meet, so he lays a batten across them and picks up a protractor. Which angles do you think he will measure?
 
-Just by measuring a few angles in two places, how can he know the lines will never cross? And once we know two lines are parallel, what can we deduce about the other angles? This lesson answers both questions, and it is the groundwork for the proofs in later lessons.
+Look at the angles where the batten crosses each string. Which pair could you use to test whether the strings are parallel? If you already knew the strings were parallel, what could you deduce about the other angles?
 
 ## Alternate and corresponding angles
 
@@ -298,7 +298,7 @@ Case two: $72^\circ\ne78^\circ$. If $a\parallel b$ then the corresponding angles
 - **Confusing alternate angles with co-interior angles.** **Incorrect** "$a\parallel b$, so $\angle A_4=\angle B_5$". **Why?** That pair is co-interior, and they are supplementary. **Correction** $\angle A_4+\angle B_5=180^\circ$ and $\angle A_3=\angle B_5$.
 :::
 
-**Connections.** This lesson reuses adjacent supplementary and vertically opposite angles from the last one, and gives you three new tools: the test for parallel lines, Euclid's axiom, and the properties of parallel lines. In the next lesson we learn to write an argument as a complete proof, and in the lesson on the angle sum of a triangle you will see Euclid's axiom at work. Back to the bricklayer: equal corresponding angles are enough to know the strings are parallel.
+**Connections.** One pair of equal corresponding angles tells the bricklayer that the strings are parallel. In the other direction, Euclid’s axiom and the test for parallel lines help us prove the angle properties of parallel lines. Next you will practise writing out each step of a proof.
 
 ## Key terms
 
@@ -329,7 +329,7 @@ To show two lines are parallel, all you need is one pair of equal alternate or c
 
 Each exercise comes with what you need and hints; open the solution after trying. The angles $\angle A_1,\dots,\angle B_8$ are numbered as in the figure in the lesson.
 
-**A question to start with.** Are the angles on the same side of the transversal or opposite sides?
+**A question to start with.** Highlight the line that crosses both of the others. Are the two angles on the same side of that line or on opposite sides?
 
 :::exercise
 The line $c$ crosses $a$ at $A$ and $b$ at $B$ (numbered as in the figure in the lesson). Fill in the blanks:

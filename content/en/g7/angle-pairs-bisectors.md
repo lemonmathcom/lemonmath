@@ -11,9 +11,9 @@ minutes: 20
 - Apply these ideas to real situations such as scissors, a ladder and a crossroads.
 :::
 
-Pick up a pair of scissors and open the blades to an angle of $40^\circ$. The blades are two lines crossing at the pivot, and the handles are the continuation of those lines behind it. Open the blades wider and the handles open wider too.
+When the blades of a pair of scissors open to an angle of $40^\circ$, look at the handles. Imagine each blade and its handle lying on a straight line through the pivot. What happens to the angle between the handles as the blades open wider?
 
-If the blades make an angle of $40^\circ$, what is the angle between the handles, and what are the other two angles? One angle is enough to find them all. Carpenters, tailors and technical draughtspeople do this every day, and this lesson shows you why it works.
+If the angle between the blades is $40^\circ$, can you find the angle between the handles and the two remaining angles? Look for angles that face each other across the pivot and angles that sit side by side.
 
 ## Adjacent, supplementary and adjacent supplementary angles
 
@@ -247,7 +247,7 @@ So the cat sits at the number $2$.
 - **Dropping the condition "lies between".** **Incorrect** "$\angle xOz=\angle zOy$, so $Oz$ bisects $\angle xOy$". **Why?** The opposite ray of the bisector also makes equal angles with $Ox$ and $Oy$ (both $140^\circ$ when $\angle xOy=80^\circ$) but does not lie between the arms. **Correction** We need both conditions.
 :::
 
-**Connections.** This lesson builds on the angles and opposite rays you met in Year 6, and gives you two tools for finding angles: adjacent supplementary angles add up to $180^\circ$, and vertically opposite angles are equal. In the next lesson, the pairs of angles made when a line crosses two lines will tell us when two lines are parallel. Back to the scissors: the angle between the handles is $40^\circ$ and the other two angles are $140^\circ$.
+**Connections.** From your work on angles and opposite rays in Year 6, you can see why adjacent supplementary angles add up to $180^\circ$. Vertically opposite angles are equal. So the handles form an angle of $40^\circ$ and each remaining angle measures $140^\circ$. Next you will use pairs of angles to recognise parallel lines.
 
 ## Key terms
 
@@ -276,7 +276,7 @@ Special pairs of angles, such as angles on a straight line or vertically opposit
 
 ## Practice
 
-**A question to start with.** Which rays point in opposite directions along the same line?
+**A question to start with.** Find rays that share an endpoint and lie on the same line. Which ones point in opposite directions?
 
 :::exercise
 The lines $xx'$ and $yy'$ meet at $O$. Name:

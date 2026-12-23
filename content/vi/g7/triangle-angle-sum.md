@@ -11,9 +11,9 @@ minutes: 20
 - Vận dụng vào bài toán đo đạc thực tế.
 :::
 
-Giả sử một mảnh ruộng hình tam giác $ABC$ có góc $C$ nằm sát một cái ao, nên không ai đứng ở đó để đặt thước đo được. Bác nông dân chỉ đo được hai góc ở $A$ và $B$: $62^\circ$ và $81^\circ$. Bác muốn biết góc ở $C$ để đóng cọc cho đúng.
+Hãy hình dung một mảnh ruộng hình tam giác $ABC$. Góc $C$ nằm sát bờ ao nên bác nông dân không thể đến đó đặt thước đo góc. Bác đo được hai góc ở $A$ và $B$ lần lượt là $62^\circ$ và $81^\circ$. Bác cần biết số đo góc ở $C$ để đóng cọc cho đúng.
 
-Không đo, liệu có tính được góc $C$ không? Có, vì ba góc của mọi tam giác luôn có một quan hệ rất chặt. Bài này tìm ra quan hệ đó, chứng minh nó, rồi dùng nó để giải bài toán của bác nông dân.
+Bạn có thể giúp bác tìm góc $C$ chỉ từ hai số đo đã biết không? Hãy thử ghép ba góc của một tam giác lại với nhau. Ta sẽ chứng minh điều bạn quan sát được rồi dùng nó để giải bài toán ở bờ ao.
 
 ## Tổng ba góc của một tam giác
 
@@ -245,7 +245,7 @@ Vậy $\widehat{ADC}=110^\circ$.
 - **Nghi ngờ định lí vì đo ra $181^\circ$.** **Dòng sai** "đo ra $181^\circ$ nên tổng không phải $180^\circ$". **Vì sao?** Thước đo có sai số, còn định lí đã được chứng minh. **Sửa lại** Tổng chính xác là $180^\circ$.
 :::
 
-**Kết nối.** Bài này dùng tất cả những gì bạn học ở ba bài trước: góc kề bù, tính chất hai đường thẳng song song, tiên đề Euclid và cách viết một chứng minh. Từ định lí tổng ba góc, bạn tính được góc còn thiếu của một tam giác mà không cần đo, và sẽ dùng nó mãi trong các bài về tam giác. Trở lại bác nông dân: góc ở $C$ là $37^\circ$.
+**Kết nối.** Khi kẻ đường thẳng song song với một cạnh qua đỉnh đối diện, ta có thể đưa ba góc của tam giác về cùng một đỉnh. Chúng ghép thành một góc bẹt. Nhờ vậy, bác nông dân chỉ cần lấy số đo góc bẹt trừ đi tổng hai góc đã đo để biết góc ở $C$ bằng $37^\circ$.
 
 ## Thuật ngữ
 
@@ -274,7 +274,7 @@ Tổng ba góc của mọi tam giác luôn bằng nhau, dù tam giác to hay nh�
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai góc đã biết cộng lại được bao nhiêu độ?
+**Gợi ý cho bài đầu.** Hai góc đã biết cộng lại được bao nhiêu độ? Cần thêm bao nhiêu độ nữa để được một góc bẹt?
 
 :::exercise
 Tính góc còn lại của tam giác $ABC$:

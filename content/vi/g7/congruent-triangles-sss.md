@@ -11,9 +11,9 @@ minutes: 25
 - Vận dụng vào các tình huống thực tế như dựng thanh chống, chép góc bằng compa.
 :::
 
-Một người thợ mộc cần làm hai vì kèo mái hiên giống hệt nhau. Mỗi vì kèo là một khung tam giác ghép từ ba thanh gỗ dài $3$ m, $3$ m và $4{,}8$ m. Ông có thước dây nhưng không có thước đo góc. Ông cắt đủ sáu thanh, đóng thành hai khung rồi tự hỏi: hai khung này có chồng khít lên nhau không, kể cả độ nghiêng của mái?
+Một người thợ mộc cần đóng hai vì kèo giống hệt nhau cho mái hiên. Mỗi vì kèo là một khung tam giác gồm ba thanh gỗ dài $3$ m, $3$ m và $4{,}8$ m. Bác có thước dây nhưng không có thước đo góc. Nếu bác cắt đủ sáu thanh theo đúng các độ dài ấy rồi ghép thành hai khung, liệu hai khung có chồng khít lên nhau không?
 
-Câu trả lời là có. Chỉ cần so ba cạnh là biết hai tam giác giống hệt nhau, không cần đo góc nào; nhờ vậy ta chứng minh được hai góc bằng nhau mà không cần dụng cụ đo. Đó cũng là lí do khung tam giác không bị xô lệch, còn khung bốn cạnh thì có thể méo đi.
+Bạn thử tưởng tượng giữ cố định thanh ngang rồi nối hai thanh còn lại ở đỉnh mái. Khi độ dài cả ba thanh đã cố định, liệu bạn có thể thay đổi độ nghiêng của mái không? Trường hợp bằng nhau cạnh – cạnh – cạnh sẽ giúp bạn giải thích vì sao hai khung chồng khít.
 
 ## Hai tam giác bằng nhau
 
@@ -324,11 +324,11 @@ Vậy đặt khung lên sàn mà dây đi qua $M$ thì chỗ sàn đó phẳng n
 - Lời giải gồm: xét hai tam giác, liệt kê ba cặp cạnh kèm lí do, kết luận (c.c.c), rồi suy ra cặp góc hoặc cạnh cần tìm.
 - Hai tam giác bằng nhau giúp ta chứng minh hai góc bằng nhau, hai đường thẳng song song, tia phân giác.
 
-Người thợ mộc ở đầu bài có thể yên tâm: ba thanh gỗ cùng độ dài thì hai vì kèo giống hệt nhau.
+Bác thợ mộc chỉ cần đối chiếu từng cặp thanh tương ứng của hai khung. Khi cả ba cặp đều bằng nhau về độ dài, hai tam giác bằng nhau nên các góc tương ứng cũng bằng nhau. Hai vì kèo vì thế có cùng độ nghiêng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Thứ tự các đỉnh cho biết cặp cạnh nào tương ứng?
+**Gợi ý cho bài đầu.** Hãy viết tên hai tam giác thành hai hàng sao cho các đỉnh tương ứng thẳng cột. Mỗi cạnh ở hàng trên ứng với cạnh nào ở hàng dưới?
 
 :::exercise
 Cho $\triangle ABC=\triangle DEF$ có $AB=4$ cm, $\widehat A=50^\circ$ và $\widehat B=70^\circ$. Tính $DE$ và $\widehat F$.

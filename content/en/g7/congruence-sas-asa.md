@@ -11,9 +11,9 @@ minutes: 30
 - Apply these conditions to distances that cannot be measured directly, such as the width of a pond or of a river.
 :::
 
-Two points $A$ and $B$ lie at opposite ends of a pond, with water in between, so you cannot stretch a tape from $A$ to $B$. You stand on the bank at a point $O$ from which you can see both, and you measure $OA=12$ m and $OB=15$ m. How can you find $AB$ without swimming across?
+Two points $A$ and $B$ lie on opposite sides of a pond. The water stops you from stretching a tape directly from $A$ to $B$. From a point $O$ on the bank you can see both points and measure $OA=12$ m and $OB=15$ m. How could you find the length of $AB$ while staying on dry land?
 
-The idea is to build, entirely on dry land, a triangle congruent to triangle $OAB$, and then measure the side that matches $AB$. For that we need ways to recognise congruent triangles without checking all six parts. The last lesson gave us the three-sides condition; today we learn two more, and they involve angles.
+Imagine constructing a triangle on dry land that is congruent to $OAB$. You could then measure the side corresponding to $AB$. Without knowing the third side length, which angles might help you construct the triangle?
 
 ## The second condition: side – angle – side
 
@@ -299,11 +299,11 @@ So the river is $35$ m wide.
 - Two sides and an angle that is not between them do not guarantee congruence.
 - Congruent triangles give us distances, angles and parallel lines that we cannot measure directly.
 
-The person standing at the pond at the start can now conclude: $AB=A'B'$, by measuring only the segment on land.
+The two triangles are congruent, so $AB=A'B'$. To find the distance across the pond, you only need to measure the matching side on dry land.
 
 ## Practice
 
-**A question to start with.** Which sides of the other triangle match the known sides?
+**A question to start with.** Match each known side to its partner in the other triangle. At which vertex do those two sides meet in each triangle?
 
 :::exercise
 Triangles $ABC$ and $MNP$ have $AB=MN$ and $BC=NP$. For each extra condition below, say whether we can conclude $\triangle ABC\equiv\triangle MNP$, and if so by which condition.
