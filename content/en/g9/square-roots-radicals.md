@@ -10,9 +10,9 @@ minutes: 20
 - Find the condition for a square-root expression $\sqrt{A}$ to be defined.
 :::
 
-Mr Hùng wants to tile a square drying yard with an area of $49$ m². How long is each side? What if the yard has an area of $50$ m²?
+Mr Hùng wants to tile a square drying yard with an area of $49$ m². Can you find the side length in your head? How would you find it if the area increased to $50$ m²?
 
-The first question is not hard: $7\cdot7=49$, so each side is $7$ m. The second is stranger, because we need a number whose square is $50$, and that is not a whole number we already know. Numbers like this have a name, a symbol and a way of being calculated. Let us get to know them.
+Since $7\cdot7=49$, each side of the original yard measures $7$ m. For the second yard, we need a positive number whose square is $50$. No integer fits. How can we write the exact side length?
 
 ## Square roots of a non-negative number
 
@@ -24,7 +24,7 @@ We begin by squaring a few numbers, negative as well as positive, and looking at
 |---|---|---|---|---|---|---|---|
 | $x^2$ | $25$ | $16$ | $9$ | $0$ | $9$ | $16$ | $25$ |
 
-Looking at the table, two numbers square to $16$, namely $4$ and $-4$. Only one number squares to $0$, namely $0$. And no number squares to $-9$, because the square of every number is non-negative. These cases are exactly what the definition below describes.
+Find the two numbers in the table that square to $16$. How are $4$ and $-4$ related? Only one number squares to $0$, namely $0$. No real number squares to $-9$ because the square of a real number is always non-negative.
 
 :::definition Square root
 A **square root** of a non-negative real number $a$ is a number $x$ with $x^2=a$.
@@ -168,11 +168,11 @@ So $P=2$ for every $x<3$.
 - $\sqrt{A}$ is defined $\iff A\ge0$.
 Back to the drying yard: when the area is a familiar perfect square, as in the first question, the side is a whole number; when it is not, we use the square root and a calculator for an approximate value. The one thing to remember is that the principal square root is never negative. The practice problems below will make it familiar.
 
-A positive number has two square roots but only one principal square root, a distinction worth keeping clear. A square root expression only makes sense when the expression under it is not negative, so state that condition first.
+A positive number has two square roots that are opposites. The positive one is its principal square root. When you see a square root expression, first check that the expression under the root is non-negative.
 
 ## Practice
 
-**A question to start with.** How do the squares of opposite numbers compare?
+**A question to start with.** Square a number and then square its opposite. How do the two results compare?
 
 :::exercise
 Find the square roots of each of the following numbers:

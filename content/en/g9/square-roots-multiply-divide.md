@@ -10,7 +10,7 @@ minutes: 20
 - Apply both rules to square-root expressions with letters and to real-life problems.
 :::
 
-A rectangular garden is $\sqrt{50}$ m long and $\sqrt8$ m wide. To find its area we multiply the two sides: $\sqrt{50}\cdot\sqrt8$ m². A calculator gives $7.07\ldots\cdot2.82\ldots$, a multiplication with long, untidy decimals. Is there a way to find the exact area without a calculator? There is, and it comes from how square roots multiply.
+A rectangular garden is $\sqrt{50}$ m long and $\sqrt8$ m wide. Its area is $\sqrt{50}\cdot\sqrt8$ m². Approximating the lengths first leaves you with the calculation $7.07\ldots\cdot2.82\ldots$. Could you find the exact area by multiplying the square roots directly?
 
 :::diagram The rectangular garden
 alt: Rectangle ABCD with side AB of length root 50 metres and side BC of length root 8 metres
@@ -28,7 +28,7 @@ right D A B
 
 ### Explore: compare $\sqrt{ab}$ with $\sqrt a\cdot\sqrt b$
 
-Before stating any rule, let us work out both for a few pairs of perfect squares, whose roots are easy to find. Compare the two columns:
+Start with a few pairs of perfect squares. In each row, compare the square root of the product with the product of the square roots. What do you notice about the two columns?
 
 | $a$, $b$ | $\sqrt{ab}$ | $\sqrt a\cdot\sqrt b$ |
 |---|---|---|
@@ -155,11 +155,11 @@ So the speed of the wave is about $6$ m/s, which is about $21.6$ km/h.
 - There is no rule like this for addition or subtraction.
 Back to the garden: multiplying the two roots into one gave the exact area with no calculator. Remember that these rules are for multiplication and division, never for addition or subtraction. A few practice problems will make them second nature.
 
-Taking the square root of a product or quotient turns complicated-looking calculations into tidy ones. Check that the expressions under the roots are not negative before you apply the rules.
+You can split the square root of a product into a product of square roots when both factors are non-negative. For a quotient, the numerator must be non-negative and the denominator positive. These rules do not extend to sums or differences.
 
 ## Practice
 
-**A question to start with.** What are the signs of the two factors under the first root?
+**A question to start with.** Check the sign of each factor under the first square root. Do both meet the condition for splitting the root?
 
 :::exercise
 Calculate:

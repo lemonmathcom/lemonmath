@@ -10,7 +10,7 @@ minutes: 20
 - Áp dụng hai quy tắc cho căn thức chứa chữ và cho bài toán thực tế.
 :::
 
-Một mảnh vườn hình chữ nhật có chiều dài $\sqrt{50}$ m và chiều rộng $\sqrt8$ m. Muốn biết diện tích, ta nhân hai cạnh: $\sqrt{50}\cdot\sqrt8$ m². Nếu bấm máy, ta được $7{,}07\ldots\cdot2{,}82\ldots$, một phép nhân với những số thập phân dài dằng dặc. Có cách nào tính ra đúng diện tích mà không cần máy tính không? Có, và câu trả lời nằm ở cách ta nhân hai căn bậc hai.
+Một mảnh vườn hình chữ nhật dài $\sqrt{50}$ m và rộng $\sqrt8$ m. Diện tích vườn là $\sqrt{50}\cdot\sqrt8$ m². Nếu tính gần đúng từng độ dài trước, bạn sẽ phải nhân $7{,}07\ldots\cdot2{,}82\ldots$. Liệu ta có thể nhân hai căn bậc hai ngay từ đầu để tìm diện tích chính xác không?
 
 :::diagram Mảnh vườn hình chữ nhật
 alt: Hình chữ nhật ABCD có cạnh AB dài căn 50 mét và cạnh BC dài căn 8 mét
@@ -28,7 +28,7 @@ right D A B
 
 ### Khám phá: so sánh $\sqrt{ab}$ với $\sqrt a\cdot\sqrt b$
 
-Trước khi nói đến quy tắc, ta thử tính hai cách với vài cặp số chính phương, vì những số này khai căn rất dễ. Bạn hãy so hai cột kết quả:
+Hãy thử với vài cặp số chính phương. Ở mỗi hàng, bạn tính căn bậc hai của tích rồi so sánh với tích của hai căn bậc hai. Hai cột kết quả có gì đáng chú ý?
 
 | $a$, $b$ | $\sqrt{ab}$ | $\sqrt a\cdot\sqrt b$ |
 |---|---|---|
@@ -155,11 +155,11 @@ Vậy tốc độ của sóng khoảng $6$ m/s, tức khoảng $21{,}6$ km/h.
 - Không có quy tắc như vậy cho phép cộng và phép trừ.
 Quay lại mảnh vườn đầu bài: nhân hai căn thành một căn đã cho ta diện tích đúng mà không cần bấm máy. Chỉ cần nhớ rằng hai quy tắc dành cho nhân và chia, còn cộng và trừ thì không. Bạn luyện tập vài bài để quen tay nhé.
 
-Khai căn một tích hay một thương giúp những phép tính tưởng như phức tạp trở nên gọn gàng. Bạn nhớ kiểm tra điều kiện các biểu thức dưới dấu căn không âm trước khi áp dụng.
+Bạn có thể tách căn bậc hai của một tích thành tích các căn bậc hai khi từng thừa số không âm. Với phép chia, hãy kiểm tra thêm mẫu số phải dương. Hai quy tắc này không áp dụng cho phép cộng hay phép trừ.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai thừa số dưới dấu căn đầu tiên có dấu gì?
+**Gợi ý cho bài đầu.** Hãy xét dấu từng thừa số trong căn thức đầu tiên. Cả hai có thoả điều kiện để bạn tách căn không?
 
 :::exercise
 Tính:

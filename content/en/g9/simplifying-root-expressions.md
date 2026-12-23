@@ -10,7 +10,7 @@ minutes: 20
 - Simplify expressions with square roots, step by step, as in the grade 10 entrance exam.
 :::
 
-Mrs Lan has three square plots of land side by side in a row, with areas of $12$ m², $27$ m² and $48$ m². She wants a fence along the front edge of all three plots. How long is the fence? And can we write its exact length neatly, rather than as a long decimal from a calculator?
+Mrs Lan has three square plots side by side, with areas of $12$ m², $27$ m² and $48$ m². She wants to put a fence along the front of all three plots. Can you write the exact length of the fence in metres in a simple form?
 
 :::diagram Three square plots side by side
 alt: Three squares standing next to each other on a straight line, with sides root 12, root 27 and root 48 metres
@@ -32,7 +32,7 @@ segment B C "√27"
 segment C D "√48"
 :::
 
-The sides of the three plots are $\sqrt{12}$, $\sqrt{27}$ and $\sqrt{48}$ m. At a glance they look quite different, and there is no rule for adding square roots as they stand. But if we transform them so that they share the same "root part", we can add them. That is what we do next.
+The front edges measure $\sqrt{12}$, $\sqrt{27}$ and $\sqrt{48}$ m. Before adding the lengths, look for a perfect square factor in each radicand. What do the three radicands have in common after simplification?
 
 ## Taking factors outside and inside the root sign
 
@@ -154,13 +154,13 @@ So $A=2\sqrt x-2$ for $x\ge0$, $x\neq1$.
 - Simplifying: conditions → factorise → common denominator → collect terms → check with one value.
 Back to Mrs Lan's fence: once we took the square factors outside the root sign, the three roots became like surds, and the length came out in one neat form. The thing to remember is to make surds alike before adding them. A few practice exercises are the quickest way to make this stick.
 
-Moving factors outside or inside a root makes it easier to simplify and compare radicals. Watch the sign of a factor whenever you move it inside the root.
+To add like surds, add the coefficients and keep the common square root. Check the sign of a factor before moving it inside a square root. If the factor is negative, keep the minus sign outside.
 
 ## Practice
 
 Each exercise gives you what you need and a few steps to start with. Try it yourself first, look at the steps if you get stuck, and open the solution only to check your work. A slip now and then is fine: it often shows us exactly what to remember.
 
-**A question to start with.** Which square greater than one divides the first radicand?
+**A question to start with.** Which perfect square greater than one divides the first radicand? Can you find the largest such square?
 
 :::exercise
 Take the factor out from under the square root sign:

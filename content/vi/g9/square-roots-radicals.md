@@ -10,9 +10,9 @@ minutes: 20
 - Tìm điều kiện xác định của căn thức bậc hai $\sqrt{A}$.
 :::
 
-Bác Hùng muốn lát gạch một sân phơi hình vuông có diện tích $49$ m². Cạnh sân dài bao nhiêu mét? Nếu sân có diện tích $50$ m² thì cạnh dài bao nhiêu?
+Bác Hùng cần biết độ dài cạnh để lát gạch một sân phơi hình vuông có diện tích $49$ m². Bạn có thể tính nhẩm cạnh sân không? Nếu diện tích tăng lên $50$ m², bạn sẽ tìm độ dài cạnh bằng cách nào?
 
-Câu hỏi thứ nhất không khó: $7\cdot7=49$, nên cạnh dài $7$ m. Câu hỏi thứ hai thì lạ hơn, vì ta cần một số mà bình phương lên được $50$, và đó không phải là số nguyên quen thuộc. Những số như vậy có tên, có kí hiệu và có cách tính riêng. Ta làm quen với chúng ngay bây giờ.
+Vì $7\cdot7=49$ nên cạnh sân ban đầu dài $7$ m. Với sân thứ hai, ta cần tìm một số dương có bình phương bằng $50$. Không có số nguyên nào như vậy. Làm sao viết chính xác độ dài cạnh sân?
 
 ## Căn bậc hai của một số không âm
 
@@ -24,7 +24,7 @@ Ta bắt đầu bằng cách bình phương thử vài số, cả số âm lẫn
 |---|---|---|---|---|---|---|---|
 | $x^2$ | $25$ | $16$ | $9$ | $0$ | $9$ | $16$ | $25$ |
 
-Nhìn bảng, ta thấy có hai số bình phương bằng $16$, đó là $4$ và $-4$. Chỉ có một số bình phương bằng $0$, đó là $0$. Còn số nào bình phương bằng $-9$ thì không có, vì bình phương của mọi số đều không âm. Những tình huống này chính là nội dung của định nghĩa ngay dưới đây.
+Hãy tìm trong bảng hai số có bình phương bằng $16$. Bạn thấy $4$ và $-4$ có quan hệ gì với nhau? Chỉ có một số có bình phương bằng $0$, đó là $0$. Còn với $-9$, ta không tìm được số thực nào có bình phương như vậy vì bình phương của một số thực luôn không âm.
 
 :::definition Căn bậc hai
 **Căn bậc hai** của số thực không âm $a$ là số $x$ sao cho $x^2=a$.
@@ -168,11 +168,11 @@ Vậy $P=2$ với mọi $x<3$.
 - $\sqrt{A}$ xác định $\iff A\ge0$.
 Quay lại sân phơi đầu bài: khi diện tích là số chính phương quen thuộc như ở câu hỏi thứ nhất, cạnh sân là một số nguyên; còn khi không, ta dùng căn bậc hai và máy tính cầm tay để tìm giá trị gần đúng. Điều cần nhớ nhất là căn bậc hai số học không bao giờ âm. Bạn làm các bài luyện tập để quen tay nhé.
 
-Số dương có hai căn bậc hai nhưng chỉ có một căn bậc hai số học, và đó là điều cần phân biệt rõ. Căn thức bậc hai chỉ có nghĩa khi biểu thức dưới dấu căn không âm, nên bạn hãy luôn nêu điều kiện ấy trước.
+Một số dương có hai căn bậc hai đối nhau. Trong hai số đó, số dương là căn bậc hai số học. Khi gặp một căn thức bậc hai, hãy kiểm tra trước xem biểu thức dưới dấu căn có không âm hay không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai số đối nhau có bình phương liên hệ thế nào?
+**Gợi ý cho bài đầu.** Thử bình phương một số rồi bình phương số đối của nó. Bạn nhận xét gì về hai kết quả?
 
 :::exercise
 Tìm các căn bậc hai của mỗi số sau:

@@ -10,7 +10,7 @@ minutes: 20
 - Rút gọn biểu thức chứa căn thức bậc hai theo các bước của đề thi vào lớp 10.
 :::
 
-Nhà bác Lan có ba mảnh đất hình vuông nằm liền nhau trên một hàng, diện tích lần lượt là $12$ m², $27$ m² và $48$ m². Bác muốn làm hàng rào dọc theo cạnh phía trước của cả ba mảnh. Hàng rào cần dài bao nhiêu mét? Ta có viết được độ dài ấy thật đúng và thật gọn, thay vì một số thập phân dài dằng dặc không?
+Ba mảnh đất hình vuông của bác Lan nằm cạnh nhau thành một hàng, có diện tích lần lượt là $12$ m², $27$ m² và $48$ m². Bác muốn rào dọc theo mép trước của cả ba mảnh đất. Bạn có thể viết gọn độ dài chính xác của hàng rào theo mét không?
 
 :::diagram Ba mảnh đất hình vuông xếp liền nhau
 alt: Ba hình vuông đặt cạnh nhau trên một đường thẳng, cạnh lần lượt là căn 12, căn 27 và căn 48 mét
@@ -32,7 +32,7 @@ segment B C "√27"
 segment C D "√48"
 :::
 
-Cạnh của ba mảnh đất là $\sqrt{12}$, $\sqrt{27}$ và $\sqrt{48}$ m. Nhìn qua thì ba căn này chẳng giống nhau, mà cộng căn với căn cũng không có quy tắc nào sẵn. Nhưng nếu biến đổi để chúng có chung một "phần căn", ta sẽ cộng được. Đó là việc ta làm ngay sau đây.
+Độ dài các cạnh phía trước lần lượt là $\sqrt{12}$, $\sqrt{27}$ và $\sqrt{48}$ m. Để cộng ba độ dài này, bạn hãy thử tìm một thừa số chính phương trong mỗi số dưới dấu căn. Sau khi rút gọn, phần dưới dấu căn có gì giống nhau?
 
 ## Đưa thừa số ra ngoài và vào trong dấu căn
 
@@ -154,11 +154,11 @@ Vậy $A=2\sqrt x-2$ với $x\ge0$, $x\neq1$.
 - Rút gọn: điều kiện xác định → phân tích nhân tử → quy đồng → thu gọn → kiểm tra bằng một giá trị.
 Quay lại hàng rào của bác Lan: nhờ đưa thừa số ra ngoài dấu căn, ba căn trở thành căn đồng dạng và độ dài hàng rào viết được thật gọn. Điều đáng nhớ là muốn cộng căn thì trước hết làm cho chúng đồng dạng. Bạn làm thêm vài bài luyện tập để quen tay nhé.
 
-Đưa thừa số ra ngoài hay vào trong dấu căn giúp bạn rút gọn và so sánh các căn thức dễ dàng hơn. Bạn nhớ để ý dấu của thừa số mỗi khi đưa nó vào trong dấu căn.
+Muốn cộng các căn thức đồng dạng, bạn cộng các hệ số và giữ nguyên phần căn. Khi đưa một thừa số vào trong dấu căn, hãy kiểm tra dấu của nó trước. Nếu thừa số âm, dấu trừ phải ở ngoài căn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Số dưới căn đầu tiên chia hết cho số chính phương nào lớn hơn một?
+**Gợi ý cho bài đầu.** Hãy tìm một số chính phương lớn hơn một là ước của số dưới dấu căn đầu tiên. Bạn có thể chọn số chính phương lớn nhất như vậy không?
 
 :::exercise
 Đưa thừa số ra ngoài dấu căn:
