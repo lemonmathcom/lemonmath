@@ -27,6 +27,7 @@ module.exports = function hcm(out, analytics = '', siteUrl = 'https://lemonmath.
 <p>Theo hướng dẫn của Sở GD&amp;ĐT TP.HCM, học sinh lớp 5, 9 và 12 kiểm tra chung môn Toán vào <b>thứ Ba 22/12/2026</b>. Lemonmath soạn sẵn 10 đề ôn cho mỗi lớp, bám đúng cấu trúc đề Sở đã công bố, để các em luyện tay và quen nhịp làm bài.</p>
 <ul>${cards}</ul>
 <p class="note">Đây là đề ôn tập do Lemonmath biên soạn, không phải đề chính thức của Sở. Mọi đáp số đã được máy tính lại độc lập từ chính đề in ra. Nếu em thấy chỗ nào chưa ổn, hãy <a href="/vi/lien-he/">báo cho Lemonmath</a> kèm lớp, số đề và số câu nhé.</p>
+<p><b>Đề chính thức ngày 22/12/2026 đã có lời giải tham khảo:</b> <a href="de-that/12/">Toán 12</a> · <a href="de-that/9/">Toán 9</a></p>
 <p>Gợi ý: mỗi ngày làm một đề, bấm giờ như thi thật. Làm xong mới mở lời giải cùng số, rồi tự làm lại những câu còn vướng vào hôm sau.</p></main>`, analytics));
   for (const g of grades) {
     const [mins, parts, topics] = INFO[g];
