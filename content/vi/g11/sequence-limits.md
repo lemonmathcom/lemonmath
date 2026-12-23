@@ -11,9 +11,9 @@ minutes: 25
 - Nhận biết và tính giới hạn vô cực của dãy số.
 :::
 
-Một quả bóng được thả rơi từ độ cao $2$ m xuống nền cứng. Sau mỗi lần chạm đất, nó nảy lên đến độ cao bằng $60\%$ độ cao của lần rơi trước. Quả bóng nảy lên, rơi xuống, nảy lên thấp hơn, rồi lại rơi, cứ thế mãi.
+Bạn thả một quả bóng từ độ cao $2$ m xuống nền cứng. Sau mỗi lần chạm đất, bóng nảy lên đến $60\%$ độ cao của lần rơi ngay trước đó. Hãy hình dung bóng cứ nảy như vậy mãi, mỗi lần một thấp hơn.
 
-Quả bóng nảy vô hạn lần, vậy mà ta có thể hỏi: tổng quãng đường nó đi được cho đến khi dừng hẳn là bao nhiêu mét? Một tổng của vô số số hạng có thể là một số hữu hạn không? Câu trả lời cần khái niệm giới hạn của dãy số.
+Sau mỗi lần nảy, bạn cộng thêm quãng đường bóng đi lên rồi rơi xuống. Tổng quãng đường cứ tăng, nhưng liệu nó có tiến gần đến một số hữu hạn không? Để tìm số mét bóng đi được trong mô hình này, ta sẽ xét giới hạn của dãy các tổng vừa tính.
 
 ## Giới hạn hữu hạn của dãy số
 
@@ -165,11 +165,11 @@ Vậy cả hai giới hạn đều bằng $+\infty$.
 - Cấp số nhân lùi vô hạn ($|q|<1$) có tổng $S=\dfrac{u_1}{1-q}$.
 - $\lim n^k=+\infty$ ($k>0$); $\lim q^n=+\infty$ ($q>1$); $\lim\dfrac1{u_n}=0$ nếu $u_n\to\pm\infty$.
 
-Giới hạn của dãy số cho biết các số hạng dồn về đâu khi ta đi thật xa trong dãy. Vài giới hạn cơ bản cùng các quy tắc tính là đủ để bạn xử lí phần lớn bài trong chương.
+Khi xét giới hạn của dãy số, bạn hãy theo dõi các số hạng khi chỉ số tăng mãi. Trong bài quả bóng, hãy phân biệt hai dãy số. Độ cao sau mỗi lần nảy tiến về không, còn tổng quãng đường đã đi lại tiến tới một số dương.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tách tử thành hai phần, bạn được những phân số nào?
+**Gợi ý cho bài đầu.** Bạn thử chia từng số hạng của tử cho cùng một mẫu. Hai phân số thu được có giới hạn nào quen thuộc không?
 
 :::exercise
 Tính a) $\lim\dfrac{2n+1}{n}$; b) $\lim\left(1-\dfrac3n\right)$; c) $\lim\dfrac{n+5}{2n-1}$.

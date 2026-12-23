@@ -13,13 +13,13 @@ minutes: 25
 
 An object falls freely (ignoring air resistance) from rest. After $t$ seconds it has fallen $s(t)=4.9t^2$ metres. From the first second to the time $1+h$, the average velocity is $\dfrac{s(1+h)-s(1)}{h}$.
 
-What is the velocity of the object at exactly $t=1$ second? We cannot put $h=0$, because then the numerator and the denominator are both $0$. But we can let $h$ get smaller and smaller and see which number the average velocity approaches. That is the meaning of the limit of a function.
+How fast is the object moving at exactly $t=1$ second? If we set $h=0$, both the numerator and denominator are $0$, so we cannot perform the division. Instead, shorten the time interval $h$ and see what value the average velocity approaches.
 
 ## Finite limits of a function at a point
 
 ### Explore: a function not defined at a point
 
-Take $f(x)=\dfrac{x^2-1}{x-1}$. The function is not defined at $x=1$ because the denominator is $0$. We compute $f(x)$ for $x$ near $1$:
+Consider $f(x)=\dfrac{x^2-1}{x-1}$. At $x=1$, the denominator is $0$, so the function has no value there. What happens to $f(x)$ as $x$ approaches $1$ from either side? Look at the table below.
 
 | $x$ | $0.9$ | $0.99$ | $0.999$ | $1.001$ | $1.01$ | $1.1$ |
 |---|---|---|---|---|---|---|
@@ -164,11 +164,11 @@ So a) $2$; b) the right-hand limit is $+\infty$ and the left-hand limit is $-\in
 - The limit exists if and only if the left-hand limit equals the right-hand limit.
 - $\lim\limits_{x\to\pm\infty}\dfrac1{x^k}=0$; for a fraction as $x\to\pm\infty$, divide by the highest power; $\lim\limits_{x\to x_0^\pm}\dfrac{1}{x-x_0}=\pm\infty$.
 
-A limit tells you where a function is heading, even where the function itself is not defined. When you meet an indeterminate form, try simplifying or multiplying by a conjugate before concluding.
+A limit describes what the function values approach as the input nears a point. The limit may exist even if the function has no value there. If substitution gives an indeterminate form, try simplifying the expression or multiplying by a conjugate.
 
 ## Practice
 
-**A question to start with.** In the first part, can you substitute straight into the polynomial?
+**A question to start with.** The first expression is a polynomial. Can you find the limit by substituting the value the variable approaches?
 
 :::exercise
 Find a) $\lim\limits_{x\to3}(x^2-2x+1)$; b) $\lim\limits_{x\to-1}\dfrac{2x+3}{x^2+2}$.

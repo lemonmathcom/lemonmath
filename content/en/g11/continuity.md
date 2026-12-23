@@ -14,7 +14,7 @@ minutes: 25
 
 Suppose a courier company charges for a parcel according to its mass $x$ (kg): $20$ thousand dong if $0<x\le1$, $30$ thousand dong if $1<x\le2$ and $40$ thousand dong if $2<x\le3$. The graph of the fee is broken into separate pieces. By contrast, the temperature of a room changes all day long, and we draw its graph in one unbroken stroke.
 
-Is the difference between "broken" and "unbroken" only a matter of drawing? Or can we say it in the language of limits that you have just learnt? The answer gives us a powerful tool: if an unbroken graph changes sign, it must cross the horizontal axis.
+Imagine adding a very light item to a parcel that is exactly at a weight threshold. Why might the fee suddenly jump? We will use limits to describe this jump and see why a function that is continuous on a closed interval and has opposite signs at the endpoints must have a zero in between.
 
 :::graph The courier fee (thousand dong) against the mass $x$ (kg)
 alt: A graph made of three horizontal segments at heights 20, 30 and 40 over the intervals from 0 to 1, from 1 to 2 and from 2 to 3; the left end of each segment is a hollow point and the right end is a solid point, so the graph is broken at x = 1 and x = 2
@@ -227,11 +227,11 @@ From the interval $(0, 1)$ we can narrow down to an approximate root: $f(0.3)=0.
 - If $f$ is continuous on $[a, b]$ and $f(a)f(b)<0$, then $f(x)=0$ has at least one root in $(a, b)$.
 - Charging by tiers makes a bill continuous; charging in steps makes a fee discontinuous.
 
-Put simply, a function is continuous when you can draw its graph without lifting your pen. Where two rules meet, compare the limits from both sides with the value at that point.
+Where two rules meet, find the left-hand limit, the right-hand limit and the function value at the joining point. The function is continuous there if all three exist and are equal.
 
 ## Practice
 
-**A question to start with.** Which function value should you compare with the limit?
+**A question to start with.** Once you have the limit, look back at the rule for the function. At which point should you evaluate the function to make the comparison?
 
 :::exercise
 Let $f(x)=x^2-3x+5$. Show that $f$ is continuous at $x=2$.
