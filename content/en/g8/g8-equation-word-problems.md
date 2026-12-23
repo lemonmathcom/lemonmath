@@ -11,9 +11,9 @@ minutes: 25
 - Check the solution against the conditions of the problem before answering.
 :::
 
-Suppose Mr Hai wants to fence a rectangular garden with exactly $60$ m of netting, and the length is $6$ m more than the width. How long and how wide is the garden?
+Mr Hai uses exactly $60$ m of netting to fence a rectangular garden. The garden is $6$ m longer than it is wide. Can you find its length and width?
 
-You could try pairs of numbers one by one, but a more reliable way is to use a letter for the unknown number and turn the words into an equation. This lesson teaches you to do that systematically.
+Try using a letter for the width. How can you write the length in terms of that letter? Use these two measurements and the total length of netting to set up an equation.
 
 ## Let's explore
 
@@ -149,11 +149,11 @@ So in $7$ years the mother will be $3$ times as old as the child.
 - Percentages: after a $p\%$ discount the price is $(100-p)\%$ of the original.
 - Always check the solution against the problem, not only against the equation.
 
-Setting up the equation is the hardest step, so choose a clear unknown and note its units and conditions. After solving, check the answer against the conditions so you avoid conclusions that make no sense.
+When you choose an unknown, say what it represents, give its units and note any conditions it must satisfy. Once you have solved the equation, check the solution against those conditions and answer the question in the problem.
 
 ## Practice
 
-**A question to start with.** How could you use the sum to express the second number in terms of the first?
+**A question to start with.** If you choose the first number as your unknown and know the sum of the two numbers, which operation will give you the second number?
 
 :::exercise
 Find two numbers whose sum is $65$ and whose difference is $11$.

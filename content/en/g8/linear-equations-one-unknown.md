@@ -11,9 +11,9 @@ minutes: 22
 - Recognise equations with no solution and equations with infinitely many solutions.
 :::
 
-Suppose a phone plan has a fixed fee of $40\,000$ dong a month, and each extra gigabyte (GB) of data costs $6\,000$ dong. This month Lan has to pay $82\,000$ dong. Let $x$ be the number of extra GB Lan used; then the amount to pay is $40\,000+6\,000x$ dong. So we have the equality
+Lan pays a fixed monthly fee of $40\,000$ dong for her phone plan. Each extra gigabyte (GB) of data costs $6\,000$ dong. This month her bill comes to $82\,000$ dong. Let $x$ be the number of extra gigabytes she used. Her total charge is $40\,000+6\,000x$ dong. Writing the same amount in two ways gives
 $$6\,000x+40\,000=82\,000.$$
-How do we solve for $x$? This is a linear equation in one unknown, and this lesson teaches you to solve it systematically.
+How would you find $x$? Try subtracting the fixed fee from the total bill. That is also the first step in solving this linear equation in one unknown.
 
 ## Let's explore
 
@@ -184,11 +184,11 @@ So Lan used $7$ extra GB.
 - If you reach $0x=c$ with $c\neq0$ the equation has no solution; if you reach $0x=0$ it has infinitely many solutions.
 - Always check your solution in the original equation.
 
-A linear equation in one unknown always has exactly one solution, and moving terms across finds it neatly. Remember to change the sign of a term when it crosses over, which is where many people slip.
+A linear equation in one unknown has exactly one solution. When you move a term to the other side, remember to change its sign. Then check your solution by substituting it into the original equation. Do both sides give the same value?
 
 ## Practice
 
-**A question to start with.** Which equations have only a first power of the unknown with a nonzero coefficient?
+**A question to start with.** Simplify each equation first. In which equations does the unknown appear only to the first power with a non-zero coefficient?
 
 :::exercise
 Which of these equations are linear equations in one unknown?

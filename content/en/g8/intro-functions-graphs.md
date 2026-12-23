@@ -11,9 +11,9 @@ minutes: 25
 - Draw and read the graph of a function.
 :::
 
-A cyclist rides at a constant $12$ km/h. After $t$ hours the cyclist has gone $s=12t$ (km). For each time $t$ we can work out exactly one distance $s$. So the distance depends on the time by a clear rule, and we want a name for such a rule.
+Imagine cycling at a steady $12$ km/h. After $t$ hours, the distance you have travelled is $s=12t$ (km). For each time $t$ you choose, the formula gives exactly one distance $s$. This is the key idea behind a function.
 
-But not every relationship between two quantities is like this. For example, knowing that you spent $50\,000$ dong today does not tell you how many items you bought. This lesson helps you tell the two situations apart and draw them on the coordinate plane.
+Now suppose you spent $50\,000$ dong. Can you tell exactly how many items you bought from that amount alone? Compare this situation with the bike ride, then explore how to show the relationship between two quantities on the coordinate plane.
 
 ## Let's explore
 
@@ -181,11 +181,11 @@ point: (4, 48) "(4, 48)" below-right
 - The graph of $y=f(x)$ is the set of points $(x, f(x))$; a point $(a, b)$ lies on the graph when $b=f(a)$.
 - Coordinates are written in the order ($x$-coordinate, $y$-coordinate).
 
-A function is a rule that gives each input exactly one output. A graph lets us see that rule, so checking whether a point lies on it is just a matter of substituting its coordinates.
+A function gives exactly one output for each input in its domain. Each input and its output give a point on the graph. If you know the formula, substitute the coordinates of a point to check whether it lies on the graph.
 
 ## Practice
 
-**A question to start with.** Does any input in the table have two different outputs?
+**A question to start with.** Look for inputs that appear more than once in the table. Does any of them have two different outputs?
 
 :::exercise
 In each table, is $y$ a function of $x$?

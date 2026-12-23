@@ -11,9 +11,9 @@ minutes: 22
 - Nhận biết phương trình vô nghiệm và phương trình có vô số nghiệm.
 :::
 
-Giả sử một gói cước điện thoại có phí cố định $40\,000$ đồng mỗi tháng, mỗi gigabyte (GB) dữ liệu thêm tính $6\,000$ đồng. Tháng này bạn Lan phải trả $82\,000$ đồng. Gọi $x$ là số GB dữ liệu thêm Lan đã dùng, thì số tiền phải trả là $40\,000+6\,000x$ đồng. Ta có đẳng thức
+Gói cước điện thoại của Lan có phí cố định $40\,000$ đồng mỗi tháng. Mỗi gigabyte (GB) dữ liệu dùng thêm có giá $6\,000$ đồng. Tháng này, hóa đơn của Lan là $82\,000$ đồng. Gọi $x$ là số GB Lan đã dùng thêm. Tổng tiền trên hóa đơn là $40\,000+6\,000x$ đồng. Viết số tiền ấy theo hai cách, ta được
 $$6\,000x+40\,000=82\,000.$$
-Làm sao tìm được $x$? Đây là một phương trình bậc nhất một ẩn, và bài này dạy bạn cách giải một cách có hệ thống.
+Bạn sẽ tìm $x$ bằng cách nào? Hãy thử tách khoản phí cố định ra khỏi tổng số tiền. Đó cũng là bước đầu để giải phương trình bậc nhất một ẩn này.
 
 ## Cùng khám phá
 
@@ -184,11 +184,11 @@ Vậy Lan đã dùng thêm $7$ GB.
 - Nếu thu gọn được $0x=c$ với $c\neq0$ thì phương trình vô nghiệm; nếu được $0x=0$ thì có vô số nghiệm.
 - Luôn thử lại nghiệm vào phương trình ban đầu.
 
-Phương trình bậc nhất một ẩn luôn có đúng một nghiệm, và quy tắc chuyển vế giúp bạn tìm ra nó thật gọn. Bạn nhớ đổi dấu hạng tử khi chuyển sang vế kia, đó là chỗ nhiều bạn hay quên.
+Phương trình bậc nhất một ẩn có đúng một nghiệm. Khi chuyển một hạng tử sang vế kia, bạn nhớ đổi dấu của nó. Tìm được nghiệm rồi, hãy thay vào phương trình ban đầu xem hai vế có bằng nhau không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Sau khi thu gọn, phương trình nào còn ẩn với số mũ bằng một và hệ số khác không?
+**Gợi ý cho bài đầu.** Bạn thử thu gọn từng phương trình. Phương trình nào chỉ còn ẩn ở bậc một với hệ số khác không?
 
 :::exercise
 Phương trình nào sau đây là phương trình bậc nhất một ẩn?

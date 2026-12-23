@@ -11,9 +11,9 @@ minutes: 25
 - Đối chiếu nghiệm với điều kiện của bài toán để kết luận.
 :::
 
-Giả sử bác Hải muốn rào một mảnh vườn hình chữ nhật bằng đúng $60$ m lưới, biết chiều dài hơn chiều rộng $6$ m. Mảnh vườn dài, rộng bao nhiêu mét?
+Bác Hải có đúng $60$ m lưới để rào kín một mảnh vườn hình chữ nhật. Bác cho biết chiều dài hơn chiều rộng $6$ m. Bạn có thể tìm chiều dài và chiều rộng của mảnh vườn không?
 
-Bạn có thể thử từng cặp số, nhưng cách chắc chắn hơn là dùng một chữ cho số chưa biết và viết lời văn thành phương trình. Bài này dạy bạn làm việc đó một cách có hệ thống.
+Bạn thử dùng một chữ để chỉ chiều rộng. Khi đó, bạn có thể viết chiều dài theo chữ ấy như thế nào? Từ hai kích thước này, hãy thử lập một phương trình dựa vào tổng chiều dài lưới.
 
 ## Cùng khám phá
 
@@ -149,11 +149,11 @@ Vậy sau $7$ năm nữa thì tuổi mẹ gấp $3$ lần tuổi con.
 - Phần trăm: giảm $p\%$ thì giá còn $(100-p)\%$ giá gốc.
 - Luôn kiểm tra nghiệm vào đề bài, không chỉ vào phương trình.
 
-Lập phương trình là bước khó nhất, nên bạn hãy chọn ẩn rõ ràng và ghi kèm đơn vị cùng điều kiện. Giải xong, đối chiếu nghiệm với điều kiện của đề sẽ giúp bạn tránh những kết luận vô lí.
+Khi chọn ẩn, hãy ghi rõ ẩn biểu thị đại lượng nào, đơn vị là gì và cần thỏa mãn điều kiện nào. Giải xong, bạn hãy đối chiếu nghiệm với các điều kiện ấy rồi trả lời đúng câu hỏi của đề bài.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nếu gọi số thứ nhất là ẩn, bạn viết số thứ hai theo tổng thế nào?
+**Gợi ý cho bài đầu.** Nếu bạn chọn số thứ nhất làm ẩn và đã biết tổng hai số, bạn sẽ dùng phép tính nào để biểu diễn số thứ hai?
 
 :::exercise
 Tìm hai số biết tổng của chúng bằng $65$ và hiệu của chúng bằng $11$.

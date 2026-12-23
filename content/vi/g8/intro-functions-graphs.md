@@ -11,9 +11,9 @@ minutes: 25
 - Vẽ và đọc đồ thị của hàm số.
 :::
 
-Một bạn đạp xe với vận tốc không đổi $12$ km/h. Sau $t$ giờ, bạn đi được $s=12t$ (km). Với mỗi thời gian $t$ ta tính được đúng một quãng đường $s$. Quãng đường vì thế phụ thuộc vào thời gian theo một quy tắc rõ ràng, và ta muốn gọi tên quy tắc ấy.
+Hãy hình dung bạn đạp xe với vận tốc không đổi $12$ km/h. Sau $t$ giờ, quãng đường bạn đi được là $s=12t$ (km). Mỗi khi bạn chọn một thời gian $t$, công thức cho bạn đúng một quãng đường $s$. Đó là điểm quan trọng của một hàm số.
 
-Nhưng không phải mối quan hệ nào giữa hai đại lượng cũng như vậy. Ví dụ, biết số tiền bạn tiêu hôm nay là $50\,000$ đồng thì không suy ra được bạn đã mua bao nhiêu món. Bài này giúp bạn phân biệt hai tình huống đó và vẽ chúng lên mặt phẳng toạ độ.
+Bây giờ, giả sử bạn đã tiêu $50\,000$ đồng. Chỉ biết số tiền ấy, liệu bạn có thể nói chính xác mình đã mua bao nhiêu món đồ không? Hãy thử so sánh tình huống này với chuyến đi xe đạp rồi tìm cách biểu diễn mối quan hệ giữa các đại lượng trên mặt phẳng tọa độ.
 
 ## Cùng khám phá
 
@@ -181,11 +181,11 @@ point: (4, 48) "(4; 48)" below-right
 - Đồ thị của $y=f(x)$ là tập các điểm $(x; f(x))$; điểm $(a; b)$ thuộc đồ thị khi $b=f(a)$.
 - Toạ độ viết theo thứ tự (hoành độ; tung độ).
 
-Hàm số là một quy tắc cho mỗi giá trị của biến đúng một giá trị tương ứng. Đồ thị giúp ta nhìn thấy quy tắc ấy, nên kiểm tra một điểm có thuộc đồ thị chỉ là thay toạ độ vào công thức.
+Một hàm số cho mỗi đầu vào trong tập xác định đúng một đầu ra. Trên đồ thị, mỗi cặp giá trị tương ứng được biểu diễn bằng một điểm. Nếu biết công thức của hàm số, bạn có thể thay tọa độ của điểm vào để kiểm tra xem điểm ấy có thuộc đồ thị không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Có đầu vào nào trong bảng ứng với hai đầu ra khác nhau không?
+**Gợi ý cho bài đầu.** Hãy tìm những giá trị đầu vào xuất hiện nhiều lần trong bảng. Có giá trị nào ứng với hai đầu ra khác nhau không?
 
 :::exercise
 Trong mỗi bảng, $y$ có là hàm số của $x$ không?
