@@ -1,0 +1,66 @@
+=== HB | Hàm số, đồ thị và ứng dụng
+Được dùng:
+- Tập xác định: biểu thức dưới căn bậc hai không âm, mẫu khác $0$. Hàm số đồng biến, nghịch biến trên một khoảng.
+- $y=ax^2+bx+c$ với $a\ne0$: đỉnh $I\left(-\dfrac{b}{2a};-\dfrac{\Delta}{4a}\right)$, trục đối xứng $x=-\dfrac{b}{2a}$, bề lõm hướng lên khi $a>0$ và xuống khi $a<0$.
+- Dấu tam thức bậc hai: $\Delta<0$ thì cùng dấu với $a$ với mọi $x$; $\Delta=0$ thì cùng dấu với $a$ trừ tại nghiệm kép; $\Delta>0$ thì trong khoảng hai nghiệm trái dấu với $a$, ngoài khoảng hai nghiệm cùng dấu với $a$.
+- Phương trình $\sqrt{f(x)}=g(x)$, $\sqrt{f(x)}=\sqrt{g(x)}$: bình phương hai vế rồi thử lại nghiệm vào phương trình đầu.
+- Vài câu về parabol $y^2=2px$: tiêu điểm $\left(\dfrac p2;0\right)$, đường chuẩn $x=-\dfrac p2$.
+Thuật ngữ: tập xác định, tập giá trị, đồng biến, nghịch biến, đỉnh, trục đối xứng, bề lõm, tam thức bậc hai, nghiệm kép, trục hoành, trục tung.
+Lỗi học sinh hay mắc (dùng để đi tìm Kiểu 1): quên dấu trừ trong $-\dfrac{b}{2a}$; lấy $\dfrac ba$ thay cho $\dfrac{b}{2a}$; nhầm hoành độ đỉnh với giá trị lớn nhất, nhỏ nhất; tính $\Delta$ quên dấu của $c$; nhầm chiều biến thiên khi $a<0$; nhầm khoảng trong với khoảng ngoài hai nghiệm; quên lấy hoặc lấy thừa đầu mút; quên thử lại nghiệm sau khi bình phương.
+
+=== VT | Vectơ
+Được dùng:
+- Vectơ cùng phương, cùng hướng, bằng nhau, đối nhau, vectơ-không. Độ dài $|\overrightarrow{AB}|=AB$.
+- Quy tắc ba điểm $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$, quy tắc hiệu $\overrightarrow{AB}-\overrightarrow{AC}=\overrightarrow{CB}$, quy tắc hình bình hành.
+- $M$ là trung điểm $AB$: $\overrightarrow{MA}+\overrightarrow{MB}=\overrightarrow0$. $G$ là trọng tâm: $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\overrightarrow0$. Với điểm $O$ bất kì: $\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}=3\overrightarrow{OG}$.
+- Hai vectơ cùng phương khi $\overrightarrow a=k\overrightarrow b$. Phân tích một vectơ theo hai vectơ không cùng phương.
+- Toạ độ: $\overrightarrow{AB}=(x_B-x_A;y_B-y_A)$, độ dài, trung điểm, trọng tâm, điều kiện cùng phương, điều kiện vuông góc.
+- Tích vô hướng $\overrightarrow a\cdot\overrightarrow b=|\overrightarrow a||\overrightarrow b|\cos(\overrightarrow a,\overrightarrow b)$ và $x_1x_2+y_1y_2$.
+Thuật ngữ: điểm đầu, điểm cuối, giá, phương, hướng, độ dài, vectơ-không (có gạch nối), tích vô hướng, trọng tâm. Viết "vectơ", không viết "véc tơ".
+Lỗi học sinh hay mắc: cộng độ dài thay cho cộng vectơ; đảo điểm đầu và điểm cuối; lấy toạ độ điểm đầu trừ điểm cuối; dùng góc của tam giác khi hai vectơ không chung gốc; nhầm hệ số $\dfrac12$, $\dfrac23$, $\dfrac13$ ở trung tuyến và trọng tâm; coi cùng phương là cùng hướng; quên bình phương khi tính độ dài.
+
+=== MT | Mệnh đề và tập hợp
+Được dùng:
+- Mệnh đề là câu khẳng định đúng hoặc sai. Mệnh đề phủ định, kéo theo $P\Rightarrow Q$, mệnh đề đảo $Q\Rightarrow P$, mệnh đề tương đương.
+- $P\Rightarrow Q$ chỉ sai khi $P$ đúng và $Q$ sai. Khi đó $P$ là điều kiện đủ để có $Q$, còn $Q$ là điều kiện cần để có $P$.
+- Phủ định: $\forall$ đổi thành $\exists$ và ngược lại; $>$ đổi thành $\le$, $<$ đổi thành $\ge$, $=$ đổi thành $\ne$.
+- Tập con, tập hợp bằng nhau, tập rỗng. Tập có $n$ phần tử có $2^n$ tập con. Giao, hợp, hiệu $A\setminus B$, phần bù $C_BA$. Khoảng, đoạn, nửa khoảng trên trục số.
+- Đếm bằng biểu đồ Ven: $n(A\cup B)=n(A)+n(B)-n(A\cap B)$.
+Thuật ngữ: mệnh đề chứa biến, phủ định, phần tử, tập con, giao, hợp, hiệu, phần bù, biểu đồ Ven.
+Lỗi học sinh hay mắc: phủ định $>$ thành $<$; quên đổi $\forall$ thành $\exists$; nhầm mệnh đề đảo với mệnh đề phủ định; nhầm điều kiện cần với điều kiện đủ; nhầm $\in$ với $\subset$; quên tập rỗng và chính nó khi đếm tập con; lấy hoặc bỏ sai đầu mút; cộng hai lần phần chung; quên những bạn không thuộc nhóm nào.
+
+=== DT | Đại số tổ hợp
+Được dùng:
+- Quy tắc cộng (các phương án rời nhau), quy tắc nhân (các công đoạn liên tiếp), đếm phần bù.
+- Hoán vị $P_n=n!$, chỉnh hợp $A_n^k=\dfrac{n!}{(n-k)!}$, tổ hợp $C_n^k=\dfrac{n!}{k!(n-k)!}$.
+- Có thứ tự hoặc có vai trò khác nhau thì dùng chỉnh hợp. Chỉ chọn ra một nhóm thì dùng tổ hợp.
+- Nhị thức Newton với số mũ $4$, $5$: số hạng tổng quát $C_n^ka^{n-k}b^k$. Tổng các hệ số tìm được khi thay $x=1$.
+Thuật ngữ: quy tắc cộng, quy tắc nhân, hoán vị, chỉnh hợp, tổ hợp, khai triển, hệ số, số hạng. Kí hiệu viết $C_n^k$, $A_n^k$, $P_n$.
+Lỗi học sinh hay mắc: cộng thay cho nhân và ngược lại; dùng $A_n^k$ khi không cần thứ tự; quên điều kiện chữ số đầu khác $0$; đếm trùng hoặc đếm sót trường hợp ở bài "ít nhất"; quên nhân số cách xếp trong nhóm; quên dấu của $b$ hoặc quên luỹ thừa của hệ số trong khai triển; nhầm hệ số với số hạng.
+
+=== TK | Các số đặc trưng của mẫu số liệu không ghép nhóm
+Được dùng:
+- Sai số tuyệt đối, độ chính xác $d$, sai số tương đối $\delta_a\le\dfrac{d}{|a|}$, quy tròn số gần đúng.
+- Số trung bình, số trung vị (phải sắp xếp trước; số số liệu chẵn thì lấy trung bình hai số giữa), mốt.
+- Tứ phân vị: $Q_2$ là trung vị; $Q_1$, $Q_3$ là trung vị của nửa dưới và nửa trên. Khi số số liệu lẻ thì KHÔNG tính $Q_2$ vào hai nửa.
+- Khoảng biến thiên $R$, khoảng tứ phân vị $\Delta_Q=Q_3-Q_1$. Phương sai chia cho $n$ (không chia cho $n-1$), độ lệch chuẩn là căn bậc hai của phương sai.
+- Giá trị bất thường: nhỏ hơn $Q_1-\dfrac32\Delta_Q$ hoặc lớn hơn $Q_3+\dfrac32\Delta_Q$.
+Thuật ngữ: mẫu số liệu, tần số, số trung bình, số trung vị, tứ phân vị, mốt, khoảng biến thiên, khoảng tứ phân vị, phương sai, độ lệch chuẩn, giá trị bất thường.
+Lỗi học sinh hay mắc: quên sắp xếp mẫu số liệu; quên nhân tần số; chia cho số giá trị khác nhau thay vì cho $n$; tính $Q_2$ vào hai nửa; nhầm phương sai với độ lệch chuẩn; nhầm mốt với tần số của nó; nhầm hàng quy tròn; quên đổi ra phần trăm.
+
+=== XS | Tính xác suất theo định nghĩa cổ điển
+Được dùng:
+- Phép thử, không gian mẫu $\Omega$, biến cố, biến cố đối, $P(A)=\dfrac{n(A)}{n(\Omega)}$, $P(\overline A)=1-P(A)$, $0\le P(A)\le1$.
+- Đếm bằng liệt kê, bảng, sơ đồ hình cây, quy tắc nhân, tổ hợp, chỉnh hợp.
+- Hai xúc xắc: $36$ kết quả có thứ tự. Tung đồng xu $n$ lần: $2^n$ kết quả.
+Thuật ngữ: phép thử, không gian mẫu, biến cố, kết quả thuận lợi, biến cố đối, đồng khả năng. Viết "xúc xắc".
+Lỗi học sinh hay mắc: đếm tổng số chấm như thể các tổng đồng khả năng; quên thứ tự khi gieo hai xúc xắc; dùng chỉnh hợp ở tử và tổ hợp ở mẫu; tính biến cố đối rồi quên lấy $1$ trừ; đếm sót trường hợp ở bài "ít nhất"; lấy tổ hợp của sai nhóm.
+
+=== TD | Phương pháp toạ độ trong mặt phẳng
+Được dùng:
+- Đường thẳng: vectơ pháp tuyến $(a;b)$, vectơ chỉ phương $(-b;a)$, phương trình tổng quát, tham số, theo đoạn chắn $\dfrac xa+\dfrac yb=1$.
+- Vị trí tương đối, góc $\cos\varphi=\dfrac{|a_1a_2+b_1b_2|}{\sqrt{a_1^2+b_1^2}\cdot\sqrt{a_2^2+b_2^2}}$, khoảng cách $\dfrac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}$.
+- Đường tròn $(x-a)^2+(y-b)^2=R^2$ và $x^2+y^2-2ax-2by+c=0$ với $R=\sqrt{a^2+b^2-c}$. Tiếp tuyến vuông góc với bán kính tại tiếp điểm.
+- Elip $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ có $c^2=a^2-b^2$. Hypebol $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ có $c^2=a^2+b^2$. Parabol $y^2=2px$ có tiêu điểm $\left(\dfrac p2;0\right)$, đường chuẩn $x=-\dfrac p2$.
+Thuật ngữ: vectơ pháp tuyến, vectơ chỉ phương, phương trình tổng quát, phương trình tham số, tiếp tuyến, tiếp điểm, tiêu điểm, tiêu cự, đường chuẩn, trục lớn, trục bé, trục thực, trục ảo. Viết "toạ độ", "elip", "hypebol", "parabol".
+Lỗi học sinh hay mắc: nhầm vectơ pháp tuyến với vectơ chỉ phương; đọc sai dấu toạ độ tâm; lấy $R^2$ làm $R$; quên giá trị tuyệt đối; quên chia cho $\sqrt{a^2+b^2}$; quên chia hệ số của $x^2$, $y^2$ về $1$; nhầm $a$ với $2a$, $c$ với tiêu cự $2c$; nhầm $c^2=a^2-b^2$ với $c^2=a^2+b^2$; nhầm $p$ với $\dfrac p2$.
