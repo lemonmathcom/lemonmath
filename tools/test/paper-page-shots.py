@@ -42,14 +42,19 @@ with sync_playwright() as p:
                 if page.evaluate(THIRD):
                     page.wait_for_timeout(300); page.screenshot(path=os.path.join(out, 'giay-' + tag + '-loi-giai-phan-sau.png'))
                 if name == 'lop12' and page.locator('#cau-14').count():
-                    # a stacked fraction in the a)–d) statements: measure, then try spacings (overlap seen on 23/12/2026)
-                    print(tag, 'do cau-14:', page.evaluate("""() => [...document.querySelectorAll('#cau-14 li')].slice(0, 3).map((li) => {
+                    # a stacked fraction in the a)-d) statements: measure as is, then with two candidate fixes (23/12/2026)
+                    MEASURE = """() => [...document.querySelector('#cau-14').closest('section').querySelectorAll('li')].slice(0, 3).map((li) => {
                       const k = li.querySelector('.katex'); const r = (e) => e ? Math.round(e.getBoundingClientRect().height) : null;
-                      return { li: r(li), katex: r(k), html: r(k && k.querySelector('.katex-html')), frac: r(k && k.querySelector('.mfrac')),
-                        disp: k && getComputedStyle(k).display, ov: k && getComputedStyle(k).overflowY }; })"""))
-                    page.evaluate(SHOW, '#cau-14')
-                    page.wait_for_timeout(300)
-                    page.screenshot(path=os.path.join(out, 'giay-' + tag + '-cau-14.png'))
+                      return [r(li), r(k), r(k && k.querySelector('.katex-html')), r(k && k.querySelector('.mfrac')), k && getComputedStyle(k).display]; })"""
+                    for fix, css in (('0', ''), ('A', '.paper-prose [data-question-type] .katex:not(.katex-display > .katex) { display: inline-block !important; }'),
+                                     ('B', '.paper-prose [data-question-type] .katex:not(.katex-display > .katex) { vertical-align: middle; padding: .25em 0; }')):
+                        style = page.add_style_tag(content=css) if css else None
+                        page.wait_for_timeout(200)
+                        print(tag, 'cau-14', fix, page.evaluate(MEASURE))
+                        page.evaluate("""() => { const e = document.querySelector('#cau-14').closest('section'); window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 80); }""")
+                        page.wait_for_timeout(300)
+                        page.screenshot(path=os.path.join(out, 'giay-' + tag + '-cau-14-' + fix + '.png'))
+                        if style: style.evaluate('(e) => e.remove()')
                 if when == 'sau' and page.locator('[data-paper-open]').count():
                     page.click('[data-paper-open]')
                     page.wait_for_selector('.lp-page[data-key]', timeout=60000)
