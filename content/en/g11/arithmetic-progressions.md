@@ -13,13 +13,13 @@ minutes: 25
 
 A cinema has $25$ rows of seats. The first row has $20$ seats, and each row after that has $2$ more seats than the row just before it. In the previous lesson we wrote the number of seats in row $n$ as $a_n=18+2n$.
 
-How many seats does the whole cinema have? Adding $25$ numbers one by one is long and easy to get wrong. We will see that sequences in which each term is a fixed amount more than the one before have both a neat formula for the $n$th term and a neat formula for the sum.
+How many seats are there in the cinema? Before you add all $25$ numbers, pair the first row with the last and the second row with the next to last. What do you notice about the total for each pair? We can use the regular spacing of the seat counts to find both the number of seats in row $n$ and the total for the cinema.
 
 ## Arithmetic progressions and the general term
 
 ### Explore: a constant difference
 
-What is different about these two sequences?
+Subtract each term from the one that follows it. How do the differences compare across the two sequences?
 $$2, 5, 8, 11, 14, \dots\qquad\text{and}\qquad1, 4, 9, 16, 25, \dots$$
 In the first, the difference between consecutive terms is always $3$. In the second, the differences are $3, 5, 7, 9, \dots$, which keep changing. The first sequence, like the number of seats in the cinema ($20, 22, 24, \dots$) and the money put in the piggy bank ($20, 25, 30, \dots$), grows steadily step by step.
 
@@ -172,11 +172,11 @@ So after $12$ months you have $570\,000$ dong, and after at least $17$ months th
 - The number of terms from $u_1$ to $u_n$ is $\dfrac{u_n-u_1}{d}+1$.
 - Special case: $1+2+\dots+n=\dfrac{n(n+1)}{2}$.
 
-An arithmetic progression has one small secret: every step adds the same amount. Once that clicks, you can find any term without writing out the whole sequence.
+In an arithmetic progression, each step adds the same common difference. To reach a particular term from the first one, count how many steps you need to take.
 
 ## Practice
 
-**A question to start with.** Does the difference between successive terms depend on position?
+**A question to start with.** Subtract a term from the next one and simplify. Does the difference still depend on the position of the term?
 
 :::exercise
 Prove that the sequence $(u_n)$ with $u_n=3n-5$ is an arithmetic progression. Find $u_1$ and the common difference.

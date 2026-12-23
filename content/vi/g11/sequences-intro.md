@@ -13,13 +13,13 @@ minutes: 25
 
 Giả sử bạn bỏ ống heo mỗi tháng một lần: tháng đầu $20\,000$ đồng, và mỗi tháng sau bỏ nhiều hơn tháng trước $5\,000$ đồng. Ta được một danh sách số tiền có thứ tự: tháng $1$, tháng $2$, tháng $3$, ...
 
-Tháng thứ $12$ bạn bỏ bao nhiêu? Đến tháng nào thì lần đầu tiên số tiền bỏ vào vượt $100\,000$ đồng? Liệt kê từng tháng thì dài, nên ta cần một cách ngắn gọn để nói về "số tiền ở tháng thứ $n$" với $n$ bất kì.
+Tháng thứ $12$ bạn bỏ vào ống heo bao nhiêu tiền? Đến tháng nào thì lần đầu tiên số tiền bỏ vào vượt $100\,000$ đồng? Bạn có thể liệt kê từng tháng, nhưng nếu biết cách tính số tiền ở tháng thứ $n$ thì chỉ cần thay $n$ bằng số thứ tự của tháng muốn tìm.
 
 ## Khái niệm dãy số
 
 ### Khám phá: danh sách có thứ tự
 
-Gọi số tiền bỏ ống heo ở tháng thứ $n$ là $u_n$ (đơn vị: nghìn đồng). Ta có bảng:
+Gọi số tiền bạn bỏ vào ống heo ở tháng thứ $n$ là $u_n$ (đơn vị nghìn đồng). Hãy đọc bảng theo từng cột. Số ở hàng dưới cho biết điều gì về tháng ghi ở hàng trên?
 
 | Tháng $n$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
 |---|---|---|---|---|---|---|
@@ -177,11 +177,11 @@ Vậy $(u_n)$ là dãy số tăng và bị chặn.
 - Bị chặn trên: $u_n\le M$; bị chặn dưới: $u_n\ge m$; bị chặn: cả hai.
 - Tăng không có nghĩa là không bị chặn; không tăng không có nghĩa là giảm.
 
-Dãy số là một hàm số mà biến chỉ nhận các số tự nhiên, nên bạn có thể mô tả nó bằng công thức hay bằng quy luật truy hồi. Tập nhìn ra quy luật từ vài số hạng đầu là kĩ năng sẽ theo bạn suốt chương này.
+Trong một dãy số, mỗi vị trí ứng với một số hạng. Công thức tổng quát giúp bạn tính thẳng số hạng ở vị trí cần tìm. Nếu dùng hệ thức truy hồi, bạn bắt đầu từ các số hạng đã biết rồi tính tiếp từng bước.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Chỉ số của số hạng đầu tiên là bao nhiêu?
+**Gợi ý cho bài đầu.** Trước khi thay số vào công thức, bạn hãy xem dãy bắt đầu từ chỉ số nào.
 
 :::exercise
 Cho dãy số $(u_n)$ với $u_n=n^2-3n$. Viết năm số hạng đầu. Số $28$ có phải là số hạng của dãy không? Nếu có, nó là số hạng thứ mấy?

@@ -13,13 +13,13 @@ minutes: 25
 
 A bank accepts a deposit of $100$ million dong at an interest rate of $6\%$ a year, and each year's interest is added to the capital so that interest is earned on it the next year (this is called compound interest). This is an imagined situation for practice.
 
-After $10$ years, how much is in the account? After how many years has the amount doubled? In the previous lesson the amount grew by a fixed quantity at each step. This time the amount is multiplied by a fixed number each year, and we will see that this makes things grow much faster.
+How much is in the account after $10$ years? How many years does it take for the balance to double? Compare the interest earned in the first two years. The rate stays the same, but the second year starts with both the original deposit and the interest earned in the first year. Each year the balance is multiplied by the same factor.
 
 ## Geometric progressions and the general term
 
 ### Explore: a constant ratio
 
-Let $u_n$ be the amount (in millions of dong) after $n$ years. We have the table:
+Let $u_n$ be the balance in millions of dong after $n$ years. Look at the table. What factor takes you from one year’s closing balance to the next?
 
 | Year $n$ | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -174,11 +174,11 @@ So after $6$ rounds $364$ people have shared, and after $7$ rounds the total fir
 - Compound interest: the amount after $n$ periods at interest rate $r$ per period is $A(1+r)^n$, a geometric progression with common ratio $1+r$.
 - An arithmetic progression adds a fixed amount at each step; a geometric progression multiplies by a fixed number at each step.
 
-A geometric progression grows or shrinks by the same ratio at every step, like compound interest or a bouncing ball. Spot that ratio and you have both the general term and the sum formula.
+In a geometric progression, you multiply each term by the same number, called the common ratio, to get the next term. Once you know the first term and the common ratio, count the steps to see how many times to multiply.
 
 ## Practice
 
-**A question to start with.** Which factors cancel in the ratio of consecutive terms?
+**A question to start with.** Divide a term by the term just before it. Which factors in the numerator and denominator can you cancel?
 
 :::exercise
 Prove that the sequence $(u_n)$ with $u_n=5\cdot(-2)^n$ is a geometric progression. Find $u_1$ and the common ratio.

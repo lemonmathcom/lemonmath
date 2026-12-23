@@ -13,13 +13,13 @@ minutes: 25
 
 Một ngân hàng nhận gửi $100$ triệu đồng với lãi suất $6\%$ một năm, lãi mỗi năm được cộng vào vốn để năm sau tính lãi tiếp (gọi là lãi kép). Đây là một tình huống giả định để ta luyện tập.
 
-Sau $10$ năm, số tiền trong tài khoản là bao nhiêu? Sau bao nhiêu năm thì số tiền gấp đôi? Ở bài trước, số tiền tăng thêm một lượng không đổi mỗi bước. Lần này, số tiền được nhân với một số không đổi mỗi năm, và ta sẽ thấy điều đó làm mọi thứ tăng nhanh hơn nhiều.
+Sau $10$ năm, tài khoản có bao nhiêu tiền? Sau bao nhiêu năm thì số tiền gấp đôi? Bạn thử so sánh tiền lãi của hai năm đầu. Lãi suất giữ nguyên, nhưng tiền lãi năm sau được tính trên cả vốn lẫn lãi của năm trước. Vì thế, mỗi năm ta nhân số dư với cùng một hệ số.
 
 ## Cấp số nhân và số hạng tổng quát
 
 ### Khám phá: tỉ số không đổi
 
-Gọi $u_n$ là số tiền (triệu đồng) sau $n$ năm. Ta có bảng:
+Gọi $u_n$ là số tiền trong tài khoản (triệu đồng) sau $n$ năm. Nhìn vào bảng, bạn thử tìm hệ số nhân đưa số dư cuối năm này thành số dư cuối năm sau.
 
 | Năm $n$ | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -174,11 +174,11 @@ Vậy sau $6$ vòng có $364$ người đã chia sẻ, và sau $7$ vòng tổng 
 - Lãi kép: số tiền sau $n$ kì với lãi suất $r$ mỗi kì là $A(1+r)^n$, một cấp số nhân có công bội $1+r$.
 - Cấp số cộng cộng thêm một lượng không đổi mỗi bước; cấp số nhân nhân với một số không đổi mỗi bước.
 
-Cấp số nhân lớn lên hay nhỏ đi theo cùng một tỉ lệ sau mỗi bước, như tiền lãi kép hay một quả bóng nảy thấp dần. Nhìn ra tỉ lệ ấy, bạn đã có trong tay số hạng tổng quát và cả công thức tổng.
+Trong cấp số nhân, ta nhân mỗi số hạng với cùng một số gọi là công bội để được số hạng kế tiếp. Khi biết số hạng đầu và công bội, bạn có thể tính một số hạng bất kì bằng cách đếm số lần nhân.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Khi chia hai số hạng liên tiếp, thừa số nào triệt tiêu?
+**Gợi ý cho bài đầu.** Viết thương của số hạng sau và số hạng ngay trước nó. Có những thừa số chung nào ở tử và mẫu mà bạn có thể rút gọn?
 
 :::exercise
 Chứng minh dãy số $(u_n)$ với $u_n=5\cdot(-2)^n$ là cấp số nhân. Tìm $u_1$ và công bội.
