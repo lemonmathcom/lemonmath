@@ -41,6 +41,15 @@ with sync_playwright() as p:
                     page.wait_for_timeout(300); page.screenshot(path=os.path.join(out, 'giay-' + tag + '-loi-giai.png'))
                 if page.evaluate(THIRD):
                     page.wait_for_timeout(300); page.screenshot(path=os.path.join(out, 'giay-' + tag + '-loi-giai-phan-sau.png'))
+                if name == 'lop12' and page.locator('#cau-14').count():
+                    # a stacked fraction in the a)–d) statements: measure, then try spacings (overlap seen on 23/12/2026)
+                    print(tag, 'do cau-14:', page.evaluate("""() => [...document.querySelectorAll('#cau-14 li')].slice(0, 3).map((li) => {
+                      const k = li.querySelector('.katex'); const r = (e) => e ? Math.round(e.getBoundingClientRect().height) : null;
+                      return { li: r(li), katex: r(k), html: r(k && k.querySelector('.katex-html')), frac: r(k && k.querySelector('.mfrac')),
+                        disp: k && getComputedStyle(k).display, ov: k && getComputedStyle(k).overflowY }; })"""))
+                    page.evaluate(SHOW, '#cau-14')
+                    page.wait_for_timeout(300)
+                    page.screenshot(path=os.path.join(out, 'giay-' + tag + '-cau-14.png'))
                 if when == 'sau' and page.locator('[data-paper-open]').count():
                     page.click('[data-paper-open]')
                     page.wait_for_selector('.lp-page[data-key]', timeout=60000)
