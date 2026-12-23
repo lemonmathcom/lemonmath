@@ -12,7 +12,7 @@ minutes: 20
 
 Bác Tư dựng một chiếc thang dài $5$ m vào tường, chân thang cách chân tường $3$ m. Hướng dẫn an toàn nói góc giữa thang và mặt đất nên vào khoảng $75^\circ$. Nhìn bằng mắt thì khó biết thang dốc đến đâu. Vậy làm sao biết thang của bác Tư có đủ dốc không, khi ta chỉ đo được độ dài?
 
-Ta biết hai cạnh của tam giác vuông, nhưng thứ cần tìm lại là một **góc**. Ta cần một cầu nối giữa cạnh và góc, và cầu nối đó là các tỉ số lượng giác. Có chúng, ta tìm được góc mà không cần thước đo góc.
+Bạn thử phác hình chiếc thang tựa vào tường. Ta biết độ dài hai cạnh của một tam giác vuông, còn điều cần tìm là một **góc**. Tỉ số giữa hai độ dài ấy có thể cho ta biết góc nghiêng của thang mà không cần dùng thước đo góc. Đó là một ứng dụng của các tỉ số lượng giác.
 
 :::diagram Chiếc thang dựa vào tường
 alt: Chiếc thang là cạnh huyền của tam giác vuông, chân thang cách tường 3 mét, thang dài 5 mét, góc giữa thang và mặt đất kí hiệu là alpha
@@ -30,7 +30,7 @@ angle T P H "α"
 
 ### Khám phá: tỉ số không phụ thuộc vào kích thước tam giác
 
-Trước hết, ta thử xem tỉ số các cạnh có phụ thuộc vào kích thước tam giác không. Lấy hai tam giác vuông có cùng góc nhọn $\alpha$ ở đỉnh $B$. Tam giác thứ nhất có các cạnh $3$, $4$, $5$. Tam giác thứ hai có các cạnh $6$, $8$, $10$, gấp đôi tam giác thứ nhất. Với mỗi tam giác, ta lập tỉ số giữa cạnh đối diện góc $\alpha$ và cạnh huyền.
+Nếu bạn phóng to một tam giác lên gấp đôi, tỉ số giữa hai cạnh có thay đổi không? Ta thử với hai tam giác vuông có cùng góc nhọn $\alpha$ ở đỉnh $B$. Tam giác thứ nhất có độ dài các cạnh là $3$, $4$, $5$. Tam giác thứ hai có độ dài các cạnh là $6$, $8$, $10$, mỗi cạnh dài gấp đôi cạnh tương ứng của tam giác thứ nhất. Với mỗi tam giác, bạn hãy lấy độ dài cạnh đối diện góc $\alpha$ chia cho độ dài cạnh huyền.
 
 | Tam giác | cạnh đối | cạnh huyền | cạnh đối : cạnh huyền |
 |---|---|---|---|
@@ -163,13 +163,13 @@ Vậy góc giữa thang và mặt đất chỉ khoảng $53^\circ$, nhỏ hơn n
 - Các góc đặc biệt: $\sin30^\circ=\cos60^\circ=\dfrac12$, $\sin45^\circ=\cos45^\circ=\dfrac{\sqrt2}2$, $\sin60^\circ=\cos30^\circ=\dfrac{\sqrt3}2$, $\tan45^\circ=1$, $\tan60^\circ=\sqrt3$, $\tan30^\circ=\dfrac{\sqrt3}3$.
 - Hai góc phụ nhau: sin của góc này bằng cos của góc kia, tan của góc này bằng cot của góc kia.
 - Máy tính: để chế độ độ; dùng `SHIFT` + `sin`/`cos`/`tan` để tìm góc.
-Câu hỏi về chiếc thang đã có lời đáp: biết hai cạnh của tam giác vuông, ta tìm được góc, và thang của bác Tư quá thoải. Điều cần nhớ là xác định đúng cạnh đối, cạnh kề, cạnh huyền trước khi lập tỉ số.
+Từ hai độ dài đo được, ta đã tìm ra góc nghiêng và thấy chiếc thang của bác Tư đặt quá thoải. Khi gặp một hình mới, bạn hãy đánh dấu góc cần xét, tìm cạnh huyền rồi xác định cạnh đối và cạnh kề trước khi lập tỉ số.
 
-Tỉ số lượng giác chỉ phụ thuộc vào góc chứ không phụ thuộc vào kích thước tam giác, và đó là lí do chúng hữu ích đến vậy. Với hai góc phụ nhau, sin góc này bằng côsin góc kia, một điều giúp bạn tính nhẩm khá nhiều.
+Dù phóng to hay thu nhỏ tam giác, các tỉ số lượng giác của cùng một góc vẫn giữ nguyên. Nếu hai góc phụ nhau, bạn còn có thể dùng sin của góc này để tìm ngay côsin của góc kia.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** So với góc nhọn đang xét, cạnh nào là cạnh đối?
+**Gợi ý cho bài đầu.** Bạn hãy đánh dấu góc nhọn đang xét. Cạnh nào nằm đối diện đỉnh của góc ấy?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ có $AB=3$, $AC=4$. Tính các tỉ số lượng giác của góc $B$.

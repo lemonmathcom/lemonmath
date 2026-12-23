@@ -12,7 +12,7 @@ minutes: 20
 
 Mr Tư leans a $5$ m ladder against a wall, with its foot $3$ m from the bottom of the wall. Safety advice says the angle between a ladder and the ground should be about $75^\circ$. It is hard to judge by eye how steep a ladder is. So how can we tell whether Mr Tư's ladder is steep enough, when all we can measure are lengths?
 
-We know two sides of a right-angled triangle, but what we need is an **angle**. We need a bridge between sides and angles, and the trigonometric ratios are that bridge. Once you have them, you can find an angle without a protractor.
+Sketch the ladder leaning against the wall. You know two side lengths of a right-angled triangle and want to find an **angle**. The ratio of those lengths can tell you the angle the ladder makes with the ground without using a protractor. This is one use of trigonometric ratios.
 
 :::diagram The ladder against the wall
 alt: The ladder is the hypotenuse of a right-angled triangle, its foot is 3 metres from the wall, the ladder is 5 metres long, and the angle between the ladder and the ground is marked alpha
@@ -30,7 +30,7 @@ angle T P H "α"
 
 ### Explore: the ratio does not depend on the size of the triangle
 
-First, let us test whether a ratio of sides depends on the size of the triangle. Take two right-angled triangles with the same acute angle $\alpha$ at vertex $B$. The first has sides $3$, $4$, $5$. The second has sides $6$, $8$, $10$, twice as big. For each triangle, work out the ratio of the side opposite $\alpha$ to the hypotenuse:
+If you double every side length of a triangle, what happens to the ratio of two sides? Try it with two right-angled triangles that have the same acute angle $\alpha$ at vertex $B$. The first has side lengths $3$, $4$ and $5$. The second has side lengths $6$, $8$ and $10$, each twice the corresponding length in the first triangle. In each triangle, divide the length of the side opposite $\alpha$ by the length of the hypotenuse.
 
 | Triangle | opposite | hypotenuse | opposite : hypotenuse |
 |---|---|---|---|
@@ -163,13 +163,13 @@ So the angle between the ladder and the ground is only about $53^\circ$, much le
 - The special angles: $\sin30^\circ=\cos60^\circ=\dfrac12$, $\sin45^\circ=\cos45^\circ=\dfrac{\sqrt2}2$, $\sin60^\circ=\cos30^\circ=\dfrac{\sqrt3}2$, $\tan45^\circ=1$, $\tan60^\circ=\sqrt3$, $\tan30^\circ=\dfrac{\sqrt3}3$.
 - Complementary angles: the sine of one is the cosine of the other, and the tangent of one is the cotangent of the other.
 - Calculator: use degree mode; `SHIFT` + `sin`/`cos`/`tan` to find an angle.
-The ladder question has its answer: from two sides of a right-angled triangle we can find an angle, and Mr Tư's ladder is too shallow. The thing to remember is to name the opposite side, the adjacent side and the hypotenuse correctly before you write any ratio.
+The two lengths gave us the angle of the ladder and showed that Mr Tư's ladder was too shallow. On a new diagram, mark the angle you are working with, find the hypotenuse and identify the opposite and adjacent sides before writing a ratio.
 
-Trigonometric ratios depend only on the angle, not on the size of the triangle, which is exactly why they are so useful. For complementary angles, the sine of one equals the cosine of the other, which saves a lot of work.
+Enlarge or shrink the triangle and the trigonometric ratios for the same angle stay unchanged. If two angles are complementary, knowing the sine of one gives you the cosine of the other straight away.
 
 ## Practice
 
-**A question to start with.** Which side is opposite the acute angle under consideration?
+**A question to start with.** Mark the acute angle you are considering. Which side lies opposite its vertex?
 
 :::exercise
 Triangle $ABC$ has a right angle at $A$, $AB=3$ and $AC=4$. Find the trigonometric ratios of angle $B$.

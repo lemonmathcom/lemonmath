@@ -10,9 +10,9 @@ minutes: 20
 - Find real heights and distances without measuring them directly.
 :::
 
-Minh stands $15$ m from the foot of the school flagpole. He looks up at the top of the pole along a line that makes an angle of $35^\circ$ with the horizontal, and his eyes are $1.5$ m above the ground. We want to find the height of the flagpole in metres without climbing up. Can it be done?
+Minh stands $15$ m from the foot of the school flagpole. When he looks up at the top, his line of sight makes an angle of $35^\circ$ with the horizontal. His eyes are $1.5$ m above the ground. Can you use these measurements to find the height of the pole without climbing it?
 
-Draw a right-angled triangle made of Minh's eye, the top of the pole and the point on the pole level with his eye. In that triangle we already know one side ($15$ m) and one angle ($35^\circ$). That is enough to find the other sides, and how to do it is exactly what we learn next.
+Mark the point on the pole level with Minh's eyes. Draw a line from his eye to that point and another from his eye to the top of the pole. In the right-angled triangle you have drawn, you know one side length ($15$ m) and one acute angle ($35^\circ$). That is enough to find the other two side lengths.
 
 ## Relations between sides and angles
 
@@ -146,13 +146,13 @@ Anyone new to this can slip on these three, so before you calculate, pause and a
 - $b=c\tan B=c\cot C$, $c=b\tan C=b\cot B$.
 - Solving a right-angled triangle: Pythagoras' theorem, $\angle B+\angle C=90^\circ$ and the relations; at least one side must be known.
 - Real-life problems: draw a picture, find the right-angled triangle, choose the ratio, round at the last step.
-Back to Minh's flagpole: one side, one acute angle and a right-angled triangle are enough to find the height. Try the practice exercises, and remember to draw the picture before you choose the ratio.
+Look again at Minh's diagram. The vertical side of the triangle measures only the part of the pole above eye level. To get the full height of the pole, remember to add the height of Minh's eyes above the ground.
 
-With one side and one acute angle, you can solve a whole right-angled triangle. These relations bridge geometry on paper and real measurements in the world.
+One side length and one acute angle are enough to find the remaining sides and angles of a right-angled triangle. Before choosing a trigonometric ratio, mark both the side you know and the one you want to find.
 
 ## Practice
 
-**A question to start with.** Is the given length the hypotenuse or a leg?
+**A question to start with.** Is the side of known length opposite the right angle, or is it one of the two sides that form the right angle?
 
 :::exercise
 Triangle $ABC$ has a right angle at $A$, $BC=8$ cm and $\angle C=30^\circ$. Find $AB$ and $AC$.

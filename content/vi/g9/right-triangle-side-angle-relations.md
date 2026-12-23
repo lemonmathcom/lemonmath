@@ -10,9 +10,9 @@ minutes: 20
 - Tính chiều cao, khoảng cách trong thực tế mà không cần đo trực tiếp.
 :::
 
-Bạn Minh đứng cách chân cột cờ của trường $15$ m. Minh nhìn lên đỉnh cột cờ theo một tia hợp với phương nằm ngang góc $35^\circ$, và mắt Minh cách mặt đất $1{,}5$ m. Ta muốn biết cột cờ cao bao nhiêu mét mà không cần trèo lên. Làm được không?
+Minh đứng cách chân cột cờ của trường $15$ m. Khi Minh nhìn lên đỉnh cột, tia nhìn hợp với phương nằm ngang một góc $35^\circ$. Mắt Minh cách mặt đất $1{,}5$ m. Từ những số đo ấy, bạn có thể tính chiều cao của cột cờ mà không cần trèo lên không?
 
-Hãy vẽ một tam giác vuông gồm mắt Minh, đỉnh cột và một điểm trên cột ngang tầm mắt. Trong tam giác ấy ta đã biết một cạnh ($15$ m) và một góc ($35^\circ$). Biết chừng đó là đủ để tính các cạnh còn lại, và cách tính chính là điều ta học ngay sau đây.
+Bạn hãy đánh dấu trên cột cờ một điểm ngang tầm mắt Minh. Nối điểm ấy với mắt Minh và nối mắt Minh với đỉnh cột. Trong tam giác vuông vừa vẽ, ta đã biết độ dài một cạnh ($15$ m) và số đo một góc nhọn ($35^\circ$). Chừng đó thông tin đủ để tìm độ dài hai cạnh còn lại.
 
 ## Hệ thức giữa cạnh và góc
 
@@ -146,13 +146,13 @@ Ba lỗi này ai mới học cũng dễ mắc, nên trước khi tính hãy dừ
 - $b=c\tan B=c\cot C$, $c=b\tan C=b\cot B$.
 - Giải tam giác vuông: Pythagore, $\widehat B+\widehat C=90^\circ$, các hệ thức; cần biết ít nhất một cạnh.
 - Bài thực tế: vẽ hình, tìm tam giác vuông, chọn tỉ số, làm tròn ở bước cuối.
-Quay lại cột cờ của bạn Minh: một cạnh, một góc nhọn và một tam giác vuông là đủ để tính chiều cao. Bạn hãy làm các bài luyện tập, và nhớ vẽ hình trước khi chọn tỉ số.
+Trở lại hình vẽ của Minh, cạnh thẳng đứng của tam giác chỉ cho biết phần cột cờ phía trên tầm mắt. Để tìm chiều cao cả cột, bạn nhớ cộng thêm khoảng cách từ mắt Minh đến mặt đất.
 
-Chỉ cần biết một cạnh và một góc nhọn, bạn đã giải được trọn một tam giác vuông. Những hệ thức này là cầu nối giữa hình học trên giấy và những phép đo ngoài đời thực.
+Biết một cạnh và một góc nhọn, ta có thể tìm các cạnh và góc còn lại của tam giác vuông. Trước khi chọn tỉ số lượng giác, bạn thử đánh dấu trên hình cả cạnh đã biết lẫn cạnh cần tìm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Độ dài đề đã cho là cạnh huyền hay cạnh góc vuông?
+**Gợi ý cho bài đầu.** Cạnh có độ dài đã cho nằm đối diện góc vuông hay là một trong hai cạnh tạo nên góc vuông?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ có $BC=8$ cm, $\widehat{C}=30^\circ$. Tính $AB$ và $AC$.
