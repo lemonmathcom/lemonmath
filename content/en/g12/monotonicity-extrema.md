@@ -11,9 +11,9 @@ minutes: 24
 - Apply these to cubics, quartics, rational functions and a real-life problem.
 :::
 
-A drone flies for $7$ minutes. Its height after $t$ minutes is $h(t)=t^3-12t^2+36t+10$ (metres). It takes off from a rooftop at a height of $10$ m, after $2$ minutes it is at $42$ m, after $6$ minutes it is back down at $10$ m, and it reaches $17$ m when time is up. So during which time intervals is the drone climbing, during which is it descending, and at which moments does it "turn round"? We will answer without checking minute after minute.
+Follow a drone for $7$ minutes. Its height after $t$ minutes is $h(t)=t^3-12t^2+36t+10$ metres. It takes off from a rooftop $10$ m above the ground. After $2$ minutes it is at $42$ m. By minute $6$ it is back down at $10$ m, then it climbs to $17$ m by the end of the flight. Can you tell from these readings exactly when it switches from climbing to descending and back again?
 
-Surprisingly, to answer exactly we do not need the height at lots of moments. We only need the sign of the derivative $h'(t)$: positive means the drone is climbing, negative means it is descending.
+Look at the sign of $h'(t)$ instead of calculating the height minute by minute. A positive derivative means the drone is climbing. A negative derivative means it is descending.
 
 The question "going up or going down?" appears everywhere: is the river level rising or falling, has a patient's temperature started to drop, is a price going up or down? In grade 11 you saw that $h'(t)$ is the instantaneous velocity, the rate at which the height changes at the moment $t$. The remark "positive velocity means going up" sounds obvious, but it is strong enough to tell us exactly where a function rises, where it falls and where it turns round.
 
@@ -258,11 +258,11 @@ The first two are where most people slip, so do not worry if you do too. Before 
 - Distinguish the point $x_0$ where the extremum occurs, the extreme value $f(x_0)$, and the turning point of the graph $(x_0, f(x_0))$.
 Back to the drone: the sign of the derivative alone told us where it climbs, where it descends and when it turns round, without computing the height at many moments. Remember that a local maximum is only "highest nearby", so do not take it for the highest point of the whole flight.
 
-The sign of the derivative tells you whether the graph is rising or falling, and extrema appear where that sign changes. The variation table gathers all of this into a single view.
+Read the variation table from left to right. The sign of the derivative tells you whether the graph rises or falls on each interval. At a point where the function is continuous, a change from positive to negative gives a local maximum. A change from negative to positive gives a local minimum.
 
 ## Practice
 
-**A question to start with.** Where is the derivative zero?
+**A question to start with.** Before drawing the sign chart, which inputs make the derivative zero?
 
 :::exercise
 Find the intervals on which $y=-x^3+3x^2+1$ is increasing or decreasing.

@@ -11,9 +11,9 @@ minutes: 22
 - Áp dụng cho hàm đa thức, phân thức, căn thức, lượng giác và bài toán thực tế.
 :::
 
-Nhiệt độ trong một phòng thí nghiệm được theo dõi trong $5$ giờ. Sau $t$ giờ, nhiệt độ là $T(t)=t^3-6t^2+9t+20$ (°C), $0\le t\le 5$. Lúc bắt đầu phòng có $20$ °C, sau $1$ giờ là $24$ °C, sau $3$ giờ lại về $20$ °C. Trong suốt $5$ giờ đó, nhiệt độ cao nhất và thấp nhất là bao nhiêu? Bạn thử nghĩ một lúc trước khi đọc tiếp.
+Bạn theo dõi nhiệt độ trong phòng thí nghiệm suốt $5$ giờ. Sau $t$ giờ, nhiệt độ là $T(t)=t^3-6t^2+9t+20$ (°C), với $0\le t\le 5$. Nhiệt độ ban đầu là $20$ °C, sau $1$ giờ tăng lên $24$ °C rồi đến giờ thứ $3$ lại về $20$ °C. Trong cả $5$ giờ, nhiệt độ cao nhất và thấp nhất là bao nhiêu?
 
-Nhiều bạn sẽ nghĩ ngay đến cực đại $24$ °C lúc $t=1$. Nhưng câu trả lời không phải là $24$. Vì sao thì ta sẽ thấy ngay sau đây.
+Có thể bạn đang nghĩ đến cực đại $24$ °C tại $t=1$. Muốn biết có lúc nào nhiệt độ vượt $24$ °C hay không, bạn còn cần kiểm tra mốc thời gian nào?
 
 Câu hỏi "lớn nhất, nhỏ nhất" nằm sau rất nhiều quyết định hằng ngày: chọn kích thước sao cho tốn ít vật liệu nhất, chọn giá bán sao cho lãi nhiều nhất, chọn tốc độ sao cho đỡ tốn nhiên liệu nhất. Ở lớp 10, bạn đã tìm giá trị lớn nhất của hàm bậc hai nhờ đỉnh parabol, nhưng cách đó chỉ dùng được cho một loại hàm. Với đạo hàm, ta có một cách làm chung cho mọi hàm số liên tục trên một đoạn.
 
@@ -203,11 +203,11 @@ Mục đầu tiên là chỗ nhiều bạn hay nhầm nhất. Chỉ cần tập 
 - Đặt ẩn phụ thì phải tìm đúng miền giá trị của ẩn phụ.
 Quay lại câu hỏi nhiệt độ ở đầu bài: đáp số không phải là cực đại, vì ta còn phải so sánh cả đầu mút. Bạn nhớ một điều thôi: cực đại là điểm cao nhất ở gần, còn giá trị lớn nhất là điểm cao nhất ở mọi nơi.
 
-Giá trị lớn nhất phải vừa không bị vượt qua, vừa thật sự đạt được tại một điểm nào đó. Với hàm liên tục trên một đoạn, bạn chỉ cần so các giá trị tại hai đầu mút và tại các điểm tới hạn.
+Giá trị lớn nhất phải được hàm số đạt tới và không có giá trị nào lớn hơn nó. Với hàm liên tục trên một đoạn, hãy so sánh các giá trị của hàm tại hai đầu mút và các điểm tới hạn bên trong đoạn.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Ngoài các điểm tới hạn bên trong đoạn, còn phải xét những điểm nào?
+**Gợi ý cho bài đầu.** Sau khi liệt kê các điểm tới hạn bên trong đoạn, hãy nhìn lại hai phía của đoạn. Bạn còn cần tính giá trị hàm số ở đâu?
 
 :::exercise
 Tìm giá trị lớn nhất và giá trị nhỏ nhất của $y=x^3-3x^2$ trên đoạn $[-1; 3]$.

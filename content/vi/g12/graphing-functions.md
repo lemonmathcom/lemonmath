@@ -11,13 +11,13 @@ minutes: 25
 - Viết tiếp tuyến của đồ thị tại một điểm.
 :::
 
-Bạn Lan muốn vẽ đồ thị $y=x^3-3x+1$ bằng tay. Lan chấm năm điểm:
+Lan muốn tự tay vẽ đồ thị hàm số $y=x^3-3x+1$. Bạn ấy bắt đầu bằng cách chấm năm điểm theo bảng sau.
 
 | $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
 |---|---|---|---|---|---|
 | $y$ | $-1$ | $3$ | $1$ | $-1$ | $3$ |
 
-rồi nối chúng lại bằng một đường cong. Nhưng biết đâu giữa hai điểm chấm, đồ thị còn có một chỗ "nhô" lên mà Lan không thấy? Và phương trình $x^3-3x+1=0$ có bao nhiêu nghiệm? Chấm điểm thôi thì chưa trả lời được cả hai câu hỏi ấy.
+Lan nối năm điểm bằng một đường cong. Làm sao Lan biết giữa hai điểm liên tiếp, đồ thị có đổi chiều hay không? Và làm thế nào để biết chính xác phương trình $x^3-3x+1=0$ có bao nhiêu nghiệm?
 
 Dù chấm thêm bao nhiêu điểm, ta vẫn không chắc giữa hai điểm liền nhau đồ thị làm gì. Muốn chắc, ta cần khảo sát hàm số. Việc này gom mọi điều đã học về đạo hàm, cực trị và tiệm cận thành một bức tranh đầy đủ về hình dạng của đồ thị, nên bạn vẽ mà không còn phải đoán.
 
@@ -25,7 +25,7 @@ Dù chấm thêm bao nhiêu điểm, ta vẫn không chắc giữa hai điểm l
 
 ### Khám phá: đạo hàm cho biết hình dạng
 
-Hãy nhìn đạo hàm $y'=3x^2-3=3(x-1)(x+1)$. Nó chỉ bằng $0$ tại $x=-1$ và $x=1$. Mà đồ thị chỉ có thể "quay đầu" ở nơi đạo hàm bằng $0$, nên đồ thị đi lên trên $(-\infty; -1)$, đi xuống trên $(-1; 1)$ và lại đi lên trên $(1; +\infty)$. Giữa các điểm Lan chấm không còn chỗ nhô nào khác.
+Hãy xét dấu của $y'=3x^2-3=3(x-1)(x+1)$. Đạo hàm chỉ bằng $0$ tại $x=-1$ và $x=1$. Hai nhân tử trong tích cùng dấu khi biến nằm ngoài hai mốc ấy, trái dấu khi biến nằm giữa chúng. So sánh đạo hàm với $0$, ta thấy đồ thị đi lên trên $(-\infty; -1)$, đi xuống trên $(-1; 1)$ rồi lại đi lên trên $(1; +\infty)$. Vậy Lan đã tìm được cả hai chỗ đổi chiều.
 
 Vậy chỉ cần vài điểm và bảng biến thiên là ta vẽ được đồ thị đúng hình dạng. Đó là ý tưởng của sơ đồ khảo sát. Ta sẽ đi qua từng bước của nó.
 
@@ -245,11 +245,11 @@ Vậy tiếp tuyến là $y=-2x+7$.
 - Số nghiệm của $f(x)=k$ bằng số giao điểm của đồ thị với đường thẳng $y=k$. Tiếp tuyến tại $x_0$: $y=f'(x_0)(x-x_0)+f(x_0)$.
 Quay lại bạn Lan: thay vì chấm thật nhiều điểm rồi đoán, chỉ cần xét dấu đạo hàm là biết đồ thị đi lên, đi xuống ở đâu, và đếm được số nghiệm. Bạn hãy thử với vài hàm số trong phần luyện tập.
 
-Khảo sát hàm số là ghép nhiều mảnh thông tin thành một bức tranh trọn vẹn về đồ thị. Khi đã quen sơ đồ các bước, bạn sẽ đọc được hình dáng đồ thị ngay từ bảng biến thiên.
+Trước khi nối các điểm, hãy đọc bảng biến thiên. Trên mỗi khoảng, đồ thị đi lên hay đi xuống? Nó đổi chiều ở đâu? Dùng các điểm đã chấm để đặt đường cong vào đúng vị trí.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đồ thị có đi qua gốc tọa độ không?
+**Gợi ý cho bài đầu.** Khi hoành độ bằng không, tung độ bằng bao nhiêu? Từ đó, hãy kiểm tra xem đồ thị có đi qua gốc toạ độ không.
 
 :::exercise
 Khảo sát và vẽ đồ thị hàm số $y=x^3-3x$.

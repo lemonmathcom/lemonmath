@@ -11,9 +11,9 @@ minutes: 22
 - Apply this to polynomial, rational, square-root and trigonometric functions and to real-life problems.
 :::
 
-The temperature in a laboratory is monitored for $5$ hours. After $t$ hours, it is $T(t)=t^3-6t^2+9t+20$ (°C), $0\le t\le 5$. At the start the room is at $20$ °C, after $1$ hour it is $24$ °C, and after $3$ hours it is back at $20$ °C. Over those $5$ hours, what are the highest and the lowest temperatures? Think about it for a moment before you read on.
+Imagine tracking the temperature in a laboratory for $5$ hours. After $t$ hours the temperature is $T(t)=t^3-6t^2+9t+20$ (°C), where $0\le t\le 5$. It starts at $20$ °C, rises after $1$ hour to $24$ °C and returns after $3$ hours to $20$ °C. Over the full $5$ hours, what are the highest and lowest temperatures?
 
-Many people reach straight away for the local maximum, $24$ °C at $t=1$. But the answer is not $24$. We will see why in a moment.
+You may have spotted the local maximum of $24$ °C at $t=1$. Which other times should you check to see whether the temperature ever exceeds $24$ °C?
 
 "Greatest" and "least" are the questions behind many everyday decisions: choosing a size that uses the least material, a price that gives the most profit, a speed that uses the least fuel. In grade 10 you found the maximum of a quadratic from the vertex of the parabola, but that works for only one kind of function. The derivative gives us one method that works for every function that is continuous on a closed interval.
 
@@ -203,11 +203,11 @@ The first one is where most people slip. Get into the habit of computing both en
 - After a substitution, find the correct range of the new variable.
 Back to the temperature question: the answer is not the local maximum, because the endpoints had to be compared too. Remember that a local maximum is the highest point nearby, while the maximum value is the highest point anywhere.
 
-A maximum must never be exceeded and must actually be reached somewhere. For a continuous function on a closed interval, compare the values at the endpoints and at the critical points.
+A maximum is a value the function actually reaches and never exceeds. For a continuous function on a closed interval, compare the function values at both endpoints and at the critical points inside the interval.
 
 ## Practice
 
-**A question to start with.** Which points besides the interior critical points need checking?
+**A question to start with.** Once you have listed the critical points inside the interval, look at its boundaries. Where else should you evaluate the function?
 
 :::exercise
 Find the maximum and minimum values of $y=x^3-3x^2$ on $[-1, 3]$.

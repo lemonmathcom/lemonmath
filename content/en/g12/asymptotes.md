@@ -11,9 +11,9 @@ minutes: 20
 - Explain what an asymptote means in a real-life problem.
 :::
 
-A small workshop bottles mineral water. Each month it pays $2000$ thousand đồng in fixed costs (rent, electricity), and each bottle costs another $5$ thousand đồng. If it makes $x$ bottles, the average cost per bottle is
+A mineral water bottling plant pays $2000$ thousand đồng each month in fixed costs for rent and electricity. Each extra bottle costs $5$ thousand đồng to produce. If the plant fills $x$ bottles in a month, the average cost per bottle is
 $$A(x)=\frac{5x+2000}{x}\ \ (\text{thousand đồng}).$$
-The more bottles it makes, the lower the average cost, because the fixed costs are shared among more bottles. Can it ever drop below $5$ thousand đồng? Have a guess before you read on.
+As production rises, more bottles share the fixed costs. How small can the fixed cost per bottle become? Can the average cost ever fall below $5$ thousand đồng per bottle?
 
 This is the question every producer asks: if we make a very large number, where does the unit cost settle? The answer is a line that the graph gets closer and closer to as $x$ becomes very large, called an **asymptote**. The word comes from the Greek *asymptotos*, "not falling together": the curve and the line come ever closer but never meet.
 
@@ -224,11 +224,11 @@ The first one is where most people slip. When you see a zero denominator, do not
 - $y=\dfrac{ax+b}{cx+d}$: vertical asymptote $x=-\dfrac dc$, horizontal asymptote $y=\dfrac ac$.
 - In a figure, asymptotes are dashed lines; the graph gets close to them but need not cross or touch them.
 
-Back to the bottling workshop: the more bottles it makes, the closer the average cost gets to the cost of one bottle on its own, but it never drops below it. If you remember one thing, remember this: an asymptote tells you where the graph is heading far away, and to find it you compute a limit.
+As the plant fills more bottles, the average cost approaches the cost of producing one extra bottle from above. That limiting cost sets the height of a horizontal asymptote. To find an asymptote, consider the appropriate limit of the function.
 
 ## Practice
 
-**A question to start with.** Which input makes the denominator zero?
+**A question to start with.** Which input makes the denominator zero? What happens to the function as you approach that input from each side?
 
 :::exercise
 Find the asymptotes of the graph of $y=\dfrac{3x+2}{x-4}$.

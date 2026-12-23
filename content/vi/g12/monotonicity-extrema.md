@@ -11,9 +11,9 @@ minutes: 24
 - Áp dụng vào hàm bậc ba, bậc bốn, phân thức và bài toán thực tế.
 :::
 
-Một chiếc flycam bay trong $7$ phút. Độ cao của nó sau $t$ phút là $h(t)=t^3-12t^2+36t+10$ (mét). Lúc cất cánh từ nóc nhà nó ở độ cao $10$ m, sau $2$ phút ở $42$ m, sau $6$ phút lại xuống còn $10$ m, rồi lên $17$ m khi hết giờ. Vậy trong khoảng thời gian nào flycam đang lên cao, trong khoảng nào đang hạ xuống, và nó "đổi chiều" ở những thời điểm nào? Ta sẽ trả lời mà không phải dò từng phút một.
+Hãy theo dõi một chiếc flycam trong $7$ phút. Sau $t$ phút, độ cao của nó là $h(t)=t^3-12t^2+36t+10$ (mét). Flycam cất cánh từ nóc nhà ở độ cao $10$ m. Sau $2$ phút, nó ở độ cao $42$ m. Đến phút thứ $6$, nó lại ở độ cao $10$ m rồi lên tới $17$ m khi kết thúc chuyến bay. Từ những mốc ấy, bạn đã biết chính xác lúc nào flycam chuyển từ bay lên sang hạ xuống và ngược lại chưa?
 
-Điều bất ngờ là để trả lời chính xác, ta không cần tính độ cao ở thật nhiều thời điểm. Chỉ cần biết dấu của đạo hàm $h'(t)$: dương thì flycam đang lên, âm thì đang xuống.
+Thay vì tính độ cao từng phút, hãy xét dấu của $h'(t)$. Khi đạo hàm dương, flycam đang lên cao. Khi đạo hàm âm, nó đang hạ xuống.
 
 Câu hỏi "đang lên hay đang xuống" gặp ở khắp nơi: mực nước sông đang dâng hay đang rút, nhiệt độ của người bệnh đã bắt đầu hạ chưa, giá một mặt hàng đang tăng hay giảm. Ở lớp 11, bạn đã biết $h'(t)$ là vận tốc tức thời, tức là tốc độ thay đổi độ cao ngay tại thời điểm $t$. Nhận xét "vận tốc dương thì đang đi lên" nghe có vẻ hiển nhiên, nhưng nó đủ mạnh để cho ta biết chính xác một hàm số tăng ở đâu, giảm ở đâu và đổi chiều ở đâu.
 
@@ -258,11 +258,11 @@ Hai mục đầu là chỗ nhiều bạn hay nhầm nhất, nên đừng lo nế
 - Phân biệt điểm cực trị $x_0$, giá trị cực trị $f(x_0)$ và điểm cực trị của đồ thị $(x_0; f(x_0))$.
 Quay lại chiếc flycam: chỉ cần dấu của đạo hàm, ta biết nó lên ở đâu, xuống ở đâu và đổi chiều lúc nào, mà không phải tính độ cao ở thật nhiều thời điểm. Bạn nhớ thêm rằng cực đại chỉ là "cao nhất ở gần", đừng vội coi đó là cao nhất cả chuyến bay.
 
-Dấu của đạo hàm cho biết đồ thị đang đi lên hay đi xuống, còn chỗ đạo hàm đổi dấu là nơi xuất hiện cực trị. Bảng biến thiên gom tất cả thông tin ấy lại trong một cái nhìn.
+Hãy đọc bảng biến thiên từ trái sang phải. Dấu của đạo hàm cho biết đồ thị đi lên hay đi xuống trên từng khoảng. Tại điểm hàm số liên tục, nếu đạo hàm đổi dấu từ dương sang âm thì hàm đạt cực đại, còn từ âm sang dương thì hàm đạt cực tiểu.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đạo hàm bằng không tại những giá trị nào?
+**Gợi ý cho bài đầu.** Trước khi lập bảng xét dấu, hãy tìm những giá trị của biến làm đạo hàm bằng không.
 
 :::exercise
 Tìm các khoảng đơn điệu của hàm số $y=-x^3+3x^2+1$.

@@ -11,15 +11,15 @@ minutes: 22
 - Give a complete answer with units, and check that the result is sensible.
 :::
 
-A workshop makes sheet-metal tanks **with no lid**, with a square base, each holding exactly $32$ dm³ (that is, $32$ litres). The less metal a tank uses, the cheaper it is. Try two shapes: if the base is $2$ dm wide, the tank must be $8$ dm tall; if the base is $6$ dm wide, it needs to be less than $1$ dm tall. These two tanks look very different. So what base side should we choose to use the least metal?
+A workshop makes square-based sheet-metal tanks **with no lid**. Each holds exactly $32$ dm³ (that is, $32$ litres). With a base side of $2$ dm, the tank must be $8$ dm tall. Increase the side length to $6$ dm and the height drops below $1$ dm. The base grows while the sides get shorter. Which base side length uses the least metal?
 
-"What is the best way to do it?" is not only a workshop's question. A gardener asks how to fence a garden with the least netting, a shopkeeper asks what price brings the highest revenue, a driver asks what speed makes the trip cost least. The derivative gives a reliable answer: it turns these everyday questions into problems of finding a maximum or minimum, which we already know how to solve.
+A gardener wants to fence a plot using as little netting as possible. A shopkeeper wants to set a price that maximises revenue. In each case, identify the quantity to optimise and write it as a function of one variable. Then use the derivative to look for a maximum or minimum.
 
 ## Optimisation problems
 
 ### Explore: try a few sizes
 
-Let the base side be $x$ (dm). The height is $h=\dfrac{32}{x^2}$, and the area of metal (the base and four sides) is
+Let $x$ be the side length of the base in dm. The fixed volume determines the height $h=\dfrac{32}{x^2}$. Adding the areas of the base and the four sides gives the total area of metal
 $$S(x)=x^2+4xh=x^2+\frac{128}{x}.$$
 
 | $x$ (dm) | $2$ | $3$ | $4$ | $5$ | $6$ |
@@ -185,11 +185,11 @@ So $M$ should be $2.25$ km from $H$ (that is, $5.75$ km from $A$); the least cos
 - Always check the result: does it satisfy the constraint, and does it make sense in real life?
 Back to the opening question: which tank uses the least metal? We no longer guess from a table. We set up a function, find where its derivative vanishes, and check. Remember that the last step is looking back at the result.
 
-Real-world problems with derivatives always follow four steps: choose a variable, build the function, find the maximum or minimum and conclude with units. Choosing the variable and its conditions usually decides whether the solution is neat.
+Choose a variable and decide which values make sense in the situation. Write the quantity to optimise as a function and find its maximum or minimum over that domain. Finally, check which quantity the question asks for and give its units.
 
 ## Practice
 
-**A question to start with.** Which quantity comes from differentiating with respect to time?
+**A question to start with.** How many times do you differentiate to find velocity? How many more times to find acceleration?
 
 :::exercise
 An object moves along a straight line and has travelled $s(t)=t^3-6t^2+9t$ (metres) after $t$ seconds. Find the times when the velocity is $0$, and the acceleration at those times.
