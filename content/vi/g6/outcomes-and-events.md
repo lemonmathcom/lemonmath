@@ -11,9 +11,9 @@ minutes: 30
 - Dùng xác suất thực nghiệm để so sánh và dự đoán trong tình huống thực tế.
 :::
 
-Trước trận đấu, trọng tài tung đồng xu để chọn đội giao bóng. Không ai biết trước đồng xu sẽ ra mặt sấp hay mặt ngửa. Nhưng ai cũng biết chắc một điều: nó chỉ có thể ra một trong hai mặt ấy, và không bao giờ ra "mặt thứ ba".
+Trước giờ bóng lăn, trọng tài tung đồng xu để chọn đội giao bóng. Bạn có biết trước mặt nào sẽ xuất hiện không? Dù chưa đoán được kết quả, bạn vẫn có thể kể tên cả hai khả năng, sấp và ngửa.
 
-Đó là đặc điểm của những trò chơi, thí nghiệm may rủi: ta không biết trước kết quả của **một** lần, nhưng ta biết **những kết quả nào có thể xảy ra**. Và nếu làm lại thật nhiều lần, ta còn biết được kết quả nào hay xảy ra hơn. Bài này là bước đầu tiên của môn xác suất, môn học về sự may rủi.
+Trong trò chơi may rủi, ta thường không biết trước kết quả của **một** lượt chơi, nhưng có thể liệt kê **những kết quả nào có thể xảy ra**. Nếu chơi nhiều lượt và ghi lại từng kết quả, ta còn biết kết quả nào xuất hiện thường xuyên hơn trong những lượt vừa chơi. Đó là bước đầu tìm hiểu xác suất.
 
 ## Kết quả có thể
 
@@ -283,11 +283,11 @@ Vậy quầy nên chuẩn bị khoảng $150$ cốc sữa đậu nành.
 - Thực hiện $n$ lần, sự kiện $A$ xảy ra $k$ lần thì xác suất thực nghiệm của $A$ là $\dfrac{k}{n}$, một số từ $0$ đến $1$.
 - Xác suất thực nghiệm giúp so sánh khả năng xảy ra và ước tính số lần xảy ra trong tương lai.
 
-Trọng tài ở đầu bài không biết đồng xu sẽ ra mặt nào, nhưng giờ bạn biết: tung đủ nhiều lần, mặt sấp sẽ xuất hiện vào khoảng một nửa số lần. Đó là cái hay của xác suất: trong sự may rủi của từng lần vẫn có một quy luật của số đông. Bạn có thể tự làm thí nghiệm với một đồng xu ngay tối nay. Nếu cần ôn cách đọc biểu đồ cột, bạn xem bài [Biểu đồ cột](lesson:g6-bar-charts).
+Bạn thử tung một đồng xu cân đối và ghi lại kết quả sau mỗi lần tung. Bạn không biết trước lần tới sẽ ra mặt nào, nhưng khi tung nhiều lần, tỉ lệ xuất hiện mặt sấp thường gần một nửa. Bạn có thể dùng biểu đồ để so sánh số lần xuất hiện của hai mặt. Nếu cần, hãy xem lại bài [Biểu đồ cột](lesson:g6-bar-charts).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong mỗi trò chơi, ta cần ghi lại điều gì sau một lượt?
+**Gợi ý cho bài đầu.** Hãy hình dung bạn vừa chơi xong một lượt. Bạn cần ghi lại điều gì để biết kết quả của lượt đó?
 
 :::exercise
 Liệt kê các kết quả có thể trong mỗi trò chơi sau:

@@ -11,13 +11,13 @@ minutes: 35
 - Vận dụng vào các tình huống thực tế như khung chữ A, vị trí trạm bơm cách đều hai làng.
 :::
 
-Trên một thửa ruộng, hai cây cọc $A$ và $B$ cách nhau $8$ m. Bạn muốn cắm thêm một cọc $M$ cách đều hai cọc kia, tức là $MA=MB$. Bạn buộc hai đầu một sợi dây dài $10$ m vào $A$ và $B$, kéo căng ở chính giữa dây rồi cắm cọc $M$ ở đó. Cọc $M$ vừa cắm được thì tam giác $MAB$ có hai cạnh bằng nhau. Nếu bạn kéo sang một vị trí khác nhưng vẫn căng dây, vị trí ấy có cách đều $A$, $B$ không? Và tất cả các vị trí cách đều $A$, $B$ nằm trên một đường như thế nào?
+Trên một thửa ruộng, hai cọc $A$ và $B$ cách nhau $8$ m. Bạn muốn cắm cọc $M$ cách đều hai cọc ấy, tức là $MA=MB$. Hãy buộc hai đầu một sợi dây dài $10$ m vào $A$ và $B$, nắm đúng giữa dây rồi kéo căng và cắm cọc $M$ tại đó. Lúc này, từ $M$ đến hai cọc ban đầu là hai đoạn dây dài bằng nhau, nên tam giác $MAB$ có hai cạnh bằng nhau. Nếu vẫn nắm đúng giữa dây và kéo căng về phía bên kia, vị trí mới có cách đều $A$ và $B$ không? Tất cả các điểm cách đều $A$ và $B$ nằm trên đường nào?
 
-Hai câu hỏi này là hai nửa của cùng một câu chuyện: một nửa về tam giác có hai cạnh bằng nhau (tam giác cân), nửa kia về những điểm cách đều hai đầu mút của một đoạn thẳng (đường trung trực). Ta sẽ thấy chúng nối với nhau chặt chẽ.
+Hãy nhìn hai đoạn dây trước. Chúng tạo nên hai cạnh bằng nhau của một tam giác cân. Bây giờ hãy chú ý đến vị trí tay bạn khi giữ dây. Việc tìm những điểm cách đều hai đầu mút của một đoạn thẳng sẽ dẫn ta đến đường trung trực của đoạn ấy.
 
 ## Tam giác cân
 
-Bạn gấp đôi một tờ giấy, cắt một hình tam giác sao cho nếp gấp là một đường cắt qua đỉnh. Khi mở ra, bạn được một tam giác có hai cạnh bằng nhau, và hai góc ở hai đầu cạnh còn lại trông cũng bằng nhau. Ta sẽ chứng minh điều đó.
+Bạn thử gấp đôi một tờ giấy rồi cắt một nửa tam giác sao cho nếp gấp đi từ đỉnh xuống giữa đáy. Khi mở tờ giấy ra, bạn sẽ thấy hai cạnh bằng nhau. Hai góc ở đáy trông cũng bằng nhau. Làm sao chứng minh nhận xét này?
 
 :::definition Tam giác cân
 **Tam giác cân** là tam giác có hai cạnh bằng nhau. Hai cạnh bằng nhau gọi là **cạnh bên**, cạnh còn lại gọi là **đáy**. Đỉnh chung của hai cạnh bên là **đỉnh** của tam giác cân; hai góc kề đáy là **góc ở đáy**, góc tại đỉnh là **góc ở đỉnh**.
@@ -316,7 +316,7 @@ Vậy trạm bơm đặt tại giao điểm $M$ của $d$ với đường trung 
 - **Quên xét trường hợp $M$ trùng $I$.** **Dòng sai** xét tam giác $MIA$ và $MIB$ mà không nói gì khi $M$ trùng trung điểm $I$. **Vì sao?** Khi $M\equiv I$ thì không có tam giác. **Sửa lại** Xét riêng trường hợp này, khi đó $MA=MB$ vì $I$ là trung điểm.
 :::
 
-**Kết nối.** Hai định lí về tam giác cân và hai định lí về đường trung trực đều được chứng minh bằng c.c.c, c.g.c, g.c.g. Chúng sẽ trở lại khi bạn học về đường trung trực và các đường đồng quy trong tam giác.
+**Kết nối.** Bạn thử nhìn lại các chứng minh về tam giác cân và đường trung trực. Ta đã dùng c.c.c, c.g.c và g.c.g ở những bước nào? Bạn sẽ gặp lại các định lí này khi học về các đường đồng quy trong tam giác.
 
 ## Thuật ngữ
 
@@ -341,11 +341,11 @@ Vậy trạm bơm đặt tại giao điểm $M$ của $d$ với đường trung 
 - **Thuận:** điểm trên đường trung trực thì cách đều hai đầu mút. **Đảo:** điểm cách đều hai đầu mút thì nằm trên đường trung trực.
 - Đảo của một định lí đúng chưa chắc đúng, nên phải chứng minh riêng.
 
-Với cái cọc ở đầu bài: mọi vị trí $M$ cách đều $A$, $B$ nằm trên đường trung trực của $AB$, và ngược lại.
+Nếu chỉ cần cọc $M$ cách đều $A$ và $B$, bạn có thể chọn bất cứ điểm nào trên đường trung trực của $AB$. Ngược lại, mọi vị trí cách đều hai cọc đều nằm trên đường này.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đỉnh nào nằm đối diện cạnh đáy?
+**Gợi ý cho bài đầu.** Sau khi xác định cạnh đáy, bạn hãy tìm đỉnh nằm đối diện cạnh đó.
 
 :::exercise
 a) Tam giác $ABC$ cân tại $A$ có $\widehat A=70^\circ$. Tính $\widehat B$.

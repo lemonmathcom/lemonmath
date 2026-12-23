@@ -11,13 +11,13 @@ minutes: 30
 - Apply the conditions to real situations such as guy wires and ladders.
 :::
 
-A television aerial $OT$ stands $4$ m high, perfectly upright on level ground. Two guy wires $TA$ and $TB$, each $5$ m long, run from the top $T$ to two points $A$ and $B$ on the ground. You measure $OA=3$ m. Without picking up the tape again, can you say what $OB$ is? And why can you be certain?
+A television aerial $OT$ stands $4$ m tall on level ground. Two guy wires $TA$ and $TB$, each $5$ m long, run from the top $T$ to points $A$ and $B$ on the ground. You measure $OA=3$ m. Can you put the tape measure away and still find $OB$? How can you be sure?
 
-So far we have needed three equal parts to show that two triangles are congruent. A right-angled triangle already has one angle we know for free, the $90^\circ$, so two more parts should be enough. This lesson collects the short conditions that come from that idea.
+Look for the two right-angled triangles formed by the aerial, the wires and the ground. Each triangle already has a $90^\circ$ angle. Which two other matching parts would be enough to prove the triangles congruent?
 
 ## From the conditions we already know
 
-In a right-angled triangle, the side opposite the right angle is the **hypotenuse**; the other two sides are the **legs**. The two acute angles add up to $90^\circ$, because the three angles of a triangle add up to $180^\circ$.
+Find the right angle first. The side opposite it is the **hypotenuse** and the two sides that form it are the **legs**. The acute angles add up to $90^\circ$ because all three angles together add up to $180^\circ$.
 
 Take triangle $ABC$ right-angled at $A$ and triangle $DEF$ right-angled at $D$. Three conditions follow directly from SAS and ASA:
 
@@ -230,7 +230,7 @@ So $OB=3$ m.
 - **Using only the two acute angles.** **Incorrect** "Both right-angled triangles have acute angles $30^\circ$ and $60^\circ$, so they are congruent." **Why?** a triangle with hypotenuse $4$ cm and one with hypotenuse $6$ cm can both have angles $30^\circ$ and $60^\circ$, yet one is bigger. **Correction** We also need one pair of equal sides.
 :::
 
-**Connections.** There is little in this lesson that is completely new: the first three conditions come straight from SAS and ASA, and only HL is accepted without proof. In the next lesson we use congruent triangles to study isosceles triangles and perpendicular bisectors.
+**Connections.** You can use SAS and ASA to explain the first three conditions. In this lesson we accept HL without proof. Next, we will use congruent triangles to study isosceles triangles and perpendicular bisectors.
 
 ## Key terms
 
@@ -257,11 +257,11 @@ So $OB=3$ m.
 - Two equal acute angles are not enough to make right-angled triangles congruent.
 - A point on the bisector of an angle is equidistant from the arms of the angle, and the converse is also true.
 
-So the person measuring the aerial can relax: $OB=3$ m, without measuring it.
+The two right-angled triangles at the aerial have equal hypotenuses and share the aerial as one leg. Their other legs must therefore be equal, so $OB=3$ m.
 
 ## Practice
 
-**A question to start with.** Which side is the hypotenuse in each right triangle?
+**A question to start with.** Mark the right angle in each triangle. Which side lies opposite it?
 
 :::exercise
 Triangle $ABC$ is right-angled at $A$ and triangle $MNP$ is right-angled at $M$, with $AB=MN=6$ cm and $AC=MP=8$ cm.

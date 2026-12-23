@@ -11,9 +11,9 @@ minutes: 30
 - Use a dual bar chart to compare two data sets, and recognise charts that can mislead.
 :::
 
-In the last lesson, class 6A made a pictogram of their favourite sports. Pictograms are very easy on the eye, but they have a drawback: when a value is $13$ or $17$, we have to draw awkward bits of symbols that are hard to read accurately. And when we want to compare class 6A with class 6B, two pictograms side by side do not make the differences easy to see.
+In the last lesson, class 6A made a pictogram of their favourite sports. If each symbol stands for a group of students, how would you show $13$ or $17$ votes for a sport? Comparing class 6A with class 6B also means looking back and forth between two pictograms.
 
-Bar charts solve both problems. Each value is a bar, and how tall or short the bar is can be read accurately from a scale on an axis. And when we put two bars side by side for two classes, we get a dual bar chart: one look tells us which class is ahead in which sport.
+On a bar chart, you can read a value by checking where the top of a bar lines up with the scale. Put the bars for the two classes side by side for each sport and you have a dual bar chart. Now you can compare the two counts for each sport at a glance.
 
 ## Bar charts
 
@@ -374,11 +374,11 @@ So class 6A likes football more ($37.5\%$ against $30\%$).
 - Dual bar chart: each category has two bars side by side for two data sets; there must be a key.
 - From a chart we find the largest and smallest values, totals, differences and percentages, and draw conclusions.
 
-The dual bar chart in this lesson shows at once something two pictograms could hardly say clearly: class 6A is keener on football and basketball, while class 6B prefers badminton and swimming. A good chart lets the data speak for itself. In the next lesson we move on to games of chance with [possible outcomes and events](lesson:outcomes-and-events). If you need to revise how to make a statistical table, see [Data and data collection](lesson:data-collection).
+Look at each pair of bars. More students in class 6A chose football and basketball, while more in class 6B chose badminton and swimming. Next, we will explore [possible outcomes and events](lesson:outcomes-and-events) through games of chance. To review how to make a statistical table, see [Data and data collection](lesson:data-collection).
 
 ## Practice
 
-**A question to start with.** Which club does each bar represent?
+**A question to start with.** Before reading the height of a bar, look at the horizontal axis. Which club does the bar represent?
 
 :::exercise
 Using the chart "Number of students in the school clubs":

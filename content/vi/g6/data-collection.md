@@ -11,9 +11,9 @@ minutes: 30
 - Lập được bảng thống kê từ dữ liệu ban đầu; đọc và vẽ được biểu đồ tranh.
 :::
 
-Cô giáo chủ nhiệm muốn tổ chức một buổi thể thao cho lớp 6A và cần biết các bạn thích môn nào nhất. Cô có thể đoán. Nhưng đoán thì dễ sai: những bạn hay nói to trong lớp chưa chắc đại diện cho cả lớp. Cách tốt hơn là hỏi từng bạn, ghi lại câu trả lời, đếm, rồi trình bày kết quả sao cho cả lớp nhìn vào là hiểu ngay.
+Cô giáo chủ nhiệm muốn tổ chức một buổi thể thao cho lớp 6A. Làm sao biết cả lớp thích môn nào nhất? Nếu chỉ nghe vài bạn hăng hái phát biểu, cô có thể bỏ sót ý kiến của những bạn khác. Cô quyết định hỏi từng bạn, ghi lại câu trả lời rồi đếm xem mỗi môn được bao nhiêu bạn chọn.
 
-Hỏi, ghi, đếm, trình bày: đó chính là bốn bước của thống kê. Bài này bắt đầu bằng những bước đầu tiên ấy.
+Bạn sẽ trình bày kết quả thế nào để cả lớp nhìn vào là hiểu ngay? Hỏi, ghi, đếm và trình bày kết quả là những bước đầu tiên ta sẽ thực hành khi học thống kê.
 
 ## Dữ liệu và thu thập dữ liệu
 
@@ -231,11 +231,11 @@ Vậy ta được biểu đồ tranh như trên, với chú thích ● $=5$ cây
 - Bảng thống kê ghi các giá trị và số lần xuất hiện của mỗi giá trị, lập bằng cách kiểm đếm.
 - Biểu đồ tranh dùng biểu tượng; mỗi biểu tượng ứng với số lượng ghi ở chú thích.
 
-Cô giáo lớp 6A giờ có câu trả lời rõ ràng: bóng đá được yêu thích nhất, với $15$ trên $40$ bạn. Không cần đoán, chỉ cần hỏi, ghi, đếm và trình bày đúng cách. Bài sau, ta học một loại biểu đồ chính xác hơn biểu đồ tranh: [biểu đồ cột và biểu đồ cột kép](lesson:g6-bar-charts).
+Nhờ hỏi từng bạn rồi đếm số lượt chọn, cô giáo lớp 6A biết bóng đá được yêu thích nhất, với $15$ trên $40$ bạn chọn. Ở bài sau, bạn sẽ thấy cách đọc và so sánh số lượt chọn trên [biểu đồ cột và biểu đồ cột kép](lesson:g6-bar-charts).
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Dữ liệu nào mô tả đặc điểm bằng lời?
+**Gợi ý cho bài đầu.** Bạn thử đọc từng thông tin trong danh sách. Thông tin nào dùng lời để mô tả một đặc điểm?
 
 :::exercise
 Trong các dữ liệu sau, dữ liệu nào là số liệu, dữ liệu nào không phải là số: cân nặng của học sinh; quê quán; điểm kiểm tra; loại hoa quả yêu thích; nhiệt độ buổi trưa?

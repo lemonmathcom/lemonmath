@@ -11,13 +11,13 @@ minutes: 35
 - Apply these ideas to real situations such as an A-frame and the position of a pumping station equidistant from two villages.
 :::
 
-In a field, two stakes $A$ and $B$ are $8$ m apart. You want to drive in a third stake $M$ the same distance from both, that is, $MA=MB$. You tie the ends of a $10$ m rope to $A$ and $B$, pull the middle of the rope tight and drive the stake $M$ in at that spot. Once $M$ is in place, triangle $MAB$ has two equal sides. If you pull to a different spot with the rope still tight, is that spot also the same distance from $A$ and $B$? And what kind of line do all the positions equidistant from $A$ and $B$ lie on?
+Two stakes $A$ and $B$ stand $8$ m apart in a field. You want to place a third stake $M$ at the same distance from both, so that $MA=MB$. Tie the ends of a $10$ m rope to $A$ and $B$. Hold the exact middle of the rope, pull it tight and put stake $M$ there. The two lengths of rope from $M$ to the original stakes are equal, so triangle $MAB$ has two equal sides. If you pull the midpoint tight on the other side, will it still be equidistant from $A$ and $B$? What line contains all the points equidistant from $A$ and $B$?
 
-These two questions are two halves of one story: one half about a triangle with two equal sides (an isosceles triangle), the other about the points equidistant from the ends of a segment (the perpendicular bisector). We shall see how tightly they are linked.
+Look first at the two equal lengths of rope. They form the equal sides of an isosceles triangle. Now focus on where you hold the rope. Looking for points equidistant from the ends of a segment leads us to its perpendicular bisector.
 
 ## Isosceles triangles
 
-Fold a sheet of paper in half and cut out a triangle so that the fold is a cut through the apex. When you open it out, you get a triangle with two equal sides, and the angles at the ends of the third side look equal too. We now prove that.
+Fold a sheet of paper in half and cut out half a triangle with the fold running from the apex to the middle of the base. Unfold the paper. You have a triangle with two equal sides. The base angles look equal too. How can we prove it?
 
 :::definition Isosceles triangle
 An **isosceles triangle** is a triangle with two equal sides. The equal sides are called the **legs**; the remaining side is the **base**. The vertex shared by the two legs is the **apex**; the two angles next to the base are the **base angles** and the angle at the apex is the **apex angle**.
@@ -316,7 +316,7 @@ So the station goes at the point $M$ where $d$ meets the perpendicular bisector 
 - **Forgetting the case where $M$ is the point $I$.** **Incorrect** considering triangles $MIA$ and $MIB$ without saying anything when $M$ coincides with the midpoint $I$. **Why?** When $M=I$ there are no triangles. **Correction** Treat this case separately; then $MA=MB$ because $I$ is the midpoint.
 :::
 
-**Connections.** The two theorems on isosceles triangles and the two on perpendicular bisectors are all proved with SSS, SAS and ASA. They will return when you study perpendicular bisectors and concurrent lines in a triangle.
+**Connections.** Look back at the proofs about isosceles triangles and perpendicular bisectors. Where did you use SSS, SAS and ASA? You will meet these theorems again when studying concurrent lines in a triangle.
 
 ## Key terms
 
@@ -341,11 +341,11 @@ So the station goes at the point $M$ where $d$ meets the perpendicular bisector 
 - **Theorem:** a point on the perpendicular bisector is equidistant from the ends. **Converse:** a point equidistant from the ends lies on the perpendicular bisector.
 - The converse of a true theorem is not necessarily true, so it needs its own proof.
 
-Back to the stakes at the start: every position $M$ equidistant from $A$ and $B$ lies on the perpendicular bisector of $AB$, and every point of that line works.
+If you only need stake $M$ to be equidistant from $A$ and $B$, you can choose any point on the perpendicular bisector of $AB$. Conversely, every position equidistant from the two stakes lies on that line.
 
 ## Practice
 
-**A question to start with.** Which vertex lies opposite the base?
+**A question to start with.** Once you have identified the base, which vertex lies opposite it?
 
 :::exercise
 a) Triangle $ABC$ is isosceles with apex $A$ and $\angle A=70^\circ$. Find $\angle B$.

@@ -11,13 +11,13 @@ minutes: 30
 - Vận dụng vào các tình huống thực tế như dây chằng cột, thang dựa tường.
 :::
 
-Một cột ăng-ten $OT$ cao $4$ m được dựng thẳng đứng trên mặt đất phẳng. Hai dây chằng $TA$ và $TB$ cùng dài $5$ m, buộc từ đỉnh cột xuống hai điểm $A$, $B$ trên mặt đất. Người ta đo được $OA=3$ m. Không cần cầm thước ra đo, bạn có đoán được $OB$ bằng bao nhiêu không? Và vì sao đoán như vậy là chắc chắn?
+Một cột ăng-ten $OT$ cao $4$ m đứng thẳng trên mặt đất phẳng. Hai dây chằng $TA$ và $TB$ cùng dài $5$ m, nối đỉnh cột với hai điểm $A$ và $B$ trên mặt đất. Bạn đã đo được $OA=3$ m. Nếu cất thước đi, bạn có thể tìm được độ dài $OB$ không? Vì sao bạn chắc chắn về kết quả ấy?
 
-Ở các bài trước, ta cần ba yếu tố để kết luận hai tam giác bằng nhau. Với tam giác vuông, ta đã có sẵn một góc $90^\circ$ nên chỉ cần thêm hai yếu tố. Bài này gom lại những trường hợp ngắn gọn như thế.
+Bạn thử tìm hai tam giác vuông trong hình chiếc cột và hai dây chằng. Mỗi tam giác đã có một góc $90^\circ$. Vậy ta cần biết thêm hai yếu tố nào để kết luận hai tam giác bằng nhau?
 
 ## Từ các trường hợp đã biết
 
-Trong tam giác vuông, cạnh đối diện với góc vuông là **cạnh huyền**; hai cạnh còn lại là **cạnh góc vuông**. Hai góc nhọn của tam giác vuông có tổng bằng $90^\circ$, vì tổng ba góc của tam giác là $180^\circ$.
+Hãy tìm góc vuông trước. Cạnh đối diện góc ấy là **cạnh huyền**, còn hai cạnh tạo nên góc vuông là hai **cạnh góc vuông**. Hai góc nhọn có tổng bằng $90^\circ$ vì tổng cả ba góc của tam giác là $180^\circ$.
 
 Giả sử hai tam giác vuông $ABC$ (vuông tại $A$) và $DEF$ (vuông tại $D$). Ta có ba trường hợp suy trực tiếp từ c.g.c và g.c.g:
 
@@ -230,7 +230,7 @@ Vậy $OB=3$ m.
 - **Chỉ có hai góc nhọn bằng nhau.** **Dòng sai** "Hai tam giác vuông có góc nhọn $30^\circ$ và $60^\circ$ nên bằng nhau." **Vì sao?** Hai tam giác vuông có cạnh huyền $4$ cm và $6$ cm đều có thể có góc nhọn $30^\circ$ và $60^\circ$ nhưng không chồng khít. **Sửa lại** Phải có thêm một cặp cạnh bằng nhau.
 :::
 
-**Kết nối.** Bài này không có điều gì hoàn toàn mới: ba trường hợp đầu đều quy về c.g.c và g.c.g, chỉ riêng cạnh huyền – cạnh góc vuông được thừa nhận. Bài sau ta dùng các trường hợp bằng nhau để tìm hiểu tam giác cân và đường trung trực.
+**Kết nối.** Bạn có thể dùng c.g.c và g.c.g để giải thích ba trường hợp đầu. Riêng trường hợp cạnh huyền – cạnh góc vuông, ta thừa nhận trong bài này. Ở bài sau, ta sẽ dùng các trường hợp bằng nhau để tìm hiểu tam giác cân và đường trung trực.
 
 ## Thuật ngữ
 
@@ -255,11 +255,11 @@ Vậy $OB=3$ m.
 - Hai góc nhọn bằng nhau chưa đủ để kết luận hai tam giác vuông bằng nhau.
 - Điểm nằm trên tia phân giác của một góc thì cách đều hai cạnh của góc; điều ngược lại cũng đúng.
 
-Vậy người đo cột ăng-ten có thể yên tâm: $OB=3$ m, dù không cần đo.
+Trở lại cột ăng-ten, hai tam giác vuông có cạnh huyền bằng nhau và chung một cạnh góc vuông là cột ăng-ten. Vì thế hai cạnh góc vuông còn lại bằng nhau, nên $OB=3$ m.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong mỗi tam giác vuông, cạnh nào là cạnh huyền?
+**Gợi ý cho bài đầu.** Bạn hãy đánh dấu góc vuông trong mỗi tam giác. Cạnh nào nằm đối diện góc vừa đánh dấu?
 
 :::exercise
 Cho tam giác $ABC$ vuông tại $A$ và tam giác $MNP$ vuông tại $M$ có $AB=MN=6$ cm, $AC=MP=8$ cm.
