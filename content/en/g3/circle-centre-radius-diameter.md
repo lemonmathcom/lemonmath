@@ -109,6 +109,15 @@ $$8\div2=4\ \text{(cm)}.$$
 So you open the compasses to $4$ cm.
 :::
 
+:::example String across the hula hoop
+A taut string passing through the centre of a hula hoop is $84$ cm long. What is the radius of the hoop in centimetres?
+
+**Solution.** The string passes through the centre with both ends on the circle, so it is the diameter. The radius of the hoop is:
+$$84\div2=42\ (\text{cm}).$$
+
+So the radius of the hoop is $42$ cm.
+:::
+
 :::warning Mistakes to watch out for
 - **Mixing up radius and diameter.** This is an easy mistake to make. Wrong: a circle with radius $5$ cm has diameter $5$ cm too. Why it is wrong: the diameter is made of two radii. Right: the diameter is $5\times2=10$ cm.
 - **Thinking any segment joining two points on the circle is a diameter.** **Incorrect** the segment $AC$ joins two points on the circle, so it is a diameter. **Why?** a diameter must pass through the centre $O$. **Correction** Only a segment joining two points on the circle and passing through the centre is a diameter.
@@ -422,4 +431,9 @@ $15\times2=30$ (cm).
 A circle has diameter $26$ cm. Find the radius (unit: cm).
 ::key 13
 $26\div2=13$ (cm).
+
+::sa TH
+A round pizza has radius $14$ cm and fits snugly inside a square box. How many centimetres long is a side of the box at least?
+::key 28
+The side of the box equals the diameter of the pizza: $14\times2=28$ cm. The side is at least $28$ cm.
 :::

@@ -141,6 +141,11 @@ $13-2=11$ (flowers).
 $14-4=\square$
 ::key 10
 $14-4=10$.
+
+::sa VD
+In the ring-toss game, Khoa scores $11$ points. Linh scores $6$ more points than Khoa. How many points does Linh score?
+::key 17
+More than means adding. We have $11+6=17$. Linh scores $17$ points.
 :::
 
 ## Play with your family

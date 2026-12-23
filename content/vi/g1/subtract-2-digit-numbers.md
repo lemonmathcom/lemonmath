@@ -32,6 +32,12 @@ Em trừ đơn vị với đơn vị trước, rồi trừ chục với chục. 
 Đơn vị · $6-1=5$. Chục · $8-4=4$. $86-41=45$.
 :::
 
+## Cùng làm 3
+
+:::example Cuốn truyện tranh của Lan có $58$ trang. Lan đã đọc $24$ trang. Hỏi còn mấy trang chưa đọc?
+Tìm số trang chưa đọc thì em tính $58-24$. Đơn vị · $8-4=4$. Chục · $5-2=3$. Còn $34$ trang chưa đọc.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -111,6 +117,11 @@ $8-2=6$ và $7-3=4$, nên $78-32=46$.
 $38-12=\square$
 ::key 26
 $38-12=26$.
+
+::sa TH
+Xe buýt chở $47$ hành khách. Đến bến, có $15$ hành khách xuống xe. Hỏi trên xe còn bao nhiêu hành khách?
+::key 32
+Trừ đơn vị: $7-5=2$. Trừ chục: $4-1=3$. Vậy $47-15=32$. Trên xe còn $32$ hành khách.
 :::
 
 ## Chơi cùng bố mẹ

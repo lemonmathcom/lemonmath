@@ -118,6 +118,11 @@ $11-6=5$, hàng chục $8-1-4=3$. Vậy $81-46=35$.
 $53-17=\square$
 ::key 36
 $53-17=36$.
+
+::sa TH
+Công viên có $65$ vé tàu điện, đã bán được $38$ vé. Hỏi còn lại bao nhiêu vé?
+::key 27
+Đơn vị: $15-8=7$, nhớ $1$. Chục: $6-3-1=2$. Còn lại $27$ vé.
 :::
 
 ## Chơi cùng bố mẹ

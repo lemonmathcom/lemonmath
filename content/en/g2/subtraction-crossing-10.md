@@ -61,6 +61,12 @@ Split $5=3+2$. $13-3=10$. $10-2=8$. $13-5=8$.
 Split $7=5+2$. $15-5=10$. $10-2=8$. $15-7=8$.
 :::
 
+## Try together 3
+
+:::example A guava tree has $13$ ripe fruits. Birds eat $5$ of them. How many guavas are left?
+Eaten means taken away. Work out $13-5$. Split $5$ into $3$ and $2$. $13-3=10$. $10-2=8$. There are $8$ guavas left.
+:::
+
 ## Your turn
 
 :::exercise
@@ -140,6 +146,11 @@ $17-8=17-7-1=10-1=9$.
 $16-8=\square$
 ::key 8
 $16-8=8$.
+
+::sa TH
+Mother Hen has $14$ chicks. $6$ of them tuck under her wings. How many chicks are still outside?
+::key 8
+Split $6$ into $4$ and $2$. We have $14-4=10$, then $10-2=8$. There are $8$ chicks still outside.
 :::
 
 ## Play with your family

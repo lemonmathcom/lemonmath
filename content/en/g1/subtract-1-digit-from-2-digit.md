@@ -32,6 +32,12 @@ Ones · $7-4=3$. Tens · $2-0=2$. $27-4=23$.
 Ones · $8-6=2$. Tens · $5-0=5$. $58-6=52$.
 :::
 
+## Try together 3
+
+:::example Dũng's tin has $19$ biscuits. The family eats $7$ biscuits. How many biscuits are left?
+Eating some means subtracting, so work out $19-7$. Ones · $9-7=2$. Tens · keep $1$. There are $12$ biscuits left.
+:::
+
 ## Your turn
 
 :::exercise
@@ -111,6 +117,11 @@ $9-7=2$ and the tens are $8$, so $89-7=82$.
 $26-5=\square$
 ::key 21
 $26-5=21$.
+
+::sa TH
+Chi's family has $28$ ducks swimming on the pond. $6$ of them waddle onto the bank. How many ducks are left on the pond?
+::key 22
+Subtract the ones: $8-6=2$, keep $2$ tens. So $28-6=22$. There are $22$ ducks left.
 :::
 
 ## Play with your family

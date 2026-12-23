@@ -469,4 +469,9 @@ $6\times4=24$ (cm).
 Hình chữ nhật dài $13$ m, rộng $8$ m. Chu vi hình chữ nhật là bao nhiêu mét?
 ::key 42
 $(13+8)\times2=21\times2=42$ (m).
+
+::sa VD
+Sân chơi hình chữ nhật dài $12$ m, rộng $8$ m. Chú chó chạy $2$ vòng quanh sân. Hỏi chú chó chạy được bao nhiêu mét?
+::key 80
+Chu vi sân là $(12+8)\times2=40$ (m). Chạy $2$ vòng được $40\times2=80$ (m).
 :::

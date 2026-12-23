@@ -109,6 +109,15 @@ $$8:2=4\ \text{(cm)}.$$
 Vậy em cần mở com-pa $4$ cm.
 :::
 
+:::example Sợi dây qua tâm vòng lắc
+Một sợi dây căng thẳng qua tâm vòng lắc eo có độ dài $84$ cm. Hỏi bán kính của vòng lắc đó là bao nhiêu xăng-ti-mét?
+
+**Lời giải.** Sợi dây đi qua tâm và có hai đầu trên đường tròn nên đó là đường kính. Bán kính của vòng lắc là:
+$$84:2=42\ (\text{cm}).$$
+
+Vậy bán kính của vòng lắc là $42$ cm.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Nhầm bán kính với đường kính.** **Dòng sai** hình tròn có bán kính $5$ cm thì đường kính cũng $5$ cm. **Vì sao?** Đường kính gồm hai bán kính. **Sửa lại** Đường kính là $5\times2=10$ cm.
 - **Cho rằng đoạn nào nối hai điểm trên đường tròn cũng là đường kính.** **Dòng sai** đoạn $AC$ nối hai điểm trên đường tròn nên là đường kính. **Vì sao?** Đường kính phải đi qua tâm $O$. **Sửa lại** Chỉ đoạn nối hai điểm trên đường tròn và đi qua tâm mới là đường kính.
@@ -420,4 +429,9 @@ $15\times2=30$ (cm).
 Hình tròn có đường kính $26$ cm. Tính bán kính (đơn vị: cm).
 ::key 13
 $26:2=13$ (cm).
+
+::sa TH
+Một chiếc pi-da tròn có bán kính $14$ cm, đặt vừa khít trong hộp vuông. Hỏi cạnh hộp vuông dài ít nhất bao nhiêu xăng-ti-mét?
+::key 28
+Cạnh hộp vuông bằng đường kính chiếc pi-da: $14\times2=28$ (cm). Cạnh hộp dài ít nhất $28$ cm.
 :::

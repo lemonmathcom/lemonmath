@@ -52,6 +52,12 @@ Tách $4=1+3$. $9+1=10$. $10+3=13$. $9+4=13$.
 Tách $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
 :::
 
+## Cùng làm 3
+
+:::example Trên bánh sinh nhật của bà có hai hàng nến, hàng trên $7$ cây và hàng dưới $8$ cây. Hỏi có tất cả mấy cây nến?
+Gộp cho đủ $1$ chục trước. Em lấy $3$ cây ở hàng $8$ gộp với $7$ được $10$, rồi cộng thêm $5$ được $15$. Có $15$ cây nến.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -131,6 +137,11 @@ $9+9=9+1+8=10+8=18$.
 $8+6=\square$
 ::key 14
 $8+6=14$.
+
+::sa TH
+Chú sóc có $2$ túi hạt dẻ: túi thứ nhất có $9$ hạt, túi thứ hai có $6$ hạt. Hỏi chú sóc có tất cả bao nhiêu hạt dẻ?
+::key 15
+Gộp cho đủ $1$ chục: $9+1=10$, rồi cộng thêm $5$ được $15$. Vậy $9+6=15$ hạt dẻ.
 :::
 
 ## Chơi cùng bố mẹ

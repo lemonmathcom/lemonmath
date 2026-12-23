@@ -38,6 +38,14 @@ Em chỉ vào nhóm chấm vừa đủ một chục. Còn mấy chấm nằm ngo
 Đơn vị · $8+4=12$. Viết $2$, nhớ $1$. Chục · $6+2+1=9$. Trăm · $3+1=4$. $368+124=492$.
 :::
 
+## Cùng làm 3
+
+:::example Bi và Vy gom nắp chai ghép tranh
+Bi gom được $165$ nắp chai, Vy gom được $224$ nắp chai để ghép tranh. Hỏi hai bạn gom được tất cả bao nhiêu nắp chai?
+
+**Lời giải.** Gộp hai phần thì em dùng phép cộng $165+224$. Đơn vị · $5+4=9$. Chục · $6+2=8$. Trăm · $1+2=3$. Vậy hai bạn gom được $389$ nắp chai.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -118,6 +126,11 @@ $8+5=13$, viết $3$ nhớ $1$; $6+7+1=14$, viết $4$ nhớ $1$; $4+2+1=7$. V�
 $348+225=\square$
 ::key 573
 $348+225=573$.
+
+::sa TH
+Suất chiếu phim hoạt hình sáng có $238$ khán giả, suất chiều có $114$ khán giả. Hỏi cả hai suất có bao nhiêu khán giả?
+::key 352
+Cộng từ phải sang trái. Đơn vị: $8+4=12$, viết $2$ nhớ $1$. Chục: $3+1+1=5$. Trăm: $2+1=3$. Cả hai suất có $352$ khán giả.
 :::
 
 ## Chơi cùng bố mẹ

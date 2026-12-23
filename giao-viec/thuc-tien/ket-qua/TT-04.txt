@@ -1,0 +1,169 @@
+### CAU g2/number-line-before-after
+MUC: TH
+DAP_SO: 47
+PHEP_TINH: 46+1
+DE_VI: Chú ếch nhảy trên tia số đến vạch $46$, rồi nhảy thêm $1$ bước sang phải. Chú ếch đang ở số nào?
+GIAI_VI: Sang phải $1$ bước là đến số liền sau. Số liền sau của $46$ là $47$. Chú ếch ở số $47$.
+DE_EN: A frog hops along a number line to $46$, then hops $1$ step to the right. Which number is the frog on?
+GIAI_EN: $1$ step to the right takes the frog to the next number. The number after $46$ is $47$. The frog is on $47$.
+### HET
+
+### VIDU g2/number-line-before-after
+PHEP_TINH: 12+6==18
+TEN_VI: An đi thang máy từ tầng $12$ lên thêm $6$ tầng nữa. An đang ở tầng mấy?
+TEN_EN: An takes the lift from floor $12$ up $6$ more floors. Which floor is An on?
+NOI_DUNG_VI:
+Đi lên thêm giống như đếm tiếp sang phải trên tia số. $12+6=18$. Số hạng là $12$ và $6$, tổng là $18$. An đang ở tầng $18$.
+NOI_DUNG_EN:
+Going up is like counting on to the right on a number line. $12+6=18$. The addends are $12$ and $6$, and the sum is $18$. An is on floor $18$.
+### HET
+
+### CAU g2/ones-tens-hundreds-thousands
+MUC: TH
+DAP_SO: 400
+PHEP_TINH: 4*100
+DE_VI: Trong thùng có $4$ hộp bút, mỗi hộp $100$ chiếc. Hỏi trong thùng có tất cả bao nhiêu chiếc bút?
+GIAI_VI: Mỗi hộp là một trăm chiếc bút. $4$ hộp là $4$ trăm, viết là $400$. Có $400$ chiếc bút.
+DE_EN: A carton holds $4$ boxes of pens, with $100$ pens in each box. How many pens are in the carton altogether?
+GIAI_EN: Each box is one hundred pens. $4$ boxes make $4$ hundreds, written as $400$. There are $400$ pens.
+### HET
+
+### VIDU g2/ones-tens-hundreds-thousands
+PHEP_TINH: 6*10==60
+TEN_VI: Chi buộc hoa hồng thành $6$ bó, mỗi bó một chục bông. Chi có bao nhiêu bông hoa hồng?
+TEN_EN: Chi ties roses into $6$ bunches, with ten roses in each bunch. How many roses does Chi have?
+NOI_DUNG_VI:
+$6$ bó là $6$ chục. $6$ chục là $60$. Chi có $60$ bông hoa hồng.
+NOI_DUNG_EN:
+$6$ bunches make $6$ tens. $6$ tens is $60$. Chi has $60$ roses.
+### HET
+
+### CAU g2/partitioning-hundreds-tens-ones
+MUC: TH
+DAP_SO: 235
+PHEP_TINH: 2*100+3*10+5
+DE_VI: Dũng gom được $2$ thẻ $100$ điểm, $3$ thẻ $10$ điểm và $5$ thẻ $1$ điểm. Hỏi Dũng có tất cả bao nhiêu điểm?
+GIAI_VI: Cộng các trăm, chục, đơn vị: $200+30+5=235$. Dũng có $235$ điểm.
+DE_EN: Dũng collects $2$ cards worth $100$ points, $3$ cards worth $10$ points and $5$ cards worth $1$ point. How many points does Dũng have altogether?
+GIAI_EN: Add the hundreds, tens and ones: $200+30+5=235$. Dũng has $235$ points.
+### HET
+
+### VIDU g2/partitioning-hundreds-tens-ones
+PHEP_TINH: 400+50+3==453
+TEN_VI: Kho báu cướp biển có $4$ hòm, mỗi hòm $100$ đồng vàng, $5$ túi, mỗi túi $10$ đồng, và $3$ đồng lẻ. Kho báu có tất cả bao nhiêu đồng vàng?
+TEN_EN: A pirate's treasure has $4$ chests of $100$ gold coins, $5$ bags of $10$ coins and $3$ loose coins. How many gold coins are there altogether?
+NOI_DUNG_VI:
+$4$ hòm là $400$, $5$ túi là $50$, thêm $3$ đồng lẻ. $400+50+3=453$. Kho báu có $453$ đồng vàng.
+NOI_DUNG_EN:
+$4$ chests make $400$, $5$ bags make $50$, and there are $3$ loose coins. $400+50+3=453$. There are $453$ gold coins.
+### HET
+
+### CAU g2/points-lines-curves
+MUC: TH
+DAP_SO: 24
+PHEP_TINH: 38-14
+DE_VI: Dải ruy băng kéo thẳng dài $38$ cm. Mèo Mướp cắn mất một đoạn $14$ cm. Hỏi phần còn lại dài bao nhiêu xăng-ti-mét?
+GIAI_VI: Bớt đi đoạn bị cắn: $38-14=24$. Phần còn lại dài $24$ cm.
+DE_EN: A ribbon pulled straight is $38$ cm long. Mướp the cat bites off a piece $14$ cm long. How many centimetres of ribbon are left?
+GIAI_EN: Take away the piece that was bitten off: $38-14=24$. There are $24$ cm left.
+### HET
+
+### VIDU g2/points-lines-curves
+PHEP_TINH: 1==1
+TEN_VI: Dây phơi căng thẳng giữa hai cột. Chú ong bay lượn vòng vèo từ cột này sang cột kia. Đâu là đoạn thẳng, đâu là đường cong?
+TEN_EN: A washing line is pulled tight between two posts. A bee loops its way from one post to the other. Which is a line segment, and which is a curve?
+NOI_DUNG_VI:
+Dây phơi thẳng và có hai đầu ở hai cột nên là đoạn thẳng. Đường bay của ong uốn lượn nên là đường cong.
+NOI_DUNG_EN:
+The washing line is straight and has two ends at the posts, so it is a line segment. The bee's path bends, so it is a curve.
+### HET
+
+### CAU g2/regroup-add-1-digit
+MUC: TH
+DAP_SO: 34
+PHEP_TINH: 27+7
+DE_VI: Tàu lượn trẻ em có $27$ khách, thêm $7$ khách nữa lên tàu. Hỏi trên tàu có tất cả bao nhiêu khách?
+GIAI_VI: Đơn vị: $7+7=14$, viết $4$ nhớ $1$. Chục: $2+1=3$. Trên tàu có $34$ khách.
+DE_EN: A children's coaster carries $27$ riders, then $7$ more riders get on. How many riders are on it altogether?
+GIAI_EN: Ones: $7+7=14$, write $4$ and carry $1$. Tens: $2+1=3$. There are $34$ riders on it.
+### HET
+
+### VIDU g2/regroup-add-1-digit
+PHEP_TINH: 28+6==34
+TEN_VI: Đàn kiến tha được $28$ hạt gạo, rồi tha thêm $6$ hạt nữa về tổ. Đàn kiến tha được bao nhiêu hạt gạo?
+TEN_EN: Ants carry $28$ grains of rice home, then carry $6$ more grains. How many grains of rice do they carry?
+NOI_DUNG_VI:
+Gộp thêm thì cộng vào. Em tính $28+6$. Đơn vị · $8+6=14$, viết $4$ nhớ $1$. Chục · $2+1=3$. Đàn kiến tha được $34$ hạt gạo.
+NOI_DUNG_EN:
+Carrying more means adding. Work out $28+6$. Ones · $8+6=14$, write $4$ and carry $1$. Tens · $2+1=3$. The ants carry $34$ grains of rice.
+### HET
+
+### CAU g2/regroup-add-2-digit
+MUC: TH
+DAP_SO: 63
+PHEP_TINH: 29+34
+DE_VI: Lớp 2B bán nước chanh gây quỹ. Buổi sáng bán được $29$ cốc, buổi chiều bán được $34$ cốc. Hỏi cả hai buổi bán được bao nhiêu cốc?
+GIAI_VI: Đơn vị: $9+4=13$, viết $3$ nhớ $1$. Chục: $2+3+1=6$. Cả hai buổi bán được $63$ cốc.
+DE_EN: Class 2B sells lemonade to raise money. They sell $29$ cups in the morning and $34$ cups in the afternoon. How many cups do they sell altogether?
+GIAI_EN: Ones: $9+4=13$, write $3$ and carry $1$. Tens: $2+3+1=6$. They sell $63$ cups altogether.
+### HET
+
+### VIDU g2/regroup-add-2-digit
+PHEP_TINH: 26+18==44
+TEN_VI: Mai xếp một hàng $26$ quân đô-mi-nô, Nam nối thêm $18$ quân nữa. Hàng đô-mi-nô có tất cả bao nhiêu quân?
+TEN_EN: Mai sets up a line of $26$ dominoes, and Nam adds $18$ more. How many dominoes are in the line altogether?
+NOI_DUNG_VI:
+Nối thêm thì cộng. Em tính $26+18$. Đơn vị · $6+8=14$, viết $4$ nhớ $1$. Chục · $2+1+1=4$. Hàng đô-mi-nô có $44$ quân.
+NOI_DUNG_EN:
+More dominoes means adding. Work out $26+18$. Ones · $6+8=14$, write $4$ and carry $1$. Tens · $2+1+1=4$. There are $44$ dominoes in the line.
+### HET
+
+### CAU g2/regroup-subtract-1-digit
+MUC: TH
+DAP_SO: 28
+PHEP_TINH: 34-6
+DE_VI: Trần phòng của Bi dán $34$ ngôi sao dạ quang. Có $6$ ngôi sao rơi xuống. Hỏi trên trần còn lại bao nhiêu ngôi sao?
+GIAI_VI: Đơn vị: $14-6=8$, nhớ $1$. Chục: $3-1=2$. Trên trần còn lại $28$ ngôi sao.
+DE_EN: Bi's bedroom ceiling has $34$ glow-in-the-dark stars. $6$ of them fall off. How many stars are left on the ceiling?
+GIAI_EN: Ones: trade $1$ ten, then $14-6=8$. Tens: $3-1=2$. There are $28$ stars left on the ceiling.
+### HET
+
+### VIDU g2/regroup-subtract-1-digit
+PHEP_TINH: 32-7==25
+TEN_VI: Hộp bánh gấu có $32$ chiếc, Minh mời bạn $7$ chiếc. Hộp còn lại bao nhiêu chiếc bánh gấu?
+TEN_EN: A box has $32$ bear biscuits, and Minh shares $7$ with friends. How many bear biscuits are left?
+NOI_DUNG_VI:
+Mời bạn thì bớt đi. Em tính $32-7$. Đổi một chục. Đơn vị · $12-7=5$. Chục · $3-1=2$. Hộp còn $25$ chiếc bánh gấu.
+NOI_DUNG_EN:
+Sharing means taking away. Work out $32-7$. Trade one ten. Ones · $12-7=5$. Tens · $3-1=2$. There are $25$ bear biscuits left.
+### HET
+
+### CAU g2/regroup-subtract-2-digit
+MUC: TH
+DAP_SO: 27
+PHEP_TINH: 65-38
+DE_VI: Công viên có $65$ vé tàu điện, đã bán được $38$ vé. Hỏi còn lại bao nhiêu vé?
+GIAI_VI: Đơn vị: $15-8=7$, nhớ $1$. Chục: $6-3-1=2$. Còn lại $27$ vé.
+DE_EN: A park has $65$ tickets for its little train, and $38$ have been sold. How many tickets are left?
+GIAI_EN: Ones: trade $1$ ten, then $15-8=7$. Tens: $6-3-1=2$. There are $27$ tickets left.
+### HET
+
+### CAU g2/subtract-within-1000-no-regrouping
+MUC: TH
+DAP_SO: 315
+PHEP_TINH: 550-235
+DE_VI: Bộ xếp hình có $550$ mảnh, Tí đã ghép được $235$ mảnh. Hỏi còn bao nhiêu mảnh chưa ghép?
+GIAI_VI: Đơn vị: $10-5=5$, nhớ $1$. Chục: $5-3-1=1$. Trăm: $5-2=3$. Còn $315$ mảnh chưa ghép.
+DE_EN: A jigsaw puzzle has $550$ pieces, and Tí has fitted $235$ of them. How many pieces are not fitted yet?
+GIAI_EN: Ones: trade $1$ ten, then $10-5=5$. Tens: $5-3-1=1$. Hundreds: $5-2=3$. There are $315$ pieces not fitted yet.
+### HET
+
+### VIDU g2/subtract-within-1000-no-regrouping
+PHEP_TINH: 340-165==175
+TEN_VI: Cuốn sách dày $340$ trang, Bi đã đọc $165$ trang. Còn bao nhiêu trang chưa đọc?
+TEN_EN: A book has $340$ pages, and Bi has read $165$ pages. How many pages are unread?
+NOI_DUNG_VI:
+Bớt đi số trang đã đọc. Em tính $340-165$. Đơn vị · $10-5=5$, nhớ $1$. Chục · $14-6-1=7$, nhớ $1$. Trăm · $3-1-1=1$. Còn $175$ trang chưa đọc.
+NOI_DUNG_EN:
+Take away the pages already read. Work out $340-165$. Ones · trade $1$ ten, $10-5=5$. Tens · trade $1$ hundred, $14-6-1=7$. Hundreds · $3-1-1=1$. There are $175$ pages left to read.
+### HET

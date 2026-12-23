@@ -150,6 +150,21 @@ Vậy tổng độ dài bốn thanh sắt của một ô là $100$ cm.
 **Nhìn lại.** Khi kéo cổng ra, bốn thanh vẫn dài $25$ cm, ô vẫn là hình thoi và chu vi vẫn là $100$ cm. Chu vi chỉ phụ thuộc độ dài các cạnh, không phụ thuộc độ nghiêng của hình. Nếu cổng có một thanh dài hơn thì ô còn là hình thoi không?
 :::
 
+:::example Giá treo mũ kéo ra kéo vào
+Giá treo mũ của bà gồm nhiều ô hình thoi, kéo ra đẩy vào được. Mỗi cạnh của một ô là một đoạn thanh gỗ dài $24$ cm.
+
+a) Vì sao khi kéo giá ra, mỗi ô vẫn là hình thoi?
+
+b) Tính tổng độ dài bốn cạnh của một ô.
+
+**Lời giải.** a) Khi kéo ra hay đẩy vào, các góc của ô thay đổi. Bốn đoạn thanh gỗ vẫn dài như cũ nên bốn cạnh vẫn bằng nhau, và hai cặp cạnh đối diện vẫn song song. Vì vậy mỗi ô vẫn là hình thoi.
+
+b) Tổng độ dài bốn cạnh của một ô là:
+$$24\times4=96\ (\text{cm}).$$
+
+Vậy tổng độ dài bốn cạnh của một ô là $96$ cm.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Cho rằng hình bình hành có bốn cạnh bằng nhau.** **Dòng sai** "Hình bình hành $ABCD$ có $AB=6$ cm nên $AD=6$ cm." **Vì sao?** Chỉ có hai cạnh đối diện bằng nhau, hai cạnh kề có thể khác nhau. **Sửa lại** $DC=AB=6$ cm, còn $AD$ phải xem đề bài cho.
 - **Quên nhân $2$.** **Dòng sai** chu vi hình bình hành có hai cạnh $6$ cm và $5$ cm là $6+5=11$ (cm). **Vì sao?** $6+5$ chỉ là nửa chu vi. **Sửa lại** $(6+5)\times2=22$ (cm).
@@ -432,4 +447,9 @@ $52:4=13$ (cm).
 Hình bình hành có chu vi $38$ cm và một cạnh dài $11$ cm. Cạnh kề với nó dài bao nhiêu xăng-ti-mét?
 ::key 8
 Nửa chu vi là $38:2=19$ (cm). Cạnh kề dài $19-11=8$ (cm).
+
+::sa TH
+Lan làm $3$ chiếc diều hình thoi, mỗi cạnh dài $45$ cm. Lan dán dây viền kín các cạnh của cả ba chiếc diều. Hỏi Lan cần bao nhiêu xăng-ti-mét dây viền?
+::key 540
+Hình thoi có $4$ cạnh bằng nhau nên mỗi chiếc diều cần $45\times4=180$ (cm). Ba chiếc diều cần $180\times3=540$ (cm).
 :::

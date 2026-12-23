@@ -53,6 +53,12 @@ $2$ chục là $20$. Đọc là hai mươi.
 $3$ trăm là $300$. Đọc là ba trăm.
 :::
 
+## Cùng làm 3
+
+:::example Khoa có $4$ hộp que kem để làm thủ công, mỗi hộp một trăm que. Hỏi Khoa có tất cả bao nhiêu que?
+$4$ hộp là $4$ trăm, viết là $400$. Khoa có tất cả $400$ que.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -132,6 +138,11 @@ $7$ chục là $7$ rồi thêm chữ số $0$.
 $200+100=\square$
 ::key 300
 $200+100=300$.
+
+::sa TH
+Vy mua $6$ tập nhãn vở, mỗi tập có một chục chiếc. Hỏi Vy có tất cả bao nhiêu nhãn vở?
+::key 60
+$6$ tập là $6$ chục, viết là $60$. Vy có $60$ nhãn vở.
 :::
 
 ## Chơi cùng bố mẹ

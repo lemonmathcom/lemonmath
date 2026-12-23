@@ -149,6 +149,18 @@ Cả hai cách đều cho $\dfrac{3}{12}=\dfrac{1}{4}$.
 **Nhìn lại.** Hai cách cho cùng kết luận nên ta tin kết quả. Nếu Bình ăn $\dfrac{1}{3}$ chiếc bánh thì sao? Vì $\dfrac{1}{3}=\dfrac{4}{12}$ mà $4>3$, Bình sẽ ăn nhiều hơn An.
 :::
 
+:::example Bức tranh ghép $60$ mảnh
+Minh ghép bức tranh $60$ mảnh và đã ghép xong $45$ mảnh. Viết phân số tối giản chỉ phần bức tranh đã ghép. Nếu Minh ghép thêm $5$ mảnh nữa thì phân số đó là bao nhiêu?
+
+**Lời giải.** Lúc đầu, phần đã ghép là $\dfrac{45}{60}$ bức tranh. Chia cả tử số và mẫu số cho $15$:
+$$\dfrac{45}{60}=\dfrac{45:15}{60:15}=\dfrac{3}{4}.$$
+
+Ghép thêm $5$ mảnh, Minh có $45+5=50$ (mảnh), tức là $\dfrac{50}{60}$ bức tranh. Chia cả tử số và mẫu số cho $10$:
+$$\dfrac{50}{60}=\dfrac{50:10}{60:10}=\dfrac{5}{6}.$$
+
+Vậy lúc đầu Minh đã ghép $\dfrac{3}{4}$ bức tranh, sau đó là $\dfrac{5}{6}$ bức tranh.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Cộng cùng một số vào tử số và mẫu số.** **Dòng sai** $\dfrac{3}{5}=\dfrac{4}{6}$. **Vì sao?** Tính chất cơ bản chỉ cho phép **nhân** hoặc **chia** cả hai số, không cho cộng. **Sửa lại** $\dfrac{3}{5}=\dfrac{6}{10}$ (nhân cả hai với $2$).
 - **Rút gọn chưa đến phân số tối giản.** **Dòng sai** $\dfrac{12}{18}=\dfrac{6}{9}$ rồi dừng. **Vì sao?** $6$ và $9$ vẫn cùng chia hết cho $3$. **Sửa lại** $\dfrac{12}{18}=\dfrac{2}{3}$.
@@ -483,4 +495,9 @@ Vì $20=5\times4$ nên $x=3\times4=12$.
 Rút gọn $\dfrac{24}{36}$ đến phân số tối giản, rồi tính tổng của tử số và mẫu số của phân số đó.
 ::key 5
 $\dfrac{24}{36}=\dfrac{2}{3}$ và $2+3=5$.
+
+::sa TH
+Chiếc bánh được cắt thành $24$ miếng bằng nhau, cả nhà đã ăn $18$ miếng. Viết phân số tối giản chỉ phần bánh đã ăn. Hỏi tử số của phân số đó là mấy?
+::key 3
+Phần bánh đã ăn là $\dfrac{18}{24}$. Chia cả tử số và mẫu số cho $6$ được $\dfrac{3}{4}$. Tử số là $3$.
 :::

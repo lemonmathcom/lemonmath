@@ -1,0 +1,149 @@
+### CAU g2/addition-facts-crossing-10
+MUC: TH
+DAP_SO: 14
+PHEP_TINH: 7+7
+DE_VI: Đội bóng lớp 2A ghi $7$ bàn ở trận đầu và $7$ bàn ở trận sau, cả lớp reo vang. Hỏi đội ghi được tất cả bao nhiêu bàn thắng?
+GIAI_VI: Tách $7$ thành $3$ và $4$. Gộp $7$ với $3$ được $10$, cộng thêm $4$ được $14$. Đội ghi được $14$ bàn thắng.
+DE_EN: Class 2A's football team scores $7$ goals in the first match and $7$ goals in the next, and the whole class cheers. How many goals does the team score altogether?
+GIAI_EN: Split $7$ into $3$ and $4$. Join $7$ and $3$ to get $10$, then add $4$ to get $14$. The team scores $14$ goals.
+### HET
+
+### VIDU g2/addition-facts-crossing-10
+PHEP_TINH: 8+5==13
+TEN_VI: Trong vườn có $8$ chú đom đóm nhấp nháy. Thêm $5$ chú đom đóm nữa bay tới. Hỏi có tất cả bao nhiêu chú đom đóm?
+TEN_EN: There are $8$ fireflies blinking in the garden. Then $5$ more fireflies fly in. How many fireflies are there altogether?
+NOI_DUNG_VI:
+Bay tới thêm thì em cộng. Tách $5$ thành $2$ và $3$ để gộp với $8$ thành $10$. Cộng tiếp $3$ được $13$. Có tất cả $13$ chú đom đóm.
+NOI_DUNG_EN:
+More flying in means adding. Split $5$ into $2$ and $3$ to make $10$ with $8$. Add $3$ more to get $13$. There are $13$ fireflies altogether.
+### HET
+
+### CAU g2/comparing-multiples-of-10-100
+MUC: NB
+DAP_SO: 400
+PHEP_TINH: max(300, 400)
+DE_VI: Bộ xếp hình của An có $300$ mảnh, bộ của Bình có $400$ mảnh. Bộ nhiều mảnh hơn có bao nhiêu mảnh?
+GIAI_VI: Đếm theo trăm: $4$ trăm nhiều hơn $3$ trăm nên $400>300$. Bộ nhiều mảnh hơn có $400$ mảnh.
+DE_EN: An's puzzle set has $300$ pieces, and Bình's set has $400$ pieces. How many pieces are in the set with more pieces?
+GIAI_EN: Count in hundreds: $4$ hundreds is more than $3$ hundreds, so $400>300$. The set with more pieces has $400$ pieces.
+### HET
+
+### VIDU g2/comparing-multiples-of-10-100
+PHEP_TINH: 300>200
+TEN_VI: Chi xếp toà nhà đồ chơi từ $300$ khối gỗ, Dũng xếp toà nhà từ $200$ khối gỗ. Toà nhà nào dùng nhiều khối gỗ hơn?
+TEN_EN: Chi builds a toy tower from $300$ wooden blocks, and Dũng builds one from $200$ blocks. Which tower uses more blocks?
+NOI_DUNG_VI:
+So sánh hai số tròn trăm. $3$ trăm lớn hơn $2$ trăm nên $300>200$. Toà nhà của Chi dùng nhiều khối gỗ hơn.
+NOI_DUNG_EN:
+Compare the hundreds. $3$ hundreds is greater than $2$ hundreds, so $300>200$. Chi's tower uses more blocks.
+### HET
+
+### CAU g2/comparing-three-digit-numbers
+MUC: NB
+DAP_SO: 540
+PHEP_TINH: max(518, 540, 495)
+DE_VI: Ba bạn chơi trò chơi điện tử: Hà được $518$ điểm, Lan được $540$ điểm, Mai được $495$ điểm. Điểm cao nhất là bao nhiêu?
+GIAI_VI: So hàng trăm: $518$ và $540$ có $5$ trăm, còn $495$ chỉ có $4$ trăm. So hàng chục: $540$ có $4$ chục, $518$ có $1$ chục. Điểm cao nhất là $540$.
+DE_EN: Three children play a video game: Hà scores $518$ points, Lan scores $540$ points, and Mai scores $495$ points. What is the highest score?
+GIAI_EN: Compare the hundreds: $518$ and $540$ have $5$ hundreds, but $495$ has only $4$ hundreds. Compare the tens: $540$ has $4$ tens and $518$ has $1$ ten. The highest score is $540$.
+### HET
+
+### VIDU g2/comparing-three-digit-numbers
+PHEP_TINH: 412<425
+TEN_VI: Đường qua vườn tới nhà bà dài $412$ bước chân, đường qua bờ ao dài $425$ bước chân. Đường nào ngắn hơn?
+TEN_EN: The path past the garden to Grandma's house is $412$ steps, and the path past the pond is $425$ steps. Which path is shorter?
+NOI_DUNG_VI:
+So từng hàng từ trái sang phải. Hàng trăm đều là $4$. Hàng chục có $1<2$ nên $412<425$. Đường qua vườn ngắn hơn.
+NOI_DUNG_EN:
+Compare place by place from left to right. Both have $4$ hundreds. In the tens place, $1<2$, so $412<425$. The path past the garden is shorter.
+### HET
+
+### CAU g2/decimetres-metres-kilometres
+MUC: TH
+DAP_SO: 40
+PHEP_TINH: 4*10
+DE_VI: Bà đan cho chú hươu cao cổ một chiếc khăn len dài $4$ m. Hỏi chiếc khăn dài bao nhiêu đề-xi-mét?
+GIAI_VI: $1$ m bằng $10$ dm nên $4$ m bằng $40$ dm. Chiếc khăn dài $40$ dm.
+DE_EN: Grandma knits a woollen scarf $4$ m long for a giraffe. How many decimetres long is the scarf?
+GIAI_EN: $1$ m equals $10$ dm, so $4$ m equals $40$ dm. The scarf is $40$ dm long.
+### HET
+
+### CAU g2/division-facts-for-2
+MUC: TH
+DAP_SO: 9
+PHEP_TINH: 18//2
+DE_VI: Trước cửa lớp có $18$ chiếc dép xếp thành từng đôi. Hỏi có tất cả bao nhiêu đôi dép?
+GIAI_VI: Mỗi đôi có $2$ chiếc dép. Lấy $18:2=9$ (đôi). Có tất cả $9$ đôi dép.
+DE_EN: Outside the classroom door, $18$ sandals are lined up in pairs. How many pairs of sandals are there altogether?
+GIAI_EN: Each pair has $2$ sandals. Divide $18\div2=9$ (pairs). There are $9$ pairs altogether.
+### HET
+
+### VIDU g2/division-facts-for-2
+PHEP_TINH: 20//5==4
+TEN_VI: Minh chia đều $20$ quả dâu tây vào $5$ chiếc bát. Mỗi chiếc bát có mấy quả dâu tây?
+TEN_EN: Minh shares $20$ strawberries equally among $5$ bowls. How many strawberries are in each bowl?
+NOI_DUNG_VI:
+Chia đều $20$ quả cho $5$ bát, em dùng bảng chia $5$. $20:5=4$. Mỗi chiếc bát có $4$ quả dâu tây.
+NOI_DUNG_EN:
+To share $20$ strawberries among $5$ bowls, use the division facts for $5$. $20\div5=4$. Each bowl has $4$ strawberries.
+### HET
+
+### CAU g2/how-many-more-or-fewer
+MUC: TH
+DAP_SO: 5
+PHEP_TINH: 14-9
+DE_VI: Đội Hoa Mai thổi được $14$ quả bong bóng xà phòng, đội Sao Sáng thổi được $9$ quả. Đội Hoa Mai nhiều hơn đội Sao Sáng mấy quả?
+GIAI_VI: Muốn tìm phần hơn, em lấy số lớn trừ số bé: $14-9=5$ (quả). Đội Hoa Mai nhiều hơn $5$ quả.
+DE_EN: Team Hoa Mai blows $14$ soap bubbles, and Team Sao Sáng blows $9$. How many more bubbles does Team Hoa Mai blow than Team Sao Sáng?
+GIAI_EN: To find how many more, subtract the smaller number from the larger: $14-9=5$ (bubbles). Team Hoa Mai blows $5$ more bubbles.
+### HET
+
+### CAU g2/intro-to-division
+MUC: TH
+DAP_SO: 3
+PHEP_TINH: 15//5
+DE_VI: Nam xếp đều $15$ chiếc bánh trung thu vào $5$ hộp. Hỏi mỗi hộp có mấy chiếc bánh?
+GIAI_VI: Chia đều $15$ chiếc bánh cho $5$ hộp, ta có $15:5=3$ (chiếc). Mỗi hộp có $3$ chiếc bánh.
+DE_EN: Nam packs $15$ mooncakes equally into $5$ boxes. How many mooncakes are in each box?
+GIAI_EN: Sharing $15$ mooncakes equally among $5$ boxes gives $15\div5=3$ (mooncakes). Each box has $3$ mooncakes.
+### HET
+
+### CAU g2/intro-to-multiplication
+MUC: TH
+DAP_SO: 15
+PHEP_TINH: 3*5
+DE_VI: Sân chơi có $5$ chiếc xe ba bánh. Mỗi chiếc có $3$ bánh xe. Hỏi có tất cả bao nhiêu bánh xe?
+GIAI_VI: $3$ bánh xe được lấy $5$ lần. Ta có $3\times5=3+3+3+3+3=15$. Có tất cả $15$ bánh xe.
+DE_EN: There are $5$ tricycles in the playground. Each one has $3$ wheels. How many wheels are there altogether?
+GIAI_EN: We take $3$ wheels $5$ times. So $3\times5=3+3+3+3+3=15$. There are $15$ wheels altogether.
+### HET
+
+### VIDU g2/intro-to-multiplication
+PHEP_TINH: 5*4==20
+TEN_VI: Tí cắt $4$ bông hoa giấy, mỗi bông có $5$ cánh. Hỏi có tất cả bao nhiêu cánh hoa?
+TEN_EN: Tí cuts out $4$ paper flowers, each with $5$ petals. How many petals are there altogether?
+NOI_DUNG_VI:
+$5$ cánh hoa được lấy $4$ lần. $5\times4=5+5+5+5=20$. Có tất cả $20$ cánh hoa.
+NOI_DUNG_EN:
+We take $5$ petals $4$ times. $5\times4=5+5+5+5=20$. There are $20$ petals altogether.
+### HET
+
+### CAU g2/multiples-of-10-and-100
+MUC: TH
+DAP_SO: 60
+PHEP_TINH: 6*10
+DE_VI: Vy mua $6$ tập nhãn vở, mỗi tập có một chục chiếc. Hỏi Vy có tất cả bao nhiêu nhãn vở?
+GIAI_VI: $6$ tập là $6$ chục, viết là $60$. Vy có $60$ nhãn vở.
+DE_EN: Vy buys $6$ packs of name labels, with ten labels in each pack. How many labels does Vy have altogether?
+GIAI_EN: $6$ packs make $6$ tens, which we write as $60$. Vy has $60$ labels.
+### HET
+
+### VIDU g2/multiples-of-10-and-100
+PHEP_TINH: 4*100==400
+TEN_VI: Khoa có $4$ hộp que kem để làm thủ công, mỗi hộp một trăm que. Hỏi Khoa có tất cả bao nhiêu que?
+TEN_EN: Khoa has $4$ boxes of craft sticks, with one hundred sticks in each box. How many sticks does Khoa have altogether?
+NOI_DUNG_VI:
+$4$ hộp là $4$ trăm, viết là $400$. Khoa có tất cả $400$ que.
+NOI_DUNG_EN:
+$4$ boxes make $4$ hundreds, which we write as $400$. Khoa has $400$ sticks altogether.
+### HET

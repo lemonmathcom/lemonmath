@@ -530,4 +530,9 @@ $9\div12=0.75=75\%$.
 Find the number such that $40\%$ of it is $18$.
 ::key 45
 $18\div40\times100=45$.
+
+::sa TH
+Khoa takes $20$ shots at the basket and scores $15$ times. What percentage of his shots go in?
+::key 75
+The percentage is $15\div20=0.75=75\%$. So $75\%$ of his shots go in.
 :::

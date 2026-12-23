@@ -32,6 +32,12 @@ Trade one ten. Ones · $12-5=7$. Tens · $3-0-1=2$. $32-5=27$.
 Trade one ten. Ones · $14-8=6$. Tens · $5-0-1=4$. $54-8=46$.
 :::
 
+## Try together 3
+
+:::example A box has $32$ bear biscuits, and Minh shares $7$ with friends. How many bear biscuits are left?
+Sharing means taking away. Work out $32-7$. Trade one ten. Ones · $12-7=5$. Tens · $3-1=2$. There are $25$ bear biscuits left.
+:::
+
 ## Your turn
 
 :::exercise
@@ -107,6 +113,11 @@ $42-6=36$. The other answers are $37$, $35$ and $38$.
 Work out $92-7$.
 ::key 85
 $12-7=5$, tens $9-1=8$. So $92-7=85$.
+
+::sa TH
+Bi's bedroom ceiling has $34$ glow-in-the-dark stars. $6$ of them fall off. How many stars are left on the ceiling?
+::key 28
+Ones: trade $1$ ten, then $14-6=8$. Tens: $3-1=2$. There are $28$ stars left on the ceiling.
 :::
 
 ## Play with your family

@@ -563,4 +563,9 @@ Hai cạnh góc vuông là đáy và chiều cao: $6\times5:2=15\ \text{cm}^2$.
 Một hình thang có hai đáy $6$ cm và $10$ cm, diện tích $48\ \text{cm}^2$. Chiều cao hình thang là bao nhiêu xăng-ti-mét?
 ::key 6
 $48\times2=96$ và $96:(6+10)=6$ cm.
+
+::sa TH
+Cánh buồm trên chiếc thuyền đồ chơi của Lan có dạng hình tam giác, đáy $8$ cm, chiều cao $6$ cm. Hỏi diện tích cánh buồm là bao nhiêu xăng-ti-mét vuông?
+::key 24
+Diện tích cánh buồm là $8\times6:2=24\ (\text{cm}^2)$.
 :::

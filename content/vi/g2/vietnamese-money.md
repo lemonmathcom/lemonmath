@@ -111,6 +111,11 @@ $5+5+5+5=20$ nên đổi được 4 tờ.
 $500+500=\square$
 ::key 1000
 $500+500=1000$.
+
+::sa TH
+Chi mua bóng bay ở công viên hết $12$ nghìn đồng. Chi đưa tờ $20$ nghìn đồng. Hỏi Chi được trả lại bao nhiêu nghìn đồng?
+::key 8
+Số tiền trả lại là $20-12=8$ (nghìn đồng). Chi được trả lại $8$ nghìn đồng.
 :::
 
 ## Chơi cùng bố mẹ

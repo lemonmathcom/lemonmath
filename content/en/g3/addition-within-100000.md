@@ -487,4 +487,9 @@ $25\,000+37\,500=62\,500$. The sum of the digits is $6+2+5+0+0=13$.
 Work out $80\,000-76\,500$.
 ::key 3500
 $80\,000-76\,500=3\,500$.
+
+::sa TH
+Grandma walked $5\,620$ steps yesterday. Today she walked $6\,450$ steps. How many more steps did Grandma walk today than yesterday?
+::key 830
+Line up the place values and subtract: $6\,450-5\,620=830$ steps. Grandma walked $830$ more steps today.
 :::

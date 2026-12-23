@@ -37,6 +37,12 @@ Khi tách thanh thành các ô rời, tổng số ô có thay đổi không?
 Đổi một chục. Đơn vị · $12-8=4$. Chục · $3-1-1=1$. Trăm · $5-2=3$. $532-218=314$.
 :::
 
+## Cùng làm 3
+
+:::example Cuốn sách dày $340$ trang, Bi đã đọc $165$ trang. Còn bao nhiêu trang chưa đọc?
+Bớt đi số trang đã đọc. Em tính $340-165$. Đơn vị · $10-5=5$, nhớ $1$. Chục · $14-6-1=7$, nhớ $1$. Trăm · $3-1-1=1$. Còn $175$ trang chưa đọc.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -118,6 +124,11 @@ $12-7=5$, hàng chục còn $0$; $10-6=4$, hàng trăm còn $7$; $7-5=2$. Vậy 
 $582-248=\square$
 ::key 334
 $582-248=334$.
+
+::sa TH
+Bộ xếp hình có $550$ mảnh, Tí đã ghép được $235$ mảnh. Hỏi còn bao nhiêu mảnh chưa ghép?
+::key 315
+Đơn vị: $10-5=5$, nhớ $1$. Chục: $5-3-1=1$. Trăm: $5-2=3$. Còn $315$ mảnh chưa ghép.
 :::
 
 ## Chơi cùng bố mẹ

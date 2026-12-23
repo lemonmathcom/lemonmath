@@ -431,4 +431,9 @@ $(125+75)+267=200+267=467$.
 Calculate quickly: $19+48+81+52$.
 ::key 200
 $19+81=100$ and $48+52=100$, so the sum is $100+100=200$.
+
+::sa TH
+For a picnic, Chi buys bread for $36$ thousand dong, juice for $45$ thousand dong, fruit for $64$ thousand dong and yoghurt for $55$ thousand dong. How many thousand dong do the four items cost altogether?
+::key 200
+Pair the numbers that make $100$: $(36+64)+(45+55)=100+100=200$ (thousand dong).
 :::

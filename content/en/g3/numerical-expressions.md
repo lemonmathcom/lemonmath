@@ -384,4 +384,9 @@ $4\times 6=24$, then $15+24=39$.
 Find the value of the expression $(24+36)\div6$.
 ::key 10
 $24+36=60$, then $60\div6=10$.
+
+::sa TH
+At the fair, Hà buys $2$ Ferris wheel tickets at $15$ thousand dong each and $1$ bumper car ticket for $20$ thousand dong. How many thousand dong does Hà pay altogether?
+::key 50
+The expression for the cost is $15\times2+20$. Multiply first, then add: $30+20=50$. Hà pays $50$ thousand dong.
 :::

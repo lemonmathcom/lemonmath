@@ -366,4 +366,9 @@ $20-9=11$.
 How many times does $7$ appear in the list $7, 3, 7, 5, 7, 4$?
 ::key 3
 The number $7$ is in the first, third and fifth places, so $3$ times.
+
+::sa NB
+Nam writes down how many times his cat asks for food each day for a week: $3$, $4$, $3$, $5$, $3$, $4$, $3$. On how many days does the cat ask exactly $3$ times?
+::key 4
+In the list, the number $3$ appears $4$ times. So the cat asks exactly $3$ times on $4$ days.
 :::

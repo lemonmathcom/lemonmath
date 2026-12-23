@@ -507,4 +507,9 @@ $(70+10)\div2=40$.
 The sum of two numbers is $100$ and the difference is $36$. What is the smaller number?
 ::key 32
 $(100-36)\div2=64\div2=32$.
+
+::sa TH
+Chi and her little sister pick $48$ strawberries altogether. Chi picks $12$ more than her sister. How many strawberries does her sister pick?
+::key 18
+To find the smaller number, subtract the difference from the sum and divide by $2$. Her sister picks $(48-12)\div2=18$ strawberries.
 :::

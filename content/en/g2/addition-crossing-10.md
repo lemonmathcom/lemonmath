@@ -52,6 +52,12 @@ Split $4=1+3$. $9+1=10$. $10+3=13$. $9+4=13$.
 Split $6=3+3$. $7+3=10$. $10+3=13$. $7+6=13$.
 :::
 
+## Try together 3
+
+:::example Grandma's birthday cake has two rows of candles, $7$ in the top row and $8$ in the bottom row. How many candles are there altogether?
+Make $1$ ten first. Take $3$ from the row of $8$ and join them to $7$ to get $10$, then add $5$ to get $15$. There are $15$ candles altogether.
+:::
+
 ## Your turn
 
 :::exercise
@@ -131,6 +137,11 @@ $9+9=9+1+8=10+8=18$.
 $8+6=\square$
 ::key 14
 $8+6=14$.
+
+::sa TH
+A squirrel has $2$ bags of hazelnuts: the first has $9$ nuts and the second has $6$ nuts. How many hazelnuts does the squirrel have altogether?
+::key 15
+Make $1$ ten first: $9+1=10$, then add $5$ to get $15$. So $9+6=15$ hazelnuts.
 :::
 
 ## Play with your family

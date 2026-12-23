@@ -433,4 +433,9 @@ $(12+14+16+18):4=60:4=15$.
 Trung bình cộng của $5$ số là $8$. Tổng của $5$ số đó là bao nhiêu?
 ::key 40
 Tổng bằng $8\times5=40$.
+
+::sa TH
+Giờ ra chơi, Khoa tâng cầu bốn lượt, được lần lượt $14$, $18$, $15$ và $21$ lần. Hỏi trung bình mỗi lượt Khoa tâng được bao nhiêu lần?
+::key 17
+Trung bình mỗi lượt Khoa tâng được $(14+18+15+21):4=68:4=17$ (lần).
 :::

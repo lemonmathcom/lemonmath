@@ -33,6 +33,12 @@ Khi cộng hàng chục, em tính cả hộp vừa đóng nhé. Ta có $18+14=32
 Đơn vị · $8+6=14$. Viết $4$, nhớ $1$. Chục · $4+3+1=8$. $48+36=84$.
 :::
 
+## Cùng làm 3
+
+:::example Mai xếp một hàng $26$ quân đô-mi-nô, Nam nối thêm $18$ quân nữa. Hàng đô-mi-nô có tất cả bao nhiêu quân?
+Nối thêm thì cộng. Em tính $26+18$. Đơn vị · $6+8=14$, viết $4$ nhớ $1$. Chục · $2+1+1=4$. Hàng đô-mi-nô có $44$ quân.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -112,6 +118,11 @@ $6+8=14$, viết $4$ nhớ $1$; $5+3+1=9$. Vậy $56+38=94$.
 $47+25=\square$
 ::key 72
 $47+25=72$.
+
+::sa TH
+Lớp 2B bán nước chanh gây quỹ. Buổi sáng bán được $29$ cốc, buổi chiều bán được $34$ cốc. Hỏi cả hai buổi bán được bao nhiêu cốc?
+::key 63
+Đơn vị: $9+4=13$, viết $3$ nhớ $1$. Chục: $2+3+1=6$. Cả hai buổi bán được $63$ cốc.
 :::
 
 ## Chơi cùng bố mẹ

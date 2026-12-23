@@ -373,4 +373,9 @@ $999$ là số lẻ nên số chẵn lớn nhất là $998$.
 Có bao nhiêu số lẻ có một chữ số?
 ::key 5
 Các số lẻ có một chữ số: $1$, $3$, $5$, $7$, $9$.
+
+::sa TH
+Đội bóng có $15$ bạn, mặc áo số từ $1$ đến $15$. Các bạn mặc áo số chẵn đứng thành một hàng để chụp ảnh. Hỏi hàng đó có mấy bạn?
+::key 7
+Các số chẵn từ $1$ đến $15$ là $2$; $4$; $6$; $8$; $10$; $12$; $14$. Hàng đó có $7$ bạn.
 :::

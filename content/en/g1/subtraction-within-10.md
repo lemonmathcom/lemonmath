@@ -51,6 +51,12 @@ Count back $1$ from $5$. $5-1=4$.
 Count back $3$ from $8$. $8-3=5$.
 :::
 
+## Try together 3
+
+:::example Minh's washing line has $8$ socks. The wind blows $3$ socks away. How many socks are left on the line?
+Blown away means fewer left. Work out $8-3=5$. There are $5$ socks left on the line.
+:::
+
 ## Your turn
 
 :::exercise
@@ -133,6 +139,11 @@ Count back $3$ numbers from $8$: seven, six, five.
 Work out $10-10$.
 ::key 0
 Take away the whole group and nothing is left.
+
+::sa TH
+A monkey has $9$ bananas. It eats $4$ bananas. How many bananas does the monkey have left?
+::key 5
+Taking away means subtracting. We have $9-4=5$. The monkey has $5$ bananas left.
 :::
 
 ## Play with your family

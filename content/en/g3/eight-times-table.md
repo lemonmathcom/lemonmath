@@ -60,6 +60,10 @@ Now the teacher has $32$ colouring pencils and puts $8$ in each pack. How many p
 So $32\div8=4$. She needs $4$ packs.
 :::
 
+:::example Each pizza is cut into $8$ slices. How many slices are there in $6$ such pizzas?
+We take $8$ slices $6$ times. Think $4\times6=24$, then double it to get $48$. So $8\times6=48$. There are $48$ slices.
+:::
+
 :::warning Mistakes to watch for
 - Remembering $8\times7=54$. The answer is $8\times7=56$. Say "five, six, seven, eight": $56=7\times8$.
 - Forgetting the unit. Write "$4$ packs", not just "$4$".

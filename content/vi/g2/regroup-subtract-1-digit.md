@@ -32,6 +32,12 @@ Mở một túi là đổi một chục thành mười đơn vị. Còn một t�
 Đổi một chục. Đơn vị · $14-8=6$. Chục · $5-0-1=4$. $54-8=46$.
 :::
 
+## Cùng làm 3
+
+:::example Hộp bánh gấu có $32$ chiếc, Minh mời bạn $7$ chiếc. Hộp còn lại bao nhiêu chiếc bánh gấu?
+Mời bạn thì bớt đi. Em tính $32-7$. Đổi một chục. Đơn vị · $12-7=5$. Chục · $3-1=2$. Hộp còn $25$ chiếc bánh gấu.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -107,6 +113,11 @@ $42-6=36$. Các phép tính khác lần lượt bằng $37$, $35$, $38$.
 Tính $92-7$.
 ::key 85
 $12-7=5$, hàng chục $9-1=8$. Vậy $92-7=85$.
+
+::sa TH
+Trần phòng của Bi dán $34$ ngôi sao dạ quang. Có $6$ ngôi sao rơi xuống. Hỏi trên trần còn lại bao nhiêu ngôi sao?
+::key 28
+Đơn vị: $14-6=8$, nhớ $1$. Chục: $3-1=2$. Trên trần còn lại $28$ ngôi sao.
 :::
 
 ## Chơi cùng bố mẹ

@@ -118,6 +118,21 @@ Nối hai đỉnh đối diện $A$ và $C$ của hình chữ nhật $ABCD$. Hì
 Vậy hình chữ nhật được chia thành $2$ hình tam giác.
 :::
 
+:::example Khung ảnh bằng que kem
+Mai ghép bốn que kem thành một chiếc khung ảnh có $4$ góc vuông. Hai que dài bằng nhau và dài $15$ cm, hai que ngắn bằng nhau và dài $10$ cm.
+
+a) Chiếc khung ảnh đó có dạng hình gì?
+
+b) Nếu Mai đổi sang làm khung ảnh hình vuông từ bốn que kem dài $12$ cm thì tổng độ dài bốn que kem là bao nhiêu xăng-ti-mét?
+
+**Lời giải.** a) Khung ảnh có $4$ đỉnh, $4$ cạnh và $4$ góc vuông. Hai cạnh đối diện dài bằng nhau nhưng cạnh dài và cạnh ngắn không bằng nhau nên khung ảnh có dạng hình chữ nhật.
+
+b) Hình vuông có $4$ cạnh bằng nhau, mỗi cạnh dài $12$ cm. Tổng độ dài bốn que kem là:
+$$12\times4=48\ (\text{cm}).$$
+
+Vậy tổng độ dài bốn que kem là $48$ cm.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Gọi hình chữ nhật có hai cạnh khác nhau là hình vuông.** Chỗ này nhiều bạn hay nhầm. Hình có hai cạnh $6$ cm, hai cạnh $2$ cm mà gọi là hình vuông thì sai, vì hình vuông phải có $4$ cạnh bằng nhau. Hình đó là hình chữ nhật.
 - **Nhầm cạnh đối diện.** Cho $ABCD$ là hình chữ nhật, $AB=4$ cm, mà viết $BC=4$ cm thì sai, vì $BC$ không đối diện $AB$. Đúng phải là $CD=4$ cm. Em hãy tìm cạnh đối diện trước khi viết.

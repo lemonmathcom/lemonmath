@@ -60,6 +60,10 @@ Bây giờ cô có $32$ cây bút màu và xếp mỗi hộp $8$ cây. Em thử 
 Vậy $32:8=4$. Cô cần $4$ hộp.
 :::
 
+:::example Mỗi chiếc bánh pi-da cắt thành $8$ miếng. Hỏi $6$ chiếc bánh như vậy có tất cả bao nhiêu miếng?
+$8$ miếng được lấy $6$ lần. Em nhẩm $4\times6=24$, rồi gấp đôi được $48$. Vậy $8\times6=48$. Có tất cả $48$ miếng.
+:::
+
 :::warning Những lỗi em hay gặp
 - Nhớ nhầm $8\times7=54$. Đúng là $8\times7=56$. Em nhớ "năm, sáu, bảy, tám": $56=7\times8$.
 - Quên tên đơn vị. Em nhớ viết "$4$ hộp", không chỉ viết "$4$".

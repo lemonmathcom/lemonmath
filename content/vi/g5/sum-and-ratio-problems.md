@@ -613,4 +613,9 @@ Tổng số phần là $2+7=9$, một phần là $45:9=5$, số bé là $5\times
 Hiệu của hai số là $18$. Tỉ số của số bé và số lớn là $\dfrac{4}{7}$. Số lớn là bao nhiêu?
 ::key 42
 Hiệu số phần là $7-4=3$, một phần là $18:3=6$, số lớn là $6\times7=42$.
+
+::sa VD
+Tổng số tuổi của bà và chú mèo nhà Vy là $72$. Tuổi chú mèo bằng $\dfrac{1}{11}$ tuổi bà. Hỏi bà bao nhiêu tuổi?
+::key 66
+Coi tuổi chú mèo là $1$ phần thì tuổi bà là $11$ phần, tổng là $12$ phần. Tuổi bà là $72:12\times11=66$ (tuổi).
 :::

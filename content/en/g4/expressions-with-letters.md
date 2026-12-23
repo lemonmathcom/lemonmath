@@ -446,4 +446,9 @@ $9\times5-20=45-20=25$.
 Find the perimeter (in cm) of a rectangle with length $17$ cm and width $13$ cm.
 ::key 60
 $P=(17+13)\times2=30\times2=60$ (cm).
+
+::sa TH
+A swan boat costs $35$ thousand dong per hour to hire, plus $15$ thousand dong for life jackets for the whole trip. The cost for $a$ hours is $35\times a+15$ (thousand dong). When $a=3$, how many thousand dong do you pay?
+::key 120
+Substitute $a=3$ into $35\times a+15$ to get $35\times3+15=105+15=120$ (thousand dong).
 :::

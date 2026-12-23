@@ -97,6 +97,19 @@ $$69\,999+1=70\,000,\qquad 40\,000-1=39\,999.$$
 So the number after $69\,999$ is $70\,000$, and the number before $40\,000$ is $39\,999$.
 :::
 
+:::example Weekend zoo visitors
+On Saturday the zoo has $14\,280$ visitors. On Sunday it has $15\,690$ visitors.
+
+a) Which day is busier?
+
+b) Round the number of visitors each day to the nearest thousand, then estimate the total for the two days.
+
+**Solution.** a) Both numbers have $5$ digits, and both ten-thousands digits are $1$. In the thousands place, $4<5$. So $14\,280<15\,690$, and Sunday is busier.
+
+b) The hundreds digit of $14\,280$ is $2$, so it rounds to $14\,000$. The hundreds digit of $15\,690$ is $6$, so it rounds to $16\,000$. The total is about:
+$$14\,000+16\,000=30\,000\ (\text{visitors}).$$
+:::
+
 :::warning Mistakes to watch out for
 - **Dropping a zero when reading.** **Incorrect** reading $30\,502$ as "thirty thousand, five hundred and twenty". **Why?** That is $30\,520$. **Correction** "thirty thousand, five hundred and two".
 - **Comparing when the numbers of digits differ.** **Incorrect** $9\,999>10\,000$ because $9>1$. **Why?** $10\,000$ has more digits. **Correction** $9\,999<10\,000$.
@@ -372,4 +385,9 @@ The places: ten thousands $7$, thousands $3$, hundreds $4$, tens $5$, ones $6$.
 What is the greatest $4$-digit number with all digits different?
 ::key 9876
 Arrange different digits from biggest to smallest: $9$, $8$, $7$, $6$.
+
+::sa TH
+Hà forgets her locker code at the pool. She only remembers that it has $4$ digits. The thousands digit is $6$ and the hundreds digit is $0$. The tens digit is $2$ more than the thousands digit, and the ones digit is $3$ less than the thousands digit. What is the code?
+::key 6083
+The tens digit is $6+2=8$. The ones digit is $6-3=3$. The code is $6083$.
 :::

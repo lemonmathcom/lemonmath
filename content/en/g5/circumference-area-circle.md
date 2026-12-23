@@ -475,4 +475,9 @@ $C=20\times3.14=62.8$ cm.
 A circle has radius $10$ cm. What is its area in square centimetres?
 ::key 314
 $S=10\times10\times3.14=314\ \text{cm}^2$.
+
+::sa TH
+Tí the mouse runs inside a wheel with a diameter of $20$ cm. Take $\pi$ as $3.14$. How many centimetres does Tí run when the wheel turns once?
+::key 62.8
+The distance in one turn equals the circumference of the wheel: $20\times3.14=62.8$ cm.
 :::

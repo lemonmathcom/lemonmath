@@ -448,5 +448,10 @@ $240\times\dfrac38=90$.
 Viết phân số $\dfrac7{20}$ dưới dạng số thập phân.
 ::key 0,35
 $7:20=0{,}35$.
+
+::sa VD
+Cuốn truyện có $120$ trang. Thứ Hai An đọc $\dfrac{1}{4}$ số trang, thứ Ba đọc $\dfrac{7}{20}$ số trang. Hỏi còn lại bao nhiêu trang chưa đọc?
+::key 48
+Phần chưa đọc là $1-\dfrac{1}{4}-\dfrac{7}{20}=\dfrac{2}{5}$ (cuốn truyện). Số trang chưa đọc là $120\times\dfrac{2}{5}=48$ (trang).
 :::
 

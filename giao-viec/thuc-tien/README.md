@@ -19,3 +19,9 @@ Lớp 6–12 đã làm xong. Lớp 1–5 giao Gemini theo 10 gói (90 bài: 80 c
 - `CHI-DAN.md`: chỉ dẫn cho Gemini. `viec.txt`: việc, bối cảnh, phạm vi từng bài. `bai-mau.txt`: năm bài mẫu (đã nằm trên web).
 - `moc.txt`: số câu, số ví dụ của từng bài lúc giao, để biết bài nào đã nhận.
 - Dựng lại tệp giao sau khi sửa: `python3 tools/qa/thuc_tien.py pack LM-thuc-tien-giao-Gemini.txt`.
+
+## Làm trực tiếp trên Chrome của chủ dự án (23/12/2026)
+
+- Gói 1 đến Gói 9 đã xong (116 mục), bản đã sửa ở `ket-qua/`. Còn Gói 10 (11 mục, lớp 5): `python3 tools/qa/thuc_tien.py con-lai`.
+- Mỗi gói một cuộc trò chuyện mới, đính kèm một tệp chỉ gồm chỉ dẫn và dữ liệu của gói đó, lệnh "Gói N … in toàn bộ trong một khối mã". Mỗi gói mất khoảng 40 giây. Tài khoản miễn phí hết hạn mức sau khoảng 9 gói, vài giờ sau mới dùng lại được.
+- Máy kiểm chỉ bắt lỗi số và khuôn. Đọc tay vẫn phải sửa phần lớn các mục: lời giải vượt phạm vi, phép nhân viết ngược, ví dụ thiếu câu hỏi, chi tiết gượng.

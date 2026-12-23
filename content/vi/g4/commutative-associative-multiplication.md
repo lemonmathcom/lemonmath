@@ -460,4 +460,9 @@ $25\times8\times4=(25\times4)\times8=100\times8=800$.
 Tính nhanh $54\times7+54\times3$.
 ::key 540
 $54\times7+54\times3=54\times(7+3)=54\times10=540$.
+
+::sa TH
+Rạp xiếc có $4$ khu khán đài, mỗi khu có $18$ hàng ghế, mỗi hàng có $25$ ghế. Hỏi rạp xiếc có tất cả bao nhiêu ghế?
+::key 1800
+Số ghế là $4\times18\times25$. Đổi chỗ để ghép $4$ với $25$: $(4\times25)\times18=100\times18=1\,800$ (ghế).
 :::

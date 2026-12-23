@@ -33,6 +33,12 @@ Hai chiếc rời cho biết em viết $2$ ở hàng đơn vị. Bó mới là $
 Đơn vị · $6+8=14$. Viết $4$, nhớ $1$. Chục · $4+0+1=5$. $46+8=54$.
 :::
 
+## Cùng làm 3
+
+:::example Đàn kiến tha được $28$ hạt gạo, rồi tha thêm $6$ hạt nữa về tổ. Đàn kiến tha được bao nhiêu hạt gạo?
+Gộp thêm thì cộng vào. Em tính $28+6$. Đơn vị · $8+6=14$, viết $4$ nhớ $1$. Chục · $2+1=3$. Đàn kiến tha được $34$ hạt gạo.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -112,6 +118,11 @@ $5+8=13$, viết $3$ nhớ $1$; $7+1=8$. Vậy $75+8=83$.
 $38+5=\square$
 ::key 43
 $38+5=43$.
+
+::sa TH
+Tàu lượn trẻ em có $27$ khách, thêm $7$ khách nữa lên tàu. Hỏi trên tàu có tất cả bao nhiêu khách?
+::key 34
+Đơn vị: $7+7=14$, viết $4$ nhớ $1$. Chục: $2+1=3$. Trên tàu có $34$ khách.
 :::
 
 ## Chơi cùng bố mẹ

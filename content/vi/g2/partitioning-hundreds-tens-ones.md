@@ -39,6 +39,12 @@ Các tấm trăm, thanh chục và khối đơn vị trong hình ghép lại th�
 $6$ trăm, $0$ chục, $4$ đơn vị. $604=600+4$.
 :::
 
+## Cùng làm 3
+
+:::example Kho báu cướp biển có $4$ hòm, mỗi hòm $100$ đồng vàng, $5$ túi, mỗi túi $10$ đồng, và $3$ đồng lẻ. Kho báu có tất cả bao nhiêu đồng vàng?
+$4$ hòm là $400$, $5$ túi là $50$, thêm $3$ đồng lẻ. $400+50+3=453$. Kho báu có $453$ đồng vàng.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -118,6 +124,11 @@ $4$ trăm, $9$ chục, $3$ đơn vị là $493$.
 $700+6=\square$
 ::key 706
 $700+6=706$.
+
+::sa TH
+Dũng gom được $2$ thẻ $100$ điểm, $3$ thẻ $10$ điểm và $5$ thẻ $1$ điểm. Hỏi Dũng có tất cả bao nhiêu điểm?
+::key 235
+Cộng các trăm, chục, đơn vị: $200+30+5=235$. Dũng có $235$ điểm.
 :::
 
 ## Chơi cùng bố mẹ

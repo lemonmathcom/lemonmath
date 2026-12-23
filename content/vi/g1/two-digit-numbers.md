@@ -38,6 +38,12 @@ Em đếm được mấy bó chục và mấy que tính lẻ trong hình?
 $5$ chục, $0$ đơn vị. $50=50+0$.
 :::
 
+## Cùng làm 3
+
+:::example Nam xếp trứng được một hộp $1$ chục quả, còn $4$ quả lẻ. Hỏi có tất cả bao nhiêu quả trứng?
+Gộp $1$ chục và $4$ đơn vị được $14$. Có $14$ quả trứng.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -125,6 +131,11 @@ Viết $9$ rồi $0$.
 $10+5=\square$
 ::key 15
 $10+5=15$.
+
+::sa NB
+Na buộc $1$ chục bông hoa thành một bó, còn lại $7$ bông lẻ. Hỏi Na có tất cả bao nhiêu bông hoa?
+::key 17
+$1$ chục và $7$ đơn vị là $17$. Na có $17$ bông hoa.
 :::
 
 ## Chơi cùng bố mẹ

@@ -372,4 +372,9 @@ $5\times4=20$ nên $4\times4=16$.
 Tìm số thích hợp: $\dfrac{15}{20}=\dfrac{?}{4}$.
 ::key 3
 $20:5=4$ nên $15:5=3$.
+
+::sa TH
+An và Bình có hai thanh sô-cô-la giống hệt nhau. An bẻ thanh của mình thành $6$ miếng bằng nhau và ăn $4$ miếng. Bình bẻ thanh của mình thành $12$ miếng bằng nhau. Hỏi Bình cần ăn mấy miếng để phần sô-cô-la hai bạn ăn bằng nhau?
+::key 8
+An đã ăn $\dfrac{4}{6}$ thanh sô-cô-la. Ta có $\dfrac{4}{6}=\dfrac{4\times2}{6\times2}=\dfrac{8}{12}$. Vậy Bình cần ăn $8$ miếng.
 :::

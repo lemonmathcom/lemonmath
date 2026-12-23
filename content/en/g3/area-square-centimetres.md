@@ -152,6 +152,21 @@ $$45-9=36\ (\text{cm}^2).$$
 **Look back.** The area left, $36\ \text{cm}^2$, is less than the area of the sheet, $45\ \text{cm}^2$, so it is sensible. Think about what would be left if Ha cut out a square with sides of $5$ cm.
 :::
 
+:::example Postcard with a photo space
+Hà makes a rectangular postcard $12$ cm long and $8$ cm wide. In the middle, Hà leaves a square space of side $4$ cm to paste a photo. What is the remaining area of the postcard in square centimetres?
+
+**Solution.** The area of the postcard is:
+$$12\times8=96\ (\text{cm}^2).$$
+
+The area of the square photo space is:
+$$4\times4=16\ (\text{cm}^2).$$
+
+The remaining area is:
+$$96-16=80\ (\text{cm}^2).$$
+
+So the remaining area is $80\ \text{cm}^2$.
+:::
+
 :::warning Mistakes to watch out for
 - **Mixing up area and perimeter.** **Incorrect** a rectangle $6$ cm long and $4$ cm wide has area $6+4+6+4=20\ \text{cm}^2$. **Why?** $20$ is the perimeter, the length around the shape. **Correction** $6\times 4=24\ \text{cm}^2$.
 - **Writing the wrong unit for area.** **Incorrect** "Area: $24$ cm". **Why?** Area is measured in square centimetres, not centimetres. **Correction** "Area: $24\ \text{cm}^2$".
@@ -425,6 +440,11 @@ $9\times 4=36\ (\text{cm}^2)$.
 Find the area of a square with sides of $8$ cm (in $\text{cm}^2$).
 ::key 64
 $8\times 8=64\ (\text{cm}^2)$.
+
+::sa TH
+Dũng draws a rectangular notebook label $9$ cm long and $5$ cm wide. What is the area of the label in square centimetres?
+::key 45
+The area of the rectangle is $9\times5=45\ (\text{cm}^2)$. The label area is $45\ \text{cm}^2$.
 :::
 
 ===== HẾT: 16 bài, 32 bản =====

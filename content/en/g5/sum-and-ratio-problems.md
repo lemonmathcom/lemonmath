@@ -613,4 +613,9 @@ The total number of parts is $2+7=9$, one part is $45\div9=5$, and the smaller n
 The difference of two numbers is $18$. The ratio of the smaller number to the larger number is $\dfrac{4}{7}$. What is the larger number?
 ::key 42
 The difference in parts is $7-4=3$, one part is $18\div3=6$, and the larger number is $6\times7=42$.
+
+::sa VD
+The ages of Vy's grandmother and her cat add up to $72$. The cat's age is $\dfrac{1}{11}$ of the grandmother's age. How old is the grandmother?
+::key 66
+If the cat's age is $1$ part, the grandmother's age is $11$ parts, making $12$ parts altogether. The grandmother is $72\div12\times11=66$ years old.
 :::

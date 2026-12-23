@@ -439,4 +439,9 @@ $6$ nghìn, $2$ trăm, $0$ chục, $9$ đơn vị là $6209$.
 Số liền trước của $10\,000$ là số nào?
 ::key 9999
 $10\,000-1=9999$.
+
+::sa TH
+Năm xây ngôi trường của An là một số có bốn chữ số. Chữ số hàng nghìn là $1$, hàng trăm là $9$, hàng chục là $8$, hàng đơn vị là $5$. Hỏi trường được xây năm nào?
+::key 1985
+Viết các chữ số từ trái sang phải: $1$, $9$, $8$, $5$. Trường được xây năm $1985$.
 :::

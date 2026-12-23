@@ -439,4 +439,9 @@ $6$ thousands, $2$ hundreds, $0$ tens, $9$ ones is $6209$.
 What is the number before $10\,000$?
 ::key 9999
 $10\,000-1=9999$.
+
+::sa TH
+The year An's school was built is a four-digit number. The thousands digit is $1$, the hundreds digit is $9$, the tens digit is $8$ and the ones digit is $5$. In what year was the school built?
+::key 1985
+Write the digits from left to right: $1$, $9$, $8$, $5$. The school was built in $1985$.
 :::

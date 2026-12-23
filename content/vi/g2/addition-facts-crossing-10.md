@@ -47,6 +47,12 @@ Tách $6=1+5$. $9+1=10$. $10+5=15$. $9+6=15$.
 Tách $5=2+3$. $8+2=10$. $10+3=13$. $8+5=13$.
 :::
 
+## Cùng làm 3
+
+:::example Trong vườn có $8$ chú đom đóm nhấp nháy. Thêm $5$ chú đom đóm nữa bay tới. Hỏi có tất cả bao nhiêu chú đom đóm?
+Bay tới thêm thì em cộng. Tách $5$ thành $2$ và $3$ để gộp với $8$ thành $10$. Cộng tiếp $3$ được $13$. Có tất cả $13$ chú đom đóm.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -121,6 +127,11 @@ $9+7=9+1+6=10+6=16$.
 Tính $9+8$.
 ::key 17
 $9+8=9+1+7=10+7=17$.
+
+::sa TH
+Đội bóng lớp 2A ghi $7$ bàn ở trận đầu và $7$ bàn ở trận sau, cả lớp reo vang. Hỏi đội ghi được tất cả bao nhiêu bàn thắng?
+::key 14
+Tách $7$ thành $3$ và $4$. Gộp $7$ với $3$ được $10$, cộng thêm $4$ được $14$. Đội ghi được $14$ bàn thắng.
 :::
 
 ## Chơi cùng bố mẹ

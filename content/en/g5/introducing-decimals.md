@@ -499,4 +499,9 @@ They are $2.4$; $2.5$; $2.6$; $2.7$.
 Find the missing number: $\dfrac{3}{4}=\dfrac{?}{100}$.
 ::key 75
 $\dfrac{3\times25}{4\times25}=\dfrac{75}{100}$.
+
+::sa NB
+In a long jump contest, Chi jumps $2.3$ m, Dũng jumps $2.45$ m and Nam jumps $2.18$ m. How many metres is the longest jump?
+::key 2.45
+Compare the numbers: $2.45>2.3>2.18$. Dũng jumps the farthest, $2.45$ m.
 :::

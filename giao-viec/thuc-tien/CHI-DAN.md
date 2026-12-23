@@ -41,7 +41,9 @@ Không được bỏ dở gói. Không viết "tương tự", "…" hay "(các m
 
 **Toán**
 
-- Chỉ dùng kiến thức của chính bài đó và các lớp trước. Dòng "Phạm vi" là giới hạn cứng.
+- Chỉ dùng kiến thức của chính bài đó và các lớp trước. Dòng "Phạm vi" là giới hạn cứng. Lời giải cũng vậy: bài chưa dạy phép trừ thì lời giải đếm hoặc tách số, không viết phép trừ.
+- Phép nhân viết số trong mỗi nhóm trước, số nhóm sau: $7$ đôi đũa, mỗi đôi $2$ chiếc là $2\times7=14$.
+- VIDU của lớp 3, 4, 5 có đề nêu rõ câu hỏi rồi mới đến lời giải. Không thêm con vật hay chi tiết vui chẳng liên quan đến bài toán.
 - Bối cảnh phải cần đến phép toán của bài. Bỏ câu chuyện đi mà bài toán không đổi gì thì câu chuyện ấy chưa đạt.
 - Số liệu phải có thật được ngoài đời: một em bé không ăn $48$ cái bánh, một chiếc xe buýt không chở $900$ khách.
 - Mỗi CAU chỉ hỏi **một** điều và có **một** đáp số duy nhất. Đáp số là một số, viết trong tối đa 4 kí tự, tính cả dấu phẩy: `8`, `125`, `1,5`, `0,25`. Số lớn thì đổi đơn vị trong câu hỏi, ví dụ "bao nhiêu nghìn đồng".

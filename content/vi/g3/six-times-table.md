@@ -60,6 +60,10 @@ Giờ mẹ có $24$ quả trứng và xếp mỗi hộp $6$ quả. Em thử tín
 Vậy $24:6=4$. Mẹ cần $4$ hộp.
 :::
 
+:::example Đàn kiến có $8$ con đang khiêng vụn bánh. Mỗi con kiến có $6$ cái chân. Hỏi cả đàn kiến có tất cả bao nhiêu cái chân?
+Mỗi con kiến có $6$ chân nên $8$ con có $6$ chân được lấy $8$ lần. Em tính $6\times8=48$. Cả đàn kiến có tất cả $48$ cái chân.
+:::
+
 :::warning Những lỗi em hay gặp
 - Viết $6\times3=9$. Đó là $6+3$. Đúng là $6\times3=18$.
 - Quên tên đơn vị. Em nhớ viết "$4$ hộp", không chỉ viết "$4$".

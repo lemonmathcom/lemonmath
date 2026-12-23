@@ -53,6 +53,12 @@ $2$ tens make $20$. Read it as twenty.
 $3$ hundreds make $300$. Read it as three hundred.
 :::
 
+## Try together 3
+
+:::example Khoa has $4$ boxes of craft sticks, with one hundred sticks in each box. How many sticks does Khoa have altogether?
+$4$ boxes make $4$ hundreds, which we write as $400$. Khoa has $400$ sticks altogether.
+:::
+
 ## Your turn
 
 :::exercise
@@ -132,6 +138,11 @@ $7$ tens is $7$ followed by a $0$.
 $200+100=\square$
 ::key 300
 $200+100=300$.
+
+::sa TH
+Vy buys $6$ packs of name labels, with ten labels in each pack. How many labels does Vy have altogether?
+::key 60
+$6$ packs make $6$ tens, which we write as $60$. Vy has $60$ labels.
 :::
 
 ## Play with your family

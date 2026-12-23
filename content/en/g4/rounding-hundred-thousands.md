@@ -152,6 +152,19 @@ So the $5$ numbers are $99\,999$; $100\,000$; $100\,001$; $100\,002$; $100\,003$
 
 **Connection.** The sequence of natural numbers contains all the numbers you have used to count, read, write and compare. Rounding is a way of choosing the nearest round number in this sequence.
 
+:::example Football season attendance
+In the first half of the season, the stadium has $248\,600$ fans. In the second half, it has $362\,400$ fans. Round each number to the nearest hundred thousand, then estimate the total for the whole season.
+
+**Solution.** The ten-thousands digit of $248\,600$ is $4$, which is less than $5$, so round down to $200\,000$.
+
+The ten-thousands digit of $362\,400$ is $6$, which is more than $5$, so round up to $400\,000$.
+
+The total for the whole season is about:
+$$200\,000+400\,000=600\,000\ (\text{fans}).$$
+
+So there are about $600\,000$ fans in the whole season.
+:::
+
 :::warning Mistakes to watch out for
 - **Looking at the wrong digit.** **Incorrect** rounding $2\,467\,891$ to the nearest hundred thousand gives $2\,400\,000$. **Why?** The hundred-thousands digit $4$ was looked at, but the ten-thousands digit $6$ should be looked at. **Correction** $2\,500\,000$.
 - **Forgetting to change the digits on the right to $0$.** **Incorrect** rounding $468\,395$ to the nearest ten thousand gives $470\,395$. **Why?** The digits to the right of the rounding place must become $0$. **Correction** $470\,000$.
@@ -485,4 +498,9 @@ The ten-thousands digit is $4<5$, so keep the digit $7$, giving $700\,000$.
 How many digits $0$ does the number after $4\,999\,999$ have?
 ::key 6
 The number after is $5\,000\,000$, which has six digits $0$.
+
+::sa TH
+A children's song has $1\,260\,000$ plays. Lan rounds this to the nearest hundred thousand and writes on the class wall newspaper: "About … hundred thousand plays". What number goes in the gap?
+::key 13
+The ten-thousands digit is $6$, so round up to $1\,300\,000$. This is $13$ hundred thousands. The missing number is $13$.
 :::

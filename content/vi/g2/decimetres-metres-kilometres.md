@@ -117,6 +117,11 @@ $5\times10=50$ (dm).
 $60$ dm bằng bao nhiêu mét?
 ::key 6
 $60$ dm có $6$ nhóm $10$ dm, tức $6$ m.
+
+::sa TH
+Bà đan cho chú hươu cao cổ một chiếc khăn len dài $4$ m. Hỏi chiếc khăn dài bao nhiêu đề-xi-mét?
+::key 40
+$1$ m bằng $10$ dm nên $4$ m bằng $40$ dm. Chiếc khăn dài $40$ dm.
 :::
 
 ## Chơi cùng bố mẹ

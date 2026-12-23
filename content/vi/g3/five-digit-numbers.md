@@ -445,4 +445,9 @@ $100\,000$ gồm chữ số $1$ và năm chữ số $0$.
 Tính tổng các chữ số của số liền trước của $40\,000$.
 ::key 39
 Số liền trước của $40\,000$ là $39\,999$. Tổng các chữ số là $3+9+9+9+9=39$.
+
+::sa TH
+Phim ngắn của lớp Minh đã có $9\,250$ lượt xem. Lớp muốn đạt mốc $10\,000$ lượt xem. Hỏi phim còn thiếu bao nhiêu lượt xem?
+::key 750
+Số lượt xem còn thiếu là $10\,000-9\,250=750$ (lượt). Phim còn thiếu $750$ lượt xem.
 :::

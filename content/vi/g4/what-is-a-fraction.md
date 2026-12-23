@@ -375,4 +375,9 @@ $12-5=7$ phần.
 Phân số $\dfrac{3}{8}$ có mẫu số là bao nhiêu?
 ::key 8
 Mẫu số là số ở dưới, $8$.
+
+::sa NB
+Tấm thảm được chia thành $12$ ô bằng nhau, trong đó có $5$ ô màu xanh. Viết phân số chỉ phần màu xanh của tấm thảm. Hỏi tử số của phân số đó là mấy?
+::key 5
+Phần màu xanh là $\dfrac{5}{12}$ tấm thảm. Tử số là số ô màu xanh, tức là $5$.
 :::

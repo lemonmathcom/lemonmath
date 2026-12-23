@@ -39,6 +39,12 @@ Read it as three hundred forty-five. $345=300+40+5$.
 $4$ hundreds, $0$ tens, $6$ ones. $406=400+6$.
 :::
 
+## Try together 3
+
+:::example The number on Mum's parking ticket has $2$ hundreds, $5$ tens and $4$ ones. What number is it?
+Write the hundreds, tens and ones digits in order: $2$, $5$, $4$. The number is $254$. We read it as two hundred and fifty-four.
+:::
+
 ## Your turn
 
 :::exercise
@@ -119,6 +125,11 @@ The number $982$ has $9$ hundreds, $8$ tens and $2$ ones.
 $400+20+3=\square$
 ::key 423
 $400+20+3=423$.
+
+::sa NB
+An's new friend sets a riddle: "My house number has $3$ hundreds, $0$ tens and $7$ ones." What is the friend's house number?
+::key 307
+Write the hundreds, tens and ones digits in order: $3$, $0$, $7$. The friend's house number is $307$.
 :::
 
 ## Play with your family

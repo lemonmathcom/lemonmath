@@ -141,6 +141,11 @@ $13-2=11$ (bông).
 $14-4=\square$
 ::key 10
 $14-4=10$.
+
+::sa VD
+Trong trò chơi ném vòng, Khoa được $11$ điểm. Linh được nhiều hơn Khoa $6$ điểm. Hỏi Linh được bao nhiêu điểm?
+::key 17
+Nhiều hơn thì dùng phép cộng. Ta có $11+6=17$. Linh được $17$ điểm.
 :::
 
 ## Chơi cùng bố mẹ

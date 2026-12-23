@@ -456,4 +456,9 @@ $9\times100=900$.
 Đổi $2\,400\ \text{cm}^2$ ra $\text{dm}^2$.
 ::key 24
 $2\,400:100=24$.
+
+::sa TH
+Mai dán giấy màu kín một mặt bàn có diện tích $2\ \text{m}^2$. Hỏi Mai cần bao nhiêu đề-xi-mét vuông giấy màu?
+::key 200
+Ta có $1\ \text{m}^2=100\ \text{dm}^2$. Vậy $2\ \text{m}^2=200\ \text{dm}^2$. Mai cần $200\ \text{dm}^2$ giấy màu.
 :::

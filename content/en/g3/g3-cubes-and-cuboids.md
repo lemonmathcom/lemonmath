@@ -372,4 +372,9 @@ A cube has $8$ vertices.
 Small cubes are stacked in $3$ layers with $9$ cubes in each layer. How many cubes are there altogether?
 ::key 27
 $9\times3=27$ (cubes).
+
+::sa VD
+Bình makes $5$ cube-shaped lantern frames from bamboo sticks, one stick for each edge. He already has $52$ sticks. How many more sticks does he need?
+::key 8
+A cube has $12$ edges, so each frame needs $12$ sticks. Five frames need $12\times5=60$ sticks. Bình needs $60-52=8$ more sticks.
 :::

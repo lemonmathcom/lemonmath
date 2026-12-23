@@ -152,6 +152,21 @@ $$45-9=36\ (\text{cm}^2).$$
 **Nhìn lại.** Diện tích còn lại $36\ \text{cm}^2$ bé hơn diện tích tờ giấy $45\ \text{cm}^2$, nên hợp lí. Em thử nghĩ xem nếu cắt bỏ hình vuông cạnh $5$ cm thì còn lại bao nhiêu.
 :::
 
+:::example Bưu thiếp chừa ô dán ảnh
+Hà làm một tấm bưu thiếp hình chữ nhật dài $12$ cm, rộng $8$ cm. Ở giữa, Hà chừa một ô vuông cạnh $4$ cm để dán ảnh. Hỏi phần diện tích còn lại của bưu thiếp là bao nhiêu xăng-ti-mét vuông?
+
+**Lời giải.** Diện tích tấm bưu thiếp là:
+$$12\times8=96\ (\text{cm}^2).$$
+
+Diện tích ô vuông dán ảnh là:
+$$4\times4=16\ (\text{cm}^2).$$
+
+Phần diện tích còn lại là:
+$$96-16=80\ (\text{cm}^2).$$
+
+Vậy phần diện tích còn lại là $80\ \text{cm}^2$.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Nhầm diện tích với chu vi.** **Dòng sai** hình chữ nhật dài $6$ cm, rộng $4$ cm có diện tích $6+4+6+4=20\ \text{cm}^2$. **Vì sao?** $20$ là chu vi, đo độ dài xung quanh hình. **Sửa lại** $6\times 4=24\ \text{cm}^2$.
 - **Viết sai đơn vị của diện tích.** **Dòng sai** "Diện tích: $24$ cm". **Vì sao?** Diện tích đo bằng xăng-ti-mét vuông, không phải xăng-ti-mét. **Sửa lại** "Diện tích: $24\ \text{cm}^2$".
@@ -425,4 +440,9 @@ $9\times 4=36\ (\text{cm}^2)$.
 Tính diện tích hình vuông cạnh $8$ cm (đơn vị $\text{cm}^2$).
 ::key 64
 $8\times 8=64\ (\text{cm}^2)$.
+
+::sa TH
+Dũng tự vẽ một nhãn vở hình chữ nhật dài $9$ cm và rộng $5$ cm. Hỏi diện tích nhãn vở bằng bao nhiêu xăng-ti-mét vuông?
+::key 45
+Diện tích hình chữ nhật là $9\times5=45\ (\text{cm}^2)$. Diện tích nhãn vở là $45\ \text{cm}^2$.
 :::

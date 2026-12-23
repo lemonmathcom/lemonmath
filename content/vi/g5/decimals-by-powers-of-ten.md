@@ -491,4 +491,9 @@ Chuyển dấu phẩy sang phải ba chữ số: $0{,}082\times1000=82$.
 Tính $3{,}6:0{,}01$.
 ::key 360
 Chia cho $0{,}01$ là nhân với $100$: $3{,}6\times100=360$.
+
+::sa TH
+Mỗi tờ giấy vở dày $0{,}009$ cm. Hỏi một chồng $100$ tờ giấy như thế dày bao nhiêu xăng-ti-mét?
+::key 0,9
+Nhân với $100$ thì chuyển dấu phẩy sang phải hai chữ số: $0{,}009\times100=0{,}9$. Chồng giấy dày $0{,}9$ cm.
 :::

@@ -117,6 +117,11 @@ $5\times10=50$ (dm).
 How many metres are $60$ dm?
 ::key 6
 $60$ dm has $6$ groups of $10$ dm, which is $6$ m.
+
+::sa TH
+Grandma knits a woollen scarf $4$ m long for a giraffe. How many decimetres long is the scarf?
+::key 40
+$1$ m equals $10$ dm, so $4$ m equals $40$ dm. The scarf is $40$ dm long.
 :::
 
 ## Play with your family

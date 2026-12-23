@@ -1,0 +1,89 @@
+### CAU g5/area-of-a-triangle
+MUC: TH
+DAP_SO: 24
+PHEP_TINH: 8*6/2
+DE_VI: Cánh buồm trên chiếc thuyền đồ chơi của Lan có dạng hình tam giác, đáy $8$ cm, chiều cao $6$ cm. Hỏi diện tích cánh buồm là bao nhiêu xăng-ti-mét vuông?
+GIAI_VI: Diện tích cánh buồm là $8\times6:2=24\ (\text{cm}^2)$.
+DE_EN: The sail on Lan's toy boat is a triangle with base $8$ cm and height $6$ cm. What is the area of the sail in square centimetres?
+GIAI_EN: The area of the sail is $8\times6\div2=24\ (\text{cm}^2)$.
+### HET
+
+### CAU g5/circumference-area-circle
+MUC: TH
+DAP_SO: 62.8
+PHEP_TINH: 20*3.14
+DE_VI: Chú chuột Tí chạy trong bánh xe quay có đường kính $20$ cm. Lấy $\pi$ là $3{,}14$. Hỏi bánh xe quay một vòng thì chú chuột chạy được bao nhiêu xăng-ti-mét?
+GIAI_VI: Quãng đường một vòng bằng chu vi bánh xe: $20\times3{,}14=62{,}8$ (cm).
+DE_EN: Tí the mouse runs inside a wheel with a diameter of $20$ cm. Take $\pi$ as $3.14$. How many centimetres does Tí run when the wheel turns once?
+GIAI_EN: The distance in one turn equals the circumference of the wheel: $20\times3.14=62.8$ cm.
+### HET
+
+### CAU g5/decimals-by-powers-of-ten
+MUC: TH
+DAP_SO: 0.9
+PHEP_TINH: 0.009*100
+DE_VI: Mỗi tờ giấy vở dày $0{,}009$ cm. Hỏi một chồng $100$ tờ giấy như thế dày bao nhiêu xăng-ti-mét?
+GIAI_VI: Nhân với $100$ thì chuyển dấu phẩy sang phải hai chữ số: $0{,}009\times100=0{,}9$. Chồng giấy dày $0{,}9$ cm.
+DE_EN: Each sheet of notebook paper is $0.009$ cm thick. How many centimetres thick is a stack of $100$ sheets?
+GIAI_EN: To multiply by $100$, move the decimal point two places to the right: $0.009\times100=0.9$. The stack is $0.9$ cm thick.
+### HET
+
+### CAU g5/dividing-decimals
+MUC: TH
+DAP_SO: 0.3
+PHEP_TINH: 1.8/6
+DE_VI: Hà rót đều $1{,}8$ lít nước ép vào $6$ cốc. Hỏi mỗi cốc có bao nhiêu lít nước ép?
+GIAI_VI: Mỗi cốc có $1{,}8:6=0{,}3$ (lít nước ép).
+DE_EN: Hà pours $1.8$ litres of juice equally into $6$ cups. How many litres of juice are in each cup?
+GIAI_EN: Each cup has $1.8\div6=0.3$ litres of juice.
+### HET
+
+### CAU g5/g5-review-geometry-measures
+MUC: TH
+DAP_SO: 36
+PHEP_TINH: 6*3*2
+DE_VI: Bể cá của Minh có dạng hình hộp chữ nhật, dài $6$ dm, rộng $3$ dm, cao $2$ dm. Hỏi cần đổ bao nhiêu lít nước thì đầy bể?
+GIAI_VI: Thể tích bể cá là $6\times3\times2=36\ (\text{dm}^3)$. Vì $1\ \text{dm}^3=1$ lít nên cần $36$ lít nước.
+DE_EN: Minh's fish tank is a cuboid $6$ dm long, $3$ dm wide and $2$ dm high. How many litres of water are needed to fill it?
+GIAI_EN: The volume of the tank is $6\times3\times2=36\ (\text{dm}^3)$. Since $1\ \text{dm}^3=1$ litre, it needs $36$ litres of water.
+### HET
+
+### CAU g5/g5-review-numbers-fractions
+MUC: VD
+DAP_SO: 48
+PHEP_TINH: 120*(1-1/4-7/20)
+DE_VI: Cuốn truyện có $120$ trang. Thứ Hai An đọc $\dfrac{1}{4}$ số trang, thứ Ba đọc $\dfrac{7}{20}$ số trang. Hỏi còn lại bao nhiêu trang chưa đọc?
+GIAI_VI: Phần chưa đọc là $1-\dfrac{1}{4}-\dfrac{7}{20}=\dfrac{2}{5}$ (cuốn truyện). Số trang chưa đọc là $120\times\dfrac{2}{5}=48$ (trang).
+DE_EN: A storybook has $120$ pages. An reads $\dfrac{1}{4}$ of the pages on Monday and $\dfrac{7}{20}$ of the pages on Tuesday. How many pages are left to read?
+GIAI_EN: The fraction left is $1-\dfrac{1}{4}-\dfrac{7}{20}=\dfrac{2}{5}$ of the book. The number of pages left is $120\times\dfrac{2}{5}=48$.
+### HET
+
+### CAU g5/introducing-decimals
+MUC: NB
+DAP_SO: 2.45
+PHEP_TINH: max(2.3,2.45,2.18)
+DE_VI: Trong hội thi nhảy xa, Chi nhảy được $2{,}3$ m, Dũng nhảy được $2{,}45$ m, Nam nhảy được $2{,}18$ m. Hỏi bạn nhảy xa nhất nhảy được bao nhiêu mét?
+GIAI_VI: So sánh các số: $2{,}45>2{,}3>2{,}18$. Dũng nhảy xa nhất, được $2{,}45$ m.
+DE_EN: In a long jump contest, Chi jumps $2.3$ m, Dũng jumps $2.45$ m and Nam jumps $2.18$ m. How many metres is the longest jump?
+GIAI_EN: Compare the numbers: $2.45>2.3>2.18$. Dũng jumps the farthest, $2.45$ m.
+### HET
+
+### CAU g5/ratios-and-percentages
+MUC: TH
+DAP_SO: 75
+PHEP_TINH: 15/20*100
+DE_VI: Khoa ném bóng rổ $20$ lần, vào rổ $15$ lần. Hỏi số lần ném vào rổ chiếm bao nhiêu phần trăm tổng số lần ném?
+GIAI_VI: Tỉ số phần trăm là $15:20=0{,}75=75\%$. Số lần ném vào rổ chiếm $75\%$.
+DE_EN: Khoa takes $20$ shots at the basket and scores $15$ times. What percentage of his shots go in?
+GIAI_EN: The percentage is $15\div20=0.75=75\%$. So $75\%$ of his shots go in.
+### HET
+
+### CAU g5/sum-and-ratio-problems
+MUC: VD
+DAP_SO: 66
+PHEP_TINH: 72/(11+1)*11
+DE_VI: Tổng số tuổi của bà và chú mèo nhà Vy là $72$. Tuổi chú mèo bằng $\dfrac{1}{11}$ tuổi bà. Hỏi bà bao nhiêu tuổi?
+GIAI_VI: Coi tuổi chú mèo là $1$ phần thì tuổi bà là $11$ phần, tổng là $12$ phần. Tuổi bà là $72:12\times11=66$ (tuổi).
+DE_EN: The ages of Vy's grandmother and her cat add up to $72$. The cat's age is $\dfrac{1}{11}$ of the grandmother's age. How old is the grandmother?
+GIAI_EN: If the cat's age is $1$ part, the grandmother's age is $11$ parts, making $12$ parts altogether. The grandmother is $72\div12\times11=66$ years old.
+### HET

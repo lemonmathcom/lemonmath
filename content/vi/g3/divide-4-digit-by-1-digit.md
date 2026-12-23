@@ -461,4 +461,9 @@ $8:8=1$; $0:8=0$, viết $0$; $9:8=1$ (dư $1$); $16:8=2$. Vậy $8\,096:8=1\,01
 Tìm số dư của phép chia $6\,500:7$.
 ::key 4
 $6\,500:7=928$ (dư $4$), vì $928\times7=6\,496$ và $6\,500-6\,496=4$.
+
+::sa TH
+Lan chia đều $2\,408$ hạt hướng dương vào $4$ gói để trồng. Hỏi mỗi gói có bao nhiêu hạt hướng dương?
+::key 602
+Chia từ trái sang phải: $2\,408:4=602$ (hạt). Mỗi gói có $602$ hạt hướng dương.
 :::

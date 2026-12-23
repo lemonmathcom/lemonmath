@@ -499,4 +499,9 @@ Có bao nhiêu số thập phân có một chữ số ở phần thập phân, l
 Số?  $\dfrac{3}{4}=\dfrac{?}{100}$.
 ::key 75
 $\dfrac{3\times25}{4\times25}=\dfrac{75}{100}$.
+
+::sa NB
+Trong hội thi nhảy xa, Chi nhảy được $2{,}3$ m, Dũng nhảy được $2{,}45$ m, Nam nhảy được $2{,}18$ m. Hỏi bạn nhảy xa nhất nhảy được bao nhiêu mét?
+::key 2,45
+So sánh các số: $2{,}45>2{,}3>2{,}18$. Dũng nhảy xa nhất, được $2{,}45$ m.
 :::

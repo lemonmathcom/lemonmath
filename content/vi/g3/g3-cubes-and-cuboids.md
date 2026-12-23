@@ -372,4 +372,9 @@ Khối lập phương có $8$ đỉnh.
 Xếp các khối lập phương nhỏ thành $3$ lớp, mỗi lớp $9$ khối. Có tất cả bao nhiêu khối?
 ::key 27
 $9\times3=27$ (khối).
+
+::sa VD
+Bình làm $5$ khung đèn lồng hình lập phương bằng que tre, mỗi cạnh một que. Bình đã có $52$ que. Hỏi Bình cần thêm bao nhiêu que nữa?
+::key 8
+Khối lập phương có $12$ cạnh nên mỗi khung cần $12$ que. Năm khung cần $12\times5=60$ (que). Bình cần thêm $60-52=8$ (que).
 :::

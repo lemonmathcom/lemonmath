@@ -51,6 +51,12 @@ Em nhận ra điều gì?
 Đếm lùi $3$ từ $8$. $8-3=5$.
 :::
 
+## Cùng làm 3
+
+:::example Dây phơi của Minh có $8$ chiếc tất. Gió thổi bay $3$ chiếc. Hỏi còn mấy chiếc tất trên dây?
+Bị gió thổi bay thì bớt đi. Em tính $8-3=5$. Còn $5$ chiếc tất trên dây.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -133,6 +139,11 @@ Từ $8$ đếm lùi $3$ số: bảy, sáu, năm.
 Tính $10-10$.
 ::key 0
 Bớt hết cả nhóm thì không còn gì.
+
+::sa TH
+Chú khỉ có $9$ quả chuối. Chú ăn $4$ quả. Hỏi chú khỉ còn mấy quả chuối?
+::key 5
+Bớt đi thì dùng phép trừ. Ta có $9-4=5$. Chú khỉ còn $5$ quả chuối.
 :::
 
 ## Chơi cùng bố mẹ

@@ -37,6 +37,12 @@ $1$ ten makes $10$. Read it as ten.
 Ten tens make one hundred. $100$.
 :::
 
+## Try together 3
+
+:::example Chi ties roses into $6$ bunches, with ten roses in each bunch. How many roses does Chi have?
+$6$ bunches make $6$ tens. $6$ tens is $60$. Chi has $60$ roses.
+:::
+
 ## Your turn
 
 :::exercise
@@ -117,6 +123,11 @@ $1$ thousand is made of $10$ hundreds.
 $10\times 10=\square$
 ::key 100
 $10\times 10=100$.
+
+::sa TH
+A carton holds $4$ boxes of pens, with $100$ pens in each box. How many pens are in the carton altogether?
+::key 400
+Each box is one hundred pens. $4$ boxes make $4$ hundreds, written as $400$. There are $400$ pens.
 :::
 
 ## Play with your family

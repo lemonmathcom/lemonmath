@@ -530,4 +530,9 @@ $9:12=0{,}75=75\%$.
 Tìm số biết $40\%$ của nó là $18$.
 ::key 45
 $18:40\times100=45$.
+
+::sa TH
+Khoa ném bóng rổ $20$ lần, vào rổ $15$ lần. Hỏi số lần ném vào rổ chiếm bao nhiêu phần trăm tổng số lần ném?
+::key 75
+Tỉ số phần trăm là $15:20=0{,}75=75\%$. Số lần ném vào rổ chiếm $75\%$.
 :::

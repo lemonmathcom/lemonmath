@@ -38,6 +38,14 @@ Ones · $4+5=9$. Tens · $2+5=7$. Hundreds · $3+1=4$. $324+155=479$.
 Ones · $8+4=12$. Write $2$ and carry $1$. Tens · $6+2+1=9$. Hundreds · $3+1=4$. $368+124=492$.
 :::
 
+## Try together 3
+
+:::example Bi and Vy collect bottle caps for a mosaic
+Bi collects $165$ bottle caps and Vy collects $224$ bottle caps for a mosaic. How many bottle caps do they collect altogether?
+
+**Solution.** Combining both amounts means adding $165+224$. Ones · $5+4=9$. Tens · $6+2=8$. Hundreds · $1+2=3$. So they collect $389$ bottle caps altogether.
+:::
+
 ## Your turn
 
 :::exercise
@@ -118,6 +126,11 @@ $8+5=13$, write $3$ and regroup $1$; $6+7+1=14$, write $4$ and regroup $1$; $4+2
 $348+225=\square$
 ::key 573
 $348+225=573$.
+
+::sa TH
+The morning cartoon show has $238$ viewers, and the afternoon show has $114$ viewers. How many viewers are there in both shows?
+::key 352
+Add from right to left. Ones: $8+4=12$, write $2$ and carry $1$. Tens: $3+1+1=5$. Hundreds: $2+1=3$. There are $352$ viewers in both shows.
 :::
 
 ## Play with your family

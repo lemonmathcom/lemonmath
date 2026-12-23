@@ -1,0 +1,153 @@
+### CAU g1/numbers-6-to-10
+MUC: NB
+DAP_SO: 8
+PHEP_TINH: 7+1
+DE_VI: Trên bánh sinh nhật của An có $7$ cây nến. Mẹ cắm thêm $1$ cây nến nữa. Hỏi có tất cả mấy cây nến?
+GIAI_VI: Đếm tiếp sau $7$ là $8$. Có $8$ cây nến.
+DE_EN: There are $7$ candles on An's birthday cake. Mum puts $1$ more candle on it. How many candles are there altogether?
+GIAI_EN: Count on one from $7$ to get $8$. There are $8$ candles.
+### HET
+
+### CAU g1/squares-circles-triangles-rectangles
+MUC: NB
+DAP_SO: 3
+PHEP_TINH: 2+1
+DE_VI: Chú rô-bốt của Bình ghép từ các miếng bìa: $2$ bánh xe hình tròn, $1$ mắt hình tròn và $1$ thân hình chữ nhật. Hỏi chú rô-bốt có mấy hình tròn?
+GIAI_VI: Đếm các miếng hình tròn: hai bánh xe và một mắt. Một, hai, ba. Có $3$ hình tròn.
+DE_EN: Bình's robot is made from card shapes: $2$ round wheels, $1$ round eye and $1$ rectangular body. How many circles does the robot have?
+GIAI_EN: Count the circles: two wheels and one eye. One, two, three. There are $3$ circles.
+### HET
+
+### CAU g1/subtract-1-digit-from-2-digit
+MUC: TH
+DAP_SO: 22
+PHEP_TINH: 28-6
+DE_VI: Đàn vịt nhà Chi có $28$ con đang bơi dưới ao. $6$ con lạch bạch lên bờ. Hỏi còn mấy con vịt dưới ao?
+GIAI_VI: Bớt ở hàng đơn vị: $8-6=2$, giữ nguyên $2$ chục. Vậy $28-6=22$. Còn $22$ con vịt.
+DE_EN: Chi's family has $28$ ducks swimming on the pond. $6$ of them waddle onto the bank. How many ducks are left on the pond?
+GIAI_EN: Subtract the ones: $8-6=2$, keep $2$ tens. So $28-6=22$. There are $22$ ducks left.
+### HET
+
+### VIDU g1/subtract-1-digit-from-2-digit
+PHEP_TINH: 19-7==12
+TEN_VI: Hộp bánh quy của Dũng có $19$ chiếc. Cả nhà ăn $7$ chiếc. Hỏi còn mấy chiếc bánh quy?
+TEN_EN: Dũng's tin has $19$ biscuits. The family eats $7$ biscuits. How many biscuits are left?
+NOI_DUNG_VI:
+Ăn bớt đi thì em làm phép trừ $19-7$. Đơn vị · $9-7=2$. Chục · giữ nguyên $1$. Còn $12$ chiếc bánh quy.
+NOI_DUNG_EN:
+Eating some means subtracting, so work out $19-7$. Ones · $9-7=2$. Tens · keep $1$. There are $12$ biscuits left.
+### HET
+
+### CAU g1/subtract-2-digit-numbers
+MUC: TH
+DAP_SO: 32
+PHEP_TINH: 47-15
+DE_VI: Xe buýt chở $47$ hành khách. Đến bến, có $15$ hành khách xuống xe. Hỏi trên xe còn bao nhiêu hành khách?
+GIAI_VI: Trừ đơn vị: $7-5=2$. Trừ chục: $4-1=3$. Vậy $47-15=32$. Trên xe còn $32$ hành khách.
+DE_EN: A bus carries $47$ passengers. At the stop, $15$ passengers get off. How many passengers are left on the bus?
+GIAI_EN: Subtract the ones: $7-5=2$. Subtract the tens: $4-1=3$. So $47-15=32$. There are $32$ passengers left.
+### HET
+
+### VIDU g1/subtract-2-digit-numbers
+PHEP_TINH: 58-24==34
+TEN_VI: Cuốn truyện tranh của Lan có $58$ trang. Lan đã đọc $24$ trang. Hỏi còn mấy trang chưa đọc?
+TEN_EN: Lan's comic book has $58$ pages. Lan has read $24$ pages. How many pages are not read yet?
+NOI_DUNG_VI:
+Tìm số trang chưa đọc thì em tính $58-24$. Đơn vị · $8-4=4$. Chục · $5-2=3$. Còn $34$ trang chưa đọc.
+NOI_DUNG_EN:
+To find the unread pages, work out $58-24$. Ones · $8-4=4$. Tens · $5-2=3$. There are $34$ pages not read yet.
+### HET
+
+### CAU g1/subtraction-within-10
+MUC: TH
+DAP_SO: 5
+PHEP_TINH: 9-4
+DE_VI: Chú khỉ có $9$ quả chuối. Chú ăn $4$ quả. Hỏi chú khỉ còn mấy quả chuối?
+GIAI_VI: Bớt đi thì dùng phép trừ. Ta có $9-4=5$. Chú khỉ còn $5$ quả chuối.
+DE_EN: A monkey has $9$ bananas. It eats $4$ bananas. How many bananas does the monkey have left?
+GIAI_EN: Taking away means subtracting. We have $9-4=5$. The monkey has $5$ bananas left.
+### HET
+
+### VIDU g1/subtraction-within-10
+PHEP_TINH: 8-3==5
+TEN_VI: Dây phơi của Minh có $8$ chiếc tất. Gió thổi bay $3$ chiếc. Hỏi còn mấy chiếc tất trên dây?
+TEN_EN: Minh's washing line has $8$ socks. The wind blows $3$ socks away. How many socks are left on the line?
+NOI_DUNG_VI:
+Bị gió thổi bay thì bớt đi. Em tính $8-3=5$. Còn $5$ chiếc tất trên dây.
+NOI_DUNG_EN:
+Blown away means fewer left. Work out $8-3=5$. There are $5$ socks left on the line.
+### HET
+
+### CAU g1/two-digit-numbers
+MUC: NB
+DAP_SO: 17
+PHEP_TINH: 10+7
+DE_VI: Na buộc $1$ chục bông hoa thành một bó, còn lại $7$ bông lẻ. Hỏi Na có tất cả bao nhiêu bông hoa?
+GIAI_VI: $1$ chục và $7$ đơn vị là $17$. Na có $17$ bông hoa.
+DE_EN: Na ties $1$ bunch of ten flowers and has $7$ loose flowers. How many flowers does Na have altogether?
+GIAI_EN: $1$ ten and $7$ ones make $17$. Na has $17$ flowers.
+### HET
+
+### VIDU g1/two-digit-numbers
+PHEP_TINH: 10+4==14
+TEN_VI: Nam xếp trứng được một hộp $1$ chục quả, còn $4$ quả lẻ. Hỏi có tất cả bao nhiêu quả trứng?
+TEN_EN: Nam fills $1$ box of ten eggs and has $4$ loose eggs. How many eggs are there altogether?
+NOI_DUNG_VI:
+Gộp $1$ chục và $4$ đơn vị được $14$. Có $14$ quả trứng.
+NOI_DUNG_EN:
+$1$ ten and $4$ ones make $14$. There are $14$ eggs altogether.
+### HET
+
+### CAU g2/add-within-1000-no-regrouping
+MUC: TH
+DAP_SO: 352
+PHEP_TINH: 238+114
+DE_VI: Suất chiếu phim hoạt hình sáng có $238$ khán giả, suất chiều có $114$ khán giả. Hỏi cả hai suất có bao nhiêu khán giả?
+GIAI_VI: Cộng từ phải sang trái. Đơn vị: $8+4=12$, viết $2$ nhớ $1$. Chục: $3+1+1=5$. Trăm: $2+1=3$. Cả hai suất có $352$ khán giả.
+DE_EN: The morning cartoon show has $238$ viewers, and the afternoon show has $114$ viewers. How many viewers are there in both shows?
+GIAI_EN: Add from right to left. Ones: $8+4=12$, write $2$ and carry $1$. Tens: $3+1+1=5$. Hundreds: $2+1=3$. There are $352$ viewers in both shows.
+### HET
+
+### VIDU g2/add-within-1000-no-regrouping
+PHEP_TINH: 165+224==389
+TEN_VI: Bi và Vy gom nắp chai ghép tranh
+TEN_EN: Bi and Vy collect bottle caps for a mosaic
+NOI_DUNG_VI:
+Bi gom được $165$ nắp chai, Vy gom được $224$ nắp chai để ghép tranh. Hỏi hai bạn gom được tất cả bao nhiêu nắp chai?
+
+**Lời giải.** Gộp hai phần thì em dùng phép cộng $165+224$. Đơn vị · $5+4=9$. Chục · $6+2=8$. Trăm · $1+2=3$. Vậy hai bạn gom được $389$ nắp chai.
+NOI_DUNG_EN:
+Bi collects $165$ bottle caps and Vy collects $224$ bottle caps for a mosaic. How many bottle caps do they collect altogether?
+
+**Solution.** Combining both amounts means adding $165+224$. Ones · $5+4=9$. Tens · $6+2=8$. Hundreds · $1+2=3$. So they collect $389$ bottle caps altogether.
+### HET
+
+### CAU g2/adding-on-taking-away-problems
+MUC: VD
+DAP_SO: 17
+PHEP_TINH: 11+6
+DE_VI: Trong trò chơi ném vòng, Khoa được $11$ điểm. Linh được nhiều hơn Khoa $6$ điểm. Hỏi Linh được bao nhiêu điểm?
+GIAI_VI: Nhiều hơn thì dùng phép cộng. Ta có $11+6=17$. Linh được $17$ điểm.
+DE_EN: In the ring-toss game, Khoa scores $11$ points. Linh scores $6$ more points than Khoa. How many points does Linh score?
+GIAI_EN: More than means adding. We have $11+6=17$. Linh scores $17$ points.
+### HET
+
+### CAU g2/addition-crossing-10
+MUC: TH
+DAP_SO: 15
+PHEP_TINH: 9+6
+DE_VI: Chú sóc có $2$ túi hạt dẻ: túi thứ nhất có $9$ hạt, túi thứ hai có $6$ hạt. Hỏi chú sóc có tất cả bao nhiêu hạt dẻ?
+GIAI_VI: Gộp cho đủ $1$ chục: $9+1=10$, rồi cộng thêm $5$ được $15$. Vậy $9+6=15$ hạt dẻ.
+DE_EN: A squirrel has $2$ bags of hazelnuts: the first has $9$ nuts and the second has $6$ nuts. How many hazelnuts does the squirrel have altogether?
+GIAI_EN: Make $1$ ten first: $9+1=10$, then add $5$ to get $15$. So $9+6=15$ hazelnuts.
+### HET
+
+### VIDU g2/addition-crossing-10
+PHEP_TINH: 7+8==15
+TEN_VI: Trên bánh sinh nhật của bà có hai hàng nến, hàng trên $7$ cây và hàng dưới $8$ cây. Hỏi có tất cả mấy cây nến?
+TEN_EN: Grandma's birthday cake has two rows of candles, $7$ in the top row and $8$ in the bottom row. How many candles are there altogether?
+NOI_DUNG_VI:
+Gộp cho đủ $1$ chục trước. Em lấy $3$ cây ở hàng $8$ gộp với $7$ được $10$, rồi cộng thêm $5$ được $15$. Có $15$ cây nến.
+NOI_DUNG_EN:
+Make $1$ ten first. Take $3$ from the row of $8$ and join them to $7$ to get $10$, then add $5$ to get $15$. There are $15$ candles altogether.
+### HET

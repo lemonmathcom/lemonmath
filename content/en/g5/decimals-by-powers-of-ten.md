@@ -491,4 +491,9 @@ Move the decimal point right by three places: $0.082\times1000=82$.
 Work out $3.6\div0.01$.
 ::key 360
 Dividing by $0.01$ is multiplying by $100$: $3.6\times100=360$.
+
+::sa TH
+Each sheet of notebook paper is $0.009$ cm thick. How many centimetres thick is a stack of $100$ sheets?
+::key 0.9
+To multiply by $100$, move the decimal point two places to the right: $0.009\times100=0.9$. The stack is $0.9$ cm thick.
 :::

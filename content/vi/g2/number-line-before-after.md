@@ -54,6 +54,12 @@ point: (10, 0) "10" below
 Số hạng là $7$ và $2$. Tổng là $9$.
 :::
 
+## Cùng làm 3
+
+:::example An đi thang máy từ tầng $12$ lên thêm $6$ tầng nữa. An đang ở tầng mấy?
+Đi lên thêm giống như đếm tiếp sang phải trên tia số. $12+6=18$. Số hạng là $12$ và $6$, tổng là $18$. An đang ở tầng $18$.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -133,6 +139,11 @@ $46+32=78$.
 $30+1=\square$
 ::key 31
 $30+1=31$.
+
+::sa TH
+Chú ếch nhảy trên tia số đến vạch $46$, rồi nhảy thêm $1$ bước sang phải. Chú ếch đang ở số nào?
+::key 47
+Sang phải $1$ bước là đến số liền sau. Số liền sau của $46$ là $47$. Chú ếch ở số $47$.
 :::
 
 ## Chơi cùng bố mẹ

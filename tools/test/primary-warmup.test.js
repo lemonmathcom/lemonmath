@@ -30,7 +30,7 @@ for (const grade of [1,2]) {
         const quiz = md.match(/^:::quiz kids\n([\s\S]*?)^:::/m);
         assert.ok(pictures.length && quiz,id);
         const items = parseQuiz(quiz[1]);
-        assert.ok(items.length>=3 && items.length<=5,id);
+        assert.ok(items.length>=3 && items.length<=6,id);
         const teaching = md.split(':::quiz kids')[0];
         for (const [,formula] of teaching.matchAll(/\$([^$\n]+)\$/g)) {
           const clean = formula.replaceAll('\\times','*').replace(/\s/g,'');

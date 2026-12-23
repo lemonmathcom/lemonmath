@@ -141,6 +141,11 @@ Hình tam giác có $3$ cạnh và $3$ góc.
 Hình chữ nhật có mấy cạnh?
 ::key 4
 Đếm quanh hình chữ nhật được $4$ cạnh.
+
+::sa NB
+Chú rô-bốt của Bình ghép từ các miếng bìa: $2$ bánh xe hình tròn, $1$ mắt hình tròn và $1$ thân hình chữ nhật. Hỏi chú rô-bốt có mấy hình tròn?
+::key 3
+Đếm các miếng hình tròn: hai bánh xe và một mắt. Một, hai, ba. Có $3$ hình tròn.
 :::
 
 ## Chơi cùng bố mẹ

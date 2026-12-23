@@ -66,6 +66,12 @@ Mark $A,B$. Join them with a ruler.
 A straight line.
 :::
 
+## Try together 3
+
+:::example A washing line is pulled tight between two posts. A bee loops its way from one post to the other. Which is a line segment, and which is a curve?
+The washing line is straight and has two ends at the posts, so it is a line segment. The bee's path bends, so it is a curve.
+:::
+
 ## Your turn
 
 :::exercise
@@ -146,6 +152,11 @@ $13-8=5$ and $6-1=5$, so $63-8=55$ (cm).
 Segment $AB$ measures $36$ cm. Segment $CD$ measures $7$ cm. How many centimetres longer is $AB$?
 ::key 29
 $16-7=9$ and $3-1=2$, so $36-7=29$ (cm).
+
+::sa TH
+A ribbon pulled straight is $38$ cm long. Mướp the cat bites off a piece $14$ cm long. How many centimetres of ribbon are left?
+::key 24
+Take away the piece that was bitten off: $38-14=24$. There are $24$ cm left.
 :::
 
 ## Play with your family

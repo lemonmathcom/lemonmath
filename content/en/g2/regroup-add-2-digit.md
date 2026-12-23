@@ -33,6 +33,12 @@ Ones · $7+5=12$. Write $2$ and carry $1$. Tens · $2+1+1=4$. $27+15=42$.
 Ones · $8+6=14$. Write $4$ and carry $1$. Tens · $4+3+1=8$. $48+36=84$.
 :::
 
+## Try together 3
+
+:::example Mai sets up a line of $26$ dominoes, and Nam adds $18$ more. How many dominoes are in the line altogether?
+More dominoes means adding. Work out $26+18$. Ones · $6+8=14$, write $4$ and carry $1$. Tens · $2+1+1=4$. There are $44$ dominoes in the line.
+:::
+
 ## Your turn
 
 :::exercise
@@ -112,6 +118,11 @@ $6+8=14$, write $4$ carry $1$; $5+3+1=9$. So $56+38=94$.
 $47+25=\square$
 ::key 72
 $47+25=72$.
+
+::sa TH
+Class 2B sells lemonade to raise money. They sell $29$ cups in the morning and $34$ cups in the afternoon. How many cups do they sell altogether?
+::key 63
+Ones: $9+4=13$, write $3$ and carry $1$. Tens: $2+3+1=6$. They sell $63$ cups altogether.
 :::
 
 ## Play with your family

@@ -135,6 +135,11 @@ Số liền sau của $8$ là số nào?
 Đếm ngược: $10, 9, 8, \square, 6$. Số cần điền là số nào?
 ::key 7
 Sau $8$ là $7$, rồi đến $6$.
+
+::sa NB
+Trên bánh sinh nhật của An có $7$ cây nến. Mẹ cắm thêm $1$ cây nến nữa. Hỏi có tất cả mấy cây nến?
+::key 8
+Đếm tiếp sau $7$ là $8$. Có $8$ cây nến.
 :::
 
 ## Chơi cùng bố mẹ

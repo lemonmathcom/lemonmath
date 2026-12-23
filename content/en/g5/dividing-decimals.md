@@ -436,4 +436,9 @@ $12\div0.25=1200\div25=48$.
 Work out $6\div8$.
 ::key 0.75
 $6\div8=0$ (remainder $6$), $60\div8=7$ (remainder $4$), $40\div8=5$, so the quotient is $0.75$.
+
+::sa TH
+Hà pours $1.8$ litres of juice equally into $6$ cups. How many litres of juice are in each cup?
+::key 0.3
+Each cup has $1.8\div6=0.3$ litres of juice.
 :::

@@ -60,6 +60,10 @@ Now work backwards. Mum has $24$ eggs and puts $6$ in each box. How many boxes d
 So $24\div6=4$. Mum needs $4$ boxes.
 :::
 
+:::example A line of $8$ ants is carrying bread crumbs. Each ant has $6$ legs. How many legs do the ants have altogether?
+Each ant has $6$ legs, so $8$ ants have $6$ taken $8$ times. Work out $6\times8=48$. The ants have $48$ legs altogether.
+:::
+
 :::warning Mistakes to watch for
 - Writing $6\times3=9$. That is $6+3$. The answer is $6\times3=18$.
 - Forgetting the unit. Write "$4$ boxes", not just "$4$".

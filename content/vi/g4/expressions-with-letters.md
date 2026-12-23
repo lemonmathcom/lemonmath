@@ -446,4 +446,9 @@ $9\times5-20=45-20=25$.
 Tính chu vi (cm) của hình chữ nhật có chiều dài $17$ cm và chiều rộng $13$ cm.
 ::key 60
 $P=(17+13)\times2=30\times2=60$ (cm).
+
+::sa TH
+Thuê thuyền thiên nga giá $35$ nghìn đồng một giờ, thêm $15$ nghìn đồng tiền áo phao cho cả chuyến. Số tiền thuê thuyền trong $a$ giờ là $35\times a+15$ (nghìn đồng). Hỏi với $a=3$ thì phải trả bao nhiêu nghìn đồng?
+::key 120
+Thay $a=3$ vào biểu thức $35\times a+15$, ta được $35\times3+15=105+15=120$ (nghìn đồng).
 :::

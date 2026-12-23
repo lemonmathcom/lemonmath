@@ -152,6 +152,19 @@ Vậy $5$ số cần viết là $99\,999$; $100\,000$; $100\,001$; $100\,002$; $
 
 **Kết nối.** Dãy số tự nhiên gồm tất cả các số em đã dùng để đếm, đọc, viết và so sánh. Làm tròn số là một cách chọn số tròn gần nhất trong dãy này.
 
+:::example Khán giả cả mùa giải bóng đá
+Lượt đi của mùa giải, sân vận động đón $248\,600$ khán giả. Lượt về đón $362\,400$ khán giả. Làm tròn mỗi số đến hàng trăm nghìn rồi ước lượng tổng số khán giả của cả mùa giải.
+
+**Lời giải.** Số $248\,600$ có chữ số hàng chục nghìn là $4$, bé hơn $5$ nên làm tròn xuống thành $200\,000$.
+
+Số $362\,400$ có chữ số hàng chục nghìn là $6$, lớn hơn $5$ nên làm tròn lên thành $400\,000$.
+
+Tổng số khán giả của cả mùa giải khoảng:
+$$200\,000+400\,000=600\,000\ (\text{khán giả}).$$
+
+Vậy cả mùa giải có khoảng $600\,000$ khán giả.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Nhìn sai chữ số.** **Dòng sai** làm tròn $2\,467\,891$ đến hàng trăm nghìn được $2\,400\,000$. **Vì sao?** Em nhìn chữ số hàng trăm nghìn là $4$, trong khi phải nhìn chữ số hàng chục nghìn là $6$. **Sửa lại** $2\,500\,000$.
 - **Quên đổi chữ số bên phải thành $0$.** **Dòng sai** làm tròn $468\,395$ đến hàng chục nghìn được $470\,395$. **Vì sao?** Các chữ số bên phải hàng làm tròn phải thành $0$. **Sửa lại** $470\,000$.
@@ -485,4 +498,9 @@ Chữ số hàng chục nghìn là $4<5$ nên giữ nguyên chữ số $7$, đư
 Số liền sau của $4\,999\,999$ có bao nhiêu chữ số $0$?
 ::key 6
 Số liền sau là $5\,000\,000$, có sáu chữ số $0$.
+
+::sa TH
+Một bài hát thiếu nhi có $1\,260\,000$ lượt nghe. Bạn Lan làm tròn đến hàng trăm nghìn rồi viết lên báo tường: "Khoảng … trăm nghìn lượt nghe". Hỏi số cần điền vào chỗ chấm là số nào?
+::key 13
+Chữ số hàng chục nghìn là $6$ nên làm tròn lên, được $1\,300\,000$. Số này gồm $13$ trăm nghìn. Số cần điền là $13$.
 :::

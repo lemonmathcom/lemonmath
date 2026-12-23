@@ -62,6 +62,10 @@ Lan có $28$ ngôi sao. Mỗi tuần đi học, Lan được $7$ ngôi sao. Em t
 Vậy $28:7=4$. Lan đã đi học $4$ tuần.
 :::
 
+:::example Trên lá có $6$ con bọ rùa. Mỗi con có $7$ chấm đen trên lưng. Hỏi có tất cả bao nhiêu chấm đen?
+Mỗi con bọ rùa có $7$ chấm đen nên $6$ con có $7$ chấm được lấy $6$ lần. Em tính $7\times6=42$. Có tất cả $42$ chấm đen.
+:::
+
 :::warning Những lỗi em hay gặp
 - Lấy thiếu một nhóm: viết $7\times6=36$. Đúng là $7\times6=42$.
 - Cộng thay cho nhân: viết $7\times3=10$. Đó là $7+3$. Đúng là $7\times3=21$.

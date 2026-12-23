@@ -32,6 +32,12 @@ Bớt ở hàng đơn vị khi đủ. Ta có $16-4=12$.
 Đơn vị · $8-6=2$. Chục · $5-0=5$. $58-6=52$.
 :::
 
+## Cùng làm 3
+
+:::example Hộp bánh quy của Dũng có $19$ chiếc. Cả nhà ăn $7$ chiếc. Hỏi còn mấy chiếc bánh quy?
+Ăn bớt đi thì em làm phép trừ $19-7$. Đơn vị · $9-7=2$. Chục · giữ nguyên $1$. Còn $12$ chiếc bánh quy.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -111,6 +117,11 @@ $9-7=2$ và hàng chục là $8$, nên $89-7=82$.
 $26-5=\square$
 ::key 21
 $26-5=21$.
+
+::sa TH
+Đàn vịt nhà Chi có $28$ con đang bơi dưới ao. $6$ con lạch bạch lên bờ. Hỏi còn mấy con vịt dưới ao?
+::key 22
+Bớt ở hàng đơn vị: $8-6=2$, giữ nguyên $2$ chục. Vậy $28-6=22$. Còn $22$ con vịt.
 :::
 
 ## Chơi cùng bố mẹ

@@ -38,6 +38,12 @@ Read it as twenty-three. $23=20+3$.
 $5$ tens, $0$ ones. $50=50+0$.
 :::
 
+## Try together 3
+
+:::example Nam fills $1$ box of ten eggs and has $4$ loose eggs. How many eggs are there altogether?
+$1$ ten and $4$ ones make $14$. There are $14$ eggs altogether.
+:::
+
 ## Your turn
 
 :::exercise
@@ -125,6 +131,11 @@ Write $9$ then $0$.
 $10+5=\square$
 ::key 15
 $10+5=15$.
+
+::sa NB
+Na ties $1$ bunch of ten flowers and has $7$ loose flowers. How many flowers does Na have altogether?
+::key 17
+$1$ ten and $7$ ones make $17$. Na has $17$ flowers.
 :::
 
 ## Play with your family

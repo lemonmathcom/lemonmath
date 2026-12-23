@@ -1,0 +1,89 @@
+### CAU g3/four-digit-numbers
+MUC: TH
+DAP_SO: 1985
+PHEP_TINH: 1000+900+80+5
+DE_VI: Năm xây ngôi trường của An là một số có bốn chữ số. Chữ số hàng nghìn là $1$, hàng trăm là $9$, hàng chục là $8$, hàng đơn vị là $5$. Hỏi trường được xây năm nào?
+GIAI_VI: Viết các chữ số từ trái sang phải: $1$, $9$, $8$, $5$. Trường được xây năm $1985$.
+DE_EN: The year An's school was built is a four-digit number. The thousands digit is $1$, the hundreds digit is $9$, the tens digit is $8$ and the ones digit is $5$. In what year was the school built?
+GIAI_EN: Write the digits from left to right: $1$, $9$, $8$, $5$. The school was built in $1985$.
+### HET
+
+### CAU g3/g3-cubes-and-cuboids
+MUC: VD
+DAP_SO: 8
+PHEP_TINH: 12*5-52
+DE_VI: Bình làm $5$ khung đèn lồng hình lập phương bằng que tre, mỗi cạnh một que. Bình đã có $52$ que. Hỏi Bình cần thêm bao nhiêu que nữa?
+GIAI_VI: Khối lập phương có $12$ cạnh nên mỗi khung cần $12$ que. Năm khung cần $12\times5=60$ (que). Bình cần thêm $60-52=8$ (que).
+DE_EN: Bình makes $5$ cube-shaped lantern frames from bamboo sticks, one stick for each edge. He already has $52$ sticks. How many more sticks does he need?
+GIAI_EN: A cube has $12$ edges, so each frame needs $12$ sticks. Five frames need $12\times5=60$ sticks. Bình needs $60-52=8$ more sticks.
+### HET
+
+### CAU g3/multiply-3-digit-by-1-digit
+MUC: TH
+DAP_SO: 372
+PHEP_TINH: 124*3
+DE_VI: Tháp chuông có $124$ bậc thang. Bình leo lên đỉnh, đi xuống rồi lại leo lên một lần nữa để ngắm cảnh. Hỏi Bình đã đi tất cả bao nhiêu bậc thang?
+GIAI_VI: Bình đi hết cầu thang $3$ lượt: lên, xuống, lên. Số bậc thang là $124\times3=372$ (bậc).
+DE_EN: A bell tower has $124$ steps. Bình climbs to the top, walks down, then climbs up once more to enjoy the view. How many steps does he take altogether?
+GIAI_EN: Bình goes along the stairs $3$ times: up, down, up. The number of steps is $124\times3=372$.
+### HET
+
+### CAU g3/numerical-expressions
+MUC: TH
+DAP_SO: 50
+PHEP_TINH: 15*2+20
+DE_VI: Ở hội chợ, Hà mua $2$ vé đu quay, mỗi vé $15$ nghìn đồng, và $1$ vé xe điện đụng giá $20$ nghìn đồng. Hỏi Hà trả tất cả bao nhiêu nghìn đồng?
+GIAI_VI: Biểu thức tính số tiền là $15\times2+20$. Nhân trước, cộng sau: $30+20=50$. Hà trả $50$ nghìn đồng.
+DE_EN: At the fair, Hà buys $2$ Ferris wheel tickets at $15$ thousand dong each and $1$ bumper car ticket for $20$ thousand dong. How many thousand dong does Hà pay altogether?
+GIAI_EN: The expression for the cost is $15\times2+20$. Multiply first, then add: $30+20=50$. Hà pays $50$ thousand dong.
+### HET
+
+### CAU g3/perimeter-of-shapes
+MUC: VD
+DAP_SO: 80
+PHEP_TINH: (12+8)*2*2
+DE_VI: Sân chơi hình chữ nhật dài $12$ m, rộng $8$ m. Chú chó chạy $2$ vòng quanh sân. Hỏi chú chó chạy được bao nhiêu mét?
+GIAI_VI: Chu vi sân là $(12+8)\times2=40$ (m). Chạy $2$ vòng được $40\times2=80$ (m).
+DE_EN: A rectangular yard is $12$ metres long and $8$ metres wide. A dog runs $2$ laps around it. How many metres does the dog run?
+GIAI_EN: The perimeter of the yard is $(12+8)\times2=40$ metres. Running $2$ laps gives $40\times2=80$ metres.
+### HET
+
+### CAU g3/roman-numerals
+MUC: TH
+DAP_SO: 6
+PHEP_TINH: 18-12
+DE_VI: Cuốn truyện có XVIII chương. Lan đã đọc xong XII chương. Hỏi còn mấy chương nữa thì hết truyện?
+GIAI_VI: Số XVIII là $18$, số XII là $12$. Số chương còn lại là $18-12=6$ (chương).
+DE_EN: A storybook has XVIII chapters. Lan has finished XII chapters. How many chapters are left to finish the book?
+GIAI_EN: XVIII is $18$, and XII is $12$. There are $18-12=6$ chapters left.
+### HET
+
+### CAU g3/rounding-to-tens-hundreds
+MUC: TH
+DAP_SO: 350
+PHEP_TINH: round(346, -1)
+DE_VI: Cả lớp thi đoán số kẹo trong lọ. Cô mở lọ ra đếm được $346$ viên. Hỏi làm tròn số kẹo đến hàng chục thì được số nào?
+GIAI_VI: Chữ số hàng đơn vị là $6$, lớn hơn $5$ nên làm tròn lên. Ta được số $350$.
+DE_EN: The class guesses how many sweets are in a jar. The teacher opens it and counts $346$ sweets. What number do you get when you round this to the nearest ten?
+GIAI_EN: The ones digit is $6$, which is more than $5$, so round up. We get $350$.
+### HET
+
+### VIDU g3/eight-times-table
+PHEP_TINH: 8*6==48
+TEN_VI: Mỗi chiếc bánh pi-da cắt thành $8$ miếng. Hỏi $6$ chiếc bánh như vậy có tất cả bao nhiêu miếng?
+TEN_EN: Each pizza is cut into $8$ slices. How many slices are there in $6$ such pizzas?
+NOI_DUNG_VI:
+$8$ miếng được lấy $6$ lần. Em nhẩm $4\times6=24$, rồi gấp đôi được $48$. Vậy $8\times6=48$. Có tất cả $48$ miếng.
+NOI_DUNG_EN:
+We take $8$ slices $6$ times. Think $4\times6=24$, then double it to get $48$. So $8\times6=48$. There are $48$ slices.
+### HET
+
+### VIDU g3/nine-times-table
+PHEP_TINH: 9*7==63
+TEN_VI: Mỗi bảng cờ ca-rô nhỏ có $9$ ô. Hỏi $7$ bảng như vậy có tất cả bao nhiêu ô?
+TEN_EN: Each small noughts-and-crosses board has $9$ squares. How many squares are there on $7$ such boards?
+NOI_DUNG_VI:
+$9$ ô được lấy $7$ lần. Em nhẩm $10\times7=70$, rồi bớt $7$ được $63$. Vậy $9\times7=63$. Có tất cả $63$ ô.
+NOI_DUNG_EN:
+We take $9$ squares $7$ times. Think $10\times7=70$, then take away $7$ to get $63$. So $9\times7=63$. There are $63$ squares.
+### HET

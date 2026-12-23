@@ -1,0 +1,203 @@
+### CAU g4/odd-and-even-numbers
+MUC: TH
+DAP_SO: 7
+PHEP_TINH: 15//2
+DE_VI: Đội bóng có $15$ bạn, mặc áo số từ $1$ đến $15$. Các bạn mặc áo số chẵn đứng thành một hàng để chụp ảnh. Hỏi hàng đó có mấy bạn?
+GIAI_VI: Các số chẵn từ $1$ đến $15$ là $2$; $4$; $6$; $8$; $10$; $12$; $14$. Hàng đó có $7$ bạn.
+DE_EN: A football team has $15$ children wearing shirts numbered from $1$ to $15$. The children with even numbers line up for a photo. How many children are in that line?
+GIAI_EN: The even numbers from $1$ to $15$ are $2$, $4$, $6$, $8$, $10$, $12$ and $14$. There are $7$ children in that line.
+### HET
+
+### CAU g4/parallelograms-and-rhombuses
+MUC: TH
+DAP_SO: 540
+PHEP_TINH: 45*4*3
+DE_VI: Lan làm $3$ chiếc diều hình thoi, mỗi cạnh dài $45$ cm. Lan dán dây viền kín các cạnh của cả ba chiếc diều. Hỏi Lan cần bao nhiêu xăng-ti-mét dây viền?
+GIAI_VI: Hình thoi có $4$ cạnh bằng nhau nên mỗi chiếc diều cần $45\times4=180$ (cm). Ba chiếc diều cần $180\times3=540$ (cm).
+DE_EN: Lan makes $3$ rhombus-shaped kites, each with sides $45$ cm long. She sticks ribbon along every side of all three kites. How many centimetres of ribbon does she need?
+GIAI_EN: A rhombus has $4$ equal sides, so each kite needs $45\times4=180$ cm. Three kites need $180\times3=540$ cm.
+### HET
+
+### VIDU g4/parallelograms-and-rhombuses
+PHEP_TINH: 24*4==96
+TEN_VI: Giá treo mũ kéo ra kéo vào
+TEN_EN: A hat rack that opens and closes
+NOI_DUNG_VI:
+Giá treo mũ của bà gồm nhiều ô hình thoi, kéo ra đẩy vào được. Mỗi cạnh của một ô là một đoạn thanh gỗ dài $24$ cm.
+
+a) Vì sao khi kéo giá ra, mỗi ô vẫn là hình thoi?
+
+b) Tính tổng độ dài bốn cạnh của một ô.
+
+**Lời giải.** a) Khi kéo ra hay đẩy vào, các góc của ô thay đổi. Bốn đoạn thanh gỗ vẫn dài như cũ nên bốn cạnh vẫn bằng nhau, và hai cặp cạnh đối diện vẫn song song. Vì vậy mỗi ô vẫn là hình thoi.
+
+b) Tổng độ dài bốn cạnh của một ô là:
+$$24\times4=96\ (\text{cm}).$$
+
+Vậy tổng độ dài bốn cạnh của một ô là $96$ cm.
+NOI_DUNG_EN:
+Grandma's hat rack is made of many rhombuses and can be pulled open or pushed closed. Each side of a rhombus is a piece of wood $24$ cm long.
+
+a) When the rack is pulled open, why is each shape still a rhombus?
+
+b) Find the total length of the four sides of one rhombus.
+
+**Solution.** a) When the rack opens or closes, the angles change. The four pieces of wood keep their length, so the four sides are still equal, and the two pairs of opposite sides are still parallel. So each shape is still a rhombus.
+
+b) The total length of the four sides is:
+$$24\times4=96\ (\text{cm}).$$
+
+So the four sides of one rhombus are $96$ cm long in total.
+### HET
+
+### CAU g4/review-numbers-to-100000
+MUC: TH
+DAP_SO: 6083
+PHEP_TINH: 6*1000+0*100+(6+2)*10+(6-3)
+DE_VI: Hà quên mã tủ đồ ở bể bơi, chỉ nhớ mã có $4$ chữ số. Chữ số hàng nghìn là $6$, hàng trăm là $0$. Chữ số hàng chục lớn hơn chữ số hàng nghìn $2$ đơn vị, chữ số hàng đơn vị kém chữ số hàng nghìn $3$ đơn vị. Hỏi mã tủ đồ là số nào?
+GIAI_VI: Chữ số hàng chục là $6+2=8$. Chữ số hàng đơn vị là $6-3=3$. Mã tủ đồ là $6083$.
+DE_EN: Hà forgets her locker code at the pool. She only remembers that it has $4$ digits. The thousands digit is $6$ and the hundreds digit is $0$. The tens digit is $2$ more than the thousands digit, and the ones digit is $3$ less than the thousands digit. What is the code?
+GIAI_EN: The tens digit is $6+2=8$. The ones digit is $6-3=3$. The code is $6083$.
+### HET
+
+### VIDU g4/review-numbers-to-100000
+PHEP_TINH: 14000+16000==30000
+TEN_VI: Khách thăm vườn thú cuối tuần
+TEN_EN: Weekend zoo visitors
+NOI_DUNG_VI:
+Thứ Bảy, vườn thú đón $14\,280$ lượt khách. Chủ nhật, vườn thú đón $15\,690$ lượt khách.
+
+a) Ngày nào đông khách hơn?
+
+b) Làm tròn số lượt khách mỗi ngày đến hàng nghìn rồi ước lượng tổng số lượt khách của hai ngày.
+
+**Lời giải.** a) Hai số đều có $5$ chữ số và chữ số hàng chục nghìn đều là $1$. Đến hàng nghìn: $4<5$. Vậy $14\,280<15\,690$, Chủ nhật đông khách hơn.
+
+b) Số $14\,280$ có chữ số hàng trăm là $2$ nên làm tròn thành $14\,000$. Số $15\,690$ có chữ số hàng trăm là $6$ nên làm tròn thành $16\,000$. Tổng số lượt khách khoảng:
+$$14\,000+16\,000=30\,000\ (\text{lượt}).$$
+NOI_DUNG_EN:
+On Saturday the zoo has $14\,280$ visitors. On Sunday it has $15\,690$ visitors.
+
+a) Which day is busier?
+
+b) Round the number of visitors each day to the nearest thousand, then estimate the total for the two days.
+
+**Solution.** a) Both numbers have $5$ digits, and both ten-thousands digits are $1$. In the thousands place, $4<5$. So $14\,280<15\,690$, and Sunday is busier.
+
+b) The hundreds digit of $14\,280$ is $2$, so it rounds to $14\,000$. The hundreds digit of $15\,690$ is $6$, so it rounds to $16\,000$. The total is about:
+$$14\,000+16\,000=30\,000\ (\text{visitors}).$$
+### HET
+
+### CAU g4/rounding-hundred-thousands
+MUC: TH
+DAP_SO: 13
+PHEP_TINH: round(1260000,-5)//100000
+DE_VI: Một bài hát thiếu nhi có $1\,260\,000$ lượt nghe. Bạn Lan làm tròn đến hàng trăm nghìn rồi viết lên báo tường: "Khoảng … trăm nghìn lượt nghe". Hỏi số cần điền vào chỗ chấm là số nào?
+GIAI_VI: Chữ số hàng chục nghìn là $6$ nên làm tròn lên, được $1\,300\,000$. Số này gồm $13$ trăm nghìn. Số cần điền là $13$.
+DE_EN: A children's song has $1\,260\,000$ plays. Lan rounds this to the nearest hundred thousand and writes on the class wall newspaper: "About … hundred thousand plays". What number goes in the gap?
+GIAI_EN: The ten-thousands digit is $6$, so round up to $1\,300\,000$. This is $13$ hundred thousands. The missing number is $13$.
+### HET
+
+### VIDU g4/rounding-hundred-thousands
+PHEP_TINH: 200000+400000==600000
+TEN_VI: Khán giả cả mùa giải bóng đá
+TEN_EN: Football season attendance
+NOI_DUNG_VI:
+Lượt đi của mùa giải, sân vận động đón $248\,600$ khán giả. Lượt về đón $362\,400$ khán giả. Làm tròn mỗi số đến hàng trăm nghìn rồi ước lượng tổng số khán giả của cả mùa giải.
+
+**Lời giải.** Số $248\,600$ có chữ số hàng chục nghìn là $4$, bé hơn $5$ nên làm tròn xuống thành $200\,000$.
+
+Số $362\,400$ có chữ số hàng chục nghìn là $6$, lớn hơn $5$ nên làm tròn lên thành $400\,000$.
+
+Tổng số khán giả của cả mùa giải khoảng:
+$$200\,000+400\,000=600\,000\ (\text{khán giả}).$$
+
+Vậy cả mùa giải có khoảng $600\,000$ khán giả.
+NOI_DUNG_EN:
+In the first half of the season, the stadium has $248\,600$ fans. In the second half, it has $362\,400$ fans. Round each number to the nearest hundred thousand, then estimate the total for the whole season.
+
+**Solution.** The ten-thousands digit of $248\,600$ is $4$, which is less than $5$, so round down to $200\,000$.
+
+The ten-thousands digit of $362\,400$ is $6$, which is more than $5$, so round up to $400\,000$.
+
+The total for the whole season is about:
+$$200\,000+400\,000=600\,000\ (\text{fans}).$$
+
+So there are about $600\,000$ fans in the whole season.
+### HET
+
+### CAU g4/simplifying-fractions
+MUC: TH
+DAP_SO: 3
+PHEP_TINH: 18//6
+DE_VI: Chiếc bánh được cắt thành $24$ miếng bằng nhau, cả nhà đã ăn $18$ miếng. Viết phân số tối giản chỉ phần bánh đã ăn. Hỏi tử số của phân số đó là mấy?
+GIAI_VI: Phần bánh đã ăn là $\dfrac{18}{24}$. Chia cả tử số và mẫu số cho $6$ được $\dfrac{3}{4}$. Tử số là $3$.
+DE_EN: A cake is cut into $24$ equal slices, and the family has eaten $18$ of them. Write the part eaten as a fraction in its simplest form. What is its numerator?
+GIAI_EN: The part eaten is $\dfrac{18}{24}$. Dividing the numerator and denominator by $6$ gives $\dfrac{3}{4}$. The numerator is $3$.
+### HET
+
+### VIDU g4/simplifying-fractions
+PHEP_TINH: 45/60==3/4 and 45+5==50 and 50/60==5/6
+TEN_VI: Bức tranh ghép $60$ mảnh
+TEN_EN: A $60$-piece jigsaw
+NOI_DUNG_VI:
+Minh ghép bức tranh $60$ mảnh và đã ghép xong $45$ mảnh. Viết phân số tối giản chỉ phần bức tranh đã ghép. Nếu Minh ghép thêm $5$ mảnh nữa thì phân số đó là bao nhiêu?
+
+**Lời giải.** Lúc đầu, phần đã ghép là $\dfrac{45}{60}$ bức tranh. Chia cả tử số và mẫu số cho $15$:
+$$\dfrac{45}{60}=\dfrac{45:15}{60:15}=\dfrac{3}{4}.$$
+
+Ghép thêm $5$ mảnh, Minh có $45+5=50$ (mảnh), tức là $\dfrac{50}{60}$ bức tranh. Chia cả tử số và mẫu số cho $10$:
+$$\dfrac{50}{60}=\dfrac{50:10}{60:10}=\dfrac{5}{6}.$$
+
+Vậy lúc đầu Minh đã ghép $\dfrac{3}{4}$ bức tranh, sau đó là $\dfrac{5}{6}$ bức tranh.
+NOI_DUNG_EN:
+Minh is doing a $60$-piece jigsaw and has placed $45$ pieces. Write the part he has done as a fraction in its simplest form. What does the fraction become if he places $5$ more pieces?
+
+**Solution.** At first, he has done $\dfrac{45}{60}$ of the picture. Divide the numerator and denominator by $15$:
+$$\dfrac{45}{60}=\dfrac{45\div15}{60\div15}=\dfrac{3}{4}.$$
+
+With $5$ more pieces, he has $45+5=50$ pieces, which is $\dfrac{50}{60}$ of the picture. Divide the numerator and denominator by $10$:
+$$\dfrac{50}{60}=\dfrac{50\div10}{60\div10}=\dfrac{5}{6}.$$
+
+So Minh has done $\dfrac{3}{4}$ of the picture at first, and then $\dfrac{5}{6}$ of it.
+### HET
+
+### CAU g4/square-dm-m-mm
+MUC: TH
+DAP_SO: 200
+PHEP_TINH: 2*100
+DE_VI: Mai dán giấy màu kín một mặt bàn có diện tích $2\ \text{m}^2$. Hỏi Mai cần bao nhiêu đề-xi-mét vuông giấy màu?
+GIAI_VI: Ta có $1\ \text{m}^2=100\ \text{dm}^2$. Vậy $2\ \text{m}^2=200\ \text{dm}^2$. Mai cần $200\ \text{dm}^2$ giấy màu.
+DE_EN: Mai covers a tabletop with an area of $2\ \text{m}^2$ in coloured paper. How many square decimetres of paper does she need?
+GIAI_EN: We know $1\ \text{m}^2=100\ \text{dm}^2$. So $2\ \text{m}^2=200\ \text{dm}^2$. Mai needs $200\ \text{dm}^2$ of paper.
+### HET
+
+### CAU g4/statistical-data-lists
+MUC: NB
+DAP_SO: 4
+PHEP_TINH: 1+1+1+1
+DE_VI: Nam ghi số lần mèo đòi ăn mỗi ngày trong một tuần: $3$; $4$; $3$; $5$; $3$; $4$; $3$. Hỏi có mấy ngày mèo đòi ăn đúng $3$ lần?
+GIAI_VI: Trong dãy số liệu, số $3$ xuất hiện $4$ lần. Vậy có $4$ ngày mèo đòi ăn đúng $3$ lần.
+DE_EN: Nam writes down how many times his cat asks for food each day for a week: $3$, $4$, $3$, $5$, $3$, $4$, $3$. On how many days does the cat ask exactly $3$ times?
+GIAI_EN: In the list, the number $3$ appears $4$ times. So the cat asks exactly $3$ times on $4$ days.
+### HET
+
+### CAU g4/sum-and-difference-problems
+MUC: TH
+DAP_SO: 18
+PHEP_TINH: (48-12)//2
+DE_VI: Chị em Chi hái được tất cả $48$ quả dâu tây. Chi hái nhiều hơn em $12$ quả. Hỏi em của Chi hái được bao nhiêu quả dâu tây?
+GIAI_VI: Số bé bằng tổng trừ hiệu rồi chia cho $2$. Em của Chi hái được $(48-12):2=18$ (quả).
+DE_EN: Chi and her little sister pick $48$ strawberries altogether. Chi picks $12$ more than her sister. How many strawberries does her sister pick?
+GIAI_EN: To find the smaller number, subtract the difference from the sum and divide by $2$. Her sister picks $(48-12)\div2=18$ strawberries.
+### HET
+
+### CAU g4/what-is-a-fraction
+MUC: NB
+DAP_SO: 5
+PHEP_TINH: 5
+DE_VI: Tấm thảm được chia thành $12$ ô bằng nhau, trong đó có $5$ ô màu xanh. Viết phân số chỉ phần màu xanh của tấm thảm. Hỏi tử số của phân số đó là mấy?
+GIAI_VI: Phần màu xanh là $\dfrac{5}{12}$ tấm thảm. Tử số là số ô màu xanh, tức là $5$.
+DE_EN: A rug is divided into $12$ equal squares, and $5$ of them are blue. Write the fraction of the rug that is blue. What is its numerator?
+GIAI_EN: The blue part is $\dfrac{5}{12}$ of the rug. The numerator is the number of blue squares, which is $5$.
+### HET

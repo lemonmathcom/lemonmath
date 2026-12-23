@@ -445,4 +445,9 @@ $100\,000$ is made of the digit $1$ and five digits $0$.
 Work out the sum of the digits of the number before $40\,000$.
 ::key 39
 The number before $40\,000$ is $39\,999$. The sum of its digits is $3+9+9+9+9=39$.
+
+::sa TH
+A short film made by Minh's class has $9\,250$ views. The class wants to reach $10\,000$ views. How many more views does the film need?
+::key 750
+The number of views still needed is $10\,000-9\,250=750$. The film needs $750$ more views.
 :::

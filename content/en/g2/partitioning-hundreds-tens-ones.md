@@ -39,6 +39,12 @@ Read it as three hundred twenty-five. $325=300+20+5$.
 $6$ hundreds, $0$ tens, $4$ ones. $604=600+4$.
 :::
 
+## Try together 3
+
+:::example A pirate's treasure has $4$ chests of $100$ gold coins, $5$ bags of $10$ coins and $3$ loose coins. How many gold coins are there altogether?
+$4$ chests make $400$, $5$ bags make $50$, and there are $3$ loose coins. $400+50+3=453$. There are $453$ gold coins.
+:::
+
 ## Your turn
 
 :::exercise
@@ -118,6 +124,11 @@ $4$ hundreds, $9$ tens and $3$ ones make $493$.
 $700+6=\square$
 ::key 706
 $700+6=706$.
+
+::sa TH
+Dũng collects $2$ cards worth $100$ points, $3$ cards worth $10$ points and $5$ cards worth $1$ point. How many points does Dũng have altogether?
+::key 235
+Add the hundreds, tens and ones: $200+30+5=235$. Dũng has $235$ points.
 :::
 
 ## Play with your family

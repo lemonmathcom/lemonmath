@@ -56,6 +56,12 @@ Em đọc lần lượt các tích trong từng cột nhé. Những chữ số n
 Đếm theo nhóm. $5+5+5+5=20$. $5\times 4=20$.
 :::
 
+## Cùng làm 3
+
+:::example Có $6$ bàn tay vẫy chào. Mỗi bàn tay có $5$ ngón. Có tất cả bao nhiêu ngón tay?
+$5$ ngón tay được lấy $6$ lần. Đếm thêm $5$ cho đủ $6$ lần. $5\times6=30$. Có $30$ ngón tay.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -130,6 +136,11 @@ $5\times4=5+5+5+5=20$.
 Tính $5\times6$.
 ::key 30
 $5\times6=30$.
+
+::sa TH
+Bữa cơm có $7$ đôi đũa. Mỗi đôi gồm $2$ chiếc. Hỏi có tất cả bao nhiêu chiếc đũa?
+::key 14
+$2$ chiếc được lấy $7$ lần. Ta có $2\times7=14$. Có $14$ chiếc đũa.
 :::
 
 ## Chơi cùng bố mẹ

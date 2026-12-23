@@ -45,6 +45,12 @@ So hàng trăm. $345<406$.
 So hàng chục. $567>541$.
 :::
 
+## Cùng làm 3
+
+:::example Đường qua vườn tới nhà bà dài $412$ bước chân, đường qua bờ ao dài $425$ bước chân. Đường nào ngắn hơn?
+So từng hàng từ trái sang phải. Hàng trăm đều là $4$. Hàng chục có $1<2$ nên $412<425$. Đường qua vườn ngắn hơn.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -124,6 +130,11 @@ Hàng trăm $7$ là lớn nhất.
 $230+10=\square$
 ::key 240
 $230+10=240$.
+
+::sa NB
+Ba bạn chơi trò chơi điện tử: Hà được $518$ điểm, Lan được $540$ điểm, Mai được $495$ điểm. Điểm cao nhất là bao nhiêu?
+::key 540
+So hàng trăm: $518$ và $540$ có $5$ trăm, còn $495$ chỉ có $4$ trăm. So hàng chục: $540$ có $4$ chục, $518$ có $1$ chục. Điểm cao nhất là $540$.
 :::
 
 ## Chơi cùng bố mẹ

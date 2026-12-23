@@ -62,6 +62,10 @@ Lan has collected $28$ stars. She earns $7$ stars each week at school. How many 
 So $28\div7=4$. Lan has been at school for $4$ weeks.
 :::
 
+:::example There are $6$ ladybirds on a leaf. Each one has $7$ black spots on its back. How many black spots are there altogether?
+Each ladybird has $7$ spots, so $6$ ladybirds have $7$ taken $6$ times. Work out $7\times6=42$. There are $42$ black spots altogether.
+:::
+
 :::warning Mistakes to watch for
 - Missing a group: writing $7\times6=36$. The answer is $7\times6=42$.
 - Adding instead of multiplying: writing $7\times3=10$. That is $7+3$. The answer is $7\times3=21$.

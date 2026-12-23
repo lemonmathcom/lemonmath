@@ -118,6 +118,11 @@ $11-6=5$, tens $8-1-4=3$. So $81-46=35$.
 $53-17=\square$
 ::key 36
 $53-17=36$.
+
+::sa TH
+A park has $65$ tickets for its little train, and $38$ have been sold. How many tickets are left?
+::key 27
+Ones: trade $1$ ten, then $15-8=7$. Tens: $6-3-1=2$. There are $27$ tickets left.
 :::
 
 ## Play with your family

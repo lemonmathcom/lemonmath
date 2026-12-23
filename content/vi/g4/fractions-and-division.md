@@ -371,4 +371,9 @@ Số chia là mẫu số, nên $?=5$.
 Phân số $\dfrac{10}{10}$ bằng số nào?
 ::key 1
 $10:10=1$.
+
+::sa NB
+Cô giáo chia đều $5$ chiếc bánh cho $8$ bạn trực nhật. Viết phân số chỉ phần bánh của mỗi bạn (tính theo chiếc bánh). Hỏi tử số của phân số đó là mấy?
+::key 5
+Mỗi bạn được $5:8=\dfrac{5}{8}$ (chiếc bánh). Tử số của $\dfrac{5}{8}$ là $5$.
 :::

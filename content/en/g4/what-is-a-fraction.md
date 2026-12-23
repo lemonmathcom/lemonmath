@@ -375,4 +375,9 @@ $12-5=7$ pieces.
 What is the denominator of the fraction $\dfrac{3}{8}$?
 ::key 8
 The denominator is the number underneath, $8$.
+
+::sa NB
+A rug is divided into $12$ equal squares, and $5$ of them are blue. Write the fraction of the rug that is blue. What is its numerator?
+::key 5
+The blue part is $\dfrac{5}{12}$ of the rug. The numerator is the number of blue squares, which is $5$.
 :::

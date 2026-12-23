@@ -112,6 +112,11 @@ $2\times6=12$, so $12\div2=6$.
 $16:2=\square$
 ::key 8
 $16:2=8$.
+
+::sa TH
+Nam packs $15$ mooncakes equally into $5$ boxes. How many mooncakes are in each box?
+::key 3
+Sharing $15$ mooncakes equally among $5$ boxes gives $15\div5=3$ (mooncakes). Each box has $3$ mooncakes.
 :::
 
 ## Play with your family

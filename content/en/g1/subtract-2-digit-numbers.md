@@ -32,6 +32,12 @@ Ones · $7-3=4$. Tens · $5-2=3$. $57-23=34$.
 Ones · $6-1=5$. Tens · $8-4=4$. $86-41=45$.
 :::
 
+## Try together 3
+
+:::example Lan's comic book has $58$ pages. Lan has read $24$ pages. How many pages are not read yet?
+To find the unread pages, work out $58-24$. Ones · $8-4=4$. Tens · $5-2=3$. There are $34$ pages not read yet.
+:::
+
 ## Your turn
 
 :::exercise
@@ -111,6 +117,11 @@ $8-2=6$ and $7-3=4$, so $78-32=46$.
 $38-12=\square$
 ::key 26
 $38-12=26$.
+
+::sa TH
+A bus carries $47$ passengers. At the stop, $15$ passengers get off. How many passengers are left on the bus?
+::key 32
+Subtract the ones: $7-5=2$. Subtract the tens: $4-1=3$. So $47-15=32$. There are $32$ passengers left.
 :::
 
 ## Play with your family

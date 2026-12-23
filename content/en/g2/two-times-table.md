@@ -56,6 +56,12 @@ Count in groups. $2+2+2+2+2+2=12$. $2\times 6=12$.
 Count in groups. $5+5+5+5=20$. $5\times 4=20$.
 :::
 
+## Try together 3
+
+:::example There are $6$ hands waving hello. Each hand has $5$ fingers. How many fingers are there altogether?
+We take $5$ fingers $6$ times. Count on $5$ at a time, $6$ times. $5\times6=30$. There are $30$ fingers.
+:::
+
 ## Your turn
 
 :::exercise
@@ -130,6 +136,11 @@ $5\times4=5+5+5+5=20$.
 Work out $5\times6$.
 ::key 30
 $5\times6=30$.
+
+::sa TH
+There are $7$ pairs of chopsticks on the dinner table. Each pair has $2$ chopsticks. How many chopsticks are there altogether?
+::key 14
+We take $2$ chopsticks $7$ times. So $2\times7=14$. There are $14$ chopsticks.
 :::
 
 ## Play with your family

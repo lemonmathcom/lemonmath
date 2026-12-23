@@ -460,4 +460,9 @@ $25\times8\times4=(25\times4)\times8=100\times8=800$.
 Calculate quickly $54\times7+54\times3$.
 ::key 540
 $54\times7+54\times3=54\times(7+3)=54\times10=540$.
+
+::sa TH
+A circus tent has $4$ seating sections, each section has $18$ rows, and each row has $25$ seats. How many seats are there altogether?
+::key 1800
+The number of seats is $4\times18\times25$. Swap the order to pair $4$ with $25$: $(4\times25)\times18=100\times18=1\,800$ seats.
 :::

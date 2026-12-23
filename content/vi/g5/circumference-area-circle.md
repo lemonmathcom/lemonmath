@@ -475,4 +475,9 @@ $C=20\times3{,}14=62{,}8$ cm.
 Hình tròn có bán kính $10$ cm. Diện tích hình tròn là bao nhiêu xăng-ti-mét vuông?
 ::key 314
 $S=10\times10\times3{,}14=314\ \text{cm}^2$.
+
+::sa TH
+Chú chuột Tí chạy trong bánh xe quay có đường kính $20$ cm. Lấy $\pi$ là $3{,}14$. Hỏi bánh xe quay một vòng thì chú chuột chạy được bao nhiêu xăng-ti-mét?
+::key 62,8
+Quãng đường một vòng bằng chu vi bánh xe: $20\times3{,}14=62{,}8$ (cm).
 :::

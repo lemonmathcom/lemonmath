@@ -373,4 +373,9 @@ $999$ is odd, so the greatest even number is $998$.
 How many one-digit odd numbers are there?
 ::key 5
 The one-digit odd numbers are $1$, $3$, $5$, $7$, $9$.
+
+::sa TH
+A football team has $15$ children wearing shirts numbered from $1$ to $15$. The children with even numbers line up for a photo. How many children are in that line?
+::key 7
+The even numbers from $1$ to $15$ are $2$, $4$, $6$, $8$, $10$, $12$ and $14$. There are $7$ children in that line.
 :::

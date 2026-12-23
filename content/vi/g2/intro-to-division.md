@@ -112,6 +112,11 @@ $2\times6=12$ nên $12:2=6$.
 $16:2=\square$
 ::key 8
 $16:2=8$.
+
+::sa TH
+Nam xếp đều $15$ chiếc bánh trung thu vào $5$ hộp. Hỏi mỗi hộp có mấy chiếc bánh?
+::key 3
+Chia đều $15$ chiếc bánh cho $5$ hộp, ta có $15:5=3$ (chiếc). Mỗi hộp có $3$ chiếc bánh.
 :::
 
 ## Chơi cùng bố mẹ

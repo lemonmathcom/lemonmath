@@ -389,4 +389,9 @@ Chữ số hàng đơn vị là $6$, làm tròn lên: $276\approx 280$.
 Làm tròn $649$ đến hàng trăm.
 ::key 600
 Chữ số hàng chục là $4$, làm tròn xuống: $649\approx 600$.
+
+::sa TH
+Cả lớp thi đoán số kẹo trong lọ. Cô mở lọ ra đếm được $346$ viên. Hỏi làm tròn số kẹo đến hàng chục thì được số nào?
+::key 350
+Chữ số hàng đơn vị là $6$, lớn hơn $5$ nên làm tròn lên. Ta được số $350$.
 :::

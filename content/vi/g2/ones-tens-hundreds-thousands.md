@@ -37,6 +37,12 @@ $1$ chục là $10$. Đọc là mười.
 Mười chục là một trăm. $100$.
 :::
 
+## Cùng làm 3
+
+:::example Chi buộc hoa hồng thành $6$ bó, mỗi bó một chục bông. Chi có bao nhiêu bông hoa hồng?
+$6$ bó là $6$ chục. $6$ chục là $60$. Chi có $60$ bông hoa hồng.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -117,6 +123,11 @@ $1$ nghìn gồm $10$ trăm.
 $10\times 10=\square$
 ::key 100
 $10\times 10=100$.
+
+::sa TH
+Trong thùng có $4$ hộp bút, mỗi hộp $100$ chiếc. Hỏi trong thùng có tất cả bao nhiêu chiếc bút?
+::key 400
+Mỗi hộp là một trăm chiếc bút. $4$ hộp là $4$ trăm, viết là $400$. Có $400$ chiếc bút.
 :::
 
 ## Chơi cùng bố mẹ

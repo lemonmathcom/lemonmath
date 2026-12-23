@@ -135,6 +135,11 @@ Count: eight, nine. The number after $8$ is $9$.
 Count backwards: $10, 9, 8, \square, 6$. Which number goes in the box?
 ::key 7
 After $8$ comes $7$, then $6$.
+
+::sa NB
+There are $7$ candles on An's birthday cake. Mum puts $1$ more candle on it. How many candles are there altogether?
+::key 8
+Count on one from $7$ to get $8$. There are $8$ candles.
 :::
 
 ## Play with your family

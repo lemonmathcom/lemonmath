@@ -389,4 +389,9 @@ The ones digit is $6$, round up: $276\approx 280$.
 Round $649$ to the nearest hundred.
 ::key 600
 The tens digit is $4$, round down: $649\approx 600$.
+
+::sa TH
+The class guesses how many sweets are in a jar. The teacher opens it and counts $346$ sweets. What number do you get when you round this to the nearest ten?
+::key 350
+The ones digit is $6$, which is more than $5$, so round up. We get $350$.
 :::

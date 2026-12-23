@@ -563,4 +563,9 @@ The two sides next to the right angle are the base and the height: $6\times5\div
 A trapezium has bases $6$ cm and $10$ cm and area $48\ \text{cm}^2$. What is the height of the trapezium in centimetres?
 ::key 6
 $48\times2=96$ and $96\div(6+10)=6$ cm.
+
+::sa TH
+The sail on Lan's toy boat is a triangle with base $8$ cm and height $6$ cm. What is the area of the sail in square centimetres?
+::key 24
+The area of the sail is $8\times6\div2=24\ (\text{cm}^2)$.
 :::

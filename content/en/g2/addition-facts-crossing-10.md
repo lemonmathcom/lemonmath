@@ -47,6 +47,12 @@ Split $6=1+5$. $9+1=10$. $10+5=15$. $9+6=15$.
 Split $5=2+3$. $8+2=10$. $10+3=13$. $8+5=13$.
 :::
 
+## Try together 3
+
+:::example There are $8$ fireflies blinking in the garden. Then $5$ more fireflies fly in. How many fireflies are there altogether?
+More flying in means adding. Split $5$ into $2$ and $3$ to make $10$ with $8$. Add $3$ more to get $13$. There are $13$ fireflies altogether.
+:::
+
 ## Your turn
 
 :::exercise
@@ -121,6 +127,11 @@ $9+7=9+1+6=10+6=16$.
 Work out $9+8$.
 ::key 17
 $9+8=9+1+7=10+7=17$.
+
+::sa TH
+Class 2A's football team scores $7$ goals in the first match and $7$ goals in the next, and the whole class cheers. How many goals does the team score altogether?
+::key 14
+Split $7$ into $3$ and $4$. Join $7$ and $3$ to get $10$, then add $4$ to get $14$. The team scores $14$ goals.
 :::
 
 ## Play with your family

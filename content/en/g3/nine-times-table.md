@@ -62,6 +62,10 @@ Now work backwards. Grandma has $45$ cakes and puts $9$ on each tray. How many t
 So $45\div9=5$. Grandma needs $5$ trays.
 :::
 
+:::example Each small noughts-and-crosses board has $9$ squares. How many squares are there on $7$ such boards?
+We take $9$ squares $7$ times. Think $10\times7=70$, then take away $7$ to get $63$. So $9\times7=63$. There are $63$ squares.
+:::
+
 :::warning Mistakes to watch for
 - Taking away the wrong amount: $9\times6=60-9=51$. Take away one lot of $6$: $60-6=54$.
 - Forgetting the unit. Write "$5$ trays", not just "$5$".

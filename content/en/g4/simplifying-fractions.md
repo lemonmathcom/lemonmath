@@ -149,6 +149,18 @@ Both methods give $\dfrac{3}{12}=\dfrac{1}{4}$.
 **Look back.** Two methods give the same conclusion, so we trust the result. What if Binh had eaten $\dfrac{1}{3}$ of the cake? Since $\dfrac{1}{3}=\dfrac{4}{12}$ and $4>3$, Binh would have eaten more than An.
 :::
 
+:::example A $60$-piece jigsaw
+Minh is doing a $60$-piece jigsaw and has placed $45$ pieces. Write the part he has done as a fraction in its simplest form. What does the fraction become if he places $5$ more pieces?
+
+**Solution.** At first, he has done $\dfrac{45}{60}$ of the picture. Divide the numerator and denominator by $15$:
+$$\dfrac{45}{60}=\dfrac{45\div15}{60\div15}=\dfrac{3}{4}.$$
+
+With $5$ more pieces, he has $45+5=50$ pieces, which is $\dfrac{50}{60}$ of the picture. Divide the numerator and denominator by $10$:
+$$\dfrac{50}{60}=\dfrac{50\div10}{60\div10}=\dfrac{5}{6}.$$
+
+So Minh has done $\dfrac{3}{4}$ of the picture at first, and then $\dfrac{5}{6}$ of it.
+:::
+
 :::warning Mistakes to watch out for
 - **Adding the same number to the numerator and denominator.** **Incorrect** $\dfrac{3}{5}=\dfrac{4}{6}$. **Why?** The basic property only allows **multiplying** or **dividing** both numbers, not adding. **Correction** $\dfrac{3}{5}=\dfrac{6}{10}$ (multiply both by $2$).
 - **Not simplifying all the way.** **Incorrect** $\dfrac{12}{18}=\dfrac{6}{9}$ and stop. **Why?** $6$ and $9$ are still both divisible by $3$. **Correction** $\dfrac{12}{18}=\dfrac{2}{3}$.
@@ -483,4 +495,9 @@ Since $20=5\times4$, $x=3\times4=12$.
 Simplify $\dfrac{24}{36}$ to its simplest form, then work out the sum of the numerator and denominator of that fraction.
 ::key 5
 $\dfrac{24}{36}=\dfrac{2}{3}$ and $2+3=5$.
+
+::sa TH
+A cake is cut into $24$ equal slices, and the family has eaten $18$ of them. Write the part eaten as a fraction in its simplest form. What is its numerator?
+::key 3
+The part eaten is $\dfrac{18}{24}$. Dividing the numerator and denominator by $6$ gives $\dfrac{3}{4}$. The numerator is $3$.
 :::

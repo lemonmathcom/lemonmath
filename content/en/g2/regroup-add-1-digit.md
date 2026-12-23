@@ -33,6 +33,12 @@ Ones · $7+5=12$. Write $2$ and carry $1$. Tens · $2+0+1=3$. $27+5=32$.
 Ones · $6+8=14$. Write $4$ and carry $1$. Tens · $4+0+1=5$. $46+8=54$.
 :::
 
+## Try together 3
+
+:::example Ants carry $28$ grains of rice home, then carry $6$ more grains. How many grains of rice do they carry?
+Carrying more means adding. Work out $28+6$. Ones · $8+6=14$, write $4$ and carry $1$. Tens · $2+1=3$. The ants carry $34$ grains of rice.
+:::
+
 ## Your turn
 
 :::exercise
@@ -112,6 +118,11 @@ $5+8=13$, write $3$ carry $1$; $7+1=8$. So $75+8=83$.
 $38+5=\square$
 ::key 43
 $38+5=43$.
+
+::sa TH
+A children's coaster carries $27$ riders, then $7$ more riders get on. How many riders are on it altogether?
+::key 34
+Ones: $7+7=14$, write $4$ and carry $1$. Tens: $2+1=3$. There are $34$ riders on it.
 :::
 
 ## Play with your family

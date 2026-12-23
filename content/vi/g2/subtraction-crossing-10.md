@@ -61,6 +61,12 @@ Tách $5=3+2$. $13-3=10$. $10-2=8$. $13-5=8$.
 Tách $7=5+2$. $15-5=10$. $10-2=8$. $15-7=8$.
 :::
 
+## Cùng làm 3
+
+:::example Cây ổi trước sân có $13$ quả chín. Chim ăn mất $5$ quả. Còn mấy quả ổi?
+Ăn mất thì trừ đi. Em tính $13-5$. Tách $5$ thành $3$ và $2$. $13-3=10$. $10-2=8$. Còn $8$ quả ổi.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -140,6 +146,11 @@ $17-8=17-7-1=10-1=9$.
 $16-8=\square$
 ::key 8
 $16-8=8$.
+
+::sa TH
+Gà mẹ có $14$ chú gà con. $6$ chú chui vào dưới cánh mẹ. Hỏi còn mấy chú gà con ở bên ngoài?
+::key 8
+Tách $6$ thành $4$ và $2$. Ta có $14-4=10$, rồi $10-2=8$. Còn $8$ chú gà con ở bên ngoài.
 :::
 
 ## Chơi cùng bố mẹ

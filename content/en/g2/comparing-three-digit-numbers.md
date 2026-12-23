@@ -45,6 +45,12 @@ Compare the hundreds. $345<406$.
 Compare the tens. $567>541$.
 :::
 
+## Try together 3
+
+:::example The path past the garden to Grandma's house is $412$ steps, and the path past the pond is $425$ steps. Which path is shorter?
+Compare place by place from left to right. Both have $4$ hundreds. In the tens place, $1<2$, so $412<425$. The path past the garden is shorter.
+:::
+
 ## Your turn
 
 :::exercise
@@ -124,6 +130,11 @@ The hundreds digit $7$ is the greatest.
 $230+10=\square$
 ::key 240
 $230+10=240$.
+
+::sa NB
+Three children play a video game: Hà scores $518$ points, Lan scores $540$ points, and Mai scores $495$ points. What is the highest score?
+::key 540
+Compare the hundreds: $518$ and $540$ have $5$ hundreds, but $495$ has only $4$ hundreds. Compare the tens: $540$ has $4$ tens and $518$ has $1$ ten. The highest score is $540$.
 :::
 
 ## Play with your family

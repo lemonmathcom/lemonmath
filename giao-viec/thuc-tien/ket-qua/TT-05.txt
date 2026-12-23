@@ -1,0 +1,171 @@
+### CAU g2/subtraction-crossing-10
+MUC: TH
+DAP_SO: 8
+PHEP_TINH: 14-6
+DE_VI: Gà mẹ có $14$ chú gà con. $6$ chú chui vào dưới cánh mẹ. Hỏi còn mấy chú gà con ở bên ngoài?
+GIAI_VI: Tách $6$ thành $4$ và $2$. Ta có $14-4=10$, rồi $10-2=8$. Còn $8$ chú gà con ở bên ngoài.
+DE_EN: Mother Hen has $14$ chicks. $6$ of them tuck under her wings. How many chicks are still outside?
+GIAI_EN: Split $6$ into $4$ and $2$. We have $14-4=10$, then $10-2=8$. There are $8$ chicks still outside.
+### HET
+
+### VIDU g2/subtraction-crossing-10
+PHEP_TINH: 13-5==8
+TEN_VI: Cây ổi trước sân có $13$ quả chín. Chim ăn mất $5$ quả. Còn mấy quả ổi?
+TEN_EN: A guava tree has $13$ ripe fruits. Birds eat $5$ of them. How many guavas are left?
+NOI_DUNG_VI:
+Ăn mất thì trừ đi. Em tính $13-5$. Tách $5$ thành $3$ và $2$. $13-3=10$. $10-2=8$. Còn $8$ quả ổi.
+NOI_DUNG_EN:
+Eaten means taken away. Work out $13-5$. Split $5$ into $3$ and $2$. $13-3=10$. $10-2=8$. There are $8$ guavas left.
+### HET
+
+### CAU g2/three-digit-numbers
+MUC: NB
+DAP_SO: 307
+PHEP_TINH: 3*100+7
+DE_VI: Bạn mới của An đố: "Số nhà tớ gồm $3$ trăm, $0$ chục và $7$ đơn vị." Hỏi số nhà của bạn là số nào?
+GIAI_VI: Viết lần lượt chữ số hàng trăm, hàng chục, hàng đơn vị: $3$, $0$, $7$. Số nhà của bạn là $307$.
+DE_EN: An's new friend sets a riddle: "My house number has $3$ hundreds, $0$ tens and $7$ ones." What is the friend's house number?
+GIAI_EN: Write the hundreds, tens and ones digits in order: $3$, $0$, $7$. The friend's house number is $307$.
+### HET
+
+### VIDU g2/three-digit-numbers
+PHEP_TINH: 2*100+5*10+4==254
+TEN_VI: Số trên vé gửi xe của mẹ gồm $2$ trăm, $5$ chục và $4$ đơn vị. Đó là số nào?
+TEN_EN: The number on Mum's parking ticket has $2$ hundreds, $5$ tens and $4$ ones. What number is it?
+NOI_DUNG_VI:
+Viết lần lượt chữ số hàng trăm, hàng chục, hàng đơn vị: $2$, $5$, $4$. Số trên vé là $254$, đọc là hai trăm năm mươi tư.
+NOI_DUNG_EN:
+Write the hundreds, tens and ones digits in order: $2$, $5$, $4$. The number is $254$. We read it as two hundred and fifty-four.
+### HET
+
+### CAU g2/two-times-table
+MUC: TH
+DAP_SO: 14
+PHEP_TINH: 2*7
+DE_VI: Bữa cơm có $7$ đôi đũa. Mỗi đôi gồm $2$ chiếc. Hỏi có tất cả bao nhiêu chiếc đũa?
+GIAI_VI: $2$ chiếc được lấy $7$ lần. Ta có $2\times7=14$. Có $14$ chiếc đũa.
+DE_EN: There are $7$ pairs of chopsticks on the dinner table. Each pair has $2$ chopsticks. How many chopsticks are there altogether?
+GIAI_EN: We take $2$ chopsticks $7$ times. So $2\times7=14$. There are $14$ chopsticks.
+### HET
+
+### VIDU g2/two-times-table
+PHEP_TINH: 5*6==30
+TEN_VI: Có $6$ bàn tay vẫy chào. Mỗi bàn tay có $5$ ngón. Có tất cả bao nhiêu ngón tay?
+TEN_EN: There are $6$ hands waving hello. Each hand has $5$ fingers. How many fingers are there altogether?
+NOI_DUNG_VI:
+$5$ ngón tay được lấy $6$ lần. Đếm thêm $5$ cho đủ $6$ lần. $5\times6=30$. Có $30$ ngón tay.
+NOI_DUNG_EN:
+We take $5$ fingers $6$ times. Count on $5$ at a time, $6$ times. $5\times6=30$. There are $30$ fingers.
+### HET
+
+### CAU g2/vietnamese-money
+MUC: TH
+DAP_SO: 8
+PHEP_TINH: 20-12
+DE_VI: Chi mua bóng bay ở công viên hết $12$ nghìn đồng. Chi đưa tờ $20$ nghìn đồng. Hỏi Chi được trả lại bao nhiêu nghìn đồng?
+GIAI_VI: Số tiền trả lại là $20-12=8$ (nghìn đồng). Chi được trả lại $8$ nghìn đồng.
+DE_EN: Chi buys balloons at the park for $12$ thousand dong. She pays with a $20$ thousand dong note. How many thousand dong does she get back?
+GIAI_EN: The change is $20-12=8$ (thousand dong). Chi gets $8$ thousand dong back.
+### HET
+
+### CAU g3/addition-within-100000
+MUC: TH
+DAP_SO: 830
+PHEP_TINH: 6450-5620
+DE_VI: Hôm qua bà đi được $5\,620$ bước chân. Hôm nay bà đi được $6\,450$ bước chân. Hỏi hôm nay bà đi nhiều hơn hôm qua bao nhiêu bước chân?
+GIAI_VI: Đặt tính thẳng cột rồi trừ: $6\,450-5\,620=830$ (bước). Hôm nay bà đi nhiều hơn $830$ bước chân.
+DE_EN: Grandma walked $5\,620$ steps yesterday. Today she walked $6\,450$ steps. How many more steps did Grandma walk today than yesterday?
+GIAI_EN: Line up the place values and subtract: $6\,450-5\,620=830$ steps. Grandma walked $830$ more steps today.
+### HET
+
+### CAU g3/area-square-centimetres
+MUC: TH
+DAP_SO: 45
+PHEP_TINH: 9*5
+DE_VI: Dũng tự vẽ một nhãn vở hình chữ nhật dài $9$ cm và rộng $5$ cm. Hỏi diện tích nhãn vở bằng bao nhiêu xăng-ti-mét vuông?
+GIAI_VI: Diện tích hình chữ nhật là $9\times5=45\ (\text{cm}^2)$. Diện tích nhãn vở là $45\ \text{cm}^2$.
+DE_EN: Dũng draws a rectangular notebook label $9$ cm long and $5$ cm wide. What is the area of the label in square centimetres?
+GIAI_EN: The area of the rectangle is $9\times5=45\ (\text{cm}^2)$. The label area is $45\ \text{cm}^2$.
+### HET
+
+### VIDU g3/area-square-centimetres
+PHEP_TINH: 12*8==96 and 4*4==16 and 96-16==80
+TEN_VI: Bưu thiếp chừa ô dán ảnh
+TEN_EN: Postcard with a photo space
+NOI_DUNG_VI:
+Hà làm một tấm bưu thiếp hình chữ nhật dài $12$ cm, rộng $8$ cm. Ở giữa, Hà chừa một ô vuông cạnh $4$ cm để dán ảnh. Hỏi phần diện tích còn lại của bưu thiếp là bao nhiêu xăng-ti-mét vuông?
+
+**Lời giải.** Diện tích tấm bưu thiếp là:
+$$12\times8=96\ (\text{cm}^2).$$
+
+Diện tích ô vuông dán ảnh là:
+$$4\times4=16\ (\text{cm}^2).$$
+
+Phần diện tích còn lại là:
+$$96-16=80\ (\text{cm}^2).$$
+
+Vậy phần diện tích còn lại là $80\ \text{cm}^2$.
+NOI_DUNG_EN:
+Hà makes a rectangular postcard $12$ cm long and $8$ cm wide. In the middle, Hà leaves a square space of side $4$ cm to paste a photo. What is the remaining area of the postcard in square centimetres?
+
+**Solution.** The area of the postcard is:
+$$12\times8=96\ (\text{cm}^2).$$
+
+The area of the square photo space is:
+$$4\times4=16\ (\text{cm}^2).$$
+
+The remaining area is:
+$$96-16=80\ (\text{cm}^2).$$
+
+So the remaining area is $80\ \text{cm}^2$.
+### HET
+
+### CAU g3/circle-centre-radius-diameter
+MUC: TH
+DAP_SO: 28
+PHEP_TINH: 14*2
+DE_VI: Một chiếc pi-da tròn có bán kính $14$ cm, đặt vừa khít trong hộp vuông. Hỏi cạnh hộp vuông dài ít nhất bao nhiêu xăng-ti-mét?
+GIAI_VI: Cạnh hộp vuông bằng đường kính chiếc pi-da: $14\times2=28$ (cm). Cạnh hộp dài ít nhất $28$ cm.
+DE_EN: A round pizza has radius $14$ cm and fits snugly inside a square box. How many centimetres long is a side of the box at least?
+GIAI_EN: The side of the box equals the diameter of the pizza: $14\times2=28$ cm. The side is at least $28$ cm.
+### HET
+
+### VIDU g3/circle-centre-radius-diameter
+PHEP_TINH: 84//2==42
+TEN_VI: Sợi dây qua tâm vòng lắc
+TEN_EN: String across the hula hoop
+NOI_DUNG_VI:
+Một sợi dây căng thẳng qua tâm vòng lắc eo có độ dài $84$ cm. Hỏi bán kính của vòng lắc đó là bao nhiêu xăng-ti-mét?
+
+**Lời giải.** Sợi dây đi qua tâm và có hai đầu trên đường tròn nên đó là đường kính. Bán kính của vòng lắc là:
+$$84:2=42\ (\text{cm}).$$
+
+Vậy bán kính của vòng lắc là $42$ cm.
+NOI_DUNG_EN:
+A taut string passing through the centre of a hula hoop is $84$ cm long. What is the radius of the hoop in centimetres?
+
+**Solution.** The string passes through the centre with both ends on the circle, so it is the diameter. The radius of the hoop is:
+$$84\div2=42\ (\text{cm}).$$
+
+So the radius of the hoop is $42$ cm.
+### HET
+
+### CAU g3/divide-4-digit-by-1-digit
+MUC: TH
+DAP_SO: 602
+PHEP_TINH: 2408//4
+DE_VI: Lan chia đều $2\,408$ hạt hướng dương vào $4$ gói để trồng. Hỏi mỗi gói có bao nhiêu hạt hướng dương?
+GIAI_VI: Chia từ trái sang phải: $2\,408:4=602$ (hạt). Mỗi gói có $602$ hạt hướng dương.
+DE_EN: Lan shares $2\,408$ sunflower seeds equally into $4$ packets for planting. How many sunflower seeds are in each packet?
+GIAI_EN: Divide from left to right: $2\,408\div4=602$ seeds. Each packet has $602$ sunflower seeds.
+### HET
+
+### CAU g3/five-digit-numbers
+MUC: TH
+DAP_SO: 750
+PHEP_TINH: 10000-9250
+DE_VI: Phim ngắn của lớp Minh đã có $9\,250$ lượt xem. Lớp muốn đạt mốc $10\,000$ lượt xem. Hỏi phim còn thiếu bao nhiêu lượt xem?
+GIAI_VI: Số lượt xem còn thiếu là $10\,000-9\,250=750$ (lượt). Phim còn thiếu $750$ lượt xem.
+DE_EN: A short film made by Minh's class has $9\,250$ views. The class wants to reach $10\,000$ views. How many more views does the film need?
+GIAI_EN: The number of views still needed is $10\,000-9\,250=750$. The film needs $750$ more views.
+### HET

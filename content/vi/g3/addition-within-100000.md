@@ -487,4 +487,9 @@ $25\,000+37\,500=62\,500$. Tổng các chữ số là $6+2+5+0+0=13$.
 Tính $80\,000-76\,500$.
 ::key 3500
 $80\,000-76\,500=3\,500$.
+
+::sa TH
+Hôm qua bà đi được $5\,620$ bước chân. Hôm nay bà đi được $6\,450$ bước chân. Hỏi hôm nay bà đi nhiều hơn hôm qua bao nhiêu bước chân?
+::key 830
+Đặt tính thẳng cột rồi trừ: $6\,450-5\,620=830$ (bước). Hôm nay bà đi nhiều hơn $830$ bước chân.
 :::

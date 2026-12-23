@@ -31,6 +31,12 @@ Three groups of four. $4\times3=12$.
 Two times five is ten. The factors are $2$ and $5$. The product is $10$.
 :::
 
+## Try together 3
+
+:::example Tí cuts out $4$ paper flowers, each with $5$ petals. How many petals are there altogether?
+We take $5$ petals $4$ times. $5\times4=5+5+5+5=20$. There are $20$ petals altogether.
+:::
+
 ## Your turn
 
 :::exercise
@@ -111,6 +117,11 @@ $2\times5=2+2+2+2+2=10$.
 $3\times 4=\square$
 ::key 12
 $3\times 4=12$.
+
+::sa TH
+There are $5$ tricycles in the playground. Each one has $3$ wheels. How many wheels are there altogether?
+::key 15
+We take $3$ wheels $5$ times. So $3\times5=3+3+3+3+3=15$. There are $15$ wheels altogether.
 :::
 
 ## Play with your family

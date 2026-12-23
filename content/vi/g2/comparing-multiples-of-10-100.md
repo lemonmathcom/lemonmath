@@ -47,6 +47,12 @@ So hàng chục. $40<50$.
 So hàng trăm. $300>200$.
 :::
 
+## Cùng làm 3
+
+:::example Chi xếp toà nhà đồ chơi từ $300$ khối gỗ, Dũng xếp toà nhà từ $200$ khối gỗ. Toà nhà nào dùng nhiều khối gỗ hơn?
+So sánh hai số tròn trăm. $3$ trăm lớn hơn $2$ trăm nên $300>200$. Toà nhà của Chi dùng nhiều khối gỗ hơn.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -126,6 +132,11 @@ $8$ chục là số chục lớn nhất.
 $300-100=\square$
 ::key 200
 $300-100=200$.
+
+::sa NB
+Bộ xếp hình của An có $300$ mảnh, bộ của Bình có $400$ mảnh. Bộ nhiều mảnh hơn có bao nhiêu mảnh?
+::key 400
+Đếm theo trăm: $4$ trăm nhiều hơn $3$ trăm nên $400>300$. Bộ nhiều mảnh hơn có $400$ mảnh.
 :::
 
 ## Chơi cùng bố mẹ

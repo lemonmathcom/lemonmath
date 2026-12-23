@@ -55,6 +55,12 @@ Use multiplication. $2\times 6=12$. $12:2=6$.
 Use multiplication. $5\times 4=20$. $20:5=4$.
 :::
 
+## Try together 3
+
+:::example Minh shares $20$ strawberries equally among $5$ bowls. How many strawberries are in each bowl?
+To share $20$ strawberries among $5$ bowls, use the division facts for $5$. $20\div5=4$. Each bowl has $4$ strawberries.
+:::
+
 ## Your turn
 
 :::exercise
@@ -134,6 +140,11 @@ $2\times9=18$, so $18\div2=9$.
 $30:5=\square$
 ::key 6
 $30:5=6$.
+
+::sa TH
+Outside the classroom door, $18$ sandals are lined up in pairs. How many pairs of sandals are there altogether?
+::key 9
+Each pair has $2$ sandals. Divide $18\div2=9$ (pairs). There are $9$ pairs altogether.
 :::
 
 ## Play with your family

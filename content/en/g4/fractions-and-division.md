@@ -370,4 +370,9 @@ The divisor is the denominator, so $?=5$.
 Which number is equal to the fraction $\dfrac{10}{10}$?
 ::key 1
 $10\div10=1$.
+
+::sa NB
+The teacher shares $5$ cakes equally among $8$ children who helped tidy the classroom. Write the fraction of a cake that each child gets. What is its numerator?
+::key 5
+Each child gets $5\div8=\dfrac{5}{8}$ of a cake. The numerator of $\dfrac{5}{8}$ is $5$.
 :::

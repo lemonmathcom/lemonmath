@@ -47,6 +47,12 @@ Compare the tens. $40<50$.
 Compare the hundreds. $300>200$.
 :::
 
+## Try together 3
+
+:::example Chi builds a toy tower from $300$ wooden blocks, and Dũng builds one from $200$ blocks. Which tower uses more blocks?
+Compare the hundreds. $3$ hundreds is greater than $2$ hundreds, so $300>200$. Chi's tower uses more blocks.
+:::
+
 ## Your turn
 
 :::exercise
@@ -126,6 +132,11 @@ $8$ tens is the greatest number of tens.
 $300-100=\square$
 ::key 200
 $300-100=200$.
+
+::sa NB
+An's puzzle set has $300$ pieces, and Bình's set has $400$ pieces. How many pieces are in the set with more pieces?
+::key 400
+Count in hundreds: $4$ hundreds is more than $3$ hundreds, so $400>300$. The set with more pieces has $400$ pieces.
 :::
 
 ## Play with your family

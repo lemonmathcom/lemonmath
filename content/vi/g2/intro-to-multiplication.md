@@ -31,6 +31,12 @@ Có ba nhóm bốn. $4\times3=12$.
 Hai nhân năm bằng mười. Thừa số là $2$ và $5$. Tích là $10$.
 :::
 
+## Cùng làm 3
+
+:::example Tí cắt $4$ bông hoa giấy, mỗi bông có $5$ cánh. Hỏi có tất cả bao nhiêu cánh hoa?
+$5$ cánh hoa được lấy $4$ lần. $5\times4=5+5+5+5=20$. Có tất cả $20$ cánh hoa.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -111,6 +117,11 @@ $2\times5=2+2+2+2+2=10$.
 $3\times 4=\square$
 ::key 12
 $3\times 4=12$.
+
+::sa TH
+Sân chơi có $5$ chiếc xe ba bánh. Mỗi chiếc có $3$ bánh xe. Hỏi có tất cả bao nhiêu bánh xe?
+::key 15
+$3$ bánh xe được lấy $5$ lần. Ta có $3\times5=3+3+3+3+3=15$. Có tất cả $15$ bánh xe.
 :::
 
 ## Chơi cùng bố mẹ

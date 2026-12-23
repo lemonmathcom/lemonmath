@@ -39,6 +39,12 @@ Hình dưới có mấy thùng, mấy chồng và mấy quyển rời? Em đọc
 $4$ trăm, $0$ chục, $6$ đơn vị. $406=400+6$.
 :::
 
+## Cùng làm 3
+
+:::example Số trên vé gửi xe của mẹ gồm $2$ trăm, $5$ chục và $4$ đơn vị. Đó là số nào?
+Viết lần lượt chữ số hàng trăm, hàng chục, hàng đơn vị: $2$, $5$, $4$. Số trên vé là $254$, đọc là hai trăm năm mươi tư.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -119,6 +125,11 @@ Số $982$ có $9$ trăm, $8$ chục, $2$ đơn vị.
 $400+20+3=\square$
 ::key 423
 $400+20+3=423$.
+
+::sa NB
+Bạn mới của An đố: "Số nhà tớ gồm $3$ trăm, $0$ chục và $7$ đơn vị." Hỏi số nhà của bạn là số nào?
+::key 307
+Viết lần lượt chữ số hàng trăm, hàng chục, hàng đơn vị: $3$, $0$, $7$. Số nhà của bạn là $307$.
 :::
 
 ## Chơi cùng bố mẹ

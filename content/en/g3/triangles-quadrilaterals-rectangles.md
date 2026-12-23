@@ -118,6 +118,21 @@ Join the opposite vertices $A$ and $C$ of rectangle $ABCD$. Into how many triang
 So the rectangle is divided into $2$ triangles.
 :::
 
+:::example A lollipop-stick photo frame
+Mai glues four lollipop sticks together to make a photo frame with $4$ right angles. Two long sticks are equal at $15$ cm each, and two short sticks are equal at $10$ cm each.
+
+a) What shape is the photo frame?
+
+b) If Mai makes a square photo frame using four sticks of length $12$ cm instead, what is the total length of the four sticks in centimetres?
+
+**Solution.** a) The frame has $4$ corners, $4$ sides and $4$ right angles. Opposite sides are equal in length, while the long and short sides are not equal, so the frame is a rectangle.
+
+b) A square has $4$ equal sides, each $12$ cm long. The total length of the four sticks is:
+$$12\times4=48\ (\text{cm}).$$
+
+So the total length of the four sticks is $48$ cm.
+:::
+
 :::warning Mistakes to watch out for
 - **Calling a rectangle with unequal sides a square.** A lot of students mix this up. A shape with two sides of $6$ cm and two sides of $2$ cm is not a square, because a square needs $4$ equal sides. It is a rectangle.
 - **Mixing up opposite sides.** Suppose $ABCD$ is a rectangle and $AB=4$ cm. Writing $BC=4$ cm is wrong, because $BC$ is not opposite $AB$. The right answer is $CD=4$ cm. Find the opposite side before you write.

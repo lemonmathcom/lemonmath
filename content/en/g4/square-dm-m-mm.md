@@ -456,4 +456,9 @@ $9\times100=900$.
 Convert $2\,400\ \text{cm}^2$ into $\text{dm}^2$.
 ::key 24
 $2\,400\div100=24$.
+
+::sa TH
+Mai covers a tabletop with an area of $2\ \text{m}^2$ in coloured paper. How many square decimetres of paper does she need?
+::key 200
+We know $1\ \text{m}^2=100\ \text{dm}^2$. So $2\ \text{m}^2=200\ \text{dm}^2$. Mai needs $200\ \text{dm}^2$ of paper.
 :::

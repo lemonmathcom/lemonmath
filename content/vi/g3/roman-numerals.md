@@ -388,4 +388,9 @@ XVIII $=10+5+3=18$.
 Số La Mã XIV có giá trị bằng bao nhiêu?
 ::key 14
 XIV gồm X là $10$ và IV là $4$, nên XIV có giá trị $10+4=14$.
+
+::sa TH
+Cuốn truyện có XVIII chương. Lan đã đọc xong XII chương. Hỏi còn mấy chương nữa thì hết truyện?
+::key 6
+Số XVIII là $18$, số XII là $12$. Số chương còn lại là $18-12=6$ (chương).
 :::

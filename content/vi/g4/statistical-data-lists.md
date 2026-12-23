@@ -366,4 +366,9 @@ $20-9=11$.
 Số $7$ xuất hiện bao nhiêu lần trong dãy $7, 3, 7, 5, 7, 4$?
 ::key 3
 Số $7$ ở vị trí thứ nhất, thứ ba và thứ năm, tức $3$ lần.
+
+::sa NB
+Nam ghi số lần mèo đòi ăn mỗi ngày trong một tuần: $3$; $4$; $3$; $5$; $3$; $4$; $3$. Hỏi có mấy ngày mèo đòi ăn đúng $3$ lần?
+::key 4
+Trong dãy số liệu, số $3$ xuất hiện $4$ lần. Vậy có $4$ ngày mèo đòi ăn đúng $3$ lần.
 :::

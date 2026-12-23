@@ -469,4 +469,9 @@ $6\times4=24$ (cm).
 A rectangle is $13$ m long and $8$ m wide. What is its perimeter in metres?
 ::key 42
 $(13+8)\times2=21\times2=42$ (m).
+
+::sa VD
+A rectangular yard is $12$ metres long and $8$ metres wide. A dog runs $2$ laps around it. How many metres does the dog run?
+::key 80
+The perimeter of the yard is $(12+8)\times2=40$ metres. Running $2$ laps gives $40\times2=80$ metres.
 :::

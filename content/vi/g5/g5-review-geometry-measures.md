@@ -431,5 +431,10 @@ $S=10\times10\times3{,}14=314$.
 Đổi $0{,}5\ \text{m}^3$ ra $\text{dm}^3$.
 ::key 500
 $0{,}5\times1000=500$.
+
+::sa TH
+Bể cá của Minh có dạng hình hộp chữ nhật, dài $6$ dm, rộng $3$ dm, cao $2$ dm. Hỏi cần đổ bao nhiêu lít nước thì đầy bể?
+::key 36
+Thể tích bể cá là $6\times3\times2=36\ (\text{dm}^3)$. Vì $1\ \text{dm}^3=1$ lít nên cần $36$ lít nước.
 :::
 

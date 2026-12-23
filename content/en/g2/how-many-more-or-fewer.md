@@ -170,6 +170,11 @@ $19-8=11$.
 $12-8=\square$
 ::key 4
 $12-8=4$.
+
+::sa TH
+Team Hoa Mai blows $14$ soap bubbles, and Team Sao Sáng blows $9$. How many more bubbles does Team Hoa Mai blow than Team Sao Sáng?
+::key 5
+To find how many more, subtract the smaller number from the larger: $14-9=5$ (bubbles). Team Hoa Mai blows $5$ more bubbles.
 :::
 
 ## Play with your family

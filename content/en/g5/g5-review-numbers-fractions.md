@@ -448,5 +448,10 @@ $240\times\dfrac38=90$.
 Write the fraction $\dfrac7{20}$ as a decimal.
 ::key 0.35
 $7\div20=0.35$.
+
+::sa VD
+A storybook has $120$ pages. An reads $\dfrac{1}{4}$ of the pages on Monday and $\dfrac{7}{20}$ of the pages on Tuesday. How many pages are left to read?
+::key 48
+The fraction left is $1-\dfrac{1}{4}-\dfrac{7}{20}=\dfrac{2}{5}$ of the book. The number of pages left is $120\times\dfrac{2}{5}=48$.
 :::
 

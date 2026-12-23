@@ -141,6 +141,11 @@ A triangle has $3$ sides and $3$ corners.
 How many sides does a rectangle have?
 ::key 4
 A rectangle has two long sides and two short sides, $4$ in all.
+
+::sa NB
+Bình's robot is made from card shapes: $2$ round wheels, $1$ round eye and $1$ rectangular body. How many circles does the robot have?
+::key 3
+Count the circles: two wheels and one eye. One, two, three. There are $3$ circles.
 :::
 
 ## Play with your family

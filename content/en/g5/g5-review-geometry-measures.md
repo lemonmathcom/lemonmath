@@ -431,5 +431,10 @@ $S=10\times10\times3.14=314$.
 Change $0.5\ \text{m}^3$ to $\text{dm}^3$.
 ::key 500
 $0.5\times1000=500$.
+
+::sa TH
+Minh's fish tank is a cuboid $6$ dm long, $3$ dm wide and $2$ dm high. How many litres of water are needed to fill it?
+::key 36
+The volume of the tank is $6\times3\times2=36\ (\text{dm}^3)$. Since $1\ \text{dm}^3=1$ litre, it needs $36$ litres of water.
 :::
 

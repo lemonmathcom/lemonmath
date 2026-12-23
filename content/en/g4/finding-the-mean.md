@@ -433,4 +433,9 @@ $(12+14+16+18)\div4=60\div4=15$.
 The mean of $5$ numbers is $8$. What is the sum of the $5$ numbers?
 ::key 40
 The sum is $8\times5=40$.
+
+::sa TH
+At break time, Khoa plays shuttlecock kicking four times and gets $14$, $18$, $15$ and $21$ kicks. What is his mean number of kicks per turn?
+::key 17
+His mean is $(14+18+15+21)\div4=68\div4=17$ kicks.
 :::

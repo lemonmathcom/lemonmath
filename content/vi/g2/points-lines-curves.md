@@ -66,6 +66,12 @@ Chấm hai điểm $A,B$. Dùng thước nối lại.
 Ta được đường thẳng.
 :::
 
+## Cùng làm 3
+
+:::example Dây phơi căng thẳng giữa hai cột. Chú ong bay lượn vòng vèo từ cột này sang cột kia. Đâu là đoạn thẳng, đâu là đường cong?
+Dây phơi thẳng và có hai đầu ở hai cột nên là đoạn thẳng. Đường bay của ong uốn lượn nên là đường cong.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -146,6 +152,11 @@ $13-8=5$ và $6-1=5$, nên $63-8=55$ (cm).
 Đoạn thẳng $AB$ dài $36$ cm, đoạn thẳng $CD$ dài $7$ cm. Đoạn $AB$ dài hơn đoạn $CD$ bao nhiêu xăng-ti-mét?
 ::key 29
 $16-7=9$ và $3-1=2$, nên $36-7=29$ (cm).
+
+::sa TH
+Dải ruy băng kéo thẳng dài $38$ cm. Mèo Mướp cắn mất một đoạn $14$ cm. Hỏi phần còn lại dài bao nhiêu xăng-ti-mét?
+::key 24
+Bớt đi đoạn bị cắn: $38-14=24$. Phần còn lại dài $24$ cm.
 :::
 
 ## Chơi cùng bố mẹ

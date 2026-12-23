@@ -442,4 +442,9 @@ $3\times 4=12$, viết $2$ nhớ $1$; $1\times 4=4$, thêm $1$ được $5$; $2\
 Tính $936:3$.
 ::key 312
 $9:3=3$, $3:3=1$, $6:3=2$. Vậy $936:3=312$.
+
+::sa TH
+Tháp chuông có $124$ bậc thang. Bình leo lên đỉnh, đi xuống rồi lại leo lên một lần nữa để ngắm cảnh. Hỏi Bình đã đi tất cả bao nhiêu bậc thang?
+::key 372
+Bình đi hết cầu thang $3$ lượt: lên, xuống, lên. Số bậc thang là $124\times3=372$ (bậc).
 :::

@@ -1,0 +1,111 @@
+### VIDU g3/seven-times-table
+PHEP_TINH: 7*6==42
+TEN_VI: Trên lá có $6$ con bọ rùa. Mỗi con có $7$ chấm đen trên lưng. Hỏi có tất cả bao nhiêu chấm đen?
+TEN_EN: There are $6$ ladybirds on a leaf. Each one has $7$ black spots on its back. How many black spots are there altogether?
+NOI_DUNG_VI:
+Mỗi con bọ rùa có $7$ chấm đen nên $6$ con có $7$ chấm được lấy $6$ lần. Em tính $7\times6=42$. Có tất cả $42$ chấm đen.
+NOI_DUNG_EN:
+Each ladybird has $7$ spots, so $6$ ladybirds have $7$ taken $6$ times. Work out $7\times6=42$. There are $42$ black spots altogether.
+### HET
+
+### VIDU g3/six-times-table
+PHEP_TINH: 6*8==48
+TEN_VI: Đàn kiến có $8$ con đang khiêng vụn bánh. Mỗi con kiến có $6$ cái chân. Hỏi cả đàn kiến có tất cả bao nhiêu cái chân?
+TEN_EN: A line of $8$ ants is carrying bread crumbs. Each ant has $6$ legs. How many legs do the ants have altogether?
+NOI_DUNG_VI:
+Mỗi con kiến có $6$ chân nên $8$ con có $6$ chân được lấy $8$ lần. Em tính $6\times8=48$. Cả đàn kiến có tất cả $48$ cái chân.
+NOI_DUNG_EN:
+Each ant has $6$ legs, so $8$ ants have $6$ taken $8$ times. Work out $6\times8=48$. The ants have $48$ legs altogether.
+### HET
+
+### VIDU g3/triangles-quadrilaterals-rectangles
+PHEP_TINH: 12*4==48
+TEN_VI: Khung ảnh bằng que kem
+TEN_EN: A lollipop-stick photo frame
+NOI_DUNG_VI:
+Mai ghép bốn que kem thành một chiếc khung ảnh có $4$ góc vuông. Hai que dài bằng nhau và dài $15$ cm, hai que ngắn bằng nhau và dài $10$ cm.
+
+a) Chiếc khung ảnh đó có dạng hình gì?
+
+b) Nếu Mai đổi sang làm khung ảnh hình vuông từ bốn que kem dài $12$ cm thì tổng độ dài bốn que kem là bao nhiêu xăng-ti-mét?
+
+**Lời giải.** a) Khung ảnh có $4$ đỉnh, $4$ cạnh và $4$ góc vuông. Hai cạnh đối diện dài bằng nhau nhưng cạnh dài và cạnh ngắn không bằng nhau nên khung ảnh có dạng hình chữ nhật.
+
+b) Hình vuông có $4$ cạnh bằng nhau, mỗi cạnh dài $12$ cm. Tổng độ dài bốn que kem là:
+$$12\times4=48\ (\text{cm}).$$
+
+Vậy tổng độ dài bốn que kem là $48$ cm.
+NOI_DUNG_EN:
+Mai glues four lollipop sticks together to make a photo frame with $4$ right angles. Two long sticks are equal at $15$ cm each, and two short sticks are equal at $10$ cm each.
+
+a) What shape is the photo frame?
+
+b) If Mai makes a square photo frame using four sticks of length $12$ cm instead, what is the total length of the four sticks in centimetres?
+
+**Solution.** a) The frame has $4$ corners, $4$ sides and $4$ right angles. Opposite sides are equal in length, while the long and short sides are not equal, so the frame is a rectangle.
+
+b) A square has $4$ equal sides, each $12$ cm long. The total length of the four sticks is:
+$$12\times4=48\ (\text{cm}).$$
+
+So the total length of the four sticks is $48$ cm.
+### HET
+
+### CAU g4/basic-property-of-fractions
+MUC: TH
+DAP_SO: 8
+PHEP_TINH: 4*(12//6)
+DE_VI: An và Bình có hai thanh sô-cô-la giống hệt nhau. An bẻ thanh của mình thành $6$ miếng bằng nhau và ăn $4$ miếng. Bình bẻ thanh của mình thành $12$ miếng bằng nhau. Hỏi Bình cần ăn mấy miếng để phần sô-cô-la hai bạn ăn bằng nhau?
+GIAI_VI: An đã ăn $\dfrac{4}{6}$ thanh sô-cô-la. Ta có $\dfrac{4}{6}=\dfrac{4\times2}{6\times2}=\dfrac{8}{12}$. Vậy Bình cần ăn $8$ miếng.
+DE_EN: An and Bình have two identical chocolate bars. An breaks hers into $6$ equal pieces and eats $4$ pieces. Bình breaks his into $12$ equal pieces. How many pieces does Bình need to eat so that they eat the same amount of chocolate?
+GIAI_EN: An eats $\dfrac{4}{6}$ of a bar. We have $\dfrac{4}{6}=\dfrac{4\times2}{6\times2}=\dfrac{8}{12}$. So Bình needs to eat $8$ pieces.
+### HET
+
+### CAU g4/commutative-associative-addition
+MUC: TH
+DAP_SO: 200
+PHEP_TINH: 36+45+64+55
+DE_VI: Đi dã ngoại, Chi mua bánh mì hết $36$ nghìn đồng, nước ép $45$ nghìn đồng, trái cây $64$ nghìn đồng và sữa chua $55$ nghìn đồng. Hỏi Chi mua bốn món hết tất cả bao nhiêu nghìn đồng?
+GIAI_VI: Ghép các cặp có tổng $100$: $(36+64)+(45+55)=100+100=200$ (nghìn đồng).
+DE_EN: For a picnic, Chi buys bread for $36$ thousand dong, juice for $45$ thousand dong, fruit for $64$ thousand dong and yoghurt for $55$ thousand dong. How many thousand dong do the four items cost altogether?
+GIAI_EN: Pair the numbers that make $100$: $(36+64)+(45+55)=100+100=200$ (thousand dong).
+### HET
+
+### CAU g4/commutative-associative-multiplication
+MUC: TH
+DAP_SO: 1800
+PHEP_TINH: 4*18*25
+DE_VI: Rạp xiếc có $4$ khu khán đài, mỗi khu có $18$ hàng ghế, mỗi hàng có $25$ ghế. Hỏi rạp xiếc có tất cả bao nhiêu ghế?
+GIAI_VI: Số ghế là $4\times18\times25$. Đổi chỗ để ghép $4$ với $25$: $(4\times25)\times18=100\times18=1\,800$ (ghế).
+DE_EN: A circus tent has $4$ seating sections, each section has $18$ rows, and each row has $25$ seats. How many seats are there altogether?
+GIAI_EN: The number of seats is $4\times18\times25$. Swap the order to pair $4$ with $25$: $(4\times25)\times18=100\times18=1\,800$ seats.
+### HET
+
+### CAU g4/expressions-with-letters
+MUC: TH
+DAP_SO: 120
+PHEP_TINH: 35*3+15
+DE_VI: Thuê thuyền thiên nga giá $35$ nghìn đồng một giờ, thêm $15$ nghìn đồng tiền áo phao cho cả chuyến. Số tiền thuê thuyền trong $a$ giờ là $35\times a+15$ (nghìn đồng). Hỏi với $a=3$ thì phải trả bao nhiêu nghìn đồng?
+GIAI_VI: Thay $a=3$ vào biểu thức $35\times a+15$, ta được $35\times3+15=105+15=120$ (nghìn đồng).
+DE_EN: A swan boat costs $35$ thousand dong per hour to hire, plus $15$ thousand dong for life jackets for the whole trip. The cost for $a$ hours is $35\times a+15$ (thousand dong). When $a=3$, how many thousand dong do you pay?
+GIAI_EN: Substitute $a=3$ into $35\times a+15$ to get $35\times3+15=105+15=120$ (thousand dong).
+### HET
+
+### CAU g4/finding-the-mean
+MUC: TH
+DAP_SO: 17
+PHEP_TINH: (14+18+15+21)//4
+DE_VI: Giờ ra chơi, Khoa tâng cầu bốn lượt, được lần lượt $14$, $18$, $15$ và $21$ lần. Hỏi trung bình mỗi lượt Khoa tâng được bao nhiêu lần?
+GIAI_VI: Trung bình mỗi lượt Khoa tâng được $(14+18+15+21):4=68:4=17$ (lần).
+DE_EN: At break time, Khoa plays shuttlecock kicking four times and gets $14$, $18$, $15$ and $21$ kicks. What is his mean number of kicks per turn?
+GIAI_EN: His mean is $(14+18+15+21)\div4=68\div4=17$ kicks.
+### HET
+
+### CAU g4/fractions-and-division
+MUC: NB
+DAP_SO: 5
+PHEP_TINH: 5//1
+DE_VI: Cô giáo chia đều $5$ chiếc bánh cho $8$ bạn trực nhật. Viết phân số chỉ phần bánh của mỗi bạn (tính theo chiếc bánh). Hỏi tử số của phân số đó là mấy?
+GIAI_VI: Mỗi bạn được $5:8=\dfrac{5}{8}$ (chiếc bánh). Tử số của $\dfrac{5}{8}$ là $5$.
+DE_EN: The teacher shares $5$ cakes equally among $8$ children who helped tidy the classroom. Write the fraction of a cake that each child gets. What is its numerator?
+GIAI_EN: Each child gets $5\div8=\dfrac{5}{8}$ of a cake. The numerator of $\dfrac{5}{8}$ is $5$.
+### HET

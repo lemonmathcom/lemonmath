@@ -97,6 +97,19 @@ $$69\,999+1=70\,000,\qquad 40\,000-1=39\,999.$$
 Vậy số liền sau của $69\,999$ là $70\,000$, số liền trước của $40\,000$ là $39\,999$.
 :::
 
+:::example Khách thăm vườn thú cuối tuần
+Thứ Bảy, vườn thú đón $14\,280$ lượt khách. Chủ nhật, vườn thú đón $15\,690$ lượt khách.
+
+a) Ngày nào đông khách hơn?
+
+b) Làm tròn số lượt khách mỗi ngày đến hàng nghìn rồi ước lượng tổng số lượt khách của hai ngày.
+
+**Lời giải.** a) Hai số đều có $5$ chữ số và chữ số hàng chục nghìn đều là $1$. Đến hàng nghìn: $4<5$. Vậy $14\,280<15\,690$, Chủ nhật đông khách hơn.
+
+b) Số $14\,280$ có chữ số hàng trăm là $2$ nên làm tròn thành $14\,000$. Số $15\,690$ có chữ số hàng trăm là $6$ nên làm tròn thành $16\,000$. Tổng số lượt khách khoảng:
+$$14\,000+16\,000=30\,000\ (\text{lượt}).$$
+:::
+
 :::warning Những lỗi em hay gặp
 - **Bỏ sót "linh" hoặc "không trăm".** **Dòng sai** đọc $30\,502$ là "ba mươi nghìn năm trăm hai mươi". **Vì sao?** Đó là số $30\,520$. **Sửa lại** "ba mươi nghìn năm trăm linh hai".
 - **So sánh khi số chữ số khác nhau.** **Dòng sai** $9\,999>10\,000$ vì $9>1$. **Vì sao?** $10\,000$ có nhiều chữ số hơn. **Sửa lại** $9\,999<10\,000$.
@@ -372,4 +385,9 @@ Các hàng: chục nghìn $7$, nghìn $3$, trăm $4$, chục $5$, đơn vị $6$
 Số lớn nhất có $4$ chữ số khác nhau là số nào?
 ::key 9876
 Xếp các chữ số khác nhau từ lớn đến bé: $9$, $8$, $7$, $6$.
+
+::sa TH
+Hà quên mã tủ đồ ở bể bơi, chỉ nhớ mã có $4$ chữ số. Chữ số hàng nghìn là $6$, hàng trăm là $0$. Chữ số hàng chục lớn hơn chữ số hàng nghìn $2$ đơn vị, chữ số hàng đơn vị kém chữ số hàng nghìn $3$ đơn vị. Hỏi mã tủ đồ là số nào?
+::key 6083
+Chữ số hàng chục là $6+2=8$. Chữ số hàng đơn vị là $6-3=3$. Mã tủ đồ là $6083$.
 :::

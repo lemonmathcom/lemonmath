@@ -507,4 +507,9 @@ $(70+10):2=40$.
 Tổng của hai số là $100$, hiệu là $36$. Số bé là bao nhiêu?
 ::key 32
 $(100-36):2=64:2=32$.
+
+::sa TH
+Chị em Chi hái được tất cả $48$ quả dâu tây. Chi hái nhiều hơn em $12$ quả. Hỏi em của Chi hái được bao nhiêu quả dâu tây?
+::key 18
+Số bé bằng tổng trừ hiệu rồi chia cho $2$. Em của Chi hái được $(48-12):2=18$ (quả).
 :::

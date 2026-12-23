@@ -170,6 +170,11 @@ $19-8=11$.
 $12-8=\square$
 ::key 4
 $12-8=4$.
+
+::sa TH
+Đội Hoa Mai thổi được $14$ quả bong bóng xà phòng, đội Sao Sáng thổi được $9$ quả. Đội Hoa Mai nhiều hơn đội Sao Sáng mấy quả?
+::key 5
+Muốn tìm phần hơn, em lấy số lớn trừ số bé: $14-9=5$ (quả). Đội Hoa Mai nhiều hơn $5$ quả.
 :::
 
 ## Chơi cùng bố mẹ

@@ -384,4 +384,9 @@ $4\times 6=24$, rồi $15+24=39$.
 Tính giá trị của biểu thức $(24+36):6$.
 ::key 10
 $24+36=60$, rồi $60:6=10$.
+
+::sa TH
+Ở hội chợ, Hà mua $2$ vé đu quay, mỗi vé $15$ nghìn đồng, và $1$ vé xe điện đụng giá $20$ nghìn đồng. Hỏi Hà trả tất cả bao nhiêu nghìn đồng?
+::key 50
+Biểu thức tính số tiền là $15\times2+20$. Nhân trước, cộng sau: $30+20=50$. Hà trả $50$ nghìn đồng.
 :::

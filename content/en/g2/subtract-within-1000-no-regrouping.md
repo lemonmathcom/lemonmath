@@ -37,6 +37,12 @@ Ones · $9-6=3$. Tens · $4-2=2$. Hundreds · $7-3=4$. $749-326=423$.
 Trade one ten. Ones · $12-8=4$. Tens · $3-1-1=1$. Hundreds · $5-2=3$. $532-218=314$.
 :::
 
+## Try together 3
+
+:::example A book has $340$ pages, and Bi has read $165$ pages. How many pages are unread?
+Take away the pages already read. Work out $340-165$. Ones · trade $1$ ten, $10-5=5$. Tens · trade $1$ hundred, $14-6-1=7$. Hundreds · $3-1-1=1$. There are $175$ pages left to read.
+:::
+
 ## Your turn
 
 :::exercise
@@ -118,6 +124,11 @@ $12-7=5$ and $0$ tens are left; $10-6=4$ and $7$ hundreds are left; $7-5=2$. So 
 $582-248=\square$
 ::key 334
 $582-248=334$.
+
+::sa TH
+A jigsaw puzzle has $550$ pieces, and Tí has fitted $235$ of them. How many pieces are not fitted yet?
+::key 315
+Ones: trade $1$ ten, then $10-5=5$. Tens: $5-3-1=1$. Hundreds: $5-2=3$. There are $315$ pieces not fitted yet.
 :::
 
 ## Play with your family

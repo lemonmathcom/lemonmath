@@ -431,4 +431,9 @@ $(125+75)+267=200+267=467$.
 Tính nhanh: $19+48+81+52$.
 ::key 200
 $19+81=100$ và $48+52=100$, nên tổng là $100+100=200$.
+
+::sa TH
+Đi dã ngoại, Chi mua bánh mì hết $36$ nghìn đồng, nước ép $45$ nghìn đồng, trái cây $64$ nghìn đồng và sữa chua $55$ nghìn đồng. Hỏi Chi mua bốn món hết tất cả bao nhiêu nghìn đồng?
+::key 200
+Ghép các cặp có tổng $100$: $(36+64)+(45+55)=100+100=200$ (nghìn đồng).
 :::

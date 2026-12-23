@@ -442,4 +442,9 @@ $3\times 4=12$, write $2$ and regroup $1$; $1\times 4=4$, add $1$ to make $5$; $
 Work out $936\div3$.
 ::key 312
 $9\div3=3$, $3\div3=1$, $6\div3=2$. So $936\div3=312$.
+
+::sa TH
+A bell tower has $124$ steps. Bình climbs to the top, walks down, then climbs up once more to enjoy the view. How many steps does he take altogether?
+::key 372
+Bình goes along the stairs $3$ times: up, down, up. The number of steps is $124\times3=372$.
 :::

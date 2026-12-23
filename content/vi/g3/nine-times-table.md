@@ -62,6 +62,10 @@ Bây giờ bà có $45$ cái bánh, mỗi khay xếp được $9$ cái. Em thử
 Vậy $45:9=5$. Bà cần $5$ khay.
 :::
 
+:::example Mỗi bảng cờ ca-rô nhỏ có $9$ ô. Hỏi $7$ bảng như vậy có tất cả bao nhiêu ô?
+$9$ ô được lấy $7$ lần. Em nhẩm $10\times7=70$, rồi bớt $7$ được $63$. Vậy $9\times7=63$. Có tất cả $63$ ô.
+:::
+
 :::warning Những lỗi em hay gặp
 - Bớt nhầm: $9\times6=60-9=51$. Em phải bớt một lần $6$: $60-6=54$.
 - Quên tên đơn vị. Em nhớ viết "$5$ khay", không chỉ viết "$5$".

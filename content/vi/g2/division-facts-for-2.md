@@ -55,6 +55,12 @@ Tìm phép nhân. $2\times 6=12$. $12:2=6$.
 Tìm phép nhân. $5\times 4=20$. $20:5=4$.
 :::
 
+## Cùng làm 3
+
+:::example Minh chia đều $20$ quả dâu tây vào $5$ chiếc bát. Mỗi chiếc bát có mấy quả dâu tây?
+Chia đều $20$ quả cho $5$ bát, em dùng bảng chia $5$. $20:5=4$. Mỗi chiếc bát có $4$ quả dâu tây.
+:::
+
 ## Em thử làm
 
 :::exercise
@@ -134,6 +140,11 @@ $2\times9=18$ nên $18:2=9$.
 $30:5=\square$
 ::key 6
 $30:5=6$.
+
+::sa TH
+Trước cửa lớp có $18$ chiếc dép xếp thành từng đôi. Hỏi có tất cả bao nhiêu đôi dép?
+::key 9
+Mỗi đôi có $2$ chiếc dép. Lấy $18:2=9$ (đôi). Có tất cả $9$ đôi dép.
 :::
 
 ## Chơi cùng bố mẹ

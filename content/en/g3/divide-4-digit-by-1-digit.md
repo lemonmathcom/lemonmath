@@ -461,4 +461,9 @@ $8\div8=1$; $0\div8=0$, write $0$; $9\div8=1$ (remainder $1$); $16\div8=2$. So $
 Find the remainder of the division $6\,500\div7$.
 ::key 4
 $6\,500\div7=928$ (remainder $4$), because $928\times7=6\,496$ and $6\,500-6\,496=4$.
+
+::sa TH
+Lan shares $2\,408$ sunflower seeds equally into $4$ packets for planting. How many sunflower seeds are in each packet?
+::key 602
+Divide from left to right: $2\,408\div4=602$ seeds. Each packet has $602$ sunflower seeds.
 :::

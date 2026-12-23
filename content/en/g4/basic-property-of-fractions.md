@@ -372,4 +372,9 @@ $5\times4=20$, so $4\times4=16$.
 Find the missing number: $\dfrac{15}{20}=\dfrac{?}{4}$.
 ::key 3
 $20\div5=4$, so $15\div5=3$.
+
+::sa TH
+An and Bình have two identical chocolate bars. An breaks hers into $6$ equal pieces and eats $4$ pieces. Bình breaks his into $12$ equal pieces. How many pieces does Bình need to eat so that they eat the same amount of chocolate?
+::key 8
+An eats $\dfrac{4}{6}$ of a bar. We have $\dfrac{4}{6}=\dfrac{4\times2}{6\times2}=\dfrac{8}{12}$. So Bình needs to eat $8$ pieces.
 :::

@@ -150,6 +150,21 @@ So the four bars of one cell are $100$ cm long altogether.
 **Look back.** When the gate is pulled open, each bar is still $25$ cm, the cell is still a rhombus and the perimeter is still $100$ cm. The perimeter depends only on the lengths of the sides, not on how much the shape leans. If one bar were longer, would the cell still be a rhombus?
 :::
 
+:::example A hat rack that opens and closes
+Grandma's hat rack is made of many rhombuses and can be pulled open or pushed closed. Each side of a rhombus is a piece of wood $24$ cm long.
+
+a) When the rack is pulled open, why is each shape still a rhombus?
+
+b) Find the total length of the four sides of one rhombus.
+
+**Solution.** a) When the rack opens or closes, the angles change. The four pieces of wood keep their length, so the four sides are still equal, and the two pairs of opposite sides are still parallel. So each shape is still a rhombus.
+
+b) The total length of the four sides is:
+$$24\times4=96\ (\text{cm}).$$
+
+So the four sides of one rhombus are $96$ cm long in total.
+:::
+
 :::warning Mistakes to watch out for
 - **Thinking a parallelogram has four equal sides.** **Incorrect** "In the parallelogram $ABCD$, $AB=6$ cm, so $AD=6$ cm." **Why?** Only opposite sides are equal; adjacent sides can differ. **Correction** $DC=AB=6$ cm, but $AD$ must be given in the problem.
 - **Forgetting to multiply by $2$.** **Incorrect** the perimeter of a parallelogram with sides $6$ cm and $5$ cm is $6+5=11$ (cm). **Why?** $6+5$ is only half the perimeter. **Correction** $(6+5)\times2=22$ (cm).
@@ -432,4 +447,9 @@ $52\div4=13$ (cm).
 A parallelogram has perimeter $38$ cm and one side $11$ cm long. How long is the adjacent side in centimetres?
 ::key 8
 Half the perimeter is $38\div2=19$ (cm). The adjacent side is $19-11=8$ (cm).
+
+::sa TH
+Lan makes $3$ rhombus-shaped kites, each with sides $45$ cm long. She sticks ribbon along every side of all three kites. How many centimetres of ribbon does she need?
+::key 540
+A rhombus has $4$ equal sides, so each kite needs $45\times4=180$ cm. Three kites need $180\times3=540$ cm.
 :::

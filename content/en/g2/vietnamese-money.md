@@ -111,6 +111,11 @@ $5+5+5+5=20$, so you get 4 notes.
 $500+500=\square$
 ::key 1000
 $500+500=1000$.
+
+::sa TH
+Chi buys balloons at the park for $12$ thousand dong. She pays with a $20$ thousand dong note. How many thousand dong does she get back?
+::key 8
+The change is $20-12=8$ (thousand dong). Chi gets $8$ thousand dong back.
 :::
 
 ## Play with your family

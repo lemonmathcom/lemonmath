@@ -54,6 +54,12 @@ Count $8,9$. So $7+2=9$.
 The addends are $7$ and $2$. The sum is $9$.
 :::
 
+## Try together 3
+
+:::example An takes the lift from floor $12$ up $6$ more floors. Which floor is An on?
+Going up is like counting on to the right on a number line. $12+6=18$. The addends are $12$ and $6$, and the sum is $18$. An is on floor $18$.
+:::
+
 ## Your turn
 
 :::exercise
@@ -133,6 +139,11 @@ $46+32=78$.
 $30+1=\square$
 ::key 31
 $30+1=31$.
+
+::sa TH
+A frog hops along a number line to $46$, then hops $1$ step to the right. Which number is the frog on?
+::key 47
+$1$ step to the right takes the frog to the next number. The number after $46$ is $47$. The frog is on $47$.
 :::
 
 ## Play with your family

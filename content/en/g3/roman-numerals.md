@@ -388,4 +388,9 @@ XVIII $=10+5+3=18$.
 What number does the Roman numeral XIV stand for?
 ::key 14
 XIV is X, which is $10$, followed by IV, which is $4$, so XIV stands for $10+4=14$.
+
+::sa TH
+A storybook has XVIII chapters. Lan has finished XII chapters. How many chapters are left to finish the book?
+::key 6
+XVIII is $18$, and XII is $12$. There are $18-12=6$ chapters left.
 :::
