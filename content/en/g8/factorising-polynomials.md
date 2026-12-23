@@ -11,7 +11,7 @@ minutes: 35
 - Use factorising for quick calculations and real problems.
 :::
 
-Can you work out $37\cdot68+37\cdot32$ quickly without a calculator? If you notice that the factor $37$ appears in both products, you can write $37\cdot(68+32)=37\cdot100=3700$. We have just pulled a common factor out of both terms.
+Try working out $37\cdot68+37\cdot32$ in your head. Can you spot the factor $37$ in both products? Take it outside the brackets to get $37\cdot(68+32)=37\cdot100=3700$. Once you have added the numbers inside the brackets, only one multiplication remains.
 
 Now suppose a rectangular plot has area $x^2+6x$ (m²) and width $x$ m. What is its length? We need to write $x^2+6x$ as a **product** with a factor $x$. This is called **factorising a polynomial**, the reverse of multiplying polynomials.
 
@@ -60,7 +60,7 @@ A polynomial is **completely factorised** when its factors cannot be factorised 
 
 ## Examples
 
-We begin with taking out a common factor.
+Look for a factor that the terms have in common. When you take it outside the brackets, what stays inside?
 
 :::example Taking out a common factor
 Factorise:
@@ -204,11 +204,11 @@ So the area of the rest of the yard is $(x-y)(x+y)$ (m²), which equals $364$ m�
 - Grouping terms: put terms together so that a new common factor appears.
 - Order to try: common factor, then identities, then grouping; factorise until it is complete.
 
-Factorising makes simplifying expressions and solving equations much quicker. Taking out a common factor is always the first thing to try, before identities or grouping terms.
+Look for a common factor first. If none is obvious, try recognising an identity or grouping the terms. Finally, multiply the factors back together. Do you get the original polynomial?
 
 ## Practice
 
-**A question to start with.** Which factor appears in both terms?
+**A question to start with.** Look at the coefficients first, then the variable parts. Which factors do the two terms share?
 
 :::exercise
 Factorise:

@@ -11,9 +11,9 @@ minutes: 35
 - Use the identities for mental calculation, for simplifying expressions and for real problems.
 :::
 
-Can you work out $51^2$, $99^2$ or $52\cdot48$ in your head, without a calculator? Multiplying $51\cdot51$ by hand takes a while. But $51=50+1$, and we shall see that $51^2$ needs only three very simple calculations. The trick comes from the **standard identities**: equalities that hold for all values of the letters and give very neat expansions.
+Try working out $51^2$, $99^2$ or $52\cdot48$ in your head. For the first calculation, instead of multiplying $51\cdot51$ directly, write $51=50+1$. How could the square of a multiple of ten help you find $51^2$? The key is to use **standard identities**, equalities that hold for all values of the variables.
 
-This lesson has the first three of these identities. They are used so often that you should know them by heart.
+You will meet three identities in this lesson. As you read each one, see which of the opening calculations it could help you solve.
 
 ## The square of a sum and of a difference
 
@@ -66,7 +66,7 @@ The identities hold for monomials and polynomials too, provided we treat $a$ and
 
 ## Examples
 
-We begin with the square of a sum and of a difference.
+Write the expansions of the square of a sum and the square of a difference side by side. Which term changes sign?
 
 :::example Expanding squares
 Expand:
@@ -204,11 +204,11 @@ So the area decreases by $25$ m², for every value $x>5$. When $x=40$, the old y
 - The identities hold for numbers, monomials and polynomials; note that $(2x)^2=4x^2$.
 - They can be used for mental calculation and for simplifying expressions, and read backwards to write an expression as a square or as a product.
 
-The three square identities let you expand quickly and even do mental calculations that look hard. Do not forget the middle term when squaring a sum or difference, a very common slip.
+When you square a sum or a difference, check that you have included the middle term and given it the correct sign. If you have a difference of two squares instead, what product can you write it as?
 
 ## Practice
 
-**A question to start with.** Which factors make up the middle term in the square of a sum?
+**A question to start with.** Write the square of the sum as a product of two identical factors and expand. Which two products combine to give the middle term?
 
 :::exercise
 Expand:

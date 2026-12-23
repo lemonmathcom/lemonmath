@@ -11,9 +11,9 @@ minutes: 35
 - Dùng hằng đẳng thức để tính nhẩm, rút gọn biểu thức và giải bài toán thực tế.
 :::
 
-Bạn có tính nhẩm được $51^2$, $99^2$ hay $52\cdot48$ mà không cần bấm máy không? Nếu nhân tay, $51\cdot51$ khá lâu. Nhưng $51=50+1$, và ta sẽ thấy $51^2$ chỉ cần ba phép tính rất đơn giản. Thủ thuật này đến từ các **hằng đẳng thức đáng nhớ**: những đẳng thức đúng với mọi giá trị của chữ, cho kết quả khai triển rất gọn.
+Bạn thử tính nhẩm $51^2$, $99^2$ hay $52\cdot48$ xem. Thay vì đặt tính nhân $51\cdot51$, hãy viết $51=50+1$. Bạn có thể dùng bình phương của một số tròn chục để tìm $51^2$ như thế nào? Bí quyết nằm ở các **hằng đẳng thức đáng nhớ**, những đẳng thức đúng với mọi giá trị của các biến.
 
-Bài này có ba hằng đẳng thức đầu tiên. Chúng dùng nhiều đến mức ta nên thuộc lòng.
+Trong bài này, bạn sẽ gặp ba hằng đẳng thức. Khi đọc từng công thức, hãy thử xem nó giúp bạn tính nhẩm phép tính nào ở đầu bài.
 
 ## Bình phương của một tổng và một hiệu
 
@@ -66,7 +66,7 @@ Các hằng đẳng thức đúng cho cả đơn thức và đa thức, miễn l
 
 ## Ví dụ
 
-Ta bắt đầu với bình phương của một tổng và một hiệu.
+Bạn hãy đặt hai khai triển bình phương của một tổng và bình phương của một hiệu cạnh nhau. Hạng tử nào đổi dấu?
 
 :::example Khai triển bình phương
 Khai triển:
@@ -204,11 +204,11 @@ Vậy diện tích sân giảm đi $25$ m², với mọi giá trị $x>5$. Khi $
 - Các hằng đẳng thức đúng cho cả số, đơn thức và đa thức; chú ý $(2x)^2=4x^2$.
 - Có thể dùng chúng để tính nhẩm, rút gọn biểu thức, và đọc theo chiều ngược lại để viết thành bình phương hoặc thành tích.
 
-Ba hằng đẳng thức về bình phương giúp bạn khai triển nhanh và cả tính nhẩm những phép tính tưởng như khó. Đừng quên hạng tử ở giữa khi bình phương một tổng hay một hiệu, đó là lỗi rất hay gặp.
+Khi bình phương một tổng hay một hiệu, hãy kiểm tra xem bạn đã viết đủ hạng tử giữa và chọn đúng dấu cho nó chưa. Nếu chỉ có hiệu của hai bình phương, bạn có thể viết hiệu ấy thành tích nào?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong bình phương của một tổng, số hạng giữa là tích của những thừa số nào?
+**Gợi ý cho bài đầu.** Bạn thử viết bình phương của tổng thành hai thừa số giống nhau rồi nhân ra. Hai tích nào gộp lại thành hạng tử giữa?
 
 :::exercise
 Khai triển:

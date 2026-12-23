@@ -11,9 +11,9 @@ minutes: 35
 - Use the identities for mental calculation, for simplifying expressions and for volumes in real problems.
 :::
 
-A gift box is a cube with edge $x$ cm. Suppose we make a larger box by lengthening every edge by $1$ cm. How much more volume does the new box have than the old one? The new volume is $(x+1)^3$, so we need to know how to expand the **cube of a sum**.
+Imagine a cube-shaped gift box with edges $x$ cm long. If you lengthen each edge by $1$ cm, how many extra cubic centimetres will the box hold? Its new volume is $(x+1)^3$ cm³. To compare it with the original volume, try expanding the **cube of a sum**.
 
-We might also ask: what is $99^3$? Since $99=100-1$, we shall be able to calculate it in our heads. This lesson continues the previous one, with four identities about cubes.
+What if you want to work out $99^3$ in your head? Start by writing $99=100-1$. Which of the four cube identities below would you use?
 
 ## The cube of a sum and of a difference
 
@@ -63,7 +63,7 @@ These identities hold for monomials and polynomials too, provided we treat $a$ a
 
 ## Examples
 
-We begin with the cube of a sum and of a difference.
+Compare the cube of a sum with the cube of a difference. Which terms keep the same sign?
 
 :::example Expanding cubes
 Expand:
@@ -203,11 +203,11 @@ So the extra volume is $3x^2+3x+1$ (cm³), which equals $331$ cm³ when $x=10$.
 - $a^3-b^3=(a-b)(a^2+ab+b^2)$.
 - Note that $(2x)^3=8x^3$, and watch the sign of the middle term in the second factor.
 
-Cube identities are longer than square ones, so keep a careful eye on the sign of each term. Expanding one by multiplication yourself will make it stick far better than memorising.
+Unsure about a sign? Write the cube as the square of the expression times the expression itself. Multiply out and compare each term with the identity.
 
 ## Practice
 
-**A question to start with.** How many terms appear in the binomial expansion of a cube?
+**A question to start with.** When you use the identity for the cube of a sum, which terms do you need to include in the expansion?
 
 :::exercise
 Expand:

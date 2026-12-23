@@ -11,7 +11,7 @@ minutes: 35
 - Dùng phân tích đa thức thành nhân tử để tính nhanh và giải bài toán thực tế.
 :::
 
-Bạn có tính nhanh được $37\cdot68+37\cdot32$ mà không cần bấm máy không? Nếu để ý thấy thừa số $37$ xuất hiện ở cả hai tích, ta viết được $37\cdot(68+32)=37\cdot100=3700$. Ta vừa "gom" một thừa số chung ra ngoài.
+Thử tính nhẩm $37\cdot68+37\cdot32$. Bạn có nhận ra thừa số $37$ trong cả hai tích không? Đưa thừa số ấy ra ngoài ngoặc, bạn được $37\cdot(68+32)=37\cdot100=3700$. Như vậy, bạn chỉ cần thực hiện một phép nhân sau khi tính tổng trong ngoặc.
 
 Bây giờ nếu mảnh đất hình chữ nhật có diện tích $x^2+6x$ (m²) và chiều rộng $x$ m, chiều dài của nó là bao nhiêu? Ta cần viết $x^2+6x$ thành một **tích** có thừa số $x$. Đó là việc **phân tích đa thức thành nhân tử**, công cụ ngược với phép nhân đa thức.
 
@@ -60,7 +60,7 @@ Một đa thức được **phân tích hoàn toàn** khi không thể phân tí
 
 ## Ví dụ
 
-Ta bắt đầu với đặt nhân tử chung.
+Bạn hãy tìm phần chung của các hạng tử. Khi đưa phần đó ra ngoài ngoặc, trong ngoặc còn lại gì?
 
 :::example Đặt nhân tử chung
 Phân tích thành nhân tử:
@@ -204,11 +204,11 @@ Vậy diện tích phần sân còn lại là $(x-y)(x+y)$ (m²), và bằng $36
 - Nhóm hạng tử: ghép các hạng tử để xuất hiện nhân tử chung mới.
 - Thứ tự nên thử: nhân tử chung, rồi hằng đẳng thức, rồi nhóm hạng tử; phân tích đến khi hoàn toàn.
 
-Phân tích thành nhân tử giúp rút gọn biểu thức và giải phương trình nhanh hơn rất nhiều. Đặt nhân tử chung luôn là bước nên thử đầu tiên, rồi mới đến hằng đẳng thức hay nhóm hạng tử.
+Hãy tìm nhân tử chung trước. Nếu chưa thấy, bạn thử nhận dạng một hằng đẳng thức hoặc nhóm các hạng tử. Sau cùng, hãy nhân các nhân tử lại để kiểm tra xem có được đa thức ban đầu không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cả hai hạng tử đều chứa thừa số nào?
+**Gợi ý cho bài đầu.** Bạn thử xét riêng phần số và phần biến của hai hạng tử. Chúng có những thừa số nào chung?
 
 :::exercise
 Phân tích thành nhân tử:

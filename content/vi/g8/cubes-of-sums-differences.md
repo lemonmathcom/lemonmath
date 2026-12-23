@@ -11,9 +11,9 @@ minutes: 35
 - Dùng hằng đẳng thức để tính nhẩm, rút gọn biểu thức và tính thể tích trong bài toán thực tế.
 :::
 
-Một hộp quà hình lập phương có cạnh $x$ cm. Giả sử ta làm một hộp lớn hơn bằng cách tăng mỗi cạnh thêm $1$ cm. Thể tích hộp mới lớn hơn hộp cũ bao nhiêu? Thể tích hộp mới là $(x+1)^3$, nên ta cần biết khai triển một **lập phương của một tổng**.
+Bạn có một hộp quà hình lập phương cạnh $x$ cm. Nếu tăng độ dài mỗi cạnh thêm $1$ cm, thể tích hộp tăng bao nhiêu xăng-ti-mét khối? Hộp mới có thể tích $(x+1)^3$ cm³. Để so sánh với hộp cũ, bạn hãy thử khai triển **lập phương của một tổng**.
 
-Ta cũng có thể hỏi: $99^3$ bằng bao nhiêu? Vì $99=100-1$, ta sẽ tính nhẩm được kết quả. Bài này tiếp nối bài trước, với bốn hằng đẳng thức về lập phương.
+Còn nếu cần tính nhẩm $99^3$ thì sao? Hãy viết $99=100-1$. Trong bốn hằng đẳng thức về lập phương dưới đây, bạn sẽ chọn công thức nào?
 
 ## Lập phương của một tổng và một hiệu
 
@@ -63,7 +63,7 @@ Các hằng đẳng thức này đúng cho cả đơn thức và đa thức, mi�
 
 ## Ví dụ
 
-Ta bắt đầu với lập phương của một tổng và một hiệu.
+Bạn hãy so sánh lập phương của một tổng với lập phương của một hiệu. Những hạng tử nào giữ nguyên dấu?
 
 :::example Khai triển lập phương
 Khai triển:
@@ -203,11 +203,11 @@ Vậy thể tích tăng thêm là $3x^2+3x+1$ (cm³), và bằng $331$ cm³ khi 
 - $a^3-b^3=(a-b)(a^2+ab+b^2)$.
 - Chú ý $(2x)^3=8x^3$ và dấu của hạng tử giữa trong nhân tử thứ hai.
 
-Các hằng đẳng thức lập phương dài hơn bình phương, nên bạn hãy để ý dấu của từng hạng tử. Thử khai triển lại một lần bằng phép nhân sẽ giúp bạn nhớ chúng bền hơn học thuộc.
+Nếu chưa chắc về dấu của một hạng tử, bạn hãy viết lập phương thành tích của bình phương và biểu thức ban đầu. Nhân lại rồi đối chiếu từng hạng tử với công thức.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong lập phương của một tổng, có mấy số hạng trước khi thu gọn?
+**Gợi ý cho bài đầu.** Khi khai triển lập phương của một tổng theo hằng đẳng thức, bạn cần viết đủ những hạng tử nào?
 
 :::exercise
 Khai triển:
