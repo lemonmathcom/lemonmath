@@ -64288,6 +64288,7 @@
     "5f1b97f07f81fe12d4d7aebb": {"source":"[[LM0]]Khẳng định nào sau đây không phải là mệnh đề?[[LM1]]\n","en":"[[LM0]]Which of the following is not a proposition?[[LM1]]\n"},
     "ccb9518769d857fdac095006": {"source":"[[LM0]]Trời hôm nay đẹp quá.[[LM1]]\n","en":"[[LM0]]What a beautiful day![[LM1]]\n"},
     "52515b6478bbb1b0a3165c83": {"source":"[[LM0]]Câu cảm thán [[LM1]]Trời hôm nay đẹp quá[[LM2]] không phải là một mệnh đề vì không có tính đúng sai.[[LM3]]\n","en":"[[LM0]]The exclamation [[LM1]]What a beautiful day![[LM2]] has no truth value, so it is not a proposition.[[LM3]]\n"},
-    "1b0021bb30d5b278d8051b47": {"source":"Nhận biết mệnh đề","en":"Identifying propositions"}
+    "1b0021bb30d5b278d8051b47": {"source":"Nhận biết mệnh đề","en":"Identifying propositions"},
+    "76a55cec5d47a6a647079b00": {"source":"[[LM0]]Áp dụng định lí sin, ta có [[LM1]] và [[LM2]].[[LM3]]Thay vào giả thiết [[LM4]], ta được [[LM5]], suy ra [[LM6]].[[LM7]]Theo hệ quả của định lí côsin, [[LM8]]. Do đó [[LM9]].[[LM10]]Nhân hai vế với [[LM11]], ta được [[LM12]], suy ra [[LM13]]. Vì [[LM14]] và [[LM15]] là độ dài cạnh nên [[LM16]], tức là [[LM17]].[[LM18]]Vậy tam giác [[LM19]] cân tại [[LM20]].[[LM21]]\n","en":"[[LM0]]By the law of sines, [[LM1]] and [[LM2]].[[LM3]]Substituting into the given condition [[LM4]], we get [[LM5]], so [[LM6]].[[LM7]]By the law of cosines, [[LM8]]. Therefore [[LM9]].[[LM10]]Multiplying both sides by [[LM11]] gives [[LM12]], so [[LM13]]. Since [[LM14]] and [[LM15]] are side lengths, [[LM16]], that is, [[LM17]].[[LM18]]Hence triangle [[LM19]] is isosceles at [[LM20]].[[LM21]]\n"}
   }
 }
