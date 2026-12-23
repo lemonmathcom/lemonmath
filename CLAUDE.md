@@ -283,7 +283,7 @@ Cẩm nang chuyên đề (14/12/2026, chủ dự án: "cẩm nang tứ giác, ph
 - Nguồn đề của trường, Sở nằm ở C:\TaiLieuToan\_lemonmath\nguon-de-thi-thu trên máy chủ dự án (có CLAUDE.md riêng), KHÔNG đưa tệp gốc lên kho công khai.
 
 ## Câu tách từ đề thi thử tốt nghiệp THPT 2026 (23/12/2026)
-- data/question-bank-thpt-2026.json: 581 câu lớp 12 (mã đề tn26aa … tn26fb), cùng mẫu question-bank-decuong.json, đọc bằng `outlineQuestions`; hình ở assets/img/ngan-hang/tn26*. Mỗi câu đã giải lại. Câu "tham số m" vẫn bị quy tắc của trang ẩn.
+- data/question-bank-thpt-2026.json: 581 câu (lớp 12: 375, lớp 11: 178, lớp 10: 27, lớp 8: 1; mã đề tn26aa … tn26fb), cùng mẫu question-bank-decuong.json, đọc bằng `outlineQuestions`; hình ở assets/img/ngan-hang/tn26*. Mỗi câu đã giải lại. Câu "tham số m" vẫn bị quy tắc của trang ẩn.
 - Tách được 761 câu, bỏ 180 câu vì trang đã có. Phần lớn nằm ở data/question-bank-package.json (mã "goi-1300-cau-N"), trường `originalSource` ghi đúng tên tệp đề, phần và số câu: trước khi tách thêm đề nào thì so trường này trước.
 - Khi so đã sửa 12 đáp án sai đang đăng trong question-bank-package.json (33gbkn câu 7, 10, 11; c5t6h3 câu 12; jk25xi câu 11, 13; rgzh5f câu 14; f35h4a câu 14; qbqnqj câu 15; tosw3r câu 12; uroyto câu 12; iji6jb câu 14).
 - Bản tiếng Anh do Claude tự dịch theo câu, không cần Gemini: bảng câu ở tools/de-on-tap/en.json, dùng bằng tools/de-on-tap/dich.py. Dịch xong chạy `node tools/translate-question-bank.js --refresh --audit` (remaining phải bằng 0) và `node tools/audit-question-bank-english.js`.
