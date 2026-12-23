@@ -10,7 +10,7 @@ minutes: 20
 - Dùng xác suất để đánh giá tính công bằng của trò chơi và giải bài toán thực tế.
 :::
 
-Trong một trò chơi, bạn được "xuất quân" khi gieo hai con xúc xắc mà có ít nhất một mặt 6 chấm. Nam lập luận: "Mỗi con có khả năng ra mặt 6 là $\dfrac16$, hai con thì $\dfrac16+\dfrac16=\dfrac13$." Nghe có vẻ hợp lí. Nhưng nếu lập luận như vậy, sáu con xúc xắc sẽ cho $1$, tức là *chắc chắn* có mặt 6. Thế mà sáu con vẫn có thể không con nào ra 6. Vậy Nam sai ở đâu, và xác suất đúng là bao nhiêu? Muốn biết, ta cần một cách làm đáng tin: liệt kê không gian mẫu rồi đếm. Đó là việc của bài này.
+Trong một trò chơi, bạn được "xuất quân" nếu gieo hai con xúc xắc và có ít nhất một con ra mặt 6. Nam nói: "Mỗi con có xác suất ra mặt 6 là $\dfrac16$, vậy gieo hai con thì xác suất là $\dfrac16+\dfrac16=\dfrac13$." Thử tính theo cách của Nam với sáu con xúc xắc. Kết quả là $1$, nghĩa là *chắc chắn* có mặt 6. Nhưng cả sáu con đều có thể không ra mặt 6. Vậy Nam sai ở đâu? Hãy liệt kê các kết quả khi gieo hai con xúc xắc để tìm xác suất đúng.
 
 ## Biến cố và kết quả thuận lợi
 
@@ -96,7 +96,7 @@ point: (6, 5)
 point: (6, 6) "(6; 6)" above-right
 :::
 
-Hãy nhìn hình. Trục $x$ là số chấm của xúc xắc thứ nhất, trục $y$ là số chấm của xúc xắc thứ hai. Hàng và cột được tô chồng lên nhau đúng ở ô $(6; 6)$. Đó là chỗ Nam đã đếm hai lần.
+Trên hình, trục $x$ ghi số chấm của xúc xắc thứ nhất, trục $y$ ghi số chấm của xúc xắc thứ hai. Điểm nào thuộc cả hàng và cột được tô màu? Đó là điểm $(6; 6)$. Nam đã đếm kết quả này hai lần.
 
 ## Vận dụng trong thực tế
 
@@ -141,13 +141,13 @@ Vậy xác suất khách trúng ít nhất một phần thưởng là $\dfrac{7}
 - Các kết quả đồng khả năng: $P(A)=\dfrac kn$ ($k$ kết quả thuận lợi, $n$ phần tử của $\Omega$); $0\leq P(A)\leq1$.
 - Mô tả kết quả đủ chi tiết (cặp có thứ tự, đặt tên các vật giống nhau) để chúng đồng khả năng.
 - Với "ít nhất một", có thể đếm các kết quả không thuận lợi rồi lấy $n$ trừ đi.
-Quay lại câu hỏi đầu bài: Nam sai vì đã đếm hai lần cùng một kết quả. Liệt kê rồi đếm cẩn thận là cách để không rơi vào bẫy ấy. Bạn hãy thử tự lập bảng các kết quả khi làm bài luyện tập.
+Trong trò chơi xuất quân, khi cả hai con xúc xắc đều ra mặt sáu, bạn chỉ được tính kết quả đó một lần. Khi lập bảng, hãy đánh dấu từng ô thuận lợi rồi đếm các ô đã đánh dấu.
 
 Khi các kết quả đồng khả năng, xác suất bằng số kết quả thuận lợi chia cho số phần tử của không gian mẫu. Liệt kê cẩn thận bằng bảng hay sơ đồ cây là bước quyết định để đếm không sót.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Có bao nhiêu kết quả đồng khả năng khi gieo một lần?
+**Gợi ý cho bài đầu.** Trước khi xét từng biến cố, hãy liệt kê các mặt có thể xuất hiện trong một lần gieo. Có bao nhiêu kết quả đồng khả năng?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Tính xác suất của các biến cố:

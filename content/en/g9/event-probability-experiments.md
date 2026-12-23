@@ -10,7 +10,7 @@ minutes: 20
 - Use probability to judge whether a game is fair and to solve real-life problems.
 :::
 
-In a board game you may "bring out a piece" when you roll two dice and get at least one six. Nam argues: "Each dice has a $\dfrac16$ chance of a six, so two dice give $\dfrac16+\dfrac16=\dfrac13$." It sounds reasonable. But by the same argument, six dice would give $1$, which would mean a six is *certain*. Yet six dice can still all miss the six. So where did Nam go wrong, and what is the correct probability? To find out, we need a method we can trust: list the sample space and count. That is what this lesson is about.
+In a board game, you can move a piece onto the board if you roll at least one six with two dice. Nam says, "Each die has a $\dfrac16$ chance of showing a six, so with two dice the chance is $\dfrac16+\dfrac16=\dfrac13$." Try his reasoning with six dice. You get $1$, which means a six is *certain*. Yet all six dice could land without a single six. Where did Nam go wrong? List the outcomes for two dice to find the correct probability.
 
 ## Events and favourable outcomes
 
@@ -96,7 +96,7 @@ point: (6, 5)
 point: (6, 6) "(6, 6)" above-right
 :::
 
-Look at the picture. The $x$-axis shows the score on the first dice and the $y$-axis the score on the second. The shaded row and column overlap exactly at $(6, 6)$. That is where Nam counted twice.
+The $x$-axis shows the score on the first die and the $y$-axis shows the score on the second. Which point belongs to both the shaded row and the shaded column? It is $(6, 6)$. Nam counted this outcome twice.
 
 ## Applications
 
@@ -141,7 +141,7 @@ So the probability that a customer wins at least one prize is $\dfrac{7}{10}$.
 - Equally likely outcomes: $P(A)=\dfrac kn$ ($k$ favourable outcomes, $n$ elements in $\Omega$); $0\leq P(A)\leq1$.
 - Describe outcomes in enough detail (ordered pairs, naming identical objects) so that they are equally likely.
 - For "at least one", count the unfavourable outcomes and subtract from $n$.
-Back to the opening question: Nam went wrong by counting one outcome twice. Listing the outcomes and counting them with care is how we avoid that trap. Try making a table of outcomes as you work through the practice problems.
+In the board game, rolling two sixes counts as just one outcome. When you make a table, mark each favourable cell and then count the marked cells.
 
 When outcomes are equally likely, probability is favourable outcomes divided by the size of the sample space. Listing carefully with a table or tree diagram is what keeps the count complete.
 
@@ -149,7 +149,7 @@ When outcomes are equally likely, probability is favourable outcomes divided by 
 
 Each exercise starts with what you need to know, and gives a few steps to get going. Try it yourself first. If you get stuck, use the steps, and open the solution last to compare. A wrong attempt is not wasted: it often shows what to practise.
 
-**A question to start with.** How many equally likely outcomes are there on one roll?
+**A question to start with.** Before considering each event, list the faces that can come up on a single roll. How many equally likely outcomes are there?
 
 :::exercise
 Roll a fair dice. Find the probabilities of the events:

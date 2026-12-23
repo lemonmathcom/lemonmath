@@ -10,7 +10,7 @@ minutes: 20
 - Phân biệt lấy có hoàn lại, không hoàn lại và lấy đồng thời.
 :::
 
-An và Bình chơi trò tung hai đồng xu: nếu hai đồng xu cùng mặt thì An thắng, khác mặt thì Bình thắng. Bình phàn nàn: "Chỉ có ba khả năng: hai mặt sấp, hai mặt ngửa, một sấp một ngửa. An có hai khả năng thắng, mình chỉ có một. Không công bằng!" Bình nói đúng không? Muốn biết, ta phải liệt kê mọi kết quả có thể xảy ra, không thiếu và không thừa. Việc này nghe đơn giản mà rất dễ nhầm, nhưng liệt kê đúng là bước đầu của mọi bài toán xác suất.
+An và Bình tung hai đồng xu. Nếu hai đồng xu cùng mặt thì An thắng, khác mặt thì Bình thắng. Bình nói: "Có ba khả năng thôi. Hai sấp hoặc hai ngửa thì An thắng. Một sấp một ngửa thì mình thắng. Thế là An có hai cách thắng, còn mình chỉ có một!" Bình nói đúng không? Nếu đánh dấu từng đồng xu, bạn sẽ liệt kê được những kết quả nào?
 
 ## Phép thử ngẫu nhiên và không gian mẫu
 
@@ -106,7 +106,7 @@ b) Mỗi màu ở lần thứ nhất có cả ba màu ở lần thứ hai, nên 
 
 ## Dùng bảng cho phép thử gồm hai bước
 
-Khi mỗi bước có nhiều kết quả, sơ đồ cây trở nên rậm rạp và khó nhìn. Lúc đó ta chuyển sang dùng **bảng**: hàng ứng với kết quả bước 1, cột ứng với kết quả bước 2, và mỗi ô là một kết quả. Ví dụ gieo hai xúc xắc dưới đây cho thấy bảng gọn hơn cây ở chỗ nào.
+Hãy lần theo hai đường trên sơ đồ cây dẫn đến một sấp, một ngửa. Ở mỗi đường, đồng xu nào hiện mặt sấp? Khi có nhiều nhánh, ta có thể dùng **bảng** cho gọn. Mỗi hàng ghi một kết quả của bước 1, mỗi cột ghi một kết quả của bước 2. Mỗi ô cho ta một cặp kết quả như trong ví dụ gieo hai xúc xắc dưới đây.
 
 :::example Gieo hai con xúc xắc
 Gieo hai con xúc xắc (một xanh, một đỏ). Mô tả không gian mẫu và cho biết có bao nhiêu kết quả mà tổng số chấm bằng $7$.
@@ -156,13 +156,13 @@ Chỗ này nhiều bạn hay nhầm, nên liệt kê xong hãy đối chiếu l�
 - Phép thử: không biết trước kết quả. Không gian mẫu $\Omega$: tập hợp mọi kết quả có thể.
 - Phép thử hai bước: mỗi kết quả là một cặp có thứ tự; liệt kê bằng sơ đồ cây hoặc bảng.
 - Số phần tử $=$ (số nhánh bước 1) $\times$ (số nhánh bước 2).
-Quay lại trò chơi của An và Bình: chỉ cần liệt kê đúng và đủ là ta thấy ngay Bình đã nhầm. Mỗi khi gặp một phép thử mới, bạn hãy vẽ sơ đồ cây hoặc kẻ bảng trước khi đếm, rồi làm các bài luyện tập để quen tay.
+Bình đã gộp hai kết quả vào một. Đồng xu thứ nhất sấp, đồng xu thứ hai ngửa là một kết quả. Đồng xu thứ nhất ngửa, đồng xu thứ hai sấp là một kết quả khác.
 
 Không gian mẫu là danh sách mọi kết quả có thể của phép thử, và nó là nền móng cho mọi phép tính xác suất. Với phép thử hai bước, một bảng hai chiều giúp bạn liệt kê đủ mà không bỏ sót.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Một kết quả của phép thử đầu tiên được mô tả bằng gì?
+**Gợi ý cho bài đầu.** Hãy tưởng tượng bạn vừa rút một chiếc bút. Bạn cần ghi lại đặc điểm nào của bút để mô tả kết quả ở câu a)?
 
 :::exercise
 Mô tả không gian mẫu của mỗi phép thử sau:

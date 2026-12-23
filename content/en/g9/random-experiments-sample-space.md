@@ -10,7 +10,7 @@ minutes: 20
 - Tell apart choosing with replacement, without replacement and at the same time.
 :::
 
-An and Binh play a game with two coins: if the two coins land the same way up, An wins; if they land differently, Binh wins. Binh complains: "There are only three possibilities: two heads, two tails, or one head and one tail. An has two ways to win and I have only one. It's not fair!" Is Binh right? To find out, we have to list every possible outcome, with nothing missing and nothing counted twice. That sounds easy, but it is very easy to get wrong, and listing outcomes correctly is the first step in every probability problem.
+An and Binh toss two coins. An wins if the coins land the same way up. Binh wins if they land differently. Binh says, "There are only three possibilities. An wins with two heads or two tails. I win with one head and one tail. That gives An two ways to win and me just one!" Is Binh right? If you label the coins, what outcomes can you list?
 
 ## Random experiments and sample spaces
 
@@ -106,7 +106,7 @@ b) Each colour in the first draw is followed by all three colours in the second,
 
 ## Using a table for two-step experiments
 
-When each step has many results, a tree diagram becomes crowded and hard to read. Then we switch to a **table**: rows for the results of step 1, columns for the results of step 2, and each cell is one outcome. The example with two dice below shows where a table beats a tree.
+Trace the two paths through the tree that give one head and one tail. Which coin shows tails on each path? When the tree has many branches, a **table** can be easier to read. Give each result of step 1 a row and each result of step 2 a column. Each cell then shows one ordered pair, as in the example with two dice below.
 
 :::example Rolling two dice
 Roll two dice (one green, one red). Describe the sample space and find how many outcomes have a total score of $7$.
@@ -156,13 +156,13 @@ Many people slip here, so once you have listed the outcomes, check them again ag
 - Experiment: the outcome is not known in advance. Sample space $\Omega$: the set of all possible outcomes.
 - Two-step experiment: each outcome is an ordered pair; list them with a tree diagram or a table.
 - Number of elements $=$ (branches at step 1) $\times$ (branches at step 2).
-Back to An and Binh's game: once we list the outcomes correctly and completely, Binh turns out to have been mistaken. Whenever you meet a new experiment, draw the tree or the table before you count, and then try the practice exercises to make it familiar.
+Binh grouped two outcomes together. Tails on the first coin and heads on the second is one outcome. Heads on the first coin and tails on the second is another.
 
 The sample space lists every possible outcome of an experiment, and it is the foundation of every probability calculation. For a two-stage experiment, a two-way table helps you list them all without missing any.
 
 ## Practice
 
-**A question to start with.** What describes one outcome of the first experiment?
+**A question to start with.** Imagine you have just picked a pen. Which feature of the pen should you record to describe the outcome in part a)?
 
 :::exercise
 Describe the sample space of each experiment:
