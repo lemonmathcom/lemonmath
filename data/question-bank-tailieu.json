@@ -86067,6 +86067,426 @@
    "answer": "a) -3/11; b) 10",
    "solution": "a) Ta có $\\dfrac{6}{14} : \\left( \\dfrac{-11}{7} \\right) = \\dfrac{3}{7} \\cdot \\left( \\dfrac{-7}{11} \\right) = \\dfrac{3 \\cdot (-7)}{7 \\cdot 11} = \\dfrac{-3}{11}$. b) $4{,}3 - 3{,}1 + 8{,}8 = 1{,}2 + 8{,}8 = 10$.",
    "variant": false
+  },
+  {
+   "code": "33gmg5",
+   "anchor": "33gmg5-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g9/arcs-and-chords",
+   "skill": "Đường kính và dây của đường tròn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Phát biểu nào sau đây là đúng khi nói về đường kính và dây trong một đường tròn?",
+   "options": [
+    "Đường kính là dây đi qua tâm của đường tròn.",
+    "Đường kính là dây ngắn nhất.",
+    "Đường kính vuông góc với mọi dây.",
+    "Đường kính luôn bằng mọi dây còn lại."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, đường kính là dây đi qua tâm của đường tròn và là dây lớn nhất của đường tròn. Do đó phát biểu A đúng.",
+   "variant": false
+  },
+  {
+   "code": "3ii4wv",
+   "anchor": "3ii4wv-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g8/rhombuses-and-squares",
+   "skill": "Nhận biết hình vuông",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Điều kiện nào sau đây đủ để kết luận một tứ giác là hình vuông?",
+   "options": [
+    "bốn góc vuông và bốn cạnh bằng nhau",
+    "bốn cạnh bằng nhau",
+    "bốn góc vuông",
+    "ba góc vuông và hai cạnh đối bằng nhau"
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, hình vuông là tứ giác có bốn góc vuông và bốn cạnh bằng nhau.",
+   "variant": false
+  },
+  {
+   "code": "3ii4wv",
+   "anchor": "3ii4wv-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g8/g8-collecting-classifying-data",
+   "skill": "Dữ liệu định tính và định lượng",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong các dữ liệu sau dữ liệu nào là dữ liệu định tính?",
+   "options": [
+    "Chiều cao của các bạn học sinh lớp 8A",
+    "Môn thể thao yêu thích của một số bạn học sinh lớp 8A",
+    "Năm sinh của các thành viên trong gia đình em",
+    "Điểm trung bình môn Toán của học sinh trong lớp"
+   ],
+   "answer": "B",
+   "solution": "Dữ liệu định tính là dữ liệu biểu thị dạng tên, thể loại,... Trong các lựa chọn trên, môn thể thao yêu thích là dữ liệu định tính, các dữ liệu còn lại là dữ liệu định lượng.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g9/circumcircle-incircle",
+   "skill": "Đường tròn ngoại tiếp tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tâm của đường tròn ngoại tiếp tam giác là giao điểm của",
+   "options": [
+    "ba đường trung trực.",
+    "ba đường trung tuyến.",
+    "ba đường cao.",
+    "ba đường phân giác."
+   ],
+   "answer": "A",
+   "solution": "Theo tính chất, tâm của đường tròn ngoại tiếp tam giác cách đều ba đỉnh của tam giác đó và là giao điểm của ba đường trung trực của ba cạnh trong tam giác.",
+   "variant": false
+  },
+  {
+   "code": "4iz74c",
+   "anchor": "4iz74c-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g9/circumcircle-incircle",
+   "skill": "Đường tròn nội tiếp tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đường tròn nội tiếp tam giác là",
+   "options": [
+    "đường tròn đi qua ba đỉnh của tam giác.",
+    "đường tròn tiếp xúc với ba cạnh của tam giác.",
+    "đường tròn có tâm là trực tâm.",
+    "đường tròn có bán kính bằng nửa chu vi tam giác."
+   ],
+   "answer": "B",
+   "solution": "Theo định nghĩa, đường tròn nội tiếp tam giác là đường tròn tiếp xúc với ba cạnh của tam giác đó.",
+   "variant": false
+  },
+  {
+   "code": "5wurtp",
+   "anchor": "5wurtp-009-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g7/intro-to-events",
+   "skill": "Làm quen với biến cố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Biến cố chắc chắn là:",
+   "options": [
+    "Biến cố luôn xảy ra",
+    "Biến cố không bao giờ xảy ra",
+    "Biến cố không thể biết trước nó có xảy ra hay không",
+    "Các đáp án trên đều đúng"
+   ],
+   "answer": "A",
+   "solution": "Biến cố chắc chắn xảy ra với mọi kết quả của phép thử.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Khẳng định nào sau đây là sai trong hình vuông?",
+   "options": [
+    "Bốn cạnh bằng nhau.",
+    "Bốn góc ở các đỉnh là góc vuông.",
+    "Hai đường chéo song song với nhau.",
+    "Hai cạnh đối song song."
+   ],
+   "answer": "C",
+   "solution": "Trong hình vuông, hai đường chéo cắt nhau và vuông góc với nhau chứ không song song với nhau. Do đó khẳng định \"Hai đường chéo song song với nhau\" là sai. Vậy ta chọn phương án C.",
+   "variant": false
+  },
+  {
+   "code": "6l4dav",
+   "anchor": "6l4dav-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Hình tam giác đều",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tam giác $ABC$ là tam giác đều, khi đó:",
+   "options": [
+    "$AB = BC = AC$",
+    "Độ dài 3 cạnh $AB$, $BC$, $CA$ khác nhau",
+    "$AB < BC < CA$",
+    "$AB > BC > CA$"
+   ],
+   "answer": "A",
+   "solution": "Tam giác đều là tam giác có ba cạnh bằng nhau, tức là $AB = BC = AC$. Vậy ta chọn phương án A.",
+   "variant": false
+  },
+  {
+   "code": "7jcydf",
+   "anchor": "7jcydf-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/circumcircle-incircle",
+   "skill": "Tâm đường tròn nội tiếp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong tam giác, tâm đường tròn nội tiếp là giao điểm của:",
+   "options": [
+    "Ba đường trung tuyến",
+    "Ba đường trung trực",
+    "Ba đường cao",
+    "Ba đường phân giác"
+   ],
+   "answer": "D",
+   "solution": "Trong tam giác, tâm đường tròn nội tiếp là giao điểm của ba đường phân giác.\nVậy chọn phương án D.",
+   "variant": false
+  },
+  {
+   "code": "arwqe7",
+   "anchor": "arwqe7-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số vô tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào là số vô tỉ trong các số sau:",
+   "options": [
+    "$\\dfrac{5}{2}$",
+    "$\\sqrt{5}$",
+    "$2,5$",
+    "$0$"
+   ],
+   "answer": "B",
+   "solution": "Vì $5$ không phải số chính phương nên $\\sqrt5$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "azqyyo",
+   "anchor": "azqyyo-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Số vô tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào là số vô tỉ trong các số sau:",
+   "options": [
+    "7",
+    "$\\sqrt{4}$",
+    "-9,5",
+    "$\\sqrt{2}$"
+   ],
+   "answer": "D",
+   "solution": "Vì $2$ không phải số chính phương nên $\\sqrt2$ là số vô tỉ.",
+   "variant": false
+  },
+  {
+   "code": "baw6b6",
+   "anchor": "baw6b6-001-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g9/equations-reducible-to-linear",
+   "skill": "Phương trình quy về phương trình bậc nhất",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Nghiệm của phương trình $\\dfrac{2x - 1}{x + 1} = 1$ (với $x \\neq -1$) là:",
+   "options": [
+    "$x = 0$",
+    "$x = 1$",
+    "$x = 2$",
+    "$x = -1$"
+   ],
+   "answer": "C",
+   "solution": "Ta có $\\dfrac{2x - 1}{x + 1} = 1 \\Rightarrow 2x - 1 = x + 1 \\Rightarrow x = 2$ (thỏa mãn điều kiện).",
+   "variant": false
+  },
+  {
+   "code": "bfjzwp",
+   "anchor": "bfjzwp-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/intro-to-angles",
+   "skill": "Phân loại góc",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Góc có số đo bằng $100^\\circ$ là:",
+   "options": [
+    "góc nhọn.",
+    "góc vuông.",
+    "góc tù.",
+    "góc bẹt"
+   ],
+   "answer": "C",
+   "solution": "Góc có số đo lớn hơn $90^\\circ$ và nhỏ hơn $180^\\circ$ là góc tù.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g10/triangle-relations",
+   "skill": "Tính bán kính đường tròn ngoại tiếp",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho tam giác $ABC$ có $\\widehat{A}=30^\\circ, BC=3$. Tính bán kính đường tròn ngoại tiếp tam giác $ABC$.",
+   "options": [
+    "$\\sqrt{3}$",
+    "$\\dfrac{1}{\\sqrt{3}}$",
+    "$2\\sqrt{3}$",
+    "$3$"
+   ],
+   "answer": "D",
+   "solution": "Ta có công thức định lí sin: $\\dfrac{BC}{\\sin A} = 2R$. Suy ra $R = \\dfrac{BC}{2\\sin A} = \\dfrac{3}{2\\sin 30^\\circ} = \\dfrac{3}{2 \\cdot 0,5} = 3$.",
+   "variant": false
+  },
+  {
+   "code": "d7n3um",
+   "anchor": "d7n3um-011-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/frequency-tables-charts",
+   "skill": "Định nghĩa",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tần số của một giá trị là:",
+   "options": [
+    "Số lần xuất hiện giá trị đó trong mẫu dữ liệu.",
+    "Tổng số các giá trị trong mẫu dữ liệu.",
+    "Số các giá trị trong mẫu dữ liệu.",
+    "Giá trị xuất hiện nhiều nhất trong mẫu dữ liệu."
+   ],
+   "answer": "A",
+   "solution": "Theo định nghĩa, tần số của một giá trị là số lần xuất hiện giá trị đó trong mẫu dữ liệu.",
+   "variant": false
+  },
+  {
+   "code": "dfkh3c",
+   "anchor": "dfkh3c-007-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g6/triangles-squares-hexagons",
+   "skill": "Đặc điểm đường chéo",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Hình nào sau đây luôn có hai đường chéo vuông góc với nhau?",
+   "options": [
+    "Hình thang cân",
+    "Hình bình hành",
+    "Hình thoi",
+    "Hình chữ nhật"
+   ],
+   "answer": "C",
+   "solution": "Hình thoi có hai đường chéo vuông góc với nhau. Vậy chọn phương án C.",
+   "variant": false
+  },
+  {
+   "code": "e2op2f",
+   "anchor": "e2op2f-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g8/angle-bisector-theorem",
+   "skill": "Trắc nghiệm hình học",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác ABC có AD là đường phân giác của tam giác. Biết rằng BD = 3 cm; DC = 4 cm. Khi đó tỉ số $\\dfrac{AB}{AC}$ bằng:",
+   "options": [
+    "$\\dfrac{4}{5}$",
+    "$\\dfrac{5}{4}$",
+    "$\\dfrac{3}{4}$",
+    "$\\dfrac{4}{3}$"
+   ],
+   "answer": "C",
+   "solution": "Vì $AD$ là đường phân giác của tam giác $ABC$ nên theo tính chất đường phân giác trong tam giác ta có:\n$$\\dfrac{AB}{AC} = \\dfrac{BD}{DC} = \\dfrac{3}{4}$$",
+   "variant": false
+  },
+  {
+   "code": "eqneoi",
+   "anchor": "eqneoi-001-14",
+   "type": "mc",
+   "title": "Câu 14",
+   "lesson": "g7/triangle-angle-sum",
+   "skill": "Tổng các góc trong tam giác",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho $\\Delta ABC$ vuông tại $A$. Tính tổng hai góc $B$ và $C$.",
+   "options": [
+    "$180^\\circ$",
+    "$90^\\circ$",
+    "$45^\\circ$",
+    "$60^\\circ$"
+   ],
+   "answer": "B",
+   "solution": "Trong tam giác vuông, tổng hai góc nhọn bằng $90^\\circ$. Do đó tổng hai góc $B$ và $C$ bằng $90^\\circ$.",
+   "variant": false
+  },
+  {
+   "code": "f5fmid",
+   "anchor": "f5fmid-001-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g10/vector-basics",
+   "skill": "Vectơ trong hình vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho hình vuông $ABCD$, tìm khẳng định đúng?",
+   "options": [
+    "$\\vec{AB} = \\vec{BC}$",
+    "$\\vec{AB}$ và $\\vec{AC}$ cùng hướng.",
+    "$|\\vec{AC}| = |\\vec{BD}|$",
+    "$\\vec{AB} = \\vec{CD}$"
+   ],
+   "answer": "C",
+   "solution": "Trong hình vuông, hai đường chéo bằng nhau nên $|\\vec{AC}| = |\\vec{BD}|$.",
+   "variant": false
+  },
+  {
+   "code": "fbf4lb",
+   "anchor": "fbf4lb-001-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g10/statements",
+   "skill": "Nhận biết mệnh đề",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Khẳng định nào sau đây không phải là mệnh đề?",
+   "options": [
+    "Trời hôm nay đẹp quá.",
+    "Tam giác đều là tam giác có ba cạnh bằng nhau.",
+    "$-2 < 1$.",
+    "$2 + 4 = 6$."
+   ],
+   "answer": "A",
+   "solution": "Câu cảm thán \"Trời hôm nay đẹp quá\" không phải là một mệnh đề vì không có tính đúng sai.",
+   "variant": false
   }
  ]
 }
