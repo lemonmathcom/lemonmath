@@ -951,7 +951,19 @@ function paperDownloadFooter(lang, d, sheet, title) {
   if (sheet.loai !== 'de-luyen') return '';
   const T = paperDownloadText[lang];
   const bank = pastPaperTrack ? relDir(d, examTarget(lang, pastPaperTrack)) : '';
-  return `<section class="paper-dl no-print" id="tai-de" aria-labelledby="tai-de-h" data-title="${esc(title)}" data-file="${esc(sheet.slug)}"${sheet.phut ? ` data-minutes="${esc(sheet.phut)}"` : ''}>
+  // Lemonmath's own review papers get a plain heading on the file (23/12/2026, chủ dự án: "Bỏ chữ lemonmath ở trên đầu trang
+  // bên trái, không để Kiểm tra định kì… tiêu đề đầu trang nên là Đề ôn tập số 4 - Kiểm tra học kì 1"): the title in the
+  // middle, then subject, grade and time, then name and class. No exam-board table, candidate number or test code.
+  let own = '';
+  if (sheet.nguon_chan_trang === 'Lemonmath') {
+    const m = title.match(lang === 'vi' ? /^(.*?) · Toán (\d+)$/ : /^(.*?) · Mathematics (\d+)$/);
+    const heading = m ? m[1] : title, grade = m ? m[2] : sheet.lop;
+    const sub = lang === 'vi' ? `Môn Toán, lớp ${grade}${sheet.phut ? ` · Thời gian làm bài: ${sheet.phut} phút` : ''}`
+      : `Mathematics, Grade ${grade}${sheet.phut ? ` · Time allowed: ${sheet.phut} minutes` : ''}`;
+    const scale = lang === 'vi' && /Thang điểm: (.+)$/.exec(sheet.nguon || '');
+    own = ` data-heading="${esc(heading)}" data-sub="${esc(sub)}"${scale ? ` data-scale="${esc(scale[1])}"` : ''}`;
+  }
+  return `<section class="paper-dl no-print" id="tai-de" aria-labelledby="tai-de-h" data-title="${esc(title)}" data-file="${esc(sheet.slug)}"${sheet.phut ? ` data-minutes="${esc(sheet.phut)}"` : ''}${own}>
     <h2 id="tai-de-h">${esc(T.h)}</h2>
     <p>${esc(T.p)}</p>
     <p class="paper-dl-actions"><button type="button" class="btn" data-paper-open>${esc(T.btn)}</button>${bank ? ` <a class="btn btn-ghost" href="${bank}">${esc(T.more)}</a>` : ''}</p>

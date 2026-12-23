@@ -901,6 +901,12 @@ body.menu-open .install-bar { display: none; }
 .lp-page .tq-fields span { grid-column: 1; }
 .lp-page .tq-fields .tq-code { grid-area: 1 / 2 / span 2; align-self: end; padding: .2mm 0; text-align: center; border: .7pt solid; border-radius: 0; }
 .lp-page .tq-fields i { width: min(58mm, 55%); }
+/* Lemonmath review papers (assets/paper-download.js, data-heading): plain centred heading, name and class on one line */
+.lp-page .lm-practice-head { text-align: center; margin-bottom: 3mm; }
+.lp-page .lm-practice-head .lm-ph-name { margin: 0 0 .8mm; font: 800 14pt/1.3 var(--head); color: #1f1f24; }
+.lp-page .lm-practice-head .lm-ph-scale { font-style: italic; }
+.lp-page .lm-practice-head .tq-fields { display: flex; justify-content: space-between; gap: 6mm; margin-top: 2.5mm; }
+.lp-page .lm-practice-head .tq-fields i { width: 78mm; } .lp-page .lm-practice-head .tq-fields i.s { width: 30mm; }
 .lp-page .tq-part { margin: 1.1mm 0 .6mm; font: bold 12pt/1.18 var(--paper-font); }
 .lp-page .tq-q { margin: 0 0 1.05mm; }
 .lp-page .tq-q .tq-stem { text-align: justify; }

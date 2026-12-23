@@ -46,7 +46,8 @@ const lookupUrl = (code) => '/d/' + code;
 const onlineWorksheetDir = (lang, row) => libraryDir(lang) + '/' + row.slug;
 const onlineWorksheetUrl = (lang, row) => '/' + onlineWorksheetDir(lang, row) + '/';
 const worksheetDownload = (file) => '/assets/worksheets/' + file;
-const onlineWorksheetCredit = (row) => row.nguon_chan_trang || (row.nguon ? row.tieu_de : '');
+// Lemonmath's own papers (nguon_chan_trang "Lemonmath") have no source: their footer reads "Biên soạn bởi Lemonmath" (22/12/2026)
+const onlineWorksheetCredit = (row) => row.nguon_chan_trang === 'Lemonmath' ? '' : row.nguon_chan_trang || (row.nguon ? row.tieu_de : '');
 const termPaths = { 'giua-hk1': 'gk1', 'cuoi-hk1': 'ck1', 'giua-hk2': 'gk2', 'cuoi-hk2': 'ck2', 'tn-thpt': 'tn' };
 const libraryText = {
   en: {

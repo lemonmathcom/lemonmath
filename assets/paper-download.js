@@ -15,10 +15,12 @@
   var T = vi ? {
     q: 'Câu', name: 'Họ, tên thí sinh', number: 'Số báo danh', minutes: function (m) { return m + ' phút'; },
     from: 'Nguồn', key: 'Đáp án và lời giải', answer: 'Đáp án', blank: 'Đáp số', tl: 'Bài làm',
+    pupil: 'Họ và tên', form: 'Lớp', keyHead: 'ĐÁP ÁN VÀ LỜI GIẢI', scale: 'Thang điểm', end: 'HẾT',
     loading: 'Đang chuẩn bị bản tải về…', fail: 'Chưa mở được bản tải về (có thể do mất mạng). Bạn thử lại sau ít phút nhé.'
   } : {
     q: 'Question', name: 'Candidate name', number: 'Candidate number', minutes: function (m) { return m + ' minutes'; },
     from: 'Source', key: 'Answers and solutions', answer: 'Answer', blank: 'Answer', tl: 'Working',
+    pupil: 'Name', form: 'Class', keyHead: 'ANSWERS AND SOLUTIONS', scale: 'Marks', end: 'END',
     loading: 'Getting the download ready…', fail: 'The download could not be prepared (perhaps you are offline). Please try again in a moment.'
   };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -72,9 +74,15 @@
     var title = box.getAttribute('data-title') || d.title;
     var minutes = box.getAttribute('data-minutes'), credit = d.body.getAttribute('data-doc-credit') || '';
     var sub = credit ? T.from + ': ' + credit : '';   // the time goes in the paper's own heading (duration)
-    var test = ['<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
+    // a Lemonmath review paper (data-heading): a plain heading without an <h2>, so paper.js adds no exam-board table
+    var heading = box.getAttribute('data-heading'), scale = box.getAttribute('data-scale');
+    var test = heading ? ['<header class="tq-head lm-practice-head"><p class="lm-ph-name">' + esc(heading) + '</p><p>' + esc(box.getAttribute('data-sub') || '') + '</p>' +
+      '<p class="tq-fields"><span>' + T.pupil + ': <i></i></span><span>' + T.form + ': <i class="s"></i></span></p></header>']
+      : ['<header class="tq-head"><h2>' + esc(title) + '</h2>' + (sub ? '<p>' + esc(sub) + '</p>' : '') +
       '<p class="tq-fields"><span>' + T.name + ': <i></i></span><span>' + T.number + ': <i></i></span></p></header>'];
-    var key = ['<header class="tq-head"><h2>' + T.key + '</h2><p>' + esc(title) + '</p></header>'];
+    var key = heading ? ['<header class="tq-head lm-practice-head"><p class="lm-ph-name">' + T.keyHead + '</p><p>' + esc(heading) + '</p>' +
+      '<p>' + esc(box.getAttribute('data-sub') || '') + '</p>' + (scale ? '<p class="lm-ph-scale">' + T.scale + ': ' + esc(scale) + '</p>' : '') + '</header>']
+      : ['<header class="tq-head"><h2>' + T.key + '</h2><p>' + esc(title) + '</p></header>'];
     var solutions = d.getElementById('loi-giai');
     Array.prototype.slice.call(sheet.querySelectorAll('.library-paper-part')).forEach(function (part) {
       var n = 0, m = 0;   // numbered within each part, as on the page and in the THPT papers (Phần II: Câu 1–4)
@@ -115,6 +123,7 @@
         test.push('<div class="tq-q' + (type === 'tl' ? ' tq-tlq' : '') + '">' + body + '</div>');
       });
     });
+    if (heading) test.push('<p class="lm-doc-ending">' + T.end + '</p>');
     return [{ blocks: test, duration: minutes ? T.minutes(minutes) : '' }, { blocks: key, key: true, label: T.key }];
   }
 

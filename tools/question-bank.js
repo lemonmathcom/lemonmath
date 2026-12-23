@@ -606,7 +606,8 @@ function sourceQuestions({ documents, questions }, sourceKind, mathRenderer) {
 
 function onlineWorksheetBank(sheet) {
   const code = sheet.ma;
-  const credit = onlineWorksheetCredit(sheet);
+  // Lemonmath's own papers: no source on the page or the file, but the bank still says where a question came from
+  const credit = sheet.nguon_chan_trang === 'Lemonmath' ? 'Lemonmath' : onlineWorksheetCredit(sheet);
   return {
     documents: { [code]: { grade: sheet.lop, title: sheet.tieu_de, href: onlineWorksheetUrl('vi', sheet), worksheet: sheet } },
     questions: sheet.questions.map((question, index) => ({
@@ -623,7 +624,7 @@ function renderOnlineWorksheet(sheet, lang = 'vi', bank) {
   const questions = en ? bank.questions.filter((q) => q.code === sheet.ma).sort((a, b) => a.anchor.localeCompare(b.anchor, 'en', { numeric: true }))
     : sourceQuestions(onlineWorksheetBank(sheet), 'worksheet', require('katex')).filter((q) => !figureProblem(q));
   const optionColumns = new Map(sheet.questions.map((question, index) => ['cau-' + (index + 1), optCols(question.options)]));
-  const credit = en ? questions[0]?.originalSource || '' : onlineWorksheetCredit(sheet);
+  const credit = sheet.nguon_chan_trang === 'Lemonmath' ? '' : en ? questions[0]?.originalSource || '' : onlineWorksheetCredit(sheet);
   const sourceUrl = sheet.sourcePath ? dropboxDownloadUrl(sheet.sourcePath) : undefined;
   const groups = documentParts.group(questions);
   const questionLabel = en ? 'Question' : 'Câu';
