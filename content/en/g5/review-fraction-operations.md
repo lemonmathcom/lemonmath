@@ -119,6 +119,21 @@ Each piece is $\dfrac{5}{12}\div5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12}$
 **Look back.** Check by multiplying: $5\times\dfrac{1}{12}=\dfrac{5}{12}$ and $\dfrac{5}{12}+\dfrac{1}{3}=\dfrac{5}{12}+\dfrac{4}{12}=\dfrac{9}{12}=\dfrac{3}{4}$, exactly the length of the roll.
 :::
 
+:::example A jug of orange juice
+Mum makes a jug with $2$ litres of orange juice. The family drinks $\dfrac{1}{4}$ of the jug in the morning and $\dfrac{2}{5}$ of the jug at lunchtime. How many litres of juice are left?
+
+**Solution.** The part of the jug that has been drunk is:
+$$\dfrac{1}{4}+\dfrac{2}{5}=\dfrac{5}{20}+\dfrac{8}{20}=\dfrac{13}{20}.$$
+
+The part of the jug that is left is:
+$$1-\dfrac{13}{20}=\dfrac{7}{20}.$$
+
+The amount of juice left is:
+$$2\times\dfrac{7}{20}=\dfrac{14}{20}=\dfrac{7}{10}\ (\text{litre}).$$
+
+So there is $\dfrac{7}{10}$ of a litre of orange juice left in the jug.
+:::
+
 :::warning Mistakes to watch out for
 - **Adding the numerators and the denominators.** **Incorrect** $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{5}{7}$. **Why?** $\dfrac{5}{7}$ is less than $1$, but $\dfrac{2}{3}+\dfrac{3}{4}$ is greater than $1$. **Correction** $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{17}{12}$.
 - **Dividing without inverting.** **Incorrect** $\dfrac{5}{6}\div\dfrac{5}{12}=\dfrac{5}{6}\times\dfrac{5}{12}=\dfrac{25}{72}$. **Why?** Dividing by a fraction means multiplying by its reciprocal. **Correction** $\dfrac{5}{6}\times\dfrac{12}{5}=2$.

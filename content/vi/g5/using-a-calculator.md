@@ -410,4 +410,9 @@ $78{,}4:1{,}6=784:16=49$.
 Làm tròn $100:3$ đến hàng phần mười.
 ::key 33,3
 $100:3=33{,}333\ldots$; chữ số hàng phần trăm là $3<5$ nên được $33{,}3$.
+
+::sa TH
+An ghi lại lượng nước mình uống: cả tuần ($7$ ngày) hết $11{,}3$ lít. Dùng máy tính cầm tay, tính xem trung bình mỗi ngày An uống bao nhiêu lít nước. Làm tròn kết quả đến hàng phần mười.
+::key 1,6
+Bấm $11{,}3:7$, máy hiện $1{,}614\ldots$ Chữ số hàng phần trăm là $1$, bé hơn $5$, nên làm tròn được $1{,}6$. Mỗi ngày An uống khoảng $1{,}6$ lít nước.
 :::

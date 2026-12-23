@@ -100,6 +100,24 @@ $$ (60+40)\times2\times30+60\times40=8\,400\ \text{cm}^2.$$
 So the answer is $8\,400\ \text{cm}^2$.
 :::
 
+:::example A cardboard house for a guinea pig
+Khoa makes a cardboard house for his guinea pig. It is a cuboid $40$ cm long, $30$ cm wide and $25$ cm high, with an open bottom. He cuts out a rectangular door $10$ cm wide and $12$ cm high. Find the area of the cardboard in the house.
+
+**Solution.** Before the door is cut out, the area of the four walls is:
+$$(40+30)\times2\times25=3\,500\ (\text{cm}^2).$$
+
+The area of the roof is:
+$$40\times30=1\,200\ (\text{cm}^2).$$
+
+The area of the door is:
+$$10\times12=120\ (\text{cm}^2).$$
+
+The bottom is open, so we leave it out. The area of the cardboard is:
+$$3\,500+1\,200-120=4\,580\ (\text{cm}^2).$$
+
+So the area of the cardboard in the house is $4\,580\ \text{cm}^2$.
+:::
+
 :::warning Mistakes to watch out for
 - **Using base area instead of base perimeter.** Wrong: $8\times5\times4$. Right: $(8+5)\times2\times4$.
 - **Adding one base.** Total surface area must include **two** bases.
@@ -415,4 +433,9 @@ The base perimeter is $(7+3)\times2=20$ cm, so the height is $120\div20=6$ cm.
 A cuboid is $5$ cm long, $4$ cm wide and $3$ cm high. What is its total surface area in square centimetres?
 ::key 94
 The lateral area is $(5+4)\times2\times3=54\ \text{cm}^2$ and the two bases have area $40\ \text{cm}^2$, giving $94\ \text{cm}^2$.
+
+::sa VD
+Hà makes a pencil box from card. It is a cuboid $20$ cm long, $8$ cm wide and $5$ cm high, with no lid. How many square centimetres of card does she need? (Ignore the glued edges.)
+::key 440
+The four side faces have an area of $(20+8)\times2\times5=280\ (\text{cm}^2)$. The base has an area of $20\times8=160\ (\text{cm}^2)$. There is no lid, so she needs $280+160=440\ (\text{cm}^2)$ of card.
 :::

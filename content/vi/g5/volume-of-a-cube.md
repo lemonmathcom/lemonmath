@@ -431,5 +431,10 @@ $9\times9\times9=81\times9=729$.
 Một hình lập phương có thể tích $512\ \text{cm}^3$. Cạnh của nó dài bao nhiêu xăng-ti-mét?
 ::key 8
 $8\times8\times8=512$ nên cạnh dài $8\ \text{cm}$.
+
+::sa TH
+Một khay đá có $15$ ô. Mỗi ô làm ra một viên đá hình lập phương cạnh $2$ cm. Hỏi tất cả các viên đá trong khay có thể tích bao nhiêu xăng-ti-mét khối?
+::key 120
+Thể tích một viên đá là $2\times2\times2=8\ (\text{cm}^3)$. Thể tích $15$ viên là $8\times15=120\ (\text{cm}^3)$.
 :::
 

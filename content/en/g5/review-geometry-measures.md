@@ -116,6 +116,20 @@ So $150$ tiles are needed.
 **Look back.** Is there another way? Yes, the rows method from the exploration: $15\times10=150$, the same answer. What if the tiles had side $50$ cm? Along the length $600\div50=12$ tiles fit and along the width $400\div50=8$ tiles fit, so $12\times8=96$ tiles are needed.
 :::
 
+:::example Fairy lights around the notice board
+The class notice board is a rectangle $1$ m $60$ cm long and $90$ cm wide. The children want to run fairy lights once around its edge. Their string of lights is $4$ m $50$ cm long. Is it long enough? If not, how many centimetres short is it?
+
+**Solution.** Write the lengths in centimetres: $1$ m $60$ cm $=160$ cm; $4$ m $50$ cm $=450$ cm.
+
+Once around the board is its perimeter:
+$$(160+90)\times2=500\ (\text{cm}).$$
+
+Since $450<500$, the string is not long enough. The length still needed is:
+$$500-450=50\ (\text{cm}).$$
+
+So the string is not long enough. It is $50$ cm short.
+:::
+
 :::warning Mistakes to watch out for
 - **Using $1\ \text{m}^2=10\ \text{dm}^2$.** **Incorrect** $3\ \text{m}^2=30\ \text{dm}^2$. **Why?** a square of side $1$ m is a square of side $10$ dm, with area $10\times10$. **Correction** $3\ \text{m}^2=300\ \text{dm}^2$.
 - **Multiplying measurements in different units.** **Incorrect** a rectangle $2$ m long and $50$ cm wide has area $2\times50=100$. **Why?** $2$ m and $50$ cm are not in the same unit. **Correction** $200\times50=10\,000\ \text{cm}^2$.

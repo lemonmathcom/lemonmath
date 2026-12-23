@@ -410,4 +410,9 @@ $78.4\div1.6=784\div16=49$.
 Round $100\div3$ to one decimal place.
 ::key 33.3
 $100\div3=33.333\ldots$; the hundredths digit is $3<5$, so the result is $33.3$.
+
+::sa TH
+An keeps a record of the water she drinks: $11.3$ litres in one week ($7$ days). Use a calculator to find how many litres she drinks per day on average. Round your answer to the nearest tenth.
+::key 1.6
+Key in $11.3\div7$, and the display shows $1.614\ldots$ The hundredths digit is $1$, which is less than $5$, so we round to $1.6$. An drinks about $1.6$ litres of water a day.
 :::

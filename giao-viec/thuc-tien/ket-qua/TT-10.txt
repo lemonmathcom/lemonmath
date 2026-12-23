@@ -1,0 +1,251 @@
+### CAU g5/surface-area-of-a-cube
+MUC: TH
+DAP_SO: 96
+PHEP_TINH: 4*4*6
+DE_VI: Lan may vỏ cho một con xúc xắc bông khổng lồ hình lập phương cạnh $4$ dm. Hỏi Lan cần bao nhiêu đề-xi-mét vuông vải để bọc kín con xúc xắc? (Không tính vải ở đường may.)
+GIAI_VI: Diện tích vải bằng diện tích toàn phần của hình lập phương: $4\times4\times6=96\ (\text{dm}^2)$.
+DE_EN: Lan sews a cover for a giant soft dice. The dice is a cube with edges $4$ dm long. How many square decimetres of fabric does she need to cover it completely? (Ignore the seams.)
+GIAI_EN: The fabric needed equals the total surface area of the cube: $4\times4\times6=96\ (\text{dm}^2)$.
+### HET
+
+### VIDU g5/surface-area-of-a-cube
+PHEP_TINH: 20*20*5==2000 and 2000*6==12000 and 12000/10000==1.2
+TEN_VI: Đèn lồng cho đêm Trung thu
+TEN_EN: Lanterns for the Mid-Autumn Festival
+NOI_DUNG_VI:
+Tổ của Minh làm $6$ chiếc đèn lồng giấy hình lập phương cạnh $20$ cm. Mặt trên của mỗi chiếc để hở cho dễ đặt đèn. Hỏi cả tổ cần bao nhiêu mét vuông giấy? (Không tính phần giấy ở mép dán.)
+
+**Lời giải.** Mặt trên để hở nên mỗi chiếc đèn chỉ dán $5$ mặt. Diện tích giấy của một chiếc là:
+$$20\times20\times5=2\,000\ (\text{cm}^2).$$
+
+Diện tích giấy của $6$ chiếc là:
+$$2\,000\times6=12\,000\ (\text{cm}^2).$$
+
+Đổi: $12\,000\ \text{cm}^2=1{,}2\ \text{m}^2$.
+
+Vậy cả tổ cần $1{,}2\ \text{m}^2$ giấy.
+NOI_DUNG_EN:
+Minh's group makes $6$ paper lanterns. Each one is a cube with edges $20$ cm long, and its top is left open so that a light can go inside. How many square metres of paper does the group need? (Ignore the paper used for gluing the edges.)
+
+**Solution.** The top is open, so each lantern has only $5$ paper faces. The paper for one lantern is:
+$$20\times20\times5=2\,000\ (\text{cm}^2).$$
+
+The paper for $6$ lanterns is:
+$$2\,000\times6=12\,000\ (\text{cm}^2).$$
+
+Convert: $12\,000\ \text{cm}^2=1.2\ \text{m}^2$.
+
+So the group needs $1.2\ \text{m}^2$ of paper.
+### HET
+
+### CAU g5/surface-area-of-a-cuboid
+MUC: VD
+DAP_SO: 440
+PHEP_TINH: (20+8)*2*5+20*8
+DE_VI: Hà làm một hộp bút bằng bìa, không có nắp, dạng hình hộp chữ nhật dài $20$ cm, rộng $8$ cm, cao $5$ cm. Hỏi Hà cần bao nhiêu xăng-ti-mét vuông bìa? (Không tính mép dán.)
+GIAI_VI: Bốn mặt bên có diện tích $(20+8)\times2\times5=280\ (\text{cm}^2)$. Mặt đáy có diện tích $20\times8=160\ (\text{cm}^2)$. Hộp không có nắp nên cần $280+160=440\ (\text{cm}^2)$ bìa.
+DE_EN: Hà makes a pencil box from card. It is a cuboid $20$ cm long, $8$ cm wide and $5$ cm high, with no lid. How many square centimetres of card does she need? (Ignore the glued edges.)
+GIAI_EN: The four side faces have an area of $(20+8)\times2\times5=280\ (\text{cm}^2)$. The base has an area of $20\times8=160\ (\text{cm}^2)$. There is no lid, so she needs $280+160=440\ (\text{cm}^2)$ of card.
+### HET
+
+### VIDU g5/surface-area-of-a-cuboid
+PHEP_TINH: (40+30)*2*25==3500 and 40*30==1200 and 10*12==120 and 3500+1200-120==4580
+TEN_VI: Ngôi nhà bìa cho chuột lang
+TEN_EN: A cardboard house for a guinea pig
+NOI_DUNG_VI:
+Khoa làm cho chú chuột lang một ngôi nhà bằng bìa dạng hình hộp chữ nhật dài $40$ cm, rộng $30$ cm, cao $25$ cm. Mặt đáy để hở. Khoa khoét một cửa ra vào hình chữ nhật rộng $10$ cm, cao $12$ cm. Tính diện tích phần bìa của ngôi nhà.
+
+**Lời giải.** Diện tích bốn bức tường khi chưa khoét cửa là:
+$$(40+30)\times2\times25=3\,500\ (\text{cm}^2).$$
+
+Diện tích mái nhà là:
+$$40\times30=1\,200\ (\text{cm}^2).$$
+
+Diện tích cửa ra vào là:
+$$10\times12=120\ (\text{cm}^2).$$
+
+Mặt đáy để hở nên không tính. Diện tích phần bìa là:
+$$3\,500+1\,200-120=4\,580\ (\text{cm}^2).$$
+
+Vậy diện tích phần bìa của ngôi nhà là $4\,580\ \text{cm}^2$.
+NOI_DUNG_EN:
+Khoa makes a cardboard house for his guinea pig. It is a cuboid $40$ cm long, $30$ cm wide and $25$ cm high, with an open bottom. He cuts out a rectangular door $10$ cm wide and $12$ cm high. Find the area of the cardboard in the house.
+
+**Solution.** Before the door is cut out, the area of the four walls is:
+$$(40+30)\times2\times25=3\,500\ (\text{cm}^2).$$
+
+The area of the roof is:
+$$40\times30=1\,200\ (\text{cm}^2).$$
+
+The area of the door is:
+$$10\times12=120\ (\text{cm}^2).$$
+
+The bottom is open, so we leave it out. The area of the cardboard is:
+$$3\,500+1\,200-120=4\,580\ (\text{cm}^2).$$
+
+So the area of the cardboard in the house is $4\,580\ \text{cm}^2$.
+### HET
+
+### CAU g5/using-a-calculator
+MUC: TH
+DAP_SO: 1.6
+PHEP_TINH: round(11.3/7,1)
+DE_VI: An ghi lại lượng nước mình uống: cả tuần ($7$ ngày) hết $11{,}3$ lít. Dùng máy tính cầm tay, tính xem trung bình mỗi ngày An uống bao nhiêu lít nước. Làm tròn kết quả đến hàng phần mười.
+GIAI_VI: Bấm $11{,}3:7$, máy hiện $1{,}614\ldots$ Chữ số hàng phần trăm là $1$, bé hơn $5$, nên làm tròn được $1{,}6$. Mỗi ngày An uống khoảng $1{,}6$ lít nước.
+DE_EN: An keeps a record of the water she drinks: $11.3$ litres in one week ($7$ days). Use a calculator to find how many litres she drinks per day on average. Round your answer to the nearest tenth.
+GIAI_EN: Key in $11.3\div7$, and the display shows $1.614\ldots$ The hundredths digit is $1$, which is less than $5$, so we round to $1.6$. An drinks about $1.6$ litres of water a day.
+### HET
+
+### CAU g5/volume-of-a-cube
+MUC: TH
+DAP_SO: 120
+PHEP_TINH: 2*2*2*15
+DE_VI: Một khay đá có $15$ ô. Mỗi ô làm ra một viên đá hình lập phương cạnh $2$ cm. Hỏi tất cả các viên đá trong khay có thể tích bao nhiêu xăng-ti-mét khối?
+GIAI_VI: Thể tích một viên đá là $2\times2\times2=8\ (\text{cm}^3)$. Thể tích $15$ viên là $8\times15=120\ (\text{cm}^3)$.
+DE_EN: An ice tray has $15$ spaces. Each space makes one ice cube with edges $2$ cm long. What is the total volume of the ice cubes in the tray, in cubic centimetres?
+GIAI_EN: The volume of one ice cube is $2\times2\times2=8\ (\text{cm}^3)$. The volume of $15$ ice cubes is $8\times15=120\ (\text{cm}^3)$.
+### HET
+
+### CAU g5/volume-of-a-shape
+MUC: TH
+DAP_SO: 75
+PHEP_TINH: 475-400
+DE_VI: Trong bình chia vạch có $400\ \text{cm}^3$ nước. Nam thả một hòn đá cuội vào, hòn đá chìm hẳn và nước dâng lên đến vạch $475\ \text{cm}^3$. Hỏi hòn đá có thể tích bao nhiêu xăng-ti-mét khối?
+GIAI_VI: Hòn đá chiếm chỗ nên nước dâng lên. Thể tích hòn đá bằng phần nước dâng lên: $475-400=75\ (\text{cm}^3)$.
+DE_EN: A measuring jug holds $400\ \text{cm}^3$ of water. Nam drops in a pebble. It sinks right under, and the water rises to the $475\ \text{cm}^3$ mark. What is the volume of the pebble in cubic centimetres?
+GIAI_EN: The pebble takes up space, so the water rises. The volume of the pebble equals the rise in the water: $475-400=75\ (\text{cm}^3)$.
+### HET
+
+### VIDU g5/mixed-numbers
+PHEP_TINH: 5/2+7/4==17/4 and 4+1/4==17/4 and 5/2-7/4==3/4
+TEN_VI: Công thức làm bánh
+TEN_EN: A cake recipe
+NOI_DUNG_VI:
+Mai làm bánh cùng mẹ. Công thức cần $2\dfrac{1}{2}$ cốc bột và $1\dfrac{3}{4}$ cốc sữa.
+
+a) Mai đong tất cả bao nhiêu cốc bột và sữa?
+
+b) Số cốc bột nhiều hơn số cốc sữa bao nhiêu?
+
+**Lời giải.** Đổi hai hỗn số thành phân số rồi quy đồng mẫu số:
+$$2\dfrac{1}{2}=\dfrac{5}{2}=\dfrac{10}{4},\qquad 1\dfrac{3}{4}=\dfrac{7}{4}.$$
+
+a) Số cốc bột và sữa là:
+$$\dfrac{10}{4}+\dfrac{7}{4}=\dfrac{17}{4}=4\dfrac{1}{4}\ (\text{cốc}).$$
+
+b) Số cốc bột nhiều hơn số cốc sữa là:
+$$\dfrac{10}{4}-\dfrac{7}{4}=\dfrac{3}{4}\ (\text{cốc}).$$
+
+Vậy Mai đong tất cả $4\dfrac{1}{4}$ cốc, trong đó bột nhiều hơn sữa $\dfrac{3}{4}$ cốc.
+NOI_DUNG_EN:
+Mai bakes a cake with her mum. The recipe needs $2\dfrac{1}{2}$ cups of flour and $1\dfrac{3}{4}$ cups of milk.
+
+a) How many cups of flour and milk does Mai measure altogether?
+
+b) How many more cups of flour than milk are there?
+
+**Solution.** Change both mixed numbers to fractions with the same denominator:
+$$2\dfrac{1}{2}=\dfrac{5}{2}=\dfrac{10}{4},\qquad 1\dfrac{3}{4}=\dfrac{7}{4}.$$
+
+a) The number of cups of flour and milk is:
+$$\dfrac{10}{4}+\dfrac{7}{4}=\dfrac{17}{4}=4\dfrac{1}{4}\ (\text{cups}).$$
+
+b) The difference between flour and milk is:
+$$\dfrac{10}{4}-\dfrac{7}{4}=\dfrac{3}{4}\ (\text{cup}).$$
+
+So Mai measures $4\dfrac{1}{4}$ cups altogether, with $\dfrac{3}{4}$ of a cup more flour than milk.
+### HET
+
+### VIDU g5/review-fraction-operations
+PHEP_TINH: 5/20+8/20==13/20 and 20-13==7 and 2*7/20==7/10
+TEN_VI: Bình nước cam
+TEN_EN: A jug of orange juice
+NOI_DUNG_VI:
+Mẹ pha một bình có $2$ lít nước cam. Buổi sáng cả nhà uống $\dfrac{1}{4}$ bình, buổi trưa uống $\dfrac{2}{5}$ bình. Hỏi trong bình còn lại bao nhiêu lít nước cam?
+
+**Lời giải.** Phần nước cam đã uống trong hai buổi là:
+$$\dfrac{1}{4}+\dfrac{2}{5}=\dfrac{5}{20}+\dfrac{8}{20}=\dfrac{13}{20}\ (\text{bình}).$$
+
+Phần nước cam còn lại là:
+$$1-\dfrac{13}{20}=\dfrac{7}{20}\ (\text{bình}).$$
+
+Số lít nước cam còn lại là:
+$$2\times\dfrac{7}{20}=\dfrac{14}{20}=\dfrac{7}{10}\ (\text{lít}).$$
+
+Vậy trong bình còn lại $\dfrac{7}{10}$ lít nước cam.
+NOI_DUNG_EN:
+Mum makes a jug with $2$ litres of orange juice. The family drinks $\dfrac{1}{4}$ of the jug in the morning and $\dfrac{2}{5}$ of the jug at lunchtime. How many litres of juice are left?
+
+**Solution.** The part of the jug that has been drunk is:
+$$\dfrac{1}{4}+\dfrac{2}{5}=\dfrac{5}{20}+\dfrac{8}{20}=\dfrac{13}{20}.$$
+
+The part of the jug that is left is:
+$$1-\dfrac{13}{20}=\dfrac{7}{20}.$$
+
+The amount of juice left is:
+$$2\times\dfrac{7}{20}=\dfrac{14}{20}=\dfrac{7}{10}\ (\text{litre}).$$
+
+So there is $\dfrac{7}{10}$ of a litre of orange juice left in the jug.
+### HET
+
+### VIDU g5/review-geometry-measures
+PHEP_TINH: (160+90)*2==500 and 500-450==50
+TEN_VI: Dây đèn nháy quanh bảng tin
+TEN_EN: Fairy lights around the notice board
+NOI_DUNG_VI:
+Bảng tin của lớp hình chữ nhật dài $1$ m $60$ cm, rộng $90$ cm. Các bạn muốn viền dây đèn nháy một vòng quanh bảng. Cuộn dây đèn dài $4$ m $50$ cm. Hỏi cuộn dây có đủ không? Nếu thiếu thì thiếu bao nhiêu xăng-ti-mét?
+
+**Lời giải.** Đổi các số đo về xăng-ti-mét: $1$ m $60$ cm $=160$ cm; $4$ m $50$ cm $=450$ cm.
+
+Một vòng dây dài bằng chu vi bảng tin:
+$$(160+90)\times2=500\ (\text{cm}).$$
+
+Vì $450<500$ nên cuộn dây không đủ. Số xăng-ti-mét dây còn thiếu là:
+$$500-450=50\ (\text{cm}).$$
+
+Vậy cuộn dây chưa đủ, còn thiếu $50$ cm.
+NOI_DUNG_EN:
+The class notice board is a rectangle $1$ m $60$ cm long and $90$ cm wide. The children want to run fairy lights once around its edge. Their string of lights is $4$ m $50$ cm long. Is it long enough? If not, how many centimetres short is it?
+
+**Solution.** Write the lengths in centimetres: $1$ m $60$ cm $=160$ cm; $4$ m $50$ cm $=450$ cm.
+
+Once around the board is its perimeter:
+$$(160+90)\times2=500\ (\text{cm}).$$
+
+Since $450<500$, the string is not long enough. The length still needed is:
+$$500-450=50\ (\text{cm}).$$
+
+So the string is not long enough. It is $50$ cm short.
+### HET
+
+### VIDU g5/review-natural-number-operations
+PHEP_TINH: 2*36==72 and 72//8==9 and 36//6==6 and 45000*9+18000*6==513000
+TEN_VI: Chuẩn bị liên hoan lớp
+TEN_EN: Getting ready for the class party
+NOI_DUNG_VI:
+Lớp 5A có $36$ bạn. Buổi liên hoan, mỗi bạn được $2$ chiếc bánh và $1$ cốc nước cam. Mỗi hộp bánh có $8$ chiếc, giá $45\,000$ đồng. Mỗi chai nước cam rót được $6$ cốc, giá $18\,000$ đồng. Hỏi lớp cần mua mấy hộp bánh, mấy chai nước và hết tất cả bao nhiêu tiền?
+
+**Lời giải.** Số bánh cần có là $2\times36=72$ (chiếc). Số hộp bánh cần mua là:
+$$72:8=9\ (\text{hộp}).$$
+
+Số chai nước cần mua là:
+$$36:6=6\ (\text{chai}).$$
+
+Số tiền phải trả là:
+$$45\,000\times9+18\,000\times6=405\,000+108\,000=513\,000\ (\text{đồng}).$$
+
+Vậy lớp cần mua $9$ hộp bánh, $6$ chai nước cam, hết tất cả $513\,000$ đồng.
+NOI_DUNG_EN:
+Class 5A has $36$ children. At the party, each child gets $2$ cakes and $1$ glass of orange juice. A box holds $8$ cakes and costs $45\,000$ dong. A bottle of juice fills $6$ glasses and costs $18\,000$ dong. How many boxes of cakes and bottles of juice should the class buy, and how much will it all cost?
+
+**Solution.** The number of cakes needed is $2\times36=72$. The number of boxes is:
+$$72\div8=9\ (\text{boxes}).$$
+
+The number of bottles is:
+$$36\div6=6\ (\text{bottles}).$$
+
+The total cost is:
+$$45\,000\times9+18\,000\times6=405\,000+108\,000=513\,000\ (\text{dong}).$$
+
+So the class should buy $9$ boxes of cakes and $6$ bottles of juice, for $513\,000$ dong in total.
+### HET

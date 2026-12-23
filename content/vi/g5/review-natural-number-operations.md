@@ -112,6 +112,21 @@ $$6\times43+6\times57=6\times(43+57)=6\times100=600.$$
 Vậy kết quả là $3\,700$ và $600$.
 :::
 
+:::example Chuẩn bị liên hoan lớp
+Lớp 5A có $36$ bạn. Buổi liên hoan, mỗi bạn được $2$ chiếc bánh và $1$ cốc nước cam. Mỗi hộp bánh có $8$ chiếc, giá $45\,000$ đồng. Mỗi chai nước cam rót được $6$ cốc, giá $18\,000$ đồng. Hỏi lớp cần mua mấy hộp bánh, mấy chai nước và hết tất cả bao nhiêu tiền?
+
+**Lời giải.** Số bánh cần có là $2\times36=72$ (chiếc). Số hộp bánh cần mua là:
+$$72:8=9\ (\text{hộp}).$$
+
+Số chai nước cần mua là:
+$$36:6=6\ (\text{chai}).$$
+
+Số tiền phải trả là:
+$$45\,000\times9+18\,000\times6=405\,000+108\,000=513\,000\ (\text{đồng}).$$
+
+Vậy lớp cần mua $9$ hộp bánh, $6$ chai nước cam, hết tất cả $513\,000$ đồng.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Làm từ trái sang phải khi có nhân.** **Dòng sai** $18+6\times4=24\times4=96$. **Vì sao?** Phép nhân phải làm trước phép cộng. **Sửa lại** $18+6\times4=18+24=42$.
 - **Quên mượn khi có chữ số $0$.** **Dòng sai** $7\,002-3\,458=4\,456$. **Vì sao?** ở từng hàng em lấy số lớn trừ số bé, thay vì mượn từ hàng bên cạnh. **Sửa lại** $7\,002-3\,458=3\,544$.

@@ -100,6 +100,25 @@ $$5\dfrac{1}{3}-2\dfrac{3}{4}=\dfrac{16}{3}-\dfrac{11}{4}=\dfrac{64}{12}-\dfrac{
 So $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 :::
 
+:::example A cake recipe
+Mai bakes a cake with her mum. The recipe needs $2\dfrac{1}{2}$ cups of flour and $1\dfrac{3}{4}$ cups of milk.
+
+a) How many cups of flour and milk does Mai measure altogether?
+
+b) How many more cups of flour than milk are there?
+
+**Solution.** Change both mixed numbers to fractions with the same denominator:
+$$2\dfrac{1}{2}=\dfrac{5}{2}=\dfrac{10}{4},\qquad 1\dfrac{3}{4}=\dfrac{7}{4}.$$
+
+a) The number of cups of flour and milk is:
+$$\dfrac{10}{4}+\dfrac{7}{4}=\dfrac{17}{4}=4\dfrac{1}{4}\ (\text{cups}).$$
+
+b) The difference between flour and milk is:
+$$\dfrac{10}{4}-\dfrac{7}{4}=\dfrac{3}{4}\ (\text{cup}).$$
+
+So Mai measures $4\dfrac{1}{4}$ cups altogether, with $\dfrac{3}{4}$ of a cup more flour than milk.
+:::
+
 :::warning Mistakes to watch out for
 - **Writing the digits side by side.** **Incorrect** $2\dfrac{3}{4}=\dfrac{23}{4}$. **Why?** $\dfrac{23}{4}=5\dfrac{3}{4}$, which is much bigger than $2\dfrac{3}{4}$. **Correction** $\dfrac{2\times4+3}{4}=\dfrac{11}{4}$.
 - **Mixing up the quotient and the remainder.** **Incorrect** $\dfrac{23}{6}=5\dfrac{3}{6}$. **Why?** $23\div6=3$ remainder $5$, so the whole-number part is the quotient $3$ and the numerator is the remainder $5$. **Correction** $\dfrac{23}{6}=3\dfrac{5}{6}$.

@@ -116,6 +116,20 @@ $$240\,000:1600=150\ \text{(viên)}.$$
 **Nhìn lại.** Có cách khác không? Có, cách xếp theo hàng ở phần khám phá: $15\times10=150$, cùng kết quả. Nếu gạch có cạnh $50$ cm thì sao? Dọc chiều dài xếp $600:50=12$ viên, dọc chiều rộng xếp $400:50=8$ viên, nên cần $12\times8=96$ viên.
 :::
 
+:::example Dây đèn nháy quanh bảng tin
+Bảng tin của lớp hình chữ nhật dài $1$ m $60$ cm, rộng $90$ cm. Các bạn muốn viền dây đèn nháy một vòng quanh bảng. Cuộn dây đèn dài $4$ m $50$ cm. Hỏi cuộn dây có đủ không? Nếu thiếu thì thiếu bao nhiêu xăng-ti-mét?
+
+**Lời giải.** Đổi các số đo về xăng-ti-mét: $1$ m $60$ cm $=160$ cm; $4$ m $50$ cm $=450$ cm.
+
+Một vòng dây dài bằng chu vi bảng tin:
+$$(160+90)\times2=500\ (\text{cm}).$$
+
+Vì $450<500$ nên cuộn dây không đủ. Số xăng-ti-mét dây còn thiếu là:
+$$500-450=50\ (\text{cm}).$$
+
+Vậy cuộn dây chưa đủ, còn thiếu $50$ cm.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Nhầm $1\ \text{m}^2=10\ \text{dm}^2$.** **Dòng sai** $3\ \text{m}^2=30\ \text{dm}^2$. **Vì sao?** Hình vuông cạnh $1$ m là hình vuông cạnh $10$ dm, có diện tích $10\times10$. **Sửa lại** $3\ \text{m}^2=300\ \text{dm}^2$.
 - **Nhân hai số đo khác đơn vị.** **Dòng sai** hình chữ nhật dài $2$ m, rộng $50$ cm có diện tích $2\times50=100$. **Vì sao?** $2$ m và $50$ cm không cùng đơn vị. **Sửa lại** $200\times50=10\,000\ \text{cm}^2$.

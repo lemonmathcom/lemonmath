@@ -138,6 +138,20 @@ We need a number that gives $16$ when multiplied by itself. Since $4\times4=16$,
 
 If you are given the lateral surface area instead, divide by $4$ (not $6$) to get the area of one face. Many people divide by $6$ here out of habit, so count the faces first.
 
+:::example Lanterns for the Mid-Autumn Festival
+Minh's group makes $6$ paper lanterns. Each one is a cube with edges $20$ cm long, and its top is left open so that a light can go inside. How many square metres of paper does the group need? (Ignore the paper used for gluing the edges.)
+
+**Solution.** The top is open, so each lantern has only $5$ paper faces. The paper for one lantern is:
+$$20\times20\times5=2\,000\ (\text{cm}^2).$$
+
+The paper for $6$ lanterns is:
+$$2\,000\times6=12\,000\ (\text{cm}^2).$$
+
+Convert: $12\,000\ \text{cm}^2=1.2\ \text{m}^2$.
+
+So the group needs $1.2\ \text{m}^2$ of paper.
+:::
+
 :::warning Mistakes to watch out for
 - **Forgetting to multiply the edge by itself.** **Incorrect** a cube with edge $3$ cm has $S_{\text{total}}=3\times6=18\ \text{cm}^2$. **Why?** $3\times6$ is not an area; one face has area $3\times3=9$. **Correction** $S_{\text{total}}=3\times3\times6=54\ \text{cm}^2$.
 - **Using the wrong number of faces.** **Incorrect** finding the lateral surface area as $a\times a\times6$. **Why?** The lateral surface area includes only the $4$ side faces, not the two bases. **Correction** $a\times a\times4$.
@@ -447,4 +461,9 @@ One face: $2.5\times2.5=6.25$. So $S_{\text{total}}=6.25\times6=37.5\ (\text{dm}
 The lateral surface area of a cube is $196\ \text{cm}^2$. How many centimetres long is its edge?
 ::key 7
 One face: $196\div4=49\ (\text{cm}^2)$. Since $7\times7=49$, the edge is $7$ cm.
+
+::sa TH
+Lan sews a cover for a giant soft dice. The dice is a cube with edges $4$ dm long. How many square decimetres of fabric does she need to cover it completely? (Ignore the seams.)
+::key 96
+The fabric needed equals the total surface area of the cube: $4\times4\times6=96\ (\text{dm}^2)$.
 :::

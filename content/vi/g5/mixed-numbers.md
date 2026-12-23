@@ -100,6 +100,25 @@ $$5\dfrac{1}{3}-2\dfrac{3}{4}=\dfrac{16}{3}-\dfrac{11}{4}=\dfrac{64}{12}-\dfrac{
 Vậy $5\dfrac{1}{3}-2\dfrac{3}{4}=2\dfrac{7}{12}$.
 :::
 
+:::example Công thức làm bánh
+Mai làm bánh cùng mẹ. Công thức cần $2\dfrac{1}{2}$ cốc bột và $1\dfrac{3}{4}$ cốc sữa.
+
+a) Mai đong tất cả bao nhiêu cốc bột và sữa?
+
+b) Số cốc bột nhiều hơn số cốc sữa bao nhiêu?
+
+**Lời giải.** Đổi hai hỗn số thành phân số rồi quy đồng mẫu số:
+$$2\dfrac{1}{2}=\dfrac{5}{2}=\dfrac{10}{4},\qquad 1\dfrac{3}{4}=\dfrac{7}{4}.$$
+
+a) Số cốc bột và sữa là:
+$$\dfrac{10}{4}+\dfrac{7}{4}=\dfrac{17}{4}=4\dfrac{1}{4}\ (\text{cốc}).$$
+
+b) Số cốc bột nhiều hơn số cốc sữa là:
+$$\dfrac{10}{4}-\dfrac{7}{4}=\dfrac{3}{4}\ (\text{cốc}).$$
+
+Vậy Mai đong tất cả $4\dfrac{1}{4}$ cốc, trong đó bột nhiều hơn sữa $\dfrac{3}{4}$ cốc.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Viết liền các chữ số.** **Dòng sai** $2\dfrac{3}{4}=\dfrac{23}{4}$. **Vì sao?** $\dfrac{23}{4}=5\dfrac{3}{4}$ lớn hơn $2\dfrac{3}{4}$ rất nhiều. **Sửa lại** $\dfrac{2\times4+3}{4}=\dfrac{11}{4}$.
 - **Nhầm thương và số dư.** **Dòng sai** $\dfrac{23}{6}=5\dfrac{3}{6}$. **Vì sao?** $23:6=3$ dư $5$, phần nguyên là thương $3$ và tử số là số dư $5$. **Sửa lại** $\dfrac{23}{6}=3\dfrac{5}{6}$.

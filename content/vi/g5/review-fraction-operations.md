@@ -119,6 +119,21 @@ Mỗi đoạn dài $\dfrac{5}{12}:5=\dfrac{5}{12}\times\dfrac{1}{5}=\dfrac{1}{12
 **Nhìn lại.** Thử lại bằng phép nhân: $5\times\dfrac{1}{12}=\dfrac{5}{12}$ và $\dfrac{5}{12}+\dfrac{1}{3}=\dfrac{5}{12}+\dfrac{4}{12}=\dfrac{9}{12}=\dfrac{3}{4}$, đúng bằng chiều dài cuộn dây.
 :::
 
+:::example Bình nước cam
+Mẹ pha một bình có $2$ lít nước cam. Buổi sáng cả nhà uống $\dfrac{1}{4}$ bình, buổi trưa uống $\dfrac{2}{5}$ bình. Hỏi trong bình còn lại bao nhiêu lít nước cam?
+
+**Lời giải.** Phần nước cam đã uống trong hai buổi là:
+$$\dfrac{1}{4}+\dfrac{2}{5}=\dfrac{5}{20}+\dfrac{8}{20}=\dfrac{13}{20}\ (\text{bình}).$$
+
+Phần nước cam còn lại là:
+$$1-\dfrac{13}{20}=\dfrac{7}{20}\ (\text{bình}).$$
+
+Số lít nước cam còn lại là:
+$$2\times\dfrac{7}{20}=\dfrac{14}{20}=\dfrac{7}{10}\ (\text{lít}).$$
+
+Vậy trong bình còn lại $\dfrac{7}{10}$ lít nước cam.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Cộng cả tử số và mẫu số.** **Dòng sai** $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{5}{7}$. **Vì sao?** Tổng $\dfrac{5}{7}$ bé hơn $1$, mà $\dfrac{2}{3}+\dfrac{3}{4}$ lớn hơn $1$. **Sửa lại** $\dfrac{2}{3}+\dfrac{3}{4}=\dfrac{17}{12}$.
 - **Chia mà không đảo ngược.** **Dòng sai** $\dfrac{5}{6}:\dfrac{5}{12}=\dfrac{5}{6}\times\dfrac{5}{12}=\dfrac{25}{72}$. **Vì sao?** Chia cho một phân số là nhân với phân số đảo ngược. **Sửa lại** $\dfrac{5}{6}\times\dfrac{12}{5}=2$.

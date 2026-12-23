@@ -112,6 +112,21 @@ $$6\times43+6\times57=6\times(43+57)=6\times100=600.$$
 So the answers are $3\,700$ and $600$.
 :::
 
+:::example Getting ready for the class party
+Class 5A has $36$ children. At the party, each child gets $2$ cakes and $1$ glass of orange juice. A box holds $8$ cakes and costs $45\,000$ dong. A bottle of juice fills $6$ glasses and costs $18\,000$ dong. How many boxes of cakes and bottles of juice should the class buy, and how much will it all cost?
+
+**Solution.** The number of cakes needed is $2\times36=72$. The number of boxes is:
+$$72\div8=9\ (\text{boxes}).$$
+
+The number of bottles is:
+$$36\div6=6\ (\text{bottles}).$$
+
+The total cost is:
+$$45\,000\times9+18\,000\times6=405\,000+108\,000=513\,000\ (\text{dong}).$$
+
+So the class should buy $9$ boxes of cakes and $6$ bottles of juice, for $513\,000$ dong in total.
+:::
+
 :::warning Mistakes to watch out for
 - **Going left to right when there is multiplication.** **Incorrect** $18+6\times4=24\times4=96$. **Why?** Multiplication must be done before addition. **Correction** $18+6\times4=18+24=42$.
 - **Forgetting to exchange when there is a $0$ digit.** **Incorrect** $7\,002-3\,458=4\,456$. **Why?** In each column you took the smaller digit from the larger, instead of exchanging from the next column. **Correction** $7\,002-3\,458=3\,544$.

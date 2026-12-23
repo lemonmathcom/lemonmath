@@ -498,4 +498,9 @@ $4\ \text{m}^3=4\times1000=4000\ \text{dm}^3$.
 Số?  $2\ \text{dm}^3\ 50\ \text{cm}^3=?\ \text{cm}^3$.
 ::key 2050
 $2\ \text{dm}^3=2000\ \text{cm}^3$ nên $2000+50=2050\ \text{cm}^3$.
+
+::sa TH
+Trong bình chia vạch có $400\ \text{cm}^3$ nước. Nam thả một hòn đá cuội vào, hòn đá chìm hẳn và nước dâng lên đến vạch $475\ \text{cm}^3$. Hỏi hòn đá có thể tích bao nhiêu xăng-ti-mét khối?
+::key 75
+Hòn đá chiếm chỗ nên nước dâng lên. Thể tích hòn đá bằng phần nước dâng lên: $475-400=75\ (\text{cm}^3)$.
 :::

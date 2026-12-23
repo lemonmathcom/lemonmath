@@ -498,4 +498,9 @@ $4\ \text{m}^3=4\times1000=4000\ \text{dm}^3$.
 Find the missing number: $2\ \text{dm}^3\ 50\ \text{cm}^3=?\ \text{cm}^3$.
 ::key 2050
 $2\ \text{dm}^3=2000\ \text{cm}^3$, so $2000+50=2050\ \text{cm}^3$.
+
+::sa TH
+A measuring jug holds $400\ \text{cm}^3$ of water. Nam drops in a pebble. It sinks right under, and the water rises to the $475\ \text{cm}^3$ mark. What is the volume of the pebble in cubic centimetres?
+::key 75
+The pebble takes up space, so the water rises. The volume of the pebble equals the rise in the water: $475-400=75\ (\text{cm}^3)$.
 :::

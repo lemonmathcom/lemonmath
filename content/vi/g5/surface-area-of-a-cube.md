@@ -138,6 +138,20 @@ Ta cần tìm số nhân với chính nó bằng $16$. Vì $4\times4=16$ nên c�
 
 Nếu đề cho diện tích xung quanh, em chia cho $4$ (không phải $6$) để được diện tích một mặt. Chỗ này nhiều bạn hay chia nhầm cho $6$, nên em nhớ đếm mặt trước.
 
+:::example Đèn lồng cho đêm Trung thu
+Tổ của Minh làm $6$ chiếc đèn lồng giấy hình lập phương cạnh $20$ cm. Mặt trên của mỗi chiếc để hở cho dễ đặt đèn. Hỏi cả tổ cần bao nhiêu mét vuông giấy? (Không tính phần giấy ở mép dán.)
+
+**Lời giải.** Mặt trên để hở nên mỗi chiếc đèn chỉ dán $5$ mặt. Diện tích giấy của một chiếc là:
+$$20\times20\times5=2\,000\ (\text{cm}^2).$$
+
+Diện tích giấy của $6$ chiếc là:
+$$2\,000\times6=12\,000\ (\text{cm}^2).$$
+
+Đổi: $12\,000\ \text{cm}^2=1{,}2\ \text{m}^2$.
+
+Vậy cả tổ cần $1{,}2\ \text{m}^2$ giấy.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Quên nhân hai lần cạnh.** **Dòng sai** hình lập phương cạnh $3$ cm có $S_{\text{tp}}=3\times6=18\ \text{cm}^2$. **Vì sao?** $3\times6$ không phải là diện tích; diện tích một mặt là $3\times3=9$. **Sửa lại** $S_{\text{tp}}=3\times3\times6=54\ \text{cm}^2$.
 - **Nhầm số mặt.** **Dòng sai** tính diện tích xung quanh bằng $a\times a\times6$. **Vì sao?** Diện tích xung quanh chỉ có $4$ mặt bên, không tính hai mặt đáy. **Sửa lại** $a\times a\times4$.
@@ -447,4 +461,9 @@ Một mặt: $2{,}5\times2{,}5=6{,}25$. Vậy $S_{\text{tp}}=6{,}25\times6=37{,}
 Diện tích xung quanh của một hình lập phương là $196\ \text{cm}^2$. Cạnh của nó dài bao nhiêu xăng-ti-mét?
 ::key 7
 Một mặt: $196:4=49\ (\text{cm}^2)$. Vì $7\times7=49$ nên cạnh dài $7$ cm.
+
+::sa TH
+Lan may vỏ cho một con xúc xắc bông khổng lồ hình lập phương cạnh $4$ dm. Hỏi Lan cần bao nhiêu đề-xi-mét vuông vải để bọc kín con xúc xắc? (Không tính vải ở đường may.)
+::key 96
+Diện tích vải bằng diện tích toàn phần của hình lập phương: $4\times4\times6=96\ (\text{dm}^2)$.
 :::

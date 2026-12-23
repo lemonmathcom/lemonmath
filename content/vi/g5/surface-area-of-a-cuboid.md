@@ -100,6 +100,24 @@ $$ (60+40)\times2\times30+60\times40=8\,400\ \text{cm}^2.$$
 Vậy kết quả là $8\,400\ \text{cm}^2$.
 :::
 
+:::example Ngôi nhà bìa cho chuột lang
+Khoa làm cho chú chuột lang một ngôi nhà bằng bìa dạng hình hộp chữ nhật dài $40$ cm, rộng $30$ cm, cao $25$ cm. Mặt đáy để hở. Khoa khoét một cửa ra vào hình chữ nhật rộng $10$ cm, cao $12$ cm. Tính diện tích phần bìa của ngôi nhà.
+
+**Lời giải.** Diện tích bốn bức tường khi chưa khoét cửa là:
+$$(40+30)\times2\times25=3\,500\ (\text{cm}^2).$$
+
+Diện tích mái nhà là:
+$$40\times30=1\,200\ (\text{cm}^2).$$
+
+Diện tích cửa ra vào là:
+$$10\times12=120\ (\text{cm}^2).$$
+
+Mặt đáy để hở nên không tính. Diện tích phần bìa là:
+$$3\,500+1\,200-120=4\,580\ (\text{cm}^2).$$
+
+Vậy diện tích phần bìa của ngôi nhà là $4\,580\ \text{cm}^2$.
+:::
+
 :::warning Những lỗi em hay gặp
 - **Dùng diện tích đáy thay chu vi đáy.** Sai: $8\times5\times4$. Đúng: $(8+5)\times2\times4$.
 - **Chỉ cộng một đáy.** Diện tích toàn phần phải có **hai** mặt đáy.
@@ -415,4 +433,9 @@ Chu vi đáy là $(7+3)\times2=20$ cm, nên chiều cao là $120:20=6$ cm.
 Một hình hộp chữ nhật dài $5$ cm, rộng $4$ cm và cao $3$ cm. Diện tích toàn phần là bao nhiêu xăng-ti-mét vuông?
 ::key 94
 Diện tích xung quanh là $(5+4)\times2\times3=54\ \text{cm}^2$; hai đáy là $40\ \text{cm}^2$, nên kết quả là $94\ \text{cm}^2$.
+
+::sa VD
+Hà làm một hộp bút bằng bìa, không có nắp, dạng hình hộp chữ nhật dài $20$ cm, rộng $8$ cm, cao $5$ cm. Hỏi Hà cần bao nhiêu xăng-ti-mét vuông bìa? (Không tính mép dán.)
+::key 440
+Bốn mặt bên có diện tích $(20+8)\times2\times5=280\ (\text{cm}^2)$. Mặt đáy có diện tích $20\times8=160\ (\text{cm}^2)$. Hộp không có nắp nên cần $280+160=440\ (\text{cm}^2)$ bìa.
 :::

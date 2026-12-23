@@ -431,5 +431,10 @@ $9\times9\times9=81\times9=729$.
 A cube has a volume of $512\ \text{cm}^3$. How many centimetres long is its edge?
 ::key 8
 $8\times8\times8=512$, so the edge is $8\ \text{cm}$.
+
+::sa TH
+An ice tray has $15$ spaces. Each space makes one ice cube with edges $2$ cm long. What is the total volume of the ice cubes in the tray, in cubic centimetres?
+::key 120
+The volume of one ice cube is $2\times2\times2=8\ (\text{cm}^3)$. The volume of $15$ ice cubes is $8\times15=120\ (\text{cm}^3)$.
 :::
 
