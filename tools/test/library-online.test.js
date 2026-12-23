@@ -42,8 +42,20 @@ test('online library papers mark each question type and its solution for formula
       assert.ok(solutions.includes(`<section data-question-type="${type}"><h4>Câu ${localNumber}.</h4>`),
         `${slug} solution ${number} should use the matching number within ${type}`);
     }
-    assert.equal((questions.match(/class="lm-doc-part"/g) || []).length, new Set(sheet.questions.map(({ type }) => type)).size);
-    assert.equal(questions.includes('PHẦN IV. Tự luận'), sheet.questions.some(({ type }) => type === 'tl'));
+  }
+});
+
+test('online library papers number their parts in a row, in the questions and in the answers', () => {
+  // the parts a paper has are numbered I, II, III… without gaps: a paper with written questions only starts at "PHẦN I. Tự luận"
+  const names = { mc: 'Trắc nghiệm nhiều phương án lựa chọn', tf: 'Trắc nghiệm đúng sai', sa: 'Trả lời ngắn', tl: 'Tự luận' };
+  const headings = (html) => [...html.matchAll(/class="lm-doc-part"[^>]*>([^<]+)/g)].map((match) => match[1].trim());
+  for (const sheet of sheets) {
+    const [questions, solutions] = renderOnlineWorksheet(sheet).split('<h2 id="loi-giai">');
+    const types = ['mc', 'tf', 'sa', 'tl'].filter((type) => questions.includes(`data-question-type="${type}"`));
+    const expected = types.map((type, index) => `PHẦN ${['I', 'II', 'III', 'IV'][index]}. ${names[type]}`);
+    assert.ok(expected.length > 0, `${sheet.slug} should have questions`);
+    assert.deepEqual(headings(questions), expected, `${sheet.slug} question parts`);
+    assert.deepEqual(headings(solutions), expected, `${sheet.slug} answer parts`);
   }
 });
 
