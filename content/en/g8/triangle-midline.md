@@ -11,9 +11,9 @@ minutes: 35
 - Use midsegments to find lengths, to prove statements and to solve real problems.
 :::
 
-Suppose two points $A$ and $B$ lie at opposite ends of a pond, so we cannot stretch a tape straight from $A$ to $B$. Someone chooses a point $C$ outside the pond, takes the midpoint $M$ of $CA$ and the midpoint $N$ of $CB$, and measures $MN=18.5$ m.
+Two points $A$ and $B$ lie at opposite ends of a pond. You cannot stretch a tape measure straight from $A$ to $B$. Instead, choose a point $C$ outside the pond. Mark the midpoint $M$ of $CA$ and the midpoint $N$ of $CB$. You measure $MN=18.5$ m.
 
-From the length $MN$, can we find the distance $AB$? The answer lies in the **midsegment of a triangle**, a result that follows directly from the intercept theorem.
+How can you use the length $MN$ to find the distance $AB$ without crossing the pond? Join the points on your sketch and look for the **midsegment of a triangle**. Its properties follow from the intercept theorem.
 
 ## The midsegment of a triangle
 
@@ -61,7 +61,7 @@ Why? In triangle $ABC$, let $D$ be the midpoint of $AB$, and let the line throug
 
 ## Examples
 
-We start with the simplest length calculation.
+Before calculating any lengths, mark the two midpoints and find the side parallel to the segment joining them.
 
 :::example Finding the length of a midsegment
 Triangle $ABC$ has $BC=14$ cm. Let $D$ and $E$ be the midpoints of $AB$ and $AC$. Find $DE$.
@@ -164,11 +164,11 @@ So the distance $AB$ is $37$ m.
 - The triangle formed by the midpoints of the three sides has half the perimeter of the original triangle.
 - A midsegment is not a median: a median joins a vertex to the midpoint of the opposite side.
 
-The midline is parallel to the third side and half as long, two facts you will use a great deal. Whenever a geometry problem mentions midpoints, look for a hidden midline.
+When you see the midpoints of two sides of a triangle, join them. The segment you draw is a midline. It is parallel to the third side and half as long.
 
 ## Practice
 
-**A question to start with.** Which side is parallel to the segment joining the two midpoints?
+**A question to start with.** Mark the two sides whose midpoints you know. Which side of the triangle is parallel to the segment joining those midpoints?
 
 :::exercise
 Triangle $ABC$ has $BC=18$ cm. Let $D$ and $E$ be the midpoints of $AB$ and $AC$. Find $DE$.

@@ -11,7 +11,7 @@ minutes: 20
 - Apply it to real-life problems and combine it with the intercept theorem to solve geometry problems.
 :::
 
-The property of the angle bisector appears in Euclid's *Elements* more than $2000$ years ago (Book VI, Proposition 3). The ancient surveyors needed it to divide land and to construct figures, and today it still helps us divide a plot of land, a piece of cloth or a design in a given ratio.
+More than $2000$ years ago, Euclid described the angle bisector theorem in his *Elements* (Book VI, Proposition 3). You can use it to divide a plot of land in a given ratio.
 
 Suppose Mr Hai owns a triangular plot $ABC$ with $AB=12$ m, $AC=18$ m and $BC=20$ m, and the side $BC$ runs along a canal bank. He wants a straight path from corner $A$ to the canal that splits angle $A$ into two equal angles. The path meets the bank at a point $D$. How far is $D$ from $B$? Is $D$ the midpoint of $BC$?
 
@@ -53,7 +53,7 @@ $$DB=BC\cdot\frac{AB}{AB+AC},\qquad DC=BC\cdot\frac{AC}{AB+AC}.$$
 
 ## Examples
 
-We start with a direct calculation.
+Before substituting any numbers, match each segment on the opposite side with the adjacent side that shares its endpoint.
 
 :::example Finding two lengths
 In triangle $ABC$, $AB=8$, $AC=12$ and $BC=15$. The bisector $AD$ meets $BC$ at $D$. Find $DB$ and $DC$.
@@ -146,11 +146,11 @@ The triangular plot $ABC$ has $AB=12$ m, $AC=18$ m and $BC=20$ m. The path $AD$ 
 - The point $D$ lies closer to the vertex with the shorter adjacent side; $D$ is the midpoint of $BC$ if and only if $AB=AC$.
 - The theorem combines well with the intercept theorem and Pythagoras' theorem in multi-step problems.
 
-The angle bisector divides the opposite side in the same ratio as the two adjacent sides, a property you will use often. Keep the matching segments in the right order, because flipping the ratio is a very common mistake.
+The angle bisector divides the opposite side in the same ratio as the corresponding adjacent sides. To check your work when the sides differ in length, see whether the longer segment lies next to the longer side.
 
 ## Practice
 
-**A question to start with.** Which adjacent sides correspond to the two parts of the opposite side?
+**A question to start with.** Which adjacent side shares an endpoint with each segment of the opposite side? Match the pairs before writing the ratios.
 
 :::exercise
 In triangle $ABC$, $AB=4$ and $AC=6$. The bisector $AD$ ($D$ on $BC$) has $DB=2$. Find $DC$.

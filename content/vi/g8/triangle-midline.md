@@ -11,9 +11,9 @@ minutes: 35
 - Dùng đường trung bình để tính độ dài, chứng minh và giải bài toán thực tế.
 :::
 
-Giả sử hai điểm $A$ và $B$ nằm ở hai đầu của một cái ao, nên ta không thể căng thước đo thẳng từ $A$ đến $B$. Một người chọn điểm $C$ ở ngoài ao, lấy trung điểm $M$ của $CA$ và trung điểm $N$ của $CB$, rồi đo được $MN=18{,}5$ m.
+Hai điểm $A$ và $B$ nằm ở hai đầu một cái ao. Bạn không thể căng thước dây từ $A$ đến $B$. Thay vào đó, hãy chọn một điểm $C$ ngoài ao, xác định trung điểm $M$ của $CA$ và trung điểm $N$ của $CB$. Bạn đo được $MN=18{,}5$ m.
 
-Từ độ dài $MN$, ta có tính được khoảng cách $AB$ không? Câu trả lời nằm ở **đường trung bình của tam giác**, kết quả nối tiếp trực tiếp định lí Thalès.
+Làm thế nào để từ độ dài $MN$ suy ra khoảng cách $AB$ mà không cần đi qua ao? Hãy thử nối các điểm trên hình để nhận ra **đường trung bình của tam giác**. Tính chất của đoạn thẳng này được suy ra từ định lí Thalès.
 
 ## Đường trung bình của tam giác
 
@@ -61,7 +61,7 @@ Vì sao? Cho tam giác $ABC$, $D$ là trung điểm của $AB$, đường thẳn
 
 ## Ví dụ
 
-Ta bắt đầu với bài tính độ dài đơn giản nhất.
+Trước khi tính độ dài, bạn hãy chỉ ra hai trung điểm và tìm cạnh song song với đoạn nối chúng.
 
 :::example Tính độ dài đường trung bình
 Tam giác $ABC$ có $BC=14$ cm. Gọi $D$, $E$ lần lượt là trung điểm của $AB$, $AC$. Tính $DE$.
@@ -164,11 +164,11 @@ Vậy khoảng cách $AB$ là $37$ m.
 - Chu vi tam giác tạo bởi ba trung điểm các cạnh bằng một nửa chu vi tam giác ban đầu.
 - Đường trung bình khác đường trung tuyến: đường trung tuyến nối một đỉnh với trung điểm cạnh đối diện.
 
-Đường trung bình song song với cạnh thứ ba và bằng nửa cạnh ấy, hai tính chất bạn sẽ dùng rất nhiều. Gặp trung điểm trong một bài hình, bạn thử nghĩ xem có đường trung bình nào ẩn trong hình không nhé.
+Khi thấy trung điểm của hai cạnh trong một tam giác, bạn hãy nối chúng lại. Đoạn vừa vẽ là đường trung bình. Nó song song với cạnh thứ ba và dài bằng một nửa cạnh ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đoạn nối hai trung điểm song song với cạnh nào?
+**Gợi ý cho bài đầu.** Bạn hãy đánh dấu hai cạnh có trung điểm đã cho. Đoạn nối hai trung điểm song song với cạnh nào còn lại?
 
 :::exercise
 Tam giác $ABC$ có $BC=18$ cm. Gọi $D$, $E$ là trung điểm của $AB$, $AC$. Tính $DE$.

@@ -11,9 +11,9 @@ minutes: 35
 - Find lengths, prove parallelism and solve real problems with these theorems.
 :::
 
-Suppose a plot of land is a triangle $ABC$ with $AB=30$ m and $AC=24$ m. A straight path $DE$ is to be built parallel to the side $BC$ (the side next to the main road), with $D$ on $AB$, $E$ on $AC$ and $AD=12$ m.
+Imagine a triangular plot of land $ABC$ with $AB=30$ m and $AC=24$ m. A straight path $DE$ will run parallel to the side $BC$ along the main road. On the plan, $D$ lies on $AB$ and $E$ lies on $AC$. You know that $AD=12$ m.
 
-How far from $A$ must the point $E$ be? We shall answer this with the **intercept theorem** (in Vietnam: Thales' theorem), one of the most useful results in plane geometry.
+How far from $A$ should you mark $E$ so that the path runs parallel to the road? You can work this out using the **intercept theorem**, also known in Vietnam as the theorem of Thales.
 
 ## The ratio of two segments
 
@@ -67,7 +67,7 @@ Why? Suppose $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. Through $D$ draw the line parallel
 
 ## Examples
 
-We start with the ratio of two segments.
+Before finding the ratio of the two lengths, look at their units. Do you need to convert either length?
 
 :::example Finding the ratio of two segments
 Let $AB=6$ cm and $CD=45$ mm. Find the ratio $\dfrac{AB}{CD}$.
@@ -175,11 +175,11 @@ So $AE=9.6$ m and $EC=14.4$ m.
 - When forming ratios, use corresponding segments in the same unit.
 - To find a length, use the intercept theorem; to prove lines parallel, use its converse.
 
-The intercept theorem lets you measure hard-to-reach distances using ratios alone. When setting up a ratio, make sure the lengths are in the same unit first.
+To find a distance that is hard to measure directly, look for parallel lines and identify the corresponding segments in the intercept theorem. Use the same unit for both lengths in each ratio.
 
 ## Practice
 
-**A question to start with.** Which unit will you use for both lengths?
+**A question to start with.** Which unit could you use for both lengths so that you can work with whole numbers?
 
 :::exercise
 Let $AB=15$ cm and $CD=1.2$ dm. Find the ratio $\dfrac{AB}{CD}$.

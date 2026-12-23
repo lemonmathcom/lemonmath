@@ -11,7 +11,7 @@ minutes: 20
 - Vận dụng vào bài toán thực tế và phối hợp với định lí Thalès để giải bài toán hình.
 :::
 
-Tính chất của đường phân giác đã được ghi trong bộ *Cơ sở* của Euclid từ hơn $2000$ năm trước (quyển VI, mệnh đề 3). Người xưa cần nó để chia đất và dựng hình, còn ngày nay nó vẫn giúp ta chia một mảnh đất, một tấm vải hay một mặt phẳng thiết kế theo một tỉ lệ cho trước.
+Hơn $2000$ năm trước, Euclid đã trình bày tính chất đường phân giác trong bộ *Cơ sở* (quyển VI, mệnh đề 3). Bạn có thể dùng tính chất ấy để chia một mảnh đất theo một tỉ lệ cho trước.
 
 Giả sử nhà bác Hải có một mảnh đất hình tam giác $ABC$ với $AB=12$ m, $AC=18$ m, $BC=20$ m, cạnh $BC$ nằm sát bờ kênh. Bác muốn làm một lối đi thẳng từ góc $A$ ra bờ kênh sao cho lối đi chia đôi góc $A$. Lối đi chạm bờ kênh tại điểm $D$. Điểm $D$ cách $B$ bao nhiêu mét? Có phải $D$ là trung điểm của $BC$ không?
 
@@ -53,7 +53,7 @@ $$DB=BC\cdot\frac{AB}{AB+AC},\qquad DC=BC\cdot\frac{AC}{AB+AC}.$$
 
 ## Ví dụ
 
-Ta bắt đầu với bài tính trực tiếp.
+Trước khi thay số, bạn hãy ghép mỗi đoạn trên cạnh đối diện với cạnh kề có chung đầu mút với nó.
 
 :::example Tính độ dài hai đoạn thẳng
 Cho tam giác $ABC$ có $AB=8$, $AC=12$, $BC=15$. Đường phân giác $AD$ ($D\in BC$). Tính $DB$ và $DC$.
@@ -146,11 +146,11 @@ Mảnh đất hình tam giác $ABC$ có $AB=12$ m, $AC=18$ m, $BC=20$ m. Lối �
 - Điểm $D$ nằm gần đỉnh có cạnh kề ngắn hơn; $D$ là trung điểm của $BC$ khi và chỉ khi $AB=AC$.
 - Có thể phối hợp với định lí Thalès và định lí Pythagore để giải bài toán nhiều bước.
 
-Đường phân giác chia cạnh đối diện thành hai đoạn tỉ lệ với hai cạnh kề, một tính chất rất hay dùng. Bạn nhớ viết đúng thứ tự các đoạn tương ứng, vì đảo ngược tỉ số là lỗi rất dễ gặp.
+Đường phân giác chia cạnh đối diện thành hai đoạn có tỉ số bằng tỉ số hai cạnh kề tương ứng. Bạn có thể tự kiểm tra bằng cách xem đoạn dài hơn có nằm về phía cạnh dài hơn không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai đoạn trên cạnh đối diện tương ứng với hai cạnh nào kề góc được chia?
+**Gợi ý cho bài đầu.** Mỗi đoạn trên cạnh đối diện có chung một đầu mút với cạnh kề nào? Hãy ghép từng cặp trước khi lập tỉ số.
 
 :::exercise
 Cho tam giác $ABC$ có $AB=4$, $AC=6$. Đường phân giác $AD$ ($D\in BC$) có $DB=2$. Tính $DC$.

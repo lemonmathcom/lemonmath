@@ -11,9 +11,9 @@ minutes: 35
 - Tính độ dài đoạn thẳng, chứng minh song song và giải bài toán thực tế bằng các định lí này.
 :::
 
-Giả sử một mảnh đất có dạng tam giác $ABC$ với $AB=30$ m và $AC=24$ m. Người ta muốn làm một lối đi thẳng $DE$ song song với cạnh $BC$ (cạnh sát đường lớn), với $D$ nằm trên $AB$, $E$ nằm trên $AC$ và $AD=12$ m.
+Hãy hình dung một mảnh đất hình tam giác $ABC$ có $AB=30$ m và $AC=24$ m. Người ta muốn làm một lối đi thẳng $DE$ song song với cạnh $BC$ nằm sát đường lớn. Trên bản vẽ, $D$ nằm trên $AB$, còn $E$ nằm trên $AC$. Bạn đã biết $AD=12$ m.
 
-Điểm $E$ phải cách $A$ bao nhiêu mét? Ta sẽ trả lời bằng **định lí Thalès**, một trong những kết quả đẹp và hữu ích nhất của hình học phẳng.
+Vậy phải đánh dấu điểm $E$ cách $A$ bao nhiêu mét để lối đi song song với đường lớn? Bạn sẽ dùng **định lí Thalès** để tìm khoảng cách ấy.
 
 ## Tỉ số của hai đoạn thẳng
 
@@ -67,7 +67,7 @@ Vì sao? Giả sử $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. Qua $D$ kẻ đường th�
 
 ## Ví dụ
 
-Ta bắt đầu với tỉ số của hai đoạn thẳng.
+Trước khi lập tỉ số của hai đoạn thẳng, bạn hãy nhìn vào đơn vị đo của từng đoạn. Bạn có cần đổi đơn vị không?
 
 :::example Tính tỉ số hai đoạn thẳng
 Cho $AB=6$ cm và $CD=45$ mm. Tính tỉ số $\dfrac{AB}{CD}$.
@@ -175,11 +175,11 @@ Vậy $AE=9{,}6$ m và $EC=14{,}4$ m.
 - Khi lập tỉ số phải lấy các đoạn thẳng tương ứng và cùng đơn vị đo.
 - Để tìm độ dài, dùng định lí Thalès; để chứng minh song song, dùng định lí Thalès đảo.
 
-Định lí Thalès cho phép đo những khoảng cách khó với tới chỉ bằng các tỉ số. Khi lập tỉ số, bạn nhớ đưa các đoạn thẳng về cùng một đơn vị đo trước.
+Muốn tìm một độ dài khó đo trực tiếp, bạn hãy tìm các đoạn thẳng song song trong hình rồi xác định những đoạn tương ứng theo định lí Thalès. Trước khi tính tỉ số, nhớ đổi hai độ dài về cùng một đơn vị.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Bạn chọn đơn vị nào để so sánh hai độ dài?
+**Gợi ý cho bài đầu.** Bạn có thể đổi cả hai độ dài về đơn vị nào để tính tỉ số mà không phải dùng số thập phân?
 
 :::exercise
 Cho $AB=15$ cm và $CD=1{,}2$ dm. Tính tỉ số $\dfrac{AB}{CD}$.
