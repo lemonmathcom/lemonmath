@@ -10,15 +10,15 @@ minutes: 15
 - Đọc bảng số liệu và sắp xếp số liệu theo thứ tự tăng dần hoặc giảm dần.
 :::
 
-Lớp 5A có $24$ bạn. Cô giáo hỏi: "Em thích ăn loại quả nào nhất?" Cô ghi lại câu trả lời của từng bạn theo thứ tự hỏi:
+Cô giáo hỏi từng bạn trong lớp 5A xem em thích ăn loại quả nào nhất. Cô ghi lại câu trả lời của $24$ bạn theo đúng thứ tự như sau.
 
 Cam, Xoài, Ổi, Cam, Chuối, Xoài, Cam, Dưa hấu, Cam, Xoài, Chuối, Ổi, Cam, Xoài, Cam, Dưa hấu, Chuối, Xoài, Cam, Ổi, Xoài, Chuối, Cam, Dưa hấu.
 
-Danh sách dài và lộn xộn, đọc một lượt khó nhớ nổi mỗi loại quả có mấy bạn chọn. Vậy loại quả nào được nhiều bạn chọn nhất?
+Đọc một lượt, em có nhớ mỗi loại quả được mấy bạn chọn không? Làm thế nào để tìm nhanh loại quả có nhiều bạn thích nhất?
 
 ## Cùng khám phá
 
-Ta thử làm gọn lại. Em kẻ một bảng, mỗi loại quả một dòng. Rồi em đọc lần lượt từng câu trả lời: bạn nào chọn quả gì thì gạch một vạch vào dòng của quả đó. Vạch nhiều thì khó đếm, nên cứ đủ $5$ vạch ta gom thành một nhóm. Cách ghi này gọi là **kiểm đếm**.
+Em hãy kẻ một bảng, mỗi loại quả một dòng. Đọc lần lượt từng câu trả lời và ghi một vạch vào dòng của loại quả được chọn. Để dễ đếm, cứ đủ $5$ vạch thì gom thành một nhóm. Cách ghi này gọi là **kiểm đếm**.
 
 | Loại quả | Kiểm đếm | Số bạn |
 |---|---|---|
@@ -133,11 +133,11 @@ Làm bảng số liệu ai cũng có lúc nhầm. Em quen tay kiểm tra lại t
 - **Tăng dần:** từ bé đến lớn. **Giảm dần:** từ lớn đến bé.
 - Khi đã biết tổng, số còn thiếu bằng tổng trừ đi các số đã biết.
 
-Quay lại câu hỏi đầu bài: nhờ bảng kiểm đếm, danh sách lộn xộn đã cho ta câu trả lời là cam. Em nhớ luôn cộng lại để kiểm tra tổng nhé.
+Nhìn vào bảng kiểm đếm, em thấy dòng của quả cam có nhiều vạch nhất. Cam là loại quả được nhiều bạn chọn nhất. Em hãy cộng số bạn ở từng dòng rồi so sánh với sĩ số lớp để kiểm tra.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Số nào cần đứng đầu khi xếp theo thứ tự tăng dần?
+**Gợi ý cho bài đầu.** Xếp từ bé đến lớn thì em cần tìm số nào trước? Hãy khoanh số ấy trong dãy.
 
 :::exercise
 Xếp các số sau theo thứ tự tăng dần: $47, 39, 52, 40, 45$.

@@ -11,7 +11,7 @@ minutes: 20
 - Solve word problems about pie charts and percentages.
 :::
 
-A teacher asked $40$ pupils in Class $5$A about their favourite sport. Each pupil chose one sport. She drew the results as the pie chart below.
+A teacher asks $40$ pupils in Class $5$A which sport they like best. Each pupil chooses just one sport. Look at the pie chart she draws to show their choices.
 
 :::diagram Favourite sport of $40$ pupils in Class $5$A
 alt: A pie chart with four sectors: football 50%, badminton 25%, swimming 15% and other sports 10%
@@ -35,11 +35,11 @@ label -3.3,1.7 "Swimming"
 label -1.1,3.4 "Other"
 :::
 
-How many pupils chose badminton? What does the chart show you that a table of numbers does not show at a glance?
+Find the sector for badminton. How many pupils chose it? Can you tell which sport is most popular just by comparing the sizes of the sectors?
 
 ## Pie charts
 
-The whole circle stands for **all** $40$ pupils, which is $100\%$. Each sector is a part of the circle. The bigger the sector, the bigger the group.
+The whole circle represents **all** $40$ pupils, or $100\%$. Each sector stands for the pupils who chose one sport. The larger the sector, the more pupils chose that sport.
 
 Look at the chart: football takes exactly half of the circle, so it is $50\%$. Badminton takes a quarter of the circle, so it is $25\%$. Add them up: $50+25+15+10=100$, which fills the whole circle.
 
@@ -152,13 +152,13 @@ The face $4$ has the greatest ratio ($24\%$).
 - The whole circle of a pie chart is $100\%$ of the total; the bigger the sector, the bigger the group.
 - The amount in a group is the total divided by $100$ and multiplied by the group's percentage.
 - The relative frequency of an event is the number of times it happens : the total number of trials.
-- Check by adding: all the percentages must make $100\%$.
+- Add the percentages to check your work. They should total $100\%$ because the sectors together fill the entire circle.
 
 A pie chart shows how big each part is compared with the whole. Remember that all the parts always add up to 100%.
 
 ## Practice
 
-**A question to start with.** How many pupils does the entire circle represent?
+**A question to start with.** Before finding the size of one group, check how many pupils the whole circle represents.
 
 :::exercise
 A pie chart shows how $200$ pupils in Year $5$ travel to school: by bicycle $40\%$, on foot $35\%$, by motorbike (taken by parents) $25\%$. Find the number of pupils for each way.

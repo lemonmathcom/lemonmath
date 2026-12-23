@@ -11,9 +11,9 @@ minutes: 15
 - Giải bài toán có lời văn về thời gian bằng phép nhân và phép chia.
 :::
 
-Mỗi buổi tập bóng đá kéo dài $1$ giờ $25$ phút. Đội tập $3$ buổi mỗi tuần. Hỏi mỗi tuần đội tập trong bao lâu?
+Mỗi buổi tập bóng đá của đội em kéo dài $1$ giờ $25$ phút. Tuần này đội tập $3$ buổi như thế. Cả tuần đội dành bao nhiêu thời gian để tập bóng?
 
-Em có thể cộng ba lần, nhưng nhân sẽ nhanh hơn. Bài này dạy em nhân và chia số đo thời gian mà không bị nhầm.
+Em có thể cộng thời gian của ba buổi tập. Vì các buổi dài bằng nhau, em thử viết phép cộng ấy thành một phép nhân. Nếu biết tổng thời gian, em sẽ làm thế nào để tìm thời gian của mỗi buổi?
 
 ## Nhân số đo thời gian với một số
 
@@ -130,13 +130,13 @@ $$1\text{ giờ }30\text{ phút}\times12=12\text{ giờ }360\text{ phút}=18\tex
 - Nhân số đo thời gian với một số: nhân từng đơn vị, rồi đổi $60$ phút thành $1$ giờ ($60$ giây thành $1$ phút).
 - Chia số đo thời gian cho một số: chia số giờ, đổi giờ dư ra phút, cộng với số phút rồi chia tiếp.
 - Em luôn thử lại bằng phép tính ngược: nhân để kiểm tra phép chia.
-- Bài toán "mỗi... tất cả" thường dùng phép nhân; "chia đều" thường dùng phép chia.
+- Khi các buổi dài bằng nhau, em nhân thời gian mỗi buổi với số buổi để tìm tổng thời gian. Muốn tìm thời gian mỗi buổi, em chia tổng thời gian cho số buổi.
 
 Nhân chia số đo thời gian cần em nhớ 60 phút là một giờ. Khi số phút vượt quá 60, em đổi ra giờ cho gọn nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Sau khi nhân số phút, có thể đổi được thêm giờ nào không?
+**Gợi ý cho bài đầu.** Sau khi nhân, em hãy nhìn vào số phút. Em đổi được bao nhiêu giờ tròn và còn dư bao nhiêu phút?
 
 :::exercise
 Tính:

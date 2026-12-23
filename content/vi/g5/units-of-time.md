@@ -11,9 +11,9 @@ minutes: 20
 - Giải bài toán có lời văn về thời gian.
 :::
 
-Bộ phim dài $1$ giờ $45$ phút và bắt đầu chiếu lúc $19$ giờ $30$ phút. Phim kết thúc lúc mấy giờ?
+Em sắp xem một bộ phim dài $1$ giờ $45$ phút. Suất chiếu bắt đầu lúc $19$ giờ $30$ phút. Em sẽ báo với bố mẹ mấy giờ phim kết thúc?
 
-Em không thể cộng như số thập phân, vì $60$ phút mới bằng $1$ giờ. Bài này giúp em cộng, trừ thời gian không bị nhầm.
+Hãy cộng riêng số phút rồi xem có đủ để đổi thành giờ không. Cứ $60$ phút là được $1$ giờ. Khi cộng hoặc trừ số đo thời gian, em sẽ dùng cách đổi này nhiều lần.
 
 ## Các đơn vị đo thời gian
 
@@ -163,13 +163,13 @@ $$7\text{ giờ }40\text{ phút}+4\text{ giờ }45\text{ phút}=11\text{ giờ }
 - $1$ thế kỉ $=100$ năm; $1$ năm $=12$ tháng; $1$ tuần $=7$ ngày; $1$ ngày $=24$ giờ; $1$ giờ $=60$ phút; $1$ phút $=60$ giây.
 - Năm thường có $365$ ngày, năm nhuận có $366$ ngày (tháng Hai có $29$ ngày). Cứ $4$ năm có một năm nhuận.
 - Khi cộng, cộng các số cùng đơn vị; đủ $60$ phút thì đổi thành $1$ giờ.
-- Khi trừ, nếu thiếu phút thì đổi $1$ giờ thành $60$ phút.
+- Khi trừ hai số đo thời gian, nếu số phút ở trên nhỏ hơn số phút ở dưới, em đổi $1$ giờ ở số đo trên thành $60$ phút rồi cộng vào phần phút trước khi trừ.
 
 Đơn vị thời gian không đổi theo 10 như các đơn vị khác. Em nhớ 60 phút là một giờ và 24 giờ là một ngày nhé.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mỗi giờ có bao nhiêu phút?
+**Gợi ý cho bài đầu.** Em hãy nhớ lại kim phút đi một vòng hết bao nhiêu phút. Đó là bao nhiêu phút trong một giờ?
 
 :::exercise
 Số?

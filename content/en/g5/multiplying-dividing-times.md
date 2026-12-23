@@ -11,9 +11,9 @@ minutes: 15
 - Solve word problems about time using multiplication and division.
 :::
 
-Each football practice of our team lasts $1$ hour $25$ minutes. The team practises $3$ times a week. How long does the team practise altogether each week?
+Each football practice lasts $1$ hour $25$ minutes. Your team practises $3$ times this week. How much time does the team spend practising altogether?
 
-You could add three times, but multiplying is quicker. This lesson shows you how to multiply and divide times without mistakes.
+You could add the three practice times. Since each session lasts just as long, can you write that addition as a multiplication? If you knew the total time, how would you find the length of one session?
 
 ## Multiplying a time by a number
 
@@ -130,13 +130,13 @@ $$1\text{ h }30\text{ min}\times12=12\text{ h }360\text{ min}=18\text{ h}.$$
 - To multiply a time by a number, multiply each unit, then change $60$ minutes to $1$ hour ($60$ seconds to $1$ minute).
 - To divide a time by a number, divide the hours, change the spare hours to minutes, add the minutes and divide again.
 - Always check with the inverse operation: multiply to check a division.
-- Problems with "each... altogether" usually need multiplication; "share equally" usually needs division.
+- For sessions of equal length, multiply the length of one session by the number of sessions to find the total time. Divide the total time by the number of sessions to find the length of each one.
 
 Multiplying and dividing times means remembering that 60 minutes make an hour. When the minutes go past 60, change them into hours.
 
 ## Practice
 
-**A question to start with.** After multiplying the minutes, can you exchange any for whole hours?
+**A question to start with.** After multiplying, look at the minutes. How many whole hours can you make, and how many minutes are left?
 
 :::exercise
 Work out:

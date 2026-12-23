@@ -11,7 +11,7 @@ minutes: 20
 - Giải bài toán có lời văn liên quan đến biểu đồ và tỉ số phần trăm.
 :::
 
-Cô giáo hỏi $40$ học sinh lớp $5$A về môn thể thao yêu thích. Mỗi bạn chọn một môn. Cô vẽ kết quả thành biểu đồ hình quạt tròn dưới đây.
+Cô giáo hỏi $40$ học sinh lớp $5$A xem các bạn thích môn thể thao nào nhất. Mỗi bạn chỉ chọn một môn. Em hãy xem cô biểu diễn kết quả trên biểu đồ hình quạt tròn dưới đây.
 
 :::diagram Môn thể thao yêu thích của $40$ học sinh lớp $5$A
 alt: Biểu đồ hình quạt tròn chia hình tròn thành bốn phần: bóng đá chiếm 50%, cầu lông 25%, bơi 15% và các môn khác 10%
@@ -35,11 +35,11 @@ label -3.3,1.7 "Bơi"
 label -1.1,3.4 "Khác"
 :::
 
-Có bao nhiêu bạn chọn cầu lông? Biểu đồ này cho em biết điều gì mà bảng số liệu khó thấy ngay?
+Em hãy tìm phần biểu diễn môn cầu lông. Có bao nhiêu bạn chọn môn này? Nhìn kích thước các hình quạt, em có thể nhận ra ngay môn nào được nhiều bạn chọn nhất không?
 
 ## Biểu đồ hình quạt tròn
 
-Cả hình tròn là **tất cả** $40$ bạn, tức là $100\%$. Mỗi hình quạt là một phần của hình tròn. Hình quạt càng lớn thì nhóm đó càng đông.
+Cả hình tròn biểu diễn **tất cả** $40$ bạn, tức là $100\%$. Mỗi hình quạt ứng với một nhóm bạn cùng chọn một môn. Hình quạt càng lớn thì nhóm đó càng đông.
 
 Em nhìn biểu đồ: bóng đá chiếm đúng một nửa hình tròn nên là $50\%$. Cầu lông chiếm một phần tư hình tròn nên là $25\%$. Em cộng lại: $50+25+15+10=100$, đủ cả hình tròn.
 
@@ -152,13 +152,13 @@ Mặt $4$ chấm có tỉ số lớn nhất ($24\%$).
 - Cả hình tròn của biểu đồ là $100\%$ tổng số; hình quạt càng lớn thì nhóm càng đông.
 - Số lượng của một nhóm là tổng số chia cho $100$ rồi nhân với tỉ số phần trăm của nhóm.
 - Tỉ số của số lần một sự kiện xảy ra so với tổng số lần thực hiện là số lần sự kiện : tổng số lần.
-- Em kiểm tra bằng cách cộng: tất cả các phần trăm phải bằng $100\%$.
+- Cộng các tỉ số phần trăm trên biểu đồ để kiểm tra. Tổng phải bằng $100\%$ vì các hình quạt ghép lại vừa đủ một hình tròn.
 
 Biểu đồ hình quạt cho em thấy mỗi phần chiếm bao nhiêu trong cả tổng thể. Em nhớ tất cả các phần cộng lại luôn bằng 100%.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cả hình tròn đại diện cho bao nhiêu bạn?
+**Gợi ý cho bài đầu.** Trước khi tính số bạn trong một nhóm, em hãy xem cả hình tròn biểu diễn bao nhiêu bạn.
 
 :::exercise
 Biểu đồ hình quạt tròn cho biết cách đến trường của $200$ học sinh khối $5$: đi xe đạp $40\%$, đi bộ $35\%$, được đưa đón bằng xe máy $25\%$. Tính số học sinh mỗi cách.
