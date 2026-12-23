@@ -47,8 +47,8 @@ plot: 0.5^x
 point: (0, 1) "" above-right
 point: (1, 2) "" below-right
 point: (-1, 2) "" above-left
-label: (2.1, 6) "y = 2^x"
-label: (-2.9, 6) "y = (1/2)^x"
+label: (1.35, 5) "y = 2^x"
+label: (-1.15, 5) "y = (1/2)^x"
 :::
 
 Kéo thanh trượt để đổi cơ số $a$ của hàm số $y=a^x$. Bạn sẽ thấy đồ thị luôn đi qua điểm $A(0;1)$ và $B(1;a)$, đi lên khi $a>1$, đi xuống khi $0<a<1$, và thành đường thẳng nằm ngang $y=1$ đúng lúc $a=1$ (vì thế cơ số phải khác $1$).

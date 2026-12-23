@@ -47,8 +47,8 @@ plot: 0.5^x
 point: (0, 1) "" above-right
 point: (1, 2) "" below-right
 point: (-1, 2) "" above-left
-label: (2.1, 6) "y = 2^x"
-label: (-2.9, 6) "y = (1/2)^x"
+label: (1.35, 5) "y = 2^x"
+label: (-1.15, 5) "y = (1/2)^x"
 :::
 
 Drag the slider to change the base $a$ of $y=a^x$. The graph always passes through $A(0, 1)$ and $B(1, a)$; it rises when $a>1$, falls when $0<a<1$, and becomes the flat line $y=1$ exactly when $a=1$ (which is why the base must not be $1$).
