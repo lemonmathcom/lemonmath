@@ -1,0 +1,630 @@
+#001
+1 Cách viết $a=12{,}5\pm0{,}3$ cho biết giá trị đúng nằm trong một đoạn. Hai đầu đoạn tính thế nào?
+2 Nếu $a=\overline a\pm d$ thì $\overline a-d\le a\le\overline a+d$.
+3 Tính $12{,}5-0{,}3$ và $12{,}5+0{,}3$.
+B Đoạn này ứng với sai số $0{,}03$. Đề cho sai số $0{,}3$.
+C Đầu dưới phải là $12{,}5-0{,}3$. Giá trị đúng có thể nhỏ hơn $12{,}5$.
+D Đầu trên phải là $12{,}5+0{,}3$. Giá trị đúng có thể lớn hơn $12{,}5$.
+#002,025,031
+1 Chữ số hàng trăm là chữ số nào? Nhìn chữ số đứng ngay bên phải nó để quyết định.
+2 Chữ số bên phải nhỏ hơn $5$ thì giữ nguyên hàng làm tròn. Từ $5$ trở lên thì cộng thêm $1$. Các chữ số sau thay bằng $0$.
+#002
+3 Trong $52846$, chữ số hàng trăm là $8$, chữ số hàng chục là $4$. So sánh $4$ với $5$.
+B Chữ số hàng chục là $4$, nhỏ hơn $5$, nên không tăng chữ số hàng trăm.
+C Số này làm tròn đến hàng chục. Đề yêu cầu hàng trăm.
+D Số này làm tròn đến hàng nghìn. Đề yêu cầu hàng trăm.
+#025
+3 Trong $3546790$, chữ số hàng trăm là $7$, chữ số hàng chục là $9$. So sánh $9$ với $5$.
+B Chữ số hàng chục là $9$, lớn hơn $5$, nên phải tăng chữ số hàng trăm.
+C Số này làm tròn đến hàng nghìn. Đề yêu cầu hàng trăm.
+D Hai chữ số cuối phải thay bằng $0$ khi làm tròn đến hàng trăm.
+#031
+3 Trong $223254$, chữ số hàng trăm là $2$, chữ số hàng chục là $5$. Gặp đúng $5$ thì làm tròn thế nào?
+A Chữ số hàng chục là $5$ nên phải tăng chữ số hàng trăm.
+C Số này làm tròn đến hàng nghìn. Đề yêu cầu hàng trăm.
+D Số này làm tròn đến hàng chục. Đề yêu cầu hàng trăm.
+#003,020,021,022
+1 Sai số tương đối so sánh sai số tuyệt đối với đại lượng nào?
+2 Sai số tương đối bằng $\d{\Delta_a}{|a|}$, không vượt quá $\d{d}{|a|}$. Kết quả thường viết dưới dạng phần trăm.
+#003
+3 Tính $\d{0{,}2}{40}$ rồi nhân với $100$ để đổi ra phần trăm.
+A $0{,}2$ là độ chính xác, chưa chia cho $40$.
+C Bạn chia lại $0{,}2:40=0{,}005$. Đổi ra phần trăm thì nhỏ hơn $5$ phần trăm.
+D Đây là $\d{40}{0{,}2}=200$. Tử và mẫu bị đảo ngược.
+#020
+3 Tính $\d{20}{1000}$ rồi đổi ra phần trăm.
+A $\d{20}{1000}=0{,}02$. Khi đổi ra phần trăm còn phải nhân với $100$.
+C Mẫu số phải là $1000$. Số này ứng với mẫu số $1200$.
+D Mẫu số phải là $1000$. Số này ứng với mẫu số $980$, tức $1000-20$.
+#021
+3 Tính $\d{0{,}2}{26{,}5}$ rồi đổi ra phần trăm, làm tròn đến hàng phần trăm.
+A $\d{0{,}2}{26{,}5}=0{,}00754\ldots$ Đổi ra phần trăm rồi làm tròn thì chữ số cuối là $5$.
+B Số đúng nhưng thiếu kí hiệu phần trăm. $0{,}75$ khác $0{,}75\%$.
+D $\d{0{,}2}{26{,}5}=0{,}00754\ldots$ Số này vừa làm tròn chưa đúng, vừa thiếu kí hiệu phần trăm.
+#022
+3 Tính $\d{0{,}2}{19}$ rồi đổi ra phần trăm.
+A Sai số tương đối là một tỉ số rất nhỏ. Số này lớn hơn $1$ rất nhiều.
+B Sai số $0{,}2$ cm rất nhỏ so với $19$ cm. Tỉ số không thể tới $40\%$.
+C Đây là sai số tuyệt đối, tính bằng xentimét. Còn phải chia cho $19$.
+#004,027,037
+1 Độ chính xác $d$ cho biết những chữ số nào không còn đáng tin. Nên làm tròn đến hàng nào?
+2 Làm tròn đến hàng cao nhất mà $d$ nhỏ hơn một đơn vị của hàng đó.
+#004
+3 $d=300$ nhỏ hơn $1000$ nhưng lớn hơn $100$, nên làm tròn $1734562$ đến hàng nghìn. Nhìn chữ số hàng trăm.
+A Số này làm tròn đến hàng trăm. Độ chính xác $300$ lớn hơn $100$ nên hàng trăm chưa chắc đúng.
+C Chữ số hàng trăm là $5$ nên phải tăng chữ số hàng nghìn.
+D Số này làm tròn đến hàng chục nghìn. Chỉ cần làm tròn đến hàng nghìn.
+#027
+3 $d=30$ nhỏ hơn $100$ nhưng lớn hơn $10$, nên làm tròn $124357$ đến hàng trăm. Nhìn chữ số hàng chục.
+A Chữ số hàng chục là $5$ nên phải tăng chữ số hàng trăm.
+C Làm tròn đến hàng trăm thì sai lệch không quá $50$. Số này lệch hơn $150$.
+D Số này chưa làm tròn đến hàng trăm. Độ chính xác $30$ lớn hơn $10$ nên hàng chục chưa chắc đúng.
+#037
+3 $d=400$ nhỏ hơn $1000$ nhưng lớn hơn $100$, nên làm tròn $1888456$ đến hàng nghìn. Nhìn chữ số hàng trăm.
+B Số này làm tròn đến hàng trăm. Độ chính xác $400$ lớn hơn $100$ nên hàng trăm chưa chắc đúng.
+C Chữ số hàng trăm là $4$, nhỏ hơn $5$, nên không tăng chữ số hàng nghìn.
+D Số này chưa được làm tròn.
+#005
+1 Tính lại từng hiệu, đặt các dấu phẩy thẳng cột.
+2 $3{,}146$ nằm giữa $3{,}14$ và $3{,}15$. Hai khoảng cách phải cộng lại bằng $0{,}01$.
+3 Bước 3 cho khoảng cách $0{,}006$. Vậy khoảng cách còn lại phải là $0{,}01-0{,}006$. So với bước 4.
+A $3{,}146$ lớn hơn $3$ và nhỏ hơn $4$. Bước này đúng.
+B $3{,}146$ lớn hơn $3{,}140$ và nhỏ hơn $3{,}150$. Bước này đúng.
+C $3{,}146-3{,}140=0{,}006$. Bước này đúng.
+#006,012,038
+1 Độ chính xác $d$ cho biết nên làm tròn đến hàng nào. So sánh $d$ với các hàng thập phân.
+#006
+2 Độ chính xác đến hàng phần trăm thì làm tròn đến hàng phần chục. Nhìn chữ số hàng phần trăm.
+3 Trong $682{,}35$ chữ số hàng phần trăm là $5$. Gặp đúng $5$ thì tăng chữ số đứng trước.
+B Số này làm tròn đến hàng đơn vị. Chỉ cần làm tròn đến hàng phần chục.
+C Số này làm tròn đến hàng chục. Chỉ cần làm tròn đến hàng phần chục.
+D Chữ số hàng phần trăm là $5$ nên phải tăng chữ số hàng phần chục.
+#012
+2 $0{,}00421<0{,}005$ nên chữ số hàng phần trăm đáng tin, còn hàng phần nghìn thì không.
+3 Làm tròn $5{,}73675$ đến hàng phần trăm. Nhìn chữ số hàng phần nghìn.
+B Số này giữ đến hàng phần nghìn. Cận sai số $0{,}00421$ lớn hơn $0{,}0005$ nên hàng này chưa đáng tin.
+C Số này giữ đến hàng phần nghìn. Cận sai số $0{,}00421$ lớn hơn $0{,}0005$ nên hàng này chưa đáng tin.
+D Số này giữ đến hàng phần chục nghìn. Cận sai số lớn hơn nhiều so với hàng đó.
+#038
+2 Độ chính xác đến hàng phần trăm thì làm tròn đến hàng phần chục. Nhìn chữ số hàng phần trăm.
+3 Trong $4{,}14564$ chữ số hàng phần trăm là $4$, nhỏ hơn $5$. Giữ nguyên chữ số hàng phần chục.
+A Số này làm tròn đến hàng phần trăm. Sai số đã ở hàng phần trăm nên phải làm tròn đến hàng phần chục.
+C Số này giữ đến hàng phần chục nghìn. Độ chính xác $0{,}01$ lớn hơn nhiều so với hàng đó.
+D Số này làm tròn đến hàng đơn vị. Chỉ cần làm tròn đến hàng phần chục.
+#007,015,026,030
+1 Hàng phần nghìn là chữ số thứ mấy sau dấu phẩy? Nhìn chữ số đứng ngay sau nó.
+2 Chữ số đứng sau nhỏ hơn $5$ thì giữ nguyên, từ $5$ trở lên thì cộng thêm $1$ vào hàng phần nghìn.
+#007
+3 Trong $1{,}912931\ldots$ chữ số hàng phần nghìn là $2$, chữ số đứng sau là $9$.
+A Số này lệch tới $0{,}007$. Làm tròn đến hàng phần nghìn thì sai số không quá $0{,}0005$.
+B Số này lệch tới $0{,}009$. Làm tròn đến hàng phần nghìn thì sai số không quá $0{,}0005$.
+C Chữ số đứng sau là $9$, lớn hơn $5$, nên phải tăng chữ số hàng phần nghìn.
+#015
+3 Trong $1{,}003778\ldots$ chữ số hàng phần nghìn là $3$, chữ số đứng sau là $7$.
+A Số này giữ đến hàng phần triệu. Đề yêu cầu hàng phần nghìn.
+B Số này làm tròn đến hàng phần chục nghìn. Đề yêu cầu hàng phần nghìn.
+D Số này làm tròn đến hàng phần trăm. Đề yêu cầu hàng phần nghìn.
+#026
+3 $\pi=3{,}14159\ldots$ có chữ số hàng phần nghìn là $1$, chữ số đứng sau là $5$.
+A Số này làm tròn đến hàng đơn vị. Đề yêu cầu hàng phần nghìn.
+B Số này làm tròn đến hàng phần trăm. Đề yêu cầu hàng phần nghìn.
+C Chữ số đứng sau là $5$ nên phải tăng chữ số hàng phần nghìn.
+#030
+3 $\pi=3{,}14159\ldots$ có chữ số hàng phần nghìn là $1$, chữ số đứng sau là $5$.
+A Số này làm tròn đến hàng phần trăm. Đề yêu cầu hàng phần nghìn.
+B Chữ số đứng sau là $5$ nên phải tăng chữ số hàng phần nghìn.
+C Số này có bốn chữ số sau dấu phẩy. Hàng phần nghìn chỉ có ba chữ số.
+#008,016,029,032
+1 Hàng phần trăm là chữ số thứ hai sau dấu phẩy. Nhìn chữ số đứng ngay sau nó.
+2 Chữ số đứng sau nhỏ hơn $5$ thì giữ nguyên, từ $5$ trở lên thì cộng thêm $1$ vào hàng phần trăm.
+#008
+3 Trong $5{,}6845$ chữ số hàng phần trăm là $8$, chữ số đứng sau là $4$.
+A Chữ số đứng sau là $4$, nhỏ hơn $5$, nên không tăng chữ số hàng phần trăm.
+B Số này làm tròn đến hàng phần chục. Đề yêu cầu hàng phần trăm.
+D Số này làm tròn đến hàng phần nghìn. Đề yêu cầu hàng phần trăm.
+#016
+3 $\sqrt{10}=3{,}1622\ldots$ có chữ số hàng phần trăm là $6$, chữ số đứng sau là $2$.
+B Chữ số đứng sau là $2$, nhỏ hơn $5$, nên không tăng chữ số hàng phần trăm.
+C $3{,}1^2=9{,}61$ còn xa $10$. Số này chưa đủ gần $\sqrt{10}$.
+D Số này có ba chữ số sau dấu phẩy. Hàng phần trăm chỉ có hai chữ số.
+#029
+3 Trong $2{,}828427\ldots$ chữ số hàng phần trăm là $2$, chữ số đứng sau là $8$.
+A Số này lệch hơn $0{,}02$. Làm tròn đến hàng phần trăm thì sai số không quá $0{,}005$.
+B Số này lệch hơn $0{,}01$. Làm tròn đến hàng phần trăm thì sai số không quá $0{,}005$.
+C Chữ số đứng sau là $8$, lớn hơn $5$, nên phải tăng chữ số hàng phần trăm.
+#032
+3 Trong $12{,}4567$ chữ số hàng phần trăm là $5$, chữ số đứng sau là $6$.
+A Chữ số đứng sau là $6$, lớn hơn $5$, nên phải tăng chữ số hàng phần trăm.
+C Số này làm tròn đến hàng phần nghìn. Đề yêu cầu hàng phần trăm.
+D Số này làm tròn đến hàng phần chục. Đề yêu cầu hàng phần trăm.
+#009,010
+1 Viết phân số dưới dạng số thập phân nhiều chữ số hơn. Sau đó tính độ lệch so với số gần đúng.
+#009
+2 $\d{8}{17}=0{,}470588\ldots$ nên độ lệch là $|0{,}47-0{,}470588\ldots|$.
+3 Độ lệch bằng $0{,}000588\ldots$. Tìm số nhỏ nhất trong bốn phương án mà vẫn không bé hơn độ lệch này.
+B Số này cũng lớn hơn độ lệch nhưng chưa phải nhỏ nhất. Trong các phương án còn số nhỏ hơn dùng được.
+C Số này cũng lớn hơn độ lệch nhưng chưa phải nhỏ nhất. Trong các phương án còn số nhỏ hơn dùng được.
+D Số này cũng lớn hơn độ lệch nhưng chưa phải nhỏ nhất. Trong các phương án còn số nhỏ hơn dùng được.
+#010
+2 $\d{3}{7}=0{,}428571\ldots$ nên độ lệch là $|0{,}429-0{,}428571\ldots|$.
+3 Độ lệch bằng $0{,}000428\ldots$. Tìm số nhỏ nhất trong bốn phương án mà vẫn không bé hơn độ lệch này.
+A Số này nhỏ hơn độ lệch $0{,}000428\ldots$ nên độ lệch đã vượt quá nó.
+B Số này nhỏ hơn độ lệch $0{,}000428\ldots$ nên độ lệch đã vượt quá nó.
+C Số này vẫn nhỏ hơn độ lệch $0{,}000428\ldots$ một chút nên độ lệch đã vượt quá nó.
+#011
+1 Tính chu vi gần đúng trước. Sau đó xem sai số của chu vi để biết nên làm tròn đến hàng nào.
+2 Chu vi là $3{,}14\cdot8{,}52=26{,}7528$. Sai số nhiều nhất là $3{,}14\cdot0{,}01=0{,}0314$.
+3 $0{,}0314<0{,}05$ nên chữ số hàng phần chục đáng tin. Làm tròn $26{,}7528$ đến hàng này, nhìn chữ số đứng sau.
+A Số này lệch hơn $0{,}15$ so với $26{,}7528$. Làm tròn đến hàng phần chục thì lệch không quá $0{,}05$.
+B Chữ số hàng phần trăm là $5$ nên phải tăng chữ số hàng phần chục. ;; 26.7
+D Trong các phương án đã có số quy tròn đúng của $26{,}7528$ đến hàng phần chục.
+#013,035
+1 Sai số tương đối so sánh sai số tuyệt đối với chiều dài đo được.
+2 Sai số tương đối không vượt quá $\d{d}{|a|}$ với $a=996$ và $d=0{,}5$.
+3 Tính $\d{0{,}5}{996}$, xấp xỉ $\d{0{,}5}{1000}$, rồi nhân với $100$ để đổi ra phần trăm.
+#013
+B $\d{0{,}5}{996}\approx0{,}0005$. Đổi ra phần trăm thì nhỏ hơn số này mười lần.
+C $\d{0{,}5}{996}\approx0{,}0005$. Đổi ra phần trăm thì nhỏ hơn số này năm lần.
+D $\d{0{,}5}{996}\approx0{,}0005$. Đổi ra phần trăm thì gấp đôi số này.
+#035
+B $\d{0{,}5}{996}\approx0{,}0005$. Đổi ra phần trăm thì nhỏ hơn số này mười lần.
+C $\d{0{,}5}{996}$ lớn hơn $\d{0{,}5}{1000}=0{,}0005$. Đổi ra phần trăm thì lớn hơn số này.
+D $\d{0{,}5}{996}\approx0{,}0005$. Đổi ra phần trăm thì gấp mười lần số này.
+#014,017
+1 Sai số tuyệt đối là khoảng cách giữa số gần đúng và số đúng. Bạn tính chính xác bằng phân số.
+2 $\Delta=\left|3{,}28-\d{23}{7}\right|$. Quy đồng mẫu là $7$.
+3 Tính $\d{|3{,}28\cdot7-23|}{7}$ với $3{,}28\cdot7=22{,}96$.
+#014
+A Đây mới là tử số $23-22{,}96$. Còn phải chia cho $7$. ;; 23-3.28*7
+C Tính $23-22{,}96$ rồi chia cho $7$. Kết quả nhỏ hơn $0{,}01$.
+D Tính $23-22{,}96$ rồi chia cho $7$. Kết quả nhỏ hơn $0{,}01$.
+#017
+A Đây mới là tử số $23-22{,}96$. Còn phải chia cho $7$. ;; 23-3.28*7
+C Tính $23-22{,}96$ rồi chia cho $7$. Kết quả nhỏ hơn $0{,}01$.
+D Kết quả tính chính xác bằng phân số có mặt trong các phương án. Bạn quy đồng mẫu $7$ rồi so lại.
+#018
+1 Sai số tuyệt đối là khoảng cách giữa số quy tròn và số ban đầu.
+2 Sai số tuyệt đối là $\Delta=|7216-7216{,}4|$, luôn không âm.
+3 Tính hiệu rồi lấy giá trị tuyệt đối.
+B Khoảng cách từ $7216$ đến $7216{,}4$ gấp đôi số này.
+C Bạn trừ lại $7216{,}4-7216$. Kết quả là phần thập phân của số ban đầu.
+D Đây là khoảng cách từ $7216{,}4$ đến $7217$. Số quy tròn là $7216$. ;; 7217-7216.4
+#019,033
+1 Tính $\pi^2$ bằng máy với nhiều chữ số thập phân. Sau đó làm tròn hai lần, đến hai hàng khác nhau.
+2 $\pi^2=9{,}8696\ldots$. Khi làm tròn, chữ số $0$ ở cuối vẫn phải viết để thể hiện hàng làm tròn.
+#019
+3 Làm tròn đến hàng phần trăm thì nhìn chữ số $9$ đứng sau $6$. Làm tròn đến hàng phần nghìn thì nhìn chữ số $6$ đứng sau $9$.
+A Số thứ nhất chỉ làm tròn đến hàng phần chục. Đề yêu cầu hàng phần trăm.
+C Số thứ hai chỉ có hai chữ số sau dấu phẩy. Hàng phần nghìn cần ba chữ số.
+D Hai số bị đổi chỗ. Đề hỏi hàng phần trăm trước.
+#033
+3 Làm tròn đến hàng phần chục thì nhìn chữ số $6$ đứng sau $8$. Làm tròn đến hàng phần nghìn thì nhìn chữ số $6$ đứng sau $9$.
+B Số thứ nhất làm tròn đến hàng phần trăm. Đề yêu cầu hàng phần chục.
+C Cả hai số đều làm tròn đến hàng phần trăm. Đề yêu cầu hàng phần chục và hàng phần nghìn.
+D Số thứ nhất làm tròn đến hàng phần nghìn, số thứ hai đến hàng phần trăm. Đề yêu cầu hàng phần chục trước.
+#023,036
+1 Biết sai số tương đối và số gần đúng. Sai số tuyệt đối tính ngược lại thế nào?
+2 Sai số tương đối bằng $\d{\Delta_a}{|a|}$. Vậy $\Delta_a$ bằng sai số tương đối nhân với $|a|$, và không âm.
+#023
+3 Tính $\d{0{,}1}{100}\cdot900$.
+A Sai số tuyệt đối không âm. Hơn nữa $0{,}1\%$ của $900$ nhỏ hơn $90$ nhiều.
+B Đây là $10\%$ của $900$. Đề cho $0{,}1\%$. ;; 900*10/100
+C Sai số tuyệt đối không âm. Phải dùng $|a|=900$.
+#036
+3 Tính $\d{0{,}2}{100}\cdot123456$.
+A Số này đã bị cắt phần thập phân. Tích chính xác có ba chữ số sau dấu phẩy.
+B Số này đã làm tròn đến hàng phần chục. Tích chính xác có ba chữ số sau dấu phẩy.
+D Số này đã làm tròn đến hàng phần trăm. Tích chính xác có ba chữ số sau dấu phẩy.
+#024
+1 Tính sai số tuyệt đối trước. Từ đó biết giá trị đúng nằm trong đoạn nào.
+2 Sai số tuyệt đối bằng sai số tương đối nhân với $|a|$: $\Delta_a=\d{0{,}065}{100}\cdot331\approx0{,}215$.
+3 Giá trị đúng nằm từ $331-0{,}215$ đến $331+0{,}215$. Phương án nào nằm ngoài đoạn này?
+A $331{,}212$ cách $331$ là $0{,}212$, nhỏ hơn $0{,}215$. Giá trị này có thể xảy ra.
+B $331$ cách chính nó $0$ đơn vị. Giá trị này có thể xảy ra.
+C $331{,}00065$ cách $331$ rất ít. Giá trị này có thể xảy ra.
+#028
+1 Dạng chuẩn chỉ giữ các chữ số đáng tin. Độ chính xác $100$ người cho biết giữ đến hàng nào?
+2 $100$ lớn hơn nửa đơn vị hàng trăm nhưng nhỏ hơn nửa đơn vị hàng nghìn. Vậy giữ đến hàng nghìn.
+3 Làm tròn $3214056$ đến hàng nghìn, rồi viết thành số nghìn nhân với $10^3$.
+A Số này chỉ giữ đến hàng triệu. Các chữ số đến hàng nghìn vẫn đáng tin.
+B Số này chỉ giữ đến hàng trăm nghìn. Các chữ số đến hàng nghìn vẫn đáng tin.
+D Giá trị đúng, nhưng cách viết này không cho biết ba chữ số $0$ cuối có đáng tin hay không.
+#034
+1 Làm tròn $\pi$ đến hàng phần trăm trước. Sau đó tính chu vi theo đường kính.
+2 $\pi\approx3{,}14$ và chu vi bằng $\pi d=3{,}14\cdot8{,}52$.
+3 Tích bằng $26{,}7528$. Làm tròn đến hàng phần chục, nhìn chữ số hàng phần trăm.
+A Số này làm tròn đến hàng phần trăm. Đề yêu cầu hàng phần chục.
+B Chữ số hàng phần trăm là $5$ nên phải tăng chữ số hàng phần chục.
+D Số này giữ ba chữ số sau dấu phẩy. Đề yêu cầu hàng phần chục.
+#039
+1 Đổi vận tốc ánh sáng ra km/s và làm tròn đến hàng nghìn trước. Sau đó đổi một ngày ra giây.
+2 Vận tốc ánh sáng xấp xỉ $300000$ km/s. Một ngày có $24\cdot3600=86400$ giây.
+3 Tính $7\cdot300000\cdot86400$ rồi viết dưới dạng kí hiệu khoa học.
+B Bạn quên nhân với $7$. Máy bay nhanh gấp bảy lần ánh sáng. ;; 300000*86400
+C Số này dùng vận tốc chưa làm tròn. Đề yêu cầu làm tròn đến hàng nghìn (km/s).
+D Bạn đã nhân với $24$ giờ. Vận tốc tính theo giây nên phải đổi một ngày ra giây. ;; 7*300000*24
+#040
+1 Đường chéo tính bằng định lí Pythagore. So sánh giá trị đúng với giá trị đã làm tròn.
+2 Đường chéo bằng $\sqrt{24^2+17^2}=29{,}41088\ldots$, làm tròn thành $29{,}411$.
+3 Độ lệch là $29{,}411-29{,}41088\ldots$. Phương án nào vừa đủ lớn hơn độ lệch này?
+B Độ lệch chỉ khoảng $0{,}00012$. Số này lớn hơn nhiều, còn có số nhỏ hơn dùng được.
+C Độ lệch chỉ khoảng $0{,}00012$. Số này lớn hơn nhiều, còn có số nhỏ hơn dùng được.
+D Độ lệch khác $0$ vì $29{,}41088\ldots$ không bằng $29{,}411$.
+#041
+1 Quãng đường bằng vận tốc nhân thời gian. Đổi một năm ra giây trước.
+2 Một năm có $365\cdot24\cdot3600=31536000$ giây. Vận tốc là $300$ nghìn km/s.
+3 Tính $31536000\cdot300$. Viết thành $a\cdot10^n$ với $1\le a<10$.
+A Số này đã làm tròn đến một chữ số thập phân. Đề không yêu cầu làm tròn.
+C Số này đã làm tròn đến ba chữ số thập phân. Đề không yêu cầu làm tròn.
+D Hệ số đứng trước phải nhỏ hơn $10$. Ngoài ra số này lớn gấp mười lần kết quả đúng.
+#042,058
+1 Số trung bình cộng tính từ hai đại lượng nào?
+2 Cộng tất cả các số liệu rồi chia cho số lượng số liệu.
+#042
+3 Tổng là $2+5+6+9+13$. Mẫu có $5$ số liệu.
+A Đây là trung vị, số đứng giữa của mẫu.
+C Bạn đã chia tổng cho $4$. Mẫu có $5$ số liệu. ;; (2+5+6+9+13)/4
+D Đây mới là tổng. Còn phải chia cho $5$. ;; 2+5+6+9+13
+#058
+3 Tổng là $1+1+3+6+7+8+8+9+10$. Mẫu có $9$ số liệu.
+A Tổng là $53$, nhỏ hơn $9\cdot7{,}5$. Trung bình phải nhỏ hơn số này.
+B Đây là trung vị của mẫu. Đề hỏi số trung bình.
+C Tổng là $53$, nhỏ hơn $9\cdot6{,}5$. Trung bình phải nhỏ hơn số này.
+#043,053,059,063
+1 Sắp xếp mẫu số liệu theo thứ tự tăng dần trước. Mẫu có số lượng chẵn hay lẻ?
+2 Mẫu có số lượng lẻ thì trung vị là số đứng giữa. Mẫu có số lượng chẵn thì trung vị là trung bình cộng của hai số đứng giữa.
+#043
+3 Sắp xếp: $2;4;6;9;13;15$. Lấy trung bình cộng của số thứ ba và số thứ tư.
+A Đây mới là số thứ ba. Mẫu có $6$ số nên phải lấy trung bình của hai số đứng giữa.
+B Đây là trung bình của $13$ và $4$, hai số đứng giữa khi chưa sắp xếp. Phải sắp xếp trước. ;; (13+4)/2
+D Đây mới là số thứ tư. Mẫu có $6$ số nên phải lấy trung bình của hai số đứng giữa.
+#053
+3 Sắp xếp: $250;300;300;300;350;450;500;650$. Lấy trung bình cộng của số thứ tư và số thứ năm.
+B Đây mới là số thứ tư. Mẫu có $8$ số nên phải lấy trung bình của hai số đứng giữa.
+C $450$ đứng thứ sáu sau khi sắp xếp, không nằm ở giữa mẫu.
+D Bạn sắp xếp lại mẫu. Hai số đứng giữa là số thứ tư và số thứ năm.
+#059
+3 Mẫu có $11$ số nên trung vị là số thứ $6$. Sắp xếp: $60;63;68;72;74;\ldots$ rồi đếm tiếp.
+A Số $73$ không có trong mẫu. Mẫu có số lượng lẻ thì trung vị phải là một số trong mẫu.
+C $90$ là số lớn nhất, và đứng giữa khi chưa sắp xếp. Phải sắp xếp trước.
+D $68$ là số thứ ba sau khi sắp xếp. Trung vị là số thứ sáu.
+#063
+3 Mẫu có $9$ số nên trung vị là số thứ $5$. Sắp xếp: $7;8;11;13;\ldots$ rồi đếm tiếp.
+B $18$ là số thứ sáu sau khi sắp xếp. Trung vị là số thứ năm.
+C $13$ là số thứ tư sau khi sắp xếp. Trung vị là số thứ năm.
+D $19$ là số thứ bảy sau khi sắp xếp. Trung vị là số thứ năm.
+#044,048,050,051,052,073,076,080,081
+1 Mốt là giá trị nào của mẫu số liệu? Bạn phân biệt giá trị với tần số của nó.
+2 Mốt là giá trị xuất hiện nhiều lần nhất, tức là có tần số lớn nhất.
+#044
+3 Tần số lớn nhất là $14$ đôi. Cỡ giày nào ứng với số này?
+A Đây là tần số lớn nhất. Mốt là cỡ giày ứng với tần số đó.
+B Cỡ $37$ chỉ bán được $9$ đôi. Có cỡ bán được nhiều hơn.
+C Cỡ $40$ chỉ bán được $3$ đôi, ít nhất trong các cỡ.
+#048
+3 Đếm số lần xuất hiện của từng số trong mẫu. Số nào xuất hiện nhiều nhất?
+A $82$ chỉ xuất hiện một lần.
+C $86$ chỉ xuất hiện một lần.
+D $90$ xuất hiện hai lần. Có số xuất hiện nhiều lần hơn.
+#050
+3 Số lần bán lớn nhất là $10$. Cỡ quần nào ứng với số này?
+A Đây là số lần bán lớn nhất. Mốt là cỡ quần ứng với số đó.
+C Cỡ $31$ bán được $8$ lần. Có cỡ bán được nhiều hơn.
+D Đây là một tần số, không phải cỡ quần.
+#051
+3 Tần số lớn nhất là $24$. Điểm nào ứng với tần số này?
+A Điểm $5$ có tần số $13$. Có điểm xuất hiện nhiều hơn.
+B Điểm $6$ có tần số $19$. Có điểm xuất hiện nhiều hơn.
+C Điểm $8$ có tần số $14$. Có điểm xuất hiện nhiều hơn.
+#052
+3 Tần số lớn nhất là $9$. Thời gian nào ứng với tần số này?
+A Đây là tần số lớn nhất. Mốt là thời gian ứng với tần số đó.
+C $8{,}7$ có tần số $5$. Có giá trị xuất hiện nhiều hơn.
+D $8{,}4$ có tần số $3$. Có giá trị xuất hiện nhiều hơn.
+#073
+3 Tần số lớn nhất là $24$. Điểm nào ứng với tần số này?
+B Điểm $6$ có tần số $19$. Có điểm xuất hiện nhiều hơn.
+C $100$ là số học sinh của mẫu, không phải một điểm số.
+D Điểm $10$ chỉ có tần số $2$. Điểm cao nhất không phải là mốt.
+#076
+3 Số lượng lớn nhất là $32$. Cỡ giày nào ứng với số này?
+B Cỡ $43$ chỉ bán được $4$ đôi. Cỡ lớn nhất không phải cỡ bán chạy nhất.
+C Cỡ $38$ chỉ bán được $5$ đôi.
+D Cỡ $39$ bán được $18$ đôi. Có cỡ bán được nhiều hơn.
+#080
+3 Đếm số lần xuất hiện của từng số trong mẫu. Số nào xuất hiện nhiều nhất?
+A $111$ chỉ xuất hiện một lần. Đây là giá trị nhỏ nhất.
+B $113$ xuất hiện ba lần. Có số xuất hiện nhiều hơn.
+D $117$ chỉ xuất hiện một lần. Đây là giá trị lớn nhất.
+#081
+3 Trong bảng, tần số lớn nhất là $18$. Điểm nào ứng với tần số này?
+B Đây là tần số lớn nhất. Mốt là điểm ứng với tần số đó.
+C Điểm $5$ có tần số $7$. Có điểm xuất hiện nhiều hơn.
+D Điểm $7$ có tần số $3$. Có điểm xuất hiện nhiều hơn.
+#045,077
+1 Sắp xếp mẫu rồi tìm trung vị $Q_2$ trước. $Q_1$ là trung vị của phần nào?
+2 $Q_1$ là trung vị của nửa dưới, gồm các số đứng trước $Q_2$. Khi mẫu có số lượng lẻ thì không lấy $Q_2$ vào nửa dưới.
+#045
+3 $Q_2=7$ nên nửa dưới là $1;3;4;6$. Lấy trung bình cộng của hai số đứng giữa.
+B Nếu lấy cả $Q_2$ vào nửa dưới thì được số này. Nửa dưới chỉ gồm $1;3;4;6$.
+C Đây mới là số thứ hai của nửa dưới. Nửa dưới có $4$ số nên phải lấy trung bình của hai số đứng giữa.
+D Đây là $Q_3$, trung vị của nửa trên. ;; (9+11)/2
+#077
+3 Sắp xếp: $9;10;15;18;19;27;\ldots$ Nửa dưới gồm năm số đứng trước $27$. Đọc số đứng giữa.
+A $18$ là số thứ tư sau khi sắp xếp. Nửa dưới có năm số nên $Q_1$ là số thứ ba.
+C $40$ nằm ở nửa trên của mẫu. $Q_1$ phải nằm ở nửa dưới.
+D Đây là $Q_3$, trung vị của nửa trên.
+#078,065,079
+1 Sắp xếp mẫu rồi tìm trung vị $Q_2$ trước. $Q_3$ là trung vị của phần nào?
+2 $Q_3$ là trung vị của nửa trên, gồm các số đứng sau $Q_2$. Khi mẫu có số lượng lẻ thì không lấy $Q_2$ vào nửa trên.
+#078
+3 $Q_2=27$, nửa trên là $30;40;46;100;200$. Đọc số đứng giữa.
+A $18$ nằm ở nửa dưới của mẫu. $Q_3$ phải lớn hơn $27$.
+B Đây là $Q_1$, trung vị của nửa dưới.
+C $40$ là số thứ hai của nửa trên. Nửa trên có năm số nên $Q_3$ là số thứ ba.
+#065
+3 Sắp xếp: $2;3;5;5;7;10;13$. Nửa trên gồm ba số cuối. Đọc số đứng giữa.
+B Đây là trung vị $Q_2$ của cả mẫu.
+C Đây là $Q_1$, trung vị của nửa dưới.
+D Đây là số nhỏ nhất của mẫu.
+#079
+3 Sắp xếp: $2;3;4;5;5;6;7;11;12$. Nửa trên là $6;7;11;12$. Lấy trung bình cộng của hai số đứng giữa.
+A Hai số đứng giữa của nửa trên là $7$ và $11$. Trung bình cộng của chúng nhỏ hơn $10$.
+B Đây mới là một trong hai số đứng giữa của nửa trên. Phải lấy trung bình với số kia.
+C $4$ nằm ở nửa dưới của mẫu. $Q_3$ phải lớn hơn trung vị $5$.
+#046
+1 Số trung bình tính bằng tổng chia cho số lượng số liệu. Mẫu này có mấy số?
+2 $\overline x=\d{x_1+x_2+\ldots+x_n}{n}$ với $n$ là số lượng số liệu.
+3 Đếm số liệu trong $2;4;9$ rồi so với mẫu số ghi trong lời giải.
+A $2+4+9=15$. Bước này đúng.
+C Mẫu đã sắp xếp, số đứng giữa là $4$. Bước này đúng.
+D Khoảng biến thiên là $9-2=7$. Bước này đúng.
+#047,049,068
+1 Bảng cho giá trị kèm tần số. Mỗi giá trị phải được tính bao nhiêu lần khi cộng?
+2 Nhân mỗi giá trị với tần số của nó, cộng lại rồi chia cho tổng các tần số.
+#047
+3 Tính $2\cdot8{,}3+3\cdot8{,}4+9\cdot8{,}5+5\cdot8{,}7+1\cdot8{,}8$ rồi chia cho $20$.
+A Đây là trung bình của năm giá trị khi không tính tần số. Mỗi giá trị phải nhân với tần số. ;; (8.3+8.4+8.5+8.7+8.8)/5
+B Đây là trung bình cộng của các tần số. Đề hỏi thời gian trung bình. ;; (2+3+9+5+1)/5
+C Đây là mốt của mẫu. Đề hỏi số trung bình.
+#049
+3 Tính $4\cdot6+3\cdot7+8\cdot8+9\cdot9+6\cdot10$ rồi chia cho $30$.
+A Tổng điểm là $250$. Lấy $250:30$ rồi làm tròn đến hàng phần trăm thì khác số này.
+B Tổng điểm là $250$. Lấy $250:30$ rồi làm tròn đến hàng phần trăm thì khác số này.
+D $250:30=8{,}333\ldots$ có chữ số hàng phần nghìn là $3$ nên không làm tròn lên.
+#068
+3 Tính tổng sản lượng của $20$ hộ, tức tổng các tích giá trị nhân tần số, rồi chia cho $20$.
+A Đây là mốt và cũng là trung vị của mẫu. Đề hỏi số trung bình.
+B Các hộ có sản lượng dưới $114$ nhiều hơn các hộ trên $114$. Số trung bình phải nhỏ hơn $114$.
+D Tổng sản lượng là $2278$. Lấy $2278:20$ thì lớn hơn số này.
+#054,061,064
+1 Bảng tần số đã sắp xếp theo giá trị tăng dần. Mẫu có tất cả bao nhiêu số liệu?
+#054
+2 Có $20$ số liệu nên trung vị là trung bình cộng của số thứ $10$ và số thứ $11$.
+3 Cộng dồn tần số: $1;4;8;13;\ldots$ Số thứ $10$ và thứ $11$ rơi vào giá trị nào?
+A Đây là giá trị lớn nhất, chỉ có một hộ.
+B Số này ứng với hai số đứng giữa là $113$ và $114$. Đến hết giá trị $113$ mới có $8$ số liệu.
+D Đây là giá trị nhỏ nhất, chỉ có một hộ.
+#061
+2 Có $13$ gói nên trung vị là số thứ $7$.
+3 Cộng dồn số gói: $2;3;5;7;\ldots$ Số thứ $7$ rơi vào giá trị nào?
+A Đến hết giá trị $33$ mới có $5$ gói. Trung vị là số thứ $7$.
+C Giá trị $35$ bắt đầu từ số thứ $8$. Trung vị là số thứ $7$.
+D Giá trị $36$ bắt đầu từ số thứ $11$. Trung vị là số thứ $7$.
+#064
+2 Có $30$ quả trứng nên trung vị là trung bình cộng của số thứ $15$ và số thứ $16$.
+3 Cộng dồn tần số: $3;8;18;\ldots$ Số thứ $15$ và thứ $16$ rơi vào giá trị nào?
+A Đây là trung bình của sáu giá trị khi không tính tần số. Trung vị phải xét theo thứ tự các số liệu. ;; (25+30+35+40+45+50)/6
+B Giá trị $40$ bắt đầu từ số thứ $19$. Hai số đứng giữa là số thứ $15$ và thứ $16$.
+D Số này lớn hơn mọi khối lượng trong bảng nên không thể là trung vị.
+#055
+1 Tách dãy thành $16$ mức giá, mỗi mức có năm chữ số. Sau đó sắp xếp tăng dần.
+2 Có $16$ số liệu nên trung vị là trung bình cộng của số thứ $8$ và số thứ $9$.
+3 Sau khi sắp xếp, số thứ $8$ là $28153$ và số thứ $9$ là $28434$. Lấy trung bình cộng.
+A Hai số đứng giữa đều nhỏ hơn $28500$. Trung bình cộng của chúng không thể tới số này.
+B Bạn tính lại $\d{28153+28434}{2}$, chú ý phép cộng ở hàng nghìn. Kết quả nhỏ hơn số này $1$ đơn vị.
+D Hai số đứng giữa đều nhỏ hơn $28500$. Trung bình cộng của chúng không thể tới số này.
+#056,057
+1 Trung vị chia mẫu đã sắp xếp thành hai nửa bằng nhau. Mẫu có số lượng chẵn hay lẻ?
+#056
+2 Với $n$ số liệu và $n$ lẻ, trung vị là số đứng ở vị trí $\d{n+1}{2}$.
+3 Thay $n=9$. Kiểm tra: bên trái và bên phải vị trí đó có số lượng bằng nhau không?
+A Trước số thứ $4$ có $3$ số, sau nó có $5$ số. Hai bên không bằng nhau.
+B Trước số thứ $6$ có $5$ số, sau nó có $3$ số. Hai bên không bằng nhau.
+D Số thứ $9$ là số lớn nhất, không đứng giữa.
+#057
+2 Với $n$ số liệu và $n$ chẵn, có hai số đứng giữa ở vị trí $\d{n}{2}$ và $\d{n}{2}+1$.
+3 Thay $n=2022$ để tìm hai vị trí. Trung vị tính từ hai số này thế nào?
+A Số thứ $2022$ là số lớn nhất, không đứng giữa.
+B Đây mới là một trong hai số đứng giữa. Số lượng chẵn thì phải lấy trung bình của cả hai.
+C Đây mới là một trong hai số đứng giữa. Số lượng chẵn thì phải lấy trung bình của cả hai.
+#060
+1 Tính tuổi trung bình của từng ngày trước. Mỗi nhóm tuổi được đại diện bằng số nào?
+2 Trung điểm các nhóm là $5{,}5;\ 9{,}5;\ 13{,}5;\ 17{,}5;\ 21{,}5;\ 25{,}5;\ 29{,}5$. Nhân với tần số, cộng lại rồi chia cho tổng tần số.
+3 Tổng của ngày thứ hai là $1312$ với $72$ người, của ngày thứ sáu là $1097{,}5$ với $65$ người. Tính hai trung bình rồi lấy hiệu.
+A Hai trung bình xấp xỉ $18{,}2$ và $16{,}9$. Hiệu của chúng nhỏ hơn $2$.
+B Hai trung bình xấp xỉ $18{,}2$ và $16{,}9$. Hiệu của chúng nhỏ hơn $2$.
+C Hai trung bình xấp xỉ $18{,}22$ và $16{,}88$. Hiệu xấp xỉ $1{,}34$ nên không làm tròn lên $2$.
+#062
+1 Mỗi lớp thời gian được đại diện bằng trung điểm của nó. Trung điểm của $[40;44]$ là bao nhiêu?
+2 Các trung điểm là $42;47;52;57;62;67$. Nhân với tần số, cộng lại rồi chia cho $100$.
+3 Tính $9\cdot42+15\cdot47+30\cdot52+17\cdot57+17\cdot62+12\cdot67$ rồi chia cho $100$.
+A Tổng các tích là $5470$. Chia cho $100$ thì chữ số cuối khác số này.
+B Tổng các tích là $5470$. Chia cho $100$ thì chữ số cuối khác số này.
+D Tổng các tích là $5470$. Chia cho $100$ thì chữ số cuối khác số này.
+#066,067,069,070,071,072,083
+1 Sắp xếp mẫu theo thứ tự tăng dần. Tìm trung vị $Q_2$ rồi chia mẫu thành hai nửa.
+2 $Q_1$ là trung vị của nửa dưới, $Q_3$ là trung vị của nửa trên. Mẫu có số lượng lẻ thì bỏ $Q_2$ khi chia.
+#066
+3 Sắp xếp: $150;156;160;164;168;172;176;178$. Mỗi nửa có $4$ số nên lấy trung bình cộng của hai số đứng giữa mỗi nửa.
+A $Q_2$ phải là trung bình cộng của $164$ và $168$. Ở đây mới lấy số thứ tư.
+C Đây là các số thứ $3$, thứ $5$ và thứ $7$. Mỗi nửa có số lượng chẵn nên phải lấy trung bình cộng.
+D Đây là số nhỏ nhất, số thứ tư và số lớn nhất của mẫu.
+#067
+3 Sắp xếp: $111;112;112;113;113;114;115;116$ rồi $118;119;120;123;125;126;127;128$. Lấy trung bình của hai số đứng giữa mỗi nửa.
+B $Q_1$ và $Q_2$ bị đổi chỗ. Luôn có $Q_1\le Q_2\le Q_3$.
+C Nửa trên có $8$ số, hai số đứng giữa là $123$ và $125$. $Q_3$ phải là trung bình cộng của chúng.
+D Hai số đứng giữa của cả mẫu là $116$ và $118$. $Q_2$ phải là trung bình cộng của chúng.
+#069
+3 Mẫu có $10$ số. Nửa dưới là $3;4;6;7;8$, nửa trên là $9;10;12;13;16$. Đọc số đứng giữa mỗi nửa.
+A Nửa dưới có $5$ số nên $Q_1$ là số thứ ba, không phải trung bình của $4$ và $6$.
+C Nửa trên có $5$ số nên $Q_3$ là số đứng giữa, không phải trung bình của $12$ và $13$.
+D Mỗi nửa có $5$ số nên $Q_1$ và $Q_3$ đều là số đứng giữa của nửa đó.
+#070
+3 Sắp xếp: $1;3;6;8;12;15$ rồi $18;27;29;31;33;54$. Mỗi nửa có $6$ số nên lấy trung bình của hai số đứng giữa mỗi nửa.
+A $Q_2$ là trung bình cộng của $15$ và $18$. Ở đây $Q_2$ bị tính sai.
+C Hai số đứng giữa của nửa trên là $29$ và $31$. Trung bình cộng của chúng không có phần thập phân.
+D Hai số đứng giữa của nửa dưới là $6$ và $8$. Trung bình cộng của chúng không có phần thập phân.
+#071
+3 Mẫu có $10$ số. Nửa dưới là $2;4;5;7;8$, nửa trên là $10;11;12;14;16$. Đọc số đứng giữa mỗi nửa.
+B Hai số đứng giữa của cả mẫu là $8$ và $10$. $Q_2$ phải là trung bình cộng của chúng.
+C Nửa dưới có $5$ số, số đứng giữa là số thứ ba. Ở đây cả ba tứ phân vị đều chưa khớp.
+D $Q_1$ khớp, nhưng $Q_2$ phải là trung bình cộng của $8$ và $10$.
+#072
+3 Mẫu có $9$ số, $Q_2$ là số thứ $5$. Nửa dưới là $3;6;7;8$, nửa trên là $10;12;16;19$. Lấy trung bình của hai số đứng giữa mỗi nửa.
+A Hai số đứng giữa của nửa trên là $12$ và $16$. Trung bình cộng của chúng lớn hơn $13$.
+C Mẫu có số lượng lẻ nên $Q_2$ là một số trong mẫu, không có phần thập phân.
+D $12$ mới là một trong hai số đứng giữa của nửa trên. Phải lấy trung bình với $16$.
+#083
+3 Sắp xếp tăng dần: $6{,}82;\ 6{,}88;\ 6{,}92;\ 6{,}92;\ 6{,}98$ rồi $7;\ 7;\ 7{,}06;\ 7{,}15;\ 7{,}4$. Đọc số đứng giữa mỗi nửa.
+A $Q_2$ là trung bình cộng của $6{,}98$ và $7$. Ở đây mới lấy số thứ sáu.
+B $Q_1$ là số thứ ba của nửa dưới. $6{,}88$ mới là số thứ hai.
+D $6{,}94$ không phải số đứng giữa của nửa dưới. Nửa dưới có $5$ số nên $Q_1$ phải là một số trong mẫu.
+#074
+1 Mẫu có vài giá trị nhỏ bất thường là $2{,}5$ và $3{,}0$. Khi đó nên dùng số trung bình hay trung vị làm đại diện?
+2 Số trung bình bị ảnh hưởng bởi các giá trị bất thường. Trung vị thì ít bị ảnh hưởng.
+3 Sắp xếp: $2{,}5;\ 3{,}0;\ 6{,}5;\ 6{,}7;\ 6{,}9;\ 7{,}2;\ 8{,}4$. Đọc số thứ tư.
+B Mẫu có bảy số nên trung vị là một số trong mẫu. $7$ không có trong mẫu.
+C Đây là số trung bình (đã làm tròn). Nó bị kéo xuống bởi hai mức lương $2{,}5$ và $3{,}0$.
+D Mẫu có bảy số nên trung vị là một số trong mẫu. $6$ không có trong mẫu.
+#075
+1 Có hai ẩn $n$ và $m$. Tổng số thửa ruộng và sản lượng trung bình cho hai phương trình.
+2 Tổng tần số: $5+8+n+m+6=40$. Tổng sản lượng: $5\cdot20+8\cdot21+22n+23m+6\cdot24=40\cdot22{,}1$.
+3 Rút gọn thành $n+m=21$ và $22n+23m=472$. Giải hệ để tìm $n$.
+A Với $n=10$ thì $m=11$ và $22n+23m=473$, khác $472$. Đây là giá trị của $m$.
+C Với $n=12$ thì $m=9$ và $22n+23m=471$, khác $472$.
+D Với $n=13$ thì $m=8$ và $22n+23m=470$, khác $472$.
+#082
+1 Sắp xếp $12$ số liệu theo thứ tự tăng dần. $Q_1$ là trung vị của phần nào?
+2 Nửa dưới gồm $6$ số nhỏ nhất. $Q_1$ là trung bình cộng của số thứ ba và số thứ tư.
+3 Sắp xếp nửa dưới: $28;31;32;33;33;34$. Lấy trung bình cộng của hai số đứng giữa.
+A Đây là trung bình của $31$ và $32$, tức số thứ hai và thứ ba. Phải lấy số thứ ba và thứ tư. ;; (31+32)/2
+B Đây mới là số thứ ba. Nửa dưới có $6$ số nên phải lấy trung bình với số thứ tư.
+D Đây là trung vị $Q_2$ của cả mẫu. ;; (34+34)/2
+#084,089,094,096
+1 Khoảng biến thiên chỉ cần hai số liệu. Đó là hai số nào?
+2 $R=x_{\max}-x_{\min}$, lấy giá trị lớn nhất trừ giá trị nhỏ nhất.
+#084
+3 Giá trị lớn nhất là $20$, giá trị nhỏ nhất là $7$. Lấy hiệu.
+B Đây là giá trị lớn nhất. Còn phải trừ giá trị nhỏ nhất.
+C Đây là hiệu $20-11$, giữa hai số cuối của dãy. Phải lấy giá trị nhỏ nhất. ;; 20-11
+D Bạn đã cộng $20$ với $7$. Khoảng biến thiên là hiệu. ;; 20+7
+#089
+3 Điểm cao nhất là $10$, điểm thấp nhất là $5$. Lấy hiệu của hai điểm này.
+B Khoảng biến thiên là hiệu giữa điểm cao nhất và thấp nhất. Hiệu này nhỏ hơn $7$.
+C Đây là $5-2$, hiệu giữa hai tần số. Phải lấy hiệu giữa hai giá trị điểm. ;; 5-2
+D Đây là số giá trị khác nhau trong bảng. Đề hỏi hiệu giữa điểm cao nhất và thấp nhất. ;; 10-5+1
+#094
+3 Tìm giá trị lớn nhất và nhỏ nhất trong dãy: $30$ và $21$. Lấy hiệu.
+A Bạn kiểm tra lại giá trị nhỏ nhất. $21$ nhỏ hơn $22$.
+B Giá trị lớn nhất là $30$, giá trị nhỏ nhất là $21$. Hiệu của chúng lớn hơn $5$.
+C Giá trị lớn nhất là $30$, giá trị nhỏ nhất là $21$. Hiệu của chúng lớn hơn $6$.
+#096
+3 Chiều cao lớn nhất là $170$, nhỏ nhất là $158$. Lấy hiệu.
+A Bạn kiểm tra lại giá trị nhỏ nhất. $158$ nhỏ hơn $160$.
+B Đây là $170-159$. Giá trị nhỏ nhất của mẫu là $158$. ;; 170-159
+D Giá trị lớn nhất là $170$, giá trị nhỏ nhất là $158$. Hiệu của chúng lớn hơn $9$.
+#085,088,090
+1 Phương sai đo độ phân tán quanh số trung bình. Tính số trung bình trước.
+#085
+2 $s^2=\d{(x_1-\overline x)^2+(x_2-\overline x)^2+(x_3-\overline x)^2}{3}$ với $\overline x=4$.
+3 Các độ lệch là $-2;0;2$. Tính tổng bình phương rồi chia cho $3$.
+A Bạn đã chia tổng bình phương $8$ cho $2$. Mẫu có $3$ số liệu. ;; 8/2
+C Đây là độ lệch chuẩn, căn bậc hai của phương sai.
+D Đây là tổng các độ lệch khi chưa bình phương. Phải bình phương từng độ lệch trước. ;; -2+0+2
+#088
+2 $s^2=\d{(x_1-\overline x)^2+\ldots+(x_n-\overline x)^2}{n}$ với $n$ là số lượng số liệu.
+3 Mẫu $1;3;5$ có mấy số liệu? So với mẫu số ghi trong lời giải.
+A $\d{1+3+5}{3}=3$. Bước này đúng.
+C $(3-3)^2=0$. Bước này đúng.
+D $(5-3)^2=4$. Bước này đúng.
+#090
+2 $\overline x=\d{3+4+6+9+13}{5}=7$. Phương sai là trung bình cộng của bình phương các độ lệch.
+3 Các độ lệch là $-4;-3;-1;2;6$. Tính tổng bình phương rồi chia cho $5$.
+A Đây mới là tổng bình phương các độ lệch. Còn phải chia cho $5$. ;; 16+9+1+4+36
+C Căn bậc hai của $66$ xấp xỉ $8{,}1$. Phương sai không lấy căn mà chia tổng cho $5$. ;; sqrt(66)
+D Đây là độ lệch chuẩn, căn bậc hai của phương sai. ;; sqrt(66/5)
+#086,091,092
+1 Khoảng tứ phân vị là hiệu của hai tứ phân vị nào? Nhớ sắp xếp mẫu trước.
+2 $\Delta_Q=Q_3-Q_1$. $Q_1$ là trung vị của nửa dưới, $Q_3$ là trung vị của nửa trên.
+#086
+3 Nửa dưới là $1;2;4;5$, nửa trên là $7;8;10;12$. Tính trung vị mỗi nửa rồi lấy hiệu.
+A Đây là khoảng biến thiên $12-1$. Đề hỏi khoảng tứ phân vị. ;; 12-1
+C Đây là $Q_3$. Còn phải trừ $Q_1$. ;; (8+10)/2
+D Đây là $Q_1$. Phải lấy $Q_3$ trừ số này. ;; (2+4)/2
+#091
+3 Sắp xếp: $102;109;115;118;121;127;130;132;138$. Bỏ $121$, tính trung vị bốn số đầu và bốn số cuối rồi lấy hiệu.
+B Đây là khoảng biến thiên $138-102$. Đề hỏi khoảng tứ phân vị. ;; 138-102
+C Đây là trung vị $Q_2$ của mẫu.
+D Đây là $Q_3$. Còn phải trừ $Q_1$. ;; (130+132)/2
+#092
+3 Sắp xếp: $32;33;36;38;39;42;48$. Bỏ $38$, đọc số đứng giữa của ba số đầu và ba số cuối rồi lấy hiệu.
+B $Q_1$ và $Q_3$ là số thứ hai và số thứ sáu sau khi sắp xếp. Hiệu của chúng lớn hơn $7$.
+C $Q_1$ và $Q_3$ là số thứ hai và số thứ sáu sau khi sắp xếp. Hiệu của chúng lớn hơn $5$.
+D $Q_1$ và $Q_3$ là số thứ hai và số thứ sáu sau khi sắp xếp. Hiệu của chúng nhỏ hơn $10$.
+#087
+1 Giá trị ngoại lệ là giá trị quá xa hai tứ phân vị. Tính khoảng tứ phân vị trước.
+2 Giá trị ngoại lệ nhỏ hơn $Q_1-1{,}5\Delta_Q$ hoặc lớn hơn $Q_3+1{,}5\Delta_Q$, với $\Delta_Q=14-10$.
+3 Tính $10-1{,}5\cdot4$ và $14+1{,}5\cdot4$. Tìm phương án nằm ngoài hai mốc này.
+A Mốc dưới là $4$. Số $5$ vẫn lớn hơn mốc này.
+B Mốc trên là $20$. Số $19$ vẫn nhỏ hơn mốc này.
+D Mốc trên là $20$. Số $15$ nằm khá gần $Q_3$.
+#093
+1 Sắp xếp $16$ số liệu trước. Khoảng biến thiên và khoảng tứ phân vị cần những số nào?
+2 $R=x_{\max}-x_{\min}$ và $\Delta_Q=Q_3-Q_1$. Mỗi nửa có $8$ số nên tứ phân vị là trung bình cộng của hai số đứng giữa nửa đó.
+3 Nửa dưới là $6;7;7;8;8;8;9;9$, nửa trên là $10;10;11;11;12;12;13;14$. Tính $R$, $Q_1$ và $Q_3$.
+A Khoảng biến thiên khớp. $Q_3$ là trung bình cộng của $11$ và $12$ nên $\Delta_Q$ không phải số nguyên.
+B Giá trị lớn nhất là $14$, nhỏ nhất là $6$. Hiệu của chúng nhỏ hơn $10$.
+D Giá trị lớn nhất là $14$, nhỏ nhất là $6$. Hiệu của chúng nhỏ hơn $10$.
+#095
+1 Sắp xếp $12$ số liệu theo thứ tự tăng dần. Tìm $Q_2$ rồi chia mẫu thành hai nửa.
+2 Mỗi nửa có $6$ số. $Q_1$ và $Q_3$ là trung bình cộng của hai số đứng giữa mỗi nửa.
+3 Nửa dưới là $2;5;6;8;10;11$, nửa trên là $15;15;16;17;20;25$. Tính trung bình của số thứ ba và thứ tư trong mỗi nửa.
+A Luôn có $Q_1\le Q_2\le Q_3$. Ở đây $Q_3$ nhỏ hơn $Q_2$.
+B $Q_1$ và $Q_3$ ở đây mới là một trong hai số đứng giữa của mỗi nửa. Phải lấy trung bình cộng.
+D $Q_1$ và $Q_3$ ở đây mới là một trong hai số đứng giữa của mỗi nửa. Phải lấy trung bình cộng.
+#097
+1 Nhớ lại công thức của khoảng biến thiên, khoảng tứ phân vị và độ lệch chuẩn. Mỗi số dùng những số liệu nào?
+2 $R=x_{\max}-x_{\min}$, còn $\Delta_Q=Q_3-Q_1$. Phương sai là trung bình cộng của các bình phương.
+3 Kiểm tra từng khẳng định với một mẫu nhỏ, ví dụ $1;2;3;4;100$.
+A Các số đo độ phân tán đều là hiệu của số lớn trừ số nhỏ, hoặc căn của tổng bình phương. Chúng không âm.
+B Khoảng tứ phân vị chỉ dùng $Q_1$ và $Q_3$, không dùng giá trị lớn nhất và nhỏ nhất.
+D Số liệu càng tập trung quanh số trung bình thì các độ lệch càng nhỏ. Khi đó độ lệch chuẩn nhỏ.
+#098
+1 Phương sai có đơn vị là bình phương đơn vị của số liệu. Làm thế nào để về lại đơn vị ban đầu?
+2 Kí hiệu phương sai là $s^2$, độ lệch chuẩn là $s$.
+3 Từ $s^2$ tìm $s$ bằng phép toán nào?
+A Chiều ngược lại mới đúng: phương sai là bình phương của độ lệch chuẩn.
+B Với phương sai $16$ thì độ lệch chuẩn là $4$, không phải $8$.
+D Trong ba phương án kia có một phương án nêu đúng quan hệ giữa $s$ và $s^2$.
+#099
+1 Tính số trung bình trước, rồi đến phương sai. Bạn có thể lập bảng tần số cho gọn.
+2 Các giá trị $5;6;7;10;15$ có tần số $2;5;6;4;3$. Số trung bình là $8{,}35$.
+3 Tính trung bình cộng của bình phương các độ lệch rồi lấy căn bậc hai.
+A Phương sai xấp xỉ $10{,}23$. Căn bậc hai của số này nhỏ hơn $3{,}5$.
+B Phương sai xấp xỉ $10{,}23$. Căn bậc hai của số này lớn hơn $3$.
+C Đây là phương sai. Độ lệch chuẩn là căn bậc hai của nó.
+#100
+1 Tính số trung bình của $14$ quả trước. Sau đó tính phương sai, cuối cùng là độ lệch chuẩn.
+2 Tổng khối lượng là $1158$ g nên $\overline x\approx82{,}71$. Phương sai là trung bình cộng của bình phương các độ lệch.
+3 Các khối lượng từ $80$ đến $85$ g có tần số lần lượt là $3;1;3;1;2;4$. Tính phương sai rồi lấy căn.
+B Mọi quả lệch không quá $3$ g so với trung bình, phần lớn lệch khoảng $2$ g. Phương sai không thể tới $5$.
+C Mọi quả lệch không quá $3$ g so với trung bình, phần lớn lệch khoảng $2$ g. Phương sai không thể tới $5$.
+D Mọi quả lệch không quá $3$ g so với trung bình, phần lớn lệch khoảng $2$ g. Phương sai không thể tới $6$.
+#101
+1 Bảng cho điểm kèm tần số. Tính số trung bình trước, rồi mới tính phương sai.
+2 $\overline x=\d{\text{tổng điểm}}{100}=6{,}23$. Phương sai bằng trung bình của các bình phương trừ đi bình phương của trung bình.
+3 Tổng của tần số nhân bình phương điểm là $4277$. Tính $\d{4277}{100}-6{,}23^2$ rồi làm tròn đến hàng phần trăm.
+B Tính $42{,}77-6{,}23^2=42{,}77-38{,}8129$. Làm tròn đến hàng phần trăm thì khác số này.
+C Tính $42{,}77-6{,}23^2=42{,}77-38{,}8129$. Làm tròn đến hàng phần trăm thì khác số này.
+D Tính $42{,}77-6{,}23^2=42{,}77-38{,}8129$. Làm tròn đến hàng phần trăm thì khác số này.
