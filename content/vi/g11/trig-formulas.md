@@ -13,13 +13,13 @@ minutes: 25
 
 Một ứng dụng chỉnh ảnh xoay ảnh quanh gốc toạ độ $O$: lần đầu xoay $30^\circ$, lần sau xoay thêm $45^\circ$. Điểm $I(1; 0)$ qua hai lần xoay sẽ đến đúng vị trí của một lần xoay $75^\circ$, tức là điểm $(\cos75^\circ; \sin75^\circ)$.
 
-Bảng giá trị lượng giác đặc biệt chỉ cung cấp các góc $30^\circ$, $45^\circ$, $60^\circ$ và một số góc khác, không bao gồm góc $75^\circ$. Làm thế nào để bạn tính toán chính xác giá trị của $\cos75^\circ$ và $\sin75^\circ$ dựa vào các góc đã biết? Bạn cần tìm mối liên hệ giữa giá trị lượng giác của tổng hai góc với giá trị lượng giác của từng góc riêng lẻ.
+Trong bảng giá trị đặc biệt, bạn dễ dàng tìm thấy $30^\circ$, $45^\circ$ và $60^\circ$. Nhưng nếu bảng không có $75^\circ$, làm sao ta tính chính xác $\cos75^\circ$ và $\sin75^\circ$? Hãy nhìn lại hai lần xoay ảnh. Ta đã biết giá trị lượng giác của từng góc, vậy có thể dùng chúng để tính giá trị lượng giác của tổng hai góc không?
 
 ## Công thức cộng
 
 ### Khám phá: $\cos(a+b)$ có bằng $\cos a+\cos b$ không?
 
-Ta thử với vài cặp góc quen thuộc:
+Trước khi xem công thức, bạn thử tính côsin của tổng rồi so sánh với tổng hai côsin ở từng dòng sau.
 
 | $(a; b)$ | $\cos(a+b)$ | $\cos a+\cos b$ | $\cos a\cos b-\sin a\sin b$ |
 |---|---|---|---|
@@ -193,11 +193,11 @@ Vậy âm nghe to nhỏ lặp lại $4$ lần mỗi giây, bằng hiệu hai t�
 - Tổng thành tích: $\cos u+\cos v=2\cos\dfrac{u+v}{2}\cos\dfrac{u-v}{2}$, $\sin u+\sin v=2\sin\dfrac{u+v}{2}\cos\dfrac{u-v}{2}$, và hai công thức hiệu có thêm dấu: $\cos u-\cos v=-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$, $\sin u-\sin v=2\cos\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$.
 - Chỉ cần nhớ công thức cộng; các công thức còn lại suy ra từ đó.
 
-Công thức lượng giác nhiều thật, nhưng phần lớn chúng đều sinh ra từ công thức cộng. Khi quên một công thức, bạn thử tự dựng lại từ công thức cộng, cách nhớ ấy bền hơn mọi lần học thuộc.
+Nếu quên một công thức lượng giác, bạn thử quay về công thức cộng. Chẳng hạn, khi hai góc trong tổng bằng nhau, bạn sẽ nhận được công thức nào? Tự làm lại bước này giúp bạn nhớ cả công thức lẫn cách suy ra nó.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Góc cần tính là hiệu của hai góc quen thuộc nào?
+**Gợi ý cho bài đầu.** Hãy nhìn các góc trong bảng giá trị đặc biệt. Bạn có thể lấy góc nào trừ góc nào để được góc cần tính?
 
 :::exercise
 Tính $\cos15^\circ$ và $\tan15^\circ$.

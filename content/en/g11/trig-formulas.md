@@ -13,13 +13,13 @@ minutes: 25
 
 A photo-editing app rotates a picture about the origin $O$: first by $30^\circ$, then by a further $45^\circ$. The point $I(1, 0)$ ends up exactly where a single rotation of $75^\circ$ would put it, at the point $(\cos75^\circ, \sin75^\circ)$.
 
-The table of special trigonometric values has $30^\circ$, $45^\circ$, $60^\circ$ and a few other angles, but not $75^\circ$. How can we find $\cos75^\circ$ and $\sin75^\circ$ exactly from the values we already know? We need to know how the trigonometric values of a sum of two angles are related to those of the two angles themselves.
+Your table of special values includes $30^\circ$, $45^\circ$ and $60^\circ$. If $75^\circ$ is missing, how can you find $\cos75^\circ$ and $\sin75^\circ$ exactly? Think back to the two rotations. Can the trigonometric values of the individual angles tell you the values for their sum?
 
 ## Addition formulas
 
 ### Explore: is $\cos(a+b)$ equal to $\cos a+\cos b$?
 
-Let us try some familiar pairs of angles:
+Before looking at the formula, compare the cosine of the sum with the sum of the two cosines in each row below.
 
 | $(a, b)$ | $\cos(a+b)$ | $\cos a+\cos b$ | $\cos a\cos b-\sin a\sin b$ |
 |---|---|---|---|
@@ -193,11 +193,11 @@ So the sound gets louder and softer $4$ times per second, which is the differenc
 - Sum to product: $\cos u+\cos v=2\cos\dfrac{u+v}{2}\cos\dfrac{u-v}{2}$, $\sin u+\sin v=2\sin\dfrac{u+v}{2}\cos\dfrac{u-v}{2}$, and the two difference formulas carry a sign: $\cos u-\cos v=-2\sin\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$, $\sin u-\sin v=2\cos\dfrac{u+v}{2}\sin\dfrac{u-v}{2}$.
 - You only need to remember the addition formulas; all the others follow from them.
 
-There are a lot of trigonometric formulas, but most of them grow out of the addition formulas. When one slips your mind, try rebuilding it from the addition formula; that memory lasts far longer.
+If you forget a trigonometric formula, try starting from an addition formula. For instance, what do you get when the two angles in the sum are equal? Rebuilding the formula helps you remember how it works.
 
 ## Practice
 
-**A question to start with.** Which two familiar angles differ by the angle you need?
+**A question to start with.** Look at the table of special angles. Which angle could you subtract from another to get the one you need?
 
 :::exercise
 Find $\cos15^\circ$ and $\tan15^\circ$.
