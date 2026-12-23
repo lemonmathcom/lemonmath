@@ -11,9 +11,9 @@ minutes: 25
 - Đọc, vẽ và chọn được biểu đồ cột, biểu đồ hình quạt tròn, biểu đồ đoạn thẳng phù hợp với mục đích.
 :::
 
-Mỗi ngày bạn gặp rất nhiều con số: điểm kiểm tra, nhiệt độ, tiền điện, kết quả bình chọn. Muốn dùng chúng để quyết định điều gì đó, ta cần thu thập cho đúng, sắp xếp cho gọn rồi vẽ ra để nhìn thấy quy luật. Đó là ba việc của thống kê, và bài này gộp cả ba.
+Điểm kiểm tra, nhiệt độ ngoài trời, số tiền trên hóa đơn điện, kết quả bình chọn… Mỗi ngày bạn gặp rất nhiều dữ liệu. Khi cần đưa ra quyết định, bạn sẽ thu thập dữ liệu nào? Bạn sẽ sắp xếp và trình bày chúng ra sao để người khác dễ nhận ra quy luật?
 
-Giả sử nhà trường muốn mua dụng cụ cho câu lạc bộ thể thao và hỏi $40$ bạn lớp 8A: "Bạn thích môn nào nhất?". Một xấp phiếu trả lời chưa nói lên điều gì cả. Làm thế nào để biết nên mua dụng cụ cho môn nào trước?
+Trường bạn định mua dụng cụ cho câu lạc bộ thể thao. Nhà trường hỏi $40$ bạn lớp 8A xem mỗi bạn thích môn thể thao nào nhất. Nếu nhận được cả xấp phiếu trả lời, bạn sẽ làm gì để biết môn nào được nhiều bạn chọn nhất?
 
 ## Cùng khám phá
 
@@ -28,7 +28,7 @@ Mười hai phiếu đầu tiên ghi: Bóng đá, Cầu lông, Bóng đá, Bóng
 - **Trực tiếp:** tự quan sát, đo đạc, phỏng vấn hoặc phát phiếu hỏi, ví dụ đo chiều cao của các bạn trong lớp.
 - **Gián tiếp:** lấy từ nguồn đã có như sách, báo, trang web của cơ quan thống kê (ví dụ Tổng cục Thống kê).
 
-Dữ liệu chỉ có giá trị khi **hợp lí**: đúng đối tượng cần hỏi, đúng đơn vị và nằm trong khoảng có thể xảy ra. Điểm kiểm tra thang $10$ thì không thể là $12$.
+Bạn hãy kiểm tra xem dữ liệu có **hợp lí** không. Bạn đã hỏi đúng nhóm người chưa? Đơn vị đo có đúng không? Chẳng hạn, nếu bài kiểm tra được chấm theo thang điểm $10$ thì kết quả $12$ là điều không thể.
 
 :::example Chọn cách thu thập
 Nêu cách thu thập dữ liệu phù hợp cho từng vấn đề:
@@ -235,11 +235,11 @@ point: (6, 230) "230" below
 - Biểu đồ cột so sánh các nhóm, hình quạt tròn cho thấy tỉ lệ, đoạn thẳng cho thấy xu hướng theo thời gian.
 - Số đo cung của biểu đồ quạt tròn bằng tần số tương đối nhân $360^\circ$.
 
-Cách thu thập và phân loại dữ liệu quyết định kết quả có đáng tin hay không. Chọn đúng bảng hay biểu đồ cho từng loại dữ liệu là bước đầu để người đọc hiểu ngay điều bạn muốn nói.
+Trở lại với xấp phiếu của lớp, bạn có thể lập bảng để biết chính xác mỗi môn có bao nhiêu lượt chọn. Nếu muốn so sánh nhanh số lượt chọn giữa các môn, bạn hãy thử vẽ biểu đồ cột.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Dữ liệu nào cho biết số lượng và dữ liệu nào dùng để phân loại?
+**Gợi ý cho bài đầu.** Dữ liệu nào cho bạn biết có bao nhiêu hoặc đo được bao nhiêu? Dữ liệu nào chỉ cho biết một đối tượng thuộc nhóm nào?
 
 :::exercise
 Cho biết mỗi dữ liệu sau là định tính hay định lượng:

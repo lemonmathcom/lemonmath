@@ -11,9 +11,9 @@ minutes: 25
 - Read, draw and choose a suitable bar chart, pie chart or line graph for a given purpose.
 :::
 
-Every day you meet numbers: test marks, temperatures, electricity bills, poll results. To use them for a decision, we must collect them properly, organise them neatly and draw them so that patterns become visible. These are the three jobs of statistics, and this lesson covers all three.
+Think of your test marks, the temperature outside, the amount on an electricity bill or the results of a poll. You come across data every day. When you need to make a decision, which data will you collect? How will you organise and display them so that others can spot patterns?
 
-Suppose the school wants to buy equipment for a sports club and asks $40$ students in class 8A: "Which sport do you like best?". A pile of answer slips tells us nothing yet. How can we find out which sport to buy equipment for first?
+Your school plans to buy equipment for a sports club. It asks $40$ students in class 8A to name their favourite sport. If you were handed the pile of answers, how would you find out which sport got the most votes?
 
 ## Let's explore
 
@@ -28,7 +28,7 @@ Making a tally mark for each answer, we get: Football $5$ times, Badminton $3$ t
 - **Directly:** observing, measuring, interviewing or handing out a questionnaire yourself, for example measuring the heights of the students in your class.
 - **Indirectly:** taking data that already exist in books, newspapers or the website of a statistics office.
 
-Data are useful only if they are **reasonable**: from the right group of people, in the right units and within a range that is possible. A test mark out of $10$ cannot be $12$.
+Ask yourself whether the data are **reasonable**. Did you ask the right group of people? Are the units correct? For example, if a test is marked out of $10$, a score of $12$ is impossible.
 
 :::example Choosing a method of collection
 Suggest a suitable way to collect data for each question:
@@ -235,11 +235,11 @@ point: (6, 230) "230" below
 - A bar chart compares groups, a pie chart shows proportions, a line graph shows a trend over time.
 - The angle of a pie chart sector is the relative frequency times $360^\circ$.
 
-How data is collected and classified decides whether the results can be trusted. Choosing the right table or chart for each kind of data is the first step to making your point clear.
+Think back to the sports survey. A table tells you exactly how many votes each sport received. To compare the numbers of votes at a glance, try drawing a bar chart.
 
 ## Practice
 
-**A question to start with.** Which entries measure amounts and which describe categories?
+**A question to start with.** Which entries tell you how many or how much? Which ones simply tell you which category something belongs to?
 
 :::exercise
 State whether each kind of data is qualitative or quantitative:

@@ -11,7 +11,7 @@ minutes: 25
 - Recognise charts that can mislead (for example an axis that does not start at $0$).
 :::
 
-An advertisement says: "This quarter's sales are three times last quarter's!", with a chart in which one bar is three times as tall as the other. But the real figures are only $52$ million dong and $56$ million dong. Is the chart telling the truth, or is it fooling the eye? Drawing a chart is one skill; reading one with a clear head is another, and that is what this lesson trains.
+An advert claims that sales this quarter are three times those of last quarter. One bar on the chart really is three times as tall as the other. Yet the sales figures are $52$ million dong and $56$ million dong. Look at the number at the foot of the vertical axis. Why do the bars look so different in height?
 
 ## Let's explore
 
@@ -37,7 +37,7 @@ The line labelled A is shop A and the line labelled B is shop B. Shop A rises st
 
 ## Reading and comparing data
 
-When you meet a chart, follow these steps.
+Before you compare the bars or points on a chart, work through the following checks.
 
 :::note Steps for analysing a chart
 1. Read the **title**, the **units**, and check where the **axis** starts.
@@ -214,11 +214,11 @@ So the electricity use fell by about $20.7\%$.
 - A vertical axis that does not start at $0$ makes differences look bigger than they are.
 - Conclusions should rest only on what the data show.
 
-A chart can tell quite different stories depending on how you read its scale and where the axis starts. Before drawing a conclusion, read the title, units and axes, and only then compare the numbers.
+Look again at the sales chart. If the vertical axis starts at a value other than zero, the ratio of the bar heights may differ from the ratio of the sales figures. Check the units and the scale, then compare the actual values.
 
 ## Practice
 
-**A question to start with.** How many pupils does the whole circle represent?
+**A question to start with.** Each sector represents a group of pupils. How many pupils does the whole circle represent?
 
 :::exercise
 A pie chart shows how $150$ students chose a club: Football $40\%$, Music $30\%$, Art $20\%$, Chess $10\%$. Find the number of students in each club.

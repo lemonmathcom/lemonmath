@@ -11,7 +11,7 @@ minutes: 25
 - Nhận ra biểu đồ có thể gây hiểu lầm (ví dụ trục không bắt đầu từ $0$).
 :::
 
-Một quảng cáo viết: "Doanh thu quý này gấp ba lần quý trước!", kèm biểu đồ có một cột cao gấp ba cột kia. Nhưng con số thật chỉ là $52$ triệu đồng và $56$ triệu đồng. Biểu đồ nói thật hay đang đánh lừa mắt ta? Vẽ biểu đồ là một việc, đọc biểu đồ một cách tỉnh táo là việc khác, và đó là điều bài này rèn cho bạn.
+Một quảng cáo khẳng định “Doanh thu quý này gấp ba lần quý trước!” Trên biểu đồ, một cột đúng là cao gấp ba cột kia. Thế nhưng doanh thu hai quý lần lượt là $52$ triệu đồng và $56$ triệu đồng. Bạn thử nhìn vào số ghi ở chân trục đứng. Vì sao hai cột lại chênh nhau nhiều đến thế?
 
 ## Cùng khám phá
 
@@ -37,7 +37,7 @@ label: (5.3, 30) "B"
 
 ## Đọc và so sánh số liệu
 
-Khi gặp một biểu đồ, bạn nên đi theo các bước sau.
+Trước khi so sánh các cột hay các điểm trên biểu đồ, bạn hãy lần lượt kiểm tra những thông tin sau.
 
 :::note Các bước phân tích biểu đồ
 1. Đọc **tiêu đề**, **đơn vị** và xem **trục** bắt đầu từ đâu.
@@ -214,11 +214,11 @@ Vậy lượng điện giảm khoảng $20{,}7\%$.
 - Trục đứng không bắt đầu từ $0$ làm sự chênh lệch trông lớn hơn thực tế.
 - Kết luận chỉ nên dựa vào những gì số liệu cho thấy.
 
-Một biểu đồ có thể kể những câu chuyện khác nhau tùy cách ta đọc thang chia và gốc trục. Trước khi kết luận, bạn hãy đọc tiêu đề, đơn vị và trục, rồi mới so sánh các con số.
+Hãy nhìn lại biểu đồ doanh thu ở đầu bài. Nếu trục đứng bắt đầu từ một giá trị khác không, tỉ số chiều cao hai cột có thể khác tỉ số doanh thu. Bạn hãy đọc đơn vị và thang chia rồi so sánh các giá trị thực tế.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cả hình tròn đại diện cho bao nhiêu học sinh?
+**Gợi ý cho bài đầu.** Mỗi phần hình quạt biểu diễn một nhóm học sinh. Vậy cả hình tròn biểu diễn bao nhiêu học sinh?
 
 :::exercise
 Biểu đồ hình quạt tròn cho biết $150$ học sinh chọn câu lạc bộ: Bóng đá $40\%$, Âm nhạc $30\%$, Mỹ thuật $20\%$, Cờ vua $10\%$. Tính số học sinh của mỗi câu lạc bộ.
