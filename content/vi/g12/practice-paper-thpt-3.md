@@ -5,9 +5,9 @@ minutes: 90
 type: exam
 ---
 
-Đề này có $22$ câu, làm trong $90$ phút, chia thành ba phần. Phần I có $12$ câu nhiều phương án lựa chọn, mỗi câu $0{,}25$ điểm. Phần II có $4$ câu đúng sai, mỗi câu tối đa $1$ điểm. Phần III có $6$ câu trả lời ngắn, mỗi câu $0{,}5$ điểm. Đề này khó hơn đề số 1 và số 2: nhiều câu cần hai đến ba bước lập luận, nên đừng lo nếu có câu phải nghĩ lâu. Bạn hãy làm trên phiếu in trước và bấm giờ nghiêm túc, như trong phòng thi. Xong rồi mới nhập đáp án vào bên dưới để được chấm theo thang điểm $10$.
+Bạn có $22$ câu để làm trong $90$ phút. Phần I gồm $12$ câu trắc nghiệm nhiều phương án, mỗi câu $0{,}25$ điểm. Phần II có $4$ câu đúng sai, mỗi câu tối đa $1$ điểm. Phần III gồm $6$ câu trả lời ngắn, mỗi câu $0{,}5$ điểm. So với đề số 1 và số 2, đề này khó hơn vì nhiều câu cần hai đến ba bước lập luận. Nếu phải dừng lại suy nghĩ lâu hơn ở vài câu, bạn cứ bình tĩnh. Hãy in phiếu và bấm giờ như khi thi thật. Làm xong, bạn nhập đáp án bên dưới để xem điểm trên thang $10$.
 
-Ở phần trả lời ngắn, ghi riêng kết quả trước khi làm tròn. Khi dò bài, kiểm tra xem đề yêu cầu lấy đến hàng nào rồi so với số đã điền.
+Ở phần trả lời ngắn, hãy giữ lại kết quả chưa làm tròn trên giấy nháp. Khi dò bài, đọc lại xem đề yêu cầu làm tròn đến hàng nào rồi đối chiếu với đáp án bạn đã điền.
 
 :::quiz exam
 ::mc TH

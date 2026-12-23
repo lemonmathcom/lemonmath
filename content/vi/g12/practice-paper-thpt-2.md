@@ -5,9 +5,9 @@ minutes: 90
 type: exam
 ---
 
-Đề này cũng có ba phần như đề thi tốt nghiệp THPT: 12 câu trắc nghiệm nhiều phương án, 4 câu đúng sai và 6 câu trả lời ngắn, làm trong 90 phút. Phần I mỗi câu 0,25 điểm. Phần II mỗi câu tối đa 1 điểm, tính theo số ý đúng. Phần III mỗi câu 0,5 điểm. Bạn nên in phiếu và làm trên giấy trước, rồi nhập đáp án vào các ô dưới đây để được chấm trên thang điểm 10. Đề này khó hơn đề số 1 một chút, vì có nhiều câu vận dụng hơn. Những câu đó cần thời gian để nghĩ, nên bạn hãy dành khoảng 40 phút cho Phần III.
+Đề luyện này có ba phần theo cấu trúc đề thi tốt nghiệp THPT. Bạn sẽ làm 12 câu trắc nghiệm nhiều phương án, 4 câu đúng sai và 6 câu trả lời ngắn trong 90 phút. Mỗi câu Phần I được 0,25 điểm. Ở Phần II, mỗi câu được tối đa 1 điểm tuỳ theo số ý bạn trả lời đúng. Mỗi câu Phần III được 0,5 điểm. Hãy in phiếu, làm bài trên giấy rồi nhập đáp án bên dưới để xem kết quả trên thang điểm 10. So với đề số 1, đề này có nhiều câu vận dụng hơn nên bạn hãy dành khoảng 40 phút cho Phần III.
 
-Với câu đúng sai, ghi một lí do ngắn bên cạnh từng ý trên giấy nháp. Khi đối chiếu đáp án, xem có ý nào bạn chọn đúng mà chưa giải thích được không.
+Với mỗi ý đúng sai, hãy ghi ngắn gọn lí do bạn chọn đáp án đó. Khi dò bài, bạn thử tìm xem có ý nào mình chọn đúng nhưng vẫn chưa giải thích được không.
 
 :::quiz exam
 ::mc TH
