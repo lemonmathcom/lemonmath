@@ -1290,6 +1290,91 @@
    "grade": 0,
    "href": "",
    "title": "KIỂM TRA HỌC KÌ II MÔN TOÁN LỚP 8"
+  },
+  "rm2fgh": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA ĐÁNH GIÁ CUỐI HỌC KÌ II MÔN TOÁN LỚP 6"
+  },
+  "s2uxxe": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ I MÔN TOÁN 9"
+  },
+  "ybpn2v": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA HỌC KÌ II-NĂM HỌC 2025-2026 MÔN: TOÁN - LỚP 6 – TRƯỜNG THCS QUANG TRUNG"
+  },
+  "72n7jv": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA HỌC KỲ II MÔN TOÁN LỚP 7 - NĂM HỌC 2025 - 2026 – TRƯỜNG THCS LÊ HỒNG PHONG"
+  },
+  "pgh5zm": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA KÌ I - LỚP 6 – TRƯỜNG THCS ĐẠI ĐỒNG – ĐÔNG PHƯƠNG, HUYỆN KIẾN THỤY"
+  },
+  "qqe2dm": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CHẤT LƯỢNG CUỐI KÌ I MÔN TOÁN 6 NĂM HỌC 2025 - 2026 – Trường THCS Lê Hồng Phong, TP Ninh Bình"
+  },
+  "5ok2qo": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ 1 NĂM HỌC 2025-2026 MÔN: TOÁN – LỚP 8 (KNTT) – TRƯỜNG THCS"
+  },
+  "ivarzl": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA KỲ I Môn Toán - khối 6 – TRƯỜNG THCS LONG PHƯỚC"
+  },
+  "nuziq5": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA, ĐÁNH GIÁ GIỮA KÌ I - TOÁN 6 – Trường THCS Vấn Sơn"
+  },
+  "o7eh52": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề kiểm tra cuối kì I năm học 2025-2026 môn Toán lớp 6 trường THCS Đại Đồng - Đông Phương"
+  },
+  "mwyaxr": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ I MÔN TOÁN 7 – TRƯỜNG THCS"
+  },
+  "nivaru": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II MÔN TOÁN 7 - TRƯỜNG THCS NGUYỄN VĂN TIẾT"
+  },
+  "r4sekj": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KỲ I NĂM HỌC 2025–2026 Môn: TOÁN 7 – TRƯỜNG THCS LONG PHƯỚC"
+  },
+  "tiectz": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA CUỐI KÌ I NĂM HỌC 2025-2026 MÔN: TOÁN - LỚP 7 – UBND HUYỆN CHỢ GẠO TRƯỜNG THCS TT CHỢ GẠO"
+  },
+  "ndonvu": {
+   "grade": 0,
+   "href": "",
+   "title": "ĐỀ KIỂM TRA GIỮA HỌC KÌ II – TOÁN 6"
+  },
+  "z2ofju": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ I MÔN TOÁN 8 NĂM HỌC 2025-2026 – TRƯỜNG TIỂU HỌC, THCS VÀ THPT HỒNG ĐỨC"
+  },
+  "ppqm77": {
+   "grade": 0,
+   "href": "",
+   "title": "Đề thi học kì 1 môn Toán năm học 2025-2026 - Trường THCS Nhân Hòa – Trường THCS Nhân Hòa, Phường Mỹ Hào"
   }
  },
  "questions": [
@@ -86486,6 +86571,447 @@
    ],
    "answer": "A",
    "solution": "Câu cảm thán \"Trời hôm nay đẹp quá\" không phải là một mệnh đề vì không có tính đúng sai.",
+   "variant": false
+  },
+  {
+   "code": "rm2fgh",
+   "anchor": "rm2fgh-004-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tính phần trăm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính 25% của 12 bằng",
+   "options": [
+    "6",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": "D",
+   "solution": "Ta có: 25% của 12 là $12 \\cdot 25\\% = 12 \\cdot \\dfrac{25}{100} = 12 \\cdot \\dfrac{1}{4} = 3$. Vậy đáp án đúng là 3.",
+   "variant": false
+  },
+  {
+   "code": "s2uxxe",
+   "anchor": "s2uxxe-014-03",
+   "type": "mc",
+   "title": "3",
+   "lesson": "g9/cube-roots",
+   "skill": "Căn bậc ba",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Căn bậc ba của 64 là",
+   "options": [
+    "16",
+    "4",
+    "1",
+    "-4"
+   ],
+   "answer": "B",
+   "solution": "Ta có $4^3 = 64$ nên căn bậc ba của 64 là 4.",
+   "variant": false
+  },
+  {
+   "code": "7yeoer",
+   "anchor": "7yeoer-009-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g6/writing-natural-numbers",
+   "skill": "Số La Mã",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số $4$ trong hệ La Mã là",
+   "options": [
+    "V",
+    "VI",
+    "IX",
+    "IV"
+   ],
+   "answer": "D",
+   "solution": "Ta có số $4$ trong hệ La Mã được viết là IV.",
+   "variant": false
+  },
+  {
+   "code": "azqyyo",
+   "anchor": "azqyyo-001-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số $-3$ là",
+   "options": [
+    "-1/3",
+    "1/3",
+    "-3",
+    "3"
+   ],
+   "answer": "D",
+   "solution": "Số đối của số $-3$ là $3$.",
+   "variant": false
+  },
+  {
+   "code": "ybpn2v",
+   "anchor": "ybpn2v-001-01",
+   "type": "mc",
+   "title": "Đề 1 - Câu 1",
+   "lesson": "g6/ratio-percentage-problems",
+   "skill": "Tính phần trăm",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tính 40% của 60 bằng:",
+   "options": [
+    "150",
+    "1,5",
+    "2,4",
+    "24"
+   ],
+   "answer": "D",
+   "solution": "Ta có: 40% của 60 là $60 \\cdot 40\\% = 60 \\cdot 0{,}4 = 24$. Vậy đáp án đúng là 24.",
+   "variant": false
+  },
+  {
+   "code": "72n7jv",
+   "anchor": "72n7jv-007-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/g7-add-subtract-polynomials",
+   "skill": "Cộng trừ đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Kết quả của $9x - 5x$ là:",
+   "options": [
+    "45x",
+    "4",
+    "14x",
+    "4x"
+   ],
+   "answer": "D",
+   "solution": "$9x - 5x = (9-5)x = 4x$.",
+   "variant": false
+  },
+  {
+   "code": "pgh5zm",
+   "anchor": "pgh5zm-008-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Phép chia có dư",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số dư của phép chia 47 : 3 là:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "C",
+   "solution": "$47=3\\cdot15+2$ và $0\\le2<3$ nên số dư là $2$.",
+   "variant": false
+  },
+  {
+   "code": "qqe2dm",
+   "anchor": "qqe2dm-005-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số đối của một số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của $2026$ là",
+   "options": [
+    "-2026",
+    "2026",
+    "0",
+    "2025"
+   ],
+   "answer": "A",
+   "solution": "Số đối của số $2026$ là $-2026$.\nVậy chọn phương án A.",
+   "variant": false
+  },
+  {
+   "code": "5ok2qo",
+   "anchor": "5ok2qo-007-02",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/monomials",
+   "skill": "Bậc của đơn thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bậc của đơn thức $5x^2y^3z$ là?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "D",
+   "solution": "Đơn thức $5x^2y^3z$ có số mũ của biến $x$ là $2$, của biến $y$ là $3$, của biến $z$ là $1$. Tổng số mũ là $2 + 3 + 1 = 6$. Vậy bậc của đơn thức là $6$.",
+   "variant": false
+  },
+  {
+   "code": "ivarzl",
+   "anchor": "ivarzl-001-03",
+   "type": "mc",
+   "title": "Câu 3",
+   "lesson": "g6/add-subtract-natural-numbers",
+   "skill": "Tìm x",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $x$, biết $x + 20 = 42$.",
+   "options": [
+    "22",
+    "62",
+    "2",
+    "18"
+   ],
+   "answer": "A",
+   "solution": "Ta có $x + 20 = 42$, suy ra $x = 42 - 20 = 22$. Vậy chọn A.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g6/highest-common-factor",
+   "skill": "Ước của một số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây là ước của 36?",
+   "options": [
+    "0",
+    "6",
+    "14",
+    "48"
+   ],
+   "answer": "B",
+   "solution": "Ta có $36 : 6 = 6$, nên 6 là ước của 36.",
+   "variant": false
+  },
+  {
+   "code": "o7eh52",
+   "anchor": "o7eh52-004-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g6/set-of-integers",
+   "skill": "Số nguyên",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số $(-32)$ là:",
+   "options": [
+    "-23",
+    "32",
+    "23",
+    "-32"
+   ],
+   "answer": "B",
+   "solution": "Số đối của số $(-32)$ là $32$.",
+   "variant": false
+  },
+  {
+   "code": "mwyaxr",
+   "anchor": "mwyaxr-008-10",
+   "type": "mc",
+   "title": "Câu 10",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Tập hợp số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Tập hợp các số hữu tỉ kí hiệu là",
+   "options": [
+    "R",
+    "N*",
+    "Q",
+    "Z"
+   ],
+   "answer": "C",
+   "solution": "Tập hợp các số hữu tỉ kí hiệu là Q.",
+   "variant": false
+  },
+  {
+   "code": "nivaru",
+   "anchor": "nivaru-006-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g7/algebraic-expressions",
+   "skill": "Bậc của đa thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bậc của đa thức $2022 - y$ là:",
+   "options": [
+    "1",
+    "2",
+    "2022",
+    "3"
+   ],
+   "answer": "A",
+   "solution": "Đa thức $2022 - y$ có biến là $y$ với số mũ cao nhất là $1$ nên bậc của đa thức là $1$.\nVậy chọn phương án A.",
+   "variant": false
+  },
+  {
+   "code": "nuziq5",
+   "anchor": "nuziq5-003-08",
+   "type": "mc",
+   "title": "Câu 8",
+   "lesson": "g6/prime-numbers",
+   "skill": "Số nguyên tố",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số nào sau đây là số nguyên tố?",
+   "options": [
+    "37",
+    "27",
+    "1",
+    "0"
+   ],
+   "answer": "A",
+   "solution": "37 là số nguyên tố vì chỉ có ước là 1 và chính nó.",
+   "variant": false
+  },
+  {
+   "code": "r4sekj",
+   "anchor": "r4sekj-001-05",
+   "type": "mc",
+   "title": "Câu 5",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Nếu $\\sqrt{x} = 3$ thì $x$ bằng",
+   "options": [
+    "9",
+    "-9",
+    "3",
+    "-3"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\sqrt{x} = 3 \\Rightarrow x = 3^2 = 9$.",
+   "variant": false
+  },
+  {
+   "code": "tiectz",
+   "anchor": "tiectz-004-07",
+   "type": "mc",
+   "title": "Câu 7",
+   "lesson": "g7/recurring-decimals",
+   "skill": "Căn bậc hai",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Căn bậc hai số học của 64 là:",
+   "options": [
+    "-8",
+    "64",
+    "8",
+    "-64"
+   ],
+   "answer": "C",
+   "solution": "Căn bậc hai số học của 64 là $\\sqrt{64} = 8$.",
+   "variant": false
+  },
+  {
+   "code": "ndonvu",
+   "anchor": "ndonvu-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g6/decimal-numbers",
+   "skill": "Số đối",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Số đối của số $-25,3$ là",
+   "options": [
+    "25,3",
+    "-3,52",
+    "0",
+    "3,52"
+   ],
+   "answer": "A",
+   "solution": "Số đối của $-25,3$ là $25,3$.",
+   "variant": false
+  },
+  {
+   "code": "z2ofju",
+   "anchor": "z2ofju-004-04",
+   "type": "mc",
+   "title": "Câu 2",
+   "lesson": "g8/monomials",
+   "skill": "Bậc của đơn thức",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Bậc của đơn thức $(-2x^4)3x^4y$ là",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "5"
+   ],
+   "answer": "C",
+   "solution": "Ta có: $(-2x^4)3x^4y = -6x^8y$. Bậc của đơn thức là tổng số mũ của các biến: $8+1=9$.",
+   "variant": false
+  },
+  {
+   "code": "ppqm77",
+   "anchor": "ppqm77-001-12",
+   "type": "mc",
+   "title": "Câu 12",
+   "lesson": "g7/set-of-rational-numbers",
+   "skill": "Biểu diễn số hữu tỉ",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các số hữu tỉ sau số nào biểu diễn số hữu tỉ $\\dfrac{-2}{3}$?",
+   "options": [
+    "$\\dfrac{-8}{12}$",
+    "$\\dfrac{10}{15}$",
+    "$\\dfrac{-4}{9}$",
+    "$\\dfrac{-20}{15}$"
+   ],
+   "answer": "A",
+   "solution": "Ta có $\\dfrac{-2}{3} = \\dfrac{-2 \\cdot 4}{3 \\cdot 4} = \\dfrac{-8}{12}$.",
+   "variant": false
+  },
+  {
+   "code": "bhyp5g",
+   "anchor": "bhyp5g-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/linear-inequality-two-variables",
+   "skill": "Bất phương trình bậc nhất hai ẩn",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+   "options": [
+    "$2\\sqrt{x}+3y < 5$",
+    "$x-y\\sqrt{2} \\le 3$",
+    "$\\dfrac{3}{x}+y \\ge 1$",
+    "$2x^2-y > 1$"
+   ],
+   "answer": "B",
+   "solution": "Bất phương trình $x-y\\sqrt{2}\\le 3$ có dạng $ax+by\\le c$ với $a=1$, $b=-\\sqrt{2}$ và $c=3$.",
    "variant": false
   }
  ]
