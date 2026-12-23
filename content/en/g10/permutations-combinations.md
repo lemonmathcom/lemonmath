@@ -19,7 +19,7 @@ It is $435$. Each student shakes $29$ hands, but $30\cdot 29$ counts every hands
 
 The school maths club has $6$ members. At the end of the year the club must do three things: line up all $6$ members for a photo; elect $3$ members as president, vice-president and treasurer; and send $3$ members to a competition. Can the three tasks be done in the same number of ways?
 
-At first glance the three tasks look alike: each one picks some members and puts them somewhere. But think a little more carefully. In the photo, who stands at the front of the row makes a difference. In the election, who is president and who is treasurer also makes a difference. When we send a team to the competition, though, three people simply go together, and nobody comes before anybody else. The difference is **order**. Once you can see whether order matters, you can pick the right formula and count quickly without listing everything.
+Swap two people in the row and you get a different photo. Swap the president and the treasurer and you get a different election result. But swap two names on the list for the competition and the team stays the same. When does **order** give you a new outcome?
 
 ## Ordered or unordered?
 
@@ -28,7 +28,7 @@ Let us start with an experiment small enough to list in full: there are $4$ stud
 - If we choose **a class monitor and a deputy**, then "$A$ monitor, $B$ deputy" differs from "$B$ monitor, $A$ deputy". Listing: $AB, BA, AC, CA, AD, DA, BC, CB, BD, DB, CD, DC$, that is $4\cdot3=12$ ways.
 - If we only choose **two students to clean the classroom**, then $AB$ and $BA$ are the same. Each pair appears twice in the list above, so only $12\div2=6$ ways are left: $\{A, B\}$, $\{A, C\}$, $\{A, D\}$, $\{B, C\}$, $\{B, D\}$, $\{C, D\}$.
 
-Both times we choose $2$ out of $4$, yet one count gives $12$ and the other gives $6$. The only reason is that order means something the first time and nothing the second time. These two kinds of counting turn up all the time, so we give each one a name.
+Both times you choose $2$ members from $4$. Why do you get $12$ outcomes the first time and only $6$ the second? Try swapping the two people you picked. The first time you get a different result. The second time you still have the same pair.
 
 ## Permutations
 
@@ -175,11 +175,11 @@ So there are $240$ ways with An and Binh next to each other and $480$ ways with 
 - Test: does swapping two chosen objects change the result? Yes: arrangements; no: combinations.
 - "Together": tie into a block and multiply by the orders inside the block; "apart": count the complement.
 
-Back to the $6$-member club from the start: the photo can be taken in $720$ ways, the election can go $120$ ways, and the competition team can be chosen in only $20$ ways. Same six people, yet the numbers are far apart, only because of whether order matters. Before every counting problem, stop and ask that question before you write a formula.
+For the $6$ club members, there are $720$ ways to line up for the photo, $120$ ways to fill the committee posts and $20$ ways to choose the competition team. Before you choose a formula, ask two questions. How many people do you need? Does swapping two of them change the outcome?
 
 ## Practice
 
-**A question to start with.** Which factorials can you cancel against each other?
+**A question to start with.** Can you write the larger factorial as a product that includes the smaller one? Which factors cancel?
 
 :::exercise
 Compute $7!$, $P(8, 3)$ and $\binom{9}{2}$.

@@ -19,7 +19,7 @@ Khoảng $1{,}105$ triệu đồng, vì $(1{,}01)^{10}\approx 1{,}1046$. Khai tr
 
 Bạn Minh gửi tiết kiệm $20$ triệu đồng với lãi suất $5\%$ một năm, lãi được nhập vào gốc sau mỗi năm. Sau $4$ năm, số tiền là $20\cdot1{,}05^4$ triệu đồng. Không có máy tính, làm sao tính $1{,}05^4$ nhanh và chính xác? Và nếu chỉ cần biết số tiền khoảng bao nhiêu triệu, có cách nào ước lượng gọn hơn không?
 
-Mẹo đầu tiên là tách số khó thành tổng của hai số dễ: $1{,}05^4=(1+0{,}05)^4$. Câu hỏi bây giờ thành: nhân $(a+b)$ với chính nó bốn lần thì được gì? Nhân tay thì dài và dễ sót. May là các hệ số trong kết quả không hề ngẫu nhiên; chúng chính là những con số bạn đã gặp khi đếm ở bài [Hoán vị, chỉnh hợp và tổ hợp](lesson:permutations-combinations). Hiểu được vì sao, bạn sẽ viết ra khai triển gần như không cần nháp.
+Ta thử tách số cần tính thành hai phần quen thuộc hơn bằng cách viết $1{,}05^4=(1+0{,}05)^4$. Vậy khi nhân bốn thừa số đều bằng $(a+b)$, làm thế nào để không bỏ sót số hạng nào? Bạn sẽ gặp lại các hệ số quen thuộc từ bài [Hoán vị, chỉnh hợp và tổ hợp](lesson:permutations-combinations). Ta cùng xem mỗi hệ số đang đếm điều gì.
 
 ## Hệ số đến từ đâu?
 
@@ -36,7 +36,7 @@ Gom các số hạng giống nhau, ta được đúng hằng đẳng thức quen
 
 $$(a+b)^3=a^3+3a^2b+3ab^2+b^3.$$
 
-Bạn nhìn cột cuối của bảng: hệ số $3$ trước $a^2b$ không phải tự nhiên mà có. Nó đếm số cách chọn ra một ngoặc để lấy $b$. Nói chung, hệ số của $a^{3-k}b^k$ là số cách chọn $k$ ngoặc (trong $3$ ngoặc) để lấy $b$, tức $C_3^k$. Lập luận này chẳng dùng gì riêng cho số $3$, nên nó đúng với mọi số mũ.
+Nhìn vào cột cuối, bạn có nhận ra vì sao hệ số của số hạng này là $3$ không? Muốn có $a^2b$, ta phải chọn một ngoặc để lấy $b$. Tương tự, hệ số của $a^{3-k}b^k$ đếm số cách chọn $k$ ngoặc trong $3$ ngoặc để lấy $b$, tức là $C_3^k$. Thay $3$ bằng một số nguyên dương khác, cách đếm vẫn như vậy.
 
 ## Công thức khai triển với $n=4$ và $n=5$
 
@@ -180,11 +180,11 @@ Mấy chỗ dưới đây rất hay gặp trong bài kiểm tra. Đọc kĩ mộ
 - Tìm một hệ số: viết $C_n^ka^{n-k}b^k$, gom số mũ của $x$, chọn $k$.
 - Tổng các hệ số: thay $x=1$. Tính gần đúng $(1+h)^n$ với $h$ nhỏ: dùng vài số hạng đầu.
 
-Câu hỏi đầu bài về $1{,}05^4$ hoá ra không cần máy tính: chỉ cần nhớ rằng mỗi hệ số đếm số cách chọn ngoặc, rồi cộng vài số hạng là đủ. Nếu quên công thức, bạn cứ vẽ lại tam giác Pascal; nó luôn ở đó để giúp bạn.
+Để tính $1{,}05^4$ ở đầu bài, ta chỉ cần xác định các hệ số rồi cộng các số hạng của khai triển. Nếu quên công thức, bạn hãy thử vẽ lại tam giác Pascal. Mỗi hệ số cho biết có bao nhiêu cách chọn ngoặc để tạo ra số hạng tương ứng.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Số mũ của biến giảm thế nào qua các số hạng liên tiếp?
+**Gợi ý cho bài đầu.** Từ một số hạng sang số hạng kế tiếp, số mũ của biến giảm bao nhiêu?
 
 :::exercise
 Khai triển $(x+1)^5$.

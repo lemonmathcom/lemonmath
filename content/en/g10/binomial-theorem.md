@@ -19,7 +19,7 @@ About $1.105$ million đồng, since $(1.01)^{10}\approx 1.1046$. The binomial t
 
 Minh puts $20$ million dong into a savings account at $5\%$ interest a year, and the interest is added to the balance at the end of each year. After $4$ years he has $20\cdot1.05^4$ million dong. Without a calculator, how can we compute $1.05^4$ quickly and exactly? And if we only need to know roughly how many million he has, is there a shorter way to estimate it?
 
-The first trick is to split the awkward number into two easy ones: $1.05^4=(1+0.05)^4$. Now the question is: what do you get when you multiply $(a+b)$ by itself four times? Doing it by hand is long, and it is easy to drop a term. Luckily the coefficients in the answer are not random at all; they are the very numbers you met when counting in [Permutations, arrangements and combinations](lesson:permutations-combinations). Once you see why, you can write the expansion almost without working.
+Start by writing $1.05^4=(1+0.05)^4$. When you multiply four factors, each equal to $(a+b)$, how can you keep track of every term? The coefficients come from the counting you did in [Permutations, arrangements and combinations](lesson:permutations-combinations). Let’s see what each coefficient counts.
 
 ## Where do the coefficients come from?
 
@@ -36,7 +36,7 @@ Collecting like terms gives exactly the familiar identity:
 
 $$(a+b)^3=a^3+3a^2b+3ab^2+b^3.$$
 
-Look at the last column of the table: the $3$ in front of $a^2b$ did not appear by chance. It counts the ways to pick one bracket to give $b$. In general, the coefficient of $a^{3-k}b^k$ is the number of ways to choose $k$ of the $3$ brackets to give $b$, that is $\binom{3}{k}$. Nothing in this argument depends on the number $3$, so it works for any exponent.
+Look at the last column. Why is the coefficient $3$? To get $a^2b$, you choose one bracket to supply $b$. In the same way, the coefficient of $a^{3-k}b^k$ counts the ways to choose $k$ of the $3$ brackets to supply $b$. That gives $\binom{3}{k}$. Replace $3$ with any other positive integer and the same reasoning works.
 
 ## The expansion for $n=4$ and $n=5$
 
@@ -180,11 +180,11 @@ These slips turn up in tests again and again. Read them carefully once, and you 
 - One coefficient: write $\binom{n}{k}a^{n-k}b^k$, collect the powers of $x$, choose $k$.
 - Sum of coefficients: put $x=1$. Approximating $(1+h)^n$ for small $h$: use the first few terms.
 
-The question about $1.05^4$ at the start turns out not to need a calculator: remember that each coefficient counts ways of choosing brackets, add a few terms, and you are done. If you forget the formula, just draw Pascal's triangle again; it is always there to help.
+To calculate $1.05^4$, find the coefficients and add the terms of the expansion. If the formula slips your mind, sketch Pascal’s triangle. Each coefficient counts the ways to choose brackets that produce the corresponding term.
 
 ## Practice
 
-**A question to start with.** How does the power of the variable fall from term to term?
+**A question to start with.** By how much does the exponent of the variable decrease from one term to the next?
 
 :::exercise
 Expand $(x+1)^5$.

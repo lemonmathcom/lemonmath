@@ -19,7 +19,7 @@ About $17$ minutes. Each dial has $10$ choices, so three dials give $10\cdot 10\
 
 The school library gives each reader a card code made of one letter from the five letters $A, B, C, D, E$, followed by three digits. The library has $4\,800$ readers. Are there enough codes for every reader to get a different one? And what if the three digits in a code must be different?
 
-You could try writing the codes out: $A000$, $A001$, $A002$, … After a few dozen your hand is tired, and it is easy to miss some. A smarter way is to look at *how* a code is made: choose the letter first, then each digit in turn. The **counting rules** in this lesson let us count along that structure without listing anything. Later on, permutations, combinations and probability all stand on these two small rules.
+Try listing the codes in order, starting with $A000$, $A001$, $A002$, … How will you know you have not missed one? Look at *how* you build a code. First you choose a letter, then you choose each digit in turn. The **counting rules** below let you count those choices without making a list. You will use both rules again in permutations, combinations and probability.
 
 ## The addition rule
 
@@ -66,7 +66,7 @@ segment J J2
 segment J J3
 :::
 
-Count the ends of the branches on the right: $3+3=6$. Notice that every drink opens exactly the same $3$ branches, so instead of adding $3$ twice we can write $2\cdot3=6$. That is where the multiplication comes from.
+Count the branch tips on the right. Do you get $3+3=6$ choices? Each drink leads to exactly $3$ branches. Instead of adding $3$ twice, we can write $2\cdot3=6$.
 
 :::definition Multiplication rule
 If a task is done in **successive steps**, step 1 in $n_1$ ways, then for each of those step 2 in $n_2$ ways, ..., step $k$ in $n_k$ ways, then the whole task can be done in
@@ -204,11 +204,11 @@ print(count, even)   # 100 52
 - With restrictions: fill the most restricted position first (first digit not $0$, last digit even, ...), and split into cases when the number of ways changes.
 - **Complementary counting**: ways that satisfy the condition $=$ all ways $-$ ways that fail. Ideal for "at least one".
 
-Think back to the library: without writing a single code, one multiplication $5\cdot10\cdot10\cdot10$ told us whether there were enough. That is the power of counting by structure. When you start a problem, ask yourself "is it *or*, or is it *then*?" first, and the rest becomes much easier.
+For the library codes, each factor in $5\cdot10\cdot10\cdot10$ represents one step in building a code. Before you calculate, ask yourself whether you choose this option *or* that one, or make one choice and *then* another.
 
 ## Practice
 
-**A question to start with.** After picking a main course, how many categories remain?
+**A question to start with.** Once you have picked a main course, which other categories do you still need to choose from? List them before you count.
 
 :::exercise
 The canteen offers $4$ main dishes, $3$ soups and $2$ desserts. A meal is one main dish, one soup and one dessert. How many different meals are there?
