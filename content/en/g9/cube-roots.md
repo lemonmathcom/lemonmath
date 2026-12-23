@@ -10,9 +10,9 @@ minutes: 20
 - Recognise cube-root expressions and use $\sqrt[3]{A^3}=A$ to evaluate and simplify.
 :::
 
-A big Rubik's-style cube is built from $27$ identical small cubes. How many small cubes lie along each edge? Here is a second question. A gift box in the shape of a cube has a volume of $2$ litres, that is $2000$ cm³. How long is each edge, in centimetres?
+Picture a large cube built from $27$ identical small cubes, like a Rubik's cube. How many small cubes fit along each edge? Now imagine a cube-shaped gift box with a volume of $2$ litres, or $2000$ cm³. How long is each edge in centimetres?
 
-The first question is easy: $3\cdot3\cdot3=27$, so each edge has $3$ small cubes. The second is harder. We need a number whose **cube** is $2000$. That number is called a cube root, and this lesson shows how to find it.
+For the first puzzle, you may have spotted that $3\cdot3\cdot3=27$, so there are $3$ small cubes along each edge. For the gift box, we need a number whose **cube** is $2000$. How could you find it if you cannot see the answer straight away? This is where cube roots come in.
 
 :::diagram A cube with edge $a$ and volume $a^3$
 alt: A cube drawn in oblique projection with the hidden edges dashed and one bottom edge labelled a
@@ -46,7 +46,7 @@ segment D D' dashed
 |---|---|---|---|---|---|---|---|
 | $x^3$ | $-27$ | $-8$ | $-1$ | $0$ | $1$ | $8$ | $27$ |
 
-Look at the bottom row of the table. Unlike a square, the cube of a negative number stays negative. Each value in the bottom row appears exactly once. For example, only one number cubes to $-8$, namely $-2$. That is why negative numbers can have a cube root too.
+Look at the bottom row of the table. Squaring a negative number gives a positive result, but cubing it keeps the minus sign. Each value in the bottom row appears just once. For instance, which number has a cube of $-8$? Only $-2$ does. Negative numbers have cube roots too.
 
 :::definition Cube root
 The **cube root** of a real number $a$ is the number $x$ with $x^3=a$.
@@ -56,7 +56,7 @@ Every real number $a$ has **exactly one** cube root, written $\sqrt[3]{a}$. The 
 From the definition: $\left(\sqrt[3]{a}\right)^3=a$ and $\sqrt[3]{a^3}=a$ for every real number $a$.
 :::
 
-Remember: the cube root of a positive number is positive, of a negative number is negative, and of $0$ is $0$. Also, $\sqrt[3]{-a}=-\sqrt[3]{a}$, so to find the cube root of a negative number, find the cube root of its opposite and change the sign.
+A positive number has a positive cube root, a negative number has a negative cube root, and the cube root of $0$ is $0$. The identity $\sqrt[3]{-a}=-\sqrt[3]{a}$ gives you a shortcut. To find the cube root of a negative number, take the cube root of its opposite and change the sign of the result.
 
 :::example Finding cube roots
 Find: a) $\sqrt[3]{64}$; b) $\sqrt[3]{-125}$; c) $\sqrt[3]{0.008}$; d) $\sqrt[3]{-\dfrac{8}{27}}$.
@@ -163,13 +163,13 @@ So the edge of the tank is $1.2$ m.
 - $a<b\iff\sqrt[3]{a}<\sqrt[3]{b}$; to compare, write both as cube roots or compare their cubes.
 - $\sqrt[3]{A}$ is defined whenever $A$ is; $\sqrt[3]{A^3}=A$ (no absolute value).
 - A cube of volume $V$ has edge $\sqrt[3]{V}$.
-Back to the opening question: the edge of the gift box is the cube root of its volume, and a calculator gives the number. Remember one thing: a cube root does not need the number under the sign to be positive, so there is no absolute value. Do a few practice exercises to make it stick.
+To find the edge length of the gift box, take the cube root of its volume. If you use a calculator, try cubing your rounded answer and comparing the result with the original volume.
 
-Unlike square roots, every real number has exactly one cube root, including negative numbers. That makes working with and comparing cube roots gentler than you might expect.
+Every real number has exactly one real cube root. When you cube a number and then take the cube root, you get the original number back, even when it is negative.
 
 ## Practice
 
-**A question to start with.** Which positive integer has the first number as its cube?
+**A question to start with.** Try cubing positive integers in increasing order. Which one gives the first number under a cube root sign?
 
 :::exercise
 Calculate:

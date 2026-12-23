@@ -10,9 +10,9 @@ minutes: 20
 - Nhận biết căn thức bậc ba, dùng $\sqrt[3]{A^3}=A$ để tính và rút gọn.
 :::
 
-Một khối Rubik lớn được ghép từ $27$ khối lập phương nhỏ giống nhau. Mỗi cạnh của khối lớn có mấy khối nhỏ? Còn đây là câu hỏi thứ hai. Một hộp quà hình lập phương có thể tích $2$ lít, tức $2000$ cm³. Cạnh hộp dài bao nhiêu xăng-ti-mét?
+Bạn hãy hình dung một khối Rubik ghép từ $27$ khối lập phương nhỏ giống nhau. Dọc theo mỗi cạnh của khối lớn có mấy khối nhỏ? Bây giờ, cũng với hình lập phương, thử xét một hộp quà có thể tích $2$ lít, tức $2000$ cm³. Mỗi cạnh của hộp dài bao nhiêu xăng-ti-mét?
 
-Câu hỏi thứ nhất $3\cdot3\cdot3=27$, nên mỗi cạnh có $3$ khối. Câu hỏi thứ hai khó hơn vì ta cần một số mà khi **lập phương** lên thì bằng $2000$. Số đó có tên là căn bậc ba, và bài học sẽ cho ta cách tìm nó.
+Ở câu đầu, bạn có thể nhẩm ngay $3\cdot3\cdot3=27$, nên mỗi cạnh có $3$ khối nhỏ. Với hộp quà, ta cũng cần tìm một số mà khi **lập phương** lên thì bằng $2000$. Nếu chưa nhẩm ra, bạn sẽ tìm số ấy bằng cách nào? Đó là lúc ta cần đến căn bậc ba.
 
 :::diagram Hình lập phương cạnh $a$, thể tích $a^3$
 alt: Hình lập phương vẽ theo phép chiếu song song, các cạnh khuất vẽ nét đứt, một cạnh đáy ghi là a
@@ -46,7 +46,7 @@ segment D D' dashed
 |---|---|---|---|---|---|---|---|
 | $x^3$ | $-27$ | $-8$ | $-1$ | $0$ | $1$ | $8$ | $27$ |
 
-Hãy nhìn hàng dưới của bảng. Khác với bình phương, lập phương của một số âm vẫn là số âm. Mỗi giá trị trong hàng dưới chỉ xuất hiện đúng một lần. Chẳng hạn, chỉ có một số mà lập phương bằng $-8$, đó là $-2$. Chính điều này cho phép ta nói về căn bậc ba của cả số âm.
+Bạn hãy nhìn hàng dưới của bảng. Khi bình phương một số âm, ta được số dương. Còn khi lập phương, kết quả vẫn âm. Mỗi giá trị ở hàng dưới chỉ xuất hiện một lần. Chẳng hạn, bạn thử tìm xem số nào có lập phương bằng $-8$. Chỉ có $-2$. Như vậy, số âm cũng có căn bậc ba.
 
 :::definition Căn bậc ba
 **Căn bậc ba** của số thực $a$ là số $x$ sao cho $x^3=a$.
@@ -56,7 +56,7 @@ Mỗi số thực $a$ có **đúng một** căn bậc ba, kí hiệu là $\sqrt[
 Từ định nghĩa: $\left(\sqrt[3]{a}\right)^3=a$ và $\sqrt[3]{a^3}=a$ với mọi số thực $a$.
 :::
 
-Bạn nên nhớ căn bậc ba của số dương là số dương, của số âm là số âm, của $0$ là $0$. Hơn nữa $\sqrt[3]{-a}=-\sqrt[3]{a}$, nghĩa là muốn tìm căn bậc ba của một số âm, ta tìm căn bậc ba của số đối của nó rồi đổi dấu.
+Căn bậc ba của số dương là số dương, của số âm là số âm, còn căn bậc ba của $0$ là $0$. Hệ thức $\sqrt[3]{-a}=-\sqrt[3]{a}$ cho bạn một cách nhẩm nhanh. Với một số âm, hãy tìm căn bậc ba của số đối của nó rồi đổi dấu kết quả.
 
 :::example Tìm căn bậc ba
 Tìm: a) $\sqrt[3]{64}$; b) $\sqrt[3]{-125}$; c) $\sqrt[3]{0{,}008}$; d) $\sqrt[3]{-\dfrac{8}{27}}$.
@@ -163,13 +163,13 @@ Vậy cạnh bể dài $1{,}2$ m.
 - $a<b\iff\sqrt[3]{a}<\sqrt[3]{b}$; để so sánh, đưa về cùng dạng căn bậc ba hoặc so sánh lập phương.
 - $\sqrt[3]{A}$ xác định khi $A$ xác định; $\sqrt[3]{A^3}=A$ (không có giá trị tuyệt đối).
 - Hình lập phương thể tích $V$ có cạnh $\sqrt[3]{V}$.
-Quay lại câu hỏi đầu bài: cạnh của hộp quà chính là căn bậc ba của thể tích, và máy tính cho ta con số cụ thể. Chỉ cần nhớ một điều: căn bậc ba không đòi số dưới dấu căn phải dương, nên không có giá trị tuyệt đối. Làm vài bài luyện tập để chắc tay nhé.
+Trở lại hộp quà, bạn chỉ cần lấy căn bậc ba của thể tích để tìm độ dài cạnh hộp. Nếu dùng máy tính, bạn có thể kiểm tra kết quả gần đúng bằng cách lập phương số vừa tìm rồi so với thể tích ban đầu.
 
-Khác với căn bậc hai, mọi số thực đều có đúng một căn bậc ba, kể cả số âm. Điều ấy làm cho việc tính và so sánh căn bậc ba nhẹ nhàng hơn bạn tưởng.
+Mỗi số thực đều có đúng một căn bậc ba. Khi lấy căn bậc ba của lập phương một số, bạn sẽ nhận lại chính số ban đầu, kể cả khi số ấy âm.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Số nguyên dương nào khi lập phương cho số đầu tiên?
+**Gợi ý cho bài đầu.** Bạn thử nhẩm lập phương của các số nguyên dương lần lượt từ nhỏ đến lớn. Số nào cho kết quả bằng số đầu tiên dưới dấu căn?
 
 :::exercise
 Tính:
