@@ -1568,7 +1568,7 @@ function localNote(lang, body) {
   return notes.length ? '<p class="local-note">🌏 ' + notes.map(esc).join(' ') + '</p>\n' : '';
 }
 function lessonPage(lang, ls) {
-  const hasLab = !ls.grade.exam;
+  const hasLab = !ls.grade.exam && labs.has(ls.id);
   const T = UI[lang], d = lessonDir(lang, ls), alt = lessonDir(other(lang), ls), ch = ls.chapter, g = ls.grade;
   const C = ls.content[lang], r = C.rendered, meta = C.meta;
   const inGrade = lessons.filter((x) => x.grade === g);
@@ -1614,7 +1614,7 @@ function lessonPage(lang, ls) {
     (onQuiz.length && quizCount ? '<template id="on-them"><p class="on-them"><b>' + esc(ON_THEM[lang].label) + '</b> ' + onQuiz.join(' ') + '</p></template>\n' : '');
   const body = '<article class="lesson' + (young ? ' lesson-young' : '') + '"' + (g.exam ? '' : ' data-grade="' + g.n + '"') + (meta.textlang ? '' : ' data-pagefind-body') + '>\n<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + link(homeDir(lang)) + '">' + esc(T.home) + '</a><span aria-hidden="true">›</span><a href="' + link(gradeDir(lang, g)) + '">' + esc(gName(lang, g)) + '</a><span aria-hidden="true">›</span><a href="' + link(chapterDir(lang, ch)) + '">' + esc(T.chapterN(ch.number) + ': ' + ch[lang]) + '</a></nav>\n' +
     '<h1' + (paperText ? ' class="paper-title paper-exam"' : '') + '>' + esc(meta.title) + '</h1>' + textbookLine(lang, ls.id) + '\n<p class="meta">' + metaLine + '</p>\n' + (isPaper ? paperHead(lang, meta) : '') +
-    (g.exam ? '' : whyLessons.show(lang, ls, link(chapterDir(lang, ch)))) +
+    (g.exam ? '' : whyLessons.show(lang, ls, link(chapterDir(lang, ch)), hasLab)) +
     (hasLab ? labs.render(ls.id, lang) : '') +
     pageActions(lang, d, { lesson: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + (bar ? toc.replace('<nav class="toc"', '<nav class="toc toc-nojs"') : toc) + '\n' +
     video + bar + localNote(lang, C.body) +

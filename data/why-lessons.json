@@ -6982,5 +6982,167 @@
       "The area is ∫₀³ (3x − x²) dx. One antiderivative is F(x) = 3x²/2 − x³/3.",
       "Calculate F(3) − F(0) = 27/2 − 27/3 = 4.5 cm². Record a coloured area of 4.5 cm². Integrating only the curve would include the region underneath the line."
     ]
+  },
+  "combining-shapes": {
+    "vi": [
+      "Mẹ cắt một miếng bánh mì vuông theo đường chéo thành hai miếng tam giác. Nếu em ghép hai miếng lại, em được hình gì?",
+      "Em thử đặt hai cạnh dài nhất của hai miếng sát vào nhau.",
+      "Mỗi miếng là một hình tam giác.",
+      "Hai cạnh dài khớp vào nhau, không chừa khe hở.",
+      "Bốn cạnh bên ngoài dài bằng nhau như lúc đầu.",
+      "Em được lại hình vuông ban đầu: hai tam giác ghép thành một hình vuông."
+    ],
+    "en": [
+      "Mum cuts a square sandwich corner to corner into two triangles. If you put the two pieces back together, what shape do you get?",
+      "Try placing the two longest sides of the pieces against each other.",
+      "Each piece is a triangle.",
+      "The two long sides fit together with no gap.",
+      "The four outside sides are as long as they were at the start.",
+      "You get the square back: two triangles make one square."
+    ]
+  },
+  "number-shape-patterns": {
+    "vi": [
+      "Lan dành dụm mỗi tuần 3 nghìn đồng, tuần đầu tiên đã có sẵn 5 nghìn đồng. Đến tuần thứ năm, Lan có bao nhiêu nghìn đồng?",
+      "Từ tuần thứ nhất đến tuần thứ năm có mấy lần cộng thêm?",
+      "Tuần thứ nhất: 5 nghìn đồng.",
+      "Từ tuần thứ nhất đến tuần thứ năm có 4 bước, mỗi bước thêm 3 nghìn đồng.",
+      "5 + 4 × 3 = 5 + 12 = 17.",
+      "Tuần thứ năm Lan có 17 nghìn đồng: dãy 5, 8, 11, 14, 17."
+    ],
+    "en": [
+      "Lan has 5 dollars in week 1 and saves 3 more dollars every week. How many dollars does she have in week 5?",
+      "How many times do you add 3 between week 1 and week 5?",
+      "Week 1: 5 dollars.",
+      "From week 1 to week 5 there are 4 steps, each adding 3 dollars.",
+      "5 + 4 × 3 = 5 + 12 = 17.",
+      "In week 5 Lan has 17 dollars: the pattern goes 5, 8, 11, 14, 17."
+    ]
+  },
+  "us-customary-units": {
+    "vi": [
+      "Một công thức làm bánh ở Mỹ ghi: cần 2 pound bột. Cửa hàng bán bột theo gói 1 ounce, 8 ounce và 16 ounce. Mẹ cần mấy gói 16 ounce?",
+      "1 pound bằng 16 ounce.",
+      "Đổi 2 pound sang ounce.",
+      "2 pound = 2 × 16 = 32 ounce.",
+      "Mỗi gói lớn có 16 ounce, nên 32 : 16 = 2.",
+      "Mẹ cần đúng 2 gói 16 ounce, vì mỗi gói 16 ounce chính là 1 pound."
+    ],
+    "en": [
+      "A cake recipe needs 2 pounds of flour. The shop sells flour in 1-ounce, 8-ounce and 16-ounce bags. How many 16-ounce bags does Mum need?",
+      "1 pound is 16 ounces.",
+      "Change 2 pounds into ounces.",
+      "2 pounds = 2 × 16 = 32 ounces.",
+      "Each big bag holds 16 ounces, so 32 ÷ 16 = 2.",
+      "Mum needs exactly 2 bags of 16 ounces, because a 16-ounce bag is exactly 1 pound."
+    ]
+  },
+  "line-plots-fractions": {
+    "vi": [
+      "Nhóm em đo bốn mẩu bút chì ngắn: 3/4, 2/4, 3/4 và 4/4 dm. Nếu xếp nối đuôi cả bốn mẩu, hàng bút dài bao nhiêu đề-xi-mét?",
+      "Các phân số có cùng mẫu số 4, nên em cộng các tử số.",
+      "Có hai mẩu dài 3/4 dm, một mẩu 2/4 dm và một mẩu 4/4 dm.",
+      "3/4 + 3/4 = 6/4.",
+      "6/4 + 2/4 + 4/4 = 12/4.",
+      "Hàng bút dài 12/4 dm, tức là 3 dm."
+    ],
+    "en": [
+      "Your group measures four short pencil stubs: 3/4, 2/4, 3/4 and 4/4 inch. Laid end to end, how long is the row?",
+      "All the fractions have denominator 4, so add the numerators.",
+      "Two stubs are 3/4 inch, one is 2/4 inch and one is 4/4 inch.",
+      "3/4 + 3/4 = 6/4.",
+      "6/4 + 2/4 + 4/4 = 12/4.",
+      "The row is 12/4 inches long, which is 3 inches."
+    ]
+  },
+  "standard-form": {
+    "vi": [
+      "Một tế bào hồng cầu rộng khoảng 0,000007 m. Viết số này gọn hơn để khỏi đếm nhầm số chữ số 0 thì viết thế nào?",
+      "Dời dấu phẩy sang phải đến khi được một số từ 1 đến dưới 10.",
+      "Dời dấu phẩy sang phải 6 chữ số được 7.",
+      "Số ban đầu nhỏ hơn 1, nên số mũ của 10 là số âm.",
+      "0,000007 = 7 · 10^(−6).",
+      "Viết gọn là 7 · 10^(−6) m: chỉ cần nhìn số mũ −6 là biết dấu phẩy đã dời 6 chữ số."
+    ],
+    "en": [
+      "A red blood cell is about 0.000007 m wide. How can you write this number so that nobody miscounts the zeros?",
+      "Move the decimal point right until you get a number from 1 up to (not including) 10.",
+      "Moving the point 6 places right gives 7.",
+      "The number is less than 1, so the power of 10 is negative.",
+      "0.000007 = 7 × 10^(−6).",
+      "Write it as 7 × 10^(−6) m: the power −6 tells you the point moved 6 places."
+    ]
+  },
+  "random-samples": {
+    "vi": [
+      "Căng tin muốn biết cả trường 1 200 bạn có bao nhiêu bạn thích món mới. Hỏi ngẫu nhiên 60 bạn thì có 21 bạn thích. Căng tin nên chuẩn bị cho khoảng bao nhiêu bạn?",
+      "Tìm tỉ lệ trong mẫu, rồi nhân với số học sinh cả trường.",
+      "Tỉ lệ trong mẫu: 21 : 60 = 0,35.",
+      "Mẫu được chọn ngẫu nhiên nên tỉ lệ này gần với tỉ lệ cả trường.",
+      "0,35 · 1 200 = 420.",
+      "Căng tin nên chuẩn bị cho khoảng 420 bạn; đó là ước lượng, không phải con số chắc chắn."
+    ],
+    "en": [
+      "The canteen wants to know how many of the school's 1,200 pupils like a new dish. In a random sample of 60, 21 like it. About how many portions should the canteen plan?",
+      "Find the proportion in the sample, then multiply by the whole school.",
+      "Sample proportion: 21 ÷ 60 = 0.35.",
+      "The sample is random, so this proportion should be close to the whole school's.",
+      "0.35 × 1,200 = 420.",
+      "Plan for about 420 pupils; it is an estimate, not an exact count."
+    ]
+  },
+  "cross-sections-of-solids": {
+    "vi": [
+      "Một ổ bánh mì sandwich hình hộp chữ nhật dài 20 cm, rộng 10 cm, cao 8 cm. Mỗi lát cắt thẳng đứng, ngang qua chiều dài, có diện tích mặt cắt bao nhiêu?",
+      "Nhát cắt thẳng đứng ngang chiều dài cho mặt cắt giống mặt bên nhỏ của ổ bánh.",
+      "Mặt cắt là hình chữ nhật.",
+      "Hai cạnh của nó là chiều rộng 10 cm và chiều cao 8 cm.",
+      "Diện tích: 10 · 8 = 80 cm².",
+      "Lát nào cũng có mặt cắt 80 cm², nên mỗi lát phết bơ một diện tích như nhau."
+    ],
+    "en": [
+      "A sandwich loaf is a cuboid 20 cm long, 10 cm wide and 8 cm high. Each straight-down slice across the length has a cut face of what area?",
+      "A straight-down cut across the length gives the same shape as the small end of the loaf.",
+      "The cut face is a rectangle.",
+      "Its sides are the width, 10 cm, and the height, 8 cm.",
+      "Area: 10 × 8 = 80 cm².",
+      "Every slice has an 80 cm² face, so each needs the same amount of butter."
+    ]
+  },
+  "scatter-plots-two-way-tables": {
+    "vi": [
+      "Một quán nước thấy khi trời nóng hơn thì bán được nhiều cốc nước đá hơn, theo đường xu hướng y = 4x − 60 (x là nhiệt độ °C, y là số cốc). Ngày mai dự báo 32 °C, quán nên chuẩn bị khoảng bao nhiêu cốc?",
+      "Thay x = 32 vào phương trình đường xu hướng.",
+      "Đường xu hướng: y = 4x − 60.",
+      "Thay x = 32: y = 4 · 32 − 60.",
+      "4 · 32 = 128, nên y = 128 − 60 = 68.",
+      "Quán nên chuẩn bị khoảng 68 cốc; đó là dự đoán từ dữ liệu, ngày thật có thể chênh một chút."
+    ],
+    "en": [
+      "A café sells more iced drinks on hotter days, following the trend line y = 4x − 60 (x is the temperature in °C, y the number of drinks). Tomorrow will be 32 °C. About how many drinks should the café prepare?",
+      "Substitute x = 32 into the trend line's equation.",
+      "Trend line: y = 4x − 60.",
+      "With x = 32: y = 4 × 32 − 60.",
+      "4 × 32 = 128, so y = 128 − 60 = 68.",
+      "Prepare about 68 drinks; it is a prediction from data, so the real day may differ a little."
+    ]
+  },
+  "coordinate-transformations": {
+    "vi": [
+      "Trong một trò chơi trên lưới ô vuông, nhân vật đứng ở điểm (2; 3). Nhân vật được dịch sang phải 4 ô và xuống dưới 5 ô. Nhân vật đến điểm nào?",
+      "Sang phải làm hoành độ tăng, xuống dưới làm tung độ giảm.",
+      "Điểm ban đầu: (2; 3).",
+      "Sang phải 4 ô: hoành độ 2 + 4 = 6.",
+      "Xuống dưới 5 ô: tung độ 3 − 5 = −2.",
+      "Nhân vật đến điểm (6; −2): phép tịnh tiến (x; y) → (x + 4; y − 5)."
+    ],
+    "en": [
+      "In a grid game, a character stands at (2, 3). It moves 4 squares right and 5 squares down. Where does it end up?",
+      "Moving right increases x; moving down decreases y.",
+      "Start: (2, 3).",
+      "4 squares right: x = 2 + 4 = 6.",
+      "5 squares down: y = 3 − 5 = −2.",
+      "It ends at (6, −2): the translation (x, y) → (x + 4, y − 5)."
+    ]
   }
 }

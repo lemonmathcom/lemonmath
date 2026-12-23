@@ -103,4 +103,6 @@ function render(id, lang = 'vi') {
   </section>`;
 }
 
-module.exports = { cases, render };
+// extension lessons added for learners abroad (23/12/2026) have no simulations yet
+const has = (id) => byLesson.has(id);
+module.exports = { cases, render, has };
