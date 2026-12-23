@@ -19,13 +19,13 @@ Bán kính bằng $5$ và đường tròn **đi qua** gốc toạ độ, vì tha
 
 Một trạm phát sóng điện thoại đặt tại điểm $I(1; 2)$ trên bản đồ (đơn vị: km) và phủ sóng mọi nơi cách nó không quá $5$ km. Một ngôi nhà ở $P(5; 1)$. Ngôi nhà có sóng không? Một con đường chạy theo đường thẳng $3x+4y-31=0$: đoạn đường có sóng dài bao nhiêu?
 
-Nếu vẽ ra giấy, bạn sẽ thấy ngay biên của vùng phủ sóng là một đường tròn. Nhưng vẽ thì khó chính xác, nhất là khi phải đo một đoạn đường dài bao nhiêu ki-lô-mét. Ta sẽ làm như đã làm với đường thẳng: viết đường tròn thành một phương trình, để mọi câu hỏi về nó trở thành phép tính.
+Phác một hình, bạn sẽ thấy ngay ranh giới vùng phủ sóng là một đường tròn. Nhưng làm sao đo chính xác độ dài đoạn đường có sóng trên hình vẽ tay? Ta thử làm như với đường thẳng, viết phương trình đường tròn rồi dùng nó để tìm nơi con đường đi vào và đi ra khỏi vùng phủ sóng.
 
 ## Phương trình đường tròn
 
 ### Khám phá: những điểm cách $I$ đúng $5$ km
 
-Một điểm có sóng hay không chỉ phụ thuộc vào khoảng cách từ nó đến trạm. Để khỏi phải khai căn, ta tính bình phương khoảng cách $IM^2=(x-1)^2+(y-2)^2$ cho vài điểm $M(x; y)$:
+Để biết một điểm có sóng hay không, ta chỉ cần xét khoảng cách từ điểm đó đến trạm. Có thể tránh phép khai căn bằng cách so sánh các bình phương. Hãy tính $IM^2=(x-1)^2+(y-2)^2$ cho vài điểm $M(x; y)$ trong bảng sau.
 
 | $M$ | $(4; 6)$ | $(6; 2)$ | $(1; -3)$ | $(-3; 5)$ | $(5; 1)$ |
 |---|---|---|---|---|---|
@@ -203,11 +203,11 @@ Phần lớn lỗi ở bài này là lỗi dấu và lỗi quên bình phương.
 - Tiếp tuyến tại $M_0$: đi qua $M_0$, vectơ pháp tuyến $\overrightarrow{IM_0}$.
 - So sánh $IP$ và $d(I, \Delta)$ với $R$ để biết vị trí; dây cung dài $2\sqrt{R^2-d^2}$.
 
-Câu hỏi về ngôi nhà và con đường ở đầu bài hoá ra chỉ là hai phép so sánh khoảng cách với bán kính. Đó là điều đáng nhớ nhất: đường tròn là tập hợp những điểm cách tâm đúng $R$, và gần như mọi bài toán về nó đều bắt đầu từ chữ "khoảng cách".
+Với ngôi nhà, ta so sánh khoảng cách từ nhà đến trạm với bán kính. Với con đường, ta xét khoảng cách từ trạm đến đường rồi tính độ dài dây cung nằm trên đường đó. Cả hai cách làm đều bắt đầu từ định nghĩa đường tròn là tập hợp những điểm cách tâm đúng $R$.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hoành độ âm của tâm sẽ làm dấu trong ngoặc thay đổi thế nào?
+**Gợi ý cho bài đầu.** Khi trừ đi hoành độ âm của tâm, bạn sẽ viết dấu gì trong ngoặc?
 
 :::exercise
 Viết phương trình đường tròn tâm $(-2; 3)$, bán kính $4$.

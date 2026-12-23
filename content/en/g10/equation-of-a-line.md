@@ -19,13 +19,13 @@ Yes. From $A$ to $B$ the first coordinate goes up by $2$ and the second by $4$, 
 
 A robot vacuum cleaner starts at the point $M(1, 2)$ on a floor (units: metres). Every second it moves by the vector $\vec{u}=(2, 3)$, that is $2$ m to the right and $3$ m up. Does the robot pass through the point $N(9, 14)$, and if so, after how many seconds?
 
-You could plot the robot's positions one by one and see whether it reaches $N$. But think about it: once you know where the robot starts and which way it moves each second, you can already tell which spots on the floor it will pass through. A **point** and a **direction** are enough to fix a whole line. Our job in this lesson is to turn that into equations, so we can answer questions like this without drawing at all.
+You could plot the robot’s positions one by one and see whether its path reaches $N$. But pause for a moment. Knowing where the robot starts and which way it moves already tells you which line to draw. We can use a **point** and a **direction** to write the equation of that line, then check whether the robot reaches its target and when.
 
 ## Direction and normal vectors
 
 ### Explore: the robot's positions
 
-Each second the robot adds the vector $\vec{u}$ to its position, so after $t$ seconds it is at the point $M+t\vec{u}$. Let us write down the first few positions:
+Every second, the robot moves by the same vector $\vec{u}$. After $t$ seconds, its position is $M+t\vec{u}$. Try predicting each new position before you read it in the table.
 
 | $t$ (seconds) | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -207,11 +207,11 @@ So the pumping station is at the point $(4, 0)$.
 - Gradient $k=-\dfrac{A}{B}$ (when $B\neq 0$). Quick drawing: find the intercepts with both axes.
 - Parallel: keep $(A, B)$. Perpendicular: change $(A, B)$ to $(B, -A)$.
 
-If you remember only one thing, remember the robot: a point and a direction are enough to know a whole line. Every form of the equation above is just a different way of writing that down.
+Think back to the robot. Its starting point tells you where to put your pencil, and its direction tells you which way to draw. The different forms of the equation all describe that same line.
 
 ## Practice
 
-**A question to start with.** Which coefficients come from the normal vector?
+**A question to start with.** Compare the normal vector with the general equation of a line. Which coefficients match the two coordinates of the vector?
 
 :::exercise
 Write the general equation of the line through $A(2, 1)$ with normal vector $\vec{n}=(1, -3)$.

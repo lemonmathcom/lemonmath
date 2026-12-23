@@ -19,13 +19,13 @@ Có. Từ $A$ đến $B$, hoành độ tăng $2$ thì tung độ tăng $4$, tứ
 
 Một robot hút bụi xuất phát tại điểm $M(1; 2)$ trên sàn nhà (đơn vị: mét). Mỗi giây nó dịch chuyển theo vectơ $\vec{u}=(2; 3)$, tức là sang phải $2$ m và lên trên $3$ m. Robot có đi qua điểm $N(9; 14)$ không, và nếu có thì sau bao nhiêu giây?
 
-Bạn có thể vẽ từng vị trí của robot rồi dò xem nó có chạm $N$ không. Nhưng thử nghĩ xem: chỉ cần biết robot xuất phát ở đâu và mỗi giây nó đi về hướng nào, ta đã đoán được nó sẽ đi qua những chỗ nào trên sàn. Một **điểm** và một **hướng** là đủ để xác định cả một đường thẳng. Việc của ta trong bài này là viết điều đó thành phương trình, để không cần vẽ mà vẫn trả lời được những câu hỏi như thế.
+Bạn có thể chấm từng vị trí của robot lên giấy rồi xem đường đi có qua $N$ hay không. Nhưng thử dừng lại một chút. Khi biết nơi robot xuất phát và hướng nó di chuyển, bạn đã có đủ dữ kiện để vẽ đường thẳng chứa quỹ đạo của nó. Ta sẽ dùng một **điểm** và một **hướng** để viết phương trình đường thẳng ấy, rồi kiểm tra xem robot có tới nơi và tới lúc nào.
 
 ## Vectơ chỉ phương và vectơ pháp tuyến
 
 ### Khám phá: vị trí của robot
 
-Mỗi giây robot lại cộng thêm vectơ $\vec{u}$ vào vị trí của mình, nên sau $t$ giây nó ở điểm $M+t\vec{u}$. Ta thử ghi vài vị trí đầu tiên.
+Sau mỗi giây, vị trí của robot thay đổi thêm một vectơ $\vec{u}$. Vậy sau $t$ giây, robot ở điểm $M+t\vec{u}$. Bạn thử dự đoán vị trí tiếp theo trước khi đọc từng dòng trong bảng.
 
 | $t$ (giây) | $0$ | $1$ | $2$ | $3$ |
 |---|---|---|---|---|
@@ -207,11 +207,11 @@ Vậy trạm bơm đặt tại điểm $(4; 0)$.
 - Hệ số góc $k=-\dfrac{A}{B}$ (khi $B\neq 0$). Vẽ nhanh: tìm giao điểm với hai trục.
 - Song song: giữ $(A; B)$. Vuông góc: đổi $(A; B)$ thành $(B; -A)$.
 
-Nếu chỉ nhớ một điều, hãy nhớ câu hỏi ở đầu bài: một điểm và một hướng là đủ để biết cả một đường thẳng. Mọi dạng phương trình ở trên chỉ là những cách khác nhau để viết lại điều đó.
+Hãy nhớ lại chú robot. Điểm xuất phát cho biết đường thẳng đi qua đâu, còn hướng chuyển động cho biết ta phải kẻ đường thẳng theo hướng nào. Các dạng phương trình vừa học đều mô tả cùng một đường thẳng ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Tọa độ vectơ pháp tuyến cho biết những hệ số nào?
+**Gợi ý cho bài đầu.** Bạn thử đặt vectơ pháp tuyến cạnh phương trình tổng quát. Hai toạ độ của vectơ tương ứng với những hệ số nào?
 
 :::exercise
 Viết phương trình tổng quát của đường thẳng đi qua $A(2; 1)$ với vectơ pháp tuyến $\vec{n}=(1; -3)$.
