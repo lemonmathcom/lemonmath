@@ -17,26 +17,26 @@ Giải $\sqrt{x+2}=x$, bạn bình phương hai vế được $x^2-x-2=0$, có h
 Chỉ $x=2$. Thử $x=-1$: vế trái $\sqrt{1}=1$ còn vế phải là $-1$, không bằng nhau. Bình phương hai vế có thể "đẻ" thêm nghiệm lạ, nên bài này luôn kèm một bước thử lại hoặc đặt điều kiện.
 :::
 
-Một chiếc thang dài $10$ m dựa vào tường. Gọi $d$ là khoảng cách từ chân thang đến tường. Theo định lí Pythagore, đầu thang ở độ cao $\sqrt{100-d^2}$ mét. Người thợ muốn đầu thang cao hơn $d$ đúng $2$ m. Chân thang phải đặt cách tường bao xa?
+Hãy hình dung một chiếc thang dài $10$ m dựa vào tường. Nếu chân thang cách tường $d$ mét thì theo định lí Pythagore, đầu thang ở độ cao $\sqrt{100-d^2}$ mét. Người thợ muốn đầu thang cao hơn $d$ đúng $2$ m. Bạn sẽ đặt chân thang cách tường bao xa?
 
-Viết thành phương trình, ta cần giải $\sqrt{100-d^2}=d+2$. Ẩn nằm dưới dấu căn, và đó là chỗ khó. Ý tự nhiên nhất là **bình phương** hai vế cho mất căn, rồi giải phương trình bậc hai quen thuộc. Ý ấy đúng hướng, nhưng có một cái bẫy nhỏ nằm ngay trong phép bình phương. Bài này giúp bạn nhìn ra cái bẫy đó và biết cách tránh.
+Ta cần giải phương trình $\sqrt{100-d^2}=d+2$. Vì ẩn nằm dưới dấu căn, có lẽ bạn sẽ nghĩ ngay đến việc **bình phương** hai vế để đưa bài toán về phương trình bậc hai quen thuộc. Nhưng liệu mọi nghiệm tìm được sau khi bình phương đều thoả mãn phương trình ban đầu?
 
 ## Vì sao bình phương cần thử lại
 
 ### Khám phá: bình phương thêm nghiệm
 
-Ta thử với một phương trình nhỏ, $\sqrt{x+6}=x$, và cứ làm theo ý tự nhiên là bình phương hai vế.
+Để xem điều gì có thể xảy ra, ta thử bình phương hai vế của phương trình $\sqrt{x+6}=x$.
 
 $$x+6=x^2\iff x^2-x-6=0\iff x=3\ \text{ hoặc }\ x=-2.$$
 
-Có hai giá trị, trông rất ổn. Nhưng cẩn thận một chút, ta thay lại vào phương trình ban đầu.
+Cả hai giá trị trông đều hợp lí. Bạn thử thay từng giá trị vào phương trình ban đầu rồi so sánh hai vế trong bảng dưới đây.
 
 | $x$ | vế trái $\sqrt{x+6}$ | vế phải $x$ | kết quả |
 |---|---|---|---|
 | $3$ | $\sqrt9=3$ | $3$ | đúng |
 | $-2$ | $\sqrt4=2$ | $-2$ | sai |
 
-Lạ chưa: giá trị $x=-2$ thoả mãn phương trình sau khi bình phương, nhưng không thoả mãn phương trình ban đầu. Nó "lọt" vào từ đâu đó trong lúc biến đổi. Ta gọi nó là **nghiệm ngoại lai**.
+Hãy nhìn dòng cuối của bảng. Với $x=-2$, hai vế của phương trình ban đầu là hai số đối nhau nên khi bình phương, chúng lại bằng nhau. Giá trị chỉ thoả mãn phương trình sau khi biến đổi như thế được gọi là **nghiệm ngoại lai**.
 
 ### Nguyên nhân
 
@@ -170,11 +170,11 @@ Vậy chân thang cách tường $6$ m và đầu thang ở độ cao $h=8$ m.
 - Luôn thử lại mọi giá trị tìm được vào phương trình ban đầu.
 - Bài toán thực tế: lập phương trình, giải, rồi chỉ giữ đáp số có ý nghĩa (độ dài dương).
 
-Ở bài toán chiếc thang, bình phương cho ta hai giá trị $6$ và $-8$, nhưng chỉ $d=6$ là khoảng cách thật. Bình phương là cách bỏ căn rất tiện, chỉ cần bạn nhớ một thói quen: tìm được giá trị nào thì thử lại giá trị ấy.
+Quay lại chiếc thang, bạn có thể loại ngay một trong hai giá trị $6$ và $-8$ vì khoảng cách không thể âm. Thử lại, ta thấy $d=6$ thoả mãn yêu cầu. Mỗi khi bình phương để bỏ căn, hãy nhớ kiểm tra từng giá trị tìm được trong phương trình ban đầu.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Cả hai biểu thức dưới căn phải thỏa điều kiện gì?
+**Gợi ý cho bài đầu.** Trước khi bình phương hai vế, bạn thử nghĩ xem mỗi biểu thức dưới dấu căn phải thoả điều kiện gì?
 
 :::exercise
 Giải $\sqrt{x+5}=\sqrt{3x-1}$.
