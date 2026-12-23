@@ -11,11 +11,11 @@ minutes: 25
 - Apply this to dice, cards, target shooting and real-life problems.
 :::
 
-Suppose a workshop inspects its products: $12\%$ have defect $A$, $9\%$ have defect $B$ and $4\%$ have both defects (assumed figures). A product is chosen at random. What is the probability that it has at least one defect? Would it be right to simply add $12\%$ and $9\%$? This lesson answers these questions with the addition rule.
+Suppose a workshop finds that $12\%$ of its products have defect $A$, $9\%$ have defect $B$ and $4\%$ have both. If you choose a product at random, what is the probability that it has at least one of these defects? If you add $12\%$ and $9\%$, how many times have you counted products with both defects?
 
 ## Exploration: why we cannot simply add
 
-Draw one card at random from a standard deck of $52$ cards. We compare the number of outcomes in the union of two events with the sum of the two counts.
+Draw one card at random from a standard deck of $52$ cards. Count the cards for each event separately. How does the sum of those counts compare with the number of cards in the union?
 
 | Pair of events | $n(A)$ | $n(B)$ | $n(A\cap B)$ | $n(A\cup B)$ | $n(A)+n(B)$ |
 |---|---|---|---|---|---|
@@ -141,11 +141,11 @@ The probability of no defect is $1-0.17=0.83$. So $17\%$ of products have at lea
 - If $A$, $B$ are independent then $P(A\cup B)=P(A)+P(B)-P(A)P(B)$.
 - Always check that $\max\{P(A),P(B)\}\le P(A\cup B)\le P(A)+P(B)$ and $\le1$.
 
-The key idea to keep is that the overlap of two events is counted only once. When a question says "at least one", try the complement first; it often makes the solution much shorter.
+Adding the probabilities counts the overlap twice. Subtract the probability of the intersection once so that each outcome counts only once. For an “at least one” question, it may be easier to consider the complement, where neither event occurs.
 
 ## Practice
 
-**A question to start with.** Which faces of the die satisfy both conditions?
+**A question to start with.** List the die faces that meet each condition separately. Which faces appear on both lists?
 
 :::exercise
 Roll a fair die. Find the probability that the number is even or divisible by $3$.

@@ -11,11 +11,11 @@ minutes: 25
 - Vận dụng vào gieo xúc xắc, rút bài, bắn bia và bài toán thực tế.
 :::
 
-Giả sử một xưởng sản xuất kiểm tra các sản phẩm: có $12\%$ sản phẩm bị lỗi loại $A$, $9\%$ bị lỗi loại $B$ và $4\%$ bị cả hai lỗi (số liệu giả định). Chọn ngẫu nhiên một sản phẩm, xác suất để nó có ít nhất một lỗi là bao nhiêu? Nếu ta chỉ cộng $12\%$ với $9\%$ thì có đúng không? Bài này trả lời câu hỏi đó bằng công thức cộng xác suất.
+Giả sử khi kiểm tra sản phẩm, một xưởng ghi nhận $12\%$ sản phẩm có lỗi $A$, $9\%$ có lỗi $B$ và $4\%$ có cả hai lỗi. Chọn ngẫu nhiên một sản phẩm, xác suất để nó có ít nhất một trong hai lỗi là bao nhiêu? Nếu cộng $12\%$ với $9\%$, bạn đã tính những sản phẩm có cả hai lỗi mấy lần?
 
 ## Khám phá: vì sao không được cộng thẳng
 
-Rút ngẫu nhiên một lá từ bộ bài tây $52$ lá. Ta so sánh xác suất của hợp hai biến cố với tổng hai xác suất.
+Rút ngẫu nhiên một lá từ bộ bài tây $52$ lá. Hãy đếm số lá thuận lợi cho từng biến cố rồi so sánh tổng hai số đếm với số lá thuận lợi cho biến cố hợp.
 
 | Cặp biến cố | $n(A)$ | $n(B)$ | $n(A\cap B)$ | $n(A\cup B)$ | $n(A)+n(B)$ |
 |---|---|---|---|---|---|
@@ -141,11 +141,11 @@ Xác suất không có lỗi nào là $1-0{,}17=0{,}83$. Vậy $17\%$ sản ph�
 - Nếu $A$, $B$ độc lập thì $P(A\cup B)=P(A)+P(B)-P(A)P(B)$.
 - Luôn kiểm tra $\max\{P(A),P(B)\}\le P(A\cup B)\le P(A)+P(B)$ và $\le1$.
 
-Điều đáng giữ lại của bài này là phần chung của hai biến cố chỉ được đếm một lần. Gặp câu hỏi "ít nhất một", bạn thử nghĩ tới biến cố đối trước, nhiều khi lời giải ngắn đi hẳn.
+Khi cộng hai xác suất, ta đã tính phần giao hai lần. Trừ xác suất của phần giao một lần để mỗi kết quả chỉ được tính một lần. Với câu hỏi “ít nhất một”, bạn cũng có thể xét biến cố đối là không có biến cố nào xảy ra.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Mặt nào của xúc xắc thỏa cả hai điều kiện?
+**Gợi ý cho bài đầu.** Hãy liệt kê các mặt xúc xắc thoả từng điều kiện. Mặt nào xuất hiện trong cả hai danh sách?
 
 :::exercise
 Gieo một con xúc xắc cân đối. Tính xác suất số chấm là số chẵn hoặc chia hết cho $3$.

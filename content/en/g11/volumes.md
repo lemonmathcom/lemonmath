@@ -11,11 +11,11 @@ minutes: 30
 - Apply this to real problems: tanks, roofs, containers.
 :::
 
-Suppose a water container is shaped like a frustum of a regular pyramid: the top is a square of side $1.2$ m, the bottom is a square of side $0.8$ m, and the container is $0.9$ m tall (assumed figures). How many litres of water does it hold? To answer, we need the volume formula for a frustum, and to get it we start from simpler solids.
+Imagine a water tank shaped like the frustum of a regular pyramid. Its square opening has side length $1.2$ m, its square base has side length $0.8$ m and its height is $0.9$ m. How many litres of water will it hold when full? We will use familiar solids to build up the volume formula for a frustum.
 
 ## Exploration: from a cube to a pyramid
 
-A cuboid $a\times b\times c$ is made of $a\cdot b\cdot c$ unit cubes. For example, a $5\times4\times3$ block contains $60$ unit cubes.
+When the side lengths are positive whole numbers, a cuboid measuring $a\times b\times c$ holds exactly $a\cdot b\cdot c$ unit cubes. For instance, a $5\times4\times3$ cuboid holds $60$ unit cubes.
 
 Now take a cube of edge $a$ and choose one vertex. The cube can be cut into $3$ equal pyramids, each with the chosen vertex as apex and one of the three faces not containing that vertex as base. Each pyramid has base area $a^2$ and height $a$.
 
@@ -168,11 +168,11 @@ Converting to litres: $0.912\cdot1000=912$ litres. So the container holds $912$ 
 - Frustum of a regular pyramid: $V=\dfrac13h\left(B+\sqrt{BB'}+B'\right)$.
 - Units: $1$ m$^3=1000$ litres; the height is a perpendicular distance, not a lateral edge.
 
-With just the base area and the height, you can find the volume of many familiar solids. For a pyramid, remember the one third, because that is the step people forget most often.
+Identify the base area and the perpendicular height before calculating volume. A pyramid has one third the volume of a prism with the same base area and the same height.
 
 ## Practice
 
-**A question to start with.** How are the three dimensions of a cube related?
+**A question to start with.** If you know one edge length of a cube, what does it tell you about the length, width and height?
 
 :::exercise
 A cube has edge $4$. Find its volume. A cuboid has dimensions $3$, $4$, $12$: find the length of its space diagonal and its volume.

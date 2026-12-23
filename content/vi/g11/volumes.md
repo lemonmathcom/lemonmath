@@ -11,11 +11,11 @@ minutes: 30
 - Vận dụng vào bài toán thực tế: bể chứa, mái nhà, thùng đựng.
 :::
 
-Giả sử một thùng chứa nước có dạng khối chóp cụt đều: đáy trên là hình vuông cạnh $1{,}2$ m, đáy dưới là hình vuông cạnh $0{,}8$ m và thùng cao $0{,}9$ m (số liệu giả định). Thùng chứa được bao nhiêu lít nước? Để trả lời, ta cần công thức thể tích của khối chóp cụt, mà muốn có nó ta bắt đầu từ các khối đơn giản hơn.
+Hãy hình dung một thùng nước có dạng khối chóp cụt đều. Miệng thùng là hình vuông cạnh $1{,}2$ m, đáy thùng là hình vuông cạnh $0{,}8$ m và chiều cao là $0{,}9$ m. Khi đầy, thùng chứa được bao nhiêu lít nước? Ta sẽ bắt đầu với những khối quen thuộc để tìm công thức thể tích khối chóp cụt.
 
 ## Khám phá: từ khối lập phương đến khối chóp
 
-Khối hộp chữ nhật $a\times b\times c$ gồm $a\cdot b\cdot c$ khối lập phương đơn vị. Chẳng hạn khối $5\times4\times3$ chứa $60$ khối đơn vị.
+Nếu các kích thước là số nguyên dương, ta có thể xếp đầy khối hộp chữ nhật $a\times b\times c$ bằng $a\cdot b\cdot c$ khối lập phương đơn vị. Chẳng hạn, khối hộp $5\times4\times3$ chứa vừa $60$ khối lập phương đơn vị.
 
 Bây giờ lấy khối lập phương cạnh $a$ và chọn một đỉnh. Có thể chia khối thành $3$ khối chóp bằng nhau, mỗi khối có đỉnh là đỉnh đã chọn và đáy là một trong ba mặt không chứa đỉnh đó. Mỗi khối chóp có đáy diện tích $a^2$ và chiều cao $a$.
 
@@ -168,11 +168,11 @@ $$V=\frac13\cdot0{,}9\cdot(1{,}44+0{,}96+0{,}64)=0{,}3\cdot3{,}04=0{,}912\text{ 
 - Khối chóp cụt đều: $V=\dfrac13h\left(B+\sqrt{BB'}+B'\right)$.
 - Đổi đơn vị: $1$ m$^3=1000$ lít; chiều cao là khoảng cách vuông góc, không phải cạnh bên.
 
-Chỉ với diện tích đáy và chiều cao, bạn tính được thể tích của rất nhiều khối quen thuộc. Riêng khối chóp, bạn nhớ phần một phần ba, vì đó là chỗ nhiều bạn hay quên nhất.
+Hãy xác định diện tích đáy và chiều cao vuông góc với đáy trước khi tính thể tích. Một khối chóp có thể tích bằng một phần ba thể tích của khối lăng trụ có cùng diện tích đáy và cùng chiều cao.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Trong hình lập phương, ba kích thước có quan hệ gì?
+**Gợi ý cho bài đầu.** Nếu biết độ dài một cạnh của hình lập phương, bạn suy ra chiều dài, chiều rộng và chiều cao thế nào?
 
 :::exercise
 Một khối lập phương có cạnh $4$. Tính thể tích. Một khối hộp chữ nhật có ba kích thước $3$, $4$, $12$: tính độ dài đường chéo và thể tích.

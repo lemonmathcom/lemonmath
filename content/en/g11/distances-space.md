@@ -11,11 +11,11 @@ minutes: 30
 - Apply this to pyramids, cubes, cuboids and real-life problems.
 :::
 
-Suppose that in a cuboid-shaped room a pipe runs vertically along one corner, while a cable is stretched along a diagonal of the floor (assumed figures). The two never meet and are not parallel. What is the shortest distance between them? To answer, we need the idea of distance in space.
+Picture a rectangular room with a vertical pipe in one corner. A cable runs along the floor diagonal that misses that corner. The pipe and cable neither meet nor run parallel. Where would you place the ends of a tape measure to find the shortest distance between them?
 
 ## Exploration: which point of a line is nearest?
 
-In a plane, let $\Delta$ be the horizontal axis and $M(0, 3)$ a point. For a point $X(t, 0)$ on $\Delta$, the length is $MX=\sqrt{9+t^2}$.
+Start with a picture in the plane. Take $\Delta$ as the horizontal axis and consider the point $M(0, 3)$. As $X(t, 0)$ moves along $\Delta$, the distance is $MX=\sqrt{9+t^2}$.
 
 | $t$ | $0$ | $1$ | $2$ | $4$ |
 |---|---|---|---|---|
@@ -178,11 +178,11 @@ So the shortest distance between the pipe and the cable is about $3.3$ m.
 - To find $d(A,(P))$, construct $AH\perp(P)$ by showing $AH$ is perpendicular to two intersecting lines of $(P)$, then compute in a right triangle.
 - A useful formula in a right triangle: the altitude to the hypotenuse is $h=\dfrac{xy}{\sqrt{x^2+y^2}}$ for legs $x$, $y$.
 
-Every distance in space comes down to the shortest perpendicular segment. Find the right orthogonal projection and you are more than halfway through the problem.
+For the distance from a point to a line or plane, locate the foot of the perpendicular. For two skew lines, find their common perpendicular segment. Once you have identified the segment to measure, a right triangle often gives you its length.
 
 ## Practice
 
-**A question to start with.** Where does the perpendicular from the apex meet the base?
+**A question to start with.** Drop a perpendicular from the apex to the plane of the base. Which information tells you where it lands?
 
 :::exercise
 The pyramid $S.ABC$ has $SA\perp(ABC)$, triangle $ABC$ right-angled at $A$, $AB=15$, $AC=20$ and $SA=16$ (any unit). Find $d(A,BC)$ and $d(A,(SBC))$.

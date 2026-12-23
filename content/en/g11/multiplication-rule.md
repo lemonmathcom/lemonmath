@@ -11,9 +11,9 @@ minutes: 16
 - Distinguish independent events from mutually exclusive events.
 :::
 
-In a game at a school fair, you roll a fair die and toss a fair coin. You win a prize if the die shows an even number **and** the coin shows heads. What is the probability of winning: should we add or multiply the two probabilities?
+At a school fair, you roll a fair die and toss a fair coin. You win a prize if the die shows an even number **and** the coin lands heads. To find your chance of winning, would you add the two probabilities or multiply them?
 
-The two results come from different devices: whatever the die shows, the coin does not land any differently. The result from one does not change the result from the other. We express this by saying that the two events are independent, and then, as we shall see, the answer is a multiplication.
+Suppose you have already seen the score on the die. Does that change the chance of getting heads? In this game the chance stays the same. The two events are independent.
 
 ## Recognising independent events
 
@@ -179,11 +179,11 @@ The first two are where most people slip. Before you multiply, ask yourself: are
 - Find “at least one” using $1-P(\overline A\cap\overline B)$; “exactly one” is the union of $A\cap\overline B$ and $\overline A\cap B$.
 - Independent does not mean mutually exclusive. Mutually exclusive events with positive probabilities are not independent.
 
-Back to the school fair: the die and the coin do not affect each other, so we multiply the two probabilities rather than add them. If you remember one thing, remember this: multiply only when the events are independent.
+Winning the prize requires both events to occur. Because they are independent, the probability of winning is the product of their probabilities. Check for independence before using this formula.
 
 ## Practice
 
-**A question to start with.** Does the coin toss affect the die score?
+**A question to start with.** If you knew the coin had landed heads, would that change your prediction for the die roll?
 
 :::exercise
 A fair die is rolled and a fair coin is tossed. Find the probability that the die score is a multiple of $3$ and the coin shows tails.
