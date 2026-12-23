@@ -1,0 +1,253 @@
+### [parametric-second] Unit 9
+Type: Second derivative of a parametric curve
+Question: For $x=t^2$ and $y=t^3+10t$, what is $\dfrac{d^2y}{dx^2}$ at $t=2$?
+Correct: $\dfrac{1}{16}$
+Wrong: $\dfrac{1}{4}$ → Forgets the last division by $\dfrac{dx}{dt}$.
+Wrong: $\dfrac{11}{2}$ → That is $\dfrac{dy}{dx}$.
+Wrong: $6$ → Divides $\dfrac{d^2y}{dt^2}$ by $\dfrac{d^2x}{dt^2}$.
+Solution: $\dfrac{dy}{dx}=\dfrac{3t^2+10}{2t}=\dfrac{3t}{2}+\dfrac{10}{2t}$. Differentiate in $t$, then divide by $2t$: $\dfrac{1}{2t}\left(\dfrac32-\dfrac{10}{2t^2}\right)=\dfrac{3t^2-10}{4t^3}$, which is $\dfrac{1}{16}$ at $t=2$.
+
+### [vector-speed] Unit 9
+Type: Speed of a particle in the plane
+Question: A particle in the $xy$-plane has position $\left\langle t^3,\,t^2\right\rangle$. What is its speed at $t=1$?
+Correct: $\sqrt{13}$
+Wrong: $13$ → Forgets the square root.
+Wrong: $5$ → Adds the two components.
+Wrong: $\sqrt{2}$ → Uses the position instead of the velocity.
+Solution: The velocity is $\left\langle 3t^2,\,2t\right\rangle$. At $t=1$: $\left\langle 3,\,2\right\rangle$, and the speed is $\sqrt{3^2+2^2}=\sqrt{13}$.
+
+### [polar-petal] Unit 9
+Type: Area of one petal
+Question: What is the area enclosed by one petal of $r=5\cos(4\theta)$?
+Correct: $\dfrac{25\pi}{16}$
+Wrong: $\dfrac{25\pi}{8}$ → Forgets the $\dfrac12$ in $\dfrac12\int r^2\,d\theta$.
+Wrong: $\dfrac{25\pi}{32}$ → Takes only half of the petal.
+Wrong: $\dfrac{25\pi}{4}$ → Integrates over a range $4$ times too long.
+Solution: One petal runs from $\theta=-\dfrac{\pi}{8}$ to $\dfrac{\pi}{8}$. $\dfrac12\displaystyle\int_{-\frac{\pi}{8}}^{\frac{\pi}{8}}25\cos^2(4\theta)\,d\theta=\dfrac{25\pi}{16}$.
+
+### [polar-slope] Unit 9
+Type: Slope of a polar curve
+Question: What is the slope of the line tangent to $r=8-\cos\theta$ at $\theta=\dfrac{\pi}{2}$?
+Correct: $-\dfrac{1}{8}$
+Wrong: $1$ → That is $\dfrac{dr}{d\theta}$, not the slope in the $xy$-plane.
+Wrong: $-8$ → Divides $\dfrac{dx}{d\theta}$ by $\dfrac{dy}{d\theta}$.
+Wrong: $\dfrac{1}{8}$ → Sign error in one of the two derivatives.
+Solution: $x=r\cos\theta$, $y=r\sin\theta$, $r'(\theta)=1\sin\theta$. At $\theta=\dfrac{\pi}{2}$: $r=8$, $r'=1$, so $\dfrac{dy}{d\theta}=1$, $\dfrac{dx}{d\theta}=-8$ and the slope is $-\dfrac{1}{8}$.
+
+### [parametric-length-setup] Unit 9
+Type: Set up the length of a parametric curve
+Question: Which integral gives the length of the curve $x=2t^2$, $y=3t^3$ for $0\le t\le1$?
+Correct: $\displaystyle\int_0^{1}\sqrt{16t^2+81t^4}\,dt$
+Wrong: $\displaystyle\int_0^{1}\sqrt{4t^4+9t^6}\,dt$ → Uses $x$ and $y$ instead of their derivatives.
+Wrong: $\displaystyle\int_0^{1}\sqrt{4t+9t^2}\,dt$ → Forgets to square the derivatives.
+Wrong: $\displaystyle\int_0^{1}(4t+9t^2)\,dt$ → Adds the two derivatives without squares and a root.
+Solution: $\dfrac{dx}{dt}=4t$, $\dfrac{dy}{dt}=9t^2$. The length is $\displaystyle\int_0^{1}\sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}\,dt$.
+
+### [vector-acceleration] Unit 9
+Type: Acceleration vector
+Question: A particle has velocity vector $v(t)=\left\langle e^{6t},\,\sin(3t)\right\rangle$. What is its acceleration vector at $t=0$?
+Correct: $\left\langle 6,\,3\right\rangle$
+Wrong: $\left\langle 1,\,0\right\rangle$ → That is the velocity at $t=0$.
+Wrong: $\left\langle 6,\,0\right\rangle$ → Uses $\sin0$ instead of $\cos0$.
+Wrong: $\left\langle 1,\,1\right\rangle$ → Forgets the chain rule in both components.
+Solution: $a(t)=v'(t)=\left\langle 6e^{6t},\,3\cos(3t)\right\rangle$, so $a(0)=\left\langle 6,\,3\right\rangle$.
+
+### [vector-distance] Unit 9
+Type: Distance or position in the plane
+Question: A particle moves in the $xy$-plane so that $\dfrac{dx}{dt}=\cos\left(\dfrac{t^2}{4}\right)$ and $\dfrac{dy}{dt}=\ln(t+4)$. What total distance does it travel from $t=0$ to $t=2$?
+Correct: $3.695$
+Wrong: $5.014$ → Adds the two displacements.
+Wrong: $1.871$ → That is the speed at $t=2$.
+Wrong: $3.681$ → That is the straight distance between start and finish.
+Solution: $\displaystyle\int_0^{2}\sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}\,dt\approx3.695$.
+
+### [polar-area] Unit 9
+Type: Polar area with a calculator
+Question: What is the area of the region bounded by $r=5+2\sin(3\theta)$ for $0\le\theta\le\dfrac{\pi}{2}$ and the two axes?
+Correct: $24.539$
+Wrong: $4.260$ → Forgets to square $r$.
+Wrong: $49.078$ → Forgets the factor $\dfrac12$.
+Wrong: $8.521$ → Integrates $r$ as if it were $y$.
+Solution: $\dfrac12\displaystyle\int_0^{\frac{\pi}{2}}\big(5+2\sin(3\theta)\big)^2d\theta\approx24.539$.
+
+### [polar-between] Unit 9
+Type: Area between two polar curves
+Question: What is the area of the region inside $r=5+3\sin\theta$ and outside $r=5$?
+Correct: $37.069$
+Wrong: $74.137$ → Forgets the factor $\dfrac12$.
+Wrong: $7.069$ → Squares the difference instead of subtracting the squares.
+Wrong: $76.338$ → Does not remove the circle.
+Solution: The curves meet where $\sin\theta=0$, so $0\le\theta\le\pi$. $\dfrac12\displaystyle\int_0^\pi\Big[\big(5+3\sin\theta\big)^2-25\Big]d\theta\approx37.069$.
+
+### [plane-speed-numeric] Unit 9
+Type: Speed in the plane with a calculator
+Question: A particle moves in the $xy$-plane with velocity vector $\left\langle\sqrt{t^2+5},\,5\sin\left(\dfrac{t^2}{6}\right)\right\rangle$. What is its speed at $t=1$?
+Correct: $2.586$
+Wrong: $6.688$ → Forgets the square root.
+Wrong: $3.279$ → Adds the components.
+Wrong: $0.339$ → That is the slope $\dfrac{dy}{dx}$ of the path.
+Solution: $\sqrt{(2.449)^2+(0.829)^2}\approx2.586$. Keep the unrounded values in the calculator.
+
+### [polar-farthest] Unit 9
+Type: Farthest point of a polar curve
+Question: Consider the polar curve $r=5+3\sin(2\theta)$ for $0\le\theta\le\dfrac{\pi}{2}$. At what value of $\theta$ is the point on the curve farthest from the $x$-axis?
+Correct: $1.112$
+Wrong: $0.785$ → There the point is farthest from the origin.
+Wrong: $6.619$ → That is the greatest distance, not the angle.
+Wrong: $0.459$ → Uses the wrong coordinate.
+Solution: The distance to that axis is $y=r\sin\theta$. Maximize it on the interval: $\theta\approx1.112$.
+
+### [geometric-sum] Unit 10
+Type: Sum of a geometric series
+Question: What is $\displaystyle\sum_{n=2}^{\infty}4\left(\dfrac{1}{6}\right)^n$?
+Correct: $\dfrac{2}{15}$
+Wrong: divergent → The ratio is between $-1$ and $1$, so the series converges.
+Wrong: $\dfrac{2}{21}$ → Divides by $1+r$ instead of $1-r$.
+Wrong: $\dfrac{24}{5}$ → Starts the sum at $n=0$.
+Solution: The first term is $\dfrac{1}{9}$ and the ratio is $\dfrac{1}{6}$. The sum is $\dfrac{2}{15}$.
+
+### [which-converges] Unit 10
+Type: Which series converges?
+Question: Which of the following series converges?
+Correct: $\displaystyle\sum_{n=1}^{\infty}\frac{2}{n^2+7}$
+Wrong: $\displaystyle\sum_{n=1}^{\infty}\frac{5}{\sqrt n}$ → A $p$-series with $p=\frac12$.
+Wrong: $\displaystyle\sum_{n=1}^{\infty}\frac{n!}{9^n}$ → The factorial wins: the terms grow without bound.
+Wrong: $\displaystyle\sum_{n=1}^{\infty}\frac{n}{n^2+7}$ → Behaves like the harmonic series $\sum\frac1n$. The terms approach $0$, but too slowly.
+Solution: Converges by comparison with $\sum\frac{1}{n^2}$. The other three diverge.
+
+### [conditional] Unit 10
+Type: Conditional convergence
+Question: Which series converges conditionally?
+Correct: $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{1}{\sqrt n}$
+Wrong: $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{1}{n^3}$ → Converges absolutely.
+Wrong: $\displaystyle\sum_{n=1}^{\infty}(-1)^n\left(\frac{3}{6}\right)^n$ → Converges absolutely: a geometric series.
+Wrong: $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n}{n+8}$ → Diverges, because its terms do not approach $0$.
+Solution: $\frac{1}{\sqrt n}$ decreases to $0$, so the alternating series converges. Without the signs, the series behaves like a $p$-series with $p\le1$ and diverges.
+
+### [interval-of-convergence] Unit 10
+Type: Interval of convergence
+Question: What are all values of $x$ for which $\displaystyle\sum_{n=1}^{\infty}\frac{(x-1)^n}{n^2\cdot5^n}$ converges?
+Correct: $-4\le x\le 6$
+Wrong: $-4<x<6$ → Leaves out both endpoints without testing them.
+Wrong: $-4\le x<6$ → Takes the endpoint $x=-4$ only.
+Wrong: $-4<x\le 6$ → Takes the endpoint $x=6$ only.
+Solution: The ratio test gives $\dfrac{|x-1|}{5}<1$, that is, $-4<x<6$. At $x=-4$: $\sum\frac{(-1)^n}{n^2}$ converges. At $x=6$: $\sum\frac{1}{n^2}$ converges.
+
+### [taylor-coefficient] Unit 10
+Type: A Taylor coefficient
+Question: A function $f$ has derivatives of all orders, with $f(4)=-2$, $f'(4)=1$, $f''(4)=-8$, $f'''(4)=6$ and $f^{(4)}(4)=6$. What is the coefficient of $(x-4)^2$ in the Taylor series for $f$ about $x=4$?
+Correct: $-4$
+Wrong: $-8$ → Forgets to divide by $2!$.
+Wrong: $1$ → That is the coefficient of the term before.
+Wrong: $-2$ → Divides by $2^2$ instead of $2!$.
+Solution: The coefficient is $\dfrac{f''(4)}{2!}=\dfrac{-8}{2}=-4$.
+
+### [maclaurin-product] Unit 10
+Type: Maclaurin series of $x^ke^{ax}$
+Question: What is the coefficient of $x^6$ in the Maclaurin series for $f(x)=x^3e^{2x}$?
+Correct: $\dfrac{4}{3}$
+Wrong: $\dfrac{4}{45}$ → That is the coefficient for $e^{2x}$, without the factor $x^3$.
+Wrong: $\dfrac{1}{6}$ → Expands $e^x$ instead of $e^{2x}$.
+Wrong: $8$ → Forgets to divide by $3!$.
+Solution: The term with $x^3$ in $e^{2x}$ is $\dfrac{(2x)^3}{3!}$. Multiplying by $x^3$ raises the exponent to $6$, so the coefficient is $\dfrac{4}{3}$.
+
+### [recognize-sum] Unit 10
+Type: Recognize the sum of a series
+Question: What is the value of $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n2^{2n}}{(2n)!}$?
+Correct: $\cos2$
+Wrong: $e^{-2}$ → Every power, divided by $n!$, belongs to $e^x$, with a negative $x$ when the signs alternate.
+Wrong: $\sin2$ → The odd powers with alternating signs belong to $\sin x$.
+Wrong: $e^{2}$ → All terms of $e^{x}$ with positive $x$ are positive.
+Solution: The even powers with alternating signs belong to $\cos x$. Here $x=2$.
+
+### [alternating-error] Unit 10
+Type: Alternating series error bound
+Question: The sum of the first $3$ terms is used to approximate $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^4}$. What bound does the alternating series error bound give?
+Correct: $\dfrac{1}{256}$
+Wrong: $\dfrac{1}{625}$ → Skips one term too many.
+Wrong: $\dfrac{1}{81}$ → Uses the last term kept. The bound is the first term left out.
+Wrong: $\dfrac{1}{24}$ → Uses a factorial, as in the Lagrange bound.
+Solution: The terms decrease to $0$ in size, so the error is at most the first omitted term: $\dfrac{1}{4^4}=\dfrac{1}{256}$.
+
+### [lagrange-bound] Unit 10
+Type: Lagrange error bound
+Question: Let $P_3$ be the Taylor polynomial of degree $3$ for $f$ about $x=2$. It is known that $\left|f^{(4)}(x)\right|\le60$ for all $x$. What is the Lagrange error bound for $P_3$ at $x=2+\dfrac{1}{3}$?
+Correct: $\dfrac{5}{162}$
+Wrong: $\dfrac{10}{27}$ → Uses degree $3$ instead of $4$ throughout.
+Wrong: $\dfrac{10}{81}$ → Divides by $3!$ instead of $4!$.
+Wrong: $\dfrac{20}{27}$ → Forgets to divide by $4!$.
+Solution: $\dfrac{60}{4!}\left(\dfrac{1}{3}\right)^{4}=\dfrac{60}{24\cdot81}=\dfrac{5}{162}$.
+
+### [derivative-from-series] Unit 10
+Type: A derivative read from a series
+Question: If $f(x)=\dfrac{1}{1-5x^2}$, what is $f^{(4)}(0)$?
+Correct: $600$
+Wrong: $625$ → Treats $x^2$ as if it were $x$.
+Wrong: $10$ → That is $f''(0)$.
+Wrong: $25$ → That is the coefficient of $x^4$. Multiply by $4!$.
+Solution: The Maclaurin series begins $1+5x^2+25x^4+\cdots$. Since the coefficient of $x^4$ is $\dfrac{f^{(4)}(0)}{4!}$, $f^{(4)}(0)=24\cdot25=600$.
+
+### [limit-by-series] Unit 10
+Type: A limit by series
+Question: What is $\displaystyle\lim_{x\to0}\frac{\sin(6x)-6x}{2x^3}$?
+Correct: $-18$
+Wrong: $-36$ → Divides by $3$ instead of $3!$.
+Wrong: $18$ → Loses the minus sign of the cubic term.
+Wrong: $0$ → Uses $\sin(6x)\approx6x$ and stops.
+Solution: $\sin(6x)=6x-\dfrac{(6x)^3}{3!}+\cdots$, so the quotient approaches $-\dfrac{216}{6\cdot2}=-18$.
+
+### [radius] Unit 10
+Type: Radius of convergence
+Question: What is the radius of convergence of $\displaystyle\sum_{n=1}^{\infty}\frac{4^n(x+3)^n}{n^2\cdot3^n}$?
+Correct: $\dfrac{3}{4}$
+Wrong: $\dfrac{4}{3}$ → Turns the ratio upside down.
+Wrong: $1$ → Looks only at $n^2$.
+Wrong: $3$ → Ignores the factor $4^n$.
+Solution: The ratio of consecutive terms approaches $\dfrac{4}{3}|x+3|$. It is less than $1$ when $|x+3|<\dfrac{3}{4}$.
+
+### [telescoping] Unit 10
+Type: Telescoping series
+Question: What is $\displaystyle\sum_{n=1}^{\infty}\left(\frac{5}{n}-\frac{5}{n+4}\right)$?
+Correct: $\dfrac{125}{12}$
+Wrong: $5$ → Keeps only the first term. Here $4$ terms are never canceled.
+Wrong: divergent → Each part diverges alone, but the differences cancel.
+Wrong: $0$ → Gives the limit of the terms, not the sum.
+Solution: Everything cancels except the first $4$ positive terms: $5+\dfrac{5}{2}+\dfrac{5}{3}+\dfrac{5}{4}=\dfrac{125}{12}$.
+
+### [series-from-geometric] Unit 10
+Type: A new series from the geometric series
+Question: Which is the Maclaurin series for $f(x)=\dfrac{x^3}{1+4x^2}$?
+Correct: $\displaystyle\sum_{n=0}^{\infty}(-1)^n4^nx^{2n+3}$
+Wrong: $\displaystyle\sum_{n=0}^{\infty}(-1)^n4x^{2n+3}$ → Does not raise $4$ to the power $n$.
+Wrong: $\displaystyle\sum_{n=0}^{\infty}4^nx^{2n+3}$ → Forgets the alternating sign: $1+4x^2=1-(-4x^2)$.
+Wrong: $\displaystyle\sum_{n=0}^{\infty}(-1)^n4^nx^{6n}$ → Multiplies the exponents instead of adding.
+Solution: $\dfrac{1}{1-u}=\displaystyle\sum u^n$ with $u=-4x^2$, then multiply by $x^3$: $x^3\cdot(-4x^2)^n=(-1)^n4^nx^{2n+3}$.
+
+### [taylor-estimate] Unit 10
+Type: Estimate with a Taylor polynomial
+Question: Given $f(2)=9$, $f'(2)=3$, $f''(2)=-5$ and $f'''(2)=-7$, what does the third-degree Taylor polynomial about $x=2$ give for $f(2.5)$?
+Correct: $9.729$
+Wrong: $8.375$ → Forgets $2!$ and $3!$.
+Wrong: $9.583$ → Divides the cubic term by $3$ instead of $3!$.
+Wrong: $9.875$ → Stops at degree $2$.
+Solution: $9+3(0.5)+\dfrac{-5}{2!}(0.5)^2+\dfrac{-7}{3!}(0.5)^3\approx9.729$.
+
+### [terms-needed] Unit 10
+Type: How many terms are enough?
+Question: The sum of the first $N$ terms of $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^3}$ is used to approximate the series. What is the least $N$ for which the alternating series error bound is less than $0.0004$?
+Correct: $13$
+Wrong: $2500$ → Solves $\dfrac1N=0.0004$ and ignores the exponent.
+Wrong: $14$ → Gives the number of the first omitted term, not the number of terms kept.
+Wrong: $12$ → One term short: the bound is still not less than $0.0004$.
+Solution: The bound is $\dfrac{1}{(N+1)^3}<0.0004$, so $(N+1)^3>2500$. The least such $N$ is $13$.
+
+### [partial-sum] Unit 10
+Type: A partial sum with a calculator
+Question: What is the sum of the first $5$ terms of $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}\cdot4}{n^2+1}$?
+Correct: $1.519$
+Wrong: $-1.519$ → Starts with a minus sign. For $n=1$ the factor $(-1)^{n+1}$ is $1$.
+Wrong: $3.589$ → Ignores the alternating signs.
+Wrong: $1.365$ → Stops one term too early.
+Solution: $2-\dfrac{4}{5}+\dfrac{2}{5}-\cdots$ ($5$ terms) $\approx1.519$.
+
+HẾT TỆP tracnghiem-5-en: 28 câu

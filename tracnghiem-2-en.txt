@@ -1,0 +1,253 @@
+### [inverse-formula] Unit 3
+Type: Derivative of an inverse from a formula
+Question: Let $f(x)=x^3+6x+1$ and let $g$ be the inverse of $f$. What is $g'(8)$?
+Correct: $\dfrac{1}{9}$
+Wrong: $1$ → That is $g(8)$.
+Wrong: $\dfrac{1}{198}$ → Computes $\dfrac{1}{f'(8)}$ without first finding $g(8)$.
+Wrong: $9$ → Forgets the reciprocal.
+Solution: Solve $f(x)=8$: $x=1$ works, so $g(8)=1$. With $f'(x)=3x^2+6$, $g'(8)=\dfrac{1}{f'(1)}=\dfrac{1}{9}$.
+
+### [arctan] Unit 3
+Type: Derivative of $\arctan$
+Question: If $f(x)=\arctan(4x)$, what is $f'(1)$?
+Correct: $\dfrac{4}{17}$
+Wrong: $\dfrac{1}{17}$ → Forgets the derivative of the inside function.
+Wrong: $\dfrac{4}{5}$ → Writes $4x^2$ instead of $(4x)^2$.
+Wrong: $\dfrac{1}{2}$ → Differentiates $\arctan x$.
+Solution: $f'(x)=\dfrac{1}{1+(4x)^2}\cdot4$. At $x=1$ this is $\dfrac{4}{1+16}=\dfrac{4}{17}$.
+
+### [implicit-second] Unit 3
+Type: Second derivative of an implicit curve
+Question: For the curve $x^2+y^2=25$, what is $\dfrac{d^2y}{dx^2}$ at the point $(4, 3)$?
+Correct: $-\dfrac{25}{27}$
+Wrong: $-\dfrac{4}{3}$ → That is the first derivative.
+Wrong: $-\dfrac{1}{3}$ → Treats $y$ as a constant when differentiating $-\dfrac{x}{y}$.
+Wrong: $\dfrac{25}{27}$ → Loses the minus sign. The upper half of the circle is concave down.
+Solution: $\dfrac{dy}{dx}=-\dfrac{x}{y}$. Differentiating again, $\dfrac{d^2y}{dx^2}=-\dfrac{y-x\frac{dy}{dx}}{y^2}=-\dfrac{y^2+x^2}{y^3}=-\dfrac{25}{y^3}$. At $y=3$ this is $-\dfrac{25}{27}$.
+
+### [nth-derivative] Unit 3
+Type: Higher derivatives of sine and cosine
+Question: If $f(x)=\cos(2x)$, what is $f^{(4)}(0)$?
+Correct: $16$
+Wrong: $1$ → Forgets the factor $2$ that each derivative brings.
+Wrong: $-16$ → Miscounts the sign changes. The signs repeat every four derivatives.
+Wrong: $0$ → Uses the wrong one of $\sin0$ and $\cos0$.
+Solution: Each derivative brings a factor $2$, and the pattern repeats every four steps. The 4th derivative is $16\cos(2x)$, so its value at $0$ is $16$.
+
+### [exp-base] Unit 3
+Type: Derivative of $b^{x^2}$
+Question: If $f(x)=5^{x^4}$, what is $f'(1)$?
+Correct: $20\ln5$
+Wrong: $4\ln5$ → Forgets that $5^{x^4}$ itself stays in the derivative.
+Wrong: $20$ → Uses the rule for $e^u$ and forgets $\ln5$.
+Wrong: $5\ln5$ → Forgets the derivative of the inside function.
+Solution: $f'(x)=5^{x^4}\cdot\ln5\cdot4x^3$, so $f'(1)=20\ln5$.
+
+### [log-differentiation] Unit 3
+Type: Variable base and variable exponent
+Question: If $f(x)=(x^8+1)^{3x}$, what is $f'(1)$?
+Correct: $24(\ln2+4)$
+Wrong: $96$ → Uses the power rule only, as if the exponent were constant.
+Wrong: $24\ln2$ → Uses the exponential rule only, as if the base were constant.
+Wrong: $3(\ln2+4)$ → Stops at $\dfrac{f'(1)}{f(1)}$ and forgets to multiply by $f(1)=8$.
+Solution: Take logarithms: $\ln f(x)=3x\ln(x^8+1)$. Then $\dfrac{f'(x)}{f(x)}=3\ln(x^8+1)+\dfrac{24x^8}{x^8+1}$. At $x=1$: $f'(1)=8(3\ln2+12)=24(\ln2+4)$.
+
+### [rates-circle] Unit 4
+Type: Related rates: a growing circle
+Question: The radius of a circular ripple grows at $5$ centimeters per second. How fast is the area growing, in square centimeters per second, when the radius is $6$ centimeters?
+Correct: $60\pi$
+Wrong: $36\pi$ → That is the area itself.
+Wrong: $12\pi$ → Forgets to multiply by $\dfrac{dr}{dt}=5$.
+Wrong: $10\pi$ → That is the rate for the circumference.
+Solution: $A=\pi r^2$, so $\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}=2\pi\cdot6\cdot5=60\pi$.
+
+### [rates-ladder] Unit 4
+Type: Related rates: a sliding ladder
+Question: A ladder $10$ meters long leans against a vertical wall. Its foot slides away from the wall at $3$ meters per minute. How fast is the top sliding down, in meters per minute, when the foot is $8$ meters from the wall?
+Correct: $4$
+Wrong: $3$ → Assumes that both ends move at the same speed.
+Wrong: $\dfrac{9}{4}$ → Swaps the two distances.
+Wrong: $\dfrac{12}{5}$ → Divides by the length of the ladder instead of the height.
+Solution: $x^2+y^2=100$ gives $x\dfrac{dx}{dt}+y\dfrac{dy}{dt}=0$. When $x=8$, $y=6$: $\dfrac{dy}{dt}=-\dfrac{8\cdot3}{6}$. The top slides down at $4$ meters per minute.
+
+### [rates-cone] Unit 4
+Type: Related rates: water in a cone
+Question: Water is poured into a cone-shaped tank with its vertex at the bottom at $10$ cubic meters per minute. The tank is $9$ meters high and has radius $3$ meters at the top. How fast is the water level rising, in meters per minute, when the water is $2$ meters deep?
+Correct: $\dfrac{45}{2\pi}$
+Wrong: $\dfrac{10}{9\pi}$ → Uses the radius $3$ at the top. The water surface is smaller than that.
+Wrong: $\dfrac{5}{2\pi}$ → Takes the radius equal to the depth. Similar triangles give $r=\dfrac{h}{3}$.
+Wrong: $\dfrac{135}{2\pi}$ → Differentiates as if $V=\dfrac13\pi r^2h$ with $r$ constant.
+Solution: Similar triangles give $r=\dfrac{h}{3}$, so $V=\dfrac13\pi r^2h=\dfrac{\pi h^3}{27}$ and $\dfrac{dV}{dt}=\dfrac{\pi h^2}{9}\cdot\dfrac{dh}{dt}$. With $h=2$: $\dfrac{dh}{dt}=\dfrac{9\cdot10}{4\pi}$, which is $\dfrac{45}{2\pi}$.
+
+### [speeding-up] Unit 4
+Type: Is the speed increasing?
+Question: A particle moves along the $x$-axis with velocity $v(t)=t^2-7t+6$. Which statement about its speed at $t=3$ is correct?
+Correct: The speed is increasing, because $v(3)<0$ and $a(3)<0$
+Wrong: The speed is decreasing, because $a(3)<0$ → Looks at the acceleration only. The sign of the velocity matters too.
+Wrong: The speed is decreasing, because $v(3)<0$ → Looks at the velocity only. Its sign shows direction.
+Wrong: The speed is decreasing, because $v(3)<0$ and $a(3)<0$ → The reason is right but the conclusion is reversed.
+Solution: $v(3)=-6$ and $a(3)=v'(3)=-1$. They have the same sign, so the speed is increasing.
+
+### [moving-left] Unit 4
+Type: When does a particle move left?
+Question: The position of a particle on the $x$-axis is $x(t)=2t^3-36t^2+162t$ for $0\le t\le11$. During which time interval is the particle moving to the left?
+Correct: $3<t<9$
+Wrong: $0<t<6$ → Solves $a(t)<0$ instead of $v(t)<0$.
+Wrong: $0<t<3$ and $9<t<11$ → There $v(t)>0$, so the particle moves right.
+Wrong: $9<t<11$ → Uses only the second zero of the velocity.
+Solution: $v(t)=x'(t)=6(t-3)(t-9)$. This is negative exactly when $3<t<9$.
+
+### [linear-approx] Unit 4
+Type: Linear approximation
+Question: Use the line tangent to the graph of $y=\sqrt x$ at $x=81$ to approximate $\sqrt{82.8}$. What is the approximation?
+Correct: $9.1$
+Wrong: $9.2$ → Uses the slope $\dfrac{1}{9}$. The derivative of $\sqrt x$ is $\dfrac{1}{2\sqrt x}$.
+Wrong: $10.8$ → Uses slope $1$.
+Wrong: $8.9$ → Moves in the wrong direction.
+Solution: The slope at $x=81$ is $\dfrac{1}{2\cdot9}=\dfrac{1}{18}$. So $\sqrt{82.8}\approx9+\dfrac{1}{18}\cdot1.8=9.1$.
+
+### [approx-error] Unit 4
+Type: Over- or underestimate, with the reason
+Question: The function $f$ is twice differentiable with $f(4)=3$, $f'(4)=4$ and $f''(x)>0$ for all $x$. What does the tangent line at $x=4$ give for $f(4.1)$, and how does it compare with the true value?
+Correct: $3.4$, an underestimate, because the graph of $f$ is concave up
+Wrong: $3.4$, an underestimate, because $f$ is increasing → Right conclusion, wrong reason. Increasing or decreasing does not place the line above or below the graph.
+Wrong: $3.4$, an overestimate, because $f$ is increasing → Both the conclusion and the reason are off.
+Wrong: $3.4$, an overestimate, because the graph of $f$ is concave up → The tangent line lies on the other side of the graph.
+Solution: $f(4.1)\approx3+4\cdot0.1=3.4$. Since $f''(x)>0$, the graph is concave up and the tangent line lies below it, so the value is an underestimate.
+
+### [lhospital] Unit 4
+Type: L'Hospital's rule twice
+Question: What is $\displaystyle\lim_{x\to0}\dfrac{e^{2x}-1-2x}{2x^2}$?
+Correct: $1$
+Wrong: $\dfrac{1}{2}$ → Loses one factor $2$ from the chain rule.
+Wrong: $0$ → Applies the rule once and stops at $\dfrac00$ again.
+Wrong: $2$ → Differentiates $x^2$ twice as $1$ instead of $2$.
+Solution: The form is $\dfrac00$. Differentiate top and bottom twice: $\dfrac{2e^{2x}-2}{4x}\to\dfrac{4e^{2x}}{4}\to1$.
+
+### [interpret-derivative] Unit 4
+Type: Meaning and units of a derivative
+Question: Let $V(t)$ be the volume of water in a tank, in liters, after $t$ minutes. Which is the best interpretation of $V'(9)=-0.9$?
+Correct: At $t=9$, the volume of water is decreasing at a rate of $0.9$ liters per minute.
+Wrong: At $t=9$, the volume of water is $-0.9$ liters. → That describes $V(9)$.
+Wrong: During the first $9$ minutes, the volume of water decreased $0.9$ liters. → A derivative describes one instant, not a whole period.
+Wrong: At $t=9$, the rate of change of the volume of water is decreasing by $0.9$ liters per minute. → That describes $V''(9)$.
+Solution: $V'(9)$ is the instantaneous rate of change of the volume of water at $t=9$. Its unit is liters per minute, and the sign tells the direction.
+
+### [rates-shadow] Unit 4
+Type: Related rates: the length of a shadow
+Question: A person $2$ meters tall walks away from a lamppost $8$ meters high at $3$ meters per second. How fast is the length of the person's shadow growing, in meters per second?
+Correct: $1$
+Wrong: $4$ → That is the speed of the tip of the shadow.
+Wrong: $\dfrac{3}{4}$ → Sets $\dfrac{s}{2}=\dfrac{x}{8}$. The big triangle has base $x+s$.
+Wrong: $3$ → Assumes that the shadow grows as fast as the person walks.
+Solution: Let $x$ be the distance from the post and $s$ the length of the shadow. Similar triangles give $\dfrac{x+s}{8}=\dfrac{s}{2}$, so $s=\dfrac{1}{3}x$ and $\dfrac{ds}{dt}=\dfrac{1}{3}\cdot3=1$.
+
+### [acceleration-at-rest] Unit 4
+Type: Acceleration when the particle stops
+Question: A particle moves along the $x$-axis with velocity $v(t)=3\ln(t+1)-2t$ for $t\ge0$. What is its acceleration at the time $t>0$ when it is at rest?
+Correct: $-0.601$
+Wrong: $1.000$ → Uses $t=0$, but the question asks for $t>0$.
+Wrong: $1.144$ → That is the time, not the acceleration.
+Wrong: $0.601$ → Loses the minus sign.
+Solution: Solve $v(t)=0$ for $t>0$: $t\approx1.144$. Store it, then evaluate $v'(t)=\dfrac{3}{t+1}-2\approx-0.601$.
+
+### [rates-sphere] Unit 4
+Type: Related rates: a balloon
+Question: Air is pumped into a spherical balloon at $44$ cubic centimeters per second. How fast is the radius growing, in centimeters per second, when the radius is $4.3$ centimeters?
+Correct: $0.189$
+Wrong: $0.132$ → Divides by the volume.
+Wrong: $0.757$ → Uses the area of a circle instead of the surface area $4\pi r^2$.
+Wrong: $0.407$ → Differentiates the surface area instead of the volume.
+Solution: $V=\dfrac43\pi r^3$ gives $\dfrac{dV}{dt}=4\pi r^2\dfrac{dr}{dt}$. So $\dfrac{dr}{dt}=\dfrac{44}{4\pi(4.3)^2}\approx0.189$.
+
+### [rate-of-a-rate] Unit 4
+Type: How fast is a rate changing?
+Question: Water flows through a pipe at a rate of $R(t)=9+3\sin\left(\dfrac{t^2}{5}\right)$ liters per minute, where $t$ is in minutes. At time $t=3$, how fast is the flow rate changing, in liters per minute per minute?
+Correct: $-0.818$
+Wrong: $31.272$ → That is the amount of water from $t=0$ to $t=3$.
+Wrong: $0.818$ → Loses or adds a minus sign.
+Wrong: $11.922$ → That is the flow rate $R(3)$ itself.
+Solution: The question asks for $R'(3)$. The numerical derivative in radian mode gives $R'(3)\approx-0.818$.
+
+### [rates-distance] Unit 4
+Type: Related rates: two moving cars
+Question: Two cars drive away from the same crossroads, one east at $64$ kilometers per hour and one north at $66$ kilometers per hour. How fast is the distance between them growing, in kilometers per hour, when the first car is $5$ kilometers and the second is $7$ kilometers from the crossroads?
+Correct: $90.906$
+Wrong: $130.000$ → Adds the two speeds.
+Wrong: $91.935$ → Uses $\sqrt{64^2+66^2}$. That is right only when both cars left at the same moment.
+Wrong: $8.602$ → That is the distance, not its rate of change.
+Solution: $z^2=x^2+y^2$ gives $z\dfrac{dz}{dt}=x\dfrac{dx}{dt}+y\dfrac{dy}{dt}$. With $z=\sqrt{74}$: $\dfrac{dz}{dt}=\dfrac{5\cdot64+7\cdot66}{\sqrt{74}}\approx90.906$.
+
+### [extrema-from-derivative] Unit 5
+Type: Extrema from a factored f′
+Question: The derivative of $f$ is $f'(x)=(x-1)^2(x+2)$. Which statement is true?
+Correct: $f$ has a relative minimum at $x=-2$ and no other relative extrema
+Wrong: $f$ has a relative maximum at $x=-2$ and no other relative extrema → The sign change is read in the wrong direction.
+Wrong: $f$ has a relative minimum at $x=1$ and no other relative extrema → Picks the squared factor, where the sign stays the same.
+Wrong: $f$ has relative extrema at both $x=1$ and $x=-2$ → $f'(1)=0$, but $f'$ does not change sign there because the factor is squared.
+Solution: $(x-1)^2\ge0$, so the sign of $f'$ depends only on $x+2$. It changes from negative to positive at $x=-2$, and there is no change at $x=1$.
+
+### [absolute-max] Unit 5
+Type: Absolute maximum on a closed interval
+Question: What is the absolute maximum value of $f(x)=x^3-12x-2$ on the interval $[-2, 5]$?
+Correct: $63$
+Wrong: $14$ → That is a relative maximum. The right endpoint is higher.
+Wrong: $5$ → Gives the $x$-value instead of the value of $f$.
+Wrong: $-18$ → That is the smaller of the critical values.
+Solution: $f'(x)=3(x-2)(x+2)$. Compare $f(-2)=14$, $f(2)=-18$, $f(5)=63$. The largest is $63$, at the endpoint $x=5$.
+
+### [mvt-point] Unit 5
+Type: The point in the mean value theorem
+Question: Let $f(x)=x^3+3x$. Which value of $c$ satisfies the conclusion of the mean value theorem for $f$ on $[0, 4]$?
+Correct: $\dfrac{4\sqrt3}{3}$
+Wrong: $4\sqrt3$ → Multiplies by $\sqrt3$ instead of dividing.
+Wrong: $\dfrac{4}{3}$ → Forgets to take the square root.
+Wrong: $2$ → Takes the midpoint, which works only for quadratics.
+Solution: The average rate of change is $\dfrac{f(4)-f(0)}{4}=16+3$. Solve $3c^2+3=16+3$: $c^2=\dfrac{16}{3}$, and the positive solution lies in the interval.
+
+### [mvt-guarantee] Unit 5
+Type: What must be true?
+Question: The function $f$ is differentiable for all $x$, with $f(2)=6$ and $f(7)=26$. Which statement must be true?
+Correct: There is a number $c$ in $(2, 7)$ with $f'(c)=4$
+Wrong: $f'(x)=4$ for all $x$ in $(2, 7)$ → The theorem promises one point, not every point.
+Wrong: There is a number $c$ in $(2, 7)$ with $f'(c)=0$ → That needs $f(2)=f(7)$.
+Wrong: $f$ is increasing on $[2, 7]$ → Two values say nothing about what happens in between.
+Solution: $f$ is differentiable, so it is continuous. The mean value theorem gives a $c$ with $f'(c)=\dfrac{26-6}{7-2}=4$.
+
+### [inflection-points] Unit 5
+Type: Inflection points from a factored f″
+Question: The second derivative of $f$ is $f''(x)=x(x-3)^2(x+1)$. At which values of $x$ does the graph of $f$ have a point of inflection?
+Correct: $x=-1$ and $x=0$
+Wrong: $x=3$ only → Picks the squared factor, where the sign stays the same.
+Wrong: $x=-1$, $x=0$ and $x=3$ → $f''(3)=0$, but $f''$ does not change sign there.
+Wrong: $x=-1$ only → Forgets the factor $x$.
+Solution: An inflection point needs a sign change of $f''$. The factors $x$ and $x+1$ change sign, while $(x-3)^2$ does not. So $x=-1$ and $x=0$.
+
+### [concave-interval] Unit 5
+Type: Where the graph is concave down
+Question: On which interval is the graph of $f(x)=x^3-18x^2+6$ concave down?
+Correct: $x<6$
+Wrong: $x>6$ → There $f''(x)>0$, so the graph is concave up.
+Wrong: $0<x<12$ → That is where $f$ is decreasing.
+Wrong: $x<0$ → Uses $f''(x)=6x$ and drops the $x^2$ term.
+Solution: $f''(x)=6x-36=6(x-6)$, which is negative when $x<6$.
+
+### [second-derivative-test] Unit 5
+Type: Second derivative test
+Question: The function $f$ has a continuous second derivative, with $f(7)=-7$, $f'(7)=0$ and $f''(7)=-6$. Which statement is true?
+Correct: $f$ has a relative maximum at $x=7$
+Wrong: There is not enough information → The test is inconclusive only when $f''(7)=0$.
+Wrong: The graph of $f$ has an inflection point at $x=7$ → That needs $f''$ to change sign, but $f''(7)\ne0$.
+Wrong: $f$ has a relative minimum at $x=7$ → Reverses the test. A negative second derivative means a hilltop.
+Solution: $f'(7)=0$ and $f''(7)<0$: the graph has a horizontal tangent and is concave down, so this is a relative maximum.
+
+### [fence] Unit 5
+Type: Optimization: a fence along a river
+Question: A rectangular field lies along a straight river. No fence is needed on the river side, and $56$ meters of fence are available for the other three sides. What is the greatest possible area, in square meters?
+Correct: $392$
+Wrong: $784$ → Uses $A=x(56-x)$ and counts one short side only.
+Wrong: $196$ → Makes a square with four fenced sides.
+Wrong: $14$ → That is the width that gives the greatest area.
+Solution: Let $x$ be the side perpendicular to the river. $A(x)=x(56-2x)$, $A'(x)=56-4x=0$ at $x=14$. Since $A''<0$, this is the maximum: $A=14\cdot28=392$.
+
+HẾT TỆP tracnghiem-2-en: 28 câu

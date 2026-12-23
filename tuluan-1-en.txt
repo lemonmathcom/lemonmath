@@ -1,0 +1,129 @@
+### [tuluan-rate] A rain barrel
+Đề: During a storm, rainwater runs into a barrel at a rate of $E(t)=50te^{-t/3}$ liters per hour, while a pump draws water out at a rate of $L(t)=17+3t$ liters per hour, for $0\le t\le10$ ($t$ in hours). At time $t=0$ the barrel holds $110$ liters.
+a) How many liters of rainwater run into the barrel during these $10$ hours?
+b) Is the amount of water in the barrel increasing or decreasing at time $t=6$? Give a reason for your answer.
+c) Find the amount of water in the barrel at time $t=8$.
+d) At what time $t$, for $0\le t\le10$, is the amount of water in the barrel greatest? Justify your answer.
+Gợi ý: the integral of a rate is an amount of change. The net rate here is $E(t)-L(t)$. A greatest value on a closed interval must be compared with both endpoints.
+Lời giải:
+a) The total is $$\int_0^{10}E(t)\,dt\approx380.436.$$
+
+So about $380.436$ liters.
+b) The quantity changes at the rate $E(t)-L(t)$. We have $E(6)\approx40.601$ and $L(6)=35$.
+
+Because $E(6)>L(6)$, the amount of water in the barrel is increasing at time $t=6$.
+c) Start with the initial amount and add the net change: $$110+\int_0^{8}\big(E(t)-L(t)\big)\,dt\approx213.352.$$
+
+So at time $t=8$ there are about $213.352$ liters.
+d) Let $Q(t)=110+\displaystyle\int_0^t\big(E(x)-L(x)\big)\,dx$. Then $Q'(t)=E(t)-L(t)$. Solving $E(t)=L(t)$ with the calculator gives $t\approx0.420$ and $t\approx6.576$.
+
+$Q$ is continuous on a closed interval, so the greatest value occurs at an endpoint or a critical point:
+
+| $t$ | $0$ | $0.420$ | $6.576$ | $10$ |
+|---|---|---|---|---|
+| $Q(t)$ | $110$ | $106.615$ | $222.906$ | $170.436$ |
+
+So the greatest value occurs at time $t\approx6.576$ hours.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Writes the definite integral $\int_0^{10}E(t)\,dt$. | Integrating $E(t)-L(t)$: the question asks only about what comes in.
+- a: Answer $380.436$. | Fewer than three decimal places.
+- b: Compares $E(6)$ with $L(6)$ and shows both values. | Looking at $E'(6)$. That says how the incoming rate changes, not the amount.
+- b: Concludes “increasing” with that comparison as the reason. | A correct conclusion with no reason.
+- c: Writes $110+\int_0^{8}\big(E(t)-L(t)\big)\,dt$. | Forgetting the initial amount $110$.
+- c: Answer $213.352$. | Rounding in the middle of the work.
+- d: Sets $E(t)=L(t)$, or $Q'(t)=0$. | Solving $E'(t)=0$, which finds when the incoming rate is greatest.
+- d: Argues over the whole interval with the values at $0$, $6.576$ and $10$. | Saying only that $Q'$ changes from positive to negative: that proves a relative maximum.
+- d: Answers $t\approx6.576$. | Giving $222.906$, the greatest amount, when the question asks for the time.
+
+### [tuluan-motion] A particle on the $x$-axis
+Đề: A particle moves along the $x$-axis for $0\le t\le3$. Its velocity is $v(t)=4\cos\left(\dfrac{t^2}{4}\right)+1$. At time $t=0$ the particle is at position $x=-3$.
+a) Find the acceleration of the particle at time $t=1$. Is the speed of the particle increasing or decreasing at that time? Give a reason for your answer.
+b) Find all times $t$ in the interval $0<t<3$ at which the particle changes direction. Justify your answer.
+c) Find the position of the particle at time $t=3$.
+d) Find the total distance traveled by the particle over $0\le t\le3$.
+Gợi ý: speed increases when velocity and acceleration have the same sign. A particle changes direction where the velocity changes sign, not merely where it is zero. Distance is the integral of $\lvert v(t)\rvert$.
+Lời giải:
+a) The calculator gives $a(1)=v'(1)\approx-0.495$ and $v(1)\approx4.876$.
+
+The velocity and the acceleration have opposite signs, so the speed is decreasing at time $t=1$.
+b) Solving $v(t)=0$ on $0<t<3$ gives $t\approx2.701$.
+
+The velocity changes from positive to negative there, so the particle changes direction once.
+c) The position is the starting position plus the displacement: $$x(3)=-3+\int_0^{3}v(t)\,dt\approx7.193.$$
+
+So the particle is at $x\approx7.193$.
+d) The total distance is $$\int_0^{3}\lvert v(t)\rvert\,dt\approx10.654.$$
+
+So the particle travels about $10.654$ units.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: $a(1)\approx-0.495$. | Reporting $v(1)$ instead of $v'(1)$.
+- a: States the sign of $v(1)$ as well as the sign of $a(1)$. | Looking at the acceleration alone.
+- a: Concludes “decreasing” because the signs are opposite. | Mixing up velocity and speed.
+- b: Solves $v(t)=0$ and finds $t\approx2.701$. | Solving $v'(t)=0$.
+- b: Justifies with a sign change of $v$. | Saying only that $v(t)=0$. A particle can stop and go on in the same direction.
+- c: Writes $-3+\int_0^{3}v(t)\,dt$. | Forgetting the starting position.
+- c: Answer $7.193$. | A sign error when adding the starting position.
+- d: Writes $\int_0^{3}\lvert v(t)\rvert\,dt$. | Leaving out the absolute value, which gives the displacement $10.193$.
+- d: Answer $10.654$. | Splitting the integral at rounded times.
+
+### [tuluan-region] A region and its solids
+Đề: Let $f(x)=2\ln(x+1)$ and $g(x)=\dfrac{x^2}{3}$. Let $R$ be the region in the first quadrant enclosed by the graphs of $f$ and $g$. The graphs intersect at the origin and at a point with $x$-coordinate $b>0$.
+a) Find the area of $R$.
+b) Find the volume of the solid generated when $R$ is rotated about the line $y=-2$.
+c) Region $R$ is the base of a solid. Each cross section perpendicular to the $x$-axis is a semicircle with its diameter in $R$. Find the volume of the solid.
+d) The vertical line $x=k$ divides $R$ into two regions of equal area. Write an equation for $k$ and solve it.
+Gợi ý: a semicircle with diameter $s$ has area $\dfrac{\pi}{8}s^2$. The distance from $y=f(x)$ to the line $y=-2$ is $f(x)+2$.
+Lời giải:
+a) Solving $f(x)=g(x)$ with the calculator gives $b\approx2.84176$. Store this value. On $(0, b)$ we have $f(x)>g(x)$, so the area is $$\int_0^b\big(f(x)-g(x)\big)\,dx\approx2.108.$$
+b) The outer radius is $f(x)+2$ and the inner radius is $g(x)+2$. Therefore $$V=\pi\int_0^b\Big[\big(f(x)+2\big)^2-\big(g(x)+2\big)^2\Big]\,dx\approx42.474.$$
+c) At $x$ the diameter is $f(x)-g(x)$, so the area of the cross section is $\dfrac{\pi}{8}\big(f(x)-g(x)\big)^2$ and the volume is $$\frac{\pi}{8}\int_0^b\big(f(x)-g(x)\big)^2\,dx\approx0.733.$$
+d) The left part must hold half of the area: $$\int_0^k\big(f(x)-g(x)\big)\,dx=\frac12\int_0^b\big(f(x)-g(x)\big)\,dx.$$
+
+Solving with the calculator gives $k\approx1.361$.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Definite integral of $f(x)-g(x)$ with limits $0$ and $b$. | Subtracting in the wrong order.
+- a: Answer $2.108$. | Rounding $b$ at the start.
+- b: Form $R^2-r^2$ with radii measured from $y=-2$. | Rotating about the $x$-axis.
+- b: Both radii correct: $f(x)+2$ and $g(x)+2$. | Writing $f(x)-2$, which places the axis on the other side.
+- b: $\pi$, the limits, and the answer $42.474$. | Forgetting $\pi$ in the final calculation.
+- c: Integrand $\dfrac{\pi}{8}\big(f(x)-g(x)\big)^2$. | Using $\dfrac{\pi}{2}\big(f(x)-g(x)\big)^2$, which takes the diameter as the radius.
+- c: Answer $0.733$. | Writing $f(x)^2-g(x)^2$ inside the integral.
+- d: An equation in which one part equals half of the whole area. | Setting $k=\dfrac b2$. Half of the width is not half of the area.
+- d: $k\approx1.361$. | Fewer than three decimal places.
+
+### [tuluan-table] A bubble
+Đề: A bubble is a sphere of radius $r(t)$ centimeters, where $t$ is measured in seconds. The function $r$ is twice differentiable and increasing. Selected values are given in the table.
+
+| $t$ | $0$ | $2$ | $3$ | $7$ | $10$ |
+|---|---|---|---|---|---|
+| $r(t)$ | $4$ | $5$ | $6$ | $9$ | $11$ |
+a) Approximate $r'(1)$ using the data in the table. Show the computations that lead to your answer and indicate units of measure.
+b) Must there be a time $t$, for $2<t<3$, at which $r(t)=\dfrac{11}{2}$? Justify your answer.
+c) Use a right Riemann sum with the four subintervals in the table to approximate $\displaystyle\int_0^{10}r(t)\,dt$. Is this approximation greater than or less than the integral? Give a reason for your answer.
+d) At time $t=2$, $r'(2)=\dfrac{1}{3}$. Find the rate of change of the volume at that time. Indicate units of measure.
+Gợi ý: the intermediate value theorem needs a continuous function. Whether a right sum is too large depends on whether $r$ is increasing or decreasing. For part d), use the chain rule on $V=\dfrac43\pi r^3$.
+Lời giải:
+a) Time $t=1$ lies between $0$ and $2$, so $$r'(1)\approx\frac{r(2)-r(0)}{2-0}=\frac{5-4}{2}=\dfrac{1}{2}.$$
+
+So $r'(1)\approx\dfrac{1}{2}$ centimeters per second.
+b) $r$ is differentiable, so $r$ is continuous on $[2, 3]$. We have $r(2)=5$ and $r(3)=6$, and $\dfrac{11}{2}$ lies between these two values.
+
+By the intermediate value theorem there is a time $t$ in $(2, 3)$ with $r(t)=\dfrac{11}{2}$. So the answer is yes.
+c) The right Riemann sum is $$2\cdot5+1\cdot6+4\cdot9+3\cdot11=85.$$
+
+Because $r$ is increasing, the right endpoint gives the largest value on each subinterval. The approximation is greater than the integral.
+d) $V=\dfrac43\pi r^3$, so by the chain rule $$\frac{dV}{dt}=4\pi r^2\,\frac{dr}{dt}.$$
+
+At $t=2$ we have $r=5$ and $\dfrac{dr}{dt}=\dfrac{1}{3}$. The rate is $\dfrac{100\pi}{3}$ cubic centimeters per second.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: A difference quotient with both parts shown: $\dfrac{5-4}{2-0}$. | Writing only the final number.
+- a: Units: centimeters per second. | Writing “centimeters”.
+- b: Shows that $\dfrac{11}{2}$ lies between $5$ and $6$. | Saying “yes” from the look of the table.
+- b: Says that $r$ is differentiable, *therefore* continuous, and concludes with the intermediate value theorem. | Leaving out continuity. This is the most common loss here.
+- c: A right sum with the widths $2$, $1$, $4$, $3$. | Using the left endpoints.
+- c: Answer $85$. | Using one common width.
+- c: “Greater”, because $r$ is increasing. | Using concavity as the reason. That belongs to trapezoids.
+- d: $\dfrac{dV}{dt}=4\pi r^2\,\dfrac{dr}{dt}$. | Forgetting the factor $\dfrac{dr}{dt}$.
+- d: Answer $\dfrac{100\pi}{3}$ cubic centimeters per second. | Substituting $t=2$ for $r$.
+
+HẾT TỆP tuluan-1-en

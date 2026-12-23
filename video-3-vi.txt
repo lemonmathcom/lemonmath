@@ -1,0 +1,56 @@
+### [video-11] “Đồ thị” nào? Hai chữ làm mất điểm
+Cảnh 1 (Mở đầu): Bạn có thể mất một điểm chỉ vì hai chữ: đồ thị. Năm 2025, khoảng 18 phần trăm bài thi AB giải thích được điểm uốn trong câu có đồ thị.
+Cảnh 2 (Đề bài): Trước mắt bạn là đồ thị của f. Hàm g là tích phân của f từ 0 đến x. f tăng đến x bằng 3 rồi giảm. Vì sao g có điểm uốn tại x bằng 3?
+Cảnh 3 (Lỗi hay gặp): Bài mất điểm viết: vì đồ thị đổi từ tăng sang giảm tại x bằng 3. Đồ thị của hàm nào, f hay g? Trong bài có đến hai hàm. Người chấm không được đoán giúp bạn, dù biết rõ bạn muốn nói gì.
+Cảnh 4 (Cây cầu): Hãy bắc một cây cầu giữa hai hàm: g phẩy bằng f. Đồ thị trước mặt là đồ thị của đạo hàm của g. Vậy độ cao của f cho biết độ dốc của g. Còn độ dốc của f cho biết bề lõm của g. Mỗi thứ nằm đúng một tầng.
+Cảnh 5 (Nhìn hai đồ thị): Đặt đồ thị g ngay bên dưới. Từ 0 đến 3, f tăng, nên g lõm lên. Từ 3 đến 6, f giảm, nên g lõm xuống. Bề lõm đổi tại 3: đó là điểm uốn. Còn tại 4,5, f đi từ dương sang âm. Ở đó g đạt cực đại, không phải điểm uốn.
+Cảnh 6 (Đào sâu): Một chi tiết thú vị: f có góc nhọn tại 3, nên g hai phẩy tại 3 không tồn tại. Vậy câu «vì g hai phẩy bằng 0» là sai hẳn. Điểm uốn cần bề lõm đổi, không cần g hai phẩy bằng 0. Bài được điểm viết: vì g phẩy bằng f, và f đổi từ tăng sang giảm tại x bằng 3.
+Cảnh 7 (Chốt lại): Đừng để chữ nó, chữ đồ thị đứng một mình. Hãy viết hẳn tên hàm: f, g hay g phẩy. Vài chữ ấy đáng giá một điểm.
+Câu hỏi ghim: Vẫn hai hàm ấy. Tại x = 4,5, g có gì đặc biệt? Viết lí do có tên hàm.
+Đáp án: g đạt cực đại, vì g′ = f và f đổi từ dương sang âm tại x = 4,5.
+
+### [video-12] Kết luận đúng, lí do sai: ước lượng cao hay thấp?
+Cảnh 1 (Mở đầu): Hai bạn cùng trả lời: nhỏ hơn. Cả hai đều đúng kết luận. Một bạn được điểm, một bạn thì không. Khác nhau ở đúng một câu lí do.
+Cảnh 2 (Đề bài): Ta dùng tiếp tuyến tại x bằng 1 để ước lượng f của 1,2. Biết f hai phẩy dương trên đoạn từ 1 đến 2. Ước lượng ấy lớn hơn hay nhỏ hơn giá trị thật?
+Cảnh 3 (Lỗi hay gặp): Bài mất điểm viết: nhỏ hơn, vì f đồng biến. Nhưng đề đâu có cho f đồng biến. Nhìn hình mà xem, f đang nghịch biến. Vậy mà kết luận vẫn là nhỏ hơn. Rõ ràng, đồng biến hay nghịch biến không phải là lí do.
+Cảnh 4 (Làm thí nghiệm): Làm một thí nghiệm nhỏ. Bên trái, hàm giảm: tiếp tuyến cho 1,6, giá trị thật là 1,64. Bên phải, hàm tăng: tiếp tuyến cho 1,4, giá trị thật là 1,44. Một hàm giảm, một hàm tăng, mà cả hai đều hụt đúng 0,04. Chúng giống nhau ở điểm nào? Ở f hai phẩy, đều bằng 2.
+Cảnh 5 (Đào sâu): Bề lõm quyết định dấu của khe hở, và cả độ lớn nữa. Khe hở gần bằng một nửa f hai phẩy, nhân bình phương khoảng cách. Một nửa của 2, nhân 0,2 bình phương, đúng bằng 0,04. f hai phẩy dương thì đồ thị cong lên, rời khỏi tiếp tuyến về phía trên.
+Cảnh 6 (Hình thang): Hình thang thì ngược lại. Đồ thị lõm lên nằm dưới dây cung, nên tổng hình thang lớn hơn tích phân: 1,5 so với khoảng 1,333. Nhớ theo cặp: tiếp tuyến và hình thang thì hỏi bề lõm. Tổng trái và tổng phải thì hỏi đồng biến, nghịch biến.
+Cảnh 7 (Chốt lại): Bài được điểm viết: f hai phẩy dương, đồ thị f lõm lên, tiếp tuyến nằm dưới, nên ước lượng nhỏ hơn. Đúng kết luận, đúng cả lí do. Thử câu hỏi ghim nhé.
+Câu hỏi ghim: Biết f″ < 0 trên [0; 4]. Tổng hình thang lớn hơn hay nhỏ hơn tích phân của f từ 0 đến 4? Vì sao?
+Đáp án: Nhỏ hơn. Đồ thị f lõm xuống nên mọi dây cung nằm dưới đồ thị.
+
+### [video-13] Phương trình vi phân: đặt hằng số C đúng lúc, chọn dấu đúng nhánh
+Cảnh 1 (Mở đầu): Bài này có hai chỗ dễ mất điểm: một chữ C đặt muộn, và một dấu trừ bị quên. Mỗi chỗ chỉ một kí hiệu, nhưng đi sai là lạc sang một đường cong khác.
+Cảnh 2 (Đề bài): Đạo hàm của y bằng x chia y, và y của 0 bằng âm 3. Mỗi đoạn ngắn trên hình cho biết độ dốc tại điểm ấy. Ta cần đường cong đi qua chấm vàng và luôn theo đúng các đoạn ngắn này.
+Cảnh 3 (Tách biến): Bước đầu tiên là tách biến. Mọi thứ của y về một bên, mọi thứ của x về bên kia: y dy bằng x dx. Không tách thì không thể lấy tích phân, vì y là một hàm chưa biết của x.
+Cảnh 4 (Đặt C ngay lúc này): Lấy tích phân hai vế và đặt C ngay tại đây. Thay x bằng 0, y bằng âm 3, ta được C bằng 9 phần 2. Vì sao phải đặt lúc này? Vì C là một phần của phép tích phân. Nếu biến đổi xong mới thêm C, nó đứng sai chỗ, và hàm tìm được không còn thoả phương trình.
+Cảnh 5 (Chọn nhánh): Nhân đôi, ta được y bình phương bằng x bình phương cộng 9. Khai căn thì có hai khả năng, cộng và trừ. Điều kiện đầu quyết định: tại 0, y bằng âm 3, tức là số âm. Vậy ta chọn dấu trừ. Dấu cộng cho nhánh trên, không hề đi qua điểm đã cho.
+Cảnh 6 (Đào sâu: tự kiểm tra): Phương trình vi phân có một món quà: bạn luôn tự kiểm tra được. Lấy đạo hàm của kết quả, ta được âm x chia căn của x bình phương cộng 9. Mà âm của căn ấy chính là y. Vậy đạo hàm đúng bằng x chia y. Khớp cả phương trình, khớp cả điểm đầu, bài đã đúng.
+Cảnh 7 (Chốt lại): Tách biến, tích phân, thêm C. Thay điều kiện đầu, rồi giải ra y và chọn nhánh. Năm bước, đúng thứ tự ấy. Câu hỏi ghim giúp bạn tập trọn một lượt.
+Câu hỏi ghim: Giải y′ = 2xy với y(0) = 5.
+Đáp án: y = 5 · e^(x²). Tách biến: (1 chia y) dy = 2x dx, nên ln|y| = x² + C và C = ln 5; y dương vì y(0) = 5.
+
+### [video-14] Bể nước: khi nào nước nhiều nhất?
+Cảnh 1 (Mở đầu): Van xả đã mở, nước đang chảy ra, vậy mà mực nước vẫn dâng lên. Bao giờ nó mới dừng? Trả lời được câu này là bạn nắm được dạng tự luận gặp rất thường xuyên.
+Cảnh 2 (Đề bài): Bể có sẵn 20 lít. Nước chảy vào đều đặn 6 lít mỗi phút. Van xả mở dần, sau t phút thì chảy ra t lít mỗi phút. Trong 9 phút đầu, lúc nào nước nhiều nhất, và nhiều nhất là bao nhiêu lít?
+Cảnh 3 (Lỗi hay gặp): Có hai lỗi hay gặp. Lỗi thứ nhất: nghĩ rằng cứ mở van là nước giảm. Lỗi thứ hai: chỉ cộng phần chảy vào, quên phần chảy ra và quên cả 20 lít có sẵn. Bể nước giống một tài khoản. Phải tính số dư đầu kì, tiền vào và tiền ra.
+Cảnh 4 (Lập công thức): Lượng nước tại t bằng 20 cộng tích phân của tốc độ vào trừ tốc độ ra. Lấy đạo hàm, theo định lí cơ bản, tốc độ thay đổi của lượng nước là 6 trừ t. Khi 6 lớn hơn t, nước vẫn dâng, dù van đang mở.
+Cảnh 5 (Đào sâu): Nhìn hai đồ thị tốc độ. Trước phút thứ 6, đường vào nằm trên đường ra. Khoảng hở giữa hai đường là phần nước được giữ lại, và diện tích của nó là 18 lít. Đến phút thứ 6, hai tốc độ bằng nhau. Sau đó nước ra nhanh hơn nước vào. Vậy nước nhiều nhất đúng lúc hai tốc độ bằng nhau.
+Cảnh 6 (Bài được điểm): Trên một đoạn đóng, hãy so sánh cả hai đầu mút. Lúc đầu 20 lít. Phút thứ 6, 38 lít. Phút thứ 9, 33,5 lít. Vậy nhiều nhất là 38 lít, tại phút thứ 6. Nhớ ghi đơn vị. Đơn vị cho thấy bạn hiểu con số ấy là gì.
+Cảnh 7 (Chốt lại): Lượng bằng ban đầu, cộng tích phân của vào trừ ra. Bể nước, hành khách, xe trong bãi, tất cả cùng một công thức. Mời bạn làm câu hỏi ghim.
+Câu hỏi ghim: Vẫn bể ấy. Lúc t = 8 phút, lượng nước đang tăng hay giảm, với tốc độ bao nhiêu?
+Đáp án: Đang giảm 2 lít mỗi phút, vì tốc độ vào trừ tốc độ ra bằng 6 − 8 = −2.
+
+### [video-15] Thể tích vòng đệm: vì sao không được bình phương hiệu?
+Cảnh 1 (Mở đầu): Muốn tính phần bánh của một chiếc bánh vòng, bạn lấy hình tròn lớn trừ đi cái lỗ. Ai cũng thấy đúng. Vậy mà trong bài thể tích, rất nhiều bạn lại làm khác.
+Cảnh 2 (Đề bài): Lấy miền giữa hai đường y bằng x và y bằng x bình phương, từ 0 đến 1. Quay quanh trục hoành, ta được một khối rỗng ruột. Thể tích của nó là bao nhiêu?
+Cảnh 3 (Lỗi hay gặp): Bài mất điểm lấy hiệu hai hàm rồi mới bình phương. Hãy xem công thức ấy đang đo cái gì. Nó đo một hình tròn đặc, có bán kính bằng bề rộng của vành. Hình ấy không có trong khối này. Kết quả nhỏ hơn thể tích thật đúng 4 lần.
+Cảnh 4 (Làm đúng): Cắt khối tại x. Lát cắt là một vành khăn. Bán kính ngoài R bằng x, bán kính trong r bằng x bình phương. Bình phương từng bán kính trước, rồi mới trừ. Tích phân từ 0 đến 1, nhân pi, ta được 2 pi phần 15.
+Cảnh 5 (Đào sâu): R bình phương trừ r bình phương có một ý nghĩa đẹp. Nó bằng R cộng r, nhân R trừ r. Vậy diện tích vành khăn bằng chu vi trung bình nhân bề rộng. Cắt vành ra và duỗi thẳng, bạn được gần như một dải ruy băng. Bề rộng chỉ là một nửa câu chuyện. Vành ấy lớn hay nhỏ còn tuỳ nó nằm cách trục bao xa.
+Cảnh 6 (Đổi trục quay): Đề hay đổi trục quay. Quay quanh đường y bằng âm 1 thì sao? Bán kính là khoảng cách đến trục, nên cả hai đều dài thêm 1: x cộng 1 và x bình phương cộng 1. Đừng học thuộc công thức. Hãy vẽ mũi tên từ trục quay, và đọc độ dài của nó.
+Cảnh 7 (Chốt lại): Bình phương trước, trừ sau. Bán kính là khoảng cách đến trục quay. Nhớ chiếc bánh vòng, bạn sẽ không sai nữa. Câu hỏi ghim đổi trục thêm một lần cho bạn thử.
+Câu hỏi ghim: Vẫn miền ấy, quay quanh đường y = 2. Bán kính ngoài R và bán kính trong r là gì?
+Đáp án: R = 2 − x² và r = 2 − x. Trục ở phía trên, nên đường thấp hơn, y = x², lại ở xa trục hơn.
+
+HẾT TỆP video-3-vi

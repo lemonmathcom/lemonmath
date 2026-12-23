@@ -1,0 +1,119 @@
+### [tuluan-plane] Một hạt trong mặt phẳng
+Đề: Một hạt chuyển động trong mặt phẳng $xy$, vị trí lúc $t$ là $(x(t); y(t))$ với $0\le t\le3$, trong đó $\dfrac{dx}{dt}=\sqrt{t+5}$ và $\dfrac{dy}{dt}=4\cos\left(\dfrac{t^2}{2}\right)$. Lúc $t=0$, hạt ở điểm $(2; -2)$.
+a) Tìm tốc độ và véc-tơ gia tốc của hạt lúc $t=1$.
+b) Tìm tung độ của hạt lúc $t=3$.
+c) Tìm tổng quãng đường hạt đi được trong $0\le t\le3$.
+d) Trong khoảng $0<t<3$, tiếp tuyến của quỹ đạo nằm ngang tại thời điểm nào? Tìm hoành độ của hạt lúc đó.
+Gợi ý: tốc độ là $\sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}$, và quãng đường là tích phân của tốc độ. Tiếp tuyến nằm ngang khi $\dfrac{dy}{dt}=0$ còn $\dfrac{dx}{dt}\ne0$.
+Lời giải:
+a) Tốc độ là $$\sqrt{\big(x'(1)\big)^2+\big(y'(1)\big)^2}\approx4{,}280.$$
+
+Véc-tơ gia tốc là $\left\langle x''(1),\,y''(1)\right\rangle\approx\left\langle 0{,}204,\,-1{,}918\right\rangle$.
+b) Giá trị ban đầu cộng độ thay đổi: $$y(3)=-2+\int_0^{3}4\cos\left(\frac{t^2}{2}\right)dt\approx0{,}306.$$
+c) Quãng đường là tích phân của tốc độ: $$\int_0^{3}\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt\approx11{,}950.$$
+d) Giải $\dfrac{dy}{dt}=0$ trên $0<t<3$ được $t\approx1{,}772$. Khi đó $\dfrac{dx}{dt}>0$ nên tiếp tuyến nằm ngang.
+
+Hoành độ của hạt là $2+\displaystyle\int_0^{1{,}772}\sqrt{t+5}\,dt\approx6{,}296$.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Tốc độ $4{,}280$. | Cộng $x'(1)$ với $y'(1)$.
+- a: Đúng cả hai thành phần của véc-tơ gia tốc. | Ghi véc-tơ vận tốc.
+- b: Viết được $-2+\int_0^{3}\dfrac{dy}{dt}\,dt$. | Dùng hoành độ ban đầu $2$.
+- b: Đáp số $0{,}306$. | Máy tính đang để chế độ độ.
+- c: Tích phân của tốc độ với hai cận đúng. | Tính khoảng cách thẳng giữa hai vị trí.
+- c: Đáp số $11{,}950$. | Quên dấu căn dưới dấu tích phân.
+- d: Đặt $\dfrac{dy}{dt}=0$. | Đặt $\dfrac{dx}{dt}=0$, điều kiện của tiếp tuyến thẳng đứng.
+- d: $t\approx1{,}772$. | Không kiểm tra $\dfrac{dx}{dt}\ne0$.
+- d: Hoành độ $6{,}296$, có ghi tích phân. | Quên giá trị ban đầu $2$.
+
+### [tuluan-polar] Đường limaçon và đường tròn
+Đề: Cho hai đường cong cực $r=5$ và $r=4+3\cos\theta$ với $-\pi\le\theta\le\pi$. Gọi $S$ là miền nằm trong $r=4+3\cos\theta$ và ngoài $r=5$.
+a) Tính diện tích của $S$.
+b) Tìm hệ số góc của tiếp tuyến với đường cong $r=4+3\cos\theta$ tại $\theta=\dfrac{\pi}{3}$.
+c) Với $0\le\theta\le\dfrac{\pi}{2}$, gọi $w(\theta)$ là hiệu giữa giá trị $r$ của đường $r=4+3\cos\theta$ và của đường tròn. Tìm $w'(\theta)$ tại $\theta=\dfrac{\pi}{6}$ và cho biết dấu của nó có ý nghĩa gì.
+d) Một hạt chạy trên đường $r=4+3\cos\theta$ sao cho $\dfrac{d\theta}{dt}=3$ với mọi $t$. Tìm $\dfrac{dr}{dt}$ lúc $\theta=\dfrac{\pi}{3}$. Khi đó hạt đang lại gần hay ra xa gốc toạ độ?
+Gợi ý: diện tích giữa hai đường cong cực là $\dfrac12\displaystyle\int\big(r_1^2-r_2^2\big)\,d\theta$. Khi tìm hệ số góc, dùng $x=r\cos\theta$ và $y=r\sin\theta$.
+Lời giải:
+a) Hai đường cong cắt nhau khi $4+3\cos\theta=5$, tức là $\cos\theta=\dfrac{1}{3}$ và $\theta\approx\pm1{,}23096$. Lưu $\alpha=1{,}23096\ldots$ Diện tích là $$\frac12\int_{-\alpha}^{\alpha}\Big[\big(4+3\cos\theta\big)^2-25\Big]\,d\theta\approx18{,}502.$$
+b) Với $x=r\cos\theta$ và $y=r\sin\theta$, máy tính cho tại $\theta=\dfrac{\pi}{3}$: $\dfrac{dy}{d\theta}\approx0{,}500$ và $\dfrac{dx}{d\theta}\approx-6{,}062$. Hệ số góc là $$\frac{dy}{dx}=\frac{\frac{dy}{d\theta}}{\frac{dx}{d\theta}}\approx-0{,}082.$$
+c) $w(\theta)=4+3\cos\theta-5$, nên $w'(\theta)=-3\sin\theta$ và $w'\left(\dfrac{\pi}{6}\right)\approx-1{,}500$.
+
+Giá trị này âm: khi $\theta$ tăng qua $\dfrac{\pi}{6}$, khoảng cách giữa hai đường cong, đo dọc theo tia từ gốc toạ độ, đang giảm.
+d) Theo đạo hàm hàm hợp, $$\frac{dr}{dt}=\frac{dr}{d\theta}\cdot\frac{d\theta}{dt}=-3\sin\frac{\pi}{3}\cdot3\approx-7{,}794.$$
+
+Ở đây $r>0$ và $\dfrac{dr}{dt}<0$, nên hạt đang lại gần gốc toạ độ.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Hàm dưới dấu tích phân $\big(4+3\cos\theta\big)^2-25$, tức hiệu hai bình phương. | Bình phương hiệu của hai giá trị $r$.
+- a: Hai cận tại giao điểm và thừa số $\dfrac12$. | Lấy tích phân từ $-\pi$ đến $\pi$.
+- a: Đáp số $18{,}502$. | Làm tròn cận còn hai chữ số.
+- b: Dùng $\dfrac{dy}{dx}=\dfrac{dy}{d\theta}\div\dfrac{dx}{d\theta}$. | Lấy $\dfrac{dr}{d\theta}$ làm hệ số góc.
+- b: Đáp số $-0{,}082$. | Chia ngược tử và mẫu.
+- c: $w'\left(\dfrac{\pi}{6}\right)\approx-1{,}500$. | Tính $w$ thay cho $w'$.
+- c: Nói được khoảng cách giữa hai đường cong đang giảm tại đó. | Nói “đường cong đang giảm” mà không nêu rõ đại lượng nào.
+- d: $\dfrac{dr}{dt}\approx-7{,}794$. | Quên nhân với $\dfrac{d\theta}{dt}=3$.
+- d: “Lại gần gốc”, vì $r>0$ và $\dfrac{dr}{dt}<0$. | Không nói tới dấu của $r$.
+
+### [tuluan-logistic] Mô hình logistic nhìn từ ba phía
+Đề: Gọi $y=f(x)$ là nghiệm riêng của phương trình vi phân $\dfrac{dy}{dx}=\dfrac{1}{4}y(5-y)$ với $f(0)=1$.
+a) Tìm $\displaystyle\lim_{x\to\infty}f(x)$. Nghiệm tăng nhanh nhất khi $y$ bằng bao nhiêu?
+b) Tìm $\dfrac{d^2y}{dx^2}$ theo $y$ và $\dfrac{dy}{dx}$, rồi tính giá trị tại $x=0$.
+c) Viết đa thức Taylor bậc hai của $f$ quanh $x=0$ và dùng nó để tính gần đúng $f(1)$.
+d) Dùng phương pháp Euler, bắt đầu từ $x=0$ với hai bước bằng nhau, để tính gần đúng $f(1)$.
+e) Bước Euler thứ nhất cho giá trị gần đúng của $f\left(\dfrac12\right)$. Biết $f\left(\dfrac12\right)<\dfrac{5}{2}$. Giá trị gần đúng này lớn hơn hay nhỏ hơn $f\left(\dfrac12\right)$? Giải thích.
+Gợi ý: nghiệm logistic với $0<f(0)<K$ tiến tới $K$ và tăng nhanh nhất tại $\dfrac K2$. Khi $y<\dfrac K2$, đồ thị lõm lên.
+Lời giải:
+a) Đây là phương trình logistic với sức chứa $5$. Vì $0<1<5$ nên $\displaystyle\lim_{x\to\infty}f(x)=5$. Nghiệm tăng nhanh nhất ở một nửa sức chứa, $y=\dfrac{5}{2}$.
+b) Viết $\dfrac{dy}{dx}=\dfrac{1}{4}(5y-y^2)$. Khi đó $$\frac{d^2y}{dx^2}=\frac{1}{4}(5-2y)\frac{dy}{dx}.$$
+
+Tại $x=0$ ta có $y=1$ và $\dfrac{dy}{dx}=1$, nên $f''(0)=\dfrac{1}{4}\cdot3\cdot1=\dfrac{3}{4}$.
+c) $P_2(x)=f(0)+f'(0)x+\dfrac{f''(0)}{2!}x^2$, tức là $$P_2(x)=1+x+\dfrac{3}{8}x^2.$$
+
+Vậy $f(1)\approx P_2(1)=\dfrac{19}{8}$.
+d) Bước 1, hệ số góc $1$: $f\left(\dfrac12\right)\approx1+\dfrac12\cdot1=\dfrac{3}{2}$.
+
+Bước 2, hệ số góc $\dfrac{1}{4}\cdot\dfrac{3}{2}\left(5-\dfrac{3}{2}\right)=\dfrac{21}{16}$: $f(1)\approx\dfrac{3}{2}+\dfrac12\cdot\dfrac{21}{16}=\dfrac{69}{32}$.
+e) Trên $\left[0; \dfrac12\right]$, nghiệm đồng biến và luôn nhỏ hơn $\dfrac{5}{2}$, nên $5-2y>0$ và $\dfrac{dy}{dx}>0$. Do đó $\dfrac{d^2y}{dx^2}>0$ và đồ thị $f$ lõm lên.
+
+Bước Euler thứ nhất đi theo tiếp tuyến tại $x=0$, nằm dưới đồ thị. Vậy giá trị gần đúng nhỏ hơn $f\left(\dfrac12\right)$.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Giới hạn $5$. | Đi giải phương trình trước. Dạng của phương trình đã cho biết giới hạn.
+- a: Tăng nhanh nhất tại $y=\dfrac{5}{2}$. | Trả lời $x=\dfrac{5}{2}$.
+- b: Dùng đạo hàm hàm hợp, giữ thừa số $\dfrac{dy}{dx}$. | Chỉ viết $\dfrac{1}{4}(5-2y)$.
+- b: $f''(0)=\dfrac{3}{4}$. | Thay $y$ bằng $0$.
+- c: Đa thức Taylor với hệ số $\dfrac{3}{8}$ của $x^2$. | Quên chia cho $2!$.
+- c: $f(1)\approx\dfrac{19}{8}$. | Viết $f(1)=\ldots$ với dấu bằng.
+- d: Hai bước Euler độ dài $\dfrac12$, có trình bày. | Dùng lại hệ số góc của bước đầu cho bước hai.
+- d: Đáp số $\dfrac{69}{32}$. | Sai số học. Để nguyên biểu thức chưa rút gọn vẫn được điểm.
+- e: “Nhỏ hơn”, vì đồ thị lõm lên trên cả bước. | Chỉ nêu dấu của $f''(0)$. Một điểm chưa nói lên cả khoảng.
+
+### [tuluan-series] Chuỗi dựng từ các đạo hàm
+Đề: Hàm số $f$ có đạo hàm mọi cấp tại $x=-2$ và $f(-2)=1$. Với $n\ge1$, đạo hàm cấp $n$ của $f$ tại $x=-2$ là $$f^{(n)}(-2)=\frac{(n-1)!}{4^n}.$$ Chuỗi Taylor của $f$ quanh $x=-2$ hội tụ đến $f(x)$ tại mọi $x$ thuộc khoảng hội tụ.
+a) Viết bốn số hạng đầu và số hạng tổng quát của chuỗi Taylor của $f$ quanh $x=-2$.
+b) Dùng tiêu chuẩn tỉ số để tìm khoảng hội tụ của chuỗi. Xét cả hai đầu mút.
+c) Dùng bốn số hạng đầu để tính gần đúng $f(-3)$. Chứng minh giá trị này sai khác $f(-3)$ ít hơn $\dfrac{1}{20}$.
+Gợi ý: hệ số của $(x+2)^n$ là $\dfrac{f^{(n)}(-2)}{n!}$, và $\dfrac{(n-1)!}{n!}=\dfrac1n$. Với chuỗi đan dấu có số hạng giảm dần về $0$, sai số không vượt quá số hạng đầu tiên bị bỏ.
+Lời giải:
+a) Các hệ số là $\dfrac{f^{(n)}(-2)}{n!}=\dfrac{1}{n\cdot4^n}$. Vậy chuỗi bắt đầu bằng $$1+\frac{x+2}{4}+\frac{(x+2)^2}{32}+\frac{(x+2)^3}{192}+\cdots$$
+
+và số hạng tổng quát là $\dfrac{(x+2)^n}{n\cdot4^n}$ với $n\ge1$.
+b) $$\lim_{n\to\infty}\left\lvert\frac{(x+2)^{n+1}}{(n+1)4^{n+1}}\cdot\frac{n\cdot4^n}{(x+2)^n}\right\rvert=\frac{\lvert x+2\rvert}{4}.$$
+
+Chuỗi hội tụ khi giới hạn này nhỏ hơn $1$, tức là với $-6<x<2$.
+
+Tại $x=-6$, các số hạng là $\dfrac{(-1)^n}{n}$: đan dấu và giảm dần về $0$, nên chuỗi hội tụ theo tiêu chuẩn chuỗi đan dấu. Tại $x=2$, các số hạng là $\dfrac1n$, tức chuỗi điều hoà, phân kì.
+
+Vậy khoảng hội tụ là $-6\le x<2$.
+c) Tại $x=-3$ ta có $x+2=-1$, nên giá trị gần đúng là $$1-\frac{1}{4}+\frac{1}{32}-\frac{1}{192}=\dfrac{149}{192}.$$
+
+Tại điểm này, chuỗi đan dấu và các số hạng $\dfrac{1}{n\cdot4^n}$ giảm dần về $0$. Vì vậy sai số không vượt quá số hạng đầu tiên bị bỏ: $$\left\lvert f(-3)-\dfrac{149}{192}\right\rvert\le\frac{1}{4\cdot4^4}=\frac{1}{1024}<\frac{1}{20}.$$
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Hai số hạng đầu đúng. | Lấy $f^{(n)}(-2)$ làm hệ số mà quên $n!$.
+- a: Số hạng thứ ba và thứ tư đúng. | Thêm dấu đan xen vào chuỗi mọi hệ số đều dương.
+- a: Số hạng tổng quát $\dfrac{(x+2)^n}{n\cdot4^n}$. | Rút gọn sai $(n-1)!$ với $n!$.
+- b: Lập được tỉ số hai số hạng liên tiếp. | Bỏ giới hạn hoặc dấu giá trị tuyệt đối.
+- b: Tìm được khoảng $-6<x<2$. | Chỉ ghi bán kính $4$.
+- b: Xét cả hai đầu mút, nêu rõ điều kiện, rồi kết luận khoảng hội tụ. | Gọi tên tiêu chuẩn mà không chỉ ra điều kiện được thoả mãn.
+- c: Nói rõ tại $x=-3$, chuỗi đan dấu và các số hạng giảm dần về $0$. | Dùng cận sai số mà không nêu các điều kiện này.
+- c: Dùng số hạng đầu tiên bị bỏ $\dfrac{1}{1024}$. | Dùng số hạng cuối được giữ lại, $\dfrac{1}{192}$.
+- c: Kết luận bằng bất đẳng thức: $\dfrac{1}{1024}<\dfrac{1}{20}$. | Viết “sai số $=\dfrac{1}{1024}$”.
+
+HẾT TỆP tuluan-3-vi

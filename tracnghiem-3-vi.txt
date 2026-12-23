@@ -1,0 +1,259 @@
+### [open-box] Unit 5
+Tên dạng: Tối ưu: hộp không nắp
+Đề: Một hộp không nắp, đáy hình vuông, có thể tích $2048$ cm³. Diện tích vật liệu ít nhất là bao nhiêu cm²?
+Đúng: $768$
+Sai: $512$ → Bỏ quên mặt đáy.
+Sai: $1024$ → Tính thêm cả nắp.
+Sai: $16$ → Đó là cạnh đáy, không phải diện tích.
+Lời giải: Với cạnh đáy $x$, chiều cao là $\dfrac{2048}{x^2}$. $S(x)=x^2+\dfrac{8192}{x}$, $S'(x)=2x-\dfrac{8192}{x^2}=0$ khi $x=16$. Diện tích nhỏ nhất là $256+512=768$.
+
+### [shape-from-signs] Unit 5
+Tên dạng: Hình dáng đồ thị từ dấu f′ và f″
+Đề: Với $-4<x<-1$, $f'(x)>0$ và $f'$ đồng biến. Trên khoảng này, đồ thị $f$ có dạng nào?
+Đúng: đi lên và lõm lên
+Sai: đi xuống và lõm xuống → Đọc ngược cả hai.
+Sai: đi xuống và lõm lên → Đọc ngược dấu của $f'$.
+Sai: đi lên và lõm xuống → Đọc ngược bề lõm. $f'$ đồng biến nghĩa là $f''>0$.
+Lời giải: $f'(x)>0$: đồ thị đi lên. $f'$ đồng biến nghĩa là $f''(x)>0$: đồ thị lõm lên.
+
+### [implicit-horizontal] Unit 5
+Tên dạng: Tiếp tuyến ngang của đường cong ẩn
+Đề: Đường cong $x^2-xy+y^2=12$ có tiếp tuyến nằm ngang tại những điểm nào?
+Đúng: $(2; 4)$ và $(-2; -4)$
+Sai: $(4; 2)$ và $(-4; -2)$ → Tại hai điểm này tiếp tuyến thẳng đứng.
+Sai: $(2; -2)$ và $(-2; 2)$ → Hệ số góc ở đó là $1$.
+Sai: $(2; -4)$ và $(-2; 4)$ → Rơi dấu khi giải ra $y$. Hai điểm này không nằm trên đường cong.
+Lời giải: $2x-y+(-x+2y)\dfrac{dy}{dx}=0$, nên $\dfrac{dy}{dx}=0$ khi $y=2x$. Thay vào: $x^2-2x^2+4x^2=12$, $x=\pm2$.
+
+### [extremum-from-graph-derivative] Unit 5
+Tên dạng: Cực đại đọc từ f′ bằng máy tính
+Đề: Đạo hàm của $f$ là $f'(x)=\cos\left(\dfrac{x^2}{5}\right)$. Trên khoảng $0<x<5$, $f$ đạt cực đại tại giá trị $x$ nào?
+Đúng: $2{,}802$
+Sai: $4{,}854$ → Ở đó $f'$ đổi từ âm sang dương: điểm cực tiểu.
+Sai: $3{,}963$ → Đó là nơi $f'$ nhỏ nhất.
+Sai: $7{,}854$ → Quên khai căn khi giải ra $x$.
+Lời giải: Cực đại cần $f'$ đổi từ dương sang âm. Vẽ $f'$ và tìm nghiệm: $x\approx2{,}802$ (dương sang âm) và $x\approx4{,}854$ (âm sang dương).
+
+### [count-inflections] Unit 5
+Tên dạng: Đếm điểm uốn từ f′
+Đề: Đạo hàm của $f$ là $f'(x)=\cos(3x)-\dfrac{x}{2}$. Đồ thị $f$ có bao nhiêu điểm uốn trên khoảng $0<x<7$?
+Đúng: $6$
+Sai: $1$ → Đếm nghiệm của $f'$, tức là số cực trị.
+Sai: $7$ → Đếm thừa một điểm nằm ngoài khoảng.
+Sai: $5$ → Đếm chưa đúng số lần đồ thị $f'$ đổi chiều.
+Lời giải: Đồ thị $f$ đổi bề lõm tại nơi $f'$ đổi chiều biến thiên. Vẽ $f'$ trên khoảng này rồi đếm số lần đổi chiều: $6$.
+
+### [increasing-concave-down] Unit 5
+Tên dạng: Vừa đồng biến vừa lõm xuống
+Đề: Đạo hàm của $f$ là $f'(x)=3\ln(x+1)-\dfrac{x^2}{5}$ với $0<x<7$. Trên khoảng nào $f$ đồng biến và có đồ thị lõm xuống?
+Đúng: $2{,}284<x<5{,}241$
+Sai: $0<x<2{,}284$ → Ở đó $f'$ dương và đồng biến, đồ thị lõm lên.
+Sai: $0<x<5{,}241$ → Chỉ dùng điều kiện $f'>0$.
+Sai: $5{,}241<x<7$ → Ở đó $f'<0$, $f$ nghịch biến.
+Lời giải: Cần $f'>0$ và $f'$ nghịch biến. Đồ thị $f'$ cao nhất tại $x\approx2{,}284$ và trở về $0$ tại $x\approx5{,}241$.
+
+### [absolute-extreme-numeric] Unit 5
+Tên dạng: Giá trị nhỏ nhất bằng máy tính
+Đề: Giá trị nhỏ nhất của $f(x)=\dfrac{x^2}{4}-8\sin x$ trên $[0; 5]$ gần bằng bao nhiêu?
+Đúng: $-7{,}419$
+Sai: $13{,}921$ → Đó là giá trị tại đầu mút $x=5$.
+Sai: $0$ → Đó là $f(0)$. Bên trong đoạn còn có giá trị âm.
+Sai: $1{,}478$ → Đó là nơi đạt giá trị nhỏ nhất.
+Lời giải: Giải $f'(x)=0$ rồi so với hai đầu mút: $f(0)=0$, $f(1{,}478)\approx-7{,}419$, $f(5)\approx13{,}921$.
+
+### [ftc-chain] Unit 6
+Tên dạng: Đạo hàm của một tích phân
+Đề: Cho $g(x)=\displaystyle\int_{5}^{x^5}\sqrt{t^2+8}\,dt$. Giá trị $g'(1)$ bằng bao nhiêu?
+Đúng: $15$
+Sai: $3$ → Quên nhân đạo hàm của cận trên $x^5$.
+Sai: $45$ → Quên dấu căn.
+Sai: $5$ → Chỉ lấy đạo hàm của cận trên.
+Lời giải: $g'(x)=\sqrt{(x^5)^2+8}\cdot5x^4$. Vậy $g'(1)=\sqrt{9}\cdot5=15$.
+
+### [definite-polynomial] Unit 6
+Tên dạng: Tích phân của đa thức
+Đề: Tích phân $\displaystyle\int_1^{2}(3x^2-6x)\,dx$ bằng bao nhiêu?
+Đúng: $-2$
+Sai: $3$ → Thay cận vào hàm dưới dấu tích phân, không phải nguyên hàm.
+Sai: $-6$ → Cộng hai giá trị thay vì trừ.
+Sai: $-4$ → Quên trừ giá trị tại cận dưới.
+Lời giải: $\left[x^3-3x^2\right]_1^{2}=-4-(-2)=-2$.
+
+### [integral-properties] Unit 6
+Tên dạng: Tính chất của tích phân
+Đề: Biết $\displaystyle\int_{0}^{2}f(x)\,dx=9$ và $\displaystyle\int_{2}^{5}f(x)\,dx=-4$. Tích phân $\displaystyle\int_{0}^{5}\big(4f(x)-1\big)\,dx$ bằng bao nhiêu?
+Đúng: $15$
+Sai: $-57$ → Trừ hai tích phân thay vì cộng.
+Sai: $20$ → Bỏ quên hằng số $-1$.
+Sai: $19$ → Chỉ cộng $-1$ một lần. Tích phân của hằng số bằng hằng số nhân độ dài đoạn.
+Lời giải: $\displaystyle\int_{0}^{5}f(x)\,dx=9-4=5$. Vậy $4\cdot5-1\cdot5=15$.
+
+### [trapezoid-table] Unit 6
+Tên dạng: Tổng hình thang với khoảng chia không đều
+Đề: Bảng cho một số giá trị của hàm liên tục $f$.
+
+| $x$ | $0$ | $4$ | $6$ | $9$ |
+|---|---|---|---|---|
+| $f(x)$ | $2$ | $24$ | $4$ | $2$ |
+
+Tổng hình thang của $\displaystyle\int_0^{9}f(x)\,dx$ với ba khoảng con trong bảng bằng bao nhiêu?
+Đúng: $89$
+Sai: $68$ → Đó là tổng Riemann trái.
+Sai: $90$ → Dùng công thức cho các khoảng bằng nhau. Ở đây độ rộng khác nhau.
+Sai: $110$ → Đó là tổng Riemann phải.
+Lời giải: $4\cdot\dfrac{2+24}{2}+2\cdot\dfrac{24+4}{2}+3\cdot\dfrac{4+2}{2}=89$.
+
+### [riemann-to-integral] Unit 6
+Tên dạng: Giới hạn của tổng viết thành tích phân
+Đề: Tích phân nào bằng $\displaystyle\lim_{n\to\infty}\sum_{k=1}^{n}\left(1+\frac{5k}{n}\right)^3\frac{5}{n}$?
+Đúng: $\displaystyle\int_{1}^{6}x^3\,dx$
+Sai: $\displaystyle\int_{0}^{5}x^3\,dx$ → Bỏ qua giá trị bắt đầu $1$.
+Sai: $\displaystyle\int_{1}^{5}x^3\,dx$ → Lấy độ dài đoạn $5$ làm cận trên.
+Sai: $5\displaystyle\int_{1}^{6}x^3\,dx$ → Tính độ dài hai lần. Thừa số $\dfrac{5}{n}$ chính là $dx$.
+Lời giải: $\Delta x=\dfrac{5}{n}$ và $x_k=1+k\,\Delta x$, nên $x$ chạy từ $1$ đến $1+5=6$. Hàm số là $x^3$.
+
+### [substitution-value] Unit 6
+Tên dạng: Đổi biến và đổi cận
+Đề: Tích phân $\displaystyle\int_0^13x(2x^2+1)^2\,dx$ bằng bao nhiêu?
+Đúng: $\dfrac{13}{2}$
+Sai: $\dfrac{1}{4}$ → Giữ nguyên hai cận $0$ và $1$ cho $u$.
+Sai: $\dfrac{27}{4}$ → Quên cận dưới $u=1$.
+Sai: $26$ → Quên thừa số $\dfrac{1}{4}$ do $du=4x\,dx$.
+Lời giải: Đặt $u=2x^2+1$, $du=4x\,dx$. Hai cận thành $1$ và $3$: $\dfrac{3}{4}\displaystyle\int_1^{3}u^2\,du=\dfrac{3(27-1)}{12}=\dfrac{13}{2}$.
+
+### [substitution-limits] Unit 6
+Tên dạng: Sau khi đổi biến được tích phân nào?
+Đề: Nếu $f$ liên tục thì tích phân nào bằng $\displaystyle\int_{2}^{3}x\,f(x^2+4)\,dx$?
+Đúng: $\dfrac12\displaystyle\int_{8}^{13}f(u)\,du$
+Sai: $\displaystyle\int_{8}^{13}f(u)\,du$ → Quên $\dfrac12$: $x\,dx=\dfrac12du$.
+Sai: $2\displaystyle\int_{8}^{13}f(u)\,du$ → Nhân với $2$ thay vì $\dfrac12$.
+Sai: $\dfrac12\displaystyle\int_{2}^{3}f(u)\,du$ → Quên đổi cận.
+Lời giải: Đặt $u=x^2+4$, $du=2x\,dx$. Khi $x=2$, $u=8$; khi $x=3$, $u=13$.
+
+### [area-geometry] Unit 6
+Tên dạng: Tích phân là diện tích
+Đề: Tích phân $\displaystyle\int_{-5}^{5}\left(5+\sqrt{25-x^2}\right)dx$ bằng bao nhiêu?
+Đúng: $50+\dfrac{25\pi}{2}$
+Sai: $50+\dfrac{25\pi}{4}$ → Dùng một phần tư hình tròn.
+Sai: $50+25\pi$ → Dùng cả hình tròn. Căn thức chỉ cho nửa trên.
+Sai: $5+\dfrac{25\pi}{2}$ → Quên rằng hằng số $5$ được lấy tích phân trên đoạn dài $10$.
+Lời giải: Tích phân gồm một hình chữ nhật và nửa hình tròn bán kính $5$: $10\cdot5+\dfrac12\pi\cdot25$.
+
+### [order-of-sums] Unit 6
+Tên dạng: So sánh các tổng xấp xỉ
+Đề: Hàm số $f$ dương, đồng biến và đồ thị lõm lên trên $[1; 4]$. Gọi $I=\displaystyle\int_{1}^{4}f(x)\,dx$, còn $L$, $R$, $T$ là tổng trái, tổng phải và tổng hình thang với các khoảng con bằng nhau. Khẳng định nào đúng?
+Đúng: $L<I<T<R$
+Sai: $R<I<T<L$ → Đổi chỗ tổng trái và tổng phải.
+Sai: $L<T<I<R$ → Đọc ngược bề lõm khi xét tổng hình thang.
+Sai: $R<T<I<L$ → Đọc ngược cả chiều biến thiên lẫn bề lõm.
+Lời giải: $f$ đồng biến nên $L<I<R$. Đồ thị lõm lên nên mỗi dây cung nằm trên đồ thị và $T>I$. Sau cùng, $T$ là trung bình cộng của $L$ và $R$.
+
+### [antiderivative] Unit 6
+Tên dạng: Nguyên hàm cơ bản
+Đề: $\displaystyle\int\left(\frac{4}{x}+2\sin x\right)dx=$
+Đúng: $4\ln|x|-2\cos x+C$
+Sai: $\dfrac{4}{x^2}-2\cos x+C$ → Dùng quy tắc luỹ thừa cho $x^{-1}$. Trường hợp này cho lôgarit.
+Sai: $-\dfrac{4}{x^2}+2\cos x+C$ → Lấy đạo hàm thay vì nguyên hàm.
+Sai: $4\ln|x|+2\cos x+C$ → Sai dấu: đạo hàm của $\cos x$ là $-\sin x$.
+Lời giải: $\displaystyle\int\frac{1}{x}\,dx=\ln|x|+C$ và $\displaystyle\int\sin x\,dx=-\cos x+C$. Thử lại bằng cách lấy đạo hàm.
+
+### [arctan-integral] Unit 6
+Tên dạng: Tích phân ra $\arctan$
+Đề: Tích phân $\displaystyle\int_0^{9}\frac{6}{x^2+81}\,dx$ bằng bao nhiêu?
+Đúng: $\dfrac{\pi}{6}$
+Sai: $\dfrac{\pi}{54}$ → Chia cho $81$ thay vì $9$.
+Sai: $6\ln2$ → Dùng lôgarit. Muốn vậy tử phải có $x$.
+Sai: $\dfrac{3\pi}{2}$ → Quên thừa số $\dfrac{1}{9}$ trong $\dfrac{1}{9}\arctan\dfrac{x}{9}$.
+Lời giải: $\displaystyle\int\frac{dx}{x^2+81}=\frac{1}{9}\arctan\frac{x}{9}+C$. Vậy $\dfrac{6}{9}(\arctan1-\arctan0)=\dfrac{6}{9}\cdot\dfrac{\pi}{4}=\dfrac{\pi}{6}$.
+
+### [accumulated-amount] Unit 6
+Tên dạng: Lượng tích luỹ từ tốc độ
+Đề: Lúc $t=0$ một vườn ươm có $40$ kg đất. Đất được chở thêm tới với tốc độ $R(t)=6+5\sin\left(\dfrac{t^2}{5}\right)$ kg mỗi giờ. Có bao nhiêu kg đất lúc $t=7$?
+Đúng: $90{,}688$
+Sai: $44{,}168$ → Cộng tốc độ $R(7)$ thay vì tích phân.
+Sai: $69{,}173$ → Lấy tốc độ cuối nhân thời gian. Tốc độ ở đây thay đổi.
+Sai: $50{,}688$ → Quên lượng ban đầu $40$.
+Lời giải: $40+\displaystyle\int_0^{7}R(t)\,dt\approx40+50{,}688=90{,}688$.
+
+### [value-from-derivative] Unit 6
+Tên dạng: Tìm giá trị của f từ f′
+Đề: Cho $f'(x)=\cos(x^2)$ và $f(0)=7$. Giá trị $f(2)$ gần bằng bao nhiêu?
+Đúng: $7{,}461$
+Sai: $6{,}346$ → Cộng $f'(2)$ thay vì tích phân.
+Sai: $0{,}461$ → Quên $f(0)=7$.
+Sai: $6{,}539$ → Trừ tích phân thay vì cộng.
+Lời giải: $f(2)=f(0)+\displaystyle\int_{0}^{2}f'(x)\,dx\approx7+0{,}461=7{,}461$.
+
+### [greatest-amount] Unit 6
+Tên dạng: Lượng lớn nhất: vào và ra
+Đề: Với $0\le t\le10$, cát được đổ thêm vào một đống với tốc độ $E(t)=7te^{-t/2}$ tấn mỗi giờ và được chở đi đều đặn $3$ tấn mỗi giờ. Lúc $t=0$ đống cát có $27$ tấn. Lượng cát lớn nhất trong đống là bao nhiêu tấn?
+Đúng: $31{,}965$
+Sai: $4{,}854$ → Đó là thời điểm lượng cát lớn nhất.
+Sai: $28{,}399$ → Dùng $t=2$, lúc tốc độ $E$ lớn nhất chứ không phải lượng cát.
+Sai: $26{,}233$ → Dùng nghiệm thứ nhất của $E(t)=3$, nơi lượng cát đạt cực tiểu.
+Lời giải: $E(t)=3$ khi $t\approx0{,}570$ và $t\approx4{,}854$. Lượng cát đổi từ tăng sang giảm ở thời điểm thứ hai. So sánh $t=0$: $27$; $t\approx4{,}854$: $31{,}965$; $t=10$: $23{,}868$.
+
+### [by-parts] Unit 6
+Tên dạng: Tích phân từng phần
+Đề: Tích phân $\displaystyle\int_0^1xe^{4x}\,dx$ bằng bao nhiêu?
+Đúng: $\dfrac{3e^{4}+1}{16}$
+Sai: $\dfrac{3e^{4}}{16}$ → Quên cận dưới, nơi $e^0=1$.
+Sai: $\dfrac{5e^{4}-1}{16}$ → Cộng tích phân thứ hai thay vì trừ.
+Sai: $\dfrac{e^{4}-1}{8}$ → Nhân hai tích phân với nhau.
+Lời giải: $u=x$, $dv=e^{4x}dx$: $\left[\dfrac{x}{4}e^{4x}\right]_0^1-\dfrac{1}{4}\displaystyle\int_0^1e^{4x}\,dx=\dfrac{e^{4}}{4}-\dfrac{e^{4}-1}{16}=\dfrac{3e^{4}+1}{16}$.
+
+### [partial-fractions] Unit 6
+Tên dạng: Tách thành phân thức đơn giản
+Đề: Tích phân $\displaystyle\int_1^{2}\frac{4}{x(x+4)}\,dx$ bằng bao nhiêu?
+Đúng: $\ln\dfrac{5}{3}$
+Sai: $\ln\dfrac{12}{5}$ → Cộng hai lôgarit thay vì trừ.
+Sai: $4\ln\dfrac{5}{3}$ → Giữ lại thừa số $4$, trong khi nó đã nằm trong phép tách.
+Sai: $\ln\dfrac{1}{3}$ → Quên cận dưới.
+Lời giải: $\dfrac{4}{x(x+4)}=\dfrac1x-\dfrac{1}{x+4}$, nên tích phân bằng $\left[\ln\dfrac{x}{x+4}\right]_1^{2}=\ln\dfrac{1}{3}-\ln\dfrac{1}{5}=\ln\dfrac{5}{3}$.
+
+### [improper] Unit 6
+Tên dạng: Tích phân suy rộng
+Đề: $\displaystyle\int_{2}^\infty\frac{4}{x^2}\,dx$ bằng
+Đúng: $2$
+Sai: phân kì → Khoảng lấy tích phân vô hạn, nhưng $p=2>1$ nên tích phân hội tụ.
+Sai: $1$ → Chia cho $2$ thay vì $1$.
+Sai: $\dfrac{1}{6}$ → Giảm số mũ thay vì tăng.
+Lời giải: $\displaystyle\lim_{b\to\infty}\left[-\frac{4}{x}\right]_{2}^{b}=2$.
+
+### [parts-from-table] Unit 6
+Tên dạng: Từng phần với hàm $f$ chưa biết
+Đề: Hàm số $f$ có đạo hàm liên tục, $f(1)=6$, $f(3)=6$ và $\displaystyle\int_{1}^{3}f(x)\,dx=-1$. Tích phân $\displaystyle\int_{1}^{3}x\,f'(x)\,dx$ bằng bao nhiêu?
+Đúng: $13$
+Sai: $1$ → Quên thừa số $x$ trong $\big[xf(x)\big]$.
+Sai: $12$ → Dừng lại sau phần thứ nhất.
+Sai: $11$ → Cộng tích phân cuối thay vì trừ.
+Lời giải: $\Big[xf(x)\Big]_{1}^{3}-\displaystyle\int_{1}^{3}f(x)\,dx=3\cdot6-1\cdot6-(-1)=13$.
+
+### [improper-parts] Unit 6
+Tên dạng: Suy rộng kết hợp từng phần
+Đề: $\displaystyle\int_0^\infty 7xe^{-3x}\,dx$ bằng
+Đúng: $\dfrac{7}{9}$
+Sai: phân kì → Thừa số $x$ lớn dần nhưng $e^{-3x}$ giảm nhanh hơn nhiều.
+Sai: $\dfrac{7}{3}$ → Bỏ mất thừa số $x$ dưới dấu tích phân.
+Sai: $\dfrac{14}{9}$ → Tính cả số hạng biên, vốn tiến tới $0$.
+Lời giải: Từng phần: $7\displaystyle\lim_{b\to\infty}\left[-\frac{x}{3}e^{-3x}-\frac{1}{9}e^{-3x}\right]_0^b=\dfrac{7}{9}$.
+
+### [time-to-reach] Unit 6
+Tên dạng: Khi nào đạt tới một lượng cho trước?
+Đề: Một bể rỗng được bơm nước với tốc độ $R(t)=6\sqrt{1+\dfrac{t}{6}}$ lít mỗi phút. Vào thời điểm $t$ nào (phút) thì bể có $26$ lít nước?
+Đúng: $3{,}787$
+Sai: $4{,}333$ → Dùng tốc độ ban đầu $6$ cho cả quá trình.
+Sai: $30{,}243$ → Đó là lượng nước, không phải thời điểm.
+Sai: $106{,}667$ → Giải $R(t)=26$ thay vì cho tích phân bằng $26$.
+Lời giải: Giải $\displaystyle\int_0^{T}R(t)\,dt=26$ bằng máy tính: $T\approx3{,}787$.
+
+### [riemann-numeric] Unit 6
+Tên dạng: Tổng Riemann bằng máy tính
+Đề: Tổng Riemann điểm giữa của $\displaystyle\int_0^{4}\ln(x^2+2)\,dx$ với $5$ khoảng con bằng nhau gần bằng bao nhiêu?
+Đúng: $7{,}031$
+Sai: $6{,}188$ → Đó là tổng trái.
+Sai: $7{,}043$ → Đó là chính tích phân.
+Sai: $7{,}946$ → Đó là tổng phải.
+Lời giải: $\Delta x=\dfrac{4}{5}$. Cộng giá trị của hàm tại các trung điểm, rồi nhân với $\Delta x$: $7{,}031$.
+
+HẾT TỆP tracnghiem-3-vi: 28 câu

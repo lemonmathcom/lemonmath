@@ -1,0 +1,56 @@
+### [video-16] Tin đồn lan nhanh nhất khi nào? Mô hình logistic
+Cảnh 1 (Mở đầu): Một tin đồn trong trường lan nhanh nhất vào lúc nào? Lúc mới có vài người biết, lúc một nửa trường biết, hay lúc gần như ai cũng biết?
+Cảnh 2 (Mô hình): Trường có 1000 người, ban đầu 10 người biết. Tốc độ lan tỉ lệ với tích của hai thứ: số người đã biết, và phần người chưa biết. Có người kể mà không còn ai để kể thì tin cũng dừng.
+Cảnh 3 (Lỗi hay gặp): Đề hỏi hai điều: về lâu dài có bao nhiêu người biết, và lúc nào tin lan nhanh nhất. Nhiều bạn lao vào giải phương trình, mất cả chục phút. Không cần. Cả hai câu trả lời đã nằm sẵn trong phương trình.
+Cảnh 4 (Đọc phương trình): Khi nào tin ngừng lan? Khi ngoặc bằng 0, tức là P bằng 1000. Đó là sức chứa, và là giới hạn về lâu dài. Khi nào lan nhanh nhất? Tốc độ là một parabol theo P, bằng 0 tại 0 và tại 1000. Đỉnh nằm chính giữa: 500 người, mỗi ngày thêm 125 người.
+Cảnh 5 (Đào sâu): Vì sao đúng một nửa? Mỗi lần tin lan là một cuộc gặp giữa người biết và người chưa biết. Hai nhóm ấy có tổng luôn là 1000. Hai số có tổng không đổi thì tích lớn nhất khi chúng bằng nhau. Ở mức một nửa, có nhiều cặp để gặp nhau nhất.
+Cảnh 6 (Điều kiện dễ quên): Còn một cái bẫy. Nếu ban đầu đã có 700 người biết thì sao? P chỉ tăng từ 700 lên 1000, không bao giờ đi qua 500. Khi ấy tin lan nhanh nhất ngay lúc đầu, rồi chậm dần. Đường cong hình chữ S chỉ hiện đủ khi ta bắt đầu ở dưới mức một nửa.
+Cảnh 7 (Chốt lại): Cho ngoặc bằng 0 để tìm sức chứa. Lấy một nửa để tìm lúc nhanh nhất, nhớ kiểm tra điểm xuất phát. Hai câu hỏi, chưa đến một phút. Bạn thử ở câu hỏi ghim nhé.
+Câu hỏi ghim: P′ = 3P − 0,01P², với P(0) = 20. Khi t ra vô cực, P tiến đến bao nhiêu? P tăng nhanh nhất khi P bằng bao nhiêu?
+Đáp án: P tiến đến 300 và tăng nhanh nhất khi P = 150, vì 3P − 0,01P² = 3P(1 − P chia 300) và P(0) < 150.
+
+### [video-17] Diện tích trong toạ độ cực: một nửa từ đâu ra, cận lấy ở đâu?
+Cảnh 1 (Mở đầu): Cùng một đường tròn, cùng một công thức, một bạn ra 4 pi, một bạn ra 8 pi. Diện tích thật chỉ có một. Ai nhầm, và nhầm ở đâu?
+Cảnh 2 (Đề bài): Đường cong r bằng 4 cos theta. Tia quay một góc theta, đầu tia cách gốc một đoạn r. Vẽ ra, ta được đường tròn bán kính 2. Hãy tính diện tích của nó bằng toạ độ cực.
+Cảnh 3 (Một nửa từ đâu ra): Trong toạ độ cực, ta không cắt miền thành hình chữ nhật. Ta cắt như cắt pizza, thành những quạt rất mỏng. Một quạt chiếm một phần của cả hình tròn: d theta trên 2 pi. Nhân với pi r bình phương. Pi mất đi, còn lại một nửa r bình phương d theta.
+Cảnh 4 (Lỗi thứ nhất): Lỗi thứ nhất: lấy tích phân của r, quên bình phương, quên một nửa. r chỉ là một độ dài. Cộng các độ dài không thành diện tích. Quạt càng xa gốc thì càng rộng ra, nên diện tích phải theo r bình phương.
+Cảnh 5 (Lỗi thứ hai): Lỗi thứ hai tinh vi hơn: lấy cận từ 0 đến 2 pi theo thói quen. Hãy nhìn tia quay. Đến pi, nó đã vẽ trọn đường tròn. Từ pi đến 2 pi, nó vẽ lại lần nữa. Ta đếm diện tích hai lần, nên ra 8 pi.
+Cảnh 6 (Đào sâu): Vì sao từ 0 đến pi là đủ? Khi theta lớn hơn pi chia 2, cos theta âm, nên r âm. Điểm nằm ở phía đối diện của tia. Nhờ vậy, nửa dưới của đường tròn được vẽ nốt. Tích phân từ 0 đến pi cho 4 pi. Kiểm lại bằng hình học: pi nhân 2 bình phương, đúng 4 pi.
+Cảnh 7 (Chốt lại): Một nửa, r bình phương, và cận để đường cong được vẽ đúng một lần. Khi hình quen thuộc, hãy kiểm lại bằng hình học. Câu hỏi ghim đang đợi bạn.
+Câu hỏi ghim: Tính diện tích miền trong đường r = 2sin θ. Lấy cận từ đâu đến đâu?
+Đáp án: π. Lấy θ từ 0 đến π, vì đường tròn bán kính 1 ấy được vẽ trọn đúng một lần.
+
+### [video-18] Đa thức Taylor: vì sao có giai thừa?
+Cảnh 1 (Mở đầu): Máy tính chỉ thật sự biết cộng và nhân. Vậy nó lấy đâu ra e mũ 0,5? Bí mật nằm ở những đa thức biết bắt chước hàm số.
+Cảnh 2 (Ý tưởng bắt chước): Muốn bắt chước một hàm tại số 0, ta khớp từng thứ một. Trước hết, cùng độ cao. Rồi cùng độ dốc. Rồi cùng độ cong. Mỗi lần khớp thêm một đạo hàm, đa thức lại ôm sát đồ thị thêm một đoạn.
+Cảnh 3 (Giai thừa xuất hiện): Lấy số hạng c 3 nhân x lập phương và đạo hàm ba lần. Số 3 rơi xuống, rồi số 2, rồi số 1. Nhân lại, ta được 3 giai thừa nhân c 3. Muốn kết quả này bằng đạo hàm cấp ba của f, ta phải chia cho 3 giai thừa. Giai thừa có mặt để dọn sạch những con số do đạo hàm sinh ra.
+Cảnh 4 (Thử với e mũ x): Mọi đạo hàm của e mũ x tại 0 đều bằng 1, nên các hệ số chỉ còn 1 chia giai thừa. Thay 0,5 vào. Bậc 1 cho 1,5. Bậc 2 cho 1,625. Bậc 3 cho khoảng 1,6458. Giá trị thật khoảng 1,6487. Chỉ vài phép cộng và nhân mà đã sát đến hàng phần trăm.
+Cảnh 5 (Đào sâu): Nhưng đa thức chỉ học tại một điểm. Đi xa đến x bằng 3, bậc 3 cho 13, còn e mũ 3 hơn 20. Càng xa tâm, càng cần nhiều số hạng. Với một số hàm, ra khỏi khoảng hội tụ thì thêm bao nhiêu số hạng cũng vô ích. Vì thế luôn có hai câu hỏi đi kèm: hội tụ ở đâu, và sai số bao nhiêu.
+Cảnh 6 (Dạng trong đề): Đề hay hỏi ngược. Trong chuỗi Taylor quanh 0, hệ số của x lập phương là 4. Đạo hàm cấp ba của f tại 0 bằng bao nhiêu? Trả lời 4 là mất điểm. Hệ số đã bị chia cho 3 giai thừa, nên ta phải nhân lại: 4 nhân 6, bằng 24.
+Cảnh 7 (Chốt lại): Hệ số bằng đạo hàm chia giai thừa. Đạo hàm bằng hệ số nhân giai thừa. Một công thức, đọc được cả hai chiều. Làm câu hỏi ghim để thử chiều ngược nhé.
+Câu hỏi ghim: Hệ số của x⁴ trong chuỗi Taylor của f quanh 0 là một phần tám. Tính đạo hàm cấp bốn của f tại 0.
+Đáp án: 3, vì 4! = 24 và 24 nhân một phần tám bằng 3.
+
+### [video-19] Khoảng hội tụ: đừng bỏ quên hai đầu mút
+Cảnh 1 (Mở đầu): Tìm được bán kính hội tụ rồi, rất nhiều bạn dừng bút. Năm 2025, chỉ khoảng 14 phần trăm bài thi BC xét đúng cả hai đầu mút.
+Cảnh 2 (Bên trong khoảng): Cho chuỗi luỹ thừa này. Tiêu chuẩn tỉ số cho giới hạn là khoảng cách từ x đến 3. Khoảng cách nhỏ hơn 1 thì chuỗi hội tụ. Vậy phần giữa 2 và 4 đã xong. Còn đúng tại 2 và đúng tại 4 thì sao?
+Cảnh 3 (Vì sao phải xét riêng): Tại hai đầu mút, khoảng cách đúng bằng 1, và tiêu chuẩn tỉ số im lặng. Nó chỉ so chuỗi với một cấp số nhân. Khi tỉ số bằng 1, phép so sánh ấy quá thô. Ta cần nhìn kĩ hơn, từng đầu một.
+Cảnh 4 (Hai đầu mút): Thay x bằng 4, chuỗi đan dấu. Các số hạng giảm dần và tiến đến 0. Đủ cả hai điều kiện, nên chuỗi hội tụ. Thay x bằng 2, các dấu trừ triệt tiêu, chỉ còn tổng của 1 trên căn n. Đó là chuỗi p với p bằng một phần hai, không lớn hơn 1, nên phân kì.
+Cảnh 5 (Đào sâu): Vì sao tổng này lớn vô hạn, dù mỗi số hạng cứ nhỏ dần? Lấy n số hạng đầu. Số nhỏ nhất trong đó là 1 trên căn n. Có n số, số nào cũng ít nhất bằng thế. Vậy tổng ít nhất bằng n chia căn n, tức là căn n. Mà căn n lớn mãi. Các số hạng có nhỏ dần, nhưng chưa đủ nhanh.
+Cảnh 6 (Bài được điểm): Bài được điểm có hai dòng rõ ràng. Mỗi dòng nói chuỗi trở thành gì, điều kiện nào thoả mãn, rồi mới kết luận. Chỉ gọi tên tiêu chuẩn là chưa đủ. Cuối cùng, khoảng hội tụ từ 2 đến 4, không lấy 2, có lấy 4.
+Cảnh 7 (Chốt lại): Chuỗi thành gì, điều kiện nào, kết luận ra sao. Làm hai lần, mỗi đầu mút một lần. Câu hỏi ghim đổi đúng một dấu, xem khoảng hội tụ thay đổi thế nào nhé.
+Câu hỏi ghim: Bỏ thừa số (−1)ⁿ, chuỗi thành tổng của (x − 3)ⁿ chia √n. Khoảng hội tụ là gì?
+Đáp án: Từ 2 đến 4, lấy 2 và không lấy 4. Bây giờ chuỗi đan dấu nằm ở x = 2, còn chuỗi p nằm ở x = 4.
+
+### [video-20] Cận sai số Lagrange là một cái trần
+Cảnh 1 (Mở đầu): Một dấu bằng đặt sai chỗ là mất một điểm. Năm 2025, chỉ khoảng 28 phần trăm bài thi BC dùng đúng cận sai số Lagrange.
+Cảnh 2 (Đề bài): T 3 là đa thức Taylor bậc ba của f quanh 0. Trên đoạn từ 0 đến 0,4, đạo hàm cấp bốn có độ lớn không quá 6. Hãy chứng minh rằng khi dùng T 3 để tính f của 0,4, sai số nhỏ hơn một phần trăm.
+Cảnh 3 (Lỗi hay gặp): Bài mất điểm tính ra 0,0064, rồi viết: sai số bằng 0,0064. Con số thì đúng, câu thì sai. Nếu biết chính xác sai số, ta đã biết chính xác f của 0,4, và đâu cần ước lượng nữa.
+Cảnh 4 (Bài được điểm): Hãy nghĩ đến trần nhà. Trần cao 3 mét không có nghĩa là bạn cao 3 mét. Nó chỉ nói rằng bạn không cao hơn thế. Bài được điểm viết: trị tuyệt đối của f trừ T 3 tại 0,4 nhỏ hơn hoặc bằng 6 nhân 0,4 mũ 4, chia 4 giai thừa. Số ấy là 0,0064, nhỏ hơn 0,01. Xong.
+Cảnh 5 (Đào sâu): Con số này từ đâu ra? Sai số thật có đúng dạng của số hạng kế tiếp, chỉ khác một chỗ. Đạo hàm cấp bốn được lấy tại một điểm c bí ẩn, nằm đâu đó giữa 0 và 0,4. Ta không biết c. Nhưng ta biết đạo hàm ấy không vượt quá 6 ở bất kì đâu trên đoạn. Thay trường hợp xấu nhất vào, ta được cái trần.
+Cảnh 6 (Nối với điều đã học): Điểm c bí ẩn này bạn đã gặp rồi. Với đa thức bậc 0, công thức trở thành: f của x trừ f của 0 bằng f phẩy của c nhân x. Đó chính là định lí giá trị trung bình. Cận sai số Lagrange là người anh lớn của định lí ấy.
+Cảnh 7 (Chốt lại): Trị tuyệt đối, dấu nhỏ hơn hoặc bằng, và M phải đúng trên cả đoạn. Ba điều ấy làm nên một điểm. Ở câu hỏi ghim, x giảm một nửa. Bạn đoán cận giảm mấy lần?
+Câu hỏi ghim: Vẫn bài ấy, nhưng dùng T₃ tại x = 0,2. Cận sai số là bao nhiêu, nhỏ đi mấy lần?
+Đáp án: 0,0004, nhỏ đi 16 lần, vì x giảm một nửa và luỹ thừa là 4: 2⁴ = 16.
+
+HẾT TỆP video-4-vi

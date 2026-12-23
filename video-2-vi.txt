@@ -1,0 +1,56 @@
+### [video-6] Thang trượt: đừng thay số quá sớm
+Cảnh 1 (Mở đầu): Chân thang trượt ra đều đặn, mỗi giây 1 mét. Đầu thang có rơi xuống đều đặn không? Không. Và càng gần đất, nó càng rơi nhanh một cách đáng ngờ.
+Cảnh 2 (Đề bài): Thang dài 5 mét. Lúc chân thang cách tường 3 mét, đầu thang đang trượt xuống nhanh bao nhiêu? Theo Pythagoras, lúc ấy đầu thang cao 4 mét.
+Cảnh 3 (Lỗi hay gặp): Lỗi hay gặp: thay x bằng 3 ngay từ đầu. Khi ấy y bằng 4, một hằng số, và đạo hàm bằng 0. Thang đứng yên ư? Vô lí. Thay số quá sớm giống như chụp một bức ảnh. Ta cần quay phim, vì mọi thứ đang chuyển động.
+Cảnh 4 (Lập và lấy đạo hàm): Bước một, viết hệ thức đúng vào mọi lúc: x bình phương cộng y bình phương bằng 25. Bước hai, lấy đạo hàm hai vế theo thời gian. x cũng thay đổi theo thời gian, nên phải nhân thêm tốc độ của x. y cũng vậy. Hai thừa số màu vàng này là chỗ dễ quên nhất.
+Cảnh 5 (Thay số và trả lời): Bây giờ mới thay số: x bằng 3, y bằng 4, tốc độ của x bằng 1. Ta được tốc độ của y bằng âm ba phần tư. Dấu âm nghĩa là y đang giảm. Câu trả lời đủ ý: đầu thang trượt xuống với tốc độ 0,75 mét mỗi giây.
+Cảnh 6 (Đào sâu): Công thức chung cho thấy nhiều hơn. Tốc độ rơi bằng x chia y. Khi chân cách tường 4 mét, tốc độ khoảng 1,33. Khi cách 4,9 mét, tốc độ gần 5. y về 0 thì công thức cho tốc độ lớn vô hạn. Thực tế không có chuyện ấy: đầu thang đã rời khỏi tường từ trước đó. Mô hình nào cũng có giới hạn của nó.
+Cảnh 7 (Chốt lại): Hệ thức trước, đạo hàm sau, thay số cuối cùng. Giữ đúng thứ tự ấy, bạn sẽ không đóng băng bài toán. Câu hỏi ghim ở ngay dưới.
+Câu hỏi ghim: Vẫn thang ấy. Khi chân thang cách tường 4 m, đầu thang trượt xuống nhanh bao nhiêu?
+Đáp án: Bốn phần ba mét mỗi giây, khoảng 1,33 m/s, vì y = 3 và tốc độ bằng x chia y.
+
+### [video-7] Khi nào hạt đi sang trái? Đừng thử vài điểm
+Cảnh 1 (Mở đầu): Đây là một trong những điểm khó lấy nhất của đề AB năm 2025. Chỉ khoảng 3 phần trăm bài thi lấy được. Lạ ở chỗ: bài toán không hề khó.
+Cảnh 2 (Đề bài): Một hạt chạy trên trục số trong 5 giây. Vận tốc bằng t bình phương trừ 4t cộng 3. Trong khoảng thời gian nào hạt đi sang trái?
+Cảnh 3 (Lỗi hay gặp): Cách làm hay gặp là thử vài điểm. t bằng 0, v dương. t bằng 2, v âm. Vậy hạt đi sang trái quanh lúc t bằng 2. Nhưng bắt đầu từ lúc nào, đến lúc nào thì hết? Hai phép thử không trả lời được.
+Cảnh 4 (Tìm mốc trước): Hãy tìm chỗ vận tốc bằng 0 trước. Phân tích thành t trừ 1 nhân t trừ 3. Vậy v bằng 0 tại 1 và tại 3. Hai mốc ấy chia 5 giây thành ba khoảng.
+Cảnh 5 (Đào sâu): Vì sao bây giờ mỗi khoảng chỉ cần thử một điểm? Vì v liên tục. Muốn đổi từ dương sang âm, nó phải đi qua 0. Mà ta đã tìm hết các chỗ bằng 0 rồi. Nên trong mỗi khoảng, dấu không thể đổi. Dương, âm, dương. Hạt đi sang trái khi t nằm giữa 1 và 3, vì ở đó v âm.
+Cảnh 6 (Mở rộng): Bảng dấu còn giúp một việc nữa. Hai chặng đầu dài bằng nhau nhưng ngược chiều, nên triệt tiêu trong độ dời. Độ dời là 20 phần 3. Quãng đường thì cộng tất cả, thành 28 phần 3. Đề hỏi quãng đường mà bạn quên trị tuyệt đối là mất điểm ngay.
+Cảnh 7 (Chốt lại): Giải v bằng 0, xét dấu từng khoảng, kết luận kèm lí do. Ba bước ấy đáng giá hơn mười phép thử. Mời bạn làm câu hỏi ghim.
+Câu hỏi ghim: v(t) = t² − 5t + 4 với t từ 0 đến 6. Khi nào hạt đi sang trái? Vì sao?
+Đáp án: Khi 1 < t < 4, vì v(t) = (t − 1)(t − 4) âm trên khoảng ấy.
+
+### [video-8] Định lí giá trị trung bình: chiếc camera đo tốc độ trung bình
+Cảnh 1 (Mở đầu): Hai camera đặt cách nhau 120 kilômét. Một chiếc xe đi hết 1 giờ 30 phút. Đường chỉ cho phép 70. Không máy nào đo tốc độ tức thời, vậy mà ta vẫn chắc chắn xe đã chạy quá tốc độ. Vì sao?
+Cảnh 2 (Lí lẽ đời thường): Tốc độ trung bình là 120 chia 1,5, bằng 80. Nếu lúc nào xe cũng chạy dưới 80, nó không đi đủ 120. Nếu lúc nào cũng trên 80, nó đi quá 120. Kim tốc độ không nhảy cóc. Vậy phải có lúc nó chỉ đúng 80.
+Cảnh 3 (Định lí): Đó là định lí giá trị trung bình. Hãy nhìn hình. Nối hai đầu đồ thị bằng một dây cung. Trượt dây cung ấy song song với chính nó cho đến khi nó sắp rời đồ thị. Lúc ấy nó là một tiếp tuyến. Hệ số góc của tiếp tuyến bằng đúng tốc độ trung bình.
+Cảnh 4 (Bài được điểm): Trong bài thi, bạn viết ba dòng. Một: s khả vi, nên cũng liên tục trên đoạn đang xét. Hai: tốc độ trung bình bằng 80. Ba: theo định lí giá trị trung bình, có thời điểm c mà s phẩy của c bằng 80, lớn hơn 70.
+Cảnh 5 (Đào sâu): Vì sao phải nêu chữ khả vi? Xem hàm trị tuyệt đối của x, từ âm 1 đến 1. Hai đầu cao bằng nhau, nên hệ số góc trung bình bằng 0. Nhưng không có điểm nào có tiếp tuyến nằm ngang. Đồ thị có một góc nhọn đúng chỗ ấy. Chỉ một góc nhọn cũng đủ làm định lí sụp đổ.
+Cảnh 6 (Đừng nhầm hai định lí): Hai định lí có tên rất giống nhau. Giá trị trung gian nói về độ cao của đồ thị. Giá trị trung bình nói về độ dốc. Đề hỏi f của c thì dùng cái thứ nhất. Đề hỏi f phẩy của c thì nghĩ đến cái thứ hai.
+Cảnh 7 (Chốt lại): Trung bình bằng 80 thì có lúc đúng bằng 80, miễn là đồ thị không gãy và không đứt. Câu hỏi ghim cho bạn tập viết đủ ba dòng.
+Câu hỏi ghim: f khả vi, f(1) = 4 và f(4) = 10. Có chắc chắn tồn tại c trong khoảng (1; 4) để f′(c) = 2 không? Viết đủ lí do.
+Đáp án: Có. f khả vi nên liên tục trên [1; 4]. Tốc độ trung bình là (10 − 4) chia 3, bằng 2. Theo định lí giá trị trung bình, có c để f′(c) = 2.
+
+### [video-9] Cực đại chưa chắc là giá trị lớn nhất
+Cảnh 1 (Mở đầu): Đứng trên đỉnh một ngọn đồi, bạn có chắc mình đang ở chỗ cao nhất vùng không? Năm 2025, chỉ khoảng 7 phần trăm bài thi AB lấy được điểm giải thích này.
+Cảnh 2 (Đề bài): Cho hàm f trên đoạn từ 0 đến 6. Đạo hàm bằng 0 tại x bằng 1 và x bằng 4. Giá trị lớn nhất của f trên cả đoạn là bao nhiêu?
+Cảnh 3 (Lỗi hay gặp): Nhiều bạn viết: tại x bằng 1, f phẩy đổi từ dương sang âm, vậy f lớn nhất ở đó. Nghe rất xuôi, nhưng chưa đúng. Đổi dấu chỉ cho biết điểm ấy cao hơn những điểm sát bên cạnh. Nó không nói gì về mép bên kia của đoạn.
+Cảnh 4 (So sánh ứng viên): Hãy lập một bảng nhỏ. Hai đầu mút trước, rồi mọi điểm tới hạn. f của 0 bằng 2. f của 1 khoảng 3,83. f của 4 khoảng âm 0,67. f của 6 bằng 8. Giá trị lớn nhất là 8, nằm đúng ở đầu mút mà nhiều bạn bỏ quên.
+Cảnh 5 (Đào sâu): Vì sao chỉ cần bốn ứng viên ấy, trong khi đoạn này có vô số điểm? Giả sử bạn đứng ở một điểm bên trong mà đạo hàm khác 0. Chỗ ấy dốc. Bước một bước về phía cao, bạn được giá trị lớn hơn. Vậy điểm ấy không thể là cao nhất. Chỉ còn những chỗ không dốc và hai mép, nơi hết đường để bước.
+Cảnh 6 (Bài được điểm): Bài được điểm có bảng đủ bốn giá trị, rồi hai câu ngắn. f liên tục trên đoạn này. So sánh các giá trị, f lớn nhất bằng 8 tại x bằng 6. Chữ so sánh ở đây chính là lí do.
+Cảnh 7 (Chốt lại): Đề hỏi lớn nhất trên cả đoạn thì phải nhìn cả đoạn. Hai đầu mút, mọi điểm tới hạn, rồi so sánh. Bạn thử tìm giá trị nhỏ nhất ở câu hỏi ghim nhé.
+Câu hỏi ghim: Vẫn hàm f ấy trên đoạn từ 0 đến 6. Giá trị nhỏ nhất là bao nhiêu, tại đâu?
+Đáp án: −2 phần 3, khoảng −0,67, tại x = 4. So sánh bốn giá trị: 2; 3,83; −0,67; 8.
+
+### [video-10] Diện tích lớn lên nhanh thế nào? Định lí cơ bản của giải tích
+Cảnh 1 (Mở đầu): Bạn kéo một con lăn sơn sang phải, con lăn cao dần lên. Tại đúng lúc này, diện tích sơn đang tăng nhanh bao nhiêu? Câu trả lời gọn đến bất ngờ.
+Cảnh 2 (Đo thử): Gọi A là diện tích từ 0 đến x. Đến 4, diện tích là 8. Kéo thêm một phần mười, diện tích thêm 0,3025. Chia cho một phần mười, tốc độ tăng khoảng 3,025. Bây giờ nhìn chiều cao của đồ thị tại 4. Đúng bằng 3.
+Cảnh 3 (Đào sâu): Không phải trùng hợp. Dải thêm vào gần như một hình chữ nhật: rộng h, cao f của x. Diện tích của nó gần bằng f của x nhân h. Chia cho h, chỉ còn chiều cao. Mẩu thừa nhỏ trên đầu có cả rộng lẫn cao đều co lại, nên khi h về 0, nó biến mất nhanh hơn. Vậy A phẩy bằng f.
+Cảnh 4 (Ý nghĩa): Đó là định lí cơ bản của giải tích. Tích phân cộng dồn từng chút. Đạo hàm hỏi: lúc này đang cộng thêm nhanh bao nhiêu? Câu trả lời là chính hàm số đang được cộng. Hai phép toán lớn nhất của giải tích hoá ra ngược nhau.
+Cảnh 5 (Lỗi hay gặp): Trong đề, cận trên thường không phải x mà là x bình phương. Nhiều bạn chỉ thay x bình phương vào rồi dừng. Thiếu một thừa số. Con lăn lúc này không đi với tốc độ 1. Nó đi với tốc độ 2x.
+Cảnh 6 (Bài được điểm): Bài được điểm: thay cận trên vào hàm dưới dấu tích phân, rồi nhân với đạo hàm của cận trên. Ta được căn của 1 cộng x mũ 6, nhân 2x. Để ý nhé: ta chưa hề tính nguyên hàm. Hàm này không có nguyên hàm sơ cấp, mà ta vẫn lấy được đạo hàm.
+Cảnh 7 (Chốt lại): Diện tích tăng nhanh bằng đúng chiều cao của đồ thị. Cận trên chạy nhanh hơn thì nhân thêm tốc độ của cận trên. Mời bạn làm câu hỏi ghim.
+Câu hỏi ghim: Đặt k(x) là tích phân của √(1 + t²) từ 2 đến 3x. Tính k′(1).
+Đáp án: 3√10. Thay 3x = 3 vào hàm được √10, rồi nhân đạo hàm của 3x là 3.
+
+HẾT TỆP video-2-vi

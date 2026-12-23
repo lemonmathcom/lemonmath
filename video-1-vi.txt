@@ -1,0 +1,56 @@
+### [video-1] Giới hạn: hàm đang tiến về đâu?
+Cảnh 1 (Mở đầu): Tại x bằng 2, hàm số này có giá trị là 1. Nhưng giới hạn của nó khi x tiến đến 2 lại là 4. Nghe như mâu thuẫn. Thật ra không hề.
+Cảnh 2 (Nhìn đồ thị): Hãy nhìn đồ thị. Đây là một đường thẳng bị khoét một lỗ. Đi từ bên trái, x bằng 1,9 thì hàm bằng 3,9. x bằng 1,99 thì hàm bằng 3,99. Đi từ bên phải cũng vậy: 4,1 rồi 4,01. Cả hai phía cùng tiến về 4.
+Cảnh 3 (Ý chính): Giới hạn không hỏi hàm bằng bao nhiêu tại đúng số 2. Nó hỏi: khi x đến rất gần 2, hàm đến gần số nào? Giới hạn hỏi về đường đi, không hỏi về điểm đến.
+Cảnh 4 (Lỗi hay gặp): Nhiều bạn thay x bằng 2, được 0 trên 0, rồi viết: không có giới hạn. Sai ở chỗ này: 0 trên 0 không phải đáp số. Nó chỉ nhắc rằng ta chưa làm xong. Hãy phân tích tử số. Ta rút gọn được x trừ 2, vì x chỉ đến gần 2 chứ không bằng 2. Còn lại x cộng 2, tiến đến 4.
+Cảnh 5 (Đào sâu): Gần là gần đến mức nào? Bạn cứ ra yêu cầu. Muốn hàm cách 4 không quá một phần trăm? Chỉ cần lấy x cách 2 không quá một phần trăm. Muốn gần hơn nữa, ta lấy x gần hơn nữa. Yêu cầu nào cũng đáp ứng được. Đó chính là định nghĩa chặt chẽ của giới hạn.
+Cảnh 6 (Liên tục hay không): Hàm này có liên tục tại 2 không? Kiểm tra ba điều. f của 2 có, bằng 1. Giới hạn có, bằng 4. Hai số ấy bằng nhau không? Không. Vậy hàm không liên tục tại 2. Muốn vá lại, ta chỉ cần đặt f của 2 bằng 4.
+Cảnh 7 (Chốt lại): Giá trị cho biết hàm đứng ở đâu. Giới hạn cho biết hàm đi về đâu. Hai điều ấy trùng nhau thì hàm liên tục. Bạn thử câu hỏi ghim bên dưới nhé.
+Câu hỏi ghim: Hàm f(x) bằng (x² − 9) chia (x − 3) khi x khác 3. Phải đặt f(3) bằng bao nhiêu để f liên tục tại 3?
+Đáp án: 6, vì với x khác 3 thì f(x) = x + 3.
+
+### [video-2] Viết “Có” mà vẫn mất điểm: câu còn thiếu là gì?
+Cảnh 1 (Mở đầu): Đáp án là Có. Bạn viết Có, vậy mà vẫn mất điểm lập luận. Năm 2025, chỉ khoảng 27 phần trăm bài thi AB viết được dòng còn thiếu.
+Cảnh 2 (Đề bài): Nhiệt độ T là một hàm khả vi. Lúc t bằng 2, nhiệt độ là 55 độ. Lúc t bằng 5, nhiệt độ là 68 độ. Có lúc nào nhiệt độ đúng bằng 60 không? Bạn dừng lại vài giây và thử viết câu trả lời.
+Cảnh 3 (Lỗi hay gặp): Nhiều bạn viết: có, vì 60 nằm giữa 55 và 68. Câu này nghe hợp lí nhưng chưa đủ. Hãy tưởng tượng một đồ thị bị đứt. Nó nhảy từ 59 lên 61. Vẫn đi từ 55 đến 68, mà không lúc nào bằng 60.
+Cảnh 4 (Mảnh còn thiếu): Điều giữ cho T không nhảy là tính liên tục. Đề có cho không? Có, nhưng dưới một cái tên khác: khả vi. Mọi hàm khả vi đều liên tục. Bạn phải viết dòng ấy ra, vì người chấm không được viết hộ bạn.
+Cảnh 5 (Đào sâu): Vì sao khả vi thì liên tục? Tách độ chênh của T thành tích của hai phần. Phần thứ nhất là tỉ số, nó tiến đến đạo hàm, một số hữu hạn. Phần thứ hai là x trừ a, nó tiến đến 0. Một số hữu hạn nhân với 0 thì bằng 0. Độ chênh tiến đến 0, nên đồ thị không thể nhảy.
+Cảnh 6 (Bài được điểm): Bài đủ điểm có ba dòng. Một: T khả vi nên T liên tục trên đoạn từ 2 đến 5. Hai: 60 nằm giữa 55 và 68. Ba: theo định lí giá trị trung gian, có một thời điểm c mà T của c bằng 60.
+Cảnh 7 (Chốt lại): Liên tục, nằm giữa, tên định lí. Thiếu một mảnh là mất điểm. Bạn thử câu hỏi ghim nhé, câu ấy có bẫy đấy.
+Câu hỏi ghim: Vẫn hàm T ấy. Có chắc chắn có lúc nhiệt độ bằng 70 trong khoảng từ t = 2 đến t = 5 không?
+Đáp án: Không kết luận được. 70 không nằm giữa 55 và 68, nên định lí không áp dụng. T vẫn có thể đạt 70, nhưng đề không bảo đảm.
+
+### [video-3] Đạo hàm: vận tốc tại đúng một khoảnh khắc
+Cảnh 1 (Mở đầu): Đồng hồ xe chỉ 60 tại đúng một khoảnh khắc. Nhưng trong một khoảnh khắc, xe đi được 0 mét trong 0 giây. Vậy con số 60 ở đâu ra?
+Cảnh 2 (Đo trung bình): Một vật đi được t bình phương mét sau t giây. Tốc độ lúc t bằng 3 là bao nhiêu? Ta đo trung bình trước. Từ giây 3 đến giây 4, trung bình là 7 mét mỗi giây. Từ 3 đến 3,1 là 6,1. Từ 3 đến 3,01 là 6,01. Bạn đoán xem nó đang tiến về số nào?
+Cảnh 3 (Tính cho chắc): Gọi khoảng thời gian là h. Quãng đường đi thêm là 3 cộng h, tất cả bình phương, trừ 9. Chia cho h. Rút gọn, ta được đúng 6 cộng h. Phép rút gọn này hợp lệ vì h rất nhỏ nhưng khác 0.
+Cảnh 4 (Khoảnh khắc): Bây giờ cho h tiến đến 0. 6 cộng h tiến đến 6. Đó là tốc độ tại đúng giây thứ 3. Ta không chia 0 cho 0. Ta nhìn xem các tốc độ trung bình đang tiến về đâu. Giới hạn ấy tên là đạo hàm.
+Cảnh 5 (Đào sâu): Hãy phóng to đồ thị quanh điểm này. Càng phóng to, đường cong càng giống một đường thẳng. Khi h bằng 0,1, đồ thị lệch khỏi tiếp tuyến một phần trăm. Khi h nhỏ đi 10 lần, độ lệch nhỏ đi 100 lần. Vì thế tiếp tuyến thay được cho đường cong, miễn là ta ở đủ gần.
+Cảnh 6 (Dạng trong đề): Trong đề thi, bạn có thể gặp giới hạn này. Đừng vội khai triển. Hãy đọc nó: hàm bình phương, tại điểm 3, vì 9 chính là 3 bình phương. Đây là đạo hàm của t bình phương tại 3. Hai t, thay 3 vào, được 6.
+Cảnh 7 (Chốt lại): Tốc độ trung bình cần hai điểm. Tốc độ tức thời là nơi các tốc độ trung bình tiến về. Câu hỏi ghim đang chờ bạn.
+Câu hỏi ghim: Giới hạn khi h tiến đến 0 của [√(16 + h) − 4] chia h là đạo hàm của hàm nào, tại điểm nào, và bằng bao nhiêu?
+Đáp án: Đạo hàm của √x tại x = 16. Giá trị là 1 chia (2 · 4), tức một phần tám.
+
+### [video-4] Đạo hàm hàm hợp: vì sao phải nhân?
+Cảnh 1 (Mở đầu): Bánh răng A quay 1 vòng thì B quay 3 vòng. B quay 1 vòng thì C quay 2 vòng. Hỏi A quay 1 vòng thì C quay mấy vòng? 5 hay 6?
+Cảnh 2 (Ý chính): 6 vòng. Mỗi vòng của B kéo theo 2 vòng của C, mà B quay 3 vòng. Tốc độ thay đổi qua nhiều khâu thì nhân với nhau, không cộng. Đó là toàn bộ ý tưởng của quy tắc hàm hợp.
+Cảnh 3 (Vào bài toán): Lấy y bằng x bình phương cộng 1, tất cả lập phương. Có hai khâu. Khâu trong biến x thành u, tốc độ là 2x. Khâu ngoài biến u thành y, tốc độ là 3 u bình phương. Tại x bằng 1, khâu trong cho 2, khâu ngoài cho 12. Nhân lại, ta được 24.
+Cảnh 4 (Lỗi hay gặp): Lỗi phổ biến nhất là quên khâu trong, và viết 12. Làm sao tự phát hiện? Thử bằng số. Cho x tăng từ 1 lên 1,01. y tăng từ 8 lên khoảng 8,244. Chia cho 0,01, ta được khoảng 24,4. Gần 24, không gần 12.
+Cảnh 5 (Đào sâu): Vì sao phép nhân này đúng cho mọi hàm khả vi? Ở rất gần một điểm, mỗi hàm khả vi gần như một phép nhân với đạo hàm của nó. Khâu trong nhân 2. Khâu ngoài nhân 12. Nhân 2 rồi nhân 12 thì bằng nhân 24. Quy tắc hàm hợp nói đúng điều đó.
+Cảnh 6 (Dạng trong đề): Đề AP hay cho bảng số. h của x bằng f của g của x. Tính h phẩy của 2. Bẫy nằm ở đây: f phẩy phải lấy tại g của 2, tức là tại 5, không phải tại 2. Vậy ta lấy 4 nhân với âm 3, được âm 12.
+Cảnh 7 (Chốt lại): Đạo hàm ngoài, lấy tại hàm trong, rồi nhân đạo hàm trong. Đọc thầm câu ấy mỗi lần đặt bút. Làm câu hỏi ghim để chắc tay nhé.
+Câu hỏi ghim: y = √(4x + 1). Tính y′ tại x = 2.
+Đáp án: Hai phần ba. Đạo hàm ngoài tại 9 là 1 chia (2 · 3), nhân đạo hàm trong là 4.
+
+### [video-5] Gia tốc âm có phải là chậm dần không?
+Cảnh 1 (Mở đầu): Gia tốc âm thì vật chậm lại. Bạn tin câu này không? Nếu tin, bạn đang để ngỏ một điểm tự luận.
+Cảnh 2 (Đề bài): Tại thời điểm 2 giây, một hạt có vận tốc âm 3 và gia tốc âm 1. Tốc độ của hạt đang tăng hay đang giảm? Bạn chọn đi, rồi xem tiếp.
+Cảnh 3 (Lỗi hay gặp): Bài mất điểm viết: giảm, vì gia tốc âm. Ở đây hai từ bị lẫn với nhau. Vận tốc có dấu, dấu cho biết chiều đi. Tốc độ là độ lớn của vận tốc, và không bao giờ âm. Đề hỏi tốc độ.
+Cảnh 4 (Theo dõi từng nhịp): Ta theo dõi từng nhịp nhỏ. Vận tốc đang là âm 3. Gia tốc âm kéo nó xuống thấp hơn: âm 3,1, rồi âm 3,2. Độ lớn thì tăng: 3, rồi 3,1, rồi 3,2. Hạt lao sang trái mỗi lúc một nhanh. Giống như xe đang lùi mà lại nhấn thêm ga.
+Cảnh 5 (Đào sâu): Có cách nào chắc chắn hơn việc thử số? Có. Tốc độ tăng khi bình phương của vận tốc tăng. Đạo hàm của v bình phương là 2 nhân v nhân a. Tích ấy dương khi v và a cùng dấu. Chỉ một dòng, và quy tắc đúng cho mọi chuyển động, không riêng bài này.
+Cảnh 6 (Bài được điểm): Bài được điểm viết: tốc độ đang tăng tại t bằng 2, vì vận tốc và gia tốc tại đó cùng âm. Nhớ nêu dấu của cả hai. Chỉ nói gia tốc âm là chưa đủ, chỉ nói vận tốc âm cũng chưa đủ.
+Cảnh 7 (Chốt lại): Cùng dấu thì nhanh dần, trái dấu thì chậm dần. Bạn kéo thử thời gian trong Phòng thí nghiệm giải tích của Lemonmath nhé.
+Câu hỏi ghim: Tại t = 4, v = −2 và a = 5. Hạt nhanh dần hay chậm dần? Nó đang đi về phía nào?
+Đáp án: Chậm dần, vì v và a trái dấu. Hạt đang đi sang trái, vì v âm.
+
+HẾT TỆP video-1-vi

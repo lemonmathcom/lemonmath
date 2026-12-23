@@ -1,0 +1,215 @@
+---
+title: Luyện đề AP Calculus AB và BC: câu hỏi tương tự, số mới, có lời giải
+description: Hơn 130 dạng câu trắc nghiệm và 12 dạng câu tự luận AP Calculus. Mỗi lần bấm là một câu tương tự với số mới, chấm ngay, có lời giải và thang điểm.
+---
+
+## Ba cách luyện
+
+1. **Luyện theo dạng:** chọn mảng kiến thức và mức độ rồi làm từng câu. Làm sai, bạn được biết phương án ấy bẫy ở chỗ nào. Bấm *Câu tương tự, số mới* để thử lại đúng dạng vừa vấp.
+2. **Đề trắc nghiệm:** mỗi con số là một đề. Đề đủ có $42$ câu, chia theo tỉ trọng từng Unit của kì thi. Đề rút gọn có $15$ câu, hợp với một buổi tối bận.
+3. **Tự luận:** mỗi câu $9$ điểm, có lời giải và chín dòng chấm. Bạn viết ra giấy, mở lời giải, rồi tích từng điểm mình thật sự có.
+
+## Chọn mức độ
+
+- **Củng cố:** một bước, một ý. Làm mức này khi bạn vừa học xong bài hoặc đã quên công thức.
+- **Sát đề:** đúng kiểu hỏi và độ dài của câu trong đề thi.
+- **Mở rộng:** ghép hai ý trở lên, đọc ngược từ kết quả, hoặc cần lập luận. Đây là chỗ để đi từ điểm 4 lên điểm 5.
+
+## Một lịch luyện gọn
+
+- Hai buổi đầu tuần: mười câu *Củng cố* và *Sát đề* của mảng đang yếu.
+- Giữa tuần: một câu tự luận, viết trọn trong $15$ phút.
+- Cuối tuần: một đề rút gọn. Mỗi tháng một lần, làm trọn đề $42$ câu trong $100$ phút.
+
+Khi một dạng sai hai lần, bạn dừng lại đọc bài học tương ứng trước khi làm tiếp. Mục *Dạng tôi hay sai* giữ lại những dạng ấy trên máy của bạn.
+
+## Những điều trang này không làm thay
+
+- Đây là câu hỏi do Lemonmath tự soạn, không phải đề của College Board. Trang không đổi số câu đúng ra điểm AP, vì thang quy đổi thay đổi theo từng năm.
+- Trang không chấm được bài viết tay. Bạn tự chấm theo thang, và nên nhờ thầy cô hoặc bạn học đọc lại phần lập luận.
+- Trước ngày thi, bạn hãy làm thêm đề tự luận thật mà College Board công bố miễn phí.
+
+Đề soạn sẵn để in và làm theo thứ tự: [tự luận AB đề 1](lesson:apcalc-frq-exam-ab), [AB đề 2](lesson:apcalc-frq-exam-ab-2), [AB đề 3](lesson:apcalc-frq-exam-ab-3), [tự luận BC đề 1](lesson:apcalc-frq-exam-bc), [BC đề 2](lesson:apcalc-frq-exam-bc-2), [BC đề 3](lesson:apcalc-frq-exam-bc-3). Còn muốn đọc câu hỏi kèm đáp án theo từng chủ đề, bạn xem [Ngân hàng câu hỏi AP Calculus](https://lemonmath.com/vi/on-thi/ngan-hang/ap-calculus/).
+
+## Gợi ý cho thầy cô
+
+- Chọn một số đề, gửi liên kết cho cả lớp. Mọi máy ra cùng một đề nên lớp chữa chung được.
+- *Bản in và PDF* cho đề ở phần đầu, bảng đáp án và lời giải ở phần sau.
+- Mở một dạng ở thẻ *Luyện theo dạng*, chiếu ba câu liên tiếp cùng dạng và hỏi học sinh: điều gì không đổi khi số thay đổi?
+### [de-ab-2]
+---
+title: Đề tự luận AP Calculus AB số 2: 6 câu, thang điểm từng ý
+description: Đề tự luận AP Calculus AB thứ hai: 6 câu tương tự đề 1 với bối cảnh và số mới, 90 phút, 54 điểm, có lời giải và khung tự chấm.
+minutes: 90
+type: exam
+---
+
+Đề thứ hai giữ nguyên sáu dạng câu của [đề số 1](lesson:apcalc-frq-exam-ab), chỉ đổi bối cảnh và con số: một thùng hứng nước mưa, một hạt trên trục số, một vệt dầu đang loang. Mục đích rất rõ ràng. Làm được đề 1 một lần chưa chắc đã vững. Làm được cả đề 2 mới biết mình nắm cách làm hay chỉ nhớ lời giải.
+
+Nếu ở đề 1 bạn mất điểm vì cách giải thích, hãy để ý riêng các ý có chữ *giải thích* trong đề này. Mỗi ý như vậy cần một câu có tên hàm, có dấu và có khoảng. Mọi câu và thang điểm do Lemonmath soạn, không lấy từ đề AP đã thi.
+
+## Cách làm đề
+
+| | Part A | Part B |
+|---|---|---|
+| Số câu | 2 (câu 1, 2) | 4 (câu 3 đến 6) |
+| Thời gian | 30 phút | 60 phút |
+| Máy tính | bắt buộc có máy tính đồ thị, chế độ radian | không được dùng |
+
+1. Viết tay trên giấy và bấm giờ từng phần.
+2. Làm xong cả đề rồi mới mở lời giải.
+3. Mở khung tự chấm của từng câu. Chỉ tích một điểm khi dòng tương ứng thật sự có trên giấy.
+4. Đáp số thập phân lấy đúng đến ba chữ số sau dấu phẩy.
+
+## Part A: có máy tính đồ thị
+
+<div data-frq-min="30"></div>
+
+:::exercise Thùng hứng nước mưa [9 điểm]
+Trong một trận mưa, nước chảy vào thùng với tốc độ $E(t)=38te^{-t/3}$ lít mỗi giờ, còn máy bơm hút nước ra với tốc độ $L(t)=19+t$ lít mỗi giờ, với $0\le t\le10$ ($t$ tính bằng giờ). Lúc $t=0$, thùng đang chứa $80$ lít.
+
+a) Có bao nhiêu lít nước mưa chảy vào thùng trong $10$ giờ?
+## Cộng điểm và đọc kết quả
+
+<div class="frq-total"></div>
+
+Tổng điểm tối đa là 54. Con số có ích nhất không phải tổng điểm, mà là chỗ thay đổi so với đề trước.
+
+- **Vẫn mất đúng loại điểm cũ:** dừng làm đề mới. Đọc lại bài học ghi dưới khung chấm của câu ấy, rồi làm ba câu cùng dạng ở trang [Luyện đề AP Calculus](tool:ap-calculus-practice#drill).
+- **Mất điểm ở lời giải thích:** ghé [Phòng luyện lập luận](lesson:apcalc-justification-lab) và viết lại câu ấy bằng tay.
+- **Hết giờ trước khi xong:** luyện từng câu lẻ trong 15 phút, chưa cần làm trọn đề.
+
+Khi đã vững, bạn làm tiếp [đề số 3](lesson:apcalc-frq-exam-ab-3). Để thi thử trọn 3 giờ 10 phút, bạn làm [một đề trắc nghiệm AB đủ 42 câu](tool:ap-calculus-practice#exam=ab-2) trước rồi tới đề này.
+### [de-ab-3]
+---
+title: Đề tự luận AP Calculus AB số 3: 6 câu, thang điểm từng ý
+description: Đề tự luận AP Calculus AB thứ ba, mở rộng sang diện tích, thể tích và câu trộn nhiều Unit: 6 câu, 90 phút, 54 điểm, có lời giải và khung tự chấm.
+minutes: 90
+type: exam
+---
+
+Đề thứ ba đi rộng hơn hai đề trước. Câu 2 chuyển sang diện tích và thể tích. Câu 3 có một viên đá đang tan. Câu 6 trộn vài ý từ nhiều Unit trong cùng một câu, đúng kiểu khiến nhiều bạn lúng túng vì không biết nên bắt đầu từ đâu.
+
+Trước khi viết, bạn hãy dành nửa phút đọc hết các ý của câu và ghi bên lề mỗi ý một từ khoá: tích phân, tiếp tuyến, dấu của đạo hàm. Nửa phút ấy thường tiết kiệm cho bạn năm phút. Mọi câu và thang điểm do Lemonmath soạn, không lấy từ đề AP đã thi.
+
+## Cách làm đề
+
+| | Part A | Part B |
+|---|---|---|
+| Số câu | 2 (câu 1, 2) | 4 (câu 3 đến 6) |
+| Thời gian | 30 phút | 60 phút |
+| Máy tính | bắt buộc có máy tính đồ thị, chế độ radian | không được dùng |
+
+1. Viết tay trên giấy và bấm giờ từng phần.
+2. Làm xong cả đề rồi mới mở lời giải.
+3. Mở khung tự chấm của từng câu. Chỉ tích một điểm khi dòng tương ứng thật sự có trên giấy.
+4. Đáp số thập phân lấy đúng đến ba chữ số sau dấu phẩy.
+
+## Part A: có máy tính đồ thị
+
+<div data-frq-min="30"></div>
+
+:::exercise Trạm xe đạp công cộng [9 điểm]
+Xe đạp được trả về một trạm với tốc độ $E(t)=50te^{-t/2}$ xe mỗi giờ, và được lấy đi với tốc độ $L(t)=20+2t$ xe mỗi giờ, với $0\le t\le8$ ($t$ tính bằng giờ). Lúc $t=0$, trạm có $140$ xe.
+
+a) Có bao nhiêu xe được trả về trạm trong $8$ giờ? Làm tròn đến hàng đơn vị.
+## Cộng điểm và đọc kết quả
+
+<div class="frq-total"></div>
+
+Tổng điểm tối đa là 54. Con số có ích nhất không phải tổng điểm, mà là chỗ thay đổi so với đề trước.
+
+- **Vẫn mất đúng loại điểm cũ:** dừng làm đề mới. Đọc lại bài học ghi dưới khung chấm của câu ấy, rồi làm ba câu cùng dạng ở trang [Luyện đề AP Calculus](tool:ap-calculus-practice#drill).
+- **Mất điểm ở lời giải thích:** ghé [Phòng luyện lập luận](lesson:apcalc-justification-lab) và viết lại câu ấy bằng tay.
+- **Hết giờ trước khi xong:** luyện từng câu lẻ trong 15 phút, chưa cần làm trọn đề.
+
+Bạn đã đi hết ba đề soạn sẵn. Muốn có thêm, hãy [ghép một bộ sáu câu mới](tool:ap-calculus-practice#frq=ab) với số khác mỗi lần bấm. Để thi thử trọn 3 giờ 10 phút, bạn làm [một đề trắc nghiệm AB đủ 42 câu](tool:ap-calculus-practice#exam=ab-3) trước rồi tới đề này.
+### [de-bc-2]
+---
+title: Đề tự luận AP Calculus BC số 2: 6 câu, thang điểm từng ý
+description: Đề tự luận AP Calculus BC thứ hai: hạt trong mặt phẳng, logistic, Euler, chuỗi Taylor. 6 câu, 90 phút, 54 điểm, có lời giải và khung tự chấm.
+minutes: 90
+type: exam
+---
+
+Đề BC thứ hai đặt hạt chuyển động trong mặt phẳng vào Part A, rồi gom logistic, Euler và Taylor vào cùng một câu ở Part B. So với [đề số 1](lesson:apcalc-frq-exam-bc), kiến thức không khó hơn nhưng bạn phải đổi công cụ nhanh hơn.
+
+Có một thói quen đáng giữ suốt đề này: viết biểu thức hoặc tích phân lên giấy trước, bấm máy sau. Ở câu 1 và câu 2, chính dòng thiết lập ấy đã có điểm, dù đáp số cuối cùng có lệch. Mọi câu và thang điểm do Lemonmath soạn, không lấy từ đề AP đã thi.
+
+## Cách làm đề
+
+| | Part A | Part B |
+|---|---|---|
+| Số câu | 2 (câu 1, 2) | 4 (câu 3 đến 6) |
+| Thời gian | 30 phút | 60 phút |
+| Máy tính | bắt buộc có máy tính đồ thị, chế độ radian | không được dùng |
+
+1. Viết tay trên giấy và bấm giờ từng phần.
+2. Làm xong cả đề rồi mới mở lời giải.
+3. Mở khung tự chấm của từng câu. Chỉ tích một điểm khi dòng tương ứng thật sự có trên giấy.
+4. Đáp số thập phân lấy đúng đến ba chữ số sau dấu phẩy.
+
+## Part A: có máy tính đồ thị
+
+<div data-frq-min="30"></div>
+
+:::exercise Kho thóc mùa gặt [9 điểm]
+Trong một ngày gặt, thóc được đưa vào kho với tốc độ $E(t)=38te^{-t/3}$ tấn mỗi giờ, và được chuyển ra nhà máy xay với tốc độ $L(t)=9+3t$ tấn mỗi giờ, với $0\le t\le9$ ($t$ tính bằng giờ). Lúc $t=0$, trong kho có $80$ tấn.
+
+a) Có bao nhiêu tấn thóc được đưa vào kho trong $9$ giờ?
+## Cộng điểm và đọc kết quả
+
+<div class="frq-total"></div>
+
+Tổng điểm tối đa là 54. Con số có ích nhất không phải tổng điểm, mà là chỗ thay đổi so với đề trước.
+
+- **Vẫn mất đúng loại điểm cũ:** dừng làm đề mới. Đọc lại bài học ghi dưới khung chấm của câu ấy, rồi làm ba câu cùng dạng ở trang [Luyện đề AP Calculus](tool:ap-calculus-practice#drill).
+- **Mất điểm ở lời giải thích:** ghé [Phòng luyện lập luận](lesson:apcalc-justification-lab) và viết lại câu ấy bằng tay.
+- **Hết giờ trước khi xong:** luyện từng câu lẻ trong 15 phút, chưa cần làm trọn đề.
+
+Khi đã vững, bạn làm tiếp [đề số 3](lesson:apcalc-frq-exam-bc-3). Để thi thử trọn 3 giờ 10 phút, bạn làm [một đề trắc nghiệm BC đủ 42 câu](tool:ap-calculus-practice#exam=bc-2) trước rồi tới đề này.
+### [de-bc-3]
+---
+title: Đề tự luận AP Calculus BC số 3: 6 câu, thang điểm từng ý
+description: Đề tự luận AP Calculus BC thứ ba: diện tích trong toạ độ cực, logistic, khoảng hội tụ. 6 câu, 90 phút, 54 điểm, có lời giải và khung tự chấm.
+minutes: 90
+type: exam
+---
+
+Đề BC thứ ba quay lại toạ độ cực, nơi nhiều bạn mất điểm vì chọn sai cận hơn là vì tính sai. Câu 5 và câu 6 dùng cùng khung với đề 2 nhưng các con số dẫn đến những kết luận khác. Đừng chép lại kết luận cũ, hãy lập luận lại từ đầu.
+
+Đây là đề nên làm trong điều kiện sát phòng thi nhất: một lần ngồi trọn 90 phút, điện thoại để ở phòng khác, mỗi câu 15 phút. Mọi câu và thang điểm do Lemonmath soạn, không lấy từ đề AP đã thi.
+
+## Cách làm đề
+
+| | Part A | Part B |
+|---|---|---|
+| Số câu | 2 (câu 1, 2) | 4 (câu 3 đến 6) |
+| Thời gian | 30 phút | 60 phút |
+| Máy tính | bắt buộc có máy tính đồ thị, chế độ radian | không được dùng |
+
+1. Viết tay trên giấy và bấm giờ từng phần.
+2. Làm xong cả đề rồi mới mở lời giải.
+3. Mở khung tự chấm của từng câu. Chỉ tích một điểm khi dòng tương ứng thật sự có trên giấy.
+4. Đáp số thập phân lấy đúng đến ba chữ số sau dấu phẩy.
+
+## Part A: có máy tính đồ thị
+
+<div data-frq-min="30"></div>
+
+:::exercise Bãi giữ xe [9 điểm]
+Ô tô vào một bãi giữ xe với tốc độ $E(t)=51te^{-t/3}$ xe mỗi giờ, và rời bãi với tốc độ $L(t)=20+t$ xe mỗi giờ, với $0\le t\le9$ ($t$ tính bằng giờ). Lúc $t=0$, trong bãi có $160$ ô tô.
+
+a) Có bao nhiêu ô tô vào bãi trong $9$ giờ? Làm tròn đến hàng đơn vị.
+## Cộng điểm và đọc kết quả
+
+<div class="frq-total"></div>
+
+Tổng điểm tối đa là 54. Con số có ích nhất không phải tổng điểm, mà là chỗ thay đổi so với đề trước.
+
+- **Vẫn mất đúng loại điểm cũ:** dừng làm đề mới. Đọc lại bài học ghi dưới khung chấm của câu ấy, rồi làm ba câu cùng dạng ở trang [Luyện đề AP Calculus](tool:ap-calculus-practice#drill).
+- **Mất điểm ở lời giải thích:** ghé [Phòng luyện lập luận](lesson:apcalc-justification-lab) và viết lại câu ấy bằng tay.
+- **Hết giờ trước khi xong:** luyện từng câu lẻ trong 15 phút, chưa cần làm trọn đề.
+
+Bạn đã đi hết ba đề soạn sẵn. Muốn có thêm, hãy [ghép một bộ sáu câu mới](tool:ap-calculus-practice#frq=bc) với số khác mỗi lần bấm. Để thi thử trọn 3 giờ 10 phút, bạn làm [một đề trắc nghiệm BC đủ 42 câu](tool:ap-calculus-practice#exam=bc-3) trước rồi tới đề này.
+HẾT TỆP loi-dan-vi

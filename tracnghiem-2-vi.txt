@@ -1,0 +1,253 @@
+### [inverse-formula] Unit 3
+Tên dạng: Đạo hàm hàm ngược từ công thức
+Đề: Cho $f(x)=x^3+6x+1$ và $g$ là hàm ngược của $f$. Giá trị $g'(8)$ bằng bao nhiêu?
+Đúng: $\dfrac{1}{9}$
+Sai: $1$ → Đó là $g(8)$.
+Sai: $\dfrac{1}{198}$ → Tính $\dfrac{1}{f'(8)}$ mà chưa tìm $g(8)$.
+Sai: $9$ → Quên lấy nghịch đảo.
+Lời giải: Giải $f(x)=8$: $x=1$ thoả mãn, nên $g(8)=1$. Vì $f'(x)=3x^2+6$ nên $g'(8)=\dfrac{1}{f'(1)}=\dfrac{1}{9}$.
+
+### [arctan] Unit 3
+Tên dạng: Đạo hàm của $\arctan$
+Đề: Cho $f(x)=\arctan(4x)$. Giá trị $f'(1)$ bằng bao nhiêu?
+Đúng: $\dfrac{4}{17}$
+Sai: $\dfrac{1}{17}$ → Quên nhân đạo hàm của hàm bên trong.
+Sai: $\dfrac{4}{5}$ → Viết $4x^2$ thay vì $(4x)^2$.
+Sai: $\dfrac{1}{2}$ → Lấy đạo hàm của $\arctan x$.
+Lời giải: $f'(x)=\dfrac{1}{1+(4x)^2}\cdot4$. Tại $x=1$ giá trị này là $\dfrac{4}{1+16}=\dfrac{4}{17}$.
+
+### [implicit-second] Unit 3
+Tên dạng: Đạo hàm cấp hai của đường cong ẩn
+Đề: Với đường cong $x^2+y^2=25$, giá trị $\dfrac{d^2y}{dx^2}$ tại điểm $(4; 3)$ bằng bao nhiêu?
+Đúng: $-\dfrac{25}{27}$
+Sai: $-\dfrac{4}{3}$ → Đó là đạo hàm cấp một.
+Sai: $-\dfrac{1}{3}$ → Coi $y$ là hằng số khi lấy đạo hàm của $-\dfrac{x}{y}$.
+Sai: $\dfrac{25}{27}$ → Rơi dấu trừ. Nửa trên của đường tròn lõm xuống.
+Lời giải: $\dfrac{dy}{dx}=-\dfrac{x}{y}$. Lấy đạo hàm lần nữa, $\dfrac{d^2y}{dx^2}=-\dfrac{y-x\frac{dy}{dx}}{y^2}=-\dfrac{y^2+x^2}{y^3}=-\dfrac{25}{y^3}$. Tại $y=3$, giá trị này là $-\dfrac{25}{27}$.
+
+### [nth-derivative] Unit 3
+Tên dạng: Đạo hàm cấp cao của sin và cos
+Đề: Cho $f(x)=\cos(2x)$. Giá trị $f^{(4)}(0)$ bằng bao nhiêu?
+Đúng: $16$
+Sai: $1$ → Quên thừa số $2$ xuất hiện ở mỗi lần lấy đạo hàm.
+Sai: $-16$ → Đếm sai dấu. Dấu lặp lại sau mỗi bốn lần lấy đạo hàm.
+Sai: $0$ → Nhầm giữa $\sin0$ và $\cos0$.
+Lời giải: Mỗi lần lấy đạo hàm cho thêm thừa số $2$, và dạng hàm lặp lại sau bốn lần. Đạo hàm cấp $4$ là $16\cos(2x)$, nên giá trị tại $0$ là $16$.
+
+### [exp-base] Unit 3
+Tên dạng: Đạo hàm của $b^{x^2}$
+Đề: Cho $f(x)=5^{x^4}$. Giá trị $f'(1)$ bằng bao nhiêu?
+Đúng: $20\ln5$
+Sai: $4\ln5$ → Quên rằng $5^{x^4}$ vẫn còn trong đạo hàm.
+Sai: $20$ → Dùng quy tắc của $e^u$ mà quên $\ln5$.
+Sai: $5\ln5$ → Quên nhân đạo hàm của hàm bên trong.
+Lời giải: $f'(x)=5^{x^4}\cdot\ln5\cdot4x^3$, nên $f'(1)=20\ln5$.
+
+### [log-differentiation] Unit 3
+Tên dạng: Cơ số và số mũ đều thay đổi
+Đề: Cho $f(x)=(x^8+1)^{3x}$. Giá trị $f'(1)$ bằng bao nhiêu?
+Đúng: $24(\ln2+4)$
+Sai: $96$ → Chỉ dùng quy tắc luỹ thừa, coi số mũ không đổi.
+Sai: $24\ln2$ → Chỉ dùng quy tắc hàm mũ, coi cơ số không đổi.
+Sai: $3(\ln2+4)$ → Dừng ở $\dfrac{f'(1)}{f(1)}$, quên nhân với $f(1)=8$.
+Lời giải: Lấy lôgarit: $\ln f(x)=3x\ln(x^8+1)$. Khi đó $\dfrac{f'(x)}{f(x)}=3\ln(x^8+1)+\dfrac{24x^8}{x^8+1}$. Tại $x=1$: $f'(1)=8(3\ln2+12)=24(\ln2+4)$.
+
+### [rates-circle] Unit 4
+Tên dạng: Tốc độ liên quan: hình tròn lớn dần
+Đề: Bán kính một gợn sóng tròn tăng với tốc độ $5$ cm mỗi giây. Khi bán kính bằng $6$ cm, diện tích tăng với tốc độ bao nhiêu cm² mỗi giây?
+Đúng: $60\pi$
+Sai: $36\pi$ → Đó là diện tích.
+Sai: $12\pi$ → Quên nhân với $\dfrac{dr}{dt}=5$.
+Sai: $10\pi$ → Đó là tốc độ tăng của chu vi.
+Lời giải: $A=\pi r^2$, nên $\dfrac{dA}{dt}=2\pi r\dfrac{dr}{dt}=2\pi\cdot6\cdot5=60\pi$.
+
+### [rates-ladder] Unit 4
+Tên dạng: Tốc độ liên quan: chiếc thang trượt
+Đề: Một chiếc thang dài $10$ m dựa vào tường thẳng đứng. Chân thang trượt ra xa tường với tốc độ $3$ m mỗi phút. Khi chân thang cách tường $8$ m, đầu thang trượt xuống với tốc độ bao nhiêu m mỗi phút?
+Đúng: $4$
+Sai: $3$ → Cho rằng hai đầu thang chạy cùng tốc độ.
+Sai: $\dfrac{9}{4}$ → Đổi chỗ hai khoảng cách.
+Sai: $\dfrac{12}{5}$ → Chia cho chiều dài thang thay vì chiều cao.
+Lời giải: $x^2+y^2=100$ cho ta $x\dfrac{dx}{dt}+y\dfrac{dy}{dt}=0$. Khi $x=8$, $y=6$: $\dfrac{dy}{dt}=-\dfrac{8\cdot3}{6}$. Đầu thang trượt xuống với tốc độ $4$ m mỗi phút.
+
+### [rates-cone] Unit 4
+Tên dạng: Tốc độ liên quan: nước trong hình nón
+Đề: Nước chảy vào một bể hình nón có đỉnh ở dưới với tốc độ $10$ m³ mỗi phút. Bể cao $9$ m, bán kính miệng bể là $3$ m. Khi nước sâu $2$ m, mực nước dâng với tốc độ bao nhiêu m mỗi phút?
+Đúng: $\dfrac{45}{2\pi}$
+Sai: $\dfrac{10}{9\pi}$ → Dùng bán kính miệng bể $3$. Mặt nước lúc này nhỏ hơn thế.
+Sai: $\dfrac{5}{2\pi}$ → Lấy bán kính bằng độ sâu. Tam giác đồng dạng cho $r=\dfrac{h}{3}$.
+Sai: $\dfrac{135}{2\pi}$ → Lấy đạo hàm $V=\dfrac13\pi r^2h$ như thể $r$ không đổi.
+Lời giải: Tam giác đồng dạng cho $r=\dfrac{h}{3}$, nên $V=\dfrac13\pi r^2h=\dfrac{\pi h^3}{27}$ và $\dfrac{dV}{dt}=\dfrac{\pi h^2}{9}\cdot\dfrac{dh}{dt}$. Với $h=2$: $\dfrac{dh}{dt}=\dfrac{9\cdot10}{4\pi}$, tức $\dfrac{45}{2\pi}$.
+
+### [speeding-up] Unit 4
+Tên dạng: Tốc độ đang tăng hay giảm?
+Đề: Một hạt chuyển động trên trục $x$ với vận tốc $v(t)=t^2-7t+6$. Khẳng định nào về tốc độ của hạt lúc $t=3$ là đúng?
+Đúng: Tốc độ đang tăng, vì $v(3)<0$ và $a(3)<0$
+Sai: Tốc độ đang giảm, vì $a(3)<0$ → Chỉ nhìn gia tốc. Cần cả dấu của vận tốc.
+Sai: Tốc độ đang giảm, vì $v(3)<0$ → Chỉ nhìn vận tốc. Dấu của vận tốc cho biết chiều đi.
+Sai: Tốc độ đang giảm, vì $v(3)<0$ và $a(3)<0$ → Lí do đúng nhưng kết luận ngược.
+Lời giải: $v(3)=-6$ và $a(3)=v'(3)=-1$. Hai số này cùng dấu nên tốc độ đang tăng.
+
+### [moving-left] Unit 4
+Tên dạng: Khi nào hạt đi sang trái?
+Đề: Vị trí của một hạt trên trục $x$ là $x(t)=2t^3-36t^2+162t$ với $0\le t\le11$. Hạt đi sang trái trong khoảng thời gian nào?
+Đúng: $3<t<9$
+Sai: $0<t<6$ → Giải $a(t)<0$ thay vì $v(t)<0$.
+Sai: $0<t<3$ và $9<t<11$ → Ở đó $v(t)>0$, hạt đi sang phải.
+Sai: $9<t<11$ → Chỉ dùng nghiệm thứ hai của vận tốc.
+Lời giải: $v(t)=x'(t)=6(t-3)(t-9)$. Biểu thức này âm đúng khi $3<t<9$.
+
+### [linear-approx] Unit 4
+Tên dạng: Xấp xỉ tuyến tính
+Đề: Dùng tiếp tuyến của đồ thị $y=\sqrt x$ tại $x=81$ để tính gần đúng $\sqrt{82{,}8}$. Kết quả là bao nhiêu?
+Đúng: $9{,}1$
+Sai: $9{,}2$ → Dùng hệ số góc $\dfrac{1}{9}$. Đạo hàm của $\sqrt x$ là $\dfrac{1}{2\sqrt x}$.
+Sai: $10{,}8$ → Dùng hệ số góc $1$.
+Sai: $8{,}9$ → Đi ngược chiều.
+Lời giải: Hệ số góc tại $x=81$ là $\dfrac{1}{2\cdot9}=\dfrac{1}{18}$. Vậy $\sqrt{82{,}8}\approx9+\dfrac{1}{18}\cdot1{,}8=9{,}1$.
+
+### [approx-error] Unit 4
+Tên dạng: Xấp xỉ thừa hay thiếu, kèm lí do
+Đề: Hàm số $f$ có đạo hàm cấp hai, $f(4)=3$, $f'(4)=4$ và $f''(x)>0$ với mọi $x$. Tiếp tuyến tại $x=4$ cho $f(4{,}1)$ gần bằng bao nhiêu, và so với giá trị thật thì thế nào?
+Đúng: $3{,}4$, nhỏ hơn giá trị thật, vì đồ thị $f$ lõm lên
+Sai: $3{,}4$, nhỏ hơn giá trị thật, vì $f$ đồng biến → Kết luận đúng, lí do sai. Đồng biến hay nghịch biến không cho biết tiếp tuyến nằm trên hay dưới đồ thị.
+Sai: $3{,}4$, lớn hơn giá trị thật, vì $f$ đồng biến → Cả kết luận lẫn lí do đều chưa đúng.
+Sai: $3{,}4$, lớn hơn giá trị thật, vì đồ thị $f$ lõm lên → Tiếp tuyến nằm ở phía bên kia của đồ thị.
+Lời giải: $f(4{,}1)\approx3+4\cdot0{,}1=3{,}4$. Vì $f''(x)>0$, đồ thị lõm lên và tiếp tuyến nằm dưới đồ thị, nên kết quả nhỏ hơn giá trị thật.
+
+### [lhospital] Unit 4
+Tên dạng: Dùng quy tắc L'Hospital hai lần
+Đề: Giới hạn $\displaystyle\lim_{x\to0}\dfrac{e^{2x}-1-2x}{2x^2}$ bằng bao nhiêu?
+Đúng: $1$
+Sai: $\dfrac{1}{2}$ → Rơi mất một thừa số $2$ của hàm hợp.
+Sai: $0$ → Dùng quy tắc một lần rồi dừng khi vẫn còn dạng $\dfrac00$.
+Sai: $2$ → Lấy đạo hàm $x^2$ hai lần ra $1$ thay vì $2$.
+Lời giải: Dạng $\dfrac00$. Lấy đạo hàm cả tử và mẫu hai lần: $\dfrac{2e^{2x}-2}{4x}\to\dfrac{4e^{2x}}{4}\to1$.
+
+### [interpret-derivative] Unit 4
+Tên dạng: Ý nghĩa và đơn vị của đạo hàm
+Đề: Gọi $V(t)$ là lượng nước trong bể, tính bằng lít, sau $t$ phút. Cách hiểu nào đúng nhất cho $V'(9)=-0{,}9$?
+Đúng: Lúc $t=9$, lượng nước đang giảm với tốc độ $0{,}9$ lít mỗi phút.
+Sai: Lúc $t=9$, lượng nước bằng $-0{,}9$ lít. → Câu đó nói về $V(9)$.
+Sai: Trong $9$ phút đầu, lượng nước đã giảm $0{,}9$ lít. → Đạo hàm nói về một thời điểm, không phải cả một khoảng thời gian.
+Sai: Lúc $t=9$, tốc độ thay đổi của lượng nước đang giảm $0{,}9$ lít mỗi phút. → Câu đó nói về $V''(9)$.
+Lời giải: $V'(9)$ là tốc độ thay đổi tức thời của lượng nước lúc $t=9$. Đơn vị là lít mỗi phút, còn dấu cho biết đang tăng hay giảm.
+
+### [rates-shadow] Unit 4
+Tên dạng: Tốc độ liên quan: bóng dài ra
+Đề: Một người cao $2$ m đi ra xa một cột đèn cao $8$ m với tốc độ $3$ m mỗi giây. Bóng của người đó dài ra với tốc độ bao nhiêu m mỗi giây?
+Đúng: $1$
+Sai: $4$ → Đó là tốc độ của đầu bóng.
+Sai: $\dfrac{3}{4}$ → Lập $\dfrac{s}{2}=\dfrac{x}{8}$. Đáy của tam giác lớn là $x+s$.
+Sai: $3$ → Cho rằng bóng dài ra nhanh bằng người đi.
+Lời giải: Gọi $x$ là khoảng cách tới cột và $s$ là chiều dài bóng. Tam giác đồng dạng cho $\dfrac{x+s}{8}=\dfrac{s}{2}$, nên $s=\dfrac{1}{3}x$ và $\dfrac{ds}{dt}=\dfrac{1}{3}\cdot3=1$.
+
+### [acceleration-at-rest] Unit 4
+Tên dạng: Gia tốc lúc hạt dừng lại
+Đề: Một hạt chuyển động trên trục $x$ với vận tốc $v(t)=3\ln(t+1)-2t$, $t\ge0$. Gia tốc của hạt tại thời điểm $t>0$ mà hạt đứng yên gần bằng bao nhiêu?
+Đúng: $-0{,}601$
+Sai: $1{,}000$ → Lấy $t=0$, trong khi đề hỏi $t>0$.
+Sai: $1{,}144$ → Đó là thời điểm, không phải gia tốc.
+Sai: $0{,}601$ → Rơi dấu trừ.
+Lời giải: Giải $v(t)=0$ với $t>0$: $t\approx1{,}144$. Lưu giá trị này rồi tính $v'(t)=\dfrac{3}{t+1}-2\approx-0{,}601$.
+
+### [rates-sphere] Unit 4
+Tên dạng: Tốc độ liên quan: quả bóng bay
+Đề: Người ta bơm khí vào quả bóng hình cầu với tốc độ $44$ cm³ mỗi giây. Khi bán kính bằng $4{,}3$ cm, bán kính tăng với tốc độ bao nhiêu cm mỗi giây?
+Đúng: $0{,}189$
+Sai: $0{,}132$ → Chia cho thể tích.
+Sai: $0{,}757$ → Dùng diện tích hình tròn thay cho diện tích mặt cầu $4\pi r^2$.
+Sai: $0{,}407$ → Lấy đạo hàm của diện tích mặt cầu thay cho thể tích.
+Lời giải: $V=\dfrac43\pi r^3$ cho $\dfrac{dV}{dt}=4\pi r^2\dfrac{dr}{dt}$. Vậy $\dfrac{dr}{dt}=\dfrac{44}{4\pi(4{,}3)^2}\approx0{,}189$.
+
+### [rate-of-a-rate] Unit 4
+Tên dạng: Tốc độ đang thay đổi nhanh cỡ nào?
+Đề: Nước chảy qua một ống với tốc độ $R(t)=9+3\sin\left(\dfrac{t^2}{5}\right)$ lít mỗi phút, $t$ tính bằng phút. Lúc $t=3$, tốc độ chảy đang thay đổi bao nhiêu lít mỗi phút trong mỗi phút?
+Đúng: $-0{,}818$
+Sai: $31{,}272$ → Đó là lượng nước chảy qua từ $t=0$ đến $t=3$.
+Sai: $0{,}818$ → Sai dấu.
+Sai: $11{,}922$ → Đó là chính tốc độ chảy $R(3)$.
+Lời giải: Đề hỏi $R'(3)$. Đạo hàm bằng máy ở chế độ radian cho $R'(3)\approx-0{,}818$.
+
+### [rates-distance] Unit 4
+Tên dạng: Tốc độ liên quan: hai chiếc xe
+Đề: Hai xe cùng rời một ngã tư, một xe đi về hướng đông với tốc độ $64$ km/h, xe kia đi về hướng bắc với tốc độ $66$ km/h. Khi xe thứ nhất cách ngã tư $5$ km và xe thứ hai cách $7$ km, khoảng cách giữa hai xe tăng với tốc độ bao nhiêu km/h?
+Đúng: $90{,}906$
+Sai: $130{,}000$ → Cộng hai tốc độ.
+Sai: $91{,}935$ → Dùng $\sqrt{64^2+66^2}$. Cách này chỉ đúng khi hai xe rời đi cùng lúc.
+Sai: $8{,}602$ → Đó là khoảng cách, không phải tốc độ thay đổi.
+Lời giải: $z^2=x^2+y^2$ cho $z\dfrac{dz}{dt}=x\dfrac{dx}{dt}+y\dfrac{dy}{dt}$. Với $z=\sqrt{74}$: $\dfrac{dz}{dt}=\dfrac{5\cdot64+7\cdot66}{\sqrt{74}}\approx90{,}906$.
+
+### [extrema-from-derivative] Unit 5
+Tên dạng: Cực trị đọc từ f′ đã phân tích
+Đề: Đạo hàm của $f$ là $f'(x)=(x-1)^2(x+2)$. Khẳng định nào đúng?
+Đúng: $f$ đạt cực tiểu tại $x=-2$ và không còn cực trị nào khác
+Sai: $f$ đạt cực đại tại $x=-2$ và không còn cực trị nào khác → Đọc ngược chiều đổi dấu.
+Sai: $f$ đạt cực tiểu tại $x=1$ và không còn cực trị nào khác → Chọn nhầm thừa số bình phương, nơi dấu giữ nguyên.
+Sai: $f$ đạt cực trị tại cả $x=1$ và $x=-2$ → $f'(1)=0$ nhưng $f'$ không đổi dấu ở đó vì thừa số có bình phương.
+Lời giải: $(x-1)^2\ge0$, nên dấu của $f'$ chỉ phụ thuộc $x+2$. Dấu đổi từ âm sang dương tại $x=-2$, còn tại $x=1$ thì không đổi.
+
+### [absolute-max] Unit 5
+Tên dạng: Giá trị lớn nhất trên một đoạn
+Đề: Giá trị lớn nhất của $f(x)=x^3-12x-2$ trên đoạn $[-2; 5]$ bằng bao nhiêu?
+Đúng: $63$
+Sai: $14$ → Đó là một cực đại. Đầu mút bên phải còn cao hơn.
+Sai: $5$ → Trả lời bằng giá trị $x$ thay vì giá trị của $f$.
+Sai: $-18$ → Đó là giá trị tại điểm cực tiểu.
+Lời giải: $f'(x)=3(x-2)(x+2)$. So sánh $f(-2)=14$, $f(2)=-18$, $f(5)=63$. Số lớn nhất là $63$, tại đầu mút $x=5$.
+
+### [mvt-point] Unit 5
+Tên dạng: Điểm c trong định lí giá trị trung bình
+Đề: Cho $f(x)=x^3+3x$. Giá trị $c$ nào thoả mãn kết luận của định lí giá trị trung bình cho $f$ trên $[0; 4]$?
+Đúng: $\dfrac{4\sqrt3}{3}$
+Sai: $4\sqrt3$ → Nhân với $\sqrt3$ thay vì chia.
+Sai: $\dfrac{4}{3}$ → Quên khai căn.
+Sai: $2$ → Lấy trung điểm. Cách này chỉ đúng với hàm bậc hai.
+Lời giải: Tốc độ thay đổi trung bình là $\dfrac{f(4)-f(0)}{4}=16+3$. Giải $3c^2+3=16+3$: $c^2=\dfrac{16}{3}$, nghiệm dương nằm trong khoảng cần xét.
+
+### [mvt-guarantee] Unit 5
+Tên dạng: Điều gì chắc chắn đúng?
+Đề: Hàm số $f$ khả vi với mọi $x$, $f(2)=6$ và $f(7)=26$. Khẳng định nào chắc chắn đúng?
+Đúng: Có một số $c$ trong $(2; 7)$ sao cho $f'(c)=4$
+Sai: $f'(x)=4$ với mọi $x$ trong $(2; 7)$ → Định lí chỉ bảo đảm một điểm, không phải mọi điểm.
+Sai: Có một số $c$ trong $(2; 7)$ sao cho $f'(c)=0$ → Điều đó cần $f(2)=f(7)$.
+Sai: $f$ đồng biến trên $[2; 7]$ → Hai giá trị không cho biết điều gì xảy ra ở giữa.
+Lời giải: $f$ khả vi nên liên tục. Định lí giá trị trung bình cho một số $c$ mà $f'(c)=\dfrac{26-6}{7-2}=4$.
+
+### [inflection-points] Unit 5
+Tên dạng: Điểm uốn đọc từ f″ đã phân tích
+Đề: Đạo hàm cấp hai của $f$ là $f''(x)=x(x-3)^2(x+1)$. Đồ thị $f$ có điểm uốn tại những giá trị $x$ nào?
+Đúng: $x=-1$ và $x=0$
+Sai: chỉ $x=3$ → Chọn nhầm thừa số bình phương, nơi dấu giữ nguyên.
+Sai: $x=-1$, $x=0$ và $x=3$ → $f''(3)=0$ nhưng $f''$ không đổi dấu ở đó.
+Sai: chỉ $x=-1$ → Quên thừa số $x$.
+Lời giải: Điểm uốn cần $f''$ đổi dấu. Hai thừa số $x$ và $x+1$ đổi dấu, còn $(x-3)^2$ thì không. Vậy là $x=-1$ và $x=0$.
+
+### [concave-interval] Unit 5
+Tên dạng: Nơi đồ thị lõm xuống
+Đề: Đồ thị hàm số $f(x)=x^3-18x^2+6$ lõm xuống trên khoảng nào?
+Đúng: $x<6$
+Sai: $x>6$ → Ở đó $f''(x)>0$, đồ thị lõm lên.
+Sai: $0<x<12$ → Đó là nơi $f$ nghịch biến.
+Sai: $x<0$ → Dùng $f''(x)=6x$, bỏ sót số hạng chứa $x^2$.
+Lời giải: $f''(x)=6x-36=6(x-6)$, âm khi $x<6$.
+
+### [second-derivative-test] Unit 5
+Tên dạng: Dấu hiệu đạo hàm cấp hai
+Đề: Hàm số $f$ có đạo hàm cấp hai liên tục, $f(7)=-7$, $f'(7)=0$ và $f''(7)=-6$. Khẳng định nào đúng?
+Đúng: $f$ đạt cực đại tại $x=7$
+Sai: Chưa đủ thông tin để kết luận → Dấu hiệu chỉ không kết luận được khi $f''(7)=0$.
+Sai: Đồ thị $f$ có điểm uốn tại $x=7$ → Điểm uốn cần $f''$ đổi dấu, mà $f''(7)\ne0$.
+Sai: $f$ đạt cực tiểu tại $x=7$ → Dùng ngược dấu hiệu. Đạo hàm cấp hai âm ứng với đỉnh đồi.
+Lời giải: $f'(7)=0$ và $f''(7)<0$: tiếp tuyến nằm ngang và đồ thị lõm xuống, nên đây là điểm cực đại.
+
+### [fence] Unit 5
+Tên dạng: Tối ưu: hàng rào dọc bờ sông
+Đề: Một mảnh vườn hình chữ nhật nằm dọc bờ sông thẳng. Cạnh sát sông không cần rào, ba cạnh còn lại dùng hết $56$ m hàng rào. Diện tích lớn nhất có thể là bao nhiêu m²?
+Đúng: $392$
+Sai: $784$ → Dùng $A=x(56-x)$, chỉ tính một cạnh ngắn.
+Sai: $196$ → Làm hình vuông rào cả bốn cạnh.
+Sai: $14$ → Đó là chiều rộng cho diện tích lớn nhất.
+Lời giải: Gọi $x$ là cạnh vuông góc với bờ sông. $A(x)=x(56-2x)$, $A'(x)=56-4x=0$ khi $x=14$. Vì $A''<0$ nên đây là giá trị lớn nhất: $A=14\cdot28=392$.
+
+HẾT TỆP tracnghiem-2-vi: 28 câu

@@ -1,0 +1,129 @@
+### [tuluan-rate] Thùng hứng nước mưa
+Đề: Trong một trận mưa, nước chảy vào thùng với tốc độ $E(t)=50te^{-t/3}$ lít mỗi giờ, còn máy bơm hút nước ra với tốc độ $L(t)=17+3t$ lít mỗi giờ, với $0\le t\le10$ ($t$ tính bằng giờ). Lúc $t=0$, thùng đang chứa $110$ lít.
+a) Có bao nhiêu lít nước mưa chảy vào thùng trong $10$ giờ?
+b) Lúc $t=6$, lượng nước trong thùng đang tăng hay đang giảm? Giải thích.
+c) Tìm lượng nước trong thùng lúc $t=8$.
+d) Trong khoảng $0\le t\le10$, lượng nước trong thùng lớn nhất tại thời điểm nào? Giải thích câu trả lời.
+Gợi ý: tích phân của tốc độ cho lượng thay đổi. Tốc độ thay đổi chung ở đây là $E(t)-L(t)$. Giá trị lớn nhất trên một đoạn phải được so ở cả hai đầu mút.
+Lời giải:
+a) Tổng lượng là $$\int_0^{10}E(t)\,dt\approx380{,}436.$$
+
+Vậy có khoảng $380{,}436$ lít.
+b) Đại lượng này thay đổi với tốc độ $E(t)-L(t)$. Ta có $E(6)\approx40{,}601$ và $L(6)=35$.
+
+Vì $E(6)>L(6)$, lượng nước trong thùng đang tăng lúc $t=6$.
+c) Lấy lượng ban đầu cộng với lượng thay đổi: $$110+\int_0^{8}\big(E(t)-L(t)\big)\,dt\approx213{,}352.$$
+
+Vậy lúc $t=8$ có khoảng $213{,}352$ lít.
+d) Đặt $Q(t)=110+\displaystyle\int_0^t\big(E(x)-L(x)\big)\,dx$. Khi đó $Q'(t)=E(t)-L(t)$. Giải $E(t)=L(t)$ bằng máy tính được $t\approx0{,}420$ và $t\approx6{,}576$.
+
+$Q$ liên tục trên một đoạn, nên giá trị lớn nhất chỉ có thể ở đầu mút hoặc điểm tới hạn:
+
+| $t$ | $0$ | $0{,}420$ | $6{,}576$ | $10$ |
+|---|---|---|---|---|
+| $Q(t)$ | $110$ | $106{,}615$ | $222{,}906$ | $170{,}436$ |
+
+Vậy giá trị lớn nhất đạt tại thời điểm $t\approx6{,}576$ giờ.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Viết được tích phân xác định $\int_0^{10}E(t)\,dt$. | Lấy tích phân của $E(t)-L(t)$, trong khi đề chỉ hỏi phần đi vào.
+- a: Đáp số $380{,}436$. | Không đủ ba chữ số thập phân.
+- b: So sánh $E(6)$ với $L(6)$ và ghi cả hai giá trị. | Xét $E'(6)$. Số đó nói về tốc độ vào, không nói về lượng.
+- b: Kết luận “đang tăng” kèm lí do là phép so sánh ấy. | Kết luận đúng nhưng không nêu lí do.
+- c: Viết được $110+\int_0^{8}\big(E(t)-L(t)\big)\,dt$. | Quên lượng ban đầu $110$.
+- c: Đáp số $213{,}352$. | Làm tròn giữa chừng.
+- d: Đặt $E(t)=L(t)$ hoặc $Q'(t)=0$. | Giải $E'(t)=0$, tức là tìm lúc tốc độ vào lớn nhất.
+- d: Lập luận trên cả đoạn với các giá trị tại $0$, $6{,}576$ và $10$. | Chỉ nói $Q'$ đổi từ dương sang âm: điều đó mới cho cực đại.
+- d: Trả lời $t\approx6{,}576$. | Trả lời $222{,}906$, giá trị lớn nhất, trong khi đề hỏi thời điểm.
+
+### [tuluan-motion] Một hạt trên trục $x$
+Đề: Một hạt chuyển động trên trục $x$ với $0\le t\le3$. Vận tốc của hạt là $v(t)=4\cos\left(\dfrac{t^2}{4}\right)+1$. Lúc $t=0$, hạt ở vị trí $x=-3$.
+a) Tìm gia tốc của hạt lúc $t=1$. Khi đó tốc độ của hạt đang tăng hay đang giảm? Giải thích.
+b) Tìm mọi thời điểm $t$ trong khoảng $0<t<3$ mà hạt đổi chiều. Giải thích.
+c) Tìm vị trí của hạt lúc $t=3$.
+d) Tìm tổng quãng đường hạt đi được trong $0\le t\le3$.
+Gợi ý: tốc độ tăng khi vận tốc và gia tốc cùng dấu. Hạt đổi chiều khi vận tốc đổi dấu, không chỉ bằng $0$. Quãng đường là tích phân của $\lvert v(t)\rvert$.
+Lời giải:
+a) Máy tính cho $a(1)=v'(1)\approx-0{,}495$ và $v(1)\approx4{,}876$.
+
+Vận tốc và gia tốc trái dấu, nên tốc độ đang giảm lúc $t=1$.
+b) Giải $v(t)=0$ trên $0<t<3$ được $t\approx2{,}701$.
+
+Tại đó vận tốc đổi từ dương sang âm, nên hạt đổi chiều đúng một lần.
+c) Vị trí bằng vị trí ban đầu cộng độ dời: $$x(3)=-3+\int_0^{3}v(t)\,dt\approx7{,}193.$$
+
+Vậy hạt ở vị trí $x\approx7{,}193$.
+d) Tổng quãng đường là $$\int_0^{3}\lvert v(t)\rvert\,dt\approx10{,}654.$$
+
+Vậy hạt đi được khoảng $10{,}654$ đơn vị độ dài.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: $a(1)\approx-0{,}495$. | Ghi $v(1)$ thay cho $v'(1)$.
+- a: Nêu dấu của $v(1)$ bên cạnh dấu của $a(1)$. | Chỉ nhìn gia tốc.
+- a: Kết luận “đang giảm” vì hai dấu khác nhau. | Nhầm vận tốc với tốc độ.
+- b: Giải $v(t)=0$ và tìm được $t\approx2{,}701$. | Giải $v'(t)=0$.
+- b: Giải thích bằng việc $v$ đổi dấu. | Chỉ nói $v(t)=0$. Hạt có thể dừng rồi đi tiếp cùng chiều.
+- c: Viết được $-3+\int_0^{3}v(t)\,dt$. | Quên vị trí ban đầu.
+- c: Đáp số $7{,}193$. | Sai dấu khi cộng vị trí ban đầu.
+- d: Viết được $\int_0^{3}\lvert v(t)\rvert\,dt$. | Bỏ dấu giá trị tuyệt đối, khi đó ta được độ dời $10{,}193$.
+- d: Đáp số $10{,}654$. | Tách tích phân tại các mốc đã làm tròn.
+
+### [tuluan-region] Hình phẳng và các khối dựng trên nó
+Đề: Cho $f(x)=2\ln(x+1)$ và $g(x)=\dfrac{x^2}{3}$. Gọi $R$ là miền trong góc phần tư thứ nhất giới hạn bởi hai đồ thị. Hai đồ thị cắt nhau tại gốc toạ độ và tại một điểm có hoành độ $b>0$.
+a) Tính diện tích của $R$.
+b) Tính thể tích khối tròn xoay sinh ra khi $R$ quay quanh đường thẳng $y=-2$.
+c) Miền $R$ là đáy của một khối. Mỗi thiết diện vuông góc với trục $x$ là nửa hình tròn có đường kính nằm trong $R$. Tính thể tích khối đó.
+d) Đường thẳng đứng $x=k$ chia $R$ thành hai phần có diện tích bằng nhau. Lập phương trình của $k$ rồi giải.
+Gợi ý: nửa hình tròn đường kính $s$ có diện tích $\dfrac{\pi}{8}s^2$. Khoảng cách từ $y=f(x)$ tới đường thẳng $y=-2$ là $f(x)+2$.
+Lời giải:
+a) Giải $f(x)=g(x)$ bằng máy tính được $b\approx2{,}84176$. Lưu giá trị này lại. Trên $(0; b)$ ta có $f(x)>g(x)$, nên diện tích là $$\int_0^b\big(f(x)-g(x)\big)\,dx\approx2{,}108.$$
+b) Bán kính ngoài là $f(x)+2$, bán kính trong là $g(x)+2$. Do đó $$V=\pi\int_0^b\Big[\big(f(x)+2\big)^2-\big(g(x)+2\big)^2\Big]\,dx\approx42{,}474.$$
+c) Tại $x$, đường kính là $f(x)-g(x)$, nên diện tích thiết diện là $\dfrac{\pi}{8}\big(f(x)-g(x)\big)^2$ và thể tích là $$\frac{\pi}{8}\int_0^b\big(f(x)-g(x)\big)^2\,dx\approx0{,}733.$$
+d) Phần bên trái phải chiếm một nửa diện tích: $$\int_0^k\big(f(x)-g(x)\big)\,dx=\frac12\int_0^b\big(f(x)-g(x)\big)\,dx.$$
+
+Giải bằng máy tính được $k\approx1{,}361$.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Tích phân xác định của $f(x)-g(x)$ với hai cận $0$ và $b$. | Trừ ngược thứ tự.
+- a: Đáp số $2{,}108$. | Làm tròn $b$ ngay từ đầu.
+- b: Có dạng $R^2-r^2$ với bán kính tính từ $y=-2$. | Quay quanh trục $x$.
+- b: Cả hai bán kính đúng: $f(x)+2$ và $g(x)+2$. | Viết $f(x)-2$, tức là đặt trục quay sang phía bên kia.
+- b: $\pi$, hai cận và đáp số $42{,}474$. | Quên $\pi$ ở bước tính cuối.
+- c: Hàm dưới dấu tích phân $\dfrac{\pi}{8}\big(f(x)-g(x)\big)^2$. | Dùng $\dfrac{\pi}{2}\big(f(x)-g(x)\big)^2$, tức là lấy đường kính làm bán kính.
+- c: Đáp số $0{,}733$. | Viết $f(x)^2-g(x)^2$ dưới dấu tích phân.
+- d: Phương trình cho thấy một phần bằng nửa diện tích cả miền. | Lấy $k=\dfrac b2$. Một nửa bề rộng chưa phải một nửa diện tích.
+- d: $k\approx1{,}361$. | Không đủ ba chữ số thập phân.
+
+### [tuluan-table] Bong bóng xà phòng
+Đề: Một bong bóng hình cầu có bán kính $r(t)$ xentimét, trong đó $t$ tính bằng giây. Hàm số $r$ có đạo hàm cấp hai và đồng biến. Bảng sau cho một số giá trị.
+
+| $t$ | $0$ | $2$ | $3$ | $7$ | $10$ |
+|---|---|---|---|---|---|
+| $r(t)$ | $4$ | $5$ | $6$ | $9$ | $11$ |
+a) Dựa vào bảng, tính gần đúng $r'(1)$. Trình bày phép tính và ghi đơn vị.
+b) Có chắc chắn tồn tại thời điểm $t$, với $2<t<3$, mà $r(t)=\dfrac{11}{2}$ hay không? Giải thích.
+c) Dùng tổng Riemann phải với bốn khoảng con trong bảng để tính gần đúng $\displaystyle\int_0^{10}r(t)\,dt$. Kết quả này lớn hơn hay nhỏ hơn tích phân? Giải thích.
+d) Lúc $t=2$ ta có $r'(2)=\dfrac{1}{3}$. Tìm tốc độ thay đổi của thể tích tại thời điểm đó, kèm đơn vị.
+Gợi ý: định lí giá trị trung gian cần hàm liên tục. Tổng phải lớn hơn hay nhỏ hơn phụ thuộc $r$ đồng biến hay nghịch biến. Ở ý d), dùng đạo hàm hàm hợp cho $V=\dfrac43\pi r^3$.
+Lời giải:
+a) Thời điểm $t=1$ nằm giữa $0$ và $2$, nên $$r'(1)\approx\frac{r(2)-r(0)}{2-0}=\frac{5-4}{2}=\dfrac{1}{2}.$$
+
+Vậy $r'(1)\approx\dfrac{1}{2}$ xentimét mỗi giây.
+b) $r$ khả vi nên $r$ liên tục trên $[2; 3]$. Ta có $r(2)=5$ và $r(3)=6$, và $\dfrac{11}{2}$ nằm giữa hai giá trị này.
+
+Theo định lí giá trị trung gian, có một thời điểm $t$ trong $(2; 3)$ mà $r(t)=\dfrac{11}{2}$. Câu trả lời là có.
+c) Tổng Riemann phải là $$2\cdot5+1\cdot6+4\cdot9+3\cdot11=85.$$
+
+Vì $r$ đồng biến, đầu mút phải cho giá trị lớn nhất trên mỗi khoảng con. Kết quả này lớn hơn tích phân.
+d) $V=\dfrac43\pi r^3$, nên theo đạo hàm hàm hợp $$\frac{dV}{dt}=4\pi r^2\,\frac{dr}{dt}.$$
+
+Lúc $t=2$ ta có $r=5$ và $\dfrac{dr}{dt}=\dfrac{1}{3}$. Tốc độ thay đổi là $\dfrac{100\pi}{3}$ xentimét khối mỗi giây.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Tỉ số hiệu, ghi rõ cả tử và mẫu: $\dfrac{5-4}{2-0}$. | Chỉ ghi con số cuối cùng.
+- a: Đơn vị: xentimét mỗi giây. | Viết “xentimét”.
+- b: Chỉ ra $\dfrac{11}{2}$ nằm giữa $5$ và $6$. | Nhìn bảng rồi nói “có”.
+- b: Nói rõ $r$ khả vi *nên* liên tục, rồi kết luận bằng định lí giá trị trung gian. | Bỏ qua tính liên tục. Đây là chỗ hay mất điểm nhất của câu.
+- c: Tổng phải với các độ rộng $2$, $1$, $4$, $3$. | Dùng đầu mút trái.
+- c: Đáp số $85$. | Dùng chung một độ rộng.
+- c: “Lớn hơn”, vì $r$ đồng biến. | Lấy bề lõm làm lí do. Bề lõm dành cho tổng hình thang.
+- d: $\dfrac{dV}{dt}=4\pi r^2\,\dfrac{dr}{dt}$. | Quên thừa số $\dfrac{dr}{dt}$.
+- d: Đáp số $\dfrac{100\pi}{3}$ xentimét khối mỗi giây. | Thay $r$ bằng $t=2$.
+
+HẾT TỆP tuluan-1-vi

@@ -1,0 +1,253 @@
+### [accumulation-maximum] Unit 6
+Type: Where an integral function peaks
+Question: Let $g(x)=\displaystyle\int_0^x\left(5\cos\left(\frac{t^2}{2}\right)+1\right)dt$ for $0\le x\le4$. At what value of $x$ does $g$ have a relative maximum?
+Correct: $1.883$
+Wrong: $3.004$ → There the integrand changes from negative to positive: a relative minimum.
+Wrong: $1.772$ → Forgets the constant $1$.
+Wrong: $2.507$ → That is where the integrand is least.
+Solution: $g'(x)=5\cos\left(\dfrac{x^2}{2}\right)+1$. It changes from positive to negative at $x\approx1.883$.
+
+### [exponential-growth] Unit 7
+Type: Solving $\frac{dy}{dt}=ky$
+Question: If $\dfrac{dy}{dt}=3y$ and $y(0)=6$, what is $y(\ln3)$?
+Correct: $162$
+Wrong: $33$ → Adds the constant instead of multiplying.
+Wrong: $27$ → Forgets the initial value $6$.
+Wrong: $54$ → Writes $e^{3\ln3}$ as $3\cdot3$. It equals $3^3$.
+Solution: $y=6e^{3t}$, so $y(\ln3)=6e^{3\ln3}=6\cdot3^3=162$.
+
+### [separable-circle] Unit 7
+Type: Separating variables
+Question: Let $y=f(x)$ be the solution of $\dfrac{dy}{dx}=\dfrac{x}{y}$ with $f(0)=-3$. What is $f(4)$?
+Correct: $-5$
+Wrong: $-7$ → Integrates to $y=x+C$.
+Wrong: $5$ → Takes the wrong branch of the square root. The initial value fixes the sign.
+Wrong: $-4$ → Forgets the constant of integration.
+Solution: $y\,dy=x\,dx$ gives $y^2=x^2+C$, $C=9$. So $f(4)^2=16+9=25$, and $f$ stays negative: $f(4)=-5$.
+
+### [separable-square] Unit 7
+Type: Separable with $y^2$
+Question: Which is the solution of $\dfrac{dy}{dx}=6xy^2$ with $y(0)=\dfrac{1}{4}$?
+Correct: $y=\dfrac{1}{4-3x^2}$
+Wrong: $y=\dfrac{1}{4}e^{3x^2}$ → Solves $\dfrac{dy}{dx}=6xy$, without the square.
+Wrong: $y=\dfrac{1}{4+3x^2}$ → Loses the minus sign in $-\dfrac1y=3x^2+C$.
+Wrong: $y=\dfrac{1}{4}-\dfrac{1}{3x^2}$ → Adds the constant after solving for $y$.
+Solution: $\dfrac{dy}{y^2}=6x\,dx$, so $-\dfrac1y=3x^2+C$. $y(0)=\dfrac{1}{4}$ gives $C=-4$, and $y=\dfrac{1}{4-3x^2}$.
+
+### [slope-field-match] Unit 7
+Type: Match a slope field
+Question: In a slope field, every segment on the line $y=-2x$ is horizontal, and every segment above that line has negative slope. Which differential equation fits?
+Correct: $\dfrac{dy}{dx}=-2x-y$
+Wrong: $\dfrac{dy}{dx}=-2xy$ → Horizontal on the two axes.
+Wrong: $\dfrac{dy}{dx}=y-2x$ → Horizontal on $y=2x$.
+Wrong: $\dfrac{dy}{dx}=y+2x$ → Horizontal on the right line, but the slopes above it have the opposite sign.
+Solution: The slope must be $0$ when $y=-2x$ and negative when $y>-2x$. Only $-2x-y$ does both.
+
+### [second-derivative-de] Unit 7
+Type: Second derivative from a differential equation
+Question: If $\dfrac{dy}{dx}=2x-3y$, what is $\dfrac{d^2y}{dx^2}$ at the point $(-2, 4)$?
+Correct: $50$
+Wrong: $-46$ → Loses the minus sign.
+Wrong: $-16$ → That is the first derivative.
+Wrong: $-1$ → Differentiates $y$ as if $\dfrac{dy}{dx}=1$.
+Solution: $\dfrac{d^2y}{dx^2}=2-3\dfrac{dy}{dx}$. At this point $\dfrac{dy}{dx}=2\cdot(-2)-3\cdot4=-16$, so the value is $2-3\cdot(-16)=50$.
+
+### [tangent-from-de] Unit 7
+Type: Tangent line from a differential equation
+Question: Let $y=f(x)$ be the solution of $\dfrac{dy}{dx}=xy+3$ with $f(2)=4$. What does the line tangent to the graph of $f$ at $x=2$ give for $f(2.1)$?
+Correct: $5.1$
+Wrong: $1.1$ → Gives only the change in $y$.
+Wrong: $2.9$ → Subtracts the change instead of adding it.
+Wrong: $15.0$ → Forgets to multiply the slope by $0.1$.
+Solution: The slope at $(2, 4)$ is $2\cdot4+3=11$. $f(2.1)\approx4+0.1\cdot11=5.1$.
+
+### [half-life] Unit 7
+Type: Half-life
+Question: A substance decays at a rate proportional to the amount present. After $8$ years, $69\%$ of it remains. What is its half-life, in years?
+Correct: $14.944$
+Wrong: $0.046$ → That is the constant $k$, not the half-life.
+Wrong: $12.903$ → Assumes a constant loss each year.
+Wrong: $4.735$ → Uses $31\%$, the part that is gone.
+Solution: $y=y_0e^{-kt}$ with $e^{-8k}=0.69$, so $k\approx0.04638$. The half-life is $\dfrac{\ln2}{k}\approx14.944$.
+
+### [cooling] Unit 7
+Type: Cooling toward room temperature
+Question: The temperature $H$ of a cup of coffee satisfies $\dfrac{dH}{dt}=-0.09(H-18)$, with $H(0)=82$, where $t$ is in minutes and $H$ in degrees Celsius. What is the temperature at $t=14$?
+Correct: $36.154$
+Wrong: $18.154$ → That is the difference from room temperature. Add $18$.
+Wrong: $23.260$ → Cools toward $0$ instead of toward $18$.
+Wrong: $41.260$ → Uses $82$ instead of $82-18$ for the constant.
+Solution: Separate the variables: $H-18=64e^{-0.09t}$. At $t=14$, $H\approx18+18.154=36.154$.
+
+### [euler] Unit 7
+Type: Euler's method
+Question: Let $y=f(x)$ be the solution of $\dfrac{dy}{dx}=x-y$ with $f(0)=2$. Euler's method with two steps of equal size gives which approximation of $f(1)$?
+Correct: $\dfrac{3}{4}$
+Wrong: $1$ → Stops after the first step, at $x=\dfrac12$.
+Wrong: $\dfrac{1}{4}$ → Uses the old value of $y$ in the second slope.
+Wrong: $0$ → Takes one step of size $1$.
+Solution: Step 1: $2+\dfrac12\cdot(-2)=1$. Step 2: the slope at $\left(\dfrac12, 1\right)$ is $-\dfrac{1}{2}$, so $y\approx\dfrac{3}{4}$.
+
+### [logistic] Unit 7
+Type: Logistic growth
+Question: A population satisfies $\dfrac{dP}{dt}=0.4P-\dfrac{P^2}{2750}$ with $P(0)=110$. What is $\displaystyle\lim_{t\to\infty}P(t)$?
+Correct: $1100$
+Wrong: $550$ → That is where the growth is fastest.
+Wrong: $2750$ → Reads the denominator without factoring.
+Wrong: $2200$ → Doubles the carrying capacity.
+Solution: Factor: $\dfrac{dP}{dt}=0.4P\left(1-\dfrac{P}{1100}\right)$. The carrying capacity is $1100$, and growth is fastest at half of it, $550$.
+
+### [logistic-time] Unit 7
+Type: Time in a logistic model
+Question: A population is modeled by $P(t)=\dfrac{1100}{1+4e^{-0.21t}}$. At what time $t$ does it reach $550$?
+Correct: $6.601$
+Wrong: $1.386$ → Forgets to divide by $0.21$.
+Wrong: $3.301$ → Loses the constant $4$.
+Wrong: $4.363$ → Uses plain exponential growth.
+Solution: $1+4e^{-0.21t}=\dfrac{1100}{550}$. Solve for $t$ on the calculator: $t\approx6.601$.
+
+### [growth-time] Unit 7
+Type: Exponential growth from two values
+Question: A population grows at a rate proportional to its size. It has $400$ members at $t=0$ and $750$ at $t=8$ years. When does it reach $1450$, in years after $t=0$?
+Correct: $16.390$
+Wrong: $24.000$ → Assumes the same increase every year.
+Wrong: $1.288$ → Forgets to divide by $k$.
+Wrong: $8.390$ → Counts from $t=8$ instead of from $t=0$.
+Solution: $P=400e^{kt}$ with $k=\dfrac{1}{8}\ln\dfrac{15}{8}\approx0.07858$. Solve $400e^{kt}=1450$: $t\approx16.390$.
+
+### [area-between] Unit 8
+Type: Area between a line and a parabola
+Question: What is the area of the region enclosed by $y=4x^2$ and $y=6x$?
+Correct: $\dfrac{9}{4}$
+Wrong: $\dfrac{45}{4}$ → Adds the two integrals.
+Wrong: $\dfrac{27}{4}$ → Integrates the line only.
+Wrong: $\dfrac{9}{2}$ → Integrates the parabola only.
+Solution: The graphs meet at $x=0$ and $x=\dfrac{3}{2}$. $\displaystyle\int_0^{6/4}(6x-4x^2)\,dx=\dfrac{27}{4}-\dfrac{9}{2}=\dfrac{9}{4}$.
+
+### [average-value] Unit 8
+Type: Average value of a function
+Question: What is the average value of $f(x)=3x^2+5$ on $[0, 4]$?
+Correct: $21$
+Wrong: $29$ → Averages the two endpoint values.
+Wrong: $84$ → Forgets to divide by $4$.
+Wrong: $12$ → That is the average rate of change.
+Solution: $\dfrac{1}{4}\displaystyle\int_0^{4}(3x^2+5)\,dx=\dfrac{64+20}{4}=21$.
+
+### [disk-volume] Unit 8
+Type: Volume by disks
+Question: The region under $y=\sqrt{5x}$ from $x=0$ to $x=2$ is rotated about the $x$-axis. What is the volume of the solid?
+Correct: $10\pi$
+Wrong: $\dfrac{200\pi}{3}$ → Squares twice.
+Wrong: $20\pi$ → Forgets the $\dfrac12$ when integrating $x$.
+Wrong: $10$ → Forgets $\pi$.
+Solution: $V=\pi\displaystyle\int_0^{2}\left(\sqrt{5x}\right)^2dx=\pi\int_0^{2}5x\,dx=10\pi$.
+
+### [washer-setup] Unit 8
+Type: Set up a washer integral
+Question: The region enclosed by $y=3x$ and $y=x^2$ is rotated about the line $y=-3$. Which integral gives the volume?
+Correct: $\pi\displaystyle\int_0^{3}\Big[(3x+3)^2-(x^2+3)^2\Big]\,dx$
+Wrong: $\pi\displaystyle\int_0^{3}(3x-x^2)^2\,dx$ → Squares the difference. A washer needs a difference of squares.
+Wrong: $\pi\displaystyle\int_0^{3}\Big[(x^2+3)^2-(3x+3)^2\Big]\,dx$ → Swaps the outer and the inner radius, so the result is negative.
+Wrong: $\pi\displaystyle\int_0^{3}\Big[(3x-3)^2-(x^2-3)^2\Big]\,dx$ → Moves the axis to the wrong side. A radius is a distance to $y=-3$.
+Solution: On $(0, 3)$ the line is above the parabola. The distances to the axis are $3x+3$ (outer) and $x^2+3$ (inner).
+
+### [cross-sections] Unit 8
+Type: Volume with known cross sections
+Question: The base of a solid is the triangle bounded by the two axes and the line $x+y=2$. Cross sections perpendicular to the $x$-axis are squares. What is the volume?
+Correct: $\dfrac{8}{3}$
+Wrong: $\dfrac{4}{3}$ → Uses half of each square.
+Wrong: $\dfrac{2\sqrt3}{3}$ → That is for equilateral triangles.
+Wrong: $\dfrac{\pi}{3}$ → That is for semicircles.
+Solution: At $x$ the side in the base is $s=2-x$. The area is $s^2$, and $\displaystyle\int_0^{2}(2-x)^2dx=\dfrac{8}{3}$.
+
+### [total-distance] Unit 8
+Type: Distance versus displacement
+Question: A particle moves along the $x$-axis with velocity $v(t)=2t-6$. What is the total distance it travels from $t=0$ to $t=5$?
+Correct: $13$
+Wrong: $-5$ → That is the displacement. Motion to the left counts as negative there.
+Wrong: $4$ → Counts only the motion after $t=3$.
+Wrong: $10$ → Gives the change in velocity.
+Solution: $v(t)<0$ for $t<3$ and $v(t)>0$ after that. The distance is $\displaystyle\int_0^{3}(6-2t)\,dt+\int_{3}^{5}(2t-6)\,dt=9+4=13$.
+
+### [area-numeric] Unit 8
+Type: Area with a calculator
+Question: What is the area of the region in the first quadrant enclosed by $y=5\sin\left(\dfrac{x}{2}\right)$ and $y=\dfrac{x^2}{5}$?
+Correct: $10.211$
+Wrong: $16.094$ → Forgets to subtract the lower curve.
+Wrong: $28.429$ → Squares the difference, as for a volume.
+Wrong: $4.452$ → That is the $x$-coordinate of the intersection.
+Solution: The graphs meet at $x=0$ and at $x\approx4.45217$. Store this value: $\displaystyle\int_0^b\left(5\sin\left(\dfrac{x}{2}\right)-\dfrac{x^2}{5}\right)dx\approx10.211$.
+
+### [volume-numeric] Unit 8
+Type: Volume with a calculator
+Question: Let $R$ be the region in the first quadrant enclosed by the graphs of $f(x)=4\sqrt x$ and $g(x)=e^{x/2}-1$. $R$ is the base of a solid whose cross sections perpendicular to the $x$-axis are squares. What is the volume?
+Correct: $42.391$
+Wrong: $102.434$ → Uses $f^2-g^2$ instead of $(f-g)^2$.
+Wrong: $12.980$ → That is the area of the base.
+Wrong: $133.176$ → Adds $\pi$, although the cross sections are squares.
+Solution: The graphs meet at $x=b\approx4.49935$. With $f$ above $g$, the volume is $\displaystyle\int_0^b\big(f(x)-g(x)\big)^2dx$ $\approx42.391$.
+
+### [distance-numeric] Unit 8
+Type: Total distance with a calculator
+Question: A particle moves along the $x$-axis with velocity $v(t)=5\cos\left(\dfrac{t^2}{2}\right)$. What is the total distance traveled from $t=0$ to $t=3$?
+Correct: $10.941$
+Wrong: $1.054$ → That is the speed at $t=3$.
+Wrong: $2.882$ → That is the displacement.
+Wrong: $3.647$ → That is the average speed.
+Solution: $\displaystyle\int_0^{3}|v(t)|\,dt\approx10.941$. The absolute value turns every part of the motion into a positive length.
+
+### [average-numeric] Unit 8
+Type: Average value with a calculator
+Question: What is the average value of $f(x)=x\ln(x+2)$ on $[1, 5]$?
+Correct: $5.020$
+Wrong: $5.414$ → Averages the two endpoint values.
+Wrong: $2.158$ → That is the average rate of change.
+Wrong: $20.080$ → Forgets to divide by the length $4$.
+Solution: $\dfrac{1}{4}\displaystyle\int_{1}^{5}f(x)\,dx\approx\dfrac{20.080}{4}\approx5.020$.
+
+### [arc-length] Unit 8
+Type: Arc length
+Question: What is the length of the curve $y=2\sin x$ from $x=0$ to $x=1$?
+Correct: $1.963$
+Wrong: $3.909$ → Forgets the square root.
+Wrong: $1.958$ → That is the straight distance between the endpoints.
+Wrong: $1.413$ → Uses $f(x)$ instead of $f'(x)$ under the root.
+Solution: $\displaystyle\int_{0}^{1}\sqrt{1+\big(f'(x)\big)^2}\,dx\approx1.963$.
+
+### [position-numeric] Unit 8
+Type: Position from velocity
+Question: A particle moves along the $x$-axis with velocity $v(t)=\ln(t+5)\sin t$. At $t=0$ it is at $x=-3$. Where is it at $t=5$?
+Correct: $x\approx-2.107$
+Wrong: $x\approx-3.893$ → Subtracts the displacement.
+Wrong: $x\approx0.893$ → Forgets the starting position.
+Wrong: $x\approx-5.208$ → Adds the velocity at $t=5$.
+Solution: $x(5)=-3+\displaystyle\int_0^{5}v(t)\,dt\approx-3+0.893=-2.107$.
+
+### [disk-numeric] Unit 8
+Type: Volume of revolution with a calculator
+Question: The region under $y=\ln(x+2)$ from $x=0$ to $x=3$ is rotated about the $x$-axis. What is the volume of the solid?
+Correct: $14.667$
+Wrong: $29.335$ → Uses $2\pi$ instead of $\pi$.
+Wrong: $4.669$ → Forgets $\pi$.
+Wrong: $11.501$ → Forgets to square the radius.
+Solution: $V=\pi\displaystyle\int_{0}^{3}\left(\ln(x+2)\right)^2dx\approx14.667$.
+
+### [halve-the-area] Unit 8
+Type: Split a region into equal areas
+Question: The vertical line $x=c$ divides the region under $y=\dfrac{6}{x+1}$ from $x=0$ to $x=3$ into two parts of equal area. What is $c$?
+Correct: $1.000$
+Wrong: $1.500$ → Halves the width, not the area.
+Wrong: $4.159$ → That is half of the area.
+Wrong: $0.600$ → Halves the height between the two ends.
+Solution: Solve $\displaystyle\int_0^cf(x)\,dx=\dfrac12\int_0^{3}f(x)\,dx\approx4.159$ on the calculator: $c\approx1.000$.
+
+### [parametric-slope] Unit 9
+Type: Slope of a parametric curve
+Question: For $x=t^2+2t$ and $y=t^3-5t$, what is $\dfrac{dy}{dx}$ at $t=3$?
+Correct: $\dfrac{11}{4}$
+Wrong: $\dfrac{4}{11}$ → Divides $\dfrac{dx}{dt}$ by $\dfrac{dy}{dt}$.
+Wrong: $176$ → Multiplies the two derivatives.
+Wrong: $22$ → That is $\dfrac{dy}{dt}$.
+Solution: $\dfrac{dy}{dx}=\dfrac{3t^2-5}{2t+2}$. At $t=3$: $\dfrac{11}{4}$.
+
+HẾT TỆP tracnghiem-4-en: 28 câu

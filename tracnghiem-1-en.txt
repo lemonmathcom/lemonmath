@@ -1,0 +1,291 @@
+### [lim-cancel] Unit 1
+Type: Limit by factoring
+Question: What is $\displaystyle\lim_{x\to-3}\dfrac{x^2-x-12}{x+3}$?
+Correct: $-7$
+Wrong: $1$ → Factors the numerator with the wrong sign: $x+4$.
+Wrong: $0$ → Sees that the numerator is $0$ and stops.
+Wrong: nonexistent → Treats $\dfrac00$ as “does not exist” instead of simplifying first.
+Solution: The numerator factors as $(x+3)(x-4)$. For $x\ne-3$ the quotient equals $x-4$, which approaches $-3-4=-7$.
+
+### [lim-infinity] Unit 1
+Type: Limit at infinity
+Question: What is $\displaystyle\lim_{x\to\infty}\dfrac{3x^2+7x}{6-9x^2}$?
+Correct: $-\dfrac{1}{3}$
+Wrong: $0$ → Uses the rule for a denominator of higher degree. Here the degrees are equal.
+Wrong: $\dfrac{1}{3}$ → Drops the minus sign in front of $9x^2$.
+Wrong: $\dfrac{1}{2}$ → Uses the constant in the denominator instead of its leading coefficient.
+Solution: The degrees are equal, so the limit is the ratio of the leading coefficients: $\dfrac{3}{-9}=-\dfrac{1}{3}$.
+
+### [lim-conjugate] Unit 1
+Type: Limit with a square root
+Question: What is $\displaystyle\lim_{x\to0}\dfrac{\sqrt{6x+16}-4}{x}$?
+Correct: $\dfrac{3}{4}$
+Wrong: $\dfrac{1}{8}$ → Forgets the factor $6$ left in the numerator.
+Wrong: $\dfrac{3}{2}$ → The conjugate approaches $4+4$, not $4$.
+Wrong: nonexistent → Stops at $\dfrac00$.
+Solution: Multiply top and bottom by $\sqrt{6x+16}+4$. The numerator becomes $6x$, and the $x$ cancels: $\dfrac{6}{\sqrt{6x+16}+4}\to\dfrac{6}{8}=\dfrac{3}{4}$.
+
+### [lim-sine] Unit 1
+Type: Limit with $\sin$
+Question: What is $\displaystyle\lim_{x\to0}\dfrac{\sin(2x)}{7x}$?
+Correct: $\dfrac{2}{7}$
+Wrong: $0$ → Looks only at $\sin0=0$.
+Wrong: $\dfrac{7}{2}$ → Turns the ratio upside down.
+Wrong: $1$ → Uses $\dfrac{\sin u}{u}\to1$ although the denominator is not $u=2x$.
+Solution: Write the quotient as $\dfrac{2}{7}\cdot\dfrac{\sin(2x)}{2x}$. The second factor approaches $1$, so the limit is $\dfrac{2}{7}$.
+
+### [lim-cosine] Unit 1
+Type: Limit with $1-\cos$
+Question: What is $\displaystyle\lim_{x\to0}\dfrac{1-\cos(3x)}{x^2}$?
+Correct: $\dfrac{9}{2}$
+Wrong: $\dfrac{3}{2}$ → Forgets to square the $3$.
+Wrong: $9$ → Loses the $\dfrac12$ in $\dfrac{1-\cos u}{u^2}\to\dfrac12$.
+Wrong: $0$ → Remembers $\dfrac{1-\cos u}{u}\to0$, but the denominator here is $x^2$.
+Solution: Use $\dfrac{1-\cos u}{u^2}\to\dfrac12$ with $u=3x$, so $u^2=9x^2$. The limit is $\dfrac12\cdot9=\dfrac{9}{2}$. L'Hospital's rule used twice gives the same value.
+
+### [cont-constant] Unit 1
+Type: Constant that makes a function continuous
+Question: Let $f(x)=\begin{cases}x^2-5, & x<-4\\ kx-5, & x\ge-4\end{cases}$ For what value of $k$ is $f$ continuous at $x=-4$?
+Correct: $-4$
+Wrong: $-\dfrac{11}{4}$ → Leaves out the $-5$.
+Wrong: $-\dfrac{3}{2}$ → Moves $-5$ across the equals sign without changing its sign.
+Wrong: $-8$ → Matches the slopes of the two pieces. Continuity only needs equal values.
+Solution: The left-hand limit is $(-4)^2-5=11$ and $f(-4)=-4k-5$. Setting them equal gives $-4k=16$, so $k=-4$.
+
+### [lim-one-sided] Unit 1
+Type: One-sided limit with an absolute value
+Question: What is $\displaystyle\lim_{x\to6^-}\dfrac{|x-6|}{x^2-36}$?
+Correct: $-\dfrac{1}{12}$
+Wrong: $0$ → Looks only at the numerator.
+Wrong: $\dfrac{1}{12}$ → Uses the wrong sign of $x-6$ on this side.
+Wrong: nonexistent → That is true of the two-sided limit. This one looks at one side only.
+Solution: For $x<6$ we have $|x-6|=-(x-6)$. After canceling $x-6$, the quotient is $\dfrac{-1}{x+6}$, which approaches $-\dfrac{1}{12}$.
+
+### [asymptote-hole] Unit 1
+Type: Vertical asymptote or hole
+Question: Which of the following gives all vertical asymptotes of the graph of $f(x)=\dfrac{x^2-8x+15}{x^2-2x-3}$?
+Correct: $x=-1$ only
+Wrong: $x=3$ and $x=-1$ → Lists every zero of the denominator. At $x=3$ the factor cancels, so the graph has a hole.
+Wrong: $x=5$ only → That is a zero of the function.
+Wrong: $x=3$ only → Mixes up the hole and the asymptote.
+Solution: Factor: $f(x)=\dfrac{(x-3)(x-5)}{(x-3)(x+1)}$. The factor $x-3$ cancels, so $x=3$ is a hole. Near $x=-1$ the denominator approaches $0$ while the numerator does not, so $x=-1$ is the only vertical asymptote.
+
+### [lim-minus-infinity] Unit 1
+Type: Square root as $x\to-\infty$
+Question: What is $\displaystyle\lim_{x\to-\infty}\dfrac{\sqrt{16x^2+3x}}{3x+3}$?
+Correct: $-\dfrac{4}{3}$
+Wrong: $\dfrac{4}{3}$ → Uses $\sqrt{x^2}=x$. For negative $x$, $\sqrt{x^2}=-x$.
+Wrong: $0$ → Treats the square root as if it had lower degree than $x$.
+Wrong: $-\dfrac{16}{3}$ → Forgets to take the square root of $16$.
+Solution: For $x<0$, $\sqrt{16x^2+3x}=-x\sqrt{16+\dfrac{3}{x}}$. Dividing top and bottom by $x$ gives $\dfrac{-\sqrt{16+\frac{3}{x}}}{3+\frac{3}{x}}\to-\dfrac{4}{3}$.
+
+### [ivt-count] Unit 1
+Type: Fewest solutions from a table
+Question: The function $f$ is continuous on $[0, 13]$. Selected values are given in the table.
+
+| $x$ | $0$ | $2$ | $5$ | $8$ | $11$ | $13$ |
+|---|---|---|---|---|---|---|
+| $f(x)$ | $8$ | $7$ | $9$ | $0$ | $0$ | $9$ |
+
+What is the least possible number of solutions of $f(x)=5$ on $[0, 13]$?
+Correct: $2$
+Wrong: $3$ → Counts an interval whose two ends are on the same side of the target.
+Wrong: $0$ → Says no because $5$ does not appear in the table. The intermediate value theorem still guarantees solutions.
+Wrong: $1$ → Misses one interval where the values pass over the target.
+Solution: $f$ is continuous, so the intermediate value theorem gives a solution whenever two neighboring values lie on opposite sides of $5$. This happens on $(5, 8)$, $(11, 13)$: at least $2$ solutions.
+
+### [squeeze] Unit 1
+Type: Squeeze theorem
+Question: The function $g$ satisfies $-1-2(x-4)^2\le g(x)\le-1+(x-4)^2$ for all $x\ne4$. What is $\displaystyle\lim_{x\to4}g(x)$?
+Correct: $-1$
+Wrong: $0$ → Looks only at $(x-4)^2\to0$.
+Wrong: cannot be determined → The formula for $g$ is not needed. The two bounds meet at $x=4$.
+Wrong: $4$ → Gives the value that $x$ approaches, not the value that $g(x)$ approaches.
+Solution: As $x\to4$, both bounds approach $-1$. By the squeeze theorem, $g(x)\to-1$ as well.
+
+### [derivative-limit] Unit 2
+Type: A limit that is a derivative
+Question: What is $\displaystyle\lim_{h\to0}\frac{2(2+h)^5-64}{h}$?
+Correct: $160$
+Wrong: $64$ → Gives $f(2)$, the value of the function, not of its derivative.
+Wrong: $0$ → Substitutes $h=0$ in the numerator only.
+Wrong: $32$ → Forgets the factor $5$ from the power rule.
+Solution: This is the definition of $f'(2)$ for $f(x)=2x^5$. Since $f'(x)=10x^4$, the limit is $10\cdot2^4=160$.
+
+### [power-rule] Unit 2
+Type: Powers, reciprocals and roots
+Question: If $f(x)=5x^3-\dfrac{3}{x}+6\sqrt x$, what is $f'(1)$?
+Correct: $21$
+Wrong: $15$ → Sign error: the derivative of $-\dfrac{3}{x}$ is $+\dfrac{3}{x^2}$.
+Wrong: $24$ → Forgets the $\dfrac12$ in the derivative of $\sqrt x$.
+Wrong: $8$ → That is $f(1)$.
+Solution: $f'(x)=15x^2+\dfrac{3}{x^2}+\dfrac{3}{\sqrt x}$, so $f'(1)=15+3+3=21$.
+
+### [product-table] Unit 2
+Type: Product rule from a table
+Question: Selected values of the differentiable functions $f$ and $g$ are given.
+
+| $x$ | $f(x)$ | $f'(x)$ | $g(x)$ | $g'(x)$ |
+|---|---|---|---|---|
+| $3$ | $3$ | $-1$ | $-5$ | $6$ |
+
+If $h(x)=f(x)g(x)$, what is $h'(3)$?
+Correct: $23$
+Wrong: $-13$ → Uses the minus sign of the quotient rule.
+Wrong: $-6$ → Multiplies the two derivatives.
+Wrong: $-21$ → Pairs the values with the values and the derivatives with the derivatives.
+Solution: $h'(3)=f'(3)g(3)+f(3)g'(3)=(-1)\cdot(-5)+3\cdot6=23$.
+
+### [quotient-table] Unit 2
+Type: Quotient rule from a table
+Question: Selected values of the differentiable functions $f$ and $g$ are given.
+
+| $x$ | $f(x)$ | $f'(x)$ | $g(x)$ | $g'(x)$ |
+|---|---|---|---|---|
+| $2$ | $6$ | $1$ | $-2$ | $3$ |
+
+If $h(x)=\dfrac{f(x)}{g(x)}$, what is $h'(2)$?
+Correct: $-5$
+Wrong: $\dfrac{1}{3}$ → Divides the two derivatives.
+Wrong: $10$ → Forgets to square the denominator.
+Wrong: $5$ → Subtracts in the wrong order.
+Solution: $h'(2)=\dfrac{f'(2)g(2)-f(2)g'(2)}{g(2)^2}=\dfrac{1\cdot(-2)-6\cdot3}{(-2)^2}=-5$.
+
+### [tangent-line] Unit 2
+Type: Equation of a tangent line
+Question: Which is an equation of the line tangent to the graph of $y=x^3-2x$ at $x=3$?
+Correct: $y=25x-54$
+Wrong: $y=25x-75$ → Forgets to add $f(3)=21$.
+Wrong: $y=25x+21$ → Uses the $y$-coordinate of the point as the $y$-intercept.
+Wrong: $y=21x-42$ → Uses $f(3)$ as the slope instead of $f'(3)$.
+Solution: $f(3)=21$ and $f'(x)=3x^2-2$, so $f'(3)=25$. The line is $y=25(x-3)+21$, that is, $y=25x-54$.
+
+### [horizontal-tangent] Unit 2
+Type: Where the tangent is horizontal
+Question: At which values of $x$ does the graph of $y=x^3-27x+5$ have a horizontal tangent line?
+Correct: $x=-3$ and $x=3$
+Wrong: $x=3$ only → Loses the negative solution of the quadratic.
+Wrong: $x=-27$ and $x=27$ → Forgets to divide by $3$ and take the square root.
+Wrong: $x=0$ only → That is where $y''=0$.
+Solution: $y'=3x^2-27=3(x-3)(x+3)$, which is $0$ at $x=\pm3$.
+
+### [differentiable-pieces] Unit 2
+Type: Make a function differentiable
+Question: Let $f(x)=\begin{cases}4x^2+4x, & x\le1\\ mx+b, & x>1\end{cases}$ If $f$ is differentiable at $x=1$, what is $b$?
+Correct: $-4$
+Wrong: $12$ → That is $m$.
+Wrong: $4$ → Loses a minus sign when solving for $b$.
+Wrong: $8$ → That is the common value $f(1)$, not the intercept $b$.
+Solution: Equal slopes: $m=2\cdot4\cdot1+4=12$. Equal values: $12\cdot1+b=8$. So $b=8-12=-4$.
+
+### [exp-product] Unit 2
+Type: Product with $e^{kx}$
+Question: If $f(x)=x^4e^{2x}$, what is $f'(1)$?
+Correct: $6e^{2}$
+Wrong: $8e^{2}$ → Multiplies the two derivatives.
+Wrong: $4e^{2}$ → Differentiates only $x^4$.
+Wrong: $5e^{2}$ → Forgets the factor $2$ from the exponent.
+Solution: $f'(x)=4x^3e^{2x}+2x^4e^{2x}$, so $f'(1)=(4+2)e^{2}=6e^{2}$.
+
+### [tan-derivative] Unit 2
+Type: Derivative of $\tan x$
+Question: If $f(x)=2\tan x-4x$, what is $f'\left(\dfrac{\pi}{4}\right)$?
+Correct: $0$
+Wrong: $-2$ → Uses $\sec^2\dfrac{\pi}{4}=1$. It equals $2$.
+Wrong: $4$ → Forgets the derivative of the term in $x$.
+Wrong: $-3$ → Uses $\cos^2$ in place of $\sec^2$.
+Solution: $f'(x)=2\sec^2x-4$ and $\sec^2\dfrac{\pi}{4}=2$. So $f'\left(\dfrac{\pi}{4}\right)=4-4=0$.
+
+### [rate-from-table] Unit 2
+Type: Estimate a derivative from a table
+Question: Selected values of a differentiable function $f$ are given.
+
+| $t$ | $0$ | $2$ | $7$ | $11$ | $13$ |
+|---|---|---|---|---|---|
+| $f(t)$ | $20$ | $9$ | $-1$ | $0$ | $-4$ |
+
+Based on the table, what is the best estimate of $f'(4)$?
+Correct: $-2$
+Wrong: $-10$ → Gives the change in $f$ without dividing by the change in $t$.
+Wrong: $-\dfrac{1}{2}$ → Turns the quotient upside down.
+Wrong: $-\dfrac{24}{13}$ → Uses the whole table instead of the two nearest values.
+Solution: Time $4$ lies between $2$ and $7$, so $f'(4)\approx\dfrac{f(7)-f(2)}{7-2}=\dfrac{-1-9}{5}=-2$.
+
+### [numeric-derivative] Unit 2
+Type: Derivative on the calculator
+Question: Let $f(x)=\sqrt{x+4}\,\cos(x^2)$. What is $f'(2.0)$?
+Correct: $7.282$
+Wrong: $-1.601$ → That is $f(2.0)$, the value of the function.
+Wrong: $0.192$ → The calculator is in degree mode.
+Wrong: $-7.282$ → Sign error when copying the result.
+Solution: Enter $f$ and evaluate the numerical derivative at $x=2.0$ in radian mode: $f'(2.0)\approx7.282$.
+
+### [average-equals-instant] Unit 2
+Type: Instantaneous rate equal to average rate
+Question: Let $f(x)=e^{x/2}$. At what value of $x$ in $(0, 4)$ is the instantaneous rate of change of $f$ equal to its average rate of change over $[0, 4]$?
+Correct: $2.323$
+Wrong: $2.000$ → Takes the midpoint. That works for quadratics only.
+Wrong: $0.937$ → Solves $f(x)=1.597$ instead of $f'(x)=1.597$.
+Wrong: $1.597$ → That is the average rate itself.
+Solution: The average rate is $\dfrac{f(4)-f(0)}{4}\approx1.597$. Solve $f'(x)=\dfrac{1}{2}e^{x/2}=1.597\ldots$ with the unrounded value: $x\approx2.323$.
+
+### [chain-power] Unit 3
+Type: Chain rule with a power
+Question: If $f(x)=(4x^2-3)^5$, what is $f'(1)$?
+Correct: $40$
+Wrong: $8$ → Forgets the factor $5$ in front.
+Wrong: $5$ → Forgets the derivative of the inside function.
+Wrong: $20$ → Uses $4$ as the derivative of $4x^2$.
+Solution: $f'(x)=5(4x^2-3)^4\cdot8x$. At $x=1$ the inside is $1$, so $f'(1)=5\cdot1^4\cdot8=40$.
+
+### [chain-table] Unit 3
+Type: Chain rule from a table
+Question: Selected values of the differentiable functions $f$ and $g$ are given.
+
+| $x$ | $f(x)$ | $f'(x)$ | $g(x)$ | $g'(x)$ |
+|---|---|---|---|---|
+| $3$ | $6$ | $-4$ | $6$ | $-2$ |
+| $6$ | $4$ | $-1$ | $-2$ | $-3$ |
+
+If $h(x)=f(g(x))$, what is $h'(3)$?
+Correct: $2$
+Wrong: $-1$ → Forgets the derivative of the inside function.
+Wrong: $-8$ → Uses $f(6)$ instead of $f'(6)$.
+Wrong: $8$ → Evaluates $f'$ at $3$ instead of at $g(3)=6$.
+Solution: $h'(3)=f'(g(3))\cdot g'(3)=f'(6)\cdot g'(3)=(-1)\cdot(-2)=2$.
+
+### [chain-log] Unit 3
+Type: Derivative of a logarithm
+Question: If $f(x)=\ln(x^2+8)$, what is $f'(3)$?
+Correct: $\dfrac{6}{17}$
+Wrong: $6$ → Differentiates only the inside $x^2+8$.
+Wrong: $-\dfrac{6}{289}$ → Differentiates $\dfrac{1}{x^2+8}$ instead of the logarithm.
+Wrong: $\dfrac{1}{17}$ → Forgets the derivative of the inside function.
+Solution: $f'(x)=\dfrac{2x}{x^2+8}$, so $f'(3)=\dfrac{6}{17}$.
+
+### [implicit-slope] Unit 3
+Type: Slope of an implicit curve
+Question: What is the slope of the line tangent to the curve $x^2-xy+y^2=21$ at the point $(4, -1)$?
+Correct: $\dfrac{3}{2}$
+Wrong: $\dfrac{9}{2}$ → Forgets the $x\dfrac{dy}{dx}$ part when differentiating $xy$.
+Wrong: $-\dfrac{3}{2}$ → Sign error when moving terms across.
+Wrong: $4$ → Ignores the $xy$ term.
+Solution: Differentiate: $2x-1\left(y+x\dfrac{dy}{dx}\right)+2y\dfrac{dy}{dx}=0$. At $(4, -1)$: $9-6\dfrac{dy}{dx}=0$, so $\dfrac{dy}{dx}=\dfrac{3}{2}$.
+
+### [inverse-table] Unit 3
+Type: Derivative of an inverse from a table
+Question: The function $f$ is differentiable and increasing. Selected values are given.
+
+| $x$ | $f(x)$ | $f'(x)$ |
+|---|---|---|
+| $1$ | $4$ | $8$ |
+| $4$ | $5$ | $4$ |
+
+If $g=f^{-1}$, what is $g'(4)$?
+Correct: $\dfrac{1}{8}$
+Wrong: $8$ → Forgets the reciprocal.
+Wrong: $\dfrac{1}{4}$ → Uses $f'(4)$. The formula needs $f'(g(4))=f'(1)$.
+Wrong: $-\dfrac{1}{8}$ → Adds a minus sign. That belongs to perpendicular lines.
+Solution: $f(1)=4$, so $g(4)=1$. Then $g'(4)=\dfrac{1}{f'(g(4))}=\dfrac{1}{f'(1)}=\dfrac{1}{8}$.
+
+HẾT TỆP tracnghiem-1-en: 28 câu

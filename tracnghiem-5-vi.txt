@@ -1,0 +1,253 @@
+### [parametric-second] Unit 9
+Tên dạng: Đạo hàm cấp hai của đường tham số
+Đề: Với $x=t^2$ và $y=t^3+10t$, giá trị $\dfrac{d^2y}{dx^2}$ tại $t=2$ bằng bao nhiêu?
+Đúng: $\dfrac{1}{16}$
+Sai: $\dfrac{1}{4}$ → Quên chia thêm cho $\dfrac{dx}{dt}$.
+Sai: $\dfrac{11}{2}$ → Đó là $\dfrac{dy}{dx}$.
+Sai: $6$ → Chia $\dfrac{d^2y}{dt^2}$ cho $\dfrac{d^2x}{dt^2}$.
+Lời giải: $\dfrac{dy}{dx}=\dfrac{3t^2+10}{2t}=\dfrac{3t}{2}+\dfrac{10}{2t}$. Lấy đạo hàm theo $t$ rồi chia cho $2t$: $\dfrac{1}{2t}\left(\dfrac32-\dfrac{10}{2t^2}\right)=\dfrac{3t^2-10}{4t^3}$, bằng $\dfrac{1}{16}$ tại $t=2$.
+
+### [vector-speed] Unit 9
+Tên dạng: Tốc độ của hạt trong mặt phẳng
+Đề: Một hạt trong mặt phẳng $xy$ có vị trí $\left\langle t^3,\,t^2\right\rangle$. Tốc độ của hạt lúc $t=1$ bằng bao nhiêu?
+Đúng: $\sqrt{13}$
+Sai: $13$ → Quên khai căn.
+Sai: $5$ → Cộng hai thành phần.
+Sai: $\sqrt{2}$ → Dùng vị trí thay cho vận tốc.
+Lời giải: Vận tốc là $\left\langle 3t^2,\,2t\right\rangle$. Lúc $t=1$: $\left\langle 3,\,2\right\rangle$, tốc độ là $\sqrt{3^2+2^2}=\sqrt{13}$.
+
+### [polar-petal] Unit 9
+Tên dạng: Diện tích một cánh hoa
+Đề: Diện tích một cánh của đường cong $r=5\cos(4\theta)$ bằng bao nhiêu?
+Đúng: $\dfrac{25\pi}{16}$
+Sai: $\dfrac{25\pi}{8}$ → Quên $\dfrac12$ trong $\dfrac12\int r^2\,d\theta$.
+Sai: $\dfrac{25\pi}{32}$ → Chỉ lấy một nửa cánh.
+Sai: $\dfrac{25\pi}{4}$ → Lấy tích phân trên khoảng dài gấp $4$ lần.
+Lời giải: Một cánh ứng với $\theta$ từ $-\dfrac{\pi}{8}$ đến $\dfrac{\pi}{8}$. $\dfrac12\displaystyle\int_{-\frac{\pi}{8}}^{\frac{\pi}{8}}25\cos^2(4\theta)\,d\theta=\dfrac{25\pi}{16}$.
+
+### [polar-slope] Unit 9
+Tên dạng: Hệ số góc của đường cong cực
+Đề: Hệ số góc của tiếp tuyến với đường cong $r=8-\cos\theta$ tại $\theta=\dfrac{\pi}{2}$ bằng bao nhiêu?
+Đúng: $-\dfrac{1}{8}$
+Sai: $1$ → Đó là $\dfrac{dr}{d\theta}$, không phải hệ số góc trong mặt phẳng $xy$.
+Sai: $-8$ → Chia ngược $\dfrac{dx}{d\theta}$ cho $\dfrac{dy}{d\theta}$.
+Sai: $\dfrac{1}{8}$ → Sai dấu ở một trong hai đạo hàm.
+Lời giải: $x=r\cos\theta$, $y=r\sin\theta$, $r'(\theta)=1\sin\theta$. Tại $\theta=\dfrac{\pi}{2}$: $r=8$, $r'=1$, nên $\dfrac{dy}{d\theta}=1$, $\dfrac{dx}{d\theta}=-8$ và hệ số góc bằng $-\dfrac{1}{8}$.
+
+### [parametric-length-setup] Unit 9
+Tên dạng: Lập tích phân độ dài đường tham số
+Đề: Tích phân nào cho độ dài đường cong $x=2t^2$, $y=3t^3$ với $0\le t\le1$?
+Đúng: $\displaystyle\int_0^{1}\sqrt{16t^2+81t^4}\,dt$
+Sai: $\displaystyle\int_0^{1}\sqrt{4t^4+9t^6}\,dt$ → Dùng $x$ và $y$ thay cho đạo hàm của chúng.
+Sai: $\displaystyle\int_0^{1}\sqrt{4t+9t^2}\,dt$ → Quên bình phương các đạo hàm.
+Sai: $\displaystyle\int_0^{1}(4t+9t^2)\,dt$ → Cộng hai đạo hàm, không bình phương và khai căn.
+Lời giải: $\dfrac{dx}{dt}=4t$, $\dfrac{dy}{dt}=9t^2$. Độ dài là $\displaystyle\int_0^{1}\sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}\,dt$.
+
+### [vector-acceleration] Unit 9
+Tên dạng: Véc-tơ gia tốc
+Đề: Một hạt có véc-tơ vận tốc $v(t)=\left\langle e^{6t},\,\sin(3t)\right\rangle$. Véc-tơ gia tốc lúc $t=0$ là gì?
+Đúng: $\left\langle 6,\,3\right\rangle$
+Sai: $\left\langle 1,\,0\right\rangle$ → Đó là vận tốc lúc $t=0$.
+Sai: $\left\langle 6,\,0\right\rangle$ → Dùng $\sin0$ thay cho $\cos0$.
+Sai: $\left\langle 1,\,1\right\rangle$ → Quên đạo hàm hàm hợp ở cả hai thành phần.
+Lời giải: $a(t)=v'(t)=\left\langle 6e^{6t},\,3\cos(3t)\right\rangle$, nên $a(0)=\left\langle 6,\,3\right\rangle$.
+
+### [vector-distance] Unit 9
+Tên dạng: Quãng đường hoặc vị trí trong mặt phẳng
+Đề: Một hạt chuyển động trong mặt phẳng $xy$ với $\dfrac{dx}{dt}=\cos\left(\dfrac{t^2}{4}\right)$ và $\dfrac{dy}{dt}=\ln(t+4)$. Tổng quãng đường hạt đi từ $t=0$ đến $t=2$ gần bằng bao nhiêu?
+Đúng: $3{,}695$
+Sai: $5{,}014$ → Cộng hai độ dời.
+Sai: $1{,}871$ → Đó là tốc độ lúc $t=2$.
+Sai: $3{,}681$ → Đó là khoảng cách thẳng từ điểm đầu đến điểm cuối.
+Lời giải: $\displaystyle\int_0^{2}\sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}\,dt\approx3{,}695$.
+
+### [polar-area] Unit 9
+Tên dạng: Diện tích cực bằng máy tính
+Đề: Diện tích miền giới hạn bởi $r=5+2\sin(3\theta)$ với $0\le\theta\le\dfrac{\pi}{2}$ và hai trục toạ độ gần bằng bao nhiêu?
+Đúng: $24{,}539$
+Sai: $4{,}260$ → Quên bình phương $r$.
+Sai: $49{,}078$ → Quên thừa số $\dfrac12$.
+Sai: $8{,}521$ → Lấy tích phân của $r$ như thể đó là $y$.
+Lời giải: $\dfrac12\displaystyle\int_0^{\frac{\pi}{2}}\big(5+2\sin(3\theta)\big)^2d\theta\approx24{,}539$.
+
+### [polar-between] Unit 9
+Tên dạng: Diện tích giữa hai đường cong cực
+Đề: Diện tích miền nằm trong $r=5+3\sin\theta$ và ngoài $r=5$ gần bằng bao nhiêu?
+Đúng: $37{,}069$
+Sai: $74{,}137$ → Quên thừa số $\dfrac12$.
+Sai: $7{,}069$ → Bình phương của hiệu thay vì hiệu hai bình phương.
+Sai: $76{,}338$ → Chưa trừ phần của đường tròn.
+Lời giải: Hai đường cong cắt nhau khi $\sin\theta=0$, nên $0\le\theta\le\pi$. $\dfrac12\displaystyle\int_0^\pi\Big[\big(5+3\sin\theta\big)^2-25\Big]d\theta\approx37{,}069$.
+
+### [plane-speed-numeric] Unit 9
+Tên dạng: Tốc độ trong mặt phẳng bằng máy tính
+Đề: Một hạt chuyển động trong mặt phẳng $xy$ với véc-tơ vận tốc $\left\langle\sqrt{t^2+5},\,5\sin\left(\dfrac{t^2}{6}\right)\right\rangle$. Tốc độ của hạt lúc $t=1$ gần bằng bao nhiêu?
+Đúng: $2{,}586$
+Sai: $6{,}688$ → Quên khai căn.
+Sai: $3{,}279$ → Cộng hai thành phần.
+Sai: $0{,}339$ → Đó là hệ số góc $\dfrac{dy}{dx}$ của quỹ đạo.
+Lời giải: $\sqrt{(2{,}449)^2+(0{,}829)^2}\approx2{,}586$. Giữ giá trị chưa làm tròn trong máy.
+
+### [polar-farthest] Unit 9
+Tên dạng: Điểm xa nhất trên đường cong cực
+Đề: Xét đường cong cực $r=5+3\sin(2\theta)$ với $0\le\theta\le\dfrac{\pi}{2}$. Tại giá trị $\theta$ nào, điểm trên đường cong cách xa trục $x$ nhất?
+Đúng: $1{,}112$
+Sai: $0{,}785$ → Tại đó điểm cách xa gốc toạ độ nhất.
+Sai: $6{,}619$ → Đó là khoảng cách lớn nhất, không phải góc.
+Sai: $0{,}459$ → Dùng nhầm toạ độ còn lại.
+Lời giải: Khoảng cách tới trục đó là $y=r\sin\theta$. Tìm giá trị lớn nhất trên đoạn: $\theta\approx1{,}112$.
+
+### [geometric-sum] Unit 10
+Tên dạng: Tổng của chuỗi hình học
+Đề: Tổng $\displaystyle\sum_{n=2}^{\infty}4\left(\dfrac{1}{6}\right)^n$ bằng bao nhiêu?
+Đúng: $\dfrac{2}{15}$
+Sai: phân kì → Công bội nằm giữa $-1$ và $1$ nên chuỗi hội tụ.
+Sai: $\dfrac{2}{21}$ → Chia cho $1+r$ thay vì $1-r$.
+Sai: $\dfrac{24}{5}$ → Bắt đầu tổng từ $n=0$.
+Lời giải: Số hạng đầu là $\dfrac{1}{9}$ và công bội là $\dfrac{1}{6}$. Tổng bằng $\dfrac{2}{15}$.
+
+### [which-converges] Unit 10
+Tên dạng: Chuỗi nào hội tụ?
+Đề: Chuỗi nào sau đây hội tụ?
+Đúng: $\displaystyle\sum_{n=1}^{\infty}\frac{2}{n^2+7}$
+Sai: $\displaystyle\sum_{n=1}^{\infty}\frac{5}{\sqrt n}$ → Chuỗi $p$ với $p=\frac12$.
+Sai: $\displaystyle\sum_{n=1}^{\infty}\frac{n!}{9^n}$ → Giai thừa thắng thế: các số hạng lớn lên vô hạn.
+Sai: $\displaystyle\sum_{n=1}^{\infty}\frac{n}{n^2+7}$ → Giống chuỗi điều hoà $\sum\frac1n$. Các số hạng tiến tới $0$ nhưng quá chậm.
+Lời giải: Hội tụ khi so sánh với $\sum\frac{1}{n^2}$. Ba chuỗi còn lại phân kì.
+
+### [conditional] Unit 10
+Tên dạng: Hội tụ có điều kiện
+Đề: Chuỗi nào hội tụ có điều kiện?
+Đúng: $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{1}{\sqrt n}$
+Sai: $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{1}{n^3}$ → Hội tụ tuyệt đối.
+Sai: $\displaystyle\sum_{n=1}^{\infty}(-1)^n\left(\frac{3}{6}\right)^n$ → Hội tụ tuyệt đối: chuỗi hình học.
+Sai: $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n}{n+8}$ → Phân kì, vì các số hạng không tiến tới $0$.
+Lời giải: $\frac{1}{\sqrt n}$ giảm dần về $0$ nên chuỗi đan dấu hội tụ. Bỏ dấu đi, chuỗi giống chuỗi $p$ với $p\le1$ và phân kì.
+
+### [interval-of-convergence] Unit 10
+Tên dạng: Khoảng hội tụ
+Đề: Chuỗi $\displaystyle\sum_{n=1}^{\infty}\frac{(x-1)^n}{n^2\cdot5^n}$ hội tụ với những giá trị $x$ nào?
+Đúng: $-4\le x\le 6$
+Sai: $-4<x<6$ → Bỏ cả hai đầu mút mà chưa xét.
+Sai: $-4\le x<6$ → Chỉ lấy đầu mút $x=-4$.
+Sai: $-4<x\le 6$ → Chỉ lấy đầu mút $x=6$.
+Lời giải: Tiêu chuẩn tỉ số cho $\dfrac{|x-1|}{5}<1$, tức là $-4<x<6$. Tại $x=-4$: $\sum\frac{(-1)^n}{n^2}$ hội tụ. Tại $x=6$: $\sum\frac{1}{n^2}$ hội tụ.
+
+### [taylor-coefficient] Unit 10
+Tên dạng: Hệ số của đa thức Taylor
+Đề: Hàm số $f$ có đạo hàm mọi cấp, $f(4)=-2$, $f'(4)=1$, $f''(4)=-8$, $f'''(4)=6$ và $f^{(4)}(4)=6$. Hệ số của $(x-4)^2$ trong chuỗi Taylor của $f$ quanh $x=4$ bằng bao nhiêu?
+Đúng: $-4$
+Sai: $-8$ → Quên chia cho $2!$.
+Sai: $1$ → Đó là hệ số của số hạng đứng trước.
+Sai: $-2$ → Chia cho $2^2$ thay vì $2!$.
+Lời giải: Hệ số là $\dfrac{f''(4)}{2!}=\dfrac{-8}{2}=-4$.
+
+### [maclaurin-product] Unit 10
+Tên dạng: Chuỗi Maclaurin của $x^ke^{ax}$
+Đề: Hệ số của $x^6$ trong chuỗi Maclaurin của $f(x)=x^3e^{2x}$ bằng bao nhiêu?
+Đúng: $\dfrac{4}{3}$
+Sai: $\dfrac{4}{45}$ → Đó là hệ số của $e^{2x}$, chưa kể thừa số $x^3$.
+Sai: $\dfrac{1}{6}$ → Khai triển $e^x$ thay vì $e^{2x}$.
+Sai: $8$ → Quên chia cho $3!$.
+Lời giải: Số hạng chứa $x^3$ của $e^{2x}$ là $\dfrac{(2x)^3}{3!}$. Nhân với $x^3$ thì số mũ thành $6$, nên hệ số là $\dfrac{4}{3}$.
+
+### [recognize-sum] Unit 10
+Tên dạng: Nhận ra tổng của một chuỗi
+Đề: Tổng $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n2^{2n}}{(2n)!}$ bằng bao nhiêu?
+Đúng: $\cos2$
+Sai: $e^{-2}$ → Mọi luỹ thừa chia cho $n!$ là của $e^x$, với $x$ âm khi dấu đan xen.
+Sai: $\sin2$ → Các luỹ thừa lẻ với dấu đan xen là của $\sin x$.
+Sai: $e^{2}$ → Với $x$ dương, mọi số hạng của $e^{x}$ đều dương.
+Lời giải: Các luỹ thừa chẵn với dấu đan xen là của $\cos x$. Ở đây $x=2$.
+
+### [alternating-error] Unit 10
+Tên dạng: Cận sai số của chuỗi đan dấu
+Đề: Dùng tổng của $3$ số hạng đầu để tính gần đúng $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^4}$. Cận sai số của chuỗi đan dấu cho kết quả nào?
+Đúng: $\dfrac{1}{256}$
+Sai: $\dfrac{1}{625}$ → Nhảy quá một số hạng.
+Sai: $\dfrac{1}{81}$ → Dùng số hạng cuối được giữ lại. Cận là số hạng đầu tiên bị bỏ đi.
+Sai: $\dfrac{1}{24}$ → Dùng giai thừa như trong cận Lagrange.
+Lời giải: Độ lớn các số hạng giảm dần về $0$, nên sai số không vượt quá số hạng đầu tiên bị bỏ: $\dfrac{1}{4^4}=\dfrac{1}{256}$.
+
+### [lagrange-bound] Unit 10
+Tên dạng: Cận sai số Lagrange
+Đề: Gọi $P_3$ là đa thức Taylor bậc $3$ của $f$ quanh $x=2$. Biết $\left|f^{(4)}(x)\right|\le60$ với mọi $x$. Cận sai số Lagrange của $P_3$ tại $x=2+\dfrac{1}{3}$ bằng bao nhiêu?
+Đúng: $\dfrac{5}{162}$
+Sai: $\dfrac{10}{27}$ → Dùng bậc $3$ thay vì $4$.
+Sai: $\dfrac{10}{81}$ → Chia cho $3!$ thay vì $4!$.
+Sai: $\dfrac{20}{27}$ → Quên chia cho $4!$.
+Lời giải: $\dfrac{60}{4!}\left(\dfrac{1}{3}\right)^{4}=\dfrac{60}{24\cdot81}=\dfrac{5}{162}$.
+
+### [derivative-from-series] Unit 10
+Tên dạng: Đọc đạo hàm từ chuỗi
+Đề: Cho $f(x)=\dfrac{1}{1-5x^2}$. Giá trị $f^{(4)}(0)$ bằng bao nhiêu?
+Đúng: $600$
+Sai: $625$ → Coi $x^2$ như $x$.
+Sai: $10$ → Đó là $f''(0)$.
+Sai: $25$ → Đó là hệ số của $x^4$. Còn phải nhân với $4!$.
+Lời giải: Chuỗi Maclaurin bắt đầu bằng $1+5x^2+25x^4+\cdots$. Hệ số của $x^4$ là $\dfrac{f^{(4)}(0)}{4!}$, $f^{(4)}(0)=24\cdot25=600$.
+
+### [limit-by-series] Unit 10
+Tên dạng: Giới hạn bằng chuỗi
+Đề: Giới hạn $\displaystyle\lim_{x\to0}\frac{\sin(6x)-6x}{2x^3}$ bằng bao nhiêu?
+Đúng: $-18$
+Sai: $-36$ → Chia cho $3$ thay vì $3!$.
+Sai: $18$ → Rơi dấu trừ của số hạng bậc ba.
+Sai: $0$ → Dùng $\sin(6x)\approx6x$ rồi dừng.
+Lời giải: $\sin(6x)=6x-\dfrac{(6x)^3}{3!}+\cdots$, nên phân thức tiến tới $-\dfrac{216}{6\cdot2}=-18$.
+
+### [radius] Unit 10
+Tên dạng: Bán kính hội tụ
+Đề: Bán kính hội tụ của $\displaystyle\sum_{n=1}^{\infty}\frac{4^n(x+3)^n}{n^2\cdot3^n}$ bằng bao nhiêu?
+Đúng: $\dfrac{3}{4}$
+Sai: $\dfrac{4}{3}$ → Viết ngược tỉ số.
+Sai: $1$ → Chỉ nhìn vào $n^2$.
+Sai: $3$ → Bỏ qua thừa số $4^n$.
+Lời giải: Tỉ số hai số hạng liên tiếp tiến tới $\dfrac{4}{3}|x+3|$. Tỉ số này nhỏ hơn $1$ khi $|x+3|<\dfrac{3}{4}$.
+
+### [telescoping] Unit 10
+Tên dạng: Chuỗi triệt tiêu dần
+Đề: Tổng $\displaystyle\sum_{n=1}^{\infty}\left(\frac{5}{n}-\frac{5}{n+4}\right)$ bằng bao nhiêu?
+Đúng: $\dfrac{125}{12}$
+Sai: $5$ → Chỉ giữ số hạng đầu. Ở đây có $4$ số hạng không bị triệt tiêu.
+Sai: phân kì → Từng phần riêng lẻ phân kì, nhưng các hiệu triệt tiêu nhau.
+Sai: $0$ → Đó là giới hạn của các số hạng, không phải tổng.
+Lời giải: Mọi số hạng triệt tiêu, chỉ còn $4$ số hạng dương đầu tiên: $5+\dfrac{5}{2}+\dfrac{5}{3}+\dfrac{5}{4}=\dfrac{125}{12}$.
+
+### [series-from-geometric] Unit 10
+Tên dạng: Chuỗi mới từ chuỗi hình học
+Đề: Chuỗi Maclaurin của $f(x)=\dfrac{x^3}{1+4x^2}$ là chuỗi nào?
+Đúng: $\displaystyle\sum_{n=0}^{\infty}(-1)^n4^nx^{2n+3}$
+Sai: $\displaystyle\sum_{n=0}^{\infty}(-1)^n4x^{2n+3}$ → Quên nâng $4$ lên luỹ thừa $n$.
+Sai: $\displaystyle\sum_{n=0}^{\infty}4^nx^{2n+3}$ → Quên dấu đan xen: $1+4x^2=1-(-4x^2)$.
+Sai: $\displaystyle\sum_{n=0}^{\infty}(-1)^n4^nx^{6n}$ → Nhân số mũ thay vì cộng.
+Lời giải: $\dfrac{1}{1-u}=\displaystyle\sum u^n$ với $u=-4x^2$, rồi nhân với $x^3$: $x^3\cdot(-4x^2)^n=(-1)^n4^nx^{2n+3}$.
+
+### [taylor-estimate] Unit 10
+Tên dạng: Tính gần đúng bằng đa thức Taylor
+Đề: Cho $f(2)=9$, $f'(2)=3$, $f''(2)=-5$ và $f'''(2)=-7$. Đa thức Taylor bậc ba quanh $x=2$ cho giá trị gần đúng nào của $f(2{,}5)$?
+Đúng: $9{,}729$
+Sai: $8{,}375$ → Quên $2!$ và $3!$.
+Sai: $9{,}583$ → Chia số hạng bậc ba cho $3$ thay vì $3!$.
+Sai: $9{,}875$ → Dừng ở bậc $2$.
+Lời giải: $9+3(0{,}5)+\dfrac{-5}{2!}(0{,}5)^2+\dfrac{-7}{3!}(0{,}5)^3\approx9{,}729$.
+
+### [terms-needed] Unit 10
+Tên dạng: Cần bao nhiêu số hạng?
+Đề: Dùng tổng của $N$ số hạng đầu của $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^3}$ để tính gần đúng tổng của chuỗi. Số $N$ nhỏ nhất để cận sai số của chuỗi đan dấu nhỏ hơn $0{,}0004$ là bao nhiêu?
+Đúng: $13$
+Sai: $2500$ → Giải $\dfrac1N=0{,}0004$, bỏ qua số mũ.
+Sai: $14$ → Đó là số thứ tự của số hạng đầu tiên bị bỏ, không phải số số hạng giữ lại.
+Sai: $12$ → Thiếu một số hạng: cận vẫn chưa nhỏ hơn $0{,}0004$.
+Lời giải: Cận sai số là $\dfrac{1}{(N+1)^3}<0{,}0004$, nên $(N+1)^3>2500$. Số $N$ nhỏ nhất là $13$.
+
+### [partial-sum] Unit 10
+Tên dạng: Tổng riêng bằng máy tính
+Đề: Tổng của $5$ số hạng đầu của $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}\cdot4}{n^2+1}$ gần bằng bao nhiêu?
+Đúng: $1{,}519$
+Sai: $-1{,}519$ → Bắt đầu bằng dấu trừ. Với $n=1$, thừa số $(-1)^{n+1}$ bằng $1$.
+Sai: $3{,}589$ → Bỏ qua dấu đan xen.
+Sai: $1{,}365$ → Dừng sớm một số hạng.
+Lời giải: $2-\dfrac{4}{5}+\dfrac{2}{5}-\cdots$ (đủ $5$ số hạng) $\approx1{,}519$.
+
+HẾT TỆP tracnghiem-5-vi: 28 câu

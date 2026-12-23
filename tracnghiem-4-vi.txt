@@ -1,0 +1,253 @@
+### [accumulation-maximum] Unit 6
+Tên dạng: Hàm tích phân đạt cực đại ở đâu?
+Đề: Cho $g(x)=\displaystyle\int_0^x\left(5\cos\left(\frac{t^2}{2}\right)+1\right)dt$ với $0\le x\le4$. Hàm $g$ đạt cực đại tại giá trị $x$ nào?
+Đúng: $1{,}883$
+Sai: $3{,}004$ → Ở đó hàm dưới dấu tích phân đổi từ âm sang dương: điểm cực tiểu.
+Sai: $1{,}772$ → Quên hằng số $1$.
+Sai: $2{,}507$ → Đó là nơi hàm dưới dấu tích phân nhỏ nhất.
+Lời giải: $g'(x)=5\cos\left(\dfrac{x^2}{2}\right)+1$. Biểu thức này đổi từ dương sang âm tại $x\approx1{,}883$.
+
+### [exponential-growth] Unit 7
+Tên dạng: Giải $\frac{dy}{dt}=ky$
+Đề: Cho $\dfrac{dy}{dt}=3y$ và $y(0)=6$. Giá trị $y(\ln3)$ bằng bao nhiêu?
+Đúng: $162$
+Sai: $33$ → Cộng hằng số thay vì nhân.
+Sai: $27$ → Quên giá trị ban đầu $6$.
+Sai: $54$ → Viết $e^{3\ln3}$ thành $3\cdot3$. Giá trị đúng là $3^3$.
+Lời giải: $y=6e^{3t}$, nên $y(\ln3)=6e^{3\ln3}=6\cdot3^3=162$.
+
+### [separable-circle] Unit 7
+Tên dạng: Tách biến
+Đề: Gọi $y=f(x)$ là nghiệm của $\dfrac{dy}{dx}=\dfrac{x}{y}$ với $f(0)=-3$. Giá trị $f(4)$ bằng bao nhiêu?
+Đúng: $-5$
+Sai: $-7$ → Lấy nguyên hàm ra $y=x+C$.
+Sai: $5$ → Lấy sai nhánh của căn. Giá trị ban đầu quyết định dấu.
+Sai: $-4$ → Quên hằng số tích phân.
+Lời giải: $y\,dy=x\,dx$ cho $y^2=x^2+C$, $C=9$. Vậy $f(4)^2=16+9=25$, và $f$ luôn âm: $f(4)=-5$.
+
+### [separable-square] Unit 7
+Tên dạng: Tách biến có $y^2$
+Đề: Nghiệm của $\dfrac{dy}{dx}=6xy^2$ với $y(0)=\dfrac{1}{4}$ là hàm nào?
+Đúng: $y=\dfrac{1}{4-3x^2}$
+Sai: $y=\dfrac{1}{4}e^{3x^2}$ → Giải $\dfrac{dy}{dx}=6xy$, thiếu bình phương.
+Sai: $y=\dfrac{1}{4+3x^2}$ → Rơi dấu trừ trong $-\dfrac1y=3x^2+C$.
+Sai: $y=\dfrac{1}{4}-\dfrac{1}{3x^2}$ → Thêm hằng số sau khi đã giải ra $y$.
+Lời giải: $\dfrac{dy}{y^2}=6x\,dx$, nên $-\dfrac1y=3x^2+C$. $y(0)=\dfrac{1}{4}$ cho $C=-4$, và $y=\dfrac{1}{4-3x^2}$.
+
+### [slope-field-match] Unit 7
+Tên dạng: Nhận ra trường hướng
+Đề: Trong một trường hướng, mọi đoạn nằm trên đường thẳng $y=-2x$ đều nằm ngang, còn mọi đoạn ở phía trên đường thẳng ấy có hệ số góc âm. Phương trình vi phân nào phù hợp?
+Đúng: $\dfrac{dy}{dx}=-2x-y$
+Sai: $\dfrac{dy}{dx}=-2xy$ → Nằm ngang trên hai trục toạ độ.
+Sai: $\dfrac{dy}{dx}=y-2x$ → Nằm ngang trên $y=2x$.
+Sai: $\dfrac{dy}{dx}=y+2x$ → Nằm ngang trên đúng đường thẳng, nhưng hệ số góc ở phía trên ngược dấu.
+Lời giải: Hệ số góc phải bằng $0$ khi $y=-2x$ và âm khi $y>-2x$. Chỉ $-2x-y$ thoả mãn cả hai.
+
+### [second-derivative-de] Unit 7
+Tên dạng: Đạo hàm cấp hai từ phương trình vi phân
+Đề: Cho $\dfrac{dy}{dx}=2x-3y$. Giá trị $\dfrac{d^2y}{dx^2}$ tại điểm $(-2; 4)$ bằng bao nhiêu?
+Đúng: $50$
+Sai: $-46$ → Rơi dấu trừ.
+Sai: $-16$ → Đó là đạo hàm cấp một.
+Sai: $-1$ → Lấy đạo hàm của $y$ như thể $\dfrac{dy}{dx}=1$.
+Lời giải: $\dfrac{d^2y}{dx^2}=2-3\dfrac{dy}{dx}$. Tại điểm này $\dfrac{dy}{dx}=2\cdot(-2)-3\cdot4=-16$, nên giá trị cần tìm là $2-3\cdot(-16)=50$.
+
+### [tangent-from-de] Unit 7
+Tên dạng: Tiếp tuyến từ phương trình vi phân
+Đề: Gọi $y=f(x)$ là nghiệm của $\dfrac{dy}{dx}=xy+3$ với $f(2)=4$. Tiếp tuyến của đồ thị $f$ tại $x=2$ cho $f(2{,}1)$ gần bằng bao nhiêu?
+Đúng: $5{,}1$
+Sai: $1{,}1$ → Mới tính độ thay đổi của $y$.
+Sai: $2{,}9$ → Trừ độ thay đổi thay vì cộng.
+Sai: $15{,}0$ → Quên nhân hệ số góc với $0{,}1$.
+Lời giải: Hệ số góc tại $(2; 4)$ là $2\cdot4+3=11$. $f(2{,}1)\approx4+0{,}1\cdot11=5{,}1$.
+
+### [half-life] Unit 7
+Tên dạng: Chu kì bán rã
+Đề: Một chất phân rã với tốc độ tỉ lệ với lượng hiện có. Sau $8$ năm còn lại $69\%$. Chu kì bán rã của chất đó là bao nhiêu năm?
+Đúng: $14{,}944$
+Sai: $0{,}046$ → Đó là hằng số $k$, không phải chu kì bán rã.
+Sai: $12{,}903$ → Cho rằng mỗi năm mất một lượng như nhau.
+Sai: $4{,}735$ → Dùng $31\%$, phần đã mất đi.
+Lời giải: $y=y_0e^{-kt}$ với $e^{-8k}=0{,}69$, nên $k\approx0{,}04638$. Chu kì bán rã là $\dfrac{\ln2}{k}\approx14{,}944$.
+
+### [cooling] Unit 7
+Tên dạng: Nguội dần về nhiệt độ phòng
+Đề: Nhiệt độ $H$ của một tách cà phê thoả mãn $\dfrac{dH}{dt}=-0{,}09(H-18)$, $H(0)=82$, trong đó $t$ tính bằng phút và $H$ tính bằng độ C. Nhiệt độ lúc $t=14$ là bao nhiêu?
+Đúng: $36{,}154$
+Sai: $18{,}154$ → Đó là phần chênh so với nhiệt độ phòng. Còn phải cộng $18$.
+Sai: $23{,}260$ → Cho nguội về $0$ thay vì về $18$.
+Sai: $41{,}260$ → Lấy $82$ làm hằng số thay vì $82-18$.
+Lời giải: Tách biến: $H-18=64e^{-0{,}09t}$. Lúc $t=14$, $H\approx18+18{,}154=36{,}154$.
+
+### [euler] Unit 7
+Tên dạng: Phương pháp Euler
+Đề: Gọi $y=f(x)$ là nghiệm của $\dfrac{dy}{dx}=x-y$ với $f(0)=2$. Phương pháp Euler với hai bước bằng nhau cho giá trị gần đúng nào của $f(1)$?
+Đúng: $\dfrac{3}{4}$
+Sai: $1$ → Dừng sau bước thứ nhất, tại $x=\dfrac12$.
+Sai: $\dfrac{1}{4}$ → Dùng giá trị $y$ cũ khi tính hệ số góc thứ hai.
+Sai: $0$ → Đi một bước độ dài $1$.
+Lời giải: Bước 1: $2+\dfrac12\cdot(-2)=1$. Bước 2: hệ số góc tại $\left(\dfrac12; 1\right)$ là $-\dfrac{1}{2}$, nên $y\approx\dfrac{3}{4}$.
+
+### [logistic] Unit 7
+Tên dạng: Tăng trưởng logistic
+Đề: Một quần thể thoả mãn $\dfrac{dP}{dt}=0{,}4P-\dfrac{P^2}{2750}$ với $P(0)=110$. Giới hạn $\displaystyle\lim_{t\to\infty}P(t)$ bằng bao nhiêu?
+Đúng: $1100$
+Sai: $550$ → Đó là nơi quần thể tăng nhanh nhất.
+Sai: $2750$ → Lấy luôn mẫu số mà chưa đặt nhân tử chung.
+Sai: $2200$ → Nhân đôi sức chứa.
+Lời giải: Đặt nhân tử: $\dfrac{dP}{dt}=0{,}4P\left(1-\dfrac{P}{1100}\right)$. Sức chứa là $1100$, còn tốc độ tăng lớn nhất ở một nửa sức chứa, $550$.
+
+### [logistic-time] Unit 7
+Tên dạng: Thời điểm trong mô hình logistic
+Đề: Một quần thể được mô tả bởi $P(t)=\dfrac{1100}{1+4e^{-0{,}21t}}$. Vào thời điểm $t$ nào thì quần thể đạt $550$?
+Đúng: $6{,}601$
+Sai: $1{,}386$ → Quên chia cho $0{,}21$.
+Sai: $3{,}301$ → Bỏ mất hằng số $4$.
+Sai: $4{,}363$ → Dùng mô hình tăng theo hàm mũ thông thường.
+Lời giải: $1+4e^{-0{,}21t}=\dfrac{1100}{550}$. Dùng máy tính giải theo $t$: $t\approx6{,}601$.
+
+### [growth-time] Unit 7
+Tên dạng: Tăng theo hàm mũ biết hai giá trị
+Đề: Một quần thể tăng với tốc độ tỉ lệ với số cá thể. Lúc $t=0$ có $400$ cá thể, sau $8$ năm có $750$. Sau bao nhiêu năm kể từ $t=0$ thì quần thể đạt $1450$?
+Đúng: $16{,}390$
+Sai: $24{,}000$ → Cho rằng mỗi năm tăng một lượng như nhau.
+Sai: $1{,}288$ → Quên chia cho $k$.
+Sai: $8{,}390$ → Tính từ $t=8$ thay vì từ $t=0$.
+Lời giải: $P=400e^{kt}$ với $k=\dfrac{1}{8}\ln\dfrac{15}{8}\approx0{,}07858$. Giải $400e^{kt}=1450$: $t\approx16{,}390$.
+
+### [area-between] Unit 8
+Tên dạng: Diện tích giữa đường thẳng và parabol
+Đề: Diện tích hình phẳng giới hạn bởi $y=4x^2$ và $y=6x$ bằng bao nhiêu?
+Đúng: $\dfrac{9}{4}$
+Sai: $\dfrac{45}{4}$ → Cộng hai tích phân.
+Sai: $\dfrac{27}{4}$ → Chỉ lấy tích phân của đường thẳng.
+Sai: $\dfrac{9}{2}$ → Chỉ lấy tích phân của parabol.
+Lời giải: Hai đồ thị cắt nhau tại $x=0$ và $x=\dfrac{3}{2}$. $\displaystyle\int_0^{6/4}(6x-4x^2)\,dx=\dfrac{27}{4}-\dfrac{9}{2}=\dfrac{9}{4}$.
+
+### [average-value] Unit 8
+Tên dạng: Giá trị trung bình của hàm số
+Đề: Giá trị trung bình của $f(x)=3x^2+5$ trên $[0; 4]$ bằng bao nhiêu?
+Đúng: $21$
+Sai: $29$ → Lấy trung bình hai giá trị ở đầu mút.
+Sai: $84$ → Quên chia cho $4$.
+Sai: $12$ → Đó là tốc độ thay đổi trung bình.
+Lời giải: $\dfrac{1}{4}\displaystyle\int_0^{4}(3x^2+5)\,dx=\dfrac{64+20}{4}=21$.
+
+### [disk-volume] Unit 8
+Tên dạng: Thể tích khối tròn xoay
+Đề: Miền nằm dưới $y=\sqrt{5x}$ từ $x=0$ đến $x=2$ quay quanh trục $x$. Thể tích khối tròn xoay bằng bao nhiêu?
+Đúng: $10\pi$
+Sai: $\dfrac{200\pi}{3}$ → Bình phương hai lần.
+Sai: $20\pi$ → Quên $\dfrac12$ khi lấy nguyên hàm của $x$.
+Sai: $10$ → Quên $\pi$.
+Lời giải: $V=\pi\displaystyle\int_0^{2}\left(\sqrt{5x}\right)^2dx=\pi\int_0^{2}5x\,dx=10\pi$.
+
+### [washer-setup] Unit 8
+Tên dạng: Lập tích phân hình vành khăn
+Đề: Miền giới hạn bởi $y=3x$ và $y=x^2$ quay quanh đường thẳng $y=-3$. Tích phân nào cho thể tích khối tròn xoay?
+Đúng: $\pi\displaystyle\int_0^{3}\Big[(3x+3)^2-(x^2+3)^2\Big]\,dx$
+Sai: $\pi\displaystyle\int_0^{3}(3x-x^2)^2\,dx$ → Bình phương của hiệu. Hình vành khăn cần hiệu của hai bình phương.
+Sai: $\pi\displaystyle\int_0^{3}\Big[(x^2+3)^2-(3x+3)^2\Big]\,dx$ → Đổi chỗ bán kính ngoài và bán kính trong, nên kết quả âm.
+Sai: $\pi\displaystyle\int_0^{3}\Big[(3x-3)^2-(x^2-3)^2\Big]\,dx$ → Dời trục sai phía. Bán kính là khoảng cách tới $y=-3$.
+Lời giải: Trên $(0; 3)$, đường thẳng nằm trên parabol. Khoảng cách tới trục quay là $3x+3$ (ngoài) và $x^2+3$ (trong).
+
+### [cross-sections] Unit 8
+Tên dạng: Thể tích biết thiết diện
+Đề: Đáy của một khối là tam giác giới hạn bởi hai trục toạ độ và đường thẳng $x+y=2$. Thiết diện vuông góc với trục $x$ là hình vuông. Thể tích khối bằng bao nhiêu?
+Đúng: $\dfrac{8}{3}$
+Sai: $\dfrac{4}{3}$ → Chỉ tính một nửa mỗi hình vuông.
+Sai: $\dfrac{2\sqrt3}{3}$ → Đó là trường hợp tam giác đều.
+Sai: $\dfrac{\pi}{3}$ → Đó là trường hợp nửa hình tròn.
+Lời giải: Tại $x$, đoạn nằm trên đáy dài $s=2-x$. Diện tích thiết diện là $s^2$, và $\displaystyle\int_0^{2}(2-x)^2dx=\dfrac{8}{3}$.
+
+### [total-distance] Unit 8
+Tên dạng: Quãng đường và độ dời
+Đề: Một hạt chuyển động trên trục $x$ với vận tốc $v(t)=2t-6$. Tổng quãng đường hạt đi từ $t=0$ đến $t=5$ bằng bao nhiêu?
+Đúng: $13$
+Sai: $-5$ → Đó là độ dời. Phần đi sang trái bị tính âm.
+Sai: $4$ → Chỉ tính phần đi sau lúc $t=3$.
+Sai: $10$ → Đó là độ thay đổi của vận tốc.
+Lời giải: $v(t)<0$ với $t<3$ và $v(t)>0$ sau đó. Quãng đường là $\displaystyle\int_0^{3}(6-2t)\,dt+\int_{3}^{5}(2t-6)\,dt=9+4=13$.
+
+### [area-numeric] Unit 8
+Tên dạng: Diện tích bằng máy tính
+Đề: Diện tích miền nằm trong góc phần tư thứ nhất giới hạn bởi $y=5\sin\left(\dfrac{x}{2}\right)$ và $y=\dfrac{x^2}{5}$ gần bằng bao nhiêu?
+Đúng: $10{,}211$
+Sai: $16{,}094$ → Quên trừ đường cong phía dưới.
+Sai: $28{,}429$ → Bình phương hiệu như khi tính thể tích.
+Sai: $4{,}452$ → Đó là hoành độ giao điểm.
+Lời giải: Hai đồ thị cắt nhau tại $x=0$ và $x\approx4{,}45217$. Lưu giá trị này lại: $\displaystyle\int_0^b\left(5\sin\left(\dfrac{x}{2}\right)-\dfrac{x^2}{5}\right)dx\approx10{,}211$.
+
+### [volume-numeric] Unit 8
+Tên dạng: Thể tích bằng máy tính
+Đề: Gọi $R$ là miền trong góc phần tư thứ nhất giới hạn bởi đồ thị $f(x)=4\sqrt x$ và $g(x)=e^{x/2}-1$. $R$ là đáy của một khối có thiết diện vuông góc với trục $x$ là hình vuông. Thể tích khối gần bằng bao nhiêu?
+Đúng: $42{,}391$
+Sai: $102{,}434$ → Dùng $f^2-g^2$ thay vì $(f-g)^2$.
+Sai: $12{,}980$ → Đó là diện tích đáy.
+Sai: $133{,}176$ → Thêm $\pi$ dù thiết diện là hình vuông.
+Lời giải: Hai đồ thị cắt nhau tại $x=b\approx4{,}49935$. Với $f$ nằm trên $g$, thể tích là $\displaystyle\int_0^b\big(f(x)-g(x)\big)^2dx$ $\approx42{,}391$.
+
+### [distance-numeric] Unit 8
+Tên dạng: Quãng đường bằng máy tính
+Đề: Một hạt chuyển động trên trục $x$ với vận tốc $v(t)=5\cos\left(\dfrac{t^2}{2}\right)$. Tổng quãng đường hạt đi từ $t=0$ đến $t=3$ gần bằng bao nhiêu?
+Đúng: $10{,}941$
+Sai: $1{,}054$ → Đó là tốc độ lúc $t=3$.
+Sai: $2{,}882$ → Đó là độ dời.
+Sai: $3{,}647$ → Đó là tốc độ trung bình.
+Lời giải: $\displaystyle\int_0^{3}|v(t)|\,dt\approx10{,}941$. Dấu giá trị tuyệt đối biến mọi đoạn đường thành độ dài dương.
+
+### [average-numeric] Unit 8
+Tên dạng: Giá trị trung bình bằng máy tính
+Đề: Giá trị trung bình của $f(x)=x\ln(x+2)$ trên $[1; 5]$ gần bằng bao nhiêu?
+Đúng: $5{,}020$
+Sai: $5{,}414$ → Lấy trung bình hai giá trị ở đầu mút.
+Sai: $2{,}158$ → Đó là tốc độ thay đổi trung bình.
+Sai: $20{,}080$ → Quên chia cho độ dài đoạn $4$.
+Lời giải: $\dfrac{1}{4}\displaystyle\int_{1}^{5}f(x)\,dx\approx\dfrac{20{,}080}{4}\approx5{,}020$.
+
+### [arc-length] Unit 8
+Tên dạng: Độ dài đường cong
+Đề: Độ dài đường cong $y=2\sin x$ từ $x=0$ đến $x=1$ gần bằng bao nhiêu?
+Đúng: $1{,}963$
+Sai: $3{,}909$ → Quên dấu căn.
+Sai: $1{,}958$ → Đó là khoảng cách thẳng giữa hai đầu mút.
+Sai: $1{,}413$ → Dùng $f(x)$ thay cho $f'(x)$ dưới dấu căn.
+Lời giải: $\displaystyle\int_{0}^{1}\sqrt{1+\big(f'(x)\big)^2}\,dx\approx1{,}963$.
+
+### [position-numeric] Unit 8
+Tên dạng: Vị trí từ vận tốc
+Đề: Một hạt chuyển động trên trục $x$ với vận tốc $v(t)=\ln(t+5)\sin t$. Lúc $t=0$ hạt ở $x=-3$. Hạt ở đâu lúc $t=5$?
+Đúng: $x\approx-2{,}107$
+Sai: $x\approx-3{,}893$ → Trừ độ dời thay vì cộng.
+Sai: $x\approx0{,}893$ → Quên vị trí ban đầu.
+Sai: $x\approx-5{,}208$ → Cộng vận tốc lúc $t=5$.
+Lời giải: $x(5)=-3+\displaystyle\int_0^{5}v(t)\,dt\approx-3+0{,}893=-2{,}107$.
+
+### [disk-numeric] Unit 8
+Tên dạng: Khối tròn xoay bằng máy tính
+Đề: Miền nằm dưới đồ thị $y=\ln(x+2)$ từ $x=0$ đến $x=3$ quay quanh trục $x$. Thể tích khối tròn xoay gần bằng bao nhiêu?
+Đúng: $14{,}667$
+Sai: $29{,}335$ → Dùng $2\pi$ thay cho $\pi$.
+Sai: $4{,}669$ → Quên $\pi$.
+Sai: $11{,}501$ → Quên bình phương bán kính.
+Lời giải: $V=\pi\displaystyle\int_{0}^{3}\left(\ln(x+2)\right)^2dx\approx14{,}667$.
+
+### [halve-the-area] Unit 8
+Tên dạng: Chia đôi diện tích
+Đề: Đường thẳng đứng $x=c$ chia miền nằm dưới đồ thị $y=\dfrac{6}{x+1}$ từ $x=0$ đến $x=3$ thành hai phần có diện tích bằng nhau. Giá trị $c$ gần bằng bao nhiêu?
+Đúng: $1{,}000$
+Sai: $1{,}500$ → Chia đôi bề rộng, không phải diện tích.
+Sai: $4{,}159$ → Đó là một nửa diện tích.
+Sai: $0{,}600$ → Lấy điểm giữa theo chiều cao.
+Lời giải: Giải $\displaystyle\int_0^cf(x)\,dx=\dfrac12\int_0^{3}f(x)\,dx\approx4{,}159$ bằng máy tính: $c\approx1{,}000$.
+
+### [parametric-slope] Unit 9
+Tên dạng: Hệ số góc của đường tham số
+Đề: Với $x=t^2+2t$ và $y=t^3-5t$, giá trị $\dfrac{dy}{dx}$ tại $t=3$ bằng bao nhiêu?
+Đúng: $\dfrac{11}{4}$
+Sai: $\dfrac{4}{11}$ → Chia ngược $\dfrac{dx}{dt}$ cho $\dfrac{dy}{dt}$.
+Sai: $176$ → Nhân hai đạo hàm.
+Sai: $22$ → Đó là $\dfrac{dy}{dt}$.
+Lời giải: $\dfrac{dy}{dx}=\dfrac{3t^2-5}{2t+2}$. Tại $t=3$: $\dfrac{11}{4}$.
+
+HẾT TỆP tracnghiem-4-vi: 28 câu

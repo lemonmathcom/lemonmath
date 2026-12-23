@@ -1,0 +1,119 @@
+### [tuluan-plane] A particle in the plane
+Đề: A particle moves in the $xy$-plane so that its position at time $t$ is $(x(t), y(t))$ for $0\le t\le3$, where $\dfrac{dx}{dt}=\sqrt{t+5}$ and $\dfrac{dy}{dt}=4\cos\left(\dfrac{t^2}{2}\right)$. At time $t=0$ the particle is at $(2, -2)$.
+a) Find the speed and the acceleration vector of the particle at time $t=1$.
+b) Find the $y$-coordinate of the particle at time $t=3$.
+c) Find the total distance traveled by the particle over $0\le t\le3$.
+d) At what time $t$, for $0<t<3$, is the line tangent to the path of the particle horizontal? Find the $x$-coordinate of the particle at that time.
+Gợi ý: the speed is $\sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}$, and the distance is its integral. The tangent line is horizontal where $\dfrac{dy}{dt}=0$ while $\dfrac{dx}{dt}\ne0$.
+Lời giải:
+a) The speed is $$\sqrt{\big(x'(1)\big)^2+\big(y'(1)\big)^2}\approx4.280.$$
+
+The acceleration vector is $\left\langle x''(1),\,y''(1)\right\rangle\approx\left\langle 0.204,\,-1.918\right\rangle$.
+b) Starting value plus net change: $$y(3)=-2+\int_0^{3}4\cos\left(\frac{t^2}{2}\right)dt\approx0.306.$$
+c) The distance is the integral of the speed: $$\int_0^{3}\sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt\approx11.950.$$
+d) Solving $\dfrac{dy}{dt}=0$ on $0<t<3$ gives $t\approx1.772$. There $\dfrac{dx}{dt}>0$, so the tangent line is horizontal.
+
+The $x$-coordinate is $2+\displaystyle\int_0^{1.772}\sqrt{t+5}\,dt\approx6.296$.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Speed $4.280$. | Adding $x'(1)$ and $y'(1)$.
+- a: Both components of the acceleration vector. | Giving the velocity vector.
+- b: Writes $-2+\int_0^{3}\dfrac{dy}{dt}\,dt$. | Using the starting $x$-coordinate $2$.
+- b: Answer $0.306$. | The calculator is in degree mode.
+- c: Integral of the speed with correct limits. | Finding the straight distance between the two positions.
+- c: Answer $11.950$. | Forgetting the square root in the integrand.
+- d: Sets $\dfrac{dy}{dt}=0$. | Setting $\dfrac{dx}{dt}=0$, which belongs to vertical tangents.
+- d: $t\approx1.772$. | Not checking that $\dfrac{dx}{dt}\ne0$.
+- d: $x$-coordinate $6.296$, with the integral shown. | Forgetting the starting value $2$.
+
+### [tuluan-polar] A limaçon and a circle
+Đề: The polar curves $r=5$ and $r=4+3\cos\theta$ are given for $-\pi\le\theta\le\pi$. Let $S$ be the region inside $r=4+3\cos\theta$ and outside $r=5$.
+a) Find the area of $S$.
+b) Find the slope of the line tangent to the curve $r=4+3\cos\theta$ at $\theta=\dfrac{\pi}{3}$.
+c) For $0\le\theta\le\dfrac{\pi}{2}$, let $w(\theta)$ be the difference between the $r$-values of the curve $r=4+3\cos\theta$ and the circle. Find $w'(\theta)$ at $\theta=\dfrac{\pi}{6}$ and say what its sign means.
+d) A particle moves along the curve $r=4+3\cos\theta$ so that $\dfrac{d\theta}{dt}=3$ for all times $t$. Find $\dfrac{dr}{dt}$ at the instant when $\theta=\dfrac{\pi}{3}$. Is the particle moving toward or away from the origin at that instant?
+Gợi ý: the area between two polar curves is $\dfrac12\displaystyle\int\big(r_1^2-r_2^2\big)\,d\theta$. For the slope use $x=r\cos\theta$ and $y=r\sin\theta$.
+Lời giải:
+a) The curves meet when $4+3\cos\theta=5$, that is, $\cos\theta=\dfrac{1}{3}$ and $\theta\approx\pm1.23096$. Store $\alpha=1.23096\ldots$ The area is $$\frac12\int_{-\alpha}^{\alpha}\Big[\big(4+3\cos\theta\big)^2-25\Big]\,d\theta\approx18.502.$$
+b) With $x=r\cos\theta$ and $y=r\sin\theta$, the calculator gives at $\theta=\dfrac{\pi}{3}$: $\dfrac{dy}{d\theta}\approx0.500$ and $\dfrac{dx}{d\theta}\approx-6.062$. The slope is $$\frac{dy}{dx}=\frac{\frac{dy}{d\theta}}{\frac{dx}{d\theta}}\approx-0.082.$$
+c) $w(\theta)=4+3\cos\theta-5$, so $w'(\theta)=-3\sin\theta$ and $w'\left(\dfrac{\pi}{6}\right)\approx-1.500$.
+
+The value is negative: as $\theta$ increases through $\dfrac{\pi}{6}$, the distance between the two curves, measured along a ray from the origin, is decreasing.
+d) By the chain rule, $$\frac{dr}{dt}=\frac{dr}{d\theta}\cdot\frac{d\theta}{dt}=-3\sin\frac{\pi}{3}\cdot3\approx-7.794.$$
+
+Here $r>0$ and $\dfrac{dr}{dt}<0$, so the particle is moving toward the origin.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Integrand $\big(4+3\cos\theta\big)^2-25$, a difference of squares. | Squaring the difference of the two values of $r$.
+- a: Limits at the intersections and the factor $\dfrac12$. | Integrating from $-\pi$ to $\pi$.
+- a: Answer $18.502$. | Rounding the limits to two decimal places.
+- b: Uses $\dfrac{dy}{dx}=\dfrac{dy}{d\theta}\div\dfrac{dx}{d\theta}$. | Reporting $\dfrac{dr}{d\theta}$ as the slope.
+- b: Answer $-0.082$. | Dividing the wrong way round.
+- c: $w'\left(\dfrac{\pi}{6}\right)\approx-1.500$. | Evaluating $w$ instead of $w'$.
+- c: Says that the distance between the curves is decreasing there. | Saying “the curve is decreasing” without naming the quantity.
+- d: $\dfrac{dr}{dt}\approx-7.794$. | Forgetting to multiply by $\dfrac{d\theta}{dt}=3$.
+- d: “Toward the origin”, because $r>0$ and $\dfrac{dr}{dt}<0$. | Leaving out the sign of $r$.
+
+### [tuluan-logistic] A logistic model three ways
+Đề: Let $y=f(x)$ be the particular solution to the differential equation $\dfrac{dy}{dx}=\dfrac{1}{4}y(5-y)$ with $f(0)=1$.
+a) Find $\displaystyle\lim_{x\to\infty}f(x)$. For what value of $y$ is the solution growing fastest?
+b) Find $\dfrac{d^2y}{dx^2}$ in terms of $y$ and $\dfrac{dy}{dx}$. Evaluate it at $x=0$.
+c) Write the second-degree Taylor polynomial for $f$ about $x=0$ and use it to approximate $f(1)$.
+d) Use Euler's method, starting at $x=0$ with two steps of equal size, to approximate $f(1)$.
+e) The first Euler step gives an approximation for $f\left(\dfrac12\right)$. It is known that $f\left(\dfrac12\right)<\dfrac{5}{2}$. Is this approximation greater than or less than $f\left(\dfrac12\right)$? Give a reason for your answer.
+Gợi ý: a logistic solution with $0<f(0)<K$ approaches $K$ and grows fastest at $\dfrac K2$. While $y<\dfrac K2$, the graph is concave up.
+Lời giải:
+a) The equation is logistic with carrying capacity $5$. Since $0<1<5$, $\displaystyle\lim_{x\to\infty}f(x)=5$. The growth is fastest at half of the carrying capacity, $y=\dfrac{5}{2}$.
+b) Write $\dfrac{dy}{dx}=\dfrac{1}{4}(5y-y^2)$. Then $$\frac{d^2y}{dx^2}=\frac{1}{4}(5-2y)\frac{dy}{dx}.$$
+
+At $x=0$ we have $y=1$ and $\dfrac{dy}{dx}=1$, so $f''(0)=\dfrac{1}{4}\cdot3\cdot1=\dfrac{3}{4}$.
+c) $P_2(x)=f(0)+f'(0)x+\dfrac{f''(0)}{2!}x^2$, that is $$P_2(x)=1+x+\dfrac{3}{8}x^2.$$
+
+So $f(1)\approx P_2(1)=\dfrac{19}{8}$.
+d) Step 1, with slope $1$: $f\left(\dfrac12\right)\approx1+\dfrac12\cdot1=\dfrac{3}{2}$.
+
+Step 2, with slope $\dfrac{1}{4}\cdot\dfrac{3}{2}\left(5-\dfrac{3}{2}\right)=\dfrac{21}{16}$: $f(1)\approx\dfrac{3}{2}+\dfrac12\cdot\dfrac{21}{16}=\dfrac{69}{32}$.
+e) On $\left[0, \dfrac12\right]$ the solution is increasing and stays below $\dfrac{5}{2}$, so $5-2y>0$ and $\dfrac{dy}{dx}>0$. Hence $\dfrac{d^2y}{dx^2}>0$ and the graph of $f$ is concave up.
+
+The first Euler step follows the tangent line at $x=0$, which lies below the graph. So the approximation is less than $f\left(\dfrac12\right)$.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Limit $5$. | Solving the equation first. The form already shows the limit.
+- a: Fastest growth at $y=\dfrac{5}{2}$. | Answering $x=\dfrac{5}{2}$.
+- b: Uses the chain rule and keeps the factor $\dfrac{dy}{dx}$. | Writing only $\dfrac{1}{4}(5-2y)$.
+- b: $f''(0)=\dfrac{3}{4}$. | Substituting $x=0$ for $y$.
+- c: Taylor polynomial with the coefficient $\dfrac{3}{8}$ of $x^2$. | Forgetting to divide by $2!$.
+- c: $f(1)\approx\dfrac{19}{8}$. | Writing $f(1)=\ldots$ with an equals sign.
+- d: Two Euler steps of size $\dfrac12$, with the work shown. | Using the first slope twice.
+- d: Answer $\dfrac{69}{32}$. | An arithmetic slip. The unsimplified expression also earns the point.
+- e: “Less”, because the graph is concave up on the whole step. | Giving only the sign of $f''(0)$. One point does not describe an interval.
+
+### [tuluan-series] A series built from its derivatives
+Đề: The function $f$ has derivatives of all orders at $x=-2$, with $f(-2)=1$. For $n\ge1$, the $n$th derivative of $f$ at $x=-2$ is $$f^{(n)}(-2)=\frac{(n-1)!}{4^n}.$$ The Taylor series for $f$ about $x=-2$ converges to $f(x)$ at every $x$ in its interval of convergence.
+a) Write the first four terms and the general term of the Taylor series for $f$ about $x=-2$.
+b) Use the ratio test to find the interval of convergence of this series. Include the analysis at the endpoints.
+c) The first four terms are used to approximate $f(-3)$. Show that this approximation differs from $f(-3)$ by less than $\dfrac{1}{20}$.
+Gợi ý: the coefficient of $(x+2)^n$ is $\dfrac{f^{(n)}(-2)}{n!}$, and $\dfrac{(n-1)!}{n!}=\dfrac1n$. For an alternating series whose terms decrease to $0$, the error is at most the first omitted term.
+Lời giải:
+a) The coefficients are $\dfrac{f^{(n)}(-2)}{n!}=\dfrac{1}{n\cdot4^n}$. So the series begins $$1+\frac{x+2}{4}+\frac{(x+2)^2}{32}+\frac{(x+2)^3}{192}+\cdots$$
+
+and the general term is $\dfrac{(x+2)^n}{n\cdot4^n}$ for $n\ge1$.
+b) $$\lim_{n\to\infty}\left\lvert\frac{(x+2)^{n+1}}{(n+1)4^{n+1}}\cdot\frac{n\cdot4^n}{(x+2)^n}\right\rvert=\frac{\lvert x+2\rvert}{4}.$$
+
+The series converges when this limit is less than $1$, that is, for $-6<x<2$.
+
+At $x=-6$ the terms are $\dfrac{(-1)^n}{n}$. They alternate and decrease to $0$ in size, so the series converges by the alternating series test. At $x=2$ the terms are $\dfrac1n$, and the harmonic series diverges.
+
+So the interval of convergence is $-6\le x<2$.
+c) At $x=-3$ we have $x+2=-1$, so the approximation is $$1-\frac{1}{4}+\frac{1}{32}-\frac{1}{192}=\dfrac{149}{192}.$$
+
+At this point the series is alternating and its terms $\dfrac{1}{n\cdot4^n}$ decrease to $0$. The error is therefore at most the first omitted term: $$\left\lvert f(-3)-\dfrac{149}{192}\right\rvert\le\frac{1}{4\cdot4^4}=\frac{1}{1024}<\frac{1}{20}.$$
+Thang điểm (được điểm khi | hay mất điểm):
+- a: First two terms correct. | Using $f^{(n)}(-2)$ as the coefficient and forgetting $n!$.
+- a: Third and fourth terms correct. | Adding an alternating sign that is not there.
+- a: General term $\dfrac{(x+2)^n}{n\cdot4^n}$. | Leaving $(n-1)!$ and $n!$ without simplifying them correctly.
+- b: Sets up the ratio of consecutive terms. | Leaving out the limit or the absolute value.
+- b: Finds the open interval $-6<x<2$. | Writing only the radius $4$.
+- b: Tests both endpoints, with the conditions stated, and gives the final interval. | Naming a test without showing that its conditions hold.
+- c: Says that at $x=-3$ the series alternates and its terms decrease to $0$. | Using the bound without these conditions.
+- c: Uses the first omitted term $\dfrac{1}{1024}$. | Using the last term kept, $\dfrac{1}{192}$.
+- c: Concludes with an inequality: $\dfrac{1}{1024}<\dfrac{1}{20}$. | Writing “error $=\dfrac{1}{1024}$”.
+
+HẾT TỆP tuluan-3-en

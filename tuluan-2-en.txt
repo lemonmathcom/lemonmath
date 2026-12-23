@@ -1,0 +1,126 @@
+### [tuluan-graph] An accumulation function from a graph
+Đề: The graph of the continuous function $f$ on the interval $[-3, 7]$ consists of line segments, as shown. Let $g(x)=\displaystyle\int_0^xf(t)\,dt$.
+a) Find $g(1)$, $g'(1)$ and $g''(1)$.
+b) Does $g$ have a relative minimum, a relative maximum, or neither at $x=\dfrac{3}{2}$? Give a reason for your answer.
+c) Find the absolute maximum value of $g$ on $[-3, 7]$. Justify your answer.
+d) Let $h(x)=x\,g(3x)$. Find $h'(1)$.
+Gợi ý: $g'(x)=f(x)$ and $g''(x)=f'(x)$, the slope of the graph shown. Areas below the $x$-axis count as negative.
+Lời giải:
+a) The value $g(1)$ is the signed area between the graph and the $x$-axis from $0$ to $1$: $$g(1)=\int_0^{1}f(t)\,dt=2.$$
+
+$g'(1)=f(1)=1$. The point lies on a segment with slope $-2$, so $g''(1)=f'(1)=-2$.
+b) $g'(x)=f(x)$ changes from positive to negative at $x=\dfrac{3}{2}$. So $g$ has a relative maximum there.
+c) $g'(x)=f(x)=0$ with a sign change at $x=\dfrac{3}{2}$ and $x=5$. Since $g$ is continuous on a closed interval, compare these points with the endpoints:
+
+| $x$ | $-3$ | $\dfrac{3}{2}$ | $5$ | $7$ |
+|---|---|---|---|---|
+| $g(x)$ | $-9$ | $\dfrac{9}{4}$ | $-\dfrac{1}{2}$ | $\dfrac{3}{2}$ |
+
+The absolute maximum value is $\dfrac{9}{4}$, at $x=\dfrac{3}{2}$.
+d) By the product rule and the chain rule, $$h'(x)=g(3x)+x\cdot g'(3x)\cdot3=g(3x)+3x\,f(3x).$$
+
+So $h'(1)=g(3)+3\,f(3)=1+3\cdot(-1)=-2$.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: $g(1)=2$. | Counting area below the axis as positive.
+- a: $g'(1)=f(1)=1$. | Finding the slope of the graph here. That is $g''$.
+- a: $g''(1)=-2$, the slope of the segment. | Reading a value from the graph instead of a slope.
+- b: Answers “relative maximum”. | Reading the high and low points of the graph of $f$ as those of $g$.
+- b: Reason: $g'=f$ changes from positive to negative there. | Writing “the graph changes sign” without naming the function.
+- c: Considers the critical points and both endpoints. | Forgetting the endpoints.
+- c: Answer $\dfrac{9}{4}$ with the comparison shown. | Answering $x=\dfrac{3}{2}$, the place, not the value.
+- d: $h'(x)=g(3x)+3x\,f(3x)$. | Losing the factor $3$ from the chain rule.
+- d: Answer $-2$. | Using $g(1)$ instead of $g(3)$.
+
+### [tuluan-diffeq] Dust settling out of the air
+Đề: After a street is swept, the amount of dust in the air at time $t$ hours is $D(t)$ micrograms per cubic meter, where $\dfrac{dD}{dt}=-\dfrac{1}{4}(D-15)$ and $D(0)=95$. It is known that $D(t)>15$ for all $t\ge0$.
+a) Write an equation for the line tangent to the graph of $D$ at $t=0$. Use it to approximate $D(2)$.
+b) Find $\dfrac{d^2D}{dt^2}$ in terms of $D$. Use it to decide whether the approximation in part a) is an overestimate or an underestimate for $D(2)$. Give a reason for your answer.
+c) Use separation of variables to find $D(t)$.
+Gợi ý: when you differentiate $\dfrac{dD}{dt}$ with respect to $t$, the chain rule brings out another $\dfrac{dD}{dt}$. The known inequality tells you the sign inside the absolute value.
+Lời giải:
+a) At $t=0$ the slope is $$\left.\frac{dD}{dt}\right|_{t=0}=-\frac{1}{4}(95-15)=-20.$$
+
+The tangent line is $y=95-20t$, so $D(2)\approx55$.
+b) Differentiate with respect to $t$: $$\frac{d^2D}{dt^2}=-\frac{1}{4}\cdot\frac{dD}{dt}=\frac{1}{16}(D-15).$$
+
+Because $D>15$, this is positive for all $t$, so the graph of $D$ is concave up. The tangent line lies below the graph, and the approximation is an underestimate.
+c) Separate the variables and integrate: $$\int\frac{dD}{D-15}=\int \left(-\frac{1}{4}\right)dt.$$
+
+This gives $\ln\lvert D-15\rvert=-\dfrac{t}{4}+C$. From $D(0)=95$ we get $C=\ln80$.
+
+Since $D>15$, the absolute value is simply $D-15$. Therefore $$D-15=80e^{-t/4},\qquad D(t)=15+80e^{-t/4}.$$
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Tangent line through $(0, 95)$ with slope $-20$. | Using $95$ as the slope.
+- a: $D(2)\approx55$. | Writing an equals sign for an approximation.
+- b: Second derivative with $\dfrac{dD}{dt}$ replaced: $\dfrac{1}{16}(D-15)$. | Stopping at $-\dfrac{1}{4}$, as if $D$ were the variable.
+- b: “Underestimate”, because the graph of $D$ is concave up. | Giving as reason that $D$ is decreasing.
+- c: Separates the variables. | Without a correct separation, no later point in part c) can be earned.
+- c: Correct antiderivatives on both sides. | Losing the minus sign on the right.
+- c: Constant of integration, added at the moment of integrating. | Adding $C$ after solving for $D$.
+- c: Uses the initial condition $D(0)=95$. | Substituting $t=0$ but not $D=95$.
+- c: $D(t)=15+80e^{-t/4}$. | Leaving the answer as an equation for $\ln$.
+
+### [tuluan-implicit] A tilted ellipse
+Đề: Consider the curve given by the equation $x^2-xy+y^2=27$.
+a) Show that $\dfrac{dy}{dx}=-\dfrac{2x-y}{2y-x}$.
+b) Write an equation for the line tangent to the curve at the point $(3, -3)$.
+c) Find the coordinates of all points on the curve at which the tangent line is vertical.
+d) Find the value of $\dfrac{d^2y}{dx^2}$ at the point $(3, -3)$. Is the curve concave up or concave down there? Give a reason for your answer.
+Gợi ý: $xy$ is a product, so differentiating it gives two terms. A tangent line is vertical where the denominator of $\dfrac{dy}{dx}$ is $0$ and the numerator is not.
+Lời giải:
+a) Differentiate both sides with respect to $x$: $$2x-\left(y+x\frac{dy}{dx}\right)+2y\frac{dy}{dx}=0.$$
+
+Collect the terms with $\dfrac{dy}{dx}$: $(2y-x)\dfrac{dy}{dx}=-(2x-y)$. Dividing by $2y-x$ gives the formula.
+b) At $(3, -3)$ the slope is $-\dfrac{9}{-9}=1$. The tangent line is $y+3=x-3$.
+c) The tangent line is vertical where $2y-x=0$, that is, $x=2y$. Substitute into the equation of the curve: $$4y^2-2y^2+y^2=27,\qquad y^2=9,\qquad y=\pm3.$$
+
+At these points the numerator $2x-y$ is not $0$. So the points are $(6, 3)$ and $(-6, -3)$.
+d) Differentiate the equation from part a) once more: $$2-2\frac{dy}{dx}-x\frac{d^2y}{dx^2}+2\left(\frac{dy}{dx}\right)^2+2y\frac{d^2y}{dx^2}=0.$$
+
+At $(3, -3)$ we have $\dfrac{dy}{dx}=1$, so $2-2+2-9\dfrac{d^2y}{dx^2}=0$ and $\dfrac{d^2y}{dx^2}=\dfrac{2}{9}$.
+
+The second derivative is positive, so the curve is concave up at this point.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Differentiates implicitly, with the product rule on $xy$. | Differentiating $xy$ as $\dfrac{dy}{dx}$ only.
+- a: Shows the steps that isolate $\dfrac{dy}{dx}$. | Jumping to the given answer. In a “show that” question the steps are the answer.
+- b: Tangent line with slope $1$ through $(3, -3)$. | Leaving $x$ and $y$ in the slope.
+- c: Sets the denominator $2y-x$ equal to $0$. | Setting the numerator equal to $0$, which finds horizontal tangents.
+- c: Substitutes into the equation of the curve and gets $y=\pm3$. | Stopping at $x=2y$, which is a line, not points.
+- c: Both points, with matching signs. | Giving only one of the two points.
+- d: Differentiates again and keeps every term with $\dfrac{dy}{dx}$. | Treating $\dfrac{dy}{dx}$ as a constant.
+- d: $\dfrac{d^2y}{dx^2}=\dfrac{2}{9}$. | Forgetting to square $\dfrac{dy}{dx}$ in the term $2\left(\dfrac{dy}{dx}\right)^2$.
+- d: “Concave up”, because the second derivative is positive there. | No reason given.
+
+### [tuluan-mixed] A function known only from a table
+Đề: The function $f$ is increasing and has a continuous derivative. Selected values of $f$ and $f'$ are given in the table.
+
+| $x$ | $1$ | $2$ | $3$ | $9$ |
+|---|---|---|---|---|
+| $f(x)$ | $0$ | $3$ | $4$ | $6$ |
+| $f'(x)$ | $7$ | $2$ | $4$ | $3$ |
+a) Let $h(x)=f\left(x^2\right)$. Find $h'(3)$.
+b) Let $g$ be the inverse function of $f$. Write an equation for the line tangent to the graph of $g$ at $x=3$.
+c) Evaluate $\displaystyle\int_1^{3}x\,f'\left(x^2\right)dx$.
+d) Find $\displaystyle\lim_{x\to3}\frac{f(x)-4}{x^2-9}$. Show the work that leads to your answer.
+Gợi ý: the derivative of $f\left(x^2\right)$ is $f'\left(x^2\right)\cdot2x$. If $f(p)=v$, then $g(v)=p$ and $g'(v)=\dfrac{1}{f'(p)}$. L'Hospital's rule needs a form such as $\dfrac00$, and you must show it.
+Lời giải:
+a) By the chain rule, $h'(x)=f'\left(x^2\right)\cdot2x$. So $$h'(3)=f'(9)\cdot6=3\cdot6=18.$$
+b) From the table, $f(2)=3$, so $g(3)=2$. The slope is $$g'(3)=\frac{1}{f'(g(3))}=\frac{1}{f'(2)}=\dfrac{1}{2}.$$
+
+The tangent line is $y=2+\dfrac{1}{2}(x-3)$.
+c) Let $u=x^2$, so $du=2x\,dx$. The limits become $1$ and $9$: $$\int_1^{3}x\,f'\left(x^2\right)dx=\frac12\int_1^{9}f'(u)\,du=\frac12\big(f(9)-f(1)\big)=3.$$
+d) $f$ is differentiable, so it is continuous and $\displaystyle\lim_{x\to3}\big(f(x)-4\big)=4-4=0$. Also $\displaystyle\lim_{x\to3}\left(x^2-9\right)=0$.
+
+The form is $\dfrac00$, so L'Hospital's rule applies: $$\lim_{x\to3}\frac{f(x)-4}{x^2-9}=\lim_{x\to3}\frac{f'(x)}{2x}=\frac{f'(3)}{6}=\dfrac{2}{3}.$$
+Thang điểm (được điểm khi | hay mất điểm):
+- a: $h'(x)=f'\left(x^2\right)\cdot2x$. | Forgetting the factor $2x$.
+- a: Answer $18$. | Using $f'(3)$ instead of $f'(9)$.
+- b: $g'(3)=\dfrac{1}{2}$. | Giving $f'(2)$ without the reciprocal.
+- b: Tangent line through $(3, 2)$. | Swapping the coordinates: the point $(2, 3)$ is on the graph of $f$, not of $g$.
+- c: Substitution with the factor $\dfrac12$ and an antiderivative in terms of $f$. | Forgetting to change the limits.
+- c: Answer $3$. | Using $f'$ values from the table instead of $f$ values.
+- d: Shows that the numerator and the denominator both approach $0$. | Writing “$=\dfrac00$”. State the two limits separately.
+- d: Applies the rule: $\dfrac{f'(x)}{2x}$. | Using the quotient rule instead.
+- d: Answer $\dfrac{2}{3}$. | Dropping the limit sign too early.
+
+HẾT TỆP tuluan-2-en

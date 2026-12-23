@@ -1,0 +1,291 @@
+### [lim-cancel] Unit 1
+Tên dạng: Giới hạn bằng cách rút gọn
+Đề: Giới hạn $\displaystyle\lim_{x\to-3}\dfrac{x^2-x-12}{x+3}$ bằng bao nhiêu?
+Đúng: $-7$
+Sai: $1$ → Phân tích tử sai dấu: $x+4$.
+Sai: $0$ → Thấy tử bằng $0$ rồi dừng lại.
+Sai: không tồn tại → Coi $\dfrac00$ là không tồn tại, chưa rút gọn.
+Lời giải: Tử phân tích thành $(x+3)(x-4)$. Với $x\ne-3$, phân thức bằng $x-4$ và tiến tới $-3-4=-7$.
+
+### [lim-infinity] Unit 1
+Tên dạng: Giới hạn tại vô cực
+Đề: Giới hạn $\displaystyle\lim_{x\to\infty}\dfrac{3x^2+7x}{6-9x^2}$ bằng bao nhiêu?
+Đúng: $-\dfrac{1}{3}$
+Sai: $0$ → Dùng quy tắc bậc mẫu lớn hơn. Ở đây hai bậc bằng nhau.
+Sai: $\dfrac{1}{3}$ → Bỏ rơi dấu trừ trước $9x^2$.
+Sai: $\dfrac{1}{2}$ → Lấy hằng số ở mẫu thay cho hệ số bậc cao nhất.
+Lời giải: Tử và mẫu cùng bậc, nên giới hạn là tỉ số hai hệ số bậc cao nhất: $\dfrac{3}{-9}=-\dfrac{1}{3}$.
+
+### [lim-conjugate] Unit 1
+Tên dạng: Giới hạn có căn
+Đề: Giới hạn $\displaystyle\lim_{x\to0}\dfrac{\sqrt{6x+16}-4}{x}$ bằng bao nhiêu?
+Đúng: $\dfrac{3}{4}$
+Sai: $\dfrac{1}{8}$ → Quên thừa số $6$ còn lại ở tử.
+Sai: $\dfrac{3}{2}$ → Lượng liên hợp tiến tới $4+4$ chứ không phải $4$.
+Sai: không tồn tại → Dừng lại ở dạng $\dfrac00$.
+Lời giải: Nhân cả tử và mẫu với $\sqrt{6x+16}+4$. Tử thành $6x$ và $x$ được rút gọn: $\dfrac{6}{\sqrt{6x+16}+4}\to\dfrac{6}{8}=\dfrac{3}{4}$.
+
+### [lim-sine] Unit 1
+Tên dạng: Giới hạn có $\sin$
+Đề: Giới hạn $\displaystyle\lim_{x\to0}\dfrac{\sin(2x)}{7x}$ bằng bao nhiêu?
+Đúng: $\dfrac{2}{7}$
+Sai: $0$ → Chỉ nhìn $\sin0=0$.
+Sai: $\dfrac{7}{2}$ → Viết ngược tỉ số.
+Sai: $1$ → Dùng $\dfrac{\sin u}{u}\to1$ dù mẫu chưa phải $u=2x$.
+Lời giải: Viết phân thức thành $\dfrac{2}{7}\cdot\dfrac{\sin(2x)}{2x}$. Thừa số thứ hai tiến tới $1$, nên giới hạn bằng $\dfrac{2}{7}$.
+
+### [lim-cosine] Unit 1
+Tên dạng: Giới hạn có $1-\cos$
+Đề: Giới hạn $\displaystyle\lim_{x\to0}\dfrac{1-\cos(3x)}{x^2}$ bằng bao nhiêu?
+Đúng: $\dfrac{9}{2}$
+Sai: $\dfrac{3}{2}$ → Quên bình phương số $3$.
+Sai: $9$ → Rơi mất $\dfrac12$ trong $\dfrac{1-\cos u}{u^2}\to\dfrac12$.
+Sai: $0$ → Nhớ $\dfrac{1-\cos u}{u}\to0$, trong khi mẫu ở đây là $x^2$.
+Lời giải: Dùng $\dfrac{1-\cos u}{u^2}\to\dfrac12$ với $u=3x$, khi đó $u^2=9x^2$. Giới hạn bằng $\dfrac12\cdot9=\dfrac{9}{2}$. Dùng quy tắc L'Hospital hai lần cũng ra kết quả này.
+
+### [cont-constant] Unit 1
+Tên dạng: Hằng số để hàm số liên tục
+Đề: Cho $f(x)=\begin{cases}x^2-5, & x<-4\\ kx-5, & x\ge-4\end{cases}$ Với giá trị nào của $k$ thì $f$ liên tục tại $x=-4$?
+Đúng: $-4$
+Sai: $-\dfrac{11}{4}$ → Bỏ quên $-5$.
+Sai: $-\dfrac{3}{2}$ → Chuyển vế $-5$ mà quên đổi dấu.
+Sai: $-8$ → Cho hai hệ số góc bằng nhau. Liên tục chỉ cần hai giá trị bằng nhau.
+Lời giải: Giới hạn trái bằng $(-4)^2-5=11$, còn $f(-4)=-4k-5$. Cho hai số bằng nhau ta được $-4k=16$, tức $k=-4$.
+
+### [lim-one-sided] Unit 1
+Tên dạng: Giới hạn một bên có giá trị tuyệt đối
+Đề: Giới hạn $\displaystyle\lim_{x\to6^-}\dfrac{|x-6|}{x^2-36}$ bằng bao nhiêu?
+Đúng: $-\dfrac{1}{12}$
+Sai: $0$ → Chỉ nhìn vào tử.
+Sai: $\dfrac{1}{12}$ → Lấy sai dấu của $x-6$ ở phía này.
+Sai: không tồn tại → Điều đó đúng với giới hạn hai phía. Ở đây chỉ xét một phía.
+Lời giải: Với $x<6$ ta có $|x-6|=-(x-6)$. Rút gọn $x-6$, phân thức còn $\dfrac{-1}{x+6}$ và tiến tới $-\dfrac{1}{12}$.
+
+### [asymptote-hole] Unit 1
+Tên dạng: Tiệm cận đứng hay điểm khuyết
+Đề: Đồ thị hàm số $f(x)=\dfrac{x^2-8x+15}{x^2-2x-3}$ có những tiệm cận đứng nào?
+Đúng: chỉ $x=-1$
+Sai: $x=3$ và $x=-1$ → Lấy mọi nghiệm của mẫu. Tại $x=3$ thừa số được rút gọn nên đồ thị chỉ có điểm khuyết.
+Sai: chỉ $x=5$ → Đó là nghiệm của tử, tức nơi đồ thị cắt trục hoành.
+Sai: chỉ $x=3$ → Nhầm điểm khuyết với tiệm cận.
+Lời giải: Phân tích: $f(x)=\dfrac{(x-3)(x-5)}{(x-3)(x+1)}$. Thừa số $x-3$ được rút gọn nên $x=3$ là điểm khuyết. Gần $x=-1$, mẫu tiến tới $0$ còn tử thì không, nên $x=-1$ là tiệm cận đứng duy nhất.
+
+### [lim-minus-infinity] Unit 1
+Tên dạng: Căn thức khi $x\to-\infty$
+Đề: Giới hạn $\displaystyle\lim_{x\to-\infty}\dfrac{\sqrt{16x^2+3x}}{3x+3}$ bằng bao nhiêu?
+Đúng: $-\dfrac{4}{3}$
+Sai: $\dfrac{4}{3}$ → Dùng $\sqrt{x^2}=x$. Khi $x$ âm thì $\sqrt{x^2}=-x$.
+Sai: $0$ → Coi căn thức có bậc thấp hơn $x$.
+Sai: $-\dfrac{16}{3}$ → Quên khai căn số $16$.
+Lời giải: Với $x<0$, $\sqrt{16x^2+3x}=-x\sqrt{16+\dfrac{3}{x}}$. Chia cả tử và mẫu cho $x$ ta được $\dfrac{-\sqrt{16+\frac{3}{x}}}{3+\frac{3}{x}}\to-\dfrac{4}{3}$.
+
+### [ivt-count] Unit 1
+Tên dạng: Số nghiệm ít nhất đọc từ bảng
+Đề: Hàm số $f$ liên tục trên $[0; 13]$. Bảng sau cho một số giá trị của $f$.
+
+| $x$ | $0$ | $2$ | $5$ | $8$ | $11$ | $13$ |
+|---|---|---|---|---|---|---|
+| $f(x)$ | $8$ | $7$ | $9$ | $0$ | $0$ | $9$ |
+
+Phương trình $f(x)=5$ có ít nhất bao nhiêu nghiệm trên $[0; 13]$?
+Đúng: $2$
+Sai: $3$ → Đếm cả khoảng có hai đầu mút nằm cùng một phía.
+Sai: $0$ → Kết luận không có vì $5$ không xuất hiện trong bảng. Định lí giá trị trung gian vẫn bảo đảm có nghiệm.
+Sai: $1$ → Bỏ sót một khoảng mà giá trị của hàm đi qua số cần tìm.
+Lời giải: Vì $f$ liên tục, định lí giá trị trung gian cho một nghiệm mỗi khi hai giá trị kề nhau nằm về hai phía của $5$. Điều đó xảy ra trên các khoảng $(5; 8)$, $(11; 13)$: ít nhất $2$ nghiệm.
+
+### [squeeze] Unit 1
+Tên dạng: Định lí kẹp
+Đề: Hàm số $g$ thoả mãn $-1-2(x-4)^2\le g(x)\le-1+(x-4)^2$ với mọi $x\ne4$. Giới hạn $\displaystyle\lim_{x\to4}g(x)$ bằng bao nhiêu?
+Đúng: $-1$
+Sai: $0$ → Chỉ nhìn $(x-4)^2\to0$.
+Sai: chưa xác định được → Không cần công thức của $g$. Hai biên gặp nhau tại $x=4$.
+Sai: $4$ → Trả lời bằng số mà $x$ tiến tới, không phải số mà $g(x)$ tiến tới.
+Lời giải: Khi $x\to4$, cả hai biên đều tiến tới $-1$. Theo định lí kẹp, $g(x)$ cũng tiến tới $-1$.
+
+### [derivative-limit] Unit 2
+Tên dạng: Giới hạn chính là đạo hàm
+Đề: Giới hạn $\displaystyle\lim_{h\to0}\frac{2(2+h)^5-64}{h}$ bằng bao nhiêu?
+Đúng: $160$
+Sai: $64$ → Trả lời bằng $f(2)$, giá trị của hàm số chứ không phải của đạo hàm.
+Sai: $0$ → Chỉ thay $h=0$ vào tử.
+Sai: $32$ → Quên thừa số $5$ trong quy tắc luỹ thừa.
+Lời giải: Đây là định nghĩa của $f'(2)$ với $f(x)=2x^5$. Vì $f'(x)=10x^4$ nên giới hạn bằng $10\cdot2^4=160$.
+
+### [power-rule] Unit 2
+Tên dạng: Luỹ thừa, nghịch đảo và căn
+Đề: Cho $f(x)=5x^3-\dfrac{3}{x}+6\sqrt x$. Giá trị $f'(1)$ bằng bao nhiêu?
+Đúng: $21$
+Sai: $15$ → Sai dấu: đạo hàm của $-\dfrac{3}{x}$ là $+\dfrac{3}{x^2}$.
+Sai: $24$ → Quên $\dfrac12$ trong đạo hàm của $\sqrt x$.
+Sai: $8$ → Đó là $f(1)$.
+Lời giải: $f'(x)=15x^2+\dfrac{3}{x^2}+\dfrac{3}{\sqrt x}$, nên $f'(1)=15+3+3=21$.
+
+### [product-table] Unit 2
+Tên dạng: Quy tắc tích đọc từ bảng
+Đề: Cho một số giá trị của hai hàm khả vi $f$ và $g$.
+
+| $x$ | $f(x)$ | $f'(x)$ | $g(x)$ | $g'(x)$ |
+|---|---|---|---|---|
+| $3$ | $3$ | $-1$ | $-5$ | $6$ |
+
+Nếu $h(x)=f(x)g(x)$ thì $h'(3)$ bằng bao nhiêu?
+Đúng: $23$
+Sai: $-13$ → Lấy dấu trừ của quy tắc thương.
+Sai: $-6$ → Nhân hai đạo hàm với nhau.
+Sai: $-21$ → Ghép giá trị với giá trị, đạo hàm với đạo hàm.
+Lời giải: $h'(3)=f'(3)g(3)+f(3)g'(3)=(-1)\cdot(-5)+3\cdot6=23$.
+
+### [quotient-table] Unit 2
+Tên dạng: Quy tắc thương đọc từ bảng
+Đề: Cho một số giá trị của hai hàm khả vi $f$ và $g$.
+
+| $x$ | $f(x)$ | $f'(x)$ | $g(x)$ | $g'(x)$ |
+|---|---|---|---|---|
+| $2$ | $6$ | $1$ | $-2$ | $3$ |
+
+Nếu $h(x)=\dfrac{f(x)}{g(x)}$ thì $h'(2)$ bằng bao nhiêu?
+Đúng: $-5$
+Sai: $\dfrac{1}{3}$ → Chia hai đạo hàm cho nhau.
+Sai: $10$ → Quên bình phương mẫu.
+Sai: $5$ → Trừ ngược thứ tự ở tử.
+Lời giải: $h'(2)=\dfrac{f'(2)g(2)-f(2)g'(2)}{g(2)^2}=\dfrac{1\cdot(-2)-6\cdot3}{(-2)^2}=-5$.
+
+### [tangent-line] Unit 2
+Tên dạng: Phương trình tiếp tuyến
+Đề: Phương trình tiếp tuyến của đồ thị $y=x^3-2x$ tại $x=3$ là phương trình nào?
+Đúng: $y=25x-54$
+Sai: $y=25x-75$ → Quên cộng $f(3)=21$.
+Sai: $y=25x+21$ → Lấy tung độ tiếp điểm làm tung độ gốc.
+Sai: $y=21x-42$ → Lấy $f(3)$ làm hệ số góc thay cho $f'(3)$.
+Lời giải: $f(3)=21$ và $f'(x)=3x^2-2$ nên $f'(3)=25$. Tiếp tuyến là $y=25(x-3)+21$, tức $y=25x-54$.
+
+### [horizontal-tangent] Unit 2
+Tên dạng: Nơi tiếp tuyến nằm ngang
+Đề: Đồ thị $y=x^3-27x+5$ có tiếp tuyến nằm ngang tại những giá trị $x$ nào?
+Đúng: $x=-3$ và $x=3$
+Sai: chỉ $x=3$ → Bỏ mất nghiệm âm của phương trình bậc hai.
+Sai: $x=-27$ và $x=27$ → Quên chia cho $3$ rồi khai căn.
+Sai: chỉ $x=0$ → Đó là nơi $y''=0$.
+Lời giải: $y'=3x^2-27=3(x-3)(x+3)$, bằng $0$ tại $x=\pm3$.
+
+### [differentiable-pieces] Unit 2
+Tên dạng: Tìm hằng số để hàm khả vi
+Đề: Cho $f(x)=\begin{cases}4x^2+4x, & x\le1\\ mx+b, & x>1\end{cases}$ Nếu $f$ khả vi tại $x=1$ thì $b$ bằng bao nhiêu?
+Đúng: $-4$
+Sai: $12$ → Đó là $m$.
+Sai: $4$ → Rơi dấu trừ khi tìm $b$.
+Sai: $8$ → Đó là giá trị chung $f(1)$, không phải tung độ gốc $b$.
+Lời giải: Hai hệ số góc bằng nhau: $m=2\cdot4\cdot1+4=12$. Hai giá trị bằng nhau: $12\cdot1+b=8$. Vậy $b=8-12=-4$.
+
+### [exp-product] Unit 2
+Tên dạng: Tích có $e^{kx}$
+Đề: Cho $f(x)=x^4e^{2x}$. Giá trị $f'(1)$ bằng bao nhiêu?
+Đúng: $6e^{2}$
+Sai: $8e^{2}$ → Nhân hai đạo hàm với nhau.
+Sai: $4e^{2}$ → Chỉ lấy đạo hàm của $x^4$.
+Sai: $5e^{2}$ → Quên thừa số $2$ của số mũ.
+Lời giải: $f'(x)=4x^3e^{2x}+2x^4e^{2x}$, nên $f'(1)=(4+2)e^{2}=6e^{2}$.
+
+### [tan-derivative] Unit 2
+Tên dạng: Đạo hàm của $\tan x$
+Đề: Cho $f(x)=2\tan x-4x$. Giá trị $f'\left(\dfrac{\pi}{4}\right)$ bằng bao nhiêu?
+Đúng: $0$
+Sai: $-2$ → Dùng $\sec^2\dfrac{\pi}{4}=1$. Giá trị đúng là $2$.
+Sai: $4$ → Quên đạo hàm của số hạng chứa $x$.
+Sai: $-3$ → Dùng $\cos^2$ thay cho $\sec^2$.
+Lời giải: $f'(x)=2\sec^2x-4$, trong đó $\sec^2x=\dfrac{1}{\cos^2x}$ và $\sec^2\dfrac{\pi}{4}=2$. Vậy $f'\left(\dfrac{\pi}{4}\right)=4-4=0$.
+
+### [rate-from-table] Unit 2
+Tên dạng: Ước lượng đạo hàm từ bảng
+Đề: Bảng cho một số giá trị của hàm khả vi $f$.
+
+| $t$ | $0$ | $2$ | $7$ | $11$ | $13$ |
+|---|---|---|---|---|---|
+| $f(t)$ | $20$ | $9$ | $-1$ | $0$ | $-4$ |
+
+Dựa vào bảng, ước lượng tốt nhất cho $f'(4)$ là bao nhiêu?
+Đúng: $-2$
+Sai: $-10$ → Mới tính độ thay đổi của $f$, chưa chia cho độ thay đổi của $t$.
+Sai: $-\dfrac{1}{2}$ → Viết ngược tỉ số.
+Sai: $-\dfrac{24}{13}$ → Dùng cả bảng thay vì hai giá trị gần nhất.
+Lời giải: Số $4$ nằm giữa $2$ và $7$, nên $f'(4)\approx\dfrac{f(7)-f(2)}{7-2}=\dfrac{-1-9}{5}=-2$.
+
+### [numeric-derivative] Unit 2
+Tên dạng: Đạo hàm bằng máy tính
+Đề: Cho $f(x)=\sqrt{x+4}\,\cos(x^2)$. Giá trị $f'(2{,}0)$ gần bằng số nào?
+Đúng: $7{,}282$
+Sai: $-1{,}601$ → Đó là $f(2{,}0)$, giá trị của hàm số.
+Sai: $0{,}192$ → Máy tính đang để chế độ độ.
+Sai: $-7{,}282$ → Chép sai dấu của kết quả.
+Lời giải: Nhập $f$ rồi tính đạo hàm tại $x=2{,}0$ ở chế độ radian: $f'(2{,}0)\approx7{,}282$.
+
+### [average-equals-instant] Unit 2
+Tên dạng: Tốc độ tức thời bằng tốc độ trung bình
+Đề: Cho $f(x)=e^{x/2}$. Tại giá trị $x$ nào trong $(0; 4)$, tốc độ thay đổi tức thời của $f$ bằng tốc độ thay đổi trung bình trên $[0; 4]$?
+Đúng: $2{,}323$
+Sai: $2{,}000$ → Lấy trung điểm. Cách đó chỉ đúng với hàm bậc hai.
+Sai: $0{,}937$ → Giải $f(x)=1{,}597$ thay vì $f'(x)=1{,}597$.
+Sai: $1{,}597$ → Đó chính là tốc độ trung bình.
+Lời giải: Tốc độ trung bình là $\dfrac{f(4)-f(0)}{4}\approx1{,}597$. Giải $f'(x)=\dfrac{1}{2}e^{x/2}=1{,}597\ldots$ với giá trị chưa làm tròn: $x\approx2{,}323$.
+
+### [chain-power] Unit 3
+Tên dạng: Hàm hợp dạng luỹ thừa
+Đề: Cho $f(x)=(4x^2-3)^5$. Giá trị $f'(1)$ bằng bao nhiêu?
+Đúng: $40$
+Sai: $8$ → Quên thừa số $5$ đứng trước.
+Sai: $5$ → Quên nhân đạo hàm của hàm bên trong.
+Sai: $20$ → Lấy $4$ làm đạo hàm của $4x^2$.
+Lời giải: $f'(x)=5(4x^2-3)^4\cdot8x$. Tại $x=1$, hàm bên trong bằng $1$, nên $f'(1)=5\cdot1^4\cdot8=40$.
+
+### [chain-table] Unit 3
+Tên dạng: Hàm hợp đọc từ bảng
+Đề: Cho một số giá trị của hai hàm khả vi $f$ và $g$.
+
+| $x$ | $f(x)$ | $f'(x)$ | $g(x)$ | $g'(x)$ |
+|---|---|---|---|---|
+| $3$ | $6$ | $-4$ | $6$ | $-2$ |
+| $6$ | $4$ | $-1$ | $-2$ | $-3$ |
+
+Nếu $h(x)=f(g(x))$ thì $h'(3)$ bằng bao nhiêu?
+Đúng: $2$
+Sai: $-1$ → Quên nhân đạo hàm của hàm bên trong.
+Sai: $-8$ → Dùng $f(6)$ thay cho $f'(6)$.
+Sai: $8$ → Tính $f'$ tại $3$ thay vì tại $g(3)=6$.
+Lời giải: $h'(3)=f'(g(3))\cdot g'(3)=f'(6)\cdot g'(3)=(-1)\cdot(-2)=2$.
+
+### [chain-log] Unit 3
+Tên dạng: Đạo hàm của lôgarit
+Đề: Cho $f(x)=\ln(x^2+8)$. Giá trị $f'(3)$ bằng bao nhiêu?
+Đúng: $\dfrac{6}{17}$
+Sai: $6$ → Chỉ lấy đạo hàm của $x^2+8$.
+Sai: $-\dfrac{6}{289}$ → Lấy đạo hàm của $\dfrac{1}{x^2+8}$ thay cho lôgarit.
+Sai: $\dfrac{1}{17}$ → Quên nhân đạo hàm của hàm bên trong.
+Lời giải: $f'(x)=\dfrac{2x}{x^2+8}$, nên $f'(3)=\dfrac{6}{17}$.
+
+### [implicit-slope] Unit 3
+Tên dạng: Hệ số góc trên đường cong ẩn
+Đề: Hệ số góc của tiếp tuyến với đường cong $x^2-xy+y^2=21$ tại điểm $(4; -1)$ bằng bao nhiêu?
+Đúng: $\dfrac{3}{2}$
+Sai: $\dfrac{9}{2}$ → Khi lấy đạo hàm $xy$, quên phần $x\dfrac{dy}{dx}$.
+Sai: $-\dfrac{3}{2}$ → Sai dấu khi chuyển vế.
+Sai: $4$ → Bỏ qua số hạng chứa $xy$.
+Lời giải: Lấy đạo hàm hai vế: $2x-1\left(y+x\dfrac{dy}{dx}\right)+2y\dfrac{dy}{dx}=0$. Tại $(4; -1)$: $9-6\dfrac{dy}{dx}=0$, nên $\dfrac{dy}{dx}=\dfrac{3}{2}$.
+
+### [inverse-table] Unit 3
+Tên dạng: Đạo hàm hàm ngược đọc từ bảng
+Đề: Hàm số $f$ khả vi và đồng biến. Bảng cho một số giá trị.
+
+| $x$ | $f(x)$ | $f'(x)$ |
+|---|---|---|
+| $1$ | $4$ | $8$ |
+| $4$ | $5$ | $4$ |
+
+Nếu $g=f^{-1}$ thì $g'(4)$ bằng bao nhiêu?
+Đúng: $\dfrac{1}{8}$
+Sai: $8$ → Quên lấy nghịch đảo.
+Sai: $\dfrac{1}{4}$ → Dùng $f'(4)$. Công thức cần $f'(g(4))=f'(1)$.
+Sai: $-\dfrac{1}{8}$ → Thêm dấu trừ. Dấu ấy thuộc về hai đường thẳng vuông góc.
+Lời giải: $f(1)=4$ nên $g(4)=1$. Khi đó $g'(4)=\dfrac{1}{f'(g(4))}=\dfrac{1}{f'(1)}=\dfrac{1}{8}$.
+
+HẾT TỆP tracnghiem-1-vi: 28 câu

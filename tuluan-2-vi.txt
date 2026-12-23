@@ -1,0 +1,126 @@
+### [tuluan-graph] Hàm tích luỹ đọc từ đồ thị
+Đề: Đồ thị của hàm liên tục $f$ trên đoạn $[-3; 7]$ gồm các đoạn thẳng như hình vẽ. Đặt $g(x)=\displaystyle\int_0^xf(t)\,dt$.
+a) Tìm $g(1)$, $g'(1)$ và $g''(1)$.
+b) Tại $x=\dfrac{3}{2}$, hàm $g$ đạt cực tiểu, cực đại hay không đạt cực trị? Giải thích.
+c) Tìm giá trị lớn nhất của $g$ trên $[-3; 7]$. Giải thích.
+d) Đặt $h(x)=x\,g(3x)$. Tìm $h'(1)$.
+Gợi ý: $g'(x)=f(x)$ và $g''(x)=f'(x)$, tức hệ số góc của đồ thị đã cho. Phần diện tích nằm dưới trục $x$ mang dấu âm.
+Lời giải:
+a) Giá trị $g(1)$ là diện tích có dấu giữa đồ thị và trục $x$ từ $0$ đến $1$: $$g(1)=\int_0^{1}f(t)\,dt=2.$$
+
+$g'(1)=f(1)=1$. Điểm này nằm trên đoạn thẳng có hệ số góc $-2$, nên $g''(1)=f'(1)=-2$.
+b) $g'(x)=f(x)$ đổi từ dương sang âm tại $x=\dfrac{3}{2}$. Vậy $g$ đạt cực đại tại đó.
+c) $g'(x)=f(x)=0$ và đổi dấu tại $x=\dfrac{3}{2}$ và $x=5$. Vì $g$ liên tục trên một đoạn, ta so sánh các điểm này với hai đầu mút:
+
+| $x$ | $-3$ | $\dfrac{3}{2}$ | $5$ | $7$ |
+|---|---|---|---|---|
+| $g(x)$ | $-9$ | $\dfrac{9}{4}$ | $-\dfrac{1}{2}$ | $\dfrac{3}{2}$ |
+
+Giá trị lớn nhất là $\dfrac{9}{4}$, đạt tại $x=\dfrac{3}{2}$.
+d) Theo quy tắc tích và đạo hàm hàm hợp, $$h'(x)=g(3x)+x\cdot g'(3x)\cdot3=g(3x)+3x\,f(3x).$$
+
+Vậy $h'(1)=g(3)+3\,f(3)=1+3\cdot(-1)=-2$.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: $g(1)=2$. | Tính phần diện tích dưới trục là dương.
+- a: $g'(1)=f(1)=1$. | Lấy hệ số góc của đồ thị ở bước này. Đó là $g''$.
+- a: $g''(1)=-2$, hệ số góc của đoạn thẳng. | Đọc tung độ thay vì hệ số góc.
+- b: Trả lời “cực đại”. | Lấy điểm cao, điểm thấp của đồ thị $f$ làm cực trị của $g$.
+- b: Lí do: $g'=f$ đổi từ dương sang âm tại đó. | Viết “đồ thị đổi dấu” mà không nêu tên hàm.
+- c: Xét các điểm tới hạn và cả hai đầu mút. | Quên hai đầu mút.
+- c: Đáp số $\dfrac{9}{4}$ kèm phép so sánh. | Trả lời $x=\dfrac{3}{2}$, tức là vị trí chứ không phải giá trị.
+- d: $h'(x)=g(3x)+3x\,f(3x)$. | Rơi mất thừa số $3$ của hàm hợp.
+- d: Đáp số $-2$. | Dùng $g(1)$ thay cho $g(3)$.
+
+### [tuluan-diffeq] Bụi lắng dần trong không khí
+Đề: Sau khi quét đường, lượng bụi trong không khí lúc $t$ giờ là $D(t)$ microgam mỗi mét khối, trong đó $\dfrac{dD}{dt}=-\dfrac{1}{4}(D-15)$ và $D(0)=95$. Biết rằng $D(t)>15$ với mọi $t\ge0$.
+a) Viết phương trình tiếp tuyến của đồ thị $D$ tại $t=0$. Dùng tiếp tuyến để tính gần đúng $D(2)$.
+b) Tìm $\dfrac{d^2D}{dt^2}$ theo $D$. Từ đó cho biết kết quả ở ý a) lớn hơn hay nhỏ hơn $D(2)$. Giải thích.
+c) Dùng phương pháp tách biến để tìm $D(t)$.
+Gợi ý: khi lấy đạo hàm $\dfrac{dD}{dt}$ theo $t$, đạo hàm hàm hợp cho thêm một thừa số $\dfrac{dD}{dt}$. Bất đẳng thức đã biết cho ta dấu của biểu thức trong giá trị tuyệt đối.
+Lời giải:
+a) Tại $t=0$, hệ số góc là $$\left.\frac{dD}{dt}\right|_{t=0}=-\frac{1}{4}(95-15)=-20.$$
+
+Tiếp tuyến là $y=95-20t$, nên $D(2)\approx55$.
+b) Lấy đạo hàm theo $t$: $$\frac{d^2D}{dt^2}=-\frac{1}{4}\cdot\frac{dD}{dt}=\frac{1}{16}(D-15).$$
+
+Vì $D>15$ nên giá trị này dương với mọi $t$, tức đồ thị $D$ lõm lên. Tiếp tuyến nằm dưới đồ thị, nên kết quả ở ý a) nhỏ hơn $D(2)$.
+c) Tách biến rồi lấy nguyên hàm hai vế: $$\int\frac{dD}{D-15}=\int \left(-\frac{1}{4}\right)dt.$$
+
+Ta được $\ln\lvert D-15\rvert=-\dfrac{t}{4}+C$. Từ $D(0)=95$ suy ra $C=\ln80$.
+
+Vì $D>15$ nên giá trị tuyệt đối chính là $D-15$. Do đó $$D-15=80e^{-t/4},\qquad D(t)=15+80e^{-t/4}.$$
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Tiếp tuyến qua $(0; 95)$ với hệ số góc $-20$. | Lấy $95$ làm hệ số góc.
+- a: $D(2)\approx55$. | Dùng dấu bằng cho một giá trị gần đúng.
+- b: Đạo hàm cấp hai, đã thay $\dfrac{dD}{dt}$: $\dfrac{1}{16}(D-15)$. | Dừng ở $-\dfrac{1}{4}$, coi $D$ là biến số.
+- b: “Nhỏ hơn”, vì đồ thị $D$ lõm lên. | Nêu lí do $D$ nghịch biến.
+- c: Tách đúng hai biến. | Nếu tách sai, các điểm còn lại của ý c) cũng không được tính.
+- c: Nguyên hàm đúng ở cả hai vế. | Rơi dấu trừ ở vế phải.
+- c: Có hằng số tích phân ngay khi lấy nguyên hàm. | Thêm $C$ sau khi đã giải ra $D$.
+- c: Dùng điều kiện ban đầu $D(0)=95$. | Thay $t=0$ mà quên thay $D=95$.
+- c: $D(t)=15+80e^{-t/4}$. | Để đáp số ở dạng phương trình chứa $\ln$.
+
+### [tuluan-implicit] Một đường elip nằm nghiêng
+Đề: Xét đường cong cho bởi phương trình $x^2-xy+y^2=27$.
+a) Chứng minh rằng $\dfrac{dy}{dx}=-\dfrac{2x-y}{2y-x}$.
+b) Viết phương trình tiếp tuyến của đường cong tại điểm $(3; -3)$.
+c) Tìm toạ độ mọi điểm trên đường cong mà tiếp tuyến thẳng đứng.
+d) Tính $\dfrac{d^2y}{dx^2}$ tại điểm $(3; -3)$. Tại đó đường cong lõm lên hay lõm xuống? Giải thích.
+Gợi ý: $xy$ là một tích, nên lấy đạo hàm được hai số hạng. Tiếp tuyến thẳng đứng tại nơi mẫu của $\dfrac{dy}{dx}$ bằng $0$ còn tử khác $0$.
+Lời giải:
+a) Lấy đạo hàm hai vế theo $x$: $$2x-\left(y+x\frac{dy}{dx}\right)+2y\frac{dy}{dx}=0.$$
+
+Gom các số hạng chứa $\dfrac{dy}{dx}$: $(2y-x)\dfrac{dy}{dx}=-(2x-y)$. Chia hai vế cho $2y-x$ ta được điều cần chứng minh.
+b) Tại $(3; -3)$, hệ số góc là $-\dfrac{9}{-9}=1$. Tiếp tuyến là $y+3=x-3$.
+c) Tiếp tuyến thẳng đứng khi $2y-x=0$, tức $x=2y$. Thay vào phương trình đường cong: $$4y^2-2y^2+y^2=27,\qquad y^2=9,\qquad y=\pm3.$$
+
+Tại hai điểm này, tử $2x-y$ khác $0$. Vậy các điểm cần tìm là $(6; 3)$ và $(-6; -3)$.
+d) Lấy đạo hàm thêm một lần nữa từ đẳng thức ở ý a): $$2-2\frac{dy}{dx}-x\frac{d^2y}{dx^2}+2\left(\frac{dy}{dx}\right)^2+2y\frac{d^2y}{dx^2}=0.$$
+
+Tại $(3; -3)$ ta có $\dfrac{dy}{dx}=1$, nên $2-2+2-9\dfrac{d^2y}{dx^2}=0$ và $\dfrac{d^2y}{dx^2}=\dfrac{2}{9}$.
+
+Đạo hàm cấp hai dương, nên tại điểm này đường cong lõm lên.
+Thang điểm (được điểm khi | hay mất điểm):
+- a: Lấy đạo hàm ẩn, dùng quy tắc tích cho $xy$. | Lấy đạo hàm của $xy$ chỉ ra $\dfrac{dy}{dx}$.
+- a: Trình bày các bước rút ra $\dfrac{dy}{dx}$. | Nhảy thẳng tới kết quả đã cho. Với câu “chứng minh”, các bước chính là câu trả lời.
+- b: Tiếp tuyến có hệ số góc $1$ qua $(3; -3)$. | Để nguyên $x$ và $y$ trong hệ số góc.
+- c: Cho mẫu $2y-x$ bằng $0$. | Cho tử bằng $0$, tức là tìm tiếp tuyến nằm ngang.
+- c: Thay vào phương trình đường cong và được $y=\pm3$. | Dừng ở $x=2y$, tức là một đường thẳng chứ chưa phải điểm.
+- c: Đủ cả hai điểm, dấu tương ứng đúng. | Chỉ nêu một trong hai điểm.
+- d: Lấy đạo hàm lần nữa và giữ đủ các số hạng chứa $\dfrac{dy}{dx}$. | Coi $\dfrac{dy}{dx}$ là hằng số.
+- d: $\dfrac{d^2y}{dx^2}=\dfrac{2}{9}$. | Quên bình phương $\dfrac{dy}{dx}$ trong số hạng $2\left(\dfrac{dy}{dx}\right)^2$.
+- d: “Lõm lên”, vì đạo hàm cấp hai dương tại đó. | Không nêu lí do.
+
+### [tuluan-mixed] Một hàm số chỉ biết qua bảng
+Đề: Hàm số $f$ đồng biến và có đạo hàm liên tục. Bảng sau cho một số giá trị của $f$ và $f'$.
+
+| $x$ | $1$ | $2$ | $3$ | $9$ |
+|---|---|---|---|---|
+| $f(x)$ | $0$ | $3$ | $4$ | $6$ |
+| $f'(x)$ | $7$ | $2$ | $4$ | $3$ |
+a) Đặt $h(x)=f\left(x^2\right)$. Tìm $h'(3)$.
+b) Gọi $g$ là hàm ngược của $f$. Viết phương trình tiếp tuyến của đồ thị $g$ tại $x=3$.
+c) Tính $\displaystyle\int_1^{3}x\,f'\left(x^2\right)dx$.
+d) Tìm $\displaystyle\lim_{x\to3}\frac{f(x)-4}{x^2-9}$. Trình bày các bước.
+Gợi ý: đạo hàm của $f\left(x^2\right)$ là $f'\left(x^2\right)\cdot2x$. Nếu $f(p)=v$ thì $g(v)=p$ và $g'(v)=\dfrac{1}{f'(p)}$. Quy tắc L'Hospital cần dạng như $\dfrac00$, và bạn phải chỉ ra điều đó.
+Lời giải:
+a) Theo đạo hàm hàm hợp, $h'(x)=f'\left(x^2\right)\cdot2x$. Vậy $$h'(3)=f'(9)\cdot6=3\cdot6=18.$$
+b) Từ bảng, $f(2)=3$, nên $g(3)=2$. Hệ số góc là $$g'(3)=\frac{1}{f'(g(3))}=\frac{1}{f'(2)}=\dfrac{1}{2}.$$
+
+Tiếp tuyến là $y=2+\dfrac{1}{2}(x-3)$.
+c) Đặt $u=x^2$, khi đó $du=2x\,dx$. Hai cận thành $1$ và $9$: $$\int_1^{3}x\,f'\left(x^2\right)dx=\frac12\int_1^{9}f'(u)\,du=\frac12\big(f(9)-f(1)\big)=3.$$
+d) $f$ khả vi nên liên tục, do đó $\displaystyle\lim_{x\to3}\big(f(x)-4\big)=4-4=0$. Ngoài ra $\displaystyle\lim_{x\to3}\left(x^2-9\right)=0$.
+
+Giới hạn có dạng $\dfrac00$ nên dùng được quy tắc L'Hospital: $$\lim_{x\to3}\frac{f(x)-4}{x^2-9}=\lim_{x\to3}\frac{f'(x)}{2x}=\frac{f'(3)}{6}=\dfrac{2}{3}.$$
+Thang điểm (được điểm khi | hay mất điểm):
+- a: $h'(x)=f'\left(x^2\right)\cdot2x$. | Quên thừa số $2x$.
+- a: Đáp số $18$. | Dùng $f'(3)$ thay cho $f'(9)$.
+- b: $g'(3)=\dfrac{1}{2}$. | Ghi $f'(2)$ mà quên nghịch đảo.
+- b: Tiếp tuyến qua điểm $(3; 2)$. | Đổi chỗ hai toạ độ: điểm $(2; 3)$ thuộc đồ thị $f$, không thuộc đồ thị $g$.
+- c: Đổi biến, có thừa số $\dfrac12$ và nguyên hàm viết theo $f$. | Quên đổi cận.
+- c: Đáp số $3$. | Lấy giá trị $f'$ trong bảng thay cho giá trị $f$.
+- d: Chỉ ra tử và mẫu cùng tiến tới $0$. | Viết “$=\dfrac00$”. Hãy nêu riêng hai giới hạn.
+- d: Áp dụng quy tắc: $\dfrac{f'(x)}{2x}$. | Dùng quy tắc đạo hàm của thương.
+- d: Đáp số $\dfrac{2}{3}$. | Bỏ kí hiệu giới hạn quá sớm.
+
+HẾT TỆP tuluan-2-vi

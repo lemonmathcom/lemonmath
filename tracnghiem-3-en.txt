@@ -1,0 +1,259 @@
+### [open-box] Unit 5
+Type: Optimization: an open box
+Question: An open box with a square base must hold $2048$ cubic centimeters. What is the least possible area of material, in square centimeters?
+Correct: $768$
+Wrong: $512$ → Leaves out the base.
+Wrong: $1024$ → Adds a lid.
+Wrong: $16$ → That is the side of the base, not the area.
+Solution: With base side $x$, the height is $\dfrac{2048}{x^2}$. $S(x)=x^2+\dfrac{8192}{x}$, $S'(x)=2x-\dfrac{8192}{x^2}=0$ at $x=16$. The least area is $256+512=768$.
+
+### [shape-from-signs] Unit 5
+Type: Shape from the signs of f′ and f″
+Question: For $-4<x<-1$, $f'(x)>0$ and $f'$ is increasing. Which describes the graph of $f$ on this interval?
+Correct: increasing and concave up
+Wrong: decreasing and concave down → Both readings are reversed.
+Wrong: decreasing and concave up → Reads the sign of $f'$ the wrong way.
+Wrong: increasing and concave down → Reads the concavity the wrong way. $f'$ increasing means $f''>0$.
+Solution: $f'(x)>0$: the graph goes up. $f'$ increasing means $f''(x)>0$: concave up.
+
+### [implicit-horizontal] Unit 5
+Type: Horizontal tangents of an implicit curve
+Question: At which points does the curve $x^2-xy+y^2=12$ have a horizontal tangent line?
+Correct: $(2, 4)$ and $(-2, -4)$
+Wrong: $(4, 2)$ and $(-4, -2)$ → The tangent lines there are vertical.
+Wrong: $(2, -2)$ and $(-2, 2)$ → The slope there is $1$.
+Wrong: $(2, -4)$ and $(-2, 4)$ → Loses a sign when solving for $y$. These points are not on the curve.
+Solution: $2x-y+(-x+2y)\dfrac{dy}{dx}=0$, so $\dfrac{dy}{dx}=0$ when $y=2x$. Substitute: $x^2-2x^2+4x^2=12$, $x=\pm2$.
+
+### [extremum-from-graph-derivative] Unit 5
+Type: Relative maximum from f′ on the calculator
+Question: The derivative of $f$ is $f'(x)=\cos\left(\dfrac{x^2}{5}\right)$. On the interval $0<x<5$, at what value of $x$ does $f$ have a relative maximum?
+Correct: $2.802$
+Wrong: $4.854$ → There $f'$ changes from negative to positive: a relative minimum.
+Wrong: $3.963$ → That is where $f'$ is least.
+Wrong: $7.854$ → Forgets the square root when solving for $x$.
+Solution: A relative maximum needs $f'$ to change from positive to negative. Graph $f'$ and find its zeros: $x\approx2.802$ (positive to negative) and $x\approx4.854$ (negative to positive).
+
+### [count-inflections] Unit 5
+Type: Counting inflection points from f′
+Question: The derivative of $f$ is $f'(x)=\cos(3x)-\dfrac{x}{2}$. How many points of inflection does the graph of $f$ have on $0<x<7$?
+Correct: $6$
+Wrong: $1$ → Counts the zeros of $f'$, that is, the relative extrema.
+Wrong: $7$ → Counts one turning point outside the interval.
+Wrong: $5$ → Miscounts the turning points of the graph of $f'$.
+Solution: The graph of $f$ changes concavity where $f'$ changes from increasing to decreasing or the reverse. Graph $f'$ on the interval and count its turning points: $6$.
+
+### [increasing-concave-down] Unit 5
+Type: Increasing and concave down
+Question: The derivative of $f$ is $f'(x)=3\ln(x+1)-\dfrac{x^2}{5}$ for $0<x<7$. On which interval is $f$ increasing with a graph that is concave down?
+Correct: $2.284<x<5.241$
+Wrong: $0<x<2.284$ → There $f'$ is positive and increasing, so the graph is concave up.
+Wrong: $0<x<5.241$ → Uses only the condition $f'>0$.
+Wrong: $5.241<x<7$ → There $f'<0$, so $f$ is decreasing.
+Solution: We need $f'>0$ and $f'$ decreasing. The graph of $f'$ peaks at $x\approx2.284$ and returns to $0$ at $x\approx5.241$.
+
+### [absolute-extreme-numeric] Unit 5
+Type: Absolute minimum with a calculator
+Question: What is the absolute minimum value of $f(x)=\dfrac{x^2}{4}-8\sin x$ on $[0, 5]$?
+Correct: $-7.419$
+Wrong: $13.921$ → That is the value at the endpoint $x=5$.
+Wrong: $0$ → That is $f(0)$. Values below $0$ occur inside the interval.
+Wrong: $1.478$ → That is where the minimum occurs.
+Solution: Solve $f'(x)=0$ and compare with the endpoints: $f(0)=0$, $f(1.478)\approx-7.419$, $f(5)\approx13.921$.
+
+### [ftc-chain] Unit 6
+Type: Derivative of an integral
+Question: If $g(x)=\displaystyle\int_{5}^{x^5}\sqrt{t^2+8}\,dt$, what is $g'(1)$?
+Correct: $15$
+Wrong: $3$ → Forgets the derivative of the upper limit $x^5$.
+Wrong: $45$ → Forgets the square root.
+Wrong: $5$ → Differentiates the upper limit only.
+Solution: $g'(x)=\sqrt{(x^5)^2+8}\cdot5x^4$. So $g'(1)=\sqrt{9}\cdot5=15$.
+
+### [definite-polynomial] Unit 6
+Type: Definite integral of a polynomial
+Question: What is $\displaystyle\int_1^{2}(3x^2-6x)\,dx$?
+Correct: $-2$
+Wrong: $3$ → Substitutes into the integrand, not the antiderivative.
+Wrong: $-6$ → Adds the two values instead of subtracting.
+Wrong: $-4$ → Forgets to subtract the value at the lower limit.
+Solution: $\left[x^3-3x^2\right]_1^{2}=-4-(-2)=-2$.
+
+### [integral-properties] Unit 6
+Type: Properties of integrals
+Question: Given that $\displaystyle\int_{0}^{2}f(x)\,dx=9$ and $\displaystyle\int_{2}^{5}f(x)\,dx=-4$, what is $\displaystyle\int_{0}^{5}\big(4f(x)-1\big)\,dx$?
+Correct: $15$
+Wrong: $-57$ → Subtracts the two integrals instead of adding.
+Wrong: $20$ → Ignores the constant $-1$.
+Wrong: $19$ → Adds $-1$ once. The integral of a constant is the constant times the width.
+Solution: $\displaystyle\int_{0}^{5}f(x)\,dx=9-4=5$. So $4\cdot5-1\cdot5=15$.
+
+### [trapezoid-table] Unit 6
+Type: Trapezoidal sum with unequal widths
+Question: Selected values of a continuous function $f$ are given.
+
+| $x$ | $0$ | $4$ | $6$ | $9$ |
+|---|---|---|---|---|
+| $f(x)$ | $2$ | $24$ | $4$ | $2$ |
+
+What is the trapezoidal sum for $\displaystyle\int_0^{9}f(x)\,dx$ with the three subintervals in the table?
+Correct: $89$
+Wrong: $68$ → That is the left Riemann sum.
+Wrong: $90$ → Uses the formula for equal widths. These widths differ.
+Wrong: $110$ → That is the right Riemann sum.
+Solution: $4\cdot\dfrac{2+24}{2}+2\cdot\dfrac{24+4}{2}+3\cdot\dfrac{4+2}{2}=89$.
+
+### [riemann-to-integral] Unit 6
+Type: A limit of sums as an integral
+Question: Which integral equals $\displaystyle\lim_{n\to\infty}\sum_{k=1}^{n}\left(1+\frac{5k}{n}\right)^3\frac{5}{n}$?
+Correct: $\displaystyle\int_{1}^{6}x^3\,dx$
+Wrong: $\displaystyle\int_{0}^{5}x^3\,dx$ → Ignores the starting value $1$.
+Wrong: $\displaystyle\int_{1}^{5}x^3\,dx$ → Takes the width $5$ for the upper limit.
+Wrong: $5\displaystyle\int_{1}^{6}x^3\,dx$ → Counts the width twice. The factor $\dfrac{5}{n}$ is already $dx$.
+Solution: $\Delta x=\dfrac{5}{n}$ and $x_k=1+k\,\Delta x$, so $x$ runs from $1$ to $1+5=6$. The function is $x^3$.
+
+### [substitution-value] Unit 6
+Type: Substitution with limits
+Question: What is $\displaystyle\int_0^13x(2x^2+1)^2\,dx$?
+Correct: $\dfrac{13}{2}$
+Wrong: $\dfrac{1}{4}$ → Keeps the old limits $0$ and $1$ for $u$.
+Wrong: $\dfrac{27}{4}$ → Forgets the lower limit $u=1$.
+Wrong: $26$ → Forgets the factor $\dfrac{1}{4}$ from $du=4x\,dx$.
+Solution: Let $u=2x^2+1$, $du=4x\,dx$. The limits become $1$ and $3$: $\dfrac{3}{4}\displaystyle\int_1^{3}u^2\,du=\dfrac{3(27-1)}{12}=\dfrac{13}{2}$.
+
+### [substitution-limits] Unit 6
+Type: Which integral after substitution?
+Question: If $f$ is continuous, which integral equals $\displaystyle\int_{2}^{3}x\,f(x^2+4)\,dx$?
+Correct: $\dfrac12\displaystyle\int_{8}^{13}f(u)\,du$
+Wrong: $\displaystyle\int_{8}^{13}f(u)\,du$ → Forgets $\dfrac12$: $x\,dx=\dfrac12du$.
+Wrong: $2\displaystyle\int_{8}^{13}f(u)\,du$ → Multiplies by $2$ instead of $\dfrac12$.
+Wrong: $\dfrac12\displaystyle\int_{2}^{3}f(u)\,du$ → Forgets to change the limits.
+Solution: Let $u=x^2+4$, $du=2x\,dx$. When $x=2$, $u=8$; when $x=3$, $u=13$.
+
+### [area-geometry] Unit 6
+Type: Integral as an area
+Question: What is $\displaystyle\int_{-5}^{5}\left(5+\sqrt{25-x^2}\right)dx$?
+Correct: $50+\dfrac{25\pi}{2}$
+Wrong: $50+\dfrac{25\pi}{4}$ → Uses a quarter circle.
+Wrong: $50+25\pi$ → Uses a whole circle. The square root gives the upper half only.
+Wrong: $5+\dfrac{25\pi}{2}$ → Forgets that the constant $5$ is integrated over a width of $10$.
+Solution: The integral is a rectangle plus a half disk of radius $5$: $10\cdot5+\dfrac12\pi\cdot25$.
+
+### [order-of-sums] Unit 6
+Type: Comparing Riemann sums
+Question: The function $f$ is positive, increasing and its graph is concave up on $[1, 4]$. Let $I=\displaystyle\int_{1}^{4}f(x)\,dx$, and let $L$, $R$ and $T$ be the left, right and trapezoidal sums with $4$ equal subintervals. Which is true?
+Correct: $L<I<T<R$
+Wrong: $R<I<T<L$ → Swaps the left and right sums.
+Wrong: $L<T<I<R$ → Reads the concavity the wrong way for the trapezoids.
+Wrong: $R<T<I<L$ → Both the direction and the concavity are reversed.
+Solution: $f$ is increasing, so $L<I<R$. The graph is concave up, so each chord lies above it and $T>I$. Finally, $T$ is the average of $L$ and $R$.
+
+### [antiderivative] Unit 6
+Type: Basic antiderivatives
+Question: $\displaystyle\int\left(\frac{4}{x}+2\sin x\right)dx=$
+Correct: $4\ln|x|-2\cos x+C$
+Wrong: $\dfrac{4}{x^2}-2\cos x+C$ → Uses the power rule on $x^{-1}$. That case gives a logarithm.
+Wrong: $-\dfrac{4}{x^2}+2\cos x+C$ → Differentiates instead of integrating.
+Wrong: $4\ln|x|+2\cos x+C$ → Sign error: the derivative of $\cos x$ is $-\sin x$.
+Solution: $\displaystyle\int\frac{1}{x}\,dx=\ln|x|+C$ and $\displaystyle\int\sin x\,dx=-\cos x+C$. Check by differentiating.
+
+### [arctan-integral] Unit 6
+Type: Integral that gives $\arctan$
+Question: What is $\displaystyle\int_0^{9}\frac{6}{x^2+81}\,dx$?
+Correct: $\dfrac{\pi}{6}$
+Wrong: $\dfrac{\pi}{54}$ → Divides by $81$ instead of $9$.
+Wrong: $6\ln2$ → Uses a logarithm. That would need an $x$ in the numerator.
+Wrong: $\dfrac{3\pi}{2}$ → Forgets the factor $\dfrac{1}{9}$ in $\dfrac{1}{9}\arctan\dfrac{x}{9}$.
+Solution: $\displaystyle\int\frac{dx}{x^2+81}=\frac{1}{9}\arctan\frac{x}{9}+C$. So $\dfrac{6}{9}(\arctan1-\arctan0)=\dfrac{6}{9}\cdot\dfrac{\pi}{4}=\dfrac{\pi}{6}$.
+
+### [accumulated-amount] Unit 6
+Type: Amount from a rate
+Question: A garden shop has $40$ kilograms of soil at $t=0$. More soil arrives at a rate of $R(t)=6+5\sin\left(\dfrac{t^2}{5}\right)$ kilograms per hour. How many kilograms are there at $t=7$?
+Correct: $90.688$
+Wrong: $44.168$ → Adds the rate $R(7)$ instead of the integral.
+Wrong: $69.173$ → Multiplies the final rate by the time. The rate is not constant.
+Wrong: $50.688$ → Forgets the starting amount $40$.
+Solution: $40+\displaystyle\int_0^{7}R(t)\,dt\approx40+50.688=90.688$.
+
+### [value-from-derivative] Unit 6
+Type: Value of f from f′
+Question: If $f'(x)=\cos(x^2)$ and $f(0)=7$, what is $f(2)$?
+Correct: $7.461$
+Wrong: $6.346$ → Adds $f'(2)$ instead of the integral.
+Wrong: $0.461$ → Forgets $f(0)=7$.
+Wrong: $6.539$ → Subtracts the integral.
+Solution: $f(2)=f(0)+\displaystyle\int_{0}^{2}f'(x)\,dx\approx7+0.461=7.461$.
+
+### [greatest-amount] Unit 6
+Type: Greatest amount: rate in, rate out
+Question: For $0\le t\le10$, sand is added to a pile at a rate of $E(t)=7te^{-t/2}$ tons per hour and removed at a constant rate of $3$ tons per hour. The pile has $27$ tons at $t=0$. What is the greatest amount of sand in the pile, in tons?
+Correct: $31.965$
+Wrong: $4.854$ → That is the time at which the amount is greatest.
+Wrong: $28.399$ → Uses $t=2$, when the rate $E$ is greatest, not the amount.
+Wrong: $26.233$ → Uses the first solution of $E(t)=3$, where the amount is least nearby.
+Solution: $E(t)=3$ at $t\approx0.570$ and $t\approx4.854$. The amount changes from increasing to decreasing at the second time. Compare $t=0$: $27$; $t\approx4.854$: $31.965$; $t=10$: $23.868$.
+
+### [by-parts] Unit 6
+Type: Integration by parts
+Question: What is $\displaystyle\int_0^1xe^{4x}\,dx$?
+Correct: $\dfrac{3e^{4}+1}{16}$
+Wrong: $\dfrac{3e^{4}}{16}$ → Forgets the lower limit, where $e^0=1$.
+Wrong: $\dfrac{5e^{4}-1}{16}$ → Adds the second integral instead of subtracting it.
+Wrong: $\dfrac{e^{4}-1}{8}$ → Multiplies the two integrals.
+Solution: $u=x$, $dv=e^{4x}dx$: $\left[\dfrac{x}{4}e^{4x}\right]_0^1-\dfrac{1}{4}\displaystyle\int_0^1e^{4x}\,dx=\dfrac{e^{4}}{4}-\dfrac{e^{4}-1}{16}=\dfrac{3e^{4}+1}{16}$.
+
+### [partial-fractions] Unit 6
+Type: Partial fractions
+Question: What is $\displaystyle\int_1^{2}\frac{4}{x(x+4)}\,dx$?
+Correct: $\ln\dfrac{5}{3}$
+Wrong: $\ln\dfrac{12}{5}$ → Adds the logarithms instead of subtracting.
+Wrong: $4\ln\dfrac{5}{3}$ → Keeps the factor $4$, which the partial fractions already use up.
+Wrong: $\ln\dfrac{1}{3}$ → Forgets the lower limit.
+Solution: $\dfrac{4}{x(x+4)}=\dfrac1x-\dfrac{1}{x+4}$, so the integral is $\left[\ln\dfrac{x}{x+4}\right]_1^{2}=\ln\dfrac{1}{3}-\ln\dfrac{1}{5}=\ln\dfrac{5}{3}$.
+
+### [improper] Unit 6
+Type: Improper integral
+Question: $\displaystyle\int_{2}^\infty\frac{4}{x^2}\,dx$ is
+Correct: $2$
+Wrong: divergent → The interval is infinite, but $p=2>1$, so the integral converges.
+Wrong: $1$ → Divides by $2$ instead of $1$.
+Wrong: $\dfrac{1}{6}$ → Lowers the exponent instead of raising it.
+Solution: $\displaystyle\lim_{b\to\infty}\left[-\frac{4}{x}\right]_{2}^{b}=2$.
+
+### [parts-from-table] Unit 6
+Type: Parts with an unknown $f$
+Question: The function $f$ has a continuous derivative, with $f(1)=6$, $f(3)=6$ and $\displaystyle\int_{1}^{3}f(x)\,dx=-1$. What is $\displaystyle\int_{1}^{3}x\,f'(x)\,dx$?
+Correct: $13$
+Wrong: $1$ → Forgets the factor $x$ in $\big[x f(x)\big]$.
+Wrong: $12$ → Stops after the first part.
+Wrong: $11$ → Adds the last integral instead of subtracting it.
+Solution: $\Big[xf(x)\Big]_{1}^{3}-\displaystyle\int_{1}^{3}f(x)\,dx=3\cdot6-1\cdot6-(-1)=13$.
+
+### [improper-parts] Unit 6
+Type: Improper integral by parts
+Question: $\displaystyle\int_0^\infty 7xe^{-3x}\,dx$ is
+Correct: $\dfrac{7}{9}$
+Wrong: divergent → The factor $x$ grows, but $e^{-3x}$ shrinks much faster.
+Wrong: $\dfrac{7}{3}$ → Drops the factor $x$ from the integrand.
+Wrong: $\dfrac{14}{9}$ → Counts the boundary term, which approaches $0$.
+Solution: By parts: $7\displaystyle\lim_{b\to\infty}\left[-\frac{x}{3}e^{-3x}-\frac{1}{9}e^{-3x}\right]_0^b=\dfrac{7}{9}$.
+
+### [time-to-reach] Unit 6
+Type: When does the total reach a given amount?
+Question: An empty tank is filled at a rate of $R(t)=6\sqrt{1+\dfrac{t}{6}}$ liters per minute. At what time $t$, in minutes, does the tank hold $26$ liters?
+Correct: $3.787$
+Wrong: $4.333$ → Uses the starting rate $6$ for the whole time.
+Wrong: $30.243$ → Gives an amount in liters, not a time.
+Wrong: $106.667$ → Solves $R(t)=26$ instead of setting the integral equal to $26$.
+Solution: Solve $\displaystyle\int_0^{T}R(t)\,dt=26$ on the calculator: $T\approx3.787$.
+
+### [riemann-numeric] Unit 6
+Type: A Riemann sum with a calculator
+Question: What is the midpoint Riemann sum for $\displaystyle\int_0^{4}\ln(x^2+2)\,dx$ with $5$ subintervals of equal length?
+Correct: $7.031$
+Wrong: $6.188$ → That is the left sum.
+Wrong: $7.043$ → That is the integral itself.
+Wrong: $7.946$ → That is the right sum.
+Solution: $\Delta x=\dfrac{4}{5}$. Add the values of the function at the midpoints and multiply by $\Delta x$: $7.031$.
+
+HẾT TỆP tracnghiem-3-en: 28 câu
