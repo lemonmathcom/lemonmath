@@ -95,6 +95,10 @@ $$\dfrac{12}{72}=\dfrac{1}{6}.$$
 Vậy $\dfrac{4}{9}\times\dfrac{3}{8}=\dfrac{1}{6}$.
 :::
 
+:::tip Lớn hơn hay bé hơn? Em đoán trước khi nhân
+Nhiều khi, chưa cần tính, em đã biết tích lớn hay bé. Nhân $12$ với $\dfrac{3}{4}$ là chỉ lấy $3$ trong $4$ phần bằng nhau của $12$, nên kết quả bé hơn $12$. Nhân $12$ với $\dfrac{5}{4}$ là lấy cả $12$ rồi thêm một phần tư nữa, nên kết quả lớn hơn $12$. Tóm lại, nhân một số với phân số bé hơn $1$ thì được số bé hơn, nhân với phân số lớn hơn $1$ thì được số lớn hơn. Còn nhân với phân số bằng $1$, chẳng hạn $\dfrac{4}{4}$, thì số đó giữ nguyên. Nhờ vậy, em có thêm một cách tự kiểm tra: nếu $\dfrac{2}{3}\times\dfrac{1}{2}$ ra kết quả lớn hơn $\dfrac{2}{3}$, chắc chắn em đã sai ở một bước nào đó.
+:::
+
 ## Phép chia phân số
 
 ### Cùng khám phá
@@ -400,6 +404,35 @@ $$\frac{1}{6}+\frac{1}{6}=\frac{2}{6}=\frac{1}{3}.$$
 Vậy $\dfrac{1}{2}\times\dfrac{1}{3}+\dfrac{1}{6}=\dfrac{1}{3}$.
 
 **Đáp số.** $\dfrac{1}{3}$.
+:::
+
+:::exercise
+Không tính tích, em hãy cho biết mỗi kết quả sau lớn hơn, bé hơn hay bằng $20$:
+a) $20\times\dfrac{7}{8}$;
+b) $20\times\dfrac{9}{5}$;
+c) $20\times\dfrac{6}{6}$.
+
+::hint
+**Kiến thức:** nhân với phân số bé hơn $1$ thì được kết quả bé hơn, nhân với phân số lớn hơn $1$ thì được kết quả lớn hơn, nhân với phân số bằng $1$ thì số giữ nguyên.
+
+**Gợi ý các bước:**
+1. So sánh mỗi phân số với $1$ bằng cách so sánh tử số với mẫu số.
+2. Từ đó cho biết $20$ bé đi, lớn lên hay giữ nguyên.
+
+::solution
+Ta so sánh mỗi phân số với $1$, từ đó biết tích lớn hơn, bé hơn hay bằng $20$.
+
+a) Tử số $7$ bé hơn mẫu số $8$ nên $\dfrac{7}{8}<1$. Nhân với phân số bé hơn $1$ thì được số bé hơn, nên $20\times\dfrac{7}{8}<20$.
+
+b) Tử số $9$ lớn hơn mẫu số $5$ nên $\dfrac{9}{5}>1$. Nhân với phân số lớn hơn $1$ thì được số lớn hơn, nên $20\times\dfrac{9}{5}>20$.
+
+c) Tử số và mẫu số đều bằng $6$ nên $\dfrac{6}{6}=1$. Nhân với $1$ thì số giữ nguyên, nên $20\times\dfrac{6}{6}=20$.
+
+**Thử lại.** $20\times\dfrac{9}{5}=\dfrac{180}{5}=36$, đúng là lớn hơn $20$.
+
+Vậy kết quả a) bé hơn $20$, kết quả b) lớn hơn $20$, kết quả c) bằng $20$.
+
+**Đáp số.** a) Bé hơn $20$; b) lớn hơn $20$; c) bằng $20$.
 :::
 
 :::exercise Thử thách

@@ -236,7 +236,7 @@ Triangle $ABC$ is isosceles with $AB=AC=10$ cm and $BC=12$ cm. The bisector $AD$
 ::solution
 Since $AD$ is the bisector, $\dfrac{DB}{DC}=\dfrac{AB}{AC}=1$, so $DB=DC=6$ cm. Hence $D$ is the midpoint of $BC$.
 
-Consider triangles $ABD$ and $ACD$. We have $AB=AC$, $DB=DC$ and $AD$ is common, so $\triangle ABD\equiv\triangle ACD$ (SSS). Hence $\angle ADB=\angle ADC$; these angles are on a straight line, so each is $90^\circ$, that is $AD\perp BC$.
+Consider triangles $ABD$ and $ACD$. We have $AB=AC$, $DB=DC$ and $AD$ is common, so $\triangle ABD\cong\triangle ACD$ (SSS). Hence $\angle ADB=\angle ADC$; these angles are on a straight line, so each is $90^\circ$, that is $AD\perp BC$.
 
 In triangle $ABD$, right-angled at $D$, Pythagoras' theorem gives $AD^2=AB^2-DB^2=100-36=64$, so $AD=8$ cm.
 

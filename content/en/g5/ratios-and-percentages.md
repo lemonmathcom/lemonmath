@@ -218,13 +218,13 @@ Write the ratio of: a) $15$ to $20$; b) $18$ to $12$; c) $30$ cm to $1.5$ m.
 The ratio of two numbers $a$ and $b$ ($b\ne0$) is $a:b$. We simplify a ratio by dividing both numbers by a common factor.
 
 a) Both $15$ and $20$ are divisible by $5$, so
-$$15:20=(15:5):(20:5)=3:4.$$
+$$15:20=(15\div5):(20\div5)=3:4.$$
 
 b) Both $18$ and $12$ are divisible by $6$, so
-$$18:12=(18:6):(12:6)=3:2.$$
+$$18:12=(18\div6):(12\div6)=3:2.$$
 
 c) To form the ratio of two quantities, they must be in the same unit. Convert $1.5$ m $=150$ cm. Then the ratio of $30$ cm to $150$ cm is
-$$30:150=(30:30):(150:30)=1:5.$$
+$$30:150=(30\div30):(150\div30)=1:5.$$
 
 So the ratio of $15$ to $20$ is $3:4$; the ratio of $18$ to $12$ is $3:2$; the ratio of $30$ cm to $1.5$ m is $1:5$.
 
@@ -245,13 +245,13 @@ A yard has $12$ chickens and $28$ ducks. Find the ratio of the number of chicken
 Solution
 
 The ratio of the number of chickens to the number of ducks is:
-$$12:28=(12:4):(28:4)=3:7$$
+$$12:28=(12\div4):(28\div4)=3:7$$
 
 The total number of chickens and ducks is:
 $$12+28=40\ \text{(birds)}$$
 
 The ratio of the number of chickens to the total is:
-$$12:40=(12:4):(40:4)=3:10$$
+$$12:40=(12\div4):(40\div4)=3:10$$
 
 So the ratio of the number of chickens to the number of ducks is $3:7$, and the ratio of the number of chickens to the total number of chickens and ducks is $3:10$.
 

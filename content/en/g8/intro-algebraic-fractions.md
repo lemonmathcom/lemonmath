@@ -93,7 +93,7 @@ So $\dfrac{2x+2}{x^2-1}=\dfrac{2}{x-1}$.
 
 :::theorem The basic property of algebraic fractions
 - If we multiply the numerator and the denominator of a fraction by the same non-zero polynomial, we get a fraction equal to the original: $\dfrac{A}{B}=\dfrac{A\cdot M}{B\cdot M}$ ($M$ a non-zero polynomial).
-- If we divide the numerator and the denominator by a common factor, we get a fraction equal to the original: $\dfrac{A}{B}=\dfrac{A:N}{B:N}$ ($N$ a common factor).
+- If we divide the numerator and the denominator by a common factor, we get a fraction equal to the original: $\dfrac{A}{B}=\dfrac{A\div N}{B\div N}$ ($N$ a common factor).
 :::
 
 **Why?** We have $A\cdot(B\cdot M)=B\cdot(A\cdot M)$ because multiplication of polynomials is commutative and associative. By the definition of equal fractions, $\dfrac{A}{B}=\dfrac{A\cdot M}{B\cdot M}$. The second property is the first read in the other direction.
@@ -230,7 +230,7 @@ So $\dfrac{2-x}{x^2-4}=-\dfrac{1}{x+2}$.
 
 - An algebraic fraction is an expression $\dfrac{A}{B}$ with $A$, $B$ polynomials and $B\neq0$; it is defined when $B\neq0$.
 - $\dfrac{A}{B}=\dfrac{C}{D}$ when $A\cdot D=B\cdot C$.
-- Basic property: $\dfrac{A}{B}=\dfrac{A\cdot M}{B\cdot M}$ ($M\neq0$) and $\dfrac{A}{B}=\dfrac{A:N}{B:N}$ ($N$ a common factor).
+- Basic property: $\dfrac{A}{B}=\dfrac{A\cdot M}{B\cdot M}$ ($M\neq0$) and $\dfrac{A}{B}=\dfrac{A\div N}{B\div N}$ ($N$ a common factor).
 - Changing signs: $\dfrac{A}{B}=\dfrac{-A}{-B}$; remember $3-x=-(x-3)$.
 - To simplify: factorise the numerator and denominator, then divide by the common factor; never cancel terms.
 

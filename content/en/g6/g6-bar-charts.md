@@ -272,7 +272,7 @@ a) The Football club has
 $$24-9=15\ (\text{students})$$
 more than the Art club.
 
-b) We have $24:12=2$, so the Football club has $2$ times as many students as the Maths club.
+b) We have $24\div12=2$, so the Football club has $2$ times as many students as the Maths club.
 
 So a) $15$ students; b) $2$ times as many.
 
@@ -527,7 +527,7 @@ In the last lesson, the four grade 6 classes planted these numbers of trees: 6A 
 ::solution
 The height of each bar (in marks) is:
 
-6A: $30:5=6$ marks; 6B: $25:5=5$ marks; 6C: $40:5=8$ marks; 6D: $35:5=7$ marks.
+6A: $30\div5=6$ marks; 6B: $25\div5=5$ marks; 6C: $40\div5=8$ marks; 6D: $35\div5=7$ marks.
 
 The tallest bar is $8$ marks (class 6C), so the vertical axis needs at least $8$ marks, that is, from $0$ to $40$ trees.
 
@@ -592,7 +592,7 @@ A shop draws a bar chart comparing its takings in two months: last month $110$ m
 2. Work out the real percentage rise: $\dfrac{120-110}{110}\cdot100\%$.
 
 ::solution
-The vertical axis starts at $100$, so the visible part of last month's bar stands for $110-100=10$ and this month's for $120-100=20$. So this month's bar looks $20:10=2$ times as tall as last month's.
+The vertical axis starts at $100$, so the visible part of last month's bar stands for $110-100=10$ and this month's for $120-100=20$. So this month's bar looks $20\div10=2$ times as tall as last month's.
 
 In reality, the takings rose by $120-110=10$ million dong, that is, by
 $$\dfrac{10}{110}\cdot100\%\approx9.09\%\approx9\%.$$
@@ -611,12 +611,12 @@ Using the chart "Number of students in the school clubs", what is the mean numbe
 **What you need:** the mean is the total divided by the number of clubs.
 
 **Steps:**
-1. Work out $78:5$ and round.
+1. Work out $78\div5$ and round.
 2. Compare how far each value is from the mean.
 
 ::solution
 The total number of places is $78$, and there are $5$ clubs. The mean number per club is
-$$78:5=15.6\approx16\ (\text{students}).$$
+$$78\div5=15.6\approx16\ (\text{students}).$$
 
 The distances from each value to $15.6$ are: Maths $3.6$; English $2.4$; Football $8.4$; Art $6.6$; Music $0.6$.
 

@@ -1559,6 +1559,14 @@ function textbookLine(lang, id) {
 
 // free-response practice boxes (:::rubric, :::compare), the timer and the diagnostic's topic table (23/12/2026)
 const AP_BOXES = /data-rubric|box-compare|class="unit-map"|data-frq-min/;
+/* Vòng 2 (23/12/2026): English lessons whose stories use Vietnamese money or units get one short note for learners abroad */
+function localNote(lang, body) {
+  if (lang !== 'en' || !body) return '';
+  const notes = [];
+  if (/(^|[^\p{L}])(dong|đồng)(?![\p{L}])/iu.test(body)) notes.push('Prices here are in đồng, the money of Vietnam. The amounts look large because one đồng is worth very little, and the steps work the same way with dollars, pounds, rupees or any other money.');
+  if (/(^|[^\p{L}])(yến|tạ)(?![\p{L}])/u.test(body)) notes.push('A yến is 10 kg and a tạ is 100 kg: two units of mass that people use in Vietnam.');
+  return notes.length ? '<p class="local-note">🌏 ' + notes.map(esc).join(' ') + '</p>\n' : '';
+}
 function lessonPage(lang, ls) {
   const hasLab = !ls.grade.exam;
   const T = UI[lang], d = lessonDir(lang, ls), alt = lessonDir(other(lang), ls), ch = ls.chapter, g = ls.grade;
@@ -1609,7 +1617,7 @@ function lessonPage(lang, ls) {
     (g.exam ? '' : whyLessons.show(lang, ls, link(chapterDir(lang, ch)))) +
     (hasLab ? labs.render(ls.id, lang) : '') +
     pageActions(lang, d, { lesson: true, before: ls.ws && ls.ws[lang] ? '<a class="btn btn-outline" href="' + WS_DIR[lang] + '/">🖨 ' + esc(isPaper ? WS_LABEL.paper[lang] : WS_LABEL[lang]) + '</a> ' : '' }) + quick + (bar ? toc.replace('<nav class="toc"', '<nav class="toc toc-nojs"') : toc) + '\n' +
-    video + bar +
+    video + bar + localNote(lang, C.body) +
     '<div class="prose' + (paperText ? ' paper-prose paper-exam' : '') + '">\n' + resolveLinks(drill ? linkReviewSkills(lessonHtml, lang, d, ls.id) : lessonHtml, d, lang, C.rel) + '\n</div>\n' +
     (lang === 'vi' ? skillPractice.lessonLinks(gFolder(g) + '/' + ls.id) : '') +
     coreSkills.link(lang, ls.id, relDir(d, coreSkills.dir(lang))) +
@@ -2195,7 +2203,7 @@ function onThemLinks(lang, d, o, know) {
     know ? a('#' + know, '📖 ' + esc(O.know)) : '',
     o.pr ? a(relDir(d, o.pr[0]) + o.pr[1], '🎯 ' + esc(O.more(o.pr[2]))) : '',
     o.hb ? a(relDir(d, o.hb[1]), '📘 ' + esc(O.hb + ': ' + o.hb[0])) : '',
-    o.doc ? a(o.doc[1], '📄 <span lang="vi">' + esc(o.doc[0]) + '</span>') : ''
+    o.doc ? a(o.doc[1], '📄 <span lang="vi">' + esc(o.doc[0]) + '</span>' + (lang === 'en' ? ' <small>(in Vietnamese)</small>' : '')) : ''
   ].filter(Boolean);
 }
 
@@ -3309,7 +3317,7 @@ async function main() {
     calcPage(lang);
     if (API_URL) { groupsPage(lang); newsPage(lang); }
     formulasPage(lang);
-    world.build(lang, { ROOT, UI, shell, put, relDir, esc, abs, crumbLD, homeDir, other, gradeDir, lessonDir, handbookDir, HANDBOOKS, grades, tracks, lessons, warn, katex, seoTitle, clip, modified: isoDay(gitDate('data/world.json')) });
+    world.build(lang, { examBankDir, ROOT, UI, shell, put, relDir, esc, abs, crumbLD, homeDir, other, gradeDir, lessonDir, handbookDir, HANDBOOKS, grades, tracks, lessons, warn, katex, seoTitle, clip, modified: isoDay(gitDate('data/world.json')) });
     if (TOOLS) { toolsHubPage(lang); TOOLS.live.forEach((t) => toolPage(lang, t)); }
     if (offline[lang]) offlinePage(lang, offline[lang]);
     require('./exam-news')(lang, { pressDir, other, shell, relDir, esc, put, abs });

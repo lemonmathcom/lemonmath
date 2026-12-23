@@ -454,7 +454,7 @@ B. $3$ cm.
 C. $6$ cm.
 D. $4$ cm.
 ::key D
-By the intercept theorem, $\dfrac{AD}{DB}=\dfrac{AE}{EC}$, so $EC=\dfrac{2\cdot6}{3}=4$ cm. A is $AE:2$, B is $AD$ and C is $DB$.
+By the intercept theorem, $\dfrac{AD}{DB}=\dfrac{AE}{EC}$, so $EC=\dfrac{2\cdot6}{3}=4$ cm. A is $AE\div2$, B is $AD$ and C is $DB$.
 
 ::mc NB
 In triangle $ABC$, $D\in AB$, $E\in AC$ and $DE\parallel BC$. Which equality is correct?

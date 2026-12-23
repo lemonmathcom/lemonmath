@@ -46,7 +46,16 @@ const TEXT = {
     coreGrade: (g) => (g === 'K' ? 'Kindergarten' : 'Grade ' + g), coreCode: 'Code', coreWhat: 'What it asks (in our words)', coreLessons: 'Lemonmath lessons',
     coreSource: 'Standard codes from the Common Core State Standards for Mathematics (Common Core State Standards © 2010 National Governors Association Center for Best Practices and Council of Chief State School Officers). Summaries are written by Lemonmath; read the full wording on the official site.',
     guideFacts: 'About the exam', guideTopics: 'Topics and lessons', guideTips: 'Tips for using Lemonmath', guideNone: 'not on Lemonmath yet',
-    guideChecked: 'Checked on 22 December 2026 against', guideBack: '← Find your level'
+    guideChecked: (dt) => 'Checked on ' + Number(dt.slice(8)) + ' ' + ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][Number(dt.slice(5, 7)) - 1] + ' ' + dt.slice(0, 4) + ' against',
+    guideBack: '← Find your level',
+    bankH: 'Practice questions for this exam', bankLead: 'Original questions in the style of the exam, written by Lemonmath, each with a worked solution.',
+    contestsH: 'Maths contests', contestsLead: 'Original practice questions in the style of popular maths contests:',
+    quizH: 'Not sure where to start? Try 12 quick questions',
+    quizLead: 'The questions go from easy to hard, from Grade 2 to Grade 12. Answer the ones you can and leave the rest; it takes about five minutes, and nothing is saved or sent anywhere.',
+    quizBtn: 'Show my starting grade', quizAns: 'Answer: ',
+    quizResult: 'You got {n} of 12 right. A good place to start is {g}.', quizAll: 'You got all 12 right! Grade 12 and the exam courses are ready for you.',
+    quizNote: 'This is only a quick guide: twelve questions cannot see everything you know. If the lessons feel too easy, move up a grade; if they feel hard, step back one.',
+    plainN: (n) => n + ' words have a short meaning in plain English'
   },
   vi: {
     levelNav: 'Tìm lớp phù hợp', levelDesc: 'Lớp ở các nước tương ứng lớp nào',
@@ -77,7 +86,16 @@ const TEXT = {
     coreGrade: (g) => (g === 'K' ? 'Mẫu giáo lớn (Kindergarten)' : 'Grade ' + g), coreCode: 'Mã', coreWhat: 'Yêu cầu (Lemonmath tóm tắt)', coreLessons: 'Bài Lemonmath',
     coreSource: 'Mã chuẩn lấy từ Common Core State Standards for Mathematics (Common Core State Standards © 2010 National Governors Association Center for Best Practices and Council of Chief State School Officers). Phần tóm tắt do Lemonmath viết; lời văn đầy đủ xem ở trang chính thức.',
     guideFacts: 'Về kì thi', guideTopics: 'Chủ đề và bài học', guideTips: 'Mẹo dùng Lemonmath', guideNone: 'Lemonmath chưa có bài',
-    guideChecked: 'Đối chiếu ngày 22/12/2026 với', guideBack: '← Tìm lớp phù hợp'
+    guideChecked: (dt) => 'Đối chiếu ngày ' + Number(dt.slice(8)) + '/' + Number(dt.slice(5, 7)) + '/' + dt.slice(0, 4) + ' với',
+    guideBack: '← Tìm lớp phù hợp',
+    bankH: 'Câu hỏi luyện tập cho kì thi này', bankLead: 'Câu hỏi theo dạng của kì thi, do Lemonmath tự soạn, câu nào cũng có lời giải từng bước.',
+    contestsH: 'Các cuộc thi Toán', contestsLead: 'Câu hỏi luyện tự soạn theo dạng của những cuộc thi Toán quen thuộc:',
+    quizH: 'Chưa biết bắt đầu từ đâu? Thử 12 câu hỏi nhanh',
+    quizLead: 'Các câu đi từ dễ đến khó, từ lớp 2 đến lớp 12. Bạn cứ làm những câu mình làm được và để trống những câu chưa biết; chỉ mất chừng năm phút, và kết quả không được lưu hay gửi đi đâu cả.',
+    quizBtn: 'Xem lớp nên bắt đầu', quizAns: 'Đáp án: ',
+    quizResult: 'Bạn làm đúng {n}/12 câu. Lớp nên bắt đầu là {g}.', quizAll: 'Bạn làm đúng cả 12 câu! Lớp 12 và các khoá ôn thi đang chờ bạn.',
+    quizNote: 'Đây chỉ là gợi ý nhanh: mười hai câu hỏi không thể thấy hết những gì bạn biết. Nếu thấy bài dễ quá, bạn cứ lên một lớp; thấy khó thì lùi lại một lớp, chẳng có gì phải ngại.',
+    plainN: (n) => n + ' từ có lời giải nghĩa ngắn bằng tiếng Anh đơn giản'
   }
 };
 const VI_MARK = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáãèéìíòóõùúýĐ]/i;
@@ -121,7 +139,7 @@ function topicInfo(ROOT, en, lessons) {
 function build(lang, x) {
   const D = data(x.ROOT);
   if (!D) return;
-  const { UI, shell, put, relDir, esc, abs, crumbLD, homeDir, other, gradeDir, lessonDir, handbookDir, HANDBOOKS, grades, tracks, lessons, warn, katex, seoTitle, clip } = x;
+  const { UI, shell, put, relDir, esc, abs, crumbLD, homeDir, other, gradeDir, lessonDir, handbookDir, HANDBOOKS, grades, tracks, lessons, warn, katex, seoTitle, clip, examBankDir } = x;
   const T = TEXT[lang], U = UI[lang], L = lang;
   const byId = new Map(lessons.map((ls) => [ls.id, ls]));
   const crumbs = (d) => '<nav class="crumbs" aria-label="' + esc(U.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(U.home) + '</a></nav>\n';
@@ -140,7 +158,12 @@ function build(lang, x) {
   const trackOf = (id) => tracks.find((t) => t.exam && t.id === id && t.status === 'full');
   const gradeOf = (n) => grades.find((g) => g.n === n);
   const readJson = (f) => { const file = path.join(x.ROOT, 'data', f); return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null; };
-  const GD = readJson('world-guides.json'), CORE = readJson('common-core.json');
+  const GD = readJson('world-guides.json'), CORE = readJson('common-core.json'), PLAIN = readJson('plain-english.json'), QUIZ = readJson('placement.json');
+  /* practice-question banks (data/question-bank-exams.json, tools/exam-question-bank.js) for each guide, 23/12/2026 */
+  const BANKS = { singapore: ['psle', 'sec-math'], australia: ['naplan'], india: ['cbse-10', 'jee-main'], england: ['gcse', 'edexcel-igcse'], 'usa-high-school': ['sat', 'act', 'ap-precalculus', 'ap-calculus', 'ap-statistics'] };
+  const CONTESTS = ['amc8', 'amc10-12', 'kangaroo'];
+  const QB = readJson('question-bank-exams.json'), bankTitle = new Map(((QB && QB.exams) || []).map((e) => [e.id, e.title]));
+  const bankLinks = (d, ids) => ids.filter((id) => bankTitle.has(id) && examBankDir).map((id) => '<a href="' + relDir(d, px.join(examBankDir(lang), id)) + '">' + esc(bankTitle.get(id)[L]) + '</a>').join(' · ');
   const guides = () => (GD && GD.guides) || [];
   const guideDir = (g, lg) => px.join(dirOf('level', lg), g.id);
   const lessonLinks = (d, ids, none) => {
@@ -149,10 +172,22 @@ function build(lang, x) {
       (l.chapter.grade.exam ? ' <small>(' + esc(l.chapter.grade[L]) + ')</small>' : ' <small>(' + esc(U.grade(l.chapter.grade.n)) + ')</small>')).join(' · ') : '<span class="world-none">' + esc(none) + '</span>';
   };
 
+  /* quick placement check (data/placement.json, 23/12/2026): graded in the browser by assets/world.js, nothing is stored */
+  const quiz = (d) => {
+    if (!QUIZ || !QUIZ.questions) return '';
+    const urls = {};
+    for (let n = 1; n <= 12; n++) { const g = gradeOf(n); if (g) urls[n] = [relDir(d, gradeDir(lang, g)), U.grade(n)]; }
+    const words = { result: T.quizResult, all: T.quizAll, ans: T.quizAns };
+    return '<section class="world-quiz" id="placement" data-urls="' + esc(JSON.stringify(urls)) + '" data-t="' + esc(JSON.stringify(words)) + '"><h2>' + esc(T.quizH) + '</h2>\n<p>' + esc(T.quizLead) + '</p>\n<ol>' +
+      QUIZ.questions.map((q, i) => '<li data-g="' + q.grade + '" data-a="' + q.answer + '"><p>' + rich(q[L]) + '</p><div class="world-opts">' +
+        q.options[L].map((o, j) => '<label><input type="radio" name="pq' + i + '" value="' + j + '"> ' + rich(o) + '</label>').join('') + '</div><p class="world-q-ans" hidden></p></li>').join('\n') +
+      '</ol>\n<p><button type="button" class="btn btn-primary world-quiz-go">' + esc(T.quizBtn) + '</button></p>\n<p class="world-quiz-out" role="status" aria-live="polite"></p>\n<p class="world-note">' + esc(T.quizNote) + '</p></section>\n';
+  };
+
   /* 1. Find your level */
   page('level', T.levelTitle, T.levelLead, (d) => {
     const sys = D.systems;
-    let h = '<p>' + esc(T.levelHow) + '</p>\n<div class="table-wrap"><table class="world-table"><thead><tr><th>' + esc(T.grade) + '</th><th>' + esc(T.age) + '</th>' +
+    let h = quiz(d) + '<p>' + esc(T.levelHow) + '</p>\n<div class="table-wrap"><table class="world-table"><thead><tr><th>' + esc(T.grade) + '</th><th>' + esc(T.age) + '</th>' +
       sys.map((s) => '<th>' + esc(s[L]) + '</th>').join('') + '</tr></thead><tbody>\n';
     D.levels.forEach((r) => {
       const g = gradeOf(r.n);
@@ -172,8 +207,9 @@ function build(lang, x) {
     if (G.length || CORE) h += '<h2>' + esc(T.byCountryH) + '</h2>\n<p>' + esc(T.byCountryLead) + '</p>\n<ul class="world-paths">' +
       G.map((g) => '<li><a href="' + relDir(d, guideDir(g, lang)) + '"><b>' + esc(g[L].title) + '</b></a><span>' + esc(g[L].exam) + '</span></li>').join('') +
       (CORE ? '<li><a href="' + relDir(d, dirOf('core', lang)) + '"><b>' + esc(T.coreNav) + '</b></a><span>' + esc(T.coreDesc) + '</span></li>' : '') + '</ul>\n';
+    if (bankLinks(d, CONTESTS)) h += '<h2>' + esc(T.contestsH) + '</h2>\n<p>' + esc(T.contestsLead) + ' ' + bankLinks(d, CONTESTS) + '</p>\n';
     return h + '<p><a href="' + relDir(d, dirOf('topics', lang)) + '">🔎 ' + esc(T.topicsNav) + ' →</a> · <a href="' + relDir(d, dirOf('glossary', lang)) + '">📖 ' + esc(T.glossNav) + ' →</a></p>\n';
-  });
+  }, { math: true });
 
   /* 2. Topic index A–Z */
   const coll = new Intl.Collator(lang === 'vi' ? 'vi' : 'en');
@@ -216,7 +252,8 @@ function build(lang, x) {
       '<h2>' + esc(T.guideTopics) + '</h2>\n' + filterBox(T.filter, 'world-topic') +
       g.sections.map((sec) => '<h3>' + esc(sec[L]) + '</h3>\n' + sec.items.map((it) => '<section class="world-topic" data-k="' + esc((it.en + ' ' + it.vi).toLowerCase()) + '"><p><b>' + esc(it[L]) + '</b><br>' + lessonLinks(d, it.lessons, T.guideNone) + '</p></section>').join('\n')).join('\n') +
       (g.tips && g.tips.length ? '<h2>' + esc(T.guideTips) + '</h2>\n<ul>' + g.tips.map((f) => '<li>' + esc(f[L]) + '</li>').join('') + '</ul>\n' : '') +
-      (g.sources && g.sources.length ? '<p class="world-note">' + esc(T.guideChecked) + ' ' + g.sources.map((s) => '<a href="' + esc(s.url) + '" rel="noopener">' + esc(s.name) + '</a>').join(', ') + '.</p>\n' : '') +
+      (BANKS[g.id] && bankLinks(d, BANKS[g.id]) ? '<h2>' + esc(T.bankH) + '</h2>\n<p>' + esc(T.bankLead) + '</p>\n<p class="world-banks">🎯 ' + bankLinks(d, BANKS[g.id]) + '</p>\n' : '') +
+      (g.sources && g.sources.length ? '<p class="world-note">' + esc(T.guideChecked(g.checked || '2026-12-22')) + ' ' + g.sources.map((s) => '<a href="' + esc(s.url) + '" rel="noopener">' + esc(s.name) + '</a>').join(', ') + '.</p>\n' : '') +
       '<p><a href="' + relDir(d, lvl) + '">' + esc(T.guideBack) + '</a> · <a href="' + relDir(d, dirOf('topics', lang)) + '">🔎 ' + esc(T.topicsNav) + '</a></p></article>';
     put(lang, d, alt, shell({ lang, dir: d, altDir: alt, title: seoTitle(t.title), description: clip(t.lead, 160), body, styles: ['assets/world.css'], scripts: ['assets/world.js'],
       jsonld: [crumbLD([{ name: U.home, url: abs(homeDir(lang)) }, { name: T.levelNav, url: abs(lvl) }, { name: t.title, url: abs(d) }])] }), x.modified);
@@ -268,11 +305,14 @@ function build(lang, x) {
     else if (!row.others.some((o) => o.toLowerCase() === t[second].toLowerCase())) row.others.push(t[second]);
   });
   const terms = [...rows.values()].sort((a, b) => coll.compare(plain(a[first]), plain(b[first])));
+  const meaning = new Map(Object.entries((PLAIN && PLAIN.terms) || {}).map(([k, v]) => [k.toLowerCase(), v]));
+  const meanOf = (t) => (lang === 'en' ? meaning.get(String(t.en).toLowerCase()) : '') || '';
   page('glossary', T.glossTitle, T.glossLead, (d) => {
-    let h = filterBox(T.glossFilter, 'world-term') + '<p class="world-count">' + esc(T.words(terms.length)) + ' · <a href="#say">' + esc(T.sayH) + '</a> · <a href="#uk-us">' + esc(T.ukUsH) + '</a></p>\n' +
+    const nMean = terms.filter(meanOf).length;
+    let h = filterBox(T.glossFilter, 'world-term') + '<p class="world-count">' + esc(T.words(terms.length)) + (nMean ? ' · ' + esc(T.plainN(nMean)) : '') + ' · <a href="#say">' + esc(T.sayH) + '</a> · <a href="#uk-us">' + esc(T.ukUsH) + '</a></p>\n' +
       '<dl class="world-gloss">\n';
     terms.forEach((t) => {
-      h += '<div class="world-term" data-k="' + esc(plain(t[first] + ' ' + t.others.join(' ')).toLowerCase()) + '"><dt lang="' + first + '">' + rich(t[first]) + '</dt><dd><span lang="' + second + '">' + t.others.map(rich).join(' · ') + '</span>' +
+      h += '<div class="world-term" data-k="' + esc(plain(t[first] + ' ' + t.others.join(' ')).toLowerCase()) + '"><dt lang="' + first + '">' + rich(t[first]) + (meanOf(t) ? '<span class="world-mean">' + esc(meanOf(t)) + '</span>' : '') + '</dt><dd><span lang="' + second + '">' + t.others.map(rich).join(' · ') + '</span>' +
         (t.note ? ' <small>' + esc(t.note) + '</small>' : '') +
         (t.l ? ' <a class="world-src" href="' + relDir(d, lessonDir(lang, t.l)) + '" title="' + esc(t.l.content[lang].meta.title || '') + '">' + esc(U.grade(t.l.chapter.grade.n)) + ' ' + esc(T.seeLesson) + '</a>' : '') + '</dd></div>\n';
     });

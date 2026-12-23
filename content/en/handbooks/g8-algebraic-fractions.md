@@ -24,7 +24,7 @@ Two algebraic fractions $\dfrac{A}{B}$ and $\dfrac{C}{D}$ are **equal** if $A\cd
 
 :::theorem The basic property of algebraic fractions
 - If we multiply the numerator and the denominator of a fraction by the same non-zero polynomial, we get a fraction equal to the original: $\dfrac{A}{B}=\dfrac{A\cdot M}{B\cdot M}$ ($M$ a non-zero polynomial).
-- If we divide the numerator and the denominator by a common factor, we get a fraction equal to the original: $\dfrac{A}{B}=\dfrac{A:N}{B:N}$ ($N$ a common factor).
+- If we divide the numerator and the denominator by a common factor, we get a fraction equal to the original: $\dfrac{A}{B}=\dfrac{A\div N}{B\div N}$ ($N$ a common factor).
 :::
 
 :::theorem Adding and subtracting with the same denominator

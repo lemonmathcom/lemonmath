@@ -89,7 +89,7 @@ The two diagonals of a rectangle are equal, so
 $$NQ=MP=13\ \text{cm}.$$
 
 The point $O$ is the midpoint of the diagonal $MP$, so
-$$OM=MP:2=13:2=6.5\ (\text{cm}).$$
+$$OM=MP\div2=13\div2=6.5\ (\text{cm}).$$
 
 So $PQ=12$ cm, $QM=5$ cm, $NQ=13$ cm and $OM=6.5$ cm.
 :::
@@ -343,7 +343,7 @@ A rectangular garden has a perimeter of $70$ m and a length of $20$ m. Find the 
 
 ::solution
 Half the perimeter of the garden is
-$$70:2=35\ (\text{m}).$$
+$$70\div2=35\ (\text{m}).$$
 
 Half the perimeter equals the length plus the width, so the width is
 $$35-20=15\ (\text{m}).$$

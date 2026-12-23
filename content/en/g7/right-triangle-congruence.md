@@ -77,7 +77,7 @@ mark D F 2
 :::
 
 :::example Two legs equal
-Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $AB=DE=3$ cm and $AC=DF=4$ cm. Prove that $\triangle ABC\equiv\triangle DEF$, and deduce that $BC=EF$.
+Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $AB=DE=3$ cm and $AC=DF=4$ cm. Prove that $\triangle ABC\cong\triangle DEF$, and deduce that $BC=EF$.
 
 **Solution.** Consider triangles $ABC$ and $DEF$. We have:
 
@@ -85,7 +85,7 @@ Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$,
 - $\angle BAC=\angle EDF$ ($=90^\circ$) (given);
 - $AC=DF$ ($=4$ cm) (given).
 
-Hence $\triangle ABC\equiv\triangle DEF$ (LL).
+Hence $\triangle ABC\cong\triangle DEF$ (LL).
 
 So $BC=EF$ (corresponding hypotenuses).
 :::
@@ -109,7 +109,7 @@ angle D E F "β"
 :::
 
 :::example Leg and adjacent acute angle
-Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $AB=DE$ and $\angle B=\angle E$. Prove that $\triangle ABC\equiv\triangle DEF$, and deduce that $AC=DF$ and $BC=EF$.
+Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $AB=DE$ and $\angle B=\angle E$. Prove that $\triangle ABC\cong\triangle DEF$, and deduce that $AC=DF$ and $BC=EF$.
 
 **Solution.** Consider triangles $ABC$ and $DEF$. We have:
 
@@ -117,7 +117,7 @@ Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$,
 - $AB=DE$ (given);
 - $\angle B=\angle E$ (given).
 
-The side $AB$ lies between $\angle A$ and $\angle B$, and the side $DE$ lies between $\angle D$ and $\angle E$. Hence $\triangle ABC\equiv\triangle DEF$ (LA).
+The side $AB$ lies between $\angle A$ and $\angle B$, and the side $DE$ lies between $\angle D$ and $\angle E$. Hence $\triangle ABC\cong\triangle DEF$ (LA).
 
 So $AC=DF$ and $BC=EF$ (corresponding sides).
 :::
@@ -147,7 +147,7 @@ The point $M$ lies on the bisector $Oz$ of the angle $xOy$. Draw $MA\perp Ox$ at
 - $OM$ is a common hypotenuse;
 - $\angle AOM=\angle BOM$ (because $Oz$ bisects the angle $xOy$).
 
-The two right-angled triangles have equal hypotenuses and an equal acute angle, so $\triangle OAM\equiv\triangle OBM$ (HA).
+The two right-angled triangles have equal hypotenuses and an equal acute angle, so $\triangle OAM\cong\triangle OBM$ (HA).
 
 So $MA=MB$ (corresponding sides).
 
@@ -179,7 +179,7 @@ The point $M$ lies inside the angle $xOy$. Draw $MA\perp Ox$ at $A$ and $MB\perp
 - $OM$ is a common hypotenuse;
 - $MA=MB$ (given), and these are legs.
 
-Hence $\triangle OAM\equiv\triangle OBM$ (HL). So $\angle AOM=\angle BOM$ (corresponding angles).
+Hence $\triangle OAM\cong\triangle OBM$ (HL). So $\angle AOM=\angle BOM$ (corresponding angles).
 
 Since $M$ lies inside the angle $xOy$, the ray $OM$ lies between $Ox$ and $Oy$. So $OM$ is the bisector of the angle $xOy$.
 :::
@@ -217,7 +217,7 @@ An aerial $OT$ is $4$ m high and stands upright on level ground. Two guy wires $
 - $TA=TB$ ($=5$ m), the two hypotenuses (given);
 - $OT$ is a common leg.
 
-Hence $\triangle OAT\equiv\triangle OBT$ (HL). So $OB=OA=3$ m, and the two wires slope at the same angle to the ground: $\angle TAO=\angle TBO$.
+Hence $\triangle OAT\cong\triangle OBT$ (HL). So $OB=OA=3$ m, and the two wires slope at the same angle to the ground: $\angle TAO=\angle TBO$.
 
 So $OB=3$ m.
 
@@ -236,7 +236,7 @@ In triangle $ABC$, right-angled at $B$, and triangle $CDA$, right-angled at $D$,
 - $AC$ is a common hypotenuse;
 - $AB=CD$ (opposite sides of a rectangle).
 
-Hence $\triangle ABC=\triangle CDA$ (HL).
+Hence $\triangle ABC\cong\triangle CDA$ (HL).
 
 Congruent triangles fit exactly on top of each other, so their areas are equal.
 
@@ -285,7 +285,7 @@ The two right-angled triangles at the aerial have equal hypotenuses and share th
 :::exercise
 Triangle $ABC$ is right-angled at $A$ and triangle $MNP$ is right-angled at $M$, with $AB=MN=6$ cm and $AC=MP=8$ cm.
 
-a) Prove that $\triangle ABC\equiv\triangle MNP$.
+a) Prove that $\triangle ABC\cong\triangle MNP$.
 
 b) Given that $BC=10$ cm, find $NP$.
 
@@ -303,17 +303,17 @@ a) Consider triangles $ABC$ and $MNP$. We have:
 - $\angle BAC=\angle NMP$ ($=90^\circ$) (given);
 - $AC=MP$ ($=8$ cm) (given).
 
-Hence $\triangle ABC\equiv\triangle MNP$ (LL).
+Hence $\triangle ABC\cong\triangle MNP$ (LL).
 
 b) So $NP=BC=10$ cm (corresponding hypotenuses).
 
-So $\triangle ABC\equiv\triangle MNP$ and $NP=10$ cm.
+So $\triangle ABC\cong\triangle MNP$ and $NP=10$ cm.
 
 **Answer.** $NP=10$ cm.
 :::
 
 :::exercise
-Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $AC=DF=5$ cm and $\angle C=\angle F=35^\circ$. Prove that $\triangle ABC\equiv\triangle DEF$ and find $\angle E$.
+Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $AC=DF=5$ cm and $\angle C=\angle F=35^\circ$. Prove that $\triangle ABC\cong\triangle DEF$ and find $\angle E$.
 
 ::hint
 **What you need:** a leg and an adjacent acute angle equal make two right-angled triangles congruent; the acute angles of a right-angled triangle add up to $90^\circ$.
@@ -329,7 +329,7 @@ Consider triangles $ABC$ and $DEF$. We have:
 - $AC=DF$ ($=5$ cm) (given);
 - $\angle C=\angle F$ ($=35^\circ$) (given).
 
-Hence $\triangle ABC\equiv\triangle DEF$ (LA).
+Hence $\triangle ABC\cong\triangle DEF$ (LA).
 
 So $\angle E=\angle B$ (corresponding angles). In triangle $ABC$, right-angled at $A$, we have $\angle B=90^\circ-\angle C=90^\circ-35^\circ=55^\circ$. So $\angle E=55^\circ$.
 
@@ -357,17 +357,17 @@ d) $BC=NP$ and $AC=MN$.
 ::solution
 The triangles $ABC$ (right-angled at $A$) and $MNP$ (right-angled at $M$) already have one pair of equal right angles: $\angle A=\angle M=90^\circ$. We examine each condition.
 
-a) $AB$ and $MN$ are legs adjacent to the acute angles $\angle B$ and $\angle N$. We have $AB=MN$ and $\angle B=\angle N$. By the leg–acute angle condition (LA), the triangles are congruent. The corresponding vertices are $A\leftrightarrow M$, $B\leftrightarrow N$, $C\leftrightarrow P$, so $\triangle ABC\equiv\triangle MNP$.
+a) $AB$ and $MN$ are legs adjacent to the acute angles $\angle B$ and $\angle N$. We have $AB=MN$ and $\angle B=\angle N$. By the leg–acute angle condition (LA), the triangles are congruent. The corresponding vertices are $A\leftrightarrow M$, $B\leftrightarrow N$, $C\leftrightarrow P$, so $\triangle ABC\cong\triangle MNP$.
 
-b) $BC$ and $NP$ are the hypotenuses and $\angle C=\angle P$ are corresponding acute angles. By the hypotenuse–acute angle condition (HA), the triangles are congruent. The corresponding vertices are $A\leftrightarrow M$, $B\leftrightarrow N$, $C\leftrightarrow P$, so $\triangle ABC\equiv\triangle MNP$.
+b) $BC$ and $NP$ are the hypotenuses and $\angle C=\angle P$ are corresponding acute angles. By the hypotenuse–acute angle condition (HA), the triangles are congruent. The corresponding vertices are $A\leftrightarrow M$, $B\leftrightarrow N$, $C\leftrightarrow P$, so $\triangle ABC\cong\triangle MNP$.
 
 c) Only two pairs of acute angles are equal and no pair of sides is known to be equal. Right-angled triangles with the same angles can have different sizes, so this is not enough to conclude that the triangles are congruent.
 
-d) $BC$ and $NP$ are the hypotenuses and $AC$ and $MN$ are legs. By the hypotenuse–leg condition (HL), the triangles are congruent. Since $AC=MN$, the vertex $C$ corresponds to $N$; since $A$ corresponds to $M$, the vertex $B$ corresponds to $P$. Hence $\triangle ABC\equiv\triangle MPN$.
+d) $BC$ and $NP$ are the hypotenuses and $AC$ and $MN$ are legs. By the hypotenuse–leg condition (HL), the triangles are congruent. Since $AC=MN$, the vertex $C$ corresponds to $N$; since $A$ corresponds to $M$, the vertex $B$ corresponds to $P$. Hence $\triangle ABC\cong\triangle MPN$.
 
-So in a) and b) the triangles are congruent with $\triangle ABC\equiv\triangle MNP$; in c) the condition is not enough; in d) the triangles are congruent with $\triangle ABC\equiv\triangle MPN$.
+So in a) and b) the triangles are congruent with $\triangle ABC\cong\triangle MNP$; in c) the condition is not enough; in d) the triangles are congruent with $\triangle ABC\cong\triangle MPN$.
 
-**Answer.** a) LA, $\triangle ABC\equiv\triangle MNP$. b) HA, $\triangle ABC\equiv\triangle MNP$. c) Not enough. d) HL, $\triangle ABC\equiv\triangle MPN$.
+**Answer.** a) LA, $\triangle ABC\cong\triangle MNP$. b) HA, $\triangle ABC\cong\triangle MNP$. c) Not enough. d) HL, $\triangle ABC\cong\triangle MPN$.
 :::
 
 :::exercise
@@ -386,7 +386,7 @@ Consider triangle $OAM$, right-angled at $A$, and triangle $OBM$, right-angled a
 - $OM$ is a common hypotenuse;
 - $MA=MB$ (given).
 
-Hence $\triangle OAM\equiv\triangle OBM$ (HL). So $OA=OB$ (corresponding sides).
+Hence $\triangle OAM\cong\triangle OBM$ (HL). So $OA=OB$ (corresponding sides).
 
 So $OA=OB$.
 
@@ -411,7 +411,7 @@ Consider these two triangles. We have:
 - $AT=A'T'$ ($=4$ m), the two hypotenuses (given);
 - $HA=H'A'$ ($=1.5$ m), the two legs (given).
 
-Hence $\triangle HAT\equiv\triangle H'A'T'$ (HL). So $HT=H'T'$ and $\angle HAT=\angle H'A'T'$.
+Hence $\triangle HAT\cong\triangle H'A'T'$ (HL). So $HT=H'T'$ and $\angle HAT=\angle H'A'T'$.
 
 So the two ladders reach the same height and slope at the same angle.
 
@@ -434,7 +434,7 @@ Consider triangle $AHB$, right-angled at $H$, and triangle $AHC$, right-angled a
 - $AB=AC$ (given), the two hypotenuses;
 - $AH$ is a common leg.
 
-Hence $\triangle AHB\equiv\triangle AHC$ (HL). So $HB=HC$ and $\angle BAH=\angle CAH$ (corresponding sides and angles).
+Hence $\triangle AHB\cong\triangle AHC$ (HL). So $HB=HC$ and $\angle BAH=\angle CAH$ (corresponding sides and angles).
 
 So $HB=HC$ and $\angle BAH=\angle CAH$.
 
@@ -442,7 +442,7 @@ So $HB=HC$ and $\angle BAH=\angle CAH$.
 :::
 
 :::exercise
-Triangle $ABC$ is right-angled at $A$. On the ray opposite to the ray $AB$, take a point $D$ with $AD=AB$. Prove that $\triangle ABC\equiv\triangle ADC$ and that $CB=CD$.
+Triangle $ABC$ is right-angled at $A$. On the ray opposite to the ray $AB$, take a point $D$ with $AD=AB$. Prove that $\triangle ABC\cong\triangle ADC$ and that $CB=CD$.
 
 ::hint
 **What you need:** two legs equal; adjacent angles on a straight line add up to $180^\circ$.
@@ -459,11 +459,11 @@ Consider triangle $ABC$, right-angled at $A$, and triangle $ADC$, right-angled a
 - $AB=AD$ (given);
 - $AC$ is a common leg.
 
-Hence $\triangle ABC\equiv\triangle ADC$ (LL). So $CB=CD$ (corresponding hypotenuses).
+Hence $\triangle ABC\cong\triangle ADC$ (LL). So $CB=CD$ (corresponding hypotenuses).
 
-So $\triangle ABC\equiv\triangle ADC$ and $CB=CD$.
+So $\triangle ABC\cong\triangle ADC$ and $CB=CD$.
 
-**Answer.** $\triangle ABC\equiv\triangle ADC$; $CB=CD$.
+**Answer.** $\triangle ABC\cong\triangle ADC$; $CB=CD$.
 :::
 
 :::exercise Challenge
@@ -471,7 +471,7 @@ Triangle $ABC$ is acute with $AB=AC$. Draw $BE\perp AC$ ($E$ on the side $AC$) a
 
 a) Prove that $BE=CD$ and $AD=AE$.
 
-b) Prove that $\triangle BDC\equiv\triangle CEB$.
+b) Prove that $\triangle BDC\cong\triangle CEB$.
 
 c) Deduce that $\angle ABC=\angle ACB$.
 
@@ -489,7 +489,7 @@ a) Consider triangle $ABE$, right-angled at $E$, and triangle $ACD$, right-angle
 - $AB=AC$ (given), the two hypotenuses;
 - $\angle A$ is a common acute angle.
 
-Hence $\triangle ABE\equiv\triangle ACD$ (HA). So $BE=CD$ and $AE=AD$ (corresponding sides).
+Hence $\triangle ABE\cong\triangle ACD$ (HA). So $BE=CD$ and $AE=AD$ (corresponding sides).
 
 b) Since triangle $ABC$ is acute, $D$ lies on the side $AB$ and $E$ lies on the side $AC$. So $BD=AB-AD=AC-AE=CE$.
 
@@ -498,13 +498,13 @@ Consider triangle $BDC$, right-angled at $D$, and triangle $CEB$, right-angled a
 - $BC$ is a common hypotenuse;
 - $BD=CE$ (shown above).
 
-Hence $\triangle BDC\equiv\triangle CEB$ (HL).
+Hence $\triangle BDC\cong\triangle CEB$ (HL).
 
 c) From b), $\angle DBC=\angle ECB$ (corresponding angles), that is, $\angle ABC=\angle ACB$.
 
 So a), b) and c) are proved.
 
-**Answer.** a) $BE=CD$, $AD=AE$. b) $\triangle BDC\equiv\triangle CEB$. c) $\angle ABC=\angle ACB$.
+**Answer.** a) $BE=CD$, $AD=AE$. b) $\triangle BDC\cong\triangle CEB$. c) $\angle ABC=\angle ACB$.
 :::
 
 ## Mini test
@@ -530,18 +530,18 @@ $AB$, $AC$ and $DE$, $DF$ are all legs, and the right angle between them is equa
 
 ::mc TH
 Triangle $ABC$ is right-angled at $A$ and triangle $MNP$ is right-angled at $M$, with $BC=NP$ and $\angle C=\angle P$. Which statement is correct?
-A. $\triangle ABC\equiv\triangle MPN$.
-B. $\triangle ABC\equiv\triangle NMP$.
+A. $\triangle ABC\cong\triangle MPN$.
+B. $\triangle ABC\cong\triangle NMP$.
 C. There is not enough information to conclude.
-D. $\triangle ABC\equiv\triangle MNP$.
+D. $\triangle ABC\cong\triangle MNP$.
 ::key D
 Since $\angle C=\angle P$, $C$ corresponds to $P$, so $B$ corresponds to $N$ and $A$ to $M$; the triangles are congruent by HA.
 
 ::mc TH
 Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $\angle B=\angle E$ and $\angle C=\angle F$. Which statement is correct?
-A. $\triangle ABC\equiv\triangle DEF$ (LA).
+A. $\triangle ABC\cong\triangle DEF$ (LA).
 B. There is not enough information to conclude that the triangles are congruent.
-C. $\triangle ABC\equiv\triangle DEF$ (HA).
+C. $\triangle ABC\cong\triangle DEF$ (HA).
 D. $AB=DE$.
 ::key B
 Two pairs of equal acute angles only tell us the triangles have the same shape; we still need one pair of equal sides.
@@ -558,12 +558,12 @@ a) True: $BC=NP$ (hypotenuses) and $AB=MN$ (legs). b) False: $MP=AC=8$ cm. c) Tr
 ::sa VD
 In the aerial problem, change the measurement to $OA=2.4$ m. Find $OB$ (in metres).
 ::key 2.4
-$\triangle OAT\equiv\triangle OBT$ (HL), so $OB=OA=2.4$ m.
+$\triangle OAT\cong\triangle OBT$ (HL), so $OB=OA=2.4$ m.
 
 ::sa VD
 Triangle $ABC$ is right-angled at $A$ and triangle $DEF$ is right-angled at $D$, with $BC=EF=10$ cm and $\angle B=\angle E$. Given that $AC=6$ cm, find $DF$ (in cm).
 ::key 6
-$\triangle ABC\equiv\triangle DEF$ (HA), so $DF=AC=6$ cm.
+$\triangle ABC\cong\triangle DEF$ (HA), so $DF=AC=6$ cm.
 
 ::sa VD
 A vertical flagpole is held by two ropes of equal length, stretched from the same point on the pole to two pegs on opposite sides. The foot of the pole and the two pegs lie in a straight line. The first peg is $2.4$ m from the foot of the pole. How far apart are the pegs, in metres?

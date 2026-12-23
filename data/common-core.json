@@ -282,7 +282,9 @@
    "domain": "G",
    "en": "Put small shapes together to make bigger shapes.",
    "vi": "Ghép các hình nhỏ thành một hình lớn hơn.",
-   "lessons": []
+   "lessons": [
+    "combining-shapes"
+   ]
   },
   {
    "code": "1.OA.A.1",
@@ -303,7 +305,9 @@
    "domain": "OA",
    "en": "Solve word problems that add three whole numbers with a total up to 20.",
    "vi": "Giải bài toán có lời văn cộng ba số, tổng không quá 20.",
-   "lessons": []
+   "lessons": [
+    "addition-crossing-10"
+   ]
   },
   {
    "code": "1.OA.B.3",
@@ -494,7 +498,9 @@
    "domain": "G",
    "en": "Combine flat or solid shapes to make new composite shapes.",
    "vi": "Ghép các hình phẳng hay hình khối để tạo thành hình mới.",
-   "lessons": []
+   "lessons": [
+    "combining-shapes"
+   ]
   },
   {
    "code": "1.G.A.3",
@@ -635,7 +641,9 @@
    "domain": "NBT",
    "en": "Add or subtract 10 or 100 from a number between 100 and 900 mentally.",
    "vi": "Nhẩm cộng hoặc trừ 10, 100 với một số từ 100 đến 900.",
-   "lessons": []
+   "lessons": [
+    "three-digit-numbers"
+   ]
   },
   {
    "code": "2.NBT.B.9",
@@ -656,7 +664,8 @@
    "vi": "Đo độ dài bằng dụng cụ phù hợp như thước kẻ, thước mét.",
    "lessons": [
     "decimetres-metres-kilometres",
-    "longer-and-shorter"
+    "longer-and-shorter",
+    "us-customary-units"
    ]
   },
   {
@@ -990,7 +999,9 @@
    "domain": "MD",
    "en": "Measure lengths to halves and quarters of a unit and show them on a line plot.",
    "vi": "Đo độ dài đến nửa, một phần tư đơn vị và biểu diễn trên biểu đồ chấm.",
-   "lessons": []
+   "lessons": [
+    "line-plots-fractions"
+   ]
   },
   {
    "code": "3.MD.C.5",
@@ -1107,7 +1118,9 @@
    "domain": "OA",
    "en": "Make number or shape patterns from a rule and notice their features.",
    "vi": "Tạo dãy số hay dãy hình theo quy tắc và nhận ra đặc điểm của dãy.",
-   "lessons": []
+   "lessons": [
+    "number-shape-patterns"
+   ]
   },
   {
    "code": "4.NBT.A.1",
@@ -1265,7 +1278,8 @@
     "decimetres-metres-kilometres",
     "yen-ta-tonnes",
     "square-dm-m-mm",
-    "units-of-time"
+    "units-of-time",
+    "us-customary-units"
    ]
   },
   {
@@ -1298,7 +1312,9 @@
    "domain": "MD",
    "en": "Show fractional measurements on a line plot and solve problems from it.",
    "vi": "Biểu diễn số đo dạng phân số trên biểu đồ chấm và giải bài toán từ đó.",
-   "lessons": []
+   "lessons": [
+    "line-plots-fractions"
+   ]
   },
   {
    "code": "4.MD.C.5",
@@ -1394,7 +1410,9 @@
    "domain": "OA",
    "en": "Make two number patterns from rules, pair them up and graph the pairs.",
    "vi": "Lập hai dãy số theo quy tắc, ghép thành cặp và biểu diễn trên mặt phẳng tọa độ.",
-   "lessons": []
+   "lessons": [
+    "number-shape-patterns"
+   ]
   },
   {
    "code": "5.NBT.A.1",
@@ -1525,7 +1543,9 @@
    "domain": "NF",
    "en": "See multiplication as resizing and predict whether a product grows or shrinks.",
    "vi": "Hiểu phép nhân là phóng to, thu nhỏ và đoán tích lớn hơn hay nhỏ hơn.",
-   "lessons": []
+   "lessons": [
+    "multiplying-fractions"
+   ]
   },
   {
    "code": "5.NF.B.6",
@@ -1568,7 +1588,9 @@
    "domain": "MD",
    "en": "Make line plots of fractional data and solve problems with them.",
    "vi": "Lập biểu đồ chấm với dữ liệu dạng phân số và giải bài toán từ đó.",
-   "lessons": []
+   "lessons": [
+    "line-plots-fractions"
+   ]
   },
   {
    "code": "5.MD.C.3",
@@ -1899,7 +1921,9 @@
    "domain": "G",
    "en": "Draw polygons on the coordinate plane and find side lengths from coordinates.",
    "vi": "Vẽ đa giác trên mặt phẳng tọa độ và tính độ dài cạnh từ tọa độ.",
-   "lessons": []
+   "lessons": [
+    "coordinate-transformations"
+   ]
   },
   {
    "code": "6.G.A.4",
@@ -2114,7 +2138,9 @@
    "domain": "G",
    "en": "Describe the flat shapes made by slicing prisms and pyramids.",
    "vi": "Mô tả hình phẳng tạo ra khi cắt hình lăng trụ, hình chóp.",
-   "lessons": []
+   "lessons": [
+    "cross-sections-of-solids"
+   ]
   },
   {
    "code": "7.G.B.4",
@@ -2158,7 +2184,8 @@
    "en": "Understand that a fair, representative sample lets us draw conclusions about a population.",
    "vi": "Hiểu mẫu khảo sát đại diện giúp rút ra kết luận về cả tổng thể.",
    "lessons": [
-    "g7-collecting-classifying-data"
+    "g7-collecting-classifying-data",
+    "random-samples"
    ]
   },
   {
@@ -2167,7 +2194,9 @@
    "domain": "SP",
    "en": "Use random samples to estimate features of a population and judge the error.",
    "vi": "Dùng mẫu ngẫu nhiên để ước lượng đặc điểm tổng thể và đánh giá sai lệch.",
-   "lessons": []
+   "lessons": [
+    "random-samples"
+   ]
   },
   {
    "code": "7.SP.B.3",
@@ -2289,7 +2318,9 @@
    "domain": "EE",
    "en": "Estimate very large or very small numbers as a digit times a power of 10.",
    "vi": "Ước lượng số rất lớn hay rất nhỏ dưới dạng một chữ số nhân lũy thừa của 10.",
-   "lessons": []
+   "lessons": [
+    "standard-form"
+   ]
   },
   {
    "code": "8.EE.A.4",
@@ -2297,7 +2328,9 @@
    "domain": "EE",
    "en": "Calculate with numbers in scientific notation and choose sensible units.",
    "vi": "Tính toán với số viết dạng kí hiệu khoa học và chọn đơn vị hợp lí.",
-   "lessons": []
+   "lessons": [
+    "standard-form"
+   ]
   },
   {
    "code": "8.EE.B.5",
@@ -2406,7 +2439,9 @@
    "domain": "G",
    "en": "Check that rotations, reflections and translations keep lengths and angles.",
    "vi": "Kiểm tra phép quay, đối xứng, tịnh tiến giữ nguyên độ dài và góc.",
-   "lessons": []
+   "lessons": [
+    "coordinate-transformations"
+   ]
   },
   {
    "code": "8.G.A.2",
@@ -2415,7 +2450,8 @@
    "en": "See congruent figures as ones linked by a sequence of rigid moves.",
    "vi": "Hiểu hai hình bằng nhau khi có thể chồng khít qua các phép dời hình.",
    "lessons": [
-    "congruent-triangles-sss"
+    "congruent-triangles-sss",
+    "coordinate-transformations"
    ]
   },
   {
@@ -2424,7 +2460,9 @@
    "domain": "G",
    "en": "Describe how dilations, translations, rotations and reflections change coordinates.",
    "vi": "Mô tả tọa độ thay đổi thế nào qua phép vị tự, tịnh tiến, quay, đối xứng.",
-   "lessons": []
+   "lessons": [
+    "coordinate-transformations"
+   ]
   },
   {
    "code": "8.G.A.4",
@@ -2434,7 +2472,8 @@
    "vi": "Hiểu hai hình đồng dạng khi liên hệ qua phép dời hình và phép vị tự.",
    "lessons": [
     "similar-shapes",
-    "similar-triangles"
+    "similar-triangles",
+    "coordinate-transformations"
    ]
   },
   {
@@ -2498,7 +2537,9 @@
    "domain": "SP",
    "en": "Make scatter plots and describe patterns such as clusters, outliers and trends.",
    "vi": "Vẽ biểu đồ phân tán và mô tả cụm điểm, giá trị ngoại lai, xu hướng.",
-   "lessons": []
+   "lessons": [
+    "scatter-plots-two-way-tables"
+   ]
   },
   {
    "code": "8.SP.A.2",
@@ -2506,7 +2547,9 @@
    "domain": "SP",
    "en": "Fit a straight line to scatter-plot data and judge how well it fits.",
    "vi": "Vẽ đường thẳng phù hợp với dữ liệu phân tán và đánh giá độ khớp.",
-   "lessons": []
+   "lessons": [
+    "scatter-plots-two-way-tables"
+   ]
   },
   {
    "code": "8.SP.A.3",
@@ -2514,7 +2557,9 @@
    "domain": "SP",
    "en": "Use a linear model's equation to answer questions and interpret slope.",
    "vi": "Dùng phương trình mô hình tuyến tính để trả lời câu hỏi và hiểu hệ số góc.",
-   "lessons": []
+   "lessons": [
+    "scatter-plots-two-way-tables"
+   ]
   },
   {
    "code": "8.SP.A.4",
@@ -2522,7 +2567,9 @@
    "domain": "SP",
    "en": "Use two-way tables of counts and relative frequencies to look for associations.",
    "vi": "Dùng bảng hai chiều về tần số, tần số tương đối để tìm mối liên hệ.",
-   "lessons": []
+   "lessons": [
+    "scatter-plots-two-way-tables"
+   ]
   }
  ]
 }

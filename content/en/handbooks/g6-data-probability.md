@@ -406,12 +406,12 @@ Using the table, what is the mean number of students per club? (Round to the nea
 **Key idea.** The mean is the total divided by the number of clubs.
 
 **How to start**
-1. Work out $78:5$ and round.
+1. Work out $78\div5$ and round.
 2. Compare how far each value is from the mean.
 
 ::solution
 The total number of places is $78$, and there are $5$ clubs. The mean number per club is
-$$78:5=15.6\approx16\ (\text{students}).$$
+$$78\div5=15.6\approx16\ (\text{students}).$$
 
 The distances from each value to $15.6$ are: Maths $3.6$; English $2.4$; Football $8.4$; Art $6.6$; Music $0.6$.
 

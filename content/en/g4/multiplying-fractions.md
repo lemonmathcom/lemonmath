@@ -95,6 +95,10 @@ $$\dfrac{12}{72}=\dfrac{1}{6}.$$
 So $\dfrac{4}{9}\times\dfrac{3}{8}=\dfrac{1}{6}$.
 :::
 
+:::tip Bigger or smaller? Think before you multiply
+You can often tell the size of a product before working it out. Multiplying $12$ by $\dfrac{3}{4}$ means taking only $3$ of the $4$ equal parts of $12$, so the result must be less than $12$. Multiplying $12$ by $\dfrac{5}{4}$ means taking the whole of $12$ and one more quarter of it, so the result must be greater than $12$. In short, multiplying by a fraction less than $1$ makes a number smaller, multiplying by a fraction greater than $1$ makes it larger, and multiplying by a fraction equal to $1$, such as $\dfrac{4}{4}$, leaves it unchanged. This gives you a quick check: if $\dfrac{2}{3}\times\dfrac{1}{2}$ came out bigger than $\dfrac{2}{3}$, a step must have gone wrong.
+:::
+
 ## Dividing fractions
 
 ### Let's explore
@@ -400,6 +404,35 @@ $$\frac{1}{6}+\frac{1}{6}=\frac{2}{6}=\frac{1}{3}.$$
 So $\dfrac{1}{2}\times\dfrac{1}{3}+\dfrac{1}{6}=\dfrac{1}{3}$.
 
 **Answer.** $\dfrac{1}{3}$.
+:::
+
+:::exercise
+Without working out the products, say whether each result is greater than, less than or equal to $20$:
+a) $20\times\dfrac{7}{8}$;
+b) $20\times\dfrac{9}{5}$;
+c) $20\times\dfrac{6}{6}$.
+
+::hint
+**What you need:** multiplying by a fraction less than $1$ gives a smaller result, by a fraction greater than $1$ a larger result, and by a fraction equal to $1$ the same number.
+
+**Steps:**
+1. Compare each fraction with $1$ by comparing its numerator with its denominator.
+2. Decide whether $20$ gets smaller, larger or stays the same.
+
+::solution
+We compare each fraction with $1$, and that tells us how the product compares with $20$.
+
+a) The numerator $7$ is less than the denominator $8$, so $\dfrac{7}{8}<1$. Multiplying by a fraction less than $1$ makes the number smaller, so $20\times\dfrac{7}{8}<20$.
+
+b) The numerator $9$ is greater than the denominator $5$, so $\dfrac{9}{5}>1$. Multiplying by a fraction greater than $1$ makes the number larger, so $20\times\dfrac{9}{5}>20$.
+
+c) The numerator and the denominator are both $6$, so $\dfrac{6}{6}=1$. Multiplying by $1$ leaves the number unchanged, so $20\times\dfrac{6}{6}=20$.
+
+**Check.** $20\times\dfrac{9}{5}=\dfrac{180}{5}=36$, which is indeed greater than $20$.
+
+So a) is less than $20$, b) is greater than $20$ and c) is equal to $20$.
+
+**Answer.** a) less than $20$; b) greater than $20$; c) equal to $20$.
 :::
 
 :::exercise Challenge

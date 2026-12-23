@@ -11,9 +11,9 @@ minutes: 25
 - Bring a fraction to its simplest form.
 :::
 
-Share $3$ oranges equally among $4$ friends. Each friend gets $\dfrac34$ of an orange. You know this fraction from primary school. It records the result of the division $3:4$.
+Share $3$ oranges equally among $4$ friends. Each friend gets $\dfrac34$ of an orange. You know this fraction from primary school. It records the result of the division $3\div 4$.
 
-Now look at a thermometer. Over $4$ hours the temperature drops steadily by $3^\circ\text{C}$ in total. How much does it change each hour? The change is $-3$ degrees over $4$ hours, so we calculate $(-3):4$. The result is not an integer. We can write it as a fraction with a negative numerator, $\dfrac{-3}{4}$.
+Now look at a thermometer. Over $4$ hours the temperature drops steadily by $3^\circ\text{C}$ in total. How much does it change each hour? The change is $-3$ degrees over $4$ hours, so we calculate $(-3)\div 4$. The result is not an integer. We can write it as a fraction with a negative numerator, $\dfrac{-3}{4}$.
 
 What do the two divisions have in common? By allowing integers in the numerator and denominator, with the denominator always nonzero, we can use fractions to describe negative changes too.
 
@@ -23,7 +23,7 @@ What do the two divisions have in common? By allowing integers in the numerator 
 For integers $a$, $b$ with $b\ne0$, we call $\dfrac{a}{b}$ a **fraction**; $a$ is the **numerator** and $b$ is the **denominator** of the fraction. The fraction $\dfrac{a}{b}$ is read "$a$ over $b$".
 :::
 
-So $\dfrac{-3}{4}$; $\dfrac{5}{-7}$; $\dfrac{-2}{-9}$; $\dfrac{0}{6}$ are all fractions. The fraction $\dfrac{a}{b}$ keeps its old meaning: it is the result of dividing the integer $a$ by the non-zero integer $b$. For example, $(-8):11=\dfrac{-8}{11}$.
+So $\dfrac{-3}{4}$; $\dfrac{5}{-7}$; $\dfrac{-2}{-9}$; $\dfrac{0}{6}$ are all fractions. The fraction $\dfrac{a}{b}$ keeps its old meaning: it is the result of dividing the integer $a$ by the non-zero integer $b$. For example, $(-8)\div11=\dfrac{-8}{11}$.
 
 Every integer can also be written as a fraction with denominator $1$: $6=\dfrac61$; $-4=\dfrac{-4}{1}$.
 
@@ -52,7 +52,7 @@ Going from $\dfrac12$ to $\dfrac24$, we multiplied both the numerator and the de
 - If we multiply both the numerator and the denominator of a fraction by the same **non-zero** integer, we get a fraction equal to the given one:
 $$\dfrac{a}{b}=\dfrac{a\cdot m}{b\cdot m}\quad\text{where } m \text{ is an integer},\ m\ne0.$$
 - If we divide both the numerator and the denominator of a fraction by the same **common factor**, we get a fraction equal to the given one:
-$$\dfrac{a}{b}=\dfrac{a:n}{b:n}\quad\text{where } n \text{ is a common factor of } a \text{ and } b.$$
+$$\dfrac{a}{b}=\dfrac{a\div n}{b\div n}\quad\text{where } n \text{ is a common factor of } a \text{ and } b.$$
 :::
 
 Why is it true? Check by cross-multiplying: $a\cdot(b\cdot m)$ and $b\cdot(a\cdot m)$ both equal $a\cdot b\cdot m$, so the two fractions are equal.
@@ -69,7 +69,7 @@ From now on, when we calculate or compare, we always write fractions with a posi
 A fraction is in its **simplest form** when the only common factors of its numerator and denominator are $1$ and $-1$. To bring a fraction to its simplest form, divide both the numerator and the denominator by the highest common factor of their number parts.
 :::
 
-For example, HCF$(18, 24)=6$, so $\dfrac{-18}{24}=\dfrac{-18:6}{24:6}=\dfrac{-3}{4}$, and $\dfrac{-3}{4}$ is in its simplest form.
+For example, HCF$(18, 24)=6$, so $\dfrac{-18}{24}=\dfrac{-18\div6}{24\div6}=\dfrac{-3}{4}$, and $\dfrac{-3}{4}$ is in its simplest form.
 
 A fraction can be written in infinitely many ways: $\dfrac{-3}{4}=\dfrac{-6}{8}=\dfrac{-9}{12}=\dfrac{6}{-8}=\dots$ They are all the same number. The simplest form with a positive denominator is the neatest way to write it, and it is the one usually chosen for an answer.
 
@@ -80,7 +80,7 @@ We start by learning to recognise a fraction.
 :::example Recognising fractions
 a) Which of the following are fractions: $\dfrac{-5}{7}$; $\dfrac{4}{-9}$; $\dfrac{3}{0}$; $\dfrac{0}{3}$; $\dfrac{1.5}{2}$?
 
-b) Write these divisions as fractions: $(-8):11$; $6:(-13)$.
+b) Write these divisions as fractions: $(-8)\div11$; $6\div(-13)$.
 
 **Solution.**
 
@@ -92,7 +92,7 @@ $\dfrac{3}{0}$ has denominator $0$, so it is not a fraction.
 
 $\dfrac{1.5}{2}$ has a numerator that is not an integer, so it is not a fraction.
 
-b) We have $(-8):11=\dfrac{-8}{11}$ and $6:(-13)=\dfrac{6}{-13}$.
+b) We have $(-8)\div11=\dfrac{-8}{11}$ and $6\div(-13)=\dfrac{6}{-13}$.
 
 So a) the fractions are $\dfrac{-5}{7}$; $\dfrac{4}{-9}$; $\dfrac{0}{3}$; b) $\dfrac{-8}{11}$ and $\dfrac{6}{-13}$.
 :::
@@ -132,7 +132,7 @@ Since $\dfrac{x}{-6}=\dfrac{10}{15}$, by the definition of equal fractions we ha
 $$x\cdot15=(-6)\cdot10.$$
 
 So $15x=-60$, hence
-$$x=(-60):15=-4.$$
+$$x=(-60)\div15=-4.$$
 
 Check: $\dfrac{-4}{-6}=\dfrac{4}{6}=\dfrac{2}{3}$ and $\dfrac{10}{15}=\dfrac{2}{3}$, so the two fractions are equal.
 
@@ -151,7 +151,7 @@ b) Find the number that replaces $?$ in $\dfrac{-3}{4}=\dfrac{?}{20}$.
 a) Multiplying both the numerator and the denominator of each fraction by $-1$, we get
 $$\dfrac{5}{-8}=\dfrac{5\cdot(-1)}{(-8)\cdot(-1)}=\dfrac{-5}{8},\qquad \dfrac{-7}{-12}=\dfrac{(-7)\cdot(-1)}{(-12)\cdot(-1)}=\dfrac{7}{12}.$$
 
-b) The denominator $4$ has been multiplied by $5$ to make $20$ (because $20:4=5$). So the numerator must also be multiplied by $5$:
+b) The denominator $4$ has been multiplied by $5$ to make $20$ (because $20\div4=5$). So the numerator must also be multiplied by $5$:
 $$\dfrac{-3}{4}=\dfrac{(-3)\cdot5}{4\cdot5}=\dfrac{-15}{20}.$$
 
 So a) $\dfrac{5}{-8}=\dfrac{-5}{8}$; $\dfrac{-7}{-12}=\dfrac{7}{12}$; b) the missing number is $-15$.
@@ -171,13 +171,13 @@ c) $\dfrac{28}{42}$.
 **Solution.**
 
 a) We have HCF$(18, 24)=6$. Dividing both the numerator and the denominator by $6$:
-$$\dfrac{-18}{24}=\dfrac{-18:6}{24:6}=\dfrac{-3}{4}.$$
+$$\dfrac{-18}{24}=\dfrac{-18\div6}{24\div6}=\dfrac{-3}{4}.$$
 
 b) First write the fraction with a positive denominator: $\dfrac{45}{-60}=\dfrac{-45}{60}$. We have HCF$(45, 60)=15$, so
-$$\dfrac{-45}{60}=\dfrac{-45:15}{60:15}=\dfrac{-3}{4}.$$
+$$\dfrac{-45}{60}=\dfrac{-45\div15}{60\div15}=\dfrac{-3}{4}.$$
 
 c) We have HCF$(28, 42)=14$, so
-$$\dfrac{28}{42}=\dfrac{28:14}{42:14}=\dfrac{2}{3}.$$
+$$\dfrac{28}{42}=\dfrac{28\div14}{42\div14}=\dfrac{2}{3}.$$
 
 So the results are $\dfrac{-3}{4}$; $\dfrac{-3}{4}$; $\dfrac{2}{3}$.
 
@@ -196,10 +196,10 @@ Class 6A has $40$ students, of whom $24$ cycle to school. Class 6B has $45$ stud
 *Plan.* Write the fraction "number of cyclists over number of students in the class" for each class, bring it to its simplest form, then compare.
 
 *Solve.* In class 6A, the cyclists make up $\dfrac{24}{40}$ of the students. Since HCF$(24, 40)=8$,
-$$\dfrac{24}{40}=\dfrac{24:8}{40:8}=\dfrac{3}{5}.$$
+$$\dfrac{24}{40}=\dfrac{24\div8}{40\div8}=\dfrac{3}{5}.$$
 
 In class 6B, the cyclists make up $\dfrac{27}{45}$ of the students. Since HCF$(27, 45)=9$,
-$$\dfrac{27}{45}=\dfrac{27:9}{45:9}=\dfrac{3}{5}.$$
+$$\dfrac{27}{45}=\dfrac{27\div9}{45\div9}=\dfrac{3}{5}.$$
 
 The two fractions are equal: in both classes, the cyclists make up $\dfrac35$ of the students.
 
@@ -232,7 +232,7 @@ So Hà is not right: cycling is equally popular in the two classes.
 
 ## Summary
 
-- $\dfrac{a}{b}$ is a fraction when $a$, $b$ are integers and $b\ne0$; it is the result of the division $a:b$. An integer $a$ can be written as $\dfrac{a}{1}$.
+- $\dfrac{a}{b}$ is a fraction when $a$, $b$ are integers and $b\ne0$; it is the result of the division $a\div b$. An integer $a$ can be written as $\dfrac{a}{1}$.
 - $\dfrac{a}{b}=\dfrac{c}{d}$ if $a\cdot d=b\cdot c$ (cross-multiplication).
 - Multiplying the numerator and the denominator by the same non-zero integer, or dividing them by the same common factor, gives a fraction equal to the given one.
 - Change the signs of both the numerator and the denominator to get a positive denominator: $\dfrac{5}{-7}=\dfrac{-5}{7}$.
@@ -247,25 +247,25 @@ The temperature changes by $\dfrac{-3}{4}$ of a degree each hour. We can also wr
 :::exercise
 Write each division as a fraction and state the numerator and the denominator of each fraction:
 
-a) $5:(-9)$;
+a) $5\div(-9)$;
 
-b) $(-4):7$;
+b) $(-4)\div7$;
 
-c) $(-11):(-3)$.
+c) $(-11)\div(-3)$.
 
 ::hint
-**What you need:** $a:b=\dfrac{a}{b}$ for integers $a$, $b$ with $b\ne0$.
+**What you need:** $a\div b=\dfrac{a}{b}$ for integers $a$, $b$ with $b\ne0$.
 
 **Steps:**
 1. The number being divided is the numerator, and the divisor is the denominator.
 2. Keep the sign of each number.
 
 ::solution
-a) We have $5:(-9)=\dfrac{5}{-9}$, with numerator $5$ and denominator $-9$.
+a) We have $5\div(-9)=\dfrac{5}{-9}$, with numerator $5$ and denominator $-9$.
 
-b) We have $(-4):7=\dfrac{-4}{7}$, with numerator $-4$ and denominator $7$.
+b) We have $(-4)\div7=\dfrac{-4}{7}$, with numerator $-4$ and denominator $7$.
 
-c) We have $(-11):(-3)=\dfrac{-11}{-3}$, with numerator $-11$ and denominator $-3$.
+c) We have $(-11)\div(-3)=\dfrac{-11}{-3}$, with numerator $-11$ and denominator $-3$.
 
 So the fractions are $\dfrac{5}{-9}$; $\dfrac{-4}{7}$; $\dfrac{-11}{-3}$.
 
@@ -317,11 +317,11 @@ b) $\dfrac{-14}{x}=\dfrac{2}{3}$.
 ::solution
 a) Since $\dfrac{x}{12}=\dfrac{-5}{6}$, we have $x\cdot6=12\cdot(-5)$.
 
-So $6x=-60$, hence $x=(-60):6=-10$.
+So $6x=-60$, hence $x=(-60)\div6=-10$.
 
 b) Since $\dfrac{-14}{x}=\dfrac{2}{3}$, we have $(-14)\cdot3=x\cdot2$.
 
-So $2x=-42$, hence $x=(-42):2=-21$.
+So $2x=-42$, hence $x=(-42)\div2=-21$.
 
 Check: $\dfrac{-10}{12}=\dfrac{-5}{6}$ and $\dfrac{-14}{-21}=\dfrac{2}{3}$, both correct.
 
@@ -373,13 +373,13 @@ d) $\dfrac{121}{-33}$.
 2. Find the HCF, then divide the numerator and the denominator by it.
 
 ::solution
-a) We have HCF$(24, 36)=12$, so $\dfrac{-24}{36}=\dfrac{-24:12}{36:12}=\dfrac{-2}{3}$.
+a) We have HCF$(24, 36)=12$, so $\dfrac{-24}{36}=\dfrac{-24\div12}{36\div12}=\dfrac{-2}{3}$.
 
-b) We have $\dfrac{35}{-49}=\dfrac{-35}{49}$. Since HCF$(35, 49)=7$, we get $\dfrac{-35}{49}=\dfrac{-35:7}{49:7}=\dfrac{-5}{7}$.
+b) We have $\dfrac{35}{-49}=\dfrac{-35}{49}$. Since HCF$(35, 49)=7$, we get $\dfrac{-35}{49}=\dfrac{-35\div7}{49\div7}=\dfrac{-5}{7}$.
 
-c) We have $\dfrac{-60}{-84}=\dfrac{60}{84}$. Since HCF$(60, 84)=12$, we get $\dfrac{60}{84}=\dfrac{60:12}{84:12}=\dfrac{5}{7}$.
+c) We have $\dfrac{-60}{-84}=\dfrac{60}{84}$. Since HCF$(60, 84)=12$, we get $\dfrac{60}{84}=\dfrac{60\div12}{84\div12}=\dfrac{5}{7}$.
 
-d) We have $\dfrac{121}{-33}=\dfrac{-121}{33}$. Since HCF$(121, 33)=11$, we get $\dfrac{-121}{33}=\dfrac{-121:11}{33:11}=\dfrac{-11}{3}$.
+d) We have $\dfrac{121}{-33}=\dfrac{-121}{33}$. Since HCF$(121, 33)=11$, we get $\dfrac{-121}{33}=\dfrac{-121\div11}{33\div11}=\dfrac{-11}{3}$.
 
 So the results are $\dfrac{-2}{3}$; $\dfrac{-5}{7}$; $\dfrac{5}{7}$; $\dfrac{-11}{3}$.
 

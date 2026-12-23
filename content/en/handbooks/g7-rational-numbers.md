@@ -46,7 +46,7 @@ For $x=\dfrac ab$ ($b\neq0$) we have $\left(\dfrac ab\right)^n=\dfrac{a^n}{b^n}$
 For a rational number $x$ and natural numbers $m$, $n$:
 
 - $x^m\cdot x^n=x^{m+n}$;
-- $x^m:x^n=x^{m-n}$ ($x\neq0$, $m\geq n$).
+- $x^m\div x^n=x^{m-n}$ ($x\neq0$, $m\geq n$).
 :::
 
 :::theorem A power of a power, of a product, of a quotient

@@ -187,7 +187,7 @@ In a tree-planting day, the four grade 6 classes planted these numbers of trees:
 
 *Solve.* Choose the symbol ● with each ● standing for $5$ trees. The number of symbols for each class is:
 
-6A: $30:5=6$; 6B: $25:5=5$; 6C: $40:5=8$; 6D: $35:5=7$.
+6A: $30\div5=6$; 6B: $25\div5=5$; 6C: $40\div5=8$; 6D: $35\div5=7$.
 
 | Class | Trees planted (● $=5$ trees) |
 |---|---|
@@ -402,7 +402,7 @@ A class has $40$ students. They come to school as follows: by bicycle $12$ stude
 ::solution
 The number of ● for each way of getting to school is:
 
-Bicycle: $12:4=3$; on foot: $8:4=2$; bus: $4:4=1$; driven by parents: $16:4=4$.
+Bicycle: $12\div4=3$; on foot: $8\div4=2$; bus: $4\div4=1$; driven by parents: $16\div4=4$.
 
 | Way to school | Number of students (● $=4$ students) |
 |---|---|

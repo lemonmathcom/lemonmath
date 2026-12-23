@@ -1,5 +1,5 @@
 /* Lemonmath printable self-study sheet (A4). On screen it looks like a sheet of paper; in print only the sheet is printed. */
-@page { size: A4; margin: 7mm 11mm 9mm; }
+@page { size: auto; margin: 7mm 11mm 9mm; }   /* auto: A4 or US Letter, whatever the printer uses (23/12/2026) */
 * { box-sizing: border-box; }
 html { background: #EDEAE0; }
 body { margin: 0; color: #1f1f24; font: 400 11.5pt/1.5 "Be Vietnam Pro", system-ui, sans-serif; }

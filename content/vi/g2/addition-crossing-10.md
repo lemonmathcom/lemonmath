@@ -102,6 +102,22 @@ Em lấy mấy đơn vị từ số thứ hai để số đầu đủ mười?
 Tách $7=3+4$. $7+3=10$. $10+4=14$. $7+7=14$.
 :::
 
+## Bài toán có ba số
+
+:::example Nam có $3$ quả bóng đỏ, $8$ quả bóng xanh và $7$ quả bóng vàng. Hỏi Nam có tất cả bao nhiêu quả bóng?
+Em tìm hai số cộng lại được $10$. $3+7=10$. Rồi cộng thêm $8$ quả bóng xanh: $10+8=18$. Nam có tất cả $18$ quả bóng.
+:::
+
+:::exercise
+Bể cá có $6$ con cá đỏ, $9$ con cá vàng và $4$ con cá xanh. Hỏi trong bể có tất cả bao nhiêu con cá?
+
+::hint
+Hai số nào cộng lại được $10$? Em cộng hai số ấy trước.
+
+::solution
+$6+4=10$. Rồi $10+9=19$. Trong bể có tất cả $19$ con cá.
+:::
+
 ## Tóm tắt
 
 - Gộp cho đủ một chục trước.

@@ -150,7 +150,7 @@ The parallelogram $ABCD$ has equal diagonals, $AC=BD$. Prove that $ABCD$ is a re
 **Key idea.** $AB\parallel CD$, so $\angle ABC+\angle DCB=180^\circ$ (co-interior angles); congruent triangles have equal corresponding angles.
 
 **How to start**
-1. Prove that $\triangle ABC\equiv\triangle DCB$.
+1. Prove that $\triangle ABC\cong\triangle DCB$.
 2. Deduce that $\angle ABC=\angle DCB$, then calculate.
 
 **Solution**
@@ -163,7 +163,7 @@ Consider the triangles $ABC$ and $DCB$. We have:
 - $BC$ is common;
 - $AC=DB$ (given).
 
-Hence $\triangle ABC\equiv\triangle DCB$ (SSS). So $\angle ABC=\angle DCB$ (corresponding angles).
+Hence $\triangle ABC\cong\triangle DCB$ (SSS). So $\angle ABC=\angle DCB$ (corresponding angles).
 
 Since $ABCD$ is a parallelogram, $AB\parallel CD$. The angles $\angle ABC$ and $\angle DCB$ are co-interior angles of $AB\parallel CD$ with transversal $BC$, so
 $$\angle ABC+\angle DCB=180^\circ.$$
@@ -274,7 +274,7 @@ Rhombus $ABCD$ has perimeter $36$ cm and $\angle A=110^\circ$. Find the side $AB
 2. Find $\angle C$, $\angle B$ and $\angle D$.
 
 ::solution
-We have $AB=36:4=9$ cm. Opposite angles are equal, so $\angle C=\angle A=110^\circ$. Adjacent angles are supplementary, so $\angle B=180^\circ-110^\circ=70^\circ$ and $\angle D=\angle B=70^\circ$.
+We have $AB=36\div4=9$ cm. Opposite angles are equal, so $\angle C=\angle A=110^\circ$. Adjacent angles are supplementary, so $\angle B=180^\circ-110^\circ=70^\circ$ and $\angle D=\angle B=70^\circ$.
 
 So $AB=9$ cm, $\angle C=110^\circ$ and $\angle B=\angle D=70^\circ$.
 :::

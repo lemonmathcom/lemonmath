@@ -92,7 +92,7 @@ Entrance questions often give an expression with several fractions. We work in t
 
 :::example An exam-style question
 Given the expression
-$$P=\left(\frac{2\sqrt x}{\sqrt x+3}+\frac{\sqrt x}{\sqrt x-3}-\frac{3x+3}{x-9}\right):\left(\frac{2\sqrt x-2}{\sqrt x-3}-1\right)\quad\text{with }x\geq0,\ x\neq9.$$
+$$P=\left(\frac{2\sqrt x}{\sqrt x+3}+\frac{\sqrt x}{\sqrt x-3}-\frac{3x+3}{x-9}\right)\div\left(\frac{2\sqrt x-2}{\sqrt x-3}-1\right)\quad\text{with }x\geq0,\ x\neq9.$$
 a) Simplify $P$.
 
 b) Find the value of $P$ when $x=16$.
@@ -295,7 +295,7 @@ b) $A=3$ means $\sqrt x+1=3(\sqrt x-2)$, that is $2\sqrt x=7$, so $\sqrt x=\dfra
 
 :::exercise
 **Question 1.** ($2.0$ marks) Given the expression
-$$P=\left(\frac{\sqrt x}{\sqrt x-1}-\frac{1}{x-\sqrt x}\right):\left(\frac1{\sqrt x+1}+\frac2{x-1}\right)\quad\text{with }x>0,\ x\neq1.$$
+$$P=\left(\frac{\sqrt x}{\sqrt x-1}-\frac{1}{x-\sqrt x}\right)\div\left(\frac1{\sqrt x+1}+\frac2{x-1}\right)\quad\text{with }x>0,\ x\neq1.$$
 a) Simplify $P$. b) Find the value of $P$ when $x=4$.
 
 ::hint

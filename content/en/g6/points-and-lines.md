@@ -249,7 +249,7 @@ The number of trees used is $3+3=6$. So it can be done, and the garden has the s
 :::warning Common mistakes
 - **Not writing the endpoint first in the name of a ray.** **Incorrect** calling the ray from $O$ towards $x$ "ray $xO$". **Why?** a ray's name always begins with its endpoint. **Correction** Ray $Ox$.
 - **Thinking any two rays with the same endpoint are opposite.** **Incorrect** $B$ lies between $A$ and $C$, so $AB$ and $AC$ are opposite rays. **Why?** $AB$ and $AC$ share an endpoint but go the same way, so they coincide. **Correction** The opposite rays are $BA$ and $BC$.
-- **Counting lines twice.** **Incorrect** five points, no three collinear, give $5\cdot4=20$ lines. **Why?** Each line is counted twice, once from each end. **Correction** $20:2=10$ lines.
+- **Counting lines twice.** **Incorrect** five points, no three collinear, give $5\cdot4=20$ lines. **Why?** Each line is counted twice, once from each end. **Correction** $20\div2=10$ lines.
 - **Thinking two lines that do not meet on the page are parallel.** **Incorrect** the two drawn pieces do not touch, so the lines are parallel. **Why?** Lines go on for ever; they may cross off the edge of the page. **Correction** Lines are parallel only if they have no point in common, however far they are extended.
 :::
 

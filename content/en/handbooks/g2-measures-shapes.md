@@ -463,7 +463,7 @@ A ribbon is $1$ m long. Mai cuts it into equal pieces, each $2$ dm long. How man
 We have $1\ \text{m}=10\ \text{dm}$.
 
 The number of pieces Mai gets is
-$$10:2=5\ \text{(pieces)}.$$
+$$10\div2=5\ \text{(pieces)}.$$
 
 Check: $5$ pieces of $2$ dm make $2\times5=10$ dm, which is $1$ m.
 

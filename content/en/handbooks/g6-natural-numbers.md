@@ -48,7 +48,7 @@ $a^n=\underbrace{a\cdot a\cdots a}_{n\ \text{factors}}$ for $n\in\mathbb N^*$. W
 :::
 
 :::theorem Multiplying and dividing powers with the same base
-$$a^m\cdot a^n=a^{m+n};\qquad a^m:a^n=a^{m-n}\ \ (a\neq0,\ m\ge n).$$
+$$a^m\cdot a^n=a^{m+n};\qquad a^m\div a^n=a^{m-n}\ \ (a\neq0,\ m\ge n).$$
 :::
 
 Worth knowing by heart: $2^{10}=1{,}024$; the squares from $1$ to $20$; the cubes from $1$ to $10$; $10^n$ is $1$ followed by $n$ zeros.
@@ -138,34 +138,34 @@ So at least $6$ coaches are needed.
 
 ### Type 5. Working out and comparing powers
 
-**How to start** Use the definition to find the value; use $a^m\cdot a^n=a^{m+n}$ and $a^m:a^n=a^{m-n}$ to simplify. To compare two powers, rewrite them with the **same base** (compare the exponents) or the **same exponent** (compare the bases).
+**How to start** Use the definition to find the value; use $a^m\cdot a^n=a^{m+n}$ and $a^m\div a^n=a^{m-n}$ to simplify. To compare two powers, rewrite them with the **same base** (compare the exponents) or the **same exponent** (compare the bases).
 
 :::example Working with powers
-a) Write as a single power: $3^4\cdot3^5$; $\ 7^9:7^3$; $\ 2^3\cdot4$.
+a) Write as a single power: $3^4\cdot3^5$; $\ 7^9\div7^3$; $\ 2^3\cdot4$.
 
 b) Compare $2^{30}$ and $8^{9}$.
 
 **Solution**
 
-a) $3^4\cdot3^5=3^{4+5}=3^9$; $\ 7^9:7^3=7^{9-3}=7^6$; $\ 2^3\cdot4=2^3\cdot2^2=2^5$.
+a) $3^4\cdot3^5=3^{4+5}=3^9$; $\ 7^9\div7^3=7^{9-3}=7^6$; $\ 2^3\cdot4=2^3\cdot2^2=2^5$.
 
 b) $8=2^3$, so $8^9=\underbrace{2^3\cdot2^3\cdots2^3}_{9\ \text{factors}}=2^{27}$. Since $30>27$, $2^{30}>2^{27}$, that is $2^{30}>8^9$.
 :::
 
 ### Type 6. Evaluating expressions and finding $x$
 
-**How to start** Follow the order: brackets, powers, multiplication and division, addition and subtraction. To find $x$, treat the whole part containing $x$ as one unknown number and undo the steps one by one: unknown term $=$ sum $-$ known term; unknown factor $=$ product $:$ known factor; and so on.
+**How to start** Follow the order: brackets, powers, multiplication and division, addition and subtraction. To find $x$, treat the whole part containing $x$ as one unknown number and undo the steps one by one: unknown term $=$ sum $-$ known term; unknown factor $=$ product $\div$ known factor; and so on.
 
 :::example Choosing the order of operations to find an unknown
-a) Work out $80-\left[130-(12-4)^2\right]:2$.
+a) Work out $80-\left[130-(12-4)^2\right]\div2$.
 
 b) Find the natural number $x$ such that $3\cdot(x+2)-5=31$.
 
 **Solution**
 
-a) Round brackets first: $12-4=8$, $8^2=64$. Square brackets: $130-64=66$. Then divide: $66:2=33$. Finally: $80-33=47$.
+a) Round brackets first: $12-4=8$, $8^2=64$. Square brackets: $130-64=66$. Then divide: $66\div2=33$. Finally: $80-33=47$.
 
-b) $3\cdot(x+2)$ is the number we subtract from: $3\cdot(x+2)=31+5=36$. Then $x+2=36:3=12$, so $x=12-2=10$.
+b) $3\cdot(x+2)$ is the number we subtract from: $3\cdot(x+2)=31+5=36$. Then $x+2=36\div3=12$, so $x=12-2=10$.
 
 Check: $3\cdot(10+2)-5=36-5=31$. So $x=10$.
 :::
@@ -279,7 +279,7 @@ Write each answer as a single power:
 
 a) $5^3\cdot5^4\cdot5$.
 
-b) $6^{10}:6^4$.
+b) $6^{10}\div6^4$.
 
 c) $9\cdot3^5$.
 
@@ -295,7 +295,7 @@ With the same non-zero base, add the indices when multiplying and subtract them 
 ::solution
 a) $5^3\cdot5^4\cdot5=5^3\cdot5^4\cdot5^1=5^{3+4+1}=5^8$.
 
-b) $6^{10}:6^4=6^{10-4}=6^6$.
+b) $6^{10}\div6^4=6^{10-4}=6^6$.
 
 c) $9\cdot3^5=3^2\cdot3^5=3^7$.
 
@@ -325,11 +325,11 @@ b) $2^5=32$ and $5^2=25$. Since $32>25$, $2^5>5^2$.
 :::exercise
 Work out:
 
-a) $5\cdot2^3-36:3^2$.
+a) $5\cdot2^3-36\div3^2$.
 
 b) $150-\left[102-(14-6)^2\right]$.
 
-c) $2{,}025^0+\left\{60:\left[2\cdot(9-6)\right]\right\}$.
+c) $2{,}025^0+\left\{60\div\left[2\cdot(9-6)\right]\right\}$.
 
 ::hint
 Start with the innermost brackets and work out powers before multiplying or dividing. For $a\ne0$, $a^0=1$.
@@ -339,11 +339,11 @@ Start with the innermost brackets and work out powers before multiplying or divi
 2. Powers first, then multiplication and division, then addition and subtraction.
 
 ::solution
-a) $5\cdot2^3-36:3^2=5\cdot8-36:9=40-4=36$.
+a) $5\cdot2^3-36\div3^2=5\cdot8-36\div9=40-4=36$.
 
 b) $150-\left[102-(14-6)^2\right]=150-\left[102-8^2\right]=150-(102-64)=150-38=112$.
 
-c) $2{,}025^0+\left\{60:\left[2\cdot(9-6)\right]\right\}=1+\left\{60:(2\cdot3)\right\}=1+60:6=1+10=11$.
+c) $2{,}025^0+\left\{60\div\left[2\cdot(9-6)\right]\right\}=1+\left\{60\div(2\cdot3)\right\}=1+60\div6=1+10=11$.
 :::
 
 :::exercise
@@ -365,9 +365,9 @@ Undo the operations in reverse order. For parts c) and d), write both sides as p
 2. In c and d, write the right-hand side as a power with the same base as the left.
 
 ::solution
-a) $4x=63-15=48$, so $x=48:4=12$.
+a) $4x=63-15=48$, so $x=48\div4=12$.
 
-b) $x-7=45:5=9$, so $x=9+7=16$.
+b) $x-7=45\div5=9$, so $x=9+7=16$.
 
 c) $32=2^5$, so $2^x=2^5$ and $x=5$.
 

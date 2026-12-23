@@ -6,7 +6,7 @@ order: 9
 date: 2026-12-15
 ---
 
-At eight in the evening, a third grader stares at a problem asking for one-third of $24$ candies without writing a single number. If a parent rushes in with the answer or says, "This one is easy," the child will likely wait for step-by-step hints next time. Instead, placing $24$ buttons on the table and dividing them into three equal piles lets the child see $24 : 3 = 8$ firsthand and explain why each group has eight.
+At eight in the evening, a third grader stares at a problem asking for one-third of $24$ candies without writing a single number. If a parent rushes in with the answer or says, "This one is easy," the child will likely wait for step-by-step hints next time. Instead, placing $24$ buttons on the table and dividing them into three equal piles lets the child see $24 \div 3 = 8$ firsthand and explain why each group has eight.
 
 ## Core Math Strands from Grade 1 to Grade 5
 

@@ -17,7 +17,7 @@ young: true
 
 Share $10$ biscuits equally between $2$ plates. Each plate gets $5$. Now put $5$ biscuits on each plate. You need exactly $2$ plates.
 
-The plates show $5\times2=10$. This one multiplication fact gives us $10:2=5$ and $10:5=2$.
+The plates show $5\times2=10$. This one multiplication fact gives us $10\div2=5$ and $10\div5=2$.
 
 ## Look closely 1
 
@@ -45,14 +45,14 @@ Each plate holds five biscuits. How does the number of plates change when you ad
 
 ## Try together 1
 
-:::example $12:2=\square$
-Use multiplication. $2\times 6=12$. $12:2=6$.
+:::example $12\div2=\square$
+Use multiplication. $2\times 6=12$. $12\div2=6$.
 :::
 
 ## Try together 2
 
-:::example $20:5=\square$
-Use multiplication. $5\times 4=20$. $20:5=4$.
+:::example $20\div5=\square$
+Use multiplication. $5\times 4=20$. $20\div5=4$.
 :::
 
 ## Try together 3
@@ -64,51 +64,51 @@ To share $20$ strawberries among $5$ bowls, use the division facts for $5$. $20\
 ## Your turn
 
 :::exercise
-$18:2=\square$
+$18\div2=\square$
 
 ::hint
 Think of the two times table. Two times what makes eighteen?
 
 ::solution
-Use multiplication. $2\times 9=18$. $18:2=9$.
+Use multiplication. $2\times 9=18$. $18\div2=9$.
 :::
 
 :::exercise
-$35:5=\square$
+$35\div5=\square$
 
 ::hint
 Count in fives to thirty-five. How many groups did you count?
 
 ::solution
-Use multiplication. $5\times 7=35$. $35:5=7$.
+Use multiplication. $5\times 7=35$. $35\div5=7$.
 :::
 
 ## Two more to try
 
 :::exercise
-$14:2=\square$
+$14\div2=\square$
 
 ::hint
 Imagine arranging fourteen sticks in pairs. How many pairs can you make?
 
 ::solution
-Use multiplication. $2\times 7=14$. $14:2=7$.
+Use multiplication. $2\times 7=14$. $14\div2=7$.
 :::
 
 :::exercise
-$50:5=\square$
+$50\div5=\square$
 
 ::hint
 Find the fact in the five times table that gives fifty.
 
 ::solution
-Use multiplication. $5\times 10=50$. $50:5=10$.
+Use multiplication. $5\times 10=50$. $50\div5=10$.
 :::
 
 ## Summary
 
 - The two plates of biscuits show $5\times2=10$.
-- Use that fact to work out $10:2=5$ and $10:5=2$.
+- Use that fact to work out $10\div2=5$ and $10\div5=2$.
 
 ## Check yourself
 
@@ -137,9 +137,9 @@ Work out $18\div2$.
 $2\times9=18$, so $18\div2=9$.
 
 ::sa NB
-$30:5=\square$
+$30\div5=\square$
 ::key 6
-$30:5=6$.
+$30\div5=6$.
 
 ::sa TH
 Outside the classroom door, $18$ sandals are lined up in pairs. How many pairs of sandals are there altogether?

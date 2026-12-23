@@ -1,0 +1,17 @@
+{
+ "_note": "Quick placement check on /find-your-level/ (tools/world.js, assets/world.js), written for Lemonmath 23/12/2026. Questions go from easy to hard; grade = the Lemonmath grade where the idea is taught. answer = index of the right option (0-3). Options use TeX between $...$.",
+ "questions": [
+  { "grade": 2, "en": "$47 + 28 = {?}$", "vi": "$47 + 28 = {?}$", "options": { "en": ["$65$", "$75$", "$85$", "$615$"], "vi": ["$65$", "$75$", "$85$", "$615$"] }, "answer": 1 },
+  { "grade": 3, "en": "$7 \\times 8 = {?}$", "vi": "$7 \\times 8 = {?}$", "options": { "en": ["$54$", "$63$", "$64$", "$56$"], "vi": ["$54$", "$63$", "$64$", "$56$"] }, "answer": 3 },
+  { "grade": 4, "en": "$\\dfrac{3}{8} + \\dfrac{2}{8} = {?}$", "vi": "$\\dfrac{3}{8} + \\dfrac{2}{8} = {?}$", "options": { "en": ["$\\dfrac{5}{8}$", "$\\dfrac{5}{16}$", "$\\dfrac{6}{8}$", "$\\dfrac{1}{8}$"], "vi": ["$\\dfrac{5}{8}$", "$\\dfrac{5}{16}$", "$\\dfrac{6}{8}$", "$\\dfrac{1}{8}$"] }, "answer": 0 },
+  { "grade": 5, "en": "What is $25\\%$ of $360$?", "vi": "$25\\%$ của $360$ là bao nhiêu?", "options": { "en": ["$9$", "$36$", "$90$", "$72$"], "vi": ["$9$", "$36$", "$90$", "$72$"] }, "answer": 2 },
+  { "grade": 6, "en": "$(-4) \\times 6 + 10 = {?}$", "vi": "$(-4) \\cdot 6 + 10 = {?}$", "options": { "en": ["$14$", "$-14$", "$-34$", "$-64$"], "vi": ["$14$", "$-14$", "$-34$", "$-64$"] }, "answer": 1 },
+  { "grade": 7, "en": "Solve $\\dfrac{x}{3} - 2 = 5$.", "vi": "Tìm $x$, biết $\\dfrac{x}{3} - 2 = 5$.", "options": { "en": ["$x = 1$", "$x = 9$", "$x = 33$", "$x = 21$"], "vi": ["$x = 1$", "$x = 9$", "$x = 33$", "$x = 21$"] }, "answer": 3 },
+  { "grade": 7, "en": "Two angles of a triangle are $48^\\circ$ and $67^\\circ$. What is the third angle?", "vi": "Một tam giác có hai góc bằng $48^\\circ$ và $67^\\circ$. Góc thứ ba bằng bao nhiêu?", "options": { "en": ["$65^\\circ$", "$75^\\circ$", "$115^\\circ$", "$245^\\circ$"], "vi": ["$65^\\circ$", "$75^\\circ$", "$115^\\circ$", "$245^\\circ$"] }, "answer": 0 },
+  { "grade": 8, "en": "Expand $(x + 3)^2$.", "vi": "Khai triển $(x + 3)^2$.", "options": { "en": ["$x^2 + 9$", "$x^2 + 6x + 9$", "$x^2 + 3x + 9$", "$2x + 6$"], "vi": ["$x^2 + 9$", "$x^2 + 6x + 9$", "$x^2 + 3x + 9$", "$2x + 6$"] }, "answer": 1 },
+  { "grade": 9, "en": "Solve $x^2 - 5x + 6 = 0$.", "vi": "Giải phương trình $x^2 - 5x + 6 = 0$.", "options": { "en": ["$x = -2$ or $x = -3$", "$x = 1$ or $x = 6$", "$x = 2$ or $x = 3$", "$x = -1$ or $x = -6$"], "vi": ["$x = -2$ hoặc $x = -3$", "$x = 1$ hoặc $x = 6$", "$x = 2$ hoặc $x = 3$", "$x = -1$ hoặc $x = -6$"] }, "answer": 2 },
+  { "grade": 10, "en": "What is the vertex of the parabola $y = x^2 - 4x + 1$?", "vi": "Đỉnh của parabol $y = x^2 - 4x + 1$ là điểm nào?", "options": { "en": ["$(-2, 13)$", "$(4, 1)$", "$(2, 1)$", "$(2, -3)$"], "vi": ["$(-2; 13)$", "$(4; 1)$", "$(2; 1)$", "$(2; -3)$"] }, "answer": 3 },
+  { "grade": 11, "en": "$\\log_2 32 = {?}$", "vi": "$\\log_2 32 = {?}$", "options": { "en": ["$5$", "$16$", "$6$", "$30$"], "vi": ["$5$", "$16$", "$6$", "$30$"] }, "answer": 0 },
+  { "grade": 12, "en": "$\\displaystyle\\int_0^2 3x^2\\,dx = {?}$", "vi": "$\\displaystyle\\int_0^2 3x^2\\,dx = {?}$", "options": { "en": ["$6$", "$8$", "$12$", "$4$"], "vi": ["$6$", "$8$", "$12$", "$4$"] }, "answer": 1 }
+ ]
+}

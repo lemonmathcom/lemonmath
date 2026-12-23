@@ -74,10 +74,10 @@ The distributive property also holds for subtraction: $a\cdot(b-c)=a\cdot b-a\cd
 
 ## Exact division
 
-We know that $(-3)\cdot4=-12$. Just as with natural numbers, one multiplication gives us two divisions: $(-12):4=-3$ and $(-12):(-3)=4$.
+We know that $(-3)\cdot4=-12$. Just as with natural numbers, one multiplication gives us two divisions: $(-12)\div4=-3$ and $(-12)\div(-3)=4$.
 
 :::definition Exact division
-Let $a$, $b$ be integers with $b\ne0$. If there is an integer $q$ such that $a=b\cdot q$, we say that $a$ is **divisible by** $b$, written $a\ \vdots\ b$. We write $a:b=q$ and call $q$ the **quotient** of $a$ divided by $b$.
+Let $a$, $b$ be integers with $b\ne0$. If there is an integer $q$ such that $a=b\cdot q$, we say that $a$ is **divisible by** $b$, written $a\ \vdots\ b$. We write $a\div b=q$ and call $q$ the **quotient** of $a$ divided by $b$.
 :::
 
 Since division comes from multiplication, the sign of the quotient follows the sign rule for products: same signs give a positive quotient, different signs give a negative quotient. The method: divide the number parts, then put in the sign.
@@ -172,19 +172,19 @@ Division follows the same sign rule.
 :::example Dividing integers
 Calculate:
 
-a) $(-48):6$;
+a) $(-48)\div6$;
 
-b) $63:(-7)$;
+b) $63\div(-7)$;
 
-c) $(-72):(-9)$.
+c) $(-72)\div(-9)$.
 
 **Solution.**
 
-a) The signs are different, so the quotient is negative. We have $48:6=8$, hence $(-48):6=-8$.
+a) The signs are different, so the quotient is negative. We have $48\div6=8$, hence $(-48)\div6=-8$.
 
-b) The signs are different, so the quotient is negative. We have $63:7=9$, hence $63:(-7)=-9$.
+b) The signs are different, so the quotient is negative. We have $63\div7=9$, hence $63\div(-7)=-9$.
 
-c) The signs are the same, so the quotient is positive. We have $72:9=8$, hence $(-72):(-9)=8$.
+c) The signs are the same, so the quotient is positive. We have $72\div9=8$, hence $(-72)\div(-9)=8$.
 
 Check by multiplying: $6\cdot(-8)=-48$; $(-7)\cdot(-9)=63$; $(-9)\cdot8=-72$.
 
@@ -312,13 +312,13 @@ So the results are $-56$; $-99$; $52$; $-300$.
 :::exercise
 Calculate:
 
-a) $(-56):8$;
+a) $(-56)\div8$;
 
-b) $81:(-9)$;
+b) $81\div(-9)$;
 
-c) $(-120):(-12)$;
+c) $(-120)\div(-12)$;
 
-d) $0:(-7)$.
+d) $0\div(-7)$.
 
 ::hint
 **What you need:** the sign of a quotient follows the sign of a product; $0$ divided by a non-zero integer is $0$.
@@ -328,13 +328,13 @@ d) $0:(-7)$.
 2. Divide the number parts, then put in the sign.
 
 ::solution
-a) The signs are different, so the quotient is negative. Since $56:8=7$, we get $(-56):8=-7$.
+a) The signs are different, so the quotient is negative. Since $56\div8=7$, we get $(-56)\div8=-7$.
 
-b) The signs are different, so the quotient is negative. Since $81:9=9$, we get $81:(-9)=-9$.
+b) The signs are different, so the quotient is negative. Since $81\div9=9$, we get $81\div(-9)=-9$.
 
-c) The signs are the same, so the quotient is positive. Since $120:12=10$, we get $(-120):(-12)=10$.
+c) The signs are the same, so the quotient is positive. Since $120\div12=10$, we get $(-120)\div(-12)=10$.
 
-d) Since $0=(-7)\cdot0$, we get $0:(-7)=0$.
+d) Since $0=(-7)\cdot0$, we get $0\div(-7)=0$.
 
 So the results are $-7$; $-9$; $10$; $0$.
 
@@ -376,7 +376,7 @@ Find the integer $x$, given that:
 
 a) $(-6)\cdot x=42$;
 
-b) $x:(-4)=-9$.
+b) $x\div(-4)=-9$.
 
 ::hint
 **What you need:** an unknown factor equals the product divided by the known factor; the number being divided equals the quotient times the divisor.
@@ -389,14 +389,14 @@ b) $x:(-4)=-9$.
 a) We have $(-6)\cdot x=42$.
 
 The unknown factor equals the product divided by the known factor, so
-$$x=42:(-6)=-7.$$
+$$x=42\div(-6)=-7.$$
 
-b) We have $x:(-4)=-9$.
+b) We have $x\div(-4)=-9$.
 
 The number being divided equals the quotient times the divisor, so
 $$x=(-9)\cdot(-4)=36.$$
 
-Check: $(-6)\cdot(-7)=42$ and $36:(-4)=-9$, both correct.
+Check: $(-6)\cdot(-7)=42$ and $36\div(-4)=-9$, both correct.
 
 So a) $x=-7$; b) $x=36$.
 
@@ -558,13 +558,13 @@ D. $60$.
 The factors have the same sign, so the product is positive: $12\cdot5=60$. A has the wrong sign; B adds the two numbers; C adds the number parts.
 
 ::mc NB
-The value of $(-84):7$ is
+The value of $(-84)\div7$ is
 A. $-12$.
 B. $12$.
 C. $-77$.
 D. $-91$.
 ::key A
-The signs are different, so the quotient is negative: $84:7=12$, so the quotient is $-12$. B has the wrong sign; C works out $-84+7$; D works out $-84-7$.
+The signs are different, so the quotient is negative: $84\div7=12$, so the quotient is $-12$. B has the wrong sign; C works out $-84+7$; D works out $-84-7$.
 
 ::mc TH
 Which of these numbers is a factor of $-15$?
