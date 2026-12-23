@@ -13,7 +13,7 @@ minutes: 20
 
 Imagine that at the start of spring, a youth volunteer team in a commune plans to plant $120$ trees along the road to the school, the same number every day. When the work begins, some students come to help, so the team plants $4$ more trees per day than planned and finishes $1$ day early. How many trees per day did the team plan to plant?
 
-Three quantities in this problem are tied together: trees per day, number of days and the total number of trees ($\text{total}=\text{per day}\times\text{days}$). Forming an equation just means writing that link in the language of algebra. The rest we hand over to quadratic equations (lesson [quadratic equations in one unknown](lesson:quadratic-equations)).
+What stays the same when the students join in? The team still has the same total number of trees to plant. If they plant more each day, what happens to the number of days? Use the link between these three quantities ($\text{total}=\text{per day}\times\text{days}$) to form an equation, then apply what you learnt in [quadratic equations in one unknown](lesson:quadratic-equations).
 
 ## The steps for solving a problem by forming an equation
 
@@ -28,7 +28,7 @@ Three quantities in this problem are tied together: trees per day, number of day
 **Step 3.** Check which roots of the equation satisfy the condition on the unknown, then conclude.
 :::
 
-**Going deeper.** An equation is a *model* of a real situation, and a model is often "wider" than reality: it can have a negative root even though no length is negative. So the condition in Step 1 is not a formality: it lets Step 3 filter the roots. We usually choose the quantity the problem asks for as the unknown. If the equation becomes messy, try choosing another quantity.
+**Going deeper.** Why check each root once you have solved the equation? An equation is a *model* of a real situation. It can have a negative root, for instance, even though a length cannot be negative. The condition you write down in Step 1 helps you rule out unsuitable roots in Step 3. Try using the quantity the question asks for as your unknown. If the equation gets complicated, see whether another choice makes it simpler.
 
 :::example Two consecutive natural numbers
 Find two consecutive natural numbers whose product is $156$.
@@ -94,7 +94,7 @@ So the team planned to plant $20$ trees per day.
 **Check.** Planned: $120\div20=6$ days; actual: $120\div24=5$ days, which is $1$ day early.
 :::
 
-The next motion problem has more data, so we go through all four steps, one at a time.
+In the next problem, look closely at the units of time for the outward and return journeys. We'll see how each piece of information helps us form the equation.
 
 :::example There and back at two speeds
 A motorcyclist rides from home to a city $60$ km away. On the way back, the rider goes $10$ km/h faster, so the return journey takes $30$ minutes less. Find the speed on the way there.
@@ -158,13 +158,13 @@ So the population grows by $2\%$ per year.
 - Geometry: use perimeter, area and Pythagoras' theorem; draw a figure with dimensions in terms of $x$.
 - Rate of work and motion: $\text{time}=\dfrac{\text{total}}{\text{rate}}$ or $\dfrac{\text{distance}}{\text{speed}}$; make the units consistent.
 - Growth: after two years a quantity is multiplied by $(1+r)^2$.
-Back to the tree-planting team: once we write the link between trees, days and the total correctly, the equation answers for us. One thing to remember: never skip the check against the condition.
+Try telling the tree-planting story in your own words. The team plants more trees each day, so it takes fewer days to finish. The key to forming the equation is that the total number of trees stays the same.
 
-Solving a problem with an equation always takes three steps: set up, solve and check. The checking step is short, but it removes solutions that do not fit the real situation.
+Remember the three steps. Form the equation, solve it and check each root against the conditions you set. At the last step, read the question again to make sure your answer makes sense in the original situation.
 
 ## Practice
 
-**A question to start with.** How far apart are consecutive even numbers?
+**A question to start with.** Write down any two consecutive even numbers. What is the difference between them?
 
 :::exercise
 Find two consecutive even natural numbers whose product is $224$.

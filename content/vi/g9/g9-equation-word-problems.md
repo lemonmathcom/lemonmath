@@ -13,7 +13,7 @@ minutes: 20
 
 Hãy tưởng tượng đầu xuân, một đội thanh niên tình nguyện của xã dự định trồng $120$ cây xanh dọc con đường vào trường, mỗi ngày trồng một số cây như nhau. Khi bắt tay vào làm, có thêm học sinh đến giúp, nên mỗi ngày đội trồng được nhiều hơn dự định $4$ cây và xong việc sớm hơn $1$ ngày. Theo dự định, mỗi ngày đội trồng bao nhiêu cây?
 
-Ba đại lượng trong bài toán này ràng buộc lẫn nhau: số cây mỗi ngày, số ngày và tổng số cây ($\text{tổng} = \text{mỗi ngày}\times\text{số ngày}$). Lập phương trình chỉ là viết mối ràng buộc ấy bằng ngôn ngữ đại số. Phần việc còn lại, ta giao cho phương trình bậc hai (bài [phương trình bậc hai một ẩn](lesson:quadratic-equations)).
+Bạn thử nhìn vào số cây cần trồng. Dù có thêm người giúp, tổng số cây vẫn như cũ. Vậy nếu mỗi ngày trồng được nhiều cây hơn thì số ngày thay đổi thế nào? Ta dùng mối liên hệ giữa ba đại lượng ($\text{tổng} = \text{mỗi ngày}\times\text{số ngày}$) để lập phương trình, rồi vận dụng cách giải đã học ở bài [phương trình bậc hai một ẩn](lesson:quadratic-equations).
 
 ## Các bước giải bài toán bằng cách lập phương trình
 
@@ -28,7 +28,7 @@ Ba đại lượng trong bài toán này ràng buộc lẫn nhau: số cây mỗ
 **Bước 3.** Kiểm tra xem trong các nghiệm của phương trình, nghiệm nào thoả mãn điều kiện của ẩn, rồi kết luận.
 :::
 
-**Hiểu sâu hơn.** Phương trình là một *mô hình* của tình huống thực tế, và mô hình thường "rộng" hơn thực tế: nó có thể cho nghiệm âm dù không có độ dài nào âm. Vì thế điều kiện ở Bước 1 không phải thủ tục cho có: nó giúp Bước 3 lọc nghiệm. Thường ta chọn ẩn là đại lượng đề bài hỏi. Nếu phương trình trở nên rối, bạn hãy thử chọn đại lượng khác.
+**Hiểu sâu hơn.** Vì sao giải xong phương trình rồi mà ta vẫn phải kiểm tra từng nghiệm? Phương trình là một *mô hình* của tình huống thực tế. Chẳng hạn, phương trình có thể có nghiệm âm, nhưng độ dài thì không thể âm. Điều kiện bạn ghi ở Bước 1 sẽ giúp bạn loại nghiệm không phù hợp ở Bước 3. Khi chọn ẩn, hãy thử bắt đầu từ đại lượng đề bài hỏi. Nếu phương trình quá rắc rối, bạn có thể chọn một đại lượng khác làm ẩn.
 
 :::example Hai số tự nhiên liên tiếp
 Tìm hai số tự nhiên liên tiếp có tích bằng $156$.
@@ -94,7 +94,7 @@ Vậy theo dự định, mỗi ngày đội trồng $20$ cây.
 **Kiểm tra.** Dự định $120:20=6$ ngày, thực tế $120:24=5$ ngày, sớm hơn $1$ ngày.
 :::
 
-Bài toán chuyển động sau đây có nhiều dữ kiện hơn, nên ta đi đủ bốn bước, từng bước một.
+Trong bài toán chuyển động dưới đây, bạn hãy để ý đơn vị đo thời gian ở lượt đi và lượt về. Ta sẽ lần lượt xem từng dữ kiện giúp ích gì khi lập phương trình.
 
 :::example Đi và về với hai vận tốc
 Một người đi xe máy từ nhà đến thành phố cách $60$ km. Lúc về, người đó tăng vận tốc thêm $10$ km/h nên thời gian về ít hơn thời gian đi $30$ phút. Tính vận tốc lúc đi.
@@ -158,13 +158,13 @@ Vậy tỉ lệ tăng dân số hằng năm là $2\%$.
 - Hình học: dùng chu vi, diện tích, định lí Pythagore; vẽ hình ghi kích thước theo $x$.
 - Năng suất, chuyển động: $\text{thời gian}=\dfrac{\text{tổng}}{\text{năng suất}}$ hoặc $\dfrac{\text{quãng đường}}{\text{vận tốc}}$; đổi đơn vị cho thống nhất.
 - Tăng trưởng: sau hai năm đại lượng được nhân với $(1+r)^2$.
-Quay lại đội trồng cây: chỉ cần viết đúng mối ràng buộc giữa số cây, số ngày và tổng số cây, phương trình sẽ trả lời giúp ta. Điều cần nhớ là đừng bỏ bước đối chiếu điều kiện.
+Bạn thử kể lại chuyện trồng cây bằng lời của mình. Mỗi ngày đội trồng được nhiều cây hơn nên cần ít ngày hơn để trồng hết số cây đã định. Chính việc tổng số cây không đổi giúp ta lập được phương trình.
 
-Giải bài toán bằng cách lập phương trình luôn đi qua ba bước: lập, giải và đối chiếu. Bước đối chiếu với điều kiện của đề tuy ngắn, nhưng lại giúp bạn loại những nghiệm không phù hợp với thực tế.
+Khi làm bài, bạn nhớ ba bước lập phương trình, giải phương trình và đối chiếu nghiệm với điều kiện đã đặt. Đến bước cuối, hãy đọc lại câu hỏi để chắc rằng nghiệm bạn giữ lại có ý nghĩa trong tình huống ấy.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Hai số chẵn liên tiếp hơn kém nhau bao nhiêu?
+**Gợi ý cho bài đầu.** Bạn thử viết hai số chẵn liên tiếp bất kì. Số lớn hơn cách số bé bao nhiêu đơn vị?
 
 :::exercise
 Tìm hai số tự nhiên chẵn liên tiếp có tích bằng $224$.
