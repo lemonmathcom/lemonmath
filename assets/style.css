@@ -844,6 +844,29 @@ body.menu-open .install-bar { display: none; }
   .online-worksheet .worksheet-choice-list.columns-4,
   .online-worksheet .worksheet-choice-list.columns-2 { grid-template-columns: 1fr; }
 }
+/* Online practice papers on screen (questions and solutions): bigger type, questions closer together, a thin line between
+   them, "Câu 1. Đáp án: A" on one line (23/12/2026, chủ dự án: "chữ nhỏ, giữa các câu bị cách xa", "dàn trang và bố cục
+   hợp lý, thuận mắt và dễ đọc, dễ theo dõi hơn"). Printing keeps its own rules (@media print below). */
+@media screen {
+  .online-worksheet { font-size: 1.1rem; line-height: 1.6; }
+  .online-worksheet .lm-doc-part.lm-doc-part { margin: 1.5em 0 .3em; font-size: 1.08em; }
+  .online-worksheet .library-paper-part > section { margin: 0; padding: .6em 0 .65em; }
+  .online-worksheet .library-paper-part > section + section { border-top: 1px solid var(--line); }
+  .online-worksheet .library-paper-part > section p { margin: .3em 0; }
+  /* the question number and the first line of the question (or the answer) share one line; a picture or a displayed
+     formula still starts a line of its own */
+  .online-worksheet .library-paper-part > section > h4 { display: inline; margin: 0 .3em 0 0; font-size: 1em; line-height: inherit; letter-spacing: 0; }
+  .online-worksheet .library-paper-part > section > h4 + p:not(:has(img, .katex-display)) { display: inline; }
+  .online-worksheet .library-paper-part > section > h4 + div:not(:has(img, table, ol, ul, .katex-display)) { display: inline; }
+  .online-worksheet .library-paper-part > section > h4 + div:not(:has(img, table, ol, ul, .katex-display)) > p { display: inline; margin: 0; }
+  .online-worksheet .library-paper-part > section > h4 + div:not(:has(img, table, ol, ul, .katex-display)) > p + p::before { content: "; "; }
+  .online-worksheet .library-paper-part > section > h4 + div > strong:first-child::after { content: ":"; }
+  .online-worksheet .library-paper-part > section > h4 + :is(p, div) + p { margin-top: .35em; }
+  .online-worksheet .worksheet-choice-list { margin: .35em 0 .1em; }
+}
+@media screen and (max-width: 600px) {
+  .online-worksheet { font-size: 1.04rem; }
+}
 .library-source-print { display: none; }
 /* "Tải đề về máy" at the end of online practice papers (paperDownloadFooter in build.js, assets/paper-download.js; 18/12/2026) */
 .paper-dl { margin: 2.2em 0 1em; padding: 1.1em 1.2em 1em; border: 2px solid var(--lemon); border-radius: var(--r); background: var(--surface2); color: var(--ink); }
