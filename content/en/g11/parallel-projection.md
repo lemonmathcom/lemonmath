@@ -13,7 +13,7 @@ minutes: 25
 
 On an afternoon, the rays of the sun fall on the ground almost parallel to one another. A flagpole standing vertically on level ground casts a shadow $8$ m long. At the same moment, a bamboo stake $1.5$ m tall standing vertically nearby casts a shadow $1.2$ m long.
 
-How tall is the flagpole? We cannot climb up to measure it, but the shadows give us a way to calculate. This lesson explains why the ratio of height to shadow stays the same, and it also explains why solids drawn on paper, such as parallelepipeds and pyramids, are "correct".
+How can you find the height of the flagpole from measurements taken on the ground? Compare the ratio of height to shadow length for the two objects. The way sunlight casts these shadows also suggests how to draw a parallelepiped or a pyramid on paper.
 
 ## Parallel projection
 
@@ -21,7 +21,7 @@ How tall is the flagpole? We cannot climb up to measure it, but the shadows give
 Take a plane $(P)$ and a line $l$ that meets $(P)$. For every point $M$ in space, the line through $M$ parallel or equal to $l$ meets $(P)$ at exactly one point $M'$. The point $M'$ is called the **parallel projection** of $M$ onto $(P)$ in the direction $l$. The plane $(P)$ is the **plane of projection** and the line $l$ is the **direction of projection**. The projection of a figure $\mathcal{H}$ is the set of the projections of all points of $\mathcal{H}$.
 :::
 
-Sunlight is almost parallel, so the shadow of an object on the ground is the parallel projection of the object onto the ground in the direction of the rays.
+Imagine a ray of sunlight passing through the top of the flagpole. Where it meets the ground marks the tip of the shadow. If we treat the rays as parallel, the shadow is the parallel projection of the object onto the ground along the direction of the rays.
 
 :::diagram The parallel projection of the triangle $ABC$ onto the plane $(P)$ in the direction $l$
 alt: A triangle ABC above the plane P and its image A'B'C' on the plane, with the segments AA', BB', CC' drawn dashed and parallel to one another
@@ -148,11 +148,11 @@ So the drawing is a trapezium $A'B'C'D'$ with $A'B'\parallel C'D'$ and $A'B'=2C'
 - The drawing of a solid is its parallel projection; it keeps parallelism and ratios, but not lengths and angles.
 - Shadows: at the same moment, the heights of vertical objects are proportional to the lengths of their shadows.
 
-Parallel projection is how we draw solids on flat paper while keeping parallel lines and ratios. Understanding it explains why the diagrams in your book look the way they do.
+When you draw a solid using parallel projection, look at a pair of parallel edges. If both project to line segments, the segments lie on parallel lines or on the same line. Their lengths have the same ratio as the lengths of the original edges.
 
 ## Practice
 
-**A question to start with.** Which shadow belongs to each height?
+**A question to start with.** Match each height with its own shadow length. Can you write the two ratios with the quantities in the same order?
 
 :::exercise
 At the same moment, a vertical tree casts a shadow $12$ m long and a vertical stake $2$ m tall casts a shadow $1.6$ m long. Find the height of the tree.

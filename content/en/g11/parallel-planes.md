@@ -13,7 +13,7 @@ minutes: 25
 
 A bookshelf has three horizontal boards that are parallel to each other: the top board $(P)$, the middle board $(Q)$ and the bottom board $(R)$. Two straight sticks are propped up at a slant, each crossing all three boards. The middle board divides the first stick into two parts of length $36$ cm (above) and $24$ cm (below).
 
-The second stick is propped at a different slant. If its upper part is $45$ cm long, how long is its lower part? The answer does not depend on how we prop the stick, and it gives us a beautiful theorem of space geometry.
+Now look at the second stick. It slopes in a different direction and its upper section is $45$ cm long. How long is the lower section? If you tilt the stick, do you expect the ratio of the upper length to the lower length to change?
 
 ## Parallel planes
 
@@ -21,7 +21,7 @@ The second stick is propped at a different slant. If its upper part is $45$ cm l
 Two planes $(P)$ and $(Q)$ are called **parallel** (written $(P)\parallel(Q)$) if they have no common point.
 :::
 
-Two distinct planes either meet along a line (property 5 at the start of the chapter) or are parallel. How can we tell that two planes are parallel without checking every point? We use a line parallel to a plane from the previous lesson.
+By property 5 at the start of the chapter, two distinct planes either meet along a line or are parallel. Could you rule out an intersection by looking at just a few lines in the first plane?
 
 :::theorem The condition for two planes to be parallel
 If a plane $(P)$ contains two intersecting lines $a$, $b$ that are both parallel to a plane $(Q)$, then $(P)\parallel(Q)$.
@@ -150,11 +150,11 @@ So a pentagonal prism has $10$ vertices, $15$ edges, $7$ faces; a parallelepiped
 - Intercept theorem in space: three parallel planes cut off proportional segments on two transversals: $\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}$.
 - A prism whose base has $n$ sides has $2n$ vertices, $3n$ edges, $n+2$ faces; a parallelepiped has $8$ vertices, $12$ edges, $6$ faces.
 
-Two planes are parallel when one contains two intersecting lines both parallel to the other. The same condition helps you construct parallel cross-sections in a systematic way.
+To prove that two planes are parallel, find two intersecting lines in the first plane and show that each is parallel to the second plane. The directions of those two lines can also guide you when constructing a parallel cross-section.
 
 ## Practice
 
-**A question to start with.** Which two intersecting lines could you choose on the first face?
+**A question to start with.** Pick two edges that share a vertex on the first face. Which edges on the opposite face are parallel to the ones you chose?
 
 :::exercise
 Take a parallelepiped $ABCD.A'B'C'D'$. Prove that $(ABB'A')\parallel(CDD'C')$.
