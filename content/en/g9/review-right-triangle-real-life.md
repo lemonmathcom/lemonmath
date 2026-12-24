@@ -73,6 +73,8 @@ $$\sin B=\frac8{10}=0.8,\quad\cos B=\frac6{10}=0.6,\quad\tan B=\frac86=\frac43,\
 :::example An exam-style geometry question
 **Question 4.** ($2.5$ marks) Given a triangle $ABC$ right-angled at $A$ with altitude $AH$, $AB=6$ cm and $AC=8$ cm. a) Find $BC$ and $AH$. b) Find $BH$ and $CH$. c) Find $\sin B$ and the measure of the angle $B$ (round to the nearest degree).
 
+![Triangle ABC right-angled at A, AB is 6 cm and AC is 8 cm; H is the foot of the altitude from A to BC.](/assets/img/illustrations/g9-review-right-altitude.svg)
+
 **Solution.**
 
 *Understand.* We have a right-angled triangle with legs $6$ and $8$ and the altitude $AH$. We must find some lengths and one angle.
@@ -149,6 +151,8 @@ So the tree is about $10.0$ m tall.
 
 :::example Looking down from a building
 Suppose that from the top of a building $40$ m tall, a person sees a car on the ground at an angle of depression of $25^\circ$. How many metres is the car from the foot of the building (round to 1 decimal place)?
+
+![A is the top of the building, B its foot, C the car; AB is 40 m, and the angle between the line of sight AC and the horizontal through A is 25 degrees.](/assets/img/illustrations/g9-review-angle-depression.svg)
 
 **Solution.** Let $A$ be the top of the building, $B$ its foot and $C$ the position of the car. Triangle $ABC$ is right-angled at $B$ with $AB=40$ m. Since the line of sight $AC$ and the horizontal make an angle of depression of $25^\circ$, we have (alternate angles) $\angle ACB=25^\circ$. So $BC=\dfrac{AB}{\tan25^\circ}=\dfrac{40}{0.4663}\approx85.8$ (m).
 

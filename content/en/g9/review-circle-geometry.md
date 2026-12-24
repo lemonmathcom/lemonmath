@@ -133,6 +133,8 @@ b) Prove that $OA\perp BC$ at $H$ and $AH\cdot AO=AB^2$.
 
 c) Find $AB$, $BC$ and the area of triangle $ABC$.
 
+![Circle with centre O and radius 3 cm; OA is 5 cm, AB and AC touch the circle at B and C, and OA meets BC at H.](/assets/img/illustrations/g9-review-two-tangents.svg)
+
 **Solution.**
 
 *Understand.* We have a circle of radius $3$, a point $A$ at distance $5$ from the centre, and two tangents $AB$ and $AC$. The three parts ask in turn: four points on one circle, perpendicularity and a relation, then numerical values.

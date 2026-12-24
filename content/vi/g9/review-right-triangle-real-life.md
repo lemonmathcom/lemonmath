@@ -73,6 +73,8 @@ $$\sin B=\frac8{10}=0{,}8,\quad\cos B=\frac6{10}=0{,}6,\quad\tan B=\frac86=\frac
 :::example Một bài hình kiểu đề thi
 **Bài 4.** ($2{,}5$ điểm) Cho tam giác $ABC$ vuông tại $A$, đường cao $AH$, $AB=6$ cm và $AC=8$ cm. a) Tính $BC$ và $AH$. b) Tính $BH$ và $CH$. c) Tính $\sin B$ và số đo góc $B$ (làm tròn đến độ).
 
+![Tam giác ABC vuông tại A, AB dài 6 cm, AC dài 8 cm; H là chân đường cao từ A xuống BC.](/assets/img/illustrations/g9-review-right-altitude.svg)
+
 **Lời giải.**
 
 *Hiểu đề.* Ta có tam giác vuông với hai cạnh góc vuông $6$ và $8$ và đường cao $AH$. Cần tính các đoạn thẳng và một góc.
@@ -149,6 +151,8 @@ Vậy cây cao khoảng $10{,}0$ m.
 
 :::example Nhìn xuống từ toà nhà
 Giả sử từ đỉnh một toà nhà cao $40$ m, một người nhìn thấy một chiếc xe ở mặt đất dưới góc hạ $25^\circ$. Xe cách chân toà nhà bao nhiêu mét (làm tròn đến một chữ số thập phân)?
+
+![A là đỉnh tòa nhà, B là chân tòa nhà, C là vị trí xe; AB dài 40 m, góc giữa tia nhìn AC và phương ngang qua A là 25 độ.](/assets/img/illustrations/g9-review-angle-depression.svg)
 
 **Lời giải.** Gọi $A$ là đỉnh toà nhà, $B$ là chân toà nhà và $C$ là vị trí của xe. Tam giác $ABC$ vuông tại $B$ với $AB=40$ m. Vì tia nhìn $AC$ và phương ngang tạo góc hạ $25^\circ$ nên (hai góc so le trong) $\widehat{ACB}=25^\circ$. Do đó $BC=\dfrac{AB}{\tan25^\circ}=\dfrac{40}{0{,}4663}\approx85{,}8$ (m).
 

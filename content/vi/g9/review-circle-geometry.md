@@ -134,6 +134,8 @@ b) Chứng minh $OA\perp BC$ tại $H$ và $AH\cdot AO=AB^2$.
 c) Tính $AB$, $BC$ và diện tích tam giác $ABC$.
 
 
+![Đường tròn tâm O bán kính 3 cm; A cách O 5 cm, AB và AC tiếp xúc tại B và C, OA cắt BC tại H.](/assets/img/illustrations/g9-review-two-tangents.svg)
+
 **Lời giải.**
 
 *Hiểu đề.* Ta có đường tròn bán kính $3$, điểm $A$ cách tâm $5$, và hai tiếp tuyến $AB$, $AC$. Ba ý hỏi lần lượt là: bốn điểm cùng nằm trên một đường tròn, tính vuông góc và hệ thức, rồi tính số.
