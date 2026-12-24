@@ -127,6 +127,8 @@ Tiếp theo ta tính cạnh từ hai đường chéo.
 :::example Tính cạnh từ hai đường chéo
 Hình thoi $ABCD$ có $AC=8$ cm và $BD=6$ cm. Tính cạnh $AB$ và chu vi.
 
+![Hình thoi ABCD có hai đường chéo AC dài 8 cm và BD dài 6 cm.](/assets/img/illustrations/g8-rhombus-ac8-bd6.svg)
+
 **Lời giải.** Hai đường chéo cắt nhau tại trung điểm $O$ của mỗi đường và vuông góc với nhau, nên $OA=\dfrac{8}{2}=4$ cm, $OB=\dfrac{6}{2}=3$ cm và tam giác $OAB$ vuông tại $O$. Theo định lí Pythagore,
 $$AB^2=OA^2+OB^2=16+9=25,\quad\text{nên}\quad AB=5\ (\text{cm}).$$
 Chu vi là $4\cdot5=20$ (cm).

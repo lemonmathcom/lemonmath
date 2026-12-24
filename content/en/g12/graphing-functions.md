@@ -308,6 +308,8 @@ So the function has a local maximum at $x=-2$ and a local minimum at $x=0$.
 :::exercise
 Using the graph of $y=x^3-3x$ (exercise 1), find the number of solutions of each of the following equations: a) $x^3-3x=1$; b) $x^3-3x=-3$.
 
+![Graph of y = x³ − 3x on coordinate axes.](/assets/img/illustrations/g12-practice-cubic.svg)
+
 ::hint
 **What you need:** the number of solutions of $f(x)=k$ is the number of intersections of the graph with the line $y=k$.
 

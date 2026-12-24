@@ -308,6 +308,8 @@ Vậy hàm số đạt cực đại tại $x=-2$ và đạt cực tiểu tại $
 :::exercise
 Dựa vào đồ thị hàm số $y=x^3-3x$ (bài 1), tìm số nghiệm của mỗi phương trình sau: a) $x^3-3x=1$; b) $x^3-3x=-3$.
 
+![Đồ thị hàm số y = x³ − 3x trên hệ trục tọa độ.](/assets/img/illustrations/g12-practice-cubic.svg)
+
 ::hint
 **Kiến thức:** số nghiệm của $f(x)=k$ bằng số giao điểm của đồ thị với đường thẳng $y=k$.
 

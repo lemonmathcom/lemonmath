@@ -372,6 +372,8 @@ b) Tập giá trị của $f$ là $[-4; +\infty)$.
 c) $f$ đồng biến trên khoảng $(-1; 3)$.
 d) $f(x)<0$ khi và chỉ khi $-1<x<3$.
 
+![Đồ thị parabol y = x² − 2x − 3 trên hệ trục tọa độ.](/assets/img/illustrations/g10-practice-parabola.svg)
+
 ::hint
 **Kiến thức:** đọc giá trị, điểm thấp nhất và hướng đi lên, đi xuống của đồ thị.
 

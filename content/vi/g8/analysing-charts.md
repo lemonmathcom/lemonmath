@@ -53,6 +53,8 @@ Kết quả dương là tăng, âm là giảm. Ta chia cho giá trị **cũ** v�
 :::example Đọc biểu đồ hình quạt tròn
 Biểu đồ hình quạt tròn cho biết bữa sáng ở căng tin của $200$ học sinh: bánh mì $45\%$, xôi $30\%$, phở $15\%$, món khác $10\%$. Tính số học sinh của mỗi nhóm. Nhóm nào đông gấp đôi nhóm ăn phở?
 
+![Biểu đồ hình quạt: bánh mì 45%, xôi 30%, phở 15%, món khác 10%.](/assets/img/illustrations/g8-breakfast-pie-vi.svg)
+
 **Lời giải.** Số học sinh của mỗi nhóm bằng tỉ lệ phần trăm nhân với $200$:
 $$200\cdot0{,}45=90,\quad 200\cdot0{,}3=60,\quad 200\cdot0{,}15=30,\quad 200\cdot0{,}1=20.$$
 Ta thấy $60=2\cdot30$ nên nhóm ăn xôi đông gấp đôi nhóm ăn phở.
