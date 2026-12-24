@@ -11,7 +11,7 @@ minutes: 25
 - Biết trình bày lời giải đủ bước như một bài thi, nhớ kiểm tra điều kiện của ẩn và kết luận.
 :::
 
-Giả sử một ô tô đi từ A đến B dài $120$ km. Lúc về, tài xế tăng vận tốc thêm $10$ km/h nên thời gian về ít hơn thời gian đi $24$ phút. Vận tốc lúc đi là bao nhiêu? Bài toán chỉ cho ta quãng đường và phần chênh lệch về thời gian, không cho vận tốc, thế mà ta vẫn tìm được vận tốc nhờ lập một phương trình.
+Một ô tô đi từ A đến B trên quãng đường dài $120$ km. Lúc về, tài xế tăng vận tốc thêm $10$ km/h nên chuyến về ngắn hơn chuyến đi $24$ phút. Vận tốc lúc đi là bao nhiêu? Hãy thử viết thời gian của mỗi chuyến theo vận tốc lúc đi. Bạn sẽ dùng phần chênh lệch thời gian thế nào để lập phương trình?
 
 Bài toán lời văn xuất hiện trong hầu hết các đề thi vào lớp 10 và thường chiếm khoảng hai điểm. Cái khó không nằm ở phép giải mà ở việc **dịch đề bài thành phương trình**. Bài này ôn lại cách làm có hệ thống.
 
@@ -37,7 +37,7 @@ Các mối quan hệ cơ bản thường dùng:
 - **Công việc:** nếu làm một mình xong trong $x$ ngày thì mỗi ngày làm được $\dfrac1x$ công việc; hai người cùng làm thì năng suất mỗi ngày cộng lại.
 - **Phần trăm:** tăng $p\%$ thì thành $\left(1+\dfrac p{100}\right)$ lần; giảm $p\%$ thì thành $\left(1-\dfrac p{100}\right)$ lần.
 
-**Chọn phương trình hay hệ?** Nếu đề cho hai đại lượng chưa biết và hai mối quan hệ độc lập thì lập hệ hai phương trình hai ẩn. Nếu chỉ cần một ẩn, và mọi đại lượng khác biểu thị được qua ẩn đó, thì lập một phương trình (thường là bậc hai).
+**Chọn phương trình hay hệ?** Hãy thử biểu diễn các đại lượng chưa biết theo một ẩn. Nếu làm được, bạn có thể lập một phương trình, thường là phương trình bậc hai. Nếu đề cho hai mối quan hệ độc lập giữa hai đại lượng chưa biết, lập hệ hai phương trình hai ẩn có thể thuận tiện hơn.
 
 :::example Hình chữ nhật (lập hệ phương trình)
 Giả sử một mảnh đất hình chữ nhật có chiều dài hơn chiều rộng $7$ m. Nếu tăng mỗi chiều thêm $2$ m thì diện tích tăng thêm $46$ m². Tính các kích thước ban đầu của mảnh đất.
@@ -137,11 +137,11 @@ Vậy giá niêm yết là $200$ nghìn đồng và $700$ nghìn đồng. Kiểm
 - Phần trăm: tăng $p\%$ nhân $\left(1+\dfrac p{100}\right)$; giảm $p\%$ nhân $\left(1-\dfrac p{100}\right)$.
 - Luôn đổi đơn vị cho thống nhất, kiểm tra nghiệm và kết luận có đơn vị.
 
-Mọi bài toán lập phương trình hay hệ phương trình đều xoay quanh việc chọn ẩn cho khéo và đặt điều kiện đúng. Giải xong, bạn đối chiếu nghiệm với thực tế, vì một chiếc xe không thể chạy với vận tốc âm.
+Khi chọn ẩn, hãy ghi rõ ẩn biểu thị đại lượng nào và phải thoả mãn điều kiện gì. Giải xong, bạn nhớ đối chiếu từng nghiệm với đề bài. Chẳng hạn, trong bài toán ô tô, có thể chấp nhận một vận tốc âm không?
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Nửa chu vi cho biết tổng của hai kích thước nào?
+**Gợi ý cho bài đầu.** Trước khi chọn ẩn, hãy nhìn lại hình chữ nhật. Nửa chu vi bằng tổng độ dài của hai cạnh nào?
 
 :::exercise
 Giả sử một sân hình chữ nhật có chu vi $56$ m và chiều dài hơn chiều rộng $4$ m. Tính các kích thước của sân.

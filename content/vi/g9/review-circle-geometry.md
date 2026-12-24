@@ -11,7 +11,7 @@ minutes: 25
 - Biết trình bày một bài hình học nhiều ý như trong đề thi vào lớp 10, kèm các bài toán thực tế.
 :::
 
-Giả sử một chiếc bánh pizza hình tròn có đường kính $30$ cm được cắt thành $8$ phần bằng nhau. Mỗi phần là một hình quạt tròn. Diện tích mỗi phần là bao nhiêu, và đường viền ngoài (cung tròn) của mỗi phần dài bao nhiêu? Câu trả lời phụ thuộc vào góc ở tâm của mỗi phần, và đó chính là điểm xuất phát của hình học đường tròn.
+Một chiếc pizza tròn đường kính $30$ cm được cắt thành $8$ miếng hình quạt bằng nhau. Diện tích mỗi miếng là bao nhiêu? Phần viền cong của mỗi miếng dài bao nhiêu? Để trả lời cả hai câu hỏi, hãy bắt đầu từ góc ở tâm của một miếng bánh.
 
 Bài hình học thường là bài nhiều điểm nhất trong đề thi vào lớp 10 (khoảng ba điểm), và gần như luôn có một đường tròn. Bài này ôn lại các kiến thức then chốt và cách trình bày để lấy trọn điểm.
 
@@ -19,7 +19,7 @@ Bài hình học thường là bài nhiều điểm nhất trong đề thi vào 
 
 ### Khám phá: góc nội tiếp và góc ở tâm
 
-Trong đường tròn $(O)$, xét cung $BC$ có số đo $100^\circ$. Góc ở tâm $\widehat{BOC}$ chắn cung này nên bằng $100^\circ$. Nếu $A$ là một điểm nằm trên đường tròn, không thuộc cung $BC$ đó, thì góc nội tiếp $\widehat{BAC}$ cũng chắn cung $BC$ và bằng một nửa số đo cung, tức là $50^\circ$.
+Trong đường tròn $(O)$, cung $BC$ có số đo $100^\circ$. Góc ở tâm $\widehat{BOC}$ chắn cung này nên có số đo $100^\circ$. Lấy điểm $A$ trên đường tròn nhưng ngoài cung $BC$ đang xét. Góc nội tiếp $\widehat{BAC}$ cũng chắn cung $BC$ nên có số đo bằng nửa số đo cung, tức là $50^\circ$. Bạn nhận thấy gì khi so sánh hai góc cùng chắn cung này?
 
 :::diagram Góc nội tiếp $\widehat{BAC}$ và góc ở tâm $\widehat{BOC}$
 alt: Đường tròn tâm O có dây BC phía trên; điểm A nằm ở phía dưới đường tròn; góc ở tâm BOC bằng 100 độ và góc nội tiếp BAC bằng 50 độ cùng chắn cung BC
@@ -201,11 +201,11 @@ Vậy xe đi được khoảng $219{,}9$ m sau $100$ vòng, và cần khoảng $
 - Độ dài cung $l=\dfrac{\pi Rn}{180}$; diện tích hình quạt $S=\dfrac{\pi R^2n}{360}$.
 - Trình bày hình học: nêu lí do ở mỗi bước, kết luận rõ ràng.
 
-Chuyên đề đường tròn gom lại những công cụ bạn cần nhất: góc ở tâm, góc nội tiếp, tứ giác nội tiếp và tiếp tuyến. Mỗi khi bí, bạn thử tìm xem góc đang xét chắn cung nào, lời giải thường bắt đầu từ đó.
+Khi gặp một bài chứng minh về đường tròn, hãy thử xác định mỗi góc chắn cung nào. Từ đó, bạn có thể tìm mối liên hệ giữa góc nội tiếp và góc ở tâm. Đừng quên kiểm tra xem hình có tứ giác nội tiếp hay tiếp tuyến nào để khai thác không.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Đường tròn ngoại tiếp đi qua những đỉnh nào?
+**Gợi ý cho bài đầu.** Hãy xác định các đỉnh nằm trên đường tròn ngoại tiếp. Bạn có thể nối những đỉnh nào với tâm để được các bán kính?
 
 :::exercise
 Tam giác $ABC$ nội tiếp đường tròn $(O;4\text{ cm})$ có $\widehat{BAC}=60^\circ$. Tính $\widehat{BOC}$ và độ dài $BC$ (làm tròn đến một chữ số thập phân).

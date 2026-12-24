@@ -11,7 +11,7 @@ minutes: 25
 - Apply these ideas to typical grade 10 entrance exam questions and to real-life problems.
 :::
 
-Suppose the cross-section of a satellite dish is the parabola $y=\dfrac{x^2}8$ (units: dm), with its vertex at the origin and the opening facing upwards. If the diameter of the opening is $8$ dm, how deep is the dish? And if we want a dish with a diameter of $12$ dm, how deep must it be?
+The cross-section of a satellite dish follows the parabola $y=\dfrac{x^2}8$ (units: dm). Its vertex is at the origin and the dish opens upwards. How deep is the dish if the opening is $8$ dm across? What if the diameter increases to $12$ dm? Try finding the coordinates of a point on the rim in this cross-section.
 
 Both questions come down to **reading the coordinates of a point on a parabola**. In the grade 10 entrance paper, a parabola usually comes with a line, and the familiar question is to find where they meet. This lesson revises the tools you need.
 
@@ -25,7 +25,7 @@ We make a table of values for the function $y=x^2$:
 |---|---|---|---|---|---|---|---|
 | $y$ | $9$ | $4$ | $1$ | $0$ | $1$ | $4$ | $9$ |
 
-Opposite values of $x$ give the same value of $y$, so the points $(-2, 4)$ and $(2, 4)$ are symmetric about the $y$-axis. Joining these points gives a curve called a **parabola**.
+Compare columns in the table. When $x$ changes sign, does $y$ change? The points $(-2, 4)$ and $(2, 4)$ have the same height and are symmetric about the $y$-axis. The graph of this function is a curve called a **parabola**.
 
 :::graph The graph of $y=x^2$
 alt: The parabola y equals x squared with its vertex at the origin, opening upwards, passing through the points (-2, 4), (-1, 1), (1, 1) and (2, 4)
@@ -216,11 +216,11 @@ So one end is tied at the right foot of the arch, the other at the point $B(-2, 
 - After finding the $x$-coordinates, substitute into the function to find the $y$-coordinates and write the points.
 - The area of triangle $OAB$ can be found by splitting along the $y$-axis or with the coordinate formula.
 
-Problems about a parabola and a line usually come down to a quadratic equation, so the discriminant tells you how many times they meet. A quick sketch helps you check whether your answer makes sense.
+Finding where a parabola and a line meet usually gives you a quadratic equation. The sign of its discriminant tells you how many points the graphs have in common. Check your answer with a quick sketch.
 
 ## Practice
 
-**A question to start with.** Which coordinate can you substitute first to check a point on the parabola?
+**A question to start with.** Which coordinate would you substitute first to check whether a point lies on the parabola? What would you compare the result with?
 
 :::exercise
 Given the parabola $(P)\colon y=-\dfrac12x^2$. Which of the points $A(2, -2)$, $B(-4, -8)$, $C(2, 2)$, $D(6, -18)$ lie on $(P)$?

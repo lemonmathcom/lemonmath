@@ -11,7 +11,7 @@ minutes: 25
 - Present a multi-part geometry question as in the grade 10 entrance paper, with real-life problems.
 :::
 
-Suppose a round pizza with a diameter of $30$ cm is cut into $8$ equal slices. Each slice is a sector of a circle. What is the area of each slice, and how long is the curved edge (the arc) of each one? The answer depends on the angle at the centre of each slice, and that is exactly where circle geometry starts.
+A round pizza measures $30$ cm across. You cut it into $8$ equal sectors. What is the area of one slice? How long is the curved edge of its crust? For both questions, start by finding the angle at the centre of one slice.
 
 The geometry question is usually the question worth the most marks in the grade 10 entrance paper (about three marks), and it almost always has a circle in it. This lesson revises the key facts and how to present them to earn full marks.
 
@@ -19,7 +19,7 @@ The geometry question is usually the question worth the most marks in the grade 
 
 ### Explore: the inscribed angle and the angle at the centre
 
-In a circle $(O)$, take an arc $BC$ of measure $100^\circ$. The angle at the centre $\angle BOC$ stands on this arc, so it is $100^\circ$. If $A$ is a point on the circle, not on that arc $BC$, then the inscribed angle $\angle BAC$ also stands on arc $BC$ and equals half the measure of the arc, that is $50^\circ$.
+In circle $(O)$, arc $BC$ measures $100^\circ$. The angle at the centre $\angle BOC$ stands on this arc, so it measures $100^\circ$. Choose a point $A$ on the circle outside this arc $BC$. The inscribed angle $\angle BAC$ stands on the same arc $BC$ and measures half as much as the arc, or $50^\circ$. How do the two angles compare?
 
 :::diagram The inscribed angle $\angle BAC$ and the angle at the centre $\angle BOC$
 alt: A circle with centre O and a chord BC at the top; the point A lies at the bottom of the circle; the angle at the centre BOC is 100 degrees and the inscribed angle BAC is 50 degrees, both standing on arc BC
@@ -200,11 +200,11 @@ So the bicycle travels about $219.9$ m in $100$ turns, and needs about $455$ tur
 - Arc length $l=\dfrac{\pi Rn}{180}$; sector area $S=\dfrac{\pi R^2n}{360}$.
 - When presenting geometry, give a reason for each step and a clear conclusion.
 
-This review gathers the circle tools you need most: angles at the centre, inscribed angles, cyclic quadrilaterals and tangents. Whenever you are stuck, ask which arc the angle stands on; the solution often starts there.
+When you get stuck on a circle proof, ask which arc each angle stands on. That can help you relate an inscribed angle to an angle at the centre. Also look for cyclic quadrilaterals and tangents in the diagram.
 
 ## Practice
 
-**A question to start with.** Which vertices lie on the circumcircle?
+**A question to start with.** Which vertices lie on the circumcircle? Which of them can you join to the centre to draw radii?
 
 :::exercise
 Triangle $ABC$ is inscribed in a circle $(O;4\text{ cm})$ with $\angle BAC=60^\circ$. Find $\angle BOC$ and the length $BC$ (round to 1 decimal place).

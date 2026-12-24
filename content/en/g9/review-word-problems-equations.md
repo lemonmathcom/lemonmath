@@ -11,7 +11,7 @@ minutes: 25
 - Present a full solution as in an exam, remembering to check the conditions on the unknown and to write a conclusion.
 :::
 
-Suppose a car travels from A to B, a distance of $120$ km. On the way back the driver increases the speed by $10$ km/h, so the return journey takes $24$ minutes less than the outward journey. What was the speed on the outward journey? The problem gives us the distance and the difference in time but not the speed, yet we can still find the speed by forming an equation.
+A car travels $120$ km from A to B. On the way back, the driver increases the speed by $10$ km/h and takes $24$ minutes less. What was the outward speed? Try writing both journey times in terms of that speed. How can you use the difference in times to form an equation?
 
 Word problems appear in almost every grade 10 entrance paper and usually carry about two marks. The difficulty is not in solving but in **translating the text into an equation**. This lesson revises a systematic way to do it.
 
@@ -37,7 +37,7 @@ The basic relationships we often use:
 - **Work:** if working alone takes $x$ days, then each day $\dfrac1x$ of the job is done; when two people work together, their daily rates add.
 - **Percentages:** an increase of $p\%$ multiplies by $\left(1+\dfrac p{100}\right)$; a decrease of $p\%$ multiplies by $\left(1-\dfrac p{100}\right)$.
 
-**An equation or a system?** If the text gives two unknown quantities and two independent relationships, form a system of two equations. If one unknown is enough, and every other quantity can be written in terms of it, form a single equation (often quadratic).
+**An equation or a system?** Try expressing all the quantities in terms of one unknown. If you can do that, a single equation, often a quadratic, may be enough. With two unknowns and two independent relationships, a system of two equations may be easier to set up.
 
 :::example A rectangle (forming a system)
 Suppose a rectangular plot is $7$ m longer than it is wide. If each dimension is increased by $2$ m, the area increases by $46$ m². Find the original dimensions of the plot.
@@ -137,11 +137,11 @@ So the listed prices are $200$ thousand dong and $700$ thousand dong. Check: $0.
 - Percentages: an increase of $p\%$ multiplies by $\left(1+\dfrac p{100}\right)$; a decrease of $p\%$ multiplies by $\left(1-\dfrac p{100}\right)$.
 - Always use consistent units, check the roots and write the conclusion with its unit.
 
-Every problem solved with equations or simultaneous equations depends on choosing the unknowns well and stating the right conditions. After solving, check the answer against reality, because a car cannot travel at a negative speed.
+Write down what each unknown represents and which values it can take. Once you have solved the equation, check each solution against the original problem. For instance, would a negative speed make sense for the car?
 
 ## Practice
 
-**A question to start with.** Which two dimensions add up to half the perimeter?
+**A question to start with.** Before choosing an unknown, picture the rectangle. Which two side lengths add up to half its perimeter?
 
 :::exercise
 Suppose a rectangular yard has perimeter $56$ m and is $4$ m longer than it is wide. Find the dimensions of the yard.

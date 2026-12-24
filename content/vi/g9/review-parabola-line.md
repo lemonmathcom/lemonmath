@@ -11,7 +11,7 @@ minutes: 25
 - Vận dụng vào các câu hỏi thường gặp trong đề thi vào lớp 10 và các bài toán thực tế.
 :::
 
-Giả sử mặt cắt của một chiếc ăng-ten chảo có dạng parabol $y=\dfrac{x^2}8$ (đơn vị: dm), đặt đỉnh ở gốc toạ độ, miệng chảo quay lên trên. Nếu đường kính miệng chảo là $8$ dm thì chảo sâu bao nhiêu? Và nếu ta muốn chảo có đường kính $12$ dm thì cần sâu bao nhiêu?
+Mặt cắt của một chiếc ăng-ten chảo có dạng parabol $y=\dfrac{x^2}8$ (đơn vị: dm). Đỉnh parabol ở gốc toạ độ, miệng chảo hướng lên trên. Nếu đường kính miệng chảo là $8$ dm thì chảo sâu bao nhiêu? Nếu tăng đường kính lên $12$ dm thì sao? Hãy thử xác định toạ độ một điểm trên vành chảo trong mặt cắt này.
 
 Hai câu hỏi này đều quy về việc **đọc toạ độ điểm trên parabol**. Trong đề thi vào lớp 10, parabol thường đi cùng một đường thẳng, và câu hỏi quen thuộc là tìm giao điểm của chúng. Bài này ôn lại các công cụ cần dùng.
 
@@ -25,7 +25,7 @@ Ta lập bảng giá trị của hàm số $y=x^2$:
 |---|---|---|---|---|---|---|---|
 | $y$ | $9$ | $4$ | $1$ | $0$ | $1$ | $4$ | $9$ |
 
-Hai giá trị đối nhau của $x$ cho cùng một giá trị của $y$, nên các điểm $(-2;4)$ và $(2;4)$ đối xứng với nhau qua trục tung. Nối các điểm này lại, ta được một đường cong gọi là **parabol**.
+Hãy so sánh các cột trong bảng. Khi $x$ đổi dấu, $y$ có thay đổi không? Hai điểm $(-2;4)$ và $(2;4)$ có cùng tung độ và đối xứng qua trục tung. Đồ thị của hàm số này là một đường cong gọi là **parabol**.
 
 :::graph Đồ thị hàm số $y=x^2$
 alt: Parabol y bằng x bình phương có đỉnh ở gốc toạ độ, mở lên trên, đi qua các điểm (-2; 4), (-1; 1), (1; 1) và (2; 4)
@@ -216,11 +216,11 @@ Vậy một đầu dây buộc ngay chân cổng bên phải, đầu kia ở đi
 - Sau khi có hoành độ, thay vào hàm số để tìm tung độ rồi viết toạ độ điểm.
 - Diện tích tam giác $OAB$ có thể tính bằng cách chia theo trục tung hoặc bằng công thức toạ độ.
 
-Bài toán về parabol và đường thẳng thường quy về một phương trình bậc hai, nên biệt thức cho biết chúng cắt nhau ở mấy điểm. Một hình vẽ phác nhanh sẽ giúp bạn kiểm tra kết quả có hợp lí không.
+Khi tìm giao điểm của parabol và đường thẳng, bạn thường thu được một phương trình bậc hai. Dấu của biệt thức cho biết hai đồ thị có bao nhiêu điểm chung. Hãy phác hình để kiểm tra kết quả.
 
 ## Luyện tập
 
-**Gợi ý cho bài đầu.** Muốn kiểm tra một điểm thuộc parabol, bạn thay tọa độ nào vào công thức trước?
+**Gợi ý cho bài đầu.** Để kiểm tra một điểm có thuộc parabol hay không, bạn sẽ thay toạ độ nào vào công thức trước? Sau đó, bạn so sánh kết quả với số nào?
 
 :::exercise
 Cho parabol $(P)\colon y=-\dfrac12x^2$. Điểm nào trong các điểm $A(2;-2)$, $B(-4;-8)$, $C(2;2)$, $D(6;-18)$ thuộc $(P)$?
