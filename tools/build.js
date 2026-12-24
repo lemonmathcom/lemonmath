@@ -906,6 +906,7 @@ function examsPage(lang, intro) {
   const body = '<nav class="crumbs" aria-label="' + esc(T.breadcrumb) + '"><a href="' + relDir(d, homeDir(lang)) + '">' + esc(T.home) + '</a></nav>\n' +
     '<header class="gradehead"><div><p class="eyebrow">' + esc(T.examsEyebrow) + '</p><h1>' + esc(intro.meta.title) + '</h1><p class="lead">' + esc(intro.meta.lead || intro.meta.description) + '</p></div>' + mascot({ cls: 'grade-mascot', mood: 'wow' }) + '</header>\n' + pageActions(lang, d) +
     '<p class="hero-actions">' +
+    (lang === 'vi' ? '<a class="btn" href="/assets/luyen-de-moi/index.html">Bộ 5 đề mới có lời giải</a> ' : '') +
     (lang === 'vi' ? '<a class="btn btn-ghost" href="' + relDir(d, 'vi/on-hk1') + '">Ôn học kì I · Lớp 5, 9, 12</a> ' : '') +
     '<a class="btn" href="' + relDir(d, diagnosticDir(lang)) + '">' + (lang === 'vi' ? 'Làm đề chẩn đoán · 12 câu' : 'Try the 12-question skills check') + '</a> ' +
     '<a class="btn btn-ghost" href="' + relDir(d, examBankDir(lang)) + '">' + esc(examBankTitle(lang)) + '</a> ' +
