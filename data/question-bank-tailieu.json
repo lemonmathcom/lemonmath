@@ -1505,6 +1505,11 @@
    "grade": 0,
    "href": "",
    "title": "Đề kiểm tra học kỳ II năm học 2025 - 2026 môn Toán lớp 9 trường THCS Hà Huy Tập – Trường THCS Hà Huy Tập, UBND xã Ia Le"
+  },
+  "72fvuv": {
+   "grade": 0,
+   "href": "",
+   "title": "KIỂM TRA GIỮA HỌC KÌ II – NĂM HỌC 2025 - 2026 MÔN TOÁN - LỚP 10 – SỞ GD & ĐT TP ĐÀ NẴNG, TRƯỜNG THPT NGUYỄN HIỀN – DUY XUYÊN"
   }
  },
  "questions": [
@@ -88555,6 +88560,270 @@
    ],
    "answer": "B",
    "solution": "Phương trình $x^2 - 3x + 7 = 0$ có các hệ số $a = 1$, $b = -3$, $c = 7$. Biệt thức $\\Delta = b^2 - 4ac = (-3)^2 - 4 \\cdot 1 \\cdot 7 = 9 - 28 = -19$.",
+   "variant": false
+  },
+  {
+   "code": "5m5ojn",
+   "anchor": "5m5ojn-012-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Định lí Viète",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Gọi $x_1, x_2$ là hai nghiệm của phương trình $x^2 - 3x + 2 = 0$ khi đó ta có",
+   "options": [
+    "$x_1 + x_2 = 3; x_1x_2 = 2$.",
+    "$x_1 + x_2 = -3; x_1x_2 = 2$.",
+    "$x_1 + x_2 = 3; x_1x_2 = -2$.",
+    "$x_1 + x_2 = -3; x_1x_2 = -2$."
+   ],
+   "answer": "A",
+   "solution": "Theo định lí Viète, tổng và tích hai nghiệm của phương trình $x^2 - 3x + 2 = 0$ là: $x_1 + x_2 = -\\dfrac{b}{a} = 3$ và $x_1x_2 = \\dfrac{c}{a} = 2$.",
+   "variant": false
+  },
+  {
+   "code": "5m5ojn",
+   "anchor": "5m5ojn-012-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g9/relative-frequency-tables",
+   "skill": "Tần số tương đối",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong một tuần, thư viện trường có 20 lượt mượn sách giáo khoa, 80 lượt mượn sách tham khảo, 70 lượt mượn truyện ngắn và 30 lượt mượn tiểu thuyết. Tần số tương đối của lượt mượn sách giáo khoa là bao nhiêu?",
+   "options": [
+    "$10\\%$.",
+    "$15\\%$.",
+    "$35\\%$.",
+    "$40\\%$."
+   ],
+   "answer": "A",
+   "solution": "Tổng số lượt mượn sách là: $n = 20 + 80 + 70 + 30 = 200$. Tần số tương đối về số lượng sách giáo khoa được mượn là: $\\dfrac{20}{200} = 10\\%$.",
+   "variant": false
+  },
+  {
+   "code": "3umchk",
+   "anchor": "3umchk-001-04",
+   "type": "mc",
+   "title": "Câu 4",
+   "lesson": "g11/trig-formulas",
+   "skill": "Công thức biến đổi tổng thành tích",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các công thức sau, công thức nào đúng?",
+   "options": [
+    "$\\sin a + \\sin b = 2\\cos \\dfrac{a+b}{2} \\sin \\dfrac{a-b}{2}$",
+    "$\\sin a + \\sin b = 2\\cos \\dfrac{a+b}{2} \\cos \\dfrac{a-b}{2}$",
+    "$\\sin a + \\sin b = 2\\sin \\dfrac{a+b}{2} \\cos \\dfrac{a-b}{2}$",
+    "$\\sin a + \\sin b = -2\\sin \\dfrac{a+b}{2} \\sin \\dfrac{a-b}{2}$"
+   ],
+   "answer": "C",
+   "solution": "Theo công thức biến đổi tổng thành tích, ta có $\\sin a + \\sin b = 2\\sin \\dfrac{a+b}{2} \\cos \\dfrac{a-b}{2}$.",
+   "variant": false
+  },
+  {
+   "code": "3umchk",
+   "anchor": "3umchk-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g11/sequences-intro",
+   "skill": "Dãy số tăng",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Dãy số nào là dãy số tăng?",
+   "options": [
+    "1; 3; 5; 7; 9",
+    "2; 2; 2; 2; 2",
+    "1; 1/2; 1/4; 1/8; 1/16",
+    "1/2; -1/4; 1/8; -1/16"
+   ],
+   "answer": "A",
+   "solution": "Dãy số 1; 3; 5; 7; 9 là dãy số tăng vì $u_{n+1} > u_n$.",
+   "variant": false
+  },
+  {
+   "code": "5m5ojn",
+   "anchor": "5m5ojn-012-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g9/function-y-equals-ax2",
+   "skill": "Trục đối xứng của đồ thị",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Đồ thị của hàm số $y = x^2$ có trục đối xứng là",
+   "options": [
+    "trục $Ox$.",
+    "đường thẳng $y = -x$.",
+    "đường thẳng $y = x$.",
+    "trục $Oy$."
+   ],
+   "answer": "D",
+   "solution": "Đồ thị của hàm số $y = ax^2$ ($a \\neq 0$) nhận trục $Oy$ làm trục đối xứng.",
+   "variant": false
+  },
+  {
+   "code": "5m5ojn",
+   "anchor": "5m5ojn-012-15",
+   "type": "sa",
+   "title": "Câu 15",
+   "lesson": "g9/vietes-theorem",
+   "skill": "Tìm hai số biết tổng và tích",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tìm $u$ biết hai số $u, v$ thỏa mãn $u > v$, $u + v = 12$ và $u \\cdot v = 35$.",
+   "options": [],
+   "answer": "7",
+   "solution": "Theo định lí Viète đảo, hai số $u, v$ là hai nghiệm của phương trình $X^2 - 12X + 35 = 0$. Ta có $\\Delta = (-12)^2 - 4 \\cdot 35 = 4 > 0$. Phương trình có hai nghiệm phân biệt $X_1 = \\dfrac{12 + 2}{2} = 7$, $X_2 = \\dfrac{12 - 2}{2} = 5$. Vì $u > v$ nên $u = 7, v = 5$.",
+   "variant": false
+  },
+  {
+   "code": "5m5ojn",
+   "anchor": "5m5ojn-012-16",
+   "type": "sa",
+   "title": "Câu 16",
+   "lesson": "g9/event-probability-experiments",
+   "skill": "Tính xác suất biến cố",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Tung một con xúc xắc cân đối và đồng chất một lần. Tính xác suất của biến cố A: \"Mặt xuất hiện của xúc xắc có số chấm là số chẵn\".",
+   "options": [],
+   "answer": "0,5",
+   "solution": "Không gian mẫu gồm 6 phần tử: $\\Omega = \\{1; 2; 3; 4; 5; 6\\}$. Số kết quả thuận lợi cho biến cố A là 3 (các mặt 2, 4, 6). Xác suất của biến cố A là $P(A) = \\dfrac{3}{6} = \\dfrac{1}{2} = 0{,}5$.",
+   "variant": false
+  },
+  {
+   "code": "5m5ojn",
+   "anchor": "5m5ojn-012-17",
+   "type": "sa",
+   "title": "Câu 17",
+   "lesson": "g9/circumcircle-incircle",
+   "skill": "Bán kính đường tròn ngoại tiếp tam giác vuông",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Cho tam giác $ABC$ vuông tại $A$ có $AB = 6\\text{ cm}$, $AC = 8\\text{ cm}$. Tính độ dài bán kính $R$ của đường tròn ngoại tiếp tam giác $ABC$.",
+   "options": [],
+   "answer": "5",
+   "solution": "Áp dụng định lí Pythagore trong tam giác vuông $ABC$: $BC = \\sqrt{AB^2 + AC^2} = \\sqrt{6^2 + 8^2} = 10\\text{ cm}$. Bán kính đường tròn ngoại tiếp tam giác vuông bằng nửa cạnh huyền: $R = \\dfrac{BC}{2} = \\dfrac{10}{2} = 5\\text{ cm}$.",
+   "variant": false
+  },
+  {
+   "code": "72fvuv",
+   "anchor": "72fvuv-001-06",
+   "type": "mc",
+   "title": "Câu 6",
+   "lesson": "g10/functions",
+   "skill": "Điểm thuộc đồ thị hàm số",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Cho hàm số $y=3x+2$. Điểm nào dưới đây thuộc đồ thị hàm số đã cho?",
+   "options": [
+    "$M_1(0;2)$",
+    "$M_2(0;3)$",
+    "$M_3(3;2)$",
+    "$M_4(1;0)$"
+   ],
+   "answer": "A",
+   "solution": "Thay tọa độ các điểm vào hàm số: $3(0)+2 = 2$, vậy $M_1(0;2)$ thuộc đồ thị.",
+   "variant": false
+  },
+  {
+   "code": "72fvuv",
+   "anchor": "72fvuv-001-11",
+   "type": "mc",
+   "title": "Câu 11",
+   "lesson": "g10/equation-of-a-line",
+   "skill": "Vectơ pháp tuyến",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $\\Delta: 2x-5y+1=0$. Vectơ nào dưới đây là một vectơ pháp tuyến của đường thẳng $\\Delta$?",
+   "options": [
+    "$\\vec{n}(2;-5)$",
+    "$\\vec{n}(2;5)$",
+    "$\\vec{n}(-5;2)$",
+    "$\\vec{n}(5;2)$"
+   ],
+   "answer": "A",
+   "solution": "Đường thẳng $ax+by+c=0$ có VTPT là $\\vec{n}=(a;b)$. Với $\\Delta: 2x-5y+1=0$, VTPT là $\\vec{n}=(2;-5)$.",
+   "variant": false
+  },
+  {
+   "code": "72fvuv",
+   "anchor": "72fvuv-001-15",
+   "type": "sa",
+   "title": "Câu 1",
+   "lesson": "g10/circles",
+   "skill": "Đường tròn",
+   "levels": [
+    "TH"
+   ],
+   "prompt": "Trong mặt phẳng $Oxy$, cho đường tròn $(C)$ tâm $I(a;b)$ bán kính $R$ có phương trình $x^2+y^2-2x-4y-4=0$. Tính $a-b-R$.",
+   "options": [],
+   "answer": "-4",
+   "solution": "Phương trình $x^2+y^2-2x-4y-4=0$ có tâm $I(1;2)$, $R = \\sqrt{1^2+2^2-(-4)} = \\sqrt{9} = 3$. Vậy $a=1, b=2, R=3$. $a-b-R = 1-2-3 = -4$.",
+   "variant": false
+  },
+  {
+   "code": "72fvuv",
+   "anchor": "72fvuv-001-16",
+   "type": "sa",
+   "title": "Câu 2",
+   "lesson": "g10/lines-angles-distances",
+   "skill": "Đường thẳng",
+   "levels": [
+    "VD"
+   ],
+   "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $\\Delta: 4x-3y+5=0$. Đường thẳng $D$ đi qua $A(3;-1)$ và vuông góc với đường thẳng $\\Delta$ có phương trình $3x+cy+d=0$. Tính $c^2+d$.",
+   "options": [],
+   "answer": "11",
+   "solution": "Đường thẳng $D \\perp \\Delta$ nên $D$ có dạng $3x+4y+m=0$. Đi qua $A(3;-1) \\Rightarrow 3(3)+4(-1)+m=0 \\Rightarrow 5+m=0 \\Rightarrow m=-5$. Vậy $D: 3x+4y-5=0$. Suy ra $c=4, d=-5$. $c^2+d = 16-5=11$.",
+   "variant": false
+  },
+  {
+   "code": "72fvuv",
+   "anchor": "72fvuv-001-21",
+   "type": "tl",
+   "title": "Câu 3",
+   "lesson": "g10/quadratic-function",
+   "skill": "Bài toán thực tế",
+   "levels": [
+    "VDC"
+   ],
+   "prompt": "Một công ty dịch vụ lữ hành thông báo bảng giá tiền đối với chuyến đi du lịch tham quan theo nhóm khách như sau: 20 khách đầu tiên có giá là 2 triệu đồng mỗi người. Nếu có nhiều hơn 20 người đăng kí thì cứ thêm một người giá vé sẽ giảm 100 ngàn đồng mỗi người cho toàn bộ hành khách. Hỏi số khách nhận thêm tối đa là bao nhiêu thì công ty có lãi? Biết chi phí cho toàn bộ chuyến đi là 30 triệu đồng.",
+   "options": [],
+   "answer": "9",
+   "solution": "Gọi $x$ là số khách nhận thêm ($x \\ge 0$). Tổng số khách là $20+x$. Giá vé mỗi người là $2 - 0,1x$ (triệu đồng).\nDoanh thu là $(20+x)(2-0,1x) = 40 - 2x + 2x - 0,1x^2 = 40 - 0,1x^2$ (triệu đồng).\nCông ty có lãi khi doanh thu lớn hơn chi phí: $40 - 0,1x^2 > 30 \\Leftrightarrow 0,1x^2 < 10 \\Leftrightarrow x^2 < 100 \\Leftrightarrow x < 10$.\nVậy số khách nhận thêm tối đa là 9 người.",
+   "variant": false
+  },
+  {
+   "code": "72n7jv",
+   "anchor": "72n7jv-007-01",
+   "type": "mc",
+   "title": "Câu 1",
+   "lesson": "g7/proportions",
+   "skill": "Nhận biết tỉ lệ thức",
+   "levels": [
+    "NB"
+   ],
+   "prompt": "Trong các đẳng thức sau, đẳng thức nào là tỉ lệ thức?",
+   "options": [
+    "$3+4=7$",
+    "$2:3=4:6$",
+    "$5-2=3$",
+    "$6\\cdot 2=12$"
+   ],
+   "answer": "B",
+   "solution": "Tỉ lệ thức là đẳng thức của hai tỉ số. Trong các phương án trên, $2:3 = 4:6$ là tỉ lệ thức.",
    "variant": false
   }
  ]
